@@ -1,5 +1,6 @@
-"""Jogos da Wikipédia em espanhol (data/coleta/bol-2/wikipedia/es_<chave>.txt): cópia do leitor da ven-2 (2ª divisão chilena: "Local / Resultado / Visita", data sem ano em temporada de dois
-anos) com as fases da 2ª divisão venezuelana (torneio no prefixo: "Apertura: Final"; fase pelo título mais fundo, fase_de; séries com a
+"""Jogos da Wikipédia em espanhol da 2ª divisão boliviana (data/coleta/bol-2/wikipedia/es_<chave>.txt; BOL2-023: o texto abaixo é o
+da cópia de origem): cópia do leitor da ven-2, que veio da chi-2 (2ª divisão chilena: "Local / Resultado / Visita", data sem ano em
+temporada de dois anos) com as fases da 2ª divisão venezuelana (torneio no prefixo: "Apertura: Final"; fase pelo título mais fundo, fase_de; séries com a
 3ª divisão fora, FORA_ESCOPO) e a matriz de siglas sem link com a diagonal ("X" ou célula pintada).
 
 As páginas não têm modelo único; o leitor aceita os dois formatos que aparecem:
@@ -64,8 +65,10 @@ FASES = [
 _TORNEIOS = ("Apertura", "Clausura")
 
 CHAVEAMENTO = {"2026"}
+# BOL2-009 (25/12/2026): a página de 2024 escreve a data das quartas, semifinais e final sem o ano ("{{fecha|1|12|}}"): vale o
+# ano da temporada (data_molde_sem_ano, como na per-3)
 
-_L = _wjs.Leitor("bol-2", PASTA, FASES, _TORNEIOS, modo="fase_de", fora=_FORA, matriz_diag=True, ano_fim=True, cab_visita=True, bol2=True, fase_grupos_2020=True, chaveamento=CHAVEAMENTO)
+_L = _wjs.Leitor("bol-2", PASTA, FASES, _TORNEIOS, modo="fase_de", fora=_FORA, matriz_diag=True, ano_fim=True, cab_visita=True, bol2=True, fase_grupos_2020=True, chaveamento=CHAVEAMENTO, data_molde_sem_ano=True)
 
 
 def _fase(titulo: str) -> str | None:

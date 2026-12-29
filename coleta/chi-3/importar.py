@@ -34,7 +34,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao, PASTA_DADOS  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes, ranking, fim_padrao, linhas as linhas_rsssf  # noqa: E402
-from rsssf_sul import chave  # noqa: E402
+from rsssf_sul import chave, nota_intervalo  # noqa: E402
 
 PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"
 # ordem das fases (quanto maior, mais longe o clube chegou). Os torneios do ano (Apertura e Clausura) ficam no nível 0 e as
@@ -53,6 +53,96 @@ def nivel_fase(f: str) -> int:
     if ": " in f:
         return min(NIVEL_FASE.get(f.split(": ", 1)[1], 0), 5)
     return NIVEL_FASE.get(f, 0)
+
+
+# CHI3-011 (parte 3b, 25/12/2026): edições da RSSSF cujas tabelas têm fase e grupo pela seção da página
+# (ler_rsssf.TABELAS_FASE): entram como as edições da Wikipédia (a fase só com a tabela conta como fase alcançada, o grupo do
+# rebaixamento fica abaixo de todos, a fase vai para o fases.csv)
+TABELAS_NOMEADAS = {"1994", "1995", "1996"}
+
+
+def usa_tabelas(e: Edicao) -> bool:
+    return not e.trechos or e.temporada in TABELAS_NOMEADAS
+
+
+# CHI3-013 (parte 3b): torneio preliminar da edição (2003: o Apertura dá bônus para o Clausura, que decide o título): as
+# fases dele não contam como fase alcançada
+PRELIMINAR = {"2003": "Apertura"}
+
+
+def nivel_ed(e: Edicao, f: str) -> int:
+    if e.temporada in PRELIMINAR and f.split(": ", 1)[0] == PRELIMINAR[e.temporada]:
+        return 0
+    return nivel_fase(f)
+
+
+# CHI3-005 e CHI3-006 (parte 3b, 25/12/2026): 1997 e 1998, tabelas da RSSSF só com os pontos (1997) ou com J, pontos e
+# saldo (1998), que o leitor comum não lê: a classificação final as lê aqui. (página, linha inicial, linha final, fase,
+# nível da fase alcançada)
+SO_PONTOS: dict[str, list[tuple[str, int, int, str, int]]] = {
+    "1997": [("chile97", 928, 979, "", 0), ("chile97", 981, 1025, "Segunda fase", 0),
+             ("chile97", 1026, 1041, "Quadrangulares semifinais", 4)],
+    "1998": [("chile98", 1002, 1038, "", 0), ("chile98", 1039, 1055, "Segunda fase", 4)],
+}
+_GRUPO_SP = {"northern group": "Norte", "north group": "Norte", "central group": "Centro", "central-southern group": "Centro-Sul",
+             "southern group": "Sul", "south group": "Sul", "zone 1": "Zona 1", "zone 2": "Zona 2"}
+_LINHA_SP = re.compile(r"^\s*(\d+)\.\s*(.+?)\s*([*+#]*)\s{2,}(?:(\d+)\s+)?(\d+)(?:\s+([+-]?\d+))?\s*$")
+# grafias da RSSSF que a regra geral não lê: chile98:1033 "Curics Unido" (o Curicó Unido do grupo Sul; es_1998)
+_NOMES_SP = {"Curics Unido": "Curicó Unido"}
+
+
+def tabelas_so_pontos(e: Edicao, log: list[str]) -> list[dict]:
+    """As linhas das tabelas de SO_PONTOS: {fase, grupo, k (posição no grupo, 0 = 1º), clube, j, pts, saldo, marca}."""
+    saida = []
+    for pg, ini, fim, fase, nv in SO_PONTOS.get(e.temporada, []):
+        ls = linhas_rsssf(pg)
+        grupo, k = "", 0
+        for n in range(ini, fim):
+            s = re.split(r"\s{2,}", ls[n].strip())[0]   # "North Group                     GP      PTS."
+            if s.lower() in _GRUPO_SP:
+                grupo, k = _GRUPO_SP[s.lower()], 0
+                continue
+            m = _LINHA_SP.match(ls[n])
+            if not m:
+                continue
+            nome = m.group(2).strip()
+            c = clube(_NOMES_SP.get(nome, nome), e.ano_inicio)
+            if not c:
+                log.append(f"clube da tabela {pg}:{n} não reconhecido: {nome}")
+                continue
+            saida.append({"fase": fase, "nivel": nv, "grupo": grupo, "k": k, "clube": c, "nome": nome, "linha": n, "pagina": pg,
+                          "j": int(m.group(4)) if m.group(4) else None, "pts": int(m.group(5)),
+                          "saldo": int(m.group(6)) if m.group(6) else None, "marca": m.group(3)})
+            k += 1
+    return saida
+
+
+def classificacao_so_pontos(e: Edicao, p: dict, calc: dict, nivel: dict, clubes: list[str]) -> list[dict]:
+    """D-02 com as tabelas de SO_PONTOS: fase alcançada (a dos jogos ou a da tabela); na fase mais alta, a posição no grupo
+    e os pontos dela (a dos jogos: ordem_fases, com a tabela publicada da liguilla); depois a campanha toda (pontos e saldo
+    das tabelas mais os dos jogos, sem os desempates). Números: J (quando todas as tabelas do clube dão) e pontos; V, E, D e
+    gols vazios (as tabelas não dão)."""
+    pv = e.pontos_vitoria
+    tabs = p["so_pontos"]
+    fg = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+    paginas = sorted({t["pagina"] for t in tabs})
+    so_j = all(t["j"] is not None for t in tabs)
+    linhas = []
+    for c in sorted(set(clubes) | {t["clube"] for t in tabs}):
+        ts = [t for t in tabs if t["clube"] == c]
+        x = calc.get(c, [0] * 6)
+        lvl = max([nivel[c]] + [t["nivel"] for t in ts])
+        pos_t = max(((t["nivel"], t["k"], -t["pts"], -(t["saldo"] or 0)) for t in ts if t["nivel"] > 0), default=None)
+        chave_f = fg[c][1:] if c in fg and fg[c][0] == lvl else (pos_t[1:] if pos_t and pos_t[0] == lvl else (99,))
+        pts = sum(t["pts"] for t in ts) + x[1] * pv + x[2]
+        j = sum(t["j"] for t in ts) + x[0] if so_j else None
+        saldo = sum(t["saldo"] or 0 for t in ts) + x[4] - x[5]
+        linhas.append({"clube": c, "j": j, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": pts, "ajuste": None,
+                       "obs": "", "_k": (-lvl, *chave_f, -pts, -saldo, c),
+                       "fonte": f"RSSSF ({', '.join(paginas)}: tabelas só com {'J, pontos e saldo' if so_j else 'os pontos'}; "
+                                "D-02) e jogos"})
+    linhas.sort(key=lambda r: r.pop("_k"))
+    return linhas
 
 
 WIKI: dict[str, str] = {}
@@ -170,13 +260,30 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     nivel: dict[str, int] = defaultdict(int)
     for j in jogos:
         for x in (j["m"], j["v"]):
-            nivel[x] = max(nivel[x], nivel_fase(j["fase"]))
+            nivel[x] = max(nivel[x], nivel_ed(e, j["fase"]))   # CHI3-013: sem as fases do torneio preliminar (2003)
     # CHI3-003, CHI3-004 (25/12/2026; como o CHI2-003 da chi-2): a fase só com a tabela publicada (as liguillas do acesso da
-    # Wikipédia) também conta como fase alcançada. Só nas edições da Wikipédia (sem trechos da RSSSF): nas da RSSSF de 1994 a
-    # 2002 as tabelas da "Second Stage" juntam os grupos do acesso e os do rebaixamento numa fase só (CHI3-011, aberto)
-    for tb in (p.get("so_tabela", []) if not e.trechos else []):
+    # Wikipédia) também conta como fase alcançada. Nas edições da Wikipédia (sem trechos da RSSSF) e, desde a parte 3b
+    # (CHI3-011), nas de 1994 a 1996, com a fase e o grupo de cada tabela pela seção da página (TABELAS_NOMEADAS); nas outras
+    # da RSSSF as tabelas da "Second Stage" juntam os grupos do acesso e os do rebaixamento numa fase só
+    for tb in (p.get("so_tabela", []) if usa_tabelas(e) else []):
         for r in tb["linhas"]:
             nivel[r["clube"]] = max(nivel[r["clube"]], nivel_fase(tb["t"].fase))
+    # fases que só têm a tabela (sem jogos): entram no fases.csv (CHI3-011, parte 3b), com os grupos e a linha da 1ª tabela
+    fases_tab: dict[str, dict] = {}
+    for tb in (p.get("so_tabela", []) if usa_tabelas(e) else []):
+        if tb["t"].fase not in fases:
+            ft = fases_tab.setdefault(tb["t"].fase, {"grupos": set(), "linha": tb["t"].linha})
+            ft["grupos"].add(tb["t"].grupo or "")
+            ft["linha"] = min(ft["linha"], tb["t"].linha)
+    if e.temporada in SO_PONTOS:   # CHI3-005 (parte 3b): 1997 e 1998
+        p["so_pontos"] = tabelas_so_pontos(e, log)
+        clubes = sorted(set(clubes) | {t["clube"] for t in p["so_pontos"]})
+        for t in p["so_pontos"]:
+            if t["fase"] not in fases:
+                ft = fases_tab.setdefault(t["fase"], {"grupos": set(), "linha": t["linha"]})
+                ft["grupos"].add(t["grupo"])
+    p["fases_tab"] = fases_tab
+    fases = fases | set(fases_tab)
     # campeão pela lista da RSSSF (colchamp.html)
     camp_txt = e.campeao_rsssf or cps.get(e.temporada, "")
     campeao = clube(camp_txt, e.ano_inicio) if camp_txt else None
@@ -218,7 +325,9 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         # soma de todos os jogos da edição); campeão e vice da lista em cima. Não a tabela da 1ª fase
         pub = None
     linhas = []
-    if pub:
+    if e.temporada in SO_PONTOS:   # CHI3-005 e CHI3-006 (parte 3b): 1997 e 1998
+        linhas = classificacao_so_pontos(e, p, calc, nivel, clubes)
+    elif pub:
         for k, r in enumerate(pub["linhas"], 1):
             pts_calc = r["v"] * pv + r["e"]
             linhas.append({"clube": r["clube"], "j": r["j"], "v": r["v"], "e": r["e"], "d": r["d"], "gp": r["gp"], "gc": r["gc"],
@@ -236,14 +345,25 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "ajuste": aj_c, "aj_motivo": aj_m, "obs": OBS_CLASSIF.get((e.temporada, c), notas.get(c, "")),
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
-        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv,
-                                        fases_tabela={tb["t"].fase for tb in p.get("so_tabela", [])} if not e.trechos else set())
+        # CHI3-013 (parte 3b): 2003, com o nível de cada fase da edição (as do Apertura, torneio preliminar, valem 0)
+        niveis = NIVEL_FASE if e.temporada not in PRELIMINAR else \
+            {f: nivel_ed(e, f) for f in {j["fase"] for j in p["jogos"]} | set(NIVEL_FASE)}
+        fases = ordem_final.ordem_fases(p, p["jogos"], niveis, eh_mata, pv,
+                                        fases_tabela={tb["t"].fase for tb in p.get("so_tabela", [])} if usa_tabelas(e) else set())
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
         # CHI3-012: o vencedor do desempate do título, do 2º lugar, da vaga ou do rebaixamento fica acima do perdedor; o do
         # acesso não (2017 Transición: o Melipilla, vice da 2016/17, contra o campeão; fica pela campanha)
         ordem_final.aplica_desempates(linhas, p["jogos"], lambda f: ordem_final.eh_desempate(f) and "acesso" not in f)
-        if not e.trechos:   # só as edições da Wikipédia (1983-1993, 2012 em diante), com a tabela publicada do grupo
+        if usa_tabelas(e):   # as edições da Wikipédia (1983-1993, 2012 em diante) e 1994-1996 (CHI3-011, parte 3b)
             _ordem_rebaixamento(p, linhas, nivel, pv)
+            # 1995: a liguilla final do rebaixamento (os dois últimos de cada grupo do rebaixamento) vai para o fim, na ordem
+            # da tabela dela (caíram os dois últimos, Unión Veterana e Deportes Maipo)
+            ordem_final.ordem_rebaixamento(p, linhas, nivel, NIVEL_FASE, eh_mata, pv,
+                                           fases_tabela={tb["t"].fase for tb in p.get("so_tabela", [])},
+                                           fase="Liguilla final do rebaixamento")
+            if e.temporada in ORDEM_FIM:   # 1994: os quatro do play-off final do rebaixamento, sem tabela
+                fim_ = [r for c in ORDEM_FIM[e.temporada][0] for r in linhas if r["clube"] == c]
+                linhas[:] = [r for r in linhas if r not in fim_] + fim_
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
@@ -266,19 +386,10 @@ def _ordem_rebaixamento(p: dict, linhas: list[dict], nivel: dict, pv: int) -> No
     liguilla, ficava acima do Provincial Ovalle, 4º). O bloco vai para o fim da classificação, abaixo de quem não jogou o
     grupo (D-02: os grupos do rebaixamento abaixo de todos; 1987: o Deportes Maipo, da liguilla do descenso, ficava acima de
     clubes que se salvaram na primeira fase)."""
-    if not any(tb["t"].fase == "Grupo do rebaixamento" for tb in p["tabelas"]):
-        return   # sem a tabela publicada do grupo (2015/16: só os jogos), ficam os pontos da campanha
-    nf = {k: 0 for k in NIVEL_FASE}
-    nf["Grupo do rebaixamento"] = 1
-    fr = ordem_final.ordem_fases(p, p["jogos"], nf, eh_mata, pv,
-                                 fases_tabela={tb["t"].fase for tb in p.get("so_tabela", [])})
-    idx = [k for k, r in enumerate(linhas) if r["clube"] in fr and nivel[r["clube"]] == 0]
-    if len(idx) < 2:
-        return
-    bloco = sorted((linhas[k] for k in idx), key=lambda r: (fr[r["clube"]][1:], -(r["pts"] or 0), r["clube"]))
-    for k in reversed(idx):
-        del linhas[k]
-    linhas.extend(bloco)
+    # (sem a tabela publicada do grupo, 2015/16: só os jogos, ficam os pontos da campanha). Desde a parte 3a do parecer de
+    # 23/12/2026 é o ordem_final.ordem_rebaixamento, comum (a chi-2 também usa)
+    ordem_final.ordem_rebaixamento(p, linhas, nivel, NIVEL_FASE, eh_mata, pv,
+                                   fases_tabela={tb["t"].fase for tb in p.get("so_tabela", [])})
 
 
 # CHI3-008 (25/12/2026): punição que vem da nota da página: (temporada, clube) -> (ajuste, motivo); vale no lugar do ajustes_sul
@@ -287,6 +398,52 @@ AJUSTES_DECIDIDOS: dict[tuple[str, str], tuple[int, str]] = {
                                          "que tirou também o título; Wikipédia em espanhol (Segunda División Profesional de "
                                          "Chile 2024, seção \"Final\")"),
 }
+# CHI3-011 (parte 3b, 25/12/2026): clubes que vão para o fim da classificação, nessa ordem, com a prova. 1994: os dois
+# últimos de cada grupo do rebaixamento ("#", chile94:838-845) jogaram o "final play-off for relegation", que a página não
+# traz (só o resultado: "Juventud O'higgins and Defensor Casablanca are relegated to the 4th level. Iberia and Maipo stay
+# in 3rd", chile94:855-856); entre os que ficaram e entre os que caíram, a ordem do grupo
+ORDEM_FIM: dict[str, tuple[list[str], str]] = {
+    "1994": (["Iberia", "Deportes Maipo", "Juventud O'Higgins", "Defensor de Casablanca"], "RSSSF chile94:838-856"),
+    # 1996: o Mulchén Unido abandonou na primeira fase ("+ Quit the tournament", chile96:1223 e 1227) e não jogou a segunda
+    "1996": (["Mulchén Unido"], "RSSSF chile96:1223, 1227"),
+}
+# CHI3-006 (parte 3b): rebaixados que o rebaixados_sul não lê (a marca "+" da tabela, com a legenda "+ Relegated" embaixo),
+# conferidos com a Wikipédia da temporada seguinte: temporada -> {clube: prova}
+REBAIXADOS_MAO: dict[str, dict[str, str]] = {
+    "1997": {"Arsenal de Recoleta": "RSSSF chile97:1003 e 1024 (\"+ Relegated\"); es_1998, \"Descendidos a Cuarta División "
+                                    "1998\": Arsenal de Recoleta, 8º da zona Centro (\"retornó a su asociación de origen\")",
+             "Deportes Rengo": "RSSSF chile97:1012 e 1024 (\"+ Relegated\"); es_1998, \"Descendidos a Cuarta División 1998\": "
+                               "Deportes Rengo, 6º da zona Centro-Sul (\"disuelto\")"},
+}
+# Guilherme, 26/12/2026 (opção A): o Deportes Los Andes de 1993-1997 é o Trasandino (es_1998: "Deportes Los Andes cambió su
+# nombre a Trasandino de Los Andes"; clubes_chi3.py). Nesses anos ele só tem tabelas: os nomes delas (o nome da época) vão
+# para o nomes_fonte do clubes.csv, como os dos jogos
+NOMES_DA_EPOCA = {"Trasandino"}
+# observação de um jogo (temporada, texto do jogo "página:linha") -> nota
+OBS_JOGO: dict[tuple[str, str], str] = {
+    # CHI3-005 (parte 3b): os dois jogos da final de 1998 (a mesma linha da página)
+    ("1998", "chile98:1057"): "sem data: a RSSSF dá a final entre 29/11 e 08/12/1998 (\"FINAL (Nov 29 - Dec 8)\") e a "
+                              "Wikipédia em espanhol, 25/11 (ida) e 29/11/1998 (volta): as fontes não fecham",
+}
+# CHI3-018 (parte 3b, 25/12/2026): "[in X]" da RSSSF é a cidade do jogo (vai para a coluna cidade) e "[at X]" já está no
+# estádio (sai da observação); grafias da página com erro de digitação
+_CIDADE_GRAFIA = {"Melipillla": "Melipilla", "Reinaico": "Renaico", "Maria Pinto": "María Pinto",
+                  "Santa Barbara": "Santa Bárbara"}
+
+
+def _local_da_nota(nota: str, tem_local: bool) -> tuple[str, str | None]:
+    partes, cidade = [], None
+    for parte in nota.split("; "):
+        s = parte.strip()
+        if (m := re.fullmatch(r"(?:played )?in ([A-ZÁÉÍÓÚÑ][^\d\],;]*?)", s)) and cidade is None:
+            cidade = _CIDADE_GRAFIA.get(m.group(1).strip(), m.group(1).strip())
+            continue
+        if tem_local and re.fullmatch(r"at [A-ZÁÉÍÓÚÑ][^\d\],;]*", s):
+            continue
+        partes.append(parte)
+    return "; ".join(partes), cidade
+
+
 VICES: dict[str, str] = {}
 VICE_DECIDIDO: dict[str, str] = {}
 OBS_CLASSIF: dict[tuple[str, str], str] = {}
@@ -339,13 +496,17 @@ def gravar(eds: list[dict]) -> None:
         e, p = d["e"], d["p"]
         eid = id_edicao(e)
         fases = d["fases"]
+        ftab = p.get("fases_tab", {})   # CHI3-011 (parte 3b): fases só com a tabela publicada
         ordem_f = sorted(fases, key=lambda f: (f.startswith("Desempate"), nivel_fase(f),
-                                               min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]), default=0)))
+                                               min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]),
+                                                   default=ftab[f]["linha"] if f in ftab else 0)))
         for k, f in enumerate(ordem_f, 1):
             js = [j for j in p["jogos"] if j["fase"] == f]
             grupos = sorted({j["grupo"] for j in js if j["grupo"] and j["grupo"] != "Interzonal"})
+            if not js and f in ftab:
+                grupos = sorted(ftab[f]["grupos"] - {""})
             # (quadrangulares, hexagonais, octogonais etc. são grupos de pontos corridos, não mata-mata: CO-011)
-            mata = eh_mata(f) and f != "Repechaje" and \
+            mata = eh_mata(f) and f != "Repechaje" and (js or f not in ftab) and \
                 not re.match(r"(Quadrangula|Hexagonal|Octogonal|Pentagona|Triangula)", f.split(": ")[-1])
             pares = Counter(frozenset((j["m"], j["v"])) for j in js)
             serie = ("jogo_unico" if max(pares.values(), default=1) == 1 else "ida_volta") if mata else "pontos_corridos"
@@ -404,8 +565,13 @@ def gravar(eds: list[dict]) -> None:
             if j["esp"] == "anulado":
                 obs.append(f"jogo anulado{f' ({x.gm}-{x.gv})' if x and x.gm is not None else ''}")
                 gm = gv = None
+            cidade_nota = None
             if x and x.nota:
-                obs.append(x.nota)
+                nota_ = x.nota
+                if not x.texto.startswith("wiki"):   # CHI3-018 (parte 3b): o local da RSSSF sai da observação
+                    nota_, cidade_nota = _local_da_nota(nota_, bool(x.local))
+                obs.append(nota_)
+            obs.append(OBS_JOGO.get((e.temporada, x.texto), "") if x else "")
             if j["grupo"] == "Interzonal":
                 obs.append("jogo interzonal")
             texto_autores = x.gols_texto if x else ""
@@ -429,7 +595,7 @@ def gravar(eds: list[dict]) -> None:
             local = x.local if x else None
             loc_clube = clube(local, e.ano_inicio) if local else None
             estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
-            cidade = (ex or {}).get("cidade")
+            cidade = (ex or {}).get("cidade") or cidade_nota
             rodada, data, hora = (x.rodada if x else None), (x.data if x else ex.get("data")), None
             base = ("wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else \
                 ("wikipedia" if ex["fonte_id"].startswith("wikipedia") else "rsssf")   # EXTRAS da Wikipédia (2024)
@@ -463,6 +629,12 @@ def gravar(eds: list[dict]) -> None:
                     if c["jogador"]:
                         L["cartoes"].append([pid, j["m"] if c["lado"] == "home" else j["v"], c["jogador"], c["minuto"], c["acrescimo"],
                                              c["cor"], "ESPN"])
+            # D-228 (25/12/2026): a página dá só o intervalo; a data que o leitor deu (o 1º dia, para casar com a ESPN e o
+            # ogol, como antes) sai: fica a da ESPN ou a do ogol, se o jogo casou; senão, sem data e com o intervalo
+            if x and getattr(x, "data_intervalo", False) and getattr(x, "data_entre", None) and data == x.data:
+                data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
+                if not data:
+                    obs.append(nota_intervalo(x.data_entre))
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else ex.get("pen_m"), x.pen_v if x else ex.get("pen_v"), esp, estadio, cidade, publico,
@@ -556,7 +728,9 @@ def gravar(eds: list[dict]) -> None:
     for c in set(so_tabela) & usados:
         com_nome = {a for anos in nomes_fonte[c].values() for a in anos}
         for nf, anos in so_tabela[c].items():
-            if nf.startswith("lista:") and (sem := [a for a in anos if a not in com_nome]):
+            # (26/12/2026) clube juntado a outro com o nome de outra época: os nomes das tabelas desses anos também entram
+            ok = nf.startswith("lista:") or (c in NOMES_DA_EPOCA and not nf.startswith("tabela:"))
+            if ok and (sem := [a for a in anos if a not in com_nome]):
                 nomes_fonte[c][nf] += sem
     for c in sorted(usados):
         cid, prov = CLUBES[c]
@@ -731,6 +905,13 @@ if __name__ == "__main__":
     for _t, _cs in _reb.marcar.items():
         REBAIXADOS.setdefault(_t, set()).update(_cs)
     REBAIXADOS_FORA.update(_reb.fora)
+    for _d in eds:   # CHI3-006 (parte 3b)
+        for _c, _prova in REBAIXADOS_MAO.get(_d["e"].temporada, {}).items():
+            if any(r["clube"] == _c for r in _d["final"]):
+                REBAIXADOS.setdefault(_d["e"].temporada, set()).add(_c)
+                _d["log"].append(f"rebaixado (à mão, CHI3-006): {_c} ({_prova})")
+    # 1997: o Malleco Unido tem o "+" da RSSSF (chile97:1021), mas o rebaixamento foi anulado com o recesso do Quintero
+    # Unido (nota da es_1998) e ele joga a edição de 1998: não marcado
     # revisão de 23/12/2026, item 7: linha com placar (ou de tabela) que o leitor comum não leu para o importador antes de
     # gravar, salvo as listadas com o motivo em explicacoes.LINHAS_NAO_LIDAS
     import explicacoes as _expl

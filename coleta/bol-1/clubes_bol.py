@@ -10,7 +10,8 @@ Regras do guia internacional (docs/agentes-internacionais-COMECE-AQUI.md, seçã
   "31 de Octubre de Oruro" (1975), "Stormers" (Sucre) e "Stormers Petrolero" (Potosí);
 - o mesmo clube com outro nome em outra época fica com o nome atual: Deportivo Chaco (até 1962) é o Chaco Petrolero;
   Universidad Iberoamericana é o Iberoamericana; CDT Real Oruro / CD Totora Real Oruro é o Real Oruro; Atlético Palmaflor
-  (Palmaflor del Trópico) é o Palmaflor;
+  (Palmaflor del Trópico) é o Palmaflor; "Universidad Santa Cruz" (1969-1972) é a Universidad Cruceña da bol-2 (D-131) e o
+  "Francesa" de 1975 é a Fancesa (D-132);
 - nomes curtos das páginas: "Oriente", "Chaco", "Strongest", "Wilstermann", "Independiente" (Independiente Petrolero),
   "Municipal", "Petrolero" (o de Cochabamba até 1993), "Universitario" (depende do ano);
 - de 1995 a 1998 as páginas da RSSSF põem a cidade antes do clube ("Cochabamba Wilstermann", "Santa Cruz Blooming"): a
@@ -50,7 +51,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Universitario de Vinto": ("Vinto", "Cochabamba"), "San Antonio Bulo Bulo": ("Bulo Bulo", "Cochabamba"),
     # Santa Cruz
     "Oriente Petrolero": SCZ, "Blooming": SCZ, "Guabirá": ("Montero", "Santa Cruz"), "Destroyers": SCZ, "Real Santa Cruz": SCZ,
-    "La Bélgica": SCZ, "Universidad Santa Cruz": SCZ, "Royal Pari": SCZ, "Sport Boys Warnes": ("Warnes", "Santa Cruz"),
+    "La Bélgica": SCZ, "Universidad Cruceña": SCZ, "Royal Pari": SCZ, "Sport Boys Warnes": ("Warnes", "Santa Cruz"),
     # BOL2-014 (23/12/2026): o Atlético Pompeya é de Trinidad (RSSSF "Atlético Pompeya (Beni)", bol98, e "(Trinidad)",
     # bol99); o Gualberto Villarroel ("GV San José") é de Oruro (RSSSF bol2023, grupo 5 (Oruro); Wikipédia em espanhol,
     # Copa Simón Bolívar 2023 e Copa de la División Profesional 2026: Oruro, Estadio Jesús Bermúdez)
@@ -60,7 +61,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Internacional de Oruro": ORU, "Orcobol": ORU, "Metalsan": ORU, "Real Oruro": ORU, "San Pedro": ORU,
     # Sucre
     "Universitario de Sucre": SUC, "Independiente Petrolero": SUC, "Stormers": SUC, "Magisterio": SUC, "Policar": SUC,
-    "Francesa": SUC,
+    "Fancesa": SUC,
     # BOL3-003 e BOL2-014 (23/12/2026): o ABB (Academia del Balompié Boliviano) é de La Paz (RSSSF bol2013, "ABB (La Paz)",
     # 3º de La Paz; Wikipédia em espanhol, Nacional B 2013/14 e Copa Bolivia de Ascenso)
     "ABB": LPZ,
@@ -87,7 +88,10 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"universitario$", "Universitario de Potosí", 1971, 1994),
     (r"universitario$", "Universitario de Sucre", 1995, 2100),
     (r"univ(ersidad)? iberoamericana|iberoamerican[ao]", "Iberoamericana", 1990, 2100),
-    (r"universidad santa cruz", "Universidad Santa Cruz", 1950, 2100),
+    # D-131 A (BOL2-016, decisão de 16/12/2026): a "Universidad Santa Cruz" da RSSSF (1969-1972) é a Universidad Cruceña
+    # (clube da Universidade Gabriel René Moreno, fundado em 1954; Wikipédia es: "Temporadas en Primera División: 1 (1972)"),
+    # a da bol-2: um clube só, "Universidad Santa Cruz" fica como nome de época (nomes_fonte)
+    (r"universidad santa cruz", "Universidad Cruceña", 1950, 2100),
     # La Paz
     (r"(club )?bolivar", "Bolívar", 1925, 2100),
     (r"(the )?strongest|the srongest", "The Strongest", 1908, 2100),
@@ -149,7 +153,9 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"stormers", "Stormers", 1900, 2100),
     (r"magisterio", "Magisterio", 1900, 2100),
     (r"policar", "Policar", 1900, 2100),
-    (r"francesa", "Francesa", 1900, 2100),
+    # D-132 A (BOL2-017, decisão de 16/12/2026): "Francesa" (bolhist, 1975) é erro de digitação da RSSSF para a Fancesa de
+    # Sucre (fundada em 1965; a RSSSF repete "Francesa" na Nacional B 2013/14): um clube só
+    (r"francesa", "Fancesa", 1900, 2100),
     (r"abb", "ABB", 2000, 2100),
     # Potosí
     (r"real potosi", "Real Potosí", 1980, 2100),

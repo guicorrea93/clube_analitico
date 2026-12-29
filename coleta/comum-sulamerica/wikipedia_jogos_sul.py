@@ -65,6 +65,41 @@ _TRIBUNAL = re.compile(r"demand|dada|otorg|w\.?\s*o\b|walkover|mesa|sanci|perdi[
 _PEN = re.compile(r"\(\s*'*\s*(\d{1,2})\s*'*\s*[-–:]\s*'*\s*(\d{1,2})\s*'*\s*(p\.?|pen\.?|penal(?:es|ti|ty)?|c\.?|g\.?\s*f\.?)?\s*\)",
                   re.I)
 
+# D-228 (25/12/2026): intervalo de datas no título da rodada ou na célula ("Fecha 8 — 26–27 de marzo de 1967", "8 y 9 de
+# septiembre", "29 de febrero al 1 de marzo"): o jogo fica sem data, com o intervalo na observação (antes valia o último
+# dia, o único "N de mes" que o leitor via). "Fecha 1 - 13 de noviembre" não é intervalo (o 1 é a rodada)
+_MES_ES = r"(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|noviembre|diciembre)"
+_INTERVALO_ES = re.compile(r"(?<![\w/])(?<!Fecha )(?<!fecha )(?<!FECHA )(?<!Jornada )(?<!jornada )(\d{1,2})\s*(?:–|-|y|al|a)\s*"
+                           r"(\d{1,2})\s+de\s+" + _MES_ES + r"(?:\s+(?:de\s+)?(\d{4}))?|"
+                           r"(?<![\w/])(\d{1,2})\s+de\s+" + _MES_ES + r"(?:\s+de\s+\d{4})?\s*(?:–|-|y|al|a)\s*(\d{1,2})\s+de\s+"
+                           + _MES_ES + r"(?:\s+(?:de\s+)?(\d{4}))?", re.I)
+
+
+class _Entre(str):
+    """Data de um intervalo (D-228): o valor é a data que o leitor dava antes (o "N de mes" do texto, em geral o último
+    dia), com o 1º e o último dia em .ini e .fim. No fim de jogos() o jogo fica com data_intervalo e data_entre; a data de
+    antes continua em data, como no leitor da RSSSF, para casar com a ESPN e o ogol: o importador da liga a tira na saída."""
+    ini: str
+    fim: str
+
+
+def _entre(velho: str, ini: str, fim: str) -> _Entre:
+    d = _Entre(velho)
+    d.ini, d.fim = ini, (fim if fim >= ini else ini)
+    return d
+
+
+class _NomeLink(str):
+    """Nome do clube dado pelo artigo linkado (pelo_link), com o nome como a página o escreve em .pagina (para o
+    nomes_fonte do clubes.csv: parte 3a do parecer de 23/12/2026; antes ia o nome de exibição, "Patria (Los Ríos)")."""
+    pagina: str
+
+
+def _nome_link(nome: str, pagina: str) -> _NomeLink:
+    n = _NomeLink(nome)
+    n.pagina = pagina
+    return n
+
 
 def _sem_moldes(c: str, nomes: str) -> str:
     """Tira os moldes {{nome|...}} (com moldes e links dentro) da célula."""
@@ -359,11 +394,14 @@ class Leitor:
     # --------------------------------------------------------------------------------------------- texto
     def _limpa(self, c: str) -> str:
         # identidade pelo artigo (ECU3-002 a 007): a célula que linka um artigo de pelo_link vira o nome do clube certo (nos
-        # jogos e nas tabelas, que usam este _limpa)
+        # jogos e nas tabelas, que usam este _limpa); o nome como a página o escreve fica em .pagina
         if CONSERTOS and self.pelo_link and "[[" in c:
             for m in re.finditer(r"\[\[([^\]|#]+)", c):
                 if m.group(1).strip() in self.pelo_link:
-                    return self.pelo_link[m.group(1).strip()]
+                    return _nome_link(self.pelo_link[m.group(1).strip()], self._limpa_texto(c))
+        return self._limpa_texto(c)
+
+    def _limpa_texto(self, c: str) -> str:
         if self.limpa_link == "ecu3":   # ecu-3: placar como rótulo do link para a súmula, às vezes dentro de {{Enlace roto}}
             c = re.sub(r"\{\{\s*Enlace roto\s*\|\s*(?:1\s*=\s*)?(\[[^\]]*\])[^{}]*\}\}", r"\1", c, flags=re.I)
             c = re.sub(r"\[https?://[^\s\]]+\s*([^\]]*)\]", r"\1", c)
@@ -395,6 +433,23 @@ class Leitor:
 
     # --------------------------------------------------------------------------------------------- datas
     def _data_ano(self, txt: str, ano: int) -> str | None:
+        if CONSERTOS and (mi := _INTERVALO_ES.search(txt)) and not re.search(r"\{\{fecha\|", txt, re.I):   # D-228
+            if mi.group(1):
+                a = int(mi.group(4) or ano)
+                m1 = m2 = MESES.get(mi.group(3).lower().replace("setiembre", "septiembre"))
+                d1, d2 = int(mi.group(1)), int(mi.group(2))
+            else:
+                a = int(mi.group(9) or ano)
+                m1 = MESES.get(mi.group(6).lower().replace("setiembre", "septiembre"))
+                m2 = MESES.get(mi.group(8).lower().replace("setiembre", "septiembre"))
+                d1, d2 = int(mi.group(5)), int(mi.group(7))
+            if m1 and m2 and 1 <= d1 <= 31 and 1 <= d2 <= 31 and (m1, d1) != (m2, d2):
+                velho = self._data_ano_texto(txt, ano)
+                if velho:
+                    return _entre(velho, f"{a}-{m1:02d}-{d1:02d}", f"{a}-{m2:02d}-{d2:02d}")
+        return self._data_ano_texto(txt, ano)
+
+    def _data_ano_texto(self, txt: str, ano: int) -> str | None:
         if self.data_molde:
             # CO-009: "{{fecha|12|12|2025}}"; per-3 (Copa Perú 2023 e 2024): sem o ano, "{{fecha|24|11|}}"
             rx = r"\{\{fecha\|(\d{1,2})\|(\d{1,2})\|(\d{4})?" if self.data_molde_sem_ano else r"\{\{fecha\|(\d{1,2})\|(\d{1,2})\|(\d{4})"
@@ -418,10 +473,9 @@ class Leitor:
         seguinte (CHI2-015, CHI3-010)."""
         d = self._data_ano(txt, ano)
         if d and not re.search(r"\d{4}", txt):
-            if ano_fim and int(d[5:7]) <= 6:
-                d = f"{ano_fim}{d[4:]}"
-            elif mes_inicio and int(d[5:7]) < mes_inicio and int(d[5:7]) <= 6:
-                d = f"{ano + 1}{d[4:]}"
+            acerta = lambda x: (f"{ano_fim}{x[4:]}" if ano_fim and int(x[5:7]) <= 6 else
+                                f"{ano + 1}{x[4:]}" if mes_inicio and int(x[5:7]) < mes_inicio and int(x[5:7]) <= 6 else x)
+            d = _entre(acerta(d), acerta(d.ini), acerta(d.fim)) if isinstance(d, _Entre) else acerta(d)
         return d
 
     @staticmethod
@@ -486,10 +540,16 @@ class Leitor:
                 if cand and not getattr(j, f"prov_{lado}", None):
                     setattr(j, f"prov_{lado}", cand[1])
             if self.pelo_link:
-                if j.alvo_m in self.pelo_link:
-                    j.mandante = self.pelo_link[j.alvo_m]
-                if j.alvo_v in self.pelo_link:
-                    j.visitante = self.pelo_link[j.alvo_v]
+                # o nome como a página o escreve (nome_pagina_m, nome_pagina_v): o do _limpa ou o de antes da troca
+                for lado, alvo in (("m", j.alvo_m), ("v", j.alvo_v)):
+                    atr = "mandante" if lado == "m" else "visitante"
+                    nome = getattr(j, atr)
+                    if isinstance(nome, _NomeLink):
+                        setattr(j, f"nome_pagina_{lado}", nome.pagina)
+                        setattr(j, atr, str(nome))
+                    elif alvo in self.pelo_link and nome != self.pelo_link[alvo]:
+                        setattr(j, f"nome_pagina_{lado}", nome)
+                        setattr(j, atr, self.pelo_link[alvo])
 
     def _nao_lida(self, chave: str, i: int, cru: str, motivo: str) -> None:
         if CONSERTOS:
@@ -878,6 +938,9 @@ class Leitor:
             for _, _, j in saida:   # notas da liga para jogos da página (o que a página diz em texto, fora da célula)
                 if j.texto in self.notas:
                     j.nota = (j.nota + "; " if j.nota else "") + self.notas[j.texto]
+        for _, _, j in saida:   # D-228: o jogo com o intervalo da página (o importador da liga tira a data na saída)
+            if isinstance(j.data, _Entre):
+                j.data, j.data_intervalo, j.data_entre = str(j.data), True, (j.data.ini, j.data.fim)
         # seção com lista e matriz: fica a lista
         com_lista = {sec for sec, tp, _ in saida if tp == "lista"}
         # CO-005 (1964): quando a página tem pelo menos tantos jogos em lista quanto em matriz, a matriz repete a lista e

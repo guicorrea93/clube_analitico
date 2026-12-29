@@ -78,7 +78,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 | 1972 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Cristal | RSSSF (peruhist:1078+peruhist:1059) |
 | 1973 | 18 | 0 (0) | 0 | 0 | 0 / 0 | Defensor Lima | RSSSF (peruhist:1120+peruhist:1099) |
 | 1974 | 22 | 0 (0) | 0 | 0 | 0 / 0 | Universitario | RSSSF (peruhist:1166+peruhist:1141) |
-| 1975 | 18 | 323 (322) | 806 | 0 | 0 / 2 | Alianza Lima | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1975 | 18 | 322 (322) | 802 | 0 | 0 / 2 | Alianza Lima | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1976 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Unión Huaral | RSSSF (peruhist) |
 | 1977 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Alianza Lima | RSSSF (peruhist:1297+peruhist:1278) |
 | 1978 | 16 | 364 (364) | 980 | 0 | 2 / 2 | Alianza Lima | calculada (fase alcançada, pontos, saldo, gols pró) |
@@ -89,11 +89,11 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 | 1983 | 17 | 287 (287) | 657 | 0 | 2 / 0 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1984 | 14 | 185 (185) | 410 | 0 | 1 / 5 | Sport Boys | RSSSF (peru84) |
 | 1985 | 30 | 528 (528) | 1199 | 0 | 2 / 4 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1986 | 18 | 115 (115) | 272 | 0 | 1 / 6 | Deportivo San Agustín | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1986 | 21 | 122 (122) | 287 | 0 | 1 / 6 | Deportivo San Agustín | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1987 | 30 | 542 (542) | 1300 | 0 | 4 / 3 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1988 | 37 | 423 (423) | 981 | 0 | 7 / 2 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1989 | 14 | 160 (160) | 338 | 0 | 3 / 3 | Unión Huaral | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1990 | 13 | 70 (70) | 185 | 0 | 2 / 2 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1989 | 16 | 168 (168) | 357 | 0 | 3 / 3 | Unión Huaral | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1990 | 18 | 85 (85) | 228 | 0 | 2 / 2 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1991 | 15 | 30 (30) | 83 | 0 | 0 / 4 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1992 | 16 | 240 (240) | 641 | 0 | 0 / 1 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1993 | 16 | 240 (240) | 684 | 0 | 0 / 1 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
@@ -474,7 +474,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 ### 1975
 
 - placar da RSSSF x Wikipédia em espanhol (PE-017): Melgar 1-1 Alianza Lima (07/12/1975): não há divergência de placar. A matriz da primeira fase da Wikipédia em espanhol também dá 1-1 (match_MEL_ALI=1—1); o 0-1 que a revisão comparou é o jogo da Liguilla Final, que a es escreve como Melgar 0-1 Alianza Lima e a RSSSF como Alianza Lima 1-0 Melgar (15/02/1976): mesmo resultado, só o mando muda. A linha do Alianza Lima na tabela publicada (34 19-12-3 62-25) fecha com o 1-1 (conferido 23/12/2026)
-- tabela publicada x jogos — peru75:14: Universitario tabela [34, 16, 10, 8, 43, 38] jogos [35, 15, 10, 10, 44, 41] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — peru75:14: Universitario tabela [34, 16, 10, 8, 43, 38] jogos [34, 15, 10, 9, 43, 38] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru75:14: Melgar tabela [34, 12, 14, 8, 48, 39] jogos [34, 12, 15, 7, 48, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru75:14: Juan Aurich tabela [34, 12, 13, 9, 36, 26] jogos [34, 11, 13, 10, 36, 26] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru75:14: Deportivo Junín tabela [34, 15, 7, 12, 57, 52] jogos [33, 15, 7, 11, 57, 52] — a diferença vem de Deportivo Junín x Unión Tumán (1975-10-12), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
@@ -482,11 +482,12 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - tabela publicada x jogos — peru75:14: Deportivo Municipal tabela [34, 9, 13, 12, 41, 45] jogos [34, 8, 14, 12, 41, 45] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru75:14: Unión Tumán tabela [34, 9, 10, 15, 41, 41] jogos [33, 11, 10, 12, 41, 41] — a diferença vem de Deportivo Junín x Unión Tumán (1975-10-12), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru75:14: León de Huánuco tabela [34, 6, 15, 13, 30, 55] jogos [34, 5, 15, 14, 30, 55] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — peru75:14: Atlético Grau tabela [34, 8, 6, 20, 31, 58] jogos [35, 9, 8, 18, 34, 59] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — peru75:522: Universitario tabela [39, 20, 11, 8, 51, 41] jogos [40, 19, 11, 10, 52, 44] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — peru75:14: Atlético Grau tabela [34, 8, 6, 20, 31, 58] jogos [34, 8, 8, 18, 31, 58] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — peru75:522: Universitario tabela [39, 20, 11, 8, 51, 41] jogos [39, 19, 11, 9, 51, 41] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru75:522: Melgar tabela [39, 14, 14, 11, 55, 47] jogos [39, 14, 15, 10, 55, 47] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru75:522: Juan Aurich tabela [39, 14, 13, 12, 41, 35] jogos [39, 13, 13, 13, 41, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru75:522: Deportivo Junín tabela [39, 15, 7, 17, 60, 62] jogos [38, 15, 7, 16, 60, 62] — faltam 1 jogo(s) do clube na página
+- corrigido — Universitario x Atlético Grau (None): exemplo da nota (2) das reclamações ("NB: ... for example: Universitario 1-3 Atlético Grau"): repete o jogo da rodada 1 (linha 43), que já está; contava duas vezes (Universitario e Atlético Grau com 35 jogos; a tabela da 1ª fase dá 34)
 - decidido fora de campo — Deportivo Junín Unión Tumán (1975-10-12): (1)
 
 ### 1976
@@ -704,7 +705,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - tabela publicada x jogos — peru90:20: Octavio Espinosa tabela [11, 1, 4, 6, 11, 22] jogos [0, 0, 0, 0, 0, 0] — faltam 11 jogo(s) do clube na página
 - tabela publicada x jogos — peru90:20: Meteor Sport Club tabela [11, 1, 3, 7, 7, 14] jogos [0, 0, 0, 0, 0, 0] — faltam 11 jogo(s) do clube na página
 - tabela publicada x jogos — peru90:39: Deportivo Los Ángeles tabela [14, 4, 2, 8, 14, 23] jogos [0, 0, 0, 0, 0, 0] — faltam 14 jogo(s) do clube na página
-- linha lida como jogo e descartada (clube não reconhecido): peru90:226 «- Sport Boys x / 0-1 Sport Boys»
+- corrigido — Sport Boys x None (1990-01-06): ida e volta numa linha ("FBC Melgar - Sport Boys 2-1 / 0-1(4-5p)") que o leitor comum lia como um jogo sem clube: os dois jogos entram pelos EXTRAS (parte 3b)
 - decidido fora de campo — Diablos Rojos Atlético Huracán (1990-07-29): awarded 2-0
 
 ### 1991
@@ -779,6 +780,8 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - artilheiros Waldir Sáenz (Alianza Lima) e Adrián Czornomaz (Universitario), 20 gols cada, como as Wikipédias em espanhol e em inglês e o national-football-teams.com; a lista da RSSSF (perutops) dá só Sáenz, com 19 (PE-015)
 - tabela publicada x jogos — peru96:14: Alianza Lima tabela [30, 17, 9, 4, 68, 23] jogos [30, 18, 9, 3, 69, 22] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru96:14: Unión Minas tabela [30, 9, 10, 11, 35, 42] jogos [30, 8, 10, 12, 34, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- corrigido — Melgar x Cienciano (None): não é jogo repetido: é o returno (rodada 18 = rodada 3 + 15) com o mando trocado na página (as outras 7 partidas da rodada 18 invertem o mando da rodada 3; esta fica "Cienciano 1-1 Melgar" de novo); a matriz da Wikipédia em espanhol dá os dois jogos, match_CIE_MEL=1–1 e match_MEL_CIE=1–1: Melgar 1-1 Cienciano
+- corrigido — La Loretana x Sporting Cristal (None): não é jogo repetido: é o returno (rodada 25 = rodada 10 + 15) com o mando trocado na página (as outras 7 partidas da rodada 25 invertem o mando da rodada 10); a matriz da Wikipédia em espanhol dá os dois jogos, match_CRI_LOR=2–0 e match_LOR_CRI=0–2: La Loretana 0-2 Sporting Cristal
 - decidido fora de campo — Universitario Sporting Cristal (s/d): finished 1-1 but awarded 0-2 (after
 
 ### 1997

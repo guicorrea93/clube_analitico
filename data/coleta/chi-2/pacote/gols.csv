@@ -235,7 +235,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0075,O'Higgins,Gálvez,29,,normal,RSSSF
 2002-0075,O'Higgins,Soto,65,,normal,RSSSF
 2002-0075,O'Higgins,Latorre,85,,normal,RSSSF
-2002-0076,Deportes Melipilla,Quintanilla 78-pen,,,normal,RSSSF
+2002-0076,Deportes Melipilla,Quintanilla,78,,penalti,RSSSF
 2002-0077,Universidad de Concepción,Figueroa,71,,normal,RSSSF
 2002-0078,Provincial Osorno,González,61,,penalti,RSSSF
 2002-0078,Provincial Osorno,González,81,,penalti,RSSSF
@@ -338,6 +338,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0111,Lota Schwager,Ferrada,83,,normal,RSSSF
 2002-0112,Provincial Osorno,Muñoz,27,,normal,RSSSF
 2002-0112,Provincial Osorno,Prambs,34,,normal,RSSSF
+2002-0115,Fernández Vial,Toledo,13,,normal,RSSSF
+2002-0115,Fernández Vial,Bolados,15,,normal,RSSSF
+2002-0115,Fernández Vial,Maureira,60,,normal,RSSSF
+2002-0115,Fernández Vial,Mena,71,,normal,RSSSF
+2002-0115,Deportes La Serena,Quiroz,19,,normal,RSSSF
 2002-0116,Deportes Ovalle,Baraona,54,,normal,RSSSF
 2002-0116,Deportes Ovalle,Armendáriz,68,,normal,RSSSF
 2002-0116,San Marcos de Arica,Neira,11,,normal,RSSSF
@@ -662,311 +667,311 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0224,Unión La Calera,Alam,15,,normal,RSSSF
 2002-0224,Deportes Ovalle,Gamboa,2,,normal,RSSSF
 2002-0224,Deportes Ovalle,Chacón,47,,normal,RSSSF
-2002-0227,Deportes Iquique,Núñez,18,,normal,RSSSF
-2002-0227,Deportes Iquique,Araya,20,,normal,RSSSF
-2002-0227,Deportes Iquique,Milla,50,,normal,RSSSF
-2002-0227,Deportes Iquique,Villalobos,66,,normal,RSSSF
-2002-0228,Fernández Vial,Toledo,20,,normal,RSSSF
-2002-0228,Fernández Vial,Sarabia,49,,normal,RSSSF
-2002-0229,Provincial Osorno,Muñoz,42,,penalti,RSSSF
-2002-0230,San Marcos de Arica,Jirón,42,,normal,RSSSF
-2002-0230,San Marcos de Arica,Jirón,53,,normal,RSSSF
-2002-0230,San Marcos de Arica,Neira,85,,normal,RSSSF
-2002-0231,O'Higgins,Medina,48,,normal,RSSSF
-2002-0231,O'Higgins,Medina,66,,normal,RSSSF
-2002-0231,O'Higgins,Miranda,55,,normal,RSSSF
-2002-0231,O'Higgins,Miranda,58,,normal,RSSSF
-2002-0231,San Marcos de Arica,Batalla,45,,normal,RSSSF
-2002-0232,Lota Schwager,Balbi,12,,normal,RSSSF
-2002-0232,Lota Schwager,Burgos,90,,normal,RSSSF
-2002-0232,Deportes Antofagasta,Salas,54,,normal,RSSSF
-2002-0233,Fernández Vial,Toledo,55,,normal,RSSSF
-2002-0233,Provincial Osorno,Barrientos,65,,penalti,RSSSF
-2002-0234,Magallanes,Rojas,5,,normal,RSSSF
-2002-0234,Magallanes,Bentos,97,,normal,RSSSF
-2002-0234,Deportes Iquique,Ardiman,66,,normal,RSSSF
-2002-0234,Deportes Iquique,Cubillos,78,,normal,RSSSF
-2002-0237,Deportes Iquique,Daza,89,,normal,RSSSF
-2002-0238,Provincial Osorno,Prambs,24,,normal,RSSSF
-2002-0238,Provincial Osorno,Prambs,70,,normal,RSSSF
-2002-0238,Provincial Osorno,Ita,86,,normal,RSSSF
-2002-0239,Fernández Vial,Zanatta,63,,normal,RSSSF
-2002-0239,Fernández Vial,Zanatta,78,,penalti,RSSSF
-2002-0239,Fernández Vial,Sarabia,83,,normal,RSSSF
-2002-0240,Magallanes,Rojas,25,,normal,RSSSF
-2002-0240,Deportes Antofagasta,Pastenes,31,,normal,RSSSF
-2002-0240,Deportes Antofagasta,Pastenes,66,,normal,RSSSF
-2002-0240,Deportes Antofagasta,Boada,91,,normal,RSSSF
-2002-0241,O'Higgins,Alarcón,12,,normal,RSSSF
-2002-0241,O'Higgins,Miranda,19,,normal,RSSSF
-2002-0241,O'Higgins,Rodríguez,41,,normal,RSSSF
-2002-0241,O'Higgins,González,92,,normal,RSSSF
-2002-0241,Lota Schwager,Burgos,45,,normal,RSSSF
-2002-0242,Deportes Iquique,Cubillos,17,,normal,RSSSF
-2002-0242,Deportes Iquique,Núñez,48,,normal,RSSSF
-2002-0242,Deportes Iquique,Milla,72,,normal,RSSSF
-2002-0243,San Marcos de Arica,Sandoval,40,,normal,RSSSF
-2002-0243,San Marcos de Arica,Neira,53,,normal,RSSSF
-2002-0243,San Marcos de Arica,Santibáñez,57,,normal,RSSSF
-2002-0243,Deportes Iquique,Araya,20,,normal,RSSSF
-2002-0243,Deportes Iquique,Núñez,72,,normal,RSSSF
-2002-0244,Lota Schwager,Monroy,75,,normal,RSSSF
-2002-0244,Magallanes,Tapia,92,,penalti,RSSSF
-2002-0245,Deportes Antofagasta,Pastenes,47,,normal,RSSSF
-2002-0245,Deportes Antofagasta,Pérez,78,,penalti,RSSSF
-2002-0245,Deportes Antofagasta,Torres,90,,normal,RSSSF
-2002-0246,Provincial Osorno,Herrera,87,,penalti,RSSSF
-2002-0246,O'Higgins,Gálvez,43,,normal,RSSSF
-2002-0246,O'Higgins,Miranda,92,,normal,RSSSF
-2002-0247,Magallanes,Núñez,68,,normal,RSSSF
-2002-0247,O'Higgins,Miranda,8,,normal,RSSSF
-2002-0247,O'Higgins,Medina,74,,normal,RSSSF
-2002-0248,San Marcos de Arica,Castro,40,,normal,RSSSF
-2002-0248,Provincial Osorno,González,11,,normal,RSSSF
-2002-0248,Provincial Osorno,Barrientos,75,,normal,RSSSF
-2002-0250,Fernández Vial,Zanatta,34,,normal,RSSSF
-2002-0250,Fernández Vial,Sarabia,88,,normal,RSSSF
-2002-0250,Lota Schwager,Burgos,4,,normal,RSSSF
-2002-0251,O'Higgins,Brizuela,45,,normal,RSSSF
-2002-0251,Fernández Vial,Zanatta,83,,normal,RSSSF
-2002-0252,Lota Schwager,Burgos,26,,normal,RSSSF
-2002-0252,Lota Schwager,Monroy,63,,normal,RSSSF
-2002-0252,Lota Schwager,Sepúlveda,85,,normal,RSSSF
-2002-0252,Deportes Iquique,Gómez,35,,normal,RSSSF
-2002-0252,Deportes Iquique,Daza,66,,normal,RSSSF
-2002-0254,Provincial Osorno,Cabeza,44,,normal,RSSSF
-2002-0254,Provincial Osorno,Herrera,53,,normal,RSSSF
-2002-0254,Provincial Osorno,Catalán,71,,normal,RSSSF
-2002-0254,Magallanes,Flores,91,,normal,RSSSF
-2002-0255,O'Higgins,Flores,50,,normal,RSSSF
-2002-0255,Deportes Iquique,Cubillos,59,,normal,RSSSF
-2002-0255,Deportes Iquique,Araya,74,,normal,RSSSF
-2002-0256,Fernández Vial,Basaure,39,,normal,RSSSF
-2002-0257,Lota Schwager,Dundo,16,,normal,RSSSF
-2002-0257,Lota Schwager,Dundo,20,,normal,RSSSF
-2002-0257,Lota Schwager,Burgos,27,,penalti,RSSSF
-2002-0257,San Marcos de Arica,Jirón 39pe,,,normal,RSSSF
-2002-0257,San Marcos de Arica,Castro,53,,normal,RSSSF
-2002-0258,Deportes Antofagasta,Pérez,23,,penalti,RSSSF
-2002-0259,O'Higgins,Gálvez,79,,normal,RSSSF
-2002-0260,Deportes Antofagasta,Reyes,30,,normal,RSSSF
-2002-0260,Deportes Antofagasta,Thompson,61,,normal,RSSSF
-2002-0260,Deportes Antofagasta,Pérez,74,,normal,RSSSF
-2002-0260,Deportes Antofagasta,Naveas,90,,normal,RSSSF
-2002-0260,Lota Schwager,Burgos,24,,normal,RSSSF
-2002-0261,Provincial Osorno,Orellana,2,,normal,RSSSF
-2002-0261,Provincial Osorno,Herrera,64,,normal,RSSSF
-2002-0261,Provincial Osorno,Hita,90,,penalti,RSSSF
-2002-0261,Fernández Vial,Salamanca,68,,normal,RSSSF
-2002-0262,Deportes Iquique,Araya,10,,penalti,RSSSF
-2002-0262,Deportes Iquique,Daza,47,,normal,RSSSF
-2002-0262,Magallanes,Bento,71,,normal,RSSSF
-2002-0262,Magallanes,Tapia,89,,normal,RSSSF
-2002-0263,Magallanes,Bascur,28,,normal,RSSSF
-2002-0263,Magallanes,Bentos,74,,normal,RSSSF
-2002-0264,Provincial Osorno,González,54,,normal,RSSSF
-2002-0265,Fernández Vial,Salamanca,28,,normal,RSSSF
-2002-0265,Fernández Vial,Salamanca,57,,normal,RSSSF
-2002-0265,Fernández Vial,Bolados,48,,normal,RSSSF
-2002-0265,Deportes Iquique,Araya,61,,normal,RSSSF
-2002-0265,Deportes Iquique,Villalobos,78,,normal,RSSSF
-2002-0267,San Marcos de Arica,Soto,19,,normal,RSSSF
-2002-0267,San Marcos de Arica,Jirón,73,,normal,RSSSF
-2002-0267,Fernández Vial,Salamanca,9,,normal,RSSSF
-2002-0267,Fernández Vial,Bolados,40,,normal,RSSSF
-2002-0268,Lota Schwager,Dundo,60,,normal,RSSSF
-2002-0268,O'Higgins,Latorre,30,,normal,RSSSF
-2002-0268,O'Higgins,Brizuela,55,,normal,RSSSF
-2002-0269,Provincial Osorno,Herrera,12,,normal,RSSSF
-2002-0269,Provincial Osorno,Herrera,16,,normal,RSSSF
-2002-0269,Provincial Osorno,Herrera,63,,normal,RSSSF
-2002-0269,Provincial Osorno,Orellana,32,,normal,RSSSF
-2002-0269,Provincial Osorno,González,36,,normal,RSSSF
-2002-0270,Deportes Antofagasta,Pastenes,45,,normal,RSSSF
-2002-0271,Magallanes,Bentos,16,,penalti,RSSSF
-2002-0271,Magallanes,Núñez,27,,normal,RSSSF
-2002-0271,Magallanes,Núñez,40,,penalti,RSSSF
-2002-0271,Lota Schwager,Araneda,54,,normal,RSSSF
-2002-0272,Deportes Iquique,Moya,20,,normal,RSSSF
-2002-0272,San Marcos de Arica,Neira,40,,normal,RSSSF
-2002-0273,O'Higgins,Camilo,82,,contra,RSSSF
-2002-0274,Fernández Vial,Carrasco,85,,normal,RSSSF
-2002-0274,Deportes Antofagasta,Molina,4,,normal,RSSSF
-2002-0275,Deportes Antofagasta,Mina,86,,normal,RSSSF
-2002-0276,Lota Schwager,Balbi,14,,normal,RSSSF
-2002-0276,Lota Schwager,Vásquez,16,,normal,RSSSF
-2002-0276,Lota Schwager,Ramos,73,,normal,RSSSF
-2002-0276,Lota Schwager,Contreras,90,,normal,RSSSF
-2002-0276,Fernández Vial,Carrasco,79,,normal,RSSSF
-2002-0277,Provincial Osorno,Donoso,7,,contra,RSSSF
-2002-0277,Provincial Osorno,González,29,,normal,RSSSF
-2002-0277,Provincial Osorno,Herrera,50,,normal,RSSSF
-2002-0277,San Marcos de Arica,Cabañas,27,,normal,RSSSF
-2002-0277,San Marcos de Arica,Cabañas,70,,normal,RSSSF
-2002-0277,San Marcos de Arica,Santibáñez,76,,normal,RSSSF
-2002-0278,O'Higgins,Latorre,23,,normal,RSSSF
-2002-0278,O'Higgins,Miranda,69,,normal,RSSSF
-2002-0278,O'Higgins,Camilo,89,,normal,RSSSF
-2002-0278,Magallanes,Vargas,76,,normal,RSSSF
-2002-0278,Magallanes,Tapia,86,,normal,RSSSF
-2002-0279,Fernández Vial,Lopez,79,,normal,RSSSF
-2002-0280,Deportes Iquique,Villalobos,65,,normal,RSSSF
-2002-0280,Deportes Iquique,Villalobos,76,,normal,RSSSF
-2002-0280,Lota Schwager,Albornoz,63,,normal,RSSSF
-2002-0280,Lota Schwager,Sáez,70,,normal,RSSSF
-2002-0280,Lota Schwager,Contreras,71,,normal,RSSSF
-2002-0281,San Marcos de Arica,Díaz,50,,normal,RSSSF
-2002-0281,Deportes Antofagasta,Muñoz,49,,normal,RSSSF
-2002-0281,Deportes Antofagasta,Torres,60,,normal,RSSSF
-2002-0281,Deportes Antofagasta,Reyes,78,,normal,RSSSF
-2002-0282,Provincial Osorno,Figueroa,22,,normal,RSSSF
-2002-0282,Provincial Osorno,Herrera,50,,normal,RSSSF
-2002-0282,Provincial Osorno,Muñoz,82,,normal,RSSSF
-2002-0282,Provincial Osorno,Orellana,90,,normal,RSSSF
-2002-0287,Naval de Talcahuano,García,54,,normal,RSSSF
-2002-0287,Naval de Talcahuano,Troncoso,78,,normal,RSSSF
-2002-0287,Deportes Antofagasta,Torres,2,,normal,RSSSF
-2002-0287,Deportes Antofagasta,Reyes,57,,normal,RSSSF
-2002-0288,Universidad de Concepción,Jara,77,,normal,RSSSF
-2002-0288,Universidad de Concepción,Segura,91,,normal,RSSSF
-2002-0288,Everton de Viña del Mar,Pereyra,20,,normal,RSSSF
-2002-0288,Everton de Viña del Mar,González,51,,normal,RSSSF
-2002-0289,Deportes Melipilla,Salinas,46,,normal,RSSSF
-2002-0289,Deportes Melipilla,Arenas,51,,normal,RSSSF
-2002-0289,Deportes Melipilla,Bustos,54,,normal,RSSSF
-2002-0289,Deportes Melipilla,Bustos,88,,normal,RSSSF
-2002-0289,Unión La Calera,Meza,39,,normal,RSSSF
-2002-0290,O'Higgins,Latorre,20,,normal,RSSSF
-2002-0290,O'Higgins,Alarcón,63,,normal,RSSSF
-2002-0290,Deportes Puerto Montt,Suárez,78,,normal,RSSSF
-2002-0290,Deportes Puerto Montt,Suárez,82,,normal,RSSSF
-2002-0291,Everton de Viña del Mar,Varas,45,,normal,RSSSF
-2002-0292,Deportes Antofagasta,Molina,89,,normal,RSSSF
-2002-0294,Deportes Puerto Montt,Suárez,10,,normal,RSSSF
-2002-0294,Deportes Puerto Montt,Oyarzún,75,,normal,RSSSF
-2002-0294,Deportes Melipilla,Miranda,61,,normal,RSSSF
-2002-0295,Naval de Talcahuano,Fernández,54,,normal,RSSSF
-2002-0295,Naval de Talcahuano,Troncoso,90,,normal,RSSSF
-2002-0295,Unión La Calera,Salinas,53,,normal,RSSSF
-2002-0296,Everton de Viña del Mar,Pericás,78,,normal,RSSSF
-2002-0297,O'Higgins,Medina,50,,normal,RSSSF
-2002-0297,O'Higgins,Miranda,60,,normal,RSSSF
-2002-0298,Universidad de Concepción,Yáñez,8,,normal,RSSSF
-2002-0298,Universidad de Concepción,Yáñez,75,,normal,RSSSF
-2002-0298,Universidad de Concepción,Castillo,40,,normal,RSSSF
-2002-0298,Deportes Puerto Montt,Paredes,56,,normal,RSSSF
-2002-0298,Deportes Puerto Montt,Flores,63,,normal,RSSSF
-2002-0299,Deportes Puerto Montt,Suárez,25,,normal,RSSSF
-2002-0299,Naval de Talcahuano,Troncoso,46,,normal,RSSSF
-2002-0299,Naval de Talcahuano,Rodríguez,51,,normal,RSSSF
-2002-0299,Naval de Talcahuano,Herrera,81,,contra,RSSSF
-2002-0300,Unión La Calera,Villanueva,17,,normal,RSSSF
-2002-0301,O'Higgins,Medina,41,,normal,RSSSF
-2002-0301,O'Higgins,Medina,79,,normal,RSSSF
-2002-0302,Deportes Antofagasta,Boada,19,,normal,RSSSF
-2002-0302,Deportes Melipilla,Reyes,90,,contra,RSSSF
-2002-0305,Universidad de Concepción,Yáñez,75,,normal,RSSSF
-2002-0305,Deportes Melipilla,Jiménez,48,,normal,RSSSF
-2002-0306,Unión La Calera,Estay,30,,normal,RSSSF
-2002-0306,Unión La Calera,Estay,64,,normal,RSSSF
-2002-0306,Deportes Antofagasta,Molina,4,,normal,RSSSF
-2002-0307,O'Higgins,Mori,68,,normal,RSSSF
-2002-0307,Everton de Viña del Mar,Pereyra,15,,normal,RSSSF
-2002-0308,Deportes Melipilla,Jimenez,5,,normal,RSSSF
-2002-0308,Deportes Melipilla,Arenas,33,,normal,RSSSF
-2002-0308,Deportes Melipilla,Puelle,67,,normal,RSSSF
-2002-0308,Deportes Melipilla,Bustos,70,,normal,RSSSF
-2002-0310,Deportes Puerto Montt,Flores,33,,normal,RSSSF
-2002-0310,Deportes Puerto Montt,Paredes,39,,normal,RSSSF
-2002-0310,Deportes Puerto Montt,Suarez,49,,normal,RSSSF
-2002-0310,Deportes Puerto Montt,Gutierrez,83,,normal,RSSSF
-2002-0310,Unión La Calera,Estay,55,,normal,RSSSF
-2002-0311,Everton de Viña del Mar,V. González,80,,normal,RSSSF
-2002-0311,Everton de Viña del Mar,D. González,83,,normal,RSSSF
-2002-0312,Universidad de Concepción,Viveros,67,,normal,RSSSF
-2002-0312,Universidad de Concepción,Marín,73,,penalti,RSSSF
-2002-0312,Naval de Talcahuano,Bascuñán,11,,penalti,RSSSF
-2002-0313,O'Higgins,Gálvez,90,,normal,RSSSF
-2002-0313,Unión La Calera,Pinto,69,,penalti,RSSSF
-2002-0314,Deportes Puerto Montt,Cisternas,2,,normal,RSSSF
-2002-0314,Deportes Puerto Montt,Paredes,64,,normal,RSSSF
-2002-0314,Deportes Antofagasta,Flores,74,,normal,RSSSF
-2002-0315,Everton de Viña del Mar,V. González,64,,normal,RSSSF
-2002-0315,Universidad de Concepción,Yáñez,26,,normal,RSSSF
-2002-0315,Universidad de Concepción,Yáñez,37,,normal,RSSSF
-2002-0315,Universidad de Concepción,Viveros,72,,normal,RSSSF
-2002-0317,Deportes Puerto Montt,Rojas,42,,normal,RSSSF
-2002-0317,Deportes Puerto Montt,Cisternas,69,,normal,RSSSF
-2002-0317,O'Higgins,Brizuela,57,,normal,RSSSF
-2002-0318,Deportes Antofagasta,Molina,79,,normal,RSSSF
-2002-0318,Deportes Antofagasta,Molina,80,,normal,RSSSF
-2002-0318,Deportes Antofagasta,David Reyes,89,,normal,RSSSF
-2002-0318,Deportes Antofagasta,Díaz,94,,normal,RSSSF
-2002-0318,Naval de Talcahuano,Troncoso,69,,normal,RSSSF
-2002-0318,Naval de Talcahuano,Escalona,84,,normal,RSSSF
-2002-0319,Universidad de Concepción,Marín,25,,normal,RSSSF
-2002-0319,Universidad de Concepción,Valdés,37,,normal,RSSSF
-2002-0319,Universidad de Concepción,Valdés,44,,normal,RSSSF
-2002-0320,O'Higgins,Latorre,3,,normal,RSSSF
-2002-0320,O'Higgins,Mori,4,,normal,RSSSF
-2002-0320,O'Higgins,Saavedra,23,,normal,RSSSF
-2002-0320,Deportes Antofagasta,Navea,72,,normal,RSSSF
-2002-0322,Naval de Talcahuano,Troncoso,20,,normal,RSSSF
-2002-0322,Naval de Talcahuano,Rodríguez,50,,normal,RSSSF
-2002-0322,Everton de Viña del Mar,V. González,6,,normal,RSSSF
-2002-0323,Deportes Puerto Montt,Cisternas,10,,normal,RSSSF
-2002-0323,Deportes Puerto Montt,Suárez,72,,normal,RSSSF
-2002-0323,Universidad de Concepción,Olivares,3,,normal,RSSSF
-2002-0324,O'Higgins,Flores,23,,normal,RSSSF
-2002-0324,Deportes Melipilla,Salinas,10,,normal,RSSSF
-2002-0324,Deportes Melipilla,Arenas,43,,normal,RSSSF
-2002-0324,Deportes Melipilla,Fernández,65,,normal,RSSSF
-2002-0325,Unión La Calera,Pinto,7,,normal,RSSSF
-2002-0325,Unión La Calera,Estay,67,,normal,RSSSF
-2002-0325,Naval de Talcahuano,García,57,,normal,RSSSF
-2002-0326,Deportes Antofagasta,Molina,5,,normal,RSSSF
-2002-0326,Everton de Viña del Mar,Muena,42,,penalti,RSSSF
-2002-0326,Everton de Viña del Mar,V. González,55,,normal,RSSSF
-2002-0326,Everton de Viña del Mar,V. González,87,,normal,RSSSF
-2002-0327,Everton de Viña del Mar,Pereyra,24,,normal,RSSSF
-2002-0327,Everton de Viña del Mar,Pereyra,64,,normal,RSSSF
-2002-0327,Everton de Viña del Mar,Rozas,44,,normal,RSSSF
-2002-0327,Everton de Viña del Mar,Estrada,56,,normal,RSSSF
-2002-0327,Everton de Viña del Mar,V. González,85,,normal,RSSSF
-2002-0327,Unión La Calera,Estay,90,,normal,RSSSF
-2002-0328,Deportes Melipilla,Fernández,45,,normal,RSSSF
-2002-0328,Deportes Melipilla,Fernández,69,,normal,RSSSF
-2002-0328,Deportes Antofagasta,Mina,7,,normal,RSSSF
-2002-0329,Naval de Talcahuano,Troncoso,30,,normal,RSSSF
-2002-0329,Deportes Puerto Montt,Malbran,20,,normal,RSSSF
-2002-0329,Deportes Puerto Montt,Cisternas,37,,normal,RSSSF
-2002-0330,Universidad de Concepción,Figueroa,90,,normal,RSSSF
-2002-0331,Deportes Melipilla,Romero,52,,normal,RSSSF
-2002-0331,Deportes Melipilla,Fernández,68,,normal,RSSSF
-2002-0331,Deportes Melipilla,Arenas,76,,normal,RSSSF
-2002-0331,Deportes Melipilla,Arenas,90,,normal,RSSSF
-2002-0331,Universidad de Concepción,Rosales,34,,normal,RSSSF
-2002-0331,Universidad de Concepción,Rosales,86,,normal,RSSSF
-2002-0331,Universidad de Concepción,Viveros,55,,normal,RSSSF
-2002-0332,O'Higgins,Flores,15,,penalti,RSSSF
-2002-0332,O'Higgins,Saavedra,77,,normal,RSSSF
-2002-0332,Naval de Talcahuano,Bascuñán,21,,normal,RSSSF
-2002-0333,Deportes Puerto Montt,Suárez,59,,normal,RSSSF
-2002-0333,Deportes Puerto Montt,Naif,80,,normal,RSSSF
-2002-0334,Deportes Antofagasta,Torres,11,,normal,RSSSF
-2002-0334,Deportes Antofagasta,Molina,44,,normal,RSSSF
-2002-0334,Deportes Antofagasta,Mina,62,,normal,RSSSF
-2002-0334,Unión La Calera,Valdiva,55,,normal,RSSSF
-2002-0335,Unión La Calera,Villanueva,6,,normal,RSSSF
-2002-0335,Unión La Calera,Estay,8,,normal,RSSSF
-2002-0335,Deportes Puerto Montt,Naif,49,,normal,RSSSF
-2002-0335,Deportes Puerto Montt,Naif,64,,normal,RSSSF
-2002-0335,Deportes Puerto Montt,Suárez,79,,normal,RSSSF
-2002-0338,Everton de Viña del Mar,Gonzalez,34,,normal,RSSSF
-2002-0338,Everton de Viña del Mar,Campos,76,,normal,RSSSF
-2002-0338,O'Higgins,Gayoso,3,,normal,RSSSF
-2002-0338,O'Higgins,Latorre,32,,normal,RSSSF
-2002-0338,O'Higgins,Latorre,51,,normal,RSSSF
+2002-0226,Deportes Iquique,Núñez,18,,normal,RSSSF
+2002-0226,Deportes Iquique,Araya,20,,normal,RSSSF
+2002-0226,Deportes Iquique,Milla,50,,normal,RSSSF
+2002-0226,Deportes Iquique,Villalobos,66,,normal,RSSSF
+2002-0227,Fernández Vial,Toledo,20,,normal,RSSSF
+2002-0227,Fernández Vial,Sarabia,49,,normal,RSSSF
+2002-0228,Provincial Osorno,Muñoz,42,,penalti,RSSSF
+2002-0229,San Marcos de Arica,Jirón,42,,normal,RSSSF
+2002-0229,San Marcos de Arica,Jirón,53,,normal,RSSSF
+2002-0229,San Marcos de Arica,Neira,85,,normal,RSSSF
+2002-0230,O'Higgins,Medina,48,,normal,RSSSF
+2002-0230,O'Higgins,Medina,66,,normal,RSSSF
+2002-0230,O'Higgins,Miranda,55,,normal,RSSSF
+2002-0230,O'Higgins,Miranda,58,,normal,RSSSF
+2002-0230,San Marcos de Arica,Batalla,45,,normal,RSSSF
+2002-0231,Lota Schwager,Balbi,12,,normal,RSSSF
+2002-0231,Lota Schwager,Burgos,90,,normal,RSSSF
+2002-0231,Deportes Antofagasta,Salas,54,,normal,RSSSF
+2002-0232,Fernández Vial,Toledo,55,,normal,RSSSF
+2002-0232,Provincial Osorno,Barrientos,65,,penalti,RSSSF
+2002-0233,Magallanes,Rojas,5,,normal,RSSSF
+2002-0233,Magallanes,Bentos,97,,normal,RSSSF
+2002-0233,Deportes Iquique,Ardiman,66,,normal,RSSSF
+2002-0233,Deportes Iquique,Cubillos,78,,normal,RSSSF
+2002-0236,Deportes Iquique,Daza,89,,normal,RSSSF
+2002-0237,Provincial Osorno,Prambs,24,,normal,RSSSF
+2002-0237,Provincial Osorno,Prambs,70,,normal,RSSSF
+2002-0237,Provincial Osorno,Ita,86,,normal,RSSSF
+2002-0238,Fernández Vial,Zanatta,63,,normal,RSSSF
+2002-0238,Fernández Vial,Zanatta,78,,penalti,RSSSF
+2002-0238,Fernández Vial,Sarabia,83,,normal,RSSSF
+2002-0239,Magallanes,Rojas,25,,normal,RSSSF
+2002-0239,Deportes Antofagasta,Pastenes,31,,normal,RSSSF
+2002-0239,Deportes Antofagasta,Pastenes,66,,normal,RSSSF
+2002-0239,Deportes Antofagasta,Boada,91,,normal,RSSSF
+2002-0240,O'Higgins,Alarcón,12,,normal,RSSSF
+2002-0240,O'Higgins,Miranda,19,,normal,RSSSF
+2002-0240,O'Higgins,Rodríguez,41,,normal,RSSSF
+2002-0240,O'Higgins,González,92,,normal,RSSSF
+2002-0240,Lota Schwager,Burgos,45,,normal,RSSSF
+2002-0241,Deportes Iquique,Cubillos,17,,normal,RSSSF
+2002-0241,Deportes Iquique,Núñez,48,,normal,RSSSF
+2002-0241,Deportes Iquique,Milla,72,,normal,RSSSF
+2002-0242,San Marcos de Arica,Sandoval,40,,normal,RSSSF
+2002-0242,San Marcos de Arica,Neira,53,,normal,RSSSF
+2002-0242,San Marcos de Arica,Santibáñez,57,,normal,RSSSF
+2002-0242,Deportes Iquique,Araya,20,,normal,RSSSF
+2002-0242,Deportes Iquique,Núñez,72,,normal,RSSSF
+2002-0243,Lota Schwager,Monroy,75,,normal,RSSSF
+2002-0243,Magallanes,Tapia,92,,penalti,RSSSF
+2002-0244,Deportes Antofagasta,Pastenes,47,,normal,RSSSF
+2002-0244,Deportes Antofagasta,Pérez,78,,penalti,RSSSF
+2002-0244,Deportes Antofagasta,Torres,90,,normal,RSSSF
+2002-0245,Provincial Osorno,Herrera,87,,penalti,RSSSF
+2002-0245,O'Higgins,Gálvez,43,,normal,RSSSF
+2002-0245,O'Higgins,Miranda,92,,normal,RSSSF
+2002-0246,Magallanes,Núñez,68,,normal,RSSSF
+2002-0246,O'Higgins,Miranda,8,,normal,RSSSF
+2002-0246,O'Higgins,Medina,74,,normal,RSSSF
+2002-0247,San Marcos de Arica,Castro,40,,normal,RSSSF
+2002-0247,Provincial Osorno,González,11,,normal,RSSSF
+2002-0247,Provincial Osorno,Barrientos,75,,normal,RSSSF
+2002-0249,Fernández Vial,Zanatta,34,,normal,RSSSF
+2002-0249,Fernández Vial,Sarabia,88,,normal,RSSSF
+2002-0249,Lota Schwager,Burgos,4,,normal,RSSSF
+2002-0250,O'Higgins,Brizuela,45,,normal,RSSSF
+2002-0250,Fernández Vial,Zanatta,83,,normal,RSSSF
+2002-0251,Lota Schwager,Burgos,26,,normal,RSSSF
+2002-0251,Lota Schwager,Monroy,63,,normal,RSSSF
+2002-0251,Lota Schwager,Sepúlveda,85,,normal,RSSSF
+2002-0251,Deportes Iquique,Gómez,35,,normal,RSSSF
+2002-0251,Deportes Iquique,Daza,66,,normal,RSSSF
+2002-0253,Provincial Osorno,Cabeza,44,,normal,RSSSF
+2002-0253,Provincial Osorno,Herrera,53,,normal,RSSSF
+2002-0253,Provincial Osorno,Catalán,71,,normal,RSSSF
+2002-0253,Magallanes,Flores,91,,normal,RSSSF
+2002-0254,O'Higgins,Flores,50,,normal,RSSSF
+2002-0254,Deportes Iquique,Cubillos,59,,normal,RSSSF
+2002-0254,Deportes Iquique,Araya,74,,normal,RSSSF
+2002-0255,Fernández Vial,Basaure,39,,normal,RSSSF
+2002-0256,Lota Schwager,Dundo,16,,normal,RSSSF
+2002-0256,Lota Schwager,Dundo,20,,normal,RSSSF
+2002-0256,Lota Schwager,Burgos,27,,penalti,RSSSF
+2002-0256,San Marcos de Arica,Jirón,39,,penalti,RSSSF
+2002-0256,San Marcos de Arica,Castro,53,,normal,RSSSF
+2002-0257,Deportes Antofagasta,Pérez,23,,penalti,RSSSF
+2002-0258,O'Higgins,Gálvez,79,,normal,RSSSF
+2002-0259,Deportes Antofagasta,Reyes,30,,normal,RSSSF
+2002-0259,Deportes Antofagasta,Thompson,61,,normal,RSSSF
+2002-0259,Deportes Antofagasta,Pérez,74,,normal,RSSSF
+2002-0259,Deportes Antofagasta,Naveas,90,,normal,RSSSF
+2002-0259,Lota Schwager,Burgos,24,,normal,RSSSF
+2002-0260,Provincial Osorno,Orellana,2,,normal,RSSSF
+2002-0260,Provincial Osorno,Herrera,64,,normal,RSSSF
+2002-0260,Provincial Osorno,Hita,90,,penalti,RSSSF
+2002-0260,Fernández Vial,Salamanca,68,,normal,RSSSF
+2002-0261,Deportes Iquique,Araya,10,,penalti,RSSSF
+2002-0261,Deportes Iquique,Daza,47,,normal,RSSSF
+2002-0261,Magallanes,Bento,71,,normal,RSSSF
+2002-0261,Magallanes,Tapia,89,,normal,RSSSF
+2002-0262,Magallanes,Bascur,28,,normal,RSSSF
+2002-0262,Magallanes,Bentos,74,,normal,RSSSF
+2002-0263,Provincial Osorno,González,54,,normal,RSSSF
+2002-0264,Fernández Vial,Salamanca,28,,normal,RSSSF
+2002-0264,Fernández Vial,Salamanca,57,,normal,RSSSF
+2002-0264,Fernández Vial,Bolados,48,,normal,RSSSF
+2002-0264,Deportes Iquique,Araya,61,,normal,RSSSF
+2002-0264,Deportes Iquique,Villalobos,78,,normal,RSSSF
+2002-0266,San Marcos de Arica,Soto,19,,normal,RSSSF
+2002-0266,San Marcos de Arica,Jirón,73,,normal,RSSSF
+2002-0266,Fernández Vial,Salamanca,9,,normal,RSSSF
+2002-0266,Fernández Vial,Bolados,40,,normal,RSSSF
+2002-0267,Lota Schwager,Dundo,60,,normal,RSSSF
+2002-0267,O'Higgins,Latorre,30,,normal,RSSSF
+2002-0267,O'Higgins,Brizuela,55,,normal,RSSSF
+2002-0268,Provincial Osorno,Herrera,12,,normal,RSSSF
+2002-0268,Provincial Osorno,Herrera,16,,normal,RSSSF
+2002-0268,Provincial Osorno,Herrera,63,,normal,RSSSF
+2002-0268,Provincial Osorno,Orellana,32,,normal,RSSSF
+2002-0268,Provincial Osorno,González,36,,normal,RSSSF
+2002-0269,Deportes Antofagasta,Pastenes,45,,normal,RSSSF
+2002-0270,Magallanes,Bentos,16,,penalti,RSSSF
+2002-0270,Magallanes,Núñez,27,,normal,RSSSF
+2002-0270,Magallanes,Núñez,40,,penalti,RSSSF
+2002-0270,Lota Schwager,Araneda,54,,normal,RSSSF
+2002-0271,Deportes Iquique,Moya,20,,normal,RSSSF
+2002-0271,San Marcos de Arica,Neira,40,,normal,RSSSF
+2002-0272,O'Higgins,Camilo,82,,contra,RSSSF
+2002-0273,Fernández Vial,Carrasco,85,,normal,RSSSF
+2002-0273,Deportes Antofagasta,Molina,4,,normal,RSSSF
+2002-0274,Deportes Antofagasta,Mina,86,,normal,RSSSF
+2002-0275,Lota Schwager,Balbi,14,,normal,RSSSF
+2002-0275,Lota Schwager,Vásquez,16,,normal,RSSSF
+2002-0275,Lota Schwager,Ramos,73,,normal,RSSSF
+2002-0275,Lota Schwager,Contreras,90,,normal,RSSSF
+2002-0275,Fernández Vial,Carrasco,79,,normal,RSSSF
+2002-0276,Provincial Osorno,Donoso,7,,contra,RSSSF
+2002-0276,Provincial Osorno,González,29,,normal,RSSSF
+2002-0276,Provincial Osorno,Herrera,50,,normal,RSSSF
+2002-0276,San Marcos de Arica,Cabañas,27,,normal,RSSSF
+2002-0276,San Marcos de Arica,Cabañas,70,,normal,RSSSF
+2002-0276,San Marcos de Arica,Santibáñez,76,,normal,RSSSF
+2002-0277,O'Higgins,Latorre,23,,normal,RSSSF
+2002-0277,O'Higgins,Miranda,69,,normal,RSSSF
+2002-0277,O'Higgins,Camilo,89,,normal,RSSSF
+2002-0277,Magallanes,Vargas,76,,normal,RSSSF
+2002-0277,Magallanes,Tapia,86,,normal,RSSSF
+2002-0278,Fernández Vial,Lopez,79,,normal,RSSSF
+2002-0279,Deportes Iquique,Villalobos,65,,normal,RSSSF
+2002-0279,Deportes Iquique,Villalobos,76,,normal,RSSSF
+2002-0279,Lota Schwager,Albornoz,63,,normal,RSSSF
+2002-0279,Lota Schwager,Sáez,70,,normal,RSSSF
+2002-0279,Lota Schwager,Contreras,71,,normal,RSSSF
+2002-0280,San Marcos de Arica,Díaz,50,,normal,RSSSF
+2002-0280,Deportes Antofagasta,Muñoz,49,,normal,RSSSF
+2002-0280,Deportes Antofagasta,Torres,60,,normal,RSSSF
+2002-0280,Deportes Antofagasta,Reyes,78,,normal,RSSSF
+2002-0281,Provincial Osorno,Figueroa,22,,normal,RSSSF
+2002-0281,Provincial Osorno,Herrera,50,,normal,RSSSF
+2002-0281,Provincial Osorno,Muñoz,82,,normal,RSSSF
+2002-0281,Provincial Osorno,Orellana,90,,normal,RSSSF
+2002-0286,Naval de Talcahuano,García,54,,normal,RSSSF
+2002-0286,Naval de Talcahuano,Troncoso,78,,normal,RSSSF
+2002-0286,Deportes Antofagasta,Torres,2,,normal,RSSSF
+2002-0286,Deportes Antofagasta,Reyes,57,,normal,RSSSF
+2002-0287,Universidad de Concepción,Jara,77,,normal,RSSSF
+2002-0287,Universidad de Concepción,Segura,91,,normal,RSSSF
+2002-0287,Everton de Viña del Mar,Pereyra,20,,normal,RSSSF
+2002-0287,Everton de Viña del Mar,González,51,,normal,RSSSF
+2002-0288,Deportes Melipilla,Salinas,46,,normal,RSSSF
+2002-0288,Deportes Melipilla,Arenas,51,,normal,RSSSF
+2002-0288,Deportes Melipilla,Bustos,54,,normal,RSSSF
+2002-0288,Deportes Melipilla,Bustos,88,,normal,RSSSF
+2002-0288,Unión La Calera,Meza,39,,normal,RSSSF
+2002-0289,O'Higgins,Latorre,20,,normal,RSSSF
+2002-0289,O'Higgins,Alarcón,63,,normal,RSSSF
+2002-0289,Deportes Puerto Montt,Suárez,78,,normal,RSSSF
+2002-0289,Deportes Puerto Montt,Suárez,82,,normal,RSSSF
+2002-0290,Everton de Viña del Mar,Varas,45,,normal,RSSSF
+2002-0291,Deportes Antofagasta,Molina,89,,normal,RSSSF
+2002-0293,Deportes Puerto Montt,Suárez,10,,normal,RSSSF
+2002-0293,Deportes Puerto Montt,Oyarzún,75,,normal,RSSSF
+2002-0293,Deportes Melipilla,Miranda,61,,normal,RSSSF
+2002-0294,Naval de Talcahuano,Fernández,54,,normal,RSSSF
+2002-0294,Naval de Talcahuano,Troncoso,90,,normal,RSSSF
+2002-0294,Unión La Calera,Salinas,53,,normal,RSSSF
+2002-0295,Everton de Viña del Mar,Pericás,78,,normal,RSSSF
+2002-0296,O'Higgins,Medina,50,,normal,RSSSF
+2002-0296,O'Higgins,Miranda,60,,normal,RSSSF
+2002-0297,Universidad de Concepción,Yáñez,8,,normal,RSSSF
+2002-0297,Universidad de Concepción,Yáñez,75,,normal,RSSSF
+2002-0297,Universidad de Concepción,Castillo,40,,normal,RSSSF
+2002-0297,Deportes Puerto Montt,Paredes,56,,normal,RSSSF
+2002-0297,Deportes Puerto Montt,Flores,63,,normal,RSSSF
+2002-0298,Deportes Puerto Montt,Suárez,25,,normal,RSSSF
+2002-0298,Naval de Talcahuano,Troncoso,46,,normal,RSSSF
+2002-0298,Naval de Talcahuano,Rodríguez,51,,normal,RSSSF
+2002-0298,Naval de Talcahuano,Herrera,81,,contra,RSSSF
+2002-0299,Unión La Calera,Villanueva,17,,normal,RSSSF
+2002-0300,O'Higgins,Medina,41,,normal,RSSSF
+2002-0300,O'Higgins,Medina,79,,normal,RSSSF
+2002-0301,Deportes Antofagasta,Boada,19,,normal,RSSSF
+2002-0301,Deportes Melipilla,Reyes,90,,contra,RSSSF
+2002-0304,Universidad de Concepción,Yáñez,75,,normal,RSSSF
+2002-0304,Deportes Melipilla,Jiménez,48,,normal,RSSSF
+2002-0305,Unión La Calera,Estay,30,,normal,RSSSF
+2002-0305,Unión La Calera,Estay,64,,normal,RSSSF
+2002-0305,Deportes Antofagasta,Molina,4,,normal,RSSSF
+2002-0306,O'Higgins,Mori,68,,normal,RSSSF
+2002-0306,Everton de Viña del Mar,Pereyra,15,,normal,RSSSF
+2002-0307,Deportes Melipilla,Jimenez,5,,normal,RSSSF
+2002-0307,Deportes Melipilla,Arenas,33,,normal,RSSSF
+2002-0307,Deportes Melipilla,Puelle,67,,normal,RSSSF
+2002-0307,Deportes Melipilla,Bustos,70,,normal,RSSSF
+2002-0309,Deportes Puerto Montt,Flores,33,,normal,RSSSF
+2002-0309,Deportes Puerto Montt,Paredes,39,,normal,RSSSF
+2002-0309,Deportes Puerto Montt,Suarez,49,,normal,RSSSF
+2002-0309,Deportes Puerto Montt,Gutierrez,83,,normal,RSSSF
+2002-0309,Unión La Calera,Estay,55,,normal,RSSSF
+2002-0310,Everton de Viña del Mar,V. González,80,,normal,RSSSF
+2002-0310,Everton de Viña del Mar,D. González,83,,normal,RSSSF
+2002-0311,Universidad de Concepción,Viveros,67,,normal,RSSSF
+2002-0311,Universidad de Concepción,Marín,73,,penalti,RSSSF
+2002-0311,Naval de Talcahuano,Bascuñán,11,,penalti,RSSSF
+2002-0312,O'Higgins,Gálvez,90,,normal,RSSSF
+2002-0312,Unión La Calera,Pinto,69,,penalti,RSSSF
+2002-0313,Deportes Puerto Montt,Cisternas,2,,normal,RSSSF
+2002-0313,Deportes Puerto Montt,Paredes,64,,normal,RSSSF
+2002-0313,Deportes Antofagasta,Flores,74,,normal,RSSSF
+2002-0314,Everton de Viña del Mar,V. González,64,,normal,RSSSF
+2002-0314,Universidad de Concepción,Yáñez,26,,normal,RSSSF
+2002-0314,Universidad de Concepción,Yáñez,37,,normal,RSSSF
+2002-0314,Universidad de Concepción,Viveros,72,,normal,RSSSF
+2002-0316,Deportes Puerto Montt,Rojas,42,,normal,RSSSF
+2002-0316,Deportes Puerto Montt,Cisternas,69,,normal,RSSSF
+2002-0316,O'Higgins,Brizuela,57,,normal,RSSSF
+2002-0317,Deportes Antofagasta,Molina,79,,normal,RSSSF
+2002-0317,Deportes Antofagasta,Molina,80,,normal,RSSSF
+2002-0317,Deportes Antofagasta,David Reyes,89,,normal,RSSSF
+2002-0317,Deportes Antofagasta,Díaz,94,,normal,RSSSF
+2002-0317,Naval de Talcahuano,Troncoso,69,,normal,RSSSF
+2002-0317,Naval de Talcahuano,Escalona,84,,normal,RSSSF
+2002-0318,Universidad de Concepción,Marín,25,,normal,RSSSF
+2002-0318,Universidad de Concepción,Valdés,37,,normal,RSSSF
+2002-0318,Universidad de Concepción,Valdés,44,,normal,RSSSF
+2002-0319,O'Higgins,Latorre,3,,normal,RSSSF
+2002-0319,O'Higgins,Mori,4,,normal,RSSSF
+2002-0319,O'Higgins,Saavedra,23,,normal,RSSSF
+2002-0319,Deportes Antofagasta,Navea,72,,normal,RSSSF
+2002-0321,Naval de Talcahuano,Troncoso,20,,normal,RSSSF
+2002-0321,Naval de Talcahuano,Rodríguez,50,,normal,RSSSF
+2002-0321,Everton de Viña del Mar,V. González,6,,normal,RSSSF
+2002-0322,Deportes Puerto Montt,Cisternas,10,,normal,RSSSF
+2002-0322,Deportes Puerto Montt,Suárez,72,,normal,RSSSF
+2002-0322,Universidad de Concepción,Olivares,3,,normal,RSSSF
+2002-0323,O'Higgins,Flores,23,,normal,RSSSF
+2002-0323,Deportes Melipilla,Salinas,10,,normal,RSSSF
+2002-0323,Deportes Melipilla,Arenas,43,,normal,RSSSF
+2002-0323,Deportes Melipilla,Fernández,65,,normal,RSSSF
+2002-0324,Unión La Calera,Pinto,7,,normal,RSSSF
+2002-0324,Unión La Calera,Estay,67,,normal,RSSSF
+2002-0324,Naval de Talcahuano,García,57,,normal,RSSSF
+2002-0325,Deportes Antofagasta,Molina,5,,normal,RSSSF
+2002-0325,Everton de Viña del Mar,Muena,42,,penalti,RSSSF
+2002-0325,Everton de Viña del Mar,V. González,55,,normal,RSSSF
+2002-0325,Everton de Viña del Mar,V. González,87,,normal,RSSSF
+2002-0326,Everton de Viña del Mar,Pereyra,24,,normal,RSSSF
+2002-0326,Everton de Viña del Mar,Pereyra,64,,normal,RSSSF
+2002-0326,Everton de Viña del Mar,Rozas,44,,normal,RSSSF
+2002-0326,Everton de Viña del Mar,Estrada,56,,normal,RSSSF
+2002-0326,Everton de Viña del Mar,V. González,85,,normal,RSSSF
+2002-0326,Unión La Calera,Estay,90,,normal,RSSSF
+2002-0327,Deportes Melipilla,Fernández,45,,normal,RSSSF
+2002-0327,Deportes Melipilla,Fernández,69,,normal,RSSSF
+2002-0327,Deportes Antofagasta,Mina,7,,normal,RSSSF
+2002-0328,Naval de Talcahuano,Troncoso,30,,normal,RSSSF
+2002-0328,Deportes Puerto Montt,Malbran,20,,normal,RSSSF
+2002-0328,Deportes Puerto Montt,Cisternas,37,,normal,RSSSF
+2002-0329,Universidad de Concepción,Figueroa,90,,normal,RSSSF
+2002-0330,Deportes Melipilla,Romero,52,,normal,RSSSF
+2002-0330,Deportes Melipilla,Fernández,68,,normal,RSSSF
+2002-0330,Deportes Melipilla,Arenas,76,,normal,RSSSF
+2002-0330,Deportes Melipilla,Arenas,90,,normal,RSSSF
+2002-0330,Universidad de Concepción,Rosales,34,,normal,RSSSF
+2002-0330,Universidad de Concepción,Rosales,86,,normal,RSSSF
+2002-0330,Universidad de Concepción,Viveros,55,,normal,RSSSF
+2002-0331,O'Higgins,Flores,15,,penalti,RSSSF
+2002-0331,O'Higgins,Saavedra,77,,normal,RSSSF
+2002-0331,Naval de Talcahuano,Bascuñán,21,,normal,RSSSF
+2002-0332,Deportes Puerto Montt,Suárez,59,,normal,RSSSF
+2002-0332,Deportes Puerto Montt,Naif,80,,normal,RSSSF
+2002-0333,Deportes Antofagasta,Torres,11,,normal,RSSSF
+2002-0333,Deportes Antofagasta,Molina,44,,normal,RSSSF
+2002-0333,Deportes Antofagasta,Mina,62,,normal,RSSSF
+2002-0333,Unión La Calera,Valdiva,55,,normal,RSSSF
+2002-0334,Unión La Calera,Villanueva,6,,normal,RSSSF
+2002-0334,Unión La Calera,Estay,8,,normal,RSSSF
+2002-0334,Deportes Puerto Montt,Naif,49,,normal,RSSSF
+2002-0334,Deportes Puerto Montt,Naif,64,,normal,RSSSF
+2002-0334,Deportes Puerto Montt,Suárez,79,,normal,RSSSF
+2002-0337,Everton de Viña del Mar,Gonzalez,34,,normal,RSSSF
+2002-0337,Everton de Viña del Mar,Campos,76,,normal,RSSSF
+2002-0337,O'Higgins,Gayoso,3,,normal,RSSSF
+2002-0337,O'Higgins,Latorre,32,,normal,RSSSF
+2002-0337,O'Higgins,Latorre,51,,normal,RSSSF
 2003-0001,Deportes Antofagasta,Eduardo Cusó,84,,normal,RSSSF
 2003-0002,Deportes Copiapó,Martín Díaz,24,,normal,RSSSF
 2003-0002,Deportes Copiapó,Juan José Ossandón,34,,normal,RSSSF
@@ -1604,7 +1609,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0228,Provincial Osorno,Ricardo Gómez,42,,normal,RSSSF
 2003-0228,Provincial Osorno,Jorge Schwager,85,,penalti,RSSSF
 2003-0229,Deportes Antofagasta,Cristián Molina,43,,normal,RSSSF
-2003-0229,Deportes Antofagasta,Sergio Núñez 53] result stood,,,normal,RSSSF
+2003-0229,Deportes Antofagasta,Sergio Núñez,53,,normal,RSSSF
 2003-0231,Lota Schwager,Cristián Valdés,22,,normal,RSSSF
 2003-0231,Lota Schwager,Andrés Vásquez,29,,normal,RSSSF
 2003-0231,Unión La Calera,Néstor Zanatta,32,,normal,RSSSF
@@ -2629,7 +2634,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0039,Santiago Morning,Aldo Mariano,86,,normal,RSSSF
 2005-0041,O'Higgins,Alex Donoso,25,,normal,RSSSF
 2005-0041,O'Higgins,Mario Núñez,70,,normal,RSSSF
-2005-0041,San Luis de Quillota,David Bascuñant 82pe,,,normal,RSSSF
+2005-0041,San Luis de Quillota,David Bascuñant,82,,penalti,RSSSF
 2005-0042,Magallanes,José Rojas,12,,contra,RSSSF
 2005-0042,Unión La Calera,Edson Monsalve,90,1,penalti,RSSSF
 2005-0043,Lota Schwager,Aland Rivera,13,,penalti,RSSSF
@@ -2724,7 +2729,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0074,Santiago Morning,Mauricio Pozo,87,,normal,RSSSF
 2005-0075,Naval de Talcahuano,Paulo Rosales,15,,normal,RSSSF
 2005-0075,Naval de Talcahuano,César Burgos,60,,normal,RSSSF
-2005-0075,Fernández Vial,Leonardo Bascur 33)9,,,normal,RSSSF
+2005-0075,Fernández Vial,Leonardo Bascur,,,normal,RSSSF
 2005-0076,Deportes Antofagasta,Julio Martínez,90,2,normal,RSSSF
 2005-0077,Unión La Calera,René Montecinos,48,,normal,RSSSF
 2005-0077,San Marcos de Arica,Raúl Quiroz,6,,normal,RSSSF
@@ -2808,7 +2813,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0110,Unión La Calera,Fernando González,23,,penalti,RSSSF
 2005-0111,San Luis de Quillota,Patricio Pérez,9,,normal,RSSSF
 2005-0111,Lota Schwager,Roberto Silva,67,,penalti,RSSSF
-2005-0111,Lota Schwager,Cristián Vera 90] stood,,,normal,RSSSF
+2005-0111,Lota Schwager,Cristián Vera,90,,normal,RSSSF
 2005-0112,Deportes Antofagasta,Patricio Acevedo,7,,penalti,RSSSF
 2005-0112,Provincial Osorno,Eduardo Díaz,60,,normal,RSSSF
 2005-0113,Deportes Ovalle,Carlos Pérez,24,,normal,RSSSF
@@ -3219,7 +3224,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0043,Lota Schwager,Patricio Morales,71,,normal,RSSSF
 2006-0044,Unión La Calera,Francisco Cubillos,90,2,normal,RSSSF
 2006-0046,San Luis de Quillota,Eduardo Sepulveda,65,,normal,RSSSF
-2006-0046,Deportes Melipilla,Héctor Pericás 26,,,normal,RSSSF
+2006-0046,Deportes Melipilla,Héctor Pericás,26,,normal,RSSSF
 2006-0047,Deportes Copiapó,Francisco Michea,7,,normal,RSSSF
 2006-0047,Deportes Copiapó,Marco Avila,51,,normal,RSSSF
 2006-0047,Deportes Copiapó,Jimmy Quiroz,90,4,normal,RSSSF
@@ -3565,7 +3570,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0179,Curicó Unido,Carlos Espinoza,63,,normal,RSSSF
 2006-0179,Curicó Unido,Nelson Rebolledo,78,,normal,RSSSF
 2006-0179,San Luis de Quillota,Jonathan Varas,18,,normal,RSSSF
-2006-0179,San Luis de Quillota,Carlos Galdames 20,,,normal,RSSSF
+2006-0179,San Luis de Quillota,Carlos Galdames,20,,normal,RSSSF
 2006-0180,Fernández Vial,Manuel Maciel,1,,normal,RSSSF
 2006-0180,Fernández Vial,Renán Miranda,57,,normal,RSSSF
 2006-0180,Ñublense,Manuel Villalobos,21,,normal,RSSSF
@@ -3841,7 +3846,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0089,Rangers de Talca,Ramón Ávila,64,,normal,RSSSF
 2007-0089,Rangers de Talca,Lucas Palma,75,,normal,RSSSF
 2007-0089,Rangers de Talca,Lucas Palma,87,,normal,RSSSF
-2007-0089,Unión San Felipe,Marco González 86},,,normal,RSSSF
+2007-0089,Unión San Felipe,Marco González,86,,normal,RSSSF
 2007-0091,Unión San Felipe,Marco González,13,,normal,RSSSF
 2007-0091,Unión San Felipe,Marco González,15,,normal,RSSSF
 2007-0091,Unión San Felipe,Sebastián Páez,31,,penalti,RSSSF
@@ -5098,7 +5103,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0112,Provincial Osorno,Sergio Almirón,35,,normal,RSSSF
 2009-0112,San Marcos de Arica,Jimmy Quiroz,54,,normal,RSSSF
 2009-0113,Deportes Melipilla,Nestor Contreras,25,,normal,RSSSF
-2009-0113,San Luis de Quillota,Carlos Escudero 34] ´,,,normal,RSSSF
+2009-0113,San Luis de Quillota,Carlos Escudero,34,,normal,RSSSF
 2009-0114,Coquimbo Unido,Cristián Febre,16,,normal,RSSSF
 2009-0114,Coquimbo Unido,Miguel Angel Romero,53,,normal,RSSSF
 2009-0114,Deportes Concepción,Patricio Almendra,35,,penalti,RSSSF
@@ -5353,7 +5358,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-0208,Coquimbo Unido,Manuel Olivares,61,,normal,RSSSF
 2009-0209,Naval de Talcahuano,Andy Lacroix,90,1,normal,RSSSF
 2009-0210,Unión San Felipe,Ángel Vildozo,10,,normal,RSSSF
-2009-0210,Santiago Wanderers,Pablo López [38,,,normal,RSSSF
+2009-0210,Santiago Wanderers,Pablo López,38,,normal,RSSSF
 2009-0211,San Marcos de Arica,Jimmy Quiroz,5,,normal,RSSSF
 2009-0211,San Marcos de Arica,Jimmy Quiroz,81,,normal,RSSSF
 2009-0211,San Marcos de Arica,Diego De Gregorio,29,,normal,RSSSF
@@ -5709,7 +5714,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0061,Provincial Osorno,Carlos Cáceres,48,,penalti,RSSSF
 2010-0061,Deportes Concepción,David Llanos,20,,normal,RSSSF
 2010-0062,Deportes Puerto Montt,Jonathan Novoa,77,,normal,RSSSF
-2010-0063,Coquimbo Unido,"Marcelo Corrales 1 (40""",,,normal,RSSSF
+2010-0063,Coquimbo Unido,Marcelo Corrales,,,normal,RSSSF
 2010-0064,Curicó Unido,Juan Carlos Muñoz,69,,normal,RSSSF
 2010-0065,Unión La Calera,Claudio Silva,7,,normal,RSSSF
 2010-0066,Lota Schwager,Álvaro Sarabia,9,,normal,RSSSF

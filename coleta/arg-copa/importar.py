@@ -28,6 +28,7 @@ import autores  # noqa: E402  (o do arg-1)
 import ler_rsssf  # noqa: E402  (o do arg-1: páginas em data/coleta/arg-1/rsssf)
 import rsssf_sul  # noqa: E402
 from clubes_copa import CLUBES, clube  # noqa: E402
+import copa_rsssf as _copa_rsssf  # noqa: E402
 from copa_rsssf import Copa, EdicaoCopa, espn_arquivos, importar  # noqa: E402
 
 SLUG = "arg-copa"
@@ -150,6 +151,76 @@ CAMPEOES_WIKI = {"1969": "Boca Juniors", "2011/12": "Boca Juniors", "2012/13": "
                  "2014/15": "Boca Juniors", "2015/16": "River Plate", "2016/17": "River Plate", "2017/18": "Rosario Central",
                  "2018/19": "River Plate", "2019/20": "Boca Juniors", "2022": "Patronato", "2023": "Estudiantes",
                  "2024": "Central Córdoba (Santiago del Estero)", "2025": "Independiente Rivadavia"}
+
+# Parte 3b do parecer de 23/12/2026 (resto do ARGCL-005 / ARG3-022 nesta copa): o local que a RSSSF escreve ao lado do jogo
+# e que o leitor comum do local (copa_rsssf._local) não reconhece, porque vem sem a palavra "Estadio": "(Racing, Avellaneda)"
+# (o campo do clube e a cidade), "(Rosario, Santa Fe)" (a cidade e a província), "at Almagro" (o campo do clube). Vai para as
+# colunas estádio e cidade só onde a nota diz os dois sem dúvida (o campo de um clube, "Estádio do <clube>", como nas ligas
+# argentinas; a cidade, sem a província); a nota sai da observação. Ficam na observação, sem prova da cidade: só a província
+# ("(Jujuy)", "(Chaco)", "(Mendoza)": a RSSSF de 1969 escreve "(cidade, província)" quando sabe a cidade, e "(Jujuy)" é a
+# província de Altos Hornos Zapla, de Palpalá), "(La Tablada, Jujuy)" e "(Godoy Cruz, Mendoza)" (campo e província, sem a
+# cidade) e, em 1970, "at General San Martín", "at Bella Vista" e "at Belgrano (RSA)" (nome que pode ser de mais de um campo).
+_LOCAIS = {   # nota da RSSSF (sem os parênteses) -> (estádio, cidade); "" = a nota não diz
+    "Rosario, Santa Fe": ("", "Rosario"), "Santa Rosa, La Pampa": ("", "Santa Rosa"), "Posadas, Misiones": ("", "Posadas"),
+    "San Francisco, Córdoba": ("", "San Francisco"), "Rawson": ("", "Rawson"), "Comodoro Rivadavia": ("", "Comodoro Rivadavia"),
+    "Racing, Avellaneda": ("Estádio do Racing Club", "Avellaneda"), "Gimnasia y Tiro, Salta": ("Estádio do Gimnasia y Tiro", "Salta"),
+    "Lipton, Corrientes": ("Estádio do Lipton", "Corrientes"),
+    "Chaco For Ever, Resistencia": ("Estádio do Chaco For Ever", "Resistencia"),
+    "Liga Riojana, La Rioja": ("Estadio Liga Riojana", "La Rioja"),   # o mesmo da linha 72 ("Estadio Liga Riojana, La Rioja")
+    "Talleres, Córdoba": ("Estádio do Talleres", "Córdoba"),
+    "Talleres, Remedios de Escalada": ("Estádio do Talleres de Remedios de Escalada", "Remedios de Escalada"),
+    "Newell's Old Boys, Rosario": ("Estádio do Newell's Old Boys", "Rosario"),
+    "Rosario Central, Rosario": ("Estádio do Rosario Central", "Rosario"),
+    "Atlético Tucumán, San Miguel de Tucumán": ("Estádio do Atlético Tucumán", "San Miguel de Tucumán"),
+    "Central, Santiago del Estero": ("Estádio do Central Córdoba (Santiago del Estero)", "Santiago del Estero"),
+    "Parque Mayo, San Juan": ("Parque Mayo", "San Juan"), "Sporting, Punta Alta": ("Estádio do Sporting de Punta Alta", "Punta Alta"),
+    "Olimpo, Bahía Blanca": ("Estádio do Olimpo", "Bahía Blanca"), "Colón, Santa Fe": ("Estádio do Colón", "Santa Fe"),
+    "Unión, Santa Fe": ("Estádio do Unión", "Santa Fe"), "Atlanta, Buenos Aires": ("Estádio do Atlanta", "Buenos Aires"),
+    "Deportivo Morón, Morón": ("Estádio do Deportivo Morón", "Morón"),
+    "San Lorenzo de Almagro, Buenos Aires": ("Estádio do San Lorenzo", "Buenos Aires"),
+    "Boca Juniors, Buennos Aires": ("Estádio do Boca Juniors", "Buenos Aires"),   # "Buennos": erro de digitação da página
+    # 1970 ("at <clube>": o campo do clube; a cidade não vem)
+    "at San Martín (TUC)": ("Estádio do San Martín de Tucumán", ""), "at Gimnasia y Tiro": ("Estádio do Gimnasia y Tiro", ""),
+    "at Chaco For Ever": ("Estádio do Chaco For Ever", ""), "at Sportivo Estudiantes": ("Estádio do Sportivo Estudiantes", ""),
+    "at Godoy Cruz": ("Estádio do Godoy Cruz", ""), "at Banfield": ("Estádio do Banfield", ""), "at Atlanta": ("Estádio do Atlanta", ""),
+    "at Guaraní Antonio Franco": ("Estádio do Guaraní Antonio Franco", ""),
+    "at General Belgrano": ("Estádio do General Belgrano", ""),
+    "in Salta": ("", "Salta"),
+    # 2011/12 e 2012/13: o campo do Almagro, que a ESPN chama "Tres de Febrero", em José Ingenieros (nos 3 jogos da copa em que
+    # ela dá o estádio); nos outros 2 a ESPN não dá o estádio
+    "at Almagro": ("Tres de Febrero", "José Ingenieros"),
+}
+
+
+def _local_da_nota(x) -> None:
+    """Põe no jogo (atributos estadio/cidade do Jogo, que o copa_rsssf usa) o local de _LOCAIS e tira a nota dele."""
+    n = (x.nota or "").strip()
+    n = n[1:-1].strip() if n.startswith("(") and n.endswith(")") else n
+    partes = [s.strip() for s in n.split(", ")]
+    for k in range(len(partes)):
+        cand = ", ".join(partes[k:])
+        if cand in _LOCAIS:
+            est, cid = _LOCAIS[cand]
+            x.estadio, x.cidade = est or None, cid or None
+            x.nota = ", ".join(partes[:k])   # o que vem antes ("PSO", "aet", "2-4 pen.") continua com o leitor do local
+            return
+
+
+_ler_edicao = _copa_rsssf.ler_edicao
+
+
+def _ler_edicao_com_local(copa: Copa, ed: EdicaoCopa):
+    jogos, tabelas = _ler_edicao(copa, ed)
+    if copa.slug == SLUG:
+        for x in jogos:
+            # nas edições modernas só o "at Almagro" (a ESPN confirma o estádio); o "at Banfield" de 2011/12 a 2013/14 fica
+            # na observação: num deles (Sarmiento de Resistencia x Arsenal, 21/03/2012) a ESPN dá o Tres de Febrero
+            if ed.temporada in ("1969", "1970") or (x.nota or "").strip() == "at Almagro":
+                _local_da_nota(x)
+    return jogos, tabelas
+
+
+_copa_rsssf.ler_edicao = _ler_edicao_com_local   # (o copa_rsssf.importar chama o ler_edicao do módulo)
 
 COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linhas=linhas, clube=clube, clubes=CLUBES,
             autores=autores, campeoes_wiki=CAMPEOES_WIKI, fonte_pagina="https://www.rsssf.org/tablesa/{pagina}.html",

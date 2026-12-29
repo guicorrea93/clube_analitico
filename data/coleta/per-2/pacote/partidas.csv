@@ -2173,13 +2173,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0103,2013,Fase única,,15,2013-08-04,,Los Caimanes,Sport Áncash,4,2,,,,,,,RSSSF,rsssf:peru2013:1394,,
 2013-0104,2013,Fase única,,15,2013-08-04,,Alfonso Ugarte,Sportivo Huracán,2,0,,,,,,,RSSSF,rsssf:peru2013:1395,,
 2013-0105,2013,Fase única,,15,2013-08-04,,Deportivo Coopsol,Alianza Cristiana,3,0,,,awd,,,,RSSSF,rsssf:peru2013:1396,,decidido fora de campo; awarded 3-0
-2013-0106,2013,Fase única,,16,2013-08-10,,Defensor San Alejandro,Deportivo Coopsol,7,3,,,,,,,RSSSF,rsssf:peru2013:1399,,
-2013-0107,2013,Fase única,,16,2013-08-10,,Deportivo Municipal,Atlético Torino,2,3,,,,,,,RSSSF,rsssf:peru2013:1400,,
-2013-0108,2013,Fase única,,16,2013-08-10,,Sport Victoria,Los Caimanes,0,1,,,,,,,RSSSF,rsssf:peru2013:1401,,
-2013-0109,2013,Fase única,,16,2013-08-10,,Alianza Universidad,Alfonso Ugarte,2,1,,,,,,,RSSSF,rsssf:peru2013:1402,,
-2013-0110,2013,Fase única,,16,2013-08-10,,Sportivo Huracán,Atlético Minero,2,1,,,,,,,RSSSF,rsssf:peru2013:1403,,
-2013-0111,2013,Fase única,,16,2013-08-10,,Sport Áncash,Walter Ormeño,1,2,,,,,,,RSSSF,rsssf:peru2013:1404,,
-2013-0112,2013,Fase única,,16,2013-08-10,,Alianza Cristiana,Sport Boys,0,3,,,awd,,,,RSSSF,rsssf:peru2013:1405,,decidido fora de campo; awarded 0-3
+2013-0106,2013,Fase única,,16,,,Defensor San Alejandro,Deportivo Coopsol,7,3,,,,,,,RSSSF,rsssf:peru2013:1399,,data entre 10/08/2013 e 11/08/2013 (a página dá só o intervalo)
+2013-0107,2013,Fase única,,16,,,Deportivo Municipal,Atlético Torino,2,3,,,,,,,RSSSF,rsssf:peru2013:1400,,data entre 10/08/2013 e 11/08/2013 (a página dá só o intervalo)
+2013-0108,2013,Fase única,,16,,,Sport Victoria,Los Caimanes,0,1,,,,,,,RSSSF,rsssf:peru2013:1401,,data entre 10/08/2013 e 11/08/2013 (a página dá só o intervalo)
+2013-0109,2013,Fase única,,16,,,Alianza Universidad,Alfonso Ugarte,2,1,,,,,,,RSSSF,rsssf:peru2013:1402,,data entre 10/08/2013 e 11/08/2013 (a página dá só o intervalo)
+2013-0110,2013,Fase única,,16,,,Sportivo Huracán,Atlético Minero,2,1,,,,,,,RSSSF,rsssf:peru2013:1403,,data entre 10/08/2013 e 11/08/2013 (a página dá só o intervalo)
+2013-0111,2013,Fase única,,16,,,Sport Áncash,Walter Ormeño,1,2,,,,,,,RSSSF,rsssf:peru2013:1404,,data entre 10/08/2013 e 11/08/2013 (a página dá só o intervalo)
+2013-0112,2013,Fase única,,16,,,Alianza Cristiana,Sport Boys,0,3,,,awd,,,,RSSSF,rsssf:peru2013:1405,,decidido fora de campo; awarded 0-3; data entre 10/08/2013 e 11/08/2013 (a página dá só o intervalo)
 2013-0113,2013,Fase única,,17,2013-08-18,,Walter Ormeño,Sport Victoria,0,2,,,,,,,RSSSF,rsssf:peru2013:1409,,
 2013-0114,2013,Fase única,,17,2013-08-18,,Los Caimanes,Deportivo Municipal,1,0,,,,,,,RSSSF,rsssf:peru2013:1410,,
 2013-0115,2013,Fase única,,17,2013-08-18,,Atlético Minero,Alianza Universidad,1,1,,,,,,,RSSSF,rsssf:peru2013:1411,,
@@ -3719,12 +3719,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0094,2022,Clausura,,3,2022-07-17,,Deportivo Llacuabamba,Alianza Universidad,2,1,,,,,,,RSSSF,rsssf:peru2022:1358,,"Municipal Stadium, Otuzco"
 2022-0095,2022,Clausura,,3,2022-07-17,,Pirata FC,Comerciantes Unidos,1,2,,,,,,,RSSSF,rsssf:peru2022:1359,,"De la Juventud Stadium, Chongoyape"
 2022-0096,2022,Clausura,,3,2022-07-17,,Los Chankas,Juan Aurich,4,0,,,,,,,RSSSF,rsssf:peru2022:1360,,"Los Chankas Stadium, Andahuaylas"
-2022-0097,2022,Clausura,,4,2022-07-23,,Juan Aurich,Santos FC (Peru),0,1,,,,,,,RSSSF,rsssf:peru2022:1365,,"Cesar Flores Marigorda Stadium, Lambayeque"
-2022-0098,2022,Clausura,,4,2022-07-23,,Cusco FC,Sport Chavelines,3,0,,,awd,,,,RSSSF,rsssf:peru2022:1366,,"decidido fora de campo; awarded 3-0][Inca Garcilaso de la Vega Stadium, Cusco"
-2022-0099,2022,Clausura,,4,2022-07-23,,Unión Huaral,Deportivo Coopsol,1,1,,,,,,,RSSSF,rsssf:peru2022:1368,,"Julio Lores Colan Stadium, Huaral"
-2022-0100,2022,Clausura,,4,2022-07-23,,Comerciantes Unidos,Deportivo Llacuabamba,2,1,,,,,,,RSSSF,rsssf:peru2022:1369,,"Juan Maldonado Gamarra Stadium, Cutervo"
-2022-0101,2022,Clausura,,4,2022-07-23,,Alianza Universidad,Los Chankas,2,2,,,,,,,RSSSF,rsssf:peru2022:1370,,"Heraclio Tapia Stadium, Huánuco"
-2022-0102,2022,Clausura,,4,2022-07-23,,Unión Comercio,Pirata FC,4,1,,,,,,,RSSSF,rsssf:peru2022:1371,,"Carlos Vidaurre Stadium, Tarapoto"
+2022-0097,2022,Clausura,,4,,,Juan Aurich,Santos FC (Peru),0,1,,,,,,,RSSSF,rsssf:peru2022:1365,,"Cesar Flores Marigorda Stadium, Lambayeque; data entre 23/07/2022 e 24/07/2022 (a página dá só o intervalo)"
+2022-0098,2022,Clausura,,4,,,Cusco FC,Sport Chavelines,3,0,,,awd,,,,RSSSF,rsssf:peru2022:1366,,"decidido fora de campo; awarded 3-0][Inca Garcilaso de la Vega Stadium, Cusco; data entre 23/07/2022 e 24/07/2022 (a página dá só o intervalo)"
+2022-0099,2022,Clausura,,4,,,Unión Huaral,Deportivo Coopsol,1,1,,,,,,,RSSSF,rsssf:peru2022:1368,,"Julio Lores Colan Stadium, Huaral; data entre 23/07/2022 e 24/07/2022 (a página dá só o intervalo)"
+2022-0100,2022,Clausura,,4,,,Comerciantes Unidos,Deportivo Llacuabamba,2,1,,,,,,,RSSSF,rsssf:peru2022:1369,,"Juan Maldonado Gamarra Stadium, Cutervo; data entre 23/07/2022 e 24/07/2022 (a página dá só o intervalo)"
+2022-0101,2022,Clausura,,4,,,Alianza Universidad,Los Chankas,2,2,,,,,,,RSSSF,rsssf:peru2022:1370,,"Heraclio Tapia Stadium, Huánuco; data entre 23/07/2022 e 24/07/2022 (a página dá só o intervalo)"
+2022-0102,2022,Clausura,,4,,,Unión Comercio,Pirata FC,4,1,,,,,,,RSSSF,rsssf:peru2022:1371,,"Carlos Vidaurre Stadium, Tarapoto; data entre 23/07/2022 e 24/07/2022 (a página dá só o intervalo)"
 2022-0103,2022,Clausura,,5,2022-07-30,,Deportivo Coopsol,Juan Aurich,0,0,,,,,,,RSSSF,rsssf:peru2022:1376,,"Facundo Ramirez Stadium, Ventanilla"
 2022-0104,2022,Clausura,,5,2022-07-31,,Deportivo Llacuabamba,Unión Comercio,0,3,,,,,,,RSSSF,rsssf:peru2022:1378,,"Municipal Stadium, Otuzco"
 2022-0105,2022,Clausura,,5,2022-07-31,,Sport Chavelines,Alfonso Ugarte,1,1,,,,,,,RSSSF,rsssf:peru2022:1379,,"Municipal Stadium, Pacasmayo"

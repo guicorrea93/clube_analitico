@@ -15,7 +15,7 @@ sys.path.insert(0, str(AQUI))
 from clubes_ven2 import clube  # noqa: E402
 from edicoes import EDICOES, Edicao  # noqa: E402
 from edicoes import PASTA_DADOS  # noqa: E402
-from explicacoes import CORRIGE, TABELAS_FORA  # noqa: E402
+from explicacoes import CORRIGE, CORRIGE_TABELA, FASE_TABELA, SOCCERWAY_COMPLETA, SOCCERWAY_DATAS, TABELAS_FORA  # noqa: E402
 from ler_rsssf import ler  # noqa: E402
 from ler_rsssf import linhas as linhas_pag  # noqa: E402
 import re  # noqa: E402
@@ -86,17 +86,26 @@ def preparar(e: Edicao) -> dict:
         of = j.gm_of is not None
         jogos.append({"m": m, "v": v, "gm": j.gm_of if of else j.gm, "gv": j.gv_of if of else j.gv, "fase": j.fase, "grupo": j.grupo,
                       "esp": j.especial, "j": j})
-    # correções escritas à mão (explicacoes.CORRIGE, com o motivo)
+    # correções escritas à mão (explicacoes.CORRIGE, com o motivo); data, pênaltis e mando trocado vão para o jogo lido
     log = []
     for jg in jogos:
         c = CORRIGE.get((e.temporada, jg["j"].texto))
         if c:
-            jg.update({k: v for k, v in c.items() if k != "motivo"})
+            x = jg["j"]
+            if c.get("inverte"):
+                jg["m"], jg["v"], jg["gm"], jg["gv"] = jg["v"], jg["m"], jg["gv"], jg["gm"]
+                x.mandante, x.visitante, x.gm, x.gv = x.visitante, x.mandante, x.gv, x.gm
+            for k_ in ("data", "pen_m", "pen_v"):
+                if k_ in c:
+                    setattr(x, k_, c[k_])
+            jg.update({k: v for k, v in c.items() if k in ("gm", "gv", "esp", "descartar")})
             log.append(f"corrigido — {jg['m']} x {jg['v']} ({jg['j'].data}): {c['motivo']}")
     jogos = [jg for jg in jogos if not jg.get("descartar")]
+    log += soccerway_completa(e, jogos)
     # linha de nota que repete um jogo já listado ("Vélez Sarsfield 1-0 Boca Juniors." no resumo das decisões): sai
     pares = Counter((jg["m"], jg["v"]) for jg in jogos)
-    for jg in [jg for jg in jogos if pares[(jg["m"], jg["v"])] > 1 and not jg["j"].texto.startswith(("wiki", "ogol", "espn"))]:
+    for jg in [jg for jg in jogos if pares[(jg["m"], jg["v"])] > 1 and
+               not jg["j"].texto.startswith(("wiki", "ogol", "espn", "ligafutve", "soccerway"))]:
         texto = linhas_pag(jg["j"].texto.split(":")[0])[int(jg["j"].texto.split(":")[1])].rstrip()
         # (abreviação com ponto no fim, "Rampla Jrs.", "Huracan B.", é jogo de verdade)
         if texto.endswith(".") and not re.search(r"\]\s*\.$", texto) and re.search(r"[A-Za-zÀ-ÿ]{5}\.$", texto):
@@ -110,11 +119,17 @@ def preparar(e: Edicao) -> dict:
         if (motivo := TABELAS_FORA.get((e.temporada, f"{pag}:{t.linha}"))):
             log.append(f"tabela {pag}:{t.linha} fora da conferência: {motivo}")
             continue
+        if (nova := FASE_TABELA.get((e.temporada, f"{pag}:{t.linha}"))) is not None:   # VEN2-001
+            log.append(f"tabela {pag}:{t.linha} (\"{t.fase}\") é a da fase regular inteira (28 jogos): VEN2-001")
+            t.fase = nova
         linhas = []
         for r in t.linhas:
             c = nome(r["nome"], r.get("cidade"))
             if not c:
                 sem_nome.add(r["nome"])
+            if (ct := CORRIGE_TABELA.get((e.temporada, f"{pag}:{t.linha}", r["nome"]))):   # VEN2-017 (parte 3b)
+                r = {**r, **ct[0]}
+                log.append(f"tabela {pag}:{t.linha}, {r['nome']}: {ct[1]}")
             linhas.append({**r, "clube": c})
         # tabela de critério de desempate (só os jogos entre os empatados e os primeiros): não é classificação
         rsssf_pag = pag if pag.startswith("venez") else ""
@@ -169,6 +184,76 @@ def preparar(e: Edicao) -> dict:
         p["jogos_conf"] = [j for x in EDICOES if x.temporada in e.soma_de for j in preparar(x)["jogos"] if j["fase"] == ""]
         p["jogos"] = []
     return p
+
+
+def soccerway_completa(e: Edicao, jogos: list[dict]) -> list[str]:
+    """Parte 3b do parecer de 23/12/2026: o Soccerway (soccerway.py) nos jogos da edição.
+    - SOCCERWAY_COMPLETA (VEN2-002): o jogo da fase regular ("Round N") que falta entra pelo Soccerway. Falta = nenhum jogo
+      com o mesmo mandante e visitante até 3 dias de diferença; com o par invertido nesses dias, não entra (mando
+      diferente entre as fontes: vai para o log). Jogo dado ("Awarded", W.O.) entra com o placar dado, como a tabela oficial
+      conta.
+    - SOCCERWAY_DATAS (VEN2-003, VEN2-019): o jogo de mata-mata sem data ganha a do Soccerway (mesmo mandante e visitante, um
+      só candidato). O placar só é conferido fora dos pênaltis (o Soccerway soma 1 gol ao vencedor nos pênaltis)."""
+    if e.temporada not in SOCCERWAY_COMPLETA | SOCCERWAY_DATAS:
+        return []
+    import datetime as dt
+    import soccerway
+    log: list[str] = []
+    dia = lambda s: dt.date.fromisoformat(s) if s else None
+    sws = []
+    for k, s in enumerate(soccerway.jogos(e.ano_inicio)):
+        m, v = clube(s["m"], e.ano_inicio), clube(s["v"], e.ano_inicio)
+        if not m or not v:
+            log.append(f"Soccerway: clube não reconhecido em {s['m']} x {s['v']} ({s['data']}): fica de fora")
+            continue
+        sws.append({**s, "cm": m, "cv": v, "k": k})
+    if e.temporada in SOCCERWAY_COMPLETA:
+        novos = 0
+        for s in sws:
+            if not s["rodada"].startswith("Round") or s["gm"] is None:
+                continue
+            perto = lambda jg: jg["j"].data and abs((dia(jg["j"].data) - dia(s["data"])).days) <= 3
+            if any(jg["m"] == s["cm"] and jg["v"] == s["cv"] and perto(jg) for jg in jogos):
+                continue
+            if (inv := [jg for jg in jogos if jg["m"] == s["cv"] and jg["v"] == s["cm"] and perto(jg)]):
+                x = inv[0]["j"]
+                log.append(f"mando diferente — Soccerway {s['cm']} {s['gm']}-{s['gv']} {s['cv']} ({s['data']}); "
+                           f"{x.texto}: {inv[0]['m']} {inv[0]['gm']}-{inv[0]['gv']} {inv[0]['v']} ({x.data}): fica o da página")
+                continue
+            x = rsssf_sul.Jogo(linha=100000 + s["k"], mandante=s["m"], visitante=s["v"], gm=s["gm"], gv=s["gv"],
+                               rodada=int(re.sub(r"\D", "", s["rodada"]) or 0) or None, data=s["data"], fase="",
+                               texto=f"soccerway_{e.ano_inicio}:{s['id']}")
+            jg = {"m": s["cm"], "v": s["cv"], "gm": s["gm"], "gv": s["gv"], "fase": "", "grupo": "", "esp": "", "j": x}
+            if s["situacao"] == "dado":
+                x.gm_of, x.gv_of, x.gm, x.gv, x.especial = s["gm"], s["gv"], None, None, "awd"
+                x.nota = f"jogo dado (W.O.; \"Awarded\" no Soccerway), {s['gm']}-{s['gv']} como na tabela oficial da Liga FUTVE"
+                jg["esp"] = "awd"
+            jogos.append(jg)
+            novos += 1
+        log.append(f"VEN2-002: {novos} jogos da fase regular que faltam na Wikipédia entram pelo Soccerway "
+                   f"(data/coleta/ven-2/soccerway/sw_{e.ano_inicio}.txt)")
+    if e.temporada in SOCCERWAY_DATAS:
+        usados: set[int] = set()
+        for jg in jogos:
+            x = jg["j"]
+            if jg["fase"] == "" or not eh_mata(jg["fase"]) and jg["fase"] not in ("Fase preliminar", "Final"):
+                continue
+            cand = [s for s in sws if s["cm"] == jg["m"] and s["cv"] == jg["v"] and not s["rodada"].startswith("Round")
+                    and s["k"] not in usados]
+            if x.data:   # com data: só o jogo do Soccerway até 3 dias dela (o mesmo par joga outras fases no ano)
+                cand = [s for s in cand if s["data"] and abs((dia(s["data"]) - dia(x.data)).days) <= 3]
+            if len(cand) != 1:
+                continue
+            s = cand[0]
+            usados.add(s["k"])
+            x.sw_id = f"soccerway:{e.ano_inicio}:{s['id']}"
+            if x.data is None and s["data"]:
+                x.data = s["data"]
+                x.nota = (x.nota + "; " if x.nota else "") + "data pelo Soccerway"
+            if s["situacao"] != "pênaltis" and jg["gm"] is not None and (s["gm"], s["gv"]) != (jg["gm"], jg["gv"]):
+                log.append(f"placar diferente no Soccerway — {jg['m']} x {jg['v']} ({x.data}): {x.texto} {jg['gm']}-{jg['gv']}, "
+                           f"Soccerway {s['gm']}-{s['gv']}; fica o da fonte do jogo")
+    return log
 
 
 def _melhor(tb: dict, jogos: list) -> tuple[list, str]:

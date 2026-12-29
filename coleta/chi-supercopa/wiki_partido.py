@@ -79,6 +79,24 @@ def gols_campo(campo: str, completo: bool = False) -> list[str]:
     return saida
 
 
+# CHICL-001 (parte 3b, 25/12/2026): o estádio é o artigo do link do campo "estadio" ("[[Estadio Nacional Julio Martínez
+# Prádanos|Nacional]]"), não o nome curto que a página mostra; a cidade das comunas da Grande Santiago é "Santiago", como nos
+# pacotes da chi-1, da chi-copa e nas edições 2013-2023 da Supercopa (o Santa Laura era "Independencia" na Supercopa 2025 e
+# "Santiago" na Copa de la Liga 2026). Grafias do artigo que a chi-1 escreve por extenso
+ESTADIOS = {"Estadio Monumental (Chile)": "Estadio Monumental David Arellano"}
+GRANDE_SANTIAGO = {"Santiago", "Santiago de Chile", "Ñuñoa", "Macul", "Las Condes", "La Florida", "La Cisterna", "La Pintana",
+                   "Independencia", "Estación Central", "Recoleta", "Puente Alto", "Maipú", "San Joaquín", "Lo Barnechea",
+                   "Quilicura", "Renca", "Cerrillos", "Pudahuel", "Peñalolén", "La Granja", "Providencia", "Vitacura",
+                   "San Miguel", "La Reina", "El Bosque", "Conchalí", "Huechuraba", "Lo Prado", "Quinta Normal", "Cerro Navia",
+                   "San Ramón", "Lo Espejo", "Pedro Aguirre Cerda"}
+
+
+def _artigo(campo: str) -> str:
+    """O artigo do primeiro link do campo, sem escudos ("[[Estadio Sausalito|Sausalito]]" -> "Estadio Sausalito")."""
+    m = re.search(r"\[\[(?!(?:Archivo|File|Imagen):)([^\]|]+)(?:\|[^\]]*)?\]\]", campo or "")
+    return m.group(1).strip() if m else ""
+
+
 def partidos(arquivo: Path, chave: str, fase: str, secoes: dict[str, str] | None = None,
              neutro: bool = False, completo: bool = False) -> list[Jogo]:
     """Jogos dos {{Partido}} da página. `secoes` ({regex do título: fase}) troca a fase pelo título em vigor; o grupo é o
@@ -116,16 +134,20 @@ def partidos(arquivo: Path, chave: str, fase: str, secoes: dict[str, str] | None
         pen = re.search(r"(\d{1,2})\s*[:\-–]\s*(\d{1,2})", limpa(campos.get("resultado penalti", "")))
         gl, gv = gols_campo(campos.get("goleslocal", ""), completo), gols_campo(campos.get("golesvisita", ""), completo)
         estadio, cidade = limpa(campos.get("estadio", "")), limpa(campos.get("ciudad", ""))
-        publico = limpa(campos.get("asistencia", ""))
-        nota = ""
-        if neutro and estadio:
-            nota = f"campo neutro: {estadio}" + (f", {cidade}" if cidade else "") + (f"; público {publico}" if publico else "")
-        saida.append(Jogo(linha=ini, mandante=casa, visitante=fora, gm=int(mp.group(1)), gv=int(mp.group(2)),
-                          data=data(campos.get("fecha", "")), fase=fase_v, grupo=grupo,
-                          pen_m=int(pen.group(1)) if pen else None, pen_v=int(pen.group(2)) if pen else None,
-                          local=", ".join(x for x in (estadio, cidade) if x) or None, nota=nota,
-                          gols_texto=f"{', '.join(gl)}; {', '.join(gv)}" if gl or gv else "",
-                          texto=f"wiki-es_{chave}:{ini}"))
+        art = _artigo(campos.get("estadio", ""))
+        estadio = ESTADIOS.get(art, art) or estadio   # CHICL-001 (parte 3b)
+        cidade = "Santiago" if cidade in GRANDE_SANTIAGO else cidade
+        # parte 3b: o público vai para a coluna (o copa_rsssf lê o atributo publico do jogo do extras); antes ficava na nota
+        publico = re.sub(r"\D", "", limpa(campos.get("asistencia", "")))
+        nota = "campo neutro" if neutro and estadio else ""
+        j = Jogo(linha=ini, mandante=casa, visitante=fora, gm=int(mp.group(1)), gv=int(mp.group(2)),
+                 data=data(campos.get("fecha", "")), fase=fase_v, grupo=grupo,
+                 pen_m=int(pen.group(1)) if pen else None, pen_v=int(pen.group(2)) if pen else None,
+                 local=", ".join(x for x in (estadio, cidade) if x) or None, nota=nota,
+                 gols_texto=f"{', '.join(gl)}; {', '.join(gv)}" if gl or gv else "",
+                 texto=f"wiki-es_{chave}:{ini}")
+        j.estadio, j.cidade, j.publico = estadio or None, cidade or None, int(publico) if publico else None
+        saida.append(j)
     return saida
 
 

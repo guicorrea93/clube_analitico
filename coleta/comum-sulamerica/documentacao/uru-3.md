@@ -5,9 +5,9 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 111, de 1913 a 2026; 82 sem jogos.
-- **Jogos:** 2840 (2789 com placar); **gols:** 8103; **gols com autor:** 7260 (90%); **cartões:** 0.
-- **Clubes:** 71; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
-- **Classificação final:** 30 edições; **tabelas publicadas guardadas para conferência:** 693 linhas.
+- **Jogos:** 2846 (2796 com placar); **gols:** 8119; **gols com autor:** 7278 (90%); **cartões:** 0.
+- **Clubes:** 73; **artilheiros:** 12 edições com artilheiro (12 linhas, com empates).
+- **Classificação final:** 31 edições; **tabelas publicadas guardadas para conferência:** 693 linhas.
 - **No banco:** sim; **último commit do pacote:** 8c115538f.
 - **Observação da competição:** 3º nível uruguaio de 1913 a 2026, com o torneio de cada época: División Extra (1913-1941), Divisional Intermedia (1942-1971) e Segunda División Amateur e sucessoras (1972 em diante: Primera C, Liga Metropolitana Amateur, Segunda Divisional B Amateur, Primera Divisional Amateur, Tercera Divisional). Uma edição por título das listas da RSSSF. Jogos de 1996 em diante; antes, só o campeão (1994 com as tabelas). Os torneios do interior (OFI) ficam de fora.
 
@@ -42,10 +42,10 @@ Fontes dos jogos por edição: trechos [(página da RSSSF, linha inicial, linha 
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 15.
-- **Edições com alguma tabela divergente** (14; motivo no relatório, na edição): 1996, 1997, 1998, 1999, 2000, 2004, 2006, 2007/08, 2009/10, 2010/11, 2013/14, 2014/15, 2024, 2025.
+- **Edições em que todas as tabelas fecham com os jogos:** 19.
+- **Edições com alguma tabela divergente** (10; motivo no relatório, na edição): 1996, 1997, 1998, 2000, 2004, 2006, 2009/10, 2010/11, 2013/14, 2014/15.
 - **Edições sem tabela para conferir** (82): 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1926, 1927, 1928, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 2011/12.
-- **Edições com menos jogos que o esperado:** 1996 (32 de 40), 1999 (63 de 65).
+- **Edições com menos jogos que o esperado:** 1996 (32 de 40).
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
 
 ## 4. Cobertura de cada campo, por década
@@ -62,8 +62,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 1990s | 10 | 197 | 84% | 0% | 100% | 0% | 0% | 0% | 55% | 0.0 |
-| 2000s | 10 | 630 | 99% | 0% | 98% | 0% | 0% | 0% | 88% | 0.0 |
+| 1990s | 10 | 204 | 84% | 0% | 96% | 0% | 0% | 0% | 56% | 0.0 |
+| 2000s | 10 | 629 | 99% | 0% | 98% | 0% | 0% | 0% | 88% | 0.0 |
 | 2010s | 9 | 870 | 100% | 0% | 99% | 0% | 0% | 0% | 89% | 0.0 |
 | 2020s | 7 | 1143 | 100% | 0% | 98% | 0% | 0% | 0% | 99% | 0.0 |
 
@@ -74,21 +74,20 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Número de clubes:**
 
 - 1913 a 1993: 0 clubes
-- 1994: 7 clubes
+- 1994: 10 clubes
 - 1995: 0 clubes
 - 1996: 9 clubes
 - 1997: 10 clubes
-- 1998: 9 clubes
+- 1998: 8 clubes
 - 1999 a 2000: 11 clubes
 - 2001: 9 clubes
 - 2002: 8 clubes
 - 2003 a 2004: 7 clubes
 - 2005: 8 clubes
-- 2006: 9 clubes
-- 2007/08: 7 clubes
+- 2006 a 2007: 7 clubes
 - 2008/09: 12 clubes
 - 2009/10 a 2010/11: 13 clubes
-- 2011/12: 0 clubes
+- 2011/12: 14 clubes
 - 2012/13: 4 clubes
 - 2013/14: 11 clubes
 - 2014/15: 12 clubes
@@ -111,12 +110,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Nome oficial:**
 
-- 1913 a 1941: División Extra <ano>
+- 1913 a 1931: División Extra <ano>
+- 1932 a 1935: Divisional Intermedia (Liga Amateur) <ano>
+- 1936 a 1941: División Extra <ano>
 - 1942 a 1971: Divisional Intermedia <ano>
 - 1972 a 1993: Segunda División Amateur <ano>
 - 1994 a 1995: Primera C <ano>
 - 1996: División de Aficionados <ano>
-- 1997 a 2007/08: Liga Metropolitana Amateur <ano>
+- 1997 a 2007: Liga Metropolitana Amateur <ano>
 - 2008/09: Segunda Divisional B Amateur <ano>
 - 2009/10 a 2010/11: Segunda Divisional Amateur <ano>
 - 2011/12 a 2020: Segunda División B Amateur <ano>
@@ -126,97 +127,101 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1913 a 1995: sem jogos (só a tabela final)
-- 1996 a 2000: pontos corridos
+- 1996 a 1997: pontos corridos
+- 1998: pontos corridos + mata-mata + desempate
+- 1999: pontos corridos + mata-mata
+- 2000: pontos corridos
 - 2001: pontos corridos + mata-mata
 - 2002: pontos corridos + desempate
 - 2003: pontos corridos
-- 2004: pontos corridos + desempate
+- 2004: pontos corridos + mata-mata + desempate
 - 2005: pontos corridos
 - 2006: pontos corridos + desempate
-- 2007/08: pontos corridos
+- 2007: pontos corridos
 - 2008/09: pontos corridos + desempate
 - 2009/10 a 2010/11: pontos corridos + mata-mata
-- 2011/12: mata-mata
+- 2011/12: sem jogos (só a tabela final)
 - 2012/13: pontos corridos
 - 2013/14: pontos corridos + mata-mata
 - 2014/15: pontos corridos + desempate
-- 2015/16 a 2017: pontos corridos
+- 2015/16: pontos corridos
+- 2017: pontos corridos + 2 grupos
 - 2018: pontos corridos + mata-mata + desempate
 - 2019: pontos corridos + mata-mata
 - 2020: 2 grupos + mata-mata
 - 2021: 2 grupos + pontos corridos + desempate
 - 2022: 2 grupos + pontos corridos
 - 2023: 4 grupos + pontos corridos
-- 2024: 5 grupos + pontos corridos + mata-mata + desempate
-- 2025: 3 grupos + pontos corridos
-- 2026: 3 grupos + pontos corridos + mata-mata
+- 2024: 5 grupos + mata-mata + 2 grupos + mata-mata + desempate
+- 2025: 3 grupos + mata-mata + 2 grupos + mata-mata
+- 2026: 3 grupos + mata-mata + pontos corridos
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
 - 1996: Primeira fase (liga); Segunda fase (liga)
 - 1997: Primeira fase (liga); Fase final (liga)
-- 1998: Primeira fase (liga); Fase final (liga)
-- 1999: Primeira fase (liga); Segunda fase (liga)
+- 1998: Primeira fase (liga); Fase final (liga); Final (mata_mata, ida_volta); Desempate da promoção (contra a 2ª divisão) (mata_mata, ida_volta)
+- 1999: Primeira fase (liga); Segunda fase (liga); Final (mata_mata, ida_volta)
 - 2000: Primeira fase (liga); Segunda fase (liga)
 - 2001: Primeira fase (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, ida_volta)
 - 2002: Primeira fase (liga); Segunda fase (liga); Desempate do título (mata_mata, jogo_unico)
-- 2004: Apertura (liga); Clausura (liga); Desempate da vaga (mata_mata, ida_volta)
+- 2004: Apertura (liga); Clausura (liga); Final (mata_mata, jogo_unico); Desempate da vaga (mata_mata, jogo_unico)
 - 2005: Primeira fase (liga); Segunda fase (liga)
 - 2006: Apertura (liga); Clausura (liga); Desempate do título (mata_mata, jogo_unico)
-- 2007/08: Apertura (liga); Clausura (liga)
+- 2007: Apertura (liga); Clausura (liga)
 - 2008/09: Primeira fase (liga); Clausura (liga); Desempate do título (mata_mata, jogo_unico)
 - 2009/10: Primeira fase (liga); Clausura (liga); Final (mata_mata, jogo_unico)
 - 2010/11: Apertura (liga); Clausura (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2013/14: Apertura (liga); Fase final (liga); Semifinal (mata_mata, ida_volta)
 - 2014/15: Apertura (liga); Fase final (liga); Desempate da vaga (mata_mata, jogo_unico)
 - 2015/16: Apertura (liga); Fase final (liga)
-- 2017: Apertura (liga); Clausura (liga)
+- 2017: Apertura (liga); Clausura (grupos, 2 grupos)
 - 2018: Apertura (liga); Clausura (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, ida_volta); Desempate da vaga (mata_mata, jogo_unico)
 - 2019: Apertura (liga); Clausura (liga); Semifinal (mata_mata, ida_volta)
 - 2020: Primeira fase (grupos, 2 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2021: Primeira fase (grupos, 2 grupos); Segunda fase (liga); Desempate do 2º lugar (mata_mata, jogo_unico)
 - 2022: Primeira fase (grupos, 2 grupos); Segunda fase (liga)
 - 2023: Primeira fase (grupos, 4 grupos); Segunda fase (liga)
-- 2024: Primeira fase (grupos, 5 grupos); Clausura (liga); Final (mata_mata, jogo_unico); Desempate do título (mata_mata, jogo_unico)
-- 2025: Primeira fase (grupos, 3 grupos); Clausura (liga)
-- 2026: Primeira fase (grupos, 3 grupos); Fase final (liga); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 2024: Primeira fase (grupos, 5 grupos); Apertura: Semifinal (mata_mata, jogo_unico); Apertura: Final (mata_mata, jogo_unico); Clausura (grupos, 2 grupos); Clausura: Final (mata_mata, jogo_unico); Desempate do acesso (mata_mata, jogo_unico); Desempate do título (mata_mata, jogo_unico)
+- 2025: Primeira fase (grupos, 3 grupos); Apertura: Semifinal (mata_mata, jogo_unico); Apertura: Final (mata_mata, jogo_unico); Clausura (grupos, 2 grupos); Clausura: Final (mata_mata, jogo_unico)
+- 2026: Primeira fase (grupos, 3 grupos); Torneo Inicial: Semifinal (mata_mata, jogo_unico); Torneo Inicial: Final (mata_mata, jogo_unico); Fase final (liga)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
 - calculada: 28 edições
-- RSSSF: 2 edições
+- RSSSF: 3 edições
 
 **Observações das edições:**
 
-- 1913: só o campeão (lista da RSSSF)
+- 1913: só o campeão (Wikipédia es, Tercera categoría de fútbol en Uruguay; decisão D-146 A do Guilherme): a RSSSF (uruexchamp.html) dá o Independencia, que é também o campeão da 2ª divisão (uru-2) de 1913
 - 1914: só o campeão (lista da RSSSF)
-- 1915: só o campeão (lista da RSSSF)
-- 1916: só o campeão (lista da RSSSF)
+- 1915: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Tercera categoría de fútbol en Uruguay, Títulos por año): a lista da RSSSF não tem vice
+- 1916: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Tercera categoría de fútbol en Uruguay, Títulos por año): a lista da RSSSF não tem vice
 - 1917: só o campeão (lista da RSSSF)
 - 1918: só o campeão (lista da RSSSF)
 - 1919: só o campeão (lista da RSSSF)
 - 1920: só o campeão (lista da RSSSF)
-- 1921: só o campeão (lista da RSSSF)
+- 1921: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Tercera categoría de fútbol en Uruguay, Títulos por año): a lista da RSSSF não tem vice
 - 1922: só o campeão (lista da RSSSF)
 - 1923: só o campeão (lista da RSSSF)
 - 1924: só o campeão (lista da RSSSF) (uruexchamp.html; 1925 e 1929 sem torneio)
 - 1926: só o campeão (lista da RSSSF) (uruexchamp.html; 1925 e 1929 sem torneio)
-- 1927: só o campeão (lista da RSSSF)
+- 1927: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Tercera categoría de fútbol en Uruguay, Títulos por año): a lista da RSSSF não tem vice
 - 1928: só o campeão (lista da RSSSF) (uruexchamp.html; 1925 e 1929 sem torneio)
 - 1930: só o campeão (lista da RSSSF) (uruexchamp.html; 1925 e 1929 sem torneio)
 - 1931: só o campeão (lista da RSSSF)
-- 1932: só o campeão (lista da RSSSF)
-- 1933: só o campeão (lista da RSSSF)
-- 1934: só o campeão (lista da RSSSF)
-- 1935: só o campeão (lista da RSSSF)
+- 1932: só o campeão (Wikipédia es, Tercera categoría de fútbol en Uruguay: "Divisional Intermedia (Liga Amateur)", segunda categoría de la estructura amateur; decisão D-145 A do Guilherme): a División Extra da AUF deste ano (campeão Última Hora pela RSSSF, uruexchamp.html) fica fora
+- 1933: só o campeão (Wikipédia es, Tercera categoría de fútbol en Uruguay: "Divisional Intermedia (Liga Amateur)", segunda categoría de la estructura amateur; decisão D-145 A do Guilherme): a División Extra da AUF deste ano (campeão La Luz pela RSSSF, uruexchamp.html) fica fora
+- 1934: só o campeão (Wikipédia es, Tercera categoría de fútbol en Uruguay: "Divisional Intermedia (Liga Amateur)", segunda categoría de la estructura amateur; decisão D-145 A do Guilherme): a División Extra da AUF deste ano (campeão Artigas pela RSSSF, uruexchamp.html) fica fora
+- 1935: só o campeão (Wikipédia es, Tercera categoría de fútbol en Uruguay: "Divisional Intermedia (Liga Amateur)", segunda categoría de la estructura amateur; decisão D-145 A do Guilherme): a División Extra da AUF deste ano (campeão Bolton Wanderers pela RSSSF, uruexchamp.html) fica fora
 - 1936: só o campeão (lista da RSSSF)
 - 1937: só o campeão (lista da RSSSF)
 - 1938: só o campeão (lista da RSSSF)
-- 1939: só o campeão (lista da RSSSF)
+- 1939: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Tercera categoría de fútbol en Uruguay, Títulos por año): a lista da RSSSF não tem vice
 - 1940: só o campeão (lista da RSSSF)
-- 1941: só o campeão (lista da RSSSF)
-- 1942: só o campeão (lista da RSSSF)
-- 1943: só o campeão (lista da RSSSF)
+- 1941: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Tercera categoría de fútbol en Uruguay, Títulos por año): a lista da RSSSF não tem vice
+- 1942: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Tercera categoría de fútbol en Uruguay, Títulos por año): a lista da RSSSF não tem vice
+- 1943: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Tercera categoría de fútbol en Uruguay, Títulos por año): a lista da RSSSF não tem vice
 - 1944: só o campeão (lista da RSSSF)
 - 1945: só o campeão (lista da RSSSF)
 - 1946: só o campeão (lista da RSSSF)
@@ -227,15 +232,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1951: só o campeão (lista da RSSSF)
 - 1952: só o campeão (lista da RSSSF)
 - 1953: só o campeão (lista da RSSSF)
-- 1954: só o campeão (lista da RSSSF)
+- 1954: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Tercera categoría de fútbol en Uruguay, Títulos por año): a lista da RSSSF não tem vice
 - 1955: só o campeão (lista da RSSSF)
 - 1956: só o campeão (lista da RSSSF)
 - 1957: só o campeão (lista da RSSSF)
 - 1958: só o campeão (lista da RSSSF)
-- 1959: só o campeão (lista da RSSSF)
+- 1959: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Tercera categoría de fútbol en Uruguay, Títulos por año): a lista da RSSSF não tem vice
 - 1960: só o campeão (lista da RSSSF)
 - 1961: só o campeão (lista da RSSSF)
-- 1962: só o campeão (lista da RSSSF)
+- 1962: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Tercera categoría de fútbol en Uruguay, Títulos por año): a lista da RSSSF não tem vice
 - 1963: só o campeão (lista da RSSSF)
 - 1964: só o campeão (lista da RSSSF)
 - 1965: só o campeão (lista da RSSSF)
@@ -247,56 +252,60 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1971: só o campeão (lista da RSSSF)
 - 1972: só o campeão (lista da RSSSF)
 - 1973: só o campeão (lista da RSSSF)
-- 1974: só o campeão (lista da RSSSF)
+- 1974: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Primera División Amateur de Uruguay, Ediciones disputadas): a lista da RSSSF não tem vice
 - 1975: só o campeão (lista da RSSSF)
 - 1976: só o campeão (lista da RSSSF)
 - 1977: só o campeão (lista da RSSSF)
 - 1978: só o campeão (lista da RSSSF)
-- 1979: só o campeão (lista da RSSSF)
-- 1980: só o campeão (lista da RSSSF)
+- 1979: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Primera División Amateur de Uruguay, Ediciones disputadas): a lista da RSSSF não tem vice
+- 1980: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Primera División Amateur de Uruguay, Ediciones disputadas): a lista da RSSSF não tem vice
 - 1981: só o campeão (lista da RSSSF)
-- 1982: só o campeão (lista da RSSSF)
+- 1982: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Primera División Amateur de Uruguay, Ediciones disputadas): a lista da RSSSF não tem vice
 - 1983: só o campeão (lista da RSSSF)
 - 1984: só o campeão (lista da RSSSF)
 - 1985: só o campeão (lista da RSSSF)
 - 1986: só o campeão (lista da RSSSF)
 - 1987: só o campeão (lista da RSSSF)
 - 1988: só o campeão (lista da RSSSF)
-- 1989: só o campeão (lista da RSSSF)
-- 1990: só o campeão (lista da RSSSF)
-- 1991: só o campeão (lista da RSSSF)
-- 1992: só o campeão (lista da RSSSF)
-- 1993: só o campeão (lista da RSSSF)
+- 1989: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Primera División Amateur de Uruguay, Ediciones disputadas): a lista da RSSSF não tem vice
+- 1990: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Primera División Amateur de Uruguay, Ediciones disputadas): a lista da RSSSF não tem vice
+- 1991: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Primera División Amateur de Uruguay, Ediciones disputadas): a lista da RSSSF não tem vice
+- 1992: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Primera División Amateur de Uruguay, Ediciones disputadas): a lista da RSSSF não tem vice
+- 1993: só o campeão (lista da RSSSF); vice só pela Wikipédia em espanhol (Primera División Amateur de Uruguay, Ediciones disputadas): a lista da RSSSF não tem vice
 - 1994: só as tabelas (página anual da uru-1)
 - 1995: só o campeão (lista da RSSSF)
+- 1996: vice El Tanque Sisley pela RSSSF (a 2ª fase da página tem só 2 rodadas; El Tanque Sisley e Salus com 4 pontos); a Wikipédia em espanhol (Primera División Amateur, Ediciones disputadas) dá o Salus como vice e o El Tanque Sisley em 3º
+- 2012/13: a RSSSF (uru2013) só traz a Liguilla Final, com 4 clubes (Canadian, Basáñez, Oriental e Uruguay Montevideo); a Wikipédia em espanhol diz que o Canadian ganhou a semifinal do Uruguay Montevideo nos pênaltis e dá o Uruguay Montevideo como vice; fica o vice da Liguilla da RSSSF (Basáñez)
+- 2026: vice em aberto (decisão do Guilherme de 25/12/2026): falta a última rodada do Torneo Final e o Segundo Ascenso (Deutscher FK, vencedor do Torneo Inicial, x o 2º do Torneo Final); hoje o 2º do Torneo Final é o Deportivo Colonia, com 34 pontos em 17 jogos (RSSSF uru2026), e a Wikipédia em espanhol já dá o Bella Italia (32 pontos em 16 jogos) como promovido
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
 **Títulos:**
 
 - Uruguay Montevideo: 8
-- La Luz: 6
 - Colón de Montevideo: 5
 - Cerrito: 5
+- La Luz: 5
 - Villa Española: 5
 - Fénix: 4
 - Bella Vista: 4
-- Artigas de Montevideo: 4
 - Mar de Fondo: 4
 - Progreso: 4
 - Platense de Montevideo: 4
 - Oriental de La Paz: 4
+- Miramar: 3
+- Artigas de Montevideo: 3
 - Huracán de Paso de la Arena: 3
 - Villa Teresa: 3
-- Miramar: 2
 - Tiro Federal de Montevideo: 2
+- Maroñas de Montevideo: 2
 - Olivol: 2
 - Canillitas: 2
 - Huracán Buceo: 2
 - Misiones: 2
 - Salus: 2
 - El Tanque Sisley: 2
-- Independencia: 1
+- Defensor Sporting: 1
 - Charley: 1
 - Worcester de Montevideo: 1
 - Liverpool de Montevideo: 1
@@ -305,10 +314,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Belgrano de Montevideo: 1
 - Washington de Montevideo: 1
 - Oriental: 1
-- Maroñas de Montevideo: 1
 - Deportivo Juventud de Montevideo: 1
-- Última Hora de Montevideo: 1
-- Bolton Wanderers de Montevideo: 1
+- Wilson: 1
+- Montevideo Olimpia: 1
 - San Carlos de Montevideo: 1
 - Rosarino Central: 1
 - Danubio: 1
@@ -333,35 +341,35 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Edição | Campeão | Vice |
 |---|---|---|
-| 1913 | Independencia | — |
+| 1913 | Defensor Sporting | — |
 | 1914 | Charley | — |
-| 1915 | Worcester de Montevideo | — |
-| 1916 | Liverpool de Montevideo | — |
+| 1915 | Worcester de Montevideo | Liverpool de Montevideo |
+| 1916 | Liverpool de Montevideo | Sayago |
 | 1917 | Miramar | — |
 | 1918 | Fénix | — |
 | 1919 | Lito | — |
 | 1920 | Colón de Montevideo | — |
-| 1921 | Bella Vista | — |
+| 1921 | Bella Vista | Uruguayo |
 | 1922 | Capurro | — |
 | 1923 | Belgrano de Montevideo | — |
 | 1924 | Washington de Montevideo | — |
 | 1926 | Tiro Federal de Montevideo | — |
-| 1927 | Tiro Federal de Montevideo | — |
+| 1927 | Tiro Federal de Montevideo | Basáñez |
 | 1928 | Oriental | — |
 | 1930 | Maroñas de Montevideo | — |
 | 1931 | Deportivo Juventud de Montevideo | — |
-| 1932 | Última Hora de Montevideo | — |
-| 1933 | La Luz | — |
-| 1934 | Artigas de Montevideo | — |
-| 1935 | Bolton Wanderers de Montevideo | — |
+| 1932 | Wilson | — |
+| 1933 | Montevideo Olimpia | — |
+| 1934 | Maroñas de Montevideo | — |
+| 1935 | Miramar | — |
 | 1936 | Uruguay Montevideo | — |
 | 1937 | Miramar | — |
 | 1938 | Artigas de Montevideo | — |
-| 1939 | San Carlos de Montevideo | — |
+| 1939 | San Carlos de Montevideo | Olivol |
 | 1940 | Rosarino Central | — |
-| 1941 | Olivol | — |
-| 1942 | Fénix | — |
-| 1943 | Danubio | — |
+| 1941 | Olivol | Maroñas de Montevideo |
+| 1942 | Fénix | Olivol |
+| 1943 | Danubio | Deportivo Juventud de Montevideo |
 | 1944 | Olivol | — |
 | 1945 | Bahía de Montevideo | — |
 | 1946 | Canillitas | — |
@@ -372,15 +380,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1951 | Cerrito | — |
 | 1952 | Mar de Fondo | — |
 | 1953 | Canillitas | — |
-| 1954 | Colón de Montevideo | — |
+| 1954 | Colón de Montevideo | Misiones |
 | 1955 | Uruguay Montevideo | — |
 | 1956 | Progreso | — |
 | 1957 | Uruguay Montevideo | — |
 | 1958 | Mar de Fondo | — |
-| 1959 | Bella Vista | — |
+| 1959 | Bella Vista | La Luz |
 | 1960 | Huracán Buceo | — |
 | 1961 | Mar de Fondo | — |
-| 1962 | La Luz | — |
+| 1962 | La Luz | Boston River |
 | 1963 | Progreso | — |
 | 1964 | Platense de Montevideo | — |
 | 1965 | Uruguay Montevideo | — |
@@ -392,32 +400,32 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1971 | Misiones | — |
 | 1972 | Salus | — |
 | 1973 | Villa Española | — |
-| 1974 | Misiones | — |
+| 1974 | Misiones | La Luz |
 | 1975 | Progreso | — |
 | 1976 | La Luz | — |
 | 1977 | Salus | — |
 | 1978 | Progreso | — |
-| 1979 | Universidad Mayor de Montevideo | — |
-| 1980 | Villa Española | — |
+| 1979 | Universidad Mayor de Montevideo | El Tanque Sisley |
+| 1980 | Villa Española | Uruguay Montevideo |
 | 1981 | Platense de Montevideo | — |
-| 1982 | Cerrito | — |
+| 1982 | Cerrito | Parque del Plata |
 | 1983 | Huracán de Paso de la Arena | — |
 | 1984 | Villa Teresa | — |
 | 1985 | Sportivo Italiano de Montevideo | — |
 | 1986 | El Tanque Sisley | — |
 | 1987 | Villa Española | — |
 | 1988 | Colón de Montevideo | — |
-| 1989 | Basáñez | — |
-| 1990 | Huracán de Paso de la Arena | — |
-| 1991 | Fénix | — |
-| 1992 | La Luz | — |
-| 1993 | Uruguay Montevideo | — |
-| 1994 | Platense de Montevideo | Villa Teresa |
+| 1989 | Basáñez | La Luz |
+| 1990 | Huracán de Paso de la Arena | La Luz |
+| 1991 | Fénix | Villa Teresa |
+| 1992 | La Luz | Villa Española |
+| 1993 | Uruguay Montevideo | Juventud de Las Piedras |
+| 1994 | Platense de Montevideo | Juventud de Las Piedras |
 | 1995 | Juventud de Las Piedras | — |
 | 1996 | Villa Española | El Tanque Sisley |
 | 1997 | El Tanque Sisley | Villa Teresa |
 | 1998 | Cerrito | Villa Teresa |
-| 1999 | Villa Teresa | Huracán de Paso de la Arena |
+| 1999 | Villa Teresa | Uruguay Montevideo |
 | 2000 | Colón de Montevideo | Oriental de La Paz |
 | 2001 | La Luz | Boston River |
 | 2002 | Uruguay Montevideo | La Luz |
@@ -425,11 +433,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2004 | Oriental de La Paz | Boston River |
 | 2005 | Platense de Montevideo | Boston River |
 | 2006 | Boston River | Alto Perú |
-| 2007/08 | Oriental de La Paz | Villa Teresa |
+| 2007 | Oriental de La Paz | Villa Teresa |
 | 2008/09 | Oriental de La Paz | Montevideo City Torque |
 | 2009/10 | Huracán de Paso de la Arena | Uruguay Montevideo |
-| 2010/11 | Villa Teresa | Platense de Montevideo |
-| 2011/12 | Montevideo City Torque | — |
+| 2010/11 | Villa Teresa | Colón de Montevideo |
+| 2011/12 | Montevideo City Torque | Canadian |
 | 2012/13 | Canadian | Basáñez |
 | 2013/14 | Villa Española | Oriental de La Paz |
 | 2014/15 | Oriental de La Paz | Basáñez |
@@ -437,13 +445,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2017 | Albion de Montevideo | Colón de Montevideo |
 | 2018 | Bella Vista | Colón de Montevideo |
 | 2019 | Rocha FC | Uruguay Montevideo |
-| 2020 | Uruguay Montevideo | Basáñez |
+| 2020 | Uruguay Montevideo | Colón de Montevideo |
 | 2021 | Miramar Misiones | La Luz |
 | 2022 | Tacuarembó | Oriental de La Paz |
-| 2023 | Colón de Montevideo | Basáñez |
+| 2023 | Colón de Montevideo | Cooper |
 | 2024 | Artigas de Montevideo | Central Español |
-| 2025 | Paysandú FC | Durazno FC |
-| 2026 | Bella Vista | Deportivo Colonia |
+| 2025 | Paysandú FC | Huracán de Paso de la Arena |
+| 2026 | Bella Vista | — |
 
 **Rebaixados marcados na classificação:** 0 em 0 edições (só onde a tabela publicada marca a queda).
 
@@ -455,24 +463,37 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2003: Albion de Montevideo -3
 - 2003: Alto Perú +3
 - 2010/11: Oriental de La Paz -12
+- 2011/12: Canadian +3
+- 2011/12: Platense de Montevideo -3
 
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/uru-3/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 2)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 4)
 
 - **uru2010 · 1451:** «record at disqualification:» → «»: retrospecto do Basáñez desclassificado (não é linha da tabela)
 - **uru2010 · 1669:** «record at disqualification:» → «»: retrospecto do Basáñez desclassificado (não é linha da tabela)
+- **uru2024 · 2141:** «;: Joaquín» → «; Joaquín»: erro de digitação da página: ';:' entre os autores dos dois clubes
+- **uru2024 · 2423:** «[Dec 30. Paladino» → «[Dec 30, Paladino»: erro de digitação da página: ponto no lugar da vírgula da data
+
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 5)
+
+- **2006 · uru3-06:65:** [vale o placar de campo, gm = 0, gv = 2, nota = abandonado aos 50 min com 0-2; os 40 min restantes não foram jogados (sem importância para a classificação) e o resultado ficou (RSSSF uru3-06, linhas 65 a 68)] abandonado aos 50' com 0-2; o resultado ficou (uru3-06:68): um jogo só (URU3-019)
+- **2006 · uru3-06:68:** [descartado] a mesma partida da linha 65 (o 'result stood' de 01/11): sai (URU3-019)
+- **1999 · uru3-99:275:** [autores = ] 0-0; o texto entre colchetes é a escalação, não autores (uru3-99:276)
+- **1999 · uru3-99:289:** [autores = 20': Javier Méndez; 64': Jorge Grive] autores da linha 290; a linha 291 é a dos cartões vermelhos
+- **1999 · uru3-99:294:** [autores = 41': Eduardo Rodríguez] autor da linha 295; as linhas 296-305 são escalações
 
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 2)
 
 - **2021 · uru2021:1696:** tabela de início da Segunda Fase (pontos e gols trazidos da Primera Fase, sem jogos)
 - **2021 · uru2021:1785:** tabela final da Segunda Fase com os pontos e os gols trazidos da Primera Fase (ajustados)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 3)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 4)
 
 - **1996:** A página da RSSSF começa na 3ª rodada da 1ª fase: faltam as rodadas 1 e 2 (por isso a tabela da 1ª fase tem 1 ou 2 jogos a mais por clube).
+- **2020:** Platense: a página diz "3 points deducted" (uru2020, linha 1669), mas a tabela do Grupo A dá 2 pontos com 0 vitórias e 2 empates (0 x 3 + 2): a punição não aparece nos números, e fica de fora (URU3-011; a regra comum só aceita a punição que fecha com a tabela).
 - **2021:** Segunda Fase em turno único com os pontos e os gols trazidos da Primera Fase (os do Grupo A multiplicados por 10/9): as tabelas dela somam as duas fases e ficam fora da conferência.
 - **2026:** Torneo Inicial (três séries e mata-mata) e Torneo Final (turno único entre os 6 primeiros de cada série): a última rodada do Torneo Final e o Segundo Ascenso ainda sem resultado na página (D-30); os Repechajes foram cancelados.
 
@@ -536,8 +557,8 @@ Código em `coleta/uru-3/`:
 |---|---|
 | `autores.py` | Autores dos gols como a RSSSF escreve -> lista de gols por lado. |
 | `baixar_rsssf.py` | Baixa da RSSSF as páginas do 3º nível uruguaio para data/coleta/uru-3/rsssf/: as listas de campeões (uru3champ.html: |
-| `baixar_wikipedia.py` | Baixa da Wikipédia em espanhol o texto-fonte das páginas da 2ª divisão uruguaia para data/coleta/uru-3/wikipedia/: |
-| `campeoes_wiki.py` | Segunda fonte do campeão do 3º nível uruguaio (uru-3): por ora nenhuma (as listas da RSSSF, uru3champ.html e |
+| `baixar_wikipedia.py` | Baixa da Wikipédia em espanhol o texto-fonte (wikitexto) das páginas do 3º nível uruguaio para data/coleta/uru-3/wikipedia/ |
+| `campeoes_wiki.py` | Segunda fonte do 3º nível uruguaio (uru-3): a tabela "Ediciones disputadas" do artigo "Primera División Amateur de |
 | `clubes_uru3.py` | Clubes do 3º nível uruguaio (uru-3): os da uru-2 (coleta/uru-2/clubes_uru2.py, que já inclui a uru-copa e a uru-1) mais os |
 | `conferir.py` | Conferência de cada edição da uru-2: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
 | `edicoes.py` | Edições do 3º nível uruguaio (uru-3): o 3º nível de cada época, de 1913 a 2026 (escopo A, ok do Guilherme em 16/12/2026), |

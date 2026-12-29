@@ -248,7 +248,10 @@ EDICOES += [
        obs="as quartas de final vêm sem título na página (depois das tabelas da 2ª divisão)"),
     ed("1998", 1998, 1998, [_secao("chile98", r"^NB: Primera B teams refused", r"^Chile Second Level")],
        [(r"^Primera A:", GRU)] + KO, obs="sem os clubes da Primera B, que se recusaram a jogar"),
+    # parte 3b (25/12/2026): na fase de grupos a RSSSF põe público e árbitro no colchete do jogo ("[10000, Aros]"): a nota
+    # diz o que é cada um (o importador comum das copas não grava o público da RSSSF na coluna; fica na observação)
     ed("2000", 2000, 2000, [_secao("chile00", r"^COPA CARRANZA", r"^TORNEO NACIONAL")], [(r"^Tables:", GRU)] + KO,
+       trocas=[(r"\[(\d{3,6}),\s*([A-ZÁÉÍÓÚÑ][^\]\d;]*?)\s*\]", r"[público \1; árbitro \2]")],
        obs="Copa Carranza; os vencedores dos grupos jogam o mata-mata do \"Torneo de Apertura\""),
     ed("2008/09", 2008, 2009, [_secao("chilecup08", r"^\"Copa Chile 2008", r"^20\d\d$")],
        [(r"^Preliminary Round", PRE), (r"^First Phase", P1), (r"^Second Phase", P2), (r"^Third Phase", P3)] + KO),

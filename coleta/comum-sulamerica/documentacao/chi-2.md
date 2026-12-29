@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 92, de 1935 a 2026; 20 sem jogos.
-- **Jogos:** 14339 (14330 com placar); **gols:** 39894; **gols com autor:** 6411 (16%); **cartões:** 0.
-- **Clubes:** 83; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
+- **Jogos:** 14339 (14325 com placar); **gols:** 39877; **gols com autor:** 6416 (16%); **cartões:** 0.
+- **Clubes:** 83; **artilheiros:** 9 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 76 edições; **tabelas publicadas guardadas para conferência:** 1743 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 8c115538f.
+- **No banco:** ainda não; **último commit do pacote:** e9465198d.
 - **Observação da competição:** 2ª divisão chilena de 1935 a 2026, com o torneio de cada época: Serie B (1935-1941, a divisão de baixo da liga profissional), División de Ascenso (1943-1948), División de Honor Amateur (1949-1951), Segunda División (1952-1995), Primera B (1996-2024) e Liga de Ascenso (2025 em diante). Uma edição por título da lista de campeões (RSSSF até 2020, Wikipédia em espanhol de 2021 em diante); 1997 com Apertura e Clausura e os torneios de Transición de 2013 e 2017 à parte. Jogos de 1952 a 1983 e de 1996 a 2026 (2012 e 2013/14 só as fases finais); de 1984 a 1995, as tabelas e as liguillas; antes de 1952, só o campeão e o vice.
 
 ## 2. Edições, fontes e regras
@@ -52,8 +52,8 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 41.
-- **Edições com alguma tabela divergente** (32; motivo no relatório, na edição): 1952, 1957, 1958, 1960, 1961, 1967, 1968, 1970, 1973, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1989, 1996, 1997 Apertura, 1997 Clausura, 2002, 2003, 2004, 2005, 2008, 2009, 2010, 2016/17, 2021, 2024.
+- **Edições em que todas as tabelas fecham com os jogos:** 40.
+- **Edições com alguma tabela divergente** (33; motivo no relatório, na edição): 1952, 1957, 1958, 1960, 1961, 1967, 1968, 1970, 1973, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1989, 1996, 1997 Apertura, 1997 Clausura, 2002, 2003, 2004, 2005, 2008, 2009, 2010, 2016/17, 2021, 2023, 2024.
 - **Edições sem tabela para conferir** (19): 1935, 1936, 1937, 1938, 1940, 1941, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1992, 1993, 1994, 1995.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
@@ -71,8 +71,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 2537 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 1839 | 1% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 11 | 1055 | 75% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 2660 | 100% | 0% | 99% | 1% | 0% | 0% | 77% | 0.0 |
-| 2010s | 11 | 1781 | 85% | 0% | 97% | 2% | 0% | 0% | 20% | 0.0 |
+| 2000s | 10 | 2660 | 84% | 0% | 99% | 1% | 0% | 0% | 77% | 0.0 |
+| 2010s | 11 | 1781 | 100% | 0% | 97% | 2% | 0% | 0% | 20% | 0.0 |
 | 2020s | 7 | 1739 | 100% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
@@ -171,7 +171,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1999: 2 grupos + pontos corridos
 - 2000: pontos corridos
 - 2001: 4 grupos + pontos corridos
-- 2002: 2 grupos + pontos corridos + 2 grupos + pontos corridos
+- 2002: 2 grupos + pontos corridos + 2 grupos + pontos corridos + desempate
 - 2003: 4 grupos + pontos corridos
 - 2004: 3 grupos + pontos corridos
 - 2005: 3 grupos + pontos corridos + desempate
@@ -217,7 +217,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1999: Primeira fase (grupos, 2 grupos); Segunda fase (liga)
 - 2000: Apertura (liga); Primeira fase (liga)
 - 2001: Primeira fase (grupos, 4 grupos); Segunda fase (liga)
-- 2002: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Segunda fase (grupos, 2 grupos); Fase final (liga)
+- 2002: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Segunda fase (grupos, 2 grupos); Fase final (liga); Desempate do 6º lugar (mata_mata, jogo_unico)
 - 2003: Primeira fase (grupos, 4 grupos); Segunda fase (liga)
 - 2004: Primeira fase (grupos, 3 grupos); Terceira fase (liga); Segunda fase (liga)
 - 2005: Primeira fase (grupos, 3 grupos); Segunda fase (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
@@ -229,7 +229,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2011: Apertura (liga); Apertura: Segunda fase (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2013 Transición: Primeira fase (grupos, 2 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2013/14: Primeira fase (liga); Final (mata_mata, ida_volta)
-- 2015/16: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2015/16: Primeira fase (liga); Apertura: Semifinal (mata_mata, ida_volta); Apertura: Final (mata_mata, ida_volta); Clausura: Semifinal (mata_mata, ida_volta); Clausura: Final (mata_mata, ida_volta); Final da promoção (mata_mata, ida_volta)
 - 2017 Transición: Primeira fase (liga); Semifinal (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2018: Primeira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2019: Primeira fase (liga); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico); Final da promoção (mata_mata, jogo_unico)
@@ -497,14 +497,35 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 2)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 16)
 
 - **chile09 · 2170:** «Dep.  Concepción» → «Dep. Concepción»: espaço duplo no nome partia o visitante em "Dep"
 - **chile72 · 673:** «Bádminton» → «San Luis»: o Bádminton caiu em 1971 e não joga 1972; o San Luis é o clube que falta na rodada 25 e a linha dele na tabela fecha com o jogo
+- **chile02 · 1366:** «Quintanilla 78-pen» → «Quintanilla 78pen»: "78-pen": pênalti aos 78'
+- **chile02 · 1756:** «Jirón 39pe,» → «Jirón 39pen,»: "39pe": pênalti aos 39'
+- **chile03 · 1938:** «[abandoned in 83';» → «[abandoned in 83'; result stood]»: o "result stood]" da linha de baixo (a dos autores) é o fim da nota do jogo
+- **chile03 · 1939:** «Sergio Núñez 53]                   result stood]» → «Sergio Núñez 53]»: o "result stood]" vai para a nota do jogo (linha de cima)
+- **chile05 · 1573:** «David Bascuñant 82pe]» → «David Bascuñant 82pen]»: "82pe": pênalti aos 82'
+- **chile05 · 1743:** «Leonardo Bascur 33)9]» → «Leonardo Bascur]»: "33)9": minuto ilegível (33 ou 39), fica sem minuto
+- **chile05 · 1836:** «[abandoned in 91'; score» → «[abandoned in 91'; score stood]»: o "stood]" da linha de baixo (a dos autores) é o fim da nota do jogo
+- **chile05 · 1837:** «Cristián Vera 90]            stood]» → «Cristián Vera 90]»: o "stood]" vai para a nota do jogo
+- **chile06 · 1510:** «Héctor Pericás 26)]» → «Héctor Pericás 26]»: parêntese que sobra
+- **chile06 · 1901:** «Carlos Galdames 20)]» → «Carlos Galdames 20]»: parêntese que sobra
+- **chile07 · 1777:** «Marco González 86}» → «Marco González 86]»: "}" no lugar do "]"
+- **chile09 · 1743:** «Carlos Escudero 34] ´» → «Carlos Escudero 34]»: acento solto depois do colchete
+- **chile09 · 2192:** «Pablo López   [38]» → «Pablo López 38]»: colchete a mais antes do minuto
+- **chile2010 · 1658:** «Marcelo Corrales 1 (40")]» → «Marcelo Corrales]»: "1 (40\")": minuto ilegível (1 ou 40), fica sem minuto
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 1)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 8)
 
 - **2021 · wiki-es_2021:1769:** [wo_v, gm = 2, gv = 1] 0-3 do Tribunal de Disciplina da ANFP ("San Marcos de Arica fue sancionado con un marcador de 0-3 frente a Barnechea", Wikipédia em espanhol (Primera B de Chile 2021, seção "Sanciones")); em campo 2-1 (transfermarkt)
+- **2023 · wiki-es_2023:2678:** [wo_v, gm = 0, gv = 0] 0-3 do Tribunal de Disciplina da ANFP (05/10/2023: o La Serena escalou Henry Sanhueza, suspenso); em campo 0-0 (nota da Wikipédia em espanhol, Primera B de Chile 2023)
+- **2024 · wiki-es_2024:2170:** [wo_v, gm = None, gv = None, obs = não disputado (cancelado): o Tribunal Autónomo de Disciplina deu a vitória ao Deportes Recoleta ("Barnechea es perdedor de este partido por el marcador de 3 - 0")] cancelado; 0-3 do Tribunal Autónomo de Disciplina contra o Barnechea (nota da Wikipédia em espanhol, Primera B de Chile 2024): W.O. sem gols (D-59)
+- **2024 · wiki-es_2024:2228:** [wo_m, gm = None, gv = None, obs = não disputado (cancelado): o Tribunal Autónomo de Disciplina deu a vitória ao Rangers de Talca ("Barnechea es perdedor de este partido por el marcador de 3 - 0")] cancelado; 0-3 do Tribunal Autónomo de Disciplina contra o Barnechea (nota da Wikipédia em espanhol, Primera B de Chile 2024): W.O. sem gols (D-59)
+- **2024 · wiki-es_2024:2288:** [wo_v, gm = None, gv = None, obs = não disputado (cancelado): o Tribunal Autónomo de Disciplina deu a vitória ao Deportes La Serena ("Barnechea es perdedor de este partido por el marcador de 3 - 0")] cancelado; 0-3 do Tribunal Autónomo de Disciplina contra o Barnechea (nota da Wikipédia em espanhol, Primera B de Chile 2024): W.O. sem gols (D-59)
+- **2024 · wiki-es_2024:2896:** [wo_v, gm = None, gv = None, obs = não disputado (falta de garantias de segurança): o Tribunal deu a vitória à Universidad de Concepción ("Santiago Wanderers es perdedor de este partido por el marcador de 0 - 3")] não disputado; 0-3 do tribunal contra o Santiago Wanderers (nota da Wikipédia em espanhol, Primera B de Chile 2024): W.O. sem gols (D-59)
+- **2024 · wiki-es_2024:2217:** [gm = 1, gv = 0] 1-0 pela tabela da RSSSF (chile2024:793), pela tabela da própria Wikipédia (Deportes La Serena 42-15, Santiago Morning 35-35) e pelo transfermarkt; a linha do jogo na Wikipédia dá 2-1
+- **2002 · chile02:1659:** [fase = Desempate do 6º lugar, grupo = , rodada = None] "Sixth Place Playoff" (chile02:1658), desempate entre os empatados em 6º do grupo A: fora da tabela do grupo (que fecha com os 14 jogos de cada um)
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 1)
 
@@ -514,7 +535,7 @@ Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relat�
 
 - **2020 · wiki-es_2020:2798:** tabela da Wikipédia com vitórias, empates e derrotas zerados (a da RSSSF, chile2020, fecha com os jogos)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 76)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 92)
 
 - **1935:** Serie B: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final.
 - **1936:** Serie B: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final.
@@ -535,6 +556,7 @@ Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relat�
 - **1972:** Rodada 25: "Lister Rossel 1-1 Bádminton" na RSSSF é o jogo do San Luis (o Bádminton caiu em 1971 e não joga 1972; com o jogo a linha do San Luis fecha com a tabela): CONSERTA_TEXTO.
 - **1972:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **2017 Transición:** A final da Liguilla de Promoción (Unión La Calera x Santiago Wanderers, o último da 1ª divisão) é a promoção contra a 1ª divisão: fase "Desempate da promoção", fora da campanha; o Wanderers sai da classificação (CHI2-006). A semifinal (San Marcos de Arica x La Calera) é interna da 2ª e fica.
+- **2017 Transición:** CHI2-025: os pênaltis da volta da final da promoção (Santiago Wanderers 0-1 Unión La Calera, 4-5) já estavam no pacote desde a parte 1c (leitor comum da Wikipédia, {{small}}).
 - **1974:** A lista de campeões da RSSSF dá o Everton; a página da temporada da própria RSSSF (chile74, "Santiago Morning - Champions" na tabela final) e a Wikipédia em espanhol (as duas finais, com a revista Estadio) dão o Santiago Morning, com o Everton de vice: fica o Santiago Morning.
 - **1969:** De 1969 a 1983 a seção da 2ª divisão da RSSSF abre com o "Campeonato de Apertura" (torneio sem título, com bônus para o Campeonato Oficial): fica de fora; o trecho começa no Campeonato Oficial. Os pontos de bônus estão nas tabelas (o ajuste vai para a classificação).
 - **1970:** De 1969 a 1983 a seção da 2ª divisão da RSSSF abre com o "Campeonato de Apertura" (torneio sem título, com bônus para o Campeonato Oficial): fica de fora; o trecho começa no Campeonato Oficial. Os pontos de bônus estão nas tabelas (o ajuste vai para a classificação).
@@ -565,9 +587,11 @@ Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relat�
 - **1998:** A Tercera División da página (linha 1002 em diante) fica de fora.
 - **2000:** O "APERTURA" (fase de grupos) e o "NACIONAL" (o campeonato de 30 rodadas) estão juntos na página: o Apertura vira fase ("Apertura").
 - **2009:** Apertura e Clausura com a etapa regional (zonas Norte e Sul) e a nacional: a tabela de cada torneio inteiro é conferida com as duas etapas. as linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
+- **2009:** CHI2-023: autores com erro de digitação da página (colchete, parêntese ou "pe" a mais) corrigidos no texto (CONSERTA_TEXTO); "result stood" vai para a nota do jogo.
 - **2012:** A RSSSF e a Wikipédia em espanhol só têm as tabelas e as fases finais da Primera B de 2012.
 - **2013/14:** A RSSSF e a Wikipédia em espanhol só têm as tabelas e a liguilla do 2º acesso.
 - **2015/16:** Os jogos são os da Wikipédia em espanhol (primeira e segunda rodada e a liguilla pós-temporada); da RSSSF ficam as tabelas e os jogos que a Wikipédia não traz (o mesmo jogo com outro nome de fase sai).
+- **2015/16:** CHI2-026: as liguillas pós-temporada da Wikipédia em espanhol são do Apertura ("primera rueda") e do Clausura ("segunda rueda"): "Apertura: Semifinal/Final" e "Clausura: Semifinal/Final"; a "Final de la Liguilla por el 2º Ascenso" (Everton x Deportes Puerto Montt) é a "Final da promoção".
 - **2020:** A tabela da Wikipédia em espanhol (linha 2798) vem com vitórias, empates e derrotas zerados: fica fora da conferência; a da RSSSF fecha com os jogos.
 - **2021:** Os jogos são os da Wikipédia em espanhol; a tabela da RSSSF difere em gols de alguns clubes (sem outra fonte com os jogos).
 - **2021:** San Marcos de Arica (CHI2-010, CHI2-016): o Tribunal de Disciplina da ANFP tirou 23 pontos (caso Zederick Vega, jogador mal inscrito em 12 jogos) e deu 0-3 ao Barnechea (em campo 2-1, 25/07); o Cobreloa x San Marcos da rodada 17 ("# - #" na página) foi dado 0-3 ao San Marcos. Com isso a campanha dá os 16 pontos das tabelas da RSSSF e da Wikipédia (Wikipédia em espanhol (Primera B de Chile 2021, seção "Sanciones")). O "[-1]" da RSSSF no San Marcos sai (é a outra forma de chegar aos 16); o do Cobreloa fica (marca explícita da RSSSF; a Wikipédia não tem punição do Cobreloa).
@@ -581,17 +605,30 @@ Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relat�
 - **1968:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1973:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1975:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
+- **1975:** CHI2-018 (D-75): o artilheiro da ficha da Wikipédia em espanhol (Jaime Fonseca, 24) saiu: fonte única (a RSSSF não tem o artilheiro da 2ª divisão de 1975).
 - **1977:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1978:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1997 Apertura:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1997 Clausura:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **2002:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
+- **2002:** CHI2-023: autores com erro de digitação da página ("78-pen", "39pe") corrigidos no texto (CONSERTA_TEXTO).
+- **2002:** O "Sixth Place Playoff" do grupo A (Deportes Melipilla 2-1 Deportes La Serena, 15/09, em Viña del Mar, com juvenis; chile02:1658) é desempate do 6º lugar: sai da tabela do grupo e da campanha.
 - **2003:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
+- **2003:** CHI2-023: autores com erro de digitação da página (colchete, parêntese ou "pe" a mais) corrigidos no texto (CONSERTA_TEXTO); "result stood" vai para a nota do jogo.
 - **2004:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **2005:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
+- **2005:** CHI2-023: autores com erro de digitação da página (colchete, parêntese ou "pe" a mais) corrigidos no texto (CONSERTA_TEXTO); "result stood" vai para a nota do jogo.
 - **2008:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **2010:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
+- **2010:** CHI2-023: autores com erro de digitação da página (colchete, parêntese ou "pe" a mais) corrigidos no texto (CONSERTA_TEXTO); "result stood" vai para a nota do jogo.
 - **2024:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
+- **2024:** CHI2-016: os três jogos cancelados do Barnechea (com Recoleta, Rangers e La Serena) e Santiago Wanderers x Universidad de Concepción (não disputado) são decisão do tribunal: W.O. sem gols (D-59), com a nota.
+- **2024:** CHI2-017: La Serena x Santiago Morning (31/07) é 1-0 (tabela da RSSSF, tabela da Wikipédia e transfermarkt), não 2-1 como a linha do jogo na Wikipédia.
+- **2014/15:** CHI2-025: as datas dos jogos da fase regular vêm do anexo da Wikipédia em espanhol ("Anexo:Primera B de Chile 2014-2015 - Resultados de la Fase Regular", es_2014-15-resultados.txt), pelo mesmo mandante, visitante e placar.
+- **2023:** CHI2-016: La Serena x Deportes Iquique (23/09) foi 0-0 em campo; o Tribunal de Disciplina deu o 0-3 ao Iquique (La Serena escalou um suspenso): sem gols, pontos para o Iquique (D-59).
+- **2023:** CHI2-017: Deportes Puerto Montt 0-0 Cobreloa e San Luis 1-0 Deportes Temuco (06/03) ficam: a tabela da RSSSF (chile2023) fecha com os dois placares da Wikipédia; o transfermarkt (1-2 e 0-3) fica sozinho.
+- **2006:** CHI2-023: autores com erro de digitação da página (colchete, parêntese ou "pe" a mais) corrigidos no texto (CONSERTA_TEXTO); "result stood" vai para a nota do jogo.
+- **2007:** CHI2-023: autores com erro de digitação da página (colchete, parêntese ou "pe" a mais) corrigidos no texto (CONSERTA_TEXTO); "result stood" vai para a nota do jogo.
 
 ### Identidade dos clubes
 

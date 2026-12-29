@@ -16,4 +16,4 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/per-c
 
 **Regras do pacote:** W.O. com o placar dado e `resultado_especial` "wo"; pênaltis nos campos de pênaltis (o jogo fica empatado); campeão = vencedor da final (agregado, depois pênaltis), conferido com a Wikipédia; classificação calculada (fase alcançada, pontos, vitórias, saldo, gols pró); artilheiros pela contagem dos gols com autor quando ao menos 95% dos gols têm autor e uma 2ª fonte confere (D-75). Sem cartões; público só nos jogos ligados à ESPN; estádio e cidade da ESPN ou, sem ela, do local que a RSSSF escreve ao lado do jogo; prorrogação na observação ("com prorrogação").
 
-**Artilheiros das fontes (D-75, PERCB-001):** 2021: Yorleys Mena (César Vallejo), 3 gols — RSSSF (peru2021, Topscorers Copa Bicentenario 2021) e Wikipédia (es), ficha da edição.
+**Artilheiros das fontes (D-75):** 2021: Yorleys Mena (César Vallejo), 3 gols — RSSSF (peru2021, Topscorers Copa Bicentenario 2021) e Wikipédia (es), ficha da edição.

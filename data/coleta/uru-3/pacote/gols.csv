@@ -138,190 +138,206 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0045,El Tanque Sisley,Marcelo Durán,10,,normal,RSSSF
 1998-0045,El Tanque Sisley,Marcelo Dopazo,75,,penalti,RSSSF
 1998-0045,Villa Teresa,Richard González,47,,normal,RSSSF
-1999-0001,Uruguay Montevideo,: Raúl Traverso,46,,normal,RSSSF
-1999-0001,Uruguay Montevideo,: Raúl Traverso,54,,normal,RSSSF
-1999-0001,Uruguay Montevideo,: Raúl Traverso,56,,normal,RSSSF
-1999-0001,Albion de Montevideo,: Martín Araújo,34,,normal,RSSSF
-1999-0002,Oriental de La Paz,: Richard Negrete,47,,normal,RSSSF
-1999-0002,Oriental de La Paz,: Richard Negret,86,,normal,RSSSF
-1999-0003,Boston River,: Osvaldo Verdi,5,,normal,RSSSF
-1999-0003,Boston River,: Víctor Monzón,26,,normal,RSSSF
-1999-0003,Boston River,: Pablo Revello,78,,normal,RSSSF
-1999-0003,Alto Perú,: Álvaro Merlino,38,,normal,RSSSF
-1999-0003,Alto Perú,: Álvaro Merlino,50,,normal,RSSSF
-1999-0003,Alto Perú,: Edison Márquez,69,,normal,RSSSF
-1999-0003,Alto Perú,: Edison Márquez,89,,normal,RSSSF
-1999-0004,Villa Teresa,: Luis Baksa,31,,normal,RSSSF
-1999-0005,Platense de Montevideo,: Rubén Díaz,30,,normal,RSSSF
-1999-0005,Platense de Montevideo,: Rubén Díaz,85,,normal,RSSSF
-1999-0006,Oriental de La Paz,: Yany Rodríguez,60,,penalti,RSSSF
-1999-0007,Villa Teresa,: Eduardo Rodríguez,4,,normal,RSSSF
-1999-0007,La Luz,: Bruno Sinkielviez,38,,normal,RSSSF
-1999-0008,Huracán de Paso de la Arena,: Paulo Carnales,8,,normal,RSSSF
-1999-0008,Huracán de Paso de la Arena,: Paulo Carnales,50,,normal,RSSSF
-1999-0008,Huracán de Paso de la Arena,: Paulo Carnales,75,,normal,RSSSF
-1999-0008,Huracán de Paso de la Arena,: Juan Delgado,88,,normal,RSSSF
-1999-0009,Uruguay Montevideo,: Traverso,20,,normal,RSSSF
-1999-0009,Uruguay Montevideo,: Traverso,68,,normal,RSSSF
-1999-0009,Uruguay Montevideo,: Traverso,80,,normal,RSSSF
-1999-0009,Boston River,: Wáshington Méndez,44,,normal,RSSSF
-1999-0010,Albion de Montevideo,: Federico Dos Santos,1,,normal,RSSSF
-1999-0010,Albion de Montevideo,: Carlos Acosta,25,,penalti,RSSSF
-1999-0010,Albion de Montevideo,: Federico Dos Santos,36,,normal,RSSSF
-1999-0010,Albion de Montevideo,: Carlos Soria,51,,normal,RSSSF
-1999-0010,Albion de Montevideo,: Luis Nave,75,,normal,RSSSF
-1999-0010,Albion de Montevideo,: Jorge Borreani,90,,normal,RSSSF
-1999-0010,Alto Perú,: Diego Benítez,73,,normal,RSSSF
-1999-0010,Alto Perú,: Darío Hernández,88,,normal,RSSSF
-1999-0011,Uruguay Montevideo,: Leonardo López,62,,normal,RSSSF
-1999-0011,Uruguay Montevideo,: Jorge Grive,76,,normal,RSSSF
-1999-0012,Deportivo Italiano de Montevideo,: Carlos Manuelián,23,,normal,RSSSF
-1999-0012,Deportivo Italiano de Montevideo,: Hebert Acuña,65,,normal,RSSSF
-1999-0013,La Luz,: Juan Muiño,73,,normal,RSSSF
-1999-0013,Oriental de La Paz,: Rafael Sánchez,30,,normal,RSSSF
-1999-0014,Huracán de Paso de la Arena,: Paulo Carnales,10,,normal,RSSSF
-1999-0015,Villa Teresa,: Sergio González,29,,normal,RSSSF
-1999-0015,Villa Teresa,: Eduardo Rodríguez,45,,normal,RSSSF
-1999-0015,Villa Teresa,: Sergio González,80,,normal,RSSSF
-1999-0016,Villa Teresa,: Martín Cardozo,63,,penalti,RSSSF
-1999-0016,Villa Teresa,: Juan Martínez,75,,normal,RSSSF
-1999-0016,Villa Teresa,: Sergio González,87,,normal,RSSSF
-1999-0016,Villa Teresa,: Martín Cardozo,88,,normal,RSSSF
-1999-0016,Alto Perú,: Edison Márquez,41,,normal,RSSSF
-1999-0017,Boston River,: Wéllington Miranda,31,,normal,RSSSF
-1999-0017,Boston River,: Gerardo Méndez,46,,normal,RSSSF
-1999-0017,Boston River,: Carlos Murguiondo,66,,normal,RSSSF
-1999-0017,Boston River,: Pablo Revello,81,,normal,RSSSF
-1999-0017,Boston River,: Pablo Revello,88,,normal,RSSSF
-1999-0017,Parque del Plata,: Luis Corio,7,,normal,RSSSF
-1999-0018,La Luz,: Juan Larrosa,13,,normal,RSSSF
-1999-0018,La Luz,: Juan Muiño,89,,normal,RSSSF
-1999-0018,Albion de Montevideo,: Carlos Soria,31,,normal,RSSSF
-1999-0019,Deportivo Italiano de Montevideo,: Adrián Alfaro,79,,normal,RSSSF
-1999-0019,Platense de Montevideo,: Rubén Díaz,89,,penalti,RSSSF
-1999-0020,Albion de Montevideo,: Marcos Sum,33,,normal,RSSSF
-1999-0020,Boston River,: Washington Méndez,85,,normal,RSSSF
-1999-0020,Boston River,: Víctor Monzón,88,,normal,RSSSF
-1999-0021,Parque del Plata,: Shinya Fujitz,53,,normal,RSSSF
-1999-0021,Parque del Plata,: Washington Siri,75,,normal,RSSSF
-1999-0021,Parque del Plata,: Washington Siri,88,,normal,RSSSF
-1999-0023,Uruguay Montevideo,: Hugo Pilo,45,,normal,RSSSF
-1999-0023,Uruguay Montevideo,: Washington González,89,,contra,RSSSF
-1999-0024,Huracán de Paso de la Arena,: Diego Ghione,23,,normal,RSSSF
-1999-0024,Huracán de Paso de la Arena,: Iván Guillauma,73,,normal,RSSSF
-1999-0024,Platense de Montevideo,: Alberto Acosta,87,,normal,RSSSF
-1999-0025,Uruguay Montevideo,: Raúl Traverso,56,,normal,RSSSF
-1999-0025,Uruguay Montevideo,: Sebastián Patiño,87,,normal,RSSSF
-1999-0025,Platense de Montevideo,: Ruben Díaz,17,,normal,RSSSF
-1999-0025,Platense de Montevideo,: Carlos Cabrera,39,,normal,RSSSF
-1999-0026,Oriental de La Paz,: Gonzalo Fontana,38,,normal,RSSSF
-1999-0026,Oriental de La Paz,: Fernando Reyes,73,,normal,RSSSF
-1999-0026,Oriental de La Paz,: Gonzalo Fontana,80,,normal,RSSSF
-1999-0026,Oriental de La Paz,: Rodolfo Cabrera,86,,normal,RSSSF
-1999-0026,Oriental de La Paz,: Richard Negrette,89,,normal,RSSSF
-1999-0027,Albion de Montevideo,: José Bono,17,,normal,RSSSF
-1999-0027,Albion de Montevideo,: Pablo Araújo,88,,normal,RSSSF
-1999-0028,Huracán de Paso de la Arena,: Álvaro Rosso,66,,normal,RSSSF
-1999-0028,Huracán de Paso de la Arena,: Roberto Botta,86,,normal,RSSSF
-1999-0028,Deportivo Italiano de Montevideo,: Darwin Barreto,44,,normal,RSSSF
-1999-0028,Deportivo Italiano de Montevideo,: Darwin Barreto,56,,normal,RSSSF
-1999-0028,Deportivo Italiano de Montevideo,: Ricardo Amaral,69,,normal,RSSSF
-1999-0029,Boston River,: Diego Ghiorsi,27,,normal,RSSSF
-1999-0029,Boston River,: Washington Méndez,74,,normal,RSSSF
-1999-0029,Boston River,: Carlos Murguiondo,90,,penalti,RSSSF
-1999-0030,Deportivo Italiano de Montevideo,: Darwin Barreto,28,,normal,RSSSF
-1999-0030,Uruguay Montevideo,: Antonio Silva,70,,normal,RSSSF
-1999-0031,Platense de Montevideo,: Carlos Cabrera,11,,normal,RSSSF
-1999-0031,Platense de Montevideo,: Rubén Díaz,75,,normal,RSSSF
-1999-0031,Platense de Montevideo,: Rubén Díaz,87,,normal,RSSSF
-1999-0032,Boston River,: Andrés Bazzano,46,,normal,RSSSF
-1999-0033,La Luz,: Juan Larrosa,1,,normal,RSSSF
-1999-0033,La Luz,: Bruno Sinkiewicz,5,,normal,RSSSF
-1999-0033,La Luz,: Raúl Sarabia,66,,normal,RSSSF
-1999-0033,La Luz,: Juan Muiño,73,,normal,RSSSF
-1999-0034,Oriental de La Paz,: Richard Negrette,1,,normal,RSSSF
-1999-0034,Oriental de La Paz,: Richard Negrette,60,,normal,RSSSF
-1999-0035,Uruguay Montevideo,: Jorge Grive,4,,normal,RSSSF
-1999-0035,Uruguay Montevideo,: Raúl Gervasio Traverso,12,,normal,RSSSF
-1999-0035,Uruguay Montevideo,: Leonardo López,52,,normal,RSSSF
-1999-0035,Uruguay Montevideo,: Leonardo López,69,,normal,RSSSF
-1999-0035,Uruguay Montevideo,: Raúl Gervasio Traverso,84,,normal,RSSSF
-1999-0035,Alto Perú,: Darío Hernández,44,,normal,RSSSF
-1999-0036,Oriental de La Paz,: Richard Negrette,49,,normal,RSSSF
-1999-0037,Deportivo Italiano de Montevideo,: Darwin Barreto,44,,normal,RSSSF
-1999-0037,Deportivo Italiano de Montevideo,: Darwin Barreto,51,,normal,RSSSF
-1999-0037,Deportivo Italiano de Montevideo,: Gonzalo Cabrera,65,,normal,RSSSF
-1999-0038,Huracán de Paso de la Arena,: Gustavo García,70,,normal,RSSSF
-1999-0041,Villa Teresa,: Edurado Rodríguez,28,,normal,RSSSF
-1999-0041,Uruguay Montevideo,: Sebastián Patiño,29,,normal,RSSSF
-1999-0042,La Luz,: Juan Muiño,8,,normal,RSSSF
-1999-0042,La Luz,: Luis Espinosa,17,,normal,RSSSF
-1999-0042,Deportivo Italiano de Montevideo,: Adrián Alfaro,23,,normal,RSSSF
-1999-0042,Deportivo Italiano de Montevideo,: Darwin Barreto,60,,normal,RSSSF
-1999-0043,Alto Perú,: Jorge Juan,5,,normal,RSSSF
-1999-0043,Alto Perú,: Alex Rodríguez,54,,normal,RSSSF
-1999-0043,Huracán de Paso de la Arena,: Diego Ghione,8,,normal,RSSSF
-1999-0043,Huracán de Paso de la Arena,: Paulo Carnales,33,,normal,RSSSF
-1999-0043,Huracán de Paso de la Arena,: Diego Ghione,44,,normal,RSSSF
-1999-0043,Huracán de Paso de la Arena,: Marcelo Castro,80,,normal,RSSSF
-1999-0044,Oriental de La Paz,: Leonardo Castro,73,,normal,RSSSF
-1999-0044,Oriental de La Paz,: Leonardo Castro,89,,normal,RSSSF
-1999-0046,Deportivo Italiano de Montevideo,: Darwin Barreto,9,,normal,RSSSF
-1999-0046,Oriental de La Paz,: Roberto Caballero,44,,normal,RSSSF
-1999-0047,Parque del Plata,: Shinya Fujita,17,,normal,RSSSF
-1999-0047,Parque del Plata,: Tetsu Inagaki,77,,normal,RSSSF
-1999-0047,Villa Teresa,: Gastón Méndez,16,,normal,RSSSF
-1999-0047,Villa Teresa,: Pablo De Simone,19,,normal,RSSSF
-1999-0047,Villa Teresa,: Alejandro Legris,37,,normal,RSSSF
-1999-0047,Villa Teresa,: Martín Cardozo,58,,normal,RSSSF
-1999-0047,Villa Teresa,: Javier Lucía,61,,normal,RSSSF
-1999-0047,Villa Teresa,: Martín Cardozo,74,,normal,RSSSF
-1999-0047,Villa Teresa,: Martín Cardozo,83,,normal,RSSSF
-1999-0047,Villa Teresa,: Gastón Coello,88,,normal,RSSSF
-1999-0048,Huracán de Paso de la Arena,: Paulo Carnales,8,,normal,RSSSF
-1999-0048,Huracán de Paso de la Arena,: Roberto Botta,67,,normal,RSSSF
-1999-0048,Albion de Montevideo,: Cristian Turenne,13,,normal,RSSSF
-1999-0048,Albion de Montevideo,: Martín Araújo,20,,normal,RSSSF
-1999-0049,Alto Perú,: Alex Rodríguez,11,,normal,RSSSF
-1999-0049,La Luz,: Ernesto Lencina,25,,normal,RSSSF
-1999-0050,Albion de Montevideo,: Jorge Borreani,41,,normal,RSSSF
-1999-0050,Albion de Montevideo,: Marcos Sum,60,,normal,RSSSF
-1999-0050,Albion de Montevideo,: Jorge Borreani,62,,normal,RSSSF
-1999-0050,Deportivo Italiano de Montevideo,: Adrián Alfaro,46,,normal,RSSSF
-1999-0050,Deportivo Italiano de Montevideo,: Gonzalo Techera,55,,normal,RSSSF
-1999-0051,Villa Teresa,: Martín Cardozo,2,,penalti,RSSSF
-1999-0051,Villa Teresa,: Martín Cardozo,8,,normal,RSSSF
-1999-0051,Villa Teresa,: Javier Lucía,9,,normal,RSSSF
-1999-0051,Villa Teresa,: Javier Lucía,87,,normal,RSSSF
-1999-0051,Huracán de Paso de la Arena,: Juan Delgado,36,,normal,RSSSF
-1999-0052,Parque del Plata,: Washington Siri,20,,normal,RSSSF
-1999-0052,Alto Perú,: Edison Márquez,12,,normal,RSSSF
-1999-0052,Alto Perú,: Edison Márquez,15,,normal,RSSSF
-1999-0052,Alto Perú,: Alex Rodríguez,35,,normal,RSSSF
-1999-0052,Alto Perú,: Jorge Juan,48,,normal,RSSSF
-1999-0052,Alto Perú,: Alex Rodríguez,76,,normal,RSSSF
-1999-0052,Alto Perú,: Alex Rodríguez,86,,normal,RSSSF
-1999-0054,Oriental de La Paz,: Richard Nalerio,5,,normal,RSSSF
-1999-0054,Huracán de Paso de la Arena,: Roberto Botta,67,,normal,RSSSF
-1999-0056,Oriental de La Paz,: Gonzalo Cabara,28,,normal,RSSSF
-1999-0056,Oriental de La Paz,: Gonzalo Cabara,59,,normal,RSSSF
-1999-0056,Oriental de La Paz,: Yanni Rodríguez,71,,penalti,RSSSF
-1999-0056,Oriental de La Paz,: Gonzalo Fontana,86,,normal,RSSSF
-1999-0057,Villa Teresa,: Martín Cardozo,4,,normal,RSSSF
-1999-0058,Villa Teresa,: Eduardo Rodríguez,32,,normal,RSSSF
-1999-0058,Villa Teresa,: Marcelo Beltrán,65,,normal,RSSSF
-1999-0058,Villa Teresa,: Javier Lucía,84,,normal,RSSSF
-1999-0059,Huracán de Paso de la Arena,: Hebert Cora,6,,normal,RSSSF
-1999-0059,Huracán de Paso de la Arena,?': Iván Guillauma,,,normal,RSSSF
-1999-0059,Oriental de La Paz,: Rodolfo Cabara,87,,normal,RSSSF
-1999-0060,Villa Teresa,: Javier Lucía,40,,normal,RSSSF
-1999-0060,Villa Teresa,: Martín Cardozo,52,,normal,RSSSF
-1999-0060,Villa Teresa,: Martín Cardozo,54,,normal,RSSSF
-1999-0061,Villa Teresa,: Christian Altez,3,,normal,RSSSF
-1999-0061,Villa Teresa,: Christian Altez,55,,normal,RSSSF
-1999-0062,Uruguay Montevideo,: Jorge Grive,85,,normal,RSSSF
-1999-0062,Huracán de Paso de la Arena,: Paulo Carnales,12,,normal,RSSSF
-1999-0062,Huracán de Paso de la Arena,: Roberto Botta,30,,normal,RSSSF
+1999-0001,Uruguay Montevideo,Raúl Traverso,46,,normal,RSSSF
+1999-0001,Uruguay Montevideo,Raúl Traverso,54,,normal,RSSSF
+1999-0001,Uruguay Montevideo,Raúl Traverso,56,,normal,RSSSF
+1999-0001,Albion de Montevideo,Martín Araújo,34,,normal,RSSSF
+1999-0002,Oriental de La Paz,Richard Negrete,47,,normal,RSSSF
+1999-0002,Oriental de La Paz,Richard Negret,86,,normal,RSSSF
+1999-0003,Boston River,Osvaldo Verdi,5,,normal,RSSSF
+1999-0003,Boston River,Víctor Monzón,26,,normal,RSSSF
+1999-0003,Boston River,Pablo Revello,78,,normal,RSSSF
+1999-0003,Alto Perú,Álvaro Merlino,38,,normal,RSSSF
+1999-0003,Alto Perú,Álvaro Merlino,50,,normal,RSSSF
+1999-0003,Alto Perú,Edison Márquez,69,,normal,RSSSF
+1999-0003,Alto Perú,Edison Márquez,89,,normal,RSSSF
+1999-0004,Villa Teresa,Luis Baksa,31,,normal,RSSSF
+1999-0005,Platense de Montevideo,Rubén Díaz,30,,normal,RSSSF
+1999-0005,Platense de Montevideo,Rubén Díaz,85,,normal,RSSSF
+1999-0006,Oriental de La Paz,Yany Rodríguez,60,,penalti,RSSSF
+1999-0007,Villa Teresa,Eduardo Rodríguez,4,,normal,RSSSF
+1999-0007,La Luz,Bruno Sinkielviez,38,,normal,RSSSF
+1999-0008,Huracán de Paso de la Arena,Paulo Carnales,8,,normal,RSSSF
+1999-0008,Huracán de Paso de la Arena,Paulo Carnales,50,,normal,RSSSF
+1999-0008,Huracán de Paso de la Arena,Paulo Carnales,75,,normal,RSSSF
+1999-0008,Huracán de Paso de la Arena,Juan Delgado,88,,normal,RSSSF
+1999-0009,Uruguay Montevideo,Traverso,20,,normal,RSSSF
+1999-0009,Uruguay Montevideo,Traverso,68,,normal,RSSSF
+1999-0009,Uruguay Montevideo,Traverso,80,,normal,RSSSF
+1999-0009,Boston River,Wáshington Méndez,44,,normal,RSSSF
+1999-0010,Albion de Montevideo,Federico Dos Santos,1,,normal,RSSSF
+1999-0010,Albion de Montevideo,Carlos Acosta,25,,penalti,RSSSF
+1999-0010,Albion de Montevideo,Federico Dos Santos,36,,normal,RSSSF
+1999-0010,Albion de Montevideo,Carlos Soria,51,,normal,RSSSF
+1999-0010,Albion de Montevideo,Luis Nave,75,,normal,RSSSF
+1999-0010,Albion de Montevideo,Jorge Borreani,90,,normal,RSSSF
+1999-0010,Alto Perú,Diego Benítez,73,,normal,RSSSF
+1999-0010,Alto Perú,Darío Hernández,88,,normal,RSSSF
+1999-0011,Uruguay Montevideo,Leonardo López,62,,normal,RSSSF
+1999-0011,Uruguay Montevideo,Jorge Grive,76,,normal,RSSSF
+1999-0012,Deportivo Italiano de Montevideo,Carlos Manuelián,23,,normal,RSSSF
+1999-0012,Deportivo Italiano de Montevideo,Hebert Acuña,65,,normal,RSSSF
+1999-0013,La Luz,Juan Muiño,73,,normal,RSSSF
+1999-0013,Oriental de La Paz,Rafael Sánchez,30,,normal,RSSSF
+1999-0014,Huracán de Paso de la Arena,Paulo Carnales,10,,normal,RSSSF
+1999-0015,Villa Teresa,Sergio González,29,,normal,RSSSF
+1999-0015,Villa Teresa,Eduardo Rodríguez,45,,normal,RSSSF
+1999-0015,Villa Teresa,Sergio González,80,,normal,RSSSF
+1999-0016,Villa Teresa,Martín Cardozo,63,,penalti,RSSSF
+1999-0016,Villa Teresa,Juan Martínez,75,,normal,RSSSF
+1999-0016,Villa Teresa,Sergio González,87,,normal,RSSSF
+1999-0016,Villa Teresa,Martín Cardozo,88,,normal,RSSSF
+1999-0016,Alto Perú,Edison Márquez,41,,normal,RSSSF
+1999-0017,Boston River,Wéllington Miranda,31,,normal,RSSSF
+1999-0017,Boston River,Gerardo Méndez,46,,normal,RSSSF
+1999-0017,Boston River,Carlos Murguiondo,66,,normal,RSSSF
+1999-0017,Boston River,Pablo Revello,81,,normal,RSSSF
+1999-0017,Boston River,Pablo Revello,88,,normal,RSSSF
+1999-0017,Parque del Plata,Luis Corio,7,,normal,RSSSF
+1999-0019,La Luz,Juan Larrosa,13,,normal,RSSSF
+1999-0019,La Luz,Juan Muiño,89,,normal,RSSSF
+1999-0019,Albion de Montevideo,Carlos Soria,31,,normal,RSSSF
+1999-0020,Deportivo Italiano de Montevideo,Adrián Alfaro,79,,normal,RSSSF
+1999-0020,Platense de Montevideo,Rubén Díaz,89,,penalti,RSSSF
+1999-0021,Albion de Montevideo,Marcos Sum,33,,normal,RSSSF
+1999-0021,Boston River,Washington Méndez,85,,normal,RSSSF
+1999-0021,Boston River,Víctor Monzón,88,,normal,RSSSF
+1999-0022,Parque del Plata,Shinya Fujitz,53,,normal,RSSSF
+1999-0022,Parque del Plata,Washington Siri,75,,normal,RSSSF
+1999-0022,Parque del Plata,Washington Siri,88,,normal,RSSSF
+1999-0024,Uruguay Montevideo,Hugo Pilo,45,,normal,RSSSF
+1999-0024,Uruguay Montevideo,Washington González,89,,contra,RSSSF
+1999-0025,Huracán de Paso de la Arena,Diego Ghione,23,,normal,RSSSF
+1999-0025,Huracán de Paso de la Arena,Iván Guillauma,73,,normal,RSSSF
+1999-0025,Platense de Montevideo,Alberto Acosta,87,,normal,RSSSF
+1999-0026,Uruguay Montevideo,Raúl Traverso,56,,normal,RSSSF
+1999-0026,Uruguay Montevideo,Sebastián Patiño,87,,normal,RSSSF
+1999-0026,Platense de Montevideo,Ruben Díaz,17,,normal,RSSSF
+1999-0026,Platense de Montevideo,Carlos Cabrera,39,,normal,RSSSF
+1999-0027,Oriental de La Paz,Gonzalo Fontana,38,,normal,RSSSF
+1999-0027,Oriental de La Paz,Fernando Reyes,73,,normal,RSSSF
+1999-0027,Oriental de La Paz,Gonzalo Fontana,80,,normal,RSSSF
+1999-0027,Oriental de La Paz,Rodolfo Cabrera,86,,normal,RSSSF
+1999-0027,Oriental de La Paz,Richard Negrette,89,,normal,RSSSF
+1999-0028,Albion de Montevideo,José Bono,17,,normal,RSSSF
+1999-0028,Albion de Montevideo,Pablo Araújo,88,,normal,RSSSF
+1999-0029,Huracán de Paso de la Arena,Álvaro Rosso,66,,normal,RSSSF
+1999-0029,Huracán de Paso de la Arena,Roberto Botta,86,,normal,RSSSF
+1999-0029,Deportivo Italiano de Montevideo,Darwin Barreto,44,,normal,RSSSF
+1999-0029,Deportivo Italiano de Montevideo,Darwin Barreto,56,,normal,RSSSF
+1999-0029,Deportivo Italiano de Montevideo,Ricardo Amaral,69,,normal,RSSSF
+1999-0030,Boston River,Diego Ghiorsi,27,,normal,RSSSF
+1999-0030,Boston River,Washington Méndez,74,,normal,RSSSF
+1999-0030,Boston River,Carlos Murguiondo,90,,penalti,RSSSF
+1999-0031,Deportivo Italiano de Montevideo,Darwin Barreto,28,,normal,RSSSF
+1999-0031,Uruguay Montevideo,Antonio Silva,70,,normal,RSSSF
+1999-0032,Platense de Montevideo,Carlos Cabrera,11,,normal,RSSSF
+1999-0032,Platense de Montevideo,Rubén Díaz,75,,normal,RSSSF
+1999-0032,Platense de Montevideo,Rubén Díaz,87,,normal,RSSSF
+1999-0033,Boston River,Andrés Bazzano,46,,normal,RSSSF
+1999-0034,La Luz,Juan Larrosa,1,,normal,RSSSF
+1999-0034,La Luz,Bruno Sinkiewicz,5,,normal,RSSSF
+1999-0034,La Luz,Raúl Sarabia,66,,normal,RSSSF
+1999-0034,La Luz,Juan Muiño,73,,normal,RSSSF
+1999-0035,Oriental de La Paz,Richard Negrette,1,,normal,RSSSF
+1999-0035,Oriental de La Paz,Richard Negrette,60,,normal,RSSSF
+1999-0036,Uruguay Montevideo,Jorge Grive,4,,normal,RSSSF
+1999-0036,Uruguay Montevideo,Raúl Gervasio Traverso,12,,normal,RSSSF
+1999-0036,Uruguay Montevideo,Leonardo López,52,,normal,RSSSF
+1999-0036,Uruguay Montevideo,Leonardo López,69,,normal,RSSSF
+1999-0036,Uruguay Montevideo,Raúl Gervasio Traverso,84,,normal,RSSSF
+1999-0036,Alto Perú,Darío Hernández,44,,normal,RSSSF
+1999-0037,Oriental de La Paz,Richard Negrette,49,,normal,RSSSF
+1999-0038,Deportivo Italiano de Montevideo,Darwin Barreto,44,,normal,RSSSF
+1999-0038,Deportivo Italiano de Montevideo,Darwin Barreto,51,,normal,RSSSF
+1999-0038,Deportivo Italiano de Montevideo,Gonzalo Cabrera,65,,normal,RSSSF
+1999-0039,Huracán de Paso de la Arena,Gustavo García,70,,normal,RSSSF
+1999-0042,Villa Teresa,Edurado Rodríguez,28,,normal,RSSSF
+1999-0042,Uruguay Montevideo,Sebastián Patiño,29,,normal,RSSSF
+1999-0043,La Luz,Juan Muiño,8,,normal,RSSSF
+1999-0043,La Luz,Luis Espinosa,17,,normal,RSSSF
+1999-0043,Deportivo Italiano de Montevideo,Adrián Alfaro,23,,normal,RSSSF
+1999-0043,Deportivo Italiano de Montevideo,Darwin Barreto,60,,normal,RSSSF
+1999-0044,Alto Perú,Jorge Juan,5,,normal,RSSSF
+1999-0044,Alto Perú,Alex Rodríguez,54,,normal,RSSSF
+1999-0044,Huracán de Paso de la Arena,Diego Ghione,8,,normal,RSSSF
+1999-0044,Huracán de Paso de la Arena,Paulo Carnales,33,,normal,RSSSF
+1999-0044,Huracán de Paso de la Arena,Diego Ghione,44,,normal,RSSSF
+1999-0044,Huracán de Paso de la Arena,Marcelo Castro,80,,normal,RSSSF
+1999-0045,Oriental de La Paz,Leonardo Castro,73,,normal,RSSSF
+1999-0045,Oriental de La Paz,Leonardo Castro,89,,normal,RSSSF
+1999-0047,Deportivo Italiano de Montevideo,Darwin Barreto,9,,normal,RSSSF
+1999-0047,Oriental de La Paz,Roberto Caballero,44,,normal,RSSSF
+1999-0048,Parque del Plata,Shinya Fujita,17,,normal,RSSSF
+1999-0048,Parque del Plata,Tetsu Inagaki,77,,normal,RSSSF
+1999-0048,Villa Teresa,Gastón Méndez,16,,normal,RSSSF
+1999-0048,Villa Teresa,Pablo De Simone,19,,normal,RSSSF
+1999-0048,Villa Teresa,Alejandro Legris,37,,normal,RSSSF
+1999-0048,Villa Teresa,Martín Cardozo,58,,normal,RSSSF
+1999-0048,Villa Teresa,Javier Lucía,61,,normal,RSSSF
+1999-0048,Villa Teresa,Martín Cardozo,74,,normal,RSSSF
+1999-0048,Villa Teresa,Martín Cardozo,83,,normal,RSSSF
+1999-0048,Villa Teresa,Gastón Coello,88,,normal,RSSSF
+1999-0049,Huracán de Paso de la Arena,Paulo Carnales,8,,normal,RSSSF
+1999-0049,Huracán de Paso de la Arena,Roberto Botta,67,,normal,RSSSF
+1999-0049,Albion de Montevideo,Cristian Turenne,13,,normal,RSSSF
+1999-0049,Albion de Montevideo,Martín Araújo,20,,normal,RSSSF
+1999-0050,Alto Perú,Alex Rodríguez,11,,normal,RSSSF
+1999-0050,La Luz,Ernesto Lencina,25,,normal,RSSSF
+1999-0051,Albion de Montevideo,Jorge Borreani,41,,normal,RSSSF
+1999-0051,Albion de Montevideo,Marcos Sum,60,,normal,RSSSF
+1999-0051,Albion de Montevideo,Jorge Borreani,62,,normal,RSSSF
+1999-0051,Deportivo Italiano de Montevideo,Adrián Alfaro,46,,normal,RSSSF
+1999-0051,Deportivo Italiano de Montevideo,Gonzalo Techera,55,,normal,RSSSF
+1999-0052,Villa Teresa,Martín Cardozo,2,,penalti,RSSSF
+1999-0052,Villa Teresa,Martín Cardozo,8,,normal,RSSSF
+1999-0052,Villa Teresa,Javier Lucía,9,,normal,RSSSF
+1999-0052,Villa Teresa,Javier Lucía,87,,normal,RSSSF
+1999-0052,Huracán de Paso de la Arena,Juan Delgado,36,,normal,RSSSF
+1999-0053,Uruguay Montevideo,Raúl Traverso,56,,normal,RSSSF
+1999-0054,Parque del Plata,Washington Siri,20,,normal,RSSSF
+1999-0054,Alto Perú,Edison Márquez,12,,normal,RSSSF
+1999-0054,Alto Perú,Edison Márquez,15,,normal,RSSSF
+1999-0054,Alto Perú,Alex Rodríguez,35,,normal,RSSSF
+1999-0054,Alto Perú,Jorge Juan,48,,normal,RSSSF
+1999-0054,Alto Perú,Alex Rodríguez,76,,normal,RSSSF
+1999-0054,Alto Perú,Alex Rodríguez,86,,normal,RSSSF
+1999-0056,Villa Teresa,Eduardo Domínguez,40,,normal,RSSSF
+1999-0056,Villa Teresa,Martín Cardozo,59,,normal,RSSSF
+1999-0056,Villa Teresa,Javier Lucía,61,,normal,RSSSF
+1999-0056,Villa Teresa,Javier Lucía,70,,normal,RSSSF
+1999-0056,Villa Teresa,Martín Cardozo,73,,normal,RSSSF
+1999-0056,Uruguay Montevideo,Raúl Gervasio Traverso,35,,normal,RSSSF
+1999-0057,Oriental de La Paz,Richard Nalerio,5,,normal,RSSSF
+1999-0057,Huracán de Paso de la Arena,Roberto Botta,67,,normal,RSSSF
+1999-0059,Oriental de La Paz,Gonzalo Cabara,28,,normal,RSSSF
+1999-0059,Oriental de La Paz,Gonzalo Cabara,59,,normal,RSSSF
+1999-0059,Oriental de La Paz,Yanni Rodríguez,71,,penalti,RSSSF
+1999-0059,Oriental de La Paz,Gonzalo Fontana,86,,normal,RSSSF
+1999-0060,Villa Teresa,Martín Cardozo,4,,normal,RSSSF
+1999-0061,Uruguay Montevideo,Federico Fernández,6,,normal,RSSSF
+1999-0061,Uruguay Montevideo,Federico Fernández,42,,normal,RSSSF
+1999-0061,Uruguay Montevideo,Antonio Silva,88,,normal,RSSSF
+1999-0061,Uruguay Montevideo,Alejandro Bottini,89,,normal,RSSSF
+1999-0062,Villa Teresa,Eduardo Rodríguez,32,,normal,RSSSF
+1999-0062,Villa Teresa,Marcelo Beltrán,65,,normal,RSSSF
+1999-0062,Villa Teresa,Javier Lucía,84,,normal,RSSSF
+1999-0063,Huracán de Paso de la Arena,Hebert Cora,6,,normal,RSSSF
+1999-0063,Huracán de Paso de la Arena,Iván Guillauma,,,normal,RSSSF
+1999-0063,Oriental de La Paz,Rodolfo Cabara,87,,normal,RSSSF
+1999-0064,Villa Teresa,Javier Lucía,40,,normal,RSSSF
+1999-0064,Villa Teresa,Martín Cardozo,52,,normal,RSSSF
+1999-0064,Villa Teresa,Martín Cardozo,54,,normal,RSSSF
+1999-0065,Oriental de La Paz,Germán Estramil,2,,normal,RSSSF
+1999-0065,Uruguay Montevideo,Álvaro Sequeira,70,,normal,RSSSF
+1999-0066,Villa Teresa,Christian Altez,3,,normal,RSSSF
+1999-0066,Villa Teresa,Christian Altez,55,,normal,RSSSF
+1999-0067,Uruguay Montevideo,Jorge Grive,85,,normal,RSSSF
+1999-0067,Huracán de Paso de la Arena,Paulo Carnales,12,,normal,RSSSF
+1999-0067,Huracán de Paso de la Arena,Roberto Botta,30,,normal,RSSSF
+1999-0069,Villa Teresa,Javier Méndez,20,,normal,RSSSF
+1999-0069,Uruguay Montevideo,Jorge Grive,64,,normal,RSSSF
+1999-0070,Villa Teresa,Eduardo Rodríguez,41,,normal,RSSSF
 2000-0002,Huracán de Paso de la Arena,Miguel De Souza,84,,normal,RSSSF
 2000-0003,Platense de Montevideo,Washington Siri,15,,normal,RSSSF
 2000-0003,Platense de Montevideo,Washington Siri,37,,normal,RSSSF
@@ -969,15 +985,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0040,Albion de Montevideo,Alex Cami,89,,normal,RSSSF
 2004-0042,Oriental de La Paz,Sergio Carballo,75,,normal,RSSSF
 2004-0042,Oriental de La Paz,Nicolás Rodríguez,89,,normal,RSSSF
-2004-0045,Oriental de La Paz,Julio Rivarola,54,,normal,RSSSF
-2004-0045,Oriental de La Paz,Christian Alanis,84,,normal,RSSSF
-2004-0045,Oriental de La Paz,Gabriel Moreira,101,,normal,RSSSF
-2004-0045,Oriental de La Paz,Williams De León,112,,contra,RSSSF
-2004-0045,Oriental de La Paz,Mauricio Abella,117,,normal,RSSSF
-2004-0045,Boston River,Eduardo Sardella,22,,normal,RSSSF
-2004-0045,Boston River,Williams De León,30,,normal,RSSSF
-2004-0045,Boston River,Matías Galarza,108,,normal,RSSSF
-2004-0045,Boston River,Claudio Acosta,116,,normal,RSSSF
+2004-0043,Oriental de La Paz,Julio Rivarola,54,,normal,RSSSF
+2004-0043,Oriental de La Paz,Christian Alanis,84,,normal,RSSSF
+2004-0043,Oriental de La Paz,Gabriel Moreira,101,,normal,RSSSF
+2004-0043,Oriental de La Paz,Williams De León,112,,contra,RSSSF
+2004-0043,Oriental de La Paz,Mauricio Abella,117,,normal,RSSSF
+2004-0043,Boston River,Eduardo Sardella,22,,normal,RSSSF
+2004-0043,Boston River,Williams De León,30,,normal,RSSSF
+2004-0043,Boston River,Matías Galarza,108,,normal,RSSSF
+2004-0043,Boston River,Claudio Acosta,116,,normal,RSSSF
 2005-0013,Oriental de La Paz,Fernando Riestra,89,,normal,RSSSF
 2005-0014,Boston River,Alejandro Mora,21,,normal,RSSSF
 2005-0014,Boston River,Alejandro Mora,60,,normal,RSSSF
@@ -1047,223 +1063,225 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0010,Alto Perú,Cristian Xáñez,35,,normal,RSSSF
 2006-0010,Alto Perú,Federico González,38,,normal,RSSSF
 2006-0010,Alto Perú,Gerardo Morgade,76,,normal,RSSSF
-2006-0013,Boston River,Mario Di Santi,2,,normal,RSSSF
-2006-0013,Boston River,Claudio Acosta,60,,normal,RSSSF
-2006-0013,Boston River,Claudio Acosta,66,,normal,RSSSF
-2006-0013,Boston River,Diego Fernández,89,,normal,RSSSF
-2006-0014,Huracán de Paso de la Arena,Leonardo López,74,,normal,RSSSF
-2006-0015,Oriental de La Paz,Mauricio Abellán,27,,normal,RSSSF
-2006-0015,Oriental de La Paz,Nicolás Rodríguez,41,,normal,RSSSF
-2006-0015,Alto Perú,Gerardo Morgade,15,,normal,RSSSF
-2006-0015,Alto Perú,Carlos Fernández,61,,normal,RSSSF
-2006-0015,Alto Perú,Julio Siano,77,,normal,RSSSF
-2006-0016,Boston River,Claudio Acosta,5,,normal,RSSSF
-2006-0016,Oriental de La Paz,Pablo Píriz,18,,contra,RSSSF
-2006-0016,Oriental de La Paz,Alexis Bentancur,87,,normal,RSSSF
-2006-0016,Oriental de La Paz,Alexis Bentancur,90,,normal,RSSSF
-2006-0017,Huracán de Paso de la Arena,Leonardo López,46,,normal,RSSSF
-2006-0017,Huracán de Paso de la Arena,Marcelo Colombo,60,,normal,RSSSF
-2006-0017,Huracán de Paso de la Arena,Marcelo Colombo,68,,normal,RSSSF
-2006-0017,Huracán de Paso de la Arena,Martín Saltre,90,,normal,RSSSF
-2006-0017,Albion de Montevideo,Ruben Fernández,20,,normal,RSSSF
-2006-0017,Albion de Montevideo,Federico Peluffo,75,,normal,RSSSF
-2006-0018,Parque del Plata,Martín López,29,,normal,RSSSF
-2006-0018,Parque del Plata,Martín Álvarez,31,,normal,RSSSF
-2006-0020,Parque del Plata,Gabriel Peralta,46,,normal,RSSSF
-2006-0020,Albion de Montevideo,Alexander Tabeira 90] result stood,,,normal,RSSSF
-2006-0021,Alto Perú,Julio Siano,45,,normal,RSSSF
-2006-0022,Huracán de Paso de la Arena,Fernando Núñez,18,,normal,RSSSF
-2006-0022,Alto Perú,Carlos Fernández,48,,normal,RSSSF
-2006-0022,Alto Perú,José Di Benedetto,90,,normal,RSSSF
-2006-0025,Boston River,Eduardo Sabajanes,58,,normal,RSSSF
-2006-0025,Boston River,Claudio Acosta,86,,normal,RSSSF
-2006-0025,Parque del Plata,Pablo La Paz,72,,normal,RSSSF
-2006-0026,Mar de Fondo,Darwin López,56,,normal,RSSSF
-2006-0026,Mar de Fondo,Andrés Viera,82,,normal,RSSSF
-2006-0026,Alto Perú,Gerardo Morgade,48,,normal,RSSSF
-2006-0026,Alto Perú,Gerardo Morgade,68,,normal,RSSSF
-2006-0027,Oriental de La Paz,Nicolás Rodríguez,17,,normal,RSSSF
-2006-0027,Oriental de La Paz,Nicolás Rodríguez,27,,normal,RSSSF
-2006-0027,Oriental de La Paz,Nicolás Rodríguez,47,,normal,RSSSF
-2006-0027,Oriental de La Paz,Nicolás Rodríguez,88,,normal,RSSSF
-2006-0027,Oriental de La Paz,Pablo Fregosi,33,,normal,RSSSF
-2006-0027,Oriental de La Paz,Pablo Fregosi,67,,normal,RSSSF
-2006-0027,Oriental de La Paz,Alexis Bentancur,73,,normal,RSSSF
-2006-0027,Oriental de La Paz,Alexis Bentancur,86,,normal,RSSSF
-2006-0027,Oriental de La Paz,Pablo Alfonso,84,,normal,RSSSF
-2006-0027,Albion de Montevideo,Alexander Tabeira,51,,normal,RSSSF
-2006-0027,Albion de Montevideo,Hernán Rodríguez,57,,normal,RSSSF
-2006-0028,Parque del Plata,Martín Álvarez,4,,normal,RSSSF
-2006-0028,Parque del Plata,Martín Álvarez,18,,normal,RSSSF
-2006-0030,Oriental de La Paz,Sebastián Abellán,9,,normal,RSSSF
-2006-0030,Huracán de Paso de la Arena,Gastón Souza,71,,normal,RSSSF
-2006-0031,Oriental de La Paz,Nicolás Rodríguez,46,,normal,RSSSF
-2006-0031,Mar de Fondo,Fernando Lacava,27,,normal,RSSSF
-2006-0031,Mar de Fondo,Fernando Lacava,57,,normal,RSSSF
-2006-0031,Mar de Fondo,Andrés Viera,33,,normal,RSSSF
-2006-0031,Mar de Fondo,Carlos Santa Lucía,65,,normal,RSSSF
-2006-0032,Albion de Montevideo,Carlos Pereyra,76,,normal,RSSSF
-2006-0032,Alto Perú,José Dibenedetto,9,,normal,RSSSF
-2006-0032,Alto Perú,Federico González,41,,normal,RSSSF
-2006-0032,Alto Perú,Diego Nasso,46,,normal,RSSSF
-2006-0032,Alto Perú,Carlos Fernández,57,,normal,RSSSF
-2006-0032,Alto Perú,Carlos Fernández,70,,normal,RSSSF
-2006-0032,Alto Perú,Carlos Fernández,83,,normal,RSSSF
-2006-0033,Boston River,Claudio Acosta,24,,normal,RSSSF
-2006-0033,Boston River,Claudio Acosta,27,,normal,RSSSF
-2006-0033,Boston River,Claudio Acosta,28,,normal,RSSSF
-2006-0033,Boston River,Claudio Acosta,62,,normal,RSSSF
-2006-0033,Boston River,Eduardo Sardella,88,,normal,RSSSF
-2006-0034,Boston River,Claudio Acosta,8,,normal,RSSSF
-2006-0034,Boston River,Claudio Acosta,34,,normal,RSSSF
-2006-0034,Boston River,Claudio Acosta,54,,normal,RSSSF
-2006-0034,Boston River,Matías Guala,10,,normal,RSSSF
-2006-0034,Boston River,Eduardo Sabajanes,12,,normal,RSSSF
-2006-0034,Boston River,Eduardo Sabajanes,13,,normal,RSSSF
-2006-0034,Boston River,Eduardo Sabajanes,43,,normal,RSSSF
-2006-0034,Boston River,Leonardo López,16,,normal,RSSSF
-2006-0034,Boston River,Juan Castellanos,37,,normal,RSSSF
-2006-0034,Albion de Montevideo,Avelino Arismendi,71,,normal,RSSSF
-2006-0035,Huracán de Paso de la Arena,Gastón Souza,23,,normal,RSSSF
-2006-0035,Parque del Plata,Gonzalo Gasperi,14,,normal,RSSSF
-2006-0036,Alto Perú,José Dibenedetto,39,,normal,RSSSF
-2006-0036,Alto Perú,José Dibenedetto,87,,normal,RSSSF
-2006-0036,Oriental de La Paz,Sergio Carballo,23,,normal,RSSSF
-2006-0036,Oriental de La Paz,Alfredo Ríos,62,,normal,RSSSF
-2006-0036,Oriental de La Paz,Gastón Trillo,67,,normal,RSSSF
-2006-0036,Oriental de La Paz,Nicolás Rodríguez,81,,normal,RSSSF
-2006-0037,Boston River,Eduardo Sabajanes,90,,normal,RSSSF
-2006-0038,Albion de Montevideo,Alexander Tabeira,40,,normal,RSSSF
-2006-0038,Albion de Montevideo,Federico Peluffo,61,,normal,RSSSF
-2006-0038,Huracán de Paso de la Arena,Leonardo López,39,,normal,RSSSF
-2006-0038,Huracán de Paso de la Arena,Leonardo López,49,,normal,RSSSF
-2006-0038,Huracán de Paso de la Arena,Gastón Souza,47,,normal,RSSSF
-2006-0038,Huracán de Paso de la Arena,Gastón Souza,57,,normal,RSSSF
-2006-0038,Huracán de Paso de la Arena,Gastón Souza,79,,normal,RSSSF
-2006-0039,Mar de Fondo,Darwin López,36,,normal,RSSSF
-2006-0039,Mar de Fondo,Darwin López,59,,normal,RSSSF
-2006-0039,Mar de Fondo,Andrés Viera,78,,normal,RSSSF
-2006-0040,Mar de Fondo,Andrés Viera,56,,normal,RSSSF
-2006-0042,Boston River,Claudio Acosta,10,,normal,RSSSF
-2006-0042,Boston River,Claudio Acosta,45,,normal,RSSSF
-2006-0042,Boston River,Eduardo Sabajanes,62,,normal,RSSSF
-2006-0042,Alto Perú,José Dibenedetto,73,,normal,RSSSF
-2006-0044,Mar de Fondo,Marcelo Silva,24,,normal,RSSSF
-2006-0044,Boston River,Claudio Acosta,13,,normal,RSSSF
-2007-08-0001,Oriental de La Paz,Gastón Trillo,4,,normal,RSSSF
-2007-08-0001,Oriental de La Paz,Pablo Fregosi,14,,normal,RSSSF
-2007-08-0001,Oriental de La Paz,Alexis Bentancur,15,,normal,RSSSF
-2007-08-0001,Oriental de La Paz,Alexis Bentancur,27,,normal,RSSSF
-2007-08-0001,Oriental de La Paz,Alexis Bentancur,85,,normal,RSSSF
-2007-08-0001,Oriental de La Paz,Jorge Miguélez,50,,normal,RSSSF
-2007-08-0001,Oriental de La Paz,Nicolás Rodríguez,53,,normal,RSSSF
-2007-08-0002,Parque del Plata,Martín Álvarez,10,,normal,RSSSF
-2007-08-0002,Parque del Plata,Pablo La Paz,14,,normal,RSSSF
-2007-08-0002,Parque del Plata,Edgardo López,52,,normal,RSSSF
-2007-08-0002,Huracán de Paso de la Arena,Luis Carrasco,54,,normal,RSSSF
-2007-08-0003,Albion de Montevideo,Federico Peluffo,4,,normal,RSSSF
-2007-08-0003,Villa Teresa,Diego Testas,8,,normal,RSSSF
-2007-08-0004,Villa Teresa,Luis Gallo,44,,normal,RSSSF
-2007-08-0004,Villa Teresa,Cristian Reynaldo,78,,normal,RSSSF
-2007-08-0004,Villa Teresa,Martín de los Reyes,90,,normal,RSSSF
-2007-08-0004,Oriental de La Paz,Nicolás Rodríguez,73,,normal,RSSSF
-2007-08-0005,Alto Perú,Diego Nasso,3,,normal,RSSSF
-2007-08-0005,Alto Perú,José Dibenedetto,40,,normal,RSSSF
-2007-08-0005,Parque del Plata,Martín Álvarez,7,,normal,RSSSF
-2007-08-0006,Huracán de Paso de la Arena,Leonardo López,31,,normal,RSSSF
-2007-08-0006,Huracán de Paso de la Arena,Sergio Javier González,34,,normal,RSSSF
-2007-08-0006,Huracán de Paso de la Arena,Sergio Javier González,55,,normal,RSSSF
-2007-08-0006,Huracán de Paso de la Arena,Nicolás Bachetta,88,,normal,RSSSF
-2007-08-0007,Parque del Plata,Nicolás De León,13,,normal,RSSSF
-2007-08-0007,Parque del Plata,Martín Álvarez,44,,normal,RSSSF
-2007-08-0007,Parque del Plata,Edgardo López Bussi,49,,normal,RSSSF
-2007-08-0007,Parque del Plata,Jorge Arrata,73,,normal,RSSSF
-2007-08-0007,Parque del Plata,Gonzalo Gasperi,90,,normal,RSSSF
-2007-08-0008,Alto Perú,Diego Nasso,22,,normal,RSSSF
-2007-08-0009,Oriental de La Paz,Jorge Miguélez,5,,normal,RSSSF
-2007-08-0009,Oriental de La Paz,Alexis Bentancur,30,,normal,RSSSF
-2007-08-0009,Oriental de La Paz,Alfredo Ríos,86,,normal,RSSSF
-2007-08-0009,Huracán de Paso de la Arena,Leonardo López Delpino,42,,normal,RSSSF
-2007-08-0010,Huracán de Paso de la Arena,Sergio Javier González,48,,normal,RSSSF
-2007-08-0011,Villa Teresa,Carlos Barboza,59,,normal,RSSSF
-2007-08-0011,Villa Teresa,Cristian Reynaldo,63,,normal,RSSSF
-2007-08-0011,Villa Teresa,Diego Testas,87,,normal,RSSSF
-2007-08-0012,Parque del Plata,Gonzalo Gasperi,45,,normal,RSSSF
-2007-08-0012,Oriental de La Paz,Jorge Miguélez,4,,normal,RSSSF
-2007-08-0012,Oriental de La Paz,Alfredo Ríos,27,,normal,RSSSF
-2007-08-0015,Villa Teresa,Diego Testas,70,,normal,RSSSF
-2007-08-0015,Villa Teresa,Cristian Reynaldo,83,,normal,RSSSF
-2007-08-0016,Mar de Fondo,Andrés Falagian,22,,normal,RSSSF
-2007-08-0016,Alto Perú,Julio César Siano,28,,normal,RSSSF
-2007-08-0016,Alto Perú,Julio César Siano,46,,normal,RSSSF
-2007-08-0016,Alto Perú,Diego Nasso,70,,normal,RSSSF
-2007-08-0017,Oriental de La Paz,Sergio Carballo,23,,normal,RSSSF
-2007-08-0017,Oriental de La Paz,Nicolás Rodríguez Brito,46,,normal,RSSSF
-2007-08-0017,Oriental de La Paz,Hebert Telesca,59,,normal,RSSSF
-2007-08-0017,Oriental de La Paz,Alexis Bentancur,66,,normal,RSSSF
-2007-08-0017,Oriental de La Paz,Alexis Bentancur,79,,normal,RSSSF
-2007-08-0018,Villa Teresa,Carlos Barboza,64,,normal,RSSSF
-2007-08-0018,Villa Teresa,Carlos Barboza,70,,normal,RSSSF
-2007-08-0018,Villa Teresa,Cristian Reynaldo,85,,normal,RSSSF
-2007-08-0020,Alto Perú,Hugo Dotto,79,,normal,RSSSF
-2007-08-0020,Oriental de La Paz,Fernando Riestra,20,,normal,RSSSF
-2007-08-0021,Villa Teresa,Eduardo Rocha,22,,normal,RSSSF
-2007-08-0021,Villa Teresa,Cristian Reynaldo,68,,normal,RSSSF
-2007-08-0021,Villa Teresa,Carlos Barboza,88,,normal,RSSSF
-2007-08-0021,Parque del Plata,Diego Ghione,19,,normal,RSSSF
-2007-08-0021,Parque del Plata,Martín Álvarez Camargo,62,,normal,RSSSF
-2007-08-0022,Mar de Fondo,Andrés Falagian,24,,normal,RSSSF
-2007-08-0022,Oriental de La Paz,Alexis Bentancur,13,,normal,RSSSF
-2007-08-0022,Oriental de La Paz,Nicolás Rodríguez Brito,17,,normal,RSSSF
-2007-08-0022,Oriental de La Paz,Jorge Miguélez,41,,normal,RSSSF
-2007-08-0022,Oriental de La Paz,Alfredo Ríos,86,,normal,RSSSF
-2007-08-0023,Huracán de Paso de la Arena,Christian Esquerre,27,,normal,RSSSF
-2007-08-0023,Huracán de Paso de la Arena,Gerardo Varela,34,,normal,RSSSF
-2007-08-0023,Huracán de Paso de la Arena,Pablo García Martínez,66,,normal,RSSSF
-2007-08-0023,Parque del Plata,Martín Álvarez Camargo,44,,normal,RSSSF
-2007-08-0023,Parque del Plata,Martín Álvarez Camargo,60,,normal,RSSSF
-2007-08-0025,Oriental de La Paz,Fernando Riestra,1,,normal,RSSSF
-2007-08-0025,Villa Teresa,Pablo De Simone,87,,normal,RSSSF
-2007-08-0026,Parque del Plata,Martín Álvarez Camargo,14,,normal,RSSSF
-2007-08-0026,Parque del Plata,Cristian Lapolla,88,,normal,RSSSF
-2007-08-0026,Alto Perú,Diego Nasso,43,,normal,RSSSF
-2007-08-0026,Alto Perú,Diego Nasso,85,,normal,RSSSF
-2007-08-0027,Mar de Fondo,Mauro Quiroz,7,,normal,RSSSF
-2007-08-0027,Huracán de Paso de la Arena,Pablo García Martínez,15,,normal,RSSSF
-2007-08-0027,Huracán de Paso de la Arena,Pablo García Martínez,70,,normal,RSSSF
-2007-08-0027,Huracán de Paso de la Arena,Christian Esquerre,64,,normal,RSSSF
-2007-08-0028,Parque del Plata,Nicolás De León,1,,normal,RSSSF
-2007-08-0028,Parque del Plata,Martín Álvarez Camargo,20,,normal,RSSSF
-2007-08-0028,Parque del Plata,Edgardo López Bussi,49,,normal,RSSSF
-2007-08-0028,Parque del Plata,Cristian Lapolla,88,,normal,RSSSF
-2007-08-0029,Albion de Montevideo,Hideki Kakita,36,,normal,RSSSF
-2007-08-0029,Albion de Montevideo,Braulio Sosa,39,,normal,RSSSF
-2007-08-0030,Oriental de La Paz,Nicolás Rodríguez Brito,38,,normal,RSSSF
-2007-08-0031,Albion de Montevideo,Hideki Kakita,15,,normal,RSSSF
-2007-08-0031,Albion de Montevideo,Hideki Kakita,86,,normal,RSSSF
-2007-08-0031,Albion de Montevideo,Bruno Peña,72,,normal,RSSSF
-2007-08-0031,Huracán de Paso de la Arena,Leonardo López Delfino,87,,normal,RSSSF
-2007-08-0032,Villa Teresa,Luis Olivera Rodríguez,71,,normal,RSSSF
-2007-08-0033,Oriental de La Paz,Rodrigo Martínez Sosa,12,,normal,RSSSF
-2007-08-0033,Oriental de La Paz,Luis Ribero,83,,normal,RSSSF
-2007-08-0034,Huracán de Paso de la Arena,Pablo González Francia,47,,normal,RSSSF
-2007-08-0034,Huracán de Paso de la Arena,Pablo González Francia,50,,normal,RSSSF
-2007-08-0034,Huracán de Paso de la Arena,Pablo García Martínez,73,,normal,RSSSF
-2007-08-0034,Alto Perú,José Ojeda,45,,normal,RSSSF
-2007-08-0034,Alto Perú,Diego Nasso,80,,normal,RSSSF
-2007-08-0034,Alto Perú,Diego Nasso,81,,normal,RSSSF
-2007-08-0035,Villa Teresa,Ruben Huertas,20,,normal,RSSSF
-2007-08-0035,Villa Teresa,Ruben Huertas,23,,normal,RSSSF
-2007-08-0035,Villa Teresa,Nelson Antúnez,28,,normal,RSSSF
-2007-08-0035,Villa Teresa,Nelson Antúnez,85,,normal,RSSSF
-2007-08-0035,Villa Teresa,Luis Olivera Rodríguez,44,,normal,RSSSF
-2007-08-0035,Villa Teresa,Fernando Barboza,80,,normal,RSSSF
-2007-08-0035,Villa Teresa,Eduardo Rocha,81,,normal,RSSSF
-2007-08-0036,Parque del Plata,Martín Álvarez Camargo,57,,normal,RSSSF
-2007-08-0036,Parque del Plata,Martín Álvarez Camargo,61,,normal,RSSSF
-2007-08-0036,Parque del Plata,Edgardo López Buzzi,79,,normal,RSSSF
-2007-08-0037,Oriental de La Paz,Jorge Miguélez,,,normal,RSSSF
-2007-08-0037,Oriental de La Paz,Nicolás Rodríguez Brito,,,normal,RSSSF
+2006-0011,Boston River,Diego Fernández,7,,normal,RSSSF
+2006-0011,Boston River,Sebastián Castellanos,27,,normal,RSSSF
+2006-0012,Boston River,Mario Di Santi,2,,normal,RSSSF
+2006-0012,Boston River,Claudio Acosta,60,,normal,RSSSF
+2006-0012,Boston River,Claudio Acosta,66,,normal,RSSSF
+2006-0012,Boston River,Diego Fernández,89,,normal,RSSSF
+2006-0013,Huracán de Paso de la Arena,Leonardo López,74,,normal,RSSSF
+2006-0014,Oriental de La Paz,Mauricio Abellán,27,,normal,RSSSF
+2006-0014,Oriental de La Paz,Nicolás Rodríguez,41,,normal,RSSSF
+2006-0014,Alto Perú,Gerardo Morgade,15,,normal,RSSSF
+2006-0014,Alto Perú,Carlos Fernández,61,,normal,RSSSF
+2006-0014,Alto Perú,Julio Siano,77,,normal,RSSSF
+2006-0015,Boston River,Claudio Acosta,5,,normal,RSSSF
+2006-0015,Oriental de La Paz,Pablo Píriz,18,,contra,RSSSF
+2006-0015,Oriental de La Paz,Alexis Bentancur,87,,normal,RSSSF
+2006-0015,Oriental de La Paz,Alexis Bentancur,90,,normal,RSSSF
+2006-0016,Huracán de Paso de la Arena,Leonardo López,46,,normal,RSSSF
+2006-0016,Huracán de Paso de la Arena,Marcelo Colombo,60,,normal,RSSSF
+2006-0016,Huracán de Paso de la Arena,Marcelo Colombo,68,,normal,RSSSF
+2006-0016,Huracán de Paso de la Arena,Martín Saltre,90,,normal,RSSSF
+2006-0016,Albion de Montevideo,Ruben Fernández,20,,normal,RSSSF
+2006-0016,Albion de Montevideo,Federico Peluffo,75,,normal,RSSSF
+2006-0017,Parque del Plata,Martín López,29,,normal,RSSSF
+2006-0017,Parque del Plata,Martín Álvarez,31,,normal,RSSSF
+2006-0019,Parque del Plata,Gabriel Peralta,46,,normal,RSSSF
+2006-0019,Albion de Montevideo,Alexander Tabeira 90] result stood,,,normal,RSSSF
+2006-0020,Alto Perú,Julio Siano,45,,normal,RSSSF
+2006-0021,Huracán de Paso de la Arena,Fernando Núñez,18,,normal,RSSSF
+2006-0021,Alto Perú,Carlos Fernández,48,,normal,RSSSF
+2006-0021,Alto Perú,José Di Benedetto,90,,normal,RSSSF
+2006-0024,Boston River,Eduardo Sabajanes,58,,normal,RSSSF
+2006-0024,Boston River,Claudio Acosta,86,,normal,RSSSF
+2006-0024,Parque del Plata,Pablo La Paz,72,,normal,RSSSF
+2006-0025,Mar de Fondo,Darwin López,56,,normal,RSSSF
+2006-0025,Mar de Fondo,Andrés Viera,82,,normal,RSSSF
+2006-0025,Alto Perú,Gerardo Morgade,48,,normal,RSSSF
+2006-0025,Alto Perú,Gerardo Morgade,68,,normal,RSSSF
+2006-0026,Oriental de La Paz,Nicolás Rodríguez,17,,normal,RSSSF
+2006-0026,Oriental de La Paz,Nicolás Rodríguez,27,,normal,RSSSF
+2006-0026,Oriental de La Paz,Nicolás Rodríguez,47,,normal,RSSSF
+2006-0026,Oriental de La Paz,Nicolás Rodríguez,88,,normal,RSSSF
+2006-0026,Oriental de La Paz,Pablo Fregosi,33,,normal,RSSSF
+2006-0026,Oriental de La Paz,Pablo Fregosi,67,,normal,RSSSF
+2006-0026,Oriental de La Paz,Alexis Bentancur,73,,normal,RSSSF
+2006-0026,Oriental de La Paz,Alexis Bentancur,86,,normal,RSSSF
+2006-0026,Oriental de La Paz,Pablo Alfonso,84,,normal,RSSSF
+2006-0026,Albion de Montevideo,Alexander Tabeira,51,,normal,RSSSF
+2006-0026,Albion de Montevideo,Hernán Rodríguez,57,,normal,RSSSF
+2006-0027,Parque del Plata,Martín Álvarez,4,,normal,RSSSF
+2006-0027,Parque del Plata,Martín Álvarez,18,,normal,RSSSF
+2006-0029,Oriental de La Paz,Sebastián Abellán,9,,normal,RSSSF
+2006-0029,Huracán de Paso de la Arena,Gastón Souza,71,,normal,RSSSF
+2006-0030,Oriental de La Paz,Nicolás Rodríguez,46,,normal,RSSSF
+2006-0030,Mar de Fondo,Fernando Lacava,27,,normal,RSSSF
+2006-0030,Mar de Fondo,Fernando Lacava,57,,normal,RSSSF
+2006-0030,Mar de Fondo,Andrés Viera,33,,normal,RSSSF
+2006-0030,Mar de Fondo,Carlos Santa Lucía,65,,normal,RSSSF
+2006-0031,Albion de Montevideo,Carlos Pereyra,76,,normal,RSSSF
+2006-0031,Alto Perú,José Dibenedetto,9,,normal,RSSSF
+2006-0031,Alto Perú,Federico González,41,,normal,RSSSF
+2006-0031,Alto Perú,Diego Nasso,46,,normal,RSSSF
+2006-0031,Alto Perú,Carlos Fernández,57,,normal,RSSSF
+2006-0031,Alto Perú,Carlos Fernández,70,,normal,RSSSF
+2006-0031,Alto Perú,Carlos Fernández,83,,normal,RSSSF
+2006-0032,Boston River,Claudio Acosta,24,,normal,RSSSF
+2006-0032,Boston River,Claudio Acosta,27,,normal,RSSSF
+2006-0032,Boston River,Claudio Acosta,28,,normal,RSSSF
+2006-0032,Boston River,Claudio Acosta,62,,normal,RSSSF
+2006-0032,Boston River,Eduardo Sardella,88,,normal,RSSSF
+2006-0033,Boston River,Claudio Acosta,8,,normal,RSSSF
+2006-0033,Boston River,Claudio Acosta,34,,normal,RSSSF
+2006-0033,Boston River,Claudio Acosta,54,,normal,RSSSF
+2006-0033,Boston River,Matías Guala,10,,normal,RSSSF
+2006-0033,Boston River,Eduardo Sabajanes,12,,normal,RSSSF
+2006-0033,Boston River,Eduardo Sabajanes,13,,normal,RSSSF
+2006-0033,Boston River,Eduardo Sabajanes,43,,normal,RSSSF
+2006-0033,Boston River,Leonardo López,16,,normal,RSSSF
+2006-0033,Boston River,Juan Castellanos,37,,normal,RSSSF
+2006-0033,Albion de Montevideo,Avelino Arismendi,71,,normal,RSSSF
+2006-0034,Huracán de Paso de la Arena,Gastón Souza,23,,normal,RSSSF
+2006-0034,Parque del Plata,Gonzalo Gasperi,14,,normal,RSSSF
+2006-0035,Alto Perú,José Dibenedetto,39,,normal,RSSSF
+2006-0035,Alto Perú,José Dibenedetto,87,,normal,RSSSF
+2006-0035,Oriental de La Paz,Sergio Carballo,23,,normal,RSSSF
+2006-0035,Oriental de La Paz,Alfredo Ríos,62,,normal,RSSSF
+2006-0035,Oriental de La Paz,Gastón Trillo,67,,normal,RSSSF
+2006-0035,Oriental de La Paz,Nicolás Rodríguez,81,,normal,RSSSF
+2006-0036,Boston River,Eduardo Sabajanes,90,,normal,RSSSF
+2006-0037,Albion de Montevideo,Alexander Tabeira,40,,normal,RSSSF
+2006-0037,Albion de Montevideo,Federico Peluffo,61,,normal,RSSSF
+2006-0037,Huracán de Paso de la Arena,Leonardo López,39,,normal,RSSSF
+2006-0037,Huracán de Paso de la Arena,Leonardo López,49,,normal,RSSSF
+2006-0037,Huracán de Paso de la Arena,Gastón Souza,47,,normal,RSSSF
+2006-0037,Huracán de Paso de la Arena,Gastón Souza,57,,normal,RSSSF
+2006-0037,Huracán de Paso de la Arena,Gastón Souza,79,,normal,RSSSF
+2006-0038,Mar de Fondo,Darwin López,36,,normal,RSSSF
+2006-0038,Mar de Fondo,Darwin López,59,,normal,RSSSF
+2006-0038,Mar de Fondo,Andrés Viera,78,,normal,RSSSF
+2006-0039,Mar de Fondo,Andrés Viera,56,,normal,RSSSF
+2006-0041,Boston River,Claudio Acosta,10,,normal,RSSSF
+2006-0041,Boston River,Claudio Acosta,45,,normal,RSSSF
+2006-0041,Boston River,Eduardo Sabajanes,62,,normal,RSSSF
+2006-0041,Alto Perú,José Dibenedetto,73,,normal,RSSSF
+2006-0043,Mar de Fondo,Marcelo Silva,24,,normal,RSSSF
+2006-0043,Boston River,Claudio Acosta,13,,normal,RSSSF
+2007-0001,Oriental de La Paz,Gastón Trillo,4,,normal,RSSSF
+2007-0001,Oriental de La Paz,Pablo Fregosi,14,,normal,RSSSF
+2007-0001,Oriental de La Paz,Alexis Bentancur,15,,normal,RSSSF
+2007-0001,Oriental de La Paz,Alexis Bentancur,27,,normal,RSSSF
+2007-0001,Oriental de La Paz,Alexis Bentancur,85,,normal,RSSSF
+2007-0001,Oriental de La Paz,Jorge Miguélez,50,,normal,RSSSF
+2007-0001,Oriental de La Paz,Nicolás Rodríguez,53,,normal,RSSSF
+2007-0002,Parque del Plata,Martín Álvarez,10,,normal,RSSSF
+2007-0002,Parque del Plata,Pablo La Paz,14,,normal,RSSSF
+2007-0002,Parque del Plata,Edgardo López,52,,normal,RSSSF
+2007-0002,Huracán de Paso de la Arena,Luis Carrasco,54,,normal,RSSSF
+2007-0003,Albion de Montevideo,Federico Peluffo,4,,normal,RSSSF
+2007-0003,Villa Teresa,Diego Testas,8,,normal,RSSSF
+2007-0004,Villa Teresa,Luis Gallo,44,,normal,RSSSF
+2007-0004,Villa Teresa,Cristian Reynaldo,78,,normal,RSSSF
+2007-0004,Villa Teresa,Martín de los Reyes,90,,normal,RSSSF
+2007-0004,Oriental de La Paz,Nicolás Rodríguez,73,,normal,RSSSF
+2007-0005,Alto Perú,Diego Nasso,3,,normal,RSSSF
+2007-0005,Alto Perú,José Dibenedetto,40,,normal,RSSSF
+2007-0005,Parque del Plata,Martín Álvarez,7,,normal,RSSSF
+2007-0006,Huracán de Paso de la Arena,Leonardo López,31,,normal,RSSSF
+2007-0006,Huracán de Paso de la Arena,Sergio Javier González,34,,normal,RSSSF
+2007-0006,Huracán de Paso de la Arena,Sergio Javier González,55,,normal,RSSSF
+2007-0006,Huracán de Paso de la Arena,Nicolás Bachetta,88,,normal,RSSSF
+2007-0007,Parque del Plata,Nicolás De León,13,,normal,RSSSF
+2007-0007,Parque del Plata,Martín Álvarez,44,,normal,RSSSF
+2007-0007,Parque del Plata,Edgardo López Bussi,49,,normal,RSSSF
+2007-0007,Parque del Plata,Jorge Arrata,73,,normal,RSSSF
+2007-0007,Parque del Plata,Gonzalo Gasperi,90,,normal,RSSSF
+2007-0008,Alto Perú,Diego Nasso,22,,normal,RSSSF
+2007-0009,Oriental de La Paz,Jorge Miguélez,5,,normal,RSSSF
+2007-0009,Oriental de La Paz,Alexis Bentancur,30,,normal,RSSSF
+2007-0009,Oriental de La Paz,Alfredo Ríos,86,,normal,RSSSF
+2007-0009,Huracán de Paso de la Arena,Leonardo López Delpino,42,,normal,RSSSF
+2007-0010,Huracán de Paso de la Arena,Sergio Javier González,48,,normal,RSSSF
+2007-0011,Villa Teresa,Carlos Barboza,59,,normal,RSSSF
+2007-0011,Villa Teresa,Cristian Reynaldo,63,,normal,RSSSF
+2007-0011,Villa Teresa,Diego Testas,87,,normal,RSSSF
+2007-0012,Parque del Plata,Gonzalo Gasperi,45,,normal,RSSSF
+2007-0012,Oriental de La Paz,Jorge Miguélez,4,,normal,RSSSF
+2007-0012,Oriental de La Paz,Alfredo Ríos,27,,normal,RSSSF
+2007-0015,Villa Teresa,Diego Testas,70,,normal,RSSSF
+2007-0015,Villa Teresa,Cristian Reynaldo,83,,normal,RSSSF
+2007-0016,Mar de Fondo,Andrés Falagian,22,,normal,RSSSF
+2007-0016,Alto Perú,Julio César Siano,28,,normal,RSSSF
+2007-0016,Alto Perú,Julio César Siano,46,,normal,RSSSF
+2007-0016,Alto Perú,Diego Nasso,70,,normal,RSSSF
+2007-0017,Oriental de La Paz,Sergio Carballo,23,,normal,RSSSF
+2007-0017,Oriental de La Paz,Nicolás Rodríguez Brito,46,,normal,RSSSF
+2007-0017,Oriental de La Paz,Hebert Telesca,59,,normal,RSSSF
+2007-0017,Oriental de La Paz,Alexis Bentancur,66,,normal,RSSSF
+2007-0017,Oriental de La Paz,Alexis Bentancur,79,,normal,RSSSF
+2007-0018,Villa Teresa,Carlos Barboza,64,,normal,RSSSF
+2007-0018,Villa Teresa,Carlos Barboza,70,,normal,RSSSF
+2007-0018,Villa Teresa,Cristian Reynaldo,85,,normal,RSSSF
+2007-0020,Alto Perú,Hugo Dotto,79,,normal,RSSSF
+2007-0020,Oriental de La Paz,Fernando Riestra,20,,normal,RSSSF
+2007-0021,Villa Teresa,Eduardo Rocha,22,,normal,RSSSF
+2007-0021,Villa Teresa,Cristian Reynaldo,68,,normal,RSSSF
+2007-0021,Villa Teresa,Carlos Barboza,88,,normal,RSSSF
+2007-0021,Parque del Plata,Diego Ghione,19,,normal,RSSSF
+2007-0021,Parque del Plata,Martín Álvarez Camargo,62,,normal,RSSSF
+2007-0022,Mar de Fondo,Andrés Falagian,24,,normal,RSSSF
+2007-0022,Oriental de La Paz,Alexis Bentancur,13,,normal,RSSSF
+2007-0022,Oriental de La Paz,Nicolás Rodríguez Brito,17,,normal,RSSSF
+2007-0022,Oriental de La Paz,Jorge Miguélez,41,,normal,RSSSF
+2007-0022,Oriental de La Paz,Alfredo Ríos,86,,normal,RSSSF
+2007-0023,Huracán de Paso de la Arena,Christian Esquerre,27,,normal,RSSSF
+2007-0023,Huracán de Paso de la Arena,Gerardo Varela,34,,normal,RSSSF
+2007-0023,Huracán de Paso de la Arena,Pablo García Martínez,66,,normal,RSSSF
+2007-0023,Parque del Plata,Martín Álvarez Camargo,44,,normal,RSSSF
+2007-0023,Parque del Plata,Martín Álvarez Camargo,60,,normal,RSSSF
+2007-0025,Oriental de La Paz,Fernando Riestra,1,,normal,RSSSF
+2007-0025,Villa Teresa,Pablo De Simone,87,,normal,RSSSF
+2007-0026,Parque del Plata,Martín Álvarez Camargo,14,,normal,RSSSF
+2007-0026,Parque del Plata,Cristian Lapolla,88,,normal,RSSSF
+2007-0026,Alto Perú,Diego Nasso,43,,normal,RSSSF
+2007-0026,Alto Perú,Diego Nasso,85,,normal,RSSSF
+2007-0027,Mar de Fondo,Mauro Quiroz,7,,normal,RSSSF
+2007-0027,Huracán de Paso de la Arena,Pablo García Martínez,15,,normal,RSSSF
+2007-0027,Huracán de Paso de la Arena,Pablo García Martínez,70,,normal,RSSSF
+2007-0027,Huracán de Paso de la Arena,Christian Esquerre,64,,normal,RSSSF
+2007-0028,Parque del Plata,Nicolás De León,1,,normal,RSSSF
+2007-0028,Parque del Plata,Martín Álvarez Camargo,20,,normal,RSSSF
+2007-0028,Parque del Plata,Edgardo López Bussi,49,,normal,RSSSF
+2007-0028,Parque del Plata,Cristian Lapolla,88,,normal,RSSSF
+2007-0029,Albion de Montevideo,Hideki Kakita,36,,normal,RSSSF
+2007-0029,Albion de Montevideo,Braulio Sosa,39,,normal,RSSSF
+2007-0030,Oriental de La Paz,Nicolás Rodríguez Brito,38,,normal,RSSSF
+2007-0031,Albion de Montevideo,Hideki Kakita,15,,normal,RSSSF
+2007-0031,Albion de Montevideo,Hideki Kakita,86,,normal,RSSSF
+2007-0031,Albion de Montevideo,Bruno Peña,72,,normal,RSSSF
+2007-0031,Huracán de Paso de la Arena,Leonardo López Delfino,87,,normal,RSSSF
+2007-0032,Villa Teresa,Luis Olivera Rodríguez,71,,normal,RSSSF
+2007-0033,Oriental de La Paz,Rodrigo Martínez Sosa,12,,normal,RSSSF
+2007-0033,Oriental de La Paz,Luis Ribero,83,,normal,RSSSF
+2007-0034,Huracán de Paso de la Arena,Pablo González Francia,47,,normal,RSSSF
+2007-0034,Huracán de Paso de la Arena,Pablo González Francia,50,,normal,RSSSF
+2007-0034,Huracán de Paso de la Arena,Pablo García Martínez,73,,normal,RSSSF
+2007-0034,Alto Perú,José Ojeda,45,,normal,RSSSF
+2007-0034,Alto Perú,Diego Nasso,80,,normal,RSSSF
+2007-0034,Alto Perú,Diego Nasso,81,,normal,RSSSF
+2007-0035,Villa Teresa,Ruben Huertas,20,,normal,RSSSF
+2007-0035,Villa Teresa,Ruben Huertas,23,,normal,RSSSF
+2007-0035,Villa Teresa,Nelson Antúnez,28,,normal,RSSSF
+2007-0035,Villa Teresa,Nelson Antúnez,85,,normal,RSSSF
+2007-0035,Villa Teresa,Luis Olivera Rodríguez,44,,normal,RSSSF
+2007-0035,Villa Teresa,Fernando Barboza,80,,normal,RSSSF
+2007-0035,Villa Teresa,Eduardo Rocha,81,,normal,RSSSF
+2007-0036,Parque del Plata,Martín Álvarez Camargo,57,,normal,RSSSF
+2007-0036,Parque del Plata,Martín Álvarez Camargo,61,,normal,RSSSF
+2007-0036,Parque del Plata,Edgardo López Buzzi,79,,normal,RSSSF
+2007-0037,Oriental de La Paz,Jorge Miguélez,,,normal,RSSSF
+2007-0037,Oriental de La Paz,Nicolás Rodríguez Brito,,,normal,RSSSF
 2008-09-0002,Basáñez,Juan Pírez,24,,normal,RSSSF
 2008-09-0002,Basáñez,Joseph Brenner,39,,normal,RSSSF
 2008-09-0003,Huracán de Paso de la Arena,Raúl Leguizamón,43,,penalti,RSSSF
@@ -6021,7 +6039,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0103,Deportivo Italiano de Montevideo,Mathías Nicolás Callero Rodríguez,22,,normal,RSSSF
 2024-0103,Deportivo Italiano de Montevideo,Anthony Ezequiel Stella Vespa,62,,normal,RSSSF
 2024-0104,Los Halcones,Diego Patricio De Souza Pérez,67,,normal,RSSSF
-2024-0104,Durazno FC,: Joaquín Gabriel Avilés Rodríguez,17,,normal,RSSSF
+2024-0104,Durazno FC,Joaquín Gabriel Avilés Rodríguez,17,,normal,RSSSF
 2024-0104,Durazno FC,Francisco Abella Álvarez,26,,normal,RSSSF
 2024-0105,Durazno FC,William Wágner Klingender Ferreyra,,,normal,RSSSF
 2024-0106,Central Español,Raúl Tarragona Lemos,74,,normal,RSSSF
@@ -6888,374 +6906,374 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0127,Bella Italia,Mateo Andrés Marra,16,,normal,RSSSF
 2026-0127,Bella Italia,Francisco Wladimir Havranek Díaz-Arnesto,23,,normal,RSSSF
 2026-0127,Terremoto,Federico Pablo Belardinelli,37,,normal,RSSSF
-2026-0128,Bella Vista,Yonatan Jordan Mosquera,18,,normal,RSSSF
-2026-0128,Bella Vista,Yonatan Jordan Mosquera,24,,normal,RSSSF
-2026-0128,Bella Vista,Diego Román Sena González,40,,normal,RSSSF
-2026-0128,Bella Vista,Facundo Fabián Trinidad Carballo,84,,normal,RSSSF
-2026-0128,Salus,Ignacio Gabriel Casas Cousillas,13,,normal,RSSSF
-2026-0128,Salus,Joaquín Rodríguez Colman,55,,normal,RSSSF
-2026-0129,Deutscher FK,Santiago Emanuel Rollano De La Rosa,55,,normal,RSSSF
-2026-0129,Bella Italia,Fabricio Nicolás Vidal Piñeiro,27,,penalti,RSSSF
-2026-0129,Bella Italia,Edhard Alfredo Greising Pellaton,75,,normal,RSSSF
-2026-0130,Lito,Guillermo Niski Castelao,84,,normal,RSSSF
-2026-0130,Terremoto,Gastón Rodrigo Alvite Duarte,75,,normal,RSSSF
-2026-0131,Artigas de Montevideo,Carlos Daniel Da Rosa González,62,,normal,RSSSF
-2026-0131,Artigas de Montevideo,Santiago Silva Gérez,86,,penalti,RSSSF
-2026-0132,Deportivo Italiano de Montevideo,Agustín Albín Aguilar,5,,normal,RSSSF
-2026-0133,Platense de Montevideo,Lucas Yeanpier Cisneros Alonzo,53,,normal,RSSSF
-2026-0133,Sud América,Santiago Scotto Padín,15,,normal,RSSSF
-2026-0133,Sud América,Lautaro Omar Pertusatti González,43,,normal,RSSSF
-2026-0134,Deportivo Colonia,Rodrigo Javier Trejo,53,,normal,RSSSF
-2026-0136,Salto FC,Gustavo Noel Bortoli Olivier,7,,normal,RSSSF
-2026-0136,Salto FC,Rodrigo Manuel Sena González,12,,normal,RSSSF
-2026-0136,Salto FC,Rodrigo Manuel Sena González,21,,normal,RSSSF
-2026-0136,Salto FC,Rodrigo Manuel Sena González,39,,normal,RSSSF
-2026-0136,Salto FC,Darío Agustín Rodríguez Muniz,25,,normal,RSSSF
-2026-0136,Salto FC,Emiliano Waldemar Alonso Mendietta,34,,normal,RSSSF
-2026-0136,Salto FC,Genaro Franco Perdomo,57,,normal,RSSSF
-2026-0136,Salto FC,Juniors Torres Lalindre,64,,normal,RSSSF
-2026-0136,Salto FC,Adrián Eloys Leites López,64,,normal,RSSSF
-2026-0137,Mar de Fondo,Agustín Juan Ramírez Bartel,17,,normal,RSSSF
-2026-0138,Salus,Ignacio Gabriel Casas Cousillas,30,,normal,RSSSF
-2026-0138,Salus,Mateo Nicolás Suárez Álvez,50,,normal,RSSSF
-2026-0138,Salus,Joaquín Rodríguez Colman,53,,normal,RSSSF
-2026-0139,Deportivo Italiano de Montevideo,Cristian Daniel Silva Russo,45,2,penalti,RSSSF
-2026-0140,Sud América,Alexander Mauricio Rosso Génova,32,,normal,RSSSF
-2026-0141,Bella Italia,Mateo Sena Montelongo,32,,normal,RSSSF
-2026-0142,Huracán Buceo,Leandro Gastón Paiva Centurión,70,,normal,RSSSF
-2026-0142,Bella Vista,Diego Román Sena González,13,,normal,RSSSF
-2026-0143,Deportivo Colonia,Matías Jerónimo Contrera Villar,5,,normal,RSSSF
-2026-0143,Deportivo Colonia,Mateo Schwartz,17,,normal,RSSSF
-2026-0143,Deportivo Colonia,Mateo Schwartz,26,,normal,RSSSF
-2026-0143,Deportivo Colonia,Rodrigo Javier Trejo,19,,normal,RSSSF
-2026-0143,Deportivo Colonia,Jeremías Montero,55,,normal,RSSSF
-2026-0143,Deportivo Colonia,Joaquín Daniel Chicaguala Córdoba,64,,normal,RSSSF
-2026-0144,Deportivo LSM,Rodrigo Pastorini De León,82,,penalti,RSSSF
-2026-0145,Terremoto,Alfonso Darío Pereira D'Atri,45,1,normal,RSSSF
-2026-0145,Terremoto,Federico Pablo Belardinelli,55,,normal,RSSSF
-2026-0145,Terremoto,Federico Pablo Belardinelli,66,,normal,RSSSF
-2026-0145,Terremoto,Facundo Exequiel Tancredi Rodríguez,57,,normal,RSSSF
-2026-0146,Bella Vista,Adrián Argachá González,29,,normal,RSSSF
-2026-0146,Bella Vista,Germán Cabrera Alcoba,53,,normal,RSSSF
-2026-0146,Bella Vista,Gonzalo Rodrigo Viotti Godoy,78,,normal,RSSSF
-2026-0147,Salus,Mateo Nicolás Suárez Alves,41,,normal,RSSSF
-2026-0147,Salus,Maicol Ezequiel Rodríguez Alonso,74,,normal,RSSSF
-2026-0147,Salus,Maicol Ezequiel Rodríguez Alonso,77,,normal,RSSSF
-2026-0147,Salus,Maicol Ezequiel Rodríguez Alonso,86,,normal,RSSSF
-2026-0147,Salus,Ignacio Gabriel Casas Cousillas,80,,penalti,RSSSF
-2026-0147,Salus,Wesley Damián Costa Álvez,82,,normal,RSSSF
-2026-0148,Mar de Fondo,Nahuel Marzochi Silva,13,,normal,RSSSF
-2026-0148,Mar de Fondo,Santiago Gastón Peñaflor,53,,normal,RSSSF
-2026-0149,Huracán Buceo,Roque Federico Damián Bonilla,43,,normal,RSSSF
-2026-0149,Terremoto,Ángel Martínez Vega,68,,normal,RSSSF
-2026-0151,Salto FC,Brian Alexander González Furtado,69,,normal,RSSSF
-2026-0152,Bella Italia,Enzo Nicolás Lemos Paniagua,73,,normal,RSSSF
-2026-0153,Artigas de Montevideo,Álex Sabella Jara,16,,normal,RSSSF
-2026-0154,Deportivo Colonia,Rodrigo Javier Trejo,47,,normal,RSSSF
-2026-0154,Deportivo Italiano de Montevideo,Jonatan Álvez Sagar,65,,normal,RSSSF
-2026-0154,Deportivo Italiano de Montevideo,Leonardo Cuadro Da Silva,88,,normal,RSSSF
-2026-0155,Rampla Juniors,Pablo Daniel Pereira Coitiño,53,,normal,RSSSF
-2026-0155,Rampla Juniors,Santiago Nicolás Vargas Martínez,85,,normal,RSSSF
-2026-0156,Terremoto,Facundo Exequiel Tancredi Rodríguez,4,,normal,RSSSF
-2026-0156,Bella Vista,Santiago Fabián González Fernández,86,,normal,RSSSF
-2026-0157,Durazno FC,Thiago Dubroca Da Silva,6,,normal,RSSSF
-2026-0157,Durazno FC,Thiago Dubroca Da Silva,28,,normal,RSSSF
-2026-0157,Durazno FC,Thiago Dubroca Da Silva,81,,normal,RSSSF
-2026-0158,Deportivo LSM,Braian Adrián Vargas Mautone,85,,normal,RSSSF
-2026-0159,Sud América,Santiago Scotto Padín,22,,normal,RSSSF
-2026-0159,Artigas de Montevideo,Álex Sabella Jara,37,,normal,RSSSF
-2026-0160,Deportivo Colonia,Facundo Andrés Affranchino,20,,normal,RSSSF
-2026-0162,Platense de Montevideo,Kevin Ángel Lado Larrosa,50,,penalti,RSSSF
-2026-0162,Platense de Montevideo,Kevin Ángel Lado Larrosa,53,,normal,RSSSF
-2026-0162,Salto FC,Adrián Eloys Leites López,60,,normal,RSSSF
-2026-0163,Bella Italia,Francisco Wladimir Havranek Díaz-Arnesto,39,,normal,RSSSF
-2026-0163,Bella Italia,Mateo Andrés Marra,51,,normal,RSSSF
-2026-0163,Bella Italia,Brian Ezequiel Sánchez Muñoz,85,,normal,RSSSF
-2026-0164,Bella Vista,Pablo Roberto Lemos Barreto,54,,normal,RSSSF
-2026-0164,Bella Vista,Pablo Roberto Lemos Barreto,58,,normal,RSSSF
-2026-0164,Bella Vista,Pablo Roberto Lemos Barreto,69,,normal,RSSSF
-2026-0164,Bella Vista,Jair Ferreira Amaro,78,,normal,RSSSF
-2026-0164,Bella Vista,David Adrián Santo Rivero,89,,normal,RSSSF
-2026-0165,Deportivo Italiano de Montevideo,Jonatan Daniel Álvez Sagar,44,,normal,RSSSF
-2026-0168,Salto FC,Emiliano Waldemar Alonso Mendietta,45,,normal,RSSSF
-2026-0168,Salto FC,Hamilton Miguel Pereira Ferrón,90,3,normal,RSSSF
-2026-0169,Deportivo Colonia,Ian Lautaro De Filippi,12,,normal,RSSSF
-2026-0169,Platense de Montevideo,Diego Martín Silveira Correa,63,,normal,RSSSF
-2026-0169,Platense de Montevideo,Lucas Sebastián Sequeira Almada,90,6,normal,RSSSF
-2026-0170,Deportivo LSM,Gastón Poncet Otero,18,,normal,RSSSF
-2026-0170,Deportivo LSM,Rodrigo Pastorini De León,90,5,penalti,RSSSF
-2026-0171,Salus,Mateo Nicolás Suárez Alves,15,,normal,RSSSF
-2026-0171,Salus,Mateo Nicolás Suárez Alves,44,,normal,RSSSF
-2026-0171,Deutscher FK,Gabriel Hernán Labraga De Pena,64,,normal,RSSSF
-2026-0173,Mar de Fondo,Nahuel Marzochi Silva,44,,normal,RSSSF
-2026-0173,Mar de Fondo,Agustín Juan Ramírez Bartel,68,,normal,RSSSF
-2026-0173,Artigas de Montevideo,Sergio Nicolás Leites Montes,26,,normal,RSSSF
-2026-0173,Artigas de Montevideo,Sergio Nicolás Leites Montes,76,,penalti,RSSSF
-2026-0173,Artigas de Montevideo,Hugo Ariel Paz Pereira,51,,normal,RSSSF
-2026-0174,Deutscher FK,Gabriel Hernán Labraga De Pena,41,,normal,RSSSF
-2026-0175,Salto FC,Braian Alexander González Furtado,4,,normal,RSSSF
-2026-0176,Deportivo Italiano de Montevideo,Jonatan Daniel Álvez Sagar,52,,normal,RSSSF
-2026-0176,Deportivo Italiano de Montevideo,Matías Samuel Kouyoumdjian Medina,64,,normal,RSSSF
-2026-0176,Deportivo Italiano de Montevideo,Joaquín Vera,82,,normal,RSSSF
-2026-0177,Salus,Ignacio Gabriel Casas Cousillas,41,,normal,RSSSF
-2026-0177,Salus,Santiago Silva Ponte,68,,contra,RSSSF
-2026-0178,Bella Italia,Enzo Nicolás Lemos Paniagua,74,,normal,RSSSF
-2026-0179,Durazno FC,Juan Martín Gonella Cores,43,,normal,RSSSF
-2026-0179,Deportivo Colonia,Matías Jerónimo Contrera Villar,72,,normal,RSSSF
-2026-0182,Bella Vista,Leonardo Cuadro Da Silva,26,,contra,RSSSF
-2026-0183,Bella Italia,Mateo Andrés Marra,89,,normal,RSSSF
-2026-0184,Huracán Buceo,Lucas Nicolás Rodríguez Lavecchia,82,,normal,RSSSF
-2026-0184,Huracán Buceo,Joaquín Nicolás Delgado Quintana,90,3,normal,RSSSF
-2026-0184,Mar de Fondo,Gianlucas García Corrales,22,,contra,RSSSF
-2026-0187,Deutscher FK,Gerardo Sebastián Gularte Fros,26,,normal,RSSSF
-2026-0187,Deutscher FK,Lucas Hernán Ramírez Pintos,90,3,normal,RSSSF
-2026-0188,Deportivo Colonia,Khalid Abidemi Muhamed,55,,normal,RSSSF
-2026-0189,Deportivo LSM,Gastón Poncet Otero,57,,normal,RSSSF
-2026-0189,Deportivo LSM,Rodrigo Pastorini De León,65,,normal,RSSSF
-2026-0189,Sud América,Joaquín Fernández Benítez,70,,normal,RSSSF
-2026-0189,Sud América,Joaquín Fernández Benítez,86,,normal,RSSSF
-2026-0190,Salus,Mateo Nicolás Suárez Alves,73,,normal,RSSSF
-2026-0190,Salus,Ignacio Gabriel Casas Cousillas,90,5,normal,RSSSF
-2026-0190,Durazno FC,Bruno Scorza Perdomo,48,,normal,RSSSF
-2026-0190,Durazno FC,Bruno Scorza Perdomo,57,,normal,RSSSF
-2026-0191,Platense de Montevideo,Júnior Naismith Zapata Avendaño,1,,normal,RSSSF
-2026-0191,Platense de Montevideo,Lucas Sebastián Sequeira Almada,42,,normal,RSSSF
-2026-0191,Platense de Montevideo,Ayrton Mario Costa Sabbatini,48,,normal,RSSSF
-2026-0191,Platense de Montevideo,Kevin Ángel Ladó Larrosa,64,,normal,RSSSF
-2026-0191,Los Halcones,Moisés Esteban Tourreilles Caratte,56,,normal,RSSSF
-2026-0191,Los Halcones,Guillermo Ezequiel Ferrer Castillo,71,,normal,RSSSF
-2026-0192,Salto FC,Darío Agustín Rodríguez Muñiz,19,,normal,RSSSF
-2026-0192,Salto FC,Fabián Agustín Dávila Silva,67,,normal,RSSSF
-2026-0192,Huracán Buceo,Emiliano Camors Burgos,81,,normal,RSSSF
-2026-0193,Lito,Anthony Manuel Aires Almeida,59,,normal,RSSSF
-2026-0194,Deportivo Colonia,Matías Jerónimo Contrera Villar,31,,normal,RSSSF
-2026-0195,Durazno FC,Luis Fernando Caicedo Estacio,62,,normal,RSSSF
-2026-0195,Rampla Juniors,Bartolo Sebastián Cal Farías,12,,normal,RSSSF
-2026-0195,Rampla Juniors,Pablo Nicolás Royón Silvera,37,,normal,RSSSF
-2026-0196,Sud América,Mateo Emanuel Carrizo González,5,,normal,RSSSF
-2026-0196,Sud América,Facundo Gastón Vignone Grispino,61,,normal,RSSSF
-2026-0196,Bella Vista,Sebastián Medina Ortelli,12,,penalti,RSSSF
-2026-0196,Bella Vista,Yonatan Jordan Mosquera,21,,normal,RSSSF
-2026-0196,Bella Vista,Germán Cabrera Alcoba,31,,normal,RSSSF
-2026-0196,Bella Vista,Diego Román Sena González,44,,normal,RSSSF
-2026-0196,Bella Vista,Facundo Fabián Trinidad Carballo,48,,normal,RSSSF
-2026-0197,Bella Italia,Bruno Javier Barbato Téliz,21,,normal,RSSSF
-2026-0197,Deportivo LSM,Braian Adrián Vargas Mautone,83,,normal,RSSSF
-2026-0198,Mar de Fondo,Franco Damián Olivera Rodríguez,35,,normal,RSSSF
-2026-0198,Mar de Fondo,Luca Gutiérrez Corletto,61,,normal,RSSSF
-2026-0199,Deutscher FK,Anthony Marcel Hernández Toledo,40,,contra,RSSSF
-2026-0199,Deutscher FK,Maximiliano Román Ugarriza,44,,contra,RSSSF
-2026-0199,Deutscher FK,Santiago Emanuel Rollano De La Rosa,90,4,normal,RSSSF
-2026-0200,Bella Vista,Diego Román Sena González,7,,normal,RSSSF
-2026-0200,Bella Vista,Germán Cabrera Alcoba,53,,normal,RSSSF
-2026-0200,Bella Vista,Facundo Fabián Trinidad Carballo,64,,normal,RSSSF
-2026-0201,Lito,Anthony Manuel Aires Almeida,56,,normal,RSSSF
-2026-0202,Sud América,Joaquín Fernández Benítez,63,,penalti,RSSSF
-2026-0202,Bella Italia,Mateo Andrés Marra,48,,normal,RSSSF
-2026-0202,Bella Italia,Oscar José Cruz González,54,,normal,RSSSF
-2026-0202,Bella Italia,Mateo Germán Torres Álvarez,64,,normal,RSSSF
-2026-0202,Bella Italia,Enzo Nicolás Lemos Paniagua,82,,normal,RSSSF
-2026-0203,Deportivo LSM,Gastón Poncet Otero,45,,normal,RSSSF
-2026-0203,Deportivo LSM,Rodrigo Pastorini De León,61,,normal,RSSSF
-2026-0203,Mar de Fondo,Nahuel Marzochi Silva,79,,penalti,RSSSF
-2026-0203,Mar de Fondo,Agustín Juan Ramírez Bartel,85,,normal,RSSSF
-2026-0203,Mar de Fondo,Agustín Juan Ramírez Bartel,87,,normal,RSSSF
-2026-0204,Durazno FC,Lucas Alejandro Martínez Guanco,6,,normal,RSSSF
-2026-0204,Durazno FC,Luis Fernando Caicedo Estacio,8,,normal,RSSSF
-2026-0204,Durazno FC,Luis Fernando Caicedo Estacio,50,,normal,RSSSF
-2026-0204,Durazno FC,Luis Fernando Caicedo Estacio,57,,normal,RSSSF
-2026-0204,Durazno FC,Ezequiel Umpiérrez Acuña,12,,normal,RSSSF
-2026-0206,Salus,Mateo Nicolás Suárez Álvez,5,,normal,RSSSF
-2026-0206,Salus,Ignacio Gabriel Casas Cousillas,63,,normal,RSSSF
-2026-0206,Artigas de Montevideo,Octavio Pereira Troncoso,75,,penalti,RSSSF
-2026-0206,Artigas de Montevideo,Federico Andrade Noble,77,,normal,RSSSF
-2026-0207,Deportivo Italiano de Montevideo,Agustín Albín Aguilar,32,,normal,RSSSF
-2026-0207,Deportivo Italiano de Montevideo,Mauricio Ezequiel Lacerda Padilla,41,,normal,RSSSF
-2026-0207,Deportivo Italiano de Montevideo,Andy Nicolás Sosa Pérez,86,,normal,RSSSF
-2026-0207,Platense de Montevideo,Lucas Sebastián Sequeira Almada,60,,penalti,RSSSF
-2026-0208,Terremoto,Facundo Exequiel Tancredi Rodríguez,68,,normal,RSSSF
-2026-0208,Terremoto,Mauro Bonilla Giménez,90,5,normal,RSSSF
-2026-0209,Lito,Diego Andrés Castrillo Torres,32,,normal,RSSSF
-2026-0209,Lito,Walter Stephen Umpiérrez Castro,43,,contra,RSSSF
-2026-0209,Lito,Francisco Joaquín Brener González,56,,normal,RSSSF
-2026-0209,Lito,Diego Agustín Cor Morales,85,,normal,RSSSF
-2026-0209,Los Halcones,Moisés Esteban Tourreilles Caratte,60,,normal,RSSSF
-2026-0210,Deportivo Colonia,Facundo Exequiel Tancredi Rodríguez,46,,contra,RSSSF
-2026-0210,Deportivo Colonia,Matías Jerónimo Contrera Villar,51,,normal,RSSSF
-2026-0210,Terremoto,Brian Lugo Silva,25,,normal,RSSSF
-2026-0211,Salus,Ignacio Gabriel Casas Cousillas,83,,penalti,RSSSF
-2026-0211,Huracán Buceo,Leandro Gastón Paiva Santurión,15,,normal,RSSSF
-2026-0211,Huracán Buceo,Santiago Álvarez Ferreira,58,,normal,RSSSF
-2026-0212,Durazno FC,Luis Fernando Caicedo Estacio,2,,normal,RSSSF
-2026-0212,Durazno FC,Luis Fernando Caicedo Estacio,37,,normal,RSSSF
-2026-0214,Mar de Fondo,Nahuel Marzochi Silva,68,,penalti,RSSSF
-2026-0214,Sud América,Facundo Ignacio Viana Hoaguy,65,,normal,RSSSF
-2026-0214,Sud América,Mateo Emanuel Carrizo González,73,,normal,RSSSF
-2026-0215,Platense de Montevideo,Lucas Sebastián Sequeira Almada,90,6,penalti,RSSSF
-2026-0215,Deutscher FK,Mauro Agustín Alfonso Madruga,29,,normal,RSSSF
-2026-0216,Bella Vista,Yonatan Jordan Mosquera,42,,normal,RSSSF
-2026-0218,Deutscher FK,Thiago Andreas Bianchi Crecco,45,,normal,RSSSF
-2026-0218,Durazno FC,Luis Fernando Caicedo Estacio,57,,penalti,RSSSF
-2026-0218,Durazno FC,Thiago Dubroca Da Silva,76,,normal,RSSSF
-2026-0218,Durazno FC,Juan Martín Gonella Cores,90,6,normal,RSSSF
-2026-0219,Lito,Francisco Joaquín Brener González,90,4,normal,RSSSF
-2026-0220,Artigas de Montevideo,Álex Sabella Jara,23,,normal,RSSSF
-2026-0220,Artigas de Montevideo,Federico Andrade Noble,69,,normal,RSSSF
-2026-0221,Rampla Juniors,Matías Roalndo Canedo Mouro,45,,normal,RSSSF
-2026-0221,Huracán Buceo,Denis Joaquín Blanco Zeballos,52,,normal,RSSSF
-2026-0222,Bella Vista,Martín Ezequiel Molina Buffa,23,,normal,RSSSF
-2026-0223,Deportivo Colonia,Rodrigo Javier Trejo,70,,normal,RSSSF
-2026-0224,Salto FC,Pablo Javier Farías Pereira,36,,normal,RSSSF
-2026-0224,Salto FC,Rodrigo Manuel Sena González,90,5,normal,RSSSF
-2026-0225,Bella Italia,Mateo Andrés Marra,31,,normal,RSSSF
-2026-0225,Bella Italia,Mateo Germán Torres Álvarez,58,,normal,RSSSF
-2026-0225,Bella Italia,Francisco Wladimir Havranek Díaz-Arnesto,89,,normal,RSSSF
-2026-0225,Mar de Fondo,Luca Gutiérrez Corletto,11,,normal,RSSSF
-2026-0225,Mar de Fondo,Luca Gutiérrez Corletto,46,,normal,RSSSF
-2026-0225,Mar de Fondo,Nahuel Marzochi Silva,62,,penalti,RSSSF
-2026-0226,Salus,Ignacio Gabriel Casas Cousillas,83,,penalti,RSSSF
-2026-0227,Rampla Juniors,Pablo Nicolás Royón Silvera,72,,normal,RSSSF
-2026-0227,Terremoto,Brian Lugo Silva,61,,penalti,RSSSF
-2026-0227,Terremoto,Federico Pablo Belardinelli,84,,normal,RSSSF
-2026-0227,Terremoto,Federico Pablo Belardinelli,88,,normal,RSSSF
-2026-0227,Terremoto,Federico Pablo Belardinelli,90,2,normal,RSSSF
-2026-0228,Bella Vista,Adrián Argachá González,12,,normal,RSSSF
-2026-0228,Bella Vista,Yonatan Jordan Mosquera,33,,normal,RSSSF
-2026-0228,Bella Vista,Sebastiám Medina Ortelli,45,2,penalti,RSSSF
-2026-0228,Bella Vista,Martín Ezequiel Molina Buffa,63,,normal,RSSSF
-2026-0228,Bella Vista,Ezequiel Viera Soriano,79,,normal,RSSSF
-2026-0228,Bella Vista,Pablo Roberto Lemos Barreto,89,,penalti,RSSSF
-2026-0229,Huracán Buceo,Joaquín Nicolás Delgado Quintana,39,,normal,RSSSF
-2026-0230,Artigas de Montevideo,Carlos Daniel Da Rosa González,33,,normal,RSSSF
-2026-0230,Artigas de Montevideo,Octavio Pereira Troncoso,90,2,normal,RSSSF
-2026-0230,Deportivo Italiano de Montevideo,Joaquín Vera,37,,penalti,RSSSF
-2026-0231,Lito,Gastón Federico Medina Salarí,82,,normal,RSSSF
-2026-0232,Durazno FC,Bruno Scorza Perdomo,63,,normal,RSSSF
-2026-0232,Durazno FC,Bruno Scorza Perdomo,83,,normal,RSSSF
-2026-0232,Platense de Montevideo,Elbio Nahuel Núñez Baiz,90,,normal,RSSSF
-2026-0233,Deportivo LSM,Franco Gaimari Sánchez,51,,normal,RSSSF
-2026-0234,Salto FC,Gustavo Noel Bórtoli Olivier,61,,normal,RSSSF
-2026-0235,Deportivo Colonia,Matías Jerónimo Contrera Villar,40,,normal,RSSSF
-2026-0235,Deportivo Colonia,Joaquín Andrés Stizza,86,,normal,RSSSF
-2026-0235,Sud América,Federico Agustín Ramos Salas,54,,normal,RSSSF
-2026-0235,Sud América,Eduardo Nicolás Gómez Rodríguez,71,,normal,RSSSF
-2026-0236,Lito,Bruno Martín Correa Araújo,11,,normal,RSSSF
-2026-0236,Lito,Amaro García Gheltrito,27,,normal,RSSSF
-2026-0237,Mar de Fondo,Franco Damián Olivera Rodríguez,74,,normal,RSSSF
-2026-0237,Salto FC,Adrián Eloys Leites López,90,4,penalti,RSSSF
-2026-0237,Salto FC,Darío Agustín Rodríguez Muñiz,90,7,normal,RSSSF
-2026-0238,Bella Vista,Jair Ferreira Amaro,21,,normal,RSSSF
-2026-0238,Bella Vista,Pablo Roberto Lemos Barreto,87,,normal,RSSSF
-2026-0238,Durazno FC,Jair Ferreira Amaro,9,,contra,RSSSF
-2026-0239,Los Halcones,Andrés Nicolás Acuña González,29,,normal,RSSSF
-2026-0239,Terremoto,Brian Lugo Silva,7,,penalti,RSSSF
-2026-0239,Terremoto,Hugo Diego Arismendi Ciapparetta,64,,normal,RSSSF
-2026-0239,Terremoto,Facundo Exequiel Tancredi Rodríguez,66,,normal,RSSSF
-2026-0240,Artigas de Montevideo,Sergio Nicolás Leites Montes,50,,normal,RSSSF
-2026-0241,Deportivo LSM,Marco Rosselló Astol,50,,normal,RSSSF
-2026-0241,Deportivo LSM,Lautaro Ismael Agüete Pérez,59,,normal,RSSSF
-2026-0241,Deportivo LSM,Rodrigo Pastorini De León,90,2,normal,RSSSF
-2026-0241,Rampla Juniors,Pablo Fernando Olivera Fernández,37,,normal,RSSSF
-2026-0242,Sud América,Eduardo Nicolás Gómez Rodríguez,65,,normal,RSSSF
-2026-0242,Salus,Wesley Damián Costa Álvez,30,,normal,RSSSF
-2026-0242,Salus,Ignacio Gabriel Casas Cousillas,44,,normal,RSSSF
-2026-0242,Salus,Ignacio Gabriel Casas Cousillas,85,,normal,RSSSF
-2026-0242,Salus,Robert Williams Machado Perdomo,74,,normal,RSSSF
-2026-0243,Deportivo Italiano de Montevideo,Agustín Francisco Borello Hatay,78,,normal,RSSSF
-2026-0243,Huracán Buceo,Lucas Nicolás Rodríguez Lavecchia,38,,normal,RSSSF
-2026-0244,Bella Italia,Mario Arbiza De Macedo,8,,normal,RSSSF
-2026-0244,Bella Italia,Iván Gonzalo Rodríguez Márquez,81,,normal,RSSSF
-2026-0244,Deportivo Colonia,Matías Jerónimo Contrera Villar,5,,normal,RSSSF
-2026-0248,Deportivo Colonia,Matías Jerónimo Contrera Villar,4,,normal,RSSSF
-2026-0248,Deportivo Colonia,Rodrigo Javier Trejo,15,,penalti,RSSSF
-2026-0248,Deportivo Colonia,Tomás Agustín Sives,20,,normal,RSSSF
-2026-0248,Deportivo Colonia,Tomás Agustín Sives,59,,normal,RSSSF
-2026-0249,Salto FC,Braian Alexander González Furtado,76,,normal,RSSSF
-2026-0249,Bella Vista,Jair Ferreira Amaro,60,,normal,RSSSF
-2026-0249,Bella Vista,Santiago Fabián González Fernández,90,5,normal,RSSSF
-2026-0250,Rampla Juniors,Pablo Nicolás Royón Silvera,22,,normal,RSSSF
-2026-0250,Rampla Juniors,Pablo Nicolás Royón Silvera,75,,normal,RSSSF
-2026-0250,Rampla Juniors,Santiago Nicolás Vargas Martínez,55,,normal,RSSSF
-2026-0250,Rampla Juniors,Emiliano Facundo Aires Torres,85,,normal,RSSSF
-2026-0251,Deportivo LSM,Rodrigo Pastorini De León,7,,normal,RSSSF
-2026-0251,Deportivo LSM,Santiago Jesús Medina Fernández,12,,normal,RSSSF
-2026-0251,Deportivo LSM,Mateo Ovelar Alcántara,16,,normal,RSSSF
-2026-0251,Deportivo LSM,Tomás Agustín Cantera Oxley,23,,normal,RSSSF
-2026-0251,Deportivo LSM,Tomás Agustín Cantera Oxley,58,,normal,RSSSF
-2026-0251,Deportivo LSM,Braian Andrés Vargas Mautone,32,1,normal,RSSSF
-2026-0251,Deportivo LSM,Manuel Romero Echeverría,56,,normal,RSSSF
-2026-0251,Deportivo LSM,Manuel Romero Echeverría,65,,normal,RSSSF
-2026-0252,Artigas de Montevideo,Octavio Pereira Troncoso,63,,normal,RSSSF
-2026-0252,Platense de Montevideo,Elbio Nahuel Núñez Baiz,90,2,normal,RSSSF
-2026-0253,Deportivo Italiano de Montevideo,Sandy Alejandro Olivera Alpuy,90,2,normal,RSSSF
-2026-0254,Deutscher FK,Thiago Alberto Nascente Reboledo,19,,normal,RSSSF
-2026-0254,Deutscher FK,Agustín Sebastián Tejera Bertolini,54,,normal,RSSSF
-2026-0254,Deutscher FK,Hugo Ismael Barreiro Toledano,83,,normal,RSSSF
-2026-0255,Bella Vista,Diego Román Sena González,57,,normal,RSSSF
-2026-0255,Lito,Damián Aarón Ruis Sánchez,90,5,normal,RSSSF
-2026-0256,Sud América,Lucas Javier Silva Pérez,13,,contra,RSSSF
-2026-0256,Sud América,Federico Agustín Ramos Salas,16,,normal,RSSSF
-2026-0256,Sud América,Mateo Emanuel Carrizo González,18,,normal,RSSSF
-2026-0256,Sud América,Mateo Emanuel Carrizo González,34,,normal,RSSSF
-2026-0256,Sud América,Eduardo Nicolás Gómez Rodríguez,26,,normal,RSSSF
-2026-0256,Sud América,Eduardo Nicolás Gómez Rodríguez,42,,normal,RSSSF
-2026-0256,Los Halcones,Leonardo Benjamín Da Rosa Ramírez,52,,normal,RSSSF
-2026-0257,Platense de Montevideo,Elbio Nahuel Núñez Baiz,90,4,normal,RSSSF
-2026-0257,Huracán Buceo,Santiago Álvarez Ferreira,82,,normal,RSSSF
-2026-0258,Salus,Joaquín Rodríguez Colman,27,,normal,RSSSF
-2026-0258,Salus,Ignacio Gabriel Casas Cousillas,73,,normal,RSSSF
-2026-0258,Salus,Juan Manuel Fernández Acosta,90,2,normal,RSSSF
-2026-0259,Durazno FC,Bruno Scorza Perdomo,65,,normal,RSSSF
-2026-0260,Salto FC,Gonzalo Sebastián Papa Palleiro,55,,normal,RSSSF
-2026-0260,Deportivo Colonia,Rodrigo Javier Trejo,45,,normal,RSSSF
-2026-0261,Bella Italia,Maycol Facundo Pereira Ferraro,59,,normal,RSSSF
-2026-0261,Rampla Juniors,Pablo Nicolás Royón Silvera,19,,normal,RSSSF
-2026-0262,Deportivo LSM,Rodrigo Pastorini De León,12,,normal,RSSSF
-2026-0262,Deportivo LSM,Rodrigo Pastorini De León,27,,normal,RSSSF
-2026-0262,Deportivo LSM,Braian Adrián Vargas Mautone,41,,normal,RSSSF
-2026-0264,Durazno FC,Bruno Scorza Perdomo,14,,penalti,RSSSF
-2026-0264,Durazno FC,Juan Martín Gonella Cores,15,,normal,RSSSF
-2026-0264,Durazno FC,Juan Martín Gonella Cores,36,,normal,RSSSF
-2026-0264,Durazno FC,Mateo Haretche Ventresca,26,,normal,RSSSF
-2026-0264,Durazno FC,Ignacio Nicolini Díaz,76,,penalti,RSSSF
-2026-0265,Artigas de Montevideo,Washington Emilio Mac Eachen Vázquez,12,,normal,RSSSF
-2026-0265,Artigas de Montevideo,Ángel Gabriel Cayetano Pírez,45,2,normal,RSSSF
-2026-0265,Artigas de Montevideo,Octavio Pereira Troncoso,48,,normal,RSSSF
-2026-0265,Artigas de Montevideo,Gianfranco Orozco Duncan,86,,normal,RSSSF
-2026-0265,Lito,Lucas Giuliano Galusso Lamas,38,,normal,RSSSF
-2026-0265,Lito,Diego Andrés Castrillo Trres,42,,penalti,RSSSF
-2026-0266,Deportivo LSM,Franco Gaimari Sánchez,72,,normal,RSSSF
-2026-0266,Deportivo LSM,Lautaro Ismael Agüete Pérez,86,,normal,RSSSF
-2026-0266,Deutscher FK,Thiago Alberto Nascente Reboledo,58,,normal,RSSSF
-2026-0267,Rampla Juniors,Pablo Nicolás Royón Silvera,90,2,normal,RSSSF
-2026-0267,Mar de Fondo,Nahuel Marzochi Silva,27,,normal,RSSSF
-2026-0267,Mar de Fondo,Santiago Gastón Peñaflor,33,,normal,RSSSF
-2026-0267,Mar de Fondo,Álex Benjamín Rodríguez Escobar,64,,normal,RSSSF
-2026-0267,Mar de Fondo,Franco Alessandro Farinasso Blanco,68,,normal,RSSSF
-2026-0268,Bella Italia,Mateo Andrés Marra,4,,normal,RSSSF
-2026-0268,Bella Italia,Mateo Andrés Marra,45,,normal,RSSSF
-2026-0268,Bella Italia,Francisco Wladimir Havranek Díaz-Arnesto,18,,normal,RSSSF
-2026-0268,Bella Italia,Francisco Wladimir Havranek Díaz-Arnesto,21,,normal,RSSSF
-2026-0268,Bella Italia,Francisco Wladimir Havranek Díaz-Arnesto,32,,penalti,RSSSF
-2026-0268,Bella Italia,Enzo Nicolás Lemos Paniagua,49,,normal,RSSSF
-2026-0268,Bella Italia,Oscar José Cruz González,62,,normal,RSSSF
-2026-0268,Bella Italia,Mario Arbiza De Macedo,65,,normal,RSSSF
-2026-0268,Bella Italia,Mario Arbiza De Macedo,74,,normal,RSSSF
-2026-0268,Bella Italia,Mario Arbiza De Macedo,78,,normal,RSSSF
-2026-0268,Bella Italia,Mario Arbiza De Macedo,79,,normal,RSSSF
-2026-0268,Bella Italia,Mateo Sena Montelongo,89,,normal,RSSSF
-2026-0269,Salus,Mateo Nicolás Suárez Álves,59,,normal,RSSSF
-2026-0269,Salto FC,Bruno Sebastián Larrosa Zamora,10,,normal,RSSSF
-2026-0269,Salto FC,Pablo Javier Farías Pereira,61,,normal,RSSSF
-2026-0270,Terremoto,Julián Rpcardo Perujo Airala,73,,normal,RSSSF
-2026-0271,Deportivo Colonia,Mateo Schwartz,34,,normal,RSSSF
-2026-0271,Deportivo Colonia,Matías Jerónimo Contrera Villar,42,,normal,RSSSF
-2026-0271,Deportivo Colonia,Rodrigo Javier Trejo,56,,normal,RSSSF
-2026-0274,Deportivo Colonia,Tomás Agustín Sives,70,,normal,RSSSF
-2026-0274,Deportivo Colonia,Enzo Gabriel Maidana Meliá,90,4,normal,RSSSF
-2026-0275,Deutscher FK,Thiago Alberto Nascente Reboledo,90,4,normal,RSSSF
-2026-0275,Rampla Juniors,Pablo Fernando Olivera Fernández,35,,normal,RSSSF
-2026-0276,Deutscher FK,Facundo Andrés Affranchino,50,,contra,RSSSF
-2026-0276,Deutscher FK,Leandro Guzmán Domínguez Sánchez,70,,normal,RSSSF
-2026-0276,Deutscher FK,Luciano Sotelo Álvarez,81,,normal,RSSSF
-2026-0276,Deportivo Colonia,Tomás Agustín Sives,35,,normal,RSSSF
+2026-0128,Deportivo Colonia,Tomás Agustín Sives,70,,normal,RSSSF
+2026-0128,Deportivo Colonia,Enzo Gabriel Maidana Meliá,90,4,normal,RSSSF
+2026-0129,Deutscher FK,Thiago Alberto Nascente Reboledo,90,4,normal,RSSSF
+2026-0129,Rampla Juniors,Pablo Fernando Olivera Fernández,35,,normal,RSSSF
+2026-0130,Deutscher FK,Facundo Andrés Affranchino,50,,contra,RSSSF
+2026-0130,Deutscher FK,Leandro Guzmán Domínguez Sánchez,70,,normal,RSSSF
+2026-0130,Deutscher FK,Luciano Sotelo Álvarez,81,,normal,RSSSF
+2026-0130,Deportivo Colonia,Tomás Agustín Sives,35,,normal,RSSSF
+2026-0131,Bella Vista,Yonatan Jordan Mosquera,18,,normal,RSSSF
+2026-0131,Bella Vista,Yonatan Jordan Mosquera,24,,normal,RSSSF
+2026-0131,Bella Vista,Diego Román Sena González,40,,normal,RSSSF
+2026-0131,Bella Vista,Facundo Fabián Trinidad Carballo,84,,normal,RSSSF
+2026-0131,Salus,Ignacio Gabriel Casas Cousillas,13,,normal,RSSSF
+2026-0131,Salus,Joaquín Rodríguez Colman,55,,normal,RSSSF
+2026-0132,Deutscher FK,Santiago Emanuel Rollano De La Rosa,55,,normal,RSSSF
+2026-0132,Bella Italia,Fabricio Nicolás Vidal Piñeiro,27,,penalti,RSSSF
+2026-0132,Bella Italia,Edhard Alfredo Greising Pellaton,75,,normal,RSSSF
+2026-0133,Lito,Guillermo Niski Castelao,84,,normal,RSSSF
+2026-0133,Terremoto,Gastón Rodrigo Alvite Duarte,75,,normal,RSSSF
+2026-0134,Artigas de Montevideo,Carlos Daniel Da Rosa González,62,,normal,RSSSF
+2026-0134,Artigas de Montevideo,Santiago Silva Gérez,86,,penalti,RSSSF
+2026-0135,Deportivo Italiano de Montevideo,Agustín Albín Aguilar,5,,normal,RSSSF
+2026-0136,Platense de Montevideo,Lucas Yeanpier Cisneros Alonzo,53,,normal,RSSSF
+2026-0136,Sud América,Santiago Scotto Padín,15,,normal,RSSSF
+2026-0136,Sud América,Lautaro Omar Pertusatti González,43,,normal,RSSSF
+2026-0137,Deportivo Colonia,Rodrigo Javier Trejo,53,,normal,RSSSF
+2026-0139,Salto FC,Gustavo Noel Bortoli Olivier,7,,normal,RSSSF
+2026-0139,Salto FC,Rodrigo Manuel Sena González,12,,normal,RSSSF
+2026-0139,Salto FC,Rodrigo Manuel Sena González,21,,normal,RSSSF
+2026-0139,Salto FC,Rodrigo Manuel Sena González,39,,normal,RSSSF
+2026-0139,Salto FC,Darío Agustín Rodríguez Muniz,25,,normal,RSSSF
+2026-0139,Salto FC,Emiliano Waldemar Alonso Mendietta,34,,normal,RSSSF
+2026-0139,Salto FC,Genaro Franco Perdomo,57,,normal,RSSSF
+2026-0139,Salto FC,Juniors Torres Lalindre,64,,normal,RSSSF
+2026-0139,Salto FC,Adrián Eloys Leites López,64,,normal,RSSSF
+2026-0140,Mar de Fondo,Agustín Juan Ramírez Bartel,17,,normal,RSSSF
+2026-0141,Salus,Ignacio Gabriel Casas Cousillas,30,,normal,RSSSF
+2026-0141,Salus,Mateo Nicolás Suárez Álvez,50,,normal,RSSSF
+2026-0141,Salus,Joaquín Rodríguez Colman,53,,normal,RSSSF
+2026-0142,Deportivo Italiano de Montevideo,Cristian Daniel Silva Russo,45,2,penalti,RSSSF
+2026-0143,Sud América,Alexander Mauricio Rosso Génova,32,,normal,RSSSF
+2026-0144,Bella Italia,Mateo Sena Montelongo,32,,normal,RSSSF
+2026-0145,Huracán Buceo,Leandro Gastón Paiva Centurión,70,,normal,RSSSF
+2026-0145,Bella Vista,Diego Román Sena González,13,,normal,RSSSF
+2026-0146,Deportivo Colonia,Matías Jerónimo Contrera Villar,5,,normal,RSSSF
+2026-0146,Deportivo Colonia,Mateo Schwartz,17,,normal,RSSSF
+2026-0146,Deportivo Colonia,Mateo Schwartz,26,,normal,RSSSF
+2026-0146,Deportivo Colonia,Rodrigo Javier Trejo,19,,normal,RSSSF
+2026-0146,Deportivo Colonia,Jeremías Montero,55,,normal,RSSSF
+2026-0146,Deportivo Colonia,Joaquín Daniel Chicaguala Córdoba,64,,normal,RSSSF
+2026-0147,Deportivo LSM,Rodrigo Pastorini De León,82,,penalti,RSSSF
+2026-0148,Terremoto,Alfonso Darío Pereira D'Atri,45,1,normal,RSSSF
+2026-0148,Terremoto,Federico Pablo Belardinelli,55,,normal,RSSSF
+2026-0148,Terremoto,Federico Pablo Belardinelli,66,,normal,RSSSF
+2026-0148,Terremoto,Facundo Exequiel Tancredi Rodríguez,57,,normal,RSSSF
+2026-0149,Bella Vista,Adrián Argachá González,29,,normal,RSSSF
+2026-0149,Bella Vista,Germán Cabrera Alcoba,53,,normal,RSSSF
+2026-0149,Bella Vista,Gonzalo Rodrigo Viotti Godoy,78,,normal,RSSSF
+2026-0150,Salus,Mateo Nicolás Suárez Alves,41,,normal,RSSSF
+2026-0150,Salus,Maicol Ezequiel Rodríguez Alonso,74,,normal,RSSSF
+2026-0150,Salus,Maicol Ezequiel Rodríguez Alonso,77,,normal,RSSSF
+2026-0150,Salus,Maicol Ezequiel Rodríguez Alonso,86,,normal,RSSSF
+2026-0150,Salus,Ignacio Gabriel Casas Cousillas,80,,penalti,RSSSF
+2026-0150,Salus,Wesley Damián Costa Álvez,82,,normal,RSSSF
+2026-0151,Mar de Fondo,Nahuel Marzochi Silva,13,,normal,RSSSF
+2026-0151,Mar de Fondo,Santiago Gastón Peñaflor,53,,normal,RSSSF
+2026-0152,Huracán Buceo,Roque Federico Damián Bonilla,43,,normal,RSSSF
+2026-0152,Terremoto,Ángel Martínez Vega,68,,normal,RSSSF
+2026-0154,Salto FC,Brian Alexander González Furtado,69,,normal,RSSSF
+2026-0155,Bella Italia,Enzo Nicolás Lemos Paniagua,73,,normal,RSSSF
+2026-0156,Artigas de Montevideo,Álex Sabella Jara,16,,normal,RSSSF
+2026-0157,Deportivo Colonia,Rodrigo Javier Trejo,47,,normal,RSSSF
+2026-0157,Deportivo Italiano de Montevideo,Jonatan Álvez Sagar,65,,normal,RSSSF
+2026-0157,Deportivo Italiano de Montevideo,Leonardo Cuadro Da Silva,88,,normal,RSSSF
+2026-0158,Rampla Juniors,Pablo Daniel Pereira Coitiño,53,,normal,RSSSF
+2026-0158,Rampla Juniors,Santiago Nicolás Vargas Martínez,85,,normal,RSSSF
+2026-0159,Terremoto,Facundo Exequiel Tancredi Rodríguez,4,,normal,RSSSF
+2026-0159,Bella Vista,Santiago Fabián González Fernández,86,,normal,RSSSF
+2026-0160,Durazno FC,Thiago Dubroca Da Silva,6,,normal,RSSSF
+2026-0160,Durazno FC,Thiago Dubroca Da Silva,28,,normal,RSSSF
+2026-0160,Durazno FC,Thiago Dubroca Da Silva,81,,normal,RSSSF
+2026-0161,Deportivo LSM,Braian Adrián Vargas Mautone,85,,normal,RSSSF
+2026-0162,Sud América,Santiago Scotto Padín,22,,normal,RSSSF
+2026-0162,Artigas de Montevideo,Álex Sabella Jara,37,,normal,RSSSF
+2026-0163,Deportivo Colonia,Facundo Andrés Affranchino,20,,normal,RSSSF
+2026-0165,Platense de Montevideo,Kevin Ángel Lado Larrosa,50,,penalti,RSSSF
+2026-0165,Platense de Montevideo,Kevin Ángel Lado Larrosa,53,,normal,RSSSF
+2026-0165,Salto FC,Adrián Eloys Leites López,60,,normal,RSSSF
+2026-0166,Bella Italia,Francisco Wladimir Havranek Díaz-Arnesto,39,,normal,RSSSF
+2026-0166,Bella Italia,Mateo Andrés Marra,51,,normal,RSSSF
+2026-0166,Bella Italia,Brian Ezequiel Sánchez Muñoz,85,,normal,RSSSF
+2026-0167,Bella Vista,Pablo Roberto Lemos Barreto,54,,normal,RSSSF
+2026-0167,Bella Vista,Pablo Roberto Lemos Barreto,58,,normal,RSSSF
+2026-0167,Bella Vista,Pablo Roberto Lemos Barreto,69,,normal,RSSSF
+2026-0167,Bella Vista,Jair Ferreira Amaro,78,,normal,RSSSF
+2026-0167,Bella Vista,David Adrián Santo Rivero,89,,normal,RSSSF
+2026-0168,Deportivo Italiano de Montevideo,Jonatan Daniel Álvez Sagar,44,,normal,RSSSF
+2026-0171,Salto FC,Emiliano Waldemar Alonso Mendietta,45,,normal,RSSSF
+2026-0171,Salto FC,Hamilton Miguel Pereira Ferrón,90,3,normal,RSSSF
+2026-0172,Deportivo Colonia,Ian Lautaro De Filippi,12,,normal,RSSSF
+2026-0172,Platense de Montevideo,Diego Martín Silveira Correa,63,,normal,RSSSF
+2026-0172,Platense de Montevideo,Lucas Sebastián Sequeira Almada,90,6,normal,RSSSF
+2026-0173,Deportivo LSM,Gastón Poncet Otero,18,,normal,RSSSF
+2026-0173,Deportivo LSM,Rodrigo Pastorini De León,90,5,penalti,RSSSF
+2026-0174,Salus,Mateo Nicolás Suárez Alves,15,,normal,RSSSF
+2026-0174,Salus,Mateo Nicolás Suárez Alves,44,,normal,RSSSF
+2026-0174,Deutscher FK,Gabriel Hernán Labraga De Pena,64,,normal,RSSSF
+2026-0176,Mar de Fondo,Nahuel Marzochi Silva,44,,normal,RSSSF
+2026-0176,Mar de Fondo,Agustín Juan Ramírez Bartel,68,,normal,RSSSF
+2026-0176,Artigas de Montevideo,Sergio Nicolás Leites Montes,26,,normal,RSSSF
+2026-0176,Artigas de Montevideo,Sergio Nicolás Leites Montes,76,,penalti,RSSSF
+2026-0176,Artigas de Montevideo,Hugo Ariel Paz Pereira,51,,normal,RSSSF
+2026-0177,Deutscher FK,Gabriel Hernán Labraga De Pena,41,,normal,RSSSF
+2026-0178,Salto FC,Braian Alexander González Furtado,4,,normal,RSSSF
+2026-0179,Deportivo Italiano de Montevideo,Jonatan Daniel Álvez Sagar,52,,normal,RSSSF
+2026-0179,Deportivo Italiano de Montevideo,Matías Samuel Kouyoumdjian Medina,64,,normal,RSSSF
+2026-0179,Deportivo Italiano de Montevideo,Joaquín Vera,82,,normal,RSSSF
+2026-0180,Salus,Ignacio Gabriel Casas Cousillas,41,,normal,RSSSF
+2026-0180,Salus,Santiago Silva Ponte,68,,contra,RSSSF
+2026-0181,Bella Italia,Enzo Nicolás Lemos Paniagua,74,,normal,RSSSF
+2026-0182,Durazno FC,Juan Martín Gonella Cores,43,,normal,RSSSF
+2026-0182,Deportivo Colonia,Matías Jerónimo Contrera Villar,72,,normal,RSSSF
+2026-0185,Bella Vista,Leonardo Cuadro Da Silva,26,,contra,RSSSF
+2026-0186,Bella Italia,Mateo Andrés Marra,89,,normal,RSSSF
+2026-0187,Huracán Buceo,Lucas Nicolás Rodríguez Lavecchia,82,,normal,RSSSF
+2026-0187,Huracán Buceo,Joaquín Nicolás Delgado Quintana,90,3,normal,RSSSF
+2026-0187,Mar de Fondo,Gianlucas García Corrales,22,,contra,RSSSF
+2026-0190,Deutscher FK,Gerardo Sebastián Gularte Fros,26,,normal,RSSSF
+2026-0190,Deutscher FK,Lucas Hernán Ramírez Pintos,90,3,normal,RSSSF
+2026-0191,Deportivo Colonia,Khalid Abidemi Muhamed,55,,normal,RSSSF
+2026-0192,Deportivo LSM,Gastón Poncet Otero,57,,normal,RSSSF
+2026-0192,Deportivo LSM,Rodrigo Pastorini De León,65,,normal,RSSSF
+2026-0192,Sud América,Joaquín Fernández Benítez,70,,normal,RSSSF
+2026-0192,Sud América,Joaquín Fernández Benítez,86,,normal,RSSSF
+2026-0193,Salus,Mateo Nicolás Suárez Alves,73,,normal,RSSSF
+2026-0193,Salus,Ignacio Gabriel Casas Cousillas,90,5,normal,RSSSF
+2026-0193,Durazno FC,Bruno Scorza Perdomo,48,,normal,RSSSF
+2026-0193,Durazno FC,Bruno Scorza Perdomo,57,,normal,RSSSF
+2026-0194,Platense de Montevideo,Júnior Naismith Zapata Avendaño,1,,normal,RSSSF
+2026-0194,Platense de Montevideo,Lucas Sebastián Sequeira Almada,42,,normal,RSSSF
+2026-0194,Platense de Montevideo,Ayrton Mario Costa Sabbatini,48,,normal,RSSSF
+2026-0194,Platense de Montevideo,Kevin Ángel Ladó Larrosa,64,,normal,RSSSF
+2026-0194,Los Halcones,Moisés Esteban Tourreilles Caratte,56,,normal,RSSSF
+2026-0194,Los Halcones,Guillermo Ezequiel Ferrer Castillo,71,,normal,RSSSF
+2026-0195,Salto FC,Darío Agustín Rodríguez Muñiz,19,,normal,RSSSF
+2026-0195,Salto FC,Fabián Agustín Dávila Silva,67,,normal,RSSSF
+2026-0195,Huracán Buceo,Emiliano Camors Burgos,81,,normal,RSSSF
+2026-0196,Lito,Anthony Manuel Aires Almeida,59,,normal,RSSSF
+2026-0197,Deportivo Colonia,Matías Jerónimo Contrera Villar,31,,normal,RSSSF
+2026-0198,Durazno FC,Luis Fernando Caicedo Estacio,62,,normal,RSSSF
+2026-0198,Rampla Juniors,Bartolo Sebastián Cal Farías,12,,normal,RSSSF
+2026-0198,Rampla Juniors,Pablo Nicolás Royón Silvera,37,,normal,RSSSF
+2026-0199,Sud América,Mateo Emanuel Carrizo González,5,,normal,RSSSF
+2026-0199,Sud América,Facundo Gastón Vignone Grispino,61,,normal,RSSSF
+2026-0199,Bella Vista,Sebastián Medina Ortelli,12,,penalti,RSSSF
+2026-0199,Bella Vista,Yonatan Jordan Mosquera,21,,normal,RSSSF
+2026-0199,Bella Vista,Germán Cabrera Alcoba,31,,normal,RSSSF
+2026-0199,Bella Vista,Diego Román Sena González,44,,normal,RSSSF
+2026-0199,Bella Vista,Facundo Fabián Trinidad Carballo,48,,normal,RSSSF
+2026-0200,Bella Italia,Bruno Javier Barbato Téliz,21,,normal,RSSSF
+2026-0200,Deportivo LSM,Braian Adrián Vargas Mautone,83,,normal,RSSSF
+2026-0201,Mar de Fondo,Franco Damián Olivera Rodríguez,35,,normal,RSSSF
+2026-0201,Mar de Fondo,Luca Gutiérrez Corletto,61,,normal,RSSSF
+2026-0202,Deutscher FK,Anthony Marcel Hernández Toledo,40,,contra,RSSSF
+2026-0202,Deutscher FK,Maximiliano Román Ugarriza,44,,contra,RSSSF
+2026-0202,Deutscher FK,Santiago Emanuel Rollano De La Rosa,90,4,normal,RSSSF
+2026-0203,Bella Vista,Diego Román Sena González,7,,normal,RSSSF
+2026-0203,Bella Vista,Germán Cabrera Alcoba,53,,normal,RSSSF
+2026-0203,Bella Vista,Facundo Fabián Trinidad Carballo,64,,normal,RSSSF
+2026-0204,Lito,Anthony Manuel Aires Almeida,56,,normal,RSSSF
+2026-0205,Sud América,Joaquín Fernández Benítez,63,,penalti,RSSSF
+2026-0205,Bella Italia,Mateo Andrés Marra,48,,normal,RSSSF
+2026-0205,Bella Italia,Oscar José Cruz González,54,,normal,RSSSF
+2026-0205,Bella Italia,Mateo Germán Torres Álvarez,64,,normal,RSSSF
+2026-0205,Bella Italia,Enzo Nicolás Lemos Paniagua,82,,normal,RSSSF
+2026-0206,Deportivo LSM,Gastón Poncet Otero,45,,normal,RSSSF
+2026-0206,Deportivo LSM,Rodrigo Pastorini De León,61,,normal,RSSSF
+2026-0206,Mar de Fondo,Nahuel Marzochi Silva,79,,penalti,RSSSF
+2026-0206,Mar de Fondo,Agustín Juan Ramírez Bartel,85,,normal,RSSSF
+2026-0206,Mar de Fondo,Agustín Juan Ramírez Bartel,87,,normal,RSSSF
+2026-0207,Durazno FC,Lucas Alejandro Martínez Guanco,6,,normal,RSSSF
+2026-0207,Durazno FC,Luis Fernando Caicedo Estacio,8,,normal,RSSSF
+2026-0207,Durazno FC,Luis Fernando Caicedo Estacio,50,,normal,RSSSF
+2026-0207,Durazno FC,Luis Fernando Caicedo Estacio,57,,normal,RSSSF
+2026-0207,Durazno FC,Ezequiel Umpiérrez Acuña,12,,normal,RSSSF
+2026-0209,Salus,Mateo Nicolás Suárez Álvez,5,,normal,RSSSF
+2026-0209,Salus,Ignacio Gabriel Casas Cousillas,63,,normal,RSSSF
+2026-0209,Artigas de Montevideo,Octavio Pereira Troncoso,75,,penalti,RSSSF
+2026-0209,Artigas de Montevideo,Federico Andrade Noble,77,,normal,RSSSF
+2026-0210,Deportivo Italiano de Montevideo,Agustín Albín Aguilar,32,,normal,RSSSF
+2026-0210,Deportivo Italiano de Montevideo,Mauricio Ezequiel Lacerda Padilla,41,,normal,RSSSF
+2026-0210,Deportivo Italiano de Montevideo,Andy Nicolás Sosa Pérez,86,,normal,RSSSF
+2026-0210,Platense de Montevideo,Lucas Sebastián Sequeira Almada,60,,penalti,RSSSF
+2026-0211,Terremoto,Facundo Exequiel Tancredi Rodríguez,68,,normal,RSSSF
+2026-0211,Terremoto,Mauro Bonilla Giménez,90,5,normal,RSSSF
+2026-0212,Lito,Diego Andrés Castrillo Torres,32,,normal,RSSSF
+2026-0212,Lito,Walter Stephen Umpiérrez Castro,43,,contra,RSSSF
+2026-0212,Lito,Francisco Joaquín Brener González,56,,normal,RSSSF
+2026-0212,Lito,Diego Agustín Cor Morales,85,,normal,RSSSF
+2026-0212,Los Halcones,Moisés Esteban Tourreilles Caratte,60,,normal,RSSSF
+2026-0213,Deportivo Colonia,Facundo Exequiel Tancredi Rodríguez,46,,contra,RSSSF
+2026-0213,Deportivo Colonia,Matías Jerónimo Contrera Villar,51,,normal,RSSSF
+2026-0213,Terremoto,Brian Lugo Silva,25,,normal,RSSSF
+2026-0214,Salus,Ignacio Gabriel Casas Cousillas,83,,penalti,RSSSF
+2026-0214,Huracán Buceo,Leandro Gastón Paiva Santurión,15,,normal,RSSSF
+2026-0214,Huracán Buceo,Santiago Álvarez Ferreira,58,,normal,RSSSF
+2026-0215,Durazno FC,Luis Fernando Caicedo Estacio,2,,normal,RSSSF
+2026-0215,Durazno FC,Luis Fernando Caicedo Estacio,37,,normal,RSSSF
+2026-0217,Mar de Fondo,Nahuel Marzochi Silva,68,,penalti,RSSSF
+2026-0217,Sud América,Facundo Ignacio Viana Hoaguy,65,,normal,RSSSF
+2026-0217,Sud América,Mateo Emanuel Carrizo González,73,,normal,RSSSF
+2026-0218,Platense de Montevideo,Lucas Sebastián Sequeira Almada,90,6,penalti,RSSSF
+2026-0218,Deutscher FK,Mauro Agustín Alfonso Madruga,29,,normal,RSSSF
+2026-0219,Bella Vista,Yonatan Jordan Mosquera,42,,normal,RSSSF
+2026-0221,Deutscher FK,Thiago Andreas Bianchi Crecco,45,,normal,RSSSF
+2026-0221,Durazno FC,Luis Fernando Caicedo Estacio,57,,penalti,RSSSF
+2026-0221,Durazno FC,Thiago Dubroca Da Silva,76,,normal,RSSSF
+2026-0221,Durazno FC,Juan Martín Gonella Cores,90,6,normal,RSSSF
+2026-0222,Lito,Francisco Joaquín Brener González,90,4,normal,RSSSF
+2026-0223,Artigas de Montevideo,Álex Sabella Jara,23,,normal,RSSSF
+2026-0223,Artigas de Montevideo,Federico Andrade Noble,69,,normal,RSSSF
+2026-0224,Rampla Juniors,Matías Roalndo Canedo Mouro,45,,normal,RSSSF
+2026-0224,Huracán Buceo,Denis Joaquín Blanco Zeballos,52,,normal,RSSSF
+2026-0225,Bella Vista,Martín Ezequiel Molina Buffa,23,,normal,RSSSF
+2026-0226,Deportivo Colonia,Rodrigo Javier Trejo,70,,normal,RSSSF
+2026-0227,Salto FC,Pablo Javier Farías Pereira,36,,normal,RSSSF
+2026-0227,Salto FC,Rodrigo Manuel Sena González,90,5,normal,RSSSF
+2026-0228,Bella Italia,Mateo Andrés Marra,31,,normal,RSSSF
+2026-0228,Bella Italia,Mateo Germán Torres Álvarez,58,,normal,RSSSF
+2026-0228,Bella Italia,Francisco Wladimir Havranek Díaz-Arnesto,89,,normal,RSSSF
+2026-0228,Mar de Fondo,Luca Gutiérrez Corletto,11,,normal,RSSSF
+2026-0228,Mar de Fondo,Luca Gutiérrez Corletto,46,,normal,RSSSF
+2026-0228,Mar de Fondo,Nahuel Marzochi Silva,62,,penalti,RSSSF
+2026-0229,Salus,Ignacio Gabriel Casas Cousillas,83,,penalti,RSSSF
+2026-0230,Rampla Juniors,Pablo Nicolás Royón Silvera,72,,normal,RSSSF
+2026-0230,Terremoto,Brian Lugo Silva,61,,penalti,RSSSF
+2026-0230,Terremoto,Federico Pablo Belardinelli,84,,normal,RSSSF
+2026-0230,Terremoto,Federico Pablo Belardinelli,88,,normal,RSSSF
+2026-0230,Terremoto,Federico Pablo Belardinelli,90,2,normal,RSSSF
+2026-0231,Bella Vista,Adrián Argachá González,12,,normal,RSSSF
+2026-0231,Bella Vista,Yonatan Jordan Mosquera,33,,normal,RSSSF
+2026-0231,Bella Vista,Sebastiám Medina Ortelli,45,2,penalti,RSSSF
+2026-0231,Bella Vista,Martín Ezequiel Molina Buffa,63,,normal,RSSSF
+2026-0231,Bella Vista,Ezequiel Viera Soriano,79,,normal,RSSSF
+2026-0231,Bella Vista,Pablo Roberto Lemos Barreto,89,,penalti,RSSSF
+2026-0232,Huracán Buceo,Joaquín Nicolás Delgado Quintana,39,,normal,RSSSF
+2026-0233,Artigas de Montevideo,Carlos Daniel Da Rosa González,33,,normal,RSSSF
+2026-0233,Artigas de Montevideo,Octavio Pereira Troncoso,90,2,normal,RSSSF
+2026-0233,Deportivo Italiano de Montevideo,Joaquín Vera,37,,penalti,RSSSF
+2026-0234,Lito,Gastón Federico Medina Salarí,82,,normal,RSSSF
+2026-0235,Durazno FC,Bruno Scorza Perdomo,63,,normal,RSSSF
+2026-0235,Durazno FC,Bruno Scorza Perdomo,83,,normal,RSSSF
+2026-0235,Platense de Montevideo,Elbio Nahuel Núñez Baiz,90,,normal,RSSSF
+2026-0236,Deportivo LSM,Franco Gaimari Sánchez,51,,normal,RSSSF
+2026-0237,Salto FC,Gustavo Noel Bórtoli Olivier,61,,normal,RSSSF
+2026-0238,Deportivo Colonia,Matías Jerónimo Contrera Villar,40,,normal,RSSSF
+2026-0238,Deportivo Colonia,Joaquín Andrés Stizza,86,,normal,RSSSF
+2026-0238,Sud América,Federico Agustín Ramos Salas,54,,normal,RSSSF
+2026-0238,Sud América,Eduardo Nicolás Gómez Rodríguez,71,,normal,RSSSF
+2026-0239,Lito,Bruno Martín Correa Araújo,11,,normal,RSSSF
+2026-0239,Lito,Amaro García Gheltrito,27,,normal,RSSSF
+2026-0240,Mar de Fondo,Franco Damián Olivera Rodríguez,74,,normal,RSSSF
+2026-0240,Salto FC,Adrián Eloys Leites López,90,4,penalti,RSSSF
+2026-0240,Salto FC,Darío Agustín Rodríguez Muñiz,90,7,normal,RSSSF
+2026-0241,Bella Vista,Jair Ferreira Amaro,21,,normal,RSSSF
+2026-0241,Bella Vista,Pablo Roberto Lemos Barreto,87,,normal,RSSSF
+2026-0241,Durazno FC,Jair Ferreira Amaro,9,,contra,RSSSF
+2026-0242,Los Halcones,Andrés Nicolás Acuña González,29,,normal,RSSSF
+2026-0242,Terremoto,Brian Lugo Silva,7,,penalti,RSSSF
+2026-0242,Terremoto,Hugo Diego Arismendi Ciapparetta,64,,normal,RSSSF
+2026-0242,Terremoto,Facundo Exequiel Tancredi Rodríguez,66,,normal,RSSSF
+2026-0243,Artigas de Montevideo,Sergio Nicolás Leites Montes,50,,normal,RSSSF
+2026-0244,Deportivo LSM,Marco Rosselló Astol,50,,normal,RSSSF
+2026-0244,Deportivo LSM,Lautaro Ismael Agüete Pérez,59,,normal,RSSSF
+2026-0244,Deportivo LSM,Rodrigo Pastorini De León,90,2,normal,RSSSF
+2026-0244,Rampla Juniors,Pablo Fernando Olivera Fernández,37,,normal,RSSSF
+2026-0245,Sud América,Eduardo Nicolás Gómez Rodríguez,65,,normal,RSSSF
+2026-0245,Salus,Wesley Damián Costa Álvez,30,,normal,RSSSF
+2026-0245,Salus,Ignacio Gabriel Casas Cousillas,44,,normal,RSSSF
+2026-0245,Salus,Ignacio Gabriel Casas Cousillas,85,,normal,RSSSF
+2026-0245,Salus,Robert Williams Machado Perdomo,74,,normal,RSSSF
+2026-0246,Deportivo Italiano de Montevideo,Agustín Francisco Borello Hatay,78,,normal,RSSSF
+2026-0246,Huracán Buceo,Lucas Nicolás Rodríguez Lavecchia,38,,normal,RSSSF
+2026-0247,Bella Italia,Mario Arbiza De Macedo,8,,normal,RSSSF
+2026-0247,Bella Italia,Iván Gonzalo Rodríguez Márquez,81,,normal,RSSSF
+2026-0247,Deportivo Colonia,Matías Jerónimo Contrera Villar,5,,normal,RSSSF
+2026-0251,Deportivo Colonia,Matías Jerónimo Contrera Villar,4,,normal,RSSSF
+2026-0251,Deportivo Colonia,Rodrigo Javier Trejo,15,,penalti,RSSSF
+2026-0251,Deportivo Colonia,Tomás Agustín Sives,20,,normal,RSSSF
+2026-0251,Deportivo Colonia,Tomás Agustín Sives,59,,normal,RSSSF
+2026-0252,Salto FC,Braian Alexander González Furtado,76,,normal,RSSSF
+2026-0252,Bella Vista,Jair Ferreira Amaro,60,,normal,RSSSF
+2026-0252,Bella Vista,Santiago Fabián González Fernández,90,5,normal,RSSSF
+2026-0253,Rampla Juniors,Pablo Nicolás Royón Silvera,22,,normal,RSSSF
+2026-0253,Rampla Juniors,Pablo Nicolás Royón Silvera,75,,normal,RSSSF
+2026-0253,Rampla Juniors,Santiago Nicolás Vargas Martínez,55,,normal,RSSSF
+2026-0253,Rampla Juniors,Emiliano Facundo Aires Torres,85,,normal,RSSSF
+2026-0254,Deportivo LSM,Rodrigo Pastorini De León,7,,normal,RSSSF
+2026-0254,Deportivo LSM,Santiago Jesús Medina Fernández,12,,normal,RSSSF
+2026-0254,Deportivo LSM,Mateo Ovelar Alcántara,16,,normal,RSSSF
+2026-0254,Deportivo LSM,Tomás Agustín Cantera Oxley,23,,normal,RSSSF
+2026-0254,Deportivo LSM,Tomás Agustín Cantera Oxley,58,,normal,RSSSF
+2026-0254,Deportivo LSM,Braian Andrés Vargas Mautone,32,1,normal,RSSSF
+2026-0254,Deportivo LSM,Manuel Romero Echeverría,56,,normal,RSSSF
+2026-0254,Deportivo LSM,Manuel Romero Echeverría,65,,normal,RSSSF
+2026-0255,Artigas de Montevideo,Octavio Pereira Troncoso,63,,normal,RSSSF
+2026-0255,Platense de Montevideo,Elbio Nahuel Núñez Baiz,90,2,normal,RSSSF
+2026-0256,Deportivo Italiano de Montevideo,Sandy Alejandro Olivera Alpuy,90,2,normal,RSSSF
+2026-0257,Deutscher FK,Thiago Alberto Nascente Reboledo,19,,normal,RSSSF
+2026-0257,Deutscher FK,Agustín Sebastián Tejera Bertolini,54,,normal,RSSSF
+2026-0257,Deutscher FK,Hugo Ismael Barreiro Toledano,83,,normal,RSSSF
+2026-0258,Bella Vista,Diego Román Sena González,57,,normal,RSSSF
+2026-0258,Lito,Damián Aarón Ruis Sánchez,90,5,normal,RSSSF
+2026-0259,Sud América,Lucas Javier Silva Pérez,13,,contra,RSSSF
+2026-0259,Sud América,Federico Agustín Ramos Salas,16,,normal,RSSSF
+2026-0259,Sud América,Mateo Emanuel Carrizo González,18,,normal,RSSSF
+2026-0259,Sud América,Mateo Emanuel Carrizo González,34,,normal,RSSSF
+2026-0259,Sud América,Eduardo Nicolás Gómez Rodríguez,26,,normal,RSSSF
+2026-0259,Sud América,Eduardo Nicolás Gómez Rodríguez,42,,normal,RSSSF
+2026-0259,Los Halcones,Leonardo Benjamín Da Rosa Ramírez,52,,normal,RSSSF
+2026-0260,Platense de Montevideo,Elbio Nahuel Núñez Baiz,90,4,normal,RSSSF
+2026-0260,Huracán Buceo,Santiago Álvarez Ferreira,82,,normal,RSSSF
+2026-0261,Salus,Joaquín Rodríguez Colman,27,,normal,RSSSF
+2026-0261,Salus,Ignacio Gabriel Casas Cousillas,73,,normal,RSSSF
+2026-0261,Salus,Juan Manuel Fernández Acosta,90,2,normal,RSSSF
+2026-0262,Durazno FC,Bruno Scorza Perdomo,65,,normal,RSSSF
+2026-0263,Salto FC,Gonzalo Sebastián Papa Palleiro,55,,normal,RSSSF
+2026-0263,Deportivo Colonia,Rodrigo Javier Trejo,45,,normal,RSSSF
+2026-0264,Bella Italia,Maycol Facundo Pereira Ferraro,59,,normal,RSSSF
+2026-0264,Rampla Juniors,Pablo Nicolás Royón Silvera,19,,normal,RSSSF
+2026-0265,Deportivo LSM,Rodrigo Pastorini De León,12,,normal,RSSSF
+2026-0265,Deportivo LSM,Rodrigo Pastorini De León,27,,normal,RSSSF
+2026-0265,Deportivo LSM,Braian Adrián Vargas Mautone,41,,normal,RSSSF
+2026-0267,Durazno FC,Bruno Scorza Perdomo,14,,penalti,RSSSF
+2026-0267,Durazno FC,Juan Martín Gonella Cores,15,,normal,RSSSF
+2026-0267,Durazno FC,Juan Martín Gonella Cores,36,,normal,RSSSF
+2026-0267,Durazno FC,Mateo Haretche Ventresca,26,,normal,RSSSF
+2026-0267,Durazno FC,Ignacio Nicolini Díaz,76,,penalti,RSSSF
+2026-0268,Artigas de Montevideo,Washington Emilio Mac Eachen Vázquez,12,,normal,RSSSF
+2026-0268,Artigas de Montevideo,Ángel Gabriel Cayetano Pírez,45,2,normal,RSSSF
+2026-0268,Artigas de Montevideo,Octavio Pereira Troncoso,48,,normal,RSSSF
+2026-0268,Artigas de Montevideo,Gianfranco Orozco Duncan,86,,normal,RSSSF
+2026-0268,Lito,Lucas Giuliano Galusso Lamas,38,,normal,RSSSF
+2026-0268,Lito,Diego Andrés Castrillo Trres,42,,penalti,RSSSF
+2026-0269,Deportivo LSM,Franco Gaimari Sánchez,72,,normal,RSSSF
+2026-0269,Deportivo LSM,Lautaro Ismael Agüete Pérez,86,,normal,RSSSF
+2026-0269,Deutscher FK,Thiago Alberto Nascente Reboledo,58,,normal,RSSSF
+2026-0270,Rampla Juniors,Pablo Nicolás Royón Silvera,90,2,normal,RSSSF
+2026-0270,Mar de Fondo,Nahuel Marzochi Silva,27,,normal,RSSSF
+2026-0270,Mar de Fondo,Santiago Gastón Peñaflor,33,,normal,RSSSF
+2026-0270,Mar de Fondo,Álex Benjamín Rodríguez Escobar,64,,normal,RSSSF
+2026-0270,Mar de Fondo,Franco Alessandro Farinasso Blanco,68,,normal,RSSSF
+2026-0271,Bella Italia,Mateo Andrés Marra,4,,normal,RSSSF
+2026-0271,Bella Italia,Mateo Andrés Marra,45,,normal,RSSSF
+2026-0271,Bella Italia,Francisco Wladimir Havranek Díaz-Arnesto,18,,normal,RSSSF
+2026-0271,Bella Italia,Francisco Wladimir Havranek Díaz-Arnesto,21,,normal,RSSSF
+2026-0271,Bella Italia,Francisco Wladimir Havranek Díaz-Arnesto,32,,penalti,RSSSF
+2026-0271,Bella Italia,Enzo Nicolás Lemos Paniagua,49,,normal,RSSSF
+2026-0271,Bella Italia,Oscar José Cruz González,62,,normal,RSSSF
+2026-0271,Bella Italia,Mario Arbiza De Macedo,65,,normal,RSSSF
+2026-0271,Bella Italia,Mario Arbiza De Macedo,74,,normal,RSSSF
+2026-0271,Bella Italia,Mario Arbiza De Macedo,78,,normal,RSSSF
+2026-0271,Bella Italia,Mario Arbiza De Macedo,79,,normal,RSSSF
+2026-0271,Bella Italia,Mateo Sena Montelongo,89,,normal,RSSSF
+2026-0272,Salus,Mateo Nicolás Suárez Álves,59,,normal,RSSSF
+2026-0272,Salto FC,Bruno Sebastián Larrosa Zamora,10,,normal,RSSSF
+2026-0272,Salto FC,Pablo Javier Farías Pereira,61,,normal,RSSSF
+2026-0273,Terremoto,Julián Rpcardo Perujo Airala,73,,normal,RSSSF
+2026-0274,Deportivo Colonia,Mateo Schwartz,34,,normal,RSSSF
+2026-0274,Deportivo Colonia,Matías Jerónimo Contrera Villar,42,,normal,RSSSF
+2026-0274,Deportivo Colonia,Rodrigo Javier Trejo,56,,normal,RSSSF

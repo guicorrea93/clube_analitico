@@ -237,9 +237,11 @@ EDICOES_PO = [
            "classificado). Bolívar x The Strongest da 1ª fase (2-0 e 0-2): pênaltis 4-3 para o Bolívar pela Wikipédia em "
            "espanhol (cobrança a cobrança) e pela em inglês (temporada e página do Bolívar); a RSSSF dá 5-4 para o The "
            "Strongest (BOLPO-001)", final_desempate=True,
-           # BOLPO-001 (23/12/2026): três fontes contra a RSSSF nos pênaltis da volta da 1ª fase (a explicação fica na
-           # observação da edição: o importador comum não grava nota de jogo que fala em pênaltis)
-           trocas=[(r"^(The Strongest       2-0 Bolívar)\s+\[5-4 pen\]$", "\\1   [3-4 pen]")]),
+           # BOLPO-001 (23/12/2026): três fontes contra a RSSSF nos pênaltis da volta da 1ª fase; desde 25/12/2026 (parte
+           # 3a) pelo corrige do importador comum, sem trocar a linha, e com a fonte também na observação do jogo
+           corrige=[{"jogo": r"^The Strongest\s+2-0 Bolívar\s+\[5-4 pen\]\s*$", "pen": (3, 4),
+                     "obs": "pênaltis 3-4 para o Bolívar pela Wikipédia em espanhol (cobrança a cobrança) e pela em inglês "
+                            "(temporada e página do Bolívar); a RSSSF dá 5-4 para o The Strongest (BOLPO-001)"}]),
 ]
 
 # Wikipédia em espanhol, "Torneos cortos de la Primera División de Bolivia" (Historial Torneo Play Off / Torneo de Invierno)

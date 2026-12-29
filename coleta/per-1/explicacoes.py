@@ -9,14 +9,83 @@
 from __future__ import annotations
 
 
-def _ida_volta(a: str, b: str, ida: tuple[int, int], volta: tuple[int, int], fase: str, fonte: str) -> list[dict]:
-    """"A - B 3-0 / 2-3": os dois placares com os gols de A primeiro; o mando da volta (B) é presumido."""
-    obs = "confronto de ida e volta numa linha só (\"A - B 3-0 / 2-3\"); mando da volta presumido"
-    return [{"mandante": a, "visitante": b, "gm": ida[0], "gv": ida[1], "fase": fase, "fonte_id": f"rsssf:{fonte}", "obs": obs},
-            {"mandante": b, "visitante": a, "gm": volta[1], "gv": volta[0], "fase": fase, "fonte_id": f"rsssf:{fonte}", "obs": obs}]
+def _ida_volta(a: str, b: str, ida: tuple[int, int] | None, volta: tuple[int, int] | None, fase: str, fonte: str,
+               datas: tuple[str | None, str | None] = (None, None), pen: tuple[int, int] | None = None, obs_ida: str = "",
+               obs_volta: str = "", nota: str = "") -> list[dict]:
+    """"A - B 3-0 / 2-3": os dois placares com os gols de A primeiro; o mando da volta (B) é presumido. Opcionais (parte 3b
+    do parecer de 23/12/2026): `ida` ou `volta` None (a página não dá o placar desse jogo: ele não entra), as datas dos dois
+    jogos, os pênaltis da volta `pen` = (de A, de B) e notas próprias de cada jogo ou dos dois (`nota`)."""
+    obs = "confronto de ida e volta numa linha só (\"A - B 3-0 / 2-3\"); mando da volta presumido" + (f"; {nota}" if nota else "")
+    saida = []
+    if ida:
+        saida.append({"mandante": a, "visitante": b, "gm": ida[0], "gv": ida[1], "fase": fase, "fonte_id": f"rsssf:{fonte}",
+                      "obs": obs + (f"; {obs_ida}" if obs_ida else ""), **({"data": datas[0]} if datas[0] else {})})
+    if volta:
+        saida.append({"mandante": b, "visitante": a, "gm": volta[1], "gv": volta[0], "fase": fase, "fonte_id": f"rsssf:{fonte}",
+                      "obs": obs + (f"; {obs_volta}" if obs_volta else ""), **({"data": datas[1]} if datas[1] else {}),
+                      **({"pen_m": pen[1], "pen_v": pen[0]} if pen else {})})
+    return saida
+
+
+# parte 3b do parecer de 23/12/2026: os confrontos de ida e volta numa linha só de 1986, 1989 e 1990, que estavam em
+# LINHAS_NAO_LIDAS como "FALTA NA COLETA". Placar, pênaltis e classificado da própria linha; o classificado da coluna da
+# direita confere a soma (por pontos: uma vitória para cada lado vai aos pênaltis, como em 1986 Unión Huaral 4-1 / 0-4 Unión
+# Minas). Os campeões e vices das edições não mudam (campeão pela lista da RSSSF, vice pela lista da Wikipédia).
+_PG_86 = "torneio de classificação para o Descentralizado (\"Qualification Playoffs [Oct 23, 26]\")"
+_PG_89 = "Torneo Plácido Galindo (meio do ano, durante a Copa América)"
+_OCT_90 = "\"Octogonal\" do Regional I (\"Octogonal [Aug 5,12,16]\": três datas para dois jogos)"
+_OCT_90B = "\"Octogonal\" do Regional II (\"Octogonal [Jan 6,13]\")"
+_ENTRE_90 = "data entre 05/08/1990 e 16/08/1990 (a página dá só o intervalo)"   # D-228: sem data
+_EXTRAS_IDA_VOLTA: dict[str, list[dict]] = {
+    "1986": [
+        *_ida_volta("Sport Boys", "Los Espartanos", (0, 0), (1, 1), "Repechaje", "peru86:63", ("1986-10-23", "1986-10-26"),
+                    pen=(8, 7), nota=f"{_PG_86}; Sport Boys classificado"),
+        *_ida_volta("Unión Huaral", "Unión Minas", (4, 1), (0, 4), "Repechaje", "peru86:64", ("1986-10-23", "1986-10-26"),
+                    pen=(2, 3), nota=f"{_PG_86}; uma vitória para cada lado: Unión Minas classificado nos pênaltis"),
+        *_ida_volta("Juventud La Palma", "Alfonso Ugarte", (1, 0), (0, 3), "Repechaje", "peru86:65",
+                    ("1986-10-23", "1986-10-26"), pen=(3, 2),
+                    nota=f"{_PG_86}; uma vitória para cada lado: Juventud La Palma classificado nos pênaltis"),
+    ],
+    "1989": [
+        *_ida_volta("Universitario", "Cienciano", (2, 0), (1, 2), "Quartas de final do Plácido Galindo", "peru89:383",
+                    nota=f"{_PG_89}; Universitario classificado"),
+        *_ida_volta("Alianza Atlético", "Defensor Lima", None, (1, 2), "Quartas de final do Plácido Galindo", "peru89:385",
+                    nota=f"{_PG_89}; a página não dá o placar da ida; Defensor Lima classificado"),
+        *_ida_volta("Unión Tarapoto", "Unión Huaral", None, (0, 4), "Quartas de final do Plácido Galindo", "peru89:386",
+                    nota=f"{_PG_89}; a página não dá o placar da ida; Unión Huaral classificado"),
+        *_ida_volta("Alianza Lima", "Universitario", (0, 2), (1, 0), "Semifinal do Plácido Galindo", "peru89:390",
+                    nota=f"{_PG_89}; Universitario classificado"),
+        *_ida_volta("Defensor Lima", "Universitario", (1, 1), (1, 1), "Final do Plácido Galindo", "peru89:395",
+                    ("1989-09-23", "1989-09-30"), pen=(5, 4),
+                    nota=f"{_PG_89}; Defensor Lima campeão do torneio (vaga nos playoffs da Liguilla do Regional II)"),
+    ],
+    "1990": [
+        *_ida_volta("Melgar", "Alianza Lima", (2, 0), (1, 3), "Octogonal do Regional", "peru90:150", pen=(5, 4),
+                    nota=f"{_OCT_90}; {_ENTRE_90}; uma vitória para cada lado: Melgar classificado nos pênaltis (a página "
+                         f"escreve \"(4-5)p\", com os do mandante da volta primeiro: o Melgar é o classificado da linha e está "
+                         f"na tabela da Liguilla Final Regional I)"),
+        *_ida_volta("Deportivo Junín", "Universitario", (1, 0), (1, 6), "Octogonal do Regional", "peru90:151",
+                    nota=f"{_OCT_90}; {_ENTRE_90}; Universitario classificado"),
+        *_ida_volta("Deportivo Hospital", "Unión Huaral", (1, 1), (1, 5), "Octogonal do Regional", "peru90:152",
+                    nota=f"{_OCT_90}; {_ENTRE_90}; Unión Huaral classificado"),
+        *_ida_volta("Sport Boys", "Sport Pacífico", (0, 0), None, "Octogonal do Regional", "peru90:153",
+                    nota=f"{_OCT_90}; {_ENTRE_90}; o Sport Pacífico desistiu e a volta não foi jogada (\".-.\"): Sport "
+                         f"Boys classificado"),
+        *_ida_volta("Universitario", "Unión Tarapoto", (5, 0), (1, 1), "Octogonal do Regional II", "peru90:224",
+                    ("1991-01-06", "1991-01-13"), nota=f"{_OCT_90B}; Universitario classificado"),
+        *_ida_volta("ADT", "Alianza Lima", (0, 1), (0, 6), "Octogonal do Regional II", "peru90:225",
+                    ("1991-01-06", "1991-01-13"), nota=f"{_OCT_90B}; Alianza Lima classificado"),
+        *_ida_volta("Melgar", "Sport Boys", (2, 1), (0, 1), "Octogonal do Regional II", "peru90:226",
+                    ("1991-01-06", "1991-01-13"), pen=(4, 5),
+                    nota=f"{_OCT_90B}; uma vitória para cada lado: Sport Boys classificado nos pênaltis"),
+        *_ida_volta("Unión Huaral", "Alianza Atlético", (1, 1), (0, 1), "Octogonal do Regional II", "peru90:227",
+                    ("1991-01-06", "1991-01-13"), nota=f"{_OCT_90B}; Alianza Atlético classificado"),
+    ],
+}
 
 
 EXTRAS: dict[str, list[dict]] = {
+    **_EXTRAS_IDA_VOLTA,
     "1991": [
         *_ida_volta("Unión Huayllaspanca", "Universitario", (0, 0), (0, 4), "Quartas de final do Regional", "peru91:83"),
         *_ida_volta("Melgar", "Alianza Lima", (3, 0), (2, 3), "Quartas de final do Regional", "peru91:84"),
@@ -64,6 +133,22 @@ _RESUMO_68 = ("RC5-133 (parecer de 23/12/2026, parte 2b): o resumo no topo da p�
 CORRIGE: dict[tuple[str, str], dict] = {
     ("1968", "peru68:34"): {"descartar": True, "motivo": _RESUMO_68},
     ("1968", "peru68:37"): {"descartar": True, "motivo": _RESUMO_68},
+    # parte 3b do parecer de 23/12/2026 (jogos possivelmente repetidos, recado de 25/12)
+    ("1975", "peru75:494"): {"descartar": True, "motivo": "exemplo da nota (2) das reclamações (\"NB: ... for example: "
+                             "Universitario 1-3 Atlético Grau\"): repete o jogo da rodada 1 (linha 43), que já está; contava "
+                             "duas vezes (Universitario e Atlético Grau com 35 jogos; a tabela da 1ª fase dá 34)"},
+    ("1996", "peru96:209"): {"inverte": True,
+                             "motivo": "não é jogo repetido: é o returno (rodada 18 = rodada 3 + 15) com o mando trocado na "
+                                       "página (as outras 7 partidas da rodada 18 invertem o mando da rodada 3; esta fica "
+                                       "\"Cienciano 1-1 Melgar\" de novo); a matriz da Wikipédia em espanhol dá os dois "
+                                       "jogos, match_CIE_MEL=1–1 e match_MEL_CIE=1–1: Melgar 1-1 Cienciano"},
+    ("1996", "peru96:274"): {"inverte": True,
+                             "motivo": "não é jogo repetido: é o returno (rodada 25 = rodada 10 + 15) com o mando trocado na "
+                                       "página (as outras 7 partidas da rodada 25 invertem o mando da rodada 10); a matriz da "
+                                       "Wikipédia em espanhol dá os dois jogos, match_CRI_LOR=2–0 e match_LOR_CRI=0–2: La "
+                                       "Loretana 0-2 Sporting Cristal"},
+    ("1990", "peru90:226"): {"descartar": True, "motivo": "ida e volta numa linha (\"FBC Melgar - Sport Boys 2-1 / 0-1(4-5p)\") "
+                             "que o leitor comum lia como um jogo sem clube: os dois jogos entram pelos EXTRAS (parte 3b)"},
     # PE-011 (08/12/2026): os dois desempates de 1987 fora da liguilla final do Regional
     ("1987", "peru87:242"): {"fase": "Desempate do 1º lugar", "grupo": "Metropolitana",
                              "motivo": "\"First place playoff\" da Zona Metropolitana (Universitario e Unión Huaral empatados)"},
@@ -164,17 +249,14 @@ LINHAS_NAO_LIDAS: dict[str, str] = {
         "peru84:372: V+E+D (3+5+9 = 17) diferente de J (16) na própria página (erro de digitação da RSSSF, "
         "sem como saber qual número está errado): a linha fica fora da tabela",
     "Sport Boys - Los Espartanos         0-0 / 1-1 (8-7)p          Sport Boys [To Descentralizado]":
-        "peru86:63: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
-        "x-y / z-w\"), formato que o leitor comum não lê",
+        "peru86:63: ida e volta numa linha (\"A - B   x-y / z-w\"), que o leitor comum não lê: os jogos entram pelos "
+        "EXTRAS (_EXTRAS_IDA_VOLTA, parte 3b do parecer de 23/12/2026)",
     "Unión Huaral - Unión Minas          4-1 / 0-4 (2-3)p         Unión Minas [To Descentralizado]":
-        "peru86:64: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
-        "x-y / z-w\"), formato que o leitor comum não lê",
+        "peru86:64: ida e volta numa linha (\"A - B   x-y / z-w\"), que o leitor comum não lê: os jogos entram pelos "
+        "EXTRAS (_EXTRAS_IDA_VOLTA, parte 3b do parecer de 23/12/2026)",
     "Juventud La Palma - Alfonso Ugarte  1-0 / 0-3 (3-2)p   Juventud La Palma [To Descentralizado]":
-        "peru86:65: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
-        "x-y / z-w\"), formato que o leitor comum não lê",
-    "Alianza Lima - U.T.C.                        0-0 (4-3)p":
-        "peru86:86: FALTA NA COLETA (pendência, a ler numa próxima rodada): jogo no formato \"A - B   placar\" "
-        "com um espaço só antes do hífen, que o leitor comum não lê",
+        "peru86:65: ida e volta numa linha (\"A - B   x-y / z-w\"), que o leitor comum não lê: os jogos entram pelos "
+        "EXTRAS (_EXTRAS_IDA_VOLTA, parte 3b do parecer de 23/12/2026)",
     "Atletico Grau      -  0-0 0-0 0-3 1-0 1-2 1-1":
         "peru88:597: linha de tabela de confrontos, formato que o leitor comum não lê (a conferência dessa "
         "fase fica sem ela)",
@@ -185,8 +267,8 @@ LINHAS_NAO_LIDAS: dict[str, str] = {
         "peru88:616: linha de tabela de confrontos, formato que o leitor comum não lê (a conferência dessa "
         "fase fica sem ela)",
     "Dep.Pucallpa       x   x  0-1  -  0-1 0-1":
-        "peru88:619: FALTA NA COLETA (pendência, a ler numa próxima rodada): jogo no formato \"A - B   placar\" "
-        "com um espaço só antes do hífen, que o leitor comum não lê",
+        "peru88:619: linha de tabela de confrontos (Central Group do Regional de 1988; o \"x\" é W.O.), formato que o "
+        "leitor comum não lê (a conferência dessa fase fica sem ela; antes estava como \"FALTA NA COLETA\")",
     "6. Deportivo Pucallpa          10- 2 ( 2-16)  0 2 8 Rel":
         "peru88:631: tabela no formato \"pontos-contra (gols) V E D\": o leitor não lê; fica fora da "
         "conferência",
@@ -209,41 +291,41 @@ LINHAS_NAO_LIDAS: dict[str, str] = {
         "peru89:277: V+E+D (1+1+1 = 3) diferente de J (5) na própria página (erro de digitação da RSSSF, sem "
         "como saber qual número está errado): a linha fica fora da tabela",
     "Universitario    - Cienciano            2-0 / 1-2             Universitario [To Semifinals]":
-        "peru89:383: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
-        "x-y / z-w\"), formato que o leitor comum não lê",
+        "peru89:383: ida e volta numa linha (\"A - B   x-y / z-w\"), que o leitor comum não lê: os jogos entram pelos "
+        "EXTRAS (_EXTRAS_IDA_VOLTA, parte 3b do parecer de 23/12/2026)",
     "Alianza Atlético - Defensor Lima            / 1-2             Defensor Lima [To Semifinals]":
-        "peru89:385: FALTA NA COLETA (pendência, a ler numa próxima rodada): jogo no formato \"A - B   placar\" "
-        "com um espaço só antes do hífen, que o leitor comum não lê",
+        "peru89:385: ida e volta numa linha só com o placar da volta (\"A - B   / 1-2\"), que o leitor comum não lê: "
+        "a volta entra pelos EXTRAS (_EXTRAS_IDA_VOLTA, parte 3b do parecer de 23/12/2026)",
     "Union Tarapoto   - Union Huaral             / 0-4             Union Huaral [To Semifinals]":
-        "peru89:386: FALTA NA COLETA (pendência, a ler numa próxima rodada): jogo no formato \"A - B   placar\" "
-        "com um espaço só antes do hífen, que o leitor comum não lê",
+        "peru89:386: ida e volta numa linha só com o placar da volta (\"A - B   / 1-2\"), que o leitor comum não lê: "
+        "a volta entra pelos EXTRAS (_EXTRAS_IDA_VOLTA, parte 3b do parecer de 23/12/2026)",
     "Alianza Lima     - Universitario        0-2 / 1-0             Universitario [To Final]":
-        "peru89:390: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
-        "x-y / z-w\"), formato que o leitor comum não lê",
+        "peru89:390: ida e volta numa linha (\"A - B   x-y / z-w\"), que o leitor comum não lê: os jogos entram pelos "
+        "EXTRAS (_EXTRAS_IDA_VOLTA, parte 3b do parecer de 23/12/2026)",
     "Defensor Lima - Universitario           1-1 / 1-1 (5-4)p":
-        "peru89:395: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
-        "x-y / z-w\"), formato que o leitor comum não lê",
+        "peru89:395: ida e volta numa linha (\"A - B   x-y / z-w\"), que o leitor comum não lê: os jogos entram pelos "
+        "EXTRAS (_EXTRAS_IDA_VOLTA, parte 3b do parecer de 23/12/2026)",
     "FBC Melgar     -Alianza Lima   2-0 / 1-3(4-5)p          FBC Melgar    to Liguilla":
-        "peru90:150: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
-        "x-y / z-w\"), formato que o leitor comum não lê",
+        "peru90:150: ida e volta numa linha (\"A - B   x-y / z-w\"), que o leitor comum não lê: os jogos entram pelos "
+        "EXTRAS (_EXTRAS_IDA_VOLTA, parte 3b do parecer de 23/12/2026)",
     "Deportivo Junin-Universitario  1-0 / 1-6                Universitario to Liguilla":
-        "peru90:151: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
-        "x-y / z-w\"), formato que o leitor comum não lê",
+        "peru90:151: ida e volta numa linha (\"A - B   x-y / z-w\"), que o leitor comum não lê: os jogos entram pelos "
+        "EXTRAS (_EXTRAS_IDA_VOLTA, parte 3b do parecer de 23/12/2026)",
     "Dep. Hospìtal  -Union Huaral   1-1 / 1-5                Union Huaral  to Liguilla":
-        "peru90:152: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
-        "x-y / z-w\"), formato que o leitor comum não lê",
+        "peru90:152: ida e volta numa linha (\"A - B   x-y / z-w\"), que o leitor comum não lê: os jogos entram pelos "
+        "EXTRAS (_EXTRAS_IDA_VOLTA, parte 3b do parecer de 23/12/2026)",
     "Sport Boys     -Sport Pacifico 0-0 / .-.                Sport Boys*   to Liguilla":
-        "peru90:153: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
-        "x-y / z-w\"), formato que o leitor comum não lê",
+        "peru90:153: ida e volta numa linha (\"A - B   x-y / z-w\"), que o leitor comum não lê: os jogos entram pelos "
+        "EXTRAS (_EXTRAS_IDA_VOLTA, parte 3b do parecer de 23/12/2026)",
     "Universitario - Union Tarapoto   5-0 / 1-1              Universitario to Liguilla":
-        "peru90:224: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
-        "x-y / z-w\"), formato que o leitor comum não lê",
+        "peru90:224: ida e volta numa linha (\"A - B   x-y / z-w\"), que o leitor comum não lê: os jogos entram pelos "
+        "EXTRAS (_EXTRAS_IDA_VOLTA, parte 3b do parecer de 23/12/2026)",
     "A.D. Tarma    - Alianza Lima     0-1 / 0-6              Alianza Lima  to Liguilla":
-        "peru90:225: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
-        "x-y / z-w\"), formato que o leitor comum não lê",
+        "peru90:225: ida e volta numa linha (\"A - B   x-y / z-w\"), que o leitor comum não lê: os jogos entram pelos "
+        "EXTRAS (_EXTRAS_IDA_VOLTA, parte 3b do parecer de 23/12/2026)",
     "Union Huaral  - Alianza Atletico 1-1 / 0-1              Alianza Atl.  to Liguilla":
-        "peru90:227: FALTA NA COLETA (pendência, a ler numa próxima rodada): ida e volta numa linha (\"A - B   "
-        "x-y / z-w\"), formato que o leitor comum não lê",
+        "peru90:227: ida e volta numa linha (\"A - B   x-y / z-w\"), que o leitor comum não lê: os jogos entram pelos "
+        "EXTRAS (_EXTRAS_IDA_VOLTA, parte 3b do parecer de 23/12/2026)",
     "4.Alianza Lima           44 21 15  9  70-38  75":
         "peru98:721: V+E+D (21+15+9 = 45) diferente de J (44) na própria página (erro de digitação da RSSSF, "
         "sem como saber qual número está errado): a linha fica fora da tabela",

@@ -11,6 +11,11 @@ from __future__ import annotations
 EXTRAS: dict[str, list[dict]] = {}
 
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    # RC5-134 (parecer de 23/12/2026, parte 3b): "Round 13 [Jan  1]" entre a 12ª rodada (7/09) e a 21ª (9/11): nem 01/01/1969
+    # nem 01/01/1970 cabem na ordem das rodadas (erro de digitação da página; sem outra fonte baixada com as datas):
+    # os 7 jogos da rodada ficam sem data
+    ("ecua69", 142): ("[Jan  1]", "[date?]", "RC5-134: data impossível na página (1º de janeiro entre setembro e novembro): os "
+                                           "7 jogos da 13ª rodada ficam sem data"),
     ("ecua99", 501): ("No Descenso:", "Liguilla No Descenso", "título curto: os 30 jogos da liguilla do rebaixamento iam para a "
                                                              "\"Final\" (EC-006)"),
     ("ecua63", 64): ("Final", "Final Round", "grupo final de pontos corridos, não mata-mata (EC-007)"),

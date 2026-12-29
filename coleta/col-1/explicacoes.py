@@ -68,6 +68,14 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("1999", "col99:678"): {"fase": "Final do Finalización", "motivo": "final do Clausura (Medellín x Nacional), não a do ano (CO-014)"},
     ("2008 Apertura", "col08:328"): {"descartar": True, "motivo": "jogo suspenso e completado depois: fica a linha do jogo completo (CO-021)"},
     ("2013 Finalización", "col2013:795"): {"descartar": True, "motivo": "jogo suspenso pela chuva e completado depois (CO-021)"},
+    # RC5-028 (resto, 25/12/2026): a "Fecha 16 (derbies)" da Copa Mustang I é interzonal (A x B) e a página a lista nas duas
+    # seções de grupo (col96:155-162 no grupo A e col96:277-284 no grupo B), mesmos jogos e placares, sem data; fica a 1ª
+    # cópia (como a "Oct 10 (A vs B)", que o conferir.py já tira pela data). Com ela, cada clube tem 16 jogos no seu grupo
+    # (as tabelas col96:288 do grupo B: 16 J)
+    **{("1995/96", f"col96:{n}"): {"descartar": True,
+                                    "motivo": "2ª cópia da \"Fecha 16 (derbies)\", rodada interzonal listada também na seção do "
+                                              "grupo A (col96:155-162) (RC5-028)"}
+       for n in range(277, 285)},
 }
 TABELAS_FORA: dict[tuple[str, str], str] = {
     ("2006 Finalización", "col06:484"): "tabela depois da 17ª rodada, no topo da seção (o Finalización teve 18 rodadas; a "
@@ -163,9 +171,10 @@ for _t, _x in (
     ("1988", "CO-022: a tabela col88:78 é a do Finalización (28 jogos por clube); a Wikipédia em espanhol tem só parte dos jogos "
              "dele (CO-006) e a soma mais próxima mistura jogos de outras fases: por isso \"faltam\" e \"sobram\" jogos em "
              "todas as linhas. A classificação de 1988 é a soma das tabelas da RSSSF (CO-006)"),
-    ("1995/96", "CO-022: as tabelas dos grupos A e B da Copa Mustang I (col96:324 e :337) contam 18 jogos por clube; os jogos "
-                "da página dão 19 (as 18 fechas e a fecha 18 de bônus, \"bonus round, returns Fecha 17\", col96:309), e tirar "
-                "a fecha de bônus não fecha as tabelas: a página não diz que jogo cada tabela deixa de fora"),
+    ("1995/96", "CO-022 e RC5-028: as tabelas dos grupos A e B da Copa Mustang I depois das fechas de bônus (col96:324 e :337, "
+                "18 jogos por clube) fecham com os jogos, sem a 2ª cópia da \"Fecha 16 (derbies)\" (col96:277-284). As "
+                "tabelas de antes do bônus (col96:167 e :288, 16 jogos) contam as duas rodadas interzonais (\"Oct 10 (A vs B)\" "
+                "e a Fecha 16, contra clubes do outro grupo), e a conferência só soma os jogos entre os clubes da tabela: por isso dá \"faltam 2 jogos\" em todos"),
     ("1972", "CO-022: a tabela do Apertura da RSSSF (col72:15) não fecha consigo mesma (gols pró 431 x contra 399, vitórias "
              "125 x derrotas 109): a linha do Unión Magdalena (12-10-4, 28:22) é a dos jogos ao contrário (4-10-12, 18:32), "
              "erro de digitação provável da tabela; os jogos do Magdalena ficam como a Wikipédia dá"),

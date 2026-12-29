@@ -28,7 +28,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
-from rsssf_sul import chave  # noqa: E402
+from rsssf_sul import chave, nota_intervalo  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
 # de cada um ficam no nível 0: decidem vaga nas finais do campeonato, não o título
@@ -199,6 +199,18 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             import ordem_final
             fases_o = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
             linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases_o, r["pts"], r["gp"] - r["gc"], r["gp"]))
+        # parte 3b do parecer de 23/12/2026: quem jogou o "Grupo do rebaixamento" fica, entre eles, na ordem da tabela
+        # publicada do grupo e abaixo de quem não o jogou (D-02; ordem_final.ordem_rebaixamento, comum). Só muda onde a
+        # fonte tem a tabela do grupo e a classificação é calculada: 1930 e 1980 (RSSSF), 1982 (Wikipédia em espanhol,
+        # "Liguilla por la permanencia": Sport Boys 2º, Atlético Chalaco 3º). Quem só jogou o desempate do rebaixamento
+        # (1980: o Unión Gonzales Prada, da 2ª divisão, contra o Coronel Bolognesi) continua no fim
+        sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
+        import ordem_final
+        if any("t" in tb and tb["t"].fase == "Grupo do rebaixamento" for tb in p["tabelas"]):
+            ordem_final.ordem_rebaixamento(p, linhas, nivel, NIVEL_FASE, eh_mata, pv)
+            so_desempate = {c for c in clubes
+                            if all(ordem_final.eh_desempate(j["fase"]) for j in p["jogos"] if c in (j["m"], j["v"]))}
+            linhas.sort(key=lambda r: r["clube"] in so_desempate)   # (ordenação estável: o resto fica como está)
     if pub and not e.sem_jogos:   # clubes com jogos que a tabela usada não tem vêm depois, calculados
         for c in sorted(set(clubes) - {r["clube"] for r in linhas}, key=lambda c: -(calc.get(c, [0] * 6)[1])):
             x = calc.get(c, [0] * 6)
@@ -308,8 +320,16 @@ def gravar(eds: list[dict]) -> None:
         eid = id_edicao(e)
         fases = d["fases"]
         # (o nome no fim desempata: 1991, as quartas do Regional e do Regional II empatam e a ordem dependia do set)
+        # (jogo dos EXTRAS: a linha da página no fonte_id, "rsssf:peru89:383"; antes contava 0 e a fase só de EXTRAS ia
+        # para o começo, com a final antes das quartas: parte 3b do parecer de 23/12/2026)
+        def _linha(j: dict) -> int | None:
+            if j["j"]:
+                return j["j"].linha
+            m_ = re.match(r"rsssf:[^:]+:(\d+)$", j["extra"].get("fonte_id", ""))
+            return int(m_.group(1)) if m_ else None
         ordem_f = sorted(fases, key=lambda f: (NIVEL_FASE.get(f, 0),
-                                               min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]), default=0), f))
+                                               min((x for j in p["jogos"] if j["fase"] == f and (x := _linha(j)) is not None),
+                                                   default=0), f))
         for k, f in enumerate(ordem_f, 1):
             js = [j for j in p["jogos"] if j["fase"] == f]
             grupos = sorted({j["grupo"] for j in js if j["grupo"] and j["grupo"] != "Interzonal"})
@@ -430,9 +450,15 @@ def gravar(eds: list[dict]) -> None:
                     if c["jogador"]:
                         L["cartoes"].append([pid, j["m"] if c["lado"] == "home" else j["v"], c["jogador"], c["minuto"], c["acrescimo"],
                                              c["cor"], "ESPN"])
+            # D-228 (25/12/2026): a página dá só o intervalo; a data que o leitor deu (o 1º dia, para casar com a ESPN e o
+            # ogol, como antes) sai: fica a da ESPN ou a do ogol, se o jogo casou; senão, sem data e com o intervalo
+            if x and getattr(x, "data_intervalo", False) and getattr(x, "data_entre", None) and data == x.data:
+                data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
+                if not data:
+                    obs.append(nota_intervalo(x.data_entre))
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
-                                  x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,
+                                  x.pen_m if x else ex.get("pen_m"), x.pen_v if x else ex.get("pen_v"), esp, estadio, cidade, publico,
                                   {"wikipedia": "Wikipédia (es)"}.get(base, "RSSSF"), fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else texto_autores,
                                   "; ".join(o for o in obs if o)])
@@ -494,6 +520,15 @@ def gravar(eds: list[dict]) -> None:
     for c in set(so_tabela) - usados:
         usados.add(c)
         nomes_fonte[c] = so_tabela[c]
+    # clube com jogos em outras edições e, numa edição, só na tabela: o nome da tabela dessa edição também fica (parte 3b
+    # do parecer de 23/12/2026: o Hijos de Yurimaguas de 1991, só na tabela do Regional, perdeu o nome quando a D-207 o
+    # juntou ao Deportivo Yurimaguas de 1992)
+    for c in set(so_tabela) & usados:
+        com_jogo = {a for anos in nomes_fonte[c].values() for a in anos}
+        for k, anos in so_tabela[c].items():
+            for a in anos:
+                if a not in com_jogo and a not in nomes_fonte[c][k]:
+                    nomes_fonte[c][k].append(a)
     for c in sorted(usados):
         cid, prov = CLUBES[c]
         partes = []

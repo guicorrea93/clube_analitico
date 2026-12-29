@@ -27,7 +27,9 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     "12 de Octubre de San Pedro": ("San Pedro de Ycuamandiyú", "San Pedro"),
     "15 de Agosto (BA)": SEM, "15 de Agosto (S)": SEM, "16 de Agosto": SEM, "19 de Marzo": SEM,
     "22 de Setiembre de Encarnación": ("Encarnación", "Itapúa"), "24 de Junio": SEM,
-    "24 de Setiembre de Valle Pucú": ("Areguá", "Central"), "29 de Setiembre": ("Luque", "Central"), "3 de Mayo": SEM, "3 de Noviembre": SEM,
+    # RC5-135 (25/12/2026): o 3 de Noviembre é de Assunção (Wikipédia es, "División Intermedia 2026", linha 25: "3 de
+    # Noviembre de [[Asunción]], subcampeón de la Primera División B", e a bandeira de Asunción na tabela)
+    "24 de Setiembre de Valle Pucú": ("Areguá", "Central"), "29 de Setiembre": ("Luque", "Central"), "3 de Mayo": SEM, "3 de Noviembre": ("Asunción", "Asunción"),
     "4 de Mayo": SEM, "5 de Octubre de Santa Elena": SEM, "8 de Setiembre": SEM, "Aquidabán": SEM, "Athletic Club (Paraguai)": SEM,
     "Athletic FBC": SEM, "Atlético 13 de Junio": SEM, "3 de Febrero de Asunción": ("Asunción", "Asunción"), "Atlético Amambay": SEM,
     "Atlético Juventud": SEM, "Atlético Mil Palos": SEM, "Atlético Trébol": SEM, "Atyrá FC": ("Atyrá", "Cordillera"),

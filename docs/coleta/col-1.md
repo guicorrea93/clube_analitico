@@ -64,7 +64,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 | 1993 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Junior de Barranquilla | RSSSF (col93) |
 | 1994 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Atlético Nacional | RSSSF (col94) |
 | 1995 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Junior de Barranquilla | RSSSF (col95) |
-| 1995/96 | 16 | 463 (464) | 1234 | 0 | 7 / 6 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1995/96 | 16 | 455 (456) | 1216 | 0 | 9 / 4 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1996/97 | 16 | 380 (380) | 948 | 0 | 4 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1998 | 16 | 426 (426) | 1159 | 80 | 0 / 0 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1999 | 16 | 380 (380) | 997 | 1 | 5 / 2 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -818,7 +818,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 
 ### 1995/96
 
-- CO-022: as tabelas dos grupos A e B da Copa Mustang I (col96:324 e :337) contam 18 jogos por clube; os jogos da página dão 19 (as 18 fechas e a fecha 18 de bônus, "bonus round, returns Fecha 17", col96:309), e tirar a fecha de bônus não fecha as tabelas: a página não diz que jogo cada tabela deixa de fora
+- CO-022 e RC5-028: as tabelas dos grupos A e B da Copa Mustang I depois das fechas de bônus (col96:324 e :337, 18 jogos por clube) fecham com os jogos, sem a 2ª cópia da "Fecha 16 (derbies)" (col96:277-284). As tabelas de antes do bônus (col96:167 e :288, 16 jogos) contam as duas rodadas interzonais ("Oct 10 (A vs B)" e a Fecha 16, contra clubes do outro grupo), e a conferência só soma os jogos entre os clubes da tabela: por isso dá "faltam 2 jogos" em todos
 - tabela publicada x jogos — col96:167: Deportivo Cali tabela [16, 10, 3, 3, 33, 17] jogos [14, 9, 3, 2, 32, 16] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — col96:167: Deportes Tolima tabela [16, 8, 4, 4, 18, 19] jogos [14, 6, 4, 4, 14, 18] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — col96:167: Millonarios tabela [16, 6, 6, 4, 21, 16] jogos [14, 5, 5, 4, 18, 14] — faltam 2 jogo(s) do clube na página
@@ -835,42 +835,24 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - tabela publicada x jogos — col96:288: Independiente Santa Fe tabela [16, 4, 5, 7, 21, 24] jogos [14, 4, 4, 6, 19, 21] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — col96:288: Deportivo Pereira tabela [16, 3, 8, 5, 19, 23] jogos [14, 2, 7, 5, 15, 21] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — col96:288: Cortuluá tabela [16, 2, 7, 7, 15, 27] jogos [14, 2, 6, 6, 14, 25] — faltam 2 jogo(s) do clube na página
-- tabela publicada x jogos — col96:324: Deportivo Cali tabela [18, 11, 4, 3, 37, 20] jogos [19, 12, 4, 3, 38, 20] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:324: Deportes Tolima tabela [18, 8, 5, 5, 22, 24] jogos [19, 9, 5, 5, 25, 25] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:324: Unión Magdalena tabela [18, 8, 3, 7, 21, 20] jogos [19, 8, 4, 7, 22, 21] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:324: Millonarios tabela [18, 7, 6, 5, 26, 18] jogos [19, 7, 7, 5, 27, 19] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:324: Once Caldas tabela [18, 5, 8, 5, 23, 20] jogos [19, 5, 8, 6, 25, 24] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:324: Atlético Bucaramanga tabela [18, 6, 5, 7, 18, 20] jogos [19, 6, 6, 7, 18, 20] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:324: Deportes Quindío tabela [18, 6, 3, 9, 26, 32] jogos [19, 6, 4, 9, 27, 33] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:324: Independiente Medellín tabela [18, 2, 5, 11, 17, 32] jogos [19, 2, 5, 12, 17, 33] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:337: Atlético Nacional tabela [18, 9, 5, 4, 29, 23] jogos [19, 10, 5, 4, 30, 23] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:337: América de Cali tabela [18, 8, 6, 4, 39, 24] jogos [19, 8, 6, 5, 39, 25] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:337: Junior de Barranquilla tabela [18, 7, 4, 7, 23, 26] jogos [19, 7, 5, 7, 24, 27] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:337: Atlético Huila tabela [18, 6, 6, 6, 29, 35] jogos [19, 6, 6, 7, 30, 38] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:337: Independiente Santa Fe tabela [18, 6, 5, 7, 28, 27] jogos [19, 6, 6, 7, 29, 28] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:337: Envigado tabela [18, 5, 7, 6, 19, 19] jogos [19, 5, 8, 6, 19, 19] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:337: Deportivo Pereira tabela [18, 3, 9, 6, 19, 24] jogos [19, 4, 9, 6, 23, 26] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:337: Cortuluá tabela [18, 2, 9, 7, 17, 29] jogos [19, 2, 10, 7, 18, 30] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — col96:360: Deportes Tolima tabela [30, 10, 14, 6, 38, 34] jogos [30, 10, 13, 7, 38, 35] — a diferença é a do Cortuluá ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportes Tolima 1-0 Cortuluá (1996-01-28), Cortuluá 2-1 Deportes Tolima (1996-03-24)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - tabela publicada x jogos — col96:360: Envigado tabela [30, 10, 10, 10, 33, 33] jogos [29, 9, 10, 10, 32, 33] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — col96:360: Cortuluá tabela [30, 10, 9, 11, 35, 43] jogos [30, 11, 8, 11, 36, 43] — a diferença é a do Deportes Tolima ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportes Tolima 1-0 Cortuluá (1996-01-28), Cortuluá 2-1 Deportes Tolima (1996-03-24)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - tabela publicada x jogos — col96:360: Atlético Bucaramanga tabela [30, 6, 13, 11, 26, 41] jogos [29, 6, 12, 11, 26, 41] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — col96:360: Independiente Santa Fe tabela [30, 8, 7, 15, 43, 53] jogos [30, 8, 8, 14, 43, 52] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
-- tabela publicada x jogos — col96:723: Deportivo Cali tabela [48, 29, 13, 6, 104, 50] jogos [49, 30, 13, 6, 105, 50] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:723: América de Cali tabela [48, 23, 16, 9, 89, 54] jogos [49, 23, 16, 10, 89, 55] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:723: Atlético Nacional tabela [48, 24, 10, 14, 83, 57] jogos [49, 25, 10, 14, 84, 57] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:723: Deportes Tolima tabela [48, 18, 19, 11, 60, 58] jogos [49, 19, 18, 12, 63, 60] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:723: Millonarios tabela [48, 20, 10, 18, 70, 59] jogos [49, 20, 11, 18, 71, 60] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:723: Once Caldas tabela [48, 17, 16, 15, 66, 60] jogos [49, 17, 16, 16, 68, 64] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:723: Unión Magdalena tabela [48, 17, 14, 17, 55, 63] jogos [49, 17, 15, 17, 56, 64] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:723: Junior de Barranquilla tabela [48, 17, 13, 18, 73, 63] jogos [49, 17, 14, 18, 74, 64] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:723: Envigado tabela [48, 15, 17, 16, 52, 52] jogos [48, 14, 18, 16, 51, 52] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
-- tabela publicada x jogos — col96:723: Deportivo Pereira tabela [48, 12, 19, 17, 53, 63] jogos [49, 13, 19, 17, 57, 65] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:723: Cortuluá tabela [48, 12, 18, 18, 52, 72] jogos [49, 13, 18, 18, 54, 73] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:723: Deportes Quindío tabela [48, 14, 10, 24, 63, 87] jogos [49, 14, 11, 24, 64, 88] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:723: Atlético Huila tabela [48, 12, 16, 20, 62, 98] jogos [49, 12, 16, 21, 63, 101] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:723: Independiente Santa Fe tabela [48, 14, 12, 22, 71, 80] jogos [49, 14, 14, 21, 72, 80] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:723: Independiente Medellín tabela [48, 12, 11, 25, 43, 63] jogos [49, 12, 11, 26, 43, 64] — sobram 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Deportes Tolima tabela [48, 18, 19, 11, 60, 58] jogos [48, 18, 18, 12, 60, 59] — a diferença é a do Cortuluá ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportes Tolima 1-0 Cortuluá (1996-01-28), Cortuluá 2-1 Deportes Tolima (1996-03-24)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
+- tabela publicada x jogos — col96:723: Envigado tabela [48, 15, 17, 16, 52, 52] jogos [47, 14, 17, 16, 51, 52] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Atlético Bucaramanga tabela [48, 12, 18, 18, 44, 61] jogos [47, 12, 17, 18, 44, 61] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Cortuluá tabela [48, 12, 18, 18, 52, 72] jogos [48, 13, 17, 18, 53, 72] — a diferença é a do Deportes Tolima ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportes Tolima 1-0 Cortuluá (1996-01-28), Cortuluá 2-1 Deportes Tolima (1996-03-24)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
+- tabela publicada x jogos — col96:723: Independiente Santa Fe tabela [48, 14, 12, 22, 71, 80] jogos [48, 14, 13, 21, 71, 79] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
+- corrigido — Deportivo Cali x América de Cali (None): 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- corrigido — Independiente Medellín x Atlético Nacional (None): 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- corrigido — Independiente Santa Fe x Millonarios (None): 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- corrigido — Deportes Tolima x Atlético Huila (None): 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- corrigido — Junior de Barranquilla x Unión Magdalena (None): 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- corrigido — Deportivo Pereira x Once Caldas (None): 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- corrigido — Envigado x Atlético Bucaramanga (None): 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- corrigido — Deportes Quindío x Cortuluá (None): 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
 - jogo repetido na página (mesmo placar e data) — América de Cali x Deportivo Cali (col96:225): fica de fora
 - jogo repetido na página (mesmo placar e data) — Atlético Nacional x Independiente Medellín (col96:226): fica de fora
 - jogo repetido na página (mesmo placar e data) — Millonarios x Independiente Santa Fe (col96:227): fica de fora

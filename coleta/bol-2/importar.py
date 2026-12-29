@@ -32,13 +32,15 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao, PASTA_DADOS  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes, ranking, fim_padrao, linhas as linhas_rsssf  # noqa: E402
-from rsssf_sul import chave  # noqa: E402
+from rsssf_sul import chave, nota_intervalo  # noqa: E402
+import soccerway  # noqa: E402
+from campeoes_wiki import goleador_temporada  # noqa: E402
 
 PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"
 # ordem das fases (quanto maior, mais longe o clube chegou). Os torneios do ano (Apertura e Clausura) ficam no nível 0 e as
 # fases dentro deles valem até 5: só a final do ano (sem prefixo) decide o título. Desempates, o grupo do rebaixamento e a
 # promoção contra a 1ª divisão ficam no 0.
-NIVEL_FASE = {"": 0, "Desempate departamental": 0, "Quadrangular departamental": 0, "Segunda fase": 1, "Terceira fase": 2, "Desempate do 2º lugar": 0, "Desempate do acesso": 0, PROMOCAO: 0,
+NIVEL_FASE = {"": 0, "Mata-mata departamental": 0, "Quadrangular departamental": 0, "Segunda fase": 1, "Terceira fase": 2, "Desempate do 2º lugar": 0, "Desempate do acesso": 0, PROMOCAO: 0,
               "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Fase preliminar": 2, "Oitavas de final": 2,
               "Quartas de final": 3, "Quadrangulares semifinais": 4, "Liguillas": 4, "Fase final": 5, "Quadrangulares finais": 5,
               "Hexagonal final": 5, "Semifinal": 5, "Final": 6}
@@ -54,6 +56,19 @@ WIKI: dict[str, str] = {}
 TOPS: dict[str, list] = {}
 TOPS_ES: dict[str, tuple[list[str], int]] = {}
 TOPS_FICHA: dict[str, tuple[str, list[str], int]] = {}   # ven-2: campeoes_wiki.artilheiros()
+GOL_LISTA: dict[str, tuple[str, int]] = {}   # BOL2-019: campeoes_wiki.goleadores_lista()
+# BOL2-021 (25/12/2026): edições com o grupo de 6 dividido em duas tabelas de 3 na RSSSF (bol06, bol07, bol09, bol2010:
+# "Group A" com "Grupo A1" e "Grupo A2"; os 12 jogos entre as metades ficavam sem grupo) e as de rodadas eliminatórias
+GRUPOS_DE_6 = {"2006", "2007", "2009", "2010"}
+RODADAS_ELIMINATORIAS = {"1998", "1999", "2000"}
+
+
+def _mesmo_jogador(a: str, b: str) -> bool:
+    """O mesmo jogador em duas grafias: o 1º nome e o último sobrenome iguais, sem acento ("Derlis Paredes" e "Derlis Miguel
+    Paredes")."""
+    sem = lambda s: "".join(ch for ch in unicodedata.normalize("NFKD", s.lower()) if not unicodedata.combining(ch)).split()
+    x, y = sem(a), sem(b)
+    return bool(x and y) and x[0] == y[0] and x[-1] == y[-1]
 BONUS: dict[str, dict[str, str]] = {}   # CO-016: temporada -> clube -> observação do bônus da fase final
 
 
@@ -107,9 +122,76 @@ def acerta_grupos(e: Edicao, p: dict) -> None:
                 j["grupo"] = nome[j["m"]] if nome.get(j["m"]) and nome.get(j["m"]) == nome.get(j["v"]) else ""
 
 
+# BOL2-008 e BOL2-009 (25/12/2026): mata-mata sem data (2024: RSSSF e Wikipédia; 2025: a RSSSF não dá as datas; 2026: o
+# chaveamento {{Copa}} da Wikipédia, sem data e com o mando presumido): a data (e, no chaveamento, o mando) vem do Soccerway
+SW_MATA = {"2024": {"Oitavas de final", "Quartas de final", "Semifinal", "Final"},
+           "2025": {"Oitavas de final", "Quartas de final", "Semifinal", "Final"},
+           "2026": {"Oitavas de final", "Quartas de final", "Semifinal", "Final"}}
+_PRESUMIDO = "chaveamento da Wikipédia: mando presumido"
+
+
+def soccerway_mata(e: Edicao, p: dict, log: list[str]) -> None:
+    """Cada jogo sem data das fases de SW_MATA procura no Soccerway o jogo do mesmo par com o mesmo placar (o feed soma 1
+    gol ao vencedor dos pênaltis: a conta leva isso). No mesmo sentido: fica a data do Soccerway. Ao contrário: no jogo do
+    chaveamento (mando presumido) o mando também é o do Soccerway (troca mandante e visitante, placar e pênaltis); no jogo com
+    mando escrito na fonte, nada muda (vai para o log). Mais de um jogo possível: nada muda (log)."""
+    fases = SW_MATA.get(e.temporada)
+    if not fases:
+        return
+    sw = soccerway.jogos(e.temporada)
+    mp = soccerway.mapa(e.temporada, [(j["m"], j["v"], j["gm"], j["gv"], j["j"].data) for j in p["jogos"] if j.get("j")],
+                        lambda n: clube(n, e.ano_inicio))
+    usados: set[int] = set()
+    n_data = n_mando = 0
+    for j in p["jogos"]:
+        x = j.get("j")
+        if j["fase"] not in fases or not x or x.data or j["gm"] is None:
+            continue
+        pm, pv = (x.pen_m, x.pen_v) if x.pen_m is not None and x.pen_v is not None else (0, 0)
+        g = (j["gm"] + (pm > pv), j["gv"] + (pv > pm))   # o placar como o Soccerway escreve
+        cands = []
+        for k, s in enumerate(sw):
+            if k in usados or {mp.get(s["m"]), mp.get(s["v"])} != {j["m"], j["v"]} or s["gm"] is None:
+                continue
+            if mp.get(s["m"]) == j["m"] and (s["gm"], s["gv"]) == g:
+                cands.append((k, False))
+            elif mp.get(s["m"]) == j["v"] and (s["gv"], s["gm"]) == g:
+                cands.append((k, True))
+        if len(cands) != 1:
+            log.append(f"Soccerway: {j['m']} {j['gm']}-{j['gv']} {j['v']} ({j['fase']}): "
+                       f"{'nenhum jogo' if not cands else f'{len(cands)} jogos possíveis'} com o mesmo par e placar; fica sem data")
+            continue
+        k, inv = cands[0]
+        s = sw[k]
+        presumido = _PRESUMIDO in (x.nota or "")
+        if inv and not presumido:
+            log.append(f"Soccerway: {j['m']} {j['gm']}-{j['gv']} {j['v']} ({j['fase']}) com o mando ao contrário no Soccerway "
+                       f"({s['data']}); a fonte dá o mando: fica sem data")
+            continue
+        usados.add(k)
+        x.data = s["data"]
+        if inv:
+            j["m"], j["v"], j["gm"], j["gv"] = j["v"], j["m"], j["gv"], j["gm"]
+            x.mandante, x.visitante, x.gm, x.gv = x.visitante, x.mandante, x.gv, x.gm
+            x.pen_m, x.pen_v = x.pen_v, x.pen_m
+            n_mando += 1
+        if presumido:
+            x.nota = "; ".join(t for t in (x.nota or "").split("; ") if t != _PRESUMIDO)
+        j["obs"] = "; ".join(t for t in (j.get("obs"), "data e mando pelo Soccerway (o chaveamento da Wikipédia não dá "
+                                                       "nenhum dos dois)" if presumido else "data pelo Soccerway") if t)
+        n_data += 1
+    if n_data:
+        log.append(f"Soccerway (BOL2-008/009): {n_data} jogos do mata-mata com a data do Soccerway" +
+                   (f", {n_mando} com o mando trocado (o do chaveamento da Wikipédia era presumido)" if n_mando else ""))
+
+
 def montar(e: Edicao, cps: dict[str, str]) -> dict:
     p = preparar(e)
     log: list[str] = list(p["log"])
+    for j in p["jogos"]:   # CORRIGE com "x": troca no jogo lido (pênaltis, nota da página), além dos campos do jogo (BOL2-012)
+        for k_, v_ in (j.pop("x", None) or {}).items():
+            setattr(j["j"], k_, v_)
+    soccerway_mata(e, p, log)
     for x in EXTRAS.get(e.temporada, []):
         p["jogos"].append({"m": x["mandante"], "v": x["visitante"], "gm": x["gm"], "gv": x["gv"], "fase": x.get("fase", ""),
                            "grupo": "", "esp": x.get("esp", ""), "extra": x, "j": None})
@@ -138,7 +220,9 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
             log.append(f"clube do Final Ranking não reconhecido na posição {pos}")
     clubes = sorted(set(clubes) | {c for _, c, _ in rk if c})
     p["ranking"] = [(pos, c, nota) for pos, c, nota in rk if c]
-    calc = soma(jogos, set(clubes))
+    # BOL2-002 (25/12/2026; o RC5-137 da bol-2, como o PAR2-006 da par-2): os desempates (do título, da promoção contra a
+    # 1ª divisão) ficam fora dos números da campanha (plano 2.2); a ordem continua decidida por eles
+    calc = soma([j for j in jogos if not j["fase"].startswith("Desempate")], set(clubes))
     # ven-2: fases que só têm a tabela publicada (a fase regular de 2015 a 2019, 2024 e 2025, só com as fases finais em
     # jogos): os números dela entram na campanha dos clubes, somados aos jogos das outras fases
     if not e.sem_jogos:
@@ -210,6 +294,9 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     else:
         notas = ordem_final.notas_rebaixamento(p)   # "Relegated" das tabelas da página
         aj_pub = ajustes_sul.da_edicao(e, p, clube, set(clubes), PASTA_DADOS, linhas_rsssf, fim_padrao)
+        for (t_, c_), v_ in AJUSTES.items():   # BOL2-003: bônus e punições da nota da página, que o ajustes_sul não lê
+            if t_ == e.temporada and c_ in clubes:
+                aj_pub[c_] = v_
         for c in clubes:
             x = calc.get(c, [0] * 6)
             aj_c, aj_m = aj_pub.get(c, (0, ""))   # parecer de 23/12/2026, item 2: a punição da tabela publicada (ajustes_sul)
@@ -236,6 +323,12 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
 
 VICES: dict[str, str] = {}
 VICE_DECIDIDO: dict[str, str] = {}
+# BOL2-003 (25/12/2026): ajuste de pontos da nota da página, conferido com a conta (pontos = 3V + E + ajuste) da tabela
+AJUSTES: dict[tuple[str, str], tuple[int, str]] = {
+    ("2012/13", "Sport Boys Warnes"): (2, "bônus (+2): Fase final: RSSSF bol2013, linhas 1043 e 1050: «[+2]»; o Flamengo x Sport "
+                                          "Boys (1-1) contou como empate, mas os 3 pontos foram dados ao Sport Boys (o Flamengo "
+                                          "usou estrangeiros demais): 5V 2E = 17 + 2 = 19, os pontos da tabela"),
+}
 OBS_CLASSIF: dict[tuple[str, str], str] = {}
 REBAIXADOS: dict[str, set[str]] = {}
 REBAIXADOS_FORA: dict[str, set[str]] = {}   # rebaixados_sul: nas fontes, mas jogam a edição seguinte
@@ -285,6 +378,18 @@ def gravar(eds: list[dict]) -> None:
         e, p = d["e"], d["p"]
         eid = id_edicao(e)
         fases = d["fases"]
+        if e.temporada in GRUPOS_DE_6:   # BOL2-021: o grupo de 6 com duas tabelas de 3 (A1 e A2) é um grupo só
+            cl = defaultdict(set)
+            for j in p["jogos"]:
+                if j["fase"] == "" and re.fullmatch(r"[A-Z]\d", j["grupo"] or ""):
+                    cl[j["grupo"][0]] |= {j["m"], j["v"]}
+            for j in p["jogos"]:
+                if j["fase"] == "":
+                    if re.fullmatch(r"[A-Z]\d", j["grupo"] or ""):
+                        j["grupo"] = j["grupo"][0]
+                    elif not j["grupo"]:
+                        g_ = [g for g, cs in cl.items() if j["m"] in cs and j["v"] in cs]
+                        j["grupo"] = g_[0] if len(g_) == 1 else ""
         ordem_f = sorted(fases, key=lambda f: (f.startswith("Desempate"), nivel_fase(f),
                                                min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]), default=0)))
         for k, f in enumerate(ordem_f, 1):
@@ -293,6 +398,10 @@ def gravar(eds: list[dict]) -> None:
             # (quadrangulares, hexagonais, octogonais etc. são grupos de pontos corridos, não mata-mata: CO-011)
             mata = eh_mata(f) and f != "Repechaje" and \
                 not re.match(r"(Quadrangula|Hexagonal|Octogonal|Pentagona|Triangula)", f.split(": ")[-1])
+            # BOL2-021: em 1998-2000 as três primeiras fases são rodadas eliminatórias de ida e volta ("First/Second/Third
+            # Round ... qualify as best losers"), não fases de pontos corridos (só o tipo no fases.csv; a ordem da
+            # classificação continua a da fase alcançada)
+            mata = mata or (e.temporada in RODADAS_ELIMINATORIAS and f in ("", "Segunda fase", "Terceira fase"))
             pares = Counter(frozenset((j["m"], j["v"])) for j in js)
             serie = ("jogo_unico" if max(pares.values(), default=1) == 1 else "ida_volta") if mata else "pontos_corridos"
             tipo = "mata_mata" if mata else ("grupos" if len(grupos) >= 2 else "liga")
@@ -410,6 +519,12 @@ def gravar(eds: list[dict]) -> None:
                     if c["jogador"]:
                         L["cartoes"].append([pid, j["m"] if c["lado"] == "home" else j["v"], c["jogador"], c["minuto"], c["acrescimo"],
                                              c["cor"], "ESPN"])
+            # D-228 (25/12/2026): a página dá só o intervalo; a data que o leitor deu (o 1º dia, para casar com a ESPN e o
+            # ogol, como antes) sai: fica a da ESPN ou a do ogol, se o jogo casou; senão, sem data e com o intervalo
+            if x and getattr(x, "data_intervalo", False) and getattr(x, "data_entre", None) and data == x.data:
+                data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
+                if not data:
+                    obs.append(nota_intervalo(x.data_entre))
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,
@@ -462,6 +577,26 @@ def gravar(eds: list[dict]) -> None:
             for jog in nomes:
                 L["artilheiros"].append([e.temporada, jog, _clube_do_autor(jog, autores_ed), ng,
                                          "Wikipédia em espanhol (Categoría Primera A, Títulos por temporada)"])
+        # BOL2-019 (25/12/2026, D-75): o goleador da lista do artigo "Copa Simón Bolívar (ascenso)" da Wikipédia es, quando a
+        # 2ª fonte dá o mesmo jogador e os mesmos gols: a página da temporada (seção "Goleadores" ou a ficha) ou a contagem
+        # dos gols com autor da RSSSF (um jogador só no topo)
+        elif e.temporada in GOL_LISTA:
+            jog_l, n_l = GOL_LISTA[e.temporada]
+            seg = goleador_temporada(e.temporada)
+            cont = Counter((r[2], r[1]) for r in L["gols"] if r[0].startswith(eid + "-") and r[5] != "contra")
+            topo = [(j_, c_, n_) for (j_, c_), n_ in cont.items() if n_ == max(cont.values())] if cont else []
+            if seg and _mesmo_jogador(jog_l, seg[0]) and seg[2] == n_l:
+                L["artilheiros"].append([e.temporada, jog_l, clube(seg[1], e.ano_inicio) or seg[1] if seg[1] else "", n_l,
+                                         "Wikipédia (es): lista do artigo Copa Simón Bolívar (ascenso) e página da temporada"])
+            elif len(topo) == 1 and _mesmo_jogador(jog_l, topo[0][0]) and topo[0][2] == n_l:
+                L["artilheiros"].append([e.temporada, jog_l, topo[0][1], n_l,
+                                         "lista do artigo Copa Simón Bolívar (ascenso) (Wikipédia es) e contagem dos gols com "
+                                         "autor (RSSSF)"])
+            else:
+                d["log"].append(f"artilheiro: a lista da Wikipédia es dá {jog_l} ({n_l}); a 2ª fonte dá " +
+                                (f"{seg[0]} ({seg[2]}) na página da temporada" if seg else
+                                 "; ".join(f"{j_} ({n_})" for j_, _, n_ in topo) + " na contagem dos gols com autor" if topo else
+                                 "nada") + ": sem artilheiro (D-75)")
         # D-75 (16/12/2026; revisão de 23/12, item 8): artilheiro só onde duas fontes se conferem; a contagem dos gols com
         # autor de uma fonte só não entra mais (desligada aqui)
         elif False and gols_ed and autor_ed >= 0.95 * gols_ed:
@@ -659,6 +794,8 @@ if __name__ == "__main__":
     WIKI.update(campeoes_wiki())
     from campeoes_wiki import artilheiros as artilheiros_wiki
     TOPS_FICHA.update(artilheiros_wiki())
+    from campeoes_wiki import goleadores_lista
+    GOL_LISTA.update(goleadores_lista())
     from ler_rsssf import vices
     VICES.update(vices())
     from campeoes_wiki import vices as vices_wiki   # 2025 e 2026: a lista da RSSSF vai até 2024

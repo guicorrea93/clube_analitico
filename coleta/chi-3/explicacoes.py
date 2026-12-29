@@ -22,6 +22,13 @@ EXTRAS: dict[str, list[dict]] = {
     "2024": [{"mandante": "Deportes Melipilla", "visitante": "Deportes Concepción", "gm": 0, "gv": 0, "pen_m": 4, "pen_v": 2,
               "fase": "Desempate do título", "data": "2024-10-31", "estadio": "Estadio El Teniente", "cidade": "Rancagua",
               "fonte_id": "wikipedia:es_2024:2271", "obs": "desempate do título; " + _F24}],
+    # CHI3-011 (parte 3b, 25/12/2026): 1995, o jogo do título entre os dois primeiros da liguilla final (General Velásquez e
+    # Magallanes, os dois com 7 pontos), escrito em texto corrido na página
+    "1995": [{"mandante": "Magallanes", "visitante": "General Velásquez", "gm": 3, "gv": 2, "fase": "Desempate do título",
+              "fonte_id": "rsssf:chile95:511",
+              "obs": "desempate do título entre os dois primeiros da liguilla final (7 pontos cada); RSSSF chile95:511 "
+                     "(\"FINAL CHAMPIONSHIP PLAY-OFF: Magallanes 3 - General Velasquez 2\"), sem data nem local; o mando é o "
+                     "da ordem da linha"}],
 }
 _I = "índice da seção (links para as fases), não é título de fase"
 CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
@@ -53,13 +60,41 @@ EXPLICACOES: dict[str, list[str]] = {
     "1981": ["Grand Prix e General Velásquez: " + _G + "."],
     **{t: [_TAB] for t in ("1983", "1987", "1988", "1989", "1990", "1991", "1992", "1993", "1994", "1995", "1996")},
     "1997": ["Só as séries da primeira fase (ida e volta numa linha só) e a liguilla final (RSSSF); a primeira e a segunda "
-             "fase só com as tabelas."],
-    "1998": ["Só a final (RSSSF): as tabelas da página só dão jogos e pontos."],
+             "fase só com as tabelas.",
+             "CHI3-005 (parte 3b, 25/12/2026): a classificação tem os 28 clubes, pela D-02, com as tabelas da RSSSF (chile97:"
+             "928-1038, que só dão os pontos): a liguilla final (a tabela da página), os outros seis das finais da segunda "
+             "fase (ZONE 1 e 2: a posição no grupo, depois os pontos), e o resto pelos pontos das duas fases. Os números: só "
+             "os pontos (as tabelas não dão jogos, vitórias nem gols), somados aos dos jogos (séries e liguilla). As tabelas "
+             "da Wikipédia em espanhol (es_1997) não fecham com a RSSSF no Clausura (ex.: Trasandino 31 pontos x Deportes Los "
+             "Andes 34 na RSSSF; a do grupo Sul do Apertura dá 13 jogos ao U. San Sebastián): ficam de fora. As \"First Phase "
+             "Finals\" (as \"Semifinales\" da es) são mata-mata (fase \"Semifinal\")."],
+    "1998": ["Só a final (RSSSF): as tabelas da página só dão jogos, pontos e saldo.",
+             "CHI3-005 e CHI3-006 (parte 3b, 25/12/2026): a classificação tem os 29 clubes, pela D-02, com as tabelas da RSSSF "
+             "(chile98:1004-1053, J, pontos e saldo): campeão e vice da final, os outros seis da liguilla final (a posição "
+             "no grupo, depois os pontos) e o resto pelos pontos da primeira fase. Os números: J e pontos das tabelas mais os "
+             "da final (V, E, D e gols ficam vazios: as tabelas não dão). Rebaixados: Luis Matte Larraín e Arturo Prat de "
+             "Hualañé (ficha \"descendidos\" de es_1998; na es_1999 também, \"Descendidos a Cuarta División\", com o "
+             "Juventud 2000 e o Malloco Atlético, que \"retornó a su asociación de origen\", e o Deportes San Bernardo; a "
+             "RSSSF não marca queda). As tabelas da Wikipédia em espanhol (es_1998) não fecham com a RSSSF (Trasandino 21 "
+             "jogos e 51 pontos x 27 e 70; Juventud 2000 13º e Arturo Prat 14º, ao contrário da RSSSF): ficam de fora.",
+             "CHI3-005 (parte 3b): a final tem dois jogos (\"Barnechea - Deportes Colchagua 1-1 0-2\", chile98:1057, ida e "
+             "volta numa linha só, que o leitor lia como um jogo de 0-2): Barnechea 1-1 Colchagua e Colchagua 2-0 Barnechea, "
+             "o mando da Wikipédia em espanhol. Sem data: a RSSSF dá a final entre 29/11 e 08/12/1998 e a Wikipédia, 25/11 "
+             "e 29/11/1998 (as fontes não fecham)."],
     "1999": ["A tabela da segunda fase do grupo Sul (RSSSF) é só de duas rodadas; os jogos dela entram inteiros."],
     "2001": ["As tabelas da segunda fase (RSSSF) têm jogos que a página não dá (ela traz só parte dos resultados). A final "
              "teve três jogos numa linha só (\"2-1 1-3 2-0\"): o 2º e o 3º entram à mão (EXTRAS)."],
-    "2003": ["Iberia e Malleco Unido: " + _G + "."], "2006": ["Deportes Valdivia: " + _G + "."],
-    "2007": ["Deportes Santa Cruz e Graneros Unido: " + _G + "."],
+    "2003": ["Iberia e Malleco Unido: " + _G + ".",
+             "CHI3-013 (parte 3b, 25/12/2026): o Apertura é torneio preliminar (os quatro primeiros de cada zona ganham de 1 "
+             "a 3 pontos de bônus para o Clausura, chile03:2471-2474) e o título sai da fase final do Clausura: as fases do "
+             "Apertura (semifinais, finais) não contam como fase alcançada; a ordem é a da tabela da fase final do Clausura "
+             "(chile03:3126) e depois a campanha. A Universidad Católica (reservas), semifinalista do Apertura, deixa de ficar "
+             "acima de UNIACC e Constitución Unido, que jogaram a fase final."],
+    "2006": ["Deportes Valdivia: " + _G + "."],
+    "2007": ["Deportes Santa Cruz e Graneros Unido: " + _G + ".",
+             "CHI3-006 (parte 3b, 25/12/2026): o \"Arturo Prat\" dos playoffs da zona Norte (chile07:3154-3199, com Alto "
+             "Hospicio, Tocopilla e San Marcos) é a Universidad Arturo Prat de Iquique, 2ª do grupo Norte na mesma página; "
+             "antes caía no Arturo Prat de Punta Arenas, um cadastro a mais na edição."],
     "2008": ["Deportes Valdivia, Iberia e o grupo 2 (Juventud Puente Alto, Municipal Ñuñoa, Peñalolén, Graneros Unido): " + _G +
              "; a tabela do grupo 2 tem um ou dois jogos que a página não dá."],
     "2009": ["O \"Playoff Tercera A\" do começo (clubes da Tercera B pela vaga que sobrou) e o playoff contra a Tercera B do "
@@ -88,6 +123,20 @@ EXPLICACOES: dict[str, list[str]] = {
 
 # 25/12/2026 (parecer de 23/12, parte 2a): o que se soma ao relatório de cada edição
 for _t, _x in {
+    "1994": ["CHI3-011 (parte 3b, 25/12/2026): fases pela seção da página (a segunda fase com as liguillas do acesso dos "
+             "grupos Centro-Norte e Sul-Colchagua, os grupos do rebaixamento e a liguilla final) e a classificação pela D-02: "
+             "a liguilla final, as liguillas do acesso (a posição no grupo, depois os pontos), e embaixo os grupos do "
+             "rebaixamento; os quatro que foram ao \"final play-off for relegation\" (sem tabela nem jogos na página: Iberia "
+             "e Deportes Maipo ficaram, Juventud O'Higgins e Defensor de Casablanca caíram, chile94:847-856) no fim. A "
+             "primeira fase só dá os pontos (fica fora dos números)."],
+    "1995": ["CHI3-011 (parte 3b, 25/12/2026): fases pela seção da página e classificação pela D-02 (a liguilla final, as "
+             "liguillas do acesso, os grupos do rebaixamento e, no fim, a liguilla final do rebaixamento, de onde caíram "
+             "Unión Veterana e Deportes Maipo); o jogo do título (Magallanes 3-2 General Velásquez, entre os dois primeiros da "
+             "liguilla final) entra como desempate do título (EXTRAS), fora da campanha. A primeira fase só dá os pontos."],
+    "1996": ["CHI3-011 (parte 3b, 25/12/2026): fases pela seção da página (as três zonas da primeira fase, as liguillas do "
+             "acesso Norte e Sul, os grupos do rebaixamento e a liguilla final) e classificação pela D-02, com os grupos do "
+             "rebaixamento abaixo de todos os do acesso (o Curicó Unido, que a RSSSF marca com \"*\" na zona Norte, joga o "
+             "\"P.O. Relegation Central\")."],
     "1985 Apertura": ["D-201 A (Guilherme, 23/12/2026): 1985 com dois títulos, o Apertura (Deportes Laja, que subiu à Segunda "
                       "de 1986) e o Clausura (Ñublense), como a lista da RSSSF e a Wikipédia em espanhol.",
                       "CHI3-004 (25/12/2026): a classificação pelas tabelas da página (grupos Norte e Sur e a liguilla do "
@@ -105,6 +154,11 @@ for _t, _x in {
     "2001": ["CHI3-014: o Ferroviarios do grupo Sul é o de Victoria (\"Ferroviarios (V)\")."],
 }.items():
     EXPLICACOES.setdefault(_t, []).extend(_x)
+
+
+# CHI3-005 (parte 3b, 25/12/2026): as tabelas de 1998 com J, pontos e saldo continuam fora do leitor comum (e da
+# conferência), mas a classificação final as lê à parte (importar.SO_PONTOS)
+_SO_PONTOS_98 = " (a classificação final lê essas tabelas à parte: importar.SO_PONTOS, CHI3-005)"
 
 
 # revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o
@@ -163,3 +217,15 @@ LINHAS_NAO_LIDAS: dict[str, str] = {
         "chile98:1053: tabela só com J, pontos e saldo (chile98): formato que o leitor não lê; fica fora da "
         "conferência",
 }
+for _k, _v in list(LINHAS_NAO_LIDAS.items()):
+    if _v.startswith("chile98:"):
+        LINHAS_NAO_LIDAS[_k] = _v + _SO_PONTOS_98
+
+# parte 3b (25/12/2026): o que mais se soma ao relatório
+EXPLICACOES["1996"].append("O Mulchén Unido abandonou na primeira fase (\"+ Quit the tournament\", chile96:1223 e 1227): fica "
+                           "no fim da classificação (importar.ORDEM_FIM).")
+EXPLICACOES["1997"].append("Rebaixados: Juventud O'Higgins (ficha da es_1997 e \"+ Relegated\" da RSSSF), Arsenal de Recoleta e "
+                           "Deportes Rengo (\"+ Relegated\" da RSSSF e \"Descendidos a Cuarta División 1998\" da es_1998). O "
+                           "Malleco Unido também tem o \"+\", mas a queda foi anulada (recesso do Quintero Unido, nota da "
+                           "es_1998) e ele joga 1998: não marcado. O \"San Bernardo Unido\" das tabelas da RSSSF de 1997 e 1998 "
+                           "é o Deportes San Bernardo (es_1996 a es_1998).")

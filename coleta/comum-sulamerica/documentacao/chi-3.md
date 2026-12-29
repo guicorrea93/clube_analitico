@@ -4,11 +4,11 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 ## 1. O que temos
 
-- **Edições:** 48, de 1981 a 2026; 12 sem jogos.
-- **Jogos:** 7562 (7553 com placar); **gols:** 23510; **gols com autor:** 6 (0%); **cartões:** 0.
-- **Clubes:** 172; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Edições:** 48, de 1981 a 2026; 11 sem jogos.
+- **Jogos:** 7564 (7555 com placar); **gols:** 23517; **gols com autor:** 6 (0%); **cartões:** 0.
+- **Clubes:** 175; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 1529 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 8c115538f.
+- **No banco:** ainda não; **último commit do pacote:** e9465198d.
 - **Observação da competição:** 3º nível chileno de cada época, de 1981 a 2026: a Tercera División (1981-2011; Tercera A de 2009 em diante) e a Segunda División Profesional (2012 em diante; Liga de Segunda em 2026). Uma edição por título (lista da RSSSF até 2011; historial da Wikipédia em espanhol de 2012 em diante); 1985 com Apertura e Clausura e os torneios de Transición de 2013 e 2017 à parte. Times B dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos de 1981-1982, 1997 e 1999-2026 (1983-1996 quase só as tabelas; 2012 e 2026 só as tabelas e a promoção).
 
 ## 2. Edições, fontes e regras
@@ -55,9 +55,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1980s | 10 | 591 | 1% | 0% | 96% | 1% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 419 | 99% | 0% | 96% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 4180 | 97% | 0% | 96% | 1% | 0% | 0% | 0% | 0.0 |
-| 2010s | 11 | 1453 | 100% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 421 | 98% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 4180 | 93% | 0% | 96% | 1% | 6% | 0% | 0% | 0.0 |
+| 2010s | 11 | 1453 | 100% | 0% | 99% | 0% | 2% | 0% | 0% | 0.0 |
 | 2020s | 7 | 919 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
@@ -81,16 +81,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1994: 30 clubes
 - 1995: 28 clubes
 - 1996: 31 clubes
-- 1997: 4 clubes
-- 1998: 2 clubes
-- 1999: 29 clubes
+- 1997: 28 clubes
+- 1998 a 1999: 29 clubes
 - 2000: 32 clubes
 - 2001: 27 clubes
 - 2002: 24 clubes
 - 2003: 27 clubes
 - 2004: 36 clubes
 - 2005: 31 clubes
-- 2006 a 2007: 44 clubes
+- 2006: 44 clubes
+- 2007: 43 clubes
 - 2008: 38 clubes
 - 2009: 16 clubes
 - 2010: 15 clubes
@@ -130,14 +130,20 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1981: pontos corridos + desempate
 - 1982: pontos corridos
-- 1983: mata-mata
-- 1984: mata-mata + desempate
-- 1985 Apertura: desempate
-- 1985 Clausura: mata-mata + desempate
-- 1986: pontos corridos
-- 1987 a 1996: mata-mata
-- 1997: pontos corridos
-- 1998: mata-mata
+- 1983: 2 grupos + pontos corridos
+- 1984: 2 grupos + pontos corridos + mata-mata + desempate
+- 1985 Apertura: 2 grupos + pontos corridos + desempate
+- 1985 Clausura: 2 grupos + mata-mata + desempate
+- 1986 a 1988: 2 grupos + pontos corridos
+- 1989: 3 grupos + pontos corridos
+- 1990: 4 grupos + 2 grupos + pontos corridos
+- 1991: pontos corridos + 2 grupos + pontos corridos
+- 1992 a 1993: 4 grupos + 2 grupos + pontos corridos
+- 1994: 2 grupos + pontos corridos
+- 1995: 2 grupos + pontos corridos + 2 grupos + pontos corridos + desempate
+- 1996: 3 grupos + 4 grupos + 2 grupos + pontos corridos
+- 1997: 4 grupos + 2 grupos + mata-mata + pontos corridos
+- 1998: 2 grupos + mata-mata
 - 1999: pontos corridos
 - 2000: 3 grupos
 - 2001: 2 grupos + mata-mata
@@ -150,21 +156,34 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2008: 4 grupos + 2 grupos + pontos corridos
 - 2009 a 2010: 2 grupos + pontos corridos + desempate
 - 2011: 2 grupos
-- 2012: mata-mata
-- 2013 Transición a 2016/17: pontos corridos
+- 2012 a 2016/17: pontos corridos
 - 2017 Transición: pontos corridos + desempate
 - 2018 a 2023: pontos corridos
 - 2024: pontos corridos + desempate
 - 2025: pontos corridos
-- 2026: desempate
+- 2026: pontos corridos + desempate
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
 - 1981: Primeira fase (liga); Segunda fase (liga); Desempate do título (mata_mata, jogo_unico)
 - 1982: Primeira fase (liga); Segunda fase (liga)
-- 1984: Final (mata_mata, jogo_unico); Desempate do rebaixamento (mata_mata, ida_volta)
-- 1985 Clausura: Final (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, jogo_unico)
-- 1997: Primeira fase (liga); Fase final (liga)
+- 1983: Primeira fase (grupos, 2 grupos); Fase final (liga)
+- 1984: Primeira fase (grupos, 2 grupos); Fase final (liga); Final (mata_mata, jogo_unico); Desempate do rebaixamento (mata_mata, ida_volta)
+- 1985 Apertura: Primeira fase (grupos, 2 grupos); Fase final (liga); Desempate do rebaixamento (mata_mata, ida_volta)
+- 1985 Clausura: Primeira fase (grupos, 2 grupos); Final (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, jogo_unico)
+- 1986: Primeira fase (grupos, 2 grupos); Fase final (liga)
+- 1987: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga)
+- 1988: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga)
+- 1989: Primeira fase (grupos, 3 grupos); Grupo do rebaixamento (grupos, 3 grupos); Fase final (liga)
+- 1990: Primeira fase (grupos, 4 grupos); Grupo do rebaixamento (grupos, 2 grupos); Fase final (liga)
+- 1991: Primeira fase (liga); Grupo do rebaixamento (grupos, 2 grupos); Fase final (liga)
+- 1992: Primeira fase (grupos, 4 grupos); Grupo do rebaixamento (grupos, 2 grupos); Segunda fase (grupos, 2 grupos); Fase final (liga)
+- 1993: Primeira fase (grupos, 4 grupos); Grupo do rebaixamento (grupos, 2 grupos); Segunda fase (grupos, 2 grupos); Fase final (liga)
+- 1994: Grupo do rebaixamento (grupos, 2 grupos); Segunda fase (grupos, 2 grupos); Fase final (liga)
+- 1995: Grupo do rebaixamento (grupos, 2 grupos); Liguilla final do rebaixamento (liga); Segunda fase (grupos, 2 grupos); Fase final (liga); Desempate do título (mata_mata, jogo_unico)
+- 1996: Primeira fase (grupos, 3 grupos); Grupo do rebaixamento (grupos, 4 grupos); Segunda fase (grupos, 2 grupos); Fase final (liga)
+- 1997: Primeira fase (grupos, 4 grupos); Segunda fase (grupos, 4 grupos); Quadrangulares semifinais (grupos, 2 grupos); Semifinal (mata_mata, ida_volta); Fase final (liga)
+- 1998: Primeira fase (grupos, 2 grupos); Segunda fase (grupos, 2 grupos); Final (mata_mata, ida_volta)
 - 1999: Primeira fase (liga); Segunda fase (liga)
 - 2001: Primeira fase (grupos, 2 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2002: Primeira fase (grupos, 2 grupos); Segunda fase (liga); Fase final (liga); Desempate do título (mata_mata, jogo_unico)
@@ -178,12 +197,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2010: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga); Desempate da vaga (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, ida_volta); Desempate do acesso e rebaixamento (contra a Tercera B) (mata_mata, ida_volta)
 - 2015/16: Primeira fase (liga); Grupo do rebaixamento (liga); Fase final (liga)
 - 2017 Transición: Primeira fase (liga); Desempate do acesso (mata_mata, ida_volta)
+- 2018: Primeira fase (liga); Grupo do rebaixamento (liga); Fase final (liga)
+- 2019: Primeira fase (liga); Grupo do rebaixamento (liga); Fase final (liga)
 - 2024: Primeira fase (liga); Desempate do título (mata_mata, jogo_unico)
+- 2026: Primeira fase (liga); Grupo do rebaixamento (liga); Fase final (liga); Desempate da vaga (mata_mata, ida_volta)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 42 edições
-- RSSSF: 6 edições
+- calculada: 40 edições
+- RSSSF: 8 edições
 
 **Observações das edições:**
 
@@ -290,7 +312,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Deportes Puerto Montt | Deportes Linares |
 | 2026 | Trasandino | Colchagua |
 
-**Rebaixados marcados na classificação:** 60 em 28 edições (só onde a tabela publicada marca a queda); quem mais caiu: Ferroviarios (3), Juventud Puente Alto (3), Deportes Linares (3), Juventud O'Higgins (2), Pudahuel Barrancas (2).
+**Rebaixados marcados na classificação:** 65 em 30 edições (só onde a tabela publicada marca a queda); quem mais caiu: Ferroviarios (3), Juventud Puente Alto (3), Juventud O'Higgins (3), Deportes Linares (3), Luis Matte Larraín (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -337,13 +359,14 @@ Registradas em `coleta/chi-3/explicacoes.py`; cada uma também aparece no relat�
 - **2022 · wiki-es_2022:1043:** [gm = 0, gv = 3] o Soccerway (int.soccerway.com, Segunda División 2022) dá 0-3 (a página: 3-0), e com ele as tabelas da própria página fecham: duas fontes contra o placar da página (CHI3-009, revisão de 23/12/2026)
 - **2014/15 · wiki-es_2014-15:2908:** [descartado] a seção "Partido decisivo" repete o jogo da última rodada (Deportes Puerto Montt 4-0 San Antonio Unido, já na rodada 32)
 
-### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 3)
+### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 4)
 
 - **2001:** Deportes Copiapó 3-1 Lota Schwager (Final, rsssf:chile01:1677:2) 2º jogo da final; RSSSF chile01:1677 ("Lota Schwager 2-1 1-3 2-0 Deportes Copiapó S.A.", final de três jogos numa linha só)
 - **2001:** Lota Schwager 2-0 Deportes Copiapó (Final, rsssf:chile01:1677:3) 3º jogo da final (o mando é o da ordem da linha); RSSSF chile01:1677 ("Lota Schwager 2-1 1-3 2-0 Deportes Copiapó S.A.", final de três jogos numa linha só)
 - **2024:** Deportes Melipilla 0-0 Deportes Concepción (Desempate do título, wikipedia:es_2024:2271) desempate do título; Wikipédia em espanhol (Segunda División Profesional de Chile 2024, seção "Final"; o Soccerway tem o jogo); o Deportes Melipilla ganhou nos pênaltis, mas foi desafiliado em 23/01/2025 pelo Tribunal da ANFP e perdeu o título e 3 pontos: campeão Deportes Concepción
+- **1995:** Magallanes 3-2 General Velásquez (Desempate do título, rsssf:chile95:511) desempate do título entre os dois primeiros da liguilla final (7 pontos cada); RSSSF chile95:511 ("FINAL CHAMPIONSHIP PLAY-OFF: Magallanes 3 - General Velasquez 2"), sem data nem local; o mando é o da ordem da linha
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 37)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 47)
 
 - **1981:** Grand Prix e General Velásquez: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
 - **1983:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
@@ -359,16 +382,26 @@ Registradas em `coleta/chi-3/explicacoes.py`; cada uma também aparece no relat�
 - **1993:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
 - **1993:** O "Tricolor de Paine" da ficha ("descendidos") é o Tricolor Municipal de Paine.
 - **1994:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1994:** CHI3-011 (parte 3b, 25/12/2026): fases pela seção da página (a segunda fase com as liguillas do acesso dos grupos Centro-Norte e Sul-Colchagua, os grupos do rebaixamento e a liguilla final) e a classificação pela D-02: a liguilla final, as liguillas do acesso (a posição no grupo, depois os pontos), e embaixo os grupos do rebaixamento; os quatro que foram ao "final play-off for relegation" (sem tabela nem jogos na página: Iberia e Deportes Maipo ficaram, Juventud O'Higgins e Defensor de Casablanca caíram, chile94:847-856) no fim. A primeira fase só dá os pontos (fica fora dos números).
 - **1995:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1995:** CHI3-011 (parte 3b, 25/12/2026): fases pela seção da página e classificação pela D-02 (a liguilla final, as liguillas do acesso, os grupos do rebaixamento e, no fim, a liguilla final do rebaixamento, de onde caíram Unión Veterana e Deportes Maipo); o jogo do título (Magallanes 3-2 General Velásquez, entre os dois primeiros da liguilla final) entra como desempate do título (EXTRAS), fora da campanha. A primeira fase só dá os pontos.
 - **1996:** Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
+- **1996:** CHI3-011 (parte 3b, 25/12/2026): fases pela seção da página (as três zonas da primeira fase, as liguillas do acesso Norte e Sul, os grupos do rebaixamento e a liguilla final) e classificação pela D-02, com os grupos do rebaixamento abaixo de todos os do acesso (o Curicó Unido, que a RSSSF marca com "*" na zona Norte, joga o "P.O. Relegation Central").
+- **1996:** O Mulchén Unido abandonou na primeira fase ("+ Quit the tournament", chile96:1223 e 1227): fica no fim da classificação (importar.ORDEM_FIM).
 - **1997:** Só as séries da primeira fase (ida e volta numa linha só) e a liguilla final (RSSSF); a primeira e a segunda fase só com as tabelas.
-- **1998:** Só a final (RSSSF): as tabelas da página só dão jogos e pontos.
+- **1997:** CHI3-005 (parte 3b, 25/12/2026): a classificação tem os 28 clubes, pela D-02, com as tabelas da RSSSF (chile97:928-1038, que só dão os pontos): a liguilla final (a tabela da página), os outros seis das finais da segunda fase (ZONE 1 e 2: a posição no grupo, depois os pontos), e o resto pelos pontos das duas fases. Os números: só os pontos (as tabelas não dão jogos, vitórias nem gols), somados aos dos jogos (séries e liguilla). As tabelas da Wikipédia em espanhol (es_1997) não fecham com a RSSSF no Clausura (ex.: Trasandino 31 pontos x Deportes Los Andes 34 na RSSSF; a do grupo Sul do Apertura dá 13 jogos ao U. San Sebastián): ficam de fora. As "First Phase Finals" (as "Semifinales" da es) são mata-mata (fase "Semifinal").
+- **1997:** Rebaixados: Juventud O'Higgins (ficha da es_1997 e "+ Relegated" da RSSSF), Arsenal de Recoleta e Deportes Rengo ("+ Relegated" da RSSSF e "Descendidos a Cuarta División 1998" da es_1998). O Malleco Unido também tem o "+", mas a queda foi anulada (recesso do Quintero Unido, nota da es_1998) e ele joga 1998: não marcado. O "San Bernardo Unido" das tabelas da RSSSF de 1997 e 1998 é o Deportes San Bernardo (es_1996 a es_1998).
+- **1998:** Só a final (RSSSF): as tabelas da página só dão jogos, pontos e saldo.
+- **1998:** CHI3-005 e CHI3-006 (parte 3b, 25/12/2026): a classificação tem os 29 clubes, pela D-02, com as tabelas da RSSSF (chile98:1004-1053, J, pontos e saldo): campeão e vice da final, os outros seis da liguilla final (a posição no grupo, depois os pontos) e o resto pelos pontos da primeira fase. Os números: J e pontos das tabelas mais os da final (V, E, D e gols ficam vazios: as tabelas não dão). Rebaixados: Luis Matte Larraín e Arturo Prat de Hualañé (ficha "descendidos" de es_1998; na es_1999 também, "Descendidos a Cuarta División", com o Juventud 2000 e o Malloco Atlético, que "retornó a su asociación de origen", e o Deportes San Bernardo; a RSSSF não marca queda). As tabelas da Wikipédia em espanhol (es_1998) não fecham com a RSSSF (Trasandino 21 jogos e 51 pontos x 27 e 70; Juventud 2000 13º e Arturo Prat 14º, ao contrário da RSSSF): ficam de fora.
+- **1998:** CHI3-005 (parte 3b): a final tem dois jogos ("Barnechea - Deportes Colchagua 1-1 0-2", chile98:1057, ida e volta numa linha só, que o leitor lia como um jogo de 0-2): Barnechea 1-1 Colchagua e Colchagua 2-0 Barnechea, o mando da Wikipédia em espanhol. Sem data: a RSSSF dá a final entre 29/11 e 08/12/1998 e a Wikipédia, 25/11 e 29/11/1998 (as fontes não fecham).
 - **1999:** A tabela da segunda fase do grupo Sul (RSSSF) é só de duas rodadas; os jogos dela entram inteiros.
 - **2001:** As tabelas da segunda fase (RSSSF) têm jogos que a página não dá (ela traz só parte dos resultados). A final teve três jogos numa linha só ("2-1 1-3 2-0"): o 2º e o 3º entram à mão (EXTRAS).
 - **2001:** CHI3-014: o Ferroviarios do grupo Sul é o de Victoria ("Ferroviarios (V)").
 - **2003:** Iberia e Malleco Unido: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
+- **2003:** CHI3-013 (parte 3b, 25/12/2026): o Apertura é torneio preliminar (os quatro primeiros de cada zona ganham de 1 a 3 pontos de bônus para o Clausura, chile03:2471-2474) e o título sai da fase final do Clausura: as fases do Apertura (semifinais, finais) não contam como fase alcançada; a ordem é a da tabela da fase final do Clausura (chile03:3126) e depois a campanha. A Universidad Católica (reservas), semifinalista do Apertura, deixa de ficar acima de UNIACC e Constitución Unido, que jogaram a fase final.
 - **2006:** Deportes Valdivia: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
 - **2007:** Deportes Santa Cruz e Graneros Unido: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
+- **2007:** CHI3-006 (parte 3b, 25/12/2026): o "Arturo Prat" dos playoffs da zona Norte (chile07:3154-3199, com Alto Hospicio, Tocopilla e San Marcos) é a Universidad Arturo Prat de Iquique, 2ª do grupo Norte na mesma página; antes caía no Arturo Prat de Punta Arenas, um cadastro a mais na edição.
 - **2008:** Deportes Valdivia, Iberia e o grupo 2 (Juventud Puente Alto, Municipal Ñuñoa, Peñalolén, Graneros Unido): a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos); a tabela do grupo 2 tem um ou dois jogos que a página não dá.
 - **2009:** O "Playoff Tercera A" do começo (clubes da Tercera B pela vaga que sobrou) e o playoff contra a Tercera B do fim são desempates (fora da campanha).
 - **2010:** O "Playoff Tercera A" do começo (Provincial Talagante x Deportes Santa Cruz, da Tercera B, pela vaga) é desempate (fora da campanha).
@@ -399,7 +432,7 @@ mundo (plano de coleta): cidade antes; sem cidade, "(Chile)"; conferido com todo
 ## 8. O que não deu para coletar
 
 - **Edições sem jogos (0):** nenhuma sem tabela ou campeão: de 1983 a 1996 a Wikipédia e a RSSSF dão quase só as tabelas (e o campeão e o vice do historial).
-- **Edições sem jogos** (12): 1983, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 2012.
+- **Edições sem jogos** (11): 1983, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1996, 2012.
 - **Décadas com menos da metade dos gols com autor:** 1980s, 1990s, 2000s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1980s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.

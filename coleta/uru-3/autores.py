@@ -66,9 +66,13 @@ def _lado(lado: str) -> list[dict] | None:
             gols.append(g)
             continue
         minuto = acr = None
-        m = re.match(r"^(\d{1,3})(?:\+(\d))?['m]\s*(.+)$", item)   # "11' Calderón"
+        # "11' Calderón"; uru3-99 escreve "46': Raúl Traverso" e "?': Iván Guillauma" (minuto desconhecido): os dois-pontos
+        # e o "?" não são do nome (URU3-014, parte 3b, 25/12/2026: 184 gols de 1999 com ": " no começo do nome)
+        m = re.match(r"^(\d{1,3})(?:\+(\d))?['m]\s*:?\s*(.+)$", item)
         if m:
             minuto, acr, item = int(m.group(1)), int(m.group(2)) if m.group(2) else None, m.group(3)
+        elif m := re.match(r"^\?['m]\s*:?\s*(.+)$", item):
+            item = m.group(1)
         m = re.search(r"\s(\d{1,3})(?:\+(\d))?['m]?$", item)       # "Tolosa 78"
         if m and minuto is None:
             minuto, acr, item = int(m.group(1)), int(m.group(2)) if m.group(2) else None, item[:m.start()]

@@ -666,13 +666,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-0082,1969,Fase única,,12,,,Manta Sport,América de Ambato,4,3,,,,,,,RSSSF,rsssf:ecua69:136,,
 1969-0083,1969,Fase única,,12,,,Patria,América de Quito,0,1,,,,,,,RSSSF,rsssf:ecua69:137,,
 1969-0084,1969,Fase única,,12,1969-09-07,,Barcelona de Guayaquil,Emelec,0,1,,,,,,,RSSSF,rsssf:ecua69:139,,
-1969-0085,1969,Fase única,,13,1969-01-01,,Deportivo Quito,Barcelona de Guayaquil,0,0,,,,,,,RSSSF,rsssf:ecua69:143,,
-1969-0086,1969,Fase única,,13,1969-01-01,,América de Quito,Everest,1,0,,,,,,,RSSSF,rsssf:ecua69:144,,
-1969-0087,1969,Fase única,,13,1969-01-01,,Inecel,Patria,0,4,,,,,,,RSSSF,rsssf:ecua69:145,,
-1969-0088,1969,Fase única,,13,1969-01-01,,América de Ambato,Aucas,2,4,,,,,,,RSSSF,rsssf:ecua69:146,,
-1969-0089,1969,Fase única,,13,1969-01-01,,Norte América,Manta Sport,1,0,,,,,,,RSSSF,rsssf:ecua69:147,,
-1969-0090,1969,Fase única,,13,1969-01-01,,Emelec,Universidad Católica de Quito,2,0,,,,,,,RSSSF,rsssf:ecua69:148,,
-1969-0091,1969,Fase única,,13,1969-01-01,,LDU de Quito,El Nacional,1,1,,,,,,,RSSSF,rsssf:ecua69:149,,
+1969-0085,1969,Fase única,,13,,,Deportivo Quito,Barcelona de Guayaquil,0,0,,,,,,,RSSSF,rsssf:ecua69:143,,
+1969-0086,1969,Fase única,,13,,,América de Quito,Everest,1,0,,,,,,,RSSSF,rsssf:ecua69:144,,
+1969-0087,1969,Fase única,,13,,,Inecel,Patria,0,4,,,,,,,RSSSF,rsssf:ecua69:145,,
+1969-0088,1969,Fase única,,13,,,América de Ambato,Aucas,2,4,,,,,,,RSSSF,rsssf:ecua69:146,,
+1969-0089,1969,Fase única,,13,,,Norte América,Manta Sport,1,0,,,,,,,RSSSF,rsssf:ecua69:147,,
+1969-0090,1969,Fase única,,13,,,Emelec,Universidad Católica de Quito,2,0,,,,,,,RSSSF,rsssf:ecua69:148,,
+1969-0091,1969,Fase única,,13,,,LDU de Quito,El Nacional,1,1,,,,,,,RSSSF,rsssf:ecua69:149,,
 1969-0092,1969,Fase única,,14,,,Norte América,Aucas,2,3,,,,,,,RSSSF,rsssf:ecua69:152,,
 1969-0093,1969,Fase única,,14,,,Universidad Católica de Quito,El Nacional,2,5,,,,,,,RSSSF,rsssf:ecua69:153,,
 1969-0094,1969,Fase única,,14,,,Barcelona de Guayaquil,Manta Sport,3,0,,,,,,,RSSSF,rsssf:ecua69:154,,
@@ -7160,12 +7160,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0058,1997,Apertura,B,10,1997-05-24,,Emelec,LDU de Quito,2,0,,,,,,,RSSSF,rsssf:ecua97:134,,
 1997-0059,1997,Apertura,B,10,1997-05-24,,Espoli,Olmedo,1,3,,,,,,,RSSSF,rsssf:ecua97:135,,
 1997-0060,1997,Apertura,B,10,1997-05-24,,Deportivo Quevedo,Deportivo Quito,1,1,,,,,,,RSSSF,rsssf:ecua97:136,,
-1997-0061,1997,Clausura,,1,1997-07-11,,Barcelona de Guayaquil,Deportivo Quevedo,2,0,,,,,,,RSSSF,rsssf:ecua97:179,,
-1997-0062,1997,Clausura,,1,1997-07-11,,Espoli,Calvi,4,1,,,,,,,RSSSF,rsssf:ecua97:180,,
-1997-0063,1997,Clausura,,1,1997-07-11,,LDU de Quito,Aucas,3,1,,,,,,,RSSSF,rsssf:ecua97:181,,
-1997-0064,1997,Clausura,,1,1997-07-11,,Deportivo Quito,El Nacional,2,2,,,,,,,RSSSF,rsssf:ecua97:182,,
-1997-0065,1997,Clausura,,1,1997-07-11,,Deportivo Cuenca,Emelec,2,1,,,,,,,RSSSF,rsssf:ecua97:183,,
-1997-0066,1997,Clausura,,1,1997-07-11,,Técnico Universitario,Olmedo,1,0,,,,,,,RSSSF,rsssf:ecua97:184,,
+1997-0061,1997,Clausura,,1,,,Barcelona de Guayaquil,Deportivo Quevedo,2,0,,,,,,,RSSSF,rsssf:ecua97:179,,data entre 11/07/1997 e 13/07/1997 (a página dá só o intervalo)
+1997-0062,1997,Clausura,,1,,,Espoli,Calvi,4,1,,,,,,,RSSSF,rsssf:ecua97:180,,data entre 11/07/1997 e 13/07/1997 (a página dá só o intervalo)
+1997-0063,1997,Clausura,,1,,,LDU de Quito,Aucas,3,1,,,,,,,RSSSF,rsssf:ecua97:181,,data entre 11/07/1997 e 13/07/1997 (a página dá só o intervalo)
+1997-0064,1997,Clausura,,1,,,Deportivo Quito,El Nacional,2,2,,,,,,,RSSSF,rsssf:ecua97:182,,data entre 11/07/1997 e 13/07/1997 (a página dá só o intervalo)
+1997-0065,1997,Clausura,,1,,,Deportivo Cuenca,Emelec,2,1,,,,,,,RSSSF,rsssf:ecua97:183,,data entre 11/07/1997 e 13/07/1997 (a página dá só o intervalo)
+1997-0066,1997,Clausura,,1,,,Técnico Universitario,Olmedo,1,0,,,,,,,RSSSF,rsssf:ecua97:184,,data entre 11/07/1997 e 13/07/1997 (a página dá só o intervalo)
 1997-0067,1997,Clausura,,2,1997-07-24,,Aucas,Barcelona de Guayaquil,0,1,,,,,,,RSSSF,rsssf:ecua97:187,,
 1997-0068,1997,Clausura,,2,1997-07-24,,El Nacional,LDU de Quito,0,0,,,,,,,RSSSF,rsssf:ecua97:188,,
 1997-0069,1997,Clausura,,2,1997-07-24,,Emelec,Espoli,3,0,,,,,,,RSSSF,rsssf:ecua97:189,,
@@ -7196,24 +7196,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0094,1997,Clausura,,6,1997-08-22,,Olmedo,LDU de Quito,0,2,,,,,,,RSSSF,rsssf:ecua97:222,,
 1997-0095,1997,Clausura,,6,1997-08-22,,Técnico Universitario,El Nacional,2,0,,,,,,,RSSSF,rsssf:ecua97:223,,
 1997-0096,1997,Clausura,,6,1997-08-22,,Deportivo Quevedo,Deportivo Cuenca,0,0,,,,,,,RSSSF,rsssf:ecua97:224,,
-1997-0097,1997,Clausura,,7,1997-08-29,,Deportivo Cuenca,Espoli,1,0,,,,,,,RSSSF,rsssf:ecua97:227,,
-1997-0098,1997,Clausura,,7,1997-08-29,,LDU de Quito,Emelec,1,1,,,,,,,RSSSF,rsssf:ecua97:228,,
-1997-0099,1997,Clausura,,7,1997-08-29,,Aucas,Calvi,1,0,,,,,,,RSSSF,rsssf:ecua97:229,,
-1997-0100,1997,Clausura,,7,1997-08-29,,El Nacional,Olmedo,3,0,,,,,,,RSSSF,rsssf:ecua97:230,,
-1997-0101,1997,Clausura,,7,1997-08-29,,Técnico Universitario,Deportivo Quevedo,5,0,,,,,,,RSSSF,rsssf:ecua97:231,,
-1997-0102,1997,Clausura,,7,1997-08-29,,Barcelona de Guayaquil,Deportivo Quito,0,0,,,,,,,RSSSF,rsssf:ecua97:232,,
-1997-0103,1997,Clausura,,8,1997-09-05,,Calvi,Deportivo Cuenca,4,0,,,,,,,RSSSF,rsssf:ecua97:235,,
-1997-0104,1997,Clausura,,8,1997-09-05,,Emelec,El Nacional,1,0,,,,,,,RSSSF,rsssf:ecua97:236,,
-1997-0105,1997,Clausura,,8,1997-09-05,,Deportivo Quito,LDU de Quito,1,1,,,,,,,RSSSF,rsssf:ecua97:237,,
-1997-0106,1997,Clausura,,8,1997-09-05,,Espoli,Técnico Universitario,1,1,,,,,,,RSSSF,rsssf:ecua97:238,,
-1997-0107,1997,Clausura,,8,1997-09-05,,Olmedo,Barcelona de Guayaquil,1,2,,,,,,,RSSSF,rsssf:ecua97:239,,
-1997-0108,1997,Clausura,,8,1997-09-05,,Deportivo Quevedo,Aucas,0,2,,,,,,,RSSSF,rsssf:ecua97:240,,
-1997-0109,1997,Clausura,,9,1997-09-12,,LDU de Quito,Espoli,4,0,,,,,,,RSSSF,rsssf:ecua97:243,,
-1997-0110,1997,Clausura,,9,1997-09-12,,Deportivo Quito,Deportivo Quevedo,5,0,,,,,,,RSSSF,rsssf:ecua97:244,,
-1997-0111,1997,Clausura,,9,1997-09-12,,Aucas,Técnico Universitario,1,1,,,,,,,RSSSF,rsssf:ecua97:245,,
-1997-0112,1997,Clausura,,9,1997-09-12,,Olmedo,Emelec,3,1,,,,,,,RSSSF,rsssf:ecua97:246,,
-1997-0113,1997,Clausura,,9,1997-09-12,,Barcelona de Guayaquil,Deportivo Cuenca,3,0,,,,,,,RSSSF,rsssf:ecua97:247,,
-1997-0114,1997,Clausura,,9,1997-09-12,,Calvi,El Nacional,2,1,,,,,,,RSSSF,rsssf:ecua97:248,,
+1997-0097,1997,Clausura,,7,,,Deportivo Cuenca,Espoli,1,0,,,,,,,RSSSF,rsssf:ecua97:227,,data entre 29/08/1997 e 31/08/1997 (a página dá só o intervalo)
+1997-0098,1997,Clausura,,7,,,LDU de Quito,Emelec,1,1,,,,,,,RSSSF,rsssf:ecua97:228,,data entre 29/08/1997 e 31/08/1997 (a página dá só o intervalo)
+1997-0099,1997,Clausura,,7,,,Aucas,Calvi,1,0,,,,,,,RSSSF,rsssf:ecua97:229,,data entre 29/08/1997 e 31/08/1997 (a página dá só o intervalo)
+1997-0100,1997,Clausura,,7,,,El Nacional,Olmedo,3,0,,,,,,,RSSSF,rsssf:ecua97:230,,data entre 29/08/1997 e 31/08/1997 (a página dá só o intervalo)
+1997-0101,1997,Clausura,,7,,,Técnico Universitario,Deportivo Quevedo,5,0,,,,,,,RSSSF,rsssf:ecua97:231,,data entre 29/08/1997 e 31/08/1997 (a página dá só o intervalo)
+1997-0102,1997,Clausura,,7,,,Barcelona de Guayaquil,Deportivo Quito,0,0,,,,,,,RSSSF,rsssf:ecua97:232,,data entre 29/08/1997 e 31/08/1997 (a página dá só o intervalo)
+1997-0103,1997,Clausura,,8,,,Calvi,Deportivo Cuenca,4,0,,,,,,,RSSSF,rsssf:ecua97:235,,data entre 05/09/1997 e 07/09/1997 (a página dá só o intervalo)
+1997-0104,1997,Clausura,,8,,,Emelec,El Nacional,1,0,,,,,,,RSSSF,rsssf:ecua97:236,,data entre 05/09/1997 e 07/09/1997 (a página dá só o intervalo)
+1997-0105,1997,Clausura,,8,,,Deportivo Quito,LDU de Quito,1,1,,,,,,,RSSSF,rsssf:ecua97:237,,data entre 05/09/1997 e 07/09/1997 (a página dá só o intervalo)
+1997-0106,1997,Clausura,,8,,,Espoli,Técnico Universitario,1,1,,,,,,,RSSSF,rsssf:ecua97:238,,data entre 05/09/1997 e 07/09/1997 (a página dá só o intervalo)
+1997-0107,1997,Clausura,,8,,,Olmedo,Barcelona de Guayaquil,1,2,,,,,,,RSSSF,rsssf:ecua97:239,,data entre 05/09/1997 e 07/09/1997 (a página dá só o intervalo)
+1997-0108,1997,Clausura,,8,,,Deportivo Quevedo,Aucas,0,2,,,,,,,RSSSF,rsssf:ecua97:240,,data entre 05/09/1997 e 07/09/1997 (a página dá só o intervalo)
+1997-0109,1997,Clausura,,9,,,LDU de Quito,Espoli,4,0,,,,,,,RSSSF,rsssf:ecua97:243,,data entre 12/09/1997 e 14/09/1997 (a página dá só o intervalo)
+1997-0110,1997,Clausura,,9,,,Deportivo Quito,Deportivo Quevedo,5,0,,,,,,,RSSSF,rsssf:ecua97:244,,data entre 12/09/1997 e 14/09/1997 (a página dá só o intervalo)
+1997-0111,1997,Clausura,,9,,,Aucas,Técnico Universitario,1,1,,,,,,,RSSSF,rsssf:ecua97:245,,data entre 12/09/1997 e 14/09/1997 (a página dá só o intervalo)
+1997-0112,1997,Clausura,,9,,,Olmedo,Emelec,3,1,,,,,,,RSSSF,rsssf:ecua97:246,,data entre 12/09/1997 e 14/09/1997 (a página dá só o intervalo)
+1997-0113,1997,Clausura,,9,,,Barcelona de Guayaquil,Deportivo Cuenca,3,0,,,,,,,RSSSF,rsssf:ecua97:247,,data entre 12/09/1997 e 14/09/1997 (a página dá só o intervalo)
+1997-0114,1997,Clausura,,9,,,Calvi,El Nacional,2,1,,,,,,,RSSSF,rsssf:ecua97:248,,data entre 12/09/1997 e 14/09/1997 (a página dá só o intervalo)
 1997-0115,1997,Clausura,,10,1997-09-18,,Emelec,Técnico Universitario,2,0,,,,,,,RSSSF,rsssf:ecua97:251,,
 1997-0116,1997,Clausura,,10,1997-09-18,,Aucas,Espoli,1,0,,,,,,,RSSSF,rsssf:ecua97:252,,
 1997-0117,1997,Clausura,,10,1997-09-18,,El Nacional,Barcelona de Guayaquil,0,0,,,,,,,RSSSF,rsssf:ecua97:253,,
@@ -7334,30 +7334,30 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0232,1997,Fase final,,10,1998-01-25,,Aucas,Emelec,2,2,,,,,,,RSSSF,rsssf:ecua97:452,,
 1997-0233,1997,Fase final,,10,1998-01-25,,LDU de Quito,El Nacional,2,1,,,,,,,RSSSF,rsssf:ecua97:453,,
 1997-0234,1997,Fase final,,10,1998-01-25,,Barcelona de Guayaquil,Deportivo Quito,3,0,,,,,,,RSSSF,rsssf:ecua97:454,,
-1998-0001,1998,Apertura,,1,1998-03-06,,Deportivo Cuenca,Aucas,1,0,,,,,,,RSSSF,rsssf:ecua98:36,,
-1998-0002,1998,Apertura,,1,1998-03-06,,Deportivo Quito,LDU de Quito,1,1,4,3,,,,,RSSSF,rsssf:ecua98:37,,4-3 pen
-1998-0003,1998,Apertura,,1,1998-03-06,,Espoli,El Nacional,1,4,,,,,,,RSSSF,rsssf:ecua98:38,,
-1998-0004,1998,Apertura,,1,1998-03-06,,Emelec,Olmedo,4,0,,,,,,,RSSSF,rsssf:ecua98:39,,
-1998-0005,1998,Apertura,,1,1998-03-06,,Delfín,Panamá,4,2,,,,,,,RSSSF,rsssf:ecua98:40,,
-1998-0006,1998,Apertura,,1,1998-03-06,,Barcelona de Guayaquil,Técnico Universitario,4,0,,,,,,,RSSSF,rsssf:ecua98:41,,
+1998-0001,1998,Apertura,,1,,,Deportivo Cuenca,Aucas,1,0,,,,,,,RSSSF,rsssf:ecua98:36,,data entre 06/03/1998 e 09/03/1998 (a página dá só o intervalo)
+1998-0002,1998,Apertura,,1,,,Deportivo Quito,LDU de Quito,1,1,4,3,,,,,RSSSF,rsssf:ecua98:37,,4-3 pen; data entre 06/03/1998 e 09/03/1998 (a página dá só o intervalo)
+1998-0003,1998,Apertura,,1,,,Espoli,El Nacional,1,4,,,,,,,RSSSF,rsssf:ecua98:38,,data entre 06/03/1998 e 09/03/1998 (a página dá só o intervalo)
+1998-0004,1998,Apertura,,1,,,Emelec,Olmedo,4,0,,,,,,,RSSSF,rsssf:ecua98:39,,data entre 06/03/1998 e 09/03/1998 (a página dá só o intervalo)
+1998-0005,1998,Apertura,,1,,,Delfín,Panamá,4,2,,,,,,,RSSSF,rsssf:ecua98:40,,data entre 06/03/1998 e 09/03/1998 (a página dá só o intervalo)
+1998-0006,1998,Apertura,,1,,,Barcelona de Guayaquil,Técnico Universitario,4,0,,,,,,,RSSSF,rsssf:ecua98:41,,data entre 06/03/1998 e 09/03/1998 (a página dá só o intervalo)
 1998-0007,1998,Apertura,,2,1998-03-15,,Aucas,Emelec,2,1,,,,,,,RSSSF,rsssf:ecua98:44,,
 1998-0008,1998,Apertura,,2,1998-03-15,,LDU de Quito,Delfín,4,2,,,,,,,RSSSF,rsssf:ecua98:45,,
 1998-0009,1998,Apertura,,2,1998-03-15,,Panamá,Deportivo Quito,1,1,3,1,,,,,RSSSF,rsssf:ecua98:46,,3-1 pen
 1998-0010,1998,Apertura,,2,1998-03-15,,Técnico Universitario,Espoli,0,1,,,,,,,RSSSF,rsssf:ecua98:47,,
 1998-0011,1998,Apertura,,2,1998-03-15,,Olmedo,Deportivo Cuenca,1,0,,,,,,,RSSSF,rsssf:ecua98:48,,
 1998-0012,1998,Apertura,,2,1998-03-15,,El Nacional,Barcelona de Guayaquil,3,0,,,,,,,RSSSF,rsssf:ecua98:49,,Jun 9
-1998-0013,1998,Apertura,,3,1998-03-21,,Espoli,LDU de Quito,3,4,,,,,,,RSSSF,rsssf:ecua98:52,,
-1998-0014,1998,Apertura,,3,1998-03-21,,Emelec,Técnico Universitario,3,0,,,,,,,RSSSF,rsssf:ecua98:53,,
-1998-0015,1998,Apertura,,3,1998-03-21,,Barcelona de Guayaquil,Olmedo,1,1,4,3,,,,,RSSSF,rsssf:ecua98:54,,4-3 pen
-1998-0016,1998,Apertura,,3,1998-03-21,,Deportivo Cuenca,Panamá,2,0,,,,,,,RSSSF,rsssf:ecua98:55,,
-1998-0017,1998,Apertura,,3,1998-03-21,,Delfín,Aucas,0,0,5,6,,,,,RSSSF,rsssf:ecua98:56,,5-6 pen
-1998-0018,1998,Apertura,,3,1998-03-21,,Deportivo Quito,El Nacional,1,1,2,4,,,,,RSSSF,rsssf:ecua98:57,,"2-4 pen, May 13"
-1998-0019,1998,Apertura,,4,1998-03-28,,Aucas,Barcelona de Guayaquil,3,1,,,,,,,RSSSF,rsssf:ecua98:60,,
-1998-0020,1998,Apertura,,4,1998-03-28,,El Nacional,Emelec,3,1,,,,,,,RSSSF,rsssf:ecua98:61,,
-1998-0021,1998,Apertura,,4,1998-03-28,,LDU de Quito,Deportivo Cuenca,0,1,,,,,,,RSSSF,rsssf:ecua98:62,,
-1998-0022,1998,Apertura,,4,1998-03-28,,Técnico Universitario,Deportivo Quito,3,5,,,,,,,RSSSF,rsssf:ecua98:63,,May 26
-1998-0023,1998,Apertura,,4,1998-03-28,,Panamá,Espoli,1,3,,,,,,,RSSSF,rsssf:ecua98:64,,
-1998-0024,1998,Apertura,,4,1998-03-28,,Olmedo,Delfín,0,0,5,4,,,,,RSSSF,rsssf:ecua98:65,,5-4 pen
+1998-0013,1998,Apertura,,3,,,Espoli,LDU de Quito,3,4,,,,,,,RSSSF,rsssf:ecua98:52,,data entre 21/03/1998 e 23/03/1998 (a página dá só o intervalo)
+1998-0014,1998,Apertura,,3,,,Emelec,Técnico Universitario,3,0,,,,,,,RSSSF,rsssf:ecua98:53,,data entre 21/03/1998 e 23/03/1998 (a página dá só o intervalo)
+1998-0015,1998,Apertura,,3,,,Barcelona de Guayaquil,Olmedo,1,1,4,3,,,,,RSSSF,rsssf:ecua98:54,,4-3 pen; data entre 21/03/1998 e 23/03/1998 (a página dá só o intervalo)
+1998-0016,1998,Apertura,,3,,,Deportivo Cuenca,Panamá,2,0,,,,,,,RSSSF,rsssf:ecua98:55,,data entre 21/03/1998 e 23/03/1998 (a página dá só o intervalo)
+1998-0017,1998,Apertura,,3,,,Delfín,Aucas,0,0,5,6,,,,,RSSSF,rsssf:ecua98:56,,5-6 pen; data entre 21/03/1998 e 23/03/1998 (a página dá só o intervalo)
+1998-0018,1998,Apertura,,3,,,Deportivo Quito,El Nacional,1,1,2,4,,,,,RSSSF,rsssf:ecua98:57,,"2-4 pen, May 13; data entre 21/03/1998 e 23/03/1998 (a página dá só o intervalo)"
+1998-0019,1998,Apertura,,4,,,Aucas,Barcelona de Guayaquil,3,1,,,,,,,RSSSF,rsssf:ecua98:60,,data entre 28/03/1998 e 30/03/1998 (a página dá só o intervalo)
+1998-0020,1998,Apertura,,4,,,El Nacional,Emelec,3,1,,,,,,,RSSSF,rsssf:ecua98:61,,data entre 28/03/1998 e 30/03/1998 (a página dá só o intervalo)
+1998-0021,1998,Apertura,,4,,,LDU de Quito,Deportivo Cuenca,0,1,,,,,,,RSSSF,rsssf:ecua98:62,,data entre 28/03/1998 e 30/03/1998 (a página dá só o intervalo)
+1998-0022,1998,Apertura,,4,,,Técnico Universitario,Deportivo Quito,3,5,,,,,,,RSSSF,rsssf:ecua98:63,,May 26; data entre 28/03/1998 e 30/03/1998 (a página dá só o intervalo)
+1998-0023,1998,Apertura,,4,,,Panamá,Espoli,1,3,,,,,,,RSSSF,rsssf:ecua98:64,,data entre 28/03/1998 e 30/03/1998 (a página dá só o intervalo)
+1998-0024,1998,Apertura,,4,,,Olmedo,Delfín,0,0,5,4,,,,,RSSSF,rsssf:ecua98:65,,5-4 pen; data entre 28/03/1998 e 30/03/1998 (a página dá só o intervalo)
 1998-0025,1998,Apertura,,5,1998-04-05,,Espoli,Aucas,1,0,,,,,,,RSSSF,rsssf:ecua98:68,,
 1998-0026,1998,Apertura,,5,1998-04-05,,Deportivo Quito,Olmedo,3,2,,,,,,,RSSSF,rsssf:ecua98:69,,
 1998-0027,1998,Apertura,,5,1998-04-05,,Emelec,LDU de Quito,4,1,,,,,,,RSSSF,rsssf:ecua98:70,,
@@ -7394,24 +7394,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0058,1998,Apertura,,10,1998-04-26,,Panamá,Técnico Universitario,2,2,3,4,,,,,RSSSF,rsssf:ecua98:111,,3-4 pen
 1998-0059,1998,Apertura,,10,1998-04-26,,Delfín,Emelec,2,2,5,4,,,,,RSSSF,rsssf:ecua98:112,,5-4 pen
 1998-0060,1998,Apertura,,10,1998-04-26,,Olmedo,Aucas,1,1,3,4,,,,,RSSSF,rsssf:ecua98:113,,3-4 pen
-1998-0061,1998,Apertura,,11,1998-05-02,,Emelec,Deportivo Quito,2,2,6,5,,,,,RSSSF,rsssf:ecua98:116,,6-5 pen
-1998-0062,1998,Apertura,,11,1998-05-02,,Deportivo Cuenca,Espoli,2,1,,,,,,,RSSSF,rsssf:ecua98:117,,
-1998-0063,1998,Apertura,,11,1998-05-02,,Técnico Universitario,Aucas,1,2,,,,,,,RSSSF,rsssf:ecua98:118,,
-1998-0064,1998,Apertura,,11,1998-05-02,,El Nacional,Olmedo,0,1,,,,,,,RSSSF,rsssf:ecua98:119,,
-1998-0065,1998,Apertura,,11,1998-05-02,,LDU de Quito,Panamá,3,0,,,,,,,RSSSF,rsssf:ecua98:120,,
-1998-0066,1998,Apertura,,11,1998-05-02,,Barcelona de Guayaquil,Delfín,4,1,,,,,,,RSSSF,rsssf:ecua98:121,,
+1998-0061,1998,Apertura,,11,,,Emelec,Deportivo Quito,2,2,6,5,,,,,RSSSF,rsssf:ecua98:116,,6-5 pen; data entre 02/05/1998 e 04/05/1998 (a página dá só o intervalo)
+1998-0062,1998,Apertura,,11,,,Deportivo Cuenca,Espoli,2,1,,,,,,,RSSSF,rsssf:ecua98:117,,data entre 02/05/1998 e 04/05/1998 (a página dá só o intervalo)
+1998-0063,1998,Apertura,,11,,,Técnico Universitario,Aucas,1,2,,,,,,,RSSSF,rsssf:ecua98:118,,data entre 02/05/1998 e 04/05/1998 (a página dá só o intervalo)
+1998-0064,1998,Apertura,,11,,,El Nacional,Olmedo,0,1,,,,,,,RSSSF,rsssf:ecua98:119,,data entre 02/05/1998 e 04/05/1998 (a página dá só o intervalo)
+1998-0065,1998,Apertura,,11,,,LDU de Quito,Panamá,3,0,,,,,,,RSSSF,rsssf:ecua98:120,,data entre 02/05/1998 e 04/05/1998 (a página dá só o intervalo)
+1998-0066,1998,Apertura,,11,,,Barcelona de Guayaquil,Delfín,4,1,,,,,,,RSSSF,rsssf:ecua98:121,,data entre 02/05/1998 e 04/05/1998 (a página dá só o intervalo)
 1998-0067,1998,Apertura,,12,1998-05-09,,Deportivo Quito,Emelec,2,2,4,3,,,,,RSSSF,rsssf:ecua98:124,,4-3 pen
 1998-0068,1998,Apertura,,12,1998-05-09,,Espoli,Deportivo Cuenca,1,0,,,,,,,RSSSF,rsssf:ecua98:125,,
 1998-0069,1998,Apertura,,12,1998-05-09,,Aucas,Técnico Universitario,3,0,,,,,,,RSSSF,rsssf:ecua98:126,,
 1998-0070,1998,Apertura,,12,1998-05-09,,Olmedo,El Nacional,0,0,4,3,,,,,RSSSF,rsssf:ecua98:127,,4-3 pen
 1998-0071,1998,Apertura,,12,1998-05-09,,Panamá,LDU de Quito,0,1,,,,,,,RSSSF,rsssf:ecua98:128,,
 1998-0072,1998,Apertura,,12,1998-05-09,,Delfín,Barcelona de Guayaquil,1,2,,,,,,,RSSSF,rsssf:ecua98:129,,abandoned due to pitch invasion at 1-2 in 81';
-1998-0073,1998,Apertura,,13,1998-05-15,,LDU de Quito,El Nacional,1,0,,,,,,,RSSSF,rsssf:ecua98:132,,
-1998-0074,1998,Apertura,,13,1998-05-15,,Deportivo Cuenca,Deportivo Quito,0,0,4,5,,,,,RSSSF,rsssf:ecua98:133,,4-5 pen
-1998-0075,1998,Apertura,,13,1998-05-15,,Espoli,Barcelona de Guayaquil,2,1,,,,,,,RSSSF,rsssf:ecua98:134,,
-1998-0076,1998,Apertura,,13,1998-05-15,,Técnico Universitario,Panamá,3,1,,,,,,,RSSSF,rsssf:ecua98:135,,
-1998-0077,1998,Apertura,,13,1998-05-15,,Emelec,Delfín,1,0,,,,,,,RSSSF,rsssf:ecua98:136,,
-1998-0078,1998,Apertura,,13,1998-05-15,,Aucas,Olmedo,1,0,,,,,,,RSSSF,rsssf:ecua98:137,,
+1998-0073,1998,Apertura,,13,,,LDU de Quito,El Nacional,1,0,,,,,,,RSSSF,rsssf:ecua98:132,,data entre 15/05/1998 e 17/05/1998 (a página dá só o intervalo)
+1998-0074,1998,Apertura,,13,,,Deportivo Cuenca,Deportivo Quito,0,0,4,5,,,,,RSSSF,rsssf:ecua98:133,,4-5 pen; data entre 15/05/1998 e 17/05/1998 (a página dá só o intervalo)
+1998-0075,1998,Apertura,,13,,,Espoli,Barcelona de Guayaquil,2,1,,,,,,,RSSSF,rsssf:ecua98:134,,data entre 15/05/1998 e 17/05/1998 (a página dá só o intervalo)
+1998-0076,1998,Apertura,,13,,,Técnico Universitario,Panamá,3,1,,,,,,,RSSSF,rsssf:ecua98:135,,data entre 15/05/1998 e 17/05/1998 (a página dá só o intervalo)
+1998-0077,1998,Apertura,,13,,,Emelec,Delfín,1,0,,,,,,,RSSSF,rsssf:ecua98:136,,data entre 15/05/1998 e 17/05/1998 (a página dá só o intervalo)
+1998-0078,1998,Apertura,,13,,,Aucas,Olmedo,1,0,,,,,,,RSSSF,rsssf:ecua98:137,,data entre 15/05/1998 e 17/05/1998 (a página dá só o intervalo)
 1998-0079,1998,Apertura,,14,1998-05-20,,Delfín,Espoli,3,0,,,,,,,RSSSF,rsssf:ecua98:140,,in Guayaquil
 1998-0080,1998,Apertura,,14,1998-05-20,,Olmedo,LDU de Quito,1,1,2,3,,,,,RSSSF,rsssf:ecua98:141,,2-3 pen
 1998-0081,1998,Apertura,,14,1998-05-20,,Deportivo Quito,Aucas,3,2,,,,,,,RSSSF,rsssf:ecua98:142,,

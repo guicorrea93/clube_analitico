@@ -37,8 +37,17 @@ CLUBES_2: dict[str, tuple[str, str]] = {
     "UT Cotopaxi": ("Latacunga", "Cotopaxi"), "Grecia de Chone": ("Chone", "Manabí"), "Atlético Audaz": ("Machala", "El Oro"),
     "Ferroviarios de Durán": ("Durán", "Guayas"), "Rocafuerte FC": ("Guayaquil", "Guayas"), "Valle del Chota": ("Ibarra", "Imbabura"),
     "Liga Deportiva Estudiantil": ("Guayaquil", "Guayas"), "Tungurahua SC": ("Ambato", "Tungurahua"),
-    "UT Equinoccial": ("Quito", "Pichincha"), "El Globo (Equador)": SEM, "Abdón Calderón (Equador)": SEM,
-    "Estudiantes del Guayas": ("", "Guayas"), "Palestino (Equador)": SEM,
+    "UT Equinoccial": ("Quito", "Pichincha"),
+    # ECU2-006 (parecer de 23/12/2026, parte 3b): província pela bandeira e pela vaga da associação provincial nas páginas da
+    # Segunda Categoría da Wikipédia em espanhol (data/coleta/ecu-2/wikipedia/): El Globo e Abdón Calderón de Tungurahua
+    # (es_1987-seg:1006 e :95; es_1984-seg:838), San Pedro de Pichincha (es_1987-seg:1004 e :91), Palestino de Riobamba
+    # (artigo "Palestino Fútbol Club (Riobamba)", campeão da Segunda Categoría de Chimborazo, es_1971:972); El Globo em
+    # Ambato ("El Globo [Ambato]" na tabela de 2003 da RSSSF, ecua03; o mesmo artigo "Club Social y Deportivo El Globo" em
+    # 1987 e em 2024, es_2024 da ecu-3:430). A cidade do Abdón Calderón, do San Pedro e do Estudiantes del Guayas fica vazia
+    # (nenhuma fonte baixada diz; o San Pedro de 2003 da ecu-3 é de Cayambe, mas sem prova de que é o mesmo clube)
+    "El Globo (Equador)": ("Ambato", "Tungurahua"), "Abdón Calderón (Equador)": ("", "Tungurahua"),
+    "San Pedro (Equador)": ("", "Pichincha"),
+    "Estudiantes del Guayas": ("", "Guayas"), "Palestino (Equador)": ("Riobamba", "Chimborazo"),
     # 2026 (ECU2-007): duas vagas compradas, clubes novos pela regra do plano 2.2. O Atlético FC ("Atlético Rojiblanco") comprou
     # o Atlético Vinotinto e foi para Guayaquil; a Sociedad Deportivo Santo Domingo comprou o Vargas Torres (de Esmeraldas)
     "Atlético Rojiblanco": ("Guayaquil", "Guayas"),

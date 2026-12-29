@@ -2937,3 +2937,131 @@ ven-1.
 8. **Próximo:** parte 3, os médios e baixos que restam, mais ven-2, bol-2 e uru-3 e os pequenos da RC6 (RC5-028, RC5-134
    a RC5-137, PAR2-020, BOL1-010, ECU2-006), com os consertos do código comum do item 6. Depois a parte 4 (reconferência:
    CO-015 de 2018, RC5-149, RC5-152, ARG3-020, QU-005, ARG2-012).
+
+## Perguntas ao Guilherme sobre vice (regra da revisão de 25/12: campeão, vice e títulos só com ok antes) — 25/12/2026
+
+As partes 1 e 2 (8c115538, e9465198) mudaram vices. Quase todos seguem a sugestão escrita pela revisão (CHI2-002, CHI2-020,
+CHI3-003, CHI3-004, PER2-001, PER2-006, PER2-008, PER2-021, COL3-005) ou uma decisão (D-198, D-199, D-200, D-202, D-204,
+D-205, D-206, D-207, D-209, D-29 no BOL3-002). Dois não tinham nenhuma das duas e foram perguntados ao Guilherme em 25/12:
+
+1. **uru-2 1998:** vice Frontera Rivera (ganhou a liguilla da 2ª vaga de acesso, "Promoted", RSSSF uru98) ou Progreso (2º da
+   fase regular, com 50 pontos; último na liguilla, com 0)? **Resposta (25/12): Frontera Rivera** (como está no pacote desde
+   a parte 1b).
+2. **uru-3 2026:** vice Deportivo Colonia (2º do Torneo Final hoje, com 34 pontos e 17 jogos; a última rodada ainda não saiu;
+   a Wikipédia es indica o Bella Italia, com 32 e 16 jogos), Deutscher FK (o de antes) ou vazio com nota até a última rodada
+   (sugestão da revisão, URU3-005)? **Resposta (25/12): vazio com nota até a última rodada** (vai na parte 3).
+
+## Perguntas ao Guilherme da parte 3 (campeão, vice e identidade) — 25-26/12/2026
+
+Pela regra da revisão de 25/12, as mudanças de campeão ou vice da parte 3 foram perguntadas antes. Respostas (todas a
+recomendação):
+
+1. **uru-3, 6 vices pelos altos URU3-001 a URU3-004** (RSSSF e Wikipédia es iguais): 1999 Uruguay Montevideo (perdeu a
+   Promotion Final 0-0, 1-1, 0-1; uru3-99:272-307; era Huracán de Paso de la Arena), 2010/11 Colón (perdeu a final 4-1,
+   uru2011:1830-1851; era Platense), 2020 Colón (finalista, uru2020:1964-1975; era Basáñez), 2023 Cooper (2º da Tabla Anual,
+   promovido, uru2023:2583-2602; era Basáñez), 2025 Huracán de Paso de la Arena (2º da Tabla Anual, "Promoted",
+   uru2025:2501-2508; era Durazno), 1994 Juventud de Las Piedras (2º da Liguilla Final, uru94:535-542; era Villa Teresa).
+   **Resposta: trocar os 6.**
+2. **uru-3 2011/12 (URU3-009):** classificação pela Table Anual (uru2012:1315-1331), Canadian vice (era sem classificação).
+   **Resposta: sim.**
+3. **uru-3 1913-1993 (URU3-015):** 20 vices só da Wikipédia es, com a nota "só a Wikipédia es", como na uru-2.
+   **Resposta: pôr com a nota.**
+4. **uru-3 D-146 (1913, Defensor) e D-145 (1932-1935):** a decisão de 16/12 vale como o ok da regra de 25/12?
+   **Resposta: vale.**
+5. **ven-1 e ven-2 (VEN2-008):** o Falcón FC de Coro (campeão da ven-2 em 1979 e 1980; na pergunta saiu "ven-1" por engano) e o Falcon FC de Barra dos Coqueiros
+   (Brasil) ficam com o mesmo nome no painel (D-35). **Resposta: renomear para "Falcón FC (Venezuela)"** (mesmo clube; muda o
+   texto do campeão de 1979 e 1980 da ven-2;
+   na ven-1 ele só aparece em 1981, sem título).
+6. **chi-3:** o "Deportes Los Andes" de 1993-1997 é o Trasandino ("Deportes Los Andes cambió su nombre a Trasandino de Los
+   Andes", es_1998)? **Resposta: juntar no Trasandino** (não muda título).
+
+## Recado — parecer de 23/12, parte 3: os altos que faltavam, D-228, médios e baixos — 26/12/2026
+
+1. **O que foi feito** (ordem do Guilherme e recado da revisão de 25/12: primeiro os altos que impedem de subir ao site,
+   depois os médios e baixos; campeão, vice e títulos só com ok antes, perguntas e respostas registradas acima, nas duas
+   seções "Perguntas ao Guilherme" de 25 e 26/12).
+   - **Código comum (parte 3a):** D-228 (jogo com intervalo de datas fica sem data, com "data entre ... (a página dá só o
+     intervalo)"; 2.694 jogos nas ligas, copas e Wikipédia; a ida e volta numa linha com o colchete acima, "[May 20-27]",
+     são duas datas e não um intervalo: a ida no 1º dia e a volta no último); CHISC-002 (local da RSSSF nas colunas
+     estádio e cidade, inclusive estádio com número, "15 de Abril"); autores de 2ª fonte e artilheiro dado pelas fontes nas
+     copas (`EdicaoCopa.autores_fonte`, `Copa.artilheiros_fontes`), nota de pênaltis (BOLPO-001), correção de data e nota
+     sem trocar a linha (`EdicaoCopa.corrige`) — os contornos das ligas saíram e os pacotes ficaram iguais; CHI2-024 (data
+     no cabeçalho com texto); `ordem_final.ordem_rebaixamento` (grupo do rebaixamento pela tabela dele); o nome da página
+     no `nomes_fonte` do PELO_LINK; título "<x> Playoff(s)" zera rodada e data herdadas.
+   - **Altos (impediam de subir ao site):**
+     - ven-2: VEN2-001 (2024 pela fase regular inteira, igual à tabela oficial da Liga FUTVE), VEN2-003 (2025, fase final
+       pela Liga FUTVE: 14 jogos), VEN2-005 (2016 com os 24 clubes da Tabla acumulada e os 4 rebaixados). Em parte: VEN2-002
+       (2026: tabelas oficiais, +31 jogos do Soccerway, o Centro-Occidental fecha 9 de 9; no Centro-Oriental faltam 4 jogos
+       do CS Marítimo sem mando nem data em fonte nenhuma).
+     - uru-3: URU3-001 (1999), URU3-002 (2010/11 e 2020), URU3-003 (2023, 2024 e 2025 pela Tabla Anual), URU3-004 (1994),
+       URU3-005 (2026 sem vice, com nota, até a última rodada), com os vices perguntados e aprovados pelo Guilherme.
+     - chi-3: CHI3-006, o que faltava (o "Arturo Prat" de 1995-1998 é o de Hualañé; rebaixados de 1998 marcados).
+   - **Médios e baixos, por país:**
+     - Uruguai: URU3-006 a URU3-010, URU3-012 a URU3-019 (URU3-009 2011/12 pela Table Anual; URU3-015, 20 vices de 1913-1993
+       só pela Wikipédia es, com nota; URU3-017, a edição "2007/08" vira "2007"); D-145 e D-146 aplicadas (1913 Defensor
+       Sporting; 1932-1935 pela Divisional Intermedia). Em parte: URU3-011 (o -3 do Platense em 2020 não fecha com a tabela).
+     - Argentina: `ordem_rebaixamento` em arg-1 1976 e 1979 Metropolitano e arg-2 1948, 1970 e 1976 2º; arg-copa, 71 jogos
+       com estádio e cidade.
+     - Venezuela: VEN2-006, VEN2-007 (Deportivo Miranda = Deportivo Italia), VEN2-008 (Falcón FC (Venezuela), ok do
+       Guilherme), VEN2-009 (1), VEN2-010, VEN2-012 a VEN2-019, VEN2-021, VEN2-022.
+     - Equador: RC5-134 (7 jogos de 1969 sem data), ECU2-006 em parte (4 províncias), ecu-1 1971 pela ordem da tabela.
+     - Chile: CHI3-005 (1997 e 1998 com a classificação completa e a final de 1998), CHI3-011 (1994-1996), CHI3-013,
+       CHI3-018, CHI2-016 (2023-2024), CHI2-018 (9 artilheiros com 2 fontes), CHI2-023, CHI2-026, o "Sixth Place Playoff" de
+       2002 como desempate, CHICL-001, público e árbitro da chi-copa 2000 e público da chi-supercopa; Deportes Los Andes =
+       Trasandino (ok do Guilherme). Em parte: CHI2-017 (2024 corrigido; os 2 de 2023 não são erro), CHI2-025 (263 de 266
+       datas de 2014/15).
+     - Peru: PERCL-002 (168 de 168 gols da Copa de la Liga 2026 com autor, pela Wikipédia en), PERCL-003 (117 min, pelo El
+       Peruano), 16 dos 17 jogos "FALTA NA COLETA" da per-1 (1986, 1989, 1990; o de 1988 não é jogo, é a tabela de
+       confrontos) e mais 1990:226, que sumia calado; peru75:494 era repetição da linha 43 e saiu; PER3-008 (Cristal Tumbes,
+       um clube só); `ordem_rebaixamento` na per-1 (1930, 1980, 1982) e na per-2 (2024-2026).
+     - Colômbia: RC5-028 (a 2ª cópia da "Fecha 16" de 1995/96 saiu: 455 jogos, as tabelas de 18 jogos fecham), RC5-136
+       (repechaje de 2026 da col-2 como "Desempate do acesso"); col-2 2011 com as 232 datas pela coluna "Día" da Wikipédia
+       (dentro do intervalo da rodada, cada dia da semana cai num dia só).
+     - Paraguai: RC5-135 (3 de Noviembre de Asunción). PAR2-020: só explicação (falta 3ª fonte, D-13).
+     - Bolívia: BOL1-010 (nota do "subcampeón" em 1981 e 1984), BOL2-002, BOL2-008 (os 30 jogos do mata-mata de 2026 com mando
+       e data do Soccerway: 22 mandos trocados), BOL2-009, BOL2-012, BOL2-015 a BOL2-022 (D-130 a D-132 aplicadas: 31 de
+       Octubre de Oruro, Universidad Cruceña, Fancesa; 8 artilheiros com 2 fontes). Em parte: BOL2-003 (o +2 do Sport Boys
+       entrou; o Huayna Potosí 2023 não fecha), BOL2-010, BOL2-023.
+     - RC5-137 (bol-1, ven-1, arg-2, col-2, uru-2): os desempates saíram da campanha (115 linhas; a conta "classificação soma
+       Desempate" foi de 106 a 0); a ordem continua decidida pelo desempate; nenhum campeão ou vice mudou.
+   - **Não é erro (com a prova):**
+     - per-1 1996, Cienciano x Melgar e Sporting Cristal x La Loretana: não são jogos repetidos, é o returno com o mando
+       trocado (a matriz da Wikipédia es: match_MEL_CIE=1–1, match_LOR_CRI=0–2); o mando foi acertado.
+     - BOL2-011: o mando dos jogos de 2012/13, 2017, 2018 e 2022 é o mesmo na RSSSF (bol2013:914-929, bol2017:1488,
+       bol2018:1190, bol2022:1292).
+     - CHI2-017, os 2 jogos de 2023: a tabela da RSSSF chile2023 fecha com os placares da Wikipédia.
+     - chi-1, `ordem_rebaixamento` não adotado: em 1946 e 1951 a ordem é a da "Aggregate Final Table" da página; em 1957 o
+       rebaixado da página é o San Luis.
+     - PAR3-002 (desde a parte 2): as duas tabelas dão o Resistencia com a vitória de mesa (34 pontos).
+2. **Commit:** o deste recado (`Parecer da revisão de 23/12, América do Sul, parte 3: altos que faltavam, D-228, médios e
+   baixos`).
+3. **Teste de carga:** os pacotes mudados passam nos dois testes (o da América do Sul e o comum), rodados pelos agentes e
+   por mim numa amostra de 10 no fim (uru-3, ven-2, per-1, chi-3, bol-2, col-1, ecu-1, arg-copa, uru-2, chi-copa-liga). A
+   arg-1 segue com as 2 travas do teste comum (1937 e 1939, aceitas em 16/12).
+4. **Pedidos ao banco/painel (agente 1), depois da reconferência:** recarregar as 23 que estão no banco e mudaram:
+   `arg-1`, `arg-2`, `arg-3`, `arg-copa`, `bol-1`, `bol-2`, `chi-copa`, `col-1`, `col-2`, `ecu-1`, `ecu-2`, `par-1`,
+   `par-2`, `par-copa`, `per-1`, `per-2`, `uru-1`, `uru-2`, `uru-3`, `uru-copa`, `ven-1`, `ven-2` e `ven-copa` (a `chi-1`,
+   a `col-copa` e a `ecu-copa` não mudaram). Ids que mudam: uru-3 (2007/08 vira 2007), ven-2 (ordem das fases), per-1 (1975,
+   1986, 1989-1991), col-1 1995/96. Clubes: o Falcón FC (8531) fica com o nome novo, sem 2º cadastro; Deportivo Miranda vai
+   para o Deportivo Italia; na uru-3 saem Última Hora e Bolton Wanderers e entra o Montevideo Olimpia; Fancesa, Universidad
+   Cruceña e 31 de Octubre de Oruro na bol-1/bol-2. "lt"/"bt" (vitória com placar desconhecido) seguem gravados como W.O.:
+   separar pede um valor novo no esquema, no carregador e no painel.
+5. **Decisões:** as do Guilherme de 25 e 26/12 (seções acima). Fica como está, sem pergunta: arg-2 1963 vice Sarmiento
+   (quatro clubes com 42 pontos; o desempate só decidiu o acesso do Ferro; pelo saldo do desempate seria o Unión).
+6. **O que não deu:**
+   - VEN2-002: 4 jogos do CS Marítimo em 2026 sem fonte; VEN2-020 e EC-017 (3ª fonte); PER3-011 (3ª fonte); BOL3-006
+     (jogos de 2016 pela imprensa); CO-020 (os anos sem data na Wikipédia); CO-022 (234 linhas sem 2ª fonte); per-1 1988
+     (tabelas de confrontos do Regional); CHI2-025 (3 datas com o ano errado na página).
+   - Para o código comum (próxima rodada): `linha_tabela` perde o sinal dos pontos negativos e não lê tabela só com
+     pontos; `copa_rsssf` não grava o público das notas "[N, Árbitro]"; `rebaixados_sul` não lê a marca "+ Relegated";
+     `ordena_desempates` ficou copiada nas 5 ligas do RC5-137 (o lugar é o `ordem_final.py`); campo `locais` na Copa.
+7. **Onde a revisão deve olhar primeiro:**
+   - os 33 campeões e vices novos ou trocados da uru-3 (1913, 1915-1993, 1994, 1999, 2007, 2010/11, 2011/12, 2020, 2023,
+     2025, 2026);
+   - a D-228 (2.694 jogos sem data);
+   - os 22 mandos trocados da bol-2 2026 e as 232 datas da col-2 2011;
+   - a ven-2 2024-2026 (VEN2-001 a VEN2-003);
+   - a ordem nova da chi-3 em 1994-1998 e 2003.
+8. **Ligas prontas para a 1ª revisão:** nenhuma nova. Todas as competições da América do Sul já tiveram a 1ª revisão; a
+   `arg-copa-superliga` (D-195) é a parte de 2019 e 2020 que já estava na `arg-copa-liga`. **Próximo:** a parte 4
+   (reconferência: CO-015 de 2018, RC5-149, RC5-152, ARG3-020, QU-005, ARG2-012).

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 3607 (3565 com placar); **gols:** 11153; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 360; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 712 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 8c115538f.
+- **No banco:** ainda não; **último commit do pacote:** e9465198d.
 - **Observação da competição:** 3º nível equatoriano (Segunda Categoría) nos anos em que ele foi o 3º nível: 1971-1972, 1974-1982 e 1989 a 2026 (nos outros anos a Segunda foi o 2º nível e está na 2ª divisão). Uma edição por título da lista da RSSSF (2025 e 2026 pela Wikipédia). Só a etapa nacional (Zonales, Ascenso Nacional e fases finais), sem os campeonatos provinciais. Jogos de 2002-2026 (2011 só a final); os outros anos com o campeão e o vice.
 
 ## 2. Edições, fontes e regras
@@ -57,7 +57,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 4 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 0 | — | — | — | — | — | — | — | — |
-| 2000s | 10 | 688 | 97% | 0% | 94% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 688 | 92% | 0% | 92% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 1937 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 7 | 982 | 31% | 0% | 31% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -289,15 +289,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/ecu-3/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 7)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 4)
 
 - **ecua07 · 1329:** «Deportivo Cotopaxi» → «Deportivo Otavalo»: ECU3-008: erro de digitação da página; o adversário do Valle del Chota na 4ª rodada do Grupo B é o Deportivo Otavalo (pela rodada e pela tabela do grupo)
 - **ecua06 · 1475:** «LDU de Loja» → «LDU de Cuenca»: ECU3-009: erro de digitação da página; o adversário da UTP de Loja na 5ª rodada do Grupo 3D é a LDU de Cuenca (pela rodada e pela tabela do grupo; a LDU de Loja jogava a Serie B)
 - **ecua03 · 1198:** «Known results:» → «[dates?]»: ECU3-012: resultados sem data na página (não herdam a data de cima)
 - **ecua03 · 1229:** «Known results:» → «[dates?]»: ECU3-012: resultados sem data na página (não herdam a data de cima)
-- **ecua04 · 1342:** «Zonal Playoff» → «[dates?]»: ECU3-022: playoff de zona sem data na página
-- **ecua04 · 1372:** «Zonal Playoff» → «[dates?]»: ECU3-022: playoff de zona sem data na página
-- **ecua04 · 1427:** «Zonal Playoff» → «[dates?]»: ECU3-022: playoff de zona sem data na página
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 1)
 

@@ -100,7 +100,10 @@ def preparar(e: Edicao) -> dict:
         # (a volta das linhas de ida e volta tem texto "<página>:<linha>v")
         texto = linhas_pag(jg["j"].texto.split(":")[0])[int(jg["j"].texto.split(":")[1].rstrip("v"))].rstrip()
         # (abreviação com ponto no fim, "Rampla Jrs.", "Huracan B.", é jogo de verdade)
-        if texto.endswith(".") and not re.search(r"\]\s*\.$", texto) and re.search(r"[A-Za-zÀ-ÿ]{5}\.$", texto):
+        # URU3-001 (parte 3b, 25/12/2026): "Uruguay Mvdeo." é o nome abreviado do clube (1999), não o ponto final de uma nota:
+        # o filtro apagava 7 jogos de 1999, 2 deles da final
+        if texto.endswith(".") and not re.search(r"\]\s*\.$", texto) and re.search(r"[A-Za-zÀ-ÿ]{5}\.$", texto) and \
+                not re.search(r"\bMvdeo\.$", texto):
             jogos.remove(jg)
             pares[(jg["m"], jg["v"])] -= 1
             log.append(f"linha de nota que repete o jogo {jg['m']} x {jg['v']} ({jg['j'].texto}): fica de fora")

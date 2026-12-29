@@ -45,6 +45,9 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     "Worcester de Montevideo": MVD, "Washington de Montevideo": MVD, "Tiro Federal de Montevideo": MVD,
     "Maroñas de Montevideo": MVD, "Deportivo Juventud de Montevideo": MVD, "Última Hora de Montevideo": MVD,
     "Bolton Wanderers de Montevideo": MVD, "Universidad Mayor de Montevideo": MVD,
+    # D-145 A (parte 3b, 26/12/2026): campeão da Intermedia da Liga Amateur de 1933 (Wikipédia es, Tercera categoría); sem
+    # prova de que seja o Olimpia de Montevideo da uru-1 (que se fundiu no River Plate em 1932): cadastro à parte
+    "Montevideo Olimpia": MVD,
 }
 # (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano); a primeira que casa vale
 REGRAS_3: list[tuple[str, str, int, int]] = [
@@ -62,8 +65,10 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"uruguay montevideo", "Uruguay Montevideo", 0, _T),
     (r"san carlos", "San Carlos de Montevideo", 1930, 1950),
     (r"worcester", "Worcester de Montevideo", 0, 1940), (r"washington", "Washington de Montevideo", 0, 1940),
-    (r"tiro federal", "Tiro Federal de Montevideo", 0, 1940), (r"maronas", "Maroñas de Montevideo", 0, 1940),
-    (r"deportivo juventud", "Deportivo Juventud de Montevideo", 0, 1940),
+    (r"tiro federal", "Tiro Federal de Montevideo", 0, 1940), (r"maronas", "Maroñas de Montevideo", 0, 1941),
+    (r"deportivo juventud", "Deportivo Juventud de Montevideo", 0, 1943),
+    # vices da Wikipédia es de 1913-1993 (URU3-015, parte 3b): os nomes que as regras de cima não pegavam nesses anos
+    (r"sayago", "Sayago", 1913, 1919), (r"basanez", "Basáñez", 1920, 1929), (r"montevideo olimpia", "Montevideo Olimpia", 1930, 1940),
     (r"ultima hora", "Última Hora de Montevideo", 0, 1940), (r"bolton wanderers", "Bolton Wanderers de Montevideo", 0, 1940),
     (r"universidad mayor", "Universidad Mayor de Montevideo", 0, _T),
     (r"(ca )?alto peru", "Alto Perú", 0, _T),
@@ -78,6 +83,10 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"deutscher fk( montevideo)?", "Deutscher FK", 0, _T),
     (r"(sportivo )?bella italia", "Bella Italia", 0, _T),
     (r"canadian( keguay)?", "Canadian", 0, _T),
+    # URU3-018 (parte 3b, 25/12/2026): nas tabelas de 2006 e 2007 da RSSSF (uru3-06, uru3-08) "CSyD Huracán" sem o "Buceo" é
+    # o de Paso de la Arena ("[Paso de la Arena, Montevideo]" ao lado; o Huracán Buceo de 2006 está em "-.CSyD Huracán Buceo
+    # excluded" e não joga 2007)
+    (r"csyd huracan", "Huracán de Paso de la Arena", 2006, 2008),
     (r"csyd huracan( buceo)?", "Huracán Buceo", 0, _T),
     (r"(centro atletico )?lito", "Lito", 0, _T),
     (r"boston r", "Boston River", 0, _T),

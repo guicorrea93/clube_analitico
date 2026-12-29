@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 4884 (4868 com placar); **gols:** 12149; **gols com autor:** 1530 (13%); **cartões:** 0.
 - **Clubes:** 78; **artilheiros:** 8 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 30 edições; **tabelas publicadas guardadas para conferência:** 678 linhas.
-- **No banco:** sim; **último commit do pacote:** 8c115538f.
+- **No banco:** sim; **último commit do pacote:** e9465198d.
 - **Observação da competição:** 2ª divisão paraguaia de 1910 a 2026, com o torneio de cada época: Segunda División (1910-1917 e 1951-1963), División Intermedia (1918-1950), Primera División de Ascenso (1964-1996, a Primera B da RSSSF) e a División Intermedia de hoje (1997 em diante). Uma edição por título da lista da RSSSF. Jogos de 2000 a 2026 (2017 parcial; 2020 cancelado) e só as fases finais de 1994, 1998 e 1999; os outros anos com o campeão e o vice (e a tabela de 1981).
 
 ## 2. Edições, fontes e regras
@@ -65,8 +65,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 9 | 44% | 0% | 22% | 44% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 1135 | 93% | 0% | 98% | 1% | 0% | 0% | 51% | 0.0 |
-| 2010s | 10 | 2232 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 1135 | 92% | 0% | 98% | 1% | 0% | 0% | 51% | 0.0 |
+| 2010s | 10 | 2232 | 93% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1508 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
@@ -473,7 +473,7 @@ Registradas em `coleta/par-2/explicacoes.py`; cada uma também aparece no relat�
 - **2000 · wiki-es_2000:185:** tabela do grupo depois da 7ª rodada (só o 1º turno; a página não traz a do grupo inteiro), sem como conferir
 - **2000 · wiki-es_2000:301:** tabela do grupo depois da 7ª rodada (só o 1º turno; a página não traz a do grupo inteiro), sem como conferir
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 34)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 36)
 
 - **1910:** Campeão: Nacional (B), o time de reservas do Nacional; subiu o vice, Sol de América (RSSSF e Wikipédia).
 - **1913:** Campeão River Plate pela lista da RSSSF (e por a página histórica da RSSSF (parahist.html)); a lista da Wikipédia em espanhol diz que o torneio não foi disputado. Fica a RSSSF.
@@ -499,6 +499,7 @@ Registradas em `coleta/par-2/explicacoes.py`; cada uma também aparece no relat�
 - **2012:** Sport Colombia e River Plate: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol). O General Díaz 1-1 Paranaense da rodada 18 fica 0-0 pelo Soccerway (fecha a tabela). Rodada 28 com a data do Soccerway (29/09); o W.O. 3 de Febrero x Sportivo Iteño em 16/09 (rodada 26).
 - **2012:** Ficam os placares da Wikipédia (D-13) em que o Soccerway diverge e a tabela não decide: Sportivo Trinidense 1-0 General Caballero (Soccerway 3-0), Sport Colombia 1-2 2 de Mayo (1-1), Sport Colombia 4-1 River Plate (5-1), Sportivo Iteño 3-0 General Díaz (2-0, e 22/08 em vez de 11/08) (PAR2-020).
 - **2013:** Falta na página o River Plate x 12 de Octubre (as tabelas contam). Independiente CG e River Plate: um resultado diferente (1-0 para um lado ou para o outro) e Paranaense: 1 gol — a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol).
+- **2013:** Fica o placar da Wikipédia (D-13) do General Caballero 0-3 Sport Colombia (rodada 25, 21/09/2013), que o Soccerway dá 0-2: a tabela da Wikipédia (wiki-es_2013:264) fecha com o 0-3 nos dois clubes, mas é da mesma página; sem 3ª fonte (PAR2-020).
 - **2014:** Tacuary e General Caballero: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol). O San Lorenzo 2-3 Trinidense da rodada 18 fica 1-2 pelo Soccerway (fecha a tabela); a rodada 24 em 14/09 pelo Soccerway (a Wikipédia dá 14/08).
 - **2014:** Ficam os placares da Wikipédia (D-13) em que o Soccerway diverge e a tabela não decide: Olimpia de Itá 1-2 Cerro Porteño PF (Soccerway 2-1) e River Plate 1-2 Deportivo Caaguazú (2-1) (PAR2-020).
 - **2015:** Fernando de la Mora 0-4 Sport Colombia (rodada 29, Wikipédia) fica 2-0 pelo Soccerway: fecha as duas linhas da tabela da Wikipédia (PAR2-008). Ficam os placares da Wikipédia (D-13) em que o Soccerway diverge e a tabela não decide: Liberación 3-1 River Plate (Soccerway 3-0), Cristóbal Colón 3-1 3 de Febrero (2-1), Deportivo Caaguazú 3-0 Sportivo Carapeguá (2-0) (PAR2-020); e a data do 3 de Febrero x Resistencia (rodada 21: Wikipédia 15/08, Soccerway 17/09). A tabela conta os dois protestos do Fernando de la Mora (rodadas 19 e 20) pelo resultado de campo.
@@ -509,6 +510,7 @@ Registradas em `coleta/par-2/explicacoes.py`; cada uma também aparece no relat�
 - **2021:** Tacuary e Sportivo Iteño: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol).
 - **2023:** O Sol de América 1-0 Atyrá da rodada 23 fica 2-1 pelo Soccerway: fecha as duas linhas da tabela da Wikipédia (PAR2-010).
 - **2025:** Sportivo Carapeguá: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol).
+- **2025:** Fica a data da Wikipédia (23/06/2025, a mesma célula com rowspan do Sportivo Carapeguá x Guaraní, rodada 14) do Independiente de Campo Grande 1-2 Deportivo Capiatá, que o Transfermarkt dá em 25/06 (achado da revisão; sem 3ª fonte, D-13) (PAR2-020).
 
 ### Identidade dos clubes
 

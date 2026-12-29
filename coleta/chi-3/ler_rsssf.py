@@ -194,6 +194,32 @@ _HIFEN = re.compile(r"^\s*([^\d\s].*?)\s+-\s+(\S.*?)\s{2,}(\d{1,2})-(\d{1,2})\s*
 # chi-3 (2001, 2003...): ida e volta com os dois placares entre os clubes, "San Luis           2-1 1-4   Copiapo S.A."
 _DOIS = re.compile(r"^\s*([^\d\s].*?)\s{2,}(\d{1,2})-(\d{1,2})\s+(\d{1,2})-(\d{1,2})\s+([^\d\s\[].*?)(\s+\[.*)?\s*$")
 _SERIE = re.compile(r"^\s*(\S.*?)\s+-\s+(\S.*?)\s+\((\d{1,2})-(\d{1,2})\s+(\d{1,2})-(\d{1,2})(?:\s+(\d{1,2})-(\d{1,2})\s*pen\.?)?\)\s*$")
+# CHI3-005/006 (parte 3b, 25/12/2026): a mesma série sem os parênteses, "Barnechea - Deportes Colchagua   1-1  0-2" (final de
+# 1998, chile98:1057): a ida na casa do primeiro clube, a volta com o placar do lado dele (a Wikipédia es_1998 confirma:
+# Barnechea 1:1 Colchagua e Colchagua 2:0 Barnechea). Antes o _HIFEN lia só "0-2" e perdia a ida
+_SERIE2 = re.compile(r"^\s*([^\d\s].*?)\s+-\s+(\S.*?)\s{2,}(\d{1,2})-(\d{1,2})\s{2,}(\d{1,2})-(\d{1,2})\s*$")
+
+# CHI3-011 (parte 3b, 25/12/2026): fase e grupo das tabelas de 1994 a 1996 pela seção da página (o leitor comum dava
+# "Desempate da promoção" aos "Promotion play-off" da segunda fase, que são as liguillas do acesso, "Desempate do
+# rebaixamento" às liguillas do descenso e juntava tudo numa "Segunda fase" sem grupo). (página, linha da tabela) ->
+# (fase, grupo); "" = primeira fase
+_CN, _SC = "Centro-Norte", "Sul-Colchagua"
+TABELAS_FASE: dict[tuple[str, int], tuple[str, str]] = {
+    # chile94: "PLAY-OFF FOR PROMOTION/RELEGATION "CENTRAL NORTH"/"SOUTH COLCHAGUA"" e "FINAL PLAY-OFF FOR PROMOTION"
+    ("chile94", 808): ("Segunda fase", _CN), ("chile94", 820): ("Segunda fase", _SC),
+    ("chile94", 834): ("Grupo do rebaixamento", _CN), ("chile94", 842): ("Grupo do rebaixamento", _SC),
+    ("chile94", 850): ("Fase final", ""),
+    # chile95: "PROMOTION/RELEGATION PLAY-OFF ...", "FINAL PROMOTION PLAY-OFF" e "FINAL RELAGATION PLAY-OFF"
+    ("chile95", 464): ("Segunda fase", _CN), ("chile95", 473): ("Segunda fase", _SC),
+    ("chile95", 485): ("Grupo do rebaixamento", _CN), ("chile95", 493): ("Grupo do rebaixamento", _SC),
+    ("chile95", 506): ("Fase final", ""), ("chile95", 514): ("Liguilla final do rebaixamento", ""),
+    # chile96: as zonas da primeira fase, "PLAY-OFF PROMOTION NORTH/SOUTH", os "P.O. RELEGATION" e o "FINAL PLAY-OFF"
+    ("chile96", 1184): ("", "Norte"), ("chile96", 1200): ("", "Centro"), ("chile96", 1215): ("", "Sul"),
+    ("chile96", 1234): ("Segunda fase", "Norte"), ("chile96", 1244): ("Segunda fase", "Sul"),
+    ("chile96", 1255): ("Grupo do rebaixamento", "Norte"), ("chile96", 1263): ("Grupo do rebaixamento", "Centro"),
+    ("chile96", 1273): ("Grupo do rebaixamento", "Sul A"), ("chile96", 1279): ("Grupo do rebaixamento", "Sul B"),
+    ("chile96", 1286): ("Fase final", ""),
+}
 
 
 def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
@@ -204,6 +230,11 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
         trecho = [""] * ini + list(ls[ini:fim])   # mantém o número da linha da página
         voltas = {}
         for k in range(ini, fim):
+            if m := _SERIE2.match(trecho[k]):
+                a_, b_ = m.group(1).strip(), m.group(2).strip()
+                trecho[k] = f"{a_}  {m.group(3)}-{m.group(4)}  {b_}"
+                voltas[k] = (b_, a_, int(m.group(6)), int(m.group(5)), None)
+                continue
             if m := _HIFEN.match(trecho[k]):
                 trecho[k] = f"{m.group(1).strip()}  {m.group(3)}-{m.group(4)}  {m.group(2).strip()}"
                 continue
@@ -237,6 +268,8 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
                 x.grupo = gru[x.linha]
         for x in t:
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))
+            if (pagina, x.linha) in TABELAS_FASE:   # CHI3-011 (parte 3b)
+                x.fase, x.grupo = TABELAS_FASE[(pagina, x.linha)]
         jogos += j
         tabelas += t
     for pagina, ini, fim in e.tabelas:   # página que só tem as tabelas

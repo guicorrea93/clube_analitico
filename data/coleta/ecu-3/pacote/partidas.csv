@@ -42,22 +42,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0029,2003,Fase final,,5,2003-12-14,,LDU de Portoviejo,Imbabura,4,2,,,,,,,RSSSF,rsssf:ecua03:1291,,
 2003-0030,2003,Fase final,,6,2003-12-21,,Imbabura,Tungurahua SC,,,,,n/p,,,,RSSSF,rsssf:ecua03:1294,,
 2003-0031,2003,Fase final,,6,2003-12-21,,LDU de Loja,LDU de Portoviejo,1,0,,,,,,,RSSSF,rsssf:ecua03:1295,,
-2004-0001,2004,Primeira fase,Zona 1,1,2004-09-25,,Talleres de Santo Domingo,Imbabura,1,0,,,,,,,RSSSF,rsssf:ecua04:1306,,
-2004-0002,2004,Primeira fase,Zona 1,1,2004-09-25,,Ramón Barba Naranjo,América de Quito,1,1,,,,,,,RSSSF,rsssf:ecua04:1307,,
-2004-0003,2004,Primeira fase,Zona 1,1,2004-09-25,,Deportivo Otavalo,Deportivo Cotopaxi,1,1,,,,,,,RSSSF,rsssf:ecua04:1308,,
+2004-0001,2004,Primeira fase,Zona 1,1,,,Talleres de Santo Domingo,Imbabura,1,0,,,,,,,RSSSF,rsssf:ecua04:1306,,data entre 25/09/2004 e 26/09/2004 (a página dá só o intervalo)
+2004-0002,2004,Primeira fase,Zona 1,1,,,Ramón Barba Naranjo,América de Quito,1,1,,,,,,,RSSSF,rsssf:ecua04:1307,,data entre 25/09/2004 e 26/09/2004 (a página dá só o intervalo)
+2004-0003,2004,Primeira fase,Zona 1,1,,,Deportivo Otavalo,Deportivo Cotopaxi,1,1,,,,,,,RSSSF,rsssf:ecua04:1308,,data entre 25/09/2004 e 26/09/2004 (a página dá só o intervalo)
 2004-0004,2004,Primeira fase,Zona 1,6,2004-11-06,,Imbabura,Talleres de Santo Domingo,1,0,,,,,,,RSSSF,rsssf:ecua04:1311,,
-2004-0005,2004,Primeira fase,Zona 2A,1,2004-09-25,,San Felipe de Riobamba,Cumandá,5,0,,,,,,,RSSSF,rsssf:ecua04:1325,,
-2004-0006,2004,Primeira fase,Zona 2A,1,2004-09-25,,Pastaza Moto Club,Atlético Universitario (Riobamba),1,1,,,,,,,RSSSF,rsssf:ecua04:1326,,
-2004-0007,2004,Primeira fase,Zona 2B,1,2004-09-25,,Tungurahua SC,Río Chimbo,5,0,,,,,,,RSSSF,rsssf:ecua04:1337,,
-2004-0008,2004,Primeira fase,Zona 2B,1,2004-09-25,,Huracán (Bolívar),Deportivo Cevallos,0,3,,,,,,,RSSSF,rsssf:ecua04:1338,,
-2004-0009,2004,Primeira fase,Zona 3C,1,2004-09-25,,Emikos,Zamora Huayco,2,0,,,,,,,RSSSF,rsssf:ecua04:1355,,
-2004-0010,2004,Primeira fase,Zona 3C,1,2004-09-25,,UT Loja,Municipal Cañar,0,0,,,,,,,RSSSF,rsssf:ecua04:1356,,
-2004-0011,2004,Primeira fase,Zona 3D,1,2004-09-25,,Huaquillas,LDU de Cuenca,2,0,,,,,,,RSSSF,rsssf:ecua04:1367,,
-2004-0012,2004,Primeira fase,Zona 3D,1,2004-09-25,,Estudiantes de Cuenca,Santa Rosa FC (Equador),0,0,,,,,,,RSSSF,rsssf:ecua04:1368,,
-2004-0013,2004,Primeira fase,Zona 4E,1,2004-09-25,,Atlético Daule,Segundo Hoyos Jácome,4,0,,,,,,,RSSSF,rsssf:ecua04:1385,,
-2004-0014,2004,Primeira fase,Zona 4E,1,2004-09-25,,Panamá,Mocache,2,0,,,,,,,RSSSF,rsssf:ecua04:1386,,
-2004-0015,2004,Primeira fase,Zona 4E,2,2004-10-02,,Panamá,Atlético Daule,2,1,,,,,,,RSSSF,rsssf:ecua04:1389,,
-2004-0016,2004,Primeira fase,Zona 4E,2,2004-10-02,,Mocache,Segundo Hoyos Jácome,5,0,,,,,,,RSSSF,rsssf:ecua04:1390,,
+2004-0005,2004,Primeira fase,Zona 2A,1,,,San Felipe de Riobamba,Cumandá,5,0,,,,,,,RSSSF,rsssf:ecua04:1325,,data entre 25/09/2004 e 26/09/2004 (a página dá só o intervalo)
+2004-0006,2004,Primeira fase,Zona 2A,1,,,Pastaza Moto Club,Atlético Universitario (Riobamba),1,1,,,,,,,RSSSF,rsssf:ecua04:1326,,data entre 25/09/2004 e 26/09/2004 (a página dá só o intervalo)
+2004-0007,2004,Primeira fase,Zona 2B,1,,,Tungurahua SC,Río Chimbo,5,0,,,,,,,RSSSF,rsssf:ecua04:1337,,data entre 25/09/2004 e 26/09/2004 (a página dá só o intervalo)
+2004-0008,2004,Primeira fase,Zona 2B,1,,,Huracán (Bolívar),Deportivo Cevallos,0,3,,,,,,,RSSSF,rsssf:ecua04:1338,,data entre 25/09/2004 e 26/09/2004 (a página dá só o intervalo)
+2004-0009,2004,Primeira fase,Zona 3C,1,,,Emikos,Zamora Huayco,2,0,,,,,,,RSSSF,rsssf:ecua04:1355,,data entre 25/09/2004 e 26/09/2004 (a página dá só o intervalo)
+2004-0010,2004,Primeira fase,Zona 3C,1,,,UT Loja,Municipal Cañar,0,0,,,,,,,RSSSF,rsssf:ecua04:1356,,data entre 25/09/2004 e 26/09/2004 (a página dá só o intervalo)
+2004-0011,2004,Primeira fase,Zona 3D,1,,,Huaquillas,LDU de Cuenca,2,0,,,,,,,RSSSF,rsssf:ecua04:1367,,data entre 25/09/2004 e 26/09/2004 (a página dá só o intervalo)
+2004-0012,2004,Primeira fase,Zona 3D,1,,,Estudiantes de Cuenca,Santa Rosa FC (Equador),0,0,,,,,,,RSSSF,rsssf:ecua04:1368,,data entre 25/09/2004 e 26/09/2004 (a página dá só o intervalo)
+2004-0013,2004,Primeira fase,Zona 4E,1,,,Atlético Daule,Segundo Hoyos Jácome,4,0,,,,,,,RSSSF,rsssf:ecua04:1385,,data entre 25/09/2004 e 26/09/2004 (a página dá só o intervalo)
+2004-0014,2004,Primeira fase,Zona 4E,1,,,Panamá,Mocache,2,0,,,,,,,RSSSF,rsssf:ecua04:1386,,data entre 25/09/2004 e 26/09/2004 (a página dá só o intervalo)
+2004-0015,2004,Primeira fase,Zona 4E,2,,,Panamá,Atlético Daule,2,1,,,,,,,RSSSF,rsssf:ecua04:1389,,data entre 02/10/2004 e 03/10/2004 (a página dá só o intervalo)
+2004-0016,2004,Primeira fase,Zona 4E,2,,,Mocache,Segundo Hoyos Jácome,5,0,,,,,,,RSSSF,rsssf:ecua04:1390,,data entre 02/10/2004 e 03/10/2004 (a página dá só o intervalo)
 2004-0017,2004,Primeira fase,Zona 4E,3,2004-10-09,,Atlético Daule,Mocache,3,1,,,,,,,RSSSF,rsssf:ecua04:1393,,
 2004-0018,2004,Primeira fase,Zona 4E,3,2004-10-09,,Segundo Hoyos Jácome,Panamá,1,1,,,,,,,RSSSF,rsssf:ecua04:1394,,
 2004-0019,2004,Primeira fase,Zona 4E,4,2004-10-23,,Atlético Daule,Panamá,1,1,,,,,,,RSSSF,rsssf:ecua04:1397,,
@@ -66,11 +66,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0022,2004,Primeira fase,Zona 4E,5,2004-10-31,,Mocache,Atlético Daule,1,0,,,,,,,RSSSF,rsssf:ecua04:1404,,
 2004-0023,2004,Primeira fase,Zona 4E,6,2004-11-06,,Mocache,Panamá,1,2,,,,,,,RSSSF,rsssf:ecua04:1407,,
 2004-0024,2004,Primeira fase,Zona 4E,6,2004-11-06,,Segundo Hoyos Jácome,Atlético Daule,,,,,n/p,,,,RSSSF,rsssf:ecua04:1408,,
-2004-0025,2004,Primeira fase,Zona 4F,1,2004-09-25,,Esmeraldas Petrolero,River Plate de Manta,1,0,,,,,,,RSSSF,rsssf:ecua04:1422,,
-2004-0026,2004,Primeira fase,Zona 4F,1,2004-09-25,,Ciudad de Pedernales,Huracán de Esmeraldas,1,1,,,,,,,RSSSF,rsssf:ecua04:1423,,
-2004-0027,2004,Quartas de final,Zona 2,1,,,Atlético Universitario (Riobamba),Tungurahua SC,,,,,wo,,,,RSSSF,rsssf:ecua04:1343,,"vitória do Tungurahua SC com placar desconhecido (""lt""/""bt"" na RSSSF; sem placar no pacote)"
-2004-0028,2004,Quartas de final,Zona 3,1,,,Municipal Cañar,Huaquillas,,,,,wo,,,,RSSSF,rsssf:ecua04:1373,,"vitória do Huaquillas com placar desconhecido (""lt""/""bt"" na RSSSF; sem placar no pacote)"
-2004-0029,2004,Quartas de final,Zona 4,1,,,Panamá,Esmeraldas Petrolero,,,,,wo,,,,RSSSF,rsssf:ecua04:1428,,"vitória do Esmeraldas Petrolero com placar desconhecido (""lt""/""bt"" na RSSSF; sem placar no pacote)"
+2004-0025,2004,Primeira fase,Zona 4F,1,,,Esmeraldas Petrolero,River Plate de Manta,1,0,,,,,,,RSSSF,rsssf:ecua04:1422,,data entre 25/09/2004 e 26/09/2004 (a página dá só o intervalo)
+2004-0026,2004,Primeira fase,Zona 4F,1,,,Ciudad de Pedernales,Huracán de Esmeraldas,1,1,,,,,,,RSSSF,rsssf:ecua04:1423,,data entre 25/09/2004 e 26/09/2004 (a página dá só o intervalo)
+2004-0027,2004,Quartas de final,Zona 2,,,,Atlético Universitario (Riobamba),Tungurahua SC,,,,,wo,,,,RSSSF,rsssf:ecua04:1343,,"vitória do Tungurahua SC com placar desconhecido (""lt""/""bt"" na RSSSF; sem placar no pacote)"
+2004-0028,2004,Quartas de final,Zona 3,,,,Municipal Cañar,Huaquillas,,,,,wo,,,,RSSSF,rsssf:ecua04:1373,,"vitória do Huaquillas com placar desconhecido (""lt""/""bt"" na RSSSF; sem placar no pacote)"
+2004-0029,2004,Quartas de final,Zona 4,,,,Panamá,Esmeraldas Petrolero,,,,,wo,,,,RSSSF,rsssf:ecua04:1428,,"vitória do Esmeraldas Petrolero com placar desconhecido (""lt""/""bt"" na RSSSF; sem placar no pacote)"
 2004-0030,2004,Fase final,,1,2004-12-03,,Huaquillas,Esmeraldas Petrolero,1,0,,,,,,,RSSSF,rsssf:ecua04:1434,,
 2004-0031,2004,Fase final,,1,2004-12-03,,Tungurahua SC,Imbabura,1,0,,,,,,,RSSSF,rsssf:ecua04:1435,,
 2004-0032,2004,Fase final,,2,2004-12-08,,Esmeraldas Petrolero,Tungurahua SC,0,1,,,,,,,RSSSF,rsssf:ecua04:1438,,
@@ -89,9 +89,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0004,2005,Primeira fase,Zona 1,2,2005-10-01,,Flamengo de Latacunga,Ibarra FC,1,4,,,,,,,RSSSF,rsssf:ecua05:1439,,
 2005-0005,2005,Primeira fase,Zona 1,2,2005-10-01,,Colegio LDU de Quito,Deportivo Cotopaxi,0,1,,,,,,,RSSSF,rsssf:ecua05:1440,,
 2005-0006,2005,Primeira fase,Zona 1,2,2005-10-01,,América de Quito,Imbabura,1,4,,,,,,,RSSSF,rsssf:ecua05:1441,,
-2005-0007,2005,Primeira fase,Zona 1,3,2005-10-08,,Imbabura,Colegio LDU de Quito,0,0,,,,,,,RSSSF,rsssf:ecua05:1444,,
-2005-0008,2005,Primeira fase,Zona 1,3,2005-10-08,,América de Quito,Flamengo de Latacunga,0,1,,,,,,,RSSSF,rsssf:ecua05:1445,,
-2005-0009,2005,Primeira fase,Zona 1,3,2005-10-08,,Deportivo Cotopaxi,Ibarra FC,0,1,,,,,,,RSSSF,rsssf:ecua05:1446,,
+2005-0007,2005,Primeira fase,Zona 1,3,,,Imbabura,Colegio LDU de Quito,0,0,,,,,,,RSSSF,rsssf:ecua05:1444,,data entre 08/10/2005 e 09/10/2005 (a página dá só o intervalo)
+2005-0008,2005,Primeira fase,Zona 1,3,,,América de Quito,Flamengo de Latacunga,0,1,,,,,,,RSSSF,rsssf:ecua05:1445,,data entre 08/10/2005 e 09/10/2005 (a página dá só o intervalo)
+2005-0009,2005,Primeira fase,Zona 1,3,,,Deportivo Cotopaxi,Ibarra FC,0,1,,,,,,,RSSSF,rsssf:ecua05:1446,,data entre 08/10/2005 e 09/10/2005 (a página dá só o intervalo)
 2005-0010,2005,Primeira fase,Zona 1,4,2005-10-12,,Flamengo de Latacunga,Deportivo Cotopaxi,1,2,,,,,,,RSSSF,rsssf:ecua05:1449,,
 2005-0011,2005,Primeira fase,Zona 1,4,2005-10-12,,Colegio LDU de Quito,América de Quito,1,1,,,,,,,RSSSF,rsssf:ecua05:1450,,
 2005-0012,2005,Primeira fase,Zona 1,4,2005-10-12,,Ibarra FC,Imbabura,1,4,,,,,,,RSSSF,rsssf:ecua05:1451,,
@@ -165,8 +165,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0080,2005,Primeira fase,Zona 4E,1,2005-09-24,,Grecia de Chone,Atlético Guayaquil,0,1,,,,,,,RSSSF,rsssf:ecua05:1688,,
 2005-0081,2005,Primeira fase,Zona 4E,2,2005-10-01,,Fedeguayas,Grecia de Chone,4,2,,,,,,,RSSSF,rsssf:ecua05:1691,,
 2005-0082,2005,Primeira fase,Zona 4E,2,2005-10-01,,Politécnico de Manabí,Atlético Guayaquil,1,0,,,,,,,RSSSF,rsssf:ecua05:1692,,
-2005-0083,2005,Primeira fase,Zona 4E,3,2005-10-07,,Atlético Guayaquil,Fedeguayas,2,2,,,,,,,RSSSF,rsssf:ecua05:1695,,
-2005-0084,2005,Primeira fase,Zona 4E,3,2005-10-07,,Politécnico de Manabí,Grecia de Chone,1,1,,,,,,,RSSSF,rsssf:ecua05:1696,,
+2005-0083,2005,Primeira fase,Zona 4E,3,,,Atlético Guayaquil,Fedeguayas,2,2,,,,,,,RSSSF,rsssf:ecua05:1695,,data entre 07/10/2005 e 08/10/2005 (a página dá só o intervalo)
+2005-0084,2005,Primeira fase,Zona 4E,3,,,Politécnico de Manabí,Grecia de Chone,1,1,,,,,,,RSSSF,rsssf:ecua05:1696,,data entre 07/10/2005 e 08/10/2005 (a página dá só o intervalo)
 2005-0085,2005,Primeira fase,Zona 4E,4,2005-10-15,,Fedeguayas,Atlético Guayaquil,0,1,,,,,,,RSSSF,rsssf:ecua05:1699,,
 2005-0086,2005,Primeira fase,Zona 4E,4,2005-10-15,,Grecia de Chone,Politécnico de Manabí,2,1,,,,,,,RSSSF,rsssf:ecua05:1700,,
 2005-0087,2005,Primeira fase,Zona 4E,5,2005-10-23,,Atlético Guayaquil,Politécnico de Manabí,1,2,,,,,,,RSSSF,rsssf:ecua05:1703,,
@@ -185,12 +185,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0100,2005,Primeira fase,Zona 4F,5,2005-10-23,,Huracán de Esmeraldas,Venecia de Babahoyo,1,1,,,,,,,RSSSF,rsssf:ecua05:1742,,
 2005-0101,2005,Primeira fase,Zona 4F,6,2005-10-30,,Huracán de Esmeraldas,LDU de Quevedo,,,,,n/p,,,,RSSSF,rsssf:ecua05:1745,,
 2005-0102,2005,Primeira fase,Zona 4F,6,2005-10-30,,Venecia de Babahoyo,Tácito Ortiz,2,0,,,,,,,RSSSF,rsssf:ecua05:1746,,
-2005-0103,2005,Quartas de final,Zona 2,6,2005-11-05,,Deportivo Cevallos,Star Club,1,4,,,,,,,RSSSF,rsssf:ecua05:1580,,
-2005-0104,2005,Quartas de final,Zona 2,6,2005-11-12,,Star Club,Deportivo Cevallos,3,1,,,,,,,RSSSF,rsssf:ecua05:1583,,
-2005-0105,2005,Quartas de final,Zona 3,6,2005-11-06,,Santa Rosa FC (Equador),Deportivo Azogues,1,1,,,,,,,RSSSF,rsssf:ecua05:1672,,
-2005-0106,2005,Quartas de final,Zona 3,6,2005-11-13,,Deportivo Azogues,Santa Rosa FC (Equador),2,1,,,,,,,RSSSF,rsssf:ecua05:1675,,
-2005-0107,2005,Quartas de final,Zona 4,6,2005-11-05,,Politécnico de Manabí,Venecia de Babahoyo,4,0,,,,,,,RSSSF,rsssf:ecua05:1760,,
-2005-0108,2005,Quartas de final,Zona 4,6,2005-11-12,,Venecia de Babahoyo,Politécnico de Manabí,4,0,5,3,,,,,RSSSF,rsssf:ecua05:1763,,5-3 pen
+2005-0103,2005,Quartas de final,Zona 2,,2005-11-05,,Deportivo Cevallos,Star Club,1,4,,,,,,,RSSSF,rsssf:ecua05:1580,,
+2005-0104,2005,Quartas de final,Zona 2,,2005-11-12,,Star Club,Deportivo Cevallos,3,1,,,,,,,RSSSF,rsssf:ecua05:1583,,
+2005-0105,2005,Quartas de final,Zona 3,,2005-11-06,,Santa Rosa FC (Equador),Deportivo Azogues,1,1,,,,,,,RSSSF,rsssf:ecua05:1672,,
+2005-0106,2005,Quartas de final,Zona 3,,2005-11-13,,Deportivo Azogues,Santa Rosa FC (Equador),2,1,,,,,,,RSSSF,rsssf:ecua05:1675,,
+2005-0107,2005,Quartas de final,Zona 4,,2005-11-05,,Politécnico de Manabí,Venecia de Babahoyo,4,0,,,,,,,RSSSF,rsssf:ecua05:1760,,
+2005-0108,2005,Quartas de final,Zona 4,,2005-11-12,,Venecia de Babahoyo,Politécnico de Manabí,4,0,5,3,,,,,RSSSF,rsssf:ecua05:1763,,5-3 pen
 2005-0109,2005,Fase final,,1,2005-11-19,,Star Club,Venecia de Babahoyo,3,0,,,,,,,RSSSF,rsssf:ecua05:1782,,
 2005-0110,2005,Fase final,,1,2005-11-19,,Imbabura,Deportivo Azogues,1,0,,,,,,,RSSSF,rsssf:ecua05:1783,,
 2005-0111,2005,Fase final,,2,2005-11-26,,Venecia de Babahoyo,Imbabura,2,1,,,,,,,RSSSF,rsssf:ecua05:1786,,
@@ -257,16 +257,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0052,2006,Primeira fase,Zona 2B,5,2006-10-21,,Deportivo Cevallos,Liga Politécnica,1,4,,,,,,,RSSSF,rsssf:ecua06:1387,,
 2006-0053,2006,Primeira fase,Zona 2B,6,2006-10-28,,Atlético Universitario (Riobamba),Deportivo Cevallos,,,,,n/p,,,,RSSSF,rsssf:ecua06:1390,,
 2006-0054,2006,Primeira fase,Zona 2B,6,2006-10-28,,Tungurahua SC,Liga Politécnica,2,0,,,,,,,RSSSF,rsssf:ecua06:1391,,
-2006-0055,2006,Primeira fase,Zona 3C,1,2006-09-23,,Deportivo Biblián,Huaquillas,0,2,,,,,,,RSSSF,rsssf:ecua06:1420,,
-2006-0056,2006,Primeira fase,Zona 3C,1,2006-09-23,,Santa Rosa FC (Equador),Municipal Cañar,1,0,,,,,,,RSSSF,rsssf:ecua06:1421,,
-2006-0057,2006,Primeira fase,Zona 3C,2,2006-09-30,,Deportivo Biblián,Santa Rosa FC (Equador),0,1,,,,,,,RSSSF,rsssf:ecua06:1424,,
-2006-0058,2006,Primeira fase,Zona 3C,2,2006-09-30,,Huaquillas,Municipal Cañar,2,0,,,,,,,RSSSF,rsssf:ecua06:1425,,
-2006-0059,2006,Primeira fase,Zona 3C,3,2006-10-07,,Municipal Cañar,Deportivo Biblián,3,1,,,,,,,RSSSF,rsssf:ecua06:1428,,
-2006-0060,2006,Primeira fase,Zona 3C,3,2006-10-07,,Santa Rosa FC (Equador),Huaquillas,0,0,,,,,,,RSSSF,rsssf:ecua06:1429,,
-2006-0061,2006,Primeira fase,Zona 3C,4,2006-10-14,,Deportivo Biblián,Municipal Cañar,0,1,,,,,,,RSSSF,rsssf:ecua06:1432,,
-2006-0062,2006,Primeira fase,Zona 3C,4,2006-10-14,,Huaquillas,Santa Rosa FC (Equador),0,0,,,,,,,RSSSF,rsssf:ecua06:1433,,
-2006-0063,2006,Primeira fase,Zona 3C,5,2006-10-21,,Municipal Cañar,Huaquillas,4,1,,,,,,,RSSSF,rsssf:ecua06:1436,,
-2006-0064,2006,Primeira fase,Zona 3C,5,2006-10-21,,Santa Rosa FC (Equador),Deportivo Biblián,11,1,,,,,,,RSSSF,rsssf:ecua06:1437,,
+2006-0055,2006,Primeira fase,Zona 3C,1,,,Deportivo Biblián,Huaquillas,0,2,,,,,,,RSSSF,rsssf:ecua06:1420,,data entre 23/09/2006 e 24/09/2006 (a página dá só o intervalo)
+2006-0056,2006,Primeira fase,Zona 3C,1,,,Santa Rosa FC (Equador),Municipal Cañar,1,0,,,,,,,RSSSF,rsssf:ecua06:1421,,data entre 23/09/2006 e 24/09/2006 (a página dá só o intervalo)
+2006-0057,2006,Primeira fase,Zona 3C,2,,,Deportivo Biblián,Santa Rosa FC (Equador),0,1,,,,,,,RSSSF,rsssf:ecua06:1424,,data entre 30/09/2006 e 01/10/2006 (a página dá só o intervalo)
+2006-0058,2006,Primeira fase,Zona 3C,2,,,Huaquillas,Municipal Cañar,2,0,,,,,,,RSSSF,rsssf:ecua06:1425,,data entre 30/09/2006 e 01/10/2006 (a página dá só o intervalo)
+2006-0059,2006,Primeira fase,Zona 3C,3,,,Municipal Cañar,Deportivo Biblián,3,1,,,,,,,RSSSF,rsssf:ecua06:1428,,data entre 07/10/2006 e 08/10/2006 (a página dá só o intervalo)
+2006-0060,2006,Primeira fase,Zona 3C,3,,,Santa Rosa FC (Equador),Huaquillas,0,0,,,,,,,RSSSF,rsssf:ecua06:1429,,data entre 07/10/2006 e 08/10/2006 (a página dá só o intervalo)
+2006-0061,2006,Primeira fase,Zona 3C,4,,,Deportivo Biblián,Municipal Cañar,0,1,,,,,,,RSSSF,rsssf:ecua06:1432,,data entre 14/10/2006 e 15/10/2006 (a página dá só o intervalo)
+2006-0062,2006,Primeira fase,Zona 3C,4,,,Huaquillas,Santa Rosa FC (Equador),0,0,,,,,,,RSSSF,rsssf:ecua06:1433,,data entre 14/10/2006 e 15/10/2006 (a página dá só o intervalo)
+2006-0063,2006,Primeira fase,Zona 3C,5,,,Municipal Cañar,Huaquillas,4,1,,,,,,,RSSSF,rsssf:ecua06:1436,,data entre 21/10/2006 e 22/10/2006 (a página dá só o intervalo)
+2006-0064,2006,Primeira fase,Zona 3C,5,,,Santa Rosa FC (Equador),Deportivo Biblián,11,1,,,,,,,RSSSF,rsssf:ecua06:1437,,data entre 21/10/2006 e 22/10/2006 (a página dá só o intervalo)
 2006-0065,2006,Primeira fase,Zona 3C,6,2006-10-28,,Municipal Cañar,Santa Rosa FC (Equador),3,0,,,,,,,RSSSF,rsssf:ecua06:1440,,
 2006-0066,2006,Primeira fase,Zona 3C,6,2006-10-28,,Huaquillas,Deportivo Biblián,,,,,n/p,,,,RSSSF,rsssf:ecua06:1441,,
 2006-0067,2006,Primeira fase,Zona 3D,1,2006-09-23,,Tecni Club,UT Loja,7,1,,,,,,,RSSSF,rsssf:ecua06:1458,,
@@ -305,12 +305,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0100,2006,Primeira fase,Zona 4F,5,2006-10-21,,Politécnico de Manabí,Venecia de Babahoyo,3,0,,,,,,,RSSSF,rsssf:ecua06:1569,,
 2006-0101,2006,Primeira fase,Zona 4F,6,2006-10-28,,Venecia de Babahoyo,Grecia de Chone,2,1,,,,,,,RSSSF,rsssf:ecua06:1572,,
 2006-0102,2006,Primeira fase,Zona 4F,6,2006-10-28,,Politécnico de Manabí,Segundo Hoyos Jácome,2,0,,,awd,,,,RSSSF,rsssf:ecua06:1573,,"decidido fora de campo; awarded 2-0, Segundo Hoyos dns"
-2006-0103,2006,Quartas de final,Zona 2,6,2006-11-04,,Pastaza Moto Club,Tungurahua SC,1,1,,,,,,,RSSSF,rsssf:ecua06:1404,,
-2006-0104,2006,Quartas de final,Zona 2,6,2006-11-11,,Tungurahua SC,Pastaza Moto Club,2,2,,,,,,,RSSSF,rsssf:ecua06:1407,,
-2006-0105,2006,Quartas de final,Zona 3,6,2006-11-04,,Municipal Cañar,LDU de Cuenca,3,1,,,,,,,RSSSF,rsssf:ecua06:1495,,
-2006-0106,2006,Quartas de final,Zona 3,6,2006-11-11,,LDU de Cuenca,Municipal Cañar,1,0,,,,,,,RSSSF,rsssf:ecua06:1498,,
-2006-0107,2006,Quartas de final,Zona 4,6,2006-11-04,,Brasilia (Equador),Venecia de Babahoyo,1,1,,,,,,,RSSSF,rsssf:ecua06:1589,,
-2006-0108,2006,Quartas de final,Zona 4,6,2006-11-11,,Venecia de Babahoyo,Brasilia (Equador),2,2,,,,,,,RSSSF,rsssf:ecua06:1592,,
+2006-0103,2006,Quartas de final,Zona 2,,2006-11-04,,Pastaza Moto Club,Tungurahua SC,1,1,,,,,,,RSSSF,rsssf:ecua06:1404,,
+2006-0104,2006,Quartas de final,Zona 2,,2006-11-11,,Tungurahua SC,Pastaza Moto Club,2,2,,,,,,,RSSSF,rsssf:ecua06:1407,,
+2006-0105,2006,Quartas de final,Zona 3,,2006-11-04,,Municipal Cañar,LDU de Cuenca,3,1,,,,,,,RSSSF,rsssf:ecua06:1495,,
+2006-0106,2006,Quartas de final,Zona 3,,2006-11-11,,LDU de Cuenca,Municipal Cañar,1,0,,,,,,,RSSSF,rsssf:ecua06:1498,,
+2006-0107,2006,Quartas de final,Zona 4,,2006-11-04,,Brasilia (Equador),Venecia de Babahoyo,1,1,,,,,,,RSSSF,rsssf:ecua06:1589,,
+2006-0108,2006,Quartas de final,Zona 4,,2006-11-11,,Venecia de Babahoyo,Brasilia (Equador),2,2,,,,,,,RSSSF,rsssf:ecua06:1592,,
 2006-0109,2006,Fase final,,1,2006-11-18,,Valle del Chota,Municipal Cañar,1,1,,,,,,,RSSSF,rsssf:ecua06:1613,,
 2006-0110,2006,Fase final,,1,2006-11-18,,Pastaza Moto Club,Brasilia (Equador),1,1,,,,,,,RSSSF,rsssf:ecua06:1614,,
 2006-0111,2006,Fase final,,2,2006-11-24,,Brasilia (Equador),Valle del Chota,1,0,,,,,,,RSSSF,rsssf:ecua06:1617,,

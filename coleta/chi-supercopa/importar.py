@@ -172,16 +172,22 @@ def _rsssf(ano: str) -> list:
     if r["aet"]:
         CONFERENCIA.append(f"{ano}: a lista da RSSSF anota \"aet\" (prorrogação); a Wikipédia dá o placar no tempo normal e o "
                            "regulamento manda o empate direto aos pênaltis: fica sem prorrogação")
-    nota = f"campo neutro: {_SEDES[ano]}"
+    # CHISC-002 (parte 3a, 25/12/2026): a sede do palmarés vai para as colunas estadio e cidade (antes só na observação,
+    # "campo neutro: Estadio Regional Calvo y Bascuñán, Antofagasta"); 2024, com dois estádios, fica só na observação
+    nota = "campo neutro"
+    estadio, _, cidade = _SEDES[ano].rpartition(", ")
     if r["duas_datas"]:
+        estadio = cidade = ""
         nota = ("suspenso em 11/02/2024 aos 78', com 0-2, no Estadio Nacional (Santiago), por incidentes da torcida do "
                 "Colo-Colo; os 12' restantes jogados em 13/11/2024 no Estadio El Teniente (Rancagua), sem público; "
                 "placar final 0-2")
     gols = f"{', '.join(w['gl'])}; {', '.join(w['gvv'])}" if gm + gv else ""
     for errado, certo in GRAFIAS.items():
         gols = gols.replace(errado, certo)
-    return [rsssf_sul.Jogo(r["linha"], m, v, gm, gv, data=r["data"], fase=FIN, pen_m=pm, pen_v=pv, nota=nota,
-                           gols_texto=gols, texto=texto)]
+    jogo = rsssf_sul.Jogo(r["linha"], m, v, gm, gv, data=r["data"], fase=FIN, pen_m=pm, pen_v=pv, nota=nota,
+                          gols_texto=gols, texto=texto)
+    jogo.estadio, jogo.cidade = estadio or None, cidade or None   # (o copa_rsssf lê esses atributos do jogo do extras)
+    return [jogo]
 
 
 def _wiki(ano: str) -> list:
@@ -272,9 +278,11 @@ def _anexar_conferencia() -> None:
                     "e a página de cada edição da Wikipédia; os autores dos gols (todos da Wikipédia) somam o placar\n"
                     "- autores dos gols: todos da página de cada edição na Wikipédia em espanhol (a RSSSF não os traz); "
                     "o gols.csv diz \"RSSSF\" na coluna fonte porque o importador comum escreve sempre essa fonte\n"
-                    "- estádio: na observação de cada jogo (a sede do palmarés da Wikipédia em 2013-2024; o estádio e o "
-                    "público do {{Partido}} da página em 2025 e 2026); as colunas estadio e publico ficam vazias (o "
-                    "importador comum só as preenche pela ESPN)\n")
+                    "- estádio e cidade: nas colunas (a sede do palmarés da Wikipédia em 2013-2023; o {{Partido}} da "
+                    "página em 2025 e 2026; CHISC-002); 2024, com dois estádios (Nacional e El Teniente), só na "
+                    "observação; o público de 2025 e 2026 na coluna publico (parte 3b, 25/12/2026; antes na "
+                    "observação); estádio pelo artigo do link e as comunas da Grande Santiago como \"Santiago\" "
+                    "(CHICL-001)\n")
 
 
 if __name__ == "__main__":

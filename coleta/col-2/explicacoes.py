@@ -48,7 +48,14 @@ EXPLICACOES: dict[str, list[str]] = {
     "2008": ["Copa Premier I, quadrangulares: diferença de 1 gol entre Leones FC (Deportivo Rionegro) e Valledupar FC num "
              "jogo da página da RSSSF."],
     "2011": [f"Apertura: diferença de gols em 3 linhas (Academia, Centauros x Unión Magdalena): {_TAB_WIKI} e da RSSSF "
-             "(a tabela col2011 é igual à da Wikipédia)."],
+             "(a tabela col2011 é igual à da Wikipédia).",
+             "Datas (D-228 e a coluna \"Día\" da Wikipédia, 25/12/2026): o título de cada rodada dá só o intervalo (\"Fecha 1 - "
+             "28 al 30 de enero de 2011\") e a coluna \"Día\" de cada jogo dá o dia da semana (\"vie\", \"sab\", \"dom\", "
+             "com rowspan). Dentro do intervalo de uma rodada (2 a 4 dias seguidos), cada dia da semana cai num dia só: o "
+             "dia da semana dá a data exata (212 jogos). Quando a coluna traz dia e mês (\"16/3\"), é jogo adiado ou "
+             "antecipado e vale essa data, também nas rodadas de data única (13 jogos; antes 6 ficavam sem data e 7 com a data "
+             "da rodada). Com mais de um dia possível ou sem o dia na linha, o jogo ficaria sem data, com o intervalo: "
+             "nenhum caso em 2011 (ler_rsssf.dia_pela_coluna)."],
     "2012": ["Finalización, quadrangular B: falta na Wikipédia um jogo (Alianza Petrolera x Atlético Bucaramanga); a RSSSF "
              f"só tem as tabelas. Fase regular do Finalización: {_TAB_WIKI} (um resultado)."],
     "2013": [f"Diferenças de 1 ou 2 gols em 5 linhas: {_TAB_WIKI}."],

@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 109, de 1912 a 2025; 18 sem jogos.
-- **Jogos:** 17337 (17289 com placar); **gols:** 47473; **gols com autor:** 23570 (50%); **cartões:** 21067.
+- **Jogos:** 17366 (17318 com placar); **gols:** 47546; **gols com autor:** 23570 (50%); **cartões:** 21067.
 - **Clubes:** 166; **artilheiros:** 97 edições com artilheiro (101 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2579 linhas.
-- **No banco:** sim; **último commit do pacote:** 8c115538f.
+- **No banco:** sim; **último commit do pacote:** e9465198d.
 - **Observação da competição:** 1ª divisão peruana de 1912 a 2025, um campeão por ano (sem campeonato em 1922-1925 e 1936). 1912-1921: Liga Peruana de Football, só com campeão e vice. Sem jogos em 1970-1974, 1976, 1977 e 1979 (só a tabela final); jogos incompletos em 1926, 1982, 1984, 1986, 1988-1991 e 2003.
 
 ## 2. Edições, fontes e regras
@@ -53,7 +53,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições com alguma tabela divergente** (40; motivo no relatório, na edição): 1927, 1928, 1929, 1931, 1933, 1934, 1948, 1949, 1950, 1951, 1958, 1959, 1960, 1961, 1963, 1964, 1965, 1966, 1967, 1975, 1978, 1981, 1982, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1999, 2000, 2013, 2021.
 - **Edições sem tabela para conferir** (19): 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1926, 1970, 1971, 1972, 1973, 1974, 1976, 1977, 1979.
 - **Edições com menos jogos que o esperado:** 1950 (89 de 90), 1957 (110 de 130), 1958 (110 de 130), 1959 (110 de 130), 1964 (110 de 130), 1965 (110 de 130).
-- **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1935 (9 de 6), 1975 (323 de 322), 2000 (266 de 265), 2004 (366 de 365), 2016 (360 de 359).
+- **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1935 (9 de 6), 2000 (266 de 265), 2004 (366 de 365), 2016 (360 de 359).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -64,12 +64,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1910s | 8 | 0 | — | — | — | — | — | — | — | — |
 | 1920s | 6 | 206 | 28% | 0% | 41% | 6% | 0% | 0% | 0% | 0.0 |
 | 1930s | 9 | 347 | 100% | 0% | 99% | 0% | 0% | 0% | 3% | 0.0 |
-| 1940s | 10 | 685 | 23% | 0% | 23% | 0% | 0% | 0% | 0% | 0.0 |
+| 1940s | 10 | 685 | 22% | 0% | 23% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 960 | 7% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 1264 | 25% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 10 | 687 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 10 | 3028 | 76% | 0% | 74% | 1% | 0% | 0% | 20% | 0.0 |
-| 1990s | 10 | 2130 | 76% | 0% | 99% | 0% | 0% | 0% | 26% | 0.0 |
+| 1970s | 10 | 686 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1980s | 10 | 3043 | 76% | 0% | 74% | 1% | 0% | 0% | 19% | 0.0 |
+| 1990s | 10 | 2145 | 75% | 0% | 98% | 0% | 0% | 0% | 26% | 0.0 |
 | 2000s | 10 | 2964 | 100% | 47% | 99% | 44% | 43% | 0% | 98% | 1.4 |
 | 2010s | 10 | 3217 | 100% | 100% | 99% | 99% | 91% | 1% | 98% | 2.2 |
 | 2020s | 6 | 1849 | 100% | 100% | 99% | 100% | 100% | 0% | 99% | 5.3 |
@@ -114,11 +114,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1983: 17 clubes
 - 1984: 14 clubes
 - 1985: 30 clubes
-- 1986: 18 clubes
+- 1986: 21 clubes
 - 1987: 30 clubes
 - 1988: 37 clubes
-- 1989: 14 clubes
-- 1990: 13 clubes
+- 1989: 16 clubes
+- 1990: 18 clubes
 - 1991: 15 clubes
 - 1992 a 1996: 16 clubes
 - 1997: 14 clubes
@@ -183,9 +183,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1986: pontos corridos + mata-mata + 3 grupos + pontos corridos + mata-mata
 - 1987: 4 grupos + desempate + pontos corridos + desempate + 3 grupos + pontos corridos + mata-mata
 - 1988: 4 grupos + desempate + pontos corridos + 4 grupos + pontos corridos + mata-mata
-- 1989: 2 grupos + 3 grupos + pontos corridos + mata-mata
-- 1990: pontos corridos + mata-mata
-- 1991: mata-mata + pontos corridos + 2 grupos
+- 1989: 2 grupos + 3 grupos + mata-mata + pontos corridos + mata-mata
+- 1990: pontos corridos + mata-mata + pontos corridos + mata-mata
+- 1991: mata-mata + pontos corridos + mata-mata + 2 grupos
 - 1992 a 1993: pontos corridos
 - 1994: 2 grupos + mata-mata + 2 grupos
 - 1995 a 1997: pontos corridos
@@ -237,9 +237,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1986: Repechaje (liga); Semifinal do Regional (mata_mata, jogo_unico); Final do Regional (mata_mata, jogo_unico); Primeira fase (grupos, 3 grupos); Fase final (liga); Quartas de final (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 1987: Regional (grupos, 4 grupos); Desempate do 1º lugar (mata_mata, jogo_unico); Fase final do Regional (liga); Desempate do título do Regional (mata_mata, jogo_unico); Primeira fase (grupos, 3 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
 - 1988: Regional (grupos, 4 grupos); Desempate do rebaixamento (mata_mata, jogo_unico); Fase final do Regional (liga); Primeira fase (grupos, 4 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
-- 1989: Regional (grupos, 2 grupos); Primeira fase (grupos, 3 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
-- 1990: Regional (liga); Regional II (liga); Final do Regional II (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 1991: Quartas de final do Regional (mata_mata, ida_volta); Quartas de final do Regional II (mata_mata, ida_volta); Regional (liga); Regional II (grupos, 2 grupos)
+- 1989: Regional (grupos, 2 grupos); Primeira fase (grupos, 3 grupos); Quartas de final do Plácido Galindo (mata_mata, ida_volta); Semifinal do Plácido Galindo (mata_mata, ida_volta); Final do Plácido Galindo (mata_mata, ida_volta); Fase final (liga); Final (mata_mata, jogo_unico)
+- 1990: Regional (liga); Octogonal do Regional (mata_mata, ida_volta); Octogonal do Regional II (mata_mata, ida_volta); Regional II (liga); Final do Regional II (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1991: Quartas de final do Regional (mata_mata, ida_volta); Regional (liga); Quartas de final do Regional II (mata_mata, ida_volta); Regional II (grupos, 2 grupos)
 - 1994: Apertura (grupos, 2 grupos); Final do Apertura (mata_mata, jogo_unico); Primeira fase (grupos, 2 grupos)
 - 1995: Primeira fase (liga); Fase final (liga)
 - 1997: Apertura (liga); Clausura (liga)
@@ -438,7 +438,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024 | Universitario | Sporting Cristal |
 | 2025 | Universitario | Cusco FC |
 
-**Rebaixados marcados na classificação:** 178 em 84 edições (só onde a tabela publicada marca a queda); quem mais caiu: José Gálvez (6), Ciclista Lima (5), Carlos Mannucci (5), Atlético Torino (5), León de Huánuco (5).
+**Rebaixados marcados na classificação:** 179 em 85 edições (só onde a tabela publicada marca a queda); quem mais caiu: José Gálvez (6), Ciclista Lima (5), Carlos Mannucci (5), Atlético Torino (5), León de Huánuco (5).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -549,10 +549,14 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **peru2025 · 1058:** «35 -  9 - 20 - 16» → «35 -  9 - 10 - 16»: Comerciantes Unidos com 20 empates na tabela acumulada (9+20+16 não dá 35 jogos); são 10, como na soma do Apertura e do Clausura
 - **peru75 · 406:** «Union Huaraz» → «Unión Huaral»: "Union Huaraz" não está na tabela de 1975; é o Unión Huaral, o único clube da tabela sem esse jogo contra o Juan Aurich
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 50)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 54)
 
 - **1968 · peru68:34:** [descartado] RC5-133 (parecer de 23/12/2026, parte 2b): o resumo no topo da página (tabela final e desempates) repete os dois desempates, que estão de novo depois da rodada 26 (linhas 359 e 362, já em 1969: "[Jan 15]" depois do "1969:" da página); a cópia do topo saía em 15/01/1968, antes do 1º jogo da temporada, e o jogo contava duas vezes: fica a de baixo, em 15/01/1969
 - **1968 · peru68:37:** [descartado] RC5-133 (parecer de 23/12/2026, parte 2b): o resumo no topo da página (tabela final e desempates) repete os dois desempates, que estão de novo depois da rodada 26 (linhas 359 e 362, já em 1969: "[Jan 15]" depois do "1969:" da página); a cópia do topo saía em 15/01/1968, antes do 1º jogo da temporada, e o jogo contava duas vezes: fica a de baixo, em 15/01/1969
+- **1975 · peru75:494:** [descartado] exemplo da nota (2) das reclamações ("NB: ... for example: Universitario 1-3 Atlético Grau"): repete o jogo da rodada 1 (linha 43), que já está; contava duas vezes (Universitario e Atlético Grau com 35 jogos; a tabela da 1ª fase dá 34)
+- **1996 · peru96:209:** [inverte = True] não é jogo repetido: é o returno (rodada 18 = rodada 3 + 15) com o mando trocado na página (as outras 7 partidas da rodada 18 invertem o mando da rodada 3; esta fica "Cienciano 1-1 Melgar" de novo); a matriz da Wikipédia em espanhol dá os dois jogos, match_CIE_MEL=1–1 e match_MEL_CIE=1–1: Melgar 1-1 Cienciano
+- **1996 · peru96:274:** [inverte = True] não é jogo repetido: é o returno (rodada 25 = rodada 10 + 15) com o mando trocado na página (as outras 7 partidas da rodada 25 invertem o mando da rodada 10); a matriz da Wikipédia em espanhol dá os dois jogos, match_CRI_LOR=2–0 e match_LOR_CRI=0–2: La Loretana 0-2 Sporting Cristal
+- **1990 · peru90:226:** [descartado] ida e volta numa linha ("FBC Melgar - Sport Boys 2-1 / 0-1(4-5p)") que o leitor comum lia como um jogo sem clube: os dois jogos entram pelos EXTRAS (parte 3b)
 - **1987 · peru87:242:** [fase = Desempate do 1º lugar, grupo = Metropolitana] "First place playoff" da Zona Metropolitana (Universitario e Unión Huaral empatados)
 - **1987 · peru87:545:** [fase = Desempate do título do Regional] "Regional Championship playoff": Universitario e Unión Huaral empatados em 7 pontos na liguilla final do Regional
 - **1988 · peru88:679:** [descartado] grupo final do Descentralizado "B" (o vencedor, o Alianza Lima, ia para o grupo final): sem data, como o resto do "B"
@@ -602,8 +606,37 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **2021 · peru2021:79:** [anulado] jogo anulado pela FPF: o FC Carlos Stein foi rebaixado por decisão do CAS (nota da página)
 - **2025 · peru2025:978:** [decidido fora de campo, placar oficial 0-3] Ayacucho 1-0 Comerciantes Unidos em campo; as tabelas publicadas (Clausura e acumulada) contam 0-3, vitória dada ao Comerciantes Unidos (a página não traz a nota)
 
-### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 13)
+### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 42)
 
+- **1986:** Sport Boys 0-0 Los Espartanos (Repechaje, rsssf:peru86:63) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; torneio de classificação para o Descentralizado ("Qualification Playoffs [Oct 23, 26]"); Sport Boys classificado
+- **1986:** Los Espartanos 1-1 Sport Boys (Repechaje, rsssf:peru86:63) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; torneio de classificação para o Descentralizado ("Qualification Playoffs [Oct 23, 26]"); Sport Boys classificado
+- **1986:** Unión Huaral 4-1 Unión Minas (Repechaje, rsssf:peru86:64) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; torneio de classificação para o Descentralizado ("Qualification Playoffs [Oct 23, 26]"); uma vitória para cada lado: Unión Minas classificado nos pênaltis
+- **1986:** Unión Minas 4-0 Unión Huaral (Repechaje, rsssf:peru86:64) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; torneio de classificação para o Descentralizado ("Qualification Playoffs [Oct 23, 26]"); uma vitória para cada lado: Unión Minas classificado nos pênaltis
+- **1986:** Juventud La Palma 1-0 Alfonso Ugarte (Repechaje, rsssf:peru86:65) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; torneio de classificação para o Descentralizado ("Qualification Playoffs [Oct 23, 26]"); uma vitória para cada lado: Juventud La Palma classificado nos pênaltis
+- **1986:** Alfonso Ugarte 3-0 Juventud La Palma (Repechaje, rsssf:peru86:65) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; torneio de classificação para o Descentralizado ("Qualification Playoffs [Oct 23, 26]"); uma vitória para cada lado: Juventud La Palma classificado nos pênaltis
+- **1989:** Universitario 2-0 Cienciano (Quartas de final do Plácido Galindo, rsssf:peru89:383) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; Torneo Plácido Galindo (meio do ano, durante a Copa América); Universitario classificado
+- **1989:** Cienciano 2-1 Universitario (Quartas de final do Plácido Galindo, rsssf:peru89:383) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; Torneo Plácido Galindo (meio do ano, durante a Copa América); Universitario classificado
+- **1989:** Defensor Lima 2-1 Alianza Atlético (Quartas de final do Plácido Galindo, rsssf:peru89:385) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; Torneo Plácido Galindo (meio do ano, durante a Copa América); a página não dá o placar da ida; Defensor Lima classificado
+- **1989:** Unión Huaral 4-0 Unión Tarapoto (Quartas de final do Plácido Galindo, rsssf:peru89:386) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; Torneo Plácido Galindo (meio do ano, durante a Copa América); a página não dá o placar da ida; Unión Huaral classificado
+- **1989:** Alianza Lima 0-2 Universitario (Semifinal do Plácido Galindo, rsssf:peru89:390) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; Torneo Plácido Galindo (meio do ano, durante a Copa América); Universitario classificado
+- **1989:** Universitario 0-1 Alianza Lima (Semifinal do Plácido Galindo, rsssf:peru89:390) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; Torneo Plácido Galindo (meio do ano, durante a Copa América); Universitario classificado
+- **1989:** Defensor Lima 1-1 Universitario (Final do Plácido Galindo, rsssf:peru89:395) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; Torneo Plácido Galindo (meio do ano, durante a Copa América); Defensor Lima campeão do torneio (vaga nos playoffs da Liguilla do Regional II)
+- **1989:** Universitario 1-1 Defensor Lima (Final do Plácido Galindo, rsssf:peru89:395) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; Torneo Plácido Galindo (meio do ano, durante a Copa América); Defensor Lima campeão do torneio (vaga nos playoffs da Liguilla do Regional II)
+- **1990:** Melgar 2-0 Alianza Lima (Octogonal do Regional, rsssf:peru90:150) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional I ("Octogonal [Aug 5,12,16]": três datas para dois jogos); data entre 05/08/1990 e 16/08/1990 (a página dá só o intervalo); uma vitória para cada lado: Melgar classificado nos pênaltis (a página escreve "(4-5)p", com os do mandante da volta primeiro: o Melgar é o classificado da linha e está na tabela da Liguilla Final Regional I)
+- **1990:** Alianza Lima 3-1 Melgar (Octogonal do Regional, rsssf:peru90:150) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional I ("Octogonal [Aug 5,12,16]": três datas para dois jogos); data entre 05/08/1990 e 16/08/1990 (a página dá só o intervalo); uma vitória para cada lado: Melgar classificado nos pênaltis (a página escreve "(4-5)p", com os do mandante da volta primeiro: o Melgar é o classificado da linha e está na tabela da Liguilla Final Regional I)
+- **1990:** Deportivo Junín 1-0 Universitario (Octogonal do Regional, rsssf:peru90:151) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional I ("Octogonal [Aug 5,12,16]": três datas para dois jogos); data entre 05/08/1990 e 16/08/1990 (a página dá só o intervalo); Universitario classificado
+- **1990:** Universitario 6-1 Deportivo Junín (Octogonal do Regional, rsssf:peru90:151) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional I ("Octogonal [Aug 5,12,16]": três datas para dois jogos); data entre 05/08/1990 e 16/08/1990 (a página dá só o intervalo); Universitario classificado
+- **1990:** Deportivo Hospital 1-1 Unión Huaral (Octogonal do Regional, rsssf:peru90:152) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional I ("Octogonal [Aug 5,12,16]": três datas para dois jogos); data entre 05/08/1990 e 16/08/1990 (a página dá só o intervalo); Unión Huaral classificado
+- **1990:** Unión Huaral 5-1 Deportivo Hospital (Octogonal do Regional, rsssf:peru90:152) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional I ("Octogonal [Aug 5,12,16]": três datas para dois jogos); data entre 05/08/1990 e 16/08/1990 (a página dá só o intervalo); Unión Huaral classificado
+- **1990:** Sport Boys 0-0 Sport Pacífico (Octogonal do Regional, rsssf:peru90:153) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional I ("Octogonal [Aug 5,12,16]": três datas para dois jogos); data entre 05/08/1990 e 16/08/1990 (a página dá só o intervalo); o Sport Pacífico desistiu e a volta não foi jogada (".-."): Sport Boys classificado
+- **1990:** Universitario 5-0 Unión Tarapoto (Octogonal do Regional II, rsssf:peru90:224) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional II ("Octogonal [Jan 6,13]"); Universitario classificado
+- **1990:** Unión Tarapoto 1-1 Universitario (Octogonal do Regional II, rsssf:peru90:224) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional II ("Octogonal [Jan 6,13]"); Universitario classificado
+- **1990:** ADT 0-1 Alianza Lima (Octogonal do Regional II, rsssf:peru90:225) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional II ("Octogonal [Jan 6,13]"); Alianza Lima classificado
+- **1990:** Alianza Lima 6-0 ADT (Octogonal do Regional II, rsssf:peru90:225) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional II ("Octogonal [Jan 6,13]"); Alianza Lima classificado
+- **1990:** Melgar 2-1 Sport Boys (Octogonal do Regional II, rsssf:peru90:226) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional II ("Octogonal [Jan 6,13]"); uma vitória para cada lado: Sport Boys classificado nos pênaltis
+- **1990:** Sport Boys 1-0 Melgar (Octogonal do Regional II, rsssf:peru90:226) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional II ("Octogonal [Jan 6,13]"); uma vitória para cada lado: Sport Boys classificado nos pênaltis
+- **1990:** Unión Huaral 1-1 Alianza Atlético (Octogonal do Regional II, rsssf:peru90:227) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional II ("Octogonal [Jan 6,13]"); Alianza Atlético classificado
+- **1990:** Alianza Atlético 1-0 Unión Huaral (Octogonal do Regional II, rsssf:peru90:227) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional II ("Octogonal [Jan 6,13]"); Alianza Atlético classificado
 - **1991:** Unión Huayllaspanca 0-0 Universitario (Quartas de final do Regional, rsssf:peru91:83) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido
 - **1991:** Universitario 4-0 Unión Huayllaspanca (Quartas de final do Regional, rsssf:peru91:83) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido
 - **1991:** Melgar 3-0 Alianza Lima (Quartas de final do Regional, rsssf:peru91:84) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido

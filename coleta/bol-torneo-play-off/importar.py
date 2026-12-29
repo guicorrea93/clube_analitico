@@ -24,5 +24,5 @@ if __name__ == "__main__":
     COPA = copas_bol.copa("bol-torneo-play-off")
     # D-75 (BOLPO-002, 24/12/2026): artilheiro só onde uma 2ª fonte confere a contagem da RSSSF. 2010: a página da
     # Wikipédia em espanhol do Torneo de Invierno dá William Ferreira, 8 (igual); 2008 e 2009 sem 2ª fonte: sem artilheiro
-    COPA.artilheiros_2a_fonte = {"2010": "a Wikipédia em espanhol (página da edição)"}
+    COPA.artilheiros_fontes = {"2010": "a Wikipédia em espanhol (página da edição)"}
     copas_bol.importar(COPA, copas_bol.RAIZ / "docs" / "coleta" / "bol-torneo-play-off.md")

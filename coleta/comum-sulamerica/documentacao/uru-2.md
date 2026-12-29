@@ -196,8 +196,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 33 edições
-- RSSSF: 22 edições
+- calculada: 30 edições
+- RSSSF: 25 edições
 - Wikipédia: 2 edições
 
 **Observações das edições:**

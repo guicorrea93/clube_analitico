@@ -1,7 +1,8 @@
 clube,regiao,cidade,pais,nomes_fonte
 AGC Provincial,Valparaíso,Cabildo,CHI,rsssf:AGC-Cabildo:2007-2009|rsssf:AGC-Provincial:2009|rsssf:Cabildo AGC:2007|rsssf:Cabildo-AGC:2008
 Academia Santa Inés,,,CHI,rsssf:Academia Santa Inés:2002
-Arturo Prat de Punta Arenas,Magallanes,Punta Arenas,CHI,rsssf:Arturo Prat:2007
+Arsenal de Recoleta,Metropolitana de Santiago,Recoleta,CHI,tabela:Arsenal de Recoleta:1997
+Arturo Prat de Hualañé,Maule,Hualañé,CHI,rsssf:Arturo Prat:1995-1996|tabela:Arturo Prat de Hualañé:1995-1998
 Atlético Colina,Metropolitana de Santiago,Colina,CHI,tabela:Atlético Colina:2026|wikipedia:Atlético Colina:2026
 Atlético Molina,Maule,Molina,CHI,rsssf:Atlético Molina:1981-1982
 Audax Italiano (reservas),Metropolitana de Santiago,Santiago,CHI,"wikipedia:Audax Italiano ""B"":2013|wikipedia:Audax Italiano B:2013"
@@ -45,7 +46,6 @@ Deportes Laja,Biobío,Laja,CHI,lista:Deportes Laja:1985|rsssf:Deportes Laja:2003
 Deportes Las Ánimas,Los Ríos,Valdivia,CHI,rsssf:Deportes Las Animas:1995|rsssf:Las Animas:1994|rsssf:Las Animas - Valdivia:1996|rsssf:Las Animas-Valdivia:1996|tabela:Deportes Las Ánimas:1994-1996
 Deportes Limache,Valparaíso,Limache,CHI,wikipedia:Deportes Limache:2021-2023
 Deportes Linares,Maule,Linares,CHI,lista:Deportes Linares:1994|rsssf:Deportes Linares:2002-2005|rsssf:Linares Unido:2006-2010|wikipedia:Deportes Linares:2013-2025
-Deportes Los Andes,Valparaíso,Los Andes,CHI,rsssf:DEPORTES LOS ANDES *:1995|rsssf:Deportes Los Andes:1995-1996|rsssf:Deportes Los Andes *:1996|rsssf:Los Andes:1994|tabela:Deportes Los Andes:1993-1996|wikipedia:Deportes Los Andes:1993
 Deportes Lota,Biobío,Lota,CHI,rsssf:Dep. Lota:1999-2000|rsssf:Dep.Lota:1999
 Deportes Maipo,Metropolitana de Santiago,Buin,CHI,rsssf:Dep. Maipo:1999-2001|rsssf:Dep.Maipo:2001|rsssf:Maipo:1981-1982|wikipedia:Deportes Maipo:1984-1985
 Deportes Melipilla,Metropolitana de Santiago,Melipilla,CHI,rsssf:Dep. Melipilla:2010-2011|wikipedia:Deportes Melipilla:2013-2025
@@ -72,6 +72,7 @@ Deportivo Flecha de La Ligua,Valparaíso,La Ligua,CHI,rsssf:Deportivo Flecha:199
 Deportivo Maipo Quilicura,Metropolitana de Santiago,Quilicura,CHI,wikipedia:DDeportivo Maipo Quilicura:2014|wikipedia:Deportivo Maipo Quilicura:2014
 Deportivo Ormazábal,,,CHI,rsssf:Dep. Ormazábal:2006-2007|rsssf:Deportivo Ormazábal:2006|rsssf:Dvo. Ormazábal:2008
 Deportivo Peumo,O'Higgins,Peumo,CHI,rsssf:Peumo:1981-1982|wikipedia:Deportivo Peumo:1985
+Deportivo Polpaico,Metropolitana de Santiago,Polpaico,CHI,tabela:Deportivo Polpaico:1998
 Estrella de Chile,,,CHI,rsssf:Estrella de Chile:1999
 Estudiantes de Quilpué,Valparaíso,Quilpué,CHI,tabela:Estudiantes de Quilpué:1987-1989|wikipedia:Estudiantes de Quilpué:1987-1989
 Fernández Vial,Biobío,Concepción,CHI,rsssf:FERNÁNDEZ VIAL:1981|rsssf:Fernandez Vial:2010|rsssf:Fernández Vial:1981-2011|wikipedia:Fernández Vial:2018-2024
@@ -87,9 +88,10 @@ Iberia,Metropolitana de Santiago,Santiago,CHI,lista:Iberia:2012|rsssf:Dep. Iberi
 Independiente de Cauquenes,Maule,Cauquenes,CHI,rsssf:Independiente:1981-1982|wikipedia:Independiente:2016-2022
 Instituto Nacional (Chile),Metropolitana de Santiago,Santiago,CHI,rsssf:Instituto Nacional:2005-2007|rsssf:Intituto Nacional:2005
 Iván Mayo,Valparaíso,Villa Alemana,CHI,rsssf:Iván Mayo:1981-1982|wikipedia:Iván Mayo:1986
+Juventud 2000,Maule,Curicó,CHI,tabela:Juventud 2000:1998
 Juventud Chépica,O'Higgins,Chépica,CHI,tabela:Juventud Chépica:1984-1991|wikipedia:Juventud Chepica:1991|wikipedia:Juventud Chépica:1984-1990
 Juventud Ferro,O'Higgins,Chimbarongo,CHI,tabela:Juventud Ferro:1986-1992|wikipedia:Juventud Ferro:1986-1992
-Juventud O'Higgins,Metropolitana de Santiago,Curacaví,CHI,rsssf:Jueventud O'higgins #:1994|rsssf:Juventud O'higgins:1996|tabela:Juventud O'Higgins:1986-1996|wikipedia:Juventud O´Higgins:1986-1990
+Juventud O'Higgins,Metropolitana de Santiago,Curacaví,CHI,rsssf:Jueventud O'higgins #:1994|rsssf:Juventud O'higgins:1996|tabela:Juventud O'Higgins:1986-1997|wikipedia:Juventud O´Higgins:1986-1990
 Juventud Puente Alto,Metropolitana de Santiago,Puente Alto,CHI,rsssf:Juv. Puente Alto:2007-2008|rsssf:Juventud Puente Alto:2004-2009|wikipedia:Juventud Puente Alto:1986
 Lautaro de Buin,Metropolitana de Santiago,Buin,CHI,rsssf:Lautaro:1981-2004|rsssf:Lautaro de Buin:2004|rsssf:Lautaro de Buín:2003|wikipedia:Lautaro de Buin:2019-2024
 Liceo de Curicó,Maule,Curicó,CHI,rsssf:Liceo:1981-1982
@@ -100,6 +102,7 @@ Luis Matte Larraín,Metropolitana de Santiago,Puente Alto,CHI,rsssf:Luis Matte L
 Luis Musrri,Metropolitana de Santiago,Mallarauco,CHI,rsssf:Luis Musrri:2004-2007
 Magallanes,Metropolitana de Santiago,Santiago,CHI,lista:Magallanes:1995|rsssf:Magallanes:2008-2010|rsssf:Magallanes S.A:2007-2009
 Malleco Unido,Araucanía,Angol,CHI,rsssf:Malleco:2002|rsssf:Malleco U:1999-2001|rsssf:Malleco Unido:2001-2008|wikipedia:Malleco Unido:2013-2018
+Malloco Atlético,Metropolitana de Santiago,Malloco,CHI,tabela:Malloco Atlético:1997-1998
 Manuela Figueroa,,,CHI,rsssf:M. Figueroa:2001|rsssf:Manuela Figueroa:2001
 Mulchén Unido,Biobío,Mulchén,CHI,rsssf:Mulchen Unido:1994-1995|rsssf:Mulchen Unido +:1996|tabela:Mulchén Unido:1992-1996|wikipedia:Mulchén Unido:1992-1993
 Municipal Alto Hospicio,Tarapacá,Alto Hospicio,CHI,rsssf:Mun. Alto Hospicio:2006-2008|rsssf:Municipal Alto Hospicio:2008
@@ -143,13 +146,13 @@ Sportivo Cartagena,Valparaíso,Cartagena,CHI,tabela:Sportivo Cartagena:1983-1987
 Super Lo Miranda,O'Higgins,Lo Miranda,CHI,lista:Super Lo Miranda:1983|rsssf:Super Lo Miranda:1981-1982
 Talca Nacional,Maule,San Clemente,CHI,rsssf:Talca Nacional:1981
 Textil Tomé,Biobío,Tomé,CHI,rsssf:Textil Tomé:1982
-Trasandino,Valparaíso,Los Andes,CHI,rsssf:Trasandino:1999-2011|wikipedia:Trasandino:2013-2026
+Trasandino,Valparaíso,Los Andes,CHI,rsssf:DEPORTES LOS ANDES *:1995|rsssf:Deportes Los Andes:1995-1996|rsssf:Deportes Los Andes *:1996|rsssf:Los Andes:1994|rsssf:Trasandino:1999-2011|wikipedia:Deportes Los Andes:1993|wikipedia:Trasandino:2013-2026
 Tricolor Municipal,Metropolitana de Santiago,Paine,CHI,rsssf:Tricolor Municipal:1981-1982
 UDE Temuco,Araucanía,Temuco,CHI,rsssf:Green Cross:2001|rsssf:UDE Temuco:1999-2000
-Universidad Arturo Prat,Tarapacá,Iquique,CHI,rsssf:U. Arturo Prat:2007-2008|rsssf:Univ. Arturo Prat:2008|rsssf:Universidad Arturo Prat:2006
+Universidad Arturo Prat,Tarapacá,Iquique,CHI,rsssf:Arturo Prat:2007|rsssf:U. Arturo Prat:2007-2008|rsssf:Univ. Arturo Prat:2008|rsssf:Universidad Arturo Prat:2006
 Universidad Católica (reservas),Metropolitana de Santiago,Santiago,CHI,rsssf:U. Catolica B:1999-2001|rsssf:U. Católica:2000-2001|rsssf:U. Católica B:1999-2002|rsssf:Universidad Catolica B:2002-2004|rsssf:Universidad Católica:2003|rsssf:Universidad Católica B:2002-2006
 Universidad Iberoamericana,Metropolitana de Santiago,Santiago,CHI,rsssf:U. Iberoamericana:2007-2008
-Universidad San Sebastián,Biobío,Concepción,CHI,rsssf:Union San Sebastian:1996|rsssf:Universidad San Sebastian:1995|tabela:Universidad San Sebastián:1995-1996
+Universidad San Sebastián,Biobío,Concepción,CHI,rsssf:Union San Sebastian:1996|rsssf:Universidad San Sebastian:1995|tabela:Universidad San Sebastián:1995-1998
 Universidad UNIACC,Metropolitana de Santiago,Santiago,CHI,rsssf:UNIACC:2003|rsssf:Uniacc:2003|rsssf:Universidad UNIACC:2003
 Universidad de Chile (reservas),Metropolitana de Santiago,Santiago,CHI,rsssf:Universidad de Chile B:2004-2006
 Universidad de Concepción,Biobío,Concepción,CHI,rsssf:U. de Concepción:1997
@@ -161,7 +164,7 @@ Unión Española (reservas),Metropolitana de Santiago,Santiago,CHI,wikipedia:Uni
 Unión Flor Star,Valparaíso,Puchuncaví,CHI,rsssf:Union Flor Star:2004|rsssf:Unión Flor Star:2004
 Unión La Calera,Valparaíso,La Calera,CHI,lista:Unión La Calera:1990|rsssf:U. Calera:2000|rsssf:U. La Calera:1997-2000|rsssf:U.La Calera:1999-2000|rsssf:Unión La Calera:1997
 Unión Llay-Llay,Valparaíso,Llay-Llay,CHI,rsssf:Unión Llay Llay:1981
-Unión Municipal La Florida,Metropolitana de Santiago,La Florida,CHI,rsssf:Union Municipal La Florida:1994-1996|tabela:Unión Municipal La Florida:1994-1996
+Unión Municipal La Florida,Metropolitana de Santiago,La Florida,CHI,rsssf:Union Municipal La Florida:1994-1996|tabela:Unión Municipal La Florida:1994-1998
 Unión Quilpué,Valparaíso,Quilpué,CHI,rsssf:Union Quilpue:2004-2005|rsssf:Unión Quilpue:2005-2009|rsssf:Unión Quilpué:2004-2008
 Unión San Felipe (reservas),Valparaíso,San Felipe,CHI,tabela:Unión San Felipe (reservas):2012|wikipedia:Unión San Felipe B:2012
 Unión San Vicente de Tagua Tagua,O'Higgins,San Vicente de Tagua Tagua,CHI,rsssf:San Vicente:2000-2001|rsssf:U. San Vicente:2000-2001|rsssf:Unión San Vicente:2001

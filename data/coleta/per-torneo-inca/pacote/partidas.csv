@@ -183,7 +183,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0020,2015,Fase de grupos,B,3,2015-02-15,,César Vallejo,León de Huánuco,3,1,,,,,,,RSSSF,rsssf:peru2015:133,,
 2015-0021,2015,Fase de grupos,B,3,2015-02-15,,Universitario,UTC,2,1,,,,,,,RSSSF,rsssf:peru2015:135,,
 2015-0022,2015,Fase de grupos,B,3,2015-02-16,,Alianza Atlético,Cusco FC,1,2,,,,,,,RSSSF,rsssf:peru2015:138,,
-2015-0023,2015,Fase de grupos,C,2,2015-02-18,,Alianza Lima,Unión Comercio,0,0,,,,,,,RSSSF,rsssf:peru2015:114,,jogado em Huacho
+2015-0023,2015,Fase de grupos,C,2,2015-02-18,,Alianza Lima,Unión Comercio,0,0,,,,,Huacho,,RSSSF,rsssf:peru2015:114,,
 2015-0024,2015,Fase de grupos,B,4,2015-02-20,,UTC,Alianza Atlético,2,0,,,,,,,RSSSF,rsssf:peru2015:144,,
 2015-0025,2015,Fase de grupos,A,4,2015-02-20,,Universidad San Martín,Melgar,1,0,,,,,,,RSSSF,rsssf:peru2015:146,,
 2015-0026,2015,Fase de grupos,C,4,2015-02-21,,Ayacucho,Sport Loreto,4,0,,,,,,,RSSSF,rsssf:peru2015:149,,

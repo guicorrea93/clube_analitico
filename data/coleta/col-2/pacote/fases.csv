@@ -173,3 +173,4 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2026-II,1,Primeira fase,liga,,pontos_corridos,
 2026-II,2,Quadrangulares semifinais,grupos,2,pontos_corridos,
 2026-II,3,Final,mata_mata,,ida_volta,
+2026-II,4,Desempate do acesso,mata_mata,,ida_volta,

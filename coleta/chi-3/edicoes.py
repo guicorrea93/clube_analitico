@@ -112,6 +112,9 @@ _POR["2010"].fases = [(r"^Promotion/Relegation Playoff$", "Desempate do acesso e
 _POR["2008"].fases = [(r"(?i)repechaje", "Grupo do rebaixamento")]
 # CHI3-014 (25/12/2026): em 2001 só o Ferroviarios de Victoria joga (grupo Sul; "Ferroviarios (V)" e "Ferroviarios")
 _POR["2001"].nomes = {"Ferroviarios": "Ferroviarios de Victoria"}
+# CHI3-005 (parte 3b, 25/12/2026): 1997, as "First Phase Finals" (Unión La Calera x Lo Barnechea e U. de Concepción x
+# Colchagua, ida e volta; "Semifinales" na Wikipédia es_1997) são mata-mata, não a primeira fase
+_POR["1997"].fases = [(r"^First Phase Finals", "Semifinal")]
 # CHI3-008: o título de 2024
 _POR["2024"].obs = ("o Deportes Melipilla ganhou o desempate do título (0-0, 4-2 nos pênaltis, 31/10/2024), mas foi desafiliado "
                     "em 23/01/2025 pelo Tribunal da ANFP (perdeu o título e 3 pontos): campeão Deportes Concepción "

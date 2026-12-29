@@ -29,10 +29,10 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 | 1992 | 31 | 0 (0) | 0 | 0 | 10 / 0 | Ñublense | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1993 | 31 | 0 (0) | 0 | 0 | 10 / 0 | Deportes Ovalle | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1994 | 30 | 0 (0) | 0 | 0 | 5 / 0 | Deportes Linares | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1995 | 28 | 0 (0) | 0 | 0 | 6 / 0 | Magallanes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1995 | 28 | 1 (1) | 5 | 0 | 6 / 0 | Magallanes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1996 | 31 | 0 (0) | 0 | 0 | 10 / 0 | Santiago Morning | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1997 | 4 | 16 (16) | 44 | 0 | 1 / 0 | Universidad de Concepción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1998 | 2 | 1 (1) | 2 | 0 | 0 / 0 | Colchagua | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1997 | 28 | 16 (16) | 44 | 0 | 1 / 0 | Universidad de Concepción | RSSSF (chile97: tabelas só com os pontos; D-02) e jogos |
+| 1998 | 29 | 2 (2) | 4 | 0 | 0 / 0 | Colchagua | RSSSF (chile98: tabelas só com J, pontos e saldo; D-02) e jogos |
 | 1999 | 29 | 402 (402) | 1476 | 0 | 2 / 2 | Naval de Talcahuano | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2000 | 32 | 269 (269) | 826 | 0 | 1 / 0 | Unión La Calera | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2001 | 27 | 254 (254) | 755 | 0 | 2 / 1 | Lota Schwager | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -41,7 +41,7 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 | 2004 | 36 | 457 (457) | 1664 | 0 | 18 / 0 | Ñublense | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2005 | 31 | 335 (335) | 1157 | 0 | 21 / 0 | Curicó Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006 | 44 | 556 (556) | 2014 | 1 | 13 / 1 | Deportes Iquique | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2007 | 44 | 604 (604) | 2043 | 5 | 3 / 1 | San Marcos de Arica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2007 | 43 | 604 (604) | 2043 | 5 | 3 / 1 | San Marcos de Arica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2008 | 38 | 622 (622) | 1977 | 0 | 9 / 2 | Naval de Talcahuano | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2009 | 16 | 199 (199) | 590 | 0 | 5 / 0 | Unión Temuco | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2010 | 15 | 178 (178) | 533 | 0 | 5 / 0 | Magallanes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -159,30 +159,40 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 ### 1994
 
 - Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
-- fases só com a tabela publicada (sem os jogos): Final (chile94:850); Segunda fase (chile94:808); Segunda fase (chile94:820); Segunda fase (chile94:834); Segunda fase (chile94:842): os números delas entram na campanha da classificação
+- CHI3-011 (parte 3b, 25/12/2026): fases pela seção da página (a segunda fase com as liguillas do acesso dos grupos Centro-Norte e Sul-Colchagua, os grupos do rebaixamento e a liguilla final) e a classificação pela D-02: a liguilla final, as liguillas do acesso (a posição no grupo, depois os pontos), e embaixo os grupos do rebaixamento; os quatro que foram ao "final play-off for relegation" (sem tabela nem jogos na página: Iberia e Deportes Maipo ficaram, Juventud O'Higgins e Defensor de Casablanca caíram, chile94:847-856) no fim. A primeira fase só dá os pontos (fica fora dos números).
+- fases só com a tabela publicada (sem os jogos): Fase final (chile94:850); Grupo do rebaixamento Centro-Norte (chile94:834); Grupo do rebaixamento Sul-Colchagua (chile94:842); Segunda fase Centro-Norte (chile94:808); Segunda fase Sul-Colchagua (chile94:820): os números delas entram na campanha da classificação
 - rebaixados: Defensor de Casablanca, Juventud O'Higgins (fontes: Wikipédia)
 
 ### 1995
 
 - Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
-- fases só com a tabela publicada (sem os jogos): Desempate da promoção (contra a 1ª divisão) (chile95:464); Desempate da promoção (contra a 1ª divisão) (chile95:473); Desempate do rebaixamento (chile95:485); Desempate do rebaixamento (chile95:493); Final (chile95:506); Final (chile95:514): os números delas entram na campanha da classificação
+- CHI3-011 (parte 3b, 25/12/2026): fases pela seção da página e classificação pela D-02 (a liguilla final, as liguillas do acesso, os grupos do rebaixamento e, no fim, a liguilla final do rebaixamento, de onde caíram Unión Veterana e Deportes Maipo); o jogo do título (Magallanes 3-2 General Velásquez, entre os dois primeiros da liguilla final) entra como desempate do título (EXTRAS), fora da campanha. A primeira fase só dá os pontos.
+- fases só com a tabela publicada (sem os jogos): Fase final (chile95:506); Grupo do rebaixamento Centro-Norte (chile95:485); Grupo do rebaixamento Sul-Colchagua (chile95:493); Liguilla final do rebaixamento (chile95:514); Segunda fase Centro-Norte (chile95:464); Segunda fase Sul-Colchagua (chile95:473): os números delas entram na campanha da classificação
 - rebaixados: Deportes Maipo, Unión Veterana (fontes: Wikipédia e RSSSF)
 
 ### 1996
 
 - Sem os jogos nas fontes: a Wikipédia em espanhol (e a RSSSF de 1994 a 1996) só tem as tabelas.
-- fases só com a tabela publicada (sem os jogos): Fase única (chile96:1184); Fase única (chile96:1200); Fase única (chile96:1215); Final (chile96:1286); Segunda fase (chile96:1234); Segunda fase (chile96:1244); Segunda fase (chile96:1255); Segunda fase (chile96:1263); Segunda fase (chile96:1273); Segunda fase (chile96:1279): os números delas entram na campanha da classificação
+- CHI3-011 (parte 3b, 25/12/2026): fases pela seção da página (as três zonas da primeira fase, as liguillas do acesso Norte e Sul, os grupos do rebaixamento e a liguilla final) e classificação pela D-02, com os grupos do rebaixamento abaixo de todos os do acesso (o Curicó Unido, que a RSSSF marca com "*" na zona Norte, joga o "P.O. Relegation Central").
+- O Mulchén Unido abandonou na primeira fase ("+ Quit the tournament", chile96:1223 e 1227): fica no fim da classificação (importar.ORDEM_FIM).
+- fases só com a tabela publicada (sem os jogos): Fase final (chile96:1286); Fase única Centro (chile96:1200); Fase única Norte (chile96:1184); Fase única Sul (chile96:1215); Grupo do rebaixamento Centro (chile96:1263); Grupo do rebaixamento Norte (chile96:1255); Grupo do rebaixamento Sul A (chile96:1273); Grupo do rebaixamento Sul B (chile96:1279); Segunda fase Norte (chile96:1234); Segunda fase Sul (chile96:1244): os números delas entram na campanha da classificação
 - rebaixados: Deportes La Unión, Deportes Laja, Iván Mayo, Juventud Puente Alto (fontes: Wikipédia)
 
 ### 1997
 
 - Só as séries da primeira fase (ida e volta numa linha só) e a liguilla final (RSSSF); a primeira e a segunda fase só com as tabelas.
-- rebaixados das fontes não reconhecidos como clube desta edição: Juventud O'Higgins (Juventud O'Higgins, fora da edição)
+- CHI3-005 (parte 3b, 25/12/2026): a classificação tem os 28 clubes, pela D-02, com as tabelas da RSSSF (chile97:928-1038, que só dão os pontos): a liguilla final (a tabela da página), os outros seis das finais da segunda fase (ZONE 1 e 2: a posição no grupo, depois os pontos), e o resto pelos pontos das duas fases. Os números: só os pontos (as tabelas não dão jogos, vitórias nem gols), somados aos dos jogos (séries e liguilla). As tabelas da Wikipédia em espanhol (es_1997) não fecham com a RSSSF no Clausura (ex.: Trasandino 31 pontos x Deportes Los Andes 34 na RSSSF; a do grupo Sul do Apertura dá 13 jogos ao U. San Sebastián): ficam de fora. As "First Phase Finals" (as "Semifinales" da es) são mata-mata (fase "Semifinal").
+- Rebaixados: Juventud O'Higgins (ficha da es_1997 e "+ Relegated" da RSSSF), Arsenal de Recoleta e Deportes Rengo ("+ Relegated" da RSSSF e "Descendidos a Cuarta División 1998" da es_1998). O Malleco Unido também tem o "+", mas a queda foi anulada (recesso do Quintero Unido, nota da es_1998) e ele joga 1998: não marcado. O "San Bernardo Unido" das tabelas da RSSSF de 1997 e 1998 é o Deportes San Bernardo (es_1996 a es_1998).
+- rebaixados: Juventud O'Higgins (fontes: Wikipédia)
+- rebaixado (à mão, CHI3-006): Arsenal de Recoleta (RSSSF chile97:1003 e 1024 ("+ Relegated"); es_1998, "Descendidos a Cuarta División 1998": Arsenal de Recoleta, 8º da zona Centro ("retornó a su asociación de origen"))
+- rebaixado (à mão, CHI3-006): Deportes Rengo (RSSSF chile97:1012 e 1024 ("+ Relegated"); es_1998, "Descendidos a Cuarta División 1998": Deportes Rengo, 6º da zona Centro-Sul ("disuelto"))
 
 ### 1998
 
-- Só a final (RSSSF): as tabelas da página só dão jogos e pontos.
-- rebaixados das fontes não reconhecidos como clube desta edição: Arturo Prat de Hualañé; Luis Matte Larraín (Luis Matte Larraín, fora da edição)
+- Só a final (RSSSF): as tabelas da página só dão jogos, pontos e saldo.
+- CHI3-005 e CHI3-006 (parte 3b, 25/12/2026): a classificação tem os 29 clubes, pela D-02, com as tabelas da RSSSF (chile98:1004-1053, J, pontos e saldo): campeão e vice da final, os outros seis da liguilla final (a posição no grupo, depois os pontos) e o resto pelos pontos da primeira fase. Os números: J e pontos das tabelas mais os da final (V, E, D e gols ficam vazios: as tabelas não dão). Rebaixados: Luis Matte Larraín e Arturo Prat de Hualañé (ficha "descendidos" de es_1998; na es_1999 também, "Descendidos a Cuarta División", com o Juventud 2000 e o Malloco Atlético, que "retornó a su asociación de origen", e o Deportes San Bernardo; a RSSSF não marca queda). As tabelas da Wikipédia em espanhol (es_1998) não fecham com a RSSSF (Trasandino 21 jogos e 51 pontos x 27 e 70; Juventud 2000 13º e Arturo Prat 14º, ao contrário da RSSSF): ficam de fora.
+- CHI3-005 (parte 3b): a final tem dois jogos ("Barnechea - Deportes Colchagua 1-1 0-2", chile98:1057, ida e volta numa linha só, que o leitor lia como um jogo de 0-2): Barnechea 1-1 Colchagua e Colchagua 2-0 Barnechea, o mando da Wikipédia em espanhol. Sem data: a RSSSF dá a final entre 29/11 e 08/12/1998 e a Wikipédia, 25/11 e 29/11/1998 (as fontes não fecham).
+- rebaixados: Arturo Prat de Hualañé, Luis Matte Larraín (fontes: Wikipédia)
 
 ### 1999
 
@@ -234,6 +244,7 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 ### 2003
 
 - Iberia e Malleco Unido: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
+- CHI3-013 (parte 3b, 25/12/2026): o Apertura é torneio preliminar (os quatro primeiros de cada zona ganham de 1 a 3 pontos de bônus para o Clausura, chile03:2471-2474) e o título sai da fase final do Clausura: as fases do Apertura (semifinais, finais) não contam como fase alcançada; a ordem é a da tabela da fase final do Clausura (chile03:3126) e depois a campanha. A Universidad Católica (reservas), semifinalista do Apertura, deixa de ficar acima de UNIACC e Constitución Unido, que jogaram a fase final.
 - tabela publicada x jogos — chile03:2167: Iberia tabela [6, 5, 0, 1, 13, 8] jogos [6, 4, 1, 1, 13, 8] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile03:2167: Malleco Unido tabela [6, 2, 3, 1, 12, 9] jogos [6, 3, 2, 1, 12, 9] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - decidido fora de campo — Deportes Quilicura Selección Palestina (Chile) (2003-09-14): awarded 2-0
@@ -290,6 +301,7 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 ### 2007
 
 - Deportes Santa Cruz e Graneros Unido: a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos).
+- CHI3-006 (parte 3b, 25/12/2026): o "Arturo Prat" dos playoffs da zona Norte (chile07:3154-3199, com Alto Hospicio, Tocopilla e San Marcos) é a Universidad Arturo Prat de Iquique, 2ª do grupo Norte na mesma página; antes caía no Arturo Prat de Punta Arenas, um cadastro a mais na edição.
 - tabela publicada x jogos — chile07:2239: Deportes Santa Cruz tabela [26, 14, 3, 9, 55, 36] jogos [26, 14, 3, 9, 54, 36] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile07:2239: Graneros Unido tabela [26, 2, 6, 18, 31, 81] jogos [26, 2, 6, 18, 31, 80] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - decidido fora de campo — Peñalolén Deportes Cerro Navia (2007-04-15): awarded 1-0, originally 2-3

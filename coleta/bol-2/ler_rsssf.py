@@ -53,9 +53,11 @@ FASES = [
 ]
 
 # fases de um trecho só (página, linha inicial): 2024, os mata-matas dentro das ligas departamentais da 1ª etapa
-# ("Semifinals", "Third Place Match", "Final" de Cochabamba, La Paz, Potosí e Tarija) não são os da etapa nacional
+# ("Semifinals", "Third Place Match", "Final" de Cochabamba, La Paz, Potosí e Tarija) não são os da etapa nacional.
+# BOL2-002 (25/12/2026): "Mata-mata departamental" (era "Desempate departamental"): é fase da 1ª etapa, que conta na
+# campanha de todos os clubes dela (como a "Quadrangular departamental" de 2026), e não desempate
 FASES_TRECHO: dict[tuple[str, int], list[tuple[str, str]]] = {
-    ("bol2024", 1117): [(r"^(Semifinals|Final(\s*\[[^\]]*\])?$|Third Place)", "Desempate departamental"),
+    ("bol2024", 1117): [(r"^(Semifinals|Final(\s*\[[^\]]*\])?$|Third Place)", "Mata-mata departamental"),
                         (r"^Grupo \d", "")],   # o grupo do departamento seguinte volta à 1ª etapa
 }
 

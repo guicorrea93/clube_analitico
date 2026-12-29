@@ -68,7 +68,7 @@ CLUBES: dict[str, tuple[str, str]] = {
     "Nacional Carabobo": ("Valencia", "Carabobo"), "Academia Puerto Cabello": ("Puerto Cabello", "Carabobo"),
     "Aragua FC": ("Maracay", "Aragua"), "Aragua FC (1966)": ("Maracay", "Aragua"), "Saman de Aragua": ("Maracay", "Aragua"),
     "GV Maracay": ("Maracay", "Aragua"), "Arroceros de Calabozo": ("Calabozo", "Guárico"), "Deportivo Tuy": ("Ocumare del Tuy", "Miranda"),
-    "Atlético Falcón": ("Coro", "Falcón"), "Falcón FC": ("Coro", "Falcón"), "LALA FC": ("Guanare", "Portuguesa"),
+    "Atlético Falcón": ("Coro", "Falcón"), "Falcón FC (Venezuela)": ("Coro", "Falcón"), "LALA FC": ("Guanare", "Portuguesa"),
     # Zulia
     "Zulia FC": ("Maracaibo", "Zulia"), "Unión Atlético Maracaibo": ("Maracaibo", "Zulia"), "Maracaibo FC": ("Maracaibo", "Zulia"),
     "Petroleros del Zulia": ("Maracaibo", "Zulia"), "Atlético Zulia": ("Maracaibo", "Zulia"), "Zulianos": ("Maracaibo", "Zulia"),
@@ -184,7 +184,10 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"arroceros de calabozo( fc)?", "Arroceros de Calabozo", 1980, 2100),
     (r"(dep(ortivo)? )?tuy", "Deportivo Tuy", 1980, 2100),
     (r"atletico falcon", "Atlético Falcón", 1970, 2100),
-    (r"falcon fc", "Falcón FC", 1970, 2100),
+    # VEN2-008 (parecer de 23/12/2026, parte 3b; opção A do Guilherme, 26/12/2026): "Falcón FC (Venezuela)", nome único
+    # no mundo (D-35: sem acento e sem pontuação, "Falcón FC" e o "Falcon FC" de Barra dos Coqueiros, BRA, viravam o mesmo
+    # nome no painel); mesmo padrão do "América FC (Venezuela)"
+    (r"falcon fc", "Falcón FC (Venezuela)", 1970, 2100),
     (r"lala fc", "LALA FC", 2000, 2100),
     # Zulia
     (r"zulia fc|zulia$", "Zulia FC", 1960, 2100),

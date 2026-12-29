@@ -86,6 +86,11 @@ def linhas(pagina: str) -> tuple[str, ...]:
                 ls[k] = f"{l[:a].rstrip()}  {l[a:b].rstrip()}  {l[b:].strip()}"
     if pagina in ("peru31", "peru32", "peru33", "peru34"):   # "... - 33 - 5.75 - 38.75": pontos, bônus da liga de reservas e total
         ls = [re.sub(r"(\s[-–]\s*\d{1,2})\s*[-–]\s*\d{1,2}(?:\.\d+)?\s*[-–]\s*\d{1,2}(?:\.\d+)?(?=\s*(?:\[|$))", r"\1", l) for l in ls]
+    # pênaltis no fim da linha ("Alianza Lima - Hungaritos Agustinos   0-0 (4-2)p", Liguilla Regional de 1986): o leitor
+    # comum só lê o "(4-2)p" com texto depois e o placar dos pênaltis se perdia; vira "0-0  [4-2 pen]" (parte 3b do parecer
+    # de 23/12/2026). A ida e volta numa linha ("0-0 / 1-1 (8-7)p") fica como está (EXTRAS)
+    ls = [re.sub(r"(?<!/ )(?<=\s)(\d{1,2}-\d{1,2})\s*\((\d{1,2})-(\d{1,2})\)p\s*$", r"\1  [\2-\3 pen]", l)
+          if not re.search(r"\d\s*/\s*\d", l) else l for l in ls]
     for (pg, n), (antes, depois, _motivo) in CONSERTA_TEXTO.items():
         if pg == pagina:
             assert antes in ls[n], f"{pagina}:{n} mudou: {ls[n]!r}"

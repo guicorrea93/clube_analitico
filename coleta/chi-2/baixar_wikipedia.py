@@ -33,6 +33,8 @@ PAGINAS = {
     "2017-T": "Torneo Transición de la Primera B de Chile 2017",
     **{str(a): f"{_PB} {a}" for a in range(2018, 2025)},
     "2025": "Liga de Ascenso de Chile 2025", "2026": "Liga de Ascenso de Chile 2026",
+    # CHI2-025 (parte 3b, 25/12/2026): o anexo com as datas da fase regular de 2014-15 (a página da temporada só remete a ele)
+    "2014-15-resultados": "Anexo:Primera B de Chile 2014-2015 - Resultados de la Fase Regular",
 }
 
 

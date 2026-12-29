@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 8563 (8554 com placar); **gols:** 26427; **gols com autor:** 21218 (80%); **cartões:** 5255.
 - **Clubes:** 77; **artilheiros:** 81 edições com artilheiro (91 linhas, com empates).
 - **Classificação final:** 94 edições; **tabelas publicadas guardadas para conferência:** 1626 linhas.
-- **No banco:** sim; **último commit do pacote:** 8c115538f.
+- **No banco:** sim; **último commit do pacote:** e9465198d.
 - **Observação da competição:** 1ª divisão boliviana de 1950 a 2025, uma edição por título: liga de La Paz (1950-1953), Torneo Integrado (1954-1957), Certamen Mixto (1957/58), campeonato nacional (1958-1976, Copa Simón Bolívar a partir de 1960; sem campeonato em 1962) e liga profissional (1977 em diante; Apertura, Clausura e Adecuación dão título de 2003 a 2019 e em 2022). Jogos de 1950, 1953, 1971, 1977 e 1990 em diante (incompletos em 1990-1994); nos outros anos, campeão, vice e a tabela final da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -46,7 +46,7 @@ Nas edições com jogos incompletos (incompleta), a classificação é a tabela 
 
 **Clubes:** nome pelo qual o clube é conhecido (Bolívar, The Strongest, Jorge Wilstermann, Oriente Petrolero). Homônimos levam a cidade: os Universitarios (de La Paz, Sucre, Potosí, Beni, Pando e Vinto), Ferroviario de La Paz, Municipal de La Paz, Internacional de Oruro (1957) e de La Paz (1958-1960), Litoral de La Paz e de Cochabamba, Petrolero de Cochabamba e de Yacuiba, Primero de Mayo de La Paz e de Potosí. O mesmo clube com outro nome fica com o atual: Deportivo Chaco = Chaco Petrolero; Universidad Iberoamericana = Iberoamericana; CDT Real Oruro = Real Oruro; Atlético Palmaflor = Palmaflor.
 
-**Regras:** o placar é o da fonte de base (RSSSF ou Wikipédia). Jogo decidido no tribunal leva o placar dado (`awd`), com o de campo na observação; "awarded to X (originally 0-0)" vira vitória de X com os gols do campo, como a tabela conta. Ida e volta numa linha só ("A 1-0 0-4 B") vira dois jogos, com os gols de A primeiro e o mando da volta presumido. Pontos: 2 por vitória até 1994 e 3 a partir de 1995. Nas edições sem jogos, campeão e vice da lista ficam em 1º e 2º mesmo quando não estão na tabela usada (sem a campanha).
+**Regras:** o placar é o da fonte de base (RSSSF ou Wikipédia). Jogo decidido no tribunal leva o placar dado (`awd`), com o de campo na observação; "awarded to X (originally 0-0)" vira vitória de X com os gols do campo, como a tabela conta. Ida e volta numa linha só ("A 1-0 0-4 B") vira dois jogos, com os gols de A primeiro e o mando da volta presumido. Pontos: 2 por vitória até 1994 e 3 a partir de 1995. Os desempates (fases que começam por "Desempate") não contam na tabela; a ordem entre os empatados continua decidida por eles (RC5-137). Nas edições sem jogos, campeão e vice da lista ficam em 1º e 2º mesmo quando não estão na tabela usada (sem a campanha).
 
 ## 3. Conferência
 
@@ -297,10 +297,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1974: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
 - 1975: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
 - 1980: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
-- 1981: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
+- 1981: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF); vice = finalista (D-54; pela lista: a edição não tem os jogos da final); a FBF deu o subcampeonato a The Strongest (Wikipédia em espanhol)
 - 1982: vice = finalista (D-54); a FBF deu o subcampeonato a Blooming (Wikipédia em espanhol); as fontes brigam nas datas: a Wikipédia em espanhol (base dos jogos) dá a final Bolívar x Wilstermann em 12 e 16/12 e a definição do subcampeonato Wilstermann x Blooming em 19 e 23/12; a RSSSF (bolhist) dá Wilstermann x Blooming como semifinal (2-0 e 0-0, 2 e 6/12) e a final em 19 e 23/12
 - 1983: vice = finalista (D-54); a FBF deu o subcampeonato a Blooming (Wikipédia em espanhol)
-- 1984: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF)
+- 1984: sem jogos: nenhuma fonte pública traz os jogos deste ano (só o campeão, o vice e a tabela final da RSSSF); vice = finalista (D-54; pela lista: a edição não tem os jogos da final); a FBF deu o subcampeonato a Oriente Petrolero (Wikipédia em espanhol)
 - 1985: vice = finalista (D-54); a FBF deu o subcampeonato a Jorge Wilstermann (Wikipédia em espanhol)
 - 1991: vice = finalista (D-54); a FBF deu o subcampeonato a San José (Wikipédia em espanhol)
 - 1997: vice = finalista (D-54); a FBF deu o subcampeonato a Oriente Petrolero (Wikipédia em espanhol)
@@ -522,7 +522,8 @@ Regras do guia internacional (docs/agentes-internacionais-COMECE-AQUI.md, seçã
   "31 de Octubre de Oruro" (1975), "Stormers" (Sucre) e "Stormers Petrolero" (Potosí);
 - o mesmo clube com outro nome em outra época fica com o nome atual: Deportivo Chaco (até 1962) é o Chaco Petrolero;
   Universidad Iberoamericana é o Iberoamericana; CDT Real Oruro / CD Totora Real Oruro é o Real Oruro; Atlético Palmaflor
-  (Palmaflor del Trópico) é o Palmaflor;
+  (Palmaflor del Trópico) é o Palmaflor; "Universidad Santa Cruz" (1969-1972) é a Universidad Cruceña da bol-2 (D-131) e o
+  "Francesa" de 1975 é a Fancesa (D-132);
 - nomes curtos das páginas: "Oriente", "Chaco", "Strongest", "Wilstermann", "Independiente" (Independiente Petrolero),
   "Municipal", "Petrolero" (o de Cochabamba até 1993), "Universitario" (depende do ano);
 - de 1995 a 1998 as páginas da RSSSF põem a cidade antes do clube ("Cochabamba Wilstermann", "Santa Cruz Blooming"): a

@@ -597,6 +597,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 ### 2013
 
 - Falta na página o River Plate x 12 de Octubre (as tabelas contam). Independiente CG e River Plate: um resultado diferente (1-0 para um lado ou para o outro) e Paranaense: 1 gol — a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol).
+- Fica o placar da Wikipédia (D-13) do General Caballero 0-3 Sport Colombia (rodada 25, 21/09/2013), que o Soccerway dá 0-2: a tabela da Wikipédia (wiki-es_2013:264) fecha com o 0-3 nos dois clubes, mas é da mesma página; sem 3ª fonte (PAR2-020).
 - tabela publicada x jogos — wiki-es_2013:264: 12 de Octubre tabela [30, 14, 9, 7, 45, 28] jogos [29, 14, 8, 7, 43, 25] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2013:264: Independiente de Campo Grande tabela [30, 12, 11, 7, 34, 32] jogos [30, 13, 11, 6, 35, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2013:264: Paranaense FC tabela [30, 10, 10, 10, 34, 38] jogos [30, 10, 10, 10, 33, 38] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -704,6 +705,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 ### 2025
 
 - Sportivo Carapeguá: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol).
+- Fica a data da Wikipédia (23/06/2025, a mesma célula com rowspan do Sportivo Carapeguá x Guaraní, rodada 14) do Independiente de Campo Grande 1-2 Deportivo Capiatá, que o Transfermarkt dá em 25/06 (achado da revisão; sem 3ª fonte, D-13) (PAR2-020).
 - tabela publicada x jogos — wiki-es_2025:269: Sportivo Carapeguá tabela [30, 7, 13, 10, 39, 45] jogos [30, 7, 13, 10, 39, 46] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - rebaixados: Guaraní de Fram, Pastoreo, River Plate de Asunción (fontes: Wikipédia)
 

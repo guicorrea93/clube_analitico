@@ -31,9 +31,10 @@ import rebaixados_sul  # noqa: E402
 from clubes_ven2 import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao, PASTA_DADOS  # noqa: E402
-from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
+from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, TOPS_CONFERIDOS  # noqa: E402
+import ligafutve  # noqa: E402
 from ler_rsssf import campeoes, ranking, fim_padrao, linhas as linhas_rsssf  # noqa: E402
-from rsssf_sul import chave  # noqa: E402
+from rsssf_sul import chave, nota_intervalo  # noqa: E402
 
 PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"
 # ordem das fases (quanto maior, mais longe o clube chegou). Os torneios do ano (Apertura e Clausura) ficam no nível 0 e as
@@ -45,10 +46,26 @@ NIVEL_FASE = {"": 0, "Segunda fase": 1, "Desempate do 2º lugar": 0, "Desempate 
               "Hexagonal final": 5, "Semifinal": 5, "Final": 6}
 
 
-def nivel_fase(f: str) -> int:
+def nivel_fase(f: str, temporada: str = "") -> int:
+    if f in NIVEL_EDICAO.get(temporada, {}):
+        return NIVEL_EDICAO[temporada][f]
     if ": " in f:
         return min(NIVEL_FASE.get(f.split(": ", 1)[1], 0), 5)
     return NIVEL_FASE.get(f, 0)
+
+
+# VEN2-010 (parte 3b): em 2005/06 e 2006/07 o título e o acesso saem da tabela do Clausura ("Championship Zone", a última
+# fase de liga); a final do Apertura não passa à frente dela. Abaixo do campeão e do vice, a ordem da tabela do Clausura;
+# depois os que não o jogaram
+NIVEL_EDICAO: dict[str, dict[str, int]] = {"2005/06": {"Clausura": 1, "Apertura: Final": 0},
+                                           "2006/07": {"Clausura": 1, "Apertura: Final": 0}}
+# fonte do jogo e da tabela pelo prefixo do texto
+_ROTULO = {"wikipedia": "Wikipédia (es)", "ligafutve": "Liga FUTVE", "soccerway": "Soccerway"}
+
+
+def _base(texto: str) -> str:
+    return "wikipedia" if texto.startswith("wiki") else "ligafutve" if texto.startswith("ligafutve") else \
+        "soccerway" if texto.startswith("soccerway") else "rsssf"
 
 
 WIKI: dict[str, str] = {}
@@ -157,7 +174,7 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     nivel: dict[str, int] = defaultdict(int)
     for j in jogos:
         for x in (j["m"], j["v"]):
-            nivel[x] = max(nivel[x], nivel_fase(j["fase"]))
+            nivel[x] = max(nivel[x], nivel_fase(j["fase"], e.temporada))
     # campeão pela lista da RSSSF (colchamp.html)
     camp_txt = e.campeao_rsssf or cps.get(e.temporada, "")
     campeao = clube(camp_txt, e.ano_inicio) if camp_txt else None
@@ -216,8 +233,22 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "ajuste": aj_c, "aj_motivo": aj_m, "obs": OBS_CLASSIF.get((e.temporada, c), notas.get(c, "")),
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
-        fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+        nf = {**NIVEL_FASE, **NIVEL_EDICAO.get(e.temporada, {})}
+        fases = ordem_final.ordem_fases(p, p["jogos"], nf, eh_mata, pv)
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
+        # item 3 da parte 3b: os clubes do grupo do rebaixamento na ordem dele (tabela publicada), no fim (comum desde a parte
+        # 3a: ordem_final.ordem_rebaixamento); só quando todas as tabelas publicadas do grupo fecham com os jogos (2017: a do
+        # grupo Oriental não fecha, e a ordem dos jogos põe o Margarita à frente do Chicó, ao contrário da tabela: fica como
+        # estava, pelos pontos da campanha)
+        reb = [tb for tb in p["tabelas"] if "t" in tb and tb["t"].fase == "Grupo do rebaixamento"]
+        cl_reb = {x for j in p["jogos"] if j["fase"] == "Grupo do rebaixamento" for x in (j["m"], j["v"])}
+        if reb and all(tb.get("ok") for tb in reb) and cl_reb <= {r["clube"] for tb in reb for r in tb["linhas"]}:
+            ordem_final.ordem_rebaixamento(p, linhas, nivel, nf, eh_mata, pv, com_jogos=True)
+        elif reb:
+            p.setdefault("log_punicoes", []).append(
+                "grupo do rebaixamento fora da ordem dele (ordem_final.ordem_rebaixamento): a tabela publicada de "
+                + ", ".join(f"{tb['t'].grupo or 'grupo único'} ({tb['fonte']}:{tb['t'].linha})" for tb in reb if not tb.get("ok"))
+                + " não fecha com os jogos; a ordem fica pelos pontos da campanha")
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
@@ -285,8 +316,15 @@ def gravar(eds: list[dict]) -> None:
         e, p = d["e"], d["p"]
         eid = id_edicao(e)
         fases = d["fases"]
-        ordem_f = sorted(fases, key=lambda f: (f.startswith("Desempate"), nivel_fase(f),
-                                               min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]), default=0)))
+        # VEN2-018 (parte 3b): com data em todas as fases, a ordem é a do 1º jogo de cada uma (Apertura e a sua final antes do
+        # Clausura; no mesmo dia, a fase mais alta antes: 2017, o hexagonal e o grupo do rebaixamento); sem isso, como antes
+        datas_f = {f: min((j["j"].data for j in p["jogos"] if j["fase"] == f and j["j"] and j["j"].data), default=None)
+                   for f in fases}
+        if all(datas_f[f] for f in fases if not f.startswith("Desempate")):
+            ordem_f = sorted(fases, key=lambda f: (f.startswith("Desempate"), datas_f[f] or "", -nivel_fase(f, e.temporada)))
+        else:
+            ordem_f = sorted(fases, key=lambda f: (f.startswith("Desempate"), nivel_fase(f),
+                                                   min((j["j"].linha for j in p["jogos"] if j["fase"] == f and j["j"]), default=0)))
         for k, f in enumerate(ordem_f, 1):
             js = [j for j in p["jogos"] if j["fase"] == f]
             grupos = sorted({j["grupo"] for j in js if j["grupo"] and j["grupo"] != "Interzonal"})
@@ -326,7 +364,7 @@ def gravar(eds: list[dict]) -> None:
             ex = j.get("extra")
             usados |= {j["m"], j["v"]}
             if x:
-                pref = "wikipedia" if x.texto.startswith("wiki") else "rsssf"
+                pref = _base(x.texto)
                 nomes_fonte[j["m"]][f"{pref}:{x.mandante}"].append(e.ano_inicio)
                 nomes_fonte[j["v"]][f"{pref}:{x.visitante}"].append(e.ano_inicio)
             gm, gv = j["gm"], j["gv"]
@@ -377,8 +415,12 @@ def gravar(eds: list[dict]) -> None:
             estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
             cidade = (ex or {}).get("cidade")
             rodada, data, hora = (x.rodada if x else None), (x.data if x else ex.get("data")), None
-            base = ("wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else "rsssf"
-            fonte_id = ((f"wikipedia:{x.texto[5:]}" if base == "wikipedia" else f"rsssf:{x.texto}") if x else ex["fonte_id"])
+            base = _base(x.texto) if x else "rsssf"
+            fonte_id = ((f"wikipedia:{x.texto[5:]}" if base == "wikipedia" else
+                         f"{base}:{x.texto.split('_', 1)[1]}" if base in ("ligafutve", "soccerway") else f"rsssf:{x.texto}")
+                        if x else ex["fonte_id"])
+            if x and getattr(x, "sw_id", None):   # parte 3b: o jogo casado com o Soccerway (a data dele, VEN2-019)
+                fonte_id += f" {x.sw_id}"
             k = idx[id(j)]
             go = og["ligado"].get(k)
             if go:
@@ -408,10 +450,16 @@ def gravar(eds: list[dict]) -> None:
                     if c["jogador"]:
                         L["cartoes"].append([pid, j["m"] if c["lado"] == "home" else j["v"], c["jogador"], c["minuto"], c["acrescimo"],
                                              c["cor"], "ESPN"])
+            # D-228 (25/12/2026): a página dá só o intervalo; a data que o leitor deu (o 1º dia, para casar com a ESPN e o
+            # ogol, como antes) sai: fica a da ESPN ou a do ogol, se o jogo casou; senão, sem data e com o intervalo
+            if x and getattr(x, "data_intervalo", False) and getattr(x, "data_entre", None) and data == x.data:
+                data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
+                if not data:
+                    obs.append(nota_intervalo(x.data_entre))
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,
-                                  {"wikipedia": "Wikipédia (es)"}.get(base, "RSSSF"), fonte_id,
+                                  _ROTULO.get(base, "RSSSF"), fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else texto_autores,
                                   "; ".join(o for o in obs if o)])
         # classificação final
@@ -433,20 +481,28 @@ def gravar(eds: list[dict]) -> None:
             for r in tb["linhas"]:
                 # clube só da tabela (ex.: Hurlingham 1891, que abandonou sem jogar) também entra no clubes.csv
                 if r["clube"] in CLUBES:
-                    pref = "wikipedia" if tb["fonte"].startswith("wiki") else "rsssf"
+                    pref = _base(tb["fonte"])
                     so_tabela[r["clube"]][f"{pref}:{r['nome']}"].append(e.ano_inicio)
-                L["tabelas_publicadas"].append([e.temporada, nome_fase(tb["t"].fase, fases) if tb["fonte"].startswith(("venez", "wiki")) else "classificação final",
+                L["tabelas_publicadas"].append([e.temporada, nome_fase(tb["t"].fase, fases) if tb["fonte"].startswith(("venez", "wiki", "ligafutve")) else "classificação final",
                                                 tb["t"].grupo, r["pos"], r["nome"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"],
                                                 r["gc"], r["pts"], (f"Wikipédia (es) ({tb['fonte'][5:]}, linha {tb['t'].linha})" if tb["fonte"].startswith("wiki")
+                                                                     else f"Liga FUTVE ({ligafutve.PAGINAS[tb['fonte'][10:]][2]})"
+                                                                     if tb["fonte"].startswith("ligafutve")
                                                                      else f"RSSSF ({tb['fonte']}, linha {tb['t'].linha})")])
         # artilheiros: lista da RSSSF (até 2007); sem ela, a da Wikipédia em espanhol (CO-017, 2008 em diante, com o clube
         # tirado dos gols com autor); sem as duas, a contagem dos gols com autor (quando quase todos os gols têm autor)
         tops = TOPS.get(e.temporada)
-        if e.temporada in TOPS_FICHA:   # ven-2: o artilheiro da ficha da Wikipédia (2002/03 a 2016)
+        if e.temporada in TOPS_FICHA and e.temporada not in TOPS_CONFERIDOS:
+            # VEN2-016 (D-75, parte 3b): sem 2ª fonte (2007/08: a RSSSF só tem o Apertura; 2010/11: só o Apertura; 2011/12
+            # a 2016: a RSSSF não tem a temporada), o artilheiro da ficha não entra
+            jog, cls, ng = TOPS_FICHA[e.temporada]
+            d["log"].append(f"artilheiro da ficha da Wikipédia ({jog}, {ng} gols) fora do pacote: sem 2ª fonte (D-75, VEN2-016)")
+        elif e.temporada in TOPS_FICHA:   # ven-2: o artilheiro da ficha da Wikipédia, conferido com a RSSSF (2002/03 a 2009/10)
             jog, cls, ng = TOPS_FICHA[e.temporada]
             cs = [clube(c_, e.ano_inicio) or c_ for c_ in cls]
             # com dois clubes na temporada (2002/03 a 2004/05), fica o primeiro da ficha; o outro vai para o relatório
-            L["artilheiros"].append([e.temporada, jog, cs[0] if cs else "", ng, "Wikipédia (es), ficha da temporada"])
+            L["artilheiros"].append([e.temporada, jog, cs[0] if cs else "", ng,
+                                     f"Wikipédia (es), ficha da temporada; RSSSF ({TOPS_CONFERIDOS[e.temporada]}, Topscorers)"])
             if len(cs) > 1:
                 d["log"].append(f"artilheiro {jog} ({ng}) jogou por {' e '.join(cs)} na temporada (ficha da Wikipédia); "
                                 f"o artilheiros.csv leva o primeiro")
@@ -536,7 +592,7 @@ def esperados(d: dict) -> int:
         return 0
     for tb in p["tabelas"]:
         if tb.get("ok") is not None and not (tb.get("acumulada") or tb.get("parcial") or tb.get("desempate")) and                 {r["clube"] for r in tb["linhas"]} == set(d["clubes"]):
-            fase = tb["t"].fase if tb["fonte"].startswith(("venez", "wiki")) else ""
+            fase = tb["t"].fase if tb["fonte"].startswith(("venez", "wiki", "ligafutve")) else ""
             n_tab = sum(r["j"] for r in tb["linhas"]) // 2
             n_fase = sum(1 for j in p["jogos"] if j["fase"] == fase)
             if n_tab > n_fase + 10:   # CO-022: tabela do ano inteiro (acumula as fases): não soma as outras fases de novo

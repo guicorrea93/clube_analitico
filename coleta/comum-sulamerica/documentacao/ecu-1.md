@@ -58,10 +58,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1950s | 1 | 8 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1960s | 10 | 757 | 5% | 0% | 40% | 0% | 0% | 0% | 0% | 0.0 |
+| 1960s | 10 | 757 | 4% | 0% | 40% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 1954 | 0% | 0% | 54% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 2732 | 84% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 2404 | 90% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
+| 1990s | 10 | 2404 | 88% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 11 | 2148 | 100% | 46% | 99% | 46% | 35% | 0% | 70% | 1.3 |
 | 2010s | 10 | 2650 | 100% | 100% | 79% | 100% | 94% | 0% | 39% | 2.3 |
 | 2020s | 6 | 1522 | 100% | 100% | 79% | 100% | 100% | 1% | 83% | 4.6 |
@@ -337,8 +337,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/ecu-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 28)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 29)
 
+- **ecua69 · 142:** «[Jan  1]» → «[date?]»: RC5-134: data impossível na página (1º de janeiro entre setembro e novembro): os 7 jogos da 13ª rodada ficam sem data
 - **ecua99 · 501:** «No Descenso:» → «Liguilla No Descenso»: título curto: os 30 jogos da liguilla do rebaixamento iam para a "Final" (EC-006)
 - **ecua63 · 64:** «Final» → «Final Round»: grupo final de pontos corridos, não mata-mata (EC-007)
 - **ecua66 · 90:** «Final» → «Final Round»: grupo final de pontos corridos, não mata-mata (EC-007)

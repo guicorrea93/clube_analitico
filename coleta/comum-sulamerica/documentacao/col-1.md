@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 101, de 1948 a 2025 Finalización; 6 sem jogos.
-- **Jogos:** 23808 (23796 com placar); **gols:** 63534; **gols com autor:** 22905 (36%); **cartões:** 40533.
+- **Jogos:** 23800 (23788 com placar); **gols:** 63516; **gols com autor:** 22905 (36%); **cartões:** 40533.
 - **Clubes:** 42; **artilheiros:** 100 edições com artilheiro (123 linhas, com empates).
 - **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 2422 linhas.
 - **No banco:** sim; **último commit do pacote:** 8c115538f.
@@ -47,7 +47,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 53.
 - **Edições com alguma tabela divergente** (40; motivo no relatório, na edição): 1948, 1949, 1950, 1951, 1952, 1954, 1956, 1957, 1958, 1959, 1960, 1962, 1963, 1964, 1965, 1966, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988, 1990, 1995/96, 1999, 2003 Apertura, 2012 Finalización.
 - **Edições sem tabela para conferir** (8): 1987, 1989, 1991, 1992, 1993, 1994, 1995, 1998.
-- **Edições com menos jogos que o esperado:** 1952 (209 de 210), 1964 (311 de 312), 1995/96 (463 de 464).
+- **Edições com menos jogos que o esperado:** 1952 (209 de 210), 1964 (311 de 312), 1995/96 (455 de 456).
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 2007 Finalización (189 de 188), 2009 Apertura (189 de 188), 2009 Finalización (189 de 188), 2010 Finalización (189 de 188).
 
 ## 4. Cobertura de cada campo, por década
@@ -61,7 +61,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 3196 | 87% | 0% | 88% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 3646 | 22% | 0% | 42% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 2584 | 20% | 0% | 71% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 1985 | 92% | 0% | 85% | 0% | 0% | 0% | 2% | 0.0 |
+| 1990s | 10 | 1977 | 91% | 0% | 85% | 0% | 0% | 0% | 2% | 0.0 |
 | 2000s | 18 | 3825 | 100% | 44% | 99% | 44% | 44% | 0% | 99% | 1.2 |
 | 2010s | 20 | 3969 | 100% | 97% | 94% | 97% | 97% | 50% | 87% | 5.6 |
 | 2020s | 11 | 2413 | 100% | 100% | 96% | 100% | 100% | 70% | 99% | 5.7 |
@@ -425,7 +425,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/col-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 94)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 102)
 
 - **1957 · wiki-es_1957:1090:** [anulado, fase = Octogonal (cancelado)] octogonal cancelado depois de 3 rodadas ("Octogonal (Cancelado)") (CO-013)
 - **1957 · wiki-es_1957:1094:** [anulado, fase = Octogonal (cancelado)] octogonal cancelado depois de 3 rodadas ("Octogonal (Cancelado)") (CO-013)
@@ -521,6 +521,14 @@ Registradas em `coleta/col-1/explicacoes.py`; cada uma também aparece no relat�
 - **1999 · col99:678:** [fase = Final do Finalización] final do Clausura (Medellín x Nacional), não a do ano (CO-014)
 - **2008 Apertura · col08:328:** [descartado] jogo suspenso e completado depois: fica a linha do jogo completo (CO-021)
 - **2013 Finalización · col2013:795:** [descartado] jogo suspenso pela chuva e completado depois (CO-021)
+- **1995/96 · col96:277:** [descartado] 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- **1995/96 · col96:278:** [descartado] 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- **1995/96 · col96:279:** [descartado] 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- **1995/96 · col96:280:** [descartado] 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- **1995/96 · col96:281:** [descartado] 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- **1995/96 · col96:282:** [descartado] 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- **1995/96 · col96:283:** [descartado] 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- **1995/96 · col96:284:** [descartado] 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 1)
 
@@ -573,7 +581,7 @@ Registradas em `coleta/col-1/explicacoes.py`; cada uma também aparece no relat�
 - **1959:** CO-022: falta um Quindío x Tolima (o par tem 3 dos 4 jogos; o Tolima recebeu duas vezes): pela tabela da RSSSF (col59:20) o Quindío ganhou 1-0 em casa; nenhuma fonte traz o jogo, que fica de fora
 - **1964:** CO-022: falta um Quindío x Cali (o par tem 3 dos 4 jogos; o Cali recebeu duas vezes): pela tabela da RSSSF (col64:14) foi 3-3; nenhuma fonte traz o jogo, que fica de fora
 - **1990:** CO-022: falta um Pereira x Cúcuta no Apertura (só o Cúcuta 0-1 Pereira da 13ª rodada; o Pereira não recebe o Cúcuta): pela tabela da RSSSF (col90:17 e a geral col90:55) o Pereira ganhou 1-0; nenhuma fonte traz o jogo, que fica de fora
-- **1995/96:** CO-022: as tabelas dos grupos A e B da Copa Mustang I (col96:324 e :337) contam 18 jogos por clube; os jogos da página dão 19 (as 18 fechas e a fecha 18 de bônus, "bonus round, returns Fecha 17", col96:309), e tirar a fecha de bônus não fecha as tabelas: a página não diz que jogo cada tabela deixa de fora
+- **1995/96:** CO-022 e RC5-028: as tabelas dos grupos A e B da Copa Mustang I depois das fechas de bônus (col96:324 e :337, 18 jogos por clube) fecham com os jogos, sem a 2ª cópia da "Fecha 16 (derbies)" (col96:277-284). As tabelas de antes do bônus (col96:167 e :288, 16 jogos) contam as duas rodadas interzonais ("Oct 10 (A vs B)" e a Fecha 16, contra clubes do outro grupo), e a conferência só soma os jogos entre os clubes da tabela: por isso dá "faltam 2 jogos" em todos
 
 ### Identidade dos clubes
 

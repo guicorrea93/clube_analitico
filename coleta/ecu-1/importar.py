@@ -29,7 +29,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
-from rsssf_sul import chave  # noqa: E402
+from rsssf_sul import chave, nota_intervalo  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
 # de cada um ficam no nível 0: decidem vaga nas finais do campeonato, não o título
@@ -108,6 +108,7 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     if not campeao and camp_txt:
         log.append(f"campeão da lista da RSSSF não reconhecido: {camp_txt}")
     final = classificacao(e, p, calc, nivel, campeao, clubes)
+    log += p.pop("log_reb", [])
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
             "final": final, "fases": fases}
 
@@ -182,6 +183,18 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         # ordem da fase final de liga com todos os grupos (RC4-023: 1988, os dois grupos da 2ª fase por posição e pontos)
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
+        # item 3 da parte 3b do parecer de 23/12/2026: os clubes do grupo do rebaixamento na ordem dele (a tabela publicada; com
+        # dois grupos, os 1ºs antes dos 2ºs), no fim da classificação (ordem_final.ordem_rebaixamento, comum desde a parte 3a);
+        # só quando todas as tabelas publicadas do grupo fecham com os jogos; senão fica pelos pontos da campanha, com nota
+        reb = [tb for tb in p["tabelas"] if "t" in tb and tb["t"].fase == "Grupo do rebaixamento"]
+        cl_reb = {x for j in p["jogos"] if j["fase"] == "Grupo do rebaixamento" for x in (j["m"], j["v"])}
+        if reb and all(tb.get("ok") for tb in reb) and cl_reb <= {r["clube"] for tb in reb for r in tb["linhas"]}:
+            ordem_final.ordem_rebaixamento(p, linhas, nivel, NIVEL_FASE, eh_mata, pv, com_jogos=True)
+        elif reb and any(j["fase"] == "Grupo do rebaixamento" for j in p["jogos"]):
+            p.setdefault("log_reb", []).append(
+                "grupo do rebaixamento fora da ordem dele (ordem_final.ordem_rebaixamento): a tabela publicada "
+                + ", ".join(f"{tb['fonte']}:{tb['t'].linha}" for tb in reb)
+                + " não fecha com os jogos (ou os jogos da fase têm clubes fora dela); a ordem fica pelos pontos da campanha")
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
@@ -404,6 +417,12 @@ def gravar(eds: list[dict]) -> None:
                     if c["jogador"]:
                         L["cartoes"].append([pid, j["m"] if c["lado"] == "home" else j["v"], c["jogador"], c["minuto"], c["acrescimo"],
                                              c["cor"], "ESPN"])
+            # D-228 (25/12/2026): a página dá só o intervalo; a data que o leitor deu (o 1º dia, para casar com a ESPN e o
+            # ogol, como antes) sai: fica a da ESPN ou a do ogol, se o jogo casou; senão, sem data e com o intervalo
+            if x and getattr(x, "data_intervalo", False) and getattr(x, "data_entre", None) and data == x.data:
+                data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
+                if not data:
+                    obs.append(nota_intervalo(x.data_entre))
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,

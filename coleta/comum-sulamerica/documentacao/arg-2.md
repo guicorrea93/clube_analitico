@@ -75,7 +75,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 3102 | 100% | 0% | 99% | 4% | 0% | 0% | 0% | 0.0 |
 | 1970s | 11 | 3260 | 100% | 0% | 100% | 2% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 4680 | 100% | 0% | 97% | 1% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 5339 | 100% | 0% | 96% | 0% | 0% | 0% | 11% | 0.0 |
+| 1990s | 10 | 5339 | 84% | 0% | 96% | 0% | 0% | 0% | 11% | 0.0 |
 | 2000s | 10 | 4054 | 97% | 19% | 97% | 23% | 22% | 0% | 83% | 1.1 |
 | 2010s | 12 | 3997 | 100% | 93% | 99% | 94% | 92% | 0% | 95% | 5.1 |
 | 2020s | 7 | 4119 | 100% | 97% | 97% | 97% | 97% | 0% | 99% | 5.1 |
@@ -351,8 +351,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 101 edições
-- RSSSF: 14 edições
+- calculada: 99 edições
+- RSSSF: 16 edições
 
 **Observações das edições:**
 

@@ -135,6 +135,7 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 
 - tabela publicada x jogos — ecua68:33: Estibadores Navales tabela [22, 5, 5, 12, 31, 49] jogos [22, 5, 5, 12, 31, 50] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — ecua68:63: Estibadores Navales tabela [22, 5, 5, 12, 31, 49] jogos [22, 5, 5, 12, 31, 50] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- grupo do rebaixamento fora da ordem dele (ordem_final.ordem_rebaixamento): a tabela publicada ecua68:63 não fecha com os jogos (ou os jogos da fase têm clubes fora dela); a ordem fica pelos pontos da campanha
 
 ### 1969
 
@@ -144,6 +145,7 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 
 - tabela publicada x jogos — ecua70:67: Universidad Católica de Quito tabela [36, 12, 13, 11, 46, 34] jogos [36, 11, 14, 11, 46, 35] — a outra tabela publicada (ecua70) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — ecua70:67: Aucas tabela [36, 11, 14, 11, 50, 44] jogos [36, 11, 15, 10, 51, 44] — a outra tabela publicada (ecua70) fecha com os jogos: o erro é desta tabela
+- grupo do rebaixamento fora da ordem dele (ordem_final.ordem_rebaixamento): a tabela publicada ecua70:67 não fecha com os jogos (ou os jogos da fase têm clubes fora dela); a ordem fica pelos pontos da campanha
 
 ### 1971
 
@@ -158,6 +160,7 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 - tabela publicada x jogos — ecua73:35: América de Quito tabela [22, 9, 4, 9, 30, 24] jogos [22, 9, 3, 10, 29, 24] — a outra tabela publicada (ecua73) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — ecua73:35: Atlético Riobamba tabela [22, 3, 8, 11, 20, 44] jogos [22, 4, 7, 11, 20, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — ecua73:65: Deportivo Cuenca tabela [12, 7, 3, 2, 21, 5] jogos [12, 7, 3, 2, 21, 6] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- grupo do rebaixamento fora da ordem dele (ordem_final.ordem_rebaixamento): a tabela publicada ecua73:65 não fecha com os jogos (ou os jogos da fase têm clubes fora dela); a ordem fica pelos pontos da campanha
 
 ### 1974
 
@@ -199,7 +202,7 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 
 ### 1983
 
-- sem ocorrências
+- grupo do rebaixamento fora da ordem dele (ordem_final.ordem_rebaixamento): a tabela publicada ecua83:493, ecua83:565 não fecha com os jogos (ou os jogos da fase têm clubes fora dela); a ordem fica pelos pontos da campanha
 
 ### 1984
 
@@ -209,6 +212,7 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 - corrigido — Aucas x Deportivo Quevedo (1984-09-16): a mesma partida aparece duas vezes na página (no grupo e de novo na fase seguinte): fica a primeira (EC-008)
 - corrigido — Filanbanco x Aucas (1984-09-23): a mesma partida aparece duas vezes na página (no grupo e de novo na fase seguinte): fica a primeira (EC-008)
 - corrigido — Deportivo Quevedo x Filanbanco (1984-09-30): a mesma partida aparece duas vezes na página (no grupo e de novo na fase seguinte): fica a primeira (EC-008)
+- grupo do rebaixamento fora da ordem dele (ordem_final.ordem_rebaixamento): a tabela publicada ecua84:610, ecua84:636 não fecha com os jogos (ou os jogos da fase têm clubes fora dela); a ordem fica pelos pontos da campanha
 
 ### 1985
 
@@ -231,6 +235,7 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 - corrigido — América de Quito x Universidad Católica de Quito (1986-10-12): a mesma partida aparece duas vezes na página (no grupo e de novo na fase seguinte): fica a primeira (EC-008)
 - corrigido — 9 de Octubre x América de Quito (1986-10-19): a mesma partida aparece duas vezes na página (no grupo e de novo na fase seguinte): fica a primeira (EC-008)
 - corrigido — Universidad Católica de Quito x LDU de Portoviejo (1986-10-19): a mesma partida aparece duas vezes na página (no grupo e de novo na fase seguinte): fica a primeira (EC-008)
+- grupo do rebaixamento fora da ordem dele (ordem_final.ordem_rebaixamento): a tabela publicada ecua86:678, ecua86:718 não fecha com os jogos (ou os jogos da fase têm clubes fora dela); a ordem fica pelos pontos da campanha
 
 ### 1987
 
@@ -245,17 +250,20 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 
 - tabela publicada x jogos — ecua89:291: Deportivo Cuenca tabela [10, 4, 0, 6, 11, 17] jogos [10, 4, 0, 6, 11, 16] — a outra tabela publicada (ecua89) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — ecua89:501: Emelec tabela [10, 6, 1, 3, 17, 15] jogos [10, 6, 1, 3, 20, 13] — a outra tabela publicada (ecua89) fecha com os jogos: o erro é desta tabela
+- grupo do rebaixamento fora da ordem dele (ordem_final.ordem_rebaixamento): a tabela publicada ecua89:446, ecua89:488 não fecha com os jogos (ou os jogos da fase têm clubes fora dela); a ordem fica pelos pontos da campanha
 
 ### 1990
 
 - tabela publicada x jogos — ecua90:302: Aucas tabela [10, 3, 3, 4, 15, 29] jogos [10, 3, 3, 4, 15, 22] — a outra tabela publicada (ecua90) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — ecua90:302: Técnico Universitario tabela [10, 3, 2, 5, 11, 13] jogos [10, 4, 2, 4, 14, 13] — a outra tabela publicada (ecua90) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — ecua90:585: Barcelona de Guayaquil tabela [6, 3, 2, 1, 10, 8] jogos [6, 1, 4, 1, 10, 8] — a outra tabela publicada (ecua90) fecha com os jogos: o erro é desta tabela
+- grupo do rebaixamento fora da ordem dele (ordem_final.ordem_rebaixamento): a tabela publicada ecua90:481, ecua90:552, ecua90:560, ecua90:572 não fecha com os jogos (ou os jogos da fase têm clubes fora dela); a ordem fica pelos pontos da campanha
 
 ### 1991
 
 - tabela publicada x jogos — ecua91:572: El Nacional tabela [6, 1, 3, 2, 8, 12] jogos [6, 2, 1, 3, 9, 12] — a outra tabela publicada (ecua91) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — ecua91:572: Valdez SC tabela [6, 2, 1, 3, 7, 11] jogos [6, 1, 3, 2, 6, 11] — a outra tabela publicada (ecua91) fecha com os jogos: o erro é desta tabela
+- grupo do rebaixamento fora da ordem dele (ordem_final.ordem_rebaixamento): a tabela publicada ecua91:466, ecua91:538, ecua91:546, ecua91:558 não fecha com os jogos (ou os jogos da fase têm clubes fora dela); a ordem fica pelos pontos da campanha
 
 ### 1992
 
@@ -279,6 +287,7 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 - tabela publicada x jogos — ecua95:627: Barcelona de Guayaquil tabela [10, 5, 3, 2, 16, 8] jogos [10, 4, 4, 2, 16, 9] — a outra tabela publicada (ecua95) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — ecua95:627: LDU de Quito tabela [10, 3, 2, 5, 9, 12] jogos [10, 3, 2, 5, 9, 13] — a outra tabela publicada (ecua95) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — ecua95:627: Aucas tabela [10, 1, 1, 8, 6, 17] jogos [10, 1, 2, 7, 7, 17] — a outra tabela publicada (ecua95) fecha com os jogos: o erro é desta tabela
+- grupo do rebaixamento fora da ordem dele (ordem_final.ordem_rebaixamento): a tabela publicada ecua95:534, ecua95:612 não fecha com os jogos (ou os jogos da fase têm clubes fora dela); a ordem fica pelos pontos da campanha
 
 ### 1996
 
@@ -293,9 +302,11 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 - tabela publicada x jogos — ecua96:23: Técnico Universitario tabela [22, 7, 4, 11, 25, 42] jogos [22, 7, 4, 11, 25, 43] — a outra tabela publicada (ecua96) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — ecua96:23: Green Cross tabela [22, 6, 2, 14, 18, 41] jogos [22, 5, 3, 14, 16, 40] — a outra tabela publicada (ecua96) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — ecua96:23: Aucas tabela [22, 3, 6, 13, 16, 29] jogos [22, 3, 5, 14, 16, 31] — a outra tabela publicada (ecua96) fecha com os jogos: o erro é desta tabela
+- grupo do rebaixamento fora da ordem dele (ordem_final.ordem_rebaixamento): a tabela publicada ecua96:424 não fecha com os jogos (ou os jogos da fase têm clubes fora dela); a ordem fica pelos pontos da campanha
 
 ### 1997
 
+- grupo do rebaixamento fora da ordem dele (ordem_final.ordem_rebaixamento): a tabela publicada ecua97:471, ecua97:502 não fecha com os jogos (ou os jogos da fase têm clubes fora dela); a ordem fica pelos pontos da campanha
 - não jogado — Calvi Deportivo Quevedo (1997-12-21)
 
 ### 1998
@@ -309,6 +320,7 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 ### 1999
 
 - artilheiro Christian Bottero (Macará) com 25 gols, como a RSSSF e o El Universo (26/12/2002); a Wikipédia em espanhol dá 24 (EC-014)
+- grupo do rebaixamento fora da ordem dele (ordem_final.ordem_rebaixamento): a tabela publicada ecua99:505, ecua99:573 não fecha com os jogos (ou os jogos da fase têm clubes fora dela); a ordem fica pelos pontos da campanha
 
 ### 2000
 

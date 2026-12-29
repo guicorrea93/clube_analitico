@@ -88,6 +88,10 @@ def preparar(e: Edicao) -> dict:
         c = CORRIGE.get((e.temporada, jg["j"].texto))
         if c:
             jg.update({k: v for k, v in c.items() if k not in ("motivo", "gm_of", "gv_of")})
+            if c.get("inverte"):   # mando trocado na página (1996, parte 3b): troca os lados, o placar e os nomes
+                jg["m"], jg["v"], jg["gm"], jg["gv"] = jg["v"], jg["m"], jg["gv"], jg["gm"]
+                x_ = jg["j"]
+                x_.mandante, x_.visitante, x_.gm, x_.gv = x_.visitante, x_.mandante, x_.gv, x_.gm
             if "gm_of" in c:   # placar dado fora de campo: vale na tabela; o de campo vai para a observação
                 jg["j"].gm_of, jg["j"].gv_of = c["gm_of"], c["gv_of"]
                 jg["gm"], jg["gv"] = c["gm_of"], c["gv_of"]

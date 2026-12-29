@@ -240,9 +240,12 @@ REGRAS_2: list[tuple[str, str, int, int]] = [
     (r"ramiro castillo", "Ramiro Castillo", 1900, _T),
     (r"ac[ae]demia fc", "Academia FC de Santa Cruz", 1900, _T),   # 2021: grupo H (Santa Cruz)
     (r"a b b|academia del balompie boliviano( abb)?", "ABB", 1900, _T),
-    # 2010: "31 de Octubre-Huanuni [Oruro]" na tabela e "31 de Octubre" nos jogos; em 2009, "31 de Octubre [La Paz]": o
-    # mesmo clube (o da bol-1), que foi para Huanuni (a conferir)
-    (r"31 de octubre huanuni", "31 de Octubre", 1900, _T),
+    # 2010: "31 de Octubre-Huanuni [Oruro]" na tabela e "31 de Octubre" nos jogos; em 2009, "31 de Octubre [La Paz]".
+    # D-130 A (BOL2-015, decisão de 16/12/2026): o de 2010 é o "31 de Octubre de Oruro" (de Huanuni, o da bol-1 de 1975),
+    # separado do Empresa Minera Huanuni (refundado em 2012, D-29 a 2) e do 31 de Octubre de La Paz (RSSSF bol2010:1189,
+    # "[Oruro]"; Wikipédia es 2010, que liga o clube ao artigo do Empresa Minera Huanuni: "hasta el año 2012 conocido bajo
+    # el nombre de 31 de Octubre")
+    (r"31 de octubre( huanuni)?", "31 de Octubre de Oruro", 2010, 2010),
     # Oruro
     (r"estudiantes frontanilla( oruro)?", "Estudiantes Frontanilla", 1900, _T),
     (r"atletico la joya", "Atlético La Joya", 1900, _T),
@@ -350,7 +353,9 @@ REGRAS_2: list[tuple[str, str, int, int]] = [
 ]
 CLUBES_2["Libertad de Quillacollo"] = ("Quillacollo", CB)
 CLUBES_2["Municipal Challapata"] = ("Challapata", OR)
-CLUBES_2["Universidad Católica (Bolívia)"] = SEM
+# BOL2-018 (25/12/2026): o vice de 1992 é do departamento de La Paz (Wikipédia es, "Copa Simón Bolívar (ascenso)", lista de
+# campeões: a bandeira do "Departamento de La Paz"); a cidade fica em branco até uma 2ª fonte
+CLUBES_2["Universidad Católica (Bolívia)"] = ("", LP)
 CLUBES_2["Municipal Colcapirhua"] = ("Colcapirhua", CB)
 CLUBES_2["Blooming de Guayaramerín"] = ("Guayaramerín", BE)
 CLUBES = {**clubes_bol.CLUBES, **CLUBES_2}

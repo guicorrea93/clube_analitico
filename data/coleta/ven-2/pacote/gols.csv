@@ -1,5 +1,4 @@
 partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
-2001-02-0039,Unión Atlético Maracaibo,Dec ?,,,normal,RSSSF
 2002-03-0064,Unión Lara,Mauricio Do Santos,82,,normal,RSSSF
 2002-03-0064,Unión Lara,Mauricio Do Santos,85,,normal,RSSSF
 2002-03-0069,Universidad Central,Joaquin Gianetto,25,,normal,RSSSF
@@ -224,171 +223,171 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-04-0079,UD Marítimo,Joel Galán,71,,contra,RSSSF
 2003-04-0079,UD Marítimo,Ronald Gutiérrez,81,,normal,RSSSF
 2003-04-0079,Aragua FC,Wladimir Romero,89,,normal,RSSSF
-2003-04-0088,Universidad Central,Alain Girolleti,24,,penalti,RSSSF
-2003-04-0088,Deportivo Anzoátegui,Jansse Pérez,44,,normal,RSSSF
-2003-04-0088,Deportivo Anzoátegui,Jansse Pérez,90,3,normal,RSSSF
-2003-04-0089,Aragua FC,Ramón Montilla,11,,normal,RSSSF
-2003-04-0090,Portuguesa FC,Kender Ruedas,73,,normal,RSSSF
-2003-04-0090,Atlético Zamora,Johnny Lucena,34,,normal,RSSSF
-2003-04-0091,Nueva Cádiz,Luis Farías,23,,normal,RSSSF
-2003-04-0091,UD Marítimo,Enrique García,15,,normal,RSSSF
-2003-04-0091,UD Marítimo,Arnold Urdaneta,16,,normal,RSSSF
-2003-04-0091,UD Marítimo,Richard Blanco,75,,normal,RSSSF
-2003-04-0092,UPEL Andina,Juan Carlos Contreras,67,,normal,RSSSF
-2003-04-0093,Deportivo Anzoátegui,José Luis Segura,56,,normal,RSSSF
-2003-04-0094,Aragua FC,Angel Agnello,78,,normal,RSSSF
-2003-04-0095,UPEL Andina,Wilson Almeida,86,,normal,RSSSF
-2003-04-0096,Portuguesa FC,Erick Avendaño,48,,normal,RSSSF
-2003-04-0096,Universidad Central,Ricardo Ettari,77,,normal,RSSSF
-2003-04-0096,Universidad Central,Alain Girolletti,87,,normal,RSSSF
-2003-04-0098,Universidad Central,Alain Girolleti,47,,normal,RSSSF
-2003-04-0098,Aragua FC,Wladimir Romero,48,,normal,RSSSF
-2003-04-0100,UPEL Andina,Alusirio Noguera,37,,normal,RSSSF
-2003-04-0100,UPEL Andina,Wilton Almeida,53,,normal,RSSSF
-2003-04-0101,Atlético El Piñal,Ender Plaza,11,,normal,RSSSF
-2003-04-0101,Atlético El Piñal,Manuel Fazzolari,35,,normal,RSSSF
-2003-04-0101,Unión Lara,Yaquino Celli,32,,normal,RSSSF
-2003-04-0101,Unión Lara,José Félix Gutiérrez,60,,normal,RSSSF
-2003-04-0102,Atlético Zamora,Johnny Alejo,20,,normal,RSSSF
-2003-04-0102,Atlético Zamora,Johnny Alejo,72,,normal,RSSSF
-2003-04-0102,Atlético Zamora,Reinaldo Melo,82,,normal,RSSSF
-2003-04-0102,Atlético Zamora,Héctor García,84,,normal,RSSSF
-2003-04-0103,Aragua FC,Piter García,61,,normal,RSSSF
-2003-04-0103,UD Marítimo,Arnold Urdaneta,73,,normal,RSSSF
-2003-04-0103,UD Marítimo,Javier Godoy,77,,normal,RSSSF
-2003-04-0104,Nueva Cádiz,Carlos González,85,,normal,RSSSF
-2003-04-0104,Universidad Central,Elio Vicente,33,,normal,RSSSF
-2003-04-0104,Universidad Central,Luis Martínez,56,,normal,RSSSF
-2003-04-0106,Atlético Zamora,Johmy Alejo,60,,normal,RSSSF
-2003-04-0106,Atlético Zamora,Romel Briceño,90,2,normal,RSSSF
-2003-04-0107,Unión Lara,Ronald Mora,31,,normal,RSSSF
-2003-04-0107,Unión Lara,Edson Rodríguez,47,,normal,RSSSF
-2003-04-0108,UD Marítimo,Arnold Urdaneta,76,,normal,RSSSF
-2003-04-0108,Unión Lara,Yaquino Celli,63,,normal,RSSSF
-2003-04-0109,Deportivo Anzoátegui,Jansee Pérez,30,,normal,RSSSF
-2003-04-0109,Deportivo Anzoátegui,Jansee Pérez,73,,normal,RSSSF
-2003-04-0109,Deportivo Anzoátegui,Josér Luis Segura,60,,normal,RSSSF
-2003-04-0109,Deportivo Anzoátegui,Lisandro Altieri,87,,normal,RSSSF
-2003-04-0109,Portuguesa FC,Franklin Díaz,48,,normal,RSSSF
-2003-04-0111,UPEL Andina,Daid Atehortua,12,,normal,RSSSF
-2003-04-0111,UPEL Andina,Daimer Moreno,70,,normal,RSSSF
-2003-04-0111,UPEL Andina,Alusirio Noguera,79,,normal,RSSSF
-2003-04-0111,Universidad Central,Javier Cañon,79,,contra,RSSSF
-2003-04-0114,Nueva Cádiz,Alfredo Contreras,10,,normal,RSSSF
-2003-04-0114,Nueva Cádiz,Wilmer Duarte,25,,normal,RSSSF
-2003-04-0114,Nueva Cádiz,Wilmer Duarte,86,,normal,RSSSF
-2003-04-0114,Nueva Cádiz,Darwin Graterol,69,,normal,RSSSF
-2003-04-0114,Atlético El Piñal,Aaron Plaza,47,,normal,RSSSF
-2003-04-0115,Deportivo Anzoátegui,Jansee Pérez,62,,normal,RSSSF
-2003-04-0116,Unión Lara,Robert Torres,49,,normal,RSSSF
-2003-04-0116,Unión Lara,José F. Gutiérrez,69,,normal,RSSSF
-2003-04-0116,Portuguesa FC,Wilfredo García,65,,normal,RSSSF
-2003-04-0117,UPEL Andina,Wilton Almeida,81,,normal,RSSSF
-2003-04-0117,UPEL Andina,Daimer Moreno,89,,normal,RSSSF
-2003-04-0117,Atlético Zamora,Jhonny Alejo,22,,normal,RSSSF
-2003-04-0117,Atlético Zamora,Jhonny Alejo,48,,normal,RSSSF
-2003-04-0118,UD Marítimo,Eric Parada,6,,normal,RSSSF
-2003-04-0118,UD Marítimo,Richard Blanco,49,,normal,RSSSF
-2003-04-0118,Nueva Cádiz,Armando Cortesía,66,,normal,RSSSF
-2003-04-0119,Deportivo Anzoátegui,Jansee Pérez,6,,normal,RSSSF
-2003-04-0119,Deportivo Anzoátegui,Ender Márquez,21,,normal,RSSSF
-2003-04-0119,Deportivo Anzoátegui,David moreno,86,,normal,RSSSF
-2003-04-0119,Universidad Central,Alain Giroletti,8,,normal,RSSSF
-2003-04-0119,Universidad Central,Alain Giroletti,26,,normal,RSSSF
-2003-04-0120,Aragua FC,Diego Maciel,30,,normal,RSSSF
-2003-04-0120,Aragua FC,Marcelo Arias,79,,normal,RSSSF
-2003-04-0121,Unión Lara,José Félix Gutiérrez,67,,normal,RSSSF
-2003-04-0121,Atlético Zamora,Héctor García,3,,normal,RSSSF
-2003-04-0121,Atlético Zamora,Yuli Otalvarez,73,,normal,RSSSF
-2003-04-0122,Portuguesa FC,Luis García,16,,normal,RSSSF
-2003-04-0122,Portuguesa FC,Luis García,69,,normal,RSSSF
-2003-04-0122,Portuguesa FC,Franklin Pérez,48,,normal,RSSSF
-2003-04-0122,Portuguesa FC,Franklin Díaz,72,,normal,RSSSF
-2003-04-0122,Portuguesa FC,Bonnier Díaz,90,2,normal,RSSSF
-2003-04-0122,Atlético El Piñal,Ángel Chacón,22,,normal,RSSSF
-2003-04-0122,Atlético El Piñal,Ángel Chacón,56,,normal,RSSSF
-2003-04-0123,Nueva Cádiz,César González,15,,normal,RSSSF
-2003-04-0123,Nueva Cádiz,Alfredo Contreras,27,,normal,RSSSF
-2003-04-0123,Nueva Cádiz,Wilmer Duarte,74,,normal,RSSSF
-2003-04-0124,Deportivo Anzoátegui,Jansee Pérez,34,,normal,RSSSF
-2003-04-0124,Deportivo Anzoátegui,Jansee Pérez,73,,normal,RSSSF
-2003-04-0125,Atlético El Piñal,Yolby Granados,75,,contra,RSSSF
-2003-04-0125,UPEL Andina,Lucas Abrahan,30,,normal,RSSSF
-2003-04-0125,UPEL Andina,Yolby Granados,48,,normal,RSSSF
-2003-04-0125,UPEL Andina,Wilson Almeida,68,,normal,RSSSF
-2003-04-0126,Unión Lara,Henry Batista,8,,contra,RSSSF
-2003-04-0126,Unión Lara,José Félix Gutiérrez,30,,normal,RSSSF
-2003-04-0126,Unión Lara,Walter Aguilar,37,,normal,RSSSF
-2003-04-0126,Universidad Central,Ricardo Ettari,54,,normal,RSSSF
-2003-04-0128,UPEL Andina,Alusirio Noguera,32,,normal,RSSSF
-2003-04-0128,UPEL Andina,Yoply Granados,69,,normal,RSSSF
-2003-04-0128,UPEL Andina,John Sánchez,79,,normal,RSSSF
-2003-04-0128,UPEL Andina,Daymer Almendares,88,,normal,RSSSF
-2003-04-0128,UPEL Andina,Dainer Moreno,90,3,normal,RSSSF
-2003-04-0128,Unión Lara,José Félix Gutiérrez,18,,normal,RSSSF
-2003-04-0128,Unión Lara,Endson Rodríguez,44,,normal,RSSSF
-2003-04-0128,Unión Lara,Yaquino Celli,50,,normal,RSSSF
-2003-04-0129,Deportivo Anzoátegui,Ganghis Barreto,21,,normal,RSSSF
-2003-04-0129,Deportivo Anzoátegui,Ender Márquez,47,,normal,RSSSF
-2003-04-0130,Portuguesa FC,Braulio Villegas,21,,normal,RSSSF
-2003-04-0130,Portuguesa FC,Braulio Villegas,70,,normal,RSSSF
-2003-04-0130,Portuguesa FC,Wilfredo García,57,,normal,RSSSF
-2003-04-0130,UD Marítimo,Heaklift Castillo,47,,normal,RSSSF
-2003-04-0130,UD Marítimo,Heaklift Castillo,87,,normal,RSSSF
-2003-04-0131,Atlético El Piñal,Manuel Moraggio,61,,normal,RSSSF
-2003-04-0131,Atlético Zamora,Johan Teran,24,,normal,RSSSF
-2003-04-0132,Aragua FC,Wladimir Romero,30,,normal,RSSSF
-2003-04-0132,Aragua FC,Wladimir Romero,81,,normal,RSSSF
-2003-04-0132,Aragua FC,Joel Jiménez,61,,normal,RSSSF
-2003-04-0133,Universidad Central,Elio Blanco,62,,normal,RSSSF
-2003-04-0133,Atlético Zamora,Yuly Otalvarez,89,,normal,RSSSF
-2003-04-0134,UD Marítimo,Joel Galan,33,,normal,RSSSF
-2003-04-0134,UD Marítimo,Heaklift Castillo,79,,normal,RSSSF
-2003-04-0134,UD Marítimo,Heaklift Castillo,90,,normal,RSSSF
-2003-04-0135,Nueva Cádiz,Carlos González,40,,normal,RSSSF
-2003-04-0135,Nueva Cádiz,Carlos González,88,,normal,RSSSF
-2003-04-0135,Unión Lara,Walter Aguilar,72,,normal,RSSSF
-2003-04-0136,UPEL Andina,Yoly Granados,88,,normal,RSSSF
-2003-04-0138,Nueva Cádiz,Luis Farias,,,normal,RSSSF
-2003-04-0138,Nueva Cádiz,Alfredo Contreras,,,normal,RSSSF
-2003-04-0139,Portuguesa FC,Eick Avendaño,8,,normal,RSSSF
-2003-04-0139,Portuguesa FC,Franklin Díaz,45,1,normal,RSSSF
-2003-04-0139,Portuguesa FC,Franklin Díaz,68,,normal,RSSSF
-2003-04-0139,Portuguesa FC,Franklin Díaz,81,,normal,RSSSF
-2003-04-0139,UPEL Andina,Lucas Abrahan,16,,normal,RSSSF
-2003-04-0139,UPEL Andina,Dayner Moreno,31,,normal,RSSSF
-2003-04-0139,UPEL Andina,Jean Carlos Moreno,64,,normal,RSSSF
-2003-04-0140,Unión Lara,José Félix Gutiérrez,,,normal,RSSSF
-2003-04-0140,Unión Lara,Ronald Mora,,,normal,RSSSF
-2003-04-0140,Unión Lara,Walter Aguilar,,,normal,RSSSF
-2003-04-0141,Deportivo Anzoátegui,Jansee Pérez,8,,normal,RSSSF
-2003-04-0141,Deportivo Anzoátegui,Jansee Pérez,35,,normal,RSSSF
-2003-04-0141,Deportivo Anzoátegui,Jansee Pérez,37,,normal,RSSSF
-2003-04-0141,Deportivo Anzoátegui,Felipe Parra,17,,normal,RSSSF
-2003-04-0141,Deportivo Anzoátegui,Alexis Matheus,42,,normal,RSSSF
-2003-04-0141,Deportivo Anzoátegui,Alexis Matheus,89,,normal,RSSSF
-2003-04-0141,Atlético El Piñal,Felipe Parra,1,,contra,RSSSF
-2003-04-0141,Atlético El Piñal,Rogelio Calderón,51,,normal,RSSSF
-2003-04-0143,Unión Lara,José María Morr,6,,normal,RSSSF
-2003-04-0143,Unión Lara,José Félix Gutiérrez,17,,normal,RSSSF
-2003-04-0143,Unión Lara,José Félix Gutiérrez,69,,normal,RSSSF
-2003-04-0143,Unión Lara,Robert Torres,55,,normal,RSSSF
-2003-04-0143,Unión Lara,John Suárez,83,,normal,RSSSF
-2003-04-0143,Deportivo Anzoátegui,Luis Méndez,5,,normal,RSSSF
-2003-04-0143,Deportivo Anzoátegui,David Moreno,76,,normal,RSSSF
-2003-04-0145,UD Marítimo,Arnold Urdaneta,30,,normal,RSSSF
-2003-04-0145,UD Marítimo,Arnold Urdaneta,52,,normal,RSSSF
-2003-04-0145,UD Marítimo,Arnold Urdaneta,53,,normal,RSSSF
-2003-04-0145,UD Marítimo,Richard Blanco,52,,normal,RSSSF
-2003-04-0147,Atlético Zamora,Reinaldo Melo,14,,normal,RSSSF
-2003-04-0147,Atlético Zamora,Carlos Castro,41,,normal,RSSSF
-2003-04-0147,Atlético Zamora,Yuli Otalvarez,59,,normal,RSSSF
-2003-04-0147,Atlético Zamora,Rohel Briceño,87,,normal,RSSSF
-2003-04-0148,Deportivo Anzoátegui,Ender Márquez,24,,normal,RSSSF
-2003-04-0150,UD Marítimo,Jhon Mancilla,14,,normal,RSSSF
-2003-04-0150,UD Marítimo,Walter Aguilar,76,,normal,RSSSF
-2003-04-0150,Unión Lara,Manuel Lucena,53,,normal,RSSSF
-2003-04-0151,Unión Lara,René Salazar,48,,normal,RSSSF
+2003-04-0083,UD Marítimo,Jhon Mancilla,14,,normal,RSSSF
+2003-04-0083,UD Marítimo,Walter Aguilar,76,,normal,RSSSF
+2003-04-0083,Unión Lara,Manuel Lucena,53,,normal,RSSSF
+2003-04-0084,Unión Lara,René Salazar,48,,normal,RSSSF
+2003-04-0090,Universidad Central,Alain Girolleti,24,,penalti,RSSSF
+2003-04-0090,Deportivo Anzoátegui,Jansse Pérez,44,,normal,RSSSF
+2003-04-0090,Deportivo Anzoátegui,Jansse Pérez,90,3,normal,RSSSF
+2003-04-0091,Aragua FC,Ramón Montilla,11,,normal,RSSSF
+2003-04-0092,Portuguesa FC,Kender Ruedas,73,,normal,RSSSF
+2003-04-0092,Atlético Zamora,Johnny Lucena,34,,normal,RSSSF
+2003-04-0093,Nueva Cádiz,Luis Farías,23,,normal,RSSSF
+2003-04-0093,UD Marítimo,Enrique García,15,,normal,RSSSF
+2003-04-0093,UD Marítimo,Arnold Urdaneta,16,,normal,RSSSF
+2003-04-0093,UD Marítimo,Richard Blanco,75,,normal,RSSSF
+2003-04-0094,UPEL Andina,Juan Carlos Contreras,67,,normal,RSSSF
+2003-04-0095,Deportivo Anzoátegui,José Luis Segura,56,,normal,RSSSF
+2003-04-0096,Aragua FC,Angel Agnello,78,,normal,RSSSF
+2003-04-0097,UPEL Andina,Wilson Almeida,86,,normal,RSSSF
+2003-04-0098,Portuguesa FC,Erick Avendaño,48,,normal,RSSSF
+2003-04-0098,Universidad Central,Ricardo Ettari,77,,normal,RSSSF
+2003-04-0098,Universidad Central,Alain Girolletti,87,,normal,RSSSF
+2003-04-0100,Universidad Central,Alain Girolleti,47,,normal,RSSSF
+2003-04-0100,Aragua FC,Wladimir Romero,48,,normal,RSSSF
+2003-04-0102,UPEL Andina,Alusirio Noguera,37,,normal,RSSSF
+2003-04-0102,UPEL Andina,Wilton Almeida,53,,normal,RSSSF
+2003-04-0103,Atlético El Piñal,Ender Plaza,11,,normal,RSSSF
+2003-04-0103,Atlético El Piñal,Manuel Fazzolari,35,,normal,RSSSF
+2003-04-0103,Unión Lara,Yaquino Celli,32,,normal,RSSSF
+2003-04-0103,Unión Lara,José Félix Gutiérrez,60,,normal,RSSSF
+2003-04-0104,Atlético Zamora,Johnny Alejo,20,,normal,RSSSF
+2003-04-0104,Atlético Zamora,Johnny Alejo,72,,normal,RSSSF
+2003-04-0104,Atlético Zamora,Reinaldo Melo,82,,normal,RSSSF
+2003-04-0104,Atlético Zamora,Héctor García,84,,normal,RSSSF
+2003-04-0105,Aragua FC,Piter García,61,,normal,RSSSF
+2003-04-0105,UD Marítimo,Arnold Urdaneta,73,,normal,RSSSF
+2003-04-0105,UD Marítimo,Javier Godoy,77,,normal,RSSSF
+2003-04-0106,Nueva Cádiz,Carlos González,85,,normal,RSSSF
+2003-04-0106,Universidad Central,Elio Vicente,33,,normal,RSSSF
+2003-04-0106,Universidad Central,Luis Martínez,56,,normal,RSSSF
+2003-04-0108,Atlético Zamora,Johmy Alejo,60,,normal,RSSSF
+2003-04-0108,Atlético Zamora,Romel Briceño,90,2,normal,RSSSF
+2003-04-0109,Unión Lara,Ronald Mora,31,,normal,RSSSF
+2003-04-0109,Unión Lara,Edson Rodríguez,47,,normal,RSSSF
+2003-04-0110,UD Marítimo,Arnold Urdaneta,76,,normal,RSSSF
+2003-04-0110,Unión Lara,Yaquino Celli,63,,normal,RSSSF
+2003-04-0111,Deportivo Anzoátegui,Jansee Pérez,30,,normal,RSSSF
+2003-04-0111,Deportivo Anzoátegui,Jansee Pérez,73,,normal,RSSSF
+2003-04-0111,Deportivo Anzoátegui,Josér Luis Segura,60,,normal,RSSSF
+2003-04-0111,Deportivo Anzoátegui,Lisandro Altieri,87,,normal,RSSSF
+2003-04-0111,Portuguesa FC,Franklin Díaz,48,,normal,RSSSF
+2003-04-0113,UPEL Andina,Daid Atehortua,12,,normal,RSSSF
+2003-04-0113,UPEL Andina,Daimer Moreno,70,,normal,RSSSF
+2003-04-0113,UPEL Andina,Alusirio Noguera,79,,normal,RSSSF
+2003-04-0113,Universidad Central,Javier Cañon,79,,contra,RSSSF
+2003-04-0116,Nueva Cádiz,Alfredo Contreras,10,,normal,RSSSF
+2003-04-0116,Nueva Cádiz,Wilmer Duarte,25,,normal,RSSSF
+2003-04-0116,Nueva Cádiz,Wilmer Duarte,86,,normal,RSSSF
+2003-04-0116,Nueva Cádiz,Darwin Graterol,69,,normal,RSSSF
+2003-04-0116,Atlético El Piñal,Aaron Plaza,47,,normal,RSSSF
+2003-04-0117,Deportivo Anzoátegui,Jansee Pérez,62,,normal,RSSSF
+2003-04-0118,Unión Lara,Robert Torres,49,,normal,RSSSF
+2003-04-0118,Unión Lara,José F. Gutiérrez,69,,normal,RSSSF
+2003-04-0118,Portuguesa FC,Wilfredo García,65,,normal,RSSSF
+2003-04-0119,UPEL Andina,Wilton Almeida,81,,normal,RSSSF
+2003-04-0119,UPEL Andina,Daimer Moreno,89,,normal,RSSSF
+2003-04-0119,Atlético Zamora,Jhonny Alejo,22,,normal,RSSSF
+2003-04-0119,Atlético Zamora,Jhonny Alejo,48,,normal,RSSSF
+2003-04-0120,UD Marítimo,Eric Parada,6,,normal,RSSSF
+2003-04-0120,UD Marítimo,Richard Blanco,49,,normal,RSSSF
+2003-04-0120,Nueva Cádiz,Armando Cortesía,66,,normal,RSSSF
+2003-04-0121,Deportivo Anzoátegui,Jansee Pérez,6,,normal,RSSSF
+2003-04-0121,Deportivo Anzoátegui,Ender Márquez,21,,normal,RSSSF
+2003-04-0121,Deportivo Anzoátegui,David moreno,86,,normal,RSSSF
+2003-04-0121,Universidad Central,Alain Giroletti,8,,normal,RSSSF
+2003-04-0121,Universidad Central,Alain Giroletti,26,,normal,RSSSF
+2003-04-0122,Aragua FC,Diego Maciel,30,,normal,RSSSF
+2003-04-0122,Aragua FC,Marcelo Arias,79,,normal,RSSSF
+2003-04-0123,Unión Lara,José Félix Gutiérrez,67,,normal,RSSSF
+2003-04-0123,Atlético Zamora,Héctor García,3,,normal,RSSSF
+2003-04-0123,Atlético Zamora,Yuli Otalvarez,73,,normal,RSSSF
+2003-04-0124,Portuguesa FC,Luis García,16,,normal,RSSSF
+2003-04-0124,Portuguesa FC,Luis García,69,,normal,RSSSF
+2003-04-0124,Portuguesa FC,Franklin Pérez,48,,normal,RSSSF
+2003-04-0124,Portuguesa FC,Franklin Díaz,72,,normal,RSSSF
+2003-04-0124,Portuguesa FC,Bonnier Díaz,90,2,normal,RSSSF
+2003-04-0124,Atlético El Piñal,Ángel Chacón,22,,normal,RSSSF
+2003-04-0124,Atlético El Piñal,Ángel Chacón,56,,normal,RSSSF
+2003-04-0125,Nueva Cádiz,César González,15,,normal,RSSSF
+2003-04-0125,Nueva Cádiz,Alfredo Contreras,27,,normal,RSSSF
+2003-04-0125,Nueva Cádiz,Wilmer Duarte,74,,normal,RSSSF
+2003-04-0126,Deportivo Anzoátegui,Jansee Pérez,34,,normal,RSSSF
+2003-04-0126,Deportivo Anzoátegui,Jansee Pérez,73,,normal,RSSSF
+2003-04-0127,Atlético El Piñal,Yolby Granados,75,,contra,RSSSF
+2003-04-0127,UPEL Andina,Lucas Abrahan,30,,normal,RSSSF
+2003-04-0127,UPEL Andina,Yolby Granados,48,,normal,RSSSF
+2003-04-0127,UPEL Andina,Wilson Almeida,68,,normal,RSSSF
+2003-04-0128,Unión Lara,Henry Batista,8,,contra,RSSSF
+2003-04-0128,Unión Lara,José Félix Gutiérrez,30,,normal,RSSSF
+2003-04-0128,Unión Lara,Walter Aguilar,37,,normal,RSSSF
+2003-04-0128,Universidad Central,Ricardo Ettari,54,,normal,RSSSF
+2003-04-0130,UPEL Andina,Alusirio Noguera,32,,normal,RSSSF
+2003-04-0130,UPEL Andina,Yoply Granados,69,,normal,RSSSF
+2003-04-0130,UPEL Andina,John Sánchez,79,,normal,RSSSF
+2003-04-0130,UPEL Andina,Daymer Almendares,88,,normal,RSSSF
+2003-04-0130,UPEL Andina,Dainer Moreno,90,3,normal,RSSSF
+2003-04-0130,Unión Lara,José Félix Gutiérrez,18,,normal,RSSSF
+2003-04-0130,Unión Lara,Endson Rodríguez,44,,normal,RSSSF
+2003-04-0130,Unión Lara,Yaquino Celli,50,,normal,RSSSF
+2003-04-0131,Deportivo Anzoátegui,Ganghis Barreto,21,,normal,RSSSF
+2003-04-0131,Deportivo Anzoátegui,Ender Márquez,47,,normal,RSSSF
+2003-04-0132,Portuguesa FC,Braulio Villegas,21,,normal,RSSSF
+2003-04-0132,Portuguesa FC,Braulio Villegas,70,,normal,RSSSF
+2003-04-0132,Portuguesa FC,Wilfredo García,57,,normal,RSSSF
+2003-04-0132,UD Marítimo,Heaklift Castillo,47,,normal,RSSSF
+2003-04-0132,UD Marítimo,Heaklift Castillo,87,,normal,RSSSF
+2003-04-0133,Atlético El Piñal,Manuel Moraggio,61,,normal,RSSSF
+2003-04-0133,Atlético Zamora,Johan Teran,24,,normal,RSSSF
+2003-04-0134,Aragua FC,Wladimir Romero,30,,normal,RSSSF
+2003-04-0134,Aragua FC,Wladimir Romero,81,,normal,RSSSF
+2003-04-0134,Aragua FC,Joel Jiménez,61,,normal,RSSSF
+2003-04-0135,Universidad Central,Elio Blanco,62,,normal,RSSSF
+2003-04-0135,Atlético Zamora,Yuly Otalvarez,89,,normal,RSSSF
+2003-04-0136,UD Marítimo,Joel Galan,33,,normal,RSSSF
+2003-04-0136,UD Marítimo,Heaklift Castillo,79,,normal,RSSSF
+2003-04-0136,UD Marítimo,Heaklift Castillo,90,,normal,RSSSF
+2003-04-0137,Nueva Cádiz,Carlos González,40,,normal,RSSSF
+2003-04-0137,Nueva Cádiz,Carlos González,88,,normal,RSSSF
+2003-04-0137,Unión Lara,Walter Aguilar,72,,normal,RSSSF
+2003-04-0138,UPEL Andina,Yoly Granados,88,,normal,RSSSF
+2003-04-0140,Nueva Cádiz,Luis Farias,,,normal,RSSSF
+2003-04-0140,Nueva Cádiz,Alfredo Contreras,,,normal,RSSSF
+2003-04-0141,Portuguesa FC,Eick Avendaño,8,,normal,RSSSF
+2003-04-0141,Portuguesa FC,Franklin Díaz,45,1,normal,RSSSF
+2003-04-0141,Portuguesa FC,Franklin Díaz,68,,normal,RSSSF
+2003-04-0141,Portuguesa FC,Franklin Díaz,81,,normal,RSSSF
+2003-04-0141,UPEL Andina,Lucas Abrahan,16,,normal,RSSSF
+2003-04-0141,UPEL Andina,Dayner Moreno,31,,normal,RSSSF
+2003-04-0141,UPEL Andina,Jean Carlos Moreno,64,,normal,RSSSF
+2003-04-0142,Unión Lara,José Félix Gutiérrez,,,normal,RSSSF
+2003-04-0142,Unión Lara,Ronald Mora,,,normal,RSSSF
+2003-04-0142,Unión Lara,Walter Aguilar,,,normal,RSSSF
+2003-04-0143,Deportivo Anzoátegui,Jansee Pérez,8,,normal,RSSSF
+2003-04-0143,Deportivo Anzoátegui,Jansee Pérez,35,,normal,RSSSF
+2003-04-0143,Deportivo Anzoátegui,Jansee Pérez,37,,normal,RSSSF
+2003-04-0143,Deportivo Anzoátegui,Felipe Parra,17,,normal,RSSSF
+2003-04-0143,Deportivo Anzoátegui,Alexis Matheus,42,,normal,RSSSF
+2003-04-0143,Deportivo Anzoátegui,Alexis Matheus,89,,normal,RSSSF
+2003-04-0143,Atlético El Piñal,Felipe Parra,1,,contra,RSSSF
+2003-04-0143,Atlético El Piñal,Rogelio Calderón,51,,normal,RSSSF
+2003-04-0145,Unión Lara,José María Morr,6,,normal,RSSSF
+2003-04-0145,Unión Lara,José Félix Gutiérrez,17,,normal,RSSSF
+2003-04-0145,Unión Lara,José Félix Gutiérrez,69,,normal,RSSSF
+2003-04-0145,Unión Lara,Robert Torres,55,,normal,RSSSF
+2003-04-0145,Unión Lara,John Suárez,83,,normal,RSSSF
+2003-04-0145,Deportivo Anzoátegui,Luis Méndez,5,,normal,RSSSF
+2003-04-0145,Deportivo Anzoátegui,David Moreno,76,,normal,RSSSF
+2003-04-0147,UD Marítimo,Arnold Urdaneta,30,,normal,RSSSF
+2003-04-0147,UD Marítimo,Arnold Urdaneta,52,,normal,RSSSF
+2003-04-0147,UD Marítimo,Arnold Urdaneta,53,,normal,RSSSF
+2003-04-0147,UD Marítimo,Richard Blanco,52,,normal,RSSSF
+2003-04-0149,Atlético Zamora,Reinaldo Melo,14,,normal,RSSSF
+2003-04-0149,Atlético Zamora,Carlos Castro,41,,normal,RSSSF
+2003-04-0149,Atlético Zamora,Yuli Otalvarez,59,,normal,RSSSF
+2003-04-0149,Atlético Zamora,Rohel Briceño,87,,normal,RSSSF
+2003-04-0150,Deportivo Anzoátegui,Ender Márquez,24,,normal,RSSSF
 2003-04-0152,UD Marítimo,Heaklitf Castillo,32,,normal,RSSSF
 2003-04-0153,UD Marítimo,Joel Galán,52,,normal,RSSSF
 2003-04-0153,UD Marítimo,Hasil Halley,71,,contra,RSSSF
@@ -978,7 +977,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0006,Unión Lara,Felipe Pérez,84,,normal,RSSSF
 2005-06-0007,Deportivo Anzoátegui,Alexis Pérez,20,,normal,RSSSF
 2005-06-0007,Deportivo Anzoátegui,Jesús Lozada,46,,contra,RSSSF
-2005-06-0007,Hermandad Gallega,Víctor García 82 Sep ?,,,normal,RSSSF
+2005-06-0007,Hermandad Gallega,Víctor García,82,,normal,RSSSF
 2005-06-0008,Unión Atlético El Vigía,Andrés Contreras,25,,normal,RSSSF
 2005-06-0008,Unión Atlético El Vigía,Joan Lasprilla,65,,normal,RSSSF
 2005-06-0008,Deportivo Maracaibo,Hernán Pinto,46,,normal,RSSSF
@@ -1261,263 +1260,263 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0112,Atlético Zamora,Dolbys Rodríguez,61,,normal,RSSSF
 2005-06-0112,Atlético Zamora,Alexis Chirinos,71,,normal,RSSSF
 2005-06-0112,Atlético Zamora,Alexis Chirinos,89,,normal,RSSSF
-2005-06-0113,Deportivo Maracaibo,Sair Arias,20,,normal,RSSSF
-2005-06-0113,Deportivo Maracaibo,Eduardo Torres,54,,normal,RSSSF
-2005-06-0113,Caracas FC (reservas),William Francisco,7,,normal,RSSSF
-2005-06-0114,Deportivo Anzoátegui,Ender Márquez,20,,normal,RSSSF
-2005-06-0114,Deportivo Anzoátegui,Samir Baloyes,73,,normal,RSSSF
-2005-06-0115,UCLA FC,Gualberto Campos,12,,normal,RSSSF
-2005-06-0115,Atlético Zamora,Engelbert Pérez,1,,normal,RSSSF
-2005-06-0116,Portuguesa FC,Angel Chacón,47,,normal,RSSSF
-2005-06-0116,Portuguesa FC,Luis García,51,,normal,RSSSF
-2005-06-0117,Deportivo Italia,Maximiliano Álvares,80,,normal,RSSSF
-2005-06-0118,Portuguesa FC,Carlos Rodríguez,60,,normal,RSSSF
-2005-06-0119,Caracas FC (reservas),José Ferreira,13,,normal,RSSSF
-2005-06-0119,Unión Lara,Heiber Díaz,89,,normal,RSSSF
-2005-06-0120,UPEL Nacional,Orlando Rengifo,49,,normal,RSSSF
-2005-06-0120,UPEL Nacional,Orlando Rengifo,67,,normal,RSSSF
-2005-06-0120,UPEL Nacional,César Ibarra,84,,normal,RSSSF
-2005-06-0121,Deportivo Italia,Alexander Bezerra,4,,normal,RSSSF
-2005-06-0121,Deportivo Italia,Maximiliano López,14,,normal,RSSSF
-2005-06-0121,Deportivo Italia,Gian Castiglione,23,,normal,RSSSF
-2005-06-0121,Deportivo Italia,Laiderson Díaz,57,,normal,RSSSF
-2005-06-0121,Deportivo Maracaibo,Eduardo Torres,8,,normal,RSSSF
-2005-06-0122,Deportivo Anzoátegui,Félix Hernández,68,,normal,RSSSF
-2005-06-0123,Portuguesa FC,Pedro Lucena,60,,penalti,RSSSF
-2005-06-0123,Portuguesa FC,Felipe Pérez,76,,normal,RSSSF
-2005-06-0124,Deportivo Italia,Maximiliano Alvarez,63,,normal,RSSSF
-2005-06-0124,Deportivo Italia,Sebastian Grazzini,90,1,normal,RSSSF
-2005-06-0125,Deportivo Galicia,Tinshel Tábarez,86,,normal,RSSSF
-2005-06-0125,Atlético Zamora,Alexis Chirinos,25,,normal,RSSSF
-2005-06-0125,Atlético Zamora,Alexis Chirinos,32,,normal,RSSSF
-2005-06-0126,Deportivo Maracaibo,Eduardo Torres,55,,normal,RSSSF
-2005-06-0126,Deportivo Maracaibo,Edgar Becerra,90,3,normal,RSSSF
-2005-06-0126,UPEL Nacional,Enrique Pla,11,,normal,RSSSF
-2005-06-0126,UPEL Nacional,Orlando Rengifo,70,,normal,RSSSF
-2005-06-0127,Deportivo Anzoátegui,Samir Baloyes,22,,normal,RSSSF
-2005-06-0127,Deportivo Anzoátegui,Pablo Gomíz,40,,normal,RSSSF
-2005-06-0127,Deportivo Anzoátegui,Jean Brito,89,,normal,RSSSF
-2005-06-0127,UCLA FC,John Suárez,72,,normal,RSSSF
-2005-06-0127,UCLA FC,Elio Carrasco,82,,normal,RSSSF
-2005-06-0128,Deportivo Anzoátegui,Félix Hernández,6,,normal,RSSSF
-2005-06-0128,Portuguesa FC,Johny Carneiro,78,,normal,RSSSF
-2005-06-0129,UCLA FC,Gualberto Campos,57,,normal,RSSSF
-2005-06-0129,UCLA FC,Luis Sánchez,90,2,normal,RSSSF
-2005-06-0129,Deportivo Galicia,Luciano Roque,69,,normal,RSSSF
-2005-06-0130,Atlético Zamora,Moisés Galezzo,61,,penalti,RSSSF
-2005-06-0130,Atlético Zamora,John Flores,87,,normal,RSSSF
-2005-06-0131,UPEL Nacional,Yolvi Granados,61,,normal,RSSSF
-2005-06-0131,Unión Lara,Yoel Galán,48,,normal,RSSSF
-2005-06-0131,Unión Lara,Heiber Díaz,87,,normal,RSSSF
-2005-06-0132,Deportivo Italia,Maximiliano Álvarez,63,,normal,RSSSF
-2005-06-0132,Deportivo Italia,Laiderson Díaz,82,,normal,RSSSF
-2005-06-0133,Deportivo Galicia,Edson Rodriguez,42,,normal,RSSSF
-2005-06-0133,Deportivo Galicia,Luciano Roque,82,,normal,RSSSF
-2005-06-0133,Deportivo Anzoátegui,Yaquino Celli,20,,normal,RSSSF
-2005-06-0134,Deportivo Maracaibo,Wilton Almeida,71,,normal,RSSSF
-2005-06-0134,Deportivo Maracaibo,Carlos Contreras,76,,normal,RSSSF
-2005-06-0134,UCLA FC,Elio Carrasquero,65,,normal,RSSSF
-2005-06-0135,Unión Lara,Heiber Díaz,26,,normal,RSSSF
-2005-06-0135,Atlético Zamora,Moises Galezzo,41,,normal,RSSSF
-2005-06-0137,Portuguesa FC,Angel Chacón,49,,normal,RSSSF
-2005-06-0137,Portuguesa FC,Pedro Lucena,64,,normal,RSSSF
-2005-06-0137,Deportivo Italia,Maximiliano Alvarez,18,,normal,RSSSF
-2005-06-0138,Deportivo Anzoátegui,Zamir Baloyes,31,,normal,RSSSF
-2005-06-0138,Deportivo Anzoátegui,Zamir Baloyes,35,,normal,RSSSF
-2005-06-0138,Deportivo Anzoátegui,Zamir Baloyes,50,,normal,RSSSF
-2005-06-0138,Deportivo Anzoátegui,Ender Márquez,57,,normal,RSSSF
-2005-06-0138,Deportivo Anzoátegui,Pablo Gómiz,63,,normal,RSSSF
-2005-06-0138,Deportivo Maracaibo,Carlos Contreras,87,,normal,RSSSF
-2005-06-0139,Unión Lara,Heiber Díaz,6,,normal,RSSSF
-2005-06-0140,Atlético Zamora,Rogelio Calderon,79,,normal,RSSSF
-2005-06-0140,Caracas FC (reservas),César González,66,,normal,RSSSF
-2005-06-0141,UPEL Nacional,Roberto Bolívar,14,,normal,RSSSF
-2005-06-0141,UPEL Nacional,Roberto Bolívar,89,,normal,RSSSF
-2005-06-0141,Deportivo Italia,Juan Carlos Parra,25,,normal,RSSSF
-2005-06-0142,Portuguesa FC,Pedro Lucena,25,,normal,RSSSF
-2005-06-0142,Portuguesa FC,Carlos Rodríguez,38,,normal,RSSSF
-2005-06-0142,Portuguesa FC,Randolfh Polo,53,,contra,RSSSF
-2005-06-0142,Portuguesa FC,Johny Carneiro,82,,normal,RSSSF
-2005-06-0142,Portuguesa FC,Johny Carneiro,87,,normal,RSSSF
-2005-06-0143,Deportivo Galicia,Randolf Polo,89,,normal,RSSSF
-2005-06-0144,Unión Lara,José Ochoa,2,,normal,RSSSF
-2005-06-0144,Unión Lara,Heiber Díaz,36,,normal,RSSSF
-2005-06-0144,Unión Lara,Frank Domínguez,38,,normal,RSSSF
-2005-06-0144,Unión Lara,José Morr,87,,normal,RSSSF
-2005-06-0144,Deportivo Anzoátegui,Johan Florin,1,,normal,RSSSF
-2005-06-0144,Deportivo Anzoátegui,José Moreno,49,,penalti,RSSSF
-2005-06-0145,Caracas FC (reservas),Giovanni Romero,10,,normal,RSSSF
-2005-06-0145,Caracas FC (reservas),Irwin Antón,80,,normal,RSSSF
-2005-06-0145,UCLA FC,Gualberto Campos,22,,normal,RSSSF
-2005-06-0147,Portuguesa FC,Pedro Lucena,6,,normal,RSSSF
-2005-06-0147,Portuguesa FC,Johny Lucena,44,,normal,RSSSF
-2005-06-0147,UPEL Nacional,Benzon Rovira,12,,normal,RSSSF
-2005-06-0148,Deportivo Maracaibo,Wilton Almeida,44,,normal,RSSSF
-2005-06-0148,Portuguesa FC,Johny Carneiro,85,,normal,RSSSF
-2005-06-0149,Deportivo Galicia,Luciano Roque,1,,normal,RSSSF
-2005-06-0149,Deportivo Galicia,Edson Rodríguez,79,,normal,RSSSF
-2005-06-0149,Unión Lara,Frank Domínguez,25,,normal,RSSSF
-2005-06-0149,Unión Lara,Walter Aguilar,32,,normal,RSSSF
-2005-06-0149,Unión Lara,Jorge Ripley,89,,normal,RSSSF
-2005-06-0150,Deportivo Anzoátegui,Jeancarlos Brito,21,,normal,RSSSF
-2005-06-0150,Deportivo Anzoátegui,Richard Gutiérrez,62,,normal,RSSSF
-2005-06-0150,Caracas FC (reservas),Carmelo Mattioli,43,,normal,RSSSF
-2005-06-0151,UCLA FC,Giovanni Framber Villegas,6,,normal,RSSSF
-2005-06-0151,UCLA FC,Elio Carrasco,72,,normal,RSSSF
-2005-06-0151,UCLA FC,Ricardo Graterol,90,1,normal,RSSSF
-2005-06-0151,Deportivo Italia,Maximiliano Álvarez,10,,normal,RSSSF
-2005-06-0151,Deportivo Italia,Maximiliano Álvarez,84,,normal,RSSSF
-2005-06-0151,Deportivo Italia,Sebastian Grazzini,28,,normal,RSSSF
-2005-06-0152,Atlético Zamora,Franklin Díaz,37,,normal,RSSSF
-2005-06-0152,Atlético Zamora,Jhon Flores,85,,normal,RSSSF
-2005-06-0153,Deportivo Italia,Juan Carlos Parra,72,,normal,RSSSF
-2005-06-0155,UPEL Nacional,Johan Marín,44,,normal,RSSSF
-2005-06-0155,UPEL Nacional,Alfredo Contreras,49,,normal,RSSSF
-2005-06-0155,UCLA FC,Framber Villegas,78,,normal,RSSSF
-2005-06-0156,Caracas FC (reservas),Carlos Moreno,20,,normal,RSSSF
-2005-06-0156,Caracas FC (reservas),Héctor Pérez,41,,normal,RSSSF
-2005-06-0156,Caracas FC (reservas),Irwin Antón,56,,normal,RSSSF
-2005-06-0156,Deportivo Galicia,Rodolfo Morales,53,,normal,RSSSF
-2005-06-0157,Unión Lara,José Ochoa,5,,normal,RSSSF
-2005-06-0157,Unión Lara,Heiber Díaz,36,,normal,RSSSF
-2005-06-0157,Unión Lara,José Morr,69,,normal,RSSSF
-2005-06-0158,Portuguesa FC,Johnny Carneiro,31,,normal,RSSSF
-2005-06-0158,Portuguesa FC,Johnny Carneiro,81,,normal,RSSSF
-2005-06-0158,Portuguesa FC,Ramón Vera,44,,normal,RSSSF
-2005-06-0159,Caracas FC (reservas),Pedro Millán,24,,normal,RSSSF
-2005-06-0159,Caracas FC (reservas),Irwin Antón,29,,normal,RSSSF
-2005-06-0159,Deportivo Maracaibo,Eduardo Torres,53,,normal,RSSSF
-2005-06-0161,Atlético Zamora,Carlos Camargo,43,,normal,RSSSF
-2005-06-0161,Atlético Zamora,Carlos Camargo,88,,normal,RSSSF
-2005-06-0161,Atlético Zamora,Dolbis Rodríguez,58,,normal,RSSSF
-2005-06-0161,UCLA FC,Wilfredo Meléndez,76,,normal,RSSSF
-2005-06-0162,Unión Lara,Walter Aguilar,2,,normal,RSSSF
-2005-06-0162,Unión Lara,Heiber Díaz,52,,normal,RSSSF
-2005-06-0162,Portuguesa FC,Jhonny Carneiro,57,,penalti,RSSSF
-2005-06-0162,Portuguesa FC,Ever Avendaño,78,,normal,RSSSF
-2005-06-0165,Deportivo Galicia,Francisco Pol,32,,normal,RSSSF
-2005-06-0165,Deportivo Galicia,Germán Oropeza,90,3,normal,RSSSF
-2005-06-0165,UPEL Nacional,Roberto Carlos Bolívar,41,,normal,RSSSF
-2005-06-0165,UPEL Nacional,Roberto Carlos Bolívar,76,,normal,RSSSF
-2005-06-0165,UPEL Nacional,Roberto Carlos Bolívar,90,5,normal,RSSSF
-2005-06-0166,Unión Lara,German Peirotti,18,,normal,RSSSF
-2005-06-0166,Unión Lara,Frank Domínguez,45,,normal,RSSSF
-2005-06-0167,Atlético Zamora,Alexis Chirinos,37,,normal,RSSSF
-2005-06-0167,Atlético Zamora,Franklin Diaz,85,,normal,RSSSF
-2005-06-0168,Portuguesa FC,Johny Carneiro,38,,normal,RSSSF
-2005-06-0168,UCLA FC,Gualberto Campos,62,,normal,RSSSF
-2005-06-0169,Caracas FC (reservas),Edder Pérez,55,,normal,RSSSF
-2005-06-0169,Caracas FC (reservas),Ernest Fortín,89,,normal,RSSSF
-2005-06-0169,Portuguesa FC,Carlos Rodríguez,90,,normal,RSSSF
-2005-06-0170,Unión Lara,Heiber Díaz,26,,normal,RSSSF
-2005-06-0171,Atlético Zamora,Alexis Chirinos,5,,normal,RSSSF
-2005-06-0171,Atlético Zamora,Alexis Chirinos,45,,normal,RSSSF
-2005-06-0171,Atlético Zamora,Carlos Camargo,6,,normal,RSSSF
-2005-06-0171,Atlético Zamora,Carlos Camargo,20,,normal,RSSSF
-2005-06-0171,Atlético Zamora,Carlos Camargo,47,,normal,RSSSF
-2005-06-0171,Atlético Zamora,Franklin Díaz,85,,normal,RSSSF
-2005-06-0171,Deportivo Galicia,Francisco Pol,27,,normal,RSSSF
-2005-06-0172,UPEL Nacional,Jolvis Granados,18,,normal,RSSSF
-2005-06-0172,UPEL Nacional,Roberto Bolívar,58,,normal,RSSSF
-2005-06-0173,UCLA FC,Gualberto Campos,68,,normal,RSSSF
-2005-06-0173,UCLA FC,Ricardo Graterol,70,,normal,RSSSF
-2005-06-0173,Deportivo Anzoátegui,Samir Baloyes,5,,normal,RSSSF
-2005-06-0174,Caracas FC (reservas),Irwin Antón,7,,normal,RSSSF
-2005-06-0174,Caracas FC (reservas),Carmelo Matioli,62,,normal,RSSSF
-2005-06-0174,Deportivo Italia,Juan Carlos Parra,90,2,normal,RSSSF
-2005-06-0175,Portuguesa FC,Pedro Lucena,25,,normal,RSSSF
-2005-06-0175,Portuguesa FC,Pedro Lucena,47,,normal,RSSSF
-2005-06-0175,Portuguesa FC,Johny Carneiro,85,,penalti,RSSSF
-2005-06-0176,Deportivo Maracaibo,Gregorio Lezama,43,,normal,RSSSF
-2005-06-0176,Deportivo Maracaibo,Fredy Polo,74,,normal,RSSSF
-2005-06-0176,Atlético Zamora,Carlos Camargo,27,,normal,RSSSF
-2005-06-0176,Atlético Zamora,Moises Galezzo,47,,normal,RSSSF
-2005-06-0176,Atlético Zamora,Maikon De Oliveira,90,,normal,RSSSF
-2005-06-0177,Unión Lara,Heiber Díaz,48,,normal,RSSSF
-2005-06-0178,Deportivo Galicia,José Ramón López,26,,normal,RSSSF
-2005-06-0179,Portuguesa FC,Julio Reyes,71,,contra,RSSSF
-2005-06-0180,Deportivo Anzoátegui,Samir Baloyes,13,,normal,RSSSF
-2005-06-0180,Deportivo Anzoátegui,Samir Baloyes,15,,normal,RSSSF
-2005-06-0180,Deportivo Anzoátegui,Samir Baloyes,31,,normal,RSSSF
-2005-06-0180,Deportivo Galicia,Rogelio Girón,75,,normal,RSSSF
-2005-06-0180,Deportivo Galicia,Edson Rodríguez,76,,penalti,RSSSF
-2005-06-0181,UCLA FC,Raúl Vallona,78,,normal,RSSSF
-2005-06-0182,Atlético Zamora,Moisés Galezzo,41,,penalti,RSSSF
-2005-06-0182,Unión Lara,Jorge Ripley,76,,normal,RSSSF
-2005-06-0183,UPEL Nacional,Henry Valderrama,90,,normal,RSSSF
-2005-06-0184,Deportivo Maracaibo,Jonathan Barboza,71,,normal,RSSSF
-2005-06-0184,Deportivo Maracaibo,Carlos Contreras,73,,normal,RSSSF
-2005-06-0184,Deportivo Anzoátegui,Ender Márquez,26,,normal,RSSSF
-2005-06-0184,Deportivo Anzoátegui,Samir Baloyes,30,,normal,RSSSF
-2005-06-0184,Deportivo Anzoátegui,Samir Baloyes,36,,normal,RSSSF
-2005-06-0184,Deportivo Anzoátegui,Samir Baloyes,82,,normal,RSSSF
-2005-06-0185,Caracas FC (reservas),Giovanni Romero,76,,normal,RSSSF
-2005-06-0185,Atlético Zamora,Alexis Chirinos,51,,normal,RSSSF
-2005-06-0185,Atlético Zamora,Moisés Galezzo,73,,normal,RSSSF
-2005-06-0186,Deportivo Italia,Leonardo Narváez,58,,normal,RSSSF
-2005-06-0186,UPEL Nacional,César Ibarra,90,3,normal,RSSSF
-2005-06-0187,Portuguesa FC,Carlos Rodríguez,35,,normal,RSSSF
-2005-06-0187,Portuguesa FC,Carlos Rodríguez,37,,normal,RSSSF
-2005-06-0187,Portuguesa FC,Inmer González,82,,normal,RSSSF
-2005-06-0188,Unión Lara,Daigiber Morales,29,,normal,RSSSF
-2005-06-0188,Unión Lara,Antonioni González,55,,normal,RSSSF
-2005-06-0188,Unión Lara,Jorge Ripley,55,,normal,RSSSF
-2005-06-0188,Unión Lara,Jorge Ripley,69,,normal,RSSSF
-2005-06-0188,Unión Lara,Walter Aguilar,84,,normal,RSSSF
-2005-06-0188,UCLA FC,Darío González,85,,normal,RSSSF
-2005-06-0189,Deportivo Maracaibo,Jonathan Barboza,19,,normal,RSSSF
-2005-06-0190,Deportivo Anzoátegui,Richard Gutiérrez,20,,normal,RSSSF
-2005-06-0190,Deportivo Anzoátegui,Samir Baloyes,90,,normal,RSSSF
-2005-06-0190,Deportivo Anzoátegui,David Moreno,90,3,penalti,RSSSF
-2005-06-0190,Unión Lara,Walter Aguilar,30,,normal,RSSSF
-2005-06-0191,UCLA FC,Víctor Belandria,43,,normal,RSSSF
-2005-06-0191,UCLA FC,Víctor Belandria,57,,normal,RSSSF
-2005-06-0191,UCLA FC,Darío González,51,,normal,RSSSF
-2005-06-0191,Caracas FC (reservas),Oliver Moreno,4,,normal,RSSSF
-2005-06-0191,Caracas FC (reservas),Carmelo Mattioli,32,,normal,RSSSF
-2005-06-0192,Atlético Zamora,Alexis Chirinos,45,3,normal,RSSSF
-2005-06-0192,Atlético Zamora,Franklin Díaz,52,,normal,RSSSF
-2005-06-0192,Deportivo Italia,Víctor Ordóñez,75,,normal,RSSSF
-2005-06-0193,UPEL Nacional,Johan Marín,21,,normal,RSSSF
-2005-06-0193,Portuguesa FC,Johny Carneiro,63,,penalti,RSSSF
-2005-06-0194,Deportivo Italia,Julio Reyes,52,,normal,RSSSF
-2005-06-0194,UCLA FC,Gualberto Campos,68,,penalti,RSSSF
-2005-06-0194,UCLA FC,Víctor Belandria,85,,normal,RSSSF
-2005-06-0195,Portuguesa FC,Johny Carneiro,20,,normal,RSSSF
-2005-06-0195,Portuguesa FC,Johny Carneiro,24,,normal,RSSSF
-2005-06-0195,Portuguesa FC,Johny Carneiro,58,,normal,RSSSF
-2005-06-0195,Deportivo Maracaibo,Carlos Contreras,40,,normal,RSSSF
-2005-06-0195,Deportivo Maracaibo,Carlos Contreras,42,,normal,RSSSF
-2005-06-0196,Unión Lara,Joel Galán,45,1,normal,RSSSF
-2005-06-0196,Unión Lara,Walter Aguilar,70,,normal,RSSSF
-2005-06-0197,Caracas FC (reservas),Cristofer Soto,45,,normal,RSSSF
-2005-06-0197,Deportivo Anzoátegui,Samir Baloyes,59,,normal,RSSSF
-2005-06-0198,Atlético Zamora,Alexis Chirinos,76,,normal,RSSSF
-2005-06-0199,Caracas FC (reservas),Marcel Rivero,80,,normal,RSSSF
-2005-06-0200,Deportivo Anzoátegui,Pablo Gómiz,45,,normal,RSSSF
-2005-06-0200,Deportivo Anzoátegui,David Moreno,68,,normal,RSSSF
-2005-06-0201,Atlético Zamora,Franklin Díaz,20,,normal,RSSSF
-2005-06-0201,Atlético Zamora,Carlos Camargo,46,,normal,RSSSF
-2005-06-0202,UCLA FC,Wilfredo Meléndez,62,,normal,RSSSF
-2005-06-0203,Deportivo Maracaibo,Jonathan Barboza,33,,normal,RSSSF
-2005-06-0203,Deportivo Maracaibo,Jonathan Barboza,35,,normal,RSSSF
-2005-06-0203,Deportivo Maracaibo,Carlos Contreras,88,,normal,RSSSF
-2005-06-0203,Unión Lara,Jorge Ripley,6,,normal,RSSSF
-2005-06-0203,Unión Lara,Jorge Ripley,9,,normal,RSSSF
-2005-06-0203,Unión Lara,German Peirotti,16,,normal,RSSSF
-2005-06-0203,Unión Lara,Heiber Díaz,26,,normal,RSSSF
-2005-06-0203,Unión Lara,Heiber Díaz,43,,normal,RSSSF
-2005-06-0203,Unión Lara,José Nabollan,81,,normal,RSSSF
-2005-06-0204,Deportivo Galicia,Jean Carlos Brito,61,,normal,RSSSF
-2005-06-0204,Deportivo Galicia,Luciano Roque,64,,normal,RSSSF
-2005-06-0204,UPEL Nacional,Armando Contreras,13,,normal,RSSSF
-2005-06-0204,UPEL Nacional,Armando Contreras,80,,normal,RSSSF
-2005-06-0204,UPEL Nacional,Armando Contreras,90,,normal,RSSSF
-2005-06-0205,UPEL Nacional,Alfredo Contreras,23,,normal,RSSSF
-2005-06-0205,UPEL Nacional,Alfredo Contreras,78,,normal,RSSSF
-2005-06-0205,UPEL Nacional,Orlando Rengifo,56,,normal,RSSSF
-2005-06-0205,Deportivo Galicia,Antonio Boada,8,,normal,RSSSF
-2005-06-0205,Deportivo Galicia,José Ramón López,70,,normal,RSSSF
+2005-06-0113,Deportivo Galicia,Jean Carlos Brito,61,,normal,RSSSF
+2005-06-0113,Deportivo Galicia,Luciano Roque,64,,normal,RSSSF
+2005-06-0113,UPEL Nacional,Armando Contreras,13,,normal,RSSSF
+2005-06-0113,UPEL Nacional,Armando Contreras,80,,normal,RSSSF
+2005-06-0113,UPEL Nacional,Armando Contreras,90,,normal,RSSSF
+2005-06-0114,UPEL Nacional,Alfredo Contreras,23,,normal,RSSSF
+2005-06-0114,UPEL Nacional,Alfredo Contreras,78,,normal,RSSSF
+2005-06-0114,UPEL Nacional,Orlando Rengifo,56,,normal,RSSSF
+2005-06-0114,Deportivo Galicia,Antonio Boada,8,,normal,RSSSF
+2005-06-0114,Deportivo Galicia,José Ramón López,70,,normal,RSSSF
+2005-06-0115,Deportivo Maracaibo,Sair Arias,20,,normal,RSSSF
+2005-06-0115,Deportivo Maracaibo,Eduardo Torres,54,,normal,RSSSF
+2005-06-0115,Caracas FC (reservas),William Francisco,7,,normal,RSSSF
+2005-06-0116,Deportivo Anzoátegui,Ender Márquez,20,,normal,RSSSF
+2005-06-0116,Deportivo Anzoátegui,Samir Baloyes,73,,normal,RSSSF
+2005-06-0117,UCLA FC,Gualberto Campos,12,,normal,RSSSF
+2005-06-0117,Atlético Zamora,Engelbert Pérez,1,,normal,RSSSF
+2005-06-0118,Portuguesa FC,Angel Chacón,47,,normal,RSSSF
+2005-06-0118,Portuguesa FC,Luis García,51,,normal,RSSSF
+2005-06-0119,Deportivo Italia,Maximiliano Álvares,80,,normal,RSSSF
+2005-06-0120,Portuguesa FC,Carlos Rodríguez,60,,normal,RSSSF
+2005-06-0121,Caracas FC (reservas),José Ferreira,13,,normal,RSSSF
+2005-06-0121,Unión Lara,Heiber Díaz,89,,normal,RSSSF
+2005-06-0122,UPEL Nacional,Orlando Rengifo,49,,normal,RSSSF
+2005-06-0122,UPEL Nacional,Orlando Rengifo,67,,normal,RSSSF
+2005-06-0122,UPEL Nacional,César Ibarra,84,,normal,RSSSF
+2005-06-0123,Deportivo Italia,Alexander Bezerra,4,,normal,RSSSF
+2005-06-0123,Deportivo Italia,Maximiliano López,14,,normal,RSSSF
+2005-06-0123,Deportivo Italia,Gian Castiglione,23,,normal,RSSSF
+2005-06-0123,Deportivo Italia,Laiderson Díaz,57,,normal,RSSSF
+2005-06-0123,Deportivo Maracaibo,Eduardo Torres,8,,normal,RSSSF
+2005-06-0124,Deportivo Anzoátegui,Félix Hernández,68,,normal,RSSSF
+2005-06-0125,Portuguesa FC,Pedro Lucena,60,,penalti,RSSSF
+2005-06-0125,Portuguesa FC,Felipe Pérez,76,,normal,RSSSF
+2005-06-0126,Deportivo Italia,Maximiliano Alvarez,63,,normal,RSSSF
+2005-06-0126,Deportivo Italia,Sebastian Grazzini,90,1,normal,RSSSF
+2005-06-0127,Deportivo Galicia,Tinshel Tábarez,86,,normal,RSSSF
+2005-06-0127,Atlético Zamora,Alexis Chirinos,25,,normal,RSSSF
+2005-06-0127,Atlético Zamora,Alexis Chirinos,32,,normal,RSSSF
+2005-06-0128,Deportivo Maracaibo,Eduardo Torres,55,,normal,RSSSF
+2005-06-0128,Deportivo Maracaibo,Edgar Becerra,90,3,normal,RSSSF
+2005-06-0128,UPEL Nacional,Enrique Pla,11,,normal,RSSSF
+2005-06-0128,UPEL Nacional,Orlando Rengifo,70,,normal,RSSSF
+2005-06-0129,Deportivo Anzoátegui,Samir Baloyes,22,,normal,RSSSF
+2005-06-0129,Deportivo Anzoátegui,Pablo Gomíz,40,,normal,RSSSF
+2005-06-0129,Deportivo Anzoátegui,Jean Brito,89,,normal,RSSSF
+2005-06-0129,UCLA FC,John Suárez,72,,normal,RSSSF
+2005-06-0129,UCLA FC,Elio Carrasco,82,,normal,RSSSF
+2005-06-0130,Deportivo Anzoátegui,Félix Hernández,6,,normal,RSSSF
+2005-06-0130,Portuguesa FC,Johny Carneiro,78,,normal,RSSSF
+2005-06-0131,UCLA FC,Gualberto Campos,57,,normal,RSSSF
+2005-06-0131,UCLA FC,Luis Sánchez,90,2,normal,RSSSF
+2005-06-0131,Deportivo Galicia,Luciano Roque,69,,normal,RSSSF
+2005-06-0132,Atlético Zamora,Moisés Galezzo,61,,penalti,RSSSF
+2005-06-0132,Atlético Zamora,John Flores,87,,normal,RSSSF
+2005-06-0133,UPEL Nacional,Yolvi Granados,61,,normal,RSSSF
+2005-06-0133,Unión Lara,Yoel Galán,48,,normal,RSSSF
+2005-06-0133,Unión Lara,Heiber Díaz,87,,normal,RSSSF
+2005-06-0134,Deportivo Italia,Maximiliano Álvarez,63,,normal,RSSSF
+2005-06-0134,Deportivo Italia,Laiderson Díaz,82,,normal,RSSSF
+2005-06-0135,Deportivo Galicia,Edson Rodriguez,42,,normal,RSSSF
+2005-06-0135,Deportivo Galicia,Luciano Roque,82,,normal,RSSSF
+2005-06-0135,Deportivo Anzoátegui,Yaquino Celli,20,,normal,RSSSF
+2005-06-0136,Deportivo Maracaibo,Wilton Almeida,71,,normal,RSSSF
+2005-06-0136,Deportivo Maracaibo,Carlos Contreras,76,,normal,RSSSF
+2005-06-0136,UCLA FC,Elio Carrasquero,65,,normal,RSSSF
+2005-06-0137,Unión Lara,Heiber Díaz,26,,normal,RSSSF
+2005-06-0137,Atlético Zamora,Moises Galezzo,41,,normal,RSSSF
+2005-06-0139,Portuguesa FC,Angel Chacón,49,,normal,RSSSF
+2005-06-0139,Portuguesa FC,Pedro Lucena,64,,normal,RSSSF
+2005-06-0139,Deportivo Italia,Maximiliano Alvarez,18,,normal,RSSSF
+2005-06-0140,Deportivo Anzoátegui,Zamir Baloyes,31,,normal,RSSSF
+2005-06-0140,Deportivo Anzoátegui,Zamir Baloyes,35,,normal,RSSSF
+2005-06-0140,Deportivo Anzoátegui,Zamir Baloyes,50,,normal,RSSSF
+2005-06-0140,Deportivo Anzoátegui,Ender Márquez,57,,normal,RSSSF
+2005-06-0140,Deportivo Anzoátegui,Pablo Gómiz,63,,normal,RSSSF
+2005-06-0140,Deportivo Maracaibo,Carlos Contreras,87,,normal,RSSSF
+2005-06-0141,Unión Lara,Heiber Díaz,6,,normal,RSSSF
+2005-06-0142,Atlético Zamora,Rogelio Calderon,79,,normal,RSSSF
+2005-06-0142,Caracas FC (reservas),César González,66,,normal,RSSSF
+2005-06-0143,UPEL Nacional,Roberto Bolívar,14,,normal,RSSSF
+2005-06-0143,UPEL Nacional,Roberto Bolívar,89,,normal,RSSSF
+2005-06-0143,Deportivo Italia,Juan Carlos Parra,25,,normal,RSSSF
+2005-06-0144,Portuguesa FC,Pedro Lucena,25,,normal,RSSSF
+2005-06-0144,Portuguesa FC,Carlos Rodríguez,38,,normal,RSSSF
+2005-06-0144,Portuguesa FC,Randolfh Polo,53,,contra,RSSSF
+2005-06-0144,Portuguesa FC,Johny Carneiro,82,,normal,RSSSF
+2005-06-0144,Portuguesa FC,Johny Carneiro,87,,normal,RSSSF
+2005-06-0145,Deportivo Galicia,Randolf Polo,89,,normal,RSSSF
+2005-06-0146,Unión Lara,José Ochoa,2,,normal,RSSSF
+2005-06-0146,Unión Lara,Heiber Díaz,36,,normal,RSSSF
+2005-06-0146,Unión Lara,Frank Domínguez,38,,normal,RSSSF
+2005-06-0146,Unión Lara,José Morr,87,,normal,RSSSF
+2005-06-0146,Deportivo Anzoátegui,Johan Florin,1,,normal,RSSSF
+2005-06-0146,Deportivo Anzoátegui,José Moreno,49,,penalti,RSSSF
+2005-06-0147,Caracas FC (reservas),Giovanni Romero,10,,normal,RSSSF
+2005-06-0147,Caracas FC (reservas),Irwin Antón,80,,normal,RSSSF
+2005-06-0147,UCLA FC,Gualberto Campos,22,,normal,RSSSF
+2005-06-0149,Portuguesa FC,Pedro Lucena,6,,normal,RSSSF
+2005-06-0149,Portuguesa FC,Johny Lucena,44,,normal,RSSSF
+2005-06-0149,UPEL Nacional,Benzon Rovira,12,,normal,RSSSF
+2005-06-0150,Deportivo Maracaibo,Wilton Almeida,44,,normal,RSSSF
+2005-06-0150,Portuguesa FC,Johny Carneiro,85,,normal,RSSSF
+2005-06-0151,Deportivo Galicia,Luciano Roque,1,,normal,RSSSF
+2005-06-0151,Deportivo Galicia,Edson Rodríguez,79,,normal,RSSSF
+2005-06-0151,Unión Lara,Frank Domínguez,25,,normal,RSSSF
+2005-06-0151,Unión Lara,Walter Aguilar,32,,normal,RSSSF
+2005-06-0151,Unión Lara,Jorge Ripley,89,,normal,RSSSF
+2005-06-0152,Deportivo Anzoátegui,Jeancarlos Brito,21,,normal,RSSSF
+2005-06-0152,Deportivo Anzoátegui,Richard Gutiérrez,62,,normal,RSSSF
+2005-06-0152,Caracas FC (reservas),Carmelo Mattioli,43,,normal,RSSSF
+2005-06-0153,UCLA FC,Giovanni Framber Villegas,6,,normal,RSSSF
+2005-06-0153,UCLA FC,Elio Carrasco,72,,normal,RSSSF
+2005-06-0153,UCLA FC,Ricardo Graterol,90,1,normal,RSSSF
+2005-06-0153,Deportivo Italia,Maximiliano Álvarez,10,,normal,RSSSF
+2005-06-0153,Deportivo Italia,Maximiliano Álvarez,84,,normal,RSSSF
+2005-06-0153,Deportivo Italia,Sebastian Grazzini,28,,normal,RSSSF
+2005-06-0154,Atlético Zamora,Franklin Díaz,37,,normal,RSSSF
+2005-06-0154,Atlético Zamora,Jhon Flores,85,,normal,RSSSF
+2005-06-0155,Deportivo Italia,Juan Carlos Parra,72,,normal,RSSSF
+2005-06-0157,UPEL Nacional,Johan Marín,44,,normal,RSSSF
+2005-06-0157,UPEL Nacional,Alfredo Contreras,49,,normal,RSSSF
+2005-06-0157,UCLA FC,Framber Villegas,78,,normal,RSSSF
+2005-06-0158,Caracas FC (reservas),Carlos Moreno,20,,normal,RSSSF
+2005-06-0158,Caracas FC (reservas),Héctor Pérez,41,,normal,RSSSF
+2005-06-0158,Caracas FC (reservas),Irwin Antón,56,,normal,RSSSF
+2005-06-0158,Deportivo Galicia,Rodolfo Morales,53,,normal,RSSSF
+2005-06-0159,Unión Lara,José Ochoa,5,,normal,RSSSF
+2005-06-0159,Unión Lara,Heiber Díaz,36,,normal,RSSSF
+2005-06-0159,Unión Lara,José Morr,69,,normal,RSSSF
+2005-06-0160,Portuguesa FC,Johnny Carneiro,31,,normal,RSSSF
+2005-06-0160,Portuguesa FC,Johnny Carneiro,81,,normal,RSSSF
+2005-06-0160,Portuguesa FC,Ramón Vera,44,,normal,RSSSF
+2005-06-0161,Caracas FC (reservas),Pedro Millán,24,,normal,RSSSF
+2005-06-0161,Caracas FC (reservas),Irwin Antón,29,,normal,RSSSF
+2005-06-0161,Deportivo Maracaibo,Eduardo Torres,53,,normal,RSSSF
+2005-06-0163,Atlético Zamora,Carlos Camargo,43,,normal,RSSSF
+2005-06-0163,Atlético Zamora,Carlos Camargo,88,,normal,RSSSF
+2005-06-0163,Atlético Zamora,Dolbis Rodríguez,58,,normal,RSSSF
+2005-06-0163,UCLA FC,Wilfredo Meléndez,76,,normal,RSSSF
+2005-06-0164,Unión Lara,Walter Aguilar,2,,normal,RSSSF
+2005-06-0164,Unión Lara,Heiber Díaz,52,,normal,RSSSF
+2005-06-0164,Portuguesa FC,Jhonny Carneiro,57,,penalti,RSSSF
+2005-06-0164,Portuguesa FC,Ever Avendaño,78,,normal,RSSSF
+2005-06-0167,Deportivo Galicia,Francisco Pol,32,,normal,RSSSF
+2005-06-0167,Deportivo Galicia,Germán Oropeza,90,3,normal,RSSSF
+2005-06-0167,UPEL Nacional,Roberto Carlos Bolívar,41,,normal,RSSSF
+2005-06-0167,UPEL Nacional,Roberto Carlos Bolívar,76,,normal,RSSSF
+2005-06-0167,UPEL Nacional,Roberto Carlos Bolívar,90,5,normal,RSSSF
+2005-06-0168,Unión Lara,German Peirotti,18,,normal,RSSSF
+2005-06-0168,Unión Lara,Frank Domínguez,45,,normal,RSSSF
+2005-06-0169,Atlético Zamora,Alexis Chirinos,37,,normal,RSSSF
+2005-06-0169,Atlético Zamora,Franklin Diaz,85,,normal,RSSSF
+2005-06-0170,Portuguesa FC,Johny Carneiro,38,,normal,RSSSF
+2005-06-0170,UCLA FC,Gualberto Campos,62,,normal,RSSSF
+2005-06-0171,Caracas FC (reservas),Edder Pérez,55,,normal,RSSSF
+2005-06-0171,Caracas FC (reservas),Ernest Fortín,89,,normal,RSSSF
+2005-06-0171,Portuguesa FC,Carlos Rodríguez,90,,normal,RSSSF
+2005-06-0172,Unión Lara,Heiber Díaz,26,,normal,RSSSF
+2005-06-0173,Atlético Zamora,Alexis Chirinos,5,,normal,RSSSF
+2005-06-0173,Atlético Zamora,Alexis Chirinos,45,,normal,RSSSF
+2005-06-0173,Atlético Zamora,Carlos Camargo,6,,normal,RSSSF
+2005-06-0173,Atlético Zamora,Carlos Camargo,20,,normal,RSSSF
+2005-06-0173,Atlético Zamora,Carlos Camargo,47,,normal,RSSSF
+2005-06-0173,Atlético Zamora,Franklin Díaz,85,,normal,RSSSF
+2005-06-0173,Deportivo Galicia,Francisco Pol,27,,normal,RSSSF
+2005-06-0174,UPEL Nacional,Jolvis Granados,18,,normal,RSSSF
+2005-06-0174,UPEL Nacional,Roberto Bolívar,58,,normal,RSSSF
+2005-06-0175,UCLA FC,Gualberto Campos,68,,normal,RSSSF
+2005-06-0175,UCLA FC,Ricardo Graterol,70,,normal,RSSSF
+2005-06-0175,Deportivo Anzoátegui,Samir Baloyes,5,,normal,RSSSF
+2005-06-0176,Caracas FC (reservas),Irwin Antón,7,,normal,RSSSF
+2005-06-0176,Caracas FC (reservas),Carmelo Matioli,62,,normal,RSSSF
+2005-06-0176,Deportivo Italia,Juan Carlos Parra,90,2,normal,RSSSF
+2005-06-0177,Portuguesa FC,Pedro Lucena,25,,normal,RSSSF
+2005-06-0177,Portuguesa FC,Pedro Lucena,47,,normal,RSSSF
+2005-06-0177,Portuguesa FC,Johny Carneiro,85,,penalti,RSSSF
+2005-06-0178,Deportivo Maracaibo,Gregorio Lezama,43,,normal,RSSSF
+2005-06-0178,Deportivo Maracaibo,Fredy Polo,74,,normal,RSSSF
+2005-06-0178,Atlético Zamora,Carlos Camargo,27,,normal,RSSSF
+2005-06-0178,Atlético Zamora,Moises Galezzo,47,,normal,RSSSF
+2005-06-0178,Atlético Zamora,Maikon De Oliveira,90,,normal,RSSSF
+2005-06-0179,Unión Lara,Heiber Díaz,48,,normal,RSSSF
+2005-06-0180,Deportivo Galicia,José Ramón López,26,,normal,RSSSF
+2005-06-0181,Portuguesa FC,Julio Reyes,71,,contra,RSSSF
+2005-06-0182,Deportivo Anzoátegui,Samir Baloyes,13,,normal,RSSSF
+2005-06-0182,Deportivo Anzoátegui,Samir Baloyes,15,,normal,RSSSF
+2005-06-0182,Deportivo Anzoátegui,Samir Baloyes,31,,normal,RSSSF
+2005-06-0182,Deportivo Galicia,Rogelio Girón,75,,normal,RSSSF
+2005-06-0182,Deportivo Galicia,Edson Rodríguez,76,,penalti,RSSSF
+2005-06-0183,UCLA FC,Raúl Vallona,78,,normal,RSSSF
+2005-06-0184,Atlético Zamora,Moisés Galezzo,41,,penalti,RSSSF
+2005-06-0184,Unión Lara,Jorge Ripley,76,,normal,RSSSF
+2005-06-0185,UPEL Nacional,Henry Valderrama,90,,normal,RSSSF
+2005-06-0186,Deportivo Maracaibo,Jonathan Barboza,71,,normal,RSSSF
+2005-06-0186,Deportivo Maracaibo,Carlos Contreras,73,,normal,RSSSF
+2005-06-0186,Deportivo Anzoátegui,Ender Márquez,26,,normal,RSSSF
+2005-06-0186,Deportivo Anzoátegui,Samir Baloyes,30,,normal,RSSSF
+2005-06-0186,Deportivo Anzoátegui,Samir Baloyes,36,,normal,RSSSF
+2005-06-0186,Deportivo Anzoátegui,Samir Baloyes,82,,normal,RSSSF
+2005-06-0187,Caracas FC (reservas),Giovanni Romero,76,,normal,RSSSF
+2005-06-0187,Atlético Zamora,Alexis Chirinos,51,,normal,RSSSF
+2005-06-0187,Atlético Zamora,Moisés Galezzo,73,,normal,RSSSF
+2005-06-0188,Deportivo Italia,Leonardo Narváez,58,,normal,RSSSF
+2005-06-0188,UPEL Nacional,César Ibarra,90,3,normal,RSSSF
+2005-06-0189,Portuguesa FC,Carlos Rodríguez,35,,normal,RSSSF
+2005-06-0189,Portuguesa FC,Carlos Rodríguez,37,,normal,RSSSF
+2005-06-0189,Portuguesa FC,Inmer González,82,,normal,RSSSF
+2005-06-0190,Unión Lara,Daigiber Morales,29,,normal,RSSSF
+2005-06-0190,Unión Lara,Antonioni González,55,,normal,RSSSF
+2005-06-0190,Unión Lara,Jorge Ripley,55,,normal,RSSSF
+2005-06-0190,Unión Lara,Jorge Ripley,69,,normal,RSSSF
+2005-06-0190,Unión Lara,Walter Aguilar,84,,normal,RSSSF
+2005-06-0190,UCLA FC,Darío González,85,,normal,RSSSF
+2005-06-0191,Deportivo Maracaibo,Jonathan Barboza,19,,normal,RSSSF
+2005-06-0192,Deportivo Anzoátegui,Richard Gutiérrez,20,,normal,RSSSF
+2005-06-0192,Deportivo Anzoátegui,Samir Baloyes,90,,normal,RSSSF
+2005-06-0192,Deportivo Anzoátegui,David Moreno,90,3,penalti,RSSSF
+2005-06-0192,Unión Lara,Walter Aguilar,30,,normal,RSSSF
+2005-06-0193,UCLA FC,Víctor Belandria,43,,normal,RSSSF
+2005-06-0193,UCLA FC,Víctor Belandria,57,,normal,RSSSF
+2005-06-0193,UCLA FC,Darío González,51,,normal,RSSSF
+2005-06-0193,Caracas FC (reservas),Oliver Moreno,4,,normal,RSSSF
+2005-06-0193,Caracas FC (reservas),Carmelo Mattioli,32,,normal,RSSSF
+2005-06-0194,Atlético Zamora,Alexis Chirinos,45,3,normal,RSSSF
+2005-06-0194,Atlético Zamora,Franklin Díaz,52,,normal,RSSSF
+2005-06-0194,Deportivo Italia,Víctor Ordóñez,75,,normal,RSSSF
+2005-06-0195,UPEL Nacional,Johan Marín,21,,normal,RSSSF
+2005-06-0195,Portuguesa FC,Johny Carneiro,63,,penalti,RSSSF
+2005-06-0196,Deportivo Italia,Julio Reyes,52,,normal,RSSSF
+2005-06-0196,UCLA FC,Gualberto Campos,68,,penalti,RSSSF
+2005-06-0196,UCLA FC,Víctor Belandria,85,,normal,RSSSF
+2005-06-0197,Portuguesa FC,Johny Carneiro,20,,normal,RSSSF
+2005-06-0197,Portuguesa FC,Johny Carneiro,24,,normal,RSSSF
+2005-06-0197,Portuguesa FC,Johny Carneiro,58,,normal,RSSSF
+2005-06-0197,Deportivo Maracaibo,Carlos Contreras,40,,normal,RSSSF
+2005-06-0197,Deportivo Maracaibo,Carlos Contreras,42,,normal,RSSSF
+2005-06-0198,Unión Lara,Joel Galán,45,1,normal,RSSSF
+2005-06-0198,Unión Lara,Walter Aguilar,70,,normal,RSSSF
+2005-06-0199,Caracas FC (reservas),Cristofer Soto,45,,normal,RSSSF
+2005-06-0199,Deportivo Anzoátegui,Samir Baloyes,59,,normal,RSSSF
+2005-06-0200,Atlético Zamora,Alexis Chirinos,76,,normal,RSSSF
+2005-06-0201,Caracas FC (reservas),Marcel Rivero,80,,normal,RSSSF
+2005-06-0202,Deportivo Anzoátegui,Pablo Gómiz,45,,normal,RSSSF
+2005-06-0202,Deportivo Anzoátegui,David Moreno,68,,normal,RSSSF
+2005-06-0203,Atlético Zamora,Franklin Díaz,20,,normal,RSSSF
+2005-06-0203,Atlético Zamora,Carlos Camargo,46,,normal,RSSSF
+2005-06-0204,UCLA FC,Wilfredo Meléndez,62,,normal,RSSSF
+2005-06-0205,Deportivo Maracaibo,Jonathan Barboza,33,,normal,RSSSF
+2005-06-0205,Deportivo Maracaibo,Jonathan Barboza,35,,normal,RSSSF
+2005-06-0205,Deportivo Maracaibo,Carlos Contreras,88,,normal,RSSSF
+2005-06-0205,Unión Lara,Jorge Ripley,6,,normal,RSSSF
+2005-06-0205,Unión Lara,Jorge Ripley,9,,normal,RSSSF
+2005-06-0205,Unión Lara,German Peirotti,16,,normal,RSSSF
+2005-06-0205,Unión Lara,Heiber Díaz,26,,normal,RSSSF
+2005-06-0205,Unión Lara,Heiber Díaz,43,,normal,RSSSF
+2005-06-0205,Unión Lara,José Nabollan,81,,normal,RSSSF
 2006-07-0001,Caracas FC (reservas),Wilkinson Rivas,71,,normal,RSSSF
 2006-07-0001,Deportivo Anzoátegui,Juvencio Betancourt,80,,normal,RSSSF
 2006-07-0001,Deportivo Anzoátegui,Samir Baloyes,82,,normal,RSSSF
@@ -1875,269 +1874,269 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-07-0128,Guaros de Lara,José Morr,80,,normal,RSSSF
 2006-07-0128,Llaneros de Guanare,Jean Barrios,9,,normal,RSSSF
 2006-07-0128,Llaneros de Guanare,Angel Chacón,33,,normal,RSSSF
-2006-07-0130,Deportivo Italia,Juan Contreras,20,,normal,RSSSF
-2006-07-0130,Deportivo Italia,Eduardo Váldez,77,,normal,RSSSF
-2006-07-0130,Unión Atlético Maracaibo (reservas),Henry Palomino,42,,normal,RSSSF
-2006-07-0131,Deportivo Anzoátegui,Carlos Camargo,72,,normal,RSSSF
-2006-07-0131,Deportivo Anzoátegui,Roberto Carboni,73,,normal,RSSSF
-2006-07-0131,Unión Lara,Roberto Carlos Bolívar,4,,normal,RSSSF
-2006-07-0131,Unión Lara,Heiber Díaz,55,,normal,RSSSF
-2006-07-0132,Estudiantes de Mérida,Héctor Bidoglio,14,,normal,RSSSF
-2006-07-0132,Estudiantes de Mérida,Eric Cantillo,59,,normal,RSSSF
-2006-07-0132,Estudiantes de Mérida,Gustavo Durán,75,,normal,RSSSF
-2006-07-0132,Estudiantes de Mérida,Engelberth Briceño,76,,normal,RSSSF
-2006-07-0134,Llaneros de Guanare,Angel Chacón,4,,normal,RSSSF
-2006-07-0134,Llaneros de Guanare,Saddy Carrero,60,,normal,RSSSF
-2006-07-0134,Deportivo Italia,Henrique Vieira,21,,normal,RSSSF
-2006-07-0134,Deportivo Italia,Ernesto Jiménez,90,2,normal,RSSSF
-2006-07-0135,Atlético El Vigía,Alveiro Aislant,20,,normal,RSSSF
-2006-07-0135,Atlético El Vigía,Andrés Buelvas,45,1,normal,RSSSF
-2006-07-0135,Atlético El Vigía,Jorge Guerra,49,,normal,RSSSF
-2006-07-0135,Caracas FC (reservas),Ever Espinoza,29,,normal,RSSSF
-2006-07-0135,Caracas FC (reservas),Ever Espinoza,54,,normal,RSSSF
-2006-07-0135,Caracas FC (reservas),Eloy Valderrey,40,,normal,RSSSF
-2006-07-0137,Estudiantes de Mérida,Eric Cantillo,25,,normal,RSSSF
-2006-07-0138,Unión Lara,Heiber Díaz,57,,normal,RSSSF
-2006-07-0138,Unión Lara,Heiber Díaz,90,3,normal,RSSSF
-2006-07-0139,Guaros de Lara,Ederley Pereira,13,,normal,RSSSF
-2006-07-0139,Guaros de Lara,José Morr,31,,normal,RSSSF
-2006-07-0139,Llaneros de Guanare,Maximiliano Álvarez,65,,normal,RSSSF
-2006-07-0139,Llaneros de Guanare,Marlon Rivero,77,,normal,RSSSF
-2006-07-0140,Caracas FC (reservas),Ever Espinoza,22,,normal,RSSSF
-2006-07-0140,Caracas FC (reservas),Ever Espinoza,61,,normal,RSSSF
-2006-07-0140,Caracas FC (reservas),José Ruiz,85,,normal,RSSSF
-2006-07-0140,Caracas FC (reservas),Javier Rojas,87,,normal,RSSSF
-2006-07-0141,Deportivo Anzoátegui,David Moreno,90,3,penalti,RSSSF
-2006-07-0141,Atlético El Vigía,Andrés Buelvas,30,,normal,RSSSF
-2006-07-0142,Deportivo Italia,Juan Contreras,10,,normal,RSSSF
-2006-07-0142,Deportivo Italia,Henrique Viera,74,,normal,RSSSF
-2006-07-0142,Unión Lara,Walter Aguilar,48,,normal,RSSSF
-2006-07-0143,Unión Atlético Maracaibo (reservas),José Félix Gutiérrez,72,,normal,RSSSF
-2006-07-0143,Unión Atlético Maracaibo (reservas),Douglas Bracho,82,,normal,RSSSF
-2006-07-0143,Estudiantes de Mérida,Ángel Faria,4,,normal,RSSSF
-2006-07-0144,Guaros de Lara,Daniel Noriega,13,,penalti,RSSSF
-2006-07-0144,Guaros de Lara,José Morr,56,,normal,RSSSF
-2006-07-0144,Guaros de Lara,José Morr,74,,normal,RSSSF
-2006-07-0144,Guaros de Lara,Juan Colina,80,,normal,RSSSF
-2006-07-0145,Llaneros de Guanare,Máximiliano Alvarez,36,,normal,RSSSF
-2006-07-0145,Llaneros de Guanare,Angel Chacón,63,,normal,RSSSF
-2006-07-0145,Llaneros de Guanare,Felipe Ximénez,86,,normal,RSSSF
-2006-07-0146,Estrella Roja,Winder Mendoza,65,,normal,RSSSF
-2006-07-0146,Estrella Roja,Luis Martínez,70,,normal,RSSSF
-2006-07-0146,Deportivo Anzoátegui,Erbin Díaz,81,,normal,RSSSF
-2006-07-0147,Estudiantes de Mérida,Rafael Dudamel,65,,penalti,RSSSF
-2006-07-0147,Estudiantes de Mérida,Erick Cantillo,71,,normal,RSSSF
-2006-07-0147,Unión Lara,Heiber Díaz,89,,normal,RSSSF
-2006-07-0148,Atlético El Vigía,Juan Carlos Caro,12,,normal,RSSSF
-2006-07-0148,Atlético El Vigía,Juan Carlos Caro,87,,normal,RSSSF
-2006-07-0148,Atlético El Vigía,Andrés Buelvas,20,,normal,RSSSF
-2006-07-0148,Unión Atlético Maracaibo (reservas),Evaristo Antequera,59,,normal,RSSSF
-2006-07-0149,Unión Atlético Maracaibo (reservas),Renier Rodríguez,40,,normal,RSSSF
-2006-07-0149,Unión Atlético Maracaibo (reservas),Evaristo Antequera,44,,normal,RSSSF
-2006-07-0150,Caracas FC (reservas),Eloy Valderrey,44,,normal,RSSSF
-2006-07-0150,Caracas FC (reservas),Irwin Antón,90,2,normal,RSSSF
-2006-07-0150,Guaros de Lara,José Ochoa,74,,normal,RSSSF
-2006-07-0151,Deportivo Anzoátegui,Erbin Díaz,22,,normal,RSSSF
-2006-07-0151,Deportivo Anzoátegui,David Moreno,57,,penalti,RSSSF
-2006-07-0151,Deportivo Anzoátegui,David Moreno,79,,normal,RSSSF
-2006-07-0151,Deportivo Anzoátegui,Samir Baloyes,85,,normal,RSSSF
-2006-07-0151,Llaneros de Guanare,Víctor Valera,35,,normal,RSSSF
-2006-07-0151,Llaneros de Guanare,Felipe Ximénez,68,,normal,RSSSF
-2006-07-0152,Deportivo Italia,Gonzalo Garabano,63,,normal,RSSSF
-2006-07-0152,Estudiantes de Mérida,Erick Cantillo,56,,normal,RSSSF
-2006-07-0152,Estudiantes de Mérida,Gonzalo Cardozo,75,,normal,RSSSF
-2006-07-0153,Unión Lara,Daigiber Morales,20,,normal,RSSSF
-2006-07-0153,Unión Lara,Heiber Díaz,50,,normal,RSSSF
-2006-07-0154,Caracas FC (reservas),Giovanni Romero,47,,normal,RSSSF
-2006-07-0154,Deportivo Italia,Oscar Ledesma,11,,normal,RSSSF
-2006-07-0154,Deportivo Italia,Gonzalo Garabano,59,,normal,RSSSF
-2006-07-0155,Estrella Roja,Henry Bautista,6,,normal,RSSSF
-2006-07-0155,Estrella Roja,Jesús Parada,10,,normal,RSSSF
-2006-07-0155,Estrella Roja,Sebastián Pérez,30,,normal,RSSSF
-2006-07-0155,Estrella Roja,Winder Mendoza,71,,normal,RSSSF
-2006-07-0155,Unión Lara,Heiber Díaz,1,,normal,RSSSF
-2006-07-0155,Unión Lara,Heiber Díaz,81,,normal,RSSSF
-2006-07-0155,Unión Lara,Walter Aguilar,62,,penalti,RSSSF
-2006-07-0156,Llaneros de Guanare,Felipe Ximénez,8,,normal,RSSSF
-2006-07-0156,Llaneros de Guanare,César Sarmiento,63,,normal,RSSSF
-2006-07-0156,Llaneros de Guanare,Norberto Riascos,70,,normal,RSSSF
-2006-07-0156,Unión Atlético Maracaibo (reservas),Henry Palomino,81,,penalti,RSSSF
-2006-07-0157,Guaros de Lara,Ederley Pereira,4,,penalti,RSSSF
-2006-07-0157,Guaros de Lara,Juan Colina,88,,normal,RSSSF
-2006-07-0158,Atlético El Vigía,Andrés Buelvas,33,,normal,RSSSF
-2006-07-0158,Atlético El Vigía,Juan Caro,51,,normal,RSSSF
-2006-07-0158,Estudiantes de Mérida,Gonzalo Cardozo,9,,normal,RSSSF
-2006-07-0159,Guaros de Lara,Ederley Pereira,1,,normal,RSSSF
-2006-07-0160,Deportivo Anzoátegui,Erbin Díaz,23,,normal,RSSSF
-2006-07-0160,Deportivo Anzoátegui,David Moreno,28,,normal,RSSSF
-2006-07-0160,Deportivo Anzoátegui,David Moreno,43,,normal,RSSSF
-2006-07-0160,Deportivo Anzoátegui,José Contreras,34,,normal,RSSSF
-2006-07-0160,Caracas FC (reservas),Norman Miranda,30,,normal,RSSSF
-2006-07-0160,Caracas FC (reservas),Ever Espinoza,39,,penalti,RSSSF
-2006-07-0160,Caracas FC (reservas),Ronald Vargas,63,,normal,RSSSF
-2006-07-0161,Estudiantes de Mérida,Rafael Dudamel,90,,penalti,RSSSF
-2006-07-0162,Unión Lara,Johan Marin,77,,normal,RSSSF
-2006-07-0162,Llaneros de Guanare,Charly Carrero,57,,normal,RSSSF
-2006-07-0163,Deportivo Italia,Oscar Ledezma,30,,normal,RSSSF
-2006-07-0163,Deportivo Italia,Oscar Ledezma,72,,normal,RSSSF
-2006-07-0163,Atlético El Vigía,Andrés Buelvas,7,,normal,RSSSF
-2006-07-0164,Atlético El Vigía,Juan Caro,68,,normal,RSSSF
-2006-07-0165,Caracas FC (reservas),Dickson Díaz,43,,contra,RSSSF
-2006-07-0165,Caracas FC (reservas),Irwin Antón,77,,normal,RSSSF
-2006-07-0165,Unión Atlético Maracaibo (reservas),Dickson Díaz,38,,normal,RSSSF
-2006-07-0166,Estudiantes de Mérida,Erick Cantillo,44,,normal,RSSSF
-2006-07-0167,Guaros de Lara,José Morr,90,1,normal,RSSSF
-2006-07-0167,Unión Lara,Heiber Díaz,38,,normal,RSSSF
-2006-07-0167,Unión Lara,Heiber Díaz,72,,normal,RSSSF
-2006-07-0168,Deportivo Anzoátegui,Erbín Díaz,6,,normal,RSSSF
-2006-07-0168,Deportivo Italia,Oscar Ledezma,63,,normal,RSSSF
-2006-07-0169,Deportivo Anzoátegui,Samir Baloyes,39,,normal,RSSSF
-2006-07-0169,Deportivo Anzoátegui,Samir Baloyes,82,,normal,RSSSF
-2006-07-0169,Deportivo Anzoátegui,Ricardo Carboni,78,,normal,RSSSF
-2006-07-0171,Atlético El Vigía,Andrés Buelvas,79,,normal,RSSSF
-2006-07-0172,Unión Lara,Heiber Díaz,61,,normal,RSSSF
-2006-07-0173,Estudiantes de Mérida,Erick Cantillo,60,,normal,RSSSF
-2006-07-0173,Guaros de Lara,Daniel Noriega,41,,normal,RSSSF
-2006-07-0174,Unión Atlético Maracaibo (reservas),Dickson Díaz,36,,normal,RSSSF
-2006-07-0174,Unión Atlético Maracaibo (reservas),Kerwin Chirinos,86,,normal,RSSSF
-2006-07-0175,Llaneros de Guanare,Johny Alejo,85,,normal,RSSSF
-2006-07-0175,Estrella Roja,Henry Blanco,17,,normal,RSSSF
-2006-07-0175,Estrella Roja,Julio Reyes,22,,normal,RSSSF
-2006-07-0175,Estrella Roja,Luis Martínez,67,,normal,RSSSF
-2006-07-0175,Estrella Roja,Francisco Parada,82,,normal,RSSSF
-2006-07-0176,Unión Lara,Heiber Díaz,9,,penalti,RSSSF
-2006-07-0176,Unión Lara,Heiber Díaz,70,,normal,RSSSF
-2006-07-0176,Unión Lara,Marvín Mina,29,,normal,RSSSF
-2006-07-0176,Deportivo Anzoátegui,José Contreras,41,,normal,RSSSF
-2006-07-0176,Deportivo Anzoátegui,Roberto Carboni,63,,normal,RSSSF
-2006-07-0177,Estudiantes de Mérida,Héctor Bidoglio,80,,normal,RSSSF
-2006-07-0177,Caracas FC (reservas),Roberto Rosales,45,,normal,RSSSF
-2006-07-0178,Atlético El Vigía,Alveiro Aislant,8,,normal,RSSSF
-2006-07-0178,Atlético El Vigía,Andrés Buelvas,90,4,penalti,RSSSF
-2006-07-0178,Guaros de Lara,Jaison Do Santos,19,,normal,RSSSF
-2006-07-0179,Unión Lara,Enrique Oberto,46,,normal,RSSSF
-2006-07-0179,Unión Lara,Heiber Díaz,63,,normal,RSSSF
-2006-07-0180,Llaneros de Guanare,Johny Alejo,46,,normal,RSSSF
-2006-07-0180,Llaneros de Guanare,Jean Barrios,52,,normal,RSSSF
-2006-07-0181,Caracas FC (reservas),Irwin Antón,63,,normal,RSSSF
-2006-07-0181,Atlético El Vigía,Andrés Vuelvas,78,,normal,RSSSF
-2006-07-0182,Guaros de Lara,Eduardo Rivero,18,,normal,RSSSF
-2006-07-0182,Guaros de Lara,Jailson Dos Santos,56,,penalti,RSSSF
-2006-07-0182,Guaros de Lara,Daniel Noriega,60,,normal,RSSSF
-2006-07-0182,Guaros de Lara,Atahualpa González,84,,normal,RSSSF
-2006-07-0182,Estrella Roja,Luis Martínez,46,,normal,RSSSF
-2006-07-0182,Estrella Roja,Winder Mendoza,51,,normal,RSSSF
-2006-07-0182,Estrella Roja,Francisco Parada,80,,normal,RSSSF
-2006-07-0183,Deportivo Anzoátegui,Roberto Carboni,43,,normal,RSSSF
-2006-07-0183,Estudiantes de Mérida,José González,57,,normal,RSSSF
-2006-07-0184,Caracas FC (reservas),Edgar Jiménez,90,2,normal,RSSSF
-2006-07-0185,Llaneros de Guanare,Johny Alejo,28,,normal,RSSSF
-2006-07-0185,Llaneros de Guanare,Maximiliano Álvarez,75,,normal,RSSSF
-2006-07-0185,Guaros de Lara,Rodrigo Ludke,53,,normal,RSSSF
-2006-07-0185,Guaros de Lara,Juan Colina,66,,normal,RSSSF
-2006-07-0186,Atlético El Vigía,Juan Carlos Caro,69,,penalti,RSSSF
-2006-07-0186,Atlético El Vigía,Juan Carlos Caro,81,,normal,RSSSF
-2006-07-0186,Atlético El Vigía,Juan Carlos Caro,90,1,normal,RSSSF
-2006-07-0187,Unión Lara,Ronaldo Da Silva,38,,normal,RSSSF
-2006-07-0187,Unión Lara,Joel Galán,72,,normal,RSSSF
-2006-07-0187,Unión Lara,Heiber Díaz,76,,normal,RSSSF
-2006-07-0187,Deportivo Italia,Ronaldo Da Silva,84,,contra,RSSSF
-2006-07-0188,Estudiantes de Mérida,Gustavo Durán,48,,normal,RSSSF
-2006-07-0188,Estudiantes de Mérida,Erick Cantillo,59,,normal,RSSSF
-2006-07-0189,Guaros de Lara,Eduardo Rivero,10,,normal,RSSSF
-2006-07-0189,Guaros de Lara,Deibis Rodríguez,67,,normal,RSSSF
-2006-07-0190,Caracas FC (reservas),Miguel Romero,40,,normal,RSSSF
-2006-07-0190,Llaneros de Guanare,Carlos Torres,29,,normal,RSSSF
-2006-07-0190,Llaneros de Guanare,Maximiliano Álvarez,90,2,normal,RSSSF
-2006-07-0191,Deportivo Anzoátegui,Pablo Gómiz,21,,normal,RSSSF
-2006-07-0191,Deportivo Anzoátegui,Ricardo Carboni,64,,normal,RSSSF
-2006-07-0191,Deportivo Anzoátegui,Alexander Díaz,70,,normal,RSSSF
-2006-07-0191,Deportivo Anzoátegui,Alexander Díaz,78,,normal,RSSSF
-2006-07-0191,Estrella Roja,Carlos González,88,,normal,RSSSF
-2006-07-0193,Atlético El Vigía,William Duarte,2,,normal,RSSSF
-2006-07-0193,Atlético El Vigía,Víctor Villaroel,83,,normal,RSSSF
-2006-07-0194,Estrella Roja,Julio Reyes,12,,normal,RSSSF
-2006-07-0194,Estrella Roja,Julio Reyes,88,,normal,RSSSF
-2006-07-0194,Unión Atlético Maracaibo (reservas),Jonathan Ruedas,53,,normal,RSSSF
-2006-07-0195,Guaros de Lara,Deibis Rodríguez,76,,normal,RSSSF
-2006-07-0195,Guaros de Lara,Jaison Dos Santos,78,,normal,RSSSF
-2006-07-0195,Caracas FC (reservas),Ever Espionza,83,,normal,RSSSF
-2006-07-0196,Llaneros de Guanare,Alfredo Contreras,3,,normal,RSSSF
-2006-07-0196,Llaneros de Guanare,Alfredo Contreras,60,,normal,RSSSF
-2006-07-0196,Deportivo Anzoátegui,Samir Baloyes,75,,normal,RSSSF
-2006-07-0197,Estudiantes de Mérida,Héctor Bidoglio,58,,normal,RSSSF
-2006-07-0197,Estudiantes de Mérida,Gonzalo Cardozo,90,3,normal,RSSSF
-2006-07-0197,Deportivo Italia,Oscar Ledesma,22,,normal,RSSSF
-2006-07-0197,Deportivo Italia,Mario Aguilar,64,,normal,RSSSF
-2006-07-0198,Atlético El Vigía,Raúl Carmona,90,2,normal,RSSSF
-2006-07-0198,Unión Lara,Heiber Díaz,26,,normal,RSSSF
-2006-07-0199,Unión Atlético Maracaibo (reservas),José Félix Gutiérrrez,68,,normal,RSSSF
-2006-07-0199,Llaneros de Guanare,Saddy Carrero,46,,normal,RSSSF
-2006-07-0199,Llaneros de Guanare,Ángel Chacón,71,,penalti,RSSSF
-2006-07-0200,Deportivo Italia,Mario Aguilar,73,,penalti,RSSSF
-2006-07-0201,Unión Lara,Heiber Díaz,31,,normal,RSSSF
-2006-07-0201,Estrella Roja,Luis Martínez,19,,penalti,RSSSF
-2006-07-0203,Estudiantes de Mérida,Rafael Dudamel,17,,penalti,RSSSF
-2006-07-0203,Estudiantes de Mérida,Gonzalo Cardozo,33,,normal,RSSSF
-2006-07-0203,Estudiantes de Mérida,Erick Cantillo,38,,normal,RSSSF
-2006-07-0203,Atlético El Vigía,Andrés Buelvas,69,,normal,RSSSF
-2006-07-0203,Atlético El Vigía,Andrés Buelvas,88,,normal,RSSSF
-2006-07-0204,Estrella Roja,José Villafañe,10,,normal,RSSSF
-2006-07-0204,Estrella Roja,Gerardo Terán,77,,normal,RSSSF
-2006-07-0204,Estudiantes de Mérida,Jesús Acosta,80,,normal,RSSSF
-2006-07-0204,Estudiantes de Mérida,Gustavo Durán,90,4,normal,RSSSF
-2006-07-0205,Caracas FC (reservas),Héctor Pérez,26,,normal,RSSSF
-2006-07-0205,Deportivo Anzoátegui,Samir Baloyes,39,,normal,RSSSF
-2006-07-0205,Deportivo Anzoátegui,Samir Baloyes,48,,normal,RSSSF
-2006-07-0205,Deportivo Anzoátegui,Samir Baloyes,63,,normal,RSSSF
-2006-07-0206,Guaros de Lara,Daniel Noriega,39,,normal,RSSSF
-2006-07-0206,Guaros de Lara,Jaison Dos Santos,45,1,normal,RSSSF
-2006-07-0206,Guaros de Lara,Rodrigo Luke,90,,normal,RSSSF
-2006-07-0206,Unión Atlético Maracaibo (reservas),José Félix Gutiérrez,9,,normal,RSSSF
-2006-07-0206,Unión Atlético Maracaibo (reservas),José Félix Gutiérrez,52,,penalti,RSSSF
-2006-07-0207,Unión Lara,Heiber Díaz,90,2,normal,RSSSF
-2006-07-0208,Atlético El Vigía,Andrés Buelvas,1,,normal,RSSSF
-2006-07-0208,Atlético El Vigía,Andrés Buelvas,73,,normal,RSSSF
-2006-07-0208,Atlético El Vigía,Willian Vargas,7,,normal,RSSSF
-2006-07-0208,Atlético El Vigía,Wilmer Duarte,11,,normal,RSSSF
-2006-07-0208,Atlético El Vigía,Wilmer Duarte,16,,normal,RSSSF
-2006-07-0208,Atlético El Vigía,Elkin Amador,56,,normal,RSSSF
-2006-07-0208,Atlético El Vigía,Juan Carlos Caro,85,,normal,RSSSF
-2006-07-0208,Deportivo Italia,Luciano Roque,9,,normal,RSSSF
-2006-07-0208,Deportivo Italia,Gonzalo Garabano,13,,normal,RSSSF
-2006-07-0208,Deportivo Italia,Gonzalo Garabano,45,2,normal,RSSSF
-2006-07-0209,Deportivo Anzoátegui,Samir Baloyes,87,,normal,RSSSF
-2006-07-0210,Atlético El Vigía,Andrés Buelvas,15,,normal,RSSSF
-2006-07-0210,Atlético El Vigía,Andrés Buelvas,79,,normal,RSSSF
-2006-07-0210,Atlético El Vigía,Juan Caro,87,,normal,RSSSF
-2006-07-0210,Estrella Roja,Diego Ospina,42,,normal,RSSSF
-2006-07-0211,Caracas FC (reservas),Ever Espinoza,4,,penalti,RSSSF
-2006-07-0212,Estudiantes de Mérida,Lenin Uzcátegui,63,,normal,RSSSF
-2006-07-0212,Estudiantes de Mérida,Engelberth Briceño,65,,normal,RSSSF
-2006-07-0212,Estudiantes de Mérida,Julio Flores,89,,normal,RSSSF
-2006-07-0213,Guaros de Lara,José Morr,37,,normal,RSSSF
-2006-07-0214,Deportivo Italia,Manuel Huertas,68,,normal,RSSSF
-2006-07-0214,Deportivo Italia,Henrique Vieira,82,,normal,RSSSF
-2006-07-0215,Deportivo Anzoátegui,Ender Márquez,5,,normal,RSSSF
-2006-07-0215,Deportivo Anzoátegui,Ender Márquez,33,,normal,RSSSF
-2006-07-0215,Deportivo Anzoátegui,Ronald Mora,6,,normal,RSSSF
-2006-07-0215,Deportivo Anzoátegui,Samir Valoyes,24,,normal,RSSSF
-2006-07-0215,Deportivo Anzoátegui,Samir Valoyes,77,,normal,RSSSF
-2006-07-0215,Deportivo Anzoátegui,Roberto Carboni,31,,normal,RSSSF
-2006-07-0215,Deportivo Anzoátegui,Pablo Gomíz,52,,normal,RSSSF
-2006-07-0215,Deportivo Anzoátegui,Richard Gutiérrez,72,,normal,RSSSF
-2006-07-0217,Caracas FC (reservas),Irwin Antón,63,,normal,RSSSF
-2006-07-0217,Caracas FC (reservas),César González,73,,normal,RSSSF
-2006-07-0217,Unión Lara,Walter Aguilar,5,,normal,RSSSF
-2006-07-0217,Unión Lara,Walter Aguilar,56,,penalti,RSSSF
-2006-07-0217,Unión Lara,Walter Aguilar,82,,normal,RSSSF
-2006-07-0217,Unión Lara,Walter Aguilar,85,,penalti,RSSSF
-2006-07-0218,Guaros de Lara,Daniel Noriega,34,,normal,RSSSF
-2006-07-0218,Guaros de Lara,Alexis García,90,3,normal,RSSSF
-2006-07-0218,Estudiantes de Mérida,Jesús Meza,49,,normal,RSSSF
-2006-07-0219,Deportivo Anzoátegui,Pablo Gomiz,18,,normal,RSSSF
-2006-07-0219,Deportivo Anzoátegui,David Moreno,62,,normal,RSSSF
-2006-07-0219,Llaneros de Guanare,Maximiliano Alvarez,60,,normal,RSSSF
+2006-07-0129,Deportivo Anzoátegui,Pablo Gomiz,18,,normal,RSSSF
+2006-07-0129,Deportivo Anzoátegui,David Moreno,62,,normal,RSSSF
+2006-07-0129,Llaneros de Guanare,Maximiliano Alvarez,60,,normal,RSSSF
+2006-07-0131,Deportivo Italia,Juan Contreras,20,,normal,RSSSF
+2006-07-0131,Deportivo Italia,Eduardo Váldez,77,,normal,RSSSF
+2006-07-0131,Unión Atlético Maracaibo (reservas),Henry Palomino,42,,normal,RSSSF
+2006-07-0132,Deportivo Anzoátegui,Carlos Camargo,72,,normal,RSSSF
+2006-07-0132,Deportivo Anzoátegui,Roberto Carboni,73,,normal,RSSSF
+2006-07-0132,Unión Lara,Roberto Carlos Bolívar,4,,normal,RSSSF
+2006-07-0132,Unión Lara,Heiber Díaz,55,,normal,RSSSF
+2006-07-0133,Estudiantes de Mérida,Héctor Bidoglio,14,,normal,RSSSF
+2006-07-0133,Estudiantes de Mérida,Eric Cantillo,59,,normal,RSSSF
+2006-07-0133,Estudiantes de Mérida,Gustavo Durán,75,,normal,RSSSF
+2006-07-0133,Estudiantes de Mérida,Engelberth Briceño,76,,normal,RSSSF
+2006-07-0135,Llaneros de Guanare,Angel Chacón,4,,normal,RSSSF
+2006-07-0135,Llaneros de Guanare,Saddy Carrero,60,,normal,RSSSF
+2006-07-0135,Deportivo Italia,Henrique Vieira,21,,normal,RSSSF
+2006-07-0135,Deportivo Italia,Ernesto Jiménez,90,2,normal,RSSSF
+2006-07-0136,Atlético El Vigía,Alveiro Aislant,20,,normal,RSSSF
+2006-07-0136,Atlético El Vigía,Andrés Buelvas,45,1,normal,RSSSF
+2006-07-0136,Atlético El Vigía,Jorge Guerra,49,,normal,RSSSF
+2006-07-0136,Caracas FC (reservas),Ever Espinoza,29,,normal,RSSSF
+2006-07-0136,Caracas FC (reservas),Ever Espinoza,54,,normal,RSSSF
+2006-07-0136,Caracas FC (reservas),Eloy Valderrey,40,,normal,RSSSF
+2006-07-0138,Estudiantes de Mérida,Eric Cantillo,25,,normal,RSSSF
+2006-07-0139,Unión Lara,Heiber Díaz,57,,normal,RSSSF
+2006-07-0139,Unión Lara,Heiber Díaz,90,3,normal,RSSSF
+2006-07-0140,Guaros de Lara,Ederley Pereira,13,,normal,RSSSF
+2006-07-0140,Guaros de Lara,José Morr,31,,normal,RSSSF
+2006-07-0140,Llaneros de Guanare,Maximiliano Álvarez,65,,normal,RSSSF
+2006-07-0140,Llaneros de Guanare,Marlon Rivero,77,,normal,RSSSF
+2006-07-0141,Caracas FC (reservas),Ever Espinoza,22,,normal,RSSSF
+2006-07-0141,Caracas FC (reservas),Ever Espinoza,61,,normal,RSSSF
+2006-07-0141,Caracas FC (reservas),José Ruiz,85,,normal,RSSSF
+2006-07-0141,Caracas FC (reservas),Javier Rojas,87,,normal,RSSSF
+2006-07-0142,Deportivo Anzoátegui,David Moreno,90,3,penalti,RSSSF
+2006-07-0142,Atlético El Vigía,Andrés Buelvas,30,,normal,RSSSF
+2006-07-0143,Deportivo Italia,Juan Contreras,10,,normal,RSSSF
+2006-07-0143,Deportivo Italia,Henrique Viera,74,,normal,RSSSF
+2006-07-0143,Unión Lara,Walter Aguilar,48,,normal,RSSSF
+2006-07-0144,Unión Atlético Maracaibo (reservas),José Félix Gutiérrez,72,,normal,RSSSF
+2006-07-0144,Unión Atlético Maracaibo (reservas),Douglas Bracho,82,,normal,RSSSF
+2006-07-0144,Estudiantes de Mérida,Ángel Faria,4,,normal,RSSSF
+2006-07-0145,Guaros de Lara,Daniel Noriega,13,,penalti,RSSSF
+2006-07-0145,Guaros de Lara,José Morr,56,,normal,RSSSF
+2006-07-0145,Guaros de Lara,José Morr,74,,normal,RSSSF
+2006-07-0145,Guaros de Lara,Juan Colina,80,,normal,RSSSF
+2006-07-0146,Llaneros de Guanare,Máximiliano Alvarez,36,,normal,RSSSF
+2006-07-0146,Llaneros de Guanare,Angel Chacón,63,,normal,RSSSF
+2006-07-0146,Llaneros de Guanare,Felipe Ximénez,86,,normal,RSSSF
+2006-07-0147,Estrella Roja,Winder Mendoza,65,,normal,RSSSF
+2006-07-0147,Estrella Roja,Luis Martínez,70,,normal,RSSSF
+2006-07-0147,Deportivo Anzoátegui,Erbin Díaz,81,,normal,RSSSF
+2006-07-0148,Estudiantes de Mérida,Rafael Dudamel,65,,penalti,RSSSF
+2006-07-0148,Estudiantes de Mérida,Erick Cantillo,71,,normal,RSSSF
+2006-07-0148,Unión Lara,Heiber Díaz,89,,normal,RSSSF
+2006-07-0149,Atlético El Vigía,Juan Carlos Caro,12,,normal,RSSSF
+2006-07-0149,Atlético El Vigía,Juan Carlos Caro,87,,normal,RSSSF
+2006-07-0149,Atlético El Vigía,Andrés Buelvas,20,,normal,RSSSF
+2006-07-0149,Unión Atlético Maracaibo (reservas),Evaristo Antequera,59,,normal,RSSSF
+2006-07-0150,Unión Atlético Maracaibo (reservas),Renier Rodríguez,40,,normal,RSSSF
+2006-07-0150,Unión Atlético Maracaibo (reservas),Evaristo Antequera,44,,normal,RSSSF
+2006-07-0151,Caracas FC (reservas),Eloy Valderrey,44,,normal,RSSSF
+2006-07-0151,Caracas FC (reservas),Irwin Antón,90,2,normal,RSSSF
+2006-07-0151,Guaros de Lara,José Ochoa,74,,normal,RSSSF
+2006-07-0152,Deportivo Anzoátegui,Erbin Díaz,22,,normal,RSSSF
+2006-07-0152,Deportivo Anzoátegui,David Moreno,57,,penalti,RSSSF
+2006-07-0152,Deportivo Anzoátegui,David Moreno,79,,normal,RSSSF
+2006-07-0152,Deportivo Anzoátegui,Samir Baloyes,85,,normal,RSSSF
+2006-07-0152,Llaneros de Guanare,Víctor Valera,35,,normal,RSSSF
+2006-07-0152,Llaneros de Guanare,Felipe Ximénez,68,,normal,RSSSF
+2006-07-0153,Deportivo Italia,Gonzalo Garabano,63,,normal,RSSSF
+2006-07-0153,Estudiantes de Mérida,Erick Cantillo,56,,normal,RSSSF
+2006-07-0153,Estudiantes de Mérida,Gonzalo Cardozo,75,,normal,RSSSF
+2006-07-0154,Unión Lara,Daigiber Morales,20,,normal,RSSSF
+2006-07-0154,Unión Lara,Heiber Díaz,50,,normal,RSSSF
+2006-07-0155,Caracas FC (reservas),Giovanni Romero,47,,normal,RSSSF
+2006-07-0155,Deportivo Italia,Oscar Ledesma,11,,normal,RSSSF
+2006-07-0155,Deportivo Italia,Gonzalo Garabano,59,,normal,RSSSF
+2006-07-0156,Estrella Roja,Henry Bautista,6,,normal,RSSSF
+2006-07-0156,Estrella Roja,Jesús Parada,10,,normal,RSSSF
+2006-07-0156,Estrella Roja,Sebastián Pérez,30,,normal,RSSSF
+2006-07-0156,Estrella Roja,Winder Mendoza,71,,normal,RSSSF
+2006-07-0156,Unión Lara,Heiber Díaz,1,,normal,RSSSF
+2006-07-0156,Unión Lara,Heiber Díaz,81,,normal,RSSSF
+2006-07-0156,Unión Lara,Walter Aguilar,62,,penalti,RSSSF
+2006-07-0157,Llaneros de Guanare,Felipe Ximénez,8,,normal,RSSSF
+2006-07-0157,Llaneros de Guanare,César Sarmiento,63,,normal,RSSSF
+2006-07-0157,Llaneros de Guanare,Norberto Riascos,70,,normal,RSSSF
+2006-07-0157,Unión Atlético Maracaibo (reservas),Henry Palomino,81,,penalti,RSSSF
+2006-07-0158,Guaros de Lara,Ederley Pereira,4,,penalti,RSSSF
+2006-07-0158,Guaros de Lara,Juan Colina,88,,normal,RSSSF
+2006-07-0159,Atlético El Vigía,Andrés Buelvas,33,,normal,RSSSF
+2006-07-0159,Atlético El Vigía,Juan Caro,51,,normal,RSSSF
+2006-07-0159,Estudiantes de Mérida,Gonzalo Cardozo,9,,normal,RSSSF
+2006-07-0160,Guaros de Lara,Ederley Pereira,1,,normal,RSSSF
+2006-07-0161,Deportivo Anzoátegui,Erbin Díaz,23,,normal,RSSSF
+2006-07-0161,Deportivo Anzoátegui,David Moreno,28,,normal,RSSSF
+2006-07-0161,Deportivo Anzoátegui,David Moreno,43,,normal,RSSSF
+2006-07-0161,Deportivo Anzoátegui,José Contreras,34,,normal,RSSSF
+2006-07-0161,Caracas FC (reservas),Norman Miranda,30,,normal,RSSSF
+2006-07-0161,Caracas FC (reservas),Ever Espinoza,39,,penalti,RSSSF
+2006-07-0161,Caracas FC (reservas),Ronald Vargas,63,,normal,RSSSF
+2006-07-0162,Estudiantes de Mérida,Rafael Dudamel,90,,penalti,RSSSF
+2006-07-0163,Unión Lara,Johan Marin,77,,normal,RSSSF
+2006-07-0163,Llaneros de Guanare,Charly Carrero,57,,normal,RSSSF
+2006-07-0164,Deportivo Italia,Oscar Ledezma,30,,normal,RSSSF
+2006-07-0164,Deportivo Italia,Oscar Ledezma,72,,normal,RSSSF
+2006-07-0164,Atlético El Vigía,Andrés Buelvas,7,,normal,RSSSF
+2006-07-0165,Atlético El Vigía,Juan Caro,68,,normal,RSSSF
+2006-07-0166,Caracas FC (reservas),Dickson Díaz,43,,contra,RSSSF
+2006-07-0166,Caracas FC (reservas),Irwin Antón,77,,normal,RSSSF
+2006-07-0166,Unión Atlético Maracaibo (reservas),Dickson Díaz,38,,normal,RSSSF
+2006-07-0167,Estudiantes de Mérida,Erick Cantillo,44,,normal,RSSSF
+2006-07-0168,Guaros de Lara,José Morr,90,1,normal,RSSSF
+2006-07-0168,Unión Lara,Heiber Díaz,38,,normal,RSSSF
+2006-07-0168,Unión Lara,Heiber Díaz,72,,normal,RSSSF
+2006-07-0169,Deportivo Anzoátegui,Erbín Díaz,6,,normal,RSSSF
+2006-07-0169,Deportivo Italia,Oscar Ledezma,63,,normal,RSSSF
+2006-07-0170,Deportivo Anzoátegui,Samir Baloyes,39,,normal,RSSSF
+2006-07-0170,Deportivo Anzoátegui,Samir Baloyes,82,,normal,RSSSF
+2006-07-0170,Deportivo Anzoátegui,Ricardo Carboni,78,,normal,RSSSF
+2006-07-0172,Atlético El Vigía,Andrés Buelvas,79,,normal,RSSSF
+2006-07-0173,Unión Lara,Heiber Díaz,61,,normal,RSSSF
+2006-07-0174,Estudiantes de Mérida,Erick Cantillo,60,,normal,RSSSF
+2006-07-0174,Guaros de Lara,Daniel Noriega,41,,normal,RSSSF
+2006-07-0175,Unión Atlético Maracaibo (reservas),Dickson Díaz,36,,normal,RSSSF
+2006-07-0175,Unión Atlético Maracaibo (reservas),Kerwin Chirinos,86,,normal,RSSSF
+2006-07-0176,Llaneros de Guanare,Johny Alejo,85,,normal,RSSSF
+2006-07-0176,Estrella Roja,Henry Blanco,17,,normal,RSSSF
+2006-07-0176,Estrella Roja,Julio Reyes,22,,normal,RSSSF
+2006-07-0176,Estrella Roja,Luis Martínez,67,,normal,RSSSF
+2006-07-0176,Estrella Roja,Francisco Parada,82,,normal,RSSSF
+2006-07-0177,Unión Lara,Heiber Díaz,9,,penalti,RSSSF
+2006-07-0177,Unión Lara,Heiber Díaz,70,,normal,RSSSF
+2006-07-0177,Unión Lara,Marvín Mina,29,,normal,RSSSF
+2006-07-0177,Deportivo Anzoátegui,José Contreras,41,,normal,RSSSF
+2006-07-0177,Deportivo Anzoátegui,Roberto Carboni,63,,normal,RSSSF
+2006-07-0178,Estudiantes de Mérida,Héctor Bidoglio,80,,normal,RSSSF
+2006-07-0178,Caracas FC (reservas),Roberto Rosales,45,,normal,RSSSF
+2006-07-0179,Atlético El Vigía,Alveiro Aislant,8,,normal,RSSSF
+2006-07-0179,Atlético El Vigía,Andrés Buelvas,90,4,penalti,RSSSF
+2006-07-0179,Guaros de Lara,Jaison Do Santos,19,,normal,RSSSF
+2006-07-0180,Unión Lara,Enrique Oberto,46,,normal,RSSSF
+2006-07-0180,Unión Lara,Heiber Díaz,63,,normal,RSSSF
+2006-07-0181,Llaneros de Guanare,Johny Alejo,46,,normal,RSSSF
+2006-07-0181,Llaneros de Guanare,Jean Barrios,52,,normal,RSSSF
+2006-07-0182,Caracas FC (reservas),Irwin Antón,63,,normal,RSSSF
+2006-07-0182,Atlético El Vigía,Andrés Vuelvas,78,,normal,RSSSF
+2006-07-0183,Guaros de Lara,Eduardo Rivero,18,,normal,RSSSF
+2006-07-0183,Guaros de Lara,Jailson Dos Santos,56,,penalti,RSSSF
+2006-07-0183,Guaros de Lara,Daniel Noriega,60,,normal,RSSSF
+2006-07-0183,Guaros de Lara,Atahualpa González,84,,normal,RSSSF
+2006-07-0183,Estrella Roja,Luis Martínez,46,,normal,RSSSF
+2006-07-0183,Estrella Roja,Winder Mendoza,51,,normal,RSSSF
+2006-07-0183,Estrella Roja,Francisco Parada,80,,normal,RSSSF
+2006-07-0184,Deportivo Anzoátegui,Roberto Carboni,43,,normal,RSSSF
+2006-07-0184,Estudiantes de Mérida,José González,57,,normal,RSSSF
+2006-07-0185,Caracas FC (reservas),Edgar Jiménez,90,2,normal,RSSSF
+2006-07-0186,Llaneros de Guanare,Johny Alejo,28,,normal,RSSSF
+2006-07-0186,Llaneros de Guanare,Maximiliano Álvarez,75,,normal,RSSSF
+2006-07-0186,Guaros de Lara,Rodrigo Ludke,53,,normal,RSSSF
+2006-07-0186,Guaros de Lara,Juan Colina,66,,normal,RSSSF
+2006-07-0187,Atlético El Vigía,Juan Carlos Caro,69,,penalti,RSSSF
+2006-07-0187,Atlético El Vigía,Juan Carlos Caro,81,,normal,RSSSF
+2006-07-0187,Atlético El Vigía,Juan Carlos Caro,90,1,normal,RSSSF
+2006-07-0188,Unión Lara,Ronaldo Da Silva,38,,normal,RSSSF
+2006-07-0188,Unión Lara,Joel Galán,72,,normal,RSSSF
+2006-07-0188,Unión Lara,Heiber Díaz,76,,normal,RSSSF
+2006-07-0188,Deportivo Italia,Ronaldo Da Silva,84,,contra,RSSSF
+2006-07-0189,Estudiantes de Mérida,Gustavo Durán,48,,normal,RSSSF
+2006-07-0189,Estudiantes de Mérida,Erick Cantillo,59,,normal,RSSSF
+2006-07-0190,Guaros de Lara,Eduardo Rivero,10,,normal,RSSSF
+2006-07-0190,Guaros de Lara,Deibis Rodríguez,67,,normal,RSSSF
+2006-07-0191,Caracas FC (reservas),Miguel Romero,40,,normal,RSSSF
+2006-07-0191,Llaneros de Guanare,Carlos Torres,29,,normal,RSSSF
+2006-07-0191,Llaneros de Guanare,Maximiliano Álvarez,90,2,normal,RSSSF
+2006-07-0192,Deportivo Anzoátegui,Pablo Gómiz,21,,normal,RSSSF
+2006-07-0192,Deportivo Anzoátegui,Ricardo Carboni,64,,normal,RSSSF
+2006-07-0192,Deportivo Anzoátegui,Alexander Díaz,70,,normal,RSSSF
+2006-07-0192,Deportivo Anzoátegui,Alexander Díaz,78,,normal,RSSSF
+2006-07-0192,Estrella Roja,Carlos González,88,,normal,RSSSF
+2006-07-0194,Atlético El Vigía,William Duarte,2,,normal,RSSSF
+2006-07-0194,Atlético El Vigía,Víctor Villaroel,83,,normal,RSSSF
+2006-07-0195,Estrella Roja,Julio Reyes,12,,normal,RSSSF
+2006-07-0195,Estrella Roja,Julio Reyes,88,,normal,RSSSF
+2006-07-0195,Unión Atlético Maracaibo (reservas),Jonathan Ruedas,53,,normal,RSSSF
+2006-07-0196,Guaros de Lara,Deibis Rodríguez,76,,normal,RSSSF
+2006-07-0196,Guaros de Lara,Jaison Dos Santos,78,,normal,RSSSF
+2006-07-0196,Caracas FC (reservas),Ever Espionza,83,,normal,RSSSF
+2006-07-0197,Llaneros de Guanare,Alfredo Contreras,3,,normal,RSSSF
+2006-07-0197,Llaneros de Guanare,Alfredo Contreras,60,,normal,RSSSF
+2006-07-0197,Deportivo Anzoátegui,Samir Baloyes,75,,normal,RSSSF
+2006-07-0198,Estudiantes de Mérida,Héctor Bidoglio,58,,normal,RSSSF
+2006-07-0198,Estudiantes de Mérida,Gonzalo Cardozo,90,3,normal,RSSSF
+2006-07-0198,Deportivo Italia,Oscar Ledesma,22,,normal,RSSSF
+2006-07-0198,Deportivo Italia,Mario Aguilar,64,,normal,RSSSF
+2006-07-0199,Atlético El Vigía,Raúl Carmona,90,2,normal,RSSSF
+2006-07-0199,Unión Lara,Heiber Díaz,26,,normal,RSSSF
+2006-07-0200,Unión Atlético Maracaibo (reservas),José Félix Gutiérrrez,68,,normal,RSSSF
+2006-07-0200,Llaneros de Guanare,Saddy Carrero,46,,normal,RSSSF
+2006-07-0200,Llaneros de Guanare,Ángel Chacón,71,,penalti,RSSSF
+2006-07-0201,Deportivo Italia,Mario Aguilar,73,,penalti,RSSSF
+2006-07-0202,Unión Lara,Heiber Díaz,31,,normal,RSSSF
+2006-07-0202,Estrella Roja,Luis Martínez,19,,penalti,RSSSF
+2006-07-0204,Estudiantes de Mérida,Rafael Dudamel,17,,penalti,RSSSF
+2006-07-0204,Estudiantes de Mérida,Gonzalo Cardozo,33,,normal,RSSSF
+2006-07-0204,Estudiantes de Mérida,Erick Cantillo,38,,normal,RSSSF
+2006-07-0204,Atlético El Vigía,Andrés Buelvas,69,,normal,RSSSF
+2006-07-0204,Atlético El Vigía,Andrés Buelvas,88,,normal,RSSSF
+2006-07-0205,Estrella Roja,José Villafañe,10,,normal,RSSSF
+2006-07-0205,Estrella Roja,Gerardo Terán,77,,normal,RSSSF
+2006-07-0205,Estudiantes de Mérida,Jesús Acosta,80,,normal,RSSSF
+2006-07-0205,Estudiantes de Mérida,Gustavo Durán,90,4,normal,RSSSF
+2006-07-0206,Caracas FC (reservas),Héctor Pérez,26,,normal,RSSSF
+2006-07-0206,Deportivo Anzoátegui,Samir Baloyes,39,,normal,RSSSF
+2006-07-0206,Deportivo Anzoátegui,Samir Baloyes,48,,normal,RSSSF
+2006-07-0206,Deportivo Anzoátegui,Samir Baloyes,63,,normal,RSSSF
+2006-07-0207,Guaros de Lara,Daniel Noriega,39,,normal,RSSSF
+2006-07-0207,Guaros de Lara,Jaison Dos Santos,45,1,normal,RSSSF
+2006-07-0207,Guaros de Lara,Rodrigo Luke,90,,normal,RSSSF
+2006-07-0207,Unión Atlético Maracaibo (reservas),José Félix Gutiérrez,9,,normal,RSSSF
+2006-07-0207,Unión Atlético Maracaibo (reservas),José Félix Gutiérrez,52,,penalti,RSSSF
+2006-07-0208,Unión Lara,Heiber Díaz,90,2,normal,RSSSF
+2006-07-0209,Atlético El Vigía,Andrés Buelvas,1,,normal,RSSSF
+2006-07-0209,Atlético El Vigía,Andrés Buelvas,73,,normal,RSSSF
+2006-07-0209,Atlético El Vigía,Willian Vargas,7,,normal,RSSSF
+2006-07-0209,Atlético El Vigía,Wilmer Duarte,11,,normal,RSSSF
+2006-07-0209,Atlético El Vigía,Wilmer Duarte,16,,normal,RSSSF
+2006-07-0209,Atlético El Vigía,Elkin Amador,56,,normal,RSSSF
+2006-07-0209,Atlético El Vigía,Juan Carlos Caro,85,,normal,RSSSF
+2006-07-0209,Deportivo Italia,Luciano Roque,9,,normal,RSSSF
+2006-07-0209,Deportivo Italia,Gonzalo Garabano,13,,normal,RSSSF
+2006-07-0209,Deportivo Italia,Gonzalo Garabano,45,2,normal,RSSSF
+2006-07-0210,Deportivo Anzoátegui,Samir Baloyes,87,,normal,RSSSF
+2006-07-0211,Atlético El Vigía,Andrés Buelvas,15,,normal,RSSSF
+2006-07-0211,Atlético El Vigía,Andrés Buelvas,79,,normal,RSSSF
+2006-07-0211,Atlético El Vigía,Juan Caro,87,,normal,RSSSF
+2006-07-0211,Estrella Roja,Diego Ospina,42,,normal,RSSSF
+2006-07-0212,Caracas FC (reservas),Ever Espinoza,4,,penalti,RSSSF
+2006-07-0213,Estudiantes de Mérida,Lenin Uzcátegui,63,,normal,RSSSF
+2006-07-0213,Estudiantes de Mérida,Engelberth Briceño,65,,normal,RSSSF
+2006-07-0213,Estudiantes de Mérida,Julio Flores,89,,normal,RSSSF
+2006-07-0214,Guaros de Lara,José Morr,37,,normal,RSSSF
+2006-07-0215,Deportivo Italia,Manuel Huertas,68,,normal,RSSSF
+2006-07-0215,Deportivo Italia,Henrique Vieira,82,,normal,RSSSF
+2006-07-0216,Deportivo Anzoátegui,Ender Márquez,5,,normal,RSSSF
+2006-07-0216,Deportivo Anzoátegui,Ender Márquez,33,,normal,RSSSF
+2006-07-0216,Deportivo Anzoátegui,Ronald Mora,6,,normal,RSSSF
+2006-07-0216,Deportivo Anzoátegui,Samir Valoyes,24,,normal,RSSSF
+2006-07-0216,Deportivo Anzoátegui,Samir Valoyes,77,,normal,RSSSF
+2006-07-0216,Deportivo Anzoátegui,Roberto Carboni,31,,normal,RSSSF
+2006-07-0216,Deportivo Anzoátegui,Pablo Gomíz,52,,normal,RSSSF
+2006-07-0216,Deportivo Anzoátegui,Richard Gutiérrez,72,,normal,RSSSF
+2006-07-0218,Caracas FC (reservas),Irwin Antón,63,,normal,RSSSF
+2006-07-0218,Caracas FC (reservas),César González,73,,normal,RSSSF
+2006-07-0218,Unión Lara,Walter Aguilar,5,,normal,RSSSF
+2006-07-0218,Unión Lara,Walter Aguilar,56,,penalti,RSSSF
+2006-07-0218,Unión Lara,Walter Aguilar,82,,normal,RSSSF
+2006-07-0218,Unión Lara,Walter Aguilar,85,,penalti,RSSSF
+2006-07-0219,Guaros de Lara,Daniel Noriega,34,,normal,RSSSF
+2006-07-0219,Guaros de Lara,Alexis García,90,3,normal,RSSSF
+2006-07-0219,Estudiantes de Mérida,Jesús Meza,49,,normal,RSSSF
 2007-08-0002,Universidad Central,Juan Jiménez,75,,normal,RSSSF
 2007-08-0002,Atlético PDVSA Gas,Felipe Parra,15,,normal,RSSSF
 2007-08-0002,Atlético PDVSA Gas,Jeancarlos Brito,21,,normal,RSSSF
@@ -2419,253 +2418,253 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-08-0095,SD Centro Ítalo,Ricardo Etari,40,,normal,RSSSF
 2007-08-0095,SD Centro Ítalo,Andrés Rodríguez,90,1,normal,RSSSF
 2007-08-0095,Baralt FC,Evaristo Jaimes,7,,normal,RSSSF
-2007-08-0097,Unión Atlético Trujillo,Jhon Ramírez Pombo,6,,normal,RSSSF
-2007-08-0097,Unión Atlético Trujillo,Jhon Ramírez Pombo,87,,normal,RSSSF
-2007-08-0097,Policía de Lara,Álvaro Carrillo,30,,normal,RSSSF
-2007-08-0097,Policía de Lara,Álvaro Carrillo,77,,normal,RSSSF
-2007-08-0097,Policía de Lara,Enrique Oberto,90,1,normal,RSSSF
-2007-08-0098,Atlético PDVSA Gas,Jeancarlos Escalona,10,,normal,RSSSF
-2007-08-0098,Universidad Central,Mihail Avilés,5,,normal,RSSSF
-2007-08-0098,Universidad Central,Juan Jiménez,45,,normal,RSSSF
-2007-08-0099,Baralt FC,Yoendi Charrouf,77,,normal,RSSSF
-2007-08-0100,UCLA FC,Darío González,58,,normal,RSSSF
-2007-08-0100,UCLA FC,Prospero Rodríguez,90,3,normal,RSSSF
-2007-08-0103,Policía de Lara,Luis Sánchez,11,,normal,RSSSF
-2007-08-0103,Policía de Lara,José Castillo,38,,contra,RSSSF
-2007-08-0103,Zulia FC,Gabriel Monsalvo,10,,normal,RSSSF
-2007-08-0103,Zulia FC,Giovanni Ramos,38,,normal,RSSSF
-2007-08-0104,Atlético Turén,Erick Avendaño,67,,normal,RSSSF
-2007-08-0107,SD Centro Ítalo,Juan Péndola,68,,normal,RSSSF
-2007-08-0108,Universidad Central,José Luis Villafañe,87,,penalti,RSSSF
-2007-08-0108,Caracas FC (reservas),Erebrie Franyelli,2,,normal,RSSSF
-2007-08-0108,Caracas FC (reservas),Roberto Alterio,58,,normal,RSSSF
-2007-08-0108,Caracas FC (reservas),César González,64,,normal,RSSSF
-2007-08-0108,Caracas FC (reservas),Jesús Rodríguez,90,4,normal,RSSSF
-2007-08-0109,Unión Atlético Trujillo,John Ramírez Pombo,7,,penalti,RSSSF
-2007-08-0109,Unión Atlético Trujillo,John Ramírez Pombo,83,,normal,RSSSF
-2007-08-0109,Unión Atlético Trujillo,Enrique Colliard,20,,normal,RSSSF
-2007-08-0109,Universidad Central,Aritz Bilbao,60,,normal,RSSSF
-2007-08-0109,Universidad Central,José Villafañe,87,,normal,RSSSF
-2007-08-0110,Policía de Lara,Enrique Oberto,49,,normal,RSSSF
-2007-08-0110,Policía de Lara,Enrique Oberto,56,,normal,RSSSF
-2007-08-0110,Policía de Lara,Joel Gallardo,85,,normal,RSSSF
-2007-08-0112,Zulia FC,Phillipe Estéves,36,,normal,RSSSF
-2007-08-0112,Zulia FC,Marlon Rivero,82,,normal,RSSSF
-2007-08-0112,SD Centro Ítalo,José Oviedo,33,,normal,RSSSF
-2007-08-0112,SD Centro Ítalo,Carmelo Mattioli,55,,normal,RSSSF
-2007-08-0113,Atlético PDVSA Gas,Gian Castiglione,44,,normal,RSSSF
-2007-08-0113,Atlético PDVSA Gas,Ganghis Barreto,73,,normal,RSSSF
-2007-08-0113,Atlético PDVSA Gas,Charlie Ortiz,84,,normal,RSSSF
-2007-08-0114,Minervén,Juan Sánchez,6,,penalti,RSSSF
-2007-08-0114,Baralt FC,Evaristo Antequera,40,,normal,RSSSF
-2007-08-0115,Universidad Central,José Villafañe,38,,normal,RSSSF
-2007-08-0115,SD Centro Ítalo,Germán Pérez,63,,normal,RSSSF
-2007-08-0115,SD Centro Ítalo,Jeancarlos Brito,83,,normal,RSSSF
-2007-08-0116,Atlético PDVSA Gas,Alejandro Guiñazú,11,,normal,RSSSF
-2007-08-0116,Atlético PDVSA Gas,Charles Ortiz,18,,normal,RSSSF
-2007-08-0116,Atlético PDVSA Gas,Gian Castiglione,45,,normal,RSSSF
-2007-08-0116,Atlético PDVSA Gas,Gian Castiglione,71,,normal,RSSSF
-2007-08-0117,Policía de Lara,Joel Gallardo,13,,normal,RSSSF
-2007-08-0117,Policía de Lara,Enrique Oberto,70,,normal,RSSSF
-2007-08-0117,Baralt FC,Luis Uribe,89,,normal,RSSSF
-2007-08-0118,Unión Atlético Trujillo,John Ramírez Pombo,50,,normal,RSSSF
-2007-08-0119,Zulia FC,José Luís Rodríguez,40,,normal,RSSSF
-2007-08-0119,Zulia FC,Phillipe Estévez,42,,normal,RSSSF
-2007-08-0119,Zulia FC,Phillipe Estévez,56,,normal,RSSSF
-2007-08-0119,Zulia FC,Eder Hernández,59,,normal,RSSSF
-2007-08-0119,Zulia FC,Freddys Arrieta,63,,normal,RSSSF
-2007-08-0120,Atlético Turén,José Gallito,17,,normal,RSSSF
-2007-08-0120,Policía de Lara,Joel Gallardo,16,,normal,RSSSF
-2007-08-0120,Policía de Lara,Giovanni Ramos,41,,normal,RSSSF
-2007-08-0121,UCLA FC,Darío González,61,,normal,RSSSF
-2007-08-0121,Zulia FC,Phillip Estévez,6,,normal,RSSSF
-2007-08-0121,Zulia FC,Phillip Estévez,17,,normal,RSSSF
-2007-08-0121,Zulia FC,Phillip Estévez,31,,normal,RSSSF
-2007-08-0121,Zulia FC,Phillip Estévez,47,,normal,RSSSF
-2007-08-0121,Zulia FC,Freddy Arrieta,20,,normal,RSSSF
-2007-08-0121,Zulia FC,Freddy Arrieta,66,,normal,RSSSF
-2007-08-0121,Zulia FC,Gustavo Rojas,65,,normal,RSSSF
-2007-08-0121,Zulia FC,José Barros,88,,normal,RSSSF
-2007-08-0122,Baralt FC,José Castillo,17,,normal,RSSSF
-2007-08-0123,SD Centro Ítalo,Juan Péndola,44,,normal,RSSSF
-2007-08-0123,SD Centro Ítalo,José Oviedo,45,1,normal,RSSSF
-2007-08-0123,SD Centro Ítalo,Ricardo Ettari,78,,normal,RSSSF
-2007-08-0123,Atlético PDVSA Gas,Gian Castiglioni,48,,normal,RSSSF
-2007-08-0124,Minervén,Carlos Bacca,22,,normal,RSSSF
-2007-08-0124,Minervén,Carlos Bacca,38,,normal,RSSSF
-2007-08-0124,Minervén,Luis Coronel,41,,penalti,RSSSF
-2007-08-0124,Minervén,José Ochoa,58,,normal,RSSSF
-2007-08-0124,Minervén,Jesús Muñoz,88,,normal,RSSSF
-2007-08-0124,Caracas FC (reservas),César González,64,,penalti,RSSSF
-2007-08-0125,Universidad Central,José Luis Villafañez,34,,normal,RSSSF
-2007-08-0125,Universidad Central,José Luis Villafañez,62,,normal,RSSSF
-2007-08-0125,Universidad Central,Juan Giménez,86,,normal,RSSSF
-2007-08-0125,Universidad Central,Simón Capote,89,,normal,RSSSF
-2007-08-0125,Atlético Turén,Erick Avendaño,46,,normal,RSSSF
-2007-08-0125,Atlético Turén,Leonard Sequera,49,,normal,RSSSF
-2007-08-0126,Caracas FC (reservas),Manuel Vásquez,59,,normal,RSSSF
-2007-08-0126,Unión Atlético Trujillo,Figuera Arquimedes,60,,normal,RSSSF
-2007-08-0129,Minervén,Luís Coronel,86,,normal,RSSSF
-2007-08-0129,Zulia FC,Renier Paraez,55,,normal,RSSSF
-2007-08-0130,Universidad Central,Geyner Mena,11,,contra,RSSSF
-2007-08-0130,Minervén,Juan Sánchez,2,,normal,RSSSF
-2007-08-0130,Minervén,Ángel Rodríguez,21,,normal,RSSSF
-2007-08-0130,Minervén,Ángel Rodríguez,75,,normal,RSSSF
-2007-08-0130,Minervén,Carlos Bacca,31,,normal,RSSSF
-2007-08-0130,Minervén,Carlos Bacca,45,,normal,RSSSF
-2007-08-0130,Minervén,Cristian Racero,69,,normal,RSSSF
-2007-08-0131,Caracas FC (reservas),Antonio Uribe,26,,normal,RSSSF
-2007-08-0131,Caracas FC (reservas),Jovanni Rivero,27,,normal,RSSSF
-2007-08-0131,Caracas FC (reservas),César González,76,,normal,RSSSF
-2007-08-0131,Atlético PDVSA Gas,Ganghys Barreto,21,,normal,RSSSF
-2007-08-0132,Policía de Lara,John Suárez,65,,normal,RSSSF
-2007-08-0133,Baralt FC,Johel Jiménez,6,,penalti,RSSSF
-2007-08-0133,Baralt FC,Javier García,55,,normal,RSSSF
-2007-08-0134,Zulia FC,Dustin Valdez,21,,normal,RSSSF
-2007-08-0134,Zulia FC,José Félix Gutiérrez,90,,normal,RSSSF
-2007-08-0134,Unión Atlético Trujillo,John Ramírez Pombo,29,,normal,RSSSF
-2007-08-0135,Universidad Central,Pedro Capote,30,,normal,RSSSF
-2007-08-0136,Policía de Lara,Manuel Lucena,10,,normal,RSSSF
-2007-08-0136,Policía de Lara,Joel Gallardo,39,,normal,RSSSF
-2007-08-0136,Minervén,Ángel Rodríguez,6,,normal,RSSSF
-2007-08-0136,Minervén,Héctor Valdez,73,,normal,RSSSF
-2007-08-0137,Atlético PDVSA Gas,José Contreras,68,,normal,RSSSF
-2007-08-0137,Atlético PDVSA Gas,Gian Castiglione,75,,normal,RSSSF
-2007-08-0137,Baralt FC,Juan Mavares,57,,normal,RSSSF
-2007-08-0137,Baralt FC,Javier García,66,,normal,RSSSF
-2007-08-0138,Caracas FC (reservas),Guillermo Banquez,36,,normal,RSSSF
-2007-08-0138,Caracas FC (reservas),Guillermo Ramírez,72,,normal,RSSSF
-2007-08-0138,Caracas FC (reservas),Erick Frangelis,87,,normal,RSSSF
-2007-08-0139,Unión Atlético Trujillo,John Ramírez Pombo,62,,normal,RSSSF
-2007-08-0139,Unión Atlético Trujillo,John Ramírez Pombo,81,,normal,RSSSF
-2007-08-0139,SD Centro Ítalo,Jeancarlos Brito,85,,normal,RSSSF
-2007-08-0141,Atlético Turén,Gilberto riera,70,,normal,RSSSF
-2007-08-0141,UCLA FC,Josimar García,1,,normal,RSSSF
-2007-08-0142,Universidad Central,Zinder Mendoza,13,,normal,RSSSF
-2007-08-0142,Universidad Central,Mihail Aviles,67,,normal,RSSSF
-2007-08-0142,Atlético PDVSA Gas,Guillermo Pedroza,26,,normal,RSSSF
-2007-08-0142,Atlético PDVSA Gas,Jeancarlos Escalona,42,,normal,RSSSF
-2007-08-0142,Atlético PDVSA Gas,Alejandro Guiñazú,79,,normal,RSSSF
-2007-08-0143,Baralt FC,Yoendri Charrouf,22,,normal,RSSSF
-2007-08-0143,Zulia FC,José Félix Gutiérrez,45,1,normal,RSSSF
-2007-08-0144,SD Centro Ítalo,Silvestre Pereira,47,,normal,RSSSF
-2007-08-0144,SD Centro Ítalo,Edson Rodríguez,62,,normal,RSSSF
-2007-08-0144,SD Centro Ítalo,Timoty Ademola,69,,contra,RSSSF
-2007-08-0145,UCLA FC,Josimar García,54,,normal,RSSSF
-2007-08-0145,UCLA FC,Darío González,62,,normal,RSSSF
-2007-08-0145,Baralt FC,José Castillo,11,,normal,RSSSF
-2007-08-0145,Baralt FC,José Castillo,25,,normal,RSSSF
-2007-08-0145,Baralt FC,Yoendi Charrouf,90,1,normal,RSSSF
-2007-08-0146,Zulia FC,Alejandro Araus,38,,normal,RSSSF
-2007-08-0146,Zulia FC,Alejandro Araus,66,,penalti,RSSSF
-2007-08-0147,Unión Atlético Trujillo,Jhon Ramírez Pombo,5,,normal,RSSSF
-2007-08-0147,Unión Atlético Trujillo,Jhon Ramírez Pombo,87,,normal,RSSSF
-2007-08-0148,Minervén,Héctor Pérez,45,,normal,RSSSF
-2007-08-0148,Minervén,Juan Sánchez,54,,normal,RSSSF
-2007-08-0148,Minervén,Juan Sánchez,67,,normal,RSSSF
-2007-08-0148,Minervén,Carlos Bacca,79,,normal,RSSSF
-2007-08-0149,Caracas FC (reservas),Miguel Angel Romero,59,,normal,RSSSF
-2007-08-0149,Caracas FC (reservas),Antony Uribe,69,,normal,RSSSF
-2007-08-0149,Caracas FC (reservas),Erebrie Franyelli,82,,normal,RSSSF
-2007-08-0149,Universidad Central,José Villafañe,11,,normal,RSSSF
-2007-08-0149,Universidad Central,José Villafañe,24,,normal,RSSSF
-2007-08-0150,Universidad Central,Winder Mendoza,17,,normal,RSSSF
-2007-08-0150,Universidad Central,Asdrúbal Gómez,90,2,normal,RSSSF
-2007-08-0150,Baralt FC,Carlos Sánchez,40,,normal,RSSSF
-2007-08-0150,Baralt FC,Javier García,51,,normal,RSSSF
-2007-08-0151,Caracas FC (reservas),César González,33,,normal,RSSSF
-2007-08-0151,Caracas FC (reservas),César González,84,,normal,RSSSF
-2007-08-0151,Caracas FC (reservas),Manuel Vásquez,48,,normal,RSSSF
-2007-08-0151,Caracas FC (reservas),Roberto Alterio,73,,normal,RSSSF
-2007-08-0152,Zulia FC,José Barros,75,,normal,RSSSF
-2007-08-0154,Minervén,Carlos Bacca,14,,normal,RSSSF
-2007-08-0154,Minervén,Juan Sánchez,72,,normal,RSSSF
-2007-08-0154,Unión Atlético Trujillo,Harry Mena,22,,normal,RSSSF
-2007-08-0155,SD Centro Ítalo,Jeancarlos Brito,21,,normal,RSSSF
-2007-08-0155,SD Centro Ítalo,Winder Mendoza,72,,contra,RSSSF
-2007-08-0155,Universidad Central,José Villafañe,56,,normal,RSSSF
-2007-08-0155,Universidad Central,José Villafañe,90,4,penalti,RSSSF
-2007-08-0155,Universidad Central,Winder Mendoza,89,,normal,RSSSF
-2007-08-0156,UCLA FC,Ronald Escalona,42,,normal,RSSSF
-2007-08-0156,UCLA FC,Johan Graterol,88,,normal,RSSSF
-2007-08-0156,Unión Atlético Trujillo,John Ramírez Pombo,9,,normal,RSSSF
-2007-08-0156,Unión Atlético Trujillo,Jonathan Capote,47,,normal,RSSSF
-2007-08-0157,Minervén,Héctor Pérez,11,,normal,RSSSF
-2007-08-0157,Minervén,Héctor Pérez,90,1,normal,RSSSF
-2007-08-0157,Atlético PDVSA Gas,Gianfranco Castiglione,57,,normal,RSSSF
-2007-08-0158,Zulia FC,José Barros,30,,normal,RSSSF
-2007-08-0158,Zulia FC,Gustavo Rojas,33,,penalti,RSSSF
-2007-08-0158,Zulia FC,Freddy Arrieta,64,,normal,RSSSF
-2007-08-0158,Zulia FC,Marlon Rivero,86,,normal,RSSSF
-2007-08-0158,Zulia FC,José Luis Rodríguez,88,,normal,RSSSF
-2007-08-0159,Baralt FC,Javier García,14,,normal,RSSSF
-2007-08-0159,Baralt FC,Meider Chourio,80,,normal,RSSSF
-2007-08-0159,Baralt FC,Yoendri Charrouf,90,3,normal,RSSSF
-2007-08-0159,Policía de Lara,Giovanni Ramos,54,,normal,RSSSF
-2007-08-0160,Baralt FC,Evaristo Antequera,6,,normal,RSSSF
-2007-08-0160,Baralt FC,José Castillo,90,2,normal,RSSSF
-2007-08-0161,Atlético PDVSA Gas,Gian Castiglione,46,,normal,RSSSF
-2007-08-0161,Atlético PDVSA Gas,Gian Castiglione,79,,normal,RSSSF
-2007-08-0161,SD Centro Ítalo,Germán Pérez,72,,normal,RSSSF
-2007-08-0161,SD Centro Ítalo,Bento Da Rosa,88,,normal,RSSSF
-2007-08-0162,Policía de Lara,Luis Sánchez,48,,normal,RSSSF
-2007-08-0162,Policía de Lara,Enrique Oberto,73,,normal,RSSSF
-2007-08-0163,Zulia FC,Freddy Arrieta,9,,normal,RSSSF
-2007-08-0163,Zulia FC,Freddy Arrieta,86,,normal,RSSSF
-2007-08-0163,Zulia FC,José Barros,24,,normal,RSSSF
-2007-08-0163,Zulia FC,José Fasciana,63,,penalti,RSSSF
-2007-08-0164,Caracas FC (reservas),Antoni Uribe,20,,normal,RSSSF
-2007-08-0164,Caracas FC (reservas),Carlos Hernández,58,,normal,RSSSF
-2007-08-0164,Minervén,Juan Méndez,45,,penalti,RSSSF
-2007-08-0164,Minervén,Carlos Bacca,78,,normal,RSSSF
-2007-08-0165,UCLA FC,Darío González,13,,normal,RSSSF
-2007-08-0165,SD Centro Ítalo,Ricardo Ettari,25,,normal,RSSSF
-2007-08-0166,Atlético PDVSA Gas,Charly Ortiz,71,,normal,RSSSF
-2007-08-0166,Policía de Lara,Alvaro Carrillo,12,,normal,RSSSF
-2007-08-0166,Policía de Lara,Ulises Freites,74,,normal,RSSSF
-2007-08-0167,Zulia FC,Asdrúbal Gómez,26,,contra,RSSSF
-2007-08-0167,Zulia FC,José Barros,37,,normal,RSSSF
-2007-08-0167,Zulia FC,Freddy Arrieta,45,2,normal,RSSSF
-2007-08-0168,Minervén,Juan Sánchez,21,,penalti,RSSSF
-2007-08-0168,Minervén,Carlos Bacca,27,,normal,RSSSF
-2007-08-0168,Minervén,Carlos Bacca,44,,normal,RSSSF
-2007-08-0168,Minervén,Carlos Bacca,69,,normal,RSSSF
-2007-08-0168,Minervén,Gustavo Caballero,34,,normal,RSSSF
-2007-08-0168,Minervén,Héctor Pérez,45,1,normal,RSSSF
-2007-08-0168,Minervén,José Morr,63,,normal,RSSSF
-2007-08-0168,Minervén,Cristian Raccero,75,,normal,RSSSF
-2007-08-0168,Minervén,Eduardo Natera,78,,normal,RSSSF
-2007-08-0169,Caracas FC (reservas),Giovanni Romero,32,,normal,RSSSF
-2007-08-0170,Zulia FC,Gustavo Rojas,45,1,normal,RSSSF
-2007-08-0170,Zulia FC,Eder Hernández,74,,normal,RSSSF
-2007-08-0171,UCLA FC,Yurjary Freites,13,,normal,RSSSF
-2007-08-0171,Policía de Lara,Ulises Freites,23,,normal,RSSSF
-2007-08-0171,Policía de Lara,Alvaro Carrillo,65,,normal,RSSSF
-2007-08-0171,Policía de Lara,Joel Gallardo,69,,normal,RSSSF
-2007-08-0172,Atlético PDVSA Gas,Luis Méndez,45,,normal,RSSSF
-2007-08-0172,Atlético PDVSA Gas,Ghanghys Barreto,63,,normal,RSSSF
-2007-08-0172,Caracas FC (reservas),Miguel Angel Romero,25,,normal,RSSSF
-2007-08-0172,Caracas FC (reservas),Miguel Angel Romero,87,,normal,RSSSF
-2007-08-0172,Caracas FC (reservas),Anthony Uribe,48,,normal,RSSSF
-2007-08-0173,Minervén,Carlos Bacca,43,,normal,RSSSF
-2007-08-0173,Minervén,Carlos Bacca,87,,normal,RSSSF
-2007-08-0174,Atlético Turén,Luis Castillo,38,,normal,RSSSF
-2007-08-0174,Baralt FC,Joel Jiménez,65,,normal,RSSSF
-2007-08-0174,Baralt FC,José Castillo,86,,normal,RSSSF
-2007-08-0175,Minervén,Luis Coronel,51,,normal,RSSSF
-2007-08-0176,Unión Atlético Trujillo,Enrique Colliard,12,,normal,RSSSF
-2007-08-0176,Unión Atlético Trujillo,Ganghis Barreto,81,,contra,RSSSF
-2007-08-0176,Unión Atlético Trujillo,Jesús Valiente,88,,normal,RSSSF
-2007-08-0176,Unión Atlético Trujillo,Fernando Smargassi,90,,normal,RSSSF
-2007-08-0176,Atlético PDVSA Gas,José Díaz,54,,normal,RSSSF
-2007-08-0177,Caracas FC (reservas),Gilson Salazar,20,,normal,RSSSF
-2007-08-0177,Zulia FC,Dustin Valdez,45,1,normal,RSSSF
-2007-08-0178,Universidad Central,Jesús Delgado,12,,normal,RSSSF
-2007-08-0178,Policía de Lara,Luis Sánchez,35,,normal,RSSSF
-2007-08-0178,Policía de Lara,Joel Gallardo,90,,normal,RSSSF
-2007-08-0179,Baralt FC,Yoendri Charrouf,89,,normal,RSSSF
-2007-08-0179,SD Centro Ítalo,Juan Pendola,49,,normal,RSSSF
-2007-08-0180,Zulia FC,José Félix Gutiérrez,94,,normal,RSSSF
-2007-08-0180,Zulia FC,José Félix Gutiérrez,115,,normal,RSSSF
+2007-08-0097,Zulia FC,José Félix Gutiérrez,94,,normal,RSSSF
+2007-08-0097,Zulia FC,José Félix Gutiérrez,115,,normal,RSSSF
+2007-08-0098,Unión Atlético Trujillo,Jhon Ramírez Pombo,6,,normal,RSSSF
+2007-08-0098,Unión Atlético Trujillo,Jhon Ramírez Pombo,87,,normal,RSSSF
+2007-08-0098,Policía de Lara,Álvaro Carrillo,30,,normal,RSSSF
+2007-08-0098,Policía de Lara,Álvaro Carrillo,77,,normal,RSSSF
+2007-08-0098,Policía de Lara,Enrique Oberto,90,1,normal,RSSSF
+2007-08-0099,Atlético PDVSA Gas,Jeancarlos Escalona,10,,normal,RSSSF
+2007-08-0099,Universidad Central,Mihail Avilés,5,,normal,RSSSF
+2007-08-0099,Universidad Central,Juan Jiménez,45,,normal,RSSSF
+2007-08-0100,Baralt FC,Yoendi Charrouf,77,,normal,RSSSF
+2007-08-0101,UCLA FC,Darío González,58,,normal,RSSSF
+2007-08-0101,UCLA FC,Prospero Rodríguez,90,3,normal,RSSSF
+2007-08-0104,Policía de Lara,Luis Sánchez,11,,normal,RSSSF
+2007-08-0104,Policía de Lara,José Castillo,38,,contra,RSSSF
+2007-08-0104,Zulia FC,Gabriel Monsalvo,10,,normal,RSSSF
+2007-08-0104,Zulia FC,Giovanni Ramos,38,,normal,RSSSF
+2007-08-0105,Atlético Turén,Erick Avendaño,67,,normal,RSSSF
+2007-08-0108,SD Centro Ítalo,Juan Péndola,68,,normal,RSSSF
+2007-08-0109,Universidad Central,José Luis Villafañe,87,,penalti,RSSSF
+2007-08-0109,Caracas FC (reservas),Erebrie Franyelli,2,,normal,RSSSF
+2007-08-0109,Caracas FC (reservas),Roberto Alterio,58,,normal,RSSSF
+2007-08-0109,Caracas FC (reservas),César González,64,,normal,RSSSF
+2007-08-0109,Caracas FC (reservas),Jesús Rodríguez,90,4,normal,RSSSF
+2007-08-0110,Unión Atlético Trujillo,John Ramírez Pombo,7,,penalti,RSSSF
+2007-08-0110,Unión Atlético Trujillo,John Ramírez Pombo,83,,normal,RSSSF
+2007-08-0110,Unión Atlético Trujillo,Enrique Colliard,20,,normal,RSSSF
+2007-08-0110,Universidad Central,Aritz Bilbao,60,,normal,RSSSF
+2007-08-0110,Universidad Central,José Villafañe,87,,normal,RSSSF
+2007-08-0111,Policía de Lara,Enrique Oberto,49,,normal,RSSSF
+2007-08-0111,Policía de Lara,Enrique Oberto,56,,normal,RSSSF
+2007-08-0111,Policía de Lara,Joel Gallardo,85,,normal,RSSSF
+2007-08-0113,Zulia FC,Phillipe Estéves,36,,normal,RSSSF
+2007-08-0113,Zulia FC,Marlon Rivero,82,,normal,RSSSF
+2007-08-0113,SD Centro Ítalo,José Oviedo,33,,normal,RSSSF
+2007-08-0113,SD Centro Ítalo,Carmelo Mattioli,55,,normal,RSSSF
+2007-08-0114,Atlético PDVSA Gas,Gian Castiglione,44,,normal,RSSSF
+2007-08-0114,Atlético PDVSA Gas,Ganghis Barreto,73,,normal,RSSSF
+2007-08-0114,Atlético PDVSA Gas,Charlie Ortiz,84,,normal,RSSSF
+2007-08-0115,Minervén,Juan Sánchez,6,,penalti,RSSSF
+2007-08-0115,Baralt FC,Evaristo Antequera,40,,normal,RSSSF
+2007-08-0116,Universidad Central,José Villafañe,38,,normal,RSSSF
+2007-08-0116,SD Centro Ítalo,Germán Pérez,63,,normal,RSSSF
+2007-08-0116,SD Centro Ítalo,Jeancarlos Brito,83,,normal,RSSSF
+2007-08-0117,Atlético PDVSA Gas,Alejandro Guiñazú,11,,normal,RSSSF
+2007-08-0117,Atlético PDVSA Gas,Charles Ortiz,18,,normal,RSSSF
+2007-08-0117,Atlético PDVSA Gas,Gian Castiglione,45,,normal,RSSSF
+2007-08-0117,Atlético PDVSA Gas,Gian Castiglione,71,,normal,RSSSF
+2007-08-0118,Policía de Lara,Joel Gallardo,13,,normal,RSSSF
+2007-08-0118,Policía de Lara,Enrique Oberto,70,,normal,RSSSF
+2007-08-0118,Baralt FC,Luis Uribe,89,,normal,RSSSF
+2007-08-0119,Unión Atlético Trujillo,John Ramírez Pombo,50,,normal,RSSSF
+2007-08-0120,Zulia FC,José Luís Rodríguez,40,,normal,RSSSF
+2007-08-0120,Zulia FC,Phillipe Estévez,42,,normal,RSSSF
+2007-08-0120,Zulia FC,Phillipe Estévez,56,,normal,RSSSF
+2007-08-0120,Zulia FC,Eder Hernández,59,,normal,RSSSF
+2007-08-0120,Zulia FC,Freddys Arrieta,63,,normal,RSSSF
+2007-08-0121,Atlético Turén,José Gallito,17,,normal,RSSSF
+2007-08-0121,Policía de Lara,Joel Gallardo,16,,normal,RSSSF
+2007-08-0121,Policía de Lara,Giovanni Ramos,41,,normal,RSSSF
+2007-08-0122,UCLA FC,Darío González,61,,normal,RSSSF
+2007-08-0122,Zulia FC,Phillip Estévez,6,,normal,RSSSF
+2007-08-0122,Zulia FC,Phillip Estévez,17,,normal,RSSSF
+2007-08-0122,Zulia FC,Phillip Estévez,31,,normal,RSSSF
+2007-08-0122,Zulia FC,Phillip Estévez,47,,normal,RSSSF
+2007-08-0122,Zulia FC,Freddy Arrieta,20,,normal,RSSSF
+2007-08-0122,Zulia FC,Freddy Arrieta,66,,normal,RSSSF
+2007-08-0122,Zulia FC,Gustavo Rojas,65,,normal,RSSSF
+2007-08-0122,Zulia FC,José Barros,88,,normal,RSSSF
+2007-08-0123,Baralt FC,José Castillo,17,,normal,RSSSF
+2007-08-0124,SD Centro Ítalo,Juan Péndola,44,,normal,RSSSF
+2007-08-0124,SD Centro Ítalo,José Oviedo,45,1,normal,RSSSF
+2007-08-0124,SD Centro Ítalo,Ricardo Ettari,78,,normal,RSSSF
+2007-08-0124,Atlético PDVSA Gas,Gian Castiglioni,48,,normal,RSSSF
+2007-08-0125,Minervén,Carlos Bacca,22,,normal,RSSSF
+2007-08-0125,Minervén,Carlos Bacca,38,,normal,RSSSF
+2007-08-0125,Minervén,Luis Coronel,41,,penalti,RSSSF
+2007-08-0125,Minervén,José Ochoa,58,,normal,RSSSF
+2007-08-0125,Minervén,Jesús Muñoz,88,,normal,RSSSF
+2007-08-0125,Caracas FC (reservas),César González,64,,penalti,RSSSF
+2007-08-0126,Universidad Central,José Luis Villafañez,34,,normal,RSSSF
+2007-08-0126,Universidad Central,José Luis Villafañez,62,,normal,RSSSF
+2007-08-0126,Universidad Central,Juan Giménez,86,,normal,RSSSF
+2007-08-0126,Universidad Central,Simón Capote,89,,normal,RSSSF
+2007-08-0126,Atlético Turén,Erick Avendaño,46,,normal,RSSSF
+2007-08-0126,Atlético Turén,Leonard Sequera,49,,normal,RSSSF
+2007-08-0127,Caracas FC (reservas),Manuel Vásquez,59,,normal,RSSSF
+2007-08-0127,Unión Atlético Trujillo,Figuera Arquimedes,60,,normal,RSSSF
+2007-08-0130,Minervén,Luís Coronel,86,,normal,RSSSF
+2007-08-0130,Zulia FC,Renier Paraez,55,,normal,RSSSF
+2007-08-0131,Universidad Central,Geyner Mena,11,,contra,RSSSF
+2007-08-0131,Minervén,Juan Sánchez,2,,normal,RSSSF
+2007-08-0131,Minervén,Ángel Rodríguez,21,,normal,RSSSF
+2007-08-0131,Minervén,Ángel Rodríguez,75,,normal,RSSSF
+2007-08-0131,Minervén,Carlos Bacca,31,,normal,RSSSF
+2007-08-0131,Minervén,Carlos Bacca,45,,normal,RSSSF
+2007-08-0131,Minervén,Cristian Racero,69,,normal,RSSSF
+2007-08-0132,Caracas FC (reservas),Antonio Uribe,26,,normal,RSSSF
+2007-08-0132,Caracas FC (reservas),Jovanni Rivero,27,,normal,RSSSF
+2007-08-0132,Caracas FC (reservas),César González,76,,normal,RSSSF
+2007-08-0132,Atlético PDVSA Gas,Ganghys Barreto,21,,normal,RSSSF
+2007-08-0133,Policía de Lara,John Suárez,65,,normal,RSSSF
+2007-08-0134,Baralt FC,Johel Jiménez,6,,penalti,RSSSF
+2007-08-0134,Baralt FC,Javier García,55,,normal,RSSSF
+2007-08-0135,Zulia FC,Dustin Valdez,21,,normal,RSSSF
+2007-08-0135,Zulia FC,José Félix Gutiérrez,90,,normal,RSSSF
+2007-08-0135,Unión Atlético Trujillo,John Ramírez Pombo,29,,normal,RSSSF
+2007-08-0136,Universidad Central,Pedro Capote,30,,normal,RSSSF
+2007-08-0137,Policía de Lara,Manuel Lucena,10,,normal,RSSSF
+2007-08-0137,Policía de Lara,Joel Gallardo,39,,normal,RSSSF
+2007-08-0137,Minervén,Ángel Rodríguez,6,,normal,RSSSF
+2007-08-0137,Minervén,Héctor Valdez,73,,normal,RSSSF
+2007-08-0138,Atlético PDVSA Gas,José Contreras,68,,normal,RSSSF
+2007-08-0138,Atlético PDVSA Gas,Gian Castiglione,75,,normal,RSSSF
+2007-08-0138,Baralt FC,Juan Mavares,57,,normal,RSSSF
+2007-08-0138,Baralt FC,Javier García,66,,normal,RSSSF
+2007-08-0139,Caracas FC (reservas),Guillermo Banquez,36,,normal,RSSSF
+2007-08-0139,Caracas FC (reservas),Guillermo Ramírez,72,,normal,RSSSF
+2007-08-0139,Caracas FC (reservas),Erick Frangelis,87,,normal,RSSSF
+2007-08-0140,Unión Atlético Trujillo,John Ramírez Pombo,62,,normal,RSSSF
+2007-08-0140,Unión Atlético Trujillo,John Ramírez Pombo,81,,normal,RSSSF
+2007-08-0140,SD Centro Ítalo,Jeancarlos Brito,85,,normal,RSSSF
+2007-08-0142,Atlético Turén,Gilberto riera,70,,normal,RSSSF
+2007-08-0142,UCLA FC,Josimar García,1,,normal,RSSSF
+2007-08-0143,Universidad Central,Zinder Mendoza,13,,normal,RSSSF
+2007-08-0143,Universidad Central,Mihail Aviles,67,,normal,RSSSF
+2007-08-0143,Atlético PDVSA Gas,Guillermo Pedroza,26,,normal,RSSSF
+2007-08-0143,Atlético PDVSA Gas,Jeancarlos Escalona,42,,normal,RSSSF
+2007-08-0143,Atlético PDVSA Gas,Alejandro Guiñazú,79,,normal,RSSSF
+2007-08-0144,Baralt FC,Yoendri Charrouf,22,,normal,RSSSF
+2007-08-0144,Zulia FC,José Félix Gutiérrez,45,1,normal,RSSSF
+2007-08-0145,SD Centro Ítalo,Silvestre Pereira,47,,normal,RSSSF
+2007-08-0145,SD Centro Ítalo,Edson Rodríguez,62,,normal,RSSSF
+2007-08-0145,SD Centro Ítalo,Timoty Ademola,69,,contra,RSSSF
+2007-08-0146,UCLA FC,Josimar García,54,,normal,RSSSF
+2007-08-0146,UCLA FC,Darío González,62,,normal,RSSSF
+2007-08-0146,Baralt FC,José Castillo,11,,normal,RSSSF
+2007-08-0146,Baralt FC,José Castillo,25,,normal,RSSSF
+2007-08-0146,Baralt FC,Yoendi Charrouf,90,1,normal,RSSSF
+2007-08-0147,Zulia FC,Alejandro Araus,38,,normal,RSSSF
+2007-08-0147,Zulia FC,Alejandro Araus,66,,penalti,RSSSF
+2007-08-0148,Unión Atlético Trujillo,Jhon Ramírez Pombo,5,,normal,RSSSF
+2007-08-0148,Unión Atlético Trujillo,Jhon Ramírez Pombo,87,,normal,RSSSF
+2007-08-0149,Minervén,Héctor Pérez,45,,normal,RSSSF
+2007-08-0149,Minervén,Juan Sánchez,54,,normal,RSSSF
+2007-08-0149,Minervén,Juan Sánchez,67,,normal,RSSSF
+2007-08-0149,Minervén,Carlos Bacca,79,,normal,RSSSF
+2007-08-0150,Caracas FC (reservas),Miguel Angel Romero,59,,normal,RSSSF
+2007-08-0150,Caracas FC (reservas),Antony Uribe,69,,normal,RSSSF
+2007-08-0150,Caracas FC (reservas),Erebrie Franyelli,82,,normal,RSSSF
+2007-08-0150,Universidad Central,José Villafañe,11,,normal,RSSSF
+2007-08-0150,Universidad Central,José Villafañe,24,,normal,RSSSF
+2007-08-0151,Universidad Central,Winder Mendoza,17,,normal,RSSSF
+2007-08-0151,Universidad Central,Asdrúbal Gómez,90,2,normal,RSSSF
+2007-08-0151,Baralt FC,Carlos Sánchez,40,,normal,RSSSF
+2007-08-0151,Baralt FC,Javier García,51,,normal,RSSSF
+2007-08-0152,Caracas FC (reservas),César González,33,,normal,RSSSF
+2007-08-0152,Caracas FC (reservas),César González,84,,normal,RSSSF
+2007-08-0152,Caracas FC (reservas),Manuel Vásquez,48,,normal,RSSSF
+2007-08-0152,Caracas FC (reservas),Roberto Alterio,73,,normal,RSSSF
+2007-08-0153,Zulia FC,José Barros,75,,normal,RSSSF
+2007-08-0155,Minervén,Carlos Bacca,14,,normal,RSSSF
+2007-08-0155,Minervén,Juan Sánchez,72,,normal,RSSSF
+2007-08-0155,Unión Atlético Trujillo,Harry Mena,22,,normal,RSSSF
+2007-08-0156,SD Centro Ítalo,Jeancarlos Brito,21,,normal,RSSSF
+2007-08-0156,SD Centro Ítalo,Winder Mendoza,72,,contra,RSSSF
+2007-08-0156,Universidad Central,José Villafañe,56,,normal,RSSSF
+2007-08-0156,Universidad Central,José Villafañe,90,4,penalti,RSSSF
+2007-08-0156,Universidad Central,Winder Mendoza,89,,normal,RSSSF
+2007-08-0157,UCLA FC,Ronald Escalona,42,,normal,RSSSF
+2007-08-0157,UCLA FC,Johan Graterol,88,,normal,RSSSF
+2007-08-0157,Unión Atlético Trujillo,John Ramírez Pombo,9,,normal,RSSSF
+2007-08-0157,Unión Atlético Trujillo,Jonathan Capote,47,,normal,RSSSF
+2007-08-0158,Minervén,Héctor Pérez,11,,normal,RSSSF
+2007-08-0158,Minervén,Héctor Pérez,90,1,normal,RSSSF
+2007-08-0158,Atlético PDVSA Gas,Gianfranco Castiglione,57,,normal,RSSSF
+2007-08-0159,Zulia FC,José Barros,30,,normal,RSSSF
+2007-08-0159,Zulia FC,Gustavo Rojas,33,,penalti,RSSSF
+2007-08-0159,Zulia FC,Freddy Arrieta,64,,normal,RSSSF
+2007-08-0159,Zulia FC,Marlon Rivero,86,,normal,RSSSF
+2007-08-0159,Zulia FC,José Luis Rodríguez,88,,normal,RSSSF
+2007-08-0160,Baralt FC,Javier García,14,,normal,RSSSF
+2007-08-0160,Baralt FC,Meider Chourio,80,,normal,RSSSF
+2007-08-0160,Baralt FC,Yoendri Charrouf,90,3,normal,RSSSF
+2007-08-0160,Policía de Lara,Giovanni Ramos,54,,normal,RSSSF
+2007-08-0161,Baralt FC,Evaristo Antequera,6,,normal,RSSSF
+2007-08-0161,Baralt FC,José Castillo,90,2,normal,RSSSF
+2007-08-0162,Atlético PDVSA Gas,Gian Castiglione,46,,normal,RSSSF
+2007-08-0162,Atlético PDVSA Gas,Gian Castiglione,79,,normal,RSSSF
+2007-08-0162,SD Centro Ítalo,Germán Pérez,72,,normal,RSSSF
+2007-08-0162,SD Centro Ítalo,Bento Da Rosa,88,,normal,RSSSF
+2007-08-0163,Policía de Lara,Luis Sánchez,48,,normal,RSSSF
+2007-08-0163,Policía de Lara,Enrique Oberto,73,,normal,RSSSF
+2007-08-0164,Zulia FC,Freddy Arrieta,9,,normal,RSSSF
+2007-08-0164,Zulia FC,Freddy Arrieta,86,,normal,RSSSF
+2007-08-0164,Zulia FC,José Barros,24,,normal,RSSSF
+2007-08-0164,Zulia FC,José Fasciana,63,,penalti,RSSSF
+2007-08-0165,Caracas FC (reservas),Antoni Uribe,20,,normal,RSSSF
+2007-08-0165,Caracas FC (reservas),Carlos Hernández,58,,normal,RSSSF
+2007-08-0165,Minervén,Juan Méndez,45,,penalti,RSSSF
+2007-08-0165,Minervén,Carlos Bacca,78,,normal,RSSSF
+2007-08-0166,UCLA FC,Darío González,13,,normal,RSSSF
+2007-08-0166,SD Centro Ítalo,Ricardo Ettari,25,,normal,RSSSF
+2007-08-0167,Atlético PDVSA Gas,Charly Ortiz,71,,normal,RSSSF
+2007-08-0167,Policía de Lara,Alvaro Carrillo,12,,normal,RSSSF
+2007-08-0167,Policía de Lara,Ulises Freites,74,,normal,RSSSF
+2007-08-0168,Zulia FC,Asdrúbal Gómez,26,,contra,RSSSF
+2007-08-0168,Zulia FC,José Barros,37,,normal,RSSSF
+2007-08-0168,Zulia FC,Freddy Arrieta,45,2,normal,RSSSF
+2007-08-0169,Minervén,Juan Sánchez,21,,penalti,RSSSF
+2007-08-0169,Minervén,Carlos Bacca,27,,normal,RSSSF
+2007-08-0169,Minervén,Carlos Bacca,44,,normal,RSSSF
+2007-08-0169,Minervén,Carlos Bacca,69,,normal,RSSSF
+2007-08-0169,Minervén,Gustavo Caballero,34,,normal,RSSSF
+2007-08-0169,Minervén,Héctor Pérez,45,1,normal,RSSSF
+2007-08-0169,Minervén,José Morr,63,,normal,RSSSF
+2007-08-0169,Minervén,Cristian Raccero,75,,normal,RSSSF
+2007-08-0169,Minervén,Eduardo Natera,78,,normal,RSSSF
+2007-08-0170,Caracas FC (reservas),Giovanni Romero,32,,normal,RSSSF
+2007-08-0171,Zulia FC,Gustavo Rojas,45,1,normal,RSSSF
+2007-08-0171,Zulia FC,Eder Hernández,74,,normal,RSSSF
+2007-08-0172,UCLA FC,Yurjary Freites,13,,normal,RSSSF
+2007-08-0172,Policía de Lara,Ulises Freites,23,,normal,RSSSF
+2007-08-0172,Policía de Lara,Alvaro Carrillo,65,,normal,RSSSF
+2007-08-0172,Policía de Lara,Joel Gallardo,69,,normal,RSSSF
+2007-08-0173,Atlético PDVSA Gas,Luis Méndez,45,,normal,RSSSF
+2007-08-0173,Atlético PDVSA Gas,Ghanghys Barreto,63,,normal,RSSSF
+2007-08-0173,Caracas FC (reservas),Miguel Angel Romero,25,,normal,RSSSF
+2007-08-0173,Caracas FC (reservas),Miguel Angel Romero,87,,normal,RSSSF
+2007-08-0173,Caracas FC (reservas),Anthony Uribe,48,,normal,RSSSF
+2007-08-0174,Minervén,Carlos Bacca,43,,normal,RSSSF
+2007-08-0174,Minervén,Carlos Bacca,87,,normal,RSSSF
+2007-08-0175,Atlético Turén,Luis Castillo,38,,normal,RSSSF
+2007-08-0175,Baralt FC,Joel Jiménez,65,,normal,RSSSF
+2007-08-0175,Baralt FC,José Castillo,86,,normal,RSSSF
+2007-08-0176,Minervén,Luis Coronel,51,,normal,RSSSF
+2007-08-0177,Unión Atlético Trujillo,Enrique Colliard,12,,normal,RSSSF
+2007-08-0177,Unión Atlético Trujillo,Ganghis Barreto,81,,contra,RSSSF
+2007-08-0177,Unión Atlético Trujillo,Jesús Valiente,88,,normal,RSSSF
+2007-08-0177,Unión Atlético Trujillo,Fernando Smargassi,90,,normal,RSSSF
+2007-08-0177,Atlético PDVSA Gas,José Díaz,54,,normal,RSSSF
+2007-08-0178,Caracas FC (reservas),Gilson Salazar,20,,normal,RSSSF
+2007-08-0178,Zulia FC,Dustin Valdez,45,1,normal,RSSSF
+2007-08-0179,Universidad Central,Jesús Delgado,12,,normal,RSSSF
+2007-08-0179,Policía de Lara,Luis Sánchez,35,,normal,RSSSF
+2007-08-0179,Policía de Lara,Joel Gallardo,90,,normal,RSSSF
+2007-08-0180,Baralt FC,Yoendri Charrouf,89,,normal,RSSSF
+2007-08-0180,SD Centro Ítalo,Juan Pendola,49,,normal,RSSSF
 2007-08-0181,Minervén,Jorge Amaro,103,,normal,RSSSF
 2007-08-0181,Zulia FC,Dustin Váldez,95,,normal,RSSSF

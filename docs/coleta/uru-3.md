@@ -16,7 +16,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|
-| 1913 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Independencia | - |
+| 1913 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Defensor Sporting | - |
 | 1914 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Charley | - |
 | 1915 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Worcester de Montevideo | - |
 | 1916 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Liverpool de Montevideo | - |
@@ -33,10 +33,10 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 | 1928 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Oriental | - |
 | 1930 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maroñas de Montevideo | - |
 | 1931 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Deportivo Juventud de Montevideo | - |
-| 1932 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Última Hora de Montevideo | - |
-| 1933 | 0 | 0 (0) | 0 | 0 | 0 / 0 | La Luz | - |
-| 1934 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Artigas de Montevideo | - |
-| 1935 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Bolton Wanderers de Montevideo | - |
+| 1932 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Wilson | - |
+| 1933 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Montevideo Olimpia | - |
+| 1934 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Maroñas de Montevideo | - |
+| 1935 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Miramar | - |
 | 1936 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Uruguay Montevideo | - |
 | 1937 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Miramar | - |
 | 1938 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Artigas de Montevideo | - |
@@ -95,24 +95,24 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 | 1991 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Fénix | - |
 | 1992 | 0 | 0 (0) | 0 | 0 | 0 / 0 | La Luz | - |
 | 1993 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Uruguay Montevideo | - |
-| 1994 | 7 | 0 (0) | 0 | 0 | 0 / 0 | Platense de Montevideo | RSSSF (uru94) |
+| 1994 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Platense de Montevideo | RSSSF (uru94: First Stage e Liguilla Final, somadas) |
 | 1995 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Juventud de Las Piedras | - |
 | 1996 | 9 | 32 (40) | 92 | 0 | 1 / 1 | Villa Española | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1997 | 10 | 57 (57) | 154 | 0 | 1 / 1 | El Tanque Sisley | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1998 | 9 | 45 (45) | 153 | 139 | 0 / 2 | Cerrito | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1999 | 11 | 63 (65) | 192 | 184 | 0 / 2 | Villa Teresa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1998 | 8 | 45 (45) | 153 | 139 | 1 / 1 | Cerrito | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1999 | 11 | 70 (70) | 208 | 200 | 2 / 0 | Villa Teresa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2000 | 11 | 61 (61) | 198 | 194 | 1 / 1 | Colón de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2001 | 9 | 40 (40) | 119 | 103 | 1 / 0 | La Luz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2002 | 8 | 41 (41) | 122 | 113 | 2 / 0 | Uruguay Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003 | 7 | 39 (39) | 124 | 120 | 1 / 0 | La Luz | RSSSF (uru3-03) |
 | 2004 | 7 | 45 (45) | 134 | 126 | 1 / 1 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2005 | 8 | 40 (40) | 133 | 45 | 2 / 0 | Platense de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2006 | 9 | 46 (46) | 144 | 127 | 0 / 2 | Boston River | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2007/08 | 7 | 39 (39) | 119 | 114 | 0 / 2 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2006 | 7 | 45 (45) | 144 | 129 | 1 / 1 | Boston River | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2007 | 7 | 39 (39) | 119 | 114 | 2 / 0 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2008/09 | 12 | 133 (133) | 442 | 401 | 2 / 0 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2009/10 | 13 | 146 (146) | 403 | 361 | 1 / 1 | Huracán de Paso de la Arena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2010/11 | 13 | 144 (144) | 522 | 504 | 1 / 1 | Villa Teresa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2011/12 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Montevideo City Torque | - |
+| 2011/12 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Montevideo City Torque | RSSSF (uru2012) |
 | 2012/13 | 4 | 12 (12) | 31 | 0 | 1 / 0 | Canadian | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2013/14 | 11 | 69 (69) | 273 | 267 | 2 / 1 | Villa Española | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2014/15 | 12 | 79 (79) | 235 | 206 | 2 / 1 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -124,15 +124,15 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 | 2021 | 21 | 129 (129) | 315 | 304 | 2 / 0 | Miramar Misiones | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2022 | 23 | 166 (166) | 397 | 388 | 4 / 0 | Tacuarembó | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2023 | 24 | 166 (166) | 425 | 423 | 6 / 0 | Colón de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2024 | 26 | 166 (166) | 374 | 374 | 4 / 4 | Artigas de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2025 | 27 | 154 (154) | 411 | 408 | 6 / 1 | Paysandú FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2024 | 26 | 166 (166) | 374 | 374 | 8 / 0 | Artigas de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2025 | 27 | 154 (154) | 411 | 408 | 7 / 0 | Paysandú FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2026 | 29 | 276 (276) | 707 | 693 | 4 / 0 | Bella Vista | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
 
 ### 1913
 
-- só o campeão (lista da RSSSF)
+- só o campeão (Wikipédia es, Tercera categoría de fútbol en Uruguay; decisão D-146 A do Guilherme): a RSSSF (uruexchamp.html) dá o Independencia, que é também o campeão da 2ª divisão (uru-2) de 1913
 
 ### 1914
 
@@ -200,19 +200,19 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 1932
 
-- só o campeão (lista da RSSSF)
+- só o campeão (Wikipédia es, Tercera categoría de fútbol en Uruguay: "Divisional Intermedia (Liga Amateur)", segunda categoría de la estructura amateur; decisão D-145 A do Guilherme): a División Extra da AUF deste ano (campeão Última Hora pela RSSSF, uruexchamp.html) fica fora
 
 ### 1933
 
-- só o campeão (lista da RSSSF)
+- só o campeão (Wikipédia es, Tercera categoría de fútbol en Uruguay: "Divisional Intermedia (Liga Amateur)", segunda categoría de la estructura amateur; decisão D-145 A do Guilherme): a División Extra da AUF deste ano (campeão La Luz pela RSSSF, uruexchamp.html) fica fora
 
 ### 1934
 
-- só o campeão (lista da RSSSF)
+- só o campeão (Wikipédia es, Tercera categoría de fútbol en Uruguay: "Divisional Intermedia (Liga Amateur)", segunda categoría de la estructura amateur; decisão D-145 A do Guilherme): a División Extra da AUF deste ano (campeão Artigas pela RSSSF, uruexchamp.html) fica fora
 
 ### 1935
 
-- só o campeão (lista da RSSSF)
+- só o campeão (Wikipédia es, Tercera categoría de fútbol en Uruguay: "Divisional Intermedia (Liga Amateur)", segunda categoría de la estructura amateur; decisão D-145 A do Guilherme): a División Extra da AUF deste ano (campeão Bolton Wanderers pela RSSSF, uruexchamp.html) fica fora
 
 ### 1936
 
@@ -457,6 +457,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 ### 1996
 
 - A página da RSSSF começa na 3ª rodada da 1ª fase: faltam as rodadas 1 e 2 (por isso a tabela da 1ª fase tem 1 ou 2 jogos a mais por clube).
+- vice El Tanque Sisley pela RSSSF (a 2ª fase da página tem só 2 rodadas; El Tanque Sisley e Salus com 4 pontos); a Wikipédia em espanhol (Primera División Amateur, Ediciones disputadas) dá o Salus como vice e o El Tanque Sisley em 3º
 - tabela publicada x jogos — uru96:780: Villa Española tabela [8, 8, 0, 0, 26, 4] jogos [6, 6, 0, 0, 23, 4] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — uru96:780: El Tanque Sisley tabela [8, 5, 2, 1, 14, 6] jogos [7, 4, 2, 1, 9, 6] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — uru96:780: Oriental de La Paz tabela [8, 5, 1, 2, 16, 5] jogos [6, 4, 1, 1, 11, 3] — faltam 2 jogo(s) do clube na página
@@ -477,8 +478,6 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 - tabela publicada x jogos — uru98:1083: Parque del Plata tabela [7, 3, 1, 3, 11, 15] jogos [6, 2, 1, 3, 8, 14] — a diferença vem de Alto Perú x Parque del Plata (1998-08-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — uru98:1083: Alto Perú tabela [7, 0, 2, 5, 8, 25] jogos [6, 0, 2, 4, 7, 22] — a diferença vem de Alto Perú x Parque del Plata (1998-08-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — uru98:1083: Huracán de Paso de la Arena tabela [7, 0, 1, 6, 5, 13] jogos [7, 1, 1, 5, 8, 13] — a diferença vem de Villa Teresa x Huracán de Paso de la Arena (1998-08-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — uru98:1198: Cerrito tabela [6, 3, 2, 1, 9, 7] jogos [8, 5, 2, 1, 16, 9] — sobram 2 jogo(s) do clube na página
-- tabela publicada x jogos — uru98:1198: Villa Teresa tabela [6, 3, 1, 2, 10, 5] jogos [8, 3, 1, 4, 12, 12] — sobram 2 jogo(s) do clube na página
 - decidido fora de campo — Alto Perú Parque del Plata (1998-08-09): *
 - decidido fora de campo — Villa Teresa 1-0 Huracán de Paso de la Arena (1998-08-09): *]  originally 1-1, awarded 1-3 to Parque del Plata due to Atlo Perú fielding an
 - decidido fora de campo — Cerrito Parque del Plata (1998-09-27): awarded 2-0 to Cerrito since Parque
@@ -486,20 +485,10 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 1999
 
-- tabela publicada x jogos — uru3-99:16: Uruguay Montevideo tabela [10, 6, 4, 0, 20, 7] jogos [8, 5, 3, 0, 19, 7] — faltam 2 jogo(s) do clube na página
-- tabela publicada x jogos — uru3-99:16: Oriental de La Paz tabela [10, 6, 3, 1, 15, 3] jogos [9, 6, 3, 0, 15, 2] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru3-99:16: Huracán de Paso de la Arena tabela [10, 5, 2, 3, 17, 14] jogos [9, 5, 1, 3, 17, 14] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru3-99:219: Villa Teresa tabela [6, 5, 1, 0, 14, 1] jogos [6, 4, 2, 0, 9, 0] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — uru3-99:219: Huracán de Paso de la Arena tabela [6, 2, 2, 2, 5, 10] jogos [5, 2, 2, 1, 5, 6] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru3-99:219: Oriental de La Paz tabela [6, 1, 2, 3, 7, 7] jogos [5, 1, 1, 3, 6, 6] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru3-99:219: Uruguay Montevideo tabela [6, 1, 1, 4, 7, 15] jogos [4, 0, 1, 3, 1, 9] — faltam 2 jogo(s) do clube na página
-- linha de nota que repete o jogo Huracán de Paso de la Arena x Uruguay Montevideo (uru3-99:82): fica de fora
-- linha de nota que repete o jogo Oriental de La Paz x Uruguay Montevideo (uru3-99:184): fica de fora
-- linha de nota que repete o jogo Villa Teresa x Uruguay Montevideo (uru3-99:225): fica de fora
-- linha de nota que repete o jogo Huracán de Paso de la Arena x Uruguay Montevideo (uru3-99:240): fica de fora
-- linha de nota que repete o jogo Oriental de La Paz x Uruguay Montevideo (uru3-99:253): fica de fora
-- linha de nota que repete o jogo Villa Teresa x Uruguay Montevideo (uru3-99:289): fica de fora
-- linha de nota que repete o jogo Villa Teresa x Uruguay Montevideo (uru3-99:294): fica de fora
+- corrigido — Uruguay Montevideo x Villa Teresa (1999-12-05): 0-0; o texto entre colchetes é a escalação, não autores (uru3-99:276)
+- corrigido — Villa Teresa x Uruguay Montevideo (1999-12-11): autores da linha 290; a linha 291 é a dos cartões vermelhos
+- corrigido — Villa Teresa x Uruguay Montevideo (1999-12-19): autor da linha 295; as linhas 296-305 são escalações
+- artilheiro fora (D-75): RSSSF Martín Cardozo 12 (contagem dos gols com autor (RSSSF)); Wikipédia em espanhol Raúl Gervasio Traverso
 - decidido fora de campo — Villa Teresa Platense de Montevideo (1999-09-26): awarded 2-0, Platense did not play due to
 - decidido fora de campo — Albion de Montevideo Platense de Montevideo (1999-10-03): awarded 2-0, Platense did not play due to
 - decidido fora de campo — Boston River Platense de Montevideo (1999-10-10): awarded 2-0, Platense did not play due to
@@ -536,12 +525,12 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 2006
 
-- tabela publicada x jogos — uru3-06:25: Huracán Buceo tabela [6, 2, 0, 4, 6, 8] jogos [0, 0, 0, 0, 0, 0] — faltam 6 jogo(s) do clube na página
-- tabela publicada x jogos — uru3-06:25: Mar de Fondo tabela [5, 1, 0, 4, 3, 9] jogos [4, 0, 0, 4, 2, 9] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru3-06:140: Huracán Buceo tabela [5, 1, 2, 2, 7, 10] jogos [0, 0, 0, 0, 0, 0] — faltam 5 jogo(s) do clube na página
+- tabela publicada x jogos — uru3-06:25: Huracán de Paso de la Arena tabela [6, 2, 0, 4, 6, 8] jogos [5, 2, 0, 3, 6, 7] — a diferença vem de Mar de Fondo x Huracán de Paso de la Arena (2006-10-25), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — uru3-06:25: Mar de Fondo tabela [5, 1, 0, 4, 3, 9] jogos [4, 0, 0, 4, 2, 9] — a diferença vem de Mar de Fondo x Huracán de Paso de la Arena (2006-10-25), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- corrigido — Huracán de Paso de la Arena x Boston River (2006-10-11): abandonado aos 50' com 0-2; o resultado ficou (uru3-06:68): um jogo só (URU3-019)
+- corrigido — Huracán de Paso de la Arena x Boston River (2006-11-01): a mesma partida da linha 65 (o 'result stood' de 01/11): sai (URU3-019)
 - não jogado — Huracán de Paso de la Arena Villa Española (2006-09-24)
 - não jogado — Huracán Buceo Villa Española (2006-10-08)
-- abandonado/suspenso, sem valer — Huracán de Paso de la Arena Boston River (2006-10-11): abandoned at 0-2 in 50'
 - abandonado/suspenso, sem valer — Mar de Fondo Huracán de Paso de la Arena (2006-10-25): abandoned at 1-0 in 55' due
 - não jogado — Boston River Mar de Fondo (2006-11-01): not played due to irrelevance
 - decidido fora de campo — Parque del Plata Oriental de La Paz (2006-11-01): awarded 0-2, Parque del
@@ -549,10 +538,8 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 - não jogado — Alto Perú Huracán de Paso de la Arena (2006-12-13): not played due to irrelevance
 - não jogado — Oriental de La Paz Parque del Plata (2006-12-13): not played due to irrelevance
 
-### 2007/08
+### 2007
 
-- tabela publicada x jogos — uru3-08:27: Huracán Buceo tabela [6, 2, 1, 3, 7, 9] jogos [0, 0, 0, 0, 0, 0] — faltam 6 jogo(s) do clube na página
-- tabela publicada x jogos — uru3-08:120: Huracán Buceo tabela [6, 2, 2, 2, 10, 10] jogos [0, 0, 0, 0, 0, 0] — faltam 6 jogo(s) do clube na página
 - decidido fora de campo — Albion de Montevideo Mar de Fondo (2007-10-21): awarded 2-0, Mar de Fondo dns
 
 ### 2008/09
@@ -601,6 +588,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 - tabela publicada x jogos — uru2011:1288: Albion de Montevideo tabela [12, 1, 1, 10, 6, 37] jogos [11, 1, 1, 9, 6, 35] — faltam 1 jogo(s) do clube na página
 - punição: Oriental de La Paz -12 (RSSSF uru2011, linha 1288): os pontos da página são -1 (o sinal de menos se perdeu na leitura)
 - punição: Oriental de La Paz -12 (RSSSF uru2011, linha 1541): os pontos da página são -1 (o sinal de menos se perdeu na leitura)
+- artilheiro fora (D-75): RSSSF Diego Vitabar 21 (contagem dos gols com autor (RSSSF)); Wikipédia em espanhol Jorge Luis Rivero
 - decidido fora de campo — Parque del Plata Mar de Fondo (2010-12-19): awarded 2-0, match not played
 
 ### 2011/12
@@ -609,7 +597,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 2012/13
 
-- sem ocorrências
+- a RSSSF (uru2013) só traz a Liguilla Final, com 4 clubes (Canadian, Basáñez, Oriental e Uruguay Montevideo); a Wikipédia em espanhol diz que o Canadian ganhou a semifinal do Uruguay Montevideo nos pênaltis e dá o Uruguay Montevideo como vice; fica o vice da Liguilla da RSSSF (Basáñez)
 
 ### 2013/14
 
@@ -628,6 +616,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 2015/16
 
+- artilheiro fora (D-75): RSSSF Sebastián Donnángelo 12 (contagem dos gols com autor (RSSSF)); Wikipédia em espanhol William Perera, Sebastián Donnángelo
 - W.O./pontos para o visitante — Alto Perú 2-2 Potencia (2015-11-07): awarded 2-2 win to Potencia due to ineligibly
 - decidido fora de campo — Cerrito Mar de Fondo (2015-12-20): awarded 3-0, Mar de Fondo dns
 
@@ -644,10 +633,11 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 2019
 
-- sem ocorrências
+- artilheiro fora (D-75): RSSSF Rodrigo Hernández Abeijón 12 (contagem dos gols com autor (RSSSF)); Wikipédia em espanhol Edwin Salazar
 
 ### 2020
 
+- Platense: a página diz "3 points deducted" (uru2020, linha 1669), mas a tabela do Grupo A dá 2 pontos com 0 vitórias e 2 empates (0 x 3 + 2): a punição não aparece nos números, e fica de fora (URU3-011; a regra comum só aceita a punição que fecha com a tabela).
 - W.O./pontos para o mandante — Oriental de La Paz 0-1 Platense de Montevideo (2020-09-05): awarded 0-1 win to Oriental; goals stood
 - W.O./pontos para o visitante — Los Halcones 2-2 Salus (2020-09-06): awarded 2-2 win to Salus; goals stood
 - W.O./pontos para o mandante — Alto Perú 2-3 Mar de Fondo (2020-10-21): awarded 2-3 win to Alto Perú; goals stood
@@ -658,9 +648,11 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 - Segunda Fase em turno único com os pontos e os gols trazidos da Primera Fase (os do Grupo A multiplicados por 10/9): as tabelas dela somam as duas fases e ficam fora da conferência.
 - tabela uru2021:1696 fora da conferência: tabela de início da Segunda Fase (pontos e gols trazidos da Primera Fase, sem jogos)
 - tabela uru2021:1785 fora da conferência: tabela final da Segunda Fase com os pontos e os gols trazidos da Primera Fase (ajustados)
+- artilheiro fora (D-75): RSSSF Martín Mederos Guadalupe 7 (contagem dos gols com autor (RSSSF)); Wikipédia em espanhol Guillermo Méndez, Martín Mederos, Gustavo Bortoli
 
 ### 2022
 
+- artilheiro fora (D-75): RSSSF Ernesto Ocampo Ornizún 8, Álex Perdomo Nebú 8 (contagem dos gols com autor (RSSSF)); Wikipédia em espanhol Douglas Jardel
 - W.O./pontos para o visitante — Artigas de Montevideo 0-0 Canadian (2022-07-28): win awarded to Canadian; goal records unchanged
 - W.O./pontos para o mandante — Huracán Buceo 2-3 Artigas de Montevideo (2022-07-31): win awarded to Huracán Buceo; goal records unchanged
 - W.O./pontos para o visitante — Canadian 1-1 Mar de Fondo (2022-10-02): win awarded to Mar de Fondo; goal records unchanged
@@ -671,25 +663,11 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 2024
 
-- tabela publicada x jogos — uru2024:1851: Villa Española tabela [10, 6, 3, 1, 20, 7] jogos [12, 6, 5, 1, 22, 9] — sobram 2 jogo(s) do clube na página
-- tabela publicada x jogos — uru2024:1861: Frontera Rivera tabela [10, 6, 2, 2, 22, 4] jogos [11, 6, 2, 3, 22, 5] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru2024:1871: Villa Teresa tabela [10, 5, 5, 0, 13, 3] jogos [11, 5, 6, 0, 13, 3] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru2024:2433: Central Español tabela [15, 9, 5, 1, 24, 13] jogos [16, 10, 5, 1, 26, 14] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru2024:2433: Bella Vista tabela [15, 9, 4, 2, 21, 10] jogos [16, 9, 4, 3, 22, 12] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru2024:2433: Deportivo Colonia tabela [15, 7, 5, 3, 20, 8] jogos [17, 8, 6, 3, 23, 10] — sobram 2 jogo(s) do clube na página
-- tabela publicada x jogos — uru2024:2433: Frontera Rivera tabela [15, 7, 3, 5, 26, 10] jogos [16, 7, 3, 6, 26, 11] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru2024:2433: Villa Española tabela [15, 6, 6, 3, 22, 11] jogos [17, 6, 8, 3, 24, 13] — sobram 2 jogo(s) do clube na página
-- tabela publicada x jogos — uru2024:2433: Villa Teresa tabela [15, 6, 6, 3, 21, 16] jogos [16, 6, 7, 3, 21, 16] — sobram 1 jogo(s) do clube na página
 - W.O./pontos para o mandante — Alto Perú 0-2 Deportivo Italiano de Montevideo (2024-06-23): awarded win to Alto Perú (goal records unchanged)
 - W.O./pontos para o mandante — Central Español 1-2 Artigas de Montevideo (2024-11-10): awarded win to Central Español (goal records unchanged)
 
 ### 2025
 
-- tabela publicada x jogos — uru2025:2506: Paysandú FC tabela [14, 11, 3, 0, 24, 6] jogos [17, 13, 4, 0, 32, 7] — sobram 3 jogo(s) do clube na página
-- tabela publicada x jogos — uru2025:2506: Huracán de Paso de la Arena tabela [14, 10, 1, 3, 24, 9] jogos [15, 10, 1, 4, 24, 14] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru2025:2506: Bella Vista tabela [14, 10, 0, 4, 45, 11] jogos [15, 10, 0, 5, 45, 13] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — uru2025:2506: Durazno FC tabela [14, 9, 0, 5, 34, 15] jogos [16, 10, 1, 5, 36, 16] — sobram 2 jogo(s) do clube na página
-- tabela publicada x jogos — uru2025:2506: Deportivo Italiano de Montevideo tabela [14, 7, 5, 2, 27, 8] jogos [15, 7, 5, 3, 27, 9] — sobram 1 jogo(s) do clube na página
 - W.O./pontos para o mandante — Sud América 0-0 Alto Perú (2025-06-08): awarded 0-0 win to Sud América; originally 0-0,
 - decidido fora de campo — Deportivo Colonia Alto Perú (2025-07-27): awarded 3-0; Alto Perú showed with 2 players
 

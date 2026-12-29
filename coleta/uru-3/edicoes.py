@@ -76,9 +76,26 @@ _EXTRA = {1913: "Independencia", 1914: "Charley", 1915: "Worcester", 1916: "Live
           1926: "Tiro Federal", 1927: "Tiro Federal", 1928: "Oriental", 1930: "Maroñas", 1931: "Deportivo Juventud",
           1932: "Última Hora", 1933: "La Luz", 1934: "Artigas", 1935: "Bolton Wanderers", 1936: "Uruguay Montevideo",
           1937: "Miramar", 1938: "Artigas", 1939: "San Carlos", 1940: "Rosarino Central", 1941: "Olivol"}
+# D-146 A (decisão do Guilherme de 16/12/2026, valendo como o ok da regra de 25/12, dado em 26/12; URU3-020): 1913 Defensor
+# (Wikipédia es, Tercera categoría: "Primera edición de la Tercera Extra", citando elarea, 2022), com a nota da RSSSF
+_EXTRA[1913] = "Defensor"
+# D-145 A (decisão do Guilherme de 16/12/2026, ok em 26/12; URU3-021): de 1932 a 1935 o 3º nível é a Divisional Intermedia da
+# Liga Uruguaya de Football Amateur (a uru-2 já usa a Primera División da Liga Amateur como 2º nível); a División Extra da AUF
+# desses anos (Última Hora, La Luz, Artigas, Bolton Wanderers, uruexchamp.html) fica fora (4º nível de fato)
+_LUFA = {1932: "Wilson", 1933: "Montevideo Olimpia", 1934: "Maroñas", 1935: "Miramar"}
+_EXTRA.update(_LUFA)
+_OBS_EXTRA = {
+    1913: "só o campeão (Wikipédia es, Tercera categoría de fútbol en Uruguay; decisão D-146 A do Guilherme): a RSSSF "
+          "(uruexchamp.html) dá o Independencia, que é também o campeão da 2ª divisão (uru-2) de 1913",
+    **{_a: "só o campeão (Wikipédia es, Tercera categoría de fútbol en Uruguay: \"Divisional Intermedia (Liga Amateur)\", "
+           "segunda categoría de la estructura amateur; decisão D-145 A do Guilherme): a División Extra da AUF deste ano "
+           f"(campeão {_x} pela RSSSF, uruexchamp.html) fica fora"
+       for _a, _x in {1932: "Última Hora", 1933: "La Luz", 1934: "Artigas", 1935: "Bolton Wanderers"}.items()},
+}
 for _a, _c in _EXTRA.items():
-    EDICOES.append(_e(str(_a), _a, _a, [], f"División Extra {_a}", campeao_rsssf=_c, so_campeao=True,
-                      obs=_SO + (" (uruexchamp.html; 1925 e 1929 sem torneio)" if _a in (1924, 1926, 1928, 1930) else "")))
+    EDICOES.append(_e(str(_a), _a, _a, [], f"Divisional Intermedia (Liga Amateur) {_a}" if _a in _LUFA else f"División Extra {_a}",
+                      campeao_rsssf=_c, so_campeao=True,
+                      obs=_OBS_EXTRA.get(_a) or (_SO + (" (uruexchamp.html; 1925 e 1929 sem torneio)" if _a in (1924, 1926, 1928, 1930) else ""))))
 # Divisional Intermedia, 1942-1971 (uru3champ.html)
 _INTER = {1942: "C:A: Fénix", 1943: "Danubio F.C.", 1944: "Olivol F.C.", 1945: "Bahía F.C.", 1946: "Club Canillitas del Uruguay",
           1947: "C.A. Artigas", 1948: "", 1949: "C:A: Fénix", 1950: "Uruguay Montevideo F.C.", 1951: "C.S. Cerrito",
@@ -121,8 +138,9 @@ _NOMES = [(1972, "Segunda División Amateur"), (1994, "Primera C"), (1996, "Divi
           (1997, "Liga Metropolitana Amateur"), (2009, "Segunda Divisional B Amateur"), (2010, "Segunda Divisional Amateur"),
           (2012, "Segunda División B Amateur"), (2021, "Primera Divisional Amateur"), (2022, "Tercera Divisional")]
 for _a, _c in _AMAT.items():
-    if _a == 2007:
-        _t, _ini, _fim = "2007/08", 2007, 2008
+    if _a == 2007:   # URU3-017 (parte 3b, 25/12/2026): o campeonato de 2007 (Apertura e Clausura de 2007; jogos de agosto a
+        # dezembro de 2007; uru3-08: "championship 2007"; Wikipédia es: 2007); antes era a edição "2007/08"
+        _t, _ini, _fim = "2007", 2007, 2007
     elif 2009 <= _a <= 2016:
         _t, _ini, _fim = f"{_a - 1}/{_a % 100:02d}", _a - 1, _a
     else:
@@ -133,7 +151,20 @@ for _a, _c in _AMAT.items():
     EDICOES.append(_e(_t, _ini, _fim, _tr, f"{_nome} {_t}", campeao_rsssf=_c, tabelas=_tab, so_tabelas=bool(_tab),
                       so_campeao=not _tr and not _tab,
                       obs="" if _tr else "só as tabelas (página anual da uru-1)" if _tab else _SO))
-# 2026: Torneo Inicial (séries e mata-mata) e Torneo Final (turno único) na mesma temporada
-EDICOES[-1].fases = [(r"^Torneo Inicial Semifinals", "Semifinal"), (r"^Torneo Inicial Final", "Final"),
+# 2026: Torneo Inicial (séries e mata-mata) e Torneo Final (turno único) na mesma temporada. O mata-mata do Torneo Inicial
+# só decide o vencedor do torneio (vaga no Segundo Ascenso): fica com o prefixo do torneio e nível 0 no importar (parte 3b,
+# 25/12/2026; antes "Semifinal" e "Final", que a regra do 3º acesso deixava no nível 0)
+EDICOES[-1].fases = [(r"^Torneo Inicial Semifinals", "Torneo Inicial: Semifinal"), (r"^Torneo Inicial Final", "Torneo Inicial: Final"),
                      (r"^Torneo Final$", "Fase final")]
 assert EDICOES[-1].temporada == "2026"
+_POR_T = {e.temporada: e for e in EDICOES}
+# URU3-006 (parte 3b): o playoff de março de 1999 (Villa Teresa x El Tanque Sisley, a vaga que sobrou na 2ª divisão de 1999)
+# vem numa frase, sem título; é a promoção contra a 2ª divisão (fora da campanha e da classificação; antes caía na liguilla)
+_POR_T["1998"].fases = [(r"^in 1999, therefore an additional playoff", "Desempate da promoção (contra a 2ª divisão)")]
+# URU3-016 (parte 3b): o vice fica o da fonte base (RSSSF), com a divergência da Wikipédia em espanhol na observação
+_POR_T["1996"].obs = ("vice El Tanque Sisley pela RSSSF (a 2ª fase da página tem só 2 rodadas; El Tanque Sisley e Salus com 4 "
+                      "pontos); a Wikipédia em espanhol (Primera División Amateur, Ediciones disputadas) dá o Salus como vice "
+                      "e o El Tanque Sisley em 3º")
+_POR_T["2012/13"].obs = ("a RSSSF (uru2013) só traz a Liguilla Final, com 4 clubes (Canadian, Basáñez, Oriental e Uruguay "
+                         "Montevideo); a Wikipédia em espanhol diz que o Canadian ganhou a semifinal do Uruguay Montevideo nos "
+                         "pênaltis e dá o Uruguay Montevideo como vice; fica o vice da Liguilla da RSSSF (Basáñez)")

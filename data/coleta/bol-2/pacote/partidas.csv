@@ -121,7 +121,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0037,2000,Semifinal,,,2000-12-02,,Guaraní de Sucre,Aurora,1,0,,,,,,,RSSSF,rsssf:bol00:963,,
 2000-0038,2000,Semifinal,,,2000-12-02,,Deportivo Cooper,Iberoamericana,2,0,3,4,,,,,RSSSF,rsssf:bol00:964,,3-4 pen
 2000-0039,2000,Final,,,2000-12-10,,Aurora,Iberoamericana,3,1,,,,,,,RSSSF,rsssf:bol00:969,,
-2000-0040,2000,Final,,,2000-12-17,,Iberoamericana,Aurora,2,0,4,2,,,,,RSSSF,rsssf:bol00:972,,4-2 pen
+2000-0040,2000,Final,,,2000-12-17,,Iberoamericana,Aurora,2,0,4,2,,,,,RSSSF,rsssf:bol00:972,,"4-2 pen; pênaltis 4-2 pela RSSSF (bol00 e bolcuphist); a Wikipédia em espanhol dá 6-5 (sem 3ª fonte, fica a RSSSF)"
 2000-0041,2000,Desempate da promoção (contra a 1ª divisão),,,2000-12-19,,Aurora,Real Santa Cruz,1,0,,,,,,,RSSSF,rsssf:bol00:979,,
 2000-0042,2000,Desempate da promoção (contra a 1ª divisão),,,2000-12-23,,Real Santa Cruz,Aurora,4,0,,,,,,,RSSSF,rsssf:bol00:983,,
 2001-0001,2001,Primeira fase,,,,,Universidad Cruceña,Veracruz de Cobija,4,0,,,,,,,RSSSF,rsssf:bol01:899,,
@@ -360,42 +360,42 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0059,2005,Final,,,2005-11-12,,Universitario de Sucre,Guabirá,6,1,,,,,,,RSSSF,rsssf:bol05:1175,,
 2005-0060,2005,Desempate da promoção (contra a 1ª divisão),,,2005-11-21,,Destroyers,Guabirá,1,0,,,,,,,RSSSF,rsssf:bol05:1185,,
 2005-0061,2005,Desempate da promoção (contra a 1ª divisão),,,2005-11-27,,Guabirá,Destroyers,1,5,,,,,,,RSSSF,rsssf:bol05:1189,,
-2006-0001,2006,Primeira fase,A2,1,2006-08-26,,Chaco Petrolero,Esparta,2,2,,,,,,,RSSSF,rsssf:bol06:910,,
-2006-0002,2006,Primeira fase,A1,1,2006-08-26,,Mariscal Braun,Cala Cala,2,0,,,,,,,RSSSF,rsssf:bol06:912,,
-2006-0003,2006,Primeira fase,,1,2006-08-27,,Deportivo Cristal,Oruro Royal,0,1,,,,,,,RSSSF,rsssf:bol06:915,,
-2006-0004,2006,Primeira fase,,2,2006-09-02,,Esparta,Cala Cala,4,2,,,,,,,RSSSF,rsssf:bol06:920,,
-2006-0005,2006,Primeira fase,A1,2,2006-09-03,,Mariscal Braun,Deportivo Cristal,1,0,,,,,,,RSSSF,rsssf:bol06:924,,
-2006-0006,2006,Primeira fase,A2,2,2006-09-03,,Chaco Petrolero,Oruro Royal,2,2,,,,,,,RSSSF,rsssf:bol06:926,,
-2006-0007,2006,Primeira fase,A2,3,2006-09-09,,Oruro Royal,Esparta,3,3,,,,,,,RSSSF,rsssf:bol06:930,,
-2006-0008,2006,Primeira fase,A1,3,2006-09-09,,Deportivo Cristal,Cala Cala,0,2,,,,,,,RSSSF,rsssf:bol06:933,,
-2006-0009,2006,Primeira fase,,3,2006-09-09,,Mariscal Braun,Chaco Petrolero,2,2,,,,,,,RSSSF,rsssf:bol06:935,,
-2006-0010,2006,Primeira fase,A1,4,2006-09-16,,Cala Cala,Mariscal Braun,1,1,,,,,,,RSSSF,rsssf:bol06:939,,
-2006-0011,2006,Primeira fase,A2,4,2006-09-16,,Esparta,Chaco Petrolero,0,0,,,,,,,RSSSF,rsssf:bol06:941,,
-2006-0012,2006,Primeira fase,,4,2006-09-16,,Oruro Royal,Deportivo Cristal,1,1,,,,,,,RSSSF,rsssf:bol06:942,,
-2006-0013,2006,Primeira fase,A1,5,2006-09-23,,Deportivo Cristal,Mariscal Braun,0,4,,,,,,,RSSSF,rsssf:bol06:946,,
-2006-0014,2006,Primeira fase,A2,5,2006-09-23,,Oruro Royal,Chaco Petrolero,0,1,,,,,,,RSSSF,rsssf:bol06:948,,
-2006-0015,2006,Primeira fase,,5,2006-09-23,,Cala Cala,Esparta,0,3,,,,,,,RSSSF,rsssf:bol06:950,,
-2006-0016,2006,Primeira fase,A2,6,2006-09-30,,Esparta,Oruro Royal,1,1,,,,,,,RSSSF,rsssf:bol06:954,,
-2006-0017,2006,Primeira fase,A1,6,2006-09-30,,Cala Cala,Deportivo Cristal,1,3,,,,,,,RSSSF,rsssf:bol06:956,,
-2006-0018,2006,Primeira fase,,6,2006-09-30,,Chaco Petrolero,Mariscal Braun,1,2,,,,,,,RSSSF,rsssf:bol06:959,,
-2006-0019,2006,Primeira fase,B2,1,2006-08-26,,Universitario de Tarija,Municipal de Potosí,5,1,,,,,,,RSSSF,rsssf:bol06:979,,
-2006-0020,2006,Primeira fase,B1,1,2006-08-26,,Ciclón,Nacional Potosí,2,0,,,,,,,RSSSF,rsssf:bol06:982,,
-2006-0021,2006,Primeira fase,,1,2006-08-26,,Fancesa,Deportivo Alemán de Chuquisaca,2,1,,,,,,,RSSSF,rsssf:bol06:984,,
-2006-0022,2006,Primeira fase,B1,2,2006-09-02,,Nacional Potosí,Deportivo Alemán de Chuquisaca,3,0,,,,,,,RSSSF,rsssf:bol06:988,,
-2006-0023,2006,Primeira fase,B2,2,2006-09-02,,Municipal de Potosí,Fancesa,0,3,,,,,,,RSSSF,rsssf:bol06:990,,
-2006-0024,2006,Primeira fase,,2,2006-09-02,,Ciclón,Universitario de Tarija,0,1,,,,,,,RSSSF,rsssf:bol06:992,,
-2006-0025,2006,Primeira fase,B1,3,2006-09-09,,Deportivo Alemán de Chuquisaca,Ciclón,1,4,,,,,,,RSSSF,rsssf:bol06:997,,
-2006-0026,2006,Primeira fase,B2,3,2006-09-09,,Fancesa,Universitario de Tarija,2,1,,,,,,,RSSSF,rsssf:bol06:999,,
-2006-0027,2006,Primeira fase,,3,2006-09-10,,Nacional Potosí,Municipal de Potosí,6,0,,,,,,,RSSSF,rsssf:bol06:1002,,
-2006-0028,2006,Primeira fase,B2,4,2006-09-16,,Municipal de Potosí,Universitario de Tarija,0,4,,,,,,,RSSSF,rsssf:bol06:1007,,
-2006-0029,2006,Primeira fase,,4,2006-09-16,,Deportivo Alemán de Chuquisaca,Fancesa,0,2,,,,,,,RSSSF,rsssf:bol06:1009,,
-2006-0030,2006,Primeira fase,B1,4,2006-09-17,,Nacional Potosí,Ciclón,1,3,,,,,,,RSSSF,rsssf:bol06:1012,,
-2006-0031,2006,Primeira fase,,5,2006-09-23,,Universitario de Tarija,Ciclón,2,4,,,,,,,RSSSF,rsssf:bol06:1017,,
-2006-0032,2006,Primeira fase,B2,5,2006-09-24,,Fancesa,Municipal de Potosí,4,0,,,,,,,RSSSF,rsssf:bol06:1021,,
-2006-0033,2006,Primeira fase,B1,5,2006-09-24,,Deportivo Alemán de Chuquisaca,Nacional Potosí,3,6,,,,,,,RSSSF,rsssf:bol06:1023,,
-2006-0034,2006,Primeira fase,B1,6,2006-09-30,,Ciclón,Deportivo Alemán de Chuquisaca,5,0,,,,,,,RSSSF,rsssf:bol06:1029,,
-2006-0035,2006,Primeira fase,B2,6,2006-09-30,,Universitario de Tarija,Fancesa,1,2,,,,,,,RSSSF,rsssf:bol06:1031,,
-2006-0036,2006,Primeira fase,,6,2006-09-30,,Municipal de Potosí,Nacional Potosí,0,5,,,,,,,RSSSF,rsssf:bol06:1033,,
+2006-0001,2006,Primeira fase,A,1,2006-08-26,,Chaco Petrolero,Esparta,2,2,,,,,,,RSSSF,rsssf:bol06:910,,
+2006-0002,2006,Primeira fase,A,1,2006-08-26,,Mariscal Braun,Cala Cala,2,0,,,,,,,RSSSF,rsssf:bol06:912,,
+2006-0003,2006,Primeira fase,A,1,2006-08-27,,Deportivo Cristal,Oruro Royal,0,1,,,,,,,RSSSF,rsssf:bol06:915,,
+2006-0004,2006,Primeira fase,A,2,2006-09-02,,Esparta,Cala Cala,4,2,,,,,,,RSSSF,rsssf:bol06:920,,
+2006-0005,2006,Primeira fase,A,2,2006-09-03,,Mariscal Braun,Deportivo Cristal,1,0,,,,,,,RSSSF,rsssf:bol06:924,,
+2006-0006,2006,Primeira fase,A,2,2006-09-03,,Chaco Petrolero,Oruro Royal,2,2,,,,,,,RSSSF,rsssf:bol06:926,,
+2006-0007,2006,Primeira fase,A,3,2006-09-09,,Oruro Royal,Esparta,3,3,,,,,,,RSSSF,rsssf:bol06:930,,
+2006-0008,2006,Primeira fase,A,3,2006-09-09,,Deportivo Cristal,Cala Cala,0,2,,,,,,,RSSSF,rsssf:bol06:933,,
+2006-0009,2006,Primeira fase,A,3,2006-09-09,,Mariscal Braun,Chaco Petrolero,2,2,,,,,,,RSSSF,rsssf:bol06:935,,
+2006-0010,2006,Primeira fase,A,4,2006-09-16,,Cala Cala,Mariscal Braun,1,1,,,,,,,RSSSF,rsssf:bol06:939,,
+2006-0011,2006,Primeira fase,A,4,2006-09-16,,Esparta,Chaco Petrolero,0,0,,,,,,,RSSSF,rsssf:bol06:941,,
+2006-0012,2006,Primeira fase,A,4,2006-09-16,,Oruro Royal,Deportivo Cristal,1,1,,,,,,,RSSSF,rsssf:bol06:942,,
+2006-0013,2006,Primeira fase,A,5,2006-09-23,,Deportivo Cristal,Mariscal Braun,0,4,,,,,,,RSSSF,rsssf:bol06:946,,
+2006-0014,2006,Primeira fase,A,5,2006-09-23,,Oruro Royal,Chaco Petrolero,0,1,,,,,,,RSSSF,rsssf:bol06:948,,
+2006-0015,2006,Primeira fase,A,5,2006-09-23,,Cala Cala,Esparta,0,3,,,,,,,RSSSF,rsssf:bol06:950,,
+2006-0016,2006,Primeira fase,A,6,2006-09-30,,Esparta,Oruro Royal,1,1,,,,,,,RSSSF,rsssf:bol06:954,,
+2006-0017,2006,Primeira fase,A,6,2006-09-30,,Cala Cala,Deportivo Cristal,1,3,,,,,,,RSSSF,rsssf:bol06:956,,
+2006-0018,2006,Primeira fase,A,6,2006-09-30,,Chaco Petrolero,Mariscal Braun,1,2,,,,,,,RSSSF,rsssf:bol06:959,,
+2006-0019,2006,Primeira fase,B,1,2006-08-26,,Universitario de Tarija,Municipal de Potosí,5,1,,,,,,,RSSSF,rsssf:bol06:979,,
+2006-0020,2006,Primeira fase,B,1,2006-08-26,,Ciclón,Nacional Potosí,2,0,,,,,,,RSSSF,rsssf:bol06:982,,
+2006-0021,2006,Primeira fase,B,1,2006-08-26,,Fancesa,Deportivo Alemán de Chuquisaca,2,1,,,,,,,RSSSF,rsssf:bol06:984,,
+2006-0022,2006,Primeira fase,B,2,2006-09-02,,Nacional Potosí,Deportivo Alemán de Chuquisaca,3,0,,,,,,,RSSSF,rsssf:bol06:988,,
+2006-0023,2006,Primeira fase,B,2,2006-09-02,,Municipal de Potosí,Fancesa,0,3,,,,,,,RSSSF,rsssf:bol06:990,,
+2006-0024,2006,Primeira fase,B,2,2006-09-02,,Ciclón,Universitario de Tarija,0,1,,,,,,,RSSSF,rsssf:bol06:992,,
+2006-0025,2006,Primeira fase,B,3,2006-09-09,,Deportivo Alemán de Chuquisaca,Ciclón,1,4,,,,,,,RSSSF,rsssf:bol06:997,,
+2006-0026,2006,Primeira fase,B,3,2006-09-09,,Fancesa,Universitario de Tarija,2,1,,,,,,,RSSSF,rsssf:bol06:999,,
+2006-0027,2006,Primeira fase,B,3,2006-09-10,,Nacional Potosí,Municipal de Potosí,6,0,,,,,,,RSSSF,rsssf:bol06:1002,,
+2006-0028,2006,Primeira fase,B,4,2006-09-16,,Municipal de Potosí,Universitario de Tarija,0,4,,,,,,,RSSSF,rsssf:bol06:1007,,
+2006-0029,2006,Primeira fase,B,4,2006-09-16,,Deportivo Alemán de Chuquisaca,Fancesa,0,2,,,,,,,RSSSF,rsssf:bol06:1009,,
+2006-0030,2006,Primeira fase,B,4,2006-09-17,,Nacional Potosí,Ciclón,1,3,,,,,,,RSSSF,rsssf:bol06:1012,,
+2006-0031,2006,Primeira fase,B,5,2006-09-23,,Universitario de Tarija,Ciclón,2,4,,,,,,,RSSSF,rsssf:bol06:1017,,
+2006-0032,2006,Primeira fase,B,5,2006-09-24,,Fancesa,Municipal de Potosí,4,0,,,,,,,RSSSF,rsssf:bol06:1021,,
+2006-0033,2006,Primeira fase,B,5,2006-09-24,,Deportivo Alemán de Chuquisaca,Nacional Potosí,3,6,,,,,,,RSSSF,rsssf:bol06:1023,,
+2006-0034,2006,Primeira fase,B,6,2006-09-30,,Ciclón,Deportivo Alemán de Chuquisaca,5,0,,,,,,,RSSSF,rsssf:bol06:1029,,
+2006-0035,2006,Primeira fase,B,6,2006-09-30,,Universitario de Tarija,Fancesa,1,2,,,,,,,RSSSF,rsssf:bol06:1031,,
+2006-0036,2006,Primeira fase,B,6,2006-09-30,,Municipal de Potosí,Nacional Potosí,0,5,,,,,,,RSSSF,rsssf:bol06:1033,,
 2006-0037,2006,Primeira fase,C,1,2006-09-02,,Universidad Cruceña,Guabirá,,,,,n/p,,,,RSSSF,rsssf:bol06:1054,"Abraham Limpias, Richard Franco; Elvis Godoy, Rodrigo Carrillo] in both clubs","annulled; originally 2-2, irregularities"
 2006-0038,2006,Primeira fase,C,1,2006-09-09,,Vaca Díez,27 de Mayo de Pando,1,1,,,,,,,RSSSF,rsssf:bol06:1057,,
 2006-0039,2006,Primeira fase,C,1,2006-09-09,,Real Mamoré,PSJ La Palmera,2,1,,,,,,,RSSSF,rsssf:bol06:1059,,
@@ -432,42 +432,42 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0070,2006,Fase final,,5,2006-10-22,,Real Mamoré,Guabirá,3,1,,,,,,,RSSSF,rsssf:bol06:1180,,
 2006-0071,2006,Desempate da promoção (contra a 1ª divisão),,,2006-10-25,,Destroyers,Ciclón,1,1,,,,,,,RSSSF,rsssf:bol06:1204,,
 2006-0072,2006,Desempate da promoção (contra a 1ª divisão),,,2006-10-28,,Ciclón,Destroyers,1,2,,,,,,,RSSSF,rsssf:bol06:1208,,
-2007-0001,2007,Primeira fase,,1,2007-09-09,,Deportivo Huachacalla,Deportivo Cristal,2,0,,,,,,,RSSSF,rsssf:bol07:933,,
-2007-0002,2007,Primeira fase,A1,1,2007-09-09,,Real Cochabamba,Mariscal Braun,1,1,,,,,,,RSSSF,rsssf:bol07:934,,
-2007-0003,2007,Primeira fase,A2,1,2007-09-09,,Universitario de Cochabamba,Ferroviario de La Paz,1,1,,,,,,,RSSSF,rsssf:bol07:935,,
-2007-0004,2007,Primeira fase,A2,2,2007-09-14,,Ferroviario de La Paz,Deportivo Huachacalla,4,3,,,,,,,RSSSF,rsssf:bol07:939,,
-2007-0005,2007,Primeira fase,A1,2,2007-09-14,,Mariscal Braun,Deportivo Cristal,1,1,,,,,,,RSSSF,rsssf:bol07:940,,
-2007-0006,2007,Primeira fase,,2,2007-09-15,,Universitario de Cochabamba,Real Cochabamba,3,0,,,,,,,RSSSF,rsssf:bol07:942,,
-2007-0007,2007,Primeira fase,A1,3,2007-09-22,,Deportivo Cristal,Real Cochabamba,2,0,,,,,,,RSSSF,rsssf:bol07:945,,
-2007-0008,2007,Primeira fase,A2,3,2007-09-22,,Deportivo Huachacalla,Universitario de Cochabamba,1,4,,,,,,,RSSSF,rsssf:bol07:946,,
-2007-0009,2007,Primeira fase,,3,2007-09-22,,Mariscal Braun,Ferroviario de La Paz,1,0,,,,,,,RSSSF,rsssf:bol07:947,,
-2007-0010,2007,Primeira fase,A2,4,2007-09-28,,Ferroviario de La Paz,Universitario de Cochabamba,3,4,,,,,,,RSSSF,rsssf:bol07:951,,
-2007-0011,2007,Primeira fase,A1,4,2007-09-28,,Mariscal Braun,Real Cochabamba,3,2,,,,,,,RSSSF,rsssf:bol07:952,ep 30,
-2007-0012,2007,Primeira fase,,4,2007-09-28,,Deportivo Cristal,Deportivo Huachacalla,3,0,,,,,,,RSSSF,rsssf:bol07:954,,
-2007-0013,2007,Primeira fase,A1,5,2007-10-06,,Deportivo Cristal,Mariscal Braun,0,3,,,,,,,RSSSF,rsssf:bol07:958,,
-2007-0014,2007,Primeira fase,A2,5,2007-10-06,,Deportivo Huachacalla,Ferroviario de La Paz,3,2,,,,,,,RSSSF,rsssf:bol07:959,,
-2007-0015,2007,Primeira fase,,5,2007-10-07,,Real Cochabamba,Universitario de Cochabamba,0,1,,,,,,,RSSSF,rsssf:bol07:961,,
-2007-0016,2007,Primeira fase,,6,2007-10-14,,Ferroviario de La Paz,Mariscal Braun,2,1,,,,,,,RSSSF,rsssf:bol07:964,,
-2007-0017,2007,Primeira fase,A1,6,2007-10-14,,Real Cochabamba,Deportivo Cristal,3,4,,,,,,,RSSSF,rsssf:bol07:965,,
-2007-0018,2007,Primeira fase,A2,6,2007-10-14,,Universitario de Cochabamba,Deportivo Huachacalla,2,0,,,,,,,RSSSF,rsssf:bol07:966,,
-2007-0019,2007,Primeira fase,B1,1,2007-09-08,,Universitario de Potosí,Fancesa,3,3,,,,,,,RSSSF,rsssf:bol07:986,,
-2007-0020,2007,Primeira fase,B2,1,2007-09-09,,Nacional Potosí,Independiente Petrolero,2,1,,,,,,,RSSSF,rsssf:bol07:988,,
-2007-0021,2007,Primeira fase,,1,2007-09-09,,Unión Central,García Agreda,2,2,,,,,,,RSSSF,rsssf:bol07:989,,
-2007-0022,2007,Primeira fase,B1,2,2007-09-15,,Fancesa,García Agreda,1,0,,,,,,,RSSSF,rsssf:bol07:993,,
-2007-0023,2007,Primeira fase,B2,2,2007-09-15,,Independiente Petrolero,Unión Central,2,4,,,,,,,RSSSF,rsssf:bol07:994,,
-2007-0024,2007,Primeira fase,,2,2007-09-16,,Nacional Potosí,Universitario de Potosí,3,2,,,,,,,RSSSF,rsssf:bol07:996,,
-2007-0025,2007,Primeira fase,B1,3,2007-09-22,,García Agreda,Universitario de Potosí,3,0,,,,,,,RSSSF,rsssf:bol07:1000,,
-2007-0026,2007,Primeira fase,,3,2007-09-23,,Fancesa,Independiente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol07:1002,,
-2007-0027,2007,Primeira fase,B2,3,2007-09-23,,Unión Central,Nacional Potosí,1,2,,,,,,,RSSSF,rsssf:bol07:1003,,
-2007-0028,2007,Primeira fase,B1,4,2007-09-29,,Fancesa,Universitario de Potosí,5,1,,,,,,,RSSSF,rsssf:bol07:1007,,
-2007-0029,2007,Primeira fase,,4,2007-09-30,,García Agreda,Unión Central,1,3,,,,,,,RSSSF,rsssf:bol07:1009,,
-2007-0030,2007,Primeira fase,B2,4,2007-09-30,,Independiente Petrolero,Nacional Potosí,1,5,,,,,,,RSSSF,rsssf:bol07:1010,,
-2007-0031,2007,Primeira fase,B2,5,2007-10-06,,Unión Central,Independiente Petrolero,6,0,,,,,,,RSSSF,rsssf:bol07:1014,,
-2007-0032,2007,Primeira fase,B1,5,2007-10-07,,García Agreda,Fancesa,1,3,,,,,,,RSSSF,rsssf:bol07:1016,,
-2007-0033,2007,Primeira fase,,5,2007-10-07,,Universitario de Potosí,Nacional Potosí,2,3,,,,,,,RSSSF,rsssf:bol07:1017,,
-2007-0034,2007,Primeira fase,,6,2007-10-14,,Independiente Petrolero,Fancesa,2,1,,,,,,,RSSSF,rsssf:bol07:1020,,
-2007-0035,2007,Primeira fase,B2,6,2007-10-14,,Nacional Potosí,Unión Central,4,1,,,,,,,RSSSF,rsssf:bol07:1021,,
-2007-0036,2007,Primeira fase,B1,6,2007-10-14,,Universitario de Potosí,García Agreda,0,3,,,,,,,RSSSF,rsssf:bol07:1022,,
+2007-0001,2007,Primeira fase,A,1,2007-09-09,,Deportivo Huachacalla,Deportivo Cristal,2,0,,,,,,,RSSSF,rsssf:bol07:933,,
+2007-0002,2007,Primeira fase,A,1,2007-09-09,,Real Cochabamba,Mariscal Braun,1,1,,,,,,,RSSSF,rsssf:bol07:934,,
+2007-0003,2007,Primeira fase,A,1,2007-09-09,,Universitario de Cochabamba,Ferroviario de La Paz,1,1,,,,,,,RSSSF,rsssf:bol07:935,,
+2007-0004,2007,Primeira fase,A,2,2007-09-14,,Ferroviario de La Paz,Deportivo Huachacalla,4,3,,,,,,,RSSSF,rsssf:bol07:939,,
+2007-0005,2007,Primeira fase,A,2,2007-09-14,,Mariscal Braun,Deportivo Cristal,1,1,,,,,,,RSSSF,rsssf:bol07:940,,
+2007-0006,2007,Primeira fase,A,2,2007-09-15,,Universitario de Cochabamba,Real Cochabamba,3,0,,,,,,,RSSSF,rsssf:bol07:942,,
+2007-0007,2007,Primeira fase,A,3,2007-09-22,,Deportivo Cristal,Real Cochabamba,2,0,,,,,,,RSSSF,rsssf:bol07:945,,
+2007-0008,2007,Primeira fase,A,3,2007-09-22,,Deportivo Huachacalla,Universitario de Cochabamba,1,4,,,,,,,RSSSF,rsssf:bol07:946,,
+2007-0009,2007,Primeira fase,A,3,2007-09-22,,Mariscal Braun,Ferroviario de La Paz,1,0,,,,,,,RSSSF,rsssf:bol07:947,,
+2007-0010,2007,Primeira fase,A,4,2007-09-28,,Ferroviario de La Paz,Universitario de Cochabamba,3,4,,,,,,,RSSSF,rsssf:bol07:951,,
+2007-0011,2007,Primeira fase,A,4,2007-09-28,,Mariscal Braun,Real Cochabamba,3,2,,,,,,,RSSSF,rsssf:bol07:952,ep 30,
+2007-0012,2007,Primeira fase,A,4,2007-09-28,,Deportivo Cristal,Deportivo Huachacalla,3,0,,,,,,,RSSSF,rsssf:bol07:954,,
+2007-0013,2007,Primeira fase,A,5,2007-10-06,,Deportivo Cristal,Mariscal Braun,0,3,,,,,,,RSSSF,rsssf:bol07:958,,
+2007-0014,2007,Primeira fase,A,5,2007-10-06,,Deportivo Huachacalla,Ferroviario de La Paz,3,2,,,,,,,RSSSF,rsssf:bol07:959,,
+2007-0015,2007,Primeira fase,A,5,2007-10-07,,Real Cochabamba,Universitario de Cochabamba,0,1,,,,,,,RSSSF,rsssf:bol07:961,,
+2007-0016,2007,Primeira fase,A,6,2007-10-14,,Ferroviario de La Paz,Mariscal Braun,2,1,,,,,,,RSSSF,rsssf:bol07:964,,
+2007-0017,2007,Primeira fase,A,6,2007-10-14,,Real Cochabamba,Deportivo Cristal,3,4,,,,,,,RSSSF,rsssf:bol07:965,,
+2007-0018,2007,Primeira fase,A,6,2007-10-14,,Universitario de Cochabamba,Deportivo Huachacalla,2,0,,,,,,,RSSSF,rsssf:bol07:966,,
+2007-0019,2007,Primeira fase,B,1,2007-09-08,,Universitario de Potosí,Fancesa,3,3,,,,,,,RSSSF,rsssf:bol07:986,,
+2007-0020,2007,Primeira fase,B,1,2007-09-09,,Nacional Potosí,Independiente Petrolero,2,1,,,,,,,RSSSF,rsssf:bol07:988,,
+2007-0021,2007,Primeira fase,B,1,2007-09-09,,Unión Central,García Agreda,2,2,,,,,,,RSSSF,rsssf:bol07:989,,
+2007-0022,2007,Primeira fase,B,2,2007-09-15,,Fancesa,García Agreda,1,0,,,,,,,RSSSF,rsssf:bol07:993,,
+2007-0023,2007,Primeira fase,B,2,2007-09-15,,Independiente Petrolero,Unión Central,2,4,,,,,,,RSSSF,rsssf:bol07:994,,
+2007-0024,2007,Primeira fase,B,2,2007-09-16,,Nacional Potosí,Universitario de Potosí,3,2,,,,,,,RSSSF,rsssf:bol07:996,,
+2007-0025,2007,Primeira fase,B,3,2007-09-22,,García Agreda,Universitario de Potosí,3,0,,,,,,,RSSSF,rsssf:bol07:1000,,
+2007-0026,2007,Primeira fase,B,3,2007-09-23,,Fancesa,Independiente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol07:1002,,
+2007-0027,2007,Primeira fase,B,3,2007-09-23,,Unión Central,Nacional Potosí,1,2,,,,,,,RSSSF,rsssf:bol07:1003,,
+2007-0028,2007,Primeira fase,B,4,2007-09-29,,Fancesa,Universitario de Potosí,5,1,,,,,,,RSSSF,rsssf:bol07:1007,,
+2007-0029,2007,Primeira fase,B,4,2007-09-30,,García Agreda,Unión Central,1,3,,,,,,,RSSSF,rsssf:bol07:1009,,
+2007-0030,2007,Primeira fase,B,4,2007-09-30,,Independiente Petrolero,Nacional Potosí,1,5,,,,,,,RSSSF,rsssf:bol07:1010,,
+2007-0031,2007,Primeira fase,B,5,2007-10-06,,Unión Central,Independiente Petrolero,6,0,,,,,,,RSSSF,rsssf:bol07:1014,,
+2007-0032,2007,Primeira fase,B,5,2007-10-07,,García Agreda,Fancesa,1,3,,,,,,,RSSSF,rsssf:bol07:1016,,
+2007-0033,2007,Primeira fase,B,5,2007-10-07,,Universitario de Potosí,Nacional Potosí,2,3,,,,,,,RSSSF,rsssf:bol07:1017,,
+2007-0034,2007,Primeira fase,B,6,2007-10-14,,Independiente Petrolero,Fancesa,2,1,,,,,,,RSSSF,rsssf:bol07:1020,,
+2007-0035,2007,Primeira fase,B,6,2007-10-14,,Nacional Potosí,Unión Central,4,1,,,,,,,RSSSF,rsssf:bol07:1021,,
+2007-0036,2007,Primeira fase,B,6,2007-10-14,,Universitario de Potosí,García Agreda,0,3,,,,,,,RSSSF,rsssf:bol07:1022,,
 2007-0037,2007,Primeira fase,C,1,2007-09-19,,Vaca Díez,Miraflores de Cobija,0,2,,,,,,,RSSSF,rsssf:bol07:1042,,
 2007-0038,2007,Primeira fase,C,1,2007-09-21,,Universitario de Beni,Primero de Mayo de Trinidad,3,1,,,,,,,RSSSF,rsssf:bol07:1044,,
 2007-0039,2007,Primeira fase,C,1,2007-09-26,,Guabirá,Real Santa Cruz,1,0,,,,,,,RSSSF,rsssf:bol07:1046,,
@@ -561,42 +561,42 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0058,2008,Final,,,2008-12-10,,Primero de Mayo de Trinidad,Nacional Potosí,0,4,,,,,,,RSSSF,rsssf:bol08:1049,,
 2008-0059,2008,Desempate da promoção (contra a 1ª divisão),,,2008-12-14,,Real Mamoré,Primero de Mayo de Trinidad,2,1,,,,,,,RSSSF,rsssf:bol08:1060,,
 2008-0060,2008,Desempate da promoção (contra a 1ª divisão),,,2008-12-17,,Primero de Mayo de Trinidad,Real Mamoré,1,2,,,,,,,RSSSF,rsssf:bol08:1063,,
-2009-0001,2009,Primeira fase,A2,1,2009-09-19,,Universitario de Cochabamba,31 de Octubre,2,0,,,,,,,RSSSF,rsssf:bol09:964,,
-2009-0002,2009,Primeira fase,A1,1,2009-09-19,,Enrique Happ,Fraternidad Tigres,4,1,,,,,,,RSSSF,rsssf:bol09:966,,
-2009-0003,2009,Primeira fase,,1,2009-09-20,,Deportivo Cristal,Oruro Royal,0,2,,,,,,,RSSSF,rsssf:bol09:970,,
-2009-0004,2009,Primeira fase,A2,2,2009-09-26,,Oruro Royal,Universitario de Cochabamba,6,3,,,,,,,RSSSF,rsssf:bol09:974,,
-2009-0005,2009,Primeira fase,A1,2,2009-09-26,,Deportivo Cristal,Enrique Happ,3,1,,,,,,,RSSSF,rsssf:bol09:978,,
-2009-0006,2009,Primeira fase,,2,2009-09-26,,Fraternidad Tigres,31 de Octubre,2,0,,,,,,,RSSSF,rsssf:bol09:981,,
-2009-0007,2009,Primeira fase,A2,3,2009-10-03,,31 de Octubre,Oruro Royal,1,0,,,,,,,RSSSF,rsssf:bol09:985,,
-2009-0008,2009,Primeira fase,A1,3,2009-10-03,,Fraternidad Tigres,Deportivo Cristal,2,0,,,,,,,RSSSF,rsssf:bol09:987,,
-2009-0009,2009,Primeira fase,,3,2009-10-03,,Universitario de Cochabamba,Enrique Happ,0,1,,,,,,,RSSSF,rsssf:bol09:989,,
-2009-0010,2009,Primeira fase,A2,4,2009-10-10,,Universitario de Cochabamba,Oruro Royal,3,2,,,,,,,RSSSF,rsssf:bol09:994,,
-2009-0011,2009,Primeira fase,A1,4,2009-10-10,,Enrique Happ,Deportivo Cristal,2,1,,,,,,,RSSSF,rsssf:bol09:997,,
-2009-0012,2009,Primeira fase,,4,2009-10-13,,31 de Octubre,Fraternidad Tigres,0,3,,,awd,,,,RSSSF,rsssf:bol09:1000,"Enzo Viscarra 2, David Gadea 24,                31 de Octubre used ineligible Ernesto Linares 32; Alexander Balanta 7,        player","decidido fora de campo; awarded 0-3, originally 3-3;"
-2009-0013,2009,Primeira fase,A1,5,2009-10-17,,Fraternidad Tigres,Enrique Happ,2,3,,,,,,,RSSSF,rsssf:bol09:1006,,
-2009-0014,2009,Primeira fase,A2,5,2009-10-17,,31 de Octubre,Universitario de Cochabamba,1,1,,,,,,,RSSSF,rsssf:bol09:1009,,
-2009-0015,2009,Primeira fase,,5,2009-10-17,,Oruro Royal,Deportivo Cristal,5,2,,,,,,,RSSSF,rsssf:bol09:1011,,
-2009-0016,2009,Primeira fase,A2,6,2009-10-24,,Oruro Royal,31 de Octubre,1,1,,,,,,,RSSSF,rsssf:bol09:1016,,
-2009-0017,2009,Primeira fase,A1,6,2009-10-24,,Deportivo Cristal,Fraternidad Tigres,2,4,,,,,,,RSSSF,rsssf:bol09:1018,,
-2009-0018,2009,Primeira fase,,6,2009-10-24,,Enrique Happ,Universitario de Cochabamba,2,3,,,,,,,RSSSF,rsssf:bol09:1020,,
-2009-0019,2009,Primeira fase,B2,1,2009-09-19,,Real Charcas Petrolero,Stormers San Lorenzo,4,2,,,,,,,RSSSF,rsssf:bol09:1042,,
-2009-0020,2009,Primeira fase,,1,2009-09-19,,Fancesa,Independiente Petrolero,0,1,,,,,,,RSSSF,rsssf:bol09:1045,,
-2009-0021,2009,Primeira fase,B1,1,2009-09-20,,Ciclón,Universitario de Potosí,5,1,,,,,,,RSSSF,rsssf:bol09:1048,,
-2009-0022,2009,Primeira fase,B1,2,2009-09-26,,Independiente Petrolero,Ciclón,0,4,,,,,,,RSSSF,rsssf:bol09:1053,,
-2009-0023,2009,Primeira fase,B2,2,2009-09-26,,Fancesa,Real Charcas Petrolero,0,0,,,,,,,RSSSF,rsssf:bol09:1055,,
-2009-0024,2009,Primeira fase,,2,2009-09-26,,Universitario de Potosí,Stormers San Lorenzo,1,3,,,,,,,RSSSF,rsssf:bol09:1056,,
-2009-0025,2009,Primeira fase,B2,3,2009-10-03,,Stormers San Lorenzo,Fancesa,3,0,,,,,,,RSSSF,rsssf:bol09:1060,,
-2009-0026,2009,Primeira fase,B1,3,2009-10-03,,Universitario de Potosí,Independiente Petrolero,1,4,,,,,,,RSSSF,rsssf:bol09:1062,,
-2009-0027,2009,Primeira fase,,3,2009-10-03,,Ciclón,Real Charcas Petrolero,1,0,,,,,,,RSSSF,rsssf:bol09:1064,,
-2009-0028,2009,Primeira fase,B1,4,2009-10-10,,Ciclón,Independiente Petrolero,3,0,,,,,,,RSSSF,rsssf:bol09:1069,,
-2009-0029,2009,Primeira fase,,4,2009-10-10,,Stormers San Lorenzo,Universitario de Potosí,4,1,,,,,,,RSSSF,rsssf:bol09:1072,"Rolando Salces 4, 26, ?, Ulises Cespedes 63; Oscar Andrada 70",
-2009-0030,2009,Primeira fase,B2,4,2009-10-11,,Real Charcas Petrolero,Fancesa,2,1,,,,,,,RSSSF,rsssf:bol09:1075,,
-2009-0031,2009,Primeira fase,B1,5,2009-10-17,,Universitario de Potosí,Ciclón,1,0,,,,,,,RSSSF,rsssf:bol09:1080,,
-2009-0032,2009,Primeira fase,B2,5,2009-10-18,,Stormers San Lorenzo,Real Charcas Petrolero,3,1,,,,,,,RSSSF,rsssf:bol09:1083,,
-2009-0033,2009,Primeira fase,,5,2009-10-18,,Independiente Petrolero,Fancesa,1,0,,,,,,,RSSSF,rsssf:bol09:1085,,
-2009-0034,2009,Primeira fase,B2,6,2009-10-24,,Fancesa,Stormers San Lorenzo,3,1,,,,,,,RSSSF,rsssf:bol09:1089,,
-2009-0035,2009,Primeira fase,B1,6,2009-10-24,,Independiente Petrolero,Universitario de Potosí,7,1,,,,,,,RSSSF,rsssf:bol09:1092,"Juan Pablo Perez 33, 34, ?, Jesus Salazar (2), Antonio Palacios (2); Jose Castro",
-2009-0036,2009,Primeira fase,,6,2009-10-24,,Real Charcas Petrolero,Ciclón,0,2,,,,,,,RSSSF,rsssf:bol09:1095,,
+2009-0001,2009,Primeira fase,A,1,2009-09-19,,Universitario de Cochabamba,31 de Octubre,2,0,,,,,,,RSSSF,rsssf:bol09:964,,
+2009-0002,2009,Primeira fase,A,1,2009-09-19,,Enrique Happ,Fraternidad Tigres,4,1,,,,,,,RSSSF,rsssf:bol09:966,,
+2009-0003,2009,Primeira fase,A,1,2009-09-20,,Deportivo Cristal,Oruro Royal,0,2,,,,,,,RSSSF,rsssf:bol09:970,,
+2009-0004,2009,Primeira fase,A,2,2009-09-26,,Oruro Royal,Universitario de Cochabamba,6,3,,,,,,,RSSSF,rsssf:bol09:974,,
+2009-0005,2009,Primeira fase,A,2,2009-09-26,,Deportivo Cristal,Enrique Happ,3,1,,,,,,,RSSSF,rsssf:bol09:978,,
+2009-0006,2009,Primeira fase,A,2,2009-09-26,,Fraternidad Tigres,31 de Octubre,2,0,,,,,,,RSSSF,rsssf:bol09:981,,
+2009-0007,2009,Primeira fase,A,3,2009-10-03,,31 de Octubre,Oruro Royal,1,0,,,,,,,RSSSF,rsssf:bol09:985,,
+2009-0008,2009,Primeira fase,A,3,2009-10-03,,Fraternidad Tigres,Deportivo Cristal,2,0,,,,,,,RSSSF,rsssf:bol09:987,,
+2009-0009,2009,Primeira fase,A,3,2009-10-03,,Universitario de Cochabamba,Enrique Happ,0,1,,,,,,,RSSSF,rsssf:bol09:989,,
+2009-0010,2009,Primeira fase,A,4,2009-10-10,,Universitario de Cochabamba,Oruro Royal,3,2,,,,,,,RSSSF,rsssf:bol09:994,,
+2009-0011,2009,Primeira fase,A,4,2009-10-10,,Enrique Happ,Deportivo Cristal,2,1,,,,,,,RSSSF,rsssf:bol09:997,,
+2009-0012,2009,Primeira fase,A,4,2009-10-13,,31 de Octubre,Fraternidad Tigres,0,3,,,awd,,,,RSSSF,rsssf:bol09:1000,"Enzo Viscarra 2, David Gadea 24,                31 de Octubre used ineligible Ernesto Linares 32; Alexander Balanta 7,        player","decidido fora de campo; awarded 0-3, originally 3-3;"
+2009-0013,2009,Primeira fase,A,5,2009-10-17,,Fraternidad Tigres,Enrique Happ,2,3,,,,,,,RSSSF,rsssf:bol09:1006,,
+2009-0014,2009,Primeira fase,A,5,2009-10-17,,31 de Octubre,Universitario de Cochabamba,1,1,,,,,,,RSSSF,rsssf:bol09:1009,,
+2009-0015,2009,Primeira fase,A,5,2009-10-17,,Oruro Royal,Deportivo Cristal,5,2,,,,,,,RSSSF,rsssf:bol09:1011,,
+2009-0016,2009,Primeira fase,A,6,2009-10-24,,Oruro Royal,31 de Octubre,1,1,,,,,,,RSSSF,rsssf:bol09:1016,,
+2009-0017,2009,Primeira fase,A,6,2009-10-24,,Deportivo Cristal,Fraternidad Tigres,2,4,,,,,,,RSSSF,rsssf:bol09:1018,,
+2009-0018,2009,Primeira fase,A,6,2009-10-24,,Enrique Happ,Universitario de Cochabamba,2,3,,,,,,,RSSSF,rsssf:bol09:1020,,
+2009-0019,2009,Primeira fase,B,1,2009-09-19,,Real Charcas Petrolero,Stormers San Lorenzo,4,2,,,,,,,RSSSF,rsssf:bol09:1042,,
+2009-0020,2009,Primeira fase,B,1,2009-09-19,,Fancesa,Independiente Petrolero,0,1,,,,,,,RSSSF,rsssf:bol09:1045,,
+2009-0021,2009,Primeira fase,B,1,2009-09-20,,Ciclón,Universitario de Potosí,5,1,,,,,,,RSSSF,rsssf:bol09:1048,,
+2009-0022,2009,Primeira fase,B,2,2009-09-26,,Independiente Petrolero,Ciclón,0,4,,,,,,,RSSSF,rsssf:bol09:1053,,
+2009-0023,2009,Primeira fase,B,2,2009-09-26,,Fancesa,Real Charcas Petrolero,0,0,,,,,,,RSSSF,rsssf:bol09:1055,,
+2009-0024,2009,Primeira fase,B,2,2009-09-26,,Universitario de Potosí,Stormers San Lorenzo,1,3,,,,,,,RSSSF,rsssf:bol09:1056,,
+2009-0025,2009,Primeira fase,B,3,2009-10-03,,Stormers San Lorenzo,Fancesa,3,0,,,,,,,RSSSF,rsssf:bol09:1060,,
+2009-0026,2009,Primeira fase,B,3,2009-10-03,,Universitario de Potosí,Independiente Petrolero,1,4,,,,,,,RSSSF,rsssf:bol09:1062,,
+2009-0027,2009,Primeira fase,B,3,2009-10-03,,Ciclón,Real Charcas Petrolero,1,0,,,,,,,RSSSF,rsssf:bol09:1064,,
+2009-0028,2009,Primeira fase,B,4,2009-10-10,,Ciclón,Independiente Petrolero,3,0,,,,,,,RSSSF,rsssf:bol09:1069,,
+2009-0029,2009,Primeira fase,B,4,2009-10-10,,Stormers San Lorenzo,Universitario de Potosí,4,1,,,,,,,RSSSF,rsssf:bol09:1072,"Rolando Salces 4, 26, ?, Ulises Cespedes 63; Oscar Andrada 70",
+2009-0030,2009,Primeira fase,B,4,2009-10-11,,Real Charcas Petrolero,Fancesa,2,1,,,,,,,RSSSF,rsssf:bol09:1075,,
+2009-0031,2009,Primeira fase,B,5,2009-10-17,,Universitario de Potosí,Ciclón,1,0,,,,,,,RSSSF,rsssf:bol09:1080,,
+2009-0032,2009,Primeira fase,B,5,2009-10-18,,Stormers San Lorenzo,Real Charcas Petrolero,3,1,,,,,,,RSSSF,rsssf:bol09:1083,,
+2009-0033,2009,Primeira fase,B,5,2009-10-18,,Independiente Petrolero,Fancesa,1,0,,,,,,,RSSSF,rsssf:bol09:1085,,
+2009-0034,2009,Primeira fase,B,6,2009-10-24,,Fancesa,Stormers San Lorenzo,3,1,,,,,,,RSSSF,rsssf:bol09:1089,,
+2009-0035,2009,Primeira fase,B,6,2009-10-24,,Independiente Petrolero,Universitario de Potosí,7,1,,,,,,,RSSSF,rsssf:bol09:1092,"Juan Pablo Perez 33, 34, ?, Jesus Salazar (2), Antonio Palacios (2); Jose Castro",
+2009-0036,2009,Primeira fase,B,6,2009-10-24,,Real Charcas Petrolero,Ciclón,0,2,,,,,,,RSSSF,rsssf:bol09:1095,,
 2009-0037,2009,Primeira fase,C,1,2009-09-12,,Guabirá,Destroyers,2,1,,,,,,,RSSSF,rsssf:bol09:1116,,
 2009-0038,2009,Primeira fase,C,1,2009-09-18,,Vaca Díez,Universitario de Pando,2,1,,,,,,,RSSSF,rsssf:bol09:1119,,
 2009-0039,2009,Primeira fase,C,1,2009-09-22,,Universitario de Beni,Primero de Mayo de Trinidad,1,0,,,,,,,RSSSF,rsssf:bol09:1121,,
@@ -626,45 +626,45 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0063,2009,Semifinal,,,2009-11-21,,Ciclón,Stormers San Lorenzo,5,0,,,,,,,RSSSF,rsssf:bol09:1220,,
 2009-0064,2009,Semifinal,,,2009-11-21,,Guabirá,Fraternidad Tigres,5,0,4,1,,,,,RSSSF,rsssf:bol09:1223,,4-1 pen
 2009-0065,2009,Final,,,2009-11-28,,Guabirá,Ciclón,2,1,,,,,,,RSSSF,rsssf:bol09:1230,,
-2009-0066,2009,Final,,,2009-12-03,,Ciclón,Guabirá,,,,,wo,,,,RSSSF,rsssf:bol09:1235,"John Arnold Tiro 19,                            originally 3-2, Gonzalo Daniel Acosta 42, 61;                   Ciclón fielded 5 Freddy Chispas 15, Delio Ojeda 75",W.O.: vitória do Guabirá (a tabela conta a vitória sem gols); awarded to Guabirá;
+2009-0066,2009,Final,,,2009-12-03,,Ciclón,Guabirá,,,,,wo,,,,RSSSF,rsssf:bol09:1235,"John Arnold Tiro 19, Gonzalo Daniel Acosta 42, 61; Freddy Chispas 15, Delio Ojeda 75",W.O.: vitória do Guabirá (a tabela conta a vitória sem gols); o Ciclón venceu 3-2 em campo; a vitória foi dada ao Guabirá porque o Ciclón escalou 5 estrangeiros (RSSSF bol09:1235; Wikipédia es e en)
 2009-0067,2009,Desempate da promoção (contra a 1ª divisão),,,2009-12-09,,Ciclón,Jorge Wilstermann,1,1,,,,IV Centenario,,,Wikipédia (es),wikipedia:es_2009:401,,
 2009-0068,2009,Desempate da promoção (contra a 1ª divisão),,,2009-12-16,,Jorge Wilstermann,Ciclón,2,1,,,,Estadio Félix Capriles,,,Wikipédia (es),wikipedia:es_2009:419,,(3-1) na página: o placar somado ou o da ida (nota da Wikipédia)
-2010-0001,2010,Primeira fase,,1,2010-09-04,,Enrique Happ,Bata,3,0,,,,,,,RSSSF,rsssf:bol2010:1135,,
-2010-0002,2010,Primeira fase,A1,1,2010-09-04,,31 de Octubre,ABB,2,0,,,,,,,RSSSF,rsssf:bol2010:1137,,
-2010-0003,2010,Primeira fase,A2,1,2010-09-04,,Oruro Royal,Mariscal Braun,2,0,,,,,,,RSSSF,rsssf:bol2010:1139,,
-2010-0004,2010,Primeira fase,,2,2010-09-11,,ABB,Mariscal Braun,3,2,,,,,,,RSSSF,rsssf:bol2010:1144,,
-2010-0005,2010,Primeira fase,A2,2,2010-09-12,,Oruro Royal,Bata,0,3,,,,,,,RSSSF,rsssf:bol2010:1148,,
-2010-0006,2010,Primeira fase,A1,2,2010-09-12,,31 de Octubre,Enrique Happ,1,1,,,,,,,RSSSF,rsssf:bol2010:1150,,
-2010-0007,2010,Primeira fase,A1,3,2010-09-18,,ABB,Enrique Happ,2,6,,,,,,,RSSSF,rsssf:bol2010:1155,,
-2010-0008,2010,Primeira fase,A2,3,2010-09-18,,Mariscal Braun,Bata,0,0,,,,,,,RSSSF,rsssf:bol2010:1159,,
-2010-0009,2010,Primeira fase,,3,2010-09-19,,31 de Octubre,Oruro Royal,2,1,,,,,,,RSSSF,rsssf:bol2010:1161,,
-2010-0010,2010,Primeira fase,A1,4,2010-09-25,,Enrique Happ,ABB,2,0,,,,,,,RSSSF,rsssf:bol2010:1165,,
-2010-0011,2010,Primeira fase,A2,4,2010-09-25,,Bata,Mariscal Braun,1,0,,,,,,,RSSSF,rsssf:bol2010:1167,,
-2010-0012,2010,Primeira fase,,4,2010-09-25,,Oruro Royal,31 de Octubre,1,1,,,,,,,RSSSF,rsssf:bol2010:1169,,
-2010-0013,2010,Primeira fase,A2,5,2010-10-02,,Bata,Oruro Royal,0,2,,,,,,,RSSSF,rsssf:bol2010:1173,,
-2010-0014,2010,Primeira fase,A1,5,2010-10-02,,Enrique Happ,31 de Octubre,5,0,,,,,,,RSSSF,rsssf:bol2010:1175,,
-2010-0015,2010,Primeira fase,,5,2010-10-02,,Mariscal Braun,ABB,3,2,,,,,,,RSSSF,rsssf:bol2010:1177,,
-2010-0016,2010,Primeira fase,,6,2010-10-09,,Bata,Enrique Happ,3,6,,,,,,,RSSSF,rsssf:bol2010:1182,,
-2010-0017,2010,Primeira fase,A1,6,2010-10-09,,ABB,31 de Octubre,3,1,,,,,,,RSSSF,rsssf:bol2010:1186,,
-2010-0018,2010,Primeira fase,A2,6,2010-10-09,,Mariscal Braun,Oruro Royal,1,1,,,,,,,RSSSF,rsssf:bol2010:1189,,
-2010-0019,2010,Primeira fase,B2,1,2010-09-04,,Fancesa,Nacional Potosí,0,1,,,,,,,RSSSF,rsssf:bol2010:1210,,
-2010-0020,2010,Primeira fase,B1,1,2010-09-04,,Independiente Petrolero,Universitario de Potosí,1,2,,,,,,,RSSSF,rsssf:bol2010:1212,,
-2010-0021,2010,Primeira fase,,1,2010-09-05,,Ciclón,García Agreda,1,1,,,,,,,RSSSF,rsssf:bol2010:1215,,
-2010-0022,2010,Primeira fase,,2,2010-09-11,,Nacional Potosí,Universitario de Potosí,4,0,,,,,,,RSSSF,rsssf:bol2010:1220,,
-2010-0023,2010,Primeira fase,B1,2,2010-09-12,,García Agreda,Independiente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol2010:1224,,
-2010-0024,2010,Primeira fase,B2,2,2010-09-12,,Ciclón,Fancesa,1,0,,,,,,,RSSSF,rsssf:bol2010:1226,,
-2010-0025,2010,Primeira fase,B1,3,2010-09-18,,Universitario de Potosí,García Agreda,1,2,,,,,,,RSSSF,rsssf:bol2010:1231,,
-2010-0026,2010,Primeira fase,B2,3,2010-09-18,,Nacional Potosí,Ciclón,1,0,,,,,,,RSSSF,rsssf:bol2010:1233,,
-2010-0027,2010,Primeira fase,,3,2010-09-19,,Fancesa,Independiente Petrolero,3,0,,,,,,,RSSSF,rsssf:bol2010:1236,,
-2010-0028,2010,Primeira fase,B2,4,2010-09-25,,Nacional Potosí,Fancesa,2,2,,,,,,,RSSSF,rsssf:bol2010:1241,,
-2010-0029,2010,Primeira fase,B1,4,2010-09-25,,Universitario de Potosí,Independiente Petrolero,3,0,,,,,,,RSSSF,rsssf:bol2010:1243,,
-2010-0030,2010,Primeira fase,,4,2010-09-26,,García Agreda,Ciclón,1,0,,,,,,,RSSSF,rsssf:bol2010:1246,,
-2010-0031,2010,Primeira fase,B1,5,2010-10-02,,García Agreda,Universitario de Potosí,3,1,,,,,,,RSSSF,rsssf:bol2010:1251,,
-2010-0032,2010,Primeira fase,,5,2010-10-02,,Independiente Petrolero,Fancesa,0,1,,,,,,,RSSSF,rsssf:bol2010:1254,,
-2010-0033,2010,Primeira fase,B2,5,2010-10-03,,Ciclón,Nacional Potosí,1,1,,,,,,,RSSSF,rsssf:bol2010:1257,,
-2010-0034,2010,Primeira fase,B1,6,2010-10-09,,Independiente Petrolero,García Agreda,1,2,,,,,,,RSSSF,rsssf:bol2010:1261,,
-2010-0035,2010,Primeira fase,B2,6,2010-10-09,,Fancesa,Ciclón,4,1,,,,,,,RSSSF,rsssf:bol2010:1263,,
-2010-0036,2010,Primeira fase,,6,2010-10-09,,Universitario de Potosí,Nacional Potosí,0,1,,,,,,,RSSSF,rsssf:bol2010:1266,,
+2010-0001,2010,Primeira fase,A,1,2010-09-04,,Enrique Happ,Bata,3,0,,,,,,,RSSSF,rsssf:bol2010:1135,,
+2010-0002,2010,Primeira fase,A,1,2010-09-04,,31 de Octubre de Oruro,ABB,2,0,,,,,,,RSSSF,rsssf:bol2010:1137,,
+2010-0003,2010,Primeira fase,A,1,2010-09-04,,Oruro Royal,Mariscal Braun,2,0,,,,,,,RSSSF,rsssf:bol2010:1139,,
+2010-0004,2010,Primeira fase,A,2,2010-09-11,,ABB,Mariscal Braun,3,2,,,,,,,RSSSF,rsssf:bol2010:1144,,
+2010-0005,2010,Primeira fase,A,2,2010-09-12,,Oruro Royal,Bata,0,3,,,,,,,RSSSF,rsssf:bol2010:1148,,
+2010-0006,2010,Primeira fase,A,2,2010-09-12,,31 de Octubre de Oruro,Enrique Happ,1,1,,,,,,,RSSSF,rsssf:bol2010:1150,,
+2010-0007,2010,Primeira fase,A,3,2010-09-18,,ABB,Enrique Happ,2,6,,,,,,,RSSSF,rsssf:bol2010:1155,,
+2010-0008,2010,Primeira fase,A,3,2010-09-18,,Mariscal Braun,Bata,0,0,,,,,,,RSSSF,rsssf:bol2010:1159,,
+2010-0009,2010,Primeira fase,A,3,2010-09-19,,31 de Octubre de Oruro,Oruro Royal,2,1,,,,,,,RSSSF,rsssf:bol2010:1161,,
+2010-0010,2010,Primeira fase,A,4,2010-09-25,,Enrique Happ,ABB,2,0,,,,,,,RSSSF,rsssf:bol2010:1165,,
+2010-0011,2010,Primeira fase,A,4,2010-09-25,,Bata,Mariscal Braun,1,0,,,,,,,RSSSF,rsssf:bol2010:1167,,
+2010-0012,2010,Primeira fase,A,4,2010-09-25,,Oruro Royal,31 de Octubre de Oruro,1,1,,,,,,,RSSSF,rsssf:bol2010:1169,,
+2010-0013,2010,Primeira fase,A,5,2010-10-02,,Bata,Oruro Royal,0,2,,,,,,,RSSSF,rsssf:bol2010:1173,,
+2010-0014,2010,Primeira fase,A,5,2010-10-02,,Enrique Happ,31 de Octubre de Oruro,5,0,,,,,,,RSSSF,rsssf:bol2010:1175,,
+2010-0015,2010,Primeira fase,A,5,2010-10-02,,Mariscal Braun,ABB,3,2,,,,,,,RSSSF,rsssf:bol2010:1177,,
+2010-0016,2010,Primeira fase,A,6,2010-10-09,,Bata,Enrique Happ,3,6,,,,,,,RSSSF,rsssf:bol2010:1182,,
+2010-0017,2010,Primeira fase,A,6,2010-10-09,,ABB,31 de Octubre de Oruro,3,1,,,,,,,RSSSF,rsssf:bol2010:1186,,
+2010-0018,2010,Primeira fase,A,6,2010-10-09,,Mariscal Braun,Oruro Royal,1,1,,,,,,,RSSSF,rsssf:bol2010:1189,,
+2010-0019,2010,Primeira fase,B,1,2010-09-04,,Fancesa,Nacional Potosí,0,1,,,,,,,RSSSF,rsssf:bol2010:1210,,
+2010-0020,2010,Primeira fase,B,1,2010-09-04,,Independiente Petrolero,Universitario de Potosí,1,2,,,,,,,RSSSF,rsssf:bol2010:1212,,
+2010-0021,2010,Primeira fase,B,1,2010-09-05,,Ciclón,García Agreda,1,1,,,,,,,RSSSF,rsssf:bol2010:1215,,
+2010-0022,2010,Primeira fase,B,2,2010-09-11,,Nacional Potosí,Universitario de Potosí,4,0,,,,,,,RSSSF,rsssf:bol2010:1220,,
+2010-0023,2010,Primeira fase,B,2,2010-09-12,,García Agreda,Independiente Petrolero,1,1,,,,,,,RSSSF,rsssf:bol2010:1224,,
+2010-0024,2010,Primeira fase,B,2,2010-09-12,,Ciclón,Fancesa,1,0,,,,,,,RSSSF,rsssf:bol2010:1226,,
+2010-0025,2010,Primeira fase,B,3,2010-09-18,,Universitario de Potosí,García Agreda,1,2,,,,,,,RSSSF,rsssf:bol2010:1231,,
+2010-0026,2010,Primeira fase,B,3,2010-09-18,,Nacional Potosí,Ciclón,1,0,,,,,,,RSSSF,rsssf:bol2010:1233,,
+2010-0027,2010,Primeira fase,B,3,2010-09-19,,Fancesa,Independiente Petrolero,3,0,,,,,,,RSSSF,rsssf:bol2010:1236,,
+2010-0028,2010,Primeira fase,B,4,2010-09-25,,Nacional Potosí,Fancesa,2,2,,,,,,,RSSSF,rsssf:bol2010:1241,,
+2010-0029,2010,Primeira fase,B,4,2010-09-25,,Universitario de Potosí,Independiente Petrolero,3,0,,,,,,,RSSSF,rsssf:bol2010:1243,,
+2010-0030,2010,Primeira fase,B,4,2010-09-26,,García Agreda,Ciclón,1,0,,,,,,,RSSSF,rsssf:bol2010:1246,,
+2010-0031,2010,Primeira fase,B,5,2010-10-02,,García Agreda,Universitario de Potosí,3,1,,,,,,,RSSSF,rsssf:bol2010:1251,,
+2010-0032,2010,Primeira fase,B,5,2010-10-02,,Independiente Petrolero,Fancesa,0,1,,,,,,,RSSSF,rsssf:bol2010:1254,,
+2010-0033,2010,Primeira fase,B,5,2010-10-03,,Ciclón,Nacional Potosí,1,1,,,,,,,RSSSF,rsssf:bol2010:1257,,
+2010-0034,2010,Primeira fase,B,6,2010-10-09,,Independiente Petrolero,García Agreda,1,2,,,,,,,RSSSF,rsssf:bol2010:1261,,
+2010-0035,2010,Primeira fase,B,6,2010-10-09,,Fancesa,Ciclón,4,1,,,,,,,RSSSF,rsssf:bol2010:1263,,
+2010-0036,2010,Primeira fase,B,6,2010-10-09,,Universitario de Potosí,Nacional Potosí,0,1,,,,,,,RSSSF,rsssf:bol2010:1266,,
 2010-0037,2010,Primeira fase,C,1,2010-09-11,,Primero de Mayo de Trinidad,Pedro Marbán,1,0,,,,,,,RSSSF,rsssf:bol2010:1287,,
 2010-0038,2010,Primeira fase,C,1,2010-09-11,,Real América,Calleja,1,3,,,,,,,RSSSF,rsssf:bol2010:1289,,
 2010-0039,2010,Primeira fase,C,1,2010-09-15,,Vaca Díez,Universitario de Pando,1,0,,,,,,,RSSSF,rsssf:bol2010:1293,,
@@ -854,7 +854,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0066,2012/13,Hexagonal final,,,2013-03-03,,Guabirá,Sport Boys Warnes,5,1,,,,Estadio Gilberto Parada,,,Wikipédia (es),wikipedia:es_2012-13:1488,,
 2012-13-0067,2012/13,Hexagonal final,,,2013-03-09,,Real Santa Cruz,Guabirá,1,1,,,,Estadio Juan Carlos Durán,,,Wikipédia (es),wikipedia:es_2012-13:1502,,
 2012-13-0068,2012/13,Hexagonal final,,,2013-03-10,,Ciclón,Oruro Royal,4,1,,,,Estadio IV Centenario,,,Wikipédia (es),wikipedia:es_2012-13:1515,,
-2012-13-0069,2012/13,Hexagonal final,,,2013-03-09,,Flamengo de Sucre,Sport Boys Warnes,1,1,,,,,,,Wikipédia (es),wikipedia:es_2012-13:1528,,
+2012-13-0069,2012/13,Hexagonal final,,,2013-03-09,,Flamengo de Sucre,Sport Boys Warnes,1,1,,,,,,,Wikipédia (es),wikipedia:es_2012-13:1528,,"o empate conta na tabela, mas os 3 pontos foram dados ao Sport Boys (o Flamengo usou estrangeiros demais) e o Flamengo perdeu mais 2 pontos (RSSSF bol2013:1050)"
 2012-13-0070,2012/13,Hexagonal final,,,2013-03-16,,Real Santa Cruz,Flamengo de Sucre,2,1,,,,Estadio Juan Carlos Durán,,,Wikipédia (es),wikipedia:es_2012-13:1542,,
 2012-13-0071,2012/13,Hexagonal final,,,2013-03-16,,Oruro Royal,Guabirá,1,1,,,,Estadio Jesús Bermúdez,,,Wikipédia (es),wikipedia:es_2012-13:1555,,
 2012-13-0072,2012/13,Hexagonal final,,,2013-03-17,,Ciclón,Sport Boys Warnes,0,0,,,,Estadio IV Centenario,,,Wikipédia (es),wikipedia:es_2012-13:1568,,
@@ -897,7 +897,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0016,2013/14,Primeira fase,A,8,2013-12-03,,Calleja,Universidad Cruceña,3,2,,,,,,,Wikipédia (es),wikipedia:es_2013-14:505,,
 2013-14-0017,2013/14,Primeira fase,A,9,2013-11-03,,Universidad Cruceña,PSJ La Palmera,1,0,,,,,,,Wikipédia (es),wikipedia:es_2013-14:521,,
 2013-14-0018,2013/14,Primeira fase,A,9,2013-12-13,,Municipalidad de Yacuiba,Calleja,1,7,,,,,,,Wikipédia (es),wikipedia:es_2013-14:528,,
-2013-14-0019,2013/14,Primeira fase,A,10,2013-11-15,,PSJ La Palmera,Municipalidad de Yacuiba,2,2,,,,,,,Wikipédia (es),wikipedia:es_2013-14:544,,
+2013-14-0019,2013/14,Primeira fase,A,10,2013-11-16,,PSJ La Palmera,Municipalidad de Yacuiba,2,2,,,,,,,Wikipédia (es),wikipedia:es_2013-14:544,,"data do Soccerway (16/11/2013); a Wikipédia dá 15/11, o mesmo dia do Universitario de Pando 4-0 PSJ La Palmera"
 2013-14-0020,2013/14,Primeira fase,A,10,2013-12-07,,Calleja,Universitario de Pando,2,2,,,,,,,Wikipédia (es),wikipedia:es_2013-14:551,,
 2013-14-0021,2013/14,Primeira fase,B,1,2013-10-19,,Unión Maestranza,Empresa Minera Huanuni,1,1,,,,,,,Wikipédia (es),wikipedia:es_2013-14:657,,
 2013-14-0022,2013/14,Primeira fase,B,1,2013-10-19,,Chaco Petrolero,ABB,1,1,,,,,,,Wikipédia (es),wikipedia:es_2013-14:664,,
@@ -1640,7 +1640,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0133,2019,Segunda fase,,,2019-11-23,,Stormers San Lorenzo,Real Tomayapo,0,1,,,,Estadio Potosí AFP,,,Wikipédia (es),wikipedia:es_2019:2730,,
 2019-0134,2019,Segunda fase,,,2019-12-01,,Real Tomayapo,Stormers San Lorenzo,3,3,,,,Estadio IV Centenario,,,Wikipédia (es),wikipedia:es_2019:2743,,
 2019-0135,2019,Semifinal,,,2019-12-07,,Real Santa Cruz,Real Tomayapo,1,0,,,,Estadio Ramón Aguilera Costas,,,Wikipédia (es),wikipedia:es_2019:2821,,
-2019-0136,2019,Semifinal,,,2019-12-15,,Real Tomayapo,Real Santa Cruz,2,1,3,4,,Estadio IV Centenario,,,Wikipédia (es),wikipedia:es_2019:2834,,
+2019-0136,2019,Semifinal,,,2019-12-15,,Real Tomayapo,Real Santa Cruz,2,1,2,4,,Estadio IV Centenario,,,Wikipédia (es),wikipedia:es_2019:2834,,pênaltis 2-4 (RSSSF e a lista de cobranças da Wikipédia; o campo do resultado dos pênaltis da Wikipédia dá 3-4)
 2019-0137,2019,Semifinal,,,2019-12-08,,Palmaflor,Deportivo FATIC,4,0,,,,Estádio do Municipal de La Paz,,,Wikipédia (es),wikipedia:es_2019:2852,,
 2019-0138,2019,Semifinal,,,2019-12-15,,Deportivo FATIC,Palmaflor,1,1,,,,Estadio de Villa Ingenio,,,Wikipédia (es),wikipedia:es_2019:2865,,
 2019-0139,2019,Final,,,2019-12-18,,Real Santa Cruz,Palmaflor,0,1,,,,Estadio Ramón Aguilera Costas,,,Wikipédia (es),wikipedia:es_2019:2882,,
@@ -1667,7 +1667,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0020,2020,Oitavas de final,,,2020-12-02,,Fancesa,Deportivo FATIC,2,1,,,,,,,RSSSF,rsssf:bol2020:675,,
 2020-0021,2020,Oitavas de final,,,2020-12-02,,Oruro Royal,Vaca Díez,2,4,,,,,,,RSSSF,rsssf:bol2020:676,,
 2020-0022,2020,Oitavas de final,,,2020-12-02,,Torre Fuerte,Libertad Gran Mamoré,1,3,,,,,,,RSSSF,rsssf:bol2020:677,,
-2020-0023,2020,Oitavas de final,,,2020-12-02,,Cochabamba FC,Stormers San Lorenzo,1,1,5,4,,,,,RSSSF,rsssf:bol2020:678,,5-4 pen
+2020-0023,2020,Oitavas de final,,,2020-12-02,,Cochabamba FC,Stormers San Lorenzo,1,1,,,,,,,RSSSF,rsssf:bol2020:678,,
 2020-0024,2020,Oitavas de final,,,2020-12-05,,Real Tomayapo,Empresa Minera Huanuni,5,0,4,1,,,,,RSSSF,rsssf:bol2020:681,,4-1 pen
 2020-0025,2020,Oitavas de final,,,2020-12-05,,Independiente Petrolero,Chaco Petrolero,5,0,,,,,,,RSSSF,rsssf:bol2020:682,,
 2020-0026,2020,Oitavas de final,,,2020-12-05,,Deportivo FATIC,Fancesa,1,2,,,,,,,RSSSF,rsssf:bol2020:683,,
@@ -1690,7 +1690,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0043,2020,Final,,,2020-12-26,,Independiente Petrolero,Real Tomayapo,0,1,3,4,,Estadio Olímpico Patria,,,Wikipédia (es),wikipedia:es_2020:1698,,
 2021-0001,2021,Segunda fase,,1,2021-10-12,,Ciudad Nueva Santa Cruz,Libertad Gran Mamoré,1,0,,,,,,,RSSSF,rsssf:bol2021:886,,
 2021-0002,2021,Segunda fase,,1,2021-10-12,,Atlético Bermejo,Universitario de Sucre,1,0,,,,,,,RSSSF,rsssf:bol2021:887,,
-2021-0003,2021,Segunda fase,,1,2021-10-12,,Mojocoya FC,García Agreda,2,2,4,5,,,,,RSSSF,rsssf:bol2021:888,,4-5 pen
+2021-0003,2021,Segunda fase,,1,2021-10-12,,Mojocoya FC,García Agreda,2,2,,,,,,,RSSSF,rsssf:bol2021:888,,
 2021-0004,2021,Segunda fase,,1,2021-10-13,,Mariscal Sucre de Cobija,Vaca Díez,1,1,,,,,,,RSSSF,rsssf:bol2021:890,,
 2021-0005,2021,Segunda fase,,1,2021-10-13,,Universitario de Vinto,Deportivo FATIC,2,0,,,,,,,RSSSF,rsssf:bol2021:891,,
 2021-0006,2021,Segunda fase,,1,2021-10-13,,Unión Maestranza,San Antonio Bulo Bulo,1,5,,,,,,,RSSSF,rsssf:bol2021:892,,
@@ -1738,7 +1738,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0002,2022,Oitavas de final,,,2022-10-05,,Deportivo FATIC,Real Oruro,0,0,,,,,,,RSSSF,rsssf:bol2022:1240,,
 2022-0003,2022,Oitavas de final,,,2022-10-05,,Deportivo JUVA,Deportivo Cervecería,2,2,,,,,,,RSSSF,rsssf:bol2022:1241,,
 2022-0004,2022,Oitavas de final,,,2022-10-05,,Mariscal Sucre de Cobija,SUR-CAR,2,2,,,,,,,RSSSF,rsssf:bol2022:1242,,
-2022-0005,2022,Oitavas de final,,,2022-10-05,,Stormers,Real Trópico,1,1,2,3,,,,,RSSSF,rsssf:bol2022:1243,,2-3 pen
+2022-0005,2022,Oitavas de final,,,2022-10-05,,Stormers,Real Trópico,1,1,,,,,,,RSSSF,rsssf:bol2022:1243,,
 2022-0006,2022,Oitavas de final,,,2022-10-06,,Vaca Díez,Atlético Bermejo,3,0,,,,,,,RSSSF,rsssf:bol2022:1245,,
 2022-0007,2022,Oitavas de final,,,2022-10-06,,García Agreda,24 de Septiembre,0,0,,,,,,,RSSSF,rsssf:bol2022:1246,,
 2022-0008,2022,Oitavas de final,,,2022-10-06,,ABB,Libertad Gran Mamoré,2,2,,,,,,,RSSSF,rsssf:bol2022:1247,,
@@ -1988,94 +1988,94 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0221,2023,Final,,,2023-12-10,,Gualberto Villarroel,San Antonio Bulo Bulo,0,1,4,2,,,,,RSSSF,rsssf:bol2023:1480,,4-2 pen
 2023-0222,2023,Desempate da promoção (contra a 1ª divisão),,,2023-12-13,,San Antonio Bulo Bulo,Libertad Gran Mamoré,2,0,,,,Félix Capriles,,,Wikipédia (es),wikipedia:es_2023:3254,,
 2023-0223,2023,Desempate da promoção (contra a 1ª divisão),,,2023-12-16,,Libertad Gran Mamoré,San Antonio Bulo Bulo,2,0,,,,Estadio Gran Mamoré,,,Wikipédia (es),wikipedia:es_2023:3269,,
-2024-0001,2024,Oitavas de final,,,2024-10-05,,Deportivo FATIC,Universitario de Sucre,0,4,,,,,,,RSSSF,rsssf:bol2024:1413,,
-2024-0002,2024,Oitavas de final,,,2024-10-05,,Wilstermann Cooperativas,Ciudad Nueva Santa Cruz,2,4,,,,,,,RSSSF,rsssf:bol2024:1414,,
-2024-0003,2024,Oitavas de final,,,2024-10-06,,Deportivo Alemán de Chuquisaca,Oruro Royal,0,3,,,,,,,RSSSF,rsssf:bol2024:1416,,
-2024-0004,2024,Oitavas de final,,,2024-10-06,,Real Oruro,Municipal Tiquipaya,2,1,,,,,,,RSSSF,rsssf:bol2024:1417,,
-2024-0005,2024,Oitavas de final,,,2024-10-06,,Olimpia Chaco Petrolero,Amanecer,5,0,,,,,,,RSSSF,rsssf:bol2024:1418,,
-2024-0006,2024,Oitavas de final,,,2024-10-06,,Real Potosí,Alianza Beni,3,1,,,,,,,RSSSF,rsssf:bol2024:1419,,
-2024-0007,2024,Oitavas de final,,,2024-10-06,,Stormers,ABB,1,6,,,,,,,RSSSF,rsssf:bol2024:1420,,
-2024-0008,2024,Oitavas de final,,,2024-10-07,,3 de Febrero de Riberalta,Deportivo Nueva Santa Cruz,1,2,,,,,,,RSSSF,rsssf:bol2024:1422,,
-2024-0009,2024,Oitavas de final,,,2024-11-01,,Ciudad Nueva Santa Cruz,Wilstermann Cooperativas,4,0,,,,,,,RSSSF,rsssf:bol2024:1426,,
-2024-0010,2024,Oitavas de final,,,2024-11-02,,ABB,Stormers,6,0,,,,,,,RSSSF,rsssf:bol2024:1428,,
-2024-0011,2024,Oitavas de final,,,2024-11-02,,Deportivo Nueva Santa Cruz,3 de Febrero de Riberalta,5,1,,,,,,,RSSSF,rsssf:bol2024:1429,,
-2024-0012,2024,Oitavas de final,,,2024-11-02,,Amanecer,Olimpia Chaco Petrolero,1,5,,,,,,,RSSSF,rsssf:bol2024:1430,,
-2024-0013,2024,Oitavas de final,,,2024-11-02,,Universitario de Sucre,Deportivo FATIC,2,2,,,,,,,RSSSF,rsssf:bol2024:1431,,
-2024-0014,2024,Oitavas de final,,,2024-11-03,,Municipal Tiquipaya,Real Oruro,0,0,,,,,,,RSSSF,rsssf:bol2024:1433,,
-2024-0015,2024,Oitavas de final,,,2024-11-03,,Alianza Beni,Real Potosí,2,0,5,4,,,,,RSSSF,rsssf:bol2024:1434,,5-4 pen
-2024-0016,2024,Oitavas de final,,,2024-11-03,,Oruro Royal,Deportivo Alemán de Chuquisaca,5,1,,,,,,,RSSSF,rsssf:bol2024:1435,,
-2024-0017,2024,Quartas de final,,,,,Olimpia Chaco Petrolero,Universitario de Sucre,3,0,,,,Federico Ibarra,,,Wikipédia (es),wikipedia:es_2024:828,,
-2024-0018,2024,Quartas de final,,,,,Universitario de Sucre,Olimpia Chaco Petrolero,5,2,5,3,,Olímpico Patria,,,Wikipédia (es),wikipedia:es_2024:840,,
-2024-0019,2024,Quartas de final,,,,,Real Oruro,Deportivo Nueva Santa Cruz,4,0,,,,Jesús Bermúdez,,,Wikipédia (es),wikipedia:es_2024:856,,
-2024-0020,2024,Quartas de final,,,,,Deportivo Nueva Santa Cruz,Real Oruro,2,0,,,,Samuel Vaca Jiménez,,,Wikipédia (es),wikipedia:es_2024:868,,
-2024-0021,2024,Quartas de final,,,,,ABB,Ciudad Nueva Santa Cruz,3,0,,,,Estádio do Municipal de La Paz,,,Wikipédia (es),wikipedia:es_2024:881,,
-2024-0022,2024,Quartas de final,,,,,Ciudad Nueva Santa Cruz,ABB,2,1,,,,Samuel Vaca Jiménez,,,Wikipédia (es),wikipedia:es_2024:893,,
-2024-0023,2024,Quartas de final,,,,,Oruro Royal,Alianza Beni,3,1,,,,Jesús Bermúdez,,,Wikipédia (es),wikipedia:es_2024:906,,
-2024-0024,2024,Quartas de final,,,,,Alianza Beni,Oruro Royal,5,0,,,,Gran Mamoré,,,Wikipédia (es),wikipedia:es_2024:918,,
-2024-0025,2024,Semifinal,,,,,Real Oruro,Universitario de Sucre,2,2,,,,Jesús Bermúdez,,,Wikipédia (es),wikipedia:es_2024:932,,
-2024-0026,2024,Semifinal,,,,,Universitario de Sucre,Real Oruro,1,2,,,,Olímpico Patria,,,Wikipédia (es),wikipedia:es_2024:944,,(2-0) na página: o placar somado ou o da ida (nota da Wikipédia)
-2024-0027,2024,Semifinal,,,,,ABB,Alianza Beni,8,0,,,,Estádio do Municipal de La Paz,,,Wikipédia (es),wikipedia:es_2024:957,,
-2024-0028,2024,Semifinal,,,,,Alianza Beni,ABB,3,1,,,,Gran Mamoré,,,Wikipédia (es),wikipedia:es_2024:969,,
-2024-0029,2024,Final,,,,,Real Oruro,ABB,2,0,,,,Jesús Bermúdez,,,Wikipédia (es),wikipedia:es_2024:983,,
-2024-0030,2024,Final,,,,,ABB,Real Oruro,3,0,,,,Estádio do Municipal de La Paz,,,Wikipédia (es),wikipedia:es_2024:995,,
-2024-0031,2024,Desempate da promoção (contra a 1ª divisão),,,2024-12-21,,Royal Pari,Real Oruro,4,0,,,,Estadio Ramón Aguilera Costas,,,Wikipédia (es),wikipedia:es_2024:1020,,
-2024-0032,2024,Desempate da promoção (contra a 1ª divisão),,,2024-12-23,,Real Oruro,Royal Pari,,,,,abd,,,,RSSSF,rsssf:bol2024:1110,,"abandonado ou suspenso; não vale na tabela; abandonado aos 81' com 3-0, o Royal Pari saiu de campo; o Real Oruro subiu (RSSSF bol2024 e Wikipédia em espanhol, que dá os gols de Bravo 9', Pérez 34' contra e Gustavo Ribeiro 38')"
-2024-0033,2024,Desempate departamental,,,2024-06-08,,Municipal Tiquipaya,Millonarios de Cochabamba,0,1,,,,,,,RSSSF,rsssf:bol2024:1178,,
-2024-0034,2024,Desempate departamental,,,2024-06-09,,Real Trópico,Amanecer,0,0,,,,,,,RSSSF,rsssf:bol2024:1180,,
-2024-0035,2024,Desempate departamental,,,2024-06-15,,Amanecer,Real Trópico,3,0,,,,,,,RSSSF,rsssf:bol2024:1183,,
-2024-0036,2024,Desempate departamental,,,2024-06-16,,Millonarios de Cochabamba,Municipal Tiquipaya,0,2,,,,,,,RSSSF,rsssf:bol2024:1185,,
-2024-0037,2024,Desempate departamental,,,2024-06-22,,Real Trópico,Millonarios de Cochabamba,1,2,,,,,,,RSSSF,rsssf:bol2024:1190,,
-2024-0038,2024,Desempate departamental,,,2024-06-22,,Municipal Tiquipaya,Amanecer,2,0,,,,,,,RSSSF,rsssf:bol2024:1195,,
-2024-0039,2024,Desempate departamental,,,2024-06-08,,ABB,Deportivo FATIC,2,1,,,,,,,RSSSF,rsssf:bol2024:1216,,
-2024-0040,2024,Desempate departamental,,,2024-06-08,,Liga Deportiva El Tejar,Sporting Coroico,1,0,,,,,,,RSSSF,rsssf:bol2024:1217,,
-2024-0041,2024,Desempate departamental,,,2024-06-15,,Sporting Coroico,Liga Deportiva El Tejar,0,0,,,,,,,RSSSF,rsssf:bol2024:1220,,
-2024-0042,2024,Desempate departamental,,,2024-06-15,,Deportivo FATIC,ABB,2,1,2,3,,,,,RSSSF,rsssf:bol2024:1221,,2-3 pen
-2024-0043,2024,Desempate departamental,,,2024-06-09,,Real Potosí,Wilstermann Cooperativas,1,1,,,,,,,RSSSF,rsssf:bol2024:1268,,
-2024-0044,2024,Desempate departamental,,,2024-06-09,,Río San Juan Humi,Luis Pavía,5,1,,,,,,,RSSSF,rsssf:bol2024:1269,,
-2024-0045,2024,Desempate departamental,,,2024-06-16,,Wilstermann Cooperativas,Real Potosí,0,4,,,,,,,RSSSF,rsssf:bol2024:1272,,
-2024-0046,2024,Desempate departamental,,,2024-06-16,,Luis Pavía,Río San Juan Humi,1,2,,,,,,,RSSSF,rsssf:bol2024:1273,,
-2024-0047,2024,Desempate departamental,,,2024-06-23,,Luis Pavía,Wilstermann Cooperativas,0,1,,,,,,,RSSSF,rsssf:bol2024:1280,,
-2024-0048,2024,Desempate departamental,,,2024-06-29,,Wilstermann Cooperativas,Luis Pavía,1,0,,,,,,,RSSSF,rsssf:bol2024:1283,,
-2024-0049,2024,Desempate departamental,,,2024-06-23,,Real Potosí,Río San Juan Humi,2,2,,,,,,,RSSSF,rsssf:bol2024:1290,,
-2024-0050,2024,Desempate departamental,,,2024-06-30,,Río San Juan Humi,Real Potosí,0,0,1,4,,,,,RSSSF,rsssf:bol2024:1293,,1-4 pen
-2024-0051,2024,Desempate departamental,,,2024-06-16,,García Agreda,Olimpia Chaco Petrolero,2,2,,,,,,,RSSSF,rsssf:bol2024:1326,,
-2024-0052,2024,Desempate departamental,,,2024-06-16,,Universitario de Tarija,Ciclón,0,0,,,,,,,RSSSF,rsssf:bol2024:1327,,
-2024-0053,2024,Desempate departamental,,,2024-06-23,,Ciclón,Universitario de Tarija,3,0,,,,,,,RSSSF,rsssf:bol2024:1330,,
-2024-0054,2024,Desempate departamental,,,2024-06-23,,Olimpia Chaco Petrolero,García Agreda,2,1,,,,,,,RSSSF,rsssf:bol2024:1331,,
-2024-0055,2024,Desempate departamental,,,2024-06-30,,García Agreda,Universitario de Tarija,2,0,,,,,,,RSSSF,rsssf:bol2024:1338,,
-2024-0056,2024,Desempate departamental,,,2024-07-06,,Universitario de Tarija,García Agreda,4,0,,,,,,,RSSSF,rsssf:bol2024:1341,,
-2024-0057,2024,Desempate departamental,,,2024-06-30,,Ciclón,Olimpia Chaco Petrolero,1,7,,,,,,,RSSSF,rsssf:bol2024:1348,,
-2024-0058,2024,Desempate departamental,,,2024-07-07,,Olimpia Chaco Petrolero,Ciclón,2,0,,,,,,,RSSSF,rsssf:bol2024:1351,,
-2025-0001,2025,Oitavas de final,,,,,Guadalajara Qaqachaka,Real Potosí,2,0,,,,,,,RSSSF,rsssf:bol2025:1374,,
-2025-0002,2025,Oitavas de final,,,,,Municipal Pucarani,Río San Juan Humi,0,1,,,,,,,RSSSF,rsssf:bol2025:1375,,
-2025-0003,2025,Oitavas de final,,,,,Torre Fuerte,Primero de Mayo de Trinidad,1,3,,,,,,,RSSSF,rsssf:bol2025:1376,,
-2025-0004,2025,Oitavas de final,,,,,Ingenio Fútbol,Municipal Tiquipaya,3,3,,,,,,,RSSSF,rsssf:bol2025:1377,,
-2025-0005,2025,Oitavas de final,,,,,Nueva Cliza,Municipal de Tarija,3,1,,,,,,,RSSSF,rsssf:bol2025:1378,,
-2025-0006,2025,Oitavas de final,,,,,Deportivo Shalón,Integración del Norte San Juan,1,2,,,,,,,RSSSF,rsssf:bol2025:1379,,
-2025-0007,2025,Oitavas de final,,,,,Olympic de Cochabamba,Ciudad Nueva Santa Cruz,1,2,,,,,,,RSSSF,rsssf:bol2025:1380,,
-2025-0008,2025,Oitavas de final,,,,,Fancesa,Universitario de Sucre,1,3,,,,,,,RSSSF,rsssf:bol2025:1381,,
-2025-0009,2025,Oitavas de final,,,,,Real Potosí,Guadalajara Qaqachaka,4,0,,,,,,,RSSSF,rsssf:bol2025:1384,,
-2025-0010,2025,Oitavas de final,,,,,Río San Juan Humi,Municipal Pucarani,1,1,,,,,,,RSSSF,rsssf:bol2025:1385,,
-2025-0011,2025,Oitavas de final,,,,,Primero de Mayo de Trinidad,Torre Fuerte,1,2,,,,,,,RSSSF,rsssf:bol2025:1386,,
-2025-0012,2025,Oitavas de final,,,,,Municipal Tiquipaya,Ingenio Fútbol,4,1,,,,,,,RSSSF,rsssf:bol2025:1387,,
-2025-0013,2025,Oitavas de final,,,,,Municipal de Tarija,Nueva Cliza,0,3,,,,,,,RSSSF,rsssf:bol2025:1388,,
-2025-0014,2025,Oitavas de final,,,,,Integración del Norte San Juan,Deportivo Shalón,4,2,,,,,,,RSSSF,rsssf:bol2025:1389,,
-2025-0015,2025,Oitavas de final,,,,,Ciudad Nueva Santa Cruz,Olympic de Cochabamba,1,0,,,,,,,RSSSF,rsssf:bol2025:1390,,
-2025-0016,2025,Oitavas de final,,,,,Universitario de Sucre,Fancesa,4,1,,,,,,,RSSSF,rsssf:bol2025:1391,,
-2025-0017,2025,Quartas de final,,,,,Ciudad Nueva Santa Cruz,Universitario de Sucre,3,1,,,,,,,RSSSF,rsssf:bol2025:1396,,
-2025-0018,2025,Quartas de final,,,,,Nueva Cliza,Integración del Norte San Juan,1,1,,,,,,,RSSSF,rsssf:bol2025:1397,,
-2025-0019,2025,Quartas de final,,,,,Primero de Mayo de Trinidad,Municipal Tiquipaya,2,0,,,,,,,RSSSF,rsssf:bol2025:1398,,
-2025-0020,2025,Quartas de final,,,,,Real Potosí,Río San Juan Humi,2,0,,,,,,,RSSSF,rsssf:bol2025:1399,,
-2025-0021,2025,Quartas de final,,,,,Universitario de Sucre,Ciudad Nueva Santa Cruz,2,0,5,4,,,,,RSSSF,rsssf:bol2025:1402,,5-4 pen
-2025-0022,2025,Quartas de final,,,,,Integración del Norte San Juan,Nueva Cliza,3,0,,,,,,,RSSSF,rsssf:bol2025:1403,,
-2025-0023,2025,Quartas de final,,,,,Municipal Tiquipaya,Primero de Mayo de Trinidad,1,0,,,,,,,RSSSF,rsssf:bol2025:1404,,
-2025-0024,2025,Quartas de final,,,,,Río San Juan Humi,Real Potosí,0,0,,,,,,,RSSSF,rsssf:bol2025:1405,,
-2025-0025,2025,Semifinal,,,,,Integración del Norte San Juan,Universitario de Sucre,3,1,,,,,,,RSSSF,rsssf:bol2025:1410,,
-2025-0026,2025,Semifinal,,,,,Real Potosí,Primero de Mayo de Trinidad,2,0,,,,,,,RSSSF,rsssf:bol2025:1411,,
-2025-0027,2025,Semifinal,,,,,Universitario de Sucre,Integración del Norte San Juan,2,3,,,,,,,RSSSF,rsssf:bol2025:1414,,
-2025-0028,2025,Semifinal,,,,,Primero de Mayo de Trinidad,Real Potosí,2,1,,,,,,,RSSSF,rsssf:bol2025:1415,,
-2025-0029,2025,Final,,,,,Real Potosí,Integración del Norte San Juan,4,0,,,,,,,RSSSF,rsssf:bol2025:1420,,
-2025-0030,2025,Final,,,,,Integración del Norte San Juan,Real Potosí,1,1,,,,,,,RSSSF,rsssf:bol2025:1423,,
+2024-0001,2024,Mata-mata departamental,,,2024-06-08,,Municipal Tiquipaya,Millonarios de Cochabamba,0,1,,,,,,,RSSSF,rsssf:bol2024:1178,,
+2024-0002,2024,Mata-mata departamental,,,2024-06-09,,Real Trópico,Amanecer,0,0,,,,,,,RSSSF,rsssf:bol2024:1180,,
+2024-0003,2024,Mata-mata departamental,,,2024-06-15,,Amanecer,Real Trópico,3,0,,,,,,,RSSSF,rsssf:bol2024:1183,,
+2024-0004,2024,Mata-mata departamental,,,2024-06-16,,Millonarios de Cochabamba,Municipal Tiquipaya,0,2,,,,,,,RSSSF,rsssf:bol2024:1185,,
+2024-0005,2024,Mata-mata departamental,,,2024-06-22,,Real Trópico,Millonarios de Cochabamba,1,2,,,,,,,RSSSF,rsssf:bol2024:1190,,
+2024-0006,2024,Mata-mata departamental,,,2024-06-22,,Municipal Tiquipaya,Amanecer,2,0,,,,,,,RSSSF,rsssf:bol2024:1195,,
+2024-0007,2024,Mata-mata departamental,,,2024-06-08,,ABB,Deportivo FATIC,2,1,,,,,,,RSSSF,rsssf:bol2024:1216,,
+2024-0008,2024,Mata-mata departamental,,,2024-06-08,,Liga Deportiva El Tejar,Sporting Coroico,1,0,,,,,,,RSSSF,rsssf:bol2024:1217,,
+2024-0009,2024,Mata-mata departamental,,,2024-06-15,,Sporting Coroico,Liga Deportiva El Tejar,0,0,,,,,,,RSSSF,rsssf:bol2024:1220,,
+2024-0010,2024,Mata-mata departamental,,,2024-06-15,,Deportivo FATIC,ABB,2,1,2,3,,,,,RSSSF,rsssf:bol2024:1221,,2-3 pen
+2024-0011,2024,Mata-mata departamental,,,2024-06-09,,Real Potosí,Wilstermann Cooperativas,1,1,,,,,,,RSSSF,rsssf:bol2024:1268,,
+2024-0012,2024,Mata-mata departamental,,,2024-06-09,,Río San Juan Humi,Luis Pavía,5,1,,,,,,,RSSSF,rsssf:bol2024:1269,,
+2024-0013,2024,Mata-mata departamental,,,2024-06-16,,Wilstermann Cooperativas,Real Potosí,0,4,,,,,,,RSSSF,rsssf:bol2024:1272,,
+2024-0014,2024,Mata-mata departamental,,,2024-06-16,,Luis Pavía,Río San Juan Humi,1,2,,,,,,,RSSSF,rsssf:bol2024:1273,,
+2024-0015,2024,Mata-mata departamental,,,2024-06-23,,Luis Pavía,Wilstermann Cooperativas,0,1,,,,,,,RSSSF,rsssf:bol2024:1280,,
+2024-0016,2024,Mata-mata departamental,,,2024-06-29,,Wilstermann Cooperativas,Luis Pavía,1,0,,,,,,,RSSSF,rsssf:bol2024:1283,,
+2024-0017,2024,Mata-mata departamental,,,2024-06-23,,Real Potosí,Río San Juan Humi,2,2,,,,,,,RSSSF,rsssf:bol2024:1290,,
+2024-0018,2024,Mata-mata departamental,,,2024-06-30,,Río San Juan Humi,Real Potosí,0,0,1,4,,,,,RSSSF,rsssf:bol2024:1293,,1-4 pen
+2024-0019,2024,Mata-mata departamental,,,2024-06-16,,García Agreda,Olimpia Chaco Petrolero,2,2,,,,,,,RSSSF,rsssf:bol2024:1326,,
+2024-0020,2024,Mata-mata departamental,,,2024-06-16,,Universitario de Tarija,Ciclón,0,0,,,,,,,RSSSF,rsssf:bol2024:1327,,
+2024-0021,2024,Mata-mata departamental,,,2024-06-23,,Ciclón,Universitario de Tarija,3,0,,,,,,,RSSSF,rsssf:bol2024:1330,,
+2024-0022,2024,Mata-mata departamental,,,2024-06-23,,Olimpia Chaco Petrolero,García Agreda,2,1,,,,,,,RSSSF,rsssf:bol2024:1331,,
+2024-0023,2024,Mata-mata departamental,,,2024-06-30,,García Agreda,Universitario de Tarija,2,0,,,,,,,RSSSF,rsssf:bol2024:1338,,
+2024-0024,2024,Mata-mata departamental,,,2024-07-06,,Universitario de Tarija,García Agreda,4,0,,,,,,,RSSSF,rsssf:bol2024:1341,,
+2024-0025,2024,Mata-mata departamental,,,2024-06-30,,Ciclón,Olimpia Chaco Petrolero,1,7,,,,,,,RSSSF,rsssf:bol2024:1348,,
+2024-0026,2024,Mata-mata departamental,,,2024-07-07,,Olimpia Chaco Petrolero,Ciclón,2,0,,,,,,,RSSSF,rsssf:bol2024:1351,,
+2024-0027,2024,Oitavas de final,,,2024-10-05,,Deportivo FATIC,Universitario de Sucre,0,4,,,,,,,RSSSF,rsssf:bol2024:1413,,
+2024-0028,2024,Oitavas de final,,,2024-10-05,,Wilstermann Cooperativas,Ciudad Nueva Santa Cruz,2,4,,,,,,,RSSSF,rsssf:bol2024:1414,,
+2024-0029,2024,Oitavas de final,,,2024-10-06,,Deportivo Alemán de Chuquisaca,Oruro Royal,0,3,,,,,,,RSSSF,rsssf:bol2024:1416,,
+2024-0030,2024,Oitavas de final,,,2024-10-06,,Real Oruro,Municipal Tiquipaya,2,1,,,,,,,RSSSF,rsssf:bol2024:1417,,
+2024-0031,2024,Oitavas de final,,,2024-10-06,,Olimpia Chaco Petrolero,Amanecer,5,0,,,,,,,RSSSF,rsssf:bol2024:1418,,
+2024-0032,2024,Oitavas de final,,,2024-10-06,,Real Potosí,Alianza Beni,3,1,,,,,,,RSSSF,rsssf:bol2024:1419,,
+2024-0033,2024,Oitavas de final,,,2024-10-06,,Stormers,ABB,1,6,,,,,,,RSSSF,rsssf:bol2024:1420,,
+2024-0034,2024,Oitavas de final,,,2024-10-07,,3 de Febrero de Riberalta,Deportivo Nueva Santa Cruz,1,2,,,,,,,RSSSF,rsssf:bol2024:1422,,
+2024-0035,2024,Oitavas de final,,,2024-11-01,,Ciudad Nueva Santa Cruz,Wilstermann Cooperativas,4,0,,,,,,,RSSSF,rsssf:bol2024:1426,,
+2024-0036,2024,Oitavas de final,,,2024-11-02,,ABB,Stormers,6,0,,,,,,,RSSSF,rsssf:bol2024:1428,,
+2024-0037,2024,Oitavas de final,,,2024-11-02,,Deportivo Nueva Santa Cruz,3 de Febrero de Riberalta,5,1,,,,,,,RSSSF,rsssf:bol2024:1429,,
+2024-0038,2024,Oitavas de final,,,2024-11-02,,Amanecer,Olimpia Chaco Petrolero,1,5,,,,,,,RSSSF,rsssf:bol2024:1430,,
+2024-0039,2024,Oitavas de final,,,2024-11-02,,Universitario de Sucre,Deportivo FATIC,2,2,,,,,,,RSSSF,rsssf:bol2024:1431,,
+2024-0040,2024,Oitavas de final,,,2024-11-03,,Municipal Tiquipaya,Real Oruro,0,0,,,,,,,RSSSF,rsssf:bol2024:1433,,
+2024-0041,2024,Oitavas de final,,,2024-11-03,,Alianza Beni,Real Potosí,2,0,5,4,,,,,RSSSF,rsssf:bol2024:1434,,5-4 pen
+2024-0042,2024,Oitavas de final,,,2024-11-03,,Oruro Royal,Deportivo Alemán de Chuquisaca,5,1,,,,,,,RSSSF,rsssf:bol2024:1435,,
+2024-0043,2024,Quartas de final,,,2024-11-06,,Olimpia Chaco Petrolero,Universitario de Sucre,3,0,,,,Federico Ibarra,,,Wikipédia (es),wikipedia:es_2024:828,,
+2024-0044,2024,Quartas de final,,,2024-11-10,,Universitario de Sucre,Olimpia Chaco Petrolero,5,2,5,3,,Olímpico Patria,,,Wikipédia (es),wikipedia:es_2024:840,,
+2024-0045,2024,Quartas de final,,,2024-11-06,,Real Oruro,Deportivo Nueva Santa Cruz,4,0,,,,Jesús Bermúdez,,,Wikipédia (es),wikipedia:es_2024:856,,
+2024-0046,2024,Quartas de final,,,2024-11-09,,Deportivo Nueva Santa Cruz,Real Oruro,2,0,,,,Samuel Vaca Jiménez,,,Wikipédia (es),wikipedia:es_2024:868,,
+2024-0047,2024,Quartas de final,,,2024-11-06,,ABB,Ciudad Nueva Santa Cruz,3,0,,,,Estádio do Municipal de La Paz,,,Wikipédia (es),wikipedia:es_2024:881,,
+2024-0048,2024,Quartas de final,,,2024-11-10,,Ciudad Nueva Santa Cruz,ABB,2,1,,,,Samuel Vaca Jiménez,,,Wikipédia (es),wikipedia:es_2024:893,,
+2024-0049,2024,Quartas de final,,,2024-11-07,,Oruro Royal,Alianza Beni,3,1,,,,Jesús Bermúdez,,,Wikipédia (es),wikipedia:es_2024:906,,
+2024-0050,2024,Quartas de final,,,2024-11-10,,Alianza Beni,Oruro Royal,5,0,,,,Gran Mamoré,,,Wikipédia (es),wikipedia:es_2024:918,,
+2024-0051,2024,Semifinal,,,2024-11-16,,Real Oruro,Universitario de Sucre,2,2,,,,Jesús Bermúdez,,,Wikipédia (es),wikipedia:es_2024:932,,
+2024-0052,2024,Semifinal,,,2024-11-23,,Universitario de Sucre,Real Oruro,1,2,,,,Olímpico Patria,,,Wikipédia (es),wikipedia:es_2024:944,,(2-0) na página: o placar somado ou o da ida (nota da Wikipédia)
+2024-0053,2024,Semifinal,,,2024-11-15,,ABB,Alianza Beni,8,0,,,,Estádio do Municipal de La Paz,,,Wikipédia (es),wikipedia:es_2024:957,,
+2024-0054,2024,Semifinal,,,2024-11-24,,Alianza Beni,ABB,3,1,,,,Gran Mamoré,,,Wikipédia (es),wikipedia:es_2024:969,,
+2024-0055,2024,Final,,,2024-11-28,,Real Oruro,ABB,2,0,,,,Jesús Bermúdez,,,Wikipédia (es),wikipedia:es_2024:983,,
+2024-0056,2024,Final,,,2024-12-01,,ABB,Real Oruro,3,0,,,,Estádio do Municipal de La Paz,,,Wikipédia (es),wikipedia:es_2024:995,,
+2024-0057,2024,Desempate da promoção (contra a 1ª divisão),,,2024-12-21,,Royal Pari,Real Oruro,4,0,,,,Estadio Ramón Aguilera Costas,,,Wikipédia (es),wikipedia:es_2024:1020,,
+2024-0058,2024,Desempate da promoção (contra a 1ª divisão),,,2024-12-23,,Real Oruro,Royal Pari,,,,,abd,,,,RSSSF,rsssf:bol2024:1110,,"abandonado ou suspenso; não vale na tabela; abandonado aos 81' com 3-0, o Royal Pari saiu de campo; o Real Oruro subiu (RSSSF bol2024 e Wikipédia em espanhol, que dá os gols de Bravo 9', Pérez 34' contra e Gustavo Ribeiro 38')"
+2025-0001,2025,Oitavas de final,,,2025-10-12,,Guadalajara Qaqachaka,Real Potosí,2,0,,,,,,,RSSSF,rsssf:bol2025:1374,,data pelo Soccerway
+2025-0002,2025,Oitavas de final,,,2025-10-11,,Municipal Pucarani,Río San Juan Humi,0,1,,,,,,,RSSSF,rsssf:bol2025:1375,,data pelo Soccerway
+2025-0003,2025,Oitavas de final,,,2025-10-11,,Torre Fuerte,Primero de Mayo de Trinidad,1,3,,,,,,,RSSSF,rsssf:bol2025:1376,,data pelo Soccerway
+2025-0004,2025,Oitavas de final,,,2025-10-11,,Ingenio Fútbol,Municipal Tiquipaya,3,3,,,,,,,RSSSF,rsssf:bol2025:1377,,data pelo Soccerway
+2025-0005,2025,Oitavas de final,,,2025-10-11,,Nueva Cliza,Municipal de Tarija,3,1,,,,,,,RSSSF,rsssf:bol2025:1378,,data pelo Soccerway
+2025-0006,2025,Oitavas de final,,,2025-10-12,,Deportivo Shalón,Integración del Norte San Juan,1,2,,,,,,,RSSSF,rsssf:bol2025:1379,,data pelo Soccerway
+2025-0007,2025,Oitavas de final,,,2025-10-12,,Olympic de Cochabamba,Ciudad Nueva Santa Cruz,1,2,,,,,,,RSSSF,rsssf:bol2025:1380,,data pelo Soccerway
+2025-0008,2025,Oitavas de final,,,2025-10-11,,Fancesa,Universitario de Sucre,1,3,,,,,,,RSSSF,rsssf:bol2025:1381,,data pelo Soccerway
+2025-0009,2025,Oitavas de final,,,2025-10-25,,Real Potosí,Guadalajara Qaqachaka,4,0,,,,,,,RSSSF,rsssf:bol2025:1384,,data pelo Soccerway
+2025-0010,2025,Oitavas de final,,,2025-10-26,,Río San Juan Humi,Municipal Pucarani,1,1,,,,,,,RSSSF,rsssf:bol2025:1385,,data pelo Soccerway
+2025-0011,2025,Oitavas de final,,,2025-10-26,,Primero de Mayo de Trinidad,Torre Fuerte,1,2,,,,,,,RSSSF,rsssf:bol2025:1386,,data pelo Soccerway
+2025-0012,2025,Oitavas de final,,,2025-10-25,,Municipal Tiquipaya,Ingenio Fútbol,4,1,,,,,,,RSSSF,rsssf:bol2025:1387,,data pelo Soccerway
+2025-0013,2025,Oitavas de final,,,2025-10-25,,Municipal de Tarija,Nueva Cliza,0,3,,,,,,,RSSSF,rsssf:bol2025:1388,,data pelo Soccerway
+2025-0014,2025,Oitavas de final,,,2025-10-25,,Integración del Norte San Juan,Deportivo Shalón,4,2,,,,,,,RSSSF,rsssf:bol2025:1389,,data pelo Soccerway
+2025-0015,2025,Oitavas de final,,,2025-10-26,,Ciudad Nueva Santa Cruz,Olympic de Cochabamba,1,0,,,,,,,RSSSF,rsssf:bol2025:1390,,data pelo Soccerway
+2025-0016,2025,Oitavas de final,,,2025-10-26,,Universitario de Sucre,Fancesa,4,1,,,,,,,RSSSF,rsssf:bol2025:1391,,data pelo Soccerway
+2025-0017,2025,Quartas de final,,,2025-11-02,,Ciudad Nueva Santa Cruz,Universitario de Sucre,3,1,,,,,,,RSSSF,rsssf:bol2025:1396,,data pelo Soccerway
+2025-0018,2025,Quartas de final,,,2025-11-01,,Nueva Cliza,Integración del Norte San Juan,1,1,,,,,,,RSSSF,rsssf:bol2025:1397,,data pelo Soccerway
+2025-0019,2025,Quartas de final,,,2025-11-01,,Primero de Mayo de Trinidad,Municipal Tiquipaya,2,0,,,,,,,RSSSF,rsssf:bol2025:1398,,data pelo Soccerway
+2025-0020,2025,Quartas de final,,,2025-11-02,,Real Potosí,Río San Juan Humi,2,0,,,,,,,RSSSF,rsssf:bol2025:1399,,data pelo Soccerway
+2025-0021,2025,Quartas de final,,,2025-11-09,,Universitario de Sucre,Ciudad Nueva Santa Cruz,2,0,5,4,,,,,RSSSF,rsssf:bol2025:1402,,5-4 pen; data pelo Soccerway
+2025-0022,2025,Quartas de final,,,2025-11-09,,Integración del Norte San Juan,Nueva Cliza,3,0,,,,,,,RSSSF,rsssf:bol2025:1403,,data pelo Soccerway
+2025-0023,2025,Quartas de final,,,2025-11-08,,Municipal Tiquipaya,Primero de Mayo de Trinidad,1,0,,,,,,,RSSSF,rsssf:bol2025:1404,,data pelo Soccerway
+2025-0024,2025,Quartas de final,,,2025-11-09,,Río San Juan Humi,Real Potosí,0,0,,,,,,,RSSSF,rsssf:bol2025:1405,,data pelo Soccerway
+2025-0025,2025,Semifinal,,,2025-11-16,,Integración del Norte San Juan,Universitario de Sucre,3,1,,,,,,,RSSSF,rsssf:bol2025:1410,,data pelo Soccerway
+2025-0026,2025,Semifinal,,,2025-11-16,,Real Potosí,Primero de Mayo de Trinidad,2,0,,,,,,,RSSSF,rsssf:bol2025:1411,,data pelo Soccerway
+2025-0027,2025,Semifinal,,,2025-11-23,,Universitario de Sucre,Integración del Norte San Juan,2,3,,,,,,,RSSSF,rsssf:bol2025:1414,,data pelo Soccerway
+2025-0028,2025,Semifinal,,,2025-11-23,,Primero de Mayo de Trinidad,Real Potosí,2,1,,,,,,,RSSSF,rsssf:bol2025:1415,,data pelo Soccerway
+2025-0029,2025,Final,,,2025-11-30,,Real Potosí,Integración del Norte San Juan,4,0,,,,,,,RSSSF,rsssf:bol2025:1420,,data pelo Soccerway
+2025-0030,2025,Final,,,2025-12-07,,Integración del Norte San Juan,Real Potosí,1,1,,,,,,,RSSSF,rsssf:bol2025:1423,,data pelo Soccerway
 2025-0031,2025,Desempate da promoção (contra a 1ª divisão),,,2025-12-21,,Integración del Norte San Juan,ABB,3,1,,,,Estadio Gilberto Parada,,,Wikipédia (es),wikipedia:es_2025:334,,
 2025-0032,2025,Desempate da promoção (contra a 1ª divisão),,,2025-12-23,,ABB,Integración del Norte San Juan,2,0,5,3,,Estadio Municipal,,,Wikipédia (es),wikipedia:es_2025:353,,
 2026-0001,2026,Primeira fase,Beni A,1,2026-05-02,,Germán Busch,Universitario de Beni,1,1,,,,,,,Wikipédia (es),wikipedia:es_2026:477,,
@@ -2456,33 +2456,33 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2026-0376,2026,Segunda fase,E,6,2026-09-27,,Deportivo Tigres,Integración del Norte San Juan,0,1,,,,,,,Wikipédia (es),wikipedia:es_2026:5220,,
 2026-0377,2026,Segunda fase,F,6,2026-09-27,,Primero de Mayo de Trinidad,Ciudad Nueva Santa Cruz,1,2,,,,,,,Wikipédia (es),wikipedia:es_2026:5225,,
 2026-0378,2026,Segunda fase,F,6,2026-09-27,,Guadalajara Qaqachaka,Unión Tarija,1,2,,,,,,,Wikipédia (es),wikipedia:es_2026:5231,,
-2026-0379,2026,Oitavas de final,,,,,Ciudad Nueva Santa Cruz,Mineros Potosí,1,4,,,,,,,Wikipédia (es),wikipedia:es_2026:5287,,chaveamento da Wikipédia: mando presumido
-2026-0380,2026,Oitavas de final,,,,,Mineros Potosí,Ciudad Nueva Santa Cruz,1,4,4,2,,,,,Wikipédia (es),wikipedia:es_2026:5287,,chaveamento da Wikipédia: mando presumido
-2026-0381,2026,Oitavas de final,,,,,Atlético Independiente de Cochabamba,Unión Tarija,0,1,,,,,,,Wikipédia (es),wikipedia:es_2026:5298,,chaveamento da Wikipédia: mando presumido
-2026-0382,2026,Oitavas de final,,,,,Unión Tarija,Atlético Independiente de Cochabamba,0,3,,,,,,,Wikipédia (es),wikipedia:es_2026:5298,,chaveamento da Wikipédia: mando presumido
-2026-0383,2026,Oitavas de final,,,,,Municipal Tiquipaya,San Martín de Yacuiba,0,4,,,,,,,Wikipédia (es),wikipedia:es_2026:5309,,chaveamento da Wikipédia: mando presumido
-2026-0384,2026,Oitavas de final,,,,,San Martín de Yacuiba,Municipal Tiquipaya,3,3,,,,,,,Wikipédia (es),wikipedia:es_2026:5309,,chaveamento da Wikipédia: mando presumido
-2026-0385,2026,Oitavas de final,,,,,26 de Febrero,Deportivo FATIC,0,1,,,,,,,Wikipédia (es),wikipedia:es_2026:5320,,chaveamento da Wikipédia: mando presumido
-2026-0386,2026,Oitavas de final,,,,,Deportivo FATIC,26 de Febrero,0,1,3,4,,,,,Wikipédia (es),wikipedia:es_2026:5320,,chaveamento da Wikipédia: mando presumido
-2026-0387,2026,Oitavas de final,,,,,Empresa Minera Huanuni,Atlético Sucre,5,1,,,,,,,Wikipédia (es),wikipedia:es_2026:5331,,chaveamento da Wikipédia: mando presumido
-2026-0388,2026,Oitavas de final,,,,,Atlético Sucre,Empresa Minera Huanuni,3,1,,,,,,,Wikipédia (es),wikipedia:es_2026:5331,,chaveamento da Wikipédia: mando presumido
-2026-0389,2026,Oitavas de final,,,,,Integración del Norte San Juan,Chaco FC Pando,4,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5342,,chaveamento da Wikipédia: mando presumido
-2026-0390,2026,Oitavas de final,,,,,Chaco FC Pando,Integración del Norte San Juan,2,3,,,,,,,Wikipédia (es),wikipedia:es_2026:5342,,chaveamento da Wikipédia: mando presumido
-2026-0391,2026,Oitavas de final,,,,,Virginia USC,Wilstermann Cooperativas,2,2,,,,,,,Wikipédia (es),wikipedia:es_2026:5353,,chaveamento da Wikipédia: mando presumido
-2026-0392,2026,Oitavas de final,,,,,Wilstermann Cooperativas,Virginia USC,0,2,,,,,,,Wikipédia (es),wikipedia:es_2026:5353,,chaveamento da Wikipédia: mando presumido
-2026-0393,2026,Oitavas de final,,,,,Primero de Mayo de Trinidad,Deportivo Tigres,0,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5364,,chaveamento da Wikipédia: mando presumido
-2026-0394,2026,Oitavas de final,,,,,Deportivo Tigres,Primero de Mayo de Trinidad,3,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5364,,chaveamento da Wikipédia: mando presumido
-2026-0395,2026,Quartas de final,,,,,Mineros Potosí,Atlético Independiente de Cochabamba,1,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5376,,chaveamento da Wikipédia: mando presumido
-2026-0396,2026,Quartas de final,,,,,Atlético Independiente de Cochabamba,Mineros Potosí,1,1,,,,,,,Wikipédia (es),wikipedia:es_2026:5376,,chaveamento da Wikipédia: mando presumido
-2026-0397,2026,Quartas de final,,,,,San Martín de Yacuiba,26 de Febrero,2,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5388,,chaveamento da Wikipédia: mando presumido
-2026-0398,2026,Quartas de final,,,,,26 de Febrero,San Martín de Yacuiba,1,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5388,,chaveamento da Wikipédia: mando presumido
-2026-0399,2026,Quartas de final,,,,,Empresa Minera Huanuni,Integración del Norte San Juan,0,6,,,,,,,Wikipédia (es),wikipedia:es_2026:5400,,chaveamento da Wikipédia: mando presumido
-2026-0400,2026,Quartas de final,,,,,Integración del Norte San Juan,Empresa Minera Huanuni,2,2,,,,,,,Wikipédia (es),wikipedia:es_2026:5400,,chaveamento da Wikipédia: mando presumido
-2026-0401,2026,Quartas de final,,,,,Virginia USC,Deportivo Tigres,0,2,,,,,,,Wikipédia (es),wikipedia:es_2026:5412,,chaveamento da Wikipédia: mando presumido
-2026-0402,2026,Quartas de final,,,,,Deportivo Tigres,Virginia USC,0,2,4,5,,,,,Wikipédia (es),wikipedia:es_2026:5412,,chaveamento da Wikipédia: mando presumido
-2026-0403,2026,Semifinal,,,,,Mineros Potosí,San Martín de Yacuiba,1,2,,,,,,,Wikipédia (es),wikipedia:es_2026:5424,,chaveamento da Wikipédia: mando presumido
-2026-0404,2026,Semifinal,,,,,San Martín de Yacuiba,Mineros Potosí,0,5,,,,,,,Wikipédia (es),wikipedia:es_2026:5424,,chaveamento da Wikipédia: mando presumido
-2026-0405,2026,Semifinal,,,,,Integración del Norte San Juan,Virginia USC,2,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5435,,chaveamento da Wikipédia: mando presumido
-2026-0406,2026,Semifinal,,,,,Virginia USC,Integración del Norte San Juan,2,3,,,,,,,Wikipédia (es),wikipedia:es_2026:5435,,chaveamento da Wikipédia: mando presumido
-2026-0407,2026,Final,,,,,Mineros Potosí,Integración del Norte San Juan,2,2,,,,,,,Wikipédia (es),wikipedia:es_2026:5447,,chaveamento da Wikipédia: mando presumido
-2026-0408,2026,Final,,,,,Integración del Norte San Juan,Mineros Potosí,3,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5447,,chaveamento da Wikipédia: mando presumido
+2026-0379,2026,Oitavas de final,,,2026-10-11,,Mineros Potosí,Ciudad Nueva Santa Cruz,4,1,,,,,,,Wikipédia (es),wikipedia:es_2026:5287,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0380,2026,Oitavas de final,,,2026-10-18,,Ciudad Nueva Santa Cruz,Mineros Potosí,4,1,2,4,,,,,Wikipédia (es),wikipedia:es_2026:5287,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0381,2026,Oitavas de final,,,2026-10-11,,Unión Tarija,Atlético Independiente de Cochabamba,1,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5298,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0382,2026,Oitavas de final,,,2026-10-17,,Atlético Independiente de Cochabamba,Unión Tarija,3,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5298,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0383,2026,Oitavas de final,,,2026-10-11,,San Martín de Yacuiba,Municipal Tiquipaya,4,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5309,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0384,2026,Oitavas de final,,,2026-10-18,,Municipal Tiquipaya,San Martín de Yacuiba,3,3,,,,,,,Wikipédia (es),wikipedia:es_2026:5309,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0385,2026,Oitavas de final,,,2026-10-10,,Deportivo FATIC,26 de Febrero,1,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5320,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0386,2026,Oitavas de final,,,2026-10-17,,26 de Febrero,Deportivo FATIC,1,0,4,3,,,,,Wikipédia (es),wikipedia:es_2026:5320,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0387,2026,Oitavas de final,,,2026-10-11,,Atlético Sucre,Empresa Minera Huanuni,1,5,,,,,,,Wikipédia (es),wikipedia:es_2026:5331,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0388,2026,Oitavas de final,,,2026-10-18,,Empresa Minera Huanuni,Atlético Sucre,1,3,,,,,,,Wikipédia (es),wikipedia:es_2026:5331,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0389,2026,Oitavas de final,,,2026-10-11,,Chaco FC Pando,Integración del Norte San Juan,0,4,,,,,,,Wikipédia (es),wikipedia:es_2026:5342,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0390,2026,Oitavas de final,,,2026-10-17,,Integración del Norte San Juan,Chaco FC Pando,3,2,,,,,,,Wikipédia (es),wikipedia:es_2026:5342,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0391,2026,Oitavas de final,,,2026-10-10,,Wilstermann Cooperativas,Virginia USC,2,2,,,,,,,Wikipédia (es),wikipedia:es_2026:5353,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0392,2026,Oitavas de final,,,2026-10-16,,Virginia USC,Wilstermann Cooperativas,2,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5353,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0393,2026,Oitavas de final,,,2026-10-10,,Deportivo Tigres,Primero de Mayo de Trinidad,0,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5364,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0394,2026,Oitavas de final,,,2026-10-18,,Primero de Mayo de Trinidad,Deportivo Tigres,0,3,,,,,,,Wikipédia (es),wikipedia:es_2026:5364,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0395,2026,Quartas de final,,,2026-10-25,,Mineros Potosí,Atlético Independiente de Cochabamba,1,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5376,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0396,2026,Quartas de final,,,2026-10-31,,Atlético Independiente de Cochabamba,Mineros Potosí,1,1,,,,,,,Wikipédia (es),wikipedia:es_2026:5376,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0397,2026,Quartas de final,,,2026-10-25,,San Martín de Yacuiba,26 de Febrero,2,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5388,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0398,2026,Quartas de final,,,2026-10-30,,26 de Febrero,San Martín de Yacuiba,1,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5388,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0399,2026,Quartas de final,,,2026-10-25,,Integración del Norte San Juan,Empresa Minera Huanuni,6,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5400,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0400,2026,Quartas de final,,,2026-11-01,,Empresa Minera Huanuni,Integración del Norte San Juan,2,2,,,,,,,Wikipédia (es),wikipedia:es_2026:5400,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0401,2026,Quartas de final,,,2026-10-23,,Deportivo Tigres,Virginia USC,2,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5412,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0402,2026,Quartas de final,,,2026-11-01,,Virginia USC,Deportivo Tigres,2,0,5,4,,,,,Wikipédia (es),wikipedia:es_2026:5412,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0403,2026,Semifinal,,,2026-11-08,,San Martín de Yacuiba,Mineros Potosí,2,1,,,,,,,Wikipédia (es),wikipedia:es_2026:5424,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0404,2026,Semifinal,,,2026-11-15,,Mineros Potosí,San Martín de Yacuiba,5,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5424,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0405,2026,Semifinal,,,2026-11-08,,Integración del Norte San Juan,Virginia USC,2,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5435,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0406,2026,Semifinal,,,2026-11-15,,Virginia USC,Integración del Norte San Juan,2,3,,,,,,,Wikipédia (es),wikipedia:es_2026:5435,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0407,2026,Final,,,2026-11-29,,Mineros Potosí,Integración del Norte San Juan,2,2,,,,,,,Wikipédia (es),wikipedia:es_2026:5447,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)
+2026-0408,2026,Final,,,2026-12-05,,Integración del Norte San Juan,Mineros Potosí,3,0,,,,,,,Wikipédia (es),wikipedia:es_2026:5447,,data e mando pelo Soccerway (o chaveamento da Wikipédia não dá nenhum dos dois)

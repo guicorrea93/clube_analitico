@@ -32,6 +32,13 @@ PROMOCAO = wikipedia_jogos.PROMOCAO
 # fases reconhecidas pelo título (a primeira que casa vale); vale para todas as edições
 FASES = [
     (r"(?i)^All Results", ""),   # a lista de resultados vem depois das tabelas de todas as fases: começa na fase regular
+    # parte 3b do parecer de 23/12/2026 (URU3-001, URU3-006, URU3-007): títulos que caíam na fase de cima. A final do título
+    # (1998 "Championship and Promotion Playoff", 1999 "Promotion Final", 2004 "Championship Final") é a "Final"; a final do
+    # Apertura e a do Clausura (2024, 2025) só decidem o vencedor do torneio, com o prefixo dele (nível 0 no importar); a
+    # "Final Promoción" de 2024 (vencedor do Apertura x do Clausura) dá a 2ª vaga de acesso, não o título
+    (r"(?i)^(Promotion Final|Championship Final|Championship and Promotion Playoff)\b", "Final"),
+    (r"(?i)^Apertura Semifinals?\b", "Apertura: Semifinal"), (r"(?i)^Apertura Final\b", "Apertura: Final"),
+    (r"(?i)^Clausura Final\b", "Clausura: Final"), (r"(?i)^Final Promoci[oó]n\b", "Desempate do acesso"),
     (r"(?i)^(Promotion/Relegation Playoff|Promoci[oó]n)", PROMOCAO),
     (r"(?i)^(Relegation Playoff|Relegation Match)", "Desempate do rebaixamento"),
     (r"(?i)^(Promotion Play[- ]?offs?|Playoff for promotion|Second Promotion Playoff|Repechaje|Third Promotion)", "Desempate do acesso"),

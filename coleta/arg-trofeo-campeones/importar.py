@@ -22,7 +22,7 @@ if __name__ == "__main__":
     # D-75 (ARGTC-005, 24/12/2026): artilheiro só onde uma 2ª fonte confere. 2026: a contagem da Wikipédia em espanhol
     # (Driussi, Almada, Montiel, Correa) bate com a ficha da Liga Profesional ("River 4 (Driussi, Almada, Montiel y
     # Correa)", ligaprofesional.ar, 19/12/2026); as outras edições ficam sem artilheiro
-    COPA.artilheiros_2a_fonte = {"2026": "a ficha da Liga Profesional (ligaprofesional.ar)"}
+    COPA.artilheiros_fontes = {"2026": "a ficha da Liga Profesional (ligaprofesional.ar)"}
     supercopas.importar(COPA, supercopas.RAIZ / "docs" / "coleta" / "arg-trofeo-campeones.md")
     # ARGTC-001 (revisão de 23/12/2026): a edição de 2020 teve 3 participantes (Wikipédia em espanhol, "Trofeo de Campeones
     # de la Liga Profesional 2020"; RSSSF arg2020, "Final: TBD" com Boca Juniors x River Plate): o Boca Juniors, já

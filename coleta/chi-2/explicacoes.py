@@ -26,6 +26,25 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     # empates, 50-71)
     ("chile72", 673): ("Bádminton", "San Luis", "o Bádminton caiu em 1971 e não joga 1972; o San Luis é o clube que falta "
                                                "na rodada 25 e a linha dele na tabela fecha com o jogo"),
+    # CHI2-023 (parte 3b, 25/12/2026): autores com erro de digitação da página (o leitor juntava o resto ao nome, sem minuto)
+    ("chile02", 1366): ("Quintanilla 78-pen", "Quintanilla 78pen", "\"78-pen\": pênalti aos 78'"),
+    ("chile02", 1756): ("Jirón 39pe,", "Jirón 39pen,", "\"39pe\": pênalti aos 39'"),
+    ("chile03", 1938): ("[abandoned in 83';", "[abandoned in 83'; result stood]",
+                        "o \"result stood]\" da linha de baixo (a dos autores) é o fim da nota do jogo"),
+    ("chile03", 1939): ("Sergio Núñez 53]                   result stood]", "Sergio Núñez 53]",
+                        "o \"result stood]\" vai para a nota do jogo (linha de cima)"),
+    ("chile05", 1573): ("David Bascuñant 82pe]", "David Bascuñant 82pen]", "\"82pe\": pênalti aos 82'"),
+    ("chile05", 1743): ("Leonardo Bascur 33)9]", "Leonardo Bascur]", "\"33)9\": minuto ilegível (33 ou 39), fica sem minuto"),
+    ("chile05", 1836): ("[abandoned in 91'; score", "[abandoned in 91'; score stood]",
+                        "o \"stood]\" da linha de baixo (a dos autores) é o fim da nota do jogo"),
+    ("chile05", 1837): ("Cristián Vera 90]            stood]", "Cristián Vera 90]", "o \"stood]\" vai para a nota do jogo"),
+    ("chile06", 1510): ("Héctor Pericás 26)]", "Héctor Pericás 26]", "parêntese que sobra"),
+    ("chile06", 1901): ("Carlos Galdames 20)]", "Carlos Galdames 20]", "parêntese que sobra"),
+    ("chile07", 1777): ("Marco González 86}", "Marco González 86]", "\"}\" no lugar do \"]\""),
+    ("chile09", 1743): ("Carlos Escudero 34] ´", "Carlos Escudero 34]", "acento solto depois do colchete"),
+    ("chile09", 2192): ("Pablo López   [38]", "Pablo López 38]", "colchete a mais antes do minuto"),
+    ("chile2010", 1658): ("Marcelo Corrales 1 (40\")]", "Marcelo Corrales]",
+                          "\"1 (40\\\")\": minuto ilegível (1 ou 40), fica sem minuto"),
 }
 CORRIGE: dict[tuple[str, str], dict] = {
     # CHI2-016: o 0-3 do San Marcos contra o Barnechea (25/07/2021) é do tribunal; em campo, 2-1 (transfermarkt): D-59
@@ -33,6 +52,53 @@ CORRIGE: dict[tuple[str, str], dict] = {
                                     "motivo": "0-3 do Tribunal de Disciplina da ANFP (\"San Marcos de Arica fue sancionado con "
                                               "un marcador de 0-3 frente a Barnechea\", " + _SANCOES_21 + "); em campo 2-1 "
                                               "(transfermarkt)"},
+    # CHI2-016 (parte 3b, 25/12/2026; D-59): jogos de mesa de 2023 e 2024 que a Wikipédia dá com o placar do tribunal
+    ("2023", "wiki-es_2023:2678"): {"gm": 0, "gv": 0, "esp": "wo_v",
+                                    "motivo": "0-3 do Tribunal de Disciplina da ANFP (05/10/2023: o La Serena escalou Henry "
+                                              "Sanhueza, suspenso); em campo 0-0 (nota da Wikipédia em espanhol, Primera B de "
+                                              "Chile 2023)"},
+    **{("2024", f"wiki-es_2024:{n}"): {"gm": None, "gv": None, "esp": esp,
+                                       "obs": f"não disputado (cancelado): o Tribunal Autónomo de Disciplina deu a vitória ao "
+                                              f"{venc} (\"Barnechea es perdedor de este partido por el marcador de 3 - 0\")",
+                                       "motivo": "cancelado; 0-3 do Tribunal Autónomo de Disciplina contra o Barnechea (nota "
+                                                 "da Wikipédia em espanhol, Primera B de Chile 2024): W.O. sem gols (D-59)"}
+       for n, esp, venc in ((2170, "wo_v", "Deportes Recoleta"), (2228, "wo_m", "Rangers de Talca"),
+                            (2288, "wo_v", "Deportes La Serena"))},
+    ("2024", "wiki-es_2024:2896"): {"gm": None, "gv": None, "esp": "wo_v",
+                                    "obs": "não disputado (falta de garantias de segurança): o Tribunal deu a vitória à "
+                                           "Universidad de Concepción (\"Santiago Wanderers es perdedor de este partido por el "
+                                           "marcador de 0 - 3\")",
+                                    "motivo": "não disputado; 0-3 do tribunal contra o Santiago Wanderers (nota da Wikipédia em "
+                                              "espanhol, Primera B de Chile 2024): W.O. sem gols (D-59)"},
+    # CHI2-017 (parte 3b): a Wikipédia dá La Serena 2-1 Santiago Morning (31/07/2024); a tabela da RSSSF (chile2024:793), a
+    # da própria Wikipédia (es_2024, gf_SER=42, gc_SER=15) e o transfermarkt dão 1-0 (com o 2-1 as duas tabelas não fecham
+    # por um gol de cada lado)
+    ("2024", "wiki-es_2024:2217"): {"gm": 1, "gv": 0,
+                                    "motivo": "1-0 pela tabela da RSSSF (chile2024:793), pela tabela da própria Wikipédia "
+                                              "(Deportes La Serena 42-15, Santiago Morning 35-35) e pelo transfermarkt; a "
+                                              "linha do jogo na Wikipédia dá 2-1"},
+    # 2002 (o "Sixth Place Playoff" do grupo A, CHI2-024 da parte 3a): Deportes Melipilla x Deportes La Serena, empatados em
+    # 6º (17 pontos), jogaram a vaga em 15/09 ("Sixth Place Playoff [Sep 15 in Viña del Mar; played with youth teams]",
+    # chile02:1658): desempate, fora da tabela do grupo e da campanha
+    ("2002", "chile02:1659"): {"fase": "Desempate do 6º lugar", "grupo": "", "rodada": None,
+                               "motivo": "\"Sixth Place Playoff\" (chile02:1658), desempate entre os empatados em 6º do grupo A: "
+                                         "fora da tabela do grupo (que fecha com os 14 jogos de cada um)"},
+}
+# CHI2-018 (parte 3b, 25/12/2026; D-75): artilheiro só onde a lista "Goleadores por torneo" da Wikipédia em espanhol (artigo
+# "Liga de Ascenso de Chile", es_principal.txt) e a página da temporada da RSSSF dão o mesmo jogador com os mesmos gols. Nas
+# outras temporadas a RSSSF não tem artilheiro (1952-1995: "list of topscorers" é a da 1ª divisão), dá só o de um torneio
+# (2000, 2008, 2011, 2013 Transición) ou outro número (2009: Vildozo 26 x 27; 2010: Pereyra 17 x 19); 1997 e 1998 a es não tem.
+# temporada -> (jogador, clube como na RSSSF, gols, página:linha da RSSSF)
+ARTILHEIROS_D75: dict[str, tuple[str, str, int, str]] = {
+    "1996": ("Sergio Salgado", "Cobresal", 27, "chile96:1153"),
+    "1999": ("Marco Olea", "Prov. Osorno", 22, "chile99:1364"),
+    "2001": ("Carlos Cáceres", "Antofagasta", 23, "chile01:1201"),
+    "2002": ("Rodrigo Garrido", "Dep. La Serena", 25, "chile02:2192"),
+    "2003": ("Claudio Videla", "O'Higgins", 23, "chile03:2132"),
+    "2004": ("Claudio Videla", "O'Higgins", 18, "chile04:2362"),
+    "2005": ("Esteban Paredes", "Stgo. Morning", 25, "chile05:2250"),
+    "2006": ("Patricio Morales", "Lota Schwager", 18, "chile06:2063"),
+    "2007": ("Mario Núñez", "P. Osorno", 19, "chile07:2175"),
 }
 TABELAS_FORA: dict[tuple[str, str], str] = {
     ("2020", "wiki-es_2020:2798"): "tabela da Wikipédia com vitórias, empates e derrotas zerados (a da RSSSF, chile2020, "
@@ -144,3 +210,32 @@ LINHAS_NAO_LIDAS.update({
         "chilecup85:128: a página não traz V, E e D do Santiago Wanderers na Zona Norte de 1985 (só J 18, gols 23-19 e 18 "
         "pontos; sem como saber a divisão): a linha fica fora da tabela; o clube entra pela Liguilla Ascenso Norte",
 })
+
+# parte 3b do parecer de 23/12/2026 (25/12/2026): o que se soma ao relatório de cada edição
+for _t, _x in {
+    "1975": ["CHI2-018 (D-75): o artilheiro da ficha da Wikipédia em espanhol (Jaime Fonseca, 24) saiu: fonte única (a "
+             "RSSSF não tem o artilheiro da 2ª divisão de 1975)."],
+    "2002": ["CHI2-023: autores com erro de digitação da página (\"78-pen\", \"39pe\") corrigidos no texto (CONSERTA_TEXTO).",
+             "O \"Sixth Place Playoff\" do grupo A (Deportes Melipilla 2-1 Deportes La Serena, 15/09, em Viña del Mar, com "
+             "juvenis; chile02:1658) é desempate do 6º lugar: sai da tabela do grupo e da campanha."],
+    "2014/15": ["CHI2-025: as datas dos jogos da fase regular vêm do anexo da Wikipédia em espanhol (\"Anexo:Primera B de "
+                "Chile 2014-2015 - Resultados de la Fase Regular\", es_2014-15-resultados.txt), pelo mesmo mandante, "
+                "visitante e placar."],
+    "2015/16": ["CHI2-026: as liguillas pós-temporada da Wikipédia em espanhol são do Apertura (\"primera rueda\") e do "
+                "Clausura (\"segunda rueda\"): \"Apertura: Semifinal/Final\" e \"Clausura: Semifinal/Final\"; a \"Final de la "
+                "Liguilla por el 2º Ascenso\" (Everton x Deportes Puerto Montt) é a \"Final da promoção\"."],
+    "2017 Transición": ["CHI2-025: os pênaltis da volta da final da promoção (Santiago Wanderers 0-1 Unión La Calera, 4-5) já "
+                        "estavam no pacote desde a parte 1c (leitor comum da Wikipédia, {{small}})."],
+    "2023": ["CHI2-016: La Serena x Deportes Iquique (23/09) foi 0-0 em campo; o Tribunal de Disciplina deu o 0-3 ao Iquique "
+             "(La Serena escalou um suspenso): sem gols, pontos para o Iquique (D-59).",
+             "CHI2-017: Deportes Puerto Montt 0-0 Cobreloa e San Luis 1-0 Deportes Temuco (06/03) ficam: a tabela da RSSSF "
+             "(chile2023) fecha com os dois placares da Wikipédia; o transfermarkt (1-2 e 0-3) fica sozinho."],
+    "2024": ["CHI2-016: os três jogos cancelados do Barnechea (com Recoleta, Rangers e La Serena) e Santiago Wanderers x "
+             "Universidad de Concepción (não disputado) são decisão do tribunal: W.O. sem gols (D-59), com a nota.",
+             "CHI2-017: La Serena x Santiago Morning (31/07) é 1-0 (tabela da RSSSF, tabela da Wikipédia e transfermarkt), "
+             "não 2-1 como a linha do jogo na Wikipédia."],
+    **{t: ["CHI2-023: autores com erro de digitação da página (colchete, parêntese ou \"pe\" a mais) corrigidos no texto "
+           "(CONSERTA_TEXTO); \"result stood\" vai para a nota do jogo."] for t in ("2003", "2005", "2006", "2007", "2009",
+                                                                                   "2010")},
+}.items():
+    EXPLICACOES.setdefault(_t, []).extend(_x)

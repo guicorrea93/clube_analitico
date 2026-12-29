@@ -49,6 +49,7 @@ class Edicao:
     tabelas: list[tuple[str, int, int | None]] = field(default_factory=list)   # trechos lidos só pelas tabelas
     ranking: tuple[str, int, int] | None = None   # "Final Ranking" da RSSSF (1991-1998): a ordem oficial da classificação
     torneio: str = ""                   # torneio do ano que é edição à parte (2025-I: "Apertura"): só as fases dele, sem o prefixo
+    fases_do_ano: tuple[str, ...] = ()   # com torneio: fases da página sem o prefixo de torneio que entram nesta edição (RC5-136)
 
     @property
     def pontos_vitoria(self) -> int:
@@ -124,10 +125,14 @@ EDICOES: list[Edicao] = [
     _e("2026-I", 2026, 2026, [], "Primera B 2026-I (Torneo Apertura)", wiki="2026", torneio="Apertura",
        campeao_rsssf="Envigado",
        obs="Torneo Apertura: campeão Envigado, vice Real Cartagena (Wikipédia em espanhol; a lista da RSSSF vai até 2025)"),
+    # RC5-136 (25/12/2026): o repechaje do 2º acesso (Envigado, campeão do Apertura, x Real Cartagena, 2º da reclassificação;
+    # es_2026.txt, "Repechaje por el segundo ascenso": 1-0 em 04/12 e 2-0 em 08/12/2026) foi jogado depois do Finalización
+    # e vai nesta edição, na fase "Desempate do acesso" (como em 2022)
     _e("2026-II", 2026, 2026, [], "Primera B 2026-II (Torneo Finalización)", wiki="2026", torneio="Finalización",
-       campeao_rsssf="Deportes Quindío",
+       fases_do_ano=("Desempate do acesso",), campeao_rsssf="Deportes Quindío",
        obs="Torneo Finalización: campeão Deportes Quindío, vice Boca Juniors de Cali (Wikipédia em espanhol); subiram o "
-           "Quindío (1º da reclassificação) e o Real Cartagena (repescagem contra o Envigado)"),
+           "Quindío (1º da reclassificação) e o Real Cartagena (repescagem contra o Envigado, 1-0 e 2-0 para o Real "
+           "Cartagena, na fase \"Desempate do acesso\")"),
 ]
 assert len(EDICOES) == 40, len(EDICOES)
 _RANKING = {"1991": ("col91", 115, 125), "1992": ("col92", 139, 151), "1993": ("col93", 144, 158), "1994": ("col94", 150, 164),

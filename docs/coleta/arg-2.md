@@ -92,7 +92,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 | 1960 | 18 | 306 (306) | 1080 | 0 | 0 / 1 | Los Andes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1961 | 18 | 306 (306) | 928 | 0 | 0 / 1 | Quilmes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1962 | 18 | 306 (306) | 1014 | 0 | 0 / 1 | Banfield | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1963 | 17 | 278 (278) | 924 | 0 | 2 / 0 | Ferro Carril Oeste | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1963 | 17 | 278 (278) | 924 | 0 | 2 / 0 | Ferro Carril Oeste | RSSSF (arg2-63) |
 | 1964 | 24 | 340 (340) | 978 | 0 | 3 / 1 | Lanús | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1965 | 23 | 506 (506) | 1422 | 0 | 0 / 1 | Colón | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1966 | 22 | 480 (480) | 1238 | 0 | 0 / 1 | Unión | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -143,7 +143,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 | 2010/11 | 20 | 380 (380) | 823 | 817 | 1 / 0 | Atlético Rafaela | RSSSF (arg2011) |
 | 2011/12 | 20 | 384 (384) | 836 | 828 | 1 / 1 | River Plate | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2012/13 | 20 | 380 (380) | 776 | 769 | 0 / 1 | Rosario Central | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2013/14 | 22 | 463 (463) | 986 | 737 | 1 / 0 | Banfield | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2013/14 | 22 | 463 (463) | 986 | 737 | 1 / 0 | Banfield | RSSSF (arg2014) |
 | 2014 Zona A | 11 | 113 (113) | 209 | 205 | 2 / 0 | None | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2014 Zona B | 11 | 111 (111) | 238 | 231 | 2 / 0 | None | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2015 | 22 | 469 (469) | 994 | 940 | 3 / 1 | Atlético Tucumán | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -1014,13 +1014,12 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1963
 
-- vice pela lista oficial: Sarmiento (a tabela o punha em 4º)
+- vice pela lista oficial: Sarmiento (a tabela o punha em 3º)
 
 ### 1964
 
 - tabela publicada x jogos — arg2-64:24: Temperley tabela [22, 15, 4, 3, 39, 18] jogos [22, 15, 4, 3, 38, 18] — a outra tabela publicada (arg2-64) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg2-64:24: El Porvenir tabela [22, 6, 3, 13, 30, 44] jogos [22, 6, 3, 13, 30, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- vice pela lista oficial: Platense (a tabela o punha em 6º)
 
 ### 1965
 

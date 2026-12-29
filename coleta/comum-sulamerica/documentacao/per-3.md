@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 - **Edições:** 20, de 2006 a 2026; 0 sem jogos.
 - **Jogos:** 1474 (1471 com placar); **gols:** 4401; **gols com autor:** 3 (0%); **cartões:** 0.
-- **Clubes:** 259; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 258; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 20 edições; **tabelas publicadas guardadas para conferência:** 130 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 8c115538f.
+- **No banco:** ainda não; **último commit do pacote:** e9465198d.
 - **Observação da competição:** 3º nível peruano de 2006 a 2026: a Copa Perú (2006-2024; 2020 sem torneio), torneio amador nacional cujo campeão sobe à 1ª divisão e o vice à 2ª, e a Liga 3 (2025 em diante). Da Copa Perú, só o mata-mata da Etapa Nacional (repescagem ou dezesseis avos até a final ou a fase final); as etapas distrital, provincial, departamental e regional e a primeira fase nacional ficam de fora. A Liga 3 inteira. Times B dos clubes da 1ª entram como clube à parte ("<clube> (reservas)").
 
 ## 2. Edições, fontes e regras
@@ -219,12 +219,14 @@ Registradas em `coleta/per-3/explicacoes.py`; cada uma também aparece no relat�
 - **2025:** Ecosem Pasco 3-0 Rauker FC (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
 - **2025:** Deportivo Municipal Pangoa 3-0 Rauker FC (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 38)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 41)
 
 - **2006:** Copa Perú: só o mata-mata da Etapa Nacional (opção B); a Etapa Regional e as etapas distrital, provincial e departamental ficam de fora; das oitavas à final.
 - **2006:** ida e volta numa linha só na RSSSF ("Nov 04/12  A - B  1-0 / 0-1"): os dois placares do lado do primeiro clube; a volta na casa do segundo (mando presumido), na segunda data; os pênaltis vão na volta
+- **2006:** placar da RSSSF x Wikipédia em espanhol, sem 3ª fonte (PER3-011): fica a RSSSF, com o mesmo classificado nas duas: Universidad Andina 3-0 Senati FC (es 3-1)
 - **2007:** Copa Perú: só o mata-mata da Etapa Nacional (opção B); a Etapa Regional e as etapas distrital, provincial e departamental ficam de fora; das oitavas à final.
 - **2007:** ida e volta numa linha só na RSSSF ("Nov 04/12  A - B  1-0 / 0-1"): os dois placares do lado do primeiro clube; a volta na casa do segundo (mando presumido), na segunda data; os pênaltis vão na volta
+- **2007:** placar da RSSSF x Wikipédia em espanhol, sem 3ª fonte (PER3-011): fica a RSSSF, com o mesmo classificado nas duas: Sport Vallejo 1-0 Sport Pizarro (es 2-1), Cooperativa Bolognesi 1-1 Deportivo Hospital (es 0-1) e Juan Aurich 1-0 Sport Vallejo (es 2-0)
 - **2008:** Copa Perú: só o mata-mata da Etapa Nacional (opção B); a Etapa Regional e as etapas distrital, provincial e departamental ficam de fora; das oitavas às quartas e a fase final (um quadrangular em Lima: a "Final" da página).
 - **2008:** ida e volta numa linha só na RSSSF ("Nov 04/12  A - B  1-0 / 0-1"): os dois placares do lado do primeiro clube; a volta na casa do segundo (mando presumido), na segunda data; os pênaltis vão na volta
 - **2009:** Copa Perú: só o mata-mata da Etapa Nacional (opção B); a Etapa Regional e as etapas distrital, provincial e departamental ficam de fora; das oitavas à final.
@@ -239,6 +241,7 @@ Registradas em `coleta/per-3/explicacoes.py`; cada uma também aparece no relat�
 - **2013:** ida e volta numa linha só na RSSSF ("Nov 04/12  A - B  1-0 / 0-1"): os dois placares do lado do primeiro clube; a volta na casa do segundo (mando presumido), na segunda data; os pênaltis vão na volta
 - **2014:** Copa Perú: só o mata-mata da Etapa Nacional (opção B); a Etapa Regional e as etapas distrital, provincial e departamental ficam de fora; das oitavas à final.
 - **2014:** ida e volta numa linha só na RSSSF ("Nov 04/12  A - B  1-0 / 0-1"): os dois placares do lado do primeiro clube; a volta na casa do segundo (mando presumido), na segunda data; os pênaltis vão na volta
+- **2014:** placar da RSSSF x Wikipédia em espanhol, sem 3ª fonte (PER3-011): fica a RSSSF, com o mesmo classificado nas duas: Juventud América 2-2 Sport Loreto (es 0-0)
 - **2015:** Copa Perú: só o mata-mata da Etapa Nacional (opção B); a primeira fase nacional (a tabela de 50 clubes, sem os jogos na página) e as etapas distrital, provincial e departamental ficam de fora; da repescagem (segunda fase) à final.
 - **2015:** ida e volta numa linha só na RSSSF ("Nov 04/12  A - B  1-0 / 0-1"): os dois placares do lado do primeiro clube; a volta na casa do segundo (mando presumido), na segunda data; os pênaltis vão na volta
 - **2016:** Copa Perú: só o mata-mata da Etapa Nacional (opção B); a primeira fase nacional (a tabela de 50 clubes, sem os jogos na página) e as etapas distrital, provincial e departamental ficam de fora; da repescagem às quartas e a fase final (um quadrangular: a "Final" da página).

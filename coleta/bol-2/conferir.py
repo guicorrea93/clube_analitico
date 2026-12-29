@@ -1,4 +1,4 @@
-"""Conferência de cada edição da per-2: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF.
+"""Conferência de cada edição da bol-2 (código copiado da per-2; BOL2-023): nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF.
 
 Uso: python coleta/bol-2/conferir.py [temporada ...]   (sem temporada: todas; mostra só as edições com problema)
      python coleta/bol-2/conferir.py -v 2005             (detalha a edição)
@@ -31,7 +31,7 @@ def eh_mata(f: str) -> bool:
     if f.startswith("Finaliza"):
         return False
     return f.startswith(("Final", "Semifinal", "Desempate", "Oitavas", "Quartas", "Repechaje", "Quadrangula", "Hexagonal",
-                         "Octogonal", "Pentagona", "Triangula"))
+                         "Octogonal", "Pentagona", "Triangula", "Mata-mata"))
 
 
 def soma(jogos: list, clubes: set[str]) -> dict[str, list[int]]:

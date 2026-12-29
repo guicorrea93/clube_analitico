@@ -90,6 +90,15 @@ EXPLICACOES: dict[str, list[str]] = {
              "nome de 2026. O José María Arguedas (junho) e o Corazón de León (agosto) foram excluídos pela LINFA: os jogos "
              "que faltavam saem 0-3 (\"awarded\")."],
 }
+# PER3-011 (parte 3b do parecer de 23/12/2026): placares de volta da RSSSF que a Wikipédia em espanhol dá de outro jeito;
+# o classificado é o mesmo nas duas. Sem 3ª fonte (a Wikipédia em inglês e os espelhos copiam a es; a busca em 25/12/2026 não
+# achou súmula nem notícia dos jogos): fica a RSSSF, fonte de base de todos os jogos da edição
+_PER3_011 = "placar da RSSSF x Wikipédia em espanhol, sem 3ª fonte (PER3-011): fica a RSSSF, com o mesmo classificado nas duas"
+for _a, _jogos in {"2006": "Universidad Andina 3-0 Senati FC (es 3-1)",
+                   "2007": "Sport Vallejo 1-0 Sport Pizarro (es 2-1), Cooperativa Bolognesi 1-1 Deportivo Hospital (es 0-1) e "
+                           "Juan Aurich 1-0 Sport Vallejo (es 2-0)",
+                   "2014": "Juventud América 2-2 Sport Loreto (es 0-0)"}.items():
+    EXPLICACOES[_a] = EXPLICACOES.get(_a, []) + [f"{_PER3_011}: {_jogos}"]
 
 
 # revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o

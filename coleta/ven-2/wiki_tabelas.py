@@ -23,7 +23,11 @@ import wikipedia_jogos as wj  # noqa: E402
 _FORA = r"(?i)reclasificaci|descenso|promedio|evoluci|goleador|asistencia|p[uú]blico|estad[ií]stica|tabla acumulada|general"
 _COL = {"jj": "j", "jg": "v", "je": "e", "jp": "d", "pj": "j", "partidos jugados": "j", "pg": "v", "partidos ganados": "v", "g": "v", "pe": "e", "partidos empatados": "e",
         "e": "e", "pp": "d", "p": "d", "partidos perdidos": "d", "gf": "gp", "goles a favor": "gp", "gc": "gc", "goles en contra": "gc",
-        "pts": "pts", "pts.": "pts", "puntos": "pts", "equipo": "nome", "club": "nome", "equipos": "nome"}
+        "pts": "pts", "pts.": "pts", "puntos": "pts", "equipo": "nome", "club": "nome", "equipos": "nome",
+        "equipos de fútbol": "nome"}   # VEN2-021 (parte 3b): a tabela da "Serie de Ascenso 2015"
+# VEN2-005 (parte 3b): páginas em que a "Tabla acumulada" por grupo é a 1ª fase inteira (2016: Apertura + Clausura, 28 jogos,
+# 3 grupos de 8; a tabela geral de 24 clubes sai): {chave: título da seção}
+ACUMULADA_POR_GRUPO = {"2016": "Tabla acumulada 2016"}
 
 
 def _fase(tit: dict[int, str]) -> tuple[str, str]:
@@ -93,7 +97,15 @@ def tabelas(chave: str) -> list[Tabela]:
                     prof += 1
                 elif ls[i].strip().startswith("|}"):
                     prof -= 1
-            if not re.search(_FORA, secao) and wj.fase_de(tit) != wj.FORA_ESCOPO:
+            acum = (chave in ACUMULADA_POR_GRUPO and tit.get(2) == ACUMULADA_POR_GRUPO[chave] and
+                    re.match(r"Grupo ", tit.get(3, "")) and 4 not in tit)
+            if acum:   # VEN2-005: a tabela acumulada de cada grupo é a 1ª fase (fase "", o grupo do título)
+                for ini_f, corpo_f in _folhas(corpo, ini):
+                    t = _wikitable(corpo_f, ini_f, tit, secao, chave)
+                    if t:
+                        t.fase, t.grupo = "", wj.grupo_de(tit)
+                        saida.append(t)
+            elif not re.search(_FORA, secao) and wj.fase_de(tit) != wj.FORA_ESCOPO:
                 # ven-2: tabela de layout com a classificação e a matriz de confrontos lado a lado ("{| width=100%"): cada
                 # tabela de dentro é lida sozinha (juntas, as linhas da matriz entravam na classificação)
                 for ini_f, corpo_f in _folhas(corpo, ini):

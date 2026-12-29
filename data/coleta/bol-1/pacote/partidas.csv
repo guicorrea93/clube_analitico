@@ -8321,7 +8321,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0316,2024,Clausura,,30,2024-12-21,15:00,Always Ready,Aurora,2,3,,,,,,,RSSSF,rsssf:bol2024:1062 espn:725036,,
 2024-0317,2024,Clausura,,30,2024-12-21,15:00,Real Tomayapo,Oriente Petrolero,4,3,,,,,,,RSSSF,rsssf:bol2024:1064 espn:725037,,
 2024-0318,2024,Clausura,,30,2024-12-21,17:30,Jorge Wilstermann,Independiente Petrolero,3,2,,,,Estadio Félix Capriles,Cochabamba,,RSSSF,rsssf:bol2024:1067 espn:725038,,
-2024-0319,2024,Final,,30,2024-12-22,17:00,San Antonio Bulo Bulo,Bolívar,0,2,,,,Estadio Félix Capriles,Cochabamba,,RSSSF,rsssf:bol2024:1100 espn:727541,,
+2024-0319,2024,Final,,,2024-12-22,17:00,San Antonio Bulo Bulo,Bolívar,0,2,,,,Estadio Félix Capriles,Cochabamba,,RSSSF,rsssf:bol2024:1100 espn:727541,,
 2025-0001,2025,Fase única,,1,2025-03-28,15:00,Universitario de Vinto,Guabirá,4,2,,,,Estadio Félix Capriles,Cochabamba,,RSSSF,rsssf:bol2025:51 espn:734995,,
 2025-0002,2025,Fase única,,1,2025-03-28,17:30,Nacional Potosí,Always Ready,0,1,,,,Estadio Víctor Agustín Ugarte,Potosí,,RSSSF,rsssf:bol2025:54 espn:734996,,
 2025-0003,2025,Fase única,,1,2025-03-28,20:00,Bolívar,Real Oruro,3,1,,,,Estadio Hernando Siles,La Paz,,RSSSF,rsssf:bol2025:56 espn:734997,,

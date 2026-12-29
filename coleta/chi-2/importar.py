@@ -35,7 +35,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao, PASTA_DADOS  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes, ranking, fim_padrao, linhas as linhas_rsssf  # noqa: E402
-from rsssf_sul import chave  # noqa: E402
+from rsssf_sul import chave, nota_intervalo  # noqa: E402
 
 PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"
 # ordem das fases (quanto maior, mais longe o clube chegou). Os torneios do ano (Apertura e Clausura) ficam no nível 0 e as
@@ -58,6 +58,7 @@ WIKI: dict[str, str] = {}
 TOPS: dict[str, list] = {}
 TOPS_ES: dict[str, tuple[list[str], int]] = {}
 TOPS_FICHA: dict[str, tuple[str, list[str], int]] = {}   # ven-2: campeoes_wiki.artilheiros()
+ARTILHEIROS_D75: dict[str, tuple[str, str, int, str]] = {}   # CHI2-018 (parte 3b): explicacoes.ARTILHEIROS_D75
 BONUS: dict[str, dict[str, str]] = {}   # CO-016: temporada -> clube -> observação do bônus da fase final
 
 
@@ -115,6 +116,72 @@ def acerta_grupos(e: Edicao, p: dict) -> None:
 # (Unión La Calera x Santiago Wanderers, o último da 1ª divisão) é a promoção contra a 1ª; a semifinal (San Marcos x La
 # Calera) é interna da 2ª e fica
 RENOMEIA_FASE: dict[tuple[str, str], str] = {("2017 Transición", "Final"): PROMOCAO}
+# CHI2-026 (parte 3b, 25/12/2026): 2015/16, a fase pela seção da página da Wikipédia (es_2015-16): a "Liguilla Postemporada:
+# primera rueda" (linhas 2060-2258) e o "Reducido Postemporada: segunda rueda" (3825-4032) são do Apertura e do Clausura; a
+# "Final de la Liguilla por el 2º Ascenso" (4033-4565), entre os dois vencedores, é a final da promoção. Antes os 13 jogos
+# viravam uma "Semifinal" (8) e uma "Final" (5, com 4 clubes). (temporada, chave da página) -> [(linha inicial, final, fase;
+# "{}" = a fase lida)]
+RENOMEIA_FAIXA: dict[tuple[str, str], list[tuple[int, int, str]]] = {
+    ("2015/16", "es_2015-16"): [(2060, 2258, "Apertura: {}"), (3825, 4032, "Clausura: {}"), (4033, 4565, "Final da promoção")],
+}
+# CHI2-025 (parte 3b): datas da fase regular pelo anexo da Wikipédia (baixar_wikipedia.py 2014-15-resultados): temporada ->
+# chave do anexo. Só em jogo sem data, com o mesmo mandante, visitante e placar (e a mesma rodada, quando o par se repete)
+DATAS_ANEXO = {"2014/15": "2014-15-resultados"}
+
+
+def _nome_wiki(s: str) -> str:
+    links = [m for m in re.findall(r"\[\[([^\]]+)\]\]", s) if not re.match(r"(?i)(archivo|file|imagen):", m)]
+    return links[-1].split("|")[-1].strip() if links else re.sub(r"\[\[.*?\]\]|\{\{.*?\}\}|'''", "", s).strip()
+
+
+def datas_anexo(e: Edicao, jogos: list[dict], log: list[str]) -> dict[int, str]:
+    """{id(jogo): data} pelos {{partidos}} do anexo (fecha = "2 de agosto de 2014, 16:00"; "Fecha N" no título)."""
+    from wikipedia_jogos import MESES
+    arq = PASTA_DADOS / "wikipedia" / f"es_{DATAS_ANEXO[e.temporada]}.txt"
+    ls = arq.read_text(encoding="utf-8").splitlines()
+    anexo, rodada, campos = [], None, None
+    for k, l in enumerate(ls):
+        if m := re.match(r"^=+\s*Fecha (\d+)\s*=+", l.strip()):
+            rodada = int(m.group(1))
+        if re.match(r"(?i)^\{\{partidos", l.strip()):
+            campos = {"linha": k, "rodada": rodada}
+            continue
+        if campos is not None:
+            if mc := re.match(r"^\|\s*(\w+)\s*=\s*(.*)$", l):
+                campos[mc.group(1).lower()] = mc.group(2)
+            if l.strip() == "}}":
+                anexo.append(campos)
+                campos = None
+    por_par: dict[tuple, list[dict]] = defaultdict(list)
+    for a in anexo:
+        # o placar pode vir dentro de um link ("[[Clásico del Maule|1:1''' (1:1)]]")
+        res = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", a.get("resultado", ""))
+        mp = re.match(r"^\s*(\d+)\s*:\s*(\d+)", res)
+        md = re.search(r"(\d{1,2}) de ([a-zé]+) de (\d{4})", a.get("fecha", "").lower())
+        cm, cv = clube(_nome_wiki(a.get("local", "")), e.ano_inicio), clube(_nome_wiki(a.get("visita", "")), e.ano_inicio)
+        if not (mp and md and cm and cv and md.group(2) in MESES):
+            log.append(f"anexo {arq.name}:{a['linha']}: jogo não lido (clube, placar ou data)")
+            continue
+        a["data"] = f"{md.group(3)}-{MESES[md.group(2)]:02d}-{int(md.group(1)):02d}"
+        if not f"{e.ano_inicio}-07-01" <= a["data"] <= f"{e.ano_fim}-06-30":   # erro de digitação do ano na página
+            log.append(f"anexo {arq.name}:{a['linha']}: data {a['data']} fora da temporada ({a.get('fecha', '').strip()}): "
+                       f"o jogo fica sem data")
+            continue
+        por_par[(cm, cv, int(mp.group(1)), int(mp.group(2)))].append(a)
+    saida, sem = {}, 0
+    for j in jogos:
+        x = j["j"]
+        if not x or x.data or j["gm"] is None:
+            continue
+        cands = por_par.get((j["m"], j["v"], j["gm"], j["gv"]), [])
+        if len(cands) > 1:
+            cands = [a for a in cands if a["rodada"] == x.rodada]
+        if len(cands) == 1:
+            saida[id(j)] = cands[0]["data"]
+        else:
+            sem += 1
+    log.append(f"CHI2-025: {len(saida)} datas pelo anexo da Wikipédia ({arq.name}, {len(anexo)} jogos); {sem} jogos sem par único")
+    return saida
 
 
 def _bonus_tabelas(p: dict) -> dict[str, tuple[int, str]]:
@@ -133,6 +200,10 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     p = preparar(e)
     for j in p["jogos"]:
         j["fase"] = RENOMEIA_FASE.get((e.temporada, j["fase"]), j["fase"])
+        if j["j"] and (mt := re.match(r"wiki-(es_[^:]+):(\d+)$", j["j"].texto)):   # CHI2-026 (parte 3b)
+            for a_, b_, nova in RENOMEIA_FAIXA.get((e.temporada, mt.group(1)), []):
+                if a_ <= int(mt.group(2)) <= b_:
+                    j["fase"] = nova.format(j["fase"])
     log: list[str] = list(p["log"])
     for x in EXTRAS.get(e.temporada, []):
         p["jogos"].append({"m": x["mandante"], "v": x["visitante"], "gm": x["gm"], "gv": x["gv"], "fase": x.get("fase", ""),
@@ -210,6 +281,7 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
         log.append(f"campeão da lista da RSSSF não reconhecido: {camp_txt}")
     final = classificacao(e, p, calc, nivel, campeao, clubes)
     log += p.pop("log_punicoes", [])   # parecer de 23/12/2026, item 2 (ajustes_sul)
+    p["datas_anexo"] = datas_anexo(e, p["jogos"], log) if e.temporada in DATAS_ANEXO else {}   # CHI2-025 (parte 3b)
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
             "final": final, "fases": fases}
 
@@ -274,6 +346,10 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         # o do acesso, que são contra clubes de fora ou de outra posição)
         ordem_final.aplica_desempates(linhas, p["jogos"], lambda f: ordem_final.eh_desempate(f) and
                                       not re.search(r"acesso|promoção|tabela anual", f))
+        # parte 3a do parecer de 23/12/2026 (como a chi-3, CHI3-003): quem terminou no grupo do rebaixamento fica, entre
+        # eles, na ordem da tabela publicada do grupo, abaixo de quem não o jogou (antes, pelos pontos da campanha)
+        ordem_final.ordem_rebaixamento(p, linhas, nivel, NIVEL_FASE, eh_mata, pv,
+                                       fases_tabela={tb["t"].fase for tb in p.get("so_tabela", [])}, com_jogos=True)
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
@@ -428,6 +504,8 @@ def gravar(eds: list[dict]) -> None:
                 gm = gv = None
             if x and x.nota:
                 obs.append(x.nota)
+            if j.get("obs"):   # CHI2-016 (parte 3b): a observação escrita no CORRIGE
+                obs.append(j["obs"])
             if j["grupo"] == "Interzonal":
                 obs.append("jogo interzonal")
             texto_autores = x.gols_texto if x else ""
@@ -453,6 +531,9 @@ def gravar(eds: list[dict]) -> None:
             estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
             cidade = (ex or {}).get("cidade")
             rodada, data, hora = (x.rodada if x else None), (x.data if x else ex.get("data")), None
+            if "rodada" in j:   # parte 3b: a rodada do CORRIGE (o desempate do 6º lugar de 2002 não é da rodada 14)
+                rodada = j["rodada"]
+            data = data or p.get("datas_anexo", {}).get(id(j))   # CHI2-025 (parte 3b): 2014/15, o anexo da Wikipédia
             base = ("wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else                 ("wikipedia" if ex["fonte_id"].startswith("wikipedia") else "rsssf")   # EXTRAS da Wikipédia (2021)
             fonte_id = ((f"wikipedia:{x.texto[5:]}" if base == "wikipedia" else f"rsssf:{x.texto}") if x else ex["fonte_id"])
             k = idx[id(j)]
@@ -484,6 +565,12 @@ def gravar(eds: list[dict]) -> None:
                     if c["jogador"]:
                         L["cartoes"].append([pid, j["m"] if c["lado"] == "home" else j["v"], c["jogador"], c["minuto"], c["acrescimo"],
                                              c["cor"], "ESPN"])
+            # D-228 (25/12/2026): a página dá só o intervalo; a data que o leitor deu (o 1º dia, para casar com a ESPN e o
+            # ogol, como antes) sai: fica a da ESPN ou a do ogol, se o jogo casou; senão, sem data e com o intervalo
+            if x and getattr(x, "data_intervalo", False) and getattr(x, "data_entre", None) and data == x.data:
+                data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
+                if not data:
+                    obs.append(nota_intervalo(x.data_entre))
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,
@@ -518,7 +605,11 @@ def gravar(eds: list[dict]) -> None:
         # artilheiros: lista da RSSSF (até 2007); sem ela, a da Wikipédia em espanhol (CO-017, 2008 em diante, com o clube
         # tirado dos gols com autor); sem as duas, a contagem dos gols com autor (quando quase todos os gols têm autor)
         tops = TOPS.get(e.temporada)
-        if e.temporada in TOPS_FICHA:   # ven-2: o artilheiro da ficha da Wikipédia (2002/03 a 2016)
+        if e.temporada in ARTILHEIROS_D75:   # CHI2-018 (parte 3b): a lista da es e a página da RSSSF dão o mesmo artilheiro
+            jog, ctxt, ng, prova = ARTILHEIROS_D75[e.temporada]
+            L["artilheiros"].append([e.temporada, jog, clube(ctxt, e.ano_inicio) or ctxt, ng,
+                                     f"Wikipédia em espanhol (Liga de Ascenso de Chile, Goleadores por torneo) e RSSSF ({prova})"])
+        elif e.temporada in TOPS_FICHA:   # ven-2: o artilheiro da ficha da Wikipédia (2002/03 a 2016)
             jog, cls, ng = TOPS_FICHA[e.temporada]
             cs = [clube(c_, e.ano_inicio) or c_ for c_ in cls]
             # com dois clubes na temporada (2002/03 a 2004/05), fica o primeiro da ficha; o outro vai para o relatório
@@ -739,8 +830,10 @@ if __name__ == "__main__":
     cps = campeoes()
     from campeoes_wiki import campeoes as campeoes_wiki
     WIKI.update(campeoes_wiki())
-    from campeoes_wiki import artilheiros as artilheiros_wiki
-    TOPS_FICHA.update(artilheiros_wiki())
+    # CHI2-018 (parte 3b, 25/12/2026; D-75): o artilheiro da ficha da Wikipédia de uma temporada (1975, Jaime Fonseca) é
+    # fonte única; fica só o de ARTILHEIROS_D75 (a lista da es conferida com a RSSSF)
+    from explicacoes import ARTILHEIROS_D75 as _A75
+    ARTILHEIROS_D75.update(_A75)
     from ler_rsssf import vices
     VICES.update(vices())
     from campeoes_wiki import vices as vices_wiki   # 2025 e 2026: a lista da RSSSF vai até 2024

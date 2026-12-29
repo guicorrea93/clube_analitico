@@ -1,4 +1,4 @@
-"""Tabelas de classificação das páginas da Wikipédia em espanhol da per-2 (data/coleta/bol-2/wikipedia/es_<chave>.txt), para
+"""Tabelas de classificação das páginas da Wikipédia em espanhol da bol-2 (código copiado da per-2; BOL2-023) (data/coleta/bol-2/wikipedia/es_<chave>.txt), para
 conferir os jogos dos anos que só a Wikipédia tem. Dois formatos:
 - módulo "{{#invoke:Football table|main ...}}": nombre_X, ganados_X, empates_X, perdidos_X, gf_X, gc_X, ajustar_puntos_X e
   orden_equipo (a ordem final);

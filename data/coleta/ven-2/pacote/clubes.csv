@@ -1,15 +1,15 @@
 clube,regiao,cidade,pais,nomes_fonte
 Academia Puerto Cabello,Carabobo,Puerto Cabello,VEN,wikipedia:Academia Puerto Cabello:2015-2017|wikipedia:Academia de Puerto Cabello:2017
-Academia Puerto Cabello (reservas),Carabobo,Puerto Cabello,VEN,"wikipedia:Academia Puerto Cabello ""B"":2026"
+Academia Puerto Cabello (reservas),Carabobo,Puerto Cabello,VEN,"soccerway:Academia Puerto Cabello B:2026|wikipedia:Academia Puerto Cabello ""B"":2026"
 América FC (Venezuela),Anzoátegui,Barcelona,VEN,rsssf:América FC:2007
 Angostura FC,Bolívar,Ciudad Bolívar,VEN,rsssf:Angostura FC:2009-2010|wikipedia:Angostura:2010-2020|wikipedia:Angostura F. C.:2021-2022|wikipedia:Angostura FC:2010-2017
 Anzoátegui FC,Anzoátegui,Puerto La Cruz,VEN,wikipedia:Academia Anzoátegui:2022-2023|wikipedia:Anzoátegui:2024
-Aragua FC,Aragua,Maracay,VEN,rsssf:Aragua FC:2002-2004|wikipedia:Aragua:2024-2026|wikipedia:Aragua F. C.:2026
+Aragua FC,Aragua,Maracay,VEN,ligafutve:Aragua:2025|rsssf:Aragua FC:2002-2004|soccerway:Aragua FC:2026|wikipedia:Aragua:2024-2026|wikipedia:Aragua F. C.:2026
 Arroceros de Calabozo,Guárico,Calabozo,VEN,wikipedia:Arroceros de Calabozo:2011-2014
 Atlético Anzoátegui,Anzoátegui,Puerto La Cruz,VEN,lista:Atlético Anzoátegui:1984
-Atlético Barinas,Barinas,Barinas,VEN,wikipedia:Atlético Barinas:2026
+Atlético Barinas,Barinas,Barinas,VEN,soccerway:Atlético Barinas:2026|wikipedia:Atlético Barinas:2026
 Atlético El Piñal,Táchira,El Piñal,VEN,rsssf:Atletico El Piñal:2002|rsssf:Atlético El Piñal:2002-2003
-Atlético El Vigía,Mérida,El Vigía,VEN,rsssf:Atl. El Vigía FC:2006|wikipedia:Atlético El Vigía:2016-2023|wikipedia:Atlético El Vigía FC:2014|wikipedia:Atlético el Vigía:2017|wikipedia:Atlético el Vigía FC:2017|wikipedia:El Vigía:2026
+Atlético El Vigía,Mérida,El Vigía,VEN,rsssf:Atl. El Vigía FC:2006|soccerway:Atlético El Vigía:2026|wikipedia:Atlético El Vigía:2016-2023|wikipedia:Atlético El Vigía FC:2014|wikipedia:Atlético el Vigía:2017|wikipedia:Atlético el Vigía FC:2017|wikipedia:El Vigía:2026
 Atlético Furrial,Monagas,El Furrial,VEN,tabela:Atlético Furrial:2018-2019|wikipedia:Atlético Furrial:2019|wikipedia:C.A. Furrial:2018
 Atlético Guanare,Portuguesa,Guanare,VEN,wikipedia:Atlético Guanare:2017|wikipedia:Atlético Guanare FC:2017
 Atlético La Cruz,Monagas,Maturín,VEN,wikipedia:Atlético La Cruz:2021-2023
@@ -27,11 +27,11 @@ Atlético Venezuela,Distrito Capital,Caracas,VEN,rsssf:Atl Venezuela:2009|rsssf:
 Atlético Venezuela (reservas),Distrito Capital,Caracas,VEN,wikipedia:Atlético Venezuela B:2017
 Atlético Zamora,Barinas,Barinas,VEN,lista:Atlético Zamora:1994-1997|rsssf:Zamora FC:2002-2005
 Atlético Zulia,Zulia,Maracaibo,VEN,tabela:Atlético Zulia:1993
-Atlético Ávila,Distrito Capital,Caracas,VEN,wikipedia:Atlético Ávila:2026
+Atlético Ávila,Distrito Capital,Caracas,VEN,soccerway:Atlético Ávila:2026|wikipedia:Atlético Ávila:2026
 Baralt FC,Zulia,Mene Grande,VEN,rsssf:Baralt FC:2007-2008
-Barquisimeto SC,Lara,Barquisimeto,VEN,wikipedia:Academia Rey:2020-2023|wikipedia:Barquisimeto:2026|wikipedia:Barquisimeto S. C.:2026
-Bolívar SC,Bolívar,Ciudad Bolívar,VEN,wikipedia:Bolívar:2023-2026|wikipedia:Bolívar S. C.:2021-2026
-CS Marítimo,Distrito Capital,Caracas,VEN,lista:Sport Maritimo:1985|wikipedia:Marítimo:2024|wikipedia:Marítimo de La Guaira:2023-2026
+Barquisimeto SC,Lara,Barquisimeto,VEN,ligafutve:Barquisimeto:2025|soccerway:Barquisimeto SC:2026|wikipedia:Academia Rey:2020-2023|wikipedia:Barquisimeto:2026|wikipedia:Barquisimeto S. C.:2026
+Bolívar SC,Bolívar,Ciudad Bolívar,VEN,soccerway:Bolívar SC:2026|wikipedia:Bolívar:2023-2026|wikipedia:Bolívar S. C.:2021-2026
+CS Marítimo,Distrito Capital,Caracas,VEN,ligafutve:Marítimo:2025|lista:Sport Maritimo:1985|soccerway:CS Marítimo:2026|wikipedia:Marítimo:2024|wikipedia:Marítimo de La Guaira:2023-2026
 Carabobo FC,Carabobo,Valencia,VEN,rsssf:Carabobo:2001|rsssf:Carabobo FC:2001|wikipedia:Carabobo FC:2012
 Carabobo FC (reservas),Carabobo,Valencia,VEN,wikipedia:Carabobo FC B:2014
 Caracas FC,Distrito Capital,Caracas,VEN,lista:Caracas-Yamaha FC:1984
@@ -45,20 +45,20 @@ Deportivo Aragua,Aragua,,VEN,tabela:Deportivo Aragua:1992
 Deportivo Barinas,Barinas,Barinas,VEN,rsssf:Dvo Barinas:2008-2009
 Deportivo Galicia,Distrito Capital,Caracas,VEN,lista:Deportivo Galicia:1986|lista:Deportivo Galícia:1987-1991|rsssf:Dep. Galicia:2006|rsssf:Deportivo Galicia:2000-2005
 Deportivo ItalMaracaibo,Zulia,Maracaibo,VEN,rsssf:Deportivo ItalMaracaibo:2004
-Deportivo Italia,Distrito Capital,Caracas,VEN,rsssf:Dep. Italia FC:2006|rsssf:Deportivo Italchacao:2005|rsssf:Deportivo Italchacao FC:2005|wikipedia:Deportivo Petare:2021-2022|wikipedia:Petare FC:2017
+Deportivo Italia,Distrito Capital,Caracas,VEN,ligafutve:Miranda:2025|rsssf:Dep. Italia FC:2006|rsssf:Deportivo Italchacao:2005|rsssf:Deportivo Italchacao FC:2005|soccerway:Deportivo Miranda:2026|wikipedia:Deportivo Miranda:2023-2026|wikipedia:Deportivo Miranda F. C.:2026|wikipedia:Deportivo Petare:2021-2022|wikipedia:Miranda:2024|wikipedia:Petare FC:2017
 Deportivo JBL Zulia,Zulia,Maracaibo,VEN,wikipedia:Deportivo JBL de Zulia:2021|wikipedia:Deportivo JBL del Zulia:2015-2021|wikipedia:Depotivo JBL del Zulia:2020
-Deportivo Lara,Lara,Barquisimeto,VEN,wikipedia:Deportivo Lara:2026
+Deportivo La Guaira (reservas),Distrito Capital,Caracas,VEN,tabela:Deportivo La Guaira (reservas):2016|wikipedia:Deportivo La Guaira B:2016
+Deportivo Lara,Lara,Barquisimeto,VEN,soccerway:Deportivo Lara:2026|wikipedia:Deportivo Lara:2026
 Deportivo Lara (reservas),Lara,Barquisimeto,VEN,wikipedia:Deportivo Lara B:2011
 Deportivo Maracaibo,Zulia,Maracaibo,VEN,rsssf:Deportivo Maracaibo:2004-2005
 Deportivo Metropolitano,Miranda,Los Teques,VEN,wikipedia:Deportivo Metropolitano:2012|wikipedia:Dvo Metropolitano:2012
-Deportivo Miranda,Miranda,Caracas,VEN,wikipedia:Deportivo Miranda:2023-2026|wikipedia:Deportivo Miranda F. C.:2026|wikipedia:Miranda:2024
 Deportivo Rayo Zuliano,Zulia,Maracaibo,VEN,wikipedia:Rayo Zuliano:2021-2022
 Deportivo San Antonio,Táchira,San Antonio del Táchira,VEN,rsssf:CD San Antonio:2009-2010|wikipedia:CD San Antonio:2010-2013
 Deportivo Tuy,Miranda,Ocumare del Tuy,VEN,tabela:Deportivo Tuy:1991-1993
 Deportivo Táchira (reservas),Táchira,San Cristóbal,VEN,wikipedia:Deportivo Táchira B:2011|wikipedia:Dvo Táchira B:2012
 Diamantes de Guayana,Bolívar,Ciudad Guayana,VEN,wikipedia:Diamantes de Guayana:2014-2015
 Diorca Oriente,Anzoátegui,San Tomé,VEN,rsssf:Diorca Oriente:2000-2001
-Dynamo Puerto,Anzoátegui,Puerto La Cruz,VEN,wikipedia:Dynamo:2024|wikipedia:Dynamo Puerto:2021-2026
+Dynamo Puerto,Anzoátegui,Puerto La Cruz,VEN,ligafutve:Dynamo Puerto:2025|soccerway:Dynamo Puerto:2026|wikipedia:Dynamo:2024|wikipedia:Dynamo Puerto:2021-2026
 EF San Tomé,Anzoátegui,San Tomé,VEN,rsssf:EF San Tomé:2005-2006
 El Vigía FC,Mérida,El Vigía,VEN,lista:El Vigía FC:1992|tabela:El Vigía FC:1992
 Estrella Roja,Bolívar,Puerto Ordaz,VEN,rsssf:Estrella Roja FC:2006-2010|wikipedia:Estrella Roja:2012|wikipedia:Estrella Roja FC:2010-2011
@@ -66,7 +66,7 @@ Estudiantes de Caracas SC,Distrito Capital,Caracas,VEN,wikipedia:Estudiantes de 
 Estudiantes de Caroní,Bolívar,San Félix,VEN,wikipedia:Estudiantes de Caroní:2013
 Estudiantes de Mérida,Mérida,Mérida,VEN,rsssf:Estudiantes FC:2003-2006
 FA San Cristóbal,Táchira,San Cristóbal,VEN,rsssf:San Cristobal:2001|rsssf:San Cristóbal:2001
-Falcón FC,Falcón,Coro,VEN,lista:Falcón FC:1979-1980
+Falcón FC (Venezuela),Falcón,Coro,VEN,lista:Falcón FC:1979-1980
 Fundación AIFI,Bolívar,Ciudad Guayana,VEN,wikipedia:AIFI:2023|wikipedia:Fundación AIFI:2020-2022
 Fundación Cesarger,Sucre,Cumaná,VEN,rsssf:Fund. CESARGER:2009|rsssf:Fund. Cesarger:2010|wikipedia:Fund. Cesarger FC:2010|wikipedia:Fundación Cesarger:2011
 GV Maracay,Aragua,Maracay,VEN,wikipedia:GV Maracay:2019|wikipedia:Gran Valencia:2017|wikipedia:Gran Valencia FC:2014-2017
@@ -89,12 +89,12 @@ Margarita FC,Nueva Esparta,Pampatar,VEN,wikipedia:Margarita FC:2014-2017
 Marinos de Sucre,Sucre,Cumaná,VEN,tabela:Marinos de Sucre:1993
 Metropolitanos,Distrito Capital,Caracas,VEN,wikipedia:Metropolitanos FC:2013-2016|wikipedia:Metropolitanos Fc:2016
 Minasoro,Bolívar,El Callao,VEN,rsssf:Minasoro FC:2010|wikipedia:Minasoro FC:2010-2011
-Mineros de Guayana,Bolívar,Puerto Ordaz,VEN,lista:Mineros de Guayana:1982|rsssf:AC Mineros de Guayana:2002|rsssf:Mineros de Guayana:2002|wikipedia:Mineros de Guayana:2026
+Mineros de Guayana,Bolívar,Puerto Ordaz,VEN,lista:Mineros de Guayana:1982|rsssf:AC Mineros de Guayana:2002|rsssf:Mineros de Guayana:2002|soccerway:Mineros de Guayana:2026|wikipedia:Mineros de Guayana:2026
 Mineros de Guayana (reservas),Bolívar,Puerto Ordaz,VEN,wikipedia:Mineros B:2012-2013|wikipedia:Mineros de Guayana:2012|wikipedia:Mineros de Guayana B:2013-2014
 Minervén,Bolívar,El Callao,VEN,lista:Minervén FC:1987|rsssf:Minervén FC:2007|wikipedia:Minervén:2021
 Minervén (reservas),Bolívar,El Callao,VEN,tabela:Minervén (reservas):1993
 Monagas SC,Monagas,Maturín,VEN,lista:Monagas SC:1989|wikipedia:Monagas SC:2013-2015
-Monagas SC (reservas),Monagas,Maturín,VEN,"wikipedia:Monagas ""B"":2026|wikipedia:Monagas S. C. B:2026|wikipedia:Monagas SC B:2011-2012"
+Monagas SC (reservas),Monagas,Maturín,VEN,"soccerway:Monagas SC B:2026|wikipedia:Monagas ""B"":2026|wikipedia:Monagas S. C. B:2026|wikipedia:Monagas SC B:2011-2012"
 Nacional Táchira,Táchira,San Cristóbal,VEN,lista:Nacional Táchira:1996|rsssf:Nacional Táchira:2003
 Nueva Cádiz,Sucre,Cumaná,VEN,lista:Nueva Cádiz FC:1997|rsssf:Nueva Cadiz FC:2004|rsssf:Nueva Cádiz:2003|rsssf:Nueva Cádiz FC:2003-2005
 Nueva Esparta FC,Nueva Esparta,Pampatar,VEN,wikipedia:Nueva Esparta:2023|wikipedia:Nueva Esparta F. C.:2022
@@ -105,17 +105,17 @@ Petroleros de Anzoátegui,Anzoátegui,Puerto La Cruz,VEN,wikipedia:Petroleros de
 Petroleros del Zulia,Zulia,Maracaibo,VEN,lista:Petroleros del Zulia:1981
 Policía de Lara,Lara,Barquisimeto,VEN,rsssf:Policía de Lara FC:2007-2008|wikipedia:Policía de Lara:2013-2014|wikipedia:Policía de Lara FC:2012-2014
 Portuguesa FC,Portuguesa,Acarigua,VEN,rsssf:Portuguesa FC:2000-2010|wikipedia:Portuguesa FC:2010-2013
-Potros de Barinas,Barinas,Barinas,VEN,tabela:Potros de Barinas:2015|wikipedia:Potros de Barinas:2015
+Potros de Barinas,Barinas,Barinas,VEN,tabela:Potros de Barinas:2015-2016|wikipedia:Potros de Barinas:2015-2016
 REDI Colón,,,VEN,tabela:REDI Colón:2015|wikipedia:REDI Colón:2015
 Real Anzoátegui,Anzoátegui,Puerto La Cruz,VEN,wikipedia:Real Anzoátegui:2012-2013|wikipedia:SC Real Anzoátegui:2012
 Real Bolívar,Zulia,Lagunillas,VEN,rsssf:Real Bolívar FC:2010|wikipedia:Real Bolivar COL:2010|wikipedia:Real Bolívar:2010|wikipedia:Real Bolívar COL:2010-2011
 Real Esppor,Distrito Capital,Caracas,VEN,rsssf:Real Esppor:2008
-Real Frontera,Táchira,,VEN,wikipedia:Real Frontera:2017-2026|wikipedia:Real Frontera SC:2017
+Real Frontera,Táchira,,VEN,ligafutve:Real Frontera:2025|soccerway:Real Frontera:2026|wikipedia:Real Frontera:2017-2026|wikipedia:Real Frontera SC:2017
 SC Guaraní (Venezuela),Carabobo,Valencia,VEN,wikipedia:SC Guaraní:2011-2013
 SD Centro Ítalo,Distrito Capital,Caracas,VEN,rsssf:CIV FC:2007|rsssf:Centro Italo:2008|rsssf:SD Centro Italo:2010|wikipedia:SD Centro Italo:2010
 Salineros de Araya,Sucre,Araya,VEN,lista:Salineros de Araya:1990
-Titanes FC,,,VEN,wikipedia:Titanes:2023|wikipedia:Titanes F. C.:2021-2022|wikipedia:Titanes FC:2017|wikipedia:Titanes de Guanare:2025
-Trujillanos,Trujillo,Valera,VEN,lista:Deportivo Trujillanos:1998|lista:Trujillanos FC:1988|rsssf:Trujillanos FC:2008|wikipedia:Trujillanos:2023-2025|wikipedia:Trujillanos F. C.:2022
+Titanes FC,,,VEN,ligafutve:Titanes:2025|wikipedia:Titanes:2023|wikipedia:Titanes F. C.:2021-2022|wikipedia:Titanes FC:2017
+Trujillanos,Trujillo,Valera,VEN,ligafutve:Trujillanos:2025|lista:Deportivo Trujillanos:1998|lista:Trujillanos FC:1988|rsssf:Trujillanos FC:2008|wikipedia:Trujillanos:2023-2024|wikipedia:Trujillanos F. C.:2022
 Tucanes de Amazonas,Amazonas,Puerto Ayacucho,VEN,rsssf:Tucanes:2009|rsssf:Tucanes FC:2009-2010|wikipedia:Tuc. de Amazonas:2010|wikipedia:Tucanes de Amazonas:2010-2017|wikipedia:Tucanes de Amazonas FC:2012-2017
 UA Aragua,Aragua,,VEN,rsssf:UA Aragua:2010|wikipedia:UA Aragua:2010|wikipedia:Unión Atlético Aragua:2011
 UCLA FC,Lara,Barquisimeto,VEN,rsssf:UCLA:2005|rsssf:UCLA FC:2005-2008
@@ -139,10 +139,10 @@ Unión Deportiva Valera,Trujillo,Valera,VEN,lista:Unión Deportiva Valera:1980
 Unión Deportivo Carabobo,Carabobo,Valencia,VEN,tabela:Unión Deportivo Carabobo:1991
 Unión Deportivo Falcón,Falcón,,VEN,tabela:Unión Deportivo Falcón:1991-1992
 Unión Lara,Lara,Barquisimeto,VEN,rsssf:Union Lara:2000-2001|rsssf:Union Lara FC:2004|rsssf:Unión Lara:2001|rsssf:Unión Lara FC:2002-2008|wikipedia:Unión Lara SC:2014
-Ureña SC,Táchira,Ureña,VEN,rsssf:Ureña FC:2010|wikipedia:Ureña:2020-2026|wikipedia:Ureña S. C.:2021-2026|wikipedia:Ureña SC:2010-2017
+Ureña SC,Táchira,Ureña,VEN,rsssf:Ureña FC:2010|soccerway:Ureña SC:2026|wikipedia:Ureña:2020-2026|wikipedia:Ureña S. C.:2021-2026|wikipedia:Ureña SC:2010-2017
 Valencia FC,Carabobo,Valencia,VEN,lista:Valencia FC:1989-1996|tabela:Valencia FC:1991-1992
 Yaracuy FC,Yaracuy,San Felipe,VEN,wikipedia:Yaracuy:2020|wikipedia:Yaracuy F. C.:2021|wikipedia:Yaracuy FC:2017
-Yaracuyanos,Yaracuy,San Felipe,VEN,rsssf:Yaracuyanos FC:2008|wikipedia:Yaracuyanos:2023-2026|wikipedia:Yaracuyanos F. C.:2019-2026|wikipedia:Yaracuyanos FC:2014-2017
-Zamora FC (reservas),Barinas,Barinas,VEN,"rsssf:Zamora FC B:2010|wikipedia:Zamora ""B"":2026|wikipedia:Zamora B:2017|wikipedia:Zamora F. C. B:2026|wikipedia:Zamora FC:2017|wikipedia:Zamora FC B:2010-2014"
+Yaracuyanos,Yaracuy,San Felipe,VEN,rsssf:Yaracuyanos FC:2008|soccerway:Yaracuyanos:2026|wikipedia:Yaracuyanos:2023-2026|wikipedia:Yaracuyanos F. C.:2019-2026|wikipedia:Yaracuyanos FC:2014-2017
+Zamora FC (reservas),Barinas,Barinas,VEN,"rsssf:Zamora FC B:2010|soccerway:Zamora FC B:2026|wikipedia:Zamora ""B"":2026|wikipedia:Zamora B:2017|wikipedia:Zamora F. C. B:2026|wikipedia:Zamora FC:2017|wikipedia:Zamora FC B:2010-2014"
 Zulia FC,Zulia,Maracaibo,VEN,rsssf:Zulia FC:2005-2007
 Zulianos,Zulia,Maracaibo,VEN,rsssf:Zulianos:2001|rsssf:Zulianos FC:2000-2002

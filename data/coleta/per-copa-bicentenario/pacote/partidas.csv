@@ -3,12 +3,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0002,2019,Fase de grupos,G,1,2019-06-21,,Cienciano,Cusco FC,1,2,,,,,,,RSSSF,rsssf:peru2019:672,,
 2019-0003,2019,Fase de grupos,A,1,2019-06-22,,Atlético Grau,César Vallejo,2,0,,,,,,,RSSSF,rsssf:peru2019:511,,
 2019-0004,2019,Fase de grupos,C,1,2019-06-22,,Deportivo Coopsol,Carlos Mannucci,1,1,,,,,,,RSSSF,rsssf:peru2019:563,,
-2019-0005,2019,Fase de grupos,D,1,2019-06-22,,Los Caimanes,Pirata FC,2,1,,,,,,,RSSSF,rsssf:peru2019:591,,jogado em Chongoyape
+2019-0005,2019,Fase de grupos,D,1,2019-06-22,,Los Caimanes,Pirata FC,2,1,,,,,Chongoyape,,RSSSF,rsssf:peru2019:591,,
 2019-0006,2019,Fase de grupos,E,1,2019-06-22,,Sport Loreto,Alianza Universidad,2,1,,,,,,,RSSSF,rsssf:peru2019:620,,
 2019-0007,2019,Fase de grupos,H,1,2019-06-22,,Melgar,Binacional,0,1,,,,,,,RSSSF,rsssf:peru2019:703,,
 2019-0008,2019,Fase de grupos,A,1,2019-06-23,,Alianza Atlético,Sporting Cristal,0,2,,,,,,,RSSSF,rsssf:peru2019:514,,
 2019-0009,2019,Fase de grupos,B,1,2019-06-23,,Comerciantes Unidos,UTC,0,1,,,,,,,RSSSF,rsssf:peru2019:542,,
-2019-0010,2019,Fase de grupos,D,1,2019-06-23,,Juan Aurich,Universidad San Martín,0,2,,,,,,,RSSSF,rsssf:peru2019:594,,jogado em Olmos
+2019-0010,2019,Fase de grupos,D,1,2019-06-23,,Juan Aurich,Universidad San Martín,0,2,,,,,Olmos,,RSSSF,rsssf:peru2019:594,,
 2019-0011,2019,Fase de grupos,F,1,2019-06-23,,Santos FC (Peru),Ayacucho,2,2,,,,,,,RSSSF,rsssf:peru2019:644,,
 2019-0012,2019,Fase de grupos,G,1,2019-06-23,,Los Chankas,Academia Cantolao,1,2,,,,,,,RSSSF,rsssf:peru2019:675,,
 2019-0013,2019,Fase de grupos,H,1,2019-06-23,,Sport Victoria,Alianza Lima,0,2,,,,,,,RSSSF,rsssf:peru2019:706,,

@@ -68,10 +68,16 @@ class Jogo:
     gm_of: int | None = None   # placar oficial quando difere do jogado (tribunal: "Awarded 2-0", "won the points (0-1)")
     gv_of: int | None = None
     data_volta: str | None = None   # ida e volta na mesma linha com o intervalo num colchete acima ("[May 20-27]"): a volta
-    data_intervalo: bool = False    # a data é a de um intervalo ("[May 20-27]", "Round 1 [Aug 15-16]"): aproximada
+    data_intervalo: bool = False    # a página dá só um intervalo de datas ("[May 20-27]", "Round 1 [Aug 15-16]"): pela
+    # D-228 (25/12/2026) o jogo fica sem data (data_entre); a exceção é a ida e volta numa linha com o colchete acima (a
+    # copa_rsssf põe a ida no 1º dia e a volta no último, com data_intervalo ainda marcada: a Wikipédia pode trocar)
     dia_semana: int | None = None   # dia da semana escrito na data da página ("[Jun 10, Sun]" -> 6), 0 = segunda (RC5-150)
     ambos_perdem: bool = False      # "both awarded 0-3": derrota dada aos dois, sem vencedor (PER2-012, PER3-003, 24/12/2026)
     placar_90: tuple | None = None  # placar do tempo normal quando a página dá os gols da prorrogação à parte ("4-4 [0-3 et]")
+    data_entre: tuple | None = None  # D-228: (1º dia, último dia) do intervalo, em ISO, do jogo que ficou sem data; o
+    # importador põe nota_intervalo(data_entre) na observação quando nenhuma outra fonte dá a data
+    data_aprox: str | None = None    # a data que o jogo tinha antes da D-228 (o 1º dia do intervalo de até 6 dias; nada no
+    # intervalo longo): só para casar com outra fonte e ordenar os jogos, como antes (copa_rsssf); nunca vai para o pacote
 
 
 @dataclass
@@ -272,7 +278,9 @@ def achar_data(s: str) -> tuple[int, int, int | None] | None:
 # "[Dec 23]", "[Dec 23, 1997]", "[23 Dec]", "[Jul 29, Estadio Centenario]" num título (só mês e dia no começo do colchete);
 # o colchete pode fechar na linha de baixo ("First Leg [May 6, Estadio ...;" + "   ref: ...]"; VEN1-003, 04/12/2026)
 _DATA_TITULO = re.compile(r"\[\s*((?:[A-Za-z]{3,10}\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]{3,10}\.?)(?:,?\s*\d{4})?)\s*(?:(?:[,;][^\]]*)?\]|[,;][^\]]*$"
-                          r"|\s+(?:(?:in|at|en)\s+)?[A-ZÀ-Ý][a-zà-ÿ][^\]]*(?:\]|$))")   # "[Jul 9 Francisco Sánchez Rumoroso, ...", "[Nov 28 in Calama]" (CH-012)
+                          r"|\s+(?:(?:in|at|en)\s+)?[A-ZÀ-Ý][a-zà-ÿ][^\]]*(?:\]|$)"   # "[Jul 9 Francisco Sánchez Rumoroso, ...", "[Nov 28 in Calama]" (CH-012)
+                          r"|[-–]\s*(?![A-Za-z]{3,10}\.?\s*\d)[A-Za-zÀ-ÿ][^\]]*\])")   # "[Oct 16 - with professional teams]"
+# (CHI2-024, 25/12/2026; não o intervalo "[May 31-Jun 7]", que é do intervalo())
 
 # intervalo de datas: "[May 27-30]", "[Aug 31-Sep 21]", "Round 1 [Oct 31-Nov 1]" (RC5-033, VENCOPA-001, 11/12/2026)
 _INTERVALO = re.compile(r"\[\s*(?P<m1>[A-Za-z]{3,10})\.?\s+(?P<d1>\d{1,2})\s*[-–]\s*(?:(?P<m2>[A-Za-z]{3,10})\.?\s+)?(?P<d2>\d{1,2})\b"
@@ -311,6 +319,23 @@ def intervalo(s: str) -> tuple[bool, tuple[int, int, None] | None]:
     except ValueError:
         return False, None
     return True, ((m1, d1, None) if 0 <= dias <= _DIAS_INTERVALO else None)
+
+
+def _inicio_intervalo(s: str) -> tuple[int, int, None] | None:
+    """1º dia de um intervalo, qualquer que seja a distância: "[Aug 31-Sep 21]" -> (8, 31, None)."""
+    m = _INTERVALO.search(s)
+    if not m:
+        return None
+    mes = _mes(m.group("m1") or m.group("n"))
+    dia = int(m.group("d1") if m.group("m1") else m.group("e1"))
+    return (mes, dia, None) if mes and 1 <= dia <= 31 else None
+
+
+def nota_intervalo(entre: tuple) -> str:
+    """D-228 (Guilherme, 25/12/2026; a regra da CONCACAF de 23/12 para todas as coletas): a observação do jogo que ficou sem
+    data porque a página dá só o intervalo. entre = (1º dia, último dia) em ISO."""
+    br = lambda d: f"{d[8:10]}/{d[5:7]}/{d[:4]}"
+    return f"data entre {br(entre[0])} e {br(entre[1])} (a página dá só o intervalo)"
 
 
 # título de perna ou de jogo extra sem data ("Second Leg", "Playoff", "Replay"): os jogos de baixo não herdam a data de
@@ -474,7 +499,7 @@ def _jogo_base(s: str) -> dict | None:
         gm, gv = gm + int(me.group(1)), gv + int(me.group(2))
         nota = f"com prorrogação ({p90[0]}-{p90[1]} no tempo normal)"
     return {"a": a, "b": b, "gm": gm, "gv": gv, "especial": especial, "nota": nota, "local": local, "data": data,
-            "prorrogacao": bool(m.group("x")) or p90 is not None or bool(re.search(r"\baet\b|a\.e\.t|extra time", nota, re.I)),
+            "prorrogacao": bool(m.group("x")) or p90 is not None or bool(re.search(r"\baet\b|a\.e\.t|(?<!no )(?<!without )extra time", nota, re.I)),   # ("no extra time played": não, parte 3a)
             "pen_m": pm, "pen_v": pv, "placar_90": p90}
 
 
@@ -501,13 +526,18 @@ def _continuacao(linhas: list[str], i: int) -> list[str]:
 
 
 def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list[tuple[str, str]] | None = None,
-        ignorar: list[str] | None = None, por_mes: bool = True, data_por_fase: bool = False) -> tuple[list[Jogo], list[Tabela]]:
+        ignorar: list[str] | None = None, por_mes: bool = True, data_por_fase: bool = False,
+        sem_data_intervalo: bool = False) -> tuple[list[Jogo], list[Tabela]]:
     """Jogos e tabelas de um trecho de página. fases: [(regex do título, nome da fase)]: um título que casa muda a
     fase dos jogos seguintes. ignorar: regex de linhas que não são jogo (ex.: amistosos citados no texto). por_mes: na
     temporada de dois anos, o ano sai do mês (liga de agosto a junho); as copas (copa_rsssf) usam False: a edição
     "2017/18" da Copa Argentina foi toda em 2018, e o ano segue a ordem da página. data_por_fase (copas): a fase nova sem
     data no título não herda a data da fase anterior (CHICOPA-002, VENCOPA-001, 04/12/2026; desde 11/12/2026 vale para as
-    ligas também, RC5-033: o parâmetro ficou só por compatibilidade)."""
+    ligas também, RC5-033: o parâmetro ficou só por compatibilidade).
+    D-228 (25/12/2026): o jogo com o intervalo da página tem data_intervalo, data_entre (1º e último dia) e data_aprox (a
+    data de antes: o 1º dia do intervalo de até 6 dias). sem_data_intervalo (copas, copa_rsssf): o jogo já sai sem data.
+    Nas ligas a data de antes fica em data (o casamento com a ESPN e o ogol, no outras_fontes de cada liga, segue igual),
+    e o importador tira a data na saída quando nenhuma outra fonte deu uma (ver o importar.py de cada liga)."""
     so_tabelas = ano_fim is None and fases is None or _chamada_so_tabelas()
     ano_fim = ano_fim or ano_ini
     jogos: list[Jogo] = []
@@ -621,6 +651,28 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         ult_data = iso
         return iso
 
+    def data_solta(md: tuple[int, int, int | None] | None) -> str | None:
+        """A data de md pelo ano em vigor, sem mexer no estado do ano (D-228: o 1º dia do intervalo longo e o último dia de
+        qualquer intervalo, só para a nota; o ano dos jogos de baixo continua como antes)."""
+        nonlocal ano, ultimo_mes, viradas, ult_data
+        if not md:
+            return None
+        guarda = (ano, ultimo_mes, viradas, ult_data, len(DIAS_TROCADOS))
+        try:
+            return fixa_data(md)
+        finally:
+            ano, ultimo_mes, viradas, ult_data, n_ = guarda
+            del DIAS_TROCADOS[n_:]
+
+    def entre(ini: str | None, s: str) -> tuple | None:
+        """(1º dia, último dia) do intervalo da linha s, com o 1º dia já calculado (ini)."""
+        if not ini:
+            return None
+        fim = data_solta(_fim_intervalo(s))
+        return (ini, fim if fim and fim >= ini else ini)
+
+    int_entre: tuple | None = None   # (1º dia, último dia) do último intervalo lido (D-228)
+    int_curto = False                # o último intervalo lido dava data antes da D-228 (até 6 dias, ou o colchete sozinho)
     pular: set[int] = set()   # linhas de continuação dos autores, já juntadas à linha de cima
     for i, l in enumerate(linhas):
         if i in pular:
@@ -700,8 +752,13 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                     fim = _fim_intervalo(s)
                     dv = fixa_data(fim) if fim and data else None
                     volta = (data, dv) if dv and dv != data else None
+                    int_entre = (data, dv if dv and dv >= data else data) if data else None   # D-228
+                    int_curto = True
                     continue
-                data = data_int = fixa_data(md, s) if md else None
+                # D-228 (25/12/2026): o jogo de baixo fica sem data, com o intervalo na nota; o 1º dia do intervalo longo
+                # sai sem mexer no ano dos jogos de baixo (antes ele não era lido)
+                data = data_int = fixa_data(md, s) if md else data_solta(_inicio_intervalo(s))
+                int_entre, int_curto = entre(data, s), bool(md)
             elif _PERNA.match(s) and "[" not in s:
                 md = achar_data(s)   # "First Leg (May 23)" (arg2-06); "Second Leg" / "Playoff" sem data: sem data
                 data = fixa_data(md, s) if md else None
@@ -739,8 +796,10 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             achou, md = intervalo(resto)   # "Round 1 [Aug 31-Sep 21]": sem data (VENCOPA-001)
             md = md if achou else achar_data(resto)
             data = fixa_data(md, resto) if md else None
-            if achou:
-                data_int = data
+            if achou:   # D-228: os jogos da rodada ficam sem data, com o intervalo na nota
+                int_curto = bool(data)
+                data = data_int = data if data else data_solta(_inicio_intervalo(resto))
+                int_entre = entre(data, resto)
             # "Round 1: 16 Aug  Atlanta 3-3 Boca" (jogo na mesma linha) não acontece; segue
             continue
         if _linha_de_data(s):
@@ -750,11 +809,17 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         j = _jogo(l)
         if j:
             d = fixa_data(j["data"]) if j["data"] else data
-            ult_jogo = Jogo(i, j["a"], j["b"], j["gm"], j["gv"], rodada, d, secao, fase, grupo, j["especial"], j["nota"], j["local"],
+            # D-228 (25/12/2026): data herdada de um intervalo (o mesmo objeto da data do intervalo: uma data exata de mesmo
+            # valor lida depois não conta) -> sem data, com o intervalo em data_entre
+            no_int = bool(d) and d is data_int and not j["data"]
+            ult_jogo = Jogo(i, j["a"], j["b"], j["gm"], j["gv"], rodada,
+                            None if no_int and (sem_data_intervalo or not int_curto) else d, secao, fase, grupo, j["especial"],
+                            j["nota"], j["local"],
                             pen_m=j["pen_m"], pen_v=j["pen_v"], prorrogacao=j["prorrogacao"], texto=s,
                             data_volta=volta[1] if volta and d and volta[0] == d and not j["data"] else None,
-                            data_intervalo=bool(d) and d == data_int and not j["data"],
-                            dia_semana=dows.get(d) if d and not j["data"] else None, placar_90=j["placar_90"])
+                            data_intervalo=no_int,
+                            dia_semana=dows.get(d) if d and not j["data"] and not no_int else None, placar_90=j["placar_90"],
+                            data_entre=int_entre if no_int else None, data_aprox=d if no_int and int_curto else None)
             jogos.append(ult_jogo)
             ult_l = i
             continue
@@ -768,6 +833,10 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             secao = s
             if re.search(r"(round|fecha|jornada)\b", s, re.I) is None:
                 rodada = rodada if re.match(r"^\[", s) else rodada
+            # título de playoff fora das fases da liga ("Zonal Playoff", ecu-3 2004-2006): o mata-mata de baixo não herda a
+            # rodada nem a data da fase de grupos (parte 3a do parecer de 23/12/2026)
+            if re.fullmatch(r"(?:[A-Za-z]+\s+)?Play-?offs?\s*:?", s, re.I):
+                rodada = data = None
         ult_jogo = None
     # linha com cara de tabela que não casou, no meio ou na beira de uma tabela lida (a que "para" a tabela: "1O.Meteor",
     # V+E+D diferente de J); as de um bloco sem nenhuma linha lida (promédio, fair play, tabela de outro formato) não avisam

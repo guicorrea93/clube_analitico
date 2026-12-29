@@ -1,8 +1,8 @@
-"""Baixa da Wikipédia em espanhol o texto-fonte das páginas da 2ª divisão uruguaia para data/coleta/uru-3/wikipedia/:
-- temporadas: "Campeonato Uruguayo de Primera División "B" <ano>" (1942-1955, 1960, 1970, 1993, 1995) e "Campeonato Uruguayo
-  de Segunda División <ano>" (2005, 2006, 2009-10 a 2015-16, 2016 a 2025) -> es_<chave>.txt;
-- listas de campeões de antes de 1942: "Segunda División de Uruguay (1903-1914)" (es_1903-1914.txt) e "Divisional Intermedia
-  de Fútbol de Uruguay" (es_intermedia.txt); o artigo da Segunda División Profesional (es_geral.txt).
+"""Baixa da Wikipédia em espanhol o texto-fonte (wikitexto) das páginas do 3º nível uruguaio para data/coleta/uru-3/wikipedia/
+(parte 3b do parecer de 23/12/2026; antes o arquivo era a cópia do da uru-2 e baixava as páginas da 2ª divisão):
+- "Primera División Amateur de Uruguay" (es_primera_amateur.txt): a tabela "Ediciones disputadas" (1972-2026: campeão,
+  subcampeão, goleador), 2ª fonte do artilheiro (D-75, URU3-013) e do vice (URU3-015, URU3-016);
+- "Tercera categoría de fútbol en Uruguay" (es_tercera_categoria.txt): os títulos por ano de 1913 em diante.
 
 Uso: python coleta/uru-3/baixar_wikipedia.py [chave ...]
 """
@@ -19,16 +19,8 @@ from baixar import pegar  # noqa: E402
 PASTA = AQUI.parent.parent / "data" / "coleta" / "uru-3" / "wikipedia"
 URL = "https://es.wikipedia.org/w/index.php?title={t}&action=raw"
 
-_B = 'Campeonato Uruguayo de Primera División "B" {}'
-_S = "Campeonato Uruguayo de Segunda División {}"
-PAGINAS = {
-    **{str(a): _B.format(a) for a in [*range(1942, 1956), 1960, 1970, 1993, 1995]},
-    "2005": _S.format(2005), "2006": _S.format(2006),
-    **{f"{a}-{(a + 1) % 100:02d}": _S.format(f"{a}-{(a + 1) % 100:02d}") for a in range(2009, 2016)},
-    **{str(a): _S.format(a) for a in range(2016, 2026)},
-    "1903-1914": "Segunda División de Uruguay (1903-1914)", "intermedia": "Divisional Intermedia de Fútbol de Uruguay",
-    "geral": "Segunda División Profesional de Uruguay",
-}
+PAGINAS = {"primera_amateur": "Primera División Amateur de Uruguay",
+           "tercera_categoria": "Tercera categoría de fútbol en Uruguay"}
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")

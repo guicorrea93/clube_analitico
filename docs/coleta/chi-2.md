@@ -82,7 +82,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 | 1999 | 15 | 308 (308) | 840 | 0 | 4 / 0 | Unión Española | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2000 | 16 | 288 (288) | 794 | 0 | 5 / 0 | Unión San Felipe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2001 | 16 | 288 (288) | 772 | 0 | 5 / 0 | Deportes Temuco | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2002 | 16 | 338 (338) | 1006 | 968 | 4 / 2 | Deportes Puerto Montt | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2002 | 16 | 338 (338) | 1006 | 973 | 5 / 1 | Deportes Puerto Montt | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003 | 16 | 288 (288) | 850 | 844 | 3 / 2 | Everton de Viña del Mar | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2004 | 15 | 248 (248) | 704 | 699 | 3 / 3 | Deportes Melipilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2005 | 14 | 238 (238) | 613 | 606 | 3 / 2 | Santiago Morning | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -104,8 +104,8 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 | 2020 | 15 | 218 (218) | 549 | 0 | 1 / 0 | Ñublense | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2021 | 16 | 248 (248) | 604 | 0 | 0 / 2 | Coquimbo Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2022 | 17 | 276 (276) | 649 | 0 | 1 / 0 | Magallanes | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2023 | 16 | 252 (252) | 654 | 0 | 1 / 0 | Cobreloa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2024 | 16 | 252 (252) | 641 | 0 | 0 / 1 | Deportes La Serena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2023 | 16 | 252 (252) | 651 | 0 | 0 / 1 | Cobreloa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2024 | 16 | 252 (252) | 627 | 0 | 0 / 1 | Deportes La Serena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2025 | 16 | 252 (252) | 595 | 0 | 1 / 0 | Universidad de Concepción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2026 | 16 | 241 (241) | 636 | 0 | 1 / 0 | Cobreloa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
@@ -315,6 +315,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 ### 1975
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
+- CHI2-018 (D-75): o artilheiro da ficha da Wikipédia em espanhol (Jaime Fonseca, 24) saiu: fonte única (a RSSSF não tem o artilheiro da 2ª divisão de 1975).
 - tabela publicada x jogos — chile75:587: Ñublense tabela [30, 17, 5, 8, 55, 44] jogos [30, 17, 5, 8, 53, 44] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile75:587: Unión San Felipe tabela [30, 14, 7, 9, 55, 33] jogos [30, 14, 7, 9, 56, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile75:587: Trasandino tabela [30, 11, 11, 8, 49, 41] jogos [30, 11, 11, 8, 50, 41] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -535,10 +536,11 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 ### 2002
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
-- tabela publicada x jogos — chile02:1648: Deportes Melipilla tabela [14, 4, 5, 5, 16, 17] jogos [15, 5, 5, 5, 18, 18] — a outra tabela publicada (chile02) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — chile02:1648: Deportes La Serena tabela [14, 4, 5, 5, 21, 23] jogos [15, 4, 5, 6, 22, 25] — a outra tabela publicada (chile02) fecha com os jogos: o erro é desta tabela
+- CHI2-023: autores com erro de digitação da página ("78-pen", "39pe") corrigidos no texto (CONSERTA_TEXTO).
+- O "Sixth Place Playoff" do grupo A (Deportes Melipilla 2-1 Deportes La Serena, 15/09, em Viña del Mar, com juvenis; chile02:1658) é desempate do 6º lugar: sai da tabela do grupo e da campanha.
 - tabela publicada x jogos — chile02:1825: Magallanes tabela [14, 2, 4, 8, 16, 26] jogos [13, 2, 3, 8, 15, 25] — a outra tabela publicada (chile02) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile02:1825: San Marcos de Arica tabela [14, 2, 4, 8, 19, 30] jogos [13, 2, 3, 8, 18, 29] — a outra tabela publicada (chile02) fecha com os jogos: o erro é desta tabela
+- corrigido — Deportes Melipilla x Deportes La Serena (2002-09-15): "Sixth Place Playoff" (chile02:1658), desempate entre os empatados em 6º do grupo A: fora da tabela do grupo (que fecha com os 14 jogos de cada um)
 - rebaixados: Deportes Iquique (fontes: Wikipédia e RSSSF)
 - abandonado/suspenso, sem valer — San Marcos de Arica Lota Schwager (2002-05-25): abandoned at 0-0 in 44'
 - abandonado/suspenso, sem valer — San Marcos de Arica 1-1 Magallanes (2002-06-08): abandoned at 1-1 in 85';
@@ -546,6 +548,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 ### 2003
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
+- CHI2-023: autores com erro de digitação da página (colchete, parêntese ou "pe" a mais) corrigidos no texto (CONSERTA_TEXTO); "result stood" vai para a nota do jogo.
 - tabela publicada x jogos — chile03:1248: Deportes Melipilla tabela [6, 1, 3, 2, 6, 9] jogos [6, 1, 3, 2, 6, 8] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile03:1418: Deportes Melipilla tabela [30, 13, 7, 10, 44, 38] jogos [30, 13, 8, 9, 43, 34] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile03:1418: Deportes Ovalle tabela [30, 4, 9, 17, 39, 59] jogos [30, 4, 8, 18, 40, 63] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -565,6 +568,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 ### 2005
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
+- CHI2-023: autores com erro de digitação da página (colchete, parêntese ou "pe" a mais) corrigidos no texto (CONSERTA_TEXTO); "result stood" vai para a nota do jogo.
 - tabela publicada x jogos — chile05:1433: Naval de Talcahuano tabela [8, 5, 0, 3, 20, 12] jogos [7, 4, 0, 3, 17, 10] — a diferença vem de Ñublense x Naval de Talcahuano (2005-03-27), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — chile05:1433: Ñublense tabela [8, 2, 3, 3, 15, 13] jogos [7, 2, 3, 2, 13, 10] — a diferença vem de Ñublense x Naval de Talcahuano (2005-03-27), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — chile05:1646: Santiago Morning tabela [26, 16, 4, 6, 60, 34] jogos [26, 16, 4, 6, 42, 25] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -590,10 +594,12 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 ### 2006
 
+- CHI2-023: autores com erro de digitação da página (colchete, parêntese ou "pe" a mais) corrigidos no texto (CONSERTA_TEXTO); "result stood" vai para a nota do jogo.
 - rebaixados: Magallanes (fontes: Wikipédia e RSSSF)
 
 ### 2007
 
+- CHI2-023: autores com erro de digitação da página (colchete, parêntese ou "pe" a mais) corrigidos no texto (CONSERTA_TEXTO); "result stood" vai para a nota do jogo.
 - rebaixados: Deportes Temuco (fontes: Wikipédia e RSSSF)
 
 ### 2008
@@ -608,6 +614,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 ### 2009
 
 - Apertura e Clausura com a etapa regional (zonas Norte e Sul) e a nacional: a tabela de cada torneio inteiro é conferida com as duas etapas. as linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
+- CHI2-023: autores com erro de digitação da página (colchete, parêntese ou "pe" a mais) corrigidos no texto (CONSERTA_TEXTO); "result stood" vai para a nota do jogo.
 - tabela publicada x jogos — chile09:1495: San Luis de Quillota tabela [19, 8, 7, 4, 25, 12] jogos [18, 8, 7, 3, 25, 9] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — chile09:1495: Deportes Copiapó tabela [19, 4, 5, 10, 12, 24] jogos [18, 3, 5, 10, 9, 24] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — chile09:1645: San Luis de Quillota tabela [6, 2, 2, 2, 4, 6] jogos [5, 2, 2, 1, 4, 3] — a outra tabela publicada (chile09) fecha com os jogos: o erro é desta tabela
@@ -623,6 +630,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 ### 2010
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
+- CHI2-023: autores com erro de digitação da página (colchete, parêntese ou "pe" a mais) corrigidos no texto (CONSERTA_TEXTO); "result stood" vai para a nota do jogo.
 - tabela publicada x jogos — chile2010:1449: Unión Temuco tabela [24, 12, 5, 7, 35, 27] jogos [23, 11, 5, 7, 32, 26] — a diferença vem de Rangers de Talca x Unión Temuco (2010-03-28), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — chile2010:1449: Rangers de Talca tabela [24, 8, 4, 12, 26, 33] jogos [23, 8, 4, 11, 25, 30] — a diferença vem de Rangers de Talca x Unión Temuco (2010-03-28), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — chile2010:2007: Curicó Unido tabela [14, 6, 4, 4, 19, 12] jogos [15, 6, 5, 4, 19, 12] — sobram 1 jogo(s) do clube na página
@@ -654,11 +662,17 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 ### 2014/15
 
+- CHI2-025: as datas dos jogos da fase regular vêm do anexo da Wikipédia em espanhol ("Anexo:Primera B de Chile 2014-2015 - Resultados de la Fase Regular", es_2014-15-resultados.txt), pelo mesmo mandante, visitante e placar.
+- anexo es_2014-15-resultados.txt:2283: data 2014-01-18 fora da temporada (18 de enero de 2014, 18:00): o jogo fica sem data
+- anexo es_2014-15-resultados.txt:2313: data 2014-01-18 fora da temporada (18 de enero de 2014, 18:00): o jogo fica sem data
+- anexo es_2014-15-resultados.txt:2328: data 2014-01-18 fora da temporada (18 de enero de 2014, 21:00): o jogo fica sem data
+- CHI2-025: 263 datas pelo anexo da Wikipédia (es_2014-15-resultados.txt, 266 jogos); 3 jogos sem par único
 - rebaixados: Lota Schwager (fontes: Wikipédia)
 
 ### 2015/16
 
 - Os jogos são os da Wikipédia em espanhol (primeira e segunda rodada e a liguilla pós-temporada); da RSSSF ficam as tabelas e os jogos que a Wikipédia não traz (o mesmo jogo com outro nome de fase sai).
+- CHI2-026: as liguillas pós-temporada da Wikipédia em espanhol são do Apertura ("primera rueda") e do Clausura ("segunda rueda"): "Apertura: Semifinal/Final" e "Clausura: Semifinal/Final"; a "Final de la Liguilla por el 2º Ascenso" (Everton x Deportes Puerto Montt) é a "Final da promoção".
 - rebaixados: RSSSF x Wikipédia: Deportes Concepción só na Wikipédia (ficha da Wikipédia (es_2015-16)); marcado (não joga a edição seguinte)
 - rebaixados: Deportes Barnechea, Deportes Concepción (fontes: Wikipédia; Wikipédia e RSSSF)
 
@@ -672,6 +686,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 ### 2017 Transición
 
 - A final da Liguilla de Promoción (Unión La Calera x Santiago Wanderers, o último da 1ª divisão) é a promoção contra a 1ª divisão: fase "Desempate da promoção", fora da campanha; o Wanderers sai da classificação (CHI2-006). A semifinal (San Marcos de Arica x La Calera) é interna da 2ª e fica.
+- CHI2-025: os pênaltis da volta da final da promoção (Santiago Wanderers 0-1 Unión La Calera, 4-5) já estavam no pacote desde a parte 1c (leitor comum da Wikipédia, {{small}}).
 - rebaixados: Iberia (fontes: Wikipédia e RSSSF)
 
 ### 2018
@@ -728,14 +743,35 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 ### 2023
 
+- CHI2-016: La Serena x Deportes Iquique (23/09) foi 0-0 em campo; o Tribunal de Disciplina deu o 0-3 ao Iquique (La Serena escalou um suspenso): sem gols, pontos para o Iquique (D-59).
+- CHI2-017: Deportes Puerto Montt 0-0 Cobreloa e San Luis 1-0 Deportes Temuco (06/03) ficam: a tabela da RSSSF (chile2023) fecha com os dois placares da Wikipédia; o transfermarkt (1-2 e 0-3) fica sozinho.
+- tabela publicada x jogos — chile2023:579: Deportes Iquique tabela [30, 14, 10, 6, 54, 39] jogos [30, 14, 10, 6, 51, 39] — a diferença vem de Deportes La Serena x Deportes Iquique (2023-09-23), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — chile2023:579: Deportes La Serena tabela [30, 13, 5, 12, 38, 39] jogos [30, 13, 5, 12, 38, 36] — a diferença vem de Deportes La Serena x Deportes Iquique (2023-09-23), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- corrigido — Deportes La Serena x Deportes Iquique (2023-09-23): 0-3 do Tribunal de Disciplina da ANFP (05/10/2023: o La Serena escalou Henry Sanhueza, suspenso); em campo 0-0 (nota da Wikipédia em espanhol, Primera B de Chile 2023)
 - rebaixados: Deportes Puerto Montt (fontes: Wikipédia e RSSSF)
+- W.O./pontos para o visitante — Deportes La Serena 0-3 Deportes Iquique (2023-09-23)
 
 ### 2024
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
-- tabela publicada x jogos — chile2024:793: Deportes La Serena tabela [30, 21, 7, 2, 42, 15] jogos [30, 21, 7, 2, 43, 16] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — chile2024:793: Santiago Morning tabela [30, 11, 7, 12, 35, 35] jogos [30, 11, 7, 12, 36, 36] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- CHI2-016: os três jogos cancelados do Barnechea (com Recoleta, Rangers e La Serena) e Santiago Wanderers x Universidad de Concepción (não disputado) são decisão do tribunal: W.O. sem gols (D-59), com a nota.
+- CHI2-017: La Serena x Santiago Morning (31/07) é 1-0 (tabela da RSSSF, tabela da Wikipédia e transfermarkt), não 2-1 como a linha do jogo na Wikipédia.
+- tabela publicada x jogos — chile2024:793: Deportes La Serena tabela [30, 21, 7, 2, 42, 15] jogos [30, 21, 7, 2, 39, 15] — a diferença vem de Deportes Barnechea x Deportes La Serena (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — chile2024:793: Rangers de Talca tabela [30, 14, 8, 8, 42, 32] jogos [30, 14, 8, 8, 39, 32] — a diferença vem de Rangers de Talca x Deportes Barnechea (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — chile2024:793: Deportes Recoleta tabela [30, 11, 7, 12, 38, 35] jogos [30, 11, 7, 12, 35, 35] — a diferença vem de Deportes Barnechea x Deportes Recoleta (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — chile2024:793: Universidad de Concepción tabela [30, 11, 7, 12, 33, 39] jogos [30, 11, 7, 12, 30, 39] — a diferença vem de Santiago Wanderers x Universidad de Concepción (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — chile2024:793: Santiago Wanderers tabela [30, 9, 11, 10, 45, 39] jogos [30, 9, 11, 10, 45, 36] — a diferença vem de Santiago Wanderers x Universidad de Concepción (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — chile2024:793: Deportes Barnechea tabela [30, 14, 8, 8, 51, 39] jogos [30, 14, 8, 8, 51, 30] — a diferença vem de Deportes Barnechea x Deportes Recoleta (s/d), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- corrigido — Deportes Barnechea x Deportes Recoleta (None): cancelado; 0-3 do Tribunal Autónomo de Disciplina contra o Barnechea (nota da Wikipédia em espanhol, Primera B de Chile 2024): W.O. sem gols (D-59)
+- corrigido — Deportes La Serena x Santiago Morning (2024-07-31): 1-0 pela tabela da RSSSF (chile2024:793), pela tabela da própria Wikipédia (Deportes La Serena 42-15, Santiago Morning 35-35) e pelo transfermarkt; a linha do jogo na Wikipédia dá 2-1
+- corrigido — Rangers de Talca x Deportes Barnechea (None): cancelado; 0-3 do Tribunal Autónomo de Disciplina contra o Barnechea (nota da Wikipédia em espanhol, Primera B de Chile 2024): W.O. sem gols (D-59)
+- corrigido — Deportes Barnechea x Deportes La Serena (None): cancelado; 0-3 do Tribunal Autónomo de Disciplina contra o Barnechea (nota da Wikipédia em espanhol, Primera B de Chile 2024): W.O. sem gols (D-59)
+- corrigido — Santiago Wanderers x Universidad de Concepción (None): não disputado; 0-3 do tribunal contra o Santiago Wanderers (nota da Wikipédia em espanhol, Primera B de Chile 2024): W.O. sem gols (D-59)
 - rebaixados: Deportes Barnechea (fontes: Wikipédia e RSSSF)
+- W.O./pontos para o visitante — Deportes Barnechea 0-3 Deportes Recoleta (s/d)
+- W.O./pontos para o mandante — Rangers de Talca 3-0 Deportes Barnechea (s/d)
+- W.O./pontos para o visitante — Deportes Barnechea 0-3 Deportes La Serena (s/d)
+- W.O./pontos para o visitante — Santiago Wanderers 0-3 Universidad de Concepción (s/d)
 
 ### 2025
 

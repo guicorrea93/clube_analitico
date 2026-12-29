@@ -173,7 +173,9 @@ EXPLICACOES: dict[str, list[str]] = {
              "General Caballero (Soccerway 3-0), Sport Colombia 1-2 2 de Mayo (1-1), Sport Colombia 4-1 River Plate (5-1), "
              "Sportivo Iteño 3-0 General Díaz (2-0, e 22/08 em vez de 11/08) (PAR2-020)."],
     "2013": ["Falta na página o River Plate x 12 de Octubre (as tabelas contam). Independiente CG e River Plate: um resultado "
-             f"diferente (1-0 para um lado ou para o outro) e Paranaense: 1 gol — {_W}."],
+             f"diferente (1-0 para um lado ou para o outro) e Paranaense: 1 gol — {_W}.",
+             "Fica o placar da Wikipédia (D-13) do General Caballero 0-3 Sport Colombia (rodada 25, 21/09/2013), que o "
+             "Soccerway dá 0-2: a tabela da Wikipédia (wiki-es_2013:264) fecha com o 0-3 nos dois clubes, mas é da mesma página; sem 3ª fonte (PAR2-020)."],
     "2014": [f"Tacuary e General Caballero: {_W}. O San Lorenzo 2-3 Trinidense da rodada 18 fica 1-2 pelo Soccerway (fecha a "
              "tabela); a rodada 24 em 14/09 pelo Soccerway (a Wikipédia dá 14/08).",
              "Ficam os placares da Wikipédia (D-13) em que o Soccerway diverge e a tabela não decide: Olimpia de Itá 1-2 Cerro "
@@ -194,7 +196,10 @@ EXPLICACOES: dict[str, list[str]] = {
     "2021": [f"Tacuary e Sportivo Iteño: {_W}."],
     "2023": ["O Sol de América 1-0 Atyrá da rodada 23 fica 2-1 pelo Soccerway: fecha as duas linhas da tabela da Wikipédia "
              "(PAR2-010)."],
-    "2025": [f"Sportivo Carapeguá: {_W}."],
+    "2025": [f"Sportivo Carapeguá: {_W}.",
+             "Fica a data da Wikipédia (23/06/2025, a mesma célula com rowspan do Sportivo Carapeguá x Guaraní, rodada 14) do "
+             "Independiente de Campo Grande 1-2 Deportivo Capiatá, que o Transfermarkt dá em 25/06 (achado da revisão; sem 3ª "
+             "fonte, D-13) (PAR2-020)."],
 }
 
 

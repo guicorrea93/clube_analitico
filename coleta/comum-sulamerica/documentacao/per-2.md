@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 4529 (4522 com placar); **gols:** 12355; **gols com autor:** 2484 (20%); **cartões:** 0.
 - **Clubes:** 164; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 37 edições; **tabelas publicadas guardadas para conferência:** 480 linhas.
-- **No banco:** sim; **último commit do pacote:** 8c115538f.
+- **No banco:** sim; **último commit do pacote:** e9465198d.
 - **Observação da competição:** 2ª divisão peruana de 1912 a 2026, com o torneio de cada época: as ligas de Lima (Segunda División 1912-1925, División Intermedia 1926-1934, Primera División B 1936-1940, Segunda División 1943-1972), a Segunda División de 1983-1987 e a Intermedia de 1984 e 1985, a Segunda Profesional (1988-2018) e a Liga2 (2019 em diante), aberta aos clubes de fora de Lima a partir de 2006. Uma edição por título da lista da RSSSF; os anos com dois campeões (1949, 1986, 1987) em duas edições. A Copa Perú fica de fora. Jogos de 1998 a 2026; antes, o campeão (e o vice até 1934), com as tabelas de 1983 e 1993-1997.
 
 ## 2. Edições, fontes e regras
@@ -68,7 +68,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 10 | 190 | 99% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 1568 | 100% | 0% | 100% | 0% | 0% | 0% | 61% | 0.0 |
 | 2010s | 10 | 1681 | 92% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 7 | 1090 | 100% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 7 | 1090 | 99% | 0% | 97% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 

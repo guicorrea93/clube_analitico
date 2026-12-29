@@ -242,8 +242,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0030,2013,Final,,,2013-12-15,,San Simón,Unión Huaral,2,3,,,,,,,RSSSF,rsssf:peru2013:1574,,ida e volta numa linha só; mando da volta presumido
 2014-0001,2014,Oitavas de final,,,2014-11-02,,Sport Rosario,Defensor La Bocana,1,1,,,,,,,RSSSF,rsssf:peru2014:1726,,
 2014-0002,2014,Oitavas de final,,,2014-11-09,,Defensor La Bocana,Sport Rosario,2,0,,,,,,,RSSSF,rsssf:peru2014:1726,,ida e volta numa linha só; mando da volta presumido
-2014-0003,2014,Oitavas de final,,,2014-11-02,,Sport Chavelines,Sporting Cristal de Tumbes,2,0,,,,,,,RSSSF,rsssf:peru2014:1727,,
-2014-0004,2014,Oitavas de final,,,2014-11-09,,Sporting Cristal de Tumbes,Sport Chavelines,4,1,,,,,,,RSSSF,rsssf:peru2014:1727,,ida e volta numa linha só; mando da volta presumido
+2014-0003,2014,Oitavas de final,,,2014-11-02,,Sport Chavelines,Cristal Tumbes,2,0,,,,,,,RSSSF,rsssf:peru2014:1727,,
+2014-0004,2014,Oitavas de final,,,2014-11-09,,Cristal Tumbes,Sport Chavelines,4,1,,,,,,,RSSSF,rsssf:peru2014:1727,,ida e volta numa linha só; mando da volta presumido
 2014-0005,2014,Oitavas de final,,,2014-11-02,,Sport Loreto,Juventud América (Peru),3,0,,,,,,,RSSSF,rsssf:peru2014:1728,,
 2014-0006,2014,Oitavas de final,,,2014-11-09,,Juventud América (Peru),Sport Loreto,2,2,,,,,,,RSSSF,rsssf:peru2014:1728,,ida e volta numa linha só; mando da volta presumido
 2014-0007,2014,Oitavas de final,,,2014-11-02,,Aurora Chancayllo,Santa Rosa (Ucayali),2,0,,,,,,,RSSSF,rsssf:peru2014:1729,,
@@ -256,8 +256,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0014,2014,Oitavas de final,,,2014-11-09,,Sportivo Cariocos,Unión Alto Huarca,1,0,,,,,,,RSSSF,rsssf:peru2014:1732,,ida e volta numa linha só; mando da volta presumido
 2014-0015,2014,Oitavas de final,,,2014-11-02,,Unión Fuerza Minera,Futuro Majes,5,0,,,,,,,RSSSF,rsssf:peru2014:1733,,
 2014-0016,2014,Oitavas de final,,,2014-11-08,,Futuro Majes,Unión Fuerza Minera,1,3,,,,,,,RSSSF,rsssf:peru2014:1733,,ida e volta numa linha só; mando da volta presumido
-2014-0017,2014,Quartas de final,,,2014-11-16,,Defensor La Bocana,Sporting Cristal de Tumbes,2,0,,,,,,,RSSSF,rsssf:peru2014:1738,,
-2014-0018,2014,Quartas de final,,,2014-11-23,,Sporting Cristal de Tumbes,Defensor La Bocana,1,2,,,,,,,RSSSF,rsssf:peru2014:1738,,ida e volta numa linha só; mando da volta presumido
+2014-0017,2014,Quartas de final,,,2014-11-16,,Defensor La Bocana,Cristal Tumbes,2,0,,,,,,,RSSSF,rsssf:peru2014:1738,,
+2014-0018,2014,Quartas de final,,,2014-11-23,,Cristal Tumbes,Defensor La Bocana,1,2,,,,,,,RSSSF,rsssf:peru2014:1738,,ida e volta numa linha só; mando da volta presumido
 2014-0019,2014,Quartas de final,,,2014-11-16,,Aurora Chancayllo,Sport Loreto,1,1,,,,,,,RSSSF,rsssf:peru2014:1739,,
 2014-0020,2014,Quartas de final,,,2014-11-23,,Sport Loreto,Aurora Chancayllo,0,0,,,,,,,RSSSF,rsssf:peru2014:1739,,ida e volta numa linha só; mando da volta presumido
 2014-0021,2014,Quartas de final,,,2014-11-15,,Sport Águila,Unión Pichanaki,1,2,,,,,,,RSSSF,rsssf:peru2014:1740,,
@@ -290,8 +290,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0018,2015,Oitavas de final,,,2015-11-14,,La Colina FC,Unión Tarapoto,1,1,,,,,,,RSSSF,rsssf:peru2015:1674,,ida e volta numa linha só; mando da volta presumido
 2015-0019,2015,Oitavas de final,,,2015-11-08,,Juventud Barrio Nuevo,Sport La Vid,1,0,,,,,,,RSSSF,rsssf:peru2015:1675,,
 2015-0020,2015,Oitavas de final,,,2015-11-15,,Sport La Vid,Juventud Barrio Nuevo,4,1,,,,,,,RSSSF,rsssf:peru2015:1675,,ida e volta numa linha só; mando da volta presumido
-2015-0021,2015,Oitavas de final,,,2015-11-09,,Deportivo Hualgayoc,Deportivo Cristal (Tumbes),2,0,,,,,,,RSSSF,rsssf:peru2015:1676,,
-2015-0022,2015,Oitavas de final,,,2015-11-15,,Deportivo Cristal (Tumbes),Deportivo Hualgayoc,5,1,,,,,,,RSSSF,rsssf:peru2015:1676,,ida e volta numa linha só; mando da volta presumido
+2015-0021,2015,Oitavas de final,,,2015-11-09,,Deportivo Hualgayoc,Cristal Tumbes,2,0,,,,,,,RSSSF,rsssf:peru2015:1676,,
+2015-0022,2015,Oitavas de final,,,2015-11-15,,Cristal Tumbes,Deportivo Hualgayoc,5,1,,,,,,,RSSSF,rsssf:peru2015:1676,,ida e volta numa linha só; mando da volta presumido
 2015-0023,2015,Oitavas de final,,,2015-11-08,,Defensor La Bocana,Coronel Bolognesi,5,1,,,,,,,RSSSF,rsssf:peru2015:1677,,
 2015-0024,2015,Oitavas de final,,,2015-11-15,,Coronel Bolognesi,Defensor La Bocana,2,1,,,,,,,RSSSF,rsssf:peru2015:1677,,ida e volta numa linha só; mando da volta presumido
 2015-0025,2015,Oitavas de final,,,2015-11-08,,Racing Club de Huamachuco,Deportivo Independiente Miraflores,3,1,,,,,,,RSSSF,rsssf:peru2015:1678,,
@@ -306,14 +306,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0034,2015,Quartas de final,,,2015-11-29,,Alfredo Salinas,Unión Tarapoto,1,1,,,,,,,RSSSF,rsssf:peru2015:1685,,ida e volta numa linha só; mando da volta presumido
 2015-0035,2015,Quartas de final,,,2015-11-22,,Academia Cantolao,Sport La Vid,5,1,,,,,,,RSSSF,rsssf:peru2015:1686,,
 2015-0036,2015,Quartas de final,,,2015-11-29,,Sport La Vid,Academia Cantolao,1,0,,,,,,,RSSSF,rsssf:peru2015:1686,,ida e volta numa linha só; mando da volta presumido
-2015-0037,2015,Quartas de final,,,2015-11-22,,Sport Áncash,Deportivo Cristal (Tumbes),1,1,,,,,,,RSSSF,rsssf:peru2015:1687,,
-2015-0038,2015,Quartas de final,,,2015-11-29,,Deportivo Cristal (Tumbes),Sport Áncash,3,1,,,,,,,RSSSF,rsssf:peru2015:1687,,ida e volta numa linha só; mando da volta presumido
+2015-0037,2015,Quartas de final,,,2015-11-22,,Sport Áncash,Cristal Tumbes,1,1,,,,,,,RSSSF,rsssf:peru2015:1687,,
+2015-0038,2015,Quartas de final,,,2015-11-29,,Cristal Tumbes,Sport Áncash,3,1,,,,,,,RSSSF,rsssf:peru2015:1687,,ida e volta numa linha só; mando da volta presumido
 2015-0039,2015,Quartas de final,,,2015-11-22,,Defensor La Bocana,Deportivo Independiente Miraflores,2,0,,,,,,,RSSSF,rsssf:peru2015:1688,,
 2015-0040,2015,Quartas de final,,,2015-11-28,,Deportivo Independiente Miraflores,Defensor La Bocana,2,2,,,,,,,RSSSF,rsssf:peru2015:1688,,ida e volta numa linha só; mando da volta presumido
 2015-0041,2015,Semifinal,,,2015-12-05,,Defensor La Bocana,Alfredo Salinas,9,0,,,,,,,RSSSF,rsssf:peru2015:1692,,
 2015-0042,2015,Semifinal,,,2015-12-08,,Alfredo Salinas,Defensor La Bocana,6,0,,,,,,,RSSSF,rsssf:peru2015:1692,,ida e volta numa linha só; mando da volta presumido
-2015-0043,2015,Semifinal,,,2015-12-05,,Academia Cantolao,Deportivo Cristal (Tumbes),2,1,,,,,,,RSSSF,rsssf:peru2015:1693,,
-2015-0044,2015,Semifinal,,,2015-12-08,,Deportivo Cristal (Tumbes),Academia Cantolao,2,2,,,,,,,RSSSF,rsssf:peru2015:1693,,ida e volta numa linha só; mando da volta presumido
+2015-0043,2015,Semifinal,,,2015-12-05,,Academia Cantolao,Cristal Tumbes,2,1,,,,,,,RSSSF,rsssf:peru2015:1693,,
+2015-0044,2015,Semifinal,,,2015-12-08,,Cristal Tumbes,Academia Cantolao,2,2,,,,,,,RSSSF,rsssf:peru2015:1693,,ida e volta numa linha só; mando da volta presumido
 2015-0045,2015,Final,,,2015-12-13,,Defensor La Bocana,Academia Cantolao,2,0,,,,,,,RSSSF,rsssf:peru2015:1697,,
 2015-0046,2015,Final,,,2015-12-20,,Academia Cantolao,Defensor La Bocana,3,2,,,,,,,RSSSF,rsssf:peru2015:1697,,ida e volta numa linha só; mando da volta presumido
 2016-0001,2016,Repescagem,,,2016-10-16,,Unión Santo Domingo,San José (Tumbes),3,0,,,,,,,RSSSF,rsssf:peru2016:1751,,

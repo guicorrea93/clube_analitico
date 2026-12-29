@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 40, de 1991 a 2026-II; 2 sem jogos.
-- **Jogos:** 8554 (8554 com placar); **gols:** 20153; **gols com autor:** 614 (3%); **cartões:** 0.
+- **Jogos:** 8556 (8556 com placar); **gols:** 20156; **gols com autor:** 614 (3%); **cartões:** 0.
 - **Clubes:** 91; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 40 edições; **tabelas publicadas guardadas para conferência:** 1057 linhas.
 - **No banco:** sim; **último commit do pacote:** 8c115538f.
@@ -57,7 +57,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 10 | 778 | 44% | 0% | 49% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 2581 | 100% | 0% | 99% | 0% | 0% | 0% | 10% | 0.0 |
 | 2010s | 10 | 3246 | 100% | 0% | 89% | 3% | 0% | 0% | 0% | 0.0 |
-| 2020s | 10 | 1949 | 100% | 0% | 82% | 2% | 0% | 0% | 0% | 0.0 |
+| 2020s | 10 | 1951 | 100% | 0% | 82% | 2% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -135,7 +135,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021-I: pontos corridos + 2 grupos + mata-mata + desempate
 - 2021-II: pontos corridos + 2 grupos + mata-mata
 - 2022: pontos corridos + 2 grupos + mata-mata + desempate
-- 2023 a 2026-II: pontos corridos + 2 grupos + mata-mata
+- 2023 a 2026-I: pontos corridos + 2 grupos + mata-mata
+- 2026-II: pontos corridos + 2 grupos + mata-mata + desempate
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -175,7 +176,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2025-I: Primeira fase (liga); Quadrangulares semifinais (grupos, 2 grupos); Final (mata_mata, ida_volta)
 - 2025-II: Primeira fase (liga); Quadrangulares semifinais (grupos, 2 grupos); Final (mata_mata, ida_volta)
 - 2026-I: Primeira fase (liga); Quadrangulares semifinais (grupos, 2 grupos); Final (mata_mata, ida_volta)
-- 2026-II: Primeira fase (liga); Quadrangulares semifinais (grupos, 2 grupos); Final (mata_mata, ida_volta)
+- 2026-II: Primeira fase (liga); Quadrangulares semifinais (grupos, 2 grupos); Final (mata_mata, ida_volta); Desempate do acesso (mata_mata, ida_volta)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
@@ -194,7 +195,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2025-I: Torneo Apertura (D-48): campeão Jaguares, vice Patriotas Boyacá; a grande final do ano não foi jogada porque os dois campeões subiram pela reclassificação
 - 2025-II: Torneo Finalización (D-48): campeão Cúcuta Deportivo, vice Real Cundinamarca; a grande final do ano não foi jogada porque os dois campeões subiram pela reclassificação
 - 2026-I: Torneo Apertura: campeão Envigado, vice Real Cartagena (Wikipédia em espanhol; a lista da RSSSF vai até 2025)
-- 2026-II: Torneo Finalización: campeão Deportes Quindío, vice Boca Juniors de Cali (Wikipédia em espanhol); subiram o Quindío (1º da reclassificação) e o Real Cartagena (repescagem contra o Envigado)
+- 2026-II: Torneo Finalización: campeão Deportes Quindío, vice Boca Juniors de Cali (Wikipédia em espanhol); subiram o Quindío (1º da reclassificação) e o Real Cartagena (repescagem contra o Envigado, 1-0 e 2-0 para o Real Cartagena, na fase "Desempate do acesso")
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -288,7 +289,7 @@ Registradas em `coleta/col-2/explicacoes.py`; cada uma também aparece no relat�
 - **1995 · col95:65:** é a tabela do hexagonal final, quebrada em duas pela linha "3 Alianza Llanos" (sem ponto); a mesma tabela está na página da Wikipédia (wiki-es_1995:923), que entra na conferência
 - **1995 · col95:68:** segunda metade da tabela do hexagonal final (ver col95:65)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 20)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 21)
 
 - **1991:** Divergências de 1 gol ou de um resultado em 4 linhas: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (sem outra fonte com os jogos).
 - **1992:** Copa Concasa II: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (ex.: pelos 12 jogos listados, o Alianza Llanos fez 8-3-1; a tabela dá 6-5-1). Na Concasa I, diferenças de 1 a 2 gols. Sem outra fonte com os jogos.
@@ -301,6 +302,7 @@ Registradas em `coleta/col-2/explicacoes.py`; cada uma também aparece no relat�
 - **2002:** Grupo Sul: a página da RSSSF tem 4 jogos por rodada para 10 clubes (falta um por rodada); a tabela dá 9 jogos ao Deportivo Pereira B (a página tem 8) e 8 ao El Cerrito (a página tem 9). Grupos Norte e Centro com rodadas incompletas pelo mesmo motivo. O vice da lista da RSSSF é o Deportes Tolima B (finalista); a Wikipédia dá a Alianza Petrolera, porque separa o título da Primera B do torneio de reservas: fica a Alianza Petrolera (D-57 a), com o Tolima B na nota.
 - **2008:** Copa Premier I, quadrangulares: diferença de 1 gol entre Leones FC (Deportivo Rionegro) e Valledupar FC num jogo da página da RSSSF.
 - **2011:** Apertura: diferença de gols em 3 linhas (Academia, Centauros x Unión Magdalena): a tabela da Wikipédia em espanhol não bate com os resultados da própria página e da RSSSF (a tabela col2011 é igual à da Wikipédia).
+- **2011:** Datas (D-228 e a coluna "Día" da Wikipédia, 25/12/2026): o título de cada rodada dá só o intervalo ("Fecha 1 - 28 al 30 de enero de 2011") e a coluna "Día" de cada jogo dá o dia da semana ("vie", "sab", "dom", com rowspan). Dentro do intervalo de uma rodada (2 a 4 dias seguidos), cada dia da semana cai num dia só: o dia da semana dá a data exata (212 jogos). Quando a coluna traz dia e mês ("16/3"), é jogo adiado ou antecipado e vale essa data, também nas rodadas de data única (13 jogos; antes 6 ficavam sem data e 7 com a data da rodada). Com mais de um dia possível ou sem o dia na linha, o jogo ficaria sem data, com o intervalo: nenhum caso em 2011 (ler_rsssf.dia_pela_coluna).
 - **2012:** Finalización, quadrangular B: falta na Wikipédia um jogo (Alianza Petrolera x Atlético Bucaramanga); a RSSSF só tem as tabelas. Fase regular do Finalización: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (um resultado).
 - **2013:** Diferenças de 1 ou 2 gols em 5 linhas: a tabela da Wikipédia em espanhol não bate com os resultados da própria página.
 - **2015:** Diferenças de gols em 2 linhas: a tabela da Wikipédia em espanhol não bate com os resultados da própria página.

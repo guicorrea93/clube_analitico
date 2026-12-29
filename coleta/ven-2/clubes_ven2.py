@@ -75,7 +75,10 @@ REGRAS_2: list[tuple[str, str, int, int]] = [
     (r"dep(ortivo)? (aragua|araguna)", "Deportivo Aragua", 1990, 1996),
     (r"de?po?r?tivo jbl (de |del )?zulia", "Deportivo JBL Zulia", 0, _T),
     (r"deportivo maracaibo", "Deportivo Maracaibo", 0, _T),
-    (r"miranda", "Deportivo Miranda", 2020, _T), (r"deportivo miranda( fc)?", "Deportivo Miranda", 0, _T),
+    # VEN2-007 (parte 3b): o Deportivo Miranda (2023 em diante) é o Deportivo Italia renomeado (Wikipédia es, "Deportivo
+    # Miranda Fútbol Club": fundado em 1948 em Caracas como Deportivo Italia, levado a Petare, Miranda, em 2010, "Deportivo
+    # Petare", e "Deportivo Miranda" em 2023, com sede em Los Teques): um cadastro só (D-29 a), o da ven-1
+    (r"miranda", "Deportivo Italia", 2020, _T), (r"deportivo miranda( fc)?", "Deportivo Italia", 0, _T),
     (r"dvo metropolitano", "Deportivo Metropolitano", 0, _T),
     (r"dynamo( puerto)?( fc)?", "Dynamo Puerto", 0, _T),
     (r"(ef|escuela de futbol)( de)? sant?o? tome", "EF San Tomé", 0, _T),

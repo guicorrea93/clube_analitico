@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 
 - **Edições:** 38, de 1989 a 2026; 9 sem jogos.
 - **Jogos:** 2487 (2484 com placar); **gols:** 8593; **gols com autor:** 957 (11%); **cartões:** 0.
-- **Clubes:** 222; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
+- **Clubes:** 223; **artilheiros:** 9 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 29 edições; **tabelas publicadas guardadas para conferência:** 813 linhas.
-- **No banco:** sim; **último commit do pacote:** 8c115538f.
+- **No banco:** sim; **último commit do pacote:** e9465198d.
 - **Observação da competição:** 2ª divisão boliviana de 1989 a 2026: a Copa Simón Bolívar como torneio de acesso (1989-2010 e de 2016/17 em diante; o campeão sobe à 1ª divisão) e a Nacional B (2011/12 a 2015/16). Antes de 1989 não houve 2º nível nacional. Uma edição por título da lista da RSSSF (2026 pela Wikipédia em espanhol). Jogos da etapa nacional de 1998 em diante (em parte dos anos só as fases finais); 1989-1997 só com o campeão e o vice. As ligas departamentais (Primera A) e a Copa Bolivia ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -59,7 +59,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 10 | 83 | 96% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 547 | 93% | 0% | 67% | 0% | 0% | 0% | 41% | 0.0 |
 | 2010s | 10 | 1016 | 99% | 0% | 88% | 10% | 0% | 0% | 5% | 0.0 |
-| 2020s | 7 | 841 | 91% | 0% | 49% | 6% | 0% | 0% | 0% | 0.0 |
+| 2020s | 7 | 841 | 100% | 0% | 49% | 6% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
 
@@ -99,15 +99,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Formato** (fases na ordem, do edicoes.csv):
 
 - 1989 a 1997: sem jogos (só a tabela final)
-- 1998 a 2000: pontos corridos + mata-mata + desempate
+- 1998 a 2000: mata-mata + desempate
 - 2001: 2 grupos + mata-mata + desempate
 - 2002: mata-mata + desempate
 - 2003 a 2005: 3 grupos + mata-mata + desempate
-- 2006: 5 grupos + pontos corridos + desempate
-- 2007: 5 grupos + mata-mata + desempate
-- 2008: 3 grupos + mata-mata + desempate
-- 2009: 5 grupos + pontos corridos + mata-mata + desempate
-- 2010: 5 grupos + mata-mata
+- 2006: 3 grupos + pontos corridos + desempate
+- 2007 a 2008: 3 grupos + mata-mata + desempate
+- 2009: 3 grupos + pontos corridos + mata-mata + desempate
+- 2010: 3 grupos + mata-mata
 - 2011/12: 2 grupos + pontos corridos + desempate
 - 2012/13 a 2014/15: 3 grupos + pontos corridos + desempate
 - 2015/16 a 2016/17: 3 grupos + 2 grupos + mata-mata + desempate
@@ -123,19 +122,19 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
-- 1998: Primeira fase (liga); Segunda fase (liga); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
-- 1999: Primeira fase (liga); Segunda fase (liga); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
-- 2000: Primeira fase (liga); Segunda fase (liga); Terceira fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 1998: Primeira fase (mata_mata, ida_volta); Segunda fase (mata_mata, ida_volta); Terceira fase (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 1999: Primeira fase (mata_mata, ida_volta); Segunda fase (mata_mata, ida_volta); Terceira fase (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 2000: Primeira fase (mata_mata, ida_volta); Segunda fase (mata_mata, ida_volta); Terceira fase (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2001: Primeira fase (grupos, 2 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2002: Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2003: Primeira fase (grupos, 3 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2004: Primeira fase (grupos, 3 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2005: Primeira fase (grupos, 3 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
-- 2006: Primeira fase (grupos, 5 grupos); Fase final (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
-- 2007: Primeira fase (grupos, 5 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 2006: Primeira fase (grupos, 3 grupos); Fase final (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 2007: Primeira fase (grupos, 3 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2008: Primeira fase (grupos, 3 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
-- 2009: Primeira fase (grupos, 5 grupos); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
-- 2010: Primeira fase (grupos, 5 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2009: Primeira fase (grupos, 3 grupos); Segunda fase (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
+- 2010: Primeira fase (grupos, 3 grupos); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 - 2011/12: Primeira fase (grupos, 2 grupos); Quadrangulares finais (liga); Desempate do título (mata_mata, jogo_unico); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2012/13: Primeira fase (grupos, 3 grupos); Hexagonal final (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2013/14: Primeira fase (grupos, 3 grupos); Hexagonal final (liga); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
@@ -149,7 +148,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021: Segunda fase (liga); Terceira fase (liga); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2022: Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, jogo_unico); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2023: Primeira fase (grupos, 9 grupos); Segunda fase (grupos, 8 grupos); Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
-- 2024: Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta); Desempate departamental (mata_mata, ida_volta)
+- 2024: Mata-mata departamental (mata_mata, ida_volta); Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2025: Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate da promoção (contra a 1ª divisão) (mata_mata, ida_volta)
 - 2026: Primeira fase (grupos, 18 grupos); Quadrangular departamental (grupos, 9 grupos); Segunda fase (grupos, 6 grupos); Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 
@@ -159,10 +158,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Observações das edições:**
 
-- 1989: só o campeão e o vice (lista da RSSSF)
-- 1990: só o campeão e o vice (lista da RSSSF)
-- 1991: só o campeão e o vice (lista da RSSSF)
-- 1992: só o campeão e o vice (lista da RSSSF)
+- 1989: só o campeão e o vice (lista da RSSSF); o campeão renunciou ao acesso à 1ª divisão (Wikipédia em espanhol, lista de campeões da Copa Simón Bolívar)
+- 1990: só o campeão e o vice (lista da RSSSF); o campeão renunciou ao acesso à 1ª divisão (Wikipédia em espanhol, lista de campeões da Copa Simón Bolívar)
+- 1991: só o campeão e o vice (lista da RSSSF); o campeão renunciou ao acesso à 1ª divisão (Wikipédia em espanhol, lista de campeões da Copa Simón Bolívar)
+- 1992: só o campeão e o vice (lista da RSSSF); o campeão renunciou ao acesso à 1ª divisão (Wikipédia em espanhol, lista de campeões da Copa Simón Bolívar)
 - 1993: só o campeão e o vice (lista da RSSSF)
 - 1994: só o campeão e o vice (lista da RSSSF)
 - 1995: só o campeão e o vice (lista da RSSSF)
@@ -253,13 +252,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
+- 2012/13: Sport Boys Warnes +2
 - 2012/13: Flamengo de Sucre -3
 
 ## 7. Correções e decisões (com o motivo)
 
 Registradas em `coleta/bol-2/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 6)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 10)
 
 - **bol2025 · 1357:** «4.3 der Febrero» → «4.3 de Febrero»: "3 der Febrero" (erro de digitação): a linha da tabela não era lida (revisão de 23/12, item 3)
 - **bol99 · 930:** «Second Leg [Dec 15 or 16]» → «Second Leg»: a data da volta da promoção é incerta (15 ou 16/12): fica sem data, e não com a da ida
@@ -267,20 +267,43 @@ Registradas em `coleta/bol-2/explicacoes.py`; cada uma também aparece no relat�
 - **bol03 · 1122:** «3.1º de Mayo» → «3.Primero de Mayo»: "3.1º de Mayo": o número do clube grudado na posição partia a tabela do grupo C em duas
 - **bol2021 · 913:** «Round 2» → «Third Round»: a segunda rodada da Segunda Fase (as llaves da "Tercera fase" da Wikipédia) vem só como "Round 2"
 - **bol2023 · 1371:** «Gropo B» → «Grupo B»: erro de digitação
+- **bol09 · 1235:** «[awarded to Guabirá;» → «[awarded to Guabirá]»: nota em duas colunas (BOL2-022)
+- **bol09 · 1236:** «originally 3-2,» → «»: nota em duas colunas (BOL2-022)
+- **bol09 · 1237:** «Ciclón fielded 5» → «»: nota em duas colunas (BOL2-022)
+- **bol09 · 1238:** «foreigners]» → «»: nota em duas colunas (BOL2-022)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 3)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 11)
 
 - **2012/13 · wiki-es_2012-13:832:** [gm = 1, gv = 2, obs = placar da RSSSF e do Soccerway; a Wikipédia em espanhol dá 3-1] RSSSF (1-2) e Soccerway contra a Wikipédia (3-1); a tabela do grupo B da RSSSF fecha com 1-2 (BOL2-004)
 - **2012/13 · wiki-es_2012-13:1124:** [gm = 2, gv = 2, obs = placar da RSSSF e do Soccerway; a Wikipédia em espanhol dá 0-0] RSSSF (2-2) e Soccerway contra a Wikipédia (0-0); a tabela do grupo C da RSSSF fecha com 2-2 (BOL2-004)
 - **2020 · wiki-es_2020:1639:** [gm = 2, gv = 1, obs = placar da RSSSF e dos gols da própria Wikipédia, que dá 0-1 no resultado] RSSSF 2-1 [5-4 pen] e os três gols da Wikipédia contra o "0:1" do campo resultado dela (BOL2-005)
+- **2019 · wiki-es_2019:2834:** [x = {'pen_m': 2, 'pen_v': 4}, obs = pênaltis 2-4 (RSSSF e a lista de cobranças da Wikipédia; o campo do resultado dos pênaltis da Wikipédia dá 3-4)] pênaltis 2-4 da RSSSF (bol2019:1285) e das cobranças da Wikipédia, contra o 3:4 do campo "resultado penalti" (BOL2-012)
+- **2020 · bol2020:678:** [x = {'pen_m': None, 'pen_v': None, 'nota': ''}] a página repete na ida os pênaltis da volta (a série foi decidida nos pênaltis só na volta; o Soccerway dá os pênaltis só na volta) (BOL2-012)
+- **2021 · bol2021:888:** [x = {'pen_m': None, 'pen_v': None, 'nota': ''}] a página repete na ida os pênaltis da volta (a série foi decidida nos pênaltis só na volta; o Soccerway dá os pênaltis só na volta) (BOL2-012)
+- **2022 · bol2022:1243:** [x = {'pen_m': None, 'pen_v': None, 'nota': ''}] a página repete na ida os pênaltis da volta (a série foi decidida nos pênaltis só na volta; o Soccerway dá os pênaltis só na volta) (BOL2-012)
+- **2012/13 · wiki-es_2012-13:1528:** [obs = o empate conta na tabela, mas os 3 pontos foram dados ao Sport Boys (o Flamengo usou estrangeiros demais) e o Flamengo perdeu mais 2 pontos (RSSSF bol2013:1050)] pontos do Flamengo x Sport Boys dados ao Sport Boys (BOL2-003)
+- **2013/14 · wiki-es_2013-14:544:** [x = {'data': '2013-11-16'}, obs = data do Soccerway (16/11/2013); a Wikipédia dá 15/11, o mesmo dia do Universitario de Pando 4-0 PSJ La Palmera] o PSJ La Palmera com 2 jogos no mesmo dia; o Soccerway dá 16/11 (BOL2-010)
+- **2000 · bol00:972:** [obs = pênaltis 4-2 pela RSSSF (bol00 e bolcuphist); a Wikipédia em espanhol dá 6-5 (sem 3ª fonte, fica a RSSSF)] divergência dos pênaltis da final (BOL2-022)
+- **2009 · bol09:1235:** [x = {'nota': ''}, obs = o Ciclón venceu 3-2 em campo; a vitória foi dada ao Guabirá porque o Ciclón escalou 5 estrangeiros (RSSSF bol09:1235; Wikipédia es e en)] nota da vitória dada ao Guabirá em português (BOL2-022)
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 1)
 
 - **2024:** Real Oruro 3-0 Royal Pari (Desempate da promoção (contra a 1ª divisão), rsssf:bol2024:1110) abandonado aos 81' com 3-0, o Royal Pari saiu de campo; o Real Oruro subiu (RSSSF bol2024 e Wikipédia em espanhol, que dá os gols de Bravo 9', Pérez 34' contra e Gustavo Ribeiro 38')
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 1)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 12)
 
 - **2012/13:** Fase de grupos: os jogos são os da Wikipédia (ela tem os 60; a RSSSF, 56). Dois placares divergem entre as fontes, e a própria RSSSF marca a dúvida: Universitario de Cochabamba x Guabirá, 1-2 na RSSSF ("[3-1?]") e 3-1 na Wikipédia; Ciclón x García Agreda, 2-2 na RSSSF ("[0-0?]") e 0-0 na Wikipédia. O Soccerway dá os da RSSSF, e com eles as tabelas dos grupos B e C da RSSSF fecham: ficam 1-2 e 2-2 (BOL2-004, 23/12/2026; antes ficava o da Wikipédia).
+- **2012/13:** Mandos que o Soccerway dá ao contrário (BOL2-011, 25/12/2026): Vaca Díez x Universitario de Beni e Real Mamoré x Real Santa Cruz (07/11), Vaca Díez x Real Santa Cruz (05/11), Universitario de Beni x Real Santa Cruz e Vaca Díez x Sport Boys (01/11/2012): a RSSSF (bol2013:914-929, Serie A) dá o mesmo mando da Wikipédia; ficam (duas fontes contra uma). A data do Flamengo x Oruro Royal do hexagonal (Wikipédia 23/03/2013, Soccerway 04/04; BOL2-010) fica a da Wikipédia, que traz a data na linha do jogo (sem 3ª fonte).
+- **2012/13:** Sport Boys Warnes +2 e Flamengo de Sucre -3 na classificação (BOL2-003): o Flamengo x Sport Boys de 09/03/2013 (1-1) contou como empate, mas os 3 pontos foram dados ao Sport Boys (o Flamengo usou estrangeiros demais) e o Flamengo perdeu mais 2 pontos (RSSSF bol2013:1043-1052, "[+2]" e "[-3]" na tabela do hexagonal).
+- **2013/14:** Datas da 1ª fase que o Soccerway dá diferentes (BOL2-010, 25/12/2026): Universidad Cruceña 9-0 Municipalidad de Yacuiba (Wikipédia 18/11/2013, Soccerway 29/11) e PSJ La Palmera 0-2 Universitario de Pando (29/11 e 18/11): as duas datas parecem trocadas entre as duas linhas da Fecha 1, mas nenhuma 3ª fonte decide e a Wikipédia dá a data na linha de cada jogo (coluna "Fecha"): ficam as da Wikipédia; o mesmo no Municipalidad de Yacuiba 1-7 PSJ La Palmera (11/11 e 13/11). O PSJ La Palmera tinha 2 jogos em 15/11/2013 na Wikipédia (Universitario de Pando 4-0 e 2-2 Municipalidad de Yacuiba): o 2º vai para 16/11, a data do Soccerway (um clube não joga duas vezes no dia). O mando do García Agreda x Ciclón (20/10, o Soccerway dá o García Agreda em casa; BOL2-011) fica o da Wikipédia: a RSSSF (bol2014) só tem as tabelas desta fase.
+- **2014/15:** Universitario de Beni 3-0 Real Mapajo (Wikipédia, 30/11/2014): o Soccerway dá 1-0 em 05/11 (BOL2-010 e BOL2-012); pode ser o outro jogo do par; sem 3ª fonte, fica a Wikipédia.
+- **2017:** Flamengo de Sucre 1-11 Ciclón: Wikipédia 12/11/2017, Soccerway 10/11 (BOL2-010); fica a Wikipédia (sem 3ª fonte). A final extra Deportivo Kala x Royal Pari (20/12): o Soccerway dá o Royal Pari em casa em 21/12 (BOL2-011); a RSSSF (bol2017:1488, "Deportivo Kala 2-6 Royal Pari FC") dá o mesmo mando da Wikipédia: fica.
+- **2018:** Final extra Always Ready x Avilés Industrial (18/12): o Soccerway dá o Avilés em casa (BOL2-011); a RSSSF (bol2018:1190, "Always Ready 3-0 Avilés Industrial") dá o mesmo mando da Wikipédia: fica.
+- **2022:** Final única Vaca Díez 2-2 Libertad Gran Mamoré (24/11, 4-2 nos pênaltis): o Soccerway dá o Libertad como mandante (BOL2-011); fica a RSSSF (bol2022:1291-1292).
+- **2023:** Huayna Potosí Palcoco (grupo 4, La Paz): a tabela da RSSSF (bol2023:1322) dá "-2 [-3]" com 0 vitórias e 0 empates: os pontos não fecham com a punição (0 - 3 = -3) e o leitor de tabela comum perde o sinal (grava 2): a punição fica de fora da classificação (BOL2-003; o sinal é do código comum). O River 66 1-2 Universidad Cruceña de 18/06 não é o jogo de 16/07 que o Soccerway dá (2-2, com o mando ao contrário): é o outro jogo do par (BOL2-011).
+- **2024:** Mata-mata departamental (Cochabamba, La Paz, Potosí e Tarija): fase da 1ª etapa, que conta na campanha de todos os clubes dela (era "Desempate departamental", que não contava para quem só jogou a 1ª etapa; BOL2-002). Quartas, semifinais e final com a data da Wikipédia ("{{fecha|6|11|}}", sem o ano: BOL2-009), que bate com o Soccerway.
+- **2025:** Mata-mata (oitavas à final): a RSSSF não dá as datas; ficam as do Soccerway, jogo a jogo pelo par e pelo placar (BOL2-009).
+- **2026:** Mata-mata (oitavas à final, 30 jogos): o chaveamento da Wikipédia não dá data nem mando; data e mando são os do Soccerway (o mesmo placar nos 30; 22 com o mando trocado em relação ao presumido; BOL2-008).
 
 ### Identidade dos clubes
 
@@ -354,16 +377,17 @@ Código em `coleta/bol-2/`:
 |---|---|
 | `autores.py` | Autores dos gols como a RSSSF escreve -> lista de gols por lado. |
 | `baixar_wikipedia.py` | Baixa da Wikipédia em espanhol o texto-fonte das páginas das temporadas da 2ª divisão boliviana para |
-| `campeoes_wiki.py` | Segunda fonte do campeão e do vice da per-2: a ficha ("campeón" ou "primero", "subcampeón" ou "segundo") da página de cada temporada |
+| `campeoes_wiki.py` | Segunda fonte do campeão e do vice da bol-2 (docstring corrigida em 25/12/2026, BOL2-023; o código veio da per-2): a ficha ("campeón" ou "primero", "subcampeón" ou "segundo") da página de cada temporada |
 | `clubes_bol2.py` | Clubes da 2ª divisão boliviana (bol-2): as regras daqui vêm antes das da 1ª divisão (coleta/bol-1/clubes_bol.py), que |
-| `conferir.py` | Conferência de cada edição da per-2: nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
+| `conferir.py` | Conferência de cada edição da bol-2 (código copiado da per-2; BOL2-023): nomes reconhecidos e soma dos jogos x tabelas publicadas pela RSSSF. |
 | `edicoes.py` | Edições da 2ª divisão boliviana (bol-2): o 2º nível nacional (escopo A, aprovado pelo Guilherme em 16/12/2026), 38 edições |
 | `explicacoes.py` | Correções e explicações da coleta da 2ª divisão boliviana (bol-2), edição a edição (entram no relatório). |
 | `importar.py` | Junta as fontes da 2ª divisão boliviana (Copa Simón Bolívar como torneio de acesso, Nacional B) e grava o pacote em |
 | `ler_rsssf.py` | Lê os jogos de cada edição da bol-2: trechos da etapa nacional da 2ª divisão ("Copa Simón Bolívar", "Nacional B") das |
+| `soccerway.py` | Soccerway (3ª fonte da bol-2, achada pela revisão em 16/12/2026; BOL2-008, BOL2-009, BOL2-010): o feed de resultados |
 | `ver.py` | Ajuda da conferência: mostra os jogos entre dois clubes numa edição, com a linha da página e o texto em volta. |
-| `wiki_tabelas.py` | Tabelas de classificação das páginas da Wikipédia em espanhol da per-2 (data/coleta/bol-2/wikipedia/es_<chave>.txt), para |
-| `wikipedia_jogos.py` | Jogos da Wikipédia em espanhol (data/coleta/bol-2/wikipedia/es_<chave>.txt): cópia do leitor da ven-2 (2ª divisão chilena: "Local / Resultado / Visita", data sem ano em temporada de dois |
+| `wiki_tabelas.py` | Tabelas de classificação das páginas da Wikipédia em espanhol da bol-2 (código copiado da per-2; BOL2-023) (data/coleta/bol-2/wikipedia/es_<chave>.txt), para |
+| `wikipedia_jogos.py` | Jogos da Wikipédia em espanhol da 2ª divisão boliviana (data/coleta/bol-2/wikipedia/es_<chave>.txt; BOL2-023: o texto abaixo é o |
 
 - Fontes baixadas: `data/coleta/bol-2/` (uma pasta por fonte: `rsssf/`, `espn/`, `ogol/`, `wikipedia/`); cache da ESPN em `data/cache/espn-sulamerica/`.
 - Pacote: `data/coleta/bol-2/pacote/`; relatório: `docs/coleta/bol-2.md`.

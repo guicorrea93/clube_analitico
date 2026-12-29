@@ -5127,12 +5127,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0118,1997,Clausura,,9,1997-10-18,,Huracán Buceo,Rentistas,2,0,,,,,,,RSSSF,rsssf:uru97:225,,
 1997-0119,1997,Clausura,,9,1997-10-18,,Rampla Juniors,Liverpool de Montevideo,0,0,,,,,,,RSSSF,rsssf:uru97:226,,
 1997-0120,1997,Clausura,,9,1997-10-18,,Cerro,Danubio,0,0,,,,,,,RSSSF,rsssf:uru97:227,,
-1997-0121,1997,Clausura,,10,1997-10-25,,River Plate de Montevideo,Huracán Buceo,1,0,,,,,,,RSSSF,rsssf:uru97:230,,moved forward
-1997-0122,1997,Clausura,,10,1997-10-25,,Peñarol,Cerro,4,3,,,,,,,RSSSF,rsssf:uru97:231,,
-1997-0123,1997,Clausura,,10,1997-10-25,,Defensor Sporting,Nacional,0,1,,,,,,,RSSSF,rsssf:uru97:232,,
-1997-0124,1997,Clausura,,10,1997-10-25,,Liverpool de Montevideo,Racing de Montevideo,2,0,,,,,,,RSSSF,rsssf:uru97:233,,
-1997-0125,1997,Clausura,,10,1997-10-25,,Danubio,Montevideo Wanderers,0,1,,,,,,,RSSSF,rsssf:uru97:234,,
-1997-0126,1997,Clausura,,10,1997-10-25,,Rentistas,Rampla Juniors,1,1,,,,,,,RSSSF,rsssf:uru97:235,,
+1997-0121,1997,Clausura,,10,,,River Plate de Montevideo,Huracán Buceo,1,0,,,,,,,RSSSF,rsssf:uru97:230,,moved forward; data entre 25/10/1997 e 27/10/1997 (a página dá só o intervalo)
+1997-0122,1997,Clausura,,10,,,Peñarol,Cerro,4,3,,,,,,,RSSSF,rsssf:uru97:231,,data entre 25/10/1997 e 27/10/1997 (a página dá só o intervalo)
+1997-0123,1997,Clausura,,10,,,Defensor Sporting,Nacional,0,1,,,,,,,RSSSF,rsssf:uru97:232,,data entre 25/10/1997 e 27/10/1997 (a página dá só o intervalo)
+1997-0124,1997,Clausura,,10,,,Liverpool de Montevideo,Racing de Montevideo,2,0,,,,,,,RSSSF,rsssf:uru97:233,,data entre 25/10/1997 e 27/10/1997 (a página dá só o intervalo)
+1997-0125,1997,Clausura,,10,,,Danubio,Montevideo Wanderers,0,1,,,,,,,RSSSF,rsssf:uru97:234,,data entre 25/10/1997 e 27/10/1997 (a página dá só o intervalo)
+1997-0126,1997,Clausura,,10,,,Rentistas,Rampla Juniors,1,1,,,,,,,RSSSF,rsssf:uru97:235,,data entre 25/10/1997 e 27/10/1997 (a página dá só o intervalo)
 1997-0127,1997,Clausura,,11,1997-11-01,,Rentistas,Nacional,1,0,,,,,,,RSSSF,rsssf:uru97:238,,
 1997-0128,1997,Clausura,,11,1997-11-01,,Danubio,Liverpool de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru97:239,,
 1997-0129,1997,Clausura,,11,1997-11-01,,Defensor Sporting,Rampla Juniors,2,1,,,,,,,RSSSF,rsssf:uru97:240,,

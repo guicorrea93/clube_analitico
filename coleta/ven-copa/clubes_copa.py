@@ -76,7 +76,10 @@ REGRAS_COPA: list[tuple[str, str, int, int]] = [
     (r"(awd )?(fund |fundacion )?(atl|atletico) el vigia( fc)?", "Atlético El Vigía", 0, _T),
     (r"(ac )?lala( fc)?", "LALA FC", 0, _T), (r"angostura( fc)?", "Angostura FC", 0, _T), (r"arroceros fc", "Arroceros de Calabozo", 0, _T),
     (r"barquisimeto", "Barquisimeto FC", 0, _T), (r"deportivo jbl( del zulia)?", "Deportivo JBL Zulia", 0, _T),
-    (r"catalonia fc", "Catalonia", 0, _T), (r"el vigia", "El Vigía FC", 2014, _T),
+    (r"catalonia fc", "Catalonia", 0, _T),
+    # VEN2-009 (parte 3b): o "El Vigía" de 2014 em diante é o Atlético El Vigía, como na ven-1 e na ven-2 (era o El Vigía FC,
+    # que sai da 1ª divisão depois de 2000/01; D-127 A: El Vigía FC e Unión Atlético El Vigía seguem separados)
+    (r"el vigia", "Atlético El Vigía", 2014, _T),
     # clubes que só jogam a copa
     (r"barrio nuevo fbc", "Barrio Nuevo", 0, _T), (r"san bernardino fbc", "San Bernardino", 0, _T),
     (r"acad(emia)? emeritense", "Academia Emeritense", 0, _T), (r"acad san jose", "Academia San José", 0, _T),
@@ -112,7 +115,7 @@ REGRAS_COPA: list[tuple[str, str, int, int]] = [
     (r"(ua|union atletico) trujillo", "Unión Atlético Trujillo", 0, _T), (r"union liga municipal", "Unión Liga Municipal", 0, _T),
     (r"yaracuy", "Yaracuy FC", 0, _T),
     # fase de grupos de 2024 (Wikipédia em espanhol, nomes curtos)
-    (r"academia rey( fc)?|barquisimeto( sc| sport club)", "Barquisimeto SC", 0, _T), (r"deportivo miranda( fc)?", "Deportivo Miranda", 0, _T),
+    (r"academia rey( fc)?|barquisimeto( sc| sport club)", "Barquisimeto SC", 0, _T), (r"deportivo miranda( fc)?", "Deportivo Italia", 0, _T),   # VEN2-007
     (r"heroes de falcon( fc)?", "Héroes de Falcón", 0, _T), (r"aifi", "Fundación AIFI", 0, _T),
     (r"bolivar", "Bolívar SC", 2024, _T), (r"anzoategui", "Anzoátegui FC", 2020, _T),
     # a RSSSF chama de "Deportivo Anzoátegui" o Anzoátegui FC (2021) no mata-mata de 2024 (a Wikipédia liga ao de 2021)

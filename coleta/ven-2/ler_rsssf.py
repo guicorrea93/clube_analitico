@@ -20,6 +20,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
 sys.path.insert(0, str(AQUI))
+import ligafutve  # noqa: E402
 import rsssf_sul  # noqa: E402
 import wiki_tabelas  # noqa: E402
 import wikipedia_jogos  # noqa: E402
@@ -276,6 +277,8 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
             elif m := _IDA_VOLTA.match(l):
                 trecho.append(f"{m.group(1)}  {m.group(2)}-{m.group(3)}  {m.group(6)}{m.group(7) or ''}")
                 voltas[i] = (m.group(6), m.group(1), int(m.group(5)), int(m.group(4)))
+            elif _MES_SO.match(l.strip()):   # VEN2-013: "[Dec ?]" = sem data (o leitor herdava a data do bloco de cima)
+                trecho.append("[date?]")
             else:
                 trecho.append(l)
         j, t = rsssf_sul.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES)
@@ -310,6 +313,9 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
         for x in t:
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))
             x.grupo = x.grupo or (gru.get(x.linha, "") if x.fase in COM_GRUPO else "")
+        _fase_linhas(e, pagina, j)
+        _fase_linhas(e, pagina, t)
+        _mes_sem_dia(ls, j, ini)
         jogos += j
         tabelas += t
     for pagina, ini, fim in e.tabelas:   # página que só tem a tabela final
@@ -329,7 +335,50 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
         else:
             jogos += wj
             tabelas += wt
+    # parecer de 23/12/2026, parte 3b: a Liga FUTVE (oficial) dá as tabelas da fase regular de 2025 e 2026 e o quadro da fase
+    # final de 2025 (VEN2-002, VEN2-003, VEN2-017); os jogos da Wikipédia dessas fases saem
+    from explicacoes import LIGAFUTVE_JOGOS, LIGAFUTVE_TABELAS
+    if e.temporada in LIGAFUTVE_TABELAS:
+        tabelas += ligafutve.tabelas(e.temporada)
+    if e.temporada in LIGAFUTVE_JOGOS:
+        fs = LIGAFUTVE_JOGOS[e.temporada]
+        jogos = [x for x in jogos if x.fase not in fs] + [x for x in ligafutve.jogos(e.temporada) if x.fase in fs]
     return jogos, tabelas
+
+
+def _fase_linhas(e: Edicao, pagina: str, objs: list) -> None:
+    """VEN2-015, VEN2-022 (parte 3b): fase e grupo pela faixa de linhas da página (explicacoes.FASE_LINHAS)."""
+    from explicacoes import FASE_LINHAS
+    for pg, a, b, fase, grupo in FASE_LINHAS.get(e.temporada, []):
+        if pg != pagina:
+            continue
+        for x in objs:
+            if a <= x.linha <= b:
+                if fase is not None:
+                    x.fase = fase
+                if grupo is not None:
+                    x.grupo = grupo
+
+
+_MES_SO = re.compile(r"^\[\s*(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*\.?\s*\?\s*\]\s*$")
+_MESES = {"Jan": "janeiro", "Feb": "fevereiro", "Mar": "março", "Apr": "abril", "May": "maio", "Jun": "junho", "Jul": "julho",
+          "Aug": "agosto", "Sep": "setembro", "Oct": "outubro", "Nov": "novembro", "Dec": "dezembro"}
+
+
+def _mes_sem_dia(ls: tuple[str, ...], j: list[rsssf_sul.Jogo], ini: int) -> None:
+    """VEN2-013 (parte 3b): "[Dec ?]" (o mês sem o dia) vira "[date?]" no trecho (os jogos de baixo ficam sem data, não com
+    a do bloco de cima); o mês vai para a nota do jogo."""
+    # o bloco de datas acaba na linha de cima que dá outra data ("[Sep 14]", "Round 4 [Sep 28]", "[date?]") ou abre rodada
+    outra = re.compile(r"\[\s*(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*\.?\s*\d|^\[\s*dates?\s*\?|^(Round|First Leg|"
+                       r"Second Leg|Final|Group|Grupo)\b", re.I)
+    for x in j:
+        if x.data is not None:
+            continue
+        k = x.linha - 1
+        while k >= ini and not _MES_SO.match(ls[k].strip()) and not outra.search(ls[k].strip()):
+            k -= 1
+        if k >= ini and (m := _MES_SO.match(ls[k].strip())):
+            x.nota = (x.nota + "; " if x.nota else "") + f"a página dá só o mês ({_MESES[m.group(1)]}), sem o dia"
 
 
 def ranking(e: Edicao) -> list[tuple[int, str, str]]:

@@ -11,6 +11,7 @@ Uso direto: python coleta/col-2/ler_rsssf.py [temporada ...]   (resumo de jogos 
 """
 from __future__ import annotations
 
+import datetime as dt
 import re
 import sys
 from functools import lru_cache
@@ -117,6 +118,72 @@ def _fase(base: str, torneio: str) -> str:
     return torneio if base == "" else f"{torneio}: {base}"
 
 
+# coluna "Día" das tabelas de rodada da Wikipédia (2011: "|rowspan=4|sab||rowspan=3|15:30 || Rionegro || 1 - 2 ||..."):
+# dia da semana abreviado, com rowspan para os jogos de baixo
+_DIA_SEMANA = {"lun": 0, "mar": 1, "mie": 2, "mié": 2, "jue": 3, "vie": 4, "sab": 5, "sáb": 5, "dom": 6}
+_DIA_CEL = re.compile(r"^\|\s*(?:rowspan\s*=\s*\"?(\d+)\"?\s*\|)?\s*'*(lun|mar|mi[eé]|jue|vie|s[aá]b|dom|\d{1,2}/\d{1,2})\.?'*\s*\|\|",
+                      re.I)
+_NOMES_DIA = ("seg", "ter", "qua", "qui", "sex", "sáb", "dom")
+
+
+def dia_pela_coluna(chave: str, jogos: list[rsssf_sul.Jogo], ano: int) -> int:
+    """D-228 com a coluna "Día" (col-2 2011, pedido da revisão de 25/12/2026): a página dá na rodada só o intervalo ("Fecha 1
+    - 28 al 30 de enero de 2011") e, em cada jogo, o dia da semana (coluna "Día", com rowspan). Regras:
+    - dia da semana: dentro do intervalo da rodada, dá a data quando um dia só do intervalo cai nesse dia da semana
+      (intervalo de até 7 dias: sexta a domingo, sábado e domingo); com mais de um dia possível, ou sem o dia na linha (nem
+      por rowspan), o jogo fica sem data, com o intervalo (D-228);
+    - dia e mês ("16/3"): jogo adiado ou antecipado, com a data escrita na própria linha; vale essa data (no ano da edição),
+      também nas rodadas de data única, onde o título da rodada dava a data errada.
+    O jogo ganha a data e a nota com a regra; devolve quantos."""
+    arq = wikipedia_jogos.PASTA / f"es_{chave}.txt"
+    if not arq.exists():
+        return 0
+    ls = arq.read_text(encoding="utf-8").splitlines()
+    n = 0
+    for x in jogos:
+        if not x.texto.startswith(f"wiki-es_{chave}:"):
+            continue
+        k = int(x.texto.rsplit(":", 1)[1])
+        ini = max((i for i in range(k + 1) if ls[i].lstrip().startswith("{|")), default=None)
+        if ini is None:
+            continue
+        dia, resta = None, 0
+        for i in range(ini + 1, k + 1):   # as linhas de jogo da tabela até a do jogo, com o rowspan da coluna "Día"
+            s = ls[i].strip()
+            if not s.startswith("|") or s.startswith(("|-", "|}")) or "||" not in s:
+                continue
+            if m := _DIA_CEL.match(s):
+                dia, resta = _DIA_SEMANA.get(m.group(2).lower(), m.group(2)), int(m.group(1) or 1) - 1
+            elif resta > 0:
+                resta -= 1
+            else:
+                dia = None
+        if isinstance(dia, str):   # "16/3": a data do jogo adiado, escrita na linha
+            d, mes = (int(v) for v in dia.split("/"))
+            antes = (f"o intervalo da rodada, {dt.date.fromisoformat(x.data_entre[0]).strftime('%d/%m')} a "
+                     f"{dt.date.fromisoformat(x.data_entre[1]).strftime('%d/%m/%Y')}" if x.data_intervalo and x.data_entre else
+                     f"a data da rodada, {dt.date.fromisoformat(x.data).strftime('%d/%m/%Y')}" if x.data else "nenhuma data")
+            x.data = dt.date(ano, mes, d).isoformat()
+            x.nota = (x.nota + "; " if x.nota else "") + (
+                f"data escrita na coluna \"Día\" da página ({d:02d}/{mes:02d}; jogo fora da data da rodada: o título dá {antes})")
+            x.data_intervalo, x.data_entre = False, None
+            n += 1
+            continue
+        if dia is None or not (x.data_intervalo and x.data_entre):
+            continue
+        d0, d1 = dt.date.fromisoformat(x.data_entre[0]), dt.date.fromisoformat(x.data_entre[1])
+        cands = [d0 + dt.timedelta(days=j) for j in range((d1 - d0).days + 1) if (d0 + dt.timedelta(days=j)).weekday() == dia]
+        if len(cands) != 1:
+            continue
+        x.data = cands[0].isoformat()
+        x.nota = (x.nota + "; " if x.nota else "") + (
+            f"data pelo dia da semana da coluna \"Día\" da página ({_NOMES_DIA[dia]}) dentro do intervalo da rodada "
+            f"({d0.strftime('%d/%m')} a {d1.strftime('%d/%m/%Y')})")
+        x.data_intervalo, x.data_entre = False, None
+        n += 1
+    return n
+
+
 def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
     jogos, tabelas = [], []
     for pagina, ini, fim in e.trechos:
@@ -133,6 +200,7 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
         tabelas += t
     if e.wiki is not None:   # com trechos, as fases de wiki_fases vêm só da Wikipédia (as da página saem)
         wj = wikipedia_jogos.jogos(e.wiki)
+        dia_pela_coluna(e.wiki, wj, e.ano_inicio)   # D-228 com a coluna "Día" (2011)
         if e.trechos:
             wf = e.wiki_fases or set()
             jogos = [x for x in jogos if x.fase not in wf] + [x for x in wj if x.fase in wf]
@@ -149,11 +217,12 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
             x.fase = _fase(x.fase, tor.get(x.linha, ""))
         tabelas += t
     if e.torneio:   # torneio do ano como edição à parte (2025-I e 2025-II): só as fases dele, sem o prefixo
-        dele = lambda f: f == e.torneio or f.startswith(e.torneio + ": ")
+        dele = lambda f: f == e.torneio or f.startswith(e.torneio + ": ") or f in e.fases_do_ano
         jogos = [x for x in jogos if dele(x.fase)]
         tabelas = [t for t in tabelas if dele(t.fase)]
         for x in [*jogos, *tabelas]:
-            x.fase = x.fase[len(e.torneio) + 2:] if x.fase != e.torneio else ""
+            if x.fase not in e.fases_do_ano:
+                x.fase = x.fase[len(e.torneio) + 2:] if x.fase != e.torneio else ""
     return jogos, tabelas
 
 

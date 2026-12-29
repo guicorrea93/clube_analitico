@@ -105,14 +105,14 @@ _F_INCA = [(r"^Semifinals$", SEM), (r"^Final$", FIN)]
 
 # trocas comuns (antes de ler): pênaltis escritos "[3-2 in penalties]" e "[8-7p]" -> "[3-2 pen]"; a nota de quem se
 # classificou ("Sport Huancayo to semifinals") sai; o estádio de cada jogo da Copa Bicentenario 2021 ("[U.N.M.S.M.
-# Stadium, Lima]") sai da linha (todos em Lima e Callao: observação da edição); "Played in X" vira "jogado em X"
+# Stadium, Lima]") sai da linha (todos em Lima e Callao: observação da edição); "[Played in X]" fica: o importador comum põe
+# X na coluna cidade (parte 3a, 25/12/2026; antes virava "jogado em X" na observação)
 _TROCAS = [
     (r"\[(\d{1,2})-(\d{1,2})(?: in)? penalties", r"[\1-\2 pen"),
     (r"\[(\d{1,2})-(\d{1,2})p\]", r"[\1-\2 pen]"),
     (r",\s*[^,\[\]]+ to (?:1/4 finals|semifinals|Final)\]", "]"),
     (r"\s*\[[^\[\]]+ to (?:1/4 finals|semifinals|Final)\]", ""),
     (r"(?<=\S)\s+\[[^\[\]]*\bStadium\b[^\[\]]*\]", ""),   # (só depois do jogo: a data "[Nov 7, in Callao, ... Stadium]" fica)
-    (r"\[[Pp]layed in ([^\]]+)\]", r"[jogado em \1]"),
 ]
 
 
@@ -176,6 +176,74 @@ def _partido_wiki(slug: str, chave: str, ano: int, titulo: str | None = None, no
                            prorrogacao=campos.get("prórroga", "").lower().startswith("s"))]
 
 
+def _autores_en(slug: str, chave: str) -> list[dict]:
+    """Autores dos gols da Wikipédia em inglês (data/coleta/<slug>/wikipedia/en_<chave>.txt; PERCL-002, parte 3b do parecer
+    de 23/12/2026), um item por {{Football box collapsible}}: mandante, visitante, placar e os autores no formato da RSSSF
+    ("Fulano 12, Beltrano 45+2pen; Sicrano 80og"), para o EdicaoCopa.autores_fonte do importador comum. Os gols de cada lado
+    vêm dos parâmetros goals1/goals2 (as linhas "* Nome {{goal|12}}" logo abaixo deles); a disputa de pênaltis
+    (penalties1/2, {{pengoal}}) não entra. O gol contra fica do lado de quem ganhou o gol, como a Wikipédia o escreve (o
+    separar() da per-1 lê "og" desse jeito). O importador só usa o item quando casa um jogo só sem autor e quando o
+    separar() fecha com o placar."""
+    ls = (RAIZ / "data" / "coleta" / slug / "wikipedia" / f"en_{chave}.txt").read_text(encoding="utf-8").splitlines()
+    saida, caixa, param = [], None, None
+    for k, l in enumerate(ls):
+        s = l.strip()
+        if s.lower().startswith("{{football box"):
+            caixa, param = {"linha": k, "goals1": [], "goals2": []}, None
+            continue
+        if caixa is None:
+            continue
+        if s.startswith("}}"):
+            m_ = re.match(r"(\d+)\s*[–-]\s*(\d+)", _limpa(caixa.get("score", "")))
+            if m_ and caixa.get("team1") and caixa.get("team2"):
+                lados = []
+                for g in ("goals1", "goals2"):
+                    itens = []
+                    for nome, gols_ in caixa[g]:
+                        for mi, tp in gols_:
+                            itens.append(f"{nome} {mi}{'pen' if tp.startswith('pen') else 'og' if tp.startswith('o') else ''}")
+                    lados.append(", ".join(itens))
+                saida.append({"m": caixa["team1"], "v": caixa["team2"], "gm": int(m_.group(1)), "gv": int(m_.group(2)),
+                              "gols": f"{lados[0]}; {lados[1]}" if lados[0] or lados[1] else "",
+                              "fonte": f"Wikipédia (en), en_{chave}:{caixa['linha']}"})
+            caixa = None
+            continue
+        if m := re.match(r"^\|\s*([a-z0-9_]+)\s*=\s*(.*)$", s):
+            param = m.group(1)
+            if param in ("team1", "team2"):
+                caixa[param] = _time_en(m.group(2), int(chave[:4]))
+            elif param == "score":
+                caixa["score"] = m.group(2)
+            if not (param in ("goals1", "goals2") and m.group(2).strip()):
+                continue
+            s = m.group(2).strip()   # autor na mesma linha do parâmetro ("| goals1 = Fulano {{goal|16|o.g.}}")
+        if (s.startswith("*") or "{{goal" in s.lower()) and param in ("goals1", "goals2"):
+            for p_ in re.split(r"<br\s*/?>", s, flags=re.I):   # "Fulano {{goal|19}}<br>Beltrano {{goal|45}} {{goal|86}}"
+                gols_ = [(f"{a}+{b}" if b else a, (t or "").lower())
+                         for a, b, t in re.findall(r"\{\{goal\|(\d{1,3})(?:\+(\d))?(?:\|([^}|]*))?\}\}", p_, re.I)]
+                nome = _limpa(re.sub(r"\{\{[^{}]*\}\}", " ", p_.strip().lstrip("* ")))
+                assert gols_ and nome, (chave, k, s)
+                assert all(t in ("", "pen.", "o.g.") for _, t in gols_), (chave, k, s)
+                caixa[param].append((nome, gols_))
+    return saida
+
+
+# nomes da Wikipédia em inglês que o clube() não resolve (nem pelo artigo do link nem pelo rótulo)
+_NOMES_EN = {"AD Comerciantes FC": "Comerciantes FC", "Santos de Nasca": "Santos FC"}
+
+
+def _time_en(valor: str, ano: int) -> str:
+    """Nome do time de um {{Football box}} que o clube() reconhece: o artigo do link ("[[FC Cajamarca|Cajamarca]]"), depois
+    o rótulo, depois _NOMES_EN; sem nenhum, o rótulo (o jogo não casa e fica sem autor)."""
+    alvo = re.search(r"\[\[([^\]|]+)", valor)
+    for n in ([alvo.group(1).strip()] if alvo else []) + [_limpa(valor)]:
+        if clube(n, ano):
+            return n
+        if n in _NOMES_EN:
+            return _NOMES_EN[n]
+    return _limpa(valor)
+
+
 # ---------------------------------------------------------------- edições
 def _ed(temporada: str, nome: str, trechos: list, fases: list, padrao: str, obs: str, **kw) -> EdicaoCopa:
     ano = int(temporada[:4])
@@ -200,13 +268,20 @@ EDICOES = {
             "melhores 2ºs às oitavas; oitavas, quartas e final em jogo único, semifinais em ida e volta. Jogos da RSSSF, "
             "menos a final (15/11, Estadio Mansiche, Trujillo, campo neutro), que vem da Wikipédia em espanhol: Alianza "
             "Atlético 0-2 Sporting Cristal na prorrogação (gols aos 94 e 117 min); a RSSSF a dá como \"Sporting Cristal 2-0 "
-            "Alianza Atlético\", com o mando invertido e sem a prorrogação. A RSSSF não traz os autores dos gols. As tabelas dos "
+            "Alianza Atlético\", com o mando invertido e sem a prorrogação. O 2º gol da final fica aos 117 min (Wikipédia em "
+            "espanhol e o jornal El Peruano, \"La Copa Caliente de la Liga 2026 fue para Sporting Cristal\"); a Wikipédia em "
+            "inglês dá 114 (PERCL-003). A RSSSF não traz os autores dos gols: vêm da Wikipédia em inglês (página da edição, "
+            "jogo a jogo, só onde mandante, visitante e placar casam e a conta dos gols fecha com o placar: 166 gols em 50 "
+            "jogos; os 2 da final, da Wikipédia em espanhol; PERCL-002). Sem artilheiro: a contagem dá Fernando López "
+            "(Bentín Tacna Heroica) e David Camacho (UTC) com 4 gols, como a tabela da Wikipédia em inglês, mas a tabela "
+            "da Wikipédia em espanhol (Flashscore) dá 3 aos dois: as fontes não se conferem (D-75). As tabelas dos "
             "grupos fecham com os jogos, menos a linha da Universidad San Martín no grupo I (4-5 nos gols; os jogos, 2-2 com o "
             "Sport Boys e 3-4 com a Academia Cantolao, dão 5-6, como a tabela da Wikipédia): erro de digitação da tabela. Os "
             "59 jogos batem com a Wikipédia (59 jogos, 168 gols). A volta da semifinal Alianza Atlético 3-0 Sport Boys fica em "
             "6/10 (RSSSF e Wikipédia em espanhol; a Wikipédia em inglês dá 5/10: PERCL-001)",
             extras=lambda: _partido_wiki("per-copa-liga", "2026", 2026, "=== Final ===",
-                                         "prorrogação (0-0 no tempo normal); campo neutro: Estadio Mansiche, Trujillo")),
+                                         "prorrogação (0-0 no tempo normal); campo neutro: Estadio Mansiche, Trujillo"),
+            autores_fonte=lambda: _autores_en("per-copa-liga", "2026")),
     ],
     "per-copa-bicentenario": [
         _ed("2019", "Copa Bicentenario 2019", [("peru2019", 495, 786)], _F_GRUPOS_MM, GRU,
@@ -303,8 +378,8 @@ COMPETICAO = {
 # Wikipédia em espanhol: palmarés de "Copa de la Liga (Perú)", "Copa Bicentenario (Perú)", "Torneo del Inca", "Copa
 # Federación (Perú)" e "Supercopa Peruana" (data/coleta/<slug>/wikipedia/es_lista.txt e es_federacion.txt)
 # PERCB-001 (parecer de 23/12/2026, parte 2b): artilheiro dado por duas fontes que se conferem (D-75), quando a contagem
-# dos gols com autor não vale (menos de 95% dos gols com autor); o importador comum das copas só tem a contagem, e este
-# vai para o artilheiros.csv depois dele (importar.py da copa)
+# dos gols com autor não vale (menos de 95% dos gols com autor); vai pelo Copa.artilheiros_fontes do importador comum
+# (parte 3a, 25/12/2026; antes era acrescentado ao artilheiros.csv depois dele)
 ARTILHEIROS_FONTES = {
     "per-copa-bicentenario": [("2021", "Yorleys Mena", "César Vallejo", 3,
                                "RSSSF (peru2021, Topscorers Copa Bicentenario 2021) e Wikipédia (es), ficha da edição")],
@@ -320,24 +395,13 @@ CAMPEOES_WIKI = {
 def copa(slug: str) -> Copa:
     return Copa(slug=slug, competicao={"slug": slug, **COMPETICAO[slug], **_COMUM}, edicoes=EDICOES[slug], fases=FASES,
                 linhas=linhas, clube=clube, clubes=CLUBES, autores=autores, campeoes_wiki=CAMPEOES_WIKI[slug],
-                fonte_pagina="https://www.rsssf.org/tablesp/{pagina}.html", trocas=_TROCAS)
+                fonte_pagina="https://www.rsssf.org/tablesp/{pagina}.html", trocas=_TROCAS,
+                artilheiros_fontes={t: [x[1:] for x in ARTILHEIROS_FONTES.get(slug, []) if x[0] == t]
+                                    for t in {x[0] for x in ARTILHEIROS_FONTES.get(slug, [])}})
 
 
 def rodar(slug: str) -> None:
     importar(copa(slug), RAIZ / "docs" / "coleta" / f"{slug}.md")
-    if ARTILHEIROS_FONTES.get(slug):   # PERCB-001: artilheiro das fontes (depois do importador comum)
-        import csv
-        arq = RAIZ / "data" / "coleta" / slug / "pacote" / "artilheiros.csv"
-        with open(arq, encoding="utf-8", newline="") as f:
-            rs = list(csv.reader(f))
-        ja = {(r[0], r[1]) for r in rs[1:]}
-        novos = [list(map(str, x)) for x in ARTILHEIROS_FONTES[slug] if (x[0], x[1]) not in ja]
-        with open(arq, "w", encoding="utf-8", newline="") as f:
-            csv.writer(f).writerows(rs + novos)
-        rel = RAIZ / "docs" / "coleta" / f"{slug}.md"
-        rel.write_text(rel.read_text(encoding="utf-8").rstrip("\n") + "\n\n**Artilheiros das fontes (D-75, PERCB-001):** " +
-                       "; ".join(f"{x[0]}: {x[1]} ({x[2]}), {x[3]} gols — {x[4]}" for x in ARTILHEIROS_FONTES[slug]) + ".\n",
-                       encoding="utf-8")
 
 
 if __name__ == "__main__":

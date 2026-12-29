@@ -121,6 +121,33 @@ def ordem_fases(p: dict, jogos: list[dict], nivel_fase: dict[str, int], mata, pv
     return saida
 
 
+def ordem_rebaixamento(p: dict, linhas: list[dict], nivel: dict, nivel_fase: dict, mata, pv: int = 3,
+                       fases_tabela: set[str] = frozenset(), fase: str = "Grupo do rebaixamento",
+                       com_jogos: bool = False) -> None:
+    """Os clubes que terminaram no grupo do rebaixamento (liguilla do descenso) ficam, entre eles, na ordem desse grupo (a
+    tabela publicada da fase; com vários grupos, os 1ºs de cada grupo antes dos 2ºs; sem ela, a tabela dos jogos da fase),
+    e não pelos pontos da campanha: assim quem caiu fica abaixo de quem ficou. O bloco vai para o fim da classificação,
+    abaixo de quem não jogou o grupo (D-02: os grupos do rebaixamento abaixo de todos). Só com a tabela publicada do grupo
+    na edição; sem ela, ficam os pontos da campanha. Só os clubes sem fase acima do nível 0 (nivel[c] == 0).
+    Era o _ordem_rebaixamento da chi-3 (CHI3-003, CHI3-011, 25/12/2026); comum desde a parte 3a do parecer de 23/12/2026
+    (a chi-2 seguia pelos pontos). com_jogos: só quando a fase tem jogos na edição (chi-2: em 1984-1991 as tabelas das
+    zonas da 2ª fase saem com o nome do grupo do rebaixamento, sem jogos dele; CHI2-002 a 005)."""
+    if not any("t" in tb and tb["t"].fase == fase for tb in p["tabelas"]):
+        return
+    if com_jogos and not any(j["fase"] == fase for j in p["jogos"]):
+        return
+    nf = {k: 0 for k in nivel_fase}
+    nf[fase] = 1
+    fr = ordem_fases(p, p["jogos"], nf, mata, pv, fases_tabela=fases_tabela)
+    idx = [k for k, r in enumerate(linhas) if r["clube"] in fr and nivel[r["clube"]] == 0]
+    if len(idx) < 2:
+        return
+    bloco = sorted((linhas[k] for k in idx), key=lambda r: (fr[r["clube"]][1:], -(r["pts"] or 0), r["clube"]))
+    for k in reversed(idx):
+        del linhas[k]
+    linhas.extend(bloco)
+
+
 def eh_desempate(f: str) -> bool:
     """Desempate (do título, do 2º lugar, do acesso, do rebaixamento, da vaga) e promoção contra a outra divisão: pelo plano
     de coleta 2.2, fora da campanha da classificação final (CHI3-012, PER2-014)."""

@@ -102,3 +102,9 @@ EDICOES: list[Edicao] = [
         obs="campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2025; D-30: a temporada terminou em 05/12/2026)"),
 ]
 assert len(EDICOES) == 38, len(EDICOES)
+# BOL2-020 (25/12/2026): de 1989 a 1992 o campeão não subiu (Wikipédia es, "Copa Simón Bolívar (ascenso)", lista de
+# campeões: "Renunció al ascenso"; o 1º acesso foi o do Real Santa Cruz em 1993, "Primer equipo que ascendió"). Os placares
+# das finais que a lista dá (sem data e sem mando) não entram como jogos
+for _e in EDICOES:
+    if _e.temporada in ("1989", "1990", "1991", "1992"):
+        _e.obs += "; o campeão renunciou ao acesso à 1ª divisão (Wikipédia em espanhol, lista de campeões da Copa Simón Bolívar)"

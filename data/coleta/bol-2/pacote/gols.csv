@@ -768,8 +768,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0001,Enrique Happ,Edwin Baldelomar,41,,normal,RSSSF
 2010-0001,Enrique Happ,Cesar Cespedes,90,,normal,RSSSF
 2010-0001,Enrique Happ,Derlis Miguel Paredes,94,,penalti,RSSSF
-2010-0002,31 de Octubre,Josue De Souza,47,,normal,RSSSF
-2010-0002,31 de Octubre,Nestor Joaquin Chippitee,83,,normal,RSSSF
+2010-0002,31 de Octubre de Oruro,Josue De Souza,47,,normal,RSSSF
+2010-0002,31 de Octubre de Oruro,Nestor Joaquin Chippitee,83,,normal,RSSSF
 2010-0003,Oruro Royal,Wellington Martins,48,,normal,RSSSF
 2010-0003,Oruro Royal,Boris Chura,59,,normal,RSSSF
 2010-0004,ABB,Christian Gallardo,34,,normal,RSSSF
@@ -780,7 +780,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0005,Bata,Oscar Vaca,40,,normal,RSSSF
 2010-0005,Bata,Pastor Monroy,55,,normal,RSSSF
 2010-0005,Bata,Richard Rodriguez,66,,normal,RSSSF
-2010-0006,31 de Octubre,William Gomez,30,,normal,RSSSF
+2010-0006,31 de Octubre de Oruro,William Gomez,30,,normal,RSSSF
 2010-0006,Enrique Happ,Carlos Soto,66,,normal,RSSSF
 2010-0007,ABB,Andres Burke,5,,normal,RSSSF
 2010-0007,ABB,German Arias,49,,penalti,RSSSF
@@ -790,14 +790,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0007,Enrique Happ,Derlis Miguel Paredes,78,,normal,RSSSF
 2010-0007,Enrique Happ,Richard Jose Rojas,35,,penalti,RSSSF
 2010-0007,Enrique Happ,Dardo Rios,85,,normal,RSSSF
-2010-0009,31 de Octubre,Norman Cardozo,27,,normal,RSSSF
-2010-0009,31 de Octubre,Josue De Souza,39,,normal,RSSSF
+2010-0009,31 de Octubre de Oruro,Norman Cardozo,27,,normal,RSSSF
+2010-0009,31 de Octubre de Oruro,Josue De Souza,39,,normal,RSSSF
 2010-0009,Oruro Royal,Jhosimar Prado,13,,normal,RSSSF
 2010-0010,Enrique Happ,Dardo Rios,23,,normal,RSSSF
 2010-0010,Enrique Happ,Luis Martinez,26,,normal,RSSSF
 2010-0011,Bata,Daygor Butron,16,,normal,RSSSF
 2010-0012,Oruro Royal,Christian Lopez,40,,normal,RSSSF
-2010-0012,31 de Octubre,Ruben Alvaro Felipe,15,,normal,RSSSF
+2010-0012,31 de Octubre de Oruro,Ruben Alvaro Felipe,15,,normal,RSSSF
 2010-0013,Oruro Royal,Gabriel Vazquez,54,,normal,RSSSF
 2010-0013,Oruro Royal,Gabriel Vazquez,76,,normal,RSSSF
 2010-0014,Enrique Happ,Derlis Miguel Paredes,13,,normal,RSSSF
@@ -822,7 +822,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0017,ABB,Daniel Chavez,48,,normal,RSSSF
 2010-0017,ABB,German Arauz,70,,normal,RSSSF
 2010-0017,ABB,Miguel Silva,90,,normal,RSSSF
-2010-0017,31 de Octubre,Nestor Joaquin Chippitee,30,,normal,RSSSF
+2010-0017,31 de Octubre de Oruro,Nestor Joaquin Chippitee,30,,normal,RSSSF
 2010-0018,Mariscal Braun,Alejandro Fernandez,76,,penalti,RSSSF
 2010-0018,Oruro Royal,Wellington Martins,29,,penalti,RSSSF
 2010-0019,Nacional Potosí,Herlan Gaston Mealla,73,,normal,RSSSF

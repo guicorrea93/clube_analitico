@@ -47,6 +47,10 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     "Parque del Plata": ("Parque del Plata", "Canelones"), "Paso de la Arena": MVD, "Platense de Montevideo": MVD,
     "Potencia": MVD, "Rincón de Carrasco": ("", ""), "Salto FC": ("Salto", "Salto"), "Salus": MVD,
     "Sportivo Italiano de Montevideo": MVD, "Terremoto": MVD, "Uruguay Montevideo": MVD,
+    # URU3-012 (parte 3b do parecer de 23/12/2026): o "Italiano" da Copa AUF de 2022 e 2023 é o Deportivo Italiano
+    # (fundado em 1999; "CD Italiano" nas páginas da RSSSF de 2022-2026; Wikipédia es, Primera División Amateur, equipos),
+    # o mesmo da uru-3; o Sportivo Italiano é o campeão da Primera C de 1985 ("C.S. Italiano")
+    "Deportivo Italiano de Montevideo": MVD,
 }
 # (regex sobre a chave do nome, nome de exibição); casa o nome inteiro; valem de 2022 em diante (a Copa AUF começou em 2022)
 REGRAS_COPA: list[tuple[str, str]] = [
@@ -77,7 +81,7 @@ REGRAS_COPA: list[tuple[str, str]] = [
     (r"estudiantes (del )?plata", "Estudiantes del Plata"), (r"halcones", "Los Halcones"), (r"mar de fondo", "Mar de Fondo"),
     (r"oriental", "Oriental de La Paz"), (r"parque del plata", "Parque del Plata"), (r"paso de la arena", "Paso de la Arena"),
     (r"platense", "Platense de Montevideo"), (r"potencia", "Potencia"), (r"rincon( de carrasco)?", "Rincón de Carrasco"),
-    (r"salto", "Salto FC"), (r"salus", "Salus"), (r"italiano", "Sportivo Italiano de Montevideo"), (r"terremoto", "Terremoto"),
+    (r"salto", "Salto FC"), (r"salus", "Salus"), (r"italiano", "Deportivo Italiano de Montevideo"), (r"terremoto", "Terremoto"),
     (r"uruguay montevideo", "Uruguay Montevideo"), (r"colon", "Colón de Montevideo"), (r"alto peru", "Alto Perú"),
     (r"lito", "Lito"),
 ]

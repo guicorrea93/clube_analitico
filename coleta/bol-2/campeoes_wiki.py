@@ -1,4 +1,4 @@
-"""Segunda fonte do campeão e do vice da per-2: a ficha ("campeón" ou "primero", "subcampeón" ou "segundo") da página de cada temporada
+"""Segunda fonte do campeão e do vice da bol-2 (docstring corrigida em 25/12/2026, BOL2-023; o código veio da per-2): a ficha ("campeón" ou "primero", "subcampeón" ou "segundo") da página de cada temporada
 da Wikipédia em espanhol (data/coleta/bol-2/wikipedia/es_<chave>.txt).
 
 Uso: campeoes() -> {temporada: campeão}; vices() -> {temporada: vice}; python coleta/bol-2/campeoes_wiki.py (lista)
@@ -70,6 +70,72 @@ def artilheiros() -> dict[str, tuple[str, list[str], int]]:
         if links and gols:
             saida[e.temporada] = (links[0][1], [x[1] for x in links[1:]], int(gols.group(1)))
     return saida
+
+
+def _nome(cel: str) -> str:
+    """Nome do jogador numa célula da Wikipédia: sem a bandeira, as notas e as marcas; o texto do link, se houver."""
+    v = re.sub(r"<ref.*?(</ref>|/>|$)", " ", cel)
+    v = re.sub(r"\{\{bandera\|[^}]*\}\}|\{\{[^{}]*\}\}|<[^>]+>|\(.*?\)", " ", v, flags=re.I)
+    links = re.findall(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", v)
+    return re.sub(r"\s+", " ", (links[0] if links else re.sub(r"[\[\]{}'|]", " ", v))).strip(" '")
+
+
+def goleadores_lista() -> dict[str, tuple[str, int]]:
+    """BOL2-019 (25/12/2026): a coluna do goleador da lista de campeões do artigo "Copa Simón Bolívar (ascenso)" da
+    Wikipédia em espanhol (data/coleta/bol-2/wikipedia/es_ascenso.txt, o wikitexto que a revisão baixou em 16/12/2026,
+    data/cache/revisao/BOL2/es_ascenso.json): {temporada: (jogador, gols)}, só as linhas com "(N goles)"."""
+    arq = PASTA_DADOS / "wikipedia" / "es_ascenso.txt"
+    if not arq.exists():
+        return {}
+    saida = {}
+    for l in arq.read_text(encoding="utf-8").splitlines():
+        cel = l.split("||")
+        if len(cel) < 8 or not re.match(r"^\|\d+\.", cel[0]):
+            continue
+        tm = re.search(r"(\d{4}(?:/\d{2})?)\]?\]?\s*$", re.sub(r"\[\[[^\]|]*\|", "", cel[1]).strip())
+        g = re.search(r"\((\d+) goles\)", cel[7])
+        if tm and g:
+            saida[tm.group(1)] = (_nome(cel[7].split("(")[0]), int(g.group(1)))
+    return saida
+
+
+def goleador_temporada(temporada: str) -> tuple[str, str, int] | None:
+    """BOL2-019: o 1º da seção "Goleadores" da página da temporada (Wikipédia es), ou o campo "maximo_goleador" da ficha:
+    (jogador, clube como na página, gols). Células numa linha só ("| X || Clube || 14") ou uma por linha."""
+    arq = PASTA_DADOS / "wikipedia" / f"es_{_chave(temporada)}.txt"
+    if not arq.exists():
+        return None
+    t = arq.read_text(encoding="utf-8")
+    ficha = None
+    if m := re.search(r"^\|[ \t]*maximo_goleador[ \t]*=[ \t]*(.*\S.*)$", t, re.M):
+        if g := re.search(r"\((\d+)\)", m.group(1)):
+            clube = re.findall(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", m.group(1)[g.end():])
+            ficha = (_nome(m.group(1)[:g.start()]), (clube[-1] if clube else ""), int(g.group(1)))
+    m = re.search(r"^=+\s*Goleadores\s*=+\s*$", t, re.M)
+    if not m:
+        return ficha
+    cels: list[str] = []
+    for l in t[m.end():].splitlines():
+        s = l.strip()
+        if s.startswith("|}") or s.startswith("=="):
+            break
+        if s.startswith("|-"):
+            if cels:
+                break
+            continue
+        if s.startswith("|") and not s.startswith("|+"):
+            cels += [c.split("|")[-1] if re.match(r"\s*align\s*=", c) else c for c in s[1:].split("||")]
+    if len(cels) < 3:
+        return ficha
+    gols = next((int(re.sub(r"\D", "", c)) for c in cels[2:] if re.fullmatch(r"\s*'*\s*\d+\s*'*\s*", c)), None)
+    if gols is None:
+        return ficha
+    cl = re.sub(r"\[\[(?:Archivo|File):[^\]]*\]\]", "", cels[1])
+    secao = (_nome(cels[0]), _nome(cl), gols)
+    # a ficha sem o clube (2022): o clube da seção, se ela der o mesmo jogador e os mesmos gols
+    if ficha and not ficha[1] and secao[2] == ficha[2] and secao[0] == ficha[0]:
+        return secao
+    return ficha or secao
 
 
 if __name__ == "__main__":

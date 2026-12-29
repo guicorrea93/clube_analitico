@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 4 (4 com placar); **gols:** 9; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 41; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 2 edições; **tabelas publicadas guardadas para conferência:** 5 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 304140966.
+- **No banco:** ainda não; **último commit do pacote:** e9465198d.
 - **Observação da competição:** Categoría Primera C, 3º nível colombiano: 1991-2010 pela lista da RSSSF, com 1992 e 2002 (não disputados para a RSSSF) e o campeão de 2000 pela Wikipédia em espanhol; 2005 fica fora. 1991 sem acesso; de 1992 a 2002 o campeão subia à Primera B (os times B vendiam a vaga); sem acesso de 2003 a 2010. De volta em 2021-2026 como torneio nacional amador sem acesso, pela Wikipédia em espanhol. Quase só o campeão e o vice; jogos só de 2000 e 2007 (parciais); classificação de 2003 e 2007 pelas tabelas finais da RSSSF.
 
 ## 2. Edições, fontes e regras

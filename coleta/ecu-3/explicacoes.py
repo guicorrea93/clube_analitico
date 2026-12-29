@@ -30,10 +30,9 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     # de cima
     ("ecua03", 1198): ("Known results:", "[dates?]", "ECU3-012: resultados sem data na página (não herdam a data de cima)"),
     ("ecua03", 1229): ("Known results:", "[dates?]", "ECU3-012: resultados sem data na página (não herdam a data de cima)"),
-    # ECU3-022: os playoffs de zona de 2004 ("lt", vencedor sem placar) não têm data: herdavam a da 1ª rodada do grupo
-    ("ecua04", 1342): ("Zonal Playoff", "[dates?]", "ECU3-022: playoff de zona sem data na página"),
-    ("ecua04", 1372): ("Zonal Playoff", "[dates?]", "ECU3-022: playoff de zona sem data na página"),
-    ("ecua04", 1427): ("Zonal Playoff", "[dates?]", "ECU3-022: playoff de zona sem data na página"),
+    # ECU3-022: os playoffs de zona de 2004 ("lt", vencedor sem placar) não têm data: herdavam a da 1ª rodada do grupo. Desde
+    # a parte 3a do parecer de 23/12/2026 o leitor comum (rsssf_sul) já não deixa o jogo de baixo do título "Zonal Playoff"
+    # herdar a data nem a rodada da fase de grupos: o conserto da linha ("Zonal Playoff" -> "[dates?]") saiu
 }
 CORRIGE: dict[tuple[str, str], dict] = {}
 TABELAS_FORA: dict[tuple[str, str], str] = {}

@@ -1,8 +1,8 @@
 temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,campeao,vice,fontes,observacao
 1944,1944,1944,Segunda División 1944,,2,sem jogos (só a tabela final),La Salle,,,"era amadora: a RSSSF (venez43.html) só dá o campeão, La Salle"
 1962,1962,1962,Segunda División 1962,,2,sem jogos (só a tabela final),Unión Deportiva Canarias,,,"campeão pela Wikipédia em espanhol (historial do artigo ""Segunda División de Venezuela""), sem outra fonte; a lista da RSSSF começa em 1979"
-1979,1979,1979,Segunda División 1979,,2,sem jogos (só a tabela final),Falcón FC,Atlético Portuguesa,,primeira edição profissional (RSSSF); só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
-1980,1980,1980,Segunda División 1980,,2,sem jogos (só a tabela final),Falcón FC,Unión Deportiva Valera,,só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+1979,1979,1979,Segunda División 1979,,2,sem jogos (só a tabela final),Falcón FC (Venezuela),Atlético Portuguesa,,primeira edição profissional (RSSSF); só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
+1980,1980,1980,Segunda División 1980,,2,sem jogos (só a tabela final),Falcón FC (Venezuela),Unión Deportiva Valera,,só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
 1981,1981,1981,Segunda División 1981,,2,sem jogos (só a tabela final),Atlético San Cristóbal,Petroleros del Zulia,,só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
 1982,1982,1982,Segunda División 1982,,2,sem jogos (só a tabela final),Mineros de Guayana,Atlético Portuguesa,,só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
 1984,1984,1984,Segunda División 1984,,2,sem jogos (só a tabela final),Caracas FC,Atlético Anzoátegui,,só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
@@ -21,13 +21,13 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 1997/98,1997,1998,Segunda División 1997/98,,3,sem jogos (só a tabela final),Nueva Cádiz,Atlético Zamora,,só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
 1998/99,1998,1999,Segunda División 1998/99,,3,sem jogos (só a tabela final),Llaneros de Guanare,Trujillanos,,só o campeão e o vice (lista da RSSSF); sem jogos nem tabelas nas fontes
 2000/01,2000,2001,Segunda División 2000/01,9,3,pontos corridos,Deportivo Galicia,Portuguesa FC,RSSSF,
-2001/02,2001,2002,Segunda División 2001/02,10,3,pontos corridos + mata-mata + desempate,Zulianos,Carabobo FC,RSSSF,
+2001/02,2001,2002,Segunda División 2001/02,10,3,pontos corridos + mata-mata + pontos corridos + desempate,Zulianos,Carabobo FC,RSSSF,
 2002/03,2002,2003,Segunda División 2002/03,12,3,pontos corridos + mata-mata + desempate,Unión Atlético El Vigía,Unión Lara,RSSSF,
-2003/04,2003,2004,Segunda División 2003/04,13,3,pontos corridos + mata-mata + desempate,UD Marítimo,Deportivo Anzoátegui,RSSSF,
-2004/05,2004,2005,Segunda División 2004/05,11,3,pontos corridos + desempate,Aragua FC,Deportivo Maracaibo,RSSSF,
-2005/06,2005,2006,Segunda División 2005/06,16,3,pontos corridos + mata-mata,Portuguesa FC,Atlético Zamora,RSSSF,
-2006/07,2006,2007,Segunda División 2006/07,16,3,2 grupos + pontos corridos + mata-mata,Atlético El Vigía,Guaros de Lara,RSSSF,
-2007/08,2007,2008,Segunda División 2007/08,12,3,pontos corridos + mata-mata,Zulia FC,Minervén,RSSSF,
+2003/04,2003,2004,Segunda División 2003/04,13,3,pontos corridos + mata-mata + pontos corridos + mata-mata + desempate,UD Marítimo,Deportivo Anzoátegui,RSSSF,
+2004/05,2004,2005,Segunda División 2004/05,11,3,pontos corridos + mata-mata + desempate,Aragua FC,Deportivo Maracaibo,RSSSF,
+2005/06,2005,2006,Segunda División 2005/06,16,3,pontos corridos + mata-mata + pontos corridos,Portuguesa FC,Atlético Zamora,RSSSF,
+2006/07,2006,2007,Segunda División 2006/07,16,3,2 grupos + mata-mata + pontos corridos,Atlético El Vigía,Guaros de Lara,RSSSF,
+2007/08,2007,2008,Segunda División 2007/08,12,3,pontos corridos + mata-mata + pontos corridos + mata-mata,Zulia FC,Minervén,RSSSF,
 2008/09,2008,2009,Segunda División 2008/09,16,3,pontos corridos + mata-mata,Unión Atlético Trujillo,SD Centro Ítalo,RSSSF,
 2009/10,2009,2010,Segunda División 2009/10,17,3,pontos corridos + mata-mata,Atlético Venezuela,Caracas FC (reservas),RSSSF,
 2010/11,2010,2011,Segunda División 2010/11,20,3,2 grupos + pontos corridos,Llaneros de Guanare,Tucanes de Amazonas,RSSSF; Wikipédia (es),"Apertura pela RSSSF; Clausura e quadrangular final (""Serie Final"") pela Wikipédia em espanhol"
@@ -36,14 +36,14 @@ temporada,ano_inicio,ano_fim,nome_oficial,num_clubes,pontos_vitoria,formato,camp
 2013/14,2013,2014,Segunda División 2013/14,20,3,2 grupos + pontos corridos,Portuguesa FC,Metropolitanos,Wikipédia (es),
 2014/15,2014,2015,Segunda División 2014/15,19,3,2 grupos + pontos corridos,Ureña SC,Estudiantes de Caracas SC,Wikipédia (es),
 2015,2015,2015,Segunda División 2015 (Torneo de Adecuación),18,3,pontos corridos,Monagas SC,Deportivo JBL Zulia,Wikipédia (es),Torneo de Adecuación: semestre de transição para o calendário anual
-2016,2016,2016,Segunda División 2016,8,3,2 grupos + mata-mata,Metropolitanos,Atlético Socopó,Wikipédia (es),
-2017,2017,2017,Segunda División 2017,24,3,3 grupos + 2 grupos + mata-mata,Estudiantes de Caracas SC,GV Maracay,Wikipédia (es),
+2016,2016,2016,Segunda División 2016,24,3,2 grupos + mata-mata,Metropolitanos,Atlético Socopó,Wikipédia (es),
+2017,2017,2017,Segunda División 2017,24,3,2 grupos + 3 grupos + mata-mata,Estudiantes de Caracas SC,GV Maracay,Wikipédia (es),
 2018,2018,2018,Segunda División 2018,21,3,mata-mata,Llaneros de Guanare,LALA FC,Wikipédia (es),
 2019,2019,2019,Segunda División 2019,20,3,mata-mata,Yaracuyanos,GV Maracay,Wikipédia (es),
 2020,2020,2020,Segunda División 2020,12,3,pontos corridos + mata-mata,Hermanos Colmenárez,Universidad Central,Wikipédia (es),
 2021,2021,2021,Segunda División 2021,18,3,2 grupos + pontos corridos + mata-mata,Titanes FC,Atlético La Cruz,Wikipédia (es),
 2022,2022,2022,Segunda División 2022,20,3,2 grupos + mata-mata,Angostura FC,Anzoátegui FC,Wikipédia (es),
-2023,2023,2023,Segunda División 2023,16,3,2 grupos + mata-mata,Ureña SC,Bolívar SC,Wikipédia (es),
+2023,2023,2023,Segunda División 2023,16,3,2 grupos + mata-mata + 2 grupos + mata-mata,Ureña SC,Bolívar SC,Wikipédia (es),
 2024,2024,2024,Segunda División 2024,16,3,mata-mata,Yaracuyanos,Anzoátegui FC,Wikipédia (es),
 2025,2025,2025,Liga FUTVE 2 2025,16,3,mata-mata,Trujillanos,Titanes FC,Wikipédia (es),campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2024)
-2026,2026,2026,Liga FUTVE 2 2026,17,3,pontos corridos + mata-mata,Barquisimeto SC,Deportivo Lara,Wikipédia (es),campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2024; D-30: a temporada terminou em 06/12/2026)
+2026,2026,2026,Liga FUTVE 2 2026,17,3,2 grupos + pontos corridos + mata-mata,Barquisimeto SC,Deportivo Lara,Wikipédia (es),campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2024; D-30: a temporada terminou em 06/12/2026)

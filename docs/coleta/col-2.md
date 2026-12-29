@@ -55,7 +55,7 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 | 2025-I | 16 | 154 (154) | 370 | 0 | 1 / 0 | Jaguares de Córdoba | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2025-II | 16 | 154 (154) | 357 | 0 | 1 / 0 | Cúcuta Deportivo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2026-I | 16 | 146 (146) | 320 | 0 | 1 / 0 | Envigado | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2026-II | 16 | 146 (146) | 320 | 0 | 1 / 0 | Deportes Quindío | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2026-II | 16 | 148 (148) | 323 | 0 | 1 / 0 | Deportes Quindío | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
 
@@ -259,6 +259,7 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 ### 2011
 
 - Apertura: diferença de gols em 3 linhas (Academia, Centauros x Unión Magdalena): a tabela da Wikipédia em espanhol não bate com os resultados da própria página e da RSSSF (a tabela col2011 é igual à da Wikipédia).
+- Datas (D-228 e a coluna "Día" da Wikipédia, 25/12/2026): o título de cada rodada dá só o intervalo ("Fecha 1 - 28 al 30 de enero de 2011") e a coluna "Día" de cada jogo dá o dia da semana ("vie", "sab", "dom", com rowspan). Dentro do intervalo de uma rodada (2 a 4 dias seguidos), cada dia da semana cai num dia só: o dia da semana dá a data exata (212 jogos). Quando a coluna traz dia e mês ("16/3"), é jogo adiado ou antecipado e vale essa data, também nas rodadas de data única (13 jogos; antes 6 ficavam sem data e 7 com a data da rodada). Com mais de um dia possível ou sem o dia na linha, o jogo ficaria sem data, com o intervalo: nenhum caso em 2011 (ler_rsssf.dia_pela_coluna).
 - fase regular e promoção pela Wikipédia em espanhol; o mata-mata de cada torneio e a final do ano pela RSSSF
 - tabela publicada x jogos — col2011:235: Academia FC tabela [18, 8, 5, 5, 18, 15] jogos [18, 8, 5, 5, 18, 16] — a outra tabela publicada (col2011) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — col2011:235: Centauros Villavicencio tabela [18, 5, 3, 10, 21, 23] jogos [18, 5, 3, 10, 24, 25] — a outra tabela publicada (col2011) fecha com os jogos: o erro é desta tabela
@@ -379,6 +380,6 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 
 ### 2026-II
 
-- Torneo Finalización: campeão Deportes Quindío, vice Boca Juniors de Cali (Wikipédia em espanhol); subiram o Quindío (1º da reclassificação) e o Real Cartagena (repescagem contra o Envigado)
+- Torneo Finalización: campeão Deportes Quindío, vice Boca Juniors de Cali (Wikipédia em espanhol); subiram o Quindío (1º da reclassificação) e o Real Cartagena (repescagem contra o Envigado, 1-0 e 2-0 para o Real Cartagena, na fase "Desempate do acesso")
 - rebaixados das fontes não reconhecidos como clube desta edição: Boyacá Chicó (Boyacá Chicó, fora da edição); Jaguares (Jaguares de Córdoba, fora da edição)
 

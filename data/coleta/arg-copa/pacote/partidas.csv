@@ -2,11 +2,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-0001,1969,Fase regional,A,,1968-12-15,,Américo Tesorieri de Catamarca,Central Norte,1,1,,,,,,,RSSSF,rsssf:argcup69:17,,(Catamarca)
 1969-0002,1969,Fase regional,B,,1968-12-15,,Guaraní Antonio Franco,Patronato,3,0,,,,,,,RSSSF,rsssf:argcup69:26,,
 1969-0003,1969,Fase regional,C,,1968-12-15,,Pacífico de Neuquén,Sportivo Estudiantes,2,3,,,,,,,RSSSF,rsssf:argcup69:39,,(Neuquén)
-1969-0004,1969,Fase regional,D,,1968-12-15,,Independiente de Trelew,Talleres Juniors,2,1,,,,,,,RSSSF,rsssf:argcup69:48,,(Rawson)
+1969-0004,1969,Fase regional,D,,1968-12-15,,Independiente de Trelew,Talleres Juniors,2,1,,,,,Rawson,,RSSSF,rsssf:argcup69:48,,
 1969-0005,1969,Fase regional,A,,1968-12-22,,Central Norte,Américo Tesorieri de Catamarca,3,0,,,,,,,RSSSF,rsssf:argcup69:19,,(Salta)
 1969-0006,1969,Fase regional,B,,1968-12-22,,Patronato,Guaraní Antonio Franco,1,3,,,,,,,RSSSF,rsssf:argcup69:30,,(Entre Ríos)
 1969-0007,1969,Fase regional,C,,1968-12-22,,Sportivo Estudiantes,Pacífico de Neuquén,1,1,,,,,,,RSSSF,rsssf:argcup69:41,,(San Luis)
-1969-0008,1969,Fase regional,D,,1968-12-22,,Talleres Juniors,Independiente de Trelew,0,2,,,,,,,RSSSF,rsssf:argcup69:52,,(Comodoro Rivadavia)
+1969-0008,1969,Fase regional,D,,1968-12-22,,Talleres Juniors,Independiente de Trelew,0,2,,,,,Comodoro Rivadavia,,RSSSF,rsssf:argcup69:52,,
 1969-0009,1969,Fase regional,B,,1968-12-29,,General San Martín de Formosa,Chaco For Ever,2,3,,,,,,,RSSSF,rsssf:argcup69:28,,(Formosa)
 1969-0010,1969,Fase regional,D,,1968-12-29,,Sol de Mayo de Viedma,All Boys de Santa Rosa,1,1,,,,,,,RSSSF,rsssf:argcup69:50,,
 1969-0011,1969,Fase regional,B,,1969-01-05,,Chaco For Ever,General San Martín de Formosa,1,0,,,,,,,RSSSF,rsssf:argcup69:32,,(Chaco)
@@ -19,76 +19,76 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-0018,1969,Fase regional,A,,1969-01-19,,Altos Hornos Zapla,Central Norte,1,1,,,,,,,RSSSF,rsssf:argcup69:23,,(Jujuy)
 1969-0019,1969,Fase regional,B,,1969-01-19,,Chaco For Ever,Guaraní Antonio Franco,1,2,,,,,,,RSSSF,rsssf:argcup69:36,,(Chaco)
 1969-0020,1969,Fase regional,D,,1969-01-19,,All Boys de Santa Rosa,Independiente de Trelew,4,0,,,,,,,RSSSF,rsssf:argcup69:58,,(La Pampa)
-1969-0021,1969,Segunda fase,D,,1969-02-05,,Rosario Central,Quilmes,3,2,,,,,,,RSSSF,rsssf:argcup69:97,,"(Rosario, Santa Fe)"
-1969-0022,1969,Segunda fase,H,,1969-02-05,,Colón,Deportivo Morón,1,1,,,,,,,RSSSF,rsssf:argcup69:144,,"(Colón, Santa Fe)"
+1969-0021,1969,Segunda fase,D,,1969-02-05,,Rosario Central,Quilmes,3,2,,,,,Rosario,,RSSSF,rsssf:argcup69:97,,
+1969-0022,1969,Segunda fase,H,,1969-02-05,,Colón,Deportivo Morón,1,1,,,,Estádio do Colón,Santa Fe,,RSSSF,rsssf:argcup69:144,,
 1969-0023,1969,Segunda fase,A,,1969-02-06,,Altos Hornos Zapla,Almagro,2,2,,,,,,,RSSSF,rsssf:argcup69:61,,(Jujuy)
-1969-0024,1969,Segunda fase,A,,1969-02-06,,Central Norte,Atlanta,1,0,,,,,,,RSSSF,rsssf:argcup69:62,,"(Gimnasia y Tiro, Salta)"
-1969-0025,1969,Segunda fase,B,,1969-02-06,,Américo Tesorieri,San Lorenzo,0,5,,,,,,,RSSSF,rsssf:argcup69:72,,"(Estadio Liga Riojana, La Rioja)"
-1969-0026,1969,Segunda fase,C,,1969-02-06,,Lipton,Lanús,1,4,,,,,,,RSSSF,rsssf:argcup69:85,,"(Lipton, Corrientes)"
+1969-0024,1969,Segunda fase,A,,1969-02-06,,Central Norte,Atlanta,1,0,,,,Estádio do Gimnasia y Tiro,Salta,,RSSSF,rsssf:argcup69:62,,
+1969-0025,1969,Segunda fase,B,,1969-02-06,,Américo Tesorieri,San Lorenzo,0,5,,,,Estadio Liga Riojana,La Rioja,,RSSSF,rsssf:argcup69:72,,
+1969-0026,1969,Segunda fase,C,,1969-02-06,,Lipton,Lanús,1,4,,,,Estádio do Lipton,Corrientes,,RSSSF,rsssf:argcup69:85,,
 1969-0027,1969,Segunda fase,C,,1969-02-06,,Guaraní Antonio Franco,Gimnasia La Plata,2,0,,,,,,,RSSSF,rsssf:argcup69:86,,
-1969-0028,1969,Segunda fase,D,,1969-02-06,,Newell's Old Boys,Banfield,0,1,,,,,,,RSSSF,rsssf:argcup69:99,,"(Rosario, Santa Fe)"
+1969-0028,1969,Segunda fase,D,,1969-02-06,,Newell's Old Boys,Banfield,0,1,,,,,Rosario,,RSSSF,rsssf:argcup69:99,,
 1969-0029,1969,Segunda fase,E,,1969-02-06,,Atlético Tucumán,Boca Juniors,2,3,,,,,,,RSSSF,rsssf:argcup69:110,,(Tucumán)
 1969-0030,1969,Segunda fase,E,,1969-02-06,,Sarmiento de La Banda,Los Andes,2,0,,,,,,,RSSSF,rsssf:argcup69:111,,(Santiago del Estero)
 1969-0031,1969,Segunda fase,F,,1969-02-06,,Godoy Cruz,Chacarita Juniors,1,3,,,,,,,RSSSF,rsssf:argcup69:121,,(Mendoza)
 1969-0032,1969,Segunda fase,F,,1969-02-06,,Sportivo Los Andes,Racing Club,1,2,,,,,,,RSSSF,rsssf:argcup69:122,,(San Juan)
-1969-0033,1969,Segunda fase,G,,1969-02-06,,Sporting de Punta Alta,Huracán,1,2,,,,,,,RSSSF,rsssf:argcup69:132,,"(Sporting, Punta Alta)"
-1969-0034,1969,Segunda fase,G,,1969-02-06,,All Boys de Santa Rosa,Platense,0,1,,,,,,,RSSSF,rsssf:argcup69:133,,"(Santa Rosa, La Pampa)"
+1969-0033,1969,Segunda fase,G,,1969-02-06,,Sporting de Punta Alta,Huracán,1,2,,,,Estádio do Sporting de Punta Alta,Punta Alta,,RSSSF,rsssf:argcup69:132,,
+1969-0034,1969,Segunda fase,G,,1969-02-06,,All Boys de Santa Rosa,Platense,0,1,,,,,Santa Rosa,,RSSSF,rsssf:argcup69:133,,
 1969-0035,1969,Segunda fase,H,,1969-02-06,,Unión,Independiente,2,4,,,,,,,RSSSF,rsssf:argcup69:146,,(Santa Fe)
 1969-0036,1969,Segunda fase,B,,1969-02-07,,Sportivo Belgrano de San Francisco,Argentinos Juniors,0,1,,,,,,,RSSSF,rsssf:argcup69:74,,(Córdoba)
-1969-0037,1969,Segunda fase,D,,1969-02-07,,Rosario Central,Quilmes,4,0,,,,,,,RSSSF,rsssf:argcup69:101,,"(Rosario, Santa Fe)"
-1969-0038,1969,Segunda fase,B,,1969-02-08,,Américo Tesorieri,San Lorenzo,0,3,,,,,,,RSSSF,rsssf:argcup69:76,,"(Estadio de Vargas, La Rioja)"
-1969-0039,1969,Segunda fase,C,,1969-02-08,,Lipton,Lanús,3,5,,,,,,,RSSSF,rsssf:argcup69:88,,"(Lipton, Corrientes)"
-1969-0040,1969,Segunda fase,G,,1969-02-08,,Sporting de Punta Alta,Huracán,1,1,,,,,,,RSSSF,rsssf:argcup69:135,,"(Olimpo, Bahía Blanca)"
-1969-0041,1969,Segunda fase,H,,1969-02-08,,Colón,Deportivo Morón,3,2,,,,,,,RSSSF,rsssf:argcup69:148,,"(Colón, Santa Fe)"
+1969-0037,1969,Segunda fase,D,,1969-02-07,,Rosario Central,Quilmes,4,0,,,,,Rosario,,RSSSF,rsssf:argcup69:101,,
+1969-0038,1969,Segunda fase,B,,1969-02-08,,Américo Tesorieri,San Lorenzo,0,3,,,,Estadio de Vargas,La Rioja,,RSSSF,rsssf:argcup69:76,,
+1969-0039,1969,Segunda fase,C,,1969-02-08,,Lipton,Lanús,3,5,,,,Estádio do Lipton,Corrientes,,RSSSF,rsssf:argcup69:88,,
+1969-0040,1969,Segunda fase,G,,1969-02-08,,Sporting de Punta Alta,Huracán,1,1,,,,Estádio do Olimpo,Bahía Blanca,,RSSSF,rsssf:argcup69:135,,
+1969-0041,1969,Segunda fase,H,,1969-02-08,,Colón,Deportivo Morón,3,2,,,,Estádio do Colón,Santa Fe,,RSSSF,rsssf:argcup69:148,,
 1969-0042,1969,Segunda fase,A,,1969-02-09,,Altos Hornos Zapla,Almagro,1,0,,,,,,,RSSSF,rsssf:argcup69:64,,"(La Tablada, Jujuy)"
-1969-0043,1969,Segunda fase,A,,1969-02-09,,Central Norte,Atlanta,0,3,,,,,,,RSSSF,rsssf:argcup69:65,,"(Gimnasia y Tiro, Salta)"
-1969-0044,1969,Segunda fase,B,,1969-02-09,,Sportivo Belgrano de San Francisco,Argentinos Juniors,1,1,,,,,,,RSSSF,rsssf:argcup69:78,,"(San Francisco, Córdoba)"
+1969-0043,1969,Segunda fase,A,,1969-02-09,,Central Norte,Atlanta,0,3,,,,Estádio do Gimnasia y Tiro,Salta,,RSSSF,rsssf:argcup69:65,,
+1969-0044,1969,Segunda fase,B,,1969-02-09,,Sportivo Belgrano de San Francisco,Argentinos Juniors,1,1,,,,,San Francisco,,RSSSF,rsssf:argcup69:78,,
 1969-0045,1969,Segunda fase,C,,1969-02-09,,Guaraní Antonio Franco,Gimnasia La Plata,4,4,,,,,,,RSSSF,rsssf:argcup69:90,,
-1969-0046,1969,Segunda fase,D,,1969-02-09,,Newell's Old Boys,Banfield,3,1,,,,,,,RSSSF,rsssf:argcup69:103,,"(Newell's Old Boys, Rosario)"
-1969-0047,1969,Segunda fase,E,,1969-02-09,,Atlético Tucumán,Boca Juniors,0,0,,,,,,,RSSSF,rsssf:argcup69:113,,"(Atlético Tucumán, San Miguel de Tucumán)"
+1969-0046,1969,Segunda fase,D,,1969-02-09,,Newell's Old Boys,Banfield,3,1,,,,Estádio do Newell's Old Boys,Rosario,,RSSSF,rsssf:argcup69:103,,
+1969-0047,1969,Segunda fase,E,,1969-02-09,,Atlético Tucumán,Boca Juniors,0,0,,,,Estádio do Atlético Tucumán,San Miguel de Tucumán,,RSSSF,rsssf:argcup69:113,,
 1969-0048,1969,Segunda fase,E,,1969-02-09,,Sarmiento de La Banda,Los Andes,0,1,,,,,,,RSSSF,rsssf:argcup69:114,,(Santiago del Estero)
 1969-0049,1969,Segunda fase,F,,1969-02-09,,Godoy Cruz,Chacarita Juniors,2,3,,,,,,,RSSSF,rsssf:argcup69:124,,"(Godoy Cruz, Mendoza)"
-1969-0050,1969,Segunda fase,F,,1969-02-09,,Sportivo Los Andes,Racing Club,1,1,,,,,,,RSSSF,rsssf:argcup69:125,,"(Parque Mayo, San Juan)"
-1969-0051,1969,Segunda fase,G,,1969-02-09,,All Boys de Santa Rosa,Platense,0,1,,,,,,,RSSSF,rsssf:argcup69:137,,"(Santa Rosa, La Pampa)"
-1969-0052,1969,Segunda fase,H,,1969-02-09,,Unión,Independiente,1,1,,,,,,,RSSSF,rsssf:argcup69:150,,"(Unión, Santa Fe)"
-1969-0053,1969,Segunda fase,B,,1969-02-12,,San Lorenzo,Argentinos Juniors,1,0,,,,,,,RSSSF,rsssf:argcup69:80,,"(Liga Riojana, La Rioja)"
-1969-0054,1969,Segunda fase,C,,1969-02-12,,Guaraní Antonio Franco,Lanús,0,4,,,,,,,RSSSF,rsssf:argcup69:92,,"(Posadas, Misiones)"
-1969-0055,1969,Segunda fase,D,,1969-02-12,,Rosario Central,Newell's Old Boys,0,0,,,,,,,RSSSF,rsssf:argcup69:105,,"(Rosario, Santa Fe)"
-1969-0056,1969,Segunda fase,E,,1969-02-12,,Sarmiento de La Banda,Boca Juniors,1,3,,,,,,,RSSSF,rsssf:argcup69:116,,"(Central, Santiago del Estero)"
+1969-0050,1969,Segunda fase,F,,1969-02-09,,Sportivo Los Andes,Racing Club,1,1,,,,Parque Mayo,San Juan,,RSSSF,rsssf:argcup69:125,,
+1969-0051,1969,Segunda fase,G,,1969-02-09,,All Boys de Santa Rosa,Platense,0,1,,,,,Santa Rosa,,RSSSF,rsssf:argcup69:137,,
+1969-0052,1969,Segunda fase,H,,1969-02-09,,Unión,Independiente,1,1,,,,Estádio do Unión,Santa Fe,,RSSSF,rsssf:argcup69:150,,
+1969-0053,1969,Segunda fase,B,,1969-02-12,,San Lorenzo,Argentinos Juniors,1,0,,,,Estadio Liga Riojana,La Rioja,,RSSSF,rsssf:argcup69:80,,
+1969-0054,1969,Segunda fase,C,,1969-02-12,,Guaraní Antonio Franco,Lanús,0,4,,,,,Posadas,,RSSSF,rsssf:argcup69:92,,
+1969-0055,1969,Segunda fase,D,,1969-02-12,,Rosario Central,Newell's Old Boys,0,0,,,,,Rosario,,RSSSF,rsssf:argcup69:105,,
+1969-0056,1969,Segunda fase,E,,1969-02-12,,Sarmiento de La Banda,Boca Juniors,1,3,,,,Estádio do Central Córdoba (Santiago del Estero),Santiago del Estero,,RSSSF,rsssf:argcup69:116,,
 1969-0057,1969,Segunda fase,F,,1969-02-12,,Chacarita Juniors,Racing Club,3,1,,,,,,,RSSSF,rsssf:argcup69:127,,(Mendoza)
-1969-0058,1969,Segunda fase,H,,1969-02-12,,Colón,Independiente,1,3,,,,,,,RSSSF,rsssf:argcup69:152,,"(Colón, Santa Fe)"
+1969-0058,1969,Segunda fase,H,,1969-02-12,,Colón,Independiente,1,3,,,,Estádio do Colón,Santa Fe,,RSSSF,rsssf:argcup69:152,,
 1969-0059,1969,Segunda fase,A,,1969-02-13,,Altos Hornos Zapla,Atlanta,0,3,,,,,,,RSSSF,rsssf:argcup69:67,,(Jujuy)
-1969-0060,1969,Segunda fase,G,,1969-02-13,,Huracán,Platense,2,4,,,,,,,RSSSF,rsssf:argcup69:139,,"(Racing, Avellaneda)"
-1969-0061,1969,Segunda fase,E,,1969-02-14,,Sarmiento de La Banda,Boca Juniors,2,4,,,,,,,RSSSF,rsssf:argcup69:118,,"(Central, Santiago del Estero)"
+1969-0060,1969,Segunda fase,G,,1969-02-13,,Huracán,Platense,2,4,,,,Estádio do Racing Club,Avellaneda,,RSSSF,rsssf:argcup69:139,,
+1969-0061,1969,Segunda fase,E,,1969-02-14,,Sarmiento de La Banda,Boca Juniors,2,4,,,,Estádio do Central Córdoba (Santiago del Estero),Santiago del Estero,,RSSSF,rsssf:argcup69:118,,
 1969-0062,1969,Segunda fase,A,,1969-02-15,,Altos Hornos Zapla,Atlanta,1,2,,,,,,,RSSSF,rsssf:argcup69:69,,(Jujuy)
-1969-0063,1969,Segunda fase,B,,1969-02-15,,Argentinos Juniors,San Lorenzo,0,3,,,,,,,RSSSF,rsssf:argcup69:82,,"(Talleres, Córdoba)"
-1969-0064,1969,Segunda fase,C,,1969-02-15,,Guaraní Antonio Franco,Lanús,4,3,,,,,,,RSSSF,rsssf:argcup69:94,,"(Chaco For Ever, Resistencia)"
-1969-0065,1969,Segunda fase,D,,1969-02-15,,Newell's Old Boys,Rosario Central,2,3,,,,,,,RSSSF,rsssf:argcup69:107,,"(Newell's Old Boys, Rosario)"
-1969-0066,1969,Segunda fase,F,,1969-02-15,,Racing Club,Chacarita Juniors,2,2,,,,,,,RSSSF,rsssf:argcup69:129,,"(Parque Mayo, San Juan)"
-1969-0067,1969,Segunda fase,H,,1969-02-15,,Colón,Independiente,5,1,,,,,,,RSSSF,rsssf:argcup69:154,,"(Colón, Santa Fe)"
-1969-0068,1969,Segunda fase,G,,1969-02-20,,Platense,Huracán,0,3,,,,,,,RSSSF,rsssf:argcup69:141,,"(Atlanta, Buenos Aires)"
-1969-0069,1969,Quartas de final,,,1969-07-09,,Rosario Central,Lanús,2,0,,,,,,,RSSSF,rsssf:argcup69:158,,"(Rosario Central, Rosario)"
-1969-0070,1969,Quartas de final,,,1969-07-09,,Boca Juniors,Chacarita Juniors,0,1,,,,,,,RSSSF,rsssf:argcup69:159,,"(Racing, Avellaneda)"
-1969-0071,1969,Quartas de final,,,1969-07-09,,Colón,Huracán,1,0,,,,,,,RSSSF,rsssf:argcup69:160,,"(Unión, Santa Fe)"
-1969-0072,1969,Quartas de final,,,1969-07-11,,San Lorenzo,Atlanta,1,0,,,,,,,RSSSF,rsssf:argcup69:162,,"(Deportivo Morón, Morón)"
-1969-0073,1969,Quartas de final,,,1969-07-13,,Atlanta,San Lorenzo,2,0,,,,,,,RSSSF,rsssf:argcup69:165,,"(Deportivo Morón, Morón)"
-1969-0074,1969,Quartas de final,,,1969-07-13,,Lanús,Rosario Central,1,3,,,,,,,RSSSF,rsssf:argcup69:166,,"(Talleres, Remedios de Escalada)"
-1969-0075,1969,Quartas de final,,,1969-07-13,,Chacarita Juniors,Boca Juniors,1,3,,,,,,,RSSSF,rsssf:argcup69:167,,"(Racing, Avellaneda)"
-1969-0076,1969,Quartas de final,,,1969-07-13,,Huracán,Colón,3,2,2,3,,,,,RSSSF,rsssf:argcup69:168,,"San Lorenzo de Almagro, Buenos Aires"
-1969-0077,1969,Semifinal,,,1969-07-16,,Colón,Boca Juniors,0,5,,,,,,,RSSSF,rsssf:argcup69:172,,"(Unión, Santa Fe)"
-1969-0078,1969,Semifinal,,,1969-07-17,,Atlanta,Rosario Central,2,1,,,,,,,RSSSF,rsssf:argcup69:174,,"(Atlanta, Buenos Aires)"
-1969-0079,1969,Semifinal,,,1969-07-20,,Rosario Central,Atlanta,1,2,,,,,,,RSSSF,rsssf:argcup69:177,,"(Rosario, Santa Fe)"
-1969-0080,1969,Semifinal,,,1969-07-20,,Boca Juniors,Colón,1,0,,,,,,,RSSSF,rsssf:argcup69:178,,"(Boca Juniors, Buennos Aires)"
-1969-0081,1969,Final,,,1969-07-23,,Atlanta,Boca Juniors,1,3,,,,,,,RSSSF,rsssf:argcup69:182,,"(San Lorenzo de Almagro, Buenos Aires)"
-1969-0082,1969,Final,,,1969-07-27,,Boca Juniors,Atlanta,0,1,,,,,,,RSSSF,rsssf:argcup69:185,,"(San Lorenzo de Almagro, Buenos Aires)"
+1969-0063,1969,Segunda fase,B,,1969-02-15,,Argentinos Juniors,San Lorenzo,0,3,,,,Estádio do Talleres,Córdoba,,RSSSF,rsssf:argcup69:82,,
+1969-0064,1969,Segunda fase,C,,1969-02-15,,Guaraní Antonio Franco,Lanús,4,3,,,,Estádio do Chaco For Ever,Resistencia,,RSSSF,rsssf:argcup69:94,,
+1969-0065,1969,Segunda fase,D,,1969-02-15,,Newell's Old Boys,Rosario Central,2,3,,,,Estádio do Newell's Old Boys,Rosario,,RSSSF,rsssf:argcup69:107,,
+1969-0066,1969,Segunda fase,F,,1969-02-15,,Racing Club,Chacarita Juniors,2,2,,,,Parque Mayo,San Juan,,RSSSF,rsssf:argcup69:129,,
+1969-0067,1969,Segunda fase,H,,1969-02-15,,Colón,Independiente,5,1,,,,Estádio do Colón,Santa Fe,,RSSSF,rsssf:argcup69:154,,
+1969-0068,1969,Segunda fase,G,,1969-02-20,,Platense,Huracán,0,3,,,,Estádio do Atlanta,Buenos Aires,,RSSSF,rsssf:argcup69:141,,
+1969-0069,1969,Quartas de final,,,1969-07-09,,Rosario Central,Lanús,2,0,,,,Estádio do Rosario Central,Rosario,,RSSSF,rsssf:argcup69:158,,
+1969-0070,1969,Quartas de final,,,1969-07-09,,Boca Juniors,Chacarita Juniors,0,1,,,,Estádio do Racing Club,Avellaneda,,RSSSF,rsssf:argcup69:159,,
+1969-0071,1969,Quartas de final,,,1969-07-09,,Colón,Huracán,1,0,,,,Estádio do Unión,Santa Fe,,RSSSF,rsssf:argcup69:160,,
+1969-0072,1969,Quartas de final,,,1969-07-11,,San Lorenzo,Atlanta,1,0,,,,Estádio do Deportivo Morón,Morón,,RSSSF,rsssf:argcup69:162,,
+1969-0073,1969,Quartas de final,,,1969-07-13,,Atlanta,San Lorenzo,2,0,,,,Estádio do Deportivo Morón,Morón,,RSSSF,rsssf:argcup69:165,,
+1969-0074,1969,Quartas de final,,,1969-07-13,,Lanús,Rosario Central,1,3,,,,Estádio do Talleres de Remedios de Escalada,Remedios de Escalada,,RSSSF,rsssf:argcup69:166,,
+1969-0075,1969,Quartas de final,,,1969-07-13,,Chacarita Juniors,Boca Juniors,1,3,,,,Estádio do Racing Club,Avellaneda,,RSSSF,rsssf:argcup69:167,,
+1969-0076,1969,Quartas de final,,,1969-07-13,,Huracán,Colón,3,2,2,3,,Estádio do San Lorenzo,Buenos Aires,,RSSSF,rsssf:argcup69:168,,
+1969-0077,1969,Semifinal,,,1969-07-16,,Colón,Boca Juniors,0,5,,,,Estádio do Unión,Santa Fe,,RSSSF,rsssf:argcup69:172,,
+1969-0078,1969,Semifinal,,,1969-07-17,,Atlanta,Rosario Central,2,1,,,,Estádio do Atlanta,Buenos Aires,,RSSSF,rsssf:argcup69:174,,
+1969-0079,1969,Semifinal,,,1969-07-20,,Rosario Central,Atlanta,1,2,,,,,Rosario,,RSSSF,rsssf:argcup69:177,,
+1969-0080,1969,Semifinal,,,1969-07-20,,Boca Juniors,Colón,1,0,,,,Estádio do Boca Juniors,Buenos Aires,,RSSSF,rsssf:argcup69:178,,
+1969-0081,1969,Final,,,1969-07-23,,Atlanta,Boca Juniors,1,3,,,,Estádio do San Lorenzo,Buenos Aires,,RSSSF,rsssf:argcup69:182,,
+1969-0082,1969,Final,,,1969-07-27,,Boca Juniors,Atlanta,0,1,,,,Estádio do San Lorenzo,Buenos Aires,,RSSSF,rsssf:argcup69:185,,
 1970-0001,1970,Primeira fase,,,1970-03-04,,All Boys de Santa Rosa,Gimnasia La Plata,3,1,,,,,,,RSSSF,rsssf:argcup70:15,,
-1970-0002,1970,Primeira fase,,,1970-03-04,,Argentinos del Norte,Vélez Sarsfield,1,0,,,,,,,RSSSF,rsssf:argcup70:16,,at San Martín (TUC)
+1970-0002,1970,Primeira fase,,,1970-03-04,,Argentinos del Norte,Vélez Sarsfield,1,0,,,,Estádio do San Martín de Tucumán,,,RSSSF,rsssf:argcup70:16,,
 1970-0003,1970,Primeira fase,,,1970-03-04,,Bartolomé Mitre,Ferro Carril Oeste,1,2,,,,,,,RSSSF,rsssf:argcup70:17,,
-1970-0004,1970,Primeira fase,,,1970-03-04,,Central Norte,Chacarita Juniors,0,3,,,,,,,RSSSF,rsssf:argcup70:18,,at Gimnasia y Tiro
-1970-0005,1970,Primeira fase,,,1970-03-04,,Central Norte Argentino,Racing Club,0,1,,,,,,,RSSSF,rsssf:argcup70:19,,at Chaco For Ever
+1970-0004,1970,Primeira fase,,,1970-03-04,,Central Norte,Chacarita Juniors,0,3,,,,Estádio do Gimnasia y Tiro,,,RSSSF,rsssf:argcup70:18,,
+1970-0005,1970,Primeira fase,,,1970-03-04,,Central Norte Argentino,Racing Club,0,1,,,,Estádio do Chaco For Ever,,,RSSSF,rsssf:argcup70:19,,
 1970-0006,1970,Primeira fase,,,1970-03-04,,Colón,Atenas de Santo Tomé,3,2,,,,,,,RSSSF,rsssf:argcup70:20,,
 1970-0007,1970,Primeira fase,,,1970-03-04,,Colón Juniors,Lanús,2,3,,,,,,,RSSSF,rsssf:argcup70:21,,
-1970-0008,1970,Primeira fase,,,1970-03-04,,Juventud Unida Universitario,Atlanta,0,0,,,,,,,RSSSF,rsssf:argcup70:22,,at Sportivo Estudiantes
+1970-0008,1970,Primeira fase,,,1970-03-04,,Juventud Unida Universitario,Atlanta,0,0,,,,Estádio do Sportivo Estudiantes,,,RSSSF,rsssf:argcup70:22,,
 1970-0009,1970,Primeira fase,,,1970-03-04,,Atlético Palmira,Independiente,3,1,,,,,,,RSSSF,rsssf:argcup70:23,,
 1970-0010,1970,Primeira fase,,,1970-03-04,,Quilmes de Mar del Plata,Argentinos Juniors,0,2,,,,,,,RSSSF,rsssf:argcup70:24,,at General San Martín
 1970-0011,1970,Primeira fase,,,1970-03-04,,Rosario Central,Huracán,4,2,,,,,,,RSSSF,rsssf:argcup70:25,,
@@ -100,35 +100,35 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0017,1970,Primeira fase,,,1970-03-06,,Argentinos del Norte,Vélez Sarsfield,1,2,3,4,,,,,RSSSF,rsssf:argcup70:35,,
 1970-0018,1970,Primeira fase,,,1970-03-07,,All Boys de Santa Rosa,Gimnasia La Plata,1,2,,,,,,,RSSSF,rsssf:argcup70:37,,
 1970-0019,1970,Primeira fase,,,1970-03-07,,Bartolomé Mitre,Ferro Carril Oeste,1,1,,,,,,,RSSSF,rsssf:argcup70:38,,
-1970-0020,1970,Primeira fase,,,1970-03-07,,Central Norte Argentino,Racing Club,3,3,,,,,,,RSSSF,rsssf:argcup70:39,,at Chaco For Ever
+1970-0020,1970,Primeira fase,,,1970-03-07,,Central Norte Argentino,Racing Club,3,3,,,,Estádio do Chaco For Ever,,,RSSSF,rsssf:argcup70:39,,
 1970-0021,1970,Primeira fase,,,1970-03-07,,Colón,Atenas de Santo Tomé,3,0,,,,,,,RSSSF,rsssf:argcup70:40,,
 1970-0022,1970,Primeira fase,,,1970-03-07,,Colón Juniors,Lanús,2,4,,,,,,,RSSSF,rsssf:argcup70:41,,
 1970-0023,1970,Primeira fase,,,1970-03-07,,Huracán,Rosario Central,1,1,,,,,,,RSSSF,rsssf:argcup70:42,,
 1970-0024,1970,Primeira fase,,,1970-03-07,,Juventud Unida Universitario,Atlanta,0,2,,,,,,,RSSSF,rsssf:argcup70:43,,
 1970-0025,1970,Primeira fase,,,1970-03-07,,Mitre de Santiago del Estero,Banfield,2,1,,,,,,,RSSSF,rsssf:argcup70:44,,
-1970-0026,1970,Primeira fase,,,1970-03-07,,Atlético Palmira,Independiente,2,2,,,,,,,RSSSF,rsssf:argcup70:45,,at Godoy Cruz
+1970-0026,1970,Primeira fase,,,1970-03-07,,Atlético Palmira,Independiente,2,2,,,,Estádio do Godoy Cruz,,,RSSSF,rsssf:argcup70:45,,
 1970-0027,1970,Primeira fase,,,1970-03-07,,Quilmes de Mar del Plata,Argentinos Juniors,1,2,,,,,,,RSSSF,rsssf:argcup70:46,,at General San Martín
 1970-0028,1970,Primeira fase,,,1970-03-07,,Rosario Puerto Belgrano,Platense,0,2,,,,,,,RSSSF,rsssf:argcup70:47,,
-1970-0029,1970,Primeira fase,,,1970-03-08,,Central Norte,Chacarita Juniors,1,4,,,,,,,RSSSF,rsssf:argcup70:49,,at Gimnasia y Tiro
+1970-0029,1970,Primeira fase,,,1970-03-08,,Central Norte,Chacarita Juniors,1,4,,,,Estádio do Gimnasia y Tiro,,,RSSSF,rsssf:argcup70:49,,
 1970-0030,1970,Primeira fase,,,1970-03-08,,Instituto,Quilmes,4,1,,,,,,,RSSSF,rsssf:argcup70:50,,
-1970-0031,1970,Primeira fase,,,1970-03-08,,Los Andes,Newell's Old Boys,0,0,2,4,,,,,RSSSF,rsssf:argcup70:51,,
+1970-0031,1970,Primeira fase,,,1970-03-08,,Los Andes,Newell's Old Boys,0,0,2,4,,Estádio do Banfield,,,RSSSF,rsssf:argcup70:51,,
 1970-0032,1970,Primeira fase,,,1970-03-08,,San Lorenzo,Unión,1,0,,,,,,,RSSSF,rsssf:argcup70:52,,
-1970-0033,1970,Segunda fase,,,1970-03-11,,All Boys de Santa Rosa,Atlanta,0,1,,,,,,,RSSSF,rsssf:argcup70:58,,at General Belgrano
+1970-0033,1970,Segunda fase,,,1970-03-11,,All Boys de Santa Rosa,Atlanta,0,1,,,,Estádio do General Belgrano,,,RSSSF,rsssf:argcup70:58,,
 1970-0034,1970,Segunda fase,,,1970-03-11,,Argentinos Juniors,Platense,1,1,,,,,,,RSSSF,rsssf:argcup70:59,,at General San Martín
 1970-0035,1970,Segunda fase,,,1970-03-11,,Colón,San Lorenzo,0,0,,,,,,,RSSSF,rsssf:argcup70:60,,
 1970-0036,1970,Segunda fase,,,1970-03-11,,Instituto,Vélez Sarsfield,0,0,,,,,,,RSSSF,rsssf:argcup70:61,,
-1970-0037,1970,Segunda fase,,,1970-03-11,,Atlético Palmira,Lanús,2,1,,,,,,,RSSSF,rsssf:argcup70:62,,at Godoy Cruz
-1970-0038,1970,Segunda fase,,,1970-03-11,,Racing Club,Ferro Carril Oeste,2,1,,,,,,,RSSSF,rsssf:argcup70:63,,at Chaco For Ever
+1970-0037,1970,Segunda fase,,,1970-03-11,,Atlético Palmira,Lanús,2,1,,,,Estádio do Godoy Cruz,,,RSSSF,rsssf:argcup70:62,,
+1970-0038,1970,Segunda fase,,,1970-03-11,,Racing Club,Ferro Carril Oeste,2,1,,,,Estádio do Chaco For Ever,,,RSSSF,rsssf:argcup70:63,,
 1970-0039,1970,Segunda fase,,,1970-03-11,,Rosario Central,Newell's Old Boys,1,0,,,,,,,RSSSF,rsssf:argcup70:64,,
 1970-0040,1970,Segunda fase,,,1970-03-13,,Mitre de Santiago del Estero,Chacarita Juniors,0,4,,,,,,,RSSSF,rsssf:argcup70:66,,
 1970-0041,1970,Segunda fase,,,1970-03-14,,All Boys de Santa Rosa,Atlanta,1,0,4,2,,,,,RSSSF,rsssf:argcup70:70,,
 1970-0042,1970,Segunda fase,,,1970-03-14,,Instituto,Vélez Sarsfield,0,2,,,,,,,RSSSF,rsssf:argcup70:71,,
 1970-0043,1970,Segunda fase,,,1970-03-14,,Newell's Old Boys,Rosario Central,0,0,,,,,,,RSSSF,rsssf:argcup70:72,,
-1970-0044,1970,Segunda fase,,,1970-03-14,,Atlético Palmira,Lanús,1,2,3,4,,,,,RSSSF,rsssf:argcup70:73,,
-1970-0045,1970,Segunda fase,,,1970-03-14,,Racing Club,Ferro Carril Oeste,3,1,,,,,,,RSSSF,rsssf:argcup70:74,,at Guaraní Antonio Franco
+1970-0044,1970,Segunda fase,,,1970-03-14,,Atlético Palmira,Lanús,1,2,3,4,,Estádio do Godoy Cruz,,,RSSSF,rsssf:argcup70:73,,
+1970-0045,1970,Segunda fase,,,1970-03-14,,Racing Club,Ferro Carril Oeste,3,1,,,,Estádio do Guaraní Antonio Franco,,,RSSSF,rsssf:argcup70:74,,
 1970-0046,1970,Segunda fase,,,1970-03-14,,San Lorenzo,Colón,4,1,,,,,,,RSSSF,rsssf:argcup70:75,,
 1970-0047,1970,Segunda fase,,,1970-03-15,,Chacarita Juniors,Mitre de Santiago del Estero,0,1,,,,,Salta,,RSSSF,rsssf:argcup70:77,,
-1970-0048,1970,Segunda fase,,,1970-03-15,,Platense,Argentinos Juniors,5,1,,,,,,,RSSSF,rsssf:argcup70:78,,at Atlanta
+1970-0048,1970,Segunda fase,,,1970-03-15,,Platense,Argentinos Juniors,5,1,,,,Estádio do Atlanta,,,RSSSF,rsssf:argcup70:78,,
 1970-0049,1970,Quartas de final,,,1970-09-09,,Rosario Central,San Lorenzo,2,1,,,,,,,RSSSF,rsssf:argcup70:84,,
 1970-0050,1970,Quartas de final,,,1970-09-10,,Chacarita Juniors,Vélez Sarsfield,0,1,,,,,,,RSSSF,rsssf:argcup70:86,,
 1970-0051,1970,Quartas de final,,,1970-09-10,,Lanús,Racing Club,0,1,,,,,,,RSSSF,rsssf:argcup70:87,,
@@ -136,12 +136,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0053,1970,Quartas de final,,,1970-09-23,,Racing Club,Lanús,3,0,,,,,,,RSSSF,rsssf:argcup70:93,,
 1970-0054,1970,Quartas de final,,,1970-09-23,,San Lorenzo,Rosario Central,3,0,,,,,,,RSSSF,rsssf:argcup70:94,,
 1970-0055,1970,Quartas de final,,,1970-09-23,,Vélez Sarsfield,Chacarita Juniors,2,1,,,,,,,RSSSF,rsssf:argcup70:95,,
-1970-0056,1970,Quartas de final,,,1970-09-27,,All Boys de Santa Rosa,Platense,0,0,,,,,,,RSSSF,rsssf:argcup70:97,,at General Belgrano
+1970-0056,1970,Quartas de final,,,1970-09-27,,All Boys de Santa Rosa,Platense,0,0,,,,Estádio do General Belgrano,,,RSSSF,rsssf:argcup70:97,,
 1970-0057,1970,Semifinal,,,1971-02-13,,All Boys de Santa Rosa,San Lorenzo,1,1,,,,,,,RSSSF,rsssf:argcup70:103,,at Belgrano (RSA)
-1970-0058,1970,Semifinal,,,1971-02-16,,Vélez Sarsfield,Racing Club,3,2,,,,,,,RSSSF,rsssf:argcup70:105,,at Atlanta
-1970-0059,1970,Semifinal,,,1971-02-18,,Racing Club,Vélez Sarsfield,2,3,,,,,,,RSSSF,rsssf:argcup70:108,,at Atlanta; com prorrogação
-1970-0060,1970,Semifinal,,,1971-02-18,,San Lorenzo,All Boys de Santa Rosa,3,1,,,,,,,RSSSF,rsssf:argcup70:109,,at Atlanta; com prorrogação
-1970-0061,1970,Final,,,1971-03-03,,San Lorenzo,Vélez Sarsfield,2,2,,,,,,,RSSSF,rsssf:argcup70:114,,at Atlanta
+1970-0058,1970,Semifinal,,,1971-02-16,,Vélez Sarsfield,Racing Club,3,2,,,,Estádio do Atlanta,,,RSSSF,rsssf:argcup70:105,,
+1970-0059,1970,Semifinal,,,1971-02-18,,Racing Club,Vélez Sarsfield,2,3,,,,Estádio do Atlanta,,,RSSSF,rsssf:argcup70:108,,com prorrogação
+1970-0060,1970,Semifinal,,,1971-02-18,,San Lorenzo,All Boys de Santa Rosa,3,1,,,,Estádio do Atlanta,,,RSSSF,rsssf:argcup70:109,,com prorrogação
+1970-0061,1970,Final,,,1971-03-03,,San Lorenzo,Vélez Sarsfield,2,2,,,,Estádio do Atlanta,,,RSSSF,rsssf:argcup70:114,,
 2011-12-0001,2011/12,Trinta-e-dois-avos de final,,,2011-11-22,22:00,San Martín de San Juan,Sarmiento,0,1,,,,Estadio del Bicentenario,San Juan,,RSSSF,rsssf:arg2012:1019 espn:338940,,
 2011-12-0002,2011/12,Trinta-e-dois-avos de final,,,2011-11-22,19:00,Independiente Rivadavia,Aldosivi,1,1,3,5,,Estadio del Bicentenario,San Juan,,RSSSF,rsssf:arg2012:1020 espn:338942,,
 2011-12-0003,2011/12,Trinta-e-dois-avos de final,,,2011-11-23,22:00,Independiente,Colegiales,4,0,,,,Padre Martearena,Salta,,RSSSF,rsssf:arg2012:1022 espn:338931,,at Padre Martearena
@@ -160,7 +160,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0016,2011/12,Trinta-e-dois-avos de final,,,2011-11-30,19:00,Colón,Talleres,2,1,,,,Gigante de Arroyito,Rosario,,RSSSF,rsssf:arg2012:1038 espn:338939,,at Rosario Central
 2011-12-0017,2011/12,Trinta-e-dois-avos de final,,,2011-11-30,19:00,Sportivo Desamparados,Gimnasia La Plata,0,1,,,,Estadio del Bicentenario,San Juan,,RSSSF,rsssf:arg2012:1039 espn:338944,,
 2011-12-0018,2011/12,Trinta-e-dois-avos de final,,,2011-11-30,18:00,Atlético Rafaela,Ferro Carril Oeste,0,0,4,2,,Brigadier Gral. Estanislao López,Santa Fé,,RSSSF,rsssf:arg2012:1040 espn:338955,,at Colón SF
-2011-12-0019,2011/12,Trinta-e-dois-avos de final,,,2011-11-30,17:00,Banfield,Atlético Paraná,2,1,,,,Tres de Febrero,José Ingenieros,,RSSSF,rsssf:arg2012:1041 espn:338954,,at Almagro
+2011-12-0019,2011/12,Trinta-e-dois-avos de final,,,2011-11-30,17:00,Banfield,Atlético Paraná,2,1,,,,Tres de Febrero,José Ingenieros,,RSSSF,rsssf:arg2012:1041 espn:338954,,
 2011-12-0020,2011/12,Trinta-e-dois-avos de final,,,2011-11-30,22:00,Racing Club,El Porvenir,2,0,,,,Estadio del Bicentenario,San Juan,,RSSSF,rsssf:arg2012:1042 espn:338959,,
 2011-12-0021,2011/12,Trinta-e-dois-avos de final,,,2011-12-06,19:00,Boca Unidos,Central Córdoba de Rosario,1,1,5,6,,Estadio Centenario del Chaco,Resistencia,,RSSSF,rsssf:arg2012:1044 espn:338934,,
 2011-12-0022,2011/12,Trinta-e-dois-avos de final,,,2011-12-06,22:10,Sarmiento de Resistencia,Gimnasia de Jujuy,1,0,,,,Estadio Centenario del Chaco,Resistencia,,RSSSF,rsssf:arg2012:1045 espn:338961,,
@@ -200,7 +200,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0056,2011/12,Oitavas de final,,,2012-05-02,15:00,Barracas Central,San Lorenzo,1,1,4,5,,Diego Armando Maradona,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2012:1106 espn:338980,,at Argentinos Juniors
 2011-12-0057,2011/12,Quartas de final,,,2012-05-09,20:00,Atlético Tucumán,Racing Club,0,1,,,,Estadio Bicentenario Ciudad de Catamarca,San Fernando del Valle de Catamarca,,RSSSF,rsssf:arg2012:1110 espn:341103,,
 2011-12-0058,2011/12,Quartas de final,,,2012-05-16,19:45,River Plate,San Lorenzo,2,0,,,,Padre Martearena,Salta,,RSSSF,rsssf:arg2012:1112 espn:338983,,at Padre Martearena
-2011-12-0059,2011/12,Quartas de final,,,2012-05-23,16:00,Deportivo Merlo,Tigre,2,1,,,,Tres de Febrero,José Ingenieros,,RSSSF,rsssf:arg2012:1114 espn:341102,,at Almagro
+2011-12-0059,2011/12,Quartas de final,,,2012-05-23,16:00,Deportivo Merlo,Tigre,2,1,,,,Tres de Febrero,José Ingenieros,,RSSSF,rsssf:arg2012:1114 espn:341102,,
 2011-12-0060,2011/12,Quartas de final,,,2012-05-30,19:45,Boca Juniors,Rosario Central,1,1,4,2,,Estadio del Bicentenario,San Juan,,RSSSF,rsssf:arg2012:1116 espn:338982,,
 2011-12-0061,2011/12,Semifinal,,,2012-06-03,16:30,Boca Juniors,Deportivo Merlo,1,1,5,4,,Estadio Bicentenario Ciudad de Catamarca,San Fernando del Valle de Catamarca,,RSSSF,rsssf:arg2012:1120 espn:338984,,
 2011-12-0062,2011/12,Semifinal,,,2012-06-03,19:00,River Plate,Racing Club,0,0,4,5,,Padre Martearena,Salta,,RSSSF,rsssf:arg2012:1121 espn:338985,,at Padre Martearena
@@ -224,13 +224,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0017,2012/13,Vinte-e-quatro-avos de final,,,2013-03-05,20:10,Quilmes,Ferrocarril Midland,3,1,,,,Fritz Walter Stadion,Kaiserslautern,,RSSSF,rsssf:arg2013:1067 espn:363878,,at Club Atlético Platense
 2012-13-0018,2012/13,Vinte-e-quatro-avos de final,,,2013-03-06,18:00,Atlético Tucumán,San Martín de Tucumán,3,1,,,,José Fierro,Tucumán,,RSSSF,rsssf:arg2013:1069 espn:363876,,
 2012-13-0019,2012/13,Vinte-e-quatro-avos de final,,,2013-03-06,20:10,Deportivo Morón,Instituto,2,1,,,,Estadio del Bicentenario,San Juan,,RSSSF,rsssf:arg2013:1070 espn:363892,,
-2012-13-0020,2012/13,Vinte-e-quatro-avos de final,,,2013-03-06,17:00,Excursionistas,Gimnasia La Plata,0,0,3,2,,Tres de Febrero,José Ingenieros,,RSSSF,rsssf:arg2013:1071 espn:363881,,at Almagro
+2012-13-0020,2012/13,Vinte-e-quatro-avos de final,,,2013-03-06,17:00,Excursionistas,Gimnasia La Plata,0,0,3,2,,Tres de Febrero,José Ingenieros,,RSSSF,rsssf:arg2013:1071 espn:363881,,
 2012-13-0021,2012/13,Vinte-e-quatro-avos de final,,,2013-03-06,17:00,Huracán,Racing de Olavarría,5,1,,,,Estadio del Bicentenario,San Juan,,RSSSF,rsssf:arg2013:1072 espn:363885,,
 2012-13-0022,2012/13,Vinte-e-quatro-avos de final,,,2013-03-12,17:00,Almirante Brown,Deportivo Armenio,0,0,2,4,,Ciudad de Vicente López,Buenos Aires,,RSSSF,rsssf:arg2013:1074 espn:363875,,at Club Atlético Platense
 2012-13-0023,2012/13,Vinte-e-quatro-avos de final,,,2013-03-13,,Banfield,Central Norte,2,1,,,,Estadio Bicentenario Ciudad de Catamarca,San Fernando del Valle de Catamarca,,RSSSF,rsssf:arg2013:1076 espn:363872,,
 2012-13-0024,2012/13,Vinte-e-quatro-avos de final,,,2013-03-13,20:20,Belgrano,Talleres,0,1,,,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2013:1077 espn:363873,,at Mario Alberto Kempes
 2012-13-0025,2012/13,Vinte-e-quatro-avos de final,,,2013-03-13,,Boca Unidos,Jorge Gibson Brown,1,0,,,,Sarmiento (Resistencia),Resistencia,,RSSSF,rsssf:arg2013:1078 espn:363882,,at Sarmiento (Resistencia)
-2012-13-0026,2012/13,Vinte-e-quatro-avos de final,,,2013-03-14,17:00,Ferro Carril Oeste,Defensores Unidos,0,0,5,6,,,,,RSSSF,rsssf:arg2013:1080 espn:363888,,at Almagro
+2012-13-0026,2012/13,Vinte-e-quatro-avos de final,,,2013-03-14,17:00,Ferro Carril Oeste,Defensores Unidos,0,0,5,6,,Tres de Febrero,José Ingenieros,,RSSSF,rsssf:arg2013:1080 espn:363888,,
 2012-13-0027,2012/13,Vinte-e-quatro-avos de final,,,2013-03-20,19:00,Tristán Suárez,Patronato,2,2,10,9,,Ciudad de Vicente López,Buenos Aires,,RSSSF,rsssf:arg2013:1082 espn:363890,,at Club Atlético Platense
 2012-13-0028,2012/13,Vinte-e-quatro-avos de final,,,2013-03-21,17:00,Lanús,UAI Urquiza,1,0,,,,Julio H. Grondona,Sarandí,,RSSSF,rsssf:arg2013:1084 espn:363891,,at Arsenal Fútbol Club
 2012-13-0029,2012/13,Vinte-e-quatro-avos de final,,,2013-03-21,22:10,Tigre,Juventud Antoniana,0,1,,,,Estadio Bicentenario Ciudad de Catamarca,San Fernando del Valle de Catamarca,,RSSSF,rsssf:arg2013:1085 espn:363874,,
@@ -238,7 +238,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-0031,2012/13,Vinte-e-quatro-avos de final,,,2013-03-23,16:45,Arsenal de Sarandí,Ramón Santamarina,2,0,,,,Ciudad de Vicente López,Buenos Aires,,RSSSF,rsssf:arg2013:1088 espn:363886,,at Club Atlético Platense
 2012-13-0032,2012/13,Vinte-e-quatro-avos de final,,,2013-03-25,,Unión,Gimnasia de Concepción del Uruguay,1,1,7,8,,,,,RSSSF,rsssf:arg2013:1090,,at Sarmiento (Resistencia)
 2012-13-0033,2012/13,Dezesseis-avos de final,,,2013-03-21,20:10,Excursionistas,Boca Juniors,0,4,,,,Estadio Centenario del Chaco,Resistencia,,RSSSF,rsssf:arg2013:1094 espn:363897,,at Sarmiento (Resistencia)
-2012-13-0034,2012/13,Dezesseis-avos de final,,,2013-03-24,,Central Córdoba de Rosario,All Boys,0,2,,,,,,,RSSSF,rsssf:arg2013:1106,,at Almagro
+2012-13-0034,2012/13,Dezesseis-avos de final,,,2013-03-24,,Central Córdoba de Rosario,All Boys,0,2,,,,Tres de Febrero,José Ingenieros,,RSSSF,rsssf:arg2013:1106,,
 2012-13-0035,2012/13,Dezesseis-avos de final,,,2013-03-24,,Racing Club,Tristán Suárez,0,1,,,,San Juan del Bicentenario,,,RSSSF,rsssf:arg2013:1107,,
 2012-13-0036,2012/13,Dezesseis-avos de final,,,2013-03-24,,River Plate,Estudiantes de Buenos Aires,0,1,,,,Bicentenario Ciudad de Catamarca,,,RSSSF,rsssf:arg2013:1108,,
 2012-13-0037,2012/13,Dezesseis-avos de final,,,2013-03-27,19:00,Deportivo Armenio,Newell's Old Boys,1,2,,,,Estadio Bicentenario Ciudad de Catamarca,San Fernando del Valle de Catamarca,,RSSSF,rsssf:arg2013:1096 espn:363895,,
@@ -430,7 +430,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0044,2015/16,Dezesseis-avos de final,,,2016-08-17,21:10,Instituto,Gimnasia La Plata,0,2,,,,San Juan del Bicentenario,San Juan,,RSSSF,rsssf:arg2016:886 espn:463959,,
 2015-16-0045,2015/16,Dezesseis-avos de final,,,2016-08-22,21:10,Ramón Santamarina,Boca Juniors,1,2,,,,Don Carlos Antonio Romero,,,RSSSF,rsssf:arg2016:888 espn:464202,,
 2015-16-0046,2015/16,Dezesseis-avos de final,,,2016-08-23,21:10,Racing Club,Olimpo,2,1,,,,Padre Ernesto Martearena,Salta,,RSSSF,rsssf:arg2016:890 espn:464201,,
-2015-16-0047,2015/16,Dezesseis-avos de final,,,2016-08-31,19:30,Atlético Rafaela,Rosario Central,2,2,1,3,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2016:892 espn:464423,,"15 de Abril, Santa Fe, S"
+2015-16-0047,2015/16,Dezesseis-avos de final,,,2016-08-31,19:30,Atlético Rafaela,Rosario Central,2,2,1,3,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2016:892 espn:464423,,
 2015-16-0048,2015/16,Dezesseis-avos de final,,,2016-08-31,15:30,Deportivo Laferrere,Almagro,1,1,3,4,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2016:893 espn:464422,,
 2015-16-0049,2015/16,Oitavas de final,,,2016-09-03,16:10,Unión,Estudiantes,0,0,5,4,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2016:896 espn:466654,,
 2015-16-0050,2015/16,Oitavas de final,,,2016-09-03,20:10,Defensa y Justicia,Belgrano,1,2,,,,San Juan del Bicentenario,San Juan,,RSSSF,rsssf:arg2016:897 espn:466653,,
@@ -447,7 +447,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0061,2015/16,Semifinal,,,2016-11-30,21:10,Belgrano,Rosario Central,0,2,,,,Don Carlos Antonio Romero,,,RSSSF,rsssf:arg2016:921 espn:468320,,
 2015-16-0062,2015/16,Semifinal,,,2016-12-01,21:10,River Plate,Gimnasia La Plata,2,0,,,,San Juan del Bicentenario,San Juan,,RSSSF,rsssf:arg2016:923 espn:468562,,
 2015-16-0063,2015/16,Final,,,2016-12-15,21:10,River Plate,Rosario Central,4,3,,,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2016:926 espn:468782,,
-2016-17-0001,2016/17,Trinta-e-dois-avos de final,,,2017-04-25,19:00,Rosario Central,Cañuelas,1,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2017:983 espn:478215,,"15 de Abril, Santa Fe, S"
+2016-17-0001,2016/17,Trinta-e-dois-avos de final,,,2017-04-25,19:00,Rosario Central,Cañuelas,1,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2017:983 espn:478215,,
 2016-17-0002,2016/17,Trinta-e-dois-avos de final,,,2017-05-03,18:00,Banfield,Chaco For Ever,1,0,,,,Estadio Centenario Ciudad de Quilmes,"Quilmes, Buenos Aires",,RSSSF,rsssf:arg2017:985 espn:478219,,
 2016-17-0003,2016/17,Trinta-e-dois-avos de final,,,2017-05-03,,Huracán,Defensores Unidos,2,2,3,1,,Don Carlos Antonio Romero,Formosa,,RSSSF,rsssf:arg2017:986,,
 2016-17-0004,2016/17,Trinta-e-dois-avos de final,,,2017-05-09,18:00,Tigre,Deportivo Riestra,2,2,1,3,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2017:988 espn:478226,,
@@ -455,7 +455,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0006,2016/17,Trinta-e-dois-avos de final,,,2017-05-17,21:10,Independiente,Camioneros,0,0,5,4,,Estadio Centenario Ciudad de Quilmes,"Quilmes, Buenos Aires",,RSSSF,rsssf:arg2017:992 espn:478214,,
 2016-17-0007,2016/17,Trinta-e-dois-avos de final,,,2017-05-23,15:40,Arsenal de Sarandí,Sacachispas (Argentina),1,1,5,6,,Ciudad de Caseros,Caseros,,RSSSF,rsssf:arg2017:994 espn:478235,,
 2016-17-0008,2016/17,Trinta-e-dois-avos de final,,,2017-05-23,18:00,Talleres,Defensores de Belgrano,1,0,,,,Nuevo Monumental,Rafaela,,RSSSF,rsssf:arg2017:995 espn:478224,,
-2016-17-0009,2016/17,Trinta-e-dois-avos de final,,,2017-05-24,15:40,Belgrano,Estudiantes de Buenos Aires,1,1,3,2,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2017:997 espn:478228,,"15 de Abril, Santa Fe, S"
+2016-17-0009,2016/17,Trinta-e-dois-avos de final,,,2017-05-24,15:40,Belgrano,Estudiantes de Buenos Aires,1,1,3,2,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2017:997 espn:478228,,
 2016-17-0010,2016/17,Trinta-e-dois-avos de final,,,2017-05-24,18:00,Defensa y Justicia,Sol de Mayo de Viedma,3,0,,,,Florencio Solá,Buenos Aires,,RSSSF,rsssf:arg2017:998 espn:478236,,
 2016-17-0011,2016/17,Trinta-e-dois-avos de final,,,2017-05-25,,Vélez Sarsfield,Leandro N. Alem,1,0,,,,Don Carlos Antonio Romero,,,RSSSF,rsssf:arg2017:1000 espn:478233,,
 2016-17-0012,2016/17,Trinta-e-dois-avos de final,,,2017-06-01,15:40,Patronato,Deportivo Morón,0,2,,,,Eva Perón,Junin,,RSSSF,rsssf:arg2017:1002 espn:478225,,
@@ -467,7 +467,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0018,2016/17,Trinta-e-dois-avos de final,,,2017-06-08,17:00,Lanús,Sportivo Barracas,5,1,,,,Don Carlos Antonio Romero,,,RSSSF,rsssf:arg2017:1010 espn:478213,,
 2016-17-0019,2016/17,Trinta-e-dois-avos de final,,,2017-06-09,21:10,Gimnasia La Plata,Defensores de Belgrano,0,1,,,,Florencio Solá,Buenos Aires,,RSSSF,rsssf:arg2017:1012 espn:478223,,
 2016-17-0020,2016/17,Trinta-e-dois-avos de final,,,2017-06-11,18:10,Estudiantes,Pacífico de General Alvear,2,3,,,,Florencio Solá,Buenos Aires,,RSSSF,rsssf:arg2017:1014 espn:478221,,
-2016-17-0021,2016/17,Trinta-e-dois-avos de final,,,2017-06-11,21:50,Newell's Old Boys,Central Norte,4,1,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2017:1015 espn:478217,,"15 de Abril, Santa Fe, S"
+2016-17-0021,2016/17,Trinta-e-dois-avos de final,,,2017-06-11,21:50,Newell's Old Boys,Central Norte,4,1,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2017:1015 espn:478217,,
 2016-17-0022,2016/17,Trinta-e-dois-avos de final,,,2017-06-12,,Aldosivi,Central Córdoba de Santiago del Estero,2,1,,,,Ciudad de Caseros,Caseros,,RSSSF,rsssf:arg2017:1017,,
 2016-17-0023,2016/17,Trinta-e-dois-avos de final,,,2017-06-12,,General San Martín de Formosa,Atlanta,0,3,,,,Viaducto Julio Humberto Grondona,Sarandí,,RSSSF,rsssf:arg2017:1018,,
 2016-17-0024,2016/17,Trinta-e-dois-avos de final,,,2017-06-13,21:10,Godoy Cruz,Ramón Santamarina,3,0,,,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2017:1020 espn:478227,,
@@ -490,7 +490,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0041,2016/17,Dezesseis-avos de final,,,2017-09-02,15:00,Defensores de Belgrano,Belgrano,1,1,5,6,,Coloso del Ruca Quimey,Cutral Có,,RSSSF,rsssf:arg2017:1050 espn:494012,,
 2016-17-0042,2016/17,Dezesseis-avos de final,,,2017-09-03,15:15,Rosario Central,Deportivo Riestra,2,1,,,,Diego Armando Maradona,Buenos Aires,,RSSSF,rsssf:arg2017:1052 espn:494017,,
 2016-17-0043,2016/17,Dezesseis-avos de final,,,2017-09-04,18:00,Aldosivi,Vélez Sarsfield,0,1,,,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2017:1054 espn:494024,,
-2016-17-0044,2016/17,Dezesseis-avos de final,,,2017-09-04,21:10,Newell's Old Boys,Godoy Cruz,1,2,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2017:1055 espn:494019,,"15 de Abril, Santa Fe, S"
+2016-17-0044,2016/17,Dezesseis-avos de final,,,2017-09-04,21:10,Newell's Old Boys,Godoy Cruz,1,2,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2017:1055 espn:494019,,
 2016-17-0045,2016/17,Dezesseis-avos de final,,,2017-09-06,21:10,Sarmiento,Sacachispas (Argentina),3,1,,,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2017:1057 espn:494022,,
 2016-17-0046,2016/17,Dezesseis-avos de final,,,2017-09-13,20:10,Guillermo Brown,Boca Juniors,0,1,,,,Malvinas Argentinas (Mendoza),Mendoza,,RSSSF,rsssf:arg2017:1059 espn:494013,,
 2016-17-0047,2016/17,Dezesseis-avos de final,,,2017-09-19,21:10,Independiente,Atlético Tucumán,1,2,,,,Malvinas Argentinas (Mendoza),Mendoza,,RSSSF,rsssf:arg2017:1061 espn:494025,,
@@ -502,11 +502,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0053,2016/17,Oitavas de final,,,2017-10-04,18:00,Unión,Deportivo Morón,0,0,4,5,,Monumental Presidente Perón,Córdoba,,RSSSF,rsssf:arg2017:1072 espn:496956,,
 2016-17-0054,2016/17,Oitavas de final,,,2017-10-06,20:30,Huracán,Vélez Sarsfield,0,0,1,3,,Diego Armando Maradona,Buenos Aires,,RSSSF,rsssf:arg2017:1074 espn:496957,,
 2016-17-0055,2016/17,Oitavas de final,,,2017-10-07,19:00,River Plate,Defensa y Justicia,3,0,,,,Don Carlos Antonio Romero,,,RSSSF,rsssf:arg2017:1076 espn:496961,,
-2016-17-0056,2016/17,Oitavas de final,,,2017-10-09,18:00,Belgrano,Atlanta,1,2,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2017:1078 espn:496963,,"15 de Abril, Santa Fe, S"
+2016-17-0056,2016/17,Oitavas de final,,,2017-10-09,18:00,Belgrano,Atlanta,1,2,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2017:1078 espn:496963,,
 2016-17-0057,2016/17,Quartas de final,,,2017-10-18,21:10,River Plate,Atlanta,4,1,,,,San Juan del Bicentenario,San Juan,,RSSSF,rsssf:arg2017:1081 espn:497561,,
 2016-17-0058,2016/17,Quartas de final,,,2017-10-23,21:10,Olimpo,Deportivo Morón,0,1,,,,Ciudad de Lanús,Buenos Aires,,RSSSF,rsssf:arg2017:1083 espn:497560,,
 2016-17-0059,2016/17,Quartas de final,,,2017-10-23,18:00,Godoy Cruz,Rosario Central,2,3,,,,Monumental Presidente Perón,Córdoba,,RSSSF,rsssf:arg2017:1084 espn:497498,,
-2016-17-0060,2016/17,Quartas de final,,,2017-10-24,21:10,Atlético Tucumán,Vélez Sarsfield,1,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2017:1086 espn:497562,,"15 de Abril, Santa Fe, S"
+2016-17-0060,2016/17,Quartas de final,,,2017-10-24,21:10,Atlético Tucumán,Vélez Sarsfield,1,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2017:1086 espn:497562,,
 2016-17-0061,2016/17,Semifinal,,,2017-11-10,20:00,Atlético Tucumán,Rosario Central,0,0,3,1,,Don Carlos Antonio Romero,,,RSSSF,rsssf:arg2017:1089 espn:498010,,
 2016-17-0062,2016/17,Semifinal,,,2017-11-12,20:30,River Plate,Deportivo Morón,3,0,,,,Malvinas Argentinas (Mendoza),Mendoza,,RSSSF,rsssf:arg2017:1091 espn:498009,,
 2016-17-0063,2016/17,Final,,,2017-12-09,19:15,River Plate,Atlético Tucumán,2,1,,,,Malvinas Argentinas (Mendoza),Mendoza,,RSSSF,rsssf:arg2017:1094 espn:498591,,
@@ -514,7 +514,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0002,2017/18,Trinta-e-dois-avos de final,,,2018-05-15,18:00,Chacarita Juniors,Deportivo Maipú,0,3,,,,Coloso del Ruca Quimey,Cutral Có,,RSSSF,rsssf:arg2018:809 espn:508545,,
 2017-18-0003,2017/18,Trinta-e-dois-avos de final,,,2018-05-17,17:10,Unión,Juventud Unida de Gualeguaychú,2,0,,,,Presbítero Bartolomé Grella,Parana,,RSSSF,rsssf:arg2018:811 espn:508554,,
 2017-18-0004,2017/18,Trinta-e-dois-avos de final,,,2018-05-17,21:10,Racing Club,Sarmiento de Resistencia,0,1,,,,Florencio Solá,Buenos Aires,,RSSSF,rsssf:arg2018:812 espn:508560,,
-2017-18-0005,2017/18,Trinta-e-dois-avos de final,,,2018-05-18,21:10,Newell's Old Boys,Deportivo Rincón,2,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2018:814 espn:508547,,"15 de Abril, Santa Fe, S"
+2017-18-0005,2017/18,Trinta-e-dois-avos de final,,,2018-05-18,21:10,Newell's Old Boys,Deportivo Rincón,2,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2018:814 espn:508547,,
 2017-18-0006,2017/18,Trinta-e-dois-avos de final,,,2018-05-18,16:00,Defensa y Justicia,Mitre de Santiago del Estero,1,0,,,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2018:815 espn:508537,,
 2017-18-0007,2017/18,Trinta-e-dois-avos de final,,,2018-05-20,19:10,Belgrano,Platense,0,1,,,,Florencio Solá,Buenos Aires,,RSSSF,rsssf:arg2018:817 espn:508557,,
 2017-18-0008,2017/18,Trinta-e-dois-avos de final,,,2018-05-26,13:10,Arsenal de Sarandí,Cipolletti,0,0,2,3,,Coloso del Ruca Quimey,Cutral Có,,RSSSF,rsssf:arg2018:819 espn:508542,,
@@ -541,11 +541,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0029,2017/18,Trinta-e-dois-avos de final,,,2018-07-30,21:10,Lanús,Douglas Haig,1,1,4,2,,Norberto Tomaghello,Buenos Aires,,RSSSF,rsssf:arg2018:853 espn:508548,,
 2017-18-0030,2017/18,Trinta-e-dois-avos de final,,,2018-07-31,21:10,Talleres,Ferrocarril Midland,2,1,,,,Brigadier Gral. Estanislao López,"Rosario, Santa Fe",,RSSSF,rsssf:arg2018:855 espn:508556,,
 2017-18-0031,2017/18,Trinta-e-dois-avos de final,,,2018-08-01,19:10,Boca Juniors,Alvarado,6,0,,,,Ciudad de Lanús,Buenos Aires,,RSSSF,rsssf:arg2018:857 espn:508535,,
-2017-18-0032,2017/18,Trinta-e-dois-avos de final,,,2018-08-02,21:10,Rosario Central,Juventud Antoniana,6,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2018:859 espn:508553,"Jan 0, Sat","15 de Abril, Santa Fe, S"
+2017-18-0032,2017/18,Trinta-e-dois-avos de final,,,2018-08-02,21:10,Rosario Central,Juventud Antoniana,6,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2018:859 espn:508553,"Jan 0, Sat",
 2017-18-0033,2017/18,Dezesseis-avos de final,,,2018-07-28,19:10,River Plate,Villa Dálmine,3,1,,,,Don Carlos Antonio Romero,,,RSSSF,rsssf:arg2018:863 espn:522400,,
 2017-18-0034,2017/18,Dezesseis-avos de final,,,2018-07-29,15:10,Gimnasia La Plata,Olimpo,1,0,,,,Coloso del Ruca Quimey,Cutral Có,,RSSSF,rsssf:arg2018:865 espn:522399,,
 2017-18-0035,2017/18,Dezesseis-avos de final,,,2018-08-03,,Huracán,Atlético Tucumán,0,2,,,,Padre Ernesto Martearena,Salta,,RSSSF,rsssf:arg2018:867 espn:523405,,
-2017-18-0036,2017/18,Dezesseis-avos de final,,,2018-08-04,21:15,Central Córdoba de Santiago del Estero,Tigre,2,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2018:869 espn:522397,,"15 de Abril, Santa Fe, S"
+2017-18-0036,2017/18,Dezesseis-avos de final,,,2018-08-04,21:15,Central Córdoba de Santiago del Estero,Tigre,2,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2018:869 espn:522397,,
 2017-18-0037,2017/18,Dezesseis-avos de final,,,2018-08-05,19:10,Argentinos Juniors,Defensa y Justicia,0,0,4,3,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2018:871 espn:522394,,
 2017-18-0038,2017/18,Dezesseis-avos de final,,,2018-08-05,17:05,Newell's Old Boys,Defensores Unidos,3,0,,,,Eva Perón,Junin,,RSSSF,rsssf:arg2018:872 espn:522395,,
 2017-18-0039,2017/18,Dezesseis-avos de final,,,2018-08-08,21:15,General Lamadrid,Platense,0,1,,,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2018:874 espn:522396,,
@@ -564,7 +564,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0052,2017/18,Oitavas de final,,,2018-09-26,21:10,Central Córdoba de Santiago del Estero,Brown de Adrogué,1,0,,,,Brigadier Gral. Estanislao López,"Rosario, Santa Fe",,RSSSF,rsssf:arg2018:900 espn:527064,,
 2017-18-0053,2017/18,Oitavas de final,,,2018-09-27,21:10,Boca Juniors,Gimnasia La Plata,0,1,,,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2018:902 espn:527063,,
 2017-18-0054,2017/18,Oitavas de final,,,2018-10-02,19:30,Sarmiento de Resistencia,Atlético Rafaela,2,0,,,,Presbítero Bartolomé Grella,Parana,,RSSSF,rsssf:arg2018:904 espn:527066,,
-2017-18-0055,2017/18,Oitavas de final,,,2018-10-03,21:30,Rosario Central,Almagro,1,1,5,4,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2018:906 espn:527065,,"15 de Abril, Santa Fe, S"
+2017-18-0055,2017/18,Oitavas de final,,,2018-10-03,21:30,Rosario Central,Almagro,1,1,5,4,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2018:906 espn:527065,,
 2017-18-0056,2017/18,Oitavas de final,,,2018-10-03,18:30,Estudiantes,San Lorenzo,1,3,,,,Malvinas Argentinas (Mendoza),Mendoza,,RSSSF,rsssf:arg2018:907 espn:527067,,
 2017-18-0057,2017/18,Quartas de final,,,2018-10-07,15:30,River Plate,Sarmiento de Resistencia,3,1,,,,Malvinas Argentinas (Mendoza),Mendoza,,RSSSF,rsssf:arg2018:910 espn:527494,,
 2017-18-0058,2017/18,Quartas de final,,,2018-10-13,15:00,Central Córdoba de Santiago del Estero,Gimnasia La Plata,1,1,3,4,,Nuevo Monumental,Rafaela,,RSSSF,rsssf:arg2018:912 espn:527491,,
@@ -586,9 +586,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0011,2018/19,Trinta-e-dois-avos de final,,,2019-03-20,18:10,San Martín de San Juan,Villa Dálmine,1,0,,,,Juan Carmelo Zerillo (El Bosque),La Plata,,RSSSF,rsssf:arg2019:808 espn:536608,,
 2018-19-0012,2018/19,Trinta-e-dois-avos de final,,,2019-03-20,20:10,Atlético Tucumán,Platense,1,0,,,,Padre Ernesto Martearena,Salta,,RSSSF,rsssf:arg2019:809 espn:536603,,
 2018-19-0013,2018/19,Trinta-e-dois-avos de final,,,2019-03-21,20:10,Lanús,Huracán Las Heras,2,0,,,,Malvinas Argentinas (Mendoza),Mendoza,,RSSSF,rsssf:arg2019:811 espn:536600,,
-2018-19-0014,2018/19,Trinta-e-dois-avos de final,,,2019-03-21,18:10,Gimnasia La Plata,Defensores de Belgrano,0,0,5,3,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2019:812 espn:536588,,"15 de Abril, Santa Fe, S"
+2018-19-0014,2018/19,Trinta-e-dois-avos de final,,,2019-03-21,18:10,Gimnasia La Plata,Defensores de Belgrano,0,0,5,3,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2019:812 espn:536588,,
 2018-19-0015,2018/19,Trinta-e-dois-avos de final,,,2019-03-23,17:10,Godoy Cruz,Deportivo Armenio,2,1,,,,Monumental Presidente Perón,Córdoba,,RSSSF,rsssf:arg2019:814 espn:536589,,
-2018-19-0016,2018/19,Trinta-e-dois-avos de final,,,2019-03-24,17:10,Newell's Old Boys,Villa Mitre,1,2,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2019:816 espn:536609,,"abandoned in 90+1, score stood on Apr 5, 15 de Abril, Santa Fe, S"
+2018-19-0016,2018/19,Trinta-e-dois-avos de final,,,2019-03-24,17:10,Newell's Old Boys,Villa Mitre,1,2,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2019:816 espn:536609,,"abandoned in 90+1, score stood on Apr 5"
 2018-19-0017,2018/19,Trinta-e-dois-avos de final,,,2019-03-25,18:10,Talleres,Deportivo Laferrere,5,0,,,,Marcelo Bielsa,Rosario,,RSSSF,rsssf:arg2019:818 espn:536590,,
 2018-19-0018,2018/19,Trinta-e-dois-avos de final,,,2019-03-27,17:10,Sarmiento,All Boys,0,2,,,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2019:820 espn:536580,,
 2018-19-0019,2018/19,Trinta-e-dois-avos de final,,,2019-04-03,,Nueva Chicago,Central Córdoba de Santiago del Estero,0,1,,,,Brigadier General Estanislao López,Santa Fe,,RSSSF,rsssf:arg2019:822,,
@@ -602,7 +602,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0027,2018/19,Trinta-e-dois-avos de final,,,2019-04-25,20:10,Unión,Barracas Central,0,1,,,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2019:837 espn:536585,,
 2018-19-0028,2018/19,Trinta-e-dois-avos de final,,,2019-05-08,17:10,Belgrano,Deportivo Riestra,3,0,,,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2019:839 espn:536591,,
 2018-19-0029,2018/19,Trinta-e-dois-avos de final,,,2019-05-15,16:00,Huracán,Unión de Sunchales,2,0,,,,Brigadier Gral. Estanislao López,"Rosario, Santa Fe",,RSSSF,rsssf:arg2019:841 espn:536607,,
-2018-19-0030,2018/19,Trinta-e-dois-avos de final,,,2019-05-22,21:10,San Lorenzo,Sportivo Estudiantes,0,2,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2019:843 espn:536597,,"15 de Abril, Santa Fe, S"
+2018-19-0030,2018/19,Trinta-e-dois-avos de final,,,2019-05-22,21:10,San Lorenzo,Sportivo Estudiantes,0,2,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2019:843 espn:536597,,
 2018-19-0031,2018/19,Trinta-e-dois-avos de final,,,2019-05-22,18:10,Estudiantes,Sarmiento de Resistencia,5,1,,,,Alfredo Beranger,"Temperley, Pcia. de Buenos Aires",,RSSSF,rsssf:arg2019:844 espn:536605,,
 2018-19-0032,2018/19,Trinta-e-dois-avos de final,,,2019-07-21,17:10,Racing Club,Boca Unidos,0,0,3,4,,Ciudad de Lanús,Buenos Aires,,RSSSF,rsssf:arg2019:846 espn:536586,,
 2018-19-0033,2018/19,Dezesseis-avos de final,,,2019-07-14,16:40,Huracán,Godoy Cruz,1,1,1,2,,Monumental Presidente Perón,Córdoba,,RSSSF,rsssf:arg2019:849 espn:540451,,
@@ -613,7 +613,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0038,2018/19,Dezesseis-avos de final,,,2019-07-27,12:10,Belgrano,Real Pilar,0,1,,,,Coloso del Ruca Quimey,Cutral Có,,RSSSF,rsssf:arg2019:857 espn:540453,,
 2018-19-0039,2018/19,Dezesseis-avos de final,,,2019-08-03,13:10,Villa Mitre,San Martín de San Juan,1,0,,,,Coloso del Ruca Quimey,Cutral Có,,RSSSF,rsssf:arg2019:859 espn:540455,,
 2018-19-0040,2018/19,Dezesseis-avos de final,,,2019-08-13,21:10,Boca Juniors,Almagro,1,1,1,3,,Ciudad de La Plata,La Plata,,RSSSF,rsssf:arg2019:861 espn:540441,,
-2018-19-0041,2018/19,Dezesseis-avos de final,,,2019-08-21,15:30,All Boys,Central Córdoba de Santiago del Estero,0,1,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2019:863 espn:540446,,"15 de Abril, Santa Fe, S"
+2018-19-0041,2018/19,Dezesseis-avos de final,,,2019-08-21,15:30,All Boys,Central Córdoba de Santiago del Estero,0,1,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2019:863 espn:540446,,
 2018-19-0042,2018/19,Dezesseis-avos de final,,,2019-08-21,19:15,San Martín de Tucumán,Argentinos Juniors,0,0,2,3,,Padre Ernesto Martearena,Salta,,RSSSF,rsssf:arg2019:864 espn:540442,,
 2018-19-0043,2018/19,Dezesseis-avos de final,,,2019-08-28,14:40,Sol de Mayo de Viedma,Colón,0,4,,,,Nuevo Monumental,Rafaela,,RSSSF,rsssf:arg2019:866 espn:540447,,
 2018-19-0044,2018/19,Dezesseis-avos de final,,,2019-08-28,19:10,Arsenal de Sarandí,Estudiantes de Buenos Aires,2,3,,,,Alfredo Beranger,"Temperley, Pcia. de Buenos Aires",,RSSSF,rsssf:arg2019:867 espn:540450,,
@@ -638,7 +638,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0063,2018/19,Final,,,2019-12-13,21:10,Central Córdoba de Santiago del Estero,River Plate,0,3,,,,Malvinas Argentinas (Mendoza),Mendoza,,RSSSF,rsssf:arg2019:906 espn:559806,,
 2019-20-0001,2019/20,Trinta-e-dois-avos de final,,,2020-02-25,21:10,Gimnasia La Plata,Sportivo Barracas,2,0,,,,Estadio Centenario Ciudad de Quilmes,"Quilmes, Buenos Aires",,RSSSF,rsssf:arg2020:1208 espn:569014,,
 2019-20-0002,2019/20,Trinta-e-dois-avos de final,,,2020-02-26,,Aldosivi,Talleres de Remedios de Escalada,1,3,,,,Julio Humberto Grondona,Sarandí,,RSSSF,rsssf:arg2020:1210,,
-2019-20-0003,2019/20,Trinta-e-dois-avos de final,,,2020-02-27,20:05,Patronato,Instituto,1,1,5,3,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2020:1212 espn:569012,,"15 de Abril, Santa Fe, S"
+2019-20-0003,2019/20,Trinta-e-dois-avos de final,,,2020-02-27,20:05,Patronato,Instituto,1,1,5,3,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2020:1212 espn:569012,,
 2019-20-0004,2019/20,Trinta-e-dois-avos de final,,,2020-03-04,21:30,Central Córdoba de Santiago del Estero,San Telmo,0,1,,,,Padre Ernesto Martearena,Salta,,RSSSF,rsssf:arg2020:1214 espn:569010,,
 2019-20-0005,2019/20,Trinta-e-dois-avos de final,,,2020-03-04,,Estudiantes,Deportivo Laferrere,1,1,4,5,,Ciudad de Lanús - Néstor Díaz Pérez,Remedios de Escalada,,RSSSF,rsssf:arg2020:1215,,
 2019-20-0006,2019/20,Trinta-e-dois-avos de final,,,2020-03-05,20:05,Unión,Sportivo Dock Sud,1,1,5,6,,Nuevo Monumental,Rafaela,,RSSSF,rsssf:arg2020:1217 espn:569009,,
@@ -680,7 +680,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0042,2019/20,Dezesseis-avos de final,,,2021-04-21,14:00,Huracán Las Heras,Estudiantes de Río Cuarto,1,4,,,,Eva Perón,Junin,,RSSSF,rsssf:arg2020:1285 espn:600441,,
 2019-20-0043,2019/20,Dezesseis-avos de final,,,2021-04-28,15:10,Deportivo Madryn,Banfield,0,1,,,,Alfredo Beranger,"Temperley, Pcia. de Buenos Aires",,RSSSF,rsssf:arg2020:1287 espn:601619,,
 2019-20-0044,2019/20,Dezesseis-avos de final,,,2021-05-12,14:10,Sportivo Estudiantes,Villa San Carlos,1,2,,,,Coloso del Ruca Quimey,Cutral Có,,RSSSF,rsssf:arg2020:1289 espn:602131,,
-2019-20-0045,2019/20,Dezesseis-avos de final,,,2021-05-13,14:10,Boca Unidos,Godoy Cruz,0,2,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2020:1291 espn:602130,,"El Gigante Julio César Villagra, Córdoba X"
+2019-20-0045,2019/20,Dezesseis-avos de final,,,2021-05-13,14:10,Boca Unidos,Godoy Cruz,0,2,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2020:1291 espn:602130,,
 2019-20-0046,2019/20,Dezesseis-avos de final,,,2021-05-17,17:10,Newell's Old Boys,Sarmiento,0,1,,,,Estadio Único de San Nicolás,Buenos Aires,,RSSSF,rsssf:arg2020:1293 espn:598609,,
 2019-20-0047,2019/20,Dezesseis-avos de final,,,2021-05-19,,Talleres de Remedios de Escalada,Temperley,0,4,,,,Coloso del Ruca Quimey,Cutral Co,,RSSSF,rsssf:arg2020:1295,,
 2019-20-0048,2019/20,Dezesseis-avos de final,,,2021-08-04,16:00,Tigre,Independiente,2,1,,,,Estadio Único de San Nicolás,Buenos Aires,,RSSSF,rsssf:arg2020:1297 espn:598995,,
@@ -708,24 +708,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0007,2022,Trinta-e-dois-avos de final,,,2022-03-02,,Boca Juniors,Central Córdoba de Rosario,4,1,,,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2022:1123,,
 2022-0008,2022,Trinta-e-dois-avos de final,,,2022-03-09,17:10,Argentinos Juniors,Olimpo,2,0,,,,Ciudad de Lanús,Buenos Aires,,RSSSF,rsssf:arg2022:1125 espn:625803,,
 2022-0009,2022,Trinta-e-dois-avos de final,,,2022-03-09,21:10,River Plate,Deportivo Laferrere,5,0,,,,Padre Ernesto Martearena,Salta,,RSSSF,rsssf:arg2022:1126 espn:625790,,
-2022-0010,2022,Trinta-e-dois-avos de final,,,2022-03-15,,Arsenal de Sarandí,Chaco For Ever,0,0,4,5,,,,,RSSSF,rsssf:arg2022:1128,,"15 de Abril, Santa Fe, S"
+2022-0010,2022,Trinta-e-dois-avos de final,,,2022-03-15,,Arsenal de Sarandí,Chaco For Ever,0,0,4,5,,15 de Abril,Santa Fe,,RSSSF,rsssf:arg2022:1128,,
 2022-0011,2022,Trinta-e-dois-avos de final,,,2022-03-16,20:00,Talleres,Güemes,4,0,,,,Padre Ernesto Martearena,Salta,,RSSSF,rsssf:arg2022:1130 espn:625798,,
 2022-0012,2022,Trinta-e-dois-avos de final,,,2022-03-23,19:10,Unión,Sportivo AC de Las Parejas,1,1,4,3,,Marcelo Bielsa,Rosario,,RSSSF,rsssf:arg2022:1132 espn:625809,,
-2022-0013,2022,Trinta-e-dois-avos de final,,,2022-03-25,15:10,Estudiantes,Puerto Nuevo,2,1,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2022:1134 espn:625804,,"El Gigante Julio César Villagra, Córdoba X"
+2022-0013,2022,Trinta-e-dois-avos de final,,,2022-03-25,15:10,Estudiantes,Puerto Nuevo,2,1,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2022:1134 espn:625804,,
 2022-0014,2022,Trinta-e-dois-avos de final,,,2022-03-26,20:00,Independiente,Central Norte,1,1,4,3,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2022:1136 espn:625785,,
 2022-0015,2022,Trinta-e-dois-avos de final,,,2022-03-27,21:10,Racing Club,Gimnasia y Tiro,3,1,,,,Estadio Único Madre de Ciudades,Santiago del Estero,,RSSSF,rsssf:arg2022:1138 espn:625797,,
-2022-0016,2022,Trinta-e-dois-avos de final,,,2022-03-30,20:10,Defensa y Justicia,Sacachispas (Argentina),4,1,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2022:1140 espn:625806,,"El Gigante Julio César Villagra, Córdoba X"
+2022-0016,2022,Trinta-e-dois-avos de final,,,2022-03-30,20:10,Defensa y Justicia,Sacachispas (Argentina),4,1,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2022:1140 espn:625806,,
 2022-0017,2022,Trinta-e-dois-avos de final,,,2022-04-05,19:30,Central Córdoba de Santiago del Estero,Gimnasia de Jujuy,0,0,3,4,,Carlos Augusto Mercado Luna (Estadio de Vargas),La Rioja,,RSSSF,rsssf:arg2022:1142 espn:625795,,
 2022-0018,2022,Trinta-e-dois-avos de final,,,2022-04-13,,San Lorenzo,Racing Club,1,1,2,4,,Provincial Juan Gilberto Funes,La Punta,,RSSSF,rsssf:arg2022:1144,,
 2022-0019,2022,Trinta-e-dois-avos de final,,,2022-04-20,15:35,Ferro Carril Oeste,Justo José de Urquiza,4,0,,,,Coloso del Ruca Quimey,Cutral Có,,RSSSF,rsssf:arg2022:1146 espn:625800,,
 2022-0020,2022,Trinta-e-dois-avos de final,,,2022-04-27,20:35,Atlético Tucumán,Brown de Adrogué,2,0,,,,Padre Ernesto Martearena,Salta,,RSSSF,rsssf:arg2022:1148 espn:625782,,
 2022-0021,2022,Trinta-e-dois-avos de final,,,2022-04-27,18:00,Quilmes,San Martín de Tucumán,2,0,,,,Carlos Augusto Mercado Luna (Estadio de Vargas),La Rioja,,RSSSF,rsssf:arg2022:1149 espn:625807,,
-2022-0022,2022,Trinta-e-dois-avos de final,,,2022-05-03,15:35,Aldosivi,Colegiales,1,1,3,2,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2022:1151 espn:625788,,"El Gigante Julio César Villagra, Córdoba X"
+2022-0022,2022,Trinta-e-dois-avos de final,,,2022-05-03,15:35,Aldosivi,Colegiales,1,1,3,2,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2022:1151 espn:625788,,
 2022-0023,2022,Trinta-e-dois-avos de final,,,2022-05-04,19:00,Newell's Old Boys,Ituzaingó,3,1,,,,Presbítero Bartolomé Grella,Parana,,RSSSF,rsssf:arg2022:1153 espn:625799,,
-2022-0024,2022,Trinta-e-dois-avos de final,,,2022-05-04,16:45,Sarmiento,Flandria,0,2,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2022:1154 espn:625794,,"El Gigante Julio César Villagra, Córdoba X"
+2022-0024,2022,Trinta-e-dois-avos de final,,,2022-05-04,16:45,Sarmiento,Flandria,0,2,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2022:1154 espn:625794,,
 2022-0025,2022,Trinta-e-dois-avos de final,,,2022-05-12,17:10,Barracas Central,Sportivo Acassuso,4,1,,,,Ciudad de Caseros,Caseros,,RSSSF,rsssf:arg2022:1156 espn:625780,,
 2022-0026,2022,Trinta-e-dois-avos de final,,,2022-05-12,20:10,Patronato,Deportivo Morón,2,0,,,,Brigadier Gral. Estanislao López,"Rosario, Santa Fe",,RSSSF,rsssf:arg2022:1157 espn:625792,,
-2022-0027,2022,Trinta-e-dois-avos de final,,,2022-05-13,18:35,Rosario Central,Sol de Mayo de Viedma,1,1,5,3,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2022:1159 espn:625808,,"15 de Abril, Santa Fe, S"
+2022-0027,2022,Trinta-e-dois-avos de final,,,2022-05-13,18:35,Rosario Central,Sol de Mayo de Viedma,1,1,5,3,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2022:1159 espn:625808,,
 2022-0028,2022,Trinta-e-dois-avos de final,,,2022-05-13,20:35,Godoy Cruz,Tristán Suárez,2,0,,,,Juan Gilberto Funes,San Luis,,RSSSF,rsssf:arg2022:1160 espn:625811,,
 2022-0029,2022,Trinta-e-dois-avos de final,,,2022-05-24,15:35,Huracán,Deportivo Madryn,0,0,3,4,,Marcelo Bielsa,Rosario,,RSSSF,rsssf:arg2022:1162 espn:625791,,
 2022-0030,2022,Trinta-e-dois-avos de final,,,2022-05-25,15:05,Platense,Belgrano,1,1,1,4,,Carlos Augusto Mercado Luna (Estadio de Vargas),La Rioja,,RSSSF,rsssf:arg2022:1164 espn:625783,,
@@ -733,20 +733,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0032,2022,Trinta-e-dois-avos de final,,,2022-06-01,,Tigre,Los Andes,1,0,,,wo,Nuevo Francisco Urbano,Morón,,RSSSF,rsssf:arg2022:1167,,"W.O.: jogo não disputado, resultado dado fora de campo"
 2022-0033,2022,Dezesseis-avos de final,,,2022-06-08,22:10,Vélez Sarsfield,Independiente Rivadavia,1,0,,,,Juan Gilberto Funes,San Luis,,RSSSF,rsssf:arg2022:1170 espn:636624,,
 2022-0034,2022,Dezesseis-avos de final,,,2022-06-08,16:00,Ferro Carril Oeste,Boca Juniors,0,1,,,,Carlos Augusto Mercado Luna (Estadio de Vargas),La Rioja,,RSSSF,rsssf:arg2022:1171 espn:636622,,
-2022-0035,2022,Dezesseis-avos de final,,,2022-06-08,20:00,Racing Club,Agropecuario,1,2,,,,23 de Agosto,San Salvador de Jujuy,,RSSSF,rsssf:arg2022:1172 espn:636623,,"23 de Agosto, San Salvador de Jujuy, Y"
+2022-0035,2022,Dezesseis-avos de final,,,2022-06-08,20:00,Racing Club,Agropecuario,1,2,,,,23 de Agosto,San Salvador de Jujuy,,RSSSF,rsssf:arg2022:1172 espn:636623,,
 2022-0036,2022,Dezesseis-avos de final,,,2022-06-15,,Gimnasia de Jujuy,Racing Club,1,0,,,,Carlos Augusto Mercado Luna - Vargas,La Rioja,,RSSSF,rsssf:arg2022:1174,,
 2022-0037,2022,Dezesseis-avos de final,,,2022-06-22,21:10,Chaco For Ever,Talleres,0,0,3,4,,Padre Ernesto Martearena,Salta,,RSSSF,rsssf:arg2022:1176 espn:638435,,
 2022-0038,2022,Dezesseis-avos de final,,,2022-06-22,18:00,Patronato,Colón,1,1,3,2,,Marcelo Bielsa,Rosario,,RSSSF,rsssf:arg2022:1177 espn:638434,,
-2022-0039,2022,Dezesseis-avos de final,,,2022-06-23,20:05,Atlético Tucumán,Independiente,0,1,,,,23 de Agosto,San Salvador de Jujuy,,RSSSF,rsssf:arg2022:1179 espn:638436,,"23 de Agosto, San Salvador de Jujuy, Y"
+2022-0039,2022,Dezesseis-avos de final,,,2022-06-23,20:05,Atlético Tucumán,Independiente,0,1,,,,23 de Agosto,San Salvador de Jujuy,,RSSSF,rsssf:arg2022:1179 espn:638436,,
 2022-0040,2022,Dezesseis-avos de final,,,2022-06-29,18:05,Gimnasia La Plata,Flandria,2,0,,,,Nuevo Monumental,Rafaela,,RSSSF,rsssf:arg2022:1181 espn:641102,,
 2022-0041,2022,Dezesseis-avos de final,,,2022-07-06,17:00,Argentinos Juniors,Defensa y Justicia,0,1,,,,Juan Carmelo Zerillo (El Bosque),La Plata,,RSSSF,rsssf:arg2022:1183 espn:645356,,
 2022-0042,2022,Dezesseis-avos de final,,,2022-07-12,21:10,Banfield,Unión,2,1,,,,Estadio Único de San Nicolás,Buenos Aires,,RSSSF,rsssf:arg2022:1185 espn:645606,,
 2022-0043,2022,Dezesseis-avos de final,,,2022-07-13,21:30,Barracas Central,River Plate,0,3,,,,Estadio Único Madre de Ciudades,Santiago del Estero,,RSSSF,rsssf:arg2022:1187 espn:645608,,
-2022-0044,2022,Dezesseis-avos de final,,,2022-07-13,16:00,Belgrano,Estudiantes,1,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2022:1188 espn:645607,,"15 de Abril, Santa Fe, S"
-2022-0045,2022,Dezesseis-avos de final,,,2022-07-13,18:30,Lanús,Godoy Cruz,1,3,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2022:1189 espn:645609,,"El Gigante Julio César Villagra, Córdoba X"
+2022-0044,2022,Dezesseis-avos de final,,,2022-07-13,16:00,Belgrano,Estudiantes,1,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2022:1188 espn:645607,,
+2022-0045,2022,Dezesseis-avos de final,,,2022-07-13,18:30,Lanús,Godoy Cruz,1,3,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2022:1189 espn:645609,,
 2022-0046,2022,Dezesseis-avos de final,,,2022-07-27,17:10,Tigre,Deportivo Madryn,3,3,2,4,,Juan Carmelo Zerillo (El Bosque),La Plata,,RSSSF,rsssf:arg2022:1191 espn:650098,,
 2022-0047,2022,Dezesseis-avos de final,,,2022-08-03,21:10,Aldosivi,Newell's Old Boys,2,4,,,,Estadio Único de San Nicolás,Buenos Aires,,RSSSF,rsssf:arg2022:1193 espn:641101,,
-2022-0048,2022,Dezesseis-avos de final,,,2022-08-04,16:10,Rosario Central,Quilmes,1,1,2,4,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2022:1195 espn:641100,,"El Gigante Julio César Villagra, Córdoba X"
+2022-0048,2022,Dezesseis-avos de final,,,2022-08-04,16:10,Rosario Central,Quilmes,1,1,2,4,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2022:1195 espn:641100,,
 2022-0049,2022,Oitavas de final,,,2022-08-09,16:10,Gimnasia La Plata,Patronato,1,2,,,,Estadio Centenario de Chaco,Resistencia,,RSSSF,rsssf:arg2022:1198 espn:651258,,
 2022-0050,2022,Oitavas de final,,,2022-08-10,21:10,Agropecuario,Boca Juniors,0,1,,,,Padre Ernesto Martearena,Salta,,RSSSF,rsssf:arg2022:1200 espn:651259,,
 2022-0051,2022,Oitavas de final,,,2022-08-31,18:30,Banfield,Gimnasia de Jujuy,2,0,,,,Monumental Presidente Perón,Córdoba,,RSSSF,rsssf:arg2022:1202 espn:652241,,
@@ -754,7 +754,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0053,2022,Oitavas de final,,,2022-08-31,21:30,Defensa y Justicia,River Plate,0,4,,,,Estadio Centenario de Chaco,Resistencia,,RSSSF,rsssf:arg2022:1204 espn:652242,,
 2022-0054,2022,Oitavas de final,,,2022-09-07,21:10,Talleres,Newell's Old Boys,2,1,,,,Juan Gilberto Funes,San Luis,,RSSSF,rsssf:arg2022:1206 espn:652244,,
 2022-0055,2022,Oitavas de final,,,2022-09-07,16:10,Quilmes,Deportivo Madryn,1,1,4,1,,Juan Carmelo Zerillo (El Bosque),La Plata,,RSSSF,rsssf:arg2022:1207 espn:652243,,
-2022-0056,2022,Oitavas de final,,,2022-09-15,21:10,Vélez Sarsfield,Independiente,0,2,,,,23 de Agosto,San Salvador de Jujuy,,RSSSF,rsssf:arg2022:1209 espn:652245,,"23 de Agosto, San Salvador de Jujuy, Y"
+2022-0056,2022,Oitavas de final,,,2022-09-15,21:10,Vélez Sarsfield,Independiente,0,2,,,,23 de Agosto,San Salvador de Jujuy,,RSSSF,rsssf:arg2022:1209 espn:652245,,
 2022-0057,2022,Quartas de final,,,2022-09-27,16:00,Banfield,Godoy Cruz,1,1,3,1,,Juan Gilberto Funes,San Luis,,RSSSF,rsssf:arg2022:1212 espn:653854,,
 2022-0058,2022,Quartas de final,,,2022-09-28,22:00,Boca Juniors,Quilmes,3,2,,,,Malvinas Argentinas (Mendoza),Mendoza,,RSSSF,rsssf:arg2022:1214 espn:653857,,
 2022-0059,2022,Quartas de final,,,2022-09-28,16:00,Independiente,Talleres,0,0,2,4,,Estadio Centenario de Chaco,Resistencia,,RSSSF,rsssf:arg2022:1215 espn:653855,,
@@ -776,7 +776,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0012,2023,Trinta-e-dois-avos de final,,,2023-03-15,,San Lorenzo,Sarmiento de Resistencia,3,0,,,,Brigadier Gral. Estanislao López,"Rosario, Santa Fe",,RSSSF,rsssf:arg2023:1218 espn:659132,,
 2023-0013,2023,Trinta-e-dois-avos de final,,,2023-03-25,19:00,Boca Juniors,Olimpo,2,1,,,,Estadio Centenario de Chaco,Resistencia,,RSSSF,rsssf:arg2023:1220 espn:659115,,
 2023-0014,2023,Trinta-e-dois-avos de final,,,2023-03-26,18:00,Independiente,Ciudad de Bolívar,3,0,,,,Ciudad de La Plata,La Plata,,RSSSF,rsssf:arg2023:1222 espn:659109,,
-2023-0015,2023,Trinta-e-dois-avos de final,,,2023-04-19,16:10,San Martín de Tucumán,Deportivo Morón,2,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2023:1224 espn:659133,,"15 de Abril, Santa Fe, S"
+2023-0015,2023,Trinta-e-dois-avos de final,,,2023-04-19,16:10,San Martín de Tucumán,Deportivo Morón,2,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2023:1224 espn:659133,,
 2023-0016,2023,Trinta-e-dois-avos de final,,,2023-04-26,15:30,Belgrano,Independiente Rivadavia,2,0,,,,Carlos Augusto Mercado Luna (Estadio de Vargas),La Rioja,,RSSSF,rsssf:arg2023:1226 espn:659114,,
 2023-0017,2023,Trinta-e-dois-avos de final,,,2023-04-26,21:30,Colón,Colegiales,2,0,,,,Estadio Único de San Nicolás,Buenos Aires,,RSSSF,rsssf:arg2023:1227 espn:659117,,
 2023-0018,2023,Trinta-e-dois-avos de final,,,2023-05-02,17:10,Arsenal de Sarandí,Villa Mitre,1,1,6,7,,Eva Perón,Junin,,RSSSF,rsssf:arg2023:1229 espn:659110,,
@@ -790,15 +790,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0026,2023,Trinta-e-dois-avos de final,,,2023-05-24,16:00,Rosario Central,Central Norte,4,1,,,,Estadio Único de San Nicolás,Buenos Aires,,RSSSF,rsssf:arg2023:1244 espn:659131,,
 2023-0027,2023,Trinta-e-dois-avos de final,,,2023-06-06,14:00,Talleres,Chacarita Juniors,2,0,,,,Carlos Augusto Mercado Luna (Estadio de Vargas),La Rioja,,RSSSF,rsssf:arg2023:1246 espn:659135,,
 2023-0028,2023,Trinta-e-dois-avos de final,,,2023-06-07,19:40,Vélez Sarsfield,Deportivo Español,5,1,,,,Estadio Centenario Ciudad de Quilmes,"Quilmes, Buenos Aires",,RSSSF,rsssf:arg2023:1248 espn:659139,,
-2023-0029,2023,Trinta-e-dois-avos de final,,,2023-06-07,21:30,Instituto,Deportivo Riestra,2,1,,,,23 de Agosto,San Salvador de Jujuy,,RSSSF,rsssf:arg2023:1249 espn:659124,,"23 de Agosto, San Salvador de Jujuy, Y"
+2023-0029,2023,Trinta-e-dois-avos de final,,,2023-06-07,21:30,Instituto,Deportivo Riestra,2,1,,,,23 de Agosto,San Salvador de Jujuy,,RSSSF,rsssf:arg2023:1249 espn:659124,,
 2023-0030,2023,Trinta-e-dois-avos de final,,,2023-06-14,13:30,Aldosivi,San Martín de San Juan,0,1,,,,Ciudad de Caseros,Caseros,,RSSSF,rsssf:arg2023:1251 espn:659108,,
 2023-0031,2023,Trinta-e-dois-avos de final,,,2023-06-19,17:05,Banfield,Argentino de Merlo,3,0,,,,Diego Armando Maradona,Buenos Aires,,RSSSF,rsssf:arg2023:1253 espn:659112,,
-2023-0032,2023,Trinta-e-dois-avos de final,,,2023-06-27,17:10,Godoy Cruz,Defensores Unidos,3,1,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2023:1255 espn:659122,,"Julio César Villagra, Córdoba X"
+2023-0032,2023,Trinta-e-dois-avos de final,,,2023-06-27,17:10,Godoy Cruz,Defensores Unidos,3,1,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2023:1255 espn:659122,,
 2023-0033,2023,Dezesseis-avos de final,,,2023-07-19,18:00,Defensa y Justicia,Social y Recreativo Español,1,0,,,,Juan Carmelo Zerillo (El Bosque),La Plata,,RSSSF,rsssf:arg2023:1258 espn:671692,,
 2023-0034,2023,Dezesseis-avos de final,,,2023-07-19,,Racing Club,San Martín de Tucumán,2,1,,,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2023:1259 espn:671684,,
 2023-0035,2023,Dezesseis-avos de final,,,2023-07-20,19:00,Barracas Central,Boca Juniors,1,2,,,,Estadio Único Madre de Ciudades,Santiago del Estero,,RSSSF,rsssf:arg2023:1261 espn:671688,,
 2023-0036,2023,Dezesseis-avos de final,,,2023-07-20,22:00,River Plate,Talleres,0,1,,,,Malvinas Argentinas (Mendoza),Mendoza,,RSSSF,rsssf:arg2023:1262 espn:671687,,
-2023-0037,2023,Dezesseis-avos de final,,,2023-07-20,13:45,San Martín de San Juan,Vélez Sarsfield,2,2,5,4,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2023:1263 espn:671698,,"Julio César Villagra, Córdoba X"
+2023-0037,2023,Dezesseis-avos de final,,,2023-07-20,13:45,San Martín de San Juan,Vélez Sarsfield,2,2,5,4,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2023:1263 espn:671698,,
 2023-0038,2023,Dezesseis-avos de final,,,2023-07-20,16:00,Villa Mitre,Godoy Cruz,0,0,4,2,,Alfredo Beranger,"Temperley, Pcia. de Buenos Aires",,RSSSF,rsssf:arg2023:1264 espn:671699,,
 2023-0039,2023,Dezesseis-avos de final,,,2023-07-25,15:30,All Boys,Estudiantes,0,1,,,,Estadio Centenario Ciudad de Quilmes,"Quilmes, Buenos Aires",,RSSSF,rsssf:arg2023:1266 espn:671695,,
 2023-0040,2023,Dezesseis-avos de final,,,2023-07-25,18:00,Patronato,Argentinos Juniors,1,2,,,,Eva Perón,Junin,,RSSSF,rsssf:arg2023:1267 espn:671697,,
@@ -811,7 +811,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0047,2023,Dezesseis-avos de final,,,2023-08-15,17:00,Colón,Lanús,2,0,,,,Eva Perón,Junin,,RSSSF,rsssf:arg2023:1279 espn:671686,,
 2023-0048,2023,Dezesseis-avos de final,,,2023-08-15,21:30,Independiente,Central Córdoba de Santiago del Estero,0,0,7,6,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2023:1281 espn:671691,,
 2023-0049,2023,Oitavas de final,,,2023-08-23,14:00,Villa Mitre,Chaco For Ever,0,0,3,4,,Estadio Centenario Ciudad de Quilmes,"Quilmes, Buenos Aires",,RSSSF,rsssf:arg2023:1284 espn:685756,,
-2023-0050,2023,Oitavas de final,,,2023-08-30,16:15,Argentinos Juniors,San Martín de San Juan,0,1,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2023:1286 espn:685762,,"Julio César Villagra, Córdoba X"
+2023-0050,2023,Oitavas de final,,,2023-08-30,16:15,Argentinos Juniors,San Martín de San Juan,0,1,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2023:1286 espn:685762,,
 2023-0051,2023,Oitavas de final,,,2023-08-30,18:30,San Lorenzo,Belgrano,1,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2023:1287 espn:685759,,
 2023-0052,2023,Oitavas de final,,,2023-08-30,14:00,Talleres,Colón,2,2,3,1,,Malvinas Argentinas (Mendoza),Mendoza,,RSSSF,rsssf:arg2023:1288 espn:685757,,
 2023-0053,2023,Oitavas de final,,,2023-09-06,21:10,Estudiantes de Río Cuarto,Defensa y Justicia,0,0,5,6,,Brigadier Gral. Estanislao López,"Rosario, Santa Fe",,RSSSF,rsssf:arg2023:1290 espn:685761,,
@@ -819,7 +819,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0055,2023,Oitavas de final,,,2023-09-09,20:10,Racing Club,Huracán,3,5,,,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2023:1293 espn:685760,,
 2023-0056,2023,Oitavas de final,,,2023-09-10,17:30,Almagro,Boca Juniors,2,2,3,4,,Carlos Augusto Mercado Luna (Estadio de Vargas),La Rioja,,RSSSF,rsssf:arg2023:1295 espn:685763,,
 2023-0057,2023,Quartas de final,,,2023-10-10,17:00,San Lorenzo,San Martín de San Juan,1,0,,,,Juan Gilberto Funes,San Luis,,RSSSF,rsssf:arg2023:1298 espn:688150,,
-2023-0058,2023,Quartas de final,,,2023-10-11,21:10,Chaco For Ever,Defensa y Justicia,1,1,6,7,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2023:1300 espn:688152,,"15 de Abril, Santa Fe, S"
+2023-0058,2023,Quartas de final,,,2023-10-11,21:10,Chaco For Ever,Defensa y Justicia,1,1,6,7,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2023:1300 espn:688152,,
 2023-0059,2023,Quartas de final,,,2023-10-13,17:00,Huracán,Estudiantes,0,2,,,,Marcelo Bielsa,Rosario,,RSSSF,rsssf:arg2023:1302 espn:688151,,
 2023-0060,2023,Quartas de final,,,2023-10-15,21:10,Talleres,Boca Juniors,1,1,1,4,,Malvinas Argentinas (Mendoza),Mendoza,,RSSSF,rsssf:arg2023:1304 espn:688149,,
 2023-0061,2023,Semifinal,,,2023-11-22,21:10,Boca Juniors,Estudiantes,2,3,,,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2023:1307 espn:689365,,
@@ -835,10 +835,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0008,2024,Trinta-e-dois-avos de final,,,2024-02-27,17:10,Sarmiento,Temperley,1,1,3,4,,Ciudad de Caseros,Caseros,,RSSSF,rsssf:arg2024:1175 espn:693403,,
 2024-0009,2024,Trinta-e-dois-avos de final,,,2024-02-28,21:10,San Lorenzo,Independiente de Chivilcoy,1,0,,,,Estadio Centenario Ciudad de Quilmes,"Quilmes, Buenos Aires",,RSSSF,rsssf:arg2024:1177 espn:693404,,
 2024-0010,2024,Trinta-e-dois-avos de final,,,2024-03-14,17:30,Talleres,Agropecuario,3,0,,,,Estadio Centenario Ciudad de Quilmes,"Quilmes, Buenos Aires",,RSSSF,rsssf:arg2024:1179 espn:693402,,
-2024-0011,2024,Trinta-e-dois-avos de final,,,2024-03-14,19:45,Rosario Central,Douglas Haig,1,1,4,3,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2024:1180 espn:693405,,"15 de Abril, Santa Fe, S"
+2024-0011,2024,Trinta-e-dois-avos de final,,,2024-03-14,19:45,Rosario Central,Douglas Haig,1,1,4,3,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2024:1180 espn:693405,,
 2024-0012,2024,Trinta-e-dois-avos de final,,,2024-03-15,17:00,Lanús,El Porvenir,0,1,,,,Norberto Tomaghello,Buenos Aires,,RSSSF,rsssf:arg2024:1182 espn:693410,,
 2024-0013,2024,Trinta-e-dois-avos de final,,,2024-03-15,19:15,Argentinos Juniors,Gimnasia y Tiro,2,1,,,,Ciudad de Caseros,Caseros,,RSSSF,rsssf:arg2024:1183 espn:693399,,
-2024-0014,2024,Trinta-e-dois-avos de final,,,2024-03-20,21:10,Atlético Tucumán,Defensores de Belgrano,4,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2024:1185 espn:693426,,"15 de Abril, Santa Fe, S"
+2024-0014,2024,Trinta-e-dois-avos de final,,,2024-03-20,21:10,Atlético Tucumán,Defensores de Belgrano,4,0,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2024:1185 espn:693426,,
 2024-0015,2024,Trinta-e-dois-avos de final,,,2024-03-21,17:45,Defensa y Justicia,Atlético Rafaela,1,2,,,,Eva Perón,Junin,,RSSSF,rsssf:arg2024:1187 espn:693419,,
 2024-0016,2024,Trinta-e-dois-avos de final,,,2024-03-21,20:00,Racing Club,Social y Deportivo San Martín,3,0,,,,Juan Carmelo Zerillo (El Bosque),La Plata,,RSSSF,rsssf:arg2024:1188 espn:693407,,
 2024-0017,2024,Trinta-e-dois-avos de final,,,2024-03-22,15:00,Newell's Old Boys,Ferrocarril Midland,2,0,,,,Brigadier Gral. Estanislao López,"Rosario, Santa Fe",,RSSSF,rsssf:arg2024:1190 espn:693409,,
@@ -863,7 +863,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0036,2024,Dezesseis-avos de final,,,2024-05-16,17:10,Deportivo Riestra,Newell's Old Boys,0,1,,,,Presbítero Bartolomé Grella,Parana,,RSSSF,rsssf:arg2024:1224 espn:702060,,
 2024-0037,2024,Dezesseis-avos de final,,,2024-05-21,21:10,Temperley,River Plate,1,1,5,4,,Malvinas Argentinas (Mendoza),Mendoza,,RSSSF,rsssf:arg2024:1226 espn:702058,,
 2024-0038,2024,Dezesseis-avos de final,,,2024-05-22,21:10,Atlético Tucumán,Gimnasia La Plata,1,2,,,,Brigadier Gral. Estanislao López,"Rosario, Santa Fe",,RSSSF,rsssf:arg2024:1228 espn:702061,,
-2024-0039,2024,Dezesseis-avos de final,,,2024-05-29,15:30,El Porvenir,Godoy Cruz,0,4,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2024:1230 espn:702059,,"Julio César Villagra, Córdoba X"
+2024-0039,2024,Dezesseis-avos de final,,,2024-05-29,15:30,El Porvenir,Godoy Cruz,0,4,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2024:1230 espn:702059,,
 2024-0040,2024,Dezesseis-avos de final,,,2024-05-30,15:30,Independiente Rivadavia,Banfield,1,2,,,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2024:1232 espn:702063,,
 2024-0041,2024,Dezesseis-avos de final,,,2024-06-05,19:00,Argentinos Juniors,Atlético Rafaela,1,0,,,,Estadio Único de San Nicolás,Buenos Aires,,RSSSF,rsssf:arg2024:1234 espn:702062,,
 2024-0042,2024,Dezesseis-avos de final,,,2024-06-05,21:15,Arsenal de Sarandí,Vélez Sarsfield,1,2,,,,Estadio Centenario Ciudad de Quilmes,"Quilmes, Buenos Aires",,RSSSF,rsssf:arg2024:1235 espn:702607,,
@@ -872,7 +872,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0045,2024,Dezesseis-avos de final,,,2024-06-08,17:20,Platense,Huracán,0,0,4,5,,Estadio Centenario Ciudad de Quilmes,"Quilmes, Buenos Aires",,RSSSF,rsssf:arg2024:1241 espn:702067,,
 2024-0046,2024,Dezesseis-avos de final,,,2024-06-19,21:10,Boca Juniors,Almirante Brown,2,1,,,,Malvinas Argentinas (Mendoza),Mendoza,,RSSSF,rsssf:arg2024:1243 espn:702619,,
 2024-0047,2024,Dezesseis-avos de final,,,2024-07-08,16:00,Rosario Central,Barracas Central,0,1,,,,Ciudad de Vicente López,Buenos Aires,,RSSSF,rsssf:arg2024:1245 espn:702064,,
-2024-0048,2024,Dezesseis-avos de final,,,2024-07-17,18:00,Estudiantes,Central Córdoba de Santiago del Estero,1,2,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2024:1247 espn:702065,,"Julio César Villagra, Córdoba X"
+2024-0048,2024,Dezesseis-avos de final,,,2024-07-17,18:00,Estudiantes,Central Córdoba de Santiago del Estero,1,2,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2024:1247 espn:702065,,
 2024-0049,2024,Oitavas de final,,,2024-07-31,21:10,Mitre de Santiago del Estero,Temperley,0,0,2,3,,Estadio Único de San Nicolás,Buenos Aires,,RSSSF,rsssf:arg2024:1250 espn:702841,,
 2024-0050,2024,Oitavas de final,,,2024-08-06,21:10,San Lorenzo,Vélez Sarsfield,1,3,,,,Estadio Libertadores de América,Avellaneda,,RSSSF,rsssf:arg2024:1252 espn:704277,,
 2024-0051,2024,Oitavas de final,,,2024-08-14,19:00,Argentinos Juniors,Huracán,1,1,4,5,,Estadio Libertadores de América,Avellaneda,,RSSSF,rsssf:arg2024:1254 espn:704276,,
@@ -887,17 +887,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0060,2024,Quartas de final,,,2024-10-23,21:10,Boca Juniors,Gimnasia La Plata,1,1,2,1,,Marcelo Bielsa,Rosario,,RSSSF,rsssf:arg2024:1272 espn:720317,,
 2024-0061,2024,Semifinal,,,2024-10-24,19:00,Huracán,Central Córdoba de Santiago del Estero,1,2,,,,Estadio Único de San Nicolás,Buenos Aires,,RSSSF,rsssf:arg2024:1275 espn:722440,,
 2024-0062,2024,Semifinal,,,2024-11-27,21:10,Boca Juniors,Vélez Sarsfield,3,4,,,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2024:1277 espn:722676,,
-2024-0063,2024,Final,,,2024-12-11,21:10,Vélez Sarsfield,Central Córdoba de Santiago del Estero,0,1,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2024:1280 espn:723739,,"15 de Abril, Santa Fe, S"
+2024-0063,2024,Final,,,2024-12-11,21:10,Vélez Sarsfield,Central Córdoba de Santiago del Estero,0,1,,,,15 de Abril,"Rosario, Santa Fe",,RSSSF,rsssf:arg2024:1280 espn:723739,,
 2025-0001,2025,Trinta-e-dois-avos de final,,,2025-01-22,21:10,Boca Juniors,Argentino de Monte Maíz,5,0,,,,Brigadier Gral. Estanislao López,"Rosario, Santa Fe",,RSSSF,rsssf:arg2025:1113 espn:728201,,
 2025-0002,2025,Trinta-e-dois-avos de final,,,2025-02-05,19:15,Lanús,General Lamadrid,4,0,,,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2025:1115 espn:728213,,
 2025-0003,2025,Trinta-e-dois-avos de final,,,2025-02-05,21:30,Gimnasia La Plata,Deportivo Español,1,0,,,,Estadio Centenario Ciudad de Quilmes,"Quilmes, Buenos Aires",,RSSSF,rsssf:arg2025:1116 espn:728206,,
 2025-0004,2025,Trinta-e-dois-avos de final,,,2025-02-12,19:15,Gimnasia de Mendoza,Nueva Chicago,2,0,,,,Estadio Único de San Nicolás,Buenos Aires,,RSSSF,rsssf:arg2025:1118 espn:728207,,
 2025-0005,2025,Trinta-e-dois-avos de final,,,2025-02-12,17:00,San Martín de Tucumán,Colón,0,0,3,1,,Nuevo Monumental,Rafaela,,RSSSF,rsssf:arg2025:1119 espn:728220,,
 2025-0006,2025,Trinta-e-dois-avos de final,,,2025-02-19,,Defensa y Justicia,Racing Club,3,1,,,,Estadio San Nicolás,San Nicolás de los Arroyos,,RSSSF,rsssf:arg2025:1121,,
-2025-0007,2025,Trinta-e-dois-avos de final,,,2025-02-25,,Estudiantes,Sarmiento de La Banda,2,1,,,,,,,RSSSF,rsssf:arg2025:1123,,"15 de Abril, Santa Fe, S"
+2025-0007,2025,Trinta-e-dois-avos de final,,,2025-02-25,,Estudiantes,Sarmiento de La Banda,2,1,,,,15 de Abril,Santa Fe,,RSSSF,rsssf:arg2025:1123,,
 2025-0008,2025,Trinta-e-dois-avos de final,,,2025-02-26,21:30,Independiente,Sportivo Belgrano de San Francisco,2,0,,,,Estadio Único de San Nicolás,Buenos Aires,,RSSSF,rsssf:arg2025:1125 espn:728210,,
 2025-0009,2025,Trinta-e-dois-avos de final,,,2025-02-26,19:15,Vélez Sarsfield,Ferrocarril Midland,1,0,,,,Ciudad de Vicente López,Buenos Aires,,RSSSF,rsssf:arg2025:1126 espn:728196,,
-2025-0010,2025,Trinta-e-dois-avos de final,,,2025-02-27,19:10,Godoy Cruz,Excursionistas,0,1,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2025:1128 espn:728208,,"Julio César Villagra, Córdoba X"
+2025-0010,2025,Trinta-e-dois-avos de final,,,2025-02-27,19:10,Godoy Cruz,Excursionistas,0,1,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2025:1128 espn:728208,,
 2025-0011,2025,Trinta-e-dois-avos de final,,,2025-03-05,19:15,Unión,Colegiales,3,1,,,,Estadio Único de San Nicolás,Buenos Aires,,RSSSF,rsssf:arg2025:1130 espn:728224,,
 2025-0012,2025,Trinta-e-dois-avos de final,,,2025-03-05,17:10,Deportivo Riestra,San Telmo,2,2,3,1,,Ciudad de Caseros,Caseros,,RSSSF,rsssf:arg2025:1131 espn:728204,,
 2025-0013,2025,Trinta-e-dois-avos de final,,,2025-03-12,21:10,Huracán,General San Martín de Formosa,2,1,,,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2025:1133 espn:728209,,
@@ -905,11 +905,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0015,2025,Trinta-e-dois-avos de final,,,2025-03-19,15:45,Aldosivi,Gimnasia y Tiro,1,1,6,5,,Julio Humberto Grondona,Buenos Aires,,RSSSF,rsssf:arg2025:1136 espn:728225,,
 2025-0016,2025,Trinta-e-dois-avos de final,,,2025-03-19,21:15,River Plate,Ciudad de Bolívar,2,0,,,,Estadio Único Madre de Ciudades,Santiago del Estero,,RSSSF,rsssf:arg2025:1137 espn:728216,,
 2025-0017,2025,Trinta-e-dois-avos de final,,,2025-03-19,18:00,Talleres,Deportivo Armenio,3,3,4,5,,Brigadier Gral. Estanislao López,"Rosario, Santa Fe",,RSSSF,rsssf:arg2025:1138 espn:728222,,
-2025-0018,2025,Trinta-e-dois-avos de final,,,2025-03-22,21:30,Central Córdoba de Santiago del Estero,Quilmes,0,1,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2025:1140 espn:728202,,"Julio César Villagra, Córdoba X"
+2025-0018,2025,Trinta-e-dois-avos de final,,,2025-03-22,21:30,Central Córdoba de Santiago del Estero,Quilmes,0,1,,,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2025:1140 espn:728202,,
 2025-0019,2025,Trinta-e-dois-avos de final,,,2025-03-22,19:30,Tigre,Berazategui,3,0,,,,Nuevo Francisco Urbano,Morón,,RSSSF,rsssf:arg2025:1141 espn:728223,,
 2025-0020,2025,Trinta-e-dois-avos de final,,,2025-03-23,19:15,San Lorenzo,Sportivo AC de Las Parejas,0,0,6,5,,Estadio Único de San Nicolás,Buenos Aires,,RSSSF,rsssf:arg2025:1143 espn:728218,,
 2025-0021,2025,Trinta-e-dois-avos de final,,,2025-03-23,17:00,Racing Club,Ramón Santamarina,2,0,,,,Ciudad de Lanús,Buenos Aires,,RSSSF,rsssf:arg2025:1144 espn:728215,,
-2025-0022,2025,Trinta-e-dois-avos de final,,,2025-03-26,17:00,San Martín de San Juan,Gimnasia de Jujuy,0,0,3,0,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2025:1146 espn:728219,,"Julio César Villagra, Córdoba X"
+2025-0022,2025,Trinta-e-dois-avos de final,,,2025-03-26,17:00,San Martín de San Juan,Gimnasia de Jujuy,0,0,3,0,,El Gigante de Alberdi,Córdoba,,RSSSF,rsssf:arg2025:1146 espn:728219,,
 2025-0023,2025,Trinta-e-dois-avos de final,,,2025-04-01,19:00,Banfield,Villa Mitre,1,0,,,,Norberto Tomaghello,Buenos Aires,,RSSSF,rsssf:arg2025:1148 espn:728198,,
 2025-0024,2025,Trinta-e-dois-avos de final,,,2025-04-02,16:00,Atlético Tucumán,All Boys,2,1,,,,Nuevo Monumental,Rafaela,,RSSSF,rsssf:arg2025:1150 espn:728197,,
 2025-0025,2025,Trinta-e-dois-avos de final,,,2025-04-03,21:10,Newell's Old Boys,Kimberley,0,0,5,4,,Ciudad de Vicente López,Buenos Aires,,RSSSF,rsssf:arg2025:1152 espn:728194,,

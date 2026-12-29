@@ -19,7 +19,6 @@ Uso: python coleta/arg-copa-superliga/importar.py
 """
 from __future__ import annotations
 
-import re
 import sys
 from pathlib import Path
 
@@ -83,31 +82,12 @@ NOTA_ESCOPO = ("**Escopo (D-195 B, decisão do Guilherme de 23/12/2026; muda o e
 COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linhas=linhas, clube=clube, clubes=CLUBES,
             autores=autores, campeoes_wiki=CAMPEOES_WIKI, fonte_pagina="https://www.rsssf.org/tablesa/{pagina}.html",
             # "[Apr 12, Fri]": o dia da semana fica (o leitor comum acerta o ano por ele), como na arg-copa-liga
-            trocas=[(r"^\[(\w{3} \d{1,2}),? ((?:Mo|Tu|We|Th|Fr|Sa|Su)\w*)\]\s*$", r"[\1, \2]"),
-                    # "El Gigante Julio César Villagra, Córdoba X" (sem a vírgula antes da letra da província): o estádio e a
-                    # cidade ficavam na observação (resto do ARGCL-005)
-                    (r"(Villagra, Córdoba) X\s*$", r"\1, X")])
-
-
-def local_15_de_abril(copa_rsssf_mod) -> None:
-    """Resto do ARGCL-005 (25/12/2026), o mesmo contorno da arg-copa-liga: "15 de Abril, Santa Fe, S" (o estádio do Unión)
-    ficava na observação porque o _local comum (copa_rsssf.py) não aceita número no nome do estádio; só essa nota exata
-    vira estádio e cidade."""
-    comum = copa_rsssf_mod._local
-    if getattr(comum, "abril", False):
-        return
-
-    def _local(nota: str):
-        if m := re.fullmatch(r"\s*\(?(15 de Abril), (Santa Fe), S\)?\s*", nota or ""):
-            return "", m.group(1), m.group(2), False, False
-        return comum(nota)
-    _local.abril = True
-    copa_rsssf_mod._local = _local
+            # ("El Gigante Julio César Villagra, Córdoba X" e "15 de Abril, Santa Fe, S": o local comum do copa_rsssf.py lê os
+            # dois desde 25/12/2026; resto do ARGCL-005)
+            trocas=[(r"^\[(\w{3} \d{1,2}),? ((?:Mo|Tu|We|Th|Fr|Sa|Su)\w*)\]\s*$", r"[\1, \2]")])
 
 
 if __name__ == "__main__":
-    import copa_rsssf
-    local_15_de_abril(copa_rsssf)
     sys.stdout.reconfigure(encoding="utf-8")
     importar(COPA, RELATORIO)
     RELATORIO.write_text(RELATORIO.read_text(encoding="utf-8") + "\n" + NOTA_ESCOPO + "\n", encoding="utf-8")

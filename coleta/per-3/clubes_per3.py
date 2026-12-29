@@ -66,7 +66,13 @@ _T = 2100
 #   da per-1 (2019) e da per-2 (2020 em diante): fundado em 2015 como Molinos El Pirata, renomeado (Wikipédia en "Pirata
 #   FC"; PER3-001; D-29 a 3, o nome atual); o "Sport Pizarro" de 2007 (vice de Tumbes; caiu nas oitavas diante do Sport
 #   Vallejo, 2-2 e 0-1) é o Sporting Pizarro (Tumbes), que joga o grupo A da mesma página com esse nome (RSSSF copaperu07;
-#   Wikipédia es "Club Sporting Pizarro"; PER3-007, PERTI-004).
+#   Wikipédia es "Club Sporting Pizarro"; PER3-007, PERTI-004);
+# - "Sporting Cristal Tumbes" (2014) e "Deportivo Cristal (Tumbes)" (2015) são um clube só, o Cristal Tumbes (Club Social
+#   Cultural Deportivo Cristal Tumbes, fundado em 1980/81 no bairro El Milagro): a Wikipédia en "Cristal Tumbes" põe o
+#   clube na Etapa Nacional de 2014 (eliminado pelo La Bocana) e de 2015 (eliminado pela Academia Cantolao), e a La
+#   República (11/12/2024, "¿Qué pasó con Cristal Tumbes?") conta a campanha de 2015 com os mesmos jogos da RSSSF
+#   (Hualgayoc, Sport Áncash e Cantolao, 3-2 no agregado); a Wikipédia es "Copa Perú 2015" o chama de "Cristal Tumbes"
+#   (PER3-008, parte 3b do parecer de 23/12/2026).
 CLUBES_3: dict[str, tuple[str, str]] = {
     "AD Comerciantes (Loreto)": ("", "Loreto"), "Amigos Siempre Amigos": ("Chancay", "Lima"),
     "Académicos Alfred Nobel": SEM, "AD Huamantanga": ("Apata", "Junín"), "AD Tahuishco": ("Moyobamba", "San Martín"),
@@ -94,7 +100,7 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     "Deportivo Independiente Miraflores": ("Lima", "Lima"),
     "Deportivo Las Américas": ("Ica", "Ica"), "Deportivo Las Palmas": ("Chota", "Cajamarca"),
     "Racing Club de Huamachuco": ("Huamachuco", "La Libertad"), "Racing Club de Ambo": ("Ambo", "Huánuco"),
-    "Deportivo Cristal (Tumbes)": ("Tumbes", "Tumbes"),
+    "Cristal Tumbes": ("Tumbes", "Tumbes"),
     "Deportivo Delusa": ("Casma", "Áncash"), "Deportivo Educación (Abancay)": ("Abancay", "Apurímac"),
     "Deportivo El Inca": ("Chao", "La Libertad"), "Deportivo Enersur": ("Ilo", "Moquegua"),
     "Deportivo Ferrocarril (Zarumilla)": ("Zarumilla", "Tumbes"), "Deportivo Huracán (Peru)": SEM,
@@ -147,7 +153,7 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     "Unión Santo Domingo": ("Chachapoyas", "Amazonas"),
     "Unión Soratira": SEM, "Universidad Andina": SEM, "Universidad Nacional de Ucayali": ("Pucallpa", "Ucayali"),
     "Valle Sagrado FC": ("Pisac", "Cusco"), "Viargoca FC": SEM, "Virgen de la Natividad": ("Tacna", "Tacna"),
-    "VRAEM FC": SEM, "Sport Boys de Tocache": ("Tocache", "San Martín"), "Sporting Cristal de Tumbes": ("Tumbes", "Tumbes"),
+    "VRAEM FC": SEM, "Sport Boys de Tocache": ("Tocache", "San Martín"),
     "Universitario de Trujillo": ("Trujillo", "La Libertad"), "Universitario UNAP": ("Puno", "Puno"),
     "Miguel Grau (Abancay)": ("Abancay", "Apurímac"), "Diablos Rojos de Huancavelica": ("Huancavelica", "Huancavelica"),
     "Deportivo Municipal Kimbiri": ("Kimbiri", "Cusco"), "Deportivo Municipal Yanahuanca": ("Yanahuanca", "Pasco"),
@@ -193,7 +199,7 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"dep las americas", "Deportivo Las Américas", 0, _T), (r"(dep )?las palmas( chota)?", "Deportivo Las Palmas", 0, _T),
     (r"(dep )?racing club( huamachuco)?", "Racing Club de Huamachuco", 0, _T),
     (r"racing club ambo", "Racing Club de Ambo", 0, _T),
-    (r"deportivo cristal", "Deportivo Cristal (Tumbes)", 0, _T), (r"deportivo delusa", "Deportivo Delusa", 0, _T),
+    (r"deportivo cristal( tumbes)?", "Cristal Tumbes", 0, _T), (r"deportivo delusa", "Deportivo Delusa", 0, _T),
     (r"deportivo eduacion abancay|deportivo educacion( abancay)?", "Deportivo Educación (Abancay)", 0, _T),
     (r"deportivo el inca", "Deportivo El Inca", 0, _T), (r"deportivo enersur", "Deportivo Enersur", 0, _T),
     (r"deportivo ferrocarril", "Deportivo Ferrocarril (Zarumilla)", 0, _T),
@@ -266,7 +272,7 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"universidad nacional de ucayali", "Universidad Nacional de Ucayali", 0, _T),
     (r"valle sagrado fc", "Valle Sagrado FC", 0, _T), (r"viargoca fc", "Viargoca FC", 0, _T),
     (r"virgen de la natividad", "Virgen de la Natividad", 0, _T), (r"vraem fc", "VRAEM FC", 0, _T),
-    (r"sport boys tocache", "Sport Boys de Tocache", 0, _T), (r"sporting cristal tumbes", "Sporting Cristal de Tumbes", 0, _T),
+    (r"sport boys tocache", "Sport Boys de Tocache", 0, _T), (r"(sporting )?cristal tumbes", "Cristal Tumbes", 0, _T),
     (r"universitario de tru(j)?illo", "Universitario de Trujillo", 0, _T),
     (r"universitario unap", "Universitario UNAP", 0, _T),
     (r"miguel grau( de deportes)?", "Miguel Grau (Abancay)", 0, _T),

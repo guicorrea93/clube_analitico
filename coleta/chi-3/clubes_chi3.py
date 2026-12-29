@@ -58,7 +58,7 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     "Cóndor de San Antonio": ("San Antonio", VA), "Provincial Valdivia": ("Valdivia", "Los Ríos"),
     "Universitario de Temuco": ("Temuco", "Araucanía"), "Chiprodal": ("Graneros", OH),
     "Deportivo Flecha de La Ligua": ("La Ligua", VA), "Mulchén Unido": ("Mulchén", BB), "Cultural Orocoipo": ("", ""),
-    "Deportes Los Andes": ("Los Andes", VA), "Unión Municipal La Florida": ("La Florida", RM),
+    "Unión Municipal La Florida": ("La Florida", RM),
     "Universidad San Sebastián": ("Concepción", BB), "Valle del Elqui": ("Vicuña", "Coquimbo"),
     "Deportes Las Ánimas": ("Valdivia", "Los Ríos"), "Deportes La Ligua": ("La Ligua", VA), "Deportes Lota": ("Lota", BB),
     "Deportes San Bernardo": ("San Bernardo", RM), "Estrella de Chile": ("", ""), "Hosanna de La Pintana": ("La Pintana", RM),
@@ -78,7 +78,20 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     # CHI3-014 (25/12/2026): o U.D. Ferroviarios de Victoria (Araucanía), do grupo Sul de 2000 e 2001 (RSSSF chile00:1350,
     # "U.D. Ferroviarios - Victoria"; chile01: "Ferroviarios (V)"), à parte do Ferroviarios de Santiago (grupo Norte de 2000)
     "Ferroviarios de Victoria": ("Victoria", "Araucanía"),
+    # CHI3-006 (parte 3b, 25/12/2026): o "Arturo Prat" da Tercera de 1995 a 1998 é o C.D. Arturo Prat de Hualañé (Maule),
+    # que subiu da Cuarta em 1994 (RSSSF chile94:910, "PROMOTED TO 3 DIVISION: Luis Matte Larrain, Arturo Prat"; es_1995,
+    # "[[Club Deportivo Arturo Prat (Hualañé)|Arturo Prat]]"; es_1995 a es_1998, "Arturo Prat de Hualañe", [[Hualañé]]) e caiu
+    # em 1998 (ficha es_1998, "descendidos"); joga o grupo Colchagua/Centro-Sul, não o do extremo sul. Antes caía no Arturo
+    # Prat de Punta Arenas da chi-copa (Magallanes), outro clube
+    "Arturo Prat de Hualañé": ("Hualañé", MA),
+    # CHI3-005 (parte 3b): clubes das tabelas de 1997 e 1998 (só pontos na RSSSF, que a classificação lê desde a parte 3b);
+    # cidade pelas tabelas de participantes de es_1997 e es_1998 (nenhum no banco nem nos pacotes)
+    "Malloco Atlético": ("Malloco", RM), "Arsenal de Recoleta": ("Recoleta", RM), "Deportivo Polpaico": ("Polpaico", RM),
+    "Juventud 2000": ("Curicó", MA),
 }
+# D-Los Andes (Guilherme, 26/12/2026, opção A): o "Deportes Los Andes" da Tercera de 1993 a 1997 é o Trasandino de Los
+# Andes com o nome da época (es_1998, nota da tabela de participantes: "Deportes Los Andes cambió su nombre a Trasandino de
+# Los Andes"): um cadastro só, o Trasandino da chi-1; os nomes de cada época ficam no nomes_fonte do clubes.csv
 REGRAS_3: list[tuple[str, str, int, int]] = [
     # times da 1ª divisão escritos sem o "B" na Tercera (1999-2001: "Colo Colo Junior", "Stgo. Wanderers", "U. Católica",
     # "O'Higgins", no mesmo ano em que o time principal jogava a 1ª, conferido no pacote da chi-1): são os times B
@@ -109,7 +122,7 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"provincial valdivia", "Provincial Valdivia", 0, _T), (r"real valdivia", "Deportes Valdivia", 0, _T),
     (r"universitario de temuco", "Universitario de Temuco", 0, _T), (r"chiprodal", "Chiprodal", 0, _T),
     (r"deportivo flecha", "Deportivo Flecha de La Ligua", 1980, _T), (r"mulchen unido", "Mulchén Unido", 0, _T),
-    (r"cultural orocoipo", "Cultural Orocoipo", 0, _T), (r"(deportes )?los andes", "Deportes Los Andes", 0, _T),
+    (r"cultural orocoipo", "Cultural Orocoipo", 0, _T), (r"(deportes )?los andes", "Trasandino", 0, _T),
     (r"frutilinares", "Deportes Linares", 0, _T), (r"union municipal la florida", "Unión Municipal La Florida", 0, _T),
     (r"(universidad|union) san sebastian", "Universidad San Sebastián", 0, _T),
     (r"(vicuna|valle del) elqui", "Valle del Elqui", 0, _T), (r"(deportes )?las animas( valdivia)?", "Deportes Las Ánimas", 0, _T),
@@ -142,6 +155,18 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"(deportes|deportivo) arauco", "Deportes Arauco", 0, _T), (r"(deportes|deportivo) ormazabal", "Deportivo Ormazábal", 0, _T),
     (r"graneros? unido", "Graneros Unido", 0, _T), (r"municipal alto hospicio", "Municipal Alto Hospicio", 0, _T),
     (r"rayos? del pacifico", "Rayos del Pacífico", 0, _T), (r"(universidad|u) arturo prat", "Universidad Arturo Prat", 0, _T),
+    # CHI3-006 (parte 3b): 1990-2002, o de Hualañé; 2005-2008, o "Arturo Prat" da zona Norte da RSSSF (chile07:3154-3199,
+    # com Alto Hospicio, Tocopilla e San Marcos) é a Universidad Arturo Prat de Iquique, 2º do grupo Norte na mesma página
+    (r"arturo prat( de)?( hualane)?", "Arturo Prat de Hualañé", 1990, 2002), (r"arturo prat", "Universidad Arturo Prat", 2005, 2008),
+    # CHI3-005 (parte 3b): grafias curtas das tabelas de 1997 e 1998 da RSSSF (es_1997 e es_1998: "Unión Municipal de La
+    # Florida", "Universidad San Sebastián", "Deportes Lota" de Coronel, "Arsenal" de Recoleta, "Deportivo Polpaico")
+    (r"union municipal( de)?( la florida)?", "Unión Municipal La Florida", 1990, 2002),
+    (r"san sebastian", "Universidad San Sebastián", 1990, 2002), (r"lota", "Deportes Lota", 1990, 2002),
+    (r"malloco atletico", "Malloco Atlético", 0, _T), (r"arsenal( de recoleta)?", "Arsenal de Recoleta", 1990, 2002),
+    (r"(deportivo |deportes )?polpaico", "Deportivo Polpaico", 0, _T), (r"juventud 2000", "Juventud 2000", 0, _T),
+    # o "San Bernardo Unido" das tabelas de 1997 e 1998 da RSSSF é o Deportes San Bernardo (es_1996 a es_1998: "Deportes San
+    # Bernardo", o mesmo clube que sobe em 1996); o San Bernardo Unido da chi-copa (2022) é outro, mais novo
+    (r"san bernardo unido", "Deportes San Bernardo", 1990, 2002),
     (r"(universidad|u)( de)? tarapaca", "Universidad de Tarapacá", 0, _T), (r"cabildo agc", "AGC Provincial", 0, _T),
     (r"municipal pozo almonte", "Municipal Pozo Almonte", 0, _T), (r"provincial temuco", "Provincial Temuco", 0, _T),
     (r"equipo penalolen", "Peñalolén", 0, _T), (r"d?deportivo maipo quilicura", "Deportivo Maipo Quilicura", 0, _T),

@@ -61,7 +61,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 | 1950 | 8 | 56 (56) | 223 | 0 | 1 / 0 | Defensor Sporting | RSSSF (uru50) |
 | 1951 | 8 | 56 (56) | 172 | 0 | 1 / 0 | Sud América | RSSSF (uru51) |
 | 1952 | 8 | 56 (56) | 167 | 0 | 1 / 0 | Montevideo Wanderers | RSSSF (uru52) |
-| 1953 | 8 | 59 (59) | 163 | 0 | 2 / 0 | Miramar | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1953 | 8 | 59 (59) | 163 | 0 | 2 / 0 | Miramar | RSSSF (uru53) |
 | 1954 | 8 | 84 (84) | 305 | 0 | 1 / 0 | Sud América | RSSSF (uru54) |
 | 1955 | 8 | 84 (84) | 335 | 0 | 1 / 0 | Racing de Montevideo | RSSSF (uru55) |
 | 1956 | 8 | 84 (84) | 239 | 0 | 1 / 0 | Fénix | RSSSF (uru56) |
@@ -93,13 +93,13 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 | 1982 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Colón de Montevideo | - |
 | 1983 | 10 | 90 (90) | 212 | 0 | 1 / 0 | Central Español | RSSSF (uru83) |
 | 1984 | 10 | 90 (90) | 211 | 0 | 0 / 1 | River Plate de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1985 | 10 | 91 (91) | 199 | 0 | 1 / 0 | Fénix | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1985 | 10 | 91 (91) | 199 | 0 | 1 / 0 | Fénix | RSSSF (uru85) |
 | 1986 | 10 | 97 (97) | 193 | 0 | 1 / 1 | Miramar Misiones | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1987 | 10 | 99 (99) | 240 | 0 | 2 / 0 | Liverpool de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1988 | 10 | 96 (96) | 203 | 0 | 2 / 0 | Rentistas | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1989 | 10 | 93 (93) | 220 | 0 | 2 / 0 | Racing de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1990 | 10 | 92 (92) | 192 | 0 | 2 / 0 | El Tanque Sisley | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1991 | 10 | 91 (91) | 212 | 0 | 1 / 0 | River Plate de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1991 | 10 | 91 (91) | 212 | 0 | 1 / 0 | River Plate de Montevideo | RSSSF (uru91) |
 | 1992 | 12 | 153 (153) | 341 | 0 | 2 / 1 | Rampla Juniors | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1993 | 12 | 132 (132) | 292 | 0 | 1 / 0 | Basáñez | RSSSF (uru93) |
 | 1994 | 12 | 133 (133) | 331 | 0 | 1 / 0 | Sud América | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
