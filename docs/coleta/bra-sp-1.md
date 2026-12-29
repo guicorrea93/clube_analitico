@@ -1915,7 +1915,7 @@ como na RSSSF.
 
 - data da FPF (oficial) em 2 jogos (QS-008): Guaratinguetá x Paulista 2008-02-01 -> 2008-01-31; Guaratinguetá x São Caetano 2008-02-21 -> 2008-02-20
 - 6 jogos da FPF sem par no pacote (ex.: Noroeste x Mirassol, 12/04/2008, fase 2)
-- classificação geral da página: São Paulo -3 ponto(s) no total (38 pontos com 12 V e 5 E)
+- Fase final: São Paulo com 38 pontos na classificação geral (-3), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 2009
 

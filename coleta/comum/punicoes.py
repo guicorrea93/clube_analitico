@@ -89,8 +89,14 @@ def das_tabelas(ano, partidas: list, tabs: list[tuple], pv: int, campanha, nome,
                 # não mais um ajuste (SE 2009: o -6 do Olímpico vinha na 1ª fase e de novo na geral)
                 if texto is None:
                     texto = _texto(ano)
-                if linhas[c] == camp_tudo.get(c) or (DESCONTO if d < 0 else BONUS).search(texto):
+                # só com o desconto ou o bônus escrito na página (RC5-270, revisão de 26/12: a "Final standings" de SP 2008
+                # repetia para o São Paulo os pontos da 1ª fase e somava os jogos da semifinal, e o -3 era falso; RS 2008,
+                # MG 2021 e GO 1971 iguais); sem o texto, ficam os ajustes das tabelas das fases
+                if (DESCONTO if d < 0 else BONUS).search(texto):
                     geral[c] = (d, fase, r)
+                elif linhas[c] == camp_tudo.get(c):
+                    log.append(f"{ano}: {fase}{' / ' + grupo if grupo else ''}: {nome(c)} com {r['pts']} pontos na "
+                               f"classificação geral ({d:+d}), sem desconto nem bônus escrito na página: sem ajuste")
                 else:
                     log.append(f"{ano}: {fase}{' / ' + grupo if grupo else ''}: {nome(c)} com {r['pts']} pontos na "
                                f"classificação geral ({d:+d}), mas a linha não fecha com os jogos lidos: sem ajuste")

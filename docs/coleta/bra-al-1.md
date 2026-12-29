@@ -916,7 +916,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 2 datas corrigidas (datas_corrigidas.csv; ex.: CRB x ASA 2004-04-18 -> 2004-04-17, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 - Primeira fase: Coruripe com 16 pontos na tabela (+2), mas a linha não fecha com os jogos lidos: sem ajuste
 - Coruripe win Second Stage: Coruripe com 25 pontos na classificação geral (-1), mas a linha não fecha com os jogos lidos: sem ajuste
-- classificação geral da página: Capela -1 ponto(s) no total (4 pontos com 0 V e 5 E)
+- Coruripe win Second Stage: Capela com 4 pontos na classificação geral (-1), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 2005
 
@@ -1064,6 +1064,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Santa Rita x Ipanema-AL (2011-02-09): RSSSF 4-1, ogol 4-0; fica o da RSSSF
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: ASA x Corinthians-AL 2011-04-09 -> 2011-04-10, Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005))
 - Primeira fase: Ipanema-AL -3 ponto(s) (tabela da página: 7 pontos com 3 V e 1 E; punição ou bônus)
+- Fase final: Ipanema-AL com 7 pontos na classificação geral (-3), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 2012
 

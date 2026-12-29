@@ -1452,7 +1452,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - datas_corrigidas.csv: Paulistano-PE x Santo Amaro-PE achado pelo confronto e o placar (data no pacote 1986-04-23, na linha 1986-04-20) -> 1986-04-23
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Paulistano-PE x Santo Amaro-PE 1986-04-20 -> 1986-04-23, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Santa Cruz
-- classificação geral da página: Sete de Setembro-PE -2 ponto(s) no total (4 pontos com 2 V e 2 E)
+- Fase final: Sete de Setembro-PE com 4 pontos na classificação geral (-2), sem desconto nem bônus escrito na página: sem ajuste
 - "bottom club are relegated" na página, mas Sete de Setembro-PE joga a edição seguinte: não marcado
 - "bottom club are relegated" na página, mas Sete de Setembro-PE joga a edição seguinte: não marcado
 - "bottom club are relegated" na página, mas Sete de Setembro-PE joga a edição seguinte: não marcado

@@ -252,8 +252,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Ypiranga-RO tabela [16, 8, 4, 4, 28, 15] jogos [17, 9, 4, 4, 30, 16] — a tabela conta 16 jogos e as fontes trazem 17
 - tabela publicada x jogos — Fase final / -: Ferroviário-RO tabela [14, 7, 4, 3, 19, 6] jogos [15, 7, 4, 4, 20, 8] — a tabela conta 14 jogos e as fontes trazem 15
 - jogo anulado ou cancelado fica de fora: Rondônia 3-0 Vasco da Gama (1976-06-24) [annulled: o Rondônia escalou Cristóvão de forma irregular]
-- classificação geral da página: EC Rondônia -1 ponto(s) no total (1 pontos com 0 V e 2 E)
-- Fase final: EC Rondônia sem o ajuste de -1 (a classificação final da página dá 1 ponto com 0 V e 2 E, sem nota e sem 2ª fonte)
+- Fase final: EC Rondônia com 1 pontos na classificação geral (-1), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 1977
 
@@ -462,6 +461,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Vilhena x União Cacoalense (2008-04-06): RSSSF 3-0, ogol 2-0; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Genus 3-2 União Cacoalense: RSSSF 2008-05-08, ogol 2008-05-15; fica a da RSSSF
 - Primeira fase: União Cacoalense +2 ponto(s) (tabela da página: 11 pontos com 1 V e 6 E; punição ou bônus)
+- Fase final: União Cacoalense com 11 pontos na classificação geral (+2), sem desconto nem bônus escrito na página: sem ajuste
 - Primeira fase: União Cacoalense sem o ajuste de +2 (a tabela da página dá 11 pontos com 1 V e 6 E (são 9); o Bola n@ Área dá 9 pontos (14 J, 1-6-7), sem bônus)
 
 ### 2009

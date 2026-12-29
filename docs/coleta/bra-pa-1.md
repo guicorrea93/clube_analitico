@@ -117,7 +117,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2009 | RSSSF + ogol | 14 | 111 (111) | 356 | 190 | 3 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF | 14 | 111 (0) | 342 | 296 | 4 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | RSSSF + ogol | 14 | 98 (98) | 325 | 63 | 4 / 0 | Independente Tucuruí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 14 | 98 (98) | 269 | 0 | 2 / 2 | Cametá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 14 | 98 (98) | 269 | 0 | 4 / 0 | Cametá | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 12 | 85 (85) | 260 | 28 | 2 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 14 | 98 (98) | 273 | 273 | 3 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 16 | 75 (75) | 193 | 193 | 8 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1496,13 +1496,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2012
 
-- tabela publicada x jogos — 3º Turno / -: São Francisco-PA tabela [7, 3, 1, 3, 15, 14] jogos [9, 3, 3, 3, 18, 17] — a tabela conta 7 jogos e as fontes trazem 9
-- tabela publicada x jogos — 3º Turno / -: São Raimundo-PA tabela [7, 1, 3, 3, 8, 10] jogos [5, 1, 1, 3, 5, 7] — a tabela conta 7 jogos e as fontes trazem 5
-- tabela publicada x jogos — Fase final / -: São Francisco-PA tabela [23, 9, 7, 7, 37, 33] jogos [25, 9, 9, 7, 40, 36] — a tabela conta 23 jogos e as fontes trazem 25
-- tabela publicada x jogos — Fase final / -: São Raimundo-PA tabela [14, 3, 6, 5, 16, 19] jogos [12, 3, 4, 5, 13, 16] — a tabela conta 14 jogos e as fontes trazem 12
 - placar corrigido pelo ogol — Paysandu x Águia (2012-04-14): RSSSF 1-0, ogol 1-1; fica o do ogol, que fecha com a tabela publicada
-- adversário diferente no ogol — RSSSF São Francisco-PA 1-1 Remo, ogol São Raimundo-PA 1-1 Remo (2012-03-04); fica a RSSSF
-- adversário diferente no ogol — RSSSF São Francisco-PA 2-2 Águia, ogol São Raimundo-PA 2-2 Águia (2012-03-11); fica a RSSSF
 
 ### 2013
 

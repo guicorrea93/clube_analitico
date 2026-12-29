@@ -128,7 +128,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1977,3,Sul América,18,6,5,7,32,25,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1977,4,América-AM,18,4,4,10,21,38,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1977,5,São Raimundo,15,5,3,7,19,24,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1977,6,Libermorro,15,0,4,11,7,43,2,-2,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1977,6,Libermorro,15,0,4,11,7,43,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1978,1,Nacional-AM,16,13,3,0,37,8,29,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1978,2,Fast-AM,14,8,3,3,28,13,19,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1978,3,América-AM,17,6,3,8,15,22,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -378,16 +378,16 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009,7,Sul América,13,4,1,8,16,29,13,0,,RSSSF (classificação geral publicada),
 2009,8,CDC da Amazônia,13,3,4,6,17,25,13,0,,RSSSF (classificação geral publicada),
 2009,9,Holanda-AM,13,2,3,8,10,18,9,0,rebaixado,RSSSF (classificação geral publicada),
-2009,10,Rio Negro-AM,13,1,4,8,13,28,6,-1,rebaixado,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
+2009,10,Rio Negro-AM,13,1,4,8,13,28,7,0,rebaixado,RSSSF (classificação geral publicada),
 2010,1,Penarol-AM,17,11,3,3,29,18,36,0,campeao,RSSSF (classificação geral publicada),
 2010,2,Fast-AM,15,7,3,5,28,13,24,0,vice,RSSSF (classificação geral publicada),
 2010,3,Princesa,14,8,3,3,33,15,27,0,,RSSSF (classificação geral publicada),
 2010,4,Nacional-AM,14,7,6,1,25,15,27,0,,RSSSF (classificação geral publicada),
 2010,5,São Raimundo,15,5,5,5,25,26,20,0,,RSSSF (classificação geral publicada),
 2010,6,América-AM,13,5,2,6,22,17,17,0,,RSSSF (classificação geral publicada),
-2010,7,Sul América,13,5,1,7,21,27,17,1,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
+2010,7,Sul América,13,5,1,7,21,27,16,0,,RSSSF (classificação geral publicada),
 2010,8,Manaus Compensão,13,4,4,5,21,14,17,1,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
-2010,9,CDC da Amazônia,13,4,1,8,18,32,10,-3,rebaixado,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
+2010,9,CDC da Amazônia,13,4,1,8,18,32,13,0,rebaixado,RSSSF (classificação geral publicada),
 2010,10,ASA-AM,13,0,0,13,8,53,0,0,rebaixado,RSSSF (classificação geral publicada),
 2011,1,Penarol-AM,22,10,9,3,35,20,39,0,campeao,RSSSF (classificação geral publicada),
 2011,2,Nacional-AM,22,9,8,5,36,24,35,0,vice,RSSSF (classificação geral publicada),

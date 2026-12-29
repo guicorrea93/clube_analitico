@@ -240,7 +240,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1988: ASA 2
 - 1995: CRB 5
 - 1995: CSA 2
-- 2004: Capela -1
 - 2011: Ipanema-AL -3
 - 2022: Jaciobá -3
 

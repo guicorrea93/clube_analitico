@@ -133,6 +133,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - tabela publicada x jogos — Final / -: Tocantinópolis tabela [18, 12, 3, 3, 46, 20] jogos [20, 12, 4, 4, 48, 24] — a tabela conta 18 jogos e as fontes trazem 20
 - tabela publicada x jogos — Final / -: Colinas tabela [18, 7, 4, 7, 30, 34] jogos [18, 7, 4, 7, 30, 22] — há jogo do clube sem conferência no ogol
 - Primeira fase: Intercap -1 ponto(s) (tabela da página: 6 pontos com 1 V e 4 E; punição ou bônus)
+- Final: Intercap com 6 pontos na classificação geral (-1), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 2007
 

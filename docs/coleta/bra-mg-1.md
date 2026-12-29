@@ -802,6 +802,10 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - Primeira fase: Tupi +2 ponto(s) (tabela da página: 14 pontos com 4 V e 4 E; punição ou bônus)
 - Primeira fase: Villa do Carmo -2 ponto(s) (tabela da página: 8 pontos com 3 V e 4 E; punição ou bônus)
 - Primeira fase: Sete de Setembro-MG +2 ponto(s) (tabela da página: 7 pontos com 1 V e 3 E; punição ou bônus)
+- Fase final: Tupi com 30 pontos na classificação geral (+2), sem desconto nem bônus escrito na página: sem ajuste
+- Fase final: Formiga com 25 pontos na classificação geral (-2), sem desconto nem bônus escrito na página: sem ajuste
+- Fase final: Villa do Carmo com 22 pontos na classificação geral (-2), sem desconto nem bônus escrito na página: sem ajuste
+- Fase final: Sete de Setembro-MG com 17 pontos na classificação geral (+2), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 1970
 
@@ -1744,7 +1748,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 ### 2008
 
-- classificação geral da página: Cruzeiro +2 ponto(s) no total (38 pontos com 11 V e 3 E)
+- Final: Cruzeiro com 38 pontos na classificação geral (+2), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 2009
 
@@ -1766,6 +1770,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 - data diferente entre RSSSF e ogol (mais de 3 dias) em 1 jogos, com o Futebol Nacional dando a do ogol (ex.: Nacional-MG x América-MG, ogol 2012-02-22); fica a do ogol
 - Primeira fase: América T.O. -1 ponto(s) (tabela da página: 10 pontos com 3 V e 2 E; punição ou bônus)
+- Final: América T.O. com 10 pontos na classificação geral (-1), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 2013
 
@@ -1816,8 +1821,8 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Pouso Alegre 0-0 Caldense (2021-05-01)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: URT 0-0 Pouso Alegre (2021-05-05)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Atlético-MG
-- classificação geral da página: Atlético-MG -1 ponto(s) no total (32 pontos com 10 V e 3 E)
-- classificação geral da página: América-MG -1 ponto(s) no total (29 pontos com 9 V e 3 E)
+- Final: Atlético-MG com 32 pontos na classificação geral (-1), sem desconto nem bônus escrito na página: sem ajuste
+- Final: América-MG com 29 pontos na classificação geral (-1), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 2022
 

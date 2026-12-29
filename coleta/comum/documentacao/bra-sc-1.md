@@ -365,6 +365,7 @@ Registradas nos módulos de `coleta/bra-sc-1/`; cada uma também aparece no rela
 
 - **1973 · Juventus:** [rs:Juventus de Rio do Sul] Juventus, de Rio do Sul, vice de 1973 (Wikipédia: "sob o nome de Juventus Atlético Clube"; BRASC1-003)
 - **1930 · Brasil:** [rs:Brasil de Tijucas] Brasil Futebol Clube, de Tijucas (página de 1930)
+- **1931 · Brasil:** [rs:Brasil de Tijucas] Brasil Futebol Clube (Tijucas): participantes da fase final de 1931
 - **2020 · Atlético Catarinense:** [237309] o Atlético Catarinense de Criciúma (2020)
 - **2021 · Atlético Catarinense:** [237309] o Atlético Catarinense de Criciúma (2020)
 - **2022 · Atlético Catarinense:** [237309] o Atlético Catarinense de Criciúma (2020)

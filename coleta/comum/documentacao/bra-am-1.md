@@ -229,7 +229,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- 1977: Libermorro -2
 - 1996: Nacional-AM 2
 - 1996: Cliper 2
 - 1998: São Raimundo 3
@@ -238,10 +237,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2004: Libermorro 3
 - 2005: Rio Negro-AM 1
 - 2008: CEPE Iranduba 1
-- 2009: Rio Negro-AM -1
-- 2010: Sul América 1
 - 2010: Manaus Compensão 1
-- 2010: CDC da Amazônia -3
 - 2023: Princesa 2
 
 ## 7. Correções e decisões (com o motivo)

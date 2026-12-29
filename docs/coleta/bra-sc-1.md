@@ -186,6 +186,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Caxias — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Caxias-SC)
 - Lauro Müller — clube que o ogol não tem; entra só pela RSSSF
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Lauro Müller
+- no fim da classificação: Atlético Catarinense de Florianópolis (NO_FIM)
 
 ### 1932
 
@@ -1973,6 +1974,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Figueirense
 - Primeira fase: Juventus Jaraguá -3 ponto(s) (tabela da página: 6 pontos com 2 V e 3 E; punição ou bônus)
 - Segunda fase: Guarani-SC -1 ponto(s) (tabela da página: 5 pontos com 1 V e 3 E; punição ou bônus)
+- Fase final: Guarani-SC com 20 pontos na classificação geral (-1), sem desconto nem bônus escrito na página: sem ajuste
+- Fase final: Juventus Jaraguá com 16 pontos na classificação geral (-3), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 2009
 

@@ -241,10 +241,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Punições em pontos:**
 
 - 1943: Atlético Potiguar -4
-- 1950: ABC 1
 - 1956: Grêmio Natalense 2
 - 1988: Riachuelo-RN -5
-- 1990: ABC -1
 - 1997: ABC 2
 - 2002: Coríntians-RN 3
 - 2002: São Gonçalo-RN 2

@@ -219,7 +219,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Punições em pontos:**
 
 - 1942: Great Western -1
-- 1986: Sete de Setembro-PE -2
 - 1995: Destilaria -5
 - 2004: Sport -3
 - 2019: Flamengo-PE -13

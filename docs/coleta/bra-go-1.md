@@ -535,7 +535,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Grêmio Anapolino — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio Anapolino)
 - Jataiense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Jataiense)
 - Vila Nova — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
-- classificação geral da página: Vila Nova-GO -1 ponto(s) no total (26 pontos com 12 V e 3 E)
+- Fase final: Vila Nova-GO com 26 pontos na classificação geral (-1), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 1972
 
@@ -582,7 +582,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - SANTA HELENA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Santa Helena)
 - VILA NOVA — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vila Nova-GO)
 - vencedor da final pelos jogos (Goiás) diferente do campeão oficial (Vila Nova-GO); fica o oficial
-- classificação geral da página: Novo Horizonte +2 ponto(s) no total (7 pontos com 2 V e 1 E)
+- Fase final: Novo Horizonte com 7 pontos na classificação geral (+2), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 1974
 
@@ -1519,7 +1519,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol — Goiânia x Rioverdense (2007-02-24): RSSSF 1-2, ogol 0-2; fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Goiás 2-2 Atlético-GO: RSSSF 2007-04-29, ogol 2007-04-20; fica a da RSSSF
 - 1 placares corrigidos (placares_corrigidos.csv, Futebol Nacional e ogol (go1_2007.json) dão 0-2 (BRAGO1-008))
-- classificação geral da página: Atlético-GO -1 ponto(s) no total (40 pontos com 12 V e 5 E)
+- Fase final: Atlético-GO com 40 pontos na classificação geral (-1), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 2008
 

@@ -205,6 +205,8 @@ def _anos(destino: str, motivo: str, anos, *nomes: str) -> dict:
 NOME_ANO: dict[tuple[str, str], tuple[str, str]] = {
     ("1973", "Juventus"): ("rs:Juventus de Rio do Sul", "Juventus, de Rio do Sul, vice de 1973 (Wikipédia: \"sob o nome de Juventus Atlético Clube\"; BRASC1-003)"),
     **_anos("rs:Brasil de Tijucas", "Brasil Futebol Clube, de Tijucas (página de 1930)", (1930,), "Brasil"),
+    # 1931: o "Brasil" da semifinal é o Brasil Futebol Clube de Tijucas (participantes da fase final; RC5-269)
+    **_anos("rs:Brasil de Tijucas", "Brasil Futebol Clube (Tijucas): participantes da fase final de 1931", (1931,), "Brasil"),
     **_anos("237309", "o Atlético Catarinense de Criciúma (2020)", range(2020, 2027), "Atlético Catarinense"),
     # clubes de cidades diferentes que o nome curto juntava (CL4-022; cabeçalho de participantes de cada página)
     **_anos("rs:Atlético Catarinense de Florianópolis", "Clube Atlético Catarinense, de Florianópolis (páginas de 1931 e 1935)",
@@ -1295,6 +1297,10 @@ VICE_PELA_TABELA: dict[str, str] = {
     "1973": "tabela e Futebol Nacional (Juventus(RS)); a Wikipédia dá Atlético Alto Vale",
 }
 VICES_MANUAIS: dict[str, tuple[str, str]] = {
+    # RC5-269: a final "Lauro Müller WO-0 Atlético": "o Atlético foi suspenso da competição, o 2º lugar ficou com o Caxias"
+    # (página; o Futebol Nacional e a Wikipédia também dão o Caxias)
+    "1931": ("Caxias-SC", "a página da RSSSF (o Atlético foi suspenso, o 2º lugar ficou com o Caxias), o Futebol Nacional e "
+                          "a Wikipédia"),
     "1960": ("Marcílio Dias", "Wikipédia (empatado com o Caxias no quadrangular final; BRASC1-002); a \"Final\" Avaí x Metropol é a da Zona Sul"),
     "1976": ('Juventus de Rio do Sul', 'perdedor da nova final contra o Joinville (RSSSF), como a Wikipédia e o Futebol Nacional (BRASC1-004)'),
     "1967": ("Marcílio Dias", "vice pela Wikipédia; a página só traz parte da fase estadual (o Marcílio Dias não aparece)"),
@@ -1304,7 +1310,10 @@ VICES_MANUAIS: dict[str, tuple[str, str]] = {
 }
 # clube que vai para o fim da classificação (jogos anulados pela federação depois do campeonato): temporada -> {nome:
 # motivo}
-NO_FIM: dict[str, dict[str, str]] = {}
+NO_FIM: dict[str, dict[str, str]] = {
+    # RC5-269: a classificação final da página põe o Atlético em 4º, "suspenso"
+    "1931": {"Atlético Catarinense de Florianópolis": "suspenso da competição antes da final (a página: 4º, suspenso)"},
+}
 # edição sem vice (vazio em edicoes.csv): temporada -> motivo
 SEM_VICE: dict[str, str] = {}
 # observação de cada edição (coluna "observacao" de edicoes.csv)

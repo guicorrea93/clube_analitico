@@ -135,7 +135,7 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 - mando invertido no ogol — RSSSF Nacional-AM 1-0 Ji-Paraná, ogol Ji-Paraná 0-1 Nacional-AM (1992-04-23); fica a RSSSF
 - mando invertido no ogol — RSSSF Rio Negro-AM 0-0 Macapá, ogol Macapá 0-0 Rio Negro-AM (1992-04-23); fica a RSSSF
 - 2 jogos do Grupo B da Segunda fase vêm na página depois do título da Final; voltam para a Segunda fase
-- 7 datas corrigidas (datas_corrigidas.csv; ex.: CRB x Ferroviário-CE 1992-03-28 -> 1992-03-29, ogol e Bola n@ Área contra a RSSSF (QC-006))
+- 8 datas corrigidas (datas_corrigidas.csv; ex.: CRB x Ferroviário-CE 1992-03-28 -> 1992-03-29, ogol e Bola n@ Área contra a RSSSF (QC-006))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Tuna Luso
 
 ### 1994

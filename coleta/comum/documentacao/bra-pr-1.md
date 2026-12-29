@@ -240,7 +240,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1956: Ferroviário-PR -1
 - 1963: Cambará 1
 - 1963: Platinense -1
-- 1972: Coritiba -1
 - 1972: Colorado-PR -1
 - 1976: Coritiba 2
 - 1976: Colorado-PR 1
@@ -253,11 +252,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1983: Colorado-PR 1
 - 1986: Coritiba 1
 - 1986: Pinheiros-PR 1
-- 1986: Cascavel -2
 - 1987: Pinheiros-PR 1
 - 1987: Athletico-PR 1
-- 1988: Apucarana 1
-- 1988: Pato Branco -1
 - 1990: Coritiba 2
 - 1990: Grêmio Maringá 1
 - 1992: Athletico-PR 1

@@ -229,8 +229,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Punições em pontos:**
 
-- 1951: Guarany-BA -2
-- 1965: Botafogo-BA -2
 - 1977: Bahia 1
 - 1977: Vitória -1
 - 1977: Galícia 1

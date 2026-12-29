@@ -2643,7 +2643,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2008
 
-- classificação geral da página: Inter de Santa Maria -3 ponto(s) no total (29 pontos com 9 V e 5 E)
+- Fase final: Inter de Santa Maria com 29 pontos na classificação geral (-3), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 2009
 
@@ -2734,7 +2734,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - só na RSSSF (não achado no ogol): Grêmio 1-1 Internacional (None)
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Grêmio x Internacional  -> 2021-05-23, Futebol Nacional (jogo sem data na página; BRARS1-005))
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
-- classificação geral da página: Internacional +1 ponto(s) no total (28 pontos com 8 V e 3 E)
+- Fase final: Internacional com 28 pontos na classificação geral (+1), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 2022
 

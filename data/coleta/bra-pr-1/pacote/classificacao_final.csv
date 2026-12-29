@@ -681,7 +681,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1971,18,Caramuru,17,0,5,12,11,32,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1971,19,Grêmio Oeste,3,1,1,1,3,4,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1971,20,Apucarana,3,0,0,3,1,8,0,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1972,1,Coritiba,44,31,10,3,87,24,71,-1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1972,1,Coritiba,44,31,10,3,87,24,72,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1972,2,Athletico-PR,44,27,14,3,92,28,68,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1972,3,Colorado-PR,42,22,14,6,78,39,57,-1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
 1972,4,Grêmio Maringá,42,13,14,15,49,54,40,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -878,7 +878,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1986,1,Coritiba,30,16,8,6,44,26,41,1,campeao,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1986,2,Pinheiros-PR,36,16,14,6,45,28,47,1,vice,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
 1986,3,Londrina,34,13,10,11,41,31,36,0,,RSSSF (classificação geral publicada),
-1986,4,Cascavel,34,12,14,8,43,36,36,-2,,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
+1986,4,Cascavel,34,12,14,8,43,36,38,0,,RSSSF (classificação geral publicada),
 1986,5,Platinense,28,9,9,10,23,25,27,0,,RSSSF (classificação geral publicada),
 1986,6,Athletico-PR,22,6,11,5,21,18,23,0,,RSSSF (classificação geral publicada),
 1986,7,Colorado-PR,22,7,8,7,22,21,22,0,,RSSSF (classificação geral publicada),
@@ -904,9 +904,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1988,3,Cascavel,24,6,15,3,25,18,27,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,4,Colorado-PR,24,7,12,5,19,15,26,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,5,Platinense,22,8,8,6,18,15,24,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1988,6,Apucarana,22,6,9,7,22,25,22,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
-1988,7,Iguaçu,22,7,7,8,20,20,21,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1988,8,Pato Branco,22,6,8,8,22,24,19,-1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1988,6,Iguaçu,22,7,7,8,20,20,21,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1988,7,Apucarana,22,6,9,7,22,25,21,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1988,8,Pato Branco,22,6,8,8,22,24,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,9,Grêmio Maringá,22,6,7,9,21,25,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,10,Londrina,22,6,7,9,12,18,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1988,11,Coritiba,22,5,9,8,18,22,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",

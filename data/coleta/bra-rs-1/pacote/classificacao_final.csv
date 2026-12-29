@@ -1190,7 +1190,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007,18,Gaúcho,16,1,4,11,9,36,7,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2008,1,Internacional,20,15,2,3,52,15,47,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2008,2,Juventude,20,9,2,9,27,31,29,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2008,3,Inter de Santa Maria,18,9,5,4,31,26,29,-3,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+2008,3,Inter de Santa Maria,18,9,5,4,31,26,32,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2008,4,Caxias,18,7,7,4,21,13,28,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2008,5,Grêmio,16,12,3,1,32,12,39,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2008,6,Sapucaiense,16,7,4,5,25,23,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -1379,7 +1379,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2020,11,São Luiz,11,2,2,7,12,17,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2020,12,Pelotas,11,2,2,7,11,18,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2021,1,Grêmio,15,10,4,1,30,12,34,0,campeao,RSSSF (classificação geral publicada),
-2021,2,Internacional,15,8,3,4,30,14,28,1,vice,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
+2021,2,Internacional,15,8,3,4,30,14,27,0,vice,RSSSF (classificação geral publicada),
 2021,3,Juventude,13,6,2,5,16,16,20,0,,RSSSF (classificação geral publicada),
 2021,4,Caxias,13,4,5,4,14,15,17,0,,RSSSF (classificação geral publicada),
 2021,5,Ypiranga-RS,11,4,4,3,20,15,16,0,,RSSSF (classificação geral publicada),

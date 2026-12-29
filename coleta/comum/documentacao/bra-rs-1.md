@@ -250,10 +250,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2003: Palmeirense -2
 - 2003: São Luiz -1
 - 2004: São Gabriel 1
-- 2008: Inter de Santa Maria -3
 - 2012: Cruzeiro-RS -6
 - 2014: Esportivo-RS -3
-- 2021: Internacional 1
 
 ## 7. Correções e decisões (com o motivo)
 

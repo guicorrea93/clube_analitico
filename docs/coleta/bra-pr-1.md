@@ -785,6 +785,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - 3 datas corrigidas (datas_corrigidas.csv; ex.: Coritiba x Guarani-PR 1957-06-02 -> 1956-06-02, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
 - 2º Turno: Monte Alegre +1 ponto(s) (tabela da página: 18 pontos com 8 V e 1 E; punição ou bônus)
 - 2º Turno: Ferroviário-PR -1 ponto(s) (tabela da página: 11 pontos com 4 V e 4 E; punição ou bônus)
+- Final: Monte Alegre com 36 pontos na classificação geral (+1), sem desconto nem bônus escrito na página: sem ajuste
+- Final: Ferroviário-PR com 20 pontos na classificação geral (-1), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 1957
 
@@ -2123,7 +2125,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - 28 datas corrigidas (datas_corrigidas.csv; ex.: Londrina x Pontagrossense 1972-11-21 -> 1971-11-21, Futebol Nacional (ano a mais, ou dia e mês trocados, na leitura da página; BRAPR1-004))
 - Primeira fase: Colorado-PR -1 ponto(s) (tabela da página: 40 pontos com 16 V e 9 E; punição ou bônus)
-- classificação geral da página: Coritiba -1 ponto(s) no total (71 pontos com 31 V e 10 E)
+- Fase final: Coritiba com 71 pontos na classificação geral (-1), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 1973
 
@@ -2578,7 +2580,7 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - Segunda fase: Coritiba +1 ponto(s) (tabela da página: 10 pontos com 3 V e 3 E; punição ou bônus)
 - Fase final: Coritiba com 41 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 - Fase final: Pinheiros-PR com 47 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
-- classificação geral da página: Cascavel -2 ponto(s) no total (36 pontos com 12 V e 14 E)
+- Fase final: Cascavel com 36 pontos na classificação geral (-2), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 1987
 
@@ -2626,8 +2628,8 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - Platinense — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Platinense)
 - 111 datas corrigidas (datas_corrigidas.csv; ex.: Pinheiros-PR x Cascavel 1988-07-03 -> 1988-07-09, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 - 23 jogos sem data na RSSSF e no ogol ganharam a data do Futebol Nacional (mesmos clubes e placar)
-- classificação geral da página: Apucarana +1 ponto(s) no total (22 pontos com 6 V e 9 E)
-- classificação geral da página: Pato Branco -1 ponto(s) no total (19 pontos com 6 V e 8 E)
+- 2º Turno: Apucarana com 22 pontos na classificação geral (+1), sem desconto nem bônus escrito na página: sem ajuste
+- 2º Turno: Pato Branco com 19 pontos na classificação geral (-1), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 1989
 

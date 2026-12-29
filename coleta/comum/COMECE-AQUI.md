@@ -9,7 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 26/12/2026 (médios e baixos da revisão de 23/12, lote 4: AC, ES, TO e AP, com as D-179, D-190, D-191,
+Última atualização: 29/12/2026 (recado da revisão de 26/12, 2º, D-254: RC5-269, 270, 273 e 241; seção 6, "Consertos que estão no
+ar"). Antes: 26/12/2026 (médios e baixos da revisão de 23/12, lote 4: AC, ES, TO e AP, com as D-179, D-190, D-191,
 D-193 e D-194; seção 6, "Médios e baixos, lote 4"). Antes: 26/12/2026 (lote 3: RR, RO e PI, com a D-177 e a D-189). Antes: 26/12/2026 (lote 2: SE, DF e MS, e os novos da reconferência, RC5-283 a 292).
 Antes: 26/12/2026 (lote 1: RN, PB e MA). Antes: 25/12/2026 (revisão de 23/12, item 2: rebaixados pelo texto da página; item 3: punições e bônus
 pelas tabelas publicadas; item 5: datas; item 6: junção com o ogol; item 7: fases e classificação; item 8: vice; item 9: outros; D-228; os 17 altos; seção 6, "Rebaixados pelo texto da página",
@@ -1321,6 +1322,16 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
   D-194 A (AP: 11 vices pela Wikipédia e pelo Bola).
 - **Para o lote 5:** D-192 (Intercap da Série C) e a cidade do Paraíso (3293), ambos no cadastro comum e na Série C; o jogo
   de 1975 do AP só no FN (falta o `JOGOS_DO_FN` no AP); RC5-014 (BRAC1-007).
+
+**Consertos que estão no ar (D-254, 29/12)**
+- **Classificação geral e punições (`punicoes.das_tabelas`):** o ajuste da classificação geral só vale com desconto ou bônus
+  escrito na página (RC5-270: a "Final standings" de SP 2008 repetia os pontos da 1ª fase); sem o texto, ficam os ajustes
+  das tabelas das fases.
+- **SC 1931 (RC5-269):** vice Caxias-SC por `VICES_MANUAIS` e o Atlético no fim (`NO_FIM`, suspenso); o "Brasil" da
+  semifinal é o de Tijucas.
+- **PA 2012 (RC5-273):** dois jogos do São Raimundo que a página escreve como São Francisco (correção da página).
+- **Série C 1992 (RC5-241):** a final de volta em 13/06 (`datas_corrigidas.csv`).
+- **Falta do recado de 26/12:** RC5-242 a 244, 254 a 256, 259, 260, 271, 272, 274 a 282, 293 a 297, D-245 a D-247 (lote 5).
 
 ## 7. Decisões do Guilherme já tomadas
 

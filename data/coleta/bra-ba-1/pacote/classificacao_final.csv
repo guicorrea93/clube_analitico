@@ -291,7 +291,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1951,3,Bahia,18,9,4,5,41,28,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1951,4,Galícia,18,9,1,8,38,26,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1951,5,Botafogo-BA,18,5,5,8,24,29,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1951,6,Guarany-BA,18,4,4,10,28,44,10,-2,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1951,6,Guarany-BA,18,4,4,10,28,44,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1951,7,São Cristóvão-BA,18,4,2,12,17,50,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1952,1,Bahia,22,16,3,3,49,22,35,0,campeao,RSSSF (classificação geral publicada),
 1952,2,Ypiranga-BA,22,14,4,4,41,24,32,0,vice,RSSSF (classificação geral publicada),
@@ -395,7 +395,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1964,8,Guarany-BA,14,1,1,12,8,58,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1964,9,São Cristóvão-BA,13,0,1,12,5,34,1,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1965,1,Vitória,19,11,4,4,25,11,26,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1965,2,Botafogo-BA,20,11,4,5,34,17,24,-2,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",punição de pontos (Wikipédia)
+1965,2,Botafogo-BA,20,11,4,5,34,17,26,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1965,3,Fluminense-BA,17,10,0,7,24,18,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1965,4,Ypiranga-BA,18,9,2,7,30,26,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1965,5,Galícia,16,6,3,7,14,18,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",

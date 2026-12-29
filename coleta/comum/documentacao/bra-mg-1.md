@@ -231,10 +231,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1996: Cruzeiro 1
 - 1996: Atlético-MG 1
 - 1999: Democrata-GV -1
-- 2008: Cruzeiro 2
 - 2012: América T.O. -1
-- 2021: Atlético-MG -1
-- 2021: América-MG -1
 
 ## 7. Correções e decisões (com o motivo)
 

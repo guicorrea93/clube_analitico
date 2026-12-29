@@ -962,6 +962,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Socremo — clube que o ogol não tem; entra só pela RSSSF
 - 1 jogos continuam sem data (o Futebol Nacional não tem o mesmo placar); ex.: Botafogo-PB 1-1 Auto Esporte
 - 3º Turno: Socremo -10 ponto(s) (tabela da página: 0 pontos com 4 V e 2 E; punição ou bônus)
+- 3º Turno - Segunda fase: Socremo com 36 pontos na classificação geral (-10), sem desconto nem bônus escrito na página: sem ajuste
+- Fase final: Socremo com 36 pontos na classificação geral (-10), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 1994
 

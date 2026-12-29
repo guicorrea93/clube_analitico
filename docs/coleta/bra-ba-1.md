@@ -722,7 +722,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Ypiranga-BA
 - 2º Turno: Guarany-BA com 5 pontos na classificação geral (-2), mas a linha não fecha com os jogos lidos: sem ajuste
-- classificação geral da página: Guarany-BA -2 ponto(s) no total (10 pontos com 4 V e 4 E)
+- Final: Guarany-BA com 10 pontos na classificação geral (-2), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 1952
 
@@ -928,7 +928,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Leônico — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Leônico-BA)
 - São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
-- classificação geral da página: Botafogo-BA -2 ponto(s) no total (24 pontos com 11 V e 4 E)
+- Final: Botafogo-BA com 24 pontos na classificação geral (-2), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 1966
 

@@ -442,6 +442,13 @@ _PUBLICO_NO_FIM = (r"^(\S.*?\d+-\d+\s+\S.*?)\s+\d{1,3}(?:\.\d{3})*(?:\s*\((?:em|
                    "público \"1.968\" no fim da linha do jogo, às vezes com a cidade \"(em Serrinha)\"")
 _POR_PAGINA: list[tuple[str, list]] = [
     ("pa1988.htm", [(_dia_mes_na_frente, None, "data \"13/03\" sem o ano na frente do jogo")]),
+    # 2012, 3º turno: a página escreve "São Francisco" em dois jogos do São Raimundo (04/03 contra o Remo e 11/03 contra o
+    # Águia): o São Francisco ficava com 2 jogos na rodada 2 e as tabelas da página não fechavam; o ogol dá São Raimundo
+    # (RC5-273 e RC5-148)
+    ("pa2012.htm", [(r"(\[Mar 4\][ \t]*\nPaysandu[ \t]+0-3[ \t]+São Francisco[ \t]*\n)São Francisco([ \t]+1-1[ \t]+Remo)",
+                     r"\1São Raimundo\2", "São Raimundo 1-1 Remo (04/03), não São Francisco"),
+                    (r"(\[Mar 11\][ \t]*\nRemo[ \t]+2-1[ \t]+Independente[ \t]*\n)São Francisco([ \t]+2-2[ \t]+Águia)",
+                     r"\1São Raimundo\2", "São Raimundo 2-2 Águia (11/03), não São Francisco")]),
 ]
 def _seculo(ano: int):
     """Pernambucano: a data "01/08/15" no começo da linha é de 1915, não de 2015 (o século sai do ano da página; os outros

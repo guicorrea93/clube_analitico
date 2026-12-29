@@ -453,7 +453,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - placar diferente no ogol — América-AM x Nacional-AM (1977-09-01): RSSSF 0-0, ogol 0-1; fica o da RSSSF
 - placar diferente no ogol — Nacional-AM x Libermorro (1977-09-17): RSSSF 1-0, ogol 0-0; fica o da RSSSF
-- classificação geral da página: Libermorro -2 ponto(s) no total (2 pontos com 0 V e 4 E)
+- Combined table - all 3 stages: Libermorro com 2 pontos na classificação geral (-2), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 1978
 
@@ -788,7 +788,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em 2. Turno - First Phase / Group 1: Sul América 0-3 América-AM (2009-05-28)
 - jogo só no ogol, incluído em 2. Turno - Stage Semifinals:: Fast-AM 1-0 Nacional-AM (2009-06-13)
 - jogo só no ogol, incluído em Final: Fast-AM 1-1 América-AM (2009-06-21)
-- classificação geral da página: Rio Negro-AM -1 ponto(s) no total (6 pontos com 1 V e 4 E)
+- Fase final: Rio Negro-AM com 6 pontos na classificação geral (-1), sem desconto nem bônus escrito na página: sem ajuste
 - vice pela Wikipédia: Nacional-AM (Futebol Nacional (Nacional) e Wikipédia (Nacional); o 2º da tabela é o Fast-AM)
 
 ### 2010
@@ -803,8 +803,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar corrigido pelo ogol — Penarol-AM x América-AM (2010-03-17): RSSSF 2-0, ogol 2-1; fica o do ogol, que fecha com a tabela publicada
 - jogo só no ogol, incluído em 2. Turno - First Phase / Group 1: Fast-AM 1-1 São Raimundo (2010-04-04)
 - 2º Turno / Grupo 2: Manaus Compensão +1 ponto(s) (tabela da página: 6 pontos com 1 V e 2 E; punição ou bônus)
-- classificação geral da página: Sul América +1 ponto(s) no total (17 pontos com 5 V e 1 E)
-- classificação geral da página: CDC da Amazônia -3 ponto(s) no total (10 pontos com 4 V e 1 E)
+- Fase final: Sul América com 17 pontos na classificação geral (+1), sem desconto nem bônus escrito na página: sem ajuste
+- Fase final: CDC da Amazônia com 10 pontos na classificação geral (-3), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 2011
 

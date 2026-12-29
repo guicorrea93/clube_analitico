@@ -291,7 +291,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): RIACHUELO
 - RIACHUELO — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Riachuelo-RN)
 - 2º Turno: União de Parnamirim com 13 pontos na tabela (-1), fora da ordem da tabela (erro da página?): sem ajuste
-- classificação geral da página: ABC +1 ponto(s) no total (20 pontos com 8 V e 3 E)
+- 2º Turno: ABC com 20 pontos na classificação geral (+1), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 1951
 
@@ -713,7 +713,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - tabela publicada x jogos — 2º Turno / -: ABC tabela [4, 2, 2, 0, 7, 3] jogos [5, 2, 3, 0, 8, 4] — a tabela conta 4 jogos e as fontes trazem 5
 - tabela publicada x jogos — 2º Turno / -: América-RN tabela [4, 2, 2, 0, 6, 4] jogos [5, 2, 3, 0, 7, 5] — a tabela conta 4 jogos e as fontes trazem 5
-- classificação geral da página: ABC -1 ponto(s) no total (28 pontos com 10 V e 9 E)
+- 3º Turno: ABC com 28 pontos na classificação geral (-1), sem desconto nem bônus escrito na página: sem ajuste
 
 ### 1991
 

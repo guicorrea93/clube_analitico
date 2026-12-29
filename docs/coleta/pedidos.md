@@ -4081,3 +4081,21 @@ lote: só nomes de autores e notas, sem mudar jogo, placar, campeão ou vice: AL
 **Mudam:** AC, ES, TO e AP (acima) e, só nos autores e nas notas, AL, MA, RN, RO, RR, SC e SE. Os outros, a A2, as Séries C e D e a Copa do Brasil rodados de novo: iguais. Teste de carga: OK nas 27 (o `testar_carga.py` de cada uma, com a cópia do banco apagada depois).
 
 **Agente 1:** recarregar AC, ES, TO, AP, AL, MA, RN, RO, RR, SC e SE (depois da reconferência).
+
+## Recado da revisão de 26/12 (2º, D-254): os consertos que estão no ar — 29/12/2026
+
+Ordem da D-254: RC5-269; D-183, D-184 e D-186 (vices); RC5-270 e RC5-273; RC5-241, num commit só.
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-269 (SC 1931) | feito | vice Caxias-SC (`VICES_MANUAIS`: a página diz "o Atlético foi suspenso da competição, o 2º lugar ficou com o Caxias"; o FN e a Wikipédia também); classificação como a página: 1º Lauro Müller, 2º Caxias, 3º Brasil de Tijucas, 4º Atlético (`NO_FIM`, suspenso); a semifinal é Brasil de Tijucas 1-2 Atlético (era "Blumenau") |
+| D-183, D-184, D-186 | feitos nos lotes 1 e 2 (af0111b3c, 4bb9cb44b) | PB 1976 Desportiva Borborema, 1989 Nacional, 2001 Atlético-PB; MA 1941 Sampaio Corrêa, 1944 Sampaio, 1946 Maranhão, 1955 Sampaio; SE 1962 Vasco, 1963 Sergipe, 1964 Santa Cruz, 1965 América, 1966 e 1967 Confiança, 1983 Estanciano |
+| RC5-270 | feito | leitor comum (`punicoes.das_tabelas`): o ajuste da classificação geral só vale com desconto ou bônus escrito na página; sem o texto, ficam os ajustes das tabelas das fases. SP 2008 São Paulo sem o -3 (3º, Guaratinguetá 4º), RS 2008 Inter de Santa Maria, MG 2021 Atlético-MG e América-MG, GO 1971 Vila Nova. Também saem, pela mesma regra, os da lista da revisão (BA 1951 Guarany, BA 1965 Botafogo, PE 1986 Sete de Setembro, PR 1972 Coritiba, PR 1986 Cascavel, PR 1988 Pato Branco e Apucarana, GO 2007 Atlético-GO, AM 1977 Libermorro, AM 2009 Rio Negro, AM 2010 CDC e Sul América, AL 2004 Capela) e mais cinco ajustes sem texto: GO 1973 Novo Horizonte +2, MG 2008 Cruzeiro +2, RN 1950 ABC +1, RN 1990 ABC -1, RS 2021 Internacional +1. Nenhum campeão ou vice muda; mudam posições em SP 2008, PR 1988 (Iguaçu 6º, Apucarana 7º) |
+| RC5-273 (PA 2012) | feito | os dois jogos do 3º turno como São Raimundo-PA (1-1 Remo em 04/03 e 2-2 Águia em 11/03; correção da página, como o ogol); 3º lugar Tuna Luso (São Francisco 5º) |
+| RC5-241 (Série C 1992) | feito | a final de volta Tuna Luso 3-1 Fluminense-BA em 13/06 (ogol, Futebol Nacional e Bola; `datas_corrigidas.csv`) |
+
+**Mudam:** SC, SP, PA, Série C e, pela regra das punições, AL, AM, BA, GO, MG, PE, PR, RN e RS (só `ajuste_pontos`, pontos e
+posições acima). Os outros rodados de novo: iguais. Teste de carga: OK nas 27.
+
+**Agente 1:** recarregar SC, SP, PA, Série C, AL, AM, BA, GO, MG, PE, PR, RN e RS (depois da reconferência). O RC5-269
+muda o vice de SC 1931 (Caxias-SC, como estava antes de dfd9b513).

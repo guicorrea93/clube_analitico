@@ -1058,7 +1058,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007,10,Guarani-MG,11,3,2,6,9,20,11,0,,RSSSF (classificação geral publicada),
 2007,11,Caldense,11,2,3,6,10,20,9,0,rebaixado,RSSSF (classificação geral publicada),
 2007,12,América-MG,11,1,2,8,10,20,5,0,rebaixado,RSSSF (classificação geral publicada),
-2008,1,Cruzeiro,15,11,3,1,35,14,38,2,campeao,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
+2008,1,Cruzeiro,15,11,3,1,35,14,36,0,campeao,RSSSF (classificação geral publicada),
 2008,2,Atlético-MG,15,8,1,6,22,15,25,0,vice,RSSSF (classificação geral publicada),
 2008,3,Tupi,13,6,3,4,18,16,21,0,,RSSSF (classificação geral publicada),
 2008,4,Boa Esporte,13,5,5,3,19,19,20,0,,RSSSF (classificação geral publicada),
@@ -1214,8 +1214,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2020,10,Coimbra-MG,11,2,4,5,6,11,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2020,11,Villa Nova-MG,11,1,1,9,11,21,4,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2020,12,Tupynambás,11,0,3,8,6,26,3,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2021,1,Atlético-MG,15,10,3,2,27,8,32,-1,campeao,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
-2021,2,América-MG,15,9,3,3,22,11,29,-1,vice,RSSSF (classificação geral publicada),punição de pontos (Wikipédia)
+2021,1,Atlético-MG,15,10,3,2,27,8,33,0,campeao,RSSSF (classificação geral publicada),
+2021,2,América-MG,15,9,3,3,22,11,30,0,vice,RSSSF (classificação geral publicada),
 2021,3,Tombense,13,5,6,2,17,13,21,0,,RSSSF (classificação geral publicada),
 2021,4,Cruzeiro,13,6,2,5,14,9,20,0,,RSSSF (classificação geral publicada),
 2021,5,URT,11,5,1,5,8,16,16,0,,RSSSF (classificação geral publicada),

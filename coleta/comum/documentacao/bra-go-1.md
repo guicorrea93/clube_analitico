@@ -183,8 +183,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1952: União-GO -1
 - 1958: Atlético-GO -2
 - 1958: Botafogo de Goiânia -2
-- 1971: Vila Nova-GO -1
-- 1973: Novo Horizonte 2
 - 1976: Goiânia -1
 - 1977: Jataiense 2
 - 1978: Goiás 1
@@ -201,7 +199,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2001: Anápolis -10
 - 2002: Anapolina -3
 - 2002: Santa Helena -1
-- 2007: Atlético-GO -1
 
 ## 7. Correções e decisões (com o motivo)
 

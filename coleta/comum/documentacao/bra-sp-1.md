@@ -232,7 +232,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1993: Palmeiras 1
 - 1995: Portuguesa 1
 - 2005: América-SP -6
-- 2008: São Paulo -3
 
 ## 7. Correções e decisões (com o motivo)
 
