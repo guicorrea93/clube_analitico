@@ -306,7 +306,28 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 5 (AFC), bloco 1: feito em 26/12/2026.** No GitHub: 203ca9fed. A revisão das dúvidas está descrita no fim deste
+**Etapa 5 (AFC), bloco 2: feito em 29/12/2026.** Falta a revisão das dúvidas.
+- Frentes (workflow `docs/inventario/workflow-afc-bloco2.js`, 7 buscas e 1 conferência), as posições 9 a 22 do ranking:
+  Austrália; China e Hong Kong; Uzbequistão e Turcomenistão; Iraque e Jordânia; Vietnã e Camboja; Singapura e Indonésia;
+  Omã, Kuwait e Bahrein. O bloco 3 fica com as posições 23 em diante (Líbano, Índia, Quirguistão, Tajiquistão, Bangladesh,
+  Filipinas, Taipé Chinesa, Síria, Mianmar, Mongólia, Butão, Coreia do Norte, Maldivas, Palestina, Brunei, Laos, Macau,
+  Afeganistão, Nepal, Timor-Leste, Sri Lanka, Iêmen, Paquistão, Guam e Marianas do Norte).
+- Regra própria: na era soviética, o campeonato e a copa da república (Uzbequistão, Turcomenistão) entram no próprio país,
+  com o nível que tinham na pirâmide da URSS, como a Europa fez com a Ucrânia.
+- 7 arquivos: `aus`, `chn-hkg`, `uzb-tkm`, `irq-jor`, `vie-cam`, `sgp-idn` e `golfo` (235 linhas). Por país (competições /
+  partes): Austrália 57/3, China 12/2, Hong Kong 17/1, Uzbequistão 24/0, Turcomenistão 8/0, Iraque 16/0, Jordânia 7/0,
+  Vietnã 21/0, Camboja 7/0, Singapura 12/1, Indonésia 19/2, Omã 9/0, Kuwait 9/0, Bahrein 8/0. As 14 ligas principais
+  ganharam o slug do pacote.
+- Total do inventário: 3.945 linhas, com 3.606 competições e 339 partes. A AFC tem 360 competições e 24 partes; a página
+  dela tem 1,1 MB.
+- Decisões da junção, a conferência e as 98 dúvidas (78 das frentes, 12 da conferência e 8 de formato) em `duvidas.md`,
+  "Etapa 5, AFC, bloco 2".
+
+**Próximo passo:** a revisão das dúvidas do bloco 2 da AFC (um revisor e um aplicador por frente, como no bloco 1); depois,
+o bloco 3 (recado: em Brunei, não listar a Borneo Cup nem a Sultan of Selangor Cup); depois, a África (CAF), com o recado
+das Éliminatoires da zona Océan Indien.
+
+**Etapa 5 (AFC), bloco 1: feito em 26/12/2026.** No GitHub: 203ca9fed (a revisão: f9f1b40a7). A revisão das dúvidas está descrita no fim deste
 bloco.
 - Frentes (workflow `docs/inventario/workflow-afc-bloco1.js`, 7 buscas e 1 conferência): as continentais e internacionais
   da AFC (com as árabes da UAFA, pais MUNDO); Arábia Saudita; Japão; Coreia do Sul; Emirados e Catar; Irã; Tailândia e
@@ -332,9 +353,6 @@ bloco.
   Cup virou parte da AFC Challenge League (a AFC passou os dados em 24/05/2024). O Kor Royal Cup tailandês passou a liga
   de divisão 1. Ficaram 2 ABERTA (reservas dos Emirados antes de 2012; divisões de acesso de Teerã).
 
-**Próximo passo:** o bloco 2 da AFC, na ordem do ranking: Austrália, Uzbequistão, China, Iraque, Jordânia, Vietnã,
-Singapura, Indonésia e os seguintes (recado: em Singapura e em Brunei, não listar a Borneo Cup nem a Sultan of Selangor
-Cup); depois, o bloco 3; depois, a África (CAF), com o recado das Éliminatoires da zona Océan Indien.
 
 **Etapa 4 (CONCACAF), bloco 2: feito em 26/12/2026.** No GitHub: 1282a4e00. A revisão das dúvidas está descrita no fim
 deste bloco. Com ela, a CONCACAF fica fechada.

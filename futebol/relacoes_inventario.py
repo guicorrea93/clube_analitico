@@ -678,6 +678,33 @@ PARTES = {"BRA": [
      "Os títulos de 2005 a 2014 contam como da AFC Challenge League: a AFC passou os dados da President's Cup a ela "
      "(Comitê de Competições, 24/05/2024).", False),
 ],
+    # AFC, bloco 2 (29/12/2026): antecessoras que os pacotes contam no campeonato nacional
+    "AUS": [
+    ("", "National Soccer League", "A-League Men",
+     "Liga nacional australiana de 1977 a 2003/04, antecessora da A-League; sem unificação oficial da Football Australia, "
+     "mas o pacote aus-1 conta as duas como o mesmo campeonato (campeão = vencedor da Grand Final desde 1984).", True),
+],
+    "CHN": [
+    ("", "Chinese Jia-A League", "Chinese Super League",
+     "1ª divisão da China de 1987 a 2003, que em 2004 virou a Super League; a lista de campeões e o pacote chn-1 a contam "
+     "como o mesmo campeonato.", True),
+    ("", "Chinese National Football League", "Chinese Super League",
+     "Campeonato nacional da CFA de 1951 a 1986, da era amadora; a lista de campeões e o pacote chn-1 o contam como o mesmo "
+     "campeonato da China.", True),
+],
+    "SGP": [
+    ("", "FAS Premier League", "Singapore Premier League",
+     "1ª divisão semiprofissional da FAS de 1988 a 1995, antes da S.League; o pacote sgp-1 e a RSSSF a tratam como o mesmo "
+     "campeonato de Singapura.", True),
+],
+    "IDN": [
+    ("", "Liga Indonesia Premier Division", "Super League",
+     "A Divisi Utama, 1ª divisão de 1994/95 a 2007; o pacote idn-1 e a RSSSF a contam como o mesmo campeonato indonésio que a "
+     "Indonesia Super League, a Liga 1 e a Super League.", True),
+    ("", "Galatama", "Super League",
+     "Liga semiprofissional da PSSI de 1979/80 a 1993/94; o pacote idn-1 e a RSSSF a contam como o mesmo campeonato "
+     "indonésio (a Perserikatan, que corria em paralelo, fica de fora da contagem).", True),
+],
 }
 
 # turnos cujo pai não é a 1ª divisão da subdivisão (ou a 1ª nacional): (UF ou "", turno) -> nome do pai
@@ -701,4 +728,7 @@ PAI_DO_TURNO = {"BRA": {("RJ", "Taça Santos Dumont"): "Campeonato Carioca - Sé
                         ("", "National Semi-professional Football League autumn season"): "National Semi-professional Football League",
                         ("", "Korea National League championship playoff"): "Korea National League",
                         ("", "K5 League Championship"): "K5 League",
-                        ("", "K3 League championship playoff"): "K3 League (2007-2019)"}}
+                        ("", "K3 League championship playoff"): "K3 League (2007-2019)"},
+                # AFC, bloco 2 (29/12/2026)
+                "AUS": {("", "NSL Premiership"): "National Soccer League"},
+                "HKG": {("", "Hong Kong First Division Grand Final"): "Hong Kong First Division League"}}
