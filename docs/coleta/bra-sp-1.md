@@ -143,10 +143,10 @@ como na RSSSF.
 | 1998 | RSSSF + ogol | 16 | 138 (126) | 480 | 0 | 5 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 16 | 174 (174) | 589 | 3 | 4 / 1 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 17 | 171 (170) | 535 | 15 | 9 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 16 | 126 (126) | 459 | 437 | 0 / 6 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 16 | 126 (126) | 459 | 451 | 0 / 6 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 13 | 134 (132) | 425 | 0 | 0 / 1 | Ituano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 22 | 111 (109) | 363 | 220 | 2 / 2 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 21 | 111 (110) | 357 | 326 | 2 / 0 | São Caetano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 22 | 111 (109) | 363 | 246 | 2 / 2 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 21 | 111 (110) | 357 | 350 | 2 / 0 | São Caetano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 20 | 190 (190) | 610 | 0 | 0 / 1 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 20 | 190 (190) | 571 | 0 | 0 / 1 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 20 | 196 (196) | 591 | 0 | 1 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -164,10 +164,10 @@ como na RSSSF.
 | 2019 | RSSSF + ogol | 16 | 110 (121) | 232 | 227 | 11 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 16 | 104 (110) | 227 | 224 | 5 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 16 | 104 (109) | 235 | 232 | 5 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 16 | 104 (109) | 246 | 84 | 6 / 1 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 16 | 104 (109) | 246 | 240 | 6 / 1 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 16 | 104 (109) | 230 | 222 | 5 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 16 | 104 (104) | 230 | 79 | 4 / 2 | Palmeiras | RSSSF (classificação geral publicada) |
-| 2025 | RSSSF + ogol | 16 | 104 (104) | 252 | 25 | 0 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 16 | 104 (104) | 230 | 219 | 4 / 2 | Palmeiras | RSSSF (classificação geral publicada) |
+| 2025 | RSSSF + ogol | 16 | 104 (104) | 252 | 119 | 0 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2026 | ogol | 16 | 72 (72) | 168 | 0 | 0 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano

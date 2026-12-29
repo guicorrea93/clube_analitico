@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 102, de 1924 a 2026; sem nenhum jogo: 1925, 1926, 1928, 1933, 1934, 1943, 1945.
-- **Jogos:** 10376; **gols:** 25919; **gols com autor:** 4177 (16%); **cartões:** 0.
+- **Jogos:** 10376; **gols:** 25919; **gols com autor:** 4191 (16%); **cartões:** 0.
 - **Clubes:** 125; **artilheiros:** 79 temporadas com artilheiro (95 linhas, com empates).
 - **Classificação final:** 95 temporadas; **rodada a rodada:** 22 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1212 linhas.
@@ -231,7 +231,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 46 no total; quem mais teve: Brusque (3), Marcílio Dias (3), Juventus Jaraguá (3), Camboriú (3), Figueirense (2), Internacional-SC (2), Imbituba (2), Joinville (2).
+**Rebaixamentos:** 47 no total; quem mais teve: Marcílio Dias (4), Brusque (3), Juventus Jaraguá (3), Camboriú (3), Figueirense (2), Internacional-SC (2), Imbituba (2), Joinville (2).
 
 **Punições em pontos:**
 
@@ -248,8 +248,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2001: Criciúma 1
 - 2001: Tubarão FC 1
 - 2007: Próspera -12
-- 2008: Juventus Jaraguá -3
 - 2008: Guarani-SC -1
+- 2008: Juventus Jaraguá -3
 - 2009: Avaí 1
 - 2009: Criciúma 1
 - 2011: Imbituba -4

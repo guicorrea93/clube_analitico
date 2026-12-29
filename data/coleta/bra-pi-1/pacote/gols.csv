@@ -672,6 +672,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0028,Caiçara,Brinquedo,,,normal,RSSSF
 2004-0028,Piauí,Oclésio,,,normal,RSSSF
 2004-0028,Piauí,Zé Rodrigues,,,normal,RSSSF
+2004-0029,River-PI,Júnior Paulista,,,normal,RSSSF
+2004-0029,River-PI,Sílvio,,,normal,RSSSF
+2004-0031,River-PI,Sílvio,60,,penalti,RSSSF
+2004-0031,River-PI,Sílvio,82,,normal,RSSSF
+2004-0031,Piauí,Roberto,32,,normal,RSSSF
 2004-0035,River-PI,Ivair,,,normal,RSSSF
 2004-0036,Parnaíba,Gleyson,90,1,normal,RSSSF
 2004-0037,Oeiras AC,Robson,,,normal,RSSSF
@@ -722,6 +727,24 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0062,Flamengo-PI,Cleber,,,normal,RSSSF
 2004-0062,Flamengo-PI,Luciano,,,normal,RSSSF
 2004-0062,Piauí,Zé Rodrigues,,,normal,RSSSF
+2004-0063,Parnaíba,Alcimar,39,,penalti,RSSSF
+2004-0064,Flamengo-PI,Neném,46,,normal,RSSSF
+2004-0064,Flamengo-PI,Niel,61,,normal,RSSSF
+2004-0064,4 de Julho,Cristóvão,35,,normal,RSSSF
+2004-0064,4 de Julho,Lira,60,,normal,RSSSF
+2004-0065,River-PI,Sílvio p,,,normal,RSSSF
+2004-0065,River-PI,Maradona,,,normal,RSSSF
+2004-0065,Parnaíba,Alcimar p,,,normal,RSSSF
+2004-0065,Parnaíba,Rocha,,,normal,RSSSF
+2004-0066,4 de Julho,Cebolinha,,,normal,RSSSF
+2004-0066,Flamengo-PI,Luciano,,,normal,RSSSF
+2004-0066,Flamengo-PI,Neném,,,normal,RSSSF
+2004-0066,Flamengo-PI,Neném,,,normal,RSSSF
+2004-0067,Flamengo-PI,Max,,,normal,RSSSF
+2004-0067,Parnaíba,Alcimar,,,normal,RSSSF
+2004-0068,Parnaíba,Jean,13,,normal,RSSSF
+2004-0068,Parnaíba,Tony,112,,normal,RSSSF
+2004-0068,Flamengo-PI,Max,46,,normal,RSSSF
 2005-0004,River-PI,Cipó,,,normal,RSSSF
 2005-0004,River-PI,Paulinho,,,normal,RSSSF
 2005-0004,River-PI,Jean Maranhense,,,normal,RSSSF
@@ -752,6 +775,29 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0026,Piauí,Neném,16,,normal,RSSSF
 2005-0026,Piauí,Neném,77,,normal,RSSSF
 2005-0026,Piauí,Antonio Carlos,23,,normal,RSSSF
+2005-0029,Comercial-PI,Preto,23,,normal,RSSSF
+2005-0029,Comercial-PI,Oclésio,30,,normal,RSSSF
+2005-0029,Comercial-PI,Oclésio,90,,normal,RSSSF
+2005-0029,Comercial-PI,Maurení,90,3,normal,RSSSF
+2005-0030,Caiçara,Cleiton,,,normal,RSSSF
+2005-0030,Piauí,Neném,,,normal,RSSSF
+2005-0031,River-PI,Nogueira,,,normal,RSSSF
+2005-0031,River-PI,Nogueira,,,normal,RSSSF
+2005-0031,River-PI,Júnior Cearense,,,normal,RSSSF
+2005-0031,River-PI,Cosme,,,normal,RSSSF
+2005-0031,Comercial-PI,Jóbson,,,normal,RSSSF
+2005-0031,Comercial-PI,Oclésio,,,normal,RSSSF
+2005-0032,Piauí,Marcelo,,,normal,RSSSF
+2005-0032,Piauí,Marcelo,,,normal,RSSSF
+2005-0032,Piauí,Alisson,,,normal,RSSSF
+2005-0032,Piauí,Mazinho,,,normal,RSSSF
+2005-0032,Caiçara,Veloso,,,normal,RSSSF
+2005-0032,Caiçara,Veloso,,,normal,RSSSF
+2005-0033,Piauí,Alisson,,,normal,RSSSF
+2005-0034,Piauí,Marcelo,,,normal,RSSSF
+2005-0034,Piauí,Marcelo,,,normal,RSSSF
+2005-0034,Piauí,Mazinho,,,normal,RSSSF
+2005-0034,River-PI,Marquinhos,,,normal,RSSSF
 2005-0042,River-PI,Paulinho Guerreiro,64,,normal,RSSSF
 2005-0042,River-PI,Salomão,82,,normal,RSSSF
 2005-0042,Comercial-PI,Marcelinho,45,1,normal,RSSSF

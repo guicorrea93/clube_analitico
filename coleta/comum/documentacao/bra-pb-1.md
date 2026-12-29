@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 104, de 1919 a 2026; sem nenhum jogo: 1920, 1921, 1924, 1925, 1926, 1927.
-- **Jogos:** 7844; **gols:** 22154; **gols com autor:** 2599 (12%); **cartões:** 0.
+- **Jogos:** 7844; **gols:** 22154; **gols com autor:** 2630 (12%); **cartões:** 0.
 - **Clubes:** 76; **artilheiros:** 57 temporadas com artilheiro (58 linhas, com empates).
 - **Classificação final:** 98 temporadas; **rodada a rodada:** 43 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2278 linhas.
@@ -42,7 +42,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 845 | 100% | 0% | 33% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1361 | 100% | 0% | 55% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 2012 | 100% | 0% | 74% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 914 | 100% | 19% | 85% | 0% | 0% | 0% | 20% | 0.0 |
+| 2000s | 914 | 100% | 19% | 85% | 0% | 0% | 0% | 21% | 0.0 |
 | 2010s | 932 | 100% | 99% | 88% | 0% | 0% | 0% | 66% | 0.0 |
 | 2020s | 342 | 100% | 100% | 75% | 15% | 0% | 0% | 45% | 0.0 |
 

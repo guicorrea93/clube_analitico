@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 129, de 1906 a 2026.
-- **Jogos:** 14087; **gols:** 44170; **gols com autor:** 3400 (8%); **cartões:** 0.
+- **Jogos:** 14087; **gols:** 44170; **gols com autor:** 3419 (8%); **cartões:** 0.
 - **Clubes:** 84; **artilheiros:** 119 temporadas com artilheiro (128 linhas, com empates).
 - **Classificação final:** 129 temporadas; **rodada a rodada:** 30 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2559 linhas.
@@ -43,7 +43,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 1617 | 100% | 2% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 1504 | 100% | 4% | 18% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 1665 | 100% | 2% | 36% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 1059 | 100% | 60% | 94% | 0% | 0% | 0% | 6% | 0.0 |
+| 2000s | 1059 | 100% | 60% | 94% | 0% | 0% | 0% | 7% | 0.0 |
 | 2010s | 1208 | 100% | 100% | 89% | 0% | 0% | 0% | 74% | 0.0 |
 | 2020s | 589 | 100% | 100% | 61% | 0% | 0% | 0% | 27% | 0.0 |
 

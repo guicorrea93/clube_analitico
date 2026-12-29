@@ -6,7 +6,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 - **Edições:** 71, de 1959 a 2026; sem nenhum jogo: 1964, 1964 Amador, 1965, 1965 Amador, 1966 Amador, 1968, 1969, 1983, 1985, 1990, 1991, 1992, 1993.
 - **Jogos:** 4103; **gols:** 10678; **gols com autor:** 3886 (36%); **cartões:** 0.
-- **Clubes:** 75; **artilheiros:** 62 temporadas com artilheiro (71 linhas, com empates).
+- **Clubes:** 74; **artilheiros:** 62 temporadas com artilheiro (71 linhas, com empates).
 - **Classificação final:** 58 temporadas; **rodada a rodada:** 32 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 916 linhas.
 - **No banco (`db/futebol.db`):** sim (71 edições, 4103 jogos).
@@ -204,7 +204,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 46 no total; quem mais teve: Luziânia (4), Brasília (4), Braz FC (3), Formosa (3), Dom Pedro (3), Sobradinho (3), Bandeirante-DF (2), Planaltina (2).
+**Rebaixamentos:** 46 no total; quem mais teve: Luziânia (4), Real Brasília (4), Brasília (4), Braz FC (3), Formosa (3), Sobradinho (3), Bandeirante-DF (2), Planaltina (2).
 
 **Punições em pontos:**
 
@@ -239,6 +239,17 @@ Registradas nos módulos de `coleta/bra-df-1/`; cada uma também aparece no rela
 
 ### Clube trocado pelo ogol numa temporada (código -> código) (`importar.CORRIGE_OGOL`)
 
+- **2016 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2017 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2018 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2019 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2020 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2021 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2022 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2023 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2024 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2025 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2026 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
 - **2008 · 3508:** [64527] o ogol tem o Unaí EC duas vezes (3508, "Paracatu"; 64527): um clube só (páginas de 2014 e 2020; as duas fichas com a fundação em 05/06/1966)
 - **2013 · 3508:** [64527] o ogol tem o Unaí EC duas vezes (3508, "Paracatu"; 64527): um clube só (páginas de 2014 e 2020; as duas fichas com a fundação em 05/06/1966)
 - **2014 · 3508:** [64527] o ogol tem o Unaí EC duas vezes (3508, "Paracatu"; 64527): um clube só (páginas de 2014 e 2020; as duas fichas com a fundação em 05/06/1966)

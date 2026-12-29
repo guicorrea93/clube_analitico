@@ -1,5 +1,5 @@
 clube,regiao,cidade,pais,nomes_fonte
-13 De Maio,MG,Frutal,BRA,ogol:13 De Maio:1976|rsssf:13 de Maio:1976
+13 de Maio,MG,Frutal,BRA,ogol:13 De Maio:1976|rsssf:13 de Maio:1976
 Acesita,MG,Timóteo,BRA,ogol:Acesita:1970|rsssf:Acesita:1970
 Aeroporto,MG,Belo Horizonte,BRA,ogol:Aeroporto:1941-1942|rsssf:Aeroporto:1941
 Alfenense,MG,Alfenas,BRA,ogol:Alfenense:1980-1994|rsssf:Alfenense:1980-1994
@@ -12,7 +12,7 @@ Arsenal-MG,MG,Santa Luzia,BRA,ogol:Arsenal-MG:1976|rsssf:Arsenal:1976
 Asas,MG,Lagoa Santa,BRA,ogol:Asas:1952-1959|rsssf:Asas:1952-1959
 Ateneu,MG,Montes Claros,BRA,ogol:Ateneu:1979-1980|rsssf:Ateneu:1979-1980
 Athletic Club,MG,São João Del Rei,BRA,ogol:Athletic-MG:1970-2026|rsssf:Athletic:2021-2026|rsssf:Athletic Club:1970
-Atl. Três Corações,MG,Três Corações,BRA,ogol:Atl. Três Corações:1970-1994|rsssf:Atlético-TC:1970-1987|rsssf:Atlético/TC:1980-1994
+Atlético Três Corações,MG,Três Corações,BRA,ogol:Atl. Três Corações:1970-1994|rsssf:Atlético-TC:1970-1987|rsssf:Atlético/TC:1980-1994
 Atlético-MG,MG,Belo Horizonte,BRA,ogol:Atlético Mineiro:1915-2026|rsssf:Atletico:1997-2014|rsssf:Atlético:1915-2026|rsssf:Atlético-TC:1970-1987|rsssf:Atlético/BH:1980-1994|rsssf:Atlético/TC:1980-1994|rsssf:Atético:2003
 Aymorés,MG,Ubá,BRA,ogol:Aymorés:2025|rsssf:Aymorés:2025
 Bela Vista-MG,MG,Sete Lagoas,BRA,ogol:Bela Vista-MG:1958-1962|rsssf:Bela Vista:1958-1962
@@ -42,10 +42,10 @@ Funorte,MG,Montes Claros,BRA,ogol:Funorte:2011|rsssf:Funorte:2011
 Grêmio Calafate,MG,Belo Horizonte,BRA,ogol:Grêmio Calafate:1932 AMEG|rsssf:Grêmio Calafate:1932 AMEG
 Guarani-MG,MG,Divinópolis,BRA,ogol:Guarani-MG:1958-2019|rsssf:Guarani:1958-2019
 Guarany B. Horizonte,MG,Belo Horizonte,BRA,ogol:Guarany B. Horizonte:1920-1932 LMDT|rsssf:Guarany:1920-1932 LMDT
-Hellênico-MG,MG,,BRA,rsssf:Hellênico:1921
+Hellênico-MG,MG,Belo Horizonte,BRA,rsssf:Hellênico:1921
 Hygienicos,MG,Belo Horizonte,BRA,ogol:Hygienicos:1915-1916|rsssf:Hygienicos:1915-1916|rsssf:Hygiênicos:1915-1916
 Independente-MG,MG,Uberaba,BRA,ogol:Independente-MG:1968-1973|rsssf:Independente:1968-1973
-Ipanema,MG,,BRA,rsssf:Ipanema:1921
+Ipanema,MG,Belo Horizonte,BRA,rsssf:Ipanema:1921
 Ipatinga,MG,Ipatinga,BRA,ogol:Ipatinga:2000-2024|rsssf:Ipatinga:2000-2024
 Ipiranga,MG,Manhuaçu,BRA,ogol:Ipiranga:1991-2000|rsssf:Ipiranga:1991-2000
 Itabirito FC,MG,Itabirito,BRA,ogol:Itabirito FC:2024-2026|rsssf:Itabirito:2024-2026
@@ -58,8 +58,8 @@ Metalusina,MG,Barão de Cocais,BRA,ogol:Metalusina:1946-1960|rsssf:Metalusina:19
 Minas Boca,MG,Sete Lagoas,BRA,ogol:Minas Boca:2014|rsssf:Minas:2014
 Minas EC,MG,Boa Esperança,BRA,ogol:Minas EC:1988|rsssf:Minas EC:1988
 Montes Claros,MG,Montes Claros,BRA,ogol:Montes Claros:1997-1998|rsssf:Montes Claros:1997-1998
-Nacional Atl. Muriaé,MG,Muriaé,BRA,ogol:Nacional Atl. Muriaé:1970-1980|rsssf:Nacional:1977|rsssf:Nacional-M:1970-1978|rsssf:Nacional/M:1979-1980
 Nacional Uberaba,MG,Uberaba,BRA,ogol:Nacional Uberaba:1964-2003|rsssf:Nacional:1964-2003|rsssf:Nacional-U:1971-1990|rsssf:Nacional/U:1979-1980
+Nacional de Muriaé,MG,Muriaé,BRA,ogol:Nacional Atl. Muriaé:1970-1980|rsssf:Nacional:1977|rsssf:Nacional-M:1970-1978|rsssf:Nacional/M:1979-1980
 Nacional-MG,MG,Nova Serrana,BRA,ogol:Nacional N. Serrana:2012|ogol:Nacional-MG:2013-2014|rsssf:Nacional:2012-2014|rsssf:Nacional/NS:2013
 North Esporte Clube,MG,Montes Claros,BRA,ogol:North Esporte Clube:2026|rsssf:North:2026
 Olympic-MG,MG,Barbacena,BRA,ogol:Olympic:1970-1971|rsssf:Olympic:1970-1971

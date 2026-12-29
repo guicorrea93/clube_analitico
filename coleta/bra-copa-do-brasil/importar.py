@@ -108,6 +108,8 @@ def _sim(a: str, b: str) -> float:
 
 # código de clube errado no calendário do ogol: (ano, código errado) -> (código certo, motivo)
 CORRIGE_OGOL: dict[tuple[int, str], tuple[str, str]] = {
+    # D-187 A (BRDF1-009): o Real Brasília (115301) é o Dom Pedro (3228), um cadastro só
+    **{(_a, "115301"): ("3228", "D-187 A: o Real Brasília é o Dom Pedro II, de 1996") for _a in range(2016, 2027)},
     (2007, "3374"): ("3373", "o Operário de 2007 é o Operário FC Ltda (2002, hoje Várzea Grande EC), campeão mato-grossense de "
                              "2006; o ogol põe o Operário-MS (revisão CL-003; pesquisa de 21/11/2026)"),
     (1995, "3373"): ("36613", "em 1995 o Operário de Várzea Grande era o CEOV (revisão CL-007)"),

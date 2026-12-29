@@ -27,119 +27,119 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1915 | RSSSF + ogol | 5 | 16 (16) | 43 | 31 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1915 | RSSSF + ogol | 5 | 16 (16) | 43 | 31 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1916 | RSSSF + ogol | 6 | 20 (20) | 55 | 40 | 1 / 0 | América-MG | RSSSF (classificação geral publicada) |
 | 1917 | RSSSF + ogol | 5 | 20 (20) | 36 | 17 | 1 / 0 | América-MG | RSSSF (classificação geral publicada) |
-| 1918 | RSSSF + ogol | 5 | 17 (17) | 50 | 39 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1919 | RSSSF + ogol | 4 | 12 (11) | 39 | 8 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1920 | RSSSF + ogol | 6 | 32 (32) | 141 | 81 | 1 / 0 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1921 | RSSSF + ogol | 12 | 48 (42) | 180 | 97 | 1 / 0 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1922 | RSSSF + ogol | 7 | 43 (43) | 129 | 62 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1923 | RSSSF + ogol | 7 | 19 (21) | 70 | 24 | 0 / 2 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1918 | RSSSF + ogol | 5 | 17 (17) | 50 | 39 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1919 | RSSSF + ogol | 4 | 12 (11) | 39 | 8 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1920 | RSSSF + ogol | 6 | 32 (32) | 141 | 81 | 1 / 0 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1921 | RSSSF + ogol | 12 | 48 (42) | 180 | 97 | 1 / 0 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1922 | RSSSF + ogol | 7 | 43 (43) | 129 | 62 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1923 | RSSSF + ogol | 7 | 19 (21) | 70 | 24 | 0 / 2 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1924 | RSSSF + ogol | 5 | 7 (4) | 22 | 0 | 1 / 0 | América-MG | RSSSF (classificação geral publicada) |
-| 1925 | RSSSF | 6 | 4 (0) | 13 | 6 | 0 / 0 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1926 | RSSSF + ogol | 6 | 31 (36) | 155 | 0 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1927 | RSSSF + ogol | 11 | 58 (59) | 296 | 178 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1928 | RSSSF + ogol | 9 | 72 (72) | 423 | 349 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1929 | RSSSF + ogol | 10 | 63 (57) | 364 | 315 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1930 | RSSSF + ogol | 7 | 42 (52) | 243 | 219 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1931 | RSSSF + ogol | 5 | 22 (55) | 124 | 110 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1932 LMDT | RSSSF + ogol | 8 | 56 (56) | 249 | 220 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1932 AMEG | RSSSF + ogol | 6 | 30 (30) | 126 | 0 | 0 / 1 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1933 | RSSSF + ogol | 9 | 72 (68) | 291 | 261 | 0 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1934 | RSSSF + ogol | 8 | 43 (43) | 174 | 147 | 1 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1925 | RSSSF | 6 | 4 (0) | 13 | 6 | 0 / 0 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1926 | RSSSF + ogol | 6 | 31 (36) | 155 | 0 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1927 | RSSSF + ogol | 11 | 58 (59) | 296 | 178 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1928 | RSSSF + ogol | 9 | 72 (72) | 423 | 349 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1929 | RSSSF + ogol | 10 | 63 (57) | 364 | 315 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1930 | RSSSF + ogol | 7 | 42 (52) | 243 | 219 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1931 | RSSSF + ogol | 5 | 22 (55) | 124 | 110 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1932 LMDT | RSSSF + ogol | 8 | 56 (56) | 249 | 220 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1932 AMEG | RSSSF + ogol | 6 | 30 (30) | 126 | 0 | 0 / 1 | Villa Nova-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1933 | RSSSF + ogol | 9 | 72 (68) | 291 | 261 | 0 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1934 | RSSSF + ogol | 8 | 43 (43) | 174 | 147 | 1 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1935 | RSSSF + ogol | 6 | 30 (30) | 141 | 129 | 1 / 0 | Villa Nova-MG | RSSSF (classificação geral publicada) |
-| 1936 | RSSSF + ogol | 3 | 9 (36) | 57 | 57 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1937 | RSSSF + ogol | 6 | 33 (32) | 96 | 92 | 0 / 1 | Siderúrgica | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1938 | RSSSF + ogol | 6 | 45 (45) | 142 | 132 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1939 | RSSSF + ogol | 6 | 44 (45) | 129 | 114 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1940 | RSSSF + ogol | 5 | 23 (30) | 82 | 77 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1941 | RSSSF + ogol | 7 | 52 (52) | 217 | 214 | 1 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1936 | RSSSF + ogol | 3 | 9 (36) | 57 | 57 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1937 | RSSSF + ogol | 6 | 33 (32) | 96 | 92 | 0 / 1 | Siderúrgica | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1938 | RSSSF + ogol | 6 | 45 (45) | 142 | 132 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1939 | RSSSF + ogol | 6 | 44 (45) | 129 | 114 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1940 | RSSSF + ogol | 5 | 23 (30) | 82 | 77 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1941 | RSSSF + ogol | 7 | 52 (52) | 217 | 214 | 1 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1942 | RSSSF + ogol | 6 | 30 (36) | 105 | 89 | 1 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1943 | RSSSF + ogol | 6 | 30 (30) | 105 | 97 | 1 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
-| 1944 | RSSSF + ogol | 6 | 45 (45) | 156 | 150 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1945 | RSSSF + ogol | 7 | 63 (63) | 238 | 230 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1946 | RSSSF + ogol | 7 | 63 (63) | 216 | 214 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1947 | RSSSF + ogol | 7 | 42 (42) | 174 | 158 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1948 | RSSSF + ogol | 7 | 63 (63) | 221 | 207 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1949 | RSSSF + ogol | 7 | 63 (63) | 228 | 209 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1944 | RSSSF + ogol | 6 | 45 (45) | 156 | 150 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1945 | RSSSF + ogol | 7 | 63 (63) | 238 | 230 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1946 | RSSSF + ogol | 7 | 63 (63) | 216 | 214 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1947 | RSSSF + ogol | 7 | 42 (42) | 174 | 158 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1948 | RSSSF + ogol | 7 | 63 (63) | 221 | 207 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1949 | RSSSF + ogol | 7 | 63 (63) | 228 | 209 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1950 | RSSSF + ogol | 7 | 42 (42) | 182 | 179 | 1 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1951 | RSSSF + ogol | 8 | 59 (59) | 203 | 203 | 3 / 0 | Villa Nova-MG | RSSSF (classificação geral publicada) |
-| 1952 | RSSSF + ogol | 9 | 74 (73) | 268 | 268 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1953 | RSSSF + ogol | 10 | 93 (93) | 328 | 314 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1954 | RSSSF + ogol | 9 | 98 (97) | 310 | 293 | 3 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1955 | RSSSF + ogol | 9 | 92 (92) | 308 | 286 | 3 / 3 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1956 | RSSSF + ogol | 10 | 96 (96) | 322 | 320 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1957 | RSSSF + ogol | 10 | 96 (96) | 312 | 253 | 1 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1958 | RSSSF + ogol | 16 | 182 (182) | 629 | 603 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1959 | RSSSF + ogol | 17 | 194 (194) | 636 | 625 | 4 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1960 | RSSSF + ogol | 16 | 240 (240) | 771 | 757 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1961 | RSSSF + ogol | 14 | 185 (185) | 552 | 550 | 0 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1962 | RSSSF + ogol | 12 | 135 (135) | 373 | 365 | 1 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1963 | RSSSF + ogol | 12 | 132 (132) | 315 | 299 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1952 | RSSSF + ogol | 9 | 74 (73) | 268 | 268 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1953 | RSSSF + ogol | 10 | 93 (93) | 328 | 314 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1954 | RSSSF + ogol | 9 | 98 (97) | 310 | 293 | 3 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1955 | RSSSF + ogol | 9 | 92 (92) | 308 | 286 | 3 / 3 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1956 | RSSSF + ogol | 10 | 96 (96) | 322 | 320 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1957 | RSSSF + ogol | 10 | 96 (96) | 312 | 253 | 1 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1958 | RSSSF + ogol | 16 | 182 (182) | 629 | 603 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1959 | RSSSF + ogol | 17 | 194 (194) | 636 | 625 | 4 / 0 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1960 | RSSSF + ogol | 16 | 240 (240) | 771 | 757 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1961 | RSSSF + ogol | 14 | 185 (185) | 552 | 550 | 0 / 2 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1962 | RSSSF + ogol | 12 | 135 (135) | 373 | 365 | 1 / 0 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1963 | RSSSF + ogol | 12 | 132 (132) | 315 | 299 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1964 | RSSSF + ogol | 12 | 132 (132) | 352 | 343 | 1 / 0 | Siderúrgica | RSSSF (classificação geral publicada) |
-| 1965 | RSSSF + ogol | 12 | 132 (132) | 441 | 419 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1966 | RSSSF + ogol | 12 | 132 (132) | 383 | 380 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1967 | RSSSF + ogol | 12 | 134 (134) | 385 | 385 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1965 | RSSSF + ogol | 12 | 132 (132) | 441 | 419 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1966 | RSSSF + ogol | 12 | 132 (132) | 383 | 380 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1967 | RSSSF + ogol | 12 | 134 (134) | 385 | 385 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1968 | RSSSF + ogol | 12 | 132 (132) | 347 | 328 | 1 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 1969 | RSSSF + ogol | 16 | 240 (240) | 636 | 610 | 1 / 2 | Cruzeiro | RSSSF (classificação geral publicada) |
-| 1970 | RSSSF + ogol | 28 | 300 (300) | 771 | 694 | 2 / 4 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1971 | RSSSF + ogol | 21 | 177 (177) | 388 | 347 | 4 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1972 | RSSSF + ogol | 20 | 157 (157) | 348 | 306 | 5 / 4 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF + ogol | 16 | 125 (125) | 270 | 205 | 6 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF + ogol | 14 | 126 (126) | 299 | 286 | 3 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1975 | RSSSF + ogol | 16 | 106 (106) | 249 | 228 | 1 / 4 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1976 | RSSSF + ogol | 23 | 189 (251) | 468 | 445 | 5 / 7 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1977 | RSSSF + ogol | 12 | 135 (135) | 275 | 266 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1978 | RSSSF + ogol | 12 | 144 (144) | 301 | 299 | 1 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1979 | RSSSF + ogol | 16 | 273 (273) | 651 | 644 | 0 / 5 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1980 | RSSSF + ogol | 21 | 119 (119) | 289 | 273 | 4 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1981 | RSSSF + ogol | 12 | 162 (162) | 343 | 312 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1982 | RSSSF + ogol | 12 | 200 (201) | 393 | 366 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1983 | RSSSF + ogol | 12 | 191 (191) | 418 | 412 | 1 / 5 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1984 | RSSSF + ogol | 14 | 194 (194) | 375 | 373 | 3 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF + ogol | 14 | 210 (207) | 371 | 236 | 1 / 4 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF + ogol | 16 | 240 (240) | 500 | 264 | 0 / 4 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1987 | RSSSF + ogol | 16 | 248 (248) | 429 | 421 | 0 / 4 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF + ogol | 16 | 240 (240) | 522 | 2 | 1 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1989 | RSSSF + ogol | 17 | 192 (188) | 409 | 0 | 5 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF + ogol | 18 | 307 (307) | 686 | 1 | 2 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1970 | RSSSF + ogol | 28 | 300 (300) | 771 | 694 | 2 / 4 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1971 | RSSSF + ogol | 21 | 177 (177) | 388 | 347 | 4 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1972 | RSSSF + ogol | 20 | 157 (157) | 348 | 306 | 5 / 4 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1973 | RSSSF + ogol | 16 | 125 (125) | 270 | 205 | 6 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1974 | RSSSF + ogol | 14 | 126 (126) | 299 | 286 | 3 / 2 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1975 | RSSSF + ogol | 16 | 106 (106) | 249 | 228 | 1 / 4 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1976 | RSSSF + ogol | 23 | 189 (251) | 468 | 445 | 5 / 7 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1977 | RSSSF + ogol | 12 | 135 (135) | 275 | 266 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1978 | RSSSF + ogol | 12 | 144 (144) | 301 | 299 | 1 / 2 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1979 | RSSSF + ogol | 16 | 273 (273) | 651 | 644 | 0 / 5 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1980 | RSSSF + ogol | 21 | 119 (119) | 289 | 273 | 4 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1981 | RSSSF + ogol | 12 | 162 (162) | 343 | 312 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1982 | RSSSF + ogol | 12 | 200 (201) | 393 | 366 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1983 | RSSSF + ogol | 12 | 191 (191) | 418 | 412 | 1 / 5 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1984 | RSSSF + ogol | 14 | 194 (194) | 375 | 373 | 3 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1985 | RSSSF + ogol | 14 | 210 (207) | 371 | 236 | 1 / 4 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1986 | RSSSF + ogol | 16 | 240 (240) | 500 | 264 | 0 / 4 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1987 | RSSSF + ogol | 16 | 248 (248) | 429 | 421 | 0 / 4 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1988 | RSSSF + ogol | 16 | 240 (240) | 522 | 2 | 1 / 2 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1989 | RSSSF + ogol | 17 | 192 (188) | 409 | 0 | 5 / 2 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1990 | RSSSF + ogol | 18 | 307 (307) | 686 | 1 | 2 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1991 | RSSSF + ogol | 24 | 288 (288) | 553 | 0 | 8 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
-| 1992 | RSSSF + ogol | 24 | 209 (209) | 456 | 194 | 6 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1993 | RSSSF + ogol | 23 | 185 (185) | 406 | 153 | 6 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF + ogol | 24 | 209 (209) | 456 | 194 | 6 / 0 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1993 | RSSSF + ogol | 23 | 185 (185) | 406 | 153 | 6 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1994 | RSSSF + ogol | 12 | 132 (132) | 334 | 0 | 1 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF + ogol | 12 | 132 (132) | 302 | 4 | 4 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
-| 1996 | RSSSF + ogol | 13 | 186 (186) | 445 | 1 | 3 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 12 | 146 (146) | 375 | 0 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF + ogol | 12 | 110 (110) | 282 | 5 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF + ogol | 12 | 127 (127) | 312 | 312 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 12 | 114 (114) | 327 | 327 | 1 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 12 | 92 (92) | 243 | 232 | 2 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF + ogol | 13 | 186 (186) | 445 | 1 | 3 / 2 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1997 | RSSSF + ogol | 12 | 146 (146) | 375 | 0 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1998 | RSSSF + ogol | 12 | 110 (110) | 282 | 5 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1999 | RSSSF + ogol | 12 | 127 (127) | 312 | 312 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2000 | RSSSF + ogol | 12 | 114 (114) | 327 | 327 | 1 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2001 | RSSSF + ogol | 12 | 92 (92) | 243 | 232 | 2 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2002 | RSSSF + ogol | 8 | 56 (56) | 155 | 149 | 2 / 0 | Caldense | RSSSF (classificação geral publicada) |
 | 2003 | RSSSF + ogol | 13 | 78 (78) | 252 | 250 | 0 / 1 | Cruzeiro | RSSSF (classificação geral publicada) |
-| 2004 | RSSSF + ogol | 14 | 97 (97) | 293 | 275 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 12 | 72 (72) | 208 | 208 | 1 / 0 | Ipatinga | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 12 | 72 (72) | 218 | 214 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 14 | 97 (97) | 293 | 275 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2005 | RSSSF + ogol | 12 | 72 (72) | 208 | 208 | 1 / 0 | Ipatinga | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2006 | RSSSF + ogol | 12 | 72 (72) | 218 | 214 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2007 | RSSSF + ogol | 12 | 72 (72) | 201 | 201 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 12 | 72 (72) | 208 | 208 | 2 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 12 | 80 (80) | 220 | 220 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 12 | 80 (80) | 220 | 220 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2010 | RSSSF + ogol | 12 | 80 (80) | 248 | 248 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 12 | 72 (72) | 246 | 211 | 2 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 12 | 72 (72) | 195 | 190 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
-| 2013 | RSSSF + ogol | 12 | 72 (72) | 209 | 197 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 12 | 72 (72) | 209 | 197 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2014 | RSSSF + ogol | 12 | 72 (72) | 168 | 165 | 2 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 2015 | RSSSF + ogol | 12 | 72 (72) | 156 | 156 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
-| 2016 | RSSSF + ogol | 12 | 72 (72) | 173 | 168 | 1 / 2 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 12 | 72 (72) | 173 | 168 | 1 / 2 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2017 | RSSSF + ogol | 12 | 72 (72) | 160 | 155 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 2018 | RSSSF + ogol | 12 | 76 (76) | 164 | 157 | 0 / 2 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 2019 | RSSSF + ogol | 12 | 76 (76) | 194 | 192 | 2 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
-| 2020 | RSSSF + ogol | 12 | 72 (75) | 163 | 163 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 12 | 72 (75) | 163 | 163 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2021 | RSSSF + ogol | 12 | 72 (75) | 152 | 152 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
-| 2022 | RSSSF + ogol | 12 | 73 (78) | 159 | 152 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 12 | 59 (66) | 145 | 145 | 1 / 3 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 12 | 60 (66) | 168 | 157 | 3 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2025 | RSSSF + ogol | 12 | 54 (60) | 118 | 115 | 4 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2026 | RSSSF + ogol | 12 | 53 (59) | 126 | 126 | 5 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 12 | 73 (78) | 159 | 152 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2023 | RSSSF + ogol | 12 | 59 (66) | 145 | 145 | 1 / 3 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2024 | RSSSF + ogol | 12 | 60 (66) | 168 | 157 | 3 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2025 | RSSSF + ogol | 12 | 54 (60) | 118 | 115 | 4 / 0 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2026 | RSSSF + ogol | 12 | 53 (59) | 126 | 126 | 5 / 0 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 
 ## Conferência e correções, ano a ano
 
@@ -817,7 +817,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Fase final / -: Tupynambás tabela [14, 2, 1, 11, 7, 23] jogos [14, 2, 2, 10, 7, 21] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Villa Nova-MG 0-3 Atlético-MG, ogol Atlético-MG 3-0 Villa Nova-MG (1970-07-11); fica a RSSSF
 - mando invertido no ogol — RSSSF Sport-MG 1-0 Atlético-MG, ogol Atlético-MG 0-1 Sport-MG (1970-07-15); fica a RSSSF
-- mando invertido no ogol — RSSSF Atl. Três Corações 0-2 Atlético-MG, ogol Atlético-MG 2-0 Atl. Três Corações (1970-07-22); fica a RSSSF
+- mando invertido no ogol — RSSSF Atlético Três Corações 0-2 Atlético-MG, ogol Atlético-MG 2-0 Atlético Três Corações (1970-07-22); fica a RSSSF
 - mando invertido no ogol — RSSSF Valeriodoce 0-2 Atlético-MG, ogol Atlético-MG 2-0 Valeriodoce (1970-08-05); fica a RSSSF
 - mando invertido no ogol — RSSSF Uberlândia 0-1 Atlético-MG, ogol Atlético-MG 1-0 Uberlândia (1970-08-09); fica a RSSSF
 - mando invertido no ogol — RSSSF Flamengo FC-MG 1-3 Atlético-MG, ogol Atlético-MG 3-1 Flamengo FC-MG (1970-08-16); fica a RSSSF
@@ -828,23 +828,23 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Primeira fase / -: América-MG tabela [22, 16, 6, 0, 39, 16] jogos [22, 16, 6, 0, 38, 15] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Cruzeiro tabela [22, 16, 4, 2, 44, 10] jogos [22, 16, 4, 2, 45, 11] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Tupi tabela [22, 6, 9, 7, 29, 31] jogos [22, 6, 9, 7, 30, 32] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Primeira fase / -: Uberaba tabela [22, 7, 6, 9, 15, 23] jogos [22, 7, 6, 9, 16, 23] — placar diverge entre RSSSF e ogol em Uberaba x Atl. Três Corações (0-0 x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Primeira fase / -: Atl. Três Corações tabela [22, 4, 10, 8, 20, 28] jogos [22, 4, 10, 8, 20, 29] — placar diverge entre RSSSF e ogol em Uberaba x Atl. Três Corações (0-0 x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / -: Uberaba tabela [22, 7, 6, 9, 15, 23] jogos [22, 7, 6, 9, 16, 23] — placar diverge entre RSSSF e ogol em Uberaba x Atlético Três Corações (0-0 x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Primeira fase / -: Atlético Três Corações tabela [22, 4, 10, 8, 20, 28] jogos [22, 4, 10, 8, 20, 29] — placar diverge entre RSSSF e ogol em Uberaba x Atlético Três Corações (0-0 x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de América-MG x Cruzeiro na LEAGUE sempre na mesma ordem) — ogol Cruzeiro 1-1 América-MG (1971-04-18)
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de América-MG x Atlético-MG na LEAGUE sempre na mesma ordem) — ogol Atlético-MG 0-1 América-MG (1971-05-23)
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Atlético-MG x Cruzeiro na LEAGUE sempre na mesma ordem) — ogol Cruzeiro 0-1 Atlético-MG (1971-06-27)
-- placar diferente no ogol — Uberaba x Atl. Três Corações (1971-03-17): RSSSF 0-0, ogol 1-1; fica o da RSSSF
-- adversário diferente no ogol — RSSSF Atlético-MG 2-1 Nacional Atl. Muriaé, ogol Atl. Três Corações 2-1 Nacional Atl. Muriaé (1971-03-10); fica a RSSSF
+- placar diferente no ogol — Uberaba x Atlético Três Corações (1971-03-17): RSSSF 0-0, ogol 1-1; fica o da RSSSF
+- adversário diferente no ogol — RSSSF Atlético-MG 2-1 Nacional de Muriaé, ogol Atlético Três Corações 2-1 Nacional de Muriaé (1971-03-10); fica a RSSSF
 
 ### 1972
 
-- tabela publicada x jogos — Fase classificatória / Grupo B: Atl. Três Corações tabela [6, 3, 2, 1, 5, 3] jogos [6, 2, 3, 1, 5, 3] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Fase classificatória / Grupo B: Atlético Três Corações tabela [6, 3, 2, 1, 5, 3] jogos [6, 2, 3, 1, 5, 3] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase classificatória / Grupo B: Flamengo FC-MG tabela [6, 2, 0, 4, 5, 5] jogos [6, 2, 1, 3, 5, 5] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase classificatória / Grupo C: Democrata-SL tabela [6, 5, 0, 1, 8, 2] jogos [6, 5, 0, 1, 9, 2] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase classificatória / Grupo C: Cassimiro de Abreu tabela [6, 2, 1, 3, 8, 5] jogos [6, 2, 1, 3, 11, 5] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase classificatória / Grupo C: Formiga tabela [6, 0, 0, 6, 1, 16] jogos [6, 0, 0, 6, 1, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / Grupo B: Atlético-MG tabela [8, 4, 2, 2, 7, 7] jogos [8, 5, 1, 2, 17, 7] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Campeonato Mineiro 1972 - Final Match - September 7, 1972 / -: Cruzeiro tabela [25, 13, 11, 1, 36, 9] jogos [25, 14, 10, 1, 36, 8] — placar diverge entre RSSSF e ogol em Atl. Três Corações x Cruzeiro (0-0 x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Campeonato Mineiro 1972 - Final Match - September 7, 1972 / -: Cruzeiro tabela [25, 13, 11, 1, 36, 9] jogos [25, 14, 10, 1, 36, 8] — placar diverge entre RSSSF e ogol em Atlético Três Corações x Cruzeiro (0-0 x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Campeonato Mineiro 1972 - Final Match - September 7, 1972 / -: Atlético-MG tabela [24, 6, 9, 9, 19, 26] jogos [25, 13, 9, 3, 44, 18] — a tabela conta 24 jogos e as fontes trazem 25
 - tabela publicada x jogos — Campeonato Mineiro 1972 - Final Match - September 7, 1972 / -: América-MG tabela [24, 10, 8, 6, 28, 22] jogos [24, 10, 8, 6, 28, 21] — placar diverge entre RSSSF e ogol em América-MG x Nacional Uberaba (4-0 x 4-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Campeonato Mineiro 1972 - Final Match - September 7, 1972 / -: Caldense tabela [18, 7, 5, 6, 23, 18] jogos [29, 12, 9, 8, 37, 27] — a tabela conta 18 jogos e as fontes trazem 29
@@ -855,11 +855,11 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - mando invertido no ogol — RSSSF Cruzeiro 1-1 Atlético-MG, ogol Atlético-MG 1-1 Cruzeiro (1972-05-21); fica a RSSSF
 - mando invertido no ogol — RSSSF América-MG 0-2 Cruzeiro, ogol Cruzeiro 2-0 América-MG (1972-07-23); fica a RSSSF
 - mando invertido no ogol — RSSSF Atlético-MG 0-1 Cruzeiro, ogol Cruzeiro 1-0 Atlético-MG (1972-08-06); fica a RSSSF
-- mando invertido no ogol — RSSSF Atl. Três Corações 0-1 Atlético-MG, ogol Atlético-MG 1-0 Atl. Três Corações (1972-08-30); fica a RSSSF
-- placar diferente no ogol — Atl. Três Corações x Cruzeiro (1972-03-30): RSSSF 0-0, ogol 1-1; fica o da RSSSF
+- mando invertido no ogol — RSSSF Atlético Três Corações 0-1 Atlético-MG, ogol Atlético-MG 1-0 Atlético Três Corações (1972-08-30); fica a RSSSF
+- placar diferente no ogol — Atlético Três Corações x Cruzeiro (1972-03-30): RSSSF 0-0, ogol 1-1; fica o da RSSSF
 - placar diferente no ogol — América-MG x Nacional Uberaba (1972-05-21): RSSSF 4-0, ogol 4-1; fica o da RSSSF
 - mando invertido no ogol — RSSSF Uberaba 1-1 Nacional Uberaba, ogol Nacional Uberaba 1-1 Uberaba (1972-03-05); fica a RSSSF
-- Fase classificatória / Grupo B: Atl. Três Corações com 10 pontos na tabela (+2), mas a linha não fecha com os jogos lidos: sem ajuste
+- Fase classificatória / Grupo B: Atlético Três Corações com 10 pontos na tabela (+2), mas a linha não fecha com os jogos lidos: sem ajuste
 - Fase classificatória / Grupo B: Caldense +2 ponto(s) (tabela da página: 10 pontos com 3 V e 2 E; punição ou bônus)
 
 ### 1973
@@ -874,33 +874,33 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — União Tijucana 4-0 Araguari: RSSSF 1972-11-19, ogol 1972-11-26; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — América-MG 4-1 Villa Nova-MG: RSSSF 1973-04-04, ogol 1973-03-28; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberlândia 0-2 Cruzeiro: RSSSF 1973-04-04, ogol 1973-03-28; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional Uberaba 1-0 Atl. Três Corações: RSSSF 1973-04-04, ogol 1973-03-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional Uberaba 1-0 Atlético Três Corações: RSSSF 1973-04-04, ogol 1973-03-28; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Villa Nova-MG 1-1 Nacional Uberaba: RSSSF 1973-04-08, ogol 1973-03-28; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atl. Três Corações 2-1 Cruzeiro: RSSSF 1973-04-08, ogol 1973-03-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético Três Corações 2-1 Cruzeiro: RSSSF 1973-04-08, ogol 1973-03-28; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — América-MG 2-1 Uberlândia: RSSSF 1973-04-08, ogol 1973-03-28; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional Atl. Muriaé 1-2 Uberaba: RSSSF 1973-04-08, ogol 1973-03-31; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional de Muriaé 1-2 Uberaba: RSSSF 1973-04-08, ogol 1973-03-31; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — União Tijucana 1-2 Caldense: RSSSF 1973-04-08, ogol 1973-03-31; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — União Tijucana 3-1 Nacional Atl. Muriaé: RSSSF 1973-04-11, ogol 1973-03-31; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — União Tijucana 3-1 Nacional de Muriaé: RSSSF 1973-04-11, ogol 1973-03-31; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caldense 0-0 Valeriodoce: RSSSF 1973-04-11, ogol 1973-03-31; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Valeriodoce 2-0 Nacional Atl. Muriaé: RSSSF 1973-04-15, ogol 1973-03-31; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Valeriodoce 2-0 Nacional de Muriaé: RSSSF 1973-04-15, ogol 1973-03-31; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberaba 3-0 União Tijucana: RSSSF 1973-04-15, ogol 1973-03-31; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Villa Nova-MG 2-1 América-MG: RSSSF 1973-04-22, ogol 1973-04-18; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional Uberaba 0-2 Cruzeiro: RSSSF 1973-04-22, ogol 1973-04-18; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atl. Três Corações 3-1 Uberlândia: RSSSF 1973-04-22, ogol 1973-04-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético Três Corações 3-1 Uberlândia: RSSSF 1973-04-22, ogol 1973-04-18; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caldense 1-0 União Tijucana: RSSSF 1973-04-22, ogol 1973-03-31; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Valeriodoce 1-2 Uberaba: RSSSF 1973-04-22, ogol 1973-03-31; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberaba 3-1 Nacional Atl. Muriaé: RSSSF 1973-04-25, ogol 1973-03-31; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberaba 3-1 Nacional de Muriaé: RSSSF 1973-04-25, ogol 1973-03-31; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Valeriodoce 2-0 União Tijucana: RSSSF 1973-04-25, ogol 1973-03-31; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional Atl. Muriaé 0-2 Valeriodoce: RSSSF 1973-04-29, ogol 1973-03-31; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional de Muriaé 0-2 Valeriodoce: RSSSF 1973-04-29, ogol 1973-03-31; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberaba 0-1 Caldense: RSSSF 1973-04-29, ogol 1973-03-31; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro 1-1 América-MG: RSSSF 1973-05-10, ogol 1973-05-03; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberlândia 3-0 Nacional Uberaba: RSSSF 1973-05-10, ogol 1973-05-03; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atl. Três Corações 0-1 Villa Nova-MG: RSSSF 1973-05-10, ogol 1973-05-03; fica a da RSSSF
-- datas_corrigidas.csv: Nacional Atl. Muriaé x Uberaba achado pelo confronto e o placar (data no pacote 1973-04-08, na linha 1973-03-31) -> 1973-04-08
-- datas_corrigidas.csv: Uberaba x Nacional Atl. Muriaé achado pelo confronto e o placar (data no pacote 1973-04-25, na linha 1973-03-31) -> 1973-04-25
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético Três Corações 0-1 Villa Nova-MG: RSSSF 1973-05-10, ogol 1973-05-03; fica a da RSSSF
+- datas_corrigidas.csv: Nacional de Muriaé x Uberaba achado pelo confronto e o placar (data no pacote 1973-04-08, na linha 1973-03-31) -> 1973-04-08
+- datas_corrigidas.csv: Uberaba x Nacional de Muriaé achado pelo confronto e o placar (data no pacote 1973-04-25, na linha 1973-03-31) -> 1973-04-25
 - datas_corrigidas.csv: União Tijucana x Caldense achado pelo confronto e o placar (data no pacote 1973-04-08, na linha 1973-03-31) -> 1973-04-08
 - datas_corrigidas.csv: Caldense x União Tijucana achado pelo confronto e o placar (data no pacote 1973-04-22, na linha 1973-03-31) -> 1973-04-22
-- datas_corrigidas.csv: Atl. Três Corações x Uberlândia achado pelo confronto e o placar (data no pacote 1973-04-22, na linha 1973-04-18) -> 1973-04-22
+- datas_corrigidas.csv: Atlético Três Corações x Uberlândia achado pelo confronto e o placar (data no pacote 1973-04-22, na linha 1973-04-18) -> 1973-04-22
 - datas_corrigidas.csv: Villa Nova-MG x América-MG achado pelo confronto e o placar (data no pacote 1973-04-22, na linha 1973-04-18) -> 1973-04-22
 - datas_corrigidas.csv: Nacional Uberaba x Cruzeiro achado pelo confronto e o placar (data no pacote 1973-04-22, na linha 1973-04-18) -> 1973-04-22
 - datas_corrigidas.csv: Araguari x União Tijucana achado pelo confronto e o placar (data no pacote 1972-10-15, na linha 1972-10-29) -> 1972-10-15
@@ -913,7 +913,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - datas_corrigidas.csv: Uberlândia x Cruzeiro achado pelo confronto e o placar (data no pacote 1973-04-04, na linha 1973-03-28) -> 1973-04-04
 - datas_corrigidas.csv: Villa Nova-MG x Nacional Uberaba achado pelo confronto e o placar (data no pacote 1973-04-08, na linha 1973-03-28) -> 1973-04-08
 - datas_corrigidas.csv: América-MG x Uberlândia achado pelo confronto e o placar (data no pacote 1973-04-08, na linha 1973-03-28) -> 1973-04-08
-- datas_corrigidas.csv: União Tijucana x Nacional Atl. Muriaé achado pelo confronto e o placar (data no pacote 1973-04-11, na linha 1973-03-31) -> 1973-04-11
+- datas_corrigidas.csv: União Tijucana x Nacional de Muriaé achado pelo confronto e o placar (data no pacote 1973-04-11, na linha 1973-03-31) -> 1973-04-11
 - datas_corrigidas.csv: Caldense x Valeriodoce achado pelo confronto e o placar (data no pacote 1973-04-11, na linha 1973-03-31) -> 1973-04-11
 - datas_corrigidas.csv: Uberaba x União Tijucana achado pelo confronto e o placar (data no pacote 1973-04-15, na linha 1973-03-31) -> 1973-04-15
 - datas_corrigidas.csv: Valeriodoce x Uberaba achado pelo confronto e o placar (data no pacote 1973-04-22, na linha 1973-03-31) -> 1973-04-22
@@ -921,11 +921,11 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - datas_corrigidas.csv: Uberaba x Caldense achado pelo confronto e o placar (data no pacote 1973-04-29, na linha 1973-03-31) -> 1973-04-29
 - datas_corrigidas.csv: Cruzeiro x América-MG achado pelo confronto e o placar (data no pacote 1973-05-10, na linha 1973-05-03) -> 1973-05-10
 - datas_corrigidas.csv: Uberlândia x Nacional Uberaba achado pelo confronto e o placar (data no pacote 1973-05-10, na linha 1973-05-03) -> 1973-05-10
-- datas_corrigidas.csv: Valeriodoce x Nacional Atl. Muriaé achado pelo confronto e o placar (data no pacote 1973-04-15, na linha 1973-03-31) -> 1973-04-15
-- datas_corrigidas.csv: Nacional Atl. Muriaé x Valeriodoce achado pelo confronto e o placar (data no pacote 1973-04-29, na linha 1973-03-31) -> 1973-04-29
-- datas_corrigidas.csv: Nacional Uberaba x Atl. Três Corações achado pelo confronto e o placar (data no pacote 1973-04-04, na linha 1973-03-28) -> 1973-04-04
-- datas_corrigidas.csv: Atl. Três Corações x Cruzeiro achado pelo confronto e o placar (data no pacote 1973-04-08, na linha 1973-03-28) -> 1973-04-08
-- 29 datas corrigidas (datas_corrigidas.csv; ex.: Nacional Atl. Muriaé x Uberaba 1973-03-31 -> 1973-04-08, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
+- datas_corrigidas.csv: Valeriodoce x Nacional de Muriaé achado pelo confronto e o placar (data no pacote 1973-04-15, na linha 1973-03-31) -> 1973-04-15
+- datas_corrigidas.csv: Nacional de Muriaé x Valeriodoce achado pelo confronto e o placar (data no pacote 1973-04-29, na linha 1973-03-31) -> 1973-04-29
+- datas_corrigidas.csv: Nacional Uberaba x Atlético Três Corações achado pelo confronto e o placar (data no pacote 1973-04-04, na linha 1973-03-28) -> 1973-04-04
+- datas_corrigidas.csv: Atlético Três Corações x Cruzeiro achado pelo confronto e o placar (data no pacote 1973-04-08, na linha 1973-03-28) -> 1973-04-08
+- 29 datas corrigidas (datas_corrigidas.csv; ex.: Nacional de Muriaé x Uberaba 1973-03-31 -> 1973-04-08, Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12))
 
 ### 1974
 
@@ -937,54 +937,54 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - mando invertido no ogol — RSSSF Atlético-MG 1-0 Sete de Setembro-MG, ogol Sete de Setembro-MG 0-1 Atlético-MG (1974-08-31); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberaba 0-3 Cruzeiro: RSSSF 1974-08-25, ogol 1974-08-21; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Villa Nova-MG 2-1 ESAB: RSSSF 1974-08-25, ogol 1974-08-21; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atl. Três Corações 0-0 Valeriodoce: RSSSF 1974-08-25, ogol 1974-08-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético Três Corações 0-0 Valeriodoce: RSSSF 1974-08-25, ogol 1974-08-21; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro 4-1 ESAB: RSSSF 1974-09-01, ogol 1974-08-21; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberlândia 1-1 Atl. Três Corações: RSSSF 1974-09-01, ogol 1974-08-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberlândia 1-1 Atlético Três Corações: RSSSF 1974-09-01, ogol 1974-08-21; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Valeriodoce 1-1 Villa Nova-MG: RSSSF 1974-09-01, ogol 1974-08-21; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro 5-0 Atl. Três Corações: RSSSF 1974-09-14, ogol 1974-08-21; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro 5-0 Atlético Três Corações: RSSSF 1974-09-14, ogol 1974-08-21; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — União Tijucana 0-0 Sete de Setembro-MG: RSSSF 1974-09-22, ogol 1974-09-18; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caldense 1-0 Nacional Atl. Muriaé: RSSSF 1974-09-22, ogol 1974-09-18; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caldense 1-0 Nacional de Muriaé: RSSSF 1974-09-22, ogol 1974-09-18; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberlândia 0-1 Cruzeiro: RSSSF 1974-09-22, ogol 1974-09-15; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atl. Três Corações 1-4 Villa Nova-MG: RSSSF 1974-09-22, ogol 1974-09-15; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético Três Corações 1-4 Villa Nova-MG: RSSSF 1974-09-22, ogol 1974-09-15; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Valeriodoce 2-0 Uberaba: RSSSF 1974-09-22, ogol 1974-09-15; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — América-MG 5-0 Nacional Atl. Muriaé: RSSSF 1974-10-16, ogol 1974-10-10; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — América-MG 5-0 Nacional de Muriaé: RSSSF 1974-10-16, ogol 1974-10-10; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro 2-2 Villa Nova-MG: RSSSF 1974-10-16, ogol 1974-10-10; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberaba 0-1 Atlético-MG: RSSSF 1974-10-16, ogol 1974-10-10; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caldense 2-0 Valeriodoce: RSSSF 1974-10-16, ogol 1974-10-10; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro 3-0 América-MG: RSSSF 1974-11-03, ogol 1974-10-30; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional Atl. Muriaé 0-1 Atlético-MG: RSSSF 1974-11-03, ogol 1974-10-30; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional de Muriaé 0-1 Atlético-MG: RSSSF 1974-11-03, ogol 1974-10-30; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Villa Nova-MG 0-1 Uberaba: RSSSF 1974-11-03, ogol 1974-10-30; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Valeriodoce 1-0 Caldense: RSSSF 1974-11-03, ogol 1974-10-30; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberaba 1-1 Cruzeiro: RSSSF 1974-11-06, ogol 1974-10-30; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — América-MG 1-1 Valeriodoce: RSSSF 1974-11-06, ogol 1974-10-30; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético-MG 3-1 Villa Nova-MG: RSSSF 1974-11-06, ogol 1974-10-30; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caldense 2-1 Nacional Atl. Muriaé: RSSSF 1974-11-06, ogol 1974-10-30; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caldense 2-1 Nacional de Muriaé: RSSSF 1974-11-06, ogol 1974-10-30; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberaba 0-0 América-MG: RSSSF 1974-11-10, ogol 1974-10-30; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional Atl. Muriaé 3-0 Valeriodoce: RSSSF 1974-11-10, ogol 1974-10-30; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional de Muriaé 3-0 Valeriodoce: RSSSF 1974-11-10, ogol 1974-10-30; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Villa Nova-MG 1-2 Caldense: RSSSF 1974-11-10, ogol 1974-10-30; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Cruzeiro 6-0 Caldense: RSSSF 1974-11-24, ogol 1974-12-12; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional Atl. Muriaé 0-1 América-MG: RSSSF 1974-11-24, ogol 1974-12-12; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional de Muriaé 0-1 América-MG: RSSSF 1974-11-24, ogol 1974-12-12; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Valeriodoce 0-0 Villa Nova-MG: RSSSF 1974-11-24, ogol 1974-12-12; fica a da RSSSF
 - datas_corrigidas.csv: Villa Nova-MG x ESAB achado pelo confronto e o placar (data no pacote 1974-08-25, na linha 1974-08-21) -> 1974-08-25
 - datas_corrigidas.csv: Cruzeiro x ESAB achado pelo confronto e o placar (data no pacote 1974-09-01, na linha 1974-08-21) -> 1974-09-01
 - datas_corrigidas.csv: Valeriodoce x Villa Nova-MG achado pelo confronto e o placar (data no pacote 1974-09-01, na linha 1974-08-21) -> 1974-09-01
-- datas_corrigidas.csv: Caldense x Nacional Atl. Muriaé achado pelo confronto e o placar (data no pacote 1974-09-22, na linha 1974-09-18) -> 1974-09-22
+- datas_corrigidas.csv: Caldense x Nacional de Muriaé achado pelo confronto e o placar (data no pacote 1974-09-22, na linha 1974-09-18) -> 1974-09-22
 - datas_corrigidas.csv: Uberlândia x Cruzeiro achado pelo confronto e o placar (data no pacote 1974-09-22, na linha 1974-09-15) -> 1974-09-22
 - datas_corrigidas.csv: Valeriodoce x Uberaba achado pelo confronto e o placar (data no pacote 1974-09-22, na linha 1974-09-15) -> 1974-09-22
-- datas_corrigidas.csv: América-MG x Nacional Atl. Muriaé achado pelo confronto e o placar (data no pacote 1974-10-16, na linha 1974-10-10) -> 1974-10-16
+- datas_corrigidas.csv: América-MG x Nacional de Muriaé achado pelo confronto e o placar (data no pacote 1974-10-16, na linha 1974-10-10) -> 1974-10-16
 - datas_corrigidas.csv: Cruzeiro x Villa Nova-MG achado pelo confronto e o placar (data no pacote 1974-10-16, na linha 1974-10-10) -> 1974-10-16
 - datas_corrigidas.csv: Uberaba x Atlético-MG achado pelo confronto e o placar (data no pacote 1974-10-16, na linha 1974-10-10) -> 1974-10-16
 - datas_corrigidas.csv: Caldense x Valeriodoce achado pelo confronto e o placar (data no pacote 1974-10-16, na linha 1974-10-10) -> 1974-10-16
-- datas_corrigidas.csv: Nacional Atl. Muriaé x Atlético-MG achado pelo confronto e o placar (data no pacote 1974-11-03, na linha 1974-10-30) -> 1974-11-03
+- datas_corrigidas.csv: Nacional de Muriaé x Atlético-MG achado pelo confronto e o placar (data no pacote 1974-11-03, na linha 1974-10-30) -> 1974-11-03
 - datas_corrigidas.csv: Villa Nova-MG x Uberaba achado pelo confronto e o placar (data no pacote 1974-11-03, na linha 1974-10-30) -> 1974-11-03
 - datas_corrigidas.csv: Valeriodoce x Caldense achado pelo confronto e o placar (data no pacote 1974-11-03, na linha 1974-10-30) -> 1974-11-03
 - datas_corrigidas.csv: Uberaba x Cruzeiro achado pelo confronto e o placar (data no pacote 1974-11-06, na linha 1974-10-30) -> 1974-11-06
 - datas_corrigidas.csv: Atlético-MG x Villa Nova-MG achado pelo confronto e o placar (data no pacote 1974-11-06, na linha 1974-10-30) -> 1974-11-06
 - datas_corrigidas.csv: Uberaba x América-MG achado pelo confronto e o placar (data no pacote 1974-11-10, na linha 1974-10-30) -> 1974-11-10
 - datas_corrigidas.csv: Cruzeiro x Caldense achado pelo confronto e o placar (data no pacote 1974-11-24, na linha 1974-12-12) -> 1974-11-24
-- datas_corrigidas.csv: Nacional Atl. Muriaé x América-MG achado pelo confronto e o placar (data no pacote 1974-11-24, na linha 1974-12-12) -> 1974-11-24
+- datas_corrigidas.csv: Nacional de Muriaé x América-MG achado pelo confronto e o placar (data no pacote 1974-11-24, na linha 1974-12-12) -> 1974-11-24
 - datas_corrigidas.csv: Valeriodoce x Villa Nova-MG achado pelo confronto e o placar (data no pacote 1974-11-24, na linha 1974-12-12) -> 1974-11-24
-- datas_corrigidas.csv: Caldense x Nacional Atl. Muriaé achado pelo confronto e o placar (data no pacote 1974-11-06, na linha 1974-10-30) -> 1974-11-06
+- datas_corrigidas.csv: Caldense x Nacional de Muriaé achado pelo confronto e o placar (data no pacote 1974-11-06, na linha 1974-10-30) -> 1974-11-06
 - datas_corrigidas.csv: Villa Nova-MG x Caldense achado pelo confronto e o placar (data no pacote 1974-11-10, na linha 1974-10-30) -> 1974-11-10
 - 4 linha(s) do datas_corrigidas.csv já com a data certa pela página (o leitor lê a data): podem sair do arquivo
 - 21 datas corrigidas (datas_corrigidas.csv; ex.: Villa Nova-MG x ESAB 1974-08-21 -> 1974-08-25, página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002))
@@ -992,7 +992,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 ### 1975
 
 - tabela publicada x jogos — 1º Turno / Grupo A: Cruzeiro tabela [8, 5, 3, 0, 13, 6] jogos [8, 4, 4, 0, 14, 8] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — 1º Turno / Grupo A: Nacional Atl. Muriaé tabela [8, 2, 2, 4, 6, 10] jogos [8, 3, 2, 3, 7, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — 1º Turno / Grupo A: Nacional de Muriaé tabela [8, 2, 2, 4, 6, 10] jogos [8, 3, 2, 3, 7, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 1º Turno / Grupo A: Sete de Setembro-MG tabela [8, 1, 3, 4, 6, 11] jogos [8, 1, 4, 3, 6, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 1º Turno / Grupo A: Democrata-GV tabela [8, 1, 1, 6, 2, 16] jogos [8, 1, 1, 6, 4, 19] — placar diverge entre RSSSF e ogol em Caldense x Democrata-GV (4-0 x None-None) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — 1º Turno / Grupo B: América-MG tabela [8, 6, 0, 2, 19, 10] jogos [8, 5, 0, 3, 18, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
@@ -1011,7 +1011,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportiva Guaxupé 1-1 Uberaba: RSSSF 1975-05-01, ogol 1975-04-27; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sete de Setembro-MG 1-3 América-MG: RSSSF 1975-05-01, ogol 1975-04-27; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ESAB 4-2 União Tijucana: RSSSF 1975-05-01, ogol 1975-04-27; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Valeriodoce 1-0 Nacional Atl. Muriaé: RSSSF 1975-05-01, ogol 1975-04-27; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Valeriodoce 1-0 Nacional de Muriaé: RSSSF 1975-05-01, ogol 1975-04-27; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caldense 4-0 Democrata-GV: RSSSF 1975-05-01, ogol 1975-04-27; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Villa Nova-MG 0-0 Uberlândia: RSSSF 1975-05-01, ogol 1975-04-27; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportiva Guaxupé 0-0 Cruzeiro: RSSSF 1975-05-14, ogol 1975-05-08; fica a da RSSSF
@@ -1032,7 +1032,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - datas_corrigidas.csv: Uberlândia x Sete de Setembro-MG achado pelo confronto e o placar (data no pacote 1975-04-26, na linha 1975-04-20) -> 1975-04-26
 - datas_corrigidas.csv: Nacional Uberaba x Cruzeiro achado pelo confronto e o placar (data no pacote 1975-05-01, na linha 1975-04-27) -> 1975-05-01
 - datas_corrigidas.csv: ESAB x União Tijucana achado pelo confronto e o placar (data no pacote 1975-05-01, na linha 1975-04-27) -> 1975-05-01
-- datas_corrigidas.csv: Valeriodoce x Nacional Atl. Muriaé achado pelo confronto e o placar (data no pacote 1975-05-01, na linha 1975-04-27) -> 1975-05-01
+- datas_corrigidas.csv: Valeriodoce x Nacional de Muriaé achado pelo confronto e o placar (data no pacote 1975-05-01, na linha 1975-04-27) -> 1975-05-01
 - datas_corrigidas.csv: Caldense x Democrata-GV achado pelo confronto e o placar (data no pacote 1975-05-01, na linha 1975-04-27) -> 1975-05-01
 - datas_corrigidas.csv: Villa Nova-MG x Uberlândia achado pelo confronto e o placar (data no pacote 1975-05-01, na linha 1975-04-27) -> 1975-05-01
 - datas_corrigidas.csv: América-MG x Villa Nova-MG achado pelo confronto e o placar (data no pacote 1975-06-19, na linha 1975-06-15) -> 1975-06-19
@@ -1080,7 +1080,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Tupi 1-0 Villa Nova-MG: RSSSF 1976-03-11, ogol 1976-03-07; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Valeriodoce 0-1 ESAB: RSSSF 1976-03-11, ogol 1976-03-07; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Guarani-MG 0-0 América-MG: RSSSF 1976-03-14, ogol 1976-03-07; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional Atl. Muriaé 0-2 Democrata-GV: RSSSF 1976-03-14, ogol 1976-03-07; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional de Muriaé 0-2 Democrata-GV: RSSSF 1976-03-14, ogol 1976-03-07; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Villa Nova-MG 1-1 ESAB: RSSSF 1976-03-14, ogol 1976-03-07; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sport-MG 1-1 Sete de Setembro-MG: RSSSF 1976-03-14, ogol 1976-03-07; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético-MG 6-1 Sete de Setembro-MG: RSSSF 1976-03-17, ogol 1976-03-21; fica a da RSSSF
@@ -1088,28 +1088,28 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberlândia 4-1 URT: RSSSF 1976-03-17, ogol 1976-04-14; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fluminense-MG 0-1 Esportiva Guaxupé: RSSSF 1976-03-17, ogol 1976-04-14; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Arsenal-MG 1-0 Araguari: RSSSF 1976-03-17, ogol 1976-04-14; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — 13 De Maio 1-0 União Tijucana: RSSSF 1976-03-17, ogol 1976-04-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — 13 de Maio 1-0 União Tijucana: RSSSF 1976-03-17, ogol 1976-04-14; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — URT 1-1 Arsenal-MG: RSSSF 1976-03-20, ogol 1976-04-14; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — 13 De Maio 0-0 Caldense: RSSSF 1976-03-20, ogol 1976-04-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — 13 de Maio 0-0 Caldense: RSSSF 1976-03-20, ogol 1976-04-14; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional Uberaba 5-1 Araguari: RSSSF 1976-03-20, ogol 1976-04-14; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberlândia 1-1 Fluminense-MG: RSSSF 1976-03-20, ogol 1976-04-14; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — União Tijucana 2-3 Uberaba: RSSSF 1976-03-20, ogol 1976-04-14; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Tupi 0-2 América-MG: RSSSF 1976-03-21, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Democrata-GV 1-2 Sete de Setembro-MG: RSSSF 1976-03-21, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Villa Nova-MG 4-0 Sport-MG: RSSSF 1976-03-21, ogol 1976-05-05; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ESAB 1-1 Nacional Atl. Muriaé: RSSSF 1976-03-21, ogol 1976-05-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ESAB 1-1 Nacional de Muriaé: RSSSF 1976-03-21, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — América-MG 6-0 Sete de Setembro-MG: RSSSF 1976-03-25, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Guarani-MG 1-2 ESAB: RSSSF 1976-03-25, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Tupi 3-0 Sport-MG: RSSSF 1976-03-25, ogol 1976-05-05; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional Atl. Muriaé 1-0 Valeriodoce: RSSSF 1976-03-25, ogol 1976-05-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional de Muriaé 1-0 Valeriodoce: RSSSF 1976-03-25, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberaba 5-2 Uberlândia: RSSSF 1976-03-25, ogol 1976-04-14; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Fluminense-MG 0-2 Caldense: RSSSF 1976-03-25, ogol 1976-04-14; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — URT 1-1 Araguari: RSSSF 1976-03-25, ogol 1976-04-14; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportiva Guaxupé 3-0 União Tijucana: RSSSF 1976-03-25, ogol 1976-04-14; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — 13 De Maio 0-0 Arsenal-MG: RSSSF 1976-03-25, ogol 1976-04-14; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — 13 de Maio 0-0 Arsenal-MG: RSSSF 1976-03-25, ogol 1976-04-14; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Valeriodoce 6-0 Tupi: RSSSF 1976-03-28, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Democrata-GV 0-1 Villa Nova-MG: RSSSF 1976-03-28, ogol 1976-05-05; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional Atl. Muriaé 1-0 Sete de Setembro-MG: RSSSF 1976-03-28, ogol 1976-05-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional de Muriaé 1-0 Sete de Setembro-MG: RSSSF 1976-03-28, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sport-MG 1-1 ESAB: RSSSF 1976-03-28, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — América-MG 2-0 Villa Nova-MG: RSSSF 1976-03-31, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Guarani-MG 1-0 Sport-MG: RSSSF 1976-03-31, ogol 1976-05-05; fica a da RSSSF
@@ -1118,7 +1118,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — América-MG 2-2 Valeriodoce: RSSSF 1976-04-04, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Guarani-MG 1-0 Tupi: RSSSF 1976-04-04, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Democrata-GV 0-0 Sport-MG: RSSSF 1976-04-04, ogol 1976-05-05; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional Atl. Muriaé 2-0 Villa Nova-MG: RSSSF 1976-04-04, ogol 1976-05-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional de Muriaé 2-0 Villa Nova-MG: RSSSF 1976-04-04, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ESAB 1-0 Sete de Setembro-MG: RSSSF 1976-04-04, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — União Tijucana 3-1 Arsenal-MG: RSSSF 1976-04-04, ogol 1976-03-28; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportiva Guaxupé 5-1 Araguari: RSSSF 1976-04-04, ogol 1976-03-28; fica a da RSSSF
@@ -1127,18 +1127,18 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Uberaba 1-0 Nacional Uberaba: RSSSF 1976-04-04, ogol 1976-03-28; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — ESAB 0-0 América-MG: RSSSF 1976-04-08, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Guarani-MG 1-1 Villa Nova-MG: RSSSF 1976-04-08, ogol 1976-05-05; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Tupi 1-1 Nacional Atl. Muriaé: RSSSF 1976-04-08, ogol 1976-05-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Tupi 1-1 Nacional de Muriaé: RSSSF 1976-04-08, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Valeriodoce 1-0 Democrata-GV: RSSSF 1976-04-08, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Araguari 1-1 Uberlândia: RSSSF 1976-04-08, ogol 1976-03-28; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Nacional Uberaba 3-1 União Tijucana: RSSSF 1976-04-08, ogol 1976-03-28; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — 13 De Maio 0-2 Uberaba: RSSSF 1976-04-08, ogol 1976-03-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — 13 de Maio 0-2 Uberaba: RSSSF 1976-04-08, ogol 1976-03-28; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Caldense 5-0 Arsenal-MG: RSSSF 1976-04-08, ogol 1976-03-28; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — URT 1-0 Esportiva Guaxupé: RSSSF 1976-04-08, ogol 1976-03-28; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Democrata-GV 1-1 ESAB: RSSSF 1976-04-11, ogol 1976-05-05; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sport-MG 0-1 Nacional Atl. Muriaé: RSSSF 1976-04-11, ogol 1976-05-05; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sport-MG 0-1 Nacional de Muriaé: RSSSF 1976-04-11, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Valeriodoce 2-1 Guarani-MG: RSSSF 1976-04-11, ogol 1976-05-05; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Villa Nova-MG 4-0 Sete de Setembro-MG: RSSSF 1976-04-11, ogol 1976-05-05; fica a da RSSSF
-- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Araguari 1-0 13 De Maio: RSSSF 1976-04-11, ogol 1976-03-28; fica a da RSSSF
+- data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Araguari 1-0 13 de Maio: RSSSF 1976-04-11, ogol 1976-03-28; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Arsenal-MG 2-0 Fluminense-MG: RSSSF 1976-04-11, ogol 1976-03-28; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Esportiva Guaxupé 1-0 Uberlândia: RSSSF 1976-04-11, ogol 1976-03-28; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — URT 0-0 Nacional Uberaba: RSSSF 1976-04-11, ogol 1976-03-28; fica a da RSSSF
@@ -1154,63 +1154,63 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Tupi 1-0 Democrata-GV (1976-05-09)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: União Tijucana 4-1 Araguari (1976-05-09)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Arsenal-MG 2-1 URT (1976-05-09)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Fluminense-MG 1-0 13 De Maio (1976-05-09)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Fluminense-MG 1-0 13 de Maio (1976-05-09)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Guarani-MG 4-0 Democrata-GV (1976-05-12)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Sport-MG 2-0 Sete de Setembro-MG (1976-05-12)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: 13 De Maio 1-0 União Tijucana (1976-05-12)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: 13 de Maio 1-0 União Tijucana (1976-05-12)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Fluminense-MG 1-1 Arsenal-MG (1976-05-12)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: URT 3-2 Araguari (1976-05-12)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Sete de Setembro-MG 0-1 Guarani-MG (1976-05-15)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: 13 De Maio 1-0 URT (1976-05-15)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: 13 de Maio 1-0 URT (1976-05-15)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Tupi 1-0 Sport-MG (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: União Tijucana 1-1 Fluminense-MG (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Araguari 3-0 Arsenal-MG (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Tupi 2-0 Sete de Setembro-MG (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Sport-MG 2-1 Democrata-GV (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Arsenal-MG 0-0 União Tijucana (1976-05-16)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Araguari 1-0 13 De Maio (1976-05-16)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Araguari 1-0 13 de Maio (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: URT 1-0 Fluminense-MG (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Guarani-MG 1-0 Tupi (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Sete de Setembro-MG 2-1 Democrata-GV (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: União Tijucana 1-0 URT (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Araguari 1-1 Fluminense-MG (1976-05-16)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Arsenal-MG 1-0 13 De Maio (1976-05-16)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Arsenal-MG 1-0 13 de Maio (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Guarani-MG 4-1 Sport-MG (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Tupi 2-0 Democrata-GV (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: URT 3-0 Arsenal-MG (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Araguari 2-1 União Tijucana (1976-05-16)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: 13 De Maio 1-0 Fluminense-MG (1976-05-16)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: 13 de Maio 1-0 Fluminense-MG (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Democrata-GV 0-2 Guarani-MG (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Sete de Setembro-MG 1-0 Sport-MG (1976-05-16)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: União Tijucana 0-0 13 De Maio (1976-05-16)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: União Tijucana 0-0 13 de Maio (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Arsenal-MG 1-0 Fluminense-MG (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Araguari 0-0 URT (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Tupi 1-0 Sport-MG (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Guarani-MG 3-0 Sete de Setembro-MG (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Fluminense-MG 3-0 União Tijucana (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Arsenal-MG 1-1 Araguari (1976-05-16)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: URT 1-0 13 De Maio (1976-05-16)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: URT 1-0 13 de Maio (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Sete de Setembro-MG 3-2 Tupi (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Sport-MG 1-1 Democrata-GV (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: União Tijucana 2-0 Arsenal-MG (1976-05-16)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: 13 De Maio 2-1 Araguari (1976-05-16)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: 13 de Maio 2-1 Araguari (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Fluminense-MG 1-0 URT (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: URT 1-0 União Tijucana (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Fluminense-MG 1-0 Araguari (1976-05-16)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: 13 De Maio 0-0 Arsenal-MG (1976-05-16)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: 13 de Maio 0-0 Arsenal-MG (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Democrata-GV 3-0 Sete de Setembro-MG (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Tupi 0-2 Guarani-MG (1976-05-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Uberlândia 3-0 Nacional Uberaba (1976-06-06)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Nacional Atl. Muriaé 0-1 Valeriodoce (1976-06-06)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Nacional de Muriaé 0-1 Valeriodoce (1976-06-06)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Valeriodoce 1-1 Uberlândia (1976-06-10)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Nacional Uberaba 1-1 Nacional Atl. Muriaé (1976-06-10)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Uberlândia 2-0 Nacional Atl. Muriaé (1976-06-13)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Nacional Uberaba 1-1 Nacional de Muriaé (1976-06-10)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Uberlândia 2-0 Nacional de Muriaé (1976-06-13)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Valeriodoce 1-1 Nacional Uberaba (1976-06-13)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Valeriodoce 2-0 Nacional Atl. Muriaé (1976-06-16)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Valeriodoce 2-0 Nacional de Muriaé (1976-06-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Nacional Uberaba 2-3 Uberlândia (1976-06-16)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Uberlândia 4-0 Valeriodoce (1976-06-20)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Nacional Atl. Muriaé 2-1 Nacional Uberaba (1976-06-20)
-- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Nacional Atl. Muriaé 4-2 Uberlândia (1976-06-27)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Nacional de Muriaé 2-1 Nacional Uberaba (1976-06-20)
+- jogo do torneio à parte no ogol (torneio à parte), fica de fora: Nacional de Muriaé 4-2 Uberlândia (1976-06-27)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Nacional Uberaba 2-0 Valeriodoce (1976-06-27)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Guarani-MG 0-0 Uberlândia (1976-06-30)
 - jogo do torneio à parte no ogol (torneio à parte), fica de fora: Guarani-MG 5-1 URT (1976-07-02)
@@ -1223,33 +1223,33 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - datas_corrigidas.csv: Tupi x Villa Nova-MG achado pelo confronto e o placar (data no pacote 1976-03-11, na linha 1976-03-07) -> 1976-03-11
 - datas_corrigidas.csv: Valeriodoce x ESAB achado pelo confronto e o placar (data no pacote 1976-03-11, na linha 1976-03-07) -> 1976-03-11
 - datas_corrigidas.csv: Guarani-MG x América-MG achado pelo confronto e o placar (data no pacote 1976-03-14, na linha 1976-03-07) -> 1976-03-14
-- datas_corrigidas.csv: Nacional Atl. Muriaé x Democrata-GV achado pelo confronto e o placar (data no pacote 1976-03-14, na linha 1976-03-07) -> 1976-03-14
+- datas_corrigidas.csv: Nacional de Muriaé x Democrata-GV achado pelo confronto e o placar (data no pacote 1976-03-14, na linha 1976-03-07) -> 1976-03-14
 - datas_corrigidas.csv: Villa Nova-MG x ESAB achado pelo confronto e o placar (data no pacote 1976-03-14, na linha 1976-03-07) -> 1976-03-14
 - datas_corrigidas.csv: Atlético-MG x Sete de Setembro-MG achado pelo confronto e o placar (data no pacote 1976-03-17, na linha 1976-03-21) -> 1976-03-17
 - datas_corrigidas.csv: Caldense x Nacional Uberaba achado pelo confronto e o placar (data no pacote 1976-03-17, na linha 1976-04-14) -> 1976-03-17
 - datas_corrigidas.csv: Uberlândia x URT achado pelo confronto e o placar (data no pacote 1976-03-17, na linha 1976-04-14) -> 1976-03-17
 - datas_corrigidas.csv: Arsenal-MG x Araguari achado pelo confronto e o placar (data no pacote 1976-03-17, na linha 1976-04-14) -> 1976-03-17
-- datas_corrigidas.csv: 13 De Maio x União Tijucana achado pelo confronto e o placar (data no pacote 1976-03-17, na linha 1976-04-14) -> 1976-03-17
+- datas_corrigidas.csv: 13 de Maio x União Tijucana achado pelo confronto e o placar (data no pacote 1976-03-17, na linha 1976-04-14) -> 1976-03-17
 - datas_corrigidas.csv: URT x Arsenal-MG achado pelo confronto e o placar (data no pacote 1976-03-20, na linha 1976-04-14) -> 1976-03-20
-- datas_corrigidas.csv: 13 De Maio x Caldense achado pelo confronto e o placar (data no pacote 1976-03-20, na linha 1976-04-14) -> 1976-03-20
+- datas_corrigidas.csv: 13 de Maio x Caldense achado pelo confronto e o placar (data no pacote 1976-03-20, na linha 1976-04-14) -> 1976-03-20
 - datas_corrigidas.csv: Nacional Uberaba x Araguari achado pelo confronto e o placar (data no pacote 1976-03-20, na linha 1976-04-14) -> 1976-03-20
 - datas_corrigidas.csv: Uberlândia x Fluminense-MG achado pelo confronto e o placar (data no pacote 1976-03-20, na linha 1976-04-14) -> 1976-03-20
 - datas_corrigidas.csv: União Tijucana x Uberaba achado pelo confronto e o placar (data no pacote 1976-03-20, na linha 1976-04-14) -> 1976-03-20
 - datas_corrigidas.csv: Tupi x América-MG achado pelo confronto e o placar (data no pacote 1976-03-21, na linha 1976-05-05) -> 1976-03-21
 - datas_corrigidas.csv: Democrata-GV x Sete de Setembro-MG achado pelo confronto e o placar (data no pacote 1976-03-21, na linha 1976-05-05) -> 1976-03-21
 - datas_corrigidas.csv: Villa Nova-MG x Sport-MG achado pelo confronto e o placar (data no pacote 1976-03-21, na linha 1976-05-05) -> 1976-03-21
-- datas_corrigidas.csv: ESAB x Nacional Atl. Muriaé achado pelo confronto e o placar (data no pacote 1976-03-21, na linha 1976-05-05) -> 1976-03-21
+- datas_corrigidas.csv: ESAB x Nacional de Muriaé achado pelo confronto e o placar (data no pacote 1976-03-21, na linha 1976-05-05) -> 1976-03-21
 - datas_corrigidas.csv: América-MG x Sete de Setembro-MG achado pelo confronto e o placar (data no pacote 1976-03-25, na linha 1976-05-05) -> 1976-03-25
 - datas_corrigidas.csv: Guarani-MG x ESAB achado pelo confronto e o placar (data no pacote 1976-03-25, na linha 1976-05-05) -> 1976-03-25
 - datas_corrigidas.csv: Tupi x Sport-MG achado pelo confronto e o placar (data no pacote 1976-03-25, na linha 1976-05-05) -> 1976-03-25
-- datas_corrigidas.csv: Nacional Atl. Muriaé x Valeriodoce achado pelo confronto e o placar (data no pacote 1976-03-25, na linha 1976-05-05) -> 1976-03-25
+- datas_corrigidas.csv: Nacional de Muriaé x Valeriodoce achado pelo confronto e o placar (data no pacote 1976-03-25, na linha 1976-05-05) -> 1976-03-25
 - datas_corrigidas.csv: Uberaba x Uberlândia achado pelo confronto e o placar (data no pacote 1976-03-25, na linha 1976-04-14) -> 1976-03-25
 - datas_corrigidas.csv: Fluminense-MG x Caldense achado pelo confronto e o placar (data no pacote 1976-03-25, na linha 1976-04-14) -> 1976-03-25
 - datas_corrigidas.csv: URT x Araguari achado pelo confronto e o placar (data no pacote 1976-03-25, na linha 1976-04-14) -> 1976-03-25
-- datas_corrigidas.csv: 13 De Maio x Arsenal-MG achado pelo confronto e o placar (data no pacote 1976-03-25, na linha 1976-04-14) -> 1976-03-25
+- datas_corrigidas.csv: 13 de Maio x Arsenal-MG achado pelo confronto e o placar (data no pacote 1976-03-25, na linha 1976-04-14) -> 1976-03-25
 - datas_corrigidas.csv: Valeriodoce x Tupi achado pelo confronto e o placar (data no pacote 1976-03-28, na linha 1976-05-05) -> 1976-03-28
 - datas_corrigidas.csv: Democrata-GV x Villa Nova-MG achado pelo confronto e o placar (data no pacote 1976-03-28, na linha 1976-05-05) -> 1976-03-28
-- datas_corrigidas.csv: Nacional Atl. Muriaé x Sete de Setembro-MG achado pelo confronto e o placar (data no pacote 1976-03-28, na linha 1976-05-05) -> 1976-03-28
+- datas_corrigidas.csv: Nacional de Muriaé x Sete de Setembro-MG achado pelo confronto e o placar (data no pacote 1976-03-28, na linha 1976-05-05) -> 1976-03-28
 - datas_corrigidas.csv: Sport-MG x ESAB achado pelo confronto e o placar (data no pacote 1976-03-28, na linha 1976-05-05) -> 1976-03-28
 - datas_corrigidas.csv: América-MG x Villa Nova-MG achado pelo confronto e o placar (data no pacote 1976-03-31, na linha 1976-05-05) -> 1976-03-31
 - datas_corrigidas.csv: Guarani-MG x Sport-MG achado pelo confronto e o placar (data no pacote 1976-03-31, na linha 1976-05-05) -> 1976-03-31
@@ -1265,17 +1265,17 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - datas_corrigidas.csv: Uberaba x Nacional Uberaba achado pelo confronto e o placar (data no pacote 1976-04-04, na linha 1976-03-28) -> 1976-04-04
 - datas_corrigidas.csv: ESAB x América-MG achado pelo confronto e o placar (data no pacote 1976-04-08, na linha 1976-05-05) -> 1976-04-08
 - datas_corrigidas.csv: Guarani-MG x Villa Nova-MG achado pelo confronto e o placar (data no pacote 1976-04-08, na linha 1976-05-05) -> 1976-04-08
-- datas_corrigidas.csv: Tupi x Nacional Atl. Muriaé achado pelo confronto e o placar (data no pacote 1976-04-08, na linha 1976-05-05) -> 1976-04-08
+- datas_corrigidas.csv: Tupi x Nacional de Muriaé achado pelo confronto e o placar (data no pacote 1976-04-08, na linha 1976-05-05) -> 1976-04-08
 - datas_corrigidas.csv: Valeriodoce x Democrata-GV achado pelo confronto e o placar (data no pacote 1976-04-08, na linha 1976-05-05) -> 1976-04-08
 - datas_corrigidas.csv: Araguari x Uberlândia achado pelo confronto e o placar (data no pacote 1976-04-08, na linha 1976-03-28) -> 1976-04-08
 - datas_corrigidas.csv: Nacional Uberaba x União Tijucana achado pelo confronto e o placar (data no pacote 1976-04-08, na linha 1976-03-28) -> 1976-04-08
-- datas_corrigidas.csv: 13 De Maio x Uberaba achado pelo confronto e o placar (data no pacote 1976-04-08, na linha 1976-03-28) -> 1976-04-08
+- datas_corrigidas.csv: 13 de Maio x Uberaba achado pelo confronto e o placar (data no pacote 1976-04-08, na linha 1976-03-28) -> 1976-04-08
 - datas_corrigidas.csv: Caldense x Arsenal-MG achado pelo confronto e o placar (data no pacote 1976-04-08, na linha 1976-03-28) -> 1976-04-08
 - datas_corrigidas.csv: Democrata-GV x ESAB achado pelo confronto e o placar (data no pacote 1976-04-11, na linha 1976-05-05) -> 1976-04-11
-- datas_corrigidas.csv: Sport-MG x Nacional Atl. Muriaé achado pelo confronto e o placar (data no pacote 1976-04-11, na linha 1976-05-05) -> 1976-04-11
+- datas_corrigidas.csv: Sport-MG x Nacional de Muriaé achado pelo confronto e o placar (data no pacote 1976-04-11, na linha 1976-05-05) -> 1976-04-11
 - datas_corrigidas.csv: Valeriodoce x Guarani-MG achado pelo confronto e o placar (data no pacote 1976-04-11, na linha 1976-05-05) -> 1976-04-11
 - datas_corrigidas.csv: Villa Nova-MG x Sete de Setembro-MG achado pelo confronto e o placar (data no pacote 1976-04-11, na linha 1976-05-05) -> 1976-04-11
-- datas_corrigidas.csv: Araguari x 13 De Maio achado pelo confronto e o placar (data no pacote 1976-04-11, na linha 1976-03-28) -> 1976-04-11
+- datas_corrigidas.csv: Araguari x 13 de Maio achado pelo confronto e o placar (data no pacote 1976-04-11, na linha 1976-03-28) -> 1976-04-11
 - datas_corrigidas.csv: Arsenal-MG x Fluminense-MG achado pelo confronto e o placar (data no pacote 1976-04-11, na linha 1976-03-28) -> 1976-04-11
 - datas_corrigidas.csv: URT x Nacional Uberaba achado pelo confronto e o placar (data no pacote 1976-04-11, na linha 1976-03-28) -> 1976-04-11
 - datas_corrigidas.csv: Uberaba x Caldense achado pelo confronto e o placar (data no pacote 1976-04-11, na linha 1976-03-28) -> 1976-04-11
@@ -1310,7 +1310,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 ### 1979
 
-- tabela publicada x jogos — Primeira fase / -: Nacional Atl. Muriaé tabela [15, 5, 5, 5, 15, 12] jogos [15, 5, 5, 5, 14, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Nacional de Muriaé tabela [15, 5, 5, 5, 15, 12] jogos [15, 5, 5, 5, 14, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Cruzeiro tabela [16, 11, 2, 3, 32, 7] jogos [15, 10, 2, 3, 31, 11] — a tabela conta 16 jogos e as fontes trazem 15
 - tabela publicada x jogos — Segunda fase / -: Atlético-MG tabela [16, 11, 0, 5, 34, 6] jogos [15, 11, 0, 4, 34, 8] — a tabela conta 16 jogos e as fontes trazem 15
 - tabela publicada x jogos — Segunda fase / -: Valeriodoce tabela [15, 9, 2, 4, 19, 14] jogos [15, 9, 2, 4, 19, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
@@ -1318,7 +1318,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Segunda fase / -: Uberlândia tabela [15, 7, 5, 3, 23, 26] jogos [15, 7, 5, 3, 23, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Uberaba tabela [15, 7, 5, 3, 18, 13] jogos [15, 7, 5, 3, 18, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Guarani-MG tabela [15, 7, 5, 3, 19, 19] jogos [15, 7, 5, 3, 18, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Nacional Atl. Muriaé tabela [15, 7, 4, 4, 16, 12] jogos [15, 7, 4, 4, 16, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Segunda fase / -: Nacional de Muriaé tabela [15, 7, 4, 4, 16, 12] jogos [15, 7, 4, 4, 16, 13] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Villa Nova-MG tabela [15, 6, 5, 4, 13, 19] jogos [15, 6, 5, 4, 13, 11] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Caldense tabela [15, 4, 6, 5, 17, 18] jogos [15, 4, 6, 5, 17, 20] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Segunda fase / -: Araxá tabela [15, 4, 3, 8, 15, 14] jogos [15, 4, 3, 8, 15, 24] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
@@ -1334,7 +1334,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Segunda fase - Desempate / -: Uberlândia tabela [15, 7, 5, 3, 23, 26] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Segunda fase - Desempate / -: Uberaba tabela [15, 7, 5, 3, 18, 13] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Segunda fase - Desempate / -: Guarani-MG tabela [15, 7, 5, 3, 19, 19] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Segunda fase - Desempate / -: Nacional Atl. Muriaé tabela [15, 7, 4, 4, 16, 12] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
+- tabela publicada x jogos — Segunda fase - Desempate / -: Nacional de Muriaé tabela [15, 7, 4, 4, 16, 12] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Segunda fase - Desempate / -: Villa Nova-MG tabela [15, 6, 5, 4, 13, 19] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Segunda fase - Desempate / -: Caldense tabela [15, 4, 6, 5, 17, 18] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Segunda fase - Desempate / -: Araxá tabela [15, 4, 3, 8, 15, 14] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
@@ -1345,7 +1345,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Segunda fase - Desempate / -: Araguari tabela [15, 0, 3, 12, 6, 33] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Overall Staing of 1st Phase / -: Atlético-MG tabela [33, 22, 6, 5, 63, 18] jogos [33, 22, 6, 5, 63, 17] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Overall Staing of 1st Phase / -: Guarani-MG tabela [30, 13, 7, 10, 36, 32] jogos [30, 13, 7, 10, 35, 33] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Overall Staing of 1st Phase / -: Nacional Atl. Muriaé tabela [30, 12, 9, 9, 32, 25] jogos [30, 12, 9, 9, 30, 26] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Overall Staing of 1st Phase / -: Nacional de Muriaé tabela [30, 12, 9, 9, 32, 25] jogos [30, 12, 9, 9, 30, 26] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Overall Staing of 1st Phase / -: Nacional Uberaba tabela [30, 7, 9, 14, 34, 50] jogos [30, 7, 9, 14, 34, 49] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Overall Staing of 1st Phase / -: Ateneu tabela [30, 4, 9, 17, 20, 51] jogos [30, 4, 9, 17, 19, 51] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: América-MG tabela [10, 4, 3, 3, 9, 10] jogos [10, 2, 4, 4, 4, 8] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada

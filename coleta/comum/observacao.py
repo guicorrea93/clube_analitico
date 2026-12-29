@@ -172,10 +172,26 @@ def separar_notas(texto: str) -> tuple[str, str]:
     return " ".join(f"[{a}]" for a in autores), "; ".join(notas)
 
 
+def _cortar(texto: str) -> list[str]:
+    """A nota em pedaços: em ";", "] [", "] (" e "]", menos o ";" de dentro de um parêntese fechado ("placar desconhecido:
+    vitória do CSA (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)" ficava sem o ")": o último
+    pedaço perdia o parêntese de sobra; RC5-380)."""
+    dentro: set[int] = set()
+    pilha: list[int] = []
+    for i, ch in enumerate(texto):
+        if ch == "(":
+            pilha.append(i)
+        elif ch == ")" and pilha:
+            a = pilha.pop()
+            dentro.update(range(a + 1, i))
+    protegido = "".join("\x00" if ch == ";" and i in dentro else ch for i, ch in enumerate(texto))
+    return [x.replace("\x00", ";") for x in re.split(r";|\]\s*\[|\]\s+\(|\]", protegido)]
+
+
 def obs_pt(texto: str) -> str:
     """Nota crua da RSSSF -> observação em português. Os pênaltis saem (estão nos campos próprios); números soltos saem."""
     partes = []
-    pedacos = re.split(r";|\]\s*\[|\]\s+\(|\]", texto or "")
+    pedacos = _cortar(texto or "")
     tem_wo = any(x.strip(" [").startswith("W.O.") for x in pedacos)
     for p in pedacos:
         p = p.strip(" []")
@@ -206,6 +222,9 @@ def obs_pt(texto: str) -> str:
             if re.fullmatch(padrao, p, re.I):
                 p = re.sub(padrao, troca, p, flags=re.I)
                 break
+        # parêntese da página dentro de outro ("(O Vasco cedeu os pontos ... (A Pacotinha, 22/10/1921, pg 2))", MA 1921):
+        # a leitura perde o último ")"; fecha o que ficou aberto (RC5-380)
+        p += ")" * max(0, p.count("(") - p.count(")"))
         if p not in partes:
             partes.append(p)
     return "; ".join(partes)

@@ -9,7 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 29/12/2026 (parte B: o parecer de 29/12 e o resto do recado de 26/12; seção 6, "Parte B"). Antes:
+Última atualização: 29/12/2026 (parte C: código e cadastro comuns, RC5-380, BRAMG1-009 e BRC-001; seção 6, "Parte C").
+Antes: 29/12/2026 (parte B: o parecer de 29/12 e o resto do recado de 26/12; seção 6, "Parte B"). Antes:
 29/12/2026 (parte A do resto do recado de 26/12: datas, D-245, D-246; e RC5-360 e 367 do parecer de 29/12;
 seção 6, "Datas do recado de 26/12"). Antes: 29/12/2026 (recado da revisão de 26/12, 2º, D-254: RC5-269, 270, 273 e 241; seção 6, "Consertos que estão no
 ar"). Antes: 26/12/2026 (médios e baixos da revisão de 23/12, lote 4: AC, ES, TO e AP, com as D-179, D-190, D-191,
@@ -1362,6 +1363,25 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
 - **Falta (parte C):** D-187, D-192, a cidade do Paraíso, RC5-014 e D-247 (RC5-260), o rótulo das tabelas repetidas
   (BRDF1-013, BRMS1-007, BRRR1-007, BRRO1-010, RC5-242), RC5-146 (SP autores de ida e volta), RC5-142 (PR Toledo e
   Maringá), BRAP1-011 (o jogo de 1975 do FN).
+
+**Parte C (29/12): código e cadastro comuns**
+- **Ordem da classificação (RC5-014, D-247, RC5-260), nos 26 `classificacao()` (não no SP):** os pontos da última fase
+  só ordenam quem chegou à fase final; quem caiu antes, na mesma fase, fica pela campanha em pontos por jogo, depois o
+  saldo e os gols pró por jogo. **O vice calculado (o 2º da tabela) fica pela ordem de antes** (`chave_vice`): com a
+  ordem nova mudariam MT 1942, PB 1943, PR 1926 e SE 1999 (pergunta ao Guilherme; até lá, como estão).
+- **Cadastro comum (`registro.FICHA_COMUM` e `clubes_ogol.json`):** 3228 "Real Brasília" (D-187; o 115301 vai para o
+  3228 pelo `CORRIGE_OGOL` do DF, da Série D e da Copa); 3293 Paraíso do Tocantins (BRTO1-006); 236797 "13 de Maio",
+  3127 "Atlético Três Corações", 3361 "Nacional de Muriaé", rs-hellenico e rs-ipanema em Belo Horizonte (BRAMG1-009).
+  O banco do agente 1 tem os nomes antigos (1484, 1495, 1532): renomear na recarga.
+- **Série C 1995 (D-192):** o Intercap é o `rs-to1-intercap` (`clubes_c.CODIGOS_EXTRA`).
+- **Observações (`observacao.obs_pt`, RC5-380):** o ";" de dentro de um parêntese não corta a nota, e o ")" que a página
+  perde num parêntese aninhado é fechado: 311 observações com parêntese aberto viraram 0.
+- **AL 2025 (BRC-001):** `wo_sem_vencedor`: o W.O. da página sem vencedor ("W-O") vai pela tabela publicada, só com os
+  jogos da fase da tabela; a seletiva da Copa do Brasil (só do ogol) é "Torneio extra" (`FASE_OGOL_ID`).
+- **Autores:** ida e volta na mesma linha (`rsssf.py`, RC5-146); SP 2022, 2024 e 2025 com "/" entre os lados e "e"
+  entre os gols (`_barra` no importar do SP): 117 de 121 jogos com os gols lidos.
+- **Não feito:** o rótulo das tabelas repetidas (BRDF1-013, BRMS1-007, BRRR1-007, BRRO1-010, RC5-242): só conferência,
+  um formato por página.
 
 ## 7. Decisões do Guilherme já tomadas
 

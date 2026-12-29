@@ -828,7 +828,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0090,Boa Viagem,Hilton,23,,normal,RSSSF
 2004-0090,Limoeiro,Nildo,79,,normal,RSSSF
 2004-0090,Limoeiro,Celinho,88,,normal,RSSSF
+2004-0091,Ceará,Moré,89,,normal,RSSSF
+2004-0091,Atlético Cearense,Cláudio,70,,normal,RSSSF
+2004-0093,Atlético Cearense,Piva,85,,normal,RSSSF
+2004-0093,Ceará,Moré,12,,normal,RSSSF
+2004-0093,Ceará,Moré,16,,normal,RSSSF
+2004-0093,Ceará,André,77,,normal,RSSSF
 2004-0094,Fortaleza,Rinaldo,58,,normal,RSSSF
+2004-0095,Ceará,Wilson Goiano,8,,normal,RSSSF
+2004-0095,Ceará,Zezinho,29,,normal,RSSSF
+2004-0095,Ceará,Zezinho,81,,normal,RSSSF
+2004-0095,Limoeiro,Denilson,75,,normal,RSSSF
+2004-0095,Limoeiro,Pipoca,87,,normal,RSSSF
+2004-0096,Fortaleza,Lúcio,68,,normal,RSSSF
+2004-0097,Ceará,Ivan,19,,normal,RSSSF
+2004-0097,Ceará,Sérgio Alves,34,,normal,RSSSF
+2004-0098,Fortaleza,Lúcio,46,,normal,RSSSF
+2004-0098,Quixadá,Fredson,32,,normal,RSSSF
+2004-0101,Ceará,Paquito,59,,normal,RSSSF
+2004-0101,Fortaleza,Rinaldo,49,,normal,RSSSF
+2004-0102,Ceará,Zezinho,88,,normal,RSSSF
 2005-0001,Quixadá,Jacinto,23,,normal,RSSSF
 2005-0001,Quixadá,Zé Sales,87,,normal,RSSSF
 2005-0002,Fortaleza,Alan,15,,normal,RSSSF
@@ -1093,10 +1112,40 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0090,Atlético Cearense,Baiano,20,,normal,RSSSF
 2005-0090,Atlético Cearense,Tião,51,,normal,RSSSF
 2005-0090,Guarani de Juazeiro,Cristovão,45,1,normal,RSSSF
+2005-0091,Quixadá,Lequinha,38,,normal,RSSSF
+2005-0091,Icasa,Alex Costa,78,,normal,RSSSF
+2005-0092,Fortaleza,Erandir,26,,normal,RSSSF
+2005-0092,Ferroviário-CE,Narcísio,51,,normal,RSSSF
+2005-0093,Icasa,Ednardo,20,,normal,RSSSF
+2005-0093,Icasa,Danilo,104,,normal,RSSSF
+2005-0093,Quixadá,Fredson,69,,normal,RSSSF
+2005-0094,Ferroviário-CE,Stênio,14,,normal,RSSSF
+2005-0094,Ferroviário-CE,Junior Cearense,35,,normal,RSSSF
+2005-0094,Fortaleza,Erandir,3,,normal,RSSSF
+2005-0094,Fortaleza,André,53,,normal,RSSSF
+2005-0094,Fortaleza,Danilo,60,,normal,RSSSF
+2005-0095,Ceará,Maurílio,32,,normal,RSSSF
+2005-0095,Ceará,Maurílio,90,4,normal,RSSSF
+2005-0095,Fortaleza,Chiquinho,1,,normal,RSSSF
+2005-0095,Fortaleza,Chiquinho,39,,normal,RSSSF
+2005-0096,Icasa,Danilo,33,,normal,RSSSF
+2005-0096,Icasa,Alcimar,57,,normal,RSSSF
+2005-0097,Fortaleza,Clodoaldo,12,,normal,RSSSF
+2005-0097,Fortaleza,André,81,,normal,RSSSF
+2005-0097,Ceará,Maurílio,40,,normal,RSSSF
+2005-0098,Atlético Cearense,Gilson Costa,50,,normal,RSSSF
+2005-0098,Atlético Cearense,Aldivan,100,,normal,RSSSF
+2005-0098,Icasa,Alcimar,117,,normal,RSSSF
 2005-0100,Fortaleza,Chiquinho,9,,normal,RSSSF
 2005-0100,Fortaleza,Genilson,48,,normal,RSSSF
 2005-0100,Fortaleza,Dude,73,,normal,RSSSF
 2005-0100,Atlético Cearense,Gilson Costa,83,,normal,RSSSF
+2005-0101,Fortaleza,Genilson,32,,normal,RSSSF
+2005-0101,Icasa,Alcimar,9,,normal,RSSSF
+2005-0101,Icasa,Alcimar,26,,normal,RSSSF
+2005-0101,Icasa,Alcimar,51,,normal,RSSSF
+2005-0102,Fortaleza,Clodoaldo,88,,normal,RSSSF
+2005-0102,Fortaleza,Clodoaldo,106,,normal,RSSSF
 2009-0104,Ceará,Arlindo Maracanã,77,,normal,RSSSF
 2009-0104,Fortaleza,Bismarck,45,2,normal,RSSSF
 2009-0104,Fortaleza,Guto,87,,normal,RSSSF

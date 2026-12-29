@@ -137,7 +137,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1957-0020,1957,Fase única,,,1957-07-07,,Vasco da Gama-AC,Rio Branco-AC,1,2,,,,,,,RSSSF Brasil,,,
 1957-0021,1957,Fase única,,,1957-07-13,,União-AC,Botafogo-AC,1,3,,,,,,,RSSSF Brasil,,,
 1957-0022,1957,Fase única,,,1957-07-14,,América-AC,Veteranos,4,2,,,,,,,RSSSF Brasil,,,
-1957-0023,1957,Fase única,,,1957-07-21,,Rio Branco-AC,Independência,,,,,awd,,,,RSSSF Brasil,,,"placar de campo 1-0; pontos dados fora de campo; página da RSSSF (29/09: jogo anulado, pontos dados ao Independência; a tabela conta a vitória dele) e Futebol Nacional (""Independência ganhou os pontos da partida"""
+1957-0023,1957,Fase única,,,1957-07-21,,Rio Branco-AC,Independência,,,,,awd,,,,RSSSF Brasil,,,"placar de campo 1-0; pontos dados fora de campo; página da RSSSF (29/09: jogo anulado, pontos dados ao Independência; a tabela conta a vitória dele) e Futebol Nacional (""Independência ganhou os pontos da partida"")"
 1957-0024,1957,Fase única,,,1957-07-28,,Atlético-AC,Independência,1,0,,,,,,,RSSSF Brasil,,,
 1957-0025,1957,Fase única,,,1957-10-06,,Rio Branco-AC,Atlético-AC,3,1,,,,,,,RSSSF Brasil,,,
 1957-0026,1957,Fase única,,,1957-11-03,,Rio Branco-AC,União-AC,3,0,,,,,,,RSSSF Brasil,,,
@@ -885,7 +885,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0034,2008,Primeira fase,,,2008-05-11,15:30,Vasco da Gama-AC,São Francisco FC-AC,4,2,,,,,,,RSSSF Brasil,ogol:541844,,
 2008-0035,2008,Primeira fase,,,2008-05-11,17:30,ADESG,Plácido de Castro,1,3,,,,,,,RSSSF Brasil,ogol:541845,,
 2008-0036,2008,Primeira fase,,,2008-05-15,18:00,Independência,Juventus-AC,1,2,,,,,,,RSSSF Brasil,ogol:541846,,
-2008-0037,2008,Segunda fase,,1,2008-05-25,15:00,Náuas,Plácido de Castro,0,1,,,,,,,RSSSF Brasil,ogol:541847,,placar corrigido: 1-0 na página da RSSSF; ogol e Bola n@ Área (BRAC1-009; a página não dá os autores
+2008-0037,2008,Segunda fase,,1,2008-05-25,15:00,Náuas,Plácido de Castro,0,1,,,,,,,RSSSF Brasil,ogol:541847,,placar corrigido: 1-0 na página da RSSSF; ogol e Bola n@ Área (BRAC1-009; a página não dá os autores)
 2008-0038,2008,Segunda fase,,1,2008-05-25,15:30,Rio Branco-AC,Independência,2,1,,,,,,,RSSSF Brasil,ogol:541848,,
 2008-0039,2008,Segunda fase,,1,2008-05-25,17:30,Juventus-AC,ADESG,3,2,,,,,,,RSSSF Brasil,ogol:541849,,
 2008-0040,2008,Segunda fase,,2,2008-05-29,15:30,Independência,Juventus-AC,1,4,,,,,,,RSSSF Brasil,ogol:541850,,

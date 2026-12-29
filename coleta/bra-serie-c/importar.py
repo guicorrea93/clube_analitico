@@ -109,6 +109,7 @@ def _sim(a: str, b: str) -> float:
 
 # código de clube errado no calendário do ogol: (ano, código errado) -> (código certo, motivo)
 CORRIGE_OGOL = {
+    (1995, "3293"): ("rs-to1-intercap", "D-192 A: o 'Paraíso' do ogol em 1995 é o Intercap do Tocantinense"),
     (1981, "3333"): ("2541", "o ogol liga o Matsubara de 1981 ao J. Malucelli (fundado em 1994); a RSSSF traz a SE Matsubara, de Cambará"),
     (2003, "3307"): ("3306", "o Ituiutaba EC de 2003 (hoje Boa Esporte) aparece no ogol em dois cadastros (revisão SC-012)"),
     (2002, "15723"): ("3500", "o Tubarão de 2002 é o Tubarão FC (1992-2005); o CA Tubarão do ogol foi fundado em 2005 (revisão CL-002)"),
@@ -160,7 +161,9 @@ def nomes_ogol(ano: int, og: list[dict]) -> dict[str, set[str]]:
 
 
 # nomes da RSSSF que o casamento automático não acerta (ano, nome) -> código do ogol, com o motivo
-_INTERCAP = ("3293", "o Intercap, de Paraíso do Tocantins, é o 'Paraíso' do ogol (mesmos jogos e placares)")
+# o Intercap de 1995 é o do Tocantinense (rs-to1-intercap), à parte do Paraíso do ogol (3293, de 2007 em diante): D-192 A
+# (decisão 3 do escopo do Tocantinense; BRTO1-002); os jogos do ogol com o 3293 em 1995 também (CORRIGE_OGOL)
+_INTERCAP = ("rs-to1-intercap", "D-192 A: o Intercap de 1995, de Paraíso do Tocantins, é o do Tocantinense, à parte do Paraíso do ogol")
 NOME_MANUAL: dict[tuple[int, str], tuple[str, str]] = {
     (1995, "Intercap"): _INTERCAP, (1995, "INTERCAP(TO)"): _INTERCAP, (1995, "Intercap(TO)"): _INTERCAP, (1995, "Intercap-TO"): _INTERCAP,
     (1995, "ARAGUAINENSE(TO)"): ("276477", "União Atlética Araguainense, como no ogol"),

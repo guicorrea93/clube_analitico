@@ -262,8 +262,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1993: Matsubara 1
 - 1993: Cascavel 1
 - 1993: Coritiba 1
-- 1993: Paranavaí -5
 - 1993: Goioerê -1
+- 1993: Paranavaí -5
 - 1997: Athletico-PR 2
 - 1997: Coritiba 1
 - 1997: Iguaçu -5
@@ -438,6 +438,9 @@ Registradas nos módulos de `coleta/bra-pr-1/`; cada uma também aparece no rela
 - **1934-1935 · Nacional:** [rs:Nacional de Curitiba] Nacional, a equipe da Polícia Militar, de Curitiba (página de 1934); o Nacional AC do ogol é de 1947
 - **1979-2003 · Toledo:** [rs:Toledo FC] Toledo Futebol Clube (página de 1979; o Toledo EC do ogol é de 2004)
 - **1979-2003 · Toledo F. C:** [rs:Toledo FC] Toledo Futebol Clube (página de 1979; o Toledo EC do ogol é de 2004)
+- **1980, 1996 · Toledo FC:** [rs:Toledo FC] D-67: o Toledo FC de 1979-1997 (RC5-142)
+- **1980, 1996 · Toledo EC:** [rs:Toledo FC] D-67: o Toledo FC de 1979-1997 (RC5-142)
+- **1996 · Maringá FC:** [241210] D-67: o Maringá FC de 1995 (RC5-142)
 - **1959, 1960, 1961, 2000 · Portuguesa:** [3407] Associação Atlética Portuguesa de Londrina (páginas de 1959 e 2000)
 - **1981, 1982, 1995 · União:** [109140] União, de Francisco Beltrão (página de 1981)
 - **2000 · Prudentópolis:** [255266] Prudentópolis EC (1968); o Prudentópolis FC do ogol é de 2007

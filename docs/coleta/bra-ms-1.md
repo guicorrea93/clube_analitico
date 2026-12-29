@@ -21,53 +21,53 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
 | 1979 | RSSSF | 9 | 45 (0) | 128 | 2 | 5 / 0 | Operário-MS | RSSSF (classificação geral publicada) |
-| 1980 | RSSSF | 8 | 68 (0) | 191 | 0 | 3 / 2 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF | 8 | 68 (0) | 191 | 0 | 3 / 2 | Operário-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1981 | RSSSF | 5 | 32 (0) | 91 | 0 | 5 / 1 | Operário-MS | RSSSF (classificação geral publicada) |
 | 1982 | RSSSF | 7 | 56 (0) | 163 | 0 | 4 / 0 | Comercial-MS | RSSSF (classificação geral publicada) |
 | 1983 | RSSSF | 7 | 81 (0) | 182 | 4 | 4 / 1 | Operário-MS | RSSSF (classificação geral publicada) |
 | 1984 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1985 | RSSSF | 8 | 64 (0) | 152 | 0 | 2 / 1 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 8 | 64 (0) | 152 | 0 | 2 / 1 | Comercial-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1986 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1987 | RSSSF | 8 | 67 (0) | 122 | 0 | 2 / 0 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 10 | 90 (0) | 150 | 0 | 0 / 1 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF | 8 | 67 (0) | 122 | 0 | 2 / 0 | Comercial-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1988 | RSSSF | 10 | 90 (0) | 150 | 0 | 0 / 1 | Operário-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1991 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1994 | RSSSF | 11 | 116 (0) | 283 | 0 | 0 / 1 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1995 | RSSSF | 11 | 98 (0) | 222 | 0 | 3 / 1 | SERC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF | 5 | 28 (0) | 77 | 0 | 2 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 5 | 28 (0) | 69 | 0 | 2 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 21 | 165 (0) | 475 | 2 | 0 / 0 | Ubiratan | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF | 14 | 95 (0) | 279 | 0 | 0 / 0 | Ubiratan | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 17 | 94 (0) | 249 | 0 | 1 / 2 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF | 16 | 100 (0) | 271 | 0 | 3 / 4 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF | 20 | 117 (0) | 376 | 0 | 6 / 2 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF | 14 | 79 (0) | 228 | 0 | 6 / 0 | SERC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF | 10 | 90 (0) | 323 | 233 | 2 / 1 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF | 11 | 116 (0) | 283 | 0 | 0 / 1 | Comercial-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1995 | RSSSF | 11 | 98 (0) | 222 | 0 | 3 / 1 | SERC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1996 | RSSSF | 5 | 28 (0) | 77 | 0 | 2 / 0 | Operário-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1997 | RSSSF | 5 | 28 (0) | 69 | 0 | 2 / 0 | Operário-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1998 | RSSSF | 21 | 165 (0) | 475 | 2 | 0 / 0 | Ubiratan | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1999 | RSSSF | 14 | 95 (0) | 279 | 0 | 0 / 0 | Ubiratan | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2000 | RSSSF | 17 | 94 (0) | 249 | 0 | 1 / 2 | Comercial-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2001 | RSSSF | 16 | 100 (0) | 271 | 0 | 3 / 4 | Comercial-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2002 | RSSSF | 20 | 117 (0) | 376 | 0 | 6 / 2 | CENE | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2003 | RSSSF | 14 | 79 (0) | 228 | 0 | 6 / 0 | SERC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2004 | RSSSF | 10 | 90 (0) | 323 | 233 | 2 / 1 | CENE | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2005 | RSSSF | 8 | 56 (0) | 219 | 99 | 1 / 0 | CENE | RSSSF (classificação geral publicada) |
-| 2006 | RSSSF | 10 | 96 (0) | 313 | 0 | 3 / 1 | Coxim | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF | 11 | 116 (0) | 416 | 0 | 4 / 2 | Águia Negra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 16 | 178 (178) | 511 | 0 | 4 / 2 | Ivinhema | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 18 | 208 (208) | 627 | 227 | 9 / 0 | Naviraiense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 18 | 158 (158) | 484 | 4 | 4 / 1 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 16 | 126 (126) | 373 | 0 | 3 / 0 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 14 | 98 (98) | 281 | 0 | 1 / 2 | Águia Negra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 14 | 98 (98) | 312 | 0 | 3 / 0 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 14 | 98 (96) | 272 | 267 | 3 / 0 | CENE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 12 | 74 (74) | 207 | 207 | 10 / 0 | Comercial-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 12 | 74 (74) | 168 | 165 | 5 / 0 | 7 de Setembro-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2017 | RSSSF + ogol | 12 | 76 (76) | 207 | 207 | 10 / 0 | Corumbaense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 10 | 54 (54) | 125 | 121 | 10 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2019 | RSSSF + ogol | 12 | 80 (80) | 216 | 216 | 8 / 0 | Águia Negra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 10 | 59 (59) | 139 | 134 | 0 / 0 | Águia Negra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF | 10 | 96 (0) | 313 | 0 | 3 / 1 | Coxim | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2007 | RSSSF | 11 | 116 (0) | 416 | 0 | 4 / 2 | Águia Negra | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2008 | RSSSF + ogol | 16 | 178 (178) | 511 | 0 | 4 / 2 | Ivinhema | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2009 | RSSSF + ogol | 18 | 208 (208) | 627 | 227 | 9 / 0 | Naviraiense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2010 | RSSSF + ogol | 18 | 158 (158) | 484 | 4 | 4 / 1 | Comercial-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2011 | RSSSF + ogol | 16 | 126 (126) | 373 | 0 | 3 / 0 | CENE | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2012 | RSSSF + ogol | 14 | 98 (98) | 281 | 0 | 1 / 2 | Águia Negra | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2013 | RSSSF + ogol | 14 | 98 (98) | 312 | 0 | 3 / 0 | CENE | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2014 | RSSSF + ogol | 14 | 98 (96) | 272 | 267 | 3 / 0 | CENE | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2015 | RSSSF + ogol | 12 | 74 (74) | 207 | 207 | 10 / 0 | Comercial-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2016 | RSSSF + ogol | 12 | 74 (74) | 168 | 165 | 5 / 0 | 7 de Setembro-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2017 | RSSSF + ogol | 12 | 76 (76) | 207 | 207 | 10 / 0 | Corumbaense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2018 | RSSSF + ogol | 10 | 54 (54) | 125 | 121 | 10 / 0 | Operário-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2019 | RSSSF + ogol | 12 | 80 (80) | 216 | 216 | 8 / 0 | Águia Negra | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2020 | RSSSF + ogol | 10 | 59 (59) | 139 | 134 | 0 / 0 | Águia Negra | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2021 | RSSSF + ogol | 10 | 70 (70) | 206 | 0 | 4 / 0 | Costa Rica EC | RSSSF (classificação geral publicada) |
 | 2022 | RSSSF + ogol | 10 | 70 (70) | 180 | 0 | 4 / 0 | Operário-MS | RSSSF (classificação geral publicada) |
-| 2023 | RSSSF + ogol | 10 | 54 (54) | 135 | 131 | 0 / 0 | Costa Rica EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 10 | 54 (54) | 134 | 123 | 9 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2025 | RSSSF + ogol | 10 | 55 (55) | 158 | 152 | 0 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2026 | RSSSF + ogol | 10 | 55 (55) | 146 | 140 | 6 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 10 | 54 (54) | 135 | 131 | 0 / 0 | Costa Rica EC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2024 | RSSSF + ogol | 10 | 54 (54) | 134 | 123 | 9 / 0 | Operário-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2025 | RSSSF + ogol | 10 | 55 (55) | 158 | 152 | 0 / 0 | Operário-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2026 | RSSSF + ogol | 10 | 55 (55) | 146 | 140 | 6 / 0 | Operário-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 
 ## Conferência e correções, ano a ano
 

@@ -18,8 +18,8 @@ temporada,data_pacote,mandante,visitante,placar,data_certa,fonte
 1959,1959-07-05,Bela Vista-MG,Pedro Leopoldo FC,3-1,1959-08-30,Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12)
 1959,1959-07-05,Curvelo,Democrata-SL,2-2,1959-08-30,Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12)
 1959,1959-07-05,Asas,Guarani-MG,3-2,1959-07-26,Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12)
-1973,1973-03-31,Nacional Atl. Muriaé,Uberaba,1-2,1973-04-08,Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12)
-1973,1973-03-31,Uberaba,Nacional Atl. Muriaé,3-1,1973-04-25,Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12)
+1973,1973-03-31,Nacional de Muriaé,Uberaba,1-2,1973-04-08,Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12)
+1973,1973-03-31,Uberaba,Nacional de Muriaé,3-1,1973-04-25,Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12)
 1973,1973-03-31,União Tijucana,Caldense,1-2,1973-04-08,Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12)
 1973,1973-03-31,Caldense,União Tijucana,1-0,1973-04-22,Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12)
 1982,1982-10-31,Tupi,Caldense,0-0,1982-11-07,Futebol Nacional (dois jogos do confronto no mesmo dia; revisão de 03/12)
@@ -31,7 +31,7 @@ temporada,data_pacote,mandante,visitante,placar,data_certa,fonte
 1959,1959-07-05,Curvelo,Asas,2-2,1959-08-02,"Futebol Nacional (a página dá só a primeira data do grupo, 05/07; revisão de 03/12, BRAMG1-001)"
 1959,1959-07-05,Pedro Leopoldo FC,Democrata-SL,1-1,1959-08-09,"Futebol Nacional (a página dá só a primeira data do grupo, 05/07; revisão de 03/12, BRAMG1-001)"
 1937,1938-01-26,Atlético-MG,Retiro,1-1,1938-01-02,"página da RSSSF (o ogol dá outra data; revisão de 03/12, BRAMG1-001)"
-1973,1973-04-18,Atl. Três Corações,Uberlândia,3-1,1973-04-22,"página da RSSSF (o ogol dá outra data; revisão de 03/12, BRAMG1-001)"
+1973,1973-04-18,Atlético Três Corações,Uberlândia,3-1,1973-04-22,"página da RSSSF (o ogol dá outra data; revisão de 03/12, BRAMG1-001)"
 1973,1973-04-18,Villa Nova-MG,América-MG,2-1,1973-04-22,"página da RSSSF (o ogol dá outra data; revisão de 03/12, BRAMG1-001)"
 1973,1973-04-18,Nacional Uberaba,Cruzeiro,0-2,1973-04-22,"página da RSSSF (o ogol dá outra data; revisão de 03/12, BRAMG1-001)"
 1985,1985-12-08,Cruzeiro,Atlético-MG,1-3,1985-12-01,"página da RSSSF (o ogol dá outra data; revisão de 03/12, BRAMG1-001)"
@@ -51,7 +51,7 @@ temporada,data_pacote,mandante,visitante,placar,data_certa,fonte
 1973,1973-03-28,Uberlândia,Cruzeiro,0-2,1973-04-04,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1973,1973-03-28,Villa Nova-MG,Nacional Uberaba,1-1,1973-04-08,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1973,1973-03-28,América-MG,Uberlândia,2-1,1973-04-08,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1973,1973-03-31,União Tijucana,Nacional Atl. Muriaé,3-1,1973-04-11,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1973,1973-03-31,União Tijucana,Nacional de Muriaé,3-1,1973-04-11,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1973,1973-03-31,Caldense,Valeriodoce,0-0,1973-04-11,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1973,1973-03-31,Uberaba,União Tijucana,3-0,1973-04-15,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1973,1973-03-31,Valeriodoce,Uberaba,1-2,1973-04-22,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
@@ -62,27 +62,27 @@ temporada,data_pacote,mandante,visitante,placar,data_certa,fonte
 1974,1974-08-21,Villa Nova-MG,ESAB,2-1,1974-08-25,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1974,1974-08-21,Cruzeiro,ESAB,4-1,1974-09-01,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1974,1974-08-21,Valeriodoce,Villa Nova-MG,1-1,1974-09-01,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1974,1974-09-18,Caldense,Nacional Atl. Muriaé,1-0,1974-09-22,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1974,1974-09-18,Caldense,Nacional de Muriaé,1-0,1974-09-22,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1974,1974-09-15,Uberlândia,Cruzeiro,0-1,1974-09-22,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1974,1974-09-15,Valeriodoce,Uberaba,2-0,1974-09-22,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1974,1974-10-10,América-MG,Nacional Atl. Muriaé,5-0,1974-10-16,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1974,1974-10-10,América-MG,Nacional de Muriaé,5-0,1974-10-16,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1974,1974-10-10,Cruzeiro,Villa Nova-MG,2-2,1974-10-16,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1974,1974-10-10,Uberaba,Atlético-MG,0-1,1974-10-16,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1974,1974-10-10,Caldense,Valeriodoce,2-0,1974-10-16,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1974,1974-10-30,Nacional Atl. Muriaé,Atlético-MG,0-1,1974-11-03,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1974,1974-10-30,Nacional de Muriaé,Atlético-MG,0-1,1974-11-03,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1974,1974-10-30,Villa Nova-MG,Uberaba,0-1,1974-11-03,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1974,1974-10-30,Valeriodoce,Caldense,1-0,1974-11-03,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1974,1974-10-30,Uberaba,Cruzeiro,1-1,1974-11-06,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1974,1974-10-30,Atlético-MG,Villa Nova-MG,3-1,1974-11-06,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1974,1974-10-30,Uberaba,América-MG,0-0,1974-11-10,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1974,1974-12-12,Cruzeiro,Caldense,6-0,1974-11-24,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1974,1974-12-12,Nacional Atl. Muriaé,América-MG,0-1,1974-11-24,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1974,1974-12-12,Nacional de Muriaé,América-MG,0-1,1974-11-24,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1974,1974-12-12,Valeriodoce,Villa Nova-MG,0-0,1974-11-24,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1975,1975-04-20,Fluminense-MG,Caldense,1-3,1975-04-26,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1975,1975-04-20,Uberlândia,Sete de Setembro-MG,0-0,1975-04-26,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1975,1975-04-27,Nacional Uberaba,Cruzeiro,1-2,1975-05-01,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1975,1975-04-27,ESAB,União Tijucana,4-2,1975-05-01,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1975,1975-04-27,Valeriodoce,Nacional Atl. Muriaé,1-0,1975-05-01,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1975,1975-04-27,Valeriodoce,Nacional de Muriaé,1-0,1975-05-01,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1975,1975-04-27,Caldense,Democrata-GV,4-0,1975-05-01,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1975,1975-04-27,Villa Nova-MG,Uberlândia,0-0,1975-05-01,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1975,1975-06-15,América-MG,Villa Nova-MG,0-0,1975-06-19,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
@@ -103,33 +103,33 @@ temporada,data_pacote,mandante,visitante,placar,data_certa,fonte
 1976,1976-03-07,Tupi,Villa Nova-MG,1-0,1976-03-11,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-03-07,Valeriodoce,ESAB,0-1,1976-03-11,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-03-07,Guarani-MG,América-MG,0-0,1976-03-14,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1976,1976-03-07,Nacional Atl. Muriaé,Democrata-GV,0-2,1976-03-14,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1976,1976-03-07,Nacional de Muriaé,Democrata-GV,0-2,1976-03-14,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-03-07,Villa Nova-MG,ESAB,1-1,1976-03-14,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-03-21,Atlético-MG,Sete de Setembro-MG,6-1,1976-03-17,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-04-14,Caldense,Nacional Uberaba,2-0,1976-03-17,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-04-14,Uberlândia,URT,4-1,1976-03-17,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-04-14,Arsenal-MG,Araguari,1-0,1976-03-17,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1976,1976-04-14,13 De Maio,União Tijucana,1-0,1976-03-17,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1976,1976-04-14,13 de Maio,União Tijucana,1-0,1976-03-17,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-04-14,URT,Arsenal-MG,1-1,1976-03-20,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1976,1976-04-14,13 De Maio,Caldense,0-0,1976-03-20,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1976,1976-04-14,13 de Maio,Caldense,0-0,1976-03-20,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-04-14,Nacional Uberaba,Araguari,5-1,1976-03-20,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-04-14,Uberlândia,Fluminense-MG,1-1,1976-03-20,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-04-14,União Tijucana,Uberaba,2-3,1976-03-20,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,Tupi,América-MG,0-2,1976-03-21,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,Democrata-GV,Sete de Setembro-MG,1-2,1976-03-21,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,Villa Nova-MG,Sport-MG,4-0,1976-03-21,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1976,1976-05-05,ESAB,Nacional Atl. Muriaé,1-1,1976-03-21,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1976,1976-05-05,ESAB,Nacional de Muriaé,1-1,1976-03-21,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,América-MG,Sete de Setembro-MG,6-0,1976-03-25,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,Guarani-MG,ESAB,1-2,1976-03-25,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,Tupi,Sport-MG,3-0,1976-03-25,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1976,1976-05-05,Nacional Atl. Muriaé,Valeriodoce,1-0,1976-03-25,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1976,1976-05-05,Nacional de Muriaé,Valeriodoce,1-0,1976-03-25,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-04-14,Uberaba,Uberlândia,5-2,1976-03-25,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-04-14,Fluminense-MG,Caldense,0-2,1976-03-25,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-04-14,URT,Araguari,1-1,1976-03-25,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1976,1976-04-14,13 De Maio,Arsenal-MG,0-0,1976-03-25,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1976,1976-04-14,13 de Maio,Arsenal-MG,0-0,1976-03-25,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,Valeriodoce,Tupi,6-0,1976-03-28,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,Democrata-GV,Villa Nova-MG,0-1,1976-03-28,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1976,1976-05-05,Nacional Atl. Muriaé,Sete de Setembro-MG,1-0,1976-03-28,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1976,1976-05-05,Nacional de Muriaé,Sete de Setembro-MG,1-0,1976-03-28,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,Sport-MG,ESAB,1-1,1976-03-28,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,América-MG,Villa Nova-MG,2-0,1976-03-31,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,Guarani-MG,Sport-MG,1-0,1976-03-31,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
@@ -145,17 +145,17 @@ temporada,data_pacote,mandante,visitante,placar,data_certa,fonte
 1976,1976-03-28,Uberaba,Nacional Uberaba,1-0,1976-04-04,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,ESAB,América-MG,0-0,1976-04-08,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,Guarani-MG,Villa Nova-MG,1-1,1976-04-08,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1976,1976-05-05,Tupi,Nacional Atl. Muriaé,1-1,1976-04-08,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1976,1976-05-05,Tupi,Nacional de Muriaé,1-1,1976-04-08,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,Valeriodoce,Democrata-GV,1-0,1976-04-08,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-03-28,Araguari,Uberlândia,1-1,1976-04-08,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-03-28,Nacional Uberaba,União Tijucana,3-1,1976-04-08,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1976,1976-03-28,13 De Maio,Uberaba,0-2,1976-04-08,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1976,1976-03-28,13 de Maio,Uberaba,0-2,1976-04-08,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-03-28,Caldense,Arsenal-MG,5-0,1976-04-08,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,Democrata-GV,ESAB,1-1,1976-04-11,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1976,1976-05-05,Sport-MG,Nacional Atl. Muriaé,0-1,1976-04-11,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1976,1976-05-05,Sport-MG,Nacional de Muriaé,0-1,1976-04-11,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,Valeriodoce,Guarani-MG,2-1,1976-04-11,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-05-05,Villa Nova-MG,Sete de Setembro-MG,4-0,1976-04-11,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1976,1976-03-28,Araguari,13 De Maio,1-0,1976-04-11,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
+1976,1976-03-28,Araguari,13 de Maio,1-0,1976-04-11,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-03-28,Arsenal-MG,Fluminense-MG,2-0,1976-04-11,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-03-28,URT,Nacional Uberaba,0-0,1976-04-11,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1976,1976-03-28,Uberaba,Caldense,1-0,1976-04-11,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
@@ -210,8 +210,8 @@ temporada,data_pacote,mandante,visitante,placar,data_certa,fonte
 1985,1985-08-29,Uberlândia,Guarani-MG,2-0,1985-09-29,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1985,1985-08-29,Fabril,América-MG,2-2,1985-09-29,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
 1985,1985-08-29,Valeriodoce,Cruzeiro,1-2,1985-09-29,"página da RSSSF e Futebol Nacional (o ogol dá outra data; revisão de 03/12, BRAMG1-002)"
-1973,1973-03-31,Valeriodoce,Nacional Atl. Muriaé,2-0,1973-04-15,Futebol Nacional: ida e volta com placar espelhado e a mesma data na página; a volta tinha sumido (RC5-004)
-1973,1973-03-31,Nacional Atl. Muriaé,Valeriodoce,0-2,1973-04-29,Futebol Nacional: ida e volta com placar espelhado e a mesma data na página; a volta tinha sumido (RC5-004)
+1973,1973-03-31,Valeriodoce,Nacional de Muriaé,2-0,1973-04-15,Futebol Nacional: ida e volta com placar espelhado e a mesma data na página; a volta tinha sumido (RC5-004)
+1973,1973-03-31,Nacional de Muriaé,Valeriodoce,0-2,1973-04-29,Futebol Nacional: ida e volta com placar espelhado e a mesma data na página; a volta tinha sumido (RC5-004)
 1982,1982-10-31,Valeriodoce,Caldense,2-1,1982-10-27,Futebol Nacional: ida e volta com placar espelhado e a mesma data na página; a volta tinha sumido (RC5-004)
 1982,1982-10-31,Caldense,Valeriodoce,1-2,1982-11-14,Futebol Nacional: ida e volta com placar espelhado e a mesma data na página; a volta tinha sumido (RC5-004)
 1959,1959-07-05,Curvelo,Guarani-MG,1-1,1959-08-09,"Futebol Nacional (a página dá só a primeira data do grupo, 05/07; o 3-1 é de 05/07; BRAMG1-001)"
@@ -219,18 +219,18 @@ temporada,data_pacote,mandante,visitante,placar,data_certa,fonte
 1959,1959-07-05,Guarani-MG,Pedro Leopoldo FC,2-1,1959-08-02,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
 1968,1968-07-31,América-MG,Uberaba,0-2,1968-08-03,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
 1969,1969-04-02,Uberlândia,Valeriodoce,0-1,1969-04-06,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
-1973,1973-03-28,Nacional Uberaba,Atl. Três Corações,1-0,1973-04-04,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
-1973,1973-03-28,Atl. Três Corações,Cruzeiro,2-1,1973-04-08,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
+1973,1973-03-28,Nacional Uberaba,Atlético Três Corações,1-0,1973-04-04,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
+1973,1973-03-28,Atlético Três Corações,Cruzeiro,2-1,1973-04-08,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
 1974,1974-08-21,Uberaba,Cruzeiro,0-3,1974-08-25,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
 1974,1974-10-30,Cruzeiro,América-MG,3-0,1974-11-03,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
 1974,1974-10-30,América-MG,Valeriodoce,1-1,1974-11-06,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
-1974,1974-10-30,Caldense,Nacional Atl. Muriaé,2-1,1974-11-06,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
-1974,1974-10-30,Nacional Atl. Muriaé,Valeriodoce,3-0,1974-11-10,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
+1974,1974-10-30,Caldense,Nacional de Muriaé,2-1,1974-11-06,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
+1974,1974-10-30,Nacional de Muriaé,Valeriodoce,3-0,1974-11-10,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
 1974,1974-10-30,Villa Nova-MG,Caldense,1-2,1974-11-10,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
 1975,1975-04-27,Esportiva Guaxupé,Uberaba,1-1,1975-05-01,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
 1975,1975-05-08,Esportiva Guaxupé,Cruzeiro,0-0,1975-05-14,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
 1975,1975-04-27,Sete de Setembro-MG,América-MG,1-3,1975-05-01,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
-1976,1976-05-05,Nacional Atl. Muriaé,Villa Nova-MG,2-0,1976-04-04,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
+1976,1976-05-05,Nacional de Muriaé,Villa Nova-MG,2-0,1976-04-04,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
 1976,1976-03-28,Esportiva Guaxupé,Araguari,5-1,1976-04-04,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
 1976,1976-03-28,URT,Esportiva Guaxupé,1-0,1976-04-08,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)
 1976,1976-03-28,Esportiva Guaxupé,Uberlândia,1-0,1976-04-11,Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100)

@@ -488,7 +488,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0165,2011,Oitavas de final,,,2011-09-25,16:00,Volta Redonda,Tupi,1,0,,,,,,,RSSSF Brasil,ogol:1931032,,
 2011-0166,2011,Oitavas de final,,,2011-09-25,17:00,Sampaio Corrêa,Cuiabá,2,1,,,,,,,RSSSF Brasil,ogol:1931028,,
 2011-0167,2011,Oitavas de final,,,2011-09-25,17:00,Penarol-AM,Independente Tucuruí,1,0,,,,,,,RSSSF Brasil,ogol:1931029,,
-2011-0168,2011,Oitavas de final,,,2011-09-30,20:00,Oeste,Cianorte,0,1,4,3,,,,,RSSSF Brasil,ogol:1931042,,pênaltis 4-3 (Bola n@ Área e transfermarkt; revisão QC-001
+2011-0168,2011,Oitavas de final,,,2011-09-30,20:00,Oeste,Cianorte,0,1,4,3,,,,,RSSSF Brasil,ogol:1931042,,pênaltis 4-3 (Bola n@ Área e transfermarkt; revisão QC-001)
 2011-0169,2011,Oitavas de final,,,2011-10-01,16:00,Tupi,Volta Redonda,4,2,,,,,,,RSSSF Brasil,ogol:1931040,,
 2011-0170,2011,Oitavas de final,,,2011-10-01,20:00,Coruripe,Santa Cruz,0,0,,,,,,,RSSSF Brasil,ogol:1931039,,
 2011-0171,2011,Oitavas de final,,,2011-10-02,16:00,Cuiabá,Sampaio Corrêa,3,0,,,,,,,RSSSF Brasil,ogol:1931036,,
@@ -500,7 +500,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0177,2011,Quartas de final,,,2011-10-09,16:00,Cuiabá,Independente Tucuruí,2,0,,,,,,,RSSSF Brasil,ogol:2003533,,
 2011-0178,2011,Quartas de final,,,2011-10-09,16:00,Oeste,Mirassol,3,1,,,,,,,RSSSF Brasil,ogol:2003535,,
 2011-0179,2011,Quartas de final,,,2011-10-09,16:00,Treze,Santa Cruz,3,3,,,,,,,RSSSF Brasil,ogol:2003534,,
-2011-0180,2011,Quartas de final,,,2011-10-16,16:00,Mirassol,Oeste,3,1,3,4,,,,,RSSSF Brasil,ogol:2003538,,pênaltis 3-4 (Bola n@ Área e transfermarkt; revisão QC-001
+2011-0180,2011,Quartas de final,,,2011-10-16,16:00,Mirassol,Oeste,3,1,3,4,,,,,RSSSF Brasil,ogol:2003538,,pênaltis 3-4 (Bola n@ Área e transfermarkt; revisão QC-001)
 2011-0181,2011,Quartas de final,,,2011-10-16,17:00,Santa Cruz,Treze,0,0,,,,,,,RSSSF Brasil,ogol:2003537,,
 2011-0182,2011,Quartas de final,,,2011-10-16,18:00,Independente Tucuruí,Cuiabá,2,4,,,,,,,RSSSF Brasil,ogol:2003536,,
 2011-0183,2011,Quartas de final,,,2011-10-26,20:30,Tupi,Anapolina,4,1,,,,,,,RSSSF Brasil,ogol:2019509,,
@@ -692,7 +692,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0179,2012,Quartas de final,,,2012-09-16,17:00,Mogi Mirim,Cianorte,1,2,,,,,,,RSSSF Brasil,ogol:2406634,,
 2012-0180,2012,Quartas de final,,,2012-09-16,19:00,Mixto,Sampaio Corrêa,1,1,,,,,,,RSSSF Brasil,ogol:2406635,,
 2012-0181,2012,Quartas de final,,,2012-09-22,19:30,Friburguense,CRAC,3,1,,,,,,,RSSSF Brasil,ogol:2406637,,CRAC classificado pelo gol fora de casa
-2012-0182,2012,Quartas de final,,,2012-09-23,15:30,Cianorte,Mogi Mirim,1,2,2,4,,,,,RSSSF Brasil,ogol:2406638,,pênaltis 2-4 (Bola n@ Área e transfermarkt; revisão QC-001
+2012-0182,2012,Quartas de final,,,2012-09-23,15:30,Cianorte,Mogi Mirim,1,2,2,4,,,,,RSSSF Brasil,ogol:2406638,,pênaltis 2-4 (Bola n@ Área e transfermarkt; revisão QC-001)
 2012-0183,2012,Quartas de final,,,2012-09-23,16:00,Baraúnas,Campinense,2,0,,,,,,,RSSSF Brasil,ogol:2406636,,
 2012-0184,2012,Quartas de final,,,2012-09-23,17:00,Sampaio Corrêa,Mixto,0,0,,,,,,,RSSSF Brasil,ogol:2406639,,Sampaio Corrêa classificado pelo gol fora de casa
 2012-0185,2012,Semifinal,,,2012-09-30,16:00,Baraúnas,Sampaio Corrêa,1,1,,,,,,,RSSSF Brasil,ogol:2429704,,
@@ -886,7 +886,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0183,2013,Quartas de final,,,2013-10-02,21:30,Mixto,Tupi,1,1,,,,,,,RSSSF Brasil,ogol:2972969,,
 2013-0184,2013,Quartas de final,,,2013-10-06,16:00,Tupi,Mixto,3,2,,,,,,,RSSSF Brasil,ogol:2973245,,
 2013-0185,2013,Semifinal,,,2013-09-29,16:00,Salgueiro,Botafogo-PB,1,2,,,,,,,RSSSF Brasil,ogol:3076709,,
-2013-0186,2013,Semifinal,,,2013-10-06,16:00,Botafogo-PB,Salgueiro,2,0,,,,,,,RSSSF Brasil,ogol:3076711,,"volta da semifinal em 06/10 (súmula da CBF, jogo 186; Bola e transfermarkt; revisão SD-011"
+2013-0186,2013,Semifinal,,,2013-10-06,16:00,Botafogo-PB,Salgueiro,2,0,,,,,,,RSSSF Brasil,ogol:3076711,,"volta da semifinal em 06/10 (súmula da CBF, jogo 186; Bola e transfermarkt; revisão SD-011)"
 2013-0187,2013,Semifinal,,,2013-10-12,15:30,Juventude,Tupi,4,0,,,,,,,RSSSF Brasil,ogol:3076710,,
 2013-0188,2013,Semifinal,,,2013-10-19,16:00,Tupi,Juventude,1,0,,,,,,,RSSSF Brasil,ogol:3076712,,
 2013-0189,2013,Final,,,2013-10-27,17:00,Juventude,Botafogo-PB,2,1,,,,,,,RSSSF Brasil,ogol:3155698,,
@@ -1075,7 +1075,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0182,2014,Oitavas de final,,,2014-10-04,16:00,Brasiliense,Remo,1,1,,,,,,,RSSSF Brasil,ogol:3990314,,
 2014-0183,2014,Oitavas de final,,,2014-10-04,16:00,Jacuipense,Globo FC,0,2,,,,,,,RSSSF Brasil,ogol:3990316,,
 2014-0184,2014,Oitavas de final,,,2014-10-04,19:00,Londrina,Santos-AP,5,0,,,,,,,RSSSF Brasil,ogol:3990311,,
-2014-0185,2014,Oitavas de final,,,2014-10-04,19:00,Rio Branco-AC,Anapolina,1,1,12,13,,,,,RSSSF Brasil,ogol:3990313,,pênaltis 12-13 (Bola n@ Área e transfermarkt; revisão QC-001
+2014-0185,2014,Oitavas de final,,,2014-10-04,19:00,Rio Branco-AC,Anapolina,1,1,12,13,,,,,RSSSF Brasil,ogol:3990313,,pênaltis 12-13 (Bola n@ Área e transfermarkt; revisão QC-001)
 2014-0186,2014,Oitavas de final,,,2014-10-04,20:00,Brasil de Pelotas,CEOV Operário,4,0,,,,,,,RSSSF Brasil,ogol:3990315,,
 2014-0187,2014,Quartas de final,,,2014-10-12,16:00,Anapolina,Londrina,0,2,,,,,,,RSSSF Brasil,ogol:4073601,,
 2014-0188,2014,Quartas de final,,,2014-10-12,16:00,Jacuipense,Confiança,0,2,,,,,,,RSSSF Brasil,ogol:4073602,,
@@ -1545,7 +1545,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0262,2016,Semifinal,,,2016-09-11,17:00,Moto Club,Volta Redonda,1,1,,,,,,,RSSSF Brasil,ogol:5076886,,
 2016-0263,2016,Semifinal,,,2016-09-17,18:00,Volta Redonda,Moto Club,3,1,,,,,,,RSSSF Brasil,ogol:5076888,,
 2016-0264,2016,Semifinal,,,2016-09-18,16:00,São Bento,CSA,1,0,,,,,,,RSSSF Brasil,ogol:5076889,,
-2016-0265,2016,Final,,,2016-09-25,19:00,CSA,Volta Redonda,0,0,,,,,,,RSSSF Brasil,ogol:5118545,,a ida da final foi em 25/09 (borderô da CBF; revisão SD-012
+2016-0265,2016,Final,,,2016-09-25,19:00,CSA,Volta Redonda,0,0,,,,,,,RSSSF Brasil,ogol:5118545,,a ida da final foi em 25/09 (borderô da CBF; revisão SD-012)
 2016-0266,2016,Final,,,2016-10-01,21:00,Volta Redonda,CSA,4,0,,,,,,,RSSSF Brasil,ogol:5118546,,
 2017-0001,2017,Primeira fase,Grupo A01,1,2017-05-21,17:00,Princesa,Real Ariquemes,3,0,,,,,,,RSSSF Brasil,ogol:5349567,,
 2017-0002,2017,Primeira fase,Grupo A01,1,2017-05-22,20:30,Trem,Atlético-AC,2,3,,,,,,,RSSSF Brasil,ogol:5349566,,
@@ -2817,21 +2817,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0470,2020,Segunda fase,,,2020-12-06,16:00,Tupynambás,Aparecidense,1,1,,,,,,,RSSSF Brasil,ogol:7799523,,
 2020-0471,2020,Segunda fase,,,2020-12-06,18:00,Galvez EC,River-PI,0,0,,,,,,,RSSSF Brasil,ogol:7799524,,
 2020-0472,2020,Segunda fase,,,2020-12-07,18:00,Rio Branco-AC,Altos,0,2,,,,,,,RSSSF Brasil,ogol:7799525,,
-2020-0473,2020,Segunda fase,,,2020-12-12,15:00,Bragantino-PA,Juventude-MA,1,1,3,4,,,,,ogol,ogol:7799542,,pênaltis 3-4 (Bola n@ Área e transfermarkt; revisão QC-001
+2020-0473,2020,Segunda fase,,,2020-12-12,15:00,Bragantino-PA,Juventude-MA,1,1,3,4,,,,,ogol,ogol:7799542,,pênaltis 3-4 (Bola n@ Área e transfermarkt; revisão QC-001)
 2020-0474,2020,Segunda fase,,,2020-12-12,15:00,Itabaiana,Floresta-CE,2,2,,,,,,,ogol,ogol:7799543,,
 2020-0475,2020,Segunda fase,,,2020-12-12,15:30,ABC,Globo FC,1,1,,,,,,,ogol,ogol:7799544,,
 2020-0476,2020,Segunda fase,,,2020-12-12,16:00,Brasiliense,Real Noroeste,3,0,,,,,,,ogol,ogol:7799545,,
 2020-0477,2020,Segunda fase,,,2020-12-12,16:00,Goiânia,Atlético-BA,3,2,,,,,,,ogol,ogol:7799546,,
 2020-0478,2020,Segunda fase,,,2020-12-12,16:00,Novorizontino,FC Cascavel,3,0,,,,,,,ogol,ogol:7799547,,
 2020-0479,2020,Segunda fase,,,2020-12-13,15:00,América-RN,Coruripe,5,0,,,,,,,ogol,ogol:7799548,,
-2020-0480,2020,Segunda fase,,,2020-12-13,15:30,Mirassol,Caxias,1,0,3,0,,,,,ogol,ogol:7799549,,pênaltis 3-0 (Bola n@ Área e transfermarkt; revisão QC-001
+2020-0480,2020,Segunda fase,,,2020-12-13,15:30,Mirassol,Caxias,1,0,3,0,,,,,ogol,ogol:7799549,,pênaltis 3-0 (Bola n@ Área e transfermarkt; revisão QC-001)
 2020-0481,2020,Segunda fase,,,2020-12-13,15:45,Altos,Rio Branco-AC,3,1,,,,,,,ogol,ogol:7799550,,
 2020-0482,2020,Segunda fase,,,2020-12-13,16:00,Gama,Goianésia,1,2,,,,,,,ogol,ogol:7799551,,
 2020-0483,2020,Segunda fase,,,2020-12-13,16:00,River-PI,Galvez EC,0,1,,,,,,,ogol,ogol:7799552,,
 2020-0484,2020,Segunda fase,,,2020-12-13,16:00,Aparecidense,Tupynambás,4,0,,,,,,,ogol,ogol:7799554,,
 2020-0485,2020,Segunda fase,,,2020-12-13,17:00,São Luiz,Cabofriense,2,0,,,,,,,ogol,ogol:7799555,,
 2020-0486,2020,Segunda fase,,,2020-12-13,18:00,Ferroviária-SP,Marcílio Dias,1,2,,,,,,,ogol,ogol:7799556,,
-2020-0487,2020,Segunda fase,,,2020-12-13,18:00,Fast-AM,Moto Club,1,1,6,5,,,,,ogol,ogol:7799557,,pênaltis 6-5 (Bola n@ Área e transfermarkt; revisão QC-001
+2020-0487,2020,Segunda fase,,,2020-12-13,18:00,Fast-AM,Moto Club,1,1,6,5,,,,,ogol,ogol:7799557,,pênaltis 6-5 (Bola n@ Área e transfermarkt; revisão QC-001)
 2020-0488,2020,Segunda fase,,,2020-12-13,19:00,Salgueiro,Vitória da Conquista,4,0,,,,,,,ogol,ogol:7799553,,
 2020-0489,2020,Oitavas de final,,,2020-12-19,16:00,Marcílio Dias,Goianésia,2,1,,,,,,,ogol,ogol:7812699,,
 2020-0490,2020,Oitavas de final,,,2020-12-19,16:00,Goiânia,Novorizontino,1,1,,,,,,,ogol,ogol:7812700,,
@@ -2841,9 +2841,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0494,2020,Oitavas de final,,,2020-12-20,16:00,Salgueiro,Altos,1,1,,,,,,,ogol,ogol:7812703,,
 2020-0495,2020,Oitavas de final,,,2020-12-20,17:00,São Luiz,Aparecidense,0,4,,,,,,,ogol,ogol:7812704,,
 2020-0496,2020,Oitavas de final,,,2020-12-20,18:00,Galvez EC,América-RN,1,1,,,,,,,ogol,ogol:7812705,,
-2020-0497,2020,Oitavas de final,,,2020-12-26,17:00,Fast-AM,Globo FC,1,0,6,5,,,,,ogol,ogol:7812706,,pênaltis 6-5 (Bola n@ Área e transfermarkt; revisão QC-001
+2020-0497,2020,Oitavas de final,,,2020-12-26,17:00,Fast-AM,Globo FC,1,0,6,5,,,,,ogol,ogol:7812706,,pênaltis 6-5 (Bola n@ Área e transfermarkt; revisão QC-001)
 2020-0498,2020,Oitavas de final,,,2020-12-27,15:00,Brasiliense,Mirassol,2,1,,,,,,,ogol,ogol:7812707,,
-2020-0499,2020,Oitavas de final,,,2020-12-27,15:45,Altos,Salgueiro,1,1,4,2,,,,,ogol,ogol:7812708,,pênaltis 4-2 (Bola n@ Área e transfermarkt; revisão QC-001
+2020-0499,2020,Oitavas de final,,,2020-12-27,15:45,Altos,Salgueiro,1,1,4,2,,,,,ogol,ogol:7812708,,pênaltis 4-2 (Bola n@ Área e transfermarkt; revisão QC-001)
 2020-0500,2020,Oitavas de final,,,2020-12-27,16:00,Floresta-CE,Juventude-MA,2,0,,,,,,,ogol,ogol:7812709,,
 2020-0501,2020,Oitavas de final,,,2020-12-27,16:00,América-RN,Galvez EC,5,1,,,,,,,ogol,ogol:7812710,,
 2020-0502,2020,Oitavas de final,,,2020-12-27,16:00,Goianésia,Marcílio Dias,1,1,,,,,,,ogol,ogol:7812711,,
@@ -3336,11 +3336,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0471,2021,Segunda fase,,,2021-09-12,16:00,Penarol-AM,4 de Julho,1,0,,,,,,,ogol,ogol:8200674,,
 2021-0472,2021,Segunda fase,,,2021-09-13,17:00,Galvez EC,Guarany,0,0,,,,,,,ogol,ogol:8200675,,
 2021-0473,2021,Segunda fase,,,2021-09-17,16:00,Aparecidense,Caldense,3,1,,,,,,,ogol,ogol:8200680,,
-2021-0474,2021,Segunda fase,,,2021-09-18,15:00,Joinville,Bangu,1,1,4,3,,,,,ogol,ogol:8200676,,pênaltis 4-3 (Bola n@ Área e transfermarkt; revisão QC-001
-2021-0475,2021,Segunda fase,,,2021-09-18,15:00,Santo André,Esportivo-RS,0,1,4,5,,,,,ogol,ogol:8200681,,pênaltis 4-5 (Bola n@ Área e transfermarkt; revisão QC-001
-2021-0476,2021,Segunda fase,,,2021-09-18,15:00,Campinense,Sergipe,1,1,4,2,,,,,ogol,ogol:8200685,,pênaltis 4-2 (Bola n@ Área e transfermarkt; revisão QC-001
-2021-0477,2021,Segunda fase,,,2021-09-18,16:00,Juazeirense,Atlético Cearense,0,0,3,5,,,,,ogol,ogol:8200678,,pênaltis 3-5 (Bola n@ Área e transfermarkt; revisão QC-001
-2021-0478,2021,Segunda fase,,,2021-09-18,16:00,Portuguesa,Caxias,1,0,1,4,,,,,ogol,ogol:8200682,,pênaltis 1-4 (Bola n@ Área e transfermarkt; revisão QC-001
+2021-0474,2021,Segunda fase,,,2021-09-18,15:00,Joinville,Bangu,1,1,4,3,,,,,ogol,ogol:8200676,,pênaltis 4-3 (Bola n@ Área e transfermarkt; revisão QC-001)
+2021-0475,2021,Segunda fase,,,2021-09-18,15:00,Santo André,Esportivo-RS,0,1,4,5,,,,,ogol,ogol:8200681,,pênaltis 4-5 (Bola n@ Área e transfermarkt; revisão QC-001)
+2021-0476,2021,Segunda fase,,,2021-09-18,15:00,Campinense,Sergipe,1,1,4,2,,,,,ogol,ogol:8200685,,pênaltis 4-2 (Bola n@ Área e transfermarkt; revisão QC-001)
+2021-0477,2021,Segunda fase,,,2021-09-18,16:00,Juazeirense,Atlético Cearense,0,0,3,5,,,,,ogol,ogol:8200678,,pênaltis 3-5 (Bola n@ Área e transfermarkt; revisão QC-001)
+2021-0478,2021,Segunda fase,,,2021-09-18,16:00,Portuguesa,Caxias,1,0,1,4,,,,,ogol,ogol:8200682,,pênaltis 1-4 (Bola n@ Área e transfermarkt; revisão QC-001)
 2021-0479,2021,Segunda fase,,,2021-09-18,16:00,FC Cascavel,Cianorte,0,3,,,,,,,ogol,ogol:8200688,,
 2021-0480,2021,Segunda fase,,,2021-09-18,16:00,4 de Julho,Penarol-AM,3,0,,,,,,,ogol,ogol:8200690,,
 2021-0481,2021,Segunda fase,,,2021-09-18,17:00,Boa Esporte,União-MT,1,1,,,,,,,ogol,ogol:8200679,,
@@ -3359,7 +3359,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0494,2021,Oitavas de final,,,2021-09-26,16:00,América-RN,Moto Club,1,0,,,,,,,ogol,ogol:8254584,,
 2021-0495,2021,Oitavas de final,,,2021-09-26,16:00,Cianorte,Aparecidense,0,0,,,,,,,ogol,ogol:8254585,,
 2021-0496,2021,Oitavas de final,,,2021-09-26,16:00,Uberlândia,Joinville,1,0,,,,,,,ogol,ogol:8254586,,
-2021-0497,2021,Oitavas de final,,,2021-10-02,15:00,Joinville,Uberlândia,2,1,1,3,,,,,ogol,ogol:8254587,,pênaltis 1-3 (Bola n@ Área e transfermarkt; revisão QC-001
+2021-0497,2021,Oitavas de final,,,2021-10-02,15:00,Joinville,Uberlândia,2,1,1,3,,,,,ogol,ogol:8254587,,pênaltis 1-3 (Bola n@ Área e transfermarkt; revisão QC-001)
 2021-0498,2021,Oitavas de final,,,2021-10-02,16:00,Aparecidense,Cianorte,1,0,,,,,,,ogol,ogol:8254588,,
 2021-0499,2021,Oitavas de final,,,2021-10-02,16:00,União-MT,Caxias,0,2,,,,,,,ogol,ogol:8254589,,
 2021-0500,2021,Oitavas de final,,,2021-10-03,15:00,Moto Club,América-RN,2,4,,,,,,,ogol,ogol:8254590,,
@@ -3372,8 +3372,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0507,2021,Quartas de final,,,2021-10-10,15:00,Atlético Cearense,Ferroviária-SP,1,1,,,,,,,ogol,ogol:8293503,,
 2021-0508,2021,Quartas de final,,,2021-10-10,17:30,Caxias,ABC,0,0,,,,,,,ogol,ogol:8293505,,
 2021-0509,2021,Quartas de final,,,2021-10-16,15:00,Aparecidense,Uberlândia,1,1,,,,,,,ogol,ogol:8293510,,
-2021-0510,2021,Quartas de final,,,2021-10-16,17:30,Campinense,América-RN,0,0,4,2,,,,,ogol,ogol:8293508,,pênaltis 4-2 (Bola n@ Área e transfermarkt; revisão QC-001
-2021-0511,2021,Quartas de final,,,2021-10-17,15:00,Ferroviária-SP,Atlético Cearense,0,0,3,4,,,,,ogol,ogol:8293507,,pênaltis 3-4 (Bola n@ Área e transfermarkt; revisão QC-001
+2021-0510,2021,Quartas de final,,,2021-10-16,17:30,Campinense,América-RN,0,0,4,2,,,,,ogol,ogol:8293508,,pênaltis 4-2 (Bola n@ Área e transfermarkt; revisão QC-001)
+2021-0511,2021,Quartas de final,,,2021-10-17,15:00,Ferroviária-SP,Atlético Cearense,0,0,3,4,,,,,ogol,ogol:8293507,,pênaltis 3-4 (Bola n@ Área e transfermarkt; revisão QC-001)
 2021-0512,2021,Quartas de final,,,2021-10-17,17:30,ABC,Caxias,3,0,,,,,,,ogol,ogol:8293509,,
 2021-0513,2021,Semifinal,,,2021-10-23,15:00,Atlético Cearense,Campinense,1,1,,,,,,,ogol,ogol:8338258,,
 2021-0514,2021,Semifinal,,,2021-10-24,16:00,Aparecidense,ABC,4,2,,,,,,,ogol,ogol:8338259,,

@@ -512,6 +512,17 @@ def penaltis(nota: str) -> tuple[int | None, int | None]:
     return int(a), int(b)
 
 
+def _barra(txt: str) -> str:
+    """Autores com os lados separados por "/" e os gols por "e" (2022, 2024 e 2025: "[Cristiano (p) 21' e Maceió 31' / Pedro
+    Balotelli 46' e Pablo Dyego 85']", às vezes sem o "]") -> o desenho de sempre, "[A 21', B 31'; C 46', D 85']": os 121
+    jogos ficavam sem gols lidos (RC5-146)."""
+    m = re.fullmatch(r"\[([^\[\];/]*?)\s*/\s*([^\[\];/]*?)\]?", txt.strip())
+    if not m:
+        return txt
+    lado = lambda s: re.sub(r"\s+e\s+", ", ", s.strip())
+    return f"[{lado(m[1])}; {lado(m[2])}]"
+
+
 def ler_rsssf(ano: int, mapa: dict[str, str], rs: list) -> list[Partida]:
     saida = []
     for j in rs:
@@ -534,7 +545,7 @@ def ler_rsssf(ano: int, mapa: dict[str, str], rs: list) -> list[Partida]:
         if txt:
             lidos = gols_rsssf.ler_planilha(txt, j.gm, j.gv) if j.hora or j.estadio else None
             if lidos is None and txt.startswith("["):
-                lidos = gols_rsssf.ler(txt, j.gm, j.gv, j.mandante, j.visitante)
+                lidos = gols_rsssf.ler(_barra(txt), j.gm, j.gv, j.mandante, j.visitante)
             if lidos is not None and (lidos or (j.gm == 0 and j.gv == 0)):
                 p.gols = [{**g, "fonte": "RSSSF"} for g in lidos]
         if j.estadio:

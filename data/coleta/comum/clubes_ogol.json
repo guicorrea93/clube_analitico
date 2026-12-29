@@ -2062,7 +2062,7 @@
   ]
  },
  "236797": {
-  "clube": "13 De Maio",
+  "clube": "13 de Maio",
   "uf": "MG",
   "cidade": "Frutal",
   "competicoes": [
@@ -3527,7 +3527,7 @@
   ]
  },
  "3127": {
-  "clube": "Atl. Três Corações",
+  "clube": "Atlético Três Corações",
   "uf": "MG",
   "cidade": "Três Corações",
   "competicoes": [
@@ -4376,13 +4376,14 @@
   ]
  },
  "3228": {
-  "clube": "Dom Pedro",
+  "clube": "Real Brasília",
   "uf": "DF",
   "cidade": "Núcleo Bandeirante",
   "competicoes": [
    "bra-serie-c",
    "bra-copa-do-brasil",
-   "bra-df-1"
+   "bra-df-1",
+   "bra-serie-d"
   ]
  },
  "3229": {
@@ -4881,7 +4882,7 @@
  "3293": {
   "clube": "Paraíso",
   "uf": "TO",
-  "cidade": "Paraíso",
+  "cidade": "Paraíso do Tocantins",
   "competicoes": [
    "bra-serie-c",
    "bra-to-1"
@@ -5459,7 +5460,7 @@
   ]
  },
  "3361": {
-  "clube": "Nacional Atl. Muriaé",
+  "clube": "Nacional de Muriaé",
   "uf": "MG",
   "cidade": "Muriaé",
   "competicoes": [
@@ -12243,7 +12244,7 @@
  "rs-hellenico": {
   "clube": "Hellênico-MG",
   "uf": "MG",
-  "cidade": null,
+  "cidade": "Belo Horizonte",
   "competicoes": [
    "bra-mg-1"
   ]
@@ -12275,7 +12276,7 @@
  "rs-ipanema": {
   "clube": "Ipanema",
   "uf": "MG",
-  "cidade": null,
+  "cidade": "Belo Horizonte",
   "competicoes": [
    "bra-mg-1"
   ]
@@ -17327,7 +17328,8 @@
   "uf": "TO",
   "cidade": "Paraíso do Tocantins",
   "competicoes": [
-   "bra-to-1"
+   "bra-to-1",
+   "bra-serie-c"
   ]
  },
  "rs-to1-miracema": {

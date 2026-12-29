@@ -101,6 +101,10 @@ def fichas() -> dict[str, dict]:
     for f in d.values():
         f["curto"] = (f.get("titulo") or "").split(" - ")[0].strip() or (f["nomes_ogol"][0] if f["nomes_ogol"] else f["id"])
         registro.corrigir_ficha(f)   # cidade e UF corrigidas para todas as coletas (Botafogo-DF, AA Araguaia; CL-028)
+    # o Real Brasília (115301) é o Dom Pedro (3228): os jogos vão para o 3228 (D-187; importar.CORRIGE_OGOL), que a lista
+    # de clubes da Série D não traz
+    if "115301" in d and "3228" not in d:
+        d["3228"] = {**d["115301"], "id": "3228"}
     return d
 
 

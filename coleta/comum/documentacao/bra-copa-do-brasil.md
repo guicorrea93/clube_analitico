@@ -6,7 +6,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 - **Edições:** 38, de 1989 a 2026.
 - **Jogos:** 4165; **gols:** 10969; **gols com autor:** 6008 (55%); **cartões:** 0.
-- **Clubes:** 416; **artilheiros:** 38 temporadas com artilheiro (63 linhas, com empates).
+- **Clubes:** 415; **artilheiros:** 38 temporadas com artilheiro (63 linhas, com empates).
 - **Classificação final:** 38 temporadas; **rodada a rodada:** 0 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 154 linhas.
 - **No banco (`db/futebol.db`):** sim (38 edições, 4165 jogos).
@@ -108,6 +108,17 @@ Registradas nos módulos de `coleta/bra-copa-do-brasil/`; cada uma também apare
 
 ### Clube trocado pelo ogol numa temporada (código -> código) (`importar.CORRIGE_OGOL`)
 
+- **2016 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2017 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2018 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2019 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2020 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2021 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2022 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2023 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2024 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2025 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2026 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
 - **2007 · 3374:** [3373] o Operário de 2007 é o Operário FC Ltda (2002, hoje Várzea Grande EC), campeão mato-grossense de 2006; o ogol põe o Operário-MS (revisão CL-003; pesquisa de 21/11/2026)
 - **1995 · 3373:** [36613] em 1995 o Operário de Várzea Grande era o CEOV (revisão CL-007)
 - **1996 · 3373:** [36613] em 1996 o Operário de Várzea Grande era o CEOV (revisão CL-007)

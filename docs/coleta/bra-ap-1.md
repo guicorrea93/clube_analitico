@@ -26,7 +26,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1944 | RSSSF | 4 | 3 (0) | 6 | 0 | 1 / 0 | Macapá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1944 | RSSSF | 4 | 3 (0) | 6 | 0 | 1 / 0 | Macapá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1945 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1946 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1947 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -43,10 +43,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1959 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1960 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1961 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1962 | RSSSF | 8 | 15 (0) | 72 | 0 | 0 / 0 | Santana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1962 | RSSSF | 8 | 15 (0) | 72 | 0 | 0 / 0 | Santana | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1963 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1964 | RSSSF | 9 | 17 (0) | 79 | 31 | 0 / 0 | Juventus-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1965 | RSSSF | 8 | 16 (0) | 49 | 0 | 0 / 0 | Santana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1964 | RSSSF | 9 | 17 (0) | 79 | 31 | 0 / 0 | Juventus-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1965 | RSSSF | 8 | 16 (0) | 49 | 0 | 0 / 0 | Santana | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1966 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1967 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1968 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -54,10 +54,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1970 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1971 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1972 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1973 | RSSSF | 9 | 35 (0) | 113 | 16 | 0 / 1 | Amapá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 8 | 15 (0) | 45 | 0 | 0 / 0 | Macapá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1975 | RSSSF | 8 | 38 (0) | 134 | 81 | 1 / 2 | Amapá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1976 | RSSSF | 10 | 16 (0) | 48 | 0 | 3 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 9 | 35 (0) | 113 | 16 | 0 / 1 | Amapá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1974 | RSSSF | 8 | 15 (0) | 45 | 0 | 0 / 0 | Macapá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1975 | RSSSF | 8 | 39 (0) | 136 | 81 | 1 / 2 | Amapá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1976 | RSSSF | 10 | 16 (0) | 48 | 0 | 3 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1977 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1978 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1979 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -66,47 +66,47 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1983 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1984 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1985 | RSSSF | 2 | 2 (0) | 2 | 0 | 0 / 0 | Santana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 2 | 2 (0) | 2 | 0 | 0 / 0 | Santana | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1986 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1987 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1988 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1991 | RSSSF | 8 | 60 (0) | 109 | 0 | 5 / 0 | Macapá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF | 7 | 51 (0) | 144 | 0 | 2 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1993 | RSSSF | 7 | 51 (0) | 113 | 0 | 2 / 2 | São José-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1994 | RSSSF | 7 | 48 (0) | 117 | 0 | 4 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1995 | RSSSF | 5 | 26 (0) | 59 | 0 | 2 / 0 | Independente-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 6 | 29 (0) | 68 | 0 | 5 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 6 | 21 (0) | 47 | 0 | 5 / 0 | Aliança-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF | 8 | 32 (0) | 72 | 0 | 4 / 1 | Ypiranga-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 8 | 37 (0) | 106 | 0 | 4 / 0 | Santos-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF | 10 | 49 (0) | 126 | 0 | 0 / 2 | Independente-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF | 9 | 43 (0) | 131 | 0 | 4 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF | 8 | 36 (0) | 91 | 29 | 4 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF | 8 | 60 (0) | 109 | 0 | 5 / 0 | Macapá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1992 | RSSSF | 7 | 51 (0) | 144 | 0 | 2 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1993 | RSSSF | 7 | 51 (0) | 113 | 0 | 2 / 2 | São José-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1994 | RSSSF | 7 | 48 (0) | 117 | 0 | 4 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1995 | RSSSF | 5 | 26 (0) | 59 | 0 | 2 / 0 | Independente-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1997 | RSSSF | 6 | 29 (0) | 68 | 0 | 5 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1998 | RSSSF | 6 | 21 (0) | 47 | 0 | 5 / 0 | Aliança-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1999 | RSSSF | 8 | 32 (0) | 72 | 0 | 4 / 1 | Ypiranga-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2000 | RSSSF | 8 | 37 (0) | 106 | 0 | 4 / 0 | Santos-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2001 | RSSSF | 10 | 49 (0) | 126 | 0 | 0 / 2 | Independente-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2002 | RSSSF | 9 | 43 (0) | 131 | 0 | 4 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2003 | RSSSF | 8 | 36 (0) | 91 | 29 | 4 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2004 | RSSSF | 6 | 31 (0) | 113 | 51 | 3 / 0 | Ypiranga-AP | RSSSF (classificação geral publicada) |
-| 2005 | RSSSF | 6 | 32 (0) | 110 | 84 | 2 / 1 | São José-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF | 6 | 34 (0) | 121 | 0 | 2 / 0 | São José-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF | 6 | 32 (0) | 110 | 84 | 2 / 1 | São José-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2006 | RSSSF | 6 | 34 (0) | 121 | 0 | 2 / 0 | São José-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2007 | RSSSF | 6 | 34 (0) | 106 | 0 | 3 / 0 | Trem | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF | 10 | 48 (0) | 138 | 0 | 2 / 0 | Cristal | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF | 11 | 46 (0) | 140 | 107 | 5 / 0 | São José-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF | 5 | 20 (0) | 61 | 32 | 0 / 0 | Trem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF | 10 | 53 (0) | 120 | 0 | 4 / 0 | Trem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 8 | 44 (44) | 107 | 1 | 0 / 0 | Oratório | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 8 | 47 (47) | 124 | 114 | 3 / 1 | Santos-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 4 | 14 (14) | 29 | 29 | 2 / 0 | Santos-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 9 | 42 (42) | 107 | 107 | 1 / 1 | Santos-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 5 | 23 (23) | 66 | 66 | 2 / 0 | Santos-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2017 | RSSSF + ogol | 6 | 21 (21) | 49 | 49 | 4 / 0 | Santos-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 5 | 16 (16) | 36 | 36 | 4 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2019 | RSSSF + ogol | 5 | 16 (16) | 59 | 59 | 4 / 0 | Santos-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 6 | 21 (21) | 60 | 60 | 4 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 7 | 27 (27) | 93 | 89 | 0 / 0 | Trem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF | 11 | 46 (0) | 140 | 107 | 5 / 0 | São José-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2010 | RSSSF | 5 | 20 (0) | 61 | 32 | 0 / 0 | Trem | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2011 | RSSSF | 10 | 53 (0) | 120 | 0 | 4 / 0 | Trem | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2012 | RSSSF + ogol | 8 | 44 (44) | 107 | 1 | 0 / 0 | Oratório | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2013 | RSSSF + ogol | 8 | 47 (47) | 124 | 114 | 3 / 1 | Santos-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2014 | RSSSF + ogol | 4 | 14 (14) | 29 | 29 | 2 / 0 | Santos-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2015 | RSSSF + ogol | 9 | 42 (42) | 107 | 107 | 1 / 1 | Santos-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2016 | RSSSF + ogol | 5 | 23 (23) | 66 | 66 | 2 / 0 | Santos-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2017 | RSSSF + ogol | 6 | 21 (21) | 49 | 49 | 4 / 0 | Santos-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2018 | RSSSF + ogol | 5 | 16 (16) | 36 | 36 | 4 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2019 | RSSSF + ogol | 5 | 16 (16) | 59 | 59 | 4 / 0 | Santos-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2020 | RSSSF + ogol | 6 | 21 (21) | 60 | 60 | 4 / 0 | Ypiranga-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2021 | RSSSF + ogol | 7 | 27 (27) | 93 | 89 | 0 / 0 | Trem | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2022 | RSSSF + ogol | 8 | 32 (32) | 125 | 0 | 2 / 0 | Trem | RSSSF (classificação geral publicada) |
-| 2023 | RSSSF + ogol | 8 | 34 (34) | 131 | 116 | 2 / 0 | Trem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 8 | 34 (34) | 87 | 87 | 0 / 0 | Trem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2025 | RSSSF + ogol | 8 | 34 (34) | 89 | 89 | 0 / 0 | Trem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2026 | RSSSF + ogol | 8 | 33 (33) | 101 | 101 | 3 / 0 | Santos-AP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 8 | 34 (34) | 131 | 116 | 2 / 0 | Trem | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2024 | RSSSF + ogol | 8 | 34 (34) | 87 | 87 | 0 / 0 | Trem | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2025 | RSSSF + ogol | 8 | 34 (34) | 89 | 89 | 0 / 0 | Trem | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2026 | RSSSF + ogol | 8 | 33 (33) | 101 | 101 | 3 / 0 | Santos-AP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 
 ## Conferência e correções, ano a ano
 
@@ -244,9 +244,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 1975
 
 - tabela publicada x jogos — Segunda fase / -: Macapá tabela [1, 1, 0, 0, 4, 0] jogos [2, 2, 0, 0, 5, 0] — a tabela conta 1 jogos e as fontes trazem 2
-- tabela publicada x jogos — Segunda fase / -: São José-AP tabela [2, 0, 0, 2, 5, 11] jogos [3, 0, 0, 3, 5, 12] — a tabela conta 2 jogos e as fontes trazem 3
+- tabela publicada x jogos — Segunda fase / -: São José-AP tabela [2, 0, 0, 2, 5, 11] jogos [4, 0, 1, 3, 6, 13] — a tabela conta 2 jogos e as fontes trazem 4
+- tabela publicada x jogos — Segunda fase / -: Trem tabela [2, 0, 0, 2, 1, 8] jogos [3, 0, 1, 2, 2, 9] — a tabela conta 2 jogos e as fontes trazem 3
 - tabela publicada x jogos — Final / -: Amapá tabela [10, 7, 1, 2, 26, 13] jogos [12, 7, 3, 2, 28, 15] — a tabela conta 10 jogos e as fontes trazem 12
 - tabela publicada x jogos — Final / -: Macapá tabela [9, 6, 1, 2, 23, 7] jogos [11, 6, 3, 2, 25, 9] — a tabela conta 9 jogos e as fontes trazem 11
+- tabela publicada x jogos — Final / -: São José-AP tabela [10, 4, 2, 4, 15, 18] jogos [11, 4, 3, 4, 16, 19] — a tabela conta 10 jogos e as fontes trazem 11
+- tabela publicada x jogos — Final / -: Trem tabela [9, 3, 0, 6, 11, 20] jogos [10, 3, 1, 6, 12, 21] — a tabela conta 9 jogos e as fontes trazem 10
 
 ### 1976
 

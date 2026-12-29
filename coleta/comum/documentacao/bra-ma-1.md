@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 105, de 1918 a 2026; sem nenhum jogo: 1918, 1922, 1923, 1926, 1927, 1928, 1930, 1932, 1937, 1938, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1963, 1965, 1966, 1968, 1969, 1970, 1971, 1976.
-- **Jogos:** 4601; **gols:** 12256; **gols com autor:** 3259 (27%); **cartões:** 0.
+- **Jogos:** 4601; **gols:** 12256; **gols com autor:** 3264 (27%); **cartões:** 0.
 - **Clubes:** 69; **artilheiros:** 93 temporadas com artilheiro (109 linhas, com empates).
 - **Classificação final:** 67 temporadas; **rodada a rodada:** 13 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1602 linhas.
@@ -238,7 +238,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 22 no total; quem mais teve: Cordino (3), Chapadinha (2), Bacabal (2), Tuntum (2), Tocantins-MA (1), Expressinho (1), Falcão (1), Lago Verde (1).
+**Rebaixamentos:** 22 no total; quem mais teve: Cordino (3), Chapadinha (2), Bacabal (2), Tuntum (2), Expressinho (1), Tocantins-MA (1), Falcão (1), Lago Verde (1).
 
 **Punições em pontos:**
 
@@ -270,8 +270,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1995: Sampaio Corrêa -3
 - 1996: Americano-MA -5
 - 1998: Sampaio Corrêa 2
-- 1998: Bacabal 2
 - 1998: Moto Club 2
+- 1998: Bacabal 2
 - 1999: Sampaio Corrêa 2
 - 1999: Moto Club 1
 - 2000: Sampaio Corrêa 1

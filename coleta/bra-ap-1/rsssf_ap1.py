@@ -359,6 +359,13 @@ _PRIMEIRO: list[tuple[str, list]] = [
 
 # correções de cada página do Amapaense (as listas da mesma página se somam)
 _POR_PAGINA: list[tuple[str, list]] = [
+    # 1975, 2º turno: "Trem - São José" está entre os jogos sem resultado ("[missing dates and results]"); o Futebol Nacional
+    # tem São José 1-1 Trem, 26/10/1975, 2º turno: entra pelo FN (D-60; BRAP1-011)
+    ("ap1975.htm", [(r"(\[Nov 9\][ \t]*\nAmapá[ \t]+6-3[ \t]+São José[ \t]*\nMacapá[ \t]+4-0[ \t]+Trem[ \t]*\n)",
+                     r"\1\n[Oct 26]\nSão José  1-1  Trem  [jogo do Futebol Nacional (26/10/1975); a página o dá sem resultado]\n",
+                     "o São José 1-1 Trem do 2º turno, pelo Futebol Nacional"),
+                    (r"(Santana - São José[ \t]*\nTrem - Amapá[ \t]*\n)Trem - São José[ \t]*\n", r"\1",
+                     "sai da lista de jogos sem resultado (veio do Futebol Nacional)")]),
     # 1973: os jogos de "JOGOS QUE FALTAM OS RESULTADOS", depois do último jogo, não têm data (herdavam o 18/11 de cima:
     # RC5-261)
     ("ap1973.htm", [(r"(?m)^(JOGOS QUE FALTAM OS RESULTADOS)[ \t]*$", r"\1\n[unknown]", "os jogos sem placar, sem data")]),

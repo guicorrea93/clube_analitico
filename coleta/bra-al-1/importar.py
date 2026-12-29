@@ -419,6 +419,43 @@ def wo_do_ogol(ano, partidas: list[Partida], og: list[dict], tabs: list[tuple], 
         log.append(f"{ano}: W.O. do ogol sem vencedor que a tabela publicada decida, fica de fora: {o['mandante']} x {o['visitante']} ({o['data']})")
 
 
+def wo_sem_vencedor(ano, partidas: list[Partida], tabs: list[tuple], log: list[str]) -> None:
+    """W.O. da página sem dizer quem venceu ("CRB  W-O  Igaci", 2025: o Igaci não foi a nenhum dos 7 jogos e ficava fora
+    da classificação; BRC-001): o vencedor sai da tabela publicada, como em wo_do_ogol. Vitória sem gols (D-15). Sem como
+    decidir, fica como está (e vai para o log)."""
+    pendentes = [p for p in partidas if p.gm is None and p.especial == "awd"]
+    if not pendentes:
+        return
+    geral = max(tabs, key=lambda x: len(x[1]), default=None)
+    linhas = geral[1] if geral else {}
+    # só os jogos da fase da tabela (a de 2025 é a da 1ª fase; CRB, CSA e ASA jogaram também o mata-mata)
+    da_fase = [p for p in partidas if geral and p.fase == getattr(geral[0], "fase", None)]
+    camp = campanha(da_fase or partidas)
+    pendentes = [p for p in pendentes if not da_fase or p in da_fase]
+    falta_v = {c: x[1] - camp[c][1] for c, x in linhas.items()}   # o Igaci de 2025 não tem jogo contado (defaultdict)
+    falta_d = {c: x[3] - camp[c][3] for c, x in linhas.items()}
+    while pendentes:
+        decididos = []
+        for p in pendentes:
+            ganha_m = falta_v.get(p.mandante, 0) > 0 and falta_d.get(p.visitante, 0) > 0
+            ganha_v = falta_v.get(p.visitante, 0) > 0 and falta_d.get(p.mandante, 0) > 0
+            if ganha_m == ganha_v:
+                continue
+            venc, perd = (p.mandante, p.visitante) if ganha_m else (p.visitante, p.mandante)
+            falta_v[venc] -= 1
+            falta_d[perd] -= 1
+            p.especial = "wo-m" if ganha_m else "wo-v"
+            p.obs = f"W.O.: vitória do {nome(venc)} (a página não diz o vencedor; vencedor pela tabela publicada)"
+            log.append(f"{ano}: W.O. da página sem vencedor: {nome(p.mandante)} x {nome(p.visitante)} ({p.data}), vitória do "
+                       f"{nome(venc)} pela tabela publicada")
+            decididos.append(p)
+        if not decididos:
+            break
+        pendentes = [p for p in pendentes if p not in decididos]
+    for p in pendentes:
+        log.append(f"{ano}: W.O. da página sem vencedor que a tabela publicada decida: {nome(p.mandante)} x {nome(p.visitante)} ({p.data})")
+
+
 def tabelas_por_clube(tabelas: list, mapa: dict[str, str], rs: list) -> list[tuple]:
     """[(tabela, {código: [J, V, E, D, GP, GC]})] com os nomes da tabela trocados pelo código do clube."""
     saida = []
@@ -691,10 +728,21 @@ OGOL_FASE = {"1F": "Primeira fase", "2F": "Segunda fase", "3F": "Terceira fase",
              "1/8": "Oitavas de final", "QF": "Quartas de final", "SF": "Semifinal", "F": "Final"}
 
 
+# jogo só do ogol, sem código de fase, com a fase dada à mão: código do jogo -> fase
+FASE_OGOL_ID = {
+    # 2025: a seletiva para a Copa do Brasil, CSA x CSE em 02 e 06/04 (a página traz o título "Seletiva para a Copa do
+    # Brasil 2025" sem os jogos); entrava na 1ª fase e tirava do Igaci o W.O. contra o CSA (BRC-001). "Torneio extra",
+    # como a seletiva de 2022
+    "11816891": "Torneio extra", "11816892": "Torneio extra",
+}
+
+
 def fase_do_ogol(o: dict, partidas: list[Partida]) -> tuple[str, str]:
     """Fase e grupo de um jogo que só o ogol tem: a fase e o grupo em que os dois clubes jogaram juntos, perto da data;
     senão, pelo código de fase do ogol."""
     m, v, d = o["mandante_id"], o["visitante_id"], _dia(o["data"])
+    if o.get("id") in FASE_OGOL_ID:
+        return FASE_OGOL_ID[o["id"]], ""
     if o.get("fase") == "POff":   # playoff do rebaixamento (2026)
         return "Torneio de rebaixamento", ""
     grupos = agrupar(partidas)
@@ -1130,14 +1178,29 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
             return 0
         x = campanha(na_ultima[c]).get(c)
         return pv * x[1] + x[2] + aj(c, {p.fase for p in na_ultima[c]}) if x else 0
+    # os pontos da última fase só ordenam quem chegou à fase final (a de maior alcance: a tabela do triangular ou do
+    # hexagonal); quem caiu antes, na mesma fase, fica pela campanha, em pontos por jogo, depois o saldo e os gols pró por
+    # jogo (D-02 A e D-247 A; RC5-014: o Limoeiro de 2004 do Cearense, 27 pontos, ficava atrás do Atlético Cearense, 26;
+    # RC5-260: grupos de tamanhos diferentes, MS 2000 e 2008, RO 2020)
+    max_alcance = max(alcance.values(), default=0)
+    def por_jogo(v, j):
+        return v / j if j else 0
     def chave(c):
         x = camp[c]
-        return (c != campeao, c not in co, c != vice, -alcance[c], -pts_ultima(c), -pts_nivel(c), -pts(c), -x[1],
-                -(x[4] - x[5]), -x[4], nome(c))
+        ult = pts_ultima(c) if alcance[c] == max_alcance else 0
+        jn = (camp_nivel.get(c) or [0])[0]
+        return (c != campeao, c not in co, c != vice, -alcance[c], -ult, -por_jogo(pts_nivel(c), jn), -por_jogo(pts(c), x[0]),
+                -por_jogo(x[4] - x[5], x[0]), -por_jogo(x[4], x[0]), -x[1], nome(c))
     ordem = sorted(camp, key=chave)
+    # o vice calculado (o 2º da tabela) fica pela ordem de antes da D-247: ela só ordena os outros, e campeão e vice não
+    # mudam sem o Guilherme (com a ordem nova: MT 1942 Mixto, PB 1943 19 de Março, PR 1926 Athletico-PR, SE 1999 Lagartense)
+    def chave_vice(c):
+        x = camp[c]
+        return (-alcance[c], -pts_ultima(c), -pts_nivel(c), -pts(c), -x[1], -(x[4] - x[5]), -x[4], nome(c))
     if campeao and vice is None and not manual:
-        resto = [c for c in ordem if c != campeao and c not in co]
+        resto = sorted((c for c in camp if c != campeao and c not in co), key=chave_vice)
         vice = resto[0] if resto else None
+        ordem = sorted(camp, key=chave)
         if vice and VICES_WIKI.get(str(ano)):
             oficial = _achar_vice(ano, partidas, VICES_WIKI[str(ano)])
             if oficial == vice or str(ano) in VICE_PELA_TABELA:
@@ -1151,7 +1214,7 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
                              f"{' = ' + nome(oficial) if oficial else ' (não achado nos jogos)'}")
     # classificação geral publicada pela RSSSF (todos os clubes da edição)
     geral = [(tb, linhas) for tb, linhas, _ in tabs if len(linhas) >= len(camp) and len(tb.linhas) >= len(camp)]
-    fonte = "calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)"
+    fonte = "calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo)"
     if geral:
         tb, linhas = geral[-1]
         bate = sum(camp.get(c) == v for c, v in linhas.items())
@@ -1298,6 +1361,10 @@ OBS_EDICAO: dict[str, list[str]] = {
              "a Liga definiu como campeão quem mais ganhasse torneios no ano; o Torneio Centenário (Santa Cruz de Penedo) "
              "não é reconhecido pela FAF"],
     "1953": ["título dividido entre ASA e Ferroviário (lista de campeões da FAF; D-07); a RSSSF dá só o ASA (final por W.O.)"],
+    "2025": ["o Igaci perdeu os 7 jogos da 1ª fase por W.O. (a página: \"W-O\", sem dizer o vencedor; a tabela da página dá "
+             "as 7 vitórias aos adversários, com 0 pontos e o rebaixamento do Igaci); vitórias sem gols (BRC-001)",
+             "a seletiva para a Copa do Brasil (CSA x CSE, 02 e 06/04, só do ogol; a página traz o título sem os jogos) "
+             "entra como torneio extra"],
 }
 
 
@@ -1429,6 +1496,7 @@ def montar_edicao(ano: int, log: list[str], rs_campeoes: dict, wk_campeoes: dict
                             {c for j in tj for c in (cod(j.mandante), cod(j.visitante)) if c})
     partidas = juntar_ogol(ano, partidas, og, tabs, rs_ok, log)
     wo_do_ogol(ano, partidas, og, tabs, log)   # W.O. do ogol sem placar: vencedor pela tabela publicada
+    wo_sem_vencedor(ano, partidas, tabs, log)   # W.O. da página sem vencedor: também pela tabela publicada
     juntar_espn(ano, partidas, log)   # sem arquivo da ESPN, não faz nada
     # fases em português, nos jogos e nas tabelas (as tabelas já estão ligadas aos códigos dos clubes)
     for p in partidas:

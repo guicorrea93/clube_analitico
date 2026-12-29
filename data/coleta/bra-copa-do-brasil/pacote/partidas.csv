@@ -358,9 +358,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1994-0048,1994,Oitavas de final,,,1994-05-29,14:00,Palmeiras,Ceará,1,1,,,,,,,RSSSF Brasil,ogol:661022,,
 1994-0049,1994,Quartas de final,,,1994-06-04,14:00,Grêmio,Vitória,1,0,,,,,,,RSSSF Brasil,ogol:661023,,"dia do ogol, fora do intervalo que a página dá (05/06 a 12/06)"
 1994-0050,1994,Quartas de final,,,1994-06-05,14:00,Linhares EC,Comercial-MS,1,0,,,,,,,ogol,ogol:661027,,
-1994-0051,1994,Quartas de final,,,1994-06-05,14:00,Ceará,Internacional,1,0,,,,,,,RSSSF Brasil,ogol:661029,,data entre 05/06 e 12/06 (a página dá só o intervalo; dia do ogol
-1994-0052,1994,Quartas de final,,,1994-06-07,18:30,Vitória,Grêmio,0,1,,,,,,,RSSSF Brasil,ogol:661024,,data entre 05/06 e 12/06 (a página dá só o intervalo; dia do ogol
-1994-0053,1994,Quartas de final,,,1994-06-08,18:30,Internacional,Ceará,2,1,,,,,,,RSSSF Brasil,ogol:661030,,data entre 05/06 e 12/06 (a página dá só o intervalo; dia do ogol
+1994-0051,1994,Quartas de final,,,1994-06-05,14:00,Ceará,Internacional,1,0,,,,,,,RSSSF Brasil,ogol:661029,,data entre 05/06 e 12/06 (a página dá só o intervalo; dia do ogol)
+1994-0052,1994,Quartas de final,,,1994-06-07,18:30,Vitória,Grêmio,0,1,,,,,,,RSSSF Brasil,ogol:661024,,data entre 05/06 e 12/06 (a página dá só o intervalo; dia do ogol)
+1994-0053,1994,Quartas de final,,,1994-06-08,18:30,Internacional,Ceará,2,1,,,,,,,RSSSF Brasil,ogol:661030,,data entre 05/06 e 12/06 (a página dá só o intervalo; dia do ogol)
 1994-0054,1994,Quartas de final,,,1994-06-12,14:00,Comercial-MS,Linhares EC,1,1,,,,,,,ogol,ogol:661028,,
 1994-0055,1994,Quartas de final,,,1994-06-14,18:30,Vasco,Atlético-MG,3,1,,,,,,,RSSSF Brasil,ogol:661025,,"dia do ogol, fora do intervalo que a página dá (05/06 a 12/06)"
 1994-0056,1994,Quartas de final,,,1994-06-19,18:30,Atlético-MG,Vasco,3,4,,,,,,,RSSSF Brasil,ogol:661026,,"dia do ogol, fora do intervalo que a página dá (05/06 a 12/06)"
@@ -394,7 +394,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0022,1995,Primeira fase,,,1995-03-17,19:30,Atlético-MG,Sport,1,0,,,,,,,ogol,ogol:661069,,
 1995-0023,1995,Primeira fase,,,1995-03-17,19:30,Ferroviário-CE,Remo,1,3,,,,,,,RSSSF Brasil,ogol:661048,,
 1995-0024,1995,Primeira fase,,,1995-03-19,,Rio Branco-AC,Palmares-RO,2,0,,,,,,,RSSSF Brasil,ogol:661065,,
-1995-0025,1995,Primeira fase,,,1995-03-19,17:00,Nacional-AM,Cristal,1,0,,,,,,,RSSSF Brasil,ogol:661074,,"placar da RSSSF 1-0; vale o do ogol; RSSSF, Bola n@ Área e Wikipédias pt e en: 1-0 (o ogol dá 2-0; revisão QC-005"
+1995-0025,1995,Primeira fase,,,1995-03-19,17:00,Nacional-AM,Cristal,1,0,,,,,,,RSSSF Brasil,ogol:661074,,"placar da RSSSF 1-0; vale o do ogol; RSSSF, Bola n@ Área e Wikipédias pt e en: 1-0 (o ogol dá 2-0; revisão QC-005)"
 1995-0026,1995,Primeira fase,,,1995-03-21,,Pontaporanense,Internacional,0,2,,,,,,,ogol,ogol:661061,,
 1995-0027,1995,Primeira fase,,,1995-03-22,,Juventude,Paraná,0,1,,,,,,,RSSSF Brasil,ogol:661076,,
 1995-0028,1995,Primeira fase,,,1995-03-24,,Internacional,Pontaporanense,5,0,,,,,,,ogol,ogol:661062,,
@@ -621,7 +621,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0032,1998,Segunda fase,,,1998-02-10,21:30,Vitória,EC Operário-MT,3,1,,,,,,,RSSSF Brasil,ogol:670795,,
 1998-0033,1998,Segunda fase,,,1998-02-11,,Linhares EC,Grêmio,0,0,,,,,,,RSSSF Brasil,ogol:670806,,
 1998-0034,1998,Segunda fase,,,1998-02-17,,Gama,Flamengo,2,4,,,,,,,RSSSF Brasil,ogol:670808,,
-1998-0035,1998,Segunda fase,,,1998-02-18,,Bahia,Botafogo-PB,1,2,,,,,,,RSSSF Brasil,ogol:670797,,"placar da RSSSF 1-2; vale o do ogol; RSSSF, Bola n@ Área e Wikipédias pt e en: 1-2; o Bahia passou pelo gol fora (4-4) (o ogol dá 2-1; revisão QC-005"
+1998-0035,1998,Segunda fase,,,1998-02-18,,Bahia,Botafogo-PB,1,2,,,,,,,RSSSF Brasil,ogol:670797,,"placar da RSSSF 1-2; vale o do ogol; RSSSF, Bola n@ Área e Wikipédias pt e en: 1-2; o Bahia passou pelo gol fora (4-4) (o ogol dá 2-1; revisão QC-005)"
 1998-0036,1998,Segunda fase,,,1998-02-18,,Grêmio,Linhares EC,2,0,,,,,,,RSSSF Brasil,ogol:670807,,
 1998-0037,1998,Segunda fase,,,1998-02-18,,Rio Branco-AC,Vila Nova-GO,0,2,,,,,,,RSSSF Brasil,ogol:670810,,
 1998-0038,1998,Segunda fase,,,1998-02-18,,Alvorada-TO,Atlético-MG,1,2,,,,,,,RSSSF Brasil,ogol:670812,,
@@ -660,9 +660,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0071,1998,Semifinal,,,1998-05-19,,Cruzeiro,Vasco,2,0,,,,,,,RSSSF Brasil,ogol:670846,,
 1998-0072,1998,Semifinal,,,1998-05-23,,Santos,Palmeiras,2,2,,,,,,,RSSSF Brasil,ogol:670845,,
 1998-0073,1998,Semifinal,,,1998-05-23,19:30,Vasco,Cruzeiro,0,0,,,,,,,RSSSF Brasil,ogol:670847,,
-1998-0074,1998,Final,,,1998-05-26,,Cruzeiro,Palmeiras,1,0,,,,,,,RSSSF Brasil,ogol:670848,,
-1998-0075,1998,Final,,,1998-05-30,,Palmeiras,Cruzeiro,2,0,,,,,,,RSSSF Brasil,ogol:670849,"[27' Fabio Jr]  [12' Paulo Nunes, 90' Oseas]",
-1999-0001,1999,Fase preliminar,,,1999-01-28,,Náutico,Santa Cruz,0,1,,,,,,,Futebol Nacional,fn,,"preliminar Náutico 0-1 Santa Cruz, pelo Futebol Nacional (data e mando; a Wikipédia pt dá Santa Cruz 1-0; a RSSSF, o ogol e o Bola n@ Área não têm o jogo (decisão D-14 C, revisão CB-007)"
+1998-0074,1998,Final,,,1998-05-26,,Cruzeiro,Palmeiras,1,0,,,,,,,RSSSF Brasil,ogol:670848,[27' Fabio Jr],
+1998-0075,1998,Final,,,1998-05-30,,Palmeiras,Cruzeiro,2,0,,,,,,,RSSSF Brasil,ogol:670849,"[12' Paulo Nunes, 90' Oseas]",
+1999-0001,1999,Fase preliminar,,,1999-01-28,,Náutico,Santa Cruz,0,1,,,,,,,Futebol Nacional,fn,,"preliminar Náutico 0-1 Santa Cruz, pelo Futebol Nacional (data e mando; a Wikipédia pt dá Santa Cruz 1-0); a RSSSF, o ogol e o Bola n@ Área não têm o jogo (decisão D-14 C, revisão CB-007)"
 1999-0002,1999,Primeira fase,,,1999-02-03,,Paysandu,Botafogo,2,3,,,,,,,RSSSF Brasil,ogol:671760,,
 1999-0003,1999,Primeira fase,,,1999-02-03,,Ubiratan,Corinthians,0,1,,,,,,,RSSSF Brasil,ogol:671786,,
 1999-0004,1999,Primeira fase,,,1999-02-03,,Ji-Paraná,Vasco,2,4,,,,,,,RSSSF Brasil,ogol:671816,,
@@ -828,7 +828,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0047,2000,Segunda fase,,,2000-03-29,,ABC,Vitória,1,0,,,,,,,RSSSF Brasil,ogol:765827,,
 2000-0048,2000,Segunda fase,,,2000-04-05,,Flamengo,River-PI,1,0,,,,,,,RSSSF Brasil,ogol:765845,,
 2000-0049,2000,Segunda fase,,,2000-04-05,,Figueirense,Guarani,1,1,,,,,,,RSSSF Brasil,ogol:765831,,
-2000-0050,2000,Segunda fase,,,2000-04-05,,Dom Pedro,Ponte Preta,1,2,,,,,,,RSSSF Brasil,ogol:765835,,
+2000-0050,2000,Segunda fase,,,2000-04-05,,Real Brasília,Ponte Preta,1,2,,,,,,,RSSSF Brasil,ogol:765835,,
 2000-0051,2000,Segunda fase,,,2000-04-05,,Comercial-MS,São Paulo,2,1,,,,,,,RSSSF Brasil,ogol:765834,,
 2000-0052,2000,Segunda fase,,,2000-04-05,,América-MG,Portuguesa,3,2,,,,,,,RSSSF Brasil,ogol:765833,,
 2000-0053,2000,Segunda fase,,,2000-04-05,,Serra,Santos,0,3,,,,,,,RSSSF Brasil,ogol:765832,,
@@ -851,7 +851,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0070,2000,Segunda fase,,,2000-04-19,,Fortaleza,Maranhão,0,0,,,,,,,RSSSF Brasil,ogol:765853,,
 2000-0071,2000,Segunda fase,,,2000-04-19,,Sergipe,Caxias,2,1,,,,,,,RSSSF Brasil,ogol:765851,,
 2000-0072,2000,Segunda fase,,,2000-04-19,19:30,Remo,Nacional-AM,2,1,,,,,,,RSSSF Brasil,ogol:765856,,
-2000-0073,2000,Segunda fase,,,2000-04-20,,Ponte Preta,Dom Pedro,4,0,,,,,,,RSSSF Brasil,ogol:765857,,
+2000-0073,2000,Segunda fase,,,2000-04-20,,Ponte Preta,Real Brasília,4,0,,,,,,,RSSSF Brasil,ogol:765857,,
 2000-0074,2000,Segunda fase,,,2000-04-20,,Portuguesa,América-MG,4,2,,,,,,,RSSSF Brasil,ogol:765858,,
 2000-0075,2000,Segunda fase,,,2000-04-20,,São Raimundo,Independência,6,1,,,,,,,RSSSF Brasil,ogol:765855,,
 2000-0076,2000,Segunda fase,,,2000-04-27,,Fluminense,Santa Cruz,3,1,,,,,,,RSSSF Brasil,ogol:765860,,placar da RSSSF 3-2; vale o do ogol
@@ -1870,7 +1870,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0040,2009,Primeira fase,,,2009-03-05,19:30,Fluminense,Nacional-PB,3,0,,,,,,,RSSSF Brasil,ogol:669044,,
 2009-0041,2009,Primeira fase,,,2009-03-05,20:30,Santa Cruz,Americano-RJ,2,4,,,,,,,RSSSF Brasil,ogol:669037,"[Ernani 61, Kiesa 87, 90+6, Fernando Alves 90+1 ; Márcio 10, 34]",
 2009-0042,2009,Primeira fase,,,2009-03-05,20:30,Paraná,Mixto,1,2,4,2,,,,,RSSSF Brasil,ogol:669045,"[Alex Sorocaba 40, Ígor 80 ; João Paulo 50pen]",
-2009-0043,2009,Primeira fase,,,2009-03-05,21:30,Dom Pedro,Botafogo,0,2,,,,,,,RSSSF Brasil,ogol:669031,,
+2009-0043,2009,Primeira fase,,,2009-03-05,21:30,Real Brasília,Botafogo,0,2,,,,,,,RSSSF Brasil,ogol:669031,,
 2009-0044,2009,Primeira fase,,,2009-03-18,20:30,Ceará,Central,1,1,,,,,,,RSSSF Brasil,ogol:669046,,
 2009-0045,2009,Primeira fase,,,2009-03-18,20:30,América-RN,Confiança,0,0,,,,,,,RSSSF Brasil,ogol:669047,,
 2009-0046,2009,Primeira fase,,,2009-03-18,20:30,Juventude,Atlético Sorocaba,2,0,,,,,,,RSSSF Brasil,ogol:669049,,

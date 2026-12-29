@@ -1160,14 +1160,29 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
             return 0
         x = campanha(na_ultima[c]).get(c)
         return pv * x[1] + x[2] + aj(c, {p.fase for p in na_ultima[c]}) if x else 0
+    # os pontos da última fase só ordenam quem chegou à fase final (a de maior alcance: a tabela do triangular ou do
+    # hexagonal); quem caiu antes, na mesma fase, fica pela campanha, em pontos por jogo, depois o saldo e os gols pró por
+    # jogo (D-02 A e D-247 A; RC5-014: o Limoeiro de 2004 do Cearense, 27 pontos, ficava atrás do Atlético Cearense, 26;
+    # RC5-260: grupos de tamanhos diferentes, MS 2000 e 2008, RO 2020)
+    max_alcance = max(alcance.values(), default=0)
+    def por_jogo(v, j):
+        return v / j if j else 0
     def chave(c):
         x = camp[c]
-        return (c != campeao, c not in co, c != vice, -alcance[c], -pts_ultima(c), -pts_nivel(c), -pts(c), -x[1],
-                -(x[4] - x[5]), -x[4], nome(c))
+        ult = pts_ultima(c) if alcance[c] == max_alcance else 0
+        jn = (camp_nivel.get(c) or [0])[0]
+        return (c != campeao, c not in co, c != vice, -alcance[c], -ult, -por_jogo(pts_nivel(c), jn), -por_jogo(pts(c), x[0]),
+                -por_jogo(x[4] - x[5], x[0]), -por_jogo(x[4], x[0]), -x[1], nome(c))
     ordem = sorted(camp, key=chave)
+    # o vice calculado (o 2º da tabela) fica pela ordem de antes da D-247: ela só ordena os outros, e campeão e vice não
+    # mudam sem o Guilherme (com a ordem nova: MT 1942 Mixto, PB 1943 19 de Março, PR 1926 Athletico-PR, SE 1999 Lagartense)
+    def chave_vice(c):
+        x = camp[c]
+        return (-alcance[c], -pts_ultima(c), -pts_nivel(c), -pts(c), -x[1], -(x[4] - x[5]), -x[4], nome(c))
     if campeao and vice is None and not manual:
-        resto = [c for c in ordem if c != campeao and c not in co]
+        resto = sorted((c for c in camp if c != campeao and c not in co), key=chave_vice)
         vice = resto[0] if resto else None
+        ordem = sorted(camp, key=chave)
         if vice and VICES_WIKI.get(str(ano)):
             oficial = _achar_vice(ano, partidas, VICES_WIKI[str(ano)])
             if oficial == vice or str(ano) in VICE_PELA_TABELA or str(ano) in SEM_VICE:
@@ -1181,7 +1196,7 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
                              f"{' = ' + nome(oficial) if oficial else ' (não achado nos jogos)'}")
     # classificação geral publicada pela RSSSF (todos os clubes da edição)
     geral = [(tb, linhas) for tb, linhas, _ in tabs if len(linhas) >= len(camp) and len(tb.linhas) >= len(camp)]
-    fonte = "calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)"
+    fonte = "calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo)"
     if geral:
         tb, linhas = geral[-1]
         bate = sum(camp.get(c) == v for c, v in linhas.items())

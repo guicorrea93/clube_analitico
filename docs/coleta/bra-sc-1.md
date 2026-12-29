@@ -18,108 +18,108 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1924 | RSSSF | 5 | 10 (0) | 38 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1924 | RSSSF | 5 | 10 (0) | 38 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1925 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1926 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1927 | RSSSF | 6 | 5 (0) | 17 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1927 | RSSSF | 6 | 5 (0) | 17 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1928 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1929 | RSSSF | 2 | 1 (0) | 10 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1930 | RSSSF | 4 | 3 (0) | 13 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1931 | RSSSF | 4 | 3 (0) | 8 | 0 | 0 / 0 | Lauro Müller | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1932 | RSSSF | 4 | 4 (0) | 30 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1929 | RSSSF | 2 | 1 (0) | 10 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1930 | RSSSF | 4 | 3 (0) | 13 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1931 | RSSSF | 4 | 3 (0) | 8 | 0 | 0 / 0 | Lauro Müller | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1932 | RSSSF | 4 | 4 (0) | 30 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1933 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1934 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1935 | RSSSF | 5 | 8 (0) | 37 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1936 | RSSSF | 5 | 7 (0) | 39 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1937 | RSSSF | 7 | 15 (0) | 90 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1938 | RSSSF | 4 | 7 (0) | 29 | 0 | 0 / 0 | CIP | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1939 | RSSSF | 6 | 5 (0) | 29 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1940 | RSSSF | 6 | 5 (0) | 12 | 0 | 0 / 0 | Ypiranga-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1941 | RSSSF | 7 | 6 (0) | 27 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1942 | RSSSF | 7 | 6 (0) | 27 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1935 | RSSSF | 5 | 8 (0) | 37 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1936 | RSSSF | 5 | 7 (0) | 39 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1937 | RSSSF | 7 | 15 (0) | 90 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1938 | RSSSF | 4 | 7 (0) | 29 | 0 | 0 / 0 | CIP | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1939 | RSSSF | 6 | 5 (0) | 29 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1940 | RSSSF | 6 | 5 (0) | 12 | 0 | 0 / 0 | Ypiranga-SC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1941 | RSSSF | 7 | 6 (0) | 27 | 0 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1942 | RSSSF | 7 | 6 (0) | 27 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1943 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1944 | RSSSF | 5 | 8 (0) | 51 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1944 | RSSSF | 5 | 8 (0) | 51 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1945 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1947 | RSSSF | 4 | 6 (0) | 39 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1948 | RSSSF | 4 | 13 (0) | 61 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1949 | RSSSF | 6 | 10 (0) | 57 | 0 | 0 / 0 | Olímpico-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1950 | RSSSF | 4 | 5 (0) | 19 | 0 | 0 / 0 | Carlos Renaux | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1951 | RSSSF | 10 | 18 (0) | 73 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1952 | RSSSF | 10 | 18 (0) | 76 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1953 | RSSSF | 10 | 18 (0) | 93 | 0 | 0 / 0 | Carlos Renaux | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1954 | RSSSF | 10 | 19 (0) | 94 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1955 | RSSSF | 2 | 3 (0) | 10 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1956 | RSSSF | 5 | 4 (0) | 12 | 0 | 0 / 0 | Operário (Joinville) | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1957 | RSSSF | 8 | 17 (0) | 68 | 0 | 0 / 0 | Hercílio Luz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1958 | RSSSF | 6 | 11 (0) | 49 | 0 | 0 / 0 | Hercílio Luz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1959 | RSSSF | 14 | 30 (0) | 113 | 0 | 0 / 0 | Paula Ramos-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1960 | RSSSF | 9 | 20 (0) | 66 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1961 | RSSSF | 6 | 13 (0) | 52 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1962 | RSSSF | 13 | 23 (0) | 87 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1963 | RSSSF | 10 | 88 (0) | 328 | 0 | 0 / 0 | Marcílio Dias | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1964 | RSSSF | 44 | 172 (0) | 657 | 36 | 0 / 0 | Olímpico-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1965 | RSSSF | 44 | 214 (0) | 762 | 3 | 0 / 0 | Internacional-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1966 | RSSSF | 27 | 63 (0) | 197 | 0 | 0 / 0 | Perdigão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1967 | RSSSF | 20 | 65 (0) | 170 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1968 | RSSSF | 12 | 24 (0) | 59 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1969 | RSSSF | 22 | 39 (0) | 88 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1970 | RSSSF | 15 | 210 (0) | 501 | 0 | 0 / 0 | Ferroviário-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1971 | RSSSF | 13 | 147 (0) | 300 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1972 | RSSSF | 10 | 102 (0) | 220 | 0 | 1 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF | 10 | 136 (0) | 276 | 0 | 2 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 12 | 95 (0) | 207 | 158 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1975 | RSSSF | 13 | 213 (0) | 498 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1976 | RSSSF | 14 | 208 (0) | 411 | 1 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1977 | RSSSF | 20 | 373 (0) | 839 | 0 | 9 / 5 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1978 | RSSSF | 17 | 347 (0) | 671 | 653 | 4 / 6 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1979 | RSSSF | 14 | 298 (0) | 619 | 245 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1980 | RSSSF | 15 | 365 (0) | 790 | 4 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1981 | RSSSF | 13 | 237 (0) | 552 | 15 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1982 | RSSSF | 12 | 307 (0) | 676 | 9 | 0 / 1 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1983 | RSSSF | 12 | 301 (0) | 580 | 151 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1984 | RSSSF | 12 | 293 (0) | 585 | 15 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF | 13 | 354 (0) | 673 | 0 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF | 10 | 166 (0) | 327 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1987 | RSSSF | 10 | 195 (0) | 404 | 0 | 0 / 1 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 12 | 173 (0) | 372 | 0 | 0 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1989 | RSSSF | 12 | 258 (0) | 508 | 34 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF | 12 | 206 (0) | 408 | 96 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1991 | RSSSF | 14 | 332 (0) | 688 | 0 | 8 / 1 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF | 14 | 202 (0) | 411 | 0 | 0 / 0 | Brusque | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1993 | RSSSF | 14 | 251 (0) | 555 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1994 | RSSSF | 14 | 263 (0) | 701 | 0 | 4 / 2 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1995 | RSSSF | 20 | 290 (0) | 804 | 0 | 6 / 2 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF | 10 | 105 (0) | 267 | 0 | 2 / 4 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 10 | 108 (0) | 312 | 0 | 1 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 10 | 115 (0) | 282 | 2 | 2 / 2 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF | 12 | 164 (0) | 529 | 0 | 2 / 3 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 12 | 138 (0) | 397 | 0 | 1 / 2 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 13 | 162 (104) | 489 | 0 | 1 / 4 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 16 | 126 (90) | 398 | 0 | 1 / 6 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 12 | 66 (66) | 218 | 181 | 1 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 12 | 72 (72) | 235 | 0 | 2 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 12 | 90 (90) | 271 | 268 | 4 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 12 | 90 (90) | 289 | 0 | 3 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 12 | 134 (134) | 433 | 422 | 2 / 1 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 12 | 134 (134) | 476 | 0 | 1 / 2 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 10 | 104 (104) | 328 | 0 | 4 / 1 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1947 | RSSSF | 4 | 6 (0) | 39 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1948 | RSSSF | 4 | 13 (0) | 61 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1949 | RSSSF | 6 | 10 (0) | 57 | 0 | 0 / 0 | Olímpico-SC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1950 | RSSSF | 4 | 5 (0) | 19 | 0 | 0 / 0 | Carlos Renaux | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1951 | RSSSF | 10 | 18 (0) | 73 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1952 | RSSSF | 10 | 18 (0) | 76 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1953 | RSSSF | 10 | 18 (0) | 93 | 0 | 0 / 0 | Carlos Renaux | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1954 | RSSSF | 10 | 19 (0) | 94 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1955 | RSSSF | 2 | 3 (0) | 10 | 0 | 0 / 0 | Caxias-SC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1956 | RSSSF | 5 | 4 (0) | 12 | 0 | 0 / 0 | Operário (Joinville) | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1957 | RSSSF | 8 | 17 (0) | 68 | 0 | 0 / 0 | Hercílio Luz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1958 | RSSSF | 6 | 11 (0) | 49 | 0 | 0 / 0 | Hercílio Luz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1959 | RSSSF | 14 | 30 (0) | 113 | 0 | 0 / 0 | Paula Ramos-SC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1960 | RSSSF | 9 | 20 (0) | 66 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1961 | RSSSF | 6 | 13 (0) | 52 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1962 | RSSSF | 13 | 23 (0) | 87 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1963 | RSSSF | 10 | 88 (0) | 328 | 0 | 0 / 0 | Marcílio Dias | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1964 | RSSSF | 44 | 172 (0) | 657 | 36 | 0 / 0 | Olímpico-SC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1965 | RSSSF | 44 | 214 (0) | 762 | 3 | 0 / 0 | Internacional-SC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1966 | RSSSF | 27 | 63 (0) | 197 | 0 | 0 / 0 | Perdigão | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1967 | RSSSF | 20 | 65 (0) | 170 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1968 | RSSSF | 12 | 24 (0) | 59 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1969 | RSSSF | 22 | 39 (0) | 88 | 0 | 0 / 0 | Metropol | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1970 | RSSSF | 15 | 210 (0) | 501 | 0 | 0 / 0 | Ferroviário-SC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1971 | RSSSF | 13 | 147 (0) | 300 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1972 | RSSSF | 10 | 102 (0) | 220 | 0 | 1 / 1 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1973 | RSSSF | 10 | 136 (0) | 276 | 0 | 2 / 2 | Avaí | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1974 | RSSSF | 12 | 95 (0) | 207 | 158 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1975 | RSSSF | 13 | 213 (0) | 498 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1976 | RSSSF | 14 | 208 (0) | 411 | 1 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1977 | RSSSF | 20 | 373 (0) | 839 | 0 | 9 / 5 | Chapecoense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1978 | RSSSF | 17 | 347 (0) | 671 | 653 | 4 / 6 | Joinville | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1979 | RSSSF | 14 | 298 (0) | 619 | 245 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1980 | RSSSF | 15 | 365 (0) | 790 | 4 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1981 | RSSSF | 13 | 237 (0) | 552 | 15 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1982 | RSSSF | 12 | 307 (0) | 676 | 9 | 0 / 1 | Joinville | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1983 | RSSSF | 12 | 301 (0) | 580 | 151 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1984 | RSSSF | 12 | 293 (0) | 585 | 15 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1985 | RSSSF | 13 | 354 (0) | 673 | 0 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1986 | RSSSF | 10 | 166 (0) | 327 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1987 | RSSSF | 10 | 195 (0) | 404 | 0 | 0 / 1 | Joinville | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1988 | RSSSF | 12 | 173 (0) | 372 | 0 | 0 / 2 | Avaí | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1989 | RSSSF | 12 | 258 (0) | 508 | 34 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1990 | RSSSF | 12 | 206 (0) | 408 | 96 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1991 | RSSSF | 14 | 332 (0) | 688 | 0 | 8 / 1 | Criciúma | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1992 | RSSSF | 14 | 202 (0) | 411 | 0 | 0 / 0 | Brusque | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1993 | RSSSF | 14 | 251 (0) | 555 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1994 | RSSSF | 14 | 263 (0) | 701 | 0 | 4 / 2 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1995 | RSSSF | 20 | 290 (0) | 804 | 0 | 6 / 2 | Criciúma | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1996 | RSSSF | 10 | 105 (0) | 267 | 0 | 2 / 4 | Chapecoense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1997 | RSSSF | 10 | 108 (0) | 312 | 0 | 1 / 2 | Avaí | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1998 | RSSSF | 10 | 115 (0) | 282 | 2 | 2 / 2 | Criciúma | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1999 | RSSSF | 12 | 164 (0) | 529 | 0 | 2 / 3 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2000 | RSSSF | 12 | 138 (0) | 397 | 0 | 1 / 2 | Joinville | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2001 | RSSSF + ogol | 13 | 162 (104) | 489 | 0 | 1 / 4 | Joinville | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2002 | RSSSF + ogol | 16 | 126 (90) | 398 | 0 | 1 / 6 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2003 | RSSSF + ogol | 12 | 66 (66) | 218 | 195 | 1 / 1 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2004 | RSSSF + ogol | 12 | 72 (72) | 235 | 0 | 2 / 1 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2005 | RSSSF + ogol | 12 | 90 (90) | 271 | 268 | 4 / 0 | Criciúma | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2006 | RSSSF + ogol | 12 | 90 (90) | 289 | 0 | 3 / 1 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2007 | RSSSF + ogol | 12 | 134 (134) | 433 | 422 | 2 / 1 | Chapecoense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2008 | RSSSF + ogol | 12 | 134 (134) | 476 | 0 | 1 / 2 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2009 | RSSSF + ogol | 10 | 104 (104) | 328 | 0 | 4 / 1 | Avaí | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2010 | RSSSF + ogol | 10 | 98 (98) | 309 | 309 | 2 / 2 | Avaí | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 98 (98) | 315 | 2 | 2 / 2 | Chapecoense | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 10 | 96 (96) | 323 | 0 | 4 / 0 | Avaí | RSSSF (classificação geral publicada) |
-| 2013 | RSSSF + ogol | 10 | 96 (96) | 287 | 7 | 2 / 1 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 10 | 89 (89) | 230 | 0 | 3 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 10 | 89 (89) | 210 | 210 | 3 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 10 | 92 (92) | 246 | 186 | 1 / 2 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2017 | RSSSF + ogol | 10 | 92 (92) | 251 | 251 | 3 / 0 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 10 | 91 (91) | 212 | 212 | 1 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2019 | RSSSF + ogol | 10 | 93 (93) | 200 | 200 | 1 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 10 | 61 (61) | 129 | 129 | 9 / 0 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 12 | 81 (80) | 179 | 172 | 1 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 12 | 80 (80) | 167 | 48 | 0 / 2 | Brusque | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 12 | 80 (80) | 145 | 0 | 1 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2024 | ogol | 12 | 80 (80) | 203 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2025 | RSSSF + ogol | 12 | 74 (74) | 158 | 0 | 2 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2026 | RSSSF + ogol | 12 | 70 (70) | 168 | 158 | 6 / 8 | Barra-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 10 | 96 (96) | 287 | 7 | 2 / 1 | Criciúma | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2014 | RSSSF + ogol | 10 | 89 (89) | 230 | 0 | 3 / 0 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2015 | RSSSF + ogol | 10 | 89 (89) | 210 | 210 | 3 / 0 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2016 | RSSSF + ogol | 10 | 92 (92) | 246 | 186 | 1 / 2 | Chapecoense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2017 | RSSSF + ogol | 10 | 92 (92) | 251 | 251 | 3 / 0 | Chapecoense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2018 | RSSSF + ogol | 10 | 91 (91) | 212 | 212 | 1 / 0 | Figueirense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2019 | RSSSF + ogol | 10 | 93 (93) | 200 | 200 | 1 / 0 | Avaí | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2020 | RSSSF + ogol | 10 | 61 (61) | 129 | 129 | 9 / 0 | Chapecoense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2021 | RSSSF + ogol | 12 | 81 (80) | 179 | 172 | 1 / 0 | Avaí | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2022 | RSSSF + ogol | 12 | 80 (80) | 167 | 48 | 0 / 2 | Brusque | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2023 | RSSSF + ogol | 12 | 80 (80) | 145 | 0 | 1 / 0 | Criciúma | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2024 | ogol | 12 | 80 (80) | 203 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2025 | RSSSF + ogol | 12 | 74 (74) | 158 | 0 | 2 / 0 | Avaí | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2026 | RSSSF + ogol | 12 | 70 (70) | 168 | 158 | 6 / 8 | Barra-SC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 
 ## Conferência e correções, ano a ano
 
@@ -2061,8 +2061,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Primeira fase: Marcílio Dias -6 ponto(s) (tabela da página: 2 pontos com 2 V e 2 E; punição ou bônus)
 - Primeira fase: Avaí -6 ponto(s) (tabela da página: 1 pontos com 1 V e 4 E; punição ou bônus)
 - Segunda fase: Joinville -4 ponto(s) (tabela da página: 19 pontos com 7 V e 2 E; punição ou bônus)
-- "Os dois últimos são rebaixad" na página, mas Metropolitano joga a edição seguinte: não marcado
-- "Os dois últimos são rebaixad" na página, mas Criciúma joga a edição seguinte: não marcado
+- "Os dois últimos são rebaixad" na página, mas Avaí joga a edição seguinte: não marcado
+- rebaixados pela regra escrita na página (os últimos da classificação final): Marcílio Dias
 
 ### 2016
 

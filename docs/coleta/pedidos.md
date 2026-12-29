@@ -4174,3 +4174,32 @@ Também da parte A: a D-246 pôs a nota "data incerta" em jogos do AC, GO, PA e 
 e a Copa do Brasil rodadas de novo: iguais. Teste de carga: OK nas 27.
 
 **Agente 1:** recarregar os 27 estaduais, a A2 e a Série C (depois da reconferência).
+
+## Parecer da revisão de 29/12 e resto do recado de 26/12 (Brasil): parte C, código e cadastro comuns — 29/12/2026
+
+O resto do lote 5 (código e cadastro comuns) e os três novos do agente 1 de 29/12 (RC5-380, BRAMG1-009, BRC-001).
+Nenhum campeão ou vice muda (o vice do DF de 1999 e 2008 só muda de nome: Dom Pedro passa a "Real Brasília", D-187).
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-014, D-247, RC5-260 | feito | nos 26 `classificacao()` (o SP tem outra): os pontos da última fase só ordenam quem chegou à fase final; quem caiu antes, na mesma fase, fica pela campanha em pontos por jogo, depois saldo e gols pró por jogo. MS 2000 Taveirópolis 9º e CENE 10º; MS 2008 Rio Verde 14º e Aquidauanense 15º; RO 2020 Barcelona 8º e Guaporé 11º; CE 2004 Limoeiro 3º. A fonte da linha diz "calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo)" |
+| (vice) | fica como está | o vice calculado (o 2º da tabela) segue pela ordem de antes: com a ordem nova mudariam MT 1942 (Paulistano-MT → Mixto), PB 1943 (Felipeia → 19 de Março), PR 1926 (Coritiba → Athletico-PR) e SE 1999 (Coritiba-SE → Lagartense), e em 8 edições o vice deixaria de bater com o da Wikipédia (AM 1968 e 2005, BA 1980, CE 2003, GO 1967, RJ 2003, RN 1945, SC 2010). Pergunta ao Guilherme: a D-247 vale também para o vice? |
+| D-187 | feito | um cadastro só (3228, "Real Brasília"): os jogos do 115301 vão para o 3228 no DF, na Série D e na Copa (`CORRIGE_OGOL`) |
+| D-192 | feito | Série C 1995: o Intercap é o mesmo do Tocantinense (`rs-to1-intercap`) |
+| BRTO1-006 | feito | o Paraíso (3293) em Paraíso do Tocantins |
+| RC5-142 (PR) | feito | 1980 e 1996: os jogos do Toledo FC (33 e 9) com o Toledo FC, e os do Maringá FC de 1996 (24) com o Maringá FC (241210), não com os clubes de hoje |
+| RC5-146 (SP) | feito | a ida e a volta na mesma linha, com dois colchetes: cada jogo com os seus autores (leitor comum; os lados da volta trocados); 0 voltas com dois colchetes. Também 2022, 2024 e 2025: "/" entre os lados e "e" entre os gols (`_barra`): 117 de 121 jogos com os gols lidos (2025 Portuguesa 2-2 Novorizontino com os 4); ficam 4 com o texto ("e (penâlti) 69'" do mesmo autor, "do 2º") |
+| BRAP1-011 | feito | AP 1975: entra o São José 1-1 Trem de 26/10 (Futebol Nacional) |
+| RC5-380 | feito | leitor comum (`observacao.obs_pt`): o ";" de dentro de um parêntese não corta a nota, e o ")" que se perde no parêntese aninhado da página ("(O Vasco cedeu os pontos ... (A Pacotinha, 22/10/1921, pg 2))") é fechado: as 311 observações com parêntese aberto (também na Copa, Série D e A2) viraram 0 |
+| BRAMG1-009 | feito | "13 de Maio", "Atlético Três Corações" (também na Série C) e "Nacional de Muriaé"; Hellênico-MG e Ipanema em Belo Horizonte (o torneio eliminatório da Liga Mineira de 1921). **Agente 1:** o banco tem os nomes antigos (clube 1484, 1495 e 1532) |
+| BRC-001 (AL 2025) | feito | o "W-O" da página sem vencedor vai pela tabela publicada (só com os jogos da 1ª fase): o Igaci perde os 7 jogos por W.O. (vitórias sem gols) e entra na classificação em 8º, rebaixado; a edição ganha a nota. A seletiva da Copa do Brasil (CSA x CSE, 02 e 06/04, só do ogol, sem fase) estava na 1ª fase e tirava do Igaci o W.O. do CSA: vira "Torneio extra", como a de 2022 |
+| BRDF1-013, BRMS1-007, BRRR1-007, BRRO1-010, RC5-242 | não feito | rótulo das tabelas publicadas repetidas: só a conferência usa, cada página tem um formato; os jogos e a classificação não mudam |
+
+**partida_id que mudam de jogo:** só AP 1975 (entra o São José 1-1 Trem; 6 jogos com outro id). Os outros ficam no mesmo id,
+só com o nome trocado: DF 228 jogos (Real Brasília), MG 368, PR 66 (Toledo FC e Maringá FC), Série C 60, Copa 3.
+
+**Mudam:** os 27 estaduais, a A2, a Série C, a Série D e a Copa do Brasil (as observações com parêntese em quase todas; o resto
+acima). Teste de carga: OK nas 27.
+
+**Agente 1:** recarregar os 27 estaduais, a A2, as Séries C e D e a Copa do Brasil (depois da reconferência); renomear os
+clubes 1484, 1495 e 1532 e o Dom Pedro (Real Brasília).

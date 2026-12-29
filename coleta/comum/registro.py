@@ -28,6 +28,22 @@ def cidade_pt(cidade: str | None) -> str | None:
 
 # ficha do ogol corrigida para todas as coletas: código -> (campos certos, motivo) (achado CL-028)
 FICHA_COMUM: dict[str, tuple[dict, str]] = {
+    # um cadastro só para o Dom Pedro e o Real Brasília, com o nome de hoje (BRDF1-009); os jogos do 115301 vão para o 3228
+    # (CORRIGE_OGOL do DF, da Série D e da Copa)
+    "3228": ({"clube": "Real Brasília"}, "D-187 A: o Real Brasília (ogol 115301, desde 2016) é o EC Dom Pedro II (ogol 3228, 1996-2012), o mesmo clube (Wikipédia pt: fundado em 1996 como Dom Pedro II, Dom Pedro Bandeirante em 2009, Real Brasília em 2016)"),
+    # nomes da ficha do ogol abreviados ou com "De" maiúsculo (BRAMG1-009)
+    "236797": ({"clube": "13 de Maio"}, "13 de Maio, de Frutal: a ficha do ogol escreve \"13 De Maio\" (BRAMG1-009)"),
+    "3127": ({"clube": "Atlético Três Corações"}, "Atlético de Três Corações (RSSSF: \"Atlético-TC\"): a ficha do ogol abrevia "
+                                                 "\"Atl. Três Corações\" (BRAMG1-009)"),
+    "3361": ({"clube": "Nacional de Muriaé"}, "Nacional Atlético Clube, de Muriaé: a ficha do ogol abrevia \"Nacional Atl. "
+                                             "Muriaé\" (BRAMG1-009)"),
+    # Mineiro 1921: clubes do torneio eliminatório da Liga Mineira, de Belo Horizonte (mg1921, como o Christovam Colombo e
+    # o Progresso)
+    "rs-hellenico": ({"cidade": "Belo Horizonte"}, "Hellênico Athletico Club, do torneio eliminatório da Liga Mineira de 1921 "
+                                                  "(clubes de Belo Horizonte; BRAMG1-009)"),
+    "rs-ipanema": ({"cidade": "Belo Horizonte"}, "Ipanema Foot Ball Club, do torneio eliminatório da Liga Mineira de 1921 "
+                                                "(clubes de Belo Horizonte; BRAMG1-009)"),
+    "3293": ({"cidade": "Paraíso do Tocantins"}, "Paraíso (ogol 3293): o município é Paraíso do Tocantins, como o Intercap, o Atlético Cerrado e o Paraíso EC (BRTO1-006)"),
     "3272": ({"uf": "DF", "cidade": "Guará"}, "Botafogo-DF (ex-Esportivo Guará): sediado no Guará (DF) nos anos em que jogou "
                                               "(2007-2010; Bola n@ Área: 'Botafogo (DF)'); só depois foi para Novo Gama (GO)"),
     "94274": ({"cidade": "Água Boa"}, "AA Araguaia (2014, substituta do Barra do Garças FC): Água Boa (MT), não Cuiabá"),

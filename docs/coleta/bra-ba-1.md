@@ -19,127 +19,127 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
 | 1905 | RSSSF + ogol | 4 | 12 (12) | 36 | 0 | 1 / 0 | Internacional de Cricket | RSSSF (classificação geral publicada) |
-| 1906 | RSSSF + ogol | 5 | 15 (12) | 36 | 0 | 0 / 1 | São Salvador-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1906 | RSSSF + ogol | 5 | 15 (12) | 36 | 0 | 0 / 1 | São Salvador-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1907 | RSSSF + ogol | 4 | 12 (12) | 43 | 0 | 1 / 0 | São Salvador-BA | RSSSF (classificação geral publicada) |
-| 1908 | RSSSF | 3 | 6 (0) | 10 | 6 | 0 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1908 | RSSSF | 3 | 6 (0) | 10 | 6 | 0 / 1 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1909 | RSSSF | 3 | 6 (0) | 10 | 0 | 1 / 0 | Vitória | RSSSF (classificação geral publicada) |
 | 1910 | RSSSF | 4 | 12 (0) | 24 | 0 | 1 / 0 | Santos Dumont | RSSSF (classificação geral publicada) |
-| 1911 | RSSSF | 5 | 20 (0) | 71 | 0 | 0 / 1 | Sport Club Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1912 | RSSSF | 5 | 13 (0) | 34 | 0 | 0 / 1 | Santos Dumont | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1911 | RSSSF | 5 | 20 (0) | 71 | 0 | 0 / 1 | Sport Club Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1912 | RSSSF | 5 | 13 (0) | 34 | 0 | 0 / 1 | Santos Dumont | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1913 | RSSSF | 4 | 12 (0) | 32 | 0 | 1 / 0 | Fluminense de Salvador | RSSSF (classificação geral publicada) |
-| 1914 | RSSSF | 5 | 19 (0) | 27 | 0 | 0 / 1 | Internacional de Cricket | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1914 | RSSSF | 5 | 19 (0) | 27 | 0 | 0 / 1 | Internacional de Cricket | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1915 | RSSSF | 5 | 20 (0) | 38 | 0 | 1 / 0 | Fluminense de Salvador | RSSSF (classificação geral publicada) |
 | 1916 | RSSSF | 5 | 20 (0) | 62 | 0 | 1 / 0 | República-BA | RSSSF (classificação geral publicada) |
 | 1917 | RSSSF | 6 | 30 (0) | 59 | 0 | 1 / 0 | Ypiranga-BA | RSSSF (classificação geral publicada) |
 | 1918 | RSSSF | 5 | 20 (0) | 66 | 0 | 1 / 0 | Ypiranga-BA | RSSSF (classificação geral publicada) |
-| 1919 | RSSSF | 6 | 32 (0) | 90 | 0 | 1 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1920 | RSSSF | 12 | 69 (0) | 231 | 0 | 1 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1921 | RSSSF | 12 | 66 (0) | 231 | 0 | 0 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1922 | RSSSF | 7 | 42 (0) | 154 | 34 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1923 | RSSSF | 11 | 57 (0) | 169 | 0 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1924 | RSSSF | 9 | 76 (0) | 303 | 6 | 0 / 0 | AA da Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1925 | RSSSF | 8 | 42 (0) | 174 | 0 | 0 / 0 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1926 | RSSSF | 7 | 43 (0) | 195 | 0 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1927 | RSSSF | 9 | 46 (0) | 244 | 0 | 0 / 0 | Bahiano de Tênis | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1928 | RSSSF | 7 | 31 (0) | 197 | 0 | 0 / 0 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1929 | RSSSF | 7 | 31 (0) | 159 | 0 | 0 / 0 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1930 | RSSSF | 5 | 20 (0) | 125 | 0 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1931 | RSSSF | 5 | 20 (0) | 96 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1932 | RSSSF | 10 | 50 (0) | 265 | 0 | 0 / 0 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1933 | RSSSF | 8 | 43 (0) | 232 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1934 | RSSSF | 7 | 42 (0) | 205 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1935 | RSSSF | 8 | 56 (0) | 277 | 0 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1919 | RSSSF | 6 | 32 (0) | 90 | 0 | 1 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1920 | RSSSF | 12 | 69 (0) | 231 | 0 | 1 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1921 | RSSSF | 12 | 66 (0) | 231 | 0 | 0 / 1 | Ypiranga-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1922 | RSSSF | 7 | 42 (0) | 154 | 34 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1923 | RSSSF | 11 | 57 (0) | 169 | 0 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1924 | RSSSF | 9 | 76 (0) | 303 | 6 | 0 / 0 | AA da Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1925 | RSSSF | 8 | 42 (0) | 174 | 0 | 0 / 0 | Ypiranga-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1926 | RSSSF | 7 | 43 (0) | 195 | 0 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1927 | RSSSF | 9 | 46 (0) | 244 | 0 | 0 / 0 | Bahiano de Tênis | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1928 | RSSSF | 7 | 31 (0) | 197 | 0 | 0 / 0 | Ypiranga-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1929 | RSSSF | 7 | 31 (0) | 159 | 0 | 0 / 0 | Ypiranga-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1930 | RSSSF | 5 | 20 (0) | 125 | 0 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1931 | RSSSF | 5 | 20 (0) | 96 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1932 | RSSSF | 10 | 50 (0) | 265 | 0 | 0 / 0 | Ypiranga-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1933 | RSSSF | 8 | 43 (0) | 232 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1934 | RSSSF | 7 | 42 (0) | 205 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1935 | RSSSF | 8 | 56 (0) | 277 | 0 | 0 / 0 | Botafogo-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1936 | RSSSF | 7 | 42 (0) | 205 | 0 | 1 / 0 | Bahia | RSSSF (classificação geral publicada) |
 | 1937 | RSSSF | 5 | 30 (0) | 126 | 0 | 1 / 0 | Galícia | RSSSF (classificação geral publicada) |
 | 1938 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1939 | RSSSF | 5 | 30 (0) | 168 | 164 | 1 / 0 | Ypiranga-BA | RSSSF (classificação geral publicada) |
 | 1940 | RSSSF | 5 | 21 (0) | 116 | 0 | 1 / 0 | Bahia | RSSSF (classificação geral publicada) |
 | 1941 | RSSSF | 5 | 20 (0) | 84 | 0 | 1 / 0 | Galícia | RSSSF (classificação geral publicada) |
-| 1942 | RSSSF | 6 | 29 (0) | 141 | 0 | 0 / 1 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1943 | RSSSF | 6 | 39 (0) | 185 | 0 | 1 / 3 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1942 | RSSSF | 6 | 29 (0) | 141 | 0 | 0 / 1 | Galícia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1943 | RSSSF | 6 | 39 (0) | 185 | 0 | 1 / 3 | Galícia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1944 | RSSSF | 6 | 30 (0) | 135 | 0 | 1 / 0 | Bahia | RSSSF (classificação geral publicada) |
-| 1945 | RSSSF | 6 | 48 (0) | 240 | 0 | 2 / 3 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1945 | RSSSF | 6 | 48 (0) | 240 | 0 | 2 / 3 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1946 | RSSSF | 7 | 48 (0) | 195 | 0 | 3 / 0 | Guarany-BA | RSSSF (classificação geral publicada) |
 | 1947 | RSSSF | 7 | 64 (0) | 295 | 0 | 4 / 0 | Bahia | RSSSF (classificação geral publicada) |
-| 1948 | RSSSF | 7 | 71 (0) | 281 | 0 | 1 / 4 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1949 | RSSSF | 7 | 46 (0) | 167 | 0 | 2 / 2 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1950 | RSSSF | 7 | 44 (0) | 167 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1951 | RSSSF | 7 | 64 (0) | 219 | 0 | 0 / 3 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1948 | RSSSF | 7 | 71 (0) | 281 | 0 | 1 / 4 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1949 | RSSSF | 7 | 46 (0) | 167 | 0 | 2 / 2 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1950 | RSSSF | 7 | 44 (0) | 167 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1951 | RSSSF | 7 | 64 (0) | 219 | 0 | 0 / 3 | Ypiranga-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1952 | RSSSF | 7 | 68 (0) | 211 | 0 | 5 / 0 | Bahia | RSSSF (classificação geral publicada) |
 | 1953 | RSSSF | 7 | 64 (0) | 215 | 0 | 4 / 0 | Vitória | RSSSF (classificação geral publicada) |
-| 1954 | RSSSF | 6 | 34 (0) | 85 | 9 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1954 | RSSSF | 6 | 34 (0) | 85 | 9 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1955 | RSSSF | 7 | 45 (0) | 143 | 0 | 4 / 0 | Vitória | RSSSF (classificação geral publicada) |
-| 1956 | RSSSF | 7 | 46 (0) | 150 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1956 | RSSSF | 7 | 46 (0) | 150 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1957 | RSSSF | 7 | 65 (0) | 223 | 0 | 5 / 0 | Vitória | RSSSF (classificação geral publicada) |
 | 1958 | RSSSF | 7 | 65 (0) | 195 | 0 | 4 / 0 | Bahia | RSSSF (classificação geral publicada) |
-| 1959 | RSSSF | 8 | 87 (0) | 261 | 3 | 3 / 2 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1960 | RSSSF | 9 | 75 (0) | 259 | 0 | 1 / 3 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1961 | RSSSF | 9 | 32 (0) | 78 | 11 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1962 | RSSSF | 9 | 43 (0) | 115 | 33 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1963 | RSSSF | 9 | 37 (0) | 83 | 5 | 0 / 0 | Fluminense-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1964 | RSSSF | 9 | 67 (0) | 196 | 0 | 0 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1965 | RSSSF | 9 | 67 (0) | 177 | 0 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1966 | RSSSF | 11 | 76 (0) | 231 | 0 | 3 / 0 | Leônico-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1967 | RSSSF | 14 | 187 (0) | 445 | 0 | 2 / 2 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1968 | RSSSF | 14 | 138 (0) | 315 | 0 | 4 / 2 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1969 | RSSSF | 16 | 202 (0) | 533 | 45 | 0 / 0 | Fluminense-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1970 | RSSSF | 16 | 129 (0) | 305 | 30 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1959 | RSSSF | 8 | 87 (0) | 261 | 3 | 3 / 2 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1960 | RSSSF | 9 | 75 (0) | 259 | 0 | 1 / 3 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1961 | RSSSF | 9 | 32 (0) | 78 | 11 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1962 | RSSSF | 9 | 43 (0) | 115 | 33 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1963 | RSSSF | 9 | 37 (0) | 83 | 5 | 0 / 0 | Fluminense-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1964 | RSSSF | 9 | 67 (0) | 196 | 0 | 0 / 1 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1965 | RSSSF | 9 | 67 (0) | 177 | 0 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1966 | RSSSF | 11 | 76 (0) | 231 | 0 | 3 / 0 | Leônico-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1967 | RSSSF | 14 | 187 (0) | 445 | 0 | 2 / 2 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1968 | RSSSF | 14 | 138 (0) | 315 | 0 | 4 / 2 | Galícia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1969 | RSSSF | 16 | 202 (0) | 533 | 45 | 0 / 0 | Fluminense-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1970 | RSSSF | 16 | 129 (0) | 305 | 30 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1971 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1972 | RSSSF | 13 | 161 (0) | 340 | 0 | 5 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF | 13 | 146 (0) | 299 | 0 | 5 / 2 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1972 | RSSSF | 13 | 161 (0) | 340 | 0 | 5 / 0 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1973 | RSSSF | 13 | 146 (0) | 299 | 0 | 5 / 2 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1974 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1975 | RSSSF | 10 | 103 (0) | 215 | 0 | 4 / 1 | Bahia | RSSSF (classificação geral publicada) |
-| 1976 | RSSSF | 12 | 157 (0) | 398 | 0 | 4 / 9 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1977 | RSSSF | 12 | 172 (0) | 405 | 0 | 4 / 8 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1978 | RSSSF | 9 | 86 (0) | 203 | 0 | 4 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1979 | RSSSF | 11 | 153 (0) | 345 | 0 | 2 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1980 | RSSSF | 13 | 191 (0) | 410 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1981 | RSSSF | 12 | 182 (0) | 442 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 12 | 157 (0) | 398 | 0 | 4 / 9 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1977 | RSSSF | 12 | 172 (0) | 405 | 0 | 4 / 8 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1978 | RSSSF | 9 | 86 (0) | 203 | 0 | 4 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1979 | RSSSF | 11 | 153 (0) | 345 | 0 | 2 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1980 | RSSSF | 13 | 191 (0) | 410 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1981 | RSSSF | 12 | 182 (0) | 442 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1983 | RSSSF | 12 | 191 (0) | 362 | 0 | 6 / 3 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 12 | 191 (0) | 362 | 0 | 6 / 3 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1984 | RSSSF | 10 | 148 (0) | 307 | 0 | 4 / 4 | Bahia | RSSSF (classificação geral publicada) |
-| 1985 | RSSSF | 12 | 154 (0) | 327 | 0 | 2 / 5 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 12 | 154 (0) | 327 | 0 | 2 / 5 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1986 | RSSSF | 12 | 148 (0) | 325 | 0 | 5 / 1 | Bahia | RSSSF (classificação geral publicada) |
-| 1987 | RSSSF | 12 | 158 (0) | 359 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 10 | 127 (0) | 283 | 0 | 7 / 7 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1989 | RSSSF | 10 | 127 (0) | 262 | 0 | 13 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF | 10 | 69 (0) | 124 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1991 | RSSSF | 10 | 117 (0) | 256 | 101 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF | 2 | 1 (0) | 6 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF | 12 | 158 (0) | 359 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1988 | RSSSF | 10 | 127 (0) | 283 | 0 | 7 / 7 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1989 | RSSSF | 10 | 127 (0) | 262 | 0 | 13 / 0 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1990 | RSSSF | 10 | 69 (0) | 124 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1991 | RSSSF | 10 | 117 (0) | 256 | 101 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1992 | RSSSF | 2 | 1 (0) | 6 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1993 | RSSSF | 10 | 114 (0) | 237 | 0 | 13 / 0 | Bahia | RSSSF (classificação geral publicada) |
-| 1994 | RSSSF | 3 | 6 (0) | 17 | 2 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF | 3 | 6 (0) | 17 | 2 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1995 | RSSSF | 13 | 186 (0) | 438 | 0 | 9 / 2 | Vitória | RSSSF (classificação geral publicada) |
-| 1996 | RSSSF | 14 | 140 (0) | 367 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 15 | 112 (110) | 293 | 0 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF + ogol | 12 | 78 (78) | 216 | 0 | 5 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF + ogol | 10 | 59 (59) | 166 | 0 | 4 / 1 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 10 | 96 (96) | 272 | 0 | 0 / 3 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 10 | 95 (95) | 319 | 2 | 3 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 12 | 105 (74) | 299 | 193 | 0 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 13 | 58 (58) | 163 | 61 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 13 | 58 (58) | 153 | 52 | 2 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 13 | 68 (68) | 186 | 0 | 2 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 12 | 162 (162) | 515 | 0 | 1 / 5 | Colo Colo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 12 | 144 (144) | 460 | 0 | 1 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 12 | 144 (144) | 428 | 0 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 12 | 138 (138) | 392 | 284 | 1 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 12 | 114 (114) | 319 | 282 | 4 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 12 | 114 (114) | 316 | 7 | 6 / 0 | Bahia de Feira | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 12 | 140 (140) | 405 | 313 | 1 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 12 | 76 (76) | 188 | 119 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 12 | 76 (76) | 231 | 231 | 3 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 12 | 56 (56) | 126 | 126 | 6 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 12 | 56 (56) | 136 | 95 | 1 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2017 | RSSSF + ogol | 11 | 61 (61) | 156 | 156 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 10 | 51 (51) | 135 | 135 | 3 / 1 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2019 | RSSSF + ogol | 10 | 51 (51) | 142 | 142 | 4 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 10 | 51 (51) | 141 | 141 | 4 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF | 14 | 140 (0) | 367 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1997 | RSSSF + ogol | 15 | 112 (110) | 293 | 0 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1998 | RSSSF + ogol | 12 | 78 (78) | 216 | 0 | 5 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1999 | RSSSF + ogol | 10 | 59 (59) | 166 | 0 | 4 / 1 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2000 | RSSSF + ogol | 10 | 96 (96) | 272 | 0 | 0 / 3 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2001 | RSSSF + ogol | 10 | 95 (95) | 319 | 2 | 3 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2002 | RSSSF + ogol | 12 | 105 (74) | 299 | 193 | 0 / 2 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2003 | RSSSF + ogol | 13 | 58 (58) | 163 | 61 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2004 | RSSSF + ogol | 13 | 58 (58) | 153 | 52 | 2 / 1 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2005 | RSSSF + ogol | 13 | 68 (68) | 186 | 0 | 2 / 1 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2006 | RSSSF + ogol | 12 | 162 (162) | 515 | 0 | 1 / 5 | Colo Colo-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2007 | RSSSF + ogol | 12 | 144 (144) | 460 | 0 | 1 / 2 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2008 | RSSSF + ogol | 12 | 144 (144) | 428 | 0 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2009 | RSSSF + ogol | 12 | 138 (138) | 392 | 284 | 1 / 0 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2010 | RSSSF + ogol | 12 | 114 (114) | 319 | 282 | 4 / 1 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2011 | RSSSF + ogol | 12 | 114 (114) | 316 | 7 | 6 / 0 | Bahia de Feira | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2012 | RSSSF + ogol | 12 | 140 (140) | 405 | 313 | 1 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2013 | RSSSF + ogol | 12 | 76 (76) | 188 | 119 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2014 | RSSSF + ogol | 12 | 76 (76) | 231 | 231 | 3 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2015 | RSSSF + ogol | 12 | 56 (56) | 126 | 126 | 6 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2016 | RSSSF + ogol | 12 | 56 (56) | 136 | 95 | 1 / 0 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2017 | RSSSF + ogol | 11 | 61 (61) | 156 | 156 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2018 | RSSSF + ogol | 10 | 51 (51) | 135 | 135 | 3 / 1 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2019 | RSSSF + ogol | 10 | 51 (51) | 142 | 142 | 4 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2020 | RSSSF + ogol | 10 | 51 (51) | 141 | 141 | 4 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2021 | RSSSF + ogol | 10 | 51 (51) | 111 | 111 | 2 / 0 | Atlético-BA | RSSSF (classificação geral publicada) |
-| 2022 | ogol | 10 | 51 (51) | 110 | 0 | 0 / 0 | Atlético-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | ogol | 10 | 51 (51) | 110 | 0 | 0 / 0 | Atlético-BA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2023 | RSSSF + ogol | 10 | 51 (51) | 113 | 113 | 2 / 0 | Bahia | RSSSF (classificação geral publicada) |
-| 2024 | RSSSF + ogol | 10 | 51 (51) | 134 | 121 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2025 | RSSSF + ogol | 10 | 50 (51) | 116 | 37 | 1 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2026 | ogol | 10 | 48 (48) | 123 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 10 | 51 (51) | 134 | 121 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2025 | RSSSF + ogol | 10 | 50 (51) | 116 | 37 | 1 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2026 | ogol | 10 | 48 (48) | 123 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 
 ## Conferência e correções, ano a ano
 
@@ -2003,7 +2003,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - jogo só no ogol, incluído em Semifinal: Jacuipense 1-0 Barcelona de Ilhéus (2022-03-31)
 - jogo só no ogol, incluído em Final: Atlético-BA 1-1 Jacuipense (2022-04-03)
 - jogo só no ogol, incluído em Final: Jacuipense 0-2 Atlético-BA (2022-04-10)
-- rebaixados pela regra escrita na página (os últimos da classificação final): UNIRB
+- rebaixados pela regra escrita na página (os últimos da classificação final): Vitória da Conquista
 
 ### 2023
 

@@ -914,6 +914,15 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
         if re.match(r"^(table|tabela|classifica)", s, re.I):
             tab = Tabela(fase, grupo, s, linha=n)
             tabelas.append(tab)
+    # ida e volta numa linha ("Botafogo 2-1 3-3 Ponte Preta") com um colchete de autores para cada jogo embaixo: os dois
+    # iam para a volta e nenhum gol era lido (Paulista 2001-2004, RC5-146): o 1º vai para a ida
+    for k in range(1, len(jogos)):
+        ida, volta = jogos[k - 1], jogos[k]
+        if ida.linha == volta.linha and not ida.gols and \
+                (mg := re.fullmatch(r"\s*(\[[^\[\]]*\])\s*(\[[^\[\]]*\])\s*", volta.gols or "")):
+            # (o 2º colchete vem na ordem da linha, o mandante da ida primeiro: na volta os lados trocam)
+            lados = mg[2][1:-1].split(";")
+            ida.gols, volta.gols = mg[1], (f"[{lados[1].strip()}; {lados[0].strip()}]" if len(lados) == 2 else mg[2])
     for j in jogos:
         conferir_data(j, ano)
         # W.O. com o placar dado ("A  awd  B  [awarded 1-0 ...]", "(awd 1-0)"): sem gols nos estaduais, vitória de quem

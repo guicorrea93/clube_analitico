@@ -27,8 +27,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1950 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1951 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1952 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1953 | RSSSF | 4 | 6 (0) | 30 | 30 | 2 / 0 | Baré | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1954 | RSSSF | 4 | 6 (0) | 29 | 28 | 0 / 0 | Baré | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF | 4 | 6 (0) | 30 | 30 | 2 / 0 | Baré | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1954 | RSSSF | 4 | 6 (0) | 29 | 28 | 0 / 0 | Baré | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1955 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1956 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1960 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -40,19 +40,19 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1967 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1968 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1969 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1970 | RSSSF | 2 | 1 (0) | 3 | 3 | 0 / 0 | Baré | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 8 | 7 (0) | 15 | 4 | 0 / 0 | São Francisco-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1970 | RSSSF | 2 | 1 (0) | 3 | 3 | 0 / 0 | Baré | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1974 | RSSSF | 8 | 7 (0) | 15 | 4 | 0 / 0 | São Francisco-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1975 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1976 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1977 | RSSSF | 2 | 1 (0) | 1 | 1 | 0 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1978 | RSSSF | 8 | 13 (0) | 31 | 31 | 0 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1977 | RSSSF | 2 | 1 (0) | 1 | 1 | 0 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1978 | RSSSF | 8 | 13 (0) | 31 | 31 | 0 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1979 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1980 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1981 | RSSSF | 3 | 3 (0) | 10 | 2 | 0 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1981 | RSSSF | 3 | 3 (0) | 10 | 2 | 0 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1983 | RSSSF | 8 | 11 (0) | 24 | 10 | 0 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1984 | RSSSF | 8 | 14 (0) | 35 | 9 | 0 / 0 | Baré | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF | 8 | 11 (0) | 36 | 0 | 1 / 0 | River-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 8 | 11 (0) | 24 | 10 | 0 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1984 | RSSSF | 8 | 14 (0) | 35 | 9 | 0 / 0 | Baré | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1985 | RSSSF | 8 | 11 (0) | 36 | 0 | 1 / 0 | River-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1986 | RSSSF | 8 | 54 (0) | 114 | 97 | 3 / 0 | Baré | RSSSF (classificação geral publicada) |
 | 1987 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1988 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -62,38 +62,38 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1994 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1995 | RSSSF | 3 | 10 (0) | 26 | 0 | 3 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF | 5 | 21 (0) | 66 | 0 | 2 / 0 | Baré | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 6 | 19 (0) | 49 | 0 | 4 / 0 | Baré | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 7 | 27 (0) | 108 | 0 | 2 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF | 6 | 23 (0) | 82 | 0 | 1 / 1 | Baré | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 7 | 43 (0) | 158 | 0 | 0 / 2 | Rio Negro-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF | 7 | 24 (0) | 88 | 0 | 0 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF | 7 | 25 (0) | 126 | 0 | 1 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF | 7 | 34 (0) | 148 | 0 | 2 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF | 8 | 35 (0) | 141 | 128 | 1 / 2 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF | 8 | 42 (0) | 216 | 212 | 2 / 1 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF | 8 | 41 (0) | 138 | 11 | 2 / 2 | Baré | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF | 3 | 10 (0) | 26 | 0 | 3 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1996 | RSSSF | 5 | 21 (0) | 66 | 0 | 2 / 0 | Baré | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1997 | RSSSF | 6 | 19 (0) | 49 | 0 | 4 / 0 | Baré | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1998 | RSSSF | 7 | 27 (0) | 108 | 0 | 2 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1999 | RSSSF | 6 | 23 (0) | 82 | 0 | 1 / 1 | Baré | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2000 | RSSSF | 7 | 43 (0) | 158 | 0 | 0 / 2 | Rio Negro-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2001 | RSSSF | 7 | 24 (0) | 88 | 0 | 0 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2002 | RSSSF | 7 | 25 (0) | 126 | 0 | 1 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2003 | RSSSF | 7 | 34 (0) | 148 | 0 | 2 / 0 | Atlético Roraima | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2004 | RSSSF | 8 | 35 (0) | 141 | 128 | 1 / 2 | São Raimundo-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2005 | RSSSF | 8 | 42 (0) | 216 | 212 | 2 / 1 | São Raimundo-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2006 | RSSSF | 8 | 41 (0) | 138 | 11 | 2 / 2 | Baré | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2007 | RSSSF | 6 | 22 (0) | 74 | 0 | 4 / 0 | Atlético Roraima | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 8 | 28 (28) | 144 | 0 | 5 / 0 | Atlético Roraima | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 5 | 22 (22) | 106 | 0 | 3 / 0 | Atlético Roraima | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 6 | 14 (14) | 58 | 0 | 5 / 0 | Baré | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 6 | 22 (22) | 71 | 0 | 3 / 0 | Real-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 6 | 31 (31) | 140 | 2 | 1 / 2 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 5 | 21 (21) | 60 | 60 | 3 / 0 | Náutico-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 6 | 18 (18) | 69 | 69 | 1 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 6 | 24 (24) | 84 | 72 | 3 / 0 | Náutico-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 4 | 15 (15) | 40 | 40 | 2 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2017 | RSSSF + ogol | 6 | 22 (22) | 95 | 64 | 4 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 8 | 30 (24) | 99 | 94 | 4 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2019 | RSSSF + ogol | 6 | 26 (26) | 85 | 85 | 3 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 5 | 22 (21) | 65 | 53 | 2 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 5 | 23 (23) | 75 | 75 | 0 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 6 | 27 (27) | 86 | 86 | 3 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 9 | 42 (42) | 159 | 152 | 4 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 9 | 43 (43) | 160 | 160 | 0 / 0 | GAS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2025 | RSSSF + ogol | 8 | 31 (31) | 97 | 97 | 0 / 0 | GAS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2026 | RSSSF + ogol | 9 | 39 (39) | 132 | 128 | 1 / 0 | GAS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 6 | 22 (22) | 71 | 0 | 3 / 0 | Real-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2012 | RSSSF + ogol | 6 | 31 (31) | 140 | 2 | 1 / 2 | São Raimundo-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2013 | RSSSF + ogol | 5 | 21 (21) | 60 | 60 | 3 / 0 | Náutico-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2014 | RSSSF + ogol | 6 | 18 (18) | 69 | 69 | 1 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2015 | RSSSF + ogol | 6 | 24 (24) | 84 | 72 | 3 / 0 | Náutico-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2016 | RSSSF + ogol | 4 | 15 (15) | 40 | 40 | 2 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2017 | RSSSF + ogol | 6 | 22 (22) | 95 | 64 | 4 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2018 | RSSSF + ogol | 8 | 30 (24) | 99 | 94 | 4 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2019 | RSSSF + ogol | 6 | 26 (26) | 85 | 85 | 3 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2020 | RSSSF + ogol | 5 | 22 (21) | 65 | 53 | 2 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2021 | RSSSF + ogol | 5 | 23 (23) | 75 | 75 | 0 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2022 | RSSSF + ogol | 6 | 27 (27) | 86 | 86 | 3 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2023 | RSSSF + ogol | 9 | 42 (42) | 159 | 152 | 4 / 0 | São Raimundo-RR | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2024 | RSSSF + ogol | 9 | 43 (43) | 160 | 160 | 0 / 0 | GAS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2025 | RSSSF + ogol | 8 | 31 (31) | 97 | 97 | 0 / 0 | GAS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2026 | RSSSF + ogol | 9 | 39 (39) | 132 | 128 | 1 / 0 | GAS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 
 ## Conferência e correções, ano a ano
 

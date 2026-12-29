@@ -21,110 +21,110 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1919 | RSSSF | 4 | 3 (0) | 8 | 0 | 0 / 0 | Palmeiras-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1919 | RSSSF | 4 | 3 (0) | 8 | 0 | 0 / 0 | Palmeiras-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1920 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1921 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1923 | RSSSF | 5 | 10 (0) | 23 | 0 | 1 / 0 | América (João Pessoa) | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1923 | RSSSF | 5 | 10 (0) | 23 | 0 | 1 / 0 | América (João Pessoa) | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1924 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1925 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1926 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1927 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1928 | RSSSF | 5 | 16 (0) | 65 | 0 | 1 / 0 | Palmeiras-PB | RSSSF (classificação geral publicada) |
-| 1929 | RSSSF | 5 | 24 (0) | 86 | 0 | 0 / 0 | Cabo Branco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1931 | RSSSF | 6 | 26 (0) | 68 | 0 | 0 / 1 | Cabo Branco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1932 | RSSSF | 8 | 37 (0) | 15 | 0 | 0 / 0 | Cabo Branco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1933 | RSSSF | 7 | 43 (0) | 116 | 0 | 0 / 1 | Palmeiras-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1934 | RSSSF | 5 | 14 (0) | 20 | 0 | 0 / 0 | Cabo Branco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1935 | RSSSF | 6 | 22 (0) | 23 | 0 | 0 / 2 | Palmeiras-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1929 | RSSSF | 5 | 24 (0) | 86 | 0 | 0 / 0 | Cabo Branco | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1931 | RSSSF | 6 | 26 (0) | 68 | 0 | 0 / 1 | Cabo Branco | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1932 | RSSSF | 8 | 37 (0) | 15 | 0 | 0 / 0 | Cabo Branco | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1933 | RSSSF | 7 | 43 (0) | 116 | 0 | 0 / 1 | Palmeiras-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1934 | RSSSF | 5 | 14 (0) | 20 | 0 | 0 / 0 | Cabo Branco | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1935 | RSSSF | 6 | 22 (0) | 23 | 0 | 0 / 2 | Palmeiras-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1936 | RSSSF | 6 | 30 (0) | 125 | 0 | 1 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
-| 1937 | RSSSF | 7 | 47 (0) | 135 | 0 | 0 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1938 | RSSSF | 7 | 44 (0) | 161 | 0 | 1 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1939 | RSSSF | 8 | 20 (0) | 94 | 0 | 0 / 1 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1940 | RSSSF | 6 | 31 (0) | 170 | 0 | 2 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1941 | RSSSF | 6 | 29 (0) | 149 | 0 | 0 / 3 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1942 | RSSSF | 5 | 18 (0) | 79 | 0 | 2 / 1 | Astréa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1943 | RSSSF | 4 | 9 (0) | 61 | 0 | 5 / 0 | Astréa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1944 | RSSSF | 8 | 29 (0) | 131 | 0 | 1 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1937 | RSSSF | 7 | 47 (0) | 135 | 0 | 0 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1938 | RSSSF | 7 | 44 (0) | 161 | 0 | 1 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1939 | RSSSF | 8 | 20 (0) | 94 | 0 | 0 / 1 | Auto Esporte | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1940 | RSSSF | 6 | 31 (0) | 170 | 0 | 2 / 1 | Treze | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1941 | RSSSF | 6 | 29 (0) | 149 | 0 | 0 / 3 | Treze | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1942 | RSSSF | 5 | 18 (0) | 79 | 0 | 2 / 1 | Astréa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1943 | RSSSF | 4 | 9 (0) | 61 | 0 | 5 / 0 | Astréa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1944 | RSSSF | 8 | 29 (0) | 131 | 0 | 1 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1945 | RSSSF | 5 | 21 (0) | 105 | 0 | 3 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1946 | RSSSF | 5 | 13 (0) | 43 | 0 | 3 / 0 | Felipeia | RSSSF (classificação geral publicada) |
-| 1947 | RSSSF | 9 | 34 (0) | 155 | 0 | 1 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1948 | RSSSF | 6 | 25 (0) | 98 | 0 | 2 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1949 | RSSSF | 6 | 19 (0) | 85 | 0 | 0 / 3 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1950 | RSSSF | 5 | 20 (0) | 75 | 0 | 0 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1947 | RSSSF | 9 | 34 (0) | 155 | 0 | 1 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1948 | RSSSF | 6 | 25 (0) | 98 | 0 | 2 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1949 | RSSSF | 6 | 19 (0) | 85 | 0 | 0 / 3 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1950 | RSSSF | 5 | 20 (0) | 75 | 0 | 0 / 1 | Treze | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1952 | RSSSF | 6 | 19 (0) | 72 | 0 | 2 / 0 | Red Cross | RSSSF (classificação geral publicada) |
-| 1953 | RSSSF | 5 | 19 (0) | 72 | 0 | 0 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF | 5 | 19 (0) | 72 | 0 | 0 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1954 | RSSSF | 6 | 15 (0) | 72 | 0 | 1 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1955 | RSSSF | 6 | 19 (0) | 74 | 0 | 3 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
-| 1956 | RSSSF | 6 | 30 (0) | 109 | 0 | 1 / 3 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1957 | RSSSF | 5 | 20 (0) | 76 | 0 | 0 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1958 | RSSSF | 7 | 37 (0) | 130 | 0 | 2 / 1 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1959 | RSSSF | 8 | 53 (0) | 174 | 0 | 2 / 1 | Estrela do Mar-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1960 | RSSSF | 8 | 58 (0) | 208 | 0 | 1 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1956 | RSSSF | 6 | 30 (0) | 109 | 0 | 1 / 3 | Auto Esporte | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1957 | RSSSF | 5 | 20 (0) | 76 | 0 | 0 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1958 | RSSSF | 7 | 37 (0) | 130 | 0 | 2 / 1 | Auto Esporte | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1959 | RSSSF | 8 | 53 (0) | 174 | 0 | 2 / 1 | Estrela do Mar-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1960 | RSSSF | 8 | 58 (0) | 208 | 0 | 1 / 2 | Campinense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1961 | RSSSF | 6 | 32 (0) | 121 | 0 | 3 / 0 | Campinense | RSSSF (classificação geral publicada) |
 | 1962 | RSSSF | 8 | 58 (0) | 204 | 3 | 3 / 0 | Campinense | RSSSF (classificação geral publicada) |
 | 1963 | RSSSF | 7 | 45 (0) | 152 | 0 | 3 / 0 | Campinense | RSSSF (classificação geral publicada) |
-| 1964 | RSSSF | 9 | 77 (0) | 299 | 0 | 3 / 1 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1965 | RSSSF | 10 | 106 (0) | 341 | 0 | 0 / 3 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1964 | RSSSF | 9 | 77 (0) | 299 | 0 | 3 / 1 | Campinense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1965 | RSSSF | 10 | 106 (0) | 341 | 0 | 0 / 3 | Campinense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1966 | RSSSF | 8 | 56 (0) | 168 | 0 | 3 / 0 | Treze | RSSSF (classificação geral publicada) |
-| 1967 | RSSSF | 8 | 68 (0) | 204 | 0 | 2 / 1 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1968 | RSSSF | 8 | 91 (0) | 297 | 0 | 2 / 3 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1967 | RSSSF | 8 | 68 (0) | 204 | 0 | 2 / 1 | Campinense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1968 | RSSSF | 8 | 91 (0) | 297 | 0 | 2 / 3 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1969 | RSSSF | 8 | 51 (0) | 199 | 0 | 5 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1970 | RSSSF | 7 | 44 (0) | 160 | 0 | 4 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1971 | RSSSF | 8 | 61 (0) | 185 | 0 | 4 / 0 | Campinense | RSSSF (classificação geral publicada) |
-| 1972 | RSSSF | 9 | 80 (0) | 227 | 0 | 2 / 4 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF | 8 | 61 (0) | 163 | 0 | 2 / 0 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 10 | 103 (0) | 242 | 2 | 1 / 3 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1972 | RSSSF | 9 | 80 (0) | 227 | 0 | 2 / 4 | Campinense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1973 | RSSSF | 8 | 61 (0) | 163 | 0 | 2 / 0 | Campinense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1974 | RSSSF | 10 | 103 (0) | 242 | 2 | 1 / 3 | Campinense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1975 | RSSSF | 11 | 108 (0) | 284 | 0 | 3 / 0 | Treze | RSSSF (classificação geral publicada) |
-| 1976 | RSSSF | 13 | 115 (0) | 349 | 0 | 2 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1977 | RSSSF | 12 | 103 (0) | 269 | 0 | 5 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 13 | 115 (0) | 349 | 0 | 2 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1977 | RSSSF | 12 | 103 (0) | 269 | 0 | 5 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1978 | RSSSF | 6 | 45 (0) | 129 | 0 | 4 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1979 | RSSSF | 10 | 125 (0) | 368 | 0 | 8 / 2 | Campinense | RSSSF (classificação geral publicada) |
-| 1980 | RSSSF | 9 | 99 (0) | 236 | 0 | 5 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1981 | RSSSF | 9 | 146 (0) | 422 | 0 | 5 / 2 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1982 | RSSSF | 10 | 175 (0) | 483 | 0 | 3 / 4 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1983 | RSSSF | 10 | 223 (0) | 657 | 0 | 1 / 4 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1984 | RSSSF | 10 | 145 (0) | 375 | 0 | 1 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF | 10 | 106 (0) | 270 | 0 | 1 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1987 | RSSSF | 10 | 136 (0) | 342 | 0 | 1 / 2 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 10 | 115 (0) | 280 | 0 | 4 / 4 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF | 9 | 99 (0) | 236 | 0 | 5 / 2 | Campinense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1981 | RSSSF | 9 | 146 (0) | 422 | 0 | 5 / 2 | Treze | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1982 | RSSSF | 10 | 175 (0) | 483 | 0 | 3 / 4 | Treze | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1983 | RSSSF | 10 | 223 (0) | 657 | 0 | 1 / 4 | Treze | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1984 | RSSSF | 10 | 145 (0) | 375 | 0 | 1 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1986 | RSSSF | 10 | 106 (0) | 270 | 0 | 1 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1987 | RSSSF | 10 | 136 (0) | 342 | 0 | 1 / 2 | Auto Esporte | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1988 | RSSSF | 10 | 115 (0) | 280 | 0 | 4 / 4 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1989 | RSSSF | 10 | 216 (0) | 524 | 0 | 6 / 0 | Treze | RSSSF (classificação geral publicada) |
 | 1990 | RSSSF | 10 | 102 (0) | 238 | 0 | 5 / 0 | Auto Esporte | RSSSF (classificação geral publicada) |
-| 1991 | RSSSF | 10 | 144 (0) | 317 | 0 | 4 / 0 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF | 12 | 269 (0) | 721 | 0 | 3 / 2 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1993 | RSSSF | 12 | 294 (0) | 704 | 4 | 7 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF | 10 | 144 (0) | 317 | 0 | 4 / 0 | Campinense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1992 | RSSSF | 12 | 269 (0) | 721 | 0 | 3 / 2 | Auto Esporte | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1993 | RSSSF | 12 | 294 (0) | 704 | 4 | 7 / 2 | Campinense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1994 | RSSSF | 12 | 234 (0) | 492 | 0 | 5 / 5 | Sousa | RSSSF (classificação geral publicada) |
-| 1995 | RSSSF | 12 | 156 (0) | 410 | 0 | 4 / 5 | Santa Cruz-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF | 13 | 161 (0) | 402 | 0 | 2 / 2 | Santa Cruz-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 15 | 204 (0) | 481 | 0 | 7 / 2 | Confiança-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 12 | 216 (0) | 562 | 0 | 0 / 4 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF | 16 | 232 (0) | 664 | 0 | 2 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 10 | 102 (0) | 273 | 0 | 1 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 10 | 102 (102) | 296 | 0 | 0 / 3 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 15 | 88 (88) | 277 | 0 | 3 / 1 | Atlético-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 10 | 104 (104) | 340 | 171 | 2 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 9 | 86 (86) | 260 | 144 | 2 / 1 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 8 | 68 (68) | 230 | 230 | 2 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 9 | 86 (86) | 246 | 0 | 1 / 2 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF | 12 | 156 (0) | 410 | 0 | 4 / 5 | Santa Cruz-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1996 | RSSSF | 13 | 161 (0) | 402 | 0 | 2 / 2 | Santa Cruz-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1997 | RSSSF | 15 | 204 (0) | 481 | 0 | 7 / 2 | Confiança-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1998 | RSSSF | 12 | 216 (0) | 562 | 0 | 0 / 4 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1999 | RSSSF | 16 | 232 (0) | 664 | 0 | 2 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2000 | RSSSF | 10 | 102 (0) | 273 | 0 | 1 / 1 | Treze | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2001 | RSSSF + ogol | 10 | 102 (102) | 296 | 0 | 0 / 3 | Treze | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2002 | RSSSF + ogol | 15 | 88 (88) | 277 | 0 | 3 / 1 | Atlético-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2003 | RSSSF + ogol | 10 | 104 (104) | 340 | 171 | 2 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2004 | RSSSF + ogol | 9 | 86 (86) | 260 | 175 | 2 / 1 | Campinense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2005 | RSSSF + ogol | 8 | 68 (68) | 230 | 230 | 2 / 1 | Treze | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2006 | RSSSF + ogol | 9 | 86 (86) | 246 | 0 | 1 / 2 | Treze | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2007 | RSSSF + ogol | 10 | 104 (104) | 356 | 0 | 1 / 2 | Nacional-PB | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 10 | 104 (104) | 322 | 0 | 1 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 10 | 104 (104) | 322 | 0 | 1 / 2 | Campinense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2009 | RSSSF + ogol | 8 | 70 (70) | 188 | 0 | 3 / 0 | Sousa | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 102 (102) | 294 | 0 | 3 / 0 | Treze | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 96 (96) | 302 | 292 | 1 / 1 | Treze | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 10 | 98 (98) | 309 | 0 | 2 / 0 | Campinense | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 10 | 118 (118) | 328 | 104 | 3 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
-| 2014 | RSSSF + ogol | 10 | 118 (118) | 353 | 349 | 2 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 10 | 102 (102) | 282 | 278 | 2 / 0 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 10 | 118 (118) | 353 | 349 | 2 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2015 | RSSSF + ogol | 10 | 102 (102) | 282 | 278 | 2 / 0 | Campinense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2016 | RSSSF + ogol | 10 | 74 (74) | 165 | 162 | 6 / 0 | Campinense | RSSSF (classificação geral publicada) |
-| 2017 | RSSSF + ogol | 10 | 96 (96) | 213 | 207 | 4 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 10 | 72 (71) | 157 | 152 | 8 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2019 | RSSSF + ogol | 10 | 56 (56) | 136 | 136 | 5 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 10 | 56 (56) | 128 | 126 | 2 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 8 | 34 (34) | 64 | 0 | 1 / 0 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 10 | 48 (48) | 137 | 122 | 1 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 10 | 96 (96) | 213 | 207 | 4 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2018 | RSSSF + ogol | 10 | 72 (71) | 157 | 152 | 8 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2019 | RSSSF + ogol | 10 | 56 (56) | 136 | 136 | 5 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2020 | RSSSF + ogol | 10 | 56 (56) | 128 | 126 | 2 / 1 | Treze | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2021 | RSSSF + ogol | 8 | 34 (34) | 64 | 0 | 1 / 0 | Campinense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2022 | RSSSF + ogol | 10 | 48 (48) | 137 | 122 | 1 / 2 | Campinense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2023 | RSSSF + ogol | 10 | 51 (51) | 106 | 0 | 1 / 1 | Treze | RSSSF (classificação geral publicada) |
-| 2024 | RSSSF + ogol | 10 | 51 (51) | 108 | 0 | 1 / 0 | Sousa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2025 | ogol | 10 | 51 (51) | 146 | 0 | 0 / 0 | Sousa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2026 | RSSSF + ogol | 10 | 51 (51) | 120 | 117 | 4 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 10 | 51 (51) | 108 | 0 | 1 / 0 | Sousa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2025 | ogol | 10 | 51 (51) | 146 | 0 | 0 / 0 | Sousa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2026 | RSSSF + ogol | 10 | 51 (51) | 120 | 117 | 4 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 
 ## Conferência e correções, ano a ano
 

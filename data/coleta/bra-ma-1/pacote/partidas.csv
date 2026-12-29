@@ -38,8 +38,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1921-0002,1921,Primeira fase,,,1921-10-02,,Fênix-MA,Vasco da Gama-MA,2,0,,,,,,,RSSSF Brasil,,,
 1921-0003,1921,Primeira fase,,,1921-10-09,,Luso Brasileiro-MA,Vasco da Gama-MA,1,0,,,,,,,RSSSF Brasil,,,
 1921-0004,1921,Segunda fase,,,1921-10-16,,Fênix-MA,Luso Brasileiro-MA,2,2,,,,,,,RSSSF Brasil,,"[Beleza 2Tp, Pires 30]",
-1921-0005,1921,Segunda fase,,,1921-10-23,,Vasco da Gama-MA,Fênix-MA,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Fênix-MA; O Vasco cedeu os pontos por achar-se desfalcado (A Pacotinha, 22/10/1921, pg 2"
-1921-0006,1921,Segunda fase,,,1921-10-30,,Vasco da Gama-MA,Luso Brasileiro-MA,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Luso Brasileiro-MA; O Vasco cedeu os pontos por achar-se desfalcado (A Pacotinha, 29/10/1921, pg 1"
+1921-0005,1921,Segunda fase,,,1921-10-23,,Vasco da Gama-MA,Fênix-MA,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Fênix-MA; O Vasco cedeu os pontos por achar-se desfalcado (A Pacotinha, 22/10/1921, pg 2)"
+1921-0006,1921,Segunda fase,,,1921-10-30,,Vasco da Gama-MA,Luso Brasileiro-MA,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Luso Brasileiro-MA; O Vasco cedeu os pontos por achar-se desfalcado (A Pacotinha, 29/10/1921, pg 1)"
 1924-0001,1924,Fase única,,,1924-07-14,,Guarany-MA,Fênix-MA,1,1,,,,,,,RSSSF Brasil,,,
 1924-0002,1924,Fase única,,,1924-07-20,,São Cristóvão-MA,Onze do Norte,1,0,,,,,,,RSSSF Brasil,,,
 1924-0003,1924,Fase única,,,1924-07-27,,Vasco da Gama-MA,Luso Brasileiro-MA,1,0,,,,,,,RSSSF Brasil,,,
@@ -1311,7 +1311,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-0002,1988,1º Turno,,,1988-05-15,,Americano-MA,Moto Club,2,1,,,,,,,RSSSF Brasil,,,
 1988-0003,1988,1º Turno,,,1988-05-15,,Imperatriz,Maranhão,1,0,,,,,,,RSSSF Brasil,,,
 1988-0004,1988,1º Turno,,,1988-05-15,,Sampaio Corrêa,Vitória do Mar,1,0,,,,,,,RSSSF Brasil,,,
-1988-0005,1988,1º Turno,,,1988-05-18,,Moto Club,Vitória do Mar,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Moto Club (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1988-0005,1988,1º Turno,,,1988-05-18,,Moto Club,Vitória do Mar,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Moto Club (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1988-0006,1988,1º Turno,,,1988-05-22,,Maranhão,Americano-MA,1,0,,,,,,,RSSSF Brasil,,,
 1988-0007,1988,1º Turno,,,1988-05-22,,Imperatriz,Sampaio Corrêa,1,0,,,,,,,RSSSF Brasil,,,
 1988-0008,1988,1º Turno,,,1988-05-25,,Vitória do Mar,Maranhão,1,0,,,,,,,RSSSF Brasil,,,
@@ -1320,10 +1320,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-0011,1988,1º Turno,,,1988-06-02,,Americano-MA,Vitória do Mar,1,1,,,,,,,RSSSF Brasil,,,
 1988-0012,1988,1º Turno,,,1988-06-02,,Sampaio Corrêa,Moto Club,0,0,,,,,,,RSSSF Brasil,,,
 1988-0013,1988,1º Turno,,,,,Moto Club,Imperatriz,1,1,,,,,,,RSSSF Brasil,,,
-1988-0014,1988,1º Turno,,,,,Americano-MA,Sampaio Corrêa,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1988-0014,1988,1º Turno,,,,,Americano-MA,Sampaio Corrêa,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
 1988-0015,1988,1º Turno,,,,,Sampaio Corrêa,Maranhão,0,0,,,,,,,RSSSF Brasil,,,
 1988-0016,1988,1º Turno,Grupo A,,1988-03-20,,Sampaio Corrêa,Expressinho,2,2,,,,,,,RSSSF Brasil,,,
-1988-0017,1988,1º Turno,Grupo A,,1988-03-23,,Expressinho,Tupan,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1988-0017,1988,1º Turno,Grupo A,,1988-03-23,,Expressinho,Tupan,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
 1988-0018,1988,1º Turno,Grupo A,,1988-03-27,,Maranhão,Moto Club,2,1,,,,,,,RSSSF Brasil,,,
 1988-0019,1988,1º Turno,Grupo A,,1988-03-30,,Sampaio Corrêa,Tupan,2,1,,,,,,,RSSSF Brasil,,,
 1988-0020,1988,1º Turno,Grupo A,,1988-04-03,,Moto Club,Tupan,4,0,,,,,,,RSSSF Brasil,,,
@@ -1332,7 +1332,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-0023,1988,1º Turno,Grupo A,,1988-04-13,,Moto Club,Expressinho,3,1,,,,,,,RSSSF Brasil,,,
 1988-0024,1988,1º Turno,Grupo A,,1988-04-17,,Sampaio Corrêa,Maranhão,1,0,,,,,,,RSSSF Brasil,,,
 1988-0025,1988,1º Turno,Grupo A,,1988-04-24,,Maranhão,Tupan,3,1,,,,,,,RSSSF Brasil,,,
-1988-0026,1988,1º Turno,Grupo B,,1988-03-26,,Lago Verde,Vitória do Mar,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1988-0026,1988,1º Turno,Grupo B,,1988-03-26,,Lago Verde,Vitória do Mar,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
 1988-0027,1988,1º Turno,Grupo B,,1988-04-09,,Tocantins-MA,Americano-MA,0,1,,,,,,,RSSSF Brasil,,,
 1988-0028,1988,1º Turno,Grupo B,,1988-04-09,,Vitória do Mar,Imperatriz,0,2,,,,,,,RSSSF Brasil,,,
 1988-0029,1988,1º Turno,Grupo B,,1988-04-17,,Lago Verde,Tocantins-MA,1,1,,,,,,,RSSSF Brasil,,,
@@ -2363,7 +2363,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0042,1998,Primeira fase,,9,1998-05-14,,Lago Verde,Pindaré,2,1,,,,,,,RSSSF Brasil,,,
 1998-0043,1998,Primeira fase,,9,1998-05-14,,Moto Club,Bacabal,1,1,,,,,,,RSSSF Brasil,,,
 1998-0044,1998,Primeira fase,,9,1998-05-14,,Americano-MA,Sampaio Corrêa,2,2,,,,,,,RSSSF Brasil,,,
-1998-0045,1998,Primeira fase,,4,,,Ferroviário-MA,Imperatriz,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Ferroviário-MA (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1998-0045,1998,Primeira fase,,4,,,Ferroviário-MA,Imperatriz,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Ferroviário-MA (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1998-0046,1998,Segunda fase,,,1998-06-06,,Ferroviário-MA,Lago Verde,1,0,,,,,,,RSSSF Brasil,,,
 1998-0047,1998,Segunda fase,,,1998-06-07,,Moto Club,Viana,1,0,,,,,,,RSSSF Brasil,,,
 1998-0048,1998,Segunda fase,,,1998-06-07,,Maranhão,Pindaré,0,1,,,,,,,RSSSF Brasil,,,
@@ -3230,11 +3230,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0090,2004,Primeira fase,Grupo 2,10,2004-05-30,,Caxiense,Viana,1,0,,,,,,,RSSSF Brasil,ogol:4940948,,
 2004-0091,2004,Semifinal,,,2004-06-02,,Maranhão,São Bento-MA,0,1,,,,,,,RSSSF Brasil,ogol:4940950,,
 2004-0092,2004,Semifinal,,,2004-06-02,,Sampaio Corrêa,Moto Club,0,0,,,,,,,RSSSF Brasil,ogol:4940951,,
-2004-0093,2004,Semifinal,,,2004-06-03,,São Bento-MA,Maranhão,0,1,,,,,,,RSSSF Brasil,ogol:4940952,[Rodrigão 9'] [Lenilson 13'],
+2004-0093,2004,Semifinal,,,2004-06-03,,São Bento-MA,Maranhão,0,1,,,,,,,RSSSF Brasil,ogol:4940952,,
 2004-0094,2004,Semifinal,,,2004-06-03,,Moto Club,Sampaio Corrêa,2,1,,,,,,,RSSSF Brasil,ogol:4940953,"[Valdo 34'; Lúcio 20', Jean Carioca 66']",
 2004-0095,2004,Semifinal,,,2004-08-18,,Chapadinha,Moto Club,0,0,,,,,,,RSSSF Brasil,ogol:4941006,,
 2004-0096,2004,Semifinal,,,2004-08-19,,Santa Inês,Sampaio Corrêa,0,2,,,,,,,RSSSF Brasil,ogol:4941007,,
-2004-0097,2004,Semifinal,,,2004-08-25,,Sampaio Corrêa,Santa Inês,0,1,,,,,,,RSSSF Brasil,ogol:4941008,"[Vágner Carioca 64', Kléo 88'] [Firmino 88']",
+2004-0097,2004,Semifinal,,,2004-08-25,,Sampaio Corrêa,Santa Inês,0,1,,,,,,,RSSSF Brasil,ogol:4941008,,
 2004-0098,2004,Semifinal,,,2004-08-26,,Moto Club,Chapadinha,0,0,,,,,,,RSSSF Brasil,ogol:4941009,,
 2004-0099,2004,Fase final,,,2004-06-09,,São Bento-MA,Moto Club,0,0,,,,,,,RSSSF Brasil,ogol:4940954,,
 2004-0100,2004,Fase final,,,2004-06-14,,Moto Club,São Bento-MA,3,0,,,,,,,RSSSF Brasil,ogol:4940955,,
@@ -3719,7 +3719,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0028,2010,Fase única,,9,2010-09-30,19:30,Imperatriz,Luminense,3,2,,,,,,,RSSSF Brasil,ogol:1380620,,
 2010-0029,2010,Fase única,,9,2010-10-02,14:00,São José-MA,Nacional-MA,0,2,,,,,,,RSSSF Brasil,ogol:1380619,,
 2010-0030,2010,Fase única,,10,2010-10-07,19:30,Sampaio Corrêa,Imperatriz,1,0,,,,,,,RSSSF Brasil,ogol:1380621,,
-2010-0031,2010,Fase única,,10,2010-10-07,19:30,Nacional-MA,Bacabal,,,,,awd,,,,RSSSF Brasil,ogol:1380622,,W.O.: vitória do Nacional-MA; O Bacabal não compareceu e perdeu 6 pontos (3 pela derrota e 3 por não comparecer
+2010-0031,2010,Fase única,,10,2010-10-07,19:30,Nacional-MA,Bacabal,,,,,awd,,,,RSSSF Brasil,ogol:1380622,,W.O.: vitória do Nacional-MA; O Bacabal não compareceu e perdeu 6 pontos (3 pela derrota e 3 por não comparecer)
 2010-0032,2010,Fase única,,11,2010-10-10,15:00,São José-MA,Imperatriz,1,0,,,,,,,RSSSF Brasil,ogol:1380623,,
 2010-0033,2010,Fase única,,11,2010-10-10,17:00,IAPE,Sampaio Corrêa,1,2,,,,,,,RSSSF Brasil,ogol:1380624,,
 2010-0034,2010,Fase única,,12,2010-10-13,15:00,Nacional-MA,Sampaio Corrêa,3,4,,,,,,,RSSSF Brasil,ogol:1380625,,

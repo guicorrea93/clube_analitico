@@ -19,7 +19,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1943-0009,1943,Fase regional,,5,1943-07-08,,Sergipe,Pirambu,3,1,,,,,,,RSSSF Brasil,,,
 1943-0010,1943,Fase regional,,5,1943-07-11,,Palestra-SE,Paulistano-SE,5,4,,,,,,,RSSSF Brasil,,,
 1943-0011,1943,Fase regional,,5,1943-07-18,,Vasco-SE,Cotinguiba,1,5,,,,,,,RSSSF Brasil,,,
-1943-0012,1943,Fase regional,,6,1943-07-25,,Palestra-SE,Pirambu,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1943-0012,1943,Fase regional,,6,1943-07-25,,Palestra-SE,Pirambu,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1943-0013,1943,Fase regional,,6,1943-08-01,,Sergipe,Vasco-SE,2,2,,,,,,,RSSSF Brasil,,,
 1943-0014,1943,Fase regional,,6,1943-08-08,,Paulistano-SE,Cotinguiba,2,1,,,,,,,RSSSF Brasil,,,
 1943-0015,1943,Fase regional,,7,1943-08-15,,Vasco-SE,Pirambu,2,1,,,,,,,RSSSF Brasil,,,
@@ -59,7 +59,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1944-0015,1944,Fase regional,,5,1944-06-18,,Paulistano-SE,Vasco-SE,1,1,,,,,,,RSSSF Brasil,,,
 1944-0016,1944,Fase regional,,6,1944-06-29,,Cotinguiba,Palestra-SE,2,0,,,,,,,RSSSF Brasil,,,
 1944-0017,1944,Fase regional,,6,1944-07-02,,Sergipe,Paulistano-SE,7,1,,,,,,,RSSSF Brasil,,,
-1944-0018,1944,Fase regional,,6,1944-07-08,,Pirambu,Vasco-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Vasco-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1944-0018,1944,Fase regional,,6,1944-07-08,,Pirambu,Vasco-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Vasco-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1944-0019,1944,Fase regional,,7,1944-07-09,,Paulistano-SE,Cotinguiba,0,2,,,,,,,RSSSF Brasil,,,
 1944-0020,1944,Fase regional,,7,1944-07-16,,Vasco-SE,Palestra-SE,4,0,,,,,,,RSSSF Brasil,,,
 1944-0021,1944,Fase regional,,7,1944-07-23,,Pirambu,Sergipe,2,1,,,,,,,RSSSF Brasil,,,
@@ -77,12 +77,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1944-0033,1944,Final,,,1944-12-03,,Ipiranga (Maruim),Vasco-SE,2,5,,,,,,,RSSSF Brasil,,,
 1945-0001,1945,Fase regional,,2,1945-08-05,,Ipiranga (Maruim),Socialista,6,0,,,,,,,RSSSF Brasil,,,
 1945-0002,1945,Fase regional,,2,1945-08-05,,Laranjeiras AC,Riachuelo-SE,1,6,,,,,,,RSSSF Brasil,,,
-1945-0003,1945,Fase regional,,3,1945-08-12,,Laranjeiras AC,Ipiranga (Maruim),,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1945-0004,1945,Fase regional,,3,1945-08-12,,Riachuelo-SE,Socialista,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1945-0003,1945,Fase regional,,3,1945-08-12,,Laranjeiras AC,Ipiranga (Maruim),,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1945-0004,1945,Fase regional,,3,1945-08-12,,Riachuelo-SE,Socialista,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1945-0005,1945,Fase regional,,4,1945-08-19,,Socialista,Laranjeiras AC,1,1,,,,,,,RSSSF Brasil,,,
-1945-0006,1945,Fase regional,,4,1945-08-26,,Ipiranga (Maruim),Riachuelo-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1945-0007,1945,Fase regional,,5,1945-09-02,,Riachuelo-SE,Laranjeiras AC,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1945-0008,1945,Fase regional,,6,1945-09-16,,Ipiranga (Maruim),Laranjeiras AC,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1945-0006,1945,Fase regional,,4,1945-08-26,,Ipiranga (Maruim),Riachuelo-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1945-0007,1945,Fase regional,,5,1945-09-02,,Riachuelo-SE,Laranjeiras AC,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1945-0008,1945,Fase regional,,6,1945-09-16,,Ipiranga (Maruim),Laranjeiras AC,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1945-0009,1945,Fase regional,,6,1945-09-23,,Socialista,Riachuelo-SE,1,3,,,,,,,RSSSF Brasil,,,
 1945-0010,1945,Fase regional,,1,1945-09-30,,Laranjeiras AC,Socialista,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Socialista; postponed from Jul 29 due to rain. Laranjeiras gave away the points.
 1945-0011,1945,Fase regional,,1,1945-09-30,,Riachuelo-SE,Ipiranga (Maruim),2,1,,,,,,,RSSSF Brasil,,,adiado de Jul 29 por causa da chuva
@@ -155,17 +155,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1946-0028,1946,Fase regional,,10,1946-10-27,,Cotinguiba,Sergipe,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Cotinguiba; Sergipe handed away the points as many athletes fell ill
 1946-0029,1946,Fase regional,,10,1946-11-24,,Pirambu,Vasco-SE,1,1,,,,,,,RSSSF Brasil,,,
 1946-0030,1946,Fase regional,,10,1946-12-01,,Paulistano-SE,Palestra-SE,0,3,,,,,,,RSSSF Brasil,,,
-1946-0031,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,2,1946-10-20,,Rio Branco-SE,Propriá,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
-1946-0032,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,1,1946-10-20,,Ipiranga (Maruim),Socialista,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1946-0033,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,4,1946-11-03,,América-SE,Propriá,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do América-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1946-0034,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,3,1946-11-03,,Riachuelo-SE,Socialista,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1946-0031,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,2,1946-10-20,,Rio Branco-SE,Propriá,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
+1946-0032,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,1,1946-10-20,,Ipiranga (Maruim),Socialista,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1946-0033,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,4,1946-11-03,,América-SE,Propriá,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do América-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1946-0034,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,3,1946-11-03,,Riachuelo-SE,Socialista,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
 1946-0035,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,5,1946-11-10,,Propriá,Rio Branco-SE,0,1,,,,,,,RSSSF Brasil,,,
-1946-0036,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,4,1946-11-10,,Laranjeiras AC,Riachuelo-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1946-0037,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,4,1946-11-10,,Socialista,Ipiranga (Maruim),,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1946-0036,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,4,1946-11-10,,Laranjeiras AC,Riachuelo-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1946-0037,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,4,1946-11-10,,Socialista,Ipiranga (Maruim),,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1946-0038,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,6,1946-11-17,,Rio Branco-SE,América-SE,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Rio Branco-SE; América handed away the points
 1946-0039,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,5,1946-11-17,,Ipiranga (Maruim),Riachuelo-SE,7,0,,,,,,,RSSSF Brasil,,,Ipiranga won
-1946-0040,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,6,1946-11-24,,Socialista,Riachuelo-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1946-0041,1946,Fase regional,Divisão do Interior - Final,,1946-12-01,,Rio Branco-SE,Ipiranga (Maruim),,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1946-0040,1946,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,6,1946-11-24,,Socialista,Riachuelo-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1946-0041,1946,Fase regional,Divisão do Interior - Final,,1946-12-01,,Rio Branco-SE,Ipiranga (Maruim),,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Ipiranga (Maruim) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1946-0042,1946,Fase regional,Divisão do Interior - Final,,1946-12-08,,Ipiranga (Maruim),Rio Branco-SE,6,1,,,,,,,RSSSF Brasil,,,
 1946-0043,1946,Final,,,1947-01-26,,Pirambu,Ipiranga (Maruim),5,3,,,,,,,RSSSF Brasil,,,
 1946-0044,1946,Final,,,1947-02-02,,Ipiranga (Maruim),Pirambu,3,4,,,,,,,RSSSF Brasil,,,
@@ -206,7 +206,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1947-0035,1947,Fase regional,,14,1947-11-01,,Sergipe,Vasco-SE,3,1,,,,,,,RSSSF Brasil,,,
 1947-0036,1947,Fase regional,,12,1947-11-09,,Paulistano-SE,Atlântico-SE,3,1,,,,,,,RSSSF Brasil,,,adiado de Sep 20
 1947-0037,1947,Fase regional,,14,1947-12-07,,Paulistano-SE,Cotinguiba,1,1,,,,,,,RSSSF Brasil,,,
-1947-0038,1947,Fase regional,,4,,,Pirambu,Paulistano-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1947-0038,1947,Fase regional,,4,,,Pirambu,Paulistano-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1947-0039,1947,Final,,,1948-02-15,,Pirambu,Riachuelo-SE,1,4,,,,,,,RSSSF Brasil,,,
 1947-0040,1947,Final,,,1948-02-29,,Riachuelo-SE,Pirambu,1,1,,,,,,,RSSSF Brasil,,,
 1947-0041,1947,Final,,,1948-03-07,,Riachuelo-SE,Pirambu,0,3,,,,,,,RSSSF Brasil,,,
@@ -277,8 +277,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1949-0014,1949,Fase regional,,,1949-09-04,,Vasco-SE,Paulistano-SE,3,2,,,,,,,RSSSF Brasil,,,
 1949-0015,1949,Fase regional,,,1949-09-11,,Sergipe,Palestra-SE,3,2,,,,,,,RSSSF Brasil,,,
 1949-0016,1949,Fase regional,,,1949-09-11,,Vasco-SE,Confiança,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Vasco-SE; pontos dados fora de campo; placar de campo 1-1; Confiança lost the points
-1949-0017,1949,Fase regional,,,1949-09-18,,Palestra-SE,Paulistano-SE,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
-1949-0018,1949,Fase regional,,,1949-09-18,,Sergipe,Atlântico-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1949-0017,1949,Fase regional,,,1949-09-18,,Palestra-SE,Paulistano-SE,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
+1949-0018,1949,Fase regional,,,1949-09-18,,Sergipe,Atlântico-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1949-0019,1949,Fase regional,,,1949-09-25,,Sergipe,Pirambu,3,0,,,,,,,RSSSF Brasil,,,
 1949-0020,1949,Fase regional,,,1949-10-09,,Atlântico-SE,Paulistano-SE,2,1,,,,,,,RSSSF Brasil,,,
 1949-0021,1949,Fase regional,,,1949-10-09,,Vasco-SE,Palestra-SE,0,1,,,,,,,RSSSF Brasil,,,
@@ -291,8 +291,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1949-0028,1949,Fase regional,,,1949-11-06,,Vasco-SE,Atlântico-SE,2,2,,,,,,,RSSSF Brasil,,,
 1949-0029,1949,Fase regional,,,1949-11-13,,Palestra-SE,Atlântico-SE,2,0,,,,,,,RSSSF Brasil,,,
 1949-0030,1949,Fase regional,,,1949-11-13,,Paulistano-SE,Confiança,2,0,,,,,,,RSSSF Brasil,,,
-1949-0031,1949,Fase regional,,,1949-11-20,,Palestra-SE,Sergipe,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1949-0032,1949,Fase regional,,,1949-11-20,,Paulistano-SE,Vasco-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Vasco-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1949-0031,1949,Fase regional,,,1949-11-20,,Palestra-SE,Sergipe,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1949-0032,1949,Fase regional,,,1949-11-20,,Paulistano-SE,Vasco-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Vasco-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1949-0033,1949,Fase regional,,,1949-11-27,,Confiança,Vasco-SE,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Vasco-SE; pontos dados fora de campo; placar de campo 5-3; Confiança lost the points
 1949-0034,1949,Fase regional,,,1949-12-04,,Pirambu,Sergipe,3,1,,,,,,,RSSSF Brasil,,,
 1949-0035,1949,Fase regional,,,1949-12-04,,Paulistano-SE,Palestra-SE,2,2,,,,,,,RSSSF Brasil,,,
@@ -404,16 +404,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1951-0061,1951,Final,,,1951-12-02,,Passagem,Confiança,1,7,,,,,,,RSSSF Brasil,,,
 1951-0062,1951,Final,,,1951-12-09,,Passagem,Confiança,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Confiança; Passagem gave away the points of the third match
 1952-0001,1952,Fase regional,,1,1952-04-20,,Vasco-SE,Atlético-SE,6,3,,,,,,,RSSSF Brasil,,,
-1952-0002,1952,Fase regional,,1,1952-04-26,,Confiança,Palestra-SE,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
-1952-0003,1952,Fase regional,,1,1952-04-27,,Cotinguiba,Sergipe,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cotinguiba (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1952-0004,1952,Fase regional,,1,1952-05-03,,Paulistano-SE,Pirambu,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1952-0002,1952,Fase regional,,1,1952-04-26,,Confiança,Palestra-SE,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
+1952-0003,1952,Fase regional,,1,1952-04-27,,Cotinguiba,Sergipe,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cotinguiba (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1952-0004,1952,Fase regional,,1,1952-05-03,,Paulistano-SE,Pirambu,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
 1952-0005,1952,Fase regional,,2,1952-05-10,,Cotinguiba,Atlético-SE,9,3,,,,,,,RSSSF Brasil,,,
 1952-0006,1952,Fase regional,,2,1952-05-11,,Paulistano-SE,Palestra-SE,0,0,,,,,,,RSSSF Brasil,,,
 1952-0007,1952,Fase regional,,2,1952-05-17,,Pirambu,Sergipe,2,2,,,,,,,RSSSF Brasil,,,
 1952-0008,1952,Fase regional,,3,1952-05-18,,Vasco-SE,Cotinguiba,5,1,,,,,,,RSSSF Brasil,,,
 1952-0009,1952,Fase regional,,2,1952-05-22,,Vasco-SE,Confiança,1,1,,,,,,,RSSSF Brasil,,,adiado de May 04
 1952-0010,1952,Fase regional,,3,1952-05-24,,Paulistano-SE,Confiança,1,3,,,,,,,RSSSF Brasil,,,
-1952-0011,1952,Fase regional,,3,1952-05-25,,Pirambu,Atlético-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1952-0011,1952,Fase regional,,3,1952-05-25,,Pirambu,Atlético-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1952-0012,1952,Fase regional,,3,1952-05-31,,Sergipe,Palestra-SE,1,1,,,,,,,RSSSF Brasil,,,
 1952-0013,1952,Fase regional,,4,1952-06-01,,Vasco-SE,Paulistano-SE,1,1,,,,,,,RSSSF Brasil,,,
 1952-0014,1952,Fase regional,,4,1952-06-07,,Pirambu,Cotinguiba,0,1,,,,,,,RSSSF Brasil,,,
@@ -455,7 +455,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1952-0050,1952,Fase regional,,13,1952-10-19,,Cotinguiba,Confiança,0,0,,,,,,,RSSSF Brasil,,,
 1952-0051,1952,Fase regional,,14,1952-11-01,,Pirambu,Confiança,3,2,,,,,,,RSSSF Brasil,,,
 1952-0052,1952,Fase regional,,14,1952-11-09,,Paulistano-SE,Cotinguiba,1,4,,,,,,,RSSSF Brasil,,,
-1952-0053,1952,Fase regional,Divisão do Interior - Final,,1953-03-15,,Riachuelo-SE,Passagem,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1952-0053,1952,Fase regional,Divisão do Interior - Final,,1953-03-15,,Riachuelo-SE,Passagem,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
 1952-0054,1952,Fase regional,Divisão do Interior - Final,,1953-03-22,,Passagem,Riachuelo-SE,2,1,,,,,,,RSSSF Brasil,,,
 1952-0055,1952,Fase regional,Divisão do Interior - Final,,1953-03-29,,Passagem,Riachuelo-SE,2,0,,,,,,,RSSSF Brasil,,,in Aracaju
 1952-0056,1952,Final,,,1953-04-12,,Cotinguiba,Passagem,3,2,,,,,,,RSSSF Brasil,,,
@@ -463,14 +463,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1952-0058,1952,Final,,,1953-04-26,,Passagem,Cotinguiba,3,2,,,,,,,RSSSF Brasil,,,
 1952-0059,1952,Final,,,1953-05-03,,Cotinguiba,Passagem,4,1,,,,,,,RSSSF Brasil,,,
 1953-0001,1953,Fase regional,COUNTRYSIDE DIVISION - CENTER ZONE,,1953-09-06,,Itabaiana,Riachuelo-SE,1,2,,,,,,,RSSSF Brasil,,,
-1953-0002,1953,Fase regional,COUNTRYSIDE DIVISION - CENTER ZONE,,1953-09-13,,Itabaiana,ADM,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1953-0002,1953,Fase regional,COUNTRYSIDE DIVISION - CENTER ZONE,,1953-09-13,,Itabaiana,ADM,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
 1953-0003,1953,Fase regional,COUNTRYSIDE DIVISION - CENTER ZONE,,1953-11-01,,ADM,Itabaiana,3,0,,,,,,,RSSSF Brasil,,,
-1953-0004,1953,Fase regional,COUNTRYSIDE DIVISION - CENTER ZONE,,1953-11-08,,Riachuelo-SE,Itabaiana,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1953-0005,1953,Fase regional,COUNTRYSIDE DIVISION - CENTER ZONE,,1953-11-15,,ADM,Riachuelo-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1953-0006,1953,Fase regional,COUNTRYSIDE DIVISION - CENTER ZONE,,,,Riachuelo-SE,ADM,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do ADM (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1953-0004,1953,Fase regional,COUNTRYSIDE DIVISION - CENTER ZONE,,1953-11-08,,Riachuelo-SE,Itabaiana,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1953-0005,1953,Fase regional,COUNTRYSIDE DIVISION - CENTER ZONE,,1953-11-15,,ADM,Riachuelo-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1953-0006,1953,Fase regional,COUNTRYSIDE DIVISION - CENTER ZONE,,,,Riachuelo-SE,ADM,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do ADM (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1953-0007,1953,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,,1953-09-13,,América-SE,Propriá,1,0,,,,,,,RSSSF Brasil,,,
 1953-0008,1953,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,,1953-09-20,,América-SE,Passagem,0,3,,,,,,,RSSSF Brasil,,,match ended before time due to a massive brawl
-1953-0009,1953,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,,1953-10-25,,Propriá,Passagem,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Propriá (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1953-0009,1953,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,,1953-10-25,,Propriá,Passagem,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Propriá (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1953-0010,1953,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,,1953-11-01,,Propriá,América-SE,2,0,,,,,,,RSSSF Brasil,,,
 1953-0011,1953,Fase regional,COUNTRYSIDE DIVISION - NORTHERN ZONE,,1953-11-15,,Passagem,Propriá,3,2,,,,,,,RSSSF Brasil,,,
 1953-0012,1953,Fase regional,Divisão Principal,1,1953-05-17,,Atlético-SE,Vasco-SE,0,7,,,,,,,RSSSF Brasil,,,
@@ -532,7 +532,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1953-0068,1953,Fase regional,Divisão Principal - Final,,1954-01-24,,Sergipe,Vasco-SE,0,1,,,,,,,RSSSF Brasil,,,
 1953-0069,1953,Fase regional,Divisão Principal - Final,,1954-01-31,,Vasco-SE,Sergipe,2,0,,,,,,,RSSSF Brasil,,,
 1953-0070,1953,Fase regional,Divisão do Interior - Final,,1954-01-31,,Riachuelo-SE,Passagem,3,2,,,,,,,RSSSF Brasil,,,
-1953-0071,1953,Fase regional,Divisão do Interior - Final,,1954-02-14,,Passagem,Riachuelo-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1953-0071,1953,Fase regional,Divisão do Interior - Final,,1954-02-14,,Passagem,Riachuelo-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Riachuelo-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1953-0072,1953,Final,,,1954-03-14,,Vasco-SE,Riachuelo-SE,3,2,,,,,,,RSSSF Brasil,,,
 1953-0073,1953,Final,,,1954-03-21,,Vasco-SE,Riachuelo-SE,0,0,,,,,,,RSSSF Brasil,,,
 1953-0074,1953,Final,,,1954-03-28,,Vasco-SE,Riachuelo-SE,1,0,,,,,,,RSSSF Brasil,,,
@@ -557,36 +557,36 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1954-0019,1954,Fase regional,Divisão Principal - 1º turno,5,1954-07-04,,Confiança,Sergipe,0,0,,,,,,,RSSSF Brasil,,,
 1954-0020,1954,Fase regional,Divisão Principal - 1º turno,5,1954-07-10,,Paulistano-SE,Cotinguiba,2,0,,,,,,,RSSSF Brasil,,,
 1954-0021,1954,Fase regional,Divisão Principal - 1º turno,6,1954-07-11,,Palestra-SE,Pirambu,1,4,,,,,,,RSSSF Brasil,,,
-1954-0022,1954,Fase regional,Divisão Principal - 1º turno,6,1954-07-17,,Atlético-SE,Sergipe,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0023,1954,Fase regional,Divisão Principal - 1º turno,6,1954-07-18,,Vasco-SE,Cotinguiba,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Vasco-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1954-0022,1954,Fase regional,Divisão Principal - 1º turno,6,1954-07-17,,Atlético-SE,Sergipe,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0023,1954,Fase regional,Divisão Principal - 1º turno,6,1954-07-18,,Vasco-SE,Cotinguiba,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Vasco-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1954-0024,1954,Fase regional,Divisão Principal - 1º turno,6,1954-07-24,,Confiança,Paulistano-SE,1,1,,,,,,,RSSSF Brasil,,,
-1954-0025,1954,Fase regional,Divisão Principal - 1º turno,7,1954-07-25,,Palestra-SE,Sergipe,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0026,1954,Fase regional,Divisão Principal - 1º turno,7,1954-08-01,,Atlético-SE,Paulistano-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Paulistano-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1954-0025,1954,Fase regional,Divisão Principal - 1º turno,7,1954-07-25,,Palestra-SE,Sergipe,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0026,1954,Fase regional,Divisão Principal - 1º turno,7,1954-08-01,,Atlético-SE,Paulistano-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Paulistano-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1954-0027,1954,Fase regional,Divisão Principal - 1º turno,7,1954-08-08,,Vasco-SE,Confiança,2,1,,,,,,,RSSSF Brasil,,,
-1954-0028,1954,Fase regional,Divisão Principal - 1º turno - Desempate,,1954-08-22,,Confiança,Paulistano-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Paulistano-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0029,1954,Fase regional,Divisão Principal - 1º turno - Desempate,,1954-09-05,,Sergipe,Paulistano-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Paulistano-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0030,1954,Fase regional,Divisão Principal - 2º turno,1,1954-09-11,,Cotinguiba,Palestra-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Palestra-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0031,1954,Fase regional,Divisão Principal - 2º turno,1,1954-09-12,,Paulistano-SE,Sergipe,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
-1954-0032,1954,Fase regional,Divisão Principal - 2º turno,1,1954-09-18,,Confiança,Pirambu,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0033,1954,Fase regional,Divisão Principal - 2º turno,1,1954-09-19,,Vasco-SE,Atlético-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Vasco-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0034,1954,Fase regional,Divisão Principal - 2º turno,2,1954-09-25,,Paulistano-SE,Palestra-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Palestra-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0035,1954,Fase regional,Divisão Principal - 2º turno,2,1954-09-26,,Confiança,Cotinguiba,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Confiança (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0036,1954,Fase regional,Divisão Principal - 2º turno,2,1954-10-09,,Vasco-SE,Sergipe,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0037,1954,Fase regional,Divisão Principal - 2º turno,2,1954-10-10,,Atlético-SE,Pirambu,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0038,1954,Fase regional,Divisão Principal - 2º turno,3,1954-10-16,,Confiança,Palestra-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Confiança (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0039,1954,Fase regional,Divisão Principal - 2º turno,3,1954-10-17,,Vasco-SE,Paulistano-SE,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
-1954-0040,1954,Fase regional,Divisão Principal - 2º turno,3,1954-10-23,,Atlético-SE,Cotinguiba,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cotinguiba (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0041,1954,Fase regional,Divisão Principal - 2º turno,3,1954-10-24,,Pirambu,Sergipe,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0042,1954,Fase regional,Divisão Principal - 2º turno,4,1954-10-30,,Vasco-SE,Palestra-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Vasco-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0043,1954,Fase regional,Divisão Principal - 2º turno,4,1954-10-31,,Atlético-SE,Confiança,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Confiança (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
-1954-0044,1954,Fase regional,Divisão Principal - 2º turno,4,1954-11-06,,Pirambu,Paulistano-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1954-0028,1954,Fase regional,Divisão Principal - 1º turno - Desempate,,1954-08-22,,Confiança,Paulistano-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Paulistano-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0029,1954,Fase regional,Divisão Principal - 1º turno - Desempate,,1954-09-05,,Sergipe,Paulistano-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Paulistano-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0030,1954,Fase regional,Divisão Principal - 2º turno,1,1954-09-11,,Cotinguiba,Palestra-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Palestra-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0031,1954,Fase regional,Divisão Principal - 2º turno,1,1954-09-12,,Paulistano-SE,Sergipe,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
+1954-0032,1954,Fase regional,Divisão Principal - 2º turno,1,1954-09-18,,Confiança,Pirambu,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0033,1954,Fase regional,Divisão Principal - 2º turno,1,1954-09-19,,Vasco-SE,Atlético-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Vasco-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0034,1954,Fase regional,Divisão Principal - 2º turno,2,1954-09-25,,Paulistano-SE,Palestra-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Palestra-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0035,1954,Fase regional,Divisão Principal - 2º turno,2,1954-09-26,,Confiança,Cotinguiba,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Confiança (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0036,1954,Fase regional,Divisão Principal - 2º turno,2,1954-10-09,,Vasco-SE,Sergipe,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0037,1954,Fase regional,Divisão Principal - 2º turno,2,1954-10-10,,Atlético-SE,Pirambu,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0038,1954,Fase regional,Divisão Principal - 2º turno,3,1954-10-16,,Confiança,Palestra-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Confiança (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0039,1954,Fase regional,Divisão Principal - 2º turno,3,1954-10-17,,Vasco-SE,Paulistano-SE,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
+1954-0040,1954,Fase regional,Divisão Principal - 2º turno,3,1954-10-23,,Atlético-SE,Cotinguiba,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cotinguiba (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0041,1954,Fase regional,Divisão Principal - 2º turno,3,1954-10-24,,Pirambu,Sergipe,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0042,1954,Fase regional,Divisão Principal - 2º turno,4,1954-10-30,,Vasco-SE,Palestra-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Vasco-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0043,1954,Fase regional,Divisão Principal - 2º turno,4,1954-10-31,,Atlético-SE,Confiança,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Confiança (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
+1954-0044,1954,Fase regional,Divisão Principal - 2º turno,4,1954-11-06,,Pirambu,Paulistano-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pirambu (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1954-0045,1954,Fase regional,Divisão Principal - 2º turno,4,1954-11-07,,Sergipe,Cotinguiba,1,1,,,,,,,RSSSF Brasil,,,tie
-1954-0046,1954,Fase regional,Divisão Principal - 2º turno,5,1954-11-20,,Atlético-SE,Palestra-SE,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1954-0046,1954,Fase regional,Divisão Principal - 2º turno,5,1954-11-20,,Atlético-SE,Palestra-SE,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
 1954-0047,1954,Fase regional,Divisão Principal - 2º turno,5,1954-11-21,,Pirambu,Vasco-SE,3,2,,,,,,,RSSSF Brasil,,,
-1954-0048,1954,Fase regional,Divisão Principal - 2º turno,5,1954-11-27,,Sergipe,Confiança,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
-1954-0049,1954,Fase regional,Divisão Principal - 2º turno,5,1954-11-28,,Cotinguiba,Paulistano-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cotinguiba (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1954-0048,1954,Fase regional,Divisão Principal - 2º turno,5,1954-11-27,,Sergipe,Confiança,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
+1954-0049,1954,Fase regional,Divisão Principal - 2º turno,5,1954-11-28,,Cotinguiba,Paulistano-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cotinguiba (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1954-0050,1954,Fase regional,Divisão Principal - 2º turno,6,1954-12-04,,Pirambu,Palestra-SE,1,1,,,,,,,RSSSF Brasil,,,tie
-1954-0051,1954,Fase regional,Divisão Principal - 2º turno,6,1954-12-05,,Sergipe,Atlético-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1954-0051,1954,Fase regional,Divisão Principal - 2º turno,6,1954-12-05,,Sergipe,Atlético-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sergipe (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1954-0052,1954,Fase regional,Divisão Principal - 2º turno,6,1954-12-12,,Paulistano-SE,Confiança,0,2,,,,,,,RSSSF Brasil,,,
 1954-0053,1954,Fase regional,Divisão Principal - 2º turno,7,1954-12-18,,Sergipe,Palestra-SE,1,2,,,,,,,RSSSF Brasil,,,
 1954-0054,1954,Fase regional,Divisão Principal - 2º turno,7,1954-12-19,,Cotinguiba,Pirambu,2,1,,,,,,,RSSSF Brasil,,,
@@ -594,7 +594,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1954-0056,1954,Fase regional,Divisão Principal - 2º turno - Desempate,,1955-01-09,,Pirambu,Confiança,0,0,,,,,,,RSSSF Brasil,,,
 1954-0057,1954,Fase regional,Divisão Principal - Final,,1955-01-23,,Paulistano-SE,Confiança,1,1,,,,,,,RSSSF Brasil,,,
 1954-0058,1954,Fase regional,Divisão Principal - Final,,1955-01-30,,Confiança,Paulistano-SE,1,0,,,,,,,RSSSF Brasil,,,
-1954-0059,1954,Fase regional,Divisão Principal - Final,,1955-02-06,,Confiança,Paulistano-SE,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1954-0059,1954,Fase regional,Divisão Principal - Final,,1955-02-06,,Confiança,Paulistano-SE,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
 1954-0060,1954,Fase regional,Divisão do Interior - Final,,1955-02-20,,Passagem,Riachuelo-SE,2,1,,,,,,,RSSSF Brasil,,,
 1954-0061,1954,Fase regional,Divisão do Interior - Final,,1955-02-27,,Riachuelo-SE,Passagem,1,1,,,,,,,RSSSF Brasil,,,
 1954-0062,1954,Fase regional,Divisão do Interior - Final,,1955-03-06,,Passagem,Riachuelo-SE,3,1,,,,,,,RSSSF Brasil,,,"at Aracaju Stadium, Aracaju"
@@ -662,7 +662,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1956-0057,1956,Fase regional,Divisão Principal - Final,,1957-01-27,,Sergipe,Paulistano-SE,2,1,,,,,,,RSSSF Brasil,,,
 1956-0058,1956,Fase regional,Divisão Principal - Final,,1957-02-03,,Sergipe,Paulistano-SE,1,3,,,,,,,RSSSF Brasil,,,
 1956-0059,1956,Fase regional,Divisão do Interior - Final,,1957-02-03,,América-SE,Santa Cruz-SE,2,0,,,,,,,RSSSF Brasil,,,
-1956-0060,1956,Fase regional,Divisão do Interior - Final,,1957-02-17,,Santa Cruz-SE,América-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Santa Cruz-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1956-0060,1956,Fase regional,Divisão do Interior - Final,,1957-02-17,,Santa Cruz-SE,América-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Santa Cruz-SE (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1956-0061,1956,Fase regional,Divisão do Interior - Final,,1957-02-24,,Santa Cruz-SE,América-SE,1,0,,,,,,,RSSSF Brasil,,,"at Aracaju Stadium, Aracaju"
 1956-0062,1956,Final,,,1957-03-17,,Paulistano-SE,Santa Cruz-SE,1,1,,,,,,,RSSSF Brasil,,,
 1956-0063,1956,Final,,,1957-03-24,,Santa Cruz-SE,Paulistano-SE,1,2,,,,,,,RSSSF Brasil,,,
@@ -675,7 +675,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1957-0006,1957,Fase regional,,,1957-05-04,,Palestra-SE,Vasco-SE,0,3,,,,,,,RSSSF Brasil,,,
 1957-0007,1957,Fase regional,,,1957-05-19,,Confiança,Pirambu,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Pirambu; Confiança abriu mão dos pontos
 1957-0008,1957,Fase regional,,,1957-05-19,,Cotinguiba,Paulistano-SE,1,3,,,,,,,RSSSF Brasil,,,
-1957-0009,1957,Fase regional,,,1957-05-26,,Palestra-SE,Sergipe,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1957-0009,1957,Fase regional,,,1957-05-26,,Palestra-SE,Sergipe,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
 1957-0010,1957,Fase regional,,,1957-05-30,,Confiança,Madureira-SE,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Madureira-SE; postponed from Apr 14. Confiança abriu mão dos pontos
 1957-0011,1957,Fase regional,,,1957-05-30,,Palestra-SE,Cotinguiba,1,4,,,,,,,RSSSF Brasil,,,adiado de Apr 14
 1957-0012,1957,Fase regional,,,1957-06-02,,Confiança,Sergipe,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sergipe; Confiança abriu mão dos pontos
@@ -918,7 +918,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1960-0041,1960,1º Turno,,,1960-11-20,,América-SE,Itabaiana,2,0,,,,,,,RSSSF Brasil,,,
 1960-0042,1960,1º Turno,,,1960-11-20,,Sergipe,Vasco-SE,0,1,,,,,,,RSSSF Brasil,,,
 1960-0043,1960,2º Turno,,,1960-12-04,,América-SE,Paulistano-SE,4,3,,,,,,,RSSSF Brasil,,,
-1960-0044,1960,2º Turno,,,1960-12-04,,Confiança,Vasco-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Confiança (a página diz só quem venceu; conta como vitória sem gols, como o W.O."
+1960-0044,1960,2º Turno,,,1960-12-04,,Confiança,Vasco-SE,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Confiança (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1960-0045,1960,2º Turno,,,1960-12-11,,Cotinguiba,Sergipe,3,2,,,,,,,RSSSF Brasil,,,
 1960-0046,1960,2º Turno,,,1960-12-11,,Propriá,Itabaiana,4,1,,,,,,,RSSSF Brasil,,,
 1960-0047,1960,2º Turno,,,1960-12-18,,América-SE,Propriá,2,2,,,,,,,RSSSF Brasil,,,
@@ -3681,7 +3681,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0074,1992,2º Turno,,,1992-08-09,,União-SE,Itabaiana,1,1,,,,,,,RSSSF Brasil,,,
 1992-0075,1992,2º Turno,,,1992-08-09,,São Cristóvão (Carmópolis),Sergipe,1,2,,,,,,,RSSSF Brasil,,,
 1992-0076,1992,2º Turno,,,1992-08-09,,Confiança,Amadense,1,0,,,,,,,RSSSF Brasil,,,
-1992-0077,1992,2º Turno,,,1992-08-15,,Amadense,Maruinense,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols
+1992-0077,1992,2º Turno,,,1992-08-15,,Amadense,Maruinense,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
 1992-0078,1992,2º Turno,,,1992-08-16,,Itabaiana,Confiança,1,1,,,,,,,RSSSF Brasil,,,
 1992-0079,1992,2º Turno,,,1992-08-16,,São Cristóvão (Carmópolis),União-SE,8,1,,,,,,,RSSSF Brasil,,,
 1992-0080,1992,2º Turno,,,1992-08-16,,Sergipe,Gararu,5,2,,,,,,,RSSSF Brasil,,,

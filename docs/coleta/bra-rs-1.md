@@ -22,112 +22,112 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
 | 1918 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1919 | RSSSF + ogol | 2 | 1 (1) | 6 | 0 | 0 / 0 | Brasil de Pelotas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1920 | RSSSF + ogol | 3 | 3 (3) | 5 | 0 | 0 / 0 | Guarany de Bagé | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1921 | RSSSF + ogol | 4 | 6 (6) | 13 | 8 | 1 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1922 | RSSSF + ogol | 4 | 8 (8) | 25 | 3 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1925 | RSSSF | 11 | 9 (0) | 32 | 0 | 0 / 0 | Bagé | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1926 | RSSSF | 19 | 18 (0) | 104 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1927 | RSSSF | 20 | 15 (0) | 66 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1928 | RSSSF | 14 | 15 (0) | 66 | 3 | 0 / 0 | Americano-RS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1929 | RSSSF | 5 | 4 (0) | 11 | 0 | 0 / 0 | Cruzeiro-RS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1930 | RSSSF | 6 | 4 (0) | 20 | 0 | 0 / 0 | Pelotas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1931 | RSSSF | 12 | 13 (0) | 56 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1932 | RSSSF | 6 | 5 (0) | 31 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1933 | RSSSF | 11 | 9 (0) | 54 | 0 | 0 / 0 | São Paulo-RS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1934 | RSSSF | 14 | 12 (0) | 38 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1935 | RSSSF | 20 | 23 (0) | 126 | 0 | 0 / 0 | Farroupilha | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1936 | RSSSF | 11 | 12 (0) | 64 | 0 | 0 / 0 | Rio Grande | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1937 | RSSSF | 11 | 14 (0) | 63 | 0 | 0 / 0 | Grêmio Santanense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1938 | RSSSF | 11 | 13 (0) | 52 | 0 | 0 / 0 | Guarany de Bagé | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1939 | RSSSF | 12 | 18 (0) | 68 | 8 | 0 / 0 | FC Riograndense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1940 | RSSSF | 12 | 10 (0) | 49 | 3 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1941 | RSSSF | 8 | 10 (0) | 63 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1942 | RSSSF | 7 | 7 (0) | 49 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1943 | RSSSF | 5 | 6 (0) | 39 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1944 | RSSSF | 5 | 6 (0) | 31 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1945 | RSSSF | 4 | 6 (0) | 32 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1946 | RSSSF | 5 | 5 (0) | 24 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1947 | RSSSF | 8 | 11 (0) | 51 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1948 | RSSSF | 8 | 8 (0) | 40 | 40 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1949 | RSSSF | 5 | 8 (0) | 34 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1950 | RSSSF | 8 | 18 (0) | 70 | 0 | 1 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1951 | RSSSF | 3 | 6 (0) | 22 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1952 | RSSSF | 4 | 12 (0) | 41 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1953 | RSSSF | 4 | 9 (0) | 41 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1954 | RSSSF | 3 | 6 (0) | 15 | 0 | 0 / 0 | Renner | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1955 | RSSSF | 5 | 12 (0) | 37 | 3 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1956 | RSSSF | 5 | 8 (0) | 30 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1957 | RSSSF | 5 | 10 (0) | 39 | 11 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1958 | RSSSF | 5 | 11 (0) | 28 | 6 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1959 | RSSSF | 4 | 12 (0) | 39 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1960 | RSSSF | 5 | 15 (0) | 65 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1961 | RSSSF | 12 | 132 (0) | 461 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1962 | RSSSF | 13 | 122 (0) | 323 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1963 | RSSSF | 12 | 131 (0) | 332 | 0 | 0 / 1 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1964 | RSSSF | 12 | 131 (0) | 346 | 0 | 1 / 2 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1919 | RSSSF + ogol | 2 | 1 (1) | 6 | 0 | 0 / 0 | Brasil de Pelotas | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1920 | RSSSF + ogol | 3 | 3 (3) | 5 | 0 | 0 / 0 | Guarany de Bagé | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1921 | RSSSF + ogol | 4 | 6 (6) | 13 | 8 | 1 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1922 | RSSSF + ogol | 4 | 8 (8) | 25 | 3 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1925 | RSSSF | 11 | 9 (0) | 32 | 0 | 0 / 0 | Bagé | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1926 | RSSSF | 19 | 18 (0) | 104 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1927 | RSSSF | 20 | 15 (0) | 66 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1928 | RSSSF | 14 | 15 (0) | 66 | 3 | 0 / 0 | Americano-RS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1929 | RSSSF | 5 | 4 (0) | 11 | 0 | 0 / 0 | Cruzeiro-RS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1930 | RSSSF | 6 | 4 (0) | 20 | 0 | 0 / 0 | Pelotas | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1931 | RSSSF | 12 | 13 (0) | 56 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1932 | RSSSF | 6 | 5 (0) | 31 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1933 | RSSSF | 11 | 9 (0) | 54 | 0 | 0 / 0 | São Paulo-RS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1934 | RSSSF | 14 | 12 (0) | 38 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1935 | RSSSF | 20 | 23 (0) | 126 | 0 | 0 / 0 | Farroupilha | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1936 | RSSSF | 11 | 12 (0) | 64 | 0 | 0 / 0 | Rio Grande | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1937 | RSSSF | 11 | 14 (0) | 63 | 0 | 0 / 0 | Grêmio Santanense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1938 | RSSSF | 11 | 13 (0) | 52 | 0 | 0 / 0 | Guarany de Bagé | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1939 | RSSSF | 12 | 18 (0) | 68 | 8 | 0 / 0 | FC Riograndense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1940 | RSSSF | 12 | 10 (0) | 49 | 3 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1941 | RSSSF | 8 | 10 (0) | 63 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1942 | RSSSF | 7 | 7 (0) | 49 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1943 | RSSSF | 5 | 6 (0) | 39 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1944 | RSSSF | 5 | 6 (0) | 31 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1945 | RSSSF | 4 | 6 (0) | 32 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1946 | RSSSF | 5 | 5 (0) | 24 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1947 | RSSSF | 8 | 11 (0) | 51 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1948 | RSSSF | 8 | 8 (0) | 40 | 40 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1949 | RSSSF | 5 | 8 (0) | 34 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1950 | RSSSF | 8 | 18 (0) | 70 | 0 | 1 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1951 | RSSSF | 3 | 6 (0) | 22 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1952 | RSSSF | 4 | 12 (0) | 41 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1953 | RSSSF | 4 | 9 (0) | 41 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1954 | RSSSF | 3 | 6 (0) | 15 | 0 | 0 / 0 | Renner | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1955 | RSSSF | 5 | 12 (0) | 37 | 3 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1956 | RSSSF | 5 | 8 (0) | 30 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1957 | RSSSF | 5 | 10 (0) | 39 | 11 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1958 | RSSSF | 5 | 11 (0) | 28 | 6 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1959 | RSSSF | 4 | 12 (0) | 39 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1960 | RSSSF | 5 | 15 (0) | 65 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1961 | RSSSF | 12 | 132 (0) | 461 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1962 | RSSSF | 13 | 122 (0) | 323 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1963 | RSSSF | 12 | 131 (0) | 332 | 0 | 0 / 1 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1964 | RSSSF | 12 | 131 (0) | 346 | 0 | 1 / 2 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1965 | RSSSF + ogol | 12 | 132 (132) | 346 | 0 | 1 / 0 | Grêmio | RSSSF (classificação geral publicada) |
-| 1966 | RSSSF | 12 | 131 (0) | 307 | 0 | 0 / 1 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1966 | RSSSF | 12 | 131 (0) | 307 | 0 | 0 / 1 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1967 | RSSSF | 12 | 132 (0) | 309 | 0 | 0 / 1 | Grêmio | RSSSF (classificação geral publicada) |
-| 1968 | RSSSF | 19 | 175 (0) | 449 | 0 | 0 / 3 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1969 | RSSSF | 18 | 199 (0) | 486 | 0 | 2 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1970 | Futebol Nacional | 18 | 234 (0) | 478 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1971 | RSSSF | 26 | 352 (0) | 818 | 0 | 1 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1972 | RSSSF | 25 | 200 (0) | 382 | 0 | 3 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF | 22 | 322 (0) | 609 | 0 | 1 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 16 | 178 (0) | 358 | 0 | 0 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1975 | RSSSF | 33 | 327 (0) | 672 | 4 | 8 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1976 | RSSSF | 32 | 324 (0) | 699 | 0 | 6 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1977 | RSSSF + ogol | 24 | 311 (311) | 611 | 25 | 5 / 3 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1978 | Futebol Nacional + ogol | 21 | 417 (243) | 833 | 342 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1979 | Futebol Nacional + ogol | 20 | 499 (437) | 1003 | 6 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1980 | RSSSF + ogol | 16 | 270 (270) | 513 | 0 | 1 / 2 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1981 | RSSSF + ogol | 12 | 187 (187) | 371 | 0 | 5 / 5 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1982 | RSSSF + ogol | 12 | 162 (162) | 326 | 7 | 0 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1983 | RSSSF + ogol | 12 | 193 (193) | 322 | 0 | 0 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1984 | RSSSF + ogol | 14 | 344 (344) | 601 | 0 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF + ogol | 14 | 182 (182) | 364 | 0 | 2 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF + ogol | 14 | 194 (194) | 425 | 0 | 2 / 2 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1987 | RSSSF + ogol | 14 | 237 (237) | 457 | 0 | 1 / 6 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF + ogol | 14 | 183 (127) | 349 | 5 | 3 / 5 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1989 | RSSSF + ogol | 14 | 189 (133) | 392 | 0 | 0 / 18 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF + ogol | 14 | 197 (195) | 404 | 0 | 1 / 7 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1991 | RSSSF + ogol | 20 | 217 (217) | 449 | 0 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF + ogol | 22 | 257 (257) | 541 | 0 | 2 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1993 | RSSSF + ogol | 24 | 335 (335) | 713 | 0 | 7 / 6 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1968 | RSSSF | 19 | 175 (0) | 449 | 0 | 0 / 3 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1969 | RSSSF | 18 | 199 (0) | 486 | 0 | 2 / 2 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1970 | Futebol Nacional | 18 | 234 (0) | 478 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1971 | RSSSF | 26 | 352 (0) | 818 | 0 | 1 / 3 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1972 | RSSSF | 25 | 200 (0) | 382 | 0 | 3 / 2 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1973 | RSSSF | 22 | 322 (0) | 609 | 0 | 1 / 2 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1974 | RSSSF | 16 | 178 (0) | 358 | 0 | 0 / 2 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1975 | RSSSF | 33 | 327 (0) | 672 | 4 | 8 / 3 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1976 | RSSSF | 32 | 324 (0) | 699 | 0 | 6 / 3 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1977 | RSSSF + ogol | 24 | 311 (311) | 611 | 25 | 5 / 3 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1978 | Futebol Nacional + ogol | 21 | 417 (243) | 833 | 342 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1979 | Futebol Nacional + ogol | 20 | 499 (437) | 1003 | 6 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1980 | RSSSF + ogol | 16 | 270 (270) | 513 | 0 | 1 / 2 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1981 | RSSSF + ogol | 12 | 187 (187) | 371 | 0 | 5 / 5 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1982 | RSSSF + ogol | 12 | 162 (162) | 326 | 7 | 0 / 3 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1983 | RSSSF + ogol | 12 | 193 (193) | 322 | 0 | 0 / 2 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1984 | RSSSF + ogol | 14 | 344 (344) | 601 | 0 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1985 | RSSSF + ogol | 14 | 182 (182) | 364 | 0 | 2 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1986 | RSSSF + ogol | 14 | 194 (194) | 425 | 0 | 2 / 2 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1987 | RSSSF + ogol | 14 | 237 (237) | 457 | 0 | 1 / 6 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1988 | RSSSF + ogol | 14 | 183 (127) | 349 | 5 | 3 / 5 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1989 | RSSSF + ogol | 14 | 189 (133) | 392 | 0 | 0 / 18 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1990 | RSSSF + ogol | 14 | 197 (195) | 404 | 0 | 1 / 7 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1991 | RSSSF + ogol | 20 | 217 (217) | 449 | 0 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1992 | RSSSF + ogol | 22 | 257 (257) | 541 | 0 | 2 / 2 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1993 | RSSSF + ogol | 24 | 335 (335) | 713 | 0 | 7 / 6 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1994 | RSSSF + ogol | 23 | 506 (506) | 1062 | 0 | 0 / 1 | Internacional | RSSSF (classificação geral publicada) |
-| 1995 | RSSSF + ogol | 24 | 320 (30) | 770 | 0 | 1 / 6 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF + ogol | 27 | 217 (117) | 542 | 0 | 4 / 10 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 28 | 275 (245) | 820 | 0 | 4 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF + ogol | 27 | 189 (189) | 487 | 0 | 6 / 1 | Juventude | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF + ogol | 30 | 226 (225) | 582 | 0 | 11 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 17 | 142 (142) | 410 | 0 | 4 / 3 | Caxias | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 17 | 136 (136) | 389 | 0 | 0 / 4 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 17 | 174 (170) | 507 | 0 | 8 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 18 | 200 (200) | 566 | 0 | 1 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 18 | 222 (222) | 624 | 624 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 18 | 116 (116) | 318 | 318 | 5 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 18 | 116 (116) | 337 | 0 | 6 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 18 | 152 (152) | 428 | 0 | 5 / 2 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 16 | 126 (126) | 376 | 0 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF + ogol | 24 | 320 (30) | 770 | 0 | 1 / 6 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1996 | RSSSF + ogol | 27 | 217 (117) | 542 | 0 | 4 / 10 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1997 | RSSSF + ogol | 28 | 275 (245) | 820 | 0 | 4 / 3 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1998 | RSSSF + ogol | 27 | 189 (189) | 487 | 0 | 6 / 1 | Juventude | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1999 | RSSSF + ogol | 30 | 226 (225) | 582 | 0 | 11 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2000 | RSSSF + ogol | 17 | 142 (142) | 410 | 0 | 4 / 3 | Caxias | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2001 | RSSSF + ogol | 17 | 136 (136) | 389 | 0 | 0 / 4 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2002 | RSSSF + ogol | 17 | 174 (170) | 507 | 0 | 8 / 2 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2003 | RSSSF + ogol | 18 | 200 (200) | 566 | 0 | 1 / 2 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2004 | RSSSF + ogol | 18 | 222 (222) | 624 | 624 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2005 | RSSSF + ogol | 18 | 116 (116) | 318 | 318 | 5 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2006 | RSSSF + ogol | 18 | 116 (116) | 337 | 0 | 6 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2007 | RSSSF + ogol | 18 | 152 (152) | 428 | 0 | 5 / 2 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2008 | RSSSF + ogol | 16 | 126 (126) | 376 | 0 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2009 | RSSSF + ogol | 16 | 134 (134) | 407 | 404 | 3 / 2 | Internacional | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 16 | 136 (136) | 450 | 0 | 4 / 2 | Grêmio | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 16 | 135 (136) | 408 | 389 | 4 / 1 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2012 | RSSSF + ogol | 16 | 136 (136) | 364 | 153 | 6 / 1 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 16 | 134 (134) | 285 | 112 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 16 | 128 (128) | 311 | 308 | 2 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 16 | 135 (136) | 408 | 389 | 4 / 1 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2012 | RSSSF + ogol | 16 | 136 (136) | 364 | 153 | 6 / 1 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2013 | RSSSF + ogol | 16 | 134 (134) | 285 | 112 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2014 | RSSSF + ogol | 16 | 128 (128) | 311 | 308 | 2 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2015 | RSSSF + ogol | 16 | 130 (130) | 268 | 0 | 2 / 0 | Internacional | RSSSF (classificação geral publicada) |
 | 2016 | RSSSF + ogol | 14 | 101 (101) | 255 | 251 | 2 / 0 | Internacional | RSSSF (classificação geral publicada) |
-| 2017 | RSSSF + ogol | 12 | 80 (80) | 168 | 168 | 8 / 0 | Novo Hamburgo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 12 | 80 (80) | 174 | 169 | 8 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2019 | RSSSF + ogol | 12 | 80 (80) | 179 | 174 | 8 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 12 | 74 (74) | 162 | 157 | 5 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 12 | 80 (80) | 168 | 168 | 8 / 0 | Novo Hamburgo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2018 | RSSSF + ogol | 12 | 80 (80) | 174 | 169 | 8 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2019 | RSSSF + ogol | 12 | 80 (80) | 179 | 174 | 8 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2020 | RSSSF + ogol | 12 | 74 (74) | 162 | 157 | 5 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2021 | RSSSF + ogol | 12 | 72 (72) | 180 | 173 | 2 / 0 | Grêmio | RSSSF (classificação geral publicada) |
-| 2022 | RSSSF + ogol | 12 | 72 (72) | 149 | 0 | 2 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 12 | 72 (72) | 149 | 0 | 2 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2023 | RSSSF + ogol | 12 | 72 (72) | 158 | 158 | 2 / 0 | Grêmio | RSSSF (classificação geral publicada) |
 | 2024 | RSSSF + ogol | 12 | 76 (76) | 165 | 155 | 1 / 1 | Grêmio | RSSSF (classificação geral publicada) |
-| 2025 | ogol | 12 | 72 (72) | 165 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2026 | ogol | 12 | 64 (64) | 146 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2025 | ogol | 12 | 72 (72) | 165 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2026 | ogol | 12 | 64 (64) | 146 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 
 ## Conferência e correções, ano a ano
 

@@ -277,7 +277,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1995,Primeira fase,Grupo 6,2,RIO BRANCO-ES,Rio Branco-ES,6,3,0,3,6,8,9,https://rsssfbrasil.com/tablesae/br1995l3.htm
 1995,Primeira fase,Grupo 6,3,ESTRELA(ES),Estrela do Norte,6,2,3,1,7,5,9,https://rsssfbrasil.com/tablesae/br1995l3.htm
 1995,Primeira fase,Grupo 6,4,CAMPO GRANDE,Campo Grande-RJ,6,1,2,3,3,6,5,https://rsssfbrasil.com/tablesae/br1995l3.htm
-1995,Primeira fase,Grupo 7,1,INTERCAP(TO),Paraíso,4,2,1,1,2,1,7,https://rsssfbrasil.com/tablesae/br1995l3.htm
+1995,Primeira fase,Grupo 7,1,INTERCAP(TO),Intercap,4,2,1,1,2,1,7,https://rsssfbrasil.com/tablesae/br1995l3.htm
 1995,Primeira fase,Grupo 7,2,GURUPI(TO),Gurupi,4,2,0,2,4,3,6,https://rsssfbrasil.com/tablesae/br1995l3.htm
 1995,Primeira fase,Grupo 7,3,KABURE(TO),Kaburé,4,1,1,2,2,4,4,https://rsssfbrasil.com/tablesae/br1995l3.htm
 1995,Primeira fase,Grupo 8,1,GAMA(DF),Gama,6,3,2,1,5,1,11,https://rsssfbrasil.com/tablesae/br1995l3.htm
@@ -683,7 +683,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1999,Primeira fase,Grupo D,3,Villa Nova,Villa Nova-MG,10,5,3,2,13,10,18,https://rsssfbrasil.com/tablesae/br1999l3.htm
 1999,Primeira fase,Grupo D,4,Anapolina,Anapolina,10,4,2,4,11,9,14,https://rsssfbrasil.com/tablesae/br1999l3.htm
 1999,Primeira fase,Grupo D,5,Goiânia,Goiânia,10,2,2,6,8,15,8,https://rsssfbrasil.com/tablesae/br1999l3.htm
-1999,Primeira fase,Grupo D,6,Dom Pedro II,Dom Pedro,10,0,2,8,6,21,2,https://rsssfbrasil.com/tablesae/br1999l3.htm
+1999,Primeira fase,Grupo D,6,Dom Pedro II,Real Brasília,10,0,2,8,6,21,2,https://rsssfbrasil.com/tablesae/br1999l3.htm
 1999,Primeira fase,Grupo E,1,Americano,Americano-RJ,10,6,2,2,13,8,20,https://rsssfbrasil.com/tablesae/br1999l3.htm
 1999,Primeira fase,Grupo E,2,Juventus,Juventus-SP,10,5,2,3,10,8,17,https://rsssfbrasil.com/tablesae/br1999l3.htm
 1999,Primeira fase,Grupo E,3,Atlético-GO,Atlético-GO,10,4,2,4,15,11,14,https://rsssfbrasil.com/tablesae/br1999l3.htm
@@ -748,7 +748,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2001,Primeira fase,Grupo H,1,Ipatinga,Ipatinga,12,7,3,2,22,9,24,https://rsssfbrasil.com/tablesae/br2001l3.htm
 2001,Primeira fase,Grupo H,2,Uberlândia,Uberlândia,12,7,3,2,20,13,24,https://rsssfbrasil.com/tablesae/br2001l3.htm
 2001,Primeira fase,Grupo H,3,Villa Nova,Villa Nova-MG,12,4,6,2,14,6,18,https://rsssfbrasil.com/tablesae/br2001l3.htm
-2001,Primeira fase,Grupo H,4,Atlético/TC-MG,Atl. Três Corações,12,4,3,5,11,18,15,https://rsssfbrasil.com/tablesae/br2001l3.htm
+2001,Primeira fase,Grupo H,4,Atlético/TC-MG,Atlético Três Corações,12,4,3,5,11,18,15,https://rsssfbrasil.com/tablesae/br2001l3.htm
 2001,Primeira fase,Grupo H,5,Mamoré,Mamoré,12,2,6,4,14,19,12,https://rsssfbrasil.com/tablesae/br2001l3.htm
 2001,Primeira fase,Grupo H,6,Tupi,Tupi,12,2,5,5,13,17,11,https://rsssfbrasil.com/tablesae/br2001l3.htm
 2001,Primeira fase,Grupo H,7,Uberaba,Uberaba,12,1,4,7,16,28,7,https://rsssfbrasil.com/tablesae/br2001l3.htm
@@ -1355,7 +1355,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2008,Primeira fase,Grupo 9,2,Mixto,Mixto,6,2,3,1,11,8,9,https://rsssfbrasil.com/tablesae/br2008l3.htm
 2008,Primeira fase,Grupo 9,3,Operário,Operário-MS,6,1,4,1,3,5,7,https://rsssfbrasil.com/tablesae/br2008l3.htm
 2008,Primeira fase,Grupo 9,4,Águia Negra,Águia Negra,6,0,1,5,4,15,1,https://rsssfbrasil.com/tablesae/br2008l3.htm
-2008,Primeira fase,Grupo 10,1,Dom Pedro II,Dom Pedro,6,2,3,1,8,8,9,https://rsssfbrasil.com/tablesae/br2008l3.htm
+2008,Primeira fase,Grupo 10,1,Dom Pedro II,Real Brasília,6,2,3,1,8,8,9,https://rsssfbrasil.com/tablesae/br2008l3.htm
 2008,Primeira fase,Grupo 10,2,Itumbiara,Itumbiara,6,2,2,2,6,5,8,https://rsssfbrasil.com/tablesae/br2008l3.htm
 2008,Primeira fase,Grupo 10,3,Anápolis,Anápolis,6,2,2,2,7,11,8,https://rsssfbrasil.com/tablesae/br2008l3.htm
 2008,Primeira fase,Grupo 10,4,Legião,Legião,6,2,1,3,12,10,7,https://rsssfbrasil.com/tablesae/br2008l3.htm
@@ -1401,7 +1401,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2008,Segunda fase,Grupo 20,4,Itabuna,Itabuna-BA,6,2,1,3,9,16,7,https://rsssfbrasil.com/tablesae/br2008l3.htm
 2008,Segunda fase,Grupo 21,1,Atlético-GO,Atlético-GO,6,5,0,1,22,9,15,https://rsssfbrasil.com/tablesae/br2008l3.htm
 2008,Segunda fase,Grupo 21,2,Mixto,Mixto,6,2,1,3,7,8,7,https://rsssfbrasil.com/tablesae/br2008l3.htm
-2008,Segunda fase,Grupo 21,3,Dom Pedro II,Dom Pedro,6,2,1,3,9,12,7,https://rsssfbrasil.com/tablesae/br2008l3.htm
+2008,Segunda fase,Grupo 21,3,Dom Pedro II,Real Brasília,6,2,1,3,9,12,7,https://rsssfbrasil.com/tablesae/br2008l3.htm
 2008,Segunda fase,Grupo 21,4,Itumbiara,Itumbiara,6,2,0,4,8,17,6,https://rsssfbrasil.com/tablesae/br2008l3.htm
 2008,Segunda fase,Grupo 22,1,Guaratinguetá,Guaratinguetá,6,4,1,1,9,4,13,https://rsssfbrasil.com/tablesae/br2008l3.htm
 2008,Segunda fase,Grupo 22,2,Duque de Caxias,Duque de Caxias,6,4,0,2,8,7,12,https://rsssfbrasil.com/tablesae/br2008l3.htm

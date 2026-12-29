@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 128, de 1916 LSP a 2026; sem nenhum jogo: 1916 LSP, 1917 LSP, 1918 LSP, 1918 DPET, 1919 LSP, 1919 LST, 1920 LST, 1921 LSP, 1921 LPSA, 1922 LSP, 1922 LPSA, 1923 LPSA, 1924 LPET, 1924 LPST, 1925 LPET, 1925 LPST, 1926 LPET, 1926 LPST, 1927 LPET, 1927 LPST, 1928 LPET, 1928 LPST, 1929 LPET, 1929 LPST, 1930 LPET, 1930 LPST, 1931 LPET, 1931 LPST, 1932 LPST, 1933 LPST, 1934 LPST, 1935 LPET, 1935 LPST, 1936 LPST, 1937 LPET, 1937 LPST, 1938 LPET, 1938 LPST, 1939 LPET, 1939 LPST, 1940 LPET, 1940 LTET, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1951, 1952, 1953, 1954, 1956, 1957, 1958, 1959, 1966, 1967, 1968, 1969, 1972, 1979, 1982, 1985, 1992, 1993, 1994.
-- **Jogos:** 3658; **gols:** 9967; **gols com autor:** 2287 (23%); **cartões:** 0.
+- **Jogos:** 3658; **gols:** 9967; **gols com autor:** 2333 (23%); **cartões:** 0.
 - **Clubes:** 39; **artilheiros:** 77 temporadas com artilheiro (87 linhas, com empates).
 - **Classificação final:** 58 temporadas; **rodada a rodada:** 24 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1171 linhas.
@@ -38,7 +38,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 454 | 100% | 0% | 23% | 0% | 0% | 0% | 15% | 0.0 |
 | 1980s | 620 | 100% | 0% | 15% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 548 | 100% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 746 | 100% | 12% | 69% | 0% | 0% | 0% | 28% | 0.0 |
+| 2000s | 746 | 100% | 12% | 69% | 0% | 0% | 0% | 30% | 0.0 |
 | 2010s | 584 | 100% | 96% | 86% | 0% | 0% | 0% | 53% | 0.0 |
 | 2020s | 350 | 100% | 82% | 63% | 0% | 0% | 0% | 85% | 0.0 |
 

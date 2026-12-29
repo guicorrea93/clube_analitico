@@ -100,6 +100,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1990-0057,Caxias,David,86,,normal,RSSSF
 1990-0057,Ponte Preta,Junior,8,,normal,RSSSF
 1990-0059,América-SP,Cleomar,64,,normal,RSSSF
+1990-0064,Bangu,Serginho,,,normal,RSSSF
+1990-0064,Paraná,Adoilson,,,normal,RSSSF
 1990-0066,América-RN,Marquinhos Capivara,,,normal,RSSSF
 1990-0066,Fortaleza,Marquinhos Pitombeira,,,normal,RSSSF
 1992-0021,Tuna Luso,Ageu,,,normal,RSSSF
@@ -127,6 +129,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1992-0122,Tuna Luso,Manelão,90,,normal,RSSSF
 1992-0122,Tuna Luso,Juninho,90,4,normal,RSSSF
 1992-0122,Fluminense-BA,Ronaldo,87,,normal,RSSSF
+1997-0201,Goiânia,Hélio,,,normal,RSSSF
+1997-0220,Goiânia,Rodrigo,,,normal,RSSSF
+1997-0220,Goiânia,Fabrício,,,normal,RSSSF
+1997-0220,Goiânia,Edgar,,,normal,RSSSF
+1997-0220,Tocantinópolis,Paulão,,,normal,RSSSF
 1999-0002,Rio Negro-AM,Bezerra,,,normal,RSSSF
 1999-0005,Rio Negro-AM,Gláucio,35,,normal,RSSSF
 1999-0005,Rio Negro-AM,Marquito,55,,normal,RSSSF
@@ -265,6 +272,28 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0177,América-SP,Cris,87,,normal,RSSSF
 1999-0179,Rio Branco-PR,Pachequinho,59,,normal,RSSSF
 1999-0179,Figueirense,Alexandre Rosa,10,,normal,RSSSF
+1999-0181,Figueirense,Rogério Seves,7,,normal,RSSSF
+1999-0181,Figueirense,Rogério Seves,25,,normal,RSSSF
+1999-0181,Figueirense,Fernandes,75,,normal,RSSSF
+1999-0181,Rio Negro-AM,Mael,82,,normal,RSSSF
+1999-0182,Náutico,Marco Antônio,,,normal,RSSSF
+1999-0182,Náutico,Alex Carioca,,,normal,RSSSF
+1999-0182,Náutico,Luís Carlos,,,normal,RSSSF
+1999-0187,Figueirense,Fernandes,10,,normal,RSSSF
+1999-0187,Figueirense,Zé Renato,87,,normal,RSSSF
+1999-0188,Náutico,Rômulo,,,normal,RSSSF
+1999-0191,Caxias,Titi,81,,penalti,RSSSF
+1999-0191,Caxias,Luiz Américo,85,,normal,RSSSF
+1999-0191,Caxias,Ivair,90,2,normal,RSSSF
+1999-0194,São Raimundo,Delmo,35,,normal,RSSSF
+1999-0197,Caxias,Delmer,75,,normal,RSSSF
+1999-0197,Caxias,Gil Baiano,88,,normal,RSSSF
+1999-0197,Caxias,Sarandi,90,4,normal,RSSSF
+1999-0200,São Raimundo,Issac,,,normal,RSSSF
+1999-0200,São Raimundo,Delmo,,,normal,RSSSF
+1999-0200,São Raimundo,Delmo,,,normal,RSSSF
+1999-0200,São Raimundo,Marcelo Araxá,,,normal,RSSSF
+1999-0200,Brasil de Pelotas,Evandro Barbosa,,,normal,RSSSF
 1999-0213,Fluminense,Roni,,,normal,RSSSF
 1999-0213,Fluminense,Yan,,,normal,RSSSF
 1999-0213,Náutico,Célio Jacaré,,,normal,RSSSF
@@ -320,15 +349,38 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0122,River-PI,Esquerdinha,,,normal,RSSSF
 2002-0122,Maranhão,Rodrigo,,,penalti,RSSSF
 2002-0122,Maranhão,Jully,,,normal,RSSSF
+2002-0180,Tocantins-MA,Alan,,,normal,RSSSF
+2002-0180,Ferroviário-CE,Guedinho,,,normal,RSSSF
+2002-0180,Ferroviário-CE,Guedinho,,,normal,RSSSF
 2002-0194,Atlético Roraima,Ronaldo,,,normal,RSSSF
+2002-0196,Ferroviário-CE,Ricardo Baiano,,,normal,RSSSF
+2002-0196,Ferroviário-CE,Danilo,,,normal,RSSSF
+2002-0196,Ferroviário-CE,Danilo,,,normal,RSSSF
+2002-0196,Ferroviário-CE,Reginaldo França,,,normal,RSSSF
+2002-0196,Ferroviário-CE,Reginaldo França,,,normal,RSSSF
+2002-0196,Ferroviário-CE,Arildo,,,normal,RSSSF
+2002-0196,Ferroviário-CE,Guedinho,,,normal,RSSSF
 2002-0204,Olaria,Arinelson,,,normal,RSSSF
 2002-0204,Atlético-GO,Ricardinho,,,normal,RSSSF
 2002-0206,Rio Branco-SP,Nei Júnior,,,normal,RSSSF
 2002-0207,Iraty,Luciano,,,normal,RSSSF
+2002-0211,River-PI,Esquerdinha,,,normal,RSSSF
+2002-0211,River-PI,Lira,,,normal,RSSSF
+2002-0211,River-PI,Wagner,,,normal,RSSSF
+2002-0211,Ferroviário-CE,Reginaldo França,,,normal,RSSSF
+2002-0211,Ferroviário-CE,Guedinho,,,normal,RSSSF
+2002-0214,Marília,Renato Santiago,,,normal,RSSSF
+2002-0214,Marília,Adeilson,,,normal,RSSSF
 2002-0217,Ipatinga,Alex Rossi,,,normal,RSSSF
 2002-0217,Ipatinga,Cristian,,,normal,RSSSF
+2002-0219,Ferroviário-CE,Danilo,,,normal,RSSSF
+2002-0219,Ferroviário-CE,Reginaldo França,,,normal,RSSSF
 2002-0221,Brasiliense,Wellington Dias,,,normal,RSSSF
 2002-0221,Brasiliense,Diano,,,normal,RSSSF
+2002-0222,Rio Branco-SP,Nei Júnior,,,normal,RSSSF
+2002-0222,Rio Branco-SP,Lucas,,,normal,RSSSF
+2002-0222,Marília,Nei Bala,,,normal,RSSSF
+2002-0222,Marília,Renato Santiago,,,normal,RSSSF
 2003-0002,CFA,Klebert,,,normal,RSSSF
 2003-0005,Nacional-AM,Joca,,,normal,RSSSF
 2003-0005,Nacional-AM,Paulão,,,normal,RSSSF
@@ -496,8 +548,23 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0210,São Gonçalo-RN,Paulinho Macaiba,,,normal,RSSSF
 2003-0210,Campinense,Neto,,,normal,RSSSF
 2003-0210,Campinense,Rodrigo Tabata,,,normal,RSSSF
+2003-0227,Viana,Marcélio,36,,normal,RSSSF
+2003-0227,Viana,Marcélio,84,,normal,RSSSF
+2003-0228,Chapadinha,Jean,85,,normal,RSSSF
+2003-0228,Imperatriz,Perez,15,,normal,RSSSF
+2003-0239,Estrela do Norte,Eraldo,,,normal,RSSSF
+2003-0239,Estrela do Norte,Nem,,,normal,RSSSF
+2003-0239,Bragantino,Daniel,,,normal,RSSSF
+2003-0239,Bragantino,Daniel,,,normal,RSSSF
+2003-0254,Viana,Marcélio,46,,normal,RSSSF
+2003-0254,Sampaio Corrêa,Silva,57,,normal,RSSSF
+2003-0255,Imperatriz,Fabinho Paulista,61,,penalti,RSSSF
+2003-0255,Imperatriz,Tupã,79,,normal,RSSSF
+2003-0255,Chapadinha,Serginho,44,,normal,RSSSF
 2003-0262,Juazeiro,Janilson,,,normal,RSSSF
 2003-0262,Juazeiro,Lelé] -,,,normal,RSSSF
+2003-0266,Bragantino,Celinho,,,penalti,RSSSF
+2003-0266,Bragantino,Reginaldo,,,normal,RSSSF
 2004-0016,Estrela do Norte,Hércules,,,normal,RSSSF
 2004-0016,Estrela do Norte,Paulinho,,,normal,RSSSF
 2004-0016,Serra,Índio,,,normal,RSSSF
@@ -553,8 +620,112 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0159,Sergipe,Hamilton,,,normal,RSSSF
 2004-0160,Atlético-BA,Hailton,,,normal,RSSSF
 2004-0160,Atlético-BA,Marcos Neves,,,normal,RSSSF
+2004-0173,Palmas,Edeir Ferreira,24,,normal,RSSSF
+2004-0173,Palmas,Edeir Ferreira,60,,normal,RSSSF
+2004-0173,Palmas,Leandro,43,,normal,RSSSF
+2004-0173,Palmas,João de Deus,54,,normal,RSSSF
+2004-0173,União-MT,Welyvon,32,,normal,RSSSF
+2004-0173,União-MT,Diogo Galvão,64,,normal,RSSSF
+2004-0177,Itacuruba,Marcelo,38,,normal,RSSSF
+2004-0177,Itacuruba,Alan,43,,normal,RSSSF
+2004-0177,Treze,Renato,13,,normal,RSSSF
+2004-0177,Treze,Cal,85,,normal,RSSSF
+2004-0178,Campinense,Fabiano,20,,normal,RSSSF
+2004-0178,Porto-PE,José Silva,34,,normal,RSSSF
+2004-0178,Porto-PE,Helênio,49,,normal,RSSSF
+2004-0178,Porto-PE,Arlindo,71,,normal,RSSSF
+2004-0180,Sergipe,Carlos Julião,7,,normal,RSSSF
+2004-0180,Sergipe,Alisson,66,,normal,RSSSF
+2004-0180,Villa Nova-MG,Mateus Souza,18,,normal,RSSSF
+2004-0181,Rio Branco-SP,Carlo,49,,normal,RSSSF
+2004-0182,Portuguesa Santista,Rodrigão,29,,normal,RSSSF
+2004-0183,Novo Hamburgo,Dinei,32,,normal,RSSSF
+2004-0183,Novo Hamburgo,Odair,64,,normal,RSSSF
+2004-0183,Novo Hamburgo,Odair,68,,normal,RSSSF
+2004-0183,Iraty,Tiago,58,,normal,RSSSF
+2004-0184,Hermann Aichinger,Manulo,73,,normal,RSSSF
+2004-0184,Hermann Aichinger,Fabrício,84,,normal,RSSSF
+2004-0184,Canoas,Jeferson,71,,normal,RSSSF
+2004-0187,União-MT,Diogo,,,normal,RSSSF
+2004-0187,Palmas,Leandro,,,normal,RSSSF
+2004-0187,Palmas,Moacri,,,normal,RSSSF
 2004-0190,Limoeiro,Marciano,4,,normal,RSSSF
 2004-0190,Limoeiro,Júnior Ferreira,67,,normal,RSSSF
+2004-0191,Treze,Tiago Freitas,85,,normal,RSSSF
+2004-0191,Itacuruba,Alan,78,,normal,RSSSF
+2004-0192,Porto-PE,Téo,19,,normal,RSSSF
+2004-0192,Porto-PE,Marcelo Tamandaré,84,,normal,RSSSF
+2004-0192,Campinense,Beto,40,,normal,RSSSF
+2004-0193,Confiança,Carlos Henrique,70,,normal,RSSSF
+2004-0194,Villa Nova-MG,Lucas,28,,normal,RSSSF
+2004-0194,Villa Nova-MG,Araújo,34,,normal,RSSSF
+2004-0195,Atlético Sorocaba,Luciano Henrique,3,,normal,RSSSF
+2004-0195,Atlético Sorocaba,Ricardo Xavier,43,,normal,RSSSF
+2004-0195,Atlético Sorocaba,Sorato,56,,normal,RSSSF
+2004-0195,Rio Branco-SP,Wilson Goiano,31,,normal,RSSSF
+2004-0195,Rio Branco-SP,Ludemar,54,,normal,RSSSF
+2004-0196,União Barbarense,Adriano Iversen,6,,normal,RSSSF
+2004-0196,União Barbarense,Frontini,22,,normal,RSSSF
+2004-0196,União Barbarense,Frontini,47,,normal,RSSSF
+2004-0196,União Barbarense,Jorginho,85,,normal,RSSSF
+2004-0196,Portuguesa Santista,Kerlen,63,,normal,RSSSF
+2004-0197,Iraty,Gian Carlo,27,,normal,RSSSF
+2004-0197,Iraty,Gian Carlo,84,,normal,RSSSF
+2004-0198,Canoas,Rivaldo,6,,normal,RSSSF
+2004-0198,Canoas,Márcio,50,,normal,RSSSF
+2004-0198,Hermann Aichinger,Ricardo,18,,normal,RSSSF
+2004-0198,Hermann Aichinger,Adriano,51,,normal,RSSSF
+2004-0199,Ceilândia,Gilson,56,,normal,RSSSF
+2004-0199,Ceilândia,Anderson,76,,normal,RSSSF
+2004-0199,CRAC,Márcio Luis,31,,normal,RSSSF
+2004-0199,CRAC,Cristiano,49,,normal,RSSSF
+2004-0200,CENE,Júlio César,50,,normal,RSSSF
+2004-0202,Americano-RJ,Carlinhos,41,,normal,RSSSF
+2004-0202,Americano-RJ,Washington,46,,normal,RSSSF
+2004-0202,Americano-RJ,Washington,90,5,normal,RSSSF
+2004-0202,Americano-RJ,Léo Santos,57,,normal,RSSSF
+2004-0202,Americano-RJ,Ernandes,86,,normal,RSSSF
+2004-0202,CENE,Alex,22,,normal,RSSSF
+2004-0202,CENE,Edmílson,56,,normal,RSSSF
+2004-0203,Grêmio Coariense,Diego,5,,normal,RSSSF
+2004-0203,Grêmio Coariense,Marinho,38,,normal,RSSSF
+2004-0203,Grêmio Coariense,Marinho,90,,normal,RSSSF
+2004-0203,Rio Branco-AC,Jiuliano,25,,normal,RSSSF
+2004-0205,Sampaio Corrêa,Jean Carlos,30,,normal,RSSSF
+2004-0205,Sampaio Corrêa,Jean Carlos,65,,normal,RSSSF
+2004-0205,Sampaio Corrêa,Ilderlando,34,,normal,RSSSF
+2004-0205,Limoeiro,Joãozinho,52,,normal,RSSSF
+2004-0205,Limoeiro,Paloma,54,,normal,RSSSF
+2004-0206,Porto-PE,Márcio,37,,normal,RSSSF
+2004-0206,Treze,Cléber,23,,normal,RSSSF
+2004-0206,Treze,Da Silva,68,,normal,RSSSF
+2004-0207,Villa Nova-MG,Micão,72,,normal,RSSSF
+2004-0207,Villa Nova-MG,Éverton,75,,normal,RSSSF
+2004-0208,União Barbarense,Frontini,23,,normal,RSSSF
+2004-0208,União Barbarense,Chico Marcelo,90,,normal,RSSSF
+2004-0209,Iraty,Lulinha,77,,normal,RSSSF
+2004-0210,Rio Branco-AC,Doca,13,,normal,RSSSF
+2004-0210,Rio Branco-AC,Rosiê,68,,normal,RSSSF
+2004-0210,Rio Branco-AC,Juliano César,79,,normal,RSSSF
+2004-0210,Grêmio Coariense,Ediglê,45,1,normal,RSSSF
+2004-0212,Limoeiro,Marciano,11,,normal,RSSSF
+2004-0212,Limoeiro,Paloma,48,,normal,RSSSF
+2004-0212,Sampaio Corrêa,Válber,83,,normal,RSSSF
+2004-0213,Treze,Renato Peixe,5,,normal,RSSSF
+2004-0213,Porto-PE,Élder,25,,normal,RSSSF
+2004-0213,Porto-PE,Téo,60,,normal,RSSSF
+2004-0214,Confiança,Jéferson,,,normal,RSSSF
+2004-0214,Confiança,Matheus,,,normal,RSSSF
+2004-0215,União Barbarense,Frontini,37,,normal,RSSSF
+2004-0215,União Barbarense,Chico Marcelo,78,,normal,RSSSF
+2004-0215,União Barbarense,Brenner,89,,normal,RSSSF
+2004-0215,Rio Branco-SP,Jonas,81,,penalti,RSSSF
+2004-0216,Hermann Aichinger,Fabrício,28,,normal,RSSSF
+2004-0216,Hermann Aichinger,Biro-Biro,89,,normal,RSSSF
+2004-0216,Iraty,Giancarlo,56,,normal,RSSSF
+2004-0222,União Barbarense,Frontini,75,,normal,RSSSF
+2004-0226,União Barbarense,Frontini,13,,normal,RSSSF
+2004-0226,Iraty,Giancarlo,28,,normal,RSSSF
 2005-0001,Nacional-AM,Reginaldo Paulista,7,,normal,RSSSF
 2005-0001,Nacional-AM,Reginaldo Paulista,18,,normal,RSSSF
 2005-0001,Nacional-AM,Elmo,67,,normal,RSSSF
@@ -607,7 +778,52 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0186,Serra,Betinho,,,normal,RSSSF
 2005-0186,Serra,Índio,,,penalti,RSSSF
 2005-0186,Serra,Paulo Roberto,,,normal,RSSSF
+2005-0187,América-RN,Joelan,,,normal,RSSSF
+2005-0187,América-RN,Paulinho Marília,,,normal,RSSSF
+2005-0187,Ferroviário-CE,Zandonayde,,,normal,RSSSF
+2005-0188,Serra,Alex,,,normal,RSSSF
+2005-0188,Serra,Zéilton,,,contra,RSSSF
+2005-0188,Serra,Betinho,,,normal,RSSSF
+2005-0188,Serra,Índio,,,normal,RSSSF
+2005-0188,Atlético Sorocaba,Renato Santiago,,,normal,RSSSF
+2005-0188,Atlético Sorocaba,Márcio Rocha,,,normal,RSSSF
+2005-0188,Atlético Sorocaba,Anderson,,,normal,RSSSF
+2005-0202,São Raimundo-PA,Silvan,32,,normal,RSSSF
+2005-0202,São Raimundo-PA,Tiririca,88,,normal,RSSSF
+2005-0202,Nacional-AM,Elmo,14,,normal,RSSSF
+2005-0202,Nacional-AM,Márcio Griggio,56,,normal,RSSSF
+2005-0205,Ferroviário-CE,Moré,,,penalti,RSSSF
+2005-0205,Ferroviário-CE,Raul,,,normal,RSSSF
+2005-0205,Ferroviário-CE,Raul,,,normal,RSSSF
+2005-0205,América-RN,Paulinho Marília,,,normal,RSSSF
+2005-0205,América-RN,Paulinho Macaíba,,,normal,RSSSF
+2005-0205,América-RN,Roni,,,normal,RSSSF
+2005-0206,Atlético Sorocaba,Júlio César,67,,normal,RSSSF
+2005-0206,Atlético Sorocaba,Kim,89,,normal,RSSSF
+2005-0206,Serra,Índio,40,,normal,RSSSF
+2005-0218,Nacional-AM,Elmo,30,,normal,RSSSF
+2005-0218,Nacional-AM,Cláudio,60,,normal,RSSSF
+2005-0218,Nacional-AM,Márcio Griggio,72,,normal,RSSSF
+2005-0218,Nacional-AM,Delmo,83,,normal,RSSSF
+2005-0218,São Raimundo-PA,Tinha,55,,normal,RSSSF
+2005-0219,Vila Aurora,Zumbi,6,,penalti,RSSSF
+2005-0219,Vila Aurora,Zumbi,86,,normal,RSSSF
+2005-0219,Vila Aurora,Moreno,12,,normal,RSSSF
+2005-0219,Vila Aurora,Joel,70,,normal,RSSSF
+2005-0219,Nacional-AM,Esquerdinha,34,,penalti,RSSSF
+2005-0219,Nacional-AM,Esquerdinha,66,,normal,RSSSF
+2005-0219,Nacional-AM,Reginaldo,64,,normal,RSSSF
+2005-0227,Nacional-AM,Henrique,5,,normal,RSSSF
+2005-0227,Nacional-AM,Cláudio,27,,normal,RSSSF
+2005-0227,Nacional-AM,Reginaldo Paulista,75,,normal,RSSSF
+2005-0227,Vila Aurora,Tirony,7,,normal,RSSSF
+2005-0227,Vila Aurora,Zumbi,55,,normal,RSSSF
 2005-0231,Treze,Jones] -,,,normal,RSSSF
+2005-0237,América-RN,Roni,,,normal,RSSSF
+2005-0237,América-RN,Leandro Sena,,,normal,RSSSF
+2005-0241,Treze,Adelmo,,,normal,RSSSF
+2005-0241,Treze,Mauricio,,,penalti,RSSSF
+2005-0241,América-RN,Leandro Sena,,,normal,RSSSF
 2005-0243,América-RN,Paulinho Kobayashi,60,,normal,RSSSF
 2005-0243,América-RN,André Leonel,63,,normal,RSSSF
 2005-0243,Ipatinga,Anderson,22,,normal,RSSSF

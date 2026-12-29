@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 39, de 1981 a 2026.
-- **Jogos:** 8703; **gols:** 21226; **gols com autor:** 6055 (29%); **cartões:** 0.
+- **Jogos:** 8703; **gols:** 21226; **gols com autor:** 6271 (30%); **cartões:** 0.
 - **Clubes:** 379; **artilheiros:** 34 temporadas com artilheiro (46 linhas, com empates).
 - **Classificação final:** 39 temporadas; **rodada a rodada:** 0 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1963 linhas.
@@ -32,8 +32,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|
 | 1980s | 438 | 100% | 5% | 0% | 10% | 0% | 1% | 7% | 0.0 |
-| 1990s | 1857 | 100% | 64% | 28% | 0% | 0% | 0% | 5% | 0.0 |
-| 2000s | 3144 | 100% | 25% | 78% | 0% | 0% | 0% | 7% | 0.0 |
+| 1990s | 1857 | 100% | 64% | 28% | 0% | 0% | 0% | 6% | 0.0 |
+| 2000s | 3144 | 100% | 25% | 78% | 0% | 0% | 0% | 10% | 0.0 |
 | 2010s | 1772 | 100% | 100% | 51% | 55% | 53% | 0% | 69% | 0.0 |
 | 2020s | 1492 | 100% | 100% | 68% | 43% | 43% | 0% | 69% | 0.0 |
 
@@ -184,6 +184,7 @@ Registradas nos módulos de `coleta/bra-serie-c/`; cada uma também aparece no r
 
 ### Clube trocado pelo ogol numa temporada (código -> código) (`importar.CORRIGE_OGOL`)
 
+- **1995 · 3293:** [rs-to1-intercap] D-192 A: o 'Paraíso' do ogol em 1995 é o Intercap do Tocantinense
 - **1981 · 3333:** [2541] o ogol liga o Matsubara de 1981 ao J. Malucelli (fundado em 1994); a RSSSF traz a SE Matsubara, de Cambará
 - **2003 · 3307:** [3306] o Ituiutaba EC de 2003 (hoje Boa Esporte) aparece no ogol em dois cadastros (revisão SC-012)
 - **2002 · 15723:** [3500] o Tubarão de 2002 é o Tubarão FC (1992-2005); o CA Tubarão do ogol foi fundado em 2005 (revisão CL-002)
@@ -210,10 +211,10 @@ Registradas nos módulos de `coleta/bra-serie-c/`; cada uma também aparece no r
 
 ### Nome da página casado à mão com o clube (`importar.NOME_MANUAL`)
 
-- **1995 · Intercap:** [3293] o Intercap, de Paraíso do Tocantins, é o 'Paraíso' do ogol (mesmos jogos e placares)
-- **1995 · INTERCAP(TO):** [3293] o Intercap, de Paraíso do Tocantins, é o 'Paraíso' do ogol (mesmos jogos e placares)
-- **1995 · Intercap(TO):** [3293] o Intercap, de Paraíso do Tocantins, é o 'Paraíso' do ogol (mesmos jogos e placares)
-- **1995 · Intercap-TO:** [3293] o Intercap, de Paraíso do Tocantins, é o 'Paraíso' do ogol (mesmos jogos e placares)
+- **1995 · Intercap:** [rs-to1-intercap] D-192 A: o Intercap de 1995, de Paraíso do Tocantins, é o do Tocantinense, à parte do Paraíso do ogol
+- **1995 · INTERCAP(TO):** [rs-to1-intercap] D-192 A: o Intercap de 1995, de Paraíso do Tocantins, é o do Tocantinense, à parte do Paraíso do ogol
+- **1995 · Intercap(TO):** [rs-to1-intercap] D-192 A: o Intercap de 1995, de Paraíso do Tocantins, é o do Tocantinense, à parte do Paraíso do ogol
+- **1995 · Intercap-TO:** [rs-to1-intercap] D-192 A: o Intercap de 1995, de Paraíso do Tocantins, é o do Tocantinense, à parte do Paraíso do ogol
 - **1995 · ARAGUAINENSE(TO):** [276477] União Atlética Araguainense, como no ogol
 - **1995 · Araguainense:** [276477] União Atlética Araguainense, como no ogol
 - **1995 · OPERARIO(MT):** [36613] o Operário de Várzea Grande de 1995 é o 'CEOV Operário' do ogol

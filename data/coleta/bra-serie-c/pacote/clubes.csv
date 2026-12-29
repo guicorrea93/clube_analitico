@@ -28,10 +28,10 @@ Aparecidense,GO,Aparecida de Goiânia,BRA,ogol:Aparecidense:2022-2024|rsssf:Apar
 Araguaína,TO,Araguaína,BRA,ogol:Araguaína:2006-2011|rsssf:Araguaína:2006-2011
 Araçatuba,SP,Araçatuba,BRA,ogol:Araçatuba:1995|rsssf:ARACATUBA(SP):1995|rsssf:Aracatuba(SP):1995|rsssf:Araçatuba:1995
 Athletic Club,MG,São João Del Rei,BRA,ogol:Athletic-MG:2024|rsssf:Athletic:2024
-Atl. Três Corações,MG,Três Corações,BRA,ogol:Atl. Três Corações:2001|rsssf:Atlético/TC:2001
 Atlético Cearense,CE,Fortaleza,BRA,ogol:Atlético Cearense:2022|rsssf:Atlético-CE:2022
 Atlético Roraima,RR,Boa Vista,BRA,ogol:Atlético Roraima:1995-2004|rsssf:ATLETICO RORAIMA(RR):1995|rsssf:Atlético Roraima:2002-2004|rsssf:Roraima:1995
 Atlético Sorocaba,SP,Sorocaba,BRA,ogol:Atlético Sorocaba:1994-2005|rsssf:Atl. Sorocaba:1994|rsssf:Atlético:2004|rsssf:Atlético Sorocaba:1995-2005|rsssf:Sorocaba(SP):1997
+Atlético Três Corações,MG,Três Corações,BRA,ogol:Atl. Três Corações:2001|rsssf:Atlético/TC:2001
 Atlético-AC,AC,Rio Branco,BRA,ogol:Atlético-AC:1992-2019|rsssf:Atlético Acreano:1995|rsssf:Atlético-AC:1992|rsssf:Atlético/AC:2018
 Atlético-BA,BA,Alagoinhas,BRA,ogol:Atlético-BA:1981-2008|rsssf:Atlético:1981-2004|rsssf:Atlético BA:1981|rsssf:Atlético-BA:2007-2008
 Atlético-GO,GO,Goiânia,BRA,bola:Atlético-GO:2000|ogol:Atlético Goianiense:1990-2008|rsssf:ATLETICO(GO):1995|rsssf:Atletico(GO):1995|rsssf:Atlético:1990-2006|rsssf:Atlético Cajazeirense:2001-2007|rsssf:Atlético-GO:1992-2008
@@ -115,7 +115,6 @@ Democrata-GV,MG,Governador Valadares,BRA,ogol:Democrata-GV:2007|rsssf:Democrata:
 Democrata-SL,MG,Sete Lagoas,BRA,ogol:Democrata-SL:1995|rsssf:Democrata/SL:1995
 Desportiva-ES,ES,Cariacica,BRA,bola:Desportiva:1987|ogol:Desportiva Capixaba:2003|ogol:Desportiva Ferroviária:1988|rsssf:Desportiva:1988-2003
 Dom Bosco-MT,MT,Cuiabá,BRA,ogol:Dom Bosco:1981|rsssf:Dom Bosco:1981
-Dom Pedro,DF,Núcleo Bandeirante,BRA,bola:Dom Pedro II:2000|ogol:Dom Pedro:1999-2008|rsssf:Dom Pedro II:1999-2008
 Douradense,MS,Dourados,BRA,ogol:Douradense:1988|rsssf:Douradense:1988
 Duque de Caxias,RJ,Duque de Caxias,BRA,ogol:Duque de Caxias:2008-2014|rsssf:Duque de Caxias:2008-2012|rsssf:Duque de Caxias-RJ:2013-2014
 Duque de Caxias-MA,MA,Caxias,BRA,ogol:Duque de Caxias-MA:1995|rsssf:Duque de Caxias:1995
@@ -173,6 +172,7 @@ Imperatriz,MA,Imperatriz,BRA,bola:Imperatriz:1987|ogol:Imperatriz:1995-2020|rsss
 Independência,AC,Rio Branco,BRA,ogol:Independência-AC:1995-2005|rsssf:INDEPENDENCIA(AC):1995|rsssf:Independência:1995-2005
 Inter de Limeira,SP,Limeira,BRA,bola:Internacional-SP:2000|ogol:Inter de Limeira:1995-2026|rsssf:INTER(SP):1995|rsssf:Internacional:2002-2003|rsssf:Internacional(SP):1997|rsssf:Internacional-SP:1995-2003
 Inter de Santa Maria,RS,Santa Maria,BRA,bola:Internacional-SM:2000|ogol:Inter SM:1988-2008|rsssf:Inter/SM:2008|rsssf:Internacional:1988|rsssf:Internacional(RS):1997
+Intercap,TO,Paraíso do Tocantins,BRA,rsssf:INTERCAP(TO):1995|rsssf:Intercap:1995|rsssf:Intercap(TO):1995|rsssf:Intercap-TO:1995
 Ipatinga,MG,Ipatinga,BRA,bola:Ipatinga:2000|ogol:Ipatinga:2001-2013|rsssf:Ipatinga:2001-2011|rsssf:Ipatinga-MG:2013
 Ipitanga,BA,Senhor do Bonfim,BRA,ogol:Ipitanga:2005-2006|rsssf:Ipitanga:2005-2006
 Iraty,PR,Irati,BRA,ogol:Iraty:2001-2005|rsssf:Iraty:2001-2005
@@ -250,7 +250,6 @@ Palmeiras Nordeste,BA,Feira de Santana,BRA,ogol:Palmeiras Nordeste:2002|rsssf:Pa
 Paranavaí,PR,Paranavaí,BRA,ogol:Paranavaí:1981-2007|rsssf:Paranavaí:1981-2007
 Paranoá,DF,"Paranoá, Brasília",BRA,ogol:Paranoá:2005|rsssf:Paranoá:2005
 Paraná,PR,Curitiba,BRA,ogol:Paraná:1990-2021|rsssf:Paraná:1990-2021
-Paraíso,TO,Paraíso,BRA,ogol:Paraíso:1995|rsssf:INTERCAP(TO):1995|rsssf:Intercap:1995|rsssf:Intercap(TO):1995|rsssf:Intercap-TO:1995
 Parnaíba,PI,Parnaíba,BRA,ogol:Parnahyba:2004-2005|rsssf:Parnahyba:2004-2005
 Passo Fundo,RS,Passo Fundo,BRA,ogol:Passo Fundo:2001|rsssf:Passo Fundo:2001
 Pauferrense,RN,Pau dos Ferros,BRA,ogol:Pauferrense:1996|rsssf:Pauferrense:1996
@@ -277,6 +276,7 @@ Pouso Alegre,MG,Pouso Alegre,BRA,ogol:Pouso Alegre:2023|rsssf:Pouso Alegre-MG:20
 Poções,BA,Poções,BRA,ogol:Poções:2007|rsssf:Poções:2007
 Progresso-RR,RR,Mucajaí,BRA,ogol:Progresso:2008|ogol:Progresso-RR:1995-1997|rsssf:Progresso:1995-2008|rsssf:Progresso(RR):1997
 Quixadá,CE,Quixadá,BRA,ogol:Quixadá:1997|rsssf:Quixadá(CE):1997
+Real Brasília,DF,Núcleo Bandeirante,BRA,bola:Dom Pedro II:2000|ogol:Dom Pedro:1999-2008|rsssf:Dom Pedro II:1999-2008
 Real-GO,GO,Itumbiara,BRA,ogol:Real-GO:2001|rsssf:Real:2001
 Remo,PA,Belém,BRA,ogol:Remo:2005-2024|rsssf:Remo:2005-2024|rsssf:Remo-PA:2020-2023|rsssf:Remo/PA:2016-2018
 Retrô FC,PE,Camaragibe,BRA,ogol:Retrô FC:2025|rsssf:Retrô/PE:2025

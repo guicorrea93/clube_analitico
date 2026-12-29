@@ -38,20 +38,20 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 | 1987 Azul |  | 24 | 92 (0) | 160 | 0 | 7 / 0 | Americano-RJ | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1987 Branco |  | 24 | 92 (0) | 193 | 0 | 7 / 0 | Operário-MS | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF + ogol | 43 | 202 (202) | 414 | 36 | 19 / 1 | União São João | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF + ogol | 30 | 74 (74) | 143 | 38 | 7 / 0 | Atlético-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF + ogol | 30 | 74 (74) | 143 | 40 | 7 / 0 | Atlético-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF + ogol | 31 | 122 (122) | 254 | 25 | 5 / 4 | Tuna Luso | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF + ogol | 41 | 178 (178) | 397 | 0 | 11 / 1 | GE Novorizontino | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF + ogol | 107 | 384 (384) | 863 | 0 | 32 / 2 | XV de Piracicaba | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF + ogol | 59 | 227 (227) | 598 | 0 | 15 / 1 | Vila Nova-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 64 | 260 (259) | 634 | 0 | 16 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 64 | 260 (259) | 634 | 5 | 16 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 65 | 388 (387) | 1035 | 0 | 15 / 0 | Avaí | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF + ogol | 36 | 224 (224) | 615 | 174 | 5 / 2 | Fluminense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF + ogol | 36 | 224 (224) | 615 | 196 | 5 / 2 | Fluminense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2000 |  | 53 | 398 (0) | 1092 | 0 | 16 / 0 | J.Malucelli | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 65 | 412 (412) | 1124 | 0 | 15 / 0 | Paulista | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 61 | 244 (244) | 595 | 28 | 16 / 1 | Brasiliense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 93 | 340 (340) | 825 | 169 | 27 / 2 | Ituano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 60 | 238 (238) | 603 | 57 | 17 / 0 | União Barbarense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 63 | 254 (254) | 696 | 81 | 16 / 1 | Remo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 61 | 244 (244) | 595 | 51 | 16 / 1 | Brasiliense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 93 | 340 (340) | 825 | 184 | 27 / 2 | Ituano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 60 | 238 (238) | 603 | 161 | 17 / 0 | União Barbarense | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 63 | 254 (254) | 696 | 126 | 16 / 1 | Remo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 63 | 386 (386) | 1059 | 37 | 27 / 2 | Criciúma | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 64 | 392 (392) | 1026 | 29 | 25 / 4 | Bragantino | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 63 | 386 (386) | 1065 | 0 | 27 / 2 | Atlético-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |

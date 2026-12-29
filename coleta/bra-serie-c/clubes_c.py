@@ -102,7 +102,7 @@ def banco() -> dict[str, dict]:
 
 
 # códigos de clubes que só aparecem nas edições do Bola n@ Área (1987 e 2000): a ficha vem do cadastro comum
-CODIGOS_EXTRA: set[str] = set()
+CODIGOS_EXTRA: set[str] = {"rs-to1-intercap"}   # o Intercap do Tocantinense, na Série C de 1995 (D-192)
 
 
 @lru_cache(maxsize=1)

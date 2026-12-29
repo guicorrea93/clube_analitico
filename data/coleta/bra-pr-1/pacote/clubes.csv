@@ -78,9 +78,9 @@ Juventus-PR,PR,Curitiba,BRA,rsssf:Juventus:1938-1950
 Londrina,PR,Londrina,BRA,fn:Londrina:1980-1996|ogol:Londrina:2001-2026|rsssf:LONDRINA:1992-2025|rsssf:LONDRINA EC:2024|rsssf:Londrina:1959-2026
 MAC,PR,,BRA,rsssf:MAC:1990
 Mandaguari,PR,Mandaguari,BRA,rsssf:Mandaguari:1959-1965
-Maringá,PR,Maringá,BRA,fn:Maringá FC:1996|ogol:Maringá:2014-2026|rsssf:MARINGÁ:2024-2025|rsssf:MARINGÁ FC:2024|rsssf:Maringá:2014-2026|rsssf:Maringá F. C:2023
+Maringá,PR,Maringá,BRA,ogol:Maringá:2014-2026|rsssf:MARINGÁ:2024-2025|rsssf:MARINGÁ FC:2024|rsssf:Maringá:2014-2026|rsssf:Maringá F. C:2023
 Maringá Atlético,PR,Maringá,BRA,rsssf:Maringá Atlético:1991
-Maringá FC 1995,PR,Maringá,BRA,rsssf:Maringá:1997-1998
+Maringá FC 1995,PR,Maringá,BRA,fn:Maringá FC:1996|rsssf:Maringá:1997-1998
 Matarazzo,PR,Antonina,BRA,rsssf:Matarazzo:1935-1948
 Matsubara,PR,Cambará,BRA,fn:Matsubara:1980-1996|rsssf:MATSUBARA:1992-1993|rsssf:Matsubara:1977-1999
 Mixto Bordô,PR,Telêmaco Borba,BRA,rsssf:Mixto Bordô:1991-1997
@@ -129,8 +129,8 @@ Sertaneja,PR,Sertaneja,BRA,rsssf:Sertaneja:1962-1963
 São Joseense,PR,São José dos Pinhais,BRA,ogol:São Joseense:2022-2026|rsssf:SÃO JOSEENSE:2025|rsssf:SÃO-JOSEENSE:2024|rsssf:São Joseense:2026|rsssf:São-Joseense:2022|rsssf:Sãojoseense:2023
 São Paulo-PR,PR,Londrina,BRA,rsssf:São Paulo:1964-1967
 Tavorense,PR,Joaquim Távora,BRA,rsssf:Tavorense:1961-1962
-Toledo,PR,Toledo,BRA,fn:Toledo EC:1996|fn:Toledo FC:1980|ogol:Toledo:2006-2021|rsssf:TCW:2006|rsssf:Toledo:2012-2021|rsssf:Toledo CW:2008-2016|rsssf:Toledo Colônia:2014
-Toledo FC,PR,Toledo,BRA,rsssf:TOLEDO:1992-1993|rsssf:Toledo:1979-1997|rsssf:Toledo F. C:1981
+Toledo,PR,Toledo,BRA,ogol:Toledo:2006-2021|rsssf:TCW:2006|rsssf:Toledo:2012-2021|rsssf:Toledo CW:2008-2016|rsssf:Toledo Colônia:2014
+Toledo FC,PR,Toledo,BRA,fn:Toledo EC:1996|fn:Toledo FC:1980|rsssf:TOLEDO:1992-1993|rsssf:Toledo:1979-1997|rsssf:Toledo F. C:1981
 Umuarama,PR,Umuarama,BRA,fn:Umuarama FC:1980|rsssf:UMUARAMA:1992-1993|rsssf:Umuarama:1973-1991
 Universal-PR,PR,Curitiba,BRA,fn:Universal SC:1924|rsssf:Universal:1923-1925
 União Bandeirante,PR,Bandeirantes,BRA,fn:União Bandeirante:1980-1996|ogol:União Bandeirante:2001-2006|rsssf:U. Bandeirante:1972-1983|rsssf:UNIÃO BANDEIRANTE:1992-1993|rsssf:União Bandeirante:1965-2006

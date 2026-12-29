@@ -27,8 +27,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1919 | RSSSF | 3 | 4 (0) | 16 | 0 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1920 | RSSSF | 4 | 6 (0) | 24 | 0 | 0 / 0 | Ypiranga-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1919 | RSSSF | 3 | 4 (0) | 16 | 0 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1920 | RSSSF | 4 | 6 (0) | 24 | 0 | 0 / 0 | Ypiranga-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1921 | RSSSF | 3 | 6 (0) | 33 | 0 | 1 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
 | 1928 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1930 | RSSSF | 2 | 3 (0) | 11 | 7 | 1 / 0 | AA Militar | RSSSF (classificação geral publicada) |
@@ -46,16 +46,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1946 | RSSSF | 5 | 9 (0) | 62 | 16 | 1 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
 | 1947 | RSSSF | 5 | 20 (0) | 106 | 0 | 1 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
 | 1948 | RSSSF | 4 | 12 (0) | 68 | 0 | 1 / 0 | América-AC | RSSSF (classificação geral publicada) |
-| 1949 | RSSSF | 2 | 1 (0) | 4 | 0 | 0 / 0 | América-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1950 | RSSSF | 6 | 25 (0) | 171 | 145 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1949 | RSSSF | 2 | 1 (0) | 4 | 0 | 0 / 0 | América-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1950 | RSSSF | 6 | 25 (0) | 171 | 145 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1951 | RSSSF | 6 | 30 (0) | 96 | 0 | 1 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
 | 1952 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1953 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1954 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1955 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1956 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1957 | RSSSF | 8 | 29 (0) | 105 | 27 | 0 / 1 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1958 | RSSSF | 4 | 4 (0) | 55 | 20 | 0 / 0 | Independência | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1957 | RSSSF | 8 | 29 (0) | 105 | 27 | 0 / 1 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1958 | RSSSF | 4 | 4 (0) | 55 | 20 | 0 / 0 | Independência | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1959 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1960 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1961 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -71,60 +71,60 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1970 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1971 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1972 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1973 | RSSSF | 2 | 1 (0) | 3 | 3 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 2 | 1 (0) | 3 | 3 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1974 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1975 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1976 | RSSSF | 8 | 43 (0) | 155 | 0 | 1 / 2 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 8 | 43 (0) | 155 | 0 | 1 / 2 | Juventus-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1977 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1978 | RSSSF | 3 | 2 (0) | 19 | 0 | 0 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1978 | RSSSF | 3 | 2 (0) | 19 | 0 | 0 / 0 | Juventus-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1979 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1980 | RSSSF | 2 | 1 (0) | 0 | 0 | 0 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF | 2 | 1 (0) | 0 | 0 | 0 / 0 | Juventus-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1981 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1983 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1984 | RSSSF | 10 | 28 (0) | 89 | 1 | 2 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF | 10 | 28 (0) | 89 | 1 | 2 / 0 | Juventus-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1985 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1986 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1987 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1988 | RSSSF | 2 | 1 (0) | 2 | 0 | 0 / 0 | Independência | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1989 | RSSSF | 6 | 33 (0) | 89 | 0 | 2 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 2 | 1 (0) | 2 | 0 | 0 / 0 | Independência | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1989 | RSSSF | 6 | 33 (0) | 89 | 0 | 2 / 0 | Juventus-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 1990 | RSSSF | 6 | 33 (0) | 79 | 0 | 5 / 0 | Juventus-AC | RSSSF (classificação geral publicada) |
-| 1991 | RSSSF | 6 | 33 (0) | 76 | 0 | 2 / 0 | Atlético-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF | 5 | 9 (0) | 24 | 0 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1993 | RSSSF | 5 | 33 (0) | 86 | 0 | 0 / 0 | Independência | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1994 | RSSSF | 8 | 11 (0) | 25 | 0 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1995 | RSSSF | 8 | 38 (0) | 107 | 0 | 5 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF | 8 | 47 (0) | 150 | 0 | 3 / 1 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 6 | 32 (0) | 133 | 0 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 6 | 33 (0) | 91 | 0 | 3 / 0 | Independência | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF | 6 | 32 (0) | 121 | 0 | 2 / 0 | Vasco da Gama-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 6 | 32 (0) | 86 | 0 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF | 6 | 33 (0) | 107 | 0 | 2 / 1 | Vasco da Gama-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF | 6 | 33 (0) | 76 | 0 | 2 / 0 | Atlético-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1992 | RSSSF | 5 | 9 (0) | 24 | 0 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1993 | RSSSF | 5 | 33 (0) | 86 | 0 | 0 / 0 | Independência | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1994 | RSSSF | 8 | 11 (0) | 25 | 0 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1995 | RSSSF | 8 | 38 (0) | 107 | 0 | 5 / 0 | Juventus-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1996 | RSSSF | 8 | 47 (0) | 150 | 0 | 3 / 1 | Juventus-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1997 | RSSSF | 6 | 32 (0) | 133 | 0 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1998 | RSSSF | 6 | 33 (0) | 91 | 0 | 3 / 0 | Independência | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1999 | RSSSF | 6 | 32 (0) | 121 | 0 | 2 / 0 | Vasco da Gama-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2000 | RSSSF | 6 | 32 (0) | 86 | 0 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2001 | RSSSF | 6 | 33 (0) | 107 | 0 | 2 / 1 | Vasco da Gama-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2002 | RSSSF + ogol | 6 | 30 (30) | 80 | 0 | 1 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
-| 2003 | RSSSF + ogol | 7 | 43 (43) | 146 | 0 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 7 | 44 (44) | 139 | 125 | 0 / 2 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 6 | 33 (33) | 103 | 103 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 7 | 43 (43) | 146 | 0 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2004 | RSSSF + ogol | 7 | 44 (44) | 139 | 125 | 0 / 2 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2005 | RSSSF + ogol | 6 | 33 (33) | 103 | 103 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2006 | RSSSF + ogol | 8 | 34 (34) | 115 | 79 | 5 / 0 | ADESG | RSSSF (classificação geral publicada) |
 | 2007 | RSSSF + ogol | 7 | 42 (42) | 135 | 0 | 3 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 9 | 51 (51) | 189 | 0 | 1 / 2 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 10 | 51 (26) | 205 | 152 | 0 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 9 | 51 (51) | 189 | 0 | 1 / 2 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2009 | RSSSF + ogol | 10 | 51 (26) | 205 | 152 | 0 / 0 | Juventus-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 | 2010 | RSSSF + ogol | 10 | 51 (50) | 192 | 0 | 2 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 8 | 62 (62) | 207 | 0 | 2 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 8 | 62 (62) | 223 | 0 | 0 / 2 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 8 | 62 (62) | 216 | 14 | 1 / 0 | Plácido de Castro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 8 | 62 (62) | 195 | 195 | 1 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2015 | RSSSF + ogol | 8 | 62 (62) | 213 | 210 | 3 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2016 | RSSSF + ogol | 8 | 45 (45) | 152 | 152 | 0 / 0 | Atlético-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2017 | RSSSF + ogol | 8 | 45 (45) | 174 | 174 | 3 / 0 | Atlético-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 8 | 36 (36) | 120 | 119 | 5 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2019 | RSSSF + ogol | 10 | 53 (53) | 178 | 174 | 5 / 0 | Atlético-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 9 | 42 (42) | 177 | 163 | 4 / 0 | Galvez EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 9 | 44 (44) | 134 | 36 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 11 | 40 (40) | 108 | 108 | 0 / 0 | SC Humaitá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 11 | 40 (40) | 146 | 135 | 3 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 11 | 41 (41) | 109 | 109 | 0 / 0 | Independência | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2025 | RSSSF + ogol | 8 | 31 (31) | 94 | 89 | 0 / 0 | Independência | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2026 | RSSSF + ogol | 8 | 34 (34) | 100 | 96 | 3 / 0 | Santa Cruz-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 8 | 62 (62) | 223 | 0 | 0 / 2 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2013 | RSSSF + ogol | 8 | 62 (62) | 216 | 14 | 1 / 0 | Plácido de Castro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2014 | RSSSF + ogol | 8 | 62 (62) | 195 | 195 | 1 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2015 | RSSSF + ogol | 8 | 62 (62) | 213 | 210 | 3 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2016 | RSSSF + ogol | 8 | 45 (45) | 152 | 152 | 0 / 0 | Atlético-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2017 | RSSSF + ogol | 8 | 45 (45) | 174 | 174 | 3 / 0 | Atlético-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2018 | RSSSF + ogol | 8 | 36 (36) | 120 | 119 | 5 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2019 | RSSSF + ogol | 10 | 53 (53) | 178 | 174 | 5 / 0 | Atlético-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2020 | RSSSF + ogol | 9 | 42 (42) | 177 | 163 | 4 / 0 | Galvez EC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2021 | RSSSF + ogol | 9 | 44 (44) | 134 | 36 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2022 | RSSSF + ogol | 11 | 40 (40) | 108 | 108 | 0 / 0 | SC Humaitá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2023 | RSSSF + ogol | 11 | 40 (40) | 146 | 135 | 3 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2024 | RSSSF + ogol | 11 | 41 (41) | 109 | 109 | 0 / 0 | Independência | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2025 | RSSSF + ogol | 8 | 31 (31) | 94 | 89 | 0 / 0 | Independência | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2026 | RSSSF + ogol | 8 | 34 (34) | 100 | 96 | 3 / 0 | Santa Cruz-AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
 
 ## Conferência e correções, ano a ano
 

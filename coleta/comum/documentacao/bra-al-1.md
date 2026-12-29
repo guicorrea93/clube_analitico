@@ -143,7 +143,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2014: 2 grupos + pontos corridos + mata-mata
 - 2015 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (27); Final (25); Semifinal (17); 1º Turno (16); Segunda fase (15); 2º Turno (15); Fase final (12); 3º Turno (6); 1º Turno - Final (6); 2º Turno - Final (6); 2º Turno - Semifinal (5); Fase única (4); 1º Turno - Semifinal (4); Terceira fase (3); 1º Turno - Segunda fase (2); 2º Turno - Segunda fase (2); 1º Turno - Fase final (2); 2º Turno - Fase final (2); Torneio de rebaixamento (2); Disputa do 3º lugar (2); Desempate (1); 3º Turno - Segunda fase (1); 3º Turno - Fase final (1); Primeira fase - Final (1); Quarta fase (1); Torneio extra (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (27); Final (25); Semifinal (17); 1º Turno (16); Segunda fase (15); 2º Turno (15); Fase final (12); 3º Turno (6); 1º Turno - Final (6); 2º Turno - Final (6); 2º Turno - Semifinal (5); Fase única (4); 1º Turno - Semifinal (4); Terceira fase (3); 1º Turno - Segunda fase (2); 2º Turno - Segunda fase (2); 1º Turno - Fase final (2); 2º Turno - Fase final (2); Torneio de rebaixamento (2); Disputa do 3º lugar (2); Torneio extra (2); Desempate (1); 3º Turno - Segunda fase (1); 3º Turno - Fase final (1); Primeira fase - Final (1); Quarta fase (1).
 
 **Observações das edições:**
 
@@ -207,6 +207,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1992: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; a página da RSSSF traz só umas rodadas soltas (o ogol só tem jogos a partir de 1995)
 - 1993: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; a página da RSSSF traz só umas rodadas soltas (o ogol só tem jogos a partir de 1995)
 - 1994: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; a página da RSSSF traz só umas rodadas soltas (o ogol só tem jogos a partir de 1995)
+- 2025: o Igaci perdeu os 7 jogos da 1ª fase por W.O. (a página: "W-O", sem dizer o vencedor; a tabela da página dá as 7 vitórias aos adversários, com 0 pontos e o rebaixamento do Igaci); vitórias sem gols (BRC-001); a seletiva para a Copa do Brasil (CSA x CSE, 02 e 06/04, só do ogol; a página traz o título sem os jogos) entra como torneio extra
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -226,7 +227,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 33 no total; quem mais teve: CSE (5), Penedense (3), Zumbi (2), Sporting FC (2), Bom Jesus-AL (2), Santa Rita (2), União-AL (2), Coruripe (2).
+**Rebaixamentos:** 34 no total; quem mais teve: CSE (5), Penedense (3), Zumbi (2), Sporting FC (2), Bom Jesus-AL (2), Santa Rita (2), União-AL (2), Coruripe (2).
 
 **Punições em pontos:**
 
@@ -281,6 +282,7 @@ Registradas nos módulos de `coleta/bra-al-1/`; cada uma também aparece no rela
 - **1988:** seis empates sem placar na página da RSSSF ficam fora; as vitórias sem placar entram como "awd"
 - **1922:** campeonato da Liga Alagoana; título reconhecido pela CBF em 2026 (Resolução da Diretoria nº 01/2026) / a Liga definiu como campeão quem mais ganhasse torneios no ano; o Torneio Centenário (Santa Cruz de Penedo) não é reconhecido pela FAF
 - **1953:** título dividido entre ASA e Ferroviário (lista de campeões da FAF; D-07); a RSSSF dá só o ASA (final por W.O.)
+- **2025:** o Igaci perdeu os 7 jogos da 1ª fase por W.O. (a página: "W-O", sem dizer o vencedor; a tabela da página dá as 7 vitórias aos adversários, com 0 pontos e o rebaixamento do Igaci); vitórias sem gols (BRC-001) / a seletiva para a Copa do Brasil (CSA x CSE, 02 e 06/04, só do ogol; a página traz o título sem os jogos) entra como torneio extra
 
 ### Clubes com todos os jogos fora (`importar.RSSSF_FORA`)
 

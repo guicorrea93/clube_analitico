@@ -129,6 +129,20 @@ Registradas nos módulos de `coleta/bra-serie-d/`; cada uma também aparece no r
 
 - **2021:** a página da RSSSF parou na 3ª rodada da 1ª fase (103 dos 518 jogos); as tabelas dela são parciais e não servem de conferência; os jogos que faltam vêm do ogol
 
+### Clube trocado pelo ogol numa temporada (código -> código) (`importar.CORRIGE_OGOL`)
+
+- **2016 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2017 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2018 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2019 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2020 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2021 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2022 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2023 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2024 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2025 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+- **2026 · 115301:** [3228] D-187 A: o Real Brasília é o Dom Pedro II, de 1996
+
 ### Jogos anulados (`importar.JOGOS_ANULADOS`)
 
 - **2011 · Anapolina · Tocantinópolis · 4 · 1:** 1ª fase: anulado pelo STJD (o Tocantinópolis terminou com 6 jogadores); o jogo foi refeito em 17/10 (6-1), e a tabela do grupo A5 conta só o novo jogo
