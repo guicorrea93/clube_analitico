@@ -1,0 +1,83 @@
+arg-2	ESC +2 -0 ~0 (antes 97, depois 99; clubes 206)	resto:{'COR/*': 2, 'ED/*/nota': 2, 'EDS/*/nota': 2}
+arg-copa	ESC +2 -0 ~0 (antes 89, depois 91; clubes 174)	resto:{'COR/*': 2}
+asa-2	ESC +0 -0 ~0 (antes 9, depois 9; clubes 12)	resto:{'EDS/*/sp/*/*': 1}
+aus-1	ESC +33 -0 ~0 (antes 1, depois 34; clubes 55)	resto:{'COR/*': 33, 'EDS/*/sp/*/*': 1}
+bah-1	ESC +14 -0 ~0 (antes 0, depois 14; clubes 28)	resto:{'COR/*': 14}
+ber-1	ESC +20 -0 ~0 (antes 1, depois 21; clubes 32)	resto:{'COR/*': 20}
+blz-1	ESC +16 -0 ~0 (antes 0, depois 16; clubes 61)	resto:{'COR/*': 16}
+bon-1	ESC +10 -0 ~0 (antes 0, depois 10; clubes 15)	resto:{'COR/*': 10}
+bra-ac-1	ESC +0 -0 ~0 (antes 14, depois 14; clubes 38)	resto:{'ED/*/nota': 17, 'EDS/*/nota': 17}
+bra-ap-1	ESC +0 -0 ~0 (antes 13, depois 13; clubes 26)	resto:{'ED/*/nota': 5, 'EDS/*/nota': 5}
+bra-ba-1	ESC +0 -0 ~0 (antes 44, depois 44; clubes 82)	resto:{'ED/*/terceiro': 1}
+bra-ce-1	ESC +0 -0 ~0 (antes 42, depois 42; clubes 57)	resto:{'ED/*/terceiro': 1}
+bra-df-1	ESC +0 -0 ~0 (antes 30, depois 30; clubes 75)	resto:{'EDS/*/nota': 3}
+bra-es-1	ESC +0 -0 ~0 (antes 27, depois 27; clubes 91)	resto:{'ED/*/nota': 4, 'EDS/*/nota': 4}
+bra-ma-1	ESC +16 -0 ~0 (antes 23, depois 39; clubes 70)	resto:{'COR/*': 16, 'ED/*/nota': 1, 'EDS/*/nota': 1}
+bra-ms-1	ESC +1 -0 ~0 (antes 22, depois 23; clubes 66)	resto:{'COR/*': 1}
+bra-mt-1	ESC +1 -0 ~0 (antes 44, depois 45; clubes 71)	resto:{'COR/*': 1}
+bra-pb-1	ESC +0 -0 ~0 (antes 30, depois 30; clubes 76)	resto:{'ED/*/terceiro': 1}
+bra-pi-1	ESC +0 -0 ~0 (antes 17, depois 17; clubes 39)	resto:{'ED/*/nota': 13, 'EDS/*/nota': 13}
+bra-rj-1	ESC +1 -0 ~0 (antes 81, depois 82; clubes 84)	resto:{'COR/*': 1, 'EDS/*/sp/*/*': 29}
+bra-ro-1	ESC +0 -0 ~0 (antes 23, depois 23; clubes 67)	resto:{'ED/*/nota': 2, 'EDS/*/nota': 2}
+bra-rr-1	ESC +0 -0 ~0 (antes 9, depois 9; clubes 15)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 2}
+bra-rs-1	ESC +0 -0 ~0 (antes 63, depois 63; clubes 119)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1}
+bra-sc-1	ESC +1 -0 ~0 (antes 41, depois 42; clubes 125)	resto:{'COR/*': 1, 'EDS/*/sp/*/*': 1}
+bra-se-1	ESC +19 -0 ~0 (antes 18, depois 37; clubes 55)	resto:{'COR/*': 19, 'ED/*/nota': 1, 'EDS/*/nota': 1}
+bra-serie-b	ESC +1 -0 ~0 (antes 202, depois 203; clubes 201)	resto:{'COR/*': 1}
+bra-serie-c	ESC +1 -0 ~0 (antes 378, depois 379; clubes 379)	resto:{'COR/*': 1, 'ED/*/nota': 3, 'EDS/*/nota': 3}
+bra-serie-d	ESC +0 -0 ~0 (antes 342, depois 342; clubes 333)	resto:{'EDS/*/sp/*/*': 3}
+bra-sp-1	ESC +0 -0 ~0 (antes 112, depois 112; clubes 112)	resto:{'ED/*/terceiro': 1, 'EDS/*/sp/*/*': 11}
+bra-to-1	ESC +0 -0 ~0 (antes 17, depois 17; clubes 31)	resto:{'EDS/*/nota': 1}
+brb-1	ESC +29 -0 ~0 (antes 0, depois 29; clubes 51)	resto:{'COR/*': 29}
+cay-1	ESC +16 -0 ~0 (antes 0, depois 16; clubes 73)	resto:{'COR/*': 16}
+cgo-1	ESC +0 -0 ~0 (antes 0, depois 0; clubes 90)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1}
+cok-1	ESC +0 -0 ~0 (antes 7, depois 7; clubes 8)	resto:{'ED/*/nota': 18, 'EDS/*/nota': 18}
+cok-copa	ESC +0 -0 ~0 (antes 7, depois 7; clubes 8)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1, 'EDS/*/sp/*/*': 1}
+cub-1	ESC +0 -0 ~0 (antes 16, depois 16; clubes 54)	resto:{'ED/*/nota': 4, 'EDS/*/nota': 4}
+dma-1	ESC +16 -0 ~0 (antes 1, depois 17; clubes 49)	resto:{'COR/*': 16, 'ED/*/nota': 8, 'EDS/*/nota': 8, 'EDS/*/sp/*/*': 6}
+fij-2	ESC +0 -0 ~0 (antes 9, depois 9; clubes 15)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1}
+gdr-1	ESC +15 -0 ~0 (antes 5, depois 20; clubes 52)	resto:{'COR/*': 15}
+ger-1	ESC +2 -0 ~0 (antes 64, depois 66; clubes 194)	resto:{'COR/*': 2}
+glp-1	ESC +31 -0 ~0 (antes 0, depois 31; clubes 52)	resto:{'COR/*': 31}
+grn-1	ESC +25 -0 ~0 (antes 1, depois 26; clubes 35)	resto:{'COR/*': 25, 'ED/*/nota': 1, 'EDS/*/nota': 1}
+guf-1	ESC +28 -0 ~0 (antes 0, depois 28; clubes 45)	resto:{'COR/*': 28}
+gui-1	ESC +0 -0 ~0 (antes 0, depois 0; clubes 41)	resto:{'ED/*/nota': 3, 'EDS/*/nota': 3}
+guy-1	ESC +0 -0 ~0 (antes 18, depois 18; clubes 43)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1}
+hai-1	ESC +0 -0 ~0 (antes 15, depois 15; clubes 47)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1}
+hun-1	ESC +1 -0 ~0 (antes 34, depois 35; clubes 111)	resto:{'COR/*': 1, 'EDS/*/sp/*/*': 1}
+irn-1	ESC +0 -0 ~0 (antes 48, depois 48; clubes 108)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1}
+jpn-1	ESC +1 -0 ~0 (antes 33, depois 34; clubes 41)	resto:{'COR/*': 1, 'ED/*/nota': 1, 'EDS/*/nota': 1}
+lby-1	ESC +0 -0 ~0 (antes 46, depois 46; clubes 71)	resto:{'ED/*/nota': 2, 'EDS/*/nota': 2}
+mas-1	ESC +29 -0 ~0 (antes 1, depois 30; clubes 42)	resto:{'COR/*': 29}
+mli-1	ESC +0 -0 ~0 (antes 37, depois 37; clubes 52)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1}
+msr-1	ESC +0 -0 ~0 (antes 0, depois 0; clubes 7)	resto:{'CUR/jogos/fora': 1}
+mtq-1	ESC +41 -0 ~0 (antes 0, depois 41; clubes 62)	resto:{'COR/*': 41}
+ncl-copa	ESC +0 -0 ~0 (antes 22, depois 22; clubes 112)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1}
+nga-1	ESC +1 -0 ~0 (antes 51, depois 52; clubes 82)	resto:{'COR/*': 1}
+nzl-1	ESC +1 -0 ~0 (antes 47, depois 48; clubes 102)	resto:{'COR/*': 1}
+nzl-2	ESC +1 -0 ~0 (antes 34, depois 35; clubes 16)	resto:{'COR/*': 1, 'ED/*/nota': 48, 'EDS/*/nota': 48}
+nzl-copa	ESC +2 -0 ~0 (antes 44, depois 46; clubes 662)	resto:{'COR/*': 2, 'EDS/*/sp/*/*': 2}
+png-1	ESC +0 -0 ~0 (antes 37, depois 37; clubes 76)	resto:{'EDS/*/sp/*/*': 1}
+pur-1	ESC +0 -0 ~0 (antes 17, depois 17; clubes 77)	resto:{'ED/*/nota': 2, 'EDS/*/nota': 2}
+qat-1	ESC +0 -0 ~0 (antes 18, depois 18; clubes 20)	resto:{'ED/*/nota': 9, 'EDS/*/nota': 9}
+sam-2	ESC +0 -0 ~0 (antes 16, depois 16; clubes 45)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1}
+sam-copa	ESC +0 -0 ~0 (antes 13, depois 13; clubes 16)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1}
+sen-1	ESC +0 -0 ~0 (antes 32, depois 32; clubes 60)	resto:{'ED/*/nota': 3, 'EDS/*/nota': 3}
+slv-1	ESC +0 -0 ~0 (antes 31, depois 31; clubes 73)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1}
+smn-1	ESC +8 -0 ~0 (antes 0, depois 8; clubes 22)	resto:{'COR/*': 8}
+sxm-1	ESC +13 -0 ~0 (antes 0, depois 13; clubes 24)	resto:{'COR/*': 13}
+tah-2	ESC +0 -0 ~0 (antes 12, depois 12; clubes 45)	resto:{'ED/*/nota': 3, 'EDS/*/nota': 3}
+tah-copa	ESC +0 -0 ~0 (antes 16, depois 16; clubes 69)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1}
+tca-1	ESC +15 -0 ~0 (antes 0, depois 15; clubes 45)	resto:{'COR/*': 15}
+tch-1	ESC +9 -0 ~0 (antes 19, depois 28; clubes 66)	resto:{'COR/*': 9, 'ED/*/nota': 1, 'EDS/*/nota': 1}
+tga-2	ESC +0 -0 ~0 (antes 0, depois 0; clubes 21)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1}
+tga-copa	ESC +0 -0 ~0 (antes 0, depois 0; clubes 31)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1, 'EDS/*/sp/*/*': 1}
+tha-1	ESC +44 -0 ~0 (antes 1, depois 45; clubes 54)	resto:{'COR/*': 44}
+uru-1	ESC +0 -0 ~0 (antes 34, depois 34; clubes 84)	resto:{'ED/*/nota': 4, 'EDS/*/nota': 4}
+uzb-1	ESC +22 -0 ~0 (antes 0, depois 22; clubes 42)	resto:{'COR/*': 22}
+ven-1	ESC +0 -0 ~0 (antes 39, depois 39; clubes 108)	resto:{'ED/*/nota': 1, 'EDS/*/nota': 1}
+vgb-1	ESC +13 -0 ~0 (antes 0, depois 13; clubes 18)	resto:{'COR/*': 13}
+vin-1	ESC +1 -0 ~0 (antes 20, depois 21; clubes 35)	resto:{'COR/*': 1}
+
+caminhos (nº de competições): {'COR/*': 39, 'ED/*/nota': 40, 'EDS/*/nota': 42, 'EDS/*/sp/*/*': 12, 'ED/*/terceiro': 4, 'CUR/jogos/fora': 1}
+ESC: +502 -0 ~0 em 39 competições

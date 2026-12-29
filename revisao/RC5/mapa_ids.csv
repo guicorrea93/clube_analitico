@@ -370,3 +370,14 @@ RC5-368,BR14-N02,bra-pi-1,baixa,coleta-brasil
 RC5-369,BR14-N03,bra-pi-1,baixa,coleta-brasil
 RC5-370,BR15-N01,bra-es-1,baixa,coleta-brasil
 RC5-371,BR15-N02,bra-ap-1,baixa,coleta-brasil
+RC5-372,T11-N01,brb-1,media,banco-painel
+RC5-373,T11-N02,nga-1,media,banco-painel
+RC5-374,T11-N03,gdr-1; hun-1,baixa,banco-painel
+RC5-375,T11-N04,cro-1,media,coleta-europa
+RC5-376,T11-N05,asa-1; glp-1; kir-1; ksa-1; ncl-1; tah-1; tah-2; tga-1; tga-2; tuv-1,media,banco-painel
+RC5-377,T11-N06,bon-1,media,banco-painel
+RC5-378,T11-N07,bra-rj-1; irn-1; tga-2,baixa,banco-painel
+RC5-379,T11-N08,bra-ac-1; ven-1; qat-1; tch-1; cok-1,baixa,banco-painel
+RC5-380,T11-N09,bra-al-1; bra-pb-1; bra-se-1; bra-mg-1; bra-rr-1 e mais 14 estaduais,baixa,coleta-brasil
+RC5-381,T11-N10,bra-sp-1,baixa,banco-painel
+RC5-382,T11-N11,brb-1,baixa,banco-painel

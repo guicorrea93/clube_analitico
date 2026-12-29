@@ -529,3 +529,15 @@ Oceania 18, CONCACAF 6.
 `achados.csv` em 29/12: 3302 achados, 659 abertos (63 altos, 248 médios, 348 baixos), 2163 corrigidos, 480 `nao-e-erro`.
 Abertos por dono: América do Sul 270, Europa 140, Brasil 100, banco e painel 83, Ásia 22, África 20, Oceania 18,
 CONCACAF 6.
+
+## 26. Conferência de 6691e064 e e01a5777 do agente 1 (29/12/2026)
+
+- **T11:** site = GitHub nos dois; nenhum dado de jogo mudou. 12 ids: 7 corrigidos (RC5-336, 094, 299, 300, 335, CHN1-018,
+  A2-029), 5 abertos (BRAMG1-009 e BRC-001 passam à coleta Brasil). 502 escudos novos vistos um por um: 3 errados (RC5-372,
+  373). D-255 certa (7.145 dicas = banco). Novos RC5-372 a 382 (5 médios: escudos errados, NaN em 37 edições, erro de
+  JavaScript na bon-1 1977, Primorac Stobreč na cro-1).
+- Recado: 29/12 (2) ao agente 1. Scripts: `revisao/RC6/T11/`.
+
+`achados.csv` em 29/12 (2): 3313 achados, 663 abertos (63 altos, 251 médios, 349 baixos), 2170 corrigidos, 480
+`nao-e-erro`. Abertos por dono: América do Sul 270, Europa 141, Brasil 103, banco e painel 83, Ásia 22, África 20,
+Oceania 18, CONCACAF 6.

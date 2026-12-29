@@ -1,0 +1,48 @@
+"""RC6/T11: telas do site NO AR (Playwright, Chrome sem janela): (1) as abas de história e de campeonato (edição aberta) de
+cada competição pedida; (2) rotas avulsas (slug#rota) dos itens conferidos. Acusa erro de JavaScript e as palavras
+'null', 'NaN', 'undefined' no texto visível; grava o texto de #cp-podio, #cp-destaques e #cp-nota (e o da aba aberta, se
+pedido com '!') em SAIDA/telas_txt.tsv. Só leitura. Uso: python -I -X utf8 revisao/RC6/T11/telas_site.py SAIDA arq_rotas
+(arq_rotas: uma linha por slug, ou slug#rota, ou slug#rota! para guardar o texto todo)"""
+import asyncio, sys, os, re, time
+from playwright.async_api import async_playwright
+S, ARQ = sys.argv[1], sys.argv[2]
+ROTAS = ["historia/" + s for s in ("corrida", "podio", "participacoes", "jogos", "gols", "pontos", "curiosidades")]
+ROTAS += ["campeonato/" + s for s in ("resumo", "classificacao", "participantes", "jogos", "duelo", "corrida", "artilharia")]
+casos = []
+for l in open(ARQ, encoding="utf-8"):
+    l = l.strip()
+    if not l: continue
+    if "#" in l: s, r = l.split("#", 1); casos.append((s, r))
+    else: casos += [(l, r) for r in ROTAS]
+RUIM = re.compile(r"\b(null|NaN|undefined)\b")
+V = int(time.time())
+async def main():
+    fila = asyncio.Queue(); [fila.put_nowait(c) for c in casos]
+    falhas, textos = [], []
+    async with async_playwright() as pw:
+        nav = await pw.chromium.launch(channel="chrome", headless=True)
+        async def trab():
+            pag = await nav.new_page(viewport={"width": 1400, "height": 900}); erros = []
+            pag.on("pageerror", lambda e: erros.append(str(e).splitlines()[0]))
+            while not fila.empty():
+                s, r = fila.get_nowait(); erros.clear(); todo = r.endswith("!"); r = r.rstrip("!")
+                try:
+                    await pag.goto(f"https://clubeanalitico.pages.dev/?c={s}&t11={V}#{r}", wait_until="load", timeout=60000)
+                    await pag.wait_for_timeout(1800)
+                    t = await pag.evaluate("document.body.innerText")
+                    for m in RUIM.finditer(t): erros.append(f"palavra '{m.group(0)}': ...{t[max(0, m.start() - 60):m.end() + 40]!r}")
+                    if todo or r.startswith("campeonato/resumo/"):
+                        x = await pag.evaluate(r"""() => ['cp-podio','cp-destaques','cp-nota'].map(i => { const e = document.getElementById(i); return e ? e.innerText.replace(/s+/g,' ') : ''; }).join(' || ')""")
+                        if todo: x += " || ABA: " + (await pag.evaluate("(document.querySelector('.aba:not([hidden])')||document.body).innerText")).replace("\n", " ¶ ")[:6000]
+                        textos.append((s, r, x))
+                except Exception as e: erros.append(type(e).__name__ + ": " + str(e).splitlines()[0])
+                if erros: falhas.append((s, r, erros[0]))
+            await pag.close()
+        await asyncio.gather(*(trab() for _ in range(8)))
+        await nav.close()
+    with open(os.path.join(S, "telas_txt.tsv"), "a", encoding="utf-8") as o:
+        for x in textos: o.write("\t".join(x) + "\n")
+    with open(os.path.join(S, "telas_falhas.tsv"), "a", encoding="utf-8") as o:
+        for x in falhas: o.write("\t".join(x) + "\n")
+    print(len(casos), "telas;", len(falhas), "falhas"); [print(*x, sep="\t") for x in falhas[:40]]
+asyncio.run(main())
