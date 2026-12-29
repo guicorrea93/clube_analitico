@@ -1,0 +1,19 @@
+RC6/T13: painel/dados de 18a5b1ea para 5dc177ad (git diff --name-only; JSON das que mudaram fora da lista). Gerado por revisao/RC6/T13/diff_tudo.py (diff_tudo_5dc177ad.txt) e este comando.
+mudou: painel/dados/fij-1.js
+mudou: painel/dados/ncl-copa.js
+mudou: painel/dados/nzl-1.js
+mudou: painel/dados/nzl-2.js
+mudou: painel/dados/nzl-copa.js
+mudou: painel/dados/tah-1.js
+mudou: painel/dados/tah-2.js
+mudou: painel/dados/tah-copa.js
+mudou: painel/dados/tga-1.js
+mudou: painel/dados/tga-2.js
+mudou: painel/dados/tga-copa.js
+mudou: painel/dados/van-2.js
+mudou: painel/index.html
+tga-1 e tga-copa: JSON igual (só a ordem das chaves de CONF.niveis)
+iguais byte a byte: 196 de 208
+index.html: só VERSAO c29abc279b -> 2109dd3471
+ncl-2: fora do site (site_hash_5dc177ad.txt)
+telas: 620 (todas as abas das 12 que mudaram e duas de cada uma das outras 196), 0 falha

@@ -588,3 +588,15 @@ Oceania 10, CONCACAF 6.
 `achados.csv` em 29/12 (6): 3356 achados, 432 abertos (25 altos, 150 médios, 257 baixos), 2437 corrigidos, 487
 `nao-e-erro`. Abertos por dono: Europa 141, Brasil 103, banco e painel 75, América do Sul 58, Ásia 22, África 20,
 Oceania 7, CONCACAF 6.
+
+## 31. Conferência de f38e8ff4, 18a5b1ea e 5dc177ad do agente 1 (29/12/2026)
+
+- **T13:** site = GitHub (208); as 70 recargas e subidas (Oceania 16520fc98 e 7d95b2cfd, América do Sul c91955e2) iguais ao
+  pacote; nada fora da lista mudou. RC5-422 corrigido (834 edições sem pontuação abertas uma a uma); PER2-024, ARGTC-002 e
+  ARGCL-007 corrigidos no ar. Novo RC5-426 (médio: o Duelo conta pontos nas edições sem pontuação).
+- **Decisão:** D-262 (29/12, respondida à coleta Brasil: a D-247 não vale para o vice).
+- Recado: 29/12 (7) ao agente 1. Scripts: `revisao/RC6/T13/`.
+
+`achados.csv` em 29/12 (7): 3357 achados, 429 abertos (25 altos, 149 médios, 255 baixos), 2441 corrigidos, 487
+`nao-e-erro`. Abertos por dono: Europa 141, Brasil 103, banco e painel 72, América do Sul 58, Ásia 22, África 20,
+Oceania 7, CONCACAF 6.

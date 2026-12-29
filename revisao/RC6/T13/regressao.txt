@@ -1,0 +1,82 @@
+A=a46affd3 B=18a5b1ea mudaram=67 podiam=63
+arg-1	REC	mudou
+arg-2	FORA DA LISTA	JSON igual (só a ordem das chaves)
+arg-3	NOVA	só em B
+arg-copa	REC	JSON igual
+arg-copa-campeonato	NOVA	só em B
+arg-copa-liga	NOVA	só em B
+arg-copa-superliga	NOVA	só em B
+arg-supercopa	NOVA	só em B
+arg-supercopa-internacional	NOVA	só em B
+arg-trofeo-campeones	NOVA	só em B
+bol-1	REC	mudou
+bol-2	NOVA	só em B
+bol-3	NOVA	só em B
+bol-copa-liga	NOVA	só em B
+bol-torneo-play-off	NOVA	só em B
+chi-1	REC	mudou
+chi-2	NOVA	só em B
+chi-3	NOVA	só em B
+chi-copa	MV	caminhos ['/CONF/niveis', '/EDS']
+chi-copa-liga	NOVA	só em B
+chi-supercopa	NOVA	só em B
+cok-1	OC	mudou
+col-1	REC	mudou
+col-2	MV	caminhos ['/CONF/niveis', '/EDS']
+col-3	NOVA	só em B
+col-copa	REC	mudou
+col-supercopa	NOVA	só em B
+ecu-1	REC	mudou
+ecu-2	REC	mudou
+ecu-3	NOVA	só em B
+ecu-copa	REC	mudou
+ecu-supercopa	NOVA	só em B
+fij-1	OC	mudou
+fij-2	FORA DA LISTA	JSON igual (só a ordem das chaves)
+fij-copa	OC	mudou
+ncl-1	OC	mudou
+ncl-copa	OC	mudou
+nzl-1	OC	mudou
+nzl-2	OC	mudou
+nzl-copa	OC	mudou
+par-1	REC	mudou
+par-2	NOVA	só em B
+par-3	NOVA	só em B
+par-copa	REC	mudou
+par-supercopa	NOVA	só em B
+per-1	MV	caminhos ['/CONF/niveis', '/EDS']
+per-2	NOVA	só em B
+per-3	NOVA	só em B
+per-copa-bicentenario	NOVA	só em B
+per-copa-liga	NOVA	só em B
+per-supercopa	NOVA	só em B
+per-torneo-inca	NOVA	só em B
+png-1	OC	mudou
+sam-1	OC	mudou
+sam-2	FORA DA LISTA	JSON igual (só a ordem das chaves)
+sam-copa	FORA DA LISTA	JSON igual (só a ordem das chaves)
+sol-1	OC	mudou
+tah-1	OC	mudou
+tah-2	OC	mudou
+tah-copa	OC	mudou
+tga-1	OC	mudou
+uru-1	REC	mudou
+uru-2	REC	mudou
+uru-copa	REC	mudou
+uru-supercopa	NOVA	só em B
+ven-1	REC	mudou
+ven-supercopa	NOVA	só em B
+ven-copa	INTACTA?	igual byte a byte
+ven-2	INTACTA?	fora do site nas duas
+ven-3	INTACTA?	fora do site nas duas
+arg-2	INTACTA?	JSON igual (só a ordem das chaves)
+uru-3	INTACTA?	fora do site nas duas
+bra-rn-1	INTACTA?	igual byte a byte
+bra-ro-1	INTACTA?	igual byte a byte
+chn-1	INTACTA?	fora do site nas duas
+ncl-2	INTACTA?	fora do site nas duas
+asa-1	INTACTA?	igual byte a byte
+van-1	INTACTA?	igual byte a byte
+van-2	INTACTA?	igual byte a byte
+iguais byte a byte em A e B: 141
+Europa nova: fora do site nas duas (nenhum slug europeu entrou em painel/dados; ver a lista "mudaram")

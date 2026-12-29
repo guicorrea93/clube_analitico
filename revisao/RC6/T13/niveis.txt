@@ -1,0 +1,106 @@
+arg-1 a46affd3 None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f-1': 6, 'f0': 182, 'f1': 3297, 'f2': 267, 'fNone': 30, 'v-1': 1, 'v0': 189, 'v1': 3293, 'v2': 287, 'v3': 3, 'vNone': 9}
+arg-1 18a5b1ea None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f-1': 6, 'f0': 182, 'f1': 3297, 'f2': 267, 'fNone': 30, 'v-1': 1, 'v0': 189, 'v1': 3293, 'v2': 287, 'v3': 3, 'vNone': 9}
+arg-2 a46affd3 None liga nivel=2 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 219, 'f1': 215, 'f2': 1810, 'f3': 94, 'fNone': 36, 'v-1': 5, 'v0': 213, 'v1': 194, 'v2': 1816, 'v3': 143, 'vNone': 3}
+arg-2 18a5b1ea None liga nivel=2 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 219, 'f1': 215, 'f2': 1810, 'f3': 94, 'fNone': 36, 'v-1': 5, 'v0': 213, 'v1': 194, 'v2': 1816, 'v3': 143, 'vNone': 3}
+arg-3 a46affd3 -
+arg-3 18a5b1ea None liga nivel=3 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 127, 'f1': 4, 'f2': 155, 'f3': 679, 'fNone': 23, 'v0': 197, 'v1': 1, 'v2': 94, 'v3': 691, 'vNone': 5}
+arg-copa a46affd3 None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 889, 'v0': 229, 'v1': 369, 'v2': 214, 'v3': 77}
+arg-copa 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 889, 'v0': 229, 'v1': 369, 'v2': 214, 'v3': 77}
+arg-copa-campeonato a46affd3 -
+arg-copa-campeonato 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 2, 'v1': 2}
+arg-copa-liga a46affd3 -
+arg-copa-liga 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 134, 'v1': 110, 'vNone': 24}
+arg-copa-superliga a46affd3 -
+arg-copa-superliga 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 50, 'v1': 22, 'v2': 4, 'vNone': 24}
+arg-supercopa a46affd3 -
+arg-supercopa 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 24, 'v1': 23, 'v2': 1}
+arg-supercopa-internacional a46affd3 -
+arg-supercopa-internacional 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 8, 'v1': 8}
+arg-trofeo-campeones a46affd3 -
+arg-trofeo-campeones 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 17, 'v1': 14, 'v2': 1, 'vNone': 2}
+bol-1 a46affd3 None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão"} {'f0': 132, 'f1': 862, 'f2': 36, 'fNone': 16, 'v0': 108, 'v1': 862, 'v2': 67, 'vNone': 9}
+bol-1 18a5b1ea None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 132, 'f1': 862, 'f2': 36, 'fNone': 16, 'v0': 106, 'v1': 862, 'v2': 67, 'vNone': 11}
+bol-2 a46affd3 -
+bol-2 18a5b1ea None liga nivel=2 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 298, 'f1': 44, 'f2': 249, 'f3': 15, 'fNone': 79, 'v0': 383, 'v1': 21, 'v2': 249, 'v3': 15, 'vNone': 17}
+bol-3 a46affd3 -
+bol-3 18a5b1ea None liga nivel=3 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 30, 'f1': 1, 'f2': 19, 'f3': 4, 'fNone': 5, 'v0': 27, 'v2': 18, 'v3': 3, 'vNone': 11}
+bol-copa-liga a46affd3 -
+bol-copa-liga 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 49, 'v1': 33, 'vNone': 16}
+bol-torneo-play-off a46affd3 -
+bol-torneo-play-off 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 35, 'v1': 35}
+bra-serie-a a46affd3 None liga nivel=1 {"1": "Série A", "2": "Série B", "3": "Série C", "4": "Série D"} {'f0': 132, 'f1': 1436, 'f2': 235, 'f3': 33, 'fNone': 112, 'v0': 156, 'v1': 1435, 'v2': 198, 'v3': 3, 'vNone': 156}
+bra-serie-a 18a5b1ea None liga nivel=1 {"1": "Série A", "2": "Série B", "3": "Série C", "4": "Série D"} {'f0': 132, 'f1': 1436, 'f2': 235, 'f3': 33, 'fNone': 112, 'v0': 156, 'v1': 1435, 'v2': 198, 'v3': 3, 'vNone': 156}
+bra-serie-b a46affd3 None liga nivel=2 {"1": "Série A", "2": "Série B", "3": "Série C", "4": "Série D"} {'f0': 140, 'f1': 224, 'f2': 640, 'f3': 176, 'fNone': 94, 'v0': 117, 'v1': 261, 'v2': 635, 'v3': 190, 'vNone': 71}
+bra-serie-b 18a5b1ea None liga nivel=2 {"1": "Série A", "2": "Série B", "3": "Série C", "4": "Série D"} {'f0': 140, 'f1': 224, 'f2': 640, 'f3': 176, 'fNone': 94, 'v0': 117, 'v1': 261, 'v2': 635, 'v3': 190, 'vNone': 71}
+bra-serie-c a46affd3 None liga nivel=3 {"1": "Série A", "2": "Série B", "3": "Série C", "4": "Série D"} {'f0': 546, 'f1': 3, 'f2': 191, 'f3': 638, 'f4': 81, 'fNone': 35, 'v0': 526, 'v1': 35, 'v2': 177, 'v3': 636, 'v4': 69, 'vNone': 51}
+bra-serie-c 18a5b1ea None liga nivel=3 {"1": "Série A", "2": "Série B", "3": "Série C", "4": "Série D"} {'f0': 546, 'f1': 3, 'f2': 191, 'f3': 638, 'f4': 81, 'fNone': 35, 'v0': 526, 'v1': 35, 'v2': 177, 'v3': 636, 'v4': 69, 'vNone': 51}
+chi-1 a46affd3 None liga nivel=1 {"1": "1ª divisão"} {'f0': 190, 'f1': 1529, 'fNone': 16, 'v0': 198, 'v1': 1529, 'vNone': 8}
+chi-1 18a5b1ea None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 15, 'f1': 1529, 'f2': 175, 'f3': 1, 'fNone': 15, 'v0': 15, 'v1': 1529, 'v2': 182, 'vNone': 9}
+chi-2 a46affd3 -
+chi-2 18a5b1ea None liga nivel=2 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 57, 'f1': 154, 'f2': 929, 'f3': 56, 'fNone': 18, 'v0': 83, 'v1': 147, 'v2': 929, 'v3': 55}
+chi-3 a46affd3 -
+chi-3 18a5b1ea None liga nivel=3 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 201, 'f2': 59, 'f3': 785, 'fNone': 16, 'v0': 196, 'v1': 1, 'v2': 58, 'v3': 784, 'vNone': 22}
+chi-copa a46affd3 None copa nivel=None {"1": "1ª divisão"} {'fNone': 1473, 'v0': 798, 'v1': 675}
+chi-copa 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 1473, 'v0': 238, 'v1': 675, 'v2': 413, 'v3': 147}
+chi-copa-liga a46affd3 -
+chi-copa-liga 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 16, 'vNone': 16}
+chi-supercopa a46affd3 -
+chi-supercopa 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 30, 'v1': 25, 'v2': 1, 'vNone': 4}
+col-1 a46affd3 None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão"} {'f0': 33, 'f1': 1498, 'f2': 75, 'fNone': 36, 'v0': 34, 'v1': 1514, 'v2': 84, 'vNone': 10}
+col-1 18a5b1ea None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 31, 'f1': 1498, 'f2': 75, 'fNone': 38, 'v0': 34, 'v1': 1514, 'v2': 84, 'vNone': 10}
+col-2 a46affd3 None liga nivel=2 {"1": "1ª divisão", "2": "2ª divisão"} {'f0': 66, 'f1': 51, 'f2': 491, 'fNone': 43, 'v0': 88, 'v1': 48, 'v2': 502, 'vNone': 13}
+col-2 18a5b1ea None liga nivel=2 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 50, 'f1': 51, 'f2': 491, 'f3': 4, 'fNone': 55, 'v0': 70, 'v1': 48, 'v2': 502, 'v3': 8, 'vNone': 23}
+col-3 a46affd3 -
+col-3 18a5b1ea None liga nivel=3 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 40, 'f2': 8, 'f3': 8, 'fNone': 4, 'v0': 46, 'v2': 4, 'v3': 7, 'vNone': 3}
+col-copa a46affd3 None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão"} {'fNone': 654, 'v0': 1, 'v1': 360, 'v2': 293}
+col-copa 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 654, 'v1': 360, 'v2': 293, 'vNone': 1}
+col-supercopa a46affd3 -
+col-supercopa 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 30, 'v1': 28, 'vNone': 2}
+ecu-1 a46affd3 None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão"} {'f0': 78, 'f1': 666, 'f2': 73, 'fNone': 14, 'v0': 62, 'v1': 666, 'v2': 99, 'vNone': 4}
+ecu-1 18a5b1ea None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 73, 'f1': 666, 'f2': 73, 'f3': 1, 'fNone': 18, 'v0': 55, 'v1': 666, 'v2': 99, 'v3': 3, 'vNone': 8}
+ecu-2 a46affd3 None liga nivel=2 {"1": "1ª divisão", "2": "2ª divisão"} {'f0': 87, 'f1': 138, 'f2': 209, 'fNone': 18, 'v0': 134, 'v1': 105, 'v2': 210, 'vNone': 3}
+ecu-2 18a5b1ea None liga nivel=2 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 42, 'f1': 138, 'f2': 209, 'f3': 21, 'fNone': 42, 'v0': 53, 'v1': 105, 'v2': 210, 'v3': 62, 'vNone': 22}
+ecu-3 a46affd3 -
+ecu-3 18a5b1ea None liga nivel=3 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 477, 'f1': 3, 'f2': 56, 'f3': 418, 'fNone': 80, 'v0': 594, 'v1': 1, 'v2': 19, 'v3': 418, 'vNone': 2}
+ecu-copa a46affd3 None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão"} {'fNone': 202, 'v0': 97, 'v1': 63, 'v2': 42}
+ecu-copa 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 202, 'v0': 33, 'v1': 63, 'v2': 42, 'v3': 64}
+ecu-supercopa a46affd3 -
+ecu-supercopa 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 14, 'v1': 12, 'vNone': 2}
+par-1 a46affd3 None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão"} {'f0': 117, 'f1': 934, 'f2': 89, 'fNone': 19, 'v0': 99, 'v1': 935, 'v2': 117, 'vNone': 8}
+par-1 18a5b1ea None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 116, 'f1': 934, 'f2': 89, 'fNone': 20, 'v0': 99, 'v1': 935, 'v2': 117, 'vNone': 8}
+par-2 a46affd3 -
+par-2 18a5b1ea None liga nivel=2 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 106, 'f1': 83, 'f2': 261, 'f3': 39, 'fNone': 17, 'v0': 137, 'v1': 58, 'v2': 261, 'v3': 45, 'vNone': 5}
+par-3 a46affd3 -
+par-3 18a5b1ea None liga nivel=3 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 123, 'f2': 45, 'f3': 255, 'fNone': 17, 'v0': 146, 'v2': 38, 'v3': 255, 'vNone': 1}
+par-copa a46affd3 None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão"} {'fNone': 289, 'v0': 126, 'v1': 78, 'v2': 85}
+par-copa 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 289, 'v0': 83, 'v1': 78, 'v2': 85, 'v3': 43}
+par-supercopa a46affd3 -
+par-supercopa 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 9, 'v1': 9}
+per-1 a46affd3 None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão"} {'f-1': 1, 'f0': 153, 'f1': 1188, 'f2': 71, 'fNone': 48, 'v-1': 1, 'v0': 128, 'v1': 1188, 'v2': 93, 'vNone': 51}
+per-1 18a5b1ea None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f-1': 1, 'f0': 150, 'f1': 1188, 'f2': 74, 'fNone': 48, 'v-1': 1, 'v0': 107, 'v1': 1188, 'v2': 95, 'v3': 19, 'vNone': 51}
+per-2 a46affd3 -
+per-2 18a5b1ea None liga nivel=2 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 150, 'f1': 98, 'f2': 321, 'f3': 5, 'fNone': 32, 'v0': 158, 'v1': 76, 'v2': 322, 'v3': 40, 'vNone': 10}
+per-3 a46affd3 -
+per-3 18a5b1ea None liga nivel=3 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 236, 'f1': 19, 'f2': 40, 'f3': 127, 'fNone': 41, 'v0': 314, 'v2': 6, 'v3': 127, 'vNone': 16}
+per-copa-bicentenario a46affd3 -
+per-copa-bicentenario 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 60, 'v1': 36, 'v2': 24}
+per-copa-liga a46affd3 -
+per-copa-liga 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 34, 'v2': 16, 'vNone': 18}
+per-supercopa a46affd3 -
+per-supercopa 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 4, 'v1': 4}
+per-torneo-inca a46affd3 -
+per-torneo-inca 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 68, 'v0': 8, 'v1': 49, 'v2': 5, 'v3': 6}
+uru-1 a46affd3 None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 78, 'f1': 1324, 'f2': 111, 'fNone': 37, 'v0': 57, 'v1': 1326, 'v2': 152, 'vNone': 15}
+uru-1 18a5b1ea None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 78, 'f1': 1324, 'f2': 111, 'fNone': 37, 'v0': 57, 'v1': 1326, 'v2': 152, 'vNone': 15}
+uru-2 a46affd3 None liga nivel=2 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 87, 'f1': 155, 'f2': 428, 'f3': 22, 'fNone': 16, 'v0': 102, 'v1': 112, 'v2': 429, 'v3': 62, 'vNone': 3}
+uru-2 18a5b1ea None liga nivel=2 {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'f0': 87, 'f1': 155, 'f2': 428, 'f3': 22, 'fNone': 16, 'v0': 102, 'v1': 112, 'v2': 429, 'v3': 62, 'vNone': 3}
+uru-copa a46affd3 None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 222, 'v0': 84, 'v1': 52, 'v2': 38, 'v3': 48}
+uru-copa 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 222, 'v0': 82, 'v1': 52, 'v2': 38, 'v3': 50}
+uru-supercopa a46affd3 -
+uru-supercopa 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão", "3": "3ª divisão"} {'fNone': 18, 'v1': 16, 'vNone': 2}
+ven-1 a46affd3 None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão"} {'f0': 82, 'f1': 793, 'f2': 40, 'fNone': 75, 'v0': 55, 'v1': 790, 'v2': 79, 'vNone': 66}
+ven-1 18a5b1ea None liga nivel=1 {"1": "1ª divisão", "2": "2ª divisão"} {'f0': 82, 'f1': 793, 'f2': 40, 'fNone': 75, 'v0': 56, 'v1': 790, 'v2': 78, 'vNone': 66}
+ven-copa a46affd3 None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão"} {'fNone': 802, 'v0': 105, 'v1': 459, 'v2': 213, 'vNone': 25}
+ven-copa 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão"} {'fNone': 802, 'v0': 105, 'v1': 459, 'v2': 213, 'vNone': 25}
+ven-supercopa a46affd3 -
+ven-supercopa 18a5b1ea None copa nivel=None {"1": "1ª divisão", "2": "2ª divisão"} {'fNone': 3, 'v1': 2, 'vNone': 1}

@@ -1,0 +1,13 @@
+fij-1	ESC +0 -0 ~0 (antes 14, depois 14; clubes 17)	resto:{'EDS/*/dn/*': 1}
+ncl-copa	ESC +0 -0 ~0 (antes 22, depois 22; clubes 112)	resto:{'EDS/*/sp/*/*': 1}
+nzl-1	ESC +0 -0 ~0 (antes 48, depois 48; clubes 102)	resto:{'EDS/*/artof': 1, 'EDS/*/dn': 1}
+nzl-2	ESC +0 -0 ~0 (antes 35, depois 35; clubes 16)	resto:{'EDS/*/dn/*': 3, 'EDS/*/jogos/*/*': 780}
+nzl-copa	ESC +0 -0 ~0 (antes 46, depois 46; clubes 662)	resto:{'EDS/*/dn/*': 16}
+tah-1	ESC +0 -0 ~0 (antes 15, depois 15; clubes 32)	resto:{'EDS/*/dn/*': 3, 'EDS/*/jogos/*/*': 186, 'EDS/*/art/*/*': 15}
+tah-2	ESC +0 -0 ~0 (antes 12, depois 12; clubes 45)	resto:{'ARTCOB/*': 2, 'EDS/*/dn/*': 24, 'EDS/*/cob': 1, 'EDS/*/art/*/*': 1}
+tah-copa	ESC +0 -0 ~0 (antes 16, depois 16; clubes 69)	resto:{'ARTC/*/*/*': 1, 'EDS/*/dn/*': 1}
+tga-2	ESC +0 -0 ~0 (antes 0, depois 0; clubes 21)	resto:{'EDS/*/dn': 1}
+van-2	ESC +0 -0 ~0 (antes 6, depois 6; clubes 20)	resto:{'EDS/*/dn': 1}
+
+caminhos (nº de competições): {'EDS/*/dn/*': 6, 'EDS/*/sp/*/*': 1, 'EDS/*/artof': 1, 'EDS/*/dn': 3, 'EDS/*/jogos/*/*': 2, 'EDS/*/art/*/*': 2, 'ARTCOB/*': 1, 'EDS/*/cob': 1, 'ARTC/*/*/*': 1}
+ESC: +0 -0 ~0 em 0 competições

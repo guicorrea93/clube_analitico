@@ -1,0 +1,61 @@
+per-1 {'foi 0->2': 4, 'veio 0->2': 2, 'foi 2->0': 1, 'veio 0->3': 19}
+    1992 Deportivo Yurimaguas 16 foi 2->0 [0, 2] [0, 0]
+col-2 {'veio 0->3': 7, 'foi 0->3': 4, 'veio None->3': 1, 'foi 0->None': 12, 'veio 0->None': 11}
+    2004 Johann FC 15 foi 0->None [2, 0] [2, None]
+    2004 Chía FC 16 foi 0->None [2, 0] [2, None]
+    2004 Real Sincelejo 17 foi 0->None [2, 0] [2, None]
+    2006 Córdoba FC 13 veio 0->None [0, 2] [None, 2]
+    2010 Atlético de la Sabana 11 foi 0->None [2, 0] [2, None]
+    2010 Juventud Soacha 17 foi 0->None [2, 0] [2, None]
+    2011 Centauros Villavicencio 5 foi 0->None [2, 0] [2, None]
+    2011 Pacífico de Buenaventura 8 foi 0->None [2, 0] [2, None]
+    2012 Universitario de Popayán 6 veio 0->None [0, 2] [None, 2]
+    2012 Sucre FC 9 veio 0->None [0, 0] [None, None]
+    2012 Sucre FC 9 foi 0->None [0, 0] [None, None]
+    2012 Academia FC 18 foi 0->None [2, 0] [2, None]
+    ... 23
+chi-copa {'veio 0->2': 413, 'veio 0->3': 147}
+chi-1 {'foi 0->2': 173, 'foi 0->None': 1, 'veio 0->2': 182, 'veio 0->None': 1, 'foi 0->3': 1, 'foi None->2': 2}
+    1938 Unión Española 4 foi 0->None [1, 0] [1, None]
+    1940 Unión Española 10 veio 0->None [0, 1] [None, 1]
+bol-1 {'veio 0->None': 2}
+    2018 Apertura Aurora 11 veio 0->None [0, 1] [None, 1]
+    2018 Clausura Aurora 11 veio 0->None [0, 1] [None, 1]
+par-1 {'foi 0->None': 1}
+    1953 General Genes 11 foi 0->None [2, 0] [2, None]
+par-copa {'veio 0->3': 43}
+col-1 {'foi 0->None': 2}
+    2015 Apertura Uniautónoma 19 foi 0->None [1, 0] [1, None]
+    2015 Finalización Uniautónoma 16 foi 0->None [1, 0] [1, None]
+ecu-1 {'foi 0->None': 4, 'veio 0->3': 3, 'foi 0->3': 1, 'veio 0->None': 4}
+    1972 Olmedo 10 foi 0->None [1, 0] [1, None]
+    1985 Audaz Octubrino 14 veio 0->None [0, 1] [None, 1]
+    1985 Manta Sport 16 foi 0->None [1, 0] [1, None]
+    1986 9 de Octubre 15 foi 0->None [1, 0] [1, None]
+    1987 River Plate de Riobamba 17 veio 0->None [0, 1] [None, 1]
+    1987 Deportivo Cotopaxi 18 veio 0->None [0, 0] [None, None]
+    1987 Deportivo Cotopaxi 18 foi 0->None [0, 0] [None, None]
+    1989 Delfín 9 veio 0->None [0, 1] [None, 1]
+ecu-2 {'veio 0->3': 62, 'foi 0->None': 25, 'veio 0->None': 19, 'foi 0->3': 20, 'foi None->3': 1}
+    1972 1ª etapa Politécnico 5 foi 0->None [1, 0] [1, None]
+    1972 1ª etapa Juventud Italiana 7 foi 0->None [1, 0] [1, None]
+    1972 2ª etapa Juventud Italiana 4 foi 0->None [1, 0] [1, None]
+    1972 2ª etapa Politécnico 7 foi 0->None [1, 0] [1, None]
+    1972 2ª etapa Olmedo 8 foi 0->None [1, 0] [1, None]
+    1982 1ª etapa Audaz Octubrino 4 foi 0->None [0, 0] [0, None]
+    1982 1ª etapa LDU de Cuenca 6 foi 0->None [0, 0] [0, None]
+    1982 1ª etapa Macará 7 foi 0->None [0, 0] [0, None]
+    1982 1ª etapa Deportivo Cuenca 8 foi 0->None [1, 0] [1, None]
+    1982 2ª etapa Macará 3 foi 0->None [0, 0] [0, None]
+    1982 2ª etapa Deportivo Cuenca 4 foi 0->None [1, 0] [1, None]
+    1982 2ª etapa Audaz Octubrino 5 foi 0->None [0, 0] [0, None]
+    ... 44
+col-copa {'veio 0->None': 1}
+    2015 Once Manizales 9 veio 0->None [0, None] [None, None]
+ecu-copa {'veio 0->3': 64}
+ven-1 {}
+uru-1 {}
+uru-2 {}
+uru-copa {}
+arg-1 {}
+arg-copa {}

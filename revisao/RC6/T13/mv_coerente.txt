@@ -1,0 +1,43 @@
+per-1 nível 1 {'a rebaixado e ficou/subiu': 3, 'e foi para nível sem o clube': 1, 'e veio para nível sem o clube': 1, 'd caiu sem estar em rb': 1}
+    a rebaixado e ficou/subiu [('1966', 'Alfonso Ugarte de Chiclín', 12, [0, 1]), ('1966', 'Octavio Espinosa', 14, [0, 1]), ('1968', 'Carlos Mannucci', 9, [0, 1])] 
+    d caiu sem estar em rb [('1999', 'América Cochahuayco', 13, [2, 2])] 
+    e foi para nível sem o clube [('1990', 'FBC Aurora', 1, 1991)] 
+    e veio para nível sem o clube [('1992', 'Unión Minas', 1, 1991)] 
+per-2 nível 2 {'d caiu sem estar em rb': 1}
+    d caiu sem estar em rb [('2016', 'Alianza Universidad', 7, [2, 3])] 
+per-3 nível 3 {}
+chi-1 nível 1 {'d caiu sem estar em rb': 4}
+    d caiu sem estar em rb [('1990', 'Naval de Talcahuano', 13, [1, 3]), ('1998', 'Provincial Osorno', 14, [1, 2]), ('1999', 'Cobresal', 13, [2, 2]), ('1999', 'Deportes Iquique', 14, [1, 2])] 
+chi-2 nível 2 {}
+chi-3 nível 3 {}
+bol-1 nível 1 {'d caiu sem estar em rb': 1}
+    d caiu sem estar em rb [('1999', 'San José', 11, [1, 2])] 
+bol-2 nível 2 {}
+bol-3 nível 3 {}
+par-1 nível 1 {'d caiu sem estar em rb': 1}
+    d caiu sem estar em rb [('2021 Clausura', 'Sportivo Luqueño', 6, [1, 2])] 
+par-2 nível 2 {}
+par-3 nível 3 {}
+ecu-1 nível 1 {'a rebaixado e ficou/subiu': 20, 'd caiu sem estar em rb': 1}
+    a rebaixado e ficou/subiu [('1971', 'LDU de Portoviejo', 8, [1, 1]), ('1971', 'Deportivo Quito', 12, [1, 1]), ('1972', 'Universidad Católica de Quito', 9, [1, 1]), ('1973', 'América de Quito', 7, [1, 1]), ('1974', 'Deportivo Quito', 9, [1, 1]), ('1975', 'Deportivo Quito', 9, [1, 1])] ...
+    d caiu sem estar em rb [('2005 Apertura', 'LDU de Loja', 6, [2, 2])] 
+ecu-2 nível 2 {}
+ecu-3 nível 3 {}
+col-1 nível 1 {'a rebaixado e ficou/subiu': 2, 'd caiu sem estar em rb': 1}
+    a rebaixado e ficou/subiu [('1994', 'Atlético Bucaramanga', 16, [1, 1]), ('1995', 'Cúcuta Deportivo', 16, [1, 1])] 
+    d caiu sem estar em rb [('1995', 'Atlético Huila', 15, [1, 2])] 
+col-2 nível 2 {'a rebaixado e ficou/subiu': 1}
+    a rebaixado e ficou/subiu [('2001', 'Deportivo Antioquia', 16, [2, 2])] 
+col-3 nível 3 {}
+arg-1 nível 1 {'a rebaixado e ficou/subiu': 4, 'd caiu sem estar em rb': 4}
+    a rebaixado e ficou/subiu [('1933 Liga', 'Argentinos Juniors', 14, [1, 1]), ('1977 Metropolitano', 'Platense', 20, [1, 1]), ('1977 Metropolitano', 'Ferro Carril Oeste', 23, [1, 1]), ('2016', 'Argentinos Juniors', 29, [1, 1])] 
+    d caiu sem estar em rb [('2016', 'Sarmiento', 20, [1, 2]), ('2016', 'Aldosivi', 21, [1, 2]), ('2016', 'Quilmes', 27, [1, 2]), ('2016', 'Atlético Rafaela', 30, [1, 2])] 
+arg-2 nível 2 {'d caiu sem estar em rb': 16, 'a rebaixado e ficou/subiu': 2}
+    a rebaixado e ficou/subiu [('1994/95', 'Deportivo Italiano', 19, [2, 2]), ('1997/98', 'Douglas Haig', 30, [2, 2])] 
+    d caiu sem estar em rb [('1970', 'Almagro', 9, [2, 3]), ('1977', 'Talleres de Remedios de Escalada', 15, [2, 3]), ('1981', 'Villa Dálmine', 21, [2, 3]), ('1985', 'San Miguel (Argentina)', 2, [3, 3]), ('1985', 'Quilmes', 6, [2, 3]), ('1985', 'Atlanta', 7, [1, 3])] ...
+arg-3 nível 3 {}
+uru-1 nível 1 {}
+uru-2 nível 2 {'d caiu sem estar em rb': 1}
+    d caiu sem estar em rb [('2021', 'Villa Teresa', 11, [2, 3])] 
+ven-1 nível 1 {'d caiu sem estar em rb': 5}
+    d caiu sem estar em rb [('1992/93', 'Unión Deportiva Lara', 9, [1, 2]), ('2001/02', 'Portuguesa FC', 9, [1, 2]), ('2008/09', 'Unión Atlético Maracaibo', 15, [1, 2]), ('2015', 'Metropolitanos', 19, [1, 2]), ('2024', 'Angostura FC', 12, [1, 2])] 
