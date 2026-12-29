@@ -198,8 +198,11 @@ def placar_oficial(j) -> tuple:
 
 # artilheiros com duas fontes que fecham (D-75; revisão de 25/12/2026): só 2000, em que a lista da RSSSF (nz00, "Top Scorers"),
 # a da Wikipédia ("2000 New Zealand National Soccer League") e a soma dos autores dos jogos da fase de liga dão o mesmo.
-# Fora: 1996/97 (a soma dá 12 também ao S Mack, que a lista não tem; faltam 7 autores), 2001 (a RSSSF só tem as listas das
-# ligas regionais) e de 2011/12 em diante (só a Wikipédia; o Ultimate NZ Soccer não tem a lista)
+# Fora (motivos corrigidos na revisão de 26/12/2026, RC5-252): 1996/97 (a lista da RSSSF, nz97 "Top Scorers (Regular
+# Season)", e a soma dos autores dão T Stevens, North Shore United, 14, mas as duas são da RSSSF e não há Wikipédia da
+# temporada: falta a 2ª fonte), 2001 (a RSSSF só tem as listas das ligas regionais), 2011/12 a 2025 (só a Wikipédia) e 2026
+# (a tabela da Wikipédia copia a do Ultimate NZ Soccer, que ela cita: Garbhan Coughlan, Cashmere Technical, 12; mas a caixa
+# da mesma página dá 10 e o pacote não tem os autores da fase nacional para conferir)
 ARTILHEIROS: dict[str, list[tuple[str, str, int, str]]] = {
     "2000": [("Commins Menapi", "Nelson Suburbs", 15, "RSSSF (nz00) + Wikipédia (en); a soma dos autores da fase de liga confere")],
 }
@@ -463,7 +466,9 @@ def relatorio(eds: list[dict]) -> None:
             "Suburbs 1-1 Western Springs, Western Springs 2-0 Christchurch United; Western Springs promovido): fora, como os "
             "playoffs de acesso dos outros anos.",
             "- Artilheiros: só 2000, com duas fontes que fecham (D-75: a lista da RSSSF, a da Wikipédia e a soma dos autores); "
-            "1996/97 não fecha, 2001 não tem a lista da liga nacional e de 2011/12 em diante só a Wikipédia tem a lista.", ""]
+            "1996/97 só com a RSSSF (a lista e a soma dos autores dão T Stevens 14; não há Wikipédia da temporada), 2001 sem a "
+            "lista da liga nacional, de 2011/12 a 2025 só a Wikipédia e 2026 com a Wikipédia contra ela mesma (a tabela, "
+            "copiada do Ultimate NZ Soccer, dá 12 ao Garbhan Coughlan; a caixa da página, 10).", ""]
     RELATORIO.write_text("\n".join(out), encoding="utf-8")
 
 

@@ -112,6 +112,10 @@ def ler(e: Edicao) -> tuple[list[J], list[T]]:
             data = j.data
             jogos.append(J(pg, ini + j.linha, fase, grupo, j.mandante, j.visitante, j.gm, j.gv, j.rodada, data, j.especial,
                            j.nota, j.local, j.gols_texto, j.pen_m, j.pen_v, j.prorrogacao, j.gm_of, j.gv_of))
+    # temporada que cruza o ano: do mês do 1º jogo (julho, se ele vem antes) até dezembro no 1º ano. 2020/21 e 2021/22
+    # começaram em outubro e novembro e terminaram em julho (revisão de 26/12/2026, RC5-247: julho ia para o 1º ano)
+    meses = [int(j.data[5:7]) for j in jogos if j.data]
+    corte = max(7, meses[0]) if meses and meses[0] >= 7 else 7
     saida = []
     for j in jogos:
         c = CORRIGE.get((j.pagina, j.linha, j.mandante, j.visitante), CORRIGE.get((j.pagina, j.linha), ...))
@@ -121,8 +125,8 @@ def ler(e: Edicao) -> tuple[list[J], list[T]]:
             for campo, valor in c[0].items():
                 setattr(j, campo, valor)
             j.correcao = c[1]
-        if j.data and e.ano_fim > e.ano_inicio:   # temporada que cruza o ano: julho-dezembro no 1º ano
-            j.data = f"{e.ano_inicio if int(j.data[5:7]) >= 7 else e.ano_fim}{j.data[4:]}"
+        if j.data and e.ano_fim > e.ano_inicio:
+            j.data = f"{e.ano_inicio if int(j.data[5:7]) >= corte else e.ano_fim}{j.data[4:]}"
         elif j.data:
             j.data = f"{e.ano_inicio}{j.data[4:]}"
         saida.append(j)

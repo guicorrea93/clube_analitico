@@ -911,29 +911,7 @@ null,
 "gm": 0,
 "gv": 3,
 "data": "2021-12-04",
-"gols": [
-[
-32,
-null,
-"v",
-"Makalu XOWI",
-"normal"
-],
-[
-83,
-null,
-"v",
-"Yannick VERO",
-"normal"
-],
-[
-94,
-null,
-"v",
-"Francois MU",
-"normal"
-]
-]
+"gols": null
 },
 {
 "id": "12143",
@@ -5312,7 +5290,7 @@ null,
 ],
 [
 90,
-null,
+1,
 "v",
 "Roonui TINIRAUARII",
 "normal"
@@ -5405,7 +5383,7 @@ null,
 ],
 [
 90,
-null,
+2,
 "v",
 "Eden Tinitua CADOUSTEAU",
 "normal"

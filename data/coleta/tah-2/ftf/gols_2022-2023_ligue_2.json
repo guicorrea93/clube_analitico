@@ -880,7 +880,7 @@ null,
 ],
 [
 90,
-null,
+1,
 "v",
 "Levy TUHARIUA",
 "normal"
@@ -1975,7 +1975,7 @@ null,
 ],
 [
 90,
-null,
+2,
 "v",
 "Manuura (j) GITTON",
 "normal"
@@ -2511,7 +2511,7 @@ null,
 ],
 [
 90,
-null,
+2,
 "v",
 "Hoani Paul TAHUTINI",
 "normal"
@@ -2608,7 +2608,7 @@ null,
 ],
 [
 90,
-null,
+5,
 "v",
 "Smith TINO",
 "normal"
@@ -3776,64 +3776,7 @@ null,
 "gm": 7,
 "gv": 1,
 "data": "2023-05-12",
-"gols": [
-[
-19,
-null,
-"v",
-"Marcel PAARIOTARE",
-"normal"
-],
-[
-25,
-null,
-"m",
-"Tunui PIHAATAE",
-"normal"
-],
-[
-29,
-null,
-"m",
-"Tunui PIHAATAE",
-"normal"
-],
-[
-35,
-null,
-"m",
-"Tunui PIHAATAE",
-"normal"
-],
-[
-35,
-null,
-"m",
-"Tunui PIHAATAE",
-"normal"
-],
-[
-47,
-null,
-"m",
-"Tunui PIHAATAE",
-"normal"
-],
-[
-49,
-null,
-"m",
-"Tunui PIHAATAE",
-"normal"
-],
-[
-90,
-null,
-"m",
-"Bryan Matoarii Arava BERNARDINO",
-"normal"
-]
-]
+"gols": null
 },
 {
 "id": "14720",
@@ -4043,7 +3986,7 @@ null,
 ],
 [
 90,
-null,
+2,
 "v",
 "Remuela Temahaukura ROOPINIA",
 "normal"
@@ -4390,7 +4333,7 @@ null,
 ],
 [
 90,
-null,
+2,
 "m",
 "Raitupu MARMOUYET",
 "normal"

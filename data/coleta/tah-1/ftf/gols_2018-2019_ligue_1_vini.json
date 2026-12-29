@@ -2443,15 +2443,7 @@ null,
 "gm": 0,
 "gv": 1,
 "data": "2019-01-15",
-"gols": [
-[
-71,
-null,
-"v",
-"Aymeric WONG",
-"normal"
-]
-]
+"gols": null
 },
 {
 "id": "8000",
@@ -3150,36 +3142,7 @@ null,
 "gm": 2,
 "gv": 2,
 "data": "2019-02-02",
-"gols": [
-[
-72,
-null,
-"v",
-"Viritua TIAIHO",
-"normal"
-],
-[
-80,
-null,
-"v",
-"Hiria GUILLOUX",
-"normal"
-],
-[
-88,
-null,
-"m",
-"Alvin (j) TEHAU",
-"normal"
-],
-[
-88,
-null,
-"m",
-"Alvin (j) TEHAU",
-"normal"
-]
-]
+"gols": null
 },
 {
 "id": "8060",

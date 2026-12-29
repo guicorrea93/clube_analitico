@@ -4,7 +4,7 @@ Gerado por `python coleta/tah-1/importar.py`. Pacote em `data/coleta/tah-1/pacot
 
 ## Resumo
 
-- 79 edições (1948 a 2025/26), 31 com jogos; 2647 jogos, 11748 gols, 4428 com autor.
+- 79 edições (1948 a 2025/26), 31 com jogos; 2647 jogos, 11748 gols, 4996 com autor.
 - Escopo aprovado pelo Guilherme em 24/11/2026 (docstring de `coleta/tah-1/edicoes.py`): desde 1948, até 2025/26, "2025/26" nas temporadas que cruzam o ano, nomes com "AS", em 1956, 1957 e 1961 vale a RSSSF.
 - Pontuação: 4-2-1 (vitória, empate, derrota) na maior parte dos anos recentes, 3-2-1 em 1969-1971 e 2007/08, 3-1-0 de 1998/99 a 2002/03. A classificação traz os pontos oficiais; `ajuste_pontos` = bônus e punições.
 - Classificação final: playoff do título, grupo do rebaixamento e o resto pela fase regular; campeão e vice no topo.
@@ -14,7 +14,7 @@ Gerado por `python coleta/tah-1/importar.py`. Pacote em `data/coleta/tah-1/pacot
 - **RSSSF** (`data/coleta/tah-1/rsssf/`, `baixar_rsssf.py`): lista de campeões e páginas por temporada (1968-1971, 1985, 1998/99 em diante).
 - **Wikipédia em inglês** (`data/coleta/tah-1/wikipedia/`, `baixar_wikipedia.py`): segunda fonte do campeão (lista da página "Tahiti Ligue 1", que copia uma versão antiga da RSSSF).
 - **ogol** (`data/coleta/tah-1/ogol/`, cache em `data/cache/ogol-tah-1/`, `baixar_ogol.py`): jogos de 2012/13 e 2013/14 (playoff), 2021/22 e 2023/24; nas outras edições só o campeão.
-- **FTF** (`data/coleta/tah-1/ftf/`, `baixar_ftf.py`; páginas dos jogos em `data/cache/ftf-tah/`, `ftf_jogos.py`): os autores dos gols (com o minuto) de 2015/16 a 2024/25, nos jogos em que a RSSSF não os dá e a cronologia da página do jogo fecha com o placar; o jogo é casado pelo par de clubes e o placar (revisão de 25/12/2026).
+- **FTF** (`data/coleta/tah-1/ftf/`, `baixar_ftf.py`; páginas dos jogos em `data/cache/ftf-tah/`, `ftf_jogos.py`): os autores dos gols (com o minuto) de 2015/16 a 2024/25, nos jogos em que a RSSSF não os dá e a cronologia da página do jogo fecha com o placar e com o resumo dos autores de cada time no topo da página; o jogo é casado pelo par de clubes e o placar (revisão de 25/12/2026). No jogo casado, o mando e a data seguem a FTF (a organizadora), com os da RSSSF na observação (revisão de 26/12/2026, RC5-251).
 
 ## Correções e decisões
 
@@ -96,14 +96,14 @@ Gerado por `python coleta/tah-1/importar.py`. Pacote em `data/coleta/tah-1/pacot
 | 2013/14 | fase regular (10 clubes) + playoff do título (6 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 75 | 75 | 358 | 0 | AS Pirae | AS Tefana |  |
 | 2014/15 | fase regular (10 clubes) + playoff do título (6 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 75 | 75 | 442 | 0 | AS Tefana | AS Pirae |  |
 | 2015/16 | fase regular (8 clubes) + semifinais + final; 4 pontos por vitória, 2 por empate e 1 por derrota | 87 | 87 | 418 | 133 | AS Tefana | Central Sport |  |
-| 2016/17 | fase regular (10 clubes) + semifinais + final; 4 pontos por vitória, 2 por empate e 1 por derrota | 138 | 138 | 624 | 431 | AS Dragon | AS Vénus |  |
-| 2017/18 | pontos corridos (10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 135 | 135 | 803 | 607 | Central Sport | AS Tefana |  |
-| 2018/19 | pontos corridos (10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 136 | 136 | 630 | 605 | AS Vénus | AS Tiare Tahiti |  |
+| 2016/17 | fase regular (10 clubes) + semifinais + final; 4 pontos por vitória, 2 por empate e 1 por derrota | 138 | 138 | 624 | 583 | AS Dragon | AS Vénus |  |
+| 2017/18 | pontos corridos (10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 135 | 135 | 803 | 775 | Central Sport | AS Tefana |  |
+| 2018/19 | pontos corridos (10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 136 | 136 | 630 | 601 | AS Vénus | AS Tiare Tahiti |  |
 | 2019/20 | pontos corridos (10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 75 | 75 | 333 | 323 | AS Pirae | AS Vénus | temporada interrompida pela covid-19; o AS Pirae, 1º da tabela, foi declarado campeão |
 | 2020/21 | fase regular (13 clubes) + playoff do título (7 clubes) + grupo do rebaixamento (6 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 129 | 129 | 636 | 411 | AS Pirae | AS Vénus | covid-19: turno único na fase regular, depois os playoffs |
-| 2021/22 | pontos corridos (12 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 132 | 132 | 670 | 523 | AS Pirae | AS Dragon |  |
-| 2022/23 | fase regular (12 clubes) + playoff do título (6 clubes) + grupo do rebaixamento (6 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 126 | 126 | 668 | 316 | AS Tefana | AS Pirae |  |
-| 2023/24 | fase regular (12 clubes) + playoff do título (6 clubes) + grupo do rebaixamento (6 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 127 | 127 | 692 | 298 | AS Pirae | AS Vénus |  |
+| 2021/22 | pontos corridos (12 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 132 | 132 | 670 | 637 | AS Pirae | AS Dragon |  |
+| 2022/23 | fase regular (12 clubes) + playoff do título (6 clubes) + grupo do rebaixamento (6 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 126 | 126 | 668 | 386 | AS Tefana | AS Pirae |  |
+| 2023/24 | fase regular (12 clubes) + playoff do título (6 clubes) + grupo do rebaixamento (6 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 127 | 127 | 692 | 366 | AS Pirae | AS Vénus |  |
 | 2024/25 | pontos corridos (10 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 136 | 136 | 720 | 671 | AS Vénus | AS Pirae |  |
 | 2025/26 | fase regular (10 clubes) + playoff do título (6 clubes) + grupo do rebaixamento (5 clubes); 4 pontos por vitória, 2 por empate e 1 por derrota | 120 | 120 | 633 | 0 | AS Tefana | AS Pirae |  |
 

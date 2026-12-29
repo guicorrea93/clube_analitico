@@ -106,7 +106,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0001,AS Taiarapu,Tutehau Teavaina Tufariua,90,,normal,FTF
 2018-0001,AS Taiarapu,Yohann Tihoni,91,,normal,FTF
 2018-0002,Central Sport,Jess Horoi,88,,normal,FTF
-2018-0002,AS Tefana,Alvin (j) Tehau,46,,normal,FTF
+2018-0002,AS Tefana,Alvin Tehau,46,,normal,FTF
 2018-0002,AS Tefana,Temarii Tinorua,47,,normal,FTF
 2018-0002,AS Tefana,Viritua Tiaiho,67,,normal,FTF
 2018-0003,AS Pirae,Tearii Charles Labaste,22,,normal,FTF
@@ -134,7 +134,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0005,AS Vénus,Teaonui Tehau,90,,normal,FTF
 2018-0006,AS Pirae,Gervais Chan Kat,34,,normal,FTF
 2018-0006,AS Pirae,Sandro Manu Tau,56,,normal,FTF
-2018-0006,AS Dragon,Rainui Alexis Tze - Yu,31,,normal,FTF
+2018-0006,AS Dragon,Rainui Alexis Tze-Yu,31,,normal,FTF
 2018-0006,AS Dragon,Tamatoa Tetauira,62,,normal,FTF
 2018-0008,AS Manu-Ura,Francois Mu,35,,normal,FTF
 2018-0008,AS Manu-Ura,Garry Rochette,57,,normal,FTF
@@ -166,7 +166,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0015,AS Tefana,Heimana Pito,59,,normal,FTF
 2018-0016,AS Tamarii Temanava,Ramssi Tapotofarerani,52,,normal,FTF
 2018-0016,AS Jeunes Tahitiens,Robert Chonvant,68,,normal,FTF
-2018-0017,AS Dragon,Rainui Alexis Tze - Yu,24,,normal,FTF
+2018-0017,AS Dragon,Rainui Alexis Tze-Yu,24,,normal,FTF
 2018-0017,AS Dragon,Hubert Tauha,56,,normal,FTF
 2018-0017,AS Dragon,Marama Kevin Vahirua,88,,normal,FTF
 2018-0017,AS Jeunes Tahitiens,Abraham Maperi,31,,normal,FTF
@@ -182,7 +182,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0018,AS Vénus,Tauarii Taputuarai,90,,normal,FTF
 2018-0018,AS Vénus,Teaonui Tehau,104,,normal,FTF
 2018-0019,AS Dragon,Tanaiarii Daniel Seino,53,,normal,FTF
-2018-0019,AS Dragon,Rainui Alexis Tze - Yu,69,,normal,FTF
+2018-0019,AS Dragon,Rainui Alexis Tze-Yu,69,,normal,FTF
 2018-0019,AS Vénus,Teaonui Tehau,15,,normal,FTF
 2018-0019,AS Vénus,Teaonui Tehau,81,,normal,FTF
 2019-0001,AS Olympic Mahina,Ariirata Pouira,81,,normal,FTF
@@ -210,7 +210,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0008,AS Tamarii Temanava,Tauhiti Keck,28,,normal,FTF
 2019-0008,AS Tamarii Temanava,Tauhiti Keck,65,,normal,FTF
 2019-0008,AS Dragon,Roonui Tehau,47,,normal,FTF
-2019-0008,AS Dragon,Rainui Alexis Tze - Yu,91,,normal,FTF
+2019-0008,AS Dragon,Rainui Alexis Tze-Yu,91,,normal,FTF
 2019-0009,AS Tefana,Alexandre Claude Jacq,11,,normal,FTF
 2019-0009,AS Tefana,Benoit Mathon,26,,normal,FTF
 2019-0009,AS Tefana,Benoit Mathon,47,,normal,FTF
@@ -263,8 +263,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2020-0003,AS Mataiea,Amaiterai Doom,32,,normal,FTF
 2020-0003,AS Mataiea,Amaiterai Doom,35,,normal,FTF
 2020-0004,AS Dragon,Samuel Hnanyine,29,,normal,FTF
-2020-0004,AS Dragon,Rainui Alexis Tze - Yu,37,,normal,FTF
-2020-0004,AS Dragon,Rainui Alexis Tze - Yu,61,,normal,FTF
+2020-0004,AS Dragon,Rainui Alexis Tze-Yu,37,,normal,FTF
+2020-0004,AS Dragon,Rainui Alexis Tze-Yu,61,,normal,FTF
 2020-0004,AS Dragon,Ariitapu Asen,87,,normal,FTF
 2020-0004,AS Dragon,Lawson Kohumoetini,90,,normal,FTF
 2020-0004,AS Tefana,Benoit Mathon,91,,normal,FTF
@@ -386,7 +386,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0002,AS Dragon,Samuel Hnanyine,60,,normal,FTF
 2021-0002,AS Dragon,Francois Mu,79,,normal,FTF
 2021-0002,AS Dragon,Francois Mu,80,,normal,FTF
-2021-0002,AS Dragon,Rainui Alexis Tze - Yu,90,,normal,FTF
+2021-0002,AS Dragon,Rainui Alexis Tze-Yu,90,,normal,FTF
 2021-0002,AS Manu-Ura,Matatia Paama,2,,normal,FTF
 2021-0002,AS Manu-Ura,Matatia Paama,10,,normal,FTF
 2021-0002,AS Manu-Ura,Teuiau Faura,32,,normal,FTF
@@ -531,10 +531,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0012,AS Taiarapu,Timiona Parker,60,,normal,FTF
 2022-0012,AS Papenoo,Heinere Arnold Iriti,1,,normal,FTF
 2022-0013,AS Vénus,Teaonui Tehau,12,,normal,FTF
-2022-0013,AS Vénus,Rainui Alexis Tze - Yu,44,,normal,FTF
+2022-0013,AS Vénus,Rainui Alexis Tze-Yu,44,,normal,FTF
 2022-0013,AS Vénus,Teaonui Tehau,73,,normal,FTF
 2022-0013,AS Vénus,Teaonui Tehau,88,,normal,FTF
-2022-0013,AS Vénus,Jean Claude (j) Paraue,90,,normal,FTF
+2022-0013,AS Vénus,Jean Claude Paraue,90,,normal,FTF
 2022-0014,AS Tiare Anani,Ariimana Tiaihau,4,,normal,FTF
 2022-0014,AS Dragon,Samuel Hnanyine,19,,normal,FTF
 2022-0014,AS Dragon,Samuel Hnanyine,35,,normal,FTF
@@ -560,7 +560,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0018,AS Dragon,Roonui Tinirauarii,69,,normal,FTF
 2022-0018,AS Tamarii Punaruu,Moeterauri Rohi,73,,normal,FTF
 2022-0019,AS Vénus,Tauhiti Keck,51,,normal,FTF
-2022-0019,AS Vénus,Rainui Alexis Tze - Yu,64,,normal,FTF
+2022-0019,AS Vénus,Rainui Alexis Tze-Yu,64,,normal,FTF
 2022-0019,AS Vénus,Teaonui Tehau,83,,normal,FTF
 2022-0019,AS Pirae,Matatia Paama,6,,normal,FTF
 2022-0020,AS Jeunesse Marquisienne,Julien Vaiagina,90,,normal,FTF
@@ -581,8 +581,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0022,AS Dragon,Gervais Chan Kat,84,,normal,FTF
 2022-0022,AS Dragon,Francois Mu,87,,normal,FTF
 2022-0023,AS Vénus,Teaonui Tehau,10,,normal,FTF
-2022-0023,AS Vénus,Rainui Alexis Tze - Yu,45,,normal,FTF
-2022-0023,AS Vénus,Rainui Alexis Tze - Yu,48,,normal,FTF
+2022-0023,AS Vénus,Rainui Alexis Tze-Yu,45,,normal,FTF
+2022-0023,AS Vénus,Rainui Alexis Tze-Yu,48,,normal,FTF
 2022-0023,AS Vénus,Teaonui Tehau,73,,normal,FTF
 2022-0024,AS Vénus,Roonui Tehau,33,,normal,FTF
 2022-0024,AS Vénus,Teaonui Tehau,40,,normal,FTF
@@ -590,11 +590,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0001,AS Olympic Mahina,Orai Piokoe,64,,normal,FTF
 2023-0001,AS Olympic Mahina,Malam Teiki Richmond,75,,normal,FTF
 2023-0001,AS Olympic Mahina,Ricky Tetuaroa,89,,normal,FTF
-2023-0001,AS Excelsior,Punua Teriihaoa-hanere Tetuaiteroi,87,,contra,FTF
+2023-0001,AS Excelsior,Punua Teriihaoa-Hanere Tetuaiteroi,87,,contra,FTF
 2023-0002,Central Sport,Allan Hnyeikone,2,,normal,FTF
 2023-0002,Central Sport,Nohoarii Iete Deane,5,,contra,FTF
 2023-0002,Central Sport,Allan Hnyeikone,14,,normal,FTF
-2023-0002,Central Sport,Eranio Yakeula,45,,normal,FTF
+2023-0002,Central Sport,Eranio Yakeula,45,4,normal,FTF
 2023-0002,Central Sport,Yorick Philippe Ono Wadehnane,67,,normal,FTF
 2023-0002,Central Sport,Roberto Reva,68,,normal,FTF
 2023-0002,Central Sport,Allan Hnyeikone,70,,normal,FTF
@@ -643,7 +643,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0008,AS Tiare Tahiti,Manariitehauroa Porlier,42,,normal,FTF
 2023-0008,AS Tiare Tahiti,Ronald Bruno Wilfred Heiarii Teraiharoa,45,,normal,FTF
 2023-0008,AS Tiare Tahiti,Stephane Ernest Adloff,54,,normal,FTF
-2023-0008,AS Tiare Tahiti,Tehani Jean-jacques Porlier,66,,normal,FTF
+2023-0008,AS Tiare Tahiti,Tehani Jean-Jacques Porlier,66,,normal,FTF
 2023-0008,AS Tiare Tahiti,Manariitehauroa Porlier,76,,normal,FTF
 2023-0008,AS Tiare Tahiti,Manariitehauroa Porlier,85,,normal,FTF
 2023-0009,AS Taiarapu,Timiona Parker,10,,normal,FTF
@@ -673,7 +673,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0012,AS Tefana,Farearii Kevin Taneroo Tuteina,70,,normal,FTF
 2023-0013,AS Vénus,Teaonui Tehau,2,,normal,FTF
 2023-0013,AS Vénus,Hikutini Teihoarii Tamarii,22,,normal,FTF
-2023-0014,AS Taiarapu,Tanaoa Hioe,45,,normal,FTF
+2023-0014,AS Taiarapu,Tanaoa Hioe,45,1,normal,FTF
 2023-0014,AS Taiarapu,Clement Vaiarii Tehahe,64,,normal,FTF
 2023-0014,AS Tapuhute,Junior Tiaoao,10,,normal,FTF
 2023-0014,AS Tapuhute,Junior Tiaoao,42,,normal,FTF
@@ -683,7 +683,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0015,AS Tohiea,Herehaunui Tarepa Gerard Ferrand,27,,normal,FTF
 2023-0015,AS Tohiea,Herehaunui Tarepa Gerard Ferrand,30,,normal,FTF
 2023-0015,AS Tohiea,Herehaunui Tarepa Gerard Ferrand,55,,normal,FTF
-2023-0016,AS Tamarii Temanava,Rainui Alexis Tze - Yu,16,,normal,FTF
+2023-0016,AS Tamarii Temanava,Rainui Alexis Tze-Yu,16,,normal,FTF
 2023-0016,AS Manu-Ura,Moana Taero,22,,normal,FTF
 2023-0016,AS Manu-Ura,Teiki Tanata,88,,normal,FTF
 2023-0017,AS Tiare Tahiti,Manariitehauroa Porlier,7,,normal,FTF
@@ -697,15 +697,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2023-0019,AS Pirae,Tehotu Louis Gitton,65,,normal,FTF
 2023-0019,AS Pirae,Sandro Manu Tau,76,,normal,FTF
 2023-0019,AS Taravao AC,Franck Papaura,85,,normal,FTF
-2023-0019,AS Taravao AC,Franck Papaura,90,,normal,FTF
+2023-0019,AS Taravao AC,Franck Papaura,90,3,normal,FTF
 2023-0020,AS Tamarii Punaruu,Luciano Maiti,70,,normal,FTF
 2023-0020,AS Manu-Ura,Smith Tino,40,,normal,FTF
 2023-0020,AS Manu-Ura,Monakea Fuller,83,,normal,FTF
 2023-0021,AS Tefana,Viritua Tiaiho,56,,normal,FTF
-2023-0021,AS Tefana,Viritua Tiaiho,90,,normal,FTF
+2023-0021,AS Tefana,Viritua Tiaiho,90,2,normal,FTF
 2023-0021,Central Sport,William Voirin,5,,normal,FTF
 2023-0021,Central Sport,Jess Horoi,27,,normal,FTF
-2023-0022,AS Tohiea,Herehaunui Tarepa Gerard Ferrand,90,,normal,FTF
+2023-0022,AS Tohiea,Herehaunui Tarepa Gerard Ferrand,90,4,normal,FTF
 2023-0022,AS Pirae,Ariiura Labaste,9,,normal,FTF
 2023-0022,AS Pirae,Tamatoa Tetauira,18,,normal,FTF
 2023-0022,AS Pirae,Yohann Tihoni,67,,normal,FTF
@@ -750,9 +750,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0004,AS Taiarapu,Tutehau Teavaina Tufariua,80,,normal,FTF
 2024-0004,AS Taiarapu,Moana Cuny,85,,normal,FTF
 2024-0005,AS Tapuhute,Simon Teuiarii Taruoura,89,,normal,FTF
-2024-0005,AS Jeunes Tahitiens,Rainui Alexis Tze - Yu,29,,normal,FTF
+2024-0005,AS Jeunes Tahitiens,Rainui Alexis Tze-Yu,29,,normal,FTF
 2024-0005,AS Jeunes Tahitiens,Herehaunui Tarepa Gerard Ferrand,38,,normal,FTF
-2024-0005,AS Jeunes Tahitiens,Rainui Alexis Tze - Yu,64,,normal,FTF
+2024-0005,AS Jeunes Tahitiens,Rainui Alexis Tze-Yu,64,,normal,FTF
 2024-0006,AS Tiare Hinano,Albert Mairau,3,,normal,FTF
 2024-0006,AS Tiare Hinano,Ariinui Metua,4,,normal,FTF
 2024-0006,AS Tiare Hinano,Ariinui Metua,24,,normal,FTF
@@ -788,12 +788,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0008,AS Pirae,Matatia Paama,11,,normal,FTF
 2024-0008,AS Pirae,Ariiura Labaste,18,,normal,FTF
 2024-0008,AS Pirae,Sandro Manu Tau,31,,normal,FTF
-2024-0008,AS Pirae,Yohann Tihoni,45,,normal,FTF
+2024-0008,AS Pirae,Yohann Tihoni,45,4,normal,FTF
 2024-0008,AS Pirae,Yohann Tihoni,50,,normal,FTF
 2024-0008,AS Pirae,Steven Tetuanuitefarerii,56,,normal,FTF
-2024-0008,AS Pirae,KalÏ Lenoir,74,,normal,FTF
+2024-0008,AS Pirae,Kalï Lenoir,74,,normal,FTF
 2024-0008,AS Pirae,Yohann Tihoni,80,,normal,FTF
-2024-0008,AS Pirae,Yohann Tihoni,90,,normal,FTF
+2024-0008,AS Pirae,Yohann Tihoni,90,1,normal,FTF
 2024-0009,AS Tamarii Punaruu,Heimana Tepa,63,,normal,FTF
 2024-0009,AS Tamarii Punaruu,Garry Rochette,65,,normal,FTF
 2024-0009,AS Tamarii Punaruu,Sake Josue Wathiepel,77,,normal,FTF
@@ -833,7 +833,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0015,AS Dragon,Teheivarii Ludivion,78,,normal,FTF
 2024-0016,AS Jeunes Tahitiens,Herehaunui Tarepa Gerard Ferrand,22,,normal,FTF
 2024-0016,Central Sport,Makalu Xowi,12,,normal,FTF
-2024-0016,Central Sport,Noah Jean-felix Jacquemetton,90,,normal,FTF
+2024-0016,Central Sport,Noah Jean-Felix Jacquemetton,90,2,normal,FTF
 2024-0017,AS Tamarii Punaruu,Moeterauri Rohi,79,,normal,FTF
 2024-0018,AS Tiare Tahiti,Manariitehauroa Porlier,4,,normal,FTF
 2024-0018,AS Vénus,Teaonui Tehau,52,,normal,FTF
@@ -845,12 +845,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0020,AS Tamarii Temanava,Heihau Hanere,67,,normal,FTF
 2024-0020,AS Tamarii Temanava,Hendry Sheece Gelima,87,,normal,FTF
 2024-0020,AS Tamarii Temanava,Haureva Tetuanui,124,,normal,FTF
-2024-0021,AS Dragon,Roonui Tinirauarii,90,,normal,FTF
+2024-0021,AS Dragon,Roonui Tinirauarii,90,4,normal,FTF
 2024-0022,AS Tamarii Punaruu,Moeterauri Rohi,34,,normal,FTF
 2024-0022,AS Tamarii Punaruu,Moeterauri Rohi,51,,normal,FTF
 2024-0022,AS Tamarii Punaruu,Garry Rochette,59,,normal,FTF
 2024-0023,AS Tiare Hinano,Teiki Vaea,9,,normal,FTF
-2024-0023,AS Tiare Hinano,Teiki Vaea,90,,normal,FTF
+2024-0023,AS Tiare Hinano,Teiki Vaea,90,2,normal,FTF
 2024-0023,AS Tiare Hinano,Teiki Vaea,119,,normal,FTF
 2024-0023,AS Tamarii Punaruu,Sake Josue Wathiepel,32,,normal,FTF
 2024-0023,AS Tamarii Punaruu,Garry Rochette,55,,normal,FTF
@@ -870,7 +870,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0003,AS Jeunes Tahitiens,Loyd Hnawia,47,,normal,FTF
 2025-0003,AS Tiare Tahiti,Tohivea Haring,19,,normal,FTF
 2025-0003,AS Tiare Tahiti,Tohivea Haring,26,,normal,FTF
-2025-0003,AS Tiare Tahiti,Temanuehau Mariteragi,90,,normal,FTF
+2025-0003,AS Tiare Tahiti,Temanuehau Mariteragi,90,6,normal,FTF
 2025-0004,AS Tamarii Temanava,Bryan Toromona,46,,normal,FTF
 2025-0004,AS Tamarii Temanava,Bryan Toromona,55,,normal,FTF
 2025-0004,AS Manu-Ura,Temarama Fraddy Tauihara,77,,normal,FTF
@@ -912,7 +912,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0011,AS Tamarii Punaruu,Tekaki Sangue,84,,normal,FTF
 2025-0011,AS Tamarii Punaruu,Anuhea Arapari,85,,normal,FTF
 2025-0011,AS Tamarii Punaruu,Niihau Nathan Siaou Chin,88,,normal,FTF
-2025-0011,AS Tamarii Punaruu,Anuhea Arapari,90,,normal,FTF
+2025-0011,AS Tamarii Punaruu,Anuhea Arapari,90,1,normal,FTF
 2025-0012,AS Dragon,Ariitapu Asen,90,,normal,FTF
 2025-0012,AS Mira,Mihirau David Heaven Germain,35,,normal,FTF
 2025-0013,Central Sport,Maitere Tanerii,17,,normal,FTF
@@ -942,7 +942,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0017,AS Dragon,Roonui Tinirauarii,33,,normal,FTF
 2025-0018,AS Vénus,Mana Emile Teniau,53,,normal,FTF
 2025-0018,AS Vénus,Tauhiti Keck,75,,normal,FTF
-2025-0018,AS Vénus,Eddy Kaspard,90,,normal,FTF
+2025-0018,AS Vénus,Eddy Kaspard,90,2,normal,FTF
 2025-0018,AS Tefana,Tauatua Lucas,58,,normal,FTF
 2025-0019,AS Tamarii Temanava,Tinorua Joel Toromona,9,,normal,FTF
 2025-0019,AS Tamarii Temanava,Bryan Toromona,43,,normal,FTF
@@ -953,16 +953,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0020,AS Pirae,Desire Ngiamba,57,,normal,FTF
 2025-0021,AS Pirae,Ariiura Labaste,21,,normal,FTF
 2025-0021,AS Pirae,Yohann Tihoni,28,,normal,FTF
-2025-0021,AS Pirae,Tiaitau Patrice Vauquelin,45,,normal,FTF
+2025-0021,AS Pirae,Tiaitau Patrice Vauquelin,45,1,normal,FTF
 2025-0021,AS Pirae,Taumihau Tiatia,53,,normal,FTF
 2025-0021,AS Pirae,Matatia Paama,57,,normal,FTF
 2025-0021,AS Pirae,Anahoa Aharau,66,,normal,FTF
-2025-0021,AS Pirae,Taumihau Tiatia,90,,normal,FTF
-2025-0021,AS Pirae,Ariiura Labaste,90,,normal,FTF
+2025-0021,AS Pirae,Taumihau Tiatia,90,2,normal,FTF
+2025-0021,AS Pirae,Ariiura Labaste,90,3,normal,FTF
 2025-0021,AS Tamarii Temanava,Theophile Turuarii Marirai,52,,normal,FTF
 2025-0021,AS Tamarii Temanava,Theophile Turuarii Marirai,56,,normal,FTF
 2025-0021,AS Tamarii Temanava,Maheanuu Arapari,87,,normal,FTF
 2025-0021,AS Tamarii Temanava,Theophile Turuarii Marirai,89,,normal,FTF
 2025-0023,AS Pirae,Taumihau Tiatia,38,,normal,FTF
 2025-0023,AS Pirae,Patrick Tepa,44,,normal,FTF
-2025-0023,AS Tamarii Punaruu,Sake Josue Wathiepel,90,,normal,FTF
+2025-0023,AS Tamarii Punaruu,Sake Josue Wathiepel,90,1,normal,FTF

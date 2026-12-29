@@ -219,7 +219,7 @@ null,
 ],
 [
 90,
-null,
+4,
 "v",
 "Elias JAMET",
 "normal"
@@ -389,29 +389,7 @@ null,
 "gm": 3,
 "gv": 0,
 "data": "2025-12-12",
-"gols": [
-[
-42,
-null,
-"m",
-"Julien DECLERCQ",
-"normal"
-],
-[
-73,
-null,
-"m",
-"Raimanaarii TEMARII",
-"normal"
-],
-[
-79,
-null,
-"m",
-"Tamatea VAHITETE",
-"normal"
-]
-]
+"gols": null
 },
 {
 "id": "20557",
@@ -849,7 +827,7 @@ null,
 ],
 [
 90,
-null,
+1,
 "m",
 "Dylan Bob Matahi FAURA",
 "normal"
@@ -944,7 +922,7 @@ null,
 ],
 [
 45,
-null,
+1,
 "v",
 "Rainui Alexis TZE - YU",
 "normal"

@@ -1923,9 +1923,9 @@ e fecha com a fonte; nada muda campeão, vice ou títulos).
      clubes, o placar e a temporada (mando e data desempatam). Em todos os jogos casados, a soma dos autores de cada lado
      é igual ao placar.
      - tah-copa: +967 gols com autor, 186 jogos, de 2016/17 a 2025.
-     - tah-1: +4.310 gols com autor, 835 jogos, de 2015/16 a 2024/25 (`coleta/tah-1/baixar_ftf.py` novo, com os 10
+     - tah-1: +4.316 gols com autor, 835 jogos, de 2015/16 a 2024/25 (`coleta/tah-1/baixar_ftf.py` novo, com os 10
        calendários da Ligue 1). Só onde a RSSSF não dá os autores.
-     - tah-2: +4.437 gols com autor, 860 jogos, de 2015/16 a 2025/26 (o jogo vem da FTF; casa pelo número do jogo).
+     - tah-2: +4.442 gols com autor, 860 jogos, de 2015/16 a 2025/26 (o jogo vem da FTF; casa pelo número do jogo).
    - **Artilheiro da nzl-1 de 2000:** Commins Menapi (Nelson Suburbs), 15 gols. Duas fontes (RSSSF nz00 e Wikipédia em
      inglês) e a soma dos autores da fase de liga do pacote dão o mesmo (D-75).
 2. **Commit:** "Coleta Oceania: ajustes de 25/12 (autores da FTF e artilheiro da nzl-1)".
@@ -1938,9 +1938,52 @@ e fecha com a fonte; nada muda campeão, vice ou títulos).
    - tah-1 2015/16: só 27 das 84 páginas de jogo abriram (as outras dão erro 500 no site da FTF).
    - tah-1 2022/23 e 2023/24: a FTF só tem a 1ª fase (66 jogos); 2025/26: o calendário da Ligue 1 não foi achado.
    - Jogos em que a cronologia da FTF não fecha com o placar: ficam sem autores.
-   - Artilheiros da nzl-1: 1996/97 (a soma dos autores não fecha com a lista da RSSSF: S Mack com 12 fora da lista, 7
-     autores faltando), 2001 (a RSSSF não tem a lista da liga nacional) e 2011/12 em diante (só a Wikipédia; a D-75 pede
+   - Artilheiros da nzl-1: 1996/97 (motivo corrigido em 29/12, RC5-252: a lista da RSSSF e a soma dos autores dão
+     T Stevens 14, mas as duas são da RSSSF e não há Wikipédia da temporada), 2001 (a RSSSF não tem a lista da liga nacional) e 2011/12 em diante (só a Wikipédia; a D-75 pede
      duas fontes).
 7. **Ligas prontas para a 1ª revisão:** nenhuma nova (as 31 da Oceania já tiveram a 1ª revisão). Para reconferir: os
    autores da FTF nas três do Taiti e o artilheiro de 2000 da nzl-1.
 8. **Próxima:** a revisão reconfere. A fase 4 só com o aviso do Guilherme.
+
+## Revisão de 26/12, parte 1: autores da FTF e artilheiros da nzl-1 — 29/12/2026
+
+Ordem do Guilherme (29/12): corrigir os achados com fonte (RC5-209, 210, 224 a 226, 245 a 253), em duas partes. Esta é a
+parte 1 (RC5-245 a 253).
+
+1. **O que foi feito:**
+   - **RC5-245 (tah-1 2024/25):** o Manu-Ura 0-8 Mira de 21/09 fica sem autores (a página 17478 não fecha) e o Mira 8-0
+     Manu-Ura de 21/12 fica com os 8 da página 17524. O `casar()` agora casa contra todos os jogos da FTF (também os de
+     cronologia que não fecha, que depois ficam sem os gols) e o de mando trocado só com a data a até 3 dias.
+   - **RC5-246 (tah-1, tah-2):** placar "-1" ou gol que não dá para ler = cronologia que não fecha. Saem os 5 jogos da
+     revisão e mais 2 com o mesmo defeito (tah-1 2018/19 Arue 0-1 Dragon, página 8002; 2021/22 Temanava 0-3 Dragon,
+     12142). Nova 2ª conferência: o resumo dos autores de cada time no topo da página; os 10.477 gols que ficam batem
+     com ele (inclusive os 181 gols contra, no time que ganhou o gol); sai o tah-2 2019/20 Tefana B 3-1 Papara (10342).
+   - **RC5-247 (tah-1):** na temporada que começa em outubro ou novembro, julho vai para o 2º ano: 2020/21 os 3 jogos da
+     rodada 10 em 02-03/07/2021; 2021/22 os 12 das rodadas 21 e 22 em 08-16/07/2022.
+   - **RC5-248:** o acréscimo da FTF ("90'+4'") vai para o gols.csv: tah-1 78, tah-2 21, tah-copa 17; acima de 20
+     ("56'+93'", "45'+45'") fica só o minuto.
+   - **RC5-249:** sem o "(j)", hífen junto ("Tze-Yu"), maiúscula depois do hífen ("Jean-Yves"); na tah-1 o nome da FTF
+     igual a um da RSSSF sem acento e sem hífen fica com a grafia da RSSSF (29 gols: "Stéphane Gélima", "Jean-Claude
+     Chang Koei Chang").
+   - **RC5-250 (tah-1):** "AS OLYMPIC DE MAHINA", "U17" e "TAHITI U19" no tradutor: +93 jogos com autores.
+   - **RC5-251:** o jogo casado segue a FTF (a organizadora) no mando e na data, com os da RSSSF na observação ("mando
+     da FTF (página do jogo); a RSSSF dá X x Y", "data da FTF (a RSSSF dá dd/mm/aaaa)"): tah-1 7 mandos e 11 datas (1 a
+     3 dias), tah-copa 2 mandos (2020 Mahitoa x Central Sport e Pirae x Tiare Tahiti). Nada muda placar ou pontos.
+   - **RC5-252 (nzl-1):** o motivo certo no código, no relatório e neste arquivo: 1996/97 a lista da RSSSF tem o S Mack;
+     a lista e a soma dos autores dão T Stevens (North Shore United) 14, mas as duas são da RSSSF e não há Wikipédia da
+     temporada (falta a 2ª fonte da D-75). 2026: a tabela da Wikipédia copia a do Ultimate NZ Soccer, que ela cita
+     (Garbhan Coughlan 12), mas a caixa da mesma página dá 10 e o pacote não tem os autores da fase nacional: fica fora.
+   - **RC5-253:** os números de 25/12 corrigidos (tah-1 +4.316, tah-2 +4.442).
+   - Números de agora: gols da FTF na tah-1 4.884 (927 jogos), tah-2 4.411 (855), tah-copa 967 (186). Em todos, a soma
+     dos autores de cada lado = o placar.
+2. **Commit:** "Coleta Oceania: revisão de 26/12, parte 1 (autores da FTF e artilheiros da nzl-1)".
+3. **Teste de carga:** OK nos dois testes, nas 4 (tah-1, tah-2, tah-copa, nzl-1); os 12 avisos de mata-mata da tah-copa
+   são os de antes.
+4. **Pedidos ao banco e ao painel (agente 1):** recarregar tah-1, tah-2 e tah-copa (gols.csv e partidas.csv); a nzl-1 não
+   mudou no pacote (só o texto).
+5. **Decisões do agente:** o jogo casado com a FTF segue a FTF no mando e na data (é a organizadora; a RSSSF fica na
+   observação); a cronologia que o resumo da página contradiz não entra.
+6. **Ainda não feito:** 2026 da nzl-1 (a Wikipédia se contradiz) e 1996/97 (falta a 2ª fonte). A parte 2 (datas da D-228:
+   RC5-209, 210, 224, 225, 226) vem a seguir.
+7. **Ids corrigidos (para a revisão reconferir):** RC5-245, 246, 247, 248, 249, 250, 251, 252 (motivo), 253.
+8. **Próxima:** parte 2 (datas).

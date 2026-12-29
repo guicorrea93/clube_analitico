@@ -1649,36 +1649,7 @@ null,
 "gm": 3,
 "gv": 1,
 "data": "2020-01-31",
-"gols": [
-[
-15,
-null,
-"v",
-"Noah Tautu Gabriel AUSSILLOUS",
-"normal"
-],
-[
-21,
-null,
-"m",
-"Takai SCHMIT",
-"normal"
-],
-[
-47,
-null,
-"m",
-"Teviarai JORDAN",
-"normal"
-],
-[
-55,
-null,
-"m",
-"Tauarii ANI",
-"normal"
-]
-]
+"gols": null
 },
 {
 "id": "10575",
@@ -2215,92 +2186,7 @@ null,
 "gm": 10,
 "gv": 2,
 "data": "2020-03-07",
-"gols": [
-[
-16,
-null,
-"v",
-"Amaiterai DOOM",
-"normal"
-],
-[
-16,
-null,
-"m",
-"Amaiterai DOOM",
-"normal"
-],
-[
-24,
-null,
-"m",
-"Amaiterai DOOM",
-"normal"
-],
-[
-30,
-null,
-"m",
-"Tamatoa Barry Stam TAUIHARA",
-"normal"
-],
-[
-43,
-null,
-"m",
-"Amaiterai DOOM",
-"normal"
-],
-[
-57,
-null,
-"m",
-"Amaiterai DOOM",
-"normal"
-],
-[
-60,
-null,
-"m",
-"Amaiterai DOOM",
-"normal"
-],
-[
-66,
-null,
-"m",
-"Alexis TCHEOU",
-"normal"
-],
-[
-71,
-null,
-"m",
-"Marcel PAARIOTARE",
-"normal"
-],
-[
-73,
-null,
-"m",
-"Heimoana ZAVERONI",
-"normal"
-],
-[
-90,
-null,
-"m",
-"Amaiterai DOOM",
-"normal"
-],
-[
-91,
-null,
-"v",
-"Tinirau FAUA",
-"normal"
-]
-]
+"gols": null
 },
 {
 "id": "10358",

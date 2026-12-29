@@ -426,16 +426,29 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    fecha a região (1971-0056). RC5-212: van-2 2018/19, duas datas do ogol (23/03 e 16/03). fij-1: "Nome (2)" nos autores (+78
    gols). Carga OK nas 13. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Revisão de 25/12").
 54. **Ajustes de 25/12: autores da FTF (Taiti) e artilheiros da nzl-1 (liberados pelo Guilherme, 25/12).** No GitHub
-   (hash a pôr). `comum-oceania/ftf_jogos.py`: a página de cada jogo da FTF (tps.ftf.pf/games/<id>/, cache em
+   (6f89ec13). `comum-oceania/ftf_jogos.py`: a página de cada jogo da FTF (tps.ftf.pf/games/<id>/, cache em
    `data/cache/ftf-tah/`, fora do git) dá os gols da cronologia (minuto, autor, gol contra, pênalti); o lado sai da mudança
    do placar e a cronologia que não fecha com o placar fica de fora. Resumo por calendário em
    `data/coleta/<slug>/ftf/gols_*.json`; o jogo do pacote casa pelo par de clubes, o placar e a temporada (mando e data
    desempatam). tah-copa: +967 gols (186 jogos, 2016/17 a 2025). tah-1 (`baixar_ftf.py` novo, 10 calendários da Ligue 1
-   de 2015/16 a 2024/25): +4310 gols (835 jogos); 2015/16 só 27 de 84 páginas (as outras dão erro 500), 2022/23 e 2023/24
-   só a 1ª fase, 2025/26 sem calendário. tah-2: +4437 gols (860 jogos, pelo número do jogo do calendário). Em todos os
+   de 2015/16 a 2024/25): +4316 gols (835 jogos); 2015/16 só 27 de 84 páginas (as outras dão erro 500), 2022/23 e 2023/24
+   só a 1ª fase, 2025/26 sem calendário. tah-2: +4442 gols (860 jogos, pelo número do jogo do calendário). Em todos os
    jogos a soma dos autores por lado = o placar. nzl-1: artilheiro de 2000 (Commins Menapi, Nelson Suburbs, 15: RSSSF +
    Wikipédia + a soma dos autores); 1996/97 não fecha, 2001 sem a lista da liga nacional, 2011/12+ só a Wikipédia (D-75
    pede duas). Carga OK nas 4. Recado no fim de `docs/coleta/pedidos-oceania.md` ("Ajustes de 25/12").
+55. **Revisão de 26/12, parte 1: os autores da FTF e os artilheiros da nzl-1 (ordem do Guilherme, 29/12).** No GitHub
+   (hash a pôr). `ftf_jogos.py`: o acréscimo "90'+4&#039;" (RC5-248; acima de 20 fica só o minuto); placar "-1" ou gol
+   ilegível = cronologia que não fecha (RC5-246: 7 jogos, 5 da revisão + Arue 0-1 Dragon 2018/19 e Temanava 0-3 Dragon
+   2021/22); 2ª conferência pelo resumo dos autores de cada time no topo da página (time 1 "Nome 15'", time 2 "15' Nome";
+   10.477 gols batem; sai o Tefana B 3-1 Papara de 2019/20); `casar()` contra todos os jogos (também os sem gols) e
+   mando trocado só com a data a até 3 dias (RC5-245); `nome()` sem "(j)", hífen junto, maiúscula depois do hífen e
+   `unificar()` com a grafia da RSSSF no pacote (RC5-249, 29 na tah-1); `seguir_ftf()`: o jogo casado segue a FTF no
+   mando e na data, com os da RSSSF na observação (RC5-251: tah-1 7 mandos e 11 datas, tah-copa 2 mandos).
+   `clubes_tah.py`: "AS OLYMPIC DE MAHINA", "U17", "TAHITI U19" (RC5-250, +93 jogos). `tah-1/ler.py`: a temporada
+   que começa em outubro ou novembro põe julho no 2º ano (RC5-247, 15 jogos). nzl-1 (RC5-252): o motivo certo dos
+   artilheiros fora (1996/97 só com a RSSSF, T Stevens 14; 2026: a Wikipédia dá 12 na tabela e 10 na caixa). Números
+   de 25/12 corrigidos (RC5-253: 4316 e 4442). Agora: tah-1 4884 gols FTF (927 jogos), tah-2 4411 (855), tah-copa 967
+   (186). Os resumos `ftf/gols_*.json` refeitos só pelo cache. Carga OK nas 4.
 
 ### Decisões do Guilherme (23/11)
 

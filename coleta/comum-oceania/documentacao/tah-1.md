@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 79, de 1948 a 2025/26; 48 sem jogos.
-- **Jogos:** 2647 (2639 com placar); **gols:** 11748; **gols com autor:** 4428 (38%); **cartões:** 0.
+- **Jogos:** 2647 (2639 com placar); **gols:** 11748; **gols com autor:** 4996 (43%); **cartões:** 0.
 - **Clubes:** 34; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 79 edições; **tabelas publicadas guardadas para conferência:** 413 linhas.
-- **No banco:** sim; **último commit do pacote:** fcad2ea49.
+- **No banco:** sim; **último commit do pacote:** 6f89ec133.
 - **Observação da competição:** 1ª divisão do Taiti (Polinésia Francesa) de 1948 a 2025/26, uma edição por título, como na lista de campeões da RSSSF: Division d'Honneur, Division Fédérale (2003/04) e Ligue 1 (2008/09). A maioria das edições até 1998 tem só o campeão; jogos em 1968 (parte), 1969-1971 e de 1998/99 em diante (parte até 2004/05; 2011/12 só com as tabelas). Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota na maior parte dos anos recentes; a classificação traz os pontos oficiais.
 
 ## 2. Edições, fontes e regras
@@ -61,8 +61,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 11 | 24 | 33% | 0% | 75% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 798 | 77% | 0% | 100% | 0% | 0% | 0% | 4% | 0.0 |
-| 2010s | 10 | 896 | 100% | 0% | 99% | 0% | 0% | 0% | 49% | 0.0 |
-| 2020s | 6 | 770 | 100% | 0% | 100% | 0% | 0% | 0% | 55% | 0.0 |
+| 2010s | 10 | 896 | 100% | 0% | 99% | 0% | 0% | 0% | 57% | 0.0 |
+| 2020s | 6 | 770 | 100% | 0% | 100% | 0% | 0% | 0% | 61% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
 
@@ -463,7 +463,7 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 ## 8. O que não deu para coletar
 
 - **Edições sem jogos** (48): 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2011/12.
-- **Décadas com menos da metade dos gols com autor:** 1960s, 1970s, 1990s, 2000s, 2010s.
+- **Décadas com menos da metade dos gols com autor:** 1960s, 1970s, 1990s, 2000s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1960s, 1970s, 1990s, 2000s, 2010s, 2020s.
 - Árbitro e estatísticas de jogo: nenhuma fonte em lote.
 
@@ -473,6 +473,12 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 - 1956, 1957 e 1961: a Wikipédia dá outro campeão (copia uma versão antiga da RSSSF); vale a RSSSF (decisão do Guilherme, 24/11/2026). Uma fonte da época (Journal de Tahiti) resolveria.
 - 1998/99 a 2004/05 com parte dos jogos; 2010/11 (playoff) e 2011/12 só com as tabelas.
 - Autores dos gols só em poucas temporadas; artilheiros, cartões, estádio e público não coletados.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tah-1.md`):
+
+- RC5-245 (media) G autores (ligação FTF errada) — 2024/25: A página 17524 é o jogo de 21/12/2024, AS MIRA 8-0 AS MANU URA (rodada 10), não o de 21/09. O jogo de 21/09 é o 17478 (AS MANU URA 0-8 AS MIRA), cuja cronologia não fecha (um gol com placar '0 - 0'), por isso ficou fora 
+- RC5-247 (media) C datas (ano errado) — 2020/21; 2021/22: RSSSF tahiti2022 '[Jul 8]', '[Jul 9]', '[Jul 15]', '[Jul 16]' no fim da temporada e tahiti2021 '[Jul 2]', '[Jul 3]': o leitor põe julho no ano de início. As páginas da FTF ligadas agora dão 2022-07-08 a 2022-07-16 (13355
+- RC5-250 (baixa) G autores (falta, não declarada) — 2016/17 a 2023/24: clubes_copa.clube('AS OLYMPIC DE MAHINA'|'U17'|'TAHITI U19', ano) devolve None (testado), então casar() descarta. Os outros não ligados são legítimos: 3 jogos 'awd' e 16 da FTF sem jogo do pacote na mesma data (2019/20 a
 
 ## 10. Arquivos e comandos
 

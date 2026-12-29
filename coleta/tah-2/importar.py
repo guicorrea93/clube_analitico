@@ -901,6 +901,8 @@ def gravar(eds: list[dict]) -> None:
     _csv("partidas.csv", ["id", "temporada", "fase", "grupo", "rodada", "data", "hora", "mandante", "visitante", "gols_mandante",
                           "gols_visitante", "penaltis_mandante", "penaltis_visitante", "resultado_especial", "estadio", "cidade",
                           "publico", "fonte", "fonte_id", "gols_texto", "observacao"], pa_l)
+    # uma grafia só por jogador: o nome da FTF igual a um da RSSSF sem acento e sem hífen fica com o da RSSSF (RC5-249)
+    print("nomes da FTF com a grafia da RSSSF:", ftf_jogos.unificar(go_l, 2, 6))
     _csv("gols.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], go_l)
     _csv("cartoes.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
     _csv("classificacao_final.csv", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro",

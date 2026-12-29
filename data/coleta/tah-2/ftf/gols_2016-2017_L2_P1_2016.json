@@ -293,36 +293,7 @@ null,
 "gm": 0,
 "gv": 4,
 "data": "2016-10-01",
-"gols": [
-[
-24,
-null,
-"v",
-"Milton JEAN",
-"normal"
-],
-[
-37,
-null,
-"v",
-"Josue Iotua AH LO",
-"normal"
-],
-[
-46,
-null,
-"v",
-"Valdano KOHUMOETINI",
-"normal"
-],
-[
-64,
-null,
-"v",
-"Romain Claude Alain Herve COURTADE",
-"normal"
-]
-]
+"gols": null
 },
 {
 "id": "3948",

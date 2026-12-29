@@ -318,11 +318,15 @@ def main() -> None:
                 ref += f"|ftf:{r[0]}"
                 for lado, c in ((r[1], j.mandante), (r[2], j.visitante)):
                     go_l += [[f"{ano}-{n:04d}", c, jog, mi, "" if ac is None else ac, tipo, "FTF"] for jog, mi, ac, tipo in lado]
+                ftf_jogos.seguir_ftf(j, r[3], j.obs)   # mando e data da FTF (revisão de 26/12/2026, RC5-251)
             nomes[j.mandante][f"rsssf:{C.limpa(j.nome_m)}"].append(ano)
             nomes[j.visitante][f"rsssf:{C.limpa(j.nome_v)}"].append(ano)
             gols += (j.gm or 0) + (j.gv or 0)
-            pa_l.append([f"{ano}-{n:04d}", temp, j.fase, "", "", j.data or "", "", j.mandante, j.visitante,
-                         "" if j.gm is None else j.gm, "" if j.gv is None else j.gv, "" if j.pen_m is None else j.pen_m,
+            tr = getattr(j, "troca_mando", False)
+            pa_l.append([f"{ano}-{n:04d}", temp, j.fase, "", "", j.data or "", "",
+                         *((j.visitante, j.mandante) if tr else (j.mandante, j.visitante)),
+                         *(("" if x is None else x) for x in ((j.gv, j.gm) if tr else (j.gm, j.gv))),
+                         "" if j.pen_m is None else j.pen_m,
                          "" if j.pen_v is None else j.pen_v, j.especial, j.estadio, j.cidade, "", fonte,
                          ref, j.gols_texto, "; ".join(o for o in j.obs if o)])
         for k, fz in enumerate(ordem_fases, 1):
@@ -431,7 +435,8 @@ def relatorio(resumo: list, sem_res: list[str], difs: list[str], n_clubes: int, 
             "- 2000, 2001, 2002, 2011, 2012 e 2015 com parte dos jogos; a final de 2018/19 sem conferência na FTF.",
             "- Autores dos gols até 2015/16 (só em algumas finais, no `gols_texto`); de 2016/17 a 2024/25 vêm da página de cada "
             "jogo da FTF (`coleta/comum-oceania/ftf_jogos.py`; resumo em `data/coleta/tah-copa/ftf/gols_*.json`), só onde a "
-            "cronologia fecha com o placar; cartões e público.", ""]
+            "cronologia fecha com o placar e com o resumo dos autores da página; no jogo casado, o mando e a data seguem a FTF, "
+            "com os da RSSSF na observação (RC5-251); cartões e público.", ""]
     RELATORIO.write_text("\n".join(out), encoding="utf-8")
 
 

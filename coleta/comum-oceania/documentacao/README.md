@@ -6,8 +6,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Neozelandês | 56 (1970–2026) | 0 | 7849 | 2894 | 0 | 102 | 47 / 9 | sim | fcad2ea49 | 1 | [nzl-1](nzl-1.md) |
-| Campeonato Taitiano | 79 (1948–2025/26) | 48 | 2647 | 4428 | 0 | 34 | 23 / 0 | sim | fcad2ea49 | 0 | [tah-1](tah-1.md) |
+| Campeonato Neozelandês | 56 (1970–2026) | 0 | 7849 | 2894 | 0 | 102 | 47 / 9 | sim | 6f89ec133 | 2 | [nzl-1](nzl-1.md) |
+| Campeonato Taitiano | 79 (1948–2025/26) | 48 | 2647 | 4996 | 0 | 34 | 23 / 0 | sim | 6f89ec133 | 3 | [tah-1](tah-1.md) |
 | Campeonato Neocaledônio | 76 (1950–2026) | 40 | 2473 | 188 | 0 | 63 | 21 / 4 | sim | fcad2ea49 | 0 | [ncl-1](ncl-1.md) |
 | Campeonato Fijiano | 50 (1977–2026) | 22 | 2175 | 326 | 0 | 17 | 20 / 1 | sim | fcad2ea49 | 0 | [fij-1](fij-1.md) |
 | Campeonato Papua-Nova-Guineense | 19 (2006–2026) | 0 | 1337 | 541 | 0 | 76 | 15 / 3 | sim | fe0dc4e07 | 0 | [png-1](png-1.md) |
@@ -21,7 +21,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Knockout Championship (Ilhas Salomão) | 2 (2011–2012) | 0 | 24 | 0 | 0 | 8 | 0 / 0 | sim | f67448171 | 0 | [sol-copa](sol-copa.md) |
 | Fiji FA Cup Tournament | 35 (1991–2026) | 0 | 518 | 0 | 0 | 14 | 23 / 3 | sim | 66d93b539 | 1 | [fij-copa](fij-copa.md) |
 | Coupe de Calédonie | 71 (1954–2026) | 0 | 549 | 0 | 0 | 112 | 0 / 0 | sim | ea6b1c5a1 | 1 | [ncl-copa](ncl-copa.md) |
-| Coupe de Polynésie | 82 (1938–2026) | 19 | 612 | 967 | 0 | 70 | 0 / 0 | sim | fcad2ea49 | 0 | [tah-copa](tah-copa.md) |
+| Coupe de Polynésie | 82 (1938–2026) | 19 | 612 | 967 | 0 | 70 | 0 / 0 | sim | 6f89ec133 | 0 | [tah-copa](tah-copa.md) |
 | Cook Islands Cup | 45 (1950–2026) | 18 | 103 | 0 | 0 | 8 | 0 / 0 | sim | ea6b1c5a1 | 0 | [cok-copa](cok-copa.md) |
 | Copa de Samoa | 9 (1997–2014) | 3 | 58 | 0 | 0 | 22 | 0 / 0 | sim | 66d93b539 | 0 | [sam-copa](sam-copa.md) |
 | FFAS President's Cup | 4 (2010–2014) | 0 | 17 | 0 | 0 | 16 | 0 / 0 | sim | f67448171 | 0 | [asa-copa](asa-copa.md) |
@@ -31,7 +31,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Ligas Regionais da Nova Zelândia | 57 (1970–2026) | 0 | 20670 | 51 | 0 | 241 | 20 / 37 | sim | fcad2ea49 | 2 | [nzl-2](nzl-2.md) |
 | 2ª Divisão Fijiana | 26 (1985–2026) | 3 | 526 | 17 | 0 | 18 | 12 / 1 | sim | fcad2ea49 | 0 | [fij-2](fij-2.md) |
 | Promotion d'Honneur da Nova Caledônia | 21 (2002–2026) | 2 | 1287 | 0 | 0 | 107 | 5 / 3 | sim | fcad2ea49 | 0 | [ncl-2](ncl-2.md) |
-| Segunda Divisão Taitiana | 31 (1965–2025/26) | 7 | 1995 | 4611 | 0 | 48 | 19 / 0 | sim | fcad2ea49 | 0 | [tah-2](tah-2.md) |
+| Segunda Divisão Taitiana | 31 (1965–2025/26) | 7 | 1995 | 4580 | 0 | 48 | 19 / 0 | sim | 6f89ec133 | 0 | [tah-2](tah-2.md) |
 | Liga de Port Vila | 17 (2009/10–2025/26) | 0 | 1067 | 107 | 0 | 20 | 14 / 2 | sim | fcad2ea49 | 0 | [van-2](van-2.md) |
 | Segunda Divisão Samoana | 13 (1984–2023) | 10 | 288 | 0 | 0 | 49 | 3 / 0 | sim | c930d3c16 | 0 | [sam-2](sam-2.md) |
 | Segunda Divisão Samoano-Americana | 4 (2012–2015) | 0 | 102 | 0 | 0 | 13 | 4 / 0 | sim | c930d3c16 | 0 | [asa-2](asa-2.md) |

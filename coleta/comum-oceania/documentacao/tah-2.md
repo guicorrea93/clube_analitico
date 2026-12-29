@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 31, de 1965 a 2025/26; 7 sem jogos.
-- **Jogos:** 1995 (1944 com placar); **gols:** 8715; **gols com autor:** 4611 (53%); **cartões:** 0.
+- **Jogos:** 1995 (1944 com placar); **gols:** 8715; **gols com autor:** 4580 (53%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 28 edições; **tabelas publicadas guardadas para conferência:** 403 linhas.
-- **No banco:** sim; **último commit do pacote:** fcad2ea49.
+- **No banco:** sim; **último commit do pacote:** 6f89ec133.
 - **Observação da competição:** 2ª divisão da ilha de Tahiti (Polinésia Francesa), abaixo da 1ª divisão, de 1965 a 2025/26, com muitos nomes: Première Division, Division 1, Division d'Excellence, Division 2, Ligue Vini e Ligue 2. Até 2004/05 quase só o campeão; jogos de 2005/06 a 2014/15 (RSSSF) e de 2017/18 a 2025/26 (FTF). Entram os playoffs mistos e as barragens com a 1ª divisão; o campeão é o 1º da 2ª divisão, mesmo quando é um time B sem direito ao acesso. Em 2026/27 a liga acabou: os clubes foram para a 1ª.
 
 ## 2. Edições, fontes e regras
@@ -74,7 +74,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 1 | 0 | — | — | — | — | — | — | — | — |
 | 2000s | 9 | 743 | 88% | 0% | 100% | 0% | 0% | 0% | 6% | 0.0 |
 | 2010s | 9 | 674 | 99% | 0% | 99% | 68% | 0% | 0% | 62% | 0.0 |
-| 2020s | 6 | 563 | 100% | 0% | 99% | 100% | 0% | 0% | 89% | 0.0 |
+| 2020s | 6 | 563 | 100% | 0% | 99% | 100% | 0% | 0% | 88% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
 

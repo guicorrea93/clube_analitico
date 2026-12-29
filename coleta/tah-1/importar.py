@@ -312,7 +312,11 @@ def gravar(eds: list[dict]) -> None:
                 for lado, clube_gol in ((r[1], j.mandante), (r[2], j.visitante)):
                     go_l += [[pid, clube_gol, jog, mi, "" if ac is None else ac, tipo, "FTF"] for jog, mi, ac, tipo in lado]
                 n_autor += gm + gv
-            pa_l.append([pid, e.temporada, j.fase, j.grupo, j.rodada or "", j.data or "", "", j.mandante, j.visitante,
+                ftf_jogos.seguir_ftf(j, r[3], obs)   # mando e data da FTF (revisão de 26/12/2026, RC5-251)
+            if getattr(j, "troca_mando", False):
+                gm, gv = gv, gm
+            pa_l.append([pid, e.temporada, j.fase, j.grupo, j.rodada or "", j.data or "", "",
+                         *((j.visitante, j.mandante) if getattr(j, "troca_mando", False) else (j.mandante, j.visitante)),
                          "" if gm is None else gm, "" if gv is None else gv, "" if j.pen_m is None else j.pen_m,
                          "" if j.pen_v is None else j.pen_v, esp, j.local or "", "", "", "RSSSF", fid,
                          j.gols_texto if j.gols_texto and not sep else "", "; ".join(obs)])
@@ -358,6 +362,8 @@ def gravar(eds: list[dict]) -> None:
     _csv("partidas.csv", ["id", "temporada", "fase", "grupo", "rodada", "data", "hora", "mandante", "visitante", "gols_mandante",
                           "gols_visitante", "penaltis_mandante", "penaltis_visitante", "resultado_especial", "estadio", "cidade", "publico",
                           "fonte", "fonte_id", "gols_texto", "observacao"], pa_l)
+    # uma grafia só por jogador: o nome da FTF igual a um da RSSSF sem acento e sem hífen fica com o da RSSSF (RC5-249)
+    print("nomes da FTF com a grafia da RSSSF:", ftf_jogos.unificar(go_l, 2, 6))
     _csv("gols.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], go_l)
     _csv("cartoes.csv", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
     _csv("classificacao_final.csv", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro", "gols_contra",
@@ -409,7 +415,9 @@ def relatorio(eds: list[dict]) -> None:
            "(playoff), 2021/22 e 2023/24; nas outras edições só o campeão.",
            "- **FTF** (`data/coleta/tah-1/ftf/`, `baixar_ftf.py`; páginas dos jogos em `data/cache/ftf-tah/`, `ftf_jogos.py`): "
            "os autores dos gols (com o minuto) de 2015/16 a 2024/25, nos jogos em que a RSSSF não os dá e a cronologia da "
-           "página do jogo fecha com o placar; o jogo é casado pelo par de clubes e o placar (revisão de 25/12/2026).", "",
+           "página do jogo fecha com o placar e com o resumo dos autores de cada time no topo da página; o jogo é casado pelo par "
+           "de clubes e o placar (revisão de 25/12/2026). No jogo casado, o mando e a data seguem a FTF (a organizadora), com os "
+           "da RSSSF na observação (revisão de 26/12/2026, RC5-251).", "",
            "## Correções e decisões", ""]
     for k, (a, b, m) in ex.CONSERTA_TEXTO.items():
         out.append(f"- `{k[0]}`, linha {k[1]}: \"{a}\" -> \"{b}\": {m}.")

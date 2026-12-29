@@ -73,7 +73,7 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"^mataiea$", "AS Mataiea", 1900, 2100),
     (r"^matavai$", "AS Matavai", 1900, 2100),
     (r"^mira$", "AS Mira", 1900, 2100),
-    (r"^(ol|olympic)( mahina)?$", "AS Olympic Mahina", 1900, 2100),
+    (r"^(ol|olympic)( de)?( mahina)?$", "AS Olympic Mahina", 1900, 2100),   # "AS OLYMPIC DE MAHINA" da FTF (RC5-250)
     (r"^papara$", "AS Papara", 1900, 2100),
     (r"^papenoo$", "AS Papenoo", 1900, 2100),
     (r"^phenix$", "AS Phénix", 1900, 2100),
@@ -95,8 +95,8 @@ REGRAS: list[tuple[str, str, int, int]] = [
     (r"^vair[ao]{2}$", "AS Vairao", 1900, 2100),
     (r"^venus$", "AS Vénus", 1900, 2100),
     (r"^central( sports?)?$", "Central Sport", 1900, 2100),
-    (r"^tahiti( nui)? u 17$", "Tahiti U-17", 1900, 2100),
-    (r"^tahiti u 19$", "Tahiti U-19", 1900, 2100),
+    (r"^(tahiti( nui)? )?u ?17$", "Tahiti U-17", 1900, 2100),   # "U17" e "TAHITI U19" da FTF (revisão de 26/12/2026, RC5-250)
+    (r"^tahiti u ?19$", "Tahiti U-19", 1900, 2100),
     (r"^tahiti u 20$", "Tahiti U-20", 1900, 2100),
 ]
 
