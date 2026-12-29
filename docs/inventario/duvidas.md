@@ -2461,3 +2461,39 @@ Problemas de formato e casos a decidir (a revisão das dúvidas decide; os já r
 - NMI: o President's Cup de 2009, o Yearend Football Tournament de 2009 e a Marcos Alonso Cup de 2006/07 (jogos de 2x25 min) ficaram fora: o organizador e o caráter (convite ou não) não estão claros (https://www.rsssf.org/tablesn/nmarianas09.html).
 - NMI: a Marianas Soccer League 2 entrou como 2º nível, mas a Wikipédia diz que não há acesso nem rebaixamento regular com a MSL1 (https://en.wikipedia.org/wiki/Marianas_Soccer_League_1).
 - Fora do ar ou endereço errado: zh.wikipedia.org/wiki/台灣男子足球發展聯賽 (404, a página não existe); en.wikipedia.org/wiki/DPR_Korea_Football_League_2 (404, a página não existe).
+
+### Revisão das dúvidas do bloco 3 da AFC (29/12/2026)
+
+Por frente, um revisor decidiu e um aplicador pôs as decisões no bruto (um workflow só). As decisões, uma por linha e com
+fonte, estão em `afc-bloco3-decisoes.md`, nesta pasta. O inventário foi de 3.820 para 3.803 competições, com 352 partes; o
+bloco 3 da AFC ficou com 218 competições e 13 partes, e a AFC inteira (47 países) com 557 competições e 37 partes.
+- **Palestina:** a West Bank Premier League passou a escopo nacional, sem uf, e ganhou o slug ple-1 (é a liga que o pacote
+  conta e que manda o campeão à AFC); o Palestine Championship (1996-2002) perdeu o slug; a liga de Gaza segue estadual
+  (GZA), com divisão 1.
+- **Saíram:**
+  - de pré-temporada, entressafra ou comemorativos: as três copas de pré-temporada do Líbano (Elite, Challenge e
+    Federation Cup), a BFF President's Cup do Butão, a September 26 Cup do Iêmen;
+  - de promotor ou sem organizador: a Nepal Super League (franquias da empresa NSEM, sem acesso), a Naseem Cup e a
+    Esteghlal Cup do Iêmen (de um jornal, com times B), o Thimphu Knock-out Championship;
+  - sem acesso ou abaixo da 1ª divisão de cidade: as District football leagues de Bangladesh, a DMFA Cup de Dhaka, a Kabul
+    B Division, as Tajikistan Regional Leagues (sem nome, anos nem acesso);
+  - seleções em evento multiesportivo ou sem fonte: o futebol dos National Games do Paquistão, o Nar Trophy do Nepal, a
+    Ceylon Provincial League.
+- **Partes:** a Brunei Premier League virou parte da Brunei Super League (só o 1º nível de 2002 a 2011; o 2º nível de 2014
+  a 2018/19 foi para a Brunei Premier League 2). A Dhaka First Division League fica sem parte, com o início em 1915 e os
+  anos que o pacote conta na observação (como a Liga Leumit).
+- **Renomeadas:** a Bangladesh Premier League virou Bangladesh Football League (nome desde 2025/26, slug ban-1); em
+  Mianmar, os nomes de 2026: M League (slug mya-1), M League 2, MNL-2 Promotion Amateur Club Tournament e M League Cup.
+  As partes que apontavam para os nomes antigos foram atualizadas.
+- **Níveis e escopos:** a Thimphu League passou a divisão 3 (3º nível desde 2019); a ANFA National League do Nepal fica
+  com divisão 1, como fase nacional; as 4 linhas do Iêmen do Norte e do Sul passaram a escopo regional, como no Vietnã; a
+  2ª e a 3ª divisões de Dhaka terminam na última edição adulta (2022 e 2019: viraram ligas de idade).
+- **Mantidas:** a Durand Cup (reconhecida pela AFC e pela AIFF, apesar dos convites de antes de 2022), a IFA Shield e a
+  Rovers Cup (as copas das associações estaduais; a decisão mais discutível, para o Guilherme conferir); a Federation Cup
+  e a Super Cup indianas numa linha só (AIFF Super Cup); a Mumbai Premier League no 6º nível, como nível histórico; a
+  Yemeni Unity Cup (da federação); o Republic Championship, a Hwaebul Cup e a DPRK FA Cup em linhas separadas; a Borgio
+  Cup separada da MFF Cup.
+- **Cortes de período:** a ISL League Winners' Shield desde 2019 (quando o troféu foi criado); a Colombo City League de 1911
+  a 1988; a Malé League desde 1983; o Spartakiad mongol só de 1946 a 1954 (o topo antes do 1º campeonato nacional); a
+  Palestine Cup até 2018; a Mongolia 2nd League até 2023.
+- **Nenhuma ABERTA.**

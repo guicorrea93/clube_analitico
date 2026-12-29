@@ -306,7 +306,11 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 5 (AFC), bloco 3: feito em 29/12/2026.** Falta a revisão das dúvidas. Com ela, a Ásia fica fechada.
+**Etapa 5 (AFC) FECHADA em 29/12/2026.** Os 47 países e as continentais, em 3 blocos com revisão: 557 competições e 37
+partes (página `inventario-afc.html`, 1,7 MB). Total do inventário: 3.803 competições e 352 partes.
+
+**Etapa 5 (AFC), bloco 3: feito em 29/12/2026.** No GitHub: 5072eaf10. A revisão das dúvidas está descrita no fim deste
+bloco.
 - Frentes (workflow `docs/inventario/workflow-afc-bloco3.js`, 7 buscas e 1 conferência), os 25 países das posições 23 em
   diante: Índia; Bangladesh e Paquistão; Butão, Maldivas, Nepal e Sri Lanka; Quirguistão, Tajiquistão e Afeganistão
   (com a regra da era soviética); Líbano, Síria, Palestina e Iêmen; Filipinas, Mianmar, Brunei, Laos e Timor-Leste;
@@ -321,8 +325,16 @@ contas e acusa erro de JavaScript e rolagem lateral.
 - Decisões da junção, a conferência e as 136 dúvidas (110 das frentes, 14 da conferência e 12 de formato) em
   `duvidas.md`, "Etapa 5, AFC, bloco 3".
 
-**Próximo passo:** a revisão das dúvidas do bloco 3 da AFC (um revisor e um aplicador por frente, como nos blocos 1 e 2);
-depois, a África (CAF), com o recado das Éliminatoires da zona Océan Indien.
+- **Revisão das dúvidas (29/12, revisor e aplicador por frente):** decisões em `afc-bloco3-decisoes.md`, resumo em
+  `duvidas.md`, "Revisão das dúvidas do bloco 3 da AFC". O bloco 3 ficou com 218 competições e 13 partes. Na Palestina, a
+  West Bank Premier League passou a nacional e ganhou o slug ple-1. Saíram as copas de pré-temporada e comemorativas
+  (Líbano, Butão, Iêmen), a Nepal Super League (franquias de empresa) e as ligas sem acesso; a Brunei Premier League virou
+  parte da Brunei Super League (só 2002-2011); as ligas principais de Bangladesh e de Mianmar ganharam os nomes novos.
+  Nenhuma ABERTA.
+
+**Próximo passo:** a etapa 6, a África (CAF), em blocos pelo ranking (seção 3 de `coleta/comum-africa/COMECE-AQUI.md`),
+como na Ásia, com o recado das Éliminatoires da zona Océan Indien. O montador ainda não tem os países da CAF: acrescente-os
+em `PAISES`, `PREPOSICAO` e `CONFEDERACAO` de `futebol/montar_inventario.py`, como foi feito com a AFC.
 
 **Etapa 5 (AFC), bloco 2: feito em 29/12/2026.** No GitHub: c0beac43f (a revisão: a1f46fbb6). A revisão das dúvidas está descrita no fim deste
 bloco.

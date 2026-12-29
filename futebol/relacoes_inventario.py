@@ -712,7 +712,7 @@ PARTES = {"BRA": [
      "ind-1 conta as 11 edições dela no Campeonato Indiano.", True),
 ],
     "BAN": [
-    ("DHA", "Dhaka Premier Division League", "Bangladesh Premier League",
+    ("DHA", "Dhaka Premier Division League", "Bangladesh Football League",
      "Liga de Dhaka que foi o 1º nível do país de 1993 a 2004-05. A contagem oficial de 69 títulos e o pacote ban-1 "
      "somam essas edições ao campeonato bengali.", True, ""),
 ],
@@ -728,7 +728,7 @@ PARTES = {"BRA": [
      "contam as 9 edições dela no campeonato afegão.", True),
 ],
     "MYA": [
-    ("", "Myanmar Premier League", "Myanmar National League",
+    ("", "Myanmar Premier League", "M League",
      "Liga dos clubes de Yangon que foi o 1º nível de 1995/96 a 2008/09, antes da MNL. O pacote mya-1 e a RSSSF a "
      "contam como o mesmo Campeonato Birmanês.", True),
 ],
@@ -736,6 +736,9 @@ PARTES = {"BRA": [
     ("", "Brunei National Championship", "Brunei Super League",
      "Playoff entre os campeões dos quatro distritos, da BAFA, de 1984 a 1993, que dava o título do país. O pacote "
      "bru-1 e a RSSSF contam os campeões dele no Campeonato Bruneano.", True),
+    ("", "Brunei Premier League", "Brunei Super League",
+     "O 1º nível do Brunei de 2002 a 2011 (B-League e Premier League), que o pacote bru-1 conta como edições do "
+     "campeonato bruneano; o 2º nível de 2014 a 2018/19 está na Brunei Premier League 2.", True),
 ],
     "TPE": [
     ("", "Enterprise Football League", "Taiwan Football Premier League",
