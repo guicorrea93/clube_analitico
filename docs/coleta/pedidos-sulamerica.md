@@ -3065,3 +3065,39 @@ recomendação):
 8. **Ligas prontas para a 1ª revisão:** nenhuma nova. Todas as competições da América do Sul já tiveram a 1ª revisão; a
    `arg-copa-superliga` (D-195) é a parte de 2019 e 2020 que já estava na `arg-copa-liga`. **Próximo:** a parte 4
    (reconferência: CO-015 de 2018, RC5-149, RC5-152, ARG3-020, QU-005, ARG2-012).
+
+## Recado — parecer de 23/12, parte 4: os ids reabertos na reconferência — 29/12/2026
+
+1. **O que foi feito:**
+   - **CO-015 (col-1, no ar):** 2018 Finalización, semifinal de ida de 21/11/2018: Medellín 2-2 Tolima (era 2-1), pelo El
+     Comercio (3ª fonte que a revisão achou); os 4 autores pelos lances da ESPN, que agora fecham com o placar (Pérez 8',
+     Angulo 48', Caicedo 54', Carrascal 90' pên.). O agregado vai de 4-1 a 4-2; o Medellín segue na final; campeão (Junior) e
+     vice (Medellín) iguais.
+   - **RC5-149 (arg-2 2026):** Madryn 3-1 Maipú com a nota do Tribunal de Disciplina da AFA e os autores da Wikipédia es;
+     Güemes 1-3 Tristán Suárez com "abandonado; o placar valeu (a tabela da Zona B fecha)" e os autores da ESPN.
+   - **RC5-152 (col-copa 2011 e 2012):** cidade, hora e público dos jogos da Wikipédia es e o estádio padronizado pelo artigo
+     do link (32 jogos). Os jogos vêm do `col-copa/wiki_copa.py`, não do `wiki_copas.partidos()`; este também ganhou cidade,
+     hora e público, e as copas que o usam saíram idênticas.
+   - **ARG3-020 (ressalva):** os 33 jogos da arg-3 sem data têm agora a nota "sem data: ..." na observação (1987/88 rodada
+     21, 1992/93 rodada 8, 2000/01 rodada 6, 2009/10 rodada 34).
+   - **QU-005 (ressalva):** um critério só, em arg-1, arg-2 e arg-3: jogo suspenso e completado depois fica com a data em
+     que começou e a nota "suspenso em DD/MM/AAAA e completado em DD/MM/AAAA". Não há regra escrita no plano nem nas
+     decisões; é a regra da coleta, para a revisão confirmar. O pacote usava a data do fim em ~170 jogos: mudaram 64 na
+     arg-1, 88 na arg-2 e 19 na arg-3 (ex.: 1989/90 Argentinos x Boca 14/03/1990 → 22/10/1989; ARG3-012 Nueva Chicago x
+     Acassuso 14/03 → 03/03/2012; 1925 Colegiales x Nueva Chicago 20/09/1925, completado em 29/06/1926). 1945 e 1954 já
+     estavam na data do início e ganharam a nota. Ficam de fora jogo não continuado, anulado, repetido e W.O.
+   - **ARG2-012 (em parte):** 52 datas trocadas pela es, com 3ª fonte (o site de história do Almagro,
+     elsitiodealmagro.com.ar, campanha jogo a jogo: 1965 rodadas 6, 7 e 8 inteiras e 2 jogos do Almagro; 1970 rodada 17 e a
+     1ª do Reclasificación) e a ESPN (2023 Flandria x Temperley). **Placares: nenhum trocado** — não achei 3ª fonte
+     independente para os 27 (footballdatabase, historical-lineups, El Gráfico, sites de clubes); ficam com a RSSSF e a nota
+     na observação. 43 datas ficam com a RSSSF e a nota (1965: 33, quase todas de 1 dia, sábado x domingo).
+2. **Commit:** o deste recado (`Parecer da revisão de 23/12, América do Sul, parte 4: reconferência`).
+3. **Teste de carga:** col-1, col-copa, arg-1, arg-2 e arg-3 passam nos dois testes (agente e eu: arg-2, arg-3, col-1); a
+   arg-1 segue com as 2 travas aceitas do teste comum (1937 e 1939).
+4. **Pedidos ao banco/painel (agente 1), depois da reconferência:** recarregar `col-1`, `col-copa`, `arg-1`, `arg-2` e
+   `arg-3` (nenhum id de jogo entrou ou saiu).
+5. **Decisões:** nenhuma nova; nenhum campeão ou vice mudou. Para a revisão confirmar: o critério do QU-005 (data do início).
+6. **O que não deu:** os 27 placares do ARG2-012 (sem 3ª fonte) e as 43 datas; seguem abertos sem fonte CO-020, CO-022,
+   CH-028 e EC-017; CO-016 é do agente 1 (pontos fracionários).
+7. **Onde a revisão deve olhar primeiro:** o QU-005 (171 jogos com a data do início); as 52 datas do ARG2-012 de 1965 e 1970.
+8. **Próximo:** o parecer de 23/12 está todo tratado (partes 1 a 4). Nada de campeonato novo sem o Guilherme.

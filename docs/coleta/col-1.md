@@ -103,7 +103,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 | 2017 Apertura | 20 | 214 (214) | 468 | 453 | 1 / 0 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2017 Finalización | 20 | 214 (214) | 455 | 421 | 1 / 0 | Millonarios | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2018 Apertura | 20 | 204 (204) | 427 | 359 | 1 / 0 | Deportes Tolima | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2018 Finalización | 20 | 204 (204) | 468 | 415 | 1 / 0 | Junior de Barranquilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2018 Finalización | 20 | 204 (204) | 469 | 419 | 1 / 0 | Junior de Barranquilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2019 Apertura | 20 | 226 (226) | 502 | 489 | 3 / 0 | Junior de Barranquilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2019 Finalización | 20 | 226 (226) | 508 | 500 | 3 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2020 Apertura | 20 | 214 (214) | 517 | 501 | 1 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -1051,6 +1051,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 
 - Medellín 2-1 Tolima (semifinal, ida, 21/11): a ESPN dá 2-2; mata-mata, sem tabela para conferir, e nenhuma 3ª fonte local (o Medellín passa com os dois placares: 2-0 na volta). Fica o 2-1 da RSSSF (CO-015)
 - ESPN: 185 jogos casados
+- corrigido — Independiente Medellín x Deportes Tolima (2018-11-21): semifinal de ida (21/11/2018): a RSSSF (col2018:784) dá 2-1; a ESPN e o El Comercio dão 2-2 (Pérez 8' e Carrascal 90' pên.; Angulo e Caicedo); o Medellín passa do mesmo jeito (agregado 4-2) (CO-015)
 
 ### 2019 Apertura
 

@@ -187,7 +187,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1986-87-0186,1986/87,Fase única,,21,1986-12-13,,Argentino de Rosario,Deportivo Morón,1,2,,,,,,,RSSSF,rsssf:arg3-87:820,,
 1986-87-0187,1986/87,Fase única,,21,1986-12-13,,Almirante Brown,Almagro,4,2,,,,,,,RSSSF,rsssf:arg3-87:821,,
 1986-87-0188,1986/87,Fase única,,21,1986-12-13,,Nueva Chicago,All Boys,2,2,,,,,,,RSSSF,rsssf:arg3-87:822,,
-1986-87-0189,1986/87,Fase única,,21,1987-02-11,,Sportivo Dock Sud,Quilmes,1,1,,,,,,,RSSSF,rsssf:arg3-87:825,,"Suspended in 79'; continued Feb 11, 1987"
+1986-87-0189,1986/87,Fase única,,21,1986-12-13,,Sportivo Dock Sud,Quilmes,1,1,,,,,,,RSSSF,rsssf:arg3-87:825,,"Suspended in 79'; continued Feb 11, 1987; suspenso em 13/12/1986 e completado em 11/02/1987"
 1986-87-0190,1986/87,Fase única,,22,1986-12-20,,Quilmes,Defensores de Belgrano,1,1,,,,,,,RSSSF,rsssf:arg3-87:831,,
 1986-87-0191,1986/87,Fase única,,22,1986-12-20,,All Boys,Sportivo Dock Sud,3,0,,,,,,,RSSSF,rsssf:arg3-87:832,,
 1986-87-0192,1986/87,Fase única,,22,1986-12-20,,Almagro,Nueva Chicago,2,2,,,,,,,RSSSF,rsssf:arg3-87:833,,
@@ -464,15 +464,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1987-88-0157,1987/88,Primeira fase,,20,1987-12-12,,Argentino de Rosario,Nueva Chicago,0,0,,,,,,,RSSSF,rsssf:arg3-88:309,,
 1987-88-0158,1987/88,Primeira fase,,20,1987-12-12,,Arsenal de Sarandí,San Miguel (Argentina),1,1,,,,,,,RSSSF,rsssf:arg3-88:310,,
 1987-88-0159,1987/88,Primeira fase,,20,1987-12-12,,El Porvenir,Deportivo Morón,2,2,,,,,,,RSSSF,rsssf:arg3-88:311,,
-1987-88-0160,1987/88,Primeira fase,,20,1988-01-27,,Deportivo Laferrere,Villa Dálmine,2,1,,,,,,,RSSSF,rsssf:arg3-88:313,,"Suspended in 38'; continued Jan 27, 1988"
-1987-88-0161,1987/88,Primeira fase,,21,,,Berazategui,Deportivo Morón,0,2,,,,,,,RSSSF,rsssf:arg3-88:319,,
-1987-88-0162,1987/88,Primeira fase,,21,,,San Miguel (Argentina),El Porvenir,0,2,,,,,,,RSSSF,rsssf:arg3-88:320,,
-1987-88-0163,1987/88,Primeira fase,,21,,,Nueva Chicago,Arsenal de Sarandí,0,0,,,,,,,RSSSF,rsssf:arg3-88:321,,
-1987-88-0164,1987/88,Primeira fase,,21,,,All Boys,Argentino de Rosario,0,1,,,,,,,RSSSF,rsssf:arg3-88:322,,
-1987-88-0165,1987/88,Primeira fase,,21,,,Estudiantes de Buenos Aires,Almagro,0,1,,,,,,,RSSSF,rsssf:arg3-88:323,,
-1987-88-0166,1987/88,Primeira fase,,21,,,Talleres de Remedios de Escalada,Defensores de Belgrano,2,1,,,,,,,RSSSF,rsssf:arg3-88:324,,
-1987-88-0167,1987/88,Primeira fase,,21,,,Villa Dálmine,Atlanta,2,0,,,,,,,RSSSF,rsssf:arg3-88:325,,
-1987-88-0168,1987/88,Primeira fase,,21,,,Deportivo Merlo,Deportivo Laferrere,0,1,,,,,,,RSSSF,rsssf:arg3-88:326,,
+1987-88-0160,1987/88,Primeira fase,,20,1987-12-12,,Deportivo Laferrere,Villa Dálmine,2,1,,,,,,,RSSSF,rsssf:arg3-88:313,,"Suspended in 38'; continued Jan 27, 1988; suspenso em 12/12/1987 e completado em 27/01/1988"
+1987-88-0161,1987/88,Primeira fase,,21,,,Berazategui,Deportivo Morón,0,2,,,,,,,RSSSF,rsssf:arg3-88:319,,"sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)"
+1987-88-0162,1987/88,Primeira fase,,21,,,San Miguel (Argentina),El Porvenir,0,2,,,,,,,RSSSF,rsssf:arg3-88:320,,"sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)"
+1987-88-0163,1987/88,Primeira fase,,21,,,Nueva Chicago,Arsenal de Sarandí,0,0,,,,,,,RSSSF,rsssf:arg3-88:321,,"sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)"
+1987-88-0164,1987/88,Primeira fase,,21,,,All Boys,Argentino de Rosario,0,1,,,,,,,RSSSF,rsssf:arg3-88:322,,"sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)"
+1987-88-0165,1987/88,Primeira fase,,21,,,Estudiantes de Buenos Aires,Almagro,0,1,,,,,,,RSSSF,rsssf:arg3-88:323,,"sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)"
+1987-88-0166,1987/88,Primeira fase,,21,,,Talleres de Remedios de Escalada,Defensores de Belgrano,2,1,,,,,,,RSSSF,rsssf:arg3-88:324,,"sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)"
+1987-88-0167,1987/88,Primeira fase,,21,,,Villa Dálmine,Atlanta,2,0,,,,,,,RSSSF,rsssf:arg3-88:325,,"sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)"
+1987-88-0168,1987/88,Primeira fase,,21,,,Deportivo Merlo,Deportivo Laferrere,0,1,,,,,,,RSSSF,rsssf:arg3-88:326,,"sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)"
 1987-88-0169,1987/88,Primeira fase,,22,1987-12-19,,Deportivo Laferrere,Berazategui,1,1,,,,,,,RSSSF,rsssf:arg3-88:332,,
 1987-88-0170,1987/88,Primeira fase,,22,1987-12-19,,Atlanta,Deportivo Merlo,1,0,,,,,,,RSSSF,rsssf:arg3-88:333,,
 1987-88-0171,1987/88,Primeira fase,,22,1987-12-19,,Defensores de Belgrano,Villa Dálmine,2,4,,,,,,,RSSSF,rsssf:arg3-88:334,,
@@ -958,7 +958,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-90-0133,1989/90,Fase única,,17,1989-12-02,,Argentino de Quilmes,Estudiantes de Buenos Aires,2,0,,,,,,,RSSSF,rsssf:arg3-90:296,,
 1989-90-0134,1989/90,Fase única,,17,1989-12-02,,Deportivo Laferrere,San Miguel (Argentina),2,0,,,,,,,RSSSF,rsssf:arg3-90:297,,
 1989-90-0135,1989/90,Fase única,,17,1989-12-02,,Arsenal de Sarandí,Ituzaingó,1,1,,,,,,,RSSSF,rsssf:arg3-90:298,,
-1989-90-0136,1989/90,Fase única,,17,1990-02-07,,Temperley,Atlanta,0,1,,,,,,,RSSSF,rsssf:arg3-90:300,,Suspended in 44'; continued Feb 7
+1989-90-0136,1989/90,Fase única,,17,1989-12-02,,Temperley,Atlanta,0,1,,,,,,,RSSSF,rsssf:arg3-90:300,,Suspended in 44'; continued Feb 7; suspenso em 02/12/1989 e completado em 07/02/1990
 1989-90-0137,1989/90,Fase única,,18,1989-12-09,,Deportivo Laferrere,Ituzaingó,2,1,,,,,,,RSSSF,rsssf:arg3-90:307,,
 1989-90-0138,1989/90,Fase única,,18,1989-12-09,,Argentino de Quilmes,San Miguel (Argentina),2,1,,,,,,,RSSSF,rsssf:arg3-90:308,,
 1989-90-0139,1989/90,Fase única,,18,1989-12-09,,Temperley,Estudiantes de Buenos Aires,1,0,,,,,,,RSSSF,rsssf:arg3-90:309,,
@@ -1014,11 +1014,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-90-0189,1989/90,Fase única,,24,1990-02-18,,Deportivo Morón,Ituzaingó,1,0,,,,,,,RSSSF,rsssf:arg3-90:397,,
 1989-90-0190,1989/90,Fase única,,24,1990-02-18,,El Porvenir,Estudiantes de Buenos Aires,1,1,,,,,,,RSSSF,rsssf:arg3-90:398,,
 1989-90-0191,1989/90,Fase única,,24,1990-02-18,,Deportivo Merlo,Atlanta,1,0,,,,,,,RSSSF,rsssf:arg3-90:399,,
-1989-90-0192,1989/90,Fase única,,24,1990-02-20,,Defensores de Belgrano,San Miguel (Argentina),2,1,,,,,,,RSSSF,rsssf:arg3-90:401,,Suspended in 45'; continued Feb 20
+1989-90-0192,1989/90,Fase única,,24,1990-02-17,,Defensores de Belgrano,San Miguel (Argentina),2,1,,,,,,,RSSSF,rsssf:arg3-90:401,,Suspended in 45'; continued Feb 20; suspenso em 17/02/1990 e completado em 20/02/1990
 1989-90-0193,1989/90,Fase única,,25,1990-02-24,,Atlanta,Central Córdoba de Rosario,3,1,,,,,,,RSSSF,rsssf:arg3-90:408,,
 1989-90-0194,1989/90,Fase única,,25,1990-02-24,,Temperley,Nueva Chicago,1,1,,,,,,,RSSSF,rsssf:arg3-90:411,,
-1989-90-0195,1989/90,Fase única,,25,1990-02-27,,Arsenal de Sarandí,Deportivo Morón,3,2,,,,,,,RSSSF,rsssf:arg3-90:413,,Suspended in 14'; continued Feb 27
-1989-90-0196,1989/90,Fase única,,25,1990-02-27,,Argentino de Quilmes,Almagro,4,0,,,,,,,RSSSF,rsssf:arg3-90:414,,Suspended in 24'; continued Feb 27
+1989-90-0195,1989/90,Fase única,,25,1990-02-24,,Arsenal de Sarandí,Deportivo Morón,3,2,,,,,,,RSSSF,rsssf:arg3-90:413,,Suspended in 14'; continued Feb 27; suspenso em 24/02/1990 e completado em 27/02/1990
+1989-90-0196,1989/90,Fase única,,25,1990-02-24,,Argentino de Quilmes,Almagro,4,0,,,,,,,RSSSF,rsssf:arg3-90:414,,Suspended in 24'; continued Feb 27; suspenso em 24/02/1990 e completado em 27/02/1990
 1989-90-0197,1989/90,Fase única,,25,1990-02-27,,Estudiantes de Buenos Aires,Deportivo Merlo,4,4,,,,,,,RSSSF,rsssf:arg3-90:415,,
 1989-90-0198,1989/90,Fase única,,25,1990-02-27,,San Miguel (Argentina),El Porvenir,1,1,,,,,,,RSSSF,rsssf:arg3-90:416,,
 1989-90-0199,1989/90,Fase única,,25,1990-02-27,,Deportivo Laferrere,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg3-90:417,,
@@ -1073,9 +1073,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-90-0248,1989/90,Fase única,,31,1990-03-31,,Chacarita Juniors,Deportivo Morón,0,1,,,,,,,RSSSF,rsssf:arg3-90:503,,
 1989-90-0249,1989/90,Fase única,,32,1990-04-07,,All Boys,Argentino de Quilmes,4,0,,,,,,,RSSSF,rsssf:arg3-90:511,,
 1989-90-0250,1989/90,Fase única,,32,1990-04-07,,San Miguel (Argentina),Ituzaingó,0,3,,,,,,,RSSSF,rsssf:arg3-90:514,,
-1989-90-0251,1989/90,Fase única,,32,1990-04-09,,El Porvenir,Almagro,2,1,,,,,,,RSSSF,rsssf:arg3-90:516,,Suspended in 38'; continued Apr 9
-1989-90-0252,1989/90,Fase única,,32,1990-04-09,,Atlanta,Deportivo Laferrere,3,1,,,,,,,RSSSF,rsssf:arg3-90:517,,Suspended in 45'; continued Apr 9
-1989-90-0253,1989/90,Fase única,,32,1990-04-09,,Estudiantes de Buenos Aires,Arsenal de Sarandí,1,0,,,,,,,RSSSF,rsssf:arg3-90:518,,Suspended in 45'; continued Apr 9
+1989-90-0251,1989/90,Fase única,,32,1990-04-07,,El Porvenir,Almagro,2,1,,,,,,,RSSSF,rsssf:arg3-90:516,,Suspended in 38'; continued Apr 9; suspenso em 07/04/1990 e completado em 09/04/1990
+1989-90-0252,1989/90,Fase única,,32,1990-04-07,,Atlanta,Deportivo Laferrere,3,1,,,,,,,RSSSF,rsssf:arg3-90:517,,Suspended in 45'; continued Apr 9; suspenso em 07/04/1990 e completado em 09/04/1990
+1989-90-0253,1989/90,Fase única,,32,1990-04-07,,Estudiantes de Buenos Aires,Arsenal de Sarandí,1,0,,,,,,,RSSSF,rsssf:arg3-90:518,,Suspended in 45'; continued Apr 9; suspenso em 07/04/1990 e completado em 09/04/1990
 1989-90-0254,1989/90,Fase única,,32,1990-04-09,,Defensores de Belgrano,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg3-90:519,,
 1989-90-0255,1989/90,Fase única,,32,1990-04-09,,Deportivo Merlo,Nueva Chicago,4,3,,,,,,,RSSSF,rsssf:arg3-90:520,,
 1989-90-0256,1989/90,Fase única,,32,1990-04-09,,Central Córdoba de Rosario,Temperley,1,0,,,,,,,RSSSF,rsssf:arg3-90:521,,
@@ -1671,15 +1671,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-93-0061,1992/93,Fase única,,7,1992-08-22,,Chacarita Juniors,Defensores de Belgrano,3,1,,,,,,,RSSSF,rsssf:arg3-93:140,,
 1992-93-0062,1992/93,Fase única,,7,1992-08-22,,Tigre,Los Andes,0,2,,,,,,,RSSSF,rsssf:arg3-93:141,,
 1992-93-0063,1992/93,Fase única,,7,1992-08-25,,Defensores de Cambaceres,Deportivo Armenio,2,0,,,,,,,RSSSF,rsssf:arg3-93:143,,
-1992-93-0064,1992/93,Fase única,,8,,,Tigre,Estudiantes de Buenos Aires,3,0,,,,,,,RSSSF,rsssf:arg3-93:148,,
-1992-93-0065,1992/93,Fase única,,8,,,Los Andes,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg3-93:149,,
-1992-93-0066,1992/93,Fase única,,8,,,Defensores de Belgrano,Defensores de Cambaceres,1,1,,,,,,,RSSSF,rsssf:arg3-93:150,,
-1992-93-0067,1992/93,Fase única,,8,,,Deportivo Armenio,Comunicaciones (Argentina),1,0,,,,,,,RSSSF,rsssf:arg3-93:151,,
-1992-93-0068,1992/93,Fase única,,8,,,Almagro,Argentino de Rosario,0,0,,,,,,,RSSSF,rsssf:arg3-93:152,,
-1992-93-0069,1992/93,Fase única,,8,,,Sarmiento,Deportivo Merlo,3,0,,,,,,,RSSSF,rsssf:arg3-93:153,,
-1992-93-0070,1992/93,Fase única,,8,,,All Boys,Atlanta,1,1,,,,,,,RSSSF,rsssf:arg3-93:154,,
-1992-93-0071,1992/93,Fase única,,8,,,Sportivo Dock Sud,El Porvenir,2,1,,,,,,,RSSSF,rsssf:arg3-93:155,,
-1992-93-0072,1992/93,Fase única,,8,,,San Miguel (Argentina),Luján,6,1,,,,,,,RSSSF,rsssf:arg3-93:156,,
+1992-93-0064,1992/93,Fase única,,8,,,Tigre,Estudiantes de Buenos Aires,3,0,,,,,,,RSSSF,rsssf:arg3-93:148,,"sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)"
+1992-93-0065,1992/93,Fase única,,8,,,Los Andes,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg3-93:149,,"sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)"
+1992-93-0066,1992/93,Fase única,,8,,,Defensores de Belgrano,Defensores de Cambaceres,1,1,,,,,,,RSSSF,rsssf:arg3-93:150,,"sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)"
+1992-93-0067,1992/93,Fase única,,8,,,Deportivo Armenio,Comunicaciones (Argentina),1,0,,,,,,,RSSSF,rsssf:arg3-93:151,,"sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)"
+1992-93-0068,1992/93,Fase única,,8,,,Almagro,Argentino de Rosario,0,0,,,,,,,RSSSF,rsssf:arg3-93:152,,"sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)"
+1992-93-0069,1992/93,Fase única,,8,,,Sarmiento,Deportivo Merlo,3,0,,,,,,,RSSSF,rsssf:arg3-93:153,,"sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)"
+1992-93-0070,1992/93,Fase única,,8,,,All Boys,Atlanta,1,1,,,,,,,RSSSF,rsssf:arg3-93:154,,"sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)"
+1992-93-0071,1992/93,Fase única,,8,,,Sportivo Dock Sud,El Porvenir,2,1,,,,,,,RSSSF,rsssf:arg3-93:155,,"sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)"
+1992-93-0072,1992/93,Fase única,,8,,,San Miguel (Argentina),Luján,6,1,,,,,,,RSSSF,rsssf:arg3-93:156,,"sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)"
 1992-93-0073,1992/93,Fase única,,9,1992-09-05,,Estudiantes de Buenos Aires,San Miguel (Argentina),0,1,,,,,,,RSSSF,rsssf:arg3-93:161,,
 1992-93-0074,1992/93,Fase única,,9,1992-09-05,,Luján,Sportivo Dock Sud,0,1,,,,,,,RSSSF,rsssf:arg3-93:162,,
 1992-93-0075,1992/93,Fase única,,9,1992-09-05,,El Porvenir,All Boys,1,1,,,,,,,RSSSF,rsssf:arg3-93:163,,
@@ -1733,7 +1733,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-93-0123,1992/93,Fase única,,14,1992-10-10,,Deportivo Armenio,San Miguel (Argentina),0,2,,,,,,,RSSSF,rsssf:arg3-93:232,,
 1992-93-0124,1992/93,Fase única,,14,1992-10-10,,Almagro,Sportivo Dock Sud,1,2,,,,,,,RSSSF,rsssf:arg3-93:233,,
 1992-93-0125,1992/93,Fase única,,14,1992-10-10,,Sarmiento,All Boys,1,1,,,,,,,RSSSF,rsssf:arg3-93:234,,
-1992-93-0126,1992/93,Fase única,,14,1992-11-25,,Tigre,Atlanta,0,2,,,,,,,RSSSF,rsssf:arg3-93:236,,Suspended in 72'; continued Nov 25
+1992-93-0126,1992/93,Fase única,,14,1992-10-10,,Tigre,Atlanta,0,2,,,,,,,RSSSF,rsssf:arg3-93:236,,Suspended in 72'; continued Nov 25; suspenso em 10/10/1992 e completado em 25/11/1992
 1992-93-0127,1992/93,Fase única,,15,1992-10-17,,Estudiantes de Buenos Aires,Sarmiento,2,1,,,,,,,RSSSF,rsssf:arg3-93:241,,
 1992-93-0128,1992/93,Fase única,,15,1992-10-17,,All Boys,Almagro,0,0,,,,,,,RSSSF,rsssf:arg3-93:242,,
 1992-93-0129,1992/93,Fase única,,15,1992-10-17,,Sportivo Dock Sud,Deportivo Armenio,3,0,,,,,,,RSSSF,rsssf:arg3-93:243,,
@@ -1776,8 +1776,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-93-0166,1992/93,Fase única,,19,1992-11-14,,Defensores de Cambaceres,San Miguel (Argentina),2,1,,,,,,,RSSSF,rsssf:arg3-93:298,,
 1992-93-0167,1992/93,Fase única,,19,1992-11-16,,Defensores de Belgrano,Almagro,1,1,,,,,,,RSSSF,rsssf:arg3-93:301,,
 1992-93-0168,1992/93,Fase única,,19,1992-11-16,,Deportivo Merlo,Atlanta,0,2,,,,,,,RSSSF,rsssf:arg3-93:302,,
-1992-93-0169,1992/93,Fase única,,19,1992-11-16,,Los Andes,Sarmiento,1,0,,,,,,,RSSSF,rsssf:arg3-93:303,,Suspended in 53'; continued Nov 16
-1992-93-0170,1992/93,Fase única,,19,1992-11-16,,Comunicaciones (Argentina),Luján,2,0,,,,,,,RSSSF,rsssf:arg3-93:304,,Suspended in 42'; continued Nov 16
+1992-93-0169,1992/93,Fase única,,19,1992-11-14,,Los Andes,Sarmiento,1,0,,,,,,,RSSSF,rsssf:arg3-93:303,,Suspended in 53'; continued Nov 16; suspenso em 14/11/1992 e completado em 16/11/1992
+1992-93-0170,1992/93,Fase única,,19,1992-11-14,,Comunicaciones (Argentina),Luján,2,0,,,,,,,RSSSF,rsssf:arg3-93:304,,Suspended in 42'; continued Nov 16; suspenso em 14/11/1992 e completado em 16/11/1992
 1992-93-0171,1992/93,Fase única,,19,1992-11-17,,Argentino de Rosario,El Porvenir,1,2,,,,,,,RSSSF,rsssf:arg3-93:306,,
 1992-93-0172,1992/93,Fase única,,20,1992-11-21,,Atlanta,Estudiantes de Buenos Aires,3,1,,,,,,,RSSSF,rsssf:arg3-93:311,,
 1992-93-0173,1992/93,Fase única,,20,1992-11-21,,El Porvenir,Deportivo Merlo,0,1,,,,,,,RSSSF,rsssf:arg3-93:312,,
@@ -2034,12 +2034,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1993-94-0118,1993/94,Apertura,,14,1993-10-16,,Argentino de Rosario,Defensores de Belgrano,1,1,,,,,,,RSSSF,rsssf:arg3-94:238,,
 1993-94-0119,1993/94,Apertura,,14,1993-10-17,,Almagro,San Miguel (Argentina),1,0,,,,,,,RSSSF,rsssf:arg3-94:245,,
 1993-94-0120,1993/94,Apertura,,14,1993-10-19,,Deportivo Merlo,Deportivo Armenio,3,1,,,,,,,RSSSF,rsssf:arg3-94:247,,
-1993-94-0121,1993/94,Apertura,,14,1993-10-19,,Argentino de Quilmes,Defensores de Cambaceres,2,1,,,,,,,RSSSF,rsssf:arg3-94:248,,Suspended in 7'; continued Oct 19
-1993-94-0122,1993/94,Apertura,,14,1993-10-19,,Sportivo Dock Sud,Defensa y Justicia,0,1,,,,,,,RSSSF,rsssf:arg3-94:249,,Suspended in 2'; continued Oct 19
-1993-94-0123,1993/94,Apertura,,14,1993-10-19,,Colegiales,Villa Dálmine,0,0,,,,,,,RSSSF,rsssf:arg3-94:250,,Suspended in 45'; continued Oct 19
-1993-94-0124,1993/94,Apertura,,14,1993-10-19,,Atlanta,Estudiantes de Buenos Aires,1,0,,,,,,,RSSSF,rsssf:arg3-94:251,,Suspended in 45'; continued Oct 19
+1993-94-0121,1993/94,Apertura,,14,1993-10-16,,Argentino de Quilmes,Defensores de Cambaceres,2,1,,,,,,,RSSSF,rsssf:arg3-94:248,,Suspended in 7'; continued Oct 19; suspenso em 16/10/1993 e completado em 19/10/1993
+1993-94-0122,1993/94,Apertura,,14,1993-10-16,,Sportivo Dock Sud,Defensa y Justicia,0,1,,,,,,,RSSSF,rsssf:arg3-94:249,,Suspended in 2'; continued Oct 19; suspenso em 16/10/1993 e completado em 19/10/1993
+1993-94-0123,1993/94,Apertura,,14,1993-10-16,,Colegiales,Villa Dálmine,0,0,,,,,,,RSSSF,rsssf:arg3-94:250,,Suspended in 45'; continued Oct 19; suspenso em 16/10/1993 e completado em 19/10/1993
+1993-94-0124,1993/94,Apertura,,14,1993-10-16,,Atlanta,Estudiantes de Buenos Aires,1,0,,,,,,,RSSSF,rsssf:arg3-94:251,,Suspended in 45'; continued Oct 19; suspenso em 16/10/1993 e completado em 19/10/1993
 1993-94-0125,1993/94,Apertura,,14,1993-10-26,,El Porvenir,Tigre,2,4,,,,,,,RSSSF,rsssf:arg3-94:253,,
-1993-94-0126,1993/94,Apertura,,14,1993-10-27,,Chacarita Juniors,Los Andes,3,1,,,,,,,RSSSF,rsssf:arg3-94:255,,Suspended in 37'; continued Oct 27
+1993-94-0126,1993/94,Apertura,,14,1993-10-16,,Chacarita Juniors,Los Andes,3,1,,,,,,,RSSSF,rsssf:arg3-94:255,,Suspended in 37'; continued Oct 27; suspenso em 16/10/1993 e completado em 27/10/1993
 1993-94-0127,1993/94,Apertura,,15,1993-10-23,,San Miguel (Argentina),Atlanta,1,2,,,,,,,RSSSF,rsssf:arg3-94:260,,
 1993-94-0128,1993/94,Apertura,,15,1993-10-23,,Estudiantes de Buenos Aires,Colegiales,1,1,,,,,,,RSSSF,rsssf:arg3-94:261,,
 1993-94-0129,1993/94,Apertura,,15,1993-10-23,,Villa Dálmine,Sportivo Dock Sud,1,2,,,,,,,RSSSF,rsssf:arg3-94:262,,
@@ -2417,7 +2417,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1994-95-0181,1994/95,Clausura,,2,1994-12-17,,Argentino de Quilmes,Sportivo Dock Sud,1,2,,,,,,,RSSSF,rsssf:arg3-95:386,,
 1994-95-0182,1994/95,Clausura,,2,1994-12-17,,Almagro,Atlanta,1,2,,,,,,,RSSSF,rsssf:arg3-95:387,,
 1994-95-0183,1994/95,Clausura,,2,1994-12-17,,Ituzaingó,Colegiales,2,0,,,,,,,RSSSF,rsssf:arg3-95:388,,
-1994-95-0184,1994/95,Clausura,,2,1995-02-08,,Argentino de Rosario,Defensores Unidos,2,0,,,,,,,RSSSF,rsssf:arg3-95:390,,Suspended in 62'; continued Feb 8][Argentino (Rosario) deducted 2 points
+1994-95-0184,1994/95,Clausura,,2,1994-12-17,,Argentino de Rosario,Defensores Unidos,2,0,,,,,,,RSSSF,rsssf:arg3-95:390,,Suspended in 62'; continued Feb 8][Argentino (Rosario) deducted 2 points; suspenso em 17/12/1994 e completado em 08/02/1995
 1994-95-0185,1994/95,Clausura,,3,1995-02-11,,Colegiales,Excursionistas,0,1,,,,,,,RSSSF,rsssf:arg3-95:395,,
 1994-95-0186,1994/95,Clausura,,3,1995-02-11,,Atlanta,Ituzaingó,0,1,,,,,,,RSSSF,rsssf:arg3-95:396,,
 1994-95-0187,1994/95,Clausura,,3,1995-02-11,,Sportivo Dock Sud,Almagro,1,0,,,,,,,RSSSF,rsssf:arg3-95:397,,
@@ -3597,7 +3597,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-99-0043,1998/99,Apertura,,5,,,Temperley,Deportivo Laferrere,,,,,abd,,,,RSSSF,rsssf:arg3-99:66,,abandonado ou suspenso; não vale na tabela; Abandoned 2-2 at 67' because of rain; data entre 26/09/1998 e 29/09/1998 (a página dá só o intervalo)
 1998-99-0044,1998/99,Apertura,,5,,,Flandria,Talleres de Remedios de Escalada,0,0,,,,,,,RSSSF,rsssf:arg3-99:68,,data entre 26/09/1998 e 29/09/1998 (a página dá só o intervalo)
 1998-99-0045,1998/99,Apertura,,5,,,Berazategui,Sarmiento,2,1,,,,,,,RSSSF,rsssf:arg3-99:69,,data entre 26/09/1998 e 29/09/1998 (a página dá só o intervalo)
-1998-99-0046,1998/99,Apertura,,5,,,Temperley,Deportivo Laferrere,2,2,,,,,,,RSSSF,rsssf:arg3-99:70,,"Sep 29; o resto do jogo suspenso, jogado depois; Remaining 23'; data entre 26/09/1998 e 29/09/1998 (a página dá só o intervalo)"
+1998-99-0046,1998/99,Apertura,,5,,,Temperley,Deportivo Laferrere,2,2,,,,,,,RSSSF,rsssf:arg3-99:70,,"Sep 29; o resto do jogo suspenso, jogado depois; Remaining 23'; suspenso aos 67', com 2-2, pela chuva, num dia da rodada 5 (a página dá só o intervalo de 26/09 a 29/09/1998) e completado em 29/09/1998 (os 23' que faltavam) (QU-005, ARG3-020); data entre 26/09/1998 e 29/09/1998 (a página dá só o intervalo)"
 1998-99-0047,1998/99,Apertura,,6,1998-10-03,,Berazategui,Almirante Brown,2,1,,,,,,,RSSSF,rsssf:arg3-99:74,,
 1998-99-0048,1998/99,Apertura,,6,1998-10-03,,Sarmiento,Flandria,1,1,,,,,,,RSSSF,rsssf:arg3-99:75,,
 1998-99-0049,1998/99,Apertura,,6,1998-10-03,,Talleres de Remedios de Escalada,Temperley,1,1,,,,,,,RSSSF,rsssf:arg3-99:76,,
@@ -4242,14 +4242,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0049,2000/01,Fase única,,5,2000-09-02,,Defensores de Belgrano,Berazategui,3,0,,,,,,,RSSSF,rsssf:arg3-01:78,,
 2000-01-0050,2000/01,Fase única,,5,2000-09-02,,San Telmo,Deportivo Armenio,0,0,,,,,,,RSSSF,rsssf:arg3-01:79,,
 2000-01-0051,2000/01,Fase única,,6,2000-09-09,,Argentino de Rosario,Sarmiento,0,4,,,,,,,RSSSF,rsssf:arg3-01:83,,
-2000-01-0052,2000/01,Fase única,,6,,,San Telmo,Tristán Suárez,1,0,,,,,,,RSSSF,rsssf:arg3-01:85,,
-2000-01-0053,2000/01,Fase única,,6,,,Deportivo Armenio,Defensores de Belgrano,2,1,,,,,,,RSSSF,rsssf:arg3-01:86,,
-2000-01-0054,2000/01,Fase única,,6,,,Berazategui,Almirante Brown,1,3,,,,,,,RSSSF,rsssf:arg3-01:87,,
-2000-01-0055,2000/01,Fase única,,6,,,Temperley,Deportivo Merlo,1,1,,,,,,,RSSSF,rsssf:arg3-01:88,,
-2000-01-0056,2000/01,Fase única,,6,,,Deportivo Morón,Brown de Adrogué,0,1,,,,,,,RSSSF,rsssf:arg3-01:89,,
-2000-01-0057,2000/01,Fase única,,6,,,Flandria,Argentino de Quilmes,0,1,,,,,,,RSSSF,rsssf:arg3-01:90,,
-2000-01-0058,2000/01,Fase única,,6,,,Deportivo Italiano,Colegiales,3,2,,,,,,,RSSSF,rsssf:arg3-01:91,,
-2000-01-0059,2000/01,Fase única,,6,,,Deportivo Español,Talleres de Remedios de Escalada,0,2,,,,,,,RSSSF,rsssf:arg3-01:92,,
+2000-01-0052,2000/01,Fase única,,6,,,San Telmo,Tristán Suárez,1,0,,,,,,,RSSSF,rsssf:arg3-01:85,,"sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)"
+2000-01-0053,2000/01,Fase única,,6,,,Deportivo Armenio,Defensores de Belgrano,2,1,,,,,,,RSSSF,rsssf:arg3-01:86,,"sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)"
+2000-01-0054,2000/01,Fase única,,6,,,Berazategui,Almirante Brown,1,3,,,,,,,RSSSF,rsssf:arg3-01:87,,"sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)"
+2000-01-0055,2000/01,Fase única,,6,,,Temperley,Deportivo Merlo,1,1,,,,,,,RSSSF,rsssf:arg3-01:88,,"sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)"
+2000-01-0056,2000/01,Fase única,,6,,,Deportivo Morón,Brown de Adrogué,0,1,,,,,,,RSSSF,rsssf:arg3-01:89,,"sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)"
+2000-01-0057,2000/01,Fase única,,6,,,Flandria,Argentino de Quilmes,0,1,,,,,,,RSSSF,rsssf:arg3-01:90,,"sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)"
+2000-01-0058,2000/01,Fase única,,6,,,Deportivo Italiano,Colegiales,3,2,,,,,,,RSSSF,rsssf:arg3-01:91,,"sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)"
+2000-01-0059,2000/01,Fase única,,6,,,Deportivo Español,Talleres de Remedios de Escalada,0,2,,,,,,,RSSSF,rsssf:arg3-01:92,,"sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)"
 2000-01-0060,2000/01,Fase única,,6,2000-09-27,,Defensores de Cambaceres,Atlanta,1,0,,,,,,,RSSSF,rsssf:arg3-01:94,,
 2000-01-0061,2000/01,Fase única,,7,2000-09-23,,Tristán Suárez,Deportivo Español,1,0,,,,,,,RSSSF,rsssf:arg3-01:98,,
 2000-01-0062,2000/01,Fase única,,7,2000-09-23,,Talleres de Remedios de Escalada,Deportivo Italiano,0,1,,,,,,,RSSSF,rsssf:arg3-01:99,,
@@ -8036,14 +8036,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0331,2009/10,Fase única,,33,2010-04-20,,Central Córdoba de Rosario,Defensores de Belgrano,1,1,,,,,,,RSSSF,rsssf:arg3-2010:563,,
 2009-10-0332,2009/10,Fase única,,34,2010-03-26,,Defensores de Belgrano,Comunicaciones (Argentina),0,2,,,,,,,RSSSF,rsssf:arg3-2010:568,,closed doors
 2009-10-0333,2009/10,Fase única,,34,2010-03-26,,Deportivo Morón,Villa San Carlos,0,1,,,,,,,RSSSF,rsssf:arg3-2010:569,,
-2009-10-0334,2009/10,Fase única,,34,,,Los Andes,Atlanta,0,0,,,,,,,RSSSF,rsssf:arg3-2010:571,,closed doors
-2009-10-0335,2009/10,Fase única,,34,,,Nueva Chicago,Temperley,3,1,,,,,,,RSSSF,rsssf:arg3-2010:572,,
-2009-10-0336,2009/10,Fase única,,34,,,Deportivo Armenio,Estudiantes de Buenos Aires,1,3,,,,,,,RSSSF,rsssf:arg3-2010:573,,
-2009-10-0337,2009/10,Fase única,,34,,,San Telmo,Central Córdoba de Rosario,3,0,,,,,,,RSSSF,rsssf:arg3-2010:574,,
-2009-10-0338,2009/10,Fase única,,34,,,Sportivo Acassuso,Sarmiento,0,1,,,,,,,RSSSF,rsssf:arg3-2010:576,,
-2009-10-0339,2009/10,Fase única,,34,,,Almagro,Deportivo Español,1,0,,,,,,,RSSSF,rsssf:arg3-2010:577,,
-2009-10-0340,2009/10,Fase única,,34,,,Flandria,Almirante Brown,0,1,,,,,,,RSSSF,rsssf:arg3-2010:578,,
-2009-10-0341,2009/10,Fase única,,34,,,Brown de Adrogué,Colegiales,5,0,,,,,,,RSSSF,rsssf:arg3-2010:579,,
+2009-10-0334,2009/10,Fase única,,34,,,Los Andes,Atlanta,0,0,,,,,,,RSSSF,rsssf:arg3-2010:571,,"closed doors; sem data: a página põe este jogo da rodada 34 (26/03/2010) em 27/04/2010, o dia da rodada 40, com os mesmos clubes (provável 27/03; erro da página) (ARG3-020)"
+2009-10-0335,2009/10,Fase única,,34,,,Nueva Chicago,Temperley,3,1,,,,,,,RSSSF,rsssf:arg3-2010:572,,"sem data: a página põe este jogo da rodada 34 (26/03/2010) em 27/04/2010, o dia da rodada 40, com os mesmos clubes (provável 27/03; erro da página) (ARG3-020)"
+2009-10-0336,2009/10,Fase única,,34,,,Deportivo Armenio,Estudiantes de Buenos Aires,1,3,,,,,,,RSSSF,rsssf:arg3-2010:573,,"sem data: a página põe este jogo da rodada 34 (26/03/2010) em 27/04/2010, o dia da rodada 40, com os mesmos clubes (provável 27/03; erro da página) (ARG3-020)"
+2009-10-0337,2009/10,Fase única,,34,,,San Telmo,Central Córdoba de Rosario,3,0,,,,,,,RSSSF,rsssf:arg3-2010:574,,"sem data: a página põe este jogo da rodada 34 (26/03/2010) em 27/04/2010, o dia da rodada 40, com os mesmos clubes (provável 27/03; erro da página) (ARG3-020)"
+2009-10-0338,2009/10,Fase única,,34,,,Sportivo Acassuso,Sarmiento,0,1,,,,,,,RSSSF,rsssf:arg3-2010:576,,"sem data: a página põe este jogo da rodada 34 (26/03/2010) em 28/04/2010, véspera da rodada 40, com os mesmos clubes (provável 28/03; erro da página) (ARG3-020)"
+2009-10-0339,2009/10,Fase única,,34,,,Almagro,Deportivo Español,1,0,,,,,,,RSSSF,rsssf:arg3-2010:577,,"sem data: a página põe este jogo da rodada 34 (26/03/2010) em 28/04/2010, véspera da rodada 40, com os mesmos clubes (provável 28/03; erro da página) (ARG3-020)"
+2009-10-0340,2009/10,Fase única,,34,,,Flandria,Almirante Brown,0,1,,,,,,,RSSSF,rsssf:arg3-2010:578,,"sem data: a página põe este jogo da rodada 34 (26/03/2010) em 28/04/2010, véspera da rodada 40, com os mesmos clubes (provável 28/03; erro da página) (ARG3-020)"
+2009-10-0341,2009/10,Fase única,,34,,,Brown de Adrogué,Colegiales,5,0,,,,,,,RSSSF,rsssf:arg3-2010:579,,"sem data: a página põe este jogo da rodada 34 (26/03/2010) em 28/04/2010, véspera da rodada 40, com os mesmos clubes (provável 28/03; erro da página) (ARG3-020)"
 2009-10-0342,2009/10,Fase única,,35,2010-04-02,,Central Córdoba de Rosario,Nueva Chicago,0,3,,,,,,,RSSSF,rsssf:arg3-2010:584,,
 2009-10-0343,2009/10,Fase única,,35,2010-04-02,,Deportivo Español,Los Andes,1,1,,,,,,,RSSSF,rsssf:arg3-2010:585,,
 2009-10-0344,2009/10,Fase única,,35,2010-04-02,,Temperley,Deportivo Armenio,1,0,,,,,,,RSSSF,rsssf:arg3-2010:586,,
@@ -8890,7 +8890,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0287,2011/12,Fase única,,29,2012-03-05,,Temperley,Brown de Adrogué,1,1,,,,,,,RSSSF,rsssf:arg2012:2388,,
 2011-12-0288,2011/12,Fase única,,29,2012-03-05,,Deportivo Morón,General Lamadrid,5,2,,,,,,,RSSSF,rsssf:arg2012:2389,,
 2011-12-0289,2011/12,Fase única,,29,2012-03-06,,Platense,Deportivo Armenio,2,0,,,,,,,RSSSF,rsssf:arg2012:2391,,
-2011-12-0290,2011/12,Fase única,,29,2012-03-14,,Nueva Chicago,Sportivo Acassuso,2,0,,,,,,,RSSSF,rsssf:arg2012:2393,,suspenso aos 45' em 03/03/2012 (rodada 29) e completado em 14/03/2012
+2011-12-0290,2011/12,Fase única,,29,2012-03-03,,Nueva Chicago,Sportivo Acassuso,2,0,,,,,,,RSSSF,rsssf:arg2012:2393,,"suspenso em 03/03/2012 (aos 45', rodada 29) e completado em 14/03/2012 (QU-005)"
 2011-12-0291,2011/12,Fase única,,30,2012-03-09,,Deportivo Italiano,Comunicaciones (Argentina),0,1,,,,,,,RSSSF,rsssf:arg2012:2399,,
 2011-12-0292,2011/12,Fase única,,30,2012-03-10,,General Lamadrid,Sarmiento,,,,,awd,,,,RSSSF,rsssf:arg2012:2401,,pontos para o Sarmiento (decisão fora de campo); placar em campo 1-1; [Sarmiento won points 0-1]
 2011-12-0293,2011/12,Fase única,,30,2012-03-10,,Deportivo Armenio,Deportivo Morón,1,1,,,,,,,RSSSF,rsssf:arg2012:2402,,
@@ -9511,7 +9511,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0050,2013/14,Fase única,,5,2013-09-03,,Fénix (Argentina),Comunicaciones (Argentina),1,0,,,,,,,RSSSF,rsssf:arg2014:2345,,
 2013-14-0051,2013/14,Fase única,,6,2013-09-06,,Deportivo Morón,Villa Dálmine,2,1,,,,,,,RSSSF,rsssf:arg2014:2351,,
 2013-14-0052,2013/14,Fase única,,6,2013-09-06,,Estudiantes de Buenos Aires,Chacarita Juniors,0,0,,,,,,,RSSSF,rsssf:arg2014:2352,,
-2013-14-0053,2013/14,Fase única,,6,2013-09-07,,Los Andes,Platense,1,1,,,,,,,RSSSF,rsssf:arg2014:2354,,"abd at 0-0 in 62m, remaining 28m on Sep 25"
+2013-14-0053,2013/14,Fase única,,6,2013-09-07,,Los Andes,Platense,1,1,,,,,,,RSSSF,rsssf:arg2014:2354,,"abd at 0-0 in 62m, remaining 28m on Sep 25; suspenso em 07/09/2013 e completado em 25/09/2013"
 2013-14-0054,2013/14,Fase única,,6,2013-09-08,,Flandria,Barracas Central,0,1,,,,,,,RSSSF,rsssf:arg2014:2356,,
 2013-14-0055,2013/14,Fase única,,6,2013-09-18,,Atlanta,Fénix (Argentina),0,0,,,,,,,RSSSF,rsssf:arg2014:2358,,
 2013-14-0056,2013/14,Fase única,,6,2013-09-18,,Colegiales,Tristán Suárez,0,0,,,,,,,RSSSF,rsssf:arg2014:2359,,
@@ -10049,7 +10049,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-grupo-b-0052,2014 Grupo B,Fase única,B,11,2014-09-20,,Deportivo Italiano,Deportivo Morón,0,2,,,,República de Italia,,,RSSSF,rsssf:arg2015:2283,,
 2014-grupo-b-0053,2014 Grupo B,Fase única,B,11,2014-09-20,,UAI Urquiza,Deportivo Armenio,1,1,,,,Monumental de Villa Lynch,,,RSSSF,rsssf:arg2015:2284,,
 2014-grupo-b-0054,2014 Grupo B,Fase única,B,11,2014-09-21,,Sportivo Acassuso,Barracas Central,3,1,,,,Ciudad de Vicente López,,,RSSSF,rsssf:arg2015:2286,,
-2014-grupo-b-0055,2014 Grupo B,Fase única,B,11,2014-09-22,,Almagro,Los Andes,0,1,,,,Tres de Febrero,,,RSSSF,rsssf:arg2015:2288,,"abd at 0-1 in 40m, remaining 50m on Oct 15"
+2014-grupo-b-0055,2014 Grupo B,Fase única,B,11,2014-09-22,,Almagro,Los Andes,0,1,,,,Tres de Febrero,,,RSSSF,rsssf:arg2015:2288,,"abd at 0-1 in 40m, remaining 50m on Oct 15; suspenso em 22/09/2014 e completado em 15/10/2014"
 2014-grupo-b-0056,2014 Grupo B,Fase única,B,12,2014-09-26,,Deportivo Italiano,Deportivo Armenio,0,2,,,,República de Italia,,,RSSSF,rsssf:arg2015:2293,,
 2014-grupo-b-0057,2014 Grupo B,Fase única,B,12,2014-09-27,,Sportivo Acassuso,Comunicaciones (Argentina),2,0,,,,Ciudad de Vicente López,,,RSSSF,rsssf:arg2015:2295,,
 2014-grupo-b-0058,2014 Grupo B,Fase única,B,12,2014-09-28,,Villa San Carlos,Los Andes,1,2,,,,Genacio Sálice,,,RSSSF,rsssf:arg2015:2297,,
@@ -10658,7 +10658,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0075,2016,Fase única,,8,2016-03-26,,UAI Urquiza,Barracas Central,0,1,,,,Monumental de Villa Lynch,Villa Lynch,,RSSSF,rsssf:arg2016:1631,,
 2016-0076,2016,Fase única,,8,2016-03-26,,Deportivo Español,San Telmo,1,0,,,,España,Parque Avellaneda,,RSSSF,rsssf:arg2016:1632,,
 2016-0077,2016,Fase única,,8,2016-03-27,,Deportivo Armenio,Deportivo Riestra,0,1,,,,Armenia,Ingeniero Maschwitz,,RSSSF,rsssf:arg2016:1634,,
-2016-0078,2016,Fase única,,8,2016-03-27,,Talleres de Remedios de Escalada,Defensores de Belgrano,2,1,,,,Talleres,Remedios de Escalada,,RSSSF,rsssf:arg2016:1635,,"abandoned at 0-0 in 25m, remaining 65m on Apr 27"
+2016-0078,2016,Fase única,,8,2016-03-27,,Talleres de Remedios de Escalada,Defensores de Belgrano,2,1,,,,Talleres,Remedios de Escalada,,RSSSF,rsssf:arg2016:1635,,"abandoned at 0-0 in 25m, remaining 65m on Apr 27; suspenso em 27/03/2016 e completado em 27/04/2016"
 2016-0079,2016,Fase única,,8,2016-03-27,,Flandria,Estudiantes de Buenos Aires,1,0,,,,Carlos V,Jáuregui José María,,RSSSF,rsssf:arg2016:1636,,
 2016-0080,2016,Fase única,,8,2016-03-27,,Tristán Suárez,Colegiales,2,2,,,,20 de Octubre,Tristán Suárez,,RSSSF,rsssf:arg2016:1637,,
 2016-0081,2016,Fase única,,9,2016-04-01,,Estudiantes de Buenos Aires,Comunicaciones (Argentina),1,1,,,,Ciudad de Caseros,Caseros,,RSSSF,rsssf:arg2016:1640,,
@@ -10667,7 +10667,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0084,2016,Fase única,,9,2016-04-02,,Colegiales,Talleres de Remedios de Escalada,3,0,,,,Libertarios Unidos,Florida Oeste,,RSSSF,rsssf:arg2016:1644,,
 2016-0085,2016,Fase única,,9,2016-04-04,,Defensores de Belgrano,Platense,3,1,,,,Juan Pasquale,Núñez,,RSSSF,rsssf:arg2016:1646,,
 2016-0086,2016,Fase única,,9,2016-04-04,,Villa San Carlos,Atlanta,3,3,,,,Genacio Sálice,Berisso,,RSSSF,rsssf:arg2016:1647,,
-2016-0087,2016,Fase única,,9,2016-04-04,,Fénix (Argentina),Deportivo Español,0,1,,,,"Claudio ""Chiqui"" Tapia",Barracas,,RSSSF,rsssf:arg2016:1648,,"abandoned at 0-0 in 45m, remaining 45m on Apr 27"
+2016-0087,2016,Fase única,,9,2016-04-04,,Fénix (Argentina),Deportivo Español,0,1,,,,"Claudio ""Chiqui"" Tapia",Barracas,,RSSSF,rsssf:arg2016:1648,,"abandoned at 0-0 in 45m, remaining 45m on Apr 27; suspenso em 04/04/2016 e completado em 27/04/2016"
 2016-0088,2016,Fase única,,9,2016-04-05,,Sportivo Acassuso,Tristán Suárez,3,1,,,,República de Italia,Ciudad Evita,,RSSSF,rsssf:arg2016:1650,,
 2016-0089,2016,Fase única,,9,2016-04-05,,Deportivo Morón,Flandria,0,0,,,,Nuevo Francisco Urbano,Morón,,RSSSF,rsssf:arg2016:1651,,
 2016-0090,2016,Fase única,,9,2016-05-19,,San Telmo,Deportivo Armenio,1,2,,,,Dr. Osvaldo Francisco Baletto,Dock Sud,,RSSSF,rsssf:arg2016:1653,,
@@ -11122,7 +11122,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0349,2016/17,Reducido: semifinal,,,2017-07-15,,Comunicaciones (Argentina),Estudiantes de Buenos Aires,2,1,,,,Alfredo Ramos,Agronomía,,RSSSF,rsssf:arg2017:2836,,"abandoned at 2-1 in 89m, score stood on Jul 18"
 2016-17-0350,2016/17,Reducido: semifinal,,,2017-07-15,,Deportivo Riestra,Deportivo Español,0,1,,,,Guillermo Laza,Villa Soldati,,RSSSF,rsssf:arg2017:2837,,
 2016-17-0351,2016/17,Reducido: final,,,2017-07-23,,Comunicaciones (Argentina),Deportivo Riestra,1,0,,,,España,Parque Avellaneda,,RSSSF,rsssf:arg2017:2841,,
-2016-17-0352,2016/17,Reducido: final,,,2017-07-30,,Deportivo Riestra,Comunicaciones (Argentina),2,0,,,,Guillermo Laza,Villa Soldati,,RSSSF,rsssf:arg2017:2844,,"abandoned at 2-0 in 90m (90+5), remaining 5m on Aug 3 at Juan Pasquale, Riestra 20 points deducted in next season"
+2016-17-0352,2016/17,Reducido: final,,,2017-07-30,,Deportivo Riestra,Comunicaciones (Argentina),2,0,,,,Guillermo Laza,Villa Soldati,,RSSSF,rsssf:arg2017:2844,,"abandoned at 2-0 in 90m (90+5), remaining 5m on Aug 3 at Juan Pasquale, Riestra 20 points deducted in next season; suspenso em 30/07/2017 e completado em 03/08/2017"
 2017-18-0001,2017/18,Primeira fase,,1,2017-09-02,,Barracas Central,Sportivo Acassuso,2,0,,,,"Claudio ""Chiqui"" Tapia",Barracas,,RSSSF,rsssf:arg2018:1631,,
 2017-18-0002,2017/18,Primeira fase,,1,2017-09-02,,Platense,Defensores de Belgrano,2,0,,,,Ciudad de Vicente López,Florida,,RSSSF,rsssf:arg2018:1632,,
 2017-18-0003,2017/18,Primeira fase,,1,2017-09-02,,Talleres de Remedios de Escalada,Sacachispas (Argentina),0,1,,,,Talleres,Remedios de Escalada,,RSSSF,rsssf:arg2018:1633,,
@@ -11136,7 +11136,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0011,2017/18,Primeira fase,,2,2017-09-08,,Fénix (Argentina),Barracas Central,2,3,,,,Malvinas Argentinas,Los Polvorines,,RSSSF,rsssf:arg2018:1647,,
 2017-18-0012,2017/18,Primeira fase,,2,2017-09-08,,Villa San Carlos,Estudiantes de Buenos Aires,1,3,,,,Genacio Sálice,Berisso,,RSSSF,rsssf:arg2018:1648,,
 2017-18-0013,2017/18,Primeira fase,,2,2017-09-08,,UAI Urquiza,Tristán Suárez,0,4,,,,Monumental de Villa Lynch,Villa Lynch,,RSSSF,rsssf:arg2018:1649,,
-2017-18-0014,2017/18,Primeira fase,,2,2017-09-09,,Atlanta,Platense,2,1,,,,León Kolbowski,Villa Crespo,,RSSSF,rsssf:arg2018:1651,,"abandoned at 1-1 in 70m, remaining 20m on Oct 24"
+2017-18-0014,2017/18,Primeira fase,,2,2017-09-09,,Atlanta,Platense,2,1,,,,León Kolbowski,Villa Crespo,,RSSSF,rsssf:arg2018:1651,,"abandoned at 1-1 in 70m, remaining 20m on Oct 24; suspenso em 09/09/2017 e completado em 24/10/2017"
 2017-18-0015,2017/18,Primeira fase,,2,2017-09-09,,Colegiales,Deportivo Español,1,3,,,,Club Atlético Colegiales,Florida Oeste,,RSSSF,rsssf:arg2018:1652,,
 2017-18-0016,2017/18,Primeira fase,,2,2017-09-09,,San Telmo,Almirante Brown,0,1,,,,Dr. Osvaldo Francisco Baletto,Dock Sud,,RSSSF,rsssf:arg2018:1653,,
 2017-18-0017,2017/18,Primeira fase,,2,2017-09-09,,Sacachispas (Argentina),Defensores de Belgrano,0,3,,,,Beto Larrosa,Villa Soldati,,RSSSF,rsssf:arg2018:1654,,
@@ -11575,7 +11575,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0133,2018/19,Fase única,,14,2018-11-03,,Deportivo Español,Sacachispas (Argentina),1,0,,,,España,Parque Avellaneda,,RSSSF,rsssf:arg2019:2128,,
 2018-19-0134,2018/19,Fase única,,14,2018-11-04,,Estudiantes de Buenos Aires,San Miguel (Argentina),0,0,,,,Ciudad de Caseros,Caseros,,RSSSF,rsssf:arg2019:2130,,
 2018-19-0135,2018/19,Fase única,,14,2018-11-04,,Comunicaciones (Argentina),Colegiales,2,1,,,,Alfredo Ramos,Agronomía,,RSSSF,rsssf:arg2019:2131,,
-2018-19-0136,2018/19,Fase única,,14,2018-11-06,,Sportivo Acassuso,All Boys,1,0,,,,República de Italia,Ciudad Evita,,RSSSF,rsssf:arg2019:2133,,"abandoned at 1-0 in 45m HT, remaining 45 on Nov 28"
+2018-19-0136,2018/19,Fase única,,14,2018-11-06,,Sportivo Acassuso,All Boys,1,0,,,,República de Italia,Ciudad Evita,,RSSSF,rsssf:arg2019:2133,,"abandoned at 1-0 in 45m HT, remaining 45 on Nov 28; suspenso em 06/11/2018 e completado em 28/11/2018"
 2018-19-0137,2018/19,Fase única,,14,2018-11-06,,Talleres de Remedios de Escalada,Justo José de Urquiza,1,1,,,,Talleres,Remedios de Escalada,,RSSSF,rsssf:arg2019:2134,,
 2018-19-0138,2018/19,Fase única,,14,2018-11-06,,UAI Urquiza,Barracas Central,0,2,,,,Monumental de Villa Lynch,Villa Lynch,,RSSSF,rsssf:arg2019:2135,,
 2018-19-0139,2018/19,Fase única,,14,2018-11-06,,Tristán Suárez,Defensores Unidos,2,1,,,,20 de Octubre,Tristán Suárez,,RSSSF,rsssf:arg2019:2136,,
@@ -11635,7 +11635,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0193,2018/19,Fase única,,20,2019-01-25,,Fénix (Argentina),San Telmo,1,0,,,,José Manuel Moreno,Parque San Martín,,RSSSF,rsssf:arg2019:2246,,
 2018-19-0194,2018/19,Fase única,,20,2019-01-25,,Comunicaciones (Argentina),Deportivo Riestra,0,0,,,,Alfredo Ramos,Agronomía,,RSSSF,rsssf:arg2019:2247,,
 2018-19-0195,2018/19,Fase única,,20,2019-01-25,,Sacachispas (Argentina),Barracas Central,1,3,,,,Beto Larrosa,Villa Soldati,,RSSSF,rsssf:arg2019:2248,,
-2018-19-0196,2018/19,Fase única,,20,2019-01-26,,Talleres de Remedios de Escalada,Deportivo Español,1,1,,,,Talleres,Remedios de Escalada,,RSSSF,rsssf:arg2019:2250,,"abandoned at 0-0 in 12m, remaining 78m on Feb 26"
+2018-19-0196,2018/19,Fase única,,20,2019-01-26,,Talleres de Remedios de Escalada,Deportivo Español,1,1,,,,Talleres,Remedios de Escalada,,RSSSF,rsssf:arg2019:2250,,"abandoned at 0-0 in 12m, remaining 78m on Feb 26; suspenso em 26/01/2019 e completado em 26/02/2019"
 2018-19-0197,2018/19,Fase única,,20,2019-01-26,,Tristán Suárez,Atlanta,2,2,,,,20 de Octubre,Tristán Suárez,,RSSSF,rsssf:arg2019:2251,,
 2018-19-0198,2018/19,Fase única,,20,2019-01-27,,Colegiales,Sportivo Acassuso,2,0,,,,Club Atlético Colegiales,Florida Oeste,,RSSSF,rsssf:arg2019:2253,,
 2018-19-0199,2018/19,Fase única,,20,2019-01-27,,Defensores Unidos,UAI Urquiza,1,1,,,,Gigante de Villa Fox,Zárate,,RSSSF,rsssf:arg2019:2254,,

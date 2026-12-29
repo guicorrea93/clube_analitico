@@ -6,32 +6,32 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 
 | Competição | Edições | Sem jogos | Jogos | Gols c/ autor | Cartões | Clubes | Edições ok / div. | No banco | Commit | Achados abertos | Ficha |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Campeonato Argentino | 197 (1891–2026 Apertura) | 1 | 43698 | 37013 | 41343 | 173 | 146 / 48 | sim | 8c115538f | 1 | [arg-1](arg-1.md) |
-| Campeonato Uruguaio | 126 (1900–2025) | 45 | 12456 | 19085 | 9481 | 84 | 59 / 22 | sim | 8c115538f | 0 | [uru-1](uru-1.md) |
+| Campeonato Argentino | 197 (1891–2026 Apertura) | 1 | 43698 | 37013 | 41343 | 173 | 146 / 48 | sim | 9b13dd49c | 1 | [arg-1](arg-1.md) |
+| Campeonato Uruguaio | 126 (1900–2025) | 45 | 12456 | 19085 | 9481 | 84 | 59 / 22 | sim | 9b13dd49c | 0 | [uru-1](uru-1.md) |
 | Campeonato Chileno | 109 (1933–2025) | 0 | 22586 | 21336 | 26756 | 53 | 81 / 27 | sim | 8c115538f | 1 | [chi-1](chi-1.md) |
-| Campeonato Colombiano | 101 (1948–2025 Finalización) | 6 | 23800 | 22905 | 40533 | 42 | 53 / 40 | sim | 8c115538f | 5 | [col-1](col-1.md) |
-| Campeonato Paraguaio | 134 (1906–2026 Apertura) | 76 | 7824 | 15853 | 14271 | 49 | 45 / 5 | sim | 8c115538f | 0 | [par-1](par-1.md) |
-| Campeonato Peruano | 109 (1912–2025) | 18 | 17366 | 23570 | 21067 | 166 | 50 / 40 | sim | e9465198d | 1 | [per-1](per-1.md) |
-| Campeonato Equatoriano | 68 (1957–2025) | 0 | 14175 | 9900 | 15883 | 63 | 47 / 21 | sim | 8c115538f | 2 | [ecu-1](ecu-1.md) |
-| Campeonato Boliviano | 94 (1950–2025) | 22 | 8563 | 21218 | 5255 | 77 | 41 / 11 | sim | e9465198d | 1 | [bol-1](bol-1.md) |
-| Campeonato Venezuelano | 106 (1921–2025) | 25 | 13581 | 6815 | 6748 | 108 | 49 / 22 | sim | 8c115538f | 0 | [ven-1](ven-1.md) |
-| Segunda Divisão Argentina | 143 (1899–2026) | 28 | 39168 | 25658 | 45734 | 207 | 43 / 64 | sim | 8c115538f | 2 | [arg-2](arg-2.md) |
-| Segunda Divisão Colombiana | 40 (1991–2026-II) | 2 | 8556 | 614 | 0 | 91 | 20 / 17 | sim | 8c115538f | 1 | [col-2](col-2.md) |
-| Segunda Divisão Uruguaia | 119 (1903–2025) | 67 | 6108 | 7607 | 0 | 69 | 39 / 13 | sim | 8c115538f | 0 | [uru-2](uru-2.md) |
-| Segunda Divisão Equatoriana | 76 (1967 Costa–2026) | 44 | 5415 | 0 | 0 | 88 | 14 / 14 | sim | 8c115538f | 1 | [ecu-2](ecu-2.md) |
-| Segunda Divisão Paraguaia | 108 (1910–2026) | 79 | 4884 | 1530 | 0 | 78 | 10 / 14 | sim | e9465198d | 3 | [par-2](par-2.md) |
-| Segunda Divisão Venezuelana | 48 (1944–2026) | 21 | 4295 | 2669 | 0 | 147 | 16 / 10 | sim | 8c115538f | 24 | [ven-2](ven-2.md) |
-| Segunda Divisão Chilena | 92 (1935–2026) | 20 | 14339 | 6416 | 0 | 83 | 40 / 33 | não | e9465198d | 26 | [chi-2](chi-2.md) |
-| Segunda Divisão Peruana | 103 (1912–2026) | 74 | 4529 | 2484 | 0 | 164 | 18 / 11 | sim | e9465198d | 23 | [per-2](per-2.md) |
-| Segunda Divisão Boliviana | 38 (1989–2026) | 9 | 2487 | 957 | 0 | 223 | 18 / 7 | sim | e9465198d | 23 | [bol-2](bol-2.md) |
-| Terceira Divisão Argentina | 140 (1900–2026) | 97 | 14341 | 146 | 0 | 120 | 22 / 19 | sim | e9465198d | 1 | [arg-3](arg-3.md) |
-| Terceira Divisão Uruguaia | 111 (1913–2026) | 82 | 2846 | 7278 | 0 | 73 | 19 / 10 | sim | 8c115538f | 21 | [uru-3](uru-3.md) |
+| Campeonato Colombiano | 101 (1948–2025 Finalización) | 6 | 23800 | 22909 | 40533 | 42 | 53 / 40 | sim | 9b13dd49c | 5 | [col-1](col-1.md) |
+| Campeonato Paraguaio | 134 (1906–2026 Apertura) | 76 | 7824 | 15853 | 14271 | 49 | 45 / 5 | sim | 9b13dd49c | 0 | [par-1](par-1.md) |
+| Campeonato Peruano | 109 (1912–2025) | 18 | 17366 | 23570 | 21067 | 166 | 50 / 40 | sim | 9b13dd49c | 1 | [per-1](per-1.md) |
+| Campeonato Equatoriano | 68 (1957–2025) | 0 | 14175 | 9900 | 15883 | 63 | 47 / 21 | sim | 9b13dd49c | 2 | [ecu-1](ecu-1.md) |
+| Campeonato Boliviano | 94 (1950–2025) | 22 | 8563 | 21218 | 5255 | 77 | 41 / 11 | sim | 9b13dd49c | 1 | [bol-1](bol-1.md) |
+| Campeonato Venezuelano | 106 (1921–2025) | 25 | 13581 | 6815 | 6748 | 108 | 49 / 22 | sim | 9b13dd49c | 0 | [ven-1](ven-1.md) |
+| Segunda Divisão Argentina | 143 (1899–2026) | 28 | 39168 | 25666 | 45734 | 207 | 43 / 64 | sim | 9b13dd49c | 2 | [arg-2](arg-2.md) |
+| Segunda Divisão Colombiana | 40 (1991–2026-II) | 2 | 8556 | 614 | 0 | 91 | 20 / 17 | sim | 9b13dd49c | 1 | [col-2](col-2.md) |
+| Segunda Divisão Uruguaia | 119 (1903–2025) | 67 | 6108 | 7607 | 0 | 69 | 39 / 13 | sim | 9b13dd49c | 0 | [uru-2](uru-2.md) |
+| Segunda Divisão Equatoriana | 76 (1967 Costa–2026) | 44 | 5415 | 0 | 0 | 88 | 14 / 14 | sim | 9b13dd49c | 1 | [ecu-2](ecu-2.md) |
+| Segunda Divisão Paraguaia | 108 (1910–2026) | 79 | 4884 | 1530 | 0 | 78 | 10 / 14 | sim | 9b13dd49c | 3 | [par-2](par-2.md) |
+| Segunda Divisão Venezuelana | 48 (1944–2026) | 21 | 4295 | 2669 | 0 | 147 | 16 / 10 | sim | 9b13dd49c | 24 | [ven-2](ven-2.md) |
+| Segunda Divisão Chilena | 92 (1935–2026) | 20 | 14339 | 6416 | 0 | 83 | 40 / 33 | não | 9b13dd49c | 26 | [chi-2](chi-2.md) |
+| Segunda Divisão Peruana | 103 (1912–2026) | 74 | 4529 | 2484 | 0 | 164 | 18 / 11 | sim | 9b13dd49c | 23 | [per-2](per-2.md) |
+| Segunda Divisão Boliviana | 38 (1989–2026) | 9 | 2487 | 957 | 0 | 223 | 18 / 7 | sim | 9b13dd49c | 23 | [bol-2](bol-2.md) |
+| Terceira Divisão Argentina | 140 (1900–2026) | 97 | 14341 | 146 | 0 | 120 | 22 / 19 | sim | 9b13dd49c | 1 | [arg-3](arg-3.md) |
+| Terceira Divisão Uruguaia | 111 (1913–2026) | 82 | 2846 | 7278 | 0 | 73 | 19 / 10 | sim | 9b13dd49c | 21 | [uru-3](uru-3.md) |
 | Terceira Divisão Colombiana | 25 (1991–2026) | 23 | 4 | 0 | 0 | 41 | 1 / 0 | não | e9465198d | 11 | [col-3](col-3.md) |
-| Terceira Divisão Equatoriana | 49 (1971–2026) | 24 | 3607 | 0 | 0 | 360 | 13 / 6 | não | e9465198d | 24 | [ecu-3](ecu-3.md) |
-| Terceira Divisão Paraguaia | 83 (1939–2026) | 59 | 4025 | 0 | 0 | 61 | 7 / 10 | não | e9465198d | 8 | [par-3](par-3.md) |
+| Terceira Divisão Equatoriana | 49 (1971–2026) | 24 | 3607 | 0 | 0 | 360 | 13 / 6 | não | 9b13dd49c | 24 | [ecu-3](ecu-3.md) |
+| Terceira Divisão Paraguaia | 83 (1939–2026) | 59 | 4025 | 0 | 0 | 61 | 7 / 10 | não | 9b13dd49c | 8 | [par-3](par-3.md) |
 | Terceira Divisão Venezuelana | 24 (1999/00–2026) | 7 | 2927 | 166 | 0 | 242 | 6 / 9 | não | e9465198d | 17 | [ven-3](ven-3.md) |
-| Terceira Divisão Chilena | 48 (1981–2026) | 11 | 7564 | 6 | 0 | 175 | 34 / 9 | não | e9465198d | 18 | [chi-3](chi-3.md) |
-| Terceira Divisão Peruana | 20 (2006–2026) | 0 | 1474 | 3 | 0 | 258 | 7 / 1 | não | e9465198d | 12 | [per-3](per-3.md) |
+| Terceira Divisão Chilena | 48 (1981–2026) | 11 | 7564 | 6 | 0 | 175 | 34 / 9 | não | 9b13dd49c | 18 | [chi-3](chi-3.md) |
+| Terceira Divisão Peruana | 20 (2006–2026) | 0 | 1474 | 3 | 0 | 258 | 7 / 1 | não | 9b13dd49c | 12 | [per-3](per-3.md) |
 | Terceira Divisão Boliviana | 5 (2012–2016) | 1 | 136 | 2 | 0 | 46 | 2 / 3 | não | e9465198d | 8 | [bol-3](bol-3.md) |
 
 ## Pendências de todas as competições

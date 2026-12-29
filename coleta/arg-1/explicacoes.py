@@ -122,6 +122,18 @@ CORRIGE: dict[tuple[str, str], dict] = {
                                                                "Boca da RSSSF (bocajuniors-res.html, de jornais: 21/03 Unión, 25/03 "
                                                                "Mandiyú, nenhum jogo em 18/03); a página do ano (e o ogol, o "
                                                                "footballdatabase e o worldfootball, que a seguem) põe 18/03 (QU-005)"},
+    # QU-005 (29/12/2026, parte 4): critério único (data em que o jogo começou, importar.data_suspenso): os dois jogos que a
+    # página não marca como suspensos levam a nota na observação (antes só no relatório). Chave "obs" lida no importar.py
+    ("1945", "arg45:216"): {"obs": "suspenso em 09/09/1945 (aos 50', com 0-1, por falta de garantias) e completado em "
+                                   "03/10/1945, com dois tempos de 20 minutos (Colussi, Guris e Kurhy, \"Fútbol Argentino: "
+                                   "Crónicas y Estadísticas\"; o historiadeboca dá 03/10) (QU-005)",
+                            "motivo": "Gimnasia La Plata 1-1 Boca Juniors: começou em 09/09/1945 e foi completado em 03/10/1945 "
+                                      "(QU-005)"},
+    ("1954", "arg54:320"): {"obs": "suspenso em 16/10/1954 (aos 35', pela chuva) e completado em 18/10/1954, com dois tempos de "
+                                   "28 e 27 minutos (Colussi, Guris e Kurhy, \"Fútbol Argentino: Crónicas y Estadísticas\"; o "
+                                   "historiadeboca dá 18/10) (QU-005)",
+                            "motivo": "Ferro Carril Oeste 0-0 Boca Juniors: começou em 16/10/1954 e foi completado em 18/10/1954 "
+                                      "(QU-005)"},
 }
 
 # QU-005 (23/12/2026): os dois jogos que ficam com a data da RSSSF foram começados num dia e completados em outro; o

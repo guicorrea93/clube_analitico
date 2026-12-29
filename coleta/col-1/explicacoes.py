@@ -68,6 +68,16 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("1999", "col99:678"): {"fase": "Final do Finalización", "motivo": "final do Clausura (Medellín x Nacional), não a do ano (CO-014)"},
     ("2008 Apertura", "col08:328"): {"descartar": True, "motivo": "jogo suspenso e completado depois: fica a linha do jogo completo (CO-021)"},
     ("2013 Finalización", "col2013:795"): {"descartar": True, "motivo": "jogo suspenso pela chuva e completado depois (CO-021)"},
+    # CO-015 (29/12/2026, parte 4): semifinal de ida do Finalización de 2018 (21/11/2018, Atanasio Girardot); a RSSSF
+    # (col2018:784) dá Independiente Medellín 2-1 Deportes Tolima; a ESPN (jogo 528530) e o El Comercio
+    # (https://www.elcomercio.com/deportes/medellin-tolima-empate-semifinales-colombia/) dão 2-2: Marco Pérez aos 8' e
+    # Rafael Carrascal, de pênalti, aos 90' pelo Tolima; Larry Angulo e Juan Fernando Caicedo pelo Medellín. Com o 2-2 os
+    # autores saem da ESPN (os 4 gols batem com o placar). Agregado: Medellín 4-2 (era 4-1), segue na final
+    ("2018 Finalización", "col2018:784"): {"gm": 2, "gv": 2,
+                                           "obs": "placar 2-2 pela ESPN e pelo El Comercio (a RSSSF dá 2-1) (CO-015)",
+                                           "motivo": "semifinal de ida (21/11/2018): a RSSSF (col2018:784) dá 2-1; a ESPN e o "
+                                                     "El Comercio dão 2-2 (Pérez 8' e Carrascal 90' pên.; Angulo e Caicedo); "
+                                                     "o Medellín passa do mesmo jeito (agregado 4-2) (CO-015)"},
     # RC5-028 (resto, 25/12/2026): a "Fecha 16 (derbies)" da Copa Mustang I é interzonal (A x B) e a página a lista nas duas
     # seções de grupo (col96:155-162 no grupo A e col96:277-284 no grupo B), mesmos jogos e placares, sem data; fica a 1ª
     # cópia (como a "Oct 10 (A vs B)", que o conferir.py já tira pela data). Com ela, cada clube tem 16 jogos no seu grupo

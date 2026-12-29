@@ -89,11 +89,30 @@ def partidos(arquivo: Path, chave: str, fase: str, secoes: dict[str, str] | None
         dt = re.search(r"\{\{fecha\|(\d{1,2})\|(\d{1,2})\|(\d{4})", campos.get("fecha", ""))
         data = f"{dt.group(3)}-{int(dt.group(2)):02d}-{int(dt.group(1)):02d}" if dt else _data(limpa(campos.get("fecha", "")), (0, 0))
         wo = bool(re.search(r"(?i)secretar|w\.?o\.?|walk", res + campos.get("resultado", "")))
-        saida.append(Jogo(linha=ini, mandante=casa, visitante=fora, gm=int(mp.group(1)), gv=int(mp.group(2)), data=data,
-                          fase=fase_v, grupo=grupo, pen_m=int(pen.group(1)) if pen else None, pen_v=int(pen.group(2)) if pen else None,
-                          especial="wo" if wo else "", nota=f"awarded {mp.group(1)}-{mp.group(2)}" if wo else "",
-                          local=limpa(campos.get("estadio", "")) or None, texto=f"wiki-es_{chave}:{ini}"))
+        j = Jogo(linha=ini, mandante=casa, visitante=fora, gm=int(mp.group(1)), gv=int(mp.group(2)), data=data,
+                 fase=fase_v, grupo=grupo, pen_m=int(pen.group(1)) if pen else None, pen_v=int(pen.group(2)) if pen else None,
+                 especial="wo" if wo else "", nota=f"awarded {mp.group(1)}-{mp.group(2)}" if wo else "",
+                 local=limpa(campos.get("estadio", "")) or None, texto=f"wiki-es_{chave}:{ini}")
+        extras_partido(j, campos)
+        saida.append(j)
     return saida
+
+
+def extras_partido(j: Jogo, campos: dict[str, str]) -> None:
+    """RC5-152 (29/12/2026): cidade (campo "ciudad"), hora ("fecha = 13 de julio de 2011, 15:00" ou "hora") e público
+    ("asistencia"/"público") do molde {{Partido}} nos atributos opcionais do Jogo (cidade, hora, publico), que o importador
+    comum das copas (copa_rsssf) grava para os jogos da Wikipédia. Só põe o que o molde tem; nada mais muda (o estádio
+    continua no local, como antes)."""
+    cid = limpa(campos.get("ciudad", ""))
+    if cid:
+        j.cidade = cid
+    mh = re.search(r"(\d{1,2})[:.](\d{2})\s*(?:h|hrs?\.?|horas)?\s*$", limpa(campos.get("fecha", ""))) or \
+        re.match(r"\s*(\d{1,2})[:.](\d{2})(?!\d)", limpa(campos.get("hora", "")))
+    if mh and int(mh.group(1)) < 24 and int(mh.group(2)) < 60:
+        j.hora = f"{int(mh.group(1)):02d}:{mh.group(2)}"
+    pub = limpa(campos.get("asistencia", "") or campos.get("público", "") or campos.get("publico", ""))
+    if re.fullmatch(r"\d{1,3}(?:[.,\s]?\d{3})*", pub):
+        j.publico = int(re.sub(r"\D", "", pub))
 
 
 def tabela_modulo(arquivo: Path, chave: str, secao_ini: str, secao_fim: str, fase: str) -> list[Jogo]:

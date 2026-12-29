@@ -1206,6 +1206,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 - Gimnasia La Plata 1-1 Boca Juniors: começou em 09/09/1945 (data da RSSSF, que fica) e foi suspenso aos 50' com 0-1, por falta de garantias; completado em 03/10/1945, com dois tempos de 20 minutos; o historiadeboca dá 03/10/1945, a data em que o jogo terminou (Colussi, Guris e Kurhy, "Fútbol Argentino: Crónicas y Estadísticas") (QU-005)
 - corrigido — River Plate x Boca Juniors (1945-07-29): River Plate 1-0 Boca Juniors foi em 29/07/1945 (13ª rodada), como dizem o historiadeboca, a lista de superclássicos da RSSSF (bocariverpro.html) e a Wikipédia em espanhol; a página do ano diz 22/07 (QU-005)
+- corrigido — Gimnasia La Plata x Boca Juniors (1945-09-09): Gimnasia La Plata 1-1 Boca Juniors: começou em 09/09/1945 e foi completado em 03/10/1945 (QU-005)
 
 ### 1946
 
@@ -1243,6 +1244,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 ### 1954
 
 - Ferro Carril Oeste 0-0 Boca Juniors: começou em 16/10/1954 (data da RSSSF, que fica) e foi suspenso aos 35' pela chuva; completado em 18/10/1954, com dois tempos de 28 e 27 minutos; o historiadeboca dá 18/10/1954, a data em que o jogo terminou (Colussi, Guris e Kurhy, "Fútbol Argentino: Crónicas y Estadísticas") (QU-005)
+- corrigido — Ferro Carril Oeste x Boca Juniors (1954-10-16): Ferro Carril Oeste 0-0 Boca Juniors: começou em 16/10/1954 e foi completado em 18/10/1954 (QU-005)
 
 ### 1955
 

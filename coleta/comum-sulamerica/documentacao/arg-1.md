@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 43698 (43004 com placar); **gols:** 121807; **gols com autor:** 37013 (30%); **cartões:** 41343.
 - **Clubes:** 173; **artilheiros:** 191 edições com artilheiro (230 linhas, com empates).
 - **Classificação final:** 197 edições; **tabelas publicadas guardadas para conferência:** 4437 linhas.
-- **No banco:** sim; **último commit do pacote:** 8c115538f.
+- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
 - **Observação da competição:** 1ª divisão argentina de 1891 a 2025: uma edição por torneio que deu título de campeão (ligas rivais de 1912-1914, 1919-1926 e 1931-1934; Copa de Honor, Campeonato e Copa de Oro em 1936; Metropolitano e Nacional de 1967 a 1985; Apertura e Clausura de 1991/92 a 2013/14 e em 2025). Sem as copas da liga (2019-2024), a Copa Campeonato 2013/14, os torneios de reclassificação e as liguillas, que não davam o título.
 
 ## 2. Edições, fontes e regras
@@ -786,7 +786,7 @@ Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relat�
 - **arg91 · 32:** «19   7   4   9    4  2  4   3  2  4» → «19   7   4   8    4  2  4   3  2  4»: Talleres com 7+4+9 = 20 jogos em 19; as colunas de casa (4-2-4) e fora (3-2-4) dão 8 derrotas
 - **arg91 · 511:** «19   7   4   9    4  2  4   3  2  4» → «19   7   4   8    4  2  4   3  2  4»: a mesma tabela repetida na página (Talleres: 8 derrotas)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 14)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 16)
 
 - **1923 Asociación · arg23:820:** [fase = Desempate do título] desempate Boca x Huracán de 1924, sem título na página (AR-025)
 - **1923 Asociación · arg23:824:** [fase = Desempate do título] desempate Boca x Huracán de 1924, sem título na página (AR-025)
@@ -802,6 +802,8 @@ Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relat�
 - **1945 · arg45:154:** [data = 1945-07-29] River Plate 1-0 Boca Juniors foi em 29/07/1945 (13ª rodada), como dizem o historiadeboca, a lista de superclássicos da RSSSF (bocariverpro.html) e a Wikipédia em espanhol; a página do ano diz 22/07 (QU-005)
 - **1977 Metropolitano · arg77:731:** [data = 1977-08-19] Boca Juniors 2-1 Vélez Sarsfield foi na sexta, 19/08/1977 (antecipado: o Boca jogou a Copa Joan Gamper em Barcelona em 22 e 24/08), como dizem o historiadeboca, a lista de jogos do Boca da RSSSF (bocajuniors-res.html, de jornais) e a Wikipédia em espanhol da temporada; a página do ano põe o jogo na rodada de 21/08 (QU-005)
 - **1989/90 · arg90:482:** [data = 1990-03-25] Deportivo Mandiyú 2-2 Boca Juniors foi em 25/03/1990, adiado da 27ª rodada (18/03), como dizem o historiadeboca e a lista de jogos do Boca da RSSSF (bocajuniors-res.html, de jornais: 21/03 Unión, 25/03 Mandiyú, nenhum jogo em 18/03); a página do ano (e o ogol, o footballdatabase e o worldfootball, que a seguem) põe 18/03 (QU-005)
+- **1945 · arg45:216:** [obs = suspenso em 09/09/1945 (aos 50', com 0-1, por falta de garantias) e completado em 03/10/1945, com dois tempos de 20 minutos (Colussi, Guris e Kurhy, "Fútbol Argentino: Crónicas y Estadísticas"; o historiadeboca dá 03/10) (QU-005)] Gimnasia La Plata 1-1 Boca Juniors: começou em 09/09/1945 e foi completado em 03/10/1945 (QU-005)
+- **1954 · arg54:320:** [obs = suspenso em 16/10/1954 (aos 35', pela chuva) e completado em 18/10/1954, com dois tempos de 28 e 27 minutos (Colussi, Guris e Kurhy, "Fútbol Argentino: Crónicas y Estadísticas"; o historiadeboca dá 18/10) (QU-005)] Ferro Carril Oeste 0-0 Boca Juniors: começou em 16/10/1954 e foi completado em 18/10/1954 (QU-005)
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 5)
 

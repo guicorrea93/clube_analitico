@@ -181,6 +181,33 @@ def reservas(trecho: list[str]) -> set[str]:
     return saida
 
 
+def ler_com_inicio(trecho: list[str], *a, **kw):
+    """QU-005 (29/12/2026, parte 4): rsssf_sul.ler, guardando no jogo que fica (a linha da continuação) a data da linha da
+    suspensão, que o rsssf_sul._continuados tira da lista (Jogo.data_inicio): o importador grava a data em que o jogo
+    começou (critério único para jogo suspenso e completado depois). O leitor comum não muda: os pares são os mesmos que
+    ele junta, calculados antes, e o resultado da leitura é o mesmo, só com o atributo a mais."""
+    orig = rsssf_sul._continuados
+
+    def _cont(jogos: list) -> None:
+        pares = []
+        for i, j in enumerate(jogos):
+            if (re.search(r"suspend|interrupt|abandon", j.nota, re.I) and j.gm_of is None
+                    and re.search(r"continu|resum|complet|finished on|played on", j.nota, re.I)):
+                k = next((k for k in jogos[i + 1:i + 400] if k.mandante == j.mandante and k.visitante == j.visitante
+                          and k.especial != "duplicado"), None)
+                if k is not None:
+                    pares.append((j, k))
+        orig(jogos)
+        for j, k in pares:   # em ordem: num jogo suspenso duas vezes, vale a 1ª data
+            if j.especial == "duplicado" and (getattr(j, "data_inicio", None) or j.data):
+                k.data_inicio = getattr(j, "data_inicio", None) or j.data
+    rsssf_sul._continuados = _cont
+    try:
+        return rsssf_sul.ler(trecho, *a, **kw)
+    finally:
+        rsssf_sul._continuados = orig
+
+
 def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
     jogos, tabelas = [], []
     for pagina, ini, fim in e.trechos:
@@ -188,7 +215,7 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
         fim = fim if fim is not None else fim_padrao(ls, ini)
         trecho = [""] * ini + [l.replace("[R]", "   ") for l in ls[ini:fim]]   # mantém o número da linha da página
         rs = reservas(list(ls[ini:fim]))
-        j, t = rsssf_sul.ler(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES)
+        j, t = ler_com_inicio(trecho, e.ano_inicio, e.ano_fim, fases=e.fases + FASES)
 
         def _r(nome: str) -> str:
             n = nome.strip()

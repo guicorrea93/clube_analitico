@@ -97,12 +97,20 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("1988/89", "arg3-89:355"): {"obs": "suspenso aos 83' e não continuado; o placar valeu (as tabelas da RSSSF e da Wikipédia "
                                         "es contam o 3-0: Morón 30 J 41-40, Arsenal 30 J 31-40)",
                                  "motivo": "suspenso aos 83' e não continuado: vale o 3-0, que as tabelas contam (ARG3-012)"},
-    ("2011/12", "arg2012:2393"): {"obs": "suspenso aos 45' em 03/03/2012 (rodada 29) e completado em 14/03/2012",
+    # QU-005 (29/12/2026, parte 4): critério único para jogo suspenso e completado depois: a data em que começou
+    ("2011/12", "arg2012:2393"): {"data": "2012-03-03",
+                                  "obs": "suspenso em 03/03/2012 (aos 45', rodada 29) e completado em 14/03/2012 (QU-005)",
                                   "motivo": "suspenso aos 45' e completado em 14/03 (a Wikipédia es: fecha 29, Nueva Chicago "
                                             "2-0 Acassuso, 14/03/2012) (ARG3-012)"},
     # ARG3-020: o resto (23') de Temperley x Laferrere foi jogado em 29/09/1998 (a data ao lado do placar)
-    ("1998/99", "arg3-99:70"): {"data": "1998-09-29", "motivo": "o resto do jogo (23') foi em 29/09/1998, a data ao lado do "
-                                                                "placar na página (ARG3-020)"},
+    # QU-005 (29/12/2026, parte 4): pelo critério único vale a data em que o jogo começou, que a página só dá como o
+    # intervalo da rodada 5 ([Sep 26-29]): o jogo fica sem data (D-228), com a nota da suspensão e do dia em que terminou
+    ("1998/99", "arg3-99:70"): {"obs": "suspenso aos 67', com 2-2, pela chuva, num dia da rodada 5 (a página dá só o "
+                                       "intervalo de 26/09 a 29/09/1998) e completado em 29/09/1998 (os 23' que faltavam) "
+                                       "(QU-005, ARG3-020)",
+                                "motivo": "o resto do jogo (23') foi em 29/09/1998, a data ao lado do placar na página; o "
+                                          "jogo começou na rodada 5, que a página dá como intervalo: sem data (D-228, QU-005, "
+                                          "ARG3-020)"},
     # ARG3-025: o único placar que fecha as duas linhas da tabela (RSSSF e Wikipédia es, iguais entre si)
     ("1997/98", "arg3-98:159"): {"gm": 3, "gv": 0,
                                  "obs": "placar trocado: a página da RSSSF dá 0-0; as tabelas da RSSSF e da Wikipédia es só "
@@ -115,6 +123,22 @@ CORRIGE: dict[tuple[str, str], dict] = {
                                 "motivo": "0-1 na página; o 0-0 é o único placar que fecha as tabelas da RSSSF e da es "
                                           "(ARG3-025)"},
 }
+# ARG3-020 (29/12/2026, parte 4): a nota na observação de cada jogo que fica sem data pelas datas impossíveis da página
+# (CONSERTA_TEXTO acima; antes o motivo estava só no relatório)
+for _t, _pg, _ns, _txt in (
+        ("1987/88", "arg3-88", range(319, 327), "a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos "
+                                                 "clubes (erro da página)"),
+        ("1992/93", "arg3-93", range(148, 157), "a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) "
+                                                 "(erro da página)"),
+        ("2000/01", "arg3-01", range(85, 93), "a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, "
+                                               "com os mesmos clubes (erro da página)"),
+        ("2009/10", "arg3-2010", (571, 572, 573, 574), "a página põe este jogo da rodada 34 (26/03/2010) em 27/04/2010, o dia da "
+                                                       "rodada 40, com os mesmos clubes (provável 27/03; erro da página)"),
+        ("2009/10", "arg3-2010", (576, 577, 578, 579), "a página põe este jogo da rodada 34 (26/03/2010) em 28/04/2010, véspera "
+                                                       "da rodada 40, com os mesmos clubes (provável 28/03; erro da página)")):
+    for _n in _ns:
+        assert (_t, f"{_pg}:{_n}") not in CORRIGE
+        CORRIGE[(_t, f"{_pg}:{_n}")] = {"obs": f"sem data: {_txt} (ARG3-020)", "motivo": f"sem data: {_txt} (ARG3-020)"}
 EXTRAS: dict[str, list[dict]] = {}
 # tabelas da página que não são classificação da edição: (página, linha da tabela) -> motivo
 TABELAS_FORA: dict[tuple[str, int], str] = {

@@ -560,6 +560,14 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 
 ### 1987/88
 
+- corrigido — Berazategui x Deportivo Morón (None): sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)
+- corrigido — San Miguel (Argentina) x El Porvenir (None): sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)
+- corrigido — Nueva Chicago x Arsenal de Sarandí (None): sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)
+- corrigido — All Boys x Argentino de Rosario (None): sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)
+- corrigido — Estudiantes de Buenos Aires x Almagro (None): sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)
+- corrigido — Talleres de Remedios de Escalada x Defensores de Belgrano (None): sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)
+- corrigido — Villa Dálmine x Atlanta (None): sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)
+- corrigido — Deportivo Merlo x Deportivo Laferrere (None): sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)
 - corrigido — Deportivo Laferrere x Atlanta (1988-01-23): suspenso aos 55' com 1-1; depois o Laferrere perdeu os pontos (0-1): as tabelas contam a derrota (Atlanta 10-9-11) (ARG3-011)
 - rebaixados: Berazategui (fontes: Wikipédia)
 - decidido fora de campo — Deportivo Laferrere 1-1 Atlanta (1988-01-23): Suspended in 55'; later Deportivo Laferrere lost points (0-1)
@@ -593,6 +601,15 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 ### 1992/93
 
 - tabela publicada x jogos — arg3-93:31: Luján tabela [34, 3, 4, 27, 23, 80] jogos [34, 3, 4, 27, 24, 80] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- corrigido — Tigre x Estudiantes de Buenos Aires (None): sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)
+- corrigido — Los Andes x Chacarita Juniors (None): sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)
+- corrigido — Defensores de Belgrano x Defensores de Cambaceres (None): sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)
+- corrigido — Deportivo Armenio x Comunicaciones (Argentina) (None): sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)
+- corrigido — Almagro x Argentino de Rosario (None): sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)
+- corrigido — Sarmiento x Deportivo Merlo (None): sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)
+- corrigido — All Boys x Atlanta (None): sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)
+- corrigido — Sportivo Dock Sud x El Porvenir (None): sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)
+- corrigido — San Miguel (Argentina) x Luján (None): sem data: a página põe a rodada 8 em 12/12/1992, entre a 7 (22/08) e a 9 (05/09) (erro da página) (ARG3-020)
 - rebaixados: Comunicaciones (Argentina), Luján (fontes: RSSSF)
 
 ### 1993/94
@@ -652,7 +669,7 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 - tabela publicada x jogos — arg3-99:440: Deportivo Italiano tabela [34, 12, 9, 13, 52, 42] jogos [34, 12, 9, 13, 52, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg3-99:440: General Lamadrid tabela [34, 10, 12, 12, 43, 45] jogos [34, 10, 12, 12, 43, 44] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg3-99:440: Berazategui tabela [34, 7, 11, 16, 37, 65] jogos [34, 7, 11, 16, 37, 66] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- corrigido — Temperley x Deportivo Laferrere (1998-09-29): o resto do jogo (23') foi em 29/09/1998, a data ao lado do placar na página (ARG3-020)
+- corrigido — Temperley x Deportivo Laferrere (1998-09-26): o resto do jogo (23') foi em 29/09/1998, a data ao lado do placar na página; o jogo começou na rodada 5, que a página dá como intervalo: sem data (D-228, QU-005, ARG3-020)
 - corrigido — Tristán Suárez x Deportivo Laferrere (1998-10-24): abandonado aos 89' com 3-1, "score allowed to stand": vale o 3-1 (as tabelas contam: Tristán Suárez 34 J 51-33) (ARG3-011)
 - rebaixados: Deportivo Laferrere, Sportivo Dock Sud (fontes: Wikipédia)
 - abandonado/suspenso, sem valer — Temperley Deportivo Laferrere (1998-09-26): Abandoned 2-2 at 67' because of rain
@@ -674,6 +691,14 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 ### 2000/01
 
 - corrigido — Defensores de Belgrano x Deportivo Morón (2000-08-05): 0-1 na página; o 0-0 é o único placar que fecha as tabelas da RSSSF e da es (ARG3-025)
+- corrigido — San Telmo x Tristán Suárez (None): sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)
+- corrigido — Deportivo Armenio x Defensores de Belgrano (None): sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)
+- corrigido — Berazategui x Almirante Brown (None): sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)
+- corrigido — Temperley x Deportivo Merlo (None): sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)
+- corrigido — Deportivo Morón x Brown de Adrogué (None): sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)
+- corrigido — Flandria x Argentino de Quilmes (None): sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)
+- corrigido — Deportivo Italiano x Colegiales (None): sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)
+- corrigido — Deportivo Español x Talleres de Remedios de Escalada (None): sem data: a página põe a rodada 6 em 12/09/2000, o dia dos jogos adiados da rodada 1, com os mesmos clubes (erro da página) (ARG3-020)
 - suspenso e não repetido — Almirante Brown 1-0 Deportivo Morón (2000-12-16): fica o placar (abandoned 1-0 at 57' because of incidents awarded 1-0)
 - rebaixados: Berazategui, Colegiales (fontes: Wikipédia)
 - decidido fora de campo — Almirante Brown San Telmo (2001-03-10): Abandoned 0-2 at 45' because of incidents. Awarded 0-2
@@ -786,6 +811,14 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 
 ### 2009/10
 
+- corrigido — Los Andes x Atlanta (None): sem data: a página põe este jogo da rodada 34 (26/03/2010) em 27/04/2010, o dia da rodada 40, com os mesmos clubes (provável 27/03; erro da página) (ARG3-020)
+- corrigido — Nueva Chicago x Temperley (None): sem data: a página põe este jogo da rodada 34 (26/03/2010) em 27/04/2010, o dia da rodada 40, com os mesmos clubes (provável 27/03; erro da página) (ARG3-020)
+- corrigido — Deportivo Armenio x Estudiantes de Buenos Aires (None): sem data: a página põe este jogo da rodada 34 (26/03/2010) em 27/04/2010, o dia da rodada 40, com os mesmos clubes (provável 27/03; erro da página) (ARG3-020)
+- corrigido — San Telmo x Central Córdoba de Rosario (None): sem data: a página põe este jogo da rodada 34 (26/03/2010) em 27/04/2010, o dia da rodada 40, com os mesmos clubes (provável 27/03; erro da página) (ARG3-020)
+- corrigido — Sportivo Acassuso x Sarmiento (None): sem data: a página põe este jogo da rodada 34 (26/03/2010) em 28/04/2010, véspera da rodada 40, com os mesmos clubes (provável 28/03; erro da página) (ARG3-020)
+- corrigido — Almagro x Deportivo Español (None): sem data: a página põe este jogo da rodada 34 (26/03/2010) em 28/04/2010, véspera da rodada 40, com os mesmos clubes (provável 28/03; erro da página) (ARG3-020)
+- corrigido — Flandria x Almirante Brown (None): sem data: a página põe este jogo da rodada 34 (26/03/2010) em 28/04/2010, véspera da rodada 40, com os mesmos clubes (provável 28/03; erro da página) (ARG3-020)
+- corrigido — Brown de Adrogué x Colegiales (None): sem data: a página põe este jogo da rodada 34 (26/03/2010) em 28/04/2010, véspera da rodada 40, com os mesmos clubes (provável 28/03; erro da página) (ARG3-020)
 - rebaixados: Central Córdoba de Rosario (fontes: Wikipédia)
 - abandonado/suspenso, sem valer — Sarmiento Defensores de Belgrano (2009-11-24): abandoned at 2-2 in 61'
 
@@ -796,7 +829,7 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 ### 2011/12
 
 - tabela publicada x jogos — arg2012:1873: General Lamadrid tabela [40, 7, 10, 23, 27, 67] jogos [40, 7, 10, 23, 28, 67] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- corrigido — Nueva Chicago x Sportivo Acassuso (2012-03-14): suspenso aos 45' e completado em 14/03 (a Wikipédia es: fecha 29, Nueva Chicago 2-0 Acassuso, 14/03/2012) (ARG3-012)
+- corrigido — Nueva Chicago x Sportivo Acassuso (2012-03-03): suspenso aos 45' e completado em 14/03 (a Wikipédia es: fecha 29, Nueva Chicago 2-0 Acassuso, 14/03/2012) (ARG3-012)
 - rebaixados: RSSSF x Wikipédia: Deportivo Italiano só na Wikipédia (lista da Wikipédia (es)); marcado (não joga a edição seguinte)
 - rebaixados: RSSSF x Wikipédia: General Lamadrid só na RSSSF (nota da tabela publicada ("Relegated")); marcado (não joga a edição seguinte)
 - rebaixados das fontes não reconhecidos como clube desta edição: Chacarita Juniors (RSSSF arg2012:2746; Chacarita Juniors, fora da edição)

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 2846 (2796 com placar); **gols:** 8119; **gols com autor:** 7278 (90%); **cartões:** 0.
 - **Clubes:** 73; **artilheiros:** 12 edições com artilheiro (12 linhas, com empates).
 - **Classificação final:** 31 edições; **tabelas publicadas guardadas para conferência:** 693 linhas.
-- **No banco:** sim; **último commit do pacote:** 8c115538f.
+- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
 - **Observação da competição:** 3º nível uruguaio de 1913 a 2026, com o torneio de cada época: División Extra (1913-1941), Divisional Intermedia (1942-1971) e Segunda División Amateur e sucessoras (1972 em diante: Primera C, Liga Metropolitana Amateur, Segunda Divisional B Amateur, Primera Divisional Amateur, Tercera Divisional). Uma edição por título das listas da RSSSF. Jogos de 1996 em diante; antes, só o campeão (1994 com as tabelas). Os torneios do interior (OFI) ficam de fora.
 
 ## 2. Edições, fontes e regras

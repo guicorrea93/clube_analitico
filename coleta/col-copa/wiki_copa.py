@@ -131,6 +131,61 @@ def wiki(ano: int, fases: set[str]) -> list[Jogo]:
     """Jogos do leitor do col-1 nas fases pedidas ("Fase de grupos", "Primera fase"...)."""
     wikipedia_jogos.PASTA = PASTA
     js = [j for j in wikipedia_jogos.jogos(str(ano)) if j.fase in fases]
+    ls = _ls(ano)
     for j in js:
         j.texto = re.sub(r"^wiki-es_\w+:", f"wiki-es_{ano}:", j.texto)
+        _local_do_molde(j, ls)
     return js
+
+
+# RC5-152 (29/12/2026): o estádio dos jogos do molde {{Partido}} (oitavas de 2011 e 2012) com o nome que o pacote já usa
+# para o mesmo estádio (o da ESPN, nos outros jogos da copa), pelo artigo do link ("[[Estadio Américo Montanini|Estadio
+# Alfonso López]]"); estádio sem artigo aqui: o nome do artigo sem o "Estadio" do começo, como a ESPN escreve
+_ESTADIO_PACOTE = {
+    "Estadio Américo Montanini": "Estadio Américo Montanini",
+    "Estadio Metropolitano de Ditaires": "Metropolitano Ciudad de Itagüí",   # o mesmo estádio, com o nome antigo
+    "Estadio Metropolitano Ciudad de Itagüí": "Metropolitano Ciudad de Itagüí",
+    "Estadio Luis Carlos Galán Sarmiento": "Luis Carlos Galán Sarmiento",
+    "Estadio Armando Maestre Pavajeau": "Armando Maestre Pavajeau",
+    "Estadio Manuel Murillo Toro": "Manuel Murillo Toro",
+    "Estadio Guillermo Plazas Alcid": "Guillermo Plazas Alcid",
+    "Estadio La Independencia": "La Independencia",
+    "Estadio de La Independencia": "La Independencia",
+    "Estadio Romelio Martínez": "Romelio Martínez",
+    "Estadio Departamental Libertad": "Departamental Libertad",
+    "Estadio Nemesio Camacho El Campín": "Nemesio Camacho (El Campin)",
+    "Estadio Olímpico Pascual Guerrero": "Pascual Guerrero",
+    "Estadio Palogrande": "Palogrande",
+    "Estadio Santiago de las Atalayas": "Santiago de Las Atalayas",
+    "Estadio Metropolitano Roberto Meléndez": "Metropolitano Roberto Meléndez",
+    "Estadio Atanasio Girardot": "Atanasio Girardot",
+    "Estadio Metropolitano de Techo": "Metropolitano de Techo",
+}
+
+
+def _local_do_molde(j: Jogo, ls: list[str]) -> None:
+    """RC5-152 (29/12/2026): estádio (padronizado), cidade ("ciudad"), hora ("fecha = 13 de julio de 2011, 15:00") e
+    público ("asistencia") do molde {{Partido}} que começa na linha do jogo, nos atributos opcionais do Jogo (estadio,
+    cidade, hora, publico) que o importador comum das copas grava. Jogo que não veio de um molde fica como estava."""
+    k = j.linha
+    if not (0 <= k < len(ls)) or not ls[k].lstrip().startswith("{{Partido"):
+        return
+    campos, nivel = {}, 0
+    for t in ls[k:k + 60]:
+        nivel += t.count("{{") - t.count("}}")
+        if mc := re.match(r"^\s*\|\s*(\w+)\s*=\s*(.*)$", t):
+            campos[mc.group(1).lower()] = mc.group(2).strip()
+        if nivel <= 0:
+            break
+    if ma := re.search(r"\[\[([^\]|]+)(?:\|[^\]]*)?\]\]", campos.get("estadio", "")):
+        art = ma.group(1).strip()
+        j.estadio = _ESTADIO_PACOTE.get(art, re.sub(r"^Estadio (?:de )?", "", art))
+    elif campos.get("estadio"):
+        j.estadio = _limpa(campos["estadio"])
+    if cid := _limpa(campos.get("ciudad", "")):
+        j.cidade = cid
+    if mh := re.search(r"(\d{1,2})[:.](\d{2})\s*$", _limpa(campos.get("fecha", ""))):
+        j.hora = f"{int(mh.group(1)):02d}:{mh.group(2)}"
+    pub = _limpa(campos.get("asistencia", ""))
+    if re.fullmatch(r"\d{1,3}(?:[.,\s]?\d{3})*", pub):
+        j.publico = int(re.sub(r"\D", "", pub))
