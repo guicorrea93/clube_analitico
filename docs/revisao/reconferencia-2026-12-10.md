@@ -577,3 +577,14 @@ Oceania 10, CONCACAF 6.
 `achados.csv` em 29/12 (5): 3353 achados, 435 abertos (25 altos, 150 médios, 260 baixos), 2431 corrigidos, 487
 `nao-e-erro`. Abertos por dono: Europa 141, Brasil 103, banco e painel 75, América do Sul 58, Ásia 22, África 20,
 Oceania 10, CONCACAF 6.
+
+## 30. Oceania: parecer de 29/12 (7d95b2cf), reconferência de 29/12/2026
+
+- **OC12:** 10 ids: 6 corrigidos, 4 abertos sem fonte; nenhuma regressão; as 11 que mudaram recarregam pelo 7d95b2cfd.
+  Novos RC5-423 a 425 (baixos: 527 jogos da nzl-2 sem data mas datados na página; D-245 na nzl-1; "?" sem "data incerta").
+- **Decisão:** D-261 (os 6 jogos suspensos e completados viram um jogo só, data do início).
+- Recados: 29/12 (2) à Oceania e 29/12 (6) ao agente 1.
+
+`achados.csv` em 29/12 (6): 3356 achados, 432 abertos (25 altos, 150 médios, 257 baixos), 2437 corrigidos, 487
+`nao-e-erro`. Abertos por dono: Europa 141, Brasil 103, banco e painel 75, América do Sul 58, Ásia 22, África 20,
+Oceania 7, CONCACAF 6.

@@ -193,6 +193,7 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-258 (regra comum, 29/12):** quando a página dá o intervalo da rodada e o dia da semana de cada jogo (coluna "Día"), o jogo ganha a data pelo dia da semana dentro do intervalo, com a nota "dia pela coluna Día da página" (A; par-2 2011, como a col-2 2011).
 - **D-259 (regra comum, 29/12):** jogo suspenso e completado depois fica com a data do início e a nota "suspenso em ... e completado em ..." (A; QU-005); vale para as outras coletas daqui para a frente.
 - **D-260 (América do Sul, uru-3, 29/12):** 2026 vice Sportivo Bella Italia (2º do Torneo Final e vencedor do Segundo Ascenso), CD Colonia 3º, com a página nova e os jogos que faltam (A).
+- **D-261 (Oceania, D-259 aplicada, 29/12):** os jogos suspensos e completados do minuto em que pararam ficam como um jogo só, com o placar final, a data do início e a nota "suspenso em ... e completado em ..." (A): tah-1 2007-08-0030 (16/11/2007), 2009-10-0068 (02/02/2010), 2014-15-0060 (23/01/2015); sam-1 2017-0056 e 0057 (25/11/2017; saem os 2 registros "abd", 57 -> 55 jogos); fij-copa 2020-0013 (28/11/2020). A nota "jogo repetido" sai (foi completado, não repetido).
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -3995,6 +3996,15 @@ do título do turno, sem W.O.; só o ogol marca "DA"; o projeto já trata jogado
 | D-260 | uru-3 | 2026: vice Bella Italia, agora que a última rodada saiu? | A: Bella Italia vice, Colonia 3º (**respondida 29/12**) |
 
 Provas: revisao/RC6/brutos/decisoes_SA9.md, decisoes_SA10.md e decisoes_SA12.md.
+
+## Decisões novas (29/12/2026, Oceania: jogos suspensos)
+
+| D | Competição | Pergunta | Resposta |
+|---|---|---|---|
+| D-261 | tah-1, sam-1, fij-copa | A D-259 junta num jogo só os jogos suspensos e completados (6 casos), mudando o número de jogos? | A: um jogo só, data do início (**respondida 29/12**) |
+
+Prova: os 6 foram completados do minuto em que pararam (não rejogados); as tabelas da fonte contam 1 jogo. Detalhe:
+revisao/RC6/brutos/decisoes_OC12.md.
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

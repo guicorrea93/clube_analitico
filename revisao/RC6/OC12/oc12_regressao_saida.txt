@@ -1,0 +1,174 @@
+===== nzl-1 =====
+  partidas 7849 -> 7849; saíram []; entraram []
+  2005-06-0089 Canterbury United x Team Wellington [Final preliminar]: data: '2006-04-15' -> '' | observacao: 'winner goes to the Final; data: 15 ou 16/04 (RSSSF)' -> 'winner goes to the Final; data entre 15 e 16/04 (a página dá só o intervalo)'
+  perderam data: ['2005-06-0089']
+  gols 2894 -> 2894
+  [artilheiros] + {'temporada': '1996/97', 'jogador': 'Tim Stevens', 'clube': 'North Shore United', 'gols': '14', 'fonte': 'RSSSF (nz97) + Wikipédia (en); a soma dos autores da fase de liga confere'}
+  [conferencia] - {'temporada': '1996/97', 'jogos': '94', 'jogos_esperados': '94', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '335', 'gols_com_autor': '328', 'observacao': 'campeão Waitakere City (RSSSF: Waitakere City; Wikipédia: sem a informação)'}
+  [conferencia] + {'temporada': '1996/97', 'jogos': '94', 'jogos_esperados': '94', 'tabelas_conferidas': '1', 'tabelas_divergentes': '0', 'gols': '335', 'gols_com_autor': '328', 'observacao': 'campeão Waitakere City (RSSSF: Waitakere City; Wikipédia: Waitakere City)'}
+===== nzl-2 =====
+  partidas 20670 -> 20670; saíram []; entraram []
+  2000-0056 Hamilton Wanderers x East Coast Bays [Ligas regionais]: rodada: '2' -> '' | data: '2000-05-20' -> '' | fonte: 'Ultimate NZ Soccer + RSSSF' -> 'Ultimate NZ Soccer' | fonte_id: 'unzs:Northern_2000:6|rsssf:nz00:506' -> 'unzs:Northern_2000:6' | observacao: 'data e rodada da RSSSF' -> ''
+  2000-0448 Caversham x Otago University [Ligas regionais]: rodada: '18' -> '' | fonte: 'Ultimate NZ Soccer + RSSSF' -> 'Ultimate NZ Soccer' | fonte_id: 'unzs:FootballSouth_2000:1|rsssf:nz00:431' -> 'unzs:FootballSouth_2000:1' | observacao: 'rodada da RSSSF; data entre 1 e 2/04 (a página dá só o intervalo)' -> ''
+  2000-0479 Northern AFC x Caversham [Ligas regionais]: rodada: '1' -> '20' | data: '' -> '2000-08-12' | fonte_id: 'unzs:FootballSouth_2000:5|rsssf:nz00:489' -> 'unzs:FootballSouth_2000:5|rsssf:nz00:2169' | observacao: 'rodada da RSSSF; data entre 29 e 30/04 (a página dá só o intervalo)' -> 'data e rodada da RSSSF'
+  2001-0016 East Coast Bays x Glenfield Rovers [Ligas regionais]: rodada: '1' -> '' | data: '2001-05-05' -> '' | fonte: 'Ultimate NZ Soccer + RSSSF' -> 'Ultimate NZ Soccer' | fonte_id: 'unzs:Northern_2001:2|rsssf:nz01:444' -> 'unzs:Northern_2001:2' | observacao: 'data e rodada da RSSSF' -> ''
+  2002-0061 Glenfield Rovers x Manukau City [Ligas regionais]: rodada: '1' -> '13' | data: '2002-04-25' -> '2002-06-29' | fonte_id: 'unzs:Northern_2002:6|rsssf:nz02:445' -> 'unzs:Northern_2002:6|rsssf:nz02:810'
+  2002-0363 Christchurch United x Nelson Suburbs [Ligas regionais]: rodada: '' -> '7' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Mainland_2002:5' -> 'unzs:Mainland_2002:5|rsssf:nz02:1614' | observacao: '' -> 'rodada da RSSSF; data entre 11 e 12/05 (a página dá só o intervalo)'
+  perderam data: ['2000-0056', '2001-0016']
+  gols 51 -> 51
+===== nzl-copa =====
+  partidas 8360 -> 8360; saíram []; entraram []
+  2002-0105 Caversham x Dunedin Technical [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  2002-0106 Central United x Takapuna [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  2002-0107 East Coast Bays x Te Atatu [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  2002-0108 Ellerslie x Bay Olympic [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  2002-0109 Ferrymead Bays x Roslyn-Wakari [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  2002-0110 Manawatu AFC x Moturoa [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  2002-0111 Mangere United x Manurewa [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  2002-0112 Melville United x Mt Albert-Ponsonby [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  2002-0113 Miramar Rangers x Lower Hutt City [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  2002-0114 Napier City Rovers x Havelock North Wanderers [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  2002-0115 New Brighton x Halswell United [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  2002-0116 North Shore United x Waitakere City [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  2002-0117 Tauranga City x Three Kings United [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  2002-0118 Mount Wellington x Glenfield Rovers [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  2002-0119 Wellington United x Petone [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  2002-0120 Western Suburbs x Wellington Marist [4ª fase]: observacao: '' -> 'data entre 17 e 19/05 (a página dá só o intervalo)'
+  perderam data: []
+  gols 4934 -> 4934
+===== tga-2 =====
+  partidas 61 -> 61; saíram []; entraram []
+  2013-14-0001 Ngele'ia x Halafuoleva [Fase de grupos]: observacao: 'data: 26 ou 27/10/2013 (RSSSF: "Round 5 [Oct 26/27]")' -> 'data entre 26 e 27/10 (a página dá só o intervalo)'
+  2013-14-0002 Tokomololo x Fasi moe Afi [Fase de grupos]: observacao: 'data: 26 ou 27/10/2013 (RSSSF: "Round 5 [Oct 26/27]")' -> 'data entre 26 e 27/10 (a página dá só o intervalo)'
+  2013-14-0003 Kolomotu'a x Nukuleka [Fase de grupos]: observacao: 'data: 26 ou 27/10/2013 (RSSSF: "Round 5 [Oct 26/27]")' -> 'data entre 26 e 27/10 (a página dá só o intervalo)'
+  2013-14-0004 Maamaloa Boys x Popua [Fase de grupos]: observacao: 'data: 26 ou 27/10/2013 (RSSSF: "Round 5 [Oct 26/27]")' -> 'data entre 26 e 27/10 (a página dá só o intervalo)'
+  2013-14-0006 Matalangifualu x Folaha [Fase de grupos]: observacao: 'data: 26 ou 27/10/2013 (RSSSF: "Round 5 [Oct 26/27]")' -> 'data entre 26 e 27/10 (a página dá só o intervalo)'
+  2013-14-0007 Longoteme x Longolongo [Fase de grupos]: observacao: 'data: 26 ou 27/10/2013 (RSSSF: "Round 5 [Oct 26/27]")' -> 'data entre 26 e 27/10 (a página dá só o intervalo)'
+  2013-14-0008 Lapaha x Manuka [Fase de grupos]: observacao: 'data: 26 ou 27/10/2013 (RSSSF: "Round 5 [Oct 26/27]")' -> 'data entre 26 e 27/10 (a página dá só o intervalo)'
+  perderam data: []
+  gols 6 -> 6
+===== fij-1 =====
+  partidas 2175 -> 2175; saíram []; entraram []
+  2006-0094 Labasa x Nasinu [Fase única]: observacao: 'data desconhecida (RSSSF: "date unknown, between Sep 18 and Oct 4")' -> 'data entre 18/09 e 04/10 (a página dá só o intervalo)'
+  perderam data: []
+  gols 326 -> 326
+===== tah-1 =====
+  partidas 2647 -> 2647; saíram []; entraram []
+  1971-0053 AS Manu-Ura x AS Tamarii Punaruu [Fase única]: data: '1971-07-03' -> '' | observacao: 'replay; jogado em 3 ou 4/07 (RSSSF); corrigido: data do replay na linha de cima ("[Jul 3 or 4]"); antes ficava com a do jogo anulado' -> 'replay; data entre 3 e 4/07 (a página dá só o intervalo)'
+  2003-04-0028 AS Vénus x AS Pirae [Fase regular]: observacao: 'data: 15 ou 16/11 (RSSSF)' -> 'data entre 15 e 16/11 (a página dá só o intervalo)'
+  perderam data: ['1971-0053']
+  gols 4996 -> 4996
+    - ('2007-08-0037', 'AS Manu-Ura', 'Hiashi Kake', '', '', 'normal', 'RSSSF')
+    - ('2016-17-0093', 'AS Vénus', 'Jean Claude Paraue', '46', '', 'normal', 'FTF')
+    - ('2017-18-0116', 'AS Vénus', 'Jean Claude Paraue', '86', '', 'normal', 'FTF')
+    - ('2017-18-0116', 'AS Vénus', 'Jean Claude Paraue', '87', '', 'normal', 'FTF')
+    - ('2022-23-0008', 'AS Vénus', 'Jean Claude Paraue', '59', '', 'normal', 'FTF')
+    + ('2007-08-0037', 'AS Manu-Ura', 'Hiashi Kaké', '', '', 'normal', 'RSSSF')
+    + ('2016-17-0093', 'AS Vénus', 'Jean-Claude Paraue', '46', '', 'normal', 'FTF')
+    + ('2017-18-0116', 'AS Vénus', 'Jean-Claude Paraue', '86', '', 'normal', 'FTF')
+    + ('2017-18-0116', 'AS Vénus', 'Jean-Claude Paraue', '87', '', 'normal', 'FTF')
+    + ('2022-23-0008', 'AS Vénus', 'Jean-Claude Paraue', '59', '', 'normal', 'FTF')
+===== tah-2 =====
+  partidas 1995 -> 1995; saíram []; entraram []
+  2007-08-0078 AS Vénus x AS Vaiete [Fase única]: observacao: 'data: entre 15 e 17/02 (RSSSF: "Feb 15-17")' -> 'data entre 15 e 17/02 (a página dá só o intervalo)'
+  2007-08-0079 AS Excelsior x AS Tamarii Punaruu [Fase única]: observacao: 'data: entre 15 e 17/02 (RSSSF: "Feb 15-17")' -> 'data entre 15 e 17/02 (a página dá só o intervalo)'
+  2007-08-0080 AS Vaiari Nui x AS Roniu [Fase única]: observacao: 'data: entre 15 e 17/02 (RSSSF: "Feb 15-17")' -> 'data entre 15 e 17/02 (a página dá só o intervalo)'
+  2007-08-0081 AS Vairao x AS Papara [Fase única]: observacao: 'data: entre 15 e 17/02 (RSSSF: "Feb 15-17")' -> 'data entre 15 e 17/02 (a página dá só o intervalo)'
+  2007-08-0082 AS Vaiotaha x AS Hitiaa [Fase única]: observacao: 'data: entre 15 e 17/02 (RSSSF: "Feb 15-17")' -> 'data entre 15 e 17/02 (a página dá só o intervalo)'
+  2007-08-0083 AS Papenoo x AS Olympic Mahina [Fase única]: observacao: 'data: entre 15 e 17/02 (RSSSF: "Feb 15-17")' -> 'data entre 15 e 17/02 (a página dá só o intervalo)'
+  2007-08-0084 AS Tamarii Punaruu x AS Vaiari Nui [Fase única]: observacao: 'data: entre 22 e 24/02 (RSSSF: "Feb 22-24")' -> 'data entre 22 e 24/02 (a página dá só o intervalo)'
+  2007-08-0085 AS Olympic Mahina x AS Excelsior [Fase única]: observacao: 'data: entre 22 e 24/02 (RSSSF: "Feb 22-24")' -> 'data entre 22 e 24/02 (a página dá só o intervalo)'
+  2007-08-0086 AS Vaiete x AS Papenoo [Fase única]: observacao: 'data: entre 22 e 24/02 (RSSSF: "Feb 22-24")' -> 'data entre 22 e 24/02 (a página dá só o intervalo)'
+  2007-08-0087 AS Hitiaa x AS Vénus [Fase única]: observacao: 'data: entre 22 e 24/02 (RSSSF: "Feb 22-24")' -> 'data entre 22 e 24/02 (a página dá só o intervalo)'
+  2007-08-0088 AS Vairao x AS Vaiotaha [Fase única]: observacao: 'data: entre 22 e 24/02 (RSSSF: "Feb 22-24")' -> 'data entre 22 e 24/02 (a página dá só o intervalo)'
+  2007-08-0089 AS Roniu x AS Papara [Fase única]: observacao: 'data: entre 22 e 24/02 (RSSSF: "Feb 22-24")' -> 'data entre 22 e 24/02 (a página dá só o intervalo)'
+  2007-08-0102 AS Excelsior x AS Vénus [Fase única]: observacao: 'data: entre 27 e 30/03 (RSSSF: "Mar 27-30")' -> 'data entre 27 e 30/03 (a página dá só o intervalo)'
+  2007-08-0103 AS Roniu x AS Tamarii Punaruu [Fase única]: observacao: 'data: entre 27 e 30/03 (RSSSF: "Mar 27-30")' -> 'data entre 27 e 30/03 (a página dá só o intervalo)'
+  2007-08-0104 AS Vaiari Nui x AS Hitiaa [Fase única]: observacao: 'data: entre 27 e 30/03 (RSSSF: "Mar 27-30")' -> 'data entre 27 e 30/03 (a página dá só o intervalo)'
+  2007-08-0105 AS Papara x AS Vaiete [Fase única]: observacao: 'data: entre 27 e 30/03 (RSSSF: "Mar 27-30")' -> 'data entre 27 e 30/03 (a página dá só o intervalo)'
+  2007-08-0106 AS Vairao x AS Olympic Mahina [Fase única]: observacao: 'data: entre 27 e 30/03 (RSSSF: "Mar 27-30")' -> 'data entre 27 e 30/03 (a página dá só o intervalo)'
+  2007-08-0107 AS Vaiotaha x AS Papenoo [Fase única]: observacao: 'data: entre 27 e 30/03 (RSSSF: "Mar 27-30")' -> 'data entre 27 e 30/03 (a página dá só o intervalo)'
+  2007-08-0108 AS Tamarii Punaruu x AS Hitiaa [Fase única]: observacao: 'data: entre 11 e 14/04 (RSSSF: "Apr 11-14")' -> 'data entre 11 e 14/04 (a página dá só o intervalo)'
+  2007-08-0109 AS Excelsior x AS Papara [Fase única]: observacao: 'data: entre 11 e 14/04 (RSSSF: "Apr 11-14")' -> 'data entre 11 e 14/04 (a página dá só o intervalo)'
+  2007-08-0110 AS Vénus x AS Roniu [Fase única]: observacao: 'data: entre 11 e 14/04 (RSSSF: "Apr 11-14")' -> 'data entre 11 e 14/04 (a página dá só o intervalo)'
+  2007-08-0111 AS Vairao x AS Papenoo [Fase única]: observacao: 'data: entre 11 e 14/04 (RSSSF: "Apr 11-14")' -> 'data entre 11 e 14/04 (a página dá só o intervalo)'
+  2007-08-0112 AS Vaiete x AS Olympic Mahina [Fase única]: observacao: 'data: entre 11 e 14/04 (RSSSF: "Apr 11-14")' -> 'data entre 11 e 14/04 (a página dá só o intervalo)'
+  2007-08-0113 AS Vaiari Nui x AS Vaiotaha [Fase única]: observacao: 'data: entre 11 e 14/04 (RSSSF: "Apr 11-14")' -> 'data entre 11 e 14/04 (a página dá só o intervalo)'
+  perderam data: []
+  gols 4580 -> 4580
+    - ('2015-16-0016', 'AS Tamarii Punaruu', 'Mairenui Teata', '33', '', 'normal', 'FTF')
+    - ('2015-16-0016', 'AS Tamarii Punaruu', 'Mairenui Teata', '43', '', 'normal', 'FTF')
+    - ('2015-16-0033', 'AS Tamarii Punaruu', 'Mairenui Teata', '70', '', 'normal', 'FTF')
+    - ('2015-16-0056', 'AS Tamarii Punaruu', 'Mairenui Teata', '41', '', 'normal', 'FTF')
+    - ('2015-16-0067', 'AS Tamarii Punaruu', 'Mairenui Teata', '16', '', 'normal', 'FTF')
+    - ('2015-16-0067', 'AS Tamarii Punaruu', 'Mairenui Teata', '3', '', 'normal', 'FTF')
+    - ('2016-17-0010', 'AS Tefana B', 'Jean Claude Chang Koei Chang', '67', '', 'normal', 'FTF')
+    - ('2016-17-0015', 'AS Tefana B', 'Teiki Ne Pas Utilisé', '71', '', 'normal', 'FTF')
+    - ('2016-17-0037', 'AS Excelsior', 'Mairenui Teata', '40', '', 'normal', 'FTF')
+    - ('2016-17-0037', 'AS Tefana B', 'Teiki Ne Pas Utilisé', '67', '', 'normal', 'FTF')
+    - ('2016-17-0047', 'AS Tefana B', 'Jean Claude Chang Koei Chang', '48', '', 'normal', 'FTF')
+    - ('2016-17-0051', 'AS Aorai', 'Ne Pas Utilisé', '54', '', 'normal', 'FTF')
+    - ('2016-17-0053', 'AS Tefana B', 'Jean Claude Chang Koei Chang', '81', '', 'normal', 'FTF')
+    - ('2016-17-0056', 'AS Vaiete', 'Paul Ne Pas Utilisé', '38', '', 'normal', 'FTF')
+    - ('2016-17-0061', 'AS Tefana B', 'Jean Claude Chang Koei Chang', '10', '', 'normal', 'FTF')
+    - ('2016-17-0061', 'AS Tefana B', 'Jean Claude Chang Koei Chang', '30', '', 'normal', 'FTF')
+    - ('2025-26-0014', 'AS Tefana B', 'Jean Claude Chang Koei Chang', '60', '', 'normal', 'FTF')
+    - ('2025-26-0032', 'AS Tefana B', 'Jean Claude Chang Koei Chang', '20', '', 'normal', 'FTF')
+    - ('2025-26-0032', 'AS Tefana B', 'Jean Claude Chang Koei Chang', '24', '', 'normal', 'FTF')
+    - ('2025-26-0032', 'AS Tefana B', 'Jean Claude Chang Koei Chang', '66', '', 'normal', 'FTF')
+    - ('2025-26-0032', 'AS Tefana B', 'Jean Claude Chang Koei Chang', '72', '', 'normal', 'FTF')
+    - ('2025-26-0032', 'AS Tefana B', 'Jean Claude Chang Koei Chang', '81', '', 'normal', 'FTF')
+    - ('2025-26-0032', 'AS Tefana B', 'Jean Claude Chang Koei Chang', '88', '', 'normal', 'FTF')
+    + ('2015-16-0016', 'AS Tamarii Punaruu', 'Maire Nui Teata', '33', '', 'normal', 'FTF')
+    + ('2015-16-0016', 'AS Tamarii Punaruu', 'Maire Nui Teata', '43', '', 'normal', 'FTF')
+    + ('2015-16-0033', 'AS Tamarii Punaruu', 'Maire Nui Teata', '70', '', 'normal', 'FTF')
+    + ('2015-16-0056', 'AS Tamarii Punaruu', 'Maire Nui Teata', '41', '', 'normal', 'FTF')
+    + ('2015-16-0067', 'AS Tamarii Punaruu', 'Maire Nui Teata', '16', '', 'normal', 'FTF')
+    + ('2015-16-0067', 'AS Tamarii Punaruu', 'Maire Nui Teata', '3', '', 'normal', 'FTF')
+    + ('2016-17-0010', 'AS Tefana B', 'Jean-Claude Chang Koei Chang', '67', '', 'normal', 'FTF')
+    + ('2016-17-0015', 'AS Tefana B', '', '71', '', 'normal', 'FTF')
+    + ('2016-17-0037', 'AS Excelsior', 'Maire Nui Teata', '40', '', 'normal', 'FTF')
+    + ('2016-17-0037', 'AS Tefana B', '', '67', '', 'normal', 'FTF')
+    + ('2016-17-0047', 'AS Tefana B', 'Jean-Claude Chang Koei Chang', '48', '', 'normal', 'FTF')
+    + ('2016-17-0051', 'AS Aorai', '', '54', '', 'normal', 'FTF')
+    + ('2016-17-0053', 'AS Tefana B', 'Jean-Claude Chang Koei Chang', '81', '', 'normal', 'FTF')
+    + ('2016-17-0056', 'AS Vaiete', '', '38', '', 'normal', 'FTF')
+    + ('2016-17-0061', 'AS Tefana B', 'Jean-Claude Chang Koei Chang', '10', '', 'normal', 'FTF')
+    + ('2016-17-0061', 'AS Tefana B', 'Jean-Claude Chang Koei Chang', '30', '', 'normal', 'FTF')
+    + ('2025-26-0014', 'AS Tefana B', 'Jean-Claude Chang Koei Chang', '60', '', 'normal', 'FTF')
+    + ('2025-26-0032', 'AS Tefana B', 'Jean-Claude Chang Koei Chang', '20', '', 'normal', 'FTF')
+    + ('2025-26-0032', 'AS Tefana B', 'Jean-Claude Chang Koei Chang', '24', '', 'normal', 'FTF')
+    + ('2025-26-0032', 'AS Tefana B', 'Jean-Claude Chang Koei Chang', '66', '', 'normal', 'FTF')
+    + ('2025-26-0032', 'AS Tefana B', 'Jean-Claude Chang Koei Chang', '72', '', 'normal', 'FTF')
+    + ('2025-26-0032', 'AS Tefana B', 'Jean-Claude Chang Koei Chang', '81', '', 'normal', 'FTF')
+    + ('2025-26-0032', 'AS Tefana B', 'Jean-Claude Chang Koei Chang', '88', '', 'normal', 'FTF')
+===== tah-copa =====
+  partidas 612 -> 612; saíram []; entraram []
+  2003-0021 AS Manu-Ura x AS Fei Pi [Oitavas de final]: observacao: '' -> 'data entre 20 e 21/03 (a página dá só o intervalo)'
+  perderam data: []
+  gols 967 -> 967
+    - ('2018-0018', 'AS Tefana', 'Jean Claude Chang Koei Chang', '17', '', 'normal', 'FTF')
+    - ('2021-0018', 'AS Tefana', 'Jean Claude Chang Koei Chang', '74', '', 'normal', 'FTF')
+    - ('2022-0011', 'AS Tefana', 'Jean Claude Chang Koei Chang', '13', '', 'normal', 'FTF')
+    - ('2022-0013', 'AS Vénus', 'Jean Claude Paraue', '90', '', 'normal', 'FTF')
+    + ('2018-0018', 'AS Tefana', 'Jean-Claude Chang Koei Chang', '17', '', 'normal', 'FTF')
+    + ('2021-0018', 'AS Tefana', 'Jean-Claude Chang Koei Chang', '74', '', 'normal', 'FTF')
+    + ('2022-0011', 'AS Tefana', 'Jean-Claude Chang Koei Chang', '13', '', 'normal', 'FTF')
+    + ('2022-0013', 'AS Vénus', 'Jean-Claude Paraue', '90', '', 'normal', 'FTF')
+===== ncl-2 =====
+  partidas 1287 -> 1287; saíram []; entraram []
+  2008-09-0016 ACB Poya x FC Koh [Promotion d'Honneur]: observacao: 'vitória do ACB Poya sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [possibly awarded]; data desconhecida (RSSSF: "between Jan 24 and Feb 21?")' -> 'vitória do ACB Poya sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [possibly awarded]; data entre 24/01 e 21/02 (a página dá só o intervalo)'
+  perderam data: []
+  gols 0 -> 0
+===== ncl-copa =====
+  partidas 549 -> 549; saíram []; entraram []
+  1999-0007 US Pénélo-Cuaden x AS Magenta [Oitavas de final]: observacao: 'W.O.: o US Pénélo-Cuaden não compareceu ("forfeited"); vitória dada ao Magenta' -> 'data entre 4 e 5/09 (a página dá só o intervalo); W.O.: o US Pénélo-Cuaden não compareceu ("forfeited"); vitória dada ao Magenta'
+  perderam data: []
+  gols 0 -> 0
+===== van-2 =====
+  partidas 1067 -> 1067; saíram []; entraram []
+  2017-18-0021 Siaraga Port Vila x Tupuji Imere [Fase única]: observacao: 'data: 2 ou 3/03 (RSSSF)' -> 'data entre 2 e 3/03 (a página dá só o intervalo)'
+  2017-18-0022 Ifira Black Bird x Tafea [Fase única]: observacao: 'data: 2 ou 3/03 (RSSSF)' -> 'data entre 2 e 3/03 (a página dá só o intervalo)'
+  2017-18-0023 Mauwia x Amicale [Fase única]: observacao: 'data: 2 ou 3/03 (RSSSF)' -> 'data entre 2 e 3/03 (a página dá só o intervalo)'
+  perderam data: []
+  gols 107 -> 107

@@ -97,9 +97,9 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 
 ## 4. Números do `achados.csv` (29/12/2026)
 
-- 3353 achados: 435 abertos (25 altos, 150 médios, 260 baixos), 2431 corrigidos, 487 `nao-e-erro`.
+- 3356 achados: 432 abertos (25 altos, 150 médios, 257 baixos), 2437 corrigidos, 487 `nao-e-erro`.
 - Abertos por quem corrige: banco e painel 75, Brasil 103, CONCACAF 6, África 20, Europa 141,
-  América do Sul 58, Oceania 10, Ásia 22.
+  América do Sul 58, Oceania 7, Ásia 22.
 - "Corrigido" quer dizer certo no pacote; se a nota termina em "banco/site: falta recarga", o banco e o site ainda não têm.
 
 Números de 03/12 (4ª rodada):
@@ -166,9 +166,9 @@ Números de 03/12 (4ª rodada):
    conserta RC5-269 primeiro).
    29/12: Ásia (2º parecer) e Brasil (6121ddd97 e lotes 1-4) reconferidos (seção 25); 9 da Ásia e 27 do Brasil liberadas;
    chn-1, RN e RO esperam. 6691e064 e e01a5777 do agente 1 conferidos (seção 26); Oceania 16520fc9 reconferida (seção 27; 15 recarregam).
-   América do Sul reconferida (seção 28; 30 sobem, 15 recarregam). a46affd3 do agente 1 conferido (seção 29). Falta: Brasil a8310fbb2 (RN, RO), Europa ex-URSS 4e9213e58, África
+   América do Sul reconferida (seção 28; 30 sobem, 15 recarregam). a46affd3 do agente 1 conferido (seção 29); Oceania 7d95b2cf (seção 30). Em curso: T13 (f38e8ff4 e 18a5b1ea). Falta: Brasil a8310fbb2 (RN, RO), Europa ex-URSS 4e9213e58, África
    b07617608, CONCACAF 430c1fe4, 
-   Decisões até D-260, todas respondidas (D-228 e D-245: intervalo de datas; D-246: dia com "?"; D-247: D-02 por pontos por jogo).
+   Decisões até D-261, todas respondidas (D-228 e D-245: intervalo de datas; D-246: dia com "?"; D-247: D-02 por pontos por jogo).
    Primeira revisão: roteiro `revisao/rodada4/briefing-revisao-v4.md` (modelo `civ-1.md`); juntar com
    `python -I revisao/RC6/consolidar_novas.py <SCRATCH> <PREFIXO>`.
    **5ª rodada concluída em 11/12** (etapas 1 a 3; TUN1-002 fechado pela D-61 estrita). Próximo: reconferir cada agente
