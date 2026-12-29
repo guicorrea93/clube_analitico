@@ -1296,3 +1296,14 @@ A checagem nova foi testada com um "NaN" posto de propósito numa tela, e acusou
 **Teste:** testar_telas com 2.092 telas, 0 erro (agora acusa também "null" solto):
 - 1.249: todas as abas das que mudaram ou entraram e duas telas de cada uma das outras;
 - 843: a Classificação de todas as edições sem pontuação (RC5-422).
+
+## Agente 1 (29/12/2026): recarga da Oceania pelo 7d95b2cfd (6º recado da revisão de 29/12)
+
+- **Recarregadas pelo 7d95b2cfd** (o mesmo commit do main nos 10 pacotes): nzl-1, nzl-2, nzl-copa, tga-2, fij-1, tah-1,
+  tah-2, tah-copa, ncl-copa e van-2. Todas "-> OK", nenhum clube novo.
+- **No painel:**
+  - Nenhum campeão, vice ou 3º mudou.
+  - Mudaram os jogos (datas e notas) das 10.
+  - Mudaram também os artilheiros da tah-copa e a cobertura de autores da tah-2.
+- **Fora:** a ncl-2 (D-227).
+- **Teste:** testar_telas com 586 telas, 0 erro (todas as abas das 10 e duas de cada uma das outras 198).
