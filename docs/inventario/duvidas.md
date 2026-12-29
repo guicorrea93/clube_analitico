@@ -2240,3 +2240,34 @@ Nenhuma repetida. Problemas de formato e casos a decidir (a revisão das dúvida
 - BHR: Bahraini Super Cup. A Wikipédia en dá 1995 como a 1ª edição, e a RSSSF só lista desde 2006 (https://www.rsssf.org/tablesb/bahcuphist.html)
 - BHR: Bahraini FA Cup. A última edição é a de 2024 (temporada 2023/24), e a RSSSF diz que parece descontinuada. Pus intermitente, com fim em 2023 (https://www.rsssf.org/tablesb/bahcuphist.html)
 - Fora do ar ou endereço errado: omanobserver.om (ENOTFOUND); en.wikipedia.org/wiki/Oman_Second_Division_League e a versão em árabe (404, sem artigo).
+
+### Revisão das dúvidas do bloco 2 da AFC (29/12/2026)
+
+Por frente, um revisor decidiu e um aplicador pôs as decisões no bruto (um workflow só). As decisões, uma por linha e com
+fonte, estão em `afc-bloco2-decisoes.md`, nesta pasta. O inventário foi de 3.606 para 3.585 competições, com 339 partes; o
+bloco 2 da AFC ficou com 205 competições e 9 partes, e a AFC inteira com 339 competições e 24 partes.
+- **Saíram:**
+  - por serem de pré-temporada ou de exibição: a A-League Pre-Season Challenge Cup, a Uzbekistan PFL Cup (torneio de
+    inverno, com cazaques convidados), a Turkmenistan Football Federation Cup (torneio curto dos 8 clubes) e a Hong Kong
+    Premier League Committee Cup (com jogadores convidados);
+  - por não terem acesso: as Capital Football Divisions 1 a 3 (ACT), a NorZone Premier League e a NT Australia Cup Final
+    (o Território do Norte não está nas NPL), a Cambodian Regional League (só qualificação da League 2, agora na
+    observação dela);
+  - a Shanghai Football League (liga de clubes de estrangeiros, nunca o campeonato da China: regra 4);
+  - a Piala Utama indonésia (convite), a Prime Cup de Omã (clubes fora da tabela), a Sultan Qaboos Regional Cup de 1985
+    (comemorativa) e a liga não oficial do Kuwait de antes de 1961 (sem nome nem organizador);
+  - as 14 ligas das viloyats do Uzbequistão viraram uma linha regional de divisão 5 (Viloyat chempionatlari).
+- **Entraram:** a Southern League One da Tasmânia (4º nível, com acesso); o campeonato de cidades da RSS uzbeque
+  (1926-1936, selecoes, como na Ucrânia e na Belarus); a Casuals Cup (1923-1935, o 1º campeonato do Iraque); em Singapura,
+  a SAFA Challenge Cup (1892-1964), a FAS President's Cup (1968-1992) e a 2ª e a 3ª divisões da liga da era amadora.
+- **Mantidas:** o Australian Championship e a NPL Finals Series como liga de divisão 2 (a fase nacional do 2º nível),
+  com as NPL também no 2º; a Viceroy Cup (copa dos clubes da 1ª divisão, com o único nome conhecido); as duas Chinese FA
+  Cup separadas; a Perserikatan e a Indonesian Premier League como ligas de divisão 1 sem parte (a RSSSF confirma os
+  campeonatos paralelos); a Kuwait Joint League (da federação, com todos os clubes) e, com o único nome conhecido, a
+  Al-Khurafi Cup e a Lite Champions Cup; a Jordan FA Shield (desde 2026 dá vaga na Jordan Super Cup).
+- **Cortes de período e datas:** a Canale Cup só até 2001, quando deixou de ser a copa principal de Queensland, e a
+  Queensland Cup de hoje desde 2024; as ligas de Basra, Kirkuk e Mossul até 1972; o campeonato da RSS uzbeque desde 1937;
+  a V.League 2 desde 1997 e a Second Division vietnamita desde 2001; a Singapore FA Cup desde 1994; a Kuwait Federation
+  Cup desde 1969; a Perserikatan até 1993; inícios novos na Northern NSW e na Tasmânia.
+- **Subdivisões:** saíram 16 sem uso (AUS NT, CHN SH e as 14 viloyats do UZB).
+- **Ficou ABERTA (1):** o início da Northern Championship da Tasmânia (existia em 1910, no 1º playoff estadual).

@@ -306,7 +306,8 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 5 (AFC), bloco 2: feito em 29/12/2026.** Falta a revisão das dúvidas.
+**Etapa 5 (AFC), bloco 2: feito em 29/12/2026.** No GitHub: c0beac43f. A revisão das dúvidas está descrita no fim deste
+bloco.
 - Frentes (workflow `docs/inventario/workflow-afc-bloco2.js`, 7 buscas e 1 conferência), as posições 9 a 22 do ranking:
   Austrália; China e Hong Kong; Uzbequistão e Turcomenistão; Iraque e Jordânia; Vietnã e Camboja; Singapura e Indonésia;
   Omã, Kuwait e Bahrein. O bloco 3 fica com as posições 23 em diante (Líbano, Índia, Quirguistão, Tajiquistão, Bangladesh,
@@ -323,8 +324,14 @@ contas e acusa erro de JavaScript e rolagem lateral.
 - Decisões da junção, a conferência e as 98 dúvidas (78 das frentes, 12 da conferência e 8 de formato) em `duvidas.md`,
   "Etapa 5, AFC, bloco 2".
 
-**Próximo passo:** a revisão das dúvidas do bloco 2 da AFC (um revisor e um aplicador por frente, como no bloco 1); depois,
-o bloco 3 (recado: em Brunei, não listar a Borneo Cup nem a Sultan of Selangor Cup); depois, a África (CAF), com o recado
+- **Revisão das dúvidas (29/12, revisor e aplicador por frente):** decisões em `afc-bloco2-decisoes.md`, resumo em
+  `duvidas.md`, "Revisão das dúvidas do bloco 2 da AFC". Total: 3.585 competições e 339 partes; o bloco 2 ficou com 205
+  competições e 9 partes, e a AFC inteira com 339 e 24. Saíram as copas de pré-temporada e de exibição (Austrália,
+  Uzbequistão, Turcomenistão, Hong Kong), as ligas sem acesso da capital australiana e do Território do Norte, a liga de
+  Xangai (de estrangeiros, regra 4) e torneios de convite ou comemorativos; as 14 ligas das viloyats viraram uma linha
+  regional. Ficou 1 ABERTA (início da Northern Championship da Tasmânia).
+
+**Próximo passo:** o bloco 3 (recado: em Brunei, não listar a Borneo Cup nem a Sultan of Selangor Cup); depois, a África (CAF), com o recado
 das Éliminatoires da zona Océan Indien.
 
 **Etapa 5 (AFC), bloco 1: feito em 26/12/2026.** No GitHub: 203ca9fed (a revisão: f9f1b40a7). A revisão das dúvidas está descrita no fim deste
