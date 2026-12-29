@@ -12921,6 +12921,14 @@
    "bra-ms-1"
   ]
  },
+ "rs-mt1-3o-distrito": {
+  "clube": "3º Distrito",
+  "uf": "MT",
+  "cidade": "Várzea Grande",
+  "competicoes": [
+   "bra-mt-1"
+  ]
+ },
  "rs-mt1-abc": {
   "clube": "ABC-MT",
   "uf": "MT",

@@ -4203,3 +4203,19 @@ acima). Teste de carga: OK nas 27.
 
 **Agente 1:** recarregar os 27 estaduais, a A2, as Séries C e D e a Copa do Brasil (depois da reconferência); renomear os
 clubes 1484, 1495 e 1532 e o Dom Pedro (Real Brasília).
+
+## Vice e D-247; MT 1942 (decisão do Guilherme, 29/12) — 29/12/2026
+
+Resposta do Guilherme à pergunta da parte C (29/12): **a D-247 não vale para o vice.** O vice vem das fontes; a ordem nova só
+ordena os outros clubes. SE 1999 (Coritiba-SE, tabela e Futebol Nacional), PB 1943 (Felipeia, classificação da página, D-183 C)
+e PR 1926 (Coritiba, "vice incerto", espera a 3ª fonte) ficam como estão.
+
+| id | situação | como está no pacote |
+|---|---|---|
+| MT 1942 (achado da conferência do vice) | feito, com o ok do Guilherme | os 7 jogos do 3º Distrito (Várzea Grande) sumiam: a página escreve "3° Distrito" e o leitor comum recusa nome com número (a correção da página lê "Terceiro Distrito" e `ler()` devolve "3º Distrito", como o "9º RI"). 22 jogos, como a página; a tabela calculada fecha com a da página. **Vice muda: Paulistano-MT → Dom Bosco-MT** (Dom Bosco, Paulistano e Mixto com 8 pontos; vice pela ordem da tabela da página, saldo +7, +4 e +2; nota na edição). Clube novo "3º Distrito" (rs-mt1-3o-distrito), em Várzea Grande |
+
+**partida_id que mudam de jogo:** MT 1942: 13 dos 15 ids antigos (entram 7 jogos no meio, pela data; 22 jogos agora).
+
+**Mudam:** bra-mt-1 (só 1942). Teste de carga: OK (1 clube novo).
+
+**Agente 1:** recarregar bra-mt-1 (junto com as outras, depois da reconferência); o vice de 1942 muda.

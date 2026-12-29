@@ -43,6 +43,8 @@ FICHA_COMUM: dict[str, tuple[dict, str]] = {
                                                   "(clubes de Belo Horizonte; BRAMG1-009)"),
     "rs-ipanema": ({"cidade": "Belo Horizonte"}, "Ipanema Foot Ball Club, do torneio eliminatório da Liga Mineira de 1921 "
                                                 "(clubes de Belo Horizonte; BRAMG1-009)"),
+    "rs-mt1-3o-distrito": ({"cidade": "Várzea Grande"}, "3º Distrito Esporte Clube, de Várzea Grande (mt1942: \"3° DISTRITO "
+                                                       "Esporte Clube (Várzea Grande)\")"),
     "3293": ({"cidade": "Paraíso do Tocantins"}, "Paraíso (ogol 3293): o município é Paraíso do Tocantins, como o Intercap, o Atlético Cerrado e o Paraíso EC (BRTO1-006)"),
     "3272": ({"uf": "DF", "cidade": "Guará"}, "Botafogo-DF (ex-Esportivo Guará): sediado no Guará (DF) nos anos em que jogou "
                                               "(2007-2010; Bola n@ Área: 'Botafogo (DF)'); só depois foi para Novo Gama (GO)"),

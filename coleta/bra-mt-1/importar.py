@@ -1328,6 +1328,9 @@ _OPERARIO_VG = ("qual Operário de Várzea Grande jogou é incerto: a lista da R
                 "(CEOV em 1994 e 1995, EC Operário em 1997) até conferir (D-63 c, decisão do Guilherme em 09/12/2026)")
 OBS_EDICAO: dict[str, list[str]] = {
     "1994": [_OPERARIO_VG], "1995": [_OPERARIO_VG], "1997": [_OPERARIO_VG],
+    "1942": ["vice: Dom Bosco, Paulistano e Mixto com 8 pontos; vice pela ordem da tabela da página (saldo de gols: +7, +4 "
+             "e +2); só a RSSSF tem a edição (os 7 jogos do 3º Distrito, de Várzea Grande, entraram em 29/12/2026; o vice era "
+             "o Paulistano, com a tabela sem eles; decisão do Guilherme)"],
     "1944": ["o jogo Dom Bosco x Mixto (20/08) foi abandonado pelo árbitro e ninguém foi proclamado campeão (RSSSF); a "
              "Wikipédia diz \"Americano ou não concluído\""],
     "1945": ["vice pela tabela da RSSSF (Dom Bosco); a Wikipédia dá o Atlético, que não está na página"],

@@ -1382,6 +1382,9 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
   entre os gols (`_barra` no importar do SP): 117 de 121 jogos com os gols lidos.
 - **Não feito:** o rótulo das tabelas repetidas (BRDF1-013, BRMS1-007, BRRR1-007, BRRO1-010, RC5-242): só conferência,
   um formato por página.
+- **Vice e D-247 (decisão do Guilherme, 29/12):** a D-247 não vale para o vice (`chave_vice` fica). MT 1942: os 7 jogos
+  do 3º Distrito entraram ("3° Distrito" -> "Terceiro Distrito" na correção da página, `_ordinal` devolve "3º");
+  vice Dom Bosco pela tabela da página (ok do Guilherme).
 
 ## 7. Decisões do Guilherme já tomadas
 

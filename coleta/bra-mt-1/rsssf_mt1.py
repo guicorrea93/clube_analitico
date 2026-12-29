@@ -100,6 +100,11 @@ def _somar_prorrogacao(jogos: list) -> None:
 ORDINAIS = {i: n for i, n in enumerate("Zero Primeiro Segundo Terceiro Quarto Quinto Sexto Sétimo Oitavo Nono Décimo".split())}
 ORDINAL_DE = {n: i for i, n in ORDINAIS.items()}
 
+
+def _ordinal(nome: str) -> str:
+    """"Nono RI" -> "9º RI" e "Terceiro Distrito" -> "3º Distrito" (o número que a correção da página trocou por extenso)."""
+    return re.sub(r"\b(\w+) (RI|Distrito)\b", lambda m: f"{ORDINAL_DE[m[1]]}º {m[2]}" if m[1] in ORDINAL_DE else m[0], nome)
+
 MESES_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
@@ -180,6 +185,9 @@ for _t in TEMPORADAS:
                                   lambda m: f"{ORDINAIS[int(m[1])]} RI",
                                   "\"9. RI\" / \"9.Regimento\" (o clube do 9º Regimento de Infantaria): o leitor comum recusa "
                                   "nome com número; lê \"Nono RI\" e ler() devolve \"9º RI\""))
+    rsssf.CORRECOES[_arq].append((r"\b(\d)[ \t]*[°º][ \t]*Distrito\b", lambda m: f"{ORDINAIS[int(m[1])]} Distrito",
+                                  "\"3° Distrito\" (o 3º Distrito, de Várzea Grande, 1942): o leitor comum recusa nome com "
+                                  "número, e os 7 jogos dele sumiam; lê \"Terceiro Distrito\" e ler() devolve \"3º Distrito\""))
     rsssf.CORRECOES[_arq].append((r"\b14 Livramento\b", "14 de Julho", "\"14 Livramento\": o 14 de Julho de Livramento"))
     rsssf.CORRECOES[_arq].append((r"(?<=[A-Za-zÀ-ú])\s?\(([A-Z]{3,4}|[a-z]{2,4})[)}]", lambda m: f"/{m[1].upper()}",
                                   "cidade de três letras entre parênteses (\"BRASIL(PEL)\", \"BRASIL(FAR)\", \"GUARANY(GAR)\"): o "
@@ -913,12 +921,11 @@ def ler(temporada: str):
     if ano_de(temporada) <= 1960:
         _fase_regional(jogos)
 
-    for j in jogos:   # "Nono RI" -> "9º RI"; grafias erradas da página
-        j.mandante, j.visitante = (_grafia(re.sub(r"\b(\w+) RI\b", lambda m: f"{ORDINAL_DE[m[1]]}º RI" if m[1] in ORDINAL_DE
-                                                  else m[0], x)) for x in (j.mandante, j.visitante))
+    for j in jogos:   # "Nono RI" -> "9º RI", "Terceiro Distrito" -> "3º Distrito"; grafias erradas da página
+        j.mandante, j.visitante = (_grafia(_ordinal(x)) for x in (j.mandante, j.visitante))
     for tb in tabelas:
         for r in tb.linhas:
-            r["nome"] = _grafia(r["nome"])
+            r["nome"] = _grafia(_ordinal(r["nome"]))
     # "Jogo-desempate" de uma série eliminatória (o 3º jogo) e frase da página tomada por título ("with the top 2 of
     # Losers group...", "mau tempo, sendo finalizada...", "da Fase Constitutiva"): ficam na fase do jogo de cima
     frase = lambda f: bool(re.match(r"[a-zà-ú]", f)) or len(f.split()) > 7 or \

@@ -24,7 +24,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1937 | RSSSF | 7 | 40 (0) | 190 | 0 | 1 / 0 | Mixto | RSSSF (classificação geral publicada) |
 | 1938 | RSSSF | 2 | 2 (0) | 4 | 0 | 1 / 0 | Americano-MT | RSSSF (classificação geral publicada) |
 | 1941 | RSSSF | 4 | 12 (0) | 56 | 0 | 1 / 0 | Americano-MT | RSSSF (classificação geral publicada) |
-| 1942 | RSSSF | 5 | 15 (0) | 68 | 0 | 0 / 1 | Americano-MT | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1942 | RSSSF | 6 | 22 (0) | 109 | 0 | 1 / 0 | Americano-MT | RSSSF (classificação geral publicada) |
 | 1943 | RSSSF | 5 | 30 (0) | 162 | 22 | 1 / 0 | Paulistano-MT | RSSSF (classificação geral publicada) |
 | 1944 | RSSSF | 4 | 6 (0) | 22 | 0 | 1 / 0 | ? | RSSSF (classificação geral publicada) |
 | 1945 | RSSSF | 4 | 9 (0) | 39 | 0 | 1 / 0 | Mixto | RSSSF (classificação geral publicada) |
@@ -165,16 +165,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1942
 
-- tabela publicada x jogos — Fase única / -: Americano-MT tabela [7, 5, 1, 1, 19, 11] jogos [6, 4, 1, 1, 14, 9] — a tabela conta 7 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase única / -: Dom Bosco-MT tabela [7, 4, 0, 3, 20, 13] jogos [5, 2, 0, 3, 8, 11] — a tabela conta 7 jogos e as fontes trazem 5
-- tabela publicada x jogos — Fase única / -: Paulistano-MT tabela [8, 4, 0, 4, 22, 18] jogos [7, 3, 0, 4, 20, 18] — a tabela conta 8 jogos e as fontes trazem 7
-- tabela publicada x jogos — Fase única / -: Mixto tabela [8, 2, 4, 2, 20, 18] jogos [6, 2, 2, 2, 14, 12] — a tabela conta 8 jogos e as fontes trazem 6
-- tabela publicada x jogos — Fase única / -: Estado Novo tabela [7, 2, 1, 4, 13, 23] jogos [6, 2, 1, 3, 12, 18] — a tabela conta 7 jogos e as fontes trazem 6
+- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): 3º Distrito
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Americano
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Dom Bosco
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Estado Novo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Mixto
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Paulistano
+- 3º Distrito — clube que o ogol não tem; entra só pela RSSSF
 - Americano — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Americano-MT)
 - Dom Bosco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Dom Bosco-MT)
 - Estado Novo — clube que o ogol não tem; entra só pela RSSSF

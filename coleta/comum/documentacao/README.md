@@ -22,7 +22,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Pernambucano | 112 (1915–2026) | 9329 | 2269 | 0 | 71 | 231 / 95 | sim (112 edições, 9329 jogos) | 5 | [bra-pe-1](bra-pe-1.md) |
 | Campeonato Alagoano | 105 (1918–2026) | 3928 | 2918 | 0 | 52 | 100 / 61 | sim (105 edições, 3928 jogos) | 5 | [bra-al-1](bra-al-1.md) |
 | Campeonato Paraense | 114 (1908–2026) | 4664 | 3596 | 0 | 67 | 213 / 87 | sim (114 edições, 4664 jogos) | 5 | [bra-pa-1](bra-pa-1.md) |
-| Campeonato Mato-Grossense | 88 (1936–2026) | 4027 | 2283 | 0 | 71 | 151 / 59 | sim (88 edições, 4027 jogos) | 5 | [bra-mt-1](bra-mt-1.md) |
+| Campeonato Mato-Grossense | 88 (1936–2026) | 4034 | 2283 | 0 | 72 | 152 / 58 | sim (88 edições, 4027 jogos) | 5 | [bra-mt-1](bra-mt-1.md) |
 | Campeonato Amazonense | 110 (1914–2026) | 3755 | 2809 | 0 | 47 | 156 / 63 | sim (110 edições, 3755 jogos) | 5 | [bra-am-1](bra-am-1.md) |
 | Campeonato Potiguar | 107 (1919–2026) | 5737 | 2492 | 0 | 51 | 227 / 108 | sim (107 edições, 5739 jogos) | 5 | [bra-rn-1](bra-rn-1.md) |
 | Campeonato Paraibano | 104 (1919–2026) | 7844 | 2630 | 0 | 76 | 222 / 114 | sim (104 edições, 7844 jogos) | 5 | [bra-pb-1](bra-pb-1.md) |
