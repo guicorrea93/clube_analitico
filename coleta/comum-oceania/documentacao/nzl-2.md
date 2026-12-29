@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 20670 (20636 com placar); **gols:** 74060; **gols com autor:** 51 (0%); **cartões:** 0.
 - **Clubes:** 241; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 9 edições; **tabelas publicadas guardadas para conferência:** 2396 linhas.
-- **No banco:** sim; **último commit do pacote:** 16520fc98.
+- **No banco:** sim; **último commit do pacote:** 7d95b2cfd.
 - **Observação da competição:** 2º nível da Nova Zelândia, que nunca teve 2ª divisão nacional: as ligas regionais em paralelo, que aqui são os grupos de uma edição por ano: abaixo da National Soccer League (1970-1992) e da fase regional da Superclub (1993-1995), a Northern, a Central e a Southern League; ao lado da liga nacional de verão (1996-1998, 2004-2020), as ligas regionais de inverno; abaixo da liga nacional de inverno (1999-2003), as ligas das federações; de 2021 em diante, as ligas logo abaixo das ligas regionais que são a 1ª fase da National League (NRFL Championship, Capital e Central Federation League ou Central League 2, Canterbury, Football South e Nelson). O campeão da edição é o vencedor do playoff de acesso entre os campeões regionais (1970-1975 e 2000-2002); nos outros anos não houve decisão nacional e a edição fica sem campeão, com o campeão de cada liga no 1º lugar do grupo. Jogos e tabelas do Ultimate NZ Soccer; os playoffs e as tabelas de Canterbury e Nelson (2023-2025), da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -90,7 +90,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 1619 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 4173 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 4159 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 4584 | 35% | 0% | 36% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 4584 | 52% | 0% | 53% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 3754 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 7 | 2381 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -449,6 +449,7 @@ da RSSSF) ou "honra" (quadro de honra, só para conferir: não entra em nomes_fo
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nzl-2.md`):
 
 - NZL2-009 (media) E identidade (nomes diferentes dos da nzl-copa) — 1970-1974, 1979, 1996, 2004, 2023-2025: Regra comum: clube com outro nome continua o mesmo clube; o painel junta pelo nome, e o mesmo clube aparece com dois nomes (nzl-2 x nzl-copa) | SUGESTÃO: nas 3 certas, o nome da nzl-copa (Naenae, Gisborne City, Blenheim 
+- RC5-423 (baixa) C datas (motivo do achado da coleta; datas que a página tem) — 2000-2005: A página TEM os 3 na seção da liga: nz00 l.781-789 'Round 8 [Apr 25] Hamilton W 3-1 East Coast Bays'; nz00 l.2054-2056 'Round 9 [May 27] Caversham 2-0 Otago Uni'; nz01 l.836-838 'Round 11 [Jun 4] East Coast Bays 1-3 Glen
 
 ## 10. Arquivos e comandos
 

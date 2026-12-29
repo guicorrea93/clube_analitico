@@ -4,7 +4,7 @@ Gerado por `python coleta/sam-1/importar.py`. Pacote em `data/coleta/sam-1/pacot
 
 ## Resumo
 
-- 36 edições (1979 a 2026), 23 com jogos; 1451 jogos, 7306 gols, 23 com autor.
+- 36 edições (1979 a 2026), 23 com jogos; 1449 jogos, 7306 gols, 23 com autor.
 - Escopo aprovado pelo Guilherme em 02/12/2026, depois de pesquisa a fundo (docstrings de `coleta/sam-1/edicoes.py` e `coleta/sam-1/clubes_sam.py`):
   - a Samoa National League (Upolu), de 1979 a 2026; 1986-1996 sem campeão conhecido; fora a liga de Savai'i, as copas, a 2ª divisão, a liga feminina e os torneios entre ilhas;
   - campeões pela lista da RSSSF (bate com a Wikipédia): 1997-1999 pelo playoff entre campeões, 2000 Titavi, 2001 Sogi, 2003 Lepea (ANZ Cup), 2006 e 2007 pela final, 2019 Lupe (temporada interrompida), 2024 Vaipuna (tabela somada); 1981 dividido (Vaivase-tai e SCOPA);
@@ -21,8 +21,6 @@ Gerado por `python coleta/sam-1/importar.py`. Pacote em `data/coleta/sam-1/pacot
 
 - `samoa04 / 176`: abandonado com 4-0 para o Kiwi; o resultado ficou (a tabela o conta).
 - `samoa00 / 38`: abandonado aos 45' com 1-1.
-- `samoa2017 / 131`: abandonado com 1-5, faltando 20 minutos.
-- `samoa2017 / 132`: abandonado com 0-0 no intervalo.
 
 ## Divergências que ficam
 
@@ -58,7 +56,7 @@ Gerado por `python coleta/sam-1/importar.py`. Pacote em `data/coleta/sam-1/pacot
 | 2013/14 | só o campeão (sem jogos nem tabela) | 0 | 0 | 0 | 0 | Kiwi |  | só o campeão na RSSSF |
 | 2014/15 | jogos incompletos: pontos corridos (12 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 46 | 46 | 194 | 0 | Lupe ole Soaga | Vaimoso | o Leauvaa desistiu depois de 4 jogos (o resto foi dado 0-3); a RSSSF só tem parte dos jogos com placar (as rodadas 8 a 11 só com o resultado) |
 | 2016 | jogos incompletos: pontos corridos (12 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 52 | 52 | 347 | 0 | Lupe ole Soaga | Vaimoso | a RSSSF só tem parte dos jogos com placar (15 sem placar) |
-| 2017 | jogos incompletos: pontos corridos (12 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 57 | 57 | 299 | 0 | Lupe ole Soaga | Lepea | a RSSSF só tem parte dos jogos (faltam as rodadas 4 e 8) |
+| 2017 | jogos incompletos: pontos corridos (12 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 55 | 55 | 299 | 0 | Lupe ole Soaga | Lepea | a RSSSF só tem parte dos jogos (faltam as rodadas 4 e 8) |
 | 2018 | pontos corridos (12 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 121 | 121 | 708 | 0 | Kiwi | Lupe ole Soaga | Vaimoso excluído depois de 3 ausências (o resto foi dado 0-3); Kiwi campeão pelo saldo sobre o Lupe ole Soaga |
 | 2019 | pontos corridos (12 clubes); 3 pontos por vitória, 1 por empate e 0 por derrota | 95 | 95 | 458 | 0 | Lupe ole Soaga | Kiwi | interrompida depois de 16 rodadas pelo estado de emergência do sarampo; o líder foi declarado campeão |
 | 2020 | fase regular (12 clubes) + quartas de final + semifinais + 3º lugar + final; 3 pontos por vitória, 1 por empate e 0 por derrota | 74 | 74 | 390 | 0 | Lupe ole Soaga | Vaipuna | turno único e mata-mata dos 8 primeiros; o Lupe ole Soaga ganhou as duas fases |

@@ -440,7 +440,7 @@ def ler_rs(e: E, f: F, trecho: tuple[str, int, int], com_jogos: bool, sem_res: l
             continue
         gm, gv, esp, vence, obs = _placar(x)
         nota = re.sub(r"\s+", " ", x.nota).strip(" ;")
-        intervalo = re.findall(r"data entre [^()]*\(a página dá só o intervalo\)", nota)   # do leitor comum (D-228)
+        intervalo = re.findall(r"data entre [^()]*\(a página dá só o intervalo\)(?:; data incerta \(a página: \"[^\"]*\"\))?", nota)   # do leitor comum (D-228)
         for x_ in intervalo:
             nota = re.sub(r"^[;\s]+|[;\s]+$", "", nota.replace(x_, ""))
         j = J(f.nome, clube(x.mandante, e.ai), clube(x.visitante, e.ai), x.mandante, x.visitante, gm, gv, rodada=x.rodada,

@@ -550,10 +550,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0051,2017,Fase única,,11,2017-11-24,,Vaivase-Tai,Vaiusu,1,0,,,,,,,RSSSF,rsssf:samoa2017:127,,
 2017-0052,2017,Fase única,,11,2017-11-25,,Lepea,Vaipuna,8,2,,,,,,,RSSSF,rsssf:samoa2017:129,,
 2017-0053,2017,Fase única,,11,2017-11-25,,Togafuafua,Vaimoso,3,0,,,,,,,RSSSF,rsssf:samoa2017:130,,
-2017-0054,2017,Fase única,,11,2017-11-25,,Moaula United,Vaitele-Uta,,,,,abd,,,,RSSSF,rsssf:samoa2017:131,,"abandonado com 1-5; não vale na tabela; corrigido: abandonado com 1-5, faltando 20 minutos"
-2017-0055,2017,Fase única,,11,2017-11-25,,Lupe ole Soaga,Kiwi,,,,,abd,,,,RSSSF,rsssf:samoa2017:132,,abandonado com 0-0; não vale na tabela; corrigido: abandonado com 0-0 no intervalo
-2017-0056,2017,Fase única,,11,2017-11-27,,Moaula United,Vaitele-Uta,1,5,,,,,,,RSSSF,rsssf:samoa2017:134,,remaining 20'; jogo repetido (o primeiro foi suspenso)
-2017-0057,2017,Fase única,,11,2017-11-27,,Lupe ole Soaga,Kiwi,2,0,,,,,,,RSSSF,rsssf:samoa2017:135,,Shield Match; second half; Lupe ole Soaga retain Shield; jogo repetido (o primeiro foi suspenso)
+2017-0054,2017,Fase única,,11,2017-11-25,,Moaula United,Vaitele-Uta,1,5,,,,,,,RSSSF,rsssf:samoa2017:134,,"suspenso em 25/11/2017 (faltando 20 minutos, com 1-5) e completado em 27/11/2017; abandoned at 1-5 with 20 minutes left"
+2017-0055,2017,Fase única,,11,2017-11-25,,Lupe ole Soaga,Kiwi,2,0,,,,,,,RSSSF,rsssf:samoa2017:135,,"suspenso em 25/11/2017 (no intervalo, com 0-0) e completado em 27/11/2017; Shield Match; abandoned at 0-0 at half-time; Lupe ole Soaga retain Shield"
 2018-0001,2018,Fase única,,1,2018-08-04,,Kiwi,Adidas,5,0,,,,,,,RSSSF,rsssf:samoa2018:49|ogol:6434565,,
 2018-0002,2018,Fase única,,1,2018-08-04,,Lupe ole Soaga,Vaipuna,2,0,,,,,,,RSSSF,rsssf:samoa2018:50|ogol:6434566,,
 2018-0003,2018,Fase única,,1,2018-08-04,,Moaula United,Vaitele-Uta,2,2,,,,,,,RSSSF,rsssf:samoa2018:51|ogol:6434567,,

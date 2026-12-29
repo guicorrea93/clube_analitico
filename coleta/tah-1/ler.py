@@ -129,6 +129,9 @@ def ler(e: Edicao) -> tuple[list[J], list[T]]:
             j.data = f"{e.ano_inicio if int(j.data[5:7]) >= corte else e.ano_fim}{j.data[4:]}"
         elif j.data:
             j.data = f"{e.ano_inicio}{j.data[4:]}"
+        # o mesmo ano nas datas da nota do jogo completado ("suspenso em 16/11/2007 ... e completado em 28/11/2007"; D-259)
+        j.nota = re.sub(r"(?<=suspenso em |mpletado em )(\d{2})/(\d{2})/\d{4}", lambda m: f"{m[1]}/{m[2]}/" + str(
+            e.ano_inicio if e.ano_fim == e.ano_inicio or int(m[2]) >= corte else e.ano_fim), j.nota or "")
         saida.append(j)
     return saida, tabelas
 

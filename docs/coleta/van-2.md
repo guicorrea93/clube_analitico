@@ -23,7 +23,6 @@ Gerado por `python coleta/van-2/importar.py`. Pacote em `data/coleta/van-2/pacot
 - `vanuatu09`, linha 246: "[date?]" -> "[date unknown]": data desconhecida: sem isso o "[date?]" ia para os autores do jogo de cima e o jogo de baixo herdava a data anterior.
 - `vanuatu09`, linha 272: "[date?]" -> "[date unknown]": data desconhecida: sem isso o "[date?]" ia para os autores do jogo de cima e o jogo de baixo herdava a data anterior.
 - `vanuatu09`, linha 287: "Moved Match [Mar 2]" -> "Round 99 [Mar 2]": jogo remarcado, de rodada desconhecida (o leitor o punha na 13ª).
-- `vanuatu2018`, linha 149: "[Mar 2,3?]" -> "[Mar 2 or 3]": dois dias possíveis: os jogos ficam sem data, com "data: 2 ou 3/03" na observação (antes ficavam com 02/03).
 - `ogol`, linha 1977244: o ogol dá 4-0; a tabela da RSSSF conta 3-0 (o Spirit 08 com 18 gols pró e o Teouma com 36 contra).
 - `vanuatu2019`, linha 171: placar e data do ogol (jogo 6893651, rodada 14); a RSSSF dá só quem venceu, em "[Feb 9?]", e a tabela dela conta o jogo sem os gols.
 - `vanuatu2019`, linha 167: data do ogol (jogo 6893650, rodada 13); a RSSSF põe o jogo em 30/03, o dia da rodada 14, em que o Tupuji Imere jogou com o ABM Galaxy.

@@ -132,6 +132,9 @@ def _chave(n: str) -> str:
 
 
 TAITI = ("tah-1", "tah-2", "tah-copa")
+# abreviações da RSSSF que a comparação sem acento, hífen e espaço não pega (revisão de 29/12/2026, RC5-425): o mesmo
+# jogador pelo clube e pelos anos
+GRAFIAS = {"M.Nui Teata": "Maire Nui Teata"}
 
 
 def unificar(linhas: list[list], i_jog: int, i_fonte: int, slug: str = "") -> int:
@@ -157,6 +160,8 @@ def unificar(linhas: list[list], i_jog: int, i_fonte: int, slug: str = "") -> in
     ref = {k: max(c, key=lambda n: (c[n], sum(not x.isascii() or x == "-" for x in n), n)) for k, c in conta.items()}
     n = 0
     for r in linhas:
+        if slug in TAITI and r[i_jog] in GRAFIAS:
+            r[i_jog], n = GRAFIAS[r[i_jog]], n + 1
         if r[i_jog] and (o := ref.get(_chave(r[i_jog]).replace(" ", ""))) and o != r[i_jog]:
             r[i_jog], n = o, n + 1
     return n
@@ -228,7 +233,8 @@ def seguir_ftf(j, info: dict, obs: list) -> None:
     else:
         k = next((i for i, o in enumerate(obs) if o.startswith("data entre")), None)
         if k is not None:
-            obs[k] = "data da FTF (a RSSSF dá só o intervalo: " + obs[k].split(" (")[0] + ")"
+            # o texto da D-245 (revisão de 29/12/2026)
+            obs[k] = obs[k].replace("(a página dá só o intervalo)", "(a página dá só o intervalo; dia da FTF)")
         else:
             obs.append("data da FTF (a RSSSF não dá o dia)")
     j.data = d

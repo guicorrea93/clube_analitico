@@ -88,9 +88,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0007,2009,Fase única,,3,2009-10-31,,Tupapa Maraerenga,Titikaveka,10,2,,,,,,,RSSSF,rsssf:cook09:49|ogol:7350213,,
 2009-0008,2009,Fase única,,3,2009-10-31,,Takuvaine,Puaikura,1,1,,,,,,,RSSSF,rsssf:cook09:50|ogol:7350214,,
 2009-0009,2009,Fase única,,3,2009-10-31,,Avatiu,Nikao Sokattak,0,1,,,,,,,RSSSF,rsssf:cook09:51|ogol:7350215,,
-2009-0010,2009,Fase única,,4,2009-11-06,,Nikao Sokattak,Titikaveka,7,0,,,,,,,RSSSF,rsssf:cook09:55|ogol:7350216,,"data do ogol (a RSSSF dá só o intervalo, entre 4 e 7/11)"
-2009-0011,2009,Fase única,,4,2009-11-06,,Matavera,Takuvaine,2,1,,,,,,,RSSSF,rsssf:cook09:56|ogol:7350217,,"data do ogol (a RSSSF dá só o intervalo, entre 4 e 7/11)"
-2009-0012,2009,Fase única,,4,2009-11-06,,Tupapa Maraerenga,Avatiu,1,0,,,,,,,RSSSF,rsssf:cook09:57|ogol:7350218,,"data do ogol (a RSSSF dá só o intervalo, entre 4 e 7/11)"
+2009-0010,2009,Fase única,,4,2009-11-06,,Nikao Sokattak,Titikaveka,7,0,,,,,,,RSSSF,rsssf:cook09:55|ogol:7350216,,data entre 4 e 7/11 (a página dá só o intervalo; dia do ogol)
+2009-0011,2009,Fase única,,4,2009-11-06,,Matavera,Takuvaine,2,1,,,,,,,RSSSF,rsssf:cook09:56|ogol:7350217,,data entre 4 e 7/11 (a página dá só o intervalo; dia do ogol)
+2009-0012,2009,Fase única,,4,2009-11-06,,Tupapa Maraerenga,Avatiu,1,0,,,,,,,RSSSF,rsssf:cook09:57|ogol:7350218,,data entre 4 e 7/11 (a página dá só o intervalo; dia do ogol)
 2009-0013,2009,Fase única,,5,2009-11-14,,Titikaveka,Matavera,0,0,,,,,,,RSSSF,rsssf:cook09:61|ogol:7350219,,
 2009-0014,2009,Fase única,,5,2009-11-14,,Nikao Sokattak,Puaikura,6,1,,,,,,,RSSSF,rsssf:cook09:62|ogol:7350220,,
 2009-0015,2009,Fase única,,5,2009-11-14,,Tupapa Maraerenga,Takuvaine,3,1,,,,,,,RSSSF,rsssf:cook09:63|ogol:7350221,,
@@ -475,9 +475,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0037,2018,Fase única,,13,2018-11-09,,Avatiu,Tupapa Maraerenga,1,2,,,,,,,RSSSF,rsssf:cook2018:173|ogol:6394152,,
 2018-0038,2018,Fase única,,13,2018-11-10,,Titikaveka,Puaikura,2,3,,,,,,,RSSSF,rsssf:cook2018:175|ogol:6394153,,also reported 3-2
 2018-0039,2018,Fase única,,13,2018-11-10,,Matavera,Nikao Sokattak,0,1,,,,,,,RSSSF,rsssf:cook2018:176|ogol:6394154,,
-2018-0040,2018,Fase única,,14,2018-11-16,,Puaikura,Matavera,2,3,,,,,,,RSSSF,rsssf:cook2018:179|ogol:6394155,,"data do ogol (a RSSSF dá só o intervalo, entre 16 e 17/11)"
-2018-0041,2018,Fase única,,14,2018-11-16,,Tupapa Maraerenga,Titikaveka,6,0,,,,,,,RSSSF,rsssf:cook2018:180|ogol:6394156,,"data do ogol (a RSSSF dá só o intervalo, entre 16 e 17/11)"
-2018-0042,2018,Fase única,,14,2018-11-16,,Avatiu,Nikao Sokattak,0,7,,,,,,,RSSSF,rsssf:cook2018:181|ogol:6394157,,"data do ogol (a RSSSF dá só o intervalo, entre 16 e 17/11)"
+2018-0040,2018,Fase única,,14,2018-11-16,,Puaikura,Matavera,2,3,,,,,,,RSSSF,rsssf:cook2018:179|ogol:6394155,,data entre 16 e 17/11 (a página dá só o intervalo; dia do ogol)
+2018-0041,2018,Fase única,,14,2018-11-16,,Tupapa Maraerenga,Titikaveka,6,0,,,,,,,RSSSF,rsssf:cook2018:180|ogol:6394156,,data entre 16 e 17/11 (a página dá só o intervalo; dia do ogol)
+2018-0042,2018,Fase única,,14,2018-11-16,,Avatiu,Nikao Sokattak,0,7,,,,,,,RSSSF,rsssf:cook2018:181|ogol:6394157,,data entre 16 e 17/11 (a página dá só o intervalo; dia do ogol)
 2018-0043,2018,Fase única,,15,2018-11-23,,Titikaveka,Matavera,0,3,,,,,,,RSSSF,rsssf:cook2018:185|ogol:6394158,,
 2018-0044,2018,Fase única,,15,2018-11-24,,Avatiu,Puaikura,2,1,,,,,,,RSSSF,rsssf:cook2018:187|ogol:6394159,,
 2018-0045,2018,Fase única,,15,2018-11-24,,Nikao Sokattak,Tupapa Maraerenga,3,1,,,,,,,RSSSF,rsssf:cook2018:188|ogol:6394160,,

@@ -186,7 +186,7 @@ def _linha_de_data(l: str) -> bool:
 _MES_DIA = r"(?:[A-Za-z]{3,9}\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]{3,9}\.?)"
 
 
-def intervalo(s: str) -> tuple[tuple[int, int, None], str] | None:
+def _intervalo(s: str) -> tuple[tuple[int, int, None], str] | None:
     """"Nov 1-2", "May 13-17", "Sep 8-10?", "May 7/8", "Apr 25,26" -> ((mês, 1º dia, None), "data entre 13 e 17/05 (a
     página dá só o intervalo)"). O jogo fica sem data (D-228 do Guilherme, 25/12/2026: a regra de todas as coletas); o 1º dia
     só serve para acompanhar o ano da página (revisão de 24/12/2026, RC5-167; de 25/12, RC5-210).
@@ -216,6 +216,15 @@ def intervalo(s: str) -> tuple[tuple[int, int, None], str] | None:
     return None
 
 
+def intervalo(s: str) -> tuple[tuple[int, int, None], str] | None:
+    """_intervalo(); com o "?" da página ("Mar 2,3?", "between Jan 24 and Feb 21?"), também a nota da D-246: "data entre 2 e
+    3/03 (a página dá só o intervalo); data incerta (a página: "Mar 2,3?")" (revisão de 29/12/2026, RC5-425)."""
+    iv = _intervalo(s)
+    if iv and s.strip().endswith("?"):
+        return iv[0], iv[1] + f'; data incerta (a página: "{s.strip()}")'
+    return iv
+
+
 _INTERV_INICIO = re.compile(r"^(?:played\s+)?(?:between\s+)?[A-Za-z]{3,9}\.?\s+\d{1,2}"
                             r"(?:\s*(?:[-–/&,]|\band\b|\bor\b|\bto\b)\s*(?:[A-Za-z]{3,9}\.?\s+)?\d{1,2}\b)+\s*\??", re.I)
 
@@ -231,8 +240,8 @@ def intervalo_colchete(s: str) -> tuple[tuple[int, int, None], str] | None:
 
 def data_ogol(j, d_ogol: str | None) -> None:
     """A data do ogol no jogo da RSSSF sem data (mesmo mando e placar; quem chama já casou). Se a RSSSF dá só o intervalo
-    (a nota "data entre ... (a página dá só o intervalo)", D-228), vale a do ogol só dentro do intervalo, com a nota "data do
-    ogol (a RSSSF dá só o intervalo, entre ...)"; fora dele, o jogo fica sem data e a do ogol vai para a nota (revisão de
+    (a nota "data entre ... (a página dá só o intervalo)", D-228), vale a do ogol só dentro do intervalo, com a nota da
+    D-245, "data entre ... (a página dá só o intervalo; dia do ogol)"; fora dele, o jogo fica sem data e a do ogol vai para a nota (revisão de
     26/12/2026, RC5-210: sol-1 2019/20 "[Nov 2,3]" e o ogol 16/10)."""
     if j.data or not d_ogol or d_ogol[:4] == "0000":
         return
@@ -248,7 +257,8 @@ def data_ogol(j, d_ogol: str | None) -> None:
     fim = f"{a + (1 if m1 > m2 and int(d_ogol[5:7]) == m1 else 0)}-{m2:02d}-{d2:02d}"
     if ini <= d_ogol <= fim:
         j.data = d_ogol
-        j.nota = nota.replace(mi.group(0), "data do ogol (a RSSSF dá só o intervalo, entre " + mi.group(0)[11:].split(" (")[0] + ")")
+        # o texto da D-245: "data entre ... (a página dá só o intervalo; dia do ogol)" (revisão de 29/12/2026)
+        j.nota = nota.replace(mi.group(0), mi.group(0).replace("(a página dá só o intervalo)", "(a página dá só o intervalo; dia do ogol)"))
     else:
         j.nota = nota.replace(mi.group(0), mi.group(0) + f"; o ogol dá {d_ogol[8:10]}/{d_ogol[5:7]}/{d_ogol[:4]}, fora do intervalo")
 
@@ -696,6 +706,22 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     return [j for j in jogos if j.especial != "duplicado"], tabelas
 
 
+def _nota_completado(j: Jogo, k: Jogo) -> str:
+    """ "suspenso em 16/11/2007 (aos 71', com 4-1) e completado em 28/11/2007" (D-259), pela nota da página da 1ª parte
+    ("abandoned at 4-1 in 71'", "at 1-5 with 20 minutes left", "at 0-0 at half-time")."""
+    d = lambda x: f"{x[8:10]}/{x[5:7]}/{x[:4]}" if x else "data desconhecida"
+    q = []
+    if (m := re.search(r"\b(?:in|on|at) (\d{1,3})'", j.nota)):
+        q.append(f"aos {m.group(1)}'")
+    elif re.search(r"half.?time", j.nota, re.I):
+        q.append("no intervalo")
+    elif (m := re.search(r"(\d{1,2}) minutes left", j.nota, re.I)):
+        q.append(f"faltando {m.group(1)} minutos")
+    if (m := re.search(r"abandoned at (\d{1,2})\s*-\s*(\d{1,2})", j.nota, re.I)):
+        q.append(f"com {m.group(1)}-{m.group(2)}")
+    return f"suspenso em {d(j.data)}{' (' + ', '.join(q) + ')' if q else ''} e completado em {d(k.data)}"
+
+
 def _continuados(jogos: list[Jogo]) -> None:
     """Jogo suspenso e continuado depois aparece duas vezes na página: fica a linha da continuação (placar final),
     com a nota da suspensão; a primeira vira "duplicado" e sai."""
@@ -705,7 +731,16 @@ def _continuados(jogos: list[Jogo]) -> None:
         continuado = re.search(r"continu|resum|complet|finished on|played on", j.nota, re.I)
         for k in jogos[i + 1:i + 400]:
             if k.mandante == j.mandante and k.visitante == j.visitante and k.especial != "duplicado":
-                if continuado:   # a segunda linha traz o placar final do mesmo jogo
+                if re.search(r"\bremaining \d+'|\bsecond half\b", k.nota, re.I) and j.especial in ("", "abd") and j.data:
+                    # completado do minuto em que parou ("[Nov 28] Manu Ura 7-1 TAC [remaining 19']"; "second half"): um
+                    # jogo só, com o placar final, a data do início e a nota (D-259; D-261 do Guilherme, 29/12/2026)
+                    resto = re.sub(r"(?i)\b(remaining \d+'|second half)|data desconhecida \(RSSSF: [^)]*\)", "", k.nota)
+                    partes = [_nota_completado(j, k)] + [x.strip() for x in (j.nota + ";" + resto).split(";")]
+                    k.nota = "; ".join(dict.fromkeys(x for x in partes if x))   # sem repetir ("Shield Match" nas duas)
+                    k.data = j.data
+                    k.gols_texto = k.gols_texto or j.gols_texto
+                    j.especial = "duplicado"
+                elif continuado:   # a segunda linha traz o placar final do mesmo jogo
                     k.nota = (j.nota + "; " + k.nota).strip("; ")
                     k.gols_texto = k.gols_texto or j.gols_texto
                     j.especial = "duplicado"

@@ -37,6 +37,36 @@ def _sim(a: str, b: str) -> float:
     return SequenceMatcher(None, a, b).ratio()
 
 
+# abreviações da RSSSF nas ligas regionais (revisão de 29/12/2026, RC5-423): "Fencibles Utd", "Glenfield Rov", "Otago Uni",
+# "Wanganui Ath", "Nelson Sub B", "Dunedin Tech", "Chch City", "Oly Wellington", "Mt Wellington"
+_EXPANDE = {"utd": "united", "u": "united", "rov": "rovers", "uni": "university", "univ": "university", "ath": "athletic",
+            "sub": "suburbs", "tech": "technical", "t": "technical", "chch": "christchurch", "mt": "mount", "oly": "olympic"}
+
+
+def _abrev(nome: str, clube: str) -> bool:
+    """O nome da RSSSF é uma abreviação do nome do clube, palavra a palavra: a palavra igual, o começo dela ("Hamilton W" =
+    Hamilton Wanderers, "E Suburbs" = Eastern Suburbs), a forma longa de _EXPANDE ou a sigla de várias palavras em
+    maiúsculas ("ECB" = East Coast Bays, "PN Marist" = Palmerston North Marist, "Havelock NW" = Havelock North Wanderers).
+    As palavras do clube que sobram no fim não contam ("Napier" = Napier City Rovers): por isso quem chama só aceita o
+    casamento quando um único clube do ano serve."""
+    r = [(w, w.isupper() and len(w) > 1) for w in re.sub(r"[^A-Za-z0-9 ]+", " ", nome).split()]
+    c = rsssf_oce.chave(clube).split()
+    if not r or not c:
+        return False
+
+    def anda(i: int, k: int) -> bool:
+        if i == len(r):
+            return k > 0
+        w, sigla = r[i]
+        lw = w.lower()
+        if sigla and k + len(w) <= len(c) and all(c[k + x].startswith(lw[x]) for x in range(len(w))) and anda(i + 1, k + len(w)):
+            return True
+        if k < len(c) and (c[k] == lw or c[k].startswith(lw) or _EXPANDE.get(lw) == c[k]) and anda(i + 1, k + 1):
+            return True
+        return False
+    return anda(0, 0)
+
+
 def completar(ano: int, jogos: list[dict], nomes: dict) -> int:
     pag = RSSSF / f"nz{ano % 100:02d}.html"
     if ano not in ANOS or not pag.exists():
@@ -65,6 +95,11 @@ def completar(ano: int, jogos: list[dict], nomes: dict) -> int:
             s = max([_sim(base, cb)] + [_sim(base, x) for x in outros])
             if s > nota:
                 melhor, nota = c, s
+        if nota < 0.9:
+            # a abreviação da RSSSF, só quando um único clube do ano serve (RC5-423)
+            serve = {c for c in grupo_de if c.endswith(" B") == reserva and any(
+                _abrev(base, x) for x in [re.sub(r" [BC]$", "", c)] + [k.split(":", 1)[1] for k in nomes.get(c, {})])}
+            melhor, nota = (serve.pop(), 0.9) if len(serve) == 1 else (None, 0.0)
         cache[nome] = melhor if nota >= 0.9 else None
         return cache[nome]
 
@@ -77,7 +112,7 @@ def completar(ano: int, jogos: list[dict], nomes: dict) -> int:
     n = 0
     for j in js:
         # o jogo debaixo de um intervalo ("Round 3 [Mar 25-26]") fica sem data, com a rodada e a nota (D-228, 25/12/2026)
-        intervalo = re.search(r"data entre [^()]*\(a página dá só o intervalo\)", j.nota or "")
+        intervalo = re.search(r"data entre [^()]*\(a página dá só o intervalo\)(?:; data incerta \(a página: \"[^\"]*\"\))?", j.nota or "")
         if j.gm is None or not (j.data or intervalo):
             continue
         h, a = mapa(j.mandante), mapa(j.visitante)

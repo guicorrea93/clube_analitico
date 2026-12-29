@@ -459,7 +459,7 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    data, com a nota; RC5-224, 162 jogos; com o dia da RSSSF vale ele); com os dois intervalos, só o da Wikipédia.
    RC5-209 (2009 5ª fase), RC5-210 (nzl-copa 2007; 62 jogos das ligas), RC5-225 (nzl-2 2001-0219 com a rodada 14 e a
    nota). Carga OK nas 14.
-57. **Parecer de 29/12 (RC5-252, RC5-383 a 387; ordem do Guilherme, 29/12).** No GitHub (HASH57).
+57. **Parecer de 29/12 (RC5-252, RC5-383 a 387; ordem do Guilherme, 29/12).** No GitHub (7d95b2cf).
    nzl-1 1996/97: Tim Stevens 14 entra (RSSSF nz97 + Wikipédia "1996–97 National Summer Soccer League", agora em
    `data/coleta/nzl-1/wikipedia/1996-97.wiki`, + a soma dos autores; D-75); a Wikipédia confirma o campeão. FTF:
    `nome()` dá "" à ficha desativada "Ne Pas Utilisé" (tah-2, 4 gols sem autor); `unificar(..., slug)` com a mesma
@@ -472,6 +472,18 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    lê a página sem a Chatham Cup: 5 jogos das ligas regionais de 2000-2002 tinham a data/rodada de um jogo da copa.
    Regras novas D-258 (dia da semana) e D-259 (suspenso e completado): D-258 sem caso na Oceania; D-259 com 6
    candidatos (seção do pedidos-oceania), esperando ordem (muda o número de jogos). Carga OK nas 11.
+58. **Parecer de 29/12, 2º (D-261, RC5-423 a 425; ordem do Guilherme, 29/12).** No GitHub (HASH58).
+   D-259 no leitor comum (`_continuados` + `_nota_completado`): a 2ª linha com "remaining N'" ou "second half" é a
+   continuação do mesmo jogo: um registro, com o placar final, a data do início e "suspenso em dd/mm/aaaa (aos N', com
+   X-Y) e completado em dd/mm/aaaa" (tah-1 2007-08-0030, 2009-10-0068, 2014-15-0060; sam-1 2017 de 57 para 55 jogos, sem
+   as 2 correções de samoa2017 131/132); a tah-1 acerta o ano das datas dessa nota; fij-copa 2020-0013 pelo CORRIGE
+   ("data"). nzl-2 (`datas_rsssf._abrev`): as abreviações da RSSSF ("Hamilton W", "Utd", "Rov", "Otago Uni", siglas
+   "ECB", "PN Marist"), só com um único clube do ano: 2000-2005 com data de 1.586 para 2.369 dos 3.000 jogos regionais.
+   nzl-1 2005-06-0089: 15/04 pela Wikipédia (D-245). Textos da D-245 ("(a página dá só o intervalo; dia do ogol/da
+   FTF/da Wikipédia)") e da D-246 no intervalo com "?" ("; data incerta (a página: "Mar 2,3?")", no `intervalo()`);
+   as 8 expressões que procuram a nota do intervalo aceitam essa parte; os 8 ler.py das ligas não apagam mais o "?";
+   saiu a troca de texto da van-2 ("[Mar 2,3?]" -> "[Mar 2 or 3]"). `ftf_jogos.GRAFIAS`: "M.Nui Teata" = Maire Nui
+   Teata. Carga OK nas 11.
 
 ### Decisões do Guilherme (23/11)
 

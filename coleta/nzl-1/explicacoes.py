@@ -38,6 +38,10 @@ CORRIGE: dict[tuple, tuple[dict, str] | None] = {
                     "a página não dá a data; a Wikipédia en (\"1996–97 National Summer Soccer League\", que só cita a RSSSF) "
                     "põe 22/03/1997, o dia da outra semifinal"),
     ("nz97", 399): ({"data": "1997-03-28"}, "data no título (\"28 March 1997 - Preliminary Final\")"),
+    # D-245 (revisão de 29/12/2026, RC5-424): a página dá "[Apr 15 or 16]" e a Wikipédia en, o dia dentro do intervalo
+    ("nz06", 312): ({"data": "2006-04-15", "nota": "winner goes to the Final; data entre 15 e 16/04 (a página dá só o "
+                     "intervalo; dia da Wikipédia)"},
+                    "a Wikipédia en (\"2005–06 New Zealand Football Championship\", Round 3) dá \"April-15th\""),
     ("nz03", 342): ({"data": "2003-06-08"}, "data na linha \"[Jun 8]\", acima do título do jogo; o ultimatenzsoccer também "
                     "dá 8/6"),
     ("nz00", 137): ({"visitante": "Miramar"}, "a página põe \"Metro 0-4 Manawatu\", mas os quatro autores (Patrick, George, "

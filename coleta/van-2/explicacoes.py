@@ -17,8 +17,8 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
                                                       "e o jogo de baixo herdava a data anterior"),
     ("vanuatu09", 287): ("Moved Match [Mar 2]", "Round 99 [Mar 2]", "jogo remarcado, de rodada desconhecida (o leitor o punha "
                                                                     "na 13ª)"),
-    ("vanuatu2018", 149): ("[Mar 2,3?]", "[Mar 2 or 3]", "dois dias possíveis: os jogos ficam sem data, com \"data: 2 ou 3/03\" "
-                                                         "na observação (antes ficavam com 02/03)"),
+    # ("vanuatu2018", 149), "[Mar 2,3?]" -> "[Mar 2 or 3]": saiu na revisão de 29/12/2026 (RC5-425); o leitor comum lê o
+    # intervalo com o "?" (sem data, "data entre 2 e 3/03" e "data incerta", D-228 e D-246)
 }
 
 NOTAS: dict[tuple[str, int], str] = {

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 7849 (7847 com placar); **gols:** 27683; **gols com autor:** 2894 (10%); **cartões:** 0.
 - **Clubes:** 102; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 56 edições; **tabelas publicadas guardadas para conferência:** 835 linhas.
-- **No banco:** sim; **último commit do pacote:** 16520fc98.
+- **No banco:** sim; **último commit do pacote:** 7d95b2cfd.
 - **Observação da competição:** 1ª divisão da Nova Zelândia de 1970 a 2026, uma edição por título, como na lista de campeões nacionais da RSSSF: National Soccer League (1970-1992, pontos corridos), Superclub (1993-1995: ligas regionais, fase nacional e mata-mata), Summer Soccer League (1996-1997/98), North e South Island League com final (1999), National League (2000-2003), NZFC/Premiership (2004/05 a 2020/21, liga e mata-mata) e National League (2022-2026: ligas regionais, fase nacional e final). Desde 1993 o campeão é o da final; 2004 e 2021 não tiveram campeão. Sem jogos só a fase nacional de 1994.
 
 ## 2. Edições, fontes e regras
@@ -314,7 +314,7 @@ Registradas em `coleta/nzl-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **nz89 · 35:** «4-0*2-1» → «3-0 2-1»: Christchurch United x Manurewa: a matriz traz 4-0 com a nota "other sources give Christchurch vs Manurewa as 3-0"; a tabela da página (e a da Wikipédia) conta 3-0 (o asterisco colado também impedia a leitura da matriz)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 29)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 30)
 
 - **nz01 · 322:** None
 - **nz93 · 224:** ({'data': '1993-10-17'}, 'data da final na linha de cima ("Oct 17, McKinlay Park, Auckland")')
@@ -329,6 +329,7 @@ Registradas em `coleta/nzl-1/explicacoes.py`; cada uma também aparece no relat�
 - **nz97 · 387:** ({'data': '1997-03-22'}, 'data no título ("22 March 1997 - Major Semi Final")')
 - **nz97 · 394:** ({'data': '1997-03-22', 'nota': 'data aproximada (Wikipédia en)'}, 'a página não dá a data; a Wikipédia en ("1996–97 National Summer Soccer League", que só cita a RSSSF) põe 22/03/1997, o dia da outra semifinal')
 - **nz97 · 399:** ({'data': '1997-03-28'}, 'data no título ("28 March 1997 - Preliminary Final")')
+- **nz06 · 312:** ({'data': '2006-04-15', 'nota': 'winner goes to the Final; data entre 15 e 16/04 (a página dá só o intervalo; dia da Wikipédia)'}, 'a Wikipédia en ("2005–06 New Zealand Football Championship", Round 3) dá "April-15th"')
 - **nz03 · 342:** ({'data': '2003-06-08'}, 'data na linha "[Jun 8]", acima do título do jogo; o ultimatenzsoccer também dá 8/6')
 - **nz00 · 137:** ({'visitante': 'Miramar'}, 'a página põe "Metro 0-4 Manawatu", mas os quatro autores (Patrick, George, Longley, Bernard) são do Miramar Rangers, e assim Manawatu e Miramar ficam com os 18 jogos da tabela')
 - **nz97 · 224:** ({'gv': 0}, 'Napier City Rovers 3-2 Waitakere City na página, sem autor dos gols do Waitakere; a tabela da mesma página conta 3-0 (gols do Waitakere e sofridos do Napier 2 a menos)')
@@ -421,7 +422,7 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nzl-1.md`):
 
 - NZL1-004 (baixa) C finais (data e prorrogação) — 1993, 1994, 1996, 1996/97, 1997/98, 2001, 2003; 1993, 2012/13, 2015/16, 2024: RSSSF nz93/nz94/nz97/nz01/nz03 só dão o estádio; Wikipédia fr (palmarès) marca "a.p." em 1993, 2012/13 e 2015/16; RSSSF nz2024 e Wikipédia en 2024 "[aet]" | SUGESTÃO: observação "após prorrogação" nessas 4 finais; datas 
-- RC5-252 (baixa) H artilheiros (motivo do não feito) — 1996/97; 2026: RSSSF nz97 'Top Scorers (Regular Season)' TEM 'S Mack Central United 12' (linha 412 em diante). O que não fecha em 1996/97 é: T Laus 11 x 9 na soma, G Gray 8 x 7, G Whittington 7 x 6, S Nickson 7 x 'S Nixon' 6 (grafia di
+- RC5-424 (baixa) C datas (dia de fonte independente dentro do intervalo, D-245) — 2005/06: RSSSF nz06 l.312 '[Apr 15 or 16]'; a Wikipédia en '2005–06 New Zealand Football Championship' (cópia da coleta data/coleta/nzl-1/wikipedia/2005-06.wiki l.228) dá "'''Game 5''': April-15th: Canterbury United '''2-1''' Tea
 
 ## 10. Arquivos e comandos
 

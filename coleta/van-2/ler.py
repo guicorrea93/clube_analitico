@@ -86,7 +86,7 @@ def linhas(pagina: str) -> tuple[str, ...]:
     # o intervalo fica inteiro ("[Nov 18,19]", "[Sep 30, Oct 1]"; antes virava "[Nov 18]", com o 1º dia: revisão de
     # 26/12/2026, RC5-210), para o leitor comum deixar o jogo sem data, com a nota (D-228)
     _m = "(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*"
-    ls = [re.sub(r"\[(" + _m + r" \d{1,2}(?:\s*[,/&-]\s*(?:" + _m + r" )?\d{1,2}\b)*)(?:,[^\]]*)?\]", r"[\1]", l) for l in ls]
+    ls = [re.sub(r"\[(" + _m + r" \d{1,2}(?:\s*[,/&-]\s*(?:" + _m + r" )?\d{1,2}\b)*\??)(?:,[^\]]*)?\]", r"[\1]", l) for l in ls]
     # "A bt B" / "A lt B" / "A drw B": como na tuv-1 (o leitor comum não lê)
     ls = [re.sub(r"^(\S.*?)\s+(bt|lt)\s+(\S.*?)\s*$", lambda m: f"{m[1]}  {'w-l' if m[2] == 'bt' else 'l-w'}  {m[3]}  [{m[2]}]", l)
           for l in ls]

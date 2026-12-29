@@ -393,7 +393,7 @@ def ler_rsssf(e: Ed) -> tuple[list[J], list[T], list[str]]:
             nota = j.nota or ""
             # as notas de data do leitor comum ficam também nos jogos abandonados e decididos fora de campo (RC5-167)
             datas_obs = re.findall(r"data aproximada \(RSSSF(?:: [^)]*)?\)|data desconhecida \(RSSSF: [^)]*\)|"
-                                   r"data entre [^()]*\(a página dá só o intervalo\)", nota)   # o intervalo: D-228
+                                   r"data entre [^()]*\(a página dá só o intervalo\)(?:; data incerta \(a página: \"[^\"]*\"\))?", nota)   # o intervalo: D-228
             for gerada in datas_obs:
                 nota = nota.replace(gerada, "").strip(" ;,")
             if "drw" in nota:

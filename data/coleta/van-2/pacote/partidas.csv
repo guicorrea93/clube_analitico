@@ -464,9 +464,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0018,2017/18,Fase única,,5,2017-10-07,,Tafea,Tupuji Imere,0,0,,,,,Port Vila,,RSSSF,rsssf:vanuatu2018:144,,
 2017-18-0019,2017/18,Fase única,,5,2017-10-07,,Siaraga Port Vila,Shepherds United,1,2,,,,,Port Vila,,RSSSF,rsssf:vanuatu2018:145,,
 2017-18-0020,2017/18,Fase única,,5,2017-10-07,,Amicale,Ifira Black Bird,0,0,,,,,Port Vila,,RSSSF,rsssf:vanuatu2018:146,,
-2017-18-0021,2017/18,Fase única,,6,,,Siaraga Port Vila,Tupuji Imere,1,2,,,,,Port Vila,,RSSSF,rsssf:vanuatu2018:150,,data entre 2 e 3/03 (a página dá só o intervalo)
-2017-18-0022,2017/18,Fase única,,6,,,Ifira Black Bird,Tafea,2,1,,,,,Port Vila,,RSSSF,rsssf:vanuatu2018:151,,data entre 2 e 3/03 (a página dá só o intervalo)
-2017-18-0023,2017/18,Fase única,,6,,,Mauwia,Amicale,0,2,,,,,Port Vila,,RSSSF,rsssf:vanuatu2018:152,,data entre 2 e 3/03 (a página dá só o intervalo)
+2017-18-0021,2017/18,Fase única,,6,,,Siaraga Port Vila,Tupuji Imere,1,2,,,,,Port Vila,,RSSSF,rsssf:vanuatu2018:150,,"data entre 2 e 3/03 (a página dá só o intervalo); data incerta (a página: ""Mar 2,3?"")"
+2017-18-0022,2017/18,Fase única,,6,,,Ifira Black Bird,Tafea,2,1,,,,,Port Vila,,RSSSF,rsssf:vanuatu2018:151,,"data entre 2 e 3/03 (a página dá só o intervalo); data incerta (a página: ""Mar 2,3?"")"
+2017-18-0023,2017/18,Fase única,,6,,,Mauwia,Amicale,0,2,,,,,Port Vila,,RSSSF,rsssf:vanuatu2018:152,,"data entre 2 e 3/03 (a página dá só o intervalo); data incerta (a página: ""Mar 2,3?"")"
 2017-18-0024,2017/18,Fase única,,6,2018-03-03,,Erakor Golden Star,Shepherds United,0,3,,,awd,,Port Vila,,RSSSF,rsssf:vanuatu2018:154,,"placar em campo 2-0; RSSSF: ""awarded 0-1 on Apr 17, originally 2-0; Erakor fielded ineligible player; awarded 0-3 on May 17""; corrigido: W.O. dado ao Shepherds United por 0-3, não 0-1: a decisão de 17/04 deu 0-1 e a de 17/05 mudou para 0-3 (regulamento), o que deu o título ao Tupuji Imere no saldo (nota da página; a tabela final conta o 0-3)"
 2017-18-0025,2017/18,Fase única,,7,2018-03-05,,Amicale,Tafea,0,1,,,,,Port Vila,,RSSSF,rsssf:vanuatu2018:158,,
 2017-18-0026,2017/18,Fase única,,7,2018-03-05,,Tupuji Imere,Mauwia,3,0,,,,,Port Vila,,RSSSF,rsssf:vanuatu2018:159,,

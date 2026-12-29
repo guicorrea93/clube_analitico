@@ -2073,3 +2073,47 @@ Ordem do Guilherme (29/12): o parecer da revisão sobre as partes 1 (22231585) e
 6. **Ainda não feito:** seguem sem fonte nova NZL1-004, NZL2-009, NZLC-005, FIJC-002; a D-259 espera ordem.
 7. **Ids corrigidos (para a revisão reconferir):** RC5-252, RC5-383, RC5-384, RC5-385, RC5-386, RC5-387.
 8. **Próxima:** a revisão reconfere. A fase 4 só com o aviso do Guilherme.
+
+## Parecer de 29/12, 2º: D-261 e RC5-423 a 425 — 29/12/2026
+
+Ordem do Guilherme (29/12): a D-261 (aplicar a D-259 nos 6 casos) e os 3 novos do parecer sobre 7d95b2cf.
+
+1. **O que foi feito:**
+   - **D-261 (D-259):** os 6 jogos completados do minuto em que pararam ficam num registro só, com o placar final, a data
+     do início e a nota "suspenso em ... e completado em ..."; sai "jogo repetido".
+     - tah-1 2007-08-0030 (16/11/2007, aos 71', com 4-1; completado em 28/11/2007), 2009-10-0068 (02/02/2010, aos 68',
+       com 4-0; completado em 10/02/2010), 2014-15-0060 (23/01/2015, aos 57', com 4-0; completado em data desconhecida).
+     - sam-1 2017-0054 (Moaula United 1-5 Vaitele-Uta) e 2017-0055 (Lupe ole Soaga 2-0 Kiwi), 25/11/2017, completados em
+       27/11/2017. Saem os 2 registros "abd": 2017 vai de 57 para 55 jogos, a tabela não muda. Os ids 2017-0056 e
+       2017-0057 deixam de existir (os dois jogos ficam com os ids 0054 e 0055, os do início).
+     - fij-copa 2020-0013 (Rewa 1-2 Nadi): 28/11/2020, "suspenso em 28/11/2020 (no intervalo, com 0-1, pelo gramado
+       impraticável) e completado em 05/12/2020".
+     - Regra no leitor comum: a 2ª linha com "remaining N'" ou "second half" (e o mesmo confronto acima, abandonado) é a
+       continuação do mesmo jogo.
+   - **RC5-423 (nzl-2):** o motivo de 29/12 estava em parte errado: os 3 jogos têm data na página. O casamento dos nomes da
+     RSSSF aceita agora a abreviação palavra a palavra ("Hamilton W", "Fencibles Utd", "Glenfield Rov", "Otago Uni", "Nelson
+     Sub B", "Dunedin T 2nds") e as siglas ("ECB", "PN Marist", "Havelock NW", "Brooklyn NU", "Island BU"), só quando um
+     único clube do ano serve. 2000-0056 (rodada 8, 25/04/2000), 2000-0448 (rodada 9, 27/05/2000) e 2001-0016 (rodada 11,
+     04/06/2001) ficam com a data e a rodada. Nas ligas regionais de 2000 a 2005: 783 jogos ganham a data e a rodada e 27,
+     a rodada e a nota do intervalo (com data: de 1.586 para 2.369 dos 3.000). Conferido: a tabela dos 115 nomes casados
+     (todos o mesmo clube; "Southland S" = Southland Spirit, nome do Southland United de 2001 a 2011), nenhum clube com 2
+     jogos no mesmo dia. A rodada repetida de um clube (232 casos, 125 antes) vem da página, que põe o jogo remarcado
+     debaixo da rodada ("Round 22 ... [Aug 19] East Coast Bays 3-0 Eastern Suburbs").
+   - **RC5-424 (nzl-1 2005-06-0089):** 15/04/2006 pela Wikipédia en (Round 3, "April-15th"), com a nota da D-245: "data
+     entre 15 e 16/04 (a página dá só o intervalo; dia da Wikipédia)".
+   - **RC5-425:** o "?" do intervalo vira a nota da D-246: "data entre 2 e 3/03 (a página dá só o intervalo); data incerta
+     (a página: "Mar 2,3?")". van-2 2017/18 (3 jogos; saiu a troca de texto "[Mar 2,3?]" -> "[Mar 2 or 3]") e ncl-2
+     2008/09-0016. Mesmo caso, não pedido: tah-1 18 jogos, ncl-copa 13 (2003, "[Apr 19-21?]"), fij-1 2006-0035, fij-2
+     2010-0009. "M.Nui Teata" (tah-1 2003-04-0010, AS Pirae) = Maire Nui Teata.
+   - **Texto da D-245 na Oceania (não pedido):** a data do ogol dentro do intervalo tinha a nota "data do ogol (a RSSSF dá
+     só o intervalo, entre ...)"; agora "data entre ... (a página dá só o intervalo; dia do ogol)" (cok-1, 6 jogos). O
+     mesmo para a FTF ("dia da FTF").
+2. **Pergunta à revisão:** o dia com "?" ("[May 18?]") tem na Oceania a nota "data aproximada (RSSSF)" (136 jogos em 17
+   competições), aceita até aqui. A D-246 escreve "data incerta (a página: 18/05?)". Trocar o texto nos 136 é só forma;
+   faço se a revisão pedir.
+3. **Ligas que mudaram:** nzl-1, nzl-2, fij-1, fij-2, fij-copa, cok-1, tah-1, ncl-2, ncl-copa, van-2, sam-1.
+4. **Testes de carga:** OK nos dois testes nas 11.
+5. **Nada muda campeão, vice ou títulos.** Número de jogos e de gols igual, menos a sam-1 2017 (57 -> 55, a D-261).
+6. **Ainda não feito:** seguem sem fonte nova NZL1-004, NZL2-009, NZLC-005, FIJC-002.
+7. **Ids corrigidos (para a revisão reconferir):** D-261 (6 jogos), RC5-423, RC5-424, RC5-425.
+8. **Próxima:** a revisão reconfere. A fase 4 só com o aviso do Guilherme.

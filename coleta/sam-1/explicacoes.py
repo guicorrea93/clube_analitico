@@ -13,8 +13,8 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {}
 CORRIGE: dict[tuple, tuple[dict, str] | None] = {
     ("samoa04", 176): ({"gm": 4, "gv": 0, "especial": ""}, "abandonado com 4-0 para o Kiwi; o resultado ficou (a tabela o conta)"),
     ("samoa00", 38): ({"gm": 1, "gv": 1}, "abandonado aos 45' com 1-1"),
-    ("samoa2017", 131): ({"gm": 1, "gv": 5}, "abandonado com 1-5, faltando 20 minutos"),
-    ("samoa2017", 132): ({"gm": 0, "gv": 0}, "abandonado com 0-0 no intervalo"),
+    # samoa2017 131 e 132 (abandonados com 1-5 e 0-0): desde a D-261 (29/12/2026) são um jogo só com a continuação de 27/11
+    # (D-259, no leitor comum), e as duas linhas saem
 }
 
 TERCEIROS: dict[str, tuple[str, str]] = {}

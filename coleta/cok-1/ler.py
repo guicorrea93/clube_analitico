@@ -73,7 +73,7 @@ def linhas(pagina: str) -> tuple[str, ...]:
     # o intervalo fica inteiro ("[Nov 18,19]", "[Sep 30, Oct 1]"; antes virava "[Nov 18]", com o 1º dia: revisão de
     # 26/12/2026, RC5-210), para o leitor comum deixar o jogo sem data, com a nota (D-228)
     _m = "(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*"
-    ls = [re.sub(r"\[(" + _m + r" \d{1,2}(?:\s*[,/&-]\s*(?:" + _m + r" )?\d{1,2}\b)*)(?:,[^\]]*)?\]", r"[\1]", l) for l in ls]
+    ls = [re.sub(r"\[(" + _m + r" \d{1,2}(?:\s*[,/&-]\s*(?:" + _m + r" )?\d{1,2}\b)*\??)(?:,[^\]]*)?\]", r"[\1]", l) for l in ls]
     # "Pool A", "Pool B" (campeonato nacional): o leitor comum reconhece o grupo como "Group A"
     # "Group A [Oct 15-22, Teuma Football Academy, Port Vila]", "Group A (Northern Group; ...)", "Pool A [at ...]": fica só
     # "Group A" (o leitor comum não reconhece o título com colchete ou parêntese depois)

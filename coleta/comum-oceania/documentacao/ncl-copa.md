@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 549 (527 com placar); **gols:** 2242; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 112; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 70 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** 16520fc98.
+- **No banco:** sim; **último commit do pacote:** 7d95b2cfd.
 - **Observação da competição:** A copa nacional da Nova Caledônia, desde 1954, aberta a todos os clubes (o campeão vai à 7ª fase da Copa da França). Não houve em 1955 nem em 2024; 2021 parou nas quartas (covid). De 1954 a 1998, só as finais; de 1999 em diante, a fase nacional (as eliminatórias das províncias ficam de fora).
 
 ## 2. Edições, fontes e regras
@@ -316,10 +316,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - A Coupe de Calédonie, 1954-2026 (sem 1955 e 2024; 2021 parou nas quartas pela covid: sem campeão, D-31).
 - 1954-1998: só as finais (lista da RSSSF; finais repetidas de 1961, 1967, 1968 e 1976 com os dois jogos); 1999-2026: só a fase nacional (16-avos ou oitavas em diante); as eliminatórias das províncias ficam de fora; 2010 só com a final.
 - Jogos só com o vencedor ("bt"/"lt") como W.O. sem gols (6 em 2011). Clubes da ncl-1 e 57 que só jogam a copa (clubes_copa.py), vários sem cidade; Croix Bleue: a RSSSF diz Ponérihouen, a ncl-1 Nouméa.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ncl-copa.md`):
-
-- RC5-387 (baixa) C datas (W.O. debaixo do intervalo, sem a nota) — 1999: RSSSF newcal99 l.190 '1/8 Final [Sep 4,5]' e l.197 'USP Cuaden [Maré] (forfeited)  awd  AS Magenta Nouméa'; D-228 | SUGESTÃO: acrescentar 'data entre 4 e 5/09 (a página dá só o intervalo)' na nota do 1999-0007; fonte: ht
 
 ## 10. Arquivos e comandos
 

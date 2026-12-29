@@ -52,8 +52,10 @@ CORRIGE: dict[tuple, dict] = {
                                              "do Nasinu; vale o 1-0 (é o que a tabela da RSSSF conta)"},
     (2011, "Navua", "lt", "Labasa"): {"obs": "vitória do Labasa sem placar conhecido (a tabela da RSSSF conta a vitória sem gols)"},
     (2020, "Rewa", "abd", "Nadi"): {"fora": True},   # o mesmo jogo, terminado em 05/12 (a linha de baixo)
-    (2020, "Rewa", "1-2", "Nadi"): {"obs": "começou em 28/11 e foi interrompido no intervalo, com 0-1, pelo gramado "
-                                           "impraticável; o 2º tempo foi jogado em 05/12"},
+    # completado do intervalo, não rejogado: a data do início e a nota (D-259; D-261 do Guilherme, 29/12/2026)
+    (2020, "Rewa", "1-2", "Nadi"): {"data": "2020-11-28",
+                                    "obs": "suspenso em 28/11/2020 (no intervalo, com 0-1, pelo gramado impraticável) e "
+                                           "completado em 05/12/2020"},
 }
 DATA_CORRIGE = {(2007, "2007-04-06"): ("2007-05-06", "a RSSSF põe 6 de abril; o torneio foi de 3 a 6 de maio")}
 TRADUZ = {   # notas da RSSSF (sem o "aet" e os pênaltis) -> observação
@@ -130,7 +132,7 @@ def resolver(j: L.Jogo) -> bool:
         j.especial = "awd"
     if c:
         resto = ""
-        for k in ("especial", "gm", "gv", "pen_m", "pen_v", "aet"):
+        for k in ("especial", "gm", "gv", "pen_m", "pen_v", "aet", "data"):
             if k in c:
                 setattr(j, k, c[k])
         if "vencedor" in c:

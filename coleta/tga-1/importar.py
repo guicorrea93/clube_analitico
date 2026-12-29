@@ -317,7 +317,7 @@ def gravar(eds: list[dict]) -> None:
             elif esp and "data aproximada (RSSSF)" in j.nota:
                 obs.append("data aproximada (RSSSF)")
             # o intervalo de datas (sem data, D-228) fica na observação também quando a nota da página não entra
-            for x in re.findall(r"data entre [^()]*\(a página dá só o intervalo\)", j.nota or ""):
+            for x in re.findall(r"data entre [^()]*\(a página dá só o intervalo\)(?:; data incerta \(a página: \"[^\"]*\"\))?", j.nota or ""):
                 if not any(x in o for o in obs):
                     obs.append(x)
             if j.correcao:

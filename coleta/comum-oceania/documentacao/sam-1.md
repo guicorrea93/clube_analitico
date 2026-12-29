@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 36, de 1979 a 2026; 13 sem jogos.
-- **Jogos:** 1451 (1440 com placar); **gols:** 7306; **gols com autor:** 23 (0%); **cartões:** 0.
+- **Jogos:** 1449 (1440 com placar); **gols:** 7306; **gols com autor:** 23 (0%); **cartões:** 0.
 - **Clubes:** 41; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 36 edições; **tabelas publicadas guardadas para conferência:** 249 linhas.
-- **No banco:** sim; **último commit do pacote:** 66d93b539.
+- **No banco:** sim; **último commit do pacote:** 16520fc98.
 - **Observação da competição:** 1ª divisão de Samoa: a Samoa National League (a liga de Upolu, a ilha da capital; Upolu Premier League desde 2014/15), de 1979 a 2026, uma edição por título, como na lista de campeões da RSSSF (1986-1996 sem campeão conhecido). Até 2008 quase só o campeão ou parte dos jogos; jogos completos em 2004, 2009/10, 2010/11 e de 2018 em diante.
 
 ## 2. Edições, fontes e regras
@@ -52,7 +52,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 6 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 3 | 12 | 67% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 298 | 86% | 0% | 98% | 0% | 0% | 0% | 2% | 0.0 |
-| 2010s | 9 | 461 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 9 | 459 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 7 | 680 | 100% | 0% | 98% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
@@ -246,12 +246,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/sam-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 4)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 2)
 
 - **samoa04 · 176:** ({'gm': 4, 'gv': 0, 'especial': ''}, 'abandonado com 4-0 para o Kiwi; o resultado ficou (a tabela o conta)')
 - **samoa00 · 38:** ({'gm': 1, 'gv': 1}, "abandonado aos 45' com 1-1")
-- **samoa2017 · 131:** ({'gm': 1, 'gv': 5}, 'abandonado com 1-5, faltando 20 minutos')
-- **samoa2017 · 132:** ({'gm': 0, 'gv': 0}, 'abandonado com 0-0 no intervalo')
 
 ### Divergências entre fontes já explicadas (`EXPLICACOES`, 1)
 
