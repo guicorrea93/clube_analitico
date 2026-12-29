@@ -306,7 +306,23 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 6 (CAF), bloco 1: feito em 29/12/2026.** No GitHub: 2055ab298. A revisão das dúvidas está descrita no fim deste
+**Etapa 6 (CAF), bloco 2: feito em 29/12/2026.** Falta a revisão das dúvidas.
+- Frentes (workflow `docs/inventario/workflow-caf-bloco2.js`, 6 buscas e 1 conferência), as posições 13 a 27 do ranking:
+  Líbia e Mauritânia; Congo e Camarões; Zâmbia, Botsuana, Moçambique e Essuatíni; Gana e Togo; Senegal, Guiné e Níger;
+  Quênia e Uganda.
+- 6 arquivos: `lby-mtn`, `cgo-cmr`, `austral`, `gha-tog`, `sen-gui-nig` e `ken-uga` (276 linhas). Por país (competições /
+  partes): Líbia 14/0, Mauritânia 7/0, Congo 23/0, Camarões 21/0, Zâmbia 27/0, Botsuana 27/0, Moçambique 20/0, Essuatíni
+  12/0, Gana 21/0, Togo 11/0, Senegal 26/0, Guiné 14/0, Níger 13/0, Quênia 20/0, Uganda 19/0. As 15 ligas principais
+  ganharam o slug do pacote.
+- Total do inventário: 4.685 linhas, com 4.328 competições e 357 partes. A CAF tem 525 competições e 5 partes; a página
+  dela tem 1,4 MB.
+- Decisões da junção, a conferência e as 100 dúvidas (82 das frentes, 10 da conferência e 8 de formato) em `duvidas.md`,
+  "Etapa 6, CAF, bloco 2".
+
+**Próximo passo:** a revisão das dúvidas do bloco 2 da CAF (um revisor e um aplicador por frente); depois, o bloco 3 (28 a
+54, Burkina Faso a Seicheles; recado: o Burundi não repete o Championnat de l'Est, que está em `ang-cod.csv`).
+
+**Etapa 6 (CAF), bloco 1: feito em 29/12/2026.** No GitHub: 2055ab298 (a revisão: d21ddb940). A revisão das dúvidas está descrita no fim deste
 bloco.
 - Frentes (workflow `docs/inventario/workflow-caf-bloco1.js`, 8 buscas e 1 conferência): as continentais e internacionais
   da CAF (com as regionais e as da era colonial: Championnat e Coupe d'Afrique du Nord, Coupe de l'A.O.F. e da A.E.F.);
@@ -331,10 +347,6 @@ bloco.
   competições e 5 partes. Saíram a Coupe de l'Excellence (base), duas repetidas sul-africanas e a Mulford Cup (copa de
   cidade); entraram as competições da Federação da Rodésia e Niassalândia (1961) e as da era belga no Stanley Pool e no
   Kivu (pais CAF), a antiga 2ª divisão egípcia e outras. Ficou 1 ABERTA (a Division Excellence regional do Marrocos).
-
-**Próximo passo:** o bloco 2 da CAF, as posições 13 a 27 (Líbia, Congo, Zâmbia, Gana, Guiné, Mauritânia, Botsuana,
-Senegal, Camarões, Quênia, Uganda, Moçambique, Togo, Níger e Essuatíni), com os recados do fim da revisão do bloco 1 em
-`duvidas.md` (as Castle Cups das Rodésias; o Congo não repete o Stanley Pool); depois, o bloco 3 (28 a 54).
 
 **Etapa 5 (AFC) FECHADA em 29/12/2026.** Os 47 países e as continentais, em 3 blocos com revisão: 557 competições e 37
 partes (página `inventario-afc.html`, 1,7 MB). Total do inventário: 3.803 competições e 352 partes.

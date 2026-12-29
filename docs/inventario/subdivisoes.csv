@@ -799,3 +799,136 @@ MLI;7;Gao;região
 MLI;8;Kidal;região
 CIV;AB;Distrito de Abidjan;distrito
 NGA;LA;Lagos;estado
+LBY;TRP;Tripolitânia;província
+LBY;CYR;Cirenaica;província
+LBY;FEZ;Fezzan;província
+MTN;NKC;Nouakchott;cidade
+CGO;BZV;Brazzaville;departamento
+CGO;16;Pointe-Noire;departamento
+CGO;9;Niari;departamento
+CGO;11;Bouenza;departamento
+CGO;5;Kouilou;departamento
+CGO;2;Lékoumou;departamento
+CGO;12;Pool;departamento
+CGO;14;Plateaux;departamento
+CGO;8;Cuvette;departamento
+CGO;15;Cuvette-Ouest;departamento
+CGO;13;Sangha;departamento
+CGO;7;Likouala;departamento
+CMR;AD;Adamaoua;região
+CMR;CE;Centro;região
+CMR;ES;Leste;região
+CMR;EN;Extremo Norte;região
+CMR;LT;Litoral;região
+CMR;NO;Norte;região
+CMR;NW;Noroeste;região
+CMR;OU;Oeste;região
+CMR;SU;Sul;região
+CMR;SW;Sudoeste;região
+CMR;DLA;Douala;cidade
+ZAM;01;Província Ocidental;província
+ZAM;02;Província Central;província
+ZAM;03;Província Oriental;província
+ZAM;04;Luapula;província
+ZAM;05;Província do Norte;província
+ZAM;06;Província do Noroeste;província
+ZAM;07;Província do Sul;província
+ZAM;08;Copperbelt;província
+ZAM;09;Lusaka;província
+ZAM;10;Muchinga;província
+ZAM;MID;Midlands;região
+BOT;SPR;Sul do Protetorado da Bechuanalândia;região
+BOT;NPR;Norte do Protetorado da Bechuanalândia;região
+BOT;BTT;Boteti;região
+BOT;CNR;Central North;região
+BOT;CSO;Central South;região
+BOT;CH;Chobe;região
+BOT;FR;Francistown;região
+BOT;GA;Gaborone City;região
+BOT;GH;Gantsi/Ghanzi;região
+BOT;HKT;Hukuntsi;região
+BOT;KNG;Kang;região
+BOT;KL;Kgatleng;região
+BOT;KW;Kweneng;região
+BOT;MKG;Makgadikgadi;região
+BOT;NHB;Nhabe/Maun;região
+BOT;OKV;Okavango;região
+BOT;SP;Selebi Phikwe;região
+BOT;SE;South East;região
+BOT;SO;Southern;região
+BOT;TSB;Tsabong/Kgalagadi South;região
+BOT;TSW;Tswapong;região
+MOZ;P;Cabo Delgado;província
+MOZ;G;Gaza;província
+MOZ;I;Inhambane;província
+MOZ;B;Manica;província
+MOZ;L;Maputo;província
+MOZ;MPM;Cidade de Maputo;cidade
+MOZ;N;Nampula;província
+MOZ;A;Niassa;província
+MOZ;S;Sofala;província
+MOZ;T;Tete;província
+MOZ;Q;Zambézia;província
+MOZ;LM;Distrito de Lourenço Marques;distrito
+MOZ;MSO;Distrito de Manica e Sofala;distrito
+SWZ;HH;Hhohho;região
+SWZ;LU;Lubombo;região
+SWZ;MA;Manzini;região
+SWZ;SH;Shiselweni;região
+GHA;AA;Grande Acra;região
+GHA;AH;Ashanti;região
+GHA;BA;Brong Ahafo;região
+GHA;CP;Central;região
+GHA;EP;Oriental;região
+GHA;NP;Norte;região
+GHA;UE;Alto Oriental;região
+GHA;UW;Alto Ocidental;região
+GHA;TV;Volta;região
+GHA;WP;Ocidental;região
+TOG;S;Savanas;região
+SEN;DK;Dakar;região
+SEN;DB;Diourbel;região
+SEN;FK;Fatick;região
+SEN;KA;Kaffrine;região
+SEN;KL;Kaolack;região
+SEN;KE;Kédougou;região
+SEN;KD;Kolda;região
+SEN;LG;Louga;região
+SEN;MT;Matam;região
+SEN;SL;Saint-Louis;região
+SEN;SE;Sédhiou;região
+SEN;TC;Tambacounda;região
+SEN;TH;Thiès;região
+SEN;ZG;Ziguinchor;região
+GUI;C;Conakry;região
+GUI;B;Boké;região
+GUI;F;Faranah;região
+GUI;K;Kankan;região
+GUI;D;Kindia;região
+GUI;L;Labé;região
+GUI;M;Mamou;região
+GUI;N;Nzérékoré;região
+NIG;1;Agadez;região
+NIG;2;Diffa;região
+NIG;3;Dosso;região
+NIG;4;Maradi;região
+NIG;5;Tahoua;região
+NIG;6;Tillabéri;região
+NIG;7;Zinder;região
+NIG;8;Niamey;região
+KEN;NBI;Nairóbi;região
+KEN;CST;Costa;região
+KEN;CEN;Central;região
+KEN;EAS;Leste;região
+KEN;NEA;Nordeste;região
+KEN;NYZ;Nyanza;região
+KEN;RVL;Vale do Rift;região
+KEN;WES;Oeste;região
+UGA;BUG;Buganda;região
+UGA;KLA;Kampala;região
+UGA;EAS;Leste;região
+UGA;NOR;Norte;região
+UGA;WES;Oeste;região
+UGA;KIT;Kitara;região
+UGA;NEA;Nordeste;região
+UGA;WNL;Nilo Ocidental;região
