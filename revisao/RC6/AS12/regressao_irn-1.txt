@@ -1,0 +1,29 @@
+### irn-1: 2792ee37b -> 435fed5b6
+  edicoes: 44 -> 44
+  partidas: 6756 -> 6756
+  classificacao_final: 722 -> 722
+  gols: 13465 -> 13465
+  artilheiros: 23 -> 23
+  clubes: 108 -> 108
+  cartoes: 0 -> 0
+  fases: 61 -> 61
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+
+## artilheiros
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

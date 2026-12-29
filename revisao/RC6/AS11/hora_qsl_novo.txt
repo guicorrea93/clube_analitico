@@ -1,0 +1,18 @@
+2010/11 {'placar igual': 133, 'data igual': 129, 'hora igual': 125, 'par não achado': 1, 'data dif': 4, 'hora vazia no pacote': 3, 'hora dif': 5}
+    ('par', 'Al-Ahli de Doha', 'Al-Shamal', '2011-05-05')
+    ('data', '2011-0109', 'Al-Ahli de Doha', 'Al-Wakrah', '2011-03-23', '2011-03-27', 'o qsl.qa dá 2011-03-27 (jogo adiado?): fica a do ogol')
+    ('hora', '2011-0102', 'Al-Duhail', 'Al-Arabi de Doha', '2011-03-12', '20:15', '2011-03-12', '08:15')
+    ('hora', '2011-0097', 'Al-Kharaitiyat', 'Al-Khor', '2011-03-10', '18:15', '2011-03-10', '06:15')
+    ('hora', '2011-0098', 'Al-Ahli de Doha', 'Qatar SC', '2011-03-10', '18:15', '2011-03-10', '06:15')
+    ('hora', '2011-0092', 'Al-Duhail', 'Qatar SC', '2011-03-04', '20:15', '2011-03-04', '08:15')
+    ('hora', '2011-0093', 'Al-Ahli de Doha', 'Al-Sadd', '2011-03-05', '21:15', '2011-03-02', '18:15')
+    ('data', '2011-0093', 'Al-Ahli de Doha', 'Al-Sadd', '2011-03-05', '2011-03-02', 'o qsl.qa dá 2011-03-02 (o qsl.qa põe o mesmo clube em dois j')
+    ('data', '2011-0077', 'Qatar SC', 'Al-Khor', '2011-02-13', '2011-03-13', 'o qsl.qa dá 2011-03-13 (jogo adiado?): fica a do ogol')
+    ('data', '2011-0070', 'Al-Rayyan', 'Al-Sadd', '2011-02-05', '2011-03-02', 'o qsl.qa dá 2011-03-02 (o qsl.qa põe o mesmo clube em dois j')
+2011/12 {'placar igual': 130, 'data igual': 127, 'hora igual': 127, 'placar dif': 2, 'data dif': 5, 'hora dif': 1, 'hora vazia no pacote': 4}
+    ('hora', '2012-0003', 'Al-Ahli de Doha', 'Al-Arabi de Doha', '2011-09-17', '18:30', '2012-01-12', '21:15')
+    ('data', '2012-0003', 'Al-Ahli de Doha', 'Al-Arabi de Doha', '2011-09-17', '2012-01-12', '')
+    ('data', '2012-0038', 'Al-Rayyan', 'Al-Gharafa', '2011-11-19', '2011-11-29', '')
+    ('data', '2012-0041', 'Al-Duhail', 'Al-Sadd', '2011-11-20', '2011-11-29', '')
+    ('data', '2012-0037', 'Al-Wakrah', 'Al-Kharaitiyat', '2011-11-18', '2011-11-28', '')
+    ('data', '2012-0072', 'Al-Sadd', 'Al-Arabi de Doha', '2012-01-16', '2011-10-23', '')

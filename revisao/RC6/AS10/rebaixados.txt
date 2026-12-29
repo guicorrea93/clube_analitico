@@ -1,0 +1,66 @@
+1951 (8 cl.) -> 1953: saem 5: 4.North China, 5.South Central China, 6.Locomotive, 7.North West China, 8.South West China
+      rebaixado 0:   | outras situações: ['campeao']
+1953 (3 cl.) -> 1954: saem 1: 1.Bayi
+      rebaixado 0:   | outras situações: ['campeao']
+1954 (5 cl.) -> 1955: saem 4: 1.North East China, 2.South Central China, 3.East China, 5.South West China
+      rebaixado 0:   | outras situações: ['campeao']
+1955 (11 cl.) -> 1956: saem 9: 1.Central Sports Institute, 2.Dalian Shipyards, 4.South Central Sports Institute, 5.North East Sports Institute, 6.East China Sports Institute, 8.Guangzhou FC, 9.South West Sports Institute, 10.Wuhan, 11.Chongqing
+      rebaixado 0:   | outras situações: ['campeao']
+1956 (10 cl.) -> 1957: saem 3: 1.Beijing Youth B, 4.Light Industry, 6.Beijing Sports Institute
+      rebaixado 0:   | outras situações: ['campeao']
+1957 (12 cl.) -> 1958: saem 5: 3.Bayi, 4.1st Ministry Machine Building, 8.Shanghai Sports Institute, 10.Shenyang Sports Institute, 11.Wuhan Sports Institute
+      rebaixado 1: 11.Wuhan Sports Institute  | outras situações: ['campeao']
+1958 (11 cl.) -> 1960: saem 6: 2.Shenyang, 5.Engineering Industry, 6.Locomotive, 7.Shanghai Red Team, 8.Red Flag, 11.Chengdu
+      rebaixado 0:   | outras situações: ['campeao']
+1960 (23 cl.) -> 1961: saem 14: 5.Guangdong Hongyuan, 6.Shenyang Army Unit, 9.Chemicals, 10.Nanjing Army Unit, 11.Shanghai C, 12.Hebei Youth, 14.Beijing Guoan, 15.Heilongjiang, 16.Shanghai D, 17.Guangdong Youth, 18.Wuhan Optics Valley, 19.Jiangsu FC, 20.Bayi Youth, 23.Shaanxi
+      rebaixado 0:   | outras situações: ['campeao']
+1961 (9 cl.) -> 1962: saem 0: 
+      rebaixado 0:   | outras situações: ['campeao']
+1962 (28 cl.) -> 1963: saem 7: 9.Locomotive, 16.Chemicals, 18.Guangdong Youth, 19.Jiangsu FC, 24.Beijing Workers, 25.Guangzhou Qianwei, 28.1st Ministry Machine Building
+      rebaixado 0:   | outras situações: ['campeao']
+1963 (25 cl.) -> 1964: saem 16: 1.Beijing Youth, 8.Liaoning Youth, 10.Beijing Sports Teachers, 13.Nanjing Army Unit, 14.Bayi Youth, 15.Yanbian Funde, 16.Sichuan Youth, 17.Shaanxi, 18.Wuhan Optics Valley, 19.Heilongjiang, 20.Guangzhou FC, 21.Liaoning B, 22.Shenyang Army Unit, 23.Shanghai Yangpu, 24.Sichuan First City, 25.Guangdong Meixian
+      rebaixado 0:   | outras situações: ['campeao']
+1964 (12 cl.) -> 1965: saem 4: 1.Beijing Sports Institute, 2.Shanghai Shenhua, 11.Shenyang Youth, 12.Shanghai Youth
+      rebaixado 0:   | outras situações: ['campeao']
+1965 (10 cl.) -> 1966: saem 3: 2.Bayi, 5.Nanjing Army Unit, 10.Guangdong Hongyuan
+      rebaixado 0:   | outras situações: ['campeao']
+1966 (10 cl.) -> 1973: saem 4: 4.Hebei Youth, 6.Shanghai Workers, 7.Jilin Youth, 10.Liaoning Workers
+      rebaixado 0:   | outras situações: []
+1973 (38 cl.) -> 1974: saem 5: 2.Shanghai Shenhua, 30.Navy de Beijing, 31.Beijing Youth, 32.Tibet, 39.Guiyang
+      rebaixado 0:   | outras situações: ['campeao']
+1974 (41 cl.) -> 1977: saem 7: 2.Tianjin Jinmen Tiger, 10.Tianjin Youth, 19.Shanghai Youth, 20.Guangdong Youth, 36.Zhejiang, 38.Ji'nan Army Unit, 41.Lanzhou Army Unit
+      rebaixado 0:   | outras situações: ['campeao']
+1977 (39 cl.) -> 1978: saem 24: 17.Xinjiang, 18.Yanbian Funde, 19.Jiangxi, 20.Kunming Army Unit, 21.Liaoning Youth, 22.Guangdong Youth A, 23.Sichuan First City, 24.Anhui, 25.Heilongjiang, 26.Air Force de Beijing, 27.Shanxi, 28.Guangxi, 29.Guangdong Youth B, 30.Gansu, 31.Hunan, 32.Beijing Youth, 33.Qinghai, 34.Nanjing Army Unit, 35.Inner Mongolia, 36.Henan FC, 37.Chengdu Army Unit, 38.Tibet, 39.Guizhou, 40.Ningxia
+      rebaixado 0:   | outras situações: ['campeao']
+1978 (16 cl.) -> 1979: saem 4: 13.Fujian, 14.Jiangsu FC, 15.Shaanxi, 16.Yunnan
+      rebaixado 4: 13.Fujian, 14.Jiangsu FC, 15.Shaanxi, 16.Yunnan  | outras situações: ['campeao']
+1979 (16 cl.) -> 1980: saem 4: 13.Air Force de Beijing, 14.Sichuan First City, 15.Yanbian Funde, 16.Wuhan Optics Valley
+      rebaixado 4: 13.Air Force de Beijing, 14.Sichuan First City, 15.Yanbian Funde, 16.Wuhan Optics Valley  | outras situações: ['campeao']
+1980 (16 cl.) -> 1981: saem 4: 13.Shanghai Shenhua, 14.Qinghai, 15.Fujian, 16.Shaanxi
+      rebaixado 4: 13.Shanghai Shenhua, 14.Qinghai, 15.Fujian, 16.Shaanxi  | outras situações: ['campeao']
+1981 (16 cl.) -> 1982: saem 4: 13.Wuhan Optics Valley, 14.Nanjing Army Unit, 15.Guangxi, 16.Hebei
+      rebaixado 4: 13.Wuhan Optics Valley, 14.Nanjing Army Unit, 15.Guangxi, 16.Hebei  | outras situações: ['campeao']
+1982 (16 cl.) -> 1984: saem 4: 11.Yanbian Funde, 14.Air Force de Beijing, 15.Guangzhou FC, 16.Guangzhou Army Unit
+      rebaixado 3: 14.Air Force de Beijing, 15.Guangzhou FC, 16.Guangzhou Army Unit  | outras situações: ['campeao']
+1984 (16 cl.) -> 1985: saem 3: 8.Sichuan First City, 13.Kunming Army Unit, 16.Anhui
+      rebaixado 0:   | outras situações: ['campeao']
+1985 (16 cl.) -> 1986: saem 5: 1.Liaoning Whowin, 13.Beijing Army Unit, 14.Hebei, 15.Nanjing Army Unit, 16.Yanbian Funde
+      rebaixado 4: 13.Beijing Army Unit, 14.Hebei, 15.Nanjing Army Unit, 16.Yanbian Funde  | outras situações: ['campeao']
+1986 (15 cl.) -> 1987: saem 8: 8.Guangdong Hongyuan, 9.Dalian Shide, 10.Shenyang Army Unit, 11.Tianjin B, 12.Henan FC, 13.Hunan, 14.Liaoning B, 15.Shaanxi
+      rebaixado 0:   | outras situações: ['campeao']
+1987 (8 cl.) -> 1988: saem 0: 
+      rebaixado 0:   | outras situações: ['campeao']
+1988 (21 cl.) -> 1989: saem 13: 9.Beijing Guoan, 10.Dalian Shide, 11.Tianjin B, 12.Henan FC, 13.Shenyang Army Unit, 14.Jiangsu FC, 15.Wuhan Optics Valley, 16.Guangzhou City, 17.Beijing Army Unit, 18.Hunan, 19.Sichuan First City, 20.Yanbian Funde, 21.Shaanxi
+      rebaixado 13: 9.Beijing Guoan, 10.Dalian Shide, 11.Tianjin B, 12.Henan FC, 13.Shenyang Army Unit, 14.Jiangsu FC, 15.Wuhan Optics Valley, 16.Guangzhou City, 17.Beijing Army Unit, 18.Hunan, 19.Sichuan First City, 20.Yanbian Funde, 21.Shaanxi  | outras situações: ['campeao']
+1989 (8 cl.) -> 1990: saem 3: 1.China B, 7.Shandong Taishan, 8.Guangzhou FC
+      rebaixado 2: 7.Shandong Taishan, 8.Guangzhou FC  | outras situações: ['campeao']
+1990 (8 cl.) -> 1991: saem 2: 7.Guangdong Hongyuan, 8.Henan FC
+      rebaixado 2: 7.Guangdong Hongyuan, 8.Henan FC  | outras situações: ['campeao']
+1991 (8 cl.) -> 1992: saem 2: 7.China Olympic XI, 8.Tianjin Jinmen Tiger
+      rebaixado 1: 8.Tianjin Jinmen Tiger  | outras situações: ['campeao']
+1992 (8 cl.) -> 1993: saem 1: 8.Guangzhou City
+      rebaixado 1: 8.Guangzhou City  | outras situações: ['campeao']
+1993 (8 cl.) -> 1994: saem 1: 6.Foshan
+      rebaixado 0:   | outras situações: ['campeao']
+1994 (12 cl.) -> None: saem 0: 
+      rebaixado 2: 11.Guangzhou City, 12.Jiangsu FC  | outras situações: ['campeao']

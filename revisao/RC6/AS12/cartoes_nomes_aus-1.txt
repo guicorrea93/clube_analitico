@@ -1,0 +1,143 @@
+### aus-1 @ ad8f8620b: cartões 11503, gols 19001, partidas 8384
+cartões iguais (jogo, jogador, cor, minuto, acréscimo): 95
+    ('200607-0065', 'Mark Rudan', 'vermelho', '27', '') 2
+    ('200607-0065', 'Simon Colosimo', 'amarelo', '30', '') 2
+    ('200607-0082', 'Ufuk Talay', 'amarelo', '82', '') 2
+    ('200708-0006', 'Bobby Petta', 'amarelo', '45', '') 2
+    ('200708-0026', 'Steve Corica', 'vermelho', '24', '') 2
+    ('200708-0026', 'Grant Brebner', 'amarelo', '36', '') 2
+    ('200708-0026', 'Juninho', 'amarelo', '63', '') 2
+    ('200708-0026', 'Alex Brosque', 'amarelo', '76', '') 3
+    ('200708-0026', 'Mark Rudan', 'amarelo', '90', '') 3
+    ('200708-0026', 'Archie Thompson', 'amarelo', '90', '3') 2
+    ('200708-0031', 'Richard Johnson', 'amarelo', '56', '') 2
+    ('200708-0042', 'Simon Colosimo', 'amarelo', '11', '') 2
+    ('200708-0042', 'Vince Lia', 'amarelo', '12', '') 2
+    ('200708-0042', 'Daniel', 'amarelo', '75', '') 3
+    ('200708-0042', 'Richard Johnson', 'amarelo', '78', '') 2
+    ('200708-0042', 'Jeremy Christie', 'amarelo', '85', '') 3
+    ('200708-0044', 'Joseph Keenan', 'vermelho', '21', '') 2
+    ('200708-0046', 'Greg Owens', 'amarelo', '43', '') 2
+    ('200708-0057', 'Milan Susak', 'amarelo', '68', '') 2
+    ('200708-0057', 'Isyan Erdogan', 'amarelo', '90', '1') 2
+    ('200809-0037', 'Robert Cornthwaite', 'amarelo', '32', '') 2
+    ('200809-0073', 'Andrew Clark', 'amarelo', '77', '') 2
+    ('200809-0079', 'Tim Brown', 'amarelo', '52', '') 2
+    ('200910-0005', 'Adam D&apos;Apuzzo', 'amarelo', '20', '') 2
+    ('200910-0008', 'Archie Thompson', 'amarelo', '3', '') 3
+    ('200910-0034', 'Sasho Petrovski', 'amarelo', '37', '') 2
+    ('200910-0034', 'Ben Kennedy', 'amarelo', '54', '') 2
+    ('200910-0034', 'Tarek Elrich', 'vermelho', '89', '') 2
+    ('200910-0034', 'Angelo Costanzo', 'amarelo', '90', '') 2
+    ('200910-0034', 'Sung-Hwan Byun', 'amarelo', '90', '') 2
+    ('200910-0035', 'Jacob Burns', 'amarelo', '15', '') 2
+    ('200910-0035', 'Henrique', 'amarelo', '42', '') 2
+    ('200910-0035', 'Wayne Srhoj', 'amarelo', '67', '') 2
+    ('200910-0035', 'Andy Todd', 'amarelo', '90', '2') 2
+    ('200910-0046', 'Robbie Kruse', 'amarelo', '31', '') 3
+    ('200910-0046', 'Simon Colosimo', 'amarelo', '39', '') 2
+    ('200910-0053', 'Matt Thompson', 'amarelo', '4', '') 2
+    ('200910-0053', 'Matthew Kemp', 'amarelo', '11', '') 2
+    ('200910-0053', 'Grant Brebner', 'amarelo', '45', '1') 2
+    ('200910-0053', 'Adam D&apos;Apuzzo', 'amarelo', '78', '') 2
+    ('200910-0066', 'Mario Karlovic', 'amarelo', '88', '') 2
+    ('200910-0078', 'Daniel McBreen', 'amarelo', '16', '') 2
+    ('200910-0078', 'Mark Rudan', 'amarelo', '54', '') 2
+    ('200910-0078', 'Kristian Sarkies', 'amarelo', '59', '') 2
+    ('200910-0084', 'Dean Heffernan', 'amarelo', '40', '') 2
+    ('200910-0084', 'Kristian Rees', 'amarelo', '74', '') 2
+    ('200910-0087', 'Jonathan McKain', 'amarelo', '15', '') 2
+    ('200910-0087', 'Vince Lia', 'amarelo', '34', '') 2
+    ('200910-0091', 'Rostyn Griffiths', 'amarelo', '56', '') 2
+    ('200910-0097', 'D Macallister', 'amarelo', '87', '') 2
+    ('200910-0102', 'Matthew Simon', 'amarelo', '51', '') 2
+    ('200910-0102', 'Jonathan McKain', 'amarelo', '58', '') 2
+    ('200910-0102', 'Nik Mrdja', 'amarelo', '61', '') 2
+    ('200910-0102', 'Troy Hearfield', 'amarelo', '90', '1') 2
+    ('200910-0142', 'Sebastian Ryall', 'amarelo', '82', '') 2
+    ('201011-0002', 'Mathew Leckie', 'amarelo', '43', '') 3
+    ('201011-0002', 'Paul Reid', 'amarelo', '44', '') 3
+    ('201011-0010', 'Daniel Mullen', 'amarelo', '36', '') 2
+    ('201011-0010', 'Patrick Zwaanswijk', 'amarelo', '70', '') 2
+    ('201011-0010', 'Adam Hughes', 'vermelho', '87', '') 2
+    ('201011-0010', 'Eugene Galekovic', 'amarelo', '89', '') 2
+    ('201011-0010', 'Oliver Bozanic', 'amarelo', '90', '4') 2
+    ('201011-0024', 'Erik Paartalu', 'amarelo', '22', '') 2
+    ('201011-0057', 'Michael Petkovic', 'amarelo', '83', '') 2
+    ('201011-0064', 'Jade North', 'amarelo', '25', '') 2
+    ('201011-0064', 'Paul Ifill', 'amarelo', '68', '') 2
+    ('201112-0006', 'Harry Kewell', 'amarelo', '82', '') 2
+    ('201112-0010', 'Curtis Good', 'amarelo', '38', '') 2
+    ('201112-0010', 'Liam Miller', 'amarelo', '56', '') 2
+    ('201112-0041', 'Milan Susak', 'amarelo', '16', '') 2
+    ('201112-0041', 'Joshua Rose', 'amarelo', '20', '') 2
+    ('201112-0075', 'Terry McFlynn', 'amarelo', '55', '') 2
+    ('201213-0012', 'Daniel McBreen', 'amarelo', '80', '') 2
+    ('201213-0029', 'Ben Sigmund', 'amarelo', '59', '') 2
+    ('201213-0029', 'Manny Muscat', 'amarelo', '67', '') 2
+    ('201213-0029', 'Bernie Ibini-Isei', 'amarelo', '80', '') 2
+    ('201213-0061', 'Jeronimo Neumann', 'amarelo', '18', '') 2
+    ('201213-0061', 'Matthew Smith', 'amarelo', '26', '') 2
+    ('201213-0061', 'Henrique', 'amarelo', '31', '') 2
+    ('201213-0061', 'Iain Fyfe', 'amarelo', '42', '') 2
+    ('201213-0061', 'Daniel Bowles', 'amarelo', '44', '') 2
+    ('201213-0078', 'Taylor Regan', 'amarelo', '1', '') 2
+    ('201213-0078', 'Nick Fitzgerald', 'amarelo', '25', '') 2
+    ('201213-0078', 'Ryan Griffiths', 'amarelo', '45', '2') 2
+    ('201213-0078', 'James Virgili', 'amarelo', '56', '') 2
+    ('201819-0084', 'Tom Doyle', 'amarelo', '56', '') 2
+    ('201819-0084', 'Matthew Spiranovic', 'amarelo', '77', '') 2
+mesmo jogador/cor a 1 minuto: 11
+    ('200708-0026', 'Ruben Zadkovich', 'amarelo') [8, 9]
+    ('200708-0026', 'Kevin Muscat', 'amarelo') [12, 13]
+    ('200708-0026', 'Steve Corica', 'vermelho') [24, 24, 25]
+    ('200708-0026', 'Joseph Keenan', 'amarelo') [40, 41]
+    ('200708-0026', 'Juninho', 'amarelo') [63, 63, 64]
+    ('200708-0054', 'Kevin Muscat', 'amarelo') [34, 35]
+    ('200910-0069', 'Ben Sigmund', 'amarelo') [74, 75]
+    ('200910-0081', 'Matthew Kemp', 'amarelo') [29, 30]
+    ('200910-0081', 'Nick Ward', 'vermelho') [39, 40]
+    ('200910-0083', 'Rostyn Griffiths', 'amarelo') [19, 20]
+    ('200910-0097', 'Matthew Crowell', 'amarelo') [35, 36]
+2+ vermelhos do mesmo jogador no jogo: 6 [(('200607-0065', 'Mark Rudan', 'vermelho'), 2), (('200708-0026', 'Steve Corica', 'vermelho'), 3), (('200708-0044', 'Joseph Keenan', 'vermelho'), 2), (('200910-0034', 'Tarek Elrich', 'vermelho'), 2), (('200910-0081', 'Nick Ward', 'vermelho'), 2), (('201011-0010', 'Adam Hughes', 'vermelho'), 2)]
+3+ amarelos do mesmo jogador no jogo: 11 [(('200708-0026', 'Juninho', 'amarelo'), 3), (('200708-0026', 'Alex Brosque', 'amarelo'), 3), (('200708-0026', 'Mark Rudan', 'amarelo'), 3), (('200708-0042', 'Daniel', 'amarelo'), 3), (('200708-0042', 'Richard Johnson', 'amarelo'), 3), (('200708-0042', 'Jeremy Christie', 'amarelo'), 3), (('200910-0008', 'Archie Thompson', 'amarelo'), 3), (('200910-0046', 'Robbie Kruse', 'amarelo'), 3), (('200910-0142', 'Sebastian Ryall', 'amarelo'), 3), (('201011-0002', 'Mathew Leckie', 'amarelo'), 3)]
+2 amarelos sem vermelho: 80
+    ('200607-0065', 'Simon Colosimo', 'amarelo') [30, 30]
+    ('200708-0006', 'Bobby Petta', 'amarelo') [45, 45]
+    ('200708-0026', 'Ruben Zadkovich', 'amarelo') [8, 9]
+    ('200708-0026', 'Kevin Muscat', 'amarelo') [12, 13]
+    ('200708-0026', 'Grant Brebner', 'amarelo') [36, 36]
+    ('200708-0026', 'Joseph Keenan', 'amarelo') [40, 41]
+    ('200708-0026', 'Archie Thompson', 'amarelo') [90, 90]
+    ('200708-0031', 'Richard Johnson', 'amarelo') [56, 56]
+    ('200708-0042', 'Simon Colosimo', 'amarelo') [11, 11]
+    ('200708-0042', 'Vince Lia', 'amarelo') [12, 12]
+    ('200708-0046', 'Greg Owens', 'amarelo') [43, 43]
+    ('200708-0057', 'Isyan Erdogan', 'amarelo') [90, 90]
+    ('200809-0037', 'Robert Cornthwaite', 'amarelo') [32, 32]
+    ('200809-0073', 'Andrew Clark', 'amarelo') [77, 77]
+    ('200910-0005', 'Adam D&apos;Apuzzo', 'amarelo') [20, 20]
+nomes com lixo em cartões: 34 [('Adam D&apos;Apuzzo', 19), ('- Fabio', 12), ('David D&apos;Apuzzo', 2), ('- Andrezinho', 1)]
+nomes com lixo em gols: 0 []
+gols com minuto 0: 1 [('199394-0036', 'McFadden')]
+estádios TBC/TBA/TBD ou 'X. Cidade': [('TBC', 1)]
+### aus-1 @ 8a0cad34d: cartões 11400, gols 19001, partidas 8384
+cartões iguais (jogo, jogador, cor, minuto, acréscimo): 2
+    ('200708-0057', 'Milan Susak', 'amarelo', '68', '') 2
+    ('200809-0079', 'Tim Brown', 'amarelo', '52', '') 2
+mesmo jogador/cor a 1 minuto: 1
+    ('200708-0054', 'Kevin Muscat', 'amarelo') [34, 35]
+2+ vermelhos do mesmo jogador no jogo: 0 []
+3+ amarelos do mesmo jogador no jogo: 0 []
+2 amarelos sem vermelho: 7
+    ('200708-0042', 'Richard Johnson', 'amarelo') [78, 81]
+    ('200910-0083', 'Matthew Smith', 'amarelo') [54, 57]
+    ('200910-0116', 'Manny Muscat', 'amarelo') [8, 61]
+    ('200910-0142', 'Sebastian Ryall', 'amarelo') [26, 82]
+    ('201011-0020', 'Matt Thompson', 'amarelo') [52, 82]
+    ('201112-0101', 'Curtis Good', 'amarelo') [49, 90]
+    ('201415-0086', 'Edson Montano', 'amarelo') [0, 13]
+nomes com lixo em cartões: 0 []
+nomes com lixo em gols: 0 []
+gols com minuto 0: 0 []
+estádios TBC/TBA/TBD ou 'X. Cidade': []

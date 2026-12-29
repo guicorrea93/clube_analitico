@@ -1,0 +1,306 @@
+== edicoes
+  2002/03 observacao mudou
+  2003/04 observacao mudou
+  2004/05 observacao mudou
+  2005/06 observacao mudou
+  2009/10 observacao mudou
+  2010/11 observacao mudou
+  2011/12 observacao mudou
+  2012/13 observacao mudou
+  2021/22 observacao mudou
+  2023/24 observacao mudou
+== classificacao_final
+  ('1995/96', 'Al-Ahli de Doha') observacao '' -> 'a tabela da RSSSF (qat96, a única com a temporada) tem 71 dos 72 jogos: dá 16 jogos ao Al-Gharafa (4-4-7) e ao Al-Ahli de Doha (4-2-9), que somam 15 
+  ('1995/96', 'Al-Gharafa') observacao '' -> 'a tabela da RSSSF (qat96, a única com a temporada) tem 71 dos 72 jogos: dá 16 jogos ao Al-Gharafa (4-4-7) e ao Al-Ahli de Doha (4-2-9), que somam 15 
+  ('1995/96', 'Al-Khor') observacao '' -> 'a tabela da RSSSF (qat96) dá ao Al-Taawon 12 pontos com 3-2-11 (11 pelas vitórias e empates): erro da tabela ou bônus, sem outra fonte'
+  ('2023/24', 'Al-Markhiya') situacao '' -> 'rebaixado'
+  ('2023/24', 'Al-Markhiya') observacao '' -> 'perdeu o playoff contra o Al-Shahania (2ª divisão), 1-3 em 05/05/2024 (RSSSF)'
+== partidas
+ jogos base 3606 nova 3606
+   2000-0003 data '1999-11-19' -> '' | Al-Rayyan x Al-Gharafa
+   2004-0008 gols_mandante '3' -> '2' | Al-Sadd x Al-Khor
+   2004-0008 resultado_especial 'awd' -> '' | Al-Sadd x Al-Khor
+   2010-0043 mandante 'Al-Sailiya' -> 'Al-Kharaitiyat' | Al-Kharaitiyat x Al-Sailiya
+   2010-0043 visitante 'Al-Kharaitiyat' -> 'Al-Sailiya' | Al-Kharaitiyat x Al-Sailiya
+   2011-0006 data '2010-09-15' -> '2010-11-14' | Al-Ahli de Doha x Al-Gharafa
+ campos mudados: {'gols_texto': 8, 'data': 2, 'observacao': 25, 'gols_mandante': 1, 'resultado_especial': 1, 'hora': 157, 'mandante': 1, 'visitante': 1, 'estadio': 255}
+ ids que mudaram de jogo: []
+== gols
+ gols base 8732 nova 8751
+   1997-0006 0 -> 2
+   1997-0007 0 -> 1
+   1997-0008 0 -> 2
+   1997-0009 0 -> 4
+   1997-0014 0 -> 4
+   1997-0015 0 -> 3
+   1997-0017 0 -> 1
+   2004-0008 0 -> 2
+ nomes que somem: 137  nomes novos: 15
+ tipos {'normal': 7673, 'penalti': 875, 'contra': 184} -> {'normal': 7692, 'penalti': 875, 'contra': 184}
+== artilheiros
+  - ('2002/03', 'Fabrice Akwa', '12')
+  - ('2005/06', 'Sebastián Súria', '19')
+  - ('2005/06', 'Younes Mahmoud', '19')
+  + ('2002/03', 'Rachid Rouki', '15')
+== varreduras no pacote novo
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Sadd', 'Al-Shamal') 2
+  mesmo mando repetido ('1999/00', 'Liga', '', 'Al-Rayyan', 'Al-Gharafa') 2
+  mesmo mando repetido ('2001/02', 'Liga', '', 'Al-Ahli de Doha', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2001/02', 'Liga', '', 'Al-Gharafa', 'Al-Markhiya') 2
+  mesmo mando repetido ('2001/02', 'Liga', '', 'Al-Arabi de Doha', 'Al-Markhiya') 2
+  mesmo mando repetido ('2001/02', 'Liga', '', 'Qatar SC', 'Al-Rayyan') 2
+  mesmo mando repetido ('2001/02', 'Liga', '', 'Al-Wakrah', 'Al-Markhiya') 2
+  mesmo mando repetido ('2001/02', 'Liga', '', 'Al-Sadd', 'Al-Khor') 2
+  mesmo mando repetido ('2002/03', 'Liga', '', 'Al-Arabi de Doha', 'Al-Rayyan') 2
+  mesmo mando repetido ('2002/03', 'Liga', '', 'Al-Sadd', 'Al-Markhiya') 2
+  mesmo mando repetido ('2002/03', 'Liga', '', 'Al-Khor', 'Al-Shamal') 2
+  mesmo mando repetido ('2002/03', 'Liga', '', 'Al-Sadd', 'Al-Wakrah') 2
+  mesmo mando repetido ('2002/03', 'Liga', '', 'Al-Khor', 'Qatar SC') 2
+  mesmo mando repetido ('2002/03', 'Liga', '', 'Al-Sadd', 'Al-Gharafa') 2
+  mesmo mando repetido ('2002/03', 'Liga', '', 'Al-Ahli de Doha', 'Al-Shamal') 2
+  mesmo mando repetido ('2002/03', 'Liga', '', 'Al-Rayyan', 'Al-Wakrah') 2
+  mesmo mando repetido ('2002/03', 'Liga', '', 'Al-Khor', 'Al-Markhiya') 2
+  mesmo mando repetido ('2002/03', 'Liga', '', 'Al-Arabi de Doha', 'Al-Gharafa') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Al-Khor', 'Qatar SC') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Al-Sailiya', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Al-Shamal', 'Al-Rayyan') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Al-Gharafa', 'Al-Shamal') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Al-Sadd', 'Al-Khor') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Qatar SC', 'Al-Sailiya') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Al-Arabi de Doha', 'Al-Khor') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Al-Sadd', 'Qatar SC') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Al-Rayyan', 'Al-Gharafa') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Al-Sailiya', 'Al-Wakrah') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Al-Gharafa', 'Qatar SC') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Al-Arabi de Doha', 'Al-Wakrah') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Al-Rayyan', 'Al-Khor') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Al-Wakrah', 'Qatar SC') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Al-Sadd', 'Al-Wakrah') 2
+  mesmo mando repetido ('2003/04', 'Liga', '', 'Al-Shamal', 'Al-Khor') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Rayyan', 'Al-Kharaitiyat') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Wakrah', 'Qatar SC') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Kharaitiyat', 'Al-Gharafa') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Khor', 'Qatar SC') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Ahli de Doha', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Sadd', 'Al-Shamal') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Rayyan', 'Al-Wakrah') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Rayyan', 'Al-Shamal') 3
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Kharaitiyat', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Sadd', 'Al-Wakrah') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Ahli de Doha', 'Qatar SC') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Kharaitiyat', 'Al-Khor') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Gharafa', 'Al-Shamal') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Ahli de Doha', 'Al-Wakrah') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Sadd', 'Qatar SC') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Arabi de Doha', 'Al-Rayyan') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Shamal', 'Al-Wakrah') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Qatar SC', 'Al-Kharaitiyat') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Khor', 'Al-Ahli de Doha') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Rayyan', 'Al-Sadd') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Gharafa', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Shamal', 'Al-Khor') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Wakrah', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Ahli de Doha', 'Al-Kharaitiyat') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Gharafa', 'Al-Sadd') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Rayyan', 'Qatar SC') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Shamal', 'Al-Ahli de Doha') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Wakrah', 'Al-Kharaitiyat') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Gharafa', 'Qatar SC') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Khor', 'Al-Rayyan') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Sadd', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Ahli de Doha', 'Al-Sadd') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Qatar SC', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Khor', 'Al-Wakrah') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Shamal', 'Al-Kharaitiyat') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Rayyan', 'Al-Gharafa') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Ahli de Doha', 'Al-Gharafa') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Khor', 'Al-Sadd') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Shamal', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Khor', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Gharafa', 'Al-Wakrah') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Rayyan', 'Al-Ahli de Doha') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Sadd', 'Al-Kharaitiyat') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Qatar SC', 'Al-Shamal') 2
+  mesmo mando repetido ('2004/05', 'Liga', '', 'Al-Gharafa', 'Al-Khor') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Sailiya', 'Qatar SC') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Khor', 'Al-Gharafa') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Shamal', 'Al-Rayyan') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Wakrah', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Rayyan', 'Al-Sailiya') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Ahli de Doha', 'Qatar SC') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Gharafa', 'Al-Shamal') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Khor', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Sadd', 'Al-Wakrah') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Sadd', 'Al-Sailiya') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Ahli de Doha', 'Al-Gharafa') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Arabi de Doha', 'Al-Shamal') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Wakrah', 'Qatar SC') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Khor', 'Al-Rayyan') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Sadd', 'Al-Ahli de Doha') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Gharafa', 'Al-Sailiya') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Rayyan', 'Al-Wakrah') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Sadd', 'Al-Shamal') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Qatar SC', 'Al-Khor') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Arabi de Doha', 'Al-Ahli de Doha') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Wakrah', 'Al-Sailiya') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Shamal', 'Qatar SC') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Khor', 'Al-Ahli de Doha') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Arabi de Doha', 'Al-Gharafa') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Rayyan', 'Al-Sadd') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Shamal', 'Al-Khor') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Wakrah', 'Al-Ahli de Doha') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Arabi de Doha', 'Al-Sailiya') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Sadd', 'Al-Gharafa') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Sailiya', 'Al-Khor') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Ahli de Doha', 'Al-Shamal') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Wakrah', 'Al-Gharafa') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Rayyan', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Sadd', 'Qatar SC') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Arabi de Doha', 'Qatar SC') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Ahli de Doha', 'Al-Sailiya') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Wakrah', 'Al-Shamal') 3
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Rayyan', 'Al-Gharafa') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Khor', 'Al-Wakrah') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Rayyan', 'Al-Ahli de Doha') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Arabi de Doha', 'Al-Sadd') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Qatar SC', 'Al-Rayyan') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Khor', 'Al-Sadd') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Shamal', 'Al-Sailiya') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Qatar SC', 'Al-Gharafa') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Qatar SC', 'Al-Wakrah') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Rayyan', 'Al-Gharafa') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Rayyan', 'Umm Salal') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Gharafa', 'Al-Shamal') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Ahli de Doha', 'Al-Shamal') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Wakrah', 'Umm Salal') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Arabi de Doha', 'Al-Shamal') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Sadd', 'Umm Salal') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Khor', 'Al-Shamal') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Gharafa', 'Al-Wakrah') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Rayyan', 'Al-Ahli de Doha') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Sadd', 'Al-Wakrah') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Arabi de Doha', 'Al-Gharafa') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Khor', 'Umm Salal') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Qatar SC', 'Al-Shamal') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Arabi de Doha', 'Al-Ahli de Doha') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Qatar SC', 'Al-Rayyan') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Khor', 'Al-Wakrah') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Ahli de Doha', 'Al-Gharafa') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Sadd', 'Al-Rayyan') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Shamal', 'Umm Salal') 3
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Umm Salal', 'Al-Ahli de Doha') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Shamal', 'Al-Sadd') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Khor', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Khor', 'Al-Rayyan') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Arabi de Doha', 'Al-Sadd') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Gharafa', 'Qatar SC') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Khor', 'Al-Gharafa') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Wakrah', 'Al-Rayyan') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Ahli de Doha', 'Qatar SC') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Umm Salal', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Qatar SC', 'Al-Sadd') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Umm Salal', 'Qatar SC') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Khor', 'Al-Ahli de Doha') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Shamal', 'Al-Rayyan') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Wakrah', 'Al-Ahli de Doha') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Gharafa', 'Al-Sadd') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Rayyan', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Shamal', 'Al-Wakrah') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Umm Salal', 'Al-Gharafa') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Khor', 'Al-Sadd') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Khor', 'Qatar SC') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Wakrah', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Ahli de Doha', 'Al-Sadd') 2
+  mesmo mando repetido ('2006/07', 'Liga', '', 'Al-Arabi de Doha', 'Qatar SC') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Sadd', 'Al-Khor') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Gharafa', 'Umm Salal') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Qatar SC', 'Al-Wakrah') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Rayyan', 'Al-Shamal') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Arabi de Doha', 'Al-Sailiya') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Gharafa', 'Al-Wakrah') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Sadd', 'Al-Shamal') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Umm Salal', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Rayyan', 'Al-Sailiya') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Shamal', 'Umm Salal') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Wakrah', 'Al-Sadd') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Qatar SC', 'Al-Sailiya') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Rayyan', 'Al-Khor') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Sailiya', 'Al-Gharafa') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Sadd', 'Al-Rayyan') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Umm Salal', 'Al-Rayyan') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Sadd', 'Al-Sailiya') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Shamal', 'Qatar SC') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Umm Salal', 'Al-Sadd') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Rayyan', 'Al-Wakrah') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Arabi de Doha', 'Al-Shamal') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Khor', 'Umm Salal') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Arabi de Doha', 'Al-Rayyan') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Umm Salal', 'Al-Sailiya') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Qatar SC', 'Umm Salal') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Khor', 'Qatar SC') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Gharafa', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Khor', 'Al-Shamal') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Arabi de Doha', 'Qatar SC') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Umm Salal', 'Al-Wakrah') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Wakrah', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Khor', 'Al-Gharafa') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Khor', 'Al-Sailiya') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Gharafa', 'Qatar SC') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Sailiya', 'Al-Wakrah') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Shamal', 'Al-Gharafa') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Sadd', 'Qatar SC') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Khor', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Wakrah', 'Al-Shamal') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Qatar SC', 'Al-Rayyan') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Gharafa', 'Al-Sadd') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Sailiya', 'Al-Shamal') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Khor', 'Al-Wakrah') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Gharafa', 'Al-Rayyan') 2
+  mesmo mando repetido ('2007/08', 'Liga', '', 'Al-Sadd', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Sailiya', 'Al-Rayyan') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Qatar SC', 'Al-Khor') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Sadd', 'Al-Kharaitiyat') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Arabi de Doha', 'Umm Salal') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Gharafa', 'Al-Wakrah') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Qatar SC', 'Al-Sailiya') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Rayyan', 'Al-Khor') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Rayyan', 'Qatar SC') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Sadd', 'Al-Gharafa') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Wakrah', 'Al-Sailiya') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Gharafa', 'Al-Kharaitiyat') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Wakrah', 'Qatar SC') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Sailiya', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Gharafa', 'Umm Salal') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Rayyan', 'Al-Gharafa') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Wakrah', 'Umm Salal') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Gharafa', 'Al-Sailiya') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Qatar SC', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Sadd', 'Al-Sailiya') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Qatar SC', 'Al-Kharaitiyat') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Gharafa', 'Al-Khor') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Arabi de Doha', 'Al-Kharaitiyat') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Khor', 'Al-Sailiya') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Umm Salal', 'Al-Sadd') 3
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Qatar SC', 'Al-Gharafa') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Sadd', 'Al-Wakrah') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Kharaitiyat', 'Umm Salal') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Gharafa', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Umm Salal', 'Al-Sailiya') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Wakrah', 'Al-Kharaitiyat') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Khor', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Umm Salal', 'Al-Khor') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Arabi de Doha', 'Al-Rayyan') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Sadd', 'Qatar SC') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Rayyan', 'Al-Kharaitiyat') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Khor', 'Al-Sadd') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Qatar SC', 'Umm Salal') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Kharaitiyat', 'Al-Sailiya') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Khor', 'Al-Wakrah') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Sadd', 'Al-Arabi de Doha') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Arabi de Doha', 'Al-Wakrah') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Rayyan', 'Umm Salal') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Khor', 'Al-Kharaitiyat') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Sadd', 'Al-Rayyan') 2
+  mesmo mando repetido ('2008/09', 'Liga', '', 'Al-Rayyan', 'Al-Wakrah') 2
+  mesmo mando repetido ('2011/12', 'Liga', '', 'Al-Rayyan', 'Qatar SC') 2
+  mesmo mando repetido ('2014/15', 'Liga', '', 'El Jaish', 'Al-Shamal') 2

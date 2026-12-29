@@ -513,3 +513,19 @@ Oceania 18, CONCACAF 6.
 `achados.csv` em 26/12 (5): 3267 achados, 758 abertos (64 altos, 306 médios, 388 baixos), 2032 corrigidos, 477
 `nao-e-erro`. Abertos por dono: América do Sul 270, Brasil 169, Europa 140, banco e painel 83, Ásia 52, África 20,
 Oceania 18, CONCACAF 6.
+
+## 25. Ásia (2º parecer de 26/12) e Brasil (6121ddd97 e lotes 1 a 4): reconferências de 29/12/2026
+
+- **Ásia (AS10 a AS12):** 52 ids: 48 corrigidos, 4 abertos baixos; nenhuma regressão; D-249 a D-253 aplicadas. qat, ksa,
+  uae, aus, uzb, tha, irn, mas e kor recarregam. chn-1 espera: altos novos RC5-337 a 339 (rebaixados de 1977, 1984 e 1963).
+  Novos RC5-337 a 354 (3 altos, 2 médios).
+- **Brasil (BR11 a BR15):** 169 ids contra dfd9b513: 83 corrigidos, 83 abertos, 3 `nao-e-erro`. RC5-269, 270, 273 e 241
+  (D-254) certos; decisões D-177 a D-194 aplicadas, menos D-187 e D-192 (lote 5). Regressões: RC5-360 (RN 1950, um ajuste
+  verdadeiro tirado pelo RC5-270) e RC5-367 (RO 2003, -3 do CFA sem texto). Novos RC5-355 a 371 (5 médios). Recarregam
+  25 estaduais, A2 e Série C pelo 6121ddd97; RN e RO esperam.
+- **Decisão:** D-256 (PI 2016: 3-1 de campo com a nota e o -3 do Altos).
+- Recados: 29/12 à Ásia, ao Brasil e ao agente 1. Roteiros: `revisao/RC6/brutos/brief-as-29-12.md` e `brief-br-29-12.md`.
+
+`achados.csv` em 29/12: 3302 achados, 659 abertos (63 altos, 248 médios, 348 baixos), 2163 corrigidos, 480 `nao-e-erro`.
+Abertos por dono: América do Sul 270, Europa 140, Brasil 100, banco e painel 83, Ásia 22, África 20, Oceania 18,
+CONCACAF 6.

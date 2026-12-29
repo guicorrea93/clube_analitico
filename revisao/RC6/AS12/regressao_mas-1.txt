@@ -1,0 +1,31 @@
+### mas-1: 68f1a4f59 -> a13bc84eb
+  edicoes: 44 -> 44
+  partidas: 4427 -> 4427
+  classificacao_final: 550 -> 550
+  gols: 6741 -> 6741
+  artilheiros: 18 -> 18
+  clubes: 42 -> 42
+  cartoes: 0 -> 0
+  fases: 44 -> 44
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+   publico: 2   ex: 2009-0070: '30' -> '30000'; 2009-0081: '15' -> '15000'
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+
+## artilheiros
+  ~ ('2023', 'Ayron del Valle') {'temporada': '2023', 'jogador': 'Ayron del Valle', 'clube': 'Selangor', 'gols': '22', 'fonte': 'soma dos gols com autor (625 de 625)'} -> {'temporada': '2023', 'jogador': 'Ayron del Valle', 'clube': 'Selangor', 'gols': '23', 'fonte': 'Wikipédia en (2023 Malaysia Super League, Top goalscorers, pela lista da MFL) e Wikipédia ms (Liga Super Malaysia 2023 e Liga Super Malaysia, Penjaring Terbanyak)'}
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

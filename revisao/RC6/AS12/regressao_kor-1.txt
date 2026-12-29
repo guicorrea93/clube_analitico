@@ -1,0 +1,30 @@
+### kor-1: 92a877e96 -> bf9fb8f96
+  edicoes: 44 -> 44
+  partidas: 7391 -> 7391
+  classificacao_final: 463 -> 463
+  gols: 18659 -> 18659
+  artilheiros: 44 -> 44
+  clubes: 26 -> 26
+  cartoes: 25492 -> 25492
+  fases: 90 -> 90
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+   rodada: 1528   ex: 1985-0048: '12' -> '13'; 1985-0049: '' -> '13'; 1985-0050: '' -> '13'
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+
+## artilheiros
+
+## clubes: sumidos [] novos []
+
+## cartões 25492 -> 25492

@@ -1,0 +1,35 @@
+### aus-1: ad8f8620b -> 8a0cad34d
+  edicoes: 49 -> 49
+  partidas: 8384 -> 8384
+  classificacao_final: 643 -> 643
+  gols: 19001 -> 19001
+  artilheiros: 44 -> 44
+  clubes: 55 -> 55
+  cartoes: 11503 -> 11400
+  fases: 221 -> 221
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+   observacao: 4   ex: 1984-0034: '' -> 'o ozfootball repete a linha de gols do adversário no Footscr'; 199293-0065: '' -> 'o ozfootball repete a linha de gols do adversário no Parrama'; 199394-0036: '' -> 'o ozfootball dá o minuto 0 no gol de McFadden: fica sem minu'
+   estadio: 1   ex: 201314-0090: 'TBC' -> ''
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+  1984: autor 869->867
+  1992/93: autor 552->551
+  1993/94: autor 509->508
+  2013/14: estadio 139->138
+
+## artilheiros
+
+## clubes: sumidos [] novos []
+
+## cartões 11503 -> 11400

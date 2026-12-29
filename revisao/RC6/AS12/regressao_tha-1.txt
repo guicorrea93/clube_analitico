@@ -1,0 +1,31 @@
+### tha-1: 442788e34 -> 10d57db5e
+  edicoes: 29 -> 29
+  partidas: 5867 -> 5867
+  classificacao_final: 441 -> 441
+  gols: 10334 -> 10334
+  artilheiros: 32 -> 32
+  clubes: 54 -> 54
+  cartoes: 0 -> 0
+  fases: 31 -> 31
+
+## edições: campeão/vice/num_clubes/pontos/formato mudados
+
+## classificação mudada
+
+## partidas: ids sumidos 0, ids novos 0
+  campos mudados nos ids comuns:
+   publico: 1   ex: 202122-0095: '10888' -> '1088'
+   observacao: 1   ex: 202122-0095: '' -> 'público da Wikipédia en; o site oficial dá 10888'
+  ids que mudaram de jogo (clubes diferentes): 0 []
+  mandos invertidos: 0
+  placares mudados (sem inversão): 0
+  datas: perderam 0, mudaram 0, ganharam 0
+    perderam por temporada: {}
+
+## por edição: jogos | gols | gols com autor | datas vazias | hora | estadio | publico (base -> alvo)
+
+## artilheiros
+
+## clubes: sumidos [] novos []
+
+## cartões 0 -> 0

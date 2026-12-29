@@ -1,0 +1,640 @@
+
+######## bra-sc-1 (atual 6121ddd97 x dfd9b513)
+  [edicoes.csv] 102 -> 102 linhas
+    1927 ano_fim: '1927' -> '1928'
+    1929 ano_fim: '1929' -> '1930'
+    1930 ano_fim: '1930' -> '1931'
+    1931 ano_fim: '1931' -> '1932'
+    1931 vice: 'Atlético Catarinense de Florianópolis' -> 'Caxias-SC'
+    1932 ano_fim: '1932' -> '1933'
+    1937 ano_fim: '1937' -> '1938'
+    1938 ano_fim: '1938' -> '1939'
+    1939 ano_fim: '1939' -> '1940'
+    1944 ano_fim: '1944' -> '1945'
+    1947 ano_fim: '1947' -> '1948'
+    1948 ano_fim: '1948' -> '1949'
+    1949 ano_fim: '1949' -> '1950'
+    1950 ano_fim: '1950' -> '1951'
+    1951 ano_fim: '1951' -> '1952'
+    1952 ano_fim: '1952' -> '1953'
+    1954 ano_fim: '1954' -> '1955'
+    1956 ano_fim: '1956' -> '1957'
+    1957 ano_fim: '1957' -> '1958'
+    1958 ano_fim: '1958' -> '1959'
+    1959 ano_fim: '1959' -> '1960'
+    1960 ano_fim: '1960' -> '1961'
+    1961 ano_fim: '1961' -> '1962'
+    1962 ano_fim: '1962' -> '1963'
+    1963 ano_fim: '1963' -> '1964'
+    1964 ano_fim: '1964' -> '1965'
+    1965 ano_fim: '1965' -> '1966'
+    1966 ano_fim: '1966' -> '1967'
+    1974 ano_fim: '1974' -> '1975'
+    1980 ano_fim: '1980' -> '1981'
+  [classificacao_final.csv] 1071 -> 1071 linhas
+    1931 clubes: saíram ['Blumenau'] entraram ['Brasil de Tijucas']
+    1931: Caxias-SC pos 3->2 sit ''->'vice' pts 0->0 j 1->1; Atlético Catarinense de Florianópolis pos 2->4 sit 'vice'->'' pts 2->2 j 2->2
+    2000: Marcílio Dias pos 2->2 sit 'vice'->'vice' pts 43->46 j 26->26; Fraiburgo pos 5->5 sit ''->'' pts 35->32 j 22->22
+    2008: Avaí pos 3->3 sit ''->'' pts 46->46 j 22->22; Hermann Aichinger pos 8->8 sit ''->'' pts 25->25 j 22->22
+  [partidas.csv] 10376 -> 10376 linhas
+    jogo SAIU/mudou: ('1931', '1931-12-20', 'Blumenau', 'Atlético Catarinense de Florianópolis')
+    jogo ENTROU/mudou: ('1931', '1931-12-20', 'Brasil de Tijucas', 'Atlético Catarinense de Florianópolis')
+    1931-0001: mandante 'Blumenau'->'Brasil de Tijucas'
+    2000-0016: gols_visitante '2'->'0'; resultado_especial ''->'awd'; observacao ''->'resultado 1-0 dado no tribunal (o jogo terminou 1-2)'
+    2008-0094: gols_visitante '2'->'3'; resultado_especial ''->'awd'; observacao ''->'resultado 0-3 dado no tribunal (o jogo terminou 0-2)'
+    (+8 jogos só com observação/fonte/hora/estádio/público)
+  [clubes.csv] 125 -> 125 linhas
+    linhas que saíram 1, entraram 1
+      - ('Brasil de Tijucas', 'SC', 'Tijucas', 'BRA', 'rsssf:Brasil:1930|rsssf:Brasil/T:1932')
+      + ('Brasil de Tijucas', 'SC', 'Tijucas', 'BRA', 'rsssf:Brasil:1930-1931|rsssf:Brasil/T:1932')
+
+######## bra-sp-1 (atual 6121ddd97 x dfd9b513)
+  [edicoes.csv] 135 -> 135 linhas
+    1918 ano_fim: '1918' -> '1919'
+    1922 ano_fim: '1922' -> '1923'
+    1924 ano_fim: '1924' -> '1925'
+    1927 APEA ano_fim: '1927' -> '1928'
+    1930 ano_fim: '1930' -> '1931'
+    1931 ano_fim: '1931' -> '1932'
+    1935 APEA ano_fim: '1935' -> '1936'
+    1936 LPF ano_fim: '1936' -> '1937'
+    1938 ano_fim: '1938' -> '1939'
+    1939 ano_fim: '1939' -> '1940'
+    1947 ano_fim: '1947' -> '1948'
+    1950 ano_fim: '1950' -> '1951'
+    1951 ano_fim: '1951' -> '1952'
+    1952 ano_fim: '1952' -> '1953'
+    1953 ano_fim: '1953' -> '1954'
+    1954 ano_fim: '1954' -> '1955'
+    1955 ano_fim: '1955' -> '1956'
+    1956 ano_fim: '1956' -> '1957'
+    1957 ano_fim: '1957' -> '1958'
+    1959 ano_fim: '1959' -> '1960'
+    1978 ano_fim: '1978' -> '1979'
+    1979 ano_fim: '1979' -> '1980'
+  [classificacao_final.csv] 1899 -> 1899 linhas
+    2008: São Paulo pos 4->3 sit ''->'' pts 38->41 j 21->21; Guaratinguetá pos 3->4 sit ''->'' pts 40->40 j 21->21
+  [partidas.csv] 21849 -> 21849 linhas
+    (+3 jogos só com observação/fonte/hora/estádio/público)
+
+######## bra-pa-1 (atual 6121ddd97 x dfd9b513)
+  [edicoes.csv] 114 -> 114 linhas
+    1920 ano_fim: '1920' -> '1921'
+    1921 ano_fim: '1921' -> '1922'
+    1938 ano_fim: '1938' -> '1939'
+    1939 ano_fim: '1939' -> '1940'
+    1952 ano_fim: '1952' -> '1953'
+    1956 ano_fim: '1956' -> '1957'
+    1970 ano_fim: '1970' -> '1971'
+    1989 ano_fim: '1989' -> '1990'
+  [classificacao_final.csv] 721 -> 721 linhas
+    1988: Tuna Luso pos 1->1 sit 'campeao'->'campeao' pts 39->41 j 24->25; Paysandu pos 2->2 sit 'vice'->'vice' pts 36->36 j 22->25; Remo pos 3->3 sit ''->'' pts 34->36 j 24->25; Pinheirense pos 4->4 sit ''->'' pts 12->14 j 20->21
+    2006: Castanhal pos 4->4 sit ''->'' pts 44->46 j 24->24; Tiradentes-PA pos 13->13 sit 'rebaixado'->'rebaixado' pts 4->3 j 9->9
+    2012: Tuna Luso pos 4->3 sit ''->'' pts 35->35 j 23->23; Águia pos 5->4 sit ''->'' pts 34->34 j 22->22; São Francisco-PA pos 3->5 sit ''->'' pts 36->34 j 25->23; São Raimundo-PA pos 8->7 sit ''->'' pts 13->15 j 12->14; Independente Tucuruí pos 7->8 sit ''->'' pts 14->14 j 14->14
+  [partidas.csv] 4661 -> 4664 linhas
+    jogo SAIU/mudou: ('1970', '1970-10-07', 'Paysandu', 'Sacramenta')
+    jogo SAIU/mudou: ('1970', '1970-10-07', 'Combatentes', 'Sporting-PA')
+    jogo SAIU/mudou: ('1970', '1970-10-07', 'Remo', 'Sporting-PA')
+    jogo SAIU/mudou: ('1970', '1970-10-07', 'Remo', 'Sacramenta')
+    jogo SAIU/mudou: ('1970', '1970-10-07', 'Paysandu', 'Sporting-PA')
+    jogo SAIU/mudou: ('1970', '1970-12-23', 'Sporting-PA', 'Júlio César')
+    jogo SAIU/mudou: ('1970', '1970-12-23', 'Sport Belém', 'Júlio César')
+    jogo SAIU/mudou: ('1981', '1981-11-15', 'Tuna Luso', 'Pinheirense')
+    jogo SAIU/mudou: ('1982', '1982-08-15', 'Tuna Luso', 'Sport Belém')
+    jogo SAIU/mudou: ('1982', '1982-08-15', 'Sport Belém', 'Izabelense')
+    jogo SAIU/mudou: ('1982', '1982-08-15', 'Tiradentes-PA', 'Pinheirense')
+    jogo SAIU/mudou: ('1993', '1993-07-05', 'Independente Tucuruí', 'Santa Rosa')
+    jogo SAIU/mudou: ('1993', '1993-07-14', 'Independente Tucuruí', 'Marituba')
+    jogo SAIU/mudou: ('2012', '2012-03-04', 'São Francisco-PA', 'Remo')
+    jogo SAIU/mudou: ('2012', '2012-03-11', 'São Francisco-PA', 'Águia')
+    jogo ENTROU/mudou: ('1970', '', 'Paysandu', 'Sacramenta')
+    jogo ENTROU/mudou: ('1970', '', 'Combatentes', 'Sporting-PA')
+    jogo ENTROU/mudou: ('1970', '', 'Remo', 'Sporting-PA')
+    jogo ENTROU/mudou: ('1970', '', 'Remo', 'Sacramenta')
+    jogo ENTROU/mudou: ('1970', '', 'Paysandu', 'Sporting-PA')
+    jogo ENTROU/mudou: ('1970', '', 'Sporting-PA', 'Júlio César')
+    jogo ENTROU/mudou: ('1970', '', 'Sport Belém', 'Júlio César')
+    jogo ENTROU/mudou: ('1981', '', 'Tuna Luso', 'Pinheirense')
+    jogo ENTROU/mudou: ('1982', '', 'Tuna Luso', 'Sport Belém')
+    jogo ENTROU/mudou: ('1982', '', 'Sport Belém', 'Izabelense')
+    jogo ENTROU/mudou: ('1982', '', 'Tiradentes-PA', 'Pinheirense')
+    jogo ENTROU/mudou: ('1988', '1988-11-03', 'Paysandu', 'Remo')
+    jogo ENTROU/mudou: ('1988', '1988-11-09', 'Paysandu', 'Pinheirense')
+    jogo ENTROU/mudou: ('1988', '1988-11-17', 'Paysandu', 'Tuna Luso')
+    jogo ENTROU/mudou: ('1993', '', 'Independente Tucuruí', 'Santa Rosa')
+    jogo ENTROU/mudou: ('1993', '', 'Independente Tucuruí', 'Marituba')
+    jogo ENTROU/mudou: ('2012', '2012-03-04', 'São Raimundo-PA', 'Remo')
+    jogo ENTROU/mudou: ('2012', '2012-03-11', 'São Raimundo-PA', 'Águia')
+    1970-0022: data '1970-10-07'->''
+    1970-0023: data '1970-10-07'->''
+    1970-0024: data '1970-10-07'->''
+    1970-0025: data '1970-10-07'->''
+    1970-0026: data '1970-10-07'->''
+    1970-0039: data '1970-12-23'->''
+    1970-0040: data '1970-12-23'->''
+    1981-0063: data '1981-11-15'->''
+    1982-0019: data '1982-08-15'->''
+    1982-0020: data '1982-08-15'->''
+    1982-0021: data '1982-08-15'->''
+    1988-0085: data '1988-11-06'->'1988-11-03'; mandante 'Tuna Luso'->'Paysandu'; visitante 'Pinheirense'->'Remo'; gols_mandante '2'->''; gols_visitante '1'->''; resultado_especial ''->'awd'; gols_texto '[Nov 9] Paysandu n/p Pinheirense [points awarded to Pinheirense]'->''; observacao ''->'W.O.: vitória do Remo; p
+    1988-0086: data '1988-11-13'->'1988-11-06'; visitante 'Remo'->'Pinheirense'; gols_mandante '0'->'2'
+    1993-0062: data '1993-07-05'->''
+    1993-0070: data '1993-07-14'->''
+    2006-0028: gols_mandante '2'->'1'; gols_visitante '2'->'0'; resultado_especial ''->'awd'; observacao ''->'resultado 1-0 dado no tribunal (o jogo terminou 2-2)'
+    2012-0070: mandante 'São Francisco-PA'->'São Raimundo-PA'
+    2012-0073: mandante 'São Francisco-PA'->'São Raimundo-PA'
+    (+9 jogos só com observação/fonte/hora/estádio/público)
+    id novo 1988-0088
+    id novo 1988-0087
+    id novo 1988-0089
+    datas vazias 165 -> 178
+  [gols.csv] 3593 -> 3589 linhas
+    linhas que saíram 7, entraram 3
+      - ('1983-0065', 'Remo', 'unknown date', '', '', 'normal', 'RSSSF')
+      - ('1988-0084', 'Remo', 'Nov', '3', '', 'normal', 'RSSSF')
+      - ('1988-0086', 'Remo', 'Nov', '17', '', 'normal', 'RSSSF')
+      - ('1993-0061', 'Remo', 'unknown date', '', '', 'normal', 'RSSSF')
+      + ('2004-0023', 'Bragantino-PA', 'M rcio Roberto', '', '', 'penalti', 'RSSSF')
+      + ('2004-0027', 'Sport Belém', 'Waldir', '', '', 'penalti', 'RSSSF')
+      + ('2004-0030', 'Vila Rica', 'Sinval', '', '', 'penalti', 'RSSSF')
+
+######## bra-al-1 (atual 6121ddd97 x dfd9b513)
+  [edicoes.csv] 105 -> 105 linhas
+    1947 ano_fim: '1947' -> '1948'
+  [classificacao_final.csv] 414 -> 414 linhas
+    1927: CRB pos 1->1 sit 'campeao'->'campeao' pts 11->10 j 6->6; Uruguai pos 6->6 sit ''->'' pts 3->4 j 6->6
+    2004: Capela pos 8->8 sit 'rebaixado'->'rebaixado' pts 4->5 j 14->14
+  [partidas.csv] 3927 -> 3928 linhas
+    jogo SAIU/mudou: ('1997', '1997-05-18', 'CSA', 'Miguelense')
+    jogo SAIU/mudou: ('1997', '1997-05-18', 'Dínamo EC-AL', 'Comercial-AL')
+    jogo SAIU/mudou: ('1997', '1997-05-11', 'ASA', 'Capela')
+    jogo ENTROU/mudou: ('1988', '1988-10-16', 'Penedense', 'Ferroviário-AL')
+    jogo ENTROU/mudou: ('1997', '1997-05-21', 'CSA', 'Miguelense')
+    jogo ENTROU/mudou: ('1997', '1997-05-21', 'Dínamo EC-AL', 'Comercial-AL')
+    jogo ENTROU/mudou: ('1997', '1997-05-14', 'ASA', 'Capela')
+    1927-0015: gols_mandante '0'->''; gols_visitante '0'->''; resultado_especial ''->'awd'; observacao ''->'W.O.: vitória do Uruguai; pontos dados fora de campo; placar de campo 0-0; awd to Uruguai'
+    1988-0172: mandante 'Capelense-AL'->'Penedense'; visitante 'São Domingos'->'Ferroviário-AL'; gols_mandante '0'->''; gols_visitante '1'->''; resultado_especial ''->'n/p'
+    1988-0173: mandante 'CSA'->'Capelense-AL'; visitante 'CRB'->'São Domingos'; gols_visitante '0'->'1'
+    1988-0174: fase 'Fase final'->'2º Turno'; data '1988-06-16'->'1988-10-16'; mandante 'Comercial-AL'->'CSA'; visitante 'São Domingos'->'CRB'; gols_mandante '1'->'0'; gols_visitante '1'->'0'
+    1988-0175: mandante 'ASA'->'Comercial-AL'; visitante 'CSE'->'São Domingos'
+    1988-0176: data '1988-06-19'->'1988-06-16'; mandante 'São Domingos'->'ASA'; visitante 'ASA'->'CSE'; gols_mandante '0'->'1'; gols_visitante '0'->'1'
+    1988-0177: mandante 'Comercial-AL'->'São Domingos'; visitante 'CSE'->'ASA'; gols_mandante '1'->'0'; gols_visitante '1'->'0'
+    1988-0178: data '1988-06-22'->'1988-06-19'; mandante 'CSE'->'Comercial-AL'; visitante 'São Domingos'->'CSE'
+    1988-0179: mandante 'ASA'->'CSE'; visitante 'Comercial-AL'->'São Domingos'; gols_visitante '0'->'1'
+    1988-0180: data '1988-06-26'->'1988-06-22'; mandante 'São Domingos'->'ASA'; gols_mandante '2'->'1'; gols_visitante '1'->'0'
+    1988-0181: mandante 'CSE'->'São Domingos'; visitante 'ASA'->'Comercial-AL'; gols_mandante '1'->'2'; gols_visitante '0'->'1'
+    1988-0182: data '1988-06-29'->'1988-06-26'; mandante 'Comercial-AL'->'CSE'; gols_mandante '0'->'1'; gols_visitante '1'->'0'
+    1988-0183: data '1988-06-30'->'1988-06-29'; mandante 'São Domingos'->'Comercial-AL'; visitante 'CSE'->'ASA'; gols_mandante '1'->'0'
+    1988-0184: data '1988-07-03'->'1988-06-30'; mandante 'ASA'->'São Domingos'; visitante 'São Domingos'->'CSE'
+    1988-0185: mandante 'CSE'->'ASA'; visitante 'Comercial-AL'->'São Domingos'; gols_mandante '0'->'1'; gols_visitante '0'->'1'
+    1988-0186: data '1988-10-20'->'1988-07-03'; mandante 'CSA'->'CSE'; visitante 'CSE'->'Comercial-AL'; gols_mandante '2'->'0'; gols_visitante '1'->'0'
+    1988-0187: mandante 'São Domingos'->'CSA'; visitante 'CRB'->'CSE'; gols_mandante '4'->'2'
+    1988-0188: data '1988-10-23'->'1988-10-20'; mandante 'CSA'->'São Domingos'; gols_mandante '1'->'4'; gols_visitante '0'->'1'
+    1988-0189: mandante 'CSE'->'CSA'; visitante 'São Domingos'->'CRB'; gols_mandante '2'->'1'; gols_visitante '1'->'0'
+    1988-0190: data '1988-10-26'->'1988-10-23'; mandante 'CRB'->'CSE'; visitante 'CSE'->'São Domingos'; gols_mandante '1'->'2'; gols_visitante '0'->'1'
+    1988-0191: mandante 'São Domingos'->'CRB'; visitante 'CSA'->'CSE'; gols_mandante '0'->'1'; gols_visitante '1'->'0'
+    1988-0192: data '1988-10-30'->'1988-10-26'; mandante 'CRB'->'São Domingos'; visitante 'São Domingos'->'CSA'; gols_mandante '1'->'0'; gols_visitante '0'->'1'
+    1988-0193: mandante 'CSE'->'CRB'; visitante 'CSA'->'São Domingos'; gols_mandante '2'->'1'; gols_visitante '1'->'0'; gols_texto '[Nov 2] CSE - CRB [Nov 2] CSA - São Domingos [Nov 6] São Domingos - CSE [Nov 6] CSA - CRB'->''
+    1988-0194: data '1988-11-10'->'1988-10-30'; mandante 'ASA'->'CSE'; visitante 'CSE'->'CSA'; gols_visitante '2'->'1'; gols_texto ''->'[Nov 2] CSE - CRB [Nov 2] CSA - São Domingos [Nov 6] São Domingos - CSE [Nov 6] CSA - CRB'
+    1988-0195: mandante 'São Domingos'->'ASA'; visitante 'CSA'->'CSE'; gols_mandante '0'->'2'; gols_visitante '1'->'2'
+    1988-0196: data '1988-11-13'->'1988-11-10'; mandante 'CSE'->'São Domingos'; visitante 'São Domingos'->'CSA'; gols_mandante '1'->'0'; gols_visitante '3'->'1'
+    1988-0197: mandante 'CSA'->'CSE'; visitante 'ASA'->'São Domingos'; gols_visitante '1'->'3'
+    1988-0198: data '1988-11-17'->'1988-11-13'; visitante 'CSE'->'ASA'; gols_mandante '5'->'1'; gols_visitante '2'->'1'
+    1988-0199: mandante 'ASA'->'CSA'; visitante 'São Domingos'->'CSE'; gols_mandante '2'->'5'
+    1988-0200: data '1988-11-20'->'1988-11-17'; mandante 'CSE'->'ASA'; visitante 'CSA'->'São Domingos'; gols_mandante '1'->'2'
+    1988-0201: mandante 'São Domingos'->'CSE'; visitante 'ASA'->'CSA'; gols_visitante '0'->'2'
+    1988-0202: data '1988-11-23'->'1988-11-20'; mandante 'CSE'->'São Domingos'; gols_mandante '2'->'1'; gols_visitante '2'->'0'
+    1988-0203: mandante 'CSA'->'CSE'; visitante 'São Domingos'->'ASA'; gols_visitante '1'->'2'
+    1988-0204: data '1988-11-27'->'1988-11-23'; mandante 'São Domingos'->'CSA'; visitante 'CSE'->'São Domingos'; gols_mandante ''->'2'; gols_visitante ''->'1'; resultado_especial 'awd'->''; observacao 'W.O.: vitória do São Domingos'->''
+    1988-0205: mandante 'ASA'->'São Domingos'; visitante 'CSA'->'CSE'; gols_mandante '2'->''; gols_visitante '2'->''; resultado_especial ''->'awd'; observacao ''->'W.O.: vitória do São Domingos'
+    1997-0073: data '1997-05-18'->'1997-05-21'
+    1997-0074: data '1997-05-18'->'1997-05-21'
+    1997-0087: data '1997-05-11'->'1997-05-14'
+    (+1 jogos só com observação/fonte/hora/estádio/público)
+    id novo 1988-0206
+  [gols.csv] 2918 -> 2918 linhas
+    linhas que saíram 7, entraram 7
+      - ('2005-0035', 'Dimensão Saúde', 'Rodrigo)', '', '', 'normal', 'RSSSF')
+      - ('2009-0007', 'ASA', 'Alex Pedroso(2)', '', '', 'normal', 'RSSSF')
+      - ('2009-0007', 'ASA', 'Alex Pedroso(2)', '87', '', 'normal', 'RSSSF')
+      - ('2009-0090', 'Capelense-AL', 'Marcelo Fumaça(2)', '', '', 'normal', 'RSSSF')
+      + ('2005-0035', 'Dimensão Saúde', 'Rodrigo', '', '', 'normal', 'RSSSF')
+      + ('2009-0007', 'ASA', 'Alex Pedroso', '', '', 'normal', 'RSSSF')
+      + ('2009-0007', 'ASA', 'Alex Pedroso', '87', '', 'normal', 'RSSSF')
+      + ('2009-0090', 'Capelense-AL', 'Marcelo Fumaça', '', '', 'normal', 'RSSSF')
+
+######## bra-am-1 (atual 6121ddd97 x dfd9b513)
+  [edicoes.csv] 110 -> 110 linhas
+    1958 ano_fim: '1958' -> '1959'
+    1963 ano_fim: '1963' -> '1964'
+    1964 ano_fim: '1964' -> '1965'
+    1965 ano_fim: '1965' -> '1966'
+    1966 ano_fim: '1966' -> '1967'
+    1967 ano_fim: '1967' -> '1968'
+  [classificacao_final.csv] 534 -> 534 linhas
+    1977: Libermorro pos 6->6 sit ''->'' pts 2->4 j 15->15
+    2009: Rio Negro-AM pos 10->10 sit 'rebaixado'->'rebaixado' pts 6->7 j 13->13
+    2010: Sul América pos 7->7 sit ''->'' pts 17->16 j 13->13; CDC da Amazônia pos 9->9 sit 'rebaixado'->'rebaixado' pts 10->13 j 13->13
+  [partidas.csv] 3755 -> 3755 linhas
+    2007-0041: resultado_especial ''->'awd'; observacao 'placar da RSSSF 0-1 corrigido pelo ogol (fecha com a tabela publicada)'->'resultado 1-0 dado no tribunal (o jogo terminou 0-1)'
+    (+2 jogos só com observação/fonte/hora/estádio/público)
+
+######## bra-ba-1 (atual 6121ddd97 x dfd9b513)
+  [edicoes.csv] 122 -> 122 linhas
+    1919 ano_fim: '1919' -> '1920'
+    1924 ano_fim: '1924' -> '1925'
+    1925 ano_fim: '1925' -> '1926'
+    1926 ano_fim: '1926' -> '1927'
+    1927 ano_fim: '1927' -> '1928'
+    1928 ano_fim: '1928' -> '1929'
+    1929 ano_fim: '1929' -> '1930'
+    1933 ano_fim: '1933' -> '1934'
+    1935 ano_fim: '1935' -> '1936'
+    1937 ano_fim: '1937' -> '1938'
+    1939 ano_fim: '1939' -> '1940'
+    1941 ano_fim: '1941' -> '1942'
+    1943 ano_fim: '1943' -> '1944'
+    1945 ano_fim: '1945' -> '1946'
+    1946 ano_fim: '1946' -> '1947'
+    1947 ano_fim: '1947' -> '1948'
+    1948 ano_fim: '1948' -> '1949'
+    1951 ano_fim: '1951' -> '1952'
+    1952 ano_fim: '1952' -> '1953'
+    1953 ano_fim: '1953' -> '1954'
+    1954 ano_fim: '1954' -> '1955'
+    1955 ano_fim: '1955' -> '1956'
+    1957 ano_fim: '1957' -> '1958'
+    1958 ano_fim: '1958' -> '1959'
+    1959 ano_fim: '1959' -> '1960'
+    1960 ano_fim: '1960' -> '1961'
+    1961 ano_fim: '1961' -> '1962'
+    1962 ano_fim: '1962' -> '1963'
+    1963 ano_fim: '1963' -> '1964'
+    1964 ano_fim: '1964' -> '1965'
+    1965 ano_fim: '1965' -> '1966'
+    1966 ano_fim: '1966' -> '1967'
+    1967 ano_fim: '1967' -> '1968'
+  [classificacao_final.csv] 1061 -> 1061 linhas
+    1951: Guarany-BA pos 6->6 sit ''->'' pts 10->12 j 18->18
+    1965: Botafogo-BA pos 2->2 sit 'vice'->'vice' pts 24->26 j 20->20
+  [partidas.csv] 8635 -> 8635 linhas
+    (+1 jogos só com observação/fonte/hora/estádio/público)
+  [gols.csv] 3170 -> 3170 linhas
+    linhas que saíram 61, entraram 61
+      - ('2009-0007', 'Feirense', 'Ricardinho/PEN', '52', '', 'normal', 'RSSSF')
+      - ('2009-0007', 'Feirense', 'Ricardinho/PEN', '90', '4', 'normal', 'RSSSF')
+      - ('2009-0008', 'Poções', 'Luiz Henrique/PEN', '42', '', 'normal', 'RSSSF')
+      - ('2009-0010', 'Fluminense-BA', 'Harley/PEN', '37', '', 'normal', 'RSSSF')
+      + ('2009-0007', 'Feirense', 'Ricardinho', '52', '', 'penalti', 'RSSSF')
+      + ('2009-0007', 'Feirense', 'Ricardinho', '90', '4', 'normal', 'RSSSF')
+      + ('2009-0008', 'Poções', 'Luiz Henrique', '42', '', 'penalti', 'RSSSF')
+      + ('2009-0010', 'Fluminense-BA', 'Harley', '37', '', 'penalti', 'RSSSF')
+
+######## bra-go-1 (atual 6121ddd97 x dfd9b513)
+  [edicoes.csv] 83 -> 83 linhas
+    1947 ano_fim: '1947' -> '1948'
+    1956 ano_fim: '1956' -> '1957'
+    1957 ano_fim: '1957' -> '1958'
+    1958 ano_fim: '1958' -> '1959'
+    1959 ano_fim: '1959' -> '1960'
+    1961 ano_fim: '1961' -> '1962'
+    1962 ano_fim: '1962' -> '1963'
+    1978 ano_fim: '1978' -> '1979'
+    2020 ano_fim: '2020' -> '2021'
+  [classificacao_final.csv] 838 -> 838 linhas
+    1953: Atlético-GO pos 3->3 sit ''->'' pts 22->23 j 16->16; Anapolina pos 8->8 sit ''->'' pts 8->7 j 16->16
+    1971: Vila Nova-GO pos 2->2 sit 'vice'->'vice' pts 26->27 j 18->18
+    1973: Novo Horizonte pos 9->9 sit 'rebaixado'->'rebaixado' pts 7->5 j 16->16
+    2000: Goiânia pos 6->6 sit ''->'' pts 44->46 j 30->30; Aparecida-GO pos 12->12 sit 'rebaixado'->'rebaixado' pts 17->16 j 26->26
+    2007: Atlético-GO pos 1->1 sit 'campeao'->'campeao' pts 40->41 j 21->21
+  [partidas.csv] 8759 -> 8759 linhas
+    jogo SAIU/mudou: ('1958', '1959-01-13', 'Goiânia', 'Goiás')
+    jogo SAIU/mudou: ('1964', '1964-06-17', 'Botafogo de Buriti Alegre', 'São Luís')
+    jogo SAIU/mudou: ('1964', '1964-11-08', 'Atlético-GO', 'Anápolis')
+    jogo ENTROU/mudou: ('1958', '', 'Goiânia', 'Goiás')
+    jogo ENTROU/mudou: ('1964', '', 'Botafogo de Buriti Alegre', 'São Luís')
+    jogo ENTROU/mudou: ('1964', '', 'Atlético-GO', 'Anápolis')
+    1953-0022: gols_mandante '3'->'1'; gols_visitante '3'->'0'; resultado_especial ''->'awd'; observacao ''->'resultado 1-0 dado no tribunal (o jogo terminou 3-3); Anapolina fielded irregular player'
+    1958-0056: data '1959-01-13'->''
+    1964-0034: data '1964-06-17'->'1964-06-21'; mandante 'Botafogo de Buriti Alegre'->'Ipiranga-GO'; visitante 'São Luís'->'Atlético-GO'; gols_mandante '1'->'4'
+    1964-0035: mandante 'Ipiranga-GO'->'São Luís'; visitante 'Atlético-GO'->'Goiânia'; gols_mandante '4'->'2'; gols_visitante '0'->'5'
+    1964-0036: data '1964-06-21'->'1964-06-24'; mandante 'São Luís'->'Atlético-GO'; visitante 'Goiânia'->'Inhumas'; gols_mandante '2'->'3'; gols_visitante '5'->'0'
+    1964-0037: mandante 'Atlético-GO'->'Goiás'; visitante 'Inhumas'->'Ferroviário-GO'; gols_mandante '3'->'1'
+    1964-0038: data '1964-06-24'->'1964-06-28'; mandante 'Goiás'->'Anapolina'; visitante 'Ferroviário-GO'->'Vila Nova-GO'; gols_visitante '0'->'2'
+    1964-0039: mandante 'Anapolina'->'São Luís'; visitante 'Vila Nova-GO'->'Goiás'; gols_mandante '1'->'0'; gols_visitante '2'->'0'
+    1964-0040: mandante 'São Luís'->'Campinas'; visitante 'Goiás'->'Atlético-GO'; gols_mandante '0'->'1'; gols_visitante '0'->'1'
+    1964-0041: mandante 'Campinas'->'Ipiranga-GO'; visitante 'Atlético-GO'->'Ferroviário-GO'; gols_visitante '1'->'3'
+    1964-0042: data '1964-06-28'->'1964-07-01'; mandante 'Ipiranga-GO'->'Goiás'; visitante 'Ferroviário-GO'->'Inhumas'; gols_visitante '3'->'1'
+    1964-0043: mandante 'Goiás'->'São Luís'; visitante 'Inhumas'->'Vila Nova-GO'; gols_mandante '1'->'0'
+    1964-0044: data '1964-07-01'->'1964-07-04'; mandante 'São Luís'->'Botafogo de Buriti Alegre'; visitante 'Vila Nova-GO'->'Anapolina'; gols_mandante '0'->'2'; gols_visitante '1'->'0'
+    1964-0045: mandante 'Botafogo de Buriti Alegre'->'Anápolis'; visitante 'Anapolina'->'Atlético-GO'; gols_mandante '2'->'4'; gols_visitante '0'->'2'
+    1964-0046: data '1964-07-04'->'1964-07-05'; mandante 'Anápolis'->'Ipiranga-GO'; visitante 'Atlético-GO'->'Goiânia'; gols_mandante '4'->'3'; gols_visitante '2'->'1'
+    1964-0047: mandante 'Ipiranga-GO'->'Ferroviário-GO'; visitante 'Goiânia'->'São Luís'; gols_mandante '3'->'2'; gols_visitante '1'->'0'
+    1964-0048: data '1964-07-05'->'1964-07-08'; mandante 'Ferroviário-GO'->'Anápolis'; visitante 'São Luís'->'Botafogo de Buriti Alegre'; gols_visitante '0'->'1'
+    1964-0049: mandante 'Anápolis'->'Inhumas'; visitante 'Botafogo de Buriti Alegre'->'Anapolina'; gols_mandante '2'->'3'
+    1964-0050: data '1964-07-08'->'1964-07-11'; mandante 'Inhumas'->'Anapolina'; visitante 'Anapolina'->'Ferroviário-GO'; gols_mandante '3'->'0'; gols_visitante '1'->'3'
+    1964-0051: data '1964-07-11'->'1964-07-12'; mandante 'Anapolina'->'Vila Nova-GO'; visitante 'Ferroviário-GO'->'Goiânia'; gols_mandante '0'->'2'; gols_visitante '3'->'0'
+    1964-0052: mandante 'Vila Nova-GO'->'Ipiranga-GO'; visitante 'Goiânia'->'Inhumas'; gols_visitante '0'->'2'
+    1964-0053: data '1964-07-12'->'1964-07-15'; mandante 'Ipiranga-GO'->'Vila Nova-GO'; visitante 'Inhumas'->'Anápolis'; gols_mandante '2'->'3'; gols_visitante '2'->'1'
+    1964-0054: mandante 'Vila Nova-GO'->'Anapolina'; visitante 'Anápolis'->'Atlético-GO'; gols_visitante '1'->'6'
+    1964-0055: data '1964-07-15'->'1964-07-19'; mandante 'Anapolina'->'Goiânia'; visitante 'Atlético-GO'->'Anápolis'; gols_mandante '3'->'5'; gols_visitante '6'->'0'
+    1964-0056: mandante 'Goiânia'->'São Luís'; visitante 'Anápolis'->'Atlético-GO'; gols_mandante '5'->'0'; gols_visitante '0'->'2'
+    1964-0057: mandante 'São Luís'->'Vila Nova-GO'; visitante 'Atlético-GO'->'Botafogo de Buriti Alegre'; gols_mandante '0'->'2'; gols_visitante '2'->'1'
+    1964-0058: mandante 'Vila Nova-GO'->'Ipiranga-GO'; visitante 'Botafogo de Buriti Alegre'->'Goiás'; gols_mandante '2'->'0'
+    1964-0059: data '1964-07-19'->'1964-07-22'; mandante 'Ipiranga-GO'->'Goiás'; visitante 'Goiás'->'Goiânia'; gols_mandante '0'->'1'
+    1964-0060: mandante 'Goiás'->'Anápolis'; visitante 'Goiânia'->'Ipiranga-GO'; gols_mandante '1'->'4'
+    1964-0061: mandante 'Anápolis'->'Campinas'; visitante 'Ipiranga-GO'->'Ferroviário-GO'; gols_mandante '4'->'1'; gols_visitante '1'->'0'
+    1964-0062: data '1964-07-22'->'1964-07-25'; mandante 'Campinas'->'Goiânia'; visitante 'Ferroviário-GO'->'Inhumas'; gols_mandante '1'->'0'; gols_visitante '0'->'1'
+    1964-0063: data '1964-07-25'->'1964-07-29'; mandante 'Goiânia'->'Atlético-GO'; visitante 'Inhumas'->'Vila Nova-GO'; gols_mandante '0'->'1'; gols_visitante '1'->'0'
+    1964-0064: mandante 'Atlético-GO'->'Ferroviário-GO'; visitante 'Vila Nova-GO'->'Goiânia'; gols_mandante '1'->'0'; gols_visitante '0'->'2'
+    1964-0065: data '1964-07-29'->'1964-08-29'; mandante 'Ferroviário-GO'->'Vila Nova-GO'; visitante 'Goiânia'->'Ipiranga-GO'; gols_mandante '0'->'2'; gols_visitante '2'->'0'
+    1964-0066: data '1964-08-29'->'1964-09-09'; mandante 'Vila Nova-GO'->'Atlético-GO'; visitante 'Ipiranga-GO'->'Goiás'; gols_mandante '2'->'4'; gols_visitante '0'->'2'
+    1964-0067: data '1964-09-09'->'1964-09-12'; mandante 'Atlético-GO'->'Anapolina'; visitante 'Goiás'->'Inhumas'; gols_mandante '4'->'0'; gols_visitante '2'->'1'
+    1964-0068: data '1964-09-12'->'1964-09-13'; mandante 'Anapolina'->'Ipiranga-GO'; visitante 'Inhumas'->'Vila Nova-GO'; gols_mandante '0'->'2'
+    1964-0069: mandante 'Ipiranga-GO'->'Goiânia'; visitante 'Vila Nova-GO'->'Botafogo de Buriti Alegre'; gols_mandante '2'->'0'; gols_visitante '1'->'0'
+    1964-0070: data '1964-09-13'->'1964-09-16'; visitante 'Botafogo de Buriti Alegre'->'Ferroviário-GO'; gols_mandante '0'->'1'; gols_visitante '0'->'1'
+    1964-0071: mandante 'Goiânia'->'Anápolis'; visitante 'Ferroviário-GO'->'Vila Nova-GO'; gols_mandante '1'->'3'; gols_visitante '1'->'0'
+    1964-0072: data '1964-09-16'->'1964-09-20'; mandante 'Anápolis'->'Atlético-GO'; visitante 'Vila Nova-GO'->'Ipiranga-GO'; gols_mandante '3'->'2'; gols_visitante '0'->'1'
+    1964-0073: mandante 'Atlético-GO'->'Campinas'; visitante 'Ipiranga-GO'->'Goiás'; gols_mandante '2'->'0'
+    1964-0074: data '1964-09-20'->'1964-09-23'; mandante 'Campinas'->'Ferroviário-GO'; visitante 'Goiás'->'Atlético-GO'; gols_mandante '0'->'3'; gols_visitante '1'->'0'
+    1964-0075: mandante 'Ferroviário-GO'->'Inhumas'; visitante 'Atlético-GO'->'Ipiranga-GO'; gols_mandante '3'->'1'
+    1964-0076: data '1964-09-23'->'1964-09-27'; mandante 'Inhumas'->'Botafogo de Buriti Alegre'; visitante 'Ipiranga-GO'->'Campinas'; gols_visitante '0'->'3'
+    1964-0077: mandante 'Botafogo de Buriti Alegre'->'Vila Nova-GO'; visitante 'Campinas'->'Goiás'; gols_mandante '1'->'2'; gols_visitante '3'->'1'
+    1964-0078: mandante 'Vila Nova-GO'->'Ipiranga-GO'; visitante 'Goiás'->'Anápolis'; gols_mandante '2'->'5'
+    1964-0079: mandante 'Ipiranga-GO'->'São Luís'; visitante 'Anápolis'->'Inhumas'; gols_mandante '5'->'1'
+    1964-0080: data '1964-09-27'->'1964-09-30'; mandante 'São Luís'->'Inhumas'; visitante 'Inhumas'->'Goiânia'; gols_mandante '1'->'5'; gols_visitante '1'->'2'
+    1964-0081: mandante 'Inhumas'->'Ferroviário-GO'; visitante 'Goiânia'->'Ipiranga-GO'; gols_mandante '5'->'2'; gols_visitante '2'->'1'
+    1964-0082: data '1964-09-30'->'1964-10-04'; mandante 'Ferroviário-GO'->'Atlético-GO'; visitante 'Ipiranga-GO'->'Anapolina'
+    1964-0083: mandante 'Atlético-GO'->'Anápolis'; visitante 'Anapolina'->'Goiás'; gols_visitante '1'->'4'
+    1964-0084: mandante 'Anápolis'->'Botafogo de Buriti Alegre'; visitante 'Goiás'->'Vila Nova-GO'; gols_mandante '2'->'0'; gols_visitante '4'->'1'
+    1964-0085: mandante 'Botafogo de Buriti Alegre'->'Campinas'; visitante 'Vila Nova-GO'->'São Luís'; gols_mandante '0'->'2'; gols_visitante '1'->'0'
+    1964-0086: data '1964-10-04'->'1964-10-07'; mandante 'Campinas'->'Vila Nova-GO'; visitante 'São Luís'->'Campinas'; gols_visitante '0'->'1'
+    1964-0087: data '1964-10-07'->'1964-10-10'; mandante 'Vila Nova-GO'->'Anapolina'; visitante 'Campinas'->'Botafogo de Buriti Alegre'; gols_mandante '2'->'4'; gols_visitante '1'->'2'
+    1964-0088: data '1964-10-10'->'1964-10-11'; mandante 'Anapolina'->'Goiânia'; visitante 'Botafogo de Buriti Alegre'->'Ipiranga-GO'; gols_mandante '4'->'2'; gols_visitante '2'->'1'
+    1964-0089: mandante 'Goiânia'->'São Luís'; visitante 'Ipiranga-GO'->'Ferroviário-GO'; gols_visitante '1'->'4'
+    1964-0090: mandante 'São Luís'->'Inhumas'; visitante 'Ferroviário-GO'->'Goiás'; gols_mandante '2'->'1'; gols_visitante '4'->'2'
+    1964-0091: data '1964-10-11'->'1964-10-14'; mandante 'Inhumas'->'Atlético-GO'; visitante 'Goiás'->'Campinas'; gols_mandante '1'->'3'; gols_visitante '2'->'1'
+    1964-0092: data '1964-10-14'->'1964-10-18'; mandante 'Atlético-GO'->'Ferroviário-GO'; visitante 'Campinas'->'Botafogo de Buriti Alegre'; gols_mandante '3'->'4'
+    1964-0093: mandante 'Ferroviário-GO'->'Anapolina'; visitante 'Botafogo de Buriti Alegre'->'Goiás'; gols_mandante '4'->'2'; gols_visitante '1'->'3'
+    1964-0094: mandante 'Anapolina'->'Vila Nova-GO'; visitante 'Goiás'->'Inhumas'; gols_mandante '2'->'0'
+    1964-0095: mandante 'Vila Nova-GO'->'São Luís'; visitante 'Inhumas'->'Ipiranga-GO'; gols_visitante '3'->'1'
+    1964-0096: mandante 'São Luís'->'Goiânia'; visitante 'Ipiranga-GO'->'Atlético-GO'; gols_mandante '0'->'3'
+    1964-0097: data '1964-10-18'->'1964-10-25'; mandante 'Goiânia'->'Anápolis'; visitante 'Atlético-GO'->'Campinas'; gols_mandante '3'->'4'; gols_visitante '1'->'2'
+    1964-0098: mandante 'Anápolis'->'Inhumas'; visitante 'Campinas'->'Botafogo de Buriti Alegre'; gols_mandante '4'->'1'
+    1964-0099: data '1964-10-25'->'1964-10-28'; mandante 'Inhumas'->'Ferroviário-GO'; visitante 'Botafogo de Buriti Alegre'->'Goiás'
+    1964-0100: mandante 'Ferroviário-GO'->'Goiânia'; visitante 'Goiás'->'Anapolina'; gols_mandante '1'->'4'; gols_visitante '2'->'1'
+    1964-0101: data '1964-10-28'->'1964-10-31'; mandante 'Goiânia'->'Anápolis'; visitante 'Anapolina'->'Goiânia'; gols_mandante '4'->'1'
+    1964-0102: data '1964-10-31'->'1964-11-01'; mandante 'Anápolis'->'Campinas'; visitante 'Goiânia'->'Inhumas'; gols_visitante '1'->'3'
+    1964-0103: mandante 'Campinas'->'Vila Nova-GO'; visitante 'Inhumas'->'Anapolina'; gols_visitante '3'->'1'
+    1964-0104: mandante 'Vila Nova-GO'->'Ipiranga-GO'; visitante 'Anapolina'->'Botafogo de Buriti Alegre'; gols_mandante '1'->'7'; gols_visitante '1'->'3'
+    1964-0105: data '1964-11-01'->'1964-11-04'; mandante 'Ipiranga-GO'->'Goiânia'; visitante 'Botafogo de Buriti Alegre'->'Goiás'; gols_mandante '7'->'2'; gols_visitante '3'->'2'
+    1964-0106: mandante 'Goiânia'->'Botafogo de Buriti Alegre'; visitante 'Goiás'->'Anápolis'; gols_visitante '2'->'3'
+    1964-0107: mandante 'Botafogo de Buriti Alegre'->'Anapolina'; visitante 'Anápolis'->'Campinas'; gols_visitante '3'->'1'
+    1964-0108: data '1964-11-04'->'1964-11-08'; mandante 'Anapolina'->'Ipiranga-GO'; visitante 'Campinas'->'Anapolina'; gols_mandante '2'->'6'
+    1964-0109: mandante 'Ipiranga-GO'->'Atlético-GO'; visitante 'Anapolina'->'São Luís'; gols_mandante '6'->'5'; gols_visitante '1'->'2'
+    1964-0110: mandante 'Atlético-GO'->'Ferroviário-GO'; visitante 'São Luís'->'Inhumas'; gols_mandante '5'->'1'
+    1964-0111: data '1964-11-08'->'1964-11-11'; mandante 'Ferroviário-GO'->'Vila Nova-GO'; visitante 'Inhumas'->'Atlético-GO'; gols_texto '[unknown date]'->''
+    1964-0112: data '1964-11-08'->'1964-11-11'; mandante 'Atlético-GO'->'Anapolina'; visitante 'Anápolis'->'São Luís'; gols_mandante '2'->'3'
+    1964-0113: data '1964-11-11'->'1964-11-15'; mandante 'Vila Nova-GO'->'São Luís'; visitante 'Atlético-GO'->'Botafogo de Buriti Alegre'; gols_mandante '1'->'4'; gols_visitante '2'->'0'
+    1964-0114: data '1964-11-11'->'1964-11-15'; mandante 'Anapolina'->'Anápolis'; visitante 'São Luís'->'Anapolina'; gols_mandante '3'->'1'
+    1964-0115: mandante 'São Luís'->'Campinas'; visitante 'Botafogo de Buriti Alegre'->'Ipiranga-GO'; gols_mandante '4'->'2'; gols_visitante '0'->'2'
+    1964-0116: data '1964-11-15'->'1964-11-18'; mandante 'Anápolis'->'Goiânia'; visitante 'Anapolina'->'Vila Nova-GO'; gols_visitante '0'->'1'
+    1964-0117: data '1964-11-15'->'1964-11-21'; mandante 'Campinas'->'Goiás'; visitante 'Ipiranga-GO'->'Botafogo de Buriti Alegre'; gols_visitante '2'->'1'
+    1964-0118: data '1964-11-18'->'1964-11-21'; mandante 'Goiânia'->'Anápolis'; visitante 'Vila Nova-GO'->'Ferroviário-GO'; gols_mandante '1'->'0'
+    1964-0119: mandante 'Goiás'->'Campinas'; visitante 'Botafogo de Buriti Alegre'->'Goiânia'; gols_mandante '2'->'1'
+    1964-0120: visitante 'Ferroviário-GO'->'São Luís'; gols_mandante '0'->'7'
+    1964-0121: data '1964-11-21'->'1964-11-29'; mandante 'Campinas'->'Vila Nova-GO'; visitante 'Goiânia'->'São Luís'; gols_mandante '1'->'3'; gols_visitante '1'->'4'
+    1964-0122: data '1964-11-21'->'1964-11-29'; mandante 'Anápolis'->'Inhumas'; visitante 'São Luís'->'Atlético-GO'; gols_mandante '7'->'2'; gols_visitante '1'->'5'
+    1964-0123: data '1964-11-29'->'1964-12-02'; mandante 'Vila Nova-GO'->'Ferroviário-GO'; visitante 'São Luís'->'Anapolina'; gols_mandante '3'->'0'; gols_visitante '4'->'0'
+    1964-0124: data '1964-11-29'->'1964-12-06'; mandante 'Inhumas'->'Goiás'; visitante 'Atlético-GO'->'São Luís'; gols_mandante '2'->'4'; gols_visitante '5'->'3'
+    1964-0125: data '1964-12-02'->'1964-12-06'; visitante 'Anapolina'->'Campinas'; gols_mandante '0'->'2'; gols_visitante '0'->'1'
+    1964-0126: data '1964-12-06'->'1964-12-09'; mandante 'Goiás'->'Vila Nova-GO'; visitante 'São Luís'->'Ferroviário-GO'; gols_mandante '4'->'0'; gols_visitante '3'->'1'
+    1964-0127: data '1964-12-06'->'1964-12-12'; mandante 'Ferroviário-GO'->'Botafogo de Buriti Alegre'; visitante 'Campinas'->'Atlético-GO'; gols_mandante '2'->'0'; gols_visitante '1'->'2'
+    1964-0128: data '1964-12-09'->'1964-12-12'; mandante 'Vila Nova-GO'->'Goiás'; visitante 'Ferroviário-GO'->'Ipiranga-GO'; gols_mandante '0'->'2'
+    1964-0129: mandante 'Botafogo de Buriti Alegre'->'Anápolis'; visitante 'Atlético-GO'->'Inhumas'; gols_mandante '0'->'3'; gols_visitante '2'->'1'
+    1964-0130: data '1964-12-12'->'1964-12-15'; mandante 'Goiás'->'Goiânia'; visitante 'Ipiranga-GO'->'São Luís'; gols_mandante '2'->'4'
+    1964-0131: data '1964-12-12'->''; mandante 'Anápolis'->'Botafogo de Buriti Alegre'; visitante 'Inhumas'->'São Luís'; gols_mandante '3'->'1'; gols_visitante '1'->'0'
+    1964-0132: data '1964-12-15'->''; mandante 'Goiânia'->'Atlético-GO'; visitante 'São Luís'->'Anápolis'; gols_mandante '4'->'2'; gols_visitante '1'->'0'
+    2000-0068: gols_mandante '1'->'0'; resultado_especial ''->'awd'; observacao ''->'resultado 0-1 dado no tribunal (o jogo terminou 1-1)'
+    (+6 jogos só com observação/fonte/hora/estádio/público)
+    datas vazias 29 -> 32
+
+######## bra-mg-1 (atual 6121ddd97 x dfd9b513)
+  [edicoes.csv] 113 -> 113 linhas
+    1920 ano_fim: '1920' -> '1921'
+    1928 ano_fim: '1928' -> '1929'
+    1933 ano_fim: '1933' -> '1934'
+    1936 ano_fim: '1936' -> '1937'
+    1937 ano_fim: '1937' -> '1938'
+    1938 ano_fim: '1938' -> '1939'
+    1939 ano_fim: '1939' -> '1940'
+    1940 ano_fim: '1940' -> '1941'
+    1941 ano_fim: '1941' -> '1942'
+    1944 ano_fim: '1944' -> '1945'
+    1950 ano_fim: '1950' -> '1951'
+    1951 ano_fim: '1951' -> '1952'
+    1952 ano_fim: '1952' -> '1953'
+    1954 ano_fim: '1954' -> '1955'
+    1955 ano_fim: '1955' -> '1956'
+    1956 ano_fim: '1956' -> '1957'
+    1957 ano_fim: '1957' -> '1958'
+    1958 ano_fim: '1958' -> '1959'
+    1959 ano_fim: '1959' -> '1960'
+    1960 ano_fim: '1960' -> '1961'
+    1961 ano_fim: '1961' -> '1962'
+    1962 ano_fim: '1962' -> '1963'
+    1965 ano_fim: '1965' -> '1966'
+    1967 ano_fim: '1967' -> '1968'
+    1975 ano_fim: '1975' -> '1976'
+    1976 ano_fim: '1976' -> '1977'
+    1978 ano_fim: '1978' -> '1979'
+  [classificacao_final.csv] 1287 -> 1287 linhas
+    2008: Cruzeiro pos 1->1 sit 'campeao'->'campeao' pts 38->36 j 15->15
+    2021: Atlético-MG pos 1->1 sit 'campeao'->'campeao' pts 32->33 j 15->15; América-MG pos 2->2 sit 'vice'->'vice' pts 29->30 j 15->15
+
+######## bra-pe-1 (atual 6121ddd97 x dfd9b513)
+  [edicoes.csv] 112 -> 112 linhas
+    1918 ano_fim: '1918' -> '1919'
+    1920 ano_fim: '1920' -> '1921'
+    1921 ano_fim: '1921' -> '1922'
+    1926 ano_fim: '1926' -> '1927'
+    1927 ano_fim: '1927' -> '1928'
+    1929 ano_fim: '1929' -> '1930'
+    1933 ano_fim: '1933' -> '1934'
+    1934 ano_fim: '1934' -> '1935'
+    1935 ano_fim: '1935' -> '1936'
+    1937 ano_fim: '1937' -> '1938'
+    1940 ano_fim: '1940' -> '1941'
+    1944 ano_fim: '1944' -> '1945'
+    1947 ano_fim: '1947' -> '1948'
+    1948 ano_fim: '1948' -> '1949'
+    1950 ano_fim: '1950' -> '1951'
+    1951 ano_fim: '1951' -> '1952'
+    1952 ano_fim: '1952' -> '1953'
+    1953 ano_fim: '1953' -> '1954'
+    1954 ano_fim: '1954' -> '1955'
+    1955 ano_fim: '1955' -> '1956'
+    1957 ano_fim: '1957' -> '1958'
+    1963 ano_fim: '1963' -> '1964'
+  [classificacao_final.csv] 1006 -> 1006 linhas
+    1986: Sete de Setembro-PE pos 11->11 sit ''->'' pts 4->6 j 20->20
+
+######## bra-pr-1 (atual 6121ddd97 x dfd9b513)
+  [edicoes.csv] 113 -> 113 linhas
+    1916 ano_fim: '1916' -> '1917'
+    1918 ano_fim: '1918' -> '1919'
+    1920 ano_fim: '1920' -> '1921'
+    1921 ano_fim: '1921' -> '1922'
+    1924 ano_fim: '1924' -> '1925'
+    1925 ano_fim: '1925' -> '1926'
+    1926 ano_fim: '1926' -> '1927'
+    1927 ano_fim: '1927' -> '1928'
+    1928 ano_fim: '1928' -> '1929'
+    1929 ano_fim: '1929' -> '1930'
+    1930 ano_fim: '1930' -> '1931'
+    1931 ano_fim: '1931' -> '1932'
+    1932 ano_fim: '1932' -> '1933'
+    1934 ano_fim: '1934' -> '1935'
+    1935 ano_fim: '1935' -> '1936'
+    1936 ano_fim: '1936' -> '1937'
+    1937 ano_fim: '1937' -> '1938'
+    1938 ano_fim: '1938' -> '1939'
+    1939 ano_fim: '1939' -> '1940'
+    1941 ano_fim: '1941' -> '1942'
+    1942 ano_fim: '1942' -> '1943'
+    1943 ano_fim: '1943' -> '1944'
+    1946 ano_fim: '1946' -> '1947'
+    1950 ano_fim: '1950' -> '1951'
+    1952 ano_fim: '1952' -> '1953'
+    1954 ano_fim: '1954' -> '1955'
+    1955 ano_fim: '1955' -> '1956'
+    1956 ano_fim: '1956' -> '1957'
+    1957 ano_fim: '1957' -> '1958'
+    1959 ano_fim: '1959' -> '1960'
+    1960 ano_fim: '1960' -> '1961'
+    1961 ano_fim: '1961' -> '1962'
+    1962 ano_fim: '1962' -> '1963'
+    1963 ano_fim: '1963' -> '1964'
+    1964 ano_fim: '1964' -> '1965'
+    1965 ano_fim: '1965' -> '1966'
+    1976 ano_fim: '1976' -> '1977'
+  [classificacao_final.csv] 1477 -> 1477 linhas
+    1972: Coritiba pos 1->1 sit 'campeao'->'campeao' pts 71->72 j 44->44
+    1979: Athletico-PR pos 3->3 sit ''->'' pts 56->57 j 47->47; Umuarama pos 14->14 sit ''->'' pts 27->26 j 34->34
+    1986: Cascavel pos 4->4 sit ''->'' pts 36->38 j 34->34
+    1988: Iguaçu pos 7->6 sit ''->'' pts 21->21 j 22->22; Apucarana pos 6->7 sit ''->'' pts 22->21 j 22->22; Pato Branco pos 8->8 sit ''->'' pts 19->20 j 22->22
+  [partidas.csv] 14560 -> 14560 linhas
+    1979-0054: gols_mandante '2'->'1'; gols_visitante '2'->'0'; resultado_especial ''->'awd'; observacao ''->'resultado 1-0 dado no tribunal (o jogo terminou 2-2)'
+    (+120 jogos só com observação/fonte/hora/estádio/público)
+
+######## bra-rs-1 (atual 6121ddd97 x dfd9b513)
+  [edicoes.csv] 107 -> 107 linhas
+    1936 ano_fim: '1936' -> '1937'
+    1937 ano_fim: '1937' -> '1938'
+    1938 ano_fim: '1938' -> '1939'
+    1939 ano_fim: '1939' -> '1940'
+    1941 ano_fim: '1941' -> '1942'
+    1946 ano_fim: '1946' -> '1947'
+    1949 ano_fim: '1949' -> '1950'
+    1950 ano_fim: '1950' -> '1951'
+    1951 ano_fim: '1951' -> '1952'
+    1952 ano_fim: '1952' -> '1953'
+    1954 ano_fim: '1954' -> '1955'
+    1956 ano_fim: '1956' -> '1957'
+    1957 ano_fim: '1957' -> '1958'
+    1958 ano_fim: '1958' -> '1959'
+    1959 ano_fim: '1959' -> '1960'
+    1960 ano_fim: '1960' -> '1961'
+    1962 ano_fim: '1962' -> '1963'
+  [classificacao_final.csv] 1451 -> 1451 linhas
+    2008: Inter de Santa Maria pos 3->3 sit ''->'' pts 29->32 j 18->18
+    2021: Internacional pos 2->2 sit 'vice'->'vice' pts 28->27 j 15->15
+
+######## bra-rj-1 (atual bcd14e27b x dfd9b513)
+  [edicoes.csv] 129 -> 129 linhas
+    1917 ano_fim: '1917' -> '1918'
+    1918 ano_fim: '1918' -> '1919'
+    1919 ano_fim: '1919' -> '1920'
+    1920 ano_fim: '1920' -> '1921'
+    1931 ano_fim: '1931' -> '1932'
+    1934 AMEA ano_fim: '1934' -> '1935'
+    1935 FMD ano_fim: '1935' -> '1936'
+    1936 FMD ano_fim: '1936' -> '1937'
+    1937 ano_fim: '1937' -> '1938'
+    1938 ano_fim: '1938' -> '1939'
+    1950 ano_fim: '1950' -> '1951'
+    1951 ano_fim: '1951' -> '1952'
+    1952 ano_fim: '1952' -> '1953'
+    1953 ano_fim: '1953' -> '1954'
+    1954 ano_fim: '1954' -> '1955'
+    1955 ano_fim: '1955' -> '1956'
+    1958 ano_fim: '1958' -> '1959'
+  [partidas.csv] 14088 -> 14088 linhas
+    1999-0048: resultado_especial 'abd'->'awd'
+
+######## bra-ce-1 (atual bcd14e27b x dfd9b513)
+  [edicoes.csv] 112 -> 112 linhas
+    1923 ano_fim: '1923' -> '1924'
+    1939 ano_fim: '1939' -> '1940'
+    1940 ano_fim: '1940' -> '1941'
+    1945 ano_fim: '1945' -> '1946'
+    1947 ano_fim: '1947' -> '1948'
+    1948 ano_fim: '1948' -> '1949'
+    1949 ano_fim: '1949' -> '1950'
+    1950 ano_fim: '1950' -> '1951'
+    1951 ano_fim: '1951' -> '1952'
+    1952 ano_fim: '1952' -> '1953'
+    1953 ano_fim: '1953' -> '1954'
+    1954 ano_fim: '1954' -> '1955'
+    1955 ano_fim: '1955' -> '1956'
+    1960 ano_fim: '1960' -> '1961'
+    1961 ano_fim: '1961' -> '1962'
+    1962 ano_fim: '1962' -> '1963'
+    1964 ano_fim: '1964' -> '1965'
+    1974 ano_fim: '1974' -> '1975'
+  [classificacao_final.csv] 843 -> 843 linhas
+    1923: Flamengo-CE pos 7->6 sit ''->'' pts 1->3 j 6->6; Humaytá pos 8->7 sit ''->'' pts 1->2 j 6->6; Botafogo-CE pos 6->8 sit ''->'' pts 3->0 j 6->6
+  [partidas.csv] 8603 -> 8603 linhas
+    1923-0015: gols_mandante '5'->''; gols_visitante '1'->''; resultado_especial ''->'awd'; observacao 'Flamengo won the points'->'W.O.: vitória do Flamengo-CE; pontos dados fora de campo; placar de campo 5-1; Flamengo won the points'
+    1923-0019: gols_mandante '0'->''; gols_visitante '0'->''; resultado_especial ''->'awd'; observacao 'Humaytá won the points'->'W.O.: vitória do Humaytá; pontos dados fora de campo; placar de campo 0-0; Humaytá won the points'
+    (+2 jogos só com observação/fonte/hora/estádio/público)
+  [gols.csv] 2890 -> 2890 linhas
+    linhas que saíram 21, entraram 21
+      - ('2002-0029', 'Boa Viagem', 'Damião/PEN', '', '', 'normal', 'RSSSF')
+      - ('2002-0029', 'Ferroviário-CE', 'Possi/PEN', '', '', 'normal', 'RSSSF')
+      - ('2002-0053', 'Atlético Cearense', 'Cabé/PEN', '', '', 'normal', 'RSSSF')
+      - ('2002-0056', 'Ferroviário-CE', 'Guedinho/PEN', '', '', 'normal', 'RSSSF')
+      + ('2002-0029', 'Boa Viagem', 'Damião', '', '', 'penalti', 'RSSSF')
+      + ('2002-0029', 'Ferroviário-CE', 'Possi', '', '', 'penalti', 'RSSSF')
+      + ('2002-0053', 'Atlético Cearense', 'Cabé', '', '', 'penalti', 'RSSSF')
+      + ('2002-0056', 'Ferroviário-CE', 'Guedinho', '', '', 'penalti', 'RSSSF')
+
+######## bra-mt-1 (atual bcd14e27b x dfd9b513)
+  [edicoes.csv] 88 -> 88 linhas
+    1936 ano_fim: '1936' -> '1937'
+    1947 ano_fim: '1947' -> '1948'
+    1974 ano_fim: '1974' -> '1975'
+    1978 ano_fim: '1978' -> '1979'
+  [classificacao_final.csv] 558 -> 558 linhas
+    1994: Sorriso EC pos 3->3 sit ''->'' pts 28->29 j 22->22; São José-MT pos 9->9 sit ''->'' pts 14->13 j 12->12
+  [partidas.csv] 4027 -> 4027 linhas
+    jogo SAIU/mudou: ('1997', '1997-05-04', 'Mixto', 'Barra do Garças')
+    jogo ENTROU/mudou: ('1997', '1997-05-06', 'Mixto', 'Barra do Garças')
+    1994-0027: gols_mandante '1'->''; gols_visitante '1'->''; resultado_especial ''->'awd'; observacao ''->'W.O.: vitória do Sorriso EC; pontos dados fora de campo; placar de campo 1-1; pontos dados ao Sorriso'
+    1997-0020: data '1997-05-04'->'1997-05-06'
+    (+6 jogos só com observação/fonte/hora/estádio/público)
+    NOVOS clube 2 jogos no dia: [('1997-05-06', 'Mixto')]
+
+######## bra-sp-2 (atual bcd14e27b x dfd9b513)
+  [partidas.csv] 9214 -> 9214 linhas
+    1986-0806: resultado_especial 'abd'->'awd'
+
+######## bra-serie-c (atual 6121ddd97 x dfd9b513)
+  [partidas.csv] 8703 -> 8703 linhas
+    jogo SAIU/mudou: ('1992', '1992-06-14', 'Tuna Luso', 'Fluminense-BA')
+    jogo ENTROU/mudou: ('1992', '1992-06-13', 'Tuna Luso', 'Fluminense-BA')
+    1992-0122: data '1992-06-14'->'1992-06-13'
+
+######## bra-serie-d (atual e95594787 x dfd9b513)
+
+######## bra-copa-do-brasil (atual e95594787 x dfd9b513)

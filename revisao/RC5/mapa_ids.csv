@@ -335,3 +335,38 @@ RC5-333,AS9-N07,ksa-1,baixa,coleta-asia
 RC5-334,AS9-N08,uae-1,baixa,coleta-asia
 RC5-335,T10-N01,tha-1; aus-1; uzb-1; mas-1,baixa,banco-painel
 RC5-336,T10-N02,bra-ce-1; bra-pb-1,media,banco-painel
+RC5-337,AS10-N01,chn-1,alta,coleta-asia
+RC5-338,AS10-N02,chn-1,alta,coleta-asia
+RC5-339,AS10-N03,chn-1,alta,coleta-asia
+RC5-340,AS10-N04,chn-1,media,coleta-asia
+RC5-341,AS10-N05,chn-1,baixa,coleta-asia
+RC5-342,AS11-N01,qat-1,baixa,coleta-asia
+RC5-343,AS11-N02,ksa-1,baixa,coleta-asia
+RC5-344,AS11-N03,uae-1,baixa,coleta-asia
+RC5-345,AS12-N01,aus-1,baixa,coleta-asia
+RC5-346,AS12-N02,aus-1,baixa,coleta-asia
+RC5-347,AS12-N03,uzb-1,baixa,coleta-asia
+RC5-348,AS12-N04,uzb-1,baixa,coleta-asia
+RC5-349,AS12-N05,irn-1,baixa,coleta-asia
+RC5-350,AS12-N06,irn-1,baixa,coleta-asia
+RC5-351,AS12-N07,irn-1,baixa,coleta-asia
+RC5-352,AS12-N08,mas-1,baixa,coleta-asia
+RC5-353,AS12-N09,kor-1,media,coleta-asia
+RC5-354,AS12-N10,kor-1,baixa,coleta-asia
+RC5-355,BR11-N02,bra-ba-1,baixa,coleta-brasil
+RC5-356,BR11-N03,bra-rs-1,media,coleta-brasil
+RC5-357,BR11-N04,bra-mt-1,baixa,coleta-brasil
+RC5-358,BR11-N05,bra-pr-1,baixa,coleta-brasil
+RC5-359,BR11-N06,bra-sp-2; bra-serie-c,baixa,coleta-brasil
+RC5-360,BR12-N01,bra-rn-1,media,coleta-brasil
+RC5-361,BR12-N02,bra-pb-1,baixa,coleta-brasil
+RC5-362,BR12-N03,bra-pb-1,media,coleta-brasil
+RC5-363,BR12-N04,bra-ma-1,baixa,coleta-brasil
+RC5-364,BR12-N05,bra-ma-1,baixa,coleta-brasil
+RC5-365,BR13-N01,bra-se-1,baixa,coleta-brasil
+RC5-366,BR13-N02,bra-se-1,baixa,coleta-brasil
+RC5-367,BR14-N01,bra-ro-1,media,coleta-brasil
+RC5-368,BR14-N02,bra-pi-1,baixa,coleta-brasil
+RC5-369,BR14-N03,bra-pi-1,baixa,coleta-brasil
+RC5-370,BR15-N01,bra-es-1,baixa,coleta-brasil
+RC5-371,BR15-N02,bra-ap-1,baixa,coleta-brasil

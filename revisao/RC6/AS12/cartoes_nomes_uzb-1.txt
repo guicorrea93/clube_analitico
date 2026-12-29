@@ -1,0 +1,50 @@
+### uzb-1 @ 75e72a94e: cartões 6108, gols 16264, partidas 7902
+cartões iguais (jogo, jogador, cor, minuto, acréscimo): 13
+    ('2020-0109', 'Bobirjon Akbarov', 'vermelho', '49', '') 2
+    ('2020-0126', 'Farxod Miraxmatov', 'vermelho', '86', '') 2
+    ('2020-0129', 'Shohnazar Norbekov', 'vermelho', '33', '') 2
+    ('2021-0009', 'Muzaffarjon Muzaffarov', 'amarelo', '31', '') 2
+    ('2021-0013', 'Jahongir Ahmadov', 'amarelo', '89', '') 2
+    ('2021-0025', 'Zohid Abdullaev', 'amarelo', '30', '') 2
+    ('2021-0133', 'Pavel Zabelin', 'amarelo', '90', '5') 2
+    ('2021-0149', 'Oleg Tolmasov', 'amarelo', '65', '') 2
+    ('2022-0011', 'Oybek Qilichev', 'amarelo', '56', '') 2
+    ('2022-0048', 'Sunnatulloh Hamidjonov', 'amarelo', '59', '') 2
+    ('2022-0125', 'Azimjon Ahmedov', 'amarelo', '90', '3') 2
+    ('2022-0128', 'Suhrob Izzatov', 'amarelo', '35', '') 2
+    ('2023-0149', 'Muhammadkarim Toirov', 'amarelo', '45', '2') 2
+mesmo jogador/cor a 1 minuto: 0
+2+ vermelhos do mesmo jogador no jogo: 3 [(('2020-0109', 'Bobirjon Akbarov', 'vermelho'), 2), (('2020-0126', 'Farxod Miraxmatov', 'vermelho'), 2), (('2020-0129', 'Shohnazar Norbekov', 'vermelho'), 2)]
+3+ amarelos do mesmo jogador no jogo: 0 []
+2 amarelos sem vermelho: 13
+    ('2021-0009', 'Muzaffarjon Muzaffarov', 'amarelo') [31, 31]
+    ('2021-0013', 'Jahongir Ahmadov', 'amarelo') [89, 89]
+    ('2021-0025', 'Zohid Abdullaev', 'amarelo') [30, 30]
+    ('2021-0133', 'Pavel Zabelin', 'amarelo') [90, 90]
+    ('2021-0149', 'Oleg Tolmasov', 'amarelo') [65, 65]
+    ('2022-0011', 'Oybek Qilichev', 'amarelo') [56, 56]
+    ('2022-0048', 'Sunnatulloh Hamidjonov', 'amarelo') [59, 59]
+    ('2022-0079', 'Abdurauf Boriyev', 'amarelo') [73, 90]
+    ('2022-0080', 'Jasur Jumaev', 'amarelo') [71, 84]
+    ('2022-0125', 'Azimjon Ahmedov', 'amarelo') [90, 90]
+    ('2022-0165', 'Abrorbek Toshquziyev', 'amarelo') [8, 86]
+    ('2023-0149', 'Muhammadkarim Toirov', 'amarelo') [45, 45]
+    ('2023-0165', 'Abubakir Ashurov', 'amarelo') [34, 66]
+nomes com lixo em cartões: 0 []
+nomes com lixo em gols: 0 []
+gols com minuto 0: 0 []
+estádios TBC/TBA/TBD ou 'X. Cidade': [('Markaziy. Qarshi', 118), ('Markaziy. Namangan', 97), ('Istiqlol. Ferghana', 71), ('Metallurg. Bekobod', 37)]
+### uzb-1 @ 7951df409: cartões 6095, gols 16264, partidas 7902
+cartões iguais (jogo, jogador, cor, minuto, acréscimo): 0
+mesmo jogador/cor a 1 minuto: 0
+2+ vermelhos do mesmo jogador no jogo: 0 []
+3+ amarelos do mesmo jogador no jogo: 0 []
+2 amarelos sem vermelho: 4
+    ('2022-0079', 'Abdurauf Boriyev', 'amarelo') [73, 90]
+    ('2022-0080', 'Jasur Jumaev', 'amarelo') [71, 84]
+    ('2022-0165', 'Abrorbek Toshquziyev', 'amarelo') [8, 86]
+    ('2023-0165', 'Abubakir Ashurov', 'amarelo') [34, 66]
+nomes com lixo em cartões: 0 []
+nomes com lixo em gols: 0 []
+gols com minuto 0: 0 []
+estádios TBC/TBA/TBD ou 'X. Cidade': []

@@ -1,0 +1,70 @@
+=== 6121ddd97^ -> 6121ddd97 ===
+al 2004 Capela: ajuste -1 -> 0; pos 8 -> 8; pts 4 -> 5
+am 1977 Libermorro: ajuste -2 -> 0; pos 6 -> 6; pts 2 -> 4
+am 2009 Rio Negro-AM: ajuste -1 -> 0; pos 10 -> 10; pts 6 -> 7
+am 2010 CDC da Amazônia: ajuste -3 -> 0; pos 9 -> 9; pts 10 -> 13
+am 2010 Sul América: ajuste 1 -> 0; pos 7 -> 7; pts 17 -> 16
+ba 1951 Guarany-BA: ajuste -2 -> 0; pos 6 -> 6; pts 10 -> 12
+ba 1965 Botafogo-BA: ajuste -2 -> 0; pos 2 -> 2; pts 24 -> 26
+go 1971 Vila Nova-GO: ajuste -1 -> 0; pos 2 -> 2; pts 26 -> 27
+go 1973 Novo Horizonte: ajuste 2 -> 0; pos 9 -> 9; pts 7 -> 5
+go 2007 Atlético-GO: ajuste -1 -> 0; pos 1 -> 1; pts 40 -> 41
+mg 2008 Cruzeiro: ajuste 2 -> 0; pos 1 -> 1; pts 38 -> 36
+mg 2021 América-MG: ajuste -1 -> 0; pos 2 -> 2; pts 29 -> 30
+mg 2021 Atlético-MG: ajuste -1 -> 0; pos 1 -> 1; pts 32 -> 33
+pe 1986 Sete de Setembro-PE: ajuste -2 -> 0; pos 11 -> 11; pts 4 -> 6
+pr 1972 Coritiba: ajuste -1 -> 0; pos 1 -> 1; pts 71 -> 72
+pr 1986 Cascavel: ajuste -2 -> 0; pos 4 -> 4; pts 36 -> 38
+pr 1988 Apucarana: ajuste 1 -> 0; pos 6 -> 7; pts 22 -> 21
+pr 1988 Pato Branco: ajuste -1 -> 0; pos 8 -> 8; pts 19 -> 20
+rn 1950 ABC: ajuste 1 -> 0; pos 1 -> 1; pts 20 -> 19
+rn 1990 ABC: ajuste -1 -> 0; pos 1 -> 1; pts 28 -> 29
+rs 2008 Inter de Santa Maria: ajuste -3 -> 0; pos 3 -> 3; pts 29 -> 32
+rs 2021 Internacional: ajuste 1 -> 0; pos 2 -> 2; pts 28 -> 27
+sp 2008 São Paulo: ajuste -3 -> 0; pos 4 -> 3; pts 38 -> 41
+=== dfd9b513 -> 6121ddd97 ===
+ac 2004 Atlético-AC: ajuste 0 -> -6; pos 6 -> 6; pts 17 -> 11
+al 2004 Capela: ajuste -1 -> 0; pos 8 -> 8; pts 4 -> 5
+am 1977 Libermorro: ajuste -2 -> 0; pos 6 -> 6; pts 2 -> 4
+am 2009 Rio Negro-AM: ajuste -1 -> 0; pos 10 -> 10; pts 6 -> 7
+am 2010 CDC da Amazônia: ajuste -3 -> 0; pos 9 -> 9; pts 10 -> 13
+am 2010 Sul América: ajuste 1 -> 0; pos 7 -> 7; pts 17 -> 16
+ap 1995 Amapá: ajuste 3 -> -5; pos 5 -> 5; pts 4 -> -4
+ba 1951 Guarany-BA: ajuste -2 -> 0; pos 6 -> 6; pts 10 -> 12
+ba 1965 Botafogo-BA: ajuste -2 -> 0; pos 2 -> 2; pts 24 -> 26
+df 1989 Ceilândia: ajuste 0 -> 1; pos 3 -> 3; pts 33 -> 34
+df 1989 Guará: ajuste 0 -> 1; pos 4 -> 4; pts 26 -> 27
+df 1989 Taguatinga: ajuste 0 -> 1; pos 1 -> 1; pts 35 -> 36
+go 1971 Vila Nova-GO: ajuste -1 -> 0; pos 2 -> 2; pts 26 -> 27
+go 1973 Novo Horizonte: ajuste 2 -> 0; pos 9 -> 9; pts 7 -> 5
+go 2007 Atlético-GO: ajuste -1 -> 0; pos 1 -> 1; pts 40 -> 41
+mg 2008 Cruzeiro: ajuste 2 -> 0; pos 1 -> 1; pts 38 -> 36
+mg 2021 América-MG: ajuste -1 -> 0; pos 2 -> 2; pts 29 -> 30
+mg 2021 Atlético-MG: ajuste -1 -> 0; pos 1 -> 1; pts 32 -> 33
+pe 1986 Sete de Setembro-PE: ajuste -2 -> 0; pos 11 -> 11; pts 4 -> 6
+pi 1961 Botafogo-PI: ajuste 2 -> 0; pos 7 -> 7; pts 8 -> 8
+pi 1961 Caiçara: ajuste -2 -> 0; pos 8 -> 9; pts 4 -> 4
+pi 1961 Rio Negro-PI: ajuste 2 -> 0; pos 9 -> 8; pts 5 -> 5
+pi 1965 River-PI: ajuste 0 -> 1; pos 2 -> 2; pts 27 -> 28
+pi 1973 Flamengo-PI: ajuste -2 -> 0; pos 3 -> 3; pts 14 -> 14
+pi 1988 Flamengo-PI: ajuste 0 -> 1; pos 1 -> 1; pts 34 -> 35
+pi 1995 Caiçara: ajuste 0 -> 1; pos 2 -> 2; pts 39 -> 40
+pi 1995 Corisabbá: ajuste 0 -> 2; pos 1 -> 1; pts 60 -> 62
+pi 1995 Parnaíba: ajuste 0 -> 1; pos 6 -> 3; pts 28 -> 29
+pr 1972 Coritiba: ajuste -1 -> 0; pos 1 -> 1; pts 71 -> 72
+pr 1986 Cascavel: ajuste -2 -> 0; pos 4 -> 4; pts 36 -> 38
+pr 1988 Apucarana: ajuste 1 -> 0; pos 6 -> 7; pts 22 -> 21
+pr 1988 Pato Branco: ajuste -1 -> 0; pos 8 -> 8; pts 19 -> 20
+rn 1944 Alecrim: ajuste 2 -> 0; pos 5 -> 5; pts 4 -> 4
+rn 1950 ABC: ajuste 1 -> 0; pos 1 -> 1; pts 20 -> 19
+rn 1990 ABC: ajuste -1 -> 0; pos 1 -> 1; pts 28 -> 29
+rn 2021 Palmeira do Potengi: ajuste 0 -> -12; pos 7 -> 8; pts 13 -> 1
+ro 1976 EC Rondônia: ajuste -1 -> 0; pos 9 -> 9; pts 1 -> 2
+ro 2003 CFA: ajuste 0 -> -3; pos 2 -> 2; pts 22 -> 22
+ro 2008 União Cacoalense: ajuste 2 -> 0; pos 8 -> 8; pts 11 -> 9
+rr 2009 Atlético Roraima: ajuste -1 -> 0; pos 1 -> 1; pts 22 -> 23
+rs 2008 Inter de Santa Maria: ajuste -3 -> 0; pos 3 -> 3; pts 29 -> 32
+rs 2021 Internacional: ajuste 1 -> 0; pos 2 -> 2; pts 28 -> 27
+se 2009 Itabaiana: ajuste -1 -> 0; pos 4 -> 4; pts 27 -> 28
+se 2015 Coritiba-SE: ajuste 3 -> -3; pos 10 -> 10; pts 3 -> -3
+sp 2008 São Paulo: ajuste -3 -> 0; pos 4 -> 3; pts 38 -> 41

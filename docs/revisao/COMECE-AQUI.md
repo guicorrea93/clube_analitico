@@ -95,11 +95,11 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 - Na 4ª rodada, subagentes que abrem sub-revisores próprios podem entregar antes de os filhos terminarem: confira com
   `ListAgents` antes de disparar outra cópia (aconteceu com o RC4).
 
-## 4. Números do `achados.csv` (26/12/2026)
+## 4. Números do `achados.csv` (29/12/2026)
 
-- 3267 achados: 758 abertos (64 altos, 306 médios, 388 baixos), 2032 corrigidos, 477 `nao-e-erro`.
-- Abertos por quem corrige: banco e painel 83, Brasil 169, CONCACAF 6, África 20, Europa 140,
-  América do Sul 270, Oceania 18, Ásia 52.
+- 3302 achados: 659 abertos (63 altos, 248 médios, 348 baixos), 2163 corrigidos, 480 `nao-e-erro`.
+- Abertos por quem corrige: banco e painel 83, Brasil 100, CONCACAF 6, África 20, Europa 140,
+  América do Sul 270, Oceania 18, Ásia 22.
 - "Corrigido" quer dizer certo no pacote; se a nota termina em "banco/site: falta recarga", o banco e o site ainda não têm.
 
 Números de 03/12 (4ª rodada):
@@ -164,7 +164,10 @@ Números de 03/12 (4ª rodada):
    10 liberadas, chn-1 espera RC5-301 e D-249). Falta conferir: af0111b3c e 4bb9cb44b do Brasil.
    5a862453 do agente 1 conferido (seção 24; 178 no site; o Brasil subiu além do liberado, D-254: fica e a coleta
    conserta RC5-269 primeiro).
-   Decisões até D-255, todas respondidas (D-228 e D-245: intervalo de datas; D-246: dia com "?"; D-247: D-02 por pontos por jogo).
+   29/12: Ásia (2º parecer) e Brasil (6121ddd97 e lotes 1-4) reconferidos (seção 25); 9 da Ásia e 27 do Brasil liberadas;
+   chn-1, RN e RO esperam. Falta: 6691e064 e e01a5777 do agente 1 (T11 rodando), Europa ex-URSS 4e9213e58, África
+   b07617608, CONCACAF 430c1fe4, América do Sul parte 3 9b13dd49c.
+   Decisões até D-256, todas respondidas (D-228 e D-245: intervalo de datas; D-246: dia com "?"; D-247: D-02 por pontos por jogo).
    Primeira revisão: roteiro `revisao/rodada4/briefing-revisao-v4.md` (modelo `civ-1.md`); juntar com
    `python -I revisao/RC6/consolidar_novas.py <SCRATCH> <PREFIXO>`.
    **5ª rodada concluída em 11/12** (etapas 1 a 3; TUN1-002 fechado pela D-61 estrita). Próximo: reconferir cada agente

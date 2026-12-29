@@ -1,0 +1,100 @@
+== edicoes
+  2011/12 observacao mudou
+  2016/17 observacao mudou
+  2018/19 observacao mudou
+  2019/20 observacao mudou
+  2020/21 observacao mudou
+  2021/22 observacao mudou
+  2022/23 observacao mudou
+  2023/24 observacao mudou
+  2024/25 observacao mudou
+  2025/26 observacao mudou
+== classificacao_final
+== partidas
+ jogos base 4581 nova 4581
+ campos mudados: {}
+ ids que mudaram de jogo: []
+== gols
+ gols base 11693 nova 11693
+ nomes que somem: 6  nomes novos: 3
+ tipos {'penalti': 613, 'normal': 10863, 'contra': 217} -> {'penalti': 613, 'normal': 10863, 'contra': 217}
+== artilheiros
+  - ('2011/12', 'Asamoah Gyan', '19')
+  - ('2016/17', 'Ali Mabkhout', '31')
+  - ('2020/21', 'Ali Mabkhout', '24')
+  - ('2022/23', 'Ali Mabkhout', '27')
+  - ('2022/23', 'Laba Kodjo', '27')
+  + ('2011/12', 'Asamoah Gyan', '22')
+  + ('2016/17', 'Ali Mabkhout', '33')
+  + ('2020/21', 'Ali Mabkhout', '25')
+  + ('2022/23', 'Laba Kodjo', '28')
+== varreduras no pacote novo
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Nasr de Dubai', 'Khor Fakkan') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Jazira', 'Al-Shabab de Dubai') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Shaab', 'Sharjah') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Baniyas', 'Al-Ain') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Ras Al Khaimah', 'Al-Wasl') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Shabab Al-Ahli', 'Al-Wahda de Abu Dhabi') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Khor Fakkan', 'Al-Shaab') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Wahda de Abu Dhabi', 'Al-Nasr de Dubai') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Shabab de Dubai', 'Shabab Al-Ahli') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Jazira', 'Baniyas') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Sharjah', 'Ras Al Khaimah') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Shabab Al-Ahli', 'Al-Jazira') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Baniyas', 'Al-Wasl') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Ain', 'Sharjah') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Ras Al Khaimah', 'Khor Fakkan') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Shaab', 'Al-Wahda de Abu Dhabi') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Nasr de Dubai', 'Al-Shabab de Dubai') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Shabab de Dubai', 'Al-Shaab') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Wahda de Abu Dhabi', 'Ras Al Khaimah') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Sharjah', 'Al-Wasl') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Shabab Al-Ahli', 'Baniyas') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Jazira', 'Al-Nasr de Dubai') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Baniyas', 'Sharjah') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Wasl', 'Khor Fakkan') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Shaab', 'Al-Jazira') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Ras Al Khaimah', 'Al-Shabab de Dubai') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Ain', 'Al-Wahda de Abu Dhabi') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Nasr de Dubai', 'Shabab Al-Ahli') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Shabab Al-Ahli', 'Al-Shaab') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Jazira', 'Ras Al Khaimah') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Nasr de Dubai', 'Baniyas') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Wahda de Abu Dhabi', 'Al-Wasl') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Khor Fakkan', 'Sharjah') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Shabab de Dubai', 'Al-Ain') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Wasl', 'Al-Ain') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Ain', 'Al-Jazira') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Sharjah', 'Al-Wahda de Abu Dhabi') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Wasl', 'Al-Shabab de Dubai') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Shaab', 'Al-Nasr de Dubai') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Ras Al Khaimah', 'Shabab Al-Ahli') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Baniyas', 'Khor Fakkan') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Shabab Al-Ahli', 'Al-Ain') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Wahda de Abu Dhabi', 'Khor Fakkan') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Nasr de Dubai', 'Ras Al Khaimah') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Shaab', 'Baniyas') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Shabab de Dubai', 'Sharjah') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Khor Fakkan', 'Al-Ain') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Baniyas', 'Al-Wahda de Abu Dhabi') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Khor Fakkan', 'Al-Shabab de Dubai') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Ain', 'Al-Nasr de Dubai') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Sharjah', 'Al-Jazira') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Ras Al Khaimah', 'Al-Shaab') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Ras Al Khaimah', 'Baniyas') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Nasr de Dubai', 'Al-Wasl') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Shabab Al-Ahli', 'Sharjah') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Jazira', 'Khor Fakkan') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Shaab', 'Al-Ain') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Shabab de Dubai', 'Al-Wahda de Abu Dhabi') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Jazira', 'Al-Wasl') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Ain', 'Ras Al Khaimah') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Khor Fakkan', 'Shabab Al-Ahli') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Baniyas', 'Al-Shabab de Dubai') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Sharjah', 'Al-Nasr de Dubai') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Wasl', 'Al-Shaab') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Wahda de Abu Dhabi', 'Al-Jazira') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Wasl', 'Shabab Al-Ahli') 2
+  mesmo mando repetido ('1999/00', 'Liga', '', 'Shabab Al-Ahli', 'Emirates Club') 2
+  mesmo mando repetido ('2001/02', 'Liga', '', 'Al-Shabab de Dubai', 'Al-Nasr de Dubai') 2
+  mesmo mando repetido ('2011/12', 'Liga', '', 'Al-Ain', 'Ajman') 2

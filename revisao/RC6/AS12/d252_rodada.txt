@@ -1,0 +1,46 @@
+### kor-1 rodada: 92a877e96 -> bf9fb8f96
+ganharam rodada: 875 {'1985': 6, '1987': 44, '1988': 31, '1989': 10, '1990': 12, '1991': 49, '1992': 16, '1993': 10, '1994': 54, '1995': 22, '1996': 71, '1997': 15, '1998': 6, '1999': 18, '2000': 22, '2001': 4, '2002': 47, '2003': 83, '2004': 72, '2005': 71, '2009': 104, '2010': 76, '2011': 14, '2012': 18}
+mudaram de rodada: 653 {'1985': 3, '1987': 30, '1988': 26, '1989': 2, '1990': 8, '1991': 29, '1992': 14, '1993': 5, '1994': 45, '1995': 13, '1996': 52, '1997': 3, '1999': 12, '2000': 11, '2001': 4, '2002': 4, '2003': 15, '2004': 42, '2005': 46, '2009': 77, '2010': 98, '2011': 2, '2012': 112}
+perderam a rodada: []
+mudança depois de 2012: [] 0
+sem rodada de 1984 a 2012 (commit): {'1983': 17, '1984': 2, '1986': 2, '1995': 3, '1996': 2, '1998': 5, '1999': 5, '2000': 5, '2004': 4, '2005': 4, '2006': 4, '2007': 6, '2008': 6, '2009': 6, '2010': 6, '2011': 6}
+clube 2+ vezes na mesma (temporada, fase, grupo, rodada): 0 []
+
+## contra o transfermarkt (jogo casado por data ±1 e placar, único)
+2000: tm 135 jogos; {'igual': 96, 'sem casar': 44}
+2003: tm 264 jogos; {'igual': 264}
+2006: tm 6 jogos; {'sem casar': 186}
+2009: tm 210 jogos; {'igual': 210, 'sem casar': 6}
+2012: tm 240 jogos; {'igual': 239, 'sem casar': 113}
+
+## contra a ko (leitor do AS9: jogo casado por data e placar, único na página)
+1984: {'sem casar': 114}
+1985: {'igual': 84}
+1986: {'sem casar': 62}
+1987: {'igual': 77, 'sem casar': 1}
+1988: {'igual': 60}
+1989: {'igual': 120}
+1990: {'igual': 89, 'sem casar': 1}
+1991: {'igual': 120}
+1992: {'igual': 90}
+1993: {'igual': 90}
+1994: {'igual': 105}
+1995: {'sem casar': 115}
+1996: {'sem casar': 146}
+1997: {'igual': 90}
+1998: {'igual': 90, 'sem casar': 5}
+1999: {'igual': 135, 'sem casar': 5}
+2000: {'igual': 135, 'sem casar': 5}
+2001: {'igual': 135}
+2002: {'igual': 135}
+2003: {'igual': 264}
+2004: {'sem casar': 160}
+2005: {'sem casar': 160}
+2006: {'sem casar': 186}
+2007: {'sem casar': 188}
+2008: {'igual': 182, 'sem casar': 6}
+2009: {'igual': 210, 'sem casar': 6}
+2010: {'igual': 210, 'sem casar': 6}
+2011: {'igual': 240, 'sem casar': 6}
+2012: {'sem casar': 352}
+TOTAL: {'sem casar': 1524, 'igual': 2661}

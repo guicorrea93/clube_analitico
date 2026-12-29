@@ -1,0 +1,12 @@
+irn-1 2792ee37b: grupos com 2+ grafias 3, gols 15
+     ('2000/01', 'Saipa', 'abolghasempoor behnam') {'Behnam Abolghasempoor': 1, 'Behnam ABolghasempoor': 1}
+     ('2003/04', 'Bargh Shiraz', 'mansouri') {'Mansouri': 5, 'mansouri': 1}
+     ('2003/04', 'Pas Tehran', 'bayatinia') {'Bayatinia': 5, 'bayatinia': 2}
+   um nome dentro do outro (2+ palavras em comum): 2 [('1999/00', 'Zob Ahan', 'Reza Sahebi', 'Reza Sahebi [pen]'), ('2000/01', 'Sepahan', 'Amin Musavi', 'Seyyed-Amin Musavi')]
+   minuto 0: 0 | lixo no nome: [('Amir\xa0Hossein Sadeghi', 2), ('Reza Sahebi [pen]', 1), ('Alimirza Ostovari [pen]', 1), ('Vahid Mazaheri [pen.]', 1), ('Jahan S.n.', 1)]
+irn-1 435fed5b6: grupos com 2+ grafias 3, gols 15
+     ('2000/01', 'Saipa', 'abolghasempoor behnam') {'Behnam Abolghasempoor': 1, 'Behnam ABolghasempoor': 1}
+     ('2003/04', 'Bargh Shiraz', 'mansouri') {'Mansouri': 5, 'mansouri': 1}
+     ('2003/04', 'Pas Tehran', 'bayatinia') {'Bayatinia': 5, 'bayatinia': 2}
+   um nome dentro do outro (2+ palavras em comum): 1 [('2000/01', 'Sepahan', 'Amin Musavi', 'Seyyed-Amin Musavi')]
+   minuto 0: 0 | lixo no nome: []

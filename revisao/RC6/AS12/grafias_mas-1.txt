@@ -1,0 +1,21 @@
+mas-1 68f1a4f59: grupos com 2+ grafias 23, gols 154
+     ('2002', 'Melaka United', 'k nanthakumar') {'K. Nanthakumar': 1, 'K.Nanthakumar': 2}
+     ('2003', 'Perak', 'saravanan v') {'V.Saravanan': 7, 'V. Saravanan': 1}
+     ('2003', 'Sarawak', 'sapian wahid') {'Sapian Wahid': 11, 'Sapian wahid': 1}
+     ('2003', 'Selangor', 'd surendran') {'D.Surendran': 4, 'D. Surendran': 1}
+     ('2003', 'Sri Pahang', 'cristiano da silva') {'Cristiano Da Silva': 5, 'Cristiano da Silva': 1}
+     ('2009', 'Kuala Muda Naza', 'k rajan') {'K. Rajan': 4, 'K Rajan': 1}
+     ('2009', 'Negeri Sembilan', 'kunalan s') {'S Kunalan': 2, 'S. Kunalan': 3}
+     ('2009', 'Sri Pahang', 'akil azamuddin md') {'Azamuddin Md Akil': 6, 'Md Azamuddin Akil': 2}
+     ('2009', 'Sri Pahang', 'kartigesu r') {'R Kartigesu': 4, 'R. Kartigesu': 1}
+     ('2009', 'Sri Pahang', 'r surendran') {'R Surendran': 1, 'R. Surendran': 2}
+     ('2012', 'Perak', 'albert bodjongo ebosse') {'Albert Ebossé Bodjongo': 6, 'Albert Ebosse Bodjongo': 1}
+     ('2012', 'Sarawak', 'epalle joel') {'Joël Epalle': 2, 'Joel Epalle': 1}
+     ('2012', 'Selangor', 'balaban bosko') {'Boško Balaban': 11, 'Bosko Balaban': 1}
+     ('2016', "Johor Darul Ta'zim", 'antonio elias marcos santos') {'Marcos António Elias Santos': 2, 'Marcos Antonio Elias Santos': 1}
+     ('2016', "Johor Darul Ta'zim", 'diaz jorge pereyra') {'Jorge Pereyra Díaz': 10, 'Jorge Pereyra Diaz': 8}
+   um nome dentro do outro (2+ palavras em comum): 29 [('2002', 'Selangor', 'Aiman Wong', 'Aiman Wong Abdullah'), ('2003', 'Kelantan', 'Akmal Ahmad Tabarani', 'Akmal Tabarani'), ('2004', 'Perlis', 'Kaironnisam Hussain', 'Kaironnisam Sahabuddin Hussain'), ('2004', 'Penang', 'Jose Barreto', 'Jose Marcio Barreto'), ('2004', 'Kedah Darul Aman', 'Akmal Rizal Ahmad Rakhli', 'Akmal Rizal Rakhli'), ('2004', 'Sarawak', 'Fernando Manuel', 'Fernando Manuel Co'), ('2004', 'Sarawak', 'Rodrigo Anderson', 'Rodrigo Anderson Silva'), ('2009', 'UPB-MyTeam', 'Fazrul Hazli', 'Fazrul Hazli Kadri')]
+   minuto 0: 5 | lixo no nome: []
+mas-1 a13bc84eb: grupos com 2+ grafias 0, gols 0
+   um nome dentro do outro (2+ palavras em comum): 27 [('2002', 'Selangor', 'Aiman Wong', 'Aiman Wong Abdullah'), ('2003', 'Kelantan', 'Akmal Ahmad Tabarani', 'Akmal Tabarani'), ('2004', 'Perlis', 'Kaironnisam Hussain', 'Kaironnisam Sahabuddin Hussain'), ('2004', 'Penang', 'Jose Barreto', 'Jose Marcio Barreto'), ('2004', 'Kedah Darul Aman', 'Akmal Rizal Ahmad Rakhli', 'Akmal Rizal Rakhli'), ('2004', 'Sarawak', 'Fernando Manuel', 'Fernando Manuel Co'), ('2004', 'Sarawak', 'Rodrigo Anderson', 'Rodrigo Anderson Silva'), ('2009', 'UPB-MyTeam', 'Fazrul Hazli', 'Fazrul Hazli Kadri')]
+   minuto 0: 0 | lixo no nome: []

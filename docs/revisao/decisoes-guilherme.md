@@ -188,6 +188,7 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-253 (Ásia, qat-1, 26/12):** artilheiro com o nome confirmado e o número de uma fonte só: fica o número da lista oficial (qsl.qa), ou o da soma quando ela cobre 95% ou mais dos gols (A); as outras fontes na observação.
 - **D-254 (Brasil, 26/12):** o agente 1 (5a862453) subiu ES, AP, DF, MS, RR, RO, RN, PB, MA e SE e recarregou SP, PA, SC e Série C pelo dfd9b513 sem a liberação da revisão (RC5-269 vice de SC 1931 no ar). Resposta: deixar no ar; a coleta Brasil conserta primeiro RC5-269 e as regressões, e o agente 1 recarrega quando a revisão liberar.
 - **D-255 (painel, 26/12):** a nota "data entre ..." (D-228) aparece na aba Jogos no lugar da data, nos jogos sem data; numa etapa própria do agente 1, conferida pela revisão depois.
+- **D-256 (Brasil, PI 2016, 29/12):** a final do 2º turno fica com o 3-1 de campo, a nota do TJD-PI e o -3 do Altos (B); não vira W.O.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -3969,6 +3970,16 @@ Provas completas: revisao/RC6/brutos/decisoes_AS6.md, decisoes_AS7.md, decisoes_
 |---|---|---|---|
 | D-254 | estaduais do Brasil | 10 estaduais subidos e SP, PA, SC e Série C recarregados (5a862453) sem a liberação da revisão: desfazer ou deixar? | deixar no ar e consertar rápido (**respondida 26/12**) |
 | D-255 | painel | Mostrar a nota "data entre ..." na aba Jogos, nos jogos sem data | sim, numa etapa própria (**respondida 26/12**) |
+
+## Decisões novas (29/12/2026, Brasil: PI 2016)
+
+| D | Competição | Pergunta | Resposta |
+|---|---|---|---|
+| D-256 | bra-pi-1 | 2016, final do 2º turno: o TJD-PI tirou o título do turno do Altos (jogador suspenso). W.O. do River ou o 3-1 de campo com a nota? | B: 3-1 de campo, nota e -3 do Altos (**respondida 29/12**) |
+
+Prova: a tabela da final do 2º turno na página tira 3 pontos do Altos e não dá os pontos ao River; a imprensa fala em perda
+do título do turno, sem W.O.; só o ogol marca "DA"; o projeto já trata jogador irregular como ajuste com o jogo de campo
+(SA-001, RR 2014, RO 2016). Detalhe: revisao/RC6/brutos/decisoes_BR14.md.
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

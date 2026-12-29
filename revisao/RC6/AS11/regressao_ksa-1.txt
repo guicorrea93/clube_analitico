@@ -1,0 +1,37 @@
+== edicoes
+== classificacao_final
+== partidas
+ jogos base 5968 nova 5968
+ campos mudados: {'observacao': 4}
+ ids que mudaram de jogo: []
+== gols
+ gols base 15474 nova 15474
+ nomes que somem: 10  nomes novos: 2
+ tipos {'normal': 13477, 'contra': 337, 'penalti': 1660} -> {'normal': 13477, 'contra': 337, 'penalti': 1660}
+== artilheiros
+== varreduras no pacote novo
+  mesmo mando repetido ('1976/77', 'Liga', '', 'Al-Hilal', 'Al-Nassr') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Hilal', 'Al-Wehda de Meca') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Ettifaq', 'Al-Nassr') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Najma de Unaizah', 'Al-Shoulla') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Nassr', 'Al-Ittihad') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Taawoun', 'Al-Riyadh') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Wehda de Meca', 'Al-Najma de Unaizah') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Ahli de Jeddah', 'Al-Shoulla') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Nassr', 'Al-Najma de Unaizah') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Ettifaq', 'Al-Ahli de Jeddah') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Shabab', 'Al-Shoulla') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Ittihad', 'Al-Wehda de Meca') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Najma de Unaizah', 'Al-Ettifaq') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Hilal', 'Al-Tai') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Shoulla', 'Al-Taawoun') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Shabab', 'Al-Ittihad') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Wehda de Meca', 'Al-Taawoun') 2
+  mesmo mando repetido ('1997/98', 'Liga', '', 'Al-Najma de Unaizah', 'Al-Tai') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Wehda de Meca', 'Al-Ahli de Jeddah') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Ahli de Jeddah', 'Al-Ettifaq') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Ahli de Jeddah', 'Al-Riyadh') 2
+  mesmo mando repetido ('1998/99', 'Liga', '', 'Al-Tai', 'Hajer') 2
+  mesmo mando repetido ('1999/00', 'Liga', '', 'Al-Nassr', 'Al-Wehda de Meca') 2
+  mesmo mando repetido ('2000/01', 'Liga', '', 'Al-Nassr', 'Sadous') 2
+  mesmo mando repetido ('2005/06', 'Liga', '', 'Al-Hazem', 'Al-Ittihad') 2
