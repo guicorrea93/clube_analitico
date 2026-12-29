@@ -1253,3 +1253,46 @@ A checagem nova foi testada com um "NaN" posto de propósito numa tela, e acusou
   - Mudaram os artilheiros (ARTC) de tah-1, tah-2, tah-copa, png-1 e sol-1, e as curiosidades de tah-1 e tah-copa.
 - **Fora:** asa-1, van-1 e van-2 (não mudaram) e a ncl-2 (D-227).
 - **Teste:** testar_telas com 611 telas, 0 erro (todas as abas das 15 e duas de cada uma das outras 163).
+
+## Agente 1 (29/12/2026): América do Sul pelo c91955e2 e RC5-422
+
+**Subidas e recargas pelo c91955e2** (`carregar_head.py` com `REF`; o mesmo commit do main nos 45 pacotes), todas
+"-> OK":
+- **NOVAS na LIBERADAS (30):** per-2, per-3, per-copa-liga, per-copa-bicentenario, per-supercopa, per-torneo-inca,
+  chi-2, chi-3, chi-copa-liga, chi-supercopa, bol-2, bol-3, bol-copa-liga, bol-torneo-play-off, par-2, par-3,
+  par-supercopa, ecu-3, ecu-supercopa, col-3, col-supercopa, ven-supercopa, uru-supercopa, arg-3, arg-copa-liga,
+  arg-copa-superliga, arg-copa-campeonato, arg-supercopa, arg-supercopa-internacional e arg-trofeo-campeones.
+  - Os 9 países já estavam no site, com bandeira.
+  - Escudos (clubes com escudo): arg-3 43/116, chi-2 45/83, chi-3 23/175, ecu-3 23/360, per-2 30/161, per-3 24/258,
+    bol-2 25/223, par-2 25/78, par-3 15/52, col-3 2/39; nas copas e supercopas, quase todos.
+- **Recarregadas (15):** chi-1, bol-1, par-1, par-copa, col-1, ecu-1, ecu-2, col-copa, ecu-copa, ven-1, uru-1, uru-2,
+  uru-copa, arg-1 e arg-copa. Mudaram no painel todas menos a arg-copa, que saiu igual.
+- **Esperam (ficam como estão):** per-1, col-2, chi-copa, ven-copa, ven-2, ven-3, arg-2 e uru-3.
+  - Em per-1, col-2 e chi-copa mudou só o "de onde veio/para onde foi" (mv) e o nome dos níveis 2 e 3 (CONF.niveis),
+    porque a 2ª e a 3ª divisões do país entraram no site. Os dados delas, não.
+- Nada do painel usa o `partida_id` do pacote.
+
+**Vice e 3º que mudaram no ar** (das recarregadas; nenhum campeão):
+- uru-2 1998: **vice Progreso → Frontera Rivera**; 3º em 1988 (El Tanque Sisley → Sud América).
+- bol-1: 3º em 1976 (Blooming → Guabirá) e 1978 (San José → Oriente Petrolero).
+- col-1: 3º em 1995 (América de Cali → Atlético Nacional) e 2000 (Independiente Santa Fe → Deportes Tolima).
+- ecu-2: 3º em 2007 (Aucas → Técnico Universitario) e 2020 (Atlético Porteño → América de Quito).
+- ven-1: 3º em 1994 (Mineros de Guayana → Trujillanos).
+
+**Gerador:** per-supercopa, par-supercopa, arg-copa-campeonato e arg-trofeo-campeones não têm nenhum empate. O cartão
+"Empate com mais gols" sai, e o gerador parava aí.
+
+**RC5-422:**
+- Sem pontuação (EDS.pv vazio), a Classificação fica sem a coluna Pts. Se a fonte dá os pontos oficiais de alguma linha,
+  a coluna fica, com esses pontos, mas sem a dica "vitória = null pontos" (glp-1, guf-1, ksa-1, qat-1, smn-1, uae-1: 22
+  edições).
+- A linha sem os pontos oficiais mostra "—", e não a conta com pontuação nula.
+- Em Campanhas do clube, "–". O cartão "Vantagem do campeão" só sai com pontuação.
+- No navegador: ksa-1 1957/58 e tga-1 1990 sem a coluna; glp-1 1968/69 com os pontos da fonte e sem a dica.
+- O `testar_telas.py` passa a acusar também "null" solto.
+
+**208 competições no site** (178 + 30).
+
+**Teste:** testar_telas com 2.092 telas, 0 erro (agora acusa também "null" solto):
+- 1.249: todas as abas das que mudaram ou entraram e duas telas de cada uma das outras;
+- 843: a Classificação de todas as edições sem pontuação (RC5-422).

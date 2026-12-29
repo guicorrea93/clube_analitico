@@ -22,7 +22,7 @@ ROTAS += ["clube/" + s for s in ("resumo", "campanhas", "confrontos", "jogos", "
 LEVES = ["historia/corrida", "campeonato/resumo"]
 TEXTO_RUIM = r"""() => { const a = document.querySelector('.aba:not([hidden])'); if (!a) return '';
   const t = a.innerText + ' ' + [...a.querySelectorAll('[data-dica], [title]')].map(x => (x.dataset.dica || '') + ' ' + (x.title || '')).join(' ');
-  const m = t.match(/.{0,40}(\bNaN\b|\bundefined\b|nullº|\bnull\b colocado).{0,20}/); return m ? m[0] : ''; }"""
+  const m = t.match(/.{0,40}(\bNaN\b|\bundefined\b|\bnull\b|nullº).{0,20}/); return m ? m[0] : ''; }"""
 ESPERA = 1500   # ms depois do load: deixa os gráficos e as corridas desenharem
 
 
