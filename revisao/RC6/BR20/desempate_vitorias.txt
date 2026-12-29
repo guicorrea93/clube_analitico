@@ -1,0 +1,351 @@
+bra-ac-1: base 0, novo 3
+  novo: 1984 5º Vasco da Gama-AC (1 V) antes de Amapá-AC (2 V), 4 J 4 p
+  novo: 2001 3º Andirá-AC (3 V) antes de Independência (4 V), 10 J 15 p
+  novo: 2009 8º Independência (1 V) antes de ADESG (2 V), 9 J 6 p
+bra-al-1: base 0, novo 4
+  novo: 1927 5º Uruguai (1 V) antes de Barroso (2 V), 6 J 4 p
+  novo: 1999 7º Comercial-AL (7 V) antes de Jaciobá (8 V), 22 J 28 p
+  novo: 2016 7º CSE (6 V) antes de Sporting FC (7 V), 16 J 24 p
+  novo: 2019 6º ASA (1 V) antes de Murici (2 V), 7 J 7 p
+bra-am-1: base 0, novo 6
+  novo: 1964 3º Fast-AM (6 V) antes de América-AM (7 V), 16 J 18 p
+  novo: 1972 4º Rodoviária (4 V) antes de Rio Negro-AM (5 V), 12 J 13 p
+  novo: 1979 6º Libermorro (2 V) antes de São Raimundo (4 V), 18 J 10 p
+  novo: 1986 7º Libermorro (1 V) antes de América-AM (2 V), 14 J 6 p
+  novo: 1987 6º Fast-AM (3 V) antes de Sul América (4 V), 16 J 12 p
+  novo: 2016 5º Manaus FC (2 V) antes de São Raimundo (3 V), 12 J 13 p
+bra-ap-1: base 0, novo 1
+  novo: 2003 5º Amapá (1 V) antes de Cristal (2 V), 8 J 8 p
+bra-ba-1: base 3, novo 20
+  novo: 1935 6º Ypiranga-BA (3 V) antes de Fluminense de Salvador (4 V), 14 J 9 p
+  novo: 1956 3º Vitória (6 V) antes de Ypiranga-BA (7 V), 12 J 15 p
+  novo: 1960 3º Fluminense-BA (6 V) antes de Leônico-BA (7 V), 16 J 18 p
+  novo: 1960 5º Galícia (5 V) antes de Vitória (6 V), 16 J 15 p
+  novo: 1961 4º Ypiranga-BA (0 V) antes de Vitória (1 V), 4 J 3 p
+  novo: 1968 10º Flamengo-BA (2 V) antes de Colo Colo-BA (4 V), 12 J 10 p
+  novo: 1969 14º Colo Colo-BA (1 V) antes de São Cristóvão-BA (2 V), 14 J 6 p
+  novo: 1972 8º Botafogo-BA (5 V) antes de Conquista 1967 (7 V), 24 J 21 p
+  novo: 1985 10º Atlético-BA (3 V) antes de Botafogo-BA (5 V), 22 J 12 p
+  novo: 1990 7º Catuense (1 V) antes de Jacuipense (3 V), 9 J 6 p
+  novo: 2002 9º Poções (3 V) antes de Atlético-BA (4 V), 16 J 16 p
+  novo: 2003 7º Juazeiro (2 V) antes de Colo Colo-BA (3 V), 8 J 11 p
+  novo: 2007 7º Vitória da Conquista (6 V) antes de Camaçari (7 V), 22 J 26 p
+  novo: 2008 7º Feirense (7 V) antes de Ipitanga (8 V), 22 J 28 p
+  novo: 2012 9º Serrano-BA (4 V) antes de Fluminense-BA (5 V), 22 J 23 p
+  novo: 2016 11º Colo Colo-BA (0 V) antes de Feirense (1 V), 8 J 3 p
+  novo: 2022 9º UNIRB (1 V) antes de Vitória da Conquista (2 V), 9 J 7 p
+  novo: 2025 7º Barcelona de Ilhéus (1 V) antes de Jequié (2 V), 9 J 9 p
+  novo: 2026 8º Bahia de Feira (2 V) antes de Galícia (3 V), 9 J 9 p
+bra-ce-1: base 3, novo 12
+  novo: 1950 4º América-CE (3 V) antes de Gentilândia (4 V), 12 J 11 p
+  novo: 1953 5º Calouros do Ar (4 V) antes de Ceará (5 V), 14 J 13 p
+  novo: 1961 6º Gentilândia (4 V) antes de Nacional-CE (6 V), 21 J 13 p
+  novo: 1975 7º Icasa (2 V) antes de Maguari (3 V), 10 J 8 p
+  novo: 1978 9º América-CE (2 V) antes de Calouros do Ar (4 V), 27 J 10 p
+  novo: 1979 9º Quixadá (2 V) antes de Calouros do Ar (4 V), 36 J 14 p
+  novo: 1985 8º Quixadá (5 V) antes de Calouros do Ar (6 V), 27 J 19 p
+  novo: 2004 5º Quixadá (6 V) antes de Atlético Cearense (8 V), 20 J 26 p
+  novo: 2006 5º Maranguape (5 V) antes de Quixadá (6 V), 18 J 22 p
+  novo: 2006 7º Itapipoca (4 V) antes de Atlético Cearense (5 V), 18 J 19 p
+  novo: 2023 8º Pacajus (3 V) antes de Barbalha (4 V), 11 J 12 p
+bra-df-1: base 0, novo 4
+  novo: 2003 5º Ceilândia (4 V) antes de Guará (5 V), 11 J 15 p
+  novo: 2012 8º Ceilandense (3 V) antes de Legião (4 V), 12 J 13 p
+  novo: 2017 11º CA Taguatinga (1 V) antes de Brasília (2 V), 11 J 7 p
+  novo: 2019 3º Real Brasília (5 V) antes de Unaí EC (6 V), 15 J 22 p
+bra-es-1: base 1, novo 19
+  novo: 1970 7º Industrial-ES (1 V) antes de Santos de Barra de São Francisco (2 V), 14 J 6 p
+  novo: 1973 4º Industrial-ES (1 V) antes de Santo Antônio-ES (3 V), 14 J 11 p
+  novo: 1980 6º Estrela do Norte (8 V) antes de Barrense (9 V), 28 J 27 p
+  novo: 1990 4º Muniz Freire (7 V) antes de Rio Branco-ES (8 V), 17 J 20 p
+  novo: 1990 7º Ibiraçu (6 V) antes de Vitória-ES (7 V), 18 J 19 p
+  novo: 1991 8º Guarapari (3 V) antes de Estrela do Norte (4 V), 16 J 15 p
+  novo: 1991 12º Comercial de Alegre (4 V) antes de Aracruz (5 V), 16 J 13 p
+  novo: 1993 12º Colatina (1 V) antes de Rio Pardo-ES (2 V), 13 J 8 p
+  novo: 1995 9º Colatina (7 V) antes de Alfredo Chaves (9 V), 26 J 33 p
+  novo: 1996 9º São Mateus (3 V) antes de Comercial de Alegre (4 V), 16 J 15 p
+  novo: 1998 5º Serra (7 V) antes de Aracruz (8 V), 20 J 27 p
+  novo: 1998 7º Comercial de Alegre (5 V) antes de Mimosense (6 V), 20 J 25 p
+  novo: 1999 9º Aracruz (5 V) antes de Comercial de Alegre (7 V), 22 J 25 p
+  novo: 2004 6º CTE Colatina (4 V) antes de Vilavelhense (5 V), 16 J 17 p
+  novo: 2007 3º Vilavelhense (5 V) antes de Colatinense (6 V), 11 J 19 p
+  novo: 2014 6º Real Noroeste (5 V) antes de Desportiva-ES (6 V), 16 J 21 p
+  novo: 2017 8º Rio Branco-ES (2 V) antes de Real Noroeste (3 V), 9 J 10 p
+  novo: 2022 7º Desportiva-ES (2 V) antes de Vilavelhense (3 V), 11 J 11 p
+  novo: 2026 5º Rio Branco-ES (3 V) antes de Real Noroeste (4 V), 11 J 14 p
+bra-go-1: base 1, novo 15
+  novo: 1956 7º Vila Nova-GO (4 V) antes de São Paulo-GO (5 V), 18 J 12 p
+  novo: 1964 6º Vila Nova-GO (10 V) antes de Anápolis (11 V), 22 J 23 p
+  novo: 1968 7º Anapolina (2 V) antes de Atlético-GO (6 V), 18 J 15 p
+  novo: 1969 6º Goiânia (7 V) antes de Atlético-GO (8 V), 18 J 19 p
+  novo: 1991 8º Novo Horizonte (6 V) antes de Santa Helena (7 V), 26 J 23 p
+  novo: 1992 10º Santa Helena (9 V) antes de Pires do Rio (10 V), 30 J 27 p
+  novo: 1994 12º CRAC (8 V) antes de Inhumas (10 V), 34 J 28 p
+  novo: 1994 16º Piracanjuba (5 V) antes de Quirinópolis (6 V), 34 J 24 p
+  novo: 1998 7º Itumbiara (7 V) antes de Santa Helena (8 V), 24 J 27 p
+  novo: 2001 7º Goiânia (5 V) antes de Novo Horizonte (6 V), 13 J 20 p
+  novo: 2005 6º CRAC (6 V) antes de Goiatuba EC (7 V), 17 J 24 p
+  novo: 2007 11º Goiânia (2 V) antes de Rioverdense (4 V), 17 J 13 p
+  novo: 2018 8º Anápolis (3 V) antes de Itumbiara (4 V), 14 J 13 p
+  novo: 2020 9º Iporá (3 V) antes de Grêmio Anápolis (4 V), 12 J 14 p
+bra-ma-1: base 1, novo 6
+  novo: 1967 5º Sampaio Corrêa (1 V) antes de Maranhão (2 V), 10 J 5 p
+  novo: 1990 11º Lago Verde (1 V) antes de Vitória do Mar (2 V), 16 J 4 p
+  novo: 1996 3º Moto Club (10 V) antes de Codó (12 V), 28 J 42 p
+  novo: 2004 8º Lago Verde (5 V) antes de Viana (6 V), 18 J 19 p
+  novo: 2014 8º Maranhão (1 V) antes de SE Balsas FC (2 V), 9 J 7 p
+bra-mg-1: base 1, novo 44
+  novo: 1918 4º Sete de Setembro-MG (0 V) antes de Luzitano-MG (1 V), 6 J 2 p
+  novo: 1927 6º Retiro (2 V) antes de Sete de Setembro-MG (3 V), 10 J 8 p
+  novo: 1932 LMDT 3º Alves Nogueira (6 V) antes de Guarany B. Horizonte (7 V), 14 J 15 p
+  novo: 1933 3º Tupynambás (6 V) antes de Siderúrgica (7 V), 15 J 16 p
+  novo: 1934 5º Cruzeiro (3 V) antes de Retiro (4 V), 12 J 10 p
+  novo: 1945 5º Uberaba (4 V) antes de Sete de Setembro-MG (5 V), 18 J 12 p
+  novo: 1956 3º Democrata-SL (9 V) antes de Siderúrgica (11 V), 18 J 23 p
+  novo: 1958 11º Pedro Leopoldo FC (4 V) antes de Asas (5 V), 15 J 12 p
+  novo: 1960 7º Valeriodoce (9 V) antes de Pedro Leopoldo FC (11 V), 30 J 28 p
+  novo: 1961 4º Guarani-MG (11 V) antes de Democrata-SL (12 V), 26 J 30 p
+  novo: 1961 13º Sete de Setembro-MG (2 V) antes de Meridional (4 V), 26 J 13 p
+  novo: 1962 6º Democrata-SL (6 V) antes de Valeriodoce (8 V), 22 J 20 p
+  novo: 1962 10º Guarani-MG (5 V) antes de Renascença (6 V), 22 J 17 p
+  novo: 1963 9º Villa Nova-MG (4 V) antes de Pedro Leopoldo FC (6 V), 22 J 17 p
+  novo: 1965 7º Uberaba (5 V) antes de Nacional Uberaba (8 V), 22 J 18 p
+  novo: 1966 5º América-MG (8 V) antes de Villa Nova-MG (9 V), 22 J 22 p
+  novo: 1967 4º Formiga (6 V) antes de Uberaba (7 V), 22 J 20 p
+  novo: 1967 5º Uberaba (7 V) antes de Araxá (9 V), 22 J 20 p
+  novo: 1967 9º Uberlândia (5 V) antes de Democrata-SL (8 V), 22 J 18 p
+  novo: 1970 18º Paraense-MG (5 V) antes de Araxá (7 V), 14 J 14 p
+  novo: 1970 21º Formiga (4 V) antes de Nacional Uberaba (5 V), 14 J 11 p
+  novo: 1971 5º Valeriodoce (7 V) antes de Uberlândia (8 V), 22 J 21 p
+  novo: 1974 11º Uberlândia (0 V) antes de Sete de Setembro-MG (1 V), 6 J 3 p
+  novo: 1976 19º Democrata-GV (1 V) antes de União Tijucana (3 V), 10 J 6 p
+  novo: 1977 5º Valeriodoce (6 V) antes de Caldense (7 V), 22 J 21 p
+  novo: 1978 8º Uberlândia (4 V) antes de Araxá (6 V), 22 J 18 p
+  novo: 1979 7º Villa Nova-MG (11 V) antes de Valeriodoce (13 V), 30 J 33 p
+  novo: 1980 11º Nacional de Muriaé (1 V) antes de Atlético Três Corações (2 V), 6 J 6 p
+  novo: 1980 15º Araxá (1 V) antes de Araguari (2 V), 6 J 5 p
+  novo: 1985 11º Villa Nova-MG (4 V) antes de XV Uber (6 V), 26 J 19 p
+  novo: 1985 13º Guarani-MG (5 V) antes de Nacional Uberaba (6 V), 26 J 19 p
+  novo: 1986 12º Democrata-SL (7 V) antes de Nacional Uberaba (8 V), 30 J 25 p
+  novo: 1988 5º Democrata-SL (10 V) antes de América-MG (11 V), 30 J 31 p
+  novo: 1989 11º Flamengo-MG (4 V) antes de Pouso Alegre (5 V), 16 J 13 p
+  novo: 1990 7º Paraisense (12 V) antes de Uberlândia (13 V), 34 J 35 p
+  novo: 1990 10º Valeriodoce (11 V) antes de Caldense (13 V), 34 J 33 p
+  novo: 1992 15º Flamengo-MG (2 V) antes de Paraisense (4 V), 14 J 13 p
+  novo: 1992 16º Paraisense (4 V) antes de Mamoré (5 V), 14 J 13 p
+  novo: 1999 4º Caldense (8 V) antes de Democrata-GV (9 V), 28 J 35 p
+  novo: 1999 9º Rio Branco-MG (6 V) antes de Ipiranga (7 V), 20 J 27 p
+  novo: 2004 11º Social (3 V) antes de Mamoré (4 V), 13 J 13 p
+  novo: 2013 5º Caldense (3 V) antes de Tupi (4 V), 11 J 15 p
+  novo: 2020 6º Boa Esporte (3 V) antes de Uberlândia (4 V), 11 J 14 p
+  novo: 2026 11º Athletic Club (1 V) antes de Itabirito FC (2 V), 8 J 7 p
+bra-ms-1: base 2, novo 6
+  novo: 1997 4º Paranaibense (2 V) antes de Marítimos (3 V), 8 J 10 p
+  novo: 2002 16º Mundo Novo EC (1 V) antes de Maracaju (2 V), 8 J 6 p
+  novo: 2003 7º Operário-MS (4 V) antes de Coxim (5 V), 10 J 16 p
+  novo: 2011 9º 7 de Setembro-MS (5 V) antes de SERC (6 V), 14 J 21 p
+  novo: 2011 14º Ponta Porã (1 V) antes de Operário-MS (2 V), 14 J 7 p
+bra-mt-1: base 1, novo 9
+  novo: 1994 12º União-MT (1 V) antes de Grêmio Jaciara (3 V), 12 J 9 p
+  novo: 1997 5º Barra do Garças (4 V) antes de Sorriso EC (5 V), 14 J 18 p
+  novo: 1998 3º União-MT (3 V) antes de Barra do Garças (4 V), 12 J 15 p
+  novo: 2002 5º Santa Cruz-MT (3 V) antes de Dom Bosco-MT (4 V), 9 J 13 p
+  novo: 2011 9º CRAC-MT (1 V) antes de Sinop (3 V), 10 J 10 p
+  novo: 2012 3º Mixto (7 V) antes de Vila Aurora (8 V), 20 J 30 p
+  novo: 2012 8º Sorriso EC (4 V) antes de Mato Grosso EC (5 V), 18 J 17 p
+  novo: 2017 8º Cacerense (0 V) antes de AA Araguaia (1 V), 8 J 3 p
+bra-pa-1: base 1, novo 9
+  novo: 1913 4º Internacional-PA (1 V) antes de Panther (2 V), 6 J 5 p
+  novo: 1977 8º Abaetetubense (2 V) antes de Santarém (3 V), 10 J 7 p
+  novo: 1977 11º Sacramenta (2 V) antes de Liberato de Castro (3 V), 10 J 6 p
+  novo: 1984 5º Izabelense (3 V) antes de Pinheirense (5 V), 18 J 12 p
+  novo: 2005 9º Carajás (3 V) antes de Bragantino-PA (4 V), 9 J 13 p
+  novo: 2021 5º Independente Tucuruí (3 V) antes de Itupiranga (4 V), 10 J 14 p
+  novo: 2023 9º Bragantino-PA (1 V) antes de Tapajós (2 V), 8 J 7 p
+  novo: 2023 11º Independente Tucuruí (0 V) antes de Itupiranga (1 V), 8 J 6 p
+bra-pb-1: base 1, novo 13
+  novo: 1932 5º Santa Cruz (João Pessoa) (1 V) antes de Vencedor (2 V), 10 J 5 p
+  novo: 1939 4º Palmeiras-PB (1 V) antes de União-PB (2 V), 5 J 4 p
+  novo: 1959 3º Botafogo-PB (7 V) antes de Santos-PB (8 V), 13 J 16 p
+  novo: 1972 7º Esporte de Patos (1 V) antes de União-PB (2 V), 8 J 4 p
+  novo: 1973 4º Auto Esporte (4 V) antes de Santa Cruz-PB (5 V), 14 J 13 p
+  novo: 1976 4º Campinense (9 V) antes de Auto Esporte (10 V), 18 J 24 p
+  novo: 1980 6º Santa Cruz-PB (4 V) antes de Guarabira EC (5 V), 16 J 11 p
+  novo: 1993 6º Guarabira EC (14 V) antes de Sousa (17 V), 46 J 44 p
+  novo: 1995 6º Vila Branca (6 V) antes de Socremo (7 V), 20 J 26 p
+  novo: 1995 9º Atlético-PB (6 V) antes de Campinense (7 V), 20 J 24 p
+  novo: 2003 9º Serrano-PB (1 V) antes de Perilima (2 V), 18 J 9 p
+  novo: 2004 8º Auto Esporte (1 V) antes de Miramar-PB (2 V), 16 J 7 p
+bra-pe-1: base 1, novo 15
+  novo: 1933 8º América-PE (3 V) antes de Flamengo Recife (4 V), 14 J 9 p
+  novo: 1940 4º Tramways-PE (5 V) antes de Great Western (7 V), 22 J 16 p
+  novo: 1963 5º Centro Limoeirense (8 V) antes de América-PE (9 V), 24 J 21 p
+  novo: 1965 6º América-PE (6 V) antes de Central (7 V), 22 J 18 p
+  novo: 1988 9º Paulistano-PE (1 V) antes de Santo Amaro-PE (3 V), 24 J 10 p
+  novo: 1995 9º Estudantes (3 V) antes de América-PE (4 V), 36 J 15 p
+  novo: 2000 9º Ferroviário Serra Talhada (1 V) antes de Íbis (2 V), 18 J 11 p
+  novo: 2004 7º Petrolina (4 V) antes de Santo Amaro-PE (5 V), 18 J 18 p
+  novo: 2012 9º Central (5 V) antes de Serra Talhada (7 V), 22 J 24 p
+  novo: 2014 10º América-PE (7 V) antes de Porto-PE (8 V), 26 J 27 p
+  novo: 2017 8º Afogados da Ingazeira (4 V) antes de América-PE (6 V), 16 J 20 p
+  novo: 2018 5º Santa Cruz (2 V) antes de Vitória das Tabocas (3 V), 11 J 13 p
+  novo: 2018 10º Belo Jardim (0 V) antes de Pesqueira (1 V), 10 J 6 p
+  novo: 2023 7º Porto-PE (2 V) antes de Central (3 V), 12 J 14 p
+bra-pi-1: base 0, novo 4
+  novo: 1980 5º Parnaíba (5 V) antes de Picos (6 V), 15 J 14 p
+  novo: 1984 7º Parnaíba (2 V) antes de Caiçara (4 V), 20 J 9 p
+  novo: 1987 5º Parnaíba (5 V) antes de Comercial-PI (6 V), 17 J 15 p
+  novo: 1989 6º Parnaíba (2 V) antes de Paysandu-PI (3 V), 8 J 8 p
+bra-pr-1: base 2, novo 28
+  novo: 1923 3º Água Verde (4 V) antes de Coritiba (5 V), 9 J 11 p
+  novo: 1935 8º Palestra Itália (2 V) antes de Britânia (4 V), 7 J 8 p
+  novo: 1935 12º Nacional de Curitiba (0 V) antes de Junak (1 V), 7 J 3 p
+  novo: 1941 5º Britânia (3 V) antes de Palestra Itália (4 V), 11 J 10 p
+  novo: 1960 9º Rio Branco-PR (12 V) antes de Athletico-PR (13 V), 29 J 32 p
+  novo: 1960 16º Britânia (6 V) antes de Astorga (8 V), 22 J 18 p
+  novo: 1961 21º VII de Setembro (6 V) antes de Ribeirão Claro (7 V), 18 J 17 p
+  novo: 1961 24º Tavorense (6 V) antes de Araucaria/SAP (7 V), 18 J 16 p
+  novo: 1963 29º Nacional-PR (3 V) antes de Independente-PR (4 V), 20 J 14 p
+  novo: 1964 35º Astorga (2 V) antes de Bela Vista (Bela Vista do Paraíso) (3 V), 25 J 8 p
+  novo: 1965 24º Nacional-PR (4 V) antes de Mandaguari (6 V), 32 J 18 p
+  novo: 1969 12º Seleto (6 V) antes de Grêmio Oeste (8 V), 24 J 19 p
+  novo: 1970 7º Ferroviário-PR (9 V) antes de Água Verde (10 V), 26 J 29 p
+  novo: 1971 15º Rio Branco-PR (1 V) antes de Mourãoense (2 V), 16 J 8 p
+  novo: 1973 11º Mourãoense (3 V) antes de Rio Branco-PR (5 V), 22 J 13 p
+  novo: 1975 10º Operário-PR (2 V) antes de Rio Branco-PR (5 V), 22 J 14 p
+  novo: 1984 8º Pato Branco (5 V) antes de Cascavel (9 V), 33 J 26 p
+  novo: 1987 10º Pato Branco (4 V) antes de Apucarana (5 V), 22 J 19 p
+  novo: 1988 10º Coritiba (5 V) antes de Londrina (6 V), 22 J 19 p
+  novo: 1990 10º Cascavel (9 V) antes de Apucarana (10 V), 27 J 28 p
+  novo: 1991 20º Pato Branco (3 V) antes de Mixto Bordô (4 V), 22 J 17 p
+  novo: 1998 9º Ponta Grossa (7 V) antes de Matsubara (8 V), 22 J 27 p
+  novo: 2006 11º Paranavaí (3 V) antes de Galo Maringá (4 V), 14 J 14 p
+  novo: 2008 5º J.Malucelli (8 V) antes de Iraty (9 V), 21 J 32 p
+  novo: 2008 11º Londrina (4 V) antes de Paranavaí (5 V), 15 J 18 p
+  novo: 2010 10º Toledo (3 V) antes de Rio Branco-PR (4 V), 13 J 15 p
+  novo: 2019 9º Cianorte (3 V) antes de Cascavel CR (4 V), 11 J 13 p
+bra-rj-1: base 1, novo 32
+  novo: 1916 3º Flamengo (5 V) antes de Bangu (6 V), 13 J 13 p
+  novo: 1918 8º Andarahy (4 V) antes de Villa Isabel (5 V), 18 J 13 p
+  novo: 1921 3º Bangu (4 V) antes de Andarahy (5 V), 12 J 12 p
+  novo: 1928 4º Botafogo (10 V) antes de Fluminense (11 V), 19 J 23 p
+  novo: 1932 5º Bangu (9 V) antes de São Cristóvão (11 V), 22 J 24 p
+  novo: 1934 LCF 3º América-RJ (4 V) antes de Bangu (6 V), 12 J 13 p
+  novo: 1941 7º América-RJ (3 V) antes de Canto do Rio (5 V), 18 J 12 p
+  novo: 1945 3º Flamengo (11 V) antes de América-RJ (12 V), 18 J 25 p
+  novo: 1945 9º Madureira (2 V) antes de Bonsucesso (3 V), 18 J 6 p
+  novo: 1948 3º Fluminense (12 V) antes de Flamengo (13 V), 20 J 28 p
+  novo: 1954 8º Bonsucesso (4 V) antes de Madureira (5 V), 22 J 13 p
+  novo: 1972 10º Portuguesa-RJ (1 V) antes de Bangu (2 V), 11 J 5 p
+  novo: 1973 6º Bonsucesso (4 V) antes de Olaria (7 V), 22 J 18 p
+  novo: 1979 14º Madureira (5 V) antes de Volta Redonda (6 V), 24 J 18 p
+  novo: 1980 8º Americano-RJ (5 V) antes de América-RJ (6 V), 22 J 18 p
+  novo: 1980 16º Madureira (0 V) antes de Portuguesa-RJ (1 V), 6 J 5 p
+  novo: 1987 10º Olaria (5 V) antes de AA Cabofriense (6 V), 26 J 20 p
+  novo: 1988 8º Volta Redonda (4 V) antes de AA Cabofriense (5 V), 22 J 17 p
+  novo: 1991 20º Bangu (2 V) antes de Itaperuna (3 V), 22 J 15 p
+  novo: 1991 22º Nova Cidade (2 V) antes de Portuguesa-RJ (3 V), 21 J 12 p
+  novo: 1993 11º Campo Grande-RJ (7 V) antes de Saquarema FC (8 V), 22 J 23 p
+  novo: 1994 7º Madureira (1 V) antes de Volta Redonda (3 V), 11 J 10 p
+  novo: 1996 7º Bangu (4 V) antes de América-RJ (5 V), 22 J 22 p
+  novo: 1996 8º América-RJ (5 V) antes de Olaria (6 V), 22 J 22 p
+  novo: 1997 10º Olaria (1 V) antes de Itaperuna (2 V), 11 J 7 p
+  novo: 2003 9º Friburguense (2 V) antes de Madureira (3 V), 11 J 11 p
+  novo: 2005 10º América-RJ (2 V) antes de Portuguesa-RJ (3 V), 11 J 10 p
+  novo: 2006 7º Fluminense (4 V) antes de Volta Redonda (5 V), 11 J 16 p
+  novo: 2009 6º Boavista-RJ (5 V) antes de Bangu (6 V), 15 J 20 p
+  novo: 2013 12º Duque de Caxias (3 V) antes de Macaé (4 V), 15 J 14 p
+  novo: 2014 13º Resende (3 V) antes de Madureira (4 V), 15 J 15 p
+  novo: 2021 9º Boavista-RJ (2 V) antes de Resende (3 V), 11 J 11 p
+bra-rn-1: base 0, novo 10
+  novo: 1948 4º Atlético Potiguar (2 V) antes de Santa Cruz Esporte e Cultura (3 V), 10 J 6 p
+  novo: 1994 7º Currais Novos (3 V) antes de Vênus-RN (4 V), 22 J 18 p
+  novo: 2004 11º Alecrim (2 V) antes de Pauferrense (3 V), 12 J 10 p
+  novo: 2006 6º Santa Cruz-RN (4 V) antes de Alecrim (5 V), 13 J 17 p
+  novo: 2007 6º Macau (4 V) antes de Coríntians-RN (5 V), 13 J 16 p
+  novo: 2008 10º São Gonçalo-RN (1 V) antes de Coríntians-RN (2 V), 11 J 8 p
+  novo: 2009 10º Macau (0 V) antes de Real Independente (1 V), 10 J 4 p
+  novo: 2013 4º Baraúnas (10 V) antes de ASSU (12 V), 28 J 39 p
+  novo: 2015 9º Coríntians-RN (1 V) antes de Força e Luz-RN (2 V), 11 J 6 p
+  novo: 2019 6º Santa Cruz de Natal (2 V) antes de Palmeira do Potengi (3 V), 14 J 11 p
+bra-ro-1: base 0, novo 3
+  novo: 1983 5º Comercial (V) (0 V) antes de Ypiranga-RO (1 V), 2 J 2 p
+  novo: 2004 7º Pimentense (0 V) antes de Shallon (1 V), 6 J 3 p
+  novo: 2017 5º Ariquemes (3 V) antes de Rondoniense (4 V), 14 J 17 p
+bra-rr-1: base 0, novo 0
+bra-rs-1: base 2, novo 33
+  novo: 1961 3º Novo Hamburgo (10 V) antes de Farroupilha (11 V), 22 J 26 p
+  novo: 1963 5º Rio Grande (7 V) antes de Novo Hamburgo (8 V), 22 J 22 p
+  novo: 1964 7º Pelotas (5 V) antes de Farroupilha (8 V), 22 J 18 p
+  novo: 1970 9º Pelotas (6 V) antes de 14 de Julho-PF (7 V), 34 J 24 p
+  novo: 1972 7º Bagé (5 V) antes de Cachoeira (6 V), 10 J 12 p
+  novo: 1972 18º Nacional (São Leopoldo) (2 V) antes de Sá Viana (3 V), 10 J 8 p
+  novo: 1975 14º AE Santo Ângelo (8 V) antes de Lajeado (9 V), 27 J 26 p
+  novo: 1975 24º Encantado (1 V) antes de Elite (2 V), 8 J 5 p
+  novo: 1976 15º São Luiz (8 V) antes de Santa Cruz-RS (9 V), 27 J 26 p
+  novo: 1976 30º Armour (0 V) antes de Pradense (1 V), 8 J 2 p
+  novo: 1977 21º Ypiranga-RS (2 V) antes de São Paulo-RS (3 V), 15 J 9 p
+  novo: 1981 10º Juventude (3 V) antes de São Gabriel (5 V), 22 J 15 p
+  novo: 1985 11º SE São Borja (4 V) antes de Aimoré (6 V), 26 J 21 p
+  novo: 1986 6º Inter de Santa Maria (6 V) antes de Santa Cruz-RS (7 V), 26 J 25 p
+  novo: 1986 10º São Paulo-RS (6 V) antes de Esportivo-RS (7 V), 26 J 23 p
+  novo: 1991 13º Novo Hamburgo (3 V) antes de Caxias (4 V), 19 J 16 p
+  novo: 1992 14º Dínamo de Santa Rosa (4 V) antes de Grêmio Santanense (6 V), 21 J 17 p
+  novo: 1992 17º Guarany-RS (4 V) antes de Ypiranga-RS (6 V), 21 J 16 p
+  novo: 1993 19º Brasil de Pelotas (7 V) antes de Brasil de Farroupilha (8 V), 21 J 20 p
+  novo: 1995 18º GA Guarany (8 V) antes de 15 de Novembro (9 V), 22 J 32 p
+  novo: 1996 23º Atlético-RS (3 V) antes de Esportivo-RS (4 V), 13 J 13 p
+  novo: 1997 6º 15 de Novembro (8 V) antes de Taquariense (9 V), 18 J 31 p
+  novo: 1997 17º Ypiranga-RS (4 V) antes de Glória (5 V), 13 J 17 p
+  novo: 2000 15º Inter de Santa Maria (1 V) antes de São Luiz (2 V), 12 J 9 p
+  novo: 2001 15º Novo Hamburgo (2 V) antes de Santo Ângelo (3 V), 12 J 11 p
+  novo: 2003 5º Glória (12 V) antes de Santa Cruz-RS (13 V), 26 J 42 p
+  novo: 2007 12º Santa Cruz-RS (4 V) antes de São José-RS (5 V), 16 J 19 p
+  novo: 2008 9º São Luiz (5 V) antes de Esportivo-RS (6 V), 14 J 20 p
+  novo: 2011 10º Santa Cruz-RS (4 V) antes de Veranópolis (5 V), 16 J 18 p
+  novo: 2014 6º Juventude (5 V) antes de Novo Hamburgo (6 V), 16 J 20 p
+  novo: 2022 6º Novo Hamburgo (3 V) antes de São José-RS (4 V), 11 J 15 p
+  novo: 2026 10º Avenida (2 V) antes de Guarany de Bagé (3 V), 12 J 13 p
+bra-sc-1: base 1, novo 30
+  novo: 1948 3º Blumenau (0 V) antes de Ipiranga-SC (1 V), 4 J 2 p
+  novo: 1962 4º Almirante Barroso (0 V) antes de Hercílio Luz (1 V), 2 J 2 p
+  novo: 1965 26º América-SC (1 V) antes de Imbituba (2 V), 5 J 4 p
+  novo: 1965 28º Ferroviário-SC (1 V) antes de Atlético-SC (2 V), 5 J 4 p
+  novo: 1966 9º América-SC (0 V) antes de Atlético (C) (1 V), 2 J 2 p
+  novo: 1967 15º Cruzeiro-SC (0 V) antes de Carlos Renaux (1 V), 4 J 3 p
+  novo: 1968 7º Blumenau (0 V) antes de Figueirense (1 V), 2 J 2 p
+  novo: 1970 3º América-SC (13 V) antes de Próspera (16 V), 28 J 38 p
+  novo: 1970 5º Juventus de Rio do Sul (12 V) antes de Avaí (14 V), 28 J 36 p
+  novo: 1970 9º Hercílio Luz (9 V) antes de Paysandu-SC (10 V), 28 J 27 p
+  novo: 1971 5º Figueirense (7 V) antes de Blumenau (8 V), 23 J 24 p
+  novo: 1971 8º Paysandu-SC (5 V) antes de Hercílio Luz (7 V), 23 J 22 p
+  novo: 1972 8º Juventus de Rio do Sul (5 V) antes de Próspera (6 V), 18 J 15 p
+  novo: 1974 5º Chapecoense (4 V) antes de Caxias-SC (6 V), 18 J 17 p
+  novo: 1974 10º Próspera (2 V) antes de Carlos Renaux (3 V), 10 J 6 p
+  novo: 1976 5º Carlos Renaux (12 V) antes de Blumenau (14 V), 32 J 37 p
+  novo: 1976 11º Chapecoense (4 V) antes de Guarani (São Miguel do Oeste) (5 V), 26 J 17 p
+  novo: 1977 14º Juventus Jaraguá (11 V) antes de Figueirense (12 V), 34 J 31 p
+  novo: 1978 11º Carlos Renaux (11 V) antes de Juventus de Rio do Sul (15 V), 42 J 40 p
+  novo: 1988 7º Figueirense (6 V) antes de Chapecoense (7 V), 22 J 20 p
+  novo: 1989 6º Avaí (12 V) antes de Ferroviário-SC (13 V), 38 J 37 p
+  novo: 2000 10º Avaí/Kindermann (3 V) antes de Brusque (4 V), 22 J 16 p
+  novo: 2002 15º Caxias-SC (2 V) antes de Águia do Vale (3 V), 10 J 10 p
+  novo: 2003 10º Tiradentes-SC (2 V) antes de Tubarão FC (3 V), 10 J 10 p
+  novo: 2007 8º Brusque (5 V) antes de Metropolitano (6 V), 22 J 23 p
+  novo: 2008 11º Brusque (3 V) antes de Juventus Jaraguá (5 V), 22 J 16 p
+  novo: 2017 7º Figueirense (4 V) antes de Internacional-SC (5 V), 18 J 19 p
+  novo: 2017 9º Metropolitano (4 V) antes de Almirante Barroso (5 V), 18 J 18 p
+  novo: 2018 5º Avaí (6 V) antes de Joinville (7 V), 18 J 24 p
+  novo: 2021 7º Joinville (3 V) antes de Próspera (4 V), 13 J 14 p
+bra-se-1: base 2, novo 11
+  novo: 1947 3º Cotinguiba (5 V) antes de Vasco-SE (6 V), 11 J 12 p
+  novo: 1959 15º Cantagalo (0 V) antes de Brasiliense-SE (1 V), 4 J 3 p
+  novo: 1973 5º Santa Cruz-SE (3 V) antes de Estanciano (4 V), 10 J 10 p
+  novo: 1977 9º Maruinense (2 V) antes de América-SE (3 V), 17 J 7 p
+  novo: 1990 3º Maruinense (6 V) antes de Itabaiana (8 V), 16 J 18 p
+  novo: 1998 6º Maruinense (2 V) antes de Confiança (3 V), 14 J 13 p
+  novo: 2002 11º São Cristóvão (Carmópolis) (0 V) antes de Gararu (1 V), 8 J 4 p
+  novo: 2005 4º Olímpico-SE (5 V) antes de Boca Júnior-SE (7 V), 18 J 24 p
+  novo: 2024 5º Falcon FC (3 V) antes de Dorense (4 V), 11 J 14 p
+bra-to-1: base 0, novo 0
+TOTAL: base 24, novo 337

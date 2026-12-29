@@ -1,0 +1,95 @@
+### bra-se-1: edições base 103, novo 103
+1943
+  p3: Pirambu -> Socialista
+  ordem mudou em 6 posições: 3:Socialista 4:Pirambu 5:Vasco-SE 6:Cotinguiba 7:Paulistano-SE 8:Palestra-SE
+1945
+  p3: Vasco-SE -> Riachuelo-SE
+  ordem mudou em 2 posições: 3:Riachuelo-SE 4:Vasco-SE
+1946
+  ordem mudou em 9 posições: 4:Riachuelo-SE 5:Cotinguiba 6:América-SE 7:Rio Branco-SE 8:Vasco-SE 9:Sergipe 10:Paulistano-SE 11:Propriá 12:Socialista
+1947
+  p3: Vasco-SE -> Cotinguiba
+  ordem mudou em 2 posições: 3:Cotinguiba 4:Vasco-SE
+1948
+  ordem mudou em 7 posições: 4:Propriá 5:Palestra-SE 6:Sergipe 7:Socialista 8:Cotinguiba 9:Rio Branco-SE 10:Atlântico-SE
+1949
+  p3: Sergipe -> Propriá
+  ordem mudou em 11 posições: 3:Propriá 4:Sergipe 5:Socialista 6:Pirambu 7:Vasco-SE 8:Paulistano-SE 9:Riachuelo-SE 10:Ipiranga (Maruim) 11:Atlântico-SE 12:Confiança 14:América-SE
+1950
+  p3: Pirambu -> Socialista
+  ordem mudou em 8 posições: 3:Socialista 4:Rio Branco-SE 5:Pirambu 6:Riachuelo-SE 7:Confiança 8:Sergipe 9:Vasco-SE 10:Palestra-SE
+1951
+  p3: Pirambu -> Itabaiana
+  ordem mudou em 7 posições: 3:Itabaiana 4:Pirambu 5:Sergipe 6:Cotinguiba 7:Vasco-SE 8:Paulistano-SE 9:Palestra-SE
+1952
+  ordem mudou em 6 posições: 4:Vasco-SE 5:Sergipe 6:Paulistano-SE 7:Palestra-SE 9:Riachuelo-SE 10:Atlético-SE
+1953
+  ordem mudou em 9 posições: 4:ADM 6:Sergipe 7:Cotinguiba 8:Propriá 9:Passagem 10:Paulistano-SE 11:América-SE 12:Atlético-SE 13:Palestra-SE
+1954
+  ordem mudou em 6 posições: 4:Sergipe 5:Vasco-SE 6:Cotinguiba 7:Paulistano-SE 9:Riachuelo-SE 10:Atlético-SE
+1956
+  p3: Sergipe -> Passagem
+  ordem mudou em 9 posições: 3:Passagem 5:Sergipe 6:Palestra-SE 7:América-SE 8:Cotinguiba 9:Madureira-SE 10:Vasco-SE 13:Rio Branco-SE 14:Itabaiana
+1957
+  ordem mudou em 10 posições: 5:Madureira-SE 6:Paulistano-SE 7:América-SE 8:Passagem 9:Propriá 10:Sergipe 11:Atlético-SE 12:Rio Branco-SE 13:Palestra-SE 14:Confiança
+1958
+  p3: Paulistano-SE -> Pirambu
+  ordem mudou em 4 posições: 3:Pirambu 4:Paulistano-SE 5:Vasco-SE 6:Cotinguiba
+1959
+  ordem mudou em 4 posições: 12:Riachuelo-SE 13:Palestra-SE 15:Cantagalo 16:Brasiliense-SE
+1971
+  ordem mudou em 4 posições: 5:Vasco-SE 6:Pirambu 7:Santa Cruz-SE 8:Propriá
+1972
+  ordem mudou em 2 posições: 7:Pirambu 8:Vasco-SE
+1973
+  ordem mudou em 4 posições: 5:Santa Cruz-SE 6:Estanciano 7:Lagarto EC 8:Confiança
+1975
+  ajustes: (('Confiança', '-1'),) -> ()
+  pontos: Confiança 26->27
+1976
+  ordem mudou em 2 posições: 10:Estanciano 11:Propriá
+1977
+  ordem mudou em 2 posições: 9:Maruinense 10:América-SE
+1981
+  ordem mudou em 2 posições: 6:Estanciano 7:Pirambu
+1990
+  p3: Itabaiana -> Maruinense
+  ordem mudou em 2 posições: 3:Maruinense 4:Itabaiana
+1997
+  p3: Olímpico-SE -> Sergipe
+  ajustes: (('Vasco-SE', '3'),) -> (('Confiança', '5'), ('Itabaiana', '1'), ('Sergipe', '1'), ('Vasco-SE', '3'))
+  ordem mudou em 6 posições: 3:Sergipe 4:Olímpico-SE 6:Guarany-SE 7:Vasco-SE 9:Pirambu 10:Estanciano
+  pontos: Itabaiana 94->95; Confiança 106->111; Sergipe 66->67
+  obs: ''
+     -> 'ajuste de pontos pela página: "Table [bonus points between square brackets]" da fase final: Confiança [5], Itabaiana [1] e Sergipe [1] (RC5-365)'
+1998
+  ajustes: (('Vasco-SE', '1'),) -> (('Lagartense', '2'), ('Vasco-SE', '1'))
+  ordem mudou em 2 posições: 6:Maruinense 7:Confiança
+  pontos: Lagartense 42->44
+  obs: ''
+     -> 'ajuste de pontos pela página: "Olimpico Lagartense ... 2 extra points Final Stage" (RC5-365)'
+2000
+  ajustes: (('Coritiba-SE', '1'),) -> ()
+  ordem mudou em 4 posições: 7:Itabaiana 10:Maruinense 11:Propriá 12:Pirambu
+  pontos: Coritiba-SE 22->21
+2002
+  ordem mudou em 4 posições: 5:Olímpico-SE 6:Lagartense 11:São Cristóvão (Carmópolis) 12:Gararu
+2005
+  ordem mudou em 2 posições: 4:Olímpico-SE 5:Boca Júnior-SE
+2008
+  gols: 303 -> 300
+  - jogo ('2008-05-01', 'Itabaiana', 'Confiança', '0', '3', 'awd')
+  + jogo ('2008-05-01', 'Itabaiana', 'Confiança', '', '', 'awd')
+2011
+  ordem mudou em 2 posições: 4:Confiança 6:Socorrense-SE
+2014
+  p3: Estanciano -> Sergipe
+  ordem mudou em 4 posições: 3:Sergipe 4:Estanciano 6:Amadense 8:Lagarto
+2017
+  ordem mudou em 4 posições: 5:Amadense 6:Estanciano 7:Boca Júnior-SE 8:Lagarto
+2018
+  ordem mudou em 2 posições: 4:Olímpico-SE 5:Lagarto
+2019
+  ordem mudou em 2 posições: 4:Lagarto 5:Dorense
+2024
+  ordem mudou em 2 posições: 5:Falcon FC 6:Dorense

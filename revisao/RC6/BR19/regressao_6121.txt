@@ -1,0 +1,270 @@
+
+##################### bra-rr-1
+edições: 73 -> 73
+classificação:
+  1978 pódio: ['Atlético Roraima', 'GAS', 'Baré'] -> ['Atlético Roraima', 'GAS', 'River-RR']
+  1983 ordem: [(6, 'Rio Negro-RR', 'Progresso-RR'), (7, 'Progresso-RR', 'São Raimundo-RR'), (8, 'São Raimundo-RR', 'Rio Negro-RR')]
+  2024 pódio: ['GAS', 'São Raimundo-RR', 'Monte Roraima'] -> ['GAS', 'São Raimundo-RR', 'River-RR']
+partidas: 1011 -> 1011
+  2000 jogos/gols/sem-data: [43, 159, 0] -> [43, 158, 0]
+  MUDOU 2000 São Raimundo-RR x Progresso-RR [2000-09-04]: gols_mandante:'1'->''; gols_visitante:'0'->''
+  partida_id com outro jogo: 0 []
+  ids sumidos: [] novos: []
+  observação de partida mudou: 13
+    1986-0027 Progresso-RR x GAS: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1986-0028 River-RR x Náutico-RR: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1986-0033 São Raimundo-RR x Atlético Roraima: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1986-0036 River-RR x GAS: 'placar desconhecido: vitória do River-RR (a página diz só quem venceu; conta como vitória ' -> 'placar desconhecido: vitória do River-RR (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1986-0037 Progresso-RR x São Raimundo-RR: 'placar desconhecido: vitória do São Raimundo-RR (a página diz só quem venceu; conta como v' -> 'placar desconhecido: vitória do São Raimundo-RR (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1986-0041 Baré x GAS: 'placar desconhecido: vitória do Baré (a página diz só quem venceu; conta como vitória sem ' -> 'placar desconhecido: vitória do Baré (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1986-0044 Náutico-RR x Atlético Roraima: 'placar desconhecido: vitória do Náutico-RR (a página diz só quem venceu; conta como vitóri' -> 'placar desconhecido: vitória do Náutico-RR (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1986-0050 Baré x River-RR: 'placar desconhecido: vitória do Baré (a página diz só quem venceu; conta como vitória sem ' -> 'placar desconhecido: vitória do Baré (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1986-0051 Rio Negro-RR x Náutico-RR: 'placar desconhecido: vitória do Náutico-RR (a página diz só quem venceu; conta como vitóri' -> 'placar desconhecido: vitória do Náutico-RR (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1986-0053 São Raimundo-RR x River-RR: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1986-0054 River-RR x Rio Negro-RR: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    2000-0033 São Raimundo-RR x Progresso-RR: 'resultado 1-0 dado no tribunal' -> 'W.O.: vitória do São Raimundo-RR; resultado 1-0 dado no tribunal'
+    2015-0013 Baré x Náutico-RR: 'Náutico campeão do 1º Turno (confronto direto é o primeiro critério de desempate' -> 'Náutico campeão do 1º Turno (confronto direto é o primeiro critério de desempate)'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (1803, {'normal': 1664, 'penalti': 103, 'falta': 12, 'contra': 24}, 2, 1) -> (1803, {'normal': 1664, 'penalti': 103, 'falta': 12, 'contra': 24}, 2, 1)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 0 (novos desde 6121ddd97: [])
+
+##################### bra-ro-1
+edições: 82 -> 82
+classificação:
+  1975 pódio: ['Moto Clube-RO', 'Flamengo-RO', 'Ypiranga-RO'] -> ['Moto Clube-RO', 'Flamengo-RO', 'Ferroviário-RO']
+  1976 ordem: [(5, 'São Domingos-RO', 'Cruzeiro-RO'), (6, 'Flamengo-RO', 'São Domingos-RO'), (7, 'Cruzeiro-RO', 'Flamengo-RO')]
+  1983 ordem: [(5, 'Ypiranga-RO', 'Comercial (V)'), (6, 'Vera Cruz (Ji-Paraná)', 'Ypiranga-RO'), (7, 'Comercial (V)', 'Vera Cruz (Ji-Paraná)')]
+  1984 ordem: [(9, 'Ypiranga (JP)', 'Corinthians (Cacoal)'), (10, 'Corinthians (Cacoal)', 'Ypiranga (JP)')]
+  1991 ordem: [(4, 'Operário-RO', 'Flamengo-RO'), (5, 'Flamengo-RO', 'Operário-RO'), (6, 'Pinheiros-RO', 'CA Vilhenense'), (7, 'CA Vilhenense', 'Pinheiros-RO'), (8, 'União Cacoalense', 'Colorado (Pimenta Bueno)'), (9, 'Colorado (Pimenta Bueno)', 'União Cacoalense')]
+  1999 ordem: [(6, 'União Cacoalense', 'Guajará'), (7, 'Guajará', 'União Cacoalense')]
+  2000 ordem: [(6, 'Cruzeiro-RO', 'Vilhena'), (7, 'Vilhena', 'Cruzeiro-RO')]
+  2003 pódio: ['União Cacoalense', 'CFA', 'Guajará'] -> ['União Cacoalense', 'CFA', 'Ji-Paraná']
+  2003 ajustes: {'CFA': '-3'} -> {}
+  2004 ordem: [(7, 'Shallon', 'Pimentense'), (8, 'Pimentense', 'Shallon')]
+  2017 ordem: [(6, 'Ji-Paraná', 'Rondoniense'), (7, 'Rondoniense', 'Ji-Paraná')]
+  2018 ordem: [(6, 'Ji-Paraná', 'Genus'), (7, 'Genus', 'Ji-Paraná')]
+  2020 ordem: [(8, 'Guaporé', 'Barcelona-RO'), (9, 'Barcelona-RO', 'Rondoniense'), (10, 'Rondoniense', 'Guajará'), (11, 'Guajará', 'Guaporé')]
+  2023 pódio: ['Gazin Porto Velho EC', 'Ji-Paraná', 'Real Ariquemes'] -> ['Gazin Porto Velho EC', 'Ji-Paraná', 'União Cacoalense']
+partidas: 2106 -> 2106
+  1997 jogos/gols/sem-data: [18, 51, 0] -> [18, 49, 0]
+  MUDOU 1997 Ji-Paraná x Vilhena [1997-12-03]: gols_mandante:'0'->''; gols_visitante:'2'->''
+  partida_id com outro jogo: 0 []
+  ids sumidos: [] novos: []
+  observação de partida mudou: 11
+    1951-0007 Independência-RO x Nacional-RO: 'placar desconhecido: vitória do Independência-RO (a página diz só quem venceu; conta como ' -> 'placar desconhecido: vitória do Independência-RO (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1954-0001 Vasco da Gama-RO x Ferroviário-RO: 'placar desconhecido: vitória do Ferroviário-RO (a página diz só quem venceu; conta como vi' -> 'placar desconhecido: vitória do Ferroviário-RO (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1954-0002 Moto Clube-RO x Vasco da Gama-RO: 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vit' -> 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1954-0005 Agronômico x Moto Clube-RO: 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vit' -> 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1976-0014 Moto Clube-RO x São Domingos-RO: 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vit' -> 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1976-0037 Moto Clube-RO x Ypiranga-RO: 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vit' -> 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1985-0035 CAV x Vera Cruz (Ji-Paraná): 'placar desconhecido: vitória do CAV (a página diz só quem venceu; conta como vitória sem g' -> 'placar desconhecido: vitória do CAV (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1985-0039 Ypiranga-RO x Corinthians (Cacoal): 'placar desconhecido: vitória do Ypiranga-RO (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Ypiranga-RO (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1985-0042 Vera Cruz (Ji-Paraná) x Grêmio (Pimenta Bueno): 'placar desconhecido: vitória do Vera Cruz (Ji-Paraná) (a página diz só quem venceu; conta ' -> 'placar desconhecido: vitória do Vera Cruz (Ji-Paraná) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1985-0045 Corinthians (Cacoal) x Grêmio (Pimenta Bueno): 'placar desconhecido: vitória do Corinthians (Cacoal) (a página diz só quem venceu; conta c' -> 'placar desconhecido: vitória do Corinthians (Cacoal) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1997-0016 Ji-Paraná x Vilhena: 'awarded 2-0 to VEC' -> 'W.O.: vitória do Vilhena; awarded 2-0 to VEC'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (2004, {'normal': 1875, 'contra': 29, 'penalti': 78, 'falta': 22}, 6, 0) -> (2004, {'normal': 1875, 'contra': 29, 'penalti': 78, 'falta': 22}, 6, 0)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 0 (novos desde 6121ddd97: [])
+
+##################### bra-pi-1
+edições: 128 -> 128
+classificação:
+  1963 ordem: [(5, 'Auto Esporte-PI', 'Comercial-PI'), (6, 'Comercial-PI', 'Auto Esporte-PI')]
+  1980 ordem: [(5, 'Picos', 'Parnaíba'), (6, 'Parnaíba', 'Picos')]
+  1984 ordem: [(7, 'Caiçara', 'Parnaíba'), (8, 'Parnaíba', 'Caiçara')]
+  1987 ordem: [(4, 'Comercial-PI', 'Tiradentes-PI'), (6, 'Tiradentes-PI', 'Comercial-PI')]
+  1988 ordem: [(7, 'Piauí', 'Comercial-PI'), (8, 'Comercial-PI', 'Piauí'), (9, 'Tiradentes-PI', 'Auto Esporte-PI'), (10, 'Auto Esporte-PI', 'Tiradentes-PI')]
+  1989 ordem: [(6, 'Paysandu-PI', 'Parnaíba'), (7, 'Parnaíba', 'Paysandu-PI')]
+  1990 ordem: [(4, '4 de Julho', 'Comercial-PI'), (5, 'Comercial-PI', '4 de Julho')]
+  1991 ordem: [(7, 'Auto Esporte-PI', 'Corisabbá'), (8, 'Corisabbá', 'Auto Esporte-PI')]
+  1998 ordem: [(5, 'Caiçara', 'Parnaíba'), (7, 'River-PI', 'Caiçara'), (8, 'Parnaíba', 'River-PI')]
+  2000 ordem: [(5, 'Corisabbá', 'Parnaíba'), (6, 'Parnaíba', 'Corisabbá')]
+  2003 ordem: [(5, 'Comercial-PI', 'Oeiras AC'), (6, 'Piauí', 'Comercial-PI'), (7, 'Oeiras AC', '4 de Julho'), (8, '4 de Julho', 'Picos'), (9, 'Picos', 'Piauí')]
+  2005 ordem: [(6, '4 de Julho', 'Oeiras AC'), (7, 'Oeiras AC', '4 de Julho')]
+  2006 pódio: ['Parnaíba', 'Barras', '4 de Julho'] -> ['Parnaíba', 'Barras', 'Piauí']
+  2014 ordem: [(6, '4 de Julho', 'Barras'), (7, 'Barras', '4 de Julho')]
+partidas: 3658 -> 3658
+  1983 jogos/gols/sem-data: [117, 326, 0] -> [117, 324, 0]
+  1986 jogos/gols/sem-data: [67, 165, 0] -> [67, 163, 0]
+  1995 jogos/gols/sem-data: [109, 272, 0] -> [109, 271, 0]
+  1997 jogos/gols/sem-data: [68, 171, 0] -> [68, 170, 0]
+  MUDOU 1983 Auto Esporte-PI x Caiçara [1983-11-03]: gols_mandante:'1'->''; gols_visitante:'0'->''
+  MUDOU 1983 Caiçara x Flamengo-PI [1983-11-06]: gols_mandante:'0'->''; gols_visitante:'1'->''
+  MUDOU 1986 Parnaíba x Comercial-PI [1986-07-13]: gols_mandante:'1'->''; gols_visitante:'0'->''
+  MUDOU 1986 Piauí x Auto Esporte-PI [1986-03-19]: gols_mandante:'0'->''; gols_visitante:'1'->''
+  MUDOU 1995 River-PI x Paysandu-PI [1995-10-01]: gols_mandante:'1'->''; gols_visitante:'0'->''
+  MUDOU 1997 River-PI x Paysandu-PI [1997-07-20]: gols_mandante:'1'->''; gols_visitante:'0'->''
+  partida_id com outro jogo: 0 []
+  ids sumidos: [] novos: []
+  observação de partida mudou: 17
+    1961-0007 Caiçara x Rio Negro-PI: 'W.O.: vitória do Rio Negro-PI; pontos dados fora de campo; placar de campo 5-1; pontos dad' -> 'W.O.: vitória do Rio Negro-PI; pontos dados fora de campo; placar de campo 5-1; pontos dados ao Rio Negro em 13/09; o Caiçara escalou cinco jogadores irregulare'
+    1983-0098 Auto Esporte-PI x Caiçara: 'resultado 1-0 dado no tribunal (o jogo terminou 3-3)' -> 'W.O.: vitória do Auto Esporte-PI; resultado 1-0 dado no tribunal (o jogo terminou 3-3)'
+    1983-0101 Caiçara x Flamengo-PI: 'resultado 0-1 dado no tribunal (o jogo terminou 1-1)' -> 'W.O.: vitória do Flamengo-PI; resultado 0-1 dado no tribunal (o jogo terminou 1-1)'
+    1986-0015 Piauí x Auto Esporte-PI: 'resultado 0-1 dado no tribunal (o jogo terminou 4-1)' -> 'W.O.: vitória do Auto Esporte-PI; resultado 0-1 dado no tribunal (o jogo terminou 4-1)'
+    1986-0042 Parnaíba x Comercial-PI: 'resultado 1-0 dado no tribunal (o jogo terminou 1-1)' -> 'W.O.: vitória do Parnaíba; resultado 1-0 dado no tribunal (o jogo terminou 1-1)'
+    1988-0006 Auto Esporte-PI x Flamengo-PI: 'placar desconhecido: vitória do Flamengo-PI (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Flamengo-PI (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1988-0013 Comercial-PI x Paysandu-PI: 'placar desconhecido: vitória do Comercial-PI (a página diz só quem venceu; conta como vitó' -> 'placar desconhecido: vitória do Comercial-PI (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1988-0014 4 de Julho x Caiçara: 'placar desconhecido: vitória do 4 de Julho (a página diz só quem venceu; conta como vitóri' -> 'placar desconhecido: vitória do 4 de Julho (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1988-0017 Paysandu-PI x 4 de Julho: 'placar desconhecido: vitória do Paysandu-PI (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Paysandu-PI (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1988-0018 Caiçara x Parnaíba: 'placar desconhecido: vitória do Caiçara (a página diz só quem venceu; conta como vitória s' -> 'placar desconhecido: vitória do Caiçara (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1988-0060 River-PI x Flamengo-PI: 'placar desconhecido: vitória do Flamengo-PI (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Flamengo-PI (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1988-0070 Paysandu-PI x Parnaíba: 'placar desconhecido: vitória do Parnaíba (a página diz só quem venceu; conta como vitória ' -> 'placar desconhecido: vitória do Parnaíba (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1995-0079 River-PI x Paysandu-PI: 'abandoned at 3-3, awarded 1-0' -> 'W.O.: vitória do River-PI; abandoned at 3-3, awarded 1-0'
+    1997-0053 River-PI x Paysandu-PI: 'resultado 1-0 dado no tribunal; was abandoned at 1-2 when Paysandu had 5 players sent off' -> 'W.O.: vitória do River-PI; resultado 1-0 dado no tribunal; was abandoned at 1-2 when Paysandu had 5 players sent off'
+    2008-0026 4 de Julho x Piauí: 'placar corrigido: 1-0 na página da RSSSF; ogol, Bola n@ Área e Campeões do Futebol (BRPI1-' -> 'placar corrigido: 1-0 na página da RSSSF; ogol, Bola n@ Área e Campeões do Futebol (BRPI1-011; a página não dá os autores)'
+    2009-0040 Parnaíba x Flamengo-PI: 'placar corrigido: 2-1 na página da RSSSF; ogol e Bola n@ Área (BRPI1-011; a página não dá ' -> 'placar corrigido: 2-1 na página da RSSSF; ogol e Bola n@ Área (BRPI1-011; a página não dá os autores)'
+    2009-0093 Comercial-PI x Oeiras AC: 'aet 0-1; 90 minutos: 1-2; prorrogação: 0-1; placar corrigido: 1-3 na página da RSSSF; ogol' -> 'aet 0-1; 90 minutos: 2-1 (a página dá 1-2); prorrogação: 0-1; placar corrigido: 1-3 na página da RSSSF; ogol (2-2 com a prorrogação) e Bola n@ Área (2-1 nos 90 '
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (2287, {'normal': 2126, 'penalti': 109, 'contra': 31, 'falta': 21}, 4, 0) -> (2333, {'normal': 2170, 'penalti': 111, 'contra': 31, 'falta': 21}, 4, 0)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 1 (novos desde 6121ddd97: [])
+
+##################### bra-ac-1
+edições: 98 -> 98
+classificação:
+  1984 ordem: [(5, 'Amapá-AC', 'Vasco da Gama-AC'), (6, 'Vasco da Gama-AC', 'Amapá-AC')]
+  1991 ordem: [(5, 'Vasco da Gama-AC', 'Independência'), (6, 'Independência', 'Vasco da Gama-AC')]
+  1994 ordem: [(7, 'ADESG', 'Grêmio Acreano'), (8, 'Grêmio Acreano', 'ADESG')]
+  1997 ordem: [(4, 'ADESG', 'Atlético-AC'), (5, 'Andirá-AC', 'ADESG'), (6, 'Atlético-AC', 'Andirá-AC')]
+  2000 pódio: ['Rio Branco-AC', 'Independência', 'Andirá-AC'] -> ['Rio Branco-AC', 'Independência', 'Atlético-AC']
+  2001 pódio: ['Vasco da Gama-AC', 'Rio Branco-AC', 'Independência'] -> ['Vasco da Gama-AC', 'Rio Branco-AC', 'Andirá-AC']
+  2004 pódio: ['Rio Branco-AC', 'Juventus-AC', 'Independência'] -> ['Rio Branco-AC', 'Juventus-AC', 'Vasco da Gama-AC']
+  2009 ordem: [(8, 'ADESG', 'Independência'), (9, 'Independência', 'ADESG')]
+  2020 ordem: [(5, 'Náuas', 'Andirá-AC'), (6, 'SC Humaitá', 'Náuas'), (7, 'Andirá-AC', 'SC Humaitá')]
+partidas: 1764 -> 1764
+  partida_id com outro jogo: 0 []
+  ids sumidos: [] novos: []
+  observação de partida mudou: 3
+    1957-0023 Rio Branco-AC x Independência: 'placar de campo 1-0; pontos dados fora de campo; página da RSSSF (29/09: jogo anulado, pon' -> 'placar de campo 1-0; pontos dados fora de campo; página da RSSSF (29/09: jogo anulado, pontos dados ao Independência; a tabela conta a vitória dele) e Futebol N'
+    1984-0023 Independência x Rio Branco-AC: '' -> 'data incerta (a página: Nov 7?)'
+    2008-0037 Náuas x Plácido de Castro: 'placar corrigido: 1-0 na página da RSSSF; ogol e Bola n@ Área (BRAC1-009; a página não dá ' -> 'placar corrigido: 1-0 na página da RSSSF; ogol e Bola n@ Área (BRAC1-009; a página não dá os autores)'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (2452, {'normal': 2299, 'contra': 31, 'penalti': 104, 'falta': 18}, 7, 12) -> (2452, {'normal': 2299, 'contra': 31, 'penalti': 104, 'falta': 18}, 7, 12)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 0 (novos desde 6121ddd97: [])
+
+##################### bra-es-1
+edições: 110 -> 110
+classificação:
+  1919 pódio: ['Rio Branco-ES', 'Vitória-ES', 'Moscoso'] -> ['Rio Branco-ES', 'Vitória-ES', 'São Cristóvão-ES']
+  1921 pódio: ['Rio Branco-ES', 'Vitória-ES', 'Moscoso'] -> ['Rio Branco-ES', 'Vitória-ES', 'América-ES']
+  1926 ordem: [(6, 'Uruguaiano', 'Moscoso'), (7, 'Moscoso', 'Uruguaiano')]
+  1929 ordem: [(4, 'Santo Antônio-ES', 'Botafogo de Vitória'), (5, 'Botafogo de Vitória', 'Santo Antônio-ES')]
+  1956 ordem: [(4, 'Vale do Rio Doce', 'Caxias-ES'), (5, 'Caxias-ES', 'Vale do Rio Doce')]
+  1957 ordem: [(6, 'Ferroviário-ES', 'Americano-ES'), (7, 'Americano-ES', 'Ferroviário-ES')]
+  1970 ordem: [(7, 'Santos de Barra de São Francisco', 'Industrial-ES'), (8, 'Industrial-ES', 'Santos de Barra de São Francisco')]
+  1973 ordem: [(4, 'Santo Antônio-ES', 'Industrial-ES'), (5, 'Industrial-ES', 'Santo Antônio-ES')]
+  1976 ordem: [(6, 'São Silvano', 'Industrial-ES'), (7, 'Industrial-ES', 'São Silvano')]
+  1977 ordem: [(5, 'Guarapari', 'Vitória-ES'), (6, 'Vitória-ES', 'Guarapari'), (9, 'São Mateus', 'Leão de São Marcos'), (10, 'Leão de São Marcos', 'São Mateus')]
+  1980 ordem: [(5, 'Estrela do Norte', 'América de Linhares'), (6, 'América de Linhares', 'Estrela do Norte'), (7, 'Guarapari', 'Barrense'), (8, 'Barrense', 'Guarapari')]
+  1989 ordem: [(5, 'Ibiraçu', 'Guarapari'), (7, 'Guarapari', 'Ibiraçu')]
+  1990 ordem: [(4, 'Rio Branco-ES', 'Muniz Freire'), (5, 'Muniz Freire', 'Rio Branco-ES'), (6, 'Vitória-ES', 'Estrela do Norte'), (7, 'Estrela do Norte', 'Ibiraçu'), (8, 'Ibiraçu', 'Vitória-ES')]
+  1991 ordem: [(8, 'Estrela do Norte', 'Guarapari'), (9, 'Guarapari', 'Estrela do Norte'), (12, 'Aracruz', 'Comercial de Alegre'), (13, 'Comercial de Alegre', 'Aracruz')]
+  1992 ordem: [(9, 'Rio Pardo-ES', 'Muniz Freire'), (10, 'Muniz Freire', 'Rio Pardo-ES'), (17, 'Colatina', 'Ipiranga de Afonso Cláudio'), (18, 'Ipiranga de Afonso Cláudio', 'Colatina')]
+  1993 ordem: [(6, 'Desportiva-ES', 'Estrela do Norte'), (7, 'Estrela do Norte', 'Desportiva-ES'), (9, 'São Mateus', 'Alfredo Chaves'), (10, 'Alfredo Chaves', 'São Mateus'), (12, 'Rio Pardo-ES', 'Colatina'), (13, 'Colatina', 'Rio Pardo-ES')]
+  1995 ordem: [(10, 'Comercial de Alegre', 'Alfredo Chaves'), (11, 'Rio Pardo-ES', 'Comercial de Alegre'), (12, 'Alfredo Chaves', 'Rio Pardo-ES')]
+  1996 ordem: [(5, 'Rio Branco-ES', 'Muniz Freire'), (6, 'São Mateus', 'Colatina'), (7, 'Colatina', 'Rio Branco-ES'), (9, 'Vitória-ES', 'São Mateus'), (11, 'Mimosense', 'Vitória-ES'), (12, 'Muniz Freire', 'Mimosense')]
+  1998 ordem: [(5, 'Aracruz', 'Serra'), (6, 'Serra', 'Aracruz'), (7, 'Mimosense', 'Comercial de Alegre'), (8, 'Comercial de Alegre', 'Mimosense')]
+  1999 ordem: [(9, 'Comercial de Alegre', 'Aracruz'), (10, 'Aracruz', 'Comercial de Alegre')]
+  2000 pódio: ['Desportiva-ES', 'Serra', 'Estrela do Norte'] -> ['Desportiva-ES', 'Serra', 'Rio Branco-ES']
+  2004 ordem: [(6, 'Vilavelhense', 'CTE Colatina'), (7, 'CTE Colatina', 'Vilavelhense')]
+  2007 pódio: ['Linhares FC', 'Jaguaré', 'Colatinense'] -> ['Linhares FC', 'Jaguaré', 'Vilavelhense']
+  2014 ordem: [(6, 'Desportiva-ES', 'Real Noroeste'), (7, 'Real Noroeste', 'Desportiva-ES')]
+  2017 ordem: [(7, 'Real Noroeste', 'Desportiva-ES'), (8, 'Desportiva-ES', 'Rio Branco-ES'), (9, 'Rio Branco-ES', 'Real Noroeste')]
+  2022 ordem: [(7, 'Vilavelhense', 'Desportiva-ES'), (8, 'Desportiva-ES', 'Vilavelhense')]
+  2026 ordem: [(5, 'Real Noroeste', 'Rio Branco-ES'), (6, 'Rio Branco-ES', 'Real Noroeste')]
+partidas: 5527 -> 5527
+  2003 jogos/gols/sem-data: [102, 285, 0] -> [102, 283, 0]
+  2007 jogos/gols/sem-data: [51, 134, 0] -> [51, 132, 0]
+  2009 jogos/gols/sem-data: [96, 285, 0] -> [96, 283, 0]
+  MUDOU 2003 São Mateus x Estrela do Norte [2003-04-05]: gols_mandante:'2'->''; gols_visitante:'0'->''
+  MUDOU 2005 CTE Colatina x Veneciano [2005-04-10]: data:'2005-04-10'->'2005-04-09'
+  MUDOU 2005 São Mateus x Vilavelhense [2005-04-10]: data:'2005-04-10'->'2005-04-09'
+  MUDOU 2007 Vitória-ES x Pinheiros-ES [2007-03-24]: gols_mandante:'0'->''; gols_visitante:'2'->''
+  MUDOU 2009 Desportiva-ES x GEL [2009-04-19]: data:'2009-04-19'->'2009-04-18'
+  MUDOU 2009 Desportiva-ES x Jaguaré [2009-02-15]: data:'2009-02-15'->'2009-02-14'
+  MUDOU 2009 Desportiva-ES x Rio Bananal [2009-03-01]: data:'2009-03-01'->'2009-02-28'
+  MUDOU 2009 Desportiva-ES x Rio Branco-ES [2009-03-15]: data:'2009-03-15'->'2009-03-14'
+  MUDOU 2009 GEL x Linhares FC [2009-03-01]: data:'2009-03-01'->'2009-02-28'
+  MUDOU 2009 Linhares FC x Desportiva-ES [2009-03-22]: data:'2009-03-22'->'2009-03-20'
+  MUDOU 2009 Serra x Desportiva-ES [2009-01-23]: data:'2009-01-23'->'2009-01-24'
+  MUDOU 2009 Serra x Linhares FC [2009-01-30]: data:'2009-01-30'->'2009-01-31'
+  MUDOU 2009 São Mateus x Rio Branco-ES [2009-05-30]: gols_mandante:'2'->''; gols_visitante:'0'->''
+  MUDOU 2009 Vilavelhense x Linhares FC [2009-02-15]: data:'2009-02-15'->'2009-02-14'
+  MUDOU 2013 Espírito Santo FC x Conilon [2013-04-21]: data:'2013-04-21'->'2013-04-20'
+  MUDOU 2013 Linhares FC x Real Noroeste [2013-02-16]: data:'2013-02-16'->'2013-02-17'
+  MUDOU 2013 Rio Branco-ES x Espírito Santo FC [2013-03-30]: data:'2013-03-30'->'2013-03-31'
+  partida_id com outro jogo: 37 ['2005-0033', '2005-0034', '2005-0035', '2009-0011', '2009-0012', '2009-0027', '2009-0028', '2009-0029', '2009-0030', '2009-0036', '2009-0037', '2009-0038', '2009-0039', '2009-0046', '2009-0047']
+  ids sumidos: [] novos: []
+  observação de partida mudou: 14
+    1984-0093 Rio Branco-ES x Colatina: 'awarded to Rio Branco, ineligible; placar de campo 2-2; pontos dados fora de campo; página' -> 'awarded to Rio Branco, ineligible; placar de campo 2-2; pontos dados fora de campo; página da RSSSF ("awarded to Rio Branco, ineligible players Colatina"); com '
+    1988-0016 São Mateus x Colatina: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1988-0035 Guarapari x Santo Antônio-ES: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1998-0053 Rio Branco-ES x Comercial de Alegre: 'placar desconhecido: vitória do Rio Branco-ES (a página diz só quem venceu; conta como vit' -> 'placar desconhecido: vitória do Rio Branco-ES (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1998-0054 Mimosense x Comercial de Alegre: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1998-0055 Estrela do Norte x Rio Branco de Venda Nova: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1998-0088 Estrela do Norte x Vitória-ES: 'placar desconhecido: vitória do Vitória-ES (a página diz só quem venceu; conta como vitóri' -> 'placar desconhecido: vitória do Vitória-ES (a página diz só quem venceu; conta como vitória sem gols, como o W.O.); apparently won by Vitoria, reported 1-1'
+    1998-0093 Estrela do Norte x Comercial de Alegre: 'placar desconhecido: vitória do Comercial de Alegre (a página diz só quem venceu; conta co' -> 'placar desconhecido: vitória do Comercial de Alegre (a página diz só quem venceu; conta como vitória sem gols, como o W.O.); apparently won by Comercial, report'
+    1998-0106 Rio Branco-ES x Linhares EC: 'placar desconhecido: vitória do Rio Branco-ES (a página diz só quem venceu; conta como vit' -> 'placar desconhecido: vitória do Rio Branco-ES (a página diz só quem venceu; conta como vitória sem gols, como o W.O.); apparently won by Rio Branco, reported 1-'
+    2003-0016 São Mateus x Estrela do Norte: "abandoned at 74' at 0-0 when Estrela N. had less than 7 players, awarded 2-0" -> "W.O.: vitória do São Mateus; abandoned at 74' at 0-0 when Estrela N. had less than 7 players, awarded 2-0"
+    2007-0034 Vitória-ES x Pinheiros-ES: "abandoned at 90+2', score was 1-1, awarded 0-2" -> "W.O.: vitória do Pinheiros-ES; abandoned at 90+2', score was 1-1, awarded 0-2"
+    2009-0027 Desportiva-ES x Jaguaré: 'placar da RSSSF 1-2 corrigido pelo ogol (fecha com a tabela publicada)' -> ''
+    2009-0029 Colatinense x Serra: '' -> 'placar da RSSSF 1-2 corrigido pelo ogol (fecha com a tabela publicada)'
+    2009-0096 São Mateus x Rio Branco-ES: 'resultado 2-0 dado no tribunal; 2-2 quando o jogo foi encerrado por falta de jogadores' -> 'W.O.: vitória do São Mateus; resultado 2-0 dado no tribunal; 2-2 quando o jogo foi encerrado por falta de jogadores'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (3335, {'normal': 3288, 'penalti': 12, 'contra': 34, 'falta': 1}, 1, 12) -> (3343, {'normal': 3296, 'penalti': 12, 'contra': 34, 'falta': 1}, 1, 12)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 24 (novos desde 6121ddd97: [])
+
+##################### bra-to-1
+edições: 34 -> 34
+classificação:
+  2026 ordem: [(4, 'Capital FC', 'Araguaína'), (5, 'Araguaína', 'Bela Vista-TO'), (6, 'Bela Vista-TO', 'Capital FC')]
+partidas: 1874 -> 1874
+  partida_id com outro jogo: 0 []
+  ids sumidos: [] novos: []
+  observação de partida mudou: 0
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (1818, {'normal': 1676, 'contra': 19, 'penalti': 113, 'falta': 10}, 2, 0) -> (1818, {'normal': 1676, 'contra': 19, 'penalti': 113, 'falta': 10}, 2, 0)
+  clube Paraíso cidade 'Paraíso' -> 'Paraíso do Tocantins'
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 0 (novos desde 6121ddd97: [])
+
+##################### bra-ap-1
+edições: 81 -> 81
+  1945 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; era a' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Bola n@ Área (D-194 A); era amadora (o profissionalismo começa em 1991); vice: Panair (o Macapá), pela Wikipédia e pelo Bol'
+  1952 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; era a' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Bola n@ Área (D-194 A); era amadora (o profissionalismo começa em 1991); campeão o Trem, então Trem Beneficente (o Futebol '
+  1960 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; era a' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Bola n@ Área (D-194 A); era amadora (o profissionalismo começa em 1991); vice: Trem, pela Wikipédia e pelo Bola n@ Área (D-'
+  1969 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; era a' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Bola n@ Área (D-194 A); era amadora (o profissionalismo começa em 1991); vice: Ypiranga, pela Wikipédia e pelo Bola n@ Área'
+  1979 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; era a' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Bola n@ Área (D-194 A); era amadora (o profissionalismo começa em 1991); vice: Trem, pela Wikipédia e pelo Bola n@ Área (D-'
+  1981 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; era a' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Bola n@ Área (D-194 A); era amadora (o profissionalismo começa em 1991); vice: Independente, pela Wikipédia e pelo Bola n@ '
+  1982 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Futebol Nacional; era a' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Bola n@ Área (D-194 A); era amadora (o profissionalismo começa em 1991); vice: Amapá, pela Wikipédia e pelo Bola n@ Área (D'
+  1989 observacao: 'edição só com campeão e vice (o Futebol Nacional tem uns poucos jogos, sem a final); campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); ' -> 'edição só com campeão e vice (o Futebol Nacional tem uns poucos jogos, sem a final); campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Bola n@ Área (D-194 A); era amadora (o profissionalismo começa em 1991); '
+classificação:
+  1964 pódio: ['Juventus-AP', 'Santana', 'Amapá'] -> ['Juventus-AP', 'Amapá', 'Santana']
+  1976 pódio: ['Ypiranga-AP', 'Santana', 'Macapá'] -> ['Ypiranga-AP', 'Santana', 'Guarany-AP']
+  1991 ordem: [(5, 'Londrina-AP', 'Trem'), (6, 'Trem', 'Cristal'), (7, 'Cristal', 'Oratório'), (8, 'Oratório', 'Londrina-AP')]
+  1993 pódio: ['São José-AP', 'Amapá', 'Independente-AP'] -> ['São José-AP', 'Amapá', 'Ypiranga-AP']
+  2003 ordem: [(4, 'Cristal', 'Trem'), (5, 'Trem', 'Amapá'), (6, 'Amapá', 'Cristal')]
+  2005 ordem: [(5, 'Cristal', 'Macapá'), (6, 'Macapá', 'Cristal')]
+  2009 ordem: [(4, 'São Paulo-AP', 'Ypiranga-AP'), (6, 'Ypiranga-AP', 'São Paulo-AP'), (7, 'Oratório', 'Trem'), (8, 'Trem', 'Oratório')]
+  2011 pódio: ['Trem', 'Santos-AP', 'Oratório'] -> ['Trem', 'Santos-AP', 'Mazagão']
+partidas: 1376 -> 1377
+  1975 jogos/gols/sem-data: [38, 134, 3] -> [39, 136, 3]
+  ENTROU 1975 São José-AP x Trem ('1975-10-26', 'Segunda fase', '1', '1', '', '', '')
+  MUDOU 2007 São Paulo-AP x São José-AP [2007-06-06]: data:'2007-06-06'->'2007-06-08'
+  MUDOU 2008 São Paulo-AP x Trem [2008-04-25]: data:'2008-04-25'->'2008-04-24'
+  MUDOU 2011 São Paulo-AP x São José-AP [2011-07-30]: data:'2011-07-30'->'2011-07-31'
+  MUDOU 2011 Trem x Ypiranga-AP [2011-09-09]: data:'2011-09-09'->'2011-09-08'
+  partida_id com outro jogo: 6 ['1975-0033', '1975-0034', '1975-0035', '1975-0036', '1975-0037', '1975-0038']
+  ids sumidos: [] novos: ['1975-0039']
+  observação de partida mudou: 10
+    1973-0029 Trem x Independente-AP: 'placar desconhecido: vitória do Trem (a página diz só quem venceu; conta como vitória sem ' -> 'placar desconhecido: vitória do Trem (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1973-0030 Ypiranga-AP x Independente-AP: 'placar desconhecido: vitória do Ypiranga-AP (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Ypiranga-AP (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1973-0031 Macapá x Guarany-AP: 'placar desconhecido: vitória do Macapá (a página diz só quem venceu; conta como vitória se' -> 'placar desconhecido: vitória do Macapá (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1973-0032 São José-AP x Trem: 'placar desconhecido: vitória do São José-AP (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do São José-AP (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1973-0033 Amapá x Treze de Setembro: 'placar desconhecido: vitória do Amapá (a página diz só quem venceu; conta como vitória sem' -> 'placar desconhecido: vitória do Amapá (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1975-0033 São José-AP x Trem: 'preliminary match' -> 'jogo do Futebol Nacional (26/10/1975); a página o dá sem resultado'
+    1975-0034 Amapá x Santana: '' -> 'preliminary match'
+    2008-0016 Independente-AP x Macapá: 'placar corrigido: 1-0 na página da RSSSF; Futebol Nacional e Bola n@ Área; com os três, as' -> 'placar corrigido: 1-0 na página da RSSSF; Futebol Nacional e Bola n@ Área; com os três, as linhas da tabela da página que não fechavam fecham (BRAP1-002; a pági'
+    2008-0029 Santos-AP x São Paulo-AP: 'placar corrigido: 2-1 na página da RSSSF; Futebol Nacional e Bola n@ Área; com os três, as' -> 'placar corrigido: 2-1 na página da RSSSF; Futebol Nacional e Bola n@ Área; com os três, as linhas da tabela da página que não fechavam fecham (BRAP1-002; a pági'
+    2008-0036 São Paulo-AP x Macapá: 'placar corrigido: 3-1 na página da RSSSF; Futebol Nacional e Bola n@ Área; com os três, as' -> 'placar corrigido: 3-1 na página da RSSSF; Futebol Nacional e Bola n@ Área; com os três, as linhas da tabela da página que não fechavam fecham (BRAP1-002; a pági'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (1434, {'normal': 1309, 'contra': 26, 'penalti': 69, 'falta': 30}, 11, 0) -> (1434, {'normal': 1309, 'contra': 26, 'penalti': 69, 'falta': 30}, 11, 0)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 0 (novos desde 6121ddd97: [])

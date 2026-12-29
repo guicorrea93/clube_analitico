@@ -1,0 +1,87 @@
+
+#### bra-sp-1: gols 6430 -> 6884; jogos com contagem mudada: 187
+  conta diferente do placar: 0
+  AMOSTRA 2022-0056 2022-02-19 Botafogo-SP 1-1 Corinthians | 
+     -> Botafogo-SP:Helinho Paraíba 68 normal; Corinthians:Raul Gustavo 39 normal
+  AMOSTRA 2024-0013 2024-02-14 Ituano 1-1 Mirassol | 
+     -> Ituano:Pablo Diogo 86 normal; Mirassol:Isaque 90+5 normal
+  AMOSTRA 2024-0019 2024-02-25 Santos 2-1 São Bernardo | 
+     -> Santos:Morelos 28 normal; Santos:Willian Bigode 87 normal; São Bernardo:Lino 70 normal
+  AMOSTRA 2022-0011 2022-01-29 São Bernardo 1-1 Palmeiras | 
+     -> São Bernardo:Silvinho 36 normal; Palmeiras:Wesley 65 normal
+  AMOSTRA 2022-0088 2022-03-17 Palmeiras 2-1 Corinthians | 
+     -> Palmeiras:Raphael Veiga 28 normal; Palmeiras:Danilo 68 normal; Corinthians:Roger Guedes 60 normal
+  AMOSTRA 2014-0057 2014-02-06 Penapolense 1-0 São Bernardo | 
+     -> Penapolense:Douglas Tanque  normal
+  jogos que PERDERAM gols: 32 ex.: ['2004-0016', '2004-0018', '2014-0009', '2014-0010', '2014-0013', '2014-0015', '2014-0017', '2014-0019']
+
+#### bra-serie-c: gols 6055 -> 6271; jogos com contagem mudada: 67
+  conta diferente do placar: 0
+  AMOSTRA 2005-0187 2005-09-10 América-RN 2-1 Ferroviário-CE | 
+     -> América-RN:Joelan  normal; América-RN:Paulinho Marília  normal; Ferroviário-CE:Zandonayde  normal
+  AMOSTRA 1990-0064 1990-11-04 Bangu 1-1 Paraná | 
+     -> Bangu:Serginho  normal; Paraná:Adoilson  normal
+  AMOSTRA 2004-0214 2004-10-02 Confiança 2-0 Villa Nova-MG | 
+     -> Confiança:Jéferson  normal; Confiança:Matheus  normal
+  AMOSTRA 2004-0192 2004-09-19 Porto-PE 2-1 Campinense | 
+     -> Porto-PE:Téo 19 normal; Porto-PE:Marcelo Tamandaré 84 normal; Campinense:Beto 40 normal
+  AMOSTRA 2002-0219 2002-10-20 Ferroviário-CE 2-0 River-PI | 
+     -> Ferroviário-CE:Danilo  normal; Ferroviário-CE:Reginaldo França  normal
+  AMOSTRA 2004-0199 2004-09-26 Ceilândia 2-2 CRAC | 
+     -> Ceilândia:Gilson 56 normal; Ceilândia:Anderson 76 normal; CRAC:Márcio Luis 31 normal; CRAC:Cristiano 49 normal
+
+#### bra-ce-1: gols 2890 -> 2939; jogos com contagem mudada: 18
+  conta diferente do placar: 0
+  AMOSTRA 2004-0102 2004-04-17 Fortaleza 0-1 Ceará | 
+     -> Ceará:Zezinho 88 normal
+  AMOSTRA 2004-0091 2004-02-18 Ceará 1-1 Atlético Cearense | 
+     -> Ceará:Moré 89 normal; Atlético Cearense:Cláudio 70 normal
+  AMOSTRA 2005-0092 2005-02-10 Fortaleza 1-1 Ferroviário-CE | 
+     -> Fortaleza:Erandir 26 normal; Ferroviário-CE:Narcísio 51 normal
+  AMOSTRA 2004-0097 2004-04-08 Limoeiro 0-2 Ceará | 
+     -> Ceará:Ivan 19 normal; Ceará:Sérgio Alves 34 normal
+  AMOSTRA 2005-0096 2005-03-29 Icasa 2-0 Atlético Cearense | 
+     -> Icasa:Danilo 33 normal; Icasa:Alcimar 57 normal
+  AMOSTRA 2004-0098 2004-04-08 Fortaleza 1-1 Quixadá | 
+     -> Fortaleza:Lúcio 46 normal; Quixadá:Fredson 32 normal
+
+#### bra-rj-1: gols 3400 -> 3419; jogos com contagem mudada: 7
+  conta diferente do placar: 0
+  AMOSTRA 2003-0071 2003-03-15 Flamengo 0-4 Fluminense | 
+     -> Fluminense:Adem�lson 21 normal; Fluminense:Adem�lson 59 normal; Fluminense:Alex Oliveira 51 normal; Fluminense:F�bio Bala 72 normal
+  AMOSTRA 2003-0067 2003-03-19 Fluminense 1-2 Vasco | 
+     -> Fluminense:Alex Oliveira 65 normal; Vasco:Marcelinho Carioca 75 normal; Vasco:Rodrigo Souza 58 normal
+  AMOSTRA 2003-0070 2003-03-09 Americano-RJ 1-4 Vasco | 
+     -> Americano-RJ:Marcos Lucas 12 normal; Vasco:Valdir Bigode 6 normal; Vasco:Marcelinho Carioca 9 normal; Vasco:Marcelinho Carioca 61 normal; Vasco:Marcelinho Carioca 89 normal
+  AMOSTRA 2003-0068 2003-03-23 Vasco 2-1 Fluminense | 
+     -> Vasco:L�o Lima 1 normal; Vasco:Rodrigo Souza 60 normal; Fluminense:Adem�lson 21 normal
+  AMOSTRA 1997-0110 1997-03-30 Botafogo 1-0 Vasco | 
+     -> Botafogo:Gonçalves  normal
+  AMOSTRA 2003-0069 2003-03-08 Fluminense 1-1 Flamengo | 
+     -> Fluminense:Marcelo 36 normal; Flamengo:Z� Carlos 73 normal
+  jogos que PERDERAM gols: 1 ex.: ['1997-0111']
+
+#### bra-sc-1: gols 4177 -> 4191; jogos com contagem mudada: 4
+  conta diferente do placar: 0
+  AMOSTRA 2003-0063 2003-03-08 Joinville 2-2 Figueirense | 
+     -> Joinville:Didi 14 normal; Joinville:Luciano Roger 83 normal; Figueirense:Josimar 5 normal; Figueirense:Gilmar 35 normal
+  AMOSTRA 2003-0061 2003-03-05 Figueirense 3-1 Joinville | 
+     -> Figueirense:Roberto 3 normal; Figueirense:Simplício 54 normal; Figueirense:Marcinho 92 normal; Joinville:Luciano Roger 49 normal
+  AMOSTRA 2003-0064 2003-03-08 Criciúma 1-1 Caxias-SC | 
+     -> Criciúma:Eto 24 normal; Caxias-SC:Luiz Carlos 86 normal
+  AMOSTRA 2003-0062 2003-03-05 Caxias-SC 3-1 Criciúma | 
+     -> Caxias-SC:Ailton 25 normal; Caxias-SC:Ailton 49 normal; Caxias-SC:Paulo César Baier 66 normal; Criciúma:Aldrovani 87 normal
+
+#### bra-pa-1: gols 3589 -> 3596; jogos com contagem mudada: 2
+  conta diferente do placar: 0
+  AMOSTRA 2003-0081 2003-04-05 Remo 4-0 Tuna Luso | 
+     -> Remo:André Silva  normal; Remo:Helinho  normal; Remo:Gian  normal; Remo:Valdomiro  normal
+  AMOSTRA 2003-0080 2003-03-30 Tuna Luso 2-1 Remo | 
+     -> Tuna Luso:Tarubá 87 normal; Tuna Luso:Edilson 90+1 normal; Remo:André Silva 42 penalti
+
+#### bra-mg-1: gols 24324 -> 24335; jogos com contagem mudada: 2
+  conta diferente do placar: 0
+  AMOSTRA 1933-0070 1933-12-10 Sport-MG 3-5 Tupynambás | 
+     -> Sport-MG:Gaúcho  normal; Sport-MG:Castro  normal; Sport-MG:Couri  normal; Tupynambás:Tamoio  normal; Tupynambás:Tamoio  normal; Tupynambás:Nino  normal; Tupynambás:Lessa  normal; Tupynambás:Mascote  normal
+  AMOSTRA 1920-0029 1920-12-26 Atlético-MG 3-0 Guarany B. Horizonte | 
+     -> Atlético-MG:Zica Filho  normal; Atlético-MG:Zica Filho  normal; Atlético-MG:Doquinha  normal

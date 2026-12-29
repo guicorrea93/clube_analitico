@@ -1,0 +1,131 @@
+bra-ac-1 2000 [F] antes Andirá-AC (10 J 10 p 2 V -3) -> agora Atlético-AC (10 J 15 p 4 V -1); Andirá-AC agora 4º
+bra-ac-1 2001 [V] antes Independência (10 J 15 p 4 V +1) -> agora Andirá-AC (10 J 15 p 3 V +2); Independência agora 4º
+bra-ac-1 2004 [F] antes Independência (12 J 16 p 3 V +4) -> agora Vasco da Gama-AC (12 J 18 p 5 V +1); Independência agora 4º
+bra-al-1 2006 [PJ] antes Corinthians-AL (40 J 64 p 18 V +12) -> agora CRB (20 J 33 p 9 V +8); Corinthians-AL agora 4º
+bra-al-1 2013 [PJ] antes ASA (12 J 15 p 4 V -1) -> agora Murici (24 J 33 p 9 V +5); ASA agora 6º
+bra-al-1 2016 [F] antes Coruripe (17 J 24 p 7 V +1) -> agora Murici (17 J 25 p 7 V +0); Coruripe agora 4º
+bra-am-1 1964 [V] antes América-AM (16 J 18 p 7 V +1) -> agora Fast-AM (16 J 18 p 6 V +5); América-AM agora 4º
+bra-am-1 2006 [PJ] antes Rio Negro-AM (14 J 24 p 7 V +12) -> agora Nacional-AM (13 J 24 p 7 V +11); Rio Negro-AM agora 4º
+bra-am-1 2014 [PJ] antes Fast-AM (13 J 21 p 5 V +9) -> agora Nacional Borbense (11 J 18 p 5 V +2); Fast-AM agora 4º
+bra-ap-1 1964 [PJ] antes Amapá (3 J 6 p 3 V +10) -> agora Santana (4 J 6 p 3 V +15); Amapá agora 2º
+bra-ap-1 1976 [PJ] antes Macapá (4 J 5 p 1 V +1) -> agora Guarany-AP (3 J 4 p 1 V +1); Macapá agora 4º
+bra-ap-1 1993 [F] antes Independente-AP (15 J 13 p 3 V -5) -> agora Ypiranga-AP (15 J 15 p 4 V +0); Independente-AP agora 4º
+bra-ap-1 2011 [PJ] antes Oratório (12 J 23 p 6 V +11) -> agora Mazagão (11 J 22 p 7 V +12); Oratório agora 4º
+bra-ba-1 1924 [PJ] antes Ypiranga-BA (18 J 26 p 11 V +23) -> agora Botafogo-BA (17 J 25 p 12 V +28); Ypiranga-BA agora 4º
+bra-ba-1 1956 [V] antes Ypiranga-BA (12 J 15 p 7 V +3) -> agora Vitória (12 J 15 p 6 V +10); Ypiranga-BA agora 4º
+bra-ba-1 1960 [V] antes Leônico-BA (16 J 18 p 7 V +1) -> agora Fluminense-BA (16 J 18 p 6 V +4); Leônico-BA agora 4º
+bra-ba-1 1964 [PJ] antes Leônico-BA (16 J 19 p 8 V +11) -> agora Botafogo-BA (13 J 16 p 5 V +8); Leônico-BA agora 5º
+bra-ba-1 1966 [PJ] antes Ypiranga-BA (16 J 22 p 9 V +12) -> agora Fluminense-BA (10 J 15 p 6 V +22); Ypiranga-BA agora 4º
+bra-ba-1 1997 [F] antes Juazeiro (16 J 21 p 5 V +4) -> agora São Francisco 1996 (16 J 20 p 7 V -3); Juazeiro agora 4º
+bra-ba-1 2000 [PJ] antes Camaçari (18 J 29 p 9 V +3) -> agora Juazeiro (20 J 34 p 10 V +4); Camaçari agora 4º
+bra-ba-1 2001 [PJ] antes Colo Colo-BA (24 J 31 p 7 V -4) -> agora Vitória (10 J 16 p 5 V +8); Colo Colo-BA agora 4º
+bra-ba-1 2002 [PJ] antes Palmeiras Nordeste (28 J 44 p 12 V +7) -> agora Camaçari (16 J 26 p 7 V +16); Palmeiras Nordeste agora 4º
+bra-ce-1 1939 [PJ] antes Ferroviário-CE (12 J 10 p 5 V -2) -> agora Penarol-CE (10 J 10 p 4 V +2); Ferroviário-CE agora 5º
+bra-ce-1 1948 [F] antes Gentilândia (13 J 15 p 7 V +0) -> agora Fortaleza (13 J 18 p 8 V +27); Gentilândia agora 5º
+bra-ce-1 1976 [PJ] antes Guarany (34 J 34 p 12 V -9) -> agora Ferroviário-CE (28 J 33 p 13 V +9); Guarany agora 4º
+bra-ce-1 1977 [F] antes Icasa (42 J 39 p 13 V -9) -> agora Ferroviário-CE (42 J 48 p 18 V +10); Icasa agora 4º
+bra-ce-1 1990 [PJ] antes Tiradentes-CE (21 J 23 p 8 V -3) -> agora Ferroviário-CE (16 J 18 p 6 V +11); Tiradentes-CE agora 4º
+bra-ce-1 1998 [PJ] antes Icasa (21 J 31 p 9 V +5) -> agora Quixadá (14 J 23 p 7 V -1); Icasa agora 4º
+bra-ce-1 2004 [F] antes Atlético Cearense (20 J 26 p 8 V -4) -> agora Limoeiro (20 J 27 p 7 V -5); Atlético Cearense agora 6º
+bra-ce-1 2022 [PJ] antes Iguatu (18 J 23 p 6 V +8) -> agora Ferroviário-CE (15 J 23 p 5 V +10); Iguatu agora 4º
+bra-df-1 1973 [PJ] antes Atlético (Brazlândia) (17 J 19 p 8 V +2) -> agora Serviço Gráfico (9 J 12 p 4 V +12); Atlético (Brazlândia) agora 4º
+bra-df-1 2013 [PJ] antes Ceilândia (14 J 24 p 6 V +7) -> agora Gama (12 J 21 p 5 V +6); Ceilândia agora 4º
+bra-df-1 2019 [V] antes Unaí EC (15 J 22 p 6 V +3) -> agora Real Brasília (15 J 22 p 5 V +8); Unaí EC agora 4º
+bra-es-1 1919 [PJ] antes Moscoso (3 J 2 p 1 V +1) -> agora São Cristóvão-ES (1 J 2 p 1 V +1); Moscoso agora 4º
+bra-es-1 1921 [PJ] antes Moscoso (6 J 6 p 3 V +2) -> agora América-ES (4 J 5 p 2 V +5); Moscoso agora 4º
+bra-es-1 2000 [PJ] antes Estrela do Norte (28 J 44 p 11 V +15) -> agora Rio Branco-ES (27 J 43 p 12 V +12); Estrela do Norte agora 4º
+bra-es-1 2007 [V] antes Colatinense (11 J 19 p 6 V +2) -> agora Vilavelhense (11 J 19 p 5 V +8); Colatinense agora 4º
+bra-go-1 1974 [F] antes Independente-GO (15 J 13 p 5 V +0) -> agora Atlético-GO (15 J 19 p 6 V +7); Independente-GO agora 5º
+bra-go-1 1995 [F] antes CRAC (42 J 56 p 14 V -1) -> agora Rio Verde-GO (42 J 67 p 17 V +6); CRAC agora 4º
+bra-ma-1 1996 [V] antes Codó (28 J 42 p 12 V +13) -> agora Moto Club (28 J 42 p 10 V +21); Codó agora 4º
+bra-ma-1 1998 [PJ] antes Viana (30 J 43 p 13 V -2) -> agora Moto Club (24 J 40 p 11 V +16); Viana agora 6º
+bra-ma-1 1999 [PJ] antes Moto Club (29 J 49 p 12 V +15) -> agora Bacabal (26 J 48 p 14 V +17); Moto Club agora 4º
+bra-ma-1 2007 [PJ] antes Bacabal (24 J 41 p 11 V +10) -> agora Chapadinha (20 J 36 p 11 V +11); Bacabal agora 4º
+bra-ma-1 2022 [F] antes IAPE (9 J 13 p 4 V -2) -> agora Moto Club (9 J 14 p 4 V +2); IAPE agora 4º
+bra-mg-1 1932 LMDT [V] antes Guarany B. Horizonte (14 J 15 p 7 V -5) -> agora Alves Nogueira (14 J 15 p 6 V +5); Guarany B. Horizonte agora 4º
+bra-mg-1 1933 [V] antes Siderúrgica (15 J 16 p 7 V +4) -> agora Tupynambás (15 J 16 p 6 V +7); Siderúrgica agora 4º
+bra-mg-1 1941 [F] antes América-MG (15 J 12 p 5 V -8) -> agora Cruzeiro (15 J 20 p 9 V +19); América-MG agora 4º
+bra-mg-1 1957 [PJ] antes Siderúrgica (21 J 25 p 11 V +10) -> agora Atlético-MG (18 J 24 p 10 V +15); Siderúrgica agora 4º
+bra-mg-1 1958 [PJ] antes Cruzeiro (33 J 39 p 16 V +23) -> agora Siderúrgica (29 J 36 p 16 V +17); Cruzeiro agora 4º
+bra-mg-1 1985 [PJ] antes Valeriodoce (32 J 33 p 9 V +1) -> agora América-MG (33 J 36 p 11 V +6); Valeriodoce agora 4º
+bra-mg-1 1987 [PJ] antes Tupi (32 J 37 p 11 V +4) -> agora Uberlândia (30 J 35 p 12 V +10); Tupi agora 4º
+bra-mg-1 2000 [PJ] antes América-MG (14 J 21 p 5 V +6) -> agora Ipatinga (28 J 43 p 12 V +5); América-MG agora 4º
+bra-ms-1 1985 [PJ] antes Ubiratan (17 J 18 p 8 V -1) -> agora Douradense (15 J 18 p 7 V +2); Ubiratan agora 5º
+bra-ms-1 1999 [PJ] antes União-MS (18 J 30 p 9 V +8) -> agora Operário de Dourados (13 J 24 p 7 V +3); União-MS agora 4º
+bra-mt-1 1998 [V] antes Barra do Garças (12 J 15 p 4 V -1) -> agora União-MT (12 J 15 p 3 V +1); Barra do Garças agora 4º
+bra-mt-1 1999 [PJ] antes Mato Grosso EC (22 J 30 p 8 V +0) -> agora Diamantino (19 J 27 p 6 V +8); Mato Grosso EC agora 4º
+bra-mt-1 2002 [PJ] antes União-MT (13 J 20 p 5 V +4) -> agora Arsenal-MT (9 J 16 p 5 V +2); União-MT agora 4º
+bra-mt-1 2009 [PJ] antes Sorriso EC (22 J 31 p 9 V -3) -> agora Vila Aurora (21 J 30 p 8 V +2); Sorriso EC agora 4º
+bra-mt-1 2012 [V] antes Vila Aurora (20 J 30 p 8 V +1) -> agora Mixto (20 J 30 p 7 V +6); Vila Aurora agora 4º
+bra-pa-1 2002 [PJ] antes Ananindeua (25 J 30 p 8 V -3) -> agora Remo (16 J 26 p 6 V +7); Ananindeua agora 4º
+bra-pa-1 2008 [PJ] antes Castanhal (27 J 48 p 13 V +12) -> agora Paysandu (21 J 41 p 13 V +20); Castanhal agora 5º
+bra-pa-1 2016 [PJ] antes Remo (11 J 15 p 3 V +3) -> agora São Raimundo-PA (10 J 16 p 4 V +1); Remo agora 5º
+bra-pb-1 1934 [PJ] antes Botafogo-PB (7 J 5 p 2 V +4) -> agora Pitaguares (5 J 5 p 2 V -7); Botafogo-PB agora 4º
+bra-pb-1 1940 [PJ] antes Felipeia (9 J 7 p 3 V +2) -> agora Auto Esporte (10 J 10 p 5 V +10); Felipeia agora 4º
+bra-pb-1 1953 [PJ] antes União-PB (8 J 6 p 3 V -4) -> agora Auto Esporte (7 J 6 p 2 V +3); União-PB agora 4º
+bra-pb-1 1959 [V] antes Santos-PB (13 J 16 p 8 V +6) -> agora Botafogo-PB (13 J 16 p 7 V +6); Santos-PB agora 4º
+bra-pb-1 1999 [PJ] antes Nacional-PB (31 J 50 p 15 V +6) -> agora Sousa (30 J 49 p 13 V +5); Nacional-PB agora 4º
+bra-pe-1 1917 [PJ] antes Torre (8 J 8 p 3 V +4) -> agora Casa Forte (5 J 6 p 2 V -5); Torre agora 4º
+bra-pe-1 1947 [PJ] antes Sport (22 J 29 p 14 V +35) -> agora Flamengo Recife (14 J 12 p 6 V -50); Sport agora 4º
+bra-pe-1 1948 [PJ] antes Náutico (14 J 14 p 6 V -2) -> agora Santa Cruz (8 J 8 p 3 V +9); Náutico agora 4º
+bra-pe-1 1954 [PJ] antes Auto Esporte-PE (18 J 5 p 2 V -35) -> agora Íbis (7 J 3 p 1 V -21); Auto Esporte-PE agora 4º
+bra-pe-1 1994 [PJ] antes Ypiranga-PE (19 J 18 p 6 V +0) -> agora Sete de Setembro-PE (14 J 18 p 6 V +9); Ypiranga-PE agora 5º
+bra-pe-1 2000 [F] antes Santo Amaro-PE (28 J 34 p 7 V -4) -> agora Náutico (28 J 41 p 10 V +9); Santo Amaro-PE agora 5º
+bra-pe-1 2015 [PJ] antes Central (28 J 40 p 11 V -3) -> agora Sport (14 J 30 p 9 V +17); Central agora 4º
+bra-pe-1 2024 [PJ] antes Santa Cruz (12 J 24 p 7 V +10) -> agora Retrô FC (11 J 23 p 7 V +13); Santa Cruz agora 4º
+bra-pi-1 2006 [PJ] antes 4 de Julho (16 J 23 p 7 V -7) -> agora Piauí (12 J 19 p 5 V +6); 4 de Julho agora 4º
+bra-pr-1 1921 [PJ] antes Internacional-PR (12 J 13 p 6 V +0) -> agora Água Verde (14 J 18 p 9 V +14); Internacional-PR agora 5º
+bra-pr-1 1923 [V] antes Coritiba (9 J 11 p 5 V +3) -> agora Água Verde (9 J 11 p 4 V +7); Coritiba agora 4º
+bra-pr-1 1934 [PJ] antes Britânia (11 J 12 p 5 V +4) -> agora Palestra Itália (10 J 11 p 5 V +1); Britânia agora 4º
+bra-pr-1 1965 [PJ] antes Coritiba (26 J 36 p 15 V +26) -> agora Londrina (32 J 45 p 17 V +29); Coritiba agora 5º
+bra-pr-1 1981 [PJ] antes Matsubara (28 J 26 p 9 V -4) -> agora Athletico-PR (30 J 34 p 11 V +5); Matsubara agora 4º
+bra-pr-1 1991 [PJ] antes Grêmio Maringá (34 J 35 p 12 V -4) -> agora Coritiba (26 J 30 p 10 V +15); Grêmio Maringá agora 4º
+bra-pr-1 1998 [F] antes Iraty (28 J 35 p 10 V -12) -> agora Paraná (28 J 41 p 11 V +8); Iraty agora 8º
+bra-rj-1 1916 [V] antes Bangu (13 J 13 p 6 V +1) -> agora Flamengo (13 J 13 p 5 V +2); Bangu agora 4º
+bra-rj-1 1921 [V] antes Andarahy (12 J 12 p 5 V -6) -> agora Bangu (12 J 12 p 4 V -3); Andarahy agora 4º
+bra-rj-1 1934 LCF [V] antes Bangu (12 J 13 p 6 V -6) -> agora América-RJ (12 J 13 p 4 V +5); Bangu agora 4º
+bra-rj-1 1936 FMD [PJ] antes São Cristóvão (13 J 16 p 7 V +7) -> agora Botafogo (12 J 15 p 7 V +17); São Cristóvão agora 4º
+bra-rj-1 1945 [V] antes América-RJ (18 J 25 p 12 V +20) -> agora Flamengo (18 J 25 p 11 V +29); América-RJ agora 4º
+bra-rj-1 1948 [V] antes Flamengo (20 J 28 p 13 V +23) -> agora Fluminense (20 J 28 p 12 V +30); Flamengo agora 4º
+bra-rj-1 1997 [F] antes Fluminense (23 J 40 p 11 V +9) -> agora Flamengo (23 J 42 p 12 V +29); Fluminense agora 4º
+bra-rj-1 2006 [PJ] antes Americano-RJ (14 J 21 p 6 V +2) -> agora Cabofriense (13 J 20 p 5 V +4); Americano-RJ agora 5º
+bra-rj-1 2019 [PJ] antes Fluminense (15 J 25 p 7 V +13) -> agora Bangu (13 J 22 p 7 V +3); Fluminense agora 4º
+bra-rn-1 1966 [F] antes Riachuelo-RN (19 J 17 p 5 V -9) -> agora América-RN (19 J 24 p 10 V +9); Riachuelo-RN agora 5º
+bra-rn-1 1970 [PJ] antes Ferroviário-RN (19 J 13 p 6 V -21) -> agora Riachuelo-RN (13 J 10 p 5 V -11); Ferroviário-RN agora 4º
+bra-rn-1 1989 [PJ] antes Alecrim (25 J 20 p 6 V -21) -> agora Potiguar (19 J 16 p 6 V -7); Alecrim agora 4º
+bra-rn-1 1996 [PJ] antes Caicó (29 J 35 p 8 V -11) -> agora Pauferrense (20 J 32 p 9 V +9); Caicó agora 7º
+bra-rn-1 2008 [PJ] antes América-RN (15 J 24 p 6 V +2) -> agora Potyguar Seridoense (13 J 22 p 7 V +3); América-RN agora 4º
+bra-rn-1 2014 [F] antes Alecrim (20 J 27 p 6 V +2) -> agora ABC (20 J 30 p 8 V +8); Alecrim agora 4º
+bra-rn-1 2017 [PJ] antes Potiguar (16 J 21 p 6 V -6) -> agora América-RN (14 J 22 p 6 V +1); Potiguar agora 5º
+bra-ro-1 1975 [PJ] antes Ypiranga-RO (17 J 19 p 6 V +5) -> agora Ferroviário-RO (8 J 12 p 5 V +8); Ypiranga-RO agora 5º
+bra-ro-1 2003 [PJ] antes Guajará (10 J 16 p 5 V -2) -> agora Ji-Paraná (8 J 14 p 4 V +5); Guajará agora 4º
+bra-ro-1 2023 [PJ] antes Real Ariquemes (11 J 18 p 5 V +6) -> agora União Cacoalense (9 J 16 p 5 V +4); Real Ariquemes agora 4º
+bra-rr-1 1978 [PJ] antes Baré (4 J 6 p 3 V +2) -> agora River-RR (3 J 5 p 2 V +2); Baré agora 4º
+bra-rr-1 2024 [PJ] antes Monte Roraima (10 J 15 p 4 V +7) -> agora River-RR (8 J 14 p 4 V +7); Monte Roraima agora 4º
+bra-rs-1 1941 [PJ] antes Riograndense (4 J 4 p 2 V +3) -> agora Riograndense (Passo Fundo) (3 J 4 p 2 V +1); Riograndense agora 4º
+bra-rs-1 1961 [V] antes Farroupilha (22 J 26 p 11 V +4) -> agora Novo Hamburgo (22 J 26 p 10 V +16); Farroupilha agora 4º
+bra-rs-1 1996 [PJ] antes Santo Ângelo (24 J 41 p 12 V +5) -> agora Caxias (19 J 35 p 10 V +9); Santo Ângelo agora 6º
+bra-rs-1 1999 [PJ] antes Veranópolis (21 J 35 p 10 V +4) -> agora Avenida (18 J 35 p 10 V +12); Veranópolis agora 6º
+bra-rs-1 2001 [PJ] antes Caxias (14 J 19 p 6 V -3) -> agora Pelotas (26 J 45 p 13 V +10); Caxias agora 6º
+bra-sc-1 1936 [PJ] antes Atlético Catarinense de Florianópolis (1 J 0 p 0 V -4) -> agora Tamandaré (2 J 0 p 0 V -4); Atlético Catarinense de Florianópolis agora 5º
+bra-sc-1 1948 [V] antes Ipiranga-SC (4 J 2 p 1 V -7) -> agora Blumenau (4 J 2 p 0 V -3); Ipiranga-SC agora 4º
+bra-sc-1 1951 [PJ] antes Olímpico-SC (6 J 6 p 3 V +0) -> agora Cruzeiro-SC (4 J 5 p 2 V +1); Olímpico-SC agora 4º
+bra-sc-1 1968 [PJ] antes Metropol (20 J 25 p 9 V +7) -> agora Próspera (3 J 5 p 2 V +2); Metropol agora 4º
+bra-sc-1 1970 [V] antes Próspera (28 J 38 p 16 V +10) -> agora América-SC (28 J 38 p 13 V +22); Próspera agora 4º
+bra-sc-1 1971 [PJ] antes Juventus de Rio do Sul (24 J 30 p 11 V +13) -> agora Caxias-SC (23 J 30 p 11 V +10); Juventus de Rio do Sul agora 4º
+bra-sc-1 1977 [PJ] antes Criciúma (44 J 52 p 20 V +28) -> agora Joinville (42 J 55 p 21 V +18); Criciúma agora 4º
+bra-sc-1 2007 [F] antes Avaí (22 J 36 p 10 V +10) -> agora Hermann Aichinger (22 J 37 p 10 V +9); Avaí agora 4º
+bra-sc-1 2013 [F] antes Avaí (20 J 32 p 9 V +2) -> agora Figueirense (20 J 33 p 9 V +8); Avaí agora 4º
+bra-sc-1 2016 [F] antes Figueirense (18 J 26 p 7 V +4) -> agora Criciúma (18 J 32 p 10 V +14); Figueirense agora 4º
+bra-sc-1 2022 [PJ] antes Figueirense (15 J 20 p 5 V +0) -> agora Hercílio Luz (13 J 22 p 6 V +5); Figueirense agora 6º
+bra-se-1 1943 [PJ] antes Pirambu (10 J 14 p 6 V +13) -> agora Socialista (1 J 2 p 1 V +1); Pirambu agora 4º
+bra-se-1 1945 [PJ] antes Vasco-SE (12 J 16 p 7 V +7) -> agora Riachuelo-SE (9 J 12 p 6 V +6); Vasco-SE agora 4º
+bra-se-1 1947 [V] antes Vasco-SE (11 J 12 p 6 V +9) -> agora Cotinguiba (11 J 12 p 5 V +12); Vasco-SE agora 4º
+bra-se-1 1949 [PJ] antes Sergipe (12 J 17 p 8 V +5) -> agora Propriá (1 J 2 p 1 V +2); Sergipe agora 4º
+bra-se-1 1950 [PJ] antes Pirambu (6 J 8 p 3 V +11) -> agora Socialista (1 J 2 p 1 V +2); Pirambu agora 5º
+bra-se-1 1951 [PJ] antes Pirambu (13 J 20 p 9 V +27) -> agora Itabaiana (1 J 2 p 1 V +1); Pirambu agora 4º
+bra-se-1 1956 [PJ] antes Sergipe (17 J 24 p 11 V +18) -> agora Passagem (1 J 2 p 1 V +6); Sergipe agora 5º
+bra-se-1 1958 [PJ] antes Paulistano-SE (16 J 22 p 10 V +12) -> agora Pirambu (9 J 13 p 6 V +7); Paulistano-SE agora 4º
+bra-se-1 1990 [V] antes Itabaiana (16 J 18 p 8 V +3) -> agora Maruinense (16 J 18 p 6 V +4); Itabaiana agora 4º
+bra-se-1 2014 [PJ] antes Estanciano (27 J 56 p 18 V +2) -> agora Sergipe (20 J 43 p 13 V +26); Estanciano agora 4º
+TOTAL 131: {'F': 20, 'V': 23, 'PJ': 87, 'nome': 1}

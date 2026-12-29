@@ -600,3 +600,19 @@ Oceania 7, CONCACAF 6.
 `achados.csv` em 29/12 (7): 3357 achados, 429 abertos (25 altos, 149 médios, 255 baixos), 2441 corrigidos, 487
 `nao-e-erro`. Abertos por dono: Europa 141, Brasil 103, banco e painel 72, América do Sul 58, Ásia 22, África 20,
 Oceania 7, CONCACAF 6.
+
+## 32. Brasil: partes A, B e C (a8310fbb2, cc0068f54, fa589a5a9) e MT 1942 (bcd2cd73c), reconferência de 29/12/2026
+
+- **BR16 a BR20:** 103 ids contra 6121ddd97 (RN e RO contra dfd9b513): 50 corrigidos, 53 abertos; 24 novos (RC5-427 a 450;
+  5 altos). Certos: RN 1950, RO 2003, SP +454 gols, Real Brasília (D-187), Intercap (D-192), as 311 notas com parêntese, MT 1942.
+- **A ordem nova da parte C** (RC5-014/260, D-247 aplicada a todos os eliminados) mudou 131 terceiros contra as páginas, trocou
+  rebaixados (BA 2022, AM 2019) e pôs no pódio clubes com 1 jogo. D-263: a D-247 só no caso dela (fase alcançada, pontos por
+  jogo só na mesma fase com grupos desiguais, desempate oficial, a tabela da página quando houver).
+- **Vices:** D-262 (29/12, à coleta: a D-247 não vale para o vice); com prova nova, D-264 (PR 1926 Athletico-PR) e D-265 (SE 1999
+  Lagartense).
+- Recarga: só bra-sp-1 e bra-to-1 pelo fa589a5a9; o resto espera a D-263. Recados: 29/12 (2) ao Brasil e 29/12 (8) ao agente 1.
+  Roteiro: `revisao/RC6/brutos/brief-br-29-12-b.md`.
+
+`achados.csv` em 29/12 (8): 3381 achados, 403 abertos (30 altos, 143 médios, 230 baixos), 2491 corrigidos, 487
+`nao-e-erro`. Abertos por dono: Europa 141, Brasil 77, banco e painel 72, América do Sul 58, Ásia 22, África 20,
+Oceania 7, CONCACAF 6.

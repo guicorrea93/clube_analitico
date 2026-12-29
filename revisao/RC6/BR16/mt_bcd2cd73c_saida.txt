@@ -1,0 +1,92 @@
+
+######## bra-mt-1 (bcd2cd73c x 6121ddd97)
+  ED 1942 num_clubes: '5' -> '6'
+  ED 1942 vice: 'Paulistano-MT' -> 'Dom Bosco-MT'
+  (edições com observação mudada: 2)
+  CF 1942 clubes: saíram [] entraram ['3º Distrito']
+  CF 1942: Americano-MT: jogos 6->7, vitorias 4->5, gols_pro 14->19, gols_contra 9->11, pontos 9->11; Dom Bosco-MT: posicao 5->2, situacao ->vice, jogos 5->7, vitorias 2->4, gols_pro 8->20, gols_contra 11->13, pontos 4->8; Paulistano-MT: posicao 2->3, situacao vice->, jogos 7->8, vitorias 3->4, gols_pro 20->22, pontos 6->8; Mixto: posicao 3->4, jogos 6->8, empates 2->4, gols_pro 14->20, gols_contra 12->18, pontos 6->8; Estado Novo: posicao 4->5, jogos 6->7, derrotas 3->4, gols_pro 12->13, gols_contra 18->23
+  PÓDIO 1942: [('1', 'Americano-MT'), ('2', 'Paulistano-MT'), ('3', 'Mixto')] -> [('1', 'Americano-MT'), ('2', 'Dom Bosco-MT'), ('3', 'Paulistano-MT')]
+  CF 1988: Tubarão-MT: posicao 9->7; Dom Bosco-MT: posicao 7->8; União-MT: posicao 8->9
+  CF 1991: Sinop: posicao 5->4; Barra do Garças: posicao 4->5; Mixto: posicao 10->8; Tangará: posicao 11->9; Cáceres: posicao 8->10; Gabirobense: posicao 9->11
+  CF 1994: Cáceres: posicao 12->11; União-MT: posicao 13->12; Grêmio Jaciara: posicao 11->13
+  CF 1996: EC Operário-MT: gols_pro 26->25; Cáceres: gols_contra 19->18
+  CF 1997: Barra do Garças: posicao 6->5; Sorriso EC: posicao 5->6
+  CF 1998: União-MT: posicao 4->3; Barra do Garças: posicao 3->4
+  PÓDIO 1998: [('1', 'Sinop'), ('2', 'EC Operário-MT'), ('3', 'Barra do Garças')] -> [('1', 'Sinop'), ('2', 'EC Operário-MT'), ('3', 'União-MT')]
+  CF 1999: Diamantino: posicao 4->3; Mato Grosso EC: posicao 3->4; Barra do Garças: posicao 8->7; Grêmio Jaciara: posicao 7->8; São José-MT: posicao 11->10; Araguaia: posicao 10->11
+  PÓDIO 1999: [('1', 'Sinop'), ('2', 'Juventude-MT'), ('3', 'Mato Grosso EC')] -> [('1', 'Sinop'), ('2', 'Juventude-MT'), ('3', 'Diamantino')]
+  CF 2000: Sinop: gols_pro 57->56; União-MT: gols_contra 29->28; Grêmio Jaciara: posicao 8->7; EC Operário-MT: posicao 7->8
+  CF 2002: Arsenal-MT: posicao 4->3; União-MT: posicao 3->4; Santa Cruz-MT: posicao 6->5; Dom Bosco-MT: posicao 5->6; Berga: posicao 11->10; Vila Aurora: posicao 10->11
+  PÓDIO 2002: [('1', 'EC Operário-MT'), ('2', 'Juventude-MT'), ('3', 'União-MT')] -> [('1', 'EC Operário-MT'), ('2', 'Juventude-MT'), ('3', 'Arsenal-MT')]
+  CF 2004: Sinop: posicao 10->8; Santa Cruz-MT: posicao 8->9; Luverdense: posicao 9->10
+  CF 2005: Santa Cruz-MT: posicao 11->10; Mixto: posicao 12->11; São José-MT: posicao 10->12
+  CF 2009: Vila Aurora: posicao 4->3; Sorriso EC: posicao 3->4; União-MT: posicao 8->7; Mixto: posicao 7->8; Grêmio Jaciara: posicao 15->9; Operário-MT: posicao 9->10; Mato Grosso EC: posicao 10->11; Sinop: posicao 11->12; Rondonópolis: posicao 12->13; Cáceres: posicao 13->14; Tangará: posicao 14->15
+  PÓDIO 2009: [('1', 'Luverdense'), ('2', 'Araguaia'), ('3', 'Sorriso EC')] -> [('1', 'Luverdense'), ('2', 'Araguaia'), ('3', 'Vila Aurora')]
+  CF 2011: CRAC-MT: posicao 10->9; Sinop: posicao 9->10
+  CF 2012: Mixto: posicao 4->3; Vila Aurora: posicao 3->4; Rondonópolis: posicao 8->7; Sorriso EC: posicao 9->8; Mato Grosso EC: posicao 7->9
+  PÓDIO 2012: [('1', 'Luverdense'), ('2', 'Cuiabá'), ('3', 'Vila Aurora')] -> [('1', 'Luverdense'), ('2', 'Cuiabá'), ('3', 'Mixto')]
+  CF 2016: Dom Bosco-MT: posicao 8->5; Cacerense: posicao 5->6; União-MT: posicao 6->8
+  CF 2017: Cacerense: posicao 10->8; AA Araguaia: posicao 8->9; Operário-MT: posicao 9->10
+  CF 2021: União-MT: posicao 7->5; Luverdense: posicao 5->6; Sorriso FC: posicao 6->7
+  (classificação: 16 linhas com observação mudada, 413 com fonte mudada)
+  partidas 4027 -> 4034
+  P 1942-0003 [1942 Fase única | Americano-MT x Paulistano-MT]: data '1942-05-01'->'1942-04-26'; gols_mandante '4'->'1'; gols_visitante '3'->'1'
+  P 1942-0004 [1942 Fase única | Mixto x Estado Novo]: data '1942-05-03'->'1942-05-01'; gols_mandante '2'->'4'; gols_visitante '2'->'3'
+  P 1942-0005 [1942 Fase única | Paulistano-MT x Mixto]: data '1942-05-17'->'1942-05-03'; gols_mandante '3'->'2'
+  P 1942-0006 [1942 Fase única | Estado Novo x Dom Bosco-MT]: data '1942-05-31'->'1942-05-10'; gols_mandante '3'->'4'; gols_visitante '1'->'2'
+  P 1942-0007 [1942 Fase única | Dom Bosco-MT x Mixto]: data '1942-06-14'->'1942-05-17'
+  P 1942-0008 [1942 Fase única | Estado Novo x Americano-MT]: data '1942-06-21'->'1942-05-24'; gols_mandante '3'->'5'; gols_visitante '1'->'2'
+  P 1942-0009 [1942 Fase única | Dom Bosco-MT x Paulistano-MT]: data '1942-06-28'->'1942-05-31'; gols_mandante '2'->'3'
+  P 1942-0010 [1942 Fase única | Mixto x Americano-MT]: data '1942-07-12'->'1942-06-07'; gols_mandante '1'->'2'; gols_visitante '1'->'0'
+  P 1942-0011 [1942 Fase única | Paulistano-MT x Estado Novo]: data '1942-07-19'->'1942-06-14'; gols_mandante '8'->'3'; gols_visitante '1'->'2'
+  P 1942-0012 [1942 Fase única | Americano-MT x Dom Bosco-MT]: data '1942-07-26'->'1942-06-21'
+  P 1942-0013 [1942 Fase única | Americano-MT x Paulistano-MT]: data '1942-08-09'->'1942-06-28'; gols_mandante '3'->'2'; gols_visitante '0'->'1'
+  P 1942-0014 [1942 Fase única | Mixto x Estado Novo]: data '1942-08-16'->'1942-07-05'; gols_mandante '3'->'5'
+  P 1942-0015 [1942 Fase única | Mixto x Paulistano-MT]: data '1942-08-30'->'1942-07-12'; gols_mandante '4'->'1'; gols_visitante '2'->'1'
+  P 1996-0024 [1996 Primeira fase | Cáceres x EC Operário-MT]: gols_mandante '0'->''; gols_visitante '1'->''
+  P 2000-0067 [2000 Segunda fase | União-MT x Sinop]: gols_mandante '0'->''; gols_visitante '1'->''
+  NOME 1942: 'Americano-MT' -> '3º Distrito' (2 lados)
+  NOME 1942: 'Americano-MT' -> 'Dom Bosco-MT' (1 lados)
+  NOME 1942: 'Americano-MT' -> 'Estado Novo' (1 lados)
+  NOME 1942: 'Americano-MT' -> 'Mixto' (1 lados)
+  NOME 1942: 'Dom Bosco-MT' -> '3º Distrito' (1 lados)
+  NOME 1942: 'Dom Bosco-MT' -> 'Americano-MT' (1 lados)
+  NOME 1942: 'Dom Bosco-MT' -> 'Estado Novo' (1 lados)
+  NOME 1942: 'Dom Bosco-MT' -> 'Paulistano-MT' (1 lados)
+  NOME 1942: 'Estado Novo' -> 'Americano-MT' (1 lados)
+  NOME 1942: 'Estado Novo' -> 'Dom Bosco-MT' (1 lados)
+  NOME 1942: 'Estado Novo' -> 'Mixto' (1 lados)
+  NOME 1942: 'Estado Novo' -> 'Paulistano-MT' (1 lados)
+  NOME 1942: 'Mixto' -> '3º Distrito' (1 lados)
+  NOME 1942: 'Mixto' -> 'Americano-MT' (1 lados)
+  NOME 1942: 'Mixto' -> 'Estado Novo' (1 lados)
+  NOME 1942: 'Mixto' -> 'Paulistano-MT' (1 lados)
+  NOME 1942: 'Paulistano-MT' -> '3º Distrito' (1 lados)
+  NOME 1942: 'Paulistano-MT' -> 'Americano-MT' (1 lados)
+  NOME 1942: 'Paulistano-MT' -> 'Dom Bosco-MT' (2 lados)
+  NOME 1942: 'Paulistano-MT' -> 'Mixto' (1 lados)
+  (campos menores mudados: {'observacao': 7})
+  ID NOVO 1942-0016: 1942 1942-07-19 Paulistano-MT 8-1 Estado Novo 
+  ID NOVO 1942-0017: 1942 1942-07-26 Americano-MT 3-1 Dom Bosco-MT 
+  ID NOVO 1942-0018: 1942 1942-08-05 Mixto 5-5 3º Distrito 
+  ID NOVO 1942-0019: 1942 1942-08-09 Americano-MT 3-0 Paulistano-MT 
+  ID NOVO 1942-0020: 1942 1942-08-16 Mixto 3-1 Estado Novo 
+  ID NOVO 1942-0021: 1942 1942-08-23 Dom Bosco-MT 8-0 3º Distrito 
+  ID NOVO 1942-0022: 1942 1942-08-30 Mixto 4-2 Paulistano-MT 
+  [clubes.csv] 71 -> 72; saíram 0, entraram 1
+      + ('3º Distrito', 'MT', 'Várzea Grande', 'BRA', 'rsssf:3º Distrito:1942')
+  [tabelas_publicadas.csv] 1072 -> 1073; saíram 0, entraram 1
+      + ('1942', 'Fase única', '', '6', '3º Distrito', '3º Distrito', '7', '1', '2', '4', '15', '26', '4', 'https://rsssfbrasil.com/tablesfq/mt1942.htm')
+
+######## bra-mt-1: 4027 -> 4034
+  1942 JOGO ENTROU: 1942-0003 1942-04-26 Mixto 1-1 3º Distrito  [Fase única]
+  1942 JOGO ENTROU: 1942-0006 1942-05-10 Dom Bosco-MT 4-2 3º Distrito  [Fase única]
+  1942 JOGO ENTROU: 1942-0008 1942-05-24 Americano-MT 5-2 3º Distrito  [Fase única]
+  1942 JOGO ENTROU: 1942-0010 1942-06-07 Paulistano-MT 2-0 3º Distrito  [Fase única]
+  1942 JOGO ENTROU: 1942-0014 1942-07-05 3º Distrito 5-1 Estado Novo  [Fase única]
+  1942 JOGO ENTROU: 1942-0018 1942-08-05 Mixto 5-5 3º Distrito  [Fase única]
+  1942 JOGO ENTROU: 1942-0021 1942-08-23 Dom Bosco-MT 8-0 3º Distrito  [Fase única]
+  1942 partida_id com outro jogo/jogo com outro id: 13 de 22
+  1996 MUDOU: 1996-04-21 Cáceres 0-1 EC Operário-MT awd [Primeira fase]  =>  1996-04-21 Cáceres - EC Operário-MT awd [Primeira fase]
+  2000 MUDOU: 2000-06-03 União-MT 0-1 Sinop awd [Segunda fase]  =>  2000-06-03 União-MT - Sinop awd [Segunda fase]
+  TOTAL partida_id mudados: 13; datas mudadas: 0

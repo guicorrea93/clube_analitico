@@ -1,0 +1,87 @@
+#### bra-pi-1
+  ('2004', '2004-04-17', 'Piauí', 'River-PI') placar 0-2 gols 0->2
+     texto: ''
+     novos: [('River-PI', 'Júnior Paulista'), ('River-PI', 'Sílvio')]
+  ('2004', '2004-04-21', 'River-PI', 'Piauí') placar 2-1 gols 0->3
+     texto: ''
+     novos: [('River-PI', 'Sílvio'), ('River-PI', 'Sílvio'), ('Piauí', 'Roberto')]
+  ('2004', '2004-06-17', 'Flamengo-PI', '4 de Julho') placar 2-2 gols 0->4
+     texto: ''
+     novos: [('Flamengo-PI', 'Neném'), ('Flamengo-PI', 'Niel'), ('4 de Julho', 'Cristóvão'), ('4 de Julho', 'Lira')]
+  ('2004', '2004-06-17', 'Parnaíba', 'River-PI') placar 1-0 gols 0->1
+     texto: ''
+     novos: [('Parnaíba', 'Alcimar')]
+  ('2004', '2004-06-20', '4 de Julho', 'Flamengo-PI') placar 1-3 gols 0->4
+     texto: ''
+     novos: [('4 de Julho', 'Cebolinha'), ('Flamengo-PI', 'Luciano'), ('Flamengo-PI', 'Neném'), ('Flamengo-PI', 'Neném')]
+  ('2004', '2004-06-20', 'River-PI', 'Parnaíba') placar 2-2 gols 0->4
+     texto: ''
+     novos: [('River-PI', 'Sílvio p'), ('River-PI', 'Maradona'), ('Parnaíba', 'Alcimar p'), ('Parnaíba', 'Rocha')]
+  ('2004', '2004-06-24', 'Flamengo-PI', 'Parnaíba') placar 1-1 gols 0->2
+     texto: ''
+     novos: [('Flamengo-PI', 'Max'), ('Parnaíba', 'Alcimar')]
+  ('2004', '2004-06-27', 'Parnaíba', 'Flamengo-PI') placar 2-1 gols 0->3
+     texto: ''
+     novos: [('Parnaíba', 'Jean'), ('Parnaíba', 'Tony'), ('Flamengo-PI', 'Max')]
+  ('2005', '2005-04-30', 'Comercial-PI', 'River-PI') placar 4-0 gols 0->4
+     texto: ''
+     novos: [('Comercial-PI', 'Preto'), ('Comercial-PI', 'Oclésio'), ('Comercial-PI', 'Oclésio'), ('Comercial-PI', 'Maurení')]
+  ('2005', '2005-05-01', 'Caiçara', 'Piauí') placar 1-1 gols 0->2
+     texto: ''
+     novos: [('Caiçara', 'Cleiton'), ('Piauí', 'Neném')]
+  ('2005', '2005-05-04', 'Piauí', 'Caiçara') placar 4-2 gols 0->6
+     texto: ''
+     novos: [('Piauí', 'Marcelo'), ('Piauí', 'Marcelo'), ('Piauí', 'Alisson'), ('Piauí', 'Mazinho'), ('Caiçara', 'Veloso'), ('Caiçara', 'Veloso')]
+  ('2005', '2005-05-04', 'River-PI', 'Comercial-PI') placar 4-2 gols 0->6
+     texto: ''
+     novos: [('River-PI', 'Nogueira'), ('River-PI', 'Nogueira'), ('River-PI', 'Júnior Cearense'), ('River-PI', 'Cosme'), ('Comercial-PI', 'Jóbson'), ('Comercial-PI', 'Oclésio')]
+  ('2005', '2005-05-08', 'River-PI', 'Piauí') placar 0-1 gols 0->1
+     texto: ''
+     novos: [('Piauí', 'Alisson')]
+  ('2005', '2005-05-15', 'Piauí', 'River-PI') placar 3-1 gols 0->4
+     texto: ''
+     novos: [('Piauí', 'Marcelo'), ('Piauí', 'Marcelo'), ('Piauí', 'Mazinho'), ('River-PI', 'Marquinhos')]
+#### bra-es-1
+  ('2005', '2005-04-09', 'CTE Colatina', 'Veneciano') placar 3-0 gols 0->3
+     texto: ''
+     novos: [('CTE Colatina', 'Rogerinho'), ('CTE Colatina', 'Rogerinho'), ('CTE Colatina', 'Oliveira')]
+  ('2005', '2005-04-09', 'São Mateus', 'Vilavelhense') placar 2-0 gols 0->2
+     texto: ''
+     novos: [('São Mateus', 'Niemar'), ('São Mateus', 'Rigoberto')]
+  ('2005', '2005-04-10', 'CTE Colatina', 'Veneciano') placar None-None gols 3->0
+     texto: ''
+     novos: []
+  ('2005', '2005-04-10', 'São Mateus', 'Vilavelhense') placar None-None gols 2->0
+     texto: ''
+     novos: []
+  ('2007', '2007-02-25', 'Vilavelhense', 'Jaguaré') placar 1-3 gols 0->4
+     texto: ''
+     novos: [('Vilavelhense', 'Fernando'), ('Jaguaré', 'Moisés'), ('Jaguaré', 'Marcelo Pelé'), ('Jaguaré', 'Marcelo Pelé')]
+  ('2007', '2007-03-03', 'Jaguaré', 'Vilavelhense') placar 1-1 gols 0->2
+     texto: ''
+     novos: [('Jaguaré', 'Nado'), ('Vilavelhense', 'Mineiro')]
+  ('2007', '2007-04-14', 'Linhares FC', 'Colatinense') placar 1-0 gols 0->1
+     texto: ''
+     novos: [('Linhares FC', 'Jonatan')]
+  ('2007', '2007-04-21', 'Colatinense', 'Linhares FC') placar 0-1 gols 0->1
+     texto: ''
+     novos: [('Linhares FC', 'Rodrigo Calixto')]
+  ('2013', '2013-02-16', 'Linhares FC', 'Real Noroeste') placar None-None gols 4->0
+     texto: ''
+     novos: []
+  ('2013', '2013-02-17', 'Linhares FC', 'Real Noroeste') placar 1-3 gols 0->4
+     texto: ''
+     novos: [('Linhares FC', 'Frank'), ('Real Noroeste', 'Jonathan'), ('Real Noroeste', 'Bruno Alves'), ('Real Noroeste', 'Bruno Alves')]
+  ('2013', '2013-03-30', 'Rio Branco-ES', 'Espírito Santo FC') placar None-None gols 4->0
+     texto: ''
+     novos: []
+  ('2013', '2013-03-31', 'Rio Branco-ES', 'Espírito Santo FC') placar 4-0 gols 0->4
+     texto: ''
+     novos: [('Rio Branco-ES', 'Guga'), ('Rio Branco-ES', 'Faioli'), ('Rio Branco-ES', 'Hítalo'), ('Rio Branco-ES', 'Hítalo')]
+  ('2013', '2013-04-20', 'Espírito Santo FC', 'Conilon') placar 1-3 gols 0->4
+     texto: ''
+     novos: [('Espírito Santo FC', 'Maicon'), ('Conilon', 'Ramires'), ('Conilon', 'Ramires'), ('Conilon', 'Nado')]
+  ('2013', '2013-04-21', 'Espírito Santo FC', 'Conilon') placar None-None gols 4->0
+     texto: ''
+     novos: []
+#### bra-ap-1

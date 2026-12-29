@@ -1,0 +1,3 @@
+casos: 13; na ordem por pontos por jogo: 11; fora: 2
+bra-ro-1 1992 2º Turno: esperado ['União Cacoalense', 'SE Ariquemes', 'Industrial (Ouro Preto)', 'Pinheiros-RO', 'Colorado (Pimenta Bueno)', 'Santos (Jaru)', 'Operário-RO'] | pacote ['União Cacoalense', 'Pinheiros-RO', 'Colorado (Pimenta Bueno)', 'SE Ariquemes', 'Industrial (Ouro Preto)', 'Operário-RO', 'Santos (Jaru)']
+bra-ro-1 1993 2º Turno - Segunda fase: esperado ['Ji-Paraná', 'Pimentense', 'Grêmio (Espigão do Oeste)', 'Vilhena', 'Cacoal EC', 'Ouro Preto', 'Jaru FC'] | pacote ['Ji-Paraná', 'Ouro Preto', 'Pimentense', 'Grêmio (Espigão do Oeste)', 'Cacoal EC', 'Vilhena', 'Jaru FC']

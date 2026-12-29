@@ -1,0 +1,63 @@
+
+##################### bra-ro-1
+edições: 82 -> 82
+  1967 observacao mudou: +'; sem vice: o Futebol Nacional (resumo) e o Bola n@ Área dão o Ypiranga, mas o Futebol Nacional dá o América, de Guajará-Mirim, de campeão, de outra liga: as duas fontes não falam do mesmo campeonato '
+  1975 ano_fim: '1975' -> '1976'
+  1983 ano_fim: '1983' -> '1984'
+  1984 ano_fim: '1984' -> '1985'
+  1986 observacao mudou: +'; sem artilheiro: a lista da RSSSF (rotops.htm) dá Santos (São Domingos), 9 gols; o Futebol Nacional, o Bola n@ Área e o Campeões do Futebol não dão artilheiro (D-75)'
+  1996 observacao mudou: +'vice: Cruzeiro (D-189 A), pela classificação final da página da RSSSF (2º, 11 pontos; o Ji-Paraná venceu os dois turnos e não houve final) e pela Wikipédia; o Futebol Nacional ("Ariquemes AC"), o Bola'
+  2018 observacao mudou: +'Guajará com 6 pontos a menos na 1ª fase pela tabela da página; a página diz "O Guajará perdeu 3 pontos neste partida" no Genus 1-3 Guajará de 12/02 (sem 2ª fonte para os outros 3; RC5-257)'
+classificação:
+  1975 pódio: ['Moto Clube-RO', 'Flamengo-RO', 'Ypiranga-RO'] -> ['Moto Clube-RO', 'Flamengo-RO', 'Ferroviário-RO']
+  1976 ajustes: {'EC Rondônia': '-1'} -> {}
+  1976 ordem: [(5, 'São Domingos-RO', 'Cruzeiro-RO'), (6, 'Flamengo-RO', 'São Domingos-RO'), (7, 'Cruzeiro-RO', 'Flamengo-RO')]
+  1983 ordem: [(5, 'Ypiranga-RO', 'Comercial (V)'), (6, 'Vera Cruz (Ji-Paraná)', 'Ypiranga-RO'), (7, 'Comercial (V)', 'Vera Cruz (Ji-Paraná)')]
+  1984 ordem: [(9, 'Ypiranga (JP)', 'Corinthians (Cacoal)'), (10, 'Corinthians (Cacoal)', 'Ypiranga (JP)')]
+  1991 ordem: [(4, 'Operário-RO', 'Flamengo-RO'), (5, 'Flamengo-RO', 'Operário-RO'), (6, 'Pinheiros-RO', 'CA Vilhenense'), (7, 'CA Vilhenense', 'Pinheiros-RO'), (8, 'União Cacoalense', 'Colorado (Pimenta Bueno)'), (9, 'Colorado (Pimenta Bueno)', 'União Cacoalense')]
+  1999 ordem: [(6, 'União Cacoalense', 'Guajará'), (7, 'Guajará', 'União Cacoalense')]
+  2000 ordem: [(6, 'Cruzeiro-RO', 'Vilhena'), (7, 'Vilhena', 'Cruzeiro-RO')]
+  2003 ordem: [(6, 'Genus', 'Vilhena'), (7, 'Vilhena', 'Genus')]
+  2004 ordem: [(7, 'Shallon', 'Pimentense'), (8, 'Pimentense', 'Shallon')]
+  2008 ajustes: {'União Cacoalense': '2'} -> {}
+  2017 ordem: [(6, 'Ji-Paraná', 'Rondoniense'), (7, 'Rondoniense', 'Ji-Paraná')]
+  2018 ordem: [(6, 'Ji-Paraná', 'Genus'), (7, 'Genus', 'Ji-Paraná')]
+  2020 ordem: [(8, 'Guaporé', 'Barcelona-RO'), (9, 'Barcelona-RO', 'Rondoniense'), (10, 'Rondoniense', 'Guajará'), (11, 'Guajará', 'Guaporé')]
+  2023 pódio: ['Gazin Porto Velho EC', 'Ji-Paraná', 'Real Ariquemes'] -> ['Gazin Porto Velho EC', 'Ji-Paraná', 'União Cacoalense']
+partidas: 2106 -> 2106
+  1997 jogos/gols/sem-data: [18, 51, 0] -> [18, 49, 0]
+  MUDOU 1997 Ji-Paraná x Vilhena [1997-12-03]: gols_mandante:'0'->''; gols_visitante:'2'->''
+  ENTROU 2003 Genus x CFA ('2003-04-20', 'Primeira fase', '0', '3', '', '', '')
+  SAIU 2003 Genus x Ji-Paraná ('2003-05-17', 'Primeira fase', '0', '3', '', '', '')
+  partida_id com outro jogo: 10 ['2003-0001', '2003-0002', '2003-0003', '2003-0004', '2003-0005', '2003-0006', '2003-0007', '2003-0008', '2003-0009', '2003-0010']
+  ids sumidos: [] novos: []
+  observação de partida mudou: 16
+    1951-0007 Independência-RO x Nacional-RO: 'placar desconhecido: vitória do Independência-RO (a página diz só quem venceu; conta como ' -> 'placar desconhecido: vitória do Independência-RO (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1954-0001 Vasco da Gama-RO x Ferroviário-RO: 'placar desconhecido: vitória do Ferroviário-RO (a página diz só quem venceu; conta como vi' -> 'placar desconhecido: vitória do Ferroviário-RO (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1954-0002 Moto Clube-RO x Vasco da Gama-RO: 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vit' -> 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1954-0005 Agronômico x Moto Clube-RO: 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vit' -> 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1976-0014 Moto Clube-RO x São Domingos-RO: 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vit' -> 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1976-0037 Moto Clube-RO x Ypiranga-RO: 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vit' -> 'placar desconhecido: vitória do Moto Clube-RO (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1985-0035 CAV x Vera Cruz (Ji-Paraná): 'placar desconhecido: vitória do CAV (a página diz só quem venceu; conta como vitória sem g' -> 'placar desconhecido: vitória do CAV (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1985-0039 Ypiranga-RO x Corinthians (Cacoal): 'placar desconhecido: vitória do Ypiranga-RO (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Ypiranga-RO (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1985-0042 Vera Cruz (Ji-Paraná) x Grêmio (Pimenta Bueno): 'placar desconhecido: vitória do Vera Cruz (Ji-Paraná) (a página diz só quem venceu; conta ' -> 'placar desconhecido: vitória do Vera Cruz (Ji-Paraná) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1985-0045 Corinthians (Cacoal) x Grêmio (Pimenta Bueno): 'placar desconhecido: vitória do Corinthians (Cacoal) (a página diz só quem venceu; conta c' -> 'placar desconhecido: vitória do Corinthians (Cacoal) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1997-0016 Ji-Paraná x Vilhena: 'awarded 2-0 to VEC' -> 'W.O.: vitória do Vilhena; awarded 2-0 to VEC'
+    2010-0013 Genus x Moto Clube-RO: '' -> 'O jogo foi suspenso ao 19 minutos do segundo tempo mas o resultado foi homologado posteriormente'
+    2016-0048 Ji-Paraná x Genus: '' -> 'O Ji-Paraná perdeu os pontos deste jogo por escalação de um jogador irregularmente'
+    2018-0003 Genus x Guajará: '' -> 'O Guajará perdeu 3 pontos neste partida'
+    2018-0041 Vilhena x Genus: '' -> 'O time do Vilhena abandonou o campo após o segundo gol do Genus'
+    2023-0032 União Cacoalense x Real Ariquemes: 'Adiado do dia 22/04/2023 devido Ã s chuvas' -> 'Adiado do dia 22/04/2023 devido às chuvas'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (2004, {'normal': 1875, 'contra': 29, 'penalti': 78, 'falta': 22}, 6, 1) -> (2004, {'normal': 1875, 'contra': 29, 'penalti': 78, 'falta': 22}, 6, 0)
+  artilheiro SAIU ('1986', 'Santos', '9')
+  artilheiro SAIU ('1992', 'Ademir[zinho?]', '16')
+  artilheiro SAIU ('1994', 'Fábio [Fabinho?]', '12')
+  artilheiro SAIU ('2023', 'Luan Viana', '3')
+  artilheiro SAIU ('2023', 'Léo Mineiro', '3')
+  artilheiro SAIU ('2023', 'Rennã', '3')
+  artilheiro SAIU ('2023', 'William Amendoim', '3')
+  artilheiro ENTROU ('1992', 'Ademir', '16')
+  artilheiro ENTROU ('1994', 'Fabinho', '12')
+  artilheiro ENTROU ('2023', 'Léo Mineiro', '4')
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 0 (novos desde dfd9b513: [])

@@ -425,3 +425,27 @@ RC5-423,OC12-N01,nzl-2,baixa,coleta-oceania
 RC5-424,OC12-N02,nzl-1,baixa,coleta-oceania
 RC5-425,OC12-N03,van-2,baixa,coleta-oceania
 RC5-426,T13-N01,nzl-copa; ncl-copa; tah-copa; cok-copa; tuv-copa; ksa-1; tga-1; fij-copa; ncl-1 e mais 13 (22 competições),media,banco-painel
+RC5-427,BR16-N01,bra-rs-1,media,coleta-brasil
+RC5-428,BR16-N02,bra-sp-1; bra-rj-1; bra-pr-1; bra-ba-1; bra-rs-1; bra-al-1,baixa,coleta-brasil
+RC5-429,BR16-N03,bra-rj-1; bra-go-1; bra-ba-1,baixa,coleta-brasil
+RC5-430,BR16-N04,bra-pe-1; bra-sc-1,baixa,coleta-brasil
+RC5-431,BR17-N01,bra-rn-1,baixa,coleta-brasil
+RC5-432,BR17-N02,bra-pb-1; bra-rn-1,media,coleta-brasil
+RC5-433,BR17-N03,bra-pb-1; bra-rn-1,media,coleta-brasil
+RC5-434,BR17-N04,bra-rn-1; bra-pb-1; bra-ma-1,baixa,coleta-brasil
+RC5-435,BR17-N05,bra-rn-1; bra-pb-1; bra-ma-1,media,coleta-brasil
+RC5-436,BR17-N06,bra-rn-1,baixa,coleta-brasil
+RC5-437,BR18-N01,bra-se-1,media,coleta-brasil
+RC5-438,BR18-N02,bra-df-1,media,coleta-brasil
+RC5-439,BR19-N01,bra-ro-1,media,coleta-brasil
+RC5-440,BR19-N02,bra-pi-1,media,coleta-brasil
+RC5-441,BR19-N03,bra-ap-1,media,coleta-brasil
+RC5-442,BR19-N04,bra-rr-1,baixa,coleta-brasil
+RC5-443,BR19-N05,bra-pi-1,baixa,coleta-brasil
+RC5-444,BR19-N06,bra-ap-1,baixa,coleta-brasil
+RC5-445,BR20-N01,bra-ba-1,alta,coleta-brasil
+RC5-446,BR20-N02,bra-ba-1; bra-mg-1; bra-rj-1; bra-rs-1; bra-sc-1 e mais 19 estaduais,media,coleta-brasil
+RC5-447,BR20-N03,bra-am-1,alta,coleta-brasil
+RC5-448,BR20-N04,bra-se-1; bra-sc-1; bra-ba-1; bra-ce-1; bra-rr-1 e outros estaduais,alta,coleta-brasil
+RC5-449,BR20-N05,bra-pr-1,alta,coleta-brasil
+RC5-450,BR20-N06,bra-se-1,alta,coleta-brasil

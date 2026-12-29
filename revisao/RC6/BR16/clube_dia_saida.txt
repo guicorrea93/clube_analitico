@@ -1,0 +1,18 @@
+bra-sc-1 9 -> 9 | novos: [] | saíram: 0
+bra-sp-1 36 -> 36 | novos: [] | saíram: 0
+bra-pa-1 3 -> 3 | novos: [] | saíram: 0
+bra-al-1 27 -> 27 | novos: [('2008-04-13', 'ASA'), ('2008-04-13', 'CRB'), ('2008-04-13', 'CSA'), ('2008-04-13', 'Coruripe')] | saíram: 4
+bra-am-1 8 -> 5 | novos: [] | saíram: 3
+bra-ba-1 21 -> 21 | novos: [] | saíram: 0
+bra-go-1 8 -> 8 | novos: [] | saíram: 0
+bra-mg-1 6 -> 6 | novos: [] | saíram: 0
+bra-pe-1 18 -> 17 | novos: [] | saíram: 1
+bra-pr-1 33 -> 31 | novos: [] | saíram: 2
+bra-rs-1 37 -> 21 | novos: [] | saíram: 16
+bra-rj-1 7 -> 7 | novos: [] | saíram: 0
+bra-ce-1 2 -> 2 | novos: [] | saíram: 0
+bra-mt-1 16 -> 16 | novos: [] | saíram: 0
+bra-sp-2 16 -> 16 | novos: [] | saíram: 0
+bra-serie-c 3 -> 3 | novos: [] | saíram: 0
+bra-serie-d 0 -> 0 | novos: [] | saíram: 0
+bra-copa-do-brasil 0 -> 0 | novos: [] | saíram: 0

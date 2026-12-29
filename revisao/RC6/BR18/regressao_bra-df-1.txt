@@ -1,0 +1,38 @@
+### bra-df-1: edições base 71, novo 71
+1959
+  ordem mudou em 5 posições: 5:IPASE 6:EBE 8:Expansão 9:AE Taguatinga 10:Brasília Palace
+1970
+  ordem mudou em 5 posições: 4:Coenge 5:Piloto 6:Planalto 7:Jaguar-DF 8:Colombo
+1973
+  p3: Atlético (Brazlândia) -> Serviço Gráfico
+  ordem mudou em 5 posições: 3:Serviço Gráfico 4:Atlético (Brazlândia) 5:Jaguar-DF 6:Unidos de Sobradinho 7:Humaitá (Guará)
+1975
+  ordem mudou em 2 posições: 5:CEUB 6:Canarinho
+1984
+  ordem mudou em 2 posições: 4:Guará 5:Tiradentes-DF
+1986
+  ordem mudou em 2 posições: 5:Planaltina 6:Ceilândia
+1996
+  ordem mudou em 2 posições: 5:Braz FC 6:Ceilandense
+2002
+  ajustes: (('Candango EC', '-2'),) -> ()
+  pontos: Candango EC 62->64
+2003
+  ordem mudou em 3 posições: 5:Ceilândia 6:Guará 7:Braz FC
+2004
+  ajustes: (('Sobradinho', '3'),) -> ()
+  ordem mudou em 2 posições: 6:Luziânia 8:Sobradinho
+  pontos: Sobradinho 16->13
+2007
+  ajustes: (('Luziânia', '-3'),) -> ()
+  pontos: Luziânia 7->10
+2012
+  ordem mudou em 4 posições: 8:Ceilandense 9:Legião 10:Botafogo-DF 11:Formosa
+2013
+  p3: Ceilândia -> Gama
+  ordem mudou em 3 posições: 3:Gama 4:Ceilândia 5:Sobradinho
+2017
+  ordem mudou em 2 posições: 11:CA Taguatinga 12:Brasília
+2019
+  p3: Unaí EC -> Real Brasília
+  ordem mudou em 2 posições: 3:Real Brasília 4:Unaí EC
