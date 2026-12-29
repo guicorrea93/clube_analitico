@@ -541,3 +541,14 @@ CONCACAF 6.
 `achados.csv` em 29/12 (2): 3313 achados, 663 abertos (63 altos, 251 médios, 349 baixos), 2170 corrigidos, 480
 `nao-e-erro`. Abertos por dono: América do Sul 270, Europa 141, Brasil 103, banco e painel 83, Ásia 22, África 20,
 Oceania 18, CONCACAF 6.
+
+## 27. Oceania: parecer de 26/12 (22231585, 16520fc9), reconferência de 29/12/2026
+
+- **OC10 (parte 1, tah-1, tah-2, tah-copa, nzl-1) e OC11 (parte 2, datas nas 15 ligas):** 18 ids: 13 corrigidos, 5 abertos
+  (RC5-252: a Wikipédia de 1996/97 existe e dá Tim Stevens 14; e 4 sem fonte). Nenhuma regressão; 75 partida_id renumerados
+  na nzl-copa. Novos RC5-383 a 387 (todos baixos). As 15 que mudaram recarregam pelo 16520fc98.
+- Recados: 29/12 à Oceania e 29/12 (3) ao agente 1. Roteiro: `revisao/RC6/brutos/brief-oc-29-12.md`.
+
+`achados.csv` em 29/12 (3): 3318 achados, 655 abertos (63 altos, 247 médios, 345 baixos), 2183 corrigidos, 480
+`nao-e-erro`. Abertos por dono: América do Sul 270, Europa 141, Brasil 103, banco e painel 83, Ásia 22, África 20,
+Oceania 10, CONCACAF 6.

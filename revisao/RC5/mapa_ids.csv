@@ -381,3 +381,8 @@ RC5-379,T11-N08,bra-ac-1; ven-1; qat-1; tch-1; cok-1,baixa,banco-painel
 RC5-380,T11-N09,bra-al-1; bra-pb-1; bra-se-1; bra-mg-1; bra-rr-1 e mais 14 estaduais,baixa,coleta-brasil
 RC5-381,T11-N10,bra-sp-1,baixa,banco-painel
 RC5-382,T11-N11,brb-1,baixa,banco-painel
+RC5-383,OC10-N01,tah-2,baixa,coleta-oceania
+RC5-384,OC10-N02,"varias (tah-1, tah-2, tah-copa)",baixa,coleta-oceania
+RC5-385,OC11-N01,tah-1,baixa,coleta-oceania
+RC5-386,OC11-N02,nzl-copa,baixa,coleta-oceania
+RC5-387,OC11-N03,ncl-copa,baixa,coleta-oceania

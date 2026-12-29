@@ -1,0 +1,603 @@
+===== tah-1 (6f89ec133 -> 16520fc98) =====
+total: edições 79 -> 79; jogos 2647 -> 2647; gols 11748 -> 11748; datas vazias 214 -> 218; fora da janela 0 -> 0
+  2002/03: vazias 63->67
+  [partidas] linhas 2647 -> 2647; saíram 96; entraram 96; mudaram: data 27, gols_mandante 5, gols_visitante 5, mandante 7, observacao 21, visitante 7
+     saíram (amostra): [('2016/17', 'rsssf:tahiti2017:55'), ('2016/17', 'rsssf:tahiti2017:67'), ('2016/17', 'rsssf:tahiti2017:75'), ('2016/17', 'rsssf:tahiti2017:82'), ('2016/17', 'rsssf:tahiti2017:87'), ('2016/17', 'rsssf:tahiti2017:96')]
+     entraram: temporadas Counter({'2016/17': 26, '2017/18': 26, '2021/22': 21, '2022/23': 10, '2023/24': 10, '2024/25': 2, '2018/19': 1})
+     data ('2017/18', 'rsssf:tahiti2018:196|ftf:6133'): '2018-02-03' -> '2018-02-02'
+     data ('2020/21', 'rsssf:tahiti2021:81|ftf:11250'): '2020-10-16' -> '2020-10-17'
+     data ('2021/22', 'rsssf:tahiti2022:287|ftf:13363'): '2021-07-16' -> '2022-07-16'
+     data ('2017/18', 'rsssf:tahiti2018:89|ftf:5654'): '2017-10-15' -> '2017-10-14'
+     data ('2020/21', 'rsssf:tahiti2021:83|ftf:11249'): '2020-10-17' -> '2020-10-18'
+     data ('2021/22', 'rsssf:tahiti2022:284|ogol:9396176|ftf:13361'): '2021-07-15' -> '2022-07-15'
+     data ('2016/17', 'rsssf:tahiti2017:255|ftf:4152'): '2017-02-16' -> '2017-02-15'
+     data ('2021/22', 'rsssf:tahiti2022:279|ogol:9396174|ftf:13359'): '2021-07-09' -> '2022-07-09'
+     data ('2021/22', 'rsssf:tahiti2022:274|ogol:9396170|ftf:13355'): '2021-07-08' -> '2022-07-08'
+     data ('2020/21', 'rsssf:tahiti2021:394'): '2020-07-02' -> '2021-07-02'
+     data ('2021/22', 'rsssf:tahiti2022:278|ogol:9396173|ftf:13358'): '2021-07-09' -> '2022-07-09'
+     data ('2021/22', 'rsssf:tahiti2022:280|ftf:13360'): '2021-07-09' -> '2022-07-09'
+     data ('2021/22', 'rsssf:tahiti2022:289|ogol:9396180|ftf:13366'): '2021-07-16' -> '2022-07-16'
+     data ('2020/21', 'rsssf:tahiti2021:85|ftf:11253'): '2020-10-17' -> '2020-10-18'
+     data ('2021/22', 'rsssf:tahiti2022:276|ogol:9396172|ftf:13357'): '2021-07-08' -> '2022-07-08'
+     data ('2020/21', 'rsssf:tahiti2021:395'): '2020-07-02' -> '2021-07-02'
+     data ('2019/20', 'rsssf:tahiti2020:54|ftf:9558'): '2019-09-27' -> '2019-09-28'
+     data ('2022/23', 'rsssf:tahiti2023:90|ftf:13861'): '2022-11-20' -> '2022-11-19'
+     data ('2020/21', 'rsssf:tahiti2021:397'): '2020-07-03' -> '2021-07-03'
+     data ('2020/21', 'rsssf:tahiti2021:84|ftf:11251'): '2020-10-17' -> '2020-10-20'
+     data ('2002/03', 'rsssf:tahiti03:213'): '2003-02-27' -> ''
+     data ('2002/03', 'rsssf:tahiti03:215'): '2003-02-27' -> ''
+     data ('2021/22', 'rsssf:tahiti2022:288'): '2021-07-16' -> '2022-07-16'
+     data ('2002/03', 'rsssf:tahiti03:310'): '2003-02-27' -> ''
+     data ('2020/21', 'rsssf:tahiti2021:86|ftf:11252'): '2020-10-17' -> '2020-10-18'
+     data ('2002/03', 'rsssf:tahiti03:308'): '2003-02-27' -> ''
+     data ('2021/22', 'rsssf:tahiti2022:285|ogol:9396177|ftf:13362'): '2021-07-15' -> '2022-07-15'
+     gols_mandante ('2017/18', 'rsssf:tahiti2018:176|ftf:6125'): '2' -> '5'
+     gols_mandante ('2020/21', 'rsssf:tahiti2021:140|ftf:11302'): '0' -> '2'
+     gols_mandante ('2017/18', 'rsssf:tahiti2018:175|ftf:6124'): '5' -> '2'
+     gols_mandante ('2015/16', 'rsssf:tahiti2016:113|ftf:2532'): '0' -> '7'
+     gols_mandante ('2016/17', 'rsssf:tahiti2017:164|ftf:4032'): '0' -> '1'
+     gols_visitante ('2017/18', 'rsssf:tahiti2018:176|ftf:6125'): '5' -> '2'
+     gols_visitante ('2020/21', 'rsssf:tahiti2021:140|ftf:11302'): '2' -> '0'
+     gols_visitante ('2017/18', 'rsssf:tahiti2018:175|ftf:6124'): '2' -> '5'
+     gols_visitante ('2015/16', 'rsssf:tahiti2016:113|ftf:2532'): '7' -> '0'
+     gols_visitante ('2016/17', 'rsssf:tahiti2017:164|ftf:4032'): '1' -> '0'
+     mandante ('2017/18', 'rsssf:tahiti2018:94|ftf:5661'): 'AS Taiarapu' -> 'Central Sport'
+     mandante ('2017/18', 'rsssf:tahiti2018:176|ftf:6125'): 'AS Aorai' -> 'AS Manu-Ura'
+     mandante ('2020/21', 'rsssf:tahiti2021:97|ftf:11287'): 'AS Tefana' -> 'AS Taravao AC'
+     mandante ('2020/21', 'rsssf:tahiti2021:140|ftf:11302'): 'AS Manu-Ura' -> 'AS Tefana'
+     mandante ('2017/18', 'rsssf:tahiti2018:175|ftf:6124'): 'Central Sport' -> 'AS Taiarapu'
+     mandante ('2015/16', 'rsssf:tahiti2016:113|ftf:2532'): 'AS Aorai' -> 'AS Tefana'
+     mandante ('2016/17', 'rsssf:tahiti2017:164|ftf:4032'): 'AS Arue' -> 'AS Manu-Ura'
+     observacao ('2017/18', 'rsssf:tahiti2018:196|ftf:6133'): '' -> 'data da FTF (a RSSSF dá 03/02/2018)'
+     observacao ('2020/21', 'rsssf:tahiti2021:81|ftf:11250'): '' -> 'data da FTF (a RSSSF dá 16/10/2020)'
+     observacao ('2017/18', 'rsssf:tahiti2018:89|ftf:5654'): '' -> 'data da FTF (a RSSSF dá 15/10/2017)'
+     observacao ('2020/21', 'rsssf:tahiti2021:83|ftf:11249'): '' -> 'data da FTF (a RSSSF dá 17/10/2020)'
+     observacao ('2017/18', 'rsssf:tahiti2018:94|ftf:5661'): '' -> 'mando da FTF (página do jogo); a RSSSF dá AS Taiarapu x Central Sport'
+     observacao ('2016/17', 'rsssf:tahiti2017:255|ftf:4152'): '' -> 'data da FTF (a RSSSF dá 16/02/2017)'
+     visitante ('2017/18', 'rsssf:tahiti2018:94|ftf:5661'): 'Central Sport' -> 'AS Taiarapu'
+     visitante ('2017/18', 'rsssf:tahiti2018:176|ftf:6125'): 'AS Manu-Ura' -> 'AS Aorai'
+     visitante ('2020/21', 'rsssf:tahiti2021:97|ftf:11287'): 'AS Taravao AC' -> 'AS Tefana'
+     visitante ('2020/21', 'rsssf:tahiti2021:140|ftf:11302'): 'AS Tefana' -> 'AS Manu-Ura'
+     visitante ('2017/18', 'rsssf:tahiti2018:175|ftf:6124'): 'AS Taiarapu' -> 'Central Sport'
+     visitante ('2015/16', 'rsssf:tahiti2016:113|ftf:2532'): 'AS Tefana' -> 'AS Aorai'
+     visitante ('2016/17', 'rsssf:tahiti2017:164|ftf:4032'): 'AS Manu-Ura' -> 'AS Arue'
+  [conferencia] linhas 79 -> 79; saíram 0; entraram 0; mudaram: gols_com_autor 6
+     gols_com_autor 2017/18: '607' -> '775'
+     gols_com_autor 2023/24: '298' -> '366'
+     gols_com_autor 2021/22: '523' -> '637'
+     gols_com_autor 2018/19: '605' -> '601'
+     gols_com_autor 2016/17: '431' -> '583'
+     gols_com_autor 2022/23: '316' -> '386'
+  [gols] 4428 -> 4996; partidas com nº de gols mudado 96: [('2016-17-0002', (0, 4)), ('2016-17-0009', (0, 2)), ('2016-17-0014', (0, 4)), ('2016-17-0019', (0, 10)), ('2016-17-0021', (0, 5)), ('2016-17-0026', (0, 5)), ('2016-17-0031', (0, 2)), ('2016-17-0036', (0, 3)), ('2016-17-0041', (0, 6)), ('2016-17-0046', (0, 6)), ('2016-17-0051', (0, 3)), ('2016-17-0056', (0, 8))]
+  varreduras: 3 na base -> 3 no commit; novos 0:
+===== tah-2 (6f89ec133 -> 16520fc98) =====
+total: edições 31 -> 31; jogos 1995 -> 1995; gols 8715 -> 8715; datas vazias 91 -> 91; fora da janela 0 -> 0
+  [conferencia] linhas 31 -> 31; saíram 0; entraram 0; mudaram: gols_com_autor 4
+     gols_com_autor 2019/20: '264' -> '248'
+     gols_com_autor 2022/23: '481' -> '473'
+     gols_com_autor 2025/26: '170' -> '167'
+     gols_com_autor 2016/17: '336' -> '332'
+  [gols] 4611 -> 4580; partidas com nº de gols mudado 5: [('2016-17-0008', (4, 0)), ('2019-20-0041', (4, 0)), ('2019-20-0054', (12, 0)), ('2022-23-0095', (8, 0)), ('2025-26-0010', (3, 0))]
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== tah-copa (6f89ec133 -> 16520fc98) =====
+total: edições 82 -> 82; jogos 612 -> 612; gols 2522 -> 2522; datas vazias 110 -> 110; fora da janela 0 -> 0
+  [partidas] linhas 612 -> 612; saíram 0; entraram 0; mudaram: gols_mandante 2, gols_visitante 2, mandante 2, observacao 15, visitante 2
+     gols_mandante ('2019/20', 'rsssf:tahiti2020:326|ftf:10664'): '3' -> '1'
+     gols_mandante ('2019/20', 'rsssf:tahiti2020:321|ftf:10159'): '11' -> '1'
+     gols_visitante ('2019/20', 'rsssf:tahiti2020:326|ftf:10664'): '1' -> '3'
+     gols_visitante ('2019/20', 'rsssf:tahiti2020:321|ftf:10159'): '1' -> '11'
+     mandante ('2019/20', 'rsssf:tahiti2020:326|ftf:10664'): 'AS Tiare Tahiti' -> 'AS Pirae'
+     mandante ('2019/20', 'rsssf:tahiti2020:321|ftf:10159'): 'Central Sport' -> 'AS Mahitoa'
+     observacao ('2003', 'rsssf:tahiti03:398'): '' -> 'data entre 15 e 16/02 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:tahiti03:393'): '' -> 'data entre 15 e 16/02 (a página dá só o intervalo)'
+     observacao ('2004', 'rsssf:tahiti04:293'): '' -> 'data entre 20 e 21/03 (a página dá só o intervalo)'
+     observacao ('2019/20', 'rsssf:tahiti2020:326|ftf:10664'): 'data da FTF; a RSSSF dá 20/02' -> 'data da FTF; a RSSSF dá 20/02; mando da FTF (página do jogo); a RSSSF dá AS Tiare Tahiti x AS Pirae'
+     observacao ('2004', 'rsssf:tahiti04:295'): '' -> 'data entre 20 e 21/03 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:tahiti03:400'): '' -> 'data entre 15 e 16/02 (a página dá só o intervalo)'
+     visitante ('2019/20', 'rsssf:tahiti2020:326|ftf:10664'): 'AS Pirae' -> 'AS Tiare Tahiti'
+     visitante ('2019/20', 'rsssf:tahiti2020:321|ftf:10159'): 'AS Mahitoa' -> 'Central Sport'
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== nzl-1 (6f89ec133 -> 16520fc98) =====
+total: edições 56 -> 56; jogos 7849 -> 7849; gols 27683 -> 27683; datas vazias 4047 -> 4057; fora da janela 0 -> 0
+  1997/98: vazias 91->101
+  [partidas] linhas 7849 -> 7849; saíram 0; entraram 0; mudaram: data 10, observacao 10
+     data ('1997/98', 'rsssf:nz98:126'): '1998-01-31' -> ''
+     data ('1997/98', 'rsssf:nz98:123'): '1998-01-31' -> ''
+     data ('1997/98', 'rsssf:nz98:163'): '1998-02-28' -> ''
+     data ('1997/98', 'rsssf:nz98:167'): '1998-02-28' -> ''
+     data ('1997/98', 'rsssf:nz98:166'): '1998-02-28' -> ''
+     data ('1997/98', 'rsssf:nz98:165'): '1998-02-28' -> ''
+     data ('1997/98', 'rsssf:nz98:164'): '1998-02-28' -> ''
+     data ('1997/98', 'rsssf:nz98:127'): '1998-01-31' -> ''
+     data ('1997/98', 'rsssf:nz98:125'): '1998-01-31' -> ''
+     data ('1997/98', 'rsssf:nz98:124'): '1998-01-31' -> ''
+     observacao ('1997/98', 'rsssf:nz98:126'): '' -> 'data entre 31/01 e 01/02 (a página dá só o intervalo)'
+     observacao ('1997/98', 'rsssf:nz98:123'): '' -> 'data entre 31/01 e 01/02 (a página dá só o intervalo)'
+     observacao ('1997/98', 'rsssf:nz98:163'): '' -> 'data entre 28/02 e 01/03 (a página dá só o intervalo)'
+     observacao ('1997/98', 'rsssf:nz98:167'): '' -> 'data entre 28/02 e 01/03 (a página dá só o intervalo)'
+     observacao ('1997/98', 'rsssf:nz98:166'): '' -> 'data entre 28/02 e 01/03 (a página dá só o intervalo)'
+     observacao ('1997/98', 'rsssf:nz98:165'): '' -> 'data entre 28/02 e 01/03 (a página dá só o intervalo)'
+  varreduras: 1 na base -> 1 no commit; novos 0:
+===== nzl-2 (fcad2ea49 -> 16520fc98) =====
+total: edições 57 -> 57; jogos 20670 -> 20670; gols 74060 -> 74060; datas vazias 19063 -> 19063; fora da janela 0 -> 0
+  [partidas] linhas 20670 -> 20670; saíram 0; entraram 1; mudaram: 
+     entraram: temporadas Counter({'2001': 1})
+  varreduras: 3 na base -> 3 no commit; novos 0:
+===== nzl-copa (fcad2ea49 -> 16520fc98) =====
+total: edições 98 -> 98; jogos 8360 -> 8360; gols 36706 -> 36706; datas vazias 5205 -> 5370; fora da janela 0 -> 0
+  2007: vazias 68->76
+  2012: vazias 60->76
+  2013: vazias 2->79
+  2014: vazias 1->65
+  [partidas] linhas 8360 -> 8360; saíram 0; entraram 0; mudaram: data 167, id 75, observacao 210
+     data ('2012', 'unzs:2012:62:5|rsssf:nz2012:193|wikipedia:2012:702'): '2012-06-24' -> ''
+     data ('2014', 'unzs:2014:11:1|rsssf:nz2014:205|wikipedia:2014:411'): '2014-05-11' -> ''
+     data ('2012', 'unzs:2012:63:1|rsssf:nz2012:194|wikipedia:2012:573'): '2012-06-24' -> ''
+     data ('2013', 'unzs:2013:16:1|rsssf:nz2013:201|wikipedia:2013:517'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:17:1|rsssf:nz2013:202|wikipedia:2013:306'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:69:5|rsssf:nz2013:319|wikipedia:2013:1474'): '2013-06-30' -> ''
+     data ('2007', 'unzs:2007:68:5|rsssf:nz07:518|wikipedia:2007:693'): '2007-06-30' -> ''
+     data ('2007', 'unzs:2007:68:1|rsssf:nz07:523|wikipedia:2007:681'): '2007-06-30' -> ''
+     data ('2013', 'unzs:2013:31:5|rsssf:nz2013:226|wikipedia:2013:594'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:26:1|rsssf:nz2013:216|wikipedia:2013:761'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:70:5|rsssf:nz2013:322|wikipedia:2013:1442'): '2013-06-30' -> ''
+     data ('2013', 'unzs:2013:62:1|rsssf:nz2013:303|wikipedia:2013:1252'): '2013-06-16' -> ''
+     data ('2013', 'unzs:2013:63:1|rsssf:nz2013:305|wikipedia:2013:1197'): '2013-06-16' -> ''
+     data ('2013', 'unzs:2013:13:5|rsssf:nz2013:198|wikipedia:2013:706'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:24:1|rsssf:nz2013:212|wikipedia:2013:361'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:29:1|rsssf:nz2013:221|wikipedia:2013:572'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:67:5|rsssf:nz2013:314|wikipedia:2013:1312'): '2013-06-16' -> ''
+     data ('2013', 'unzs:2013:30:1|rsssf:nz2013:223|wikipedia:2013:783'): '2013-05-12' -> ''
+     data ('2014', 'unzs:2014:16:1|rsssf:nz2014:214|wikipedia:2014:333'): '2014-05-11' -> ''
+     data ('2013', 'unzs:2013:66:1|rsssf:nz2013:311|wikipedia:2013:1358'): '2013-06-16' -> ''
+     data ('2014', 'unzs:2014:61:4|wikipedia:2014:1447'): '2014-06-14' -> ''
+     data ('2014', 'unzs:2014:38:4|rsssf:nz2014:249|wikipedia:2014:530'): '2014-05-11' -> ''
+     data ('2014', 'unzs:2014:36:4|rsssf:nz2014:245|wikipedia:2014:582'): '2014-05-11' -> ''
+     data ('2014', 'unzs:2014:11:4|rsssf:nz2014:206|wikipedia:2014:769'): '2014-05-11' -> ''
+     data ('2013', 'unzs:2013:36:5|rsssf:nz2013:235|wikipedia:2013:638'): '2013-05-12' -> ''
+     data ('2012', 'unzs:2012:60:1|rsssf:nz2012:188|wikipedia:2012:741'): '2012-06-24' -> ''
+     data ('2013', 'unzs:2013:64:1|rsssf:nz2013:307|wikipedia:2013:1323'): '2013-06-16' -> ''
+     data ('2014', 'unzs:2014:24:1|rsssf:nz2014:224|wikipedia:2014:424'): '2014-05-11' -> ''
+     data ('2012', 'unzs:2012:65:5|rsssf:nz2012:199|wikipedia:2012:728'): '2012-06-24' -> ''
+     data ('2014', 'unzs:2014:61:1|rsssf:nz2014:296|wikipedia:2014:1302'): '2014-06-14' -> ''
+     data ('2013', 'unzs:2013:75:5|rsssf:nz2013:332|wikipedia:2013:1525'): '2013-07-28' -> ''
+     data ('2013', 'unzs:2013:72:1|rsssf:nz2013:324|wikipedia:2013:1426'): '2013-06-30' -> ''
+     data ('2014', 'unzs:2014:28:4|rsssf:nz2014:233|wikipedia:2014:242'): '2014-05-11' -> ''
+     data ('2014', 'unzs:2014:25:1|rsssf:nz2014:226|wikipedia:2014:398'): '2014-05-11' -> ''
+     data ('2014', 'unzs:2014:35:1|rsssf:nz2014:243|wikipedia:2014:504'): '2014-05-11' -> ''
+     data ('2013', 'unzs:2013:27:1|rsssf:nz2013:218|wikipedia:2013:383'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:40:1|rsssf:nz2013:241|wikipedia:2013:671'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:28:5|rsssf:nz2013:220|wikipedia:2013:394'): '2013-05-12' -> ''
+     data ('2007', 'unzs:2007:66:1|rsssf:nz07:517|wikipedia:2007:633'): '2007-06-30' -> ''
+     data ('2012', 'unzs:2012:65:1|rsssf:nz2012:198|wikipedia:2012:689'): '2012-06-24' -> ''
+     id ('2014', 'unzs:2014:11:1|rsssf:nz2014:205|wikipedia:2014:411'): '2014-0013' -> '2014-0014'
+     id ('2014', 'unzs:2014:16:1|rsssf:nz2014:214|wikipedia:2014:333'): '2014-0022' -> '2014-0023'
+     id ('2014', 'unzs:2014:61:4|wikipedia:2014:1447'): '2014-0104' -> '2014-0105'
+     id ('2014', 'unzs:2014:38:4|rsssf:nz2014:249|wikipedia:2014:530'): '2014-0057' -> '2014-0058'
+     id ('2014', 'unzs:2014:36:4|rsssf:nz2014:245|wikipedia:2014:582'): '2014-0053' -> '2014-0054'
+     id ('2014', 'unzs:2014:11:4|rsssf:nz2014:206|wikipedia:2014:769'): '2014-0014' -> '2014-0015'
+     observacao ('2012', 'unzs:2012:62:5|rsssf:nz2012:193|wikipedia:2012:702'): '' -> 'data entre 23 e 24/06 (a página dá só o intervalo)'
+     observacao ('2014', 'unzs:2014:11:1|rsssf:nz2014:205|wikipedia:2014:411'): '' -> 'data entre 10 e 11/05 (a página dá só o intervalo)'
+     observacao ('2012', 'unzs:2012:63:1|rsssf:nz2012:194|wikipedia:2012:573'): '' -> 'data entre 23 e 24/06 (a página dá só o intervalo)'
+     observacao ('2013', 'unzs:2013:16:1|rsssf:nz2013:201|wikipedia:2013:517'): '' -> 'data entre 11 e 12/05 (a página dá só o intervalo)'
+     observacao ('2013', 'unzs:2013:17:1|rsssf:nz2013:202|wikipedia:2013:306'): '' -> 'data entre 11 e 12/05 (a página dá só o intervalo)'
+     observacao ('2013', 'unzs:2013:69:5|rsssf:nz2013:319|wikipedia:2013:1474'): '' -> 'data entre 29 e 30/06 (a página dá só o intervalo)'
+  [gols] 4934 -> 4934; partidas com nº de gols mudado 14: [('2008-0129', (5, 3)), ('2008-0130', (3, 5)), ('2014-0098', (5, 0)), ('2014-0099', (0, 5)), ('2014-0102', (3, 0)), ('2014-0103', (2, 3)), ('2014-0104', (0, 2)), ('2014-0107', (1, 0)), ('2014-0109', (3, 1)), ('2014-0110', (0, 3)), ('2014-0119', (0, 3)), ('2014-0120', (3, 0))]
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== tga-1 (fcad2ea49 -> 16520fc98) =====
+total: edições 43 -> 43; jogos 237 -> 237; gols 1147 -> 1147; datas vazias 42 -> 53; fora da janela 0 -> 0
+  2003: vazias 10->20
+  2019: vazias 0->1
+  [partidas] linhas 237 -> 237; saíram 0; entraram 0; mudaram: data 11, observacao 11
+     data ('2003', 'rsssf:tonga03:36'): '2003-05-03' -> ''
+     data ('2003', 'rsssf:tonga03:75'): '2003-06-14' -> ''
+     data ('2003', 'rsssf:tonga03:32'): '2003-05-03' -> ''
+     data ('2003', 'rsssf:tonga03:76'): '2003-06-14' -> ''
+     data ('2003', 'rsssf:tonga03:77'): '2003-06-14' -> ''
+     data ('2003', 'rsssf:tonga03:35'): '2003-05-03' -> ''
+     data ('2003', 'rsssf:tonga03:33'): '2003-05-03' -> ''
+     data ('2019', 'rsssf:tonga2019:102'): '2019-11-30' -> ''
+     data ('2003', 'rsssf:tonga03:79'): '2003-06-14' -> ''
+     data ('2003', 'rsssf:tonga03:78'): '2003-06-14' -> ''
+     data ('2003', 'rsssf:tonga03:34'): '2003-05-03' -> ''
+     observacao ('2003', 'rsssf:tonga03:36'): '' -> 'data entre 3 e 4/05 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:tonga03:75'): '' -> 'data entre 14 e 15/06 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:tonga03:32'): '' -> 'data entre 3 e 4/05 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:tonga03:76'): '' -> 'data entre 14 e 15/06 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:tonga03:77'): '' -> 'data entre 14 e 15/06 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:tonga03:35'): '' -> 'data entre 3 e 4/05 (a página dá só o intervalo)'
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== fij-1 (fcad2ea49 -> 16520fc98) =====
+total: edições 50 -> 50; jogos 2175 -> 2175; gols 6719 -> 6719; datas vazias 275 -> 279; fora da janela 0 -> 0
+  2000: vazias 64->68
+  [partidas] linhas 2175 -> 2175; saíram 0; entraram 0; mudaram: data 4, observacao 4
+     data ('2000', 'rsssf:fiji00:85'): '2000-03-25' -> ''
+     data ('2000', 'rsssf:fiji00:87'): '2000-03-25' -> ''
+     data ('2000', 'rsssf:fiji00:88'): '2000-03-25' -> ''
+     data ('2000', 'rsssf:fiji00:89'): '2000-03-25' -> ''
+     observacao ('2000', 'rsssf:fiji00:85'): '' -> 'data entre 25 e 26/03 (a página dá só o intervalo)'
+     observacao ('2000', 'rsssf:fiji00:87'): '' -> 'data entre 25 e 26/03 (a página dá só o intervalo)'
+     observacao ('2000', 'rsssf:fiji00:88'): '' -> 'data entre 25 e 26/03 (a página dá só o intervalo)'
+     observacao ('2000', 'rsssf:fiji00:89'): '' -> 'data entre 25 e 26/03 (a página dá só o intervalo)'
+  varreduras: 4 na base -> 4 no commit; novos 0:
+===== cok-1 (fcad2ea49 -> 16520fc98) =====
+total: edições 53 -> 53; jogos 817 -> 817; gols 3679 -> 3679; datas vazias 23 -> 31; fora da janela 0 -> 0
+  1998/99: vazias 3->4
+  2005: vazias 0->1
+  2006: vazias 0->3
+  2008: vazias 0->3
+  [partidas] linhas 817 -> 817; saíram 0; entraram 0; mudaram: data 8, observacao 11
+     data ('1998/99', 'rsssf:cook99:21'): '1999-01-15' -> ''
+     data ('2008', 'rsssf:cook08:19'): '2008-08-23' -> ''
+     data ('2005', 'rsssf:cook06:30'): '2005-11-26' -> ''
+     data ('2006', 'rsssf:cook06a:50'): '2006-11-18' -> ''
+     data ('2008', 'rsssf:cook08:17'): '2008-08-23' -> ''
+     data ('2006', 'rsssf:cook06a:51'): '2006-11-18' -> ''
+     data ('2008', 'rsssf:cook08:18'): '2008-08-23' -> ''
+     data ('2006', 'rsssf:cook06a:49'): '2006-11-18' -> ''
+     observacao ('1998/99', 'rsssf:cook99:21'): '' -> 'data entre 15 e 16/01 (a página dá só o intervalo)'
+     observacao ('2008', 'rsssf:cook08:19'): '' -> 'data entre 23 e 24/08 (a página dá só o intervalo)'
+     observacao ('2018', 'rsssf:cook2018:179|ogol:6394155'): '' -> 'data do ogol (a RSSSF dá só o intervalo, entre 16 e 17/11)'
+     observacao ('2018', 'rsssf:cook2018:181|ogol:6394157'): '' -> 'data do ogol (a RSSSF dá só o intervalo, entre 16 e 17/11)'
+     observacao ('2005', 'rsssf:cook06:30'): '2nd loss Tupapa' -> '2nd loss Tupapa; data entre 26 e 27/11 (a página dá só o intervalo)'
+     observacao ('2018', 'rsssf:cook2018:180|ogol:6394156'): '' -> 'data do ogol (a RSSSF dá só o intervalo, entre 16 e 17/11)'
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== ncl-1 (fcad2ea49 -> 16520fc98) =====
+total: edições 76 -> 76; jogos 2473 -> 2473; gols 9963 -> 9963; datas vazias 51 -> 55; fora da janela 0 -> 0
+  2000: vazias 2->6
+  [partidas] linhas 2473 -> 2473; saíram 0; entraram 0; mudaram: data 4, observacao 4
+     data ('2000', 'rsssf:newcal00:26'): '2000-09-30' -> ''
+     data ('2000', 'rsssf:newcal00:25'): '2000-09-30' -> ''
+     data ('2000', 'rsssf:newcal00:24'): '2000-09-30' -> ''
+     data ('2000', 'rsssf:newcal00:23'): '2000-09-30' -> ''
+     observacao ('2000', 'rsssf:newcal00:26'): '' -> 'data entre 30/09 e 01/10 (a página dá só o intervalo)'
+     observacao ('2000', 'rsssf:newcal00:25'): '' -> 'data entre 30/09 e 01/10 (a página dá só o intervalo)'
+     observacao ('2000', 'rsssf:newcal00:24'): '' -> 'data entre 30/09 e 01/10 (a página dá só o intervalo)'
+     observacao ('2000', 'rsssf:newcal00:23'): '' -> 'data entre 30/09 e 01/10 (a página dá só o intervalo)'
+  varreduras: 3 na base -> 3 no commit; novos 0:
+===== fij-copa (66d93b539 -> 16520fc98) =====
+total: edições 35 -> 35; jogos 518 -> 518; gols 1174 -> 1174; datas vazias 38 -> 38; fora da janela 0 -> 0
+  [partidas] linhas 518 -> 518; saíram 0; entraram 0; mudaram: observacao 25
+     observacao ('2001', 'rsssf:fiji01:331'): '' -> 'data entre 24 e 28/05 (a página dá só o intervalo)'
+     observacao ('2001', 'rsssf:fiji01:306'): '' -> 'data entre 24 e 28/05 (a página dá só o intervalo)'
+     observacao ('2001', 'rsssf:fiji01:305'): '' -> 'data entre 24 e 28/05 (a página dá só o intervalo)'
+     observacao ('1992', 'rsssf:fiji92:37'): '' -> 'data entre 16 e 20/04 (a página dá só o intervalo)'
+     observacao ('2001', 'rsssf:fiji01:329'): '' -> 'data entre 24 e 28/05 (a página dá só o intervalo)'
+     observacao ('2001', 'rsssf:fiji01:307'): '' -> 'data entre 24 e 28/05 (a página dá só o intervalo)'
+  varreduras: 125 na base -> 125 no commit; novos 0:
+===== sam-1 (66d93b539 -> 16520fc98) =====
+total: edições 36 -> 36; jogos 1451 -> 1451; gols 7306 -> 7306; datas vazias 39 -> 53; fora da janela 0 -> 0
+  2002: vazias 4->8
+  2005: vazias 0->5
+  2007: vazias 3->8
+  [partidas] linhas 1451 -> 1451; saíram 0; entraram 0; mudaram: data 14, observacao 14
+     data ('2005', 'rsssf:samoa05:66'): '2005-06-18' -> ''
+     data ('2007', 'rsssf:samoa07:23'): '2007-03-10' -> ''
+     data ('2002', 'rsssf:samoa02:82'): '2002-08-24' -> ''
+     data ('2005', 'rsssf:samoa05:63'): '2005-06-18' -> ''
+     data ('2005', 'rsssf:samoa05:62'): '2005-06-18' -> ''
+     data ('2002', 'rsssf:samoa02:84'): '2002-08-24' -> ''
+     data ('2005', 'rsssf:samoa05:64'): '2005-06-18' -> ''
+     data ('2002', 'rsssf:samoa02:81'): '2002-08-24' -> ''
+     data ('2007', 'rsssf:samoa07:24'): '2007-03-10' -> ''
+     data ('2002', 'rsssf:samoa02:83'): '2002-08-24' -> ''
+     data ('2007', 'rsssf:samoa07:26'): '2007-03-10' -> ''
+     data ('2007', 'rsssf:samoa07:22'): '2007-03-10' -> ''
+     data ('2007', 'rsssf:samoa07:25'): '2007-03-10' -> ''
+     data ('2005', 'rsssf:samoa05:65'): '2005-06-18' -> ''
+     observacao ('2005', 'rsssf:samoa05:66'): '' -> 'data entre 18 e 19/06 (a página dá só o intervalo)'
+     observacao ('2007', 'rsssf:samoa07:23'): '' -> 'data entre 10 e 11/03 (a página dá só o intervalo)'
+     observacao ('2002', 'rsssf:samoa02:82'): '' -> 'data entre 24 e 25/08 (a página dá só o intervalo)'
+     observacao ('2005', 'rsssf:samoa05:63'): '' -> 'data entre 18 e 19/06 (a página dá só o intervalo)'
+     observacao ('2005', 'rsssf:samoa05:62'): '' -> 'data entre 18 e 19/06 (a página dá só o intervalo)'
+     observacao ('2002', 'rsssf:samoa02:84'): '' -> 'data entre 24 e 25/08 (a página dá só o intervalo)'
+  varreduras: 1 na base -> 1 no commit; novos 0:
+===== ncl-copa (ea6b1c5a1 -> 16520fc98) =====
+total: edições 71 -> 71; jogos 549 -> 549; gols 2242 -> 2242; datas vazias 94 -> 94; fora da janela 0 -> 0
+  [partidas] linhas 549 -> 549; saíram 0; entraram 0; mudaram: observacao 37
+     observacao ('1999', 'rsssf:newcal99:196'): '' -> 'data entre 4 e 5/09 (a página dá só o intervalo)'
+     observacao ('1999', 'rsssf:newcal99:200'): '' -> 'data entre 25 e 26/09 (a página dá só o intervalo)'
+     observacao ('2002/03', 'rsssf:newcal03:335'): 'depois da prorrogação' -> 'depois da prorrogação; data entre 19 e 21/04 (a página dá só o intervalo)'
+     observacao ('1999', 'rsssf:newcal99:189'): '' -> 'data entre 4 e 5/09 (a página dá só o intervalo)'
+     observacao ('2002/03', 'rsssf:newcal03:363'): '' -> 'data entre 3 e 4/05 (a página dá só o intervalo)'
+     observacao ('2004/05', 'rsssf:newcal05:349'): '' -> 'data entre 26 e 27/03 (a página dá só o intervalo)'
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== sol-1 (fe0dc4e07 -> 16520fc98) =====
+total: edições 25 -> 25; jogos 1464 -> 1464; gols 5857 -> 5857; datas vazias 3 -> 8; fora da janela 0 -> 0
+  2016: vazias 0->3
+  2019/20: vazias 0->2
+  [partidas] linhas 1464 -> 1464; saíram 0; entraram 0; mudaram: data 5, observacao 5
+     data ('2016', 'rsssf:solom2017:116'): '2016-10-01' -> ''
+     data ('2016', 'rsssf:solom2017:115'): '2016-10-01' -> ''
+     data ('2016', 'rsssf:solom2017:114'): '2016-10-01' -> ''
+     data ('2019/20', 'rsssf:solom2020:115|ogol:7359311'): '2019-11-02' -> ''
+     data ('2019/20', 'rsssf:solom2020:116|ogol:7359312'): '2019-11-02' -> ''
+     observacao ('2016', 'rsssf:solom2017:116'): '' -> 'data entre 1 e 2/10 (a página dá só o intervalo)'
+     observacao ('2016', 'rsssf:solom2017:115'): '' -> 'data entre 1 e 2/10 (a página dá só o intervalo)'
+     observacao ('2016', 'rsssf:solom2017:114'): '' -> 'data entre 1 e 2/10 (a página dá só o intervalo)'
+     observacao ('2019/20', 'rsssf:solom2020:115|ogol:7359311'): '' -> 'data entre 2 e 3/11 (a página dá só o intervalo); o ogol dá 16/10/2019, fora do intervalo'
+     observacao ('2019/20', 'rsssf:solom2020:116|ogol:7359312'): '' -> 'data entre 2 e 3/11 (a página dá só o intervalo); o ogol dá 16/10/2019, fora do intervalo'
+  varreduras: 6 na base -> 6 no commit; novos 0:
+===== png-1 (fe0dc4e07 -> 16520fc98) =====
+total: edições 19 -> 19; jogos 1337 -> 1337; gols 4704 -> 4704; datas vazias 1 -> 3; fora da janela 0 -> 0
+  2009/10: vazias 0->2
+  [partidas] linhas 1337 -> 1337; saíram 0; entraram 0; mudaram: data 2, observacao 2
+     data ('2009/10', 'rsssf:png09:49'): '2009-11-14' -> ''
+     data ('2009/10', 'rsssf:png09:52'): '2009-11-14' -> ''
+     observacao ('2009/10', 'rsssf:png09:49'): '' -> 'data entre 14 e 15/11 (a página dá só o intervalo)'
+     observacao ('2009/10', 'rsssf:png09:52'): '' -> 'data entre 14 e 15/11 (a página dá só o intervalo)'
+  varreduras: 5 na base -> 5 no commit; novos 0:
+===== asa-1 (54b4adaf9 -> 16520fc98) =====
+total: edições 30 -> 30; jogos 1068 -> 1068; gols 6336 -> 6336; datas vazias 1 -> 1; fora da janela 0 -> 0
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== van-1 (66d93b539 -> 16520fc98) =====
+total: edições 16 -> 16; jogos 259 -> 259; gols 1230 -> 1230; datas vazias 0 -> 0; fora da janela 1 -> 1
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== van-2 (fcad2ea49 -> 16520fc98) =====
+total: edições 17 -> 17; jogos 1067 -> 1067; gols 3386 -> 3386; datas vazias 8 -> 8; fora da janela 0 -> 0
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== tah-1 (16520fc98^ -> 16520fc98) =====
+total: edições 79 -> 79; jogos 2647 -> 2647; gols 11748 -> 11748; datas vazias 214 -> 218; fora da janela 0 -> 0
+  2002/03: vazias 63->67
+  [partidas] linhas 2647 -> 2647; saíram 0; entraram 0; mudaram: data 4, observacao 4
+     data ('2002/03', 'rsssf:tahiti03:213'): '2003-02-27' -> ''
+     data ('2002/03', 'rsssf:tahiti03:215'): '2003-02-27' -> ''
+     data ('2002/03', 'rsssf:tahiti03:310'): '2003-02-27' -> ''
+     data ('2002/03', 'rsssf:tahiti03:308'): '2003-02-27' -> ''
+     observacao ('2002/03', 'rsssf:tahiti03:213'): '' -> 'data entre 27/02 e 01/03 (a página dá só o intervalo)'
+     observacao ('2002/03', 'rsssf:tahiti03:215'): '' -> 'data entre 27/02 e 01/03 (a página dá só o intervalo)'
+     observacao ('2002/03', 'rsssf:tahiti03:310'): '' -> 'data entre 27/02 e 01/03 (a página dá só o intervalo)'
+     observacao ('2002/03', 'rsssf:tahiti03:308'): '' -> 'data entre 27/02 e 01/03 (a página dá só o intervalo)'
+  varreduras: 3 na base -> 3 no commit; novos 0:
+===== tah-2 (16520fc98^ -> 16520fc98) =====
+total: edições 31 -> 31; jogos 1995 -> 1995; gols 8715 -> 8715; datas vazias 91 -> 91; fora da janela 0 -> 0
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== tah-copa (16520fc98^ -> 16520fc98) =====
+total: edições 82 -> 82; jogos 612 -> 612; gols 2522 -> 2522; datas vazias 110 -> 110; fora da janela 0 -> 0
+  [partidas] linhas 612 -> 612; saíram 0; entraram 0; mudaram: observacao 13
+     observacao ('2003', 'rsssf:tahiti03:398'): '' -> 'data entre 15 e 16/02 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:tahiti03:393'): '' -> 'data entre 15 e 16/02 (a página dá só o intervalo)'
+     observacao ('2004', 'rsssf:tahiti04:293'): '' -> 'data entre 20 e 21/03 (a página dá só o intervalo)'
+     observacao ('2004', 'rsssf:tahiti04:295'): '' -> 'data entre 20 e 21/03 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:tahiti03:400'): '' -> 'data entre 15 e 16/02 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:tahiti03:395'): '' -> 'data entre 15 e 16/02 (a página dá só o intervalo)'
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== nzl-1 (16520fc98^ -> 16520fc98) =====
+total: edições 56 -> 56; jogos 7849 -> 7849; gols 27683 -> 27683; datas vazias 4047 -> 4057; fora da janela 0 -> 0
+  1997/98: vazias 91->101
+  [partidas] linhas 7849 -> 7849; saíram 0; entraram 0; mudaram: data 10, observacao 10
+     data ('1997/98', 'rsssf:nz98:126'): '1998-01-31' -> ''
+     data ('1997/98', 'rsssf:nz98:123'): '1998-01-31' -> ''
+     data ('1997/98', 'rsssf:nz98:163'): '1998-02-28' -> ''
+     data ('1997/98', 'rsssf:nz98:167'): '1998-02-28' -> ''
+     data ('1997/98', 'rsssf:nz98:166'): '1998-02-28' -> ''
+     data ('1997/98', 'rsssf:nz98:165'): '1998-02-28' -> ''
+     data ('1997/98', 'rsssf:nz98:164'): '1998-02-28' -> ''
+     data ('1997/98', 'rsssf:nz98:127'): '1998-01-31' -> ''
+     data ('1997/98', 'rsssf:nz98:125'): '1998-01-31' -> ''
+     data ('1997/98', 'rsssf:nz98:124'): '1998-01-31' -> ''
+     observacao ('1997/98', 'rsssf:nz98:126'): '' -> 'data entre 31/01 e 01/02 (a página dá só o intervalo)'
+     observacao ('1997/98', 'rsssf:nz98:123'): '' -> 'data entre 31/01 e 01/02 (a página dá só o intervalo)'
+     observacao ('1997/98', 'rsssf:nz98:163'): '' -> 'data entre 28/02 e 01/03 (a página dá só o intervalo)'
+     observacao ('1997/98', 'rsssf:nz98:167'): '' -> 'data entre 28/02 e 01/03 (a página dá só o intervalo)'
+     observacao ('1997/98', 'rsssf:nz98:166'): '' -> 'data entre 28/02 e 01/03 (a página dá só o intervalo)'
+     observacao ('1997/98', 'rsssf:nz98:165'): '' -> 'data entre 28/02 e 01/03 (a página dá só o intervalo)'
+  varreduras: 1 na base -> 1 no commit; novos 0:
+===== nzl-2 (16520fc98^ -> 16520fc98) =====
+total: edições 57 -> 57; jogos 20670 -> 20670; gols 74060 -> 74060; datas vazias 19063 -> 19063; fora da janela 0 -> 0
+  [partidas] linhas 20670 -> 20670; saíram 0; entraram 1; mudaram: 
+     entraram: temporadas Counter({'2001': 1})
+  varreduras: 3 na base -> 3 no commit; novos 0:
+===== nzl-copa (16520fc98^ -> 16520fc98) =====
+total: edições 98 -> 98; jogos 8360 -> 8360; gols 36706 -> 36706; datas vazias 5205 -> 5370; fora da janela 0 -> 0
+  2007: vazias 68->76
+  2012: vazias 60->76
+  2013: vazias 2->79
+  2014: vazias 1->65
+  [partidas] linhas 8360 -> 8360; saíram 0; entraram 0; mudaram: data 167, id 75, observacao 210
+     data ('2012', 'unzs:2012:62:5|rsssf:nz2012:193|wikipedia:2012:702'): '2012-06-24' -> ''
+     data ('2014', 'unzs:2014:11:1|rsssf:nz2014:205|wikipedia:2014:411'): '2014-05-11' -> ''
+     data ('2012', 'unzs:2012:63:1|rsssf:nz2012:194|wikipedia:2012:573'): '2012-06-24' -> ''
+     data ('2013', 'unzs:2013:16:1|rsssf:nz2013:201|wikipedia:2013:517'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:17:1|rsssf:nz2013:202|wikipedia:2013:306'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:69:5|rsssf:nz2013:319|wikipedia:2013:1474'): '2013-06-30' -> ''
+     data ('2007', 'unzs:2007:68:5|rsssf:nz07:518|wikipedia:2007:693'): '2007-06-30' -> ''
+     data ('2007', 'unzs:2007:68:1|rsssf:nz07:523|wikipedia:2007:681'): '2007-06-30' -> ''
+     data ('2013', 'unzs:2013:31:5|rsssf:nz2013:226|wikipedia:2013:594'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:26:1|rsssf:nz2013:216|wikipedia:2013:761'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:70:5|rsssf:nz2013:322|wikipedia:2013:1442'): '2013-06-30' -> ''
+     data ('2013', 'unzs:2013:62:1|rsssf:nz2013:303|wikipedia:2013:1252'): '2013-06-16' -> ''
+     data ('2013', 'unzs:2013:63:1|rsssf:nz2013:305|wikipedia:2013:1197'): '2013-06-16' -> ''
+     data ('2013', 'unzs:2013:13:5|rsssf:nz2013:198|wikipedia:2013:706'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:24:1|rsssf:nz2013:212|wikipedia:2013:361'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:29:1|rsssf:nz2013:221|wikipedia:2013:572'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:67:5|rsssf:nz2013:314|wikipedia:2013:1312'): '2013-06-16' -> ''
+     data ('2013', 'unzs:2013:30:1|rsssf:nz2013:223|wikipedia:2013:783'): '2013-05-12' -> ''
+     data ('2014', 'unzs:2014:16:1|rsssf:nz2014:214|wikipedia:2014:333'): '2014-05-11' -> ''
+     data ('2013', 'unzs:2013:66:1|rsssf:nz2013:311|wikipedia:2013:1358'): '2013-06-16' -> ''
+     data ('2014', 'unzs:2014:61:4|wikipedia:2014:1447'): '2014-06-14' -> ''
+     data ('2014', 'unzs:2014:38:4|rsssf:nz2014:249|wikipedia:2014:530'): '2014-05-11' -> ''
+     data ('2014', 'unzs:2014:36:4|rsssf:nz2014:245|wikipedia:2014:582'): '2014-05-11' -> ''
+     data ('2014', 'unzs:2014:11:4|rsssf:nz2014:206|wikipedia:2014:769'): '2014-05-11' -> ''
+     data ('2013', 'unzs:2013:36:5|rsssf:nz2013:235|wikipedia:2013:638'): '2013-05-12' -> ''
+     data ('2012', 'unzs:2012:60:1|rsssf:nz2012:188|wikipedia:2012:741'): '2012-06-24' -> ''
+     data ('2013', 'unzs:2013:64:1|rsssf:nz2013:307|wikipedia:2013:1323'): '2013-06-16' -> ''
+     data ('2014', 'unzs:2014:24:1|rsssf:nz2014:224|wikipedia:2014:424'): '2014-05-11' -> ''
+     data ('2012', 'unzs:2012:65:5|rsssf:nz2012:199|wikipedia:2012:728'): '2012-06-24' -> ''
+     data ('2014', 'unzs:2014:61:1|rsssf:nz2014:296|wikipedia:2014:1302'): '2014-06-14' -> ''
+     data ('2013', 'unzs:2013:75:5|rsssf:nz2013:332|wikipedia:2013:1525'): '2013-07-28' -> ''
+     data ('2013', 'unzs:2013:72:1|rsssf:nz2013:324|wikipedia:2013:1426'): '2013-06-30' -> ''
+     data ('2014', 'unzs:2014:28:4|rsssf:nz2014:233|wikipedia:2014:242'): '2014-05-11' -> ''
+     data ('2014', 'unzs:2014:25:1|rsssf:nz2014:226|wikipedia:2014:398'): '2014-05-11' -> ''
+     data ('2014', 'unzs:2014:35:1|rsssf:nz2014:243|wikipedia:2014:504'): '2014-05-11' -> ''
+     data ('2013', 'unzs:2013:27:1|rsssf:nz2013:218|wikipedia:2013:383'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:40:1|rsssf:nz2013:241|wikipedia:2013:671'): '2013-05-12' -> ''
+     data ('2013', 'unzs:2013:28:5|rsssf:nz2013:220|wikipedia:2013:394'): '2013-05-12' -> ''
+     data ('2007', 'unzs:2007:66:1|rsssf:nz07:517|wikipedia:2007:633'): '2007-06-30' -> ''
+     data ('2012', 'unzs:2012:65:1|rsssf:nz2012:198|wikipedia:2012:689'): '2012-06-24' -> ''
+     id ('2014', 'unzs:2014:11:1|rsssf:nz2014:205|wikipedia:2014:411'): '2014-0013' -> '2014-0014'
+     id ('2014', 'unzs:2014:16:1|rsssf:nz2014:214|wikipedia:2014:333'): '2014-0022' -> '2014-0023'
+     id ('2014', 'unzs:2014:61:4|wikipedia:2014:1447'): '2014-0104' -> '2014-0105'
+     id ('2014', 'unzs:2014:38:4|rsssf:nz2014:249|wikipedia:2014:530'): '2014-0057' -> '2014-0058'
+     id ('2014', 'unzs:2014:36:4|rsssf:nz2014:245|wikipedia:2014:582'): '2014-0053' -> '2014-0054'
+     id ('2014', 'unzs:2014:11:4|rsssf:nz2014:206|wikipedia:2014:769'): '2014-0014' -> '2014-0015'
+     observacao ('2012', 'unzs:2012:62:5|rsssf:nz2012:193|wikipedia:2012:702'): '' -> 'data entre 23 e 24/06 (a página dá só o intervalo)'
+     observacao ('2014', 'unzs:2014:11:1|rsssf:nz2014:205|wikipedia:2014:411'): '' -> 'data entre 10 e 11/05 (a página dá só o intervalo)'
+     observacao ('2012', 'unzs:2012:63:1|rsssf:nz2012:194|wikipedia:2012:573'): '' -> 'data entre 23 e 24/06 (a página dá só o intervalo)'
+     observacao ('2013', 'unzs:2013:16:1|rsssf:nz2013:201|wikipedia:2013:517'): '' -> 'data entre 11 e 12/05 (a página dá só o intervalo)'
+     observacao ('2013', 'unzs:2013:17:1|rsssf:nz2013:202|wikipedia:2013:306'): '' -> 'data entre 11 e 12/05 (a página dá só o intervalo)'
+     observacao ('2013', 'unzs:2013:69:5|rsssf:nz2013:319|wikipedia:2013:1474'): '' -> 'data entre 29 e 30/06 (a página dá só o intervalo)'
+  [gols] 4934 -> 4934; partidas com nº de gols mudado 14: [('2008-0129', (5, 3)), ('2008-0130', (3, 5)), ('2014-0098', (5, 0)), ('2014-0099', (0, 5)), ('2014-0102', (3, 0)), ('2014-0103', (2, 3)), ('2014-0104', (0, 2)), ('2014-0107', (1, 0)), ('2014-0109', (3, 1)), ('2014-0110', (0, 3)), ('2014-0119', (0, 3)), ('2014-0120', (3, 0))]
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== tga-1 (16520fc98^ -> 16520fc98) =====
+total: edições 43 -> 43; jogos 237 -> 237; gols 1147 -> 1147; datas vazias 42 -> 53; fora da janela 0 -> 0
+  2003: vazias 10->20
+  2019: vazias 0->1
+  [partidas] linhas 237 -> 237; saíram 0; entraram 0; mudaram: data 11, observacao 11
+     data ('2003', 'rsssf:tonga03:36'): '2003-05-03' -> ''
+     data ('2003', 'rsssf:tonga03:75'): '2003-06-14' -> ''
+     data ('2003', 'rsssf:tonga03:32'): '2003-05-03' -> ''
+     data ('2003', 'rsssf:tonga03:76'): '2003-06-14' -> ''
+     data ('2003', 'rsssf:tonga03:77'): '2003-06-14' -> ''
+     data ('2003', 'rsssf:tonga03:35'): '2003-05-03' -> ''
+     data ('2003', 'rsssf:tonga03:33'): '2003-05-03' -> ''
+     data ('2019', 'rsssf:tonga2019:102'): '2019-11-30' -> ''
+     data ('2003', 'rsssf:tonga03:79'): '2003-06-14' -> ''
+     data ('2003', 'rsssf:tonga03:78'): '2003-06-14' -> ''
+     data ('2003', 'rsssf:tonga03:34'): '2003-05-03' -> ''
+     observacao ('2003', 'rsssf:tonga03:36'): '' -> 'data entre 3 e 4/05 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:tonga03:75'): '' -> 'data entre 14 e 15/06 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:tonga03:32'): '' -> 'data entre 3 e 4/05 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:tonga03:76'): '' -> 'data entre 14 e 15/06 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:tonga03:77'): '' -> 'data entre 14 e 15/06 (a página dá só o intervalo)'
+     observacao ('2003', 'rsssf:tonga03:35'): '' -> 'data entre 3 e 4/05 (a página dá só o intervalo)'
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== fij-1 (16520fc98^ -> 16520fc98) =====
+total: edições 50 -> 50; jogos 2175 -> 2175; gols 6719 -> 6719; datas vazias 275 -> 279; fora da janela 0 -> 0
+  2000: vazias 64->68
+  [partidas] linhas 2175 -> 2175; saíram 0; entraram 0; mudaram: data 4, observacao 4
+     data ('2000', 'rsssf:fiji00:85'): '2000-03-25' -> ''
+     data ('2000', 'rsssf:fiji00:87'): '2000-03-25' -> ''
+     data ('2000', 'rsssf:fiji00:88'): '2000-03-25' -> ''
+     data ('2000', 'rsssf:fiji00:89'): '2000-03-25' -> ''
+     observacao ('2000', 'rsssf:fiji00:85'): '' -> 'data entre 25 e 26/03 (a página dá só o intervalo)'
+     observacao ('2000', 'rsssf:fiji00:87'): '' -> 'data entre 25 e 26/03 (a página dá só o intervalo)'
+     observacao ('2000', 'rsssf:fiji00:88'): '' -> 'data entre 25 e 26/03 (a página dá só o intervalo)'
+     observacao ('2000', 'rsssf:fiji00:89'): '' -> 'data entre 25 e 26/03 (a página dá só o intervalo)'
+  varreduras: 4 na base -> 4 no commit; novos 0:
+===== cok-1 (16520fc98^ -> 16520fc98) =====
+total: edições 53 -> 53; jogos 817 -> 817; gols 3679 -> 3679; datas vazias 23 -> 31; fora da janela 0 -> 0
+  1998/99: vazias 3->4
+  2005: vazias 0->1
+  2006: vazias 0->3
+  2008: vazias 0->3
+  [partidas] linhas 817 -> 817; saíram 0; entraram 0; mudaram: data 8, observacao 11
+     data ('1998/99', 'rsssf:cook99:21'): '1999-01-15' -> ''
+     data ('2008', 'rsssf:cook08:19'): '2008-08-23' -> ''
+     data ('2005', 'rsssf:cook06:30'): '2005-11-26' -> ''
+     data ('2006', 'rsssf:cook06a:50'): '2006-11-18' -> ''
+     data ('2008', 'rsssf:cook08:17'): '2008-08-23' -> ''
+     data ('2006', 'rsssf:cook06a:51'): '2006-11-18' -> ''
+     data ('2008', 'rsssf:cook08:18'): '2008-08-23' -> ''
+     data ('2006', 'rsssf:cook06a:49'): '2006-11-18' -> ''
+     observacao ('1998/99', 'rsssf:cook99:21'): '' -> 'data entre 15 e 16/01 (a página dá só o intervalo)'
+     observacao ('2008', 'rsssf:cook08:19'): '' -> 'data entre 23 e 24/08 (a página dá só o intervalo)'
+     observacao ('2018', 'rsssf:cook2018:179|ogol:6394155'): '' -> 'data do ogol (a RSSSF dá só o intervalo, entre 16 e 17/11)'
+     observacao ('2018', 'rsssf:cook2018:181|ogol:6394157'): '' -> 'data do ogol (a RSSSF dá só o intervalo, entre 16 e 17/11)'
+     observacao ('2005', 'rsssf:cook06:30'): '2nd loss Tupapa' -> '2nd loss Tupapa; data entre 26 e 27/11 (a página dá só o intervalo)'
+     observacao ('2018', 'rsssf:cook2018:180|ogol:6394156'): '' -> 'data do ogol (a RSSSF dá só o intervalo, entre 16 e 17/11)'
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== ncl-1 (16520fc98^ -> 16520fc98) =====
+total: edições 76 -> 76; jogos 2473 -> 2473; gols 9963 -> 9963; datas vazias 51 -> 55; fora da janela 0 -> 0
+  2000: vazias 2->6
+  [partidas] linhas 2473 -> 2473; saíram 0; entraram 0; mudaram: data 4, observacao 4
+     data ('2000', 'rsssf:newcal00:26'): '2000-09-30' -> ''
+     data ('2000', 'rsssf:newcal00:25'): '2000-09-30' -> ''
+     data ('2000', 'rsssf:newcal00:24'): '2000-09-30' -> ''
+     data ('2000', 'rsssf:newcal00:23'): '2000-09-30' -> ''
+     observacao ('2000', 'rsssf:newcal00:26'): '' -> 'data entre 30/09 e 01/10 (a página dá só o intervalo)'
+     observacao ('2000', 'rsssf:newcal00:25'): '' -> 'data entre 30/09 e 01/10 (a página dá só o intervalo)'
+     observacao ('2000', 'rsssf:newcal00:24'): '' -> 'data entre 30/09 e 01/10 (a página dá só o intervalo)'
+     observacao ('2000', 'rsssf:newcal00:23'): '' -> 'data entre 30/09 e 01/10 (a página dá só o intervalo)'
+  varreduras: 3 na base -> 3 no commit; novos 0:
+===== fij-copa (16520fc98^ -> 16520fc98) =====
+total: edições 35 -> 35; jogos 518 -> 518; gols 1174 -> 1174; datas vazias 38 -> 38; fora da janela 0 -> 0
+  [partidas] linhas 518 -> 518; saíram 0; entraram 0; mudaram: observacao 25
+     observacao ('2001', 'rsssf:fiji01:331'): '' -> 'data entre 24 e 28/05 (a página dá só o intervalo)'
+     observacao ('2001', 'rsssf:fiji01:306'): '' -> 'data entre 24 e 28/05 (a página dá só o intervalo)'
+     observacao ('2001', 'rsssf:fiji01:305'): '' -> 'data entre 24 e 28/05 (a página dá só o intervalo)'
+     observacao ('1992', 'rsssf:fiji92:37'): '' -> 'data entre 16 e 20/04 (a página dá só o intervalo)'
+     observacao ('2001', 'rsssf:fiji01:329'): '' -> 'data entre 24 e 28/05 (a página dá só o intervalo)'
+     observacao ('2001', 'rsssf:fiji01:307'): '' -> 'data entre 24 e 28/05 (a página dá só o intervalo)'
+  varreduras: 125 na base -> 125 no commit; novos 0:
+===== sam-1 (16520fc98^ -> 16520fc98) =====
+total: edições 36 -> 36; jogos 1451 -> 1451; gols 7306 -> 7306; datas vazias 39 -> 53; fora da janela 0 -> 0
+  2002: vazias 4->8
+  2005: vazias 0->5
+  2007: vazias 3->8
+  [partidas] linhas 1451 -> 1451; saíram 0; entraram 0; mudaram: data 14, observacao 14
+     data ('2005', 'rsssf:samoa05:66'): '2005-06-18' -> ''
+     data ('2007', 'rsssf:samoa07:23'): '2007-03-10' -> ''
+     data ('2002', 'rsssf:samoa02:82'): '2002-08-24' -> ''
+     data ('2005', 'rsssf:samoa05:63'): '2005-06-18' -> ''
+     data ('2005', 'rsssf:samoa05:62'): '2005-06-18' -> ''
+     data ('2002', 'rsssf:samoa02:84'): '2002-08-24' -> ''
+     data ('2005', 'rsssf:samoa05:64'): '2005-06-18' -> ''
+     data ('2002', 'rsssf:samoa02:81'): '2002-08-24' -> ''
+     data ('2007', 'rsssf:samoa07:24'): '2007-03-10' -> ''
+     data ('2002', 'rsssf:samoa02:83'): '2002-08-24' -> ''
+     data ('2007', 'rsssf:samoa07:26'): '2007-03-10' -> ''
+     data ('2007', 'rsssf:samoa07:22'): '2007-03-10' -> ''
+     data ('2007', 'rsssf:samoa07:25'): '2007-03-10' -> ''
+     data ('2005', 'rsssf:samoa05:65'): '2005-06-18' -> ''
+     observacao ('2005', 'rsssf:samoa05:66'): '' -> 'data entre 18 e 19/06 (a página dá só o intervalo)'
+     observacao ('2007', 'rsssf:samoa07:23'): '' -> 'data entre 10 e 11/03 (a página dá só o intervalo)'
+     observacao ('2002', 'rsssf:samoa02:82'): '' -> 'data entre 24 e 25/08 (a página dá só o intervalo)'
+     observacao ('2005', 'rsssf:samoa05:63'): '' -> 'data entre 18 e 19/06 (a página dá só o intervalo)'
+     observacao ('2005', 'rsssf:samoa05:62'): '' -> 'data entre 18 e 19/06 (a página dá só o intervalo)'
+     observacao ('2002', 'rsssf:samoa02:84'): '' -> 'data entre 24 e 25/08 (a página dá só o intervalo)'
+  varreduras: 1 na base -> 1 no commit; novos 0:
+===== ncl-copa (16520fc98^ -> 16520fc98) =====
+total: edições 71 -> 71; jogos 549 -> 549; gols 2242 -> 2242; datas vazias 94 -> 94; fora da janela 0 -> 0
+  [partidas] linhas 549 -> 549; saíram 0; entraram 0; mudaram: observacao 37
+     observacao ('1999', 'rsssf:newcal99:196'): '' -> 'data entre 4 e 5/09 (a página dá só o intervalo)'
+     observacao ('1999', 'rsssf:newcal99:200'): '' -> 'data entre 25 e 26/09 (a página dá só o intervalo)'
+     observacao ('2002/03', 'rsssf:newcal03:335'): 'depois da prorrogação' -> 'depois da prorrogação; data entre 19 e 21/04 (a página dá só o intervalo)'
+     observacao ('1999', 'rsssf:newcal99:189'): '' -> 'data entre 4 e 5/09 (a página dá só o intervalo)'
+     observacao ('2002/03', 'rsssf:newcal03:363'): '' -> 'data entre 3 e 4/05 (a página dá só o intervalo)'
+     observacao ('2004/05', 'rsssf:newcal05:349'): '' -> 'data entre 26 e 27/03 (a página dá só o intervalo)'
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== sol-1 (16520fc98^ -> 16520fc98) =====
+total: edições 25 -> 25; jogos 1464 -> 1464; gols 5857 -> 5857; datas vazias 3 -> 8; fora da janela 0 -> 0
+  2016: vazias 0->3
+  2019/20: vazias 0->2
+  [partidas] linhas 1464 -> 1464; saíram 0; entraram 0; mudaram: data 5, observacao 5
+     data ('2016', 'rsssf:solom2017:116'): '2016-10-01' -> ''
+     data ('2016', 'rsssf:solom2017:115'): '2016-10-01' -> ''
+     data ('2016', 'rsssf:solom2017:114'): '2016-10-01' -> ''
+     data ('2019/20', 'rsssf:solom2020:115|ogol:7359311'): '2019-11-02' -> ''
+     data ('2019/20', 'rsssf:solom2020:116|ogol:7359312'): '2019-11-02' -> ''
+     observacao ('2016', 'rsssf:solom2017:116'): '' -> 'data entre 1 e 2/10 (a página dá só o intervalo)'
+     observacao ('2016', 'rsssf:solom2017:115'): '' -> 'data entre 1 e 2/10 (a página dá só o intervalo)'
+     observacao ('2016', 'rsssf:solom2017:114'): '' -> 'data entre 1 e 2/10 (a página dá só o intervalo)'
+     observacao ('2019/20', 'rsssf:solom2020:115|ogol:7359311'): '' -> 'data entre 2 e 3/11 (a página dá só o intervalo); o ogol dá 16/10/2019, fora do intervalo'
+     observacao ('2019/20', 'rsssf:solom2020:116|ogol:7359312'): '' -> 'data entre 2 e 3/11 (a página dá só o intervalo); o ogol dá 16/10/2019, fora do intervalo'
+  varreduras: 6 na base -> 6 no commit; novos 0:
+===== png-1 (16520fc98^ -> 16520fc98) =====
+total: edições 19 -> 19; jogos 1337 -> 1337; gols 4704 -> 4704; datas vazias 1 -> 3; fora da janela 0 -> 0
+  2009/10: vazias 0->2
+  [partidas] linhas 1337 -> 1337; saíram 0; entraram 0; mudaram: data 2, observacao 2
+     data ('2009/10', 'rsssf:png09:49'): '2009-11-14' -> ''
+     data ('2009/10', 'rsssf:png09:52'): '2009-11-14' -> ''
+     observacao ('2009/10', 'rsssf:png09:49'): '' -> 'data entre 14 e 15/11 (a página dá só o intervalo)'
+     observacao ('2009/10', 'rsssf:png09:52'): '' -> 'data entre 14 e 15/11 (a página dá só o intervalo)'
+  varreduras: 5 na base -> 5 no commit; novos 0:
+===== asa-1 (16520fc98^ -> 16520fc98) =====
+total: edições 30 -> 30; jogos 1068 -> 1068; gols 6336 -> 6336; datas vazias 1 -> 1; fora da janela 0 -> 0
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== van-1 (16520fc98^ -> 16520fc98) =====
+total: edições 16 -> 16; jogos 259 -> 259; gols 1230 -> 1230; datas vazias 0 -> 0; fora da janela 1 -> 1
+  varreduras: 0 na base -> 0 no commit; novos 0:
+===== van-2 (16520fc98^ -> 16520fc98) =====
+total: edições 17 -> 17; jogos 1067 -> 1067; gols 3386 -> 3386; datas vazias 8 -> 8; fora da janela 0 -> 0
+  varreduras: 0 na base -> 0 no commit; novos 0:

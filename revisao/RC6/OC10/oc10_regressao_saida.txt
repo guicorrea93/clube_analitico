@@ -1,0 +1,107 @@
+==================== tah-1
+edicoes.csv igual
+classificacao_final.csv igual
+fases.csv igual
+clubes.csv igual
+artilheiros.csv igual
+tabelas_publicadas.csv igual
+cartoes.csv igual
+partidas 2647 -> 2647 sumiram [] novas []
+campos mudados: {'data': 30, 'observacao': 22, 'mandante': 7, 'visitante': 7, 'gols_mandante': 5, 'gols_visitante': 5, 'fonte_id': 96}
+   ('fonte_id',) 93 ['2016-17-0002', '2016-17-0009', '2016-17-0014', '2016-17-0019', '2016-17-0021', '2016-17-0026']
+   ('data', 'observacao') 14 ['2002-03-0047', '2002-03-0048', '2002-03-0067', '2002-03-0068', '2016-17-0116', '2017-18-0020']
+   ('data',) 13 ['2020-21-0127', '2020-21-0128', '2020-21-0129', '2021-22-0121', '2021-22-0123', '2021-22-0124']
+   ('mandante', 'visitante', 'gols_mandante', 'gols_visitante', 'observacao') 5 ['2015-16-0029', '2016-17-0069', '2017-18-0066', '2017-18-0067', '2020-21-0037']
+   ('mandante', 'visitante', 'observacao') 2 ['2017-18-0022', '2020-21-0017']
+   ('data', 'fonte_id') 2 ['2021-22-0122', '2021-22-0132']
+   ('data', 'fonte_id', 'observacao') 1 ['2022-23-0066']
+trocou de jogo (par/temporada): []
+perdeu data: 4 [('2002-03-0047', '2003-02-27', 'data entre 27/02 e 01/03 (a página dá só o intervalo)'), ('2002-03-0048', '2003-02-27', 'data entre 27/02 e 01/03 (a página dá só o intervalo)'), ('2002-03-0067', '2003-02-27', 'data entre 27/02 e 01/03 (a página dá só o intervalo)'), ('2002-03-0068', '2003-02-27', 'data entre 27/02 e 01/03 (a página dá só o intervalo)')]
+mando invertido: 7
+    ('2015-16-0029', '2015-11-27', 'AS Aorai', 'AS Tefana', '2015-11-27') | placar novo 7 0 base 0 7
+    ('2016-17-0069', '2016-12-23', 'AS Arue', 'AS Manu-Ura', '2016-12-23') | placar novo 1 0 base 0 1
+    ('2017-18-0022', '2017-10-20', 'AS Taiarapu', 'Central Sport', '2017-10-20') | placar novo 2 2 base 2 2
+    ('2017-18-0066', '2018-01-19', 'Central Sport', 'AS Taiarapu', '2018-01-19') | placar novo 2 5 base 5 2
+    ('2017-18-0067', '2018-01-19', 'AS Aorai', 'AS Manu-Ura', '2018-01-19') | placar novo 5 2 base 2 5
+    ('2020-21-0017', '2020-10-24', 'AS Tefana', 'AS Taravao AC', '2020-10-24') | placar novo 1 1 base 1 1
+    ('2020-21-0037', '2021-02-19', 'AS Manu-Ura', 'AS Tefana', '2021-02-19') | placar novo 2 0 base 0 2
+  temporada 2002/03 jogos/gols/sem-data [86, 300, 63] -> [86, 300, 67]
+gols.csv 4428 -> 4996 {'RSSSF': 112, 'FTF': 4316} -> {'RSSSF': 112, 'FTF': 4884}
+acrescimo preenchido 0 -> 78 [('2024', 42), ('2022', 18), ('2023', 16)]
+gols não-FTF iguais? True sumiram 0 novos 0
+jogos com autores que não batem com o placar (FTF parcial ou lado errado): 0 []
+  conferencia 2016/17 {'gols_com_autor': ('431', '583')} 
+  conferencia 2017/18 {'gols_com_autor': ('607', '775')} 
+  conferencia 2018/19 {'gols_com_autor': ('605', '601')} 
+  conferencia 2021/22 {'gols_com_autor': ('523', '637')} 
+  conferencia 2022/23 {'gols_com_autor': ('316', '386')} 
+  conferencia 2023/24 {'gols_com_autor': ('298', '366')} 
+jogo repetido mesmo dia: []
+clube 2 jogos no mesmo dia: [('2002-05-17', 'AS Vénus'), ('2002-05-17', 'AS Pirae'), ('2006-06-03', 'AS Tefana')]
+==================== tah-2
+edicoes.csv igual
+classificacao_final.csv igual
+fases.csv igual
+clubes.csv igual
+artilheiros.csv igual
+tabelas_publicadas.csv igual
+cartoes.csv igual
+partidas 1995 -> 1995 sumiram [] novas []
+campos mudados: {}
+trocou de jogo (par/temporada): []
+perdeu data: 0 []
+mando invertido: 0
+gols.csv 4611 -> 4580 {'RSSSF': 169, 'FTF': 4442} -> {'RSSSF': 169, 'FTF': 4411}
+acrescimo preenchido 0 -> 21 [('2022', 6), ('2024', 6), ('2023', 5)]
+gols não-FTF iguais? True sumiram 0 novos 0
+jogos com autores que não batem com o placar (FTF parcial ou lado errado): 0 []
+  conferencia 2016/17 {'gols_com_autor': ('336', '332')} 
+  conferencia 2019/20 {'gols_com_autor': ('264', '248')} 
+  conferencia 2022/23 {'gols_com_autor': ('481', '473')} 
+  conferencia 2025/26 {'gols_com_autor': ('170', '167')} 
+jogo repetido mesmo dia: []
+clube 2 jogos no mesmo dia: []
+==================== tah-copa
+edicoes.csv igual
+classificacao_final.csv igual
+fases.csv igual
+clubes.csv igual
+artilheiros.csv igual
+tabelas_publicadas.csv igual
+cartoes.csv igual
+partidas 612 -> 612 sumiram [] novas []
+campos mudados: {'observacao': 15, 'mandante': 2, 'visitante': 2, 'gols_mandante': 2, 'gols_visitante': 2}
+   ('observacao',) 13 ['2003-0003', '2003-0004', '2003-0005', '2003-0006', '2003-0007', '2003-0008']
+   ('mandante', 'visitante', 'gols_mandante', 'gols_visitante', 'observacao') 2 ['2020-0017', '2020-0019']
+trocou de jogo (par/temporada): []
+perdeu data: 0 []
+mando invertido: 2
+    ('2020-0017', '2020-01-11', 'Central Sport', 'AS Mahitoa', '2020-01-11') | placar novo 1 11 base 11 1
+    ('2020-0019', '2020-02-19', 'AS Tiare Tahiti', 'AS Pirae', '2020-02-19') | placar novo 1 3 base 3 1
+gols.csv 967 -> 967 {'FTF': 967} -> {'FTF': 967}
+acrescimo preenchido 0 -> 17 [('2025', 7), ('2023', 5), ('2024', 5)]
+gols não-FTF iguais? True sumiram 0 novos 0
+jogos com autores que não batem com o placar (FTF parcial ou lado errado): 0 []
+jogo repetido mesmo dia: []
+clube 2 jogos no mesmo dia: []
+==================== nzl-1
+edicoes.csv igual
+classificacao_final.csv igual
+fases.csv igual
+clubes.csv igual
+artilheiros.csv igual
+tabelas_publicadas.csv igual
+cartoes.csv igual
+partidas 7849 -> 7849 sumiram [] novas []
+campos mudados: {'data': 10, 'observacao': 10}
+   ('data', 'observacao') 10 ['1997-98-0056', '1997-98-0057', '1997-98-0058', '1997-98-0059', '1997-98-0060', '1997-98-0081']
+trocou de jogo (par/temporada): []
+perdeu data: 10 [('1997-98-0056', '1998-01-31', 'data entre 31/01 e 01/02 (a página dá só o intervalo)'), ('1997-98-0057', '1998-01-31', 'data entre 31/01 e 01/02 (a página dá só o intervalo)'), ('1997-98-0058', '1998-01-31', 'data entre 31/01 e 01/02 (a página dá só o intervalo)'), ('1997-98-0059', '1998-01-31', 'data entre 31/01 e 01/02 (a página dá só o intervalo)'), ('1997-98-0060', '1998-01-31', 'data entre 31/01 e 01/02 (a página dá só o intervalo)'), ('1997-98-0081', '1998-02-28', 'data entre 28/02 e 01/03 (a página dá só o intervalo)'), ('1997-98-0082', '1998-02-28', 'data entre 28/02 e 01/03 (a página dá só o intervalo)'), ('1997-98-0083', '1998-02-28', 'data entre 28/02 e 01/03 (a página dá só o intervalo)'), ('1997-98-0084', '1998-02-28', 'data entre 28/02 e 01/03 (a página dá só o intervalo)'), ('1997-98-0085', '1998-02-28', 'data entre 28/02 e 01/03 (a página dá só o intervalo)')]
+mando invertido: 0
+  temporada 1997/98 jogos/gols/sem-data [112, 503, 91] -> [112, 503, 101]
+gols.csv 2894 -> 2894 {'RSSSF': 2894} -> {'RSSSF': 2894}
+acrescimo preenchido 15 -> 15 []
+gols não-FTF iguais? True sumiram 0 novos 0
+jogos com autores que não batem com o placar (FTF parcial ou lado errado): 0 []
+jogo repetido mesmo dia: []
+clube 2 jogos no mesmo dia: [('1999-08-08', 'Dunedin Technical')]
