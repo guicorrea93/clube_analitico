@@ -1,0 +1,5 @@
+bra-es-1	desequilibrado	NOVO	placar desconhecido: vitória do Rio Branco-ES (a página diz só quem venceu; conta como vitória sem gols, como o W.O.; apparently won by Rio Branco, reported 1-1; data entre 25/04 e 26/04 (a página dá só o intervalo)
+bra-pb-1	desequilibrado	NOVO	placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.; Cabo Branco won; interrupted with 8' left, Cabo Branco was winning (the table counts it
+bra-se-1	desequilibrado	NOVO	placar desconhecido: vitória do ADM (a página diz só quem venceu; conta como vitória sem gols, como o W.O.
+bra-se-1	desequilibrado	NOVO	placar desconhecido: vitória do Propriá (a página diz só quem venceu; conta como vitória sem gols, como o W.O.
+TOTAL {('espaco_(s)', 'A'): 29, ('espaco_(s)', 'B'): 0, ('desequilibrado', 'A'): 116, ('desequilibrado', 'B'): 112, (';;', 'A'): 0, (';;', 'B'): 0, ('( ou )', 'A'): 0, ('( ou )', 'B'): 0, ('fim ;:', 'A'): 6, ('fim ;:', 'B'): 6, ('; .', 'A'): 0, ('; .', 'B'): 0}

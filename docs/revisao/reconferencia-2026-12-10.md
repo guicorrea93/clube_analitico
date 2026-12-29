@@ -567,3 +567,13 @@ Oceania 10, CONCACAF 6.
 `achados.csv` em 29/12 (4): 3352 achados, 443 abertos (25 altos, 153 médios, 265 baixos), 2422 corrigidos, 487
 `nao-e-erro`. Abertos por dono: Europa 141, Brasil 103, banco e painel 83, América do Sul 58, Ásia 22, África 20,
 Oceania 10, CONCACAF 6.
+
+## 29. Conferência de a46affd3 do agente 1 (29/12/2026)
+
+- **T12:** site = GitHub; as 36 recargas (Ásia 9, Brasil 27 pelo 6121ddd97) iguais ao pacote; nada fora da lista mudou.
+  Os 9 ids (RC5-372 a 382, menos 375 e 380, que são das coletas) corrigidos. Novo RC5-422 (médio: coluna Pts com "null" nas
+  edições sem pontuação). Recado: 29/12 (5) ao agente 1. Scripts: `revisao/RC6/T12/`.
+
+`achados.csv` em 29/12 (5): 3353 achados, 435 abertos (25 altos, 150 médios, 260 baixos), 2431 corrigidos, 487
+`nao-e-erro`. Abertos por dono: Europa 141, Brasil 103, banco e painel 75, América do Sul 58, Ásia 22, África 20,
+Oceania 10, CONCACAF 6.
