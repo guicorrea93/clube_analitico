@@ -678,7 +678,7 @@ VIN;BEQ;Bequia;ilha
 VIN;MUS;Mustique;ilha
 MTQ;FDF;Fort-de-France;cidade
 KSA;WES;Região Ocidental (Hejaz: Jidá, Meca, Medina, Taif);região
-KSA;CEN;Região Central (Najd: Riad);região
+KSA;01;Província de Riad (Região Central do futebol, Najd);província
 KSA;04;Província Oriental;província
 JPN;01;Hokkaido;prefeitura
 JPN;THK;Tohoku;região

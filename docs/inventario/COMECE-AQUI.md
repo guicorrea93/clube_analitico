@@ -306,7 +306,8 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 5 (AFC), bloco 1: feito em 26/12/2026.** Falta a revisão das dúvidas.
+**Etapa 5 (AFC), bloco 1: feito em 26/12/2026.** No GitHub: 203ca9fed. A revisão das dúvidas está descrita no fim deste
+bloco.
 - Frentes (workflow `docs/inventario/workflow-afc-bloco1.js`, 7 buscas e 1 conferência): as continentais e internacionais
   da AFC (com as árabes da UAFA, pais MUNDO); Arábia Saudita; Japão; Coreia do Sul; Emirados e Catar; Irã; Tailândia e
   Malásia, na ordem do ranking de clubes da AFC (seção 3 de `coleta/comum-asia/COMECE-AQUI.md`). O bloco 2 começa pela
@@ -324,8 +325,16 @@ contas e acusa erro de JavaScript e rolagem lateral.
 - Decisões da junção, a conferência e as 103 dúvidas (79 das frentes, 13 da conferência e 11 de formato) em `duvidas.md`,
   "Etapa 5, AFC, bloco 1".
 
-**Próximo passo:** a revisão das dúvidas do bloco 1 da AFC (um revisor e um aplicador por frente, como na CONCACAF);
-depois, o bloco 2 da AFC; depois, a África (CAF), com o recado das Éliminatoires da zona Océan Indien.
+- **Revisão das dúvidas (26/12, revisor e aplicador por frente):** decisões em `afc-bloco1-decisoes.md`, resumo em
+  `duvidas.md`, "Revisão das dúvidas do bloco 1 da AFC". Total: 3.380 competições e 330 partes; o bloco 1 da AFC ficou com
+  134 competições e 15 partes (mais as 3 árabes, MUNDO). Saíram a Gulf Club Super Cup (sem edição jogada), duas repetidas
+  (a copa suplementar da liga coreana e a UAE Super League) e as Malaysian State Leagues (sem acesso). A AFC President's
+  Cup virou parte da AFC Challenge League (a AFC passou os dados em 24/05/2024). O Kor Royal Cup tailandês passou a liga
+  de divisão 1. Ficaram 2 ABERTA (reservas dos Emirados antes de 2012; divisões de acesso de Teerã).
+
+**Próximo passo:** o bloco 2 da AFC, na ordem do ranking: Austrália, Uzbequistão, China, Iraque, Jordânia, Vietnã,
+Singapura, Indonésia e os seguintes (recado: em Singapura e em Brunei, não listar a Borneo Cup nem a Sultan of Selangor
+Cup); depois, o bloco 3; depois, a África (CAF), com o recado das Éliminatoires da zona Océan Indien.
 
 **Etapa 4 (CONCACAF), bloco 2: feito em 26/12/2026.** No GitHub: 1282a4e00. A revisão das dúvidas está descrita no fim
 deste bloco. Com ela, a CONCACAF fica fechada.

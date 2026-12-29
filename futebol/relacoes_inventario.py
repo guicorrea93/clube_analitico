@@ -672,6 +672,12 @@ PARTES = {"BRA": [
      "Liga nacional de clubes de uma temporada só (1989/90); a RSSSF, a Wikipédia e o pacote irn-1 contam o título no "
      "campeonato iraniano.", True),
 ],
+    # revisão das dúvidas do bloco 1 da AFC (26/12/2026)
+    "AFC": [
+    ("", "AFC President's Cup", "AFC Challenge League",
+     "Os títulos de 2005 a 2014 contam como da AFC Challenge League: a AFC passou os dados da President's Cup a ela "
+     "(Comitê de Competições, 24/05/2024).", False),
+],
 }
 
 # turnos cujo pai não é a 1ª divisão da subdivisão (ou a 1ª nacional): (UF ou "", turno) -> nome do pai
@@ -694,4 +700,5 @@ PAI_DO_TURNO = {"BRA": {("RJ", "Taça Santos Dumont"): "Campeonato Carioca - Sé
                 "KOR": {("", "National Semi-professional Football League spring season"): "National Semi-professional Football League",
                         ("", "National Semi-professional Football League autumn season"): "National Semi-professional Football League",
                         ("", "Korea National League championship playoff"): "Korea National League",
-                        ("", "K5 League Championship"): "K5 League"}}
+                        ("", "K5 League Championship"): "K5 League",
+                        ("", "K3 League championship playoff"): "K3 League (2007-2019)"}}

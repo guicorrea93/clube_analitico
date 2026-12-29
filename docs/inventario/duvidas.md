@@ -2058,3 +2058,38 @@ Nenhuma repetida. Problemas de formato e casos a decidir (a revisão das dúvida
 - MAS: a Malaysia A3 Community League tem início 2018 pela página dela, mas a tabela da pirâmide põe a M5 League (a antecessora) em 2013-2018. A linha das ligas estaduais termina em 2017 para não se sobrepor - https://en.wikipedia.org/wiki/Malaysian_football_league_system
 - MAS/SGP/BRU: há duas competições internacionais que só juntam a Malásia e vizinhos e que a frente da AFC dificilmente veria, as duas de seleções estaduais: a Borneo Cup (Sabah, Sarawak e Brunei, extinta) e a Sultan of Selangor Cup (Selangor x Singapura, jogo anual com cara de amistoso). Não listei - https://en.wikipedia.org/wiki/Malaysian_football_league_system
 - Fora do ar ou endereço errado: rsssf.org/tablesm/maleichamp.html (404: endereço errado; o certo é tablesm/malaychamp.html, que abriu); en.wikipedia.org/wiki/Provincial_League_(Thailand) e Queen's_Cup_(Thailand) (404: os títulos certos são Thailand_Provincial_League e Queen's_Cup_(football)).
+
+### Revisão das dúvidas do bloco 1 da AFC (26/12/2026)
+
+Por frente, um revisor decidiu e um aplicador pôs as decisões no bruto (um workflow só). As decisões, uma por linha e com
+fonte, estão em `afc-bloco1-decisoes.md`, nesta pasta. O inventário foi de 3.383 para 3.380 competições, com 330 partes; o
+bloco 1 da AFC ficou com 134 competições e 15 partes (mais 3 linhas MUNDO, as árabes).
+- **Saíram:** a Gulf Club Super Cup (a 1ª edição, de 13/08/2026, foi adiada sem data: volta quando for jogada; a nota foi
+  para a Gulf Club Champions League); a Korean League Cup supplementary cup (repetida: a mesma copa da liga jogada duas
+  vezes no ano); a UAE Super League (repetida da UAE Super Cup, que passa a começar em 1989); as Malaysian State Leagues
+  (não davam acesso).
+- **Entraram:** o All Joseon Football Tournament (1921-1940, Coreia); o playoff da K3 League de 2007-2019 (turno, com o
+  pai à mão); as Prefectural Leagues do Japão como nível histórico (6º hoje).
+- **Partes novas:** a AFC President's Cup na AFC Challenge League (a AFC passou os dados dela à Challenge League em
+  24/05/2024). A AFC Cup e a ACL Two seguem numa linha só, e a ACL Elite desde 1967 também (a AFC integra os recordes).
+- **Tipo e nível:** o Kor Royal Cup tailandês (1916-1995) passa a liga de divisão 1, topo da série de taças reais com
+  acesso e descenso (a supercopa de 1996-2016 segue em linha própria); a Japanese Regional Football Champions League passa a
+  liga de divisão 5 (o torneio de acesso das 9 regionais); a Regional Leagues Division 2 do Japão e as ligas provinciais do
+  Irã ficam com divisão 6, pela regra dos níveis históricos (foram o 5º nível numa época).
+- **Renomeadas:** a Qatari Second Division virou Qatar Stars League 2 (nome desde 2026/27); o Qatar Combined Tournament,
+  Combined Tournament First and Second Level (nome da RSSSF).
+- **Cortes de período e datas:** a R League coreana só até 2011 (sub-23 em 2012 e de 2016 a 2022); a Thailand Provincial
+  League só em 2007-2008 (antes era de um órgão do governo, fora da FAT); a Thailand Amateur League só de 2016 a 2023; o
+  Ngor Royal Cup até 2005; a Saudi Federation Cup até 2009 (sub-23 com até 5 do time principal); o King's Cup desde 1966;
+  as ligas regionais sauditas com início (Ocidental 1957, Central 1961, Oriental 1962); a Arab Super Cup desde 1995; a
+  Qatar-UAE Challenge Shield e a Challenge Cup desde 2025.
+- **Mantidas:** a A3 Champions Cup, a ASEAN Club Championship de 2003 e a Mekong Club Championship (vagas pelo título;
+  um convidado ao lado dos campeões não faz um torneio de convite); a All Japan Senior Football Championship (alimenta a
+  pirâmide); as duas Japanese Super Cup separadas; a Iran Championship Cup (1957-1969) como liga de nível 1 à parte, que o
+  irn-1 não conta; a Azadegan League sem parte_de, só com a nota (como a Liga Leumit); a Qatar Stars League 3 (nenhuma
+  fonte dá limite de idade).
+- **Subdivisões:** a Região Central saudita passou do código CEN ao ISO 01 (Riad).
+- **Ficaram ABERTA (2):** a liga de reservas dos Emirados de antes de 2012 (fica fora até haver fonte de anos e de limite
+  de idade); as divisões de acesso da liga de Teerã (nenhuma fonte dá nome e anos).
+- **Recado para o bloco 2:** em Singapura e em Brunei, não listar a Borneo Cup nem a Sultan of Selangor Cup (decisão 20 da
+  frente Tailândia e Malásia).
