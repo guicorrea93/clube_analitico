@@ -95,7 +95,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 1968 | RSSSF + ogol | 12 | 94 (94) | 224 | 0 | 3 / 0 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1969 | RSSSF + ogol | 12 | 94 (94) | 237 | 0 | 2 / 0 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1970 | RSSSF + ogol | 12 | 94 (94) | 240 | 0 | 1 / 1 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1971 | RSSSF + ogol | 12 | 92 (92) | 194 | 0 | 2 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1971 | RSSSF + ogol | 12 | 92 (92) | 194 | 1 | 2 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1972 | RSSSF + ogol | 12 | 125 (125) | 253 | 0 | 4 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1973 | RSSSF + ogol | 12 | 114 (114) | 258 | 0 | 1 / 3 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF + ogol | 12 | 126 (125) | 272 | 0 | 3 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

@@ -1364,7 +1364,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-0055,1988,2º Turno,Grupo A,,1988-06-26,,Moto Club,Vitória do Mar,0,0,,,,,,,RSSSF Brasil,,,
 1988-0056,1988,2º Turno,Grupo A,,1988-06-30,,Vitória do Mar,Maranhão,1,0,,,,,,,RSSSF Brasil,,,
 1988-0057,1988,2º Turno,Grupo A,,1988-07-03,,Maranhão,Sampaio Corrêa,0,0,,,,,,,RSSSF Brasil,,,
-1988-0058,1988,2º Turno,Grupo A,,1988-07-03,,Vitória do Mar,Lago Verde,1,2,,,,,,,RSSSF Brasil,,[Jul 3] Tocantins won Expressinho   [postponed to ??/07],
+1988-0058,1988,2º Turno,Grupo A,,1988-07-03,,Vitória do Mar,Lago Verde,1,2,,,,,,,RSSSF Brasil,,[Jul 3] Tocantins won Expressinho,postponed to ??/07
 1988-0059,1988,2º Turno,Grupo A,,1988-07-06,,Maranhão,Moto Club,1,1,,,,,,,RSSSF Brasil,,,
 1988-0060,1988,2º Turno,Grupo A,,1988-07-10,,Sampaio Corrêa,Moto Club,0,0,,,,,,,RSSSF Brasil,,,
 1988-0061,1988,2º Turno,Grupo B,,1988-06-12,,Tupan,Tocantins-MA,1,0,,,,,,,RSSSF Brasil,,,
@@ -3510,7 +3510,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0093,2007,2º Turno,,9,2007-11-29,,Luminense,Maranhão,2,0,,,,,,,RSSSF Brasil,ogol:6487845,,
 2007-0094,2007,2º Turno,,9,2007-11-29,,Sampaio Corrêa,Imperatriz,1,0,,,,,,,RSSSF Brasil,ogol:6487846,,
 2007-0095,2007,2º Turno,,9,2007-11-29,,Nacional-MA,Moto Club,2,1,,,,,,,RSSSF Brasil,ogol:6487847,,
-2007-0096,2007,2º Turno,,9,2007-11-29,,Americano-MA,Bacabal,0,1,,,,,,,RSSSF Brasil,ogol:6487848,"[Esse jogo foi encerrado aos 10 minutos do 2º tempo, quando ainda estava 0-0 em razão da expulsão de 5 jogadores do Americano. A FMF decidir dar vitória ao Bacabal por 1-0.]",
+2007-0096,2007,2º Turno,,9,2007-11-29,,Americano-MA,Bacabal,0,1,,,,,,,RSSSF Brasil,ogol:6487848,,
 2007-0097,2007,2º Turno - Semifinal,,,2007-12-02,,Bacabal,Sampaio Corrêa,2,0,,,,,,,RSSSF Brasil,ogol:6487849,,
 2007-0098,2007,2º Turno - Semifinal,,,2007-12-02,,Maranhão,Chapadinha,2,0,,,,,,,RSSSF Brasil,ogol:6487850,,
 2007-0099,2007,2º Turno - Semifinal,,,2007-12-06,,Sampaio Corrêa,Bacabal,2,4,,,,,,,RSSSF Brasil,ogol:6487851,,
@@ -4340,7 +4340,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0008,2021,Primeira fase,,2,2021-02-25,19:00,Imperatriz,IAPE,1,2,,,,,,,RSSSF Brasil,ogol:7851654,,
 2021-0009,2021,Primeira fase,,3,2021-02-27,15:30,Bacabal,São José-MA,2,1,,,,,,,RSSSF Brasil,ogol:7851659,,
 2021-0010,2021,Primeira fase,,3,2021-03-01,15:30,IAPE,Moto Club,0,2,,,,,,,RSSSF Brasil,ogol:7851657,,
-2021-0011,2021,Primeira fase,,3,2021-03-01,16:00,Pinheiro-MA,Imperatriz,0,0,,,,,,,RSSSF Brasil,ogol:7851658,"[Mar 2] - originally Mar 1, delayed 1 day due to electrical issues at the stadium",
+2021-0011,2021,Primeira fase,,3,2021-03-01,16:00,Pinheiro-MA,Imperatriz,0,0,,,,,,,RSSSF Brasil,ogol:7851658,[Mar 2],"- originally Mar 1, delayed 1 day due to electrical issues at the stadium"
 2021-0012,2021,Primeira fase,,3,2021-03-03,15:30,Juventude-MA,Sampaio Corrêa,0,0,,,,,,,RSSSF Brasil,ogol:7851656,,
 2021-0013,2021,Primeira fase,,4,2021-03-08,15:30,São José-MA,IAPE,0,0,,,,,,,RSSSF Brasil,ogol:7851662,,
 2021-0014,2021,Primeira fase,,4,2021-03-09,15:30,Juventude-MA,Pinheiro-MA,2,0,,,,,,,RSSSF Brasil,ogol:7851663,,

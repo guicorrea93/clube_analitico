@@ -2744,96 +2744,96 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0046,Chapecoense,Roger,33,,normal,RSSSF
 2015-0047,Internacional-SC,Reinaldo,43,,normal,RSSSF
 2015-0047,Figueirense,Rafael Bastos,52,,normal,RSSSF
-2015-0048,Avaí,Anderson Lopes,45,,normal,RSSSF
-2015-0048,Avaí,Pablo,58,,normal,RSSSF
-2015-0049,Marcílio Dias,Athos,48,,normal,RSSSF
-2015-0050,Joinville,Fernando Viana,73,,normal,RSSSF
-2015-0050,Joinville,Wellington Saci,80,,normal,RSSSF
-2015-0050,Metropolitano,Trípodi,27,,normal,RSSSF
-2015-0051,Chapecoense,Ananias,69,,normal,RSSSF
-2015-0051,Chapecoense,Roger,81,,normal,RSSSF
-2015-0052,Metropolitano,Patrick,75,,normal,RSSSF
-2015-0052,Metropolitano,Thiago Silva,79,,normal,RSSSF
-2015-0053,Figueirense,Mazola,79,,normal,RSSSF
-2015-0053,Figueirense,Yago,87,,normal,RSSSF
-2015-0054,Internacional-SC,Valdo Bacabal,29,,normal,RSSSF
-2015-0054,Internacional-SC,Marcelinho Paraíba,40,,normal,RSSSF
-2015-0055,Guarani-SC,Vitinho,43,,normal,RSSSF
-2015-0055,Guarani-SC,Hegon,61,,normal,RSSSF
-2015-0055,Guarani-SC,Hegon,73,,normal,RSSSF
-2015-0055,Guarani-SC,Ildemar,74,,normal,RSSSF
-2015-0055,Guarani-SC,Thiago Silva,78,,normal,RSSSF
-2015-0055,Avaí,Marquinhos,38,,normal,RSSSF
-2015-0055,Avaí,Marquinhos,90,1,normal,RSSSF
-2015-0055,Avaí,Tinga,39,,normal,RSSSF
-2015-0057,Hermann Aichinger,Thiago Santana,21,,normal,RSSSF
-2015-0057,Hermann Aichinger,Jean Carlos,65,,normal,RSSSF
-2015-0057,Marcílio Dias,Mineiro,36,,normal,RSSSF
-2015-0058,Figueirense,Clayton,1,,normal,RSSSF
-2015-0058,Figueirense,Rafael Bastos,54,,normal,RSSSF
-2015-0058,Figueirense,Dudu,56,,normal,RSSSF
-2015-0058,Figueirense,Matheus,87,,normal,RSSSF
-2015-0059,Joinville,Fernando Viana,49,,normal,RSSSF
-2015-0060,Chapecoense,Roger,33,,normal,RSSSF
-2015-0061,Hermann Aichinger,Thiago Santana,35,,normal,RSSSF
-2015-0061,Hermann Aichinger,Thiago Santana,63,,normal,RSSSF
-2015-0061,Hermann Aichinger,Thiago Santana,75,,normal,RSSSF
-2015-0061,Guarani-SC,Michel,56,,normal,RSSSF
-2015-0062,Marcílio Dias,Leanderson,51,,normal,RSSSF
-2015-0062,Marcílio Dias,Schwenck,89,,normal,RSSSF
-2015-0062,Avaí,Antônio Carlos,17,,normal,RSSSF
-2015-0064,Figueirense,Clayton,71,,normal,RSSSF
-2015-0064,Figueirense,Clayton,83,,normal,RSSSF
-2015-0064,Chapecoense,Vilson,24,,normal,RSSSF
-2015-0065,Joinville,Kempes,30,,normal,RSSSF
-2015-0065,Joinville,Wellington Saci,67,,normal,RSSSF
-2015-0066,Internacional-SC,Marcelinho Paraíba,48,,normal,RSSSF
-2015-0066,Internacional-SC,Reinaldo,63,,normal,RSSSF
-2015-0067,Joinville,Kempes,70,,normal,RSSSF
-2015-0068,Avaí,Marquinhos,40,,normal,RSSSF
-2015-0068,Avaí,André Lima,53,,normal,RSSSF
-2015-0068,Avaí,André Lima,74,,normal,RSSSF
-2015-0069,Guarani-SC,Hegon,19,,normal,RSSSF
-2015-0069,Guarani-SC,Vitinho,26,,normal,RSSSF
-2015-0069,Guarani-SC,Vitinho,31,,normal,RSSSF
-2015-0070,Chapecoense,Hyoran,40,,normal,RSSSF
-2015-0070,Figueirense,Rafael Bastos,13,,normal,RSSSF
-2015-0071,Internacional-SC,Reinaldo,57,,normal,RSSSF
-2015-0071,Metropolitano,Trípodi,52,,normal,RSSSF
-2015-0072,Metropolitano,Neris,58,,normal,RSSSF
-2015-0072,Chapecoense,Roger,15,,normal,RSSSF
-2015-0072,Chapecoense,Roger,46,,penalti,RSSSF
-2015-0072,Chapecoense,Willian Barbio,90,2,normal,RSSSF
-2015-0073,Figueirense,França,1,,normal,RSSSF
-2015-0074,Joinville,William Popp,58,,normal,RSSSF
-2015-0074,Joinville,Kempes,60,,normal,RSSSF
-2015-0074,Internacional-SC,Parrudo,65,,normal,RSSSF
-2015-0075,Avaí,Renan Oliveira,10,,normal,RSSSF
-2015-0075,Avaí,Jéci,65,,normal,RSSSF
-2015-0075,Avaí,André Lima,73,,normal,RSSSF
-2015-0075,Avaí,Roberto,88,,normal,RSSSF
-2015-0076,Marcílio Dias,Soares,83,,normal,RSSSF
-2015-0076,Hermann Aichinger,Rodrigo Milanez,21,,normal,RSSSF
-2015-0076,Hermann Aichinger,Thiago Santana,49,,normal,RSSSF
-2015-0076,Hermann Aichinger,Thiago Santana,63,,normal,RSSSF
-2015-0076,Hermann Aichinger,Jean Carlos,67,,normal,RSSSF
-2015-0077,Internacional-SC,Reinaldo,50,,normal,RSSSF
-2015-0077,Internacional-SC,Gustavo,90,2,normal,RSSSF
-2015-0078,Joinville,Tiago Luís,7,,normal,RSSSF
-2015-0078,Joinville,Welinton Junior,28,,normal,RSSSF
-2015-0079,Figueirense,Clayton,87,,normal,RSSSF
-2015-0080,Guarani-SC,Vitinho,32,,normal,RSSSF
-2015-0082,Joinville,Alef,1,,normal,RSSSF
-2015-0082,Joinville,Rogerio,7,,normal,RSSSF
-2015-0082,Joinville,Marcelo Costa,68,,normal,RSSSF
-2015-0082,Figueirense,Clayton,12,,normal,RSSSF
-2015-0083,Internacional-SC,Gustavo,37,,normal,RSSSF
-2015-0083,Internacional-SC,Chico,83,,normal,RSSSF
-2015-0083,Chapecoense,Gil,64,,normal,RSSSF
-2015-0084,Criciúma,Jefferson,53,,normal,RSSSF
-2015-0086,Chapecoense,Willian Barbio,76,,normal,RSSSF
-2015-0087,Figueirense,Marcão,38,,normal,RSSSF
-2015-0087,Figueirense,Jean Deretti,39,,normal,RSSSF
+2015-0048,Joinville,Fernando Viana,73,,normal,RSSSF
+2015-0048,Joinville,Wellington Saci,80,,normal,RSSSF
+2015-0048,Metropolitano,Trípodi,27,,normal,RSSSF
+2015-0049,Chapecoense,Ananias,69,,normal,RSSSF
+2015-0049,Chapecoense,Roger,81,,normal,RSSSF
+2015-0050,Metropolitano,Patrick,75,,normal,RSSSF
+2015-0050,Metropolitano,Thiago Silva,79,,normal,RSSSF
+2015-0051,Figueirense,Mazola,79,,normal,RSSSF
+2015-0051,Figueirense,Yago,87,,normal,RSSSF
+2015-0052,Internacional-SC,Valdo Bacabal,29,,normal,RSSSF
+2015-0052,Internacional-SC,Marcelinho Paraíba,40,,normal,RSSSF
+2015-0054,Figueirense,Clayton,1,,normal,RSSSF
+2015-0054,Figueirense,Rafael Bastos,54,,normal,RSSSF
+2015-0054,Figueirense,Dudu,56,,normal,RSSSF
+2015-0054,Figueirense,Matheus,87,,normal,RSSSF
+2015-0055,Joinville,Fernando Viana,49,,normal,RSSSF
+2015-0056,Chapecoense,Roger,33,,normal,RSSSF
+2015-0058,Figueirense,Clayton,71,,normal,RSSSF
+2015-0058,Figueirense,Clayton,83,,normal,RSSSF
+2015-0058,Chapecoense,Vilson,24,,normal,RSSSF
+2015-0059,Joinville,Kempes,30,,normal,RSSSF
+2015-0059,Joinville,Wellington Saci,67,,normal,RSSSF
+2015-0060,Internacional-SC,Marcelinho Paraíba,48,,normal,RSSSF
+2015-0060,Internacional-SC,Reinaldo,63,,normal,RSSSF
+2015-0061,Joinville,Kempes,70,,normal,RSSSF
+2015-0062,Chapecoense,Hyoran,40,,normal,RSSSF
+2015-0062,Figueirense,Rafael Bastos,13,,normal,RSSSF
+2015-0063,Internacional-SC,Reinaldo,57,,normal,RSSSF
+2015-0063,Metropolitano,Trípodi,52,,normal,RSSSF
+2015-0064,Metropolitano,Neris,58,,normal,RSSSF
+2015-0064,Chapecoense,Roger,15,,normal,RSSSF
+2015-0064,Chapecoense,Roger,46,,penalti,RSSSF
+2015-0064,Chapecoense,Willian Barbio,90,2,normal,RSSSF
+2015-0065,Figueirense,França,1,,normal,RSSSF
+2015-0066,Joinville,William Popp,58,,normal,RSSSF
+2015-0066,Joinville,Kempes,60,,normal,RSSSF
+2015-0066,Internacional-SC,Parrudo,65,,normal,RSSSF
+2015-0067,Internacional-SC,Reinaldo,50,,normal,RSSSF
+2015-0067,Internacional-SC,Gustavo,90,2,normal,RSSSF
+2015-0068,Joinville,Tiago Luís,7,,normal,RSSSF
+2015-0068,Joinville,Welinton Junior,28,,normal,RSSSF
+2015-0069,Figueirense,Clayton,87,,normal,RSSSF
+2015-0070,Joinville,Alef,1,,normal,RSSSF
+2015-0070,Joinville,Rogerio,7,,normal,RSSSF
+2015-0070,Joinville,Marcelo Costa,68,,normal,RSSSF
+2015-0070,Figueirense,Clayton,12,,normal,RSSSF
+2015-0071,Internacional-SC,Gustavo,37,,normal,RSSSF
+2015-0071,Internacional-SC,Chico,83,,normal,RSSSF
+2015-0071,Chapecoense,Gil,64,,normal,RSSSF
+2015-0072,Criciúma,Jefferson,53,,normal,RSSSF
+2015-0074,Chapecoense,Willian Barbio,76,,normal,RSSSF
+2015-0075,Figueirense,Marcão,38,,normal,RSSSF
+2015-0075,Figueirense,Jean Deretti,39,,normal,RSSSF
+2015-0076,Avaí,Anderson Lopes,45,,normal,RSSSF
+2015-0076,Avaí,Pablo,58,,normal,RSSSF
+2015-0077,Marcílio Dias,Athos,48,,normal,RSSSF
+2015-0078,Guarani-SC,Vitinho,43,,normal,RSSSF
+2015-0078,Guarani-SC,Hegon,61,,normal,RSSSF
+2015-0078,Guarani-SC,Hegon,73,,normal,RSSSF
+2015-0078,Guarani-SC,Ildemar,74,,normal,RSSSF
+2015-0078,Guarani-SC,Thiago Silva,78,,normal,RSSSF
+2015-0078,Avaí,Marquinhos,38,,normal,RSSSF
+2015-0078,Avaí,Marquinhos,90,1,normal,RSSSF
+2015-0078,Avaí,Tinga,39,,normal,RSSSF
+2015-0079,Hermann Aichinger,Thiago Santana,21,,normal,RSSSF
+2015-0079,Hermann Aichinger,Jean Carlos,65,,normal,RSSSF
+2015-0079,Marcílio Dias,Mineiro,36,,normal,RSSSF
+2015-0080,Hermann Aichinger,Thiago Santana,35,,normal,RSSSF
+2015-0080,Hermann Aichinger,Thiago Santana,63,,normal,RSSSF
+2015-0080,Hermann Aichinger,Thiago Santana,75,,normal,RSSSF
+2015-0080,Guarani-SC,Michel,56,,normal,RSSSF
+2015-0081,Marcílio Dias,Leanderson,51,,normal,RSSSF
+2015-0081,Marcílio Dias,Schwenck,89,,normal,RSSSF
+2015-0081,Avaí,Antônio Carlos,17,,normal,RSSSF
+2015-0082,Avaí,Marquinhos,40,,normal,RSSSF
+2015-0082,Avaí,André Lima,53,,normal,RSSSF
+2015-0082,Avaí,André Lima,74,,normal,RSSSF
+2015-0083,Guarani-SC,Hegon,19,,normal,RSSSF
+2015-0083,Guarani-SC,Vitinho,26,,normal,RSSSF
+2015-0083,Guarani-SC,Vitinho,31,,normal,RSSSF
+2015-0084,Avaí,Renan Oliveira,10,,normal,RSSSF
+2015-0084,Avaí,Jéci,65,,normal,RSSSF
+2015-0084,Avaí,André Lima,73,,normal,RSSSF
+2015-0084,Avaí,Roberto,88,,normal,RSSSF
+2015-0085,Marcílio Dias,Soares,83,,normal,RSSSF
+2015-0085,Hermann Aichinger,Rodrigo Milanez,21,,normal,RSSSF
+2015-0085,Hermann Aichinger,Thiago Santana,49,,normal,RSSSF
+2015-0085,Hermann Aichinger,Thiago Santana,63,,normal,RSSSF
+2015-0085,Hermann Aichinger,Jean Carlos,67,,normal,RSSSF
+2015-0086,Guarani-SC,Vitinho,32,,normal,RSSSF
 2016-0001,Chapecoense,Cristian,25,,contra,RSSSF
 2016-0001,Chapecoense,Bruno Rangel,30,,normal,RSSSF
 2016-0001,Internacional-SC,Gustavo,63,,normal,RSSSF
@@ -3965,6 +3965,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0069,Marcílio Dias,David Batista,20,,normal,RSSSF
 2021-0070,Brusque,Thiago Alagoano,78,,normal,RSSSF
 2021-0071,Marcílio Dias,Wallace,53,,normal,RSSSF
+2021-0072,Avaí,Edilson,34,,penalti,RSSSF
+2021-0072,Avaí,Matheus Lucas,82,,normal,RSSSF
+2021-0072,Próspera,Lucas Sebastian,58,,normal,RSSSF
 2021-0074,Figueirense,Tiago Coser,13,,contra,RSSSF
 2021-0074,Figueirense,Breno,20,,normal,RSSSF
 2021-0074,Figueirense,Giva,26,,normal,RSSSF

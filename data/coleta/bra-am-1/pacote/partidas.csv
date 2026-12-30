@@ -1891,7 +1891,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1995-0029,1995,2º Turno,,,1995-07-08,,Fast-AM,Rio Negro-AM,0,2,,,,,,,RSSSF Brasil,ogol:4998503,,
 1995-0030,1995,2º Turno,,,1995-07-09,,Nacional-AM,Princesa,0,0,,,,,,,RSSSF Brasil,ogol:4998504,,
 1995-0031,1995,Final,,,1995-07-16,,Princesa,Nacional-AM,1,1,,,,,,,RSSSF Brasil,ogol:4998505,,
-1995-0032,1995,Final,,,1995-07-22,,Nacional-AM,Princesa,0,0,,,,,,,RSSSF Brasil,ogol:4998506,[Nacional wins due to have scored one goal away],
+1995-0032,1995,Final,,,1995-07-22,,Nacional-AM,Princesa,0,0,,,,,,,RSSSF Brasil,ogol:4998506,,Nacional wins due to have scored one goal away
 1996-0001,1996,Primeira fase,,1,1996-03-31,,Nacional-AM,Cliper,1,1,,,,,,,RSSSF Brasil,ogol:4998508,,
 1996-0002,1996,Primeira fase,,1,1996-03-31,,Sul América,Libermorro,1,1,,,,,,,RSSSF Brasil,ogol:4998509,,
 1996-0003,1996,Primeira fase,,1,1996-03-31,,Rio Negro-AM,Fast-AM,0,1,,,,,,,RSSSF Brasil,ogol:4998510,,
@@ -3614,8 +3614,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0046,2023,Semifinal,,,2023-04-01,16:30,Amazonas,Nacional-AM,0,0,,,,,,,RSSSF Brasil,ogol:9326090,,
 2023-0047,2023,Semifinal,,,2023-04-02,16:30,Princesa,Manauara EC,1,3,,,,,,,RSSSF Brasil,ogol:9326089,,
 2023-0048,2023,Semifinal,,,2023-04-08,16:30,Manauara EC,Princesa,3,0,,,,,,,RSSSF Brasil,ogol:9326091,,
-2023-0049,2023,Final,,,2023-04-15,16:30,Manauara EC,Amazonas,0,0,,,,,,,RSSSF Brasil,ogol:9343712,[Apr 23] [3],
-2023-0050,2023,Final,,,2023-04-23,11:00,Amazonas,Manauara EC,1,0,,,,,,,RSSSF Brasil,ogol:9343713,"[Luan Santos 71’] [3] Match originally scheduled for Saturday (22), but moved to Sunday (23) at 10am due to heavy rains in Manaus",
+2023-0049,2023,Final,,,2023-04-15,16:30,Manauara EC,Amazonas,0,0,,,,,,,RSSSF Brasil,ogol:9343712,[Apr 23],
+2023-0050,2023,Final,,,2023-04-23,11:00,Amazonas,Manauara EC,1,0,,,,,,,RSSSF Brasil,ogol:9343713,,"Match originally scheduled for Saturday (22), but moved to Sunday (23) at 10am due to heavy rains in Manaus"
 2024-0001,2024,Primeira fase,,1,2024-01-19,19:30,Princesa,Alvorada-AM,2,0,,,,Gilbertão (AM),,,RSSSF Brasil,ogol:9838772,,
 2024-0002,2024,Primeira fase,,1,2024-01-20,15:30,Nacional-AM,São Raimundo,2,2,,,,Colina,,,RSSSF Brasil,ogol:9838773,,
 2024-0003,2024,Primeira fase,,1,2024-01-20,19:30,Parintins FC,Operário-AM,2,0,,,,Chicão,,,RSSSF Brasil,ogol:9838774,,

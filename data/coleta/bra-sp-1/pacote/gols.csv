@@ -3929,11 +3929,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0029,Comercial-RP,Rodrigo Jesus,,,normal,RSSSF
 2014-0029,Comercial-RP,Marcelo Toscano,,,normal,RSSSF
 2014-0030,Osasco Audax,Thiago Silvy,,,normal,RSSSF
-2014-0032,Paulista,David,,,normal,RSSSF
-2014-0032,Paulista,David,,,normal,RSSSF
-2014-0032,Ituano,Anderson Sales,,,normal,RSSSF
-2014-0032,Ituano,Rafael Silva,,,normal,RSSSF
-2014-0032,Ituano,Gian,,,contra,RSSSF
 2014-0034,Portuguesa,Giovanni,,,normal,RSSSF
 2014-0034,Botafogo-SP,Mike,,,normal,RSSSF
 2014-0034,Botafogo-SP,Wellington Bruno,,,normal,RSSSF
@@ -4024,8 +4019,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0063,São Paulo,Rogério Ceni,,,normal,RSSSF
 2014-0064,Palmeiras,Mendieta,,,normal,RSSSF
 2014-0064,Osasco Audax,Denilson,,,normal,RSSSF
-2014-0066,Mogi Mirim,Mirita,,,normal,RSSSF
-2014-0066,Corinthians,Mirita,,,contra,RSSSF
 2014-0067,Paulista,David,,,normal,RSSSF
 2014-0067,Penapolense,Alexandro,,,normal,RSSSF
 2014-0067,Penapolense,Alexandro,,,normal,RSSSF
@@ -5341,8 +5334,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0034,Ponte Preta,Igor,20,,normal,RSSSF
 2018-0035,São Paulo,Diego Souza,5,,normal,RSSSF
 2018-0035,São Paulo,Cueva,38,,normal,RSSSF
-2018-0036,Red Bull Bragantino II,Claudinho,29,,normal,RSSSF
-2018-0036,Bragantino,Matheus,19,,normal,RSSSF
 2018-0038,Corinthians,Pedro Henrique,40,,normal,RSSSF
 2018-0039,Mirassol,Marlon Farias,36,,normal,RSSSF
 2018-0039,Mirassol,Zé Roberto,31,,normal,RSSSF
@@ -5365,8 +5356,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0062,Novorizontino,Juninho,12,,normal,RSSSF
 2018-0062,Novorizontino,Leandro Silva,17,,normal,RSSSF
 2018-0062,Novorizontino,Franci,44,,normal,RSSSF
-2018-0065,Corinthians,Rodriguinho,39,,normal,RSSSF
-2018-0065,Corinthians,Clayson,38,,normal,RSSSF
 2018-0069,Santos,Gabriel Barbosa,29,,normal,RSSSF
 2018-0069,Santos,Eduardo Sasha,42,,normal,RSSSF
 2018-0070,Mirassol,André Luis,37,,normal,RSSSF
@@ -6800,9 +6789,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0026,Bragantino,Lucas Evangelista,8,,normal,RSSSF
 2025-0026,Corinthians,Talles Magno,49,,normal,RSSSF
 2025-0026,Corinthians,Pedro Raul,78,,normal,RSSSF
-2025-0027,Santos,Guilherme,45,2,normal,RSSSF
-2025-0027,Santos,Guilherme,85,,normal,RSSSF
-2025-0027,Mirassol,Iuri Castilho,90,5,penalti,RSSSF
 2025-0028,Portuguesa,Cristiano,21,,penalti,RSSSF
 2025-0028,Portuguesa,Maceió,31,,normal,RSSSF
 2025-0028,Novorizontino,Pedro Balotelli,46,,normal,RSSSF

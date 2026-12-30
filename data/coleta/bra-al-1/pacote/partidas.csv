@@ -618,7 +618,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1983-0109,1983,Fase final,,1,1983-06-26,,CSE,CSA,2,0,,,,,,,RSSSF Brasil,,,
 1983-0110,1983,Fase final,,1,1983-06-26,,CRB,ASA,2,0,,,,,,,RSSSF Brasil,,,
 1983-0111,1983,Fase final,,2,1983-06-29,,CRB,CSE,1,0,,,,,,,RSSSF Brasil,,,
-1983-0112,1983,Fase final,,2,1983-06-29,,ASA,CSA,0,0,,,,,,,RSSSF Brasil,,[stopped at 45' due to power failure] [jogo interrompido no intervalo por falta de energia],
+1983-0112,1983,Fase final,,2,1983-06-29,,ASA,CSA,0,0,,,,,,,RSSSF Brasil,,[jogo interrompido no intervalo por falta de energia],stopped at 45' due to power failure
 1983-0113,1983,Fase final,,3,1983-07-03,,ASA,CSE,1,1,,,,,,,RSSSF Brasil,,,
 1983-0114,1983,Fase final,,3,1983-07-03,,CRB,CSA,1,0,,,,,,,RSSSF Brasil,,,
 1983-0115,1983,Fase final,,1,1983-08-25,,CSA,CSE,0,0,,,,,,,RSSSF Brasil,,,
@@ -945,7 +945,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-0039,1988,1º Turno,,,1988-07-10,,CRB,Cruzeiro-AL,3,1,,,,,,,RSSSF Brasil,,,
 1988-0040,1988,1º Turno,,,1988-07-10,,Comercial-AL,Ferroviário-AL,3,3,,,,,,,RSSSF Brasil,,,
 1988-0041,1988,1º Turno,,,1988-07-17,,Penedense,ASA,1,1,,,,,,,RSSSF Brasil,,,
-1988-0042,1988,1º Turno,,,1988-07-17,,Cruzeiro-AL,Ferroviário-AL,1,2,,,,,,,RSSSF Brasil,,[Matches postponed from 17/07 due to rain],
+1988-0042,1988,1º Turno,,,1988-07-17,,Cruzeiro-AL,Ferroviário-AL,1,2,,,,,,,RSSSF Brasil,,,Matches postponed from 17/07 due to rain
 1988-0043,1988,1º Turno,,,1988-07-23,,ASA,Ferroviário-AL,1,1,,,,,,,RSSSF Brasil,,,
 1988-0044,1988,1º Turno,,,1988-07-23,,CSE,Cruzeiro-AL,2,0,,,,,,,RSSSF Brasil,,,
 1988-0045,1988,1º Turno,,,1988-07-23,,CRB,Penedense,2,2,,,,,,,RSSSF Brasil,,,
@@ -3425,7 +3425,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0003,2016,Primeira fase,,1,2016-01-24,17:00,Ipanema-AL,ASA,1,2,,,,,,,RSSSF Brasil,ogol:4859782,,
 2016-0004,2016,Primeira fase,,1,2016-01-24,17:00,Santa Rita,Sporting FC,1,1,,,,,,,RSSSF Brasil,ogol:4859783,,
 2016-0005,2016,Primeira fase,,1,2016-01-24,17:00,Penedense,CSA,0,3,,,,,,,RSSSF Brasil,ogol:4859784,,"jogo em Gerson Amaral, Coruripe"
-2016-0006,2016,Primeira fase,,2,2016-01-27,17:00,Sporting FC,Coruripe,3,1,,,,,,,RSSSF Brasil,ogol:4859786,"[Paulinho 14', Nado 45', Etinho 77'; Igor 87']         [played in Olival Elias, Boca da Mata]",
+2016-0006,2016,Primeira fase,,2,2016-01-27,17:00,Sporting FC,Coruripe,3,1,,,,,,,RSSSF Brasil,ogol:4859786,,"jogo em Olival Elias, Boca da Mata"
 2016-0007,2016,Primeira fase,,2,2016-01-27,21:30,CSA,Ipanema-AL,4,0,,,,,,,RSSSF Brasil,ogol:4859787,,
 2016-0008,2016,Primeira fase,,2,2016-01-27,21:30,Murici,Santa Rita,0,1,,,,,,,RSSSF Brasil,ogol:4859788,,
 2016-0009,2016,Primeira fase,,2,2016-01-27,21:30,CSE,Penedense,1,2,,,,,,,RSSSF Brasil,ogol:4859789,,

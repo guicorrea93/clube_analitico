@@ -638,7 +638,10 @@ def juntar_ogol(ano: int, partidas: list[Partida], og: list[dict], tabs: list[tu
                 log.append(f"{ano}: placar corrigido pelo ogol — {nome(p.mandante)} x {nome(p.visitante)} ({p.data}): "
                            f"RSSSF {p.gm}-{p.gv}, ogol {alt[0]}-{alt[1]}; fica o do ogol, que fecha com a tabela publicada")
                 p.obs = (p.obs + "; " if p.obs else "") + f"placar da RSSSF {p.gm}-{p.gv} corrigido pelo ogol (fecha com a tabela publicada)"
+                invertido = alt == (p.gv, p.gm)
                 p.gm, p.gv = alt
+                if invertido and p.gols:   # placar invertido na página: os autores trocam de lado (2011, o Joabio; RC5-508)
+                    p.gols = [{**g, "lado": "visitante" if g.get("lado") == "mandante" else "mandante"} for g in p.gols]
                 if p.gols and len(p.gols) != p.gm + p.gv:
                     p.gols = []
             else:

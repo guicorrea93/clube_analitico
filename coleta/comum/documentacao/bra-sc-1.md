@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 102, de 1924 a 2026; sem nenhum jogo: 1925, 1926, 1928, 1933, 1934, 1943, 1945.
-- **Jogos:** 10376; **gols:** 25919; **gols com autor:** 4194 (16%); **cartões:** 0.
+- **Jogos:** 10376; **gols:** 25919; **gols com autor:** 4197 (16%); **cartões:** 0.
 - **Clubes:** 125; **artilheiros:** 79 temporadas com artilheiro (95 linhas, com empates).
 - **Classificação final:** 95 temporadas; **rodada a rodada:** 22 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1212 linhas.
@@ -43,7 +43,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 2036 | 100% | 0% | 30% | 0% | 0% | 0% | 2% | 0.0 |
 | 2000s | 1116 | 100% | 15% | 96% | 0% | 0% | 11% | 25% | 0.0 |
 | 2010s | 934 | 100% | 99% | 94% | 0% | 0% | 0% | 53% | 0.0 |
-| 2020s | 526 | 100% | 100% | 64% | 14% | 14% | 0% | 44% | 0.0 |
+| 2020s | 526 | 100% | 100% | 64% | 14% | 14% | 0% | 45% | 0.0 |
 
 **Fonte de cada jogo:** RSSSF Brasil: 6903; Futebol Nacional: 3336; ogol: 137.
 
@@ -183,7 +183,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2010 a 2011: pontos corridos
 - 2012 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Final (51); Primeira fase (47); Semifinal (35); Segunda fase (34); Fase final (31); 1º Turno (24); 2º Turno (23); Fase preliminar (13); Fase única (10); Quartas de final (10); 3º Turno (7); Terceira fase (7); Fase regional (5); 2º Turno - Semifinal (5); 2º Turno - Final (5); 1º Turno - Semifinal (4); 1º Turno - Fase final (3); Repescagem (3); Turnos - Semifinal (3); Turnos - Final (3); 1º Turno - Final (3); 3º Turno - Semifinal (3); 3º Turno - Final (3); Torneio de rebaixamento (3); Torneio extra (3); Primeira fase - Final (2); 1º Turno - Segunda fase (2); 2º Turno - Quartas de final (2); 3º Turno - Quartas de final (2); Fase regional - Segunda fase (1); Primeira fase - Desempate (1); Desempate do ponto extra (1); Quarta fase (1); Turnos - Segunda fase (1); Desempate da vaga (1); 1º Turno - Disputa do 3º lugar (1); 2º Turno - Disputa do 3º lugar (1); 2º Turno - Segunda fase (1); Segunda fase - Desempate (1); Terceira fase - Final (1); Fase classificatória (1).
+**Fases que aparecem** (número de temporadas): Final (51); Primeira fase (47); Semifinal (35); Segunda fase (34); Fase final (31); 1º Turno (24); 2º Turno (23); Fase preliminar (13); Fase única (10); Quartas de final (10); 3º Turno (7); Terceira fase (7); Fase regional (5); 2º Turno - Semifinal (5); 2º Turno - Final (5); 1º Turno - Semifinal (4); Torneio de rebaixamento (4); 1º Turno - Fase final (3); Repescagem (3); Turnos - Semifinal (3); Turnos - Final (3); 1º Turno - Final (3); 3º Turno - Semifinal (3); 3º Turno - Final (3); Torneio extra (3); Primeira fase - Final (2); 1º Turno - Segunda fase (2); 2º Turno - Quartas de final (2); 3º Turno - Quartas de final (2); Fase regional - Segunda fase (1); Primeira fase - Desempate (1); Desempate do ponto extra (1); Quarta fase (1); Turnos - Segunda fase (1); Desempate da vaga (1); 1º Turno - Disputa do 3º lugar (1); 2º Turno - Disputa do 3º lugar (1); 2º Turno - Segunda fase (1); Segunda fase - Desempate (1); Terceira fase - Final (1); Fase classificatória (1).
 
 **Observações das edições:**
 
@@ -273,6 +273,7 @@ Registradas nos módulos de `coleta/bra-sc-1/`; cada uma também aparece no rela
 
 ### Fases da página renomeadas (por temporada) (`rsssf_sc1.FASE_ANO`)
 
+- **2015:** Second Phase - Hexagonal → Segunda fase; Second Phase - Quadrangular do Rebaixamento → Torneio de rebaixamento
 - **1930:** Fase → Primeira fase
 - **1935:** Turno: Returno → Primeira fase
 - **1956:** Decision → Final

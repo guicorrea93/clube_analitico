@@ -4465,7 +4465,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0001,Floresta-CE,Deysinho,45,2,normal,RSSSF
 2021-0002,Novorizontino,Felipe Neguinho,13,,normal,RSSSF
 2021-0004,Criciúma,Dudu,71,,normal,RSSSF
-2021-0005,Tombense,[og] Israel,6,,normal,RSSSF
+2021-0005,Tombense,og] Israel,6,,normal,RSSSF
 2021-0005,Paysandu,Bruno Paulista,90,1,normal,RSSSF
 2021-0006,Altos,Manoel Cristiano,30,,normal,RSSSF
 2021-0006,Altos,Manoel Cristiano,48,,normal,RSSSF
@@ -4475,14 +4475,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0008,Botafogo-SP,Neto,76,,normal,RSSSF
 2021-0009,Ypiranga-RS,Mikael,22,,normal,RSSSF
 2021-0009,Ypiranga-RS,Revson,75,,normal,RSSSF
-2021-0010,Ituano,Tiago Marques,65,,normal,RSSSF
-2021-0010,Novorizontino,Douglas Baggio,6,,normal,RSSSF
-2021-0010,Novorizontino,Guilherme Queiroz,42,,normal,RSSSF
-2021-0010,Novorizontino,Guilherme Queiroz,45,,normal,RSSSF
-2021-0010,Novorizontino,[og] Leonardo,67,,normal,RSSSF
 2021-0011,Ferroviário-CE,Gabriel Silva,45,,normal,RSSSF
 2021-0012,Figueirense,Bruno,6,,normal,RSSSF
-2021-0014,Mirassol,[og] Andre,52,,normal,RSSSF
+2021-0014,Mirassol,og] Andre,52,,normal,RSSSF
 2021-0014,Ypiranga-RS,Mikael,2,,normal,RSSSF
 2021-0014,Ypiranga-RS,Quirino,45,1,normal,RSSSF
 2021-0015,Botafogo-SP,Neto,25,,normal,RSSSF
@@ -4502,8 +4497,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0023,Mirassol,Giovani,32,,normal,RSSSF
 2021-0023,Mirassol,Giovani,41,,normal,RSSSF
 2021-0023,Mirassol,Macena,83,,normal,RSSSF
-2021-0024,Paysandu,Marlon,22,,normal,RSSSF
-2021-0024,Paysandu,[og] Gedeilson,31,,normal,RSSSF
 2021-0025,Tombense,David,36,,normal,RSSSF
 2021-0025,Tombense,Everton,67,,normal,RSSSF
 2021-0025,Altos,Manoel Cristiano,35,,normal,RSSSF
@@ -4549,7 +4542,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0044,Manaus FC,Gabriel Davis,22,,normal,RSSSF
 2021-0044,Manaus FC,Vanilson,77,,normal,RSSSF
 2021-0044,Tombense,Everton,66,,normal,RSSSF
-2021-0045,Mirassol,[og] Kaio,24,,normal,RSSSF
+2021-0045,Mirassol,og] Kaio,24,,normal,RSSSF
 2021-0045,Ituano,Tiago Marques,57,,normal,RSSSF
 2021-0045,Ituano,Joao Victor,71,,normal,RSSSF
 2021-0047,Botafogo-SP,Gustavo Xuxa,11,,normal,RSSSF
@@ -4598,9 +4591,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0067,Figueirense,Diego,51,,normal,RSSSF
 2021-0068,Floresta-CE,Deysinho,83,,normal,RSSSF
 2021-0068,Tombense,Rubens,81,,normal,RSSSF
-2021-0069,Ferroviário-CE,[og] Denilson,20,,normal,RSSSF
+2021-0069,Ferroviário-CE,og] Denilson,20,,normal,RSSSF
 2021-0069,Ferroviário-CE,Gabriel Silva,33,,normal,RSSSF
-2021-0070,Botafogo-SP,[og] Marcel,18,,normal,RSSSF
+2021-0070,Botafogo-SP,og] Marcel,18,,normal,RSSSF
 2021-0070,Botafogo-SP,Rodrigo,33,,normal,RSSSF
 2021-0070,Botafogo-SP,Rafa,90,3,normal,RSSSF
 2021-0070,Criciúma,Fellipe,37,,normal,RSSSF
@@ -4625,8 +4618,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0084,Ypiranga-RS,Leonardo,14,,normal,RSSSF
 2021-0084,Ypiranga-RS,Clayton,66,,normal,RSSSF
 2021-0084,São José-RS,Gabriel Lima,42,,normal,RSSSF
-2021-0085,Floresta-CE,Alison,50,,normal,RSSSF
-2021-0085,Ferroviário-CE,[og] Joedson,90,3,normal,RSSSF
 2021-0086,Novorizontino,Michel,70,,normal,RSSSF
 2021-0087,Botafogo-PB,Savio,55,,normal,RSSSF
 2021-0088,Botafogo-SP,Walter,46,,normal,RSSSF
@@ -4650,12 +4641,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0096,Figueirense,Rodrigo,21,,normal,RSSSF
 2021-0096,Figueirense,Bruno,90,2,normal,RSSSF
 2021-0096,Novorizontino,Guilherme Queiroz,83,,normal,RSSSF
-2021-0097,São José-RS,Claudio,16,,normal,RSSSF
-2021-0097,São José-RS,Crystopher,45,,normal,RSSSF
-2021-0097,São José-RS,[og] Yan,48,,normal,RSSSF
-2021-0097,São José-RS,Claudio,51,,normal,RSSSF
-2021-0097,Botafogo-SP,Neto,58,,normal,RSSSF
-2021-0097,Botafogo-SP,[og] Jadson,77,,normal,RSSSF
 2021-0098,Santa Cruz,Pipico,90,1,normal,RSSSF
 2021-0098,Manaus FC,Denilson,9,,normal,RSSSF
 2021-0098,Manaus FC,Rafhael Lucas,53,,normal,RSSSF
@@ -4667,7 +4652,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0101,Altos,Manoel Cristiano,63,,normal,RSSSF
 2021-0101,Ferroviário-CE,Augusto,90,5,normal,RSSSF
 2021-0102,Ypiranga-RS,Quirino,53,,normal,RSSSF
-2021-0103,Tombense,[og] Tiago,24,,normal,RSSSF
+2021-0103,Tombense,og] Tiago,24,,normal,RSSSF
 2021-0103,Tombense,Everton,63,,normal,RSSSF
 2021-0103,Tombense,Wilian,90,2,normal,RSSSF
 2021-0104,Santa Cruz,Pipico,43,,normal,RSSSF
@@ -4691,15 +4676,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0113,Manaus FC,Anderson,53,,normal,RSSSF
 2021-0114,Volta Redonda,Olavio,90,,normal,RSSSF
 2021-0114,Botafogo-PB,Juba,52,,normal,RSSSF
-2021-0115,Ituano,Fernando,11,,normal,RSSSF
-2021-0115,Ituano,Leonardo,24,,normal,RSSSF
-2021-0115,São José-RS,[og] Mateus Silva,32,,normal,RSSSF
-2021-0115,São José-RS,Jadson,71,,normal,RSSSF
 2021-0116,Paysandu,Rildo,36,,normal,RSSSF
 2021-0116,Paysandu,Ruy,90,4,normal,RSSSF
-2021-0117,Oeste,Léo Artur,77,,normal,RSSSF
-2021-0117,Novorizontino,[og] VITÃO,23,,normal,RSSSF
-2021-0117,Novorizontino,Cleo Silva,48,,normal,RSSSF
 2021-0120,Figueirense,Rodrigo,21,,normal,RSSSF
 2021-0120,Figueirense,Andrew,55,,normal,RSSSF
 2021-0121,Botafogo-PB,Clayton,79,,normal,RSSSF
@@ -4712,7 +4690,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0125,Figueirense,Rodrigo,47,,normal,RSSSF
 2021-0126,Paraná,Moises,43,,normal,RSSSF
 2021-0126,Ituano,Gerson,32,,normal,RSSSF
-2021-0127,Criciúma,[og] Douglas,30,,normal,RSSSF
+2021-0127,Criciúma,og] Douglas,30,,normal,RSSSF
 2021-0127,Criciúma,Marcao,45,1,normal,RSSSF
 2021-0127,Criciúma,Marcao,57,,normal,RSSSF
 2021-0127,Oeste,Luis Ricardo Silva Umbelino,90,1,normal,RSSSF
@@ -4726,9 +4704,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0130,Jacuipense,Daniel Peixoto,63,,normal,RSSSF
 2021-0130,Santa Cruz,Pipico,34,,normal,RSSSF
 2021-0131,Novorizontino,Michel,57,,normal,RSSSF
-2021-0133,Tombense,Everton,26,,normal,RSSSF
-2021-0133,Tombense,[og] GILSON,41,,normal,RSSSF
-2021-0133,Manaus FC,Rafhael Lucas,48,,normal,RSSSF
 2021-0135,Paysandu,Rafael Grampola,63,,normal,RSSSF
 2021-0135,Floresta-CE,Joedson,48,,normal,RSSSF
 2021-0136,Ituano,Tiago Marques,20,,normal,RSSSF
@@ -4788,11 +4763,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0161,São José-RS,Bruno Mota,10,,normal,RSSSF
 2021-0162,Floresta-CE,Fabio,13,,normal,RSSSF
 2021-0162,Volta Redonda,Pedro,50,,normal,RSSSF
-2021-0163,Altos,Manoel Cristiano,11,,normal,RSSSF
-2021-0163,Altos,[og] Leandro Silva,33,,normal,RSSSF
-2021-0163,Paysandu,Robinho,7,,normal,RSSSF
-2021-0163,Paysandu,Perema,38,,normal,RSSSF
-2021-0163,Paysandu,Leandro Silva,54,,normal,RSSSF
 2021-0164,Criciúma,Arilson,5,,normal,RSSSF
 2021-0164,Criciúma,Helder,72,,normal,RSSSF
 2021-0164,Criciúma,Silvinho,87,,normal,RSSSF
@@ -4800,7 +4770,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2021-0165,Figueirense,Diego,16,,normal,RSSSF
 2021-0165,Figueirense,Diego,62,,normal,RSSSF
 2021-0166,Novorizontino,Guilherme Queiroz,10,,normal,RSSSF
-2021-0168,Manaus FC,[og] Richardson,19,,normal,RSSSF
+2021-0168,Manaus FC,og] Richardson,19,,normal,RSSSF
 2021-0168,Ferroviário-CE,Gabriel Silva,45,2,normal,RSSSF
 2021-0169,Tombense,Moises Evangelista,38,,normal,RSSSF
 2021-0169,Tombense,Rubens,69,,normal,RSSSF
@@ -4936,7 +4906,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0021,Brasil de Pelotas,Aldevan,85,,normal,RSSSF
 2022-0021,Botafogo-SP,Tiago Rodrigues dos Reis,88,,normal,RSSSF
 2022-0022,Botafogo-PB,Adilson Bahia,14,,normal,RSSSF
-2022-0023,Ferroviário-CE,[og] WALDSON,4,,normal,RSSSF
+2022-0023,Ferroviário-CE,og] WALDSON,4,,normal,RSSSF
 2022-0024,Remo,Brenner,49,,normal,RSSSF
 2022-0024,Remo,Pimpao,55,,normal,RSSSF
 2022-0024,São José-RS,Cristiano,69,,normal,RSSSF
@@ -5001,7 +4971,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0055,Remo,Daniel,64,,normal,RSSSF
 2022-0055,Remo,Vanilson,90,4,normal,RSSSF
 2022-0055,Mirassol,Everton Bala,67,,normal,RSSSF
-2022-0056,Volta Redonda,[og] Romulo,17,,normal,RSSSF
+2022-0056,Volta Redonda,og] Romulo,17,,normal,RSSSF
 2022-0056,Volta Redonda,Pedro,26,,normal,RSSSF
 2022-0056,Volta Redonda,Rafhael Lucas,56,,normal,RSSSF
 2022-0056,Brasil de Pelotas,Marllon,9,,normal,RSSSF
@@ -5028,9 +4998,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0068,Paysandu,Marlon,14,,normal,RSSSF
 2022-0068,Paysandu,Danrlei,77,,normal,RSSSF
 2022-0068,Volta Redonda,Igor Bolt,42,,normal,RSSSF
-2022-0069,Ypiranga-RS,Hugo Almeida,39,,normal,RSSSF
-2022-0069,Ypiranga-RS,[og] Kevem,43,,normal,RSSSF
-2022-0069,Remo,Netto,15,,normal,RSSSF
 2022-0070,Botafogo-PB,Leandro Camilo,40,,normal,RSSSF
 2022-0070,Campinense,Olavio,53,,normal,RSSSF
 2022-0071,São José-RS,Gabriel Lima,90,1,normal,RSSSF
@@ -5138,12 +5105,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0120,Floresta-CE,Raphael Luz,73,,normal,RSSSF
 2022-0120,Altos,Elielton,1,,normal,RSSSF
 2022-0120,Altos,Elielton,24,,normal,RSSSF
-2022-0121,Manaus FC,Alvinho,11,,normal,RSSSF
-2022-0121,Manaus FC,Alvinho,27,,normal,RSSSF
-2022-0121,Manaus FC,Renan Pereira Muniz Oliveira,83,,normal,RSSSF
-2022-0121,Manaus FC,Renan Pereira Muniz Oliveira,89,,normal,RSSSF
-2022-0121,Ferroviário-CE,[og] Weriton,34,,normal,RSSSF
-2022-0121,Ferroviário-CE,Mateus Anderson,73,,normal,RSSSF
 2022-0122,Confiança,Renan Gorne,79,,normal,RSSSF
 2022-0123,Vitória,Rafinha,8,,normal,RSSSF
 2022-0123,Vitória,Luidy,21,,normal,RSSSF
@@ -5251,9 +5212,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0164,Botafogo-SP,Gustavo Xuxa,26,,normal,RSSSF
 2022-0164,Botafogo-SP,Fillipe Soutto,67,,normal,RSSSF
 2022-0164,Volta Redonda,Matheus Alessandro,90,1,normal,RSSSF
-2022-0165,Floresta-CE,Joedson,73,,normal,RSSSF
-2022-0165,Floresta-CE,[og] Gabi,78,,normal,RSSSF
-2022-0165,Brasil de Pelotas,Gabi,24,,normal,RSSSF
 2022-0166,Vitória,Santiago,5,,normal,RSSSF
 2022-0166,Vitória,Santiago,35,,normal,RSSSF
 2022-0166,ABC,Fabio Lima,10,,normal,RSSSF
@@ -5310,7 +5268,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0186,Figueirense,Tito,7,,normal,RSSSF
 2022-0186,Figueirense,Tito,46,,normal,RSSSF
 2022-0186,ABC,Afonso,19,,normal,RSSSF
-2022-0187,Manaus FC,[og] Luiz Gustavo,54,,normal,RSSSF
+2022-0187,Manaus FC,og] Luiz Gustavo,54,,normal,RSSSF
 2022-0187,Manaus FC,Michel,75,,normal,RSSSF
 2022-0187,Mirassol,ARILTON,88,,normal,RSSSF
 2022-0188,Floresta-CE,Raphael Luz,8,,normal,RSSSF
@@ -5319,14 +5277,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0189,São José-RS,Gabriel Lima,44,,normal,RSSSF
 2022-0189,São José-RS,Crystopher,61,,normal,RSSSF
 2022-0189,Altos,Danillo,90,2,normal,RSSSF
-2022-0190,Vitória,Marco Antonio da Silva Carvalho,32,,normal,RSSSF
-2022-0190,Vitória,Rafinha,52,,normal,RSSSF
-2022-0190,Vitória,Marco Antonio da Silva Carvalho,75,,normal,RSSSF
-2022-0190,Brasil de Pelotas,[og] Alemão Teixeira,70,,normal,RSSSF
-2022-0191,Botafogo-SP,Gustavo Xuxa,8,,normal,RSSSF
-2022-0191,Botafogo-SP,Bruno Michel,40,,normal,RSSSF
-2022-0191,Botafogo-SP,Ericson,45,1,normal,RSSSF
-2022-0191,Volta Redonda,[og] Diego,90,2,normal,RSSSF
 2022-0192,Aparecidense,Robert,48,,normal,RSSSF
 2022-0192,Aparecidense,Gilvan,84,,normal,RSSSF
 2022-0192,Mirassol,Rodrigo Sam,40,,normal,RSSSF
@@ -5345,12 +5295,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0197,Aparecidense,Gilvan,30,,normal,RSSSF
 2022-0197,Aparecidense,Alex Henrique,56,,normal,RSSSF
 2022-0197,Aparecidense,Joaozinho,74,,normal,RSSSF
-2022-0198,Mirassol,Mingotti,18,,normal,RSSSF
-2022-0198,Mirassol,Negueba,63,,normal,RSSSF
-2022-0198,Mirassol,Para,82,,normal,RSSSF
-2022-0198,Volta Redonda,Leanderson,41,,normal,RSSSF
-2022-0198,Volta Redonda,Leanderson,77,,normal,RSSSF
-2022-0198,Volta Redonda,[og] Osman Junior,90,4,normal,RSSSF
 2022-0199,Aparecidense,Alex Henrique,75,,normal,RSSSF
 2022-0200,Botafogo-SP,Gustavo Henrique,88,,normal,RSSSF
 2022-0200,Mirassol,Rodrigo Sam,26,,normal,RSSSF
@@ -5365,7 +5309,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0203,Figueirense,Wilson,64,,normal,RSSSF
 2022-0204,Vitória,Rodrigao,82,,normal,RSSSF
 2022-0205,ABC,Lucas Douglas,59,,normal,RSSSF
-2022-0206,Figueirense,[og] Alemão Teixeira,8,,normal,RSSSF
+2022-0206,Figueirense,og] Alemão Teixeira,8,,normal,RSSSF
 2022-0206,Figueirense,Léo Artur,30,,normal,RSSSF
 2022-0206,Figueirense,Wilson,82,,normal,RSSSF
 2022-0206,Figueirense,Rodrigo,87,,normal,RSSSF

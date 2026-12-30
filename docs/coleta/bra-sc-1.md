@@ -114,7 +114,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2018 | RSSSF + ogol | 10 | 91 (91) | 212 | 212 | 1 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 10 | 93 (93) | 200 | 200 | 1 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 10 | 61 (61) | 129 | 129 | 9 / 0 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 12 | 81 (80) | 179 | 172 | 1 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 12 | 81 (80) | 179 | 175 | 1 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 12 | 80 (80) | 167 | 51 | 0 / 2 | Brusque | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 12 | 80 (80) | 145 | 0 | 1 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | ogol | 12 | 80 (80) | 203 | 0 | 0 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -2061,7 +2061,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Primeira fase: Marcílio Dias -6 ponto(s) (tabela da página: 2 pontos com 2 V e 2 E; punição ou bônus)
 - Primeira fase: Avaí -6 ponto(s) (tabela da página: 1 pontos com 1 V e 4 E; punição ou bônus)
 - Segunda fase: Joinville -4 ponto(s) (tabela da página: 19 pontos com 7 V e 2 E; punição ou bônus)
-- "Os dois últimos são rebaixad" na página, mas Avaí joga a edição seguinte: não marcado
+- "Os dois últimos são rebaixad" na página, mas Guarani-SC joga a edição seguinte: não marcado
 - rebaixados pela regra escrita na página (os últimos da classificação final): Marcílio Dias
 
 ### 2016

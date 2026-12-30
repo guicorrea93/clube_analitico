@@ -106,8 +106,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1997 | RSSSF | 16 | 266 (0) | 785 | 0 | 0 / 4 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 11 | 75 (0) | 248 | 0 | 3 / 4 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 10 | 168 (0) | 490 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 10 | 132 (0) | 340 | 2 | 3 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF + ogol | 10 | 102 (102) | 317 | 0 | 1 / 2 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 10 | 132 (0) | 340 | 0 | 3 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 10 | 102 (102) | 315 | 0 | 1 / 2 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 10 | 151 (151) | 490 | 476 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 96 (95) | 300 | 7 | 2 / 1 | Fortaleza | RSSSF (classificação geral publicada) |
 | 2004 | RSSSF + ogol | 10 | 102 (102) | 312 | 304 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1387,15 +1387,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2001
 
-- tabela publicada x jogos — Segunda fase / -: Guarany tabela [9, 3, 3, 3, 14, 10] jogos [9, 3, 4, 2, 14, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Juazeiro-CE tabela [9, 3, 1, 5, 11, 19] jogos [9, 2, 2, 5, 11, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Segunda fase / -: Guarany tabela [9, 3, 3, 3, 14, 10] jogos [9, 3, 3, 3, 13, 9] — placar diverge entre RSSSF e ogol em Juazeiro-CE x Guarany (None-None x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Segunda fase / -: Juazeiro-CE tabela [9, 3, 1, 5, 11, 19] jogos [9, 3, 1, 5, 10, 18] — placar diverge entre RSSSF e ogol em Juazeiro-CE x Guarany (None-None x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Final / -: Fortaleza tabela [18, 14, 2, 2, 39, 19] jogos [26, 19, 4, 3, 62, 28] — a tabela conta 18 jogos e as fontes trazem 26
 - tabela publicada x jogos — Final / -: Ceará tabela [18, 9, 4, 5, 38, 25] jogos [26, 11, 7, 8, 55, 40] — a tabela conta 18 jogos e as fontes trazem 26
-- tabela publicada x jogos — Final / -: Guarany tabela [18, 6, 6, 6, 30, 26] jogos [20, 6, 8, 6, 32, 29] — a tabela conta 18 jogos e as fontes trazem 20
+- tabela publicada x jogos — Final / -: Guarany tabela [18, 6, 6, 6, 30, 26] jogos [20, 6, 7, 7, 31, 28] — a tabela conta 18 jogos e as fontes trazem 20
 - tabela publicada x jogos — Final / -: Itapajé tabela [18, 6, 6, 6, 21, 21] jogos [20, 7, 6, 7, 23, 30] — a tabela conta 18 jogos e as fontes trazem 20
 - tabela publicada x jogos — Final / -: Atlético Cearense tabela [18, 6, 6, 6, 33, 35] jogos [20, 7, 6, 7, 37, 43] — a tabela conta 18 jogos e as fontes trazem 20
 - tabela publicada x jogos — Final / -: Ferroviário-CE tabela [18, 6, 5, 7, 26, 30] jogos [20, 6, 5, 9, 27, 35] — a tabela conta 18 jogos e as fontes trazem 20
-- tabela publicada x jogos — Final / -: Juazeiro-CE tabela [18, 5, 5, 8, 18, 29] jogos [18, 4, 6, 8, 18, 29] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Final / -: Juazeiro-CE tabela [18, 5, 5, 8, 18, 29] jogos [18, 5, 5, 8, 17, 28] — placar diverge entre RSSSF e ogol em Juazeiro-CE x Guarany (None-None x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - placar diferente no ogol — Atlético Cearense x Ceará (2001-06-30): RSSSF 1-6, ogol 1-4; fica o da RSSSF
 - placar diferente no ogol — Fortaleza x Itapajé (2001-07-01): RSSSF 8-0, ogol 5-0; fica o da RSSSF
 - 1 datas corrigidas (datas_corrigidas.csv; ex.: Ceará x Itapajé 2001-05-27 -> 2001-05-30, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))

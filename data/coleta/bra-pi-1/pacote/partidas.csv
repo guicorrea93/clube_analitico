@@ -1406,7 +1406,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1989-0029,1989,1º Turno,Grupo B,,1989-05-14,,Parnaíba,Paysandu-PI,1,1,,,,,,,RSSSF Brasil,,,
 1989-0030,1989,1º Turno,Grupo B,,1989-05-14,,Comercial-PI,Caiçara,0,1,,,,,,,RSSSF Brasil,,,
 1989-0031,1989,1º Turno,Grupo B,,1989-05-21,,Comercial-PI,Paysandu-PI,0,1,,,,,,,RSSSF Brasil,,,
-1989-0032,1989,1º Turno,Grupo B,,1989-05-28,,Parnaíba,Comercial-PI,5,0,,,,,,,RSSSF Brasil,,[May 28] Caiçara - Quatro de Julho             [interrupted at 55' due to rain;,
+1989-0032,1989,1º Turno,Grupo B,,1989-05-28,,Parnaíba,Comercial-PI,5,0,,,,,,,RSSSF Brasil,,[May 28] Caiçara - Quatro de Julho,interrupted at 55' due to rain
 1989-0033,1989,1º Turno,Grupo B,,1989-06-04,,4 de Julho,Parnaíba,1,1,,,,,,,RSSSF Brasil,,,
 1989-0034,1989,1º Turno,Grupo B,,1989-06-07,,Caiçara,4 de Julho,1,0,,,,,,,RSSSF Brasil,,,
 1989-0035,1989,1º Turno,Grupo B,,1989-06-11,,Caiçara,Comercial-PI,0,0,,,,,,,RSSSF Brasil,,,
@@ -2345,7 +2345,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0052,2004,2º Turno,,5,2004-05-30,,4 de Julho,Piauí,2,1,,,,,,,RSSSF Brasil,ogol:9637438,,
 2004-0053,2004,2º Turno,,5,2004-05-30,,Comercial-PI,Oeiras AC,2,1,,,,,,,RSSSF Brasil,ogol:9637439,,
 2004-0054,2004,2º Turno,,5,2004-05-30,,River-PI,Parnaíba,1,0,,,,,,,RSSSF Brasil,ogol:9637440,,
-2004-0055,2004,2º Turno,,6,2004-06-06,,4 de Julho,Oeiras AC,1,0,,,,,,,RSSSF Brasil,ogol:9637441,,
+2004-0055,2004,2º Turno,,6,2004-06-06,,4 de Julho,Oeiras AC,1,0,,,,,,,RSSSF Brasil,ogol:9637441,Esquerdinha [pen],
 2004-0056,2004,2º Turno,,6,2004-06-06,,Caiçara,Parnaíba,2,0,,,,,,,RSSSF Brasil,ogol:9637442,,
 2004-0057,2004,2º Turno,,6,2004-06-06,,Piauí,Comercial-PI,1,0,,,,,,,RSSSF Brasil,ogol:9637443,,
 2004-0058,2004,2º Turno,,6,2004-06-06,,River-PI,Flamengo-PI,2,1,,,,,,,RSSSF Brasil,ogol:9637444,,

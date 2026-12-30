@@ -148,7 +148,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1923
 
-- jogo anulado ou cancelado fica de fora: América 0-1 Cabo Branco (1923-11-11) [cancelled: interrompido aos 17 minutos por briga]
+- jogo anulado ou cancelado fica de fora: América 0-1 Cabo Branco (1923-11-11) [cancelled: interrompido aos 17 minutos por briga; Match interrupted at 17' due to a massive brawl and rescheduled to an unknown date in 1924.]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cabo Branco
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Sanhauá
 - Cabo Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Cabo Branco)

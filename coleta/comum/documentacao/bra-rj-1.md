@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 129, de 1906 a 2026.
-- **Jogos:** 14087; **gols:** 44170; **gols com autor:** 3419 (8%); **cartões:** 0.
+- **Jogos:** 14087; **gols:** 44170; **gols com autor:** 3420 (8%); **cartões:** 0.
 - **Clubes:** 84; **artilheiros:** 119 temporadas com artilheiro (128 linhas, com empates).
 - **Classificação final:** 129 temporadas; **rodada a rodada:** 30 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2563 linhas.
@@ -206,6 +206,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1937: torneio da LFRJ, a liga da pacificação (FMD e LCF juntas); o da FMD, que parou no meio, é a edição "1937 FMD"
 - 1937 FMD: torneio inacabado: parou na 8ª rodada (26 jogos) com a pacificação das ligas; a FMD proclamou o São Cristóvão campeão (invicto, 7 vitórias em 7 jogos) em 03/09/1937, e a FERJ homologou o título em dezembro de 2023
 - 2015: artilheiro pela lista da RSSSF: Fred (Fluminense), 12 gols; o Futebol Nacional dá 11 (BRARJ1-017)
+- 2018: rebaixados: America e Bonsucesso, os 2 últimos do Grupo X (a página: "Os 2 últimos são rebaixados"; Wikipédia pt, Campeonato Carioca de 2018); o America joga o Carioca de 2019 (RC5-516)
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -222,7 +223,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 56 no total; quem mais teve: Bonsucesso (5), América-RJ (5), Cabofriense (4), São Cristóvão (3), Olaria (3), Volta Redonda (3), Itaperuna (3), Friburguense (3).
+**Rebaixamentos:** 57 no total; quem mais teve: América-RJ (6), Bonsucesso (5), Cabofriense (4), São Cristóvão (3), Olaria (3), Volta Redonda (3), Itaperuna (3), Friburguense (3).
 
 **Punições em pontos:**
 

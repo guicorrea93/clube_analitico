@@ -156,14 +156,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1933-0039,1933,Fase única,,,1933-11-19,,Pitaguares,Palmeiras-PB,0,1,,,,,,,RSSSF Brasil,,,
 1933-0040,1933,Fase única,,,1933-12-03,,Cabo Branco,Pitaguares,1,1,,,,,,,RSSSF Brasil,,,
 1933-0041,1933,Fase única,,,1933-12-17,,Cabo Branco,Palmeiras-PB,2,2,,,,,,,RSSSF Brasil,,,
-1933-0042,1933,Fase única,,,1933-12-24,,Palmeiras-PB,Cabo Branco,3,4,,,,,,,RSSSF Brasil,,"[1] Cabo Branco lost the points for fielding Arnaldo von Sohsten, who was in irregular match condition. [1] O Cabo Branco perdeu os pontos desta partida pela inclusão irregular do atleta Arnaldo von Sohsten.",
+1933-0042,1933,Fase única,,,1933-12-24,,Palmeiras-PB,Cabo Branco,3,4,,,,,,,RSSSF Brasil,,,"Cabo Branco lost the points for fielding Arnaldo von Sohsten, who was in irregular match condition. O Cabo Branco perdeu os pontos desta partida pela inclusão irregular do atleta Arnaldo von Sohsten."
 1933-0043,1933,Fase única,,,,,Sol Levante,Vencedor,,,,,awd,,,,RSSSF Brasil,,[cancelled],"placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1934-0001,1934,Fase única,,,1934-04-22,,Sport-PB,Botafogo-PB,1,5,,,,,,,RSSSF Brasil,,,
 1934-0002,1934,Fase única,,,1934-04-29,,Cabo Branco,Sol Levante,1,1,,,,,,,RSSSF Brasil,,,
 1934-0003,1934,Fase única,,,1934-05-06,,Pitaguares,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1934-0004,1934,Fase única,,,1934-05-13,,Sol Levante,Sport-PB,5,0,,,,,,,RSSSF Brasil,,,
 1934-0005,1934,Fase única,,,1934-05-20,,Botafogo-PB,Cabo Branco,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
-1934-0006,1934,Fase única,,,1934-06-03,,Sol Levante,Pitaguares,7,0,,,,,,,RSSSF Brasil,,[1] Pitaguares remained in the field but stopped playing with a few minutes left in protest,
+1934-0006,1934,Fase única,,,1934-06-03,,Sol Levante,Pitaguares,7,0,,,,,,,RSSSF Brasil,,,Pitaguares remained in the field but stopped playing with a few minutes left in protest
 1934-0007,1934,Fase única,,,1934-06-10,,Sport-PB,Cabo Branco,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1934-0008,1934,Fase única,,,1934-06-17,,Botafogo-PB,Sol Levante,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1934-0009,1934,Fase única,,,1934-07-01,,Pitaguares,Sport-PB,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
@@ -178,7 +178,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1935-0004,1935,Fase única,,,1935-06-02,,Internacional (João Pessoa),Botafogo-PB,,,,,emp,,,,RSSSF Brasil,,,placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)
 1935-0005,1935,Fase única,,,1935-06-09,,Palmeiras-PB,Pitaguares,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1935-0006,1935,Fase única,,,1935-06-16,,Sol Levante,Internacional (João Pessoa),,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sol Levante; Internacional não compareceu
-1935-0007,1935,Fase única,,,1935-06-23,,Internacional (João Pessoa),Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,[2] Match interrupted when there were 13' left and resumed in unknown date. Felipeia won. [3] Internacional quit the league due to transport difficulties. Points of the rest of the first stage,W.O.: vitória do Palmeiras-PB
+1935-0007,1935,Fase única,,,1935-06-23,,Internacional (João Pessoa),Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Palmeiras-PB; Match interrupted when there were 13' left and resumed in unknown date. Felipeia won. Internacional quit the league due to transport difficulties. Points of the rest of the first stage
 1935-0008,1935,Fase única,,,1935-06-30,,Sol Levante,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1935-0009,1935,Fase única,,,1935-07-07,,Botafogo-PB,Palmeiras-PB,,,,,awd,,,,RSSSF Brasil,,,"placar desconhecido: vitória do Botafogo-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1935-0010,1935,Fase única,,,1935-07-14,,Pitaguares,Sol Levante,0,4,,,,,,,RSSSF Brasil,,,
@@ -383,7 +383,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1941-0015,1941,1º Turno,,,,,Sport-PB,Treze,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sport-PB
 1941-0016,1941,2º Turno,,,1941-07-27,,Sport-PB,Palmeiras-PB,2,5,,,,,,,RSSSF Brasil,,,
 1941-0017,1941,2º Turno,,,1941-08-10,,Treze,Felipeia,1,0,,,,,,,RSSSF Brasil,,,
-1941-0018,1941,2º Turno,,,1941-08-10,,Auto Esporte,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,[1] Botafogo did not attend the match and was expelled of the league thereafter.,W.O.: vitória do Auto Esporte
+1941-0018,1941,2º Turno,,,1941-08-10,,Auto Esporte,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte; Botafogo did not attend the match and was expelled of the league thereafter.
 1941-0019,1941,2º Turno,,,1941-08-17,,Auto Esporte,Sport-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte; Sport refused to play due to rain and was declared loser
 1941-0020,1941,2º Turno,,,1941-08-24,,Sport-PB,Treze,0,15,,,,,,,RSSSF Brasil,,,
 1941-0021,1941,2º Turno,,,1941-08-31,,Felipeia,Auto Esporte,7,4,,,,,,,RSSSF Brasil,,,
@@ -482,7 +482,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1946-0008,1946,1º Turno,,4,1946-06-20,,Felipeia,Palmeiras-PB,3,1,,,,,,,RSSSF Brasil,,,
 1946-0009,1946,1º Turno,,5,1946-07-07,,Botafogo-PB,Vasco da Gama-PB,3,2,,,,,,,RSSSF Brasil,,,
 1946-0010,1946,1º Turno,,5,1946-07-14,,Palmeiras-PB,União-PB,2,3,,,,,,,RSSSF Brasil,,,
-1946-0011,1946,2º Turno,,1,1946-10-06,,União-PB,Vasco da Gama-PB,,,,,awd,,,,RSSSF Brasil,,"[1] Vasco won but lost the points in Oct 9, which prompted Botafogo and",
+1946-0011,1946,2º Turno,,1,1946-10-06,,União-PB,Vasco da Gama-PB,,,,,awd,,,,RSSSF Brasil,,,"Vasco won but lost the points in Oct 9, which prompted Botafogo and"
 1946-0012,1946,2º Turno,,2,1946-10-20,,Felipeia,União-PB,3,0,,,,,,,RSSSF Brasil,,,
 1946-0013,1946,2º Turno,,4,1946-11-24,,Palmeiras-PB,Felipeia,0,1,,,,,,,RSSSF Brasil,,,
 1947-0001,1947,1º Turno,,,1947-05-25,,Palmeiras-PB,Central-PB,2,1,,,,,,,RSSSF Brasil,,,
@@ -596,7 +596,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1952-0011,1952,1º Turno,,,1952-08-31,,Red Cross,Auto Esporte,0,2,,,,,,,RSSSF Brasil,,,
 1952-0012,1952,1º Turno,,,1952-09-14,,Botafogo-PB,Red Cross,2,0,,,,,,,RSSSF Brasil,,,
 1952-0013,1952,1º Turno,,,1952-09-14,,Paulistano-PB,Guarabira EC,5,0,,,,,,,RSSSF Brasil,,,
-1952-0014,1952,1º Turno,,,1952-09-21,,Rio Tinto,Paulistano-PB,4,2,,,,,,,RSSSF Brasil,,[postponed],
+1952-0014,1952,1º Turno,,,1952-09-21,,Rio Tinto,Paulistano-PB,4,2,,,,,,,RSSSF Brasil,,,postponed
 1952-0015,1952,2º Turno,,,1953-02-01,,Red Cross,Rio Tinto,3,1,,,,,,,RSSSF Brasil,,,
 1952-0016,1952,2º Turno,,,1953-03-01,,Auto Esporte,Guarabira EC,6,3,,,,,,,RSSSF Brasil,,,
 1952-0017,1952,2º Turno,,,1953-03-22,,Auto Esporte,Red Cross,1,3,,,,,,,RSSSF Brasil,,,
@@ -681,7 +681,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1956-0024,1956,2º Turno,,,1956-09-16,,Auto Esporte,Botafogo-PB,1,3,,,,,,,RSSSF Brasil,,,
 1956-0025,1956,2º Turno,,,1957-01-06,,Vasco da Gama-PB,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte; Vasco once again did not show
 1956-0026,1956,Desempate do 2º turno,,,1957-03-10,,Auto Esporte,Santos-PB,0,0,,,,,,,RSSSF Brasil,,,
-1956-0027,1956,Desempate do 2º turno,,,1957-03-17,,Santos-PB,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,"[1] Santos gave away the points of the replay match to Auto Esporte, who qualified for the tiebreak final. [1] O Santos entregou os pontos ao Auto Esporte, que classificou-se para decidir o returno contra o Botafogo.",W.O.: vitória do Auto Esporte
+1956-0027,1956,Desempate do 2º turno,,,1957-03-17,,Santos-PB,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Auto Esporte; Santos gave away the points of the replay match to Auto Esporte, who qualified for the tiebreak final. O Santos entregou os pontos ao Auto Esporte, que classificou-se para decidir o returno contra o Botafogo."
 1956-0028,1956,Desempate do 2º turno,,,1957-03-24,,Auto Esporte,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Auto Esporte
 1956-0029,1956,Final,,,1958-03-02,,Botafogo-PB,Auto Esporte,1,2,,,,,,,RSSSF Brasil,,,
 1956-0030,1956,Final,,,1958-03-09,,Auto Esporte,Botafogo-PB,2,1,,,,,,,RSSSF Brasil,,,
@@ -852,7 +852,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1960-0055,1960,2º Turno,,,1961-04-16,,Botafogo-PB,Paulistano-PB,,,,,awd,,,,RSSSF Brasil,,,
 1960-0056,1960,2º Turno,,,1961-04-23,,Paulistano-PB,Auto Esporte,2,3,,,,,,,RSSSF Brasil,,,
 1960-0057,1960,2º Turno,,,1961-04-23,,Santos-PB,Estrela do Mar-PB,0,1,,,,,,,RSSSF Brasil,,,
-1960-0058,1960,2º Turno,,,1961-04-27,,Campinense,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,"[1] Botafogo won both matches but had purposedly given away the points, because they decided",
+1960-0058,1960,2º Turno,,,1961-04-27,,Campinense,Botafogo-PB,,,,,awd,,,,RSSSF Brasil,,,"Botafogo won both matches but had purposedly given away the points, because they decided"
 1961-0001,1961,Primeira fase,,,1961-07-16,,Auto Esporte,Treze,0,7,,,,,,,RSSSF Brasil,,,
 1961-0002,1961,Primeira fase,,,1961-07-16,,Campinense,Santos-PB,9,1,,,,,,,RSSSF Brasil,,,
 1961-0003,1961,Primeira fase,,,1961-07-23,,Paulistano-PB,Botafogo-PB,2,2,,,,,,,RSSSF Brasil,,,
@@ -3348,7 +3348,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-0033,1988,1º Turno,Grupo B,,1988-03-13,,Esporte de Patos,Treze,0,2,,,,,,,RSSSF Brasil,,,
 1988-0034,1988,1º Turno,Grupo B,,1988-03-16,,Nacional-PB,Treze,1,1,,,,,,,RSSSF Brasil,,,
 1988-0035,1988,1º Turno,Grupo B,,1988-03-20,,Guarabira EC,Nacional-PB,1,6,,,,,,,RSSSF Brasil,,,
-1988-0036,1988,1º Turno,Grupo B,,1988-03-20,,Treze,Campinense,0,0,,,,,,,RSSSF Brasil,,[match abandoned at 37' due to lack of electrical energy; rescheduled to Mar 23],
+1988-0036,1988,1º Turno,Grupo B,,1988-03-20,,Treze,Campinense,0,0,,,,,,,RSSSF Brasil,,,match abandoned at 37' due to lack of electrical energy; rescheduled to Mar 23
 1988-0037,1988,1º Turno,Grupo B,,1988-03-23,,Treze,Campinense,2,1,,,,,,,RSSSF Brasil,,,
 1988-0038,1988,1º Turno,Grupo B,,1988-03-23,,Esporte de Patos,Nacional-PB,1,1,,,,,,,RSSSF Brasil,,,
 1988-0039,1988,1º Turno,Grupo B,,1988-03-27,,Nacional-PB,Campinense,0,1,,,,,,,RSSSF Brasil,,,
@@ -4100,7 +4100,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-0208,1992,2º Turno - Segunda fase,,2,1992-10-29,,Nacional de Cabedelo,Nacional-PB,1,3,,,,,,,RSSSF Brasil,,,
 1992-0209,1992,2º Turno - Segunda fase,,2,1992-10-29,,Botafogo-PB,Santa Cruz-PB,10,0,,,,,,,RSSSF Brasil,,,
 1992-0210,1992,2º Turno - Segunda fase,,2,1992-10-30,,Campinense,Atlético-PB,1,0,,,,,,,RSSSF Brasil,,,
-1992-0211,1992,2º Turno - Segunda fase,,2,1992-10-30,,Esporte de Patos,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,"[match interrupted at 37' as local supporters invaded the pitch and assaulted the referee. The score, which was 0-0 at the time, was awarded 0-1. Esporte also lost the right to play as a local team for two matches.]",
+1992-0211,1992,2º Turno - Segunda fase,,2,1992-10-30,,Esporte de Patos,Auto Esporte,,,,,awd,,,,RSSSF Brasil,,,
 1992-0212,1992,2º Turno - Segunda fase,,3,1992-11-01,,Sousa,Nacional de Cabedelo,3,1,,,,,,,RSSSF Brasil,,,
 1992-0213,1992,2º Turno - Segunda fase,,3,1992-11-01,,Nacional-PB,Auto Esporte,1,0,,,,,,,RSSSF Brasil,,,
 1992-0214,1992,2º Turno - Segunda fase,,3,1992-11-01,,Treze,Botafogo-PB,3,1,,,,,,,RSSSF Brasil,,,

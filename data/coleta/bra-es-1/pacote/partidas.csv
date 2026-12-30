@@ -1571,7 +1571,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1984-0090,1984,Fase final,,,1984-11-11,,Vitória-ES,Rio Branco-ES,1,0,,,,,,,RSSSF Brasil,,,
 1984-0091,1984,Fase final,,,1984-11-18,,Colatina,Vitória-ES,1,1,,,,,,,RSSSF Brasil,,,
 1984-0092,1984,Fase final,,,1984-11-18,,Rio Branco-ES,Desportiva-ES,0,0,,,,,,,RSSSF Brasil,,,
-1984-0093,1984,Fase final,,,1984-11-24,,Rio Branco-ES,Colatina,,,,,awd,,,,RSSSF Brasil,,"[Nov 25, 1984] players Colatina]","awarded to Rio Branco, ineligible; placar de campo 2-2; pontos dados fora de campo; página da RSSSF (""awarded to Rio Branco, ineligible players Colatina""); com a vitória do Rio Branco as vitórias, os empates e as derrotas da tabela do quadrangular final fecham (Rio Branco 2-2-2, Colatina 0-2-4; a tabela conta os gols do 2-2 de campo)"
+1984-0093,1984,Fase final,,,1984-11-24,,Rio Branco-ES,Colatina,,,,,awd,,,,RSSSF Brasil,,"[Nov 25, 1984] players Colatina","awarded to Rio Branco, ineligible; placar de campo 2-2; pontos dados fora de campo; página da RSSSF (""awarded to Rio Branco, ineligible players Colatina""); com a vitória do Rio Branco as vitórias, os empates e as derrotas da tabela do quadrangular final fecham (Rio Branco 2-2-2, Colatina 0-2-4; a tabela conta os gols do 2-2 de campo)"
 1984-0094,1984,Fase final,,,1984-11-24,,Desportiva-ES,Vitória-ES,2,0,,,,,,,RSSSF Brasil,,,
 1984-0095,1984,Fase final,,,1984-12-02,,Colatina,Desportiva-ES,0,2,,,,,,,RSSSF Brasil,,,
 1984-0096,1984,Fase final,,,1984-12-02,,Vitória-ES,Rio Branco-ES,0,0,,,,,,,RSSSF Brasil,,,
@@ -4709,7 +4709,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0094,2013,Semifinal,,,2013-05-06,20:15,Aracruz,Real Noroeste,4,2,,,,,,,RSSSF Brasil,ogol:2810245,,
 2013-0095,2013,Final,,,2013-05-12,16:00,Desportiva-ES,Aracruz,1,1,,,,,,,RSSSF Brasil,ogol:2810246,,
 2013-0096,2013,Final,,,2013-05-19,16:00,Aracruz,Desportiva-ES,1,2,,,,,,,RSSSF Brasil,ogol:2810247,,
-2014-0001,2014,Primeira fase,,1,2014-01-17,20:15,Conilon,Desportiva-ES,1,0,,,,,,,RSSSF Brasil,ogol:3313068,[Adriano Gabiru] [Botafogo fielded two irregular players and lost 6 points],
+2014-0001,2014,Primeira fase,,1,2014-01-17,20:15,Conilon,Desportiva-ES,1,0,,,,,,,RSSSF Brasil,ogol:3313068,,
 2014-0002,2014,Primeira fase,,1,2014-01-18,17:00,Real Noroeste,São Mateus,1,1,,,,,,,RSSSF Brasil,ogol:3313070,,
 2014-0003,2014,Primeira fase,,1,2014-01-20,20:00,Estrela do Norte,Linhares FC,1,0,,,,,,,RSSSF Brasil,ogol:3313067,,
 2014-0004,2014,Primeira fase,,2,2014-01-25,17:00,Real Noroeste,Conilon,1,0,,,,,,,RSSSF Brasil,ogol:3313073,,

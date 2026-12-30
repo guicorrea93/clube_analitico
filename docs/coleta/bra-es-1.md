@@ -122,7 +122,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2011 | RSSSF + ogol | 8 | 62 (62) | 176 | 176 | 1 / 1 | São Mateus | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 10 | 96 (96) | 269 | 269 | 2 / 0 | Aracruz | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 10 | 96 (96) | 284 | 279 | 2 / 0 | Desportiva-ES | RSSSF (classificação geral publicada) |
-| 2014 | RSSSF + ogol | 9 | 78 (78) | 210 | 175 | 0 / 1 | Estrela do Norte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 9 | 78 (78) | 210 | 176 | 0 / 1 | Estrela do Norte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 10 | 84 (84) | 197 | 2 | 5 / 0 | Rio Branco-ES | RSSSF (classificação geral publicada) |
 | 2016 | RSSSF + ogol | 10 | 82 (84) | 167 | 156 | 3 / 2 | Desportiva-ES | RSSSF (classificação geral publicada) |
 | 2017 | RSSSF + ogol | 10 | 51 (51) | 116 | 116 | 3 / 1 | At. Itapemirim | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

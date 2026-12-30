@@ -571,6 +571,9 @@ rsssf.FASE = re.compile(rsssf.FASE.pattern[:-1] + r"|tournament|^league$|tie-?br
 # tabela: todos jogam contra todos, e os jogos ficam sem grupo (1982; BRASC1-007)
 GRUPOS_SO_DE_TABELA = {"1982"}
 FASE_ANO: dict[str, dict[str, str]] = {
+    # 2015: o hexagonal e o quadrangular do rebaixamento ficavam juntos na "Segunda fase" (o Metropolitano e o Criciúma, do
+    # hexagonal, ficavam atrás dos rebaixados; RC5-515, como o SE 2017)
+    "2015": {"Second Phase - Hexagonal": "Segunda fase", "Second Phase - Quadrangular do Rebaixamento": "Torneio de rebaixamento"},
     "1930": {"Fase": "Primeira fase"},
     "1935": {"Turno: Returno": "Primeira fase"},
     "1956": {"Decision": "Final"},

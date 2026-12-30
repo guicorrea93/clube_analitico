@@ -156,18 +156,18 @@ como na RSSSF.
 | 2011 | RSSSF + ogol | 20 | 198 (202) | 506 | 498 | 1 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 20 | 198 (202) | 609 | 595 | 1 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 20 | 198 (202) | 546 | 546 | 1 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2014 | RSSSF + ogol | 20 | 158 (158) | 422 | 403 | 0 / 0 | Ituano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 20 | 158 (158) | 422 | 396 | 0 / 0 | Ituano | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 20 | 158 (158) | 374 | 364 | 4 / 0 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 20 | 158 (158) | 411 | 405 | 5 / 1 | Santos | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 16 | 110 (121) | 280 | 273 | 11 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 2018 | RSSSF + ogol | 16 | 110 (121) | 219 | 82 | 12 / 0 | Corinthians | RSSSF (classificação geral publicada) |
+| 2018 | RSSSF + ogol | 16 | 110 (121) | 219 | 78 | 12 / 0 | Corinthians | RSSSF (classificação geral publicada) |
 | 2019 | RSSSF + ogol | 16 | 110 (121) | 232 | 227 | 11 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 16 | 104 (110) | 227 | 224 | 5 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 16 | 104 (109) | 235 | 232 | 5 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 16 | 104 (109) | 246 | 240 | 6 / 1 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 16 | 104 (109) | 230 | 222 | 5 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 16 | 104 (104) | 230 | 219 | 4 / 2 | Palmeiras | RSSSF (classificação geral publicada) |
-| 2025 | RSSSF + ogol | 16 | 104 (104) | 252 | 119 | 0 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 2025 | RSSSF + ogol | 16 | 104 (104) | 252 | 116 | 0 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2026 | ogol | 16 | 72 (72) | 168 | 0 | 0 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
@@ -621,6 +621,7 @@ como na RSSSF.
 - tabela publicada x jogos — Fase única / -: São Paulo tabela [20, 5, 6, 9, 44, 50] jogos [20, 9, 1, 10, 42, 41] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Comercial Paulistano tabela [20, 3, 3, 14, 25, 72] jogos [20, 3, 3, 14, 27, 72] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Juventus-SP tabela [20, 3, 1, 16, 29, 68] jogos [20, 3, 1, 16, 29, 70] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- observação ainda em inglês: Matches also valid for the Rio-São Paulo Tournament
 
 ### 1941
 
@@ -2086,6 +2087,8 @@ como na RSSSF.
 - jogo do Troféu do Interior no ogol (torneio à parte), fica de fora: Botafogo-SP 0-3 Ituano (2022-03-31)
 - data da FPF (oficial) em 7 jogos (QS-008): Ferroviária-SP x Santos 2022-03-13 -> 2022-03-16; EC Água Santa x Santo André 2022-03-11 -> 2022-03-12; Guarani x Ferroviária-SP 2022-03-11 -> 2022-03-12; Corinthians x Ponte Preta 2022-03-11 -> 2022-03-12; Inter de Limeira x São Bernardo 2022-03-11 -> 2022-03-12; Palmeiras x Ituano 2022-03-24 -> 2022-03-23; São Paulo x Palmeiras 2022-03-31 -> 2022-03-30
 - 5 jogos da FPF sem par no pacote (ex.: Mirassol x Água Santa, 25/03/2022, fase Quartas de Final)
+- observação ainda em inglês: - posteponed match
+- observação ainda em inglês: - postponed match
 
 ### 2023
 

@@ -399,7 +399,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1977-0040,1977,Primeira fase,,,1977-04-27,,Mato Grosso EC,Operário-MS,2,3,,,,,,,RSSSF Brasil,,,
 1977-0041,1977,Primeira fase,,,1977-04-27,,Comercial-MS,CEOV Operário,0,0,,,,,,,RSSSF Brasil,,,
 1977-0042,1977,Primeira fase,,,1977-05-01,,Cáceres,Mixto,1,0,,,,,,,RSSSF Brasil,,,
-1977-0043,1977,Primeira fase,,,1977-05-01,,União-MT,Operário-MS,,,,,awd,,,,RSSSF Brasil,,[May 4]                                     ineligible player],W.O.: vitória do Operário-MS
+1977-0043,1977,Primeira fase,,,1977-05-01,,União-MT,Operário-MS,,,,,awd,,,,RSSSF Brasil,,[May 4] ineligible player,W.O.: vitória do Operário-MS
 1977-0044,1977,Primeira fase,,,1977-05-01,,Industriária,União-MT,3,1,,,,,,,RSSSF Brasil,,,
 1977-0045,1977,Primeira fase,,,1977-05-01,,Mato Grosso EC,Dom Bosco-MT,1,4,,,,,,,RSSSF Brasil,,,
 1977-0046,1977,Primeira fase,,,1977-05-08,,Mixto,Comercial-MS,3,3,,,,,,,RSSSF Brasil,,,
@@ -2035,7 +2035,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0080,2001,Semifinal,,,2001-07-10,,Juventude-MT,Sinop,1,0,,,,,,,RSSSF Brasil,,,
 2001-0081,2001,Semifinal,,,2001-07-10,,Mixto,União-MT,1,0,,,,,,,RSSSF Brasil,,,
 2001-0082,2001,Final,,,2001-07-14,,Juventude-MT,Mixto,3,1,,,,,,,RSSSF Brasil,,,
-2001-0083,2001,Final,,,2001-07-25,,Mixto,Juventude-MT,,,,,awd,,,,RSSSF Brasil,,[*] Mixto did not show up to play against Juventude; the match was,
+2001-0083,2001,Final,,,2001-07-25,,Mixto,Juventude-MT,,,,,awd,,,,RSSSF Brasil,,,Mixto did not show up to play against Juventude; the match was
 2002-0001,2002,Primeira fase,Grupo A,,2002-02-17,,Barra do Garças,União-MT,3,1,,,,,,,RSSSF Brasil,,,
 2002-0002,2002,Primeira fase,Grupo A,,2002-02-17,,Nova Xavantina,EC Operário-MT,0,1,,,,,,,RSSSF Brasil,,,
 2002-0003,2002,Primeira fase,Grupo A,,2002-02-23,,EC Operário-MT,Vila Aurora,1,0,,,,,,,RSSSF Brasil,,,

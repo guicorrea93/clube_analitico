@@ -40,29 +40,29 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1925 | RSSSF | 6 | 4 (0) | 13 | 6 | 0 / 0 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1926 | RSSSF + ogol | 6 | 31 (36) | 155 | 0 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1927 | RSSSF + ogol | 11 | 58 (59) | 296 | 178 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1928 | RSSSF + ogol | 9 | 72 (72) | 423 | 349 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1928 | RSSSF + ogol | 9 | 72 (72) | 423 | 350 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1929 | RSSSF + ogol | 10 | 63 (57) | 364 | 315 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1930 | RSSSF + ogol | 7 | 42 (52) | 243 | 219 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1931 | RSSSF + ogol | 5 | 22 (55) | 124 | 110 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1932 LMDT | RSSSF + ogol | 8 | 56 (56) | 249 | 220 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1932 AMEG | RSSSF + ogol | 6 | 30 (30) | 126 | 0 | 0 / 1 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1933 | RSSSF + ogol | 9 | 72 (68) | 291 | 261 | 0 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1934 | RSSSF + ogol | 8 | 43 (43) | 174 | 147 | 1 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1933 | RSSSF + ogol | 9 | 72 (68) | 291 | 275 | 0 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1934 | RSSSF + ogol | 8 | 43 (43) | 174 | 148 | 1 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1935 | RSSSF + ogol | 6 | 30 (30) | 141 | 129 | 1 / 0 | Villa Nova-MG | RSSSF (classificação geral publicada) |
 | 1936 | RSSSF + ogol | 3 | 9 (36) | 57 | 57 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1937 | RSSSF + ogol | 6 | 33 (32) | 96 | 92 | 0 / 1 | Siderúrgica | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1938 | RSSSF + ogol | 6 | 45 (45) | 142 | 132 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1939 | RSSSF + ogol | 6 | 44 (45) | 129 | 114 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1940 | RSSSF + ogol | 5 | 23 (30) | 82 | 77 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1940 | RSSSF + ogol | 5 | 23 (30) | 82 | 82 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1941 | RSSSF + ogol | 7 | 52 (52) | 217 | 214 | 1 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1942 | RSSSF + ogol | 6 | 30 (36) | 105 | 89 | 1 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
+| 1942 | RSSSF + ogol | 6 | 30 (36) | 105 | 91 | 1 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1943 | RSSSF + ogol | 6 | 30 (30) | 105 | 97 | 1 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 1944 | RSSSF + ogol | 6 | 45 (45) | 156 | 150 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1945 | RSSSF + ogol | 7 | 63 (63) | 238 | 230 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1946 | RSSSF + ogol | 7 | 63 (63) | 216 | 214 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1947 | RSSSF + ogol | 7 | 42 (42) | 174 | 158 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1948 | RSSSF + ogol | 7 | 63 (63) | 221 | 207 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1949 | RSSSF + ogol | 7 | 63 (63) | 228 | 209 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1949 | RSSSF + ogol | 7 | 63 (63) | 228 | 211 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1950 | RSSSF + ogol | 7 | 42 (42) | 182 | 179 | 1 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1951 | RSSSF + ogol | 8 | 59 (59) | 203 | 203 | 3 / 0 | Villa Nova-MG | RSSSF (classificação geral publicada) |
 | 1952 | RSSSF + ogol | 9 | 74 (73) | 268 | 268 | 2 / 1 | Atlético-MG | RSSSF (classificação final publicada, do 3º para baixo) |
@@ -78,12 +78,12 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1962 | RSSSF + ogol | 12 | 135 (135) | 373 | 365 | 1 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1963 | RSSSF + ogol | 12 | 132 (132) | 315 | 299 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1964 | RSSSF + ogol | 12 | 132 (132) | 352 | 343 | 1 / 0 | Siderúrgica | RSSSF (classificação geral publicada) |
-| 1965 | RSSSF + ogol | 12 | 132 (132) | 441 | 419 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1965 | RSSSF + ogol | 12 | 132 (132) | 441 | 422 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1966 | RSSSF + ogol | 12 | 132 (132) | 383 | 380 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1967 | RSSSF + ogol | 12 | 134 (134) | 385 | 385 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1968 | RSSSF + ogol | 12 | 132 (132) | 347 | 328 | 1 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
-| 1969 | RSSSF + ogol | 16 | 240 (240) | 636 | 610 | 1 / 2 | Cruzeiro | RSSSF (classificação geral publicada) |
-| 1970 | RSSSF + ogol | 28 | 300 (300) | 771 | 694 | 2 / 4 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1969 | RSSSF + ogol | 16 | 240 (240) | 636 | 622 | 1 / 2 | Cruzeiro | RSSSF (classificação geral publicada) |
+| 1970 | RSSSF + ogol | 28 | 300 (300) | 771 | 696 | 2 / 4 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1971 | RSSSF + ogol | 21 | 177 (177) | 388 | 347 | 4 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1972 | RSSSF + ogol | 20 | 157 (157) | 348 | 306 | 6 / 3 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1973 | RSSSF + ogol | 16 | 125 (125) | 270 | 205 | 7 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -100,8 +100,8 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1984 | RSSSF + ogol | 14 | 194 (194) | 375 | 373 | 3 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF + ogol | 14 | 210 (207) | 371 | 236 | 1 / 4 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1986 | RSSSF + ogol | 16 | 240 (240) | 500 | 264 | 0 / 4 | Atlético-MG | RSSSF (classificação geral publicada) |
-| 1987 | RSSSF + ogol | 16 | 248 (248) | 429 | 421 | 0 / 4 | Cruzeiro | RSSSF (classificação geral publicada) |
-| 1988 | RSSSF + ogol | 16 | 240 (240) | 522 | 2 | 1 / 2 | Atlético-MG | RSSSF (classificação geral publicada) |
+| 1987 | RSSSF + ogol | 16 | 248 (248) | 429 | 423 | 0 / 4 | Cruzeiro | RSSSF (classificação geral publicada) |
+| 1988 | RSSSF + ogol | 16 | 240 (240) | 522 | 0 | 1 / 2 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1989 | RSSSF + ogol | 17 | 192 (188) | 409 | 0 | 5 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF + ogol | 18 | 307 (307) | 686 | 1 | 2 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF + ogol | 24 | 288 (288) | 553 | 0 | 8 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
@@ -115,7 +115,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1999 | RSSSF + ogol | 12 | 127 (127) | 312 | 312 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 12 | 114 (114) | 327 | 327 | 1 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 12 | 92 (92) | 243 | 232 | 2 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 8 | 56 (56) | 155 | 149 | 2 / 0 | Caldense | RSSSF (classificação geral publicada) |
+| 2002 | RSSSF + ogol | 8 | 56 (56) | 155 | 153 | 2 / 0 | Caldense | RSSSF (classificação geral publicada) |
 | 2003 | RSSSF + ogol | 13 | 78 (78) | 252 | 250 | 0 / 1 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 2004 | RSSSF + ogol | 14 | 97 (97) | 293 | 275 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 12 | 72 (72) | 208 | 208 | 1 / 0 | Ipatinga | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -135,7 +135,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 2019 | RSSSF + ogol | 12 | 76 (76) | 194 | 192 | 2 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 2020 | RSSSF + ogol | 12 | 72 (75) | 163 | 163 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 12 | 72 (75) | 152 | 152 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
-| 2022 | RSSSF + ogol | 12 | 73 (78) | 159 | 152 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 12 | 73 (78) | 159 | 154 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 12 | 59 (66) | 145 | 145 | 1 / 3 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 12 | 60 (66) | 168 | 157 | 3 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 12 | 54 (60) | 118 | 115 | 4 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -165,7 +165,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Fase única / -: América-MG tabela [8, 7, 1, 0, 22, 4] jogos [8, 6, 2, 0, 22, 4] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Sete de Setembro-MG tabela [6, 0, 1, 5, 4, 14] jogos [6, 0, 2, 4, 4, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - jogo anulado ou cancelado fica de fora: Villa Nova 10-1 Yale (1918-04-21) [annulled]
-- jogo anulado ou cancelado fica de fora: Luzitano 0-7 Villa Nova (1918-05-12) [annulled]
+- jogo anulado ou cancelado fica de fora: Luzitano 0-7 Villa Nova (1918-05-12) [annulled; Villa Nova lost the points because fielded an irregular player]
 - jogo anulado ou cancelado fica de fora: Villa Nova 0-2 América (1918-06-02) [annulled]
 - jogo anulado ou cancelado fica de fora: Sete de Setembro - Villa Nova (1918-06-23) [W.O.: victory awarded to Sete de Setembro; annulled]
 - jogo anulado ou cancelado fica de fora: Atlético - Villa Nova (1918-06-30) [W.O.: victory awarded to Atlético; annulled]
@@ -233,7 +233,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - jogo anulado ou cancelado fica de fora: Yale 0-3 Atlético (1923-08-26) [annulled]
 - jogo anulado ou cancelado fica de fora: Sete de Setembro 3-3 Luzitano (1923-08-26) [annulled]
 - jogo anulado ou cancelado fica de fora: Atlético 1-0 Luzitano (1923-10-07) [annulled]
-- jogo anulado ou cancelado fica de fora: Palestra Itália - Yale (1923-10-07) [W.O.: victory awarded to Yale; *]           [annulled]
+- jogo anulado ou cancelado fica de fora: Palestra Itália - Yale (1923-10-07) [W.O.: victory awarded to Yale; *]           [annulled; Palestra Italia walked over in advance O Palestra Itália informou à Liga que não compareceria e entregaria os pontos ao Yale]
 - jogo anulado ou cancelado fica de fora: América 1-0 Palestra Itália (1923-10-14) [annulled]
 - 1 jogos de repescagem contra clube de fora da divisão ficam fora (D-04): Progresso 0-3 Palmeiras (20/05/1923)
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — América-MG 6-0 Luzitano-MG: RSSSF 1923-07-08, ogol 1923-06-08; fica a da RSSSF
@@ -353,7 +353,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Fase única / -: Villa Nova-MG tabela [12, 7, 0, 5, 49, 21] jogos [12, 7, 0, 5, 49, 19] — placar diverge entre RSSSF e ogol em Villa Nova-MG x Calafate (None-None x 0-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase única / -: Sete de Setembro-MG tabela [12, 5, 1, 6, 30, 38] jogos [12, 5, 1, 6, 29, 38] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase única / -: Calafate tabela [12, 3, 2, 7, 16, 35] jogos [12, 3, 2, 7, 15, 35] — placar diverge entre RSSSF e ogol em Calafate x Palmeiras-MG (3-2 x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- jogo anulado ou cancelado fica de fora: Atlético 3-3 Calafate (1930-04-20) [annulled]
+- jogo anulado ou cancelado fica de fora: Atlético 3-3 Calafate (1930-04-20) [annulled; Calafate lost the points]
 - jogo anulado ou cancelado fica de fora: Atlético 9-0 Guarany (1930-04-27) [annulled]
 - jogo anulado ou cancelado fica de fora: Atlético 3-0 Sete de Setembro (1930-05-04) [annulled]
 - jogo anulado ou cancelado fica de fora: Atlético 1-2 Palestra Itália (1930-06-01) [annulled]

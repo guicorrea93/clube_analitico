@@ -102,6 +102,12 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
     from edicoes import ano_de as _ano_de, pagina_rsssf as _pagina
     _txt = lambda t: rsssf.texto(_ano_de(t), _pagina(t)) if rsssf_rj1.tem_pagina(t) else ""
     rebaixamento.calcular(edicoes, _txt, rebaixados_rsssf, nome, log)
+    for t, (clube, motivo) in REBAIXADOS_FONTES.items():   # rebaixado que a regra da página dá e a leitura não pegava
+        e = edicoes.get(t) or edicoes.get(int(t))
+        cid = next((c for p in (e or {}).get("partidas", []) for c in (p.mandante, p.visitante) if nome(c) == clube), None)
+        assert cid, f"{t}: {clube} não está na edição"
+        e["_rebaixados"] = set(e.get("_rebaixados") or rebaixados_rsssf(e)) | {cid}
+        OBS_EDICAO.setdefault(str(t), []).append(motivo)
     for ano, e in edicoes.items():
         ps = e["partidas"]
         for n, cid in e["mapa"].items():
@@ -303,6 +309,13 @@ def formato(desenho: list[str]) -> str:
     if all(d == "mata-mata" for d in saida):
         return "mata-mata"
     return " + ".join(saida)
+
+
+# rebaixado que a regra da página dá e a leitura não pegava (o clube joga a edição seguinte): temporada -> (clube, nota)
+REBAIXADOS_FONTES: dict[str, tuple[str, str]] = {
+    "2018": ("América-RJ", "rebaixados: America e Bonsucesso, os 2 últimos do Grupo X (a página: \"Os 2 últimos são rebaixados\"; "
+                           "Wikipédia pt, Campeonato Carioca de 2018); o America joga o Carioca de 2019 (RC5-516)"),
+}
 
 
 def rebaixados_rsssf(e: dict) -> set[str]:

@@ -4417,3 +4417,18 @@ e as fontes tentadas ficam escritos aqui, e reabre com fonte nova.
 
 **partida_id que mudam de jogo (contra b77996571):** ES 1977 (76: a Repescagem na ordem das fases), RO 2005 (6; 1 novo), SE 2006
 (25; 40 novos), CE 1928 (1 novo). Teste de carga: OK nas 27.
+
+## Parecer da revisão de 30/12 (2º, Brasil): parte 3, os baixos — 30/12/2026
+
+Nenhum campeão ou vice muda nesta parte.
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-508 (SE 2011) | feito | quando o placar da página está invertido e o ogol o corrige, os autores trocam de lado: o gol do Joabio fica com o Socorrense |
+| RC5-509 | feito em parte | leitor comum (`rsssf.separar_notas_dos_autores`): no texto dos autores só os autores; a nota numerada ("[2] ...", "[*] ...") e a frase da página entre colchetes vão para a nota do jogo, e o texto de outro jogo colado sai. Dos 103 da lista da revisão (BR26/notas_gols2.txt), 91 saíram; **ficam os 12 com "cancelled" ou "annulled"** (GO 1985-0153, MG 1920-0031, 1933-0060, 1955-0039, 1958-0177, PB 1931-0026, 1932-0019, 0023, 0025, 0037, PE 1986-0071, RN 1986-0026): na nota do jogo, a regra dos jogos anulados os tiraria (7 sumiram no teste). **Pergunta:** esses jogos saem do pacote (anulados) ou ficam com a nota? |
+| RC5-515 (SC 2015) | feito | o hexagonal e o quadrangular do rebaixamento separados: Metropolitano 5º e Criciúma 6º, depois Hermann Aichinger, Avaí, Guarani-SC e Marcílio Dias (rebaixados) |
+| RC5-516 (RJ 2018) | feito | América também rebaixado com o Bonsucesso (a regra da página e a Wikipédia pt), com a nota de que joga o Carioca de 2019 (`REBAIXADOS_FONTES` no pacote do RJ) |
+
+**partida_id que mudam de jogo (contra 26f48fa12):** SC 2015 (40: o quadrangular com fase própria). Teste de carga: OK nas 27.
+
+**Agente 1:** recarregar as ligas depois da reconferência das três partes (b77996571, 26f48fa12 e o desta parte).

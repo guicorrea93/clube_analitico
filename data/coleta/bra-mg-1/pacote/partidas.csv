@@ -14,7 +14,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1915-0013,1915,Fase única,,,1915-09-26,,Atlético-MG,Yale-MG,3,1,,,,,,,RSSSF Brasil,ogol:7931764,,
 1915-0014,1915,Fase única,,,1915-10-03,,Atlético-MG,América-MG,2,1,,,,,,,RSSSF Brasil,ogol:7931765,,
 1915-0015,1915,Fase única,,,1915-10-24,,Atlético-MG,Christovam Colombo,4,0,,,,,,,RSSSF Brasil,ogol:7931766,,
-1915-0016,1915,Fase única,,,1915-10-31,,América-MG,Yale-MG,,,,,awd,,,,RSSSF Brasil,ogol:7931767,[América walked over due to a friendly match that they played against Morro Velho in Nov 01],W.O.: vitória do Yale-MG
+1915-0016,1915,Fase única,,,1915-10-31,,América-MG,Yale-MG,,,,,awd,,,,RSSSF Brasil,ogol:7931767,,W.O.: vitória do Yale-MG; América walked over due to a friendly match that they played against Morro Velho in Nov 01
 1916-0001,1916,Fase única,,,1916-05-14,,Yale-MG,Atlético-MG,1,1,,,,,,,RSSSF Brasil,ogol:7945121,,
 1916-0002,1916,Fase única,,,1916-05-21,,Yale-MG,Sete de Setembro-MG,4,0,,,,,,,RSSSF Brasil,ogol:7945122,,
 1916-0003,1916,Fase única,,,1916-05-28,,América-MG,Yale-MG,0,1,,,,,,,RSSSF Brasil,ogol:7945123,,
@@ -40,7 +40,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1917-0003,1917,Fase única,,,1917-07-15,,América-MG,Christovam Colombo,6,0,,,,,,,RSSSF Brasil,ogol:7933543,,
 1917-0004,1917,Fase única,,,1917-07-22,,Yale-MG,Atlético-MG,2,2,,,,,,,RSSSF Brasil,ogol:7933542,,
 1917-0005,1917,Fase única,,,1917-07-22,,Yale-MG,Sete de Setembro-MG,,,,,awd,,,,RSSSF Brasil,ogol:7933544,,"placar desconhecido: vitória do Yale-MG (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
-1917-0006,1917,Fase única,,,1917-07-29,,Sete de Setembro-MG,Christovam Colombo,0,3,,,,,,,RSSSF Brasil,ogol:7933545,[Sete abandoned the field at minute 62. Result stood],
+1917-0006,1917,Fase única,,,1917-07-29,,Sete de Setembro-MG,Christovam Colombo,0,3,,,,,,,RSSSF Brasil,ogol:7933545,,Sete abandoned the field at minute 62. Result stood
 1917-0007,1917,Fase única,,,1917-08-05,,Atlético-MG,Christovam Colombo,3,0,,,,,,,RSSSF Brasil,ogol:7933546,,
 1917-0008,1917,Fase única,,,1917-08-12,,América-MG,Sete de Setembro-MG,,,,,awd,,,,RSSSF Brasil,ogol:7933547,,W.O.: vitória do América-MG
 1917-0009,1917,Fase única,,,1917-08-19,,América-MG,Yale-MG,1,0,,,,,,,RSSSF Brasil,ogol:7933548,,
@@ -71,16 +71,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1918-0014,1918,Fase única,,,1918-09-01,,América-MG,Atlético-MG,1,1,,,,,,,RSSSF Brasil,ogol:7941727,,
 1918-0015,1918,Fase única,,,1918-09-15,,Atlético-MG,Yale-MG,1,0,,,,,,,RSSSF Brasil,ogol:7941728,,
 1918-0016,1918,Fase única,,,1918-09-29,,Luzitano-MG,Atlético-MG,0,5,,,,,,,RSSSF Brasil,ogol:7941729,"[Gondim (2), Moura, ?]",
-1918-0017,1918,Fase única,,,1918-12-22,,América-MG,Sete de Setembro-MG,2,2,,,,,,,RSSSF Brasil,ogol:7941730,[América won the points because Sete de Setembro fielded an irregular player],adiado de Aug 11
+1918-0017,1918,Fase única,,,1918-12-22,,América-MG,Sete de Setembro-MG,2,2,,,,,,,RSSSF Brasil,ogol:7941730,,adiado de Aug 11; pontos dados ao América: o Sete de Setembro escalou um jogador irregular
 1919-0001,1919,Fase única,,,1919-05-11,,América-MG,Atlético-MG,5,0,,,,,,,RSSSF Brasil,ogol:7941822,,
 1919-0002,1919,Fase única,,,1919-05-18,,América-MG,Luzitano-MG,6,0,,,,,,,RSSSF Brasil,ogol:7941823,,
 1919-0003,1919,Fase única,,,1919-06-01,,Sete de Setembro-MG,Luzitano-MG,5,0,,,,,,,RSSSF Brasil,ogol:7941824,,
 1919-0004,1919,Fase única,,,1919-06-29,,Sete de Setembro-MG,América-MG,2,3,,,,,,,RSSSF Brasil,ogol:7941825,,
-1919-0005,1919,Fase única,,,1919-07-13,,Atlético-MG,Sete de Setembro-MG,,,,,awd,,,,RSSSF Brasil,,[Atlético walked over due to the 1st Souza Cruz Trophy match against Athletic-SJDR],W.O.: vitória do Sete de Setembro-MG
+1919-0005,1919,Fase única,,,1919-07-13,,Atlético-MG,Sete de Setembro-MG,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sete de Setembro-MG; Atlético walked over due to the 1st Souza Cruz Trophy match against Athletic-SJDR
 1919-0006,1919,Fase única,,,1919-08-17,,Atlético-MG,Luzitano-MG,4,0,,,,,,,RSSSF Brasil,ogol:7941826,,
-1919-0007,1919,Fase única,,,1919-08-24,,Sete de Setembro-MG,Atlético-MG,,,,,awd,,,,RSSSF Brasil,ogol:7941827,[Atlético walked over due to the 2nd Souza Cruz Trophy match against Athletic-SJDR at São João Del Rei],W.O.: vitória do Sete de Setembro-MG
+1919-0007,1919,Fase única,,,1919-08-24,,Sete de Setembro-MG,Atlético-MG,,,,,awd,,,,RSSSF Brasil,ogol:7941827,,W.O.: vitória do Sete de Setembro-MG; Atlético walked over due to the 2nd Souza Cruz Trophy match against Athletic-SJDR at São João Del Rei
 1919-0008,1919,Fase única,,,1919-09-28,,Atlético-MG,América-MG,3,3,,,,,,,RSSSF Brasil,ogol:7941828,"[Moura Costa (2), Doquinha; ?]",
-1919-0009,1919,Fase única,,,1919-10-05,,Luzitano-MG,Atlético-MG,,,,,awd,,,,RSSSF Brasil,ogol:7941829,[Atlético walked over due to the 3rd Souza Cruz Trophy match against Athletic-SJDR],W.O.: vitória do Luzitano-MG
+1919-0009,1919,Fase única,,,1919-10-05,,Luzitano-MG,Atlético-MG,,,,,awd,,,,RSSSF Brasil,ogol:7941829,,W.O.: vitória do Luzitano-MG; Atlético walked over due to the 3rd Souza Cruz Trophy match against Athletic-SJDR
 1919-0010,1919,Fase única,,,1919-10-26,,Sete de Setembro-MG,Luzitano-MG,2,0,,,,,,,RSSSF Brasil,ogol:7941830,,
 1919-0011,1919,Fase única,,,1919-11-02,,América-MG,Sete de Setembro-MG,4,2,,,,,,,RSSSF Brasil,ogol:7941831,,
 1919-0012,1919,Fase única,,,1919-11-09,,Luzitano-MG,América-MG,,,,,awd,,,,RSSSF Brasil,ogol:7942024,,W.O.: vitória do América-MG
@@ -195,7 +195,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1922-0029,1922,Fase única,,,1922-09-03,,Luzitano-MG,Progresso-BH,,,,,awd,,,,RSSSF Brasil,ogol:7933170,,"placar desconhecido: vitória do Luzitano-MG (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)"
 1922-0030,1922,Fase única,,,1922-09-10,,Sete de Setembro-MG,Luzitano-MG,4,1,,,,,,,RSSSF Brasil,ogol:7933171,,
 1922-0031,1922,Fase única,,,1922-09-10,,Cruzeiro,Progresso-BH,6,1,,,,,,,RSSSF Brasil,ogol:7933172,,
-1922-0032,1922,Fase única,,,1922-09-17,,Atlético-MG,Cruzeiro,,,,,awd,,,,RSSSF Brasil,ogol:7933173,[Atlético walked over in advance in order to play a friendly match in Sete Lagoas against Democrata],W.O.: vitória do Cruzeiro
+1922-0032,1922,Fase única,,,1922-09-17,,Atlético-MG,Cruzeiro,,,,,awd,,,,RSSSF Brasil,ogol:7933173,,W.O.: vitória do Cruzeiro; Atlético walked over in advance in order to play a friendly match in Sete Lagoas against Democrata
 1922-0033,1922,Fase única,,,1922-09-17,,América-MG,Progresso-BH,,,,,awd,,,,RSSSF Brasil,ogol:7933174,,W.O.: vitória do América-MG
 1922-0034,1922,Fase única,,,1922-09-24,,Luzitano-MG,América-MG,1,7,,,,,,,RSSSF Brasil,ogol:7933175,,
 1922-0035,1922,Fase única,,,1922-09-24,,Sete de Setembro-MG,Yale-MG,1,4,,,,,,,RSSSF Brasil,ogol:7933176,,
@@ -346,7 +346,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1928-0018,1928,Fase única,,,1928-07-01,,Atlético-MG,Guarany B. Horizonte,5,0,,,,,,,RSSSF Brasil,ogol:7905718,,
 1928-0019,1928,Fase única,,,1928-07-08,,Villa Nova-MG,Palmeiras-MG,9,1,,,,,,,RSSSF Brasil,ogol:7905719,,
 1928-0020,1928,Fase única,,,1928-07-08,,Cruzeiro,Sete de Setembro-MG,9,1,,,,,,,RSSSF Brasil,ogol:7905720,,
-1928-0021,1928,Fase única,,,1928-07-15,,Guarany B. Horizonte,Palmeiras-MG,0,1,,,,,,,RSSSF Brasil,ogol:7905721,[Cannabrava] [Guarany won the points because Palmeiras fielded an irregular player and thus lost the points in the sports court],
+1928-0021,1928,Fase única,,,1928-07-15,,Guarany B. Horizonte,Palmeiras-MG,0,1,,,,,,,RSSSF Brasil,ogol:7905721,,Guarany won the points because Palmeiras fielded an irregular player and thus lost the points in the sports court
 1928-0022,1928,Fase única,,,1928-07-22,,Villa Nova-MG,Alves Nogueira,4,2,,,,,,,RSSSF Brasil,ogol:7905722,,
 1928-0023,1928,Fase única,,,1928-07-29,,América-MG,Palmeiras-MG,14,0,,,,,,,RSSSF Brasil,ogol:7905723,,
 1928-0024,1928,Fase única,,,1928-07-29,,Villa Nova-MG,Sete de Setembro-MG,6,0,,,,,,,RSSSF Brasil,ogol:7905724,"[Lêra (2), Pires (2), Carvalho, Natalino] [Agu 5]",
@@ -397,7 +397,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1928-0069,1928,Fase única,,,1928-12-30,,Guarany B. Horizonte,Cruzeiro,,,,,awd,,,,RSSSF Brasil,ogol:7905767,,W.O.: vitória do Cruzeiro
 1928-0070,1928,Fase única,,,1929-01-06,,Atlético-MG,Alves Nogueira,3,3,,,,,,,RSSSF Brasil,ogol:7905768,,
 1928-0071,1928,Fase única,,,1929-01-06,,Cruzeiro,Villa Nova-MG,6,1,,,,,,,RSSSF Brasil,ogol:7905769,,
-1928-0072,1928,Fase única,,,1929-01-13,,Atlético-MG,Villa Nova-MG,5,2,,,,,,,RSSSF Brasil,ogol:7905770,"[Mário de Castro (4), Orlando Vaz;  [This match has been started in December 23, but it was interrupted due to a disagreement between the two teams].",
+1928-0072,1928,Fase única,,,1929-01-13,,Atlético-MG,Villa Nova-MG,5,2,,,,,,,RSSSF Brasil,ogol:7905770,"Mário de Castro (4), Orlando Vaz; .","This match has been started in December 23, but it was interrupted due to a disagreement between the two teams"
 1929-0001,1929,Fase única,,,1929-04-14,,Palmeiras-MG,Santa Cruz B. Horizonte,1,3,,,,,,,RSSSF Brasil,,,
 1929-0002,1929,Fase única,,,1929-05-19,,Palmeiras-MG,Santa Cruz B. Horizonte,3,0,,,,,,,RSSSF Brasil,,,
 1929-0003,1929,Primeira fase,,,1929-04-21,,América-MG,Alves Nogueira,11,1,,,,,,,RSSSF Brasil,ogol:7904137,"[Satyro Taboada (3), Canhoto, Stancioli (3), Adelmar (3), Badú]",
@@ -638,8 +638,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1933-0025,1933,Fase única,,,1933-08-06,,Sport-MG,Tupynambás,2,4,,,,,,,RSSSF Brasil,ogol:7888028,,
 1933-0026,1933,Fase única,,,1933-08-06,,Cruzeiro,Atlético-MG,2,1,,,,,,,RSSSF Brasil,ogol:7888029,,
 1933-0027,1933,Fase única,,,1933-08-13,,Siderúrgica,Tupynambás,1,3,,,,,,,RSSSF Brasil,ogol:7888030,,
-1933-0028,1933,Fase única,,,1933-08-13,,Sport-MG,Tupi,2,4,,,,,,,RSSSF Brasil,ogol:7888031,"[Cabinho (2); Neri (2), Lage, Miro] [Hamilton Martins of Tupinambás offered 300$000 for the referee Jayme Mota to facilitate the victory of Tupi. Even the referee recorded the advance of 200$000 in office. The board of Sport eliminated Quim and Eurico because they are sold in the match (DT, 08/17/1933)]",
-1933-0029,1933,Fase única,,,1933-08-13,,América-MG,Cruzeiro,2,2,,,,,,,RSSSF Brasil,ogol:7888032,"[Apocalipse, Paulista; Ninão (2)] [Match suspended after 77', because America withdrew from field, Palestra won the 2 points]",
+1933-0028,1933,Fase única,,,1933-08-13,,Sport-MG,Tupi,2,4,,,,,,,RSSSF Brasil,ogol:7888031,,"Hamilton Martins of Tupinambás offered 300$000 for the referee Jayme Mota to facilitate the victory of Tupi. Even the referee recorded the advance of 200$000 in office. The board of Sport eliminated Quim and Eurico because they are sold in the match (DT, 08/17/1933)"
+1933-0029,1933,Fase única,,,1933-08-13,,América-MG,Cruzeiro,2,2,,,,,,,RSSSF Brasil,ogol:7888032,,"Match suspended after 77', because America withdrew from field, Palestra won the 2 points"
 1933-0030,1933,Fase única,,,1933-08-13,,Villa Nova-MG,Atlético-MG,3,0,,,,,,,RSSSF Brasil,ogol:7888033,,
 1933-0031,1933,Fase única,,,1933-08-20,,Tupi,Villa Nova-MG,1,3,,,,,,,RSSSF Brasil,ogol:7888034,,
 1933-0032,1933,Fase única,,,1933-08-20,,Siderúrgica,América-MG,5,1,,,,,,,RSSSF Brasil,ogol:7888035,,
@@ -661,12 +661,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1933-0048,1933,Fase única,,,1933-10-08,,América-MG,Tupynambás,4,2,,,,,,,RSSSF Brasil,ogol:7888051,,
 1933-0049,1933,Fase única,,,1933-10-08,,Siderúrgica,Atlético-MG,0,2,,,,,,,RSSSF Brasil,ogol:7888052,,
 1933-0050,1933,Fase única,,,1933-10-08,,Tupi,Cruzeiro,4,3,,,,,,,RSSSF Brasil,ogol:7888053,,
-1933-0051,1933,Fase única,,,1933-10-15,,Villa Nova-MG,Tupi,3,0,,,,,,,RSSSF Brasil,ogol:7888054,"[Alfredo Bernardino (2), Vareta] [Match suspended after 60' due to widespread confusion, no one won the points]",
+1933-0051,1933,Fase única,,,1933-10-15,,Villa Nova-MG,Tupi,3,0,,,,,,,RSSSF Brasil,ogol:7888054,,"Match suspended after 60' due to widespread confusion, no one won the points"
 1933-0052,1933,Fase única,,,1933-10-15,,Cruzeiro,Siderúrgica,1,0,,,,,,,RSSSF Brasil,ogol:7888055,,
 1933-0053,1933,Fase única,,,1933-10-15,,Sport-MG,Atlético-MG,2,1,,,,,,,RSSSF Brasil,ogol:7888056,,
 1933-0054,1933,Fase única,,,1933-10-22,,Atlético-MG,Cruzeiro,2,3,,,,,,,RSSSF Brasil,ogol:7888057,,
 1933-0055,1933,Fase única,,,1933-10-22,,Tupynambás,Siderúrgica,2,3,,,,,,,RSSSF Brasil,ogol:7888058,,
-1933-0056,1933,Fase única,,,1933-10-22,,Retiro,Villa Nova-MG,1,0,,,,,,,RSSSF Brasil,ogol:7888059,"[Pires] [Match suspended after 71' due to widespread confusion, no one won the points]",
+1933-0056,1933,Fase única,,,1933-10-22,,Retiro,Villa Nova-MG,1,0,,,,,,,RSSSF Brasil,ogol:7888059,,"Match suspended after 71' due to widespread confusion, no one won the points"
 1933-0057,1933,Fase única,,,1933-10-25,,Tupi,Siderúrgica,3,0,,,,,,,RSSSF Brasil,ogol:7888060,,
 1933-0058,1933,Fase única,,,1933-10-29,,Cruzeiro,América-MG,2,2,,,,,,,RSSSF Brasil,ogol:7888061,,
 1933-0059,1933,Fase única,,,1933-10-29,,Tupynambás,Atlético-MG,,,,,n/p,,,,RSSSF Brasil,,,jogo adiado sem data e não disputado
@@ -724,7 +724,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1934-0039,1934,Fase única,,,1934-09-30,,Cruzeiro,Siderúrgica,1,1,,,,,,,RSSSF Brasil,ogol:7887910,,
 1934-0040,1934,Fase única,,,1934-10-07,,Cruzeiro,Villa Nova-MG,0,3,,,,,,,RSSSF Brasil,ogol:7887911,,
 1934-0041,1934,Fase única,,,1934-10-07,,Sete de Setembro-MG,América-MG,2,5,,,,,,,RSSSF Brasil,ogol:7887912,,
-1934-0042,1934,Fase única,,,1934-11-18,,Villa Nova-MG,Atlético-MG,1,0,,,,,,,RSSSF Brasil,ogol:7887913,[Perácio] [This match has been started in September 30 at Villa Nova but was interrupted due to poor lighting.],local: Siderúrgica
+1934-0042,1934,Fase única,,,1934-11-18,,Villa Nova-MG,Atlético-MG,1,0,,,,,,,RSSSF Brasil,ogol:7887913,,local: Siderúrgica; This match has been started in September 30 at Villa Nova but was interrupted due to poor lighting.
 1934-0043,1934,Final,,,1934-12-16,,Villa Nova-MG,Tupynambás,2,0,,,,,,,RSSSF Brasil,ogol:7887914,,local: América
 1935-0001,1935,Fase única,,,1935-03-31,,Cruzeiro,Retiro,2,1,,,,,,,RSSSF Brasil,ogol:7887821,,
 1935-0002,1935,Fase única,,,1935-03-31,,Villa Nova-MG,Atlético-MG,3,1,,,,,,,RSSSF Brasil,ogol:7887822,,
@@ -894,7 +894,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1940-0005,1940,Fase única,,,1940-06-09,,Siderúrgica,América-MG,2,1,,,,,,,RSSSF Brasil,ogol:7883520,,
 1940-0006,1940,Fase única,,,1940-06-16,,Villa Nova-MG,Atlético-MG,1,1,,,,,,,RSSSF Brasil,ogol:7883521,,
 1940-0007,1940,Fase única,,,1940-06-23,,Cruzeiro,Atlético-MG,2,2,,,,,,,RSSSF Brasil,ogol:7883523,,
-1940-0008,1940,Fase única,,,1940-06-30,,América-MG,Cruzeiro,3,2,,,,,,,RSSSF Brasil,ogol:7883525,"[Baiano, Madureira (2); Niginho, Geninho] [América lost the points for having fielded an irregular player]",
+1940-0008,1940,Fase única,,,1940-06-30,,América-MG,Cruzeiro,3,2,,,,,,,RSSSF Brasil,ogol:7883525,,o América lost the points for having escalou um jogador irregular
 1940-0009,1940,Fase única,,,1940-07-14,,Atlético-MG,América-MG,5,0,,,,,,,RSSSF Brasil,ogol:7883527,,
 1940-0010,1940,Fase única,,,1940-07-21,,Siderúrgica,Villa Nova-MG,2,2,,,,,,,RSSSF Brasil,ogol:7883528,,
 1940-0011,1940,Fase única,,,1940-10-27,,Atlético-MG,Villa Nova-MG,7,1,,,,,,,RSSSF Brasil,ogol:7883530,,
@@ -970,7 +970,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1942-0006,1942,Fase única,,,1942-06-14,,Cruzeiro,Siderúrgica,1,0,,,,,,,RSSSF Brasil,ogol:7880226,,
 1942-0007,1942,Fase única,,,1942-06-21,,América-MG,Sete de Setembro-MG,0,1,,,,,,,RSSSF Brasil,ogol:7880228,,
 1942-0008,1942,Fase única,,,1942-06-28,,Atlético-MG,Villa Nova-MG,4,1,,,,,,,RSSSF Brasil,ogol:7880229,,
-1942-0009,1942,Fase única,,,1942-07-05,,Cruzeiro,América-MG,1,1,,,,,,,RSSSF Brasil,ogol:7880232,[Ismael; Téo] [Palestra won the points because America fielded an irregular player],
+1942-0009,1942,Fase única,,,1942-07-05,,Cruzeiro,América-MG,1,1,,,,,,,RSSSF Brasil,ogol:7880232,,pontos dados ao Palestra: o America escalou um jogador irregular
 1942-0010,1942,Fase única,,,1942-07-12,,Siderúrgica,Atlético-MG,0,4,,,,,,,RSSSF Brasil,ogol:7880231,,
 1942-0011,1942,Fase única,,,1942-07-19,,Villa Nova-MG,Cruzeiro,1,3,,,,,,,RSSSF Brasil,ogol:7880234,,
 1942-0012,1942,Fase única,,,1942-07-19,,Sete de Setembro-MG,Atlético-MG,0,2,,,,,,,RSSSF Brasil,ogol:7880235,,
@@ -1101,7 +1101,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1945-0032,1945,Fase única,,,1945-08-12,,Uberaba,Cruzeiro,3,3,,,,,,,RSSSF Brasil,ogol:7872516,,
 1945-0033,1945,Fase única,,,1945-08-19,,Uberaba,Siderúrgica,2,3,,,,,,,RSSSF Brasil,ogol:7872517,,
 1945-0034,1945,Fase única,,,1945-08-19,,Sete de Setembro-MG,Atlético-MG,3,6,,,,,,,RSSSF Brasil,ogol:7872518,,
-1945-0035,1945,Fase única,,,1945-08-25,,Uberaba,Sete de Setembro-MG,,,,,awd,,,,RSSSF Brasil,ogol:7872519,[Sete de Setembro win the points],W.O.: vitória do Sete de Setembro-MG
+1945-0035,1945,Fase única,,,1945-08-25,,Uberaba,Sete de Setembro-MG,,,,,awd,,,,RSSSF Brasil,ogol:7872519,,W.O.: vitória do Sete de Setembro-MG; Sete de Setembro win the points
 1945-0036,1945,Fase única,,,1945-08-26,,Villa Nova-MG,Atlético-MG,3,1,,,,,,,RSSSF Brasil,ogol:7872520,,
 1945-0037,1945,Fase única,,,1945-08-26,,Cruzeiro,América-MG,3,2,,,,,,,RSSSF Brasil,ogol:7872521,"[Niginho (2); Ismael; Gabardinho, Gabardo]",
 1945-0038,1945,Fase única,,,1945-09-02,,Atlético-MG,Siderúrgica,3,0,,,,,,,RSSSF Brasil,ogol:7872522,,
@@ -1320,10 +1320,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1949-0020,1949,Fase única,,,1949-06-26,,Metalusina,Sete de Setembro-MG,4,0,,,,,,,RSSSF Brasil,ogol:7869482,,
 1949-0021,1949,Fase única,,,1949-07-03,,Siderúrgica,Villa Nova-MG,1,0,,,,,,,RSSSF Brasil,ogol:7869483,,
 1949-0022,1949,Fase única,,,1949-07-10,,Cruzeiro,Sete de Setembro-MG,1,0,,,,,,,RSSSF Brasil,ogol:7869484,,
-1949-0023,1949,Fase única,,,1949-07-10,,Atlético-MG,Villa Nova-MG,2,3,,,,,,,RSSSF Brasil,ogol:7869485,"[Neném, Osório (2); Nívio, Lucas Miranda] [Atlético won the points due to irregular Villa Nova's player]",
+1949-0023,1949,Fase única,,,1949-07-10,,Atlético-MG,Villa Nova-MG,2,3,,,,,,,RSSSF Brasil,ogol:7869485,"[Neném, Osório (2); Nívio, Lucas Miranda]",Atlético won the points due to irregular Villa Nova's player
 1949-0024,1949,Fase única,,,1949-07-16,,Atlético-MG,Sete de Setembro-MG,2,1,,,,,,,RSSSF Brasil,ogol:7869486,,
 1949-0025,1949,Fase única,,,1949-07-17,,América-MG,Siderúrgica,5,2,,,,,,,RSSSF Brasil,ogol:7869487,,
-1949-0026,1949,Fase única,,,1949-07-17,,Metalusina,Villa Nova-MG,1,1,,,,,,,RSSSF Brasil,ogol:7869488,[Álvaro; Osório] [Metalusina won the points due to irregular Villa Nova's player],
+1949-0026,1949,Fase única,,,1949-07-17,,Metalusina,Villa Nova-MG,1,1,,,,,,,RSSSF Brasil,ogol:7869488,,Metalusina won the points due to irregular Villa Nova's player
 1949-0027,1949,Fase única,,,1949-07-23,,Cruzeiro,Siderúrgica,3,1,,,,,,,RSSSF Brasil,ogol:7869489,,
 1949-0028,1949,Fase única,,,1949-07-24,,Villa Nova-MG,Sete de Setembro-MG,3,2,,,,,,,RSSSF Brasil,ogol:7869490,,
 1949-0029,1949,Fase única,,,1949-07-24,,América-MG,Metalusina,3,1,,,,,,,RSSSF Brasil,ogol:7869491,,
@@ -1926,7 +1926,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1957-0009,1957,Primeira fase,,,1957-07-07,,Cruzeiro,Asas,1,1,,,,,,,RSSSF Brasil,ogol:7623279,,
 1957-0010,1957,Primeira fase,,,1957-07-07,,Metalusina,Sete de Setembro-MG,1,1,,,,,,,RSSSF Brasil,ogol:7623280,,
 1957-0011,1957,Primeira fase,,,1957-07-13,,América-MG,Meridional,2,2,,,,,,,RSSSF Brasil,ogol:7623298,,
-1957-0012,1957,Primeira fase,,,1957-07-13,,Sete de Setembro-MG,Cruzeiro,1,4,,,,,,,RSSSF Brasil,ogol:7623299,"[Márcio; Aires (20, Jair, Venâncio] [Jul 14] Asas            3-4  Atlético [Orlandinho (2), Altair; Tomazinho (2), vaduca]",
+1957-0012,1957,Primeira fase,,,1957-07-13,,Sete de Setembro-MG,Cruzeiro,1,4,,,,,,,RSSSF Brasil,ogol:7623299,"[Márcio; Aires (20, Jair, Venâncio] [Jul 14] [Orlandinho (2), Altair; Tomazinho (2), vaduca]",
 1957-0013,1957,Primeira fase,,,1957-07-13,,Siderúrgica,Metalusina,5,0,,,,,,,RSSSF Brasil,ogol:7623301,,
 1957-0014,1957,Primeira fase,,,1957-07-14,,Asas,Atlético-MG,3,4,,,,,,,ogol,ogol:7623300,,
 1957-0015,1957,Primeira fase,,,1957-07-20,,América-MG,Cruzeiro,2,2,,,,,,,RSSSF Brasil,ogol:7623302,,
@@ -3313,13 +3313,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1965-0100,1965,Fase única,,17,1965-12-12,,Valeriodoce,Democrata-SL,1,0,,,,,,,RSSSF Brasil,ogol:6413072,,
 1965-0101,1965,Fase única,,17,1965-12-12,,Villa Nova-MG,Uberlândia,3,2,,,,,,,RSSSF Brasil,ogol:6413073,,
 1965-0102,1965,Fase única,,17,1965-12-12,,Nacional Uberaba,Renascença,3,2,,,,,,,RSSSF Brasil,ogol:6413074,,
-1965-0103,1965,Fase única,,18,1966-01-15,,Uberaba,Renascença,0,0,,,,,,,RSSSF Brasil,ogol:6413075,[Renacença won the points due irregular Uberaba's player fielded],
+1965-0103,1965,Fase única,,18,1966-01-15,,Uberaba,Renascença,0,0,,,,,,,RSSSF Brasil,ogol:6413075,,Renacença won the points due irregular Uberaba's player fielded
 1965-0104,1965,Fase única,,18,1966-01-23,,Cruzeiro,América-MG,3,2,,,,,,,RSSSF Brasil,ogol:6413076,,
 1965-0105,1965,Fase única,,18,1966-01-23,,Guarani-MG,Atlético-MG,1,0,,,,,,,RSSSF Brasil,ogol:6413077,,
 1965-0106,1965,Fase única,,18,1966-01-23,,Nacional Uberaba,Villa Nova-MG,2,0,,,,,,,RSSSF Brasil,ogol:6413078,,
 1965-0107,1965,Fase única,,18,1966-01-23,,Uberlândia,Democrata-SL,0,0,,,,,,,RSSSF Brasil,ogol:6413079,,
 1965-0108,1965,Fase única,,18,1966-01-23,,Siderúrgica,Valeriodoce,2,2,,,,,,,RSSSF Brasil,ogol:6413080,,
-1965-0109,1965,Fase única,,19,1966-01-25,,Uberaba,Villa Nova-MG,2,1,,,,,,,RSSSF Brasil,ogol:6413081,"[Dodó (Own goal), Carlos Alberto; Paulinho] [Villa Nova won the points due irregular Uberaba's player fielded]",
+1965-0109,1965,Fase única,,19,1966-01-25,,Uberaba,Villa Nova-MG,2,1,,,,,,,RSSSF Brasil,ogol:6413081,,Villa Nova won the points due irregular Uberaba's player fielded
 1965-0110,1965,Fase única,,19,1966-01-27,,Atlético-MG,Nacional Uberaba,1,2,,,,,,,RSSSF Brasil,ogol:6413082,,
 1965-0111,1965,Fase única,,19,1966-01-29,,Cruzeiro,Renascença,1,3,,,,,,,RSSSF Brasil,ogol:6413083,,
 1965-0112,1965,Fase única,,19,1966-01-30,,América-MG,Siderúrgica,2,0,,,,,,,RSSSF Brasil,ogol:6413084,,
@@ -3747,13 +3747,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-0004,1969,Primeira fase,,,1969-01-26,,Uberlândia,Villa Nova-MG,2,0,,,,,,,RSSSF Brasil,ogol:6409309,,
 1969-0005,1969,Primeira fase,,,1969-01-26,,Uberaba,Independente-MG,1,1,,,,,,,RSSSF Brasil,ogol:6409310,,
 1969-0006,1969,Primeira fase,,,1969-01-26,,Tupi,Villa do Carmo,2,0,,,,,,,RSSSF Brasil,ogol:6409311,,
-1969-0007,1969,Primeira fase,,,1969-01-26,,Democrata-GV,Usipa,0,0,,,,,,,RSSSF Brasil,ogol:6409312,[Usipa won the points because Democrata-GV fielded irregular players],
+1969-0007,1969,Primeira fase,,,1969-01-26,,Democrata-GV,Usipa,0,0,,,,,,,RSSSF Brasil,ogol:6409312,,Usipa won the points because Democrata-GV fielded irregular players
 1969-0008,1969,Primeira fase,,,1969-01-29,,Uberaba,Villa Nova-MG,1,1,,,,,,,RSSSF Brasil,ogol:6409313,,
 1969-0009,1969,Primeira fase,,,1969-02-01,,Atlético-MG,Valeriodoce,2,1,,,,,,,RSSSF Brasil,ogol:6409314,,
 1969-0010,1969,Primeira fase,,,1969-02-02,,América-MG,Democrata-GV,3,0,,,,,,,RSSSF Brasil,ogol:6409315,,
 1969-0011,1969,Primeira fase,,,1969-02-02,,Uberlândia,Independente-MG,0,3,,,,,,,RSSSF Brasil,ogol:6409316,,
 1969-0012,1969,Primeira fase,,,1969-02-02,,Usipa,Tupi,1,0,,,,,,,RSSSF Brasil,ogol:6409317,,
-1969-0013,1969,Primeira fase,,,1969-02-02,,Formiga,Sete de Setembro-MG,3,0,,,,,,,RSSSF Brasil,ogol:6409318,"[Canhoto (2), Jair] [Sete de Setembro won the points because Formiga fielded irregular players]",
+1969-0013,1969,Primeira fase,,,1969-02-02,,Formiga,Sete de Setembro-MG,3,0,,,,,,,RSSSF Brasil,ogol:6409318,,Sete de Setembro won the points because Formiga fielded irregular players
 1969-0014,1969,Primeira fase,,,1969-02-02,,Araxá,Villa do Carmo,5,0,,,,,,,RSSSF Brasil,ogol:6409319,,
 1969-0015,1969,Primeira fase,,,1969-02-07,,América-MG,Democrata-SL,2,1,,,,,,,RSSSF Brasil,ogol:6409320,,
 1969-0016,1969,Primeira fase,,,1969-02-08,,Sete de Setembro-MG,Araxá,1,2,,,,,,,RSSSF Brasil,ogol:6409321,,
@@ -3802,7 +3802,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-0059,1969,Primeira fase,,,1969-03-23,,Formiga,Usipa,4,0,,,,,,,RSSSF Brasil,ogol:6409364,,
 1969-0060,1969,Primeira fase,,,1969-03-23,,Independente-MG,Villa do Carmo,3,2,,,,,,,RSSSF Brasil,ogol:6409365,,
 1969-0061,1969,Primeira fase,,,1969-03-23,,Valeriodoce,Sete de Setembro-MG,3,0,,,,,,,RSSSF Brasil,ogol:6409366,,
-1969-0062,1969,Primeira fase,,,1969-03-23,,Tupi,Democrata-SL,0,0,,,,,,,RSSSF Brasil,ogol:6409367,[Tupi won the points because Democrata-SL fielded an irregular player],
+1969-0062,1969,Primeira fase,,,1969-03-23,,Tupi,Democrata-SL,0,0,,,,,,,RSSSF Brasil,ogol:6409367,,pontos dados ao Tupi: o Democrata-SL escalou um jogador irregular
 1969-0063,1969,Primeira fase,,,1969-03-26,,Usipa,Uberaba,1,2,,,,,,,RSSSF Brasil,ogol:6409368,,
 1969-0064,1969,Primeira fase,,,1969-03-29,,Atlético-MG,Villa Nova-MG,4,0,,,,,,,RSSSF Brasil,ogol:6409369,,
 1969-0065,1969,Primeira fase,,,1969-03-29,,Sete de Setembro-MG,Usipa,2,1,,,,,,,RSSSF Brasil,ogol:6409370,,
@@ -3832,14 +3832,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-0089,1969,Primeira fase,,,1969-04-20,,Uberaba,Atlético-MG,0,1,,,,,,,RSSSF Brasil,ogol:6409394,,
 1969-0090,1969,Primeira fase,,,1969-04-20,,Sete de Setembro-MG,Democrata-GV,1,3,,,,,,,RSSSF Brasil,ogol:6409395,,
 1969-0091,1969,Primeira fase,,,1969-04-20,,América-MG,Villa Nova-MG,2,2,,,,,,,RSSSF Brasil,ogol:6409396,,
-1969-0092,1969,Primeira fase,,,1969-04-20,,Villa do Carmo,Democrata-SL,2,2,,,,,,,RSSSF Brasil,ogol:6409397,"[Clóvis, Zé Antônio; Dico, Tiê] [Democrata-SL won the points because Villa do Carmo fielded an irregular player]",
+1969-0092,1969,Primeira fase,,,1969-04-20,,Villa do Carmo,Democrata-SL,2,2,,,,,,,RSSSF Brasil,ogol:6409397,,pontos dados ao Democrata-SL: o Villa do Carmo escalou um jogador irregular
 1969-0093,1969,Primeira fase,,,1969-04-20,,Tupi,Valeriodoce,4,3,,,,,,,RSSSF Brasil,ogol:6409398,,
 1969-0094,1969,Primeira fase,,,1969-04-20,,Formiga,Uberlândia,3,1,,,,,,,RSSSF Brasil,ogol:6409399,,
 1969-0095,1969,Primeira fase,,,1969-04-20,,Araxá,Independente-MG,0,0,,,,,,,RSSSF Brasil,ogol:6409400,,
 1969-0096,1969,Primeira fase,,,1969-04-26,,Democrata-SL,Valeriodoce,0,1,,,,,,,RSSSF Brasil,ogol:6409401,,
 1969-0097,1969,Primeira fase,,,1969-04-27,,América-MG,Cruzeiro,0,1,,,,,,,RSSSF Brasil,ogol:6409402,,
 1969-0098,1969,Primeira fase,,,1969-04-27,,Independente-MG,Atlético-MG,0,1,,,,,,,RSSSF Brasil,ogol:6409403,,
-1969-0099,1969,Primeira fase,,,1969-04-27,,Democrata-GV,Uberaba,5,0,,,,,,,RSSSF Brasil,ogol:6409404,"[Marco Antônio (2), Antoninho, Crispim, Coutinho] [Uberaba won the points because Democrata-GV fielded irregular players]",
+1969-0099,1969,Primeira fase,,,1969-04-27,,Democrata-GV,Uberaba,5,0,,,,,,,RSSSF Brasil,ogol:6409404,,Uberaba won the points because Democrata-GV fielded irregular players
 1969-0100,1969,Primeira fase,,,1969-04-27,,Formiga,Tupi,3,1,,,,,,,RSSSF Brasil,ogol:6409405,,
 1969-0101,1969,Primeira fase,,,1969-04-27,,Villa Nova-MG,Sete de Setembro-MG,2,0,,,,,,,RSSSF Brasil,ogol:6409406,,
 1969-0102,1969,Primeira fase,,,1969-04-27,,Uberlândia,Araxá,3,0,,,,,,,RSSSF Brasil,ogol:6409407,,
@@ -4275,7 +4275,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0292,1970,Fase final,,21,1970-09-17,,Cruzeiro,Sport-MG,1,2,,,,,,,RSSSF Brasil,ogol:6409901,,
 1970-0293,1970,Fase final,,21,1970-09-17,,Atlético Três Corações,Uberlândia,2,2,,,,,,,RSSSF Brasil,ogol:6409902,[Unknown scorers],
 1970-0294,1970,Fase final,,21,1970-09-17,,América-MG,Fluminense-MG,1,0,,,,,,,RSSSF Brasil,ogol:6409903,,
-1970-0295,1970,Fase final,,22,1970-09-20,,Cruzeiro,Atlético-MG,1,1,,,,,,,RSSSF Brasil,ogol:6409904,[Zé Carlos; Dario] [Atlético won the points due irregular player Brito fielded by Cruzeiro],
+1970-0295,1970,Fase final,,22,1970-09-20,,Cruzeiro,Atlético-MG,1,1,,,,,,,RSSSF Brasil,ogol:6409904,,Atlético won the points due irregular player Brito fielded by Cruzeiro
 1970-0296,1970,Fase final,,22,1970-09-20,,Uberaba,América-MG,2,2,,,,,,,RSSSF Brasil,ogol:6409905,,
 1970-0297,1970,Fase final,,22,1970-09-20,,Sport-MG,Villa Nova-MG,0,1,,,,,,,RSSSF Brasil,ogol:6409906,,
 1970-0298,1970,Fase final,,22,1970-09-20,,Flamengo FC-MG,Atlético Três Corações,4,1,,,,,,,RSSSF Brasil,ogol:6409907,,
@@ -4480,7 +4480,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1972-0020,1972,Fase classificatória,Grupo A,10,1971-10-10,,Araguari,Nacional Uberaba,2,2,,,,,,,RSSSF Brasil,ogol:2239646,,
 1972-0021,1972,Fase classificatória,Grupo B,1,1971-08-07,,Fabril,Flamengo FC-MG,1,0,,,,,,,RSSSF Brasil,ogol:2239647,,
 1972-0022,1972,Fase classificatória,Grupo B,1,1971-08-07,,Atlético Três Corações,Caldense,1,1,,,,,,,RSSSF Brasil,ogol:2239648,,
-1972-0023,1972,Fase classificatória,Grupo B,2,1971-08-15,,Flamengo FC-MG,Atlético Três Corações,0,0,,,awd,,,,RSSSF Brasil,ogol:2239650,"[originally 0-0, Atlético-TC was awarded the points]",
+1972-0023,1972,Fase classificatória,Grupo B,2,1971-08-15,,Flamengo FC-MG,Atlético Três Corações,0,0,,,awd,,,,RSSSF Brasil,ogol:2239650,,"originally 0-0, Atlético-TC was awarded the points"
 1972-0024,1972,Fase classificatória,Grupo B,2,1971-08-15,,Caldense,Fabril,1,1,,,,,,,RSSSF Brasil,ogol:2239649,,
 1972-0025,1972,Fase classificatória,Grupo B,3,1971-08-22,,Fabril,Atlético Três Corações,1,1,,,,,,,RSSSF Brasil,ogol:2239651,[Unknown scorers],
 1972-0026,1972,Fase classificatória,Grupo B,3,1971-08-22,,Flamengo FC-MG,Caldense,3,0,,,,,,,RSSSF Brasil,ogol:2239652,[Unknown scorers],
@@ -5125,7 +5125,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1976-0151,1976,Segunda fase,,6,1976-06-30,,Uberaba,Atlético-MG,0,0,,,,,,,RSSSF Brasil,ogol:6404828,,
 1976-0152,1976,Segunda fase,,6,1976-06-30,,Cruzeiro,América-MG,0,1,,,,,,,RSSSF Brasil,ogol:6404829,,
 1976-0153,1976,Segunda fase,,6,1976-06-30,,Esportiva Guaxupé,Villa Nova-MG,0,2,,,,,,,RSSSF Brasil,ogol:6404830,[China; Dê],
-1976-0154,1976,Segunda fase,,6,1976-06-30,,Caldense,ESAB,0,0,,,,,,,RSSSF Brasil,ogol:6404831,[Caldense appealed to the sports court and won the points. Score was defined 1-0],
+1976-0154,1976,Segunda fase,,6,1976-06-30,,Caldense,ESAB,0,0,,,,,,,RSSSF Brasil,ogol:6404831,,Caldense appealed to the sports court and won the points. Score was defined 1-0
 1976-0155,1976,Segunda fase,,7,1976-07-04,,Atlético-MG,Cruzeiro,1,0,,,,,,,RSSSF Brasil,ogol:6404832,,
 1976-0156,1976,Segunda fase,,7,1976-07-04,,ESAB,Uberaba,0,1,,,,,,,RSSSF Brasil,ogol:6404833,,
 1976-0157,1976,Segunda fase,,7,1976-07-04,,Esportiva Guaxupé,Caldense,0,1,,,,,,,RSSSF Brasil,ogol:6404834,,
@@ -7150,11 +7150,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1987-0119,1987,1º Turno,,15,1987-05-03,,Esportivo-MG,Fabril,1,1,,,,,,,RSSSF Brasil,ogol:1571339,,
 1987-0120,1987,1º Turno,,15,1987-05-03,13:00,Atlético-MG,Cruzeiro,0,1,,,,,,,RSSSF Brasil,ogol:1571336,,
 1987-0121,1987,1º Turno - Semifinal,,,1987-05-06,,Cruzeiro,Valeriodoce,2,0,,,,,,,RSSSF Brasil,ogol:1571343,,
-1987-0122,1987,1º Turno - Semifinal,,,1987-05-07,,Atlético-MG,Uberaba,1,1,,,,,,,RSSSF Brasil,ogol:1571344,[Zenon; Zé Maria] [0-0 a.e.t.; Atlético qualified due to better stage record],
+1987-0122,1987,1º Turno - Semifinal,,,1987-05-07,,Atlético-MG,Uberaba,1,1,,,,,,,RSSSF Brasil,ogol:1571344,,0-0 a.e.t.; Atlético qualified due to better stage record
 1987-0123,1987,1º Turno - Semifinal,,,1987-07-23,,Tupi,Caldense,2,0,,,,,,,RSSSF Brasil,ogol:1571467,,
-1987-0124,1987,1º Turno - Semifinal,,,1987-07-23,,Cruzeiro,Villa Nova-MG,0,0,,,,,,,RSSSF Brasil,ogol:1571466,[0-0 a.e.t.; Cruzeiro qualified due to better stage record],
+1987-0124,1987,1º Turno - Semifinal,,,1987-07-23,,Cruzeiro,Villa Nova-MG,0,0,,,,,,,RSSSF Brasil,ogol:1571466,,0-0 a.e.t.; Cruzeiro qualified due to better stage record
 1987-0125,1987,1º Turno - Final,,,1987-05-10,13:00,Cruzeiro,Atlético-MG,2,3,,,,,,,RSSSF Brasil,ogol:1571345,,
-1987-0126,1987,1º Turno - Final,,,1987-07-26,,Cruzeiro,Tupi,0,0,,,,,,,RSSSF Brasil,ogol:1571468,[0-0 a.e.t.; Cruzeiro champions due to better stage record],
+1987-0126,1987,1º Turno - Final,,,1987-07-26,,Cruzeiro,Tupi,0,0,,,,,,,RSSSF Brasil,ogol:1571468,,0-0 a.e.t.; Cruzeiro champions due to better stage record
 1987-0127,1987,2º Turno,,1,1987-05-16,,Villa Nova-MG,Cruzeiro,0,0,,,,,,,RSSSF Brasil,ogol:1571346,,
 1987-0128,1987,2º Turno,,1,1987-05-17,,Tupi,Uberlândia,2,0,,,,,,,RSSSF Brasil,ogol:1571353,,
 1987-0129,1987,2º Turno,,1,1987-05-17,,Atlético Três Corações,Uberaba,1,0,,,,,,,RSSSF Brasil,ogol:1571348,,
@@ -7331,7 +7331,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-0052,1988,Primeira fase,,7,1988-02-28,,Democrata-SL,Atlético-MG,2,1,,,,,,,RSSSF Brasil,ogol:1571522,,
 1988-0053,1988,Primeira fase,,6,1988-03-02,,Cruzeiro,Caldense,2,1,,,,,,,RSSSF Brasil,ogol:1571518,,
 1988-0054,1988,Primeira fase,,1,1988-03-03,,Atlético-MG,Minas EC,2,0,,,,,,,RSSSF Brasil,ogol:1571478,,
-1988-0055,1988,Primeira fase,,5,1988-03-03,,Rio Branco-MG,Esportivo-MG,0,0,,,,,,,RSSSF Brasil,ogol:1571510,[match suspended and postponed from Feb 21 due to rain],
+1988-0055,1988,Primeira fase,,5,1988-03-03,,Rio Branco-MG,Esportivo-MG,0,0,,,,,,,RSSSF Brasil,ogol:1571510,,match suspended and postponed from Feb 21 due to rain
 1988-0056,1988,Primeira fase,,8,1988-03-05,,Nacional Uberaba,Tupi,1,1,,,,,,,RSSSF Brasil,ogol:1571527,,
 1988-0057,1988,Primeira fase,,8,1988-03-06,,Cruzeiro,América-MG,3,0,,,,,,,RSSSF Brasil,ogol:1571528,,
 1988-0058,1988,Primeira fase,,8,1988-03-06,,Sport-MG,Atlético-MG,1,2,,,,,,,RSSSF Brasil,ogol:1571533,,
@@ -7395,8 +7395,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-0116,1988,Primeira fase,,15,1988-04-03,,Uberlândia,Tupi,3,1,,,,,,,RSSSF Brasil,ogol:1571589,,
 1988-0117,1988,Primeira fase,,15,1988-04-03,,Caldense,Villa Nova-MG,2,1,,,,,,,RSSSF Brasil,ogol:1571583,,
 1988-0118,1988,Primeira fase,,15,1988-04-03,13:00,Cruzeiro,Atlético-MG,2,1,,,,,,,RSSSF Brasil,ogol:1571584,,
-1988-0119,1988,Primeira fase,,2,1988-04-06,,Democrata-SL,Cruzeiro,1,1,,,,,,,RSSSF Brasil,ogol:1571486,[match suspended and postponed from Feb 7 due to rain],
-1988-0120,1988,Primeira fase,,15,1988-04-13,,Democrata-SL,Nacional Uberaba,2,0,,,,,,,RSSSF Brasil,ogol:1571590,,
+1988-0119,1988,Primeira fase,,2,1988-04-06,,Democrata-SL,Cruzeiro,1,1,,,,,,,RSSSF Brasil,ogol:1571486,,match suspended and postponed from Feb 7 due to rain
+1988-0120,1988,Primeira fase,,15,1988-04-13,,Democrata-SL,Nacional Uberaba,2,0,,,,,,,RSSSF Brasil,ogol:1571590,,match suspended and postponed from Apr 3 due to rain
 1988-0121,1988,Segunda fase,,1,1988-04-09,,Atlético-MG,Esportivo-MG,0,0,,,,,,,RSSSF Brasil,ogol:1571591,,
 1988-0122,1988,Segunda fase,,1,1988-04-10,,Sport-MG,Cruzeiro,2,4,,,,,,,RSSSF Brasil,ogol:1571597,,
 1988-0123,1988,Segunda fase,,1,1988-04-10,,América-MG,Caldense,2,0,,,,,,,RSSSF Brasil,ogol:1571592,,
@@ -9764,7 +9764,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0025,2002,Fase única,,7,2002-03-24,,Nacional Uberaba,Caldense,1,6,,,,,,,RSSSF Brasil,ogol:1417879,,
 2002-0026,2002,Fase única,,7,2002-03-24,,Uberlândia,Villa Nova-MG,0,0,,,,,,,RSSSF Brasil,ogol:1417881,,
 2002-0027,2002,Fase única,,7,2002-03-24,,Tupi,Rio Branco-MG,2,1,,,,,,,RSSSF Brasil,ogol:1417880,,
-2002-0028,2002,Fase única,,7,2002-03-24,,URT,Ipatinga,0,0,,,,,,,RSSSF Brasil,ogol:1417882,[Match played in Divinópolis due to incidents in URT-Caldense match on March 10],
+2002-0028,2002,Fase única,,7,2002-03-24,,URT,Ipatinga,0,0,,,,,,,RSSSF Brasil,ogol:1417882,,Match played in Divinópolis due to incidents in URT-Caldense match on March 10
 2002-0029,2002,Fase única,,8,2002-03-31,,Rio Branco-MG,Ipatinga,3,0,,,,,,,RSSSF Brasil,ogol:1417885,,
 2002-0030,2002,Fase única,,8,2002-03-31,,Nacional Uberaba,Uberlândia,2,1,,,,,,,RSSSF Brasil,ogol:1417884,,
 2002-0031,2002,Fase única,,8,2002-03-31,,Caldense,Villa Nova-MG,5,1,,,,,,,RSSSF Brasil,ogol:1417883,,
@@ -9776,7 +9776,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0037,2002,Fase única,,10,2002-04-14,,Tupi,Ipatinga,0,0,,,,,,,RSSSF Brasil,ogol:1417893,,
 2002-0038,2002,Fase única,,10,2002-04-14,,URT,Rio Branco-MG,0,0,,,,,,,RSSSF Brasil,ogol:1417894,,
 2002-0039,2002,Fase única,,10,2002-04-14,,Nacional Uberaba,Villa Nova-MG,1,0,,,,,,,RSSSF Brasil,ogol:1417892,,
-2002-0040,2002,Fase única,,10,2002-04-14,,Caldense,Uberlândia,2,2,,,,,,,RSSSF Brasil,ogol:1417891,"[Zezinho, Gustavinho; Demétrio, Flávio Costa] [Match played in Alfenas due to incidents in Caldense-Villa Nova match on March 31]",
+2002-0040,2002,Fase única,,10,2002-04-14,,Caldense,Uberlândia,2,2,,,,,,,RSSSF Brasil,ogol:1417891,,Match played in Alfenas due to incidents in Caldense-Villa Nova match on March 31
 2002-0041,2002,Fase única,,11,2002-04-21,,Villa Nova-MG,Ipatinga,2,3,,,,,,,RSSSF Brasil,ogol:1417898,,
 2002-0042,2002,Fase única,,11,2002-04-21,,Uberlândia,URT,2,0,,,,,,,RSSSF Brasil,ogol:1417897,,
 2002-0043,2002,Fase única,,11,2002-04-21,,Nacional Uberaba,Tupi,1,1,,,,,,,RSSSF Brasil,ogol:1417895,,
@@ -9877,7 +9877,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0004,2004,Primeira fase,,,2004-01-21,22:30,URT,Ipatinga,1,0,,,,,,,RSSSF Brasil,ogol:1421724,,
 2004-0005,2004,Primeira fase,,,2004-01-21,22:30,Valeriodoce,Mamoré,3,0,,,,,,,RSSSF Brasil,ogol:1421725,,
 2004-0006,2004,Primeira fase,,,2004-01-24,18:00,Cruzeiro,Valeriodoce,0,1,,,,,,,RSSSF Brasil,ogol:1421726,,
-2004-0007,2004,Primeira fase,,,2004-01-25,18:00,Mamoré,Uberaba,3,4,,,,,,,RSSSF Brasil,ogol:1421727,"[Cafu, Pael, Ronis;  Social       1-2  Caldense  [Helberte; Geovani (2)]",
+2004-0007,2004,Primeira fase,,,2004-01-25,18:00,Mamoré,Uberaba,3,4,,,,,,,RSSSF Brasil,ogol:1421727,[Helberte; Geovani (2)],
 2004-0008,2004,Primeira fase,,,2004-01-25,19:00,Social,Caldense,1,2,,,,,,,ogol,ogol:1421730,,
 2004-0009,2004,Primeira fase,,,2004-01-25,19:00,Guarani-MG,Rio Branco-MG,3,0,,,,,,,RSSSF Brasil,ogol:1421728,,
 2004-0010,2004,Primeira fase,,,2004-01-25,19:00,Ipatinga,América-MG,2,3,,,,,,,RSSSF Brasil,ogol:1421729,,
@@ -11219,7 +11219,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0001,2022,Primeira fase,,1,2022-01-25,21:00,Caldense,América-MG,2,1,,,,,,,RSSSF Brasil,ogol:8418366,,"Att.: 1,503"
 2022-0002,2022,Primeira fase,,1,2022-01-26,17:00,Cruzeiro,URT,3,0,,,,,,,RSSSF Brasil,ogol:8418369,,"Att.: 7,413"
 2022-0003,2022,Primeira fase,,1,2022-01-26,19:00,Villa Nova-MG,Atlético-MG,1,1,,,,,,,RSSSF Brasil,ogol:8418368,,"Att.: 2,317"
-2022-0004,2022,Primeira fase,,1,2022-01-26,19:00,Tombense,Pouso Alegre,1,1,,,,,,,RSSSF Brasil,ogol:8418371,[Ciel 21'; Bruno Moraes 51'] [Match valid also for Minas Gerais Countryside Recopa 2021 - p.k. 6-5],Att.: 599
+2022-0004,2022,Primeira fase,,1,2022-01-26,19:00,Tombense,Pouso Alegre,1,1,,,,,,,RSSSF Brasil,ogol:8418371,,Att.: 599; Match valid also for Minas Gerais Countryside Recopa 2021 - p.k. 6-5
 2022-0005,2022,Primeira fase,,1,2022-01-26,20:00,Democrata-GV,CA Patrocinense,1,1,,,,,,,RSSSF Brasil,ogol:8418370,,"Att.: 1,097"
 2022-0006,2022,Primeira fase,,1,2022-01-26,20:00,Uberlândia,Athletic Club,0,1,,,,,,,RSSSF Brasil,ogol:8418367,,"Att.: 2,361"
 2022-0007,2022,Primeira fase,,2,2022-01-29,16:30,Atlético-MG,Tombense,3,0,,,,,,,RSSSF Brasil,ogol:8418373,,"Att.: 6,081"

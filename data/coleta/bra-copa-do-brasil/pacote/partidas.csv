@@ -1127,7 +1127,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0100,2002,Oitavas de final,,,2002-04-03,,São Paulo,Figueirense,6,1,,,,,,,RSSSF Brasil,ogol:774331,,
 2002-0101,2002,Oitavas de final,,,2002-04-03,,Paraná,Botafogo,1,1,,,,,,,RSSSF Brasil,ogol:774333,,
 2002-0102,2002,Oitavas de final,,,2002-04-03,19:30,Vasco,CSA,4,0,,,,,,,RSSSF Brasil,ogol:774332,,
-2002-0103,2002,Oitavas de final,,,2002-04-03,21:35,Cruzeiro,Corinthians,2,3,,,,,,,RSSSF Brasil,ogol:774334,,
+2002-0103,2002,Oitavas de final,,,2002-04-03,21:35,Cruzeiro,Corinthians,2,3,,,,,,,RSSSF Brasil,ogol:774334,,"In the first leg against CSA, Vasco da Gama fielded defender João Carlos"
 2002-0104,2002,Quartas de final,,,2002-04-10,,Brasiliense,Fluminense,1,0,,,,,,,RSSSF Brasil,ogol:774335,,
 2002-0105,2002,Quartas de final,,,2002-04-10,,Corinthians,Paraná,3,1,,,,,,,RSSSF Brasil,ogol:774337,,
 2002-0106,2002,Quartas de final,,,2002-04-10,19:30,Atlético-MG,Bahia,2,1,,,,,,,RSSSF Brasil,ogol:774336,,
@@ -1370,9 +1370,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0109,2004,Semifinal,,,2004-05-27,20:45,Santo André,15 de Novembro,3,4,,,,,,,ogol,ogol:1022256,,
 2004-0110,2004,Semifinal,,,2004-06-09,20:45,Vitória,Flamengo,0,1,,,,,,,RSSSF Brasil,ogol:1022257,,
 2004-0111,2004,Semifinal,,,2004-06-10,20:45,15 de Novembro,Santo André,1,3,,,,,,,ogol,ogol:1022258,,
-2004-0112,2004,Semifinal,,,2004-06-16,20:45,Flamengo,Vitória,2,0,,,,,,,RSSSF Brasil,ogol:1022259,,
+2004-0112,2004,Semifinal,,,2004-06-16,20:45,Flamengo,Vitória,2,0,,,,,,,RSSSF Brasil,ogol:1022259,,2nd match played in Porto Alegre
 2004-0113,2004,Final,,,2004-06-23,20:45,Santo André,Flamengo,2,2,,,,,,,RSSSF Brasil,ogol:1022260,,
-2004-0114,2004,Final,,,2004-06-30,20:45,Flamengo,Santo André,0,2,,,,,,,RSSSF Brasil,ogol:1022261,[Sandro Gaúcho ; Elvis],
+2004-0114,2004,Final,,,2004-06-30,20:45,Flamengo,Santo André,0,2,,,,,,,RSSSF Brasil,ogol:1022261,[Sandro Gaúcho ; Elvis],1st match played in São Paulo
 2005-0001,2005,Primeira fase,,,2005-02-02,15:00,SERC,Internacional,1,2,,,,,,,RSSSF Brasil,ogol:1022631,,
 2005-0002,2005,Primeira fase,,,2005-02-02,15:30,4 de Julho,Ceará,0,0,,,,,,,ogol,ogol:1022627,,
 2005-0003,2005,Primeira fase,,,2005-02-02,16:00,Cianorte,CENE,2,1,,,,,,,RSSSF Brasil,ogol:1022629,,
@@ -1519,7 +1519,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0027,2006,Primeira fase,,,2006-02-22,19:30,São Raimundo-RR,Brasiliense,0,2,,,,,,,RSSSF Brasil,ogol:1025536,,
 2006-0028,2006,Primeira fase,,,2006-02-22,19:30,Vasco,Botafogo-PB,7,0,,,,,,,RSSSF Brasil,ogol:1025549,,
 2006-0029,2006,Primeira fase,,,2006-02-22,19:30,Criciúma,Novo Hamburgo,2,1,,,,,,,RSSSF Brasil,ogol:1025550,"[Dudu 2 ; Djair 41, 82]",
-2006-0030,2006,Primeira fase,,,2006-02-22,19:30,América-MG,Volta Redonda,2,1,6,7,,,,,RSSSF Brasil,ogol:1025551,"[Amílton 35, Sérgio Manoel 83 ; Wellington Paulo 39]] [Sérgio Manoel 55 ; Euller 45, Adriano 53]",
+2006-0030,2006,Primeira fase,,,2006-02-22,19:30,América-MG,Volta Redonda,2,1,6,7,,,,,RSSSF Brasil,ogol:1025551,"[Amílton 35, Sérgio Manoel 83 ; Wellington Paulo 39] [Sérgio Manoel 55 ; Euller 45, Adriano 53]",
 2006-0031,2006,Primeira fase,,,2006-02-22,19:30,CENE,Treze,2,1,,,,,,,RSSSF Brasil,ogol:1025541,,
 2006-0032,2006,Primeira fase,,,2006-02-22,19:30,São José-AP,CRB,0,1,,,,,,,RSSSF Brasil,ogol:1025543,,
 2006-0033,2006,Primeira fase,,,2006-02-22,19:30,Santa Cruz,Vila Aurora,1,0,,,,,,,RSSSF Brasil,ogol:1025552,,
@@ -1542,7 +1542,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0050,2006,Primeira fase,,,2006-03-08,20:30,São Caetano,Cabofriense,4,1,,,,,,,RSSSF Brasil,ogol:1025561,"[Alex 56 ; Leandro Lima 9, 33, Ânderson Lima 65, Dimba 75]",
 2006-0051,2006,Primeira fase,,,2006-03-08,20:30,Treze,CENE,1,3,,,,,,,RSSSF Brasil,ogol:1025564,"[Betinho 58, Dionei 63, Kim 71 ; Téo 78]",
 2006-0052,2006,Primeira fase,,,2006-03-08,20:30,CRB,São José-AP,3,0,,,,,,,RSSSF Brasil,ogol:1025565,,
-2006-0053,2006,Primeira fase,,,2006-03-08,20:30,Vitória,Imperatriz,5,2,,,,,,,RSSSF Brasil,ogol:1025566,"[Hélcio 64, Juninho 65 ; Índio 14, Mendes 25, 28, 37, Leandro Domingues 63]",
+2006-0053,2006,Primeira fase,,,2006-03-08,20:30,Vitória,Imperatriz,5,2,,,,,,,RSSSF Brasil,ogol:1025566,"[Hélcio 64, Juninho 65 ; Índio 14, Mendes 25, 28, 37, Leandro Domingues 63]",First match postponed to 16/02 due to rain; Second match played in João Pessoa
 2006-0054,2006,Primeira fase,,,2006-03-08,21:45,Grêmio,Piauí,4,0,,,,,,,RSSSF Brasil,ogol:1025562,,
 2006-0055,2006,Primeira fase,,,2006-03-09,20:30,Fluminense,Operário-MT,3,1,,,,,,,RSSSF Brasil,ogol:1025567,"[Diogo 66 ; Tuta 12, Cláudio Pitbull 34, Evando 79]",
 2006-0056,2006,Segunda fase,,,2006-03-15,20:30,Brasiliense,Remo,3,1,,,,,,,RSSSF Brasil,ogol:1025581,,
@@ -1787,7 +1787,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0067,2008,Segunda fase,,,2008-04-02,,Central,Palmeiras,1,5,,,,,,,RSSSF Brasil,ogol:380705,,
 2008-0068,2008,Segunda fase,,,2008-04-02,,Brasiliense,Sport,1,2,,,,,,,RSSSF Brasil,ogol:380715,,
 2008-0069,2008,Segunda fase,,,2008-04-02,,Paranavaí,Corinthians-AL,0,1,,,,,,,RSSSF Brasil,ogol:380707,,
-2008-0070,2008,Segunda fase,,,2008-04-02,,Madureira,Juventude,0,3,,,,,,,RSSSF Brasil,ogol:380693,,
+2008-0070,2008,Segunda fase,,,2008-04-02,,Madureira,Juventude,0,3,,,,,,,RSSSF Brasil,ogol:380693,,1st leg played in Santo André.; 1st leg played in Bacabal.; 1st leg played in Santa Bárbara d'Oeste.; 1st leg played in Mesquita.
 2008-0071,2008,Segunda fase,,,2008-04-02,19:30,Vitória,Paraná,2,1,,,,,,,RSSSF Brasil,ogol:380690,"[Fábio Luís 41 ; Jackson 38, Ramón 79]",
 2008-0072,2008,Segunda fase,,,2008-04-02,20:30,Icasa,Criciúma,1,6,,,,,,,RSSSF Brasil,ogol:380699,,
 2008-0073,2008,Segunda fase,,,2008-04-03,,Corinthians,Fortaleza,2,0,,,,,,,RSSSF Brasil,ogol:380688,,
@@ -1812,14 +1812,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0092,2008,Oitavas de final,,,2008-04-30,,Corinthians,Goiás,4,0,,,,,,,RSSSF Brasil,ogol:380726,,
 2008-0093,2008,Oitavas de final,,,2008-04-30,,Atlético-GO,São Caetano,1,2,,,,,,,RSSSF Brasil,ogol:380722,"[Wellington (og) 48, Hernani 56 ; Lindomar 85]",
 2008-0094,2008,Oitavas de final,,,2008-04-30,,Sport,Palmeiras,4,1,,,,,,,RSSSF Brasil,ogol:380734,,
-2008-0095,2008,Oitavas de final,,,2008-04-30,,Juventude,Corinthians-AL,3,1,,,,,,,RSSSF Brasil,ogol:380730,"[Fabiano Neves 60 ; Mendes 46+1pen, 90+2pen, Mychel 85]",
+2008-0095,2008,Oitavas de final,,,2008-04-30,,Juventude,Corinthians-AL,3,1,,,,,,,RSSSF Brasil,ogol:380730,"[Fabiano Neves 60 ; Mendes 46+1pen, 90+2pen, Mychel 85]",1st leg played in Ribeirão Preto.
 2008-0096,2008,Oitavas de final,,,2008-04-30,19:30,Atlético-MG,Náutico,1,0,,,,,,,RSSSF Brasil,ogol:380732,,
 2008-0097,2008,Quartas de final,,,2008-05-06,21:00,Corinthians,São Caetano,2,1,,,,,,,RSSSF Brasil,ogol:380777,,
 2008-0098,2008,Quartas de final,,,2008-05-07,19:30,Vasco,Corinthians-AL,5,1,,,,,,,RSSSF Brasil,ogol:380781,,
 2008-0099,2008,Quartas de final,,,2008-05-07,21:50,Internacional,Sport,1,0,,,,,,,RSSSF Brasil,ogol:380779,,
 2008-0100,2008,Quartas de final,,,2008-05-08,20:30,Atlético-MG,Botafogo,0,0,,,,,,,RSSSF Brasil,ogol:380783,"[Zé Carlos 54, Alessandro 90+2]",
 2008-0101,2008,Quartas de final,,,2008-05-13,20:30,São Caetano,Corinthians,1,3,,,,,,,RSSSF Brasil,ogol:380778,"[Chicão 27, André Santos 50, Acosta 83 ; Tuta 88]",
-2008-0102,2008,Quartas de final,,,2008-05-14,15:00,Corinthians-AL,Vasco,1,3,,,,,,,RSSSF Brasil,ogol:380782,"[Leandro Amaral 22, Alex Teixeira 28, Rodrigo Antônio 90+2 ; Nil 61]",
+2008-0102,2008,Quartas de final,,,2008-05-14,15:00,Corinthians-AL,Vasco,1,3,,,,,,,RSSSF Brasil,ogol:380782,"[Leandro Amaral 22, Alex Teixeira 28, Rodrigo Antônio 90+2 ; Nil 61]",2nd leg played in Ribeirão Preto.
 2008-0103,2008,Quartas de final,,,2008-05-14,21:50,Botafogo,Atlético-MG,2,0,,,,,,,RSSSF Brasil,ogol:380784,,
 2008-0104,2008,Quartas de final,,,2008-05-14,21:50,Sport,Internacional,3,1,,,,,,,RSSSF Brasil,ogol:380780,"[Sidnei 30 ; Leandro Machado 3, Roger 61, Durval 78]",
 2008-0105,2008,Semifinal,,,2008-05-21,,Botafogo,Corinthians,2,1,,,,,,,RSSSF Brasil,ogol:397247,,
@@ -1860,7 +1860,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0030,2009,Primeira fase,,,2009-03-04,20:30,Coritiba,Holanda-AM,3,0,,,,,,,RSSSF Brasil,ogol:669039,,
 2009-0031,2009,Primeira fase,,,2009-03-04,20:30,Potiguar,Bahia,2,2,,,,,,,RSSSF Brasil,ogol:669027,,
 2009-0032,2009,Primeira fase,,,2009-03-04,20:30,Fortaleza,Desportiva-ES,3,0,,,,,,,RSSSF Brasil,ogol:669040,,
-2009-0033,2009,Primeira fase,,,2009-03-04,20:30,Criciúma,Tupi,3,0,,,,,,,RSSSF Brasil,ogol:669043,,
+2009-0033,2009,Primeira fase,,,2009-03-04,20:30,Criciúma,Tupi,3,0,,,,,,,RSSSF Brasil,ogol:669043,,1st leg played in Fortaleza.; 1st leg played in Maceió.; 1st leg played in João Pessoa.; 1st leg played in Paraupeba.; 1st leg played in Campo Grande.
 2009-0034,2009,Primeira fase,,,2009-03-04,21:50,Central,Ceará,0,0,,,,,,,RSSSF Brasil,ogol:669015,[Geraldo 73pen ; Buiu 81],
 2009-0035,2009,Primeira fase,,,2009-03-04,21:50,ASA,Vitória,1,1,,,,,,,RSSSF Brasil,ogol:669017,,
 2009-0036,2009,Primeira fase,,,2009-03-04,21:50,Itumbiara,Corinthians,0,2,,,,,,,RSSSF Brasil,ogol:669019,,
@@ -1911,7 +1911,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0081,2009,Segunda fase,,,2009-04-22,21:50,Paraná,Fortaleza,1,1,,,,,,,RSSSF Brasil,ogol:754131,,
 2009-0082,2009,Segunda fase,,,2009-04-22,21:50,Internacional,Guarani,5,0,,,,,,,RSSSF Brasil,ogol:754132,,
 2009-0083,2009,Segunda fase,,,2009-04-23,19:30,Atlético-MG,Guaratinguetá,2,0,,,,,,,RSSSF Brasil,ogol:754133,"[Diego Tardelli 3pen, Júnior 88/87]",
-2009-0084,2009,Segunda fase,,,2009-04-23,21:30,Náutico,Criciúma,3,2,,,,,,,RSSSF Brasil,ogol:754136,"[Kempes 6, 68pen ; Derley 17, Gilmar 82pen, Juliano 85]",
+2009-0084,2009,Segunda fase,,,2009-04-23,21:30,Náutico,Criciúma,3,2,,,,,,,RSSSF Brasil,ogol:754136,"[Kempes 6, 68pen ; Derley 17, Gilmar 82pen, Juliano 85]",1st leg played in Campo Grande.; 1st leg played in Belém.
 2009-0085,2009,Segunda fase,,,2009-04-23,21:50,Fluminense,Águia,3,0,,,,,,,RSSSF Brasil,ogol:754135,,
 2009-0086,2009,Oitavas de final,,,2009-04-29,19:30,Americano-RJ,Ponte Preta,0,0,,,,,,,RSSSF Brasil,ogol:795553,"[Flávio Medina 47 ; Savóia 18, Danilo Neco 63]",
 2009-0087,2009,Oitavas de final,,,2009-04-29,20:30,CSA,Coritiba,0,4,,,,,,,RSSSF Brasil,ogol:795554,,
@@ -1927,7 +1927,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0097,2009,Oitavas de final,,,2009-05-06,21:50,Corinthians,Athletico-PR,2,0,,,,,,,RSSSF Brasil,ogol:795564,,
 2009-0098,2009,Oitavas de final,,,2009-05-06,21:50,Coritiba,CSA,3,0,,,,,,,RSSSF Brasil,ogol:795565,"[Marcelinho Paraíba 2pen, Ramon 45'40"", Ariel 83]",
 2009-0099,2009,Oitavas de final,,,2009-05-06,21:50,Fortaleza,Flamengo,0,3,,,,,,,RSSSF Brasil,ogol:795566,,
-2009-0100,2009,Oitavas de final,,,2009-05-06,21:50,Internacional,Náutico,2,0,,,,,,,RSSSF Brasil,ogol:795567,,
+2009-0100,2009,Oitavas de final,,,2009-05-06,21:50,Internacional,Náutico,2,0,,,,,,,RSSSF Brasil,ogol:795567,,1st leg played in Volta Redonda.
 2009-0101,2009,Oitavas de final,,,2009-05-07,21:30,Fluminense,Goiás,1,1,,,,,,,RSSSF Brasil,ogol:795568,,
 2009-0102,2009,Quartas de final,,,2009-05-12,19:00,Ponte Preta,Coritiba,2,2,,,,,,,RSSSF Brasil,ogol:808559,,
 2009-0103,2009,Quartas de final,,,2009-05-13,19:30,Vasco,Vitória,4,0,,,,,,,RSSSF Brasil,ogol:808560,,
@@ -2025,7 +2025,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0080,2010,Segunda fase,,,2010-03-31,21:50,Palmeiras,Paysandu,1,0,,,,,,,RSSSF Brasil,ogol:1205731,,
 2010-0081,2010,Segunda fase,,,2010-03-31,21:50,Coritiba,Avaí,0,1,,,,,,,RSSSF Brasil,ogol:1205734,,
 2010-0082,2010,Segunda fase,,,2010-03-31,21:50,Guarani,Fortaleza,2,0,4,3,,,,,RSSSF Brasil,ogol:1205736,,
-2010-0083,2010,Segunda fase,,,2010-03-31,21:50,Sport,Paraná,1,0,,,,,,,RSSSF Brasil,ogol:1205737,,
+2010-0083,2010,Segunda fase,,,2010-03-31,21:50,Sport,Paraná,1,0,,,,,,,RSSSF Brasil,ogol:1205737,,1st leg played in Maceió
 2010-0084,2010,Segunda fase,,,2010-04-01,19:30,Grêmio,Votoraty,3,0,,,,,,,RSSSF Brasil,ogol:1205739,,
 2010-0085,2010,Segunda fase,,,2010-04-01,21:30,Botafogo,Santa Cruz,2,3,,,,,,,RSSSF Brasil,ogol:1205729,"[Léo 7, Brasão 71, Souza 89]",
 2010-0086,2010,Segunda fase,,,2010-04-01,21:30,Atlético-MG,Chapecoense,6,0,,,,,,,RSSSF Brasil,ogol:1205740,,
@@ -2090,7 +2090,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0029,2011,Primeira fase,,,2011-02-23,21:00,Paraná,Gurupi,3,0,,,,,,,RSSSF Brasil,ogol:1565670,,
 2011-0030,2011,Primeira fase,,,2011-02-23,21:00,Vilhena,Avaí,0,3,,,,,,,RSSSF Brasil,ogol:1565653,,
 2011-0031,2011,Primeira fase,,,2011-02-23,21:00,Rio Branco-ES,Ipatinga,0,1,,,,,,,RSSSF Brasil,ogol:1565654,,
-2011-0032,2011,Primeira fase,,,2011-02-23,21:00,Baré,Ponte Preta,0,1,,,,,,,RSSSF Brasil,ogol:1565655,,
+2011-0032,2011,Primeira fase,,,2011-02-23,21:00,Baré,Ponte Preta,0,1,,,,,,,RSSSF Brasil,ogol:1565655,,1st leg played in Maceió; 1st leg played in Teresina; 1st leg played in Aracaju
 2011-0033,2011,Primeira fase,,,2011-02-23,21:50,IAPE,Atlético-MG,2,3,,,,,,,RSSSF Brasil,ogol:1565657,,
 2011-0034,2011,Primeira fase,,,2011-02-23,21:50,Cuiabá,Ceará,0,2,,,,,,,RSSSF Brasil,ogol:1565645,,
 2011-0035,2011,Primeira fase,,,2011-02-23,21:50,Comercial-PI,Palmeiras,1,2,,,,,,,RSSSF Brasil,ogol:1565658,,
@@ -2131,7 +2131,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0070,2011,Segunda fase,,,2011-03-30,21:50,Paysandu,Bahia,0,0,,,,,,,RSSSF Brasil,ogol:1643279,"[Marcos 55og ; Souza 30pen, 41]",
 2011-0071,2011,Segunda fase,,,2011-03-30,21:50,Avaí,Ipatinga,4,1,,,,,,,RSSSF Brasil,ogol:1643288,"[Julinho 3og ; Rafael Coelho 13, 34, Acleisson 64, Rafael Coelho 71]",
 2011-0072,2011,Segunda fase,,,2011-03-30,21:50,Santa Cruz,São Paulo,1,0,,,,,,,RSSSF Brasil,ogol:1643280,,
-2011-0073,2011,Segunda fase,,,2011-03-31,18:30,Ponte Preta,Goiás,0,3,,,,,,,RSSSF Brasil,ogol:1643281,,
+2011-0073,2011,Segunda fase,,,2011-03-31,18:30,Ponte Preta,Goiás,0,3,,,,,,,RSSSF Brasil,ogol:1643281,,1st leg played in Volta Redonda; 2nd leg played in Barueri
 2011-0074,2011,Segunda fase,,,2011-03-31,20:00,Barueri,Atlético-MG,2,1,,,,,,,RSSSF Brasil,ogol:1643282,,
 2011-0075,2011,Segunda fase,,,2011-04-06,19:30,Botafogo,Paraná,3,0,,,,,,,RSSSF Brasil,ogol:1643296,,
 2011-0076,2011,Segunda fase,,,2011-04-06,21:00,Caxias,Botafogo-PB,3,1,,,,,,,RSSSF Brasil,ogol:1643291,"[Charles Wagner 38 ; Marcelo Ramos 8, Lima 37, Gerley 45+1]",
@@ -2154,7 +2154,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0093,2011,Oitavas de final,,,2011-04-27,19:30,Barueri,Ceará,1,2,,,,,,,RSSSF Brasil,ogol:1671512,"[Iarley 37"", João Marcos 22 ; Eraldo 45]",
 2011-0094,2011,Oitavas de final,,,2011-04-27,21:50,Horizonte,Flamengo,0,3,,,,,,,RSSSF Brasil,ogol:1671514,,
 2011-0095,2011,Oitavas de final,,,2011-04-27,21:50,Vasco,Náutico,0,0,,,,,,,RSSSF Brasil,ogol:1671515,,
-2011-0096,2011,Oitavas de final,,,2011-04-27,21:50,São Paulo,Goiás,1,0,,,,,,,RSSSF Brasil,ogol:1671513,,
+2011-0096,2011,Oitavas de final,,,2011-04-27,21:50,São Paulo,Goiás,1,0,,,,,,,RSSSF Brasil,ogol:1671513,,1st leg played in Volta Redonda
 2011-0097,2011,Oitavas de final,,,2011-04-28,19:30,Caxias,Coritiba,0,1,,,,,,,RSSSF Brasil,ogol:1671516,,
 2011-0098,2011,Quartas de final,,,2011-05-04,21:50,Athletico-PR,Vasco,2,2,,,,,,,RSSSF Brasil,ogol:1682852,,
 2011-0099,2011,Quartas de final,,,2011-05-04,21:50,São Paulo,Avaí,1,0,,,,,,,RSSSF Brasil,ogol:1682851,,
@@ -2182,7 +2182,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0010,2012,Primeira fase,,,2012-03-07,20:30,Gurupi,Atlético-GO,0,1,,,,,,,RSSSF Brasil,ogol:2116829,,
 2012-0011,2012,Primeira fase,,,2012-03-07,20:30,Espigão,Paysandu,1,3,,,,,,,RSSSF Brasil,ogol:2116838,,
 2012-0012,2012,Primeira fase,,,2012-03-07,20:30,Brasiliense,Guarani,2,0,,,,,,,RSSSF Brasil,ogol:2116840,,
-2012-0013,2012,Primeira fase,,,2012-03-07,20:30,Trem,ABC,0,5,,,,,,,RSSSF Brasil,ogol:2116842,,
+2012-0013,2012,Primeira fase,,,2012-03-07,20:30,Trem,ABC,0,5,,,,,,,RSSSF Brasil,ogol:2116842,,"1st leg played in Maceió, 2nd leg played in Jundiaí.; 2nd leg played in Goianinha.; 1st leg played in Colatina.; 1st leg played in Aracaju.; 1st leg played in Teresina.; 1st leg played in Belém.; 1st leg played in Dourados.; 1st leg played in Manaus.; 1st leg played in Rio de Janeiro.; 1st leg played in Itabaiana."
 2012-0014,2012,Primeira fase,,,2012-03-07,22:00,Rio Branco-AC,Cruzeiro,0,6,,,,,,,RSSSF Brasil,ogol:2116815,,
 2012-0015,2012,Primeira fase,,,2012-03-07,22:00,River Plate-SE,Grêmio,2,3,,,,,,,RSSSF Brasil,ogol:2116819,,
 2012-0016,2012,Primeira fase,,,2012-03-07,22:00,Comercial-PI,Fortaleza,2,3,,,,,,,RSSSF Brasil,ogol:2116822,,
@@ -2250,7 +2250,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0078,2012,Segunda fase,,,2012-04-18,21:50,Cruzeiro,Chapecoense,4,1,,,,,,,RSSSF Brasil,ogol:2202828,"[Fabiano 32 ; Thiago Carvalho 44, Wellington Paulista 66, 78, Anselmo Ramon 74]",
 2012-0079,2012,Segunda fase,,,2012-04-18,21:50,Náutico,Fortaleza,2,1,,,,,,,RSSSF Brasil,ogol:2202831,"[Jaílson 29 ; Marlon 46, Léo Santos 80]",
 2012-0080,2012,Segunda fase,,,2012-04-18,21:50,Botafogo,Guarani,0,0,,,,,,,RSSSF Brasil,ogol:2202840,,
-2012-0081,2012,Segunda fase,,,2012-04-18,21:50,Vitória,ABC,3,2,,,,,,,RSSSF Brasil,ogol:2202841,"[Washington 30, Raul 66 ; Neto Baiano 78pen, 90, 90+2pen]",
+2012-0081,2012,Segunda fase,,,2012-04-18,21:50,Vitória,ABC,3,2,,,,,,,RSSSF Brasil,ogol:2202841,"[Washington 30, Raul 66 ; Neto Baiano 78pen, 90, 90+2pen]",1st leg played in Manaus.
 2012-0082,2012,Segunda fase,,,2012-04-19,19:30,Bahia,Remo,4,0,,,,,,,RSSSF Brasil,ogol:2202832,,
 2012-0083,2012,Oitavas de final,,,2012-04-25,19:30,Portuguesa,Bahia,0,0,,,,,,,RSSSF Brasil,ogol:2219054,"[Fabinho 14, Júnior 70]",
 2012-0084,2012,Oitavas de final,,,2012-04-25,21:50,Paraná,Palmeiras,1,2,,,,,,,RSSSF Brasil,ogol:2219051,,
@@ -2262,7 +2262,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0090,2012,Oitavas de final,,,2012-05-02,21:50,Vitória,Botafogo,1,1,,,,,,,RSSSF Brasil,ogol:2219058,,
 2012-0091,2012,Oitavas de final,,,2012-05-03,19:30,Paysandu,Coritiba,0,1,,,,,,,RSSSF Brasil,ogol:2219065,,
 2012-0092,2012,Oitavas de final,,,2012-05-03,21:50,Atlético-MG,Goiás,2,1,,,,,,,RSSSF Brasil,ogol:2219064,"[Felipe Amorim 84 ; Neto Berola 6, Mancini 25pen]",
-2012-0093,2012,Oitavas de final,,,2012-05-09,19:30,Botafogo,Vitória,1,2,,,,,,,RSSSF Brasil,ogol:2219066,"[Pedro Ken 56, Tartá 68 ; Elkeson 20]",
+2012-0093,2012,Oitavas de final,,,2012-05-09,19:30,Botafogo,Vitória,1,2,,,,,,,RSSSF Brasil,ogol:2219066,"[Pedro Ken 56, Tartá 68 ; Elkeson 20]","2nd leg played in Barueri.; matches initially scheduled to 26/04 and 03/05 and postponed (field strongly wet, due to rain in 26/04)."
 2012-0094,2012,Oitavas de final,,,2012-05-09,21:50,Palmeiras,Paraná,4,0,,,,,,,RSSSF Brasil,ogol:2219059,,
 2012-0095,2012,Oitavas de final,,,2012-05-09,21:50,Cruzeiro,Athletico-PR,1,2,,,,,,,RSSSF Brasil,ogol:2219060,"[Guerron 26, Ligüera 59 ; Wellington Paulista 38pen]",
 2012-0096,2012,Oitavas de final,,,2012-05-10,19:30,Bahia,Portuguesa,2,0,,,,,,,RSSSF Brasil,ogol:2219062,,
@@ -2275,13 +2275,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0103,2012,Quartas de final,,,2012-05-23,19:30,Palmeiras,Athletico-PR,2,0,,,,,,,RSSSF Brasil,ogol:2229107,,
 2012-0104,2012,Quartas de final,,,2012-05-23,21:00,Grêmio,Bahia,2,0,,,,,,,RSSSF Brasil,ogol:2229108,,
 2012-0105,2012,Quartas de final,,,2012-05-23,22:00,Goiás,São Paulo,2,2,,,,,,,RSSSF Brasil,ogol:2229109,,
-2012-0106,2012,Quartas de final,,,2012-05-23,22:00,Coritiba,Vitória,4,1,,,,,,,RSSSF Brasil,ogol:2229110,,
+2012-0106,2012,Quartas de final,,,2012-05-23,22:00,Coritiba,Vitória,4,1,,,,,,,RSSSF Brasil,ogol:2229110,,2nd leg played in Barueri.
 2012-0107,2012,Semifinal,,,2012-06-13,21:50,Grêmio,Palmeiras,0,2,,,,,,,RSSSF Brasil,ogol:2229114,,
 2012-0108,2012,Semifinal,,,2012-06-14,21:00,São Paulo,Coritiba,1,0,,,,,,,RSSSF Brasil,ogol:2229115,,
-2012-0109,2012,Semifinal,,,2012-06-20,21:50,Coritiba,São Paulo,2,0,,,,,,,RSSSF Brasil,ogol:2233340,,
+2012-0109,2012,Semifinal,,,2012-06-20,21:50,Coritiba,São Paulo,2,0,,,,,,,RSSSF Brasil,ogol:2233340,,2nd leg played in Barueri.
 2012-0110,2012,Semifinal,,,2012-06-21,21:00,Palmeiras,Grêmio,1,1,,,,,,,RSSSF Brasil,ogol:2233341,,
 2012-0111,2012,Final,,,2012-07-05,21:50,Palmeiras,Coritiba,2,0,,,,,,,RSSSF Brasil,ogol:2240123,,
-2012-0112,2012,Final,,,2012-07-11,21:50,Coritiba,Palmeiras,1,1,,,,,,,RSSSF Brasil,ogol:2240124,"[Ayrton 61, Betinho 65]",
+2012-0112,2012,Final,,,2012-07-11,21:50,Coritiba,Palmeiras,1,1,,,,,,,RSSSF Brasil,ogol:2240124,"[Ayrton 61, Betinho 65]",1st leg played in Barueri.
 2013-0001,2013,Fase preliminar,,,2013-02-27,20:00,Atlético-AC,Desportiva-ES,1,1,,,,,,,RSSSF Brasil,ogol:2773496,,
 2013-0002,2013,Fase preliminar,,,2013-03-13,20:30,Desportiva-ES,Atlético-AC,5,4,,,,,,,RSSSF Brasil,ogol:2773497,"[Alcione 17, Jessé 54, Jefferson 78, Lélão 90+4 ; David Denner 77, Fábio Santos 45+1, Carlos Vítor 59, 90+1, Léo Oliveira 80]",
 2013-0003,2013,Primeira fase,,,2013-04-03,16:00,Ceilândia,Ceará,0,0,,,,,,,RSSSF Brasil,ogol:2750682,"[Cléssio 9, Rodriguinho 60, Cassius 79 ; Lulinha 11, Magno Alves 19, Potiguar 51, Vicente 59]",
@@ -2343,7 +2343,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0059,2013,Primeira fase,,,2013-04-17,22:00,Sport,Vitória da Conquista,2,0,,,,,,,RSSSF Brasil,ogol:2750750,,
 2013-0060,2013,Primeira fase,,,2013-04-17,22:00,Santos,Flamengo-PI,2,0,,,,,,,RSSSF Brasil,ogol:2750748,,
 2013-0061,2013,Primeira fase,,,2013-04-17,22:00,Luverdense,Tupi,3,0,,,,,,,RSSSF Brasil,ogol:2750746,,
-2013-0062,2013,Primeira fase,,,2013-04-17,22:00,Fortaleza,Luziânia,0,0,3,2,,,,,RSSSF Brasil,ogol:2750728,,
+2013-0062,2013,Primeira fase,,,2013-04-17,22:00,Fortaleza,Luziânia,0,0,3,2,,,,,RSSSF Brasil,ogol:2750728,,2nd leg played in Volta Redonda; adove) and was awarded by Paraíba
 2013-0063,2013,Primeira fase,,,2013-04-18,20:30,Caxias,Resende,0,0,,,,,,,RSSSF Brasil,ogol:2750729,"[Kim 60, Denílson 90+4 ; Rafael Santiago 14]",
 2013-0064,2013,Primeira fase,,,2013-04-18,20:30,Náutico,CRAC,1,1,,,,,,,RSSSF Brasil,ogol:2750753,,
 2013-0065,2013,Primeira fase,,,2013-04-24,19:30,Avaí,Volta Redonda,4,1,,,,,,,RSSSF Brasil,ogol:2750755,"[Rafael Granja 14 ; Higor 11, Reis 27, Marquinhos 53, Danilo 71]",
@@ -2389,7 +2389,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0105,2013,Segunda fase,,,2013-05-22,22:00,Cruzeiro,Resende,4,0,,,,,,,RSSSF Brasil,ogol:2807902,,
 2013-0106,2013,Segunda fase,,,2013-05-22,22:00,Santos,Joinville,0,0,,,,,,,RSSSF Brasil,ogol:2807909,,
 2013-0107,2013,Segunda fase,,,2013-05-23,19:30,Coritiba,Nacional-AM,1,0,,,,,,,RSSSF Brasil,ogol:2813174,,
-2013-0108,2013,Segunda fase,,,2013-05-23,19:30,Fortaleza,Confiança,4,0,,,,,,,RSSSF Brasil,ogol:2807905,,
+2013-0108,2013,Segunda fase,,,2013-05-23,19:30,Fortaleza,Confiança,4,0,,,,,,,RSSSF Brasil,ogol:2807905,,2nd leg played in Juiz de Fora.; 2nd leg played in Volta Redonda.; 1st leg played in Volta Redonda.; 1st leg played in Ceará-Mirim.; Naviraiense lost three points due to had fielded an ineligible player in 2nd leg.; 2nd leg played in Nova Serrana.
 2013-0109,2013,Terceira fase,,,2013-07-02,19:30,Salgueiro,Criciúma,0,0,,,,,,,RSSSF Brasil,ogol:2823223,[Fabrício Ceará 86 ; Fábio Ferreira 35],
 2013-0110,2013,Terceira fase,,,2013-07-03,21:50,Goiás,ABC,3,0,,,,,,,RSSSF Brasil,ogol:2823224,,
 2013-0111,2013,Terceira fase,,,2013-07-03,21:50,Botafogo,Figueirense,1,0,,,,,,,RSSSF Brasil,ogol:2823225,,
@@ -2405,7 +2405,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0121,2013,Terceira fase,,,2013-07-17,21:50,Flamengo,ASA,2,1,,,,,,,RSSSF Brasil,ogol:2823238,"[Osmar 56 ; Elias 42, Marcelo Moreno 80]",
 2013-0122,2013,Terceira fase,,,2013-07-17,21:50,América-MG,Internacional,1,1,,,,,,,RSSSF Brasil,ogol:2823239,,
 2013-0123,2013,Terceira fase,,,2013-07-17,21:50,ABC,Goiás,1,1,,,,,,,RSSSF Brasil,ogol:2823234,,
-2013-0124,2013,Terceira fase,,,2013-07-18,21:50,Luverdense,Fortaleza,2,1,,,,,,,RSSSF Brasil,ogol:2823241,,
+2013-0124,2013,Terceira fase,,,2013-07-18,21:50,Luverdense,Fortaleza,2,1,,,,,,,RSSSF Brasil,ogol:2823241,,2nd leg played in Volta Redonda.; 1st leg played in Caxias do Sul.; 1st leg played in Volta Redonda.
 2013-0125,2013,Terceira fase,,,2013-07-24,19:30,Athletico-PR,Paysandu,2,1,,,,,,,RSSSF Brasil,ogol:2823242,,
 2013-0126,2013,Terceira fase,,,2013-07-24,21:30,Nacional-AM,Ponte Preta,1,0,,,,,,,RSSSF Brasil,ogol:2823236,,
 2013-0127,2013,Terceira fase,,,2013-07-24,21:50,Figueirense,Botafogo,1,0,4,5,,,,,RSSSF Brasil,ogol:2823235,,s
@@ -2423,7 +2423,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0139,2013,Oitavas de final,,,2013-08-28,21:50,Corinthians,Luverdense,2,0,,,,,,,RSSSF Brasil,ogol:2874999,,
 2013-0140,2013,Oitavas de final,,,2013-08-28,21:50,Grêmio,Santos,2,0,,,,,,,RSSSF Brasil,ogol:2875000,,
 2013-0141,2013,Oitavas de final,,,2013-08-28,21:50,Athletico-PR,Palmeiras,3,0,,,,,,,RSSSF Brasil,ogol:2875002,,
-2013-0142,2013,Oitavas de final,,,2013-08-28,21:50,Flamengo,Cruzeiro,1,0,,,,,,,RSSSF Brasil,ogol:2875006,,
+2013-0142,2013,Oitavas de final,,,2013-08-28,21:50,Flamengo,Cruzeiro,1,0,,,,,,,RSSSF Brasil,ogol:2875006,,1st leg played in Novo Hamburgo.
 2013-0143,2013,Oitavas de final,,,2013-08-29,21:50,Salgueiro,Internacional,2,2,,,,,,,RSSSF Brasil,ogol:2875001,,
 2013-0144,2013,Oitavas de final,,,2013-08-29,21:50,Vasco,Nacional-AM,2,1,,,,,,,RSSSF Brasil,ogol:2875004,"[Danilo Rios 7 ; Marlone 32, Dakson 88]",
 2013-0145,2013,Quartas de final,,,2013-09-25,21:00,Internacional,Athletico-PR,1,1,,,,,,,RSSSF Brasil,ogol:2938604,,
@@ -2432,7 +2432,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0148,2013,Quartas de final,,,2013-09-25,21:50,Botafogo,Flamengo,1,1,,,,,,,RSSSF Brasil,ogol:2938606,,
 2013-0149,2013,Quartas de final,,,2013-10-23,21:50,Grêmio,Corinthians,0,0,3,2,,,,,RSSSF Brasil,ogol:2938611,,
 2013-0150,2013,Quartas de final,,,2013-10-23,21:50,Athletico-PR,Internacional,0,0,,,,,,,RSSSF Brasil,ogol:2938612,,
-2013-0151,2013,Quartas de final,,,2013-10-23,21:50,Flamengo,Botafogo,4,0,,,,,,,RSSSF Brasil,ogol:2938614,,
+2013-0151,2013,Quartas de final,,,2013-10-23,21:50,Flamengo,Botafogo,4,0,,,,,,,RSSSF Brasil,ogol:2938614,,1st leg played in Novo Hamburgo.
 2013-0152,2013,Quartas de final,,,2013-10-24,21:00,Vasco,Goiás,3,2,,,,,,,RSSSF Brasil,ogol:2938609,"[Hugo 18, Amaral 56 ; Thalles 2, 16, Willie 79]",
 2013-0153,2013,Semifinal,,,2013-10-30,21:50,Athletico-PR,Grêmio,1,0,,,,,,,RSSSF Brasil,ogol:3171937,,
 2013-0154,2013,Semifinal,,,2013-10-30,21:50,Goiás,Flamengo,1,2,,,,,,,RSSSF Brasil,ogol:3171938,,
@@ -2478,7 +2478,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0036,2014,Primeira fase,,,2014-04-03,16:00,Paragominas,ASA,0,4,,,,,,,RSSSF Brasil,ogol:3315782,,
 2014-0037,2014,Primeira fase,,,2014-04-03,20:30,Resende,Vasco,0,0,,,,,,,RSSSF Brasil,ogol:3315759,[Douglas 70pen],
 2014-0038,2014,Primeira fase,,,2014-04-03,21:50,Naviraiense,Avaí,1,4,,,,,,,RSSSF Brasil,ogol:3315774,,
-2014-0039,2014,Primeira fase,,,2014-04-08,21:30,Rio Branco-AC,Chapecoense,0,2,,,,,,,RSSSF Brasil,ogol:3315787,,
+2014-0039,2014,Primeira fase,,,2014-04-08,21:30,Rio Branco-AC,Chapecoense,0,2,,,,,,,RSSSF Brasil,ogol:3315787,,1st leg played in Manaus.; 1st leg played in Floriano.; 1st leg played in Itabaiana.; 1st leg played in Rio Branco.; 1st leg played in Teresina.
 2014-0040,2014,Primeira fase,,,2014-04-09,15:00,Guarani,Santa Rita,1,2,,,,,,,RSSSF Brasil,ogol:3315821,,
 2014-0041,2014,Primeira fase,,,2014-04-09,19:30,Novo Hamburgo,Joinville,1,0,,,,,,,RSSSF Brasil,ogol:3315788,,
 2014-0042,2014,Primeira fase,,,2014-04-09,19:30,Náutico,Sergipe,1,0,3,1,,,,,RSSSF Brasil,ogol:3315812,,
@@ -2567,7 +2567,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0125,2014,Terceira fase,,,2014-08-13,22:00,Fluminense,América-RN,2,5,,,,,,,RSSSF Brasil,ogol:3555329,"[Marcelinho 16, Max 50, Alfredo 75, 82, Rodrigo Pimpão 90 ; Fred 32, Cícero 36]",
 2014-0126,2014,Terceira fase,,,2014-08-13,22:00,São Paulo,Bragantino,1,3,,,,,,,RSSSF Brasil,ogol:3555335,"[Cesinha 23, Gustavo Carbonieri 64, Guilherme Mattis 74 ; Paulo Miranda 6]",
 2014-0127,2014,Terceira fase,,,2014-08-13,22:00,Paysandu,Coritiba,2,1,,,,,,,RSSSF Brasil,ogol:3555337,"[Robinho 80 ; Charles 82, Dema 84]",
-2014-0128,2014,Terceira fase,,,2014-08-13,22:00,Ceará,Internacional,3,1,,,,,,,RSSSF Brasil,ogol:3555336,"[Valdívia 69 ; Magno Alves 9, Bill 65, Magno Alves 82]",
+2014-0128,2014,Terceira fase,,,2014-08-13,22:00,Ceará,Internacional,3,1,,,,,,,RSSSF Brasil,ogol:3555336,"[Valdívia 69 ; Magno Alves 9, Bill 65, Magno Alves 82]",1st leg played in Maceió.; 1st leg played in Ribeirão Preto.; 2nd leg played in Marabá.
 2014-0129,2014,Terceira fase,,,2014-08-14,19:30,Santos,Londrina,2,0,,,,,,,RSSSF Brasil,ogol:3555330,,
 2014-0130,2014,Terceira fase,,,2014-08-14,19:30,Santa Cruz,Santa Rita,1,1,,,,,,,RSSSF Brasil,ogol:3555338,,
 2014-0131,2014,Oitavas de final,,,2014-08-26,19:30,Vasco,ABC,1,1,,,,,,,RSSSF Brasil,ogol:3675694,,
@@ -2583,7 +2583,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0141,2014,Oitavas de final,,,2014-09-03,19:30,Athletico-PR,América-RN,2,0,,,,,,,RSSSF Brasil,ogol:3675702,,
 2014-0142,2014,Oitavas de final,,,2014-09-03,22:00,Ceará,Botafogo,3,4,,,,,,,RSSSF Brasil,ogol:3675699,"[Edilson 15, Yuri Mamute 45+1, Ramírez 90+4, André Bahia 90+5 ; Bill 20, 75, Magno Alves 26pen]",
 2014-0143,2014,Oitavas de final,,,2014-09-03,22:00,Flamengo,Coritiba,3,0,3,2,,,,,RSSSF Brasil,ogol:3675698,,
-2014-0144,2014,Oitavas de final,,,2014-09-03,22:00,Corinthians,Bragantino,3,1,,,,,,,RSSSF Brasil,ogol:3675701,"[Guilherme Mattis 90 ; Renato Augusto 3, Ralf 14, Felipe 19]",
+2014-0144,2014,Oitavas de final,,,2014-09-03,22:00,Corinthians,Bragantino,3,1,,,,,,,RSSSF Brasil,ogol:3675701,"[Guilherme Mattis 90 ; Renato Augusto 3, Ralf 14, Felipe 19]","Grêmio eliminated due to racist acts of their supporters in 1st leg. Later (26/sep), the elimination was"
 2014-0145,2014,Oitavas de final,,,2014-09-04,20:00,Atlético-MG,Palmeiras,2,0,,,,,,,RSSSF Brasil,ogol:3675697,,
 2014-0146,2014,Quartas de final,,,2014-10-01,19:30,Botafogo,Santos,2,3,,,,,,,RSSSF Brasil,ogol:3966443,,
 2014-0147,2014,Quartas de final,,,2014-10-01,19:30,Cruzeiro,ABC,1,0,,,,,,,RSSSF Brasil,ogol:3966442,,
@@ -2591,7 +2591,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0149,2014,Quartas de final,,,2014-10-01,22:00,Corinthians,Atlético-MG,2,0,,,,,,,RSSSF Brasil,ogol:3966445,,
 2014-0150,2014,Quartas de final,,,2014-10-15,22:00,ABC,Cruzeiro,3,2,,,,,,,RSSSF Brasil,ogol:3966446,"[Léo 78] [Willian 31, Henrique 42 ; Rodrigo Silva 60, Xuxa 66pen, Alvinho 86]",
 2014-0151,2014,Quartas de final,,,2014-10-15,22:00,Flamengo,América-RN,1,0,,,,,,,RSSSF Brasil,ogol:3966448,,
-2014-0152,2014,Quartas de final,,,2014-10-15,22:00,Atlético-MG,Corinthians,4,1,,,,,,,RSSSF Brasil,ogol:3966449,"[Guerrero 4 ; Luan 24, Guilherme 31, 74, Edcarlos 87]",
+2014-0152,2014,Quartas de final,,,2014-10-15,22:00,Atlético-MG,Corinthians,4,1,,,,,,,RSSSF Brasil,ogol:3966449,"[Guerrero 4 ; Luan 24, Guilherme 31, 74, Edcarlos 87]",2nd leg played in Arapiraca.
 2014-0153,2014,Quartas de final,,,2014-10-16,21:30,Santos,Botafogo,5,0,,,,,,,RSSSF Brasil,ogol:3966447,,
 2014-0154,2014,Semifinal,,,2014-10-29,22:00,Cruzeiro,Santos,1,0,,,,,,,RSSSF Brasil,ogol:4133704,,
 2014-0155,2014,Semifinal,,,2014-10-29,22:00,Flamengo,Atlético-MG,2,0,,,,,,,RSSSF Brasil,ogol:4133705,,
@@ -2642,7 +2642,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0041,2015,Primeira fase,,,2015-04-01,20:30,Jacuipense,Paraná,0,1,,,,,,,RSSSF Brasil,ogol:4264457,,
 2015-0042,2015,Primeira fase,,,2015-04-01,20:30,Coruripe,Atlético-GO,1,1,,,,,,,RSSSF Brasil,ogol:4264467,,
 2015-0043,2015,Primeira fase,,,2015-04-01,20:30,Globo FC,América-RN,1,5,,,,,,,RSSSF Brasil,ogol:4264460,,
-2015-0044,2015,Primeira fase,,,2015-04-01,20:30,Paysandu,Águia Negra,2,0,,,,,,,RSSSF Brasil,ogol:4264502,"[Bruno Veiga 46, Dão 74]",placar da RSSSF 0-2; vale o do ogol
+2015-0044,2015,Primeira fase,,,2015-04-01,20:30,Paysandu,Águia Negra,2,0,,,,,,,RSSSF Brasil,ogol:4264502,"[Bruno Veiga 46, Dão 74]",1st leg played in Manaus.; 2nd leg played in São José dos Campos.; 1st leg played in Dourados.; 1st leg played in São Bernardo do Campo.; 1st leg originally scheduled to Mar 4th and postponed due to heavy flood in Rio Branco city.; 1st leg played in Goianinha.; 1st leg played in Aracaju.; placar da RSSSF 0-2; vale o do ogol
 2015-0045,2015,Primeira fase,,,2015-04-01,21:30,CEOV Operário,Avaí,0,0,,,,,,,RSSSF Brasil,ogol:4264459,"[André Lima 9, Anderson Lopes 11, 47 ; Geílson 39]",
 2015-0046,2015,Primeira fase,,,2015-04-01,22:00,Botafogo-PB,Botafogo,2,2,,,,,,,RSSSF Brasil,ogol:4264475,,
 2015-0047,2015,Primeira fase,,,2015-04-01,22:00,CENE,Sport,1,2,,,,,,,RSSSF Brasil,ogol:4264464,,
@@ -2723,7 +2723,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0122,2015,Terceira fase,,,2015-07-15,22:00,Paysandu,Bahia,3,0,,,,,,,RSSSF Brasil,ogol:4463441,,
 2015-0123,2015,Terceira fase,,,2015-07-21,21:00,Criciúma,Grêmio,0,1,3,4,,,,,RSSSF Brasil,ogol:4463450,,
 2015-0124,2015,Terceira fase,,,2015-07-22,19:30,Tupi,Ceará,1,2,,,,,,,RSSSF Brasil,ogol:4463449,,placar da RSSSF 2-1; vale o do ogol
-2015-0125,2015,Terceira fase,,,2015-07-22,19:30,Bahia,Paysandu,2,0,,,,,,,RSSSF Brasil,ogol:4463451,,
+2015-0125,2015,Terceira fase,,,2015-07-22,19:30,Bahia,Paysandu,2,0,,,,,,,RSSSF Brasil,ogol:4463451,,2nd leg played in Londrina.
 2015-0126,2015,Terceira fase,,,2015-07-22,22:00,Santos,Sport,3,1,,,,,,,RSSSF Brasil,ogol:4463444,,
 2015-0127,2015,Terceira fase,,,2015-07-22,22:00,Ponte Preta,Coritiba,2,1,1,3,,,,,RSSSF Brasil,ogol:4463447,,
 2015-0128,2015,Terceira fase,,,2015-07-22,22:00,América-RN,Vasco,2,3,,,,,,,RSSSF Brasil,ogol:4463448,,
@@ -2749,7 +2749,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0148,2015,Quartas de final,,,2015-09-23,22:00,Fluminense,Grêmio,0,0,,,,,,,RSSSF Brasil,ogol:4624004,"[Fred 39, Bobô 74]",
 2015-0149,2015,Quartas de final,,,2015-09-30,22:00,Vasco,São Paulo,1,1,,,,,,,RSSSF Brasil,ogol:4624005,,
 2015-0150,2015,Quartas de final,,,2015-09-30,22:00,Palmeiras,Internacional,3,2,,,,,,,RSSSF Brasil,ogol:4624007,,
-2015-0151,2015,Quartas de final,,,2015-09-30,22:00,Grêmio,Fluminense,1,1,,,,,,,RSSSF Brasil,ogol:4624008,,
+2015-0151,2015,Quartas de final,,,2015-09-30,22:00,Grêmio,Fluminense,1,1,,,,,,,RSSSF Brasil,ogol:4624008,,2nd leg played in São Paulo.
 2015-0152,2015,Quartas de final,,,2015-10-01,21:00,Santos,Figueirense,3,2,,,,,,,RSSSF Brasil,ogol:4624006,,
 2015-0153,2015,Semifinal,,,2015-10-21,22:00,São Paulo,Santos,1,3,,,,,,,RSSSF Brasil,ogol:4723976,"[Alexandre Pato 25 ; Gabriel 14, Ricardo Oliveira 47, Marquinhos Gabriel 49]",
 2015-0154,2015,Semifinal,,,2015-10-21,22:00,Fluminense,Palmeiras,2,1,,,,,,,RSSSF Brasil,ogol:4723977,"[Marcos Junior 28, Gum 41 ; Zé Roberto 60pen]",
@@ -2799,7 +2799,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0040,2016,Primeira fase,,,2016-04-15,21:30,Chapecoense,Princesa,2,0,,,,,,,ogol,ogol:4859094,,
 2016-0041,2016,Primeira fase,,,2016-04-20,19:30,Red Bull Bragantino II,América-MG,1,1,,,,,,,RSSSF Brasil,ogol:4859076,,
 2016-0042,2016,Primeira fase,,,2016-04-20,19:30,Sampaio Corrêa,Internacional-SC,0,1,,,,,,,RSSSF Brasil,ogol:4859097,,
-2016-0043,2016,Primeira fase,,,2016-04-20,19:30,Brasília,Bragantino,0,2,,,,,,,RSSSF Brasil,ogol:4859070,,
+2016-0043,2016,Primeira fase,,,2016-04-20,19:30,Brasília,Bragantino,0,2,,,,,,,RSSSF Brasil,ogol:4859070,,1st leg played in Rio Brilhante.; 1st leg played in Manaus.; 2nd leg played in Volta Redonda.; 1st leg played in Muriaé.; 1st leg played in Porto Alegre.; 2nd leg played in Duque de Caxias; 1st leg played in Cuiabá.
 2016-0044,2016,Primeira fase,,,2016-04-20,20:30,ABC,Goianésia,3,2,,,,,,,RSSSF Brasil,ogol:4859096,,
 2016-0045,2016,Primeira fase,,,2016-04-20,21:30,Galvez EC,Rio Branco-AC,1,0,,,,,,,RSSSF Brasil,ogol:4859065,,
 2016-0046,2016,Primeira fase,,,2016-04-20,21:30,Comercial-MS,Joinville,1,1,,,,,,,RSSSF Brasil,ogol:4859075,,
@@ -2884,7 +2884,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0125,2016,Terceira fase,,,2016-07-21,21:00,Athletico-PR,Chapecoense,0,0,,,,,,,RSSSF Brasil,ogol:4959449,[Lucas Gomes 3 ; Walter 56],
 2016-0126,2016,Terceira fase,,,2016-07-27,19:30,Paysandu,Juventude,1,2,,,,,,,RSSSF Brasil,ogol:4959463,,
 2016-0127,2016,Terceira fase,,,2016-07-27,19:30,Ponte Preta,Figueirense,5,0,,,,,,,RSSSF Brasil,ogol:4959461,,
-2016-0128,2016,Terceira fase,,,2016-07-27,19:30,Botafogo,Bragantino,1,0,,,,,,,RSSSF Brasil,ogol:4959460,,
+2016-0128,2016,Terceira fase,,,2016-07-27,19:30,Botafogo,Bragantino,1,0,,,,,,,RSSSF Brasil,ogol:4959460,,1st leg played in Volta Redonda.
 2016-0129,2016,Terceira fase,,,2016-07-27,21:45,Santos,Gama,3,0,,,,,,,RSSSF Brasil,ogol:4959454,,
 2016-0130,2016,Terceira fase,,,2016-07-27,21:45,Ypiranga-RS,Fluminense,0,2,,,,,,,RSSSF Brasil,ogol:4959462,,
 2016-0131,2016,Terceira fase,,,2016-07-28,19:30,Chapecoense,Athletico-PR,1,1,,,,,,,RSSSF Brasil,ogol:4959459,,
@@ -2899,7 +2899,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0140,2016,Oitavas de final,,,2016-09-01,20:00,Botafogo,Cruzeiro,2,5,,,,,,,RSSSF Brasil,ogol:5024731,"[Ábila 45pen, 73, Emerson Santos 58og, Robinho 66, Henrique 90+2 ; Sassá 37, Neilton 59]",
 2016-0141,2016,Oitavas de final,,,2016-09-21,19:30,Botafogo-PB,Palmeiras,1,0,,,,,,,RSSSF Brasil,ogol:5024736,,
 2016-0142,2016,Oitavas de final,,,2016-09-21,19:30,Grêmio,Athletico-PR,0,1,4,3,,,,,RSSSF Brasil,ogol:5024737,,
-2016-0143,2016,Oitavas de final,,,2016-09-21,19:30,Ponte Preta,Atlético-MG,2,2,,,,,,,RSSSF Brasil,ogol:5024740,"[Roger 13, Felipe Azevedo 47]",
+2016-0143,2016,Oitavas de final,,,2016-09-21,19:30,Ponte Preta,Atlético-MG,2,2,,,,,,,RSSSF Brasil,ogol:5024740,"Roger 13, Felipe Azevedo 47",1st leg played in Mesquita.
 2016-0144,2016,Oitavas de final,,,2016-09-21,21:45,Corinthians,Fluminense,1,0,,,,,,,RSSSF Brasil,ogol:5024734,,
 2016-0145,2016,Oitavas de final,,,2016-09-21,21:45,Vasco,Santos,2,2,,,,,,,RSSSF Brasil,ogol:5024735,,
 2016-0146,2016,Oitavas de final,,,2016-09-21,21:45,Cruzeiro,Botafogo,1,0,,,,,,,RSSSF Brasil,ogol:5024739,,
@@ -2926,7 +2926,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0005,2017,Primeira fase,,,2017-02-08,20:30,Ferroviária-SP,ASA,1,1,,,,,,,RSSSF Brasil,ogol:5257489,,
 2017-0006,2017,Primeira fase,,,2017-02-08,20:30,São Bento,Paraná,1,1,,,,,,,RSSSF Brasil,ogol:5257491,,
 2017-0007,2017,Primeira fase,,,2017-02-08,20:30,PSTC,Ypiranga-RS,2,1,,,,,,,RSSSF Brasil,ogol:5257493,,
-2017-0008,2017,Primeira fase,,,2017-02-08,20:30,Osasco Audax,América-RN,1,0,,,,,,,RSSSF Brasil,ogol:5257495,,
+2017-0008,2017,Primeira fase,,,2017-02-08,20:30,Osasco Audax,América-RN,1,0,,,,,,,RSSSF Brasil,ogol:5257495,,Matched played in Horizonte.; Match played in Cascavel(PR).; Match played in Novo Hamburgo.; Match played in Natal(RN).
 2017-0009,2017,Primeira fase,,,2017-02-08,21:30,7 de Setembro-MS,River-PI,1,0,,,,,,,RSSSF Brasil,ogol:5257457,,
 2017-0010,2017,Primeira fase,,,2017-02-08,21:30,Gurupi,Londrina,2,1,,,,,,,RSSSF Brasil,ogol:5257461,,
 2017-0011,2017,Primeira fase,,,2017-02-08,21:30,São Francisco-PA,Botafogo-PB,3,0,,,,,,,RSSSF Brasil,ogol:5257465,,
@@ -2971,7 +2971,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0050,2017,Segunda fase,,,2017-03-01,19:30,Sinop,Fluminense,1,3,,,,,,,RSSSF Brasil,ogol:5325873,,
 2017-0051,2017,Segunda fase,,,2017-03-01,19:30,Avaí,Luverdense,1,1,2,3,,,,,RSSSF Brasil,ogol:5325878,,
 2017-0052,2017,Segunda fase,,,2017-03-01,19:30,PSTC,São Paulo,2,4,,,,,,,RSSSF Brasil,ogol:5325885,,
-2017-0053,2017,Segunda fase,,,2017-03-01,19:30,ABC,Osasco Audax,1,1,4,1,,,,,RSSSF Brasil,ogol:5325886,,
+2017-0053,2017,Segunda fase,,,2017-03-01,19:30,ABC,Osasco Audax,1,1,4,1,,,,,RSSSF Brasil,ogol:5325886,,Matched played in Londrina.
 2017-0054,2017,Segunda fase,,,2017-03-01,20:30,Gurupi,Rio Branco-AC,2,0,,,,,,,RSSSF Brasil,ogol:5325869,,
 2017-0055,2017,Segunda fase,,,2017-03-01,20:30,Sampaio Corrêa,Guarani de Juazeiro,2,0,,,,,,,RSSSF Brasil,ogol:5325876,,
 2017-0056,2017,Segunda fase,,,2017-03-01,21:45,Brusque,Corinthians,0,0,4,5,,,,,RSSSF Brasil,ogol:5325877,,
@@ -2989,14 +2989,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0068,2017,Terceira fase,,,2017-03-09,19:15,Vasco,Vitória,1,1,,,,,,,RSSSF Brasil,ogol:5338798,,
 2017-0069,2017,Terceira fase,,,2017-03-09,21:30,Luverdense,Corinthians,0,2,,,,,,,RSSSF Brasil,ogol:5338800,,
 2017-0070,2017,Terceira fase,,,2017-03-15,19:30,Fluminense,Criciúma,3,2,,,,,,,RSSSF Brasil,ogol:5338807,"[Diego Giaretta 28, Silvinho 87 ; Douglas 15, Henrique Dourado 17pen, Sornoza 61]",
-2017-0071,2017,Terceira fase,,,2017-03-15,19:30,ABC,São Paulo,1,1,,,,,,,RSSSF Brasil,ogol:5338811,,
+2017-0071,2017,Terceira fase,,,2017-03-15,19:30,ABC,São Paulo,1,1,,,,,,,RSSSF Brasil,ogol:5338811,,2nd leg played in Mesquita.
 2017-0072,2017,Terceira fase,,,2017-03-15,20:30,Gurupi,Joinville,1,0,,,,,,,RSSSF Brasil,ogol:5338813,,
 2017-0073,2017,Terceira fase,,,2017-03-15,21:45,Sport,Boavista-RJ,1,0,,,,,,,RSSSF Brasil,ogol:5338812,,
 2017-0074,2017,Terceira fase,,,2017-03-15,21:45,Cruzeiro,Murici,3,0,,,,,,,RSSSF Brasil,ogol:5338814,,
 2017-0075,2017,Terceira fase,,,2017-03-15,21:45,Internacional,Sampaio Corrêa,3,0,,,,,,,RSSSF Brasil,ogol:5338815,"[Carlos 41, 68 ; D'Alessandro 74]",
 2017-0076,2017,Terceira fase,,,2017-03-16,19:30,Corinthians,Luverdense,1,1,,,,,,,RSSSF Brasil,ogol:5338810,,
 2017-0077,2017,Terceira fase,,,2017-03-16,19:30,Vitória,Vasco,1,0,,,,,,,RSSSF Brasil,ogol:5338808,,
-2017-0078,2017,Terceira fase,,,2017-03-16,21:30,Cuiabá,Goiás,1,1,,,,,,,RSSSF Brasil,ogol:5338816,"[Tiago Luís 30, Léo Gamalho 72, 81, Patric 74  [Aylon 59 ; Juba 23]",
+2017-0078,2017,Terceira fase,,,2017-03-16,21:30,Cuiabá,Goiás,1,1,,,,,,,RSSSF Brasil,ogol:5338816,"Tiago Luís 30, Léo Gamalho 72, 81, Patric 74 [Aylon 59 ; Juba 23]",
 2017-0079,2017,Terceira fase,,,2017-03-16,21:30,ASA,Paraná,0,0,,,,,,,RSSSF Brasil,ogol:5338799,,
 2017-0080,2017,Terceira fase,,,2017-04-06,20:30,Paraná,ASA,0,0,4,1,,,,,RSSSF Brasil,ogol:5338809,,
 2017-0081,2017,Quarta fase,,,2017-04-12,21:45,Sport,Joinville,2,1,,,,,,,RSSSF Brasil,ogol:5350160,,
@@ -3053,7 +3053,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0012,2018,Primeira fase,,,2018-01-31,21:30,Floresta-CE,Botafogo-PB,0,2,,,,,,,RSSSF Brasil,ogol:5893566,,
 2018-0013,2018,Primeira fase,,,2018-01-31,21:30,Treze,Figueirense,0,2,,,,,,,RSSSF Brasil,ogol:5893586,,
 2018-0014,2018,Primeira fase,,,2018-01-31,21:30,Itabaiana,Joinville,0,1,,,,,,,RSSSF Brasil,ogol:5893587,,
-2018-0015,2018,Primeira fase,,,2018-01-31,21:30,Cordino,Náutico,1,1,,,,,,,RSSSF Brasil,ogol:5893574,,
+2018-0015,2018,Primeira fase,,,2018-01-31,21:30,Cordino,Náutico,1,1,,,,,,,RSSSF Brasil,ogol:5893574,,Match played in Cascavel(PR).; Match played in Teresina.; Match played in Londrina(PR).; Match played in Cuiabá.; Match played in Fortaleza.; Match played in Brasília.; Match played in São Luís.
 2018-0016,2018,Primeira fase,,,2018-01-31,21:45,Madureira,São Paulo,0,1,,,,,,,RSSSF Brasil,ogol:5893551,,
 2018-0017,2018,Primeira fase,,,2018-01-31,22:00,Real Ariquemes,Londrina,0,1,,,,,,,RSSSF Brasil,ogol:5893575,,
 2018-0018,2018,Primeira fase,,,2018-01-31,22:30,Fluminense-BA,Santa Cruz,2,0,,,,,,,RSSSF Brasil,ogol:5893590,,
@@ -3877,7 +3877,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0110,2024,Quartas de final,,,2024-08-28,21:30,Bahia,Flamengo,0,1,,,,Octávio Mangabeira,Salvador,,RSSSF Brasil,ogol:10366912,,
 2024-0111,2024,Quartas de final,,,2024-08-29,20:00,Vasco,Athletico-PR,2,1,,,,São Januário,Rio de Janeiro,,RSSSF Brasil,ogol:10366910,,
 2024-0112,2024,Quartas de final,,,2024-08-29,20:00,Juventude,Corinthians,2,1,,,,Alfredo Jaconi,Caxias do Sul,,RSSSF Brasil,ogol:10366913,,
-2024-0113,2024,Quartas de final,,,2024-09-11,21:00,Corinthians,Juventude,3,1,,,,Neo Química Arena,Sao Paulo,,RSSSF Brasil,ogol:10366917,"Angel Rodrigo Romero Villamayor 29' (1ºT), [og] Jose Marcos Alves Luis 81' (1ºT) |  [og] Hugo de Souza Nogueira 41' (1ºT)",
+2024-0113,2024,Quartas de final,,,2024-09-11,21:00,Corinthians,Juventude,3,1,,,,Neo Química Arena,Sao Paulo,,RSSSF Brasil,ogol:10366917,"Angel Rodrigo Romero Villamayor 29' (1ºT), [og] Jose Marcos Alves Luis 81' (1ºT) | [og] Hugo de Souza Nogueira 41' (1ºT)",
 2024-0114,2024,Quartas de final,,,2024-09-11,21:30,Athletico-PR,Vasco,2,1,4,5,,Ligga Arena,Curitiba,,RSSSF Brasil,ogol:10366914,,
 2024-0115,2024,Quartas de final,,,2024-09-12,21:45,Atlético-MG,São Paulo,0,0,,,,ARENA MRV,Belo Horizonte,,RSSSF Brasil,ogol:10366915,,
 2024-0116,2024,Quartas de final,,,2024-09-12,21:45,Flamengo,Bahia,1,0,,,,Marcanã,Rio de Janeiro,,RSSSF Brasil,ogol:10366916,,

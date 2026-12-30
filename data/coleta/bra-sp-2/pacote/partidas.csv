@@ -7351,7 +7351,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0127,2014,Fase única,,13,2014-03-15,19:00,Barueri,Itapirense,1,0,,,,,,,RSSSF Brasil,ogol:3264206,,
 2014-0128,2014,Fase única,,13,2014-03-15,19:00,Marília,São Bento,1,3,,,,,,,RSSSF Brasil,ogol:3264207,,
 2014-0129,2014,Fase única,,13,2014-03-16,10:00,Mirassol,Monte Azul,3,1,,,,,,,ogol,ogol:3264208,,
-2014-0130,2014,Fase única,,13,2014-03-16,10:00,Guaratinguetá,Batatais,4,0,,,,,,,RSSSF Brasil,ogol:3264209,,
+2014-0130,2014,Fase única,,13,2014-03-16,10:00,Guaratinguetá,Batatais,4,0,,,,,,,RSSSF Brasil,ogol:3264209,"[Dewide (2), Bruno, De Lazzari (contra)] [Ricardinho, David Dener, Teco; Renan Mota]",
 2014-0131,2014,Fase única,,14,2014-03-19,15:00,Grêmio Osasco,União Barbarense,5,0,,,,,,,RSSSF Brasil,ogol:3264213,,
 2014-0132,2014,Fase única,,14,2014-03-19,15:00,Monte Azul,Grêmio Catanduvense,0,1,,,,,,,RSSSF Brasil,ogol:3264212,,
 2014-0133,2014,Fase única,,14,2014-03-19,15:00,São José-SP,Capivariano,0,3,,,,,,,RSSSF Brasil,ogol:3264221,,
@@ -8810,7 +8810,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0013,2024,Primeira fase,,,2024-01-21,10:00,Portuguesa Santista,Taubaté,0,0,,,,,,,RSSSF Brasil,ogol:9831972,,
 2024-0014,2024,Primeira fase,,,2024-01-21,16:00,Comercial-RP,Rio Claro,2,2,,,,,,,RSSSF Brasil,ogol:9831974,,
 2024-0015,2024,Primeira fase,,,2024-01-21,17:00,Noroeste,Capivariano,2,2,,,,,,,RSSSF Brasil,ogol:9831975,,
-2024-0016,2024,Primeira fase,,,2024-01-21,17:00,Ferroviária-SP,Juventus-SP,2,1,,,,,,,RSSSF Brasil,ogol:9831976,,Partida suspensa aos 39 minutos do primeiro tempo devido as fortes
+2024-0016,2024,Primeira fase,,,2024-01-21,17:00,Ferroviária-SP,Juventus-SP,2,1,,,,,,,RSSSF Brasil,ogol:9831976,,
 2024-0017,2024,Primeira fase,,3,2024-01-24,15:00,Primavera-SP,São José-SP,1,2,,,,,,,RSSSF Brasil,ogol:9831983,,
 2024-0018,2024,Primeira fase,,3,2024-01-24,15:00,Monte Azul,Portuguesa Santista,1,2,,,,,,,RSSSF Brasil,ogol:9831985,,
 2024-0019,2024,Primeira fase,,3,2024-01-24,15:00,Rio Claro,Noroeste,0,3,,,,,,,RSSSF Brasil,ogol:9831986,,
@@ -8968,7 +8968,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0037,2025,Primeira fase,,5,2025-01-29,19:00,Ferroviária-SP,Taubaté,3,2,,,,,,,RSSSF Brasil,ogol:10659626,,
 2025-0038,2025,Primeira fase,,5,2025-01-29,19:30,São Bento,Ituano,0,0,,,,,,,RSSSF Brasil,ogol:10659625,,
 2025-0039,2025,Primeira fase,,5,2025-01-29,19:30,Grêmio Prudente,Primavera-SP,2,2,,,,,,,RSSSF Brasil,ogol:10659627,,
-2025-0040,2025,Primeira fase,,5,2025-01-29,20:00,São José-SP,Linense,3,0,,,,,,,RSSSF Brasil,ogol:10659629,,"Partida interrompida aos 2 minutos, sendo retomada às 15h do dia 30 de janeiro."
+2025-0040,2025,Primeira fase,,5,2025-01-29,20:00,São José-SP,Linense,3,0,,,,,,,RSSSF Brasil,ogol:10659629,,
 2025-0041,2025,Primeira fase,,6,2025-02-01,15:00,Juventus-SP,Ferroviária-SP,4,3,,,,,,,RSSSF Brasil,ogol:10659630,,
 2025-0042,2025,Primeira fase,,6,2025-02-01,15:00,Primavera-SP,Rio Claro,3,1,,,,,,,RSSSF Brasil,ogol:10659637,,
 2025-0043,2025,Primeira fase,,6,2025-02-01,16:00,Ituano,São José-SP,1,1,,,,,,,RSSSF Brasil,ogol:10659635,,

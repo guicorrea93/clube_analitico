@@ -5,7 +5,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 135, de 1902 a 2026.
-- **Jogos:** 21849; **gols:** 64382; **gols com autor:** 6884 (11%); **cartões:** 0.
+- **Jogos:** 21849; **gols:** 64382; **gols com autor:** 6870 (11%); **cartões:** 0.
 - **Clubes:** 112; **artilheiros:** 135 temporadas com artilheiro (161 linhas, com empates).
 - **Classificação final:** 135 temporadas; **rodada a rodada:** 22 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2454 linhas.

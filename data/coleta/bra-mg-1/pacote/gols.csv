@@ -695,6 +695,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1928-0020,Cruzeiro,Bengala,,,normal,RSSSF
 1928-0020,Cruzeiro,Bengala,,,normal,RSSSF
 1928-0020,Sete de Setembro-MG,Ovídio,,,normal,RSSSF
+1928-0021,Palmeiras-MG,Cannabrava,,,normal,RSSSF
 1928-0022,Villa Nova-MG,Carvalho,,,normal,RSSSF
 1928-0022,Villa Nova-MG,Carvalho,,,normal,RSSSF
 1928-0022,Villa Nova-MG,Pires,,,normal,RSSSF
@@ -1900,6 +1901,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1933-0027,Tupynambás,Nino,,,normal,RSSSF
 1933-0027,Tupynambás,Lessa,,,normal,RSSSF
 1933-0027,Tupynambás,Tamoio,,,normal,RSSSF
+1933-0028,Sport-MG,Cabinho,,,normal,RSSSF
+1933-0028,Sport-MG,Cabinho,,,normal,RSSSF
+1933-0028,Tupi,Neri,,,normal,RSSSF
+1933-0028,Tupi,Neri,,,normal,RSSSF
+1933-0028,Tupi,Lage,,,normal,RSSSF
+1933-0028,Tupi,Miro,,,normal,RSSSF
+1933-0029,América-MG,Apocalipse,,,normal,RSSSF
+1933-0029,América-MG,Paulista,,,normal,RSSSF
+1933-0029,Cruzeiro,Ninão,,,normal,RSSSF
+1933-0029,Cruzeiro,Ninão,,,normal,RSSSF
 1933-0030,Villa Nova-MG,Alfredo Bernardino,,,normal,RSSSF
 1933-0030,Villa Nova-MG,Canhoto,,,normal,RSSSF
 1933-0030,Villa Nova-MG,Barros,,,normal,RSSSF
@@ -2005,6 +2016,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1933-0050,Cruzeiro,Ninão,,,normal,RSSSF
 1933-0050,Cruzeiro,Bengala,,,normal,RSSSF
 1933-0050,Cruzeiro,Alcides,,,normal,RSSSF
+1933-0051,Villa Nova-MG,Alfredo Bernardino,,,normal,RSSSF
+1933-0051,Villa Nova-MG,Alfredo Bernardino,,,normal,RSSSF
+1933-0051,Villa Nova-MG,Vareta,,,normal,RSSSF
 1933-0052,Cruzeiro,Piorra,,,normal,RSSSF
 1933-0053,Sport-MG,Cabinho,,,normal,RSSSF
 1933-0053,Sport-MG,Carlos Alberto,,,normal,RSSSF
@@ -2019,6 +2033,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1933-0055,Siderúrgica,Bitola,,,normal,RSSSF
 1933-0055,Siderúrgica,Bitola,,,normal,RSSSF
 1933-0055,Siderúrgica,Camilo,,,normal,RSSSF
+1933-0056,Retiro,Pires,,,normal,RSSSF
 1933-0057,Tupi,Miro,,,normal,RSSSF
 1933-0057,Tupi,Miro,,,normal,RSSSF
 1933-0057,Tupi,Nery,,,normal,RSSSF
@@ -2203,6 +2218,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1934-0041,América-MG,Rômulo,,,normal,RSSSF
 1934-0041,América-MG,Rômulo,,,normal,RSSSF
 1934-0041,América-MG,Marcondes,,,normal,RSSSF
+1934-0042,Villa Nova-MG,Perácio,,,normal,RSSSF
 1935-0001,Cruzeiro,Orlando Fantoni,,,normal,RSSSF
 1935-0001,Cruzeiro,Orlando Fantoni,,,normal,RSSSF
 1935-0001,Retiro,Ismael,,,normal,RSSSF
@@ -2747,6 +2763,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1940-0007,Cruzeiro,Alcides,,,normal,RSSSF
 1940-0007,Atlético-MG,Manja,,,normal,RSSSF
 1940-0007,Atlético-MG,Manja,,,normal,RSSSF
+1940-0008,América-MG,Baiano,,,normal,RSSSF
+1940-0008,América-MG,Madureira,,,normal,RSSSF
+1940-0008,América-MG,Madureira,,,normal,RSSSF
+1940-0008,Cruzeiro,Niginho,,,normal,RSSSF
+1940-0008,Cruzeiro,Geninho,,,normal,RSSSF
 1940-0009,Atlético-MG,Hamilton,,,normal,RSSSF
 1940-0009,Atlético-MG,Hamilton,,,normal,RSSSF
 1940-0009,Atlético-MG,Nicola,,,normal,RSSSF
@@ -3054,6 +3075,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1942-0008,Atlético-MG,Tião,,,normal,RSSSF
 1942-0008,Atlético-MG,Tião,,,normal,RSSSF
 1942-0008,Villa Nova-MG,Nélson,,,normal,RSSSF
+1942-0009,Cruzeiro,Ismael,,,normal,RSSSF
+1942-0009,América-MG,Téo,,,normal,RSSSF
 1942-0010,Atlético-MG,Resende,,,normal,RSSSF
 1942-0010,Atlético-MG,Nicola,,,normal,RSSSF
 1942-0010,Atlético-MG,Tião,,,normal,RSSSF
@@ -4247,6 +4270,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1949-0025,América-MG,Petrônio,,,normal,RSSSF
 1949-0025,Siderúrgica,Celso,,,normal,RSSSF
 1949-0025,Siderúrgica,Aloísio,,,normal,RSSSF
+1949-0026,Metalusina,Álvaro,,,normal,RSSSF
+1949-0026,Villa Nova-MG,Osório,,,normal,RSSSF
 1949-0027,Cruzeiro,Guerino,,,normal,RSSSF
 1949-0027,Cruzeiro,Guerino,,,normal,RSSSF
 1949-0027,Cruzeiro,Ceci,,,normal,RSSSF
@@ -10372,6 +10397,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1965-0108,Siderúrgica,Guará,,,normal,RSSSF
 1965-0108,Valeriodoce,Gilberto,,,normal,RSSSF
 1965-0108,Valeriodoce,Zé Leite,,,normal,RSSSF
+1965-0109,Uberaba,Dodó,,,normal,RSSSF
+1965-0109,Uberaba,Carlos Alberto,,,normal,RSSSF
+1965-0109,Villa Nova-MG,Paulinho,,,normal,RSSSF
 1965-0110,Atlético-MG,Toninho,,,normal,RSSSF
 1965-0110,Nacional Uberaba,Germano,,,normal,RSSSF
 1965-0110,Nacional Uberaba,Toninho-Nac,,,normal,RSSSF
@@ -11571,6 +11599,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1969-0011,Independente-MG,Noel,,,normal,RSSSF
 1969-0011,Independente-MG,Sudaco,,,normal,RSSSF
 1969-0012,Usipa,Expedito,,,normal,RSSSF
+1969-0013,Formiga,Canhoto,,,normal,RSSSF
+1969-0013,Formiga,Canhoto,,,normal,RSSSF
+1969-0013,Formiga,Jair,,,normal,RSSSF
 1969-0014,Araxá,Nato,,,normal,RSSSF
 1969-0014,Araxá,Nato,,,normal,RSSSF
 1969-0014,Araxá,Nato,,,normal,RSSSF
@@ -11798,6 +11829,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1969-0091,América-MG,Samuel,,,normal,RSSSF
 1969-0091,Villa Nova-MG,Paulinho,,,normal,RSSSF
 1969-0091,Villa Nova-MG,Roberto Mauro,,,normal,RSSSF
+1969-0092,Villa do Carmo,Clóvis,,,normal,RSSSF
+1969-0092,Villa do Carmo,Zé Antônio,,,normal,RSSSF
+1969-0092,Democrata-SL,Dico,,,normal,RSSSF
+1969-0092,Democrata-SL,Tiê,,,normal,RSSSF
 1969-0093,Tupi,Flávio,,,normal,RSSSF
 1969-0093,Tupi,Flávio,,,normal,RSSSF
 1969-0093,Tupi,Milton,,,normal,RSSSF
@@ -11812,6 +11847,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1969-0096,Valeriodoce,Natalino,,,normal,RSSSF
 1969-0097,Cruzeiro,Tostão,,,normal,RSSSF
 1969-0098,Atlético-MG,Oldair,,,normal,RSSSF
+1969-0099,Democrata-GV,Marco Antônio,,,normal,RSSSF
+1969-0099,Democrata-GV,Marco Antônio,,,normal,RSSSF
+1969-0099,Democrata-GV,Antoninho,,,normal,RSSSF
+1969-0099,Democrata-GV,Crispim,,,normal,RSSSF
+1969-0099,Democrata-GV,Coutinho,,,normal,RSSSF
 1969-0100,Formiga,Bota,,,normal,RSSSF
 1969-0100,Formiga,Tiãozinho,,,normal,RSSSF
 1969-0100,Formiga,Zé Emílio,,,normal,RSSSF
@@ -12833,6 +12873,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1970-0292,Sport-MG,Eloir,,,normal,RSSSF
 1970-0292,Sport-MG,Eloir,,,normal,RSSSF
 1970-0294,América-MG,Jairzinho,,,normal,RSSSF
+1970-0295,Cruzeiro,Zé Carlos,,,normal,RSSSF
+1970-0295,Atlético-MG,Dario,,,normal,RSSSF
 1970-0296,Uberaba,Batista,,,normal,RSSSF
 1970-0296,Uberaba,Belmar,,,normal,RSSSF
 1970-0296,América-MG,Ferreira,,,normal,RSSSF
@@ -18338,6 +18380,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1987-0120,Cruzeiro,Robson,,,normal,RSSSF
 1987-0121,Cruzeiro,Ernani,,,normal,RSSSF
 1987-0121,Cruzeiro,Hamilton,,,normal,RSSSF
+1987-0122,Atlético-MG,Zenon,,,normal,RSSSF
+1987-0122,Uberaba,Zé Maria,,,normal,RSSSF
 1987-0123,Tupi,Casca,,,normal,RSSSF
 1987-0123,Tupi,Edecir,,,normal,RSSSF
 1987-0125,Cruzeiro,Ernani,,,normal,RSSSF
@@ -18529,8 +18573,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1987-0245,Villa Nova-MG,Elísio,,,normal,RSSSF
 1987-0248,Cruzeiro,Careca,46,,normal,RSSSF
 1987-0248,Cruzeiro,Robson,90,6,normal,RSSSF
-1988-0120,Democrata-SL,match suspended,,,normal,RSSSF
-1988-0120,Democrata-SL,postponed from Apr,3,,normal,RSSSF
 1990-0307,Cruzeiro,Careca,55,,normal,RSSSF
 1992-0003,Cruzeiro,Toto,,,normal,RSSSF
 1992-0008,Cruzeiro,Cleison,,,normal,RSSSF
@@ -19864,6 +19906,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0036,Ipatinga,Henrique,,,normal,RSSSF
 2002-0036,Caldense,Gustavinho,,,normal,RSSSF
 2002-0039,Nacional Uberaba,Marcelo,,,normal,RSSSF
+2002-0040,Caldense,Zezinho,,,normal,RSSSF
+2002-0040,Caldense,Gustavinho,,,normal,RSSSF
+2002-0040,Uberlândia,Demétrio,,,normal,RSSSF
+2002-0040,Uberlândia,Flávio Costa,,,normal,RSSSF
 2002-0041,Villa Nova-MG,Edmundo,,,normal,RSSSF
 2002-0041,Villa Nova-MG,Edmundo,,,normal,RSSSF
 2002-0041,Ipatinga,Fernandinho,,,normal,RSSSF
@@ -23647,6 +23693,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0002,Cruzeiro,Edu,70,,normal,RSSSF
 2022-0003,Villa Nova-MG,Thiago Mosquito,42,,normal,RSSSF
 2022-0003,Atlético-MG,Dylan Borrero,87,,normal,RSSSF
+2022-0004,Tombense,Ciel,21,,normal,RSSSF
+2022-0004,Pouso Alegre,Bruno Moraes,51,,normal,RSSSF
 2022-0005,Democrata-GV,Marcelinho,19,,normal,RSSSF
 2022-0005,CA Patrocinense,Caio Ribeiro,72,,normal,RSSSF
 2022-0006,Athletic Club,Vinícius Silva,5,,normal,RSSSF

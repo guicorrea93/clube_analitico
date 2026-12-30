@@ -988,7 +988,47 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
                   and linhas_de[i] <= linhas_de[j] and (linhas_de[i] < linhas_de[j] or j < i)]
         if not dentro:
             unicas.append(tb)
+    for j in jogos:   # no texto dos autores, só os autores (RC5-509)
+        if j.gols:
+            j.gols, notas = separar_notas_dos_autores(j.gols)
+            if notas:
+                j.nota = "; ".join(x for x in (j.nota, notas) if x)
     return sem_repetidos(jogos, ano), unicas
+
+
+# frase da página dentro do colchete dos autores ("[America walked over due to a friendly match ...]", "[Match suspended
+# after 77' ...]", "[Equador was excluded ...]")
+_FRASE_NOTA = re.compile(r"(?i)\b(?:match(?:es)?|walked over|was|were|excluded|deducted|suspended|originally|scheduled|"
+                         r"interrupted|abandoned|quit|league|points?|forfeit\w*|replayed|did not|awarded|because|due to|"
+                         r"played in|stopped|valid|postponed)\b")
+# texto de outro jogo colado no colchete ("... Rodada 18 [28-03] Madre de Deus 2-2 Poções [...]", BA 2009)
+_OUTRO_JOGO = re.compile(r"(?i)\b(?:rodada|round)\s+\d+|[A-Za-zÀ-ú.)]\s+\d{1,2}\s*-\s*\d{1,2}\s+[A-ZÀ-Ý]")
+
+
+def separar_notas_dos_autores(texto: str) -> tuple[str, str]:
+    """O texto dos autores sem as notas da página (RC5-509): (autores, notas). A nota numerada ("[2] Match interrupted ...
+    Felipeia won.", PB 1935) e a frase da página entre colchetes vão para as notas do jogo; o texto de outro jogo colado
+    (BA 2009, CE 2002, MG 1957) sai. Os autores ficam como estão."""
+    t = texto.strip()
+    # (a nota com "cancelled" / "annulled" fica onde está: na nota do jogo, a regra dos anulados tiraria o jogo)
+    if re.search(r"(?i)cancel|annul|anulad", t):
+        return texto, ""
+    if re.match(r"^\[(?:\d+|\*+)\]", t):   # nota numerada ou com asterisco: o texto todo é nota
+        return "", re.sub(r"\s*\[(?:\d+|\*+)\]\s*", " ", t).strip()
+    autores, notas = [], []
+    for parte in re.findall(r"\[[^\[\]]*\]|[^\[\]]+", t):
+        miolo = parte.strip().strip("[]").strip()
+        if not miolo:
+            continue
+        if re.match(r"^\d+\]?$", miolo):   # o "[3]" de uma nota numerada no meio
+            continue
+        if _OUTRO_JOGO.search(miolo):
+            continue
+        if _FRASE_NOTA.search(miolo):
+            notas.append(miolo)
+            continue
+        autores.append(parte.strip())
+    return " ".join(autores), "; ".join(notas)
 
 
 def sem_repetidos(jogos: list["Jogo"], ano: int, entre_fases: bool = False) -> list["Jogo"]:

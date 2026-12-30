@@ -76,7 +76,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1917-0023,1917,Primeira fase,Série B,,1917-05-20,,Sport,Casa Forte,0,0,,,,,,,RSSSF Brasil,ogol:6476373,,
 1917-0024,1917,Primeira fase,Série B,,1917-06-10,,Náutico,Paulista-PE,3,2,,,,,,,RSSSF Brasil,ogol:6476374,,
 1917-0025,1917,Primeira fase,Série B,,1917-07-15,,Sport,Náutico,2,0,,,,,,,RSSSF Brasil,ogol:6476375,,
-1917-0026,1917,Primeira fase,Série B,,1917-07-29,,Casa Forte,Paulista-PE,,,,,awd,,,,RSSSF Brasil,ogol:6476376,[Paulista abandoned the championship],W.O.: vitória do Casa Forte
+1917-0026,1917,Primeira fase,Série B,,1917-07-29,,Casa Forte,Paulista-PE,,,,,awd,,,,RSSSF Brasil,ogol:6476376,,W.O.: vitória do Casa Forte; Paulista abandoned the championship
 1917-0027,1917,Primeira fase,Série B,,1917-09-16,,Náutico,Casa Forte,2,2,,,,,,,RSSSF Brasil,ogol:6476377,,
 1917-0028,1917,Primeira fase,Série B,,1917-10-28,,Sport,Casa Forte,7,0,,,,,,,RSSSF Brasil,ogol:6476378,,
 1917-0029,1917,Primeira fase,Série B,,1917-11-15,,Sport,Náutico,4,2,,,,,,,RSSSF Brasil,ogol:6476379,,
@@ -162,7 +162,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1920-0021,1920,Fase única,,,1920-09-07,,Varzeano,América-PE,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Varzeano
 1920-0022,1920,Fase única,,,1920-09-07,,Santa Cruz,Flamengo Recife,1,0,,,,,,,RSSSF Brasil,,,
 1920-0023,1920,Fase única,,,1920-09-12,,Torre,Náutico,2,1,,,,,,,RSSSF Brasil,,,
-1920-0024,1920,Fase única,,,1920-09-19,,Peres,América-PE,,,,,awd,,,,RSSSF Brasil,,[América abandoned the championship],W.O.: vitória do Peres
+1920-0024,1920,Fase única,,,1920-09-19,,Peres,América-PE,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Peres; América abandoned the championship
 1920-0025,1920,Fase única,,,1920-09-19,,Sport,Varzeano,3,0,,,,,,,RSSSF Brasil,,,
 1920-0026,1920,Fase única,,,1920-09-26,,Flamengo Recife,Náutico,5,2,,,,,,,RSSSF Brasil,,,
 1920-0027,1920,Fase única,,,1920-10-03,,Sport,Peres,5,0,,,,,,,RSSSF Brasil,,,
@@ -217,7 +217,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1921-0025,1921,Fase única,,,1921-07-24,,Peres,Santa Cruz,1,0,,,,,,,RSSSF Brasil,,,
 1921-0026,1921,Fase única,,,1921-07-24,,América-PE,Sport,3,1,,,,,,,RSSSF Brasil,,,
 1921-0027,1921,Fase única,,,1921-07-31,,Torre,Náutico,3,0,,,,,,,RSSSF Brasil,,,
-1921-0028,1921,Fase única,,,1921-07-31,,Flamengo Recife,Varzeano,,,,,awd,,,,RSSSF Brasil,,[Varzeano abandoned the championship,W.O.: vitória do Flamengo Recife
+1921-0028,1921,Fase única,,,1921-07-31,,Flamengo Recife,Varzeano,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Flamengo Recife; Varzeano abandoned the championship
 1921-0029,1921,Fase única,,,1921-08-14,,Sport,Santa Cruz,4,2,,,,,,,RSSSF Brasil,,,pontos dados ao Santa Cruz
 1921-0030,1921,Fase única,,,1921-08-21,,América-PE,Peres,2,0,,,,,,,RSSSF Brasil,,,
 1921-0031,1921,Fase única,,,1921-08-21,,Torre,Flamengo Recife,2,1,,,,,,,RSSSF Brasil,,,
@@ -331,7 +331,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1924-0005,1924,Fase única,,,1924-05-04,,Sport,Santa Cruz,3,1,,,,,,,RSSSF Brasil,,,
 1924-0006,1924,Fase única,,,1924-05-04,,Equador-PE,Peres,3,0,,,,,,,RSSSF Brasil,,,
 1924-0007,1924,Fase única,,,1924-05-11,,Flamengo Recife,América-PE,3,1,,,,,,,RSSSF Brasil,,,
-1924-0008,1924,Fase única,,,1924-05-11,,Náutico,Equador-PE,,,,,awd,,,,RSSSF Brasil,,"[Equador was excluded from the competition; his remaining matches, against Flamengo, Santa Cruz, América and Torre were awarded as lost by W.O.]",W.O.: vitória do Náutico
+1924-0008,1924,Fase única,,,1924-05-11,,Náutico,Equador-PE,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Náutico; Equador was excluded from the competition; his remaining matches, against Flamengo, Santa Cruz, América and Torre were awarded as lost by W.O."
 1924-0009,1924,Fase única,,,1924-05-13,,Santa Cruz,Torre,1,0,,,,,,,RSSSF Brasil,,,
 1924-0010,1924,Fase única,,,1924-05-13,,Sport,Peres,3,0,,,,,,,RSSSF Brasil,,,
 1924-0011,1924,Fase única,,,1924-05-18,,Flamengo Recife,Náutico,5,2,,,,,,,RSSSF Brasil,,,
@@ -357,7 +357,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1924-0031,1924,Fase única,,,1924-08-24,,Santa Cruz,Náutico,4,1,,,,,,,RSSSF Brasil,,,
 1924-0032,1924,Fase única,,,1924-08-24,,América-PE,Flamengo Recife,2,1,,,,,,,RSSSF Brasil,,,
 1924-0033,1924,Fase única,,,1924-08-31,,Sport,Torre,3,3,,,,,,,RSSSF Brasil,,,
-1924-0034,1924,Fase única,,,1924-08-31,,Santa Cruz,Peres,,,,,awd,,,,RSSSF Brasil,,"[Peres abandoned the competition; his remaining matches, against América, Torre and Flamengo were awarded as lost by W.O.]",W.O.: vitória do Santa Cruz
+1924-0034,1924,Fase única,,,1924-08-31,,Santa Cruz,Peres,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Santa Cruz; Peres abandoned the competition; his remaining matches, against América, Torre and Flamengo were awarded as lost by W.O."
 1924-0035,1924,Fase única,,,1924-09-07,,América-PE,Náutico,3,0,,,,,,,RSSSF Brasil,,,
 1924-0036,1924,Fase única,,,1924-09-21,,Sport,Santa Cruz,4,1,,,,,,,RSSSF Brasil,,,
 1924-0037,1924,Fase única,,,1924-09-21,,Flamengo Recife,Náutico,5,0,,,,,,,RSSSF Brasil,,,
@@ -1028,7 +1028,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1937-0061,1937,Fase única,,,1937-10-31,,Sport,Náutico,3,3,,,,,,,RSSSF Brasil,,,
 1937-0062,1937,Fase única,,,1937-11-07,,Great Western,Náutico,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Great Western
 1937-0063,1937,Fase única,,,1937-11-07,,Tramways-PE,Sport,5,2,,,,,,,RSSSF Brasil,,,
-1937-0064,1937,Fase única,,,1937-11-21,,Tramways-PE,Íris-PE,,,,,awd,,,,RSSSF Brasil,,"[Nov 28, 1937] Flamengo (RE) - Náutico   [Flamengo won by W.O.]]",W.O.: vitória do Tramways-PE
+1937-0064,1937,Fase única,,,1937-11-21,,Tramways-PE,Íris-PE,,,,,awd,,,,RSSSF Brasil,,"[Nov 28, 1937] Flamengo (RE) - Náutico [Flamengo won by W.O.]",W.O.: vitória do Tramways-PE
 1937-0065,1937,Fase única,,,1937-11-28,,Sport,América-PE,4,3,,,,,,,RSSSF Brasil,,,
 1937-0066,1937,Fase única,,,1937-12-19,,Santa Cruz,América-PE,5,0,,,,,,,RSSSF Brasil,,,
 1937-0067,1937,Fase única,,,1938-01-16,,Santa Cruz,Central,4,3,,,,,,,RSSSF Brasil,,,
@@ -1230,12 +1230,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1941-0021,1941,1º Turno,,,1941-08-19,,Tramways-PE,Flamengo Recife,10,1,,,,,,,RSSSF Brasil,,,
 1941-0022,1941,2º Turno,,,1941-08-24,,Tramways-PE,Flamengo Recife,4,1,,,,,,,RSSSF Brasil,,,
 1941-0023,1941,2º Turno,,,1941-08-28,,América-PE,Náutico,2,1,,,,,,,RSSSF Brasil,,,
-1941-0024,1941,2º Turno,,,1941-08-31,,Sport,Tramways-PE,6,1,,,,,,,RSSSF Brasil,,[Tramways abandoned the championship; their remaining  matches were awarded as lost by W.O.],
+1941-0024,1941,2º Turno,,,1941-08-31,,Sport,Tramways-PE,6,1,,,,,,,RSSSF Brasil,,,Tramways abandoned the championship; their remaining  matches were awarded as lost by W.O.
 1941-0025,1941,2º Turno,,,1941-09-07,,América-PE,Flamengo Recife,6,0,,,,,,,RSSSF Brasil,,,
 1941-0026,1941,2º Turno,,,1941-09-11,,Great Western,Náutico,2,1,,,,,,,RSSSF Brasil,,,
 1941-0027,1941,2º Turno,,,1941-09-14,,Santa Cruz,Sport,2,2,,,,,,,RSSSF Brasil,,,
 1941-0028,1941,2º Turno,,,1941-09-17,,Santa Cruz,Great Western,4,2,,,,,,,RSSSF Brasil,,,
-1941-0029,1941,2º Turno,,,1941-09-21,,Náutico,Flamengo Recife,10,0,,,,,,,RSSSF Brasil,,[Flamengo abandoned the championship; their remaining  matches were awarded as lost by W.O.],
+1941-0029,1941,2º Turno,,,1941-09-21,,Náutico,Flamengo Recife,10,0,,,,,,,RSSSF Brasil,,,Flamengo abandoned the championship; their remaining  matches were awarded as lost by W.O.
 1941-0030,1941,2º Turno,,,1941-09-25,,Sport,Great Western,3,0,,,,,,,RSSSF Brasil,,,
 1941-0031,1941,2º Turno,,,1941-10-02,,América-PE,Great Western,4,1,,,,,,,RSSSF Brasil,,,
 1941-0032,1941,2º Turno,,,1941-10-05,,Santa Cruz,Náutico,3,1,,,,,,,RSSSF Brasil,,,
@@ -1432,7 +1432,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1945-0052,1945,Fase final,,,1945-12-09,,Náutico,América-PE,2,0,,,,,,,RSSSF Brasil,,,
 1946-0001,1946,Fase preliminar,,,1946-05-19,,Sport,Great Western,4,1,,,,,,,RSSSF Brasil,,,
 1946-0002,1946,Fase preliminar,,,1946-05-22,,Náutico,Santa Cruz,2,2,,,,,,,RSSSF Brasil,,,
-1946-0003,1946,Fase preliminar,,,1946-05-26,,América-PE,Flamengo Recife,9,0,,,,,,,RSSSF Brasil,,[Flamengo abandoned the competition and his remaining matches were awarded as lost by W.O.],
+1946-0003,1946,Fase preliminar,,,1946-05-26,,América-PE,Flamengo Recife,9,0,,,,,,,RSSSF Brasil,,,Flamengo abandoned the competition and his remaining matches were awarded as lost by W.O.
 1946-0004,1946,Fase preliminar,,,1946-05-30,,Náutico,Great Western,2,2,,,,,,,RSSSF Brasil,,,
 1946-0005,1946,Fase preliminar,,,1946-06-04,,América-PE,Sport,3,3,,,,,,,RSSSF Brasil,,,
 1946-0006,1946,Fase preliminar,,,1946-06-06,,Santa Cruz,Great Western,5,2,,,,,,,RSSSF Brasil,,,
@@ -1852,7 +1852,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1954-0046,1954,2º Turno,,,1955-01-09,,Náutico,América-PE,2,1,,,,,,,RSSSF Brasil,,,
 1954-0047,1954,2º Turno,,,1955-01-16,,Sport,Auto Esporte-PE,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Sport
 1954-0048,1954,2º Turno,,,1955-01-21,,Santa Cruz,América-PE,0,0,,,,,,,RSSSF Brasil,,,
-1954-0049,1954,2º Turno,,,1955-01-23,,Sport,Náutico,3,0,,,,,,,RSSSF Brasil,,"[Jan 26, 1955] Auto Esporte-PE W-O América-PE   [Auto Esporte won by W.O.]",
+1954-0049,1954,2º Turno,,,1955-01-23,,Sport,Náutico,3,0,,,,,,,RSSSF Brasil,,"[Jan 26, 1955] Auto Esporte-PE W-O América-PE [Auto Esporte won by W.O.]",
 1954-0050,1954,2º Turno,,,1955-01-30,,Santa Cruz,Náutico,0,0,,,,,,,RSSSF Brasil,,,
 1954-0051,1954,Desempate,,,1954-09-01,,Auto Esporte-PE,Íbis,3,0,,,,,,,RSSSF Brasil,,,
 1954-0052,1954,Final,,,1955-02-06,,Sport,Náutico,2,2,,,,,,,RSSSF Brasil,,,
@@ -3890,7 +3890,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1979-0076,1979,2º Turno,,,1979-06-27,,América-PE,Santo Amaro-PE,1,1,,,,,,,RSSSF Brasil,,,
 1979-0077,1979,2º Turno,,,1979-06-27,,Náutico,Atlético Caruaru,2,0,,,,,,,RSSSF Brasil,,,
 1979-0078,1979,2º Turno,,,1979-06-27,,Santa Cruz,Ferroviário do Recife,4,0,,,,,,,RSSSF Brasil,,,
-1979-0079,1979,2º Turno,,,1979-06-28,,Sport,Central,1,0,,,,,,,RSSSF Brasil,,[* points awarded to Central due to Náutico had used a player (Jairo Mendonça) with three yellow cards],
+1979-0079,1979,2º Turno,,,1979-06-28,,Sport,Central,1,0,,,,,,,RSSSF Brasil,,,* points awarded to Central due to Náutico had used a player (Jairo Mendonça) with three yellow cards
 1979-0080,1979,2º Turno - Segunda fase,Grupo A,,1979-07-11,,América-PE,Santo Amaro-PE,1,0,,,,,,,RSSSF Brasil,,,
 1979-0081,1979,2º Turno - Segunda fase,Grupo A,,1979-07-14,,Santo Amaro-PE,Central,2,0,,,,,,,RSSSF Brasil,,,
 1979-0082,1979,2º Turno - Segunda fase,Grupo A,,1979-07-18,,América-PE,Central,0,0,,,,,,,RSSSF Brasil,,,

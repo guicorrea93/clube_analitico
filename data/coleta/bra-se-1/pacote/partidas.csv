@@ -2704,7 +2704,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1982-0133,1982,3º Turno - Final,,3,1982-11-24,,Itabaiana,Confiança,0,0,,,,,,,RSSSF Brasil,,,
 1982-0134,1982,3º Turno - Final,,4,1982-11-28,,Sergipe,Confiança,0,0,,,,,,,RSSSF Brasil,,,
 1982-0135,1982,3º Turno - Final,,5,1982-12-01,,Confiança,Itabaiana,1,4,,,,,,,RSSSF Brasil,,,
-1982-0136,1982,3º Turno - Final,,6,1982-12-05,,Sergipe,Itabaiana,,,,,awd,,,,RSSSF Brasil,,"[1] Itabaiana forfeited this match in protest against the Sergipe Football Federation, who imposed",W.O.: vitória do Sergipe
+1982-0136,1982,3º Turno - Final,,6,1982-12-05,,Sergipe,Itabaiana,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Sergipe; Itabaiana forfeited this match in protest against the Sergipe Football Federation, who imposed"
 1983-0001,1983,1º Turno,,,1983-05-14,,Sergipe,Santa Cruz-SE,4,1,,,,,,,RSSSF Brasil,,,
 1983-0002,1983,1º Turno,,,1983-05-14,,Estanciano,Confiança,0,1,,,,,,,RSSSF Brasil,,,
 1983-0003,1983,1º Turno,,,1983-05-14,,Itabaiana,Cotinguiba,4,1,,,,,,,RSSSF Brasil,,,
@@ -3267,7 +3267,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-0040,1988,1º Turno - Fase final,,,1988-04-24,,Lagarto EC,Estanciano,0,0,,,,,,,RSSSF Brasil,,,
 1988-0041,1988,2º Turno,,,1988-04-30,,Pirambu,Lagarto EC,0,1,,,,,,,RSSSF Brasil,,,
 1988-0042,1988,2º Turno,,,1988-04-30,,Estanciano,Itabaiana,0,1,,,,,,,RSSSF Brasil,,,
-1988-0043,1988,2º Turno,,,1988-05-01,,Vasco-SE,Confiança,1,1,,,,,,,RSSSF Brasil,,[May 1] Maruinense - Sergipe   [postponed due to rain],
+1988-0043,1988,2º Turno,,,1988-05-01,,Vasco-SE,Confiança,1,1,,,,,,,RSSSF Brasil,,[May 1] Maruinense - Sergipe,postponed due to rain
 1988-0044,1988,2º Turno,,,1988-05-04,,Pirambu,Confiança,1,3,,,,,,,RSSSF Brasil,,,
 1988-0045,1988,2º Turno,,,1988-05-04,,Lagarto EC,Sergipe,0,0,,,,,,,RSSSF Brasil,,,
 1988-0046,1988,2º Turno,,,1988-05-05,,Vasco-SE,Maruinense,0,0,,,,,,,RSSSF Brasil,,,
@@ -3302,7 +3302,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1988-0075,1988,2º Turno - Fase final,,,1988-06-19,,Maruinense,Lagarto EC,3,1,,,,,,,RSSSF Brasil,,,
 1988-0076,1988,2º Turno - Fase final,,,1988-06-26,,Maruinense,Sergipe,1,0,,,,,,,RSSSF Brasil,,,
 1988-0077,1988,2º Turno - Fase final,,,1988-06-26,,Confiança,Lagarto EC,2,1,,,,,,,RSSSF Brasil,,,
-1988-0078,1988,2º Turno - Fase final,,,1988-06-29,,Confiança,Maruinense,0,2,,,,,,,RSSSF Brasil,,[Jun 29] Lagarto - Sergipe   [postponed due to rain],
+1988-0078,1988,2º Turno - Fase final,,,1988-06-29,,Confiança,Maruinense,0,2,,,,,,,RSSSF Brasil,,[Jun 29] Lagarto - Sergipe,postponed due to rain
 1988-0079,1988,2º Turno - Fase final,,,1988-07-03,,Sergipe,Confiança,1,0,,,,,,,RSSSF Brasil,,,
 1988-0080,1988,2º Turno - Fase final,,,1988-07-03,,Lagarto EC,Maruinense,1,0,,,,,,,RSSSF Brasil,,,
 1988-0081,1988,2º Turno - Fase final,,,1988-07-06,,Lagarto EC,Sergipe,1,0,,,,,,,RSSSF Brasil,,,postponed from fifth round
@@ -4435,7 +4435,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-0079,1996,2º Turno,Grupo A,,1996-06-23,,Propriá,Maruinense,0,2,,,,,,,RSSSF Brasil,,,
 1996-0080,1996,2º Turno,Grupo A,,1996-06-26,,Cotinguiba,Propriá,2,1,,,,,,,RSSSF Brasil,,,
 1996-0081,1996,2º Turno,Grupo A,,1996-06-29,,Sergipe,Maruinense,3,0,,,,,,,RSSSF Brasil,,,
-1996-0082,1996,2º Turno,Grupo A,,1996-06-30,,Olímpico-SE,Propriá,,,,,awd,,,,RSSSF Brasil,,[Jul 3]                               to Olímpico],"Propriá alleged that the club bus broke on the way to the stadium, victory awarded"
+1996-0082,1996,2º Turno,Grupo A,,1996-06-30,,Olímpico-SE,Propriá,,,,,awd,,,,RSSSF Brasil,,[Jul 3] to Olímpico,"Propriá alleged that the club bus broke on the way to the stadium, victory awarded"
 1996-0083,1996,2º Turno,Grupo A,,1996-07-06,,Sergipe,Propriá,14,0,,,,,,,RSSSF Brasil,,,
 1996-0084,1996,2º Turno,Grupo A,,1996-07-07,,Maruinense,Cotinguiba,0,1,,,,,,,RSSSF Brasil,,,
 1996-0085,1996,2º Turno,Grupo A,,1996-07-10,,Cotinguiba,Olímpico-SE,0,1,,,,,,,RSSSF Brasil,,,
@@ -5905,7 +5905,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0074,2009,Primeira fase,,15,2009-03-19,20:30,Itabaiana,São Domingos-SE,3,3,,,,,,,RSSSF Brasil,ogol:690829,,
 2009-0075,2009,Primeira fase,,16,2009-03-22,15:15,Canindé,Sete de Junho,1,1,,,,,,,RSSSF Brasil,ogol:690834,,
 2009-0076,2009,Primeira fase,,16,2009-03-22,15:15,São Domingos-SE,Olímpico-SE,1,1,,,,,,,RSSSF Brasil,ogol:690835,,
-2009-0077,2009,Primeira fase,,16,2009-03-22,15:15,Guarany-SE,América-SE,0,3,,,,,,,RSSSF Brasil,ogol:690836,[stopped at 82' due to pitch invasion; the local Sports' Court awarded a win to América] [paralisado aos 82' por invasão de campo. O TJD/SE deu a vitória ao América],
+2009-0077,2009,Primeira fase,,16,2009-03-22,15:15,Guarany-SE,América-SE,0,3,,,,,,,RSSSF Brasil,ogol:690836,[paralisado aos 82' por invasão de campo. O TJD/SE deu a vitória ao América],stopped at 82' due to pitch invasion; the local Sports' Court awarded a win to América
 2009-0078,2009,Primeira fase,,16,2009-03-22,15:15,Sergipe,São Domingos-SE,6,0,,,,,,,RSSSF Brasil,ogol:690837,,
 2009-0079,2009,Primeira fase,,16,2009-03-22,16:00,Itabaiana,Confiança,0,1,,,,,,,RSSSF Brasil,ogol:690833,,
 2009-0080,2009,Primeira fase,,15,2009-03-25,20:30,Confiança,Canindé,2,1,,,,,,,RSSSF Brasil,ogol:690828,,
