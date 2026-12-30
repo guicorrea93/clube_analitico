@@ -63,7 +63,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008,2,VB Addu FC,12,6,4,2,23,11,22,,,RSSSF (Segunda fase; a tabela da segunda fase soma as duas),
 2008,3,Victory Sports Club,12,5,5,2,24,11,20,,,RSSSF (Segunda fase; a tabela da segunda fase soma as duas),
 2008,4,New Radiant,12,6,2,4,28,19,20,,,RSSSF (Segunda fase; a tabela da segunda fase soma as duas),
-2008,5,Vyansa,12,3,4,5,16,15,13,,,RSSSF (Segunda fase; a tabela da segunda fase soma as duas),
+2008,5,Vyansa,12,3,4,5,16,15,13,,rebaixado,RSSSF (Segunda fase; a tabela da segunda fase soma as duas),"rebaixado na repescagem (RSSSF, ""Promotion/Relegation Tournament"": ""4.Vyansa 3 0 1 2 2- 4 1 Relegated""); não joga a 2009"
 2008,6,Thoddoo FC,12,3,2,7,19,38,11,,,RSSSF (Segunda fase; a tabela da segunda fase soma as duas),
 2008,7,Maziya,7,2,1,4,9,14,7,,,RSSSF (Primeira fase),não passou da primeira fase (os números da primeira fase)
 2008,8,Thinadhoo ZC,7,0,0,7,5,31,0,,,RSSSF (Primeira fase),não passou da primeira fase (os números da primeira fase)
@@ -80,7 +80,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010,4,New Radiant,21,11,3,7,44,31,36,,,RSSSF,
 2010,5,Club Valencia,21,8,6,7,34,32,30,,,RSSSF,
 2010,6,Vyansa,21,4,5,12,19,37,17,,,RSSSF,
-2010,7,Thoddoo FC,21,4,0,17,16,60,12,,,RSSSF,
+2010,7,Thoddoo FC,21,4,0,17,16,60,12,,rebaixado,RSSSF,"rebaixado pela Wikipédia (artigo da temporada: ""relegated = Thoddoo FC""); não joga a 2011 (a RSSSF de 2011 tem o Club Eagles, que subiu da 2ª divisão, no lugar)"
 2010,8,Club All Youth Linkage,21,1,3,17,16,55,6,,,RSSSF,
 2011,1,VB Addu FC,19,15,2,2,61,12,47,,campeao,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
 2011,2,Victory Sports Club,19,10,5,4,43,28,35,,,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
@@ -96,7 +96,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012,4,VB Addu FC,19,7,4,8,47,45,25,,,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
 2012,5,Club Eagles,19,5,6,8,26,39,21,,,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
 2012,6,Club All Youth Linkage,19,4,3,12,18,48,15,,,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
-2012,7,Vyansa,14,2,3,9,10,25,9,,,RSSSF (Primeira fase),não passou da primeira fase (os números da primeira fase)
+2012,7,Vyansa,14,2,3,9,10,25,9,,rebaixado,RSSSF (Primeira fase),"não passou da primeira fase (os números da primeira fase); rebaixado na repescagem (RSSSF, ""Promotion/Relegation Playoff"": ""3.Vyansa 3 1 0 2 6- 8 3 Relegated""; a Wikipédia também); não joga a 2013"
 2012,8,Club Valencia,14,2,2,10,17,42,8,,,RSSSF (Primeira fase),não passou da primeira fase (os números da primeira fase)
 2013,1,New Radiant,19,19,0,0,73,5,57,,campeao,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
 2013,2,Maziya,19,12,1,6,38,18,37,,,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
@@ -105,14 +105,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013,5,Club Valencia,19,6,4,9,22,29,22,,,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
 2013,6,Club Eagles,19,4,5,10,17,37,17,,,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
 2013,7,Victory Sports Club,14,3,3,8,10,27,12,,,RSSSF (Primeira fase),não passou da primeira fase (os números da primeira fase)
-2013,8,VB Addu FC,14,2,3,9,13,34,9,,,RSSSF (Primeira fase),não passou da primeira fase (os números da primeira fase)
+2013,8,VB Addu FC,14,2,3,9,13,34,9,,rebaixado,RSSSF (Primeira fase),"não passou da primeira fase (os números da primeira fase); rebaixado na repescagem (RSSSF, ""Promotion/Relegation Playoff"": ""3.VB Addu 3 1 1 1 7- 6 4 Relegated""; a Wikipédia também); não joga a 2014"
 2014,1,New Radiant,19,17,1,1,57,8,52,,campeao,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
 2014,2,Maziya,19,14,3,2,61,19,45,,,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
 2014,3,Club Eagles,19,11,2,6,40,22,35,,,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
 2014,4,Victory Sports Club,19,7,2,10,30,33,23,,,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
 2014,5,Club Valencia,19,4,5,10,15,33,17,,,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
 2014,6,Mahibadhoo SC,19,4,2,13,26,58,14,,,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
-2014,7,Club All Youth Linkage,14,2,4,8,10,40,10,,,RSSSF (Primeira fase),não passou da primeira fase (os números da primeira fase)
+2014,7,Club All Youth Linkage,14,2,4,8,10,40,10,,rebaixado,RSSSF (Primeira fase),"não passou da primeira fase (os números da primeira fase); rebaixado na repescagem (RSSSF, ""Promotion/Relegation Playoff"": ""3.All Youth Linkage 3 1 1 1 16- 5 4 Relegated""; a Wikipédia também); não joga a 2015"
 2014,8,BG Sports Club,14,1,3,10,13,39,6,,,RSSSF (Primeira fase),não passou da primeira fase (os números da primeira fase)
 2015,1,New Radiant,14,10,3,1,27,13,33,,campeao,RSSSF,
 2015,2,TC Sports Club,14,8,5,1,26,12,29,,,RSSSF,
@@ -121,7 +121,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2015,5,Victory Sports Club,14,5,2,7,23,23,17,,,RSSSF,
 2015,6,Club Valencia,14,5,1,8,25,27,16,,,RSSSF,
 2015,7,BG Sports Club,14,3,4,7,18,26,13,,,RSSSF,
-2015,8,Mahibadhoo SC,14,0,2,12,12,47,2,,,RSSSF,
+2015,8,Mahibadhoo SC,14,0,2,12,12,47,2,,rebaixado,RSSSF,"rebaixado (RSSSF: ""Mahidbadhoo SC were relegated and United Victory promoted; BG Sports remained at the top level""; a Wikipédia também); não joga a 2016"
 2016,1,Maziya,21,14,5,2,48,25,47,,campeao,RSSSF,
 2016,2,TC Sports Club,21,13,3,5,48,25,42,,,RSSSF,
 2016,3,Club Eagles,21,10,8,3,23,11,38,,,RSSSF,
@@ -156,7 +156,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2019/20,6,Foakaidhoo FC,21,5,5,11,20,45,20,,,RSSSF (Fase do título; a tabela da segunda fase soma as duas),
 2019/20,7,United Victory,16,4,4,8,26,41,16,,,RSSSF (Primeira fase),não passou da primeira fase (os números da primeira fase)
 2019/20,8,Nilandhoo SC,16,4,2,10,24,54,14,,,RSSSF (Primeira fase),não passou da primeira fase (os números da primeira fase)
-2019/20,9,Victory Sports Club,16,0,0,16,1,50,0,,,RSSSF (Primeira fase),sem posição na tabela da RSSSF (excluído ou fora da segunda parte); não passou da primeira fase (os números da primeira fase)
+2019/20,9,Victory Sports Club,16,0,0,16,1,50,0,,rebaixado,RSSSF (Primeira fase),"sem posição na tabela da RSSSF (excluído ou fora da segunda parte); não passou da primeira fase (os números da primeira fase); excluído (RSSSF: ""Victory excluded after multiple forfeits"") e rebaixado pela Wikipédia (""Since New Radiant Sports Club and Victory Sports Club both teams are suspended, they are relegated to the Second Division"", fonte raajje.mv de 15/02/2020); não joga a 2020/21"
 2020/21,1,Maziya,14,10,4,0,34,6,34,,campeao,RSSSF,
 2020/21,2,Club Valencia,14,7,4,3,21,9,25,,,RSSSF,
 2020/21,3,Club Green Streets,14,5,4,5,13,16,19,,,RSSSF,
@@ -172,7 +172,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2022,5,TC Sports Club,21,8,4,9,27,30,28,,,RSSSF,
 2022,6,United Victory,21,7,5,9,26,39,26,,,RSSSF,
 2022,7,Super United Sports,21,4,3,14,22,48,15,,,RSSSF,
-2022,8,Da Grande SC,21,1,2,18,16,50,5,,,RSSSF,
+2022,8,Da Grande SC,21,1,2,18,16,50,5,,rebaixado,RSSSF,"rebaixado na repescagem (RSSSF, ""Promotion/Relegation Playoff"": ""4.Da Grande SC 3 0 1 2 3- 7 1 Relegated""; a Wikipédia também); não joga a 2023"
 2023,1,Maziya,14,13,1,0,56,4,40,,campeao,RSSSF,
 2023,2,Club Eagles,14,11,2,1,57,17,35,,,RSSSF,
 2023,3,Super United Sports,14,10,0,4,35,21,30,,,RSSSF,
@@ -188,6 +188,6 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2025/26,5,Club Eagles,18,6,5,7,30,33,23,,,RSSSF,
 2025/26,6,Victory Sports Club,18,6,3,9,18,31,21,,,RSSSF,
 2025/26,7,TC Sports Club,18,6,3,9,18,32,21,,,RSSSF,
-2025/26,8,Club Green Streets,18,3,3,12,17,43,12,,,RSSSF,
+2025/26,8,Club Green Streets,18,3,3,12,17,43,12,,rebaixado,RSSSF,"rebaixado na repescagem (RSSSF, ""Promotion/Relegation Playoff"", de 8 a 25/06/2026: ""5.Club Green Streets 5 0 2 3 5-15 2 Relegated""; a Wikipédia também)"
 2025/26,9,Club Valencia,18,3,3,12,12,40,12,,rebaixado,RSSSF,
 2025/26,10,United Victory,18,3,2,13,15,44,11,,rebaixado,RSSSF,

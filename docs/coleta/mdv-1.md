@@ -46,7 +46,7 @@ os placares da RSSSF contra os do ogol, da matriz e das caixas de jogo da Wikip�
 
 **Edições sem jogos:** 0.
 
-**Resumo:** 1411 jogos, 1772 gols com autor, 30 cartões (das caixas de jogo da Wikipédia).
+**Resumo:** 1411 jogos, 2131 gols com autor, 147 cartões (das caixas de jogo da Wikipédia).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -62,9 +62,9 @@ os placares da RSSSF contra os do ogol, da matriz e das caixas de jogo da Wikip�
 | 2009 | 7 | 63 | 258 | 258 | RSSSF | VB Addu FC | Victory Sports Club |
 | 2010 | 8 | 84 | 265 | 0 | RSSSF | VB Addu FC | Victory Sports Club |
 | 2011 | 8 | 71 | 239 | 0 | RSSSF | VB Addu FC | Victory Sports Club |
-| 2012 | 8 | 71 | 258 | 0 | RSSSF | New Radiant | Victory Sports Club |
+| 2012 | 8 | 71 | 258 | 111 | RSSSF | New Radiant | Victory Sports Club |
 | 2013 | 8 | 71 | 207 | 0 | RSSSF | New Radiant | Maziya |
-| 2014 | 8 | 71 | 252 | 0 | RSSSF | New Radiant | Maziya |
+| 2014 | 8 | 71 | 252 | 248 | RSSSF | New Radiant | Maziya |
 | 2015 | 8 | 56 | 181 | 111 | RSSSF | New Radiant | TC Sports Club |
 | 2016 | 8 | 84 | 214 | 0 | RSSSF | Maziya | TC Sports Club |
 | 2017 | 8 | 56 | 181 | 146 | RSSSF | New Radiant | TC Sports Club |
@@ -89,15 +89,15 @@ os placares da RSSSF contra os do ogol, da matriz e das caixas de jogo da Wikip�
 - Formato: pontos corridos, 6 clubes, turno único.
 - Jogos: RSSSF.
 - a Dhivehi League em turno único entre os 4 primeiros da Malé League e os 2 finalistas do torneio dos atóis (Haspress Club e Veymandoo ZJ), como "playoff for national championship": os 2 primeiros foram à final nacional.
+- o artilheiro da soma dos gols com autor (Fidadi Mohamed, Victory, 9; a lista "Leading Scorers (Dhivehi League)" da mesma página da RSSSF também) fica de fora: a Wikipédia dá o Ali Shiham, sem o número e sem fonte (D-75).
 - campeão nacional do ano (o playoff nacional, fora do pacote): Victory Sports Club, 2-1 na final contra o Club Valencia.
-- Artilheiro: Fidadi Mohamed (Victory Sports Club), 9.
 
 ### 2002
 
 - Formato: primeira fase em turno único (8 clubes) e segunda fase em turno único entre os 6 primeiros, com os pontos e os números da primeira.
 - Jogos: RSSSF.
+- o artilheiro da soma dos gols com autor (Segno Rafael, Victory, 23; a lista da mesma página da RSSSF também) fica de fora: a Wikipédia dá o Ali Shiham, sem o número e sem fonte (D-75).
 - campeão nacional do ano (o playoff nacional, fora do pacote): Victory Sports Club, 4-2 na final contra o Club Valencia.
-- Artilheiro: Segno Rafael (Victory Sports Club), 23.
 
 ### 2003
 
@@ -128,10 +128,10 @@ os placares da RSSSF contra os do ogol, da matriz e das caixas de jogo da Wikip�
 
 - Formato: primeira fase em turno único (8 clubes) e segunda fase em turno único entre os 6 primeiros, com os pontos e os números da primeira.
 - Jogos: RSSSF.
+- o artilheiro da soma dos gols com autor (Fazeel, VB Addu FC, 11; 130 dos 133 gols com autor) fica de fora: nenhuma outra fonte dá o artilheiro (D-75).
 - Club Valencia: +2 ponto(s) na tabela da RSSSF (punição ou bônus).
 - campeão nacional do ano (o playoff nacional, fora do pacote): New Radiant, 3-1 na final contra o Victory Sports Club.
 - tabela da Wikipédia: 8 iguais, 0 diferentes.
-- Artilheiro: Fazeel (VB Addu FC), 11.
 
 ### 2008
 
@@ -165,8 +165,10 @@ os placares da RSSSF contra os do ogol, da matriz e das caixas de jogo da Wikip�
 
 - Formato: primeira fase em turno e returno (8 clubes) e fase do título em turno único entre os 6 primeiros, com os pontos e os números da primeira.
 - Jogos: RSSSF.
+- autores dos gols de 31 jogo(s) pelas caixas de jogo da Wikipédia (111 gols).
+- 117 cartões pelas caixas de jogo da Wikipédia.
 - tabela da Wikipédia: 8 iguais, 0 diferentes.
-- caixas da Wikipédia: 0 iguais, 0 diferentes.
+- caixas da Wikipédia: 38 iguais, 0 diferentes.
 
 ### 2013
 
@@ -179,10 +181,12 @@ os placares da RSSSF contra os do ogol, da matriz e das caixas de jogo da Wikip�
 
 - Formato: primeira fase em turno e returno (8 clubes) e fase do título em turno único entre os 6 primeiros, com os pontos e os números da primeira.
 - Jogos: RSSSF.
-- a tabela da Wikipédia dá ao Victory Sports Club 8-2-9 (26 pontos) na classificação final, com os mesmos 30-33 gols; a da RSSSF, 7-2-10 (23 pontos), que fecha com os jogos dela; sem as caixas de jogo da liga, ficam os da RSSSF (a ordem dos 6 do playoff do título é a mesma nas duas).
+- a tabela da Wikipédia dá ao Victory Sports Club 8-2-9 (26 pontos) na classificação final, com os mesmos 30-33 gols; a da RSSSF, 7-2-10 (23 pontos), que fecha com os jogos dela; ficam os da RSSSF (a ordem dos 6 do playoff do título é a mesma nas duas). As caixas de jogo da Wikipédia ("footballbox", lidas desde 30/12/2026) casam com 70 dos 71 jogos da RSSSF com o mesmo placar e dão ao Victory os mesmos resultados da RSSSF; a única diferença é o Mahibadhoo SC x Victory de 31/07 (1-3 na RSSSF, 2-3 na caixa), que não muda a campanha do Victory.
+- sem artilheiro: a soma dos gols com autor das caixas da Wikipédia (248 dos 252) e a lista da Wikipédia ("Leading scorers by season, before 2015") dão o Assadhulla Abdulla (Maziya) com 22, mas as duas são da Wikipédia (D-75: falta uma segunda fonte).
+- autores dos gols de 67 jogo(s) pelas caixas de jogo da Wikipédia (248 gols).
 - tabela da Wikipédia: 7 iguais, 1 diferentes.
-- caixas da Wikipédia: 0 iguais, 0 diferentes.
-- Diferenças: tabela RSSSF x Wikipédia, classificação, Victory Sports Club: 19 7-2-10 30-33 x 19 8-2-9 30-33.
+- caixas da Wikipédia: 70 iguais, 1 diferentes.
+- Diferenças: tabela RSSSF x Wikipédia, classificação, Victory Sports Club: 19 7-2-10 30-33 x 19 8-2-9 30-33; 2014-07-31 Mahibadhoo SC 1-3 Victory Sports Club (caixa da Wikipédia 2-3).
 
 ### 2015
 
@@ -223,7 +227,7 @@ os placares da RSSSF contra os do ogol, da matriz e das caixas de jogo da Wikip�
 - Formato: pontos corridos, 10 clubes (turno único de 10 clubes e, depois, os 8 primeiros em mais um turno, com os números do primeiro).
 - Jogos: RSSSF.
 - entre os 6 primeiros da Malé League e os 4 da Minivan Championship; depois do turno (9 rodadas), só os 8 primeiros seguiram ("only top-8 entered second stage"), e o B. Fehendhoo e o TH. Thimarafushi, sem posição na tabela da RSSSF, ficam nos dois últimos lugares, com os 9 jogos; a tabela da RSSSF soma as duas partes.
-- o ogol só tem 34 dos 73 jogos (e dá o Maziya x B. Fehendhoo e o Club Eagles x Nilandhoo SC com o mando trocado); as caixas da Wikipédia dão outro placar em 4 jogos (Club Eagles 2-2 Maziya em 29/06, 3-2 na caixa; B. Fehendhoo 0-3 TC Sports Club em 04/07, 3-0 na caixa; Maziya 0-1 New Radiant em 09/07, 1-0 na caixa; TC Sports Club 3-4 Club Eagles em 30/11, 4-4 na caixa) e a tabela da Wikipédia dá ao TC Sports Club 53 gols pró (52 na RSSSF); ficam os da RSSSF, que fecham a tabela dela (o 2-2 de 29/06 também no ogol).
+- o ogol só tem 34 dos 73 jogos (e dá o Maziya x B. Fehendhoo e o Club Eagles x Nilandhoo SC com o mando trocado); as caixas da Wikipédia dão outro placar em 4 jogos (Club Eagles 2-2 Maziya em 29/06, 3-2 na caixa; B. Fehendhoo 0-3 TC Sports Club em 04/07, 3-0 na caixa; Maziya 0-1 New Radiant em 09/07, 1-0 na caixa; TC Sports Club 3-4 Club Eagles em 30/11, 4-4 na caixa) e a tabela da Wikipédia dá ao TC Sports Club 53 gols pró (52 na RSSSF); ficam os da RSSSF, que fecham a tabela dela (o 2-2 de 29/06 também no ogol). O relatório do raajje.mv do TC Sports Club x Club Eagles de 30/11 (raajje.mv/45571, ligado na caixa) também dá 4-4 ("TC took the shield after tying 4-4 in the last match with Club Eagles"), mas a tabela da Wikipédia dá ao TC 13-0-3 e ao Club Eagles 12-2-2, como a RSSSF; com o 4-4 o Maziya passaria o Club Eagles no 2º lugar (38 a 36): fica a RSSSF, e a divergência vai ao Guilherme (o vice não muda aqui; pendências de fonte, 30/12/2026).
 - ogol: 32 iguais, 2 diferentes.
 - tabela da Wikipédia: 9 iguais, 1 diferentes.
 - caixas da Wikipédia: 67 iguais, 4 diferentes.
@@ -257,14 +261,14 @@ os placares da RSSSF contra os do ogol, da matriz e das caixas de jogo da Wikip�
 - Formato: pontos corridos, 8 clubes, turno e returno.
 - Jogos: RSSSF.
 - o Club Valencia desistiu depois da 9ª rodada e o Club Green Streets depois da 10ª: os jogos que faltavam foram dados 2-0 aos adversários (os 8 sem data, "not played"); depois de 2023 a liga parou dois anos (2024 e 2025, a briga entre a FAM e os clubes).
-- o ogol dá Club Eagles 0-0 Maziya (19/12) e a RSSSF 0-1, que fecha a tabela dela e a da Wikipédia: fica a RSSSF; os 8 jogos dados dos que desistiram (Club Valencia e Club Green Streets) ficam sem data ("not played").
+- o ogol dá Club Eagles 0-0 Maziya (19/12) e a RSSSF 0-1, que fecha a tabela dela e a da Wikipédia: fica a RSSSF (o Sidibari, sidibari.com/?p=6948, confirma a vitória: "Maziya defeated Eagles on December 19, 2023, to secure the title on the final day of the season"); os 8 jogos dados dos que desistiram (Club Valencia e Club Green Streets) ficam sem data ("not played").
+- o artilheiro da soma dos gols com autor (Ahmed Rizuvan, Club Eagles, 22; as caixas da Wikipédia) fica de fora: a outra fonte que o dá é a própria Wikipédia (23 gols no artigo da temporada e no da liga; D-75).
 - autores dos gols de 42 jogo(s) pelas caixas de jogo da Wikipédia (183 gols).
 - 1 cartões pelas caixas de jogo da Wikipédia.
 - ogol: 34 iguais, 1 diferentes.
 - tabela da Wikipédia: 8 iguais, 0 diferentes.
 - caixas da Wikipédia: 44 iguais, 0 diferentes.
 - Diferenças: 2023-12-19 Club Eagles 0-1 Maziya (ogol 0-0).
-- Artilheiro: Ahmed Rizuvan (Club Eagles), 22.
 
 ### 2025/26
 
@@ -272,6 +276,7 @@ os placares da RSSSF contra os do ogol, da matriz e das caixas de jogo da Wikip�
 - Jogos: ogol.
 - a primeira desde 2023, de 18/09/2025 a 06/02/2026; o New Radiant voltou no lugar do Super United Sports, que faliu (RSSSF: "New Radiant SC replaced Super United Sports, who went bankrupt").
 - a matriz da Wikipédia repete a tabela de confrontos da RSSSF, menos 4 casas com outro placar (Buru Sports Club x TC Sports Club 3-0, Club Green Streets x Club Eagles 2-3, Club Valencia x Club Eagles 0-3 e TC Sports Club x New Radiant 5-0), que nenhum jogo do par tem no ogol, nas caixas de jogo e na tabela de confrontos da RSSSF (que fecha a tabela dela): erros da matriz.
+- os artilheiros da soma dos gols com autor (Mohamed Naim, Buru Sports Club, e Sergio Mendigutxia, Maziya, 12 cada; as caixas da Wikipédia) ficam de fora: a outra fonte que os dá é a própria Wikipédia (a tabela "Top scorers" do artigo da temporada, com o Ali Fasir também com 12; D-75).
 - Odi Sports Club x Victory Sports Club (2025-10-02) no ogol: corrigido (o ogol dá 3-1; a tabela de confrontos da RSSSF e a caixa de jogo da Wikipédia (com os 5 autores) dão 3-2, e a tabela da RSSSF fecha com ele).
 - Maziya x Club Green Streets (2025-12-11) no ogol: corrigido (o ogol dá o Maziya como mandante nos dois jogos do par (9-0 em 25/10 e 2-1 em 11/12); a tabela de confrontos da RSSSF (Green Streets 1-2 Maziya) e a caixa de jogo da Wikipédia de 11/12 dão o Green Streets como mandante deste jogo).
 - New Radiant x Club Green Streets (2026-02-05) no ogol: corrigido (o ogol dá 3-0; o Green Streets não se apresentou na última rodada e perdeu por W.O., 2-0 (o artigo do clube na Wikipédia: "failed to fulfill their fixture against New Radiant, resulting in a 2-0 forfeit loss"; a tabela de confrontos da RSSSF e a caixa de jogo da Wikipédia dão 2-0, e a tabela da RSSSF fecha com ele)).
@@ -283,4 +288,3 @@ os placares da RSSSF contra os do ogol, da matriz e das caixas de jogo da Wikip�
 - matriz da Wikipédia (pelo par): 86 iguais, 4 diferentes.
 - caixas da Wikipédia: 89 iguais, 0 diferentes.
 - Diferenças: Buru Sports Club x TC Sports Club: matriz da Wikipédia 3-0, sem jogo do par com esse placar (jogos: TC Sports Club 1-1 Buru Sports Club, Buru Sports Club 0-3 TC Sports Club); Club Green Streets x Club Eagles: matriz da Wikipédia 2-3, sem jogo do par com esse placar (jogos: Club Eagles 1-1 Club Green Streets); Club Valencia x Club Eagles: matriz da Wikipédia 0-3, sem jogo do par com esse placar (jogos: Club Eagles 0-2 Club Valencia); TC Sports Club x New Radiant: matriz da Wikipédia 5-0, sem jogo do par com esse placar (jogos: TC Sports Club 0-6 New Radiant).
-- Artilheiro: Mohamed Naim (Buru Sports Club), 12; Sergio Mendigutxia (Maziya), 12.

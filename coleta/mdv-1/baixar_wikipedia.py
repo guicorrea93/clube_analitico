@@ -36,6 +36,11 @@ CLUBES = ["Club Lagoons", "Island FC", "VB Sports Club", "Hurriyya SC", "Victory
           "Foakaidhoo FC", "Nilandhoo Sports Club", "STELCO Club", "Guraidhoo ZJ", "Thinadhoo ZC", "Club Teenage"]
 
 
+# os artigos de rodada com as caixas de jogo (pendências de fonte, 30/12/2026): em 2012 as caixas das rodadas 1 a 14 estão
+# em dois artigos à parte ("Round 1" e "Round 2"), não no artigo da temporada
+RODADAS: dict[str, list[str]] = {"2012": ["2012 Dhivehi League Round 1", "2012 Dhivehi League Round 2"]}
+
+
 def baixar(titulo: str, destino: Path, saltos: int = 3, lingua: str = "en") -> int | None:
     url = f"https://{lingua}.wikipedia.org/w/index.php?title=" + urllib.parse.quote(titulo.replace(" ", "_")) + "&action=raw"
     b = pegar(url, destino, espera=1.0)
@@ -84,6 +89,11 @@ if __name__ == "__main__":
     for tp, titulo in temporadas().items():
         n = baixar(titulo, PASTA / "temporadas" / f"{tp}.txt")
         print(tp, titulo, "404" if n is None else f"{n} bytes", flush=True)
+    (PASTA / "rodadas").mkdir(parents=True, exist_ok=True)   # os artigos de rodada (caixas de jogo de 2012)
+    for tp, titulos in RODADAS.items():
+        for k, titulo in enumerate(titulos, 1):
+            n = baixar(titulo, PASTA / "rodadas" / f"{tp}-{k}.txt")
+            print(tp, titulo, "404" if n is None else f"{n} bytes", flush=True)
     (PASTA / "clubes").mkdir(parents=True, exist_ok=True)
     for titulo in clubes():
         arq = PASTA / "clubes" / (re.sub(r"[^\w.&-]+", "_", titulo) + ".txt")

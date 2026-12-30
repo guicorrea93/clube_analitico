@@ -18,6 +18,10 @@
   outros clubes pela tabela da primeira.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF (de cada fase); a tabela da RSSSF contra a da Wikipédia;
   RSSSF x ogol nos placares; os placares que ficam contra a matriz de resultados e as caixas de jogo da Wikipédia.
+- Rebaixamento (conferência de 30/12/2026): além do "Relegated" da tabela, os que caíram na repescagem ou por nota da
+  página (explicacoes.REBAIXADO).
+- Artilheiros (D-75 e D-253, 30/12/2026): a soma dos gols com autor (com 95% ou mais dos gols) só fica onde outra fonte
+  confirma o nome (explicacoes.ARTILHEIRO_CONFERE); as outras saem, com a nota (ARTILHEIRO_FORA).
 
 Uso: python coleta/mdv-1/importar.py [temporada ...]   (ex.: 2003 2019/20)
 """
@@ -36,7 +40,7 @@ sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 from campeoes import lista, nacional  # noqa: E402
 from clubes_mdv import CLUBES, PAISES  # noqa: E402
-from explicacoes import DATA_CAIXA, JOGO_CORRIGE, PUNICAO, TABELA_RSSSF, VICE  # noqa: E402
+from explicacoes import ARTILHEIRO_CONFERE, ARTILHEIRO_FORA, DATA_CAIXA, JOGO_CORRIGE, PUNICAO, REBAIXADO, TABELA_RSSSF, VICE  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -152,6 +156,8 @@ def edicao(of: dict) -> dict:
     if tp in TEXTO_TEMPORADA:
         r["obs"].append(TEXTO_TEMPORADA[tp])
     r["obs"] += [v for k, v in TABELA_RSSSF.items() if k == tp or k.startswith(tp + "/")]
+    if tp in ARTILHEIRO_FORA:
+        r["obs"].append(ARTILHEIRO_FORA[tp])
     fid = F.ler_rsssf.ARQUIVO[tp][:-5]
     lidas = [(f, F.rsssf_fase(tp, f, tr)) for f, tr in F.trechos(tp)]
     finais = [(f, x["tabelas"][-1]) for f, x in lidas]
@@ -425,6 +431,9 @@ def classificacao(tp: str, of: dict, finais: list[tuple[dict, list[dict]]], pv: 
             obs = "; ".join(o for o in (obs, "não passou da primeira fase (os números da primeira fase)") if o)
         nota = x.get("obs_bruta") or ""
         caiu = re.search(r"(?i)\brelegated\b", nota)
+        if (tp, x["clube"]) in REBAIXADO:   # a queda na repescagem ou numa nota (conferência de 30/12/2026)
+            caiu = True
+            obs = "; ".join(o for o in (obs, REBAIXADO[(tp, x["clube"])]) if o)
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"],
                     "derrotas": x["d"], "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"],
                     "ajuste_pontos": ajuste, "situacao": "campeao" if x["clube"] == camp else "rebaixado" if caiu else "",
@@ -535,7 +544,7 @@ def main() -> None:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf"].add((p["nome_fonte"], ini))
-        if gols_ed and autores_ed >= 0.95 * gols_ed:
+        if gols_ed and autores_ed >= 0.95 * gols_ed and tp in ARTILHEIRO_CONFERE:   # D-75 e D-253
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:
@@ -546,7 +555,7 @@ def main() -> None:
                 for p_, c in por.items():
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed}); " + ARTILHEIRO_CONFERE[tp]})
         esp_tot = r["esperados"]
         conferida = bool(r["pub"]) and bool(esp_tot) and r["n_conf"] >= esp_tot
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": esp_tot or "",

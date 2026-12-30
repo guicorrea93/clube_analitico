@@ -6,8 +6,9 @@
   segunda tabela completa (a do playoff do título de 2011 a 2014 e 2019/20, ou a da segunda fase de 2007 e 2008);
 - resultados(tp): {(mandante, visitante): (gm, gv)} da primeira matriz "sports results" (2015 a 2017, 2019/20 e
   2025/26);
-- caixas(tp): os jogos das caixas "football box collapsible" (poucas em 2008 e de 2012 a 2014; quase todos os jogos de
-  2015 a 2019/20 e de 2025/26; parte de 2023): data, clubes, placar, estádio, público, os gols de cada lado
+- caixas(tp): os jogos das caixas "football box collapsible" e "footballbox collapsible" (poucas em 2008, 2012 e 2013;
+  as rodadas 1 a 14 de 2012 nos artigos de rodada, rodadas/2012-1.txt e 2012-2.txt; quase todos os jogos de 2014 a
+  2019/20 e de 2025/26; parte de 2023): data, clubes, placar, estádio, público, os gols de cada lado
   ("[[Viliam Macko|Viliam]] {{goal|19}}"; o nome é o título do artigo do jogador, sem a desambiguação, quando há o
   link) e os cartões ("{{yel|16}}" amarelo; "{{sent off|0|86}}" e "{{sent off|1|86}}" vermelho).
 
@@ -29,9 +30,13 @@ PASTA = AQUI.parent.parent / "data" / "coleta" / "mdv-1" / "wikipedia" / "tempor
 FORA: set = set()
 
 
-def _texto(tp: str) -> str:
+def _texto(tp: str, rodadas: bool = False) -> str:
     arq = PASTA / f"{tp.replace('/', '-')}.txt"
-    return arq.read_text(encoding="utf-8") if arq.exists() else ""
+    t = arq.read_text(encoding="utf-8") if arq.exists() else ""
+    if rodadas:   # as caixas de jogo dos artigos de rodada (2012), antes das do artigo da temporada
+        rod = sorted((PASTA.parent / "rodadas").glob(f"{tp.replace('/', '-')}-*.txt"))
+        t = "\n".join(a.read_text(encoding="utf-8") for a in rod) + "\n" + t
+    return t
 
 
 def _bloco(t: str, modulo: str, inicio: int = 0) -> str:
@@ -245,8 +250,9 @@ def _lado(v: str) -> tuple[list[tuple], list[tuple]] | None:
 def caixas(tp: str) -> list[dict]:
     """Os jogos das caixas "football box collapsible" do artigo da temporada, na ordem. Caixa sem placar (jogo adiado,
     "v") fica de fora."""
-    t, saida = _texto(tp), []
-    for m in re.finditer(r"\{\{\s*football box( collapsible)?", t, flags=re.I):
+    t, saida = _texto(tp, rodadas=True), []
+    # "football box" e "footballbox" (sem o espaço, as 71 caixas de 2014; conferência de 30/12/2026)
+    for m in re.finditer(r"\{\{\s*football ?box( collapsible)?", t, flags=re.I):
         b = _bloco_de(t, m.start())
         sc = re.match(r"^(\d+)\s*[–-]\s*(\d+)", _limpo(_campo(b, "score")))
         n1, n2 = _campo(b, "team1"), _campo(b, "team2")
