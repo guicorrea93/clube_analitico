@@ -50,10 +50,16 @@ Victory, Red Star, Crystal Palace, Blue Eagles e Municipal.
 **Regras:** placar oficial (o jogo dado com o placar dado e o de campo na observação; o 1989 Saunders 3-3 Ratnam e o
 2003 Jupiter x Saunders dados sem o placar, com o vencedor); os jogos abandonados e jogados de novo ("abd") ficam fora, com
 a nota; os jogos sem placar ("-", "bt", "lt", "drw", "ppd") ficam fora, na observação; os anulados de quem foi excluído
-(Don Bosco 2015, Super Sun 2018/19) ficam fora. Os jogos só com a data incerta ("[Jul 14?]", "[Aug 16,17]", "[Nov]") ficam
-sem a data, com o texto da RSSSF na observação. O mando: o da lista da RSSSF (às vezes o mesmo clube na frente nos dois
+(Don Bosco 2015, Super Sun 2018/19) ficam fora. Regras comuns (30/12/2026, importar.regras_comuns): o dia com "?" da
+RSSSF ("[Jul 14?]") fica, com "data incerta (a página: 14/07?)" (D-246); o jogo da rodada de vários dias ("[Aug 16,17]",
+"[Aug 8-11]") fica sem data, com "data entre 16 e 17/08 (a página dá só o intervalo)" (D-228; nenhuma fonte independente
+dá o dia); o jogo abandonado e completado depois do minuto em que parou ("[remaining 55']") é um jogo só, com a data do
+início e "suspenso em ... e completado em ..." (D-259). Os jogos só com o mês ou com outra data incerta ("[Nov]",
+"[dates unknown]", "[Aug 15 (Aug 20?)]") ficam sem a data, com o texto da RSSSF na observação. O mando: o da lista da RSSSF (às vezes o mesmo clube na frente nos dois
 jogos do par). Classificação: a tabela final da RSSSF, com o campeão em cima; nas edições em fases, os finalistas, os
-eliminados no mata-mata e os outros pela primeira fase (o Super 8 em 2015 e 2016/17). Pontos por vitória: 2 em 1985; 3
+eliminados no mata-mata e os outros pela primeira fase (o Super 8 em 2015 e 2016/17), pela fase alcançada (D-02, D-263)
+e, entre os eliminados na mesma fase, pelos pontos da primeira fase (por jogo só com grupos de tamanhos diferentes: 1988,
+1989 e 2015; D-247), o saldo e os gols pró. Pontos por vitória: 2 em 1985; 3
 nas outras. Artilheiro: o publicado pela RSSSF ou pela Wikipédia (`explicacoes.ARTILHEIRO`).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições com todos os jogos, menos 2011/12,
@@ -202,6 +208,7 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - a Bristol League em turno único com 20 clubes (o norte, sob controle dos separatistas tâmeis, não jogou), semifinais dos 4 primeiros (07/12/1999, Sugathadasa Stadium) e final (11/12/1999); a RSSSF tem uns 30 jogos da fase de liga ("[others unknown]"; "[some results have been appealed against]").
 - a tabela da RSSSF não fecha: "8 more wins than losses; 12 more goals conceded than scored (Java Lane's goal record must be wrong)" (o Java Lane, 3-13-3 e 15-58, tem "[?? - cf. Hyline]": os gols repetem os do Hyline); ficam os números da RSSSF; dos jogos da fase de liga a RSSSF só tem uns 30 ("[others unknown]").
 - Primeira fase: a RSSSF não tem todos os jogos; a tabela é a publicada.
+- 8 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
 
 ### 1999/00
 
@@ -224,6 +231,8 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - a liga ficou com 14 clubes em turno único depois da exclusão do Wanathamulla Youth e da desistência do Premil; a RSSSF dá só parte da tabela final (os números completos só do Saunders) e uns 40 jogos; o Cooray e o Ratnam foram ao playoff do rebaixamento (o Ratnam ficou).
 - jogo fora dos jogos (sem placar): Jupiters SC "-" Cooray SC (dates unknown) [to be ruled on, probably Jupiter win].
 - 8 jogo(s) da lista da RSSSF sem o placar ("-": não jogados ou com o resultado não conhecido) ficam fora dos jogos.
+- 2 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
+- 1 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - Diferenças: 22 jogos para 91 esperados.
 
 ### 2002
@@ -248,6 +257,8 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - Blue Eagles SC (Colombo) 1-0 Sri Lanka Police SC, fora dos jogos: a lista "[Dec ?]" do fim da página dá "Police 1-0 Air Force" e, oito linhas depois, "Air Force 1-0 Police"; o primeiro encontro foi o Air Force 2-1 Police da 6ª rodada, e o segundo (adiado em setembro, "Police ppd Air Force") é o Police 1-0 Air Force; o "Air Force 1-0 Police" é a mesma partida com os lados trocados e fica de fora.
 - Negombo Youth SC 2-0 Navy Sea Hawks FC, fora dos jogos: na lista "[Oct 7?]" a RSSSF dá "Negombo Y. 2-0 Navy" e, quatro linhas depois, "Navy 2-0 Negombo Youth" (o mesmo 2-0, com o vencedor trocado), e em 28/10 ainda "Negombo Y. 1-0 Navy": seriam três jogos do par num turno e returno; os dois 2-0 ficam de fora (um deles está errado, e a página não diz qual) e fica o 1-0.
 - a lista "[Dec ?]" do fim da página (depois do "Top of table: 1.Negombo Youth 16 12 2 2 38") repete jogos já listados com a data ("Negombo Y. 2-1 Renown", "Java Lane 3-3 Saunders", "Army 3-1 Old Bens", "Navy 1-1 Saunders", "Ratnams 5-1 Old Bens", "Java Lane 1-0 Air Force", "Air Force 1-0 Victory", "Blue Star 0-0 Java Lane"): o jogo do mesmo par com o mesmo placar fica uma vez só, o de antes; os outros jogos da lista entram, sem a data.
+- 38 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
+- 10 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - Diferenças: 85 jogos para 182 esperados.
 
 ### 2003
@@ -259,6 +270,8 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - jogo fora dos jogos (empate sem o placar): Ratnam SC "drw" Saunders SC (later; last match).
 - 69 jogo(s) da lista da RSSSF sem o placar ("-": não jogados ou com o resultado não conhecido) ficam fora dos jogos.
 - 8 jogo(s) adiados ("ppd") na lista da RSSSF; os que foram jogados depois aparecem mais adiante.
+- 6 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
+- 56 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - Diferenças: 137 jogos para 210 esperados.
 - Artilheiro: M.A.M. Farzeen (Blue Star SC), 19.
 
@@ -268,6 +281,7 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - Jogos: RSSSF.
 - o "Kit Premier League" 2004/05, 16 clubes em turno e returno (240 jogos); os 6 últimos foram para o Segment B de 2005/06.
 - jogo fora dos jogos (abandonado): Victory SC (Colombo) "abd" Renown SC (Colombo) (2004-11-24) [abandoned due to rain].
+- 2 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 
 ### 2005/06
 
@@ -283,6 +297,7 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - jogo fora dos jogos (empate sem o placar): Saunders SC "drw" Renown SC (Colombo) (Aug 19-21?; inferred; Round 5 [Aug 19-21?; inferred]).
 - jogo fora dos jogos (empate sem o placar): Jupiters SC "drw" Defenders FC (Aug 19-21?; inferred; Round 5 [Aug 19-21?; inferred]).
 - jogo fora dos jogos (vitória do mandante sem o placar): Negombo Youth SC "bt" Java Lane SC (Aug 19-21?; inferred; Round 5 [Aug 19-21?; inferred]) [by 2 goals?].
+- 23 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - Diferenças: 82 jogos para 90 esperados.
 
 ### 2006/07
@@ -292,6 +307,8 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - só o Segment A (9 clubes em turno e returno; o Navy desistiu e foi para o Segment B de 2007); os rebaixamentos não valeram ("Relegations not effective due to extension first and second level").
 - a RSSSF dá entre colchetes o saldo de gols da federação, diferente em 4 clubes (Blue Star "[26-21?]", Negombo Youth "[36-19?]", Saunders "[23-16?]", Army "[23-23?]"); fica o número principal, que fecha com os 72 jogos.
 - jogo fora dos jogos (abandonado): Ratnam SC "abd" Blue Star SC (2006-10-22).
+- 7 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
+- 1 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - Artilheiro: Kasun Jayasuriya (Ratnam SC), 24.
 
 ### 2007
@@ -300,6 +317,7 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - Jogos: RSSSF.
 - o "Kit Premier League" 2007 (a página da RSSSF se chama "2007/08"; a lista de campeões, "2007/08"; rótulo "2007", o ano civil da liga, decisão do Guilherme de 23/12/2026): o Segment A em dois grupos de 6 (turno e returno), semifinais dos dois primeiros de cada grupo e final (07/11/2007).
 - jogo fora dos jogos (abandonado): York SC (Kandy) "abd" Ratnam SC (2007-09-09) [abandoned at 1-0 in 10' due to rain].
+- 5 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
 - Artilheiro: Kasun Jayasuriya (Ratnam SC), 12.
 
 ### 2008
@@ -309,6 +327,8 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - o "Dialog Premier League" 2008 (a página da RSSSF se chama "2008/09"; rótulo "2008", decisão do Guilherme de 23/12/2026): o Segment A em dois grupos de 6 (turno e returno; o Pelicans no lugar do Navy, que desistiu pela situação de segurança do país), semifinais e final (16/12/2008).
 - jogo fora dos jogos (abandonado): Ratnam SC "abd" Java Lane SC (2008-10-11) [abandoned at 1-0 due to bad weather].
 - jogo fora dos jogos (abandonado): Saunders SC "abd" Ratnam SC (2008-11-15) [abandoned at 0-0 in 43' due to crowd trouble].
+- 4 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
+- 7 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - Artilheiro: Kasun Jayasuriya (Renown SC (Colombo)), 13.
 
 ### 2009
@@ -317,6 +337,7 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - Jogos: RSSSF.
 - a Dialog Champions League 2009 (a página da RSSSF e a lista de campeões dizem "2009/10"; rótulo "2009", decisão do Guilherme de 23/12/2026): dois grupos de 6 (turno e returno), semifinais e final; a final de 22/11 foi abandonada aos 73' com 1-0 para o Renown, pela chuva, e repetida em 27/11 (2-2, 3-1 nos pênaltis, sem prorrogação).
 - jogo fora dos jogos (abandonado): Renown SC (Colombo) "abd" Blue Eagles SC (Colombo) (2009-11-22) [abandoned at 1-0 in 73' due to heavy rain].
+- 9 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
 - Artilheiro: Mohamed Fazal (Renown SC (Colombo)), 14.
 
 ### 2010/11
@@ -328,6 +349,7 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - jogo fora dos jogos (abandonado): Renown SC (Colombo) "abd" Defenders FC (2010-11-20) [abandoned at 1-0 in 70' due to rain].
 - jogo fora dos jogos (abandonado): Sri Lanka Police SC "abd" Blue Eagles SC (Colombo) (2010-11-20) [abandoned at 3-0 in 67' due to rain].
 - jogo fora dos jogos (abandonado): Saunders SC "abd" Java Lane SC (2010-11-20) [abandoned at 1-0 in 65' due to rain].
+- 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
 - ogol: 132 jogos; 124 placares iguais, 5 diferentes, 0 com o mando trocado, 3 jogos da RSSSF sem par no ogol; 129 datas diferentes.
 - Wikipédia: 12 linhas da tabela iguais às da RSSSF.
 - Diferenças: 2010-09-05 Sri Lanka Police SC 6-1 New Young's FC (ogol 6-0); 2010-12-30 New Young's FC 0-2 Kalutara Park SC (ogol 1-2); None Blue Star SC 4-5 New Young's FC (ogol 0-2); 2010-12-18 Jupiters SC 2-5 Ratnam SC (ogol 5-2); 2010-12-21 Saunders SC 1-2 Sri Lanka Police SC (ogol 2-1).
@@ -360,12 +382,13 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - Jogos: RSSSF.
 - 21 clubes em turno único (o Ratnam desistiu antes do início, "withdrew for financial reasons"); alguns jogos não foram jogados ("-"); ninguém caiu ("eventually no clubs were relegated").
 - a tabela da Wikipédia conta como jogados os 6 jogos que a RSSSF dá sem placar ("-", não jogados: Kalutara Park x Air Force, Saunders x Super Sun, Army x Upcountry Lions, Pelicans x Colombo, Upcountry Lions x Super Sun e o replay Kalutara Park x New Young's), quase todos como vitória de 3-0, e por isso difere em 9 clubes (Colombo 20 jogos e 48-24; RSSSF 19 e 45-24); a tabela da RSSSF, sem esses jogos, fecha com os 203 jogos dela, e fica.
-- jogo fora dos jogos (abandonado): Saunders SC "abd" Defenders FC (2014-10-08) [abandoned at 0-0 in 35'].
 - jogo fora dos jogos (abandonado): Super Sun SC "abd" Pelicans SC (2014-09-06) [abandoned in 51' due to bad weather].
 - jogo fora dos jogos (abandonado): Kalutara Park SC "abd" Saunders SC (2014-12-06) [abandoned in 34' as Kalutara Park coach entered field to "question" the referee].
 - jogo fora dos jogos (abandonado): Kalutara Park SC "abd" New Young's FC (2014-12-18) [abandoned at 1-0 in 24'].
 - jogo fora dos jogos (sem placar): Kalutara Park SC "-" New Young's FC (2015-02-01) [replay].
 - 5 jogo(s) da lista da RSSSF sem o placar ("-": não jogados ou com o resultado não conhecido) ficam fora dos jogos.
+- 4 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
+- 1 jogo(s) suspensos e completados depois do minuto em que pararam: um jogo só, com a data do início (D-259).
 - Wikipédia: 12 linhas da tabela iguais às da RSSSF.
 - Diferenças: tabela RSSSF x Wikipédia, Colombo FC: (19, 13, 3, 3, 45, 24) x (20, 14, 3, 3, 48, 24); tabela RSSSF x Wikipédia, Defenders FC: (19, 12, 3, 4, 72, 16) x (20, 13, 3, 4, 75, 16); tabela RSSSF x Wikipédia, Upcountry Lions SC: (18, 9, 3, 6, 25, 17) x (20, 10, 3, 7, 28, 20); tabela RSSSF x Wikipédia, Blue Eagles SC (Colombo): (19, 7, 8, 4, 21, 16) x (20, 8, 8, 4, 24, 16); tabela RSSSF x Wikipédia, Super Sun SC: (18, 7, 7, 4, 30, 23) x (20, 7, 7, 6, 30, 29); tabela RSSSF x Wikipédia, New Young's FC: (19, 8, 1, 10, 26, 32) x (20, 8, 2, 10, 26, 32); tabela RSSSF x Wikipédia, Pelicans SC: (19, 5, 7, 7, 22, 39) x (20, 5, 7, 8, 22, 42); tabela RSSSF x Wikipédia, Saunders SC: (18, 4, 5, 9, 15, 25) x (20, 6, 5, 9, 21, 25); tabela RSSSF x Wikipédia, Kalutara Park SC: (17, 1, 7, 9, 12, 29) x (20, 1, 8, 11, 12, 35).
 - Artilheiro: Mohamed Izzadeen (Defenders FC), 26.
@@ -377,19 +400,13 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - a Dialog Champions League 2015 (a página da RSSSF se chama "2015/16"; a Wikipédia, "2015–16"; rótulo "2015", o da lista): dois grupos (A com 11 clubes, B com 10 depois da exclusão do Don Bosco, turno único) e o Super 8 dos 4 primeiros de cada grupo (turno único), com os pontos de bônus da primeira fase pela posição no grupo ("[3]" na tabela; ajuste_pontos); o Don Bosco foi desclassificado por escalar jogadores irregulares ("record at exclusion: 4 2 0 2 3-4 6"), e os jogos dele ficam de fora.
 - jogo fora dos jogos (não jogado): Don Bosco SC (Negombo) "n/p" Navy Sea Hawks FC (2015-09-06).
 - jogo fora dos jogos (não jogado): Super Sun SC "n/p" Don Bosco SC (Negombo) (2015-09-13).
-- jogo fora dos jogos (abandonado): Crystal Palace SC (Gampola) "abd" Sri Lanka Police SC (2015-09-19) [abandoned at 2-2].
 - jogo fora dos jogos (não jogado): Don Bosco SC (Negombo) "n/p" Thihariya Youth SC (2015-09-19).
-- jogo fora dos jogos (abandonado): Renown SC (Colombo) "abd" Defenders FC (2015-09-20) [abandoned at 0-0 in second half].
-- jogo fora dos jogos (abandonado): Upcountry Lions SC "abd" Blue Eagles SC (Colombo) (2015-09-20) [abandoned at 0-1 in 30'].
-- jogo fora dos jogos (abandonado): Navy Sea Hawks FC "abd" Blue Star SC (2015-09-20) [abandoned at 1-0 in second half].
-- jogo fora dos jogos (abandonado): Kalutara Park SC "abd" New Young's FC (2015-09-20) [abandoned at 0-1].
-- jogo fora dos jogos (abandonado): Matara City SC "abd" Negombo Youth SC (2015-09-20) [abandoned at 0-3].
 - jogo fora dos jogos (não jogado): Colombo FC "n/p" Don Bosco SC (Negombo) (2015-09-30).
 - jogo fora dos jogos (não jogado): Don Bosco SC (Negombo) "n/p" Java Lane SC (2015-10-03).
 - jogo fora dos jogos (não jogado): Don Bosco SC (Negombo) "n/p" Blue Star SC (2015-10-11).
 - o Don Bosco foi desclassificado por escalar jogadores irregulares ("disqualified for using ineligible players; record at exclusion: 4 2 0 2 3-4 6"); os 4 jogos dele ficam de fora, como a tabela da RSSSF.
 - jogo fora dos jogos (abandonado): Defenders FC "abd" Blue Star SC (2015-11-01) [abandoned at 2-0 at half-time due to heavy rain].
-- jogo fora dos jogos (abandonado): Renown SC (Colombo) "abd" Blue Eagles SC (Colombo) (2015-11-22) [abandoned at 0-0 in 48' due to incessant rain].
+- 7 jogo(s) suspensos e completados depois do minuto em que pararam: um jogo só, com a data do início (D-259).
 - Wikipédia: 19 linhas da tabela iguais às da RSSSF.
 - Artilheiro: M.C.M. Rifnaz (Renown SC (Colombo)), 9.
 
@@ -422,14 +439,12 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - Jogos: RSSSF.
 - 17 clubes em turno único (o Super Sun foi excluído e os jogos dele anulados); a Army e a Navy com os nomes novos (Defenders FC e Navy Sea Hawks); a reforma da liga deixou na 1ª divisão só os 8 primeiros, o Air Force (como Blue Eagles) e o New Young's.
 - o ogol tem os 136 jogos com os mesmos placares, mas grava a data da rodada programada (97 datas diferentes, até 50 dias); fica a data da RSSSF.
-- jogo fora dos jogos (abandonado): Upcountry Lions SC "abd" Pelicans SC (2018-11-07) [abandoned at 0-0 in 32' due to rain].
 - jogo fora dos jogos (abandonado): Crystal Palace SC (Gampola) "abd" Navy Sea Hawks FC (2018-11-18) [abandoned at 0-2 at half-time].
-- jogo fora dos jogos (abandonado): Solid SC "abd" Renown SC (Colombo) (2018-11-28) [abandoned in 25' due to rain].
 - jogo fora dos jogos (abandonado): Blue Star SC "abd" Colombo FC (2018-12-02) [abandoned at 1-1 in 75' due to crowd trouble].
 - jogo fora dos jogos (não jogado): Saunders SC "n/p" Renown SC (Colombo) (2019-01-05) [no referees].
-- jogo fora dos jogos (abandonado): Red Star FC (Ratmalana) "abd" Blue Star SC (2019-01-30) [abandoned at 2-1 in 83'].
-- jogo fora dos jogos (abandonado): Matara City SC "abd" Navy Sea Hawks FC (2019-02-09) [abandoned at 2-1 in 87' due to crowd trouble].
 - o Super Sun foi excluído e todos os resultados dele foram anulados ("excluded; all results annulled", depois de abandonar o jogo contra o Renown na 13ª rodada); os 12 jogos dele ficam de fora, como a tabela da RSSSF (e como Hong Kong 2019/20).
+- 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
+- 4 jogo(s) suspensos e completados depois do minuto em que pararam: um jogo só, com a data do início (D-259).
 - ogol: 136 jogos; 136 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 97 datas diferentes.
 - Wikipédia: 17 linhas da tabela iguais às da RSSSF.
 

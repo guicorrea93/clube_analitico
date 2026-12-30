@@ -19,7 +19,7 @@ Formatos (ler(tp, linhas)):
 - o título do grupo na coluna 0 ("Group A", "Pool B", "Segment A One", "Segment A-II") muda o "grupo";
 - datas "[Jun 4]", "[Mar 4, 1989]", "[Nov 14, City Football League Ground, ...]"; as datas incertas ("[Jul 14?]",
   "[Aug 16,17]", "[Aug 8-11]", "[Nov]", "[dates unknown]", "[Nov 29-Dec 27]") deixam o jogo sem a data, com o texto em
-  "data_txt"; a rodada traz a data às vezes ("Round 5 [Aug 25]");
+  "data_txt" (o importar.regras_comuns aplica as D-246 e D-228); a rodada traz a data às vezes ("Round 5 [Aug 25]");
 - jogos "Ratnam SC   2-0 Saunders SC  [nota]"; os autores na linha de baixo, recuada, entre colchetes, às vezes em
   duas linhas; a nota que não fecha o colchete continua na coluna da direita das linhas seguintes (2003 e 2004/05:
   "[abandoned due to pitch" ... "invasion; result stood]"): fica toda no jogo que a abriu;

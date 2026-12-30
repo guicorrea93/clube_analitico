@@ -67,10 +67,16 @@ Victory, Red Star, Crystal Palace, Blue Eagles e Municipal.
 **Regras:** placar oficial (o jogo dado com o placar dado e o de campo na observação; o 1989 Saunders 3-3 Ratnam e o
 2003 Jupiter x Saunders dados sem o placar, com o vencedor); os jogos abandonados e jogados de novo ("abd") ficam fora, com
 a nota; os jogos sem placar ("-", "bt", "lt", "drw", "ppd") ficam fora, na observação; os anulados de quem foi excluído
-(Don Bosco 2015, Super Sun 2018/19) ficam fora. Os jogos só com a data incerta ("[Jul 14?]", "[Aug 16,17]", "[Nov]") ficam
-sem a data, com o texto da RSSSF na observação. O mando: o da lista da RSSSF (às vezes o mesmo clube na frente nos dois
+(Don Bosco 2015, Super Sun 2018/19) ficam fora. Regras comuns (30/12/2026, importar.regras_comuns): o dia com "?" da
+RSSSF ("[Jul 14?]") fica, com "data incerta (a página: 14/07?)" (D-246); o jogo da rodada de vários dias ("[Aug 16,17]",
+"[Aug 8-11]") fica sem data, com "data entre 16 e 17/08 (a página dá só o intervalo)" (D-228; nenhuma fonte independente
+dá o dia); o jogo abandonado e completado depois do minuto em que parou ("[remaining 55']") é um jogo só, com a data do
+início e "suspenso em ... e completado em ..." (D-259). Os jogos só com o mês ou com outra data incerta ("[Nov]",
+"[dates unknown]", "[Aug 15 (Aug 20?)]") ficam sem a data, com o texto da RSSSF na observação. O mando: o da lista da RSSSF (às vezes o mesmo clube na frente nos dois
 jogos do par). Classificação: a tabela final da RSSSF, com o campeão em cima; nas edições em fases, os finalistas, os
-eliminados no mata-mata e os outros pela primeira fase (o Super 8 em 2015 e 2016/17). Pontos por vitória: 2 em 1985; 3
+eliminados no mata-mata e os outros pela primeira fase (o Super 8 em 2015 e 2016/17), pela fase alcançada (D-02, D-263)
+e, entre os eliminados na mesma fase, pelos pontos da primeira fase (por jogo só com grupos de tamanhos diferentes: 1988,
+1989 e 2015; D-247), o saldo e os gols pró. Pontos por vitória: 2 em 1985; 3
 nas outras. Artilheiro: o publicado pela RSSSF ou pela Wikipédia (`explicacoes.ARTILHEIRO`).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições com todos os jogos, menos 2011/12,

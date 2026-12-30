@@ -253,6 +253,104 @@ def conferir_wiki_fases(r: dict, tabelas: dict) -> None:
                 conferir_wiki_tabela(r, t, f"{fase} {g}".strip())
 
 
+_M = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?"
+_DIA_INCERTO = re.compile(rf"^{_M}\s+(\d{{1,2}})\s*\?$", re.I)
+_INTERVALO = re.compile(rf"^{_M}\s+(\d{{1,2}})\s*(?:,|-)\s*(?:{_M}\s+)?(\d{{1,2}})\s*(\?)?$", re.I)
+_ABD = re.compile(r'^jogo fora dos jogos \(abandonado\): (.+?) "abd" (.+?) \((\d{4}-\d\d-\d\d)\)')
+
+
+def _iso(tp: str, mes: str, dia: int) -> str | None:
+    m = ler_rsssf.MESES[mes.lower()[:3]]
+    try:
+        return date(ler_rsssf._ano(tp, m), m, dia).isoformat()
+    except ValueError:
+        return None
+
+
+def regras_comuns(tp: str, jogos: list[dict], r: dict) -> None:
+    """As regras comuns de 30/12/2026, nos jogos já em ordem (os ids não mudam: a data nova não reordena).
+    - D-246: o dia marcado com "?" na página ("[Jul 14?]", "[Jan 7?; inferred]") fica, com "data incerta (a página:
+      14/07?)"; sem data se o clube jogaria duas vezes no mesmo dia. A data do ogol não serve de outra fonte: o ogol grava
+      a data da rodada programada (conferir_ogol).
+    - D-228: o jogo da rodada de vários dias ("[Aug 16,17]", "[Aug 8-11]", "[Nov 29-Dec 27]") fica sem data, com "data
+      entre 16 e 17/08 (a página dá só o intervalo)" (no lugar do "sem a data: a RSSSF dá ..."). Nenhuma fonte
+      independente dá o dia desses jogos (o ogol começa em 2010/11).
+    - D-259: o jogo abandonado e completado depois do minuto em que parou ("[remaining 55']", "[remaining time]") é um jogo
+      só, com o placar final, a data do início (a do "abd") e "suspenso em ... e completado em ..."; o "abd" sai das notas
+      da edição. O abandonado e jogado de novo ("[replay]") fica como está."""
+    def tira(j, txt):
+        j["obs"] = [o for o in j["obs"] if o != f"sem a data: a RSSSF dá \"{txt}\""]
+
+    n246 = n228 = 0
+    for j in jogos:
+        txt = j.get("data_txt") or ""
+        if j["data"] or not txt or j["fonte"] != "RSSSF":
+            continue
+        d0 = txt.split(";")[0].strip()
+        if (m := _DIA_INCERTO.match(d0)) and (iso := _iso(tp, m.group(1), int(m.group(2)))):
+            j["incerto"] = iso
+        elif (m := _INTERVALO.match(d0)) and (a := _iso(tp, m.group(1), int(m.group(2)))) and                 (b := _iso(tp, m.group(3) or m.group(1), int(m.group(4)))):
+            assert b > a, (tp, txt)
+            dias = (f"{int(a[8:])} e {int(b[8:])}/{b[5:7]}" if a[5:7] == b[5:7] else f"{a[8:]}/{a[5:7]} e {b[8:]}/{b[5:7]}")
+            tira(j, txt)
+            j["obs"].append(f"data entre {dias} (a página dá só o intervalo)")
+            if txt != d0 or m.group(5):
+                j["obs"].append(f"a página: \"{txt}\"")
+            n228 += 1
+    dia = defaultdict(int)
+    for j in jogos:
+        if j["data"]:
+            for c in (j["mandante"], j["visitante"]):
+                dia[(c, j["data"])] += 1
+    for j in jogos:
+        if j.get("incerto"):
+            for c in (j["mandante"], j["visitante"]):
+                dia[(c, j["incerto"])] += 1
+    for j in jogos:
+        d = j.pop("incerto", None)
+        if not d:
+            continue
+        txt = j["data_txt"]
+        d0 = txt.split(";")[0].strip()
+        tira(j, txt)
+        if any(dia[(c, d)] > 1 for c in (j["mandante"], j["visitante"])):
+            j["obs"].append(f"sem data: o dia incerto da página ({d[8:]}/{d[5:7]}?) daria dois jogos no mesmo dia")
+        else:
+            j["data"] = d
+            j["obs"].append(f"data incerta (a página: {d[8:]}/{d[5:7]}?)")
+        if txt != d0:
+            j["obs"].append(f"a página: \"{txt}\"")
+        n246 += 1
+    n259 = 0
+    abd = {}
+    for k, o in enumerate(r["obs"]):
+        if (m := _ABD.match(o)):
+            abd.setdefault((m.group(1), m.group(2)), []).append((m.group(3), k))
+    tirar = set()
+    for j in jogos:
+        if j["fonte"] != "RSSSF" or not any(re.match(r'^RSSSF: "remaining\b', o) for o in j["obs"]):
+            continue
+        cand = [x for x in abd.get((j["mandante"], j["visitante"]), []) if j["data"] and x[0] < j["data"] and x[1] not in tirar]
+        if not cand:
+            continue
+        ini, k = max(cand)
+        tirar.add(k)
+        fim = j["data"]
+        j["data"] = ini
+        j["obs"].append(f"suspenso em {ini[8:]}/{ini[5:7]}/{ini[:4]} e completado em {fim[8:]}/{fim[5:7]}/{fim[:4]}")
+        n259 += 1
+    if tirar:
+        r["obs"] = [o for k, o in enumerate(r["obs"]) if k not in tirar]
+    if n246:
+        r["obs"].append(f"{n246} jogo(s) com o dia marcado como incerto na RSSSF (\"?\"): fica o dia, com a nota (D-246)")
+    if n228:
+        r["obs"].append(f"{n228} jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação "
+                        "(a página não dá o dia do jogo; D-228)")
+    if n259:
+        r["obs"].append(f"{n259} jogo(s) suspensos e completados depois do minuto em que pararam: um jogo só, com a data do "
+                        "início (D-259)")
+
+
 def notas(r: dict, p: dict | None = None) -> None:
     tp = r["tp"]
     if tp in TABELA_RSSSF and TABELA_RSSSF[tp] not in r["obs"]:
@@ -503,6 +601,10 @@ def main() -> None:
         vice = r["clf"][1]["clube"] if len(r["clf"]) >= 2 else (of["vice"] or "")
         if vice:
             usados.add(vice)
+        ordem_fase = r.get("ordem_fase") or ORDEM_FASE
+        # pela fase, pela rodada e pela data (as páginas listam rodadas fora de ordem: 2006/07 começa pela 7ª)
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j.get("rodada") or 0, j["data"] or "9999"))
+        regras_comuns(tp, jogos, r)   # depois da ordem: os ids não mudam
         fontes_ed = "lista de campeões (RSSSF)"
         if r["pub"]:
             fontes_ed += "; tabela: RSSSF"
@@ -517,9 +619,6 @@ def main() -> None:
                          "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else
                          "placar; empate: prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
-        ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        # pela fase, pela rodada e pela data (as páginas listam rodadas fora de ordem: 2006/07 começa pela 7ª)
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j.get("rodada") or 0, j["data"] or "9999"))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])

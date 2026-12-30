@@ -43,14 +43,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199798-0004,1997/98,Final,,,1998-08-09,,Ratnam SC,Saunders SC,0,0,3,0,,,,,RSSSF,srilanka98,,"RSSSF: ""3-0 pen"""
 199899-0001,1998/99,Primeira fase,,1,1999-05-09,,Blue Eagles SC (Colombo),Renown SC (Colombo),2,1,,,,,,,RSSSF,srilanka99,,
 199899-0002,1998/99,Primeira fase,,1,1999-05-09,,Saunders SC,Ratnam SC,6,1,,,,,,,RSSSF,srilanka99,,
-199899-0003,1998/99,Primeira fase,,1,,,Defenders FC,Pettah United SC,7,0,,,,,,,RSSSF,srilanka99,,"sem a data: a RSSSF dá ""Jul 7?"""
-199899-0004,1998/99,Primeira fase,,1,,,Navy Sea Hawks FC,Wanathamulla Youth SC,2,0,,,,,,,RSSSF,srilanka99,,"sem a data: a RSSSF dá ""Jul 7?"""
-199899-0005,1998/99,Primeira fase,,1,,,Renown SC (Colombo),Hyline SC,2,0,,,,,,,RSSSF,srilanka99,,"sem a data: a RSSSF dá ""Jul 7?"""
-199899-0006,1998/99,Primeira fase,,1,,,Saunders SC,Jupiters SC,0,0,,,,,,,RSSSF,srilanka99,,"sem a data: a RSSSF dá ""Jul 7?"""
-199899-0007,1998/99,Primeira fase,,1,,,New Young's FC,York SC (Kandy),2,1,,,,,,,RSSSF,srilanka99,,"sem a data: a RSSSF dá ""Jul 7?"""
-199899-0008,1998/99,Primeira fase,,1,,,Old Bens SC,Cooray SC,1,1,,,,,,,RSSSF,srilanka99,,"sem a data: a RSSSF dá ""Jul 7?"""
-199899-0009,1998/99,Primeira fase,,1,,,Blue Eagles SC (Colombo),Sri Lanka Police SC,0,0,,,,,,,RSSSF,srilanka99,,"sem a data: a RSSSF dá ""Jul 7?"""
-199899-0010,1998/99,Primeira fase,,1,,,Negombo Youth SC,Youngsters SC,0,0,,,,,,,RSSSF,srilanka99,,"sem a data: a RSSSF dá ""Jul 7?"""
+199899-0003,1998/99,Primeira fase,,1,1999-07-07,,Defenders FC,Pettah United SC,7,0,,,,,,,RSSSF,srilanka99,,data incerta (a página: 07/07?)
+199899-0004,1998/99,Primeira fase,,1,1999-07-07,,Navy Sea Hawks FC,Wanathamulla Youth SC,2,0,,,,,,,RSSSF,srilanka99,,data incerta (a página: 07/07?)
+199899-0005,1998/99,Primeira fase,,1,1999-07-07,,Renown SC (Colombo),Hyline SC,2,0,,,,,,,RSSSF,srilanka99,,data incerta (a página: 07/07?)
+199899-0006,1998/99,Primeira fase,,1,1999-07-07,,Saunders SC,Jupiters SC,0,0,,,,,,,RSSSF,srilanka99,,data incerta (a página: 07/07?)
+199899-0007,1998/99,Primeira fase,,1,1999-07-07,,New Young's FC,York SC (Kandy),2,1,,,,,,,RSSSF,srilanka99,,data incerta (a página: 07/07?)
+199899-0008,1998/99,Primeira fase,,1,1999-07-07,,Old Bens SC,Cooray SC,1,1,,,,,,,RSSSF,srilanka99,,data incerta (a página: 07/07?)
+199899-0009,1998/99,Primeira fase,,1,1999-07-07,,Blue Eagles SC (Colombo),Sri Lanka Police SC,0,0,,,,,,,RSSSF,srilanka99,,data incerta (a página: 07/07?)
+199899-0010,1998/99,Primeira fase,,1,1999-07-07,,Negombo Youth SC,Youngsters SC,0,0,,,,,,,RSSSF,srilanka99,,data incerta (a página: 07/07?)
 199899-0011,1998/99,Primeira fase,,1,,,Renown SC (Colombo),Defenders FC,2,1,,,,,,,RSSSF,srilanka99,,"sem a data: a RSSSF dá ""Nov"""
 199899-0012,1998/99,Primeira fase,,1,,,Saunders SC,Old Bens SC,2,1,,,,,,,RSSSF,srilanka99,,"sem a data: a RSSSF dá ""Nov"""
 199899-0013,1998/99,Primeira fase,,1,,,Negombo Youth SC,Renown SC (Colombo),2,1,,,,,,,RSSSF,srilanka99,,"sem a data: a RSSSF dá ""Nov"""
@@ -120,9 +120,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200102-0007,2001/02,Liga,,,,,Java Lane SC,Defenders FC,0,0,,,,,,,RSSSF,srilanka02,,"sem a data: a RSSSF dá ""Late Dec"""
 200102-0008,2001/02,Liga,,,,,Blue Eagles SC (Colombo),Saunders SC,1,1,,,,,,,RSSSF,srilanka02,,"sem a data: a RSSSF dá ""Jan ?"""
 200102-0009,2001/02,Liga,,,,,Old Bens SC,Java Lane SC,1,1,,,,,,,RSSSF,srilanka02,,"sem a data: a RSSSF dá ""Jan ?"""
-200102-0010,2001/02,Liga,,13,,,Renown SC (Colombo),Saunders SC,0,2,,,,,,,RSSSF,srilanka02,,"sem a data: a RSSSF dá ""Jan 12,13"""
-200102-0011,2001/02,Liga,,13,,,Blue Eagles SC (Colombo),Java Lane SC,2,3,,,,,,,RSSSF,srilanka02,,"sem a data: a RSSSF dá ""Jan 28?"""
-200102-0012,2001/02,Liga,,13,,,Jupiters SC,Victory SC (Colombo),3,1,,,,,,,RSSSF,srilanka02,,"sem a data: a RSSSF dá ""Jan 28?"""
+200102-0010,2001/02,Liga,,13,,,Renown SC (Colombo),Saunders SC,0,2,,,,,,,RSSSF,srilanka02,,data entre 12 e 13/01 (a página dá só o intervalo)
+200102-0011,2001/02,Liga,,13,2002-01-28,,Blue Eagles SC (Colombo),Java Lane SC,2,3,,,,,,,RSSSF,srilanka02,,data incerta (a página: 28/01?)
+200102-0012,2001/02,Liga,,13,2002-01-28,,Jupiters SC,Victory SC (Colombo),3,1,,,,,,,RSSSF,srilanka02,,data incerta (a página: 28/01?)
 200102-0013,2001/02,Liga,,13,,,Jupiters SC,Cooray SC,9,5,,,,,,,RSSSF,srilanka02,,"RSSSF: ""is being investigated on suspicion of match fixing""; sem a data: a RSSSF dá ""Feb?"""
 200102-0014,2001/02,Liga,,13,,,Saunders SC,Pettah United SC,2,0,,,,,,,RSSSF,srilanka02,,"sem a data: a RSSSF dá ""dates unknown"""
 200102-0015,2001/02,Liga,,13,,,Saunders SC,Java Lane SC,1,0,,,,,,,RSSSF,srilanka02,,"sem a data: a RSSSF dá ""dates unknown"""
@@ -133,45 +133,45 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200102-0020,2001/02,Liga,,13,,,Saunders SC,Jupiters SC,2,2,,,,,,,RSSSF,srilanka02,,"sem a data: a RSSSF dá ""dates unknown"""
 200102-0021,2001/02,Liga,,13,,,Saunders SC,Blue Star SC,2,2,,,,,,,RSSSF,srilanka02,,"sem a data: a RSSSF dá ""dates unknown"""
 200102-0022,2001/02,Liga,,13,,,Saunders SC,Cooray SC,1,0,,,,,,,RSSSF,srilanka02,,"sem a data: a RSSSF dá ""dates unknown"""
-2002-0001,2002,Liga,,,,,Sri Lanka Police SC,Victory SC (Colombo),2,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 8?"""
+2002-0001,2002,Liga,,,2002-08-08,,Sri Lanka Police SC,Victory SC (Colombo),2,1,,,,,,,RSSSF,srilanka03,,data incerta (a página: 08/08?)
 2002-0002,2002,Liga,,1,2002-07-05,,Ratnam SC,Saunders SC,2,0,,,,,,,RSSSF,srilanka03,,
 2002-0003,2002,Liga,,1,2002-07-05,,Sri Lanka Police SC,Negombo Youth SC,1,0,,,,,,,RSSSF,srilanka03,,
 2002-0004,2002,Liga,,1,2002-07-06,,Blue Eagles SC (Colombo),Defenders FC,2,0,,,,,,,RSSSF,srilanka03,,
 2002-0005,2002,Liga,,1,2002-07-06,,Blue Star SC,Old Bens SC,2,0,,,,,,,RSSSF,srilanka03,,
 2002-0006,2002,Liga,,1,2002-07-06,,Jupiters SC,Pettah United SC,0,0,,,,,,,RSSSF,srilanka03,,
 2002-0007,2002,Liga,,1,2002-07-06,,Victory SC (Colombo),Java Lane SC,1,0,,,,,,,RSSSF,srilanka03,,
-2002-0008,2002,Liga,,2,,,Sri Lanka Police SC,Blue Star SC,3,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Jul 14?"""
-2002-0009,2002,Liga,,2,,,Renown SC (Colombo),Old Bens SC,1,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Jul 14?"""
-2002-0010,2002,Liga,,2,,,Ratnam SC,Blue Eagles SC (Colombo),1,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Jul 14?"""
-2002-0011,2002,Liga,,2,,,Pettah United SC,Java Lane SC,1,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Jul 14?"""
-2002-0012,2002,Liga,,2,,,Victory SC (Colombo),Navy Sea Hawks FC,1,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Jul 14?"""
-2002-0013,2002,Liga,,2,,,Defenders FC,Jupiters SC,1,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Jul 14?"""
+2002-0008,2002,Liga,,2,2002-07-14,,Sri Lanka Police SC,Blue Star SC,3,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 14/07?)
+2002-0009,2002,Liga,,2,2002-07-14,,Renown SC (Colombo),Old Bens SC,1,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 14/07?)
+2002-0010,2002,Liga,,2,2002-07-14,,Ratnam SC,Blue Eagles SC (Colombo),1,1,,,,,,,RSSSF,srilanka03,,data incerta (a página: 14/07?)
+2002-0011,2002,Liga,,2,2002-07-14,,Pettah United SC,Java Lane SC,1,1,,,,,,,RSSSF,srilanka03,,data incerta (a página: 14/07?)
+2002-0012,2002,Liga,,2,2002-07-14,,Victory SC (Colombo),Navy Sea Hawks FC,1,1,,,,,,,RSSSF,srilanka03,,data incerta (a página: 14/07?)
+2002-0013,2002,Liga,,2,2002-07-14,,Defenders FC,Jupiters SC,1,1,,,,,,,RSSSF,srilanka03,,data incerta (a página: 14/07?)
 2002-0014,2002,Liga,,3,,,Renown SC (Colombo),Sri Lanka Police SC,0,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Jul ?"""
 2002-0015,2002,Liga,,3,,,Ratnam SC,Jupiters SC,5,2,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Jul ?"""
 2002-0016,2002,Liga,,3,,,Java Lane SC,Blue Eagles SC (Colombo),2,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Round 3?"""
 2002-0017,2002,Liga,,4,,,Jupiters SC,Saunders SC,0,1,,,,,,,RSSSF,srilanka03,,
 2002-0018,2002,Liga,,4,,,Ratnam SC,Java Lane SC,5,1,,,,,,,RSSSF,srilanka03,,
-2002-0019,2002,Liga,,4,,,Pettah United SC,Old Bens SC,3,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Jul 30?"""
-2002-0020,2002,Liga,,4,,,Blue Star SC,Negombo Youth SC,1,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Jul 30?"""
-2002-0021,2002,Liga,,4,,,Defenders FC,Navy Sea Hawks FC,0,2,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Jul 30?"""
-2002-0022,2002,Liga,,5,,,Saunders SC,Java Lane SC,3,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 3?"""
-2002-0023,2002,Liga,,5,,,Navy Sea Hawks FC,Ratnam SC,0,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 3?"""
-2002-0024,2002,Liga,,5,,,Sri Lanka Police SC,Pettah United SC,2,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 3?"""
-2002-0025,2002,Liga,,5,,,Jupiters SC,Blue Eagles SC (Colombo),5,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 3?"""
-2002-0026,2002,Liga,,5,,,Negombo Youth SC,Renown SC (Colombo),2,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 3?"""
-2002-0027,2002,Liga,,5,,,Old Bens SC,Defenders FC,1,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 3?"""
+2002-0019,2002,Liga,,4,2002-07-30,,Pettah United SC,Old Bens SC,3,1,,,,,,,RSSSF,srilanka03,,data incerta (a página: 30/07?)
+2002-0020,2002,Liga,,4,2002-07-30,,Blue Star SC,Negombo Youth SC,1,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 30/07?)
+2002-0021,2002,Liga,,4,2002-07-30,,Defenders FC,Navy Sea Hawks FC,0,2,,,,,,,RSSSF,srilanka03,,data incerta (a página: 30/07?)
+2002-0022,2002,Liga,,5,2002-08-03,,Saunders SC,Java Lane SC,3,1,,,,,,,RSSSF,srilanka03,,data incerta (a página: 03/08?)
+2002-0023,2002,Liga,,5,2002-08-03,,Navy Sea Hawks FC,Ratnam SC,0,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 03/08?)
+2002-0024,2002,Liga,,5,2002-08-03,,Sri Lanka Police SC,Pettah United SC,2,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 03/08?)
+2002-0025,2002,Liga,,5,2002-08-03,,Jupiters SC,Blue Eagles SC (Colombo),5,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 03/08?)
+2002-0026,2002,Liga,,5,2002-08-03,,Negombo Youth SC,Renown SC (Colombo),2,1,,,,,,,RSSSF,srilanka03,,data incerta (a página: 03/08?)
+2002-0027,2002,Liga,,5,2002-08-03,,Old Bens SC,Defenders FC,1,1,,,,,,,RSSSF,srilanka03,,data incerta (a página: 03/08?)
 2002-0028,2002,Liga,,6,,,Blue Eagles SC (Colombo),Sri Lanka Police SC,2,1,,,,,,,RSSSF,srilanka03,,
 2002-0029,2002,Liga,,6,,,Ratnam SC,Old Bens SC,5,0,,,,,,,RSSSF,srilanka03,,
-2002-0030,2002,Liga,,7,,,Sri Lanka Police SC,Ratnam SC,2,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 17,18"""
-2002-0031,2002,Liga,,7,,,Java Lane SC,Jupiters SC,3,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 17,18"""
-2002-0032,2002,Liga,,7,,,Victory SC (Colombo),Blue Star SC,1,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 17,18"""
-2002-0033,2002,Liga,,7,,,Negombo Youth SC,Pettah United SC,1,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 17,18"""
-2002-0034,2002,Liga,,7,,,Navy Sea Hawks FC,Blue Eagles SC (Colombo),0,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 17,18"""
-2002-0035,2002,Liga,,8,,,Sri Lanka Police SC,Saunders SC,1,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 24?"""
-2002-0036,2002,Liga,,8,,,Blue Eagles SC (Colombo),Old Bens SC,3,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 24?"""
-2002-0037,2002,Liga,,8,,,Negombo Youth SC,Defenders FC,0,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 24?"""
-2002-0038,2002,Liga,,8,,,Victory SC (Colombo),Renown SC (Colombo),2,2,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 24?"""
-2002-0039,2002,Liga,,8,,,Pettah United SC,Blue Star SC,2,2,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Aug 24?"""
+2002-0030,2002,Liga,,7,,,Sri Lanka Police SC,Ratnam SC,2,0,,,,,,,RSSSF,srilanka03,,data entre 17 e 18/08 (a página dá só o intervalo)
+2002-0031,2002,Liga,,7,,,Java Lane SC,Jupiters SC,3,1,,,,,,,RSSSF,srilanka03,,data entre 17 e 18/08 (a página dá só o intervalo)
+2002-0032,2002,Liga,,7,,,Victory SC (Colombo),Blue Star SC,1,1,,,,,,,RSSSF,srilanka03,,data entre 17 e 18/08 (a página dá só o intervalo)
+2002-0033,2002,Liga,,7,,,Negombo Youth SC,Pettah United SC,1,0,,,,,,,RSSSF,srilanka03,,data entre 17 e 18/08 (a página dá só o intervalo)
+2002-0034,2002,Liga,,7,,,Navy Sea Hawks FC,Blue Eagles SC (Colombo),0,0,,,,,,,RSSSF,srilanka03,,data entre 17 e 18/08 (a página dá só o intervalo)
+2002-0035,2002,Liga,,8,2002-08-24,,Sri Lanka Police SC,Saunders SC,1,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 24/08?)
+2002-0036,2002,Liga,,8,2002-08-24,,Blue Eagles SC (Colombo),Old Bens SC,3,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 24/08?)
+2002-0037,2002,Liga,,8,2002-08-24,,Negombo Youth SC,Defenders FC,0,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 24/08?)
+2002-0038,2002,Liga,,8,2002-08-24,,Victory SC (Colombo),Renown SC (Colombo),2,2,,,,,,,RSSSF,srilanka03,,data incerta (a página: 24/08?)
+2002-0039,2002,Liga,,8,2002-08-24,,Pettah United SC,Blue Star SC,2,2,,,,,,,RSSSF,srilanka03,,data incerta (a página: 24/08?)
 2002-0040,2002,Liga,,9,,,Java Lane SC,Navy Sea Hawks FC,1,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Sep ?"""
 2002-0041,2002,Liga,,9,,,Old Bens SC,Jupiters SC,2,2,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Sep ?"""
 2002-0042,2002,Liga,,9,,,Blue Star SC,Defenders FC,0,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Sep ?"""
@@ -180,26 +180,26 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0045,2002,Liga,,12,2002-12-03,,Old Bens SC,Ratnam SC,1,5,,,,,,,RSSSF,srilanka03,,
 2002-0046,2002,Liga,,12,2002-12-03,,Java Lane SC,Blue Eagles SC (Colombo),1,0,,,,,,,RSSSF,srilanka03,,
 2002-0047,2002,Liga,,12,2002-12-04,,Saunders SC,Navy Sea Hawks FC,1,1,,,,,,,RSSSF,srilanka03,,
-2002-0048,2002,Liga,,12,,,Ratnam SC,Victory SC (Colombo),3,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Sep 23?"""
-2002-0049,2002,Liga,,12,,,Pettah United SC,Defenders FC,0,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Sep 23?"""
-2002-0050,2002,Liga,,12,,,Ratnam SC,Jupiters SC,3,2,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Oct 7?"""
-2002-0051,2002,Liga,,12,,,Blue Eagles SC (Colombo),Victory SC (Colombo),1,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Oct 7?"""
-2002-0052,2002,Liga,,12,,,Java Lane SC,Blue Star SC,0,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Oct 7?"""
-2002-0053,2002,Liga,,12,,,Java Lane SC,Renown SC (Colombo),3,3,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Oct 14?"""
-2002-0054,2002,Liga,,12,,,Defenders FC,Saunders SC,0,2,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Oct 14?"""
-2002-0055,2002,Liga,,12,,,Jupiters SC,Victory SC (Colombo),2,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Oct 14?"""
-2002-0056,2002,Liga,,12,,,Negombo Youth SC,Old Bens SC,1,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Oct 14?"""
-2002-0057,2002,Liga,,12,,,Blue Eagles SC (Colombo),Pettah United SC,1,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Oct 14?"""
-2002-0058,2002,Liga,,12,,,Blue Star SC,Navy Sea Hawks FC,0,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Oct 14?"""
-2002-0059,2002,Liga,,12,,,Negombo Youth SC,Navy Sea Hawks FC,1,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Oct 28?"""
-2002-0060,2002,Liga,,12,,,Sri Lanka Police SC,Java Lane SC,5,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Oct 28?"""
-2002-0061,2002,Liga,,12,,,Pettah United SC,Saunders SC,2,2,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Oct 28?"""
+2002-0048,2002,Liga,,12,2002-09-23,,Ratnam SC,Victory SC (Colombo),3,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 23/09?)
+2002-0049,2002,Liga,,12,2002-09-23,,Pettah United SC,Defenders FC,0,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 23/09?)
+2002-0050,2002,Liga,,12,2002-10-07,,Ratnam SC,Jupiters SC,3,2,,,,,,,RSSSF,srilanka03,,data incerta (a página: 07/10?)
+2002-0051,2002,Liga,,12,2002-10-07,,Blue Eagles SC (Colombo),Victory SC (Colombo),1,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 07/10?)
+2002-0052,2002,Liga,,12,2002-10-07,,Java Lane SC,Blue Star SC,0,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 07/10?)
+2002-0053,2002,Liga,,12,2002-10-14,,Java Lane SC,Renown SC (Colombo),3,3,,,,,,,RSSSF,srilanka03,,data incerta (a página: 14/10?)
+2002-0054,2002,Liga,,12,2002-10-14,,Defenders FC,Saunders SC,0,2,,,,,,,RSSSF,srilanka03,,data incerta (a página: 14/10?)
+2002-0055,2002,Liga,,12,2002-10-14,,Jupiters SC,Victory SC (Colombo),2,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 14/10?)
+2002-0056,2002,Liga,,12,2002-10-14,,Negombo Youth SC,Old Bens SC,1,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 14/10?)
+2002-0057,2002,Liga,,12,2002-10-14,,Blue Eagles SC (Colombo),Pettah United SC,1,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 14/10?)
+2002-0058,2002,Liga,,12,2002-10-14,,Blue Star SC,Navy Sea Hawks FC,0,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 14/10?)
+2002-0059,2002,Liga,,12,2002-10-28,,Negombo Youth SC,Navy Sea Hawks FC,1,0,,,,,,,RSSSF,srilanka03,,data incerta (a página: 28/10?)
+2002-0060,2002,Liga,,12,2002-10-28,,Sri Lanka Police SC,Java Lane SC,5,1,,,,,,,RSSSF,srilanka03,,data incerta (a página: 28/10?)
+2002-0061,2002,Liga,,12,2002-10-28,,Pettah United SC,Saunders SC,2,2,,,,,,,RSSSF,srilanka03,,data incerta (a página: 28/10?)
 2002-0062,2002,Liga,,12,,,Negombo Youth SC,Renown SC (Colombo),2,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Week of Nov 24"""
 2002-0063,2002,Liga,,12,,,Saunders SC,Java Lane SC,3,3,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Week of Nov 24"""
 2002-0064,2002,Liga,,12,,,Defenders FC,Old Bens SC,3,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Week of Nov 24"""
-2002-0065,2002,Liga,,16,,,Negombo Youth SC,Defenders FC,2,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Dec 15?; Round 16? [Dec 15?]"""
-2002-0066,2002,Liga,,16,,,Renown SC (Colombo),Victory SC (Colombo),1,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Dec 15?; Round 16? [Dec 15?]"""
-2002-0067,2002,Liga,,16,,,Blue Star SC,Pettah United SC,1,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Dec 15?; Round 16? [Dec 15?]"""
+2002-0065,2002,Liga,,16,2002-12-15,,Negombo Youth SC,Defenders FC,2,1,,,,,,,RSSSF,srilanka03,,"data incerta (a página: 15/12?); a página: ""Dec 15?; Round 16? [Dec 15?]"""
+2002-0066,2002,Liga,,16,2002-12-15,,Renown SC (Colombo),Victory SC (Colombo),1,0,,,,,,,RSSSF,srilanka03,,"data incerta (a página: 15/12?); a página: ""Dec 15?; Round 16? [Dec 15?]"""
+2002-0067,2002,Liga,,16,2002-12-15,,Blue Star SC,Pettah United SC,1,1,,,,,,,RSSSF,srilanka03,,"data incerta (a página: 15/12?); a página: ""Dec 15?; Round 16? [Dec 15?]"""
 2002-0068,2002,Liga,,16,,,Navy Sea Hawks FC,Renown SC (Colombo),2,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Dec ?"""
 2002-0069,2002,Liga,,16,,,Defenders FC,Blue Star SC,2,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Dec ?"""
 2002-0070,2002,Liga,,16,,,Sri Lanka Police SC,Blue Eagles SC (Colombo),1,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Dec ?"""
@@ -213,17 +213,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0078,2002,Liga,,23,2003-02-02,,Defenders FC,Saunders SC,3,0,,,,,,,RSSSF,srilanka03,,
 2002-0079,2002,Liga,,23,2003-02-02,,Jupiters SC,Victory SC (Colombo),1,1,,,,,,,RSSSF,srilanka03,,
 2002-0080,2002,Liga,,23,2003-03-05,,Negombo Youth SC,Jupiters SC,1,0,,,,,,,RSSSF,srilanka03,,
-2002-0081,2002,Liga,,23,,,Blue Star SC,Ratnam SC,3,1,,,,,,,RSSSF,srilanka03,,"RSSSF: ""first win after three losses in a row for Blue Star""; sem a data: a RSSSF dá ""Dec 27-29; Second round, stage 10 (= Round 23?) [Dec 27-29]"""
-2002-0082,2002,Liga,,23,,,Negombo Youth SC,Saunders SC,1,0,,,,,,,RSSSF,srilanka03,,"RSSSF: ""15th win for Negombo Youth""; sem a data: a RSSSF dá ""Dec 27-29; Second round, stage 10 (= Round 23?) [Dec 27-29]"""
-2002-0083,2002,Liga,,23,,,Sri Lanka Police SC,Jupiters SC,2,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Dec 27-29; Second round, stage 10 (= Round 23?) [Dec 27-29]"""
-2002-0084,2002,Liga,,23,,,Old Bens SC,Java Lane SC,3,1,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Dec 27-29; Second round, stage 10 (= Round 23?) [Dec 27-29]"""
-2002-0085,2002,Liga,,23,,,Pettah United SC,Victory SC (Colombo),4,0,,,,,,,RSSSF,srilanka03,,"sem a data: a RSSSF dá ""Dec 27-29; Second round, stage 10 (= Round 23?) [Dec 27-29]"""
+2002-0081,2002,Liga,,23,,,Blue Star SC,Ratnam SC,3,1,,,,,,,RSSSF,srilanka03,,"RSSSF: ""first win after three losses in a row for Blue Star""; data entre 27 e 29/12 (a página dá só o intervalo); a página: ""Dec 27-29; Second round, stage 10 (= Round 23?) [Dec 27-29]"""
+2002-0082,2002,Liga,,23,,,Negombo Youth SC,Saunders SC,1,0,,,,,,,RSSSF,srilanka03,,"RSSSF: ""15th win for Negombo Youth""; data entre 27 e 29/12 (a página dá só o intervalo); a página: ""Dec 27-29; Second round, stage 10 (= Round 23?) [Dec 27-29]"""
+2002-0083,2002,Liga,,23,,,Sri Lanka Police SC,Jupiters SC,2,0,,,,,,,RSSSF,srilanka03,,"data entre 27 e 29/12 (a página dá só o intervalo); a página: ""Dec 27-29; Second round, stage 10 (= Round 23?) [Dec 27-29]"""
+2002-0084,2002,Liga,,23,,,Old Bens SC,Java Lane SC,3,1,,,,,,,RSSSF,srilanka03,,"data entre 27 e 29/12 (a página dá só o intervalo); a página: ""Dec 27-29; Second round, stage 10 (= Round 23?) [Dec 27-29]"""
+2002-0085,2002,Liga,,23,,,Pettah United SC,Victory SC (Colombo),4,0,,,,,,,RSSSF,srilanka03,,"data entre 27 e 29/12 (a página dá só o intervalo); a página: ""Dec 27-29; Second round, stage 10 (= Round 23?) [Dec 27-29]"""
 2003-0001,2003,Liga,,,2003-12-14,,Matara City SC,Ratnam SC,0,2,,,,,,,RSSSF,srilanka04,,
 2003-0002,2003,Liga,,,2003-12-28,,Blue Star SC,Victory SC (Colombo),2,0,,,,,,,RSSSF,srilanka04,,
-2003-0003,2003,Liga,,,,,Java Lane SC,Blue Star SC,1,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Dec 20,21"""
-2003-0004,2003,Liga,,,,,Navy Sea Hawks FC,Sri Lanka Police SC,1,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Dec 20,21"""
-2003-0005,2003,Liga,,,,,Blue Eagles SC (Colombo),Negombo Youth SC,2,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Dec 20,21"""
-2003-0006,2003,Liga,,,,,Renown SC (Colombo),Old Bens SC,3,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Dec 20,21"""
+2003-0003,2003,Liga,,,,,Java Lane SC,Blue Star SC,1,1,,,,,,,RSSSF,srilanka04,,data entre 20 e 21/12 (a página dá só o intervalo)
+2003-0004,2003,Liga,,,,,Navy Sea Hawks FC,Sri Lanka Police SC,1,0,,,,,,,RSSSF,srilanka04,,data entre 20 e 21/12 (a página dá só o intervalo)
+2003-0005,2003,Liga,,,,,Blue Eagles SC (Colombo),Negombo Youth SC,2,1,,,,,,,RSSSF,srilanka04,,data entre 20 e 21/12 (a página dá só o intervalo)
+2003-0006,2003,Liga,,,,,Renown SC (Colombo),Old Bens SC,3,0,,,,,,,RSSSF,srilanka04,,data entre 20 e 21/12 (a página dá só o intervalo)
 2003-0007,2003,Liga,,1,2003-06-28,,Negombo Youth SC,Java Lane SC,3,0,,,,,,,RSSSF,srilanka04,,
 2003-0008,2003,Liga,,1,2003-06-28,,Blue Star SC,Sri Lanka Police SC,1,0,,,,,,,RSSSF,srilanka04,,
 2003-0009,2003,Liga,,1,2003-06-28,,Jupiters SC,Navy Sea Hawks FC,0,0,,,,,,,RSSSF,srilanka04,,
@@ -239,19 +239,19 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0019,2003,Liga,,2,2003-07-02,,Blue Star SC,Navy Sea Hawks FC,1,0,,,,,,,RSSSF,srilanka04,,
 2003-0020,2003,Liga,,2,2003-07-02,,Saunders SC,Sri Lanka Police SC,1,0,,,,,,,RSSSF,srilanka04,,
 2003-0021,2003,Liga,,3,2003-09-14,,Jupiters SC,Saunders SC,2,2,,,,,,,RSSSF,srilanka04,,
-2003-0022,2003,Liga,,3,,,Defenders FC,Negombo Youth SC,1,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 5,6"""
-2003-0023,2003,Liga,,3,,,Blue Star SC,Old Bens SC,4,2,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 5,6"""
-2003-0024,2003,Liga,,3,,,Sri Lanka Police SC,Matara City SC,3,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 5,6"""
-2003-0025,2003,Liga,,3,,,Ratnam SC,Renown SC (Colombo),2,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 5,6"""
-2003-0026,2003,Liga,,3,,,Java Lane SC,Victory SC (Colombo),2,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 16?"""
+2003-0022,2003,Liga,,3,,,Defenders FC,Negombo Youth SC,1,1,,,,,,,RSSSF,srilanka04,,data entre 5 e 6/07 (a página dá só o intervalo)
+2003-0023,2003,Liga,,3,,,Blue Star SC,Old Bens SC,4,2,,,,,,,RSSSF,srilanka04,,data entre 5 e 6/07 (a página dá só o intervalo)
+2003-0024,2003,Liga,,3,,,Sri Lanka Police SC,Matara City SC,3,0,,,,,,,RSSSF,srilanka04,,data entre 5 e 6/07 (a página dá só o intervalo)
+2003-0025,2003,Liga,,3,,,Ratnam SC,Renown SC (Colombo),2,0,,,,,,,RSSSF,srilanka04,,data entre 5 e 6/07 (a página dá só o intervalo)
+2003-0026,2003,Liga,,3,2003-07-16,,Java Lane SC,Victory SC (Colombo),2,0,,,,,,,RSSSF,srilanka04,,data incerta (a página: 16/07?)
 2003-0027,2003,Liga,,3,,,Blue Eagles SC (Colombo),Hyline SC,3,0,,,,,,,RSSSF,srilanka04,,"RSSSF: ""inferred""; sem a data: a RSSSF dá ""played later?"""
 2003-0028,2003,Liga,,4,2003-09-14,,Hyline SC,Renown SC (Colombo),3,4,,,,,,,RSSSF,srilanka04,,"RSSSF: ""2-4?"""
-2003-0029,2003,Liga,,4,,,Ratnam SC,Blue Star SC,0,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 12,13"""
-2003-0030,2003,Liga,,4,,,Saunders SC,Navy Sea Hawks FC,1,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 12,13"""
-2003-0031,2003,Liga,,4,,,Defenders FC,Matara City SC,3,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 12,13"""
-2003-0032,2003,Liga,,4,,,Sri Lanka Police SC,Victory SC (Colombo),1,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 12,13"""
-2003-0033,2003,Liga,,4,,,Java Lane SC,Old Bens SC,3,4,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 12,13"""
-2003-0034,2003,Liga,,4,,,Negombo Youth SC,Blue Eagles SC (Colombo),1,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 12,13"""
+2003-0029,2003,Liga,,4,,,Ratnam SC,Blue Star SC,0,1,,,,,,,RSSSF,srilanka04,,data entre 12 e 13/07 (a página dá só o intervalo)
+2003-0030,2003,Liga,,4,,,Saunders SC,Navy Sea Hawks FC,1,1,,,,,,,RSSSF,srilanka04,,data entre 12 e 13/07 (a página dá só o intervalo)
+2003-0031,2003,Liga,,4,,,Defenders FC,Matara City SC,3,1,,,,,,,RSSSF,srilanka04,,data entre 12 e 13/07 (a página dá só o intervalo)
+2003-0032,2003,Liga,,4,,,Sri Lanka Police SC,Victory SC (Colombo),1,0,,,,,,,RSSSF,srilanka04,,data entre 12 e 13/07 (a página dá só o intervalo)
+2003-0033,2003,Liga,,4,,,Java Lane SC,Old Bens SC,3,4,,,,,,,RSSSF,srilanka04,,data entre 12 e 13/07 (a página dá só o intervalo)
+2003-0034,2003,Liga,,4,,,Negombo Youth SC,Blue Eagles SC (Colombo),1,0,,,,,,,RSSSF,srilanka04,,data entre 12 e 13/07 (a página dá só o intervalo)
 2003-0035,2003,Liga,,5,2003-07-19,,Blue Eagles SC (Colombo),Ratnam SC,2,1,,,,,,,RSSSF,srilanka04,,
 2003-0036,2003,Liga,,5,2003-07-19,,Renown SC (Colombo),Victory SC (Colombo),0,0,,,,,,,RSSSF,srilanka04,,"RSSSF: ""1-1?"""
 2003-0037,2003,Liga,,5,2003-07-19,,Defenders FC,Old Bens SC,1,1,,,,,,,RSSSF,srilanka04,,
@@ -266,41 +266,41 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0046,2003,Liga,,6,2003-07-22,,Java Lane SC,Navy Sea Hawks FC,1,0,,,,,,,RSSSF,srilanka04,,
 2003-0047,2003,Liga,,6,2003-07-22,,Jupiters SC,Renown SC (Colombo),2,2,,,,,,,RSSSF,srilanka04,,
 2003-0048,2003,Liga,,6,2003-09-10,,Saunders SC,Blue Star SC,1,2,,,,,,,RSSSF,srilanka04,,
-2003-0049,2003,Liga,,7,,,Blue Star SC,Renown SC (Colombo),2,4,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 26,27"""
-2003-0050,2003,Liga,,7,,,Hyline SC,Matara City SC,1,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 26,27"""
-2003-0051,2003,Liga,,7,,,Victory SC (Colombo),Ratnam SC,0,3,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 26,27"""
-2003-0052,2003,Liga,,7,,,Blue Eagles SC (Colombo),Old Bens SC,1,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 26,27"""
-2003-0053,2003,Liga,,7,,,Saunders SC,Java Lane SC,1,3,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 26,27"""
-2003-0054,2003,Liga,,7,,,Defenders FC,Navy Sea Hawks FC,0,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 26,27"""
-2003-0055,2003,Liga,,7,,,Jupiters SC,Negombo Youth SC,2,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Jul 26,27"""
-2003-0056,2003,Liga,,8,,,Jupiters SC,Blue Star SC,0,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 2,3"""
-2003-0057,2003,Liga,,8,,,Ratnam SC,Negombo Youth SC,2,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 2,3"""
-2003-0058,2003,Liga,,8,,,Sri Lanka Police SC,Hyline SC,7,0,,,,,,,RSSSF,srilanka04,,"RSSSF: ""inferred""; sem a data: a RSSSF dá ""Aug 2,3"""
-2003-0059,2003,Liga,,8,,,Navy Sea Hawks FC,Blue Eagles SC (Colombo),0,0,,,,,,,RSSSF,srilanka04,,"RSSSF: ""abandoned in 85' at 1-1 when Air Force player K. K. Sanjeeva was attacked by spectators; awarded 0-0?!""; sem a data: a RSSSF dá ""Aug 2,3"""
-2003-0060,2003,Liga,,8,,,Renown SC (Colombo),Defenders FC,0,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 2,3"""
-2003-0061,2003,Liga,,8,,,Saunders SC,Victory SC (Colombo),2,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 2,3"""
-2003-0062,2003,Liga,,8,,,Old Bens SC,Matara City SC,1,1,,,,,,,RSSSF,srilanka04,,"RSSSF: ""inferred""; sem a data: a RSSSF dá ""Aug 2,3"""
-2003-0063,2003,Liga,,9,,,Negombo Youth SC,Navy Sea Hawks FC,0,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 6,7"""
-2003-0064,2003,Liga,,9,,,Defenders FC,Saunders SC,2,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 6,7"""
-2003-0065,2003,Liga,,9,,,Victory SC (Colombo),Jupiters SC,1,2,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 6,7"""
-2003-0066,2003,Liga,,9,,,Sri Lanka Police SC,Blue Eagles SC (Colombo),1,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 6,7"""
-2003-0067,2003,Liga,,9,,,Ratnam SC,Old Bens SC,0,0,,,,,,,RSSSF,srilanka04,,"RSSSF: ""inferred""; sem a data: a RSSSF dá ""Aug 6,7"""
-2003-0068,2003,Liga,,9,,,Java Lane SC,Renown SC (Colombo),1,1,,,,,,,RSSSF,srilanka04,,"RSSSF: ""inferred""; sem a data: a RSSSF dá ""Aug 6,7"""
-2003-0069,2003,Liga,,9,,,Blue Star SC,Matara City SC,1,0,,,,,,,RSSSF,srilanka04,,"RSSSF: ""inferred""; sem a data: a RSSSF dá ""Aug 6,7"""
-2003-0070,2003,Liga,,10,,,Blue Star SC,Hyline SC,0,2,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 8-11"""
-2003-0071,2003,Liga,,10,,,Defenders FC,Blue Eagles SC (Colombo),1,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 8-11"""
-2003-0072,2003,Liga,,10,,,Saunders SC,Negombo Youth SC,0,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 8-11"""
-2003-0073,2003,Liga,,10,,,Navy Sea Hawks FC,Old Bens SC,0,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 8-11"""
-2003-0074,2003,Liga,,10,,,Matara City SC,Victory SC (Colombo),2,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 8-11"""
-2003-0075,2003,Liga,,10,,,Renown SC (Colombo),Sri Lanka Police SC,0,2,,,,,,,RSSSF,srilanka04,,"RSSSF: ""inferred""; sem a data: a RSSSF dá ""Aug 8-11"""
-2003-0076,2003,Liga,,10,,,Jupiters SC,Java Lane SC,1,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 8-11"""
-2003-0077,2003,Liga,,11,,,Saunders SC,Renown SC (Colombo),1,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 16,17"""
-2003-0078,2003,Liga,,11,,,Sri Lanka Police SC,Old Bens SC,1,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 16,17"""
-2003-0079,2003,Liga,,11,,,Navy Sea Hawks FC,Ratnam SC,1,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 16,17"""
-2003-0080,2003,Liga,,11,,,Hyline SC,Victory SC (Colombo),0,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 16,17"""
-2003-0081,2003,Liga,,11,,,Defenders FC,Jupiters SC,0,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 16,17"""
-2003-0082,2003,Liga,,11,,,Blue Star SC,Blue Eagles SC (Colombo),1,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 16,17"""
-2003-0083,2003,Liga,,11,,,Java Lane SC,Matara City SC,1,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 16,17"""
+2003-0049,2003,Liga,,7,,,Blue Star SC,Renown SC (Colombo),2,4,,,,,,,RSSSF,srilanka04,,data entre 26 e 27/07 (a página dá só o intervalo)
+2003-0050,2003,Liga,,7,,,Hyline SC,Matara City SC,1,1,,,,,,,RSSSF,srilanka04,,data entre 26 e 27/07 (a página dá só o intervalo)
+2003-0051,2003,Liga,,7,,,Victory SC (Colombo),Ratnam SC,0,3,,,,,,,RSSSF,srilanka04,,data entre 26 e 27/07 (a página dá só o intervalo)
+2003-0052,2003,Liga,,7,,,Blue Eagles SC (Colombo),Old Bens SC,1,0,,,,,,,RSSSF,srilanka04,,data entre 26 e 27/07 (a página dá só o intervalo)
+2003-0053,2003,Liga,,7,,,Saunders SC,Java Lane SC,1,3,,,,,,,RSSSF,srilanka04,,data entre 26 e 27/07 (a página dá só o intervalo)
+2003-0054,2003,Liga,,7,,,Defenders FC,Navy Sea Hawks FC,0,0,,,,,,,RSSSF,srilanka04,,data entre 26 e 27/07 (a página dá só o intervalo)
+2003-0055,2003,Liga,,7,,,Jupiters SC,Negombo Youth SC,2,0,,,,,,,RSSSF,srilanka04,,data entre 26 e 27/07 (a página dá só o intervalo)
+2003-0056,2003,Liga,,8,,,Jupiters SC,Blue Star SC,0,1,,,,,,,RSSSF,srilanka04,,data entre 2 e 3/08 (a página dá só o intervalo)
+2003-0057,2003,Liga,,8,,,Ratnam SC,Negombo Youth SC,2,1,,,,,,,RSSSF,srilanka04,,data entre 2 e 3/08 (a página dá só o intervalo)
+2003-0058,2003,Liga,,8,,,Sri Lanka Police SC,Hyline SC,7,0,,,,,,,RSSSF,srilanka04,,"RSSSF: ""inferred""; data entre 2 e 3/08 (a página dá só o intervalo)"
+2003-0059,2003,Liga,,8,,,Navy Sea Hawks FC,Blue Eagles SC (Colombo),0,0,,,,,,,RSSSF,srilanka04,,"RSSSF: ""abandoned in 85' at 1-1 when Air Force player K. K. Sanjeeva was attacked by spectators; awarded 0-0?!""; data entre 2 e 3/08 (a página dá só o intervalo)"
+2003-0060,2003,Liga,,8,,,Renown SC (Colombo),Defenders FC,0,1,,,,,,,RSSSF,srilanka04,,data entre 2 e 3/08 (a página dá só o intervalo)
+2003-0061,2003,Liga,,8,,,Saunders SC,Victory SC (Colombo),2,1,,,,,,,RSSSF,srilanka04,,data entre 2 e 3/08 (a página dá só o intervalo)
+2003-0062,2003,Liga,,8,,,Old Bens SC,Matara City SC,1,1,,,,,,,RSSSF,srilanka04,,"RSSSF: ""inferred""; data entre 2 e 3/08 (a página dá só o intervalo)"
+2003-0063,2003,Liga,,9,,,Negombo Youth SC,Navy Sea Hawks FC,0,1,,,,,,,RSSSF,srilanka04,,data entre 6 e 7/08 (a página dá só o intervalo)
+2003-0064,2003,Liga,,9,,,Defenders FC,Saunders SC,2,0,,,,,,,RSSSF,srilanka04,,data entre 6 e 7/08 (a página dá só o intervalo)
+2003-0065,2003,Liga,,9,,,Victory SC (Colombo),Jupiters SC,1,2,,,,,,,RSSSF,srilanka04,,data entre 6 e 7/08 (a página dá só o intervalo)
+2003-0066,2003,Liga,,9,,,Sri Lanka Police SC,Blue Eagles SC (Colombo),1,1,,,,,,,RSSSF,srilanka04,,data entre 6 e 7/08 (a página dá só o intervalo)
+2003-0067,2003,Liga,,9,,,Ratnam SC,Old Bens SC,0,0,,,,,,,RSSSF,srilanka04,,"RSSSF: ""inferred""; data entre 6 e 7/08 (a página dá só o intervalo)"
+2003-0068,2003,Liga,,9,,,Java Lane SC,Renown SC (Colombo),1,1,,,,,,,RSSSF,srilanka04,,"RSSSF: ""inferred""; data entre 6 e 7/08 (a página dá só o intervalo)"
+2003-0069,2003,Liga,,9,,,Blue Star SC,Matara City SC,1,0,,,,,,,RSSSF,srilanka04,,"RSSSF: ""inferred""; data entre 6 e 7/08 (a página dá só o intervalo)"
+2003-0070,2003,Liga,,10,,,Blue Star SC,Hyline SC,0,2,,,,,,,RSSSF,srilanka04,,data entre 8 e 11/08 (a página dá só o intervalo)
+2003-0071,2003,Liga,,10,,,Defenders FC,Blue Eagles SC (Colombo),1,1,,,,,,,RSSSF,srilanka04,,data entre 8 e 11/08 (a página dá só o intervalo)
+2003-0072,2003,Liga,,10,,,Saunders SC,Negombo Youth SC,0,0,,,,,,,RSSSF,srilanka04,,data entre 8 e 11/08 (a página dá só o intervalo)
+2003-0073,2003,Liga,,10,,,Navy Sea Hawks FC,Old Bens SC,0,1,,,,,,,RSSSF,srilanka04,,data entre 8 e 11/08 (a página dá só o intervalo)
+2003-0074,2003,Liga,,10,,,Matara City SC,Victory SC (Colombo),2,0,,,,,,,RSSSF,srilanka04,,data entre 8 e 11/08 (a página dá só o intervalo)
+2003-0075,2003,Liga,,10,,,Renown SC (Colombo),Sri Lanka Police SC,0,2,,,,,,,RSSSF,srilanka04,,"RSSSF: ""inferred""; data entre 8 e 11/08 (a página dá só o intervalo)"
+2003-0076,2003,Liga,,10,,,Jupiters SC,Java Lane SC,1,1,,,,,,,RSSSF,srilanka04,,data entre 8 e 11/08 (a página dá só o intervalo)
+2003-0077,2003,Liga,,11,,,Saunders SC,Renown SC (Colombo),1,0,,,,,,,RSSSF,srilanka04,,data entre 16 e 17/08 (a página dá só o intervalo)
+2003-0078,2003,Liga,,11,,,Sri Lanka Police SC,Old Bens SC,1,0,,,,,,,RSSSF,srilanka04,,data entre 16 e 17/08 (a página dá só o intervalo)
+2003-0079,2003,Liga,,11,,,Navy Sea Hawks FC,Ratnam SC,1,0,,,,,,,RSSSF,srilanka04,,data entre 16 e 17/08 (a página dá só o intervalo)
+2003-0080,2003,Liga,,11,,,Hyline SC,Victory SC (Colombo),0,1,,,,,,,RSSSF,srilanka04,,data entre 16 e 17/08 (a página dá só o intervalo)
+2003-0081,2003,Liga,,11,,,Defenders FC,Jupiters SC,0,1,,,,,,,RSSSF,srilanka04,,data entre 16 e 17/08 (a página dá só o intervalo)
+2003-0082,2003,Liga,,11,,,Blue Star SC,Blue Eagles SC (Colombo),1,1,,,,,,,RSSSF,srilanka04,,data entre 16 e 17/08 (a página dá só o intervalo)
+2003-0083,2003,Liga,,11,,,Java Lane SC,Matara City SC,1,1,,,,,,,RSSSF,srilanka04,,data entre 16 e 17/08 (a página dá só o intervalo)
 2003-0084,2003,Liga,,12,,,Blue Star SC,Java Lane SC,4,2,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""inferred; Round 12 [inferred]"""
 2003-0085,2003,Liga,,12,,,Navy Sea Hawks FC,Sri Lanka Police SC,0,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""inferred; Round 12 [inferred]"""
 2003-0086,2003,Liga,,12,,,Saunders SC,Old Bens SC,1,2,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""inferred; Round 12 [inferred]"""
@@ -314,7 +314,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0094,2003,Liga,,13,2003-08-31,,Matara City SC,Jupiters SC,0,1,,,,,,,RSSSF,srilanka04,,
 2003-0095,2003,Liga,,13,2003-08-31,,Victory SC (Colombo),Blue Star SC,1,1,,,,,,,RSSSF,srilanka04,,
 2003-0096,2003,Liga,,13,2003-08-31,,Ratnam SC,Saunders SC,1,1,,,,,,,RSSSF,srilanka04,,
-2003-0097,2003,Liga,,13,,,Old Bens SC,Renown SC (Colombo),2,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Aug 31?"""
+2003-0097,2003,Liga,,13,2003-08-31,,Old Bens SC,Renown SC (Colombo),2,0,,,,,,,RSSSF,srilanka04,,data incerta (a página: 31/08?)
 2003-0098,2003,Liga,,14,2003-09-08,,Jupiters SC,Blue Eagles SC (Colombo),1,0,,,,,,,RSSSF,srilanka04,,
 2003-0099,2003,Liga,,14,2003-09-08,,Matara City SC,Saunders SC,2,1,,,,,,,RSSSF,srilanka04,,
 2003-0100,2003,Liga,,14,2003-09-08,,Negombo Youth SC,Victory SC (Colombo),2,0,,,,,,,RSSSF,srilanka04,,
@@ -332,23 +332,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0112,2003,Liga,,18,2003-09-30,,Matara City SC,Sri Lanka Police SC,0,0,,,,,,,RSSSF,srilanka04,,
 2003-0113,2003,Liga,,18,2003-09-30,,Ratnam SC,Renown SC (Colombo),1,0,,,,,,,RSSSF,srilanka04,,
 2003-0114,2003,Liga,,18,2003-09-30,,Hyline SC,Blue Eagles SC (Colombo),0,5,,,,,,,RSSSF,srilanka04,,
-2003-0115,2003,Liga,,19,,,Renown SC (Colombo),Hyline SC,7,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Oct 5?"""
-2003-0116,2003,Liga,,20,,,Hyline SC,Java Lane SC,3,4,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Oct 8?"""
-2003-0117,2003,Liga,,21,,,Hyline SC,Ratnam SC,2,4,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Oct 12?"""
-2003-0118,2003,Liga,,23,,,Hyline SC,Sri Lanka Police SC,0,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Oct 22?"""
+2003-0115,2003,Liga,,19,2003-10-05,,Renown SC (Colombo),Hyline SC,7,0,,,,,,,RSSSF,srilanka04,,data incerta (a página: 05/10?)
+2003-0116,2003,Liga,,20,2003-10-08,,Hyline SC,Java Lane SC,3,4,,,,,,,RSSSF,srilanka04,,data incerta (a página: 08/10?)
+2003-0117,2003,Liga,,21,2003-10-12,,Hyline SC,Ratnam SC,2,4,,,,,,,RSSSF,srilanka04,,data incerta (a página: 12/10?)
+2003-0118,2003,Liga,,23,2003-10-22,,Hyline SC,Sri Lanka Police SC,0,0,,,,,,,RSSSF,srilanka04,,data incerta (a página: 22/10?)
 2003-0119,2003,Liga,,24,2003-10-25,,Blue Eagles SC (Colombo),Sri Lanka Police SC,0,1,,,,,,,RSSSF,srilanka04,,
 2003-0120,2003,Liga,,24,2003-10-25,,Jupiters SC,Victory SC (Colombo),2,0,,,,,,,RSSSF,srilanka04,,
 2003-0121,2003,Liga,,24,2003-10-26,,Saunders SC,Defenders FC,0,1,,,,,,,RSSSF,srilanka04,,
 2003-0122,2003,Liga,,24,2003-10-26,,Old Bens SC,Ratnam SC,0,3,,,,,,,RSSSF,srilanka04,,
 2003-0123,2003,Liga,,24,2003-10-26,,Renown SC (Colombo),Java Lane SC,6,0,,,,,,,RSSSF,srilanka04,,
 2003-0124,2003,Liga,,24,2003-10-26,,Matara City SC,Blue Star SC,2,2,,,,,,,RSSSF,srilanka04,,
-2003-0125,2003,Liga,,26,,,Ratnam SC,Navy Sea Hawks FC,3,2,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Nov 1,2"""
-2003-0126,2003,Liga,,26,,,Matara City SC,Java Lane SC,0,2,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Nov 1,2"""
-2003-0127,2003,Liga,,27,,,Negombo Youth SC,Hyline SC,9,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Nov 8,9"""
-2003-0128,2003,Liga,,27,,,Jupiters SC,Ratnam SC,4,2,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Nov 8,9"""
-2003-0129,2003,Liga,,27,,,Saunders SC,Old Bens SC,1,0,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Nov 8,9"""
-2003-0130,2003,Liga,,27,,,Defenders FC,Victory SC (Colombo),1,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Nov 8,9"""
-2003-0131,2003,Liga,,27,,,Renown SC (Colombo),Blue Eagles SC (Colombo),1,1,,,,,,,RSSSF,srilanka04,,"sem a data: a RSSSF dá ""Nov 8,9"""
+2003-0125,2003,Liga,,26,,,Ratnam SC,Navy Sea Hawks FC,3,2,,,,,,,RSSSF,srilanka04,,data entre 1 e 2/11 (a página dá só o intervalo)
+2003-0126,2003,Liga,,26,,,Matara City SC,Java Lane SC,0,2,,,,,,,RSSSF,srilanka04,,data entre 1 e 2/11 (a página dá só o intervalo)
+2003-0127,2003,Liga,,27,,,Negombo Youth SC,Hyline SC,9,0,,,,,,,RSSSF,srilanka04,,data entre 8 e 9/11 (a página dá só o intervalo)
+2003-0128,2003,Liga,,27,,,Jupiters SC,Ratnam SC,4,2,,,,,,,RSSSF,srilanka04,,data entre 8 e 9/11 (a página dá só o intervalo)
+2003-0129,2003,Liga,,27,,,Saunders SC,Old Bens SC,1,0,,,,,,,RSSSF,srilanka04,,data entre 8 e 9/11 (a página dá só o intervalo)
+2003-0130,2003,Liga,,27,,,Defenders FC,Victory SC (Colombo),1,1,,,,,,,RSSSF,srilanka04,,data entre 8 e 9/11 (a página dá só o intervalo)
+2003-0131,2003,Liga,,27,,,Renown SC (Colombo),Blue Eagles SC (Colombo),1,1,,,,,,,RSSSF,srilanka04,,data entre 8 e 9/11 (a página dá só o intervalo)
 2003-0132,2003,Liga,,30,2003-11-29,,Blue Star SC,Negombo Youth SC,1,0,,,,,,,RSSSF,srilanka04,,
 2003-0133,2003,Liga,,30,2003-12-05,,Sri Lanka Police SC,Ratnam SC,1,1,,,,,,,RSSSF,srilanka04,,
 2003-0134,2003,Liga,,30,2003-12-06,,Negombo Youth SC,Jupiters SC,2,1,,,,,,,RSSSF,srilanka04,,
@@ -482,7 +482,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200405-0125,2004/05,Liga,,16,2004-11-17,,Sri Lanka Police SC,York SC (Kandy),2,1,,,,,,,RSSSF,srilanka05,,
 200405-0126,2004/05,Liga,,16,2005-02-08,,Victory SC (Colombo),Defenders FC,0,2,,,,,,,RSSSF,srilanka05,,
 200405-0127,2004/05,Liga,,16,2005-02-09,,Java Lane SC,Blue Star SC,1,2,,,,,,,RSSSF,srilanka05,,"RSSSF: ""inferred, reported 2-1"""
-200405-0128,2004/05,Liga,,16,,,Navy Sea Hawks FC,Jupiters SC,0,0,,,,,,,RSSSF,srilanka05,,"sem a data: a RSSSF dá ""Oct 11-14"""
+200405-0128,2004/05,Liga,,16,,,Navy Sea Hawks FC,Jupiters SC,0,0,,,,,,,RSSSF,srilanka05,,data entre 11 e 14/10 (a página dá só o intervalo)
 200405-0129,2004/05,Liga,,17,2004-09-17,,New Young's FC,Matara City SC,2,0,,,,,,,RSSSF,srilanka05,,
 200405-0130,2004/05,Liga,,17,2004-09-18,,York SC (Kandy),Negombo Youth SC,0,1,,,,,,,RSSSF,srilanka05,,
 200405-0131,2004/05,Liga,,17,2004-09-18,,Defenders FC,Sri Lanka Police SC,4,1,,,,,,,RSSSF,srilanka05,,
@@ -498,7 +498,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200405-0141,2004/05,Liga,,18,2005-02-03,,Victory SC (Colombo),Renown SC (Colombo),2,1,,,,,,,RSSSF,srilanka05,,
 200405-0142,2004/05,Liga,,18,2005-02-05,,Navy Sea Hawks FC,Java Lane SC,0,1,,,,,,,RSSSF,srilanka05,,
 200405-0143,2004/05,Liga,,18,2005-02-09,,Ratnam SC,Blue Eagles SC (Colombo),0,1,,,,,,,RSSSF,srilanka05,,"RSSSF: ""inferred, reported 1-0"""
-200405-0144,2004/05,Liga,,18,,,Matara City SC,Old Bens SC,0,2,,,,,,,RSSSF,srilanka05,,"RSSSF: ""awarded?; earlier reported 2-0""; sem a data: a RSSSF dá ""Oct 4-9"""
+200405-0144,2004/05,Liga,,18,,,Matara City SC,Old Bens SC,0,2,,,,,,,RSSSF,srilanka05,,"RSSSF: ""awarded?; earlier reported 2-0""; data entre 4 e 9/10 (a página dá só o intervalo)"
 200405-0145,2004/05,Liga,,19,2004-10-01,,Defenders FC,York SC (Kandy),2,0,,,,,,,RSSSF,srilanka05,,
 200405-0146,2004/05,Liga,,19,2004-10-02,,Blue Eagles SC (Colombo),Saunders SC,2,1,,,,,,,RSSSF,srilanka05,,
 200405-0147,2004/05,Liga,,19,2004-10-03,,Jupiters SC,Matara City SC,4,0,,,,,,,RSSSF,srilanka05,,
@@ -608,15 +608,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200506-0011,2005/06,Liga,,3,2005-08-07,,Negombo Youth SC,Blue Eagles SC (Colombo),3,0,,,,,,,RSSSF,srilanka06,,
 200506-0012,2005/06,Liga,,3,2005-08-07,,Sri Lanka Police SC,Saunders SC,0,0,,,,,,,RSSSF,srilanka06,,
 200506-0013,2005/06,Liga,,3,2005-08-07,,Ratnam SC,Renown SC (Colombo),2,2,,,,,,,RSSSF,srilanka06,,
-200506-0014,2005/06,Liga,,4,,,Blue Eagles SC (Colombo),Sri Lanka Police SC,0,3,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Aug 12-14?; inferred; Round 4 [Aug 12-14?; inferred]"""
-200506-0015,2005/06,Liga,,4,,,Saunders SC,Ratnam SC,1,3,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Aug 12-14?; inferred; Round 4 [Aug 12-14?; inferred]"""
-200506-0016,2005/06,Liga,,5,,,Ratnam SC,Blue Eagles SC (Colombo),0,2,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Aug 19-21?; inferred; Round 5 [Aug 19-21?; inferred]"""
-200506-0017,2005/06,Liga,,5,,,Sri Lanka Police SC,Blue Star SC,0,1,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Aug 19-21?; inferred; Round 5 [Aug 19-21?; inferred]"""
+200506-0014,2005/06,Liga,,4,,,Blue Eagles SC (Colombo),Sri Lanka Police SC,0,3,,,,,,,RSSSF,srilanka06,,"data entre 12 e 14/08 (a página dá só o intervalo); a página: ""Aug 12-14?; inferred; Round 4 [Aug 12-14?; inferred]"""
+200506-0015,2005/06,Liga,,4,,,Saunders SC,Ratnam SC,1,3,,,,,,,RSSSF,srilanka06,,"data entre 12 e 14/08 (a página dá só o intervalo); a página: ""Aug 12-14?; inferred; Round 4 [Aug 12-14?; inferred]"""
+200506-0016,2005/06,Liga,,5,,,Ratnam SC,Blue Eagles SC (Colombo),0,2,,,,,,,RSSSF,srilanka06,,"data entre 19 e 21/08 (a página dá só o intervalo); a página: ""Aug 19-21?; inferred; Round 5 [Aug 19-21?; inferred]"""
+200506-0017,2005/06,Liga,,5,,,Sri Lanka Police SC,Blue Star SC,0,1,,,,,,,RSSSF,srilanka06,,"data entre 19 e 21/08 (a página dá só o intervalo); a página: ""Aug 19-21?; inferred; Round 5 [Aug 19-21?; inferred]"""
 200506-0018,2005/06,Liga,,6,2005-08-04,,Ratnam SC,Blue Star SC,5,0,,,,,,,RSSSF,srilanka06,,
-200506-0019,2005/06,Liga,,6,,,Defenders FC,Saunders SC,3,2,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Aug 26-28?"""
-200506-0020,2005/06,Liga,,6,,,Blue Eagles SC (Colombo),Renown SC (Colombo),1,1,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Aug 26-28?"""
-200506-0021,2005/06,Liga,,6,,,Java Lane SC,Sri Lanka Police SC,2,2,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Aug 26-28?"""
-200506-0022,2005/06,Liga,,6,,,Jupiters SC,Negombo Youth SC,3,1,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Aug 26-28?"""
+200506-0019,2005/06,Liga,,6,,,Defenders FC,Saunders SC,3,2,,,,,,,RSSSF,srilanka06,,"data entre 26 e 28/08 (a página dá só o intervalo); a página: ""Aug 26-28?"""
+200506-0020,2005/06,Liga,,6,,,Blue Eagles SC (Colombo),Renown SC (Colombo),1,1,,,,,,,RSSSF,srilanka06,,"data entre 26 e 28/08 (a página dá só o intervalo); a página: ""Aug 26-28?"""
+200506-0021,2005/06,Liga,,6,,,Java Lane SC,Sri Lanka Police SC,2,2,,,,,,,RSSSF,srilanka06,,"data entre 26 e 28/08 (a página dá só o intervalo); a página: ""Aug 26-28?"""
+200506-0022,2005/06,Liga,,6,,,Jupiters SC,Negombo Youth SC,3,1,,,,,,,RSSSF,srilanka06,,"data entre 26 e 28/08 (a página dá só o intervalo); a página: ""Aug 26-28?"""
 200506-0023,2005/06,Liga,,7,2005-09-02,,Negombo Youth SC,Defenders FC,2,0,,,,,,,RSSSF,srilanka06,,
 200506-0024,2005/06,Liga,,7,2005-09-02,,Saunders SC,Blue Eagles SC (Colombo),2,1,,,,,,,RSSSF,srilanka06,,
 200506-0025,2005/06,Liga,,7,2005-09-03,,Sri Lanka Police SC,Jupiters SC,5,1,,,,,,,RSSSF,srilanka06,,
@@ -624,9 +624,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200506-0027,2005/06,Liga,,7,2005-09-04,,Renown SC (Colombo),Blue Star SC,2,0,,,,,,,RSSSF,srilanka06,,
 200506-0028,2005/06,Liga,,8,2005-09-21,,Renown SC (Colombo),Java Lane SC,7,1,,,,,,,RSSSF,srilanka06,,
 200506-0029,2005/06,Liga,,8,2005-09-21,,Negombo Youth SC,Sri Lanka Police SC,1,0,,,,,,,RSSSF,srilanka06,,
-200506-0030,2005/06,Liga,,8,,,Ratnam SC,Jupiters SC,1,0,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Sep 10,11"""
-200506-0031,2005/06,Liga,,8,,,Defenders FC,Blue Eagles SC (Colombo),0,1,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Sep 10,11"""
-200506-0032,2005/06,Liga,,8,,,Saunders SC,Blue Star SC,3,3,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Sep 10,11"""
+200506-0030,2005/06,Liga,,8,,,Ratnam SC,Jupiters SC,1,0,,,,,,,RSSSF,srilanka06,,data entre 10 e 11/09 (a página dá só o intervalo)
+200506-0031,2005/06,Liga,,8,,,Defenders FC,Blue Eagles SC (Colombo),0,1,,,,,,,RSSSF,srilanka06,,data entre 10 e 11/09 (a página dá só o intervalo)
+200506-0032,2005/06,Liga,,8,,,Saunders SC,Blue Star SC,3,3,,,,,,,RSSSF,srilanka06,,data entre 10 e 11/09 (a página dá só o intervalo)
 200506-0033,2005/06,Liga,,9,2005-09-17,,Saunders SC,Java Lane SC,2,1,,,,,,,RSSSF,srilanka06,,
 200506-0034,2005/06,Liga,,9,2005-09-17,,Blue Star SC,Blue Eagles SC (Colombo),1,0,,,,,,,RSSSF,srilanka06,,
 200506-0035,2005/06,Liga,,9,2005-09-18,,Sri Lanka Police SC,Defenders FC,3,2,,,,,,,RSSSF,srilanka06,,
@@ -641,7 +641,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200506-0044,2005/06,Liga,,11,2005-10-09,,Ratnam SC,Defenders FC,1,1,,,,,,,RSSSF,srilanka06,,
 200506-0045,2005/06,Liga,,11,2005-10-09,,Negombo Youth SC,Saunders SC,3,0,,,,,,,RSSSF,srilanka06,,
 200506-0046,2005/06,Liga,,11,2005-10-09,,Jupiters SC,Blue Eagles SC (Colombo),1,2,,,,,,,RSSSF,srilanka06,,
-200506-0047,2005/06,Liga,,11,,,Java Lane SC,Blue Star SC,3,5,,,,,,,RSSSF,srilanka06,,"RSSSF: ""inferred""; sem a data: a RSSSF dá ""Nov 29-Dec 27"""
+200506-0047,2005/06,Liga,,11,,,Java Lane SC,Blue Star SC,3,5,,,,,,,RSSSF,srilanka06,,"RSSSF: ""inferred""; data entre 29/11 e 27/12 (a página dá só o intervalo)"
 200506-0048,2005/06,Liga,,12,2005-10-16,,Defenders FC,Java Lane SC,3,2,,,,,,,RSSSF,srilanka06,,
 200506-0049,2005/06,Liga,,12,2005-10-16,,Negombo Youth SC,Blue Eagles SC (Colombo),4,0,,,,,,,RSSSF,srilanka06,,
 200506-0050,2005/06,Liga,,12,2005-10-16,,Saunders SC,Sri Lanka Police SC,0,0,,,,,,,RSSSF,srilanka06,,
@@ -651,22 +651,22 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200506-0054,2005/06,Liga,,13,2005-10-23,,Ratnam SC,Saunders SC,2,0,,,,,,,RSSSF,srilanka06,,
 200506-0055,2005/06,Liga,,13,2005-12-30,,Sri Lanka Police SC,Blue Eagles SC (Colombo),0,0,,,,,,,RSSSF,srilanka06,,
 200506-0056,2005/06,Liga,,13,2006-01-07,,Jupiters SC,Java Lane SC,1,1,,,,,,,RSSSF,srilanka06,,
-200506-0057,2005/06,Liga,,13,,,Negombo Youth SC,Blue Star SC,6,2,,,,,,,RSSSF,srilanka06,,"RSSSF: ""inferred""; sem a data: a RSSSF dá ""Nov 29-Dec 27"""
+200506-0057,2005/06,Liga,,13,,,Negombo Youth SC,Blue Star SC,6,2,,,,,,,RSSSF,srilanka06,,"RSSSF: ""inferred""; data entre 29/11 e 27/12 (a página dá só o intervalo)"
 200506-0058,2005/06,Liga,,14,2005-10-29,,Sri Lanka Police SC,Blue Star SC,3,1,,,,,,,RSSSF,srilanka06,,
 200506-0059,2005/06,Liga,,14,2005-10-30,,Defenders FC,Jupiters SC,2,0,,,,,,,RSSSF,srilanka06,,"RSSSF: ""inferred; probably awarded, Jupiters refused to play"""
 200506-0060,2005/06,Liga,,14,2005-10-30,,Negombo Youth SC,Java Lane SC,7,2,,,,,,,RSSSF,srilanka06,,
 200506-0061,2005/06,Liga,,14,2005-10-30,,Blue Eagles SC (Colombo),Ratnam SC,0,0,,,,,,,RSSSF,srilanka06,,
 200506-0062,2005/06,Liga,,14,2005-10-30,,Saunders SC,Renown SC (Colombo),2,2,,,,,,,RSSSF,srilanka06,,
-200506-0063,2005/06,Liga,,15,,,Blue Star SC,Ratnam SC,1,0,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Nov 29-Dec 27; inferred; Round 15 [Nov 29-Dec 27; inferred]"""
-200506-0064,2005/06,Liga,,15,,,Saunders SC,Defenders FC,2,0,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Nov 29-Dec 27; inferred; Round 15 [Nov 29-Dec 27; inferred]"""
-200506-0065,2005/06,Liga,,15,,,Renown SC (Colombo),Blue Eagles SC (Colombo),2,2,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Nov 29-Dec 27; inferred; Round 15 [Nov 29-Dec 27; inferred]"""
-200506-0066,2005/06,Liga,,15,,,Sri Lanka Police SC,Java Lane SC,5,1,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Nov 29-Dec 27; inferred; Round 15 [Nov 29-Dec 27; inferred]"""
-200506-0067,2005/06,Liga,,15,,,Negombo Youth SC,Jupiters SC,3,1,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Nov 29-Dec 27; inferred; Round 15 [Nov 29-Dec 27; inferred]"""
+200506-0063,2005/06,Liga,,15,,,Blue Star SC,Ratnam SC,1,0,,,,,,,RSSSF,srilanka06,,"data entre 29/11 e 27/12 (a página dá só o intervalo); a página: ""Nov 29-Dec 27; inferred; Round 15 [Nov 29-Dec 27; inferred]"""
+200506-0064,2005/06,Liga,,15,,,Saunders SC,Defenders FC,2,0,,,,,,,RSSSF,srilanka06,,"data entre 29/11 e 27/12 (a página dá só o intervalo); a página: ""Nov 29-Dec 27; inferred; Round 15 [Nov 29-Dec 27; inferred]"""
+200506-0065,2005/06,Liga,,15,,,Renown SC (Colombo),Blue Eagles SC (Colombo),2,2,,,,,,,RSSSF,srilanka06,,"data entre 29/11 e 27/12 (a página dá só o intervalo); a página: ""Nov 29-Dec 27; inferred; Round 15 [Nov 29-Dec 27; inferred]"""
+200506-0066,2005/06,Liga,,15,,,Sri Lanka Police SC,Java Lane SC,5,1,,,,,,,RSSSF,srilanka06,,"data entre 29/11 e 27/12 (a página dá só o intervalo); a página: ""Nov 29-Dec 27; inferred; Round 15 [Nov 29-Dec 27; inferred]"""
+200506-0067,2005/06,Liga,,15,,,Negombo Youth SC,Jupiters SC,3,1,,,,,,,RSSSF,srilanka06,,"data entre 29/11 e 27/12 (a página dá só o intervalo); a página: ""Nov 29-Dec 27; inferred; Round 15 [Nov 29-Dec 27; inferred]"""
 200506-0068,2005/06,Liga,,16,2006-01-04,,Blue Star SC,Renown SC (Colombo),1,0,,,,,,,RSSSF,srilanka06,,
-200506-0069,2005/06,Liga,,16,,,Defenders FC,Negombo Youth SC,1,4,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Nov 12,13?"""
-200506-0070,2005/06,Liga,,16,,,Jupiters SC,Sri Lanka Police SC,1,2,,,,,,,RSSSF,srilanka06,,"sem a data: a RSSSF dá ""Nov 12,13?"""
-200506-0071,2005/06,Liga,,16,,,Java Lane SC,Ratnam SC,0,2,,,,,,,RSSSF,srilanka06,,"RSSSF: ""inferred""; sem a data: a RSSSF dá ""Nov 29-Dec 27"""
-200506-0072,2005/06,Liga,,16,,,Blue Eagles SC (Colombo),Saunders SC,2,0,,,,,,,RSSSF,srilanka06,,"RSSSF: ""inferred""; sem a data: a RSSSF dá ""Nov 29-Dec 27"""
+200506-0069,2005/06,Liga,,16,,,Defenders FC,Negombo Youth SC,1,4,,,,,,,RSSSF,srilanka06,,"data entre 12 e 13/11 (a página dá só o intervalo); a página: ""Nov 12,13?"""
+200506-0070,2005/06,Liga,,16,,,Jupiters SC,Sri Lanka Police SC,1,2,,,,,,,RSSSF,srilanka06,,"data entre 12 e 13/11 (a página dá só o intervalo); a página: ""Nov 12,13?"""
+200506-0071,2005/06,Liga,,16,,,Java Lane SC,Ratnam SC,0,2,,,,,,,RSSSF,srilanka06,,"RSSSF: ""inferred""; data entre 29/11 e 27/12 (a página dá só o intervalo)"
+200506-0072,2005/06,Liga,,16,,,Blue Eagles SC (Colombo),Saunders SC,2,0,,,,,,,RSSSF,srilanka06,,"RSSSF: ""inferred""; data entre 29/11 e 27/12 (a página dá só o intervalo)"
 200506-0073,2005/06,Liga,,17,2005-11-19,,Blue Eagles SC (Colombo),Defenders FC,1,0,,,,,,,RSSSF,srilanka06,,
 200506-0074,2005/06,Liga,,17,2005-11-19,,Saunders SC,Blue Star SC,2,1,,,,,,,RSSSF,srilanka06,,
 200506-0075,2005/06,Liga,,17,2005-11-19,,Ratnam SC,Jupiters SC,2,0,,,,,,,RSSSF,srilanka06,,
@@ -676,7 +676,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200506-0079,2005/06,Liga,,18,2005-11-27,,Ratnam SC,Negombo Youth SC,2,2,,,,,,,RSSSF,srilanka06,,
 200506-0080,2005/06,Liga,,18,2005-12-30,,Java Lane SC,Saunders SC,2,1,,,,,,,RSSSF,srilanka06,,
 200506-0081,2005/06,Liga,,18,2006-01-07,,Blue Star SC,Blue Eagles SC (Colombo),2,1,,,,,,,RSSSF,srilanka06,,
-200506-0082,2005/06,Liga,,18,,,Renown SC (Colombo),Jupiters SC,1,1,,,,,,,RSSSF,srilanka06,,"RSSSF: ""inferred""; sem a data: a RSSSF dá ""Nov 29-Dec 27"""
+200506-0082,2005/06,Liga,,18,,,Renown SC (Colombo),Jupiters SC,1,1,,,,,,,RSSSF,srilanka06,,"RSSSF: ""inferred""; data entre 29/11 e 27/12 (a página dá só o intervalo)"
 200607-0001,2006/07,Liga,,1,2006-09-23,,Renown SC (Colombo),Blue Star SC,1,3,,,,,,,RSSSF,srilanka07,,
 200607-0002,2006/07,Liga,,1,2006-09-23,,Blue Eagles SC (Colombo),Ratnam SC,1,1,,,,,,,RSSSF,srilanka07,,
 200607-0003,2006/07,Liga,,1,2006-09-24,,York SC (Kandy),Defenders FC,0,0,,,,,,,RSSSF,srilanka07,,
@@ -692,7 +692,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200607-0013,2006/07,Liga,,4,2006-10-15,,Negombo Youth SC,Ratnam SC,2,2,,,,,,,RSSSF,srilanka07,,
 200607-0014,2006/07,Liga,,4,2006-10-15,,Defenders FC,Saunders SC,1,2,,,,,,,RSSSF,srilanka07,,
 200607-0015,2006/07,Liga,,4,2006-10-15,,York SC (Kandy),Renown SC (Colombo),2,0,,,,,,,RSSSF,srilanka07,,
-200607-0016,2006/07,Liga,,4,,,Blue Star SC,Sri Lanka Police SC,1,0,,,,,,,RSSSF,srilanka07,,"sem a data: a RSSSF dá ""Oct 16-20?; inferred"""
+200607-0016,2006/07,Liga,,4,,,Blue Star SC,Sri Lanka Police SC,1,0,,,,,,,RSSSF,srilanka07,,"data entre 16 e 20/10 (a página dá só o intervalo); a página: ""Oct 16-20?; inferred"""
 200607-0017,2006/07,Liga,,5,2006-10-21,,Renown SC (Colombo),Negombo Youth SC,0,1,,,,,,,RSSSF,srilanka07,,
 200607-0018,2006/07,Liga,,5,2006-10-21,,Blue Eagles SC (Colombo),York SC (Kandy),2,2,,,,,,,RSSSF,srilanka07,,
 200607-0019,2006/07,Liga,,5,2006-10-22,,Sri Lanka Police SC,Defenders FC,1,1,,,,,,,RSSSF,srilanka07,,
@@ -700,7 +700,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200607-0021,2006/07,Liga,,6,2006-10-28,,Defenders FC,Ratnam SC,1,2,,,,,,,RSSSF,srilanka07,,
 200607-0022,2006/07,Liga,,6,2006-10-28,,Renown SC (Colombo),Blue Eagles SC (Colombo),0,0,,,,,,,RSSSF,srilanka07,,
 200607-0023,2006/07,Liga,,6,2007-01-20,,York SC (Kandy),Saunders SC,0,2,,,,,,,RSSSF,srilanka07,,
-200607-0024,2006/07,Liga,,6,,,Negombo Youth SC,Blue Star SC,2,3,,,,,,,RSSSF,srilanka07,,"sem a data: a RSSSF dá ""Nov 4?"""
+200607-0024,2006/07,Liga,,6,2006-11-04,,Negombo Youth SC,Blue Star SC,2,3,,,,,,,RSSSF,srilanka07,,data incerta (a página: 04/11?)
 200607-0025,2006/07,Liga,,7,,,Blue Eagles SC (Colombo),Negombo Youth SC,2,5,,,,,,,RSSSF,srilanka07,,"sem a data: a RSSSF dá ""prior to Sep 9; inferred; Round 7 [prior to Sep 9; inferred]"""
 200607-0026,2006/07,Liga,,7,,,Blue Star SC,Defenders FC,1,0,,,,,,,RSSSF,srilanka07,,"sem a data: a RSSSF dá ""prior to Sep 9; inferred; Round 7 [prior to Sep 9; inferred]"""
 200607-0027,2006/07,Liga,,7,,,Sri Lanka Police SC,York SC (Kandy),2,0,,,,,,,RSSSF,srilanka07,,"sem a data: a RSSSF dá ""prior to Sep 9; inferred; Round 7 [prior to Sep 9; inferred]"""
@@ -727,16 +727,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200607-0048,2006/07,Liga,,12,2006-12-31,,Blue Star SC,Saunders SC,2,1,,,,,,,RSSSF,srilanka07,,
 200607-0049,2006/07,Liga,,13,2007-01-06,,Ratnam SC,Negombo Youth SC,2,0,,,,,,,RSSSF,srilanka07,,
 200607-0050,2006/07,Liga,,13,2007-01-06,,Saunders SC,Defenders FC,1,2,,,,,,,RSSSF,srilanka07,,
-200607-0051,2006/07,Liga,,13,,,Sri Lanka Police SC,Blue Star SC,0,1,,,,,,,RSSSF,srilanka07,,"sem a data: a RSSSF dá ""Jan 7?; inferred"""
-200607-0052,2006/07,Liga,,13,,,Renown SC (Colombo),York SC (Kandy),4,1,,,,,,,RSSSF,srilanka07,,"sem a data: a RSSSF dá ""Jan 7?; inferred"""
+200607-0051,2006/07,Liga,,13,2007-01-07,,Sri Lanka Police SC,Blue Star SC,0,1,,,,,,,RSSSF,srilanka07,,"data incerta (a página: 07/01?); a página: ""Jan 7?; inferred"""
+200607-0052,2006/07,Liga,,13,2007-01-07,,Renown SC (Colombo),York SC (Kandy),4,1,,,,,,,RSSSF,srilanka07,,"data incerta (a página: 07/01?); a página: ""Jan 7?; inferred"""
 200607-0053,2006/07,Liga,,14,2007-01-20,,Blue Star SC,Ratnam SC,1,3,,,,,,,RSSSF,srilanka07,,
-200607-0054,2006/07,Liga,,14,,,York SC (Kandy),Blue Eagles SC (Colombo),0,3,,,,,,,RSSSF,srilanka07,,"sem a data: a RSSSF dá ""Jan 13?"""
-200607-0055,2006/07,Liga,,14,,,Negombo Youth SC,Renown SC (Colombo),2,0,,,,,,,RSSSF,srilanka07,,"sem a data: a RSSSF dá ""Jan 14?"""
-200607-0056,2006/07,Liga,,14,,,Sri Lanka Police SC,Defenders FC,3,2,,,,,,,RSSSF,srilanka07,,"sem a data: a RSSSF dá ""Jan 14?"""
+200607-0054,2006/07,Liga,,14,2007-01-13,,York SC (Kandy),Blue Eagles SC (Colombo),0,3,,,,,,,RSSSF,srilanka07,,data incerta (a página: 13/01?)
+200607-0055,2006/07,Liga,,14,2007-01-14,,Negombo Youth SC,Renown SC (Colombo),2,0,,,,,,,RSSSF,srilanka07,,data incerta (a página: 14/01?)
+200607-0056,2006/07,Liga,,14,2007-01-14,,Sri Lanka Police SC,Defenders FC,3,2,,,,,,,RSSSF,srilanka07,,data incerta (a página: 14/01?)
 200607-0057,2006/07,Liga,,15,2006-11-12,,Ratnam SC,Defenders FC,0,2,,,,,,,RSSSF,srilanka07,,
 200607-0058,2006/07,Liga,,15,2006-11-23,,Blue Eagles SC (Colombo),Renown SC (Colombo),1,1,,,,,,,RSSSF,srilanka07,,"RSSSF: ""replay; inferred"""
 200607-0059,2006/07,Liga,,15,2007-01-03,,Blue Star SC,Negombo Youth SC,3,1,,,,,,,RSSSF,srilanka07,,"RSSSF: ""replay; 3-2?"""
-200607-0060,2006/07,Liga,,15,,,Saunders SC,York SC (Kandy),2,0,,,,,,,RSSSF,srilanka07,,"RSSSF: ""inferred""; sem a data: a RSSSF dá ""Nov 23?"""
+200607-0060,2006/07,Liga,,15,2006-11-23,,Saunders SC,York SC (Kandy),2,0,,,,,,,RSSSF,srilanka07,,"RSSSF: ""inferred""; data incerta (a página: 23/11?)"
 200607-0061,2006/07,Liga,,16,2006-11-18,,Negombo Youth SC,Blue Eagles SC (Colombo),4,1,,,,,,,RSSSF,srilanka07,,
 200607-0062,2006/07,Liga,,16,2006-11-18,,Defenders FC,Blue Star SC,2,1,,,,,,,RSSSF,srilanka07,,
 200607-0063,2006/07,Liga,,16,2006-11-19,,Renown SC (Colombo),Saunders SC,2,1,,,,,,,RSSSF,srilanka07,,
@@ -766,7 +766,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0015,2007,Primeira fase,Grupo 1,3,2007-07-25,,Jupiters SC,York SC (Kandy),1,1,,,,,,,RSSSF,srilanka08,,
 2007-0016,2007,Primeira fase,Grupo 2,3,2007-07-25,,Renown SC (Colombo),Old Bens SC,6,1,,,,,,,RSSSF,srilanka08,,
 2007-0017,2007,Primeira fase,Grupo 2,3,2007-09-15,,Saunders SC,New Young's FC,0,2,,,,,,,RSSSF,srilanka08,,
-2007-0018,2007,Primeira fase,Grupo 2,3,,,Blue Star SC,Sri Lanka Police SC,0,2,,,,,,,RSSSF,srilanka08,,"sem a data: a RSSSF dá ""Sep 16?"""
+2007-0018,2007,Primeira fase,Grupo 2,3,2007-09-16,,Blue Star SC,Sri Lanka Police SC,0,2,,,,,,,RSSSF,srilanka08,,data incerta (a página: 16/09?)
 2007-0019,2007,Primeira fase,Grupo 1,4,2007-07-28,,Negombo Youth SC,Defenders FC,1,0,,,,,,,RSSSF,srilanka08,,
 2007-0020,2007,Primeira fase,Grupo 1,4,2007-07-28,,Ratnam SC,York SC (Kandy),5,1,,,,,,,RSSSF,srilanka08,,
 2007-0021,2007,Primeira fase,Grupo 1,4,2007-07-29,,Blue Eagles SC (Colombo),Jupiters SC,2,3,,,,,,,RSSSF,srilanka08,,
@@ -783,8 +783,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0032,2007,Primeira fase,Grupo 2,6,2007-08-11,,Renown SC (Colombo),Old Bens SC,2,1,,,,,,,RSSSF,srilanka08,,
 2007-0033,2007,Primeira fase,Grupo 1,6,2007-08-12,,Ratnam SC,Negombo Youth SC,1,4,,,,,,,RSSSF,srilanka08,,
 2007-0034,2007,Primeira fase,Grupo 2,6,2007-08-12,,New Young's FC,Saunders SC,0,3,,,,,,,RSSSF,srilanka08,,
-2007-0035,2007,Primeira fase,Grupo 1,6,,,Defenders FC,Jupiters SC,1,1,,,,,,,RSSSF,srilanka08,,"sem a data: a RSSSF dá ""Sep 16?"""
-2007-0036,2007,Primeira fase,Grupo 1,6,,,Blue Eagles SC (Colombo),York SC (Kandy),3,1,,,,,,,RSSSF,srilanka08,,"sem a data: a RSSSF dá ""Sep 16?"""
+2007-0035,2007,Primeira fase,Grupo 1,6,2007-09-16,,Defenders FC,Jupiters SC,1,1,,,,,,,RSSSF,srilanka08,,data incerta (a página: 16/09?)
+2007-0036,2007,Primeira fase,Grupo 1,6,2007-09-16,,Blue Eagles SC (Colombo),York SC (Kandy),3,1,,,,,,,RSSSF,srilanka08,,data incerta (a página: 16/09?)
 2007-0037,2007,Primeira fase,Grupo 1,7,2007-08-18,,Defenders FC,Ratnam SC,1,4,,,,,,,RSSSF,srilanka08,,
 2007-0038,2007,Primeira fase,Grupo 1,7,2007-08-18,,Blue Eagles SC (Colombo),Negombo Youth SC,0,1,,,,,,,RSSSF,srilanka08,,
 2007-0039,2007,Primeira fase,Grupo 1,7,2007-08-18,,York SC (Kandy),Jupiters SC,0,0,,,,,,,RSSSF,srilanka08,,
@@ -796,13 +796,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0045,2007,Primeira fase,Grupo 1,8,2007-08-26,,Blue Eagles SC (Colombo),Ratnam SC,2,1,,,,,,,RSSSF,srilanka08,,
 2007-0046,2007,Primeira fase,Grupo 2,8,2007-08-26,,Saunders SC,Renown SC (Colombo),2,0,,,,,,,RSSSF,srilanka08,,
 2007-0047,2007,Primeira fase,Grupo 2,8,2007-09-26,,Blue Star SC,Old Bens SC,0,2,,,awd,,,,RSSSF,srilanka08,,"jogo dado (RSSSF: ""awarded 0-2, Blue Star dns"")"
-2007-0048,2007,Primeira fase,Grupo 1,8,,,Defenders FC,York SC (Kandy),2,0,,,,,,,RSSSF,srilanka08,,"sem a data: a RSSSF dá ""Sep 12?"""
+2007-0048,2007,Primeira fase,Grupo 1,8,2007-09-12,,Defenders FC,York SC (Kandy),2,0,,,,,,,RSSSF,srilanka08,,data incerta (a página: 12/09?)
 2007-0049,2007,Primeira fase,Grupo 1,9,2007-09-01,,Negombo Youth SC,York SC (Kandy),5,0,,,,,,,RSSSF,srilanka08,,
 2007-0050,2007,Primeira fase,Grupo 1,9,2007-09-01,,Ratnam SC,Jupiters SC,3,2,,,,,,,RSSSF,srilanka08,,
 2007-0051,2007,Primeira fase,Grupo 2,9,2007-09-02,,Saunders SC,Sri Lanka Police SC,2,0,,,,,,,RSSSF,srilanka08,,
 2007-0052,2007,Primeira fase,Grupo 2,9,2007-09-02,,Renown SC (Colombo),Blue Star SC,2,3,,,,,,,RSSSF,srilanka08,,
 2007-0053,2007,Primeira fase,Grupo 2,9,2007-09-30,,Old Bens SC,New Young's FC,0,4,,,,,,,RSSSF,srilanka08,,
-2007-0054,2007,Primeira fase,Grupo 1,9,,,Blue Eagles SC (Colombo),Defenders FC,2,2,,,,,,,RSSSF,srilanka08,,"sem a data: a RSSSF dá ""Sep 14?"""
+2007-0054,2007,Primeira fase,Grupo 1,9,2007-09-14,,Blue Eagles SC (Colombo),Defenders FC,2,2,,,,,,,RSSSF,srilanka08,,data incerta (a página: 14/09?)
 2007-0055,2007,Primeira fase,Grupo 1,10,2007-09-09,,Defenders FC,Negombo Youth SC,3,2,,,,,,,RSSSF,srilanka08,,
 2007-0056,2007,Primeira fase,Grupo 2,10,2007-09-09,,New Young's FC,Renown SC (Colombo),2,0,,,,,,,RSSSF,srilanka08,,
 2007-0057,2007,Primeira fase,Grupo 1,10,2007-09-22,,Jupiters SC,Blue Eagles SC (Colombo),1,1,,,,,,,RSSSF,srilanka08,,
@@ -832,10 +832,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0018,2008,Primeira fase,Grupo 2,3,2008-10-14,,Ratnam SC,Java Lane SC,3,2,,,,,,,RSSSF,srilanka08a,,
 2008-0019,2008,Primeira fase,Grupo 2,4,2008-10-22,,Jupiters SC,Ratnam SC,2,1,,,,,,,RSSSF,srilanka08a,,
 2008-0020,2008,Primeira fase,Grupo 1,4,2008-11-01,,Negombo Youth SC,New Young's FC,0,0,,,,,,,RSSSF,srilanka08a,,
-2008-0021,2008,Primeira fase,Grupo 2,4,,,Blue Eagles SC (Colombo),Sri Lanka Police SC,3,0,,,,,,,RSSSF,srilanka08a,,"sem a data: a RSSSF dá ""Oct 18,19"""
-2008-0022,2008,Primeira fase,Grupo 2,4,,,Saunders SC,Java Lane SC,1,1,,,,,,,RSSSF,srilanka08a,,"sem a data: a RSSSF dá ""Oct 18,19"""
-2008-0023,2008,Primeira fase,Grupo 1,4,,,Blue Star SC,Pelicans SC,2,1,,,,,,,RSSSF,srilanka08a,,"sem a data: a RSSSF dá ""Oct 18,19"""
-2008-0024,2008,Primeira fase,Grupo 1,4,,,Defenders FC,Renown SC (Colombo),0,0,,,,,,,RSSSF,srilanka08a,,"sem a data: a RSSSF dá ""Oct 18,19"""
+2008-0021,2008,Primeira fase,Grupo 2,4,,,Blue Eagles SC (Colombo),Sri Lanka Police SC,3,0,,,,,,,RSSSF,srilanka08a,,data entre 18 e 19/10 (a página dá só o intervalo)
+2008-0022,2008,Primeira fase,Grupo 2,4,,,Saunders SC,Java Lane SC,1,1,,,,,,,RSSSF,srilanka08a,,data entre 18 e 19/10 (a página dá só o intervalo)
+2008-0023,2008,Primeira fase,Grupo 1,4,,,Blue Star SC,Pelicans SC,2,1,,,,,,,RSSSF,srilanka08a,,data entre 18 e 19/10 (a página dá só o intervalo)
+2008-0024,2008,Primeira fase,Grupo 1,4,,,Defenders FC,Renown SC (Colombo),0,0,,,,,,,RSSSF,srilanka08a,,data entre 18 e 19/10 (a página dá só o intervalo)
 2008-0025,2008,Primeira fase,Grupo 1,5,2008-10-25,,New Young's FC,Defenders FC,0,1,,,,,,,RSSSF,srilanka08a,,
 2008-0026,2008,Primeira fase,Grupo 2,5,2008-10-25,,Ratnam SC,Sri Lanka Police SC,2,1,,,,,,,RSSSF,srilanka08a,,
 2008-0027,2008,Primeira fase,Grupo 1,5,2008-10-26,,Pelicans SC,Negombo Youth SC,0,1,,,,,,,RSSSF,srilanka08a,,
@@ -858,20 +858,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0044,2008,Primeira fase,Grupo 2,8,2008-11-22,,Blue Eagles SC (Colombo),Ratnam SC,1,3,,,,,,,RSSSF,srilanka08a,,"RSSSF: ""abandoned at 1-3, Air Force walked off; result stood"""
 2008-0045,2008,Primeira fase,Grupo 1,8,2008-11-22,,New Young's FC,Renown SC (Colombo),0,1,,,,,,,RSSSF,srilanka08a,,
 2008-0046,2008,Primeira fase,Grupo 2,8,2008-11-22,,Sri Lanka Police SC,Saunders SC,1,0,,,,,,,RSSSF,srilanka08a,,
-2008-0047,2008,Primeira fase,Grupo 1,8,,,Blue Star SC,Negombo Youth SC,0,1,,,,,,,RSSSF,srilanka08a,,"sem a data: a RSSSF dá ""Dec 6,7?"""
-2008-0048,2008,Primeira fase,Grupo 2,8,,,Jupiters SC,Java Lane SC,1,1,,,,,,,RSSSF,srilanka08a,,"sem a data: a RSSSF dá ""Dec 6,7?"""
+2008-0047,2008,Primeira fase,Grupo 1,8,,,Blue Star SC,Negombo Youth SC,0,1,,,,,,,RSSSF,srilanka08a,,"data entre 6 e 7/12 (a página dá só o intervalo); a página: ""Dec 6,7?"""
+2008-0048,2008,Primeira fase,Grupo 2,8,,,Jupiters SC,Java Lane SC,1,1,,,,,,,RSSSF,srilanka08a,,"data entre 6 e 7/12 (a página dá só o intervalo); a página: ""Dec 6,7?"""
 2008-0049,2008,Primeira fase,Grupo 2,9,2008-11-29,,Sri Lanka Police SC,Jupiters SC,3,3,,,,,,,RSSSF,srilanka08a,,
 2008-0050,2008,Primeira fase,Grupo 2,9,2008-11-29,,Ratnam SC,Java Lane SC,5,2,,,,,,,RSSSF,srilanka08a,,
 2008-0051,2008,Primeira fase,Grupo 1,9,2008-11-30,,Defenders FC,Negombo Youth SC,2,2,,,,,,,RSSSF,srilanka08a,,
 2008-0052,2008,Primeira fase,Grupo 1,9,2008-11-30,,Blue Star SC,New Young's FC,0,0,,,,,,,RSSSF,srilanka08a,,
 2008-0053,2008,Primeira fase,Grupo 2,9,2008-11-30,,Blue Eagles SC (Colombo),Saunders SC,1,0,,,,,,,RSSSF,srilanka08a,,
-2008-0054,2008,Primeira fase,Grupo 1,9,,,Renown SC (Colombo),Pelicans SC,5,0,,,,,,,RSSSF,srilanka08a,,"sem a data: a RSSSF dá ""Dec 6,7?"""
+2008-0054,2008,Primeira fase,Grupo 1,9,,,Renown SC (Colombo),Pelicans SC,5,0,,,,,,,RSSSF,srilanka08a,,"data entre 6 e 7/12 (a página dá só o intervalo); a página: ""Dec 6,7?"""
 2008-0055,2008,Primeira fase,Grupo 1,10,2008-12-03,,Negombo Youth SC,Pelicans SC,6,0,,,,,,,RSSSF,srilanka08a,,
 2008-0056,2008,Primeira fase,Grupo 2,10,2008-12-03,,Jupiters SC,Saunders SC,0,1,,,,,,,RSSSF,srilanka08a,,
-2008-0057,2008,Primeira fase,Grupo 1,10,,,Defenders FC,New Young's FC,6,1,,,,,,,RSSSF,srilanka08a,,"sem a data: a RSSSF dá ""Dec 4?"""
-2008-0058,2008,Primeira fase,Grupo 1,10,,,Blue Star SC,Renown SC (Colombo),1,0,,,,,,,RSSSF,srilanka08a,,"sem a data: a RSSSF dá ""Dec 4?"""
-2008-0059,2008,Primeira fase,Grupo 2,10,,,Sri Lanka Police SC,Ratnam SC,1,2,,,,,,,RSSSF,srilanka08a,,"sem a data: a RSSSF dá ""Dec 4?"""
-2008-0060,2008,Primeira fase,Grupo 2,10,,,Java Lane SC,Blue Eagles SC (Colombo),1,2,,,,,,,RSSSF,srilanka08a,,"sem a data: a RSSSF dá ""Dec 4?"""
+2008-0057,2008,Primeira fase,Grupo 1,10,2008-12-04,,Defenders FC,New Young's FC,6,1,,,,,,,RSSSF,srilanka08a,,data incerta (a página: 04/12?)
+2008-0058,2008,Primeira fase,Grupo 1,10,2008-12-04,,Blue Star SC,Renown SC (Colombo),1,0,,,,,,,RSSSF,srilanka08a,,data incerta (a página: 04/12?)
+2008-0059,2008,Primeira fase,Grupo 2,10,2008-12-04,,Sri Lanka Police SC,Ratnam SC,1,2,,,,,,,RSSSF,srilanka08a,,data incerta (a página: 04/12?)
+2008-0060,2008,Primeira fase,Grupo 2,10,2008-12-04,,Java Lane SC,Blue Eagles SC (Colombo),1,2,,,,,,,RSSSF,srilanka08a,,data incerta (a página: 04/12?)
 2008-0061,2008,Semifinais,,,2008-12-10,,Ratnam SC,Negombo Youth SC,4,1,,,,,,,RSSSF,srilanka08a,,
 2008-0062,2008,Semifinais,,,2008-12-11,,Defenders FC,Blue Eagles SC (Colombo),2,0,,,,,,,RSSSF,srilanka08a,,
 2008-0063,2008,Final,,,2008-12-16,,Ratnam SC,Defenders FC,1,2,,,,,,,RSSSF,srilanka08a,,
@@ -897,8 +897,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0020,2009,Primeira fase,Grupo B,4,2009-09-19,,Sri Lanka Police SC,Defenders FC,1,0,,,,,,,RSSSF,srilanka2010,,
 2009-0021,2009,Primeira fase,Grupo A,4,2009-10-04,,Jupiters SC,Renown SC (Colombo),2,6,,,,,,,RSSSF,srilanka2010,,
 2009-0022,2009,Primeira fase,Grupo B,4,2009-10-04,,Don Bosco SC (Negombo),Negombo Youth SC,3,0,,,,,,,RSSSF,srilanka2010,,
-2009-0023,2009,Primeira fase,Grupo A,4,,,Ratnam SC,Old Bens SC,2,0,,,,,,,RSSSF,srilanka2010,,"sem a data: a RSSSF dá ""Sep 24?"""
-2009-0024,2009,Primeira fase,Grupo B,4,,,Blue Star SC,New Young's FC,1,1,,,,,,,RSSSF,srilanka2010,,"sem a data: a RSSSF dá ""Oct 3?"""
+2009-0023,2009,Primeira fase,Grupo A,4,2009-09-24,,Ratnam SC,Old Bens SC,2,0,,,,,,,RSSSF,srilanka2010,,data incerta (a página: 24/09?)
+2009-0024,2009,Primeira fase,Grupo B,4,2009-10-03,,Blue Star SC,New Young's FC,1,1,,,,,,,RSSSF,srilanka2010,,data incerta (a página: 03/10?)
 2009-0025,2009,Primeira fase,Grupo A,5,2009-09-26,,Ratnam SC,Blue Eagles SC (Colombo),0,1,,,,,,,RSSSF,srilanka2010,,
 2009-0026,2009,Primeira fase,Grupo A,5,2009-09-26,,Renown SC (Colombo),Old Bens SC,4,2,,,,,,,RSSSF,srilanka2010,,
 2009-0027,2009,Primeira fase,Grupo B,5,2009-09-26,,New Young's FC,Don Bosco SC (Negombo),1,3,,,,,,,RSSSF,srilanka2010,,
@@ -910,7 +910,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0033,2009,Primeira fase,Grupo B,6,2009-10-13,,New Young's FC,Negombo Youth SC,2,1,,,,,,,RSSSF,srilanka2010,,
 2009-0034,2009,Primeira fase,Grupo B,6,2009-10-28,,Blue Star SC,Sri Lanka Police SC,2,1,,,,,,,RSSSF,srilanka2010,,
 2009-0035,2009,Primeira fase,Grupo B,6,2009-10-28,,Defenders FC,Don Bosco SC (Negombo),2,5,,,,,,,RSSSF,srilanka2010,,
-2009-0036,2009,Primeira fase,Grupo A,6,,,Old Bens SC,Saunders SC,0,2,,,,,,,RSSSF,srilanka2010,,"sem a data: a RSSSF dá ""Oct 14?"""
+2009-0036,2009,Primeira fase,Grupo A,6,2009-10-14,,Old Bens SC,Saunders SC,0,2,,,,,,,RSSSF,srilanka2010,,data incerta (a página: 14/10?)
 2009-0037,2009,Primeira fase,Grupo A,7,2009-10-17,,Blue Eagles SC (Colombo),Renown SC (Colombo),1,1,,,,,,,RSSSF,srilanka2010,,
 2009-0038,2009,Primeira fase,Grupo A,7,2009-10-17,,Old Bens SC,Jupiters SC,1,1,,,,,,,RSSSF,srilanka2010,,
 2009-0039,2009,Primeira fase,Grupo B,7,2009-10-17,,Sri Lanka Police SC,New Young's FC,2,0,,,,,,,RSSSF,srilanka2010,,"RSSSF: ""also reported 2-1"""
@@ -928,13 +928,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0051,2009,Primeira fase,Grupo A,9,2009-10-25,,Saunders SC,Blue Eagles SC (Colombo),0,0,,,,,,,RSSSF,srilanka2010,,
 2009-0052,2009,Primeira fase,Grupo A,9,2009-10-25,,Old Bens SC,Ratnam SC,1,4,,,,,,,RSSSF,srilanka2010,,
 2009-0053,2009,Primeira fase,Grupo B,9,2009-10-25,,Defenders FC,Sri Lanka Police SC,2,3,,,,,,,RSSSF,srilanka2010,,
-2009-0054,2009,Primeira fase,Grupo B,9,,,Negombo Youth SC,Don Bosco SC (Negombo),1,3,,,,,,,RSSSF,srilanka2010,,"sem a data: a RSSSF dá ""Nov 7?"""
+2009-0054,2009,Primeira fase,Grupo B,9,2009-11-07,,Negombo Youth SC,Don Bosco SC (Negombo),1,3,,,,,,,RSSSF,srilanka2010,,data incerta (a página: 07/11?)
 2009-0055,2009,Primeira fase,Grupo B,10,2009-11-01,,Blue Star SC,Defenders FC,1,0,,,,,,,RSSSF,srilanka2010,,
-2009-0056,2009,Primeira fase,Grupo A,10,,,Jupiters SC,Saunders SC,1,1,,,,,,,RSSSF,srilanka2010,,"sem a data: a RSSSF dá ""Nov 1?"""
-2009-0057,2009,Primeira fase,Grupo A,10,,,Blue Eagles SC (Colombo),Ratnam SC,1,0,,,,,,,RSSSF,srilanka2010,,"sem a data: a RSSSF dá ""Nov 7?"""
-2009-0058,2009,Primeira fase,Grupo A,10,,,Old Bens SC,Renown SC (Colombo),1,8,,,,,,,RSSSF,srilanka2010,,"sem a data: a RSSSF dá ""Nov 7?"""
-2009-0059,2009,Primeira fase,Grupo B,10,,,Don Bosco SC (Negombo),New Young's FC,3,1,,,,,,,RSSSF,srilanka2010,,"sem a data: a RSSSF dá ""Oct 31?"""
-2009-0060,2009,Primeira fase,Grupo B,10,,,Sri Lanka Police SC,Negombo Youth SC,5,1,,,,,,,RSSSF,srilanka2010,,"sem a data: a RSSSF dá ""Oct 31?"""
+2009-0056,2009,Primeira fase,Grupo A,10,2009-11-01,,Jupiters SC,Saunders SC,1,1,,,,,,,RSSSF,srilanka2010,,data incerta (a página: 01/11?)
+2009-0057,2009,Primeira fase,Grupo A,10,2009-11-07,,Blue Eagles SC (Colombo),Ratnam SC,1,0,,,,,,,RSSSF,srilanka2010,,data incerta (a página: 07/11?)
+2009-0058,2009,Primeira fase,Grupo A,10,2009-11-07,,Old Bens SC,Renown SC (Colombo),1,8,,,,,,,RSSSF,srilanka2010,,data incerta (a página: 07/11?)
+2009-0059,2009,Primeira fase,Grupo B,10,2009-10-31,,Don Bosco SC (Negombo),New Young's FC,3,1,,,,,,,RSSSF,srilanka2010,,data incerta (a página: 31/10?)
+2009-0060,2009,Primeira fase,Grupo B,10,2009-10-31,,Sri Lanka Police SC,Negombo Youth SC,5,1,,,,,,,RSSSF,srilanka2010,,data incerta (a página: 31/10?)
 2009-0061,2009,Semifinais,,,2009-11-14,,Renown SC (Colombo),Blue Star SC,1,0,,,,,,,RSSSF,srilanka2010,,
 2009-0062,2009,Semifinais,,,2009-11-15,,Don Bosco SC (Negombo),Blue Eagles SC (Colombo),1,2,,,,,,,RSSSF,srilanka2010,"Chathura Guneratne 45; ? 78, Eroshan Tharanga Hapuarachchi 90+",
 2009-0063,2009,Final,,,2009-11-27,,Renown SC (Colombo),Blue Eagles SC (Colombo),2,2,3,1,,,,,RSSSF,srilanka2010,,"RSSSF: ""3-1 pen (no extra time)"""
@@ -1069,7 +1069,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201011-0129,2010/11,Liga,,22,2011-01-02,,Defenders FC,Kalutara Park SC,5,0,,,,,,,RSSSF,srilanka2011,,
 201011-0130,2010/11,Liga,,22,2011-01-02,,Java Lane SC,Renown SC (Colombo),2,1,,,,,,,RSSSF,srilanka2011,,
 201011-0131,2010/11,Liga,,22,2011-01-02,,Don Bosco SC (Negombo),Blue Eagles SC (Colombo),2,1,,,,,,,RSSSF,srilanka2011,,
-201011-0132,2010/11,Liga,,22,,,Blue Star SC,New Young's FC,4,5,,,,,,,RSSSF,srilanka2011,,"sem a data: a RSSSF dá ""Dec 8?""; o ogol dá 0-2"
+201011-0132,2010/11,Liga,,22,2010-12-08,,Blue Star SC,New Young's FC,4,5,,,,,,,RSSSF,srilanka2011,,o ogol dá 0-2; data incerta (a página: 08/12?)
 201112-0001,2011/12,Liga,,1,2011-08-13,,Ratnam SC,Defenders FC,0,1,,,,,,,ogol,ogol:2038757,,jogo do ogol (a RSSSF só tem a tabela)
 201112-0002,2011/12,Liga,,1,2011-08-14,,Renown SC (Colombo),Blue Eagles SC (Colombo),0,2,,,,,,,ogol,ogol:2038758,,jogo do ogol (a RSSSF só tem a tabela)
 201112-0003,2011/12,Liga,,1,2011-08-14,,New Young's FC,Navy Sea Hawks FC,1,6,,,,,,,ogol,ogol:2038759,,jogo do ogol (a RSSSF só tem a tabela)
@@ -1445,7 +1445,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201415-0057,2014/15,Liga,,6,2014-09-28,,Kalutara Park SC,Solid SC,0,0,,,,,,,RSSSF,srilanka2014,,
 201415-0058,2014/15,Liga,,6,2014-10-01,,Civil Security SC,Blue Eagles SC (Colombo),0,2,,,,,,,RSSSF,srilanka2014,,
 201415-0059,2014/15,Liga,,6,2014-10-01,,Sri Lanka Police SC,Renown SC (Colombo),0,5,,,,,,,RSSSF,srilanka2014,,
-201415-0060,2014/15,Liga,,6,2014-12-18,,Saunders SC,Defenders FC,0,1,,,,,,,RSSSF,srilanka2014,,"RSSSF: ""remaining 55'"""
+201415-0060,2014/15,Liga,,6,2014-10-08,,Saunders SC,Defenders FC,0,1,,,,,,,RSSSF,srilanka2014,,"RSSSF: ""remaining 55'""; suspenso em 08/10/2014 e completado em 18/12/2014"
 201415-0061,2014/15,Liga,,7,2014-08-30,,Solid SC,New Young's FC,2,0,,,,,,,RSSSF,srilanka2014,,
 201415-0062,2014/15,Liga,,7,2014-08-31,,Java Lane SC,Negombo Youth SC,0,1,,,,,,,RSSSF,srilanka2014,,
 201415-0063,2014/15,Liga,,7,2014-08-31,,Matara City SC,Upcountry Lions SC,0,1,,,,,,,RSSSF,srilanka2014,,
@@ -1465,7 +1465,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201415-0077,2014/15,Liga,,8,2014-09-07,,Upcountry Lions SC,Colombo FC,1,1,,,,,,,RSSSF,srilanka2014,,
 201415-0078,2014/15,Liga,,8,2014-09-07,,Java Lane SC,Matara City SC,1,0,,,,,,,RSSSF,srilanka2014,,
 201415-0079,2014/15,Liga,,8,2014-09-25,,Blue Star SC,Solid SC,2,1,,,,,,,RSSSF,srilanka2014,,
-201415-0080,2014/15,Liga,,8,,,Super Sun SC,Pelicans SC,2,0,,,,,,,RSSSF,srilanka2014,,"RSSSF: ""replay""; sem a data: a RSSSF dá ""Oct 1?"""
+201415-0080,2014/15,Liga,,8,2014-10-01,,Super Sun SC,Pelicans SC,2,0,,,,,,,RSSSF,srilanka2014,,"RSSSF: ""replay""; data incerta (a página: 01/10?)"
 201415-0081,2014/15,Liga,,9,2014-09-10,,Colombo FC,Java Lane SC,1,0,,,,,,,RSSSF,srilanka2014,,
 201415-0082,2014/15,Liga,,9,2014-09-10,,Solid SC,Upcountry Lions SC,1,0,,,,,,,RSSSF,srilanka2014,,
 201415-0083,2014/15,Liga,,9,2014-09-10,,Renown SC (Colombo),Blue Star SC,3,3,,,,,,,RSSSF,srilanka2014,,
@@ -1475,7 +1475,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201415-0087,2014/15,Liga,,9,2014-09-10,,Don Bosco SC (Negombo),Civil Security SC,0,1,,,,,,,RSSSF,srilanka2014,,
 201415-0088,2014/15,Liga,,9,2014-09-11,,Saunders SC,Crystal Palace SC (Gampola),3,8,,,,,,,RSSSF,srilanka2014,,
 201415-0089,2014/15,Liga,,9,2014-09-28,,Matara City SC,Negombo Youth SC,0,4,,,,,,,RSSSF,srilanka2014,,
-201415-0090,2014/15,Liga,,9,,,Blue Eagles SC (Colombo),Sri Lanka Police SC,3,0,,,,,,,RSSSF,srilanka2014,,"sem a data: a RSSSF dá ""Feb 5?"""
+201415-0090,2014/15,Liga,,9,2015-02-05,,Blue Eagles SC (Colombo),Sri Lanka Police SC,3,0,,,,,,,RSSSF,srilanka2014,,data incerta (a página: 05/02?)
 201415-0091,2014/15,Liga,,10,2014-09-13,,Thihariya Youth SC,Defenders FC,1,7,,,,,,,RSSSF,srilanka2014,,
 201415-0092,2014/15,Liga,,10,2014-09-13,,Sri Lanka Police SC,Pelicans SC,3,0,,,,,,,RSSSF,srilanka2014,,
 201415-0093,2014/15,Liga,,10,2014-09-13,,Navy Sea Hawks FC,New Young's FC,1,0,,,,,,,RSSSF,srilanka2014,,
@@ -1512,8 +1512,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201415-0124,2014/15,Liga,,13,2014-12-13,,Saunders SC,Sri Lanka Police SC,1,1,,,,,,,RSSSF,srilanka2014,,
 201415-0125,2014/15,Liga,,13,2014-12-14,,Pelicans SC,Blue Star SC,2,4,,,,,,,RSSSF,srilanka2014,,
 201415-0126,2014/15,Liga,,13,2015-01-14,,Crystal Palace SC (Gampola),Thihariya Youth SC,4,0,,,,,,,RSSSF,srilanka2014,,
-201415-0127,2014/15,Liga,,13,,,Blue Eagles SC (Colombo),Upcountry Lions SC,0,0,,,,,,,RSSSF,srilanka2014,,"sem a data: a RSSSF dá ""Nov 5?"""
-201415-0128,2014/15,Liga,,13,,,Don Bosco SC (Negombo),Kalutara Park SC,3,2,,,,,,,RSSSF,srilanka2014,,"sem a data: a RSSSF dá ""Nov 5?"""
+201415-0127,2014/15,Liga,,13,2014-11-05,,Blue Eagles SC (Colombo),Upcountry Lions SC,0,0,,,,,,,RSSSF,srilanka2014,,data incerta (a página: 05/11?)
+201415-0128,2014/15,Liga,,13,2014-11-05,,Don Bosco SC (Negombo),Kalutara Park SC,3,2,,,,,,,RSSSF,srilanka2014,,data incerta (a página: 05/11?)
 201415-0129,2014/15,Liga,,14,2014-10-19,,Sri Lanka Police SC,Crystal Palace SC (Gampola),1,2,,,,,,,RSSSF,srilanka2014,,
 201415-0130,2014/15,Liga,,14,2014-11-29,,Java Lane SC,Blue Eagles SC (Colombo),0,0,,,,,,,RSSSF,srilanka2014,,
 201415-0131,2014/15,Liga,,14,2014-11-29,,Matara City SC,Navy Sea Hawks FC,1,2,,,,,,,RSSSF,srilanka2014,,
@@ -1656,12 +1656,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0065,2015,Primeira fase,Grupo A,8,2015-09-19,,Saunders SC,High Landers SC,2,1,,,,,,,RSSSF,srilanka2016,,
 2015-0066,2015,Primeira fase,Grupo B,8,2015-09-20,,Java Lane SC,Colombo FC,0,2,,,,,,,RSSSF,srilanka2016,,
 2015-0067,2015,Primeira fase,Grupo A,8,2015-09-20,,Civil Security SC,Solid SC,3,2,,,,,,,RSSSF,srilanka2016,,
-2015-0068,2015,Primeira fase,Grupo A,8,2015-09-23,,Crystal Palace SC (Gampola),Sri Lanka Police SC,2,2,,,,,,,RSSSF,srilanka2016,,"RSSSF: ""remaining time"""
-2015-0069,2015,Primeira fase,Grupo A,8,2015-09-23,,Renown SC (Colombo),Defenders FC,1,1,,,,,,,RSSSF,srilanka2016,,"RSSSF: ""remaining time"""
-2015-0070,2015,Primeira fase,Grupo B,8,2015-09-23,,Navy Sea Hawks FC,Blue Star SC,1,0,,,,,,,RSSSF,srilanka2016,,"RSSSF: ""remaining time"""
-2015-0071,2015,Primeira fase,Grupo B,8,2015-09-23,,Kalutara Park SC,New Young's FC,0,1,,,,,,,RSSSF,srilanka2016,,"RSSSF: ""remaining time"""
-2015-0072,2015,Primeira fase,Grupo B,8,2015-09-23,,Matara City SC,Negombo Youth SC,0,3,,,,,,,RSSSF,srilanka2016,,"RSSSF: ""remaining time"""
-2015-0073,2015,Primeira fase,Grupo A,8,2015-09-24,,Upcountry Lions SC,Blue Eagles SC (Colombo),1,2,,,,,,,RSSSF,srilanka2016,,"RSSSF: ""remaining 60'"""
+2015-0068,2015,Primeira fase,Grupo A,8,2015-09-19,,Crystal Palace SC (Gampola),Sri Lanka Police SC,2,2,,,,,,,RSSSF,srilanka2016,,"RSSSF: ""remaining time""; suspenso em 19/09/2015 e completado em 23/09/2015"
+2015-0069,2015,Primeira fase,Grupo A,8,2015-09-20,,Renown SC (Colombo),Defenders FC,1,1,,,,,,,RSSSF,srilanka2016,,"RSSSF: ""remaining time""; suspenso em 20/09/2015 e completado em 23/09/2015"
+2015-0070,2015,Primeira fase,Grupo B,8,2015-09-20,,Navy Sea Hawks FC,Blue Star SC,1,0,,,,,,,RSSSF,srilanka2016,,"RSSSF: ""remaining time""; suspenso em 20/09/2015 e completado em 23/09/2015"
+2015-0071,2015,Primeira fase,Grupo B,8,2015-09-20,,Kalutara Park SC,New Young's FC,0,1,,,,,,,RSSSF,srilanka2016,,"RSSSF: ""remaining time""; suspenso em 20/09/2015 e completado em 23/09/2015"
+2015-0072,2015,Primeira fase,Grupo B,8,2015-09-20,,Matara City SC,Negombo Youth SC,0,3,,,,,,,RSSSF,srilanka2016,,"RSSSF: ""remaining time""; suspenso em 20/09/2015 e completado em 23/09/2015"
+2015-0073,2015,Primeira fase,Grupo A,8,2015-09-20,,Upcountry Lions SC,Blue Eagles SC (Colombo),1,2,,,,,,,RSSSF,srilanka2016,,"RSSSF: ""remaining 60'""; suspenso em 20/09/2015 e completado em 24/09/2015"
 2015-0074,2015,Primeira fase,Grupo A,9,2015-09-26,,Blue Eagles SC (Colombo),Sri Lanka Police SC,1,0,,,,,,,RSSSF,srilanka2016,,
 2015-0075,2015,Primeira fase,Grupo A,9,2015-09-26,,Upcountry Lions SC,Renown SC (Colombo),0,1,,,,,,,RSSSF,srilanka2016,,
 2015-0076,2015,Primeira fase,Grupo B,9,2015-09-26,,New Young's FC,Matara City SC,2,1,,,,,,,RSSSF,srilanka2016,,
@@ -1703,7 +1703,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0112,2015,Super 8,,3,2015-11-19,,Navy Sea Hawks FC,Java Lane SC,2,1,,,,,,,RSSSF,srilanka2016,,
 2015-0113,2015,Super 8,,4,2015-11-21,,Navy Sea Hawks FC,Blue Star SC,0,0,,,,,,,RSSSF,srilanka2016,,
 2015-0114,2015,Super 8,,4,2015-11-21,,Crystal Palace SC (Gampola),Defenders FC,2,2,,,,,,,RSSSF,srilanka2016,,
-2015-0115,2015,Super 8,,4,2015-11-24,,Renown SC (Colombo),Blue Eagles SC (Colombo),0,0,,,,,,,RSSSF,srilanka2016,,"RSSSF: ""remaining 42'"""
+2015-0115,2015,Super 8,,4,2015-11-22,,Renown SC (Colombo),Blue Eagles SC (Colombo),0,0,,,,,,,RSSSF,srilanka2016,,"RSSSF: ""remaining 42'""; suspenso em 22/11/2015 e completado em 24/11/2015"
 2015-0116,2015,Super 8,,4,2015-11-24,,Java Lane SC,Colombo FC,0,3,,,,,,,RSSSF,srilanka2016,,"RSSSF: ""abandoned at 0-3 in 60' due to thundershowers; result apparently stood"""
 2015-0117,2015,Super 8,,5,2015-11-28,,Defenders FC,Navy Sea Hawks FC,4,1,,,,,,,RSSSF,srilanka2016,,
 2015-0118,2015,Super 8,,5,2015-11-28,,Crystal Palace SC (Gampola),Blue Star SC,2,2,,,,,,,RSSSF,srilanka2016,,
@@ -1985,7 +1985,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201819-0013,2018/19,Liga,,2,2018-11-07,,New Young's FC,Negombo Youth SC,1,1,,,,,,,RSSSF,srilanka2019,,
 201819-0014,2018/19,Liga,,2,2018-11-14,,Red Star FC (Ratmalana),Colombo FC,0,2,,,,,,,RSSSF,srilanka2019,,
 201819-0015,2018/19,Liga,,2,2018-11-21,,Blue Eagles SC (Colombo),Navy Sea Hawks FC,0,1,,,,,,,RSSSF,srilanka2019,,
-201819-0016,2018/19,Liga,,2,2018-12-09,,Upcountry Lions SC,Pelicans SC,2,0,,,,,,,RSSSF,srilanka2019,,"RSSSF: ""remaining 58'"""
+201819-0016,2018/19,Liga,,2,2018-11-07,,Upcountry Lions SC,Pelicans SC,2,0,,,,,,,RSSSF,srilanka2019,,"RSSSF: ""remaining 58'""; suspenso em 07/11/2018 e completado em 09/12/2018"
 201819-0017,2018/19,Liga,,3,2018-11-10,,Navy Sea Hawks FC,Negombo Youth SC,4,1,,,,,,,RSSSF,srilanka2019,,
 201819-0018,2018/19,Liga,,3,2018-11-11,,Matara City SC,Ratnam SC,1,1,,,,,,,RSSSF,srilanka2019,,
 201819-0019,2018/19,Liga,,3,2018-11-11,,Defenders FC,Crystal Palace SC (Gampola),3,3,,,,,,,RSSSF,srilanka2019,,
@@ -2000,7 +2000,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201819-0028,2018/19,Liga,,4,2018-12-05,,Pelicans SC,Colombo FC,0,3,,,,,,,RSSSF,srilanka2019,,
 201819-0029,2018/19,Liga,,4,2018-12-06,,Ratnam SC,Defenders FC,0,1,,,,,,,RSSSF,srilanka2019,,
 201819-0030,2018/19,Liga,,4,2018-12-08,,Crystal Palace SC (Gampola),Navy Sea Hawks FC,1,2,,,,,,,RSSSF,srilanka2019,,"RSSSF: ""second half"""
-201819-0031,2018/19,Liga,,4,2018-12-12,,Solid SC,Renown SC (Colombo),0,4,,,,,,,RSSSF,srilanka2019,,"RSSSF: ""remaining 65'"""
+201819-0031,2018/19,Liga,,4,2018-11-28,,Solid SC,Renown SC (Colombo),0,4,,,,,,,RSSSF,srilanka2019,,"RSSSF: ""remaining 65'""; suspenso em 28/11/2018 e completado em 12/12/2018"
 201819-0032,2018/19,Liga,,4,2018-12-13,,Saunders SC,Red Star FC (Ratmalana),1,2,,,,,,,RSSSF,srilanka2019,,
 201819-0033,2018/19,Liga,,5,2018-11-24,,Blue Star SC,Java Lane SC,3,1,,,,,,,RSSSF,srilanka2019,,
 201819-0034,2018/19,Liga,,5,2018-11-24,,New Young's FC,Solid SC,1,3,,,,,,,RSSSF,srilanka2019,,
@@ -2081,7 +2081,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201819-0109,2018/19,Liga,,14,2019-01-31,,Pelicans SC,Solid SC,3,2,,,,,,,RSSSF,srilanka2019,,
 201819-0110,2018/19,Liga,,14,2019-01-31,,Saunders SC,New Young's FC,2,1,,,,,,,RSSSF,srilanka2019,,
 201819-0111,2018/19,Liga,,14,2019-01-31,,Colombo FC,Java Lane SC,4,4,,,,,,,RSSSF,srilanka2019,,
-201819-0112,2018/19,Liga,,14,2019-02-01,,Red Star FC (Ratmalana),Blue Star SC,4,1,,,,,,,RSSSF,srilanka2019,,"RSSSF: ""remaining 7'"""
+201819-0112,2018/19,Liga,,14,2019-01-30,,Red Star FC (Ratmalana),Blue Star SC,4,1,,,,,,,RSSSF,srilanka2019,,"RSSSF: ""remaining 7'""; suspenso em 30/01/2019 e completado em 01/02/2019"
 201819-0113,2018/19,Liga,,15,2019-02-02,,Negombo Youth SC,Matara City SC,0,6,,,,,,,RSSSF,srilanka2019,,
 201819-0114,2018/19,Liga,,15,2019-02-03,,Blue Star SC,Solid SC,2,1,,,,,,,RSSSF,srilanka2019,,
 201819-0115,2018/19,Liga,,15,2019-02-03,,Crystal Palace SC (Gampola),Pelicans SC,0,3,,,,,,,RSSSF,srilanka2019,,
@@ -2095,9 +2095,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201819-0123,2018/19,Liga,,16,2019-02-09,,Renown SC (Colombo),Crystal Palace SC (Gampola),5,1,,,,,,,RSSSF,srilanka2019,,
 201819-0124,2018/19,Liga,,16,2019-02-09,,Solid SC,Saunders SC,4,1,,,,,,,RSSSF,srilanka2019,,
 201819-0125,2018/19,Liga,,16,2019-02-10,,Colombo FC,Defenders FC,1,2,,,,,,,RSSSF,srilanka2019,,
-201819-0126,2018/19,Liga,,16,2019-02-11,,Matara City SC,Navy Sea Hawks FC,2,1,,,,,,,RSSSF,srilanka2019,,"RSSSF: ""remaining 3', in Colombo"""
+201819-0126,2018/19,Liga,,16,2019-02-09,,Matara City SC,Navy Sea Hawks FC,2,1,,,,,,,RSSSF,srilanka2019,,"RSSSF: ""remaining 3', in Colombo""; suspenso em 09/02/2019 e completado em 11/02/2019"
 201819-0127,2018/19,Liga,,16,2019-02-24,,Ratnam SC,Red Star FC (Ratmalana),5,2,,,,,,,RSSSF,srilanka2019,,
-201819-0128,2018/19,Liga,,16,,,Upcountry Lions SC,Blue Eagles SC (Colombo),0,1,,,,,,,RSSSF,srilanka2019,,"sem a data: a RSSSF dá ""Feb 13?"""
+201819-0128,2018/19,Liga,,16,2019-02-13,,Upcountry Lions SC,Blue Eagles SC (Colombo),0,1,,,,,,,RSSSF,srilanka2019,,data incerta (a página: 13/02?)
 201819-0129,2018/19,Liga,,17,2019-02-13,,Navy Sea Hawks FC,Colombo FC,0,4,,,,,,,RSSSF,srilanka2019,,
 201819-0130,2018/19,Liga,,17,2019-02-13,,Defenders FC,Blue Star SC,3,1,,,,,,,RSSSF,srilanka2019,,
 201819-0131,2018/19,Liga,,17,2019-02-13,,New Young's FC,Renown SC (Colombo),0,1,,,,,,,RSSSF,srilanka2019,,

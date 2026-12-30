@@ -16,9 +16,12 @@
 - 2013: dois grupos de 10 (turno e returno, com jogos não disputados no fim), quartas, semifinais e final.
 - 2015 e 2016/17: dois grupos (turno único) e o Super 8 (turno único). Em 2015 o Super 8 começa com os pontos de bônus da
   primeira fase ("[3]", pela posição no grupo; ajuste_pontos).
-Classificação: o campeão e o vice pela final; os perdedores de cada mata-mata (da semifinal para trás) pela posição no
-grupo e pelos pontos; nas temporadas com o Super 8, a tabela do Super 8; depois os outros pela primeira fase (posição
-no grupo, pontos, saldo). Os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
+Classificação: o campeão e o vice pela final; depois a fase alcançada (D-02, D-263): os perdedores de cada mata-mata
+(da semifinal para trás); nas temporadas com o Super 8, a tabela do Super 8; depois os outros da primeira fase. Entre os
+eliminados na mesma fase, pelos pontos da primeira fase (a última fase de liga que todos jogaram, D-268), por jogo só
+quando vêm de grupos de tamanhos diferentes (1988, 1989 e 2015; D-247), depois o saldo e os gols pró (no mesmo grupo e
+com os mesmos pontos, a ordem da tabela). A posição no grupo antes dos pontos (opção C da D-247) foi recusada. Os números
+somam as tabelas das fases de liga e de grupos (sem o mata-mata).
 
 Uso: trechos(tp) -> [(fase, linhas)]; edicao(of, I) -> o mesmo dicionário de importar.edicao (I é o importar).
 """
@@ -27,6 +30,7 @@ from __future__ import annotations
 import re
 import sys
 from collections import defaultdict
+from functools import cmp_to_key
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
@@ -151,10 +155,30 @@ def cruzada(tp: str, linhas: list[str]) -> tuple[dict, list[dict]]:
     return dict(tabs), jogos
 
 
-def _ordena(xs: list[dict]) -> list[dict]:
-    return sorted(xs, key=lambda x: (x["pos"] if x["pos"] is not None else 99,
-                                     -(x["pontos"] if x["pontos"] is not None else -99),
-                                     -((x["gp"] or 0) - (x["gc"] or 0)) if x.get("gp") is not None else 0, -(x["gp"] or 0)))
+def _ordem_eliminados(clubes: list[str], linha_de: dict[str, dict], tam: dict[str, int]) -> list[str]:
+    """Os eliminados na mesma fase (D-02, D-263), pela primeira fase (a última fase de liga que todos jogaram, D-268):
+    num grupo só, a ordem da tabela; entre grupos, os pontos (por jogo, com o saldo e os gols pró por jogo, só quando os
+    grupos têm tamanhos diferentes, D-247), depois o saldo e os gols pró (no mesmo grupo e com os mesmos pontos, a ordem
+    da tabela). A posição no grupo antes dos pontos (opção C da D-247) foi recusada."""
+    grupos = {linha_de[c]["grupo"] for c in clubes}
+    por_jogo = len({tam[g] for g in grupos}) > 1
+
+    def val(c, k):
+        x = linha_de[c]
+        v = (x["pontos"] or 0) if k == "p" else ((x["gp"] or 0) - (x["gc"] or 0)) if k == "s" else (x["gp"] or 0)
+        return v / (x["jogos"] or 1) if por_jogo else v
+
+    def cmp(a, b):
+        sem = linha_de[a]["pontos"] is None or linha_de[b]["pontos"] is None   # 1997/98, grupo B: só a ordem
+        if len(grupos) > 1 and not sem and val(a, "p") != val(b, "p"):
+            return -1 if val(a, "p") > val(b, "p") else 1
+        if len(grupos) > 1 and not sem and linha_de[a]["grupo"] != linha_de[b]["grupo"]:
+            for k in ("s", "g"):
+                if val(a, k) != val(b, k):
+                    return -1 if val(a, k) > val(b, k) else 1
+        return (linha_de[a]["pos"] or 99) - (linha_de[b]["pos"] or 99)
+
+    return sorted(clubes, key=cmp_to_key(cmp))
 
 
 def edicao(of: dict, imp) -> dict:
@@ -257,19 +281,20 @@ def edicao(of: dict, imp) -> dict:
     # a classificação
     ordem: list[str] = []
     linha_de: dict[str, dict] = {}
+    tam: dict[str, int] = {}
     for fase in (PF,):
         for g, t in tabelas.get(fase, {}).items():
+            tam[g] = len(t)
             for x in t:
-                linha_de[x["clube"]] = x
+                linha_de[x["clube"]] = dict(x, grupo=g)
     if final:
         ordem += list(final)
     for fase in (SF, QF):
-        ordem += [c for c in sorted(perdedores.get(fase, []), key=lambda c: _ordena([linha_de[c]])[0]["pos"] * 1000
-                                    - (linha_de[c]["pontos"] or 0)) if c not in ordem]
+        ordem += _ordem_eliminados([c for c in perdedores.get(fase, []) if c not in ordem], linha_de, tam)
     if S8 in tabelas:
         ordem += [x["clube"] for x in tabelas[S8][""] if x["clube"] not in ordem]
-    resto = [x for g, t in tabelas.get(PF, {}).items() for x in t if x["clube"] not in ordem]
-    ordem += [x["clube"] for x in _ordena(resto)]
+    ordem += _ordem_eliminados([x["clube"] for g, t in tabelas.get(PF, {}).items() for x in t if x["clube"] not in ordem],
+                               linha_de, tam)
     assert ordem[0] == of["campeao"], (tp, ordem[:3], of["campeao"])
     soma = defaultdict(lambda: defaultdict(int))
     tem = defaultdict(bool)
