@@ -6509,8 +6509,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0178,2019,Liga,,26,2019-11-30,15:00,Lokomotiv Tashkent,Pakhtakor,0,0,,,,Lokomotiv,,2235,ogol,ogol:6995940,,
 2019-0179,2019,Liga,,26,2019-11-30,15:00,Nasaf,Dinamo Samarqand,1,2,,,,Markaziy (Qarshi),,2813,ogol,ogol:6995942,,
 2019-0180,2019,Liga,,26,2019-11-30,15:00,Metallurg Bekabad,Surkhon Termez,2,0,,,,Metallurg (Bekobod),,1948,ogol,ogol:6995941,,
-2019-0181,2019,Liga,,26,2019-12-01,,Andijon,Qizilqum,1,0,,,,Bobur arena,,2200,ogol,ogol:6995936,,placar da RSSSF (1-0; o ogol dá 0-0): a tabela da RSSSF fecha com ele; data da RSSSF e do transfermarkt (o ogol dá 2019-11-30)
-2019-0182,2019,Liga,,26,2019-12-01,,Kokand 1912,Navbahor Namangan,1,1,,,,Markaziy Kokand,,1990,ogol,ogol:6995939,second half,
+2019-0181,2019,Liga,,26,2019-11-30,,Andijon,Qizilqum,1,0,,,,Bobur arena,,2200,ogol,ogol:6995936,,placar da RSSSF (1-0; o ogol dá 0-0): a tabela da RSSSF fecha com ele; suspenso em 30/11/2019 e completado em 01/12/2019
+2019-0182,2019,Liga,,26,2019-11-30,,Kokand 1912,Navbahor Namangan,1,1,,,,Markaziy Kokand,,1990,ogol,ogol:6995939,,suspenso em 30/11/2019 e completado em 01/12/2019
 2020-0001,2020,Liga,,1,2020-02-27,16:00,Pakhtakor,Navbahor Namangan,2,1,,,,Pakhtakor,,15320,ogol,ogol:7940688,,
 2020-0002,2020,Liga,,1,2020-02-28,,Kokand 1912,Bukhara,3,0,,,,Markaziy Kokand,,5178,ogol,ogol:7940689,,data da RSSSF e do transfermarkt (o ogol dá 2020-02-27)
 2020-0003,2020,Liga,,1,2020-02-28,16:45,Lokomotiv Tashkent,Andijon,2,1,,,,Lokomotiv,,3210,ogol,ogol:7940690,,data da RSSSF e do transfermarkt (o ogol dá 2020-02-27)

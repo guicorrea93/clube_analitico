@@ -348,3 +348,12 @@ GOL_CORRIGE = {
         "motivo": "o transfermarkt dá os dois gols de pênalti do Jamshid Iskanderov (2-1 e 3-1) no mesmo minuto (74'): o 2º "
                   "fica sem minuto"},
 }
+# D-259 (29/12/2026): jogo suspenso e completado depois, do minuto em que parou: um jogo só, com o placar final e a data
+# do início. 2019, rodada 26 (RSSSF oez2019): os dois jogos pararam pela neblina em 30/11/2019 (Andijon x Qizilqum aos
+# 52', 0-0; Qo'qon x Navbahor no intervalo, 1-1) e foram completados em 01/12/2019 ("[remaining 38']", "[second half]").
+# O id segue a ordem pela data do complemento (a de antes); sai a nota da escolha da data (era a do complemento) e o
+# "[second half]" lido como autores. Chave (temporada, data do complemento, mandante, visitante) -> data do início
+SUSPENSOS = {
+    ("2019", "2019-12-01", "Andijon", "Qizilqum"): "2019-11-30",
+    ("2019", "2019-12-01", "Kokand 1912", "Navbahor Namangan"): "2019-11-30",
+}

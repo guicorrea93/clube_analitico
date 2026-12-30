@@ -11,7 +11,8 @@
   a RSSSF não tem vêm da matriz de resultados da Wikipédia ru, sem data (D-136, UZB1-014). Rodada com cabeçalho de
   vários dias na RSSSF (1997 e 1998; também "[Sep 30, Oct 1]", com dois meses, na rodada 27 de 1997): o jogo fica sem
   data, com "data entre ..." na observação (D-228, 25/12/2026); o 1º dia fica só por dentro, para a ordem (os ids não
-  mudam).
+  mudam). Jogo suspenso e completado depois (2019, 2 jogos): um jogo só, com a data do início e a nota (D-259;
+  explicacoes.SUSPENSOS; o id segue a data do complemento).
 - Fontes novas (pendências de fonte de 25/12/2026; fontes_novas): o site da liga (pfl.uz, 2016 e 2018 a 2026: estádio,
   público, cartões, hora local e autores) e as rodadas do transfermarkt (2007 a 2026: autores), só nos jogos com o
   mesmo placar e quando os gols somam o placar lado a lado. Os autores da RSSSF ficam. A hora do site só onde o
@@ -46,7 +47,7 @@ from campeoes import lista  # noqa: E402
 from clubes_uzb import CLUBES, clube  # noqa: E402
 from explicacoes import (ARTILHEIRO, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, GOL_CORRIGE, JOGO_CORRIGE, MATRIZ_RU,  # noqa: E402
                          NOME_GOL, NOME_UNICO, NOTA_CLUBE, NOTA_EDICAO, OBS_LINHA, PUNICAO, RSSSF_JOGO, SEGUNDA_FONTE, SEM_ARTILHEIRO,
-                         SITUACAO, TABELA_CORRIGE, TABELA_RSSSF)
+                         SITUACAO, SUSPENSOS, TABELA_CORRIGE, TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -848,6 +849,15 @@ def main() -> None:
             if j.get("varios_dias"):   # UZB1-009 e D-228 (25/12/2026): sem data, com o intervalo na observação
                 data = ""
                 obs.append(f"data entre {intervalo(j['varios_dias'])} (a página dá só o intervalo)")
+            gols_texto = j.get("gols_texto", "")
+            d_susp = SUSPENSOS.get((tp, j["data"], j["mandante"], j["visitante"]))
+            if d_susp:   # D-259: a data do início (o id fica o da ordem pela data do complemento)
+                obs = [o for o in obs if not o.startswith("data da ")]
+                obs.append(f"suspenso em {d_susp[8:]}/{d_susp[5:7]}/{d_susp[:4]} e completado em "
+                           f"{data[8:]}/{data[5:7]}/{data[:4]}")
+                data = d_susp
+                if gols_texto in ("second half", "remaining 38'"):
+                    gols_texto = ""
             if j["prorrogacao"]:
                 obs.append("com prorrogação")
             if j["pm"] is not None:
@@ -867,7 +877,7 @@ def main() -> None:
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
                          "resultado_especial": esp, "estadio": j.get("estadio"), "cidade": "", "publico": j.get("publico"),
-                         "fonte": j["fonte"], "fonte_id": j["fonte_id"], "gols_texto": j.get("gols_texto", ""),
+                         "fonte": j["fonte"], "fonte_id": j["fonte_id"], "gols_texto": gols_texto,
                          "observacao": "; ".join(obs)})
             usados |= {j["mandante"], j["visitante"]}
             gols_ed += (j["gm"] or 0) + (j["gv"] or 0)
