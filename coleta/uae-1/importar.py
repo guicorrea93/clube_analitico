@@ -455,7 +455,9 @@ def autores(j: dict) -> tuple[list[dict], str]:
     if not a:
         return [], j["autores"].strip("[] ")
     lados = (j["mandante"], j["visitante"])
-    gols = [{"clube": lados[i], "jogador": re.sub(r"\s+", " ", nome).strip(" .,'"), "minuto": mi, "acrescimo": None,
+    # RC5-344: o "al-" minúsculo vira "Al-" (a RSSSF de 1998/99 escreve "Saeed al-Kas", as outras temporadas "Saeed Al-Kas")
+    gols = [{"clube": lados[i], "jogador": re.sub(r"(?<![A-Za-z])al-", "Al-", re.sub(r"\s+", " ", nome).strip(" .,'")),
+             "minuto": mi, "acrescimo": None,
              "tipo": tipo, "fonte": "RSSSF"} for i, lado in enumerate(a) for nome, mi, tipo in lado]
     if len(gols) != j["gm"] + j["gv"] or sum(1 for g in gols if g["clube"] == j["mandante"]) != j["gm"]:
         return [], j["autores"].strip("[] ")
@@ -463,6 +465,29 @@ def autores(j: dict) -> tuple[list[dict], str]:
         if g["minuto"] is not None and g["minuto"] > 90:
             g["minuto"], g["acrescimo"] = 90, g["minuto"] - 90
     return gols, ""
+
+
+def _chave_nome(s: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"['\"()]", "", s)).strip().lower()
+
+
+def unificar_nomes(jogos: list[dict], geral: Counter) -> None:
+    """RC5-344: no mesmo clube e na mesma temporada, os nomes do autor que só diferem por apóstrofo, aspas, parênteses ou
+    maiúscula ("Maatouq Saeed" 4 x "Ma'atouq Saeed" 2; "Fabio de Lima" x "Fabio De Lima") viram a grafia mais usada no
+    clube na temporada (no empate, a mais usada no clube em todas as
+    temporadas; depois, a que aparece primeiro)."""
+    por = defaultdict(Counter)
+    for j in jogos:
+        for g in j["gols"]:
+            por[(g["clube"], _chave_nome(g["jogador"]))][g["jogador"]] += 1
+    troca = {}
+    for (cl, _), c in por.items():
+        if len(c) > 1:
+            fica = max(c, key=lambda n_: (c[n_], geral[(cl, n_)]))   # max fica com o 1º no empate
+            troca |= {(cl, n_): fica for n_ in c}
+    for j in jogos:
+        for g in j["gols"]:
+            g["jogador"] = troca.get((g["clube"], g["jogador"]), g["jogador"])
 
 
 def classificacao(fim: int, of: dict, tabs: list, liga: list, pv: int | None, r: dict) -> tuple[list, list]:
@@ -545,6 +570,7 @@ def main() -> None:
     PACOTE.mkdir(parents=True, exist_ok=True)
     so = {int(a) for a in sys.argv[1:]}
     res = [edicao(o) for o in lista() if not so or o["fim"] in so]
+    geral = Counter((g["clube"], g["jogador"]) for r in res for j in r["jogos"] for g in j["gols"])   # unificar_nomes
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l, ca_l = [], [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -566,6 +592,7 @@ def main() -> None:
         gols_ed = autores_ed = 0
         jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE[j["fase"]], j["data"] or j.get("data_ordem") or "",
                                                   j.get("rodada") or 0))
+        unificar_nomes(jogos, geral)   # RC5-344
         for k, j in enumerate(jogos, 1):
             pid = f"{fim}-{k:04d}"
             obs = list(j["obs"])
