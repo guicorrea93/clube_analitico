@@ -16,6 +16,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
@@ -107,10 +108,25 @@ def rsssf_jogos(tp: str, clubes: set[str] | None = None) -> tuple[list[dict], li
                 x["obs"].append("resultado deduzido pela RSSSF (\"inferred\")")
             elif nota and not (real or contou or dado_a or re.fullmatch(r"(?i)(aet,?\s*)?(\d+-\d+ pen)?", nota)):
                 x["obs"].append(f"RSSSF: \"{nota}\"")
-        if j["nota_data"]:
+        if j["nota_data"] and j["data"] and re.fullmatch(r"\[\s*[A-Za-z]{3,9}\.?\s+\d{1,2}\s*\?\s*\]", j["nota_data"]):
+            x["incerto"] = j["data"]   # D-246: o dia com "?" ("[Sep 9?]"), mais abaixo
+        elif j["nota_data"]:
             x["obs"].append(f"data incerta na RSSSF: \"{j['nota_data']}\"" if j["data"]
                             else f"sem data na RSSSF (\"{j['nota_data']}\")")
         jogos.append(x)
+    # D-246 (regra comum, 30/12/2026): o dia marcado com "?" na página ("[Sep 9?]") fica, com "data incerta (a página:
+    # 09/09?)"; sem data se o clube jogaria duas vezes no mesmo dia (o dia fica por dentro, em data_ordem: a ordem dos
+    # jogos e os ids não mudam). Nenhuma outra fonte dá o dia (o ogol só tem o campeão)
+    dia = Counter((c, x["data"]) for x in jogos if x["data"] for c in (x["mandante"], x["visitante"]))
+    for x in jogos:
+        d = x.pop("incerto", None)
+        if not d:
+            continue
+        if any(dia[(c, d)] > 1 for c in (x["mandante"], x["visitante"])):
+            x["data_ordem"], x["data"] = d, None
+            x["obs"].append(f"sem data: o dia incerto da página ({d[8:]}/{d[5:7]}?) daria dois jogos no mesmo dia")
+        else:
+            x["obs"].append(f"data incerta (a página: {d[8:]}/{d[5:7]}?)")
     return jogos, sem, fora
 
 

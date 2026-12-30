@@ -9,8 +9,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006/07,8,Wild Bill's,5,0,0,5,3,13,0,,,RSSSF (nmarianas07: Final Table),
 2007,1,Inter Godfather's,4,4,0,0,20,4,12,,campeao,RSSSF (nmarianas07b: Final Table),campeão (venceu a final)
 2007,2,KFAS,4,3,0,1,10,6,9,,,RSSSF (nmarianas07b: Final Table),vice (perdeu a final)
-2007,3,Wild Bill's,4,1,1,2,12,10,4,,,RSSSF (nmarianas07b: Final Table),
-2007,4,Bangladeshi SC,4,1,1,2,8,12,4,,,RSSSF (nmarianas07b: Final Table),
+2007,3,Wild Bill's,4,1,1,2,12,10,4,,,RSSSF (nmarianas07b: Final Table),venceu a disputa do 3º lugar
+2007,4,Bangladeshi SC,4,1,1,2,8,12,4,,,RSSSF (nmarianas07b: Final Table),perdeu a disputa do 3º lugar
 2007,5,MP United,4,0,0,4,5,23,0,,,RSSSF (nmarianas07b: Final Table),
 2008 Spring,1,Inter Godfather's,9,7,1,1,,,22,,campeao,RSSSF (nmarianas08: Top of Table),
 2008 Spring,2,KFAS,9,6,2,1,,,20,,,RSSSF (nmarianas08: Top of Table),
@@ -54,10 +54,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013/14,8,Matansa,21,0,0,21,17,104,0,,rebaixado,RSSSF (nmarianas2013: Final Standings),
 2014 Fall,1,MP United,4,2,1,1,12,3,7,,campeao,RSSSF (nmi2014: Final Table),campeão (venceu a final)
 2014 Fall,2,Inter Godfather's,4,4,0,0,8,2,12,,,RSSSF (nmi2014: Final Table),vice (perdeu a final)
-2014 Fall,3,Wild Bill's,4,3,0,1,12,4,9,,,RSSSF (nmi2014: Final Table),
-2014 Fall,4,Latte,4,1,0,3,5,9,3,,,RSSSF (nmi2014: Final Table),
-2014 Fall,5,KFAS,4,1,0,3,5,20,3,,,RSSSF (nmi2014: Final Table),
-2014 Fall,6,Paire,4,0,1,3,1,5,1,,,RSSSF (nmi2014: Final Table),
+2014 Fall,3,Wild Bill's,4,3,0,1,12,4,9,,,RSSSF (nmi2014: Final Table),eliminado na semifinal
+2014 Fall,4,Latte,4,1,0,3,5,9,3,,,RSSSF (nmi2014: Final Table),eliminado na semifinal
+2014 Fall,5,KFAS,4,1,0,3,5,20,3,,,RSSSF (nmi2014: Final Table),eliminado nas quartas de final
+2014 Fall,6,Paire,4,0,1,3,1,5,1,,,RSSSF (nmi2014: Final Table),eliminado nas quartas de final
 2015 Spring,1,Latte,10,9,0,1,29,11,27,,campeao,RSSSF (nmi2015: Final Table),
 2015 Spring,2,Wild Bill's,10,8,0,2,40,22,24,,,RSSSF (nmi2015: Final Table),
 2015 Spring,3,MP United,10,4,2,4,23,19,14,,,RSSSF (nmi2015: Final Table),
@@ -83,17 +83,17 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2017 Spring,6,Sun Palace,10,1,0,9,,,3,,,RSSSF (nmi2017: Final Table),
 2017 Fall,1,Latte,5,5,0,0,14,2,15,,campeao,RSSSF (nmi2017: Final Table),campeão (venceu a final)
 2017 Fall,2,Teen Ayuyu,6,5,0,1,23,5,15,,,RSSSF (nmi2017: Final Table),vice (perdeu a final)
-2017 Fall,3,Sun Palace,5,4,0,1,21,8,12,,,RSSSF (nmi2017: Final Table),
-2017 Fall,4,Kanoa,6,2,1,3,10,9,7,,,RSSSF (nmi2017: Final Table),
-2017 Fall,5,Paire,6,1,1,4,4,16,4,,,RSSSF (nmi2017: Final Table),
-2017 Fall,6,Okadaya,6,1,0,5,7,17,3,,,RSSSF (nmi2017: Final Table),
+2017 Fall,3,Kanoa,6,2,1,3,10,9,7,,,RSSSF (nmi2017: Final Table),eliminado na semifinal
+2017 Fall,4,Okadaya,6,1,0,5,7,17,3,,,RSSSF (nmi2017: Final Table),eliminado na semifinal
+2017 Fall,5,Sun Palace,5,4,0,1,21,8,12,,,RSSSF (nmi2017: Final Table),eliminado nas quartas de final
+2017 Fall,6,Paire,6,1,1,4,4,16,4,,,RSSSF (nmi2017: Final Table),eliminado nas quartas de final
 2017 Fall,7,MP United,6,1,0,5,5,27,3,,,RSSSF (nmi2017: Final Table),
 2018 Spring,1,MP United,9,8,1,0,40,5,25,,campeao,RSSSF (nmi2018: Final Table),campeão (venceu a final)
 2018 Spring,2,Paire,9,4,1,4,23,22,13,,,RSSSF (nmi2018: Final Table),vice (perdeu a final)
-2018 Spring,3,Latte,8,6,2,0,29,9,20,,,RSSSF (nmi2018: Final Table),
-2018 Spring,4,Teen Ayuyu,9,3,3,3,12,18,12,,,RSSSF (nmi2018: Final Table),
-2018 Spring,5,Okadaya,9,3,1,5,11,19,10,,,RSSSF (nmi2018: Final Table),
-2018 Spring,6,Kanoa,8,0,2,6,11,37,2,,,RSSSF (nmi2018: Final Table),
+2018 Spring,3,Latte,8,6,2,0,29,9,20,,,RSSSF (nmi2018: Final Table),venceu a disputa do 3º lugar
+2018 Spring,4,Teen Ayuyu,9,3,3,3,12,18,12,,,RSSSF (nmi2018: Final Table),perdeu a disputa do 3º lugar
+2018 Spring,5,Okadaya,9,3,1,5,11,19,10,,,RSSSF (nmi2018: Final Table),eliminado nas quartas de final
+2018 Spring,6,Kanoa,8,0,2,6,11,37,2,,,RSSSF (nmi2018: Final Table),eliminado nas quartas de final
 2018 Spring,7,Winners & Pacific Eco.,8,0,2,6,12,28,2,,,RSSSF (nmi2018: Final Table),
 2018 Fall,1,Paire,2,2,0,0,13,1,6,,,RSSSF (nmi2018: Table at abandonment),
 2018 Fall,2,Latte,2,2,0,0,12,2,6,,,RSSSF (nmi2018: Table at abandonment),
@@ -104,11 +104,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2018 Fall,7,Matansa,2,0,0,2,1,15,0,,,RSSSF (nmi2018: Table at abandonment),
 2019 Spring,1,Teen Ayuyu,6,6,0,0,57,3,18,,campeao,RSSSF (nmi2019: Final Table),campeão (venceu a final)
 2019 Spring,2,The Old B Bank,6,3,0,3,13,9,9,,,RSSSF (nmi2019: Final Table),vice (perdeu a final)
-2019 Spring,3,Paire,6,5,0,1,27,8,15,,,RSSSF (nmi2019: Final Table),
-2019 Spring,4,Latte,6,3,0,3,22,12,9,,,RSSSF (nmi2019: Final Table),
-2019 Spring,5,Kanoa,6,2,1,3,16,30,7,,,RSSSF (nmi2019: Final Table),
-2019 Spring,6,KFAS,6,1,1,4,16,44,4,,,RSSSF (nmi2019: Final Table),
-2019 Spring,7,Matansa,6,0,0,6,7,52,0,,,RSSSF (nmi2019: Final Table),
+2019 Spring,3,Latte,6,3,0,3,22,12,9,,,RSSSF (nmi2019: Final Table),venceu a disputa do 3º lugar
+2019 Spring,4,Paire,6,5,0,1,27,8,15,,,RSSSF (nmi2019: Final Table),perdeu a disputa do 3º lugar
+2019 Spring,5,Kanoa,6,2,1,3,16,30,7,,,RSSSF (nmi2019: Final Table),eliminado nas quartas de final
+2019 Spring,6,KFAS,6,1,1,4,16,44,4,,,RSSSF (nmi2019: Final Table),eliminado nas quartas de final
+2019 Spring,7,Matansa,6,0,0,6,7,52,0,,,RSSSF (nmi2019: Final Table),eliminado nas quartas de final
 2019 Fall,1,All Blue,8,7,1,0,33,9,22,,campeao,RSSSF (nmi2019: Final Table),
 2019 Fall,2,Paire,8,5,1,2,33,14,16,,,RSSSF (nmi2019: Final Table),
 2019 Fall,3,Latte,8,5,0,3,33,23,15,,,RSSSF (nmi2019: Final Table),
@@ -148,18 +148,18 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023 Fall,2,Kanoa,,,,,,,,,,"Wikipédia (Kanoa FC: ""Runners-up: 2023 Fall""); sem os números",
 2024 Spring,1,Kanoa,8,6,2,0,,,20,,campeao,RSSSF (nmi2024: Final Table),campeão (venceu a final)
 2024 Spring,2,Matansa,8,3,3,2,,,12,,,RSSSF (nmi2024: Final Table),vice (perdeu a final)
-2024 Spring,3,MP United,8,4,3,1,,,15,,,RSSSF (nmi2024: Final Table),
-2024 Spring,4,Paire,8,2,0,6,,,6,,,RSSSF (nmi2024: Final Table),
+2024 Spring,3,MP United,8,4,3,1,,,15,,,RSSSF (nmi2024: Final Table),venceu a disputa do 3º lugar
+2024 Spring,4,Paire,8,2,0,6,,,6,,,RSSSF (nmi2024: Final Table),perdeu a disputa do 3º lugar
 2024 Spring,5,Marianas Development Team,8,1,0,7,,,3,,,RSSSF (nmi2024: Final Table),
 2024 Fall,1,Matansa,6,6,0,0,25,5,18,,campeao,RSSSF (nmi2024: Final Table),campeão (venceu a final)
 2024 Fall,2,Kanoa,6,4,0,2,21,6,12,,,RSSSF (nmi2024: Final Table),vice (perdeu a final)
-2024 Fall,3,MP United,6,2,0,4,14,19,6,,,RSSSF (nmi2024: Final Table),
-2024 Fall,4,Marianas Development Team,6,0,0,6,0,30,0,,,RSSSF (nmi2024: Final Table),
+2024 Fall,3,MP United,6,2,0,4,14,19,6,,,RSSSF (nmi2024: Final Table),venceu a disputa do 3º lugar
+2024 Fall,4,Marianas Development Team,6,0,0,6,0,30,0,,,RSSSF (nmi2024: Final Table),perdeu a disputa do 3º lugar
 2025 Spring,1,Kanoa,8,8,0,0,34,3,24,,campeao,RSSSF (nmi2025: Final Table),campeão (venceu a final)
 2025 Spring,2,MP United,8,4,0,4,22,20,12,,,RSSSF (nmi2025: Final Table),vice (perdeu a final)
-2025 Spring,3,Matansa,8,6,0,2,33,11,18,,,RSSSF (nmi2025: Final Table),
-2025 Spring,4,Marianas Development Team,8,1,1,6,5,28,4,,,RSSSF (nmi2025: Final Table),
-2025 Spring,5,Marianas Development Team 2,8,0,1,7,3,35,1,,,RSSSF (nmi2025: Final Table),
+2025 Spring,3,Matansa,8,6,0,2,33,11,18,,,RSSSF (nmi2025: Final Table),venceu a disputa do 3º lugar
+2025 Spring,4,Marianas Development Team,8,1,1,6,5,28,4,,,RSSSF (nmi2025: Final Table),perdeu a disputa do 3º lugar
+2025 Spring,5,Marianas Development Team 2,8,0,1,7,3,35,1,,,RSSSF (nmi2025: Final Table),eliminado na rodada preliminar
 2025 Fall,1,Kanoa,9,8,0,1,44,10,24,,campeao,RSSSF (nmi2025: Final Table),
 2025 Fall,2,MP United,9,7,0,2,39,14,21,,,RSSSF (nmi2025: Final Table),
 2025 Fall,3,Marianas Development Team,9,3,0,6,22,36,9,,,RSSSF (nmi2025: Final Table),

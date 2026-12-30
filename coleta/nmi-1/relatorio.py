@@ -64,9 +64,11 @@ Development Team") e o Marianas Development Team 2. Homônimos com a cidade: All
 **Regras:** placar oficial (o da "skunk rule" de 2021 em diante); jogo dado com o placar dado (`awd`); W.O. sem o
 placar dado como `wo_m`/`wo_v`; vitória sem placar conhecido como `vit_m`/`vit_v` e empate sem placar como `emp` (a regra
 da Oceania de 23/12/2026); "-" e "n/p" (não jogado ou sem resultado) fora dos jogos, na observação. Datas da RSSSF (a
-data incerta fica com a nota; o ano é o da edição, e nas que cruzam o ano, julho a dezembro no ano de início). O mando é
+data incerta fica com a nota: o dia com "?" com "data incerta (a página: 09/09?)", D-246; o ano é o da edição, e nas que cruzam o ano, julho a dezembro no ano de início). O mando é
 o da lista da RSSSF (a liga joga num campo só por vez). Classificação: a tabela final da RSSSF (ou a do abandono, ou a
-última que houver), com o campeão e o vice (o finalista) em cima e os outros na ordem da tabela, como no aus-1; os
+última que houver), com o campeão e o vice (o finalista) em cima, depois a fase alcançada no playoff (D-02, D-263: o 3º
+e o 4º pela disputa do 3º lugar; os perdedores da semifinal, das quartas e da rodada preliminar, cada um na ordem da
+tabela) e os outros na ordem da tabela, como no aus-1; os
 números são os da fase regular; 2008 Fall e 2023 Spring pelo playoff, sem os números; 2011 só com o campeão. Pontos por
 vitória: 3. Artilheiro: o publicado (RSSSF ou Wikipédia).
 

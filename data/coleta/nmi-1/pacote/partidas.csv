@@ -31,9 +31,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0008,2007,Liga,,4,2007-08-26,,Wild Bill's,KFAS,2,3,,,,,,,RSSSF,nmarianas07b,,
 2007-0009,2007,Liga,,5,2007-09-02,,Bangladeshi SC,Wild Bill's,3,3,,,,,,,RSSSF,nmarianas07b,,
 2007-0010,2007,Liga,,5,2007-09-02,,KFAS,MP United,4,1,,,,,,,RSSSF,nmarianas07b,,
-2007-0011,2007,Semifinal,,,2007-09-09,,Inter Godfather's,Bangladeshi SC,6,1,,,,,,,RSSSF,nmarianas07b,,"data incerta na RSSSF: ""[Sep 9?]"""
-2007-0012,2007,Semifinal,,,2007-09-09,,KFAS,Wild Bill's,,,,,vit_m,,,,RSSSF,nmarianas07b,,"vitória do KFAS sem placar conhecido (a RSSSF diz só ""bt""); data incerta na RSSSF: ""[Sep 9?]"""
-2007-0013,2007,Disputa do 3º lugar,,,2007-09-16,,Wild Bill's,Bangladeshi SC,2,1,,,,,,,RSSSF,nmarianas07b,,"data incerta na RSSSF: ""[Sep 16?]"""
+2007-0011,2007,Semifinal,,,2007-09-09,,Inter Godfather's,Bangladeshi SC,6,1,,,,,,,RSSSF,nmarianas07b,,data incerta (a página: 09/09?)
+2007-0012,2007,Semifinal,,,2007-09-09,,KFAS,Wild Bill's,,,,,vit_m,,,,RSSSF,nmarianas07b,,"vitória do KFAS sem placar conhecido (a RSSSF diz só ""bt""); data incerta (a página: 09/09?)"
+2007-0013,2007,Disputa do 3º lugar,,,2007-09-16,,Wild Bill's,Bangladeshi SC,2,1,,,,,,,RSSSF,nmarianas07b,,data incerta (a página: 16/09?)
 2007-0014,2007,Final,,,2007-09-16,,Inter Godfather's,KFAS,3,1,,,,,,,RSSSF,nmarianas07b,,
 2008-spring-0001,2008 Spring,Liga,,1,2008-01-19,,Inter Godfather's,KFAS,3,6,,,,,,,RSSSF,nmarianas08,,
 2008-spring-0002,2008 Spring,Liga,,1,2008-01-19,,Wild Bill's,Multinational FC,1,3,,,,,,,RSSSF,nmarianas08,,
@@ -64,7 +64,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-fall-0001,2008 Fall,Semifinal,,,,,Inter Godfather's,Multinational FC,1,0,,,,,,,RSSSF,nmarianas08,,
 2008-fall-0002,2008 Fall,Semifinal,,,,,Wild Bill's,MP United,1,2,,,,,,,RSSSF,nmarianas08,,
 2008-fall-0003,2008 Fall,Disputa do 3º lugar,,,,,Wild Bill's,Multinational FC,2,0,,,,,,,RSSSF,nmarianas08,,
-2008-fall-0004,2008 Fall,Final,,,2008-11-23,,Inter Godfather's,MP United,1,1,5,4,,,,,RSSSF,nmarianas08,,"data incerta na RSSSF: ""[Nov 23?]""; Inter Godfather's venceu nos pênaltis por 5-4"
+2008-fall-0004,2008 Fall,Final,,,2008-11-23,,Inter Godfather's,MP United,1,1,5,4,,,,,RSSSF,nmarianas08,,data incerta (a página: 23/11?); Inter Godfather's venceu nos pênaltis por 5-4
 2009-0001,2009,Liga,,1,2009-06-07,,Matansa,MP United,7,4,,,,,,,RSSSF,nmarianas09,,
 2009-0002,2009,Liga,,1,2009-06-07,,Korean FA Juniors,KFAS,3,2,,,,,,,RSSSF,nmarianas09,,
 2009-0003,2009,Liga,,1,2009-06-07,,Inter Godfather's,Remington,3,3,,,,,,,RSSSF,nmarianas09,,
@@ -154,8 +154,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0009,2011,Liga,,4,2011-03-31,,Paire,Baek Du San,4,1,,,,,,,RSSSF,nmarianas2011,,
 2011-0010,2011,Liga,,4,,,KFAS,Inter Godfather's,,,,,emp,,,,RSSSF,nmarianas2011,,"empate sem placar conhecido (a RSSSF diz só ""drw""); sem data na RSSSF (""[dates?]"")"
 2011-0011,2011,Liga,,4,,,Wild Bill's,MP United,,,,,vit_v,,,,RSSSF,nmarianas2011,,"vitória do MP United sem placar conhecido (a RSSSF diz só ""lt""); sem data na RSSSF (""[dates?]"")"
-2011-0012,2011,Liga,,5,2011-04-17,,MP United,Inter Godfather's,3,3,,,,,,,RSSSF,nmarianas2011,,"data incerta na RSSSF: ""[Apr 17?]"""
-2011-0013,2011,Liga,,5,2011-04-17,,Baek Du San,Wild Bill's,2,1,,,,,,,RSSSF,nmarianas2011,,"data incerta na RSSSF: ""[Apr 17?]"""
+2011-0012,2011,Liga,,5,2011-04-17,,MP United,Inter Godfather's,3,3,,,,,,,RSSSF,nmarianas2011,,data incerta (a página: 17/04?)
+2011-0013,2011,Liga,,5,2011-04-17,,Baek Du San,Wild Bill's,2,1,,,,,,,RSSSF,nmarianas2011,,data incerta (a página: 17/04?)
 2011-0014,2011,Liga,,1,2011-04-21,,MP United,Baek Du San,8,0,,,,,,,RSSSF,nmarianas2011,,
 2011-0015,2011,Liga,,5,2011-04-21,,Paire,KFAS,1,2,,,,,,,RSSSF,nmarianas2011,,
 2011-0016,2011,Liga,,6,2011-04-24,,Baek Du San,MP United,0,8,,,,,,,RSSSF,nmarianas2011,,
@@ -425,13 +425,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-fall-0006,2018 Fall,Liga,,2,2018-10-21,,Kanoa,The Old B Bank,2,0,,,,,,,RSSSF,nmi2018,,
 2019-spring-0001,2019 Spring,Liga,,1,2019-03-03,,Paire,Matansa,6,0,,,,,,,RSSSF,nmi2019,,
 2019-spring-0002,2019 Spring,Liga,,1,2019-03-03,,Latte,KFAS,8,0,,,,,,,RSSSF,nmi2019,,
-2019-spring-0003,2019 Spring,Liga,,1,2019-03-07,,Kanoa,The Old B Bank,,,,,vit_m,,,,RSSSF,nmi2019,,"vitória do Kanoa sem placar conhecido (a RSSSF diz só ""bt""); data incerta na RSSSF: ""[Mar 7?]"""
+2019-spring-0003,2019 Spring,Liga,,1,2019-03-07,,Kanoa,The Old B Bank,,,,,vit_m,,,,RSSSF,nmi2019,,"vitória do Kanoa sem placar conhecido (a RSSSF diz só ""bt""); data incerta (a página: 07/03?)"
 2019-spring-0004,2019 Spring,Liga,,2,2019-03-10,,Paire,The Old B Bank,2,1,,,,,,,RSSSF,nmi2019,,
 2019-spring-0005,2019 Spring,Liga,,2,2019-03-10,,Latte,Matansa,7,1,,,,,,,RSSSF,nmi2019,,
 2019-spring-0006,2019 Spring,Liga,,2,2019-03-10,,Teen Ayuyu,Kanoa,11,0,,,,,,,RSSSF,nmi2019,,
 2019-spring-0007,2019 Spring,Liga,,3,2019-03-17,,Teen Ayuyu,The Old B Bank,4,0,,,,,,,RSSSF,nmi2019,,
 2019-spring-0008,2019 Spring,Liga,,3,2019-03-17,,Latte,Kanoa,5,2,,,,,,,RSSSF,nmi2019,,
-2019-spring-0009,2019 Spring,Liga,,3,2019-03-21,,Paire,KFAS,10,0,,,,,,,RSSSF,nmi2019,,"data incerta na RSSSF: ""[Mar 21?]"""
+2019-spring-0009,2019 Spring,Liga,,3,2019-03-21,,Paire,KFAS,10,0,,,,,,,RSSSF,nmi2019,,data incerta (a página: 21/03?)
 2019-spring-0010,2019 Spring,Liga,,4,2019-03-24,,KFAS,Kanoa,5,5,,,,,,,RSSSF,nmi2019,,
 2019-spring-0011,2019 Spring,Liga,,4,2019-03-24,,Teen Ayuyu,Latte,2,1,,,,,,,RSSSF,nmi2019,,
 2019-spring-0012,2019 Spring,Liga,,4,2019-03-28,,The Old B Bank,Matansa,3,0,,,awd,,,,RSSSF,nmi2019,,"W.O. (RSSSF: ""awarded 3-0, Matansa forfeited"")"

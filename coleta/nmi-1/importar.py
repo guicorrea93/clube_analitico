@@ -10,7 +10,9 @@
   wo_m, wo_v, awd); os "-" e "n/p" ficam fora (na observação). Os playoffs são fases da edição (decisão do Guilherme):
   quartas, semifinal, 3º lugar, final; 2014 Fall com a M-League Cup; 2022 Fall com os "jogos finais".
 - Classificação: a tabela final da RSSSF (ou a do abandono, ou a última que houver: CLASSIFICACAO), com o campeão e o
-  vice (o finalista) em cima e os outros na ordem da tabela, como no aus-1; os números são os da fase regular. 2011 só
+  vice (o finalista) em cima, depois a fase alcançada no playoff (D-02, D-263: o 3º e o 4º pela disputa do 3º lugar; os
+  perdedores da semifinal, os das quartas e os da rodada preliminar, cada um na ordem da tabela) e os outros na ordem da
+  tabela, como no aus-1; os números são os da fase regular. 2011 só
   com o campeão (o carregador põe o campeão em 1º).
 - Conferência: a tabela calculada dos jogos x a da RSSSF; a tabela e a matriz da Wikipédia x a RSSSF; o campeão do ogol
   (só o campeão: as edições do ogol não têm jogos).
@@ -109,6 +111,39 @@ def _final(jogos: list[dict], fase: str) -> tuple[str | None, str | None]:
     return (j["mandante"], j["visitante"]) if m_ganhou else (j["visitante"], j["mandante"])
 
 
+def _perdedor(j: dict) -> str | None:
+    """O perdedor do jogo único do mata-mata (pelo placar, pelos pênaltis ou pelo código do resultado sem placar)."""
+    if j["gm"] is not None and j["gm"] != j["gv"]:
+        m_ganhou = j["gm"] > j["gv"]
+    elif j["pm"] is not None:
+        m_ganhou = j["pm"] > j["pv"]
+    elif j["esp"] in ("vit_m", "wo_m", "vit_v", "wo_v"):
+        m_ganhou = j["esp"].endswith("_m")
+    else:
+        return None
+    return j["visitante"] if m_ganhou else j["mandante"]
+
+
+def _pelo_mata_mata(jogos: list[dict], topo: list[str], tabela: list[str], nota: dict) -> list[str]:
+    """A ordem depois do campeão e do vice pela fase alcançada no playoff (D-02, D-263, regra comum de 30/12/2026): o 3º e
+    o 4º pela disputa do 3º lugar; depois os perdedores da semifinal, os das quartas e os da rodada preliminar, cada
+    grupo na ordem da tabela da fase regular (uma tabela só, a última fase de liga que todos jogaram: D-268); os outros
+    seguem a tabela (no importar). Só os clubes da tabela; a nota de cada um vai em "nota"."""
+    saida = list(topo)
+    for fase, n in (("Disputa do 3º lugar", "3º"), ("Disputa do 5º lugar", "5º")):
+        g, p = _final(jogos, fase)
+        for c, txt in ((g, f"venceu a disputa do {n} lugar"), (p, f"perdeu a disputa do {n} lugar")):
+            if c and c not in saida and c in tabela:
+                saida.append(c)
+                nota[c] = txt
+    for fase in ("Semifinal", "Quartas de final", "Rodada preliminar"):
+        fora = {c for j in jogos if j["fase"] == fase and (c := _perdedor(j))}
+        for c in [c for c in tabela if c in fora and c not in saida]:
+            saida.append(c)
+            nota[c] = f"eliminado na {NOME_FASE_PT[fase]}" if fase != "Quartas de final" else "eliminado nas quartas de final"
+    return saida[len(topo):]
+
+
 def edicao(of: dict) -> dict:
     tp, camp = of["temporada"], of["campeao"]
     r = {"tp": tp, "of": of, "jogos": [], "clf": [], "pub": [], "fases": [], "difs": [], "obs": [], "conf": {},
@@ -153,6 +188,7 @@ def edicao(of: dict) -> dict:
     vice = perdeu if camp and ganhou == camp else None
     # a classificação
     ordem = []
+    nota_mm: dict[str, str] = {}   # a fase alcançada no playoff (_pelo_mata_mata)
     if tp in PELO_PLAYOFF:
         g3, p3 = _final(jogos, "Disputa do 3º lugar")
         ordem = [(c, None) for c in (camp, vice, g3, p3) if c]
@@ -167,7 +203,8 @@ def edicao(of: dict) -> dict:
         if not vice and camp and tp not in SEM_VICE:
             outros = [x["clube"] for x in linhas if x["clube"] != camp]
             vice = outros[0] if outros else None
-        topo = [c for c in (camp, vice) if c]
+        topo = [c for c in (camp, vice) if c] + _pelo_mata_mata(jogos, [c for c in (camp, vice) if c],
+                                                                [x["clube"] for x in linhas], nota_mm)
         ordem = [(x["clube"], x) for c in topo for x in linhas if x["clube"] == c] + \
                 [(x["clube"], x) for x in linhas if x["clube"] not in topo]
         r["pub_tabs"] = ([tab] if tab else []) + [t for t in tabs if t is not tab and t[0]["titulo"] in TABELAS_EXTRA.get(tp, [])]
@@ -181,6 +218,7 @@ def edicao(of: dict) -> dict:
         sit = "campeao" if c == camp else "rebaixado" if re.search(r"(?i)relegated", x.get("obs", "")) else ""
         obs = "campeão (venceu a final)" if c == camp and ganhou == camp else \
               "vice (perdeu a final)" if c == vice and ganhou == camp else ""
+        obs = obs or nota_mm.get(c, "")
         if tp in PELO_PLAYOFF:
             obs = {1: "campeão (venceu a final)", 2: "vice (perdeu a final)", 3: "venceu a disputa do 3º lugar",
                    4: "perdeu a disputa do 3º lugar"}.get(i, "")
@@ -414,7 +452,9 @@ def main() -> None:
                          "criterio": "pontos, saldo de gols, gols pró" if tipo == "liga" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         # pela fase e pela data; o jogo sem data fica onde a página o põe (depois do jogo de cima)
-        jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE.index(j["fase"]), j["data"] or j["ordem"][0], j["ordem"][1]))
+        jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE.index(j["fase"]),
+                                                   (j["data_ordem"] if "data_ordem" in j else j["data"]) or j["ordem"][0],
+                                                   j["ordem"][1]))
         base = tp.replace("/", "").replace(" ", "-").lower()
         for k, j in enumerate(jogos, 1):
             pid = f"{base}-{k:04d}"
