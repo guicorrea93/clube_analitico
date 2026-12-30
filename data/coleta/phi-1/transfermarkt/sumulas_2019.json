@@ -1,0 +1,641 @@
+{
+"3472000": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Mike Ott",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "OJ Porteria",
+"minuto": 11,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kainoa Bailey",
+"minuto": 49,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Manuel Ott",
+"minuto": 84,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3472002": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Jayson Panhay",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Jose Montelibano",
+"minuto": 15,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "David Pusing",
+"minuto": 57,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Yannick Tuason",
+"minuto": 76,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3472001": {
+"placar": "0:0",
+"gols": [],
+"cartoes": []
+},
+"3471997": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Ibrahima N'Dour",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jose Montelibano",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jeremy Theuer",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"3471998": {
+"placar": "0:6",
+"gols": [
+{
+"lado": "v",
+"jogador": "Bienve Marañón",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Bienve Marañón",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Robert Lopez Mendy",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Bienve Marañón",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Mike Ott",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Robert Lopez Mendy",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "JRV Malayo",
+"minuto": 51,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3471999": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Kenshiro Daniels",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Mar Diano",
+"minuto": 46,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Christian Rontini",
+"minuto": 65,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Simen Lyngbø",
+"minuto": 68,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Marwin Angeles",
+"minuto": 85,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3471994": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Jarvey Gayoso",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mathew Custodio",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Christian Rontini",
+"minuto": 43,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kenry Balobo",
+"minuto": 45,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Louie Polinag",
+"minuto": 45,
+"acrescimo": 1,
+"cor": "amarelo"
+}
+]
+},
+"3471995": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Jovin Bedic",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jesus Melliza",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Simone Rota",
+"minuto": 47,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3471996": {
+"placar": "0:10",
+"gols": [
+{
+"lado": "v",
+"jogador": "Mike Ott",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Bienve Marañón",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Stephan Schröck",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "OJ Porteria",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Robert Lopez Mendy",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Robert Lopez Mendy",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Robert Lopez Mendy",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "OJ Porteria",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Mike Ott",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "OJ Porteria",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Gary Epesso",
+"minuto": 20,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Jerry Barbaso",
+"minuto": 30,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Jeremy Theuer",
+"minuto": 84,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3472003": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Jayson Panhay",
+"minuto": 41,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Nimrod Balabat",
+"minuto": 57,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3472004": {
+"placar": "0:5",
+"gols": [
+{
+"lado": "v",
+"jogador": "Jarvey Gayoso",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Yrick Gallantes",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Chima Uzoka",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Chima Uzoka",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jarvey Gayoso",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Melvic Pitogo",
+"minuto": 10,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Troy Limbo",
+"minuto": 29,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "MJ Libre",
+"minuto": 64,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Lance Ocampo",
+"minuto": 87,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Anton del Rosario",
+"minuto": 87,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3472005": {
+"placar": "7:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Mike Ott",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ibrahima N'Dour",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Takashi Odawara",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mike Ott",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Bienve Marañón",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Bienve Marañón",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "OJ Porteria",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Bienve Marañón",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"3472006": {
+"placar": "0:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Carlo Dorin",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jarvey Gayoso",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Ruben Doctora",
+"minuto": 31,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Simen Lyngbø",
+"minuto": 82,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3472007": {
+"placar": "0:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Jon Nebreja",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jim Ashley Flores",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Stephen Appiah",
+"minuto": 86,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3472008": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Kenshiro Daniels",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Carlyle Mitchell",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Manuel Ott",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Angélo Marasigan",
+"minuto": 49,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Dylan De Bruycker",
+"minuto": 62,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Hikaru Minegishi",
+"minuto": 75,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+}
+}

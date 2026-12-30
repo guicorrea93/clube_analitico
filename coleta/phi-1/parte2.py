@@ -125,6 +125,7 @@ def edicao(of: dict, I) -> dict:
     r["esperados_total"] = (esperados + sum(1 for j in r["jogos"] if j["fase"] != liga_f["fase"])) if esperados else None
     I.mando_ogol_wiki(r, r["jogos"], F.ogol(tp), tp)
     I.conferir(r["jogos"], F.ogol(tp), "ogol", r)
+    I.conferir(r["jogos"], F.transfermarkt(tp), "transfermarkt", r)
     I.conf_wiki(r, r["jogos"], tp)
     I.conf_tabela_wiki(r, tab, F.wiki_tabela(tp))
     I.autores_todos(r["jogos"])
@@ -265,6 +266,7 @@ def edicao_acumulada(of: dict, I) -> dict:
     r["esperados"], r["n_conf"], r["esperados_total"] = esperados, n_conf, esperados
     I.mando_ogol_wiki(r, r["jogos"], F.ogol(tp), tp)
     I.conferir(r["jogos"], F.ogol(tp), "ogol", r)
+    I.conferir(r["jogos"], F.transfermarkt(tp), "transfermarkt", r)
     I.conf_wiki(r, r["jogos"], tp)
     # as tabelas da Wikipédia (a fase regular e as finais dos dois grupos) x a tabela da RSSSF do mesmo clube com o mesmo
     # número de jogos

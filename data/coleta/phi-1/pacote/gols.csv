@@ -4,3 +4,1793 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0118,United City,Iain Ramsay,27,,normal,RSSSF
 2017-0118,United City,Iain Ramsay,61,,normal,RSSSF
 2017-0118,Global Cebu,Daryl Roberts,89,,normal,RSSSF
+2020-0001,United City,Mike Ott,25,,normal,transfermarkt
+2020-0002,Kaya-Iloilo,Jayson Panhay,30,,normal,transfermarkt
+2020-0003,Stallion Laguna,Ibrahima N'Dour,28,,normal,transfermarkt
+2020-0003,Maharlika,Jose Montelibano,53,,normal,transfermarkt
+2020-0003,Maharlika,Jeremy Theuer,75,,normal,transfermarkt
+2020-0004,United City,Bienve Marañón,12,,normal,transfermarkt
+2020-0004,United City,Bienve Marañón,25,,normal,transfermarkt
+2020-0004,United City,Robert Lopez Mendy,38,,normal,transfermarkt
+2020-0004,United City,Bienve Marañón,44,,penalti,transfermarkt
+2020-0004,United City,Mike Ott,52,,penalti,transfermarkt
+2020-0004,United City,Robert Lopez Mendy,59,,normal,transfermarkt
+2020-0005,Kaya-Iloilo,Kenshiro Daniels,15,,normal,transfermarkt
+2020-0006,Azkals Development Team,Jarvey Gayoso,73,,normal,transfermarkt
+2020-0006,Azkals Development Team,Mathew Custodio,81,,normal,transfermarkt
+2020-0007,Kaya-Iloilo,Jovin Bedic,10,,normal,transfermarkt
+2020-0007,Stallion Laguna,Jesus Melliza,80,,normal,transfermarkt
+2020-0008,United City,Mike Ott,16,,normal,transfermarkt
+2020-0008,United City,Bienve Marañón,19,,normal,transfermarkt
+2020-0008,United City,Stephan Schröck,33,,normal,transfermarkt
+2020-0008,United City,OJ Porteria,39,,normal,transfermarkt
+2020-0008,United City,Robert Lopez Mendy,49,,normal,transfermarkt
+2020-0008,United City,Robert Lopez Mendy,57,,normal,transfermarkt
+2020-0008,United City,Robert Lopez Mendy,63,,normal,transfermarkt
+2020-0008,United City,OJ Porteria,71,,penalti,transfermarkt
+2020-0008,United City,Mike Ott,73,,normal,transfermarkt
+2020-0008,United City,OJ Porteria,75,,normal,transfermarkt
+2020-0010,Azkals Development Team,Jarvey Gayoso,61,,penalti,transfermarkt
+2020-0010,Azkals Development Team,Yrick Gallantes,65,,normal,transfermarkt
+2020-0010,Azkals Development Team,Chima Uzoka,76,,normal,transfermarkt
+2020-0010,Azkals Development Team,Chima Uzoka,90,,normal,transfermarkt
+2020-0010,Azkals Development Team,Jarvey Gayoso,90,2,normal,transfermarkt
+2020-0011,United City,Mike Ott,6,,normal,transfermarkt
+2020-0011,Stallion Laguna,Ibrahima N'Dour,12,,normal,transfermarkt
+2020-0011,United City,Takashi Odawara,25,,normal,transfermarkt
+2020-0011,United City,Mike Ott,54,,normal,transfermarkt
+2020-0011,United City,Bienve Marañón,58,,normal,transfermarkt
+2020-0011,United City,Bienve Marañón,66,,normal,transfermarkt
+2020-0011,United City,OJ Porteria,71,,normal,transfermarkt
+2020-0011,United City,Bienve Marañón,74,,normal,transfermarkt
+2020-0012,Azkals Development Team,Carlo Dorin,52,,normal,transfermarkt
+2020-0012,Azkals Development Team,Jarvey Gayoso,61,,penalti,transfermarkt
+2020-0013,Mendiola 1991,Jon Nebreja,25,,normal,transfermarkt
+2020-0013,Mendiola 1991,Jim Ashley Flores,90,,normal,transfermarkt
+2020-0014,Kaya-Iloilo,Kenshiro Daniels,15,,normal,transfermarkt
+2020-0014,Kaya-Iloilo,Carlyle Mitchell,38,,normal,transfermarkt
+2020-0014,United City,Manuel Ott,83,,normal,transfermarkt
+202223-0001,Kaya-Iloilo,Eric Giganto,90,1,normal,transfermarkt
+202223-0002,United City,Curt Dizon,9,,normal,transfermarkt
+202223-0002,United City,Alan Robertson,25,,normal,transfermarkt
+202223-0002,United City,Mathew Custodio,36,,normal,transfermarkt
+202223-0002,United City,Kenshiro Daniels,48,,normal,transfermarkt
+202223-0002,United City,Pocholo Bugas,59,,normal,transfermarkt
+202223-0003,Stallion Laguna,Kainoa Bailey,48,,normal,transfermarkt
+202223-0003,Stallion Laguna,Leonardo Nogueira,87,,normal,transfermarkt
+202223-0004,Maharlika,Spencer Galasa,2,,normal,transfermarkt
+202223-0004,Stallion Laguna,Gabriel Silva,10,,normal,transfermarkt
+202223-0004,Stallion Laguna,Hamed Hajimehdi,38,,normal,transfermarkt
+202223-0005,United City,Kenshiro Daniels,5,,normal,transfermarkt
+202223-0005,United City,Ricardo Sendra,45,3,normal,transfermarkt
+202223-0005,United City,Simen Lyngbø,67,,normal,transfermarkt
+202223-0005,United City,Kenshiro Daniels,69,,normal,transfermarkt
+202223-0005,United City,Ivan Ouano,90,3,normal,transfermarkt
+202223-0006,Kaya-Iloilo,Jarvey Gayoso,55,,normal,transfermarkt
+202223-0006,Kaya-Iloilo,Daizo Horikoshi,86,,normal,transfermarkt
+202223-0006,Kaya-Iloilo,Daizo Horikoshi,90,2,normal,transfermarkt
+202223-0007,Azkals Development Team,Andres Aldeguer,22,,normal,transfermarkt
+202223-0007,Azkals Development Team,Dominic Tom,50,,normal,transfermarkt
+202223-0007,Azkals Development Team,Stephan Schröck,55,,normal,transfermarkt
+202223-0007,Azkals Development Team,Chester Pabualan,69,,normal,transfermarkt
+202223-0008,Mendiola 1991,Aron Altiche,21,,normal,transfermarkt
+202223-0008,Kaya-Iloilo,Jovin Bedic,40,,normal,transfermarkt
+202223-0008,Kaya-Iloilo,Eric Giganto,45,2,normal,transfermarkt
+202223-0008,Kaya-Iloilo,Jarvey Gayoso,55,,normal,transfermarkt
+202223-0008,Kaya-Iloilo,Jovin Bedic,75,,normal,transfermarkt
+202223-0008,Kaya-Iloilo,Daizo Horikoshi,89,,normal,transfermarkt
+202223-0008,Kaya-Iloilo,Jesus Melliza,90,2,normal,transfermarkt
+202223-0009,United City,Mark Hartmann,71,,normal,transfermarkt
+202223-0009,Cebu FC,JB Borlongan,88,,normal,transfermarkt
+202223-0010,Kaya-Iloilo,Jarvey Gayoso,13,,normal,transfermarkt
+202223-0010,Kaya-Iloilo,Carlyle Mitchell,41,,normal,transfermarkt
+202223-0010,Kaya-Iloilo,Jarvey Gayoso,79,,normal,transfermarkt
+202223-0010,Kaya-Iloilo,Jarvey Gayoso,81,,normal,transfermarkt
+202223-0010,Maharlika,Ojay Clarino,90,4,normal,transfermarkt
+202223-0011,Cebu FC,Mert Altınöz,18,,normal,transfermarkt
+202223-0011,Cebu FC,Chima Uzoka,27,,normal,transfermarkt
+202223-0011,Cebu FC,Chima Uzoka,43,,normal,transfermarkt
+202223-0011,Cebu FC,Arda Çınkır,52,,normal,transfermarkt
+202223-0011,Stallion Laguna,Finn McDaniel,65,,normal,transfermarkt
+202223-0011,Stallion Laguna,Abou Sy,71,,normal,transfermarkt
+202223-0011,Stallion Laguna,Bryan Ybañez,80,,normal,transfermarkt
+202223-0014,Kaya-Iloilo,Jarvey Gayoso,38,,normal,transfermarkt
+202223-0014,Kaya-Iloilo,Jovin Bedic,41,,normal,transfermarkt
+202223-0014,Kaya-Iloilo,Daizo Horikoshi,64,,normal,transfermarkt
+202223-0015,Mendiola 1991,Jim Ashley Flores,90,,normal,transfermarkt
+202223-0016,United City,Kenshiro Daniels,11,,normal,transfermarkt
+202223-0016,United City,Amirbek Dzhuraboev,51,,normal,transfermarkt
+202223-0016,United City,Ricardo Sendra,64,,normal,transfermarkt
+202223-0016,United City,Mark Hartmann,72,,normal,transfermarkt
+202223-0016,Stallion Laguna,Jo Bedia,81,,normal,transfermarkt
+202223-0016,Stallion Laguna,Alan Robertson,88,,contra,transfermarkt
+202223-0017,Maharlika,Jelo Facturanan,2,,normal,transfermarkt
+202223-0017,Cebu FC,Chima Uzoka,27,,normal,transfermarkt
+202223-0017,Cebu FC,Arda Çınkır,31,,normal,transfermarkt
+202223-0017,Cebu FC,Chima Uzoka,57,,normal,transfermarkt
+202223-0017,Cebu FC,Mert Altınöz,64,,normal,transfermarkt
+202223-0017,Cebu FC,Marius Koré,87,,normal,transfermarkt
+202223-0018,Cebu FC,Arda Çınkır,5,,normal,transfermarkt
+202223-0018,Cebu FC,Jason Cordova,18,,normal,transfermarkt
+202223-0018,Cebu FC,Arda Çınkır,21,,normal,transfermarkt
+202223-0018,Cebu FC,Arda Çınkır,23,,normal,transfermarkt
+202223-0018,Cebu FC,Chima Uzoka,34,,normal,transfermarkt
+202223-0018,Cebu FC,Arda Çınkır,36,,normal,transfermarkt
+202223-0018,Cebu FC,Ren Okuda,50,,normal,transfermarkt
+202223-0018,Mendiola 1991,Junior Ngong Sam,67,,normal,transfermarkt
+202223-0019,United City,Pocholo Bugas,57,,normal,transfermarkt
+202223-0019,United City,Hikaru Minegishi,87,,normal,transfermarkt
+202223-0020,Cebu FC,Arda Çınkır,4,,normal,transfermarkt
+202223-0021,Kaya-Iloilo,Daizo Horikoshi,5,,normal,transfermarkt
+202223-0021,Kaya-Iloilo,Eric Giganto,35,,normal,transfermarkt
+202223-0021,Kaya-Iloilo,Marco Casambre,43,,normal,transfermarkt
+202223-0021,Maharlika,Spencer Galasa,79,,normal,transfermarkt
+202223-0021,Kaya-Iloilo,Eric Giganto,89,,normal,transfermarkt
+202223-0022,Stallion Laguna,Abou Sy,31,,normal,transfermarkt
+202223-0022,Stallion Laguna,Abou Sy,73,,normal,transfermarkt
+202223-0023,Cebu FC,Chima Uzoka,17,,normal,transfermarkt
+202223-0023,Cebu FC,JB Borlongan,37,,normal,transfermarkt
+202223-0023,Mendiola 1991,Junior Ngong Sam,45,2,penalti,transfermarkt
+202223-0023,Cebu FC,Daniel Gadia,52,,normal,transfermarkt
+202223-0023,Mendiola 1991,Jimson Crestal,65,,normal,transfermarkt
+202223-0023,Cebu FC,Chima Uzoka,81,,normal,transfermarkt
+202223-0023,Cebu FC,Roberto Corsame,86,,normal,transfermarkt
+202223-0023,Cebu FC,Roberto Corsame,90,,normal,transfermarkt
+202223-0024,Azkals Development Team,Stephan Schröck,66,,normal,transfermarkt
+202223-0024,Azkals Development Team,Jaime Rosquillo,89,,normal,transfermarkt
+202223-0024,Azkals Development Team,Ealhwine Dalam,90,1,normal,transfermarkt
+202223-0025,Kaya-Iloilo,Robert Lopez Mendy,28,,normal,transfermarkt
+202223-0026,United City,Hikaru Minegishi,40,,normal,transfermarkt
+202223-0027,Stallion Laguna,Finn McDaniel,9,,normal,transfermarkt
+202223-0027,Stallion Laguna,Finn McDaniel,12,,normal,transfermarkt
+202223-0027,Stallion Laguna,Kouichi Belgira,25,,normal,transfermarkt
+202223-0027,Stallion Laguna,Juan Trujillo,41,,normal,transfermarkt
+202223-0028,United City,Alan Robertson,45,5,normal,transfermarkt
+202223-0028,United City,Ricardo Sendra,73,,normal,transfermarkt
+202223-0029,Stallion Laguna,Leonardo Nogueira,35,,normal,transfermarkt
+202223-0029,Stallion Laguna,Finn McDaniel,54,,normal,transfermarkt
+202223-0029,Stallion Laguna,Leonardo Nogueira,66,,normal,transfermarkt
+202223-0029,Stallion Laguna,Rafa Nogueda,76,,normal,transfermarkt
+202223-0030,Kaya-Iloilo,Robert Lopez Mendy,18,,normal,transfermarkt
+202223-0030,Cebu FC,Mert Altınöz,33,,normal,transfermarkt
+202223-0030,Cebu FC,Mert Altınöz,46,,normal,transfermarkt
+202223-0030,Cebu FC,Arda Çınkır,50,,normal,transfermarkt
+202223-0030,Kaya-Iloilo,Robert Lopez Mendy,83,,normal,transfermarkt
+202223-0031,United City,Ricardo Sendra,3,,normal,transfermarkt
+202223-0031,United City,Ricardo Sendra,4,,normal,transfermarkt
+202223-0031,Cebu FC,Marius Koré,13,,normal,transfermarkt
+202223-0031,Cebu FC,JB Borlongan,22,,normal,transfermarkt
+202223-0031,Cebu FC,Mert Altınöz,65,,normal,transfermarkt
+202223-0031,United City,Mark Hartmann,78,,normal,transfermarkt
+202223-0032,Maharlika,Spencer Galasa,67,,normal,transfermarkt
+202223-0032,Azkals Development Team,Jacob Maniti,82,,penalti,transfermarkt
+202223-0033,Kaya-Iloilo,Robert Lopez Mendy,2,,normal,transfermarkt
+202223-0033,Kaya-Iloilo,Audie Menzi,21,,normal,transfermarkt
+202223-0033,Kaya-Iloilo,Daizo Horikoshi,30,,normal,transfermarkt
+202223-0033,Kaya-Iloilo,Eric Giganto,55,,normal,transfermarkt
+202223-0033,Kaya-Iloilo,Robert Lopez Mendy,63,,penalti,transfermarkt
+202223-0033,Kaya-Iloilo,Ryo Fujii,67,,normal,transfermarkt
+202223-0033,Kaya-Iloilo,Jesus Melliza,84,,normal,transfermarkt
+202223-0034,United City,Mark Hartmann,36,,normal,transfermarkt
+202223-0034,United City,Curt Dizon,50,,normal,transfermarkt
+202223-0034,Azkals Development Team,Dov Cariño,59,,normal,transfermarkt
+202223-0034,Azkals Development Team,Jacob Maniti,77,,penalti,transfermarkt
+202223-0035,Kaya-Iloilo,Daizo Horikoshi,8,,normal,transfermarkt
+202223-0035,Kaya-Iloilo,Jesus Melliza,21,,normal,transfermarkt
+202223-0035,Stallion Laguna,Kouichi Belgira,41,,normal,transfermarkt
+202223-0037,United City,Kenshiro Daniels,20,,normal,transfermarkt
+202223-0038,Azkals Development Team,Jaime Rosquillo,16,,normal,transfermarkt
+202223-0038,Azkals Development Team,Richard Talaroc,52,,contra,transfermarkt
+202223-0038,Azkals Development Team,Noti Nuñez,72,,normal,transfermarkt
+202223-0038,Mendiola 1991,Jim Ashley Flores,74,,normal,transfermarkt
+202223-0039,Mendiola 1991,Junior Ngong Sam,37,,normal,transfermarkt
+202223-0039,Mendiola 1991,Jim Ashley Flores,57,,normal,transfermarkt
+202223-0039,Mendiola 1991,Junior Ngong Sam,83,,normal,transfermarkt
+202223-0040,Kaya-Iloilo,Arnel Amita,35,,normal,transfermarkt
+202223-0040,United City,Kenshiro Daniels,45,2,penalti,transfermarkt
+202223-0040,Kaya-Iloilo,Jarvey Gayoso,78,,normal,transfermarkt
+202223-0041,Azkals Development Team,Dov Cariño,8,,normal,transfermarkt
+202223-0041,Stallion Laguna,Rafa Nogueda,47,,normal,transfermarkt
+202223-0041,Azkals Development Team,Dov Cariño,52,,normal,transfermarkt
+202223-0042,Cebu FC,Daniel Gadia,24,,normal,transfermarkt
+202223-0042,Kaya-Iloilo,Daizo Horikoshi,35,,normal,transfermarkt
+202223-0042,Cebu FC,Leaford Allen,45,5,normal,transfermarkt
+202223-0042,Cebu FC,Elijah Liao,55,,normal,transfermarkt
+202223-0042,Kaya-Iloilo,Daizo Horikoshi,61,,normal,transfermarkt
+202223-0043,Azkals Development Team,Dennis Chung,14,,normal,transfermarkt
+202223-0043,Maharlika,Ibrahima N'Dour,19,,normal,transfermarkt
+202223-0043,Azkals Development Team,Andres Aldeguer,45,1,normal,transfermarkt
+202223-0043,Azkals Development Team,Andres Aldeguer,72,,normal,transfermarkt
+202223-0043,Azkals Development Team,Patrick Grogg,83,,normal,transfermarkt
+202223-0044,Cebu FC,Roberto Corsame,34,,normal,transfermarkt
+202223-0044,Stallion Laguna,Miguel Mendoza,70,,normal,transfermarkt
+202223-0045,Kaya-Iloilo,Daizo Horikoshi,41,,normal,transfermarkt
+202223-0045,Kaya-Iloilo,Jesus Melliza,63,,normal,transfermarkt
+202223-0045,Kaya-Iloilo,Arnel Amita,64,,normal,transfermarkt
+202223-0045,Kaya-Iloilo,Dylan Nobiraki,77,,normal,transfermarkt
+202223-0046,Kaya-Iloilo,Daizo Horikoshi,16,,normal,transfermarkt
+202223-0046,Kaya-Iloilo,Dylan Nobiraki,45,,normal,transfermarkt
+202223-0046,Kaya-Iloilo,Jesus Melliza,49,,penalti,transfermarkt
+202223-0046,Kaya-Iloilo,Eric Giganto,68,,normal,transfermarkt
+202223-0046,Kaya-Iloilo,Tamon Horikoshi,82,,normal,transfermarkt
+202223-0047,Cebu FC,Rintaro Hama,20,,normal,transfermarkt
+202223-0047,Azkals Development Team,Gavin Muens,46,,normal,transfermarkt
+202223-0047,Cebu FC,Daniel Gadia,70,,normal,transfermarkt
+202223-0048,Maharlika,Zac Ford,30,,normal,transfermarkt
+202223-0049,Kaya-Iloilo,Jarvey Gayoso,4,,normal,transfermarkt
+202223-0049,Kaya-Iloilo,Mar Diano,13,,normal,transfermarkt
+202223-0049,Kaya-Iloilo,Arnel Amita,90,2,normal,transfermarkt
+202223-0050,Azkals Development Team,Andres Aldeguer,10,,normal,transfermarkt
+202223-0050,Kaya-Iloilo,Audie Menzi,29,,normal,transfermarkt
+202223-0050,Kaya-Iloilo,Jarvey Gayoso,46,,normal,transfermarkt
+202223-0050,Kaya-Iloilo,Arnel Amita,90,4,normal,transfermarkt
+202223-0051,Maharlika,David Basa,20,,normal,transfermarkt
+202223-0051,Cebu FC,Daniel Gadia,41,,normal,transfermarkt
+202223-0051,Cebu FC,Ivan Ouano,48,,normal,transfermarkt
+202223-0052,Cebu FC,Rintaro Hama,23,,normal,transfermarkt
+202223-0053,Cebu FC,Rintaro Hama,4,,normal,transfermarkt
+202223-0053,Cebu FC,Daniel Gadia,81,,normal,transfermarkt
+202223-0054,Cebu FC,Ivan Ouano,55,,normal,transfermarkt
+202223-0054,Cebu FC,Marius Koré,60,,normal,transfermarkt
+202223-0054,Mendiola 1991,Junior Ngong Sam,80,,normal,transfermarkt
+202223-0054,Cebu FC,Kintaro Miyagi,90,4,normal,transfermarkt
+202223-0055,Kaya-Iloilo,Jarvey Gayoso,18,,normal,transfermarkt
+202223-0055,Azkals Development Team,Andres Aldeguer,22,,normal,transfermarkt
+202223-0055,Kaya-Iloilo,Daizo Horikoshi,46,,normal,transfermarkt
+202223-0055,Kaya-Iloilo,Daizo Horikoshi,55,,normal,transfermarkt
+202223-0055,Azkals Development Team,Pocholo Bugas,69,,normal,transfermarkt
+202223-0056,Stallion Laguna,Kraig Bonanken,35,,normal,transfermarkt
+202223-0056,Stallion Laguna,Troy Limbo,40,,normal,transfermarkt
+202223-0056,Stallion Laguna,Finn McDaniel,89,,normal,transfermarkt
+202223-0057,Kaya-Iloilo,Daizo Horikoshi,7,,normal,transfermarkt
+202223-0057,Cebu FC,Elijah Liao,19,,normal,transfermarkt
+202223-0058,Stallion Laguna,Abraham Placito,4,,normal,transfermarkt
+202223-0058,Stallion Laguna,Rafa Nogueda,28,,normal,transfermarkt
+202223-0058,Stallion Laguna,Juan Trujillo,69,,normal,transfermarkt
+202223-0058,Stallion Laguna,Kraig Bonanken,75,,normal,transfermarkt
+202223-0058,Maharlika,Zac Ford,83,,normal,transfermarkt
+202223-0059,Kaya-Iloilo,Milad Behgandom,26,,normal,transfermarkt
+202223-0059,Kaya-Iloilo,Mar Diano,68,,normal,transfermarkt
+202223-0059,Kaya-Iloilo,Jesus Melliza,74,,normal,transfermarkt
+202223-0059,Kaya-Iloilo,Eric Giganto,80,,normal,transfermarkt
+202223-0059,Mendiola 1991,Junior Ngong Sam,83,,normal,transfermarkt
+202223-0059,Kaya-Iloilo,Jarvey Gayoso,88,,normal,transfermarkt
+202223-0059,Kaya-Iloilo,Eric Giganto,90,3,normal,transfermarkt
+202223-0060,Stallion Laguna,Abraham Placito,37,,normal,transfermarkt
+202223-0060,Stallion Laguna,Alen Angeles,56,,normal,transfermarkt
+202223-0061,Kaya-Iloilo,Dylan Nobiraki,12,,normal,transfermarkt
+202223-0061,Kaya-Iloilo,Tamon Horikoshi,27,,normal,transfermarkt
+202223-0061,Kaya-Iloilo,Fitch Arboleda,39,,normal,transfermarkt
+202223-0061,Kaya-Iloilo,Jovin Bedic,45,3,normal,transfermarkt
+202223-0061,Kaya-Iloilo,Daizo Horikoshi,61,,normal,transfermarkt
+202223-0061,Maharlika,Ibrahima N'Dour,71,,normal,transfermarkt
+202223-0063,Cebu FC,JB Borlongan,41,,normal,transfermarkt
+202223-0067,Kaya-Iloilo,Tamon Horikoshi,35,,normal,transfermarkt
+202223-0067,Stallion Laguna,Abraham Placito,58,,normal,transfermarkt
+202223-0067,Kaya-Iloilo,Jesus Melliza,65,,normal,transfermarkt
+202223-0067,Kaya-Iloilo,Jarvey Gayoso,84,,normal,transfermarkt
+202223-0069,Stallion Laguna,Jo Bedia,90,5,normal,transfermarkt
+202223-0072,Mendiola 1991,Jon Nebreja,26,,normal,transfermarkt
+202223-0072,Maharlika,Christian Jamon,41,,normal,transfermarkt
+202223-0072,Mendiola 1991,Theodore Travis,84,,normal,transfermarkt
+2024-0001,Manila Digger,Earl Piñero,21,,normal,transfermarkt
+2024-0001,Manila Digger,Eric Giganto,38,,normal,transfermarkt
+2024-0001,Philippine Army,John Robert Solen,39,,normal,transfermarkt
+2024-0001,Philippine Army,John Celiz,50,,normal,transfermarkt
+2024-0001,Manila Digger,Daiki Jahana,62,,normal,transfermarkt
+2024-0002,Cebu FC,Abou Sy,35,,normal,transfermarkt
+2024-0002,Cebu FC,Zamoranho Ho-A-Tham,44,,normal,transfermarkt
+2024-0002,Cebu FC,Abou Sy,49,,penalti,transfermarkt
+2024-0002,Cebu FC,Zamoranho Ho-A-Tham,60,,normal,transfermarkt
+2024-0003,Mendiola 1991,Amir Aningalan,10,,normal,transfermarkt
+2024-0003,Mendiola 1991,Sajjad Mohebi,43,,normal,transfermarkt
+2024-0003,Mendiola 1991,Sajjad Mohebi,64,,normal,transfermarkt
+2024-0003,Mendiola 1991,Hamed Hajimehdi,68,,normal,transfermarkt
+2024-0003,Mendiola 1991,Hiromasa Ishikawa,75,,normal,transfermarkt
+2024-0003,Mendiola 1991,Sajjad Mohebi,82,,normal,transfermarkt
+2024-0003,Mendiola 1991,Djohn Pusing,84,,normal,transfermarkt
+2024-0004,Maharlika,Victor Nkoa,12,,normal,transfermarkt
+2024-0004,Tuloy,John Jalique,53,,penalti,transfermarkt
+2024-0004,Maharlika,Victor Nkoa,58,,normal,transfermarkt
+2024-0004,Tuloy,John Jalique,66,,normal,transfermarkt
+2024-0004,Maharlika,Gab Abo,69,,normal,transfermarkt
+2024-0005,Stallion Laguna,Magson Dourado,7,,normal,transfermarkt
+2024-0005,Stallion Laguna,Finn McDaniel,13,,normal,transfermarkt
+2024-0005,Stallion Laguna,Gabriel Silva,45,1,normal,transfermarkt
+2024-0005,Stallion Laguna,Juan Trujillo,59,,normal,transfermarkt
+2024-0005,Stallion Laguna,Julian Stifano,79,,normal,transfermarkt
+2024-0005,Stallion Laguna,Junior Ngong Sam,82,,normal,transfermarkt
+2024-0005,Stallion Laguna,Junior Ngong Sam,87,,normal,transfermarkt
+2024-0006,Kaya-Iloilo,Eric Esso,4,,normal,transfermarkt
+2024-0006,Kaya-Iloilo,Jesus Melliza,81,,normal,transfermarkt
+2024-0007,One Taguig,Tsukasa Shimomura,50,,penalti,transfermarkt
+2024-0007,One Taguig,Arnel Amita,54,,normal,transfermarkt
+2024-0007,One Taguig,Patrick Grogg,75,,normal,transfermarkt
+2024-0007,Manila Montet,Henry Piñero,83,,normal,transfermarkt
+2024-0007,One Taguig,Naoto Hiraishi,87,,normal,transfermarkt
+2024-0008,One Taguig,Patrick Grogg,15,,normal,transfermarkt
+2024-0008,One Taguig,Tsukasa Shimomura,29,,normal,transfermarkt
+2024-0008,One Taguig,Tsukasa Shimomura,38,,normal,transfermarkt
+2024-0008,One Taguig,Tsukasa Shimomura,58,,normal,transfermarkt
+2024-0008,One Taguig,Dennis Chung,64,,normal,transfermarkt
+2024-0008,One Taguig,Tsukasa Shimomura,72,,penalti,transfermarkt
+2024-0008,One Taguig,Naoto Hiraishi,78,,normal,transfermarkt
+2024-0008,One Taguig,Izzeldin El Habib,90,1,normal,transfermarkt
+2024-0009,Stallion Laguna,Juan Trujillo,31,,normal,transfermarkt
+2024-0009,Stallion Laguna,Finn McDaniel,36,,normal,transfermarkt
+2024-0009,Stallion Laguna,Juan Trujillo,48,,normal,transfermarkt
+2024-0009,Stallion Laguna,Junior Ngong Sam,76,,normal,transfermarkt
+2024-0009,Stallion Laguna,Junior Ngong Sam,83,,normal,transfermarkt
+2024-0010,Kaya-Iloilo,Kaishu Yamazaki,3,,normal,transfermarkt
+2024-0010,Kaya-Iloilo,Shuto Komaki,5,,normal,transfermarkt
+2024-0010,Kaya-Iloilo,Jarvey Gayoso,7,,normal,transfermarkt
+2024-0010,Kaya-Iloilo,Kaishu Yamazaki,22,,normal,transfermarkt
+2024-0010,Kaya-Iloilo,Shuto Komaki,27,,penalti,transfermarkt
+2024-0010,Kaya-Iloilo,Jesus Melliza,37,,penalti,transfermarkt
+2024-0010,Kaya-Iloilo,Robert Lopez Mendy,64,,normal,transfermarkt
+2024-0010,Kaya-Iloilo,Jarvey Gayoso,67,,normal,transfermarkt
+2024-0010,Kaya-Iloilo,Jesus Melliza,68,,normal,transfermarkt
+2024-0010,Kaya-Iloilo,Robert Lopez Mendy,78,,normal,transfermarkt
+2024-0010,Kaya-Iloilo,Jarvey Gayoso,85,,normal,transfermarkt
+2024-0010,Kaya-Iloilo,Jarvey Gayoso,90,1,normal,transfermarkt
+2024-0011,Maharlika,Lucas del Rosario,34,,normal,transfermarkt
+2024-0011,Manila Digger,Sang-cheon Jeon,43,,normal,transfermarkt
+2024-0011,Manila Digger,Min-ki Shin,88,,normal,transfermarkt
+2024-0012,Aguilas-UMak,Ibrahima N'Dour,22,,normal,transfermarkt
+2024-0013,Tuloy,Denmark Uracoy,10,,normal,transfermarkt
+2024-0013,Tuloy,John Jalique,33,,normal,transfermarkt
+2024-0013,Tuloy,John Jalique,57,,normal,transfermarkt
+2024-0013,Tuloy,Cyrelle Saut,62,,normal,transfermarkt
+2024-0013,Tuloy,Jhon Diaz,83,,normal,transfermarkt
+2024-0014,United City,Curt Dizon,55,,normal,transfermarkt
+2024-0014,United City,Ariel Ngueukam,64,,normal,transfermarkt
+2024-0014,United City,Ricardo Sendra,77,,normal,transfermarkt
+2024-0014,Philippine Army,Jomar Acedo,90,1,normal,transfermarkt
+2024-0015,Don Bosco Garelli United,Jules Aurier Koumoin,22,,normal,transfermarkt
+2024-0015,Don Bosco Garelli United,Jules Aurier Koumoin,45,5,normal,transfermarkt
+2024-0015,Don Bosco Garelli United,Jules Aurier Koumoin,49,,normal,transfermarkt
+2024-0015,Don Bosco Garelli United,John Tirado,56,,normal,transfermarkt
+2024-0015,Mendiola 1991,Djohn Pusing,78,,normal,transfermarkt
+2024-0015,Mendiola 1991,Sylver Pormento,90,1,normal,transfermarkt
+2024-0016,Cebu FC,Göktuğ Demiroğlu,10,,normal,transfermarkt
+2024-0016,Cebu FC,Abou Sy,40,,normal,transfermarkt
+2024-0016,Tuloy,Bryan Villanueva,45,1,normal,transfermarkt
+2024-0016,Cebu FC,Abou Sy,53,,normal,transfermarkt
+2024-0016,Cebu FC,Zamoranho Ho-A-Tham,71,,normal,transfermarkt
+2024-0016,Cebu FC,Devrim Ali Yanık,83,,normal,transfermarkt
+2024-0016,Cebu FC,JB Borlongan,90,1,normal,transfermarkt
+2024-0016,Cebu FC,Rintaro Hama,90,4,normal,transfermarkt
+2024-0017,One Taguig,Tsukasa Shimomura,2,,normal,transfermarkt
+2024-0017,One Taguig,Naoto Hiraishi,12,,normal,transfermarkt
+2024-0017,One Taguig,Tsukasa Shimomura,15,,normal,transfermarkt
+2024-0017,One Taguig,Yannick Tuason,20,,normal,transfermarkt
+2024-0017,One Taguig,Milad Behgandom,75,,normal,transfermarkt
+2024-0018,Stallion Laguna,Magson Dourado,4,,normal,transfermarkt
+2024-0018,Stallion Laguna,Finn McDaniel,8,,normal,transfermarkt
+2024-0018,Stallion Laguna,Finn McDaniel,13,,normal,transfermarkt
+2024-0018,Stallion Laguna,Gabriel Silva,25,,normal,transfermarkt
+2024-0018,Stallion Laguna,Magson Dourado,35,,normal,transfermarkt
+2024-0018,Stallion Laguna,Finn McDaniel,37,,normal,transfermarkt
+2024-0018,Stallion Laguna,Finn McDaniel,40,,normal,transfermarkt
+2024-0018,Stallion Laguna,Finn McDaniel,45,,penalti,transfermarkt
+2024-0018,Stallion Laguna,Juan Trujillo,49,,normal,transfermarkt
+2024-0018,Stallion Laguna,Magson Dourado,60,,normal,transfermarkt
+2024-0018,Stallion Laguna,Jo Bedia,65,,normal,transfermarkt
+2024-0018,Stallion Laguna,Junior Ngong Sam,90,1,normal,transfermarkt
+2024-0018,Stallion Laguna,Junior Ngong Sam,90,3,normal,transfermarkt
+2024-0019,United City,Ivan Ouano,39,,normal,transfermarkt
+2024-0019,Philippine Air Force,Jan Bernard Delariarte,44,,normal,transfermarkt
+2024-0019,United City,John Kamara,45,2,normal,transfermarkt
+2024-0019,United City,Chester Pabualan,66,,normal,transfermarkt
+2024-0019,United City,Ariel Ngueukam,69,,normal,transfermarkt
+2024-0020,Aguilas-UMak,Shoma Sato,27,,normal,transfermarkt
+2024-0021,Kaya-Iloilo,Jarvey Gayoso,5,,normal,transfermarkt
+2024-0021,Kaya-Iloilo,Jesus Melliza,17,,normal,transfermarkt
+2024-0021,Maharlika,Lucas del Rosario,18,,normal,transfermarkt
+2024-0021,Kaya-Iloilo,Shuto Komaki,20,,normal,transfermarkt
+2024-0021,Kaya-Iloilo,Shuto Komaki,40,,normal,transfermarkt
+2024-0021,Kaya-Iloilo,Jarvey Gayoso,44,,normal,transfermarkt
+2024-0021,Kaya-Iloilo,Shuto Komaki,45,,normal,transfermarkt
+2024-0021,Kaya-Iloilo,Jesus Melliza,47,,normal,transfermarkt
+2024-0021,Kaya-Iloilo,Marco Casambre,54,,normal,transfermarkt
+2024-0021,Kaya-Iloilo,Audie Menzi,58,,normal,transfermarkt
+2024-0021,Kaya-Iloilo,Eric Esso,76,,normal,transfermarkt
+2024-0022,Loyola (Filipinas),Daisuke Kobayashi,5,,normal,transfermarkt
+2024-0022,Loyola (Filipinas),Boris Kante,43,,normal,transfermarkt
+2024-0022,Loyola (Filipinas),Jayvee Kallukaran,54,,normal,transfermarkt
+2024-0022,Loyola (Filipinas),Rupert Baña,65,,normal,transfermarkt
+2024-0022,Loyola (Filipinas),Jorrel Aristorenas,80,,normal,transfermarkt
+2024-0022,Don Bosco Garelli United,Jangobah Johnson,90,8,penalti,transfermarkt
+2024-0023,Cebu FC,Guytho Mijland,6,,normal,transfermarkt
+2024-0023,Cebu FC,Guytho Mijland,22,,normal,transfermarkt
+2024-0023,Cebu FC,Zamoranho Ho-A-Tham,24,,normal,transfermarkt
+2024-0023,Cebu FC,JB Borlongan,45,2,normal,transfermarkt
+2024-0023,Cebu FC,Guytho Mijland,48,,normal,transfermarkt
+2024-0023,Cebu FC,Abou Sy,51,,normal,transfermarkt
+2024-0023,Cebu FC,Devrim Ali Yanık,68,,normal,transfermarkt
+2024-0023,Cebu FC,Rintaro Hama,72,,normal,transfermarkt
+2024-0023,Cebu FC,Devrim Ali Yanık,87,,normal,transfermarkt
+2024-0023,Cebu FC,Chima Uzoka,90,2,normal,transfermarkt
+2024-0025,Mendiola 1991,Hiromasa Ishikawa,17,,normal,transfermarkt
+2024-0025,Manila Digger,Eric Giganto,21,,normal,transfermarkt
+2024-0025,Manila Digger,Earl Piñero,45,1,normal,transfermarkt
+2024-0025,Manila Digger,Daiki Jahana,60,,normal,transfermarkt
+2024-0025,Mendiola 1991,Hiromasa Ishikawa,89,,normal,transfermarkt
+2024-0026,Aguilas-UMak,Yusuke Unoki,27,,penalti,transfermarkt
+2024-0026,Aguilas-UMak,Ibrahima N'Dour,36,,penalti,transfermarkt
+2024-0026,Aguilas-UMak,Ibrahima N'Dour,50,,normal,transfermarkt
+2024-0026,Aguilas-UMak,Ibrahima N'Dour,53,,normal,transfermarkt
+2024-0026,Aguilas-UMak,Kart Talaroc,78,,penalti,transfermarkt
+2024-0026,Aguilas-UMak,Yusuke Unoki,89,,penalti,transfermarkt
+2024-0027,Stallion Laguna,Finn McDaniel,22,,normal,transfermarkt
+2024-0027,Stallion Laguna,Magson Dourado,25,,normal,transfermarkt
+2024-0027,Stallion Laguna,Finn McDaniel,38,,normal,transfermarkt
+2024-0027,Stallion Laguna,Finn McDaniel,75,,normal,transfermarkt
+2024-0027,Stallion Laguna,Ken Pryde,79,,normal,transfermarkt
+2024-0027,Stallion Laguna,Junior Ngong Sam,86,,normal,transfermarkt
+2024-0028,Philippine Air Force,Ronald Jay Macasinag,21,,normal,transfermarkt
+2024-0028,Philippine Air Force,Jed Delariarte,40,,normal,transfermarkt
+2024-0028,Tuloy,John Jalique,87,,normal,transfermarkt
+2024-0029,Manila Digger,Earl Piñero,7,,normal,transfermarkt
+2024-0029,Manila Digger,Salifu Jatta,39,,normal,transfermarkt
+2024-0029,Manila Digger,Isaac Annan,67,,contra,transfermarkt
+2024-0029,Loyola (Filipinas),Jayvee Kallukaran,90,3,normal,transfermarkt
+2024-0030,Aguilas-UMak,Ibrahima N'Dour,6,,penalti,transfermarkt
+2024-0030,Aguilas-UMak,Kart Talaroc,38,,normal,transfermarkt
+2024-0030,Aguilas-UMak,Yusuke Unoki,44,,normal,transfermarkt
+2024-0030,Aguilas-UMak,Kart Talaroc,69,,normal,transfermarkt
+2024-0030,Aguilas-UMak,Jhomaray Sapal,72,,normal,transfermarkt
+2024-0031,Mendiola 1991,Jon Nebreja,34,,normal,transfermarkt
+2024-0031,Mendiola 1991,Jon Nebreja,49,,normal,transfermarkt
+2024-0031,Mendiola 1991,Kirk Eman See,52,,normal,transfermarkt
+2024-0031,Mendiola 1991,Hiromasa Ishikawa,62,,normal,transfermarkt
+2024-0031,Mendiola 1991,Jon Nebreja,68,,normal,transfermarkt
+2024-0031,Mendiola 1991,Hiromasa Ishikawa,77,,normal,transfermarkt
+2024-0032,United City,Ricardo Sendra,8,,normal,transfermarkt
+2024-0032,United City,Chester Pabualan,12,,normal,transfermarkt
+2024-0032,United City,Ariel Ngueukam,34,,normal,transfermarkt
+2024-0032,United City,Ariel Ngueukam,52,,normal,transfermarkt
+2024-0032,United City,Jemar Andrade,64,,normal,transfermarkt
+2024-0032,United City,Darlton Digha,75,,normal,transfermarkt
+2024-0032,United City,Nurhidayat,81,,normal,transfermarkt
+2024-0033,Kaya-Iloilo,Robert Lopez Mendy,90,2,normal,transfermarkt
+2024-0034,One Taguig,Patrick Grogg,3,,normal,transfermarkt
+2024-0034,Stallion Laguna,Ken Pryde,21,,normal,transfermarkt
+2024-0034,Stallion Laguna,Finn McDaniel,45,2,penalti,transfermarkt
+2024-0034,One Taguig,Patrick Grogg,52,,normal,transfermarkt
+2024-0034,One Taguig,Naoto Hiraishi,64,,normal,transfermarkt
+2024-0034,Stallion Laguna,Junior Ngong Sam,69,,normal,transfermarkt
+2024-0035,Maharlika,Gab Abo,45,2,normal,transfermarkt
+2024-0035,Maharlika,MJ Libre,46,,normal,transfermarkt
+2024-0035,Maharlika,Junior Mailly,56,,normal,transfermarkt
+2024-0035,Maharlika,Gael Basana,63,,normal,transfermarkt
+2024-0035,Philippine Air Force,Jan Bernard Delariarte,72,,normal,transfermarkt
+2024-0035,Philippine Air Force,Angelo Obero,90,4,normal,transfermarkt
+2024-0036,Kaya-Iloilo,Marwin Angeles,12,,normal,transfermarkt
+2024-0036,Kaya-Iloilo,Jarvey Gayoso,19,,normal,transfermarkt
+2024-0036,Kaya-Iloilo,Jarvey Gayoso,28,,normal,transfermarkt
+2024-0036,Kaya-Iloilo,Mar Diano,60,,normal,transfermarkt
+2024-0036,Kaya-Iloilo,Jarvey Gayoso,67,,normal,transfermarkt
+2024-0036,Kaya-Iloilo,Jarvey Gayoso,71,,normal,transfermarkt
+2024-0036,Kaya-Iloilo,Konaté Bandiougou,75,,normal,transfermarkt
+2024-0036,Kaya-Iloilo,Marwin Angeles,76,,normal,transfermarkt
+2024-0036,Kaya-Iloilo,Do-kyung Lee,83,,normal,transfermarkt
+2024-0037,Loyola (Filipinas),William Winter,21,,normal,transfermarkt
+2024-0037,Loyola (Filipinas),Jayvee Kallukaran,25,,normal,transfermarkt
+2024-0037,Loyola (Filipinas),William Winter,40,,normal,transfermarkt
+2024-0037,Loyola (Filipinas),Rupert Baña,44,,normal,transfermarkt
+2024-0037,Loyola (Filipinas),Charlie Beaton,45,3,normal,transfermarkt
+2024-0037,Loyola (Filipinas),Jorrel Aristorenas,70,,normal,transfermarkt
+2024-0037,Loyola (Filipinas),Boris Kante,73,,penalti,transfermarkt
+2024-0037,Loyola (Filipinas),Jorrel Aristorenas,80,,normal,transfermarkt
+2024-0038,United City,Ariel Ngueukam,1,,normal,transfermarkt
+2024-0038,United City,Ariel Ngueukam,45,,normal,transfermarkt
+2024-0038,Manila Digger,Salifu Jatta,69,,normal,transfermarkt
+2024-0038,Manila Digger,Salifu Jatta,70,,normal,transfermarkt
+2024-0038,United City,Ariel Ngueukam,82,,normal,transfermarkt
+2024-0038,United City,Koffi Bini,90,3,normal,transfermarkt
+2024-0039,Tuloy,Noti Nuñez,6,,normal,transfermarkt
+2024-0039,Tuloy,Cyrelle Saut,11,,normal,transfermarkt
+2024-0039,Don Bosco Garelli United,Jules Aurier Koumoin,55,,normal,transfermarkt
+2024-0039,Tuloy,John Jalique,66,,penalti,transfermarkt
+2024-0039,Tuloy,Jasten Lupango,79,,normal,transfermarkt
+2024-0041,Cebu FC,Chima Uzoka,26,,normal,transfermarkt
+2024-0041,One Taguig,Yannick Tuason,47,,normal,transfermarkt
+2024-0041,Cebu FC,Rintaro Hama,76,,normal,transfermarkt
+2024-0041,Cebu FC,Abou Sy,84,,normal,transfermarkt
+2024-0042,Aguilas-UMak,Uriel Dalapo,87,,normal,transfermarkt
+2024-0043,Maharlika,Junior Mailly,34,,normal,transfermarkt
+2024-0043,Maharlika,Junior Mailly,48,,normal,transfermarkt
+2024-0043,Don Bosco Garelli United,Jules Aurier Koumoin,76,,normal,transfermarkt
+2024-0043,Maharlika,Junior Mailly,77,,normal,transfermarkt
+2024-0044,Stallion Laguna,Juan Trujillo,14,,normal,transfermarkt
+2024-0044,Stallion Laguna,Théo,51,,normal,transfermarkt
+2024-0044,Stallion Laguna,Magson Dourado,53,,normal,transfermarkt
+2024-0044,Stallion Laguna,Finn McDaniel,69,,penalti,transfermarkt
+2024-0044,Stallion Laguna,Juan Trujillo,73,,normal,transfermarkt
+2024-0044,Stallion Laguna,Juan Trujillo,90,1,normal,transfermarkt
+2024-0044,Mendiola 1991,Kirk Eman See,90,3,normal,transfermarkt
+2024-0045,One Taguig,Yannick Tuason,31,,normal,transfermarkt
+2024-0045,Aguilas-UMak,Yusuke Unoki,75,,penalti,transfermarkt
+2024-0046,United City,Ricardo Sendra,12,,normal,transfermarkt
+2024-0046,United City,Ariel Ngueukam,17,,normal,transfermarkt
+2024-0046,United City,Koffi Bini,25,,normal,transfermarkt
+2024-0046,United City,Darlton Digha,54,,normal,transfermarkt
+2024-0046,United City,Ricardo Sendra,58,,normal,transfermarkt
+2024-0046,United City,Ariel Ngueukam,60,,normal,transfermarkt
+2024-0046,United City,Mark Hartmann,63,,normal,transfermarkt
+2024-0046,United City,Mark Hartmann,68,,normal,transfermarkt
+2024-0046,United City,Paolo Bugas,74,,normal,transfermarkt
+2024-0046,United City,Nurhidayat,83,,normal,transfermarkt
+2024-0047,Cebu FC,Chima Uzoka,17,,normal,transfermarkt
+2024-0047,Cebu FC,Antonio Jr. Albor,46,,contra,transfermarkt
+2024-0047,Cebu FC,Rintaro Hama,63,,normal,transfermarkt
+2024-0047,Cebu FC,Guytho Mijland,88,,normal,transfermarkt
+2024-0047,Cebu FC,Yoji Selman,90,6,normal,transfermarkt
+2024-0048,Manila Digger,Earl Piñero,2,,normal,transfermarkt
+2024-0048,Manila Digger,Daiki Jahana,51,,normal,transfermarkt
+2024-0048,Tuloy,Cyrelle Saut,52,,normal,transfermarkt
+2024-0048,Tuloy,Jasten Lupango,58,,normal,transfermarkt
+2024-0048,Manila Digger,Jim Ashley Flores,86,,normal,transfermarkt
+2024-0049,Loyola (Filipinas),Boris Kante,13,,normal,transfermarkt
+2024-0049,Philippine Army,John Celiz,28,,normal,transfermarkt
+2024-0049,Philippine Army,Jimuel Ariola,41,,normal,transfermarkt
+2024-0049,Loyola (Filipinas),William Winter,59,,normal,transfermarkt
+2024-0049,Loyola (Filipinas),Isaac Anoh,80,,normal,transfermarkt
+2024-0049,Philippine Army,Jalsor Soriano,90,2,normal,transfermarkt
+2024-0049,Loyola (Filipinas),Jorrel Aristorenas,90,7,penalti,transfermarkt
+2024-0050,Loyola (Filipinas),William Winter,27,,normal,transfermarkt
+2024-0050,Loyola (Filipinas),David Asare,38,,normal,transfermarkt
+2024-0050,Loyola (Filipinas),Mauro Acot,58,,normal,transfermarkt
+2024-0050,Philippine Air Force,Jan Bernard Delariarte,70,,normal,transfermarkt
+2024-0050,Loyola (Filipinas),Jayvee Kallukaran,75,,normal,transfermarkt
+2024-0050,Loyola (Filipinas),Isaac Anoh,87,,normal,transfermarkt
+2024-0051,Cebu FC,Daniel Gadia,26,,normal,transfermarkt
+2024-0051,United City,Mark Hartmann,51,,normal,transfermarkt
+2024-0051,Cebu FC,Roberto Corsame,73,,normal,transfermarkt
+2024-0052,Manila Digger,Jerome Marzan,3,,normal,transfermarkt
+2024-0052,Stallion Laguna,Finn McDaniel,45,4,normal,transfermarkt
+2024-0052,Stallion Laguna,Finn McDaniel,51,,penalti,transfermarkt
+2024-0053,Aguilas-UMak,Ibrahima N'Dour,17,,normal,transfermarkt
+2024-0053,Aguilas-UMak,Ibrahima N'Dour,45,1,normal,transfermarkt
+2024-0053,Aguilas-UMak,Kart Talaroc,73,,normal,transfermarkt
+2024-0053,Aguilas-UMak,Yusuke Unoki,75,,normal,transfermarkt
+2024-0053,Aguilas-UMak,Kart Talaroc,84,,normal,transfermarkt
+2024-0054,One Taguig,Yannick Tuason,22,,normal,transfermarkt
+2024-0054,One Taguig,Izzeldin El Habib,23,,normal,transfermarkt
+2024-0054,Maharlika,Junior Mailly,35,,normal,transfermarkt
+2024-0054,One Taguig,Izzeldin El Habib,39,,normal,transfermarkt
+2024-0055,Kaya-Iloilo,Jarvey Gayoso,7,,normal,transfermarkt
+2024-0055,Kaya-Iloilo,Shuto Komaki,13,,normal,transfermarkt
+2024-0055,Kaya-Iloilo,Jarvey Gayoso,41,,normal,transfermarkt
+2024-0055,Kaya-Iloilo,Jarvey Gayoso,44,,normal,transfermarkt
+2024-0055,Kaya-Iloilo,Jarvey Gayoso,45,2,normal,transfermarkt
+2024-0055,Kaya-Iloilo,Jarvey Gayoso,55,,normal,transfermarkt
+2024-0055,Kaya-Iloilo,Jarvey Gayoso,63,,normal,transfermarkt
+2024-0055,Kaya-Iloilo,Jarvey Gayoso,75,,normal,transfermarkt
+2024-0055,Kaya-Iloilo,Audie Menzi,83,,normal,transfermarkt
+2024-0056,Philippine Army,Joshua Gatinao,20,,normal,transfermarkt
+2024-0056,Philippine Army,John Celiz,34,,normal,transfermarkt
+2024-0056,Philippine Army,Jimuel Ariola,46,,normal,transfermarkt
+2024-0056,Philippine Army,John Celiz,64,,normal,transfermarkt
+2024-0056,Philippine Army,Jimuel Ariola,76,,normal,transfermarkt
+2024-0057,Tuloy,John Jalique,12,,normal,transfermarkt
+2024-0057,Philippine Army,Jimuel Ariola,37,,normal,transfermarkt
+2024-0057,Philippine Army,Jalsor Soriano,48,,normal,transfermarkt
+2024-0057,Philippine Army,Jimuel Ariola,60,,normal,transfermarkt
+2024-0057,Tuloy,Levis Sajor,68,,normal,transfermarkt
+2024-0057,Philippine Army,Roynick Bernardo,90,6,normal,transfermarkt
+2024-0058,Cebu FC,Guytho Mijland,14,,normal,transfermarkt
+2024-0058,Cebu FC,Zamoranho Ho-A-Tham,34,,normal,transfermarkt
+2024-0058,Don Bosco Garelli United,Jangobah Johnson,37,,normal,transfermarkt
+2024-0058,Cebu FC,Bode Oladipo,39,,contra,transfermarkt
+2024-0058,Cebu FC,Roberto Corsame,45,1,normal,transfermarkt
+2024-0058,Cebu FC,Kamil Amirul,45,3,normal,transfermarkt
+2024-0058,Cebu FC,Kintaro Miyagi,55,,normal,transfermarkt
+2024-0058,Cebu FC,Abou Sy,61,,normal,transfermarkt
+2024-0058,Cebu FC,Chima Uzoka,64,,normal,transfermarkt
+2024-0058,Cebu FC,Rintaro Hama,66,,normal,transfermarkt
+2024-0058,Cebu FC,Chima Uzoka,68,,normal,transfermarkt
+2024-0058,Don Bosco Garelli United,Jangobah Johnson,72,,penalti,transfermarkt
+2024-0058,Cebu FC,Rintaro Hama,73,,normal,transfermarkt
+2024-0058,Cebu FC,Zamoranho Ho-A-Tham,78,,normal,transfermarkt
+2024-0058,Cebu FC,Zamoranho Ho-A-Tham,80,,normal,transfermarkt
+2024-0058,Cebu FC,Abou Sy,82,,normal,transfermarkt
+2024-0058,Cebu FC,Abou Sy,87,,penalti,transfermarkt
+2024-0058,Cebu FC,Guytho Mijland,90,1,normal,transfermarkt
+2024-0059,Kaya-Iloilo,Jarvey Gayoso,17,,normal,transfermarkt
+2024-0059,Manila Digger,Salifu Jatta,25,,normal,transfermarkt
+2024-0059,Kaya-Iloilo,Robert Lopez Mendy,66,,normal,transfermarkt
+2024-0059,Kaya-Iloilo,Shuto Komaki,78,,normal,transfermarkt
+2024-0060,One Taguig,Naoto Hiraishi,35,,normal,transfermarkt
+2024-0060,One Taguig,Arnel Amita,43,,normal,transfermarkt
+2024-0060,One Taguig,Tsukasa Shimomura,48,,normal,transfermarkt
+2024-0060,One Taguig,Naoto Hiraishi,54,,normal,transfermarkt
+2024-0060,One Taguig,Tsukasa Shimomura,64,,normal,transfermarkt
+2024-0060,One Taguig,Tsukasa Shimomura,71,,normal,transfermarkt
+2024-0060,Mendiola 1991,Hamed Hajimehdi,78,,normal,transfermarkt
+2024-0060,One Taguig,Kevin Ingreso,84,,normal,transfermarkt
+2024-0060,One Taguig,Andres Aldeguer,85,,normal,transfermarkt
+2024-0060,One Taguig,Andres Aldeguer,89,,normal,transfermarkt
+2024-0061,Maharlika,Victor Nkoa,5,,normal,transfermarkt
+2024-0061,Maharlika,Christian Jamon,13,,normal,transfermarkt
+2024-0061,Maharlika,Junior Mailly,35,,normal,transfermarkt
+2024-0061,Maharlika,Gael Basana,58,,normal,transfermarkt
+2024-0061,Maharlika,Lucas del Rosario,84,,normal,transfermarkt
+2024-0062,United City,Troy Limbo,39,,normal,transfermarkt
+2024-0062,Stallion Laguna,Magson Dourado,83,,normal,transfermarkt
+2024-0063,Aguilas-UMak,Uriel Dalapo,6,,normal,transfermarkt
+2024-0063,Aguilas-UMak,Yusuke Unoki,8,,normal,transfermarkt
+2024-0063,Aguilas-UMak,Marvin Bricenio,45,2,normal,transfermarkt
+2024-0064,Don Bosco Garelli United,Jangobah Johnson,49,,penalti,transfermarkt
+2024-0064,Don Bosco Garelli United,Jules Aurier Koumoin,72,,normal,transfermarkt
+2024-0064,Don Bosco Garelli United,Jules Aurier Koumoin,73,,normal,transfermarkt
+2024-0064,Don Bosco Garelli United,Aljun Baclason,79,,normal,transfermarkt
+2024-0065,Stallion Laguna,Stephen Halm,15,,normal,transfermarkt
+2024-0065,Stallion Laguna,Juan Trujillo,50,,normal,transfermarkt
+2024-0065,Stallion Laguna,Juan Trujillo,51,,normal,transfermarkt
+2024-0065,Stallion Laguna,Juan Trujillo,64,,normal,transfermarkt
+2024-0065,Stallion Laguna,Juan Trujillo,68,,normal,transfermarkt
+2024-0065,Stallion Laguna,Magson Dourado,80,,normal,transfermarkt
+2024-0065,Stallion Laguna,Théo,86,,normal,transfermarkt
+2024-0065,Stallion Laguna,Cristián Ivanobski,90,1,normal,transfermarkt
+2024-0066,United City,Ariel Ngueukam,65,,normal,transfermarkt
+2024-0067,Cebu FC,Chima Uzoka,51,,normal,transfermarkt
+2024-0068,Maharlika,Lucas del Rosario,8,,normal,transfermarkt
+2024-0068,Maharlika,Gael Basana,28,,normal,transfermarkt
+2024-0068,Loyola (Filipinas),Seong-min Kim,45,2,normal,transfermarkt
+2024-0068,Loyola (Filipinas),Ousmane Sidibé,90,1,normal,transfermarkt
+2024-0069,Kaya-Iloilo,Shuto Komaki,9,,normal,transfermarkt
+2024-0069,Kaya-Iloilo,Eric Esso,16,,normal,transfermarkt
+2024-0069,Kaya-Iloilo,Robert Lopez Mendy,18,,normal,transfermarkt
+2024-0069,Kaya-Iloilo,Robert Lopez Mendy,28,,normal,transfermarkt
+2024-0069,Kaya-Iloilo,Jesus Melliza,50,,normal,transfermarkt
+2024-0069,Kaya-Iloilo,Kaishu Yamazaki,54,,normal,transfermarkt
+2024-0069,Mendiola 1991,Hamed Hajimehdi,65,,normal,transfermarkt
+2024-0069,Kaya-Iloilo,Shuto Komaki,71,,normal,transfermarkt
+2024-0069,Kaya-Iloilo,Jovin Bedic,75,,normal,transfermarkt
+2024-0069,Kaya-Iloilo,Kieth Edulan,90,1,contra,transfermarkt
+2024-0070,Kaya-Iloilo,Martini Rey,4,,normal,transfermarkt
+2024-0070,Kaya-Iloilo,Do-kyung Lee,7,,normal,transfermarkt
+2024-0070,Kaya-Iloilo,Do-kyung Lee,11,,normal,transfermarkt
+2024-0070,Kaya-Iloilo,Do-kyung Lee,22,,normal,transfermarkt
+2024-0070,Kaya-Iloilo,Sherwin Basindanan,23,,normal,transfermarkt
+2024-0070,Kaya-Iloilo,Mark Swainston,25,,normal,transfermarkt
+2024-0070,Kaya-Iloilo,Martini Rey,27,,normal,transfermarkt
+2024-0070,Kaya-Iloilo,Do-kyung Lee,34,,normal,transfermarkt
+2024-0070,Kaya-Iloilo,Martini Rey,39,,normal,transfermarkt
+2024-0070,Kaya-Iloilo,Jovin Bedic,49,,normal,transfermarkt
+2024-0070,Kaya-Iloilo,Yi-young Park,53,,normal,transfermarkt
+2024-0070,Kaya-Iloilo,Martini Rey,58,,normal,transfermarkt
+2024-0070,Kaya-Iloilo,Marwin Angeles,90,,normal,transfermarkt
+2024-0070,Kaya-Iloilo,Jarvey Gayoso,90,3,normal,transfermarkt
+2024-0071,Maharlika,Lawrence Baguio,90,2,normal,transfermarkt
+2024-0072,Loyola (Filipinas),Seong-min Kim,3,,normal,transfermarkt
+2024-0072,Mendiola 1991,Hamed Hajimehdi,25,,normal,transfermarkt
+2024-0072,Loyola (Filipinas),Seong-min Kim,27,,normal,transfermarkt
+2024-0072,Loyola (Filipinas),William Winter,50,,normal,transfermarkt
+2024-0072,Loyola (Filipinas),Rupert Baña,90,,normal,transfermarkt
+2024-0073,Don Bosco Garelli United,Jangobah Johnson,44,,normal,transfermarkt
+2024-0074,Cebu FC,Zamoranho Ho-A-Tham,59,,normal,transfermarkt
+2024-0076,Stallion Laguna,Angélo Marasigan,8,,normal,transfermarkt
+2024-0076,Stallion Laguna,Finn McDaniel,18,,normal,transfermarkt
+2024-0076,Tuloy,Cyrelle Saut,44,,normal,transfermarkt
+2024-0076,Stallion Laguna,Angélo Marasigan,45,2,normal,transfermarkt
+2024-0076,Stallion Laguna,Magson Dourado,48,,normal,transfermarkt
+2024-0076,Stallion Laguna,Gabriel Silva,59,,normal,transfermarkt
+2024-0076,Stallion Laguna,Finn McDaniel,84,,normal,transfermarkt
+2024-0076,Stallion Laguna,Junior Ngong Sam,90,3,normal,transfermarkt
+2024-0077,Philippine Air Force,Angelo Obero,21,,normal,transfermarkt
+2024-0077,Manila Digger,Jim Ashley Flores,58,,normal,transfermarkt
+2024-0077,Manila Digger,Daiki Jahana,90,9,normal,transfermarkt
+2024-0078,Kaya-Iloilo,Robert Lopez Mendy,21,,normal,transfermarkt
+2024-0078,Kaya-Iloilo,Jarvey Gayoso,28,,normal,transfermarkt
+2024-0078,Kaya-Iloilo,Mar Diano,39,,normal,transfermarkt
+2024-0078,Kaya-Iloilo,Shuto Komaki,59,,normal,transfermarkt
+2024-0078,Kaya-Iloilo,Neil Dorimon,70,,contra,transfermarkt
+2024-0078,Kaya-Iloilo,Jarvey Gayoso,74,,normal,transfermarkt
+2024-0079,Stallion Laguna,Gabriel Silva,47,,normal,transfermarkt
+2024-0079,Stallion Laguna,Gabriel Silva,56,,normal,transfermarkt
+2024-0079,Stallion Laguna,Justin Peña,62,,normal,transfermarkt
+2024-0080,United City,Ricardo Sendra,31,,normal,transfermarkt
+2024-0080,United City,Ricardo Sendra,81,,normal,transfermarkt
+2024-0080,United City,Ricardo Sendra,90,5,penalti,transfermarkt
+2024-0081,One Taguig,Tsukasa Shimomura,8,,normal,transfermarkt
+2024-0081,One Taguig,Tsukasa Shimomura,23,,normal,transfermarkt
+2024-0081,Loyola (Filipinas),William Winter,44,,normal,transfermarkt
+2024-0081,One Taguig,Jahanbakhsh Taher,45,1,normal,transfermarkt
+2024-0081,One Taguig,Arnel Amita,50,,normal,transfermarkt
+2024-0081,One Taguig,Andres Aldeguer,69,,normal,transfermarkt
+2024-0081,One Taguig,Andres Aldeguer,79,,normal,transfermarkt
+2024-0081,One Taguig,Misagh Bahadoran,90,2,normal,transfermarkt
+2024-0082,Cebu FC,Rintaro Hama,29,,normal,transfermarkt
+2024-0082,Cebu FC,Marius Koré,33,,normal,transfermarkt
+2024-0082,Cebu FC,Rhino Goutier,45,2,penalti,transfermarkt
+2024-0082,Cebu FC,Jaime Rosquillo,67,,normal,transfermarkt
+2024-0082,Cebu FC,Jaime Rosquillo,69,,normal,transfermarkt
+2024-0082,Cebu FC,Glen Ramos,73,,normal,transfermarkt
+2024-0082,Cebu FC,Rintaro Hama,86,,normal,transfermarkt
+2024-0083,Aguilas-UMak,Yusuke Unoki,6,,normal,transfermarkt
+2024-0083,Tuloy,Cyrelle Saut,16,,normal,transfermarkt
+2024-0083,Aguilas-UMak,Yusuke Unoki,26,,normal,transfermarkt
+2024-0083,Aguilas-UMak,Ibrahima N'Dour,90,8,normal,transfermarkt
+2024-0084,One Taguig,Jahanbakhsh Taher,17,,normal,transfermarkt
+2024-0084,One Taguig,Tsukasa Shimomura,19,,normal,transfermarkt
+2024-0084,One Taguig,Tsukasa Shimomura,22,,normal,transfermarkt
+2024-0084,One Taguig,Tsukasa Shimomura,26,,normal,transfermarkt
+2024-0084,One Taguig,Arnel Amita,31,,normal,transfermarkt
+2024-0084,One Taguig,Tsukasa Shimomura,33,,normal,transfermarkt
+2024-0084,One Taguig,Tsukasa Shimomura,38,,normal,transfermarkt
+2024-0084,One Taguig,Naoto Hiraishi,40,,normal,transfermarkt
+2024-0084,One Taguig,Jahanbakhsh Taher,45,,normal,transfermarkt
+2024-0084,One Taguig,Tsukasa Shimomura,49,,normal,transfermarkt
+2024-0084,One Taguig,Andres Aldeguer,51,,normal,transfermarkt
+2024-0084,One Taguig,Jahanbakhsh Taher,65,,penalti,transfermarkt
+2024-0084,One Taguig,Izzeldin El Habib,69,,normal,transfermarkt
+2024-0084,One Taguig,Naoto Hiraishi,74,,normal,transfermarkt
+2024-0084,One Taguig,Izzeldin El Habib,80,,normal,transfermarkt
+2024-0084,One Taguig,Yannick Tuason,87,,normal,transfermarkt
+2024-0084,One Taguig,Naoto Hiraishi,89,,normal,transfermarkt
+2024-0085,Cebu FC,Zamoranho Ho-A-Tham,21,,normal,transfermarkt
+2024-0085,Cebu FC,Zamoranho Ho-A-Tham,44,,normal,transfermarkt
+2024-0085,Cebu FC,Guytho Mijland,52,,normal,transfermarkt
+2024-0085,Cebu FC,Zamoranho Ho-A-Tham,76,,normal,transfermarkt
+2024-0086,Tuloy,Syron Saut,6,,normal,transfermarkt
+2024-0086,Mendiola 1991,Sajjad Mohebi,15,,normal,transfermarkt
+2024-0086,Tuloy,John Jalique,35,,normal,transfermarkt
+2024-0086,Mendiola 1991,Hamed Hajimehdi,53,,normal,transfermarkt
+2024-0086,Mendiola 1991,Hamed Hajimehdi,63,,normal,transfermarkt
+2024-0086,Mendiola 1991,Hamed Hajimehdi,90,5,normal,transfermarkt
+2024-0087,Philippine Air Force,Jed Delariarte,7,,normal,transfermarkt
+2024-0087,Philippine Air Force,Jed Delariarte,11,,normal,transfermarkt
+2024-0087,Philippine Air Force,Angelo Obero,13,,normal,transfermarkt
+2024-0087,Philippine Air Force,Jan Bernard Delariarte,37,,normal,transfermarkt
+2024-0087,Philippine Air Force,Eric Mauring,63,,normal,transfermarkt
+2024-0087,Philippine Air Force,Angelo Obero,68,,normal,transfermarkt
+2024-0087,Philippine Air Force,Jed Delariarte,73,,normal,transfermarkt
+2024-0087,Philippine Air Force,Jan Bernard Delariarte,80,,normal,transfermarkt
+2024-0088,United City,Ariel Ngueukam,9,,normal,transfermarkt
+2024-0088,United City,Ricardo Sendra,12,,normal,transfermarkt
+2024-0088,United City,Ricardo Sendra,39,,normal,transfermarkt
+2024-0088,United City,Paolo Bugas,63,,normal,transfermarkt
+2024-0088,United City,Mark Hartmann,65,,normal,transfermarkt
+2024-0088,United City,Troy Limbo,68,,normal,transfermarkt
+2024-0089,Kaya-Iloilo,Jesus Melliza,45,2,normal,transfermarkt
+2024-0089,Kaya-Iloilo,Audie Menzi,58,,normal,transfermarkt
+2024-0089,Stallion Laguna,Pancho Gomez,70,,normal,transfermarkt
+2024-0089,Kaya-Iloilo,Jarvey Gayoso,88,,normal,transfermarkt
+2024-0089,Stallion Laguna,Abraham Placito,90,4,normal,transfermarkt
+2024-0090,Aguilas-UMak,Yusuke Unoki,8,,normal,transfermarkt
+2024-0090,Aguilas-UMak,Ibrahima N'Dour,9,,normal,transfermarkt
+2024-0090,Aguilas-UMak,Ojay Clarino,14,,normal,transfermarkt
+2024-0090,Aguilas-UMak,Yusuke Unoki,34,,normal,transfermarkt
+2024-0090,Aguilas-UMak,Jhomaray Sapal,72,,normal,transfermarkt
+2024-0090,Aguilas-UMak,Kart Talaroc,77,,normal,transfermarkt
+2024-0090,Aguilas-UMak,Yusuke Unoki,89,,normal,transfermarkt
+2024-0090,Aguilas-UMak,Marvin Bricenio,90,3,normal,transfermarkt
+2024-0091,Tuloy,Jasten Lupango,4,,normal,transfermarkt
+2024-0091,Tuloy,Cyrelle Saut,8,,normal,transfermarkt
+2024-0091,Tuloy,Jasten Lupango,11,,normal,transfermarkt
+2024-0091,Loyola (Filipinas),Isaac Anoh,38,,normal,transfermarkt
+2024-0091,Tuloy,Levis Sajor,45,2,normal,transfermarkt
+2024-0091,Loyola (Filipinas),Takaya Harada,59,,normal,transfermarkt
+2024-0091,Tuloy,John Jalique,74,,normal,transfermarkt
+2024-0091,Tuloy,Syron Saut,77,,normal,transfermarkt
+2024-0092,Stallion Laguna,Magson Dourado,56,,normal,transfermarkt
+2024-0092,Stallion Laguna,Finn McDaniel,61,,normal,transfermarkt
+2024-0092,Cebu FC,Rintaro Hama,90,,normal,transfermarkt
+2024-0093,Manila Digger,Darwin Regala,3,,normal,transfermarkt
+2024-0093,Manila Digger,Earl Piñero,34,,normal,transfermarkt
+2024-0093,Manila Digger,Daiki Jahana,43,,normal,transfermarkt
+2024-0093,Manila Digger,Sang-cheon Jeon,46,,normal,transfermarkt
+2024-0093,Manila Digger,Sang-cheon Jeon,48,,normal,transfermarkt
+2024-0093,Manila Digger,Sang-cheon Jeon,55,,normal,transfermarkt
+2024-0093,Manila Digger,Dean Ebarle,72,,normal,transfermarkt
+2024-0094,One Taguig,Tsukasa Shimomura,2,,normal,transfermarkt
+2024-0094,United City,Troy Limbo,11,,normal,transfermarkt
+2024-0094,United City,Ricardo Sendra,63,,normal,transfermarkt
+2024-0094,One Taguig,Naoto Hiraishi,76,,normal,transfermarkt
+2024-0095,Philippine Air Force,Kenneth Lecoto,43,,normal,transfermarkt
+2024-0095,Philippine Air Force,Jed Delariarte,66,,normal,transfermarkt
+2024-0096,Mendiola 1991,Sajjad Mohebi,75,,normal,transfermarkt
+2024-0097,Kaya-Iloilo,Jarvey Gayoso,18,,penalti,transfermarkt
+2024-0098,One Taguig,Tsukasa Shimomura,5,,normal,transfermarkt
+2024-0098,One Taguig,Naoto Hiraishi,27,,normal,transfermarkt
+2024-0098,One Taguig,Izzeldin El Habib,90,1,normal,transfermarkt
+2024-0099,Manila Digger,Su Diao,5,,normal,transfermarkt
+2024-0099,Manila Digger,Earl Piñero,21,,normal,transfermarkt
+2024-0099,Manila Digger,Su Diao,42,,normal,transfermarkt
+2024-0099,Manila Digger,Salifu Jatta,45,2,normal,transfermarkt
+2024-0099,Manila Digger,Salifu Jatta,48,,normal,transfermarkt
+2024-0099,Manila Digger,Salifu Jatta,72,,normal,transfermarkt
+2024-0099,Manila Digger,Earl Piñero,75,,normal,transfermarkt
+2024-0099,Manila Montet,Mark Ordiz,78,,normal,transfermarkt
+2024-0099,Manila Montet,Mark Ordiz,87,,penalti,transfermarkt
+2024-0099,Manila Digger,Su Diao,90,3,normal,transfermarkt
+2024-0100,Cebu FC,Rintaro Hama,11,,normal,transfermarkt
+2024-0100,Cebu FC,David Yeboah,15,,contra,transfermarkt
+2024-0100,Cebu FC,Guytho Mijland,50,,normal,transfermarkt
+2024-0100,Cebu FC,Roberto Corsame,52,,normal,transfermarkt
+2024-0100,Cebu FC,Marius Koré,68,,normal,transfermarkt
+2024-0100,Mendiola 1991,Hamed Hajimehdi,77,,normal,transfermarkt
+2024-0101,United City,Troy Limbo,8,,normal,transfermarkt
+2024-0101,United City,Ricardo Sendra,17,,normal,transfermarkt
+2024-0101,United City,Ariel Ngueukam,21,,normal,transfermarkt
+2024-0101,United City,Ariel Ngueukam,31,,normal,transfermarkt
+2024-0101,United City,Ariel Ngueukam,50,,normal,transfermarkt
+2024-0101,Maharlika,Junior Mailly,52,,normal,transfermarkt
+2024-0101,United City,Ricardo Sendra,71,,normal,transfermarkt
+2024-0101,Maharlika,Emmanuel Otuyemi,73,,normal,transfermarkt
+2024-0101,United City,Ricardo Sendra,77,,normal,transfermarkt
+2024-0101,United City,Chester Pabualan,83,,normal,transfermarkt
+2024-0101,United City,Jemar Andrade,89,,normal,transfermarkt
+2024-0102,Kaya-Iloilo,Mar Diano,28,,normal,transfermarkt
+2024-0102,Kaya-Iloilo,Simone Rota,31,,normal,transfermarkt
+2024-0102,Kaya-Iloilo,Jovin Bedic,37,,normal,transfermarkt
+2024-0103,One Taguig,Tsukasa Shimomura,14,,normal,transfermarkt
+2024-0103,One Taguig,Jahanbakhsh Taher,20,,normal,transfermarkt
+2024-0103,One Taguig,Jahanbakhsh Taher,27,,normal,transfermarkt
+2024-0103,One Taguig,Yrick Gallantes,43,,normal,transfermarkt
+2024-0103,One Taguig,Andres Aldeguer,45,,normal,transfermarkt
+2024-0103,One Taguig,Jahanbakhsh Taher,56,,normal,transfermarkt
+2024-0103,Tuloy,Denmark Uracoy,85,,normal,transfermarkt
+2024-0104,Don Bosco Garelli United,Jangobah Johnson,39,,normal,transfermarkt
+2024-0105,Aguilas-UMak,Uriel Dalapo,15,,normal,transfermarkt
+2024-0105,Aguilas-UMak,Ibrahima N'Dour,32,,normal,transfermarkt
+2024-0105,Aguilas-UMak,Te-su Mun,45,1,normal,transfermarkt
+2024-0105,Aguilas-UMak,Te-su Mun,54,,normal,transfermarkt
+2024-0105,Aguilas-UMak,Kart Talaroc,63,,normal,transfermarkt
+2024-0105,Philippine Air Force,Jed Delariarte,73,,normal,transfermarkt
+2024-0105,Philippine Air Force,Joebel Bermejo,90,6,penalti,transfermarkt
+202425-0002,Stallion Laguna,Finn McDaniel,12,,normal,transfermarkt
+202425-0002,Stallion Laguna,Michael Menzi,29,,contra,transfermarkt
+202425-0002,Stallion Laguna,Kenshiro Daniels,42,,normal,transfermarkt
+202425-0002,Maharlika,Serge Kaole,44,,normal,transfermarkt
+202425-0002,Stallion Laguna,Kevin Ebene Moukouta,63,,normal,transfermarkt
+202425-0003,Cebu FC,Abou Sy,8,,normal,transfermarkt
+202425-0003,Cebu FC,Abou Sy,15,,normal,transfermarkt
+202425-0003,Cebu FC,Guytho Mijland,43,,normal,transfermarkt
+202425-0003,Cebu FC,Rintaro Hama,52,,normal,transfermarkt
+202425-0003,Cebu FC,Rintaro Hama,71,,normal,transfermarkt
+202425-0003,Cebu FC,Ryoo Togashi,87,,normal,transfermarkt
+202425-0004,One Taguig,Tsukasa Shimomura,21,,normal,transfermarkt
+202425-0004,One Taguig,Tsukasa Shimomura,45,2,normal,transfermarkt
+202425-0004,Manila Digger,Saikou Ceesay,56,,normal,transfermarkt
+202425-0004,One Taguig,Daisuke Sato,58,,normal,transfermarkt
+202425-0005,Maharlika,Ahmad Saidy,12,,normal,transfermarkt
+202425-0005,Loyola (Filipinas),Rico Andes,29,,normal,transfermarkt
+202425-0005,Maharlika,MJ Libre,52,,normal,transfermarkt
+202425-0005,Maharlika,Serge Kaole,59,,penalti,transfermarkt
+202425-0005,Maharlika,Te-su Mun,83,,normal,transfermarkt
+202425-0006,Manila Digger,Saikou Ceesay,8,,normal,transfermarkt
+202425-0006,Manila Digger,Pa Ousman Gai,51,,normal,transfermarkt
+202425-0006,Manila Digger,Pa Ousman Gai,54,,normal,transfermarkt
+202425-0006,Manila Digger,Modou Joof,64,,normal,transfermarkt
+202425-0007,Cebu FC,Sam Strong,86,,normal,transfermarkt
+202425-0007,Cebu FC,Lorenzo Genco,90,5,normal,transfermarkt
+202425-0008,Stallion Laguna,Ricardo Sendra,23,,normal,transfermarkt
+202425-0008,Stallion Laguna,Abraham Placito,80,,normal,transfermarkt
+202425-0009,Aguilas-UMak,Gabriel Costa,76,,normal,transfermarkt
+202425-0009,Kaya-Iloilo,Martini Rey,90,8,normal,transfermarkt
+202425-0010,Mendiola 1991,Milad Behgandom,39,,normal,transfermarkt
+202425-0010,Mendiola 1991,Amir Memari,42,,normal,transfermarkt
+202425-0010,Loyola (Filipinas),Rico Andes,44,,normal,transfermarkt
+202425-0010,Loyola (Filipinas),Alassane Wade,49,,normal,transfermarkt
+202425-0010,Loyola (Filipinas),Rico Andes,52,,normal,transfermarkt
+202425-0011,Kaya-Iloilo,Shuto Komaki,6,,normal,transfermarkt
+202425-0011,Kaya-Iloilo,James Sunday,10,,contra,transfermarkt
+202425-0011,Kaya-Iloilo,Jovin Bedic,20,,normal,transfermarkt
+202425-0011,Maharlika,Darlton Digha,23,,normal,transfermarkt
+202425-0011,Kaya-Iloilo,Shuto Komaki,75,,normal,transfermarkt
+202425-0012,Manila Digger,Modou Manneh,69,,normal,transfermarkt
+202425-0013,Stallion Laguna,Finn McDaniel,14,,normal,transfermarkt
+202425-0013,Stallion Laguna,Kenshiro Daniels,33,,normal,transfermarkt
+202425-0013,Stallion Laguna,Magson Dourado,35,,normal,transfermarkt
+202425-0013,Stallion Laguna,Fahmi Ibrahim,90,,normal,transfermarkt
+202425-0014,Aguilas-UMak,Salifu Jatta,13,,normal,transfermarkt
+202425-0014,One Taguig,Arnel Amita,45,3,penalti,transfermarkt
+202425-0014,One Taguig,Oliver Bias,63,,normal,transfermarkt
+202425-0016,Manila Digger,Saikou Ceesay,13,,normal,transfermarkt
+202425-0016,Manila Digger,Pa Ousman Gai,19,,normal,transfermarkt
+202425-0016,Manila Digger,Saikou Ceesay,20,,normal,transfermarkt
+202425-0016,Manila Digger,Saikou Ceesay,72,,normal,transfermarkt
+202425-0017,One Taguig,Naoto Hiraishi,16,,normal,transfermarkt
+202425-0017,One Taguig,Junior Ngong Sam,17,,normal,transfermarkt
+202425-0017,One Taguig,Naoto Hiraishi,30,,normal,transfermarkt
+202425-0017,One Taguig,Tsukasa Shimomura,32,,normal,transfermarkt
+202425-0017,One Taguig,Tsukasa Shimomura,34,,normal,transfermarkt
+202425-0017,One Taguig,Junior Ngong Sam,57,,normal,transfermarkt
+202425-0017,One Taguig,Solomon Okereke,90,5,normal,transfermarkt
+202425-0019,Aguilas-UMak,Troy Limbo,7,,normal,transfermarkt
+202425-0019,Aguilas-UMak,Gabriel Costa,63,,normal,transfermarkt
+202425-0019,Cebu FC,Abou Sy,65,,normal,transfermarkt
+202425-0019,Cebu FC,Abou Sy,77,,normal,transfermarkt
+202425-0019,Cebu FC,Ryoo Togashi,90,3,normal,transfermarkt
+202425-0020,Kaya-Iloilo,Shuto Komaki,42,,normal,transfermarkt
+202425-0020,Kaya-Iloilo,Shuto Komaki,58,,normal,transfermarkt
+202425-0020,Kaya-Iloilo,Jesus Melliza,60,,normal,transfermarkt
+202425-0020,Kaya-Iloilo,Jesus Melliza,69,,normal,transfermarkt
+202425-0020,Kaya-Iloilo,Robert Lopez Mendy,82,,normal,transfermarkt
+202425-0020,Stallion Laguna,Finn McDaniel,84,,normal,transfermarkt
+202425-0021,Mendiola 1991,Amir Memari,13,,normal,transfermarkt
+202425-0021,Philippine Youth National Team,Cyrelle Saut,36,,normal,transfermarkt
+202425-0021,Philippine Youth National Team,Syron Saut,77,,normal,transfermarkt
+202425-0022,Manila Digger,Saikou Ceesay,2,,normal,transfermarkt
+202425-0022,Manila Digger,Pa Ousman Gai,4,,normal,transfermarkt
+202425-0022,Maharlika,MJ Libre,20,,normal,transfermarkt
+202425-0022,Manila Digger,Modou Manneh,48,,normal,transfermarkt
+202425-0022,Manila Digger,Saikou Ceesay,72,,normal,transfermarkt
+202425-0022,Manila Digger,Modou Manneh,80,,normal,transfermarkt
+202425-0023,Kaya-Iloilo,Martini Rey,7,,normal,transfermarkt
+202425-0023,Kaya-Iloilo,Daizo Horikoshi,17,,normal,transfermarkt
+202425-0023,Loyola (Filipinas),Rico Andes,31,,normal,transfermarkt
+202425-0023,Kaya-Iloilo,Martini Rey,39,,normal,transfermarkt
+202425-0023,Loyola (Filipinas),Filip Andersen,61,,normal,transfermarkt
+202425-0024,Aguilas-UMak,Kart Talaroc,5,,normal,transfermarkt
+202425-0025,One Taguig,Naoto Hiraishi,41,,normal,transfermarkt
+202425-0025,One Taguig,Junior Ngong Sam,46,,normal,transfermarkt
+202425-0025,One Taguig,Andres Aldeguer,48,,normal,transfermarkt
+202425-0025,One Taguig,Solomon Okereke,87,,normal,transfermarkt
+202425-0026,Kaya-Iloilo,Audie Menzi,24,,normal,transfermarkt
+202425-0026,Mendiola 1991,Hamed Hajimehdi,36,,penalti,transfermarkt
+202425-0026,Kaya-Iloilo,Daizo Horikoshi,41,,normal,transfermarkt
+202425-0026,Kaya-Iloilo,Lucas del Rosario,45,3,normal,transfermarkt
+202425-0026,Kaya-Iloilo,Audie Menzi,50,,normal,transfermarkt
+202425-0026,Kaya-Iloilo,Robert Lopez Mendy,66,,normal,transfermarkt
+202425-0026,Kaya-Iloilo,Robert Lopez Mendy,68,,normal,transfermarkt
+202425-0026,Kaya-Iloilo,Shuto Komaki,74,,normal,transfermarkt
+202425-0026,Kaya-Iloilo,Shuto Komaki,83,,normal,transfermarkt
+202425-0026,Kaya-Iloilo,Shuto Komaki,90,4,normal,transfermarkt
+202425-0027,Cebu FC,Abou Sy,53,,normal,transfermarkt
+202425-0028,Loyola (Filipinas),Rico Andes,9,,normal,transfermarkt
+202425-0028,Loyola (Filipinas),Rico Andes,73,,normal,transfermarkt
+202425-0028,Loyola (Filipinas),Anderson Pinto,83,,normal,transfermarkt
+202425-0029,Manila Digger,Modou Manneh,72,,normal,transfermarkt
+202425-0030,Mendiola 1991,Milad Behgandom,10,,normal,transfermarkt
+202425-0030,Maharlika,Ahmad Saidy,16,,normal,transfermarkt
+202425-0030,Maharlika,Ahmad Saidy,38,,normal,transfermarkt
+202425-0030,Mendiola 1991,Jangobah Johnson,45,3,normal,transfermarkt
+202425-0030,Maharlika,Ahmad Saidy,68,,normal,transfermarkt
+202425-0030,Mendiola 1991,Hamed Hajimehdi,83,,penalti,transfermarkt
+202425-0031,Philippine Youth National Team,John Jalique,7,,normal,transfermarkt
+202425-0031,Aguilas-UMak,Gabriel Costa,28,,normal,transfermarkt
+202425-0031,Philippine Youth National Team,Cyrelle Saut,66,,normal,transfermarkt
+202425-0031,Philippine Youth National Team,Syron Saut,77,,normal,transfermarkt
+202425-0032,Stallion Laguna,Fahmi Ibrahim,90,,normal,transfermarkt
+202425-0033,Loyola (Filipinas),Francis Tacardon,14,,normal,transfermarkt
+202425-0033,Cebu FC,Zamoranho Ho-A-Tham,29,,normal,transfermarkt
+202425-0033,Cebu FC,Abou Sy,61,,normal,transfermarkt
+202425-0033,Loyola (Filipinas),Anderson Pinto,64,,normal,transfermarkt
+202425-0034,Kaya-Iloilo,Jesus Melliza,82,,normal,transfermarkt
+202425-0035,Kaya-Iloilo,Lucas del Rosario,50,,normal,transfermarkt
+202425-0035,Kaya-Iloilo,Marwin Angeles,83,,normal,transfermarkt
+202425-0036,Loyola (Filipinas),Rico Andes,8,,normal,transfermarkt
+202425-0036,Loyola (Filipinas),Kazuha Sudo,16,,normal,transfermarkt
+202425-0037,One Taguig,Junior Ngong Sam,7,,normal,transfermarkt
+202425-0037,One Taguig,Dennis Chung,9,,normal,transfermarkt
+202425-0037,One Taguig,Arnel Amita,44,,normal,transfermarkt
+202425-0037,One Taguig,Andres Aldeguer,65,,normal,transfermarkt
+202425-0037,One Taguig,Tsukasa Shimomura,72,,normal,transfermarkt
+202425-0038,Aguilas-UMak,Uriel Dalapo,16,,normal,transfermarkt
+202425-0038,Aguilas-UMak,Robert Lopez Mendy,63,,normal,transfermarkt
+202425-0038,Aguilas-UMak,Robert Lopez Mendy,87,,normal,transfermarkt
+202425-0039,Stallion Laguna,Finn McDaniel,20,,normal,transfermarkt
+202425-0039,Stallion Laguna,Abraham Placito,24,,normal,transfermarkt
+202425-0039,Mendiola 1991,Shahab Pira,29,,normal,transfermarkt
+202425-0039,Stallion Laguna,Finn McDaniel,46,,normal,transfermarkt
+202425-0039,Stallion Laguna,Juan Trujillo,48,,normal,transfermarkt
+202425-0039,Stallion Laguna,Finn McDaniel,59,,normal,transfermarkt
+202425-0039,Stallion Laguna,Fahmi Ibrahim,73,,normal,transfermarkt
+202425-0039,Stallion Laguna,Finn McDaniel,82,,normal,transfermarkt
+202425-0039,Stallion Laguna,Abraham Placito,88,,normal,transfermarkt
+202425-0040,Maharlika,Serge Kaole,37,,normal,transfermarkt
+202425-0040,Maharlika,Darlton Digha,50,,normal,transfermarkt
+202425-0041,Manila Digger,Saikou Ceesay,1,,normal,transfermarkt
+202425-0041,Manila Digger,Saikou Ceesay,4,,normal,transfermarkt
+202425-0041,Manila Digger,Pa Ousman Gai,13,,normal,transfermarkt
+202425-0041,Manila Digger,Modou Manneh,25,,normal,transfermarkt
+202425-0041,Manila Digger,Saikou Ceesay,36,,normal,transfermarkt
+202425-0041,Manila Digger,Modou Manneh,43,,normal,transfermarkt
+202425-0041,Manila Digger,Saikou Ceesay,45,,normal,transfermarkt
+202425-0041,Manila Digger,Saikou Ceesay,60,,normal,transfermarkt
+202425-0041,Philippine Youth National Team,Jian Caraig,73,,normal,transfermarkt
+202425-0041,Manila Digger,Saikou Ceesay,85,,normal,transfermarkt
+202425-0042,Cebu FC,Daniel Gadia,5,,normal,transfermarkt
+202425-0042,Kaya-Iloilo,Mar Diano,62,,normal,transfermarkt
+202425-0042,Kaya-Iloilo,Jesus Melliza,73,,normal,transfermarkt
+202425-0042,Kaya-Iloilo,Shuto Komaki,90,7,penalti,transfermarkt
+202425-0043,Loyola (Filipinas),Koki Narita,77,,normal,transfermarkt
+202425-0044,Cebu FC,Gabriel Silva,60,,normal,transfermarkt
+202425-0044,Cebu FC,Daniel Gadia,63,,normal,transfermarkt
+202425-0044,Mendiola 1991,Milad Behgandom,70,,normal,transfermarkt
+202425-0044,Cebu FC,Rintaro Hama,90,2,penalti,transfermarkt
+202425-0046,Kaya-Iloilo,Lucas del Rosario,24,,normal,transfermarkt
+202425-0046,Kaya-Iloilo,Audie Menzi,54,,normal,transfermarkt
+202425-0046,Kaya-Iloilo,Fitch Arboleda,64,,normal,transfermarkt
+202425-0046,Philippine Youth National Team,Joseph Garces,77,,normal,transfermarkt
+202425-0046,Kaya-Iloilo,Fitch Arboleda,90,4,normal,transfermarkt
+202425-0047,Manila Digger,Jordan Jarvis,90,4,normal,transfermarkt
+202425-0048,Cebu FC,Guytho Mijland,70,,normal,transfermarkt
+202425-0048,Cebu FC,Jaime Rosquillo,80,,normal,transfermarkt
+202425-0048,Cebu FC,Rintaro Hama,87,,normal,transfermarkt
+202425-0048,Cebu FC,Gabriel Silva,90,1,normal,transfermarkt
+202425-0049,Stallion Laguna,Abraham Placito,14,,normal,transfermarkt
+202425-0049,One Taguig,Daisuke Sato,53,,normal,transfermarkt
+202425-0049,One Taguig,Omid Nazari,90,1,normal,transfermarkt
+202425-0050,Aguilas-UMak,Gabriel Costa,70,,normal,transfermarkt
+202425-0051,Loyola (Filipinas),Koki Narita,62,,normal,transfermarkt
+202425-0052,Manila Digger,Dilane Wamba Tafem,9,,normal,transfermarkt
+202425-0052,Manila Digger,Pa Ousman Gai,18,,normal,transfermarkt
+202425-0052,Manila Digger,Modou Manneh,20,,normal,transfermarkt
+202425-0052,Manila Digger,Dilane Wamba Tafem,23,,normal,transfermarkt
+202425-0052,Manila Digger,Saikou Ceesay,37,,normal,transfermarkt
+202425-0052,Manila Digger,Saikou Ceesay,40,,normal,transfermarkt
+202425-0052,Manila Digger,Pa Ousman Gai,44,,normal,transfermarkt
+202425-0052,Manila Digger,Dilane Wamba Tafem,53,,normal,transfermarkt
+202425-0052,Manila Digger,Kenji Nishioka,72,,normal,transfermarkt
+202425-0052,Manila Digger,Kenji Nishioka,90,4,normal,transfermarkt
+202425-0053,Mendiola 1991,Hamed Hajimehdi,42,,penalti,transfermarkt
+202425-0054,Manila Digger,Saikou Ceesay,25,,normal,transfermarkt
+202425-0054,Manila Digger,Modou Manneh,41,,normal,transfermarkt
+202425-0054,Cebu FC,Guytho Mijland,90,3,normal,transfermarkt
+202425-0055,Kaya-Iloilo,Shuto Komaki,45,3,normal,transfermarkt
+202425-0055,Kaya-Iloilo,Kaishu Yamazaki,66,,normal,transfermarkt
+202425-0055,Maharlika,Jorrel Aristorenas,90,7,normal,transfermarkt
+202425-0056,Aguilas-UMak,Gabriel Costa,45,1,penalti,transfermarkt
+202425-0056,Aguilas-UMak,Robert Lopez Mendy,90,,normal,transfermarkt
+202425-0057,Philippine Youth National Team,Khent Valenzuela,17,,normal,transfermarkt
+202425-0057,Stallion Laguna,Fahmi Ibrahim,26,,normal,transfermarkt
+202425-0057,Philippine Youth National Team,Edgar Aban Jr.,31,,normal,transfermarkt
+202425-0057,Stallion Laguna,Juan Trujillo,50,,penalti,transfermarkt
+202425-0057,Stallion Laguna,Juan Trujillo,83,,penalti,transfermarkt
+202425-0058,Manila Digger,Kevin Ebene Moukouta,33,,normal,transfermarkt
+202425-0058,Manila Digger,Kevin Ebene Moukouta,45,,normal,transfermarkt
+202425-0058,Manila Digger,Kevin Ebene Moukouta,52,,normal,transfermarkt
+202425-0058,Manila Digger,Eric Giganto,58,,penalti,transfermarkt
+202425-0058,Manila Digger,Modou Joof,65,,normal,transfermarkt
+202425-0058,Manila Digger,Kevin Ebene Moukouta,70,,normal,transfermarkt
+202425-0058,Manila Digger,Dylan De Bruycker,89,,normal,transfermarkt
+202425-0058,Philippine Youth National Team,Edgar Aban Jr.,90,4,normal,transfermarkt
+202425-0059,Kaya-Iloilo,Jesus Melliza,31,,normal,transfermarkt
+202425-0059,Kaya-Iloilo,Lucas del Rosario,41,,normal,transfermarkt
+202425-0059,Cebu FC,Rintaro Hama,90,3,normal,transfermarkt
+202425-0060,Stallion Laguna,Ricardo Sendra,40,,normal,transfermarkt
+202425-0060,Stallion Laguna,Finn McDaniel,55,,normal,transfermarkt
+202425-0060,Stallion Laguna,OJ Porteria,60,,normal,transfermarkt
+202425-0060,Stallion Laguna,Juan Trujillo,63,,normal,transfermarkt
+202425-0060,Stallion Laguna,Finn McDaniel,68,,normal,transfermarkt
+202425-0060,Stallion Laguna,MJ Libre,73,,normal,transfermarkt
+202425-0061,One Taguig,Tsukasa Shimomura,27,,normal,transfermarkt
+202425-0061,One Taguig,Junior Ngong Sam,32,,normal,transfermarkt
+202425-0062,Aguilas-UMak,Robert Lopez Mendy,7,,normal,transfermarkt
+202425-0062,Aguilas-UMak,Gabriel Costa,51,,normal,transfermarkt
+202425-0062,Aguilas-UMak,Troy Limbo,88,,normal,transfermarkt
+202425-0062,Aguilas-UMak,Paolo Bugas,90,2,normal,transfermarkt
+202425-0063,Philippine Youth National Team,Ramil Bation III,16,,normal,transfermarkt
+202425-0063,Mendiola 1991,Isaac Doka Mweru,30,,normal,transfermarkt
+202425-0063,Philippine Youth National Team,Edgar Aban Jr.,34,,normal,transfermarkt
+202425-0063,Mendiola 1991,Marlle Habila,61,,normal,transfermarkt
+202425-0065,Maharlika,Isaac Anoh,73,,normal,transfermarkt
+202425-0066,Stallion Laguna,Abraham Placito,14,,normal,transfermarkt
+202425-0066,Aguilas-UMak,Gabriel Costa,69,,penalti,transfermarkt
+202425-0067,Manila Digger,Modou Manneh,30,,normal,transfermarkt
+202425-0068,One Taguig,Yusuke Unoki,5,,normal,transfermarkt
+202425-0068,One Taguig,Patrick Grogg,42,,normal,transfermarkt
+202425-0068,Loyola (Filipinas),Koki Narita,47,,normal,transfermarkt
+202425-0068,One Taguig,Arnel Amita,53,,normal,transfermarkt
+202425-0068,One Taguig,Andres Aldeguer,75,,normal,transfermarkt
+202425-0068,One Taguig,Junior Ngong Sam,87,,normal,transfermarkt
+202425-0069,Philippine Youth National Team,Edgar Aban Jr.,45,4,normal,transfermarkt
+202425-0069,One Taguig,Omid Nazari,71,,penalti,transfermarkt
+202425-0070,Kaya-Iloilo,Pocholo Bugas,18,,normal,transfermarkt
+202425-0070,Kaya-Iloilo,Shuto Komaki,23,,penalti,transfermarkt
+202425-0070,Kaya-Iloilo,Pocholo Bugas,31,,normal,transfermarkt
+202425-0070,Kaya-Iloilo,Martini Rey,34,,normal,transfermarkt
+202425-0070,Mendiola 1991,Ruben Doctora,40,,normal,transfermarkt
+202425-0070,Kaya-Iloilo,Martini Rey,46,,normal,transfermarkt
+202425-0070,Mendiola 1991,Allan Kiggundu,57,,normal,transfermarkt
+202425-0070,Kaya-Iloilo,Jovin Bedic,63,,normal,transfermarkt
+202425-0071,Stallion Laguna,Finn McDaniel,9,,normal,transfermarkt
+202425-0071,Loyola (Filipinas),Koki Narita,25,,normal,transfermarkt
+202425-0071,Stallion Laguna,Ricardo Sendra,45,4,normal,transfermarkt
+202425-0071,Loyola (Filipinas),Rico Andes,70,,normal,transfermarkt
+202425-0072,Cebu FC,Abou Sy,25,,normal,transfermarkt
+202425-0072,Cebu FC,Abou Sy,60,,normal,transfermarkt
+202425-0072,Cebu FC,Leo Maquiling,76,,normal,transfermarkt
+202425-0073,Manila Digger,Dylan De Bruycker,86,,normal,transfermarkt
+202425-0074,Maharlika,Darlton Digha,44,,normal,transfermarkt
+202425-0074,Maharlika,Serge Kaole,73,,penalti,transfermarkt
+202425-0074,Maharlika,Ahmad Saidy,79,,normal,transfermarkt
+202425-0074,Maharlika,Serge Kaole,90,10,normal,transfermarkt
+202425-0074,Maharlika,Caelan McLeod,90,12,normal,transfermarkt
+202425-0076,Cebu FC,Ryoo Togashi,58,,normal,transfermarkt
+202425-0076,Loyola (Filipinas),Rico Andes,65,,normal,transfermarkt
+202425-0076,Cebu FC,Gabriel Silva,90,2,normal,transfermarkt
+202425-0076,Cebu FC,Kainoa Bailey,90,6,normal,transfermarkt
+202425-0077,Manila Digger,Modou Manneh,27,,normal,transfermarkt
+202425-0077,Manila Digger,Modou Manneh,45,,normal,transfermarkt
+202425-0077,Manila Digger,Pa Ousman Gai,45,14,normal,transfermarkt
+202425-0078,Kaya-Iloilo,Simone Rota,19,,normal,transfermarkt
+202425-0078,Kaya-Iloilo,Martini Rey,86,,normal,transfermarkt
+202425-0079,Stallion Laguna,Stephan Schröck,2,,normal,transfermarkt
+202425-0079,Stallion Laguna,Finn McDaniel,33,,normal,transfermarkt
+202425-0079,Cebu FC,Leo Maquiling,62,,normal,transfermarkt
+202425-0079,Stallion Laguna,Juan Trujillo,63,,normal,transfermarkt
+202425-0080,Kaya-Iloilo,Ernest Barfo,21,,normal,transfermarkt
+202425-0081,Kaya-Iloilo,Ernest Barfo,23,,normal,transfermarkt
+202425-0081,Manila Digger,Pa Ousman Gai,45,5,normal,transfermarkt
+202425-0082,Philippine Youth National Team,Edgar Aban Jr.,45,5,normal,transfermarkt
+202425-0082,Philippine Youth National Team,Ramil Bation III,58,,normal,transfermarkt
+202425-0082,Loyola (Filipinas),Koki Narita,90,5,normal,transfermarkt
+202425-0083,One Taguig,Tsukasa Shimomura,32,,normal,transfermarkt
+202425-0083,One Taguig,Junior Ngong Sam,44,,normal,transfermarkt
+202425-0083,One Taguig,Tsukasa Shimomura,45,2,normal,transfermarkt
+202425-0084,Cebu FC,Kainoa Bailey,30,,normal,transfermarkt
+202425-0085,Aguilas-UMak,Jhomaray Sapal,5,,normal,transfermarkt
+202425-0085,Aguilas-UMak,Uriel Dalapo,28,,normal,transfermarkt
+202425-0085,Aguilas-UMak,Uriel Dalapo,37,,normal,transfermarkt
+202425-0086,Philippine Youth National Team,Jian Caraig,33,,normal,transfermarkt
+202425-0086,Maharlika,Serge Kaole,45,2,normal,transfermarkt
+202425-0086,Maharlika,Chun-Hsiang Yu,89,,normal,transfermarkt
+202425-0087,Aguilas-UMak,Gabriel Costa,25,,normal,transfermarkt
+202425-0087,Cebu FC,Guytho Mijland,79,,normal,transfermarkt
+202425-0088,One Taguig,Arnel Amita,45,,normal,transfermarkt
+202425-0088,One Taguig,Oliver Bias,45,3,normal,transfermarkt
+202425-0088,One Taguig,Andres Aldeguer,58,,normal,transfermarkt
+202425-0088,One Taguig,Solomon Okereke,73,,normal,transfermarkt
+202425-0088,One Taguig,Oliver Bias,75,,normal,transfermarkt
+202425-0089,Manila Digger,Kenji Nishioka,30,,normal,transfermarkt
+202425-0089,Manila Digger,Modou Manneh,44,,normal,transfermarkt
+202425-0089,Manila Digger,Pete Forrosuelo,73,,contra,transfermarkt
+202425-0089,Manila Digger,Su Diao,82,,normal,transfermarkt
+202425-0089,Manila Digger,Su Diao,90,5,normal,transfermarkt
+202425-0090,Kaya-Iloilo,Jesus Melliza,43,,normal,transfermarkt
+202425-0090,Kaya-Iloilo,Shuto Komaki,78,,normal,transfermarkt
+202526-0001,Manila Digger,Saikou Ceesay,4,,normal,transfermarkt
+202526-0001,Mendiola 1991,Victor Nkoa,22,,normal,transfermarkt
+202526-0001,Manila Digger,Modou Joof,30,,penalti,transfermarkt
+202526-0001,Manila Digger,Saikou Ceesay,31,,normal,transfermarkt
+202526-0001,Mendiola 1991,Ruben Doctora,45,2,penalti,transfermarkt
+202526-0001,Manila Digger,Saikou Ceesay,45,4,normal,transfermarkt
+202526-0001,Manila Digger,Kenji Nishioka,51,,normal,transfermarkt
+202526-0001,Manila Digger,Pa Ousman Gai,54,,normal,transfermarkt
+202526-0001,Manila Digger,Dilane Wamba Tafem,57,,normal,transfermarkt
+202526-0001,Manila Digger,Saikou Ceesay,80,,normal,transfermarkt
+202526-0001,Manila Digger,Kenji Nishioka,90,1,normal,transfermarkt
+202526-0002,Kaya-Iloilo,Jovin Bedic,11,,normal,transfermarkt
+202526-0002,Kaya-Iloilo,Mike Ott,24,,normal,transfermarkt
+202526-0002,Kaya-Iloilo,Jesus Melliza,35,,penalti,transfermarkt
+202526-0002,Kaya-Iloilo,Mike Ott,43,,normal,transfermarkt
+202526-0002,Kaya-Iloilo,Kenshiro Daniels,62,,normal,transfermarkt
+202526-0002,Kaya-Iloilo,Shuto Komaki,70,,normal,transfermarkt
+202526-0002,Kaya-Iloilo,Shuto Komaki,73,,normal,transfermarkt
+202526-0002,Kaya-Iloilo,Martini Rey,83,,normal,transfermarkt
+202526-0002,Kaya-Iloilo,Mar Diano,84,,normal,transfermarkt
+202526-0002,Kaya-Iloilo,Jesus Melliza,86,,normal,transfermarkt
+202526-0002,Kaya-Iloilo,Audie Menzi,88,,normal,transfermarkt
+202526-0002,Kaya-Iloilo,Jesus Melliza,90,3,normal,transfermarkt
+202526-0003,Maharlika,Michael Menzi,7,,normal,transfermarkt
+202526-0003,Maharlika,Michael Menzi,17,,normal,transfermarkt
+202526-0003,Tuloy,Jhon Diaz,45,1,normal,transfermarkt
+202526-0003,Maharlika,Fahmi Ibrahim,63,,normal,transfermarkt
+202526-0003,Tuloy,John Jalique,88,,normal,transfermarkt
+202526-0004,One Taguig,Andres Aldeguer,45,3,normal,transfermarkt
+202526-0004,One Taguig,Patrick Reichelt,49,,normal,transfermarkt
+202526-0004,Cebu FC,Rico Andes,90,1,normal,transfermarkt
+202526-0005,Kaya-Iloilo,Mike Ott,51,,normal,transfermarkt
+202526-0006,Mendiola 1991,Ruben Doctora,32,,normal,transfermarkt
+202526-0007,Stallion Laguna,Ismaila Diallo,48,,normal,transfermarkt
+202526-0007,Manila Digger,Yuga Watanabe,90,8,normal,transfermarkt
+202526-0008,Tuloy,John Jalique,11,,normal,transfermarkt
+202526-0008,Tuloy,John Jalique,41,,normal,transfermarkt
+202526-0008,Tuloy,Jasten Lupango,85,,normal,transfermarkt
+202526-0009,Cebu FC,Rico Andes,90,5,normal,transfermarkt
+202526-0010,Maharlika,Chima Uzoka,12,,normal,transfermarkt
+202526-0010,Manila Digger,Baboucarr Touray,37,,normal,transfermarkt
+202526-0010,Manila Digger,Modou Joof,43,,normal,transfermarkt
+202526-0010,Manila Digger,Pa Ousman Gai,90,2,normal,transfermarkt
+202526-0010,Maharlika,Chima Uzoka,90,7,normal,transfermarkt
+202526-0011,Kaya-Iloilo,Mike Ott,14,,normal,transfermarkt
+202526-0011,Kaya-Iloilo,Martini Rey,19,,normal,transfermarkt
+202526-0011,Kaya-Iloilo,Marwin Angeles,31,,normal,transfermarkt
+202526-0011,Kaya-Iloilo,Mike Ott,33,,normal,transfermarkt
+202526-0011,Kaya-Iloilo,Sherwin Basindanan,35,,normal,transfermarkt
+202526-0011,Kaya-Iloilo,Sherwin Basindanan,51,,normal,transfermarkt
+202526-0011,Kaya-Iloilo,Sherwin Basindanan,57,,normal,transfermarkt
+202526-0011,Kaya-Iloilo,Jovin Bedic,90,2,normal,transfermarkt
+202526-0012,One Taguig,Miggy Clarino,33,,contra,transfermarkt
+202526-0012,One Taguig,Isaac Opoku Agyemang,42,,normal,transfermarkt
+202526-0012,One Taguig,Patrick Reichelt,90,4,penalti,transfermarkt
+202526-0013,Maharlika,Fahmi Ibrahim,26,,normal,transfermarkt
+202526-0014,Aguilas-UMak,Ibrahim Adamu,13,,normal,transfermarkt
+202526-0014,Aguilas-UMak,Bryan Palpal-Latoc,42,,normal,transfermarkt
+202526-0014,Aguilas-UMak,Ibrahim Adamu,48,,normal,transfermarkt
+202526-0014,Aguilas-UMak,Ibrahim Adamu,50,,normal,transfermarkt
+202526-0014,Aguilas-UMak,Nathan Hancock,89,,normal,transfermarkt
+202526-0015,Manila Digger,Saikou Ceesay,10,,normal,transfermarkt
+202526-0016,Kaya-Iloilo,Jesus Melliza,26,,normal,transfermarkt
+202526-0016,Kaya-Iloilo,Mike Ott,36,,normal,transfermarkt
+202526-0016,Kaya-Iloilo,Brandon Zambrano,88,,normal,transfermarkt
+202526-0017,Stallion Laguna,Tareq Shihab,50,,normal,transfermarkt
+202526-0017,Stallion Laguna,Arnol Tchamgoue,82,,normal,transfermarkt
+202526-0018,Cebu FC,Leo Maquiling,4,,normal,transfermarkt
+202526-0018,Cebu FC,Leo Maquiling,31,,normal,transfermarkt
+202526-0018,Cebu FC,Victor Luis,56,,normal,transfermarkt
+202526-0018,Cebu FC,Esrom Paulos,66,,normal,transfermarkt
+202526-0018,Cebu FC,JB Borlongan,89,,normal,transfermarkt
+202526-0018,Cebu FC,Bryan Villanueva,90,3,normal,transfermarkt
+202526-0019,Aguilas-UMak,Jhomaray Sapal,70,,normal,transfermarkt
+202526-0019,Maharlika,Eun-soo Park,74,,normal,transfermarkt
+202526-0019,Aguilas-UMak,Eun-soo Park,79,,contra,transfermarkt
+202526-0020,Stallion Laguna,Finn McDaniel,27,,penalti,transfermarkt
+202526-0020,Stallion Laguna,Michael Kedman,31,,normal,transfermarkt
+202526-0020,Stallion Laguna,Ricardo Sendra,52,,normal,transfermarkt
+202526-0020,Stallion Laguna,Finn McDaniel,68,,normal,transfermarkt
+202526-0020,Stallion Laguna,Cristián Ivanobski,80,,normal,transfermarkt
+202526-0021,Manila Digger,Kenji Nishioka,18,,normal,transfermarkt
+202526-0021,Manila Digger,Christian Schaffner,29,,normal,transfermarkt
+202526-0021,Tuloy,Cyrelle Saut,30,,normal,transfermarkt
+202526-0021,Manila Digger,Baboucarr Touray,33,,normal,transfermarkt
+202526-0021,Manila Digger,Baboucarr Touray,43,,normal,transfermarkt
+202526-0021,Manila Digger,Saikou Ceesay,45,1,normal,transfermarkt
+202526-0021,Tuloy,John Jalique,45,3,normal,transfermarkt
+202526-0021,Manila Digger,Pa Ousman Gai,47,,normal,transfermarkt
+202526-0021,Manila Digger,Baboucarr Touray,54,,normal,transfermarkt
+202526-0021,Manila Digger,William Kvist,82,,normal,transfermarkt
+202526-0022,One Taguig,Goldeson,3,,normal,transfermarkt
+202526-0022,One Taguig,Naoto Hiraishi,5,,normal,transfermarkt
+202526-0022,One Taguig,Abdul Razak Yusif,17,,normal,transfermarkt
+202526-0022,One Taguig,Abdul Razak Yusif,31,,normal,transfermarkt
+202526-0022,One Taguig,Mathew Custodio,45,4,normal,transfermarkt
+202526-0022,One Taguig,Isaac Opoku Agyemang,46,,normal,transfermarkt
+202526-0022,One Taguig,Goldeson,50,,normal,transfermarkt
+202526-0022,One Taguig,Goldeson,55,,normal,transfermarkt
+202526-0022,One Taguig,Isaac Opoku Agyemang,57,,normal,transfermarkt
+202526-0022,One Taguig,Naoto Hiraishi,70,,normal,transfermarkt
+202526-0022,One Taguig,Patrick Reichelt,74,,normal,transfermarkt
+202526-0022,One Taguig,Patrick Reichelt,90,,normal,transfermarkt
+202526-0022,One Taguig,Patrick Reichelt,90,4,normal,transfermarkt
+202526-0023,Maharlika,Jin-hyeon Kim,3,,normal,transfermarkt
+202526-0023,Maharlika,Fahmi Ibrahim,5,,normal,transfermarkt
+202526-0023,Maharlika,Jin-hyeon Kim,15,,normal,transfermarkt
+202526-0023,Maharlika,John Kent Delariarte,47,,contra,transfermarkt
+202526-0023,Philippine Army,Jimuel Ariola,55,,normal,transfermarkt
+202526-0023,Maharlika,Jorrel Aristorenas,57,,normal,transfermarkt
+202526-0024,Don Bosco Garelli United,Yohan Mbida,57,,normal,transfermarkt
+202526-0024,Mendiola 1991,Ruben Doctora,68,,normal,transfermarkt
+202526-0024,Don Bosco Garelli United,Yuta Yamaguchi,78,,normal,transfermarkt
+202526-0025,Kaya-Iloilo,Eric Esso,73,,normal,transfermarkt
+202526-0026,Aguilas-UMak,Ibrahim Adamu,20,,normal,transfermarkt
+202526-0026,Aguilas-UMak,Kart Talaroc,35,,normal,transfermarkt
+202526-0026,Aguilas-UMak,Olagar Xavier,46,,normal,transfermarkt
+202526-0026,Tuloy,Cyrelle Saut,66,,normal,transfermarkt
+202526-0026,Aguilas-UMak,Kira Yamamoto,79,,normal,transfermarkt
+202526-0026,Aguilas-UMak,Olagar Xavier,82,,normal,transfermarkt
+202526-0026,Tuloy,Jasten Lupango,90,5,normal,transfermarkt
+202526-0027,Manila Digger,Baboucarr Touray,25,,normal,transfermarkt
+202526-0027,Cebu FC,Roberto Corsame,53,,normal,transfermarkt
+202526-0028,Stallion Laguna,Stephan Schröck,5,,normal,transfermarkt
+202526-0028,Stallion Laguna,Finn McDaniel,18,,normal,transfermarkt
+202526-0028,Stallion Laguna,Finn McDaniel,51,,normal,transfermarkt
+202526-0028,Stallion Laguna,Finn McDaniel,54,,normal,transfermarkt
+202526-0028,Stallion Laguna,Finn McDaniel,59,,normal,transfermarkt
+202526-0028,Stallion Laguna,Finn McDaniel,70,,normal,transfermarkt
+202526-0028,Stallion Laguna,Finn McDaniel,90,3,normal,transfermarkt
+202526-0029,Maharlika,Eric Giganto,19,,normal,transfermarkt
+202526-0029,Maharlika,Fahmi Ibrahim,28,,normal,transfermarkt
+202526-0029,Maharlika,Eric Giganto,59,,normal,transfermarkt
+202526-0029,Maharlika,Chima Uzoka,65,,normal,transfermarkt
+202526-0029,Maharlika,Jorrel Aristorenas,68,,normal,transfermarkt
+202526-0029,Maharlika,Kintaro Miyagi,77,,normal,transfermarkt
+202526-0029,Maharlika,Chima Uzoka,90,4,normal,transfermarkt
+202526-0030,Cebu FC,Rico Andes,10,,normal,transfermarkt
+202526-0030,Cebu FC,Kazuha Sudo,13,,normal,transfermarkt
+202526-0030,Cebu FC,Roberto Corsame,40,,penalti,transfermarkt
+202526-0030,Cebu FC,Hanibal Bond,67,,normal,transfermarkt
+202526-0031,Aguilas-UMak,Ibrahim Adamu,28,,normal,transfermarkt
+202526-0031,Aguilas-UMak,David Koum,40,,normal,transfermarkt
+202526-0031,Aguilas-UMak,Charles Pickering,57,,normal,transfermarkt
+202526-0032,One Taguig,Frank Akoto,31,,normal,transfermarkt
+202526-0033,Kaya-Iloilo,Marwin Angeles,13,,normal,transfermarkt
+202526-0033,Kaya-Iloilo,Simone Rota,30,,penalti,transfermarkt
+202526-0033,Kaya-Iloilo,Marwin Angeles,36,,normal,transfermarkt
+202526-0033,Kaya-Iloilo,Lucas del Rosario,45,4,normal,transfermarkt
+202526-0033,Kaya-Iloilo,Mike Ott,62,,normal,transfermarkt
+202526-0033,Don Bosco Garelli United,Yohan Mbida,70,,normal,transfermarkt
+202526-0033,Kaya-Iloilo,Fitch Arboleda,84,,normal,transfermarkt
+202526-0033,Kaya-Iloilo,Martini Rey,90,,normal,transfermarkt
+202526-0034,One Taguig,Goldeson,52,,normal,transfermarkt
+202526-0035,Cebu FC,Jaime Rosquillo,72,,normal,transfermarkt
+202526-0035,Cebu FC,Noah Leddel,90,3,normal,transfermarkt
+202526-0036,One Taguig,Andres Aldeguer,21,,normal,transfermarkt
+202526-0036,One Taguig,Naoto Hiraishi,23,,normal,transfermarkt
+202526-0036,One Taguig,Andres Aldeguer,29,,normal,transfermarkt
+202526-0036,One Taguig,Frank Akoto,30,,normal,transfermarkt
+202526-0036,One Taguig,Naoto Hiraishi,45,,normal,transfermarkt
+202526-0036,One Taguig,Goldeson,59,,normal,transfermarkt
+202526-0036,One Taguig,Frank Akoto,68,,normal,transfermarkt
+202526-0036,One Taguig,Oliver Bias,84,,normal,transfermarkt
+202526-0036,One Taguig,Ryen Lim,88,,normal,transfermarkt
+202526-0037,Cebu FC,Noah Leddel,3,,normal,transfermarkt
+202526-0037,Cebu FC,Rico Andes,36,,normal,transfermarkt
+202526-0037,Cebu FC,Anderson Pinto,45,3,normal,transfermarkt
+202526-0037,Cebu FC,Abdulfattokh Khudoydodzoda,69,,normal,transfermarkt
+202526-0037,Maharlika,Ivan Ouano,90,,normal,transfermarkt
+202526-0038,Stallion Laguna,Michael Kedman,20,,normal,transfermarkt
+202526-0038,Aguilas-UMak,Richard Talaroc,28,,normal,transfermarkt
+202526-0038,Stallion Laguna,Finn McDaniel,84,,penalti,transfermarkt
+202526-0038,Aguilas-UMak,Timothy Shiraoka,90,9,normal,transfermarkt
+202526-0039,Stallion Laguna,Finn McDaniel,8,,normal,transfermarkt
+202526-0039,Stallion Laguna,Finn McDaniel,21,,normal,transfermarkt
+202526-0039,Stallion Laguna,Finn McDaniel,22,,normal,transfermarkt
+202526-0039,Stallion Laguna,Juan Trujillo,45,,normal,transfermarkt
+202526-0039,Stallion Laguna,Ken Pryde,49,,normal,transfermarkt
+202526-0039,Stallion Laguna,Finn McDaniel,63,,normal,transfermarkt
+202526-0039,Stallion Laguna,Amir Memari,83,,normal,transfermarkt
+202526-0039,Stallion Laguna,Finn McDaniel,85,,normal,transfermarkt
+202526-0040,Cebu FC,Esrom Paulos,31,,normal,transfermarkt
+202526-0040,Cebu FC,Amanhom Khamis,70,,normal,transfermarkt
+202526-0040,Cebu FC,Jaime Rosquillo,74,,normal,transfermarkt
+202526-0040,Cebu FC,Anderson Pinto,76,,normal,transfermarkt
+202526-0040,Cebu FC,Bol Tong,90,5,normal,transfermarkt
+202526-0041,Manila Digger,Baboucarr Touray,18,,normal,transfermarkt
+202526-0041,Manila Digger,Pa Ousman Gai,89,,normal,transfermarkt
+202526-0042,Aguilas-UMak,Ibrahim Adamu,1,,normal,transfermarkt
+202526-0042,Aguilas-UMak,Charles Pickering,36,,normal,transfermarkt
+202526-0042,Aguilas-UMak,Charles Pickering,45,1,normal,transfermarkt
+202526-0042,Aguilas-UMak,Kart Talaroc,49,,normal,transfermarkt
+202526-0042,Aguilas-UMak,Olagar Xavier,70,,normal,transfermarkt
+202526-0042,Aguilas-UMak,Issa Diallo,74,,normal,transfermarkt
+202526-0042,Aguilas-UMak,Issa Diallo,78,,normal,transfermarkt
+202526-0042,Mendiola 1991,Victor Nkoa,82,,normal,transfermarkt
+202526-0043,One Taguig,Naoto Hiraishi,4,,normal,transfermarkt
+202526-0043,One Taguig,Patrick Reichelt,15,,normal,transfermarkt
+202526-0043,One Taguig,Naoto Hiraishi,24,,normal,transfermarkt
+202526-0043,One Taguig,Daisuke Sato,28,,normal,transfermarkt
+202526-0043,One Taguig,Patrick Reichelt,38,,normal,transfermarkt
+202526-0043,One Taguig,Breno,73,,normal,transfermarkt
+202526-0043,One Taguig,Ichiro Aoki,76,,normal,transfermarkt
+202526-0043,One Taguig,Mark Hartmann,82,,normal,transfermarkt
+202526-0043,One Taguig,Curt Dizon,90,,normal,transfermarkt
+202526-0043,One Taguig,Abdul Razak Yusif,90,1,normal,transfermarkt
+202526-0044,Manila Digger,Saikou Ceesay,3,,normal,transfermarkt
+202526-0044,Manila Digger,Modou Manneh,5,,normal,transfermarkt
+202526-0044,Manila Digger,Dilane Wamba Tafem,45,1,normal,transfermarkt
+202526-0044,Manila Digger,Dilane Wamba Tafem,45,2,normal,transfermarkt
+202526-0044,Manila Digger,Saikou Ceesay,50,,normal,transfermarkt
+202526-0044,Manila Digger,Saikou Ceesay,72,,normal,transfermarkt
+202526-0044,Manila Digger,Kenji Nishioka,76,,normal,transfermarkt
+202526-0044,Manila Digger,Saikou Ceesay,80,,normal,transfermarkt
+202526-0045,Cebu FC,Rico Andes,2,,normal,transfermarkt
+202526-0045,Cebu FC,Anderson Pinto,13,,normal,transfermarkt
+202526-0045,Cebu FC,Abdulfattokh Khudoydodzoda,36,,normal,transfermarkt
+202526-0045,Cebu FC,Elijah Liao,43,,normal,transfermarkt
+202526-0045,Cebu FC,Esrom Paulos,57,,normal,transfermarkt
+202526-0045,Cebu FC,Abou Sy,62,,normal,transfermarkt
+202526-0045,Cebu FC,Leo Maquiling,80,,normal,transfermarkt
+202526-0045,Cebu FC,Glen Ramos,83,,normal,transfermarkt
+202526-0045,Cebu FC,Leo Maquiling,90,4,normal,transfermarkt
+202526-0046,Maharlika,Michael Menzi,4,,normal,transfermarkt
+202526-0046,Stallion Laguna,Michael Kedman,18,,normal,transfermarkt
+202526-0046,Maharlika,Daniel Oppong,56,,normal,transfermarkt
+202526-0046,Maharlika,Woo-hyuk Jo,86,,normal,transfermarkt
+202526-0047,One Taguig,Patrick Reichelt,17,,normal,transfermarkt
+202526-0047,One Taguig,Daisuke Sato,30,,normal,transfermarkt
+202526-0047,One Taguig,Isaac Opoku Agyemang,35,,normal,transfermarkt
+202526-0047,One Taguig,Patrick Reichelt,54,,penalti,transfermarkt
+202526-0047,One Taguig,Daisuke Sato,65,,normal,transfermarkt
+202526-0047,One Taguig,Goldeson,80,,penalti,transfermarkt
+202526-0047,One Taguig,Goldeson,81,,normal,transfermarkt
+202526-0048,Kaya-Iloilo,Kaishu Yamazaki,6,,normal,transfermarkt
+202526-0048,Kaya-Iloilo,Jovin Bedic,10,,normal,transfermarkt
+202526-0048,Kaya-Iloilo,Jesus Melliza,58,,normal,transfermarkt
+202526-0048,Kaya-Iloilo,Jesus Melliza,69,,normal,transfermarkt
+202526-0048,Kaya-Iloilo,Jovin Bedic,79,,normal,transfermarkt
+202526-0048,Tuloy,Cyrelle Saut,83,,normal,transfermarkt
+202526-0048,Kaya-Iloilo,Kaishu Yamazaki,84,,normal,transfermarkt
+202526-0049,Tuloy,Levis Sajor,45,1,normal,transfermarkt
+202526-0049,Tuloy,Jasten Lupango,45,4,normal,transfermarkt
+202526-0049,Tuloy,Noti Nuñez,48,,normal,transfermarkt
+202526-0050,Kaya-Iloilo,Martini Rey,24,,normal,transfermarkt
+202526-0050,Kaya-Iloilo,Mike Ott,26,,normal,transfermarkt
+202526-0052,Kaya-Iloilo,Shuto Komaki,20,,normal,transfermarkt
+202526-0052,Kaya-Iloilo,Julius Myrbakk,23,,normal,transfermarkt
+202526-0052,Kaya-Iloilo,Julius Myrbakk,41,,normal,transfermarkt
+202526-0052,Kaya-Iloilo,Julius Myrbakk,54,,normal,transfermarkt
+202526-0052,Kaya-Iloilo,Mike Ott,55,,normal,transfermarkt
+202526-0052,Kaya-Iloilo,Martini Rey,79,,normal,transfermarkt
+202526-0053,Philippine Army,Roykent Bedia,11,,normal,transfermarkt
+202526-0053,Tuloy,Jasten Lupango,40,,normal,transfermarkt
+202526-0053,Tuloy,Cyrelle Saut,62,,normal,transfermarkt
+202526-0053,Tuloy,Cyrelle Saut,64,,normal,transfermarkt
+202526-0053,Philippine Army,Joshua Gatinao,66,,normal,transfermarkt
+202526-0053,Tuloy,John Jalique,79,,normal,transfermarkt
+202526-0053,Tuloy,John Jalique,85,,normal,transfermarkt
+202526-0053,Tuloy,John Jalique,90,1,normal,transfermarkt
+202526-0054,One Taguig,Stephan Schröck,74,,normal,transfermarkt
+202526-0055,Manila Digger,Baboucarr Touray,29,,normal,transfermarkt
+202526-0055,Manila Digger,Saikou Ceesay,34,,normal,transfermarkt
+202526-0055,Manila Digger,Baboucarr Touray,45,3,normal,transfermarkt
+202526-0055,Manila Digger,Baboucarr Touray,48,,normal,transfermarkt
+202526-0055,Manila Digger,Mustapha Jallow,52,,normal,transfermarkt
+202526-0055,Manila Digger,Modou Manneh,55,,normal,transfermarkt
+202526-0055,Manila Digger,Mustapha Jallow,57,,normal,transfermarkt
+202526-0055,Manila Digger,Mustapha Jallow,59,,normal,transfermarkt
+202526-0055,Manila Digger,Kenji Nishioka,67,,normal,transfermarkt
+202526-0055,Manila Digger,Mustapha Jallow,73,,normal,transfermarkt
+202526-0055,Manila Digger,Kenji Nishioka,84,,normal,transfermarkt
+202526-0055,Manila Digger,Dilane Wamba Tafem,89,,normal,transfermarkt
+202526-0056,Cebu FC,Abou Sy,2,,normal,transfermarkt
+202526-0056,Cebu FC,Abou Sy,8,,normal,transfermarkt
+202526-0056,Cebu FC,Göktuğ Demiroğlu,13,,normal,transfermarkt
+202526-0056,Cebu FC,Abou Sy,15,,normal,transfermarkt
+202526-0056,Philippine Army,Jimuel Ariola,20,,normal,transfermarkt
+202526-0056,Cebu FC,Abou Sy,22,,normal,transfermarkt
+202526-0056,Cebu FC,Leo Maquiling,47,,normal,transfermarkt
+202526-0056,Cebu FC,Glen Ramos,56,,normal,transfermarkt
+202526-0056,Philippine Army,John Celiz,74,,penalti,transfermarkt
+202526-0056,Cebu FC,Jaime Rosquillo,80,,normal,transfermarkt
+202526-0056,Cebu FC,Kazuha Sudo,90,,normal,transfermarkt
+202526-0056,Cebu FC,Kaito Asano,90,4,penalti,transfermarkt
+202526-0057,Stallion Laguna,Juan Trujillo,28,,normal,transfermarkt
+202526-0057,Stallion Laguna,Finn McDaniel,90,2,normal,transfermarkt
+202526-0058,Kaya-Iloilo,Julius Myrbakk,50,,normal,transfermarkt
+202526-0058,Kaya-Iloilo,Julius Myrbakk,56,,normal,transfermarkt
+202526-0058,Kaya-Iloilo,Julius Myrbakk,61,,normal,transfermarkt
+202526-0058,Maharlika,Haren De Gracia,90,4,normal,transfermarkt
+202526-0059,Kaya-Iloilo,Lucas del Rosario,17,,normal,transfermarkt
+202526-0059,Kaya-Iloilo,Pathy Malumandsoko,45,1,normal,transfermarkt
+202526-0059,Tuloy,Denmark Uracoy,50,,normal,transfermarkt
+202526-0059,Kaya-Iloilo,Mike Ott,58,,normal,transfermarkt
+202526-0059,Kaya-Iloilo,Markus Toves,65,,contra,transfermarkt
+202526-0059,Kaya-Iloilo,Julius Myrbakk,67,,normal,transfermarkt
+202526-0059,Kaya-Iloilo,Mike Ott,68,,normal,transfermarkt
+202526-0059,Kaya-Iloilo,Shuto Komaki,79,,normal,transfermarkt
+202526-0059,Kaya-Iloilo,Jesus Melliza,80,,normal,transfermarkt
+202526-0059,Kaya-Iloilo,Martini Rey,90,,normal,transfermarkt
+202526-0060,Maharlika,Charlie Beaton,38,,normal,transfermarkt
+202526-0060,Stallion Laguna,Kevin Ebene Moukouta,88,,normal,transfermarkt
+202526-0061,One Taguig,Daisuke Sato,12,,normal,transfermarkt
+202526-0061,One Taguig,Frank Akoto,33,,normal,transfermarkt
+202526-0061,One Taguig,Patrick Reichelt,43,,normal,transfermarkt
+202526-0062,Cebu FC,Kaito Asano,45,1,normal,transfermarkt
+202526-0062,Cebu FC,Kaito Asano,60,,normal,transfermarkt
+202526-0062,Cebu FC,Kazuha Sudo,62,,normal,transfermarkt
+202526-0062,Cebu FC,Joshua Broce,77,,normal,transfermarkt
+202526-0062,Cebu FC,Victor Luis,90,5,normal,transfermarkt
+202526-0063,Maharlika,Enzo Lucindo,12,,normal,transfermarkt
+202526-0063,Maharlika,Jorrel Aristorenas,37,,normal,transfermarkt
+202526-0063,Mendiola 1991,Yohan Mbida,39,,normal,transfermarkt
+202526-0063,Mendiola 1991,Yohan Mbida,47,,normal,transfermarkt
+202526-0063,Maharlika,Jin-hyeon Kim,58,,normal,transfermarkt
+202526-0063,Maharlika,Daniel Oppong,81,,normal,transfermarkt
+202526-0064,One Taguig,Isaac Opoku Agyemang,28,,normal,transfermarkt
+202526-0065,Cebu FC,Kaito Asano,7,,normal,transfermarkt
+202526-0065,Cebu FC,Kaito Asano,8,,normal,transfermarkt
+202526-0065,Cebu FC,Glen Ramos,34,,normal,transfermarkt
+202526-0065,Cebu FC,Joshua Broce,40,,normal,transfermarkt
+202526-0065,Cebu FC,Glen Ramos,53,,normal,transfermarkt
+202526-0065,Cebu FC,Kaito Asano,59,,normal,transfermarkt
+202526-0065,Cebu FC,Rhino Goutier,64,,normal,transfermarkt
+202526-0065,Cebu FC,Marius Koré,82,,normal,transfermarkt
+202526-0065,Cebu FC,Leo Maquiling,86,,normal,transfermarkt
+202526-0065,Cebu FC,Göktuğ Demiroğlu,90,,normal,transfermarkt
+202526-0066,Stallion Laguna,Finn McDaniel,3,,normal,transfermarkt
+202526-0066,Stallion Laguna,Finn McDaniel,25,,normal,transfermarkt
+202526-0066,Philippine Army,Jimuel Ariola,47,,normal,transfermarkt
+202526-0066,Stallion Laguna,Finn McDaniel,63,,normal,transfermarkt
+202526-0066,Stallion Laguna,Amir Memari,86,,normal,transfermarkt
+202526-0066,Stallion Laguna,Finn McDaniel,90,4,normal,transfermarkt
+202526-0067,Aguilas-UMak,Pedro de Paula,25,,normal,transfermarkt
+202526-0067,Aguilas-UMak,Issa Diallo,32,,normal,transfermarkt
+202526-0067,Aguilas-UMak,Pape Malang Traoré,73,,contra,transfermarkt
+202526-0068,Philippine Army,Nikko Palacio,15,,normal,transfermarkt
+202526-0068,Tuloy,Jasten Lupango,22,,normal,transfermarkt
+202526-0068,Philippine Army,Joshua Gatinao,45,,normal,transfermarkt
+202526-0068,Tuloy,Cyrelle Saut,55,,normal,transfermarkt
+202526-0069,Manila Digger,Pa Ousman Gai,17,,normal,transfermarkt
+202526-0069,Don Bosco Garelli United,Desmond Ngai,45,5,normal,transfermarkt
+202526-0069,Manila Digger,Pa Ousman Gai,53,,penalti,transfermarkt
+202526-0069,Manila Digger,Kenji Nishioka,59,,normal,transfermarkt
+202526-0069,Manila Digger,Pa Ousman Gai,70,,normal,transfermarkt
+202526-0069,Manila Digger,Mustapha Jallow,90,1,normal,transfermarkt
+202526-0069,Manila Digger,Baboucarr Touray,90,3,normal,transfermarkt
+202526-0070,Stallion Laguna,Aaron Vasquez,23,,normal,transfermarkt
+202526-0070,Stallion Laguna,Finn McDaniel,25,,normal,transfermarkt
+202526-0070,Stallion Laguna,Finn McDaniel,59,,normal,transfermarkt
+202526-0070,Stallion Laguna,Finn McDaniel,79,,normal,transfermarkt
+202526-0071,Manila Digger,Baboucarr Touray,33,,normal,transfermarkt
+202526-0072,Cebu FC,Kaito Asano,6,,normal,transfermarkt
+202526-0072,Cebu FC,Rhino Goutier,17,,normal,transfermarkt
+202526-0072,Cebu FC,John Clyde Vitualla,90,3,normal,transfermarkt
+202526-0072,Cebu FC,Abou Sy,90,8,normal,transfermarkt
+202526-0073,Aguilas-UMak,Kevin Skinker,11,,contra,transfermarkt
+202526-0073,Aguilas-UMak,Issa Diallo,34,,normal,transfermarkt
+202526-0073,Aguilas-UMak,Kira Yamamoto,38,,normal,transfermarkt
+202526-0073,Aguilas-UMak,Richard Talaroc,82,,normal,transfermarkt
+202526-0073,Aguilas-UMak,Kareem Akinnibi,86,,normal,transfermarkt
+202526-0074,One Taguig,Patrick Reichelt,22,,normal,transfermarkt
+202526-0074,One Taguig,Naoto Hiraishi,24,,normal,transfermarkt
+202526-0074,One Taguig,Andres Aldeguer,32,,normal,transfermarkt
+202526-0074,One Taguig,Patrick Reichelt,45,1,normal,transfermarkt
+202526-0074,One Taguig,Andres Aldeguer,45,2,normal,transfermarkt
+202526-0074,One Taguig,Mark Hartmann,51,,normal,transfermarkt
+202526-0074,One Taguig,Patrick Reichelt,58,,normal,transfermarkt
+202526-0074,One Taguig,Goldeson,71,,normal,transfermarkt
+202526-0074,One Taguig,Daisuke Sato,73,,normal,transfermarkt
+202526-0074,One Taguig,Mark Hartmann,75,,normal,transfermarkt
+202526-0074,One Taguig,Patrick Reichelt,82,,normal,transfermarkt
+202526-0074,One Taguig,Patrick Reichelt,83,,normal,transfermarkt
+202526-0074,One Taguig,Hamed Hajimehdi,87,,normal,transfermarkt
+202526-0075,Don Bosco Garelli United,Solomon Okereke,30,,normal,transfermarkt
+202526-0075,Don Bosco Garelli United,Samuel Crowford,36,,normal,transfermarkt
+202526-0075,Don Bosco Garelli United,Solomon Okereke,76,,normal,transfermarkt
+202526-0075,Don Bosco Garelli United,Jerome Abarca,86,,normal,transfermarkt
+202526-0076,Maharlika,Caelan McLeod,51,,normal,transfermarkt
+202526-0076,Philippine Army,John Celiz,66,,penalti,transfermarkt
+202526-0077,Aguilas-UMak,Issa Diallo,5,,normal,transfermarkt
+202526-0077,Aguilas-UMak,Issa Diallo,6,,normal,transfermarkt
+202526-0077,Aguilas-UMak,Richard Tetteh,34,,normal,transfermarkt
+202526-0077,Aguilas-UMak,Richard Tetteh,40,,normal,transfermarkt
+202526-0077,Aguilas-UMak,Issa Diallo,45,1,normal,transfermarkt
+202526-0077,Tuloy,Noti Nuñez,51,,normal,transfermarkt
+202526-0077,Tuloy,Cyrelle Saut,56,,normal,transfermarkt
+202526-0077,Aguilas-UMak,Issa Diallo,57,,normal,transfermarkt
+202526-0077,Aguilas-UMak,Jayvee Kallukaran,90,4,normal,transfermarkt
+202526-0078,Kaya-Iloilo,Julius Myrbakk,55,,penalti,transfermarkt
+202526-0078,Stallion Laguna,Ousmane Badji,89,,normal,transfermarkt
+202526-0079,Don Bosco Garelli United,Solomon Okereke,26,,normal,transfermarkt
+202526-0079,Don Bosco Garelli United,Solomon Okereke,44,,normal,transfermarkt
+202526-0079,Philippine Army,John Celiz,54,,penalti,transfermarkt
+202526-0079,Don Bosco Garelli United,Desmond Ngai,68,,normal,transfermarkt
+202526-0079,Don Bosco Garelli United,Desmond Ngai,73,,normal,transfermarkt
+202526-0079,Don Bosco Garelli United,Desmond Ngai,83,,normal,transfermarkt
+202526-0079,Don Bosco Garelli United,Desmond Ngai,90,1,normal,transfermarkt
+202526-0079,Don Bosco Garelli United,Felipe Melgaço,90,3,normal,transfermarkt
+202526-0080,One Taguig,Patrick Reichelt,26,,penalti,transfermarkt
+202526-0080,Stallion Laguna,Magson Dourado,32,,normal,transfermarkt
+202526-0080,One Taguig,Andres Aldeguer,45,2,normal,transfermarkt
+202526-0081,Maharlika,Jae-hyun Park,13,,normal,transfermarkt
+202526-0081,Don Bosco Garelli United,Solomon Okereke,45,3,penalti,transfermarkt
+202526-0081,Maharlika,Jorrel Aristorenas,53,,normal,transfermarkt
+202526-0081,Maharlika,Cristian Molina,55,,normal,transfermarkt
+202526-0082,Aguilas-UMak,Reycredo Bukit,21,,normal,transfermarkt
+202526-0082,Philippine Army,John Celiz,65,,penalti,transfermarkt
+202526-0082,Aguilas-UMak,Mikailou Djibrila,90,1,normal,transfermarkt
+202526-0083,Cebu FC,Kaito Asano,16,,normal,transfermarkt
+202526-0083,Kaya-Iloilo,Martini Rey,30,,normal,transfermarkt
+202526-0084,Mendiola 1991,Yohan Mbida,38,,normal,transfermarkt
+202526-0084,Tuloy,Cyrelle Saut,70,,normal,transfermarkt
+202526-0085,Aguilas-UMak,Mikailou Djibrila,13,,normal,transfermarkt
+202526-0085,Manila Digger,Baboucarr Touray,37,,normal,transfermarkt
+202526-0085,Manila Digger,Pa Ousman Gai,45,1,normal,transfermarkt
+202526-0085,Manila Digger,Kenji Nishioka,54,,normal,transfermarkt
+202526-0086,Manila Digger,Mustapha Jallow,2,,normal,transfermarkt
+202526-0086,Don Bosco Garelli United,Yuta Yamaguchi,13,,normal,transfermarkt
+202526-0086,Manila Digger,David Sambou,26,,normal,transfermarkt
+202526-0086,Manila Digger,Modou Manneh,28,,normal,transfermarkt
+202526-0086,Don Bosco Garelli United,Yuta Yamaguchi,45,2,normal,transfermarkt
+202526-0086,Manila Digger,Dilane Wamba Tafem,57,,normal,transfermarkt
+202526-0086,Manila Digger,Pa Ousman Gai,60,,normal,transfermarkt
+202526-0086,Manila Digger,Modou Manneh,89,,normal,transfermarkt
+202526-0087,One Taguig,Patrick Reichelt,90,15,penalti,transfermarkt
+202526-0088,Stallion Laguna,Kevin Ebene Moukouta,1,,normal,transfermarkt
+202526-0088,Stallion Laguna,Kevin Ebene Moukouta,4,,normal,transfermarkt
+202526-0088,Stallion Laguna,Kevin Ebene Moukouta,7,,normal,transfermarkt
+202526-0088,Stallion Laguna,Juan Trujillo,9,,normal,transfermarkt
+202526-0088,Tuloy,Cyrelle Saut,17,,penalti,transfermarkt
+202526-0088,Stallion Laguna,Juan Trujillo,29,,normal,transfermarkt
+202526-0088,Stallion Laguna,Kevin Ebene Moukouta,38,,normal,transfermarkt
+202526-0088,Stallion Laguna,Kevin Ebene Moukouta,43,,normal,transfermarkt
+202526-0088,Stallion Laguna,Ken Pryde,48,,normal,transfermarkt
+202526-0088,Stallion Laguna,Ricardo Sendra,56,,normal,transfermarkt
+202526-0088,Stallion Laguna,Ricardo Sendra,61,,normal,transfermarkt
+202526-0088,Stallion Laguna,Kouichi Belgira,75,,normal,transfermarkt
+202526-0088,Stallion Laguna,Amir Memari,85,,normal,transfermarkt
+202526-0089,Cebu FC,Joshua Broce,60,,normal,transfermarkt
+202526-0090,One Taguig,Mark Hartmann,5,,normal,transfermarkt
+202526-0090,One Taguig,Stephen Halm,36,,normal,transfermarkt
+202526-0090,One Taguig,Marcus Haber,49,,normal,transfermarkt
+202526-0090,One Taguig,Mark Hartmann,56,,normal,transfermarkt
+202526-0090,One Taguig,Mark Hartmann,84,,normal,transfermarkt
+202526-0090,One Taguig,Marcus Haber,85,,normal,transfermarkt
+202526-0090,One Taguig,Mark Hartmann,90,,normal,transfermarkt
+202526-0090,One Taguig,Mark Hartmann,90,3,normal,transfermarkt
+202526-0091,Manila Digger,Baboucarr Touray,19,,normal,transfermarkt
+202526-0091,Manila Digger,Pa Ousman Gai,22,,normal,transfermarkt
+202526-0091,Manila Digger,Assan Badjie,29,,normal,transfermarkt
+202526-0091,Manila Digger,Baboucarr Touray,45,,normal,transfermarkt
+202526-0091,Manila Digger,Pa Ousman Gai,45,3,normal,transfermarkt
+202526-0091,Manila Digger,Pa Ousman Gai,51,,normal,transfermarkt
+202526-0091,Manila Digger,Pa Ousman Gai,55,,normal,transfermarkt
+202526-0091,Manila Digger,Kenji Nishioka,57,,normal,transfermarkt
+202526-0091,Manila Digger,Pa Ousman Gai,59,,normal,transfermarkt
+202526-0091,Manila Digger,Pa Ousman Gai,60,,normal,transfermarkt
+202526-0091,Manila Digger,Saikou Ceesay,65,,normal,transfermarkt
+202526-0091,Manila Digger,Saikou Ceesay,80,,normal,transfermarkt
+202526-0091,Manila Digger,Su Diao,90,1,normal,transfermarkt
+202526-0091,Manila Digger,Kenji Nishioka,90,2,normal,transfermarkt
+202526-0092,Manila Digger,Modou Manneh,3,,normal,transfermarkt
+202526-0092,Manila Digger,Pa Ousman Gai,22,,normal,transfermarkt
+202526-0092,Manila Digger,Pa Ousman Gai,34,,normal,transfermarkt
+202526-0092,Manila Digger,Pa Ousman Gai,54,,normal,transfermarkt
+202526-0092,Manila Digger,Baboucarr Touray,55,,normal,transfermarkt
+202526-0092,Manila Digger,Pa Ousman Gai,57,,normal,transfermarkt
+202526-0092,Manila Digger,Pa Ousman Gai,63,,normal,transfermarkt
+202526-0092,Manila Digger,Pa Ousman Gai,66,,normal,transfermarkt
+202526-0092,Manila Digger,Jordan Jarvis,74,,normal,transfermarkt
+202526-0092,Manila Digger,Saikou Ceesay,90,1,normal,transfermarkt
+202526-0093,Don Bosco Garelli United,Yuta Yamaguchi,5,,normal,transfermarkt
+202526-0093,Don Bosco Garelli United,Desmond Ngai,13,,normal,transfermarkt
+202526-0093,Cebu FC,Kaito Asano,20,,penalti,transfermarkt
+202526-0093,Cebu FC,Willy Kapawa,32,,normal,transfermarkt
+202526-0093,Cebu FC,Kazuha Sudo,42,,normal,transfermarkt
+202526-0093,Cebu FC,John Clyde Vitualla,80,,normal,transfermarkt
+202526-0094,Maharlika,Woo-hyuk Jo,45,2,penalti,transfermarkt
+202526-0094,Maharlika,Jorrel Aristorenas,63,,normal,transfermarkt
+202526-0095,Kaya-Iloilo,Mike Ott,19,,normal,transfermarkt
+202526-0095,Kaya-Iloilo,Audie Menzi,43,,normal,transfermarkt
+202526-0095,Kaya-Iloilo,Martini Rey,45,3,normal,transfermarkt
+202526-0095,Kaya-Iloilo,Shuto Komaki,65,,normal,transfermarkt
+202526-0096,Stallion Laguna,Divine Uguafakwu,10,,contra,transfermarkt
+202526-0096,Stallion Laguna,Denzel Vasquez,62,,normal,transfermarkt
+202526-0096,Stallion Laguna,Ken Pryde,65,,normal,transfermarkt
+202526-0096,Mendiola 1991,Onyeka Obi,85,,normal,transfermarkt
+202526-0097,One Taguig,Patrick Reichelt,14,,normal,transfermarkt
+202526-0097,One Taguig,Patrick Reichelt,55,,normal,transfermarkt
+202526-0097,One Taguig,Isaac Opoku Agyemang,59,,normal,transfermarkt
+202526-0097,Cebu FC,Kaito Asano,73,,penalti,transfermarkt
+202526-0097,One Taguig,Andres Aldeguer,90,8,normal,transfermarkt
+202526-0098,Maharlika,Fahmi Ibrahim,8,,normal,transfermarkt
+202526-0098,Maharlika,Ivan Ouano,14,,normal,transfermarkt
+202526-0098,Maharlika,Fahmi Ibrahim,35,,penalti,transfermarkt
+202526-0098,Maharlika,Cristian Molina,43,,penalti,transfermarkt
+202526-0098,Maharlika,Fahmi Ibrahim,45,1,normal,transfermarkt
+202526-0098,Maharlika,Woo-hyuk Jo,76,,normal,transfermarkt
+202526-0098,Maharlika,Jin-hyeon Kim,78,,normal,transfermarkt
+202526-0098,Maharlika,Kintaro Miyagi,84,,normal,transfermarkt
+202526-0099,Aguilas-UMak,Kart Talaroc,17,,normal,transfermarkt
+202526-0099,Aguilas-UMak,Richard Tetteh,60,,normal,transfermarkt
+202526-0099,Kaya-Iloilo,Jovin Bedic,87,,normal,transfermarkt
+202526-0100,Don Bosco Garelli United,Kai Kimura,39,,normal,transfermarkt
+202526-0100,Don Bosco Garelli United,Kai Kimura,40,,normal,transfermarkt
+202526-0100,Don Bosco Garelli United,Kai Kimura,45,,normal,transfermarkt
+202526-0100,Tuloy,Jasten Lupango,51,,normal,transfermarkt
+202526-0101,One Taguig,Naoto Hiraishi,7,,normal,transfermarkt
+202526-0101,One Taguig,Isaac Opoku Agyemang,26,,normal,transfermarkt
+202526-0101,One Taguig,Andres Aldeguer,29,,normal,transfermarkt
+202526-0101,One Taguig,Goldeson,34,,normal,transfermarkt
+202526-0101,Aguilas-UMak,Issa Diallo,54,,normal,transfermarkt
+202526-0102,Kaya-Iloilo,Pathy Malumandsoko,53,,normal,transfermarkt
+202526-0102,Kaya-Iloilo,Martini Rey,65,,normal,transfermarkt
+202526-0102,Kaya-Iloilo,Shuto Komaki,87,,normal,transfermarkt
+202526-0103,Manila Digger,Mustapha Jallow,21,,normal,transfermarkt
+202526-0103,Manila Digger,Modou Manneh,24,,normal,transfermarkt
+202526-0103,Manila Digger,Baboucarr Touray,33,,normal,transfermarkt
+202526-0103,Manila Digger,Pa Ousman Gai,70,,normal,transfermarkt
+202526-0103,Manila Digger,Pa Ousman Gai,78,,normal,transfermarkt
+202526-0103,Manila Digger,Kenji Nishioka,90,,normal,transfermarkt
+202526-0104,Stallion Laguna,Denzel Vasquez,12,,normal,transfermarkt
+202526-0104,Cebu FC,Abou Sy,17,,normal,transfermarkt
+202526-0105,Don Bosco Garelli United,Solomon Okereke,2,,normal,transfermarkt
+202526-0105,Don Bosco Garelli United,Yuta Yamaguchi,14,,normal,transfermarkt
+202526-0105,Don Bosco Garelli United,Solomon Okereke,20,,normal,transfermarkt
+202526-0105,Don Bosco Garelli United,Yuta Yamaguchi,29,,normal,transfermarkt
+202526-0105,Don Bosco Garelli United,Solomon Okereke,36,,normal,transfermarkt
+202526-0105,Don Bosco Garelli United,Solomon Okereke,37,,normal,transfermarkt
+202526-0105,Don Bosco Garelli United,Jerome Abarca,38,,normal,transfermarkt
+202526-0105,Philippine Army,Kier John Napolitano,54,,normal,transfermarkt
+202526-0105,Don Bosco Garelli United,Desmond Ngai,63,,normal,transfermarkt
+202526-0105,Don Bosco Garelli United,Kai Kimura,71,,normal,transfermarkt
+202526-0106,One Taguig,Marcus Haber,53,,normal,transfermarkt
+202526-0106,Stallion Laguna,Terence Smith,77,,normal,transfermarkt
+202526-0107,Manila Digger,Pa Ousman Gai,11,,normal,transfermarkt
+202526-0107,Manila Digger,Pa Ousman Gai,65,,normal,transfermarkt
+202526-0107,Manila Digger,Baboucarr Touray,70,,normal,transfermarkt
+202526-0107,Manila Digger,Saikou Ceesay,79,,normal,transfermarkt
+202526-0108,Manila Digger,Kenji Nishioka,22,,normal,transfermarkt
+202526-0108,Manila Digger,Pa Ousman Gai,28,,normal,transfermarkt
+202526-0108,Manila Digger,Kenji Nishioka,40,,normal,transfermarkt
+202526-0109,Philippine Army,Nikko Palacio,24,,normal,transfermarkt
+202526-0109,Mendiola 1991,Onyeka Obi,44,,normal,transfermarkt
+202526-0109,Philippine Army,Jimuel Ariola,59,,normal,transfermarkt
+202526-0109,Mendiola 1991,Nikko Arañas,72,,normal,transfermarkt
+202526-0109,Mendiola 1991,Reggie Sulit,79,,normal,transfermarkt
+202526-0109,Mendiola 1991,Nikko Arañas,88,,normal,transfermarkt
+202526-0110,Stallion Laguna,Zamoranho Ho-A-Tham,32,,normal,transfermarkt
+202526-0110,Manila Digger,Pa Ousman Gai,39,,normal,transfermarkt
+202526-0110,Manila Digger,Pa Ousman Gai,49,,normal,transfermarkt
+202526-0110,Manila Digger,Pa Ousman Gai,60,,normal,transfermarkt
+202526-0110,Manila Digger,Modou Manneh,65,,normal,transfermarkt
+202526-0110,Manila Digger,Kenji Nishioka,70,,normal,transfermarkt
+202526-0111,Maharlika,Nathan Rilloraza,31,,normal,transfermarkt
+202526-0111,Maharlika,Onyeka Obi,58,,contra,transfermarkt
+202526-0111,Maharlika,Jin-hyeon Kim,66,,normal,transfermarkt
+202526-0111,Mendiola 1991,Amir Aningalan,81,,normal,transfermarkt
+202526-0111,Mendiola 1991,Enzo Lucindo,84,,contra,transfermarkt
+202526-0112,Tuloy,Cyrelle Saut,15,,normal,transfermarkt
+202526-0112,Tuloy,Jasten Lupango,36,,normal,transfermarkt
+202526-0112,Tuloy,John Jalique,37,,normal,transfermarkt
+202526-0112,Philippine Army,Jimuel Ariola,61,,normal,transfermarkt
+202526-0112,Tuloy,John Jalique,76,,normal,transfermarkt
+202526-0112,Tuloy,John Grizola,83,,normal,transfermarkt
+202526-0113,Maharlika,Eric Giganto,2,,normal,transfermarkt
+202526-0113,Philippine Army,Nikko Palacio,20,,normal,transfermarkt
+202526-0113,Maharlika,Jin-hyeon Kim,43,,normal,transfermarkt
+202526-0113,Maharlika,Jin-hyeon Kim,57,,normal,transfermarkt
+202526-0113,Maharlika,Kintaro Miyagi,69,,normal,transfermarkt
+202526-0113,Philippine Army,Renz Gumban,75,,normal,transfermarkt
+202526-0113,Maharlika,Daniel Oppong,83,,normal,transfermarkt
+202526-0114,Mendiola 1991,Julian Perilla,9,,normal,transfermarkt
+202526-0114,Mendiola 1991,Yohan Mbida,38,,normal,transfermarkt
+202526-0114,Don Bosco Garelli United,Yuta Yamaguchi,64,,penalti,transfermarkt
+202526-0114,Mendiola 1991,Yohan Mbida,68,,penalti,transfermarkt
+202526-0114,Don Bosco Garelli United,Kai Kimura,72,,normal,transfermarkt
+202526-0114,Don Bosco Garelli United,Yuta Yamaguchi,90,2,normal,transfermarkt
+202526-0115,Don Bosco Garelli United,Yuta Yamaguchi,14,,normal,transfermarkt
+202526-0115,Don Bosco Garelli United,Yuta Yamaguchi,32,,normal,transfermarkt
+202526-0115,Tuloy,Jasten Lupango,39,,normal,transfermarkt
+202526-0115,Don Bosco Garelli United,Yuta Yamaguchi,52,,normal,transfermarkt
+202526-0115,Don Bosco Garelli United,Yuta Yamaguchi,84,,normal,transfermarkt
+202526-0115,Tuloy,Markus Toves,90,2,normal,transfermarkt
+202526-0116,Mendiola 1991,Julian Perilla,50,,normal,transfermarkt
+202526-0116,Philippine Army,Renz Gumban,60,,normal,transfermarkt
+202526-0116,Mendiola 1991,Onyeka Obi,66,,normal,transfermarkt
+202526-0117,Don Bosco Garelli United,Yuta Yamaguchi,24,,normal,transfermarkt
+202526-0117,Don Bosco Garelli United,Yuta Yamaguchi,37,,normal,transfermarkt
+202526-0117,Don Bosco Garelli United,Solomon Okereke,43,,normal,transfermarkt
+202526-0117,Don Bosco Garelli United,Solomon Okereke,45,2,normal,transfermarkt
+202526-0117,Don Bosco Garelli United,Solomon Okereke,50,,normal,transfermarkt
+202526-0117,Don Bosco Garelli United,Yuta Yamaguchi,53,,normal,transfermarkt
+202526-0117,Don Bosco Garelli United,Desmond Ngai,74,,normal,transfermarkt
+202526-0117,Philippine Army,John Celiz,82,,normal,transfermarkt
+202526-0117,Don Bosco Garelli United,Jerome Abarca,86,,normal,transfermarkt
+202526-0118,Tuloy,Cyrelle Saut,45,3,penalti,transfermarkt
+202526-0118,Maharlika,Jin-hyeon Kim,59,,normal,transfermarkt
+202526-0119,Tuloy,John Jalique,19,,normal,transfermarkt
+202526-0119,Mendiola 1991,Divine Uguafakwu,48,,normal,transfermarkt
+202526-0119,Tuloy,Jasten Lupango,51,,normal,transfermarkt
+202526-0119,Tuloy,Cyrelle Saut,52,,normal,transfermarkt
+202526-0119,Tuloy,John Grizola,82,,normal,transfermarkt
+202526-0120,Don Bosco Garelli United,Yuta Yamaguchi,24,,normal,transfermarkt
+202526-0120,Don Bosco Garelli United,Solomon Okereke,32,,normal,transfermarkt
+202526-0120,Maharlika,Eric Giganto,38,,normal,transfermarkt
+202526-0120,Maharlika,Kintaro Miyagi,68,,normal,transfermarkt
+202526-0120,Maharlika,Woo-hyuk Jo,70,,normal,transfermarkt
+202526-0121,Stallion Laguna,Abraham Placito,1,,normal,transfermarkt
+202526-0121,Kaya-Iloilo,Julius Myrbakk,22,,normal,transfermarkt
+202526-0121,Kaya-Iloilo,Martini Rey,45,4,normal,transfermarkt
+202526-0121,Stallion Laguna,Juan Trujillo,67,,normal,transfermarkt
+202526-0122,Aguilas-UMak,Richard Tetteh,3,,normal,transfermarkt
+202526-0123,Manila Digger,Saikou Ceesay,16,,normal,transfermarkt
+202526-0123,Cebu FC,Marius Koré,77,,normal,transfermarkt
+202526-0124,Kaya-Iloilo,Martini Rey,20,,normal,transfermarkt
+202526-0124,Kaya-Iloilo,Shuto Komaki,74,,normal,transfermarkt
+202526-0124,Kaya-Iloilo,Jovin Bedic,81,,normal,transfermarkt
+202526-0124,Aguilas-UMak,Justin Peña,84,,normal,transfermarkt
+202526-0125,One Taguig,Patrick Reichelt,6,,normal,transfermarkt
+202526-0125,One Taguig,Stephan Schröck,41,,normal,transfermarkt
+202526-0125,One Taguig,Daisuke Sato,59,,normal,transfermarkt
+202526-0126,One Taguig,Patrick Reichelt,57,,normal,transfermarkt
+202526-0126,Cebu FC,Kaito Asano,88,,normal,transfermarkt
+202526-0127,Stallion Laguna,Finn McDaniel,7,,normal,transfermarkt
+202526-0127,Manila Digger,Pa Ousman Gai,35,,normal,transfermarkt
+202526-0128,Kaya-Iloilo,Jesus Melliza,16,,normal,transfermarkt
+202526-0128,One Taguig,Isaac Opoku Agyemang,46,,normal,transfermarkt
+202526-0128,Kaya-Iloilo,Jovin Bedic,64,,normal,transfermarkt
+202526-0128,Kaya-Iloilo,Paolo Bugas,90,4,normal,transfermarkt
+202526-0129,Aguilas-UMak,Kira Yamamoto,65,,normal,transfermarkt
+202526-0130,Cebu FC,Kazuha Sudo,42,,normal,transfermarkt
+202526-0130,Stallion Laguna,Kouichi Belgira,65,,normal,transfermarkt
+202526-0131,One Taguig,Daisuke Sato,15,,normal,transfermarkt
+202526-0131,Aguilas-UMak,Ibrahim Adamu,26,,normal,transfermarkt
+202526-0132,Manila Digger,Pa Ousman Gai,30,,normal,transfermarkt
+202526-0132,Manila Digger,Pa Ousman Gai,37,,normal,transfermarkt
+202526-0132,Manila Digger,Saikou Ceesay,90,3,normal,transfermarkt
+202526-0133,Stallion Laguna,Finn McDaniel,15,,normal,transfermarkt
+202526-0133,Aguilas-UMak,Bryan Palpal-Latoc,23,,normal,transfermarkt
+202526-0133,Stallion Laguna,Terence Smith,31,,normal,transfermarkt
+202526-0133,Aguilas-UMak,Kira Yamamoto,39,,normal,transfermarkt
+202526-0134,Cebu FC,Leo Maquiling,62,,normal,transfermarkt
+202526-0135,Manila Digger,Modou Joof,28,,normal,transfermarkt
+202526-0135,One Taguig,Isaac Opoku Agyemang,46,,normal,transfermarkt

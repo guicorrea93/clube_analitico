@@ -1,0 +1,3585 @@
+{
+"3897400": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Eric Giganto",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Stephan Schröck",
+"minuto": 69,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jacob Maniti",
+"minuto": 80,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897401": {
+"placar": "0:5",
+"gols": [
+{
+"lado": "v",
+"jogador": "Curt Dizon",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alan Robertson",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mathew Custodio",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Kenshiro Daniels",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Pocholo Bugas",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"3897402": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Kainoa Bailey",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Leonardo Nogueira",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Louie Polinag",
+"minuto": 41,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kenneth Payosalan",
+"minuto": 42,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Serge Kaole",
+"minuto": 64,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897406": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Spencer Galasa",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Gabriel Silva",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hamed Hajimehdi",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Elmer Sampaga",
+"minuto": 18,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Yosuke Suzuki",
+"minuto": 82,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Gabriel Silva",
+"minuto": 88,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897404": {
+"placar": "0:5",
+"gols": [
+{
+"lado": "v",
+"jogador": "Kenshiro Daniels",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ricardo Sendra",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Simen Lyngbø",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Kenshiro Daniels",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ivan Ouano",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Louie Polinag",
+"minuto": 10,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ricardo Sendra",
+"minuto": 41,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alan Robertson",
+"minuto": 86,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897405": {
+"placar": "3:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Jarvey Gayoso",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Daizo Horikoshi",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Daizo Horikoshi",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Marius Koré",
+"minuto": 18,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jason Cordova",
+"minuto": 38,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Daniel Gadia",
+"minuto": 77,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mar Diano",
+"minuto": 81,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897409": {
+"placar": "4:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Andres Aldeguer",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Dominic Tom",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Stephan Schröck",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Chester Pabualan",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Boris Moudang",
+"minuto": 10,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Yrick Gallantes",
+"minuto": 41,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alimar Ambong",
+"minuto": 41,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kamil Amirul",
+"minuto": 45,
+"acrescimo": 2,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Spencer Galasa",
+"minuto": 76,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897407": {
+"placar": "6:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Aron Altiche",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jovin Bedic",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Eric Giganto",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jarvey Gayoso",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jovin Bedic",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Daizo Horikoshi",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jesus Melliza",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Aron Altiche",
+"minuto": 22,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Jarvey Gayoso",
+"minuto": 39,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Franco de la Torre",
+"minuto": 43,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kenneth Payosalan",
+"minuto": 76,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Oskari Kekkonen",
+"minuto": 79,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897408": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Mark Hartmann",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "JB Borlongan",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Simen Lyngbø",
+"minuto": 14,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "John Renz Saldivar",
+"minuto": 17,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mert Altınöz",
+"minuto": 38,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Amirbek Dzhuraboev",
+"minuto": 87,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Anthony Pinthus",
+"minuto": 90,
+"acrescimo": 4,
+"cor": "amarelo"
+}
+]
+},
+"3897410": {
+"placar": "0:3",
+"gols": [],
+"cartoes": []
+},
+"3897411": {
+"placar": "4:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Jarvey Gayoso",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Carlyle Mitchell",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jarvey Gayoso",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jarvey Gayoso",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ojay Clarino",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Isaac Kwame Essel",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "amarelo"
+}
+]
+},
+"3897412": {
+"placar": "3:4",
+"gols": [
+{
+"lado": "v",
+"jogador": "Mert Altınöz",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Chima Uzoka",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Chima Uzoka",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Arda Çınkır",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Finn McDaniel",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abou Sy",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Bryan Ybañez",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Matthew Nierras",
+"minuto": 44,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Elijah Liao",
+"minuto": 44,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Daniel Gadia",
+"minuto": 45,
+"acrescimo": 1,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Bryan Ybañez",
+"minuto": 83,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Gabriel Silva",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Charles Dabao III",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "vermelho"
+}
+]
+},
+"3897415": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Marius Koré",
+"minuto": 65,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Jacob Maniti",
+"minuto": 66,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Stephan Schröck",
+"minuto": 75,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897413": {
+"placar": "3:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Jarvey Gayoso",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jovin Bedic",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Daizo Horikoshi",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"3897414": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Jim Ashley Flores",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Junior Ngong Sam",
+"minuto": 51,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Spencer Galasa",
+"minuto": 53,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alimar Ambong",
+"minuto": 62,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Serge Kaole",
+"minuto": 74,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897416": {
+"placar": "5:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Jelo Facturanan",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Chima Uzoka",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Arda Çınkır",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Chima Uzoka",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mert Altınöz",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Marius Koré",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "David Basa",
+"minuto": 56,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897417": {
+"placar": "2:4",
+"gols": [
+{
+"lado": "v",
+"jogador": "Kenshiro Daniels",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Amirbek Dzhuraboev",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ricardo Sendra",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mark Hartmann",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jo Bedia",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Alan Robertson",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "contra"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Miguel De Mesa",
+"minuto": 26,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897418": {
+"placar": "3:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Stephan Schröck",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jaime Rosquillo",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ealhwine Dalam",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Junior Ngong Sam",
+"minuto": 27,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Franco de la Torre",
+"minuto": 34,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Rederick Fornis",
+"minuto": 54,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897419": {
+"placar": "7:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Arda Çınkır",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jason Cordova",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Arda Çınkır",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Arda Çınkır",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Chima Uzoka",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Arda Çınkır",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ren Okuda",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Junior Ngong Sam",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Nicolas Ferrer",
+"minuto": 7,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alassane Wade",
+"minuto": 18,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Jason Cordova",
+"minuto": 18,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kenneth Payosalan",
+"minuto": 48,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Chima Uzoka",
+"minuto": 76,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jimson Crestal",
+"minuto": 89,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897420": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Pocholo Bugas",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Hikaru Minegishi",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Jarvey Gayoso",
+"minuto": 22,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Quincy Kammeraad",
+"minuto": 25,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Hikaru Minegishi",
+"minuto": 60,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kenshiro Daniels",
+"minuto": 67,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ricardo Sendra",
+"minuto": 90,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Oskari Kekkonen",
+"minuto": 90,
+"acrescimo": 5,
+"cor": "amarelo"
+}
+]
+},
+"3897421": {
+"placar": "0:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Abou Sy",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Abou Sy",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Alen Angeles",
+"minuto": 12,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kamil Amirul",
+"minuto": 17,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Gabriel Silva",
+"minuto": 42,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Charles Pickering",
+"minuto": 60,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897423": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Robert Lopez Mendy",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Arnel Amita",
+"minuto": 19,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Stephan Schröck",
+"minuto": 33,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897422": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Hikaru Minegishi",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Ivan Ouano",
+"minuto": 26,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Elmer Sampaga",
+"minuto": 26,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mark Hartmann",
+"minuto": 90,
+"acrescimo": 2,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ousman Jeng",
+"minuto": 90,
+"acrescimo": 5,
+"cor": "amarelo"
+}
+]
+},
+"3897424": {
+"placar": "0:4",
+"gols": [
+{
+"lado": "v",
+"jogador": "Finn McDaniel",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Finn McDaniel",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Kouichi Belgira",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Juan Trujillo",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"3897426": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Alan Robertson",
+"minuto": 45,
+"acrescimo": 5,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ricardo Sendra",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Khenn Taala",
+"minuto": 25,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Amirbek Dzhuraboev",
+"minuto": 32,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kenneth Payosalan",
+"minuto": 45,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Pocholo Bugas",
+"minuto": 45,
+"acrescimo": 1,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Serge Kaole",
+"minuto": 79,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897427": {
+"placar": "0:4",
+"gols": [
+{
+"lado": "v",
+"jogador": "Leonardo Nogueira",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Finn McDaniel",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Leonardo Nogueira",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Rafa Nogueda",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Alen Angeles",
+"minuto": 36,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alimar Ambong",
+"minuto": 53,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897425": {
+"placar": "3:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Robert Lopez Mendy",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mert Altınöz",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mert Altınöz",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Arda Çınkır",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Robert Lopez Mendy",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Baris Tasci",
+"minuto": 13,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jesus Melliza",
+"minuto": 64,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Patrick Arthur",
+"minuto": 90,
+"acrescimo": 7,
+"cor": "vermelho"
+}
+]
+},
+"3897428": {
+"placar": "3:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Ricardo Sendra",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ricardo Sendra",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Marius Koré",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "JB Borlongan",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mert Altınöz",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mark Hartmann",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Jordan Jarvis",
+"minuto": 45,
+"acrescimo": 3,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ricardo Sendra",
+"minuto": 53,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Amirbek Dzhuraboev",
+"minuto": 65,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alan Robertson",
+"minuto": 73,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Anthony Pinthus",
+"minuto": 75,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Daniel Gadia",
+"minuto": 76,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Pete Forrosuelo",
+"minuto": 85,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Marius Koré",
+"minuto": 90,
+"acrescimo": 7,
+"cor": "amarelo"
+}
+]
+},
+"3897430": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Spencer Galasa",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jacob Maniti",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Alimar Ambong",
+"minuto": 27,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Elmer Sampaga",
+"minuto": 80,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897429": {
+"placar": "0:7",
+"gols": [
+{
+"lado": "v",
+"jogador": "Robert Lopez Mendy",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Audie Menzi",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Daizo Horikoshi",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Eric Giganto",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Robert Lopez Mendy",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Ryo Fujii",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jesus Melliza",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Kenneth Payosalan",
+"minuto": 35,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Serge Kaole",
+"minuto": 77,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897431": {
+"placar": "2:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Mark Hartmann",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Curt Dizon",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Dov Cariño",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jacob Maniti",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Alan Robertson",
+"minuto": 22,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Chester Pabualan",
+"minuto": 48,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alan Robertson",
+"minuto": 69,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3897432": {
+"placar": "1:4",
+"gols": [
+{
+"lado": "v",
+"jogador": "Daizo Horikoshi",
+"minuto": 5,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Eric Giganto",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Marco Casambre",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Spencer Galasa",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Eric Giganto",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Elmer Sampaga",
+"minuto": 15,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ojay Clarino",
+"minuto": 47,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Boris Moudang",
+"minuto": 51,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Spencer Galasa",
+"minuto": 57,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Arnel Amita",
+"minuto": 59,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Arnel Amita",
+"minuto": 77,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Carlyle Mitchell",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Carlyle Mitchell",
+"minuto": 90,
+"acrescimo": 4,
+"cor": "vermelho"
+}
+]
+},
+"3897433": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "JB Borlongan",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Alen Angeles",
+"minuto": 22,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Daniel Gadia",
+"minuto": 41,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mert Altınöz",
+"minuto": 66,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kainoa Bailey",
+"minuto": 77,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Miguel Mendoza",
+"minuto": 81,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Rafa Nogueda",
+"minuto": 90,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Charles Dabao III",
+"minuto": 90,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897436": {
+"placar": "3:0",
+"gols": [],
+"cartoes": []
+},
+"3897434": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Daizo Horikoshi",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jesus Melliza",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Kouichi Belgira",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Alen Angeles",
+"minuto": 45,
+"acrescimo": 2,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ryo Fujii",
+"minuto": 69,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Simone Rota",
+"minuto": 77,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Jarvey Gayoso",
+"minuto": 77,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897435": {
+"placar": "0:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Junior Ngong Sam",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jim Ashley Flores",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Junior Ngong Sam",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Mauro Acot",
+"minuto": 28,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Eldwin Escosora",
+"minuto": 72,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Michael Menzi",
+"minuto": 89,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Spencer Galasa",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "amarelo"
+}
+]
+},
+"3945464": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Arda Çınkır",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Alimar Ambong",
+"minuto": 90,
+"acrescimo": 2,
+"cor": "amarelo"
+}
+]
+},
+"3897437": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Kenshiro Daniels",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Kenshiro Daniels",
+"minuto": 45,
+"acrescimo": 1,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mark Hartmann",
+"minuto": 58,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Leonardo Nogueira",
+"minuto": 75,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897439": {
+"placar": "1:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Jaime Rosquillo",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Richard Talaroc",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "v",
+"jogador": "Noti Nuñez",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jim Ashley Flores",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Stephan Schröck",
+"minuto": 6,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Serge Kaole",
+"minuto": 38,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khenn Taala",
+"minuto": 56,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Andres Aldeguer",
+"minuto": 61,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3897440": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Arnel Amita",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Kenshiro Daniels",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Jarvey Gayoso",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Alan Robertson",
+"minuto": 90,
+"acrescimo": 2,
+"cor": "amarelo"
+}
+]
+},
+"3897441": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Dov Cariño",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Rafa Nogueda",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Dov Cariño",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Kamil Amirul",
+"minuto": 38,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Leonardo Nogueira",
+"minuto": 70,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4028673": {
+"placar": "2:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Daniel Gadia",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Daizo Horikoshi",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Leaford Allen",
+"minuto": 45,
+"acrescimo": 5,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Elijah Liao",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Daizo Horikoshi",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Roberto Corsame",
+"minuto": 17,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Daizo Horikoshi",
+"minuto": 17,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Simone Rota",
+"minuto": 45,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Daniel Gadia",
+"minuto": 45,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "JB Borlongan",
+"minuto": 45,
+"acrescimo": 2,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Fitch Arboleda",
+"minuto": 54,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Baris Tasci",
+"minuto": 87,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Nicolas Ferrer",
+"minuto": 88,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4028670": {
+"placar": "4:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Dennis Chung",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ibrahima N'Dour",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Andres Aldeguer",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Andres Aldeguer",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Patrick Grogg",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"4028672": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Roberto Corsame",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Miguel Mendoza",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Miguel Mendoza",
+"minuto": 28,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Leaford Allen",
+"minuto": 28,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Baris Tasci",
+"minuto": 41,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Patrick Deyto",
+"minuto": 74,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"4028671": {
+"placar": "4:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Daizo Horikoshi",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jesus Melliza",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Arnel Amita",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Dylan Nobiraki",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Peter Banaynal",
+"minuto": 16,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Serge Kaole",
+"minuto": 17,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Dylan Nobiraki",
+"minuto": 18,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Milad Behgandom",
+"minuto": 36,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Amir Aningalan",
+"minuto": 55,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jim Ashley Flores",
+"minuto": 70,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4028873": {
+"placar": "5:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Daizo Horikoshi",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Dylan Nobiraki",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jesus Melliza",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Eric Giganto",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Tamon Horikoshi",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "David Asare",
+"minuto": 34,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4039183": {
+"placar": "1:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Ivan Ouano",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Marius Koré",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Junior Ngong Sam",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Kintaro Miyagi",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "John Renz Saldivar",
+"minuto": 43,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ibrahim Moro",
+"minuto": 74,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Amir Aningalan",
+"minuto": 79,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Joseph Ceniza",
+"minuto": 83,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Rintaro Hama",
+"minuto": 83,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Nicolas Ferrer",
+"minuto": 87,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"4039182": {
+"placar": "0:3",
+"gols": [],
+"cartoes": []
+},
+"4028874": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Rintaro Hama",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Gavin Muens",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Daniel Gadia",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Mert Altınöz",
+"minuto": 9,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Daniel Gadia",
+"minuto": 39,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Justin Frias",
+"minuto": 52,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Dennis Chung",
+"minuto": 77,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Roberto Corsame",
+"minuto": 78,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Marius Koré",
+"minuto": 79,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4039181": {
+"placar": "0:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Jarvey Gayoso",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mar Diano",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Arnel Amita",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Miguel Mendoza",
+"minuto": 63,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4039180": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Zac Ford",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Louie Polinag",
+"minuto": 50,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Elmer Sampaga",
+"minuto": 80,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4039184": {
+"placar": "3:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Andres Aldeguer",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Audie Menzi",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jarvey Gayoso",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Arnel Amita",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Yrick Gallantes",
+"minuto": 56,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Pocholo Bugas",
+"minuto": 66,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Johnmar Barsanilla",
+"minuto": 72,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Dylan Nobiraki",
+"minuto": 90,
+"acrescimo": 3,
+"cor": "amarelo"
+}
+]
+},
+"4039185": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "David Basa",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Daniel Gadia",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ivan Ouano",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Ibrahima N'Dour",
+"minuto": 17,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ben Diarra",
+"minuto": 23,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jun Badelic",
+"minuto": 49,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Spencer Galasa",
+"minuto": 65,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4068311": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Abraham Placito",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Alen Angeles",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Kouichi Belgira",
+"minuto": 43,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4039186": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Rintaro Hama",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Kenneth Payosalan",
+"minuto": 79,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Michael Asong",
+"minuto": 83,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Steven Patalinghug",
+"minuto": 83,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4058500": {
+"placar": "2:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Jarvey Gayoso",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Andres Aldeguer",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Daizo Horikoshi",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Daizo Horikoshi",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Pocholo Bugas",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Kamil Amirul",
+"minuto": 51,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4039187": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Jo Bedia",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Ziggy Ae",
+"minuto": 49,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Nathan Rilloraza",
+"minuto": 53,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alen Angeles",
+"minuto": 63,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Elmer Sampaga",
+"minuto": 67,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Bryan Ybañez",
+"minuto": 71,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jo Bedia",
+"minuto": 90,
+"acrescimo": 5,
+"cor": "amarelo"
+}
+]
+},
+"4039188": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Rintaro Hama",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Daniel Gadia",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Daniel Gadia",
+"minuto": 29,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Spencer Galasa",
+"minuto": 32,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ben Diarra",
+"minuto": 69,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Christian Schaffner",
+"minuto": 70,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4039189": {
+"placar": "0:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Kraig Bonanken",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Troy Limbo",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Finn McDaniel",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Kainoa Bailey",
+"minuto": 37,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Eldwin Escosora",
+"minuto": 80,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Miguel Mendoza",
+"minuto": 83,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4058503": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Daizo Horikoshi",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Elijah Liao",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Marius Koré",
+"minuto": 23,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Arnel Amita",
+"minuto": 69,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jovin Bedic",
+"minuto": 83,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4058502": {
+"placar": "4:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Abraham Placito",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Rafa Nogueda",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Juan Trujillo",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Kraig Bonanken",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Zac Ford",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Miguel Mendoza",
+"minuto": 13,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4058501": {
+"placar": "0:3",
+"gols": [],
+"cartoes": []
+},
+"4067747": {
+"placar": "6:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Milad Behgandom",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mar Diano",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jesus Melliza",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Eric Giganto",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Junior Ngong Sam",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jarvey Gayoso",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Eric Giganto",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Kenneth Payosalan",
+"minuto": 32,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4068315": {
+"placar": "3:0",
+"gols": [],
+"cartoes": []
+},
+"3897442": {
+"placar": "2:6",
+"gols": [
+{
+"lado": "v",
+"jogador": "Chima Uzoka",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "JB Borlongan",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Junior Ngong Sam",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Daniel Gadia",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jimson Crestal",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Chima Uzoka",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Roberto Corsame",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Roberto Corsame",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Jay Soberano",
+"minuto": 12,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Daniel Gadia",
+"minuto": 13,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Serge Kaole",
+"minuto": 40,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Junior Ngong Sam",
+"minuto": 40,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Eldwin Escosora",
+"minuto": 43,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Franco de la Torre",
+"minuto": 46,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4068314": {
+"placar": "3:0",
+"gols": [],
+"cartoes": []
+},
+"4068316": {
+"placar": "1:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Tamon Horikoshi",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abraham Placito",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jesus Melliza",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jarvey Gayoso",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Tamon Horikoshi",
+"minuto": 10,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"4068312": {
+"placar": "1:5",
+"gols": [
+{
+"lado": "v",
+"jogador": "Dylan Nobiraki",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Tamon Horikoshi",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Fitch Arboleda",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jovin Bedic",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Daizo Horikoshi",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ibrahima N'Dour",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Michael Simms",
+"minuto": 42,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Spencer Galasa",
+"minuto": 50,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Marwin Angeles",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "amarelo"
+}
+]
+},
+"4068313": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Alen Angeles",
+"minuto": 20,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Jason Cordova",
+"minuto": 36,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Rafa Nogueda",
+"minuto": 63,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Abraham Placito",
+"minuto": 75,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Marius Koré",
+"minuto": 75,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Shirmar Felongco",
+"minuto": 78,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "m",
+"jogador": "Daniel Gadia",
+"minuto": 78,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"4068318": {
+"placar": "3:0",
+"gols": [],
+"cartoes": []
+},
+"4068320": {
+"placar": "3:0",
+"gols": [],
+"cartoes": []
+},
+"4068317": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Jon Nebreja",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Christian Jamon",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Theodore Travis",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Jessie Semblante",
+"minuto": 28,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ali Ghamloush",
+"minuto": 30,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Michael Asong",
+"minuto": 32,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kirk Eman See",
+"minuto": 32,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ibrahima N'Dour",
+"minuto": 32,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Elmer Sampaga",
+"minuto": 53,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kenneth Payosalan",
+"minuto": 80,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kenneth Payosalan",
+"minuto": 90,
+"acrescimo": 5,
+"cor": "vermelho"
+}
+]
+}
+}

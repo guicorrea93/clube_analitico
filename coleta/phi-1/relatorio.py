@@ -36,7 +36,8 @@ Series dos 6 primeiros e o grupo de classificação dos 5 últimos são a segund
 primeira); 2024/25 sem a Final Series (o campeão é o 1º da fase regular).
 
 **O que há:** todas as 8 edições com a tabela final e todos os jogos da RSSSF, com a data e a rodada (de 2024/25 em
-diante também o estádio); autores de gol só na final de 2017 (nenhuma fonte acessível tem os outros); sem cartões.
+diante também o estádio); autores de gol e cartões de 2020 em diante pelas súmulas do transfermarkt (as de 2017 a 2019
+vêm sem os lances; em 2017, só os 5 gols da final, da RSSSF).
 
 **Fontes:** RSSSF (`data/coleta/phi-1/rsssf/`, pasta `tablesp/`: uma página por temporada, `phil2017.html` a
 `phil2026.html`; a de 2022/23 é a `phil2022.html`, a de 2024/25 a `phil2025.html` e a de 2025/26 a `phil2026.html`);
@@ -64,7 +65,9 @@ linhas); 2024/25: o mando de 5 jogos pelo ogol e pela matriz da Wikipédia, que 
 (`importar.mando_ogol_wiki`). Classificação: a tabela final da RSSSF, com o campeão em cima; 2017 pela Final Series e
 pela fase regular; 2025/26 pelos dois grupos; 2022/23 com o ADT e o United City no fim, fora da classificação ("-." na
 RSSSF). Pontos por vitória: 3. Sem rebaixamento (a PFL não tem divisão de baixo). Artilheiro: o 1º da tabela "Top
-goalscorers" do artigo de cada temporada na Wikipédia (em 2024 igual ao da RSSSF).
+goalscorers" do artigo de cada temporada na Wikipédia, só quando uma segunda fonte confere (D-75): a RSSSF em 2024, a
+soma dos gols com autor das súmulas do transfermarkt em 2020, 2022/23, 2024/25 e 2025/26; 2017, 2018 e 2019 ficam sem
+(a Wikipédia é a única fonte).
 
 **Regras comuns da Ásia (recado da revisão de 30/12/2026):** o jogo suspenso e terminado na mesma noite (2024/25,
 Stallion Laguna x Kaya-Iloilo) leva a nota "suspenso em 10/11/2024 e completado em 10/11/2024" (D-259). Sem intervalo de
@@ -72,9 +75,10 @@ datas (D-228) nem dia com "?" (D-246) na PFL. A ordem de 2017 (final, 3º lugar,
 título e grupo de classificação, cada um pela tabela) já seguem a fase alcançada: não mudaram.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha nas 8 edições); a tabela da RSSSF contra a da
-Wikipédia; os placares da RSSSF contra os do ogol e contra a matriz da Wikipédia.
+Wikipédia; os placares da RSSSF contra os do ogol, contra o calendário do transfermarkt (todas as temporadas) e contra
+a matriz da Wikipédia.
 
-**Resumo:** {n_j} jogos, {n_g} gols com autor; sem cartões.
+**Resumo:** {n_j} jogos, {n_g} gols com autor.
 """
 
 

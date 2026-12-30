@@ -62,9 +62,85 @@ FORA_CLASSIFICACAO = {
 OBS_LINHA: dict = {}
 # nota do artilheiro da Wikipédia: temporada -> texto (com o "; " na frente)
 ARTILHEIRO_NOTA = {
-    "2017": "; a Wikipédia não diz se a contagem soma a Final Series (ele marcou 1 gol na final)",
     "2024": "; a RSSSF dá o mesmo (\"Topscorers: 23 J. Gayoso (Kaya-Iloilo)\")",
 }
+# a temporada sem artilheiro por falta da segunda fonte (D-75): temporada -> o porquê (procurado em 30/12/2026)
+_SEM_2A = ("a RSSSF não tem a lista de artilheiros, o ogol não tem os autores e as súmulas do transfermarkt dessa "
+           "temporada vêm sem os gols")
+ARTILHEIRO_SEM = {
+    "2017": "a Wikipédia dá Bienvenido Marañón (United City) com 22, sem dizer se soma a Final Series; " + _SEM_2A,
+    "2018": "a Wikipédia dá Robert Lopez Mendy (Kaya-Iloilo) com 18; " + _SEM_2A,
+    "2019": "a Wikipédia dá Jordan Mintah (Kaya-Iloilo) com 31; " + _SEM_2A,
+}
+
+
+def _sobrenome(nome: str) -> str:
+    """O último nome, sem acento e em minúsculas, para conferir o artilheiro entre duas fontes ("Bienvenido Marañón")."""
+    import unicodedata
+    t = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower()
+    return (re.findall(r"[a-z]+", t) or [""])[-1]
+
+
+def sumulas_tm(r: dict, tp: str, jogos: list[dict]) -> None:
+    """Os autores dos gols e os cartões das súmulas do transfermarkt (de 2020 em diante; pendência de 30/12/2026): cada
+    jogo da RSSSF casa com o jogo do calendário do transfermarkt do mesmo par, com o mesmo placar (no mesmo mando ou no
+    mando trocado), até 3 dias de diferença na data (ou o único que sobra com esse placar); entra só a súmula cujo placar final e cujos gols de cada lado fecham
+    com o placar do jogo. O clube de cada gol é o que ganhou o gol (o placar parcial da súmula), também no gol contra."""
+    sm = F.sumulas_tm(tp)
+    if not sm:
+        return
+    tm = F.transfermarkt(tp)
+    usados: set = set()
+    dist = lambda j, x: abs((date.fromisoformat(j["data"]) - date.fromisoformat(x["data"])).days) if j["data"] and x["data"] else 99
+    n_gols = n_jogos = n_cart = sem = 0
+    alvo = [j for j in jogos if not j.get("awd") and j["gm"] is not None]
+
+    def chave(j: dict) -> tuple:   # o par e os gols de cada clube, sem o mando
+        return tuple(sorted(((j["mandante"], j["gm"]), (j["visitante"], j["gv"]))))
+    # 1º o jogo do transfermarkt com a mesma chave até 3 dias (o mais perto); depois, o que sobrar com a mesma chave
+    # quando sobra um só de cada lado (o transfermarkt às vezes põe o jogo na data de outra rodada: 2022/23, Maharlika
+    # 1-4 Kaya-Iloilo em 22/10 em vez de 22/09)
+    casado: dict[int, dict] = {}
+    for j in alvo:
+        cands = [(dist(j, x), x["mandante"] != j["mandante"], k, x) for k, x in enumerate(tm)
+                 if id(x) not in usados and chave(x) == chave(j) and dist(j, x) <= 3]
+        if cands:
+            x = min(cands, key=lambda t: t[:3])[3]
+            casado[id(j)] = x
+            usados.add(id(x))
+    sobra_j = defaultdict(list)
+    for j in alvo:
+        if id(j) not in casado:
+            sobra_j[chave(j)].append(j)
+    sobra_x = defaultdict(list)
+    for x in tm:
+        if id(x) not in usados:
+            sobra_x[chave(x)].append(x)
+    for k, js in sobra_j.items():
+        if len(js) == 1 and len(sobra_x.get(k, [])) == 1:
+            casado[id(js[0])] = sobra_x[k][0]
+    for j in alvo:
+        x = casado.get(id(j))
+        s = sm.get(x["fonte_id"].split(":")[1]) if x else None
+        if not s or s["placar"] != f"{x['gm']}:{x['gv']}":
+            sem += 1
+            continue
+        lados = {"m": x["mandante"], "v": x["visitante"]}
+        gols = [{"clube": lados[g["lado"]], "jogador": g["jogador"], "minuto": g["minuto"], "acrescimo": g["acrescimo"],
+                 "tipo": g["tipo"], "fonte": "transfermarkt"} for g in s["gols"]]
+        if j["gm"] + j["gv"] and (len(gols) != j["gm"] + j["gv"]
+                                  or sum(1 for g in gols if g["clube"] == j["mandante"]) != j["gm"]):
+            sem += 1
+            continue
+        n_jogos += 1
+        if not j["gols"]:
+            j["gols"] = gols
+            n_gols += len(gols)
+        j["cartoes"] = [{"clube": lados[c["lado"]], "jogador": c["jogador"], "minuto": c["minuto"],
+                         "acrescimo": c["acrescimo"], "cor": c["cor"], "fonte": "transfermarkt"} for c in s["cartoes"]]
+        n_cart += len(j["cartoes"])
+    r["obs"].append(f"autores dos gols e cartões das súmulas do transfermarkt em {n_jogos} de {len(alvo)} jogos ({n_gols} "
+                    f"gols, {n_cart} cartões)" + (f"; {sem} jogo(s) sem súmula que feche com o placar" if sem else ""))
 
 
 def tabela(jogos: list[dict], pv: int) -> dict[str, dict]:
@@ -307,6 +383,7 @@ def edicao(of: dict) -> dict:
         r["difs"].append(f"{len(liga)} jogos para {r['esperados']} esperados")
     mando_ogol_wiki(r, liga, F.ogol(tp), tp)
     conferir(liga, F.ogol(tp), "ogol", r)
+    conferir(liga, F.transfermarkt(tp), "transfermarkt", r)   # a terceira fonte (pendências de 30/12/2026)
     if not F.ogol(tp):
         r["obs"].append("o ogol não tem os jogos da temporada (a edição dele está vazia)")
     conf_wiki(r, liga, tp)
@@ -410,8 +487,10 @@ def main() -> None:
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     usadas_div: set = set()
+    ca_l: list[dict] = []
     for r in res:
         of, tp = r["of"], r["tp"]
+        sumulas_tm(r, tp, r["jogos"])
         ini, fim = anos(tp)
         vice = of.get("vice") or (r["clf"][1]["clube"] if len(r["clf"]) > 1 else "")
         usados |= {c for c in (of["campeao"], vice) if c}
@@ -422,7 +501,8 @@ def main() -> None:
         ed_l.append({"temporada": tp, "ano_inicio": ini, "ano_fim": fim, "nome_oficial": nome_oficial(tp),
                      "num_clubes": r["n"] or "", "pontos_vitoria": r["pv"] or "", "formato": r["formato"],
                      "campeao": of["campeao"] or "", "vice": vice, "co_campeao": "",
-                     "fontes": "lista de campeões (RSSSF); jogos: RSSSF; tabela: RSSSF; conferência: ogol e Wikipédia",
+                     "fontes": "lista de campeões (RSSSF); jogos: RSSSF; tabela: RSSSF; conferência: ogol, Wikipédia e "
+                               "transfermarkt" + ("; autores dos gols e cartões: transfermarkt" if F.sumulas_tm(tp) else ""),
                      "observacao": "; ".join(r["obs"])})
         for o, (f, tipo, serie, ng) in enumerate(r["fases"], 1):
             fa_l.append({"temporada": tp, "ordem": o, "fase": f, "tipo": tipo, "num_grupos": ng, "formato_serie": serie,
@@ -460,6 +540,8 @@ def main() -> None:
             for g in j["gols"]:
                 go_l.append(dict(g, partida_id=pid))
                 autores_ed += 1
+            for c in j.get("cartoes") or []:
+                ca_l.append(dict(c, partida_id=pid))
         for c in r["clf"]:
             cf_l.append(dict(c, temporada=tp))
             usados.add(c["clube"])
@@ -474,24 +556,36 @@ def main() -> None:
                 nomes_fonte[of[chave_clube]]["rsssf"].add((re.sub(r"\s*\(.*?\)", "", of[chave_nome]), ini))
         for w in F.wiki_tabela(tp) + [x for t in F.wiki_tabelas(tp) for x in t]:
             nomes_fonte[w["clube"]]["wikipedia"].add((w["nome"].replace("–", "-"), ini))
+        # o artilheiro (D-75: só com duas fontes que se conferem): a tabela "Top goalscorers" do artigo da temporada na
+        # Wikipédia, conferida com a RSSSF (ARTILHEIRO_NOTA, 2024) ou com a soma dos gols com autor das súmulas do
+        # transfermarkt (ao menos 95% dos gols com autor); sem a segunda fonte, a temporada fica sem artilheiro
         art_w, upd = F.wiki.artilheiros(tp)
-        if art_w:   # os autores só existem na final de 2017: o artilheiro vem da tabela do artigo da temporada
-            for jog, c, g in art_w:
-                ar_l.append({"temporada": tp, "jogador": jog, "clube": c, "gols": g,
-                             "fonte": "Wikipédia (artigo da temporada, \"Top goalscorers\"" + (f", atualizado em {upd}" if upd else "")
-                                      + ")" + ARTILHEIRO_NOTA.get(tp, "")})
-        elif gols_ed and autores_ed >= 0.95 * gols_ed:
-            por = defaultdict(Counter)
+        por = defaultdict(Counter)
+        gols_campo = sum((j["gm"] or 0) + (j["gv"] or 0) for j in jogos if not j.get("awd"))   # o jogo dado não tem autor
+        if gols_campo and autores_ed >= 0.95 * gols_campo:
             for j in jogos:
                 for g in j["gols"]:
                     if g["tipo"] != "contra":
                         por[g["jogador"]][g["clube"]] += 1
-            if por:
-                topo = max(sum(c.values()) for c in por.values())
-                for p_, c in por.items():
-                    if sum(c.values()) == topo:
-                        ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+        topo = max((sum(c.values()) for c in por.values()), default=0)
+        soma = {_sobrenome(p_): (p_, c, topo) for p_, c in por.items() if sum(c.values()) == topo} if topo else {}
+        fonte_w = ("Wikipédia (artigo da temporada, \"Top goalscorers\"" + (f", atualizado em {upd}" if upd else "") + ")")
+        if art_w and tp == "2024":   # a RSSSF confere (ARTILHEIRO_NOTA)
+            for jog, c, g in art_w:
+                ar_l.append({"temporada": tp, "jogador": jog, "clube": c, "gols": g, "fonte": fonte_w + ARTILHEIRO_NOTA[tp]})
+        elif art_w and soma and all(_sobrenome(jog) in soma and g == topo for jog, c, g in art_w) and len(art_w) == len(soma):
+            for jog, c, g in art_w:
+                ar_l.append({"temporada": tp, "jogador": jog, "clube": c, "gols": g,
+                             "fonte": f"{fonte_w}; confere com a soma dos gols com autor das súmulas do transfermarkt "
+                                      f"({autores_ed} de {gols_campo}: {soma[_sobrenome(jog)][0]}, {g})"})
+        elif art_w or soma:
+            ed_l[-1]["observacao"] = "; ".join(x for x in (ed_l[-1]["observacao"], "sem artilheiro (D-75, duas fontes que "
+                                               "se conferem): " + ARTILHEIRO_SEM.get(tp, (
+                                                   f"a Wikipédia dá {', '.join(f'{a} ({g})' for a, _, g in art_w)}"
+                                                   if art_w else "a Wikipédia não tem a tabela") + (
+                                                   f" e a soma dos gols com autor do transfermarkt ({autores_ed} de "
+                                                   f"{gols_campo}) dá {', '.join(f'{a} ({t})' for a, _, t in soma.values())}"
+                                                   if soma else ", sem segunda fonte"))) if x)
         n_liga = r.get("n_conf", len(jogos))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": r["esperados_total"] or "",
@@ -540,7 +634,7 @@ def main() -> None:
                           "gols_visitante", "penaltis_mandante", "penaltis_visitante", "resultado_especial", "estadio", "cidade",
                           "publico", "fonte", "fonte_id", "gols_texto", "observacao"], pa_l)
     escrever("gols", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], go_l)
-    escrever("cartoes", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
+    escrever("cartoes", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], ca_l)
     escrever("classificacao_final", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro",
                                      "gols_contra", "pontos", "ajuste_pontos", "situacao", "fonte", "observacao"], cf_l)
     escrever("classificacao_rodada", ["temporada", "rodada", "clube", "posicao", "pontos", "jogos", "vitorias", "empates",

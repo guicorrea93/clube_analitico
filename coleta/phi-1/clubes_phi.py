@@ -99,15 +99,15 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(jpv|jp voltes)( marikina)?$", "JPV Marikina"),
     (r"^kaya( makati| iloilo)?$", "Kaya-Iloilo"),
     (r"^(meralco( manila)?|loyola( meralco sparks| victorias)?)$", "Loyola (Filipinas)"),
-    (r"^maharlika( manila| taguig)?$", "Maharlika"),
+    (r"^maharlika( manila| taguig| taguig manila)?$", "Maharlika"),   # "Maharlika Taguig FC Manila FC" (transfermarkt)
     (r"^manila digger$", "Manila Digger"),
     (r"^manila montet$", "Manila Montet"),
     (r"^(valenzuela pb )?mendiola( 1991)?$", "Mendiola 1991"),
     (r"^(one taguig|city of taguig)$", "One Taguig"),
     (r"^(philippine )?air force$|^paf$", "Philippine Air Force"),
     (r"^(philippine )?army$", "Philippine Army"),
-    (r"^(philippine (youth (national team|nt)|ynt)|pff developmental team|philippines u 20|philippines national under 20 "
-     r"football team)$", "Philippine Youth National Team"),
+    (r"^(philippine (youth (national team|nt)|ynt)|pff (developmental|youth national) team|philippines u 20|"
+     r"philippines national under 20 football team)$", "Philippine Youth National Team"),
     (r"^stallion( laguna)?$", "Stallion Laguna"),
     (r"^tuloy$", "Tuloy"),
     (r"^(united city|ceres( negros| la salle)?)$", "United City"),
