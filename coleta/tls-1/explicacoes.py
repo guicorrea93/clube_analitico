@@ -29,7 +29,9 @@ CAMPEAO: dict = {}
 DIVERGENCIA: dict = {
     ("2017", "2017-07-01", "Boavista Timor-Leste", "Cacusan"):
         "divergência: a matriz da Wikipédia dá o mando ao Cacusan (Cacusan 2-3 Carsae); a RSSSF e o ogol dão o Carsae "
-        "em casa, como no 1-1 de 04/03 (o mesmo mando nos dois jogos do par); fica a RSSSF (a confirmar)",
+        "em casa, como no 1-1 de 04/03 (o mesmo mando nos dois jogos do par); a Wikipédia de dá também Cacusan 2:3 "
+        "Carsae em 01/07 (Maliana), citando a postagem da LFA, e a fr (matriz) dá Carsae 3-2 Cacusan e Cacusan 1-1 "
+        "Carsae; as fontes não fecham; fica a RSSSF (a confirmar)",
     ("2026", "2026-06-27", "Emmanuel", "Aitana"):
         "divergência: o ogol dá o mando ao Aitana (Aitana 1-1 Emmanuel, em 27/06); a RSSSF dá o mando ao Emmanuel, e o "
         "artigo da temporada na Wikipédia não tem a matriz de resultados; fica a RSSSF (a confirmar)",
@@ -44,7 +46,9 @@ TABELA_RSSSF: dict = {
     "2017": "a RSSSF e o ogol dão o Carsae (hoje Boavista Timor-Leste) em casa nos dois jogos contra o Cacusan (1-1 em "
             "04/03 e 3-2 em 01/07), e a matriz da Wikipédia dá o segundo como Cacusan 2-3 Carsae; com o mando da "
             "Wikipédia, cada clube teria 7 jogos em casa (com o da RSSSF, o Carsae tem 8 e o Cacusan 6); sem prova, fica "
-            "a RSSSF (a confirmar; os jogos eram todos em Dili)",
+            "a RSSSF (a confirmar; os jogos eram em campo neutro: a Wikipédia de dá Maliana e Baucau); a Wikipédia de "
+            "concorda com a en (Carsae 1:1 Cacusan em 04/03 e Cacusan 2:3 Carsae em 01/07), e a fr põe o mando ao "
+            "contrário nos dois jogos (Cacusan 1-1 Carsae e Carsae 3-2 Cacusan) (procurado em 30/12/2026)",
     "2019": "a matriz da Wikipédia dá Ponta Leste 3-1 Karketu Dili; a RSSSF e o ogol dão 1-2 (10/08), e a tabela da "
             "Wikipédia é igual à da RSSSF: o erro é da matriz",
     "2025": "a matriz da Wikipédia dá AS Marca 1-2 Porto Taibesse (o mando ao contrário); a RSSSF e o ogol dão Porto "
@@ -70,7 +74,7 @@ TEXTO_TEMPORADA = {
     "2023": "turno único com 9 clubes (fevereiro a abril de 2023); o Lalenok United desistiu antes do começo (RSSSF: "
             "\"withdrew\"); o Benfica Laulara não foi ao jogo da última rodada contra o Karketu Dili (dado 0-5), perdeu "
             "3 pontos e foi rebaixado como punição a mais, mas o rebaixamento foi revogado depois (o ogol também dá o 0-5); 2022 não teve "
-            "liga; o artigo da temporada na Wikipédia não existe (só a conferência com o ogol)",
+            "liga; o artigo da temporada na Wikipédia en não existe; o da Wikipédia de (\"Liga Futebol Amadora Primeira Divisão 2023\") dá os 36 jogos com a data e o placar iguais aos do pacote (o Benfica Laulara x Karketu Dili em nota: o não comparecimento), conferido em 30/12/2026",
     "2025": "turno único com 10 clubes (maio a agosto de 2025); o desempate dos clubes com os mesmos pontos é o confronto "
             "direto (RSSSF: os números entre colchetes da tabela); a Atlético Ultramar/Coração passou a se chamar "
             "Coração FC; 2024 não teve liga (a Copa FFTL no lugar)",

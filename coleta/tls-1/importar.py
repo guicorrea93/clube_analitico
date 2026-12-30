@@ -13,8 +13,10 @@
 - Classificação: a tabela final da RSSSF, com o campeão em cima.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
   contra o ogol e contra a matriz da Wikipédia.
-- Artilheiro: o da tabela "Top scorers" do artigo da Primeira Divisão na Wikipédia (wiki.artilheiros); o clube que a
-  coluna não dá (2021) vem dos autores da RSSSF; em 2021 a soma dos autores da RSSSF confere.
+- Artilheiro: o da tabela "Top scorers" do artigo da Primeira Divisão na Wikipédia (wiki.artilheiros), só onde uma
+  segunda fonte confere (D-75: TOPS_RSSSF ou a soma dos autores da RSSSF); o clube que a coluna não dá (2021) vem dos
+  autores da RSSSF.
+- Rebaixado: o "Relegated" da tabela final da RSSSF, menos REBAIXADO_SEM_PROVA (conferência de 30/12/2026).
 
 Uso: python coleta/tls-1/importar.py [temporada ...]   (ex.: 2016 2023)
 """
@@ -60,14 +62,35 @@ OBS_LINHA = {
     ("2025", "Ponta Leste"): "empatado com o Benfica Laulara e a Académica de Dili em 9 pontos; desempate pelo confronto "
                              "direto (RSSSF: \"[2 0 0 2 1-5 0]\")",
 }
+# artilheiro só onde duas fontes se conferem (D-75; conferência de 30/12/2026): a tabela "Top scorers" da Wikipédia e a
+# linha "Topscorer" da RSSSF ou o artigo da temporada na Wikipédia de (TOPS_RSSSF) ou a soma dos autores da RSSSF (temporada com 90% ou mais dos gols com autor).
+# Ficam de fora, por serem só da Wikipédia en (o artigo da liga e o da temporada copiam um ao outro; a fonte citada é uma
+# postagem da LFA no Facebook, que não abre; a de dá o Wanggai em 2016, mas sem o número de gols): 2016 Patrich Wanggai 10, 2019 Daniel Adade 12, 2023 Edit
+# Savio 7, 2025 José Santos 7 e 2026 Ítalo Pimentel (8 no artigo da liga, 7 no da temporada); e 2021 Hasan Costa (5 na
+# Wikipédia; os autores da RSSSF dão 4 a ele e 1 a um "Husen Costa" do mesmo clube, nome que não se junta sem prova).
+# Procurados em 30/12/2026, sem achar: ogol (jogos sem eventos), bola.com, Tatoli, globalsportsarchive, Wikipédia de e fr
+# (wikipedia/outras_linguas/: o artilheiro vazio em 2019, 2021, 2023 e 2025).
+TOPS_RSSSF = {"2018": ("Fábio Christian", 17),   # "Topscorer: 17 Fabio Cristian (Atlético Ultramar)"
+              "2017": ("Tingga", 13)}            # não é da RSSSF: a Wikipédia de (ARTILHEIRO_NOTA de 2017)
+# grafias do mesmo jogador nos autores da RSSSF (só com prova; conferência de 30/12/2026): nome na página -> nome que fica.
+# "Jose Almeida" (DIT 1-3 Assalam, 28/11/2021) e "José Almeida" (DIT 1-1 Lalenok, 17/12/2021): só o acento muda, o mesmo
+# clube e a mesma temporada. Não se juntam, por falta de prova: "Augustu da Costa" x "Augusto da Costa" (Assalam, 2021) e
+# "Husen Costa" x "Hasan Costa" (Assalam, 2021; Husen e Hasan são nomes diferentes).
+GRAFIA = {"Jose Almeida": "José Almeida"}
 # nota do artilheiro: temporada ou (temporada, jogador) -> texto (com o "; " na frente)
 ARTILHEIRO_NOTA = {
-    "2018": "; a RSSSF dá o mesmo (\"Topscorer: 17 Fabio Cristian (Atlético Ultramar)\")",
-    ("2021", "Hasan Costa"): "; a RSSSF dá 4 gols a Hasan Costa e 1 a um \"Husen Costa\", do mesmo clube (DIT 1-3 "
-                             "Assalam, 28/11): provavelmente o mesmo jogador, como a Wikipédia conta (5)",
+    "2017": "; a Wikipédia de dá o mesmo (\"Henrique Conceição (Karketu Dili; 13 Tore)\", com a postagem da LFA de "
+            "16/09/2017: \"Henrique Conceição Melhor Marcador Ho 13 Golus\")",
+    "2018": "; a RSSSF dá o mesmo (\"Topscorer: 17 Fabio Cristian (Atlético Ultramar)\"), e a Wikipédia de também (17); a "
+            "fr dá \"Fabio Cristian (13)\"",
     ("2021", "Francyatma Kefi"): "; a RSSSF escreve \"Francyatma Ima Kefi\"",
-    "2026": "; o quadro do artigo da temporada dá 7 gols",
 }
+# "Relegated" da RSSSF que outra fonte contradiz e a temporada seguinte ainda não confirma: (temporada, clube) -> nota.
+# Não ficam rebaixados (só quem a página e uma segunda fonte provam; conferência de 30/12/2026).
+_NOTA_2026 = ("a RSSSF dá \"Relegated\" (o 7º ao 10º, e só 2 sobem da Segunda); a Wikipédia en (\"relegated = AS Marca, "
+              "Aitana\") e a fr (\"relégué fin = Marca FC, FC Aitana\") dão só o 9º e o 10º; a temporada 2027 decide: "
+              "não fica rebaixado (a confirmar)")
+REBAIXADO_SEM_PROVA = {("2026", "Coração"): _NOTA_2026, ("2026", "Assalam"): _NOTA_2026}
 # os clubes que desistiram antes de jogar (RSSSF: "-. ... withdrew", sem números): fora da classificação
 DESISTENTES = {"2021": ["Boavista Timor-Leste"], "2023": ["Lalenok United"]}
 
@@ -267,7 +290,8 @@ def autores(j: dict) -> tuple[list[dict], str]:
     if not a:
         return [], j["autores"].strip("[] ")
     lados = (j["mandante"], j["visitante"])
-    gols = [{"clube": lados[i], "jogador": re.sub(r"\s+", " ", nome).strip(" .,'"), "minuto": mi, "acrescimo": ac,
+    gols = [{"clube": lados[i], "jogador": GRAFIA.get(re.sub(r"\s+", " ", nome).strip(" .,'"),
+                                                   re.sub(r"\s+", " ", nome).strip(" .,'")), "minuto": mi, "acrescimo": ac,
              "tipo": tipo, "fonte": "RSSSF"} for i, lado in enumerate(a) for nome, mi, ac, tipo in lado]
     if len(gols) != j["gm"] + j["gv"] or sum(1 for g in gols if g["clube"] == j["mandante"]) != j["gm"]:
         return [], j["autores"].strip("[] ")
@@ -334,11 +358,16 @@ def classificacao(tp: str, of: dict, tab: list, pv: int | None, r: dict) -> tupl
             r["obs"].append(f"{x['clube']}: {ajuste:+d} pontos" + (f" ({motivo})" if motivo else " (punição ou bônus)"))
         if (tp, x["clube"]) in OBS_LINHA:
             obs.append(OBS_LINHA[(tp, x["clube"])])
-        if re.search(r"(?i)relegated", x.get("obs_bruta") or ""):
-            obs.append("rebaixado")
+        caiu = bool(re.search(r"(?i)relegated", x.get("obs_bruta") or "")) and x["clube"] != camp
+        if caiu and (tp, x["clube"]) in REBAIXADO_SEM_PROVA:
+            caiu = False
+            obs.append(REBAIXADO_SEM_PROVA[(tp, x["clube"])])
+        elif caiu:   # a linha da tabela da RSSSF diz "Relegated" (conferido com a temporada seguinte, 30/12/2026)
+            obs.append("rebaixado (RSSSF: \"Relegated\" na tabela final)")
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"],
                     "derrotas": x["d"], "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"],
-                    "ajuste_pontos": ajuste, "situacao": "campeao" if camp and x["clube"] == camp else "",
+                    "ajuste_pontos": ajuste,
+                    "situacao": "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else "",
                     "fonte": "RSSSF (a tabela final" + (", com o campeão em cima)" if camp else ")"),
                     "observacao": "; ".join(obs)})
     if camp and ordem and ordem[0]["pos"] != 1:
@@ -456,6 +485,7 @@ def main() -> None:
         cobertura = gols_ed and autores_ed >= 0.9 * gols_ed
         for jog, c, gols in art_w:
             nota = ARTILHEIRO_NOTA.get((tp, jog), ARTILHEIRO_NOTA.get(tp, ""))
+            confere = TOPS_RSSSF.get(tp) == (jog, gols)   # a segunda fonte (D-75): a linha "Topscorer" da RSSSF
             if cobertura:
                 soma = next((v for k_, v in por.items() if k_.lower().split()[-1] == jog.lower().split()[-1]
                              and k_.lower().split()[0][:4] == jog.lower().split()[0][:4]), None)
@@ -465,6 +495,9 @@ def main() -> None:
                         c = c_rsssf
                         nota += f"; o clube vem dos autores da RSSSF (a coluna da Wikipédia só dá o de {art_w[0][0]})"
                     nota += f"; os autores da RSSSF ({autores_ed} de {gols_ed} gols) dão {sum(soma.values())}"
+                    confere = confere or sum(soma.values()) == gols   # ou a soma dos autores da RSSSF (D-75)
+            if not confere:   # só a Wikipédia: fica de fora (D-75, 30/12/2026)
+                continue
             ar_l.append({"temporada": tp, "jogador": jog, "clube": c, "gols": gols,
                          "fonte": "Wikipédia (artigo da Primeira Divisão, \"Top scorers\")" + nota})
         conferida = bool(r["pub"]) and bool(r["esperados"]) and len(jogos) >= r["esperados"]

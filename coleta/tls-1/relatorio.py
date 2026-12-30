@@ -43,7 +43,9 @@ temporada seguinte.
 "liga-timor-leste", id 2734: as 8 temporadas completas; os rótulos 2006, 2010, 2011 e 2020 não são a liga;
 `data/coleta/tls-1/ogol/` e `data/cache/ogol-tls-1/`); Wikipédia em inglês (o artigo da Primeira Divisão, com a lista
 de campeões e os artilheiros; os artigos das temporadas, com a tabela e a matriz de resultados: os de 2017, 2018 e 2019
-são "<ano> LFA Primeira"; o de 2023 não existe; os artigos dos clubes; `data/coleta/tls-1/wikipedia/`). A ESPN não tem
+são "<ano> LFA Primeira"; o de 2023 não existe; os artigos dos clubes; `data/coleta/tls-1/wikipedia/`); Wikipédia
+de e fr (os artigos das temporadas, `wikipedia/outras_linguas/`: a segunda fonte dos artilheiros e a conferência dos 36
+jogos de 2023, todos iguais). A ESPN não tem
 a liga.
 
 **Clubes:** {n_cl}, todos novos no banco, com o país TLS (novo: Timor-Leste, AFC). Nome curto, sem o "FC"
@@ -61,8 +63,11 @@ Lalenok United em 2023) ficam fora da classificação. Correções com prova em 
 página: uma nota partida em duas linhas e uma data com o mês trocado, "[Jan 21]" por "[Jun 21]"); 2025: o mando de um
 jogo pelo ogol e pela matriz da Wikipédia, que concordam contra a RSSSF (`importar.mando_ogol_wiki`, a regra do
 phi-1). Classificação: a tabela final da RSSSF, com o campeão em cima; desempate pelo saldo até 2023 e pelo confronto
-direto em 2025 e 2026 (as notas da RSSSF). Pontos por vitória: 3. Artilheiro: o da tabela "Top scorers" do artigo da
-Primeira Divisão na Wikipédia (em 2018 igual ao da RSSSF; em 2021 a soma dos autores da RSSSF confere).
+direto em 2025 e 2026 (as notas da RSSSF). Rebaixado: quem a tabela final da RSSSF marca "Relegated", conferido com a
+temporada seguinte; em 2026 só o AS Marca e o Aitana (a Wikipédia en e a fr não rebaixam o Coração e o Assalam, que a
+RSSSF dá; a 2027 decide). Pontos por vitória: 3. Artilheiro: só onde duas fontes se conferem (D-75): o da tabela "Top
+scorers" do artigo da Primeira Divisão na Wikipédia com a RSSSF (2018), a Wikipédia de (2017) ou a soma dos autores da
+RSSSF (2021); 2016, 2019, 2023, 2025 e 2026 ficam sem (só a Wikipédia en).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha nas 8 edições); a tabela da RSSSF contra a da
 Wikipédia; os placares da RSSSF contra os do ogol (todos iguais) e contra a matriz da Wikipédia.

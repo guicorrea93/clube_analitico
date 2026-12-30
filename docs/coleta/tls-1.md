@@ -26,7 +26,9 @@ temporada seguinte.
 "liga-timor-leste", id 2734: as 8 temporadas completas; os rótulos 2006, 2010, 2011 e 2020 não são a liga;
 `data/coleta/tls-1/ogol/` e `data/cache/ogol-tls-1/`); Wikipédia em inglês (o artigo da Primeira Divisão, com a lista
 de campeões e os artilheiros; os artigos das temporadas, com a tabela e a matriz de resultados: os de 2017, 2018 e 2019
-são "<ano> LFA Primeira"; o de 2023 não existe; os artigos dos clubes; `data/coleta/tls-1/wikipedia/`). A ESPN não tem
+são "<ano> LFA Primeira"; o de 2023 não existe; os artigos dos clubes; `data/coleta/tls-1/wikipedia/`); Wikipédia
+de e fr (os artigos das temporadas, `wikipedia/outras_linguas/`: a segunda fonte dos artilheiros e a conferência dos 36
+jogos de 2023, todos iguais). A ESPN não tem
 a liga.
 
 **Clubes:** 16, todos novos no banco, com o país TLS (novo: Timor-Leste, AFC). Nome curto, sem o "FC"
@@ -44,8 +46,11 @@ Lalenok United em 2023) ficam fora da classificação. Correções com prova em 
 página: uma nota partida em duas linhas e uma data com o mês trocado, "[Jan 21]" por "[Jun 21]"); 2025: o mando de um
 jogo pelo ogol e pela matriz da Wikipédia, que concordam contra a RSSSF (`importar.mando_ogol_wiki`, a regra do
 phi-1). Classificação: a tabela final da RSSSF, com o campeão em cima; desempate pelo saldo até 2023 e pelo confronto
-direto em 2025 e 2026 (as notas da RSSSF). Pontos por vitória: 3. Artilheiro: o da tabela "Top scorers" do artigo da
-Primeira Divisão na Wikipédia (em 2018 igual ao da RSSSF; em 2021 a soma dos autores da RSSSF confere).
+direto em 2025 e 2026 (as notas da RSSSF). Rebaixado: quem a tabela final da RSSSF marca "Relegated", conferido com a
+temporada seguinte; em 2026 só o AS Marca e o Aitana (a Wikipédia en e a fr não rebaixam o Coração e o Assalam, que a
+RSSSF dá; a 2027 decide). Pontos por vitória: 3. Artilheiro: só onde duas fontes se conferem (D-75): o da tabela "Top
+scorers" do artigo da Primeira Divisão na Wikipédia com a RSSSF (2018), a Wikipédia de (2017) ou a soma dos autores da
+RSSSF (2021); 2016, 2019, 2023, 2025 e 2026 ficam sem (só a Wikipédia en).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha nas 8 edições); a tabela da RSSSF contra a da
 Wikipédia; os placares da RSSSF contra os do ogol (todos iguais) e contra a matriz da Wikipédia.
@@ -76,14 +81,13 @@ Wikipédia; os placares da RSSSF contra os do ogol (todos iguais) e contra a mat
 - Wikipédia: 24 iguais, 0 diferentes.
 - tabela da Wikipédia: 6 iguais, 2 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Académica de Dili: 14 5-5-4 17-16 x 14 5-5-4 18-17; tabela RSSSF x Wikipédia, Ponta Leste: 14 6-2-6 17-19 x 14 6-2-6 16-18.
-- Artilheiro: Patrich Wanggai (Karketu Dili), 10.
 
 ### 2017
 
 - Formato: pontos corridos em turno e returno, 8 clubes.
 - Jogos: RSSSF.
 - turno e returno com 8 clubes (fevereiro a setembro de 2017).
-- a RSSSF e o ogol dão o Carsae (hoje Boavista Timor-Leste) em casa nos dois jogos contra o Cacusan (1-1 em 04/03 e 3-2 em 01/07), e a matriz da Wikipédia dá o segundo como Cacusan 2-3 Carsae; com o mando da Wikipédia, cada clube teria 7 jogos em casa (com o da RSSSF, o Carsae tem 8 e o Cacusan 6); sem prova, fica a RSSSF (a confirmar; os jogos eram todos em Dili).
+- a RSSSF e o ogol dão o Carsae (hoje Boavista Timor-Leste) em casa nos dois jogos contra o Cacusan (1-1 em 04/03 e 3-2 em 01/07), e a matriz da Wikipédia dá o segundo como Cacusan 2-3 Carsae; com o mando da Wikipédia, cada clube teria 7 jogos em casa (com o da RSSSF, o Carsae tem 8 e o Cacusan 6); sem prova, fica a RSSSF (a confirmar; os jogos eram em campo neutro: a Wikipédia de dá Maliana e Baucau); a Wikipédia de concorda com a en (Carsae 1:1 Cacusan em 04/03 e Cacusan 2:3 Carsae em 01/07), e a fr põe o mando ao contrário nos dois jogos (Cacusan 1-1 Carsae e Carsae 3-2 Cacusan) (procurado em 30/12/2026).
 - 8 jogo(s) com a data do ogol diferente da RSSSF em mais de 1 dia: o ogol põe em geral os jogos da rodada no dia do primeiro jogo dela, e a RSSSF dá o dia de cada jogo (fica a da RSSSF).
 - ogol: 56 iguais, 0 diferentes.
 - Wikipédia: 55 iguais, 0 diferentes.
@@ -113,7 +117,6 @@ Wikipédia; os placares da RSSSF contra os do ogol (todos iguais) e contra a mat
 - Wikipédia: 55 iguais, 1 diferentes.
 - tabela da Wikipédia: 8 iguais, 0 diferentes.
 - Diferenças: 2019-08-10 Ponta Leste 1-2 Karketu Dili (Wikipédia 3-1).
-- Artilheiro: Daniel Adade (Assalam), 12.
 
 ### 2021
 
@@ -124,17 +127,16 @@ Wikipédia; os placares da RSSSF contra os do ogol (todos iguais) e contra a mat
 - ogol: 21 iguais, 0 diferentes.
 - Wikipédia: 21 iguais, 0 diferentes.
 - tabela da Wikipédia: 7 iguais, 0 diferentes.
-- Artilheiro: Daniel Adade (Lalenok United), 5; Hasan Costa (Assalam), 5; Francyatma Kefi (Aitana), 5.
+- Artilheiro: Daniel Adade (Lalenok United), 5; Francyatma Kefi (Aitana), 5.
 
 ### 2023
 
 - Formato: pontos corridos em turno único, 9 clubes.
 - Jogos: RSSSF.
-- turno único com 9 clubes (fevereiro a abril de 2023); o Lalenok United desistiu antes do começo (RSSSF: "withdrew"); o Benfica Laulara não foi ao jogo da última rodada contra o Karketu Dili (dado 0-5), perdeu 3 pontos e foi rebaixado como punição a mais, mas o rebaixamento foi revogado depois (o ogol também dá o 0-5); 2022 não teve liga; o artigo da temporada na Wikipédia não existe (só a conferência com o ogol).
+- turno único com 9 clubes (fevereiro a abril de 2023); o Lalenok United desistiu antes do começo (RSSSF: "withdrew"); o Benfica Laulara não foi ao jogo da última rodada contra o Karketu Dili (dado 0-5), perdeu 3 pontos e foi rebaixado como punição a mais, mas o rebaixamento foi revogado depois (o ogol também dá o 0-5); 2022 não teve liga; o artigo da temporada na Wikipédia en não existe; o da Wikipédia de ("Liga Futebol Amadora Primeira Divisão 2023") dá os 36 jogos com a data e o placar iguais aos do pacote (o Benfica Laulara x Karketu Dili em nota: o não comparecimento), conferido em 30/12/2026.
 - Benfica Laulara: -3 pontos (3 pontos a menos por não ir ao jogo da 9ª rodada contra o Karketu Dili (dado 0-5; RSSSF: "Benfica had 3 points deducted for their no show in round 9"); o rebaixamento, punição a mais, foi revogado depois).
 - Lalenok United desistiu antes de jogar (RSSSF: "withdrew"): fora da classificação.
 - ogol: 35 iguais, 0 diferentes.
-- Artilheiro: Edit Savio (Emmanuel), 7.
 
 ### 2025
 
@@ -148,7 +150,6 @@ Wikipédia; os placares da RSSSF contra os do ogol (todos iguais) e contra a mat
 - Wikipédia: 43 iguais, 0 diferentes.
 - tabela da Wikipédia: 10 iguais, 0 diferentes.
 - Diferenças: 2025-06-14 Académica de Dili 2-0 Ponta Leste (mando trocado no ogol: Ponta Leste 0-2 Académica de Dili); 2025-06-15 Assalam 1-0 Benfica Laulara (mando trocado no ogol: Benfica Laulara 0-1 Assalam).
-- Artilheiro: José Santos (DIT), 7.
 
 ### 2026
 
@@ -160,4 +161,3 @@ Wikipédia; os placares da RSSSF contra os do ogol (todos iguais) e contra a mat
 - ogol (mando trocado): 1 iguais, 0 diferentes.
 - tabela da Wikipédia: 10 iguais, 0 diferentes.
 - Diferenças: 2026-06-27 Emmanuel 1-1 Aitana (mando trocado no ogol: Aitana 1-1 Emmanuel).
-- Artilheiro: Ítalo Pimentel (Benfica Laulara), 8.
