@@ -56,7 +56,10 @@ FORA_DA_LIGA = re.compile(r"(?i)\bcup\b|super ?cup|kubogy|second division|first 
 SEM_DATA = re.compile(r"^\[\s*(\?|date\s*\?|date unknown)\s*\]", flags=re.I)
 # D-246 (26/12/2026): o dia com "?" no colchete ("Round 22 [Nov 15?]", "[Dec 9?]", "Round 21 [Dec 2?; played as final
 # round]"): o dia fica, com a nota (importar.d246); o intervalo com "?" ("[Sep 12,13?]") é da D-228
-INCERTO = re.compile(r"\[\s*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}\s*\?", re.I)
+# (e "Round 13 [Jun 27 - played later?]", 2007: o dia marcado, com a dúvida se o jogo foi depois; revisão de 30/12/2026,
+# TKM1-006)
+INCERTO = re.compile(r"\[\s*(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2}\s*"
+                     r"(?:\?|-\s*played later\s*\?)", re.I)
 NAO_TITULO = re.compile(r"\s(bye|bt\.?|lt\.?|drw|won|lst|w/o|o/w|ppd|rep|abd|awd|n/p|\?\?\?)(\s|$)")
 # a nota entre colchetes que não é de autores: jogo dado, abandonado, campo neutro, adiado
 NOTA = re.compile(r"(?i)^\[?\s*(awarded|abandoned|annulled|in [A-Z]|played|at [A-Z]|ppd|postponed|aet|\d+-\d+\s*pen|"

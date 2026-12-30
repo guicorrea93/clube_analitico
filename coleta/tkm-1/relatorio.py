@@ -34,7 +34,8 @@ diante, e os autores de 2002 a 2007 e de 2025 e 2026); ogol (competição "liga-
 diante, menos 2016; `data/coleta/tkm-1/ogol/` e `data/cache/ogol-tkm-1/`); Wikipédia em inglês (artigos das temporadas,
 com a tabela e, em 2009 a 2011, 2013 a 2015 e de 2019 em diante, a matriz de resultados; os artigos dos clubes, em
 `data/coleta/tkm-1/wikipedia/`); Soccerway (26/12/2026: os 90 jogos de 2010, `data/coleta/tkm-1/soccerway/`, só para o
-dia dos jogos de rodada com intervalo de datas; o arquivo dele começa em 2010).
+dia dos jogos de rodada com intervalo de datas; o arquivo dele começa em 2010; 30/12/2026: os 105 últimos jogos de 2022,
+para o dia incerto da D-246); Sport-Express de 20/08/1998 (a tabela final de 1997/98, `data/cache/se-tkm-1/`).
 
 **Clubes:** {n_cl}, todos do Turcomenistão. Nome na grafia turcomena (Köpetdag, Nebitçi, Şagadam, Aşgabat), com a cidade
 quando o nome sozinho é genérico (Turan Daşoguz, Energetik Mary). Identidade pela regra D-29 a, pelos artigos dos clubes,
@@ -51,9 +52,15 @@ nota nos dois), Dagdan e Köpetdag-2 (times B do Köpetdag), Balkan Nebit-Dag �
 os W.O. da tabela de confrontos de 1992 e 1993 ("+:-") também; a derrota dada aos dois (2011) fica sem placar. Jogos: a
 RSSSF quando tem todos; o ogol em 2012 e 2015 (a RSSSF tem 143 e 179 dos jogos), com o placar e o mando da RSSSF onde
 ela fecha a tabela; a matriz da Wikipédia em 2011. Correções com prova em `coleta/tkm-1/explicacoes.py`. Classificação:
-a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a fase alcançada. Pontos por vitória tirados
-da tabela (2 até 1994, 3 desde 1995). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao
-menos 95% dos gols têm autor. Datas (D-228, 25/12/2026): o jogo de rodada com intervalo de datas na RSSSF
+a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a fase alcançada; 1997/98, a tabela final de
+28 rodadas do Sport-Express de 20/08/1998 (D-285, decisão do Guilherme de 30/12/2026: o Dagdan, time B do Köpetdag,
+vice; o Nisa 3º; com a correção de digitação Şagadam 1-2-25). Pontos por vitória tirados da tabela (2 até 1994, 3 desde
+1995). Rebaixado (revisão de 30/12/2026): o marcado na tabela ("Relegation play-off", com ou sem hífen, não conta), o
+"Relegated: X" de depois da tabela e o que outra fonte prova com a temporada seguinte confirmando
+(`explicacoes.REBAIXADO`); quem sai da liga sem rebaixamento fica com a nota do motivo, ou "sem fonte para o motivo".
+Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor, ou a lista da página, sempre com a 2ª
+fonte que confere (D-75: a Wikipédia en em 2005, 2025 e 2026). D-246: o dia com "?" fica, com a nota; com o ogol e o
+Soccerway em dias diferentes, fica o da página. Datas (D-228, 25/12/2026): o jogo de rodada com intervalo de datas na RSSSF
 ("Round 4 [May 17,18]") fica sem data, com "data entre ... (a página dá só o intervalo)" na observação: {d228}.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
@@ -63,8 +70,8 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 só tabelas e, em 1992, 1997/98 e 1998/99, as mesmas tabelas de confrontos da RSSSF), as fichas do ogol (sem os autores
 nem os cartões), o transfermarkt (não tem a liga), o Soccerway (desde 2010, sem os autores), o KLISF (fora do ar) e o
 footballfacts (sem a liga). Achada a tabela final de 28 rodadas de 1997/98 no Sport-Express de 20/08/1998
-(`data/cache/se-tkm-1/`): fecha com uma correção de digitação (Şagadam 1-2-25), mas dá o Dagdan em 2º e o Nisa em 3º;
-como muda o vice, não entrou (espera a decisão do Guilherme).
+(`data/cache/se-tkm-1/`): fecha com uma correção de digitação (Şagadam 1-2-25) e dá o Dagdan em 2º e o Nisa em 3º;
+entrou em 30/12/2026 pela decisão do Guilherme (D-285).
 
 **Edições sem jogos:** {sem_jogos}.
 

@@ -14,7 +14,11 @@ coleta/vie-1/importar.py.
   (soccerway.py) quando ele tem o mesmo mando e placar e o dia cai no intervalo (d228()). O 1º dia fica por dentro, para
   a ordem dos jogos: os ids não mudam.
 - D-246 (d246(), 30/12/2026): o dia com "?" da RSSSF ("Round 22 [Nov 15?]"; 2006, 2008, 2022) fica, com "data incerta
-  (a página: 15/11?)"; com o mesmo jogo no ogol ou no Soccerway em outro dia, fica o dia deles (2022: o ogol).
+  (a página: 15/11?)"; com o mesmo jogo no ogol ou no Soccerway em outro dia, fica o dia deles; com os dois em dias
+  diferentes (2022: o ogol 30/11, o Soccerway 10/12), fica o dia da página, com os dois na nota. Também "Round 13 [Jun 27
+  - played later?]" (2007).
+- Rebaixados (revisão de 30/12/2026): "Relegation play-off" (com ou sem hífen) não é rebaixamento; o "Relegated: X" de
+  depois da tabela e os provados por outra fonte (explicacoes.REBAIXADO) contam.
 - Classificação: a tabela final da RSSSF, com o campeão em cima.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
@@ -38,7 +42,8 @@ import parte2  # noqa: E402
 import soccerway as SW  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_tkm import CLUBES, clube  # noqa: E402
-from explicacoes import ARTILHEIRO, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF, VICE, notas_clube  # noqa: E402
+from explicacoes import (ARTILHEIRO, ARTILHEIRO_CONFERE, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, REBAIXADO,  # noqa: E402
+                         TABELA_RSSSF, VICE, notas_clube)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -202,7 +207,7 @@ def edicao(of: dict) -> dict:
             muda = {k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data")}
             r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): " + ("corrigido: " if muda else "divergência: ")
                             + c["motivo"])
-            j.update(muda, corrigido=bool(muda))
+            j.update(muda, corrigido=bool(muda) or bool(c.get("fixo")))   # "fixo": fica como está, sem a troca automática
             j["obs"].append(("corrigido: " if muda else "divergência: ") + c["motivo"])
     # a tabela que confere os jogos da fase "Liga"
     tab_liga = tab
@@ -558,11 +563,15 @@ def d246(tp: str, jogos: list[dict], r: dict) -> None:
                 j["obs"].append(f"data incerta na página ({_dm(d)}?): fica o dia do {cand[0]['fonte_o']}, {_dm(novo)}")
                 n += 1
                 continue
+        # o ogol e o Soccerway em dias diferentes (2022-0100: o ogol 30/11, o Soccerway 10/12; revisão de 30/12/2026,
+        # TKM1-006): fica o dia da página, com os dois na nota
+        outras = "".join(f"; o {x['fonte_o']} dá {_dm(x['data'])}" for x in sorted(cand, key=lambda x: x["data"])
+                         if x["data"] != d) if len({x["data"] for x in cand}) > 1 else ""
         if any(dia[(c, d)] > 1 for c in (j["mandante"], j["visitante"])):
             j["data_pacote"] = None
-            j["obs"].append(f"sem data: o dia incerto da página ({_dm(d)}?) daria dois jogos no mesmo dia")
+            j["obs"].append(f"sem data: o dia incerto da página ({_dm(d)}?) daria dois jogos no mesmo dia" + outras)
         else:
-            j["obs"].append(f"data incerta (a página: {_dm(d)}?)")
+            j["obs"].append(f"data incerta (a página: {_dm(d)}?)" + outras)
         n += 1
     if n:
         r["obs"].append(f"{n} jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota")
@@ -583,6 +592,16 @@ def autores(j: dict) -> tuple[list[dict], str]:
         if g["minuto"] is not None and g["minuto"] > 90:
             g["minuto"], g["acrescimo"] = 90, g["minuto"] - 90
     return gols, ""
+
+
+def rebaixados_pagina(tp: str) -> set[str]:
+    """Os clubes da linha "Relegated: X, Y" que a página da RSSSF dá depois da tabela (1997/98: "Relegated: Bezmeyin")."""
+    saida = set()
+    for m in re.finditer(r"(?im)^\s*Relegated\s*:\s*(\S.*?)\s*$", F.ler_rsssf.texto(tp)):
+        for nome in re.split(r"\s*(?:,|\band\b)\s*", m.group(1)):
+            if nome.strip():
+                saida.add(F._c(nome.strip(), tp))
+    return saida
 
 
 def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: dict) -> tuple[list, list]:
@@ -607,7 +626,11 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             ajuste = x["pontos"] - (pv * x["v"] + x["e"])
             r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela ({r['fonte_tabela']}; punição ou bônus)")
         nota = x.get("obs_bruta") or x.get("obs") or ""
-        caiu = re.search(r"(?i)relegat|demot", nota) and not re.search(r"(?i)playoff", nota)
+        # "Relegation play-off" (com ou sem hífen) não é rebaixamento (revisão de 30/12/2026, TKM1-001: 2002, o Ahal jogou
+        # a repescagem e ficou); os rebaixados que a página dá depois da tabela ("Relegated: Bezmeyin") e os que outra
+        # fonte prova, com a temporada seguinte confirmando (explicacoes.REBAIXADO), também contam
+        caiu = (re.search(r"(?i)relegat|demot", nota) and not re.search(r"(?i)play-?offs?", nota)) \
+            or x["clube"] in rebaixados_pagina(tp) or (tp, x["clube"]) in REBAIXADO
         if tp in PARTICIPANTES:
             obs_linha[x["clube"]] = "participante (a RSSSF só tem a lista dos clubes)"
         elif x.get("pos") is None and r["fonte_tabela"] == "RSSSF":   # "-.": excluído no meio da temporada
@@ -736,7 +759,9 @@ def main() -> None:
         for p in r["pub"]:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
-            nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "wikipedia"].add((p["nome_fonte"], ini))
+            fo = "sport-express" if p["fonte"].startswith("Sport-Express") else \
+                "rsssf" if r["fonte_tabela"].startswith("RSSSF") else "wikipedia"   # 1997/98: a tabela final (D-285)
+            nomes_fonte[p["clube"]][fo].add((p["nome_fonte"], ini))
         if gols_ed and autores_ed >= 0.95 * gols_ed:
             por = defaultdict(Counter)
             for j in jogos:
@@ -801,6 +826,10 @@ def main() -> None:
     for tp_a, (jog, clu, n_a, fonte_a) in ARTILHEIRO.items():
         ar_l = [a for a in ar_l if a["temporada"] != tp_a] + [{"temporada": tp_a, "jogador": jog, "clube": clu, "gols": n_a,
                                                                 "fonte": fonte_a}]
+    # a 2ª fonte que confere o artilheiro (D-75: duas fontes que se conferem; explicacoes.ARTILHEIRO_CONFERE)
+    for a in ar_l:
+        if a["temporada"] in ARTILHEIRO_CONFERE:
+            a["fonte"] += "; confere com " + ARTILHEIRO_CONFERE[a["temporada"]]
     ar_l.sort(key=lambda a: a["temporada"])
     escrever("artilheiros", ["temporada", "jogador", "clube", "gols", "fonte"], ar_l)
     escrever("conferencia", ["temporada", "jogos", "jogos_esperados", "tabelas_conferidas", "tabelas_divergentes", "gols",

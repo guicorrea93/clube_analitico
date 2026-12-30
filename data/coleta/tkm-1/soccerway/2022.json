@@ -1,0 +1,1052 @@
+[
+{
+"id": "zedw4AX1",
+"data": "2022-08-07",
+"hora": "18:00",
+"rodada": "Round 2",
+"mandante": "Altyn Asyr",
+"visitante": "Ahal",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "21pLSgA2",
+"data": "2022-08-11",
+"hora": "18:00",
+"rodada": "Round 3",
+"mandante": "Kopetdag Asgabat",
+"visitante": "Nebitci",
+"gm": 3,
+"gv": 2
+},
+{
+"id": "OGYTQXvF",
+"data": "2022-08-12",
+"hora": "18:00",
+"rodada": "Round 3",
+"mandante": "Sagadam",
+"visitante": "Altyn Asyr",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "thqPRDP8",
+"data": "2022-08-12",
+"hora": "18:00",
+"rodada": "Round 3",
+"mandante": "Ahal",
+"visitante": "Energetik",
+"gm": 8,
+"gv": 0
+},
+{
+"id": "xKxYPifL",
+"data": "2022-08-12",
+"hora": "18:00",
+"rodada": "Round 3",
+"mandante": "Merw",
+"visitante": "FC Asgabat",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "ALlP3ruh",
+"data": "2022-08-16",
+"hora": "18:00",
+"rodada": "Round 4",
+"mandante": "Altyn Asyr",
+"visitante": "Kopetdag Asgabat",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "dIpL4OPo",
+"data": "2022-08-16",
+"hora": "18:00",
+"rodada": "Round 4",
+"mandante": "Ahal",
+"visitante": "Sagadam",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "fD6xtumo",
+"data": "2022-08-16",
+"hora": "18:00",
+"rodada": "Round 4",
+"mandante": "Nebitci",
+"visitante": "Merw",
+"gm": 3,
+"gv": 2
+},
+{
+"id": "h4KApLvU",
+"data": "2022-08-16",
+"hora": "18:00",
+"rodada": "Round 4",
+"mandante": "Energetik",
+"visitante": "FC Asgabat",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "4rlT22fb",
+"data": "2022-08-21",
+"hora": "18:00",
+"rodada": "Round 5",
+"mandante": "FC Asgabat",
+"visitante": "Nebitci",
+"gm": 3,
+"gv": 1
+},
+{
+"id": "rZnX1M94",
+"data": "2022-08-21",
+"hora": "18:00",
+"rodada": "Round 5",
+"mandante": "Sagadam",
+"visitante": "Energetik",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "2y3Ya0vH",
+"data": "2022-08-22",
+"hora": "17:30",
+"rodada": "Round 5",
+"mandante": "Merw",
+"visitante": "Altyn Asyr",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "Op4U0tPA",
+"data": "2022-08-22",
+"hora": "19:00",
+"rodada": "Round 5",
+"mandante": "Kopetdag Asgabat",
+"visitante": "Ahal",
+"gm": 1,
+"gv": 2
+},
+{
+"id": "fXQ1rY8q",
+"data": "2022-08-26",
+"hora": "17:30",
+"rodada": "Round 6",
+"mandante": "Altyn Asyr",
+"visitante": "FC Asgabat",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "8zV5shOk",
+"data": "2022-08-27",
+"hora": "17:30",
+"rodada": "Round 6",
+"mandante": "Energetik",
+"visitante": "Nebitci",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "UkJEuWh2",
+"data": "2022-08-27",
+"hora": "18:00",
+"rodada": "Round 6",
+"mandante": "Sagadam",
+"visitante": "Kopetdag Asgabat",
+"gm": 5,
+"gv": 2
+},
+{
+"id": "jaKAtCwd",
+"data": "2022-08-27",
+"hora": "17:45",
+"rodada": "Round 6",
+"mandante": "Ahal",
+"visitante": "Merw",
+"gm": 3,
+"gv": 1
+},
+{
+"id": "I5Cd4FV2",
+"data": "2022-08-30",
+"hora": "18:00",
+"rodada": "Round 7",
+"mandante": "Kopetdag Asgabat",
+"visitante": "Energetik",
+"gm": 3,
+"gv": 1
+},
+{
+"id": "ddB03Zp9",
+"data": "2022-08-30",
+"hora": "18:00",
+"rodada": "Round 7",
+"mandante": "Merw",
+"visitante": "Sagadam",
+"gm": 4,
+"gv": 1
+},
+{
+"id": "vL052g0F",
+"data": "2022-08-30",
+"hora": "18:00",
+"rodada": "Round 7",
+"mandante": "Nebitci",
+"visitante": "Altyn Asyr",
+"gm": 0,
+"gv": 2
+},
+{
+"id": "je491DFL",
+"data": "2022-08-31",
+"hora": "17:30",
+"rodada": "Round 7",
+"mandante": "FC Asgabat",
+"visitante": "Ahal",
+"gm": 2,
+"gv": 3
+},
+{
+"id": "pI3D0XUR",
+"data": "2022-09-02",
+"hora": "18:00",
+"rodada": "Round 8",
+"mandante": "Merw",
+"visitante": "Kopetdag Asgabat",
+"gm": 0,
+"gv": 2
+},
+{
+"id": "42ppeBhk",
+"data": "2022-09-03",
+"hora": "18:00",
+"rodada": "Round 8",
+"mandante": "Nebitci",
+"visitante": "Ahal",
+"gm": 1,
+"gv": 4
+},
+{
+"id": "nRkudiwq",
+"data": "2022-09-03",
+"hora": "18:00",
+"rodada": "Round 8",
+"mandante": "Energetik",
+"visitante": "Altyn Asyr",
+"gm": 1,
+"gv": 5
+},
+{
+"id": "rgqlfV7e",
+"data": "2022-09-03",
+"hora": "18:00",
+"rodada": "Round 8",
+"mandante": "FC Asgabat",
+"visitante": "Sagadam",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "fiDx11t8",
+"data": "2022-09-13",
+"hora": "17:30",
+"rodada": "Round 9",
+"mandante": "Sagadam",
+"visitante": "Nebitci",
+"gm": 6,
+"gv": 1
+},
+{
+"id": "jJndh9x8",
+"data": "2022-09-13",
+"hora": "17:30",
+"rodada": "Round 9",
+"mandante": "Kopetdag Asgabat",
+"visitante": "FC Asgabat",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "xGrhgkN1",
+"data": "2022-09-13",
+"hora": "17:00",
+"rodada": "Round 9",
+"mandante": "Merw",
+"visitante": "Energetik",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "YsCt0LeE",
+"data": "2022-09-14",
+"hora": "17:15",
+"rodada": "Round 9",
+"mandante": "Ahal",
+"visitante": "Altyn Asyr",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "69PmbaQQ",
+"data": "2022-09-17",
+"hora": "17:00",
+"rodada": "Round 10",
+"mandante": "Energetik",
+"visitante": "Ahal",
+"gm": 0,
+"gv": 4
+},
+{
+"id": "Cj2GgJYs",
+"data": "2022-09-17",
+"hora": "17:15",
+"rodada": "Round 10",
+"mandante": "Altyn Asyr",
+"visitante": "Sagadam",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "Qg6Khwll",
+"data": "2022-09-17",
+"hora": "17:15",
+"rodada": "Round 10",
+"mandante": "Nebitci",
+"visitante": "Kopetdag Asgabat",
+"gm": 2,
+"gv": 4
+},
+{
+"id": "SIQqauBK",
+"data": "2022-09-17",
+"hora": "17:00",
+"rodada": "Round 10",
+"mandante": "FC Asgabat",
+"visitante": "Merw",
+"gm": 1,
+"gv": 2
+},
+{
+"id": "KG5Oic3f",
+"data": "2022-09-29",
+"hora": "16:30",
+"rodada": "Round 11",
+"mandante": "FC Asgabat",
+"visitante": "Energetik",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "b74SjHI0",
+"data": "2022-09-29",
+"hora": "16:30",
+"rodada": "Round 11",
+"mandante": "Merw",
+"visitante": "Nebitci",
+"gm": 6,
+"gv": 2
+},
+{
+"id": "GraXkyY6",
+"data": "2022-09-30",
+"hora": "16:30",
+"rodada": "Round 11",
+"mandante": "Kopetdag Asgabat",
+"visitante": "Altyn Asyr",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "fZcykemD",
+"data": "2022-09-30",
+"hora": "17:00",
+"rodada": "Round 11",
+"mandante": "Sagadam",
+"visitante": "Ahal",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "2yuSBIfQ",
+"data": "2022-10-04",
+"hora": "17:00",
+"rodada": "Round 12",
+"mandante": "Nebitci",
+"visitante": "FC Asgabat",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "8xnJDvQD",
+"data": "2022-10-04",
+"hora": "16:30",
+"rodada": "Round 12",
+"mandante": "Energetik",
+"visitante": "Sagadam",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "KCkNCbuK",
+"data": "2022-10-04",
+"hora": "16:30",
+"rodada": "Round 12",
+"mandante": "Altyn Asyr",
+"visitante": "Merw",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "4pRg7x3s",
+"data": "2022-10-05",
+"hora": "16:30",
+"rodada": "Round 12",
+"mandante": "Ahal",
+"visitante": "Kopetdag Asgabat",
+"gm": 4,
+"gv": 2
+},
+{
+"id": "YJVc6dIm",
+"data": "2022-10-07",
+"hora": "16:30",
+"rodada": "Round 13",
+"mandante": "FC Asgabat",
+"visitante": "Altyn Asyr",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "8xOA3f26",
+"data": "2022-10-08",
+"hora": "16:30",
+"rodada": "Round 13",
+"mandante": "Kopetdag Asgabat",
+"visitante": "Sagadam",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "CAU15GXg",
+"data": "2022-10-08",
+"hora": "16:45",
+"rodada": "Round 13",
+"mandante": "Nebitci",
+"visitante": "Energetik",
+"gm": 2,
+"gv": 2
+},
+{
+"id": "fZJ64zm0",
+"data": "2022-10-08",
+"hora": "16:00",
+"rodada": "Round 13",
+"mandante": "Merw",
+"visitante": "Ahal",
+"gm": 1,
+"gv": 4
+},
+{
+"id": "2aNE2EHC",
+"data": "2022-10-14",
+"hora": "16:15",
+"rodada": "Round 14",
+"mandante": "Energetik",
+"visitante": "Kopetdag Asgabat",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "tjMI1YWI",
+"data": "2022-10-14",
+"hora": "16:30",
+"rodada": "Round 14",
+"mandante": "Sagadam",
+"visitante": "Merw",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "trSgQH9J",
+"data": "2022-10-14",
+"hora": "16:00",
+"rodada": "Round 14",
+"mandante": "Altyn Asyr",
+"visitante": "Nebitci",
+"gm": 4,
+"gv": 1
+},
+{
+"id": "KYQcPyPP",
+"data": "2022-10-15",
+"hora": "16:00",
+"rodada": "Round 14",
+"mandante": "Ahal",
+"visitante": "FC Asgabat",
+"gm": 4,
+"gv": 0
+},
+{
+"id": "xEDPKeXt",
+"data": "2022-10-18",
+"hora": "16:00",
+"rodada": "Round 15",
+"mandante": "Kopetdag Asgabat",
+"visitante": "Merw",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "CW5xIgHa",
+"data": "2022-10-19",
+"hora": "16:15",
+"rodada": "Round 15",
+"mandante": "Sagadam",
+"visitante": "FC Asgabat",
+"gm": 0,
+"gv": 2
+},
+{
+"id": "Yu7YIZ1g",
+"data": "2022-10-19",
+"hora": "16:00",
+"rodada": "Round 15",
+"mandante": "Ahal",
+"visitante": "Nebitci",
+"gm": 5,
+"gv": 1
+},
+{
+"id": "jHHTJFnm",
+"data": "2022-10-19",
+"hora": "16:00",
+"rodada": "Round 15",
+"mandante": "Altyn Asyr",
+"visitante": "Energetik",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "2LbkFi1I",
+"data": "2022-10-22",
+"hora": "16:00",
+"rodada": "Round 16",
+"mandante": "Nebitci",
+"visitante": "Sagadam",
+"gm": 2,
+"gv": 4
+},
+{
+"id": "Kd9pGXoC",
+"data": "2022-10-22",
+"hora": "16:00",
+"rodada": "Round 16",
+"mandante": "FC Asgabat",
+"visitante": "Kopetdag Asgabat",
+"gm": 4,
+"gv": 3
+},
+{
+"id": "t6AtHDW5",
+"data": "2022-10-22",
+"hora": "16:00",
+"rodada": "Round 16",
+"mandante": "Energetik",
+"visitante": "Merw",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "butIcPVp",
+"data": "2022-10-23",
+"hora": "16:00",
+"rodada": "Round 16",
+"mandante": "Altyn Asyr",
+"visitante": "Ahal",
+"gm": 0,
+"gv": 0
+},
+{
+"id": "8AN8Knwb",
+"data": "2022-10-30",
+"hora": "15:30",
+"rodada": "Round 17",
+"mandante": "Ahal",
+"visitante": "Energetik",
+"gm": 6,
+"gv": 0
+},
+{
+"id": "CrUaM88o",
+"data": "2022-10-30",
+"hora": "16:00",
+"rodada": "Round 17",
+"mandante": "Kopetdag Asgabat",
+"visitante": "Nebitci",
+"gm": 4,
+"gv": 1
+},
+{
+"id": "jZS3LSNi",
+"data": "2022-10-30",
+"hora": "15:30",
+"rodada": "Round 17",
+"mandante": "Merw",
+"visitante": "FC Asgabat",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "n1MCJ6h4",
+"data": "2022-10-31",
+"hora": "16:00",
+"rodada": "Round 17",
+"mandante": "Sagadam",
+"visitante": "Altyn Asyr",
+"gm": 1,
+"gv": 3
+},
+{
+"id": "fRPKHpNG",
+"data": "2022-11-04",
+"hora": "15:30",
+"rodada": "Round 18",
+"mandante": "Ahal",
+"visitante": "Sagadam",
+"gm": 3,
+"gv": 1
+},
+{
+"id": "tOLGIQ7A",
+"data": "2022-11-04",
+"hora": "15:00",
+"rodada": "Round 18",
+"mandante": "Nebitci",
+"visitante": "Merw",
+"gm": 1,
+"gv": 2
+},
+{
+"id": "GtETFOiT",
+"data": "2022-11-05",
+"hora": "15:45",
+"rodada": "Round 18",
+"mandante": "Altyn Asyr",
+"visitante": "Kopetdag Asgabat",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "xjFPG4xN",
+"data": "2022-11-05",
+"hora": "15:30",
+"rodada": "Round 18",
+"mandante": "Energetik",
+"visitante": "FC Asgabat",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "nP0eBr0p",
+"data": "2022-11-08",
+"hora": "15:00",
+"rodada": "Round 19",
+"mandante": "FC Asgabat",
+"visitante": "Nebitci",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "QFaaA2Fj",
+"data": "2022-11-09",
+"hora": "15:00",
+"rodada": "Round 19",
+"mandante": "Merw",
+"visitante": "Altyn Asyr",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "SKwrZohi",
+"data": "2022-11-09",
+"hora": "15:30",
+"rodada": "Round 19",
+"mandante": "Sagadam",
+"visitante": "Energetik",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "tOsnY57c",
+"data": "2022-11-09",
+"hora": "15:30",
+"rodada": "Round 19",
+"mandante": "Kopetdag Asgabat",
+"visitante": "Ahal",
+"gm": 0,
+"gv": 2
+},
+{
+"id": "EytfWqxA",
+"data": "2022-11-13",
+"hora": "15:00",
+"rodada": "Round 20",
+"mandante": "Ahal",
+"visitante": "Merw",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "WCzaV3iG",
+"data": "2022-11-13",
+"hora": "15:30",
+"rodada": "Round 20",
+"mandante": "Sagadam",
+"visitante": "Kopetdag Asgabat",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "zosjXPM3",
+"data": "2022-11-13",
+"hora": "15:00",
+"rodada": "Round 20",
+"mandante": "Energetik",
+"visitante": "Nebitci",
+"gm": 2,
+"gv": 3
+},
+{
+"id": "A3Z2UN6M",
+"data": "2022-11-14",
+"hora": "15:30",
+"rodada": "Round 20",
+"mandante": "Altyn Asyr",
+"visitante": "FC Asgabat",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "0YDsNuad",
+"data": "2022-11-18",
+"hora": "15:00",
+"rodada": "Round 21",
+"mandante": "Merw",
+"visitante": "Sagadam",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "4QY6TsMS",
+"data": "2022-11-18",
+"hora": "15:00",
+"rodada": "Round 21",
+"mandante": "FC Asgabat",
+"visitante": "Ahal",
+"gm": 0,
+"gv": 3
+},
+{
+"id": "MsFwOLqj",
+"data": "2022-11-18",
+"hora": "15:00",
+"rodada": "Round 21",
+"mandante": "Kopetdag Asgabat",
+"visitante": "Energetik",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "vJPYO1Uq",
+"data": "2022-11-22",
+"hora": "15:00",
+"rodada": "Round 21",
+"mandante": "Nebitci",
+"visitante": "Altyn Asyr",
+"gm": 0,
+"gv": 3
+},
+{
+"id": "ll7PoPyc",
+"data": "2022-11-25",
+"hora": "15:00",
+"rodada": "Round 22",
+"mandante": "Merw",
+"visitante": "Kopetdag Asgabat",
+"gm": 3,
+"gv": 2
+},
+{
+"id": "A3eYq369",
+"data": "2022-11-26",
+"hora": "15:00",
+"rodada": "Round 22",
+"mandante": "Nebitci",
+"visitante": "Ahal",
+"gm": 0,
+"gv": 1
+},
+{
+"id": "O6axqNLF",
+"data": "2022-11-26",
+"hora": "15:00",
+"rodada": "Round 22",
+"mandante": "FC Asgabat",
+"visitante": "Sagadam",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "Sv6Tpqi3",
+"data": "2022-11-26",
+"hora": "14:30",
+"rodada": "Round 22",
+"mandante": "Energetik",
+"visitante": "Altyn Asyr",
+"gm": 0,
+"gv": 2
+},
+{
+"id": "ITbtrsyM",
+"data": "2022-11-29",
+"hora": "19:00",
+"rodada": "Round 23",
+"mandante": "Merw",
+"visitante": "Energetik",
+"gm": 4,
+"gv": 2
+},
+{
+"id": "dKcps1jS",
+"data": "2022-11-29",
+"hora": "19:00",
+"rodada": "Round 23",
+"mandante": "Kopetdag Asgabat",
+"visitante": "FC Asgabat",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "naH4xLbq",
+"data": "2022-11-29",
+"hora": "15:00",
+"rodada": "Round 23",
+"mandante": "Sagadam",
+"visitante": "Nebitci",
+"gm": 4,
+"gv": 1
+},
+{
+"id": "KCFCzaTe",
+"data": "2022-12-02",
+"hora": "15:00",
+"rodada": "Round 24",
+"mandante": "Nebitci",
+"visitante": "Kopetdag Asgabat",
+"gm": 1,
+"gv": 2
+},
+{
+"id": "YFJGZIr2",
+"data": "2022-12-02",
+"hora": "15:00",
+"rodada": "Round 24",
+"mandante": "FC Asgabat",
+"visitante": "Merw",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "EBd3cMz9",
+"data": "2022-12-03",
+"hora": "15:00",
+"rodada": "Round 24",
+"mandante": "Altyn Asyr",
+"visitante": "Sagadam",
+"gm": 3,
+"gv": 2
+},
+{
+"id": "zLcab2L2",
+"data": "2022-12-03",
+"hora": "14:30",
+"rodada": "Round 24",
+"mandante": "Energetik",
+"visitante": "Ahal",
+"gm": 1,
+"gv": 5
+},
+{
+"id": "My0Be05L",
+"data": "2022-12-06",
+"hora": "15:00",
+"rodada": "Round 25",
+"mandante": "Merw",
+"visitante": "Nebitci",
+"gm": 2,
+"gv": 2
+},
+{
+"id": "ro17dtjF",
+"data": "2022-12-06",
+"hora": "14:00",
+"rodada": "Round 25",
+"mandante": "FC Asgabat",
+"visitante": "Energetik",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "40kGfKKR",
+"data": "2022-12-07",
+"hora": "15:00",
+"rodada": "Round 25",
+"mandante": "Kopetdag Asgabat",
+"visitante": "Altyn Asyr",
+"gm": 2,
+"gv": 1
+},
+{
+"id": "vgtrjvTr",
+"data": "2022-12-07",
+"hora": "15:00",
+"rodada": "Round 25",
+"mandante": "Sagadam",
+"visitante": "Ahal",
+"gm": 2,
+"gv": 4
+},
+{
+"id": "QkG8yuEk",
+"data": "2022-12-10",
+"hora": "15:00",
+"rodada": "Round 23",
+"mandante": "Ahal",
+"visitante": "Altyn Asyr",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "2gxNjBJg",
+"data": "2022-12-14",
+"hora": "14:00",
+"rodada": "Round 26",
+"mandante": "Energetik",
+"visitante": "Sagadam",
+"gm": 0,
+"gv": 3
+},
+{
+"id": "O8QVlkl6",
+"data": "2022-12-14",
+"hora": "14:00",
+"rodada": "Round 26",
+"mandante": "Altyn Asyr",
+"visitante": "Merw",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "tpyRkVYa",
+"data": "2022-12-14",
+"hora": "14:30",
+"rodada": "Round 26",
+"mandante": "Ahal",
+"visitante": "Kopetdag Asgabat",
+"gm": 1,
+"gv": 1
+},
+{
+"id": "xCUZm93C",
+"data": "2022-12-14",
+"hora": "12:00",
+"rodada": "Round 26",
+"mandante": "Nebitci",
+"visitante": "FC Asgabat",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "8YXbndS7",
+"data": "2022-12-17",
+"hora": "14:00",
+"rodada": "Round 27",
+"mandante": "Kopetdag Asgabat",
+"visitante": "Sagadam",
+"gm": 2,
+"gv": 0
+},
+{
+"id": "C6vjlIce",
+"data": "2022-12-17",
+"hora": "14:00",
+"rodada": "Round 27",
+"mandante": "FC Asgabat",
+"visitante": "Altyn Asyr",
+"gm": 0,
+"gv": 3
+},
+{
+"id": "UsZfmxD1",
+"data": "2022-12-17",
+"hora": "14:00",
+"rodada": "Round 27",
+"mandante": "Merw",
+"visitante": "Ahal",
+"gm": 3,
+"gv": 2
+},
+{
+"id": "YFunkbrk",
+"data": "2022-12-17",
+"hora": "14:00",
+"rodada": "Round 27",
+"mandante": "Nebitci",
+"visitante": "Energetik",
+"gm": 1,
+"gv": 0
+},
+{
+"id": "GxvFhXls",
+"data": "2022-12-20",
+"hora": "14:00",
+"rodada": "Round 28",
+"mandante": "Ahal",
+"visitante": "FC Asgabat",
+"gm": 4,
+"gv": 1
+},
+{
+"id": "MyMtBu58",
+"data": "2022-12-20",
+"hora": "14:00",
+"rodada": "Round 28",
+"mandante": "Energetik",
+"visitante": "Kopetdag Asgabat",
+"gm": 0,
+"gv": 2
+},
+{
+"id": "fTxJii4m",
+"data": "2022-12-20",
+"hora": "14:00",
+"rodada": "Round 28",
+"mandante": "Altyn Asyr",
+"visitante": "Nebitci",
+"gm": 3,
+"gv": 0
+},
+{
+"id": "zuQpAaKE",
+"data": "2022-12-20",
+"hora": "14:00",
+"rodada": "Round 28",
+"mandante": "Sagadam",
+"visitante": "Merw",
+"gm": 1,
+"gv": 2
+}
+]

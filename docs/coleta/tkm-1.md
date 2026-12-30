@@ -17,7 +17,8 @@ diante, e os autores de 2002 a 2007 e de 2025 e 2026); ogol (competição "liga-
 diante, menos 2016; `data/coleta/tkm-1/ogol/` e `data/cache/ogol-tkm-1/`); Wikipédia em inglês (artigos das temporadas,
 com a tabela e, em 2009 a 2011, 2013 a 2015 e de 2019 em diante, a matriz de resultados; os artigos dos clubes, em
 `data/coleta/tkm-1/wikipedia/`); Soccerway (26/12/2026: os 90 jogos de 2010, `data/coleta/tkm-1/soccerway/`, só para o
-dia dos jogos de rodada com intervalo de datas; o arquivo dele começa em 2010).
+dia dos jogos de rodada com intervalo de datas; o arquivo dele começa em 2010; 30/12/2026: os 105 últimos jogos de 2022,
+para o dia incerto da D-246); Sport-Express de 20/08/1998 (a tabela final de 1997/98, `data/cache/se-tkm-1/`).
 
 **Clubes:** 33, todos do Turcomenistão. Nome na grafia turcomena (Köpetdag, Nebitçi, Şagadam, Aşgabat), com a cidade
 quando o nome sozinho é genérico (Turan Daşoguz, Energetik Mary). Identidade pela regra D-29 a, pelos artigos dos clubes,
@@ -34,9 +35,15 @@ nota nos dois), Dagdan e Köpetdag-2 (times B do Köpetdag), Balkan Nebit-Dag �
 os W.O. da tabela de confrontos de 1992 e 1993 ("+:-") também; a derrota dada aos dois (2011) fica sem placar. Jogos: a
 RSSSF quando tem todos; o ogol em 2012 e 2015 (a RSSSF tem 143 e 179 dos jogos), com o placar e o mando da RSSSF onde
 ela fecha a tabela; a matriz da Wikipédia em 2011. Correções com prova em `coleta/tkm-1/explicacoes.py`. Classificação:
-a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a fase alcançada. Pontos por vitória tirados
-da tabela (2 até 1994, 3 desde 1995). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao
-menos 95% dos gols têm autor. Datas (D-228, 25/12/2026): o jogo de rodada com intervalo de datas na RSSSF
+a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a fase alcançada; 1997/98, a tabela final de
+28 rodadas do Sport-Express de 20/08/1998 (D-285, decisão do Guilherme de 30/12/2026: o Dagdan, time B do Köpetdag,
+vice; o Nisa 3º; com a correção de digitação Şagadam 1-2-25). Pontos por vitória tirados da tabela (2 até 1994, 3 desde
+1995). Rebaixado (revisão de 30/12/2026): o marcado na tabela ("Relegation play-off", com ou sem hífen, não conta), o
+"Relegated: X" de depois da tabela e o que outra fonte prova com a temporada seguinte confirmando
+(`explicacoes.REBAIXADO`); quem sai da liga sem rebaixamento fica com a nota do motivo, ou "sem fonte para o motivo".
+Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor, ou a lista da página, sempre com a 2ª
+fonte que confere (D-75: a Wikipédia en em 2005, 2025 e 2026). D-246: o dia com "?" fica, com a nota; com o ogol e o
+Soccerway em dias diferentes, fica o da página. Datas (D-228, 25/12/2026): o jogo de rodada com intervalo de datas na RSSSF
 ("Round 4 [May 17,18]") fica sem data, com "data entre ... (a página dá só o intervalo)" na observação: 83 jogos (2008: 36, 2009: 38, 2010: 9), 75 sem data e 8 com o dia do Soccerway (2010: o mesmo mando e placar, dentro do intervalo).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
@@ -46,8 +53,8 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 só tabelas e, em 1992, 1997/98 e 1998/99, as mesmas tabelas de confrontos da RSSSF), as fichas do ogol (sem os autores
 nem os cartões), o transfermarkt (não tem a liga), o Soccerway (desde 2010, sem os autores), o KLISF (fora do ar) e o
 footballfacts (sem a liga). Achada a tabela final de 28 rodadas de 1997/98 no Sport-Express de 20/08/1998
-(`data/cache/se-tkm-1/`): fecha com uma correção de digitação (Şagadam 1-2-25), mas dá o Dagdan em 2º e o Nisa em 3º;
-como muda o vice, não entrou (espera a decisão do Guilherme).
+(`data/cache/se-tkm-1/`): fecha com uma correção de digitação (Şagadam 1-2-25) e dá o Dagdan em 2º e o Nisa em 3º;
+entrou em 30/12/2026 pela decisão do Guilherme (D-285).
 
 **Edições sem jogos:** 3 (1995, 2000, 2001).
 
@@ -60,7 +67,7 @@ como muda o vice, não entrou (espera a decisão do Guilherme).
 | 1994 | 10 | 90 | 244 | 0 | RSSSF | Köpetdag | Nisa |
 | 1995 | 6 | 0 | 0 | 0 | nenhuma | Köpetdag | Nisa |
 | 1996 | 8 | 4 | 18 | 0 | RSSSF | Nisa | Köpetdag |
-| 1997/98 | 11 | 75 | 259 | 1 | RSSSF | Köpetdag | Nisa |
+| 1997/98 | 11 | 75 | 259 | 1 | RSSSF | Köpetdag | Dagdan |
 | 1998/99 | 9 | 52 | 155 | 103 | RSSSF | Nisa | Köpetdag |
 | 2000 | 11 | 0 | 0 | 0 | nenhuma | Köpetdag | Nebitçi |
 | 2001 | 9 | 0 | 0 | 0 | nenhuma | Nisa | Köpetdag |
@@ -77,7 +84,7 @@ como muda o vice, não entrou (espera a decisão do Guilherme).
 | 2012 | 9 | 144 | 392 | 0 | ogol | Nebitçi | Merw |
 | 2013 | 10 | 180 | 558 | 0 | RSSSF | HTTU | Nebitçi |
 | 2014 | 10 | 180 | 579 | 0 | RSSSF | Altyn Asyr | Ahal |
-| 2015 | 10 | 180 | 526 | 0 | ogol | Altyn Asyr | Nebitçi |
+| 2015 | 10 | 180 | 524 | 0 | ogol | Altyn Asyr | Nebitçi |
 | 2016 | 10 | 180 | 448 | 0 | RSSSF | Altyn Asyr | Nebitçi |
 | 2017 | 9 | 144 | 417 | 0 | RSSSF | Altyn Asyr | Ahal |
 | 2018 | 8 | 112 | 277 | 0 | RSSSF | Altyn Asyr | Ahal |
@@ -131,10 +138,11 @@ como muda o vice, não entrou (espera a decisão do Guilherme).
 
 - Formato: fase preliminar, campeonato (jogos incompletos).
 - Jogos: RSSSF.
-- a tabela da Wikipédia (28 jogos por clube) não fecha (100 vitórias para 99 derrotas, 386 gols pró para 376 contra) e cita a RSSSF, que diz "Final table unavailable": fica a tabela da RSSSF de 20 rodadas.
+- a classificação é a tabela final de 28 rodadas do Sport-Express de 20/08/1998 (D-285; TABELA_FINAL), e a RSSSF só tem a de 20 rodadas ("Final table unavailable"); a tabela da Wikipédia en (28 jogos por clube) é cópia do Sport-Express com o Nebitçi 43-38 e não fecha (100 vitórias para 99 derrotas, 386 gols pró para 376 contra).
 - Fase preliminar: a RSSSF só tem os pontos (18 rodadas) e 5 jogos (a 15ª rodada).
-- Campeonato: 70 dos 79 jogos na RSSSF.
-- classificação: os 8 do campeonato pela tabela dele (20 das 28 rodadas), depois os eliminados na fase preliminar.
+- Campeonato: 70 dos 112 jogos na RSSSF.
+- classificação: os 8 do campeonato pela tabela final dele (28 rodadas, do Sport-Express: a RSSSF só tem a tabela de 20 das 28 rodadas ("Final table unavailable"); a do Sport-Express é a continuação dela (nenhum número desce, e as 8 rodadas que faltam fecham: 29 vitórias e 29 derrotas, 119 gols pró e 119 contra; revisão de 30/12/2026, TKM1-004) e dá o Dagdan em 2º e o Nisa em 3º (do 4º ao 8º, a mesma ordem); as Wikipédias ru e en copiam o Sport-Express. Decisão do Guilherme de 30/12/2026 (D-285)), depois os eliminados na fase preliminar.
+- vice: o Dagdan (time B do Köpetdag, clube à parte: D-51, D-69 a) pela tabela final de 28 rodadas do Sport-Express (D-285, decisão do Guilherme de 30/12/2026; TABELA_FINAL).
 
 ### 1998/99
 
@@ -187,6 +195,7 @@ como muda o vice, não entrou (espera a decisão do Guilherme).
 
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
+- 4 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
 
 ### 2008
 
@@ -229,13 +238,13 @@ como muda o vice, não entrou (espera a decisão do Guilherme).
 - Jogos: ogol.
 - a RSSSF dá o Şagadam x HTTU da 33ª rodada só com o vencedor ("Şagadam bt HTTU"; "[*] missing goals match rd 33"), e a tabela dela não conta os gols desse jogo: o jogo é o do ogol (1-0), com o qual o HTTU fica com 48-20 e o Şagadam com 43-39, como na tabela da Wikipédia; a tabela da Wikipédia tem outros gols no Lebap (30-69) e no FK Aşgabat (28-80).
 - FK Aşgabat x Ahal (2012-04-10): corrigido: mando da RSSSF (Ahal 4-3 FK Aşgabat, 1ª rodada): o ogol dá FK Aşgabat 3-4 Ahal, e com ele o FK Aşgabat teria 3 dos 4 jogos do par em casa; com o da RSSSF, 2 em cada mando.
-- Altyn Asyr x Ahal (2012-10-03): corrigido: mando da RSSSF (Ahal 2-2 Altyn Asyr, 31ª rodada): o ogol dá Altyn Asyr 2-2 Ahal, e com ele o Altyn Asyr teria 3 dos 4 jogos do par em casa; com o da RSSSF, 2 em cada mando.
+- Altyn Asyr x Ahal (2012-10-03): divergência: mando do ogol e do Soccerway (Altyn Asyr 2-2 Ahal); a RSSSF dá Ahal 2-2 Altyn Asyr (31ª rodada), e com o mando do ogol o Altyn Asyr fica com 3 dos 4 jogos do par em casa (os dois mandam os jogos em Aşgabat).
 - Altyn Asyr x Şagadam: placar da RSSSF (o ogol dá 0-1).
 - Şagadam x Lebap: placar da RSSSF (o ogol dá 1-1).
 - HTTU x Nebitçi: placar da RSSSF (o ogol dá 1-3).
 - Şagadam x Nebitçi: placar da RSSSF (o ogol dá 0-3).
 - 67 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
-- RSSSF: 135 placares iguais, 0 diferentes.
+- RSSSF: 134 placares iguais, 0 diferentes.
 - Diferenças: tabela, HTTU: RSSSF {'jogos': 32, 'vitorias': 15, 'empates': 11, 'derrotas': 6, 'gols_pro': 48, 'gols_contra': 19}, jogos {'jogos': 32, 'vitorias': 15, 'empates': 11, 'derrotas': 6, 'gols_pro': 48, 'gols_contra': 20}; tabela, Şagadam: RSSSF {'jogos': 32, 'vitorias': 14, 'empates': 5, 'derrotas': 13, 'gols_pro': 42, 'gols_contra': 39}, jogos {'jogos': 32, 'vitorias': 14, 'empates': 5, 'derrotas': 13, 'gols_pro': 43, 'gols_contra': 39}; tabela RSSSF x Wikipédia, HTTU: 32 15-11-6 48-19 x 32 15-11-6 48-20; tabela RSSSF x Wikipédia, Şagadam: 32 14-5-13 42-39 x 32 14-5-13 43-39; tabela RSSSF x Wikipédia, Lebap: 32 6-3-23 27-54 x 32 6-3-23 30-69; tabela RSSSF x Wikipédia, FK Aşgabat: 32 5-4-23 22-80 x 32 5-4-23 28-80.
 
 ### 2013
@@ -258,14 +267,14 @@ como muda o vice, não entrou (espera a decisão do Guilherme).
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: ogol.
-- a tabela da Wikipédia dá ao Ahal 16-10-10 e 67-54, e a da RSSSF 15-10-11 e 68-55 (que fecha com os jogos).
-- Ahal x Altyn Asyr (2015-06-23): corrigido: placar da RSSSF: com os três placares dela juntos (Ahal 0-2 Altyn Asyr em 24/6, Ahal 3-5 FK Aşgabat em 26/9 e Altyn Asyr 2-1 FK Aşgabat em 25/11) a tabela da RSSSF fecha nos três clubes (Ahal 68-55); com os do ogol (0-1, 2-5 e 3-1), o Ahal fica com 67-54.
-- Ahal x FK Aşgabat (2015-09-25): corrigido: placar da RSSSF: com os três placares dela juntos (Ahal 0-2 Altyn Asyr em 24/6, Ahal 3-5 FK Aşgabat em 26/9 e Altyn Asyr 2-1 FK Aşgabat em 25/11) a tabela da RSSSF fecha nos três clubes (Ahal 68-55); com os do ogol (0-1, 2-5 e 3-1), o Ahal fica com 67-54.
-- Altyn Asyr x FK Aşgabat (2015-11-24): corrigido: placar da RSSSF: com os três placares dela juntos (Ahal 0-2 Altyn Asyr em 24/6, Ahal 3-5 FK Aşgabat em 26/9 e Altyn Asyr 2-1 FK Aşgabat em 25/11) a tabela da RSSSF fecha nos três clubes (Ahal 68-55); com os do ogol (0-1, 2-5 e 3-1), o Ahal fica com 67-54.
+- a tabela da Wikipédia dá ao Ahal 16-10-10 e 67-54, e a da RSSSF 15-10-11 e 68-55; nos dois jogos em que a RSSSF fica sozinha (Ahal 0-1 Altyn Asyr em 24/6, do ogol e da matriz da Wikipédia en; Ahal 2-5 FK Aşgabat em 26/9, do ogol, da matriz e do Soccerway; revisão de 30/12/2026, TKM1-005), fica o placar da maioria: a tabela da RSSSF dá 1 gol a mais ao Ahal (pró e contra), 1 gol pró a mais ao Altyn Asyr e 1 gol contra a mais ao FK Aşgabat; a classificação fica a da RSSSF.
+- Ahal x Altyn Asyr (2015-06-23): divergência: placar do ogol e da matriz da Wikipédia en (turnos 1 e 2: Ahal 0–1 Altyn Asyr); a RSSSF dá 0-2; a tabela da RSSSF (Ahal 68-55) fecha com os placares dela; com este, o Ahal fica com 67-54, como na tabela da Wikipédia.
+- Ahal x FK Aşgabat (2015-09-25): divergência: placar do ogol, da matriz da Wikipédia en (turnos 3 e 4: Ahal 2–5 FK Aşgabat) e do Soccerway; a RSSSF dá 3-5; a tabela da RSSSF (Ahal 68-55) fecha com os placares dela; com este, o Ahal fica com 67-54, como na tabela da Wikipédia.
+- Altyn Asyr x FK Aşgabat (2015-11-24): corrigido: placar da RSSSF e da matriz da Wikipédia en (turnos 3 e 4: Altyn Asyr 2–1 FK Aşgabat); o ogol e o Soccerway dão 3-1 (duas fontes contra duas: fica o da RSSSF, que fecha a tabela dela).
 - Hazyna x Energetik Mary: placar da RSSSF (o ogol dá 4-1).
 - 177 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
-- RSSSF: 176 placares iguais, 0 diferentes.
-- Diferenças: tabela RSSSF x Wikipédia, Ahal: 36 15-10-11 68-55 x 36 16-10-10 67-54.
+- RSSSF: 174 placares iguais, 2 diferentes.
+- Diferenças: 2015-06-24 Ahal 0-1 Altyn Asyr (RSSSF 0-2); 2015-09-26 Ahal 2-5 FK Aşgabat (RSSSF 3-5); tabela, Altyn Asyr: RSSSF {'jogos': 36, 'vitorias': 29, 'empates': 5, 'derrotas': 2, 'gols_pro': 81, 'gols_contra': 21}, jogos {'jogos': 36, 'vitorias': 29, 'empates': 5, 'derrotas': 2, 'gols_pro': 80, 'gols_contra': 21}; tabela, FK Aşgabat: RSSSF {'jogos': 36, 'vitorias': 18, 'empates': 5, 'derrotas': 13, 'gols_pro': 57, 'gols_contra': 42}, jogos {'jogos': 36, 'vitorias': 18, 'empates': 5, 'derrotas': 13, 'gols_pro': 57, 'gols_contra': 41}; tabela, Ahal: RSSSF {'jogos': 36, 'vitorias': 15, 'empates': 10, 'derrotas': 11, 'gols_pro': 68, 'gols_contra': 55}, jogos {'jogos': 36, 'vitorias': 15, 'empates': 10, 'derrotas': 11, 'gols_pro': 67, 'gols_contra': 54}; tabela RSSSF x Wikipédia, Ahal: 36 15-10-11 68-55 x 36 16-10-10 67-54.
 
 ### 2016
 

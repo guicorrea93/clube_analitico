@@ -27,7 +27,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 import ler_rsssf as L  # noqa: E402
-from explicacoes import notas_clube  # noqa: E402
+from explicacoes import TABELA_FINAL, notas_clube  # noqa: E402
 
 FASES: dict[str, list[dict]] = {
     "1993": [
@@ -113,6 +113,9 @@ def edicao(of: dict, I) -> dict:
                 continue
             pv = I.pontos_vitoria(t)
             esp = sum(x["jogos"] or 0 for x in t) // 2
+            fin = TABELA_FINAL.get(tp)
+            if fin and fin["fase"] == f["fase"]:   # os jogos da tabela final (1997/98: 28 rodadas, D-285)
+                esp = sum(l[2] for l in fin["linhas"]) // 2
             esperados += esp
             n_conf += min(len(js), esp)
             if pv and js and len(js) >= esp:
@@ -137,6 +140,8 @@ def edicao(of: dict, I) -> dict:
         elif (j.get("obs_fonte") or "").startswith("("):   # 1997/98: os autores entre parênteses ficam no texto
             j["gols_texto"] = j["obs_fonte"].strip("() ")
     r["clf"], r["pub"] = classificacao(tp, of, grupos_fase, r, I)
+    if tp in TABELA_FINAL:   # 1997/98: a tabela final do campeonato é a do Sport-Express (D-285)
+        r["fonte_tabela"] = "RSSSF e Sport-Express (a tabela final do campeonato)"
     r["n"] = len(r["clf"])
     r["pv"] = next((I.pontos_vitoria(t) for _, tabs in reversed(grupos_fase) for t in tabs.values() if I.pontos_vitoria(t)), None)
     r["fases"] = [(f["fase"], "liga" if f["tipo"] == "liga" else "grupos", "pontos_corridos",
@@ -197,10 +202,31 @@ def classificacao(tp: str, of: dict, grupos_fase: list, r: dict, I) -> tuple[lis
                             "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                             "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"],
                             "fonte": f"RSSSF ({L.ARQUIVO[tp][:-5]}: {f['fase']}{', ' + g if g else ''})"})
+    # a tabela final de outra fonte no lugar da parcial da RSSSF (explicacoes.TABELA_FINAL; 1997/98: a do Sport-Express,
+    # D-285): entra em tabelas_publicadas como a fonte publica, e na classificação com a correção de digitação
+    fin, notas_fin = TABELA_FINAL.get(tp), {}
+    grupos_cls = grupos_fase
+    if fin:
+        fin_t = []
+        for k, (nome, c, jg, v, e, d, gp, gc, pts) in enumerate(fin["linhas"], 1):
+            pub.append({"fase": fin["fase"], "grupo": "", "posicao": k, "nome_fonte": nome, "clube": c, "jogos": jg,
+                        "vitorias": v, "empates": e, "derrotas": d, "gols_pro": gp, "gols_contra": gc, "pontos": pts,
+                        "fonte": fin["fonte"]})
+            x = {"pos": k, "nome": nome, "clube": c, "jogos": jg, "v": v, "e": e, "d": d, "gp": gp, "gc": gc, "pontos": pts,
+                 "obs": "", "obs_bruta": ""}
+            if c in fin["corrige"]:
+                campo, valor, motivo = fin["corrige"][c]
+                x[{"jogos": "jogos", "vitorias": "v", "empates": "e", "derrotas": "d"}[campo]] = valor
+                notas_fin[c] = motivo
+            fin_t.append(x)
+        grupos_cls = [(f, {"": fin_t}) if f["fase"] == fin["fase"] else (f, tabs) for f, tabs in grupos_fase]
+    for f, tabs in grupos_cls:
+        for g, t in tabs.items():
+            for x in t:
                 if x["v"] is not None:
                     linha_de[x["clube"]].append((f, t, x))
     ordem, notas = [], {}
-    for f, tabs in reversed(grupos_fase):
+    for f, tabs in reversed(grupos_cls):
         resto = [(g, x) for g, t in tabs.items() for x in t if x["clube"] not in ordem]
         lin = {x["clube"]: (g, x) for g, x in resto}
         for g, x in [lin[c] for c in _ordem_eliminados(tp, list(lin), [(f, tabs)])]:
@@ -226,14 +252,21 @@ def classificacao(tp: str, of: dict, grupos_fase: list, r: dict, I) -> tuple[lis
                 ajuste += x["pontos"] - (pv * x["v"] + x["e"])
         if ajuste:
             r["obs"].append(f"{c}: {ajuste:+d} ponto(s) nas tabelas da RSSSF (punição ou bônus)")
-        caiu = any(re.search(r"(?i)^relegated|demot", x.get("obs_bruta") or x.get("obs") or "") for _, _, x in ls)
+        # o "Relegated: X" de depois da tabela e o rebaixado provado por outra fonte também contam (importar.classificacao)
+        caiu = any(re.search(r"(?i)^relegated|demot", x.get("obs_bruta") or x.get("obs") or "") for _, _, x in ls) \
+            or c in I.rebaixados_pagina(tp) or (tp, c) in I.REBAIXADO
+        fonte = ("Sport-Express de 20/08/1998 (a tabela final do campeonato, 28 rodadas; D-285)"
+                 if fin and any(l[1] == c for l in fin["linhas"]) else
+                 "RSSSF (a fase preliminar, só os pontos)" if fin else
+                 "RSSSF (" + ("a tabela do campeonato" if tp == "1997/98" else "as duas fases somadas") + ")")
         clf.append({"posicao": i, "clube": c, "jogos": soma("jogos"), "vitorias": soma("v"), "empates": soma("e"),
                     "derrotas": soma("d"), "gols_pro": soma("gp"), "gols_contra": soma("gc"), "pontos": soma("pontos"),
                     "ajuste_pontos": ajuste or "", "situacao": "campeao" if camp and c == camp else "rebaixado" if caiu else "",
-                    "fonte": "RSSSF (" + ("a tabela do campeonato" if tp == "1997/98" else "as duas fases somadas") +
-                             "; a ordem pela fase alcançada)",
-                    "observacao": "; ".join(n for n in (notas.get(c, ""), *notas_clube(tp, c)) if n)})
-    r["obs"].append("classificação: " + ("os 8 do campeonato pela tabela dele (20 das 28 rodadas), depois os eliminados "
+                    "fonte": fonte[:-1] + "; a ordem pela fase alcançada)",
+                    "observacao": "; ".join(n for n in (notas.get(c, ""), notas_fin.get(c, ""), *notas_clube(tp, c)) if n)})
+    r["obs"].append("classificação: " + ("os 8 do campeonato pela tabela final dele (28 rodadas, do Sport-Express: " +
+                                         fin["motivo"] + "), depois os eliminados na fase preliminar" if fin else
+                                         "os 8 do campeonato pela tabela dele (20 das 28 rodadas), depois os eliminados "
                                          "na fase preliminar" if tp == "1997/98" else
                                          "o grupo do título (1º a 5º) e o do rebaixamento (6º a 10º), com os números das "
                                          "duas fases somados"))

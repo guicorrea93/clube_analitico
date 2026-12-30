@@ -1,7 +1,7 @@
 temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pontos,ajuste_pontos,situacao,fonte,observacao
 1992,1,Köpetdag,28,27,0,1,151,8,54,,campeao,RSSSF (com o campeão da lista em cima),
 1992,2,Nebitçi,28,22,3,3,96,12,47,,,RSSSF (com o campeão da lista em cima),
-1992,3,Ahal,28,22,2,4,103,16,46,,,RSSSF (com o campeão da lista em cima),
+1992,3,Ahal,28,22,2,4,103,16,46,,,RSSSF (com o campeão da lista em cima),"desistiu do campeonato de 1993 (RSSSF: ""Akhal Akdashayak withdrew from the 1993 championship"")"
 1992,4,Merw,28,18,5,5,67,18,41,,,RSSSF (com o campeão da lista em cima),
 1992,5,Büzmeýin,28,16,5,7,49,37,37,,,RSSSF (com o campeão da lista em cima),
 1992,6,Khazar Türkmenbaşy,28,15,5,8,35,31,35,,,RSSSF (com o campeão da lista em cima),"o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
@@ -19,21 +19,21 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1993,3,Nebitçi,26,15,6,5,59,19,36,,,RSSSF (as duas fases somadas; a ordem pela fase alcançada),"segunda fase, grupo do título"
 1993,4,Merw,26,11,5,10,39,32,27,,,RSSSF (as duas fases somadas; a ordem pela fase alcançada),"segunda fase, grupo do título"
 1993,5,Turan Daşoguz,26,9,5,12,33,41,23,,,RSSSF (as duas fases somadas; a ordem pela fase alcançada),"segunda fase, grupo do título"
-1993,6,Balkan Nebit-Dag,26,14,2,10,40,35,30,,,RSSSF (as duas fases somadas; a ordem pela fase alcançada),"segunda fase, grupo do rebaixamento"
-1993,7,Khazar Türkmenbaşy,26,12,4,10,35,32,28,,,RSSSF (as duas fases somadas; a ordem pela fase alcançada),"segunda fase, grupo do rebaixamento; o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
+1993,6,Balkan Nebit-Dag,26,14,2,10,40,35,30,,,RSSSF (as duas fases somadas; a ordem pela fase alcançada),"segunda fase, grupo do rebaixamento; sumiu da liga em 1994 (RSSSF: ""Balkan, Khazar, Kolkozchi, and TSHT disappeared"", trocados por clubes da 1ª divisão; a Wikipédia en marca os quatro como rebaixados, a RSSSF não)"
+1993,7,Khazar Türkmenbaşy,26,12,4,10,35,32,28,,,RSSSF (as duas fases somadas; a ordem pela fase alcançada),"segunda fase, grupo do rebaixamento; sumiu da liga em 1994 (RSSSF: ""Balkan, Khazar, Kolkozchi, and TSHT disappeared"", trocados por clubes da 1ª divisão; a Wikipédia en marca os quatro como rebaixados, a RSSSF não); o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
 1993,8,Lebap,26,9,4,13,31,37,22,,,RSSSF (as duas fases somadas; a ordem pela fase alcançada),"segunda fase, grupo do rebaixamento"
-1993,9,Kolhozçy Türkmengala,26,5,0,21,17,73,10,,,RSSSF (as duas fases somadas; a ordem pela fase alcançada),"segunda fase, grupo do rebaixamento"
-1993,10,TSHT Aşgabat,26,1,0,25,16,101,2,,,RSSSF (as duas fases somadas; a ordem pela fase alcançada),"segunda fase, grupo do rebaixamento"
+1993,9,Kolhozçy Türkmengala,26,5,0,21,17,73,10,,,RSSSF (as duas fases somadas; a ordem pela fase alcançada),"segunda fase, grupo do rebaixamento; sumiu da liga em 1994 (RSSSF: ""Balkan, Khazar, Kolkozchi, and TSHT disappeared"", trocados por clubes da 1ª divisão; a Wikipédia en marca os quatro como rebaixados, a RSSSF não)"
+1993,10,TSHT Aşgabat,26,1,0,25,16,101,2,,,RSSSF (as duas fases somadas; a ordem pela fase alcançada),"segunda fase, grupo do rebaixamento; sumiu da liga em 1994 (RSSSF: ""Balkan, Khazar, Kolkozchi, and TSHT disappeared"", trocados por clubes da 1ª divisão; a Wikipédia en marca os quatro como rebaixados, a RSSSF não)"
 1994,1,Köpetdag,18,15,1,2,56,11,31,,campeao,RSSSF (com o campeão da lista em cima),
 1994,2,Nisa,18,12,0,6,42,25,24,,,RSSSF (com o campeão da lista em cima),
 1994,3,Merw,18,7,6,5,22,18,20,,,RSSSF (com o campeão da lista em cima),
-1994,4,Babadaýhan,18,8,3,7,21,17,19,,,RSSSF (com o campeão da lista em cima),
-1994,5,Pagtaçy Çärjew,18,8,2,8,14,25,18,,,RSSSF (com o campeão da lista em cima),
+1994,4,Babadaýhan,18,8,3,7,21,17,19,,,RSSSF (com o campeão da lista em cima),"fora da tabela de 1995, que só tem os 6 da segunda fase (RSSSF e Wikipédia); a Wikipédia ru dá 10 clubes em 1995, em duas fases, e a RSSSF de 1994: ""No team relegated because of league expansion"""
+1994,5,Pagtaçy Çärjew,18,8,2,8,14,25,18,,,RSSSF (com o campeão da lista em cima),"fora da tabela de 1995, que só tem os 6 da segunda fase (RSSSF e Wikipédia); a Wikipédia ru dá 10 clubes em 1995, em duas fases, e a RSSSF de 1994: ""No team relegated because of league expansion"""
 1994,6,Büzmeýin,18,6,5,7,21,23,17,,,RSSSF (com o campeão da lista em cima),
 1994,7,Nebitçi,18,7,2,9,24,31,16,,,RSSSF (com o campeão da lista em cima),
 1994,8,Turan Daşoguz,18,7,2,9,21,30,16,,,RSSSF (com o campeão da lista em cima),
-1994,9,Şagadam,18,7,1,10,15,24,15,,,RSSSF (com o campeão da lista em cima),"o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
-1994,10,Lebap,18,1,2,15,8,40,4,,,RSSSF (com o campeão da lista em cima),
+1994,9,Şagadam,18,7,1,10,15,24,15,,,RSSSF (com o campeão da lista em cima),"fora da tabela de 1995, que só tem os 6 da segunda fase (RSSSF e Wikipédia); a Wikipédia ru dá 10 clubes em 1995, em duas fases, e a RSSSF de 1994: ""No team relegated because of league expansion""; o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
+1994,10,Lebap,18,1,2,15,8,40,4,,,RSSSF (com o campeão da lista em cima),"fora da tabela de 1995, que só tem os 6 da segunda fase (RSSSF e Wikipédia); a Wikipédia ru dá 10 clubes em 1995, em duas fases, e a RSSSF de 1994: ""No team relegated because of league expansion"""
 1995,1,Köpetdag,32,27,3,2,116,15,84,,campeao,RSSSF (com o campeão da lista em cima),
 1995,2,Nisa,32,25,4,3,106,31,79,,,RSSSF (com o campeão da lista em cima),
 1995,3,Nebitçi,32,19,4,9,87,44,61,,,RSSSF (com o campeão da lista em cima),
@@ -44,21 +44,21 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996,2,Köpetdag,31,23,5,3,76,12,74,,,RSSSF (com o campeão da lista em cima),
 1996,3,Lebap,33,19,3,11,40,33,60,,,RSSSF (com o campeão da lista em cima),
 1996,4,Merw,32,16,4,12,61,34,52,,,RSSSF (com o campeão da lista em cima),
-1996,5,Turan Daşoguz,29,15,7,7,43,33,52,,,RSSSF (com o campeão da lista em cima),
+1996,5,Turan Daşoguz,29,15,7,7,43,33,52,,,RSSSF (com o campeão da lista em cima),"fora em 1997/98 (nem na fase preliminar, RSSSF), sem fonte para o motivo"
 1996,6,Nebitçi,32,13,6,13,39,43,45,,,RSSSF (com o campeão da lista em cima),
-1996,7,Pagtaçy Çärjew,32,10,3,19,35,72,33,,,RSSSF (com o campeão da lista em cima),
+1996,7,Pagtaçy Çärjew,32,10,3,19,35,72,33,,,RSSSF (com o campeão da lista em cima),"fora em 1997/98 (nem na fase preliminar, RSSSF), sem fonte para o motivo"
 1996,8,Büzmeýin,33,9,6,18,28,52,33,,,RSSSF (com o campeão da lista em cima),
-1997/98,1,Köpetdag,19,18,1,0,70,7,55,,campeao,RSSSF (a tabela do campeonato; a ordem pela fase alcançada),
-1997/98,2,Nisa,20,13,4,3,51,12,43,,,RSSSF (a tabela do campeonato; a ordem pela fase alcançada),
-1997/98,3,Dagdan,20,13,1,6,44,18,40,,,RSSSF (a tabela do campeonato; a ordem pela fase alcançada),
-1997/98,4,Nebitçi,20,9,1,10,29,35,28,,,RSSSF (a tabela do campeonato; a ordem pela fase alcançada),
-1997/98,5,Lebap,20,7,2,11,21,42,23,,,RSSSF (a tabela do campeonato; a ordem pela fase alcançada),
-1997/98,6,Büzmeýin,19,5,4,10,19,30,19,,,RSSSF (a tabela do campeonato; a ordem pela fase alcançada),
-1997/98,7,Merw,20,5,2,13,23,47,17,,,RSSSF (a tabela do campeonato; a ordem pela fase alcançada),
-1997/98,8,Şagadam,20,1,1,18,10,76,4,,,RSSSF (a tabela do campeonato; a ordem pela fase alcançada),"o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
-1997/98,9,Ýalkym Gazojak,,,,,,,,,,RSSSF (a tabela do campeonato; a ordem pela fase alcançada),"eliminado na fase preliminar (8º, 17 pontos; a RSSSF só tem os pontos)"
-1997/98,10,Balkan Nebit-Dag,,,,,,,,,,RSSSF (a tabela do campeonato; a ordem pela fase alcançada),"eliminado na fase preliminar (9º, 8 pontos; a RSSSF só tem os pontos); o ""Balkan"" da fase preliminar é o Balkan Nebit-Dag, ex-Arlan e Shazada (a ""История футбольных клубов"": «Балкан» (Небит-Даг) 1992-1998), e não o Nebitçi (decisão do Guilherme de 24/12/2026)"
-1997/98,11,Köpetdag-2,,,,,,,,,,RSSSF (a tabela do campeonato; a ordem pela fase alcançada),"eliminado na fase preliminar (10º, 4 pontos; a RSSSF só tem os pontos)"
+1997/98,1,Köpetdag,28,24,3,1,105,20,75,,campeao,"Sport-Express de 20/08/1998 (a tabela final do campeonato, 28 rodadas; D-285; a ordem pela fase alcançada)",
+1997/98,2,Dagdan,28,21,1,6,63,24,64,,,"Sport-Express de 20/08/1998 (a tabela final do campeonato, 28 rodadas; D-285; a ordem pela fase alcançada)","time B do Köpetdag (RSSSF: ""Dagdan is in fact Kopet-Dag's B-team""); vice pela tabela final de 28 rodadas do Sport-Express (D-285); na de 20 rodadas da RSSSF, 3º"
+1997/98,3,Nisa,28,18,6,4,77,17,60,,,"Sport-Express de 20/08/1998 (a tabela final do campeonato, 28 rodadas; D-285; a ordem pela fase alcançada)","3º pela tabela final de 28 rodadas do Sport-Express (D-285); na de 20 rodadas da RSSSF, 2º"
+1997/98,4,Nebitçi,28,13,2,13,43,48,41,,,"Sport-Express de 20/08/1998 (a tabela final do campeonato, 28 rodadas; D-285; a ordem pela fase alcançada)",
+1997/98,5,Lebap,28,9,2,17,26,64,29,,,"Sport-Express de 20/08/1998 (a tabela final do campeonato, 28 rodadas; D-285; a ordem pela fase alcançada)",
+1997/98,6,Büzmeýin,28,7,5,16,29,52,26,,rebaixado,"Sport-Express de 20/08/1998 (a tabela final do campeonato, 28 rodadas; D-285; a ordem pela fase alcançada)","rebaixado (RSSSF, depois da tabela: ""Relegated: Bezmeyin""; a Wikipédia ru o pinta de vermelho) e fora em 1998/99"
+1997/98,7,Merw,28,7,3,18,33,64,24,,,"Sport-Express de 20/08/1998 (a tabela final do campeonato, 28 rodadas; D-285; a ordem pela fase alcançada)",
+1997/98,8,Şagadam,28,1,2,25,10,97,5,,,"Sport-Express de 20/08/1998 (a tabela final do campeonato, 28 rodadas; D-285; a ordem pela fase alcançada)","o Sport-Express dá ao Şagadam 1-2-24 (27 jogos) em 28 jogos: digitação; com 1-2-25 a tabela fecha (100 vitórias e 100 derrotas, 386 gols pró e 386 contra); o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
+1997/98,9,Ýalkym Gazojak,,,,,,,,,,"RSSSF (a fase preliminar, só os pontos; a ordem pela fase alcançada)","eliminado na fase preliminar (8º, 17 pontos; a RSSSF só tem os pontos)"
+1997/98,10,Balkan Nebit-Dag,,,,,,,,,,"RSSSF (a fase preliminar, só os pontos; a ordem pela fase alcançada)","eliminado na fase preliminar (9º, 8 pontos; a RSSSF só tem os pontos); o ""Balkan"" da fase preliminar é o Balkan Nebit-Dag, ex-Arlan e Shazada (a ""История футбольных клубов"": «Балкан» (Небит-Даг) 1992-1998), e não o Nebitçi (decisão do Guilherme de 24/12/2026)"
+1997/98,11,Köpetdag-2,,,,,,,,,,"RSSSF (a fase preliminar, só os pontos; a ordem pela fase alcançada)","eliminado na fase preliminar (10º, 4 pontos; a RSSSF só tem os pontos)"
 1998/99,1,Nisa,32,25,3,4,94,22,78,,campeao,RSSSF (com o campeão da lista em cima),
 1998/99,2,Köpetdag,32,21,4,7,71,32,67,,,RSSSF (com o campeão da lista em cima),
 1998/99,3,Dagdan,32,17,9,6,65,33,60,,,RSSSF (com o campeão da lista em cima),
@@ -73,9 +73,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2000,3,Nisa,20,11,4,5,47,21,37,,,RSSSF (com o campeão da lista em cima),
 2000,4,Turan Daşoguz,20,10,4,6,23,26,34,,,RSSSF (com o campeão da lista em cima),
 2000,5,Ahal,20,8,5,7,22,24,29,,,RSSSF (com o campeão da lista em cima),
-2000,6,SMM+ Garatamak,20,7,6,7,25,22,27,,,RSSSF (com o campeão da lista em cima),
+2000,6,SMM+ Garatamak,20,7,6,7,25,22,27,,,RSSSF (com o campeão da lista em cima),"fora em 2001, sem fonte para o motivo"
 2000,7,Asudalyk,20,5,6,9,11,26,21,,,RSSSF (com o campeão da lista em cima),
-2000,8,Dagdan,20,5,6,9,21,39,21,,,RSSSF (com o campeão da lista em cima),
+2000,8,Dagdan,20,5,6,9,21,39,21,,,RSSSF (com o campeão da lista em cima),"fora em 2001, sem fonte para o motivo"
 2000,9,Merw,20,4,6,10,16,46,18,,,RSSSF (com o campeão da lista em cima),
 2000,10,Şagadam,20,4,4,12,17,38,16,,,RSSSF (com o campeão da lista em cima),"o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
 2000,11,Lebap,20,2,1,17,10,51,7,,,RSSSF (com o campeão da lista em cima),
@@ -96,7 +96,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002,6,Merw,32,9,10,13,36,54,37,,,RSSSF (com o campeão da lista em cima),
 2002,7,Turan Daşoguz,32,7,8,17,30,52,29,,,RSSSF (com o campeão da lista em cima),
 2002,8,Asudalyk,32,7,6,19,27,49,27,,,RSSSF (com o campeão da lista em cima),
-2002,9,Ahal,32,2,3,27,17,102,9,,rebaixado,RSSSF (com o campeão da lista em cima),
+2002,9,Ahal,32,2,3,27,17,102,9,,,RSSSF (com o campeão da lista em cima),"jogou a repescagem (RSSSF: ""Relegation play-off""; ""no direct relegation, the bottom team to play promotion/relegation games with the first (very amateur) league winners"") e ficou na 1ª divisão (joga 2003, RSSSF turkm03); a Wikipédia en o marca rebaixado"
 2003,1,Nisa,36,29,5,2,102,12,92,,campeao,RSSSF (com o campeão da lista em cima),
 2003,2,Nebitçi,36,23,10,3,100,23,79,,,RSSSF (com o campeão da lista em cima),
 2003,3,Şagadam,36,23,7,6,67,28,76,,,RSSSF (com o campeão da lista em cima),"o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
@@ -106,26 +106,26 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003,7,Gazçy Gazojak,36,13,2,21,47,72,41,,,RSSSF (com o campeão da lista em cima),
 2003,8,Turan Daşoguz,36,10,3,23,40,85,33,,,RSSSF (com o campeão da lista em cima),
 2003,9,Ahal,36,7,1,28,25,96,22,,,RSSSF (com o campeão da lista em cima),
-2003,10,Lebap,36,2,2,32,11,103,8,,,RSSSF (com o campeão da lista em cima),
+2003,10,Lebap,36,2,2,32,11,103,8,,,RSSSF (com o campeão da lista em cima),"o Garagum (o Lebap) foi suspenso depois do 2º turno e desistiu antes do campeonato de 2004, por problemas financeiros (RSSSF turkm03 e turkm04)"
 2004,1,Nebitçi,36,27,3,6,78,23,84,,campeao,RSSSF (com o campeão da lista em cima),
 2004,2,Nisa,36,24,6,6,84,29,78,,,RSSSF (com o campeão da lista em cima),
 2004,3,Merw,36,20,7,9,55,38,67,,,RSSSF (com o campeão da lista em cima),
 2004,4,Şagadam,36,19,10,7,70,34,67,,,RSSSF (com o campeão da lista em cima),"o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
 2004,5,HTTU,36,16,4,16,67,64,52,,,RSSSF (com o campeão da lista em cima),
-2004,6,Asudalyk,36,15,5,16,38,40,50,,,RSSSF (com o campeão da lista em cima),
+2004,6,Asudalyk,36,15,5,16,38,40,50,,,RSSSF (com o campeão da lista em cima),"desistiu antes do campeonato de 2005 (RSSSF turkm05: ""Asudalyk Asgabat apparently withdrew"")"
 2004,7,Ahal,36,11,5,20,24,64,38,,,RSSSF (com o campeão da lista em cima),
 2004,8,Köpetdag,36,9,4,23,41,68,31,,,RSSSF (com o campeão da lista em cima),
 2004,9,Turan Daşoguz,36,5,10,21,22,61,25,,,RSSSF (com o campeão da lista em cima),
 2004,10,Gazçy Gazojak,36,4,6,26,34,92,18,,,RSSSF (com o campeão da lista em cima),
 2005,1,HTTU,32,22,6,4,77,20,72,,campeao,RSSSF (com o campeão da lista em cima),
-2005,2,Gazçy Gazojak,32,18,8,6,54,18,62,,,RSSSF (com o campeão da lista em cima),
+2005,2,Gazçy Gazojak,32,18,8,6,54,18,62,,,RSSSF (com o campeão da lista em cima),"fora em 2006, sem fonte para o motivo (a RSSSF de 2005: ""There is no promotion/relegation between first and second levels"")"
 2005,3,Nebitçi,32,17,7,8,48,29,58,,,RSSSF (com o campeão da lista em cima),
 2005,4,Nisa,32,10,11,11,31,38,41,,,RSSSF (com o campeão da lista em cima),
 2005,5,Merw,32,10,9,13,28,38,39,,,RSSSF (com o campeão da lista em cima),
 2005,6,Şagadam,32,10,6,16,33,49,36,,,RSSSF (com o campeão da lista em cima),"o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
 2005,7,Turan Daşoguz,32,9,8,15,33,50,35,,,RSSSF (com o campeão da lista em cima),
 2005,8,Köpetdag,32,7,9,16,29,56,30,,,RSSSF (com o campeão da lista em cima),
-2005,9,Ahal,32,6,6,20,37,72,24,,,RSSSF (com o campeão da lista em cima),
+2005,9,Ahal,32,6,6,20,37,72,24,,,RSSSF (com o campeão da lista em cima),"fora em 2006, sem fonte para o motivo (a RSSSF de 2005: ""There is no promotion/relegation between first and second levels"")"
 2006,1,HTTU,28,16,7,5,56,30,55,,campeao,RSSSF (com o campeão da lista em cima),
 2006,2,Nebitçi,28,15,6,7,38,19,51,,,RSSSF (com o campeão da lista em cima),
 2006,3,FK Aşgabat,28,14,6,8,40,24,48,,,RSSSF (com o campeão da lista em cima),
@@ -133,7 +133,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006,5,Köpetdag,28,10,9,9,39,38,39,,,RSSSF (com o campeão da lista em cima),
 2006,6,Turan Daşoguz,28,9,6,13,33,44,33,,,RSSSF (com o campeão da lista em cima),
 2006,7,Merw,28,7,4,17,22,51,25,,,RSSSF (com o campeão da lista em cima),
-2006,8,Nisa,28,4,7,17,22,44,19,,,RSSSF (com o campeão da lista em cima),
+2006,8,Nisa,28,4,7,17,22,44,19,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado (Wikipédia en, artigo de 2006: status R) e fora da 1ª divisão em 2007 (RSSSF)"
 2007,1,FK Aşgabat,28,19,4,5,44,14,61,,campeao,RSSSF (com o campeão da lista em cima),
 2007,2,HTTU,28,16,8,4,66,25,56,,,RSSSF (com o campeão da lista em cima),
 2007,3,Nebitçi,28,14,4,10,43,33,46,,,RSSSF (com o campeão da lista em cima),
@@ -141,7 +141,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007,5,Şagadam,28,10,6,12,31,32,36,,,RSSSF (com o campeão da lista em cima),"o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
 2007,6,Merw,28,10,5,13,40,37,35,,,RSSSF (com o campeão da lista em cima),
 2007,7,Turan Daşoguz,28,7,3,18,23,56,24,,,RSSSF (com o campeão da lista em cima),
-2007,8,Köpetdag,28,5,3,20,21,74,18,,,RSSSF (com o campeão da lista em cima),
+2007,8,Köpetdag,28,5,3,20,21,74,18,,,RSSSF (com o campeão da lista em cima),"desistiu antes do campeonato de 2008, por problemas financeiros (RSSSF turkm08)"
 2008,1,FK Aşgabat,20,16,4,0,49,5,52,,campeao,RSSSF (com o campeão da lista em cima),
 2008,2,HTTU,20,14,5,1,55,9,47,,,RSSSF (com o campeão da lista em cima),
 2008,3,Nebitçi,20,14,2,4,42,16,44,,,RSSSF (com o campeão da lista em cima),
@@ -150,8 +150,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008,6,Şagadam,20,7,6,7,21,20,27,,,RSSSF (com o campeão da lista em cima),"o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
 2008,7,Turan Daşoguz,20,7,4,9,18,40,25,,,RSSSF (com o campeão da lista em cima),
 2008,8,Altyn Asyr,20,7,2,11,21,20,23,,,RSSSF (com o campeão da lista em cima),
-2008,9,Gara Altyn,20,6,2,12,27,34,20,,,RSSSF (com o campeão da lista em cima),
-2008,10,Ahal,20,1,1,18,12,68,4,,,RSSSF (com o campeão da lista em cima),
+2008,9,Gara Altyn,20,6,2,12,27,34,20,,,RSSSF (com o campeão da lista em cima),"desistiu da liga antes de 2009 (Wikipédia en, artigo de 2009: ""Gara Altyn Balkanabat and FC Ahal withdrew from the league"")"
+2008,10,Ahal,20,1,1,18,12,68,4,,,RSSSF (com o campeão da lista em cima),"desistiu da liga antes de 2009 (Wikipédia en, artigo de 2009: ""Gara Altyn Balkanabat and FC Ahal withdrew from the league"")"
 2008,11,Lebap,20,1,1,18,7,60,4,,,RSSSF (com o campeão da lista em cima),
 2009,1,HTTU,16,12,4,0,44,14,40,,campeao,RSSSF (com o campeão da lista em cima),
 2009,2,Nebitçi,16,12,2,2,35,11,38,,,RSSSF (com o campeão da lista em cima),
@@ -171,7 +171,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010,7,Şagadam,18,6,5,7,12,22,23,,,RSSSF (com o campeão da lista em cima),"o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
 2010,8,Ahal,18,5,1,12,13,33,16,,,RSSSF (com o campeão da lista em cima),
 2010,9,Turan Daşoguz,18,2,3,13,7,37,9,,,RSSSF (com o campeão da lista em cima),
-2010,10,Talyp Sporty,18,0,4,14,4,40,4,,,RSSSF (com o campeão da lista em cima),
+2010,10,Talyp Sporty,18,0,4,14,4,40,4,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado (Wikipédia en, artigo de 2011: ""Talyp Sporty Aşgabat were relegated"") e fora da 1ª divisão em 2011 (RSSSF)"
 2011,1,Nebitçi,36,26,4,6,78,30,82,,campeao,RSSSF (com o campeão da lista em cima),
 2011,2,HTTU,36,25,5,6,85,28,80,,,RSSSF (com o campeão da lista em cima),
 2011,3,FK Aşgabat,36,23,3,10,79,41,72,,,RSSSF (com o campeão da lista em cima),
@@ -180,8 +180,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2011,6,Altyn Asyr,36,12,8,16,46,42,44,,,RSSSF (com o campeão da lista em cima),
 2011,7,Lebap,36,12,6,18,46,74,42,,,RSSSF (com o campeão da lista em cima),
 2011,8,Ahal,36,9,4,23,40,82,31,,,RSSSF (com o campeão da lista em cima),
-2011,9,Gara Altyn,36,7,3,26,37,83,24,,,RSSSF (com o campeão da lista em cima),
-2011,10,Turan Daşoguz,36,3,5,28,25,83,14,,,RSSSF (com o campeão da lista em cima),
+2011,9,Gara Altyn,36,7,3,26,37,83,24,,,RSSSF (com o campeão da lista em cima),"saiu da liga depois de 2011 (Wikipédia ru, artigo de 2012: ""По итогам сезона-2011 чемпионат покинули""), sem dizer o motivo"
+2011,10,Turan Daşoguz,36,3,5,28,25,83,14,,,RSSSF (com o campeão da lista em cima),"saiu da liga depois de 2011 (Wikipédia ru, artigo de 2012: ""По итогам сезона-2011 чемпионат покинули""), sem dizer o motivo"
 2012,1,Nebitçi,32,23,4,5,66,19,73,,campeao,RSSSF (com o campeão da lista em cima),
 2012,2,Merw,32,21,9,2,58,26,72,,,RSSSF (com o campeão da lista em cima),
 2012,3,HTTU,32,15,11,6,48,19,56,,,RSSSF (com o campeão da lista em cima),
@@ -208,16 +208,16 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2014,5,HTTU,36,16,4,16,80,45,52,,,RSSSF (com o campeão da lista em cima),
 2014,6,Nebitçi,36,15,5,16,47,24,50,,,RSSSF (com o campeão da lista em cima),
 2014,7,FK Aşgabat,36,13,7,16,57,47,46,,,RSSSF (com o campeão da lista em cima),
-2014,8,Talyp Sporty,36,6,7,23,24,70,25,,,RSSSF (com o campeão da lista em cima),
+2014,8,Talyp Sporty,36,6,7,23,24,70,25,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado (Wikipédia en, artigo de 2014: ""relegated = Talyp Sporty, Lebap"", status R) e fora da 1ª divisão em 2015 (RSSSF)"
 2014,9,Turan Daşoguz,36,5,2,29,22,95,17,,,RSSSF (com o campeão da lista em cima),
-2014,10,Lebap,36,2,3,31,18,166,9,,,RSSSF (com o campeão da lista em cima),
+2014,10,Lebap,36,2,3,31,18,166,9,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado (Wikipédia en, artigo de 2014: ""relegated = Talyp Sporty, Lebap"", status R) e fora da 1ª divisão em 2015 (RSSSF)"
 2015,1,Altyn Asyr,36,29,5,2,81,21,92,,campeao,RSSSF (com o campeão da lista em cima),
 2015,2,Nebitçi,36,20,8,8,75,36,68,,,RSSSF (com o campeão da lista em cima),
 2015,3,FK Aşgabat,36,18,5,13,57,42,59,,,RSSSF (com o campeão da lista em cima),
 2015,4,Şagadam,36,16,10,10,59,36,58,,,RSSSF (com o campeão da lista em cima),"o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
 2015,5,Ahal,36,15,10,11,68,55,55,,,RSSSF (com o campeão da lista em cima),
 2015,6,HTTU,36,12,10,14,50,54,46,,,RSSSF (com o campeão da lista em cima),
-2015,7,Hazyna,36,12,8,16,54,52,44,,,RSSSF (com o campeão da lista em cima),
+2015,7,Hazyna,36,12,8,16,54,52,44,,,RSSSF (com o campeão da lista em cima),"fora em 2016: o clube foi dissolvido no intervalo, e por isso o Turan Daşoguz ficou na 1ª divisão (Wikipédia ru, artigo de 2016: «В межсезонье был расформирован футбольный клуб «Хазына»»); a Wikipédia en o dá como rebaixado, sem dizer o motivo: sem a marca"
 2015,8,Merw,36,11,9,16,39,50,42,,,RSSSF (com o campeão da lista em cima),
 2015,9,Energetik Mary,36,5,10,21,27,74,25,,,RSSSF (com o campeão da lista em cima),
 2015,10,Turan Daşoguz,36,3,3,30,16,106,12,,,RSSSF (com o campeão da lista em cima),
@@ -229,7 +229,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2016,6,FK Aşgabat,36,14,10,12,43,38,52,,,RSSSF (com o campeão da lista em cima),
 2016,7,Köpetdag,36,11,6,19,37,63,39,,,RSSSF (com o campeão da lista em cima),
 2016,8,Şagadam,36,8,8,20,19,38,32,,,RSSSF (com o campeão da lista em cima),"o Şagadam conta o Hazar/Khazar de 1992 e 1993 na sua história (Wikipédias en e ru), mas em 1993 os dois jogaram ao mesmo tempo, o Khazar na 1ª divisão e o Shagadam na 2ª (RSSSF turkm93; a ""История футбольных клубов"" traz dois clubes), e em 1994 o Shagadam subiu no lugar do Khazar, que ""disappeared"": dois cadastros (D-29 a; decisão do Guilherme de 24/12/2026)"
-2016,9,HTTU,36,6,4,26,22,31,22,,,RSSSF (com o campeão da lista em cima),
+2016,9,HTTU,36,6,4,26,22,31,22,,,RSSSF (com o campeão da lista em cima),"o Ýedigen (o HTTU) desistiu depois da pausa do meio da temporada (RSSSF) e ficou sem inscrição para 2017 (Wikipédia en: ""Yedigen were denied an entry for the 2017 season""): fora, sem a marca de rebaixado"
 2016,10,Turan Daşoguz,36,2,4,30,18,105,10,,,RSSSF (com o campeão da lista em cima),
 2017,1,Altyn Asyr,32,25,4,3,83,24,79,,campeao,RSSSF (com o campeão da lista em cima),
 2017,2,Ahal,32,22,6,4,70,21,72,,,RSSSF (com o campeão da lista em cima),
@@ -239,7 +239,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2017,6,Energetik Mary,32,11,5,16,45,47,38,,,RSSSF (com o campeão da lista em cima),
 2017,7,Merw,32,10,3,19,34,61,33,,,RSSSF (com o campeão da lista em cima),
 2017,8,Köpetdag,32,9,6,17,35,55,33,,,RSSSF (com o campeão da lista em cima),
-2017,9,Turan Daşoguz,32,1,2,29,12,86,5,,,RSSSF (com o campeão da lista em cima),
+2017,9,Turan Daşoguz,32,1,2,29,12,86,5,,,RSSSF (com o campeão da lista em cima),"fora em 2018, sem fonte para o motivo (a Wikipédia en de 2017: ""Exceptionally there will be no relegation"")"
 2018,1,Altyn Asyr,28,21,3,4,65,16,66,,campeao,RSSSF (com o campeão da lista em cima),
 2018,2,Ahal,28,18,6,4,55,22,60,,,RSSSF (com o campeão da lista em cima),
 2018,3,Energetik Mary,28,12,6,10,26,27,42,,,RSSSF (com o campeão da lista em cima),
