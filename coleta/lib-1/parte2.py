@@ -44,7 +44,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 import ler_rsssf as L  # noqa: E402
-from explicacoes import JOGO_CORRIGE  # noqa: E402
+from explicacoes import JOGO_CORRIGE, JOGOS_EXTRA  # noqa: E402
 
 SF, TL, FI = "Semifinais", "Disputa do 3º lugar", "Final"
 RR = "Repescagem do rebaixamento"
@@ -366,6 +366,10 @@ def _ogol_regular(tp: str, r: dict) -> list[dict]:
                 j["hora"] = None
             j["obs"].append(f"corrigido (o ogol dá {antes}): {c['motivo']}")
             r["obs"].append(f"{antes}, no ogol: corrigido: {c['motivo']}")
+        saida.append(j)
+    for rod, data, m, v, gm, gv, fonte, prova in JOGOS_EXTRA.get(tp, []):   # os que o ogol não tem (30/12/2026)
+        j = F._novo(m, v, gm, gv, data, fonte, "", rodada=rod, fase="Primeira fase", grupo="", data_ordem="9999-12-31")
+        j["obs"].append(f"jogo adiado da {rod}ª rodada, que o ogol não tem: {prova}; fecha a tabela da RSSSF")
         saida.append(j)
     return saida
 

@@ -39,6 +39,7 @@ from campeoes import lista  # noqa: E402
 from clubes_lib import CLUBES, clube  # noqa: E402
 from explicacoes import (ARTILHEIRO_RSSSF, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, SUSPENSO,  # noqa: E402
                          TABELA_RSSSF, VICE)
+from explicacoes import NAO_REBAIXADO, REBAIXADO, SEGUNDA_FONTE_ART  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -98,11 +99,12 @@ TEXTO_TEMPORADA = {
                "rebaixamento, e dois clubes subiram (Bourj e Ahed)",
     "2019/20": "a liga parou em 21/01/2020 pelos protestos, depois de 3 rodadas, e foi cancelada em 28/05/2020 pela "
                "covid-19, com todos os resultados anulados; ficam os 15 jogos e a tabela do abandono",
-    "2025/26": "a RSSSF e a Wikipédia só têm as tabelas; os jogos da fase regular vêm do ogol (116 com placar dos 121; "
-               "o ogol não tem Racing Beirut x Safa, Safa x Shabab Al-Sahel, Shabab Al-Sahel x Al-Ansar, Al-Ansar x "
-               "Al-Bourj e tem sem placar, \"ANU\", o Racing Beirut x Al-Mabarra de 11/06/2026); pela tabela da RSSSF "
-               "esses 5 jogos teriam sido Safa 6-1 Racing, Safa 1-0 Shabab Al-Sahel, Shabab Al-Sahel 1-1 Al-Ansar, "
-               "Al-Ansar 4-1 Al-Bourj e Al-Mabarra 1-0 Racing (sem o mando nem a data; não entram). O Al-Bourj desistiu "
+    "2025/26": "a RSSSF e a Wikipédia só têm as tabelas; os jogos da fase regular vêm do ogol (116 com placar dos 121) "
+               "e, os 4 adiados das rodadas 5 e 6 que o ogol não tem, de outras fontes (explicacoes.JOGOS_EXTRA, "
+               "30/12/2026: Racing Beirut 1-6 Safa e Shabab Al-Sahel 1-1 Al-Ansar em 02/12/2025, Safa 1-0 Shabab "
+               "Al-Sahel e Al-Ansar 4-1 Al-Bourj em 30/12/2025, os placares que a tabela da RSSSF pede); fica de fora o "
+               "Racing Beirut x Al-Mabarra de 11/06/2026, sem placar no ogol (\"ANU\"; pela tabela da RSSSF, Al-Mabarra "
+               "1-0, sem fonte). O Al-Bourj desistiu "
                "em janeiro de 2026, depois de 11 jogos (RSSSF: \"Withdrew\"; os jogos que faltavam foram cancelados). "
                "A liga parou de março a maio de 2026 pelos ataques israelenses e acabou em julho; a segunda fase fica "
                "só com as tabelas",
@@ -697,6 +699,22 @@ def nome_oficial(tp: str, titulos: dict[str, str]) -> str:
     return f"Lebanese Premier League {tp}"
 
 
+def rebaixamento(cf_l: list[dict]) -> None:
+    """Revisão de 30/12/2026: os rebaixados que a página prova e os readmitidos (explicacoes.REBAIXADO e NAO_REBAIXADO)."""
+    achou = set()
+    for c in cf_l:
+        t, cl = c["temporada"], c["clube"]
+        for tab, sit in ((REBAIXADO, "rebaixado"), (NAO_REBAIXADO, "")):
+            nota = tab.get(t, {}).get(cl)
+            if nota and c["situacao"] != "campeao":
+                c["situacao"] = sit
+                c["observacao"] = "; ".join(x for x in (c.get("observacao") or "", nota) if x)
+                achou.add((t, cl))
+    falta = [(t, cl) for tab in (REBAIXADO, NAO_REBAIXADO) for t, d in tab.items() for cl in d if (t, cl) not in achou]
+    if falta:
+        raise SystemExit(f"rebaixamento: clube fora da classificação: {falta}")
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     PACOTE.mkdir(parents=True, exist_ok=True)
@@ -791,7 +809,8 @@ def main() -> None:
             fonte_art, linhas_art = ARTILHEIRO_RSSSF[tp]
             for jogador, clube_art, n_art in linhas_art:
                 ar_l.append({"temporada": tp, "jogador": jogador, "clube": clube_art, "gols": n_art,
-                             "fonte": f"RSSSF ({F.ler_rsssf.ARQUIVO[tp][:-5]}: {fonte_art})"})
+                             "fonte": f"RSSSF ({F.ler_rsssf.ARQUIVO[tp][:-5]}: {fonte_art})" +
+                                      (f"; {SEGUNDA_FONTE_ART[tp]}" if tp in SEGUNDA_FONTE_ART else "")})
         elif gols_ed and autores_ed >= 0.95 * gols_ed:
             por = defaultdict(Counter)
             for j in jogos:
@@ -803,7 +822,8 @@ def main() -> None:
                 for p_, c in por.items():
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})" +
+                                              (f"; {SEGUNDA_FONTE_ART[tp]}" if tp in SEGUNDA_FONTE_ART else "")})
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",
@@ -848,6 +868,7 @@ def main() -> None:
                           "publico", "fonte", "fonte_id", "gols_texto", "observacao"], pa_l)
     escrever("gols", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], go_l)
     escrever("cartoes", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
+    rebaixamento(cf_l)
     escrever("classificacao_final", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro",
                                      "gols_contra", "pontos", "ajuste_pontos", "situacao", "fonte", "observacao"], cf_l)
     escrever("classificacao_rodada", ["temporada", "rodada", "clube", "posicao", "pontos", "jogos", "vitorias", "empates",

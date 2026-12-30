@@ -45,7 +45,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1990/91,9,Al-Ahli de Saida,26,7,11,8,35,39,25,,,RSSSF (com o campeão da lista em cima),
 1990/91,10,Shabab Al-Sahel,26,7,9,10,26,26,23,,,RSSSF (com o campeão da lista em cima),
 1990/91,11,Al-Arz,26,7,7,12,29,47,21,,,RSSSF (com o campeão da lista em cima),
-1990/91,12,Fityan Saida,26,5,6,15,23,41,16,,,RSSSF (com o campeão da lista em cima),
+1990/91,12,Fityan Saida,26,5,6,15,23,41,16,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado pela repescagem do rebaixamento (RSSSF leb91: ""NB: Fityan Saida relegated after playoff""; não está na 1ª divisão de 1991/92)"
 1990/91,13,Shabiba Mazraa,26,2,6,18,34,67,10,,,RSSSF (com o campeão da lista em cima),
 1990/91,14,Al-Shaala de Tiro,26,2,1,23,15,89,5,,rebaixado,RSSSF (com o campeão da lista em cima),
 1991/92,1,Al-Ansar de Beirute,18,16,2,0,62,5,34,,campeao,RSSSF (os grupos somados; a ordem pelo mata-mata e pelos pontos nos grupos),campeão
@@ -152,9 +152,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1997/98,9,Al-Ahli de Saida,26,8,7,11,26,28,31,,,RSSSF (com o campeão da lista em cima),
 1997/98,10,Al-Bourj,26,6,12,8,29,31,30,,,RSSSF (com o campeão da lista em cima),
 1997/98,11,Homenetmen de Beirute,26,8,6,12,36,41,30,,,RSSSF (com o campeão da lista em cima),
-1997/98,12,Sagesse,26,6,10,10,29,37,28,,,RSSSF (com o campeão da lista em cima),
-1997/98,13,Racing Beirut,26,4,8,14,14,33,20,,,RSSSF (com o campeão da lista em cima),
-1997/98,14,Riyada Wal Adab,26,3,8,15,17,40,17,,,RSSSF (com o campeão da lista em cima),
+1997/98,12,Sagesse,26,6,10,10,29,37,28,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado (RSSSF leb98: ""Relegated: Al Hikma, Racing and Al Reyada wa Al Adab."", depois da tabela; não está na 1ª divisão de 1998/99)"
+1997/98,13,Racing Beirut,26,4,8,14,14,33,20,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado (RSSSF leb98: ""Relegated: Al Hikma, Racing and Al Reyada wa Al Adab."", depois da tabela; não está na 1ª divisão de 1998/99)"
+1997/98,14,Riyada Wal Adab,26,3,8,15,17,40,17,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado (RSSSF leb98: ""Relegated: Al Hikma, Racing and Al Reyada wa Al Adab."", depois da tabela; não está na 1ª divisão de 1998/99)"
 1998/99,1,Al-Ansar de Beirute,22,14,6,2,35,13,48,,campeao,RSSSF (com o campeão da lista em cima),
 1998/99,2,Safa,22,11,5,6,36,23,38,,,RSSSF (com o campeão da lista em cima),
 1998/99,3,Al-Tadamon de Tiro,22,11,3,8,39,27,36,,,RSSSF (com o campeão da lista em cima),

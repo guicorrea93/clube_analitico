@@ -11,6 +11,11 @@
   com a divergência.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
   "temporada/assunto" para uma segunda nota).
+- REBAIXADO e NAO_REBAIXADO (revisão do rebaixamento, 30/12/2026): temporada -> {clube: nota com a prova}; o
+  importar.py (rebaixamento) marca ou desmarca o "rebaixado" da classificação final.
+- JOGOS_EXTRA (pendências de fonte, 30/12/2026): temporada -> [(rodada, data, mandante, visitante, gm, gv, fonte,
+  prova)]: os jogos que o ogol não tem, de outras fontes, no fim da temporada (parte2._ogol_regular).
+- SEGUNDA_FONTE_ART (D-75, 30/12/2026): temporada -> a 2ª fonte do artilheiro (e a divergência, D-253).
 """
 from __future__ import annotations
 
@@ -133,13 +138,15 @@ ARTILHEIRO_RSSSF: dict = {
     "1999/00": ("Topscorers", [("Saheb Abbas", "Salam Zgharta", 14), ("Toninho Santos", "Al-Ansar de Beirute", 14)]),
     "2000/01": ("Topscorers (sem os gols anulados)", [("Erol McPharlane", "Nejmeh", 21)]),
     "2001/02": ("Topscorers", [("Mahmoud Majid", "Shabab Al-Sahel", 24)]),
-    "2002/03": ("Top Scorers", [("Ahmed Itani", "Al-Ahed", 16)]),
     "2003/04": ("Topscorer", [("Mohamed Qassas", "Nejmeh", 21)]),
     "2005/06": ("Topscorer", [("Ali Nassereddine", "Nejmeh", 17)]),
     "2006/07": ("Topscorer", [("Mohammad Ghaddar", "Nejmeh", 15)]),
     "2007/08": ("Topscorer", [("Mohammad Ghaddar", "Nejmeh", 22)]),
 }
 TABELA_RSSSF: dict = {
+    "2002/03/artilheiro": "sem artilheiro (D-75, 30/12/2026): a RSSSF dá Ahmed Itani (Al-Ahed) com 16 e a Wikipédia en "
+                          "(lista dos artilheiros e artigo da temporada) dá Sílvio (Olympic Beirut) com 18; a soma dos "
+                          "gols com autor cobre só 140 dos 400 gols",
     "1974/75": "a própria RSSSF avisa que os números da tabela \"reported\" não fecham: \"10 more losses than wins; goal "
                "record of bottom-2 clubes cannot be correct (more losses than goals conceded) unless numerous matches "
                "were awarded 0-0 losses against them\"; fica a tabela como publicada",
@@ -150,4 +157,62 @@ TABELA_RSSSF: dict = {
                "clubes, nos gols e, no Al-Ansar, nas vitórias e derrotas; os 9 jogos que faltam não são conhecidos",
     "2020/21": "a matriz da Wikipédia dá Al-Tadamon de Tiro 0-3 Safa (01/11/2020); a RSSSF dá 0-2, que fecha a tabela "
                "dela: fica o 0-2",
+}
+
+# Revisão do rebaixamento (30/12/2026): o importar.py só marcava quem tinha "Relegated" na linha da tabela (e não
+# quando a nota fala de "playoff"); ficavam de fora o "Relegated: X, Y" depois da tabela e quem caiu na repescagem.
+# Fica rebaixado só quem a página prova, conferido contra a 1ª divisão do ano seguinte (nenhum destes está nela).
+# Ficam como estão: 1974/75 (Riyada Wal Adab e Salam Zgharta, "Relegated" na RSSSF; a liga seguinte, a de 1987/88, veio
+# 13 anos depois, pela guerra: "first league season after 13 years of war"), 2000/01 (temporada anulada, "no
+# relegation"), o Tripoli SC de 2008/09 (desistiu antes da temporada) e o Olympic Beirut de 2004/05 (mudou para Trípoli
+# e passou a Tripoli SC).
+REBAIXADO: dict = {
+    "1990/91": {"Fityan Saida": "rebaixado pela repescagem do rebaixamento (RSSSF leb91: \"NB: Fityan Saida relegated "
+                                "after playoff\"; não está na 1ª divisão de 1991/92)"},
+    "1997/98": dict.fromkeys(["Sagesse", "Racing Beirut", "Riyada Wal Adab"],
+                             "rebaixado (RSSSF leb98: \"Relegated: Al Hikma, Racing and Al Reyada wa Al Adab.\", depois "
+                             "da tabela; não está na 1ª divisão de 1998/99)"),
+}
+NAO_REBAIXADO: dict = {}
+
+# Pendências de fonte (30/12/2026): os jogos da fase regular de 2025/26 que o ogol não tem (adiados das rodadas 5 e 6),
+# de outras fontes; cada um fecha a linha da tabela da RSSSF (leb2026) dos dois clubes. Entram no fim da temporada (os
+# ids dos outros não mudam). Temporada -> [(rodada, data, mandante, visitante, gm, gv, fonte, prova)]
+JOGOS_EXTRA: dict = {
+    "2025/26": [
+        (5, "2025-12-02", "Racing Beirut", "Safa", 1, 6, "Wikipédia",
+         "Wikipédia en, 2025–26 Lebanese Premier League (\"Highest scoring\": Racing Beirut 1–6 Safa, 2 December 2025)"),
+        (5, "2025-12-02", "Shabab Al-Sahel", "Al-Ansar de Beirute", 1, 1, "footlive",
+         "footlive.com (Shabab Sahel Beirut vs Al Ansar Beirut, 2025-12-02, 1-1)"),
+        (6, "2025-12-30", "Safa", "Shabab Al-Sahel", 1, 0, "planetsport",
+         "livesoccer.planetsport.com (Safa vs Shabab Al Sahel, 2025-12-30, 1-0; o gioscore dá o mesmo placar)"),
+        (6, "2025-12-30", "Al-Ansar de Beirute", "Al-Bourj", 4, 1, "planetsport",
+         "livesoccer.planetsport.com (Al Ansar vs Bourj, 2025-12-30, 4-1; o totalcorner dá o mesmo placar)"),
+    ],
+}
+
+# D-75 (30/12/2026): o artilheiro com a 2ª fonte, a lista da Wikipédia en ("List of Lebanese Premier League top
+# scorers") e o artigo da temporada; quando o número diverge, fica o da RSSSF ou o da soma dos gols com autor (D-253) e a
+# outra fonte vai na nota. 2002/03 sai: a RSSSF dá Ahmed Itani (Al-Ahed) 16 e a Wikipédia, Sílvio (Olympic Beirut) 18, e
+# a soma não chega a 95% dos gols (140 de 400).
+_LISTA_WIKI = "Wikipédia en (List of Lebanese Premier League top scorers"
+SEGUNDA_FONTE_ART: dict = {
+    "1987/88": _LISTA_WIKI + "): o mesmo, 6",
+    "1990/91": _LISTA_WIKI + "): o mesmo, 32",
+    "1991/92": _LISTA_WIKI + "): o mesmo, 20",
+    "1993/94": _LISTA_WIKI + "): o mesmo, 15",
+    "1995/96": _LISTA_WIKI + "): o mesmo jogador, com 19 (a tabela do artigo da temporada dá 18, como a RSSSF)",
+    "1996/97": _LISTA_WIKI + "): o mesmo, 22 (\"Peter Prosper\")",
+    "1998/99": _LISTA_WIKI + "): o mesmo, 15 (\"Haitham Zein\"), e a soma dos gols com autor (321 de 321)",
+    "1999/00": "Wikipédia en (artigo da temporada): os mesmos dois, 14 cada",
+    "2000/01": _LISTA_WIKI + "): \"Errol McFarlane (Nejmeh) then led with 21, but the entire season was later "
+               "annulled\" (sem o título de artilheiro)",
+    "2001/02": _LISTA_WIKI + "): 24 do Shabab Al-Sahel, com o nome \"Haidar Mahmoud\" (o artigo da temporada dá "
+               "\"Mahmoud Majeed\"); e a soma dos gols com autor (525 de 525)",
+    "2003/04": _LISTA_WIKI + " e artigo da temporada): o mesmo jogador, com 22; fica o 21 da RSSSF, o da soma dos gols "
+               "com autor (379 de 379; D-253)",
+    "2004/05": _LISTA_WIKI + "): o mesmo jogador, com 21 (o artigo da temporada dá 20); fica a soma (D-253)",
+    "2005/06": _LISTA_WIKI + "): o mesmo, 17 (\"Ali Nasseredine\")",
+    "2006/07": _LISTA_WIKI + "): o mesmo, 15",
+    "2007/08": _LISTA_WIKI + "): o mesmo, 22",
 }

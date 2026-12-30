@@ -58,7 +58,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 
 **Edições sem jogos:** 27 (1934/35, 1935/36, 1936/37, 1937/38, 1938/39, 1940/41, 1941/42, 1942/43, 1943/44, 1944/45, 1945/46, 1946/47, 1947/48, 1948/49, 1950/51, 1953/54, 1954/55, 1955/56, 1956/57, 1960/61, 1962/63, 1964/65, 1966/67, 1968/69, 1969/70, 1972/73, 1974/75).
 
-**Resumo:** 5115 jogos, 3008 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 5119 jogos, 3008 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -127,7 +127,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 | 2022/23 | 12 | 126 | 307 | 0 | RSSSF | Al-Ahed | Nejmeh |
 | 2023/24 | 12 | 156 | 369 | 0 | RSSSF | Nejmeh | Al-Ansar de Beirute |
 | 2024/25 | 12 | 156 | 430 | 0 | RSSSF | Al-Ansar de Beirute | Safa |
-| 2025/26 | 12 | 116 | 277 | 0 | ogol | Al-Ansar de Beirute | Nejmeh |
+| 2025/26 | 12 | 120 | 292 | 0 | ogol | Al-Ansar de Beirute | Nejmeh |
 
 ## Conferência e observações, edição a edição
 
@@ -387,10 +387,10 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 
 - Formato: primeira fase em turno e returno (12 clubes), segunda fase em dois grupos (título, 4 clubes; rebaixamento, 4) em turno único, com os pontos da primeira.
 - Jogos: RSSSF.
+- sem artilheiro (D-75, 30/12/2026): a RSSSF dá Ahmed Itani (Al-Ahed) com 16 e a Wikipédia en (lista dos artilheiros e artigo da temporada) dá Sílvio (Olympic Beirut) com 18; a soma dos gols com autor cobre só 140 dos 400 gols.
 - Al-Bourj: -6 ponto(s) na tabela da RSSSF (punição).
 - classificação: o grupo do título (1º ao 4º), os da fase regular que não jogaram a segunda fase (5º ao 8º), o grupo do rebaixamento (9º ao 12º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo.
 - correção na página da RSSSF: 14ª rodada: o Olympic 3-0 Bourj abandonado aos 77 minutos (o Bourj abandonou o campo e perdeu 6 pontos) vale com o placar de campo ("result stood"); a página o marca "awd" sem o placar dado, e o jogo não era lido; com ele a tabela da fase regular fecha (Olympic Beirut 22 jogos, 39-12; Bourj 22 jogos, 21-46).
-- Artilheiro: Ahmed Itani (Al-Ahed), 16.
 
 ### 2003/04
 
@@ -565,12 +565,12 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 
 - Formato: primeira fase em turno e returno (12 clubes), segunda fase em dois grupos (título, 4 clubes; rebaixamento, 3) em turno e returno, com a metade dos pontos da primeira (arredondada para cima).
 - Jogos: ogol.
-- a RSSSF e a Wikipédia só têm as tabelas; os jogos da fase regular vêm do ogol (116 com placar dos 121; o ogol não tem Racing Beirut x Safa, Safa x Shabab Al-Sahel, Shabab Al-Sahel x Al-Ansar, Al-Ansar x Al-Bourj e tem sem placar, "ANU", o Racing Beirut x Al-Mabarra de 11/06/2026); pela tabela da RSSSF esses 5 jogos teriam sido Safa 6-1 Racing, Safa 1-0 Shabab Al-Sahel, Shabab Al-Sahel 1-1 Al-Ansar, Al-Ansar 4-1 Al-Bourj e Al-Mabarra 1-0 Racing (sem o mando nem a data; não entram). O Al-Bourj desistiu em janeiro de 2026, depois de 11 jogos (RSSSF: "Withdrew"; os jogos que faltavam foram cancelados). A liga parou de março a maio de 2026 pelos ataques israelenses e acabou em julho; a segunda fase fica só com as tabelas.
+- a RSSSF e a Wikipédia só têm as tabelas; os jogos da fase regular vêm do ogol (116 com placar dos 121) e, os 4 adiados das rodadas 5 e 6 que o ogol não tem, de outras fontes (explicacoes.JOGOS_EXTRA, 30/12/2026: Racing Beirut 1-6 Safa e Shabab Al-Sahel 1-1 Al-Ansar em 02/12/2025, Safa 1-0 Shabab Al-Sahel e Al-Ansar 4-1 Al-Bourj em 30/12/2025, os placares que a tabela da RSSSF pede); fica de fora o Racing Beirut x Al-Mabarra de 11/06/2026, sem placar no ogol ("ANU"; pela tabela da RSSSF, Al-Mabarra 1-0, sem fonte). O Al-Bourj desistiu em janeiro de 2026, depois de 11 jogos (RSSSF: "Withdrew"; os jogos que faltavam foram cancelados). A liga parou de março a maio de 2026 pelos ataques israelenses e acabou em julho; a segunda fase fica só com as tabelas.
 - Al-Tadamon de Tiro 1-0 Jwaya (2026-02-27), no ogol: corrigido: o ogol dá Al-Tadamon de Tiro 1-0 Jwaya; a tabela da RSSSF dá ao Jwaya 11-5-5 e 31-14 e ao Tadamon 3-8-10 e 12-26 (o ogol, 10-5-6 e 30-15; 4-8-9 e 13-25): o placar está invertido, 0-1.
 - Riyadi Al-Abbassieh 3-0 Shabab Al-Sahel (2026-06-24), no ogol: corrigido: o ogol põe o Riyadi Al-Abbassieh como mandante nos dois jogos do par (0-0 em 13/12/2025 e 3-0 em 24/06/2026); a tabela da RSSSF dá ao Riyadi 5-5-11 e 16-30 (o ogol, 6-5-10 e 19-27): o 3-0 foi do Shabab Al-Sahel, em casa.
 - Al-Mabarra 4-2 Sagesse (2026-06-25), no ogol: corrigido: o ogol põe o Al-Mabarra como mandante nos dois jogos do par (2-1 em 14/12/2025 e 4-2 em 25/06/2026); a tabela da RSSSF dá ao Sagesse 9-3-9 e 29-27 (o ogol, 8-3-10 e 27-29): o 4-2 foi do Sagesse, em casa.
 - Al-Tadamon de Tiro 0-0 Sagesse (2026-12-09), no ogol: corrigido: o ogol põe este jogo da 10ª rodada (os outros são de 19 a 21/12/2025) em 09/12/2026, depois do fim da temporada (julho de 2026): a data não é conhecida.
-- fase regular: 116 dos 121 jogos; a tabela da RSSSF confere com os jogos nos 6 clubes que têm todos (Nejmeh, Al-Ahed, Jwaya, Sagesse, Riyadi Al-Abbassieh, Al-Tadamon de Tiro).
+- fase regular: 120 dos 121 jogos; a tabela da RSSSF confere com os jogos nos 10 clubes que têm todos (Al-Ansar de Beirute, Nejmeh, Al-Ahed, Jwaya, Safa, Sagesse, Shabab Al-Sahel, Riyadi Al-Abbassieh, Al-Tadamon de Tiro, Al-Bourj).
 - a segunda fase fica sem os jogos (a RSSSF, a Wikipédia e o ogol só têm as tabelas finais dos grupos).
 - classificação: o grupo do título, os da fase regular que não jogaram a segunda fase, o grupo do rebaixamento e quem desistiu; os números são os da temporada inteira (fase regular + grupo) e os pontos, os oficiais (a tabela final do grupo, com a metade dos pontos da fase regular arredondada para cima): a diferença para 3 por vitória e 1 por empate fica em ajuste_pontos.
-- Diferenças: Primeira fase: 116 jogos para 121 esperados.
+- Diferenças: Primeira fase: 120 jogos para 121 esperados.
