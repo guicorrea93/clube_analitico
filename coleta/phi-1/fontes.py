@@ -80,6 +80,10 @@ def rsssf_jogos(tp: str, p: dict | None = None) -> list[dict]:
             ab = next((a for a in p.get("abandonados", []) if (_c(a["mandante"], tp), _c(a["visitante"], tp)) == (m, v)), None)
             x["obs"].append("jogo de novo" + (f": o de {ab['data']} foi abandonado (RSSSF: \"{ab['obs']}\")" if ab else ""))
         if re.search(r"(?i)suspended|hosted", j["obs"]):   # 2024/25: "[match suspended at 0-0 in 15' ...]"
+            if re.search(r"(?i)suspended.*finished the same (night|day)", j["obs"]) and j["data"]:
+                # D-259 (recado da revisão de 30/12/2026): um jogo só, a data do início e a nota padrão
+                d = j["data"]
+                x["obs"].append(f"suspenso em {d[8:]}/{d[5:7]}/{d[:4]} e completado em {d[8:]}/{d[5:7]}/{d[:4]}")
             x["obs"].append("RSSSF: " + j["obs"].strip("[] "))
         saida.append(x)
     return saida

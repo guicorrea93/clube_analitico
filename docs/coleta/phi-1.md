@@ -49,6 +49,11 @@ pela fase regular; 2025/26 pelos dois grupos; 2022/23 com o ADT e o United City 
 RSSSF). Pontos por vitória: 3. Sem rebaixamento (a PFL não tem divisão de baixo). Artilheiro: o 1º da tabela "Top
 goalscorers" do artigo de cada temporada na Wikipédia (em 2024 igual ao da RSSSF).
 
+**Regras comuns da Ásia (recado da revisão de 30/12/2026):** o jogo suspenso e terminado na mesma noite (2024/25,
+Stallion Laguna x Kaya-Iloilo) leva a nota "suspenso em 10/11/2024 e completado em 10/11/2024" (D-259). Sem intervalo de
+datas (D-228) nem dia com "?" (D-246) na PFL. A ordem de 2017 (final, 3º lugar, fase regular) e a de 2025/26 (grupo do
+título e grupo de classificação, cada um pela tabela) já seguem a fase alcançada: não mudaram.
+
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha nas 8 edições); a tabela da RSSSF contra a da
 Wikipédia; os placares da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 
