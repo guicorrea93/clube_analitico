@@ -109,7 +109,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 197980-0108,1979/80,Liga,,,1980-01-12,,Pardedetex,Yanita Utama,3,0,,,,,,,RSSSF,indo80,,
 197980-0109,1979/80,Liga,,,1980-01-12,,Indonesia Muda,Warna Agung,1,2,,,,,,,RSSSF,indo80,,
 197980-0110,1979/80,Liga,,,1980-01-14,,Pardedetex,Mitra Kukar,1,1,,,,,,,RSSSF,indo80,,
-197980-0111,1979/80,Liga,,,1980-01-16,,Jayakarta,Tunas Inti,4,0,,,,,,,RSSSF,indo80,,
+197980-0111,1979/80,Liga,,,1980-01-15,,Jayakarta,Tunas Inti,4,0,,,,,,,RSSSF,indo80,,suspenso em 15/01/1980 e completado em 16/01/1980
 197980-0112,1979/80,Liga,,,1980-01-18,,Yanita Utama,Mitra Kukar,1,1,,,,,,,RSSSF,indo80,,
 197980-0113,1979/80,Liga,,,1980-01-20,,Arseto,Cahaya Kita,2,0,,,,,,,RSSSF,indo80,,
 197980-0114,1979/80,Liga,,,1980-01-20,,Sari Bumi Raya,Jayakarta,0,2,,,,,,,RSSSF,indo80,,
@@ -118,7 +118,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 197980-0117,1979/80,Liga,,,1980-01-22,,Yanita Utama,Indonesia Muda,1,0,,,,,,,RSSSF,indo80,,
 197980-0118,1979/80,Liga,,,1980-01-26,,Mataram Putra,Jayakarta,2,1,,,,,,,RSSSF,indo80,,
 197980-0119,1979/80,Liga,,,1980-01-27,,Mitra Kukar,Warna Agung,0,1,,,,,,,RSSSF,indo80,,
-197980-0120,1979/80,Liga,,,1980-01-29,,Tunas Inti,Arseto,1,1,,,,,,,RSSSF,indo80,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
+197980-0120,1979/80,Liga,,,1980-01-28,,Tunas Inti,Arseto,1,1,,,,,,,RSSSF,indo80,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando); suspenso em 28/01/1980 e completado em 29/01/1980
 197980-0121,1979/80,Liga,,,1980-01-31,,Buana Putra,Indonesia Muda,0,3,,,,,,,RSSSF,indo80,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197980-0122,1979/80,Liga,,,1980-02-01,,Warna Agung,Yanita Utama,3,0,,,,,,,RSSSF,indo80,,
 197980-0123,1979/80,Liga,,,1980-02-03,,Indonesia Muda,Sari Bumi Raya,3,1,,,,,,,RSSSF,indo80,,
@@ -884,7 +884,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199495-0308,1994/95,Primeira fase,Grupo Oeste,,1994-12-21,,PS Bengkulu,Persib Bandung,0,2,,,,,,,RSSSF,indo95,,
 199495-0309,1994/95,Primeira fase,Grupo Oeste,,1994-12-21,,Medan Jaya,PSDS Deli Serdang,1,2,,,,,,,RSSSF,indo95,,
 199495-0310,1994/95,Primeira fase,Grupo Oeste,,1994-12-21,,Persiraja Banda Aceh,PSMS Medan,1,1,,,,,,,RSSSF,indo95,,
-199495-0311,1994/95,Primeira fase,Grupo Oeste,,1994-12-22,,BPD Jateng,Arseto,1,1,,,,,,,RSSSF,indo95,,
+199495-0311,1994/95,Primeira fase,Grupo Oeste,,1994-12-21,,BPD Jateng,Arseto,1,1,,,,,,,RSSSF,indo95,,suspenso em 21/12/1994 e completado em 22/12/1994
 199495-0312,1994/95,Primeira fase,Grupo Oeste,,1995-01-04,,Persib Bandung,Mataram Putra,3,1,,,,,,,RSSSF,indo95,,
 199495-0313,1994/95,Primeira fase,Grupo Oeste,,1995-01-04,,Persita Tangerang,Persiku Kudus,3,0,,,,,,,RSSSF,indo95,,
 199495-0314,1994/95,Primeira fase,Grupo Oeste,,1995-01-04,,Persijatim,Pelita Jaya,1,2,,,,,,,RSSSF,indo95,,
@@ -1172,7 +1172,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199697-0017,1996/97,Segunda fase,Grupo C,,1997-07-17,,Persipura Jayapura,Arema,1,2,,,,,,,RSSSF,indo97,,
 199697-0018,1996/97,Segunda fase,Grupo C,,1997-07-17,,Pelita Jaya,PSM Makassar,0,1,,,,,,,RSSSF,indo97,,
 199697-0019,1996/97,Semifinais,,,1997-07-25,,Persebaya Surabaya,PSM Makassar,3,2,,,,,,,RSSSF,indo97,,
-199697-0020,1996/97,Semifinais,,,1997-07-25,,Bandung Raya,Mitra Kukar,1,0,,,,,,,RSSSF,indo97,,
+199697-0020,1996/97,Semifinais,,,1997-07-25,,Bandung Raya,Mitra Kukar,1,0,,,,,,,RSSSF,indo97,,suspenso em 25/07/1997 e completado em 26/07/1997
 199697-0021,1996/97,Final,,,1997-07-28,,Persebaya Surabaya,Bandung Raya,3,1,,,,,,,RSSSF,indo97,,
 199899-0001,1998/99,Primeira fase,Grupo A,,,,PSMS Medan,Persiraja Banda Aceh,2,1,,,,,,,RSSSF,indo99,,
 199899-0002,1998/99,Primeira fase,Grupo A,,,,PSDS Deli Serdang,PSMS Medan,0,1,,,,,,,RSSSF,indo99,,
@@ -2009,8 +2009,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0301,2001,Primeira fase,Grupo Oeste,,2001-06-13,,Persita Tangerang,PSBL Bandar Lampung,1,0,,,,,,,RSSSF,indo01,,
 2001-0302,2001,Primeira fase,Grupo Oeste,,2001-06-13,,Persiraja Banda Aceh,Persija Jakarta,1,5,,,,,,,RSSSF,indo01,,
 2001-0303,2001,Primeira fase,Grupo Oeste,,2001-06-14,,PSMS Medan,Persikab Bandung,2,0,,,,,,,RSSSF,indo01,,
-2001-0304,2001,Primeira fase,Grupo Oeste,,2001-06-15,,Persikabo Bogor,Semen Padang,2,2,,,,,,,RSSSF,indo01,,
-2001-0305,2001,Primeira fase,Grupo Oeste,,2001-06-15,,Persijatim,PSDS Deli Serdang,3,0,,,,,,,RSSSF,indo01,"Harry Salisbury 76, 85",
+2001-0304,2001,Primeira fase,Grupo Oeste,,2001-06-14,,Persikabo Bogor,Semen Padang,2,2,,,,,,,RSSSF,indo01,,suspenso em 14/06/2001 e completado em 15/06/2001
+2001-0305,2001,Primeira fase,Grupo Oeste,,2001-06-14,,Persijatim,PSDS Deli Serdang,3,0,,,,,,,RSSSF,indo01,"Harry Salisbury 76, 85",suspenso em 14/06/2001 e completado em 15/06/2001
 2001-0306,2001,Primeira fase,Grupo Oeste,,2001-06-17,,Persijatim,Semen Padang,2,0,,,,,,,RSSSF,indo01,,
 2001-0307,2001,Primeira fase,Grupo Oeste,,2001-06-17,,Persita Tangerang,Persikota Tangerang,0,0,,,,,,,RSSSF,indo01,,
 2001-0308,2001,Primeira fase,Grupo Oeste,,2001-06-17,,Persib Bandung,PSBL Bandar Lampung,2,1,,,,,,,RSSSF,indo01,,
@@ -2089,7 +2089,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0015,2002,Primeira fase,Grupo Leste,3,2002-01-24,,PSS Sleman,Persedikab Kediri,3,0,,,,,,,RSSSF,indo02,,
 2002-0016,2002,Primeira fase,Grupo Leste,3,2002-01-24,,PSIS Semarang,Persijatim,2,1,,,,,,,RSSSF,indo02,,
 2002-0017,2002,Primeira fase,Grupo Leste,3,2002-01-24,,Deltras,Barito Putera,1,0,,,,,,,RSSSF,indo02,,
-2002-0018,2002,Primeira fase,Grupo Leste,3,2002-01-25,,PSM Makassar,Persipura Jayapura,3,2,,,,,,,RSSSF,indo02,,
+2002-0018,2002,Primeira fase,Grupo Leste,3,2002-01-24,,PSM Makassar,Persipura Jayapura,3,2,,,,,,,RSSSF,indo02,,suspenso em 24/01/2002 e completado em 25/01/2002
 2002-0019,2002,Primeira fase,Grupo Leste,4,2002-01-30,,Persipura Jayapura,PSIS Semarang,4,1,,,,,,,RSSSF,indo02,,
 2002-0020,2002,Primeira fase,Grupo Leste,4,2002-01-30,,PSM Makassar,PSS Sleman,2,0,,,,,,,RSSSF,indo02,,
 2002-0021,2002,Primeira fase,Grupo Leste,4,2002-01-30,,Persijatim,Bontang,2,1,,,,,,,RSSSF,indo02,,
@@ -2468,7 +2468,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0116,2003,Liga,,13,2003-03-16,,Persib Bandung,Barito Putera,0,0,,,,,,,RSSSF,indo03,,
 2003-0117,2003,Liga,,13,2003-03-16,,PSPS Pekanbaru,PSM Makassar,3,1,,,,,,,RSSSF,indo03,,
 2003-0118,2003,Liga,,13,2003-03-16,,PSDS Deli Serdang,Arema,3,1,,,,,,,RSSSF,indo03,,
-2003-0119,2003,Liga,,13,2003-03-17,,Persijatim,Bontang,3,2,,,,,,,RSSSF,indo03,,
+2003-0119,2003,Liga,,13,2003-03-16,,Persijatim,Bontang,3,2,,,,,,,RSSSF,indo03,,suspenso em 16/03/2003 e completado em 17/03/2003
 2003-0120,2003,Liga,,14,2003-03-19,,Persita Tangerang,PSM Makassar,1,0,,,,,,,RSSSF,indo03,,
 2003-0121,2003,Liga,,14,2003-03-20,,Persija Jakarta,Persik Kediri,1,1,,,,,,,RSSSF,indo03,,
 2003-0122,2003,Liga,,14,2003-03-20,,Pelita Jaya,PSIS Semarang,2,1,,,,,,,RSSSF,indo03,,
@@ -2539,7 +2539,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0187,2003,Liga,,20,2003-04-20,,Persikota Tangerang,Persik Kediri,2,2,,,,,,,RSSSF,indo03,,
 2003-0188,2003,Liga,,20,2003-04-20,,PSDS Deli Serdang,Deltras,1,0,,,,,,,RSSSF,indo03,,
 2003-0189,2003,Liga,,20,2003-04-20,,Semen Padang,Bontang,2,0,,,,,,,RSSSF,indo03,,
-2003-0190,2003,Liga,,10,2003-04-27,,Persik Kediri,Arema,4,0,,,,,,,RSSSF,indo03,,
+2003-0190,2003,Liga,,10,2003-02-27,,Persik Kediri,Arema,4,0,,,,,,,RSSSF,indo03,,suspenso em 27/02/2003 e completado em 27/04/2003
 2003-0191,2003,Liga,,21,2003-05-07,,PSIS Semarang,Gresik United,1,3,,,,,,,RSSSF,indo03,,
 2003-0192,2003,Liga,,21,2003-05-07,,PSPS Pekanbaru,Persib Bandung,1,0,,,,,,,RSSSF,indo03,,
 2003-0193,2003,Liga,,21,2003-05-07,,Persik Kediri,Barito Putera,4,0,,,,,,,RSSSF,indo03,,
@@ -2556,8 +2556,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0204,2003,Liga,,22,2003-05-11,,PSS Sleman,Pelita Jaya,2,1,,,,,,,RSSSF,indo03,,
 2003-0205,2003,Liga,,22,2003-05-11,,PSPS Pekanbaru,Persikota Tangerang,0,0,,,,,,,RSSSF,indo03,,
 2003-0206,2003,Liga,,22,2003-05-11,,Semen Padang,PSDS Deli Serdang,2,0,,,,,,,RSSSF,indo03,,
-2003-0207,2003,Liga,,22,2003-05-12,,Deltras,Perseden Denpasar,3,1,,,,,,,RSSSF,indo03,,
-2003-0208,2003,Liga,,22,2003-05-12,,Persijatim,Persija Jakarta,0,1,,,,,,,RSSSF,indo03,,
+2003-0207,2003,Liga,,22,2003-05-11,,Deltras,Perseden Denpasar,3,1,,,,,,,RSSSF,indo03,,suspenso em 11/05/2003 e completado em 12/05/2003
+2003-0208,2003,Liga,,22,2003-05-11,,Persijatim,Persija Jakarta,0,1,,,,,,,RSSSF,indo03,,suspenso em 11/05/2003 e completado em 12/05/2003
 2003-0209,2003,Liga,,23,2003-05-17,,Persija Jakarta,Persita Tangerang,0,0,,,,,,,RSSSF,indo03,,
 2003-0210,2003,Liga,,23,2003-05-18,,Gresik United,Bontang,2,1,,,,,,,RSSSF,indo03,,
 2003-0211,2003,Liga,,23,2003-05-18,,Barito Putera,Deltras,0,1,,,,,,,RSSSF,indo03,,
@@ -2729,7 +2729,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0377,2003,Liga,,40,2003-09-14,,Persik Kediri,Persikota Tangerang,3,0,,,,,,,RSSSF,indo03,,
 2003-0378,2003,Liga,,40,2003-09-14,,Bontang,PSDS Deli Serdang,3,2,,,,,,,RSSSF,indo03,,
 2003-0379,2003,Liga,,40,2003-09-14,,Deltras,Semen Padang,1,1,,,,,,,RSSSF,indo03,,
-2003-0380,2003,Liga,,40,2003-09-15,,PSPS Pekanbaru,Arema,1,2,,,,,,,RSSSF,indo03,,
+2003-0380,2003,Liga,,40,2003-09-14,,PSPS Pekanbaru,Arema,1,2,,,,,,,RSSSF,indo03,,suspenso em 14/09/2003 e completado em 15/09/2003
 2004-0001,2004,Liga,,1,2004-01-04,,Persija Jakarta,Persita Tangerang,2,2,,,,,,,RSSSF,indo04,,
 2004-0002,2004,Liga,,1,2004-01-04,,Pelita Jaya,Semen Padang,1,1,,,,,,,RSSSF,indo04,,
 2004-0003,2004,Liga,,1,2004-01-04,,Persikota Tangerang,PSMS Medan,1,0,,,,,,,RSSSF,indo04,,
@@ -2737,7 +2737,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0005,2004,Liga,,1,2004-01-04,,PSIS Semarang,Persipura Jayapura,1,0,,,,,,,RSSSF,indo04,,
 2004-0006,2004,Liga,,1,2004-01-04,,Persik Kediri,Bontang,1,2,,,,,,,RSSSF,indo04,,
 2004-0007,2004,Liga,,1,2004-01-04,,Persijatim,Deltras,1,0,,,,,,,RSSSF,indo04,,
-2004-0008,2004,Liga,,1,2004-01-05,,PSS Sleman,PSM Makassar,1,1,,,,,,,RSSSF,indo04,,
+2004-0008,2004,Liga,,1,2004-01-04,,PSS Sleman,PSM Makassar,1,1,,,,,,,RSSSF,indo04,,suspenso em 04/01/2004 e completado em 05/01/2004
 2004-0009,2004,Liga,,2,2004-01-07,,Persija Jakarta,Semen Padang,6,1,,,,,,,RSSSF,indo04,,
 2004-0010,2004,Liga,,2,2004-01-07,,Pelita Jaya,Persita Tangerang,3,0,,,,,,,RSSSF,indo04,,
 2004-0011,2004,Liga,,2,2004-01-07,,Persikota Tangerang,PSPS Pekanbaru,6,1,,,,,,,RSSSF,indo04,,
@@ -3217,7 +3217,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0179,2005,Primeira fase,Grupo Leste,,2005-09-04,,Persik Kediri,Gresik United,3,0,,,,,,,RSSSF,indo05,,
 2005-0180,2005,Primeira fase,Grupo Leste,,2005-09-04,,Pelita Jaya,Persiba Balikpapan,2,0,,,,,,,RSSSF,indo05,,
 2005-0181,2005,Primeira fase,Grupo Leste,,2005-09-04,,Persijap Jepara,Bontang,1,0,,,,,,,RSSSF,indo05,,
-2005-0182,2005,Primeira fase,Grupo Oeste,,,,PSPS Pekanbaru,PSIS Semarang,1,1,,,,,,,RSSSF,indo05,,
+2005-0182,2005,Primeira fase,Grupo Oeste,,2005-07-03,,PSPS Pekanbaru,PSIS Semarang,1,1,,,,,,,RSSSF,indo05,,suspenso em 03/07/2005 e completado depois (a página não dá o dia)
 2005-0183,2005,Primeira fase,Grupo Oeste,,2005-03-05,,PSMS Medan,PSPS Pekanbaru,3,2,,,,,,,RSSSF,indo05,,
 2005-0184,2005,Primeira fase,Grupo Oeste,,2005-03-05,,PSDS Deli Serdang,Semen Padang,2,1,,,,,,,RSSSF,indo05,,
 2005-0185,2005,Primeira fase,Grupo Oeste,,2005-03-05,,Sriwijaya,Persikota Tangerang,0,1,,,,,,,RSSSF,indo05,,
@@ -3743,7 +3743,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0328,2006,Primeira fase,Grupo Oeste,,2006-05-28,,Persekabpas Pasuruan,PSIM Yogyakarta,3,0,,,awd,,,,RSSSF,indo06,,decidido fora de campo: placar dado (RSSSF: awarded 3-0)
 2006-0329,2006,Primeira fase,Grupo Oeste,,2006-05-28,,PSMS Medan,Sriwijaya,2,2,,,,,,,RSSSF,indo06,,
 2006-0330,2006,Primeira fase,Grupo Oeste,,2006-05-28,,PSDS Deli Serdang,Semen Padang,2,0,,,,,,,RSSSF,indo06,,
-2006-0331,2006,Primeira fase,Grupo Oeste,,2006-05-29,,Arema,Persib Bandung,3,1,,,,,,,RSSSF,indo06,,
+2006-0331,2006,Primeira fase,Grupo Oeste,,2006-05-28,,Arema,Persib Bandung,3,1,,,,,,,RSSSF,indo06,,suspenso em 28/05/2006 e completado em 29/05/2006
 2006-0332,2006,Primeira fase,Grupo Oeste,,2006-05-30,,PSIS Semarang,Persitara Jakarta Utara,5,0,,,,,,,RSSSF,indo06,,
 2006-0333,2006,Primeira fase,Grupo Oeste,,2006-05-30,,Persijap Jepara,Persita Tangerang,1,0,,,,,,,RSSSF,indo06,,
 2006-0334,2006,Primeira fase,Grupo Oeste,,2006-05-31,,Arema,PSIM Yogyakarta,3,0,,,awd,,,,RSSSF,indo06,,decidido fora de campo: placar dado (RSSSF: awarded 3-0)
@@ -3892,7 +3892,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0098,2007,Primeira fase,Grupo Leste,,2007-04-03,,Persiter Ternate,Persiwa Wamena,1,0,,,,,,,RSSSF,indo07,,
 2007-0099,2007,Primeira fase,Grupo Leste,,2007-04-03,,Persmin Minahasa,Persipura Jayapura,1,0,,,,,,,RSSSF,indo07,,
 2007-0100,2007,Primeira fase,Grupo Leste,,2007-04-04,,Bontang,PSIM Yogyakarta,1,0,,,,,,,RSSSF,indo07,,
-2007-0101,2007,Primeira fase,Grupo Leste,,2007-04-05,,Persiba Balikpapan,Deltras,1,0,,,,,,,RSSSF,indo07,,
+2007-0101,2007,Primeira fase,Grupo Leste,,2007-04-04,,Persiba Balikpapan,Deltras,1,0,,,,,,,RSSSF,indo07,,suspenso em 04/04/2007 e completado em 05/04/2007
 2007-0102,2007,Primeira fase,Grupo Leste,,2007-04-05,,Arema,Persis Solo,3,0,,,,,,,RSSSF,indo07,,
 2007-0103,2007,Primeira fase,Grupo Leste,,2007-04-05,,Persekabpas Pasuruan,Persijap Jepara,1,1,,,,,,,RSSSF,indo07,,
 2007-0104,2007,Primeira fase,Grupo Leste,,2007-04-07,,Persipura Jayapura,PSM Makassar,2,0,,,,,,,RSSSF,indo07,,
@@ -4208,7 +4208,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0414,2007,Primeira fase,Grupo Oeste,,2007-04-07,,Sriwijaya,Persikota Tangerang,1,1,,,,,,,RSSSF,indo07,,
 2007-0415,2007,Primeira fase,Grupo Oeste,,2007-04-07,,Persitara Jakarta Utara,Persikabo Bogor,1,0,,,,,,,RSSSF,indo07,,
 2007-0416,2007,Primeira fase,Grupo Oeste,,2007-04-08,,Persija Jakarta,PSDS Deli Serdang,1,1,,,,,,,RSSSF,indo07,,
-2007-0417,2007,Primeira fase,Grupo Oeste,,2007-04-09,,Semen Padang,Persiraja Banda Aceh,3,0,,,,,,,RSSSF,indo07,,
+2007-0417,2007,Primeira fase,Grupo Oeste,,2007-04-08,,Semen Padang,Persiraja Banda Aceh,3,0,,,,,,,RSSSF,indo07,,suspenso em 08/04/2007 e completado em 09/04/2007
 2007-0418,2007,Primeira fase,Grupo Oeste,,2007-04-10,,Persib Bandung,PSSB Bireuen,3,1,,,,,,,RSSSF,indo07,,
 2007-0419,2007,Primeira fase,Grupo Oeste,,2007-04-10,,PSS Sleman,PSMS Medan,1,0,,,,,,,RSSSF,indo07,,
 2007-0420,2007,Primeira fase,Grupo Oeste,,2007-04-10,,Sriwijaya,Persikabo Bogor,3,0,,,,,,,RSSSF,indo07,,
@@ -4300,7 +4300,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0506,2007,Primeira fase,Grupo Oeste,,2007-08-28,,Persikota Tangerang,Persitara Jakarta Utara,2,0,,,,,,,RSSSF,indo07,,
 2007-0507,2007,Primeira fase,Grupo Oeste,,2007-08-29,,PSDS Deli Serdang,Semen Padang,3,2,,,,,,,RSSSF,indo07,,
 2007-0508,2007,Primeira fase,Grupo Oeste,,2007-08-29,,Persiraja Banda Aceh,Persija Jakarta,1,0,,,,,,,RSSSF,indo07,,
-2007-0509,2007,Primeira fase,Grupo Oeste,,2007-08-30,,PSMS Medan,PSS Sleman,3,1,,,,,,,RSSSF,indo07,,
+2007-0509,2007,Primeira fase,Grupo Oeste,,2007-08-29,,PSMS Medan,PSS Sleman,3,1,,,,,,,RSSSF,indo07,,suspenso em 29/08/2007 e completado em 30/08/2007
 2007-0510,2007,Primeira fase,Grupo Oeste,,2007-08-30,,PSSB Bireuen,Persib Bandung,1,2,,,,,,,RSSSF,indo07,,
 2007-0511,2007,Primeira fase,Grupo Oeste,,2007-09-01,,Persema Malang,Persik Kediri,1,1,,,,,,,RSSSF,indo07,,
 2007-0512,2007,Primeira fase,Grupo Oeste,,2007-09-02,,Persib Bandung,Persikota Tangerang,0,0,,,,,,,RSSSF,indo07,,
@@ -4411,7 +4411,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0617,2007,Segunda fase,Grupo Leste,3,2008-01-22,,Persipura Jayapura,Persija Jakarta,0,0,,,,,,,RSSSF,indo07,,
 2007-0618,2007,Segunda fase,Grupo Leste,3,2008-01-22,,Deltras,Persik Kediri,0,1,,,,,,,RSSSF,indo07,Budi Sudarsono (or Danilo Fernando?) 86,
 2007-0619,2007,Segunda fase,Grupo Oeste,1,2008-01-16,,Sriwijaya,PSMS Medan,2,2,,,,,,,RSSSF,indo07,,
-2007-0620,2007,Segunda fase,Grupo Oeste,1,2008-01-21,,Persiwa Wamena,Arema,2,2,,,,,,,RSSSF,indo07,,
+2007-0620,2007,Segunda fase,Grupo Oeste,1,2008-01-16,,Persiwa Wamena,Arema,2,2,,,,,,,RSSSF,indo07,,suspenso em 16/01/2008 e completado em 21/01/2008
 2007-0621,2007,Segunda fase,Grupo Oeste,2,2008-01-23,,Persiwa Wamena,PSMS Medan,1,2,,,,,,,RSSSF,indo07,,
 2007-0622,2007,Segunda fase,Grupo Oeste,2,2008-01-23,,Sriwijaya,Arema,2,0,,,,,,,RSSSF,indo07,,
 2007-0623,2007,Segunda fase,Grupo Oeste,3,2008-01-26,,Sriwijaya,Persiwa Wamena,0,0,,,,,,,RSSSF,indo07,,
@@ -4856,7 +4856,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0129,2009/10,Liga,,,2010-01-20,,Persija Jakarta,Persitara Jakarta Utara,3,0,,,,,,,ogol,ogol:1069442,,
 200910-0130,2009/10,Liga,,,2010-01-20,,Persik Kediri,Arema,0,1,,,,,,,ogol,ogol:1069477,,
 200910-0131,2009/10,Liga,,,2010-01-20,,Persiwa Wamena,Persela Lamongan,5,0,,,,,,,ogol,ogol:1069478,,
-200910-0132,2009/10,Liga,,,2010-01-21,,Persebaya Surabaya,Persema Malang,1,0,,,,,,,ogol,ogol:1069476,,placar da RSSSF e da Wikipédia (1-0; o ogol dá 2-0); data da RSSSF (o ogol dá 2010-01-20)
+200910-0132,2009/10,Liga,,,2010-01-20,,Persebaya Surabaya,Persema Malang,1,0,,,,,,,ogol,ogol:1069476,,placar da RSSSF e da Wikipédia (1-0; o ogol dá 2-0); suspenso em 20/01/2010 e completado em 21/01/2010
 200910-0133,2009/10,Liga,,,2010-01-23,,Persema Malang,PSM Makassar,1,1,,,,,,,ogol,ogol:1069480,,
 200910-0134,2009/10,Liga,,,2010-01-23,,Sriwijaya,Persik Kediri,1,1,,,,,,,ogol,ogol:1069481,,
 200910-0135,2009/10,Liga,,,2010-01-23,,Persib Bandung,Persebaya Surabaya,4,2,,,,,,,ogol,ogol:1069482,,
@@ -5647,7 +5647,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0098,2013,Liga,,,2013-03-13,,Mitra Kukar,Persipura Jayapura,0,3,,,,,,,RSSSF,indo2013,,
 2013-0099,2013,Liga,,,2013-03-14,,Persija Jakarta,Persepam Madura Utama,0,3,,,,,,,RSSSF,indo2013,,
 2013-0100,2013,Liga,,,2013-03-16,,PSPS Pekanbaru,Persela Lamongan,4,2,,,,,,,RSSSF,indo2013,,
-2013-0101,2013,Liga,,,2013-03-18,,Persita Tangerang,Gresik United,2,2,,,,,,,RSSSF,indo2013,,
+2013-0101,2013,Liga,,,2013-03-17,,Persita Tangerang,Gresik United,2,2,,,,,,,RSSSF,indo2013,,suspenso em 17/03/2013 e completado em 18/03/2013
 2013-0102,2013,Liga,,,2013-03-26,,Persepam Madura Utama,Sriwijaya,0,2,,,,,,,RSSSF,indo2013,,
 2013-0103,2013,Liga,,,2013-03-26,,Persiram Raja Ampat,Mitra Kukar,2,2,,,,,,,RSSSF,indo2013,,
 2013-0104,2013,Liga,,,2013-03-26,,Persidafon Dafonsoro,Putra Samarinda,0,3,,,,,,,RSSSF,indo2013,,
@@ -7824,7 +7824,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202223-0147,2022/23,Liga,,17,2022-12-24,,Persita Tangerang,Barito Putera,0,3,,,,,,,RSSSF,indo2023,,
 202223-0148,2022/23,Liga,,17,2022-12-24,,Persikabo 1973,Persib Bandung,1,1,,,,,,,RSSSF,indo2023,,
 202223-0149,2022/23,Liga,,17,2022-12-24,,Persik Kediri,Persis Solo,1,3,,,,,,,RSSSF,indo2023,,
-202223-0150,2022/23,Liga,,17,2023-01-08,,PSS Sleman,Persija Jakarta,0,2,,,,,,,RSSSF,indo2023,,
+202223-0150,2022/23,Liga,,17,2022-12-23,,PSS Sleman,Persija Jakarta,0,2,,,,,,,RSSSF,indo2023,,suspenso em 23/12/2022 e completado em 08/01/2023
 202223-0151,2022/23,Liga,,,2023-01-09,,PSIS Semarang,Bhayangkara,0,1,,,,,,,RSSSF,indo2023,,
 202223-0152,2022/23,Liga,,5,2023-01-10,,Barito Putera,PSM Makassar,1,1,,,,,,,RSSSF,indo2023,,
 202223-0153,2022/23,Liga,,,2023-01-11,,Persib Bandung,Persija Jakarta,1,0,,,,,,,RSSSF,indo2023,,

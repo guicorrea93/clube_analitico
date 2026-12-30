@@ -129,3 +129,37 @@ ARTILHEIRO_RSSSF: dict = {
     "2007": ("Overall topscorers", [("Christian Gonzales", "Persik Kediri", 32)]),
     "2008/09": ("Topscorers", [("Boaz Salossa", "Persipura Jayapura", 28), ("Cristian Gonzales", "Persib Bandung", 28)]),
 }
+# D-259 (29/12/2026; aplicada em 30/12/2026): o jogo suspenso e completado depois, do minuto em que parou ("X abd Y
+# [abandoned at 1-0 in 57']" e, noutro dia, "X 1-1 Y [remaining 33']"), é um jogo só, com o placar final, a data do
+# início e a nota "suspenso em ... e completado em ..."; a ordem e o id seguem a data de antes (a do complemento). Chave
+# (temporada, mandante, visitante, data de antes) -> (início, fim; None quando a página não dá o dia). Não entram os
+# anulados e jogados de novo ("annulled and replayed", "[replay]"), os sem complemento na página e o "temporarily
+# suspended" do mesmo dia (2006, PSS 3-2 Deltras)
+SUSPENSO: dict = {
+    ("1979/80", "Jayakarta", "Tunas Inti", "1980-01-16"): ("1980-01-15", "1980-01-16"),
+    # a página dá "Arseto 1-1 Tunas Inti"; o mando é o da matriz da Wikipédia
+    ("1979/80", "Tunas Inti", "Arseto", "1980-01-29"): ("1980-01-28", "1980-01-29"),
+    ("1994/95", "BPD Jateng", "Arseto", "1994-12-22"): ("1994-12-21", "1994-12-22"),
+    # "abandoned at 1-0 in 63' and finished on Jul 26" (semifinal)
+    ("1996/97", "Bandung Raya", "Mitra Kukar", "1997-07-25"): ("1997-07-25", "1997-07-26"),
+    ("2001", "Persikabo Bogor", "Semen Padang", "2001-06-15"): ("2001-06-14", "2001-06-15"),
+    ("2001", "Persijatim", "PSDS Deli Serdang", "2001-06-15"): ("2001-06-14", "2001-06-15"),
+    ("2002", "PSM Makassar", "Persipura Jayapura", "2002-01-25"): ("2002-01-24", "2002-01-25"),
+    ("2003", "Persik Kediri", "Arema", "2003-04-27"): ("2003-02-27", "2003-04-27"),
+    ("2003", "Persijatim", "Bontang", "2003-03-17"): ("2003-03-16", "2003-03-17"),
+    ("2003", "Deltras", "Perseden Denpasar", "2003-05-12"): ("2003-05-11", "2003-05-12"),
+    ("2003", "Persijatim", "Persija Jakarta", "2003-05-12"): ("2003-05-11", "2003-05-12"),
+    ("2003", "PSPS Pekanbaru", "Arema", "2003-09-15"): ("2003-09-14", "2003-09-15"),
+    ("2004", "PSS Sleman", "PSM Makassar", "2004-01-05"): ("2004-01-04", "2004-01-05"),
+    # o complemento sob "[date?]": sem o dia
+    ("2005", "PSPS Pekanbaru", "PSIS Semarang", None): ("2005-07-03", None),
+    ("2006", "Arema", "Persib Bandung", "2006-05-29"): ("2006-05-28", "2006-05-29"),
+    ("2007", "Semen Padang", "Persiraja Banda Aceh", "2007-04-09"): ("2007-04-08", "2007-04-09"),
+    ("2007", "PSMS Medan", "PSS Sleman", "2007-08-30"): ("2007-08-29", "2007-08-30"),
+    ("2007", "Persiba Balikpapan", "Deltras", "2007-04-05"): ("2007-04-04", "2007-04-05"),
+    ("2007", "Persiwa Wamena", "Arema", "2008-01-21"): ("2008-01-16", "2008-01-21"),
+    # "abandoned at 0-0 at half-time due to rain" e "[Jan 21] ... [second half]" (o jogo vem do ogol, que dá 20/01)
+    ("2009/10", "Persebaya Surabaya", "Persema Malang", "2010-01-21"): ("2010-01-20", "2010-01-21"),
+    ("2013", "Persita Tangerang", "Gresik United", "2013-03-18"): ("2013-03-17", "2013-03-18"),
+    ("2022/23", "PSS Sleman", "Persija Jakarta", "2023-01-08"): ("2022-12-23", "2023-01-08"),
+}

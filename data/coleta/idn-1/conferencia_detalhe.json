@@ -42,7 +42,7 @@
 "dois grupos regionais de 9 (Wilayah Barat e Timur), dois grupos de 4 no \"8 Besar\", semifinais, 3º lugar e final; a RSSSF só tem os jogos do mata-mata",
 "primeira fase: a RSSSF só tem a lista dos clubes de cada grupo (sem resultados nem ordem; o \"*\" marca os classificados)",
 "segunda fase: a RSSSF só tem a lista dos clubes de cada grupo (sem resultados nem ordem; o \"*\" marca os classificados)",
-"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); sem os resultados da fase (primeira fase, segunda fase): os classificados primeiro, na ordem da lista da página; os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -141,7 +141,7 @@
 "primeira fase, grupo oeste: só a tabela (a RSSSF não tem os jogos)",
 "primeira fase, grupo leste: só a tabela (a RSSSF não tem os jogos)",
 "Bontang: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: campeão e vice pela final, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -159,7 +159,7 @@
 "primeira fase, grupo oeste: 271 dos 272 jogos na RSSSF",
 "Persija Jakarta: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "PSIR Rembang: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {
 "tabelas da Wikipédia": [
@@ -180,7 +180,7 @@
 "Bontang: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "Persma Manado: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "Barito Putera: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {
 "tabelas da Wikipédia": [
@@ -201,7 +201,7 @@
 "primeira fase, grupo leste: só a tabela (a RSSSF não tem os jogos)",
 "PSB Bogor: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "Persija Jakarta: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {
 "tabelas da Wikipédia": [
@@ -243,7 +243,7 @@
 "grupo A: o PSP x Persiraja foi dado ao PSP por 3-0 (\"PSP awd Persiraja [awarded 3-0; Persiraja deducted 3 points]\"); a tabela da RSSSF (igual à da Wikipédia) conta os gols do 3-0, mas põe o jogo como empate (PSP 1-5-4 e 8 pontos, Persiraja 1-4-5): fica o placar dado, e a classificação é a da tabela; o PSM joga duas vezes em 29/11/1998 (Persipura 2-1 e Persiba 2-1): uma das datas está errada, sem fonte que diga qual",
 "Persikab Bandung: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "Persiraja Banda Aceh: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {
 "tabelas da Wikipédia": [
@@ -271,7 +271,7 @@
 "obs": [
 "os jogos da RSSSF não fecham a tabela dela em 10 clubes, sempre por 1 gol (a tabela da Wikipédia é igual à da RSSSF): placares errados na lista, que nenhuma fonte acessível corrige (o ogol não tem os jogos, a Wikipédia não tem a matriz); ficam os jogos e a tabela da RSSSF",
 "Bontang: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {
 "tabelas da Wikipédia": [
@@ -288,7 +288,7 @@
 "obs": [
 "o Putra Samarinda desistiu depois de 22 jogos e os resultados do segundo turno dele foram anulados (fica na tabela com os 13 jogos do primeiro turno); o Gelora Dewata mudou de Denpasar para Sidoarjo depois de 5 rodadas (Gelora Delta Putra, depois Deltras); o Persema jogou o segundo turno como Malang United",
 "Persma Manado: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {
 "tabelas da Wikipédia": [
@@ -305,7 +305,7 @@
 "obs": [
 "primeira fase, grupo leste: 131 dos 132 jogos na RSSSF",
 "Persebaya Surabaya: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {
 "tabelas da Wikipédia": [
@@ -343,7 +343,7 @@
 "obs": [
 "primeira fase, grupo leste: 181 dos 182 jogos na RSSSF",
 "Persibom Bolaang Mongondow: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {
 "tabelas da Wikipédia": [
@@ -358,7 +358,7 @@
 "temporada": "2006",
 "difs": [],
 "obs": [
-"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {
 "tabelas da Wikipédia": [
@@ -374,7 +374,7 @@
 "difs": [],
 "obs": [
 "de fevereiro de 2007 a fevereiro de 2008 (a Wikipédia chama de 2007-08); as semifinais e a final foram adiadas pela morte do ex-presidente Soeharto, e a final foi jogada de portões fechados em Soreang",
-"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {
 "tabelas da Wikipédia": [
@@ -516,7 +516,7 @@
 "difs": [],
 "obs": [
 "Bhayangkara: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {
 "tabelas da Wikipédia": [
@@ -695,7 +695,7 @@
 "obs": [
 "fase regular em turno e returno e a \"Championship Series\" com os 4 primeiros (semifinais e 3º lugar em ida e volta, final em ida e volta)",
 "a tabela da Wikipédia da fase regular dá 1 gol a menos ao Borneo Samarinda e 1 a menos contra o Bhayangkara do que a da RSSSF, que fecha com os jogos",
-"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {
 "tabelas da Wikipédia": [
