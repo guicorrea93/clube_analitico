@@ -19,6 +19,9 @@
   completado depois do minuto em que parou, "[remaining 33']", fica com a data do início e "suspenso em ... e completado
   em ..."; 2018/19, 2023 e 2024/25); D-263 (a ordem dos eliminados na 1ª fase de 2002 e 2003, parte2.py). As datas
   lidas da página continuam por dentro (a ordem dos ids não muda).
+- Conferência de 30/12/2026: a hora do ogol no fuso do Brunei (fontes.py; estava na de Brasília); a hora dos jogos D-259
+  de 2023 e 2024/25, que no ogol é a do complemento, sai, com a nota; o rebaixamento pela repescagem e pelas notas da
+  página (explicacoes.REBAIXADO); artilheiro só com duas fontes (D-75; explicacoes.ARTILHEIRO_FORA).
 
 Uso: python coleta/bru-1/importar.py [temporada ...]   (ex.: 2004 2023)
 """
@@ -39,7 +42,7 @@ import ler_rsssf  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista, podio_wiki  # noqa: E402
 from clubes_bru import CLUBES, clube  # noqa: E402
-from explicacoes import ARTILHEIRO, AUTORES_FORA, CONSERTA_TEXTO, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
+from explicacoes import ARTILHEIRO, ARTILHEIRO_FORA, AUTORES_FORA, CONSERTA_TEXTO, JOGO_CORRIGE, REBAIXADO, TABELA_RSSSF  # noqa: E402
 from ler_rsssf import ARQUIVO, anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -183,6 +186,11 @@ def conferir_ogol(r: dict, liga: list[dict], og: list[dict]) -> None:
             if j["data"]:
                 j["obs"].append(f"o ogol dá a data {x['data']}")
         j["hora"] = j.get("hora") or x.get("hora")
+        if j.get("suspenso_de") and j["hora"]:   # D-259 (30/12/2026): o ogol tem o jogo no dia do complemento
+            fim = j.get("data_ordem") or ""
+            j["obs"].append(f"a hora do ogol ({j['hora']}) é a do complemento, em {fim[8:]}/{fim[5:7]}/{fim[:4]}: "
+                            "sai (D-259)")
+            j["hora"] = None
     usados = {id(y) for y in idx.values()} | {id(y) for y in vir.values()}
     so_ogol = [x for x in og if id(x) not in usados]
     for x in so_ogol:
@@ -398,6 +406,8 @@ def main() -> None:
     for r in res:
         r["obs"] += [f"correção na página da RSSSF: {motivo}" for (t, _), (_, _, motivo) in CONSERTA_TEXTO.items()
                      if t == r["tp"]]
+        if r["tp"] in ARTILHEIRO_FORA:   # D-75 (conferência de 30/12/2026)
+            r["obs"].append(ARTILHEIRO_FORA[r["tp"]])
         # o pódio da tabela da RSSSF x a lista de campeões do artigo "Brunei Super League" da Wikipédia
         w = podio.get(r["tp"])
         nosso = tuple(x["clube"] for x in r["clf"][:3])
@@ -451,12 +461,16 @@ def main() -> None:
                 go_l.append(dict(g, partida_id=pid))
                 autores_ed += 1
         for c in r["clf"]:
+            nota = REBAIXADO.get((tp, c["clube"])) or REBAIXADO.get((tp, int(c["posicao"])))
+            if nota and c["situacao"] != "campeao":   # a queda que a tabela não marca (conferência de 30/12/2026)
+                c["situacao"] = "rebaixado"
+                c["observacao"] = "; ".join(o for o in (c["observacao"], nota) if o)
             cf_l.append(dict(c, temporada=tp))
             usados.add(c["clube"])
         for p in r["pub"]:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
-        for a in ARTILHEIRO.get(tp, []):
+        for a in ([] if tp in ARTILHEIRO_FORA else ARTILHEIRO.get(tp, [])):
             ar_l.append(dict(a, temporada=tp))
             if a.get("clube"):
                 usados.add(a["clube"])

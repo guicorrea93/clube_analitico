@@ -28,8 +28,15 @@ import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_bru import clube  # noqa: E402
 from datas_rsssf import MES_RX, MESES  # noqa: E402
+from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "bru-1"
+# Hora (conferência de 30/12/2026): o ogol dá a de Brasília, e o pacote a levava sem converter (05:00 e 09:15 em vez de
+# 16:00 e 20:15); vai no fuso do Brunei (hora_local, UTC+8). Conferida com as 152 caixas de jogo da versão de 29/09/2023
+# do artigo da Wikipédia da Super League de 2023 (revisão 1177729471, "16:00 UTC+8" e "20:15 UTC+8"): dos 125 jogos com
+# hora no ogol, 115 caem em dias com caixa, e a caixa do dia tem a hora convertida em todos (nenhuma tem a hora de
+# Brasília; os outros 10 são de dias sem caixa). A hora que a
+# conta leva para outro dia ou para fora das 10h às 23h (os 8 "20:00" de 2020, 07:00 no Brunei) sai (hora_local)
 # temporada -> edição do ogol (pelas datas dos jogos; o rótulo do seletor entre parênteses). As edições de 2002 a 2013
 # (79603 a 79614), a de 2015 (92134), a de 2016 (101876) e a "2023/24" (189435, não disputada) não têm jogos
 OGOL_EDICAO = {
@@ -217,7 +224,7 @@ def ogol(tp: str, clubes: set[str]) -> list[dict]:
         if m not in clubes or v not in clubes or o["gols_mandante"] is None:
             continue
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"], o["data"], "ogol", f"ogol:{o['id']}",
-                           hora=o.get("hora"), rodada=o.get("rodada")))
+                           hora=hora_local(o["data"], o.get("hora"), "Asia/Brunei"), rodada=o.get("rodada")))
     return saida
 
 

@@ -95,7 +95,8 @@ ARTILHEIRO: dict = {
                 {"jogador": "Budiman Jumat", "clube": "MS ABDB", "gols": 18,
                  "fonte": "RSSSF (brunei08, artilheiros empatados) e Wikipédia (18)"}],
     "2009/10": [{"jogador": "Viban Francis Bayong", "clube": "QAF", "gols": 19,
-                 "fonte": "Wikipédia (Brunei Premier League, \"Top scorers\")"}],
+                 "fonte": "Wikipédia (Brunei Premier League, \"Top scorers\"); o nome confere com os gols com autor da "
+                          "RSSSF (18, com 317 dos 364 gols com autor; o 2º tem 7); o número é o da Wikipédia (D-253)"}],
     "2012/13": [{"jogador": "Azwan Ali Rahman", "clube": "Indera", "gols": 17,
                  "fonte": "Wikipédia (Brunei Super League, artilheiros; The Brunei Times)"}],
     "2014": [{"jogador": "Zulkhairy Razali", "clube": "Indera", "gols": 11,
@@ -117,8 +118,29 @@ ARTILHEIRO: dict = {
     "2025/26": [{"jogador": "Pedro Alves", "clube": "Kasuka", "gols": 22,
                  "fonte": "Wikipédia (Brunei Super League, artilheiros; a liga, no Instagram)"}],
 }
+# D-75 (conferência de 30/12/2026): o artilheiro só da lista da Wikipédia, sem outra fonte que o confira, sai (as
+# fontes que a Wikipédia cita, Borneo Bulletin e Pelita Brunei, não abrem daqui: 403)
+_SO_WIKI = "o artilheiro da lista da Wikipédia ({}) fica de fora: fonte única (D-75)"
+ARTILHEIRO_FORA: dict = {
+    tp: _SO_WIKI.format(", ".join(f"{a['jogador']}, {a['clube']}, {a['gols']}" for a in ARTILHEIRO[tp]))
+    for tp in ("2002", "2003", "2012/13", "2014", "2015", "2017/18", "2018/19", "2021", "2023", "2024/25", "2025/26")
+}
+ARTILHEIRO_FORA["2003"] += " (a RSSSF só tem os da 1ª fase: 8 Rafael Patron Akakpo, Sabina, e Ajayi Olusey, DPMM)"
 AUTORES_FORA: dict = {
     "Md Bahrain Hamidon Budiman Jumat 83, 84": "2007/08, 19ª rodada, Brunei Shell 0-5 MS ABDB: \"Md Bahrain Hamidon Budiman "
                                                "Jumat 83, 84\" parecem dois jogadores (Md Baharain Hamidon e Budiman Jumat, "
                                                "ambos do MS ABDB), sem dizer de quem é cada minuto",
+}
+
+# conferência do rebaixamento (30/12/2026): as quedas que a tabela da RSSSF não marca, com a prova: (temporada, clube ou
+# posição) -> nota. Conferidas contra a edição seguinte do pacote. Ficam sem a marca: o March United de 2007/08 (a
+# repescagem foi cancelada e ele "do not enter at all" em 2009, sem rebaixamento), o QAF de 2014 e o Lun Bawang de
+# 2018/19 ("unclear why ... did not enter"), quem desistiu (Kasuka 2007/08, Majra 2014, Panchor Murai 2024/25) e os 2ºs
+# turnos sem queda (2003: "no relegation"; 2016: "no clubs were relegated")
+_PREMIER_II = ("rebaixado: não passou da 1ª fase; RSSSF: \"top-5 teams from both group to form Premier I for 2004; "
+               "bottom-5 of each group relegated to Premier II\"; não joga a 2004")
+REBAIXADO: dict = {
+    **{("2003", p): _PREMIER_II for p in range(11, 21)},
+    ("2009/10", "NBT"): "caiu na repescagem (RSSSF: \"NBT 1-5 Penjara\" em 13/04; \"NB: NBT FC relegated, Penjara "
+                        "promoted\"); não joga a 2011",
 }
