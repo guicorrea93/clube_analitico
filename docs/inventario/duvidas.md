@@ -3097,3 +3097,33 @@ o bloco 3 da CAF ficou com 385 competições, sem partes, e a CAF inteira com 91
   Taça Nacional santomense (1960, com a era colonial); as ligas regionais de Burkina Faso terminam em 2024 (desde 2025/26
   são a fase regional da Division 3).
 - **Nenhuma ABERTA.**
+
+## Rodada final das dúvidas abertas (30/12/2026)
+
+Pedido do Guilherme: resolver as dúvidas que ficaram abertas em todas as revisões. Um workflow com uma frente por região
+(América do Sul; Europa em 4 frentes; Oceania e CONCACAF; Ásia e África): o revisor pesquisou de novo com outras fontes
+e, quando a fonte não apareceu, aplicou a recomendação que a decisão anterior deixou (RESOLVIDA SEM FONTE, com a nota "sem
+fonte ..., decidido em 30/12/2026" na observação da linha). As decisões, uma por linha e com fonte, estão em
+`abertas-decisoes.md`. **Nenhuma dúvida ficou aberta.** O inventário foi de 4.715 para 4.779 competições, com 357 partes
+(CONMEBOL 932, UEFA 1.647, OFC 206, CONCACAF 508, AFC 558, CAF 912, Mundo 16).
+- **América do Sul:** entraram a Copa Uruguay do Peru (da FPF, com vaga no nacional de 1928), a Primera B e a Primera de
+  Ascenso de Tarija, a Segunda División amateur da Venezuela (1939-1944) e a Copa Salta (dá vaga no Regional Federal
+  Amateur; é do governo da província, ponto para o Guilherme conferir); a Copa de la División Profesional saiu como
+  repetida da Copa Bolivia; ficaram fora o Interligas de 1928 (de jornal, comemorativo), a FPD paraguaia (liga rival) e a
+  Copa Amapá (amadora); os anos que faltavam (42 linhas argentinas, 169 ligas da UFI e outras) ficaram vazios, com a nota.
+- **Europa, bloco 1:** entraram o Trofeo Moscardó (da Federação Catalana), os campeonatos do BDF e do ADSB em Berlim, o
+  Norddeutscher e o Südwestdeutscher Pokal e a Bezirksliga alemã (1950-1978); as 17 Division d'Honneur francesas fecham
+  em 2016; Trieste não pede linha (os clubes jogaram ligas que já estão no inventário).
+- **Europa, bloco 2:** a Reserve Eredivisie começa em 1981 e a Reservecompetitie de 2016-2020 entra; a Δ' Katigoria de
+  Atenas (1949-1959) entra; a Bornholmsserien começa em 1907; o 2. Amatör Küme entra pelo 5º nível de 1994-1999.
+- **Europa, bloco 3:** na Croácia e na Eslovênia, as linhas agregadas deram lugar a 51 linhas por condado ou associação
+  (21 ligas e 21 copas croatas, 9 copas eslovenas; 25 subdivisões novas); entrou a Scottish Football Alliance de reservas
+  (1919-1938); saíram as ligas de Donetsk e Luhansk sob ocupação (federação sem reconhecimento).
+- **Europa, blocos 4 e 5:** entraram o campeonato da podsavez de Sušak (1939-1941) e as ligas regionais letãs que davam
+  acesso à Virslīga; a North Wales Football Combination é a mesma North Wales Coast League (vai na observação).
+- **Oceania e CONCACAF:** saiu a Constantine Cup de Trinidad (sem fonte); entrou a Liga Provincial de Fútbol de Panamá
+  Este; em Tuvalu, só os Tuvalu Games ficam (o critério dos jogos multiesportivos ficou o mesmo de Vanuatu e das Ilhas
+  Cook).
+- **Ásia e África:** entrou a liga de reservas dos Emirados (2008-2012, sem limite de idade); a liga do norte da Tasmânia
+  começa em 1912; Teerã fica sem divisão de acesso, a Excellence do Marrocos fica e as ligas distritais da Zâmbia ficam
+  sem linha, com a nota.

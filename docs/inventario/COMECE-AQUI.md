@@ -306,14 +306,16 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**INVENTÁRIO COMPLETO em 30/12/2026:** as seis confederações e o mundo, com 4.715 competições e 357 partes (Mundo 16,
-CONMEBOL 929, UEFA 1.587, OFC 206, CONCACAF 508, AFC 557, CAF 912). Uma página por confederação (`inventario-*.html`) e o
-índice `inventario.html`. As dúvidas que ficaram ABERTA em cada revisão estão nas seções "Revisão das dúvidas" de
-`duvidas.md`.
+**INVENTÁRIO COMPLETO em 30/12/2026, sem nenhuma dúvida aberta:** as seis confederações e o mundo, com 4.779 competições
+e 357 partes (Mundo 16, CONMEBOL 932, UEFA 1.647, OFC 206, CONCACAF 508, AFC 558, CAF 912). Uma página por confederação
+(`inventario-*.html`) e o índice `inventario.html`. A rodada final resolveu as dúvidas que tinham ficado abertas em todas as
+revisões (workflow com uma frente por região; decisões em `abertas-decisoes.md`, resumo em `duvidas.md`, "Rodada final
+das dúvidas abertas"); onde a fonte não apareceu, valeu a recomendação anterior, com a nota "sem fonte ..., decidido em
+30/12/2026" na observação.
 
-**Próximo passo:** nenhum bloco novo. O que resta, se o Guilherme pedir: rever as ABERTA (uma ou duas por revisão) e as
-decisões que tomei sozinho e marquei para ele conferir (escopo da CAF: Zanzibar dentro, Reunião, Mayotte e Somalilândia
-fora; as ligas do apartheid; a IFA Shield e a Rovers Cup na Índia).
+**Próximo passo:** nenhum. Se o Guilherme quiser, conferir as decisões que tomei sozinho (escopo da CAF: Zanzibar dentro;
+Reunião, Mayotte e Somalilândia fora; as ligas do apartheid; a IFA Shield e a Rovers Cup na Índia; a Copa Salta, que é do
+governo da província).
 
 **Etapa 6 (CAF) FECHADA em 30/12/2026.** Os 54 países, Zanzibar e as continentais, em 3 blocos com revisão: 912
 competições e 5 partes (página `inventario-caf.html`, 2,5 MB).
