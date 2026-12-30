@@ -42,22 +42,22 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1935 | RSSSF | 14 | 35 (0) | 143 | 0 | 0 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1936 | RSSSF | 11 | 48 (0) | 168 | 0 | 1 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1937 | RSSSF | 11 | 49 (0) | 194 | 0 | 2 / 0 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1938 | RSSSF | 11 | 43 (0) | 186 | 0 | 0 / 1 | Ferroviário-PR | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1938 | RSSSF | 11 | 43 (0) | 186 | 0 | 0 / 1 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1939 | RSSSF | 8 | 46 (0) | 210 | 0 | 2 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1940 | RSSSF | 7 | 41 (0) | 172 | 0 | 1 / 2 | Athletico-PR | RSSSF (classificação geral publicada) |
-| 1941 | RSSSF | 9 | 43 (0) | 179 | 0 | 1 / 2 | Coritiba | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1941 | RSSSF | 9 | 43 (0) | 179 | 0 | 1 / 2 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1942 | RSSSF | 7 | 65 (0) | 298 | 0 | 0 / 3 | Coritiba | RSSSF (classificação geral publicada) |
-| 1943 | RSSSF | 7 | 43 (0) | 174 | 0 | 5 / 0 | Athletico-PR | RSSSF (classificação geral publicada) |
+| 1943 | RSSSF | 7 | 43 (0) | 174 | 0 | 4 / 0 | Athletico-PR | RSSSF (classificação geral publicada) |
 | 1944 | RSSSF | 6 | 29 (0) | 144 | 0 | 1 / 0 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1945 | RSSSF | 7 | 44 (0) | 165 | 0 | 1 / 2 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1946 | RSSSF | 7 | 60 (0) | 282 | 0 | 0 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1947 | RSSSF | 7 | 40 (0) | 151 | 0 | 3 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1947 | RSSSF | 7 | 40 (0) | 151 | 0 | 1 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1948 | RSSSF | 14 | 55 (0) | 263 | 0 | 0 / 1 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1949 | RSSSF | 7 | 42 (0) | 210 | 0 | 1 / 0 | Athletico-PR | RSSSF (classificação geral publicada) |
 | 1950 | RSSSF | 8 | 54 (0) | 198 | 0 | 0 / 1 | Ferroviário-PR | RSSSF (classificação geral publicada) |
 | 1951 | RSSSF | 9 | 68 (0) | 272 | 0 | 0 / 1 | Coritiba | RSSSF (classificação geral publicada) |
 | 1952 | RSSSF | 10 | 86 (0) | 392 | 0 | 1 / 0 | Coritiba | RSSSF (classificação geral publicada) |
-| 1953 | RSSSF | 10 | 85 (0) | 354 | 0 | 1 / 5 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF | 10 | 85 (0) | 354 | 0 | 0 / 3 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 10 | 107 (0) | 399 | 0 | 2 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1955 | Futebol Nacional | 11 | 130 (0) | 518 | 74 | 0 / 0 | Monte Alegre | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1956 | RSSSF | 13 | 156 (0) | 605 | 0 | 3 / 0 | Coritiba | RSSSF (classificação geral publicada) |
@@ -83,10 +83,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1976 | RSSSF | 14 | 222 (0) | 593 | 0 | 8 / 4 | Coritiba | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1977 | RSSSF | 16 | 205 (0) | 443 | 19 | 4 / 11 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 14 | 123 (0) | 253 | 0 | 6 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1979 | RSSSF | 18 | 348 (0) | 704 | 0 | 2 / 10 | Coritiba | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1979 | RSSSF | 18 | 348 (0) | 704 | 0 | 2 / 9 | Coritiba | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1980 | Futebol Nacional | 20 | 390 (0) | 836 | 0 | 0 / 0 | Colorado-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF | 13 | 165 (0) | 313 | 1 | 1 / 4 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1982 | RSSSF | 13 | 204 (0) | 408 | 5 | 2 / 5 | Athletico-PR | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1982 | RSSSF | 13 | 204 (0) | 408 | 5 | 2 / 5 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 12 | 224 (0) | 378 | 0 | 2 / 9 | Athletico-PR | RSSSF (classificação geral publicada) |
 | 1984 | RSSSF | 12 | 208 (0) | 403 | 0 | 2 / 2 | Pinheiros-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF | 12 | 167 (0) | 286 | 0 | 3 / 3 | Athletico-PR | RSSSF (classificação geral publicada) |
@@ -96,13 +96,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1989 | RSSSF | 18 | 233 (0) | 486 | 0 | 1 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF | 22 | 273 (0) | 583 | 0 | 3 / 5 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF | 24 | 369 (0) | 751 | 0 | 3 / 7 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF | 20 | 233 (0) | 534 | 18 | 6 / 2 | Londrina | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1992 | RSSSF | 20 | 233 (0) | 534 | 18 | 6 / 2 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 20 | 281 (0) | 620 | 0 | 7 / 1 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 20 | 213 (0) | 505 | 0 | 0 / 0 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 21 | 297 (0) | 734 | 0 | 1 / 2 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | Futebol Nacional | 20 | 192 (0) | 506 | 0 | 0 / 0 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 21 | 236 (0) | 706 | 0 | 3 / 1 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 12 | 147 (0) | 407 | 0 | 1 / 4 | Athletico-PR | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1998 | RSSSF | 12 | 147 (0) | 407 | 0 | 1 / 4 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 12 | 85 (0) | 240 | 0 | 1 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 12 | 96 (0) | 300 | 0 | 2 / 1 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 97 (97) | 350 | 0 | 2 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -127,9 +127,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2019 | RSSSF + ogol | 12 | 74 (74) | 153 | 151 | 5 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 12 | 80 (80) | 200 | 155 | 1 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 12 | 80 (80) | 178 | 0 | 1 / 0 | Londrina | RSSSF (classificação geral publicada) |
-| 2022 | RSSSF + ogol | 12 | 80 (80) | 184 | 0 | 7 / 2 | Coritiba | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2022 | RSSSF + ogol | 12 | 80 (80) | 184 | 0 | 7 / 2 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 12 | 80 (80) | 197 | 0 | 2 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2024 | RSSSF + ogol | 12 | 80 (80) | 184 | 0 | 0 / 2 | Athletico-PR | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2024 | RSSSF + ogol | 12 | 80 (80) | 184 | 0 | 0 / 2 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | RSSSF + ogol | 12 | 80 (80) | 190 | 0 | 2 / 0 | Operário-PR | RSSSF (classificação geral publicada) |
 | 2026 | RSSSF + ogol | 12 | 54 (54) | 132 | 0 | 2 / 1 | Operário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
@@ -1295,12 +1295,26 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1965
 
-- tabela publicada x jogos — Primeira fase / -: Grêmio Maringá tabela [16, 11, 2, 3, 43, 12] jogos [14, 10, 1, 3, 43, 12] — a tabela conta 16 jogos e as fontes trazem 14
-- tabela publicada x jogos — Primeira fase / -: Ribeirão Claro tabela [16, 3, 2, 11, 14, 33] jogos [15, 3, 2, 10, 14, 33] — a tabela conta 16 jogos e as fontes trazem 15
-- tabela publicada x jogos — Primeira fase / -: Estrela do Norte-PR tabela [16, 1, 5, 10, 12, 25] jogos [17, 1, 6, 10, 12, 25] — a tabela conta 16 jogos e as fontes trazem 17
-- tabela publicada x jogos — Segunda fase / -: União Bandeirante tabela [16, 10, 3, 3, 34, 15] jogos [15, 9, 3, 3, 34, 15] — a tabela conta 16 jogos e as fontes trazem 15
-- tabela publicada x jogos — Segunda fase / -: Arapongas FC tabela [16, 5, 3, 8, 22, 31] jogos [15, 4, 3, 8, 22, 31] — a tabela conta 16 jogos e as fontes trazem 15
-- tabela publicada x jogos — Segunda fase / -: Comercial-PR tabela [16, 3, 2, 11, 24, 37] jogos [14, 3, 2, 9, 24, 37] — a tabela conta 16 jogos e as fontes trazem 14
+- tabela publicada x jogos — Segunda fase / -: Grêmio Maringá tabela [16, 11, 2, 3, 43, 12] jogos [14, 10, 1, 3, 43, 12] — a tabela conta 16 jogos e as fontes trazem 14
+- tabela publicada x jogos — Segunda fase / -: Ribeirão Claro tabela [16, 3, 2, 11, 14, 33] jogos [15, 3, 2, 10, 14, 33] — a tabela conta 16 jogos e as fontes trazem 15
+- tabela publicada x jogos — Segunda fase / -: Estrela do Norte-PR tabela [16, 1, 5, 10, 12, 25] jogos [17, 1, 6, 10, 12, 25] — a tabela conta 16 jogos e as fontes trazem 17
+- tabela publicada x jogos — Segunda fase / -: Grêmio Maringá tabela [16, 14, 1, 1, 46, 14] jogos [32, 24, 2, 6, 89, 29] — a tabela conta 16 jogos e as fontes trazem 32
+- tabela publicada x jogos — Segunda fase / -: União Bandeirante tabela [16, 10, 3, 3, 34, 15] jogos [31, 20, 3, 8, 70, 37] — a tabela conta 16 jogos e as fontes trazem 31
+- tabela publicada x jogos — Segunda fase / -: Londrina tabela [16, 9, 4, 3, 32, 15] jogos [32, 17, 11, 4, 59, 30] — a tabela conta 16 jogos e as fontes trazem 32
+- tabela publicada x jogos — Segunda fase / -: Apucarana tabela [16, 10, 2, 4, 30, 22] jogos [32, 19, 3, 10, 64, 46] — a tabela conta 16 jogos e as fontes trazem 32
+- tabela publicada x jogos — Segunda fase / -: São Paulo-PR tabela [16, 11, 0, 5, 30, 15] jogos [32, 18, 3, 11, 58, 36] — a tabela conta 16 jogos e as fontes trazem 32
+- tabela publicada x jogos — Segunda fase / -: Paranavaí tabela [16, 8, 3, 5, 27, 23] jogos [32, 17, 4, 11, 57, 46] — a tabela conta 16 jogos e as fontes trazem 32
+- tabela publicada x jogos — Segunda fase / -: Jacarezinho tabela [16, 8, 3, 5, 29, 24] jogos [32, 16, 5, 11, 57, 43] — a tabela conta 16 jogos e as fontes trazem 32
+- tabela publicada x jogos — Segunda fase / -: Cambará tabela [16, 8, 2, 6, 35, 33] jogos [32, 16, 4, 12, 59, 59] — a tabela conta 16 jogos e as fontes trazem 32
+- tabela publicada x jogos — Segunda fase / -: CAFE tabela [16, 6, 3, 7, 30, 21] jogos [32, 12, 6, 14, 51, 51] — a tabela conta 16 jogos e as fontes trazem 32
+- tabela publicada x jogos — Segunda fase / -: Cambé tabela [16, 4, 6, 6, 21, 25] jogos [32, 9, 9, 14, 45, 52] — a tabela conta 16 jogos e as fontes trazem 32
+- tabela publicada x jogos — Segunda fase / -: Arapongas FC tabela [16, 5, 3, 8, 22, 31] jogos [31, 14, 6, 11, 52, 45] — a tabela conta 16 jogos e as fontes trazem 31
+- tabela publicada x jogos — Segunda fase / -: Jandaia tabela [16, 5, 3, 8, 23, 28] jogos [32, 14, 5, 13, 44, 46] — a tabela conta 16 jogos e as fontes trazem 32
+- tabela publicada x jogos — Segunda fase / -: Estrela do Norte-PR tabela [16, 5, 2, 9, 29, 30] jogos [33, 6, 8, 19, 41, 55] — a tabela conta 16 jogos e as fontes trazem 33
+- tabela publicada x jogos — Segunda fase / -: Nacional-PR tabela [16, 2, 6, 8, 15, 33] jogos [32, 4, 10, 18, 32, 65] — a tabela conta 16 jogos e as fontes trazem 32
+- tabela publicada x jogos — Segunda fase / -: Comercial-PR tabela [16, 3, 2, 11, 24, 37] jogos [30, 6, 2, 22, 43, 84] — a tabela conta 16 jogos e as fontes trazem 30
+- tabela publicada x jogos — Segunda fase / -: Ribeirão Claro tabela [16, 2, 3, 11, 17, 42] jogos [31, 5, 5, 21, 31, 75] — a tabela conta 16 jogos e as fontes trazem 31
+- tabela publicada x jogos — Segunda fase / -: Mandaguari tabela [16, 1, 4, 11, 14, 50] jogos [32, 6, 6, 20, 30, 86] — a tabela conta 16 jogos e as fontes trazem 32
 - tabela publicada x jogos — Segunda fase / -: Grêmio Maringá tabela [32, 25, 3, 4, 89, 26] jogos [32, 24, 2, 6, 89, 29] — placar diverge entre RSSSF e ogol em Ferroviário-PR x Grêmio Maringá (2-0 x 3-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Segunda fase / -: União Bandeirante tabela [32, 21, 3, 8, 70, 37] jogos [31, 20, 3, 8, 70, 37] — a tabela conta 32 jogos e as fontes trazem 31
 - tabela publicada x jogos — Segunda fase / -: Arapongas FC tabela [32, 15, 6, 11, 52, 45] jogos [31, 14, 6, 11, 52, 45] — a tabela conta 32 jogos e as fontes trazem 31
@@ -2335,7 +2349,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Londrina — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Londrina)
 - Rio Branco — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Rio Branco-PR)
 - Umuarama — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Umuarama)
-- Segunda fase: Matsubara +2 ponto(s) (tabela da página: 24 pontos com 9 V e 4 E; punição ou bônus)
 - Fase final: Coritiba +1 ponto(s) (tabela da página: 10 pontos com 4 V e 1 E; punição ou bônus)
 - Fase final: Colorado-PR +2 ponto(s) (tabela da página: 8 pontos com 2 V e 2 E; punição ou bônus)
 - Fase final: Coritiba com 69 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
@@ -3211,8 +3224,7 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 - tabela publicada x jogos — Primeira fase / -: Rio Branco-PR tabela [11, 4, 0, 7, 14, 19] jogos [11, 4, 0, 7, 14, 16] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: FC Cascavel tabela [13, 5, 3, 5, 14, 18] jogos [13, 5, 3, 5, 11, 18] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / -: Rio Branco-PR tabela [11, 4, 0, 7, 14, 19] jogos [11, 4, 0, 7, 14, 16] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- "bottom 2 are relegated" na página, mas São Joseense joga a edição seguinte: não marcado
-- "os 2 piores são rebaixad" na página, mas São Joseense joga a edição seguinte: não marcado
+- AVISO a classificação final da página tem nome que não liga a clube; fica a ordem calculada
 - rebaixados pela regra escrita na página (os últimos da classificação final): União Beltrão
 
 ### 2023

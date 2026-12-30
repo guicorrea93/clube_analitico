@@ -590,14 +590,21 @@ def tabelas_por_clube(tabelas: list, mapa: dict[str, str], rs: list) -> list[tup
     for tb in tabelas:
         if not tb.linhas:
             continue
-        nomes_fase = {x for j in rs if j.fase == tb.fase and (not tb.grupo or j.grupo == tb.grupo) for x in (j.mandante, j.visitante)}
+        # (a classificação final da edição traz clubes de todas as fases: liga pelos nomes de todos os jogos, senão o
+        # "Atlético-TC", que não jogou a última fase, virava o Atlético-MG; MG 1987, RC5-520)
+        nomes_fase = (set() if getattr(tb, "classificacao_final", False) else
+                      {x for j in rs if j.fase == tb.fase and (not tb.grupo or j.grupo == tb.grupo)
+                       for x in (j.mandante, j.visitante)})
         alias = rsssf.casar([r["nome"] for r in tb.linhas], nomes_fase or {x for j in rs for x in (j.mandante, j.visitante)})
         if len(alias) < len(tb.linhas):
             alias.update(rsssf.casar([r["nome"] for r in tb.linhas if r["nome"] not in alias], {x for j in rs for x in (j.mandante, j.visitante)}))
         linhas, nome_id = {}, {}
         for r in tb.linhas:
             nr = alias.get(r["nome"], "")
-            c = mapa.get((nr, tb.fase, tb.grupo)) or mapa.get(nr)
+            # (a tabela final não tem fase própria: o mesmo nome ligado numa fase da edição vem antes do nome solto, que
+            # dava o "Atlético-TC" ao Atlético-MG; MG 1987, RC5-520)
+            c = mapa.get((nr, tb.fase, tb.grupo)) or next((v for k, v in mapa.items() if isinstance(k, tuple) and k[0] == nr),
+                                                          None) or mapa.get(nr)
             if c:
                 linhas[c] = [r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"]]
                 nome_id[r["nome"]] = c

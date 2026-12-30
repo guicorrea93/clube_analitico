@@ -4368,3 +4368,27 @@ Teste de carga: OK nas 27.
 
 **Agente 1:** recarregar as ligas depois da reconferência (am, ba, ma, mg, pa, rn, rs, sc e se esperavam a parte 1; todas
 mudam nas partes 2 e 3).
+
+## Parecer da revisão de 30/12 (2º, Brasil): parte 1, os altos e a D-295/D-296 — 30/12/2026
+
+Nenhum campeão ou vice muda nesta parte.
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-517, D-296, RC5-510 | feito | a tabela final da página só vale quando é a da EDIÇÃO: depois do último jogo da página (a tabela de uma fase, como o Octogonal da Morte do RS 1988 ou a "for relegation purposes" do RS 1990, vem antes de jogos de outra fase), com o campeão entre os dois primeiros (a "Final Table" de soma de pontos, com o campeão em 4º ou 5º, não; D-296: BA 2011 e 2013, CE 2013, MA 2013, PA 2010 e 2011, PE 2013 voltam ao site) e com todos os nomes ligados a clubes. RS 1988 Pelotas 3º, RS 1990 Internacional 3º, e as 21 edições do RC5-517 voltam ao site. O leitor também reconhece "Classificação Final" com letras quebradas |
+| RC5-518 | feito | leitor comum: a tabela que uma linha de traços ou uma linha solta partiu continua quando a numeração segue e nenhum jogo entrou no meio; com a regra acima, as 8 edições voltam ao site (GO 2004 Goiás, MG 1984 América, RJ 2007 Madureira...) |
+| RC5-519 | feito | a tabela com um nome que não liga a clube fica de fora, com aviso no log (MS 1980, MA 1986, MG 1980, 1987, 1993: a ordem calculada, como o site) |
+| RC5-520 (MG 1987) | feito | a tabela final é ligada pelos nomes de todos os jogos da edição e pelo nome ligado numa fase, antes do nome solto: Atlético-MG vice; rebaixados Atlético Três Corações e Democrata-GV |
+| RC5-521 (RS 1997) | feito | "Grêmio (Santana/Livr.)" é o Grêmio Santanense (correção da página): Grêmio vice; Grêmio Santanense rebaixado |
+| D-295, RC5-514 | feito | a D-268 só com isento (alguém pulou uma fase, ou o grupo de uma fase, anterior à última que jogou; as fases de dentro de um turno não contam, e o expulso que parou antes não é isento): aí contam só as fases que todos jogaram (a última de liga, ou os jogos de mata-mata comuns, D-292). Sem isento, a campanha toda (D-02 A), com os mata-matas de turno; os pontos da última fase só para quem chegou à fase final e como desempate da campanha (MA 1974, RC5-480). Os 11 do RC5-514 voltam ao site |
+| RC5-513 | feito | o isento eliminado no mata-mata vai pelas fases que todos jogaram: CE 2014 Guarany, CE 2022 Ferroviário, BA 2001 Vitória, PA 2002 Remo, PB 2018 Treze, PE 2024 Retrô, RS 1936 Riograndense |
+| RC5-512 | feito | a disputa do 3º lugar decide o 3º e o 4º antes de qualquer conta; no PE, "Fourth Phase - Decisão/Disputa Third Lugar" vira "Disputa do 3º lugar" (antes "Quarta fase"): MT 2020 Luverdense, PE 2015 Sport, PE 2019 Afogados |
+| RC5-511 (PR 1965) | feito | o "First Stage" é o 1º turno da Zona Norte (mesma fase da Zona Sul): Londrina 3º, como o site |
+
+Também desta parte: SC 1951 Hercílio Luz 3º (no nível das quartas há isentos das fases anteriores, como Estivadores, Ipiranga e
+Criciúma: contam só as quartas, D-295) e MA 2022 Moto Club 3º (sem isento: a campanha com os mata-matas de turno, 14 x 13).
+
+**Terceiros que mudam contra o site de hoje (f0a64d701 nas ligas recarregadas; 6121ddd97 nas outras; RN dfd9b513):** AM 2006 Rio Negro-AM -> Nacional-AM; AP 1976 Amapá -> Macapá; BA 1948 Ypiranga-BA -> Vitória; BA 2000 Camaçari -> Juazeiro; BA 2001 Colo Colo-BA -> Vitória; BA 2006 Bahia -> Fluminense-BA; CE 1948 Fortaleza -> Ferroviário-CE; CE 1994 Fortaleza -> Guarany; CE 2014 Icasa -> Guarany; CE 2022 Iguatu -> Ferroviário-CE; CE 2024 Ferroviário-CE -> Maracanã; GO 1959 Campineira -> Goiás; MA 1985 Maranhão -> Imperatriz; MA 2022 IAPE -> Moto Club; MG 1941 América-MG -> Cruzeiro; MG 1952 Villa Nova-MG -> Siderúrgica; MG 1956 Democrata-SL -> Siderúrgica; MG 1985 Valeriodoce -> América-MG; MG 1987 Tupi -> Uberlândia; MG 1988 Esportivo-MG -> Fabril; MT 1979 União-MT -> Dom Bosco-MT; MT 2020 Dom Bosco-MT -> Luverdense; PA 1981 Izabelense -> Tuna Luso; PA 1998 Tuna Luso -> Bragantino-PA; PA 2002 Ananindeua -> Remo; PA 2008 Castanhal -> Paysandu; PA 2016 Remo -> São Raimundo-PA; PB 1999 Nacional-PB -> Sousa; PB 2018 Serrano-PB -> Treze; PE 2015 Central -> Sport; PE 2019 Salgueiro -> Afogados da Ingazeira; PE 2024 Santa Cruz -> Retrô FC; PR 1981 Athletico-PR -> Matsubara; RJ 2012 Vasco -> Flamengo; RJ 2022 Botafogo -> Vasco; RN 1943 Atlético Potiguar -> ABC; RN 1966 Riachuelo-RN -> América-RN; RN 1970 Ferroviário-RN -> Alecrim; RN 1972 Força e Luz-RN -> América-RN; RN 2017 Potiguar -> América-RN; RO 1997 Vilhena -> Vila Nova (Ji-Paraná); RS 1936 Novo Hamburgo -> FC Riograndense; RS 1974 Caxias -> Atlético-RS; RS 2001 Caxias -> Pelotas; SC 1951 Olímpico-SC -> Hercílio Luz; SC 1995 Joaçaba EC -> Imbituba; SC 2007 Avaí -> Hermann Aichinger; SC 2013 Avaí -> Figueirense; SC 2016 Figueirense -> Criciúma; SC 2022 Figueirense -> Concórdia; SE 1974 Cotinguiba -> Itabaiana; SE 1997 Olímpico-SE -> Sergipe; SE 1999 Lagartense -> Coritiba-SE; SE 2012 Socorrense-SE -> São Domingos-SE; SE 2014 Estanciano -> Sergipe.
+
+**partida_id que mudam de jogo (contra 8e11eb4a8):** PE 2014, 2015, 2017, 2018 e 2019 (24: a disputa do 3º lugar com fase
+própria). Teste de carga: OK nas 27.

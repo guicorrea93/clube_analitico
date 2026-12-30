@@ -64,7 +64,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1948 | RSSSF | 7 | 71 (0) | 281 | 0 | 1 / 4 | Bahia | RSSSF (classificação geral publicada) |
 | 1949 | RSSSF | 7 | 46 (0) | 167 | 0 | 2 / 2 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1950 | RSSSF | 7 | 44 (0) | 167 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1951 | RSSSF | 7 | 64 (0) | 219 | 0 | 0 / 3 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1951 | RSSSF | 7 | 64 (0) | 219 | 0 | 0 / 3 | Ypiranga-BA | RSSSF (classificação geral publicada) |
 | 1952 | RSSSF | 7 | 68 (0) | 211 | 0 | 5 / 0 | Bahia | RSSSF (classificação geral publicada) |
 | 1953 | RSSSF | 7 | 64 (0) | 215 | 0 | 4 / 0 | Vitória | RSSSF (classificação geral publicada) |
 | 1954 | RSSSF | 6 | 34 (0) | 85 | 9 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -79,8 +79,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1963 | RSSSF | 9 | 37 (0) | 83 | 5 | 0 / 0 | Fluminense-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1964 | RSSSF | 9 | 67 (0) | 196 | 0 | 0 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1965 | RSSSF | 9 | 67 (0) | 177 | 0 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1966 | RSSSF | 11 | 76 (0) | 231 | 0 | 3 / 0 | Leônico-BA | RSSSF (classificação final publicada, do 3º para baixo) |
-| 1967 | RSSSF | 14 | 187 (0) | 445 | 0 | 2 / 2 | Bahia | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1966 | RSSSF | 11 | 76 (0) | 231 | 0 | 3 / 0 | Leônico-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1967 | RSSSF | 14 | 187 (0) | 445 | 0 | 2 / 2 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1968 | RSSSF | 14 | 138 (0) | 315 | 0 | 4 / 2 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1969 | RSSSF | 16 | 202 (0) | 533 | 45 | 0 / 0 | Fluminense-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1970 | RSSSF | 16 | 129 (0) | 305 | 30 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -126,7 +126,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2010 | RSSSF + ogol | 12 | 114 (114) | 319 | 282 | 4 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | RSSSF + ogol | 12 | 114 (114) | 316 | 7 | 6 / 0 | Bahia de Feira | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2012 | RSSSF + ogol | 12 | 140 (140) | 405 | 313 | 1 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 12 | 76 (76) | 188 | 119 | 4 / 0 | Vitória | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2013 | RSSSF + ogol | 12 | 76 (76) | 188 | 119 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 12 | 76 (76) | 231 | 231 | 3 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 12 | 56 (56) | 126 | 126 | 6 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 12 | 56 (56) | 136 | 95 | 1 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -824,6 +824,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Guarany — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Guarany-BA)
 - São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- AVISO a classificação final da página tem nome que não liga a clube; fica a ordem calculada
 
 ### 1960
 
@@ -843,6 +844,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Leônico — clube que o ogol não tem; entra só pela RSSSF
 - São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- AVISO a classificação final da página tem nome que não liga a clube; fica a ordem calculada
 
 ### 1961
 
@@ -945,6 +947,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - SMTC — clube que o ogol não tem; entra só pela RSSSF
 - São Cristóvão — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (São Cristóvão-BA)
 - Vitória — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória)
+- AVISO a classificação final da página tem nome que não liga a clube; fica a ordem calculada
 
 ### 1967
 

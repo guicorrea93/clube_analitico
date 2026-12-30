@@ -67,7 +67,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1951 | RSSSF + ogol | 8 | 59 (59) | 203 | 203 | 3 / 0 | Villa Nova-MG | RSSSF (classificação geral publicada) |
 | 1952 | RSSSF + ogol | 9 | 74 (73) | 268 | 268 | 2 / 1 | Atlético-MG | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1953 | RSSSF + ogol | 10 | 93 (93) | 328 | 314 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1954 | RSSSF + ogol | 9 | 98 (97) | 310 | 293 | 3 / 1 | Atlético-MG | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1954 | RSSSF + ogol | 9 | 98 (97) | 310 | 293 | 3 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1955 | RSSSF + ogol | 9 | 92 (92) | 308 | 286 | 3 / 3 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1956 | RSSSF + ogol | 10 | 96 (96) | 322 | 320 | 2 / 1 | Atlético-MG | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1957 | RSSSF + ogol | 10 | 96 (96) | 312 | 253 | 1 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -85,28 +85,28 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1969 | RSSSF + ogol | 16 | 240 (240) | 636 | 610 | 1 / 2 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 1970 | RSSSF + ogol | 28 | 300 (300) | 771 | 694 | 2 / 4 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1971 | RSSSF + ogol | 21 | 177 (177) | 388 | 347 | 4 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1972 | RSSSF + ogol | 20 | 157 (157) | 348 | 306 | 5 / 4 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF + ogol | 16 | 125 (125) | 270 | 205 | 6 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF + ogol | 14 | 126 (126) | 299 | 286 | 3 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1972 | RSSSF + ogol | 20 | 157 (157) | 348 | 306 | 6 / 3 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF + ogol | 16 | 125 (125) | 270 | 205 | 7 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF + ogol | 14 | 126 (126) | 299 | 286 | 4 / 1 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 1975 | RSSSF + ogol | 16 | 106 (106) | 249 | 228 | 1 / 4 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF + ogol | 23 | 189 (251) | 468 | 445 | 5 / 7 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF + ogol | 12 | 135 (135) | 275 | 266 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF + ogol | 12 | 144 (144) | 301 | 299 | 1 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 | RSSSF + ogol | 16 | 273 (273) | 651 | 644 | 0 / 5 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1980 | RSSSF + ogol | 21 | 119 (119) | 289 | 273 | 4 / 1 | Atlético-MG | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1980 | RSSSF + ogol | 21 | 119 (119) | 289 | 273 | 5 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF + ogol | 12 | 162 (162) | 343 | 312 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF + ogol | 12 | 200 (201) | 393 | 366 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF + ogol | 12 | 191 (191) | 418 | 412 | 1 / 5 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1984 | RSSSF + ogol | 14 | 194 (194) | 375 | 373 | 3 / 1 | Cruzeiro | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1984 | RSSSF + ogol | 14 | 194 (194) | 375 | 373 | 3 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF + ogol | 14 | 210 (207) | 371 | 236 | 1 / 4 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1986 | RSSSF + ogol | 16 | 240 (240) | 500 | 264 | 0 / 4 | Atlético-MG | RSSSF (classificação geral publicada) |
-| 1987 | RSSSF + ogol | 16 | 248 (248) | 429 | 421 | 0 / 4 | Cruzeiro | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1987 | RSSSF + ogol | 16 | 248 (248) | 429 | 421 | 0 / 4 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 1988 | RSSSF + ogol | 16 | 240 (240) | 522 | 2 | 1 / 2 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1989 | RSSSF + ogol | 17 | 192 (188) | 409 | 0 | 5 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF + ogol | 18 | 307 (307) | 686 | 1 | 2 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF + ogol | 24 | 288 (288) | 553 | 0 | 8 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1992 | RSSSF + ogol | 24 | 209 (209) | 456 | 194 | 6 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1993 | RSSSF + ogol | 23 | 185 (185) | 406 | 153 | 6 / 1 | América-MG | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1993 | RSSSF + ogol | 23 | 185 (185) | 406 | 153 | 7 / 0 | América-MG | RSSSF (classificação geral publicada) |
 | 1994 | RSSSF + ogol | 12 | 132 (132) | 334 | 0 | 1 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF + ogol | 12 | 132 (132) | 302 | 4 | 4 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1996 | RSSSF + ogol | 13 | 186 (186) | 445 | 1 | 3 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -126,7 +126,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 2010 | RSSSF + ogol | 12 | 80 (80) | 248 | 248 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 12 | 72 (72) | 246 | 211 | 2 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 12 | 72 (72) | 195 | 190 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
-| 2013 | RSSSF + ogol | 12 | 72 (72) | 209 | 197 | 2 / 0 | Atlético-MG | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2013 | RSSSF + ogol | 12 | 72 (72) | 209 | 197 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 12 | 72 (72) | 168 | 165 | 2 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 2015 | RSSSF + ogol | 12 | 72 (72) | 156 | 156 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 2016 | RSSSF + ogol | 12 | 72 (72) | 173 | 168 | 1 / 2 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -843,10 +843,10 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — Fase classificatória / Grupo C: Democrata-SL tabela [6, 5, 0, 1, 8, 2] jogos [6, 5, 0, 1, 9, 2] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase classificatória / Grupo C: Cassimiro de Abreu tabela [6, 2, 1, 3, 8, 5] jogos [6, 2, 1, 3, 11, 5] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase classificatória / Grupo C: Formiga tabela [6, 0, 0, 6, 1, 16] jogos [6, 0, 0, 6, 1, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / Grupo B: Atlético-MG tabela [8, 4, 2, 2, 7, 7] jogos [8, 5, 1, 2, 17, 7] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Campeonato Mineiro 1972 - Final Match - September 7, 1972 / -: Cruzeiro tabela [25, 13, 11, 1, 36, 9] jogos [25, 14, 10, 1, 36, 8] — placar diverge entre RSSSF e ogol em Atlético Três Corações x Cruzeiro (0-0 x 1-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Campeonato Mineiro 1972 - Final Match - September 7, 1972 / -: Atlético-MG tabela [24, 6, 9, 9, 19, 26] jogos [25, 13, 9, 3, 44, 18] — a tabela conta 24 jogos e as fontes trazem 25
+- tabela publicada x jogos — Campeonato Mineiro 1972 - Final Match - September 7, 1972 / -: Atlético-MG tabela [25, 13, 11, 1, 44, 16] jogos [25, 13, 9, 3, 44, 18] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Campeonato Mineiro 1972 - Final Match - September 7, 1972 / -: América-MG tabela [24, 10, 8, 6, 28, 22] jogos [24, 10, 8, 6, 28, 21] — placar diverge entre RSSSF e ogol em América-MG x Nacional Uberaba (4-0 x 4-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Campeonato Mineiro 1972 - Final Match - September 7, 1972 / -: Atlético Três Corações tabela [24, 6, 9, 9, 19, 26] jogos [33, 10, 12, 11, 28, 33] — a tabela conta 24 jogos e as fontes trazem 33
 - tabela publicada x jogos — Campeonato Mineiro 1972 - Final Match - September 7, 1972 / -: Caldense tabela [18, 7, 5, 6, 23, 18] jogos [29, 12, 9, 8, 37, 27] — a tabela conta 18 jogos e as fontes trazem 29
 - tabela publicada x jogos — Campeonato Mineiro 1972 - Final Match - September 7, 1972 / -: Nacional Uberaba tabela [18, 4, 4, 10, 19, 36] jogos [29, 9, 7, 13, 33, 47] — a tabela conta 18 jogos e as fontes trazem 29
 - tabela publicada x jogos — Campeonato Mineiro 1972 - Final Match - September 7, 1972 / -: Fluminense-MG tabela [10, 3, 2, 5, 8, 18] jogos [18, 7, 5, 6, 19, 26] — a tabela conta 10 jogos e as fontes trazem 18
@@ -864,7 +864,6 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 ### 1973
 
-- tabela publicada x jogos — Segunda fase / Grupo A: Atlético-MG tabela [8, 4, 3, 1, 8, 6] jogos [8, 2, 4, 2, 8, 6] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Uberaba 1-3 Atlético-MG, ogol Atlético-MG 3-1 Uberaba (1973-07-22); fica a RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Araguari 0-2 União Tijucana: RSSSF 1972-10-15, ogol 1972-10-29; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Independente-MG 0-2 Uberaba: RSSSF 1972-10-15, ogol 1972-10-29; fica a da RSSSF
@@ -931,7 +930,6 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 - tabela publicada x jogos — Primeira fase / Grupo A: Caldense tabela [6, 4, 1, 1, 9, 3] jogos [6, 4, 1, 1, 10, 3] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo A: Nacional Uberaba tabela [6, 0, 2, 4, 1, 8] jogos [6, 0, 2, 4, 1, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase final / -: Atlético-MG tabela [6, 0, 3, 3, 2, 11] jogos [27, 20, 3, 4, 58, 15] — a tabela conta 6 jogos e as fontes trazem 27
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): S.Setembro
 - S.Setembro — clube que o ogol não tem; entra só pela RSSSF
 - mando invertido no ogol — RSSSF Atlético-MG 1-0 Sete de Setembro-MG, ogol Sete de Setembro-MG 0-1 Atlético-MG (1974-08-31); fica a RSSSF
@@ -1357,7 +1355,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 ### 1980
 
-- tabela publicada x jogos — Fase final / -: Atlético-MG tabela [6, 2, 2, 2, 6, 9] jogos [20, 18, 1, 1, 55, 8] — a tabela conta 6 jogos e as fontes trazem 20
+- AVISO a classificação final da página tem nome que não liga a clube; fica a ordem calculada
 
 ### 1981
 
@@ -1615,7 +1613,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 - tabela publicada x jogos — 2º Turno / -: Cruzeiro tabela [15, 9, 4, 2, 19, 8] jogos [15, 9, 4, 2, 18, 7] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — 2º Turno / -: América-MG tabela [15, 4, 7, 4, 14, 13] jogos [15, 4, 7, 4, 13, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: Cruzeiro tabela [32, 21, 6, 5, 43, 13] jogos [36, 22, 8, 6, 47, 16] — a tabela conta 32 jogos e as fontes trazem 36
-- tabela publicada x jogos — Fase final / -: Atlético-MG tabela [30, 6, 10, 14, 24, 37] jogos [34, 14, 14, 6, 51, 30] — a tabela conta 30 jogos e as fontes trazem 34
+- tabela publicada x jogos — Fase final / -: Atlético-MG tabela [32, 13, 13, 6, 47, 27] jogos [34, 14, 14, 6, 51, 30] — a tabela conta 32 jogos e as fontes trazem 34
 - tabela publicada x jogos — Fase final / -: Tupi tabela [30, 10, 14, 6, 27, 25] jogos [32, 11, 15, 6, 29, 25] — a tabela conta 30 jogos e as fontes trazem 32
 - tabela publicada x jogos — Fase final / -: Uberaba tabela [30, 9, 13, 8, 24, 26] jogos [31, 9, 14, 8, 25, 27] — a tabela conta 30 jogos e as fontes trazem 31
 - tabela publicada x jogos — Fase final / -: Caldense tabela [30, 10, 10, 10, 25, 30] jogos [31, 10, 10, 11, 25, 32] — a tabela conta 30 jogos e as fontes trazem 31
@@ -1663,7 +1661,6 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 ### 1993
 
-- tabela publicada x jogos — Fase final / -: Atlético-MG tabela [10, 4, 4, 2, 11, 7] jogos [17, 10, 3, 4, 31, 16] — a tabela conta 10 jogos e as fontes trazem 17
 - placar diferente no ogol — Nacional Uberaba x Mamoré (1993-03-10): RSSSF 1-0, ogol 0-1; fica o da RSSSF
 
 ### 1994
@@ -1772,7 +1769,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 ### 2013
 
-- "bottom 2 are relegated" na página, mas América-MG joga a edição seguinte: não marcado
+- AVISO a classificação final da página tem nome que não liga a clube; fica a ordem calculada
 - rebaixados pela regra escrita na página (os últimos da classificação final): América T.O.
 
 ### 2014

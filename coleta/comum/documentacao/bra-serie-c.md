@@ -20,7 +20,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 396 tabelas fecham com os jogos e 28 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 395 tabelas fecham com os jogos e 28 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1988, 1992, 1994, 1995, 1996, 1997, 1999, 2002, 2003, 2005, 2006, 2007, 2008, 2010, 2011, 2017.
 - Temporadas sem tabela para conferir: 2019, 2026.
 - Temporadas com menos jogos do que o ogol: nenhuma.

@@ -83,7 +83,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1983 | RSSSF | 10 | 102 (0) | 287 | 2 | 7 / 3 | Moto Club | RSSSF (classificação geral publicada) |
 | 1984 | RSSSF | 10 | 86 (0) | 219 | 0 | 3 / 4 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF | 10 | 81 (0) | 203 | 0 | 8 / 1 | Sampaio Corrêa | RSSSF (classificação geral publicada) |
-| 1986 | RSSSF | 10 | 74 (0) | 129 | 0 | 3 / 3 | Sampaio Corrêa | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1986 | RSSSF | 10 | 74 (0) | 129 | 0 | 3 / 3 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 10 | 63 (0) | 158 | 0 | 3 / 4 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 10 | 77 (0) | 159 | 0 | 4 / 3 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 10 | 126 (0) | 331 | 2 | 2 / 5 | Moto Club | RSSSF (classificação geral publicada) |
@@ -91,15 +91,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1991 | RSSSF | 11 | 92 (0) | 231 | 0 | 6 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF | 10 | 118 (0) | 303 | 0 | 7 / 4 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 13 | 167 (0) | 390 | 143 | 4 / 9 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1994 | RSSSF | 13 | 73 (0) | 186 | 113 | 3 / 4 | Maranhão | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1994 | RSSSF | 13 | 73 (0) | 186 | 113 | 3 / 4 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 8 | 98 (0) | 231 | 0 | 3 / 2 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 9 | 114 (0) | 310 | 0 | 2 / 3 | Bacabal | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 6 | 19 (0) | 42 | 0 | 3 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 10 | 116 (0) | 337 | 0 | 1 / 3 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 12 | 146 (0) | 400 | 0 | 7 / 8 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF + ogol | 12 | 163 (163) | 483 | 0 | 0 / 7 | Moto Club | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2000 | RSSSF + ogol | 12 | 163 (163) | 483 | 0 | 0 / 7 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 12 | 142 (142) | 430 | 9 | 2 / 4 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 12 | 135 (103) | 411 | 206 | 1 / 6 | Sampaio Corrêa | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2002 | RSSSF + ogol | 12 | 135 (103) | 411 | 206 | 1 / 6 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 12 | 117 (104) | 340 | 264 | 5 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 10 | 102 (102) | 237 | 225 | 2 / 3 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 8 | 70 (70) | 193 | 141 | 3 / 1 | Imperatriz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -588,6 +588,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Vitória do Mar — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Vitória do Mar)
 - 2º Turno / Grupo A: Tupan +1 ponto(s) (tabela da página: 3 pontos com 1 V e 0 E; punição ou bônus)
 - 2º Turno - Final: Sampaio Corrêa +2 ponto(s) (tabela da página: 12 pontos com 4 V e 2 E; a página fala em pontos de bônus)
+- AVISO a classificação final da página tem nome que não liga a clube; fica a ordem calculada
 
 ### 1987
 

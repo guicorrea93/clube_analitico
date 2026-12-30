@@ -529,14 +529,21 @@ def tabelas_por_clube(tabelas: list, mapa: dict[str, str], rs: list) -> list[tup
     for tb in tabelas:
         if not tb.linhas:
             continue
-        nomes_fase = {x for j in rs if j.fase == tb.fase and (not tb.grupo or j.grupo == tb.grupo) for x in (j.mandante, j.visitante)}
+        # (a classificação final da edição traz clubes de todas as fases: liga pelos nomes de todos os jogos, senão o
+        # "Atlético-TC", que não jogou a última fase, virava o Atlético-MG; MG 1987, RC5-520)
+        nomes_fase = (set() if getattr(tb, "classificacao_final", False) else
+                      {x for j in rs if j.fase == tb.fase and (not tb.grupo or j.grupo == tb.grupo)
+                       for x in (j.mandante, j.visitante)})
         alias = rsssf.casar([r["nome"] for r in tb.linhas], nomes_fase or {x for j in rs for x in (j.mandante, j.visitante)})
         if len(alias) < len(tb.linhas):
             alias.update(rsssf.casar([r["nome"] for r in tb.linhas if r["nome"] not in alias], {x for j in rs for x in (j.mandante, j.visitante)}))
         linhas, nome_id = {}, {}
         for r in tb.linhas:
             nr = alias.get(r["nome"], "")
-            c = mapa.get((nr, tb.fase, tb.grupo)) or mapa.get(nr)
+            # (a tabela final não tem fase própria: o mesmo nome ligado numa fase da edição vem antes do nome solto, que
+            # dava o "Atlético-TC" ao Atlético-MG; MG 1987, RC5-520)
+            c = mapa.get((nr, tb.fase, tb.grupo)) or next((v for k, v in mapa.items() if isinstance(k, tuple) and k[0] == nr),
+                                                          None) or mapa.get(nr)
             if c:
                 linhas[c] = [r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"]]
                 nome_id[r["nome"]] = c
@@ -1210,34 +1217,47 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         # incompleta, não grupos de tamanhos diferentes: MT 1980, PR 1965 e 1983, RS 1996)
         return (len(fases_nivel[a]) == 1 and None not in fases_nivel[a] and len(tamanhos) > 1
                 and all(g for _, g in grupos_nivel[a]))
-    # D-268 (30/12): entre os que pararam no mesmo alcance, os pontos da última fase de liga que todos eles jogaram (o
-    # isento de uma fase não perde por não tê-la jogado: RS 2000, o Internacional, 30 pontos no octogonal, à frente do 15 de
-    # Novembro, 18; RC5-487); os turnos do mesmo alcance somam; sem fase de liga comum, a campanha (D-02 A); D-247 à parte
-    fases_clube: dict[str, set] = defaultdict(set)
+    # D-268 e D-295 (30/12): entre os que pararam no mesmo alcance, só quando há isento (alguém pulou uma fase, ou o grupo
+    # de uma fase, anterior à última que jogou: RS 2000, o Internacional, isento dos grupos da 1ª fase) contam só as fases
+    # que todos jogaram: a última de liga (as da mesma ordem somam) ou, sem liga comum, os jogos de mata-mata comuns
+    # (D-292). Sem isento, a campanha toda (D-02 A, D-295), e os pontos da última fase só para quem chegou à fase
+    # final. O expulso que parou antes não é isento (RO 1975)
+    fases_clube: dict[str, set] = defaultdict(set)   # fases de liga com alcance
     fora_clube: dict[str, set] = defaultdict(set)   # o torneio de rebaixamento de cada clube
+    sinal: dict[str, set] = defaultdict(set)   # (fase, com grupo) das fases com alcance que o clube jogou, sem as de turno
+    jogou: dict[str, set] = defaultdict(set)   # todas as fases com alcance que o clube jogou (o mata-mata da D-292)
     for p in partidas:
-        if p.fase in fases_liga and ordem_fase.get(p.fase, 0) > 0:   # sem o torneio de rebaixamento (fora do alcance)
-            fases_clube[p.mandante].add(p.fase)
-            fases_clube[p.visitante].add(p.fase)
-        elif p.fase in fases_liga:
-            fora_clube[p.mandante].add(p.fase)
-            fora_clube[p.visitante].add(p.fase)
+        o = ordem_fase.get(p.fase, 0)
+        for c in (p.mandante, p.visitante):
+            if p.fase in fases_liga and o > 0:
+                fases_clube[c].add(p.fase)
+            elif p.fase in fases_liga:
+                fora_clube[c].add(p.fase)
+            if o > 0 and "Turno" not in p.fase:   # (sem as fases de dentro de um turno: o mata-mata de turno não é
+                sinal[c].add((p.fase, bool(p.grupo)))   # isenção; AP 2000)
+            if o > 0:
+                jogou[c].add(p.fase)
     nivel: dict = defaultdict(list)
     for c in camp:
         nivel[alcance[c]].append(c)
     fases_comuns: dict = {}
+    rebaix_comum: dict = {}
+    isento: dict = {}
     for a, cs in nivel.items():
-        comuns = set.intersection(*(fases_clube[c] for c in cs))
-        topo_f = max((ordem_fase.get(f, 0) for f in comuns), default=None)
-        # (todas as fases dessa ordem que alguém do nível jogou: os dois turnos somam, e o expulso depois do 1º turno não
-        # sobe por ter jogado menos, D-263: RO 1975, o Ferroviário)
-        todas = set().union(*(fases_clube[c] for c in cs))
-        fases_comuns[a] = {f for f in todas if ordem_fase.get(f, 0) == topo_f} if topo_f is not None else set()
-        # ... e, quando todos do nível jogaram o mesmo torneio de rebaixamento (fora do alcance, jogado depois), ele é a
-        # última fase de liga comum: o rebaixado não fica à frente de quem se salvou (PE 2020, RC5-478)
+        # quando todos do nível jogaram o mesmo torneio de rebaixamento (fora do alcance, jogado depois), ele decide entre
+        # eles: o rebaixado não fica à frente de quem se salvou (PE 2020, RC5-478)
         rebaix = set.intersection(*(fora_clube[c] for c in cs))
-        if rebaix and len(cs) > 1:
-            fases_comuns[a] = rebaix
+        rebaix_comum[a] = rebaix if rebaix and len(cs) > 1 else set()
+        todas = set().union(*(sinal[c] for c in cs))
+        def pulou(c):
+            topo = max((ordem_fase.get(f, 0) for f, _ in sinal[c]), default=0)
+            return any(x not in sinal[c] and ordem_fase.get(x[0], 0) < topo for x in todas)
+        isento[a] = len(cs) > 1 and any(pulou(c) for c in cs)
+        comuns = set.intersection(*(sinal[c] for c in cs))
+        liga = {f for f, _ in comuns if f in fases_liga}
+        topo_f = max((ordem_fase.get(f, 0) for f in liga), default=None)
+        fases_comuns[a] = ({f for f in liga if ordem_fase.get(f, 0) == topo_f} if liga else
+                           set.intersection(*(jogou[c] for c in cs)))
     camp_fases: dict = {}
     def pts_fases(c, fs):
         k = frozenset(fs)
@@ -1245,18 +1265,30 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
             camp_fases[k] = campanha([p for p in partidas if p.fase in fs])
         x = camp_fases[k].get(c)
         return pv * x[1] + x[2] + aj(c, fs) if x else 0
-    # ... quando todos do mesmo alcance caíram numa fase de liga (MA 1974, RS 2000); quem caiu no mata-mata (semifinal,
-    # disputa do 3º lugar) fica como antes: pela campanha (D-02 A; PE 2014, o Salgueiro venceu a disputa do 3º lugar)
-    caiu_em_liga = {a: all(any(p.fase in fases_liga for p in na_ultima[c]) for c in cs) for a, cs in nivel.items()}
-    max_alcance = max(alcance.values(), default=0)
     def ult(c):
-        if por_jogo(alcance[c]):
+        a = alcance[c]
+        if por_jogo(a):
             j = (campanha(na_ultima[c]).get(c) or [0])[0]
             return pts_ultima(c) / j if j else 0
-        if caiu_em_liga[alcance[c]]:
-            fs = fases_comuns[alcance[c]]
-            return pts_fases(c, fs) if fs else pts(c)
+        if rebaix_comum[a]:
+            return pts_fases(c, rebaix_comum[a])
+        if isento[a]:
+            return pts_fases(c, fases_comuns[a]) if fases_comuns[a] else pts(c)
         return pts_ultima(c) if alcance[c] == max_alcance else 0
+    max_alcance = max(alcance.values(), default=0)
+    # a disputa do 3º lugar decide o 3º e o 4º antes de qualquer conta (D-295; RC5-512: MT 2020 Luverdense, PE 2015 Sport)
+    terceiro = quarto = None
+    disputa = [p for p in partidas if re.search(r"(?i)3º lugar|terceiro lugar|third place", p.fase)]
+    lados3 = {x for p in disputa for x in (p.mandante, p.visitante)}
+    if len(lados3) == 2 and not (lados3 & ({campeao, vice} | set(co))):
+        cd = campanha(disputa)
+        a3, b3 = sorted(lados3)
+        pen = next(((p.pen_m, p.pen_v) if p.mandante == a3 else (p.pen_v, p.pen_m)
+                    for p in reversed(disputa) if p.pen_m is not None), (0, 0))
+        va = (pv * cd[a3][1] + cd[a3][2], cd[a3][4] - cd[a3][5], pen[0])
+        vb = (pv * cd[b3][1] + cd[b3][2], cd[b3][4] - cd[b3][5], pen[1])
+        if va != vb:
+            terceiro, quarto = (a3, b3) if va > vb else (b3, a3)
     def desempate_d247(c):   # D-247 A: depois dos pontos por jogo, saldo e gols pró por jogo da fase (ES 1977; RC5-491)
         if not por_jogo(alcance[c]):
             return ()
@@ -1264,8 +1296,10 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         return (-(xu[4] - xu[5]) / xu[0], -xu[4] / xu[0]) if xu[0] else (0, 0)
     def chave(c):
         x = camp[c]
-        return (c != campeao, c not in co, c != vice, -alcance[c], -ult(c), *desempate_d247(c), -pts_nivel(c), -pts(c),
-                -x[1], -(x[4] - x[5]), -x[4], nome(c))
+        # (no empate de campanha, os pontos da última fase do clube desempatam antes das vitórias: MA 1974, o Sampaio, 3
+        # pontos no Third Stage, à frente do Ferroviário, 2; RC5-480)
+        return (c != campeao, c not in co, c != vice, c != terceiro, c != quarto, -alcance[c], -ult(c), *desempate_d247(c),
+                -pts_nivel(c), -pts(c), -pts_ultima(c), -x[1], -(x[4] - x[5]), -x[4], nome(c))
     ordem = sorted(camp, key=chave)
     # o vice calculado (o 2º da tabela) fica pela ordem sem os pontos por jogo (D-262: o vice vem das fontes)
     def chave_vice(c):
@@ -1302,13 +1336,19 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
                 (not vice or topo[1:] == [vice] or co):
             ordem = list(linhas) + [c for c in ordem if c not in linhas]
             fonte = "RSSSF (classificação geral publicada)"
-    # a classificação final que a página publica vale do 3º para baixo também quando o 2º dela não é o vice do pacote (o
-    # vice da final) ou quando faltam clubes nela (D-263 item 4 e D-74; RC5-490: CE 1994 "Overall Table", RO 1975, PI 1961);
-    # campeão, co-campeões e vice ficam em cima, e os clubes que ela não traz vão depois, na ordem calculada
+    # a classificação final que a página publica vale do 3º para baixo também quando o 2º dela não é o vice do pacote ou
+    # quando faltam clubes nela (D-263 item 4 e D-74; RC5-490: CE 1994 "Overall Table", RO 1975, PI 1961), mas só a da
+    # EDIÇÃO (RC5-517 a 519, D-296): depois do último jogo da página (não a tabela de uma fase, nem a do rebaixamento), com
+    # o campeão entre os dois primeiros (não a de soma de pontos, com o campeão em 4º ou 5º) e com todos os nomes ligados
+    # a clubes (senão fica de fora, com aviso). Campeão, co-campeões e vice ficam em cima; os que ela não traz vão depois
     if fonte.startswith("calculada"):
+        ultimo_jogo = max((p.linha or 0 for p in partidas), default=0)
         finais = [(tb, linhas) for tb, linhas, _ in tabs
-                  if getattr(tb, "classificacao_final", False) and len(linhas) >= 0.5 * len(camp)]
-        if finais:
+                  if getattr(tb, "classificacao_final", False) and len(linhas) >= 0.5 * len(camp) and tb.linha > ultimo_jogo
+                  and (campeao in list(linhas)[:2] or any(c in co for c in list(linhas)[:2]))]
+        if finais and len(finais[-1][1]) < len(finais[-1][0].linhas):
+            log.append(f"{ano}: AVISO a classificação final da página tem nome que não liga a clube; fica a ordem calculada")
+        elif finais:
             tb, linhas = finais[-1]
             topo_c = [c for c in ordem if c == campeao or c in co or c == vice]
             ordem = topo_c + [c for c in linhas if c not in topo_c] + [c for c in ordem if c not in topo_c and c not in linhas]

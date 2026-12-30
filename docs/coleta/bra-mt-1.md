@@ -81,13 +81,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1997 | RSSSF | 8 | 62 (0) | 164 | 0 | 2 / 0 | EC Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 6 | 36 (0) | 99 | 0 | 1 / 2 | Sinop | RSSSF (classificação geral publicada) |
 | 1999 | RSSSF | 12 | 112 (0) | 277 | 0 | 0 / 0 | Sinop | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 9 | 99 (0) | 295 | 0 | 0 / 4 | Juventude-MT | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2000 | RSSSF | 9 | 99 (0) | 295 | 0 | 0 / 4 | Juventude-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF | 10 | 83 (0) | 232 | 0 | 0 / 2 | Juventude-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 12 | 54 (8) | 161 | 0 | 0 / 2 | EC Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 12 | 72 (72) | 229 | 0 | 2 / 1 | Cuiabá | RSSSF (classificação geral publicada) |
 | 2004 | RSSSF + ogol | 15 | 142 (140) | 430 | 380 | 0 / 7 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 14 | 115 (115) | 377 | 238 | 2 / 4 | Vila Aurora | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 12 | 116 (115) | 323 | 0 | 3 / 3 | Operário-MT | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2006 | RSSSF + ogol | 12 | 116 (115) | 323 | 0 | 3 / 3 | Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 112 (112) | 321 | 0 | 4 / 4 | Cacerense | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 20 | 150 (150) | 467 | 0 | 9 / 1 | Mixto | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 16 | 135 (135) | 386 | 0 | 2 / 3 | Luverdense | RSSSF (classificação final publicada, do 3º para baixo) |
@@ -104,7 +104,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2020 | RSSSF + ogol | 10 | 61 (61) | 148 | 148 | 9 / 0 | Nova Mutum | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 10 | 60 (60) | 154 | 139 | 1 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 10 | 55 (55) | 137 | 127 | 6 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2023 | RSSSF + ogol | 10 | 55 (55) | 133 | 125 | 2 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 10 | 55 (55) | 133 | 125 | 1 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | ogol | 10 | 57 (57) | 140 | 0 | 0 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | ogol | 9 | 48 (48) | 112 | 0 | 0 / 0 | Primavera AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2026 | RSSSF + ogol | 10 | 53 (53) | 100 | 93 | 4 / 0 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

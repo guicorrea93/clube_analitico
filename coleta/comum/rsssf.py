@@ -89,7 +89,7 @@ class Jogo:
     publico: int | None = None   # quando a página traz ("att: 18.865", 2005)
 
 
-_CLASSIFICACAO_FINAL = re.compile(r"(?i)final\s+(?:division\s+)?(?:standings|table|placings|classification)|classifica[çc][ãa]o\s+"
+_CLASSIFICACAO_FINAL = re.compile(r"(?i)final\s+(?:division\s+)?(?:standings|table|placings|classification)|classifica\S{1,4}o\s+"
                                   r"(?:final|geral)|overall\s+(?:table|standings|classification)")
 
 
@@ -624,6 +624,8 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
     jogos: list[Jogo] = []
     tabelas: list[Tabela] = []
     tab: Tabela | None = None
+    tab_fechada: Tabela | None = None   # a última tabela que acabou, e quantos jogos havia então (RC5-518)
+    jogos_no_fim = 0
     ultimo: Jogo | None = None
     iniciou = False
     ficha = False   # dentro da ficha técnica de um jogo ("First leg (Dec 16, 1989):"): o placar ali repete o jogo
@@ -730,6 +732,7 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
         if tab is not None and (re.match(r"^[-=_\s]+$", s) or re.match(r"^(qualified|relegated|promoted|classificad|rebaixad|eliminad)\w*\.?$", s, re.I)):
             continue   # separador ou marca dentro da tabela: a tabela continua
         if tab is not None and tab.linhas and not linha_tabela(bruta):
+            tab_fechada, jogos_no_fim = tab, len(jogos)   # (pode continuar logo abaixo: RC5-518)
             tab = None   # acabou a tabela
         if s.lower().startswith("about this document"):
             break
@@ -801,6 +804,11 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             continue
         lt = linha_tabela(bruta) if COMECA_COM_POSICAO.match(bruta) or re.match(r"^\s*\d{1,2}[^\d\s]", bruta) else None
         if lt:   # linha de tabela começa com a posição ("1." / "12-"): vale antes de jogo
+            # a tabela que a linha de traços, um nome com número ("9.7 de Setembro") ou uma linha solta partiu: a numeração
+            # segue e nenhum jogo entrou no meio, então é a mesma tabela (GO 2004, MG 1984, RJ 2007; RC5-518)
+            if tab is None and tab_fechada is not None and tab_fechada.linhas and jogos_no_fim == len(jogos) and \
+                    (tab_fechada.fase, tab_fechada.grupo) == (fase, grupo) and lt["pos"] == tab_fechada.linhas[-1]["pos"] + 1:
+                tab = tab_fechada
             if tab is None:
                 tab = Tabela(fase, grupo, "Table", linha=n)
                 # (a linha de cima "Overall Table" / "Final standings" não vira título de fase: marca a tabela; RC5-490)

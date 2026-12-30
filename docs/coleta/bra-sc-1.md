@@ -66,11 +66,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1970 | RSSSF | 15 | 210 (0) | 501 | 0 | 0 / 0 | Ferroviário-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1971 | RSSSF | 13 | 147 (0) | 300 | 0 | 0 / 0 | América-SC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1972 | RSSSF | 10 | 102 (0) | 220 | 0 | 1 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF | 10 | 136 (0) | 276 | 0 | 2 / 2 | Avaí | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1973 | RSSSF | 10 | 136 (0) | 276 | 0 | 2 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF | 12 | 95 (0) | 207 | 158 | 0 / 0 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 13 | 213 (0) | 498 | 0 | 0 / 0 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF | 14 | 208 (0) | 411 | 1 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1977 | RSSSF | 20 | 373 (0) | 839 | 0 | 9 / 5 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1977 | RSSSF | 20 | 373 (0) | 839 | 0 | 7 / 4 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 17 | 347 (0) | 671 | 653 | 4 / 6 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 | RSSSF | 14 | 298 (0) | 619 | 245 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1980 | RSSSF | 15 | 365 (0) | 790 | 4 | 0 / 0 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -90,10 +90,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1994 | RSSSF | 14 | 263 (0) | 701 | 0 | 4 / 2 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 20 | 290 (0) | 804 | 0 | 6 / 2 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 10 | 105 (0) | 267 | 0 | 2 / 4 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 10 | 108 (0) | 312 | 0 | 1 / 2 | Avaí | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1997 | RSSSF | 10 | 108 (0) | 312 | 0 | 1 / 2 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 10 | 115 (0) | 282 | 2 | 2 / 2 | Criciúma | RSSSF (classificação geral publicada) |
 | 1999 | RSSSF | 12 | 164 (0) | 529 | 0 | 2 / 3 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2000 | RSSSF | 12 | 138 (0) | 397 | 0 | 1 / 2 | Joinville | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2000 | RSSSF | 12 | 138 (0) | 397 | 0 | 1 / 2 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 13 | 162 (104) | 489 | 0 | 1 / 4 | Joinville | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 16 | 126 (90) | 398 | 0 | 1 / 6 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 12 | 66 (66) | 218 | 195 | 1 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -2061,8 +2061,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Primeira fase: Marcílio Dias -6 ponto(s) (tabela da página: 2 pontos com 2 V e 2 E; punição ou bônus)
 - Primeira fase: Avaí -6 ponto(s) (tabela da página: 1 pontos com 1 V e 4 E; punição ou bônus)
 - Segunda fase: Joinville -4 ponto(s) (tabela da página: 19 pontos com 7 V e 2 E; punição ou bônus)
-- "Os dois últimos são rebaixad" na página, mas Metropolitano joga a edição seguinte: não marcado
-- "Os dois últimos são rebaixad" na página, mas Criciúma joga a edição seguinte: não marcado
+- "Os dois últimos são rebaixad" na página, mas Avaí joga a edição seguinte: não marcado
+- rebaixados pela regra escrita na página (os últimos da classificação final): Marcílio Dias
 
 ### 2016
 

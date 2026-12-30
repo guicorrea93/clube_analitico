@@ -94,7 +94,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1993 | RSSSF | 12 | 294 (0) | 704 | 4 | 7 / 2 | Campinense | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1994 | RSSSF | 12 | 234 (0) | 492 | 0 | 5 / 5 | Sousa | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF | 12 | 156 (0) | 410 | 0 | 4 / 5 | Santa Cruz-PB | RSSSF (classificação geral publicada) |
-| 1996 | RSSSF | 13 | 162 (0) | 403 | 0 | 2 / 2 | Santa Cruz-PB | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1996 | RSSSF | 13 | 162 (0) | 403 | 0 | 2 / 2 | Santa Cruz-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 15 | 204 (0) | 481 | 0 | 7 / 2 | Confiança-PB | RSSSF (classificação geral publicada) |
 | 1998 | RSSSF | 12 | 216 (0) | 562 | 0 | 0 / 4 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1999 | RSSSF | 16 | 232 (0) | 664 | 0 | 2 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -106,7 +106,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF + ogol | 8 | 68 (68) | 230 | 230 | 2 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 9 | 86 (86) | 246 | 0 | 1 / 2 | Treze | RSSSF (classificação geral publicada) |
 | 2007 | RSSSF + ogol | 10 | 104 (104) | 356 | 0 | 1 / 2 | Nacional-PB | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 10 | 104 (104) | 322 | 0 | 1 / 2 | Campinense | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2008 | RSSSF + ogol | 10 | 104 (104) | 322 | 0 | 1 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 8 | 70 (70) | 188 | 0 | 3 / 0 | Sousa | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 102 (102) | 294 | 0 | 3 / 0 | Treze | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 96 (96) | 302 | 292 | 1 / 1 | Treze | RSSSF (classificação geral publicada) |

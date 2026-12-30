@@ -89,16 +89,16 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1985 | RSSSF + ogol | 14 | 182 (182) | 364 | 0 | 2 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF + ogol | 14 | 194 (194) | 425 | 0 | 2 / 2 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF + ogol | 14 | 237 (237) | 457 | 0 | 1 / 6 | Grêmio | RSSSF (classificação geral publicada) |
-| 1988 | RSSSF + ogol | 14 | 183 (127) | 349 | 5 | 3 / 5 | Grêmio | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1988 | RSSSF + ogol | 14 | 183 (127) | 349 | 5 | 3 / 5 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF + ogol | 14 | 189 (133) | 392 | 0 | 0 / 18 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF + ogol | 14 | 197 (195) | 404 | 0 | 1 / 7 | Grêmio | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1990 | RSSSF + ogol | 14 | 197 (195) | 404 | 0 | 1 / 6 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF + ogol | 20 | 217 (217) | 449 | 0 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF + ogol | 22 | 257 (257) | 541 | 0 | 2 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1993 | RSSSF + ogol | 24 | 335 (335) | 713 | 0 | 7 / 6 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1993 | RSSSF + ogol | 24 | 335 (335) | 713 | 0 | 6 / 5 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF + ogol | 23 | 506 (506) | 1062 | 0 | 0 / 1 | Internacional | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF + ogol | 24 | 320 (30) | 770 | 0 | 1 / 6 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF + ogol | 27 | 217 (117) | 542 | 0 | 4 / 10 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 28 | 275 (245) | 820 | 0 | 4 / 3 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 28 | 275 (245) | 820 | 0 | 5 / 2 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 27 | 189 (189) | 487 | 0 | 6 / 1 | Juventude | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 30 | 226 (225) | 582 | 0 | 11 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 17 | 142 (142) | 410 | 0 | 4 / 3 | Caxias | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -108,7 +108,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2004 | RSSSF + ogol | 18 | 222 (222) | 624 | 624 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 18 | 116 (116) | 318 | 318 | 5 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 18 | 116 (116) | 337 | 0 | 6 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 18 | 152 (152) | 428 | 0 | 5 / 2 | Grêmio | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2007 | RSSSF + ogol | 18 | 152 (152) | 428 | 0 | 3 / 2 | Grêmio | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2008 | RSSSF + ogol | 16 | 126 (126) | 376 | 0 | 4 / 0 | Internacional | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2009 | RSSSF + ogol | 16 | 134 (134) | 407 | 404 | 3 / 2 | Internacional | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 16 | 136 (136) | 450 | 0 | 4 / 2 | Grêmio | RSSSF (classificação geral publicada) |
@@ -1775,7 +1775,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — QUADRANGULAR SECOND STAGE STANDINGS / -: Pelotas tabela [5, 3, 1, 1, 1, 0] jogos [26, 9, 8, 9, 25, 28] — a tabela conta 5 jogos e as fontes trazem 26
 - tabela publicada x jogos — QUADRANGULAR SECOND STAGE STANDINGS / -: Aimoré tabela [3, 2, 0, 1, 0, 3] jogos [30, 7, 14, 9, 15, 23] — a tabela conta 3 jogos e as fontes trazem 30
 - tabela publicada x jogos — Fase final / -: Caxias tabela [13, 8, 5, 0, 0, 17] jogos [29, 12, 8, 9, 35, 31] — a tabela conta 13 jogos e as fontes trazem 29
-- tabela publicada x jogos — Fase final / -: Inter de Santa Maria tabela [13, 6, 4, 3, 0, 19] jogos [27, 6, 8, 13, 22, 33] — a tabela conta 13 jogos e as fontes trazem 27
+- tabela publicada x jogos — Fase final / -: Internacional tabela [13, 6, 4, 3, 0, 19] jogos [26, 14, 7, 5, 40, 18] — a tabela conta 13 jogos e as fontes trazem 26
 - tabela publicada x jogos — Fase final / -: Esportivo-RS tabela [20, 13, 4, 3, 2, 4] jogos [27, 10, 10, 7, 26, 17] — a tabela conta 20 jogos e as fontes trazem 27
 - tabela publicada x jogos — Torneio de rebaixamento / -: Novo Hamburgo tabela [22, 14, 4, 4, 4, 1] jogos [27, 7, 10, 10, 26, 26] — a tabela conta 22 jogos e as fontes trazem 27
 - tabela publicada x jogos — Torneio de rebaixamento / -: Santa Cruz-RS tabela [21, 14, 4, 3, 4, 2] jogos [27, 8, 11, 8, 23, 33] — a tabela conta 21 jogos e as fontes trazem 27
@@ -1925,9 +1925,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — CLASSIFICAÇÂO PRIMEIRA FASE / -: Santa Cruz-RS tabela [21, 9, 5, 7, 24, 20] jogos [28, 9, 7, 12, 27, 31] — a tabela conta 21 jogos e as fontes trazem 28
 - tabela publicada x jogos — CLASSIFICAÇÂO PRIMEIRA FASE / -: Guarany-RS tabela [21, 8, 5, 8, 25, 26] jogos [22, 8, 6, 8, 26, 27] — a tabela conta 21 jogos e as fontes trazem 22
 - tabela publicada x jogos — CLASSIFICAÇÂO PRIMEIRA FASE / -: Grêmio Santanense tabela [21, 8, 5, 8, 23, 22] jogos [21, 8, 5, 8, 23, 23] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Segunda fase / -: Ypiranga-RS tabela [6, 3, 1, 2, 6, 6] jogos [6, 3, 2, 1, 5, 4] — placar diverge entre RSSSF e ogol em Lajeadense x Ypiranga-RS (0-0 x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
-- tabela publicada x jogos — Segunda fase / -: Lajeadense tabela [6, 3, 1, 2, 5, 3] jogos [41, 16, 12, 13, 47, 39] — a tabela conta 6 jogos e as fontes trazem 41
-- tabela publicada x jogos — Segunda fase / -: Passo Fundo tabela [6, 0, 3, 3, 5, 8] jogos [27, 7, 10, 10, 30, 37] — a tabela conta 6 jogos e as fontes trazem 27
+- tabela publicada x jogos — Segunda fase / CLASSIFICAÇÃO GRUPO C: Ypiranga-RS tabela [6, 3, 1, 2, 6, 6] jogos [6, 3, 2, 1, 5, 4] — placar diverge entre RSSSF e ogol em Lajeadense x Ypiranga-RS (0-0 x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Segunda fase / CLASSIFICAÇÃO GRUPO C: Lajeadense tabela [6, 3, 1, 2, 5, 3] jogos [6, 2, 2, 2, 4, 3] — placar diverge entre RSSSF e ogol em Lajeadense x Ypiranga-RS (0-0 x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
+- tabela publicada x jogos — Segunda fase / CLASSIFICAÇÃO GRUPO C: Passo Fundo tabela [6, 0, 3, 3, 5, 8] jogos [6, 0, 3, 3, 4, 7] — placar diverge entre RSSSF e ogol em Ypiranga-RS x Passo Fundo (1-0 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: Inter de Santa Maria tabela [14, 1, 9, 4, 3, 8] jogos [14, 1, 8, 5, 3, 10] — placar diverge entre RSSSF e ogol em Inter de Santa Maria x Guarany-RS (0-2 x 0-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: Guarany-RS tabela [14, 1, 7, 6, 6, 14] jogos [14, 2, 7, 5, 7, 12] — placar diverge entre RSSSF e ogol em Grêmio Santanense x Guarany-RS (0-0 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Fase final / -: Grêmio Santanense tabela [14, 3, 2, 9, 13, 21] jogos [14, 2, 3, 9, 11, 20] — placar diverge entre RSSSF e ogol em Grêmio Santanense x Guarany-RS (0-0 x 2-1) e nenhuma das versões fecha com a tabela; fica a RSSSF
@@ -2510,7 +2510,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1997
 
-- tabela publicada x jogos — Primeira fase / Grupo A: Grêmio tabela [13, 2, 4, 7, 8, 26] jogos [13, 9, 3, 1, 31, 9] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo 1: Novo Hamburgo tabela [12, 2, 3, 7, 10, 18] jogos [12, 2, 3, 7, 10, 19] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Primeira fase / Grupo 1: 14 de Julho tabela [12, 1, 3, 8, 8, 29] jogos [12, 1, 3, 8, 8, 28] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Torneio de rebaixamento / -: GA Guarany tabela [10, 3, 3, 4, 16, 16] jogos [9, 2, 3, 4, 13, 15] — a tabela conta 10 jogos e as fontes trazem 9
@@ -2648,7 +2647,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - datas_corrigidas.csv: 15 de Novembro x São Luiz achado pelo confronto e o placar (data no pacote 2007-04-04, na linha 2007-03-04) -> 2007-04-04
 - datas_corrigidas.csv: Esportivo-RS x São José-RS achado pelo confronto e o placar (data no pacote 2007-04-04, na linha 2007-03-04) -> 2007-04-04
 - 8 datas corrigidas (datas_corrigidas.csv; ex.: Canoas x Gaúcho 2007-03-04 -> 2007-03-03, Futebol Nacional (clube com 2 jogos no mesmo dia; RC5-100))
-- regra de rebaixamento por grupo na página ("os dois últimos de cada grupo são rebaixad"), sem as tabelas dos grupos: não aplicada
 
 ### 2008
 

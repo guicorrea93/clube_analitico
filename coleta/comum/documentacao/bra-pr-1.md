@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 194 tabelas fecham com os jogos e 191 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 190 tabelas fecham com os jogos e 188 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1915, 1916, 1918, 1919, 1921, 1922, 1923, 1925, 1927, 1929, 1931, 1934, 1938, 1940, 1941, 1942, 1945, 1946, 1948, 1950, 1951, 1953, 1954, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1968, 1969, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1989, 1990, 1991, 1992, 1993, 1995, 1997, 1998, 2000, 2004, 2007, 2010, 2011, 2012, 2013, 2015, 2022, 2024, 2026.
 - Temporadas sem tabela para conferir: 1917, 1924, 1930, 1935, 1955, 1970, 1980, 1994, 1996.
 - Temporadas com menos jogos do que o ogol: 2014 (92 de 94).
@@ -197,7 +197,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2018 a 2019: pontos corridos + mata-mata + 2 grupos + mata-mata
 - 2020 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (67); Final (58); Segunda fase (54); 1º Turno (38); 2º Turno (38); Semifinal (31); Fase final (21); Quartas de final (11); Terceira fase (11); Fase única (9); Torneio de rebaixamento (7); 3º Turno (5); Primeira fase - Final (4); 2º Turno - Final (3); Fase regional (2); Desempate da vaga (2); 1º Turno - Semifinal (2); 1º Turno - Final (2); 2º Turno - Semifinal (2); Fase preliminar (1); Desempate do 7º lugar (1); Desempate do 2º turno (1); Desempate do rebaixamento (1); 4º Turno (1); Segunda fase - Desempate (1); Repescagem (1); Desempate do ponto extra (1); Desempate da vaga em 1982 (1); Torneio extra (1); Quarta fase (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (66); Final (58); Segunda fase (54); 1º Turno (38); 2º Turno (38); Semifinal (31); Fase final (21); Quartas de final (11); Terceira fase (11); Fase única (9); Torneio de rebaixamento (7); 3º Turno (5); Primeira fase - Final (4); 2º Turno - Final (3); Fase regional (2); Desempate da vaga (2); 1º Turno - Semifinal (2); 1º Turno - Final (2); 2º Turno - Semifinal (2); Fase preliminar (1); Desempate do 7º lugar (1); Desempate do 2º turno (1); Desempate do rebaixamento (1); 4º Turno (1); Segunda fase - Desempate (1); Repescagem (1); Desempate do ponto extra (1); Desempate da vaga em 1982 (1); Torneio extra (1); Quarta fase (1).
 
 **Observações das edições:**
 
@@ -244,7 +244,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1976: Colorado-PR 1
 - 1979: Coritiba 1
 - 1979: Colorado-PR 2
-- 1979: Matsubara 2
 - 1983: Athletico-PR 1
 - 1983: Coritiba 1
 - 1983: Londrina 1
@@ -255,15 +254,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1987: Athletico-PR 1
 - 1990: Coritiba 2
 - 1990: Grêmio Maringá 1
-- 1992: Coritiba 1
 - 1992: Athletico-PR 1
+- 1992: Coritiba 1
 - 1992: Pato Branco -5
 - 1993: Paraná 1
 - 1993: Matsubara 1
 - 1993: Cascavel 1
 - 1993: Coritiba 1
-- 1993: Paranavaí -5
 - 1993: Goioerê -1
+- 1993: Paranavaí -5
 - 1997: Athletico-PR 2
 - 1997: Coritiba 1
 - 1997: Iguaçu -5
@@ -311,7 +310,7 @@ Registradas nos módulos de `coleta/bra-pr-1/`; cada uma também aparece no rela
 - **1959:** EXTRA TOURNAMENT FOR 7TH PLACE → Desempate do 7º lugar
 - **1963:** TURNO NORTE VELHO - SETENTRIÃO → 1º Turno|Norte Velho; RETURNO NORTE VELHO - SETENTRIÃO → 2º Turno|Norte Velho; TURNO NORTE NOVO → 1º Turno|Norte Novo; RETURNO NORTE NOVO → 2º Turno|Norte Novo; TURNO ZONA SUL → 1º Turno|Zona Sul; RETURNO ZONA SUL → 2º Turno|Zona Sul; FINAL SEGUNDO TURNO → 2º Turno - Final; FINAL ZONA SUL → Primeira fase - Final|Zona Sul; FINAL ESTADUAL → Fase final
 - **1964:** Jogos desempates do 2º turno → Desempate do 2º turno
-- **1965:** JOGOS DESEMPATE → Desempate; JOGOS DESEMPATE PARA REBAIXAMENTO → Desempate do rebaixamento
+- **1965:** First Stage → Segunda fase; JOGOS DESEMPATE → Desempate; JOGOS DESEMPATE PARA REBAIXAMENTO → Desempate do rebaixamento
 - **1966:** FISRT STAGE → Primeira fase
 - **1973:** 3. Turno → 3º Turno; 4. Turno → 4º Turno
 - **1977:** First Phase → Primeira fase|Grupo A; Non-qualified teams disputed the Repescagem → Primeira fase|Grupo B; Main Group - First Stage → Segunda fase|; First Stage Decision → Segunda fase - Desempate; Main Group - Second Stage → Segunda fase|; Southern Zone - First Stage → Repescagem|Zona Sul; Southern Zone - Second Stage → Repescagem|Zona Sul; Southern Zone Decision → Repescagem|Zona Sul; Northern Zone - First Stage → Repescagem|Zona Norte; Northern Zone - Second Stage → Repescagem|Zona Norte; Repescagem Decision → Repescagem; Final Phase - First Stage → Fase final; Final Phase - Second Stage → Fase final

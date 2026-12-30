@@ -94,7 +94,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1993 | RSSSF | 5 | 33 (0) | 86 | 0 | 0 / 0 | Independência | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 8 | 11 (0) | 25 | 0 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 8 | 38 (0) | 107 | 0 | 5 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF | 8 | 47 (0) | 150 | 0 | 3 / 1 | Juventus-AC | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1996 | RSSSF | 8 | 47 (0) | 150 | 0 | 3 / 1 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 6 | 32 (0) | 133 | 0 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 6 | 33 (0) | 91 | 0 | 3 / 0 | Independência | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 6 | 32 (0) | 121 | 0 | 2 / 0 | Vasco da Gama-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

@@ -414,7 +414,10 @@ FASE_ANO: dict[str, dict[str, str]] = {
              "FINAL SEGUNDO TURNO": "2º Turno - Final", "FINAL ZONA SUL": "Primeira fase - Final|Zona Sul",
              "FINAL ESTADUAL": "Fase final"},
     "1964": {"Jogos desempates do 2º turno": "Desempate do 2º turno"},
-    "1965": {"JOGOS DESEMPATE": "Desempate", "JOGOS DESEMPATE PARA REBAIXAMENTO": "Desempate do rebaixamento"},
+    # 1965: o "First Stage" é o 1º turno da Zona Norte (o 2º é o "Second Stage" sem grupo), na mesma fase da Zona Sul: a
+    # Zona Sul parecia isenta da 1ª fase e a Zona Norte entrava na conta só com o 2º turno (RC5-511)
+    "1965": {"First Stage": "Segunda fase", "JOGOS DESEMPATE": "Desempate",
+             "JOGOS DESEMPATE PARA REBAIXAMENTO": "Desempate do rebaixamento"},
     "1966": {"FISRT STAGE": "Primeira fase"},
     "1973": {"3. Turno": "3º Turno", "4. Turno": "4º Turno"},
     "1977": {"First Phase": "Primeira fase|Grupo A", "Non-qualified teams disputed the Repescagem": "Primeira fase|Grupo B",

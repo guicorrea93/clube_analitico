@@ -9,8 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 30/12/2026 (parecer de 30/12: parte 3, os baixos; seção 6, "Parecer de 30/12, parte 3").
-Antes: 30/12/2026 (parecer de 30/12, parte 2). Antes: 30/12/2026 (parecer de 30/12, parte 1). Antes: 30/12/2026 (parte 3 do 2º parecer de 29/12, os baixos). Antes: 30/12/2026 (parte 2, os médios). Antes: 30/12/2026 (parte 1, D-263 e os altos). Antes: 29/12/2026 (parte C: código e cadastro comuns, RC5-380, BRAMG1-009 e BRC-001; seção 6, "Parte C"). Antes: 29/12/2026 (parte B: o parecer de 29/12 e o resto do recado de 26/12; seção 6, "Parte B"). Antes:
+Última atualização: 30/12/2026 (2º parecer de 30/12: parte 1, os altos e a D-295/D-296; seção 6, "2º parecer de
+30/12, parte 1"). Antes: 30/12/2026 (parecer de 30/12, parte 3). Antes: 30/12/2026 (parecer de 30/12, parte 2). Antes: 30/12/2026 (parecer de 30/12, parte 1). Antes: 30/12/2026 (parte 3 do 2º parecer de 29/12, os baixos). Antes: 30/12/2026 (parte 2, os médios). Antes: 30/12/2026 (parte 1, D-263 e os altos). Antes: 29/12/2026 (parte C: código e cadastro comuns, RC5-380, BRAMG1-009 e BRC-001; seção 6, "Parte C"). Antes: 29/12/2026 (parte B: o parecer de 29/12 e o resto do recado de 26/12; seção 6, "Parte B"). Antes:
 29/12/2026 (parte A do resto do recado de 26/12: datas, D-245, D-246; e RC5-360 e 367 do parecer de 29/12;
 seção 6, "Datas do recado de 26/12"). Antes: 29/12/2026 (recado da revisão de 26/12, 2º, D-254: RC5-269, 270, 273 e 241; seção 6, "Consertos que estão no
 ar"). Antes: 26/12/2026 (médios e baixos da revisão de 23/12, lote 4: AC, ES, TO e AP, com as D-179, D-190, D-191,
@@ -1434,6 +1434,15 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
 - **Fases:** PE 2020, SE 2017 (FASE_ANO), MG 1956 (os stages são turnos).
 - **Sem prova (D-266):** os 20 autores de duas leituras. **Pergunta:** ES 1977, grupo dos perdedores.
 - **Conferências (scratchpad d263):** terceiros.py, ids_site.py (contra o site), cv.py e ids_head.py (contra o HEAD).
+
+**2º parecer de 30/12, parte 1 (30/12)**
+- **Tabela final da página:** só a da edição (depois do último jogo, campeão entre os dois primeiros, todos os nomes
+  ligados); o leitor junta a tabela partida (traços, linha solta) quando a numeração segue.
+- **Ordem (D-295):** D-268 só com isento (fase de liga ou grupo pulado antes da última; sem as fases de turno); sem
+  isento, a campanha (pontos da última fase só para a fase final e como desempate); disputa do 3º lugar decide o 3º.
+- **Terceiros contra o site de hoje:** d263/terceiros.py (f0a64d701 nas ligas recarregadas).
+- **Falta:** parte 2 (RC5-505 a 507, RC5-429 pelo FN, D-294 ES 1977, seção "Fechados por falta de prova"), parte 3
+  (RC5-508, 509, 515, 516).
 
 ## 7. Decisões do Guilherme já tomadas
 

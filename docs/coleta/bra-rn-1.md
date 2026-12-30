@@ -73,7 +73,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1971 | RSSSF | 8 | 57 (0) | 158 | 0 | 3 / 1 | ABC | RSSSF (classificação geral publicada) |
 | 1972 | RSSSF | 7 | 44 (0) | 113 | 0 | 2 / 1 | ABC | RSSSF (classificação geral publicada) |
 | 1973 | RSSSF | 7 | 33 (0) | 99 | 0 | 2 / 2 | ABC | RSSSF (classificação geral publicada) |
-| 1974 | RSSSF | 8 | 55 (0) | 140 | 0 | 7 / 1 | América-RN | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1974 | RSSSF | 8 | 55 (0) | 140 | 0 | 7 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 8 | 49 (0) | 148 | 0 | 8 / 0 | América-RN | RSSSF (classificação geral publicada) |
 | 1976 | RSSSF | 10 | 81 (0) | 209 | 0 | 7 / 2 | ABC | RSSSF (classificação geral publicada) |
 | 1977 | RSSSF | 11 | 84 (0) | 217 | 0 | 2 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -103,12 +103,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2001 | RSSSF + ogol | 10 | 95 (95) | 279 | 0 | 0 / 2 | Coríntians-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 10 | 94 (94) | 271 | 0 | 2 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 48 (48) | 150 | 0 | 2 / 2 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 14 | 98 (98) | 304 | 291 | 2 / 1 | Potiguar | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2004 | RSSSF + ogol | 14 | 98 (98) | 304 | 291 | 2 / 1 | Potiguar | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 12 | 74 (74) | 235 | 219 | 3 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 12 | 80 (77) | 215 | 202 | 1 / 0 | Baraúnas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 80 (80) | 219 | 214 | 1 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 12 | 81 (81) | 231 | 0 | 2 / 2 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 11 | 89 (89) | 255 | 211 | 3 / 0 | ASSU | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2009 | RSSSF + ogol | 11 | 89 (89) | 255 | 211 | 3 / 0 | ASSU | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 10 | 94 (94) | 276 | 0 | 3 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 94 (94) | 232 | 0 | 3 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 10 | 100 (100) | 239 | 2 | 2 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -875,7 +875,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2004
 
-- tabela publicada x jogos — Final / -: Potiguar tabela [12, 3, 2, 7, 21, 36] jogos [18, 9, 7, 2, 37, 18] — a tabela conta 12 jogos e as fontes trazem 18
 - tabela publicada x jogos — Final / -: Coríntians-RN tabela [16, 7, 3, 6, 27, 11] jogos [16, 7, 3, 6, 27, 22] — placar diverge entre RSSSF e ogol em América-RN x Coríntians-RN (5-0 x 3-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - tabela publicada x jogos — Final / -: ASSU tabela [14, 7, 2, 5, 24, 27] jogos [14, 7, 2, 5, 23, 27] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Final / -: Caicó tabela [14, 4, 6, 4, 17, 15] jogos [14, 4, 6, 4, 17, 14] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada

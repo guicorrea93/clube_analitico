@@ -110,7 +110,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2001 | RSSSF + ogol | 10 | 102 (102) | 317 | 0 | 1 / 2 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 10 | 151 (151) | 490 | 476 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 96 (95) | 300 | 7 | 2 / 1 | Fortaleza | RSSSF (classificação geral publicada) |
-| 2004 | RSSSF + ogol | 10 | 102 (102) | 312 | 304 | 2 / 1 | Fortaleza | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2004 | RSSSF + ogol | 10 | 102 (102) | 312 | 304 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 10 | 102 (102) | 303 | 298 | 3 / 0 | Fortaleza | RSSSF (classificação geral publicada) |
 | 2006 | RSSSF + ogol | 10 | 96 (96) | 313 | 0 | 1 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 10 | 96 (96) | 324 | 0 | 1 / 1 | Fortaleza | RSSSF (classificação geral publicada) |
@@ -119,7 +119,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2010 | RSSSF + ogol | 12 | 142 (142) | 432 | 0 | 0 / 3 | Fortaleza | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 12 | 140 (140) | 456 | 0 | 1 / 3 | Ceará | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 12 | 138 (140) | 407 | 0 | 0 / 1 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 11 | 134 (134) | 358 | 151 | 1 / 2 | Ceará | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2013 | RSSSF + ogol | 11 | 134 (134) | 358 | 151 | 1 / 2 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 11 | 108 (108) | 319 | 319 | 2 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 10 | 76 (76) | 222 | 222 | 7 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 10 | 76 (76) | 186 | 185 | 5 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1449,6 +1449,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - placar diferente no ogol, num jogo a mais de 7 dias — Atlético Cearense x Quixadá (RSSSF 4-1, ogol 1-0, 2004-03-04); fica o da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético Cearense 1-0 Maranguape: RSSSF 2004-03-04, ogol 2004-03-17; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Atlético Cearense 4-1 Quixadá: RSSSF 2004-03-17, ogol 2004-03-04; fica a da RSSSF
+- AVISO a classificação final da página tem nome que não liga a clube; fica a ordem calculada
 
 ### 2005
 

@@ -109,14 +109,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2001 | RSSSF + ogol | 14 | 120 (120) | 363 | 0 | 1 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 14 | 107 (107) | 289 | 0 | 2 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 14 | 81 (81) | 259 | 204 | 3 / 1 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 14 | 101 (102) | 303 | 267 | 4 / 0 | Remo | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2004 | RSSSF + ogol | 14 | 101 (102) | 303 | 267 | 4 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 14 | 103 (103) | 297 | 191 | 4 / 3 | Paysandu | RSSSF (classificação geral publicada) |
 | 2006 | RSSSF + ogol | 14 | 105 (104) | 319 | 208 | 1 / 4 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 14 | 143 (143) | 368 | 172 | 4 / 0 | Remo | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 13 | 134 (134) | 418 | 0 | 2 / 2 | Remo | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2009 | RSSSF + ogol | 14 | 111 (111) | 356 | 190 | 3 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF | 14 | 111 (0) | 342 | 296 | 4 / 0 | Paysandu | RSSSF (classificação final publicada, do 3º para baixo) |
-| 2011 | RSSSF + ogol | 14 | 98 (98) | 325 | 63 | 4 / 0 | Independente Tucuruí | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2010 | RSSSF | 14 | 111 (0) | 342 | 296 | 4 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 14 | 98 (98) | 325 | 63 | 4 / 0 | Independente Tucuruí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 14 | 98 (98) | 269 | 0 | 4 / 0 | Cametá | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 12 | 85 (85) | 260 | 28 | 2 / 2 | Paysandu | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2014 | RSSSF + ogol | 14 | 98 (98) | 273 | 273 | 3 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1395,6 +1395,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 - fase preliminar com o ano da temporada no ogol em 15 jogos (ex.: Vênus-PA x Sport Belém, 2003-12-21); fica a data da RSSSF
 - 1 jogo(s) repetido(s) tirado(s) (o mesmo jogo duas vezes)
+- AVISO a classificação final da página tem nome que não liga a clube; fica a ordem calculada
 
 ### 2005
 

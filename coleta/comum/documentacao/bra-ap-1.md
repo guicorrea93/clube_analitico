@@ -217,8 +217,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1998: São Paulo-AP -3
 - 2002: Ypiranga-AP 2
 - 2002: Independente-AP 2
-- 2002: São Paulo-AP 1
 - 2002: Cristal 1
+- 2002: São Paulo-AP 1
 - 2002: Aliança-AP 1
 
 ## 7. Correções e decisões (com o motivo)

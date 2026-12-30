@@ -390,6 +390,9 @@ _POR_PAGINA: list[tuple[str, list]] = [
     ("rs1985.htm", [(r"^(PELOTAS 0-0 CAXIAS) (AIMORÉ 0-0 SANTA CRUZ)[ \t]*$", r"\1\n\2", "dois jogos na mesma linha")]),
     ("rs2011.htm", [(r"^(INTERNACIONAL \(RS\) 1-1 GRÊMIO \(RS\)) \(2\)[ \t]*$", r"\1  [pen 4-2]", "os pênaltis da final do 2º turno"),
                     (r"(?m)^Pk: Inter 4-2[ \t]*\n", "", "os pênaltis da final do 2º turno, longe do jogo")]),
+    # 1997: "13.Grêmio (Santana/Livr.) ... Relegated to Group B" é o Grêmio Santanense ("Gremio SL" nos jogos); o leitor tirava
+    # o parêntese e o rebaixamento ia para o Grêmio, o vice (RC5-521)
+    ("rs1997.htm", [(r"Gr\S{1,2}mio \(Santana/Livr\.\)", "Gremio SL", "o Grêmio de Santana do Livramento na tabela")]),
 ]
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)

@@ -711,7 +711,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1988,Primeira fase,,12,Esportivo,Esportivo-RS,13,0,9,4,5,9,9,https://rsssfbrasil.com/tablesr/rs1988.htm
 1988,Primeira fase,,13,Brasil,Brasil de Pelotas,13,1,6,6,7,16,8,https://rsssfbrasil.com/tablesr/rs1988.htm
 1988,Primeira fase,,14,Lajeadense,Lajeadense,13,1,4,8,6,13,6,https://rsssfbrasil.com/tablesr/rs1988.htm
-1988,Primeira fase,,1,Inter SM,Inter de Santa Maria,14,8,2,4,14,8,20,https://rsssfbrasil.com/tablesr/rs1988.htm
+1988,Primeira fase,,1,Inter SM,,14,8,2,4,14,8,20,https://rsssfbrasil.com/tablesr/rs1988.htm
 1988,Primeira fase,,2,Esportivo,Esportivo-RS,14,7,5,2,18,12,19,https://rsssfbrasil.com/tablesr/rs1988.htm
 1988,Primeira fase,,3,Aimoré,Aimoré,14,6,3,5,17,19,17,https://rsssfbrasil.com/tablesr/rs1988.htm
 1988,Primeira fase,,4,Passo Fundo,Passo Fundo,14,6,4,4,15,12,16,https://rsssfbrasil.com/tablesr/rs1988.htm
@@ -747,7 +747,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1989,QUADRANGULAR SECOND STAGE STANDINGS,,3,Pelotas,Pelotas,5,3,1,1,1,0,3,https://rsssfbrasil.com/tablesr/rs1989.htm
 1989,QUADRANGULAR SECOND STAGE STANDINGS,,4,Aimoré,Aimoré,3,2,0,1,0,3,1,https://rsssfbrasil.com/tablesr/rs1989.htm
 1989,Fase final,,1,Caxias,Caxias,13,8,5,0,0,17,28,https://rsssfbrasil.com/tablesr/rs1989.htm
-1989,Fase final,,3,Inter,Inter de Santa Maria,13,6,4,3,0,19,27,https://rsssfbrasil.com/tablesr/rs1989.htm
+1989,Fase final,,3,Inter,Internacional,13,6,4,3,0,19,27,https://rsssfbrasil.com/tablesr/rs1989.htm
 1989,Fase final,,8,Esportivo,Esportivo-RS,20,13,4,3,2,4,15,https://rsssfbrasil.com/tablesr/rs1989.htm
 1989,Torneio de rebaixamento,,3,Novo Hamburgo,Novo Hamburgo,22,14,4,4,4,1,14,https://rsssfbrasil.com/tablesr/rs1989.htm
 1989,Torneio de rebaixamento,,5,Santa Cruz,Santa Cruz-RS,21,14,4,3,4,2,13,https://rsssfbrasil.com/tablesr/rs1989.htm
@@ -873,10 +873,10 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1993,Segunda fase,CLASSIFICAÇÃO GRUPO B,2,Juventude,Juventude,6,2,3,1,7,6,7,https://rsssfbrasil.com/tablesr/rs1993.htm
 1993,Segunda fase,CLASSIFICAÇÃO GRUPO B,3,Esportivo,Esportivo-RS,6,1,4,1,4,10,6,https://rsssfbrasil.com/tablesr/rs1993.htm
 1993,Segunda fase,CLASSIFICAÇÃO GRUPO B,4,Guarany/GA,GA Guarany,6,0,4,2,5,7,4,https://rsssfbrasil.com/tablesr/rs1993.htm
-1993,Segunda fase,,1,Internacional/SM,Inter de Santa Maria,6,3,1,2,7,6,7,https://rsssfbrasil.com/tablesr/rs1993.htm
-1993,Segunda fase,,2,Ypiranga,Ypiranga-RS,6,3,1,2,6,6,7,https://rsssfbrasil.com/tablesr/rs1993.htm
-1993,Segunda fase,,3,Lajeadense,Lajeadense,6,3,1,2,5,3,7,https://rsssfbrasil.com/tablesr/rs1993.htm
-1993,Segunda fase,,4,Passo Fundo,Passo Fundo,6,0,3,3,5,8,3,https://rsssfbrasil.com/tablesr/rs1993.htm
+1993,Segunda fase,CLASSIFICAÇÃO GRUPO C,1,Internacional/SM,Inter de Santa Maria,6,3,1,2,7,6,7,https://rsssfbrasil.com/tablesr/rs1993.htm
+1993,Segunda fase,CLASSIFICAÇÃO GRUPO C,2,Ypiranga,Ypiranga-RS,6,3,1,2,6,6,7,https://rsssfbrasil.com/tablesr/rs1993.htm
+1993,Segunda fase,CLASSIFICAÇÃO GRUPO C,3,Lajeadense,Lajeadense,6,3,1,2,5,3,7,https://rsssfbrasil.com/tablesr/rs1993.htm
+1993,Segunda fase,CLASSIFICAÇÃO GRUPO C,4,Passo Fundo,Passo Fundo,6,0,3,3,5,8,3,https://rsssfbrasil.com/tablesr/rs1993.htm
 1993,Segunda fase,,1,Internacional/PA,Internacional,6,5,0,1,17,4,10,https://rsssfbrasil.com/tablesr/rs1993.htm
 1993,Segunda fase,,2,Grêmio/SL,Grêmio Santanense,6,2,2,2,8,13,6,https://rsssfbrasil.com/tablesr/rs1993.htm
 1993,Segunda fase,,4,Santa Cruz,Santa Cruz-RS,6,1,1,4,3,8,3,https://rsssfbrasil.com/tablesr/rs1993.htm
@@ -1045,7 +1045,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1997,Primeira fase,Grupo A,10,Ypiranga,Ypiranga-RS,13,4,5,4,21,20,17,https://rsssfbrasil.com/tablesr/rs1997.htm
 1997,Primeira fase,Grupo A,11,São Luiz,São Luiz,13,5,1,7,16,16,16,https://rsssfbrasil.com/tablesr/rs1997.htm
 1997,Primeira fase,Grupo A,12,Santo Angelo,Santo Ângelo,13,3,1,9,14,26,10,https://rsssfbrasil.com/tablesr/rs1997.htm
-1997,Primeira fase,Grupo A,13,Grêmio,Grêmio,13,2,4,7,8,26,10,https://rsssfbrasil.com/tablesr/rs1997.htm
+1997,Primeira fase,Grupo A,13,Gremio SL,Grêmio Santanense,13,2,4,7,8,26,10,https://rsssfbrasil.com/tablesr/rs1997.htm
 1997,Primeira fase,Grupo A,14,Esportivo,Esportivo-RS,13,1,5,7,12,25,7,https://rsssfbrasil.com/tablesr/rs1997.htm
 1997,Primeira fase,Grupo 1,1,XV de Novembro,15 de Novembro,12,7,5,0,26,9,26,https://rsssfbrasil.com/tablesr/rs1997.htm
 1997,Primeira fase,Grupo 1,2,Taquariense,Taquariense,12,6,3,3,18,17,21,https://rsssfbrasil.com/tablesr/rs1997.htm
@@ -1069,7 +1069,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1997,Primeira fase,Grupo I,5,Santa Cruz,Santa Cruz-RS,8,0,1,7,4,24,1,https://rsssfbrasil.com/tablesr/rs1997.htm
 1997,Primeira fase,Grupo II,1,Internacional,Internacional,8,5,2,1,17,5,17,https://rsssfbrasil.com/tablesr/rs1997.htm
 1997,Primeira fase,Grupo II,2,Brasil,,8,4,1,3,11,10,14,https://rsssfbrasil.com/tablesr/rs1997.htm
-1997,Primeira fase,Grupo II,3,Guarani,Guarani V. Aires,8,4,1,3,15,15,13,https://rsssfbrasil.com/tablesr/rs1997.htm
+1997,Primeira fase,Grupo II,3,Guarani,,8,4,1,3,15,15,13,https://rsssfbrasil.com/tablesr/rs1997.htm
 1997,Primeira fase,Grupo II,4,Juventude,Juventude,8,4,1,3,14,15,13,https://rsssfbrasil.com/tablesr/rs1997.htm
 1997,Primeira fase,Grupo II,5,Brasil,,8,0,1,7,11,23,1,https://rsssfbrasil.com/tablesr/rs1997.htm
 1997,Torneio de rebaixamento,,1,Palmeirense,Palmeirense,10,5,3,2,23,19,18,https://rsssfbrasil.com/tablesr/rs1997.htm
@@ -1355,14 +1355,14 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2007,Primeira fase,,7,Santa Cruz,Santa Cruz-RS,16,4,7,5,22,20,19,https://rsssfbrasil.com/tablesr/rs2007.htm
 2007,Primeira fase,,8,Glória,Glória,16,2,4,10,18,26,10,https://rsssfbrasil.com/tablesr/rs2007.htm
 2007,Primeira fase,,9,Gaúcho,Gaúcho,16,1,4,11,9,36,7,https://rsssfbrasil.com/tablesr/rs2007.htm
-2007,Primeira fase,,1,Grêmio,Grêmio,16,13,1,2,41,12,40,https://rsssfbrasil.com/tablesr/rs2007.htm
-2007,Primeira fase,,2,Esportivo,Esportivo-RS,16,7,4,5,20,20,25,https://rsssfbrasil.com/tablesr/rs2007.htm
-2007,Primeira fase,,3,Caxias,Caxias,16,7,3,6,21,17,24,https://rsssfbrasil.com/tablesr/rs2007.htm
+2007,Primeira fase,Grupo 2,1,Grêmio,Grêmio,16,13,1,2,41,12,40,https://rsssfbrasil.com/tablesr/rs2007.htm
+2007,Primeira fase,Grupo 2,2,Esportivo,Esportivo-RS,16,7,4,5,20,20,25,https://rsssfbrasil.com/tablesr/rs2007.htm
+2007,Primeira fase,Grupo 2,3,Caxias,Caxias,16,7,3,6,21,17,24,https://rsssfbrasil.com/tablesr/rs2007.htm
 2007,Primeira fase,Grupo 2,4,Brasil,Brasil de Pelotas,16,5,6,5,23,26,21,https://rsssfbrasil.com/tablesr/rs2007.htm
-2007,Primeira fase,,6,São José/PoA,São José-RS,16,5,4,7,18,17,19,https://rsssfbrasil.com/tablesr/rs2007.htm
-2007,Primeira fase,,7,São Luiz,São Luiz,16,4,5,7,26,33,17,https://rsssfbrasil.com/tablesr/rs2007.htm
-2007,Primeira fase,,8,Guarani/VA,Guarani V. Aires,16,4,5,7,20,29,17,https://rsssfbrasil.com/tablesr/rs2007.htm
-2007,Primeira fase,,9,São José/CS,Grêmio São José,16,4,3,9,17,29,15,https://rsssfbrasil.com/tablesr/rs2007.htm
+2007,Primeira fase,Grupo 2,6,São José/PoA,São José-RS,16,5,4,7,18,17,19,https://rsssfbrasil.com/tablesr/rs2007.htm
+2007,Primeira fase,Grupo 2,7,São Luiz,São Luiz,16,4,5,7,26,33,17,https://rsssfbrasil.com/tablesr/rs2007.htm
+2007,Primeira fase,Grupo 2,8,Guarani/VA,Guarani V. Aires,16,4,5,7,20,29,17,https://rsssfbrasil.com/tablesr/rs2007.htm
+2007,Primeira fase,Grupo 2,9,São José/CS,Grêmio São José,16,4,3,9,17,29,15,https://rsssfbrasil.com/tablesr/rs2007.htm
 2007,Fase final,,1,Grêmio,Grêmio,20,15,2,3,52,19,47,https://rsssfbrasil.com/tablesr/rs2007.htm
 2007,Fase final,,2,Juventude,Juventude,20,11,3,6,35,25,36,https://rsssfbrasil.com/tablesr/rs2007.htm
 2007,Fase final,,3,Veranópolis,Veranópolis,19,9,4,6,35,26,31,https://rsssfbrasil.com/tablesr/rs2007.htm

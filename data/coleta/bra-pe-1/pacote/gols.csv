@@ -1084,18 +1084,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0131,Salgueiro,Ranieri,60,,normal,RSSSF
 2014-0132,Central,Erivelton,15,,normal,RSSSF
 2014-0132,Santa Cruz,Betinho,68,,normal,RSSSF
-2014-0133,Salgueiro,Kanu,7,,normal,RSSSF
-2014-0133,Santa Cruz,Betinho,71,,normal,RSSSF
-2014-0134,Santa Cruz,Léo Gamalho,79,,normal,RSSSF
-2014-0134,Salgueiro,Kanu,44,,normal,RSSSF
-2014-0134,Salgueiro,Fabrício Ceará,87,,normal,RSSSF
-2014-0135,Salgueiro,Everton,24,,normal,RSSSF
-2014-0135,Salgueiro,Kanu,82,,normal,RSSSF
-2014-0136,Santa Cruz,Léo Gamalho,57,,penalti,RSSSF
-2014-0136,Santa Cruz,Léo Gamalho,85,,normal,RSSSF
-2014-0136,Santa Cruz,Renatinho,77,,normal,RSSSF
-2014-0137,Náutico,Vinícius,68,,normal,RSSSF
-2014-0138,Sport,Leonardo,86,,normal,RSSSF
+2014-0133,Salgueiro,Everton,24,,normal,RSSSF
+2014-0133,Salgueiro,Kanu,82,,normal,RSSSF
+2014-0134,Santa Cruz,Léo Gamalho,57,,penalti,RSSSF
+2014-0134,Santa Cruz,Léo Gamalho,85,,normal,RSSSF
+2014-0134,Santa Cruz,Renatinho,77,,normal,RSSSF
+2014-0135,Náutico,Vinícius,68,,normal,RSSSF
+2014-0136,Sport,Leonardo,86,,normal,RSSSF
+2014-0137,Salgueiro,Kanu,7,,normal,RSSSF
+2014-0137,Santa Cruz,Betinho,71,,normal,RSSSF
+2014-0138,Santa Cruz,Léo Gamalho,79,,normal,RSSSF
+2014-0138,Salgueiro,Kanu,44,,normal,RSSSF
+2014-0138,Salgueiro,Fabrício Ceará,87,,normal,RSSSF
 2014-0139,Sport,Patric,64,,normal,RSSSF
 2014-0139,Sport,Neto Baiano,84,,normal,RSSSF
 2014-0140,Sport,Durval,76,,normal,RSSSF
@@ -1375,21 +1375,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0116,Serra Talhada,Diogo,12,,normal,RSSSF
 2015-0116,Serra Talhada,Jessuí,90,,penalti,RSSSF
 2015-0116,Central,Roberto Pitio,31,,normal,RSSSF
-2015-0117,Sport,Elber,30,,normal,RSSSF
-2015-0117,Sport,Diego Souza,36,,normal,RSSSF
-2015-0117,Sport,Diego Souza,37,,normal,RSSSF
-2015-0117,Sport,Felipe Azevedo,57,,normal,RSSSF
-2015-0117,Sport,Joelinton,70,,normal,RSSSF
-2015-0119,Santa Cruz,Betinho,45,1,normal,RSSSF
-2015-0119,Santa Cruz,Betinho,90,2,normal,RSSSF
-2015-0119,Santa Cruz,Alemão,81,,normal,RSSSF
-2015-0119,Santa Cruz,Alemão,89,,normal,RSSSF
-2015-0120,Salgueiro,Rogério Paraíba,76,,penalti,RSSSF
-2015-0120,Salgueiro,Rogério Paraíba,90,3,penalti,RSSSF
-2015-0121,Sport,Diego Souza,32,,normal,RSSSF
-2015-0121,Salgueiro,Valdeir,87,,normal,RSSSF
-2015-0122,Santa Cruz,Emerson Santos,5,,normal,RSSSF
-2015-0122,Santa Cruz,Anderson Aquino,89,,normal,RSSSF
+2015-0117,Santa Cruz,Betinho,45,1,normal,RSSSF
+2015-0117,Santa Cruz,Betinho,90,2,normal,RSSSF
+2015-0117,Santa Cruz,Alemão,81,,normal,RSSSF
+2015-0117,Santa Cruz,Alemão,89,,normal,RSSSF
+2015-0118,Salgueiro,Rogério Paraíba,76,,penalti,RSSSF
+2015-0118,Salgueiro,Rogério Paraíba,90,3,penalti,RSSSF
+2015-0119,Sport,Diego Souza,32,,normal,RSSSF
+2015-0119,Salgueiro,Valdeir,87,,normal,RSSSF
+2015-0120,Santa Cruz,Emerson Santos,5,,normal,RSSSF
+2015-0120,Santa Cruz,Anderson Aquino,89,,normal,RSSSF
+2015-0121,Sport,Elber,30,,normal,RSSSF
+2015-0121,Sport,Diego Souza,36,,normal,RSSSF
+2015-0121,Sport,Diego Souza,37,,normal,RSSSF
+2015-0121,Sport,Felipe Azevedo,57,,normal,RSSSF
+2015-0121,Sport,Joelinton,70,,normal,RSSSF
 2015-0124,Santa Cruz,Anderson Aquino,69,,normal,RSSSF
 2017-0001,Flamengo-PE,Alef,45,,normal,RSSSF
 2017-0001,Flamengo-PE,Jader,80,,normal,RSSSF
@@ -1583,21 +1583,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0087,Santa Cruz,Éverton Santos,51,,normal,RSSSF
 2017-0087,Náutico,Erick,18,,normal,RSSSF
 2017-0087,Náutico,Dudu,75,,normal,RSSSF
-2017-0088,Náutico,Alison,77,,normal,RSSSF
-2017-0088,Santa Cruz,André Luis,44,,normal,RSSSF
-2017-0088,Santa Cruz,Roberto,60,,normal,RSSSF
-2017-0089,Santa Cruz,Éverton Santos,45,1,normal,RSSSF
-2017-0089,Náutico,Anselmo,83,,normal,RSSSF
-2017-0090,Santa Cruz,Anderson Salles,57,,penalti,RSSSF
-2017-0091,Sport,Diego Souza,51,,normal,RSSSF
-2017-0091,Sport,Juninho,89,,normal,RSSSF
-2017-0091,Sport,Juninho,90,1,normal,RSSSF
-2017-0091,Náutico,Marco Antônio,44,,falta,RSSSF
-2017-0091,Náutico,Anselmo,64,,normal,RSSSF
-2017-0092,Salgueiro,Rodolfo Potiguar,66,,normal,RSSSF
-2017-0092,Salgueiro,Jean Carlos,70,,normal,RSSSF
-2017-0093,Náutico,Giovanni,31,,normal,RSSSF
-2017-0093,Sport,Matheus Ferraz,34,,normal,RSSSF
+2017-0088,Santa Cruz,Anderson Salles,57,,penalti,RSSSF
+2017-0089,Sport,Diego Souza,51,,normal,RSSSF
+2017-0089,Sport,Juninho,89,,normal,RSSSF
+2017-0089,Sport,Juninho,90,1,normal,RSSSF
+2017-0089,Náutico,Marco Antônio,44,,falta,RSSSF
+2017-0089,Náutico,Anselmo,64,,normal,RSSSF
+2017-0090,Salgueiro,Rodolfo Potiguar,66,,normal,RSSSF
+2017-0090,Salgueiro,Jean Carlos,70,,normal,RSSSF
+2017-0091,Náutico,Giovanni,31,,normal,RSSSF
+2017-0091,Sport,Matheus Ferraz,34,,normal,RSSSF
+2017-0092,Náutico,Alison,77,,normal,RSSSF
+2017-0092,Santa Cruz,André Luis,44,,normal,RSSSF
+2017-0092,Santa Cruz,Roberto,60,,normal,RSSSF
+2017-0093,Santa Cruz,Éverton Santos,45,1,normal,RSSSF
+2017-0093,Náutico,Anselmo,83,,normal,RSSSF
 2017-0094,Sport,André,27,,normal,RSSSF
 2017-0094,Salgueiro,Jean Carlos,90,11,normal,RSSSF
 2017-0095,Sport,Éverton Felipe,81,,normal,RSSSF
@@ -1729,15 +1729,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0058,Sport,Anselmo,42,,normal,RSSSF
 2018-0058,Sport,Anselmo,70,,normal,RSSSF
 2018-0059,Náutico,Júnior Timbó,67,,penalti,RSSSF
-2018-0060,Sport,Pablo Pardal,53,,normal,RSSSF
-2018-0060,Sport,Pablo Pardal,78,,normal,RSSSF
-2018-0060,Sport,Léo Ortiz,74,,normal,RSSSF
-2018-0061,Central,Leandro Costa,58,,normal,RSSSF
-2018-0062,Náutico,Luiz Eduardo,40,,contra,RSSSF
-2018-0062,Náutico,Ortigoza,63,,normal,RSSSF
-2018-0062,Náutico,Maurício,90,,contra,RSSSF
-2018-0062,Salgueiro,Dadá Belmonte,23,,penalti,RSSSF
-2018-0062,Salgueiro,Maurício,90,2,normal,RSSSF
+2018-0060,Central,Leandro Costa,58,,normal,RSSSF
+2018-0061,Náutico,Luiz Eduardo,40,,contra,RSSSF
+2018-0061,Náutico,Ortigoza,63,,normal,RSSSF
+2018-0061,Náutico,Maurício,90,,contra,RSSSF
+2018-0061,Salgueiro,Dadá Belmonte,23,,penalti,RSSSF
+2018-0061,Salgueiro,Maurício,90,2,normal,RSSSF
+2018-0062,Sport,Pablo Pardal,53,,normal,RSSSF
+2018-0062,Sport,Pablo Pardal,78,,normal,RSSSF
+2018-0062,Sport,Léo Ortiz,74,,normal,RSSSF
 2018-0064,Náutico,Ortigoza,43,,normal,RSSSF
 2018-0064,Náutico,Jobson,57,,normal,RSSSF
 2018-0064,Central,Leandro Costa,71,,penalti,RSSSF
@@ -1872,17 +1872,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0048,Sport,Ezequiel,82,,normal,RSSSF
 2019-0049,Santa Cruz,Allan Dias,65,,normal,RSSSF
 2019-0049,Afogados da Ingazeira,Rodrigo,44,,normal,RSSSF
-2019-0050,Salgueiro,Tarcísio,33,,normal,RSSSF
-2019-0050,Salgueiro,Muller Fernandes,34,,normal,RSSSF
-2019-0050,Afogados da Ingazeira,Diego Ceará,17,,normal,RSSSF
-2019-0050,Afogados da Ingazeira,Madson,35,,normal,RSSSF
-2019-0050,Afogados da Ingazeira,Grafite,86,,normal,RSSSF
-2019-0051,Náutico,Luiz Henrique,42,,normal,RSSSF
-2019-0051,Náutico,Assis,84,,normal,RSSSF
-2019-0052,Sport,Hernane,19,,normal,RSSSF
-2019-0052,Sport,Hernane,53,,normal,RSSSF
-2019-0052,Sport,Ronaldo,90,,falta,RSSSF
-2019-0052,Salgueiro,Igor João,71,,normal,RSSSF
+2019-0050,Náutico,Luiz Henrique,42,,normal,RSSSF
+2019-0050,Náutico,Assis,84,,normal,RSSSF
+2019-0051,Sport,Hernane,19,,normal,RSSSF
+2019-0051,Sport,Hernane,53,,normal,RSSSF
+2019-0051,Sport,Ronaldo,90,,falta,RSSSF
+2019-0051,Salgueiro,Igor João,71,,normal,RSSSF
+2019-0052,Salgueiro,Tarcísio,33,,normal,RSSSF
+2019-0052,Salgueiro,Muller Fernandes,34,,normal,RSSSF
+2019-0052,Afogados da Ingazeira,Diego Ceará,17,,normal,RSSSF
+2019-0052,Afogados da Ingazeira,Madson,35,,normal,RSSSF
+2019-0052,Afogados da Ingazeira,Grafite,86,,normal,RSSSF
 2019-0053,Sport,Ezequiel,80,,normal,RSSSF
 2019-0054,Sport,Guilherme,18,,penalti,RSSSF
 2019-0054,Náutico,Diego Silva,39,,normal,RSSSF

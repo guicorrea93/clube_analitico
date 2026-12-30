@@ -93,9 +93,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1982 | RSSSF | 8 | 99 (0) | 143 | 0 | 4 / 4 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 8 | 110 (0) | 195 | 0 | 1 / 1 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF | 8 | 98 (0) | 174 | 0 | 6 / 1 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF | 8 | 72 (0) | 131 | 0 | 0 / 5 | Rio Branco-ES | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1985 | RSSSF | 8 | 72 (0) | 131 | 0 | 0 / 5 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 8 | 69 (0) | 135 | 0 | 5 / 0 | Desportiva-ES | RSSSF (classificação geral publicada) |
-| 1987 | RSSSF | 8 | 92 (0) | 164 | 0 | 5 / 1 | Guarapari | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1987 | RSSSF | 8 | 92 (0) | 164 | 0 | 5 / 1 | Guarapari | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 10 | 52 (0) | 113 | 0 | 1 / 2 | Ibiraçu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 10 | 99 (0) | 203 | 0 | 0 / 0 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF | 10 | 88 (0) | 192 | 2 | 0 / 0 | Colatina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -107,15 +107,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1996 | RSSSF | 12 | 110 (0) | 272 | 0 | 4 / 5 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 12 | 138 (0) | 338 | 0 | 0 / 3 | Linhares EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 11 | 122 (0) | 267 | 0 | 3 / 0 | Linhares EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF | 12 | 144 (0) | 325 | 0 | 4 / 0 | Serra | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1999 | RSSSF | 12 | 144 (0) | 325 | 0 | 4 / 0 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 12 | 148 (0) | 400 | 0 | 3 / 2 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2001 | RSSSF | 10 | 102 (0) | 283 | 70 | 1 / 7 | Alegrense | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2001 | RSSSF | 10 | 102 (0) | 283 | 70 | 1 / 7 | Alegrense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF | 10 | 96 (0) | 247 | 227 | 0 / 1 | Alegrense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF | 10 | 102 (0) | 283 | 279 | 2 / 2 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF | 9 | 72 (0) | 223 | 184 | 1 / 2 | Serra | RSSSF (classificação geral publicada) |
 | 2005 | RSSSF | 9 | 78 (0) | 268 | 252 | 3 / 0 | Serra | RSSSF (classificação geral publicada) |
 | 2006 | RSSSF + ogol | 10 | 51 (51) | 160 | 148 | 4 / 1 | Vitória-ES | RSSSF (classificação final publicada, do 3º para baixo) |
-| 2007 | RSSSF + ogol | 10 | 51 (51) | 132 | 128 | 2 / 3 | Linhares FC | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2007 | RSSSF + ogol | 10 | 51 (51) | 132 | 128 | 2 / 3 | Linhares FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 10 | 96 (96) | 291 | 0 | 2 / 0 | Serra | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2009 | RSSSF + ogol | 10 | 96 (96) | 283 | 0 | 0 / 2 | São Mateus | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 96 (96) | 308 | 308 | 2 / 0 | Rio Branco-ES | RSSSF (classificação geral publicada) |

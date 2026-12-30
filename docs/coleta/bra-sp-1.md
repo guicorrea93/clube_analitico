@@ -139,7 +139,7 @@ como na RSSSF.
 | 1994 | RSSSF + ogol | 16 | 240 (240) | 637 | 0 | 0 / 1 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF + ogol | 17 | 266 (266) | 645 | 0 | 3 / 0 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF + ogol | 16 | 240 (240) | 734 | 0 | 3 / 0 | Palmeiras | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF + ogol | 16 | 190 (190) | 611 | 0 | 4 / 3 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 16 | 190 (190) | 611 | 0 | 5 / 2 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 16 | 138 (126) | 480 | 0 | 5 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 16 | 174 (174) | 589 | 3 | 4 / 1 | Corinthians | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 17 | 171 (170) | 535 | 15 | 9 / 0 | São Paulo | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
@@ -757,7 +757,6 @@ como na RSSSF.
 - tabela publicada x jogos — Fase final / -: São Paulo tabela [18, 13, 4, 1, 56, 21] jogos [19, 13, 4, 2, 58, 24] — a tabela conta 18 jogos e as fontes trazem 19
 - tabela publicada x jogos — Fase final / -: Juventus-SP tabela [18, 4, 3, 11, 24, 38] jogos [18, 4, 3, 11, 23, 38] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Fase final / -: São Paulo tabela [36, 25, 5, 6, 114, 46] jogos [36, 25, 5, 6, 114, 48] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- tabela publicada x jogos — Fase final / -: Portuguesa tabela [31, 9, 5, 17, 56, 66] jogos [35, 15, 7, 13, 60, 55] — a tabela conta 31 jogos e as fontes trazem 35
 - tabela publicada x jogos — Fase final / -: São Bento de SCS tabela [35, 9, 10, 16, 57, 65] jogos [35, 9, 10, 16, 59, 65] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - jogo anulado fica de fora (1): Taubaté 2-2 Corinthians — 21/11/1956: a tabela da própria página dá 18 jogos ao Taubaté e ao Corinthians, o que só fecha sem ele; o ogol e o FN só têm o 0-2 de 23/12 (achado QS-013)
 - placar corrigido pelo ogol — São Paulo x Juventus-SP (1956-11-22): RSSSF 3-2, ogol 3-1; fica o do ogol, que fecha com a tabela publicada
@@ -1781,8 +1780,6 @@ como na RSSSF.
 - tabela publicada x jogos — Primeira fase / Grupo 1: Santos tabela [23, 13, 7, 3, 45, 23] jogos [26, 14, 7, 5, 52, 28] — a tabela conta 23 jogos e as fontes trazem 26
 - tabela publicada x jogos — Primeira fase / Grupo 2: Corinthians tabela [23, 13, 6, 4, 51, 28] jogos [26, 15, 7, 4, 58, 32] — a tabela conta 23 jogos e as fontes trazem 26
 - tabela publicada x jogos — Primeira fase / Grupo 2: São Paulo tabela [23, 10, 10, 3, 50, 26] jogos [26, 12, 11, 3, 56, 28] — a tabela conta 23 jogos e as fontes trazem 26
-- tabela publicada x jogos — Primeira fase / Grupo 2: Inter Limeira tabela [23, 7, 8, 8, 35, 37] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Terceira fase / Grupo 2: Inter Limeira tabela [23, 7, 8, 8, 35, 37] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Inter Limeira
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Poruguesa Sant
 - Inter Limeira — clube que o ogol não tem; entra só pela RSSSF

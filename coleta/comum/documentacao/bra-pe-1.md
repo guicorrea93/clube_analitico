@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 231 tabelas fecham com os jogos e 95 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 229 tabelas fecham com os jogos e 95 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1921, 1923, 1924, 1925, 1926, 1929, 1937, 1940, 1941, 1944, 1946, 1950, 1952, 1953, 1954, 1955, 1961, 1964, 1968, 1971, 1972, 1975, 1977, 1978, 1979, 1980, 1981, 1983, 1985, 1986, 1989, 1994, 1999, 2003, 2004, 2008, 2012, 2013, 2016, 2021, 2022.
 - Temporadas sem tabela para conferir: 1974, 1976, 1982, 1984, 1987, 1990, 1991, 1992, 1993, 1996, 1997, 1998.
 - Temporadas com menos jogos do que o ogol: nenhuma.
@@ -188,7 +188,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2016: 2 grupos + pontos corridos + mata-mata
 - 2017 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Final (64); 1º Turno (53); 2º Turno (52); Primeira fase (36); Segunda fase (28); Fase única (22); 1º Turno - Segunda fase (19); 3º Turno (18); Desempate (17); 2º Turno - Segunda fase (17); Semifinal (15); 1º Turno - Final (13); 2º Turno - Final (11); Terceira fase (10); 3º Turno - Final (8); Fase final (7); Quarta fase (7); 3º Turno - Segunda fase (7); Fase preliminar (5); 1º Turno - Desempate (5); Torneio de rebaixamento (5); Quartas de final (5); 2º Turno - Segunda fase - Desempate (4); 2º Turno - Desempate (3); Repescagem (3); Primeira fase - Final (2); 1º Turno - Segunda fase - Desempate (2); 1º Turno - Segunda fase - Final (2); 4º Turno (1); 5º Turno (1); Quinta fase (1); Sexta fase (1); 3º Turno - Terceira fase (1); 3º Turno - Desempate (1); 3º Turno - Fase final (1); 1º Turno - Semifinal (1); 1º Turno - Segunda fase - Semifinal (1); 2º Turno - Segunda fase - Final (1); Segunda fase - Desempate (1); Terceira fase - Desempate (1).
+**Fases que aparecem** (número de temporadas): Final (64); 1º Turno (53); 2º Turno (52); Primeira fase (36); Segunda fase (28); Fase única (22); 1º Turno - Segunda fase (19); 3º Turno (18); Desempate (17); 2º Turno - Segunda fase (17); Semifinal (15); 1º Turno - Final (13); 2º Turno - Final (11); Terceira fase (10); 3º Turno - Final (8); Fase final (7); 3º Turno - Segunda fase (7); Fase preliminar (5); 1º Turno - Desempate (5); Torneio de rebaixamento (5); Disputa do 3º lugar (5); Quartas de final (5); 2º Turno - Segunda fase - Desempate (4); 2º Turno - Desempate (3); Repescagem (3); Quarta fase (2); Primeira fase - Final (2); 1º Turno - Segunda fase - Desempate (2); 1º Turno - Segunda fase - Final (2); 4º Turno (1); 5º Turno (1); Quinta fase (1); Sexta fase (1); 3º Turno - Terceira fase (1); 3º Turno - Desempate (1); 3º Turno - Fase final (1); 1º Turno - Semifinal (1); 1º Turno - Segunda fase - Semifinal (1); 2º Turno - Segunda fase - Final (1); Segunda fase - Desempate (1); Terceira fase - Desempate (1).
 
 **Observações das edições:**
 

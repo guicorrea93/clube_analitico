@@ -38,7 +38,7 @@ Guaratinguetá em 2016 e Luverdense em 2019, que não jogaram a D).
 | 1987 Azul |  | 24 | 92 (0) | 160 | 0 | 7 / 0 | Americano-RJ | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1987 Branco |  | 24 | 92 (0) | 193 | 0 | 7 / 0 | Operário-MS | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF + ogol | 43 | 202 (202) | 414 | 36 | 19 / 1 | União São João | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF + ogol | 30 | 74 (74) | 143 | 40 | 7 / 0 | Atlético-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF + ogol | 30 | 74 (74) | 143 | 40 | 6 / 0 | Atlético-GO | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF + ogol | 31 | 122 (122) | 254 | 25 | 5 / 4 | Tuna Luso | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF + ogol | 41 | 178 (178) | 397 | 0 | 11 / 1 | GE Novorizontino | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF + ogol | 107 | 384 (384) | 863 | 0 | 32 / 2 | XV de Piracicaba | calculada (fase alcançada, pontos, vitórias, saldo, gols pró) |
