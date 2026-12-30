@@ -14,6 +14,9 @@
 - D-228: os jogos dos torneios em que a página só dá o intervalo ficam sem data, com a nota "data entre X e Y"
   (INTERVALO; nos do zuqiuziliao, o intervalo do título da página).
 - 1963: o 11º e o 12º (Shanghai e Bayi, sem ordem entre os dois) entram sem os números (COLOCADOS).
+- Bloco de regras comuns de 30/12/2026 (D-74, D-263): a classificação é a numeração da página; o time que a página
+  numera na fase final sem a ter jogado (1973 Hubei 8º, 1977 Tianjin 6º, "did not participate") entra na posição da
+  página, sem os números (COLOCADOS).
 - Tabelas publicadas: todas as do campeonato (grupos das cidades-sede, grupos finais e de colocação), com o título.
 - Revisão de 26/12/2026 (parecer 2): rebaixados (REBAIXADO, RC5-301; NOTA_LINHA), pódio e 2 placares de 1953 (PODIO e
   JOGO_CORRIGE, D-249), o jogo dado de 1993 (RC5-304), 1993 começando em 1992 (ANO_INICIO), pontos 3-2-1 em 1957 e
@@ -65,7 +68,17 @@ COLOCADOS = {
              (12, "August 1st", "11º ou 12º, sem ordem entre os dois (RSSSF chinahist: \"Shanghai and August 1st considered "
                                 "to have finished 11th and 12th\"; zuqiuziliao 1963a: \"上海队、八一队名次均保留在前12名以内\"); "
                                 "jogou a fase final sem concorrer à colocação")],
+    # bloco de regras comuns (30/12/2026; D-74, D-263): a página numera na fase final o time classificado que não a
+    # jogou ("8.Hubei did not participate"; "6.Tianjin did not participate"); a linha não tem números e ficava fora,
+    # deixando o buraco na classificação: entra na posição da página
+    "1973": [(8, "Hubei", "8º pela classificação da RSSSF (chinahist, Final Round: \"8.Hubei did not participate\"): "
+                          "classificado para a fase final pelo grupo de Wuhan, não a jogou")],
+    "1977": [(6, "Tianjin", "6º pela classificação da RSSSF (chinahist, Final Round, Championship Group: \"6.Tianjin did "
+                            "not participate\"): classificado para o grupo do título pelo Group 1 das semifinais, não "
+                            "o jogou")],
 }
+# a fonte da linha de COLOCADOS (1963 tem a frase também no zuqiuziliao)
+COLOCADOS_FONTE = {"1963": "RSSSF (chinahist) e zuqiuziliao (Web Archive)"}
 TEXTO = {
     "1951": "times de região e de indústria (Nordeste, Leste, Norte, Centro-Sul, Noroeste, Sudoeste, Exército e "
             "Ferrovias), em Tianjin, num turno só",
@@ -280,9 +293,9 @@ def edicao_hist(of: dict) -> dict:
                          "observacao": "; ".join(o for o in (x.get("obs") or "", nota,
                                                             "desistiu" if x.get("desistiu") else "", cai,
                                                             NOTA_LINHA.get((tp, x["clube"]), "")) if o)})
-    for pos, nome, nota in COLOCADOS.get(tp, []):   # colocação sem tabela (1963: o 11º e o 12º)
+    for pos, nome, nota in COLOCADOS.get(tp, []):   # colocação sem tabela (1963: o 11º e o 12º; 1973 e 1977)
         r["clf"].append({"posicao": pos, "clube": _c(nome, tp), "situacao": "", "ajuste_pontos": "",
-                         "fonte": f"RSSSF ({fonte_id}) e zuqiuziliao (Web Archive)", "observacao": nota})
+                         "fonte": COLOCADOS_FONTE.get(tp, f"RSSSF ({fonte_id})"), "observacao": nota})
     r["clf"].sort(key=lambda x: x["posicao"])
     if not r["clf"] and tp == "1953":   # o pódio da Wikipédia
         for pos, c in enumerate((of["campeao"], of.get("vice"), of.get("terceiro")), 1):
