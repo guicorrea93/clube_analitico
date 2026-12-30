@@ -2927,7 +2927,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0151,1997,Primeira fase,,26,1997-11-29,,Frontera Rivera,Basáñez,2,3,,,,,,,RSSSF,rsssf:uru97:639,,
 1997-0152,1997,Primeira fase,,26,1997-11-29,,Villa Española,Colón de Montevideo,3,0,,,,,,,RSSSF,rsssf:uru97:640,,
 1997-0153,1997,Primeira fase,,26,1997-11-29,,Fénix,Sud América,1,2,,,,,,,RSSSF,rsssf:uru97:641,,
-1997-0154,1997,Primeira fase,,26,1997-11-29,,Juventud de Las Piedras,Deportivo Maldonado,1,0,,,,,,,RSSSF,rsssf:uru97:642,,Nov 26
+1997-0154,1997,Primeira fase,,26,1997-11-26,,Juventud de Las Piedras,Deportivo Maldonado,1,0,,,,,,,RSSSF,rsssf:uru97:642,,
 1997-0155,1997,Primeira fase,,26,1997-11-29,,Salus,Miramar Misiones,1,0,,,,,,,RSSSF,rsssf:uru97:643,,
 1997-0156,1997,Primeira fase,,26,1997-11-29,,Bella Vista,Central Español,2,2,,,,,,,RSSSF,rsssf:uru97:644,,
 1997-0157,1997,Desempate do acesso,,,1997-12-07,,Progreso,Rentistas,2,2,,,,,,,RSSSF,rsssf:uru97:670,,
@@ -3282,7 +3282,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0017,2010/11,Primeira fase,,3,2010-10-23,,Plaza Colonia,Huracán de Paso de la Arena,3,1,,,,,,,RSSSF,rsssf:uru2011:925,,
 2010-11-0018,2010/11,Primeira fase,,3,2010-10-24,,Atenas de San Carlos,Sud América,3,1,,,,,,,RSSSF,rsssf:uru2011:929,,
 2010-11-0019,2010/11,Primeira fase,,4,2010-10-30,,Sud América,Rocha FC,0,2,,,,,,,RSSSF,rsssf:uru2011:934,,
-2010-11-0020,2010/11,Primeira fase,,4,2010-10-30,,Durazno FC,Boston River,,,,,awd,,,,RSSSF,rsssf:uru2011:936,"Nello Matías Sosa 26,                   to ineligible player Boston",pontos para o Durazno FC (decisão fora de campo); placar em campo 0-4; awarded win to Durazno due
+2010-11-0020,2010/11,Primeira fase,,4,2010-10-30,,Durazno FC,Boston River,,,,,wo,,,,RSSSF,rsssf:uru2011:936,"Nello Matías Sosa 26,                   to ineligible player Boston",pontos para o Durazno FC (decisão fora de campo); placar em campo 0-4; awarded win to Durazno due
 2010-11-0021,2010/11,Primeira fase,,4,2010-10-30,,Rentistas,Huracán de Paso de la Arena,0,2,,,,,,,RSSSF,rsssf:uru2011:939,,
 2010-11-0022,2010/11,Primeira fase,,4,2010-10-30,,Plaza Colonia,Cerro Largo,1,1,,,,,,,RSSSF,rsssf:uru2011:941,,
 2010-11-0023,2010/11,Primeira fase,,4,2010-10-30,,Atenas de San Carlos,Juventud de Las Piedras,1,0,,,,,,,RSSSF,rsssf:uru2011:943,,
@@ -3456,7 +3456,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0053,2011/12,Primeira fase,,9,2011-11-26,,Atenas de San Carlos,Central Español,2,3,,,,,,,RSSSF,rsssf:uru2012:948,,
 2011-12-0054,2011/12,Primeira fase,,9,2011-11-26,,Tacuarembó,Plaza Colonia,1,1,,,,,,,RSSSF,rsssf:uru2012:950,,
 2011-12-0055,2011/12,Primeira fase,,10,2011-12-03,,Progreso,Tacuarembó,0,2,,,,,,,RSSSF,rsssf:uru2012:955,,
-2011-12-0056,2011/12,Primeira fase,,10,2011-12-03,,Villa Teresa,Rocha FC,,,,,awd,,,,RSSSF,rsssf:uru2012:957,Nicolás Rodríguez 90+5; José Pérez Bach 89,pontos para o Rocha FC (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Rocha
+2011-12-0056,2011/12,Primeira fase,,10,2011-12-03,,Villa Teresa,Rocha FC,,,,,wo,,,,RSSSF,rsssf:uru2012:957,Nicolás Rodríguez 90+5; José Pérez Bach 89,pontos para o Rocha FC (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Rocha
 2011-12-0057,2011/12,Primeira fase,,10,2011-12-03,,Miramar Misiones,Boston River,1,2,,,,,,,RSSSF,rsssf:uru2012:959,,
 2011-12-0058,2011/12,Primeira fase,,10,2011-12-03,,Plaza Colonia,Atenas de San Carlos,1,2,,,,,,,RSSSF,rsssf:uru2012:961,,
 2011-12-0059,2011/12,Primeira fase,,10,2011-12-03,,Sud América,Central Español,1,2,,,,,,,RSSSF,rsssf:uru2012:963,,
@@ -3797,7 +3797,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0024,2013/14,Primeira fase,,4,2013-11-02,,Progreso,Montevideo City Torque,0,0,,,,,,,RSSSF,rsssf:uru2014:920,,
 2013-14-0025,2013/14,Primeira fase,,4,2013-11-02,,Boston River,Atenas de San Carlos,2,3,,,,,,,RSSSF,rsssf:uru2014:921,,
 2013-14-0026,2013/14,Primeira fase,,4,2013-11-02,,Central Español,Canadian,1,0,,,,,,,RSSSF,rsssf:uru2014:924,,
-2013-14-0027,2013/14,Primeira fase,,4,2013-11-02,,Rampla Juniors,Plaza Colonia,,,,,awd,,,,RSSSF,rsssf:uru2014:926,Andrés Márquez 5;                       because of ineligible player Plaza; Rubéns Martín Colombo 38,pontos para o Rampla Juniors (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Rampla Juniors
+2013-14-0027,2013/14,Primeira fase,,4,2013-11-02,,Rampla Juniors,Plaza Colonia,,,,,wo,,,,RSSSF,rsssf:uru2014:926,Andrés Márquez 5;                       because of ineligible player Plaza; Rubéns Martín Colombo 38,pontos para o Rampla Juniors (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Rampla Juniors
 2013-14-0028,2013/14,Primeira fase,,4,2013-11-02,,Rocha FC,Cerrito,3,1,,,,,,,RSSSF,rsssf:uru2014:929,,
 2013-14-0029,2013/14,Primeira fase,,5,2013-11-09,,Montevideo City Torque,Boston River,0,1,,,,,,,RSSSF,rsssf:uru2014:934,,
 2013-14-0030,2013/14,Primeira fase,,5,2013-11-09,,Central Español,Rocha FC,0,3,,,,,,,RSSSF,rsssf:uru2014:936,,
@@ -4459,7 +4459,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0039,2017,Primeira fase,,6,2017-05-27,,Deportivo Maldonado,Central Español,1,1,,,,,,,RSSSF,rsssf:uru2017:1200,,
 2017-0040,2017,Primeira fase,,6,2017-05-27,,Oriental de La Paz,Atenas de San Carlos,0,3,,,,,,,RSSSF,rsssf:uru2017:1202,,
 2017-0041,2017,Primeira fase,,6,2017-05-27,,Cerrito,Tacuarembó,1,0,,,,,,,RSSSF,rsssf:uru2017:1204,,
-2017-0042,2017,Primeira fase,,6,2017-05-27,,Canadian,Cerro Largo,,,,,awd,,,,RSSSF,rsssf:uru2017:1206,Karl Heinz Reimann 80;                  of Canadian gave instructions from the stands; Matías Tellechea 50,pontos para o Cerro Largo (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Cerro Largo as suspended coach
+2017-0042,2017,Primeira fase,,6,2017-05-27,,Canadian,Cerro Largo,,,,,wo,,,,RSSSF,rsssf:uru2017:1206,Karl Heinz Reimann 80;                  of Canadian gave instructions from the stands; Matías Tellechea 50,pontos para o Cerro Largo (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Cerro Largo as suspended coach
 2017-0043,2017,Primeira fase,,7,2017-05-31,,Huracán de Paso de la Arena,Villa Teresa,0,1,,,,,,,RSSSF,rsssf:uru2017:1213,,
 2017-0044,2017,Primeira fase,,7,2017-05-31,,Central Español,Miramar Misiones,2,0,,,,,,,RSSSF,rsssf:uru2017:1215,,
 2017-0045,2017,Primeira fase,,7,2017-05-31,,Progreso,Oriental de La Paz,1,1,,,,,,,RSSSF,rsssf:uru2017:1217,,
@@ -4736,7 +4736,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0092,2018,Fase única,,14,2018-07-28,,Rentistas,Villa Teresa,1,2,,,,,,,RSSSF,rsssf:uru2018:1304,,
 2018-0093,2018,Fase única,,14,2018-07-28,,Villa Española,Sud América,0,0,,,,,,,RSSSF,rsssf:uru2018:1306,,
 2018-0094,2018,Fase única,,14,2018-07-28,,Deportivo Maldonado,Juventud de Las Piedras,0,1,,,,,,,RSSSF,rsssf:uru2018:1307,,
-2018-0095,2018,Fase única,,14,2018-07-28,,Oriental de La Paz,Tacuarembó,,,,,awd,,,,RSSSF,rsssf:uru2018:1309,"Mauricio Bruzzone 35, Cristhian Vaquero 69, Maximiliano Russo 90+3; Sebastián Gularte 9, Jonathan Ramírez 45, Santiago Vargas 80",pontos para o Tacuarembó (decisão fora de campo); placar em campo 3-3; awarded 3-3 win to Tacuarembó; goals stood
+2018-0095,2018,Fase única,,14,2018-07-28,,Oriental de La Paz,Tacuarembó,,,,,wo,,,,RSSSF,rsssf:uru2018:1309,"Mauricio Bruzzone 35, Cristhian Vaquero 69, Maximiliano Russo 90+3; Sebastián Gularte 9, Jonathan Ramírez 45, Santiago Vargas 80",pontos para o Tacuarembó (decisão fora de campo); placar em campo 3-3; awarded 3-3 win to Tacuarembó; goals stood
 2018-0096,2018,Fase única,,14,2018-07-28,,Albion de Montevideo,Cerrito,1,2,,,,,,,RSSSF,rsssf:uru2018:1312,,
 2018-0097,2018,Fase única,,14,2018-07-29,,Plaza Colonia,Central Español,0,2,,,,,,,RSSSF,rsssf:uru2018:1315,,
 2018-0098,2018,Fase única,,14,2018-07-31,,Miramar Misiones,Cerro Largo,1,1,,,,,,,RSSSF,rsssf:uru2018:1318,,
@@ -5348,7 +5348,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0105,2022,Primeira fase,,13,2022-07-29,,Miramar Misiones,La Luz,1,1,,,,,,,RSSSF,rsssf:uru2022:1468,,
 2022-0106,2022,Primeira fase,,13,2022-07-30,,Uruguay Montevideo,Racing de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru2022:1471,,
 2022-0107,2022,Primeira fase,,13,2022-07-30,,Villa Española,Progreso,0,0,,,,,,,RSSSF,rsssf:uru2022:1473,,
-2022-0108,2022,Primeira fase,,13,2022-07-30,,Central Español,Atenas de San Carlos,,,,,awd,,,,RSSSF,rsssf:uru2022:1474,"Maicol Borba Silva 49, Franco Mederos Sández 63, Diego Sánchez Richieri 89; Exequiel Mereles de la Quintana 72, Briam Acosta Arellano 87",pontos para o Atenas de San Carlos (decisão fora de campo); placar em campo 3-2; win awarded to Atenas; goal records unchanged
+2022-0108,2022,Primeira fase,,13,2022-07-30,,Central Español,Atenas de San Carlos,,,,,wo,,,,RSSSF,rsssf:uru2022:1474,"Maicol Borba Silva 49, Franco Mederos Sández 63, Diego Sánchez Richieri 89; Exequiel Mereles de la Quintana 72, Briam Acosta Arellano 87",pontos para o Atenas de San Carlos (decisão fora de campo); placar em campo 3-2; win awarded to Atenas; goal records unchanged
 2022-0109,2022,Primeira fase,,13,2022-07-31,,Juventud de Las Piedras,Rampla Juniors,1,2,,,,,,,RSSSF,rsssf:uru2022:1478,,
 2022-0110,2022,Primeira fase,,13,2022-07-31,,Sud América,Cerro,0,1,,,,,,,RSSSF,rsssf:uru2022:1480,,
 2022-0111,2022,Primeira fase,,14,2022-08-05,,Atenas de San Carlos,Miramar Misiones,0,1,,,,,,,RSSSF,rsssf:uru2022:1485,,

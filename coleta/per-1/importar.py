@@ -28,7 +28,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
-from rsssf_sul import chave, nota_intervalo  # noqa: E402
+from rsssf_sul import chave, nota_intervalo, suspenso  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
 # de cada um ficam no nível 0: decidem vaga nas finais do campeonato, não o título
@@ -139,7 +139,11 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     # D-02 (11/12/2026): em 1981 e 1983 a tabela com todos os clubes é a da fase regular (30 e 32 J; a liguilla vem depois):
     # só vale a que tem todos os jogos de cada clube. (Nas outras edições com playoff, 2002-2023, a tabela anual continua:
     # a ordem calculada daqui põe na frente quem jogou um desempate; fica para a próxima rodada, com a ordem do ordem_final)
-    cands = [tb for tb in ts if {r["clube"] for r in tb["linhas"]} == set(clubes)
+    # RC5-395 (29/12/2026): em 1984 os clubes que só jogaram o repechaje do Regional (Atlético Chalaco e Deportivo Municipal,
+    # eliminados) não estão na tabela do Descentralizado, que continua a classificação; eles vêm depois, calculados
+    so_rep = {c for c in clubes if all(j["fase"] == "Repechaje do Regional" for j in p["jogos"] if c in (j["m"], j["v"]))} \
+        if e.temporada in TABELA_SEM_REPECHAJE else set()
+    cands = [tb for tb in ts if {r["clube"] for r in tb["linhas"]} == set(clubes) - so_rep
              and (e.temporada not in D02_TABELA_DA_FASE or all(r["j"] == calc.get(r["clube"], [0])[0] for r in tb["linhas"]))]
     pub = max(cands, key=lambda tb: sum(r["j"] or 0 for r in tb["linhas"]), default=None)
     if e.sem_jogos:   # sem jogos: a tabela final da RSSSF é a classificação
@@ -198,7 +202,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
             import ordem_final
             fases_o = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
-            linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases_o, r["pts"], r["gp"] - r["gc"], r["gp"]))
+            linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases_o, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
         # parte 3b do parecer de 23/12/2026: quem jogou o "Grupo do rebaixamento" fica, entre eles, na ordem da tabela
         # publicada do grupo e abaixo de quem não o jogou (D-02; ordem_final.ordem_rebaixamento, comum). Só muda onde a
         # fonte tem a tabela do grupo e a classificação é calculada: 1930 e 1980 (RSSSF), 1982 (Wikipédia em espanhol,
@@ -252,6 +256,7 @@ TABELAS_CLASS = {
     "2012": ["peru2012:734", "peru2012:751"], "2020": ["peru2020:919"], "2021": ["peru2021:783"],
 }
 POR_PONTOS = {"2009", "2012"}
+TABELA_SEM_REPECHAJE = {"1984"}   # RC5-395: a tabela do Descentralizado sem os eliminados no repechaje do Regional
 # PE-018 (plano da revisão de 03/12): pontos da tabela acumulada da Wikipédia em espanhol, no lugar dos da RSSSF (Alianza Lima
 # 77, Ayacucho 27 e César Vallejo 61, sem origem conhecida para os ajustes): (temporada, clube) -> (pontos, motivo do ajuste)
 PONTOS_ES: dict[tuple[str, str], tuple[int, str]] = {
@@ -377,7 +382,9 @@ def gravar(eds: list[dict]) -> None:
                 venc = j["m"] if j["esp"] == "wo_m" else j["v"]
                 if gm is not None:   # jogo disputado, pontos dados pelo tribunal: o placar de campo vai para a observação
                     obs.append(f"pontos para o {venc} (decisão fora de campo); placar em campo {gm}-{gv}")
-                    esp = "awd"
+                    # RC5-407 (29/12/2026; plano de coleta e D-229): com vencedor e sem placar oficial é "wo" ("awd"
+                    # sem gols é a derrota para os dois)
+                    esp = "wo"
                 else:
                     obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
@@ -456,6 +463,9 @@ def gravar(eds: list[dict]) -> None:
                 data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
                 if not data:
                     obs.append(nota_intervalo(x.data_entre))
+            # D-259 (29/12/2026; o QU-005 como regra comum, rsssf_sul.suspenso): jogo suspenso e completado em outro dia: a
+            # data em que começou, com a nota "suspenso em ... e completado em ..." no lugar do texto da página (RC5-421)
+            data, obs = suspenso(x, data, gm, esp, obs)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else ex.get("pen_m"), x.pen_v if x else ex.get("pen_v"), esp, estadio, cidade, publico,

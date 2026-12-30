@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 136 (136 com placar); **gols:** 489; **gols com autor:** 2 (0%); **cartões:** 0.
 - **Clubes:** 46; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 5 edições; **tabelas publicadas guardadas para conferência:** 77 linhas.
-- **No banco:** ainda não; **último commit do pacote:** e9465198d.
+- **No banco:** sim; **último commit do pacote:** e9465198d.
 - **Observação da competição:** 3º nível boliviano: a Copa Bolivia (2012-2016), na época da Nacional B (2º nível de 2011/12 a 2015/16). O 3º nível de fato eram as ligas departamentais (os campeões delas e o do Torneo Nacional Interprovincial iam direto à Nacional B); a Copa Bolivia era o torneio de promoção dos vices departamentais, criado para que os segundos tivessem mais uma chance (Wikipédia em espanhol, Nacional B 2013/14 e Copa Bolivia de Ascenso): grupos numa sede e mata-mata, e os primeiros subiam à Nacional B (em 2016, à Copa Simón Bolívar 2016/17). O campeão dela não é o campeão do 3º nível. Uma edição por título da lista da RSSSF. 2016 só com as tabelas dos grupos; em 2015 e 2016 o 3º lugar e a final foram cancelados e o campeão foi declarado (D-208 A). Ficam de fora o Torneo Nacional Interprovincial (2011-2019) e as ligas departamentais (Primera A).
 
 ## 2. Edições, fontes e regras
@@ -176,14 +176,7 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, o departamento
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/bol-3.md`):
 
-- BOL3-001 (media) B classificação (3º lugar) e ordem das fases — 2013 (e a ordem das fases de 2012 a 2014): RSSSF bol2013 (3º lugar Calleja 2-2 Destroyers, pênaltis; 'Los 3 primeros clasificaron al Nacional B'); Wikipédia es 'Nacional B 2013/14': Calleja 'Tercer lugar Copa Bolivia 2013'. Em 2012 e 2014 o vencedor do 3º lugar (
-- BOL3-002 (media) E clubes (compra de franquia) — 2012 (e bol-1/bol-2 1989-2024): Wikipédia es 'Copa Bolivia 2012': 'Real Trópico de Entre Ríos (Trópico Cochabambino), compró la franquicia de la Escuela de Fútbol Enrique Happ y fusionó el nombre a Enrique Happ-Real Trópico'; 'Escuela de Fútbol Enrique
-- BOL3-003 (media) E clubes (cidade) — 2012; 2013: RSSSF bol2013: 'Academia del Balompié Boliviano (ABB) (third place La Paz)' e 'ABB (La Paz)' na tabela; Wikipédia es 'Nacional B 2013/14': localidade La Paz; 'Copa Bolivia de Ascenso': departamento La Paz. É o BOL2-014 (
-- BOL3-004 (media) A campeão de 2015 e 2016 (pergunta) — 2015; 2016: RSSSF bol2015 'third place match and final cancelled due to organisatorial problems; Royal Pari Sión declared champions on better goal difference' e bol2016 'Destroyers declared champions on better record than Always Rea
-- BOL3-005 (baixa) C datas — 2013; 2015: 2015: a página es dá as duas rodadas no mesmo dia (erro dela; as rodadas do grupo B vão de 02 a 07/10). 2013: a página es dá 26/09, 28/09 e 30/09 para as mesmas rodadas (os placares das duas fontes são iguais nos 34 jogo
 - BOL3-006 (baixa) C jogos de 2016 (fonte nova, parcial) — 2016: O jornal Los Tiempos (Cochabamba) tem jogos da Copa Bolivia 2016: 16/09/2016 Always Ready 1-1 Aurora no Hernando Siles (La Paz), com o saldo da série 'gol diferencia (11 contra 4)', que bate com a tabela da RSSSF (Always
-- BOL3-007 (baixa) F texto da competição e formato de 2016 — todas; 2016: Wikipédia es 'Nacional B 2013/14': os participantes da Nacional B eram os campeões das 9 associações departamentais, o campeão do Interprovincial, os 3 primeiros da Copa Bolivia e os 2 rebaixados da Liga; 'Copa Bolivia d
-- BOL3-010 (baixa) E clubes (mesmo clube em dois cadastros? pergunta) — 2014: Página es 2014: '[[Escara]]' (o link é o da localidade, sem artigo do clube); a bol-2 tem 'Deportivo Escara' pela Wikipédia es (2016-2026). Escara é um município pequeno (província Litoral, Oruro): o mais provável é ser 
 
 ## 10. Arquivos e comandos
 

@@ -28,7 +28,7 @@ from conferir import conferir_tabelas, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
-from rsssf_sul import chave, nota_intervalo  # noqa: E402
+from rsssf_sul import chave, nota_intervalo, suspenso  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou)
 NIVEL_FASE = {"": 0, "Apertura": 0, "Clausura": 0, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0,
@@ -83,74 +83,10 @@ FIM_TEMPORADA = {"1927": "1928-01-31", "1928": "1929-07-31", "1930": "1931-04-30
 DATA_FIXA = {("1937", "arg37:223"): "1939-02-11", ("2005/06 Apertura", "arg06:231"): "2005-09-30"}
 
 
-# QU-005 (29/12/2026, parte 4): critério único para jogo suspenso e completado em outro dia (arg-1, arg-2, arg-3): vale a
-# data em que o jogo COMEÇOU, com a nota "suspenso em DD/MM/AAAA e completado em DD/MM/AAAA". Três formas na página da
-# RSSSF: duas linhas (a da suspensão e a da continuação, que o leitor junta: Jogo.data_inicio, ler_rsssf.ler_com_inicio);
-# uma linha na data do início com "continued (on) Mar 14" / "remaining 12 on Sep 21" na nota; uma linha na data do fim
-# com "abd 2-0 53m Mar 6, rem 37m Mar 7" na nota. Só jogo com placar e sem decisão fora de campo; "not continued" e o
-# resto que não foi jogado ("but ... not showed up", "withdrew") ficam como estão.
-_MES_EN = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
-_CONT = re.compile(r"(?:continued|completed|resumed|remaining\s+\d+\s*'?\s*m?(?:in|inutes)?)\s+(?:on\s+|in\s+)?"
-                   r"([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2})\b(?:,\s*(\d{4}))?", re.I)
-_ABD_REM = re.compile(r"\babd\b[^\]]*?\b([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2})\b[^\]]*?\brem\w*\s+\d+\s*'?m?\s+(?:on\s+)?"
-                      r"([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2})\b", re.I)
-
-
-def _dia_antes(mo: int, di: int, ref):
-    """A data de dia/mês dados que vem antes de ref (ou é ref), no máximo um ano antes."""
-    from datetime import date
-    try:
-        return date(ref.year if (mo, di) <= (ref.month, ref.day) else ref.year - 1, mo, di)
-    except ValueError:
-        return None
-
-
-def _dia_depois(mo: int, di: int, ref, ano: int | None = None):
-    from datetime import date
-    try:
-        return date(ano, mo, di) if ano else date(ref.year if (mo, di) >= (ref.month, ref.day) else ref.year + 1, mo, di)
-    except ValueError:
-        return None
-
-
-def data_suspenso(x, data: str | None, gm, esp: str) -> tuple[str | None, str]:
-    """(data do jogo, nota) pelo critério único do QU-005; nota vazia quando o jogo não é suspenso e completado depois."""
-    from datetime import date
-    if not x or not data or gm is None or esp:
-        return data, ""
-    nota = x.nota or ""
-    fim = date.fromisoformat(data)
-    if getattr(x, "data_inicio", None):   # duas linhas: a da suspensão e a da continuação (a data do jogo)
-        ini_pag = date.fromisoformat(x.data_inicio)
-        if ini_pag > fim:   # a linha da continuação ficou com o ano errado (1925 Colegiales x Nueva Chicago: "continued
-            # on Jun 29, 1926" gravado em 1925): vale o início da página e o fim é o 1º dia/mês depois dele
-            fim2 = _dia_depois(fim.month, fim.day, ini_pag)
-            if fim2 and fim2 > ini_pag:
-                return ini_pag.isoformat(), f"suspenso em {ini_pag:%d/%m/%Y} e completado em {fim2:%d/%m/%Y}"
-            return data, ""
-        ini = _dia_antes(ini_pag.month, ini_pag.day, fim)
-        if ini and ini < fim:
-            return ini.isoformat(), f"suspenso em {ini:%d/%m/%Y} e completado em {fim:%d/%m/%Y}"
-        return data, ""
-    if not re.search(r"suspend|interrupt|abandon|\babd\b", nota, re.I) or re.search(r"not continued|not showed|not show up|"
-                                                                                  r"didn.t show|withdrew|annul", nota, re.I):
-        return data, ""
-    if (m := _ABD_REM.search(nota)) and m.group(1).lower() in _MES_EN and m.group(3).lower() in _MES_EN:
-        ini = _dia_antes(_MES_EN[m.group(1).lower()], int(m.group(2)), fim)
-        fim_ = _dia_antes(_MES_EN[m.group(3).lower()], int(m.group(4)), fim)
-        if ini and fim_ == fim and ini < fim:   # a linha está na data do fim
-            return ini.isoformat(), f"suspenso em {ini:%d/%m/%Y} e completado em {fim:%d/%m/%Y}"
-        return data, ""
-    if (m := _CONT.search(nota)) and m.group(1).lower() in _MES_EN:
-        cont = _dia_depois(_MES_EN[m.group(1).lower()], int(m.group(2)), fim, int(m.group(3)) if m.group(3) else None)
-        if cont and cont > fim:   # a linha está na data do início
-            return data, f"suspenso em {fim:%d/%m/%Y} e completado em {cont:%d/%m/%Y}"
-        # a data do jogo é a do fim, que veio de outra fonte (a ESPN: "jogo adiado"); a da página (a da rodada) é o início
-        if cont and cont == fim and x.data and x.data < data:
-            ini = date.fromisoformat(x.data)
-            if (fim - ini).days < 366:
-                return x.data, f"suspenso em {ini:%d/%m/%Y} e completado em {fim:%d/%m/%Y}"
-    return data, ""
+# QU-005 (29/12/2026, parte 4): critério único para jogo suspenso e completado em outro dia: vale a data em que o jogo
+# COMEÇOU, com a nota "suspenso em DD/MM/AAAA e completado em DD/MM/AAAA". Desde 29/12/2026 é a regra comum D-259, no
+# rsssf_sul.py (data_suspenso, suspenso; o Jogo.data_inicio vem do próprio leitor comum): a cópia que ficava aqui (e na
+# arg-1 e na arg-3) saiu.
 
 
 def acerta_ano(e: Edicao, jogos: list[dict]) -> None:
@@ -377,7 +313,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         # ECU3-001 (24/12/2026; lista revisao/ECU3/fase_final_banco_saida.txt: 1974 e 1975 Nacional, 1976 Metropolitano): D-02,
         # na fase alcançada vale a ordem da fase final de liga (a tabela dela); antes, os pontos da campanha toda
         fases_o = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, lambda f: f in MATA, pv)
-        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases_o, r["pts"], r["gp"] - r["gc"], r["gp"]))
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases_o, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
         # parte 3b do parecer de 23/12/2026 (ordem_final.ordem_rebaixamento, comum desde a parte 3a): quem jogou o grupo do
         # rebaixamento fica abaixo de quem não o jogou e, entre eles, na ordem da tabela publicada do grupo (antes, pelos
         # pontos da campanha: o San Telmo, rebaixado, acima do All Boys em 1976; o Platense, do grupo, acima do Huracán e do
@@ -498,7 +434,9 @@ def gravar(eds: list[dict]) -> None:
                 venc = j["m"] if j["esp"] == "wo_m" else j["v"]
                 if gm is not None:   # jogo disputado, pontos dados pelo tribunal: o placar de campo vai para a observação
                     obs.append(f"pontos para o {venc} (decisão fora de campo); placar em campo {gm}-{gv}")
-                    esp = "awd"
+                    # RC5-407 (29/12/2026; plano de coleta e D-229): com vencedor e sem placar oficial é "wo" ("awd"
+                    # sem gols é a derrota para os dois)
+                    esp = "wo"
                 else:
                     obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
@@ -580,12 +518,10 @@ def gravar(eds: list[dict]) -> None:
                 data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
                 if not data:
                     obs.append(nota_intervalo(x.data_entre))
-            # QU-005 (29/12/2026, parte 4): jogo suspenso e completado em outro dia: a data em que começou, com a nota
-            data, nota_susp = data_suspenso(x, data, gm, esp)
-            if nota_susp:
-                if x and data == x.data:   # não foi adiado: começou na data da página e terminou na da ESPN
-                    obs = [o for o in obs if not o.startswith("jogo adiado: data da ESPN")]
-                obs.append(nota_susp)
+            # QU-005 (29/12/2026, parte 4) e D-259 (regra comum desde 29/12/2026, rsssf_sul.suspenso): jogo suspenso e
+            # completado em outro dia: a data em que começou, com a nota em português no lugar do texto da página
+            # (RC5-421); sem o "jogo adiado: data da ESPN" quando o jogo começou na data da página
+            data, obs = suspenso(x, data, gm, esp, obs)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,

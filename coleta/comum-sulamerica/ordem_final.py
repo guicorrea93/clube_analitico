@@ -71,6 +71,29 @@ def de_pontos_corridos(js: list[dict]) -> bool:
     return True
 
 
+class Fases(dict):
+    """O dicionário do ordem_fases ({clube: (nível, posição...)}), com a marca da D-247 (grupos_desiguais), que a chave()
+    lê."""
+    grupos_desiguais: bool = False
+
+
+def grupos_desiguais(jogos: list[dict]) -> bool:
+    """D-247: alguma fase da edição tem grupos de tamanhos diferentes (dois grupos ou mais, com número de clubes diferente;
+    o "Interzonal" não é grupo). Só aí os pontos por jogo valem na chave (os clubes da mesma fase alcançada vêm de grupos com
+    número de jogos diferente); na liga sem grupos, ou com grupos iguais, os números crus, como antes (um jogo que falta
+    na fonte ou um W.O. não muda a ordem). Cada grupo da fase tem de estar completo (todos os clubes do grupo com o mesmo
+    número de jogos nele): com um clube que saiu no meio ou jogos que faltam na fonte (ven-1 2020: o Zulia FC com 5 jogos),
+    os pontos por jogo o poriam acima de quem jogou tudo; aí ficam os números crus."""
+    por_fase: dict[str, dict[str, dict[str, int]]] = defaultdict(lambda: defaultdict(lambda: defaultdict(int)))
+    for j in jogos:
+        g = j.get("grupo") or ""
+        if g and g != "Interzonal" and j.get("m") and j.get("v") and j["m"] != j["v"]:
+            por_fase[j["fase"]][g][j["m"]] += 1
+            por_fase[j["fase"]][g][j["v"]] += 1
+    return any(len(gs) >= 2 and len({len(cs) for cs in gs.values()}) > 1 and
+               all(len(set(cs.values())) == 1 for cs in gs.values()) for gs in por_fase.values())
+
+
 def ordem_fases(p: dict, jogos: list[dict], nivel_fase: dict[str, int], mata, pv: int = 3,
                 fases_tabela: set[str] = frozenset()) -> dict[str, tuple]:
     """{clube: (nível da fase, posição)} na fase de liga mais alta (nível > 0, não mata-mata) que cada clube jogou. A
@@ -86,7 +109,8 @@ def ordem_fases(p: dict, jogos: list[dict], nivel_fase: dict[str, int], mata, pv
     fases = {f for f in por_fase if nivel_fase.get(f, 0) > 0 and liga(f)}
     # fases só com a tabela publicada, sem jogos no pacote (chi-2 1984-1990, as liguillas do acesso: CHI2-003)
     fases |= {f for f in fases_tabela if f and f not in por_fase and nivel_fase.get(f, 0) > 0}
-    saida: dict[str, tuple] = {}
+    saida: dict[str, tuple] = Fases()
+    saida.grupos_desiguais = grupos_desiguais(jogos)   # D-247 (a chave() lê)
     # fases do mesmo nível (2ª e 3ª fase do ecu-1 1986): vale a jogada por último (ordem dos jogos); antes a ordem saía do
     # set e mudava de uma execução para outra (hash dos textos), e com ela a classificação (achado na correção da RC5-023)
     primeira = {}
@@ -207,12 +231,88 @@ def tabelas_so_fase(p: dict, jogos: list[dict], soma) -> list[dict]:
     return [tb for tb in cands if any(tb is a for a in aceitas)]
 
 
-def chave(c: str, nivel: dict, fases: dict, pts: int, sg: int, gp: int) -> tuple:
+def chave(c: str, nivel: dict, fases: dict, pts: int, sg: int, gp: int, j: int | None = None) -> tuple:
     """Ordenação pela D-02: fase alcançada; na fase de liga mais alta que o clube jogou (se é a do seu nível), a posição
-    nela; depois os pontos da campanha toda, saldo e gols pró."""
+    nela; depois os pontos da campanha toda, saldo e gols pró.
+    D-247 (Guilherme, 26/12/2026; RC5-408): entre os que pararam na mesma fase, pontos POR JOGO, depois saldo por jogo e
+    gols pró por jogo (os pontos crus punham embaixo quem chegou com menos jogos: bol-2 2020, Fancesa 22 pontos em 11
+    jogos = 2,00 acima do Vaca Díez, 23 em 12 = 1,92). Vale para quem passou da fase de liga do ano (nivel > 0: os
+    eliminados no mata-mata ou na fase final, que chegam com campanhas de tamanhos diferentes) e, entre os que ficaram na
+    1ª fase (nivel 0), só com grupos de tamanhos diferentes e completos (fases.grupos_desiguais, do ordem_fases): na liga
+    de um grupo só, um clube que saiu no meio ou um jogo que falta na fonte não muda a ordem (ven-1 2020: o Zulia FC, com
+    5 jogos, iria do 18º ao 8º). j: os jogos da campanha (os mesmos dos pontos). Sem j (ou j = 0), os números crus."""
+    from fractions import Fraction
     f = fases.get(c)
     na_fase = f[1:] if f and f[0] == nivel[c] else (99,)
+    if j and None not in (pts, sg, gp) and (nivel[c] > 0 or getattr(fases, "grupos_desiguais", False)):
+        return (-nivel[c], *na_fase, -Fraction(pts, j), -Fraction(sg, j), -Fraction(gp, j), c)
     return (-nivel[c], *na_fase, -pts, -sg, -gp, c)
+
+
+def ordena_desempates(linhas: list[dict], jogos: list[dict], nivel: dict, pts_de, pv: int, fases: dict | None = None,
+                      tabelas: list[dict] | None = None) -> None:
+    """RC5-137 (26/12/2026): os jogos das fases "Desempate ..." ficam fora dos números da campanha (plano de coleta,
+    "Desempate fora da tabela"), mas a ordem entre os clubes empatados continua decidida por eles. Cada desempate (os
+    clubes ligados pelos jogos de uma fase "Desempate ...") só mexe na ordem quando todos os clubes estão na classificação,
+    no mesmo nível de fase e empatados: com os mesmos pontos da ordenação (pts_de(linha)) ou com os mesmos pontos na fase
+    de liga mais alta do nível deles (fases, de ordem_fases: o grupo final de 1964 da arg-2). Aí eles trocam de lugar
+    entre si, nas mesmas posições, pela ordem do desempate: entre dois, o vencedor da série (vencedor; com 3 jogos ou
+    mais, o jogo extra decide); entre três ou mais, os pontos nos jogos do desempate (empate neles: a ordem de antes,
+    porque o desempate só decidiu a vaga). O desempate entre clubes de pontos diferentes (rebaixamento por promédio, vaga
+    de uma fase ou de outra tabela) e a promoção contra a 1ª divisão (o clube de lá não está na classificação) não mexem
+    na ordem.
+    RC5-418 (29/12/2026; D-74 A): entre três ou mais empatados nos pontos do desempate, se a página publica a tabela do
+    desempate (tabelas, a fase com o mesmo nome) com a posição de todos, vale a ordem dela (arg-2 1963: 2 Sarmiento,
+    3 Unión, 4 San Telmo, os três com 2 pontos; antes ficava a ordem sem número da tabela regular).
+    Era uma cópia local em bol-1, ven-1, arg-2, col-2 e uru-2 (RC5-137); comum desde 29/12/2026, usada também na par-1
+    (RC5-405)."""
+    por_fase: dict[str, list[dict]] = defaultdict(list)
+    for j in jogos:
+        if eh_desempate(j["fase"]) and j["m"] and j["v"] and j["m"] != j["v"]:
+            por_fase[j["fase"]].append(j)
+    fases = fases or {}
+
+    def empatados(cs: set[str], idx: dict) -> bool:
+        if len({nivel[c] for c in cs}) > 1:
+            return False
+        pts = {pts_de(linhas[idx[c]]) for c in cs}
+        if len(pts) == 1 and None not in pts:
+            return True
+        fs = [fases.get(c) for c in cs]
+        return all(f and f[0] == nivel[c] for f, c in zip(fs, cs)) and len({(f[0], f[2]) for f in fs}) == 1
+
+    for f in sorted(por_fase, key=lambda f: min(k for k, j in enumerate(jogos) if j["fase"] == f)):
+        js = por_fase[f]
+        comps: list[set[str]] = []   # clubes ligados pelos jogos da fase (dois desempates com o mesmo nome no ano)
+        for j in js:
+            par = {j["m"], j["v"]}
+            juntos = [c for c in comps if c & par]
+            novo = set().union(par, *juntos)
+            comps = [c for c in comps if not c & par] + [novo]
+        for cs in comps:
+            idx = {r["clube"]: k for k, r in enumerate(linhas)}
+            if any(c not in idx for c in cs) or not empatados(cs, idx):
+                continue
+            jc = [j for j in js if j["m"] in cs]
+            if len(cs) == 2:
+                vp = (vencedor(jc[-1:]) if len(jc) >= 3 else None) or vencedor(jc)
+                if not vp:
+                    continue
+                ordem = list(vp)
+            else:
+                t = _tabela_jogos(jc, pv)
+                pos_pub: dict[str, int] = {}   # RC5-418: posição na tabela publicada do desempate (D-74 A)
+                for tb in tabelas or ():
+                    if tb["t"].fase == f:
+                        pp = {r["clube"]: int(r["pos"]) for r in tb["linhas"] if r["clube"] in cs and r.get("pos")}
+                        if set(pp) == cs:
+                            pos_pub = pp
+                            break
+                ordem = sorted(cs, key=lambda c: (-t[c][0], pos_pub.get(c, 0), idx[c]))
+            vagas = sorted(idx[c] for c in cs)
+            novas = [linhas[idx[c]] for c in ordem]
+            for k, r in zip(vagas, novas):
+                linhas[k] = r
 
 
 def notas_rebaixamento(p: dict) -> dict[str, str]:

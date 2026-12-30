@@ -220,6 +220,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0047,Aragua FC,John Mancilla,28,,contra,RSSSF
 2008-0047,Real Esppor,Alexis Chirinos,61,,normal,RSSSF
 2008-0050,Deportivo Italia,Cristian Casseres,22,,normal,RSSSF
+2008-0051,Carabobo FC,Rodrigo Prieto,24,,normal,RSSSF
+2008-0051,Carabobo FC,Rodrigo Prieto,32,,normal,RSSSF
+2008-0051,Carabobo FC,Rodrigo Prieto,48,,normal,RSSSF
+2008-0051,Atlético El Vigía,Andrés Buelvas,58,,normal,RSSSF
 2008-0052,Atlético Varyná,Carlos Camargo,69,,normal,RSSSF
 2008-0052,Deportivo Anzoátegui,Jhonny González,61,,normal,RSSSF
 2008-0052,Deportivo Anzoátegui,Alexander Rondón,90,,normal,RSSSF
@@ -227,13 +231,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0053,Real Esppor,Tinshel Tabarez,77,,normal,RSSSF
 2008-0053,Unión Atlético San Antonio,José Luis Bueno,44,,normal,RSSSF
 2008-0053,Unión Atlético San Antonio,Arle Quiñónez,90,2,normal,RSSSF
-2008-0057,Estudiantes de Mérida,William Díaz,76,,normal,RSSSF
-2008-0057,Estudiantes de Mérida,Duvier Riascos,85,,normal,RSSSF
-2008-0057,Estudiantes de Mérida,Gabriel Urdaneta,87,,normal,RSSSF
-2008-0059,Atlético El Vigía,Alveiro Aislant,65,,normal,RSSSF
-2008-0059,Deportivo Anzoátegui,Emerson Panigutti,21,,normal,RSSSF
-2008-0059,Deportivo Anzoátegui,Carlos Fernández,23,,normal,RSSSF
-2008-0059,Deportivo Anzoátegui,José Manuel Velásquez,71,,normal,RSSSF
-2008-0061,Deportivo Anzoátegui,Alexander Rondón,14,,normal,RSSSF
-2008-0061,Deportivo Anzoátegui,Nicólas Massia,26,,normal,RSSSF
-2008-0061,Estudiantes de Mérida,Jansse Pérez,74,,normal,RSSSF
+2008-0058,Estudiantes de Mérida,William Díaz,76,,normal,RSSSF
+2008-0058,Estudiantes de Mérida,Duvier Riascos,85,,normal,RSSSF
+2008-0058,Estudiantes de Mérida,Gabriel Urdaneta,87,,normal,RSSSF
+2008-0060,Atlético El Vigía,Alveiro Aislant,65,,normal,RSSSF
+2008-0060,Deportivo Anzoátegui,Emerson Panigutti,21,,normal,RSSSF
+2008-0060,Deportivo Anzoátegui,Carlos Fernández,23,,normal,RSSSF
+2008-0060,Deportivo Anzoátegui,José Manuel Velásquez,71,,normal,RSSSF
+2008-0062,Deportivo Anzoátegui,Alexander Rondón,14,,normal,RSSSF
+2008-0062,Deportivo Anzoátegui,Nicólas Massia,26,,normal,RSSSF
+2008-0062,Estudiantes de Mérida,Jansse Pérez,74,,normal,RSSSF

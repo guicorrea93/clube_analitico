@@ -28,7 +28,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
-from rsssf_sul import chave, nota_intervalo  # noqa: E402
+from rsssf_sul import chave, nota_intervalo, suspenso  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
 # de cada um ficam no nível 0: decidem vaga nas finais do campeonato, não o título
@@ -103,7 +103,10 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     clubes = sorted({x for j in jogos for x in (j["m"], j["v"]) if x})
     if e.sem_jogos:   # edição sem jogos: os clubes são os da tabela final
         clubes = sorted({r["clube"] for tb in p["tabelas"] for r in tb["linhas"] if r["clube"]})
-    calc = soma(jogos, set(clubes))
+    # RC5-405 (29/12/2026; como o RC5-137 nas outras ligas): os jogos das fases "Desempate ..." ficam fora dos números da
+    # campanha (plano de coleta, "Desempate fora da tabela"); a ordem entre os empatados continua decidida por eles
+    # (ordem_final.ordena_desempates)
+    calc = soma([j for j in jogos if not ordem_final.eh_desempate(j["fase"])], set(clubes))
     nivel: dict[str, int] = defaultdict(int)
     for j in jogos:
         for x in (j["m"], j["v"]):
@@ -164,6 +167,9 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "pts": r["pts"], "ajuste": ajuste, "obs": r.get("obs", ""),
                            "fonte": f"RSSSF ({pub['fonte']}{', tabela parcial' if parcial else ''})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
+        # RC5-405: entre os empatados na tabela publicada, a ordem do desempate
+        if not e.sem_jogos:
+            ordem_final.ordena_desempates(linhas, p["jogos"], nivel, lambda r: r["pts"], pv)
     elif e.sem_jogos:   # sem jogos e sem tabela: só o campeão e o(s) vice(s) da lista da RSSSF
         vice = VICES.get(e.temporada, "")
         for nome in [campeao or ""] + re.split(r"\s+and\s+|,\s*", vice):
@@ -180,7 +186,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "pts": x[1] * pv + x[2] + aj.get(c, 0), "ajuste": aj.get(c, 0), "obs": notas.get(c, ""),
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
-        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
+        ordem_final.ordena_desempates(linhas, p["jogos"], nivel, lambda r: r["pts"], pv, fases)   # RC5-405
     # PY-001 e PY-002: campeão e vice da lista sempre em 1º e 2º; fora das linhas, entram sem a campanha
     vazio = lambda c, fonte: {"clube": c, "j": None, "v": None, "e": None, "d": None, "gp": None, "gc": None, "pts": None,
                               "ajuste": None, "obs": "", "fonte": fonte}
@@ -299,7 +306,9 @@ def gravar(eds: list[dict]) -> None:
                 venc = j["m"] if j["esp"] == "wo_m" else j["v"]
                 if gm is not None:   # jogo disputado, pontos dados pelo tribunal: o placar de campo vai para a observação
                     obs.append(f"pontos para o {venc} (decisão fora de campo); placar em campo {gm}-{gv}")
-                    esp = "awd"
+                    # RC5-407 (29/12/2026; plano de coleta e D-229): com vencedor e sem placar oficial é "wo" ("awd"
+                    # sem gols é a derrota para os dois)
+                    esp = "wo"
                 else:
                     obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
@@ -377,6 +386,9 @@ def gravar(eds: list[dict]) -> None:
                 data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
                 if not data:
                     obs.append(nota_intervalo(x.data_entre))
+            # D-259 (29/12/2026; o QU-005 como regra comum, rsssf_sul.suspenso): jogo suspenso e completado em outro dia: a
+            # data em que começou, com a nota "suspenso em ... e completado em ..." no lugar do texto da página (RC5-421)
+            data, obs = suspenso(x, data, gm, esp, obs)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,

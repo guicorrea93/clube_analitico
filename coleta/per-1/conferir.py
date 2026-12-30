@@ -26,8 +26,9 @@ CONTA = ("j", "v", "e", "d", "gp", "gc")
 
 def eh_mata(f: str) -> bool:
     """Fase de mata-mata ou desempate (fora das somas de liga)."""
+    # ("Fase preliminar": a rodada preliminar da Liguilla Regional de 1986, jogo único eliminatório; RC5-396)
     return f.startswith(("Final", "Semifinal", "Desempate", "Oitavas", "Quartas", "Repechaje", "Quadrangula", "Hexagonal",
-                         "Octogonal", "Pentagona", "Triangula"))
+                         "Octogonal", "Pentagona", "Triangula", "Fase preliminar"))
 
 
 def soma(jogos: list, clubes: set[str]) -> dict[str, list[int]]:
@@ -87,7 +88,11 @@ def preparar(e: Edicao) -> dict:
     for jg in jogos:
         c = CORRIGE.get((e.temporada, jg["j"].texto))
         if c:
-            jg.update({k: v for k, v in c.items() if k not in ("motivo", "gm_of", "gv_of")})
+            jg.update({k: v for k, v in c.items() if k not in ("motivo", "gm_of", "gv_of", "data", "nota")})
+            if "data" in c:   # data de outra fonte (RC5-397: o replay de 1986, pela Wikipédia em espanhol)
+                jg["j"].data = c["data"]
+            if "nota" in c:   # observação no lugar da nota da página, em português (RC5-397)
+                jg["j"].nota = c["nota"]
             if c.get("inverte"):   # mando trocado na página (1996, parte 3b): troca os lados, o placar e os nomes
                 jg["m"], jg["v"], jg["gm"], jg["gv"] = jg["v"], jg["m"], jg["gv"], jg["gm"]
                 x_ = jg["j"]

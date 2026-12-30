@@ -37,6 +37,10 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str | None, str]] = {
     ("arg2012", 2383): ("Suspended in 45'; continued Mar 14", None, "1º tempo de Nueva Chicago x Acassuso (suspenso aos 45'); "
                         "o jogo, completado em 14/03, está na linha 2393 (a nota fazia o leitor apagar os dois e passá-la à "
                         "final do Reducido)"),
+    # RC5-413 (29/12/2026): o leitor comum passou a ler a data no colchete do fim da linha do jogo; aqui o "[Sep 29]" é o dia
+    # em que o resto (23') foi jogado, não o início do jogo (D-259: a data é a do início, que a página só dá como o
+    # intervalo da rodada 5): a data sai da linha e fica na nota do CORRIGE ("arg3-99:70")
+    ("arg3-99", 70): ("    [Sep 29]", "", "o [Sep 29] é o dia em que o resto do jogo suspenso foi jogado (ARG3-020, D-259)"),
     # ARG3-020: datas impossíveis da página (a rodada com a data de outra, com os mesmos clubes): os jogos ficam sem data
     ("arg3-88", 318): ("[Dec 12]", "[dates?]", "rodada 21 com a data da rodada 20 ([Dec 12]): erro da página, sem data"),
     ("arg3-93", 147): ("[Dec 12]", "[dates?]", "rodada 8 em [Dec 12], entre a 7 (22/08) e a 9 (05/09): erro da página, sem data"),

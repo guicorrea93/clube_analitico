@@ -74,6 +74,19 @@ CORRIGE_TABELA: dict[tuple[str, str, str], tuple[dict, str]] = {
     ("2019", "wiki-es_2019:415", "Fundación AIFI"): (
         {"v": 5}, "VEN2-017: a página dá 12 jogos com 4 vitórias, 1 empate e 6 derrotas (11 jogos); os 16 pontos (5 x 3 + 1), os 12 "
                   "jogos e a tabela acumulada da mesma página (es_2019:481, 12-3-9, com o Apertura 7-2-3) fecham com 5 vitórias"),
+    # RC5-403 (parecer de 29/12/2026): mais três linhas com J diferente de V + E + D, corrigidas pelo que fecha com os pontos
+    # da própria linha, com o número de jogos do grupo e com os jogos do pacote
+    ("2011/12", "wiki-es_2011-12:877", "Atlético Venezuela"): (
+        {"v": 12}, "RC5-403: a página dá 18 jogos com 13 vitórias, 6 empates e 0 derrotas (19 jogos); os 42 pontos (12 x 3 + 6), "
+                   "os 18 jogos e os jogos do Clausura no pacote (12-6-0, 31-11) fecham com 12 vitórias"),
+    ("2014/15", "wiki-es_2014-15:371", "Atlético El Vigía"): (
+        {"d": 8}, "RC5-403: a página dá 16 jogos com 7 vitórias, 1 empate e 6 derrotas (14 jogos); os 22 pontos (7 x 3 + 1), os 16 "
+                  "jogos de cada clube do grupo (9 clubes, 2 turnos) e os 16 jogos do pacote (7-1-8) fecham com 8 derrotas; os gols "
+                  "contra (31 na página, 35 nos jogos) ficam como a página dá"),
+    ("2016", "wiki-es_2016:628", "Mineros de Guayana B"): (
+        {"d": 18}, "RC5-403: a página dá 28 jogos com 3 vitórias, 7 empates e 19 derrotas (29 jogos); os 16 pontos (3 x 3 + 7), os "
+                   "28 jogos de cada clube do grupo Oriental (8 clubes, 4 turnos) e o saldo da linha (23-61, -38) fecham com 18 "
+                   "derrotas"),
 }
 # VEN2-001: a tabela "Clausura" de 2024 da Wikipédia é a fase regular inteira (28 jogos), igual clube a clube à tabela oficial
 # da Liga FUTVE (14 de 14 linhas; a página da liga perdeu as dos dois promovidos): fase "" (a fase regular)
@@ -100,6 +113,20 @@ LIGAFUTVE_JOGOS: dict[str, set[str]] = {"2025": {"Quartas de final", "Semifinal"
 # (VEN2-002: as rodadas 19 a 36 de 2026 que a página não tem) e edições com data pelo Soccerway nos jogos de mata-mata sem
 # data (VEN2-019; o Soccerway começa em 2019)
 SOCCERWAY_COMPLETA = {"2026"}
+# VEN2-002 (parecer de 29/12/2026; D-02, D-74): edição -> fase cujos números entram na campanha da classificação pelas tabelas
+# oficiais da Liga FUTVE, e não pela soma dos jogos (2026: faltam 4 W.O. 0-3 do CS Marítimo, sem mando nem data nas fontes)
+FASE_PELA_TABELA: dict[str, str] = {"2026": ""}
+# VEN2-004 (parecer de 29/12/2026): rebaixados que a regra comum (rebaixados_sul) não pega, com a prova: temporada ->
+# {clube: nota}. 2005/06: o Torneo de Ascenso y Permanencia (venez06:1296 em diante) fica de fora da edição (é a fase final
+# da ven-3), mas é nele que os clubes da 2ª caíram
+REBAIXADOS_EXTRA: dict[str, dict[str, str]] = {
+    "2005/06": {
+        "Unión Atlético El Vigía": "VEN2-004: rebaixado (\"Relegated\" na RSSSF, venez06:1400: 5º do grupo 1, Centro "
+                                   "Occidental, do Torneo de Ascenso y Permanencia, 10 jogos 3-2-5, 11 pontos); não joga a 2006/07",
+        "Hermandad Gallega": "VEN2-004: rebaixado (\"Relegated\" na RSSSF, venez06:1496: 5º do grupo 2, Centro Oriental, do "
+                             "Torneo de Ascenso y Permanencia, 10 jogos 2-5-3, 11 pontos); não joga a 2006/07",
+    },
+}
 SOCCERWAY_DATAS = {"2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"}
 # VEN2-016 (D-75): artilheiro da ficha da Wikipédia só onde a lista "Topscorers" da RSSSF confere (2ª fonte)
 TOPS_CONFERIDOS: dict[str, str] = {
@@ -156,7 +183,11 @@ EXPLICACOES: dict[str, list[str]] = {
                 "O \"Trujillanos FC\" desta temporada é o time B (o Trujillanos jogou a 1ª divisão).",
                 "VEN2-010 (parte 3b): o título e o acesso saem da tabela do Clausura (\"Championship Zone\", 10 clubes, "
                 "venez06:1009): abaixo do campeão e do vice, a ordem dela, e depois os que não jogaram o Clausura; a final do "
-                "Apertura (UPEL Nacional x Deportivo Galicia) não passa mais à frente."],
+                "Apertura (UPEL Nacional x Deportivo Galicia) não passa mais à frente.",
+                "VEN2-004 (parecer de 29/12/2026): o Unión Atlético El Vigía e o Hermandad Gallega são rebaixados: \"Relegated\" "
+                "no Torneo de Ascenso y Permanencia (RSSSF venez06:1400, grupo 1, e venez06:1496, grupo 2), que fica de fora da "
+                "edição; nenhum dos dois joga a 2006/07. O UCV FC, também \"Relegated\" no grupo 2, veio do 3º nível e não "
+                "está na edição."],
     "2007/08": ["Os jogos do América FC (a EF San Tomé levada a Barcelona) e do Caracas FC B com W.O. contam na tabela da "
                 "RSSSF de outro jeito (sem o jogo ou com os gols do campo); as outras linhas que não fecham são de 1 gol ou "
                 "de um resultado entre a tabela e os jogos da página: " + _TAB_RSSSF + "."],
@@ -211,5 +242,10 @@ EXPLICACOES: dict[str, list[str]] = {
              "(contra Monagas SC B, Aragua FC, Deportivo Miranda e Atlético Ávila: derrotas pela tabela oficial, que dá ao "
              "Marítimo 28 jogos, 5-5-18, 16-55; nenhuma fonte baixada tem o mando e a data): ficam de fora, e as 5 linhas desses "
              "clubes não fecham por um jogo. As tabelas da Wikipédia (es_2026:2025 e 2140) são de antes da última rodada (31 e "
-             "27 jogos) e não entram."],
+             "27 jogos) e não entram.",
+             "VEN2-002 (parecer de 29/12/2026; D-02, D-74): na classificação, os números da fase regular são os das tabelas "
+             "oficiais da Liga FUTVE (17 clubes; os 4 W.O. 0-3 do CS Marítimo que faltam nos jogos estão nelas), somados aos "
+             "jogos das fases finais; antes eram a soma dos jogos. Muda a ordem de quem tem os mesmos pontos de antes: o "
+             "Deportivo Italia (51 pontos) passa à frente do Zamora FC B (49), e o Atlético Ávila (20, saldo -17) à frente do CS "
+             "Marítimo (20, saldo -39), como no grupo Centro-Oriental. Campeão, vice e 3º não mudam."],
 }

@@ -85,6 +85,10 @@ EXPLICACOES: dict[str, list[str]] = {
     "2016/17": ["Paraná x All Boys (27/06/2017): abandonado aos 78' com 0-0; o tribunal deu derrota de 0-1 ao Paraná e empate "
                 "de 0-0 ao All Boys. O pacote guarda o jogo como 0-1 (awd); a tabela publicada dá ao All Boys um empate, e não "
                 "uma vitória, desse jogo (1 linha de diferença que fica)."],
+    # RC5-418 (29/12/2026)
+    "1963": ["desempate do acesso (Ferro Carril Oeste, Sarmiento, Unión e San Telmo, todos com 42): ordem do 2º ao 4º pela "
+             "tabela do desempate da RSSSF (arg2-63, D-74 A): 2 Sarmiento (vice), 3 Unión, 4 San Telmo, os três com 2 pontos; "
+             "a página não diz o critério; pelo saldo do desempate seria o Unión (+1; San Telmo -2, Sarmiento -4)"],
 }
 
 # ARG2-012 (23/12/2026): os outros placares da amostra em que a Wikipédia em espanhol diverge da RSSSF. A 3ª fonte usada foi

@@ -166,7 +166,12 @@ EXPLICACOES: dict[str, list[str]] = {
              "rodada 25 fica 1-0 pelo Soccerway (fecha a tabela da RSSSF); o Sportivo Iteño tem 1 gol de diferença, de uma tabela só.",
              "Protesto do Deportivo Capiatá contra o Cerro Porteño PF: é o jogo da rodada 19 (Soccerway: 1-2), que vai como "
              "decidido fora de campo, com o placar da Wikipédia (2-1) na observação (antes, o ajuste ia só na classificação).",
-             "Cerro Porteño PF e Sportivo Carapeguá terminaram empatados em pontos: dois jogos de desempate pelo título."],
+             "Cerro Porteño PF e Sportivo Carapeguá terminaram empatados em pontos: dois jogos de desempate pelo título.",
+             "Datas (D-258, 29/12/2026; RC5-404; como a col-2 2011): o título de cada rodada do anexo dá só o intervalo "
+             "(\"Fecha 1 (19 y 20 de marzo)\") e a coluna \"Día\" de cada jogo dá o dia da semana (\"Sab\", \"Dom\", \"Lu\", "
+             "com rowspan). Dentro do intervalo de dois dias, cada dia da semana cai num dia só: 154 jogos ganham a data, com "
+             "a nota \"dia pela coluna Día da página\" (antes sem data, pela D-228). Os outros 30 já tinham a data: 28 de "
+             "rodadas de um dia só e os 2 do desempate do título (ler_rsssf.dia_pela_coluna)."],
     "2012": [f"Sport Colombia e River Plate: {_W}. O General Díaz 1-1 Paranaense da rodada 18 fica 0-0 pelo Soccerway (fecha "
              "a tabela). Rodada 28 com a data do Soccerway (29/09); o W.O. 3 de Febrero x Sportivo Iteño em 16/09 (rodada 26).",
              "Ficam os placares da Wikipédia (D-13) em que o Soccerway diverge e a tabela não decide: Sportivo Trinidense 1-0 "

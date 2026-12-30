@@ -87,7 +87,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 | 1981 | 16 | 307 (307) | 718 | 707 | 4 / 1 | Melgar | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1982 | 16 | 215 (215) | 445 | 0 | 4 / 3 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1983 | 17 | 287 (287) | 657 | 0 | 2 / 0 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1984 | 14 | 185 (185) | 410 | 0 | 1 / 5 | Sport Boys | RSSSF (peru84) |
+| 1984 | 16 | 189 (189) | 421 | 11 | 1 / 5 | Sport Boys | RSSSF (peru84) |
 | 1985 | 30 | 528 (528) | 1199 | 0 | 2 / 4 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1986 | 21 | 122 (122) | 287 | 0 | 1 / 6 | Deportivo San Agustín | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1987 | 30 | 542 (542) | 1300 | 0 | 4 / 3 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
@@ -546,6 +546,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 
 ### 1984
 
+- RC5-395: os quatro jogos dos "Playoffs" do Regional (peru84, "U.T.C. - Dep. Municipal 2-2, 1-1 (Pen: 5-3)" e "Bolognesi - Atlético Chalaco 1-1, 2-1", ida e volta numa linha) entram como "Repechaje do Regional", com data, mando, estádio e gols da Wikipédia em espanhol. A classificação continua a tabela final do Descentralizado (CNI 3º, 2º da tabela e da Liguilla); Deportivo Municipal e Atlético Chalaco, eliminados no repechaje, vêm depois (15º e 16º). Numa versão anterior a linha "Bolognesi - Atlético Chalaco" era lida pela metade, como "Semifinal" (Coronel Bolognesi 2-1 Atlético Chalaco), e mexia no 3º lugar
 - tabela publicada x jogos — peru84:334: Universitario tabela [2, 0, 2, 0, 1, 1] jogos [3, 1, 2, 0, 3, 2] — a outra tabela publicada (peru84) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru84:334: Melgar tabela [2, 0, 2, 0, 1, 1] jogos [3, 0, 2, 1, 2, 3] — a outra tabela publicada (peru84) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru84:347: Universitario tabela [18, 10, 6, 2, 28, 14] jogos [10, 2, 4, 4, 11, 13] — a outra tabela publicada (peru84) fecha com os jogos: o erro é desta tabela
@@ -604,6 +605,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 
 ### 1986
 
+- RC5-396: a preliminar e as quartas da Liguilla Regional são fases do Regional ("Fase preliminar do Regional", "Quartas de final do Regional"), não do Descentralizado; do 3º ao 6º fica a ordem da Liguilla do Descentralizado (peru86: 3. Dep. Municipal, 4. Sport Boys, 5. Sporting Cristal, 6. U.T.C.). RC5-397: a preliminar "[Oct 22, 24]" fica com 22/10 nos dois jogos do dia e 24/10 no replay San Agustín 1-0 Coronel Bolognesi (Wikipédia em espanhol); o 1º jogo, 0-1, anulado, não entra
 - tabela publicada x jogos — peru86:34: UTC tabela [15, 10, 2, 3, 31, 11] jogos [0, 0, 0, 0, 0, 0] — a outra tabela publicada (peru86) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru86:34: Hungaritos Agustinos tabela [15, 7, 4, 4, 20, 14] jogos [0, 0, 0, 0, 0, 0] — faltam 15 jogo(s) do clube na página
 - tabela publicada x jogos — peru86:34: Atlético Grau tabela [15, 4, 8, 3, 8, 13] jogos [0, 0, 0, 0, 0, 0] — faltam 15 jogo(s) do clube na página
@@ -628,6 +630,13 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - tabela publicada x jogos — peru86:168: Defensor ANDA tabela [9, 1, 4, 4, 5, 18] jogos [9, 1, 4, 4, 4, 17] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru86:228: Atlético Grau tabela [10, 3, 4, 3, 13, 11] jogos [10, 3, 4, 3, 12, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru86:228: Cienciano tabela [10, 3, 2, 5, 11, 18] jogos [10, 3, 2, 5, 12, 18] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- corrigido — Hungaritos Agustinos x ADT (1986-10-22): RC5-396: rodada preliminar da Liguilla Regional ("Preliminary Round [Oct 22, 24]"), não o repechaje para o Descentralizado; data de 22/10/1986 pela Wikipédia em espanhol (RC5-397)
+- corrigido — Deportivo San Agustín x Coronel Bolognesi (1986-10-24): RC5-396 e RC5-397: rodada preliminar da Liguilla Regional; é o replay, de 24/10/1986 (o "24" do "[Oct 22, 24]" da página; Wikipédia em espanhol), não de 22/10
+- corrigido — Deportivo Municipal x Cienciano (1986-10-22): RC5-396: rodada preliminar da Liguilla Regional ("Preliminary Round [Oct 22, 24]"), não o repechaje para o Descentralizado; data de 22/10/1986 pela Wikipédia em espanhol (RC5-397)
+- corrigido — Alianza Lima x Hungaritos Agustinos (1986-10-26): RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
+- corrigido — Deportivo San Agustín x Deportivo Pucallpa (1986-10-26): RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
+- corrigido — Deportivo Municipal x Melgar (1986-10-26): RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
+- corrigido — UTC x Sporting Cristal (1986-10-26): RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
 - não jogado — Hungaritos Agustinos Defensor ANDA (1986-12-21)
 
 ### 1987

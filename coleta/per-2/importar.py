@@ -33,7 +33,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao, PASTA_DADOS  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes, ranking, fim_padrao, linhas as linhas_rsssf  # noqa: E402
-from rsssf_sul import chave, nota_intervalo  # noqa: E402
+from rsssf_sul import chave, nota_intervalo, suspenso  # noqa: E402
 
 PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"
 # ordem das fases (quanto maior, mais longe o clube chegou). Os torneios do ano (Apertura e Clausura) ficam no nível 0 e as
@@ -83,6 +83,39 @@ def id_edicao(e: Edicao) -> str:
 
 def especial(esp: str) -> str:
     return {"wo_m": "wo", "wo_v": "wo", "awd": "awd", "abd": "abd", "anulado": "n/p", "n/p": "n/p"}.get(esp, "")
+
+
+# RC5-398 (revisão de 29/12/2026): a nota da página entrava crua na observação, com "aet, 3-4 pen" e os colchetes que o
+# leitor comum junta ("3-4p][Municipal Stadium, Otuzco", "Non-scheduled] [awarded 3-0", "[***]"). Como nas outras ligas:
+# "com prorrogação" ("aet"; "asdet", a prorrogação com gol de ouro de 2001), "pênaltis 3-4" (e, sem eles nas colunas, os
+# pênaltis da nota nas colunas, como a página escreve o jogo), as partes separadas por "; " e sem as marcas de nota de
+# rodapé ("[*]", "[***]"). O resto do texto fica como a página escreve
+_PEN_NOTA = re.compile(r"^(\d{1,2})\s*-\s*(\d{1,2})\s*(?:p|pen|pens|penalties)\.?$", re.I)
+
+
+def nota_pt(x) -> str:
+    """Observação da nota da página do jogo x (RC5-398); acerta os pênaltis de x quando a nota os traz e as colunas não."""
+    partes = []
+    # ("][", "] [", as marcas "[***]" e o "]" que sobra no meio do texto, "Lima] (a.e.t.)", separam as partes)
+    for bloco in re.split(r"\]\s*\[|\s*\[?\*+(?:\s*\*+)*\]\s*|\]\s*(?=\S)|;", x.nota or ""):
+        itens = []
+        for item in bloco.strip(" []").split(","):
+            s = item.strip(" []")
+            if not s or re.fullmatch(r"[\s*]+", s):
+                continue
+            if s.lower().strip("()") in ("aet", "a.e.t.", "a.e.t"):
+                itens.append("com prorrogação")
+            elif s.lower() == "asdet":
+                itens.append("com prorrogação (gol de ouro)")
+            elif (m := _PEN_NOTA.match(s)):
+                if x.pen_m is None:
+                    x.pen_m, x.pen_v = int(m.group(1)), int(m.group(2))
+                itens.append(f"pênaltis {m.group(1)}-{m.group(2)}")
+            else:
+                itens.append(s)
+        if itens:
+            partes.append(", ".join(itens).replace("com prorrogação, pênaltis", "com prorrogação; pênaltis"))
+    return "; ".join(partes)
 
 
 def acerta_grupos(e: Edicao, p: dict) -> None:
@@ -324,7 +357,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
-        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
         # PER2-014, PER2-015: o vencedor de um desempate ou da disputa do 3º lugar fica logo acima do perdedor
         ordem_final.aplica_desempates(linhas, p["jogos"], lambda f: ordem_final.eh_desempate(f) or f == "Disputa do 3º lugar")
         # parte 3b do parecer de 23/12/2026 (como a chi-2 e a chi-3): quem jogou o "Grupo do rebaixamento" fica, entre eles,
@@ -465,7 +498,9 @@ def gravar(eds: list[dict]) -> None:
                 venc = j["m"] if j["esp"] == "wo_m" else j["v"]
                 if gm is not None:   # jogo disputado, pontos dados pelo tribunal: o placar de campo vai para a observação
                     obs.append(f"pontos para o {venc} (decisão fora de campo); placar em campo {gm}-{gv}")
-                    esp = "awd"
+                    # RC5-407 (29/12/2026; plano de coleta e D-229): com vencedor e sem placar oficial é "wo" ("awd"
+                    # sem gols é a derrota para os dois)
+                    esp = "wo"
                 else:
                     obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
@@ -479,8 +514,9 @@ def gravar(eds: list[dict]) -> None:
             if j["esp"] == "anulado":
                 obs.append(f"jogo anulado{f' ({x.gm}-{x.gv})' if x and x.gm is not None else ''}")
                 gm = gv = None
-            if x and x.nota:
-                obs.append(x.nota)
+            nota_obs = nota_pt(x) if x and x.nota else ""   # RC5-398: em português e sem os "]["
+            if nota_obs:
+                obs.append(nota_obs)
             if j["grupo"] == "Interzonal":
                 obs.append("jogo interzonal")
             texto_autores = x.gols_texto if x else ""
@@ -543,6 +579,9 @@ def gravar(eds: list[dict]) -> None:
                 data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
                 if not data:
                     obs.append(nota_intervalo(x.data_entre))
+            # D-259 (29/12/2026; o QU-005 como regra comum, rsssf_sul.suspenso): jogo suspenso e completado em outro dia: a
+            # data em que começou, com a nota "suspenso em ... e completado em ..." no lugar do texto da página (RC5-421)
+            data, obs = suspenso(x, data, gm, esp, obs, cru=nota_obs if x else None)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,

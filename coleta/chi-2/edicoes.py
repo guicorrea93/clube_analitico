@@ -121,7 +121,9 @@ def _secao_2a(pagina: str) -> tuple[str, int, int]:
 _TRECHOS.update({a: _secao_2a(p) for a, p in ((1984, "chilecup84"), (1985, "chilecup85"), (1986, "chilecup86"),
                                                 (1987, "chile87"), (1988, "chile88"), (1989, "chile89"),
                                                 (1990, "chile90"), (1991, "chile91"))})
-_SERIE_B = "a divisão de baixo da liga profissional (RSSSF: só o campeão)"
+# RC5-391 (29/12/2026): os vices de 1935-1941 vêm dos historiais das Wikipédias (CHI2-020); o de 1947 só da lista da RSSSF
+_SERIE_B = ("a divisão de baixo da liga profissional; campeão pela lista da RSSSF e vice pelos historiais das Wikipédias "
+            "em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020)")
 _ASC = ("División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, "
         "amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)")
 _DIVHA = ("División de Honor Amateur (Federación de Football de Chile, 1949-1953): a maior divisão fora do profissional "
@@ -131,7 +133,9 @@ EDICOES: list[Edicao] = [
     *[_e(str(a), a, a, [], f"Serie B {a}", obs=_SERIE_B) for a in (1935, 1936, 1937, 1938, 1940, 1941)],
     *[_e(str(a), a, a, [], f"División de Ascenso {a}", obs=_ASC) for a in (1943, 1944, 1945)],
     _e("1946", 1946, 1946, [], "División de Ascenso 1946", campeao_rsssf="Fortín Mapocho", obs=_ASC + "; " + _WIKI_ANT),
-    *[_e(str(a), a, a, [], f"División de Ascenso {a}", obs=_ASC) for a in (1947, 1948)],
+    _e("1947", 1947, 1947, [], "División de Ascenso 1947",
+       obs=_ASC + "; vice Walter Müller só pela lista da RSSSF (fonte única: as Wikipédias não dão o vice de 1947)"),
+    _e("1948", 1948, 1948, [], "División de Ascenso 1948", obs=_ASC),
     _e("1949", 1949, 1949, [], "División de Honor Amateur 1949", obs=_DIVHA),
     _e("1950", 1950, 1950, [], "División de Honor Amateur 1950", campeao_rsssf="Maestranza Central", obs=_DIVHA + "; " + _WIKI_ANT),
     _e("1951", 1951, 1951, [], "División de Honor Amateur 1951", campeao_rsssf="Thomas Bata", obs=_DIVHA + "; " + _WIKI_ANT),

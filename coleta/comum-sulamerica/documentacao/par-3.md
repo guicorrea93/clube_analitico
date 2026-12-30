@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 4025 (4018 com placar); **gols:** 11607; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 61; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 357 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
 - **Observação da competição:** 3º nível paraguaio da região de Assunção (a Primera B Metropolitana), 1939 a 2026, com o nome de cada época: Tercera División (1939-1951), Segunda de Ascenso (1952-1996), Primera de Ascenso (1997-2007) e Primera División B (2008 em diante). Uma edição por título da lista da RSSSF (2026 pela Wikipédia). O torneio do interior (Copa de Campeones da UFI, Primera B Nacional) não entra. Jogos de 2000 a 2026 (2000, 2002-2004 e 2012-2013 parciais; 2001, 2011 e 2014 sem jogos; 2020 cancelado) e o fim de 1964; os outros anos com o campeão e o vice.
 
 ## 2. Edições, fontes e regras
@@ -434,14 +434,8 @@ pacotes e o banco.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/par-3.md`):
 
-- PAR3-001 (media) B classificação (números parciais e punições) — 2004: RSSSF para04 ('Final Standing', 3º nível): todos com 28 jogos; 1 Silvio Pettirossi 58, 2 General Díaz 53 (-1), 3 Trinidense 47, 4 Presidente Hayes 43, 5 Independiente 37, 6 Humaitá 36, 7 Ameliano 36, 8 Resistencia 35, 9 
 - PAR3-002 (media) C W.O. contra a regra da própria coleta — 2006: As duas tabelas (RSSSF para06 linha 1130 e Wikipédia es 'Primera de Ascenso 2006') contam o 1-0 de campo: Resistencia 26 9-7-10 40-45 34 pts, Pilcomayo 26 7-8-11 35-39 29 pts. A regra escrita da coleta ('protestos ganhos
-- PAR3-003 (baixa) B punições sem motivo — 2015: Wikipédia es 'Primera División B 2015', notas da tabela (linhas 217-218 do texto) e dos resultados (603, 1052): 'Atlético Colegiales ganó una protesta contra el club Capitán Figari por el partido de la séptima fecha' (al
-- PAR3-004 (baixa) D artilheiros de uma fonte só (D-75) — 2006; 2007; 2008; 2009; 2010: As páginas de temporada da Wikipédia es (2005-2010) não têm goleadores; a lista 'List of goalscorers' da Wikipédia en (2005-2008) cita a própria RSSSF e dá só o Víctor Aquino em 2007 (o pacote tem também o Fabio Brizuela
-- PAR3-005 (baixa) A vice de fonte única com divergência — 1971: Wikipédia pt 'Primera División B Metropolitana' (lista de campeões e vices de 1952 a 1996, copiada da es: 44 dos 45 vices iguais): 1971 vice Sportivo Ameliano. A RSSSF (para3champ) e a en não têm vice antes de 1997 | SUG
 - PAR3-006 (baixa) B edições sem classificação que a fonte permite — 1964; 2011; 2014: Wikipédia es 'Primera División B 2011' e '2014': a tabela final dá a ordem e os pontos de todos os clubes, e a ficha, os 'descendidos' (2011 Silvio Pettirossi; 2014 Atlántida e Presidente Hayes); RSSSF para64: a tabela d
-- PAR3-007 (baixa) B classificação de 18 jogos — 2000: RSSSF para00, 'Third Level (Primera B) 2000': só as rodadas 1, 3 e duas sem número ('Round 2 missing'), sem tabela; 'Eventual Champions: General Caballero (Zeballos Cué)'. A tabela de 3 ou 4 jogos parece a classificação 
-- PAR3-008 (baixa) F textos e cadastro da edição — 1939-1999; 1964; 2013: Docs da coleta (docs/coleta/par-3.md, 1964 e 1939-1999) e RSSSF para64 (o desempate da Serie A decide quem joga a final) | SUGESTÃO: formato 'sem jogos (só o campeão e o vice)'; em 1964 só a 1ª observação; 2013 num_clube
 
 ## 10. Arquivos e comandos
 

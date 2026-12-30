@@ -78,6 +78,9 @@ class Jogo:
     # importador põe nota_intervalo(data_entre) na observação quando nenhuma outra fonte dá a data
     data_aprox: str | None = None    # a data que o jogo tinha antes da D-228 (o 1º dia do intervalo de até 6 dias; nada no
     # intervalo longo): só para casar com outra fonte e ordenar os jogos, como antes (copa_rsssf); nunca vai para o pacote
+    data_inicio: str | None = None   # D-259 (29/12/2026): jogo suspenso em duas linhas (a da suspensão e a da continuação,
+    # juntadas por _continuados): a data da linha da suspensão, no jogo que fica; o importador grava a data do início
+    # (data_suspenso / suspenso). Era o ler_com_inicio das arg-1, arg-2 e arg-3 (QU-005)
 
 
 @dataclass
@@ -229,6 +232,11 @@ def _linha_tabela_base(l: str) -> dict | None:
         return None
     if v + e + d != j:
         return None
+    # pontos negativos ("8   0  0  8   7-42  -2  [-3]", bol2023:1322): o "-" separado do número de antes é o sinal (antes
+    # o findall dos números tirava o sinal e os pontos ficavam 2)
+    # (só com J V E D separados por espaço: no formato "9 -  7 -  2 -  0 - 26 - 11 - 25" de peru37 o "-" é separador)
+    if len(n) == 7 and re.fullmatch(r"\d{1,3}(?:\s+\d{1,3}){3}\s+\d{1,3}\s*[-:]\s*\d{1,3}\s+-\s?\d{1,3}", m.group("nums").strip()):
+        pts = -pts
     nome = re.sub(r"\s+", " ", m.group("nome")).strip(" .")
     sigla = re.fullmatch(r"(?:[A-Z]\.){3,}[A-Z]?", nome + ".")   # "C.U.R.C.C."
     if (not re.search(r"[A-Za-zÀ-ÿ]{2}", nome) and not sigla) or re.match(r"^(no|team|pos)\b", nome, re.I):
@@ -511,6 +519,26 @@ def _autores(l: str) -> str | None:
     return None
 
 
+def _data_na_nota(nota: str) -> tuple[tuple[int, int, int | None] | None, str]:
+    """RC5-413 (29/12/2026): a data própria do jogo no colchete do fim da linha ("LDU  4-1 Emelec  [Apr 16]", "[2-4 pen,
+    May 13]", "[0-3 pen] [May 6]", "[Caldas on pen; Aug 27]"; jogo adiado, ecua97, ecua98, col97, col98): (dia e mês, a nota
+    sem a data). Só a parte da nota que é uma data inteira (separada por vírgula, ";" ou "] ["); sem ela, (None, nota)."""
+    if not nota or not re.search(r"\d", nota):
+        return None, nota
+    partes = re.split(r"(\s*(?:\]\s*\[|;|,)\s*)", nota)
+    for k in range(len(partes) - 1, -1, -2):   # as partes estão nos índices pares; a última data vale
+        p = partes[k].strip()
+        # só o formato da RSSSF, o mês e o dia ("Apr 16", "May 13, 1998"); "15 de Abril" e "25 de Mayo" são estádios
+        if p and re.fullmatch(r"[A-Z][a-z]{2,8}\.?\s+\d{1,2}(?:,?\s+\d{4})?", p) and _mes(p.split()[0]) and \
+                (md := achar_data(p)):
+            resto = partes[:max(k - 1, 0)] + partes[k + 1:] if k else partes[k + 2:]
+            resto = "".join(resto).strip(" ,;[]")
+            if re.fullmatch(r"(?i)(mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?", resto):   # "[Apr 16, Sun]": o dia da semana
+                resto = ""
+            return md, resto
+    return None, nota
+
+
 def _continuacao(linhas: list[str], i: int) -> list[str]:
     """Linhas de baixo que continuam os autores abertos na linha i ("[A 9, B 68;" e "   C 87]"), até a que fecha o colchete
     (no máximo 3). Para em linha vazia, de jogo ou que abre outro colchete; sem o "]", não junta nada (podia ser escalação)."""
@@ -715,6 +743,9 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         if ult_jogo is not None and s.startswith("[") and (i - ult_l) <= 2 and not _colchete_de_data(s):
             if _NOTA_KW.search(s):
                 ult_jogo.nota = (ult_jogo.nota + " " + s.strip("[] ")).strip()
+                # (RC5-413: o "[Oct 3 - postponed from Aug 18-20 ...]" da linha de baixo, ecua06, NÃO muda a data aqui: com
+                # a data nova o jogo perdia a ligação com a ESPN, que o dá em 20/08, e com ela hora, estádio e os gols com
+                # minuto; fica para a correção da liga)
                 ult_l = i
                 continue
             if (a := _autores(l)):
@@ -808,7 +839,13 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             continue
         j = _jogo(l)
         if j:
-            d = fixa_data(j["data"]) if j["data"] else data
+            # RC5-413: a data própria no colchete do fim da linha (jogo adiado) vale só para o jogo, antes da data da rodada
+            md_nota, nota_sem = _data_na_nota(j["nota"]) if not j["data"] else (None, j["nota"])
+            if md_nota and (dn := data_solta(md_nota)):
+                j["data"], j["nota"] = md_nota, nota_sem
+                d = dn
+            else:
+                d = fixa_data(j["data"]) if j["data"] else data
             # D-228 (25/12/2026): data herdada de um intervalo (o mesmo objeto da data do intervalo: uma data exata de mesmo
             # valor lida depois não conta) -> sem data, com o intervalo em data_entre
             no_int = bool(d) and d is data_int and not j["data"]
@@ -869,10 +906,170 @@ def _continuados(jogos: list[Jogo]) -> None:
                     k.nota = (j.nota + "; " + k.nota).strip("; ")
                     k.gols_texto = k.gols_texto or j.gols_texto
                     j.especial = "duplicado"
+                    # D-259: a data da linha da suspensão fica no jogo (num jogo suspenso duas vezes, vale a 1ª)
+                    if j.data_inicio or j.data:
+                        k.data_inicio = j.data_inicio or j.data
                 else:            # suspenso e jogado de novo: o primeiro fica como abandonado, sem valer
                     j.especial = "abd"
                     k.nota = (k.nota + "; jogo repetido (o primeiro foi suspenso)").strip("; ")
                 break
+
+
+# ------------------------------------------------------------------------------------------------ jogo suspenso (D-259)
+
+# D-259 (Guilherme, 29/12/2026; o critério do QU-005, que era só das arg-1, arg-2 e arg-3, vira regra comum): jogo suspenso
+# e completado em outro dia fica com a data em que COMEÇOU e a nota "suspenso em DD/MM/AAAA e completado em DD/MM/AAAA", no
+# lugar do texto em inglês da página sobre a suspensão (RC5-421). Formas na página da RSSSF:
+# - duas linhas (a da suspensão e a da continuação), que o leitor junta (_continuados, Jogo.data_inicio);
+# - uma linha na data do início, com "continued (on) Mar 14", "remaining 12 on Sep 21", "remaining time on 17 Apr",
+#   "completed Nov 23" na nota;
+# - uma linha na data do fim, com "abd 2-0 53m Mar 6, rem 37m Mar 7" na nota;
+# - as duas datas na nota ("stopped Apr 19 due to bad light, finished Apr 20", col98).
+# Só jogo com placar e sem decisão fora de campo; "not continued" e o resto que não foi jogado ("but ... not showed up",
+# "withdrew") ficam como estão.
+_MES_EN = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
+_DIA_MES = r"(?:(?P<mo>[A-Z][a-z]{2})[a-z]*\.?\s+(?P<di>\d{1,2})\b|(?P<di2>\d{1,2})\s+(?P<mo2>[A-Z][a-z]{2})[a-z]*\b)"
+_CONT = re.compile(r"(?:continued|completed|resumed|finished|remaining\s+(?:\d+\s*'?\s*m?(?:in|inutes)?|time))\s+(?:on\s+|in\s+)?"
+                   + _DIA_MES + r"(?:,\s*(?P<ano>\d{4}))?", re.I)
+_ABD_REM = re.compile(r"\babd\b[^\]]*?\b([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2})\b[^\]]*?\brem\w*\s+\d+\s*'?m?\s+(?:on\s+)?"
+                      r"([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2})\b", re.I)
+# a data do início escrita na nota, antes da continuação ("stopped Apr 19 due to bad light, finished Apr 20")
+_INI_NOTA = re.compile(r"\b(?:suspended|stopped|abandoned|interrupted)\s+(?:on\s+)?" + _DIA_MES, re.I)
+_SUSPENSO = re.compile(r"suspend|interrupt|abandon|\babd\b|\bstopped\b", re.I)
+_NAO_SUSPENSO = re.compile(r"not continued|not showed|not show up|didn.t show|withdrew|annul", re.I)
+
+
+def _mes_dia(m) -> tuple[int, int] | None:
+    mo = (m.group("mo") or m.group("mo2") or "").lower()[:3]
+    di = m.group("di") or m.group("di2")
+    return (_MES_EN[mo], int(di)) if mo in _MES_EN and di else None
+
+
+def _dia_antes(mo: int, di: int, ref):
+    """A data de dia/mês dados que vem antes de ref (ou é ref), no máximo um ano antes."""
+    import datetime as _dt
+    try:
+        return _dt.date(ref.year if (mo, di) <= (ref.month, ref.day) else ref.year - 1, mo, di)
+    except ValueError:
+        return None
+
+
+def _dia_depois(mo: int, di: int, ref, ano: int | None = None):
+    import datetime as _dt
+    try:
+        return _dt.date(ano, mo, di) if ano else _dt.date(ref.year if (mo, di) >= (ref.month, ref.day) else ref.year + 1, mo, di)
+    except ValueError:
+        return None
+
+
+def data_suspenso(x, data: str | None, gm, esp: str) -> tuple[str | None, str]:
+    """(data do jogo, nota) pela D-259; nota vazia quando o jogo não é suspenso e completado depois. x é o Jogo da página
+    (ou qualquer objeto com nota, data e data_inicio); data, a data que o importador ia gravar (a da página ou a de outra
+    fonte, como a ESPN); gm e esp, o placar e o resultado especial que vão para o pacote. Era o data_suspenso das arg-1,
+    arg-2 e arg-3 (QU-005, 29/12/2026, parte 4), aqui com "remaining time on", o dia antes do mês ("17 Apr"), "finished" e
+    as duas datas na nota."""
+    import datetime as _dt
+    if not x or not data or gm is None or esp:
+        return data, ""
+    nota = getattr(x, "nota", "") or ""
+    fim = _dt.date.fromisoformat(data)
+    x_data = getattr(x, "data", None)
+    if getattr(x, "data_inicio", None):   # duas linhas: a da suspensão e a da continuação (a data do jogo)
+        ini_pag = _dt.date.fromisoformat(x.data_inicio)
+        if ini_pag > fim:   # a linha da continuação ficou com o ano errado (1925 Colegiales x Nueva Chicago: "continued
+            # on Jun 29, 1926" gravado em 1925): vale o início da página e o fim é o 1º dia/mês depois dele
+            fim2 = _dia_depois(fim.month, fim.day, ini_pag)
+            if fim2 and fim2 > ini_pag:
+                return ini_pag.isoformat(), f"suspenso em {ini_pag:%d/%m/%Y} e completado em {fim2:%d/%m/%Y}"
+            return data, ""
+        ini = _dia_antes(ini_pag.month, ini_pag.day, fim)
+        if ini and ini < fim:
+            return ini.isoformat(), f"suspenso em {ini:%d/%m/%Y} e completado em {fim:%d/%m/%Y}"
+        return data, ""
+    if not _SUSPENSO.search(nota) or _NAO_SUSPENSO.search(nota):
+        return data, ""
+    if (m := _ABD_REM.search(nota)) and m.group(1).lower() in _MES_EN and m.group(3).lower() in _MES_EN:
+        ini = _dia_antes(_MES_EN[m.group(1).lower()], int(m.group(2)), fim)
+        fim_ = _dia_antes(_MES_EN[m.group(3).lower()], int(m.group(4)), fim)
+        if ini and fim_ == fim and ini < fim:   # a linha está na data do fim
+            return ini.isoformat(), f"suspenso em {ini:%d/%m/%Y} e completado em {fim:%d/%m/%Y}"
+        return data, ""
+    if (m := _CONT.search(nota)) and (md := _mes_dia(m)):
+        mi = _INI_NOTA.search(nota[:m.start()])
+        if mi and (mdi := _mes_dia(mi)):   # as duas datas na nota: valem elas, qualquer que seja a data da linha
+            cands = []
+            for a in (fim.year - 1, fim.year, fim.year + 1):
+                try:
+                    cands.append(_dt.date(a, *mdi))
+                except ValueError:
+                    pass
+            ini = min(cands, key=lambda d: abs((d - fim).days), default=None)   # o dia/mês mais perto da data da linha
+            cont = _dia_depois(*md, ini) if ini else None
+            if ini and cont and cont > ini and (cont - ini).days < 366:
+                return ini.isoformat(), f"suspenso em {ini:%d/%m/%Y} e completado em {cont:%d/%m/%Y}"
+            return data, ""
+        cont = _dia_depois(*md, fim, int(m.group("ano")) if m.group("ano") else None)
+        if cont and cont > fim:   # a linha está na data do início
+            return data, f"suspenso em {fim:%d/%m/%Y} e completado em {cont:%d/%m/%Y}"
+        # a data do jogo é a do fim, que veio de outra fonte (a ESPN: "jogo adiado"); a da página (a da rodada) é o início
+        if cont and cont == fim and x_data and x_data < data:
+            ini = _dt.date.fromisoformat(x_data)
+            if (fim - ini).days < 366:
+                return x_data, f"suspenso em {ini:%d/%m/%Y} e completado em {fim:%d/%m/%Y}"
+    return data, ""
+
+
+# o trecho da nota da página que fala da suspensão (sai da observação quando a nota em português entra: RC5-421)
+_FALA_SUSPENSAO = re.compile(r"suspend|interrupt|abandon|\babd\b|\bstopped\b|continu|complet|resum|remaining|\brem\b|finished",
+                             re.I)
+_MINUTO = re.compile(r"\b(?:at|in)\s+(\d{1,3}(?:\+\d{1,2})?)(?![\d:+-]|\s*[-:]\s*\d|\s*sec)", re.I)
+
+
+def _minuto_suspensao(nota: str) -> str | None:
+    """O minuto da suspensão na nota da página ("Suspended in 42'", "abandoned at 1:2 in 76m", "abandoned in 90+1"), só no
+    trecho entre a suspensão e a continuação."""
+    ms = re.search(r"suspend|interrupt|abandon|\babd\b|\bstopped\b", nota or "", re.I)
+    if not ms:
+        return None
+    resto = nota[ms.end():]
+    mc = re.search(r"continu|complet|resum|remaining|\brem\b|finished|;|\]", resto, re.I)
+    m = _MINUTO.search(resto[:mc.start()] if mc else resto)
+    return m.group(1) if m else None
+
+
+def sem_suspensao(nota: str) -> str:
+    """A nota da página sem o trecho da suspensão (RC5-421): cada parte (separada por ";" ou "][") que fala da suspensão ou
+    da continuação sai, a partir da palavra (fica o que vem antes: "at Atlanta Suspended in 43'" -> "at Atlanta")."""
+    partes = []
+    for p in re.split(r"\s*(?:;|\]\s*\[)\s*", nota or ""):
+        if (m := _FALA_SUSPENSAO.search(p)):
+            p = p[:m.start()]
+        p = p.strip(" ,.;:()[]")
+        if p:
+            partes.append(p)
+    return "; ".join(partes)
+
+
+def suspenso(x, data: str | None, gm, esp: str, obs: list[str], cru: str | None = None) -> tuple[str | None, list[str]]:
+    """D-259 no importador (ligas e copas): (data, observações) do jogo, com a data em que ele começou e a nota "suspenso
+    em ... e completado em ..." (com o minuto da suspensão, quando a página dá: "suspenso em 30/05/1936 (aos 42') e
+    completado em 29/06/1936") no lugar do texto da página sobre a suspensão (RC5-421). cru: o texto da nota da página
+    como entrou em obs (a copa_rsssf tira antes o local e os pênaltis); por padrão, x.nota. Sem suspensão, nada muda."""
+    nova, nota = data_suspenso(x, data, gm, esp)
+    if not nota:
+        return data, obs
+    obs = list(obs)
+    if nova == getattr(x, "data", None):   # não foi adiado: começou na data da página e terminou na da ESPN
+        obs = [o for o in obs if not o.startswith("jogo adiado: data da ESPN")]
+    pag = getattr(x, "nota", "") or ""
+    cru = pag if cru is None else cru
+    if cru:
+        limpo = sem_suspensao(cru)
+        obs = [limpo if o == cru else o for o in obs]
+    if (mi := _minuto_suspensao(pag)):
+        nota = nota.replace(" e completado", f" (aos {mi}') e completado", 1)
+    obs.append(nota)
+    return nova, obs
 
 
 _MATA_MATA = {"Oitavas de final", "Quartas de final", "Semifinal", "Final", "Desempate do título", "Desempate do 2º lugar",

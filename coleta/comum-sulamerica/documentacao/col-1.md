@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 101, de 1948 a 2025 Finalización; 6 sem jogos.
-- **Jogos:** 23800 (23788 com placar); **gols:** 63517; **gols com autor:** 22909 (36%); **cartões:** 40533.
+- **Jogos:** 23801 (23789 com placar); **gols:** 63517; **gols com autor:** 22909 (36%); **cartões:** 40533.
 - **Clubes:** 42; **artilheiros:** 100 edições com artilheiro (123 linhas, com empates).
 - **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 2422 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** c91955e24.
 - **Observação da competição:** 1ª divisão colombiana de 1948 a 2025: um campeão por ano até 2001 (1989 sem campeão; 1995/96 e 1996/97 no calendário europeu) e uma edição por torneio (Apertura e Finalización) de 2002 em diante. Jogos de 1948-1986, 1988-1990 e 1995/96 em diante; 1987 e 1991-1995 só com a tabela final e o campeão.
 
 ## 2. Edições, fontes e regras
@@ -47,7 +47,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 53.
 - **Edições com alguma tabela divergente** (40; motivo no relatório, na edição): 1948, 1949, 1950, 1951, 1952, 1954, 1956, 1957, 1958, 1959, 1960, 1962, 1963, 1964, 1965, 1966, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988, 1990, 1995/96, 1999, 2003 Apertura, 2012 Finalización.
 - **Edições sem tabela para conferir** (8): 1987, 1989, 1991, 1992, 1993, 1994, 1995, 1998.
-- **Edições com menos jogos que o esperado:** 1952 (209 de 210), 1964 (311 de 312), 1995/96 (455 de 456).
+- **Edições com menos jogos que o esperado:** 1952 (209 de 210), 1964 (311 de 312).
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 2007 Finalización (189 de 188), 2009 Apertura (189 de 188), 2009 Finalización (189 de 188), 2010 Finalización (189 de 188).
 
 ## 4. Cobertura de cada campo, por década
@@ -61,7 +61,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1960s | 10 | 3196 | 87% | 0% | 88% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 3646 | 22% | 0% | 42% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 2584 | 20% | 0% | 71% | 0% | 0% | 0% | 0% | 0.0 |
-| 1990s | 10 | 1977 | 91% | 0% | 85% | 0% | 0% | 0% | 2% | 0.0 |
+| 1990s | 10 | 1978 | 91% | 0% | 85% | 0% | 0% | 0% | 2% | 0.0 |
 | 2000s | 18 | 3825 | 100% | 44% | 99% | 44% | 44% | 0% | 99% | 1.2 |
 | 2010s | 20 | 3969 | 100% | 97% | 94% | 97% | 97% | 50% | 87% | 5.6 |
 | 2020s | 11 | 2413 | 100% | 100% | 96% | 100% | 100% | 70% | 99% | 5.7 |
@@ -217,7 +217,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1988: Apertura (liga); Finalización (liga); Octogonal final (liga)
 - 1989: Apertura (liga); Finalización (liga); Quadrangulares semifinais (grupos, 2 grupos); Repescagem dos quadrangulares (liga)
 - 1990: Apertura (liga); Finalización (liga); Quadrangulares semifinais (grupos, 2 grupos); Quadrangular final (liga)
-- 1995/96: Copa Mustang I (liga); Copa Mustang II (liga); Quadrangulares semifinais (grupos, 4 grupos); Quadrangular final (liga)
+- 1995/96: Copa Mustang I (liga); Copa Mustang II (liga); Quadrangulares semifinais (grupos, 4 grupos); Quadrangular de classificação à Copa Conmebol (liga); Quadrangular final (liga)
 - 1996/97: Copa Mustang I (liga); Copa Mustang II (grupos, 2 grupos); Quadrangular final (liga)
 - 1998: Primeira fase (liga); Segunda fase (grupos, 2 grupos); Octogonal final (grupos, 2 grupos); Final (mata_mata, ida_volta)
 - 1999: Apertura (liga); Finalización (liga); Final do Finalización (mata_mata, ida_volta); Quadrangulares semifinais (grupos, 2 grupos); Final (mata_mata, ida_volta)
@@ -425,7 +425,12 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/col-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 103)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 2)
+
+- **col96 · 555:** «ATLTICO BUCARAMANGA» → «ATLETICO BUCARAMANGA»: erro de digitação da página ("ATLTICO"): o jogo Atlético Bucaramanga 0-0 Envigado de 24/03/1996 sumia (RC5-410)
+- **col96 · 469:** «21/02/96 (first 2 matches 7/03/96)» → «21/02/96»: título da rodada com texto depois da data: a data da rodada é 21/02/1996; os 2 primeiros jogos foram em 07/03/1996 (RC5-411)
+
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 106)
 
 - **1957 · wiki-es_1957:1090:** [anulado, fase = Octogonal (cancelado)] octogonal cancelado depois de 3 rodadas ("Octogonal (Cancelado)") (CO-013)
 - **1957 · wiki-es_1957:1094:** [anulado, fase = Octogonal (cancelado)] octogonal cancelado depois de 3 rodadas ("Octogonal (Cancelado)") (CO-013)
@@ -530,6 +535,9 @@ Registradas em `coleta/col-1/explicacoes.py`; cada uma também aparece no relat�
 - **1995/96 · col96:282:** [descartado] 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
 - **1995/96 · col96:283:** [descartado] 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
 - **1995/96 · col96:284:** [descartado] 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- **1995/96 · col96:470:** [data = 1996-03-07, obs = jogado em 07/03/1996, fora da data da rodada de 21/02/1996 (RSSSF: "21/02/96 (first 2 matches 7/03/96)") (RC5-411)] data própria do jogo, 07/03/1996, escrita no título da rodada de 21/02 (RC5-411)
+- **1995/96 · col96:471:** [data = 1996-03-07, obs = jogado em 07/03/1996, fora da data da rodada de 21/02/1996 (RSSSF: "21/02/96 (first 2 matches 7/03/96)") (RC5-411)] data própria do jogo, 07/03/1996, escrita no título da rodada de 21/02 (RC5-411)
+- **1995/96 · col96:510:** [data = 1996-03-07, obs = jogo da rodada de 17/03/1996 jogado antes, em 07/03/1996 (RSSSF: "Played ahead (7/03/96)" e "[Deportivo Pereira - America played 7/03/96]" na rodada de 17/03) (RC5-411)] jogo antecipado para 07/03/1996 ("Played ahead (7/03/96)", col96:509) (RC5-411)
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 1)
 
@@ -625,11 +633,12 @@ regra. REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, �
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/col-1.md`):
 
-- CO-015 (media) C placares — 1948, 1949, 1974, 1977, 1979, 2001 e jogos 2005-2018 com a ESPN: RSSSF Cross-Table col48/col49 (fonte independente da Wikipédia, base da coleta nesses anos), jogos das fases finais col74-col79, Wikipédia es 2001, ESPN | SUGESTÃO: corrigir 1948-1949 pela tabela de confrontos da RSSSF (
 - CO-016 (media) B ajustes de pontos — 1983 a 1999 (fases finais) e 1995: RSSSF 'Bonus Table' em col83-col88, col93, col94; '[BP: 1.5]' em col98; 'Top-4 of Apertura and Finalizacion obtain bonus points' em col90-col92; col95 '11.Deportivo Tulua ... [2 pts deducted]' | SUGESTÃO: bônus em ajuste
 - CO-020 (baixa) C cobertura de datas — 1952-1963, 1968-1988: Wikipédia es: 'Fecha 1 — 1 de marzo de 1964', 'Fecha 1 septiembre 14' (1957), 'Fecha 1 (Marzo 5)' (1989); contagem por ano em revisao/CO/saida_cobertura_datas.txt | SUGESTÃO: ler a data do título da rodada nos formatos '
 - CO-022 (baixa) Seção 3 documentação — 38 edições com tabela divergente: achados de jogos e placares acima | SUGESTÃO: cada divergência com explicação ou correção em explicacoes.py; esperados() só com tabelas da mesma fase; mexer em: coleta/col-1/importar.py esperados() e diagnostico(), colet
-- RC5-028 (media) C jogos duplicados (rodada interzonal) — 1995/96: RSSSF col96: 'Oct 10 (A vs B)' nas linhas 100 e 222, mesma rodada listada nos dois grupos (o mesmo defeito do ARG2-017 na arg-2) | SUGESTÃO: ler a rodada interzonal uma vez só (16 jogos a menos) e a data 10/10/1995 ('Oct
+- RC5-410 (media) C jogos que faltam (linha não lida) — 1995/96: A página tem o jogo, com o nome escrito errado: col96:553 'ATLTICO BUCARAMANGA - ENVIGADO F.C. 0-0' (24/03/96); a linha some calada, apesar de o importador dever parar em linha não lida (recado da parte 1) | SUGESTÃO: At
+- RC5-411 (media) C datas (cabeçalho com texto) — 1995/96: col96: '21/02/96 (first 2 matches 7/03/96)' e 'Played ahead (7/03/96)' / '[Deportivo Pereira - America played 7/03/96]': o cabeçalho com texto não é lido e a rodada herda a data anterior | SUGESTÃO: Huila x Cali e Millon
+- RC5-412 (baixa) C fases (nome) — 1995/96: col96: 'CUADRANGULAR FINAL (Fourth Stage)' e, à parte, 'CALIFICACION CONMEBOL (Fourth Stage)' com tabela própria (Santa Fe 14, Envigado 11, Tuluá 6, Medellín 1). A ordem final saiu certa, mas o painel vai mostrar 8 clube
 
 ## 10. Arquivos e comandos
 

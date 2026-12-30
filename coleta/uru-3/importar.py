@@ -29,9 +29,9 @@ import rebaixados_sul  # noqa: E402
 from clubes_uru3 import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao, PASTA_DADOS  # noqa: E402
-from explicacoes import CORRIGE, ESPERA_OK, EXPLICACOES, EXTRAS, SEM_VICE, TOPS_RSSSF  # noqa: E402
+from explicacoes import CORRIGE, ESPERA_OK, EXPLICACOES, EXTRAS, SEM_VICE, SOBRAS_DO_JOGO_DE_CIMA, TOPS_RSSSF, TRADUZ_OBS  # noqa: E402
 from ler_rsssf import campeoes, ranking, fim_padrao, linhas as linhas_rsssf  # noqa: E402
-from rsssf_sul import chave, nota_intervalo  # noqa: E402
+from rsssf_sul import chave, nota_intervalo, suspenso  # noqa: E402
 
 PROMOCAO = "Desempate da promoção (contra a 2ª divisão)"
 # ordem das fases (quanto maior, mais longe o clube chegou). Os torneios do ano (Apertura, Clausura, Intermedio, Competencia)
@@ -100,6 +100,23 @@ def nome_fase(f: str, fases: set[str]) -> str:
 
 def id_edicao(e: Edicao) -> str:
     return re.sub(r"[^0-9a-z]+", "-", chave(e.temporada))
+
+
+# RC5-420 (29/12/2026): palavras em inglês que ainda sobram numa observação (vão para o relatório)
+_INGLES = re.compile(r"\b(aet|pen|not played|awarded|award|due to|suspended|dns|originally|since|finished|annulled|"
+                     r"abandoned|forfeited|fielded|failing|failure|failed|stood|unchanged|revoked|ineligibl\w*|win)\b", re.I)
+
+
+def obs_pt(obs: str, pid: str, log: list[str]) -> str:
+    """Observação do jogo em português (RC5-420): tira o fim da nota do jogo de cima que caiu neste
+    (explicacoes.SOBRAS_DO_JOGO_DE_CIMA) e traduz o texto da RSSSF (explicacoes.TRADUZ_OBS)."""
+    if obs in SOBRAS_DO_JOGO_DE_CIMA:
+        return ""
+    for rx, novo in TRADUZ_OBS:
+        obs = re.sub(rx, novo, obs)
+    if _INGLES.search(obs):
+        log.append(f"observação ainda com inglês (RC5-420): {pid}: {obs}")
+    return obs
 
 
 def especial(esp: str) -> str:
@@ -253,7 +270,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "ajuste": aj_c, "aj_motivo": aj_m, "obs": notas.get(c, ""),
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         fases = ordem_final.ordem_fases(p, p["jogos"], nf, eh_mata, pv)
-        chave_d02 = lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"])
+        chave_d02 = lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"])
         if anual:
             # URU3-003 (parte 3b): a página publica a "Tabla Anual" (a tabela oficial, que dá o título e o acesso: a soma das
             # fases de liga de cada clube; 2011/12 em diante): a ordem é a dela (D-74 A), e os clubes que ela não ordena (os
@@ -463,11 +480,14 @@ def gravar(eds: list[dict]) -> None:
                 venc = j["m"] if j["esp"] == "wo_m" else j["v"]
                 if gm is not None:   # jogo disputado, pontos dados pelo tribunal: o placar de campo vai para a observação
                     obs.append(f"pontos para o {venc} (decisão fora de campo); placar em campo {gm}-{gv}")
-                    esp = "awd"
+                    # RC5-407 (29/12/2026; plano de coleta e D-229): com vencedor e sem placar oficial é "wo" ("awd"
+                    # sem gols é a derrota para os dois)
+                    esp = "wo"
                 else:
                     obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
-            if x and x.gm_of is not None and (x.gm, x.gv) != (x.gm_of, x.gv_of):
+            # "sem_placar_campo" do CORRIGE: a nota com o placar dado era de outro jogo (1998, uru98:1116; resposta de 29/12/2026)
+            if x and x.gm_of is not None and (x.gm, x.gv) != (x.gm_of, x.gv_of) and not j.get("sem_placar_campo"):
                 obs.append(f"placar em campo {x.gm}-{x.gv}" if x.gm is not None else "decidido fora de campo")
             if x and getattr(x, "ambos_perdem", False):   # "both awarded 0-3" (PER2-012, PER3-003, 24/12/2026)
                 obs.append("derrota dada aos dois clubes, sem vencedor")
@@ -543,12 +563,15 @@ def gravar(eds: list[dict]) -> None:
                 data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
                 if not data:
                     obs.append(nota_intervalo(x.data_entre))
+            # D-259 (29/12/2026; o QU-005 como regra comum, rsssf_sul.suspenso): jogo suspenso e completado em outro dia: a
+            # data em que começou, com a nota "suspenso em ... e completado em ..." no lugar do texto da página (RC5-421)
+            data, obs = suspenso(x, data, gm, esp, obs)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,
                                   {"wikipedia": "Wikipédia (es)"}.get(base, "RSSSF"), fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else texto_autores,
-                                  "; ".join(o for o in obs if o)])
+                                  obs_pt("; ".join(o for o in obs if o), pid, d["log"])])
         # classificação final
         for r in d["final"]:
             L["classificacao_final"].append([e.temporada, r["pos"], r["clube"], r["j"], r["v"], r["e"], r["d"], r["gp"], r["gc"],

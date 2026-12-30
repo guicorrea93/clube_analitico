@@ -66,7 +66,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 9 | 44% | 0% | 22% | 44% | 0% | 0% | 0% | 0.0 |
 | 2000s | 10 | 1135 | 92% | 0% | 98% | 1% | 0% | 0% | 51% | 0.0 |
-| 2010s | 10 | 2232 | 93% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 10 | 2232 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 1508 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
@@ -473,7 +473,7 @@ Registradas em `coleta/par-2/explicacoes.py`; cada uma também aparece no relat�
 - **2000 · wiki-es_2000:185:** tabela do grupo depois da 7ª rodada (só o 1º turno; a página não traz a do grupo inteiro), sem como conferir
 - **2000 · wiki-es_2000:301:** tabela do grupo depois da 7ª rodada (só o 1º turno; a página não traz a do grupo inteiro), sem como conferir
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 36)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 37)
 
 - **1910:** Campeão: Nacional (B), o time de reservas do Nacional; subiu o vice, Sol de América (RSSSF e Wikipédia).
 - **1913:** Campeão River Plate pela lista da RSSSF (e por a página histórica da RSSSF (parahist.html)); a lista da Wikipédia em espanhol diz que o torneio não foi disputado. Fica a RSSSF.
@@ -496,6 +496,7 @@ Registradas em `coleta/par-2/explicacoes.py`; cada uma também aparece no relat�
 - **2011:** Fase regular pelo anexo de resultados da Wikipédia (a página da temporada só tem a matriz, sem data); o anexo e a matriz dão os mesmos placares. As duas tabelas (Wikipédia e RSSSF) contam os jogos decididos fora de campo cada uma de um jeito (a da Wikipédia zera os gols de quem perdeu os pontos); o Colegiales 0-1 Fernando de la Mora da rodada 25 fica 1-0 pelo Soccerway (fecha a tabela da RSSSF); o Sportivo Iteño tem 1 gol de diferença, de uma tabela só.
 - **2011:** Protesto do Deportivo Capiatá contra o Cerro Porteño PF: é o jogo da rodada 19 (Soccerway: 1-2), que vai como decidido fora de campo, com o placar da Wikipédia (2-1) na observação (antes, o ajuste ia só na classificação).
 - **2011:** Cerro Porteño PF e Sportivo Carapeguá terminaram empatados em pontos: dois jogos de desempate pelo título.
+- **2011:** Datas (D-258, 29/12/2026; RC5-404; como a col-2 2011): o título de cada rodada do anexo dá só o intervalo ("Fecha 1 (19 y 20 de marzo)") e a coluna "Día" de cada jogo dá o dia da semana ("Sab", "Dom", "Lu", com rowspan). Dentro do intervalo de dois dias, cada dia da semana cai num dia só: 154 jogos ganham a data, com a nota "dia pela coluna Día da página" (antes sem data, pela D-228). Os outros 30 já tinham a data: 28 de rodadas de um dia só e os 2 do desempate do título (ler_rsssf.dia_pela_coluna).
 - **2012:** Sport Colombia e River Plate: a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol). O General Díaz 1-1 Paranaense da rodada 18 fica 0-0 pelo Soccerway (fecha a tabela). Rodada 28 com a data do Soccerway (29/09); o W.O. 3 de Febrero x Sportivo Iteño em 16/09 (rodada 26).
 - **2012:** Ficam os placares da Wikipédia (D-13) em que o Soccerway diverge e a tabela não decide: Sportivo Trinidense 1-0 General Caballero (Soccerway 3-0), Sport Colombia 1-2 2 de Mayo (1-1), Sport Colombia 4-1 River Plate (5-1), Sportivo Iteño 3-0 General Díaz (2-0, e 22/08 em vez de 11/08) (PAR2-020).
 - **2013:** Falta na página o River Plate x 12 de Octubre (as tabelas contam). Independiente CG e River Plate: um resultado diferente (1-0 para um lado ou para o outro) e Paranaense: 1 gol — a tabela da Wikipédia em espanhol não bate com os resultados da própria página (1 gol).
@@ -545,9 +546,8 @@ o banco.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/par-2.md`):
 
-- PAR2-005 (alta) B classificação (fase final, D-02) — 1999; 2000; 2001; 2003: D-02 (A): abaixo do vice, a ordem da última fase de liga. RSSSF: 1999 liguilla final (5 j): Universal 13, Nacional 9, Sport Colombia 6, Iteño 1 (para99); 2000 'Final Stage' (top-5 dos dois grupos): Libertad 40, Sport Col
 - PAR2-020 (baixa) C placares e datas a conferir (uma fonte só) — 2012; 2013; 2014; 2015; 2025: Soccerway: 3-0, 1-1, 5-1, 2-0; 0-2; 2-1, 2-1; 3-0, 2-1, 2-0; transfermarkt 2025-06-25. As tabelas da Wikipédia batem com o placar do pacote nesses jogos (salvo os casos de 1 gol de 2012 já explicados). | SUGESTÃO: manter
-- RC5-135 (baixa) E cidade — 2026: Wikipédia es División Intermedia 2026 (data/coleta/par-2/wikipedia/es_2026.txt l.25: '[[Club 3 de Noviembre|3 de Noviembre]] de [[Asunción]], subcampeón de la Primera División B'; bandeira de Asunción nas l.19 e 318) | S
+- RC5-404 (media) C datas (D-228) — 2011: A página dá a rodada como '(19 y 20 de marzo)', mas cada jogo tem a coluna 'Día' ('Sab'/'Dom', com rowspan): o dia de cada jogo está na própria página (data/coleta/par-2/wikipedia/es_2011-anexo.txt l.11-30); a coleta fez
 
 ## 10. Arquivos e comandos
 

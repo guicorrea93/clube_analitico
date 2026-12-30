@@ -26,6 +26,7 @@ REBAIXADOS_FORA.update(res.fora). `eds` são os dicionários do montar() de cada
 from __future__ import annotations
 
 import re
+from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -245,9 +246,27 @@ def _resolve(clube, nome: str, alvo: str, ano: int, da_edicao: set[str]) -> str 
     return achados[0] if achados else None
 
 
+def _fases_regulares(jogos: list[dict], mata=None) -> set[str]:
+    """Fases da fase regular de uma edição (RC5-417, revisão de 29/12/2026): as que não são desempate (ordem_final.
+    eh_desempate) nem mata-mata. Com `mata` (o da liga: a arg-2 passa o seu MATA), é mata-mata o que ele diz; sem ele, pela
+    estrutura dos jogos: a fase sem nome ("", a liga do ano) ou de pontos corridos (ordem_final.de_pontos_corridos: grupos
+    de 3 ou mais, quase todos os confrontos jogados). Reducido, repescagem e promoção (confrontos soltos) ficam de fora."""
+    por_fase: dict[str, list[dict]] = {}
+    for g in jogos:
+        por_fase.setdefault(g["fase"], []).append(g)
+    regs = set()
+    for f, js in por_fase.items():
+        if ordem_final.eh_desempate(f):
+            continue
+        if (not mata(f)) if mata is not None else (f == "" or ordem_final.de_pontos_corridos(js)):
+            regs.add(f)
+    return regs
+
+
 def calcular(eds: list[dict], clube, pasta_dados: Path, linhas=None, fim_padrao=None, abaixo=None,
              listas: dict[str, set[str]] | None = None, nao_marcar: dict[str, dict[str, str]] | None = None,
-             usar_wiki: bool = True) -> Resultado:
+             usar_wiki: bool = True, mata=None) -> Resultado:
+    """mata: o mata-mata da liga (opcional), para o filtro da edição seguinte (_fases_regulares)."""
     res = Resultado()
     listas = listas or {}
     nao_marcar = nao_marcar or {}
@@ -263,6 +282,7 @@ def calcular(eds: list[dict], clube, pasta_dados: Path, linhas=None, fim_padrao=
         j = next((j for j in range(i + 1, len(eds)) if eds[j]["e"].ano_inicio > e.ano_inicio), None)
         prox = clubes_ed[j] if j is not None and clubes_ed[j] and \
             eds[j]["e"].ano_inicio <= max(e.ano_inicio, getattr(e, "ano_fim", e.ano_inicio) or e.ano_inicio) + 1 else None
+        j_prox = j   # (o j de baixo, da Wikipédia, é outro)
         ab = abaixo(e) if callable(abaixo) else abaixo   # a divisão de baixo pode mudar com a época (ven-3)
         # --- Wikipédia
         wiki: dict[str, str] = {}   # clube -> origem
@@ -325,18 +345,42 @@ def calcular(eds: list[dict], clube, pasta_dados: Path, linhas=None, fim_padrao=
                 rsssf_info = True
         # --- decisão
         marcar, fora = set(), set()
+        # RC5-417 (revisão de 29/12/2026): "joga a edição seguinte" conta só a fase regular dela; quem lá só joga um
+        # mata-mata (Reducido, repescagem, promoção) ou um desempate continua com a marca explícita das fontes (arg-2
+        # 1994/95, Deportivo Italiano: "[Relegated; worst average]", e em 1995/96 só as quartas do Reducido). O clube que está
+        # na classificação seguinte sem jogos nela (edição só com a tabela) conta como antes
+        jogos_prox = eds[j_prox]["p"]["jogos"] if prox is not None else []
+        regs_prox = _fases_regulares(jogos_prox, mata) if prox is not None else set()
         for c in sorted(set(wiki) | set(rsssf)):
             origem = "; ".join(x for x in (wiki.get(c), rsssf.get(c)) if x)
             if c in nao_marcar.get(t, {}):
                 fora.add(c)
                 d["log"].append(f"rebaixado nas fontes ({origem}), não marcado: {c} ({nao_marcar[t][c]})")
                 continue
-            if prox is not None and c in prox:
+            # o campeão da edição subiu (ven-3 2017: o Madeira Club Lara, campeão, vendeu a vaga da Segunda e saiu; a página
+            # da Wikipédia de 2018 o põe entre os "Descendidos a los Torneos Estadales")
+            if c == d.get("campeao"):
                 fora.add(c)
-                msg = f"rebaixado nas fontes ({origem}), mas joga a edição seguinte desta liga: {c}, não marcado"
+                msg = f"rebaixado nas fontes ({origem}), mas é o campeão desta edição (subiu de divisão): {c}, não marcado"
                 d["log"].append(msg)
                 res.divergencias.append(f"{t}: {msg}")
                 continue
+            if prox is not None and c in prox:
+                fs = [g["fase"] for g in jogos_prox if c in (g["m"], g["v"])]
+                # (fase regular também é a fase em que o clube jogou 3 jogos ou mais, fora os desempates: o Apertura e o
+                # Clausura da ven-3 2006/07, com os jogos incompletos na fonte; o mata-mata dá no máximo 2 por fase)
+                n_fs = Counter(f for f in fs if not ordem_final.eh_desempate(f))
+                if not fs or any(f in regs_prox for f in fs) or any(n >= 3 for n in n_fs.values()):
+                    fora.add(c)
+                    msg = f"rebaixado nas fontes ({origem}), mas joga a edição seguinte desta liga: {c}, não marcado"
+                    d["log"].append(msg)
+                    res.divergencias.append(f"{t}: {msg}")
+                    continue
+                msg = (f"rebaixado nas fontes ({origem}); na edição seguinte ({eds[j_prox]['e'].temporada}) só joga o mata-mata "
+                       f"({', '.join(sorted(set(fs)))}, {len(fs)} jogo(s)), não a fase regular: {c}, marcado (a marca da "
+                       f"fonte vale; RC5-417)")
+                d["log"].append(msg)
+                res.divergencias.append(f"{t}: {msg}")
             marcar.add(c)
             if wiki_info and rsssf_info and (c in wiki) != (c in rsssf):
                 so = "Wikipédia" if c in wiki else "RSSSF"

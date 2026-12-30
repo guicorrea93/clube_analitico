@@ -155,12 +155,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1936-0029,1936,Fase única,,10,1936-11-22,,Unión Española,Audax Italiano,2,2,,,,,,,RSSSF,rsssf:chile36:72 ogol:7352134,,
 1936-0030,1936,Fase única,,10,1936-11-22,,Santiago Morning,Badminton,7,3,,,,,,,RSSSF,rsssf:chile36:73 ogol:7352135,,
 1937-0001,1937,Fase única,,1,,,Colo Colo,Unión Española,2,0,,,,,,,RSSSF,rsssf:chile37:54,,
-1937-0002,1937,Fase única,,1,,,Badminton,Santiago Wanderers,,,,,awd,,,,RSSSF,rsssf:chile37:55,,pontos para o Badminton (decisão fora de campo); placar em campo 3-4; (win awarded to Badminton)
+1937-0002,1937,Fase única,,1,,,Badminton,Santiago Wanderers,,,,,wo,,,,RSSSF,rsssf:chile37:55,,pontos para o Badminton (decisão fora de campo); placar em campo 3-4; (win awarded to Badminton)
 1937-0003,1937,Fase única,,1,,,Santiago Morning,Magallanes,0,4,,,,,,,RSSSF,rsssf:chile37:56,,
 1937-0004,1937,Fase única,,2,,,Unión Española,Santiago Wanderers,2,1,,,,,,,RSSSF,rsssf:chile37:60,,
 1937-0005,1937,Fase única,,2,,,Colo Colo,Magallanes,3,3,,,,,,,RSSSF,rsssf:chile37:61,,
 1937-0006,1937,Fase única,,2,,,Badminton,Audax Italiano,3,3,,,,,,,RSSSF,rsssf:chile37:62,,
-1937-0007,1937,Fase única,,3,,,Santiago Wanderers,Magallanes,,,,,awd,,,,RSSSF,rsssf:chile37:66,,pontos para o Magallanes (decisão fora de campo); placar em campo 2-1; (win awarded to Magallanes)
+1937-0007,1937,Fase única,,3,,,Santiago Wanderers,Magallanes,,,,,wo,,,,RSSSF,rsssf:chile37:66,,pontos para o Magallanes (decisão fora de campo); placar em campo 2-1; (win awarded to Magallanes)
 1937-0008,1937,Fase única,,3,,,Unión Española,Audax Italiano,2,3,,,,,,,RSSSF,rsssf:chile37:67,,
 1937-0009,1937,Fase única,,3,,,Colo Colo,Santiago Morning,5,2,,,,,,,RSSSF,rsssf:chile37:68,,
 1937-0010,1937,Fase única,,4,,,Magallanes,Audax Italiano,5,3,,,,,,,RSSSF,rsssf:chile37:72,,
@@ -178,21 +178,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1937-0022,1937,Fase única,,8,,,Unión Española,Colo Colo,1,2,,,,,,,RSSSF,rsssf:chile37:96,,
 1937-0023,1937,Fase única,,8,,,Santiago Wanderers,Badminton,0,1,,,,,,,RSSSF,rsssf:chile37:97,,
 1937-0024,1937,Fase única,,8,,,Magallanes,Santiago Morning,5,6,,,,,,,RSSSF,rsssf:chile37:98,,
-1937-0025,1937,Fase única,,9,,,Santiago Wanderers,Unión Española,,,,,awd,,,,RSSSF,rsssf:chile37:103,,pontos para o Unión Española (decisão fora de campo); placar em campo 2-1; (win awarded to Unión Española)
+1937-0025,1937,Fase única,,9,,,Santiago Wanderers,Unión Española,,,,,wo,,,,RSSSF,rsssf:chile37:103,,pontos para o Unión Española (decisão fora de campo); placar em campo 2-1; (win awarded to Unión Española)
 1937-0026,1937,Fase única,,9,,,Magallanes,Colo Colo,1,3,,,,,,,RSSSF,rsssf:chile37:104,,
 1937-0027,1937,Fase única,,9,,,Audax Italiano,Badminton,5,3,,,,,,,RSSSF,rsssf:chile37:105,,
 1937-0028,1937,Fase única,,10,,,Magallanes,Santiago Wanderers,5,2,,,,,,,RSSSF,rsssf:chile37:109,,
-1937-0029,1937,Fase única,,10,,,Audax Italiano,Unión Española,,,,,awd,,,,RSSSF,rsssf:chile37:110,,pontos para o Unión Española (decisão fora de campo); placar em campo 2-1; (win awarded to Unión Española)
+1937-0029,1937,Fase única,,10,,,Audax Italiano,Unión Española,,,,,wo,,,,RSSSF,rsssf:chile37:110,,pontos para o Unión Española (decisão fora de campo); placar em campo 2-1; (win awarded to Unión Española)
 1937-0030,1937,Fase única,,10,,,Santiago Morning,Colo Colo,3,3,,,,,,,RSSSF,rsssf:chile37:111,,
 1937-0031,1937,Fase única,,11,,,Audax Italiano,Magallanes,1,1,,,,,,,RSSSF,rsssf:chile37:115,,
 1937-0032,1937,Fase única,,11,,,Santiago Morning,Santiago Wanderers,4,0,,,,,,,RSSSF,rsssf:chile37:116,,
 1937-0033,1937,Fase única,,11,,,Badminton,Unión Española,3,4,,,,,,,RSSSF,rsssf:chile37:117,,
 1937-0034,1937,Fase única,,12,,,Santiago Morning,Audax Italiano,2,5,,,,,,,RSSSF,rsssf:chile37:121,,
-1937-0035,1937,Fase única,,12,,,Badminton,Magallanes,,,,,awd,,,,RSSSF,rsssf:chile37:122,,pontos para o Magallanes (decisão fora de campo); placar em campo 6-6; (win awarded to Magallanes)
+1937-0035,1937,Fase única,,12,,,Badminton,Magallanes,,,,,wo,,,,RSSSF,rsssf:chile37:122,,pontos para o Magallanes (decisão fora de campo); placar em campo 6-6; (win awarded to Magallanes)
 1937-0036,1937,Fase única,,12,,,Colo Colo,Santiago Wanderers,5,0,,,,,,,RSSSF,rsssf:chile37:123,,
 1937-0037,1937,Fase única,,13,,,Badminton,Santiago Morning,1,5,,,,,,,RSSSF,rsssf:chile37:127,,
 1937-0038,1937,Fase única,,13,,,Colo Colo,Audax Italiano,7,2,,,,,,,RSSSF,rsssf:chile37:128,,
-1937-0039,1937,Fase única,,13,,,Unión Española,Magallanes,,,,,awd,,,,RSSSF,rsssf:chile37:129,,pontos para o Magallanes (decisão fora de campo); placar em campo 1-1; (win awarded to Magallanes)
+1937-0039,1937,Fase única,,13,,,Unión Española,Magallanes,,,,,wo,,,,RSSSF,rsssf:chile37:129,,pontos para o Magallanes (decisão fora de campo); placar em campo 1-1; (win awarded to Magallanes)
 1937-0040,1937,Fase única,,14,,,Colo Colo,Badminton,3,3,,,,,,,RSSSF,rsssf:chile37:133,,
 1937-0041,1937,Fase única,,14,,,Unión Española,Santiago Morning,3,1,,,,,,,RSSSF,rsssf:chile37:134,,
 1937-0042,1937,Fase única,,14,,,Santiago Wanderers,Audax Italiano,0,1,,,,,,,RSSSF,rsssf:chile37:135,,
@@ -748,7 +748,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1944-0039,1944,Fase única,,7,1944-07-15,,Colo Colo,Green Cross de Santiago,4,2,,,,,,,RSSSF,rsssf:chile44:116 ogol:7251443,,
 1944-0040,1944,Fase única,,7,1944-07-15,,Universidad Católica,Badminton,3,1,,,,,,,RSSSF,rsssf:chile44:117 ogol:7251444,,
 1944-0041,1944,Fase única,,7,1944-10-22,,Santiago Wanderers,Unión Española,2,2,,,,,,,RSSSF,rsssf:chile44:118 ogol:7251511,,
-1944-0042,1944,Fase única,,7,1944-07-15,,Everton de Viña del Mar,Santiago National,,,,,awd,,,,RSSSF,rsssf:chile44:119 ogol:7251446,,pontos para o Santiago National (decisão fora de campo); placar em campo 2-1; (win awarded to Santiago National)
+1944-0042,1944,Fase única,,7,1944-07-15,,Everton de Viña del Mar,Santiago National,,,,,wo,,,,RSSSF,rsssf:chile44:119 ogol:7251446,,pontos para o Santiago National (decisão fora de campo); placar em campo 2-1; (win awarded to Santiago National)
 1944-0043,1944,Fase única,,8,1944-07-22,,Everton de Viña del Mar,Magallanes,2,6,,,,,,,RSSSF,rsssf:chile44:123 ogol:7251447,,
 1944-0044,1944,Fase única,,8,1944-07-22,,Santiago National,Audax Italiano,3,4,,,,,,,RSSSF,rsssf:chile44:124 ogol:7251448,,
 1944-0045,1944,Fase única,,8,1944-07-22,,Colo Colo,Unión Española,1,2,,,,,,,RSSSF,rsssf:chile44:125 ogol:7251449,,
@@ -14197,7 +14197,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-clausura-0005,1997 Clausura,Fase única,,1,1997-07-26,,Deportes Puerto Montt,Provincial Osorno,3,2,,,,,,,RSSSF,rsssf:chile97:278,,
 1997-clausura-0006,1997 Clausura,Fase única,,1,1997-07-26,,Cobreloa,Santiago Wanderers,2,2,,,,,,,RSSSF,rsssf:chile97:279,,
 1997-clausura-0007,1997 Clausura,Fase única,,1,1997-07-26,,Universidad de Chile,Deportes La Serena,3,0,,,,,,,RSSSF,rsssf:chile97:280,,
-1997-clausura-0008,1997 Clausura,Fase única,,1,1997-07-26,,Coquimbo Unido,Colo Colo,1,1,,,,,,,RSSSF,rsssf:chile97:281,,Dec 3
+1997-clausura-0008,1997 Clausura,Fase única,,1,1997-12-03,,Coquimbo Unido,Colo Colo,1,1,,,,,,,RSSSF,rsssf:chile97:281,,
 1997-clausura-0009,1997 Clausura,Fase única,,2,1997-08-02,,Universidad Católica,Huachipato,2,1,,,,,,,RSSSF,rsssf:chile97:284,,
 1997-clausura-0010,1997 Clausura,Fase única,,2,1997-08-02,,Deportes Puerto Montt,Universidad de Chile,0,0,,,,,,,RSSSF,rsssf:chile97:285,,
 1997-clausura-0011,1997 Clausura,Fase única,,2,1997-08-02,,Colo Colo,Provincial Osorno,2,0,,,,,,,RSSSF,rsssf:chile97:286,,

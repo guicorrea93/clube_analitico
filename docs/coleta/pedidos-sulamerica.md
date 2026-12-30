@@ -3101,3 +3101,144 @@ recomendação):
    CH-028 e EC-017; CO-016 é do agente 1 (pontos fracionários).
 7. **Onde a revisão deve olhar primeiro:** o QU-005 (171 jogos com a data do início); as 52 datas do ARG2-012 de 1965 e 1970.
 8. **Próximo:** o parecer de 23/12 está todo tratado (partes 1 a 4). Nada de campeonato novo sem o Guilherme.
+
+## Perguntas ao Guilherme da reconferência de 29/12 (campeão, vice e placar) — 29/12/2026
+
+1. **uru-3 2026 (URU3-005, D-260):** vice Sportivo Bella Italia e CD Colonia 3º, pela página uru2026 de 22/12 — decisão do
+   Guilherme de 29/12, aplicada e avisada.
+2. **uru-3 1998 (achado novo, leitura):** a nota [*] de uru98:1107 e 1116-1117 ("originally 1-1, awarded 1-3 to Parque del
+   Plata due to Alto Perú fielding an ineligible player") é do Alto Perú x Parque del Plata; o leitor a pôs no Villa Teresa
+   1-0 Huracán, que aparecia como 1-3 dado. **Resposta: corrigir** (o Villa Teresa x Huracán volta a 1-0; o Alto Perú x Parque
+   del Plata fica 1-3 dado, com 1-1 em campo), mesmo que mude o vice de 1998.
+3. **uru-3 2006 (2006-0018, Mar de Fondo 1-0 Huracán):** abandonado aos 55 min e não continuado; a página diz "result stood"
+   (uru3-06:92-95). **Resposta: vale 1-0** na tabela, com a nota.
+
+## Recado — reconferência de 29/12: os 4 altos, as decisões D-257 a D-260, médios e baixos — 30/12/2026
+
+1. **O que foi feito (todos os ids do parecer de 29/12):**
+   - **Altos:**
+     - RC5-417 (arg-2 1994/95 Deportivo Italiano rebaixado de novo, agora pelo `rebaixados_sul`: rebaixado é quem na edição
+       seguinte não joga a fase regular; o contorno da arg-2 saiu);
+     - VEN2-002 (ven-2 2026 com os números da tabela oficial: Dep. Italia 7º, Ávila 15º);
+     - VEN2-004 (ven-2 2005/06 UA El Vigía e Hermandad Gallega rebaixados, venez06:1400 e 1496);
+     - URU3-005 (D-260: uru-3 2026 campeão Bella Vista, **vice Sportivo Bella Italia**, CD Colonia 3º; o Guilherme foi
+       avisado).
+   - **Decisões:**
+     - D-257 (`copa_rsssf._intervalo_ida_volta`: ida no 1º dia e volta no último quando todos os jogos do intervalo são de
+       ida e volta numa linha, cada clube uma vez só e até 14 dias; a "Second Stage [Sep 3-18]" de 2019 segue sem data;
+       ven-copa: "data entre" de 376 para 165);
+     - D-258 (par-2 2011: 154 jogos com o dia pela coluna Día e a nota "dia pela coluna Día da página"; nenhum jogo de 2011
+       sem data);
+     - D-259 (regra comum `rsssf_sul.data_suspenso`/`suspenso`: data do início e a nota "suspenso em ... (aos N') e
+       completado em ..."; saíram as 3 cópias da arg-1/2/3; RC5-421 o texto em inglês saiu; RC5-394 chi-supercopa 2024 em
+       11/02/2024);
+     - D-260 (acima).
+   - **Médios:**
+     - RC5-388 (chi-copa: tabelas de 1974 e 1979-1982 lidas inteiras, as colunas a mais vão para a nota; nenhum nome com
+       número colado; Rangers 1974 fica em `linhas_nao_lidas`, 9+6+7 ≠ 21);
+     - RC5-389 (chi-2: o vencedor da final da liguilla acima: 2024 Limache 3º, Rangers 4º; 2025 Concepción 3º, Cobreloa 4º);
+     - RC5-395 (per-1 1984: os 4 jogos dos Playoffs do Regional entram como "Repechaje do Regional", com o Bolognesi 2-1
+       Chalaco; peru84:381-383 e es_1984:609-686; o 3º segue o CNI);
+     - RC5-396 (per-1 1986: preliminar e quartas do Regional antes da "Fase final"; o Sport Boys fica **4º**, não 5º, pela
+       ordem da Liguilla do Descentralizado em peru86:287-292; o 3º segue o Dep. Municipal);
+     - RC5-399 (ven-copa: as 18 idas que o site tem com data voltaram a ter data, pela D-257);
+     - RC5-400 (ven-copa 2008: ida 2008-0051 Carabobo 3-1 El Vigía em 08/10 com os 4 autores; volta 2008-0055 W.O. ao El
+       Vigía em 15/10, sem autores, com a nota do 2-1 em campo; venez09:1109-1115);
+     - RC5-401 (ven-3 2010/11: volta o Lara B 3º, com a nota; a troca não tinha prova);
+     - RC5-404 (D-258, acima);
+     - RC5-405 e RC5-137 (`ordena_desempates` foi para o `ordem_final`; a campanha da par-1 não soma os jogos de desempate;
+       a tabela da RSSSF passou a fechar e vale em 1961, 1963, 1967 e 2015 Clausura);
+     - RC5-407 e PAR3-002 ("awd" sem gols com vencedor = "wo": **152 jogos em 13 ligas**, não só nas 4 do achado: uru-1 41,
+       arg-1 28, uru-3 22, arg-2 21, par-2 9, chi-1 7, uru-2 6, bol-1 4, ecu-1 4, chi-2 3, arg-3 2, par-1 2, per-1 2, par-3
+       1; mais a bol-1 2002 Mariscal Braun x Blooming por `CORRIGE`, com o que a tabela fecha: Wilstermann 4º, Blooming 5º);
+     - RC5-408 (D-247 em `ordem_final.chave`: bol-2 2020 Fancesa 3ª);
+     - RC5-410 (col-1 1995/96: entra o Bucaramanga 0-0 Envigado, 1995-96-0456, col96:552-555, pelo `CONSERTA_TEXTO`);
+     - RC5-411 (col-1 1995/96: 9 jogos com a data certa e nota, col96:469, 509 e 533; nenhum clube com 2 jogos no dia em
+       1995/96);
+     - RC5-413 (`rsssf_sul._data_na_nota`, formato "Mon D": os 14 jogos, com o ecu-1 2006 Macará x Deportivo Quito em
+       03/10/2006 por ajuste local que mantém a ligação com a ESPN, ecua06:487-489; pegou também jogos adiados iguais em
+       uru-1, chi-1, per-1, ven-1, arg-2, arg-3, chi-2, uru-2 e par-1; na arg-3 1998/99 Temperley x Laferrere o "[Sep 29]" é
+       o dia do fim e fica sem data, com a nota);
+     - RC5-414 (col-2 2002: rebaixado o El Cerrito, não o Real Cartagena (reservas); es_2002:17, 621 e 631, es_2003:57,
+       col02:1280);
+     - RC5-416 (uru-3 2026: +8 jogos, 2026-0277 a 0284, com o Segundo Ascenso como "Desempate do acesso"; 2026-0246 vira
+       jogo dado; o artilheiro de 2026 saiu pela D-75, Marzochi 18 contra o Royón da Wikipédia antiga);
+     - RC5-418 (arg-2 1963: 1 Ferro, 2 Sarmiento, 3 Unión, 4 San Telmo, com nota do vice).
+   - **Baixos:**
+     - RC5-390 (chi-2 1986 e 1987: o [+N] vira `ajuste_pontos` com a nota "a página não diz de onde vem"; os pontos da
+       página já somam o bônus; mudam posições do 6º ao 11º, nenhuma no pódio);
+     - RC5-391 (chi-2: 1935-1941 "campeão pela RSSSF e vice pelas Wikipédias es/en"; 1947 "vice Walter Müller só pela lista
+       da RSSSF (fonte única)");
+     - RC5-392 (chi-2 1976: 1ª fase em 2 grupos, 84 jogos no Norte e 84 no Sul, chile76:479 e 489);
+     - RC5-393 (chi-copa: 23 jogos "Estadio La Portada" → La Serena e mais 5 "Trasandino" → Los Andes);
+     - RC5-394 (pela D-259, acima);
+     - RC5-397 (per-1 1986: preliminar do Regional em 22/10 e o replay San Agustín 1-0 Bolognesi em 24/10, com nota; o 0-1
+       anulado não entra; peru86:68-72 e 96);
+     - RC5-398 (per-2: "aet", "asdet", "pen" e "penalties" traduzidos; "][", "]" solto e "[***]" saíram; 4 jogos ganharam os
+       pênaltis pela nota, 2023-0185, 2023-0192, 2024-0192 e 2025-0162; a nota de 2005 quebrada em 3 linhas,
+       peru05:1349-1351, voltou ao W.O. AELU x Somos Aduanas e o Dep. Municipal 2-1 Sporting Cristal B ganhou 3 autores);
+     - RC5-402 (ven-3 2017 Profesor Mejía rebaixado; 2016 Ureña B conferido, segue vice);
+     - RC5-403 (ven-2: as 3 tabelas com J = V+E+D);
+     - RC5-406 (bol-1 2022 Clausura: sai a marca "vice" do Always Ready, pela D-31; a edição já estava sem campeão e sem
+       vice em `edicoes.csv`; bol2022:1040);
+     - RC5-409 (este recado, item 4);
+     - RC5-412 (col-1 1995/96: "Quadrangular de classificação à Copa Conmebol", col96:938; vira a fase 4 e o Quadrangular
+       final a fase 5);
+     - RC5-415 (col-2 2011: Patriotas x Fortaleza 2011-0251 em 22/09/2011, com nota, es_2011:1415 e 1437);
+     - RC5-419 (arg-copa 1969: a edição vai de 1969 a 1969 e se chama "Copa Argentina 1969", como o título da página,
+       argcup69:3 e 6; os 10 jogos de dezembro de 1968 são a fase regional, que começou antes; a alternativa seria 1968/69);
+     - RC5-420 (uru-3: 125 observações traduzidas);
+     - RC5-421 (pela D-259, acima);
+     - CHI2-025 (chi-2 2014/15 Fecha 23: o anexo escreve "18 de enero de 2014"; 2014-15-0148, 0150 e 0151 ficam em
+       18/01/2015 com a nota do ano corrigido, es_2014-15-resultados:2288, 2318 e 2333; nenhum jogo de 2014/15 sem data).
+   - **Também (sem id):**
+     - `linha_tabela` lê o sinal dos pontos negativos (bol-2 2023 -2, bol-1 2021 San José -11; também ecu-1, per-2, uru-3 e
+       ecu-3);
+     - `rebaixados_sul`: o campeão da edição nunca sai como rebaixado (Madeira Club Lara, ven-3 2017, que a Wikipédia de 2018
+       põe entre os "Descendidos a los Torneos Estadales" porque vendeu a vaga; só muda o relatório);
+     - arg-2 1986/87 Central Norte (rebaixado) passa de 18º a 20º, como a página (arg2-87:1408 e 1418-1421).
+2. **Commit:** o deste recado (`Reconferência de 29/12, América do Sul: altos, D-257 a D-260, médios e baixos`).
+3. **Teste de carga:** os 30 pacotes que mudaram passam nos dois testes (`coleta/comum-sulamerica/testar_carga.py` e
+   `coleta/comum/testar_carga.py`); a arg-1 segue com as 2 travas aceitas do teste comum (1937 e 1939).
+4. **Pedidos ao banco/painel (agente 1), depois da reconferência (RC5-409):**
+   - **30 competições mudaram** desde o c91955e2: arg-1, arg-2, arg-3, arg-copa, arg-copa-superliga, bol-1, bol-2, bol-3,
+     chi-1, chi-2, chi-3, chi-copa, chi-supercopa, col-1, col-2, ecu-1, ecu-3, par-1, par-2, par-3, per-1, per-2, per-3,
+     uru-1, uru-2, uru-3, ven-1, ven-2, ven-3, ven-copa.
+   - **partida_id desta rodada** (contra o c91955e2; "trocou" = o mesmo id agora é outro jogo):
+     - col-1: 173 trocaram (todos de 1995/96, renumerados depois do jogo novo) e 1 novo (1995-96-0456);
+     - per-1: 125 trocaram (1986: 121, pela nova ordem das fases; 1984: 4) e 4 novos (1984-0186 a 0189);
+     - ven-copa: 8 trocaram (2008, depois da volta nova) e 1 novo;
+     - uru-3: 0 trocaram e 8 novos (2026-0277 a 0284);
+     - as outras 26: 0 trocados, 0 novos. Nenhum id sumiu em nenhuma.
+   - **partida_id das rodadas anteriores** (as contas da revisão, contra o site): bol-2 100, par-2 189, par-3 83, bol-3 6,
+     bol-copa-liga 3, par-1 1, chi-2 727, chi-3 214, per-1 452, per-2 160, per-3 140, ven-2 708, ven-3 515, ven-1 180,
+     ven-copa 86, uru-3 265, arg-2 350.
+5. **Decisões:**
+   - **Mudou vice:** só o da uru-3 2026 (D-260, Sportivo Bella Italia). Nas perguntas de 29/12 (seção acima), a uru-3 1998
+     foi corrigida e o campeão e o vice **não mudaram** (Cerrito e Villa Teresa); a 2006-0018 vale 1-0.
+   - **Mudou o 3º, sem pergunta** (pontos por jogo, D-247): arg-1 1976 Nacional Talleres → Huracán; ven-1 2020 Deportivo
+     Lara → Caracas FC; col-2 2009 Águilas Doradas → Leones FC; col-2 2017 Cúcuta → Quindío; bol-2 2008 Universidad
+     Cruceña → Fancesa; bol-2 2020 Vaca Díez → Fancesa (RC5-408); bol-2 2024 Universitario de Sucre → Alianza Beni; ven-3
+     2011/12 Policía de Lara → Caracas FC (reservas); per-3 2026 Sporting Cristal (reservas) → Valle Sagrado FC; bol-3 2015
+     Quebracho → Arauco Prado. E pelo RC5-389: chi-2 2024 Limache e 2025 Concepción.
+   - **Leituras para a revisão confirmar:**
+     - D-247: na 1ª fase, os pontos por jogo só valem com grupos de tamanhos diferentes e todos completos; senão ficam os
+       pontos crus. Sem esse limite, a ven-1 2020 punha o Zulia, com 5 jogos, do 18º no 8º.
+     - RC5-407: o "wo" entrou nas 13 ligas que tinham o caso.
+     - RC5-419: o nome "1969" e não "1968/69".
+6. **O que não deu / fica aberto:**
+   - Os abertos antigos ficam com o motivo da revisão: CH-028, CHI2-013, CHI2-022, PER3-011, VEN2-012, VEN2-018,
+     VEN2-020, BOL2-003, BOL2-010, BOL2-021, BOL3-006, PAR2-020, PAR3-006, CO-016 (agente 1), CO-020, CO-022, EC-017,
+     ECU2-006 e ARG2-012. O CHI2-025 e o PAR3-002 foram feitos (acima).
+   - **Achados novos, não mexidos:**
+     - ven-copa 2008-0035 El Vigía 0-0 Llaneros tem 4 autores no texto dos gols (venez09:1088; já vinha de antes);
+     - per-1 1986: as quartas, semifinais e final do Regional ainda têm "4-2 pen" em inglês; a data das quartas é 26/10 na
+       página e 25/10 na es;
+     - ven-copa 2018: 29 jogos com pernas em linhas separadas e só o intervalo ("[Aug 8-9]", "[Aug 14-16]") ficam sem data
+       pela D-228 (o site tem data);
+     - col-1: sobram 52 casos de clube com 2 jogos no dia (1956, 1964 e 1975);
+     - chi-copa: a página erra a conta de U. de Chile 1974 (26 pontos; a conta dá 28) e de Iquique 1982 (14; dá 13), e fica
+       como a página.
+7. **Onde a revisão deve olhar primeiro:** a D-247 (os 12 terceiros que mudaram); os 152 "wo"; a D-257 na ven-copa (2007 e
+   2017); a per-1 1986 (Sport Boys 4º e a ordem das fases); as notas da D-259.
+8. **Próximo:** esperar a reconferência. Nenhuma liga nova; nada de campeonato novo sem o Guilherme.

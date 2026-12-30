@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 14341 (14320 com placar); **gols:** 31884; **gols com autor:** 146 (0%); **cartões:** 0.
 - **Clubes:** 120; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 43 edições; **tabelas publicadas guardadas para conferência:** 1471 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** c91955e24.
 - **Observação da competição:** 3º nível argentino de 1900 a 2026, com o nome de cada época: Tercera División (1900-1910), Segunda División (1911-1926), División Intermedia (1927-1932), Tercera División (1933-1949), Primera División Amateur (1950-1961), Segunda División (1962-1973), Primera División C (1974-1985) e Primera B Metropolitana (1986/87 em diante, os clubes diretamente filiados à AFA). Uma edição por título (lista de campeões da RSSSF): ligas rivais em 1912-1914 e 1919-1926; dois grupos em 2014, sem campeão; 2019/20 cancelado, sem campeão, e o Torneo Transición 2020 à parte. Jogos de 1986/87 em diante; antes, só o campeão. O 3º nível do interior (Torneo del Interior, Argentino A, Federal A) fica de fora.
 
 ## 2. Edições, fontes e regras
@@ -605,7 +605,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/arg-3/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 21)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 22)
 
 - **arg2011 · 1501:** linha de «Svo Desamparados» apagada: confronto do 3º nível do interior (Argentino A): fora do escopo
 - **arg2011 · 1505:** linha de «Svo Desamparados» apagada: confronto do 3º nível do interior (Argentino A): fora do escopo
@@ -621,6 +621,7 @@ Registradas em `coleta/arg-3/explicacoes.py`; cada uma também aparece no relat�
 - **arg2021 · 1948:** «Torneo Complemento - Complement Tournament» → «»: linha do índice da seção (não é título de fase)
 - **arg3-89 · 355:** «[Suspended in 83'; not continued]» → «»: a nota fazia o leitor apagar o jogo e passá-la ao Morón x Arsenal do Reducido (a nota vai na observação do jogo, CORRIGE)
 - **arg2012 · 2383:** linha de «Suspended in 45'; continued Mar 14» apagada: 1º tempo de Nueva Chicago x Acassuso (suspenso aos 45'); o jogo, completado em 14/03, está na linha 2393 (a nota fazia o leitor apagar os dois e passá-la à final do Reducido)
+- **arg3-99 · 70:** «[Sep 29]» → «»: o [Sep 29] é o dia em que o resto do jogo suspenso foi jogado (ARG3-020, D-259)
 - **arg3-88 · 318:** «[Dec 12]» → «[dates?]»: rodada 21 com a data da rodada 20 ([Dec 12]): erro da página, sem data
 - **arg3-93 · 147:** «[Dec 12]» → «[dates?]»: rodada 8 em [Dec 12], entre a 7 (22/08) e a 9 (05/09): erro da página, sem data
 - **arg3-01 · 84:** «[Sep 12]» → «[dates?]»: rodada 6 em [Sep 12], o dia dos jogos adiados da rodada 1, com os mesmos clubes (Talleres, Merlo, Español, Brown e Colegiales com dois jogos no dia): sem data
@@ -719,10 +720,6 @@ Nome único no mundo (plano de coleta): cidade antes; conferido com todos os pac
 - 2026: falta a volta da final do reducido (até 19/12/2026). 2014 sem campeão (D-153, como a D-49 da arg-2): Grupo B com o reducido do ano. 2019/20 sem campeão e o Torneo Transición 2020 à parte (D-154).
 - Leitor comum (rsssf_sul.py), contornado na arg-3: "not continued" lido como "continued"; título de grupo com data ("Zone B [Aug 20]") e tabela com a posição sem ponto não são lidos.
 - Segunda fonte do campeão só em 2012/13 e 2026 (ficha da Wikipédia); nos outros anos, só a lista da RSSSF.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-3.md`):
-
-- RC5-151 (baixa) C data (ano errado) — 2019/20: RSSSF arg2020 (seção da Primera B): '[Nov 29, Sun]' depois dos jogos de 14 e 15/03/2020 da rodada 8 (29/11/2020 é domingo; 29/11/2019 é sexta); Wikipédia es 'Campeonato de Primera B 2019-20', fecha 8: '14 de marzo ... Su
 
 ## 10. Arquivos e comandos
 

@@ -39,6 +39,11 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ('1995', 'bol95:271'): {'fase': 'Final do Apertura', 'motivo': '"Apertura Final" (Guabirá x San José), não a do título (BOL1-003, BOL1-004)'},
     ('1995', 'bol95:276'): {'fase': 'Final do Apertura', 'motivo': '"Apertura Final" (Guabirá x San José), não a do título (BOL1-003, BOL1-004)'},
     ('1995', 'bol95:281'): {'fase': 'Final do Apertura', 'motivo': '"Apertura Final" (Guabirá x San José), não a do título (BOL1-003, BOL1-004)'},
+    # RC5-407 (29/12/2026): "Mariscal Braun  awd  Blooming" sem placar, com a nota "the referee ... awarded Mariscal Braun a
+    # walkover": tem vencedor e não tem placar oficial, então é W.O. ("wo") do Mariscal Braun, não "awd" (que sem gols é a
+    # derrota para os dois)
+    ("2002", "bol02:732"): {"esp": "wo_m", "motivo": "W.O. dado ao Mariscal Braun pelo árbitro (o Blooming mandou o time "
+                                                     "juvenil sem documentos); com vencedor é \"wo\" (RC5-407)"},
     ("2003 Apertura", "bol03:230"): {"descartar": True, "motivo": "jogo interrompido por temporal no intervalo (1-2) e completado "
                                                                   "depois (linha 233, \"[remaining 45']\", 2-3): fica a segunda"},
 }
@@ -117,7 +122,9 @@ EXPLICACOES.update({
     "2016/17 Clausura": [_espn("Jorge Wilstermann 1-0 San José (27/08/2017; ESPN 0-0); Universitario de Sucre 2-0 Sport Boys "
                                "Warnes (11/11/2017; ESPN 0-0)", _NAO_ES)],
     "2018 Clausura": [_espn("The Strongest 4-2 San José (22/07/2018; ESPN 3-3)", _NAO_ES)],
-    "2022 Clausura": [_espn("Real Tomayapo 0-3 Always Ready (05/10/2022; ESPN 0-0)", _NAO_ES)],
+    "2022 Clausura": [_espn("Real Tomayapo 0-3 Always Ready (05/10/2022; ESPN 0-0)", _NAO_ES),
+                      "Abandonado e sem campeão: sem vice (D-31; RC5-406, 29/12/2026). O Always Ready, 2º da tabela, ficava "
+                      "marcado como vice na classificação final; a marca saiu (a edição já não tinha vice)."],
     "2023": [_espn("Bolívar 3-1 Royal Pari (11/02/2023; ESPN 3-0)", _NAO_ES)],
     "2024": [_espn("Universitario de Vinto 2-1 Always Ready (06/04/2024; ESPN 1-1)", _NAO_ES)],
 })

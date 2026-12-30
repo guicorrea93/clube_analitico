@@ -169,6 +169,17 @@ def dia_pela_coluna(chave: str, jogos: list[rsssf_sul.Jogo], ano: int) -> int:
             x.data_intervalo, x.data_entre = False, None
             n += 1
             continue
+        if dia is not None and x.data and not x.data_intervalo and (d_r := dt.date.fromisoformat(x.data)).weekday() != dia:
+            # RC5-415 (29/12/2026): rodada de data única ("Fecha 10 - 21 de septiembre de 2011", quarta) com o jogo noutro dia
+            # da semana na coluna "Día" ("jue", Patriotas x Fortaleza): vale o dia da semana, no dia mais perto da data da
+            # rodada (até 3 dias antes ou depois: um dia só da semana cabe nessa janela)
+            nova = next(d_r + dt.timedelta(days=j) for j in (1, -1, 2, -2, 3, -3) if (d_r + dt.timedelta(days=j)).weekday() == dia)
+            x.data = nova.isoformat()
+            x.nota = (x.nota + "; " if x.nota else "") + (
+                f"data pelo dia da semana da coluna \"Día\" da página ({_NOMES_DIA[dia]}), o mais perto da data da rodada "
+                f"({d_r.strftime('%d/%m/%Y')}, {_NOMES_DIA[d_r.weekday()]})")
+            n += 1
+            continue
         if dia is None or not (x.data_intervalo and x.data_entre):
             continue
         d0, d1 = dt.date.fromisoformat(x.data_entre[0]), dt.date.fromisoformat(x.data_entre[1])

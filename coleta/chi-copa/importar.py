@@ -43,7 +43,51 @@ def linhas(pagina: str) -> tuple[str, ...]:
     if pagina == "chilecup08":
         return tuple(rsssf_sul.texto(PASTA / f"{pagina}.html"))
     ls = ler_rsssf.linhas(pagina)
+    if pagina in _TAB_POLLA:
+        ls = _tabelas_polla(pagina, ls)
     return _junta_suspensos(ls) if re.fullmatch(r"chile9[0-6]", pagina) else ls
+
+
+# RC5-388 (29/12/2026): as tabelas da Copa Chile de 1974 e de 1979-1982 têm colunas a mais entre o J e os gols:
+# - 1974 "P W PW PL L" (empate decidido nos pênaltis: PW vencidos, que valem 1 ponto, e PL perdidos; chile74:468-470);
+# - 1979 "P W +3 D L" (+3: vitórias com 4 gols ou mais, que valem 1 ponto a mais; chile79:14-15 e 21);
+# - 1980-1982 "P W +1 D -1 L" (+1: vitórias com bônus; -1: empates 0-0, que não valem ponto; chile80:16-18 e 24).
+# O leitor comum lia só a linha que por acaso tinha 4 números depois do nome, com o J colado no nome ("O'Higgins 22",
+# "Everton 8") e os números deslocados (o ler_rsssf._bonus do chi-1 também toma o J pelo nome nessas linhas). Aqui a
+# linha inteira da página vira "J V E D GP-GC PT" (E = todos os empates; os pontos da página, com o bônus), e o que as
+# colunas a mais dizem vai para uma nota no fim da linha. Número de colunas por página:
+_TAB_POLLA = {"chile74": 5, "chile79": 5, "chile80": 6, "chile81": 6, "chile82": 6}
+_LINHA_POLLA = re.compile(r"^(\s*\d{1,2}\.)(\S.*?)((?:\s+\d{1,2}){5,6})\s+(\d{1,3})-\s*(\d{1,3})\s+(\d{1,3})(?=\s|$)(.*)$")
+
+
+def _n(k: int, palavra: str) -> str:
+    return f"{k} {palavra}{'' if k == 1 else 's'}"
+
+
+def _tabelas_polla(pagina: str, ls: tuple[str, ...]) -> tuple[str, ...]:
+    cru = [l.replace("–", "-").replace("—", "-") for l in rsssf_sul.texto(ler_rsssf.PASTA / f"{pagina}.html")]
+    assert len(cru) == len(ls), pagina
+    saida = list(ls)
+    for i, l in enumerate(cru):
+        if not (m := _LINHA_POLLA.match(l)) or (ls[i] != l and "[bônus " not in ls[i]):
+            continue
+        ns = [int(x) for x in m.group(3).split()]
+        if len(ns) != _TAB_POLLA[pagina]:
+            continue
+        if pagina == "chile74":
+            j, v, pw, pl, d = ns
+            e, nota = pw + pl, f"[empates decididos nos pênaltis: {_n(pw, 'vencido')} (1 ponto cada), {_n(pl, 'perdido')}]"
+        elif pagina == "chile79":
+            j, v, b, e, d = ns
+            nota = f"[bônus {b}: {_n(b, 'vitória')} com 4 gols ou mais (1 ponto a mais cada)]"
+        else:   # chile82:16: "wins by 4 or more goals" (a diferença); chile80 e 81: "the winners scored 4 or more goals"
+            j, v, b, e, z, d = ns
+            criterio = "por 4 gols de diferença ou mais" if pagina == "chile82" else "com 4 gols ou mais"
+            nota = f"[bônus {b}: {_n(b, 'vitória')} {criterio}; {_n(z, 'empate')} 0-0 sem ponto]"
+        nome = m.group(2).strip()
+        saida[i] = (f"{m.group(1)}{nome:<22} {j:>2} {v:>2} {e:>2} {d:>2}  {m.group(4):>2}-{m.group(5):>2}  {m.group(6):>2}"
+                    f"{m.group(7).rstrip()} {nota}")
+    return tuple(saida)
 
 
 def _junta_suspensos(ls: tuple[str, ...]) -> tuple[str, ...]:
@@ -351,11 +395,22 @@ for _ed in EDICOES:
     if _ed.ano_inicio >= 2009:
         _ed.datas_wiki = f"Copa Chile {_ed.temporada.replace('/', '-')}"
 
+# RC5-393 (29/12/2026; o CH-024 da chi-1): a ESPN põe o nome do estádio (ou do clube) no campo da cidade: "Estadio La
+# Portada" é o estádio de La Serena; "Trasandino" (Estadio Regional de Los Andes) é o clube de Los Andes
+_CIDADE_ESPN = {"Estadio La Portada": "La Serena", "Trasandino": "Los Andes"}
+
+
+def _espn_cidades(jogos_espn):
+    def jogos(ed: EdicaoCopa) -> list[dict]:
+        return [{**g, "cidade": _CIDADE_ESPN.get(g.get("cidade"), g.get("cidade"))} for g in jogos_espn(ed)]
+    return jogos
+
+
 COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linhas=linhas, clube=clube, clubes=CLUBES,
             autores=autores, campeoes_wiki=CAMPEOES_WIKI, fonte_pagina="https://www.rsssf.org/tablesc/{pagina}.html",
             fases_pontos=[GRU, GR2, FFIN, PTS],
             # D5b: data, hora, estádio, cidade e público da ESPN (chi.copa_chi); Chile UTC-3 no verão (set-mar), UTC-4 no inverno
-            espn=espn_arquivos(SLUG, "chi.copa_chi"), espn_corrige=True,
+            espn=_espn_cidades(espn_arquivos(SLUG, "chi.copa_chi")), espn_corrige=True,
             fuso=lambda utc: utc - timedelta(hours=3 if utc.month in (9, 10, 11, 12, 1, 2, 3) else 4),
             # cobranças de pênaltis da final de 2010 ("1-0 Miguel Ayala;   1-1 Hamilton Ricard;")
             ignorar=[r"^\d{1,2}-\d{1,2}\s+\D+[;,]\s+\d{1,2}-\d{1,2}\s+\D+"])
@@ -364,80 +419,12 @@ COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linh
 # motivo (rsssf_sul.conferir_nao_lidas: o importador para em qualquer outra). Os motivos "FALTA NA COLETA" são
 # jogos da página que ainda não entram: pendência para a próxima rodada
 COPA.linhas_nao_lidas = {
-    "2.Colo Colo            22 13  2  1  6  41-24  28  (Santiago) - Classified":
-        "chile74:488: V+E+D (13+2+1 = 16) diferente de J (22) na própria página (erro de digitação da RSSSF, "
-        "sem como saber qual número está errado): a linha fica fora da tabela",
-    "3.Universidad de Chile 22 12  4  0  6  42-30  26  (Santiago) - Classified":
-        "chile74:489: V+E+D (12+4+0 = 16) diferente de J (22) na própria página (erro de digitação da RSSSF, "
-        "sem como saber qual número está errado): a linha fica fora da tabela",
-    "5.Santiago Morning     22  9  3  3  7  33-30  21  (Santiago)":
-        "chile74:491: V+E+D (9+3+3 = 15) diferente de J (22) na própria página (erro de digitação da RSSSF, "
-        "sem como saber qual número está errado): a linha fica fora da tabela",
-    "6.Magallanes           22  8  4  3  7  36-34  20  (Santiago)":
-        "chile74:492: V+E+D (8+4+3 = 15) diferente de J (22) na própria página (erro de digitação da RSSSF, "
-        "sem como saber qual número está errado): a linha fica fora da tabela",
-    "3.Coquimbo Unido        6  2  1  1  3   9- 9   6":
-        "chile79:30: V+E+D (2+1+1 = 4) diferente de J (6) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "4.O'Higgins             6  2  0  1  3   6-18   5":
-        "chile79:31: V+E+D (2+0+1 = 3) diferente de J (6) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "2.NAVAL                 6  3  0  2  1   9- 6   8  - Classified":
-        "chile79:35: V+E+D (3+0+2 = 5) diferente de J (6) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "3.Green Cross           6  1  0  2  3   8-10   4":
-        "chile79:36: V+E+D (1+0+2 = 3) diferente de J (6) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "4.Audax Italiano       10  2  1  3  5   9-13   8":
-        "chile79:43: V+E+D (2+1+3 = 6) diferente de J (10) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "5.Santiago Morning     10  1  1  4  5   6-14   7":
-        "chile79:44: V+E+D (1+1+4 = 6) diferente de J (10) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "1.O'HIGGINS             8  4  3  3  1  1  18- 8  13  - Classified":
-        "chile80:37: V+E+D (4+3+3 = 10) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "2.MAGALLANES            8  5  1  1  0  2  16-11  12  - Classified":
-        "chile80:38: V+E+D (5+1+1 = 7) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "4.Santiago Wanderers    8  1  1  3  0  4  13-15   6":
-        "chile80:40: V+E+D (1+1+3 = 5) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "5.Audax Italiano        8  1  0  3  1  4   7-13   4":
-        "chile80:41: V+E+D (1+0+3 = 4) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "3.SAN LUIS              8  2  1  4  0  2  15-14   9  - Classified":
-        "chile81:27: V+E+D (2+1+4 = 7) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "4.Iquique               8  3  0  1  0  4  15-17   7":
-        "chile81:28: V+E+D (3+0+1 = 4) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "3.UNIÓN ESPAÑOLA       10  4  0  3  0  3  14-15  11  - Classified":
-        "chile81:34: V+E+D (4+0+3 = 7) diferente de J (10) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "4.Universidad de Chile 10  3  1  3  0  4  15-16  10":
-        "chile81:35: V+E+D (3+1+3 = 7) diferente de J (10) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "6.Palestino            10  1  1  2  0  7  10-22   5":
-        "chile81:37: V+E+D (1+1+2 = 4) diferente de J (10) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "1.IQUIQUE               8  4  2  4  1  0  17- 8  14  - Classified":
-        "chile82:24: V+E+D (4+2+4 = 10) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "1.COLO COLO             3  3  0  0  0  0   6- 1   6  Winners":
-        "chile82:240: linha de tabela sem as colunas V-E-D (só J, gols e pontos): formato que o leitor não lê",
-    "3.Universidad de Chile  3  1  0  0  0  2   2- 5   2":
-        "chile82:242: V+E+D (1+0+0 = 1) diferente de J (3) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "4.Cobreloa              3  0  0  1  0  2   1- 3   1":
-        "chile82:243: V+E+D (0+0+1 = 1) diferente de J (3) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "3.ARICA                 8  3  2  4  0  1  18-12  12  - Classified":
-        "chile82:26: V+E+D (3+2+4 = 9) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
-    "4.Atacama               8  2  1  2  1  4  13-19   6":
-        "chile82:27: V+E+D (2+1+2 = 5) diferente de J (8) na própria página (erro de digitação da RSSSF, sem "
-        "como saber qual número está errado): a linha fica fora da tabela",
+    # RC5-388 (29/12/2026): com as tabelas de 1974 e 1979-1982 lidas inteiras (_tabelas_polla), as linhas de antes, que o
+    # leitor tomava com o bônus no lugar do V-E-D, saíram da lista; fica só a do Rangers, com a soma errada na página
+    "6.Rangers                21  9  6  7  33-30  21  (Talca) [empates decididos nos pênaltis: 3 vencidos (1 ponto cada), 3 perdidos]":
+        "chile74:506 e 1008: V+E+D (9+3+3+7 = 22, com os empates decididos nos pênaltis) diferente de J (21) na própria "
+        "página (erro de digitação da RSSSF; os pontos, 2x9+3 = 21, fecham com as colunas, e o Malleco Unido também tem 21 "
+        "jogos, sem como saber qual número está errado): a linha fica fora da tabela",
 }
 
 

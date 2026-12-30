@@ -82,7 +82,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1995,0,0,0,0,0,0,"campeão Juventud de Las Piedras (RSSSF: C.A. Juventud (Las Piedras, Canelones); Wikipédia: Juventud)"
 1996,32,40,1,1,92,0,campeão Villa Española (RSSSF: Club Social y Deportivo Villa Española; Wikipédia: Villa Española); divergências explicadas no relatório
 1997,57,57,1,1,154,0,campeão El Tanque Sisley (RSSSF: Club Social y Deportivo El Tanque Sisley; Wikipédia: El Tanque Sisley); divergências explicadas no relatório
-1998,45,45,1,1,153,139,campeão Cerrito (RSSSF: C.S. Cerrito; Wikipédia: Cerrito); divergências explicadas no relatório
+1998,45,45,2,0,154,140,campeão Cerrito (RSSSF: C.S. Cerrito; Wikipédia: Cerrito)
 1999,70,70,2,0,208,200,campeão Villa Teresa (RSSSF: C.A. Villa Teresa; Wikipédia: Villa Teresa)
 2000,61,61,1,1,198,194,campeão Colón de Montevideo (RSSSF: Colón F.C.; Wikipédia: Colón); divergências explicadas no relatório
 2001,40,40,1,0,119,103,campeão La Luz (RSSSF: La Luz Tacurú F.C. (former La Luz); Wikipédia: La Luz Tacurú)
@@ -90,7 +90,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2003,39,39,1,0,124,120,campeão La Luz (RSSSF: La Luz Tacurú F.C.; Wikipédia: La Luz Tacurú)
 2004,45,45,1,1,134,126,campeão Oriental de La Paz (RSSSF: Club Oriental de Fútbol; Wikipédia: Oriental); divergências explicadas no relatório
 2005,40,40,2,0,133,45,campeão Platense de Montevideo (RSSSF: C.A. Platense; Wikipédia: Platense)
-2006,45,45,1,1,144,129,campeão Boston River (RSSSF: C.A. Boston River; Wikipédia: Boston River); divergências explicadas no relatório
+2006,45,45,2,0,145,130,campeão Boston River (RSSSF: C.A. Boston River; Wikipédia: Boston River)
 2007,39,39,2,0,119,114,campeão Oriental de La Paz (RSSSF: Club Oriental de Fútbol; Wikipédia: Oriental)
 2008/09,133,133,2,0,442,401,campeão Oriental de La Paz (RSSSF: Club Oriental de Fútbol; Wikipédia: Oriental)
 2009/10,146,146,1,1,403,361,campeão Huracán de Paso de la Arena (RSSSF: Huracán F.C.; Wikipédia: Huracán); divergências explicadas no relatório
@@ -109,4 +109,4 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2023,166,166,6,0,425,423,campeão Colón de Montevideo (RSSSF: Colón F.C.; Wikipédia: Colón)
 2024,166,166,8,0,374,374,campeão Artigas de Montevideo (RSSSF: C.A. Artigas; Wikipédia: Artigas)
 2025,154,154,7,0,411,408,campeão Paysandú FC (RSSSF: Paysandú F.C.; Wikipédia: Paysandú FC)
-2026,276,276,4,0,707,693,campeão Bella Vista (RSSSF: C.A. Bella Vista; Wikipédia: Bella Vista)
+2026,284,284,4,0,736,713,campeão Bella Vista (RSSSF: C.A. Bella Vista; Wikipédia: Bella Vista)

@@ -88,6 +88,10 @@ for _t, _tr in (("1995/96", ("col96", 55, 974)), ("1996/97", ("col97", 36, 635))
                 ("1999", ("col99", 29, 778)), ("2000", ("col00", 12, 1112)), ("2001", ("col01", 22, 1055))):
     _POR[_t].trechos = [_tr]
     _POR[_t].fases = list(_MUSTANG)
+# RC5-412 (29/12/2026): em 1995/96, depois do "CUADRANGULAR FINAL (Fourth Stage)" do título, a página traz o
+# "CALIFICACION CONMEBOL (Fourth Stage)" (col96:938), o quadrangular dos 8 que não foram aos quadrangulares do título, cujo
+# vencedor disputava a 2ª vaga na Copa Conmebol (col96:48-52); antes os 12 jogos ficavam no "Quadrangular final"
+_POR["1995/96"].fases.insert(0, (r"(?i)^calificaci[oó]n conmebol", "Quadrangular de classificação à Copa Conmebol"))
 
 _AF = {   # (Apertura, Finalización): (linha inicial, linha final) na página do ano
     2002: ((12, 608), (608, 1256)), 2003: ((12, 571), (571, 1105)), 2004: ((12, 589), (589, 1131)),

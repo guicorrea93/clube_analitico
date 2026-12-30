@@ -84,8 +84,39 @@ _EXTRAS_IDA_VOLTA: dict[str, list[dict]] = {
 }
 
 
+# RC5-395 (revisão de 29/12/2026): os "Playoffs" do Regional de 1984 (peru84, linhas 383 e 385: "U.T.C. - Dep. Municipal
+# 2-2, 1-1 (Pen: 5-3)" e "Bolognesi - Atlético Chalaco 1-1, 2-1"), ida e volta numa linha com vírgula, que o leitor comum não
+# lê (o "Bolognesi 2-1 Atlético Chalaco" de antes era a linha lida pela metade, como "Semifinal"). Os quatro jogos entram com
+# o placar da página e a data, o mando, o estádio e os gols da Wikipédia em espanhol ("Play-offs de Clasificación",
+# data/coleta/per-1/wikipedia/es_1984.txt, linhas 609-686), que dá os mesmos placares na outra ordem (1º jogo 2-1 em Tacna, 2º
+# 1-1 em Lima). Vencedores UTC (pênaltis 5-3) e Coronel Bolognesi (3-2 no agregado), como a coluna "[D]" da página
+_PO_84 = ("\"Playoffs\" do Regional de 1984 pelas vagas no Descentralizado (RSSSF peru84:{l}, \"{t}\"); data, mando, estádio "
+          "e gols da Wikipédia em espanhol (Play-offs de Clasificación); {c} classificado")
+_EXTRAS_84 = [
+    {"mandante": "UTC", "visitante": "Deportivo Municipal", "gm": 1, "gv": 1, "fase": "Repechaje do Regional",
+     "data": "1984-06-29", "estadio": "Estadio Héroes de San Ramón", "cidade": "Cajamarca", "fonte_id": "rsssf:peru84:383",
+     "gols": [("UTC", "Leo Saavedra", 42, "normal"), ("Deportivo Municipal", "Alberto Castillo", 84, "penalti")],
+     "obs": _PO_84.format(l=383, t="U.T.C. - Dep. Municipal 2-2, 1-1 (Pen: 5-3)", c="UTC")},
+    {"mandante": "Deportivo Municipal", "visitante": "UTC", "gm": 2, "gv": 2, "fase": "Repechaje do Regional",
+     "data": "1984-07-01", "estadio": "Estadio Alejandro Villanueva", "cidade": "Lima", "fonte_id": "rsssf:peru84:383",
+     "pen_m": 3, "pen_v": 5,
+     "gols": [("Deportivo Municipal", "Enrique Shioda", None, "normal"), ("Deportivo Municipal", "Eduardo Saavedra", None, "normal"),
+              ("UTC", "Juan Sánchez", None, "normal"), ("UTC", "David Delgado", None, "normal")],
+     "obs": _PO_84.format(l=383, t="U.T.C. - Dep. Municipal 2-2, 1-1 (Pen: 5-3)", c="UTC")},
+    {"mandante": "Coronel Bolognesi", "visitante": "Atlético Chalaco", "gm": 2, "gv": 1, "fase": "Repechaje do Regional",
+     "data": "1984-06-29", "estadio": "Estadio Jorge Basadre", "cidade": "Tacna", "fonte_id": "rsssf:peru84:385",
+     "gols": [("Coronel Bolognesi", "Víctor Barzola", 63, "normal"), ("Coronel Bolognesi", "Juan José Oré", 80, "penalti"),
+              ("Atlético Chalaco", "Dimas Cuevas", 28, "normal")],
+     "obs": _PO_84.format(l=385, t="Bolognesi - Atlético Chalaco 1-1, 2-1", c="Coronel Bolognesi")},
+    {"mandante": "Atlético Chalaco", "visitante": "Coronel Bolognesi", "gm": 1, "gv": 1, "fase": "Repechaje do Regional",
+     "data": "1984-07-01", "estadio": "Estadio Alejandro Villanueva", "cidade": "Lima", "fonte_id": "rsssf:peru84:385",
+     "gols": [("Atlético Chalaco", "Adhemir Arroé", 73, "penalti"), ("Coronel Bolognesi", "Juan José Oré", 80, "normal")],
+     "obs": _PO_84.format(l=385, t="Bolognesi - Atlético Chalaco 1-1, 2-1", c="Coronel Bolognesi")},
+]
+
 EXTRAS: dict[str, list[dict]] = {
     **_EXTRAS_IDA_VOLTA,
+    "1984": _EXTRAS_84,
     "1991": [
         *_ida_volta("Unión Huayllaspanca", "Universitario", (0, 0), (0, 4), "Quartas de final do Regional", "peru91:83"),
         *_ida_volta("Melgar", "Alianza Lima", (3, 0), (2, 3), "Quartas de final do Regional", "peru91:84"),
@@ -130,7 +161,31 @@ _RESUMO_68 = ("RC5-133 (parecer de 23/12/2026, parte 2b): o resumo no topo da p�
               "dois desempates, que estão de novo depois da rodada 26 (linhas 359 e 362, já em 1969: \"[Jan 15]\" depois do "
               "\"1969:\" da página); a cópia do topo saía em 15/01/1968, antes do 1º jogo da temporada, e o jogo contava duas "
               "vezes: fica a de baixo, em 15/01/1969")
+# RC5-396 e RC5-397 (revisão de 29/12/2026): a Liguilla Regional de 1986 (peru86, linhas 67-92). A "Preliminary Round [Oct 22,
+# 24]" entrava no "Repechaje" (o título dela não é de fase conhecida e ficava a fase do "Qualification Playoffs" de cima) e as
+# "Quarterfinals" como "Quartas de final" do campeonato (nível 4, acima da "Fase final" do Descentralizado: os eliminados nas
+# quartas do Regional subiam na classificação e o Sport Boys caía de 5º para 9º). Ficam "Fase preliminar do Regional" e
+# "Quartas de final do Regional", como a "Semifinal do Regional" e a "Final do Regional" logo abaixo (e as quartas do Regional
+# de 1985 e 1991). Datas: a página dá "[Oct 22, 24]" para os três jogos; a Wikipédia em espanhol (es_1986.txt, linhas 896-954)
+# dá 22/10 para Hungaritos Agustinos 2-0 ADT e Deportivo Municipal 4-0 Cienciano, e 24/10 para o replay San Agustín 1-0
+# Coronel Bolognesi (o 1º jogo, em 22/10, terminou 0-1 e foi anulado: nota 4 da página). Fica um jogo só, o replay
+_PRELIM_86 = ("RC5-396: rodada preliminar da Liguilla Regional (\"Preliminary Round [Oct 22, 24]\"), não o repechaje para o "
+              "Descentralizado; data de 22/10/1986 pela Wikipédia em espanhol (RC5-397)")
+_QUARTAS_86 = ("RC5-396: quartas de final da Liguilla Regional (\"Quarterfinals [Oct 26]\"), torneio do Regional, como a semifinal "
+               "e a final logo abaixo; não são fase do Descentralizado")
+_REPLAY_86 = ("jogo repetido: o 1º, em 22/10/1986, terminou 0-1 (gol do Coronel Bolognesi) e foi anulado pela Comissão de Justiça "
+              "da ADFP, porque o Coronel Bolognesi, com o voo atrasado, jogou sob protesto (nota 4 da página; Wikipédia em "
+              "espanhol); o replay foi em 24/10/1986")
+_CORRIGE_86: dict[tuple[str, str], dict] = {
+    ("1986", "peru86:72"): {"fase": "Fase preliminar do Regional", "data": "1986-10-22", "motivo": _PRELIM_86},
+    ("1986", "peru86:73"): {"fase": "Fase preliminar do Regional", "data": "1986-10-24", "nota": _REPLAY_86,
+                            "motivo": "RC5-396 e RC5-397: rodada preliminar da Liguilla Regional; é o replay, de 24/10/1986 (o "
+                                      "\"24\" do \"[Oct 22, 24]\" da página; Wikipédia em espanhol), não de 22/10"},
+    ("1986", "peru86:74"): {"fase": "Fase preliminar do Regional", "data": "1986-10-22", "motivo": _PRELIM_86},
+    **{("1986", f"peru86:{n}"): {"fase": "Quartas de final do Regional", "motivo": _QUARTAS_86} for n in (78, 79, 80, 81)},
+}
 CORRIGE: dict[tuple[str, str], dict] = {
+    **_CORRIGE_86,
     ("1968", "peru68:34"): {"descartar": True, "motivo": _RESUMO_68},
     ("1968", "peru68:37"): {"descartar": True, "motivo": _RESUMO_68},
     # parte 3b do parecer de 23/12/2026 (jogos possivelmente repetidos, recado de 25/12)
@@ -232,6 +287,20 @@ EXPLICACOES: dict[str, list[str]] = {
     "1931": ["a tabela publicada soma pontos de bônus da liga de reservas (um quarto dos pontos dela); a conferência usa só "
              "J V E D GP GC"],
 }
+# RC5-395 e RC5-396 (revisão de 29/12/2026): o que muda na classificação
+EXPLICACOES.setdefault("1984", []).append(
+    "RC5-395: os quatro jogos dos \"Playoffs\" do Regional (peru84, \"U.T.C. - Dep. Municipal 2-2, 1-1 (Pen: 5-3)\" e "
+    "\"Bolognesi - Atlético Chalaco 1-1, 2-1\", ida e volta numa linha) entram como \"Repechaje do Regional\", com data, "
+    "mando, estádio e gols da Wikipédia em espanhol. A classificação continua a tabela final do Descentralizado (CNI 3º, "
+    "2º da tabela e da Liguilla); Deportivo Municipal e Atlético Chalaco, eliminados no repechaje, vêm depois (15º e 16º). "
+    "Numa versão anterior a linha \"Bolognesi - Atlético Chalaco\" era lida pela metade, como \"Semifinal\" (Coronel "
+    "Bolognesi 2-1 Atlético Chalaco), e mexia no 3º lugar")
+EXPLICACOES.setdefault("1986", []).append(
+    "RC5-396: a preliminar e as quartas da Liguilla Regional são fases do Regional (\"Fase preliminar do Regional\", "
+    "\"Quartas de final do Regional\"), não do Descentralizado; do 3º ao 6º fica a ordem da Liguilla do Descentralizado "
+    "(peru86: 3. Dep. Municipal, 4. Sport Boys, 5. Sporting Cristal, 6. U.T.C.). RC5-397: a preliminar \"[Oct 22, 24]\" "
+    "fica com 22/10 nos dois jogos do dia e 24/10 no replay San Agustín 1-0 Coronel Bolognesi (Wikipédia em espanhol); o "
+    "1º jogo, 0-1, anulado, não entra")
 
 
 # revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o

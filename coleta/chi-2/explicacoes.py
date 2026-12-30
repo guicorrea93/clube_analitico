@@ -106,14 +106,19 @@ TABELAS_FORA: dict[tuple[str, str], str] = {
 }
 _TAB = ("as linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página "
         "(ou de um jogo que falta nela); sem outra fonte com os jogos")
-_SO_CAMPEAO = "Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes."
+# RC5-391 (29/12/2026): "só o campeão" era de antes dos vices das Wikipédias (CHI2-020, D-199 B)
+_SO_CAMPEAO = "Campeão pela lista da RSSSF (chile2champ.html); sem jogos nem tabela completa nas fontes."
+_VICE_WIKI = " Vice pelos historiais das Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020)."
 EXPLICACOES: dict[str, list[str]] = {
-    **{t: [f"Serie B: {_SO_CAMPEAO} A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final."]
-       for t in ("1935", "1936", "1937", "1938", "1940", "1941")},
+    **{t: [f"Serie B: {_SO_CAMPEAO} A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final."
+           + _VICE_WIKI] for t in ("1935", "1936", "1937", "1938", "1940", "1941")},
     # D-199 B (23/12/2026): 1943-1948 com o nome "División de Ascenso"; 1946, 1950 e 1951 novas
     **{t: ["División de Ascenso: " + _SO_CAMPEAO + " A RSSSF chama o torneio de División de Honor Amateur; o nome é o das "
            "Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão."]
-       for t in ("1943", "1944", "1945", "1947", "1948")},
+       for t in ("1943", "1944", "1945", "1948")},
+    "1947": ["División de Ascenso: " + _SO_CAMPEAO + " A RSSSF chama o torneio de División de Honor Amateur; o nome é o das "
+             "Wikipédias em espanhol e em inglês (D-199 B). Vice Walter Müller só pela lista da RSSSF (fonte única: as "
+             "Wikipédias não dão o vice de 1947)."],
     "1946": ["División de Ascenso: campeão Fortín Mapocho pelos historiais das Wikipédias em espanhol e em inglês (a lista "
              "da RSSSF diz \"1946 not held\"); sem vice nem jogos nas fontes (D-199 B)."],
     "1949": [f"División de Honor Amateur: {_SO_CAMPEAO} Vice Maestranza Central pelas Wikipédias em espanhol e em inglês."],
@@ -122,7 +127,7 @@ EXPLICACOES: dict[str, list[str]] = {
        for t, c, v in (("1950", "Maestranza Central", "Rangers"), ("1951", "Thomas Bata (o Soinca Bata de Peñaflor)",
                                                                   "Maestranza Central"))},
     "1941": ["Serie B: o campeão é o Magallanes B (time reserva do Magallanes da 1ª): entra como \"Magallanes (reservas)\". "
-             + _SO_CAMPEAO],
+             + _SO_CAMPEAO + _VICE_WIKI],
     "1954": ["Campeão O'Higgins Braden, clube à parte do O'Higgins (D-198 A, 23/12/2026): o O'Higgins de Rancagua nasceu em "
              "1955 da fusão do América com o O'Higgins Braden e não conta o título (Wikipédia es); a lista da RSSSF soma os "
              "dois (\"O'Higgins-Braden\")."],
@@ -220,7 +225,11 @@ for _t, _x in {
              "juvenis; chile02:1658) é desempate do 6º lugar: sai da tabela do grupo e da campanha."],
     "2014/15": ["CHI2-025: as datas dos jogos da fase regular vêm do anexo da Wikipédia em espanhol (\"Anexo:Primera B de "
                 "Chile 2014-2015 - Resultados de la Fase Regular\", es_2014-15-resultados.txt), pelo mesmo mandante, "
-                "visitante e placar."],
+                "visitante e placar.",
+                "CHI2-025 (reconferência de 29/12/2026): os 3 jogos da Fecha 23 que o anexo data de \"18 de enero de 2014\" "
+                "(Curicó Unido 0-1 Rangers, Santiago Morning 1-3 Deportes Temuco e San Luis 1-2 Everton; linhas 2288, 2318 "
+                "e 2333) ficam com 18/01/2015 e uma nota: o ano é erro de digitação, os outros jogos da rodada são de 17 e "
+                "18/01/2015."],
     "2015/16": ["CHI2-026: as liguillas pós-temporada da Wikipédia em espanhol são do Apertura (\"primera rueda\") e do "
                 "Clausura (\"segunda rueda\"): \"Apertura: Semifinal/Final\" e \"Clausura: Semifinal/Final\"; a \"Final de la "
                 "Liguilla por el 2º Ascenso\" (Everton x Deportes Puerto Montt) é a \"Final da promoção\"."],

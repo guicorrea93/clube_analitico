@@ -268,7 +268,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2026-I | Envigado | Real Cartagena |
 | 2026-II | Deportes Quindío | Boca Juniors de Cali (refundado) |
 
-**Rebaixados marcados na classificação:** 4 em 4 edições (só onde a tabela publicada marca a queda); quem mais caiu: River Plate de Buga (1), Alianza Llanos (1), Real Floridablanca (1), Real Cartagena (reservas) (1).
+**Rebaixados marcados na classificação:** 4 em 4 edições (só onde a tabela publicada marca a queda); quem mais caiu: River Plate de Buga (1), Alianza Llanos (1), Real Floridablanca (1), Deportivo El Cerrito (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -344,7 +344,8 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Colômbia)";
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/col-2.md`):
 
-- RC5-136 (media) C jogos que faltam — 2026-II: Wikipédia es Primera B 2026, seção 'Repechaje por el segundo ascenso' (data/coleta/col-2/wikipedia/es_2026.txt l.3460-3505): Envigado 1-0 Real Cartagena (04/12/2026, Polideportivo Sur) e Real Cartagena 2-0 Envigado (08/1
+- RC5-414 (media) B rebaixamento (regressão) — 2002; 2001: Wikipédia es Primera B 2002 (data/coleta/col-2/wikipedia/es_2002.txt): o 'Descendidos = Real Cartagena' da ficha é o Real Cartagena da 1ª que caiu para a B (RSSSF col02:1280 'Relegated: Real Cartagena', na parte da 1ª di
+- RC5-415 (baixa) C datas (coluna Día) — 2011: es_2011.txt (linha 1437 da página): '|rowspan=1|jue||rowspan=1|19:30||Patriotas|| 0 - 1 ||Fortaleza': quinta-feira, 22/09/2011 (o título da rodada dá só 21/09). As outras 314 datas lidas da coluna Día batem com o dia da 
 
 ## 10. Arquivos e comandos
 

@@ -237,7 +237,7 @@ Gerado por `python coleta/bol-2/importar.py`. Pacote em `data/coleta/bol-2/pacot
 - tabela publicada x jogos — bol2023:1344: Torre Fuerte tabela [8, 5, 0, 3, 15, 7] jogos [8, 6, 0, 2, 17, 5] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — bol2023:1344: River 66 tabela [8, 1, 2, 5, 9, 22] jogos [7, 1, 1, 5, 7, 20] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — bol2023:1344: Universidad Cruceña tabela [8, 1, 2, 5, 6, 20] jogos [7, 1, 1, 5, 4, 18] — faltam 1 jogo(s) do clube na página
-- punição sem conferir com a linha: Huayna Potosí Palcoco -3 (RSSSF bol2023, linha 1317: 0V 0E 2 pts, marca «[-3]»): fora do ajuste
+- punição sem conferir com a linha: Huayna Potosí Palcoco -3 (RSSSF bol2023, linha 1317: 0V 0E -2 pts, marca «[-3]»): fora do ajuste
 
 ### 2024
 

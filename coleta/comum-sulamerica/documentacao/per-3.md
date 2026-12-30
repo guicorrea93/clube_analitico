@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 1474 (1471 com placar); **gols:** 4401; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 258; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 20 edições; **tabelas publicadas guardadas para conferência:** 130 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
 - **Observação da competição:** 3º nível peruano de 2006 a 2026: a Copa Perú (2006-2024; 2020 sem torneio), torneio amador nacional cujo campeão sobe à 1ª divisão e o vice à 2ª, e a Liga 3 (2025 em diante). Da Copa Perú, só o mata-mata da Etapa Nacional (repescagem ou dezesseis avos até a final ou a fase final); as etapas distrital, provincial, departamental e regional e a primeira fase nacional ficam de fora. A Liga 3 inteira. Times B dos clubes da 1ª entram como clube à parte ("<clube> (reservas)").
 
 ## 2. Edições, fontes e regras
@@ -294,17 +294,6 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Peru)"; conf
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/per-3.md`):
 
-- PERTI-004 (baixa) E clubes (cadastro duplicado) — 2007; 2012: Wikipédia es 'Club Sporting Pizarro' e en 'Sporting Pizarro': na Copa Perú 2007 o Sporting Pizarro (Tumbes) chegou à Etapa Nacional e caiu diante do Sport Vallejo (2-2 em Tumbes, 0-1 fora): é o 'Sport Pizarro' da RSSSF c
-- PER3-001 (media) E clubes — 2018: Wikipédia en 'Pirata FC': fundado em 15/11/2015 em José Leonardo Ortiz como Molinos El Pirata (dono G&B Molinos), campeão da Copa Perú 2018 e na 1ª em 2019; en.wiki Copa Perú: 2018 'Pirata' | SUGESTÃO: um clube só, 'Pira
-- PER3-002 (media) C W.O. e notas — 2019: RSSSF peru2019 (Copa Perú, 1/8 Finals): 'Miguel Grau - FC Carlos Stein 3-0 / 0-2 [3]' e '[3] Second leg awarded 0-3, FC Carlos Stein passes to 1/4 finals be better placed'; 'Asoc. Deportiva Tarma - Deportivo Municipal Ag
-- PER3-003 (media) C W.O. — 2026: RSSSF peru2026 (Liga 3): 'both awarded 0-3'; tabela: Corazón de León A.R. 16 2 1 13 5-40 7, José Maria Arguedas 16 0 1 15 4-47 1 | SUGESTÃO: derrota dupla sem vencedor (como PER2-012); fonte: https://www.rsssf.org/tables
-- PER3-004 (alta) B rebaixados — 2026: RSSSF peru2026 (Liga 3): '-. Corazón de León A.R. (Espinar) ... [Excluded][Relegated]' e '-. José Maria Arguedas (Andahuaylas) ... [Excluded][Relegated]' (linhas sem posição) | SUGESTÃO: rebaixado nos dois; fonte: https:
-- PER3-005 (media) C datas — 2010: RSSSF peru2010 dá 'First Legs [Dec 5]' e 'Final, First Leg [Dec 12]'; Wikipédia es 'Copa Perú 2010' ({{Partidos}} com estádio e árbitro): semifinais de ida em 08/12/2010, final de ida em 15/12/2010 (volta 19/12) | SUGEST
-- PER3-006 (media) B classificação — 2025: RSSSF peru2025 (Liga 3): Rauker FC '16 - 0 - 0 - 16 - 0  48 - 0 [*][Relegated]', 'automatically disqualified ... lost the following matches' (os 3-0 de cada adversário) | SUGESTÃO: criar os 14 W.O. que faltam (awd 3-0 pa
-- PER3-007 (baixa) E clubes — 2007; 2012: RSSSF copaperu07: o vice de Tumbes vem como 'Sport Pizarro' e o mesmo clube joga o grupo A como 'Sporting Pizarro' | SUGESTÃO: um clube só, 'Sporting Pizarro' (Tumbes); fonte: https://www.rsssf.org/tablesp/copaperu07.htm
-- PER3-008 (baixa) E clubes — 2014; 2015: Wikipédia es 'Copa Perú 2015' chama o clube de 2015 de 'Cristal Tumbes' (o nome da RSSSF de 2014, 'Sporting Cristal Tumbes'); RSSSF peru2015: 'Deportivo Cristal (Tumbes)' | SUGESTÃO: conferir (imprensa de Tumbes, dechala
-- PER3-009 (baixa) C fases — 2015-2024: RSSSF (Copa Perú das páginas anuais) e Wikipédia es: confrontos de ida e volta (ou jogo único) com classificado; as oitavas e quartas do mesmo pacote já estão como mata_mata | SUGESTÃO: tipo mata_mata e formato_serie ida
-- PER3-010 (baixa) C W.O. — 2021: RSSSF peru2021: '0-0 5-6p [Awd 3-0]' | SUGESTÃO: placar dado 3-0 sem pênaltis (pênaltis e 0-0 de campo só na observação); fonte: https://www.rsssf.org/tablesp/peru2021.html ; mexer em: coleta/per-3/importar.py (esp 'awd'
 - PER3-011 (baixa) C placares — 2006; 2007; 2014: Wikipédia es 'Copa Perú 2006/2007/2014' (não usada pela coleta nesses anos): 3-1, 2-1, 0-1, 2-0 e 0-0; o classificado de cada série é o mesmo nas duas fontes | SUGESTÃO: procurar 3ª fonte (dechalaca.com, imprensa regiona
 
 ## 10. Arquivos e comandos

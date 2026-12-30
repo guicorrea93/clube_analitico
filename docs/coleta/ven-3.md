@@ -136,6 +136,7 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 
 ### 2010/11
 
+- RC5-401 (parecer de 29/12/2026): o 3º volta a ser o Deportivo Lara B (40 pontos), depois o Deportivo Táchira B (38) e o Arroceros de Calabozo (22), pelos pontos da campanha toda. Com as fases na ordem das datas (VEN3-014), o Arroceros, 2º da fase final do Apertura, tinha passado a 3º; a fase final do Apertura (RSSSF venez2011) e a do Clausura (Wikipédia es 2010-11) são do mesmo nível, e nenhuma fonte diz qual vale mais para o 3º (a ficha da Wikipédia deixa o 3º vazio).
 - rebaixado nas fontes (Wikipédia da temporada seguinte (es_2011-12, descendidos)), mas joga a edição seguinte desta liga: Deportivo Peñarol, não marcado
 - rebaixados: Deportivo Apure, Deportivo Madeirense, Hermandad Gallega, Omega FC, Unión Atlético Maracaibo (reservas) (fontes: Wikipédia)
 
@@ -270,6 +271,7 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 ### 2016
 
 - Fase de grupos (Apertura e Clausura) pela Wikipédia (o Apertura só com as tabelas), quadrangulares só com as tabelas (RSSSF e Wikipédia), final pela RSSSF. D-197 A (VEN3-013, 24/12/2026): classificação pela D-02 a partir das tabelas dos grupos: campeão e vice, os outros dos quadrangulares pela tabela deles e depois os eliminados na fase de grupos pela soma das tabelas publicadas de cada grupo (Apertura e Clausura); os números da fase de grupos são os das tabelas, que têm os jogos que a página não lista.
+- RC5-402 (parecer de 29/12/2026): o Ureña SC B, vice, está na lista dos que foram para os Torneos Estadales da Wikipédia es de 2017 (es_2017:190) e não joga a 2017: fica vice, com a nota na classificação.
 - tabela publicada x jogos — wiki-es_2016:1022: Minasoro tabela [8, 7, 0, 1, 13, 1] jogos [5, 5, 0, 0, 10, 0] — faltam 3 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2016:1022: Monagas SC (reservas) tabela [8, 4, 1, 3, 16, 14] jogos [6, 4, 0, 2, 14, 11] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2016:1022: Minervén tabela [8, 4, 0, 4, 13, 15] jogos [7, 4, 0, 3, 13, 13] — faltam 1 jogo(s) do clube na página
@@ -293,6 +295,7 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 ### 2017
 
 - Fase de grupos (Apertura e Clausura) e quadrangulares pela Wikipédia, final pela RSSSF. D-197 A (VEN3-013, 24/12/2026): classificação pela D-02 a partir das tabelas dos grupos: campeão e vice, os outros dos quadrangulares pela tabela deles e depois os eliminados na fase de grupos pela soma das tabelas publicadas de cada grupo (Apertura e Clausura); os números da fase de grupos são os das tabelas, que têm os jogos que a página não lista. Zulia FC, Yaracuy FC, Monagas SC, Deportivo La Guaira, Metropolitanos, Carabobo FC e Deportivo Anzoátegui sem o "B" são os times B (o principal jogou a 1ª ou a 2ª divisão em 2017).
+- RC5-402 (parecer de 29/12/2026): o EF Profesor Mejía (19º) é rebaixado: a Wikipédia es de 2018 o escreve "Escuela Profesor Mejías" na lista dos que foram para os Torneos Estadales (es_2018:159), grafia que o cadastro não lia; não joga a 2018.
 - tabela publicada x jogos — wiki-es_2017:645: Atlético Furrial tabela [8, 3, 4, 1, 12, 10] jogos [8, 2, 4, 2, 11, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2017:645: Monagas SC (reservas) tabela [9, 3, 3, 3, 14, 17] jogos [8, 3, 3, 2, 14, 16] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2017:645: Minervén tabela [9, 2, 2, 5, 10, 15] jogos [8, 2, 2, 4, 10, 14] — faltam 1 jogo(s) do clube na página
@@ -332,8 +335,9 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 - Apertura: campanha pelas tabelas publicadas dos grupos (43 clubes; a página tem 185 jogos da fase), D-197 A
 - Clausura: sem tabela publicada, entram os jogos de Minervén (reservas)
 - Clausura: campanha pelas tabelas publicadas dos grupos (41 clubes; a página tem 198 jogos da fase), D-197 A
-- rebaixados das fontes não reconhecidos como clube desta edição: Escuela Profesor Mejías; Tucanes de Amazonas FC (Tucanes de Amazonas, fora da edição)
-- rebaixados: Chorrerón FC, Deportivo Anzoátegui (reservas), Hermandad Gallega, Internacional Turén, Madeira Club Lara, Pacairigua SC, Policía de Lara, Sucre FC (Venezuela), Yaracuy FC (reservas) (fontes: Wikipédia)
+- rebaixado nas fontes (Wikipédia da temporada seguinte (es_2018, descendidos)), mas é o campeão desta edição (subiu de divisão): Madeira Club Lara, não marcado
+- rebaixados das fontes não reconhecidos como clube desta edição: Tucanes de Amazonas FC (Tucanes de Amazonas, fora da edição)
+- rebaixados: Chorrerón FC, Deportivo Anzoátegui (reservas), EF Profesor Mejía, Hermandad Gallega, Internacional Turén, Pacairigua SC, Policía de Lara, Sucre FC (Venezuela), Yaracuy FC (reservas) (fontes: Wikipédia)
 
 ### 2018
 

@@ -133,7 +133,7 @@ _TRECHOS = {1996: ("uru96", 725, 812), 1997: ("uru97", 678, 826), 1998: ("uru98"
             2016: ("uru2016", 1346, None), 2017: ("uru2017", 1736, None), 2018: ("uru2018", 1569, None),
             2019: ("uru2019", 1506, None), 2020: ("uru2020", 1638, None), 2021: ("uru2021", 1357, None),
             2022: ("uru2022", 1708, None), 2023: ("uru2023", 1904, None), 2024: ("uru2024", 1821, None),
-            2025: ("uru2025", 1813, None), 2026: ("uru2026", 1843, None)}
+            2025: ("uru2025", 1813, None), 2026: ("uru2026", 1944, None)}
 _NOMES = [(1972, "Segunda División Amateur"), (1994, "Primera C"), (1996, "División de Aficionados"),
           (1997, "Liga Metropolitana Amateur"), (2009, "Segunda Divisional B Amateur"), (2010, "Segunda Divisional Amateur"),
           (2012, "Segunda División B Amateur"), (2021, "Primera Divisional Amateur"), (2022, "Tercera Divisional")]
@@ -155,7 +155,13 @@ for _a, _c in _AMAT.items():
 # só decide o vencedor do torneio (vaga no Segundo Ascenso): fica com o prefixo do torneio e nível 0 no importar (parte 3b,
 # 25/12/2026; antes "Semifinal" e "Final", que a regra do 3º acesso deixava no nível 0)
 EDICOES[-1].fases = [(r"^Torneo Inicial Semifinals", "Torneo Inicial: Semifinal"), (r"^Torneo Inicial Final", "Torneo Inicial: Final"),
-                     (r"^Torneo Final$", "Fase final")]
+                     (r"^Torneo Final$", "Fase final"), (r"^Segundo Ascenso$", "Desempate do acesso")]
+# URU3-005 e RC5-416 (D-260, ok do Guilherme em 29/12/2026): a página de 22/12/2026 traz a última rodada do Torneo Final e o
+# Segundo Ascenso (13/12, Bella Italia 2-0 Deutscher FK, "Sportivo Bella Italia promoted"): o desempate do acesso fica fora da
+# campanha e da ordem (plano 2.2); o vice é o 2º do Torneo Final
+EDICOES[-1].obs = ("vice Sportivo Bella Italia (decisão do Guilherme de 29/12/2026, D-260): 2º do Torneo Final (35 pontos) e "
+                   "vencedor do Segundo Ascenso (2-0 no Deutscher FK, em 13/12, promovido); CD Colonia em 3º (34 pontos); "
+                   "RSSSF uru2026, versão de 22/12/2026; a Wikipédia em espanhol também dá o Bella Italia como vice")
 assert EDICOES[-1].temporada == "2026"
 _POR_T = {e.temporada: e for e in EDICOES}
 # URU3-006 (parte 3b): o playoff de março de 1999 (Villa Teresa x El Tanque Sisley, a vaga que sobrou na 2ª divisão de 1999)

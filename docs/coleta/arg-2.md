@@ -1014,7 +1014,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1963
 
-- vice pela lista oficial: Sarmiento (a tabela o punha em 3º)
+- desempate do acesso (Ferro Carril Oeste, Sarmiento, Unión e San Telmo, todos com 42): ordem do 2º ao 4º pela tabela do desempate da RSSSF (arg2-63, D-74 A): 2 Sarmiento (vice), 3 Unión, 4 San Telmo, os três com 2 pontos; a página não diz o critério; pelo saldo do desempate seria o Unión (+1; San Telmo -2, Sarmiento -4)
 
 ### 1964
 
@@ -1264,8 +1264,8 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1994/95
 
-- rebaixado nas fontes (nota da tabela publicada ("Relegated")), mas joga a edição seguinte desta liga: Deportivo Italiano, não marcado
-- rebaixados: Deportivo Laferrere, Talleres de Remedios de Escalada (fontes: RSSSF)
+- rebaixado nas fontes (nota da tabela publicada ("Relegated")); na edição seguinte (1995/96) só joga o mata-mata (Reducido: quartas de final, 2 jogo(s)), não a fase regular: Deportivo Italiano, marcado (a marca da fonte vale; RC5-417)
+- rebaixados: Deportivo Italiano, Deportivo Laferrere, Talleres de Remedios de Escalada (fontes: RSSSF)
 
 ### 1995/96
 
@@ -1319,13 +1319,13 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 ### 1998/99
 
-- tabela publicada x jogos — arg2-99:392: Chacarita Juniors tabela [32, 19, 6, 7, 50, 28] jogos [32, 19, 6, 7, 50, 27] — a diferença vem de Chacarita Juniors x Deportivo Morón (1998-11-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg2-99:392: Chacarita Juniors tabela [32, 19, 6, 7, 50, 28] jogos [32, 19, 6, 7, 50, 27] — a diferença vem de Chacarita Juniors x Deportivo Morón (1998-12-08), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-99:392: All Boys tabela [32, 14, 9, 9, 46, 40] jogos [31, 13, 9, 9, 43, 39] — a diferença vem de All Boys x Nueva Chicago (1999-03-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-99:392: Nueva Chicago tabela [32, 11, 11, 10, 45, 39] jogos [31, 11, 11, 9, 45, 36] — a diferença vem de All Boys x Nueva Chicago (1999-03-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-99:392: Central Córdoba de Rosario tabela [32, 10, 13, 9, 43, 41] jogos [32, 10, 13, 9, 44, 42] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-99:392: Deportivo Español tabela [32, 11, 10, 11, 47, 46] jogos [32, 11, 10, 11, 46, 46] — a diferença vem de Nueva Chicago x Deportivo Español (1999-06-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-99:392: Almagro tabela [32, 8, 12, 12, 35, 50] jogos [32, 8, 12, 12, 36, 50] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg2-99:392: Deportivo Morón tabela [32, 7, 12, 13, 32, 38] jogos [32, 7, 12, 13, 33, 38] — a diferença vem de Chacarita Juniors x Deportivo Morón (1998-11-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg2-99:392: Deportivo Morón tabela [32, 7, 12, 13, 32, 38] jogos [32, 7, 12, 13, 33, 38] — a diferença vem de Chacarita Juniors x Deportivo Morón (1998-12-08), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-99:392: Los Andes tabela [32, 4, 16, 12, 29, 42] jogos [32, 4, 16, 12, 29, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-99:745: Instituto tabela [30, 17, 6, 7, 57, 30] jogos [30, 16, 7, 7, 57, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-99:745: Olimpo tabela [30, 11, 10, 9, 43, 44] jogos [30, 10, 11, 9, 43, 46] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -1336,7 +1336,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-99:745: Huracán de Corrientes tabela [30, 7, 8, 15, 29, 47] jogos [30, 7, 10, 13, 32, 47] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-99:745: Douglas Haig tabela [30, 6, 7, 17, 37, 56] jogos [30, 6, 6, 18, 33, 55] — a diferença vem de Gimnasia y Tiro x Douglas Haig (1998-11-05), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - suspenso e não repetido — Douglas Haig 0-2 Aldosivi (1998-11-26): fica o placar (Abandoned 4-2 at 70' because of incidents Awarded 0-2 to Douglas Haig and 2-4 to Aldosivi)
-- decidido fora de campo — Chacarita Juniors Deportivo Morón (1998-11-07): placar em campo 0-0; Dec 8 Abandoned 0-0 at 37' because of incidents. Awarded 0-1 to both teams
+- decidido fora de campo — Chacarita Juniors Deportivo Morón (1998-12-08): placar em campo 0-0; Abandoned 0-0 at 37' because of incidents. Awarded 0-1 to both teams
 - abandonado/suspenso, sem valer — All Boys Nueva Chicago (1999-03-20): Abandoned 3-0 at 87' because of incidents. Score allowed to stand
 - decidido fora de campo — Gimnasia y Tiro Douglas Haig (1998-11-05): Abandoned 1-1 at 69' because of incidents. Awarded 0-1
 - decidido fora de campo — Nueva Chicago Deportivo Español (1999-06-03)

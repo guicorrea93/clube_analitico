@@ -205,8 +205,6 @@ Gerado por `python coleta/ecu-3/importar.py`. Pacote em `data/coleta/ecu-3/pacot
 - tabela publicada x jogos — ecua06:1395: Politécnico de Manabí tabela [6, 3, 1, 2, 10, 5] jogos [6, 3, 1, 2, 6, 3] — a outra tabela publicada (ecua06) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — ecua06:1483: Tecni Club tabela [6, 3, 1, 2, 30, 10] jogos [6, 3, 1, 2, 20, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — ecua06:1483: Saragoza tabela [6, 0, 0, 6, 2, 44] jogos [6, 0, 0, 6, 3, 34] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- punição: Saragoza -3 (RSSSF ecua06, linha 1483): os pontos da página são -3 (o sinal de menos se perdeu na leitura)
-- punição: 5 de Agosto (Equador) -6 (RSSSF ecua06, linha 1536): os pontos da página são -4 (o sinal de menos se perdeu na leitura)
 - rebaixados: Segundo Hoyos Jácome (fontes: RSSSF)
 - não jogado — UT Equinoccial Deportivo Otavalo (2006-10-29)
 - não jogado — Atlético Universitario (Riobamba) Deportivo Cevallos (2006-10-28)

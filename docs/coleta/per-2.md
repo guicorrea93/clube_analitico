@@ -97,7 +97,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 | 2002 | 16 | 240 (240) | 734 | 400 | 1 / 0 | Unión Huaral | RSSSF (peru02) |
 | 2003 | 13 | 156 (156) | 373 | 334 | 1 / 0 | Sport Coopsol | RSSSF (peru03) |
 | 2004 | 12 | 132 (132) | 359 | 340 | 1 / 0 | Olímpico Somos Perú | RSSSF (peru04) |
-| 2005 | 12 | 132 (132) | 342 | 334 | 1 / 0 | Olímpico Somos Perú | RSSSF (peru05) |
+| 2005 | 12 | 132 (132) | 342 | 337 | 1 / 0 | Olímpico Somos Perú | RSSSF (peru05) |
 | 2006 | 12 | 132 (132) | 319 | 319 | 2 / 0 | Deportivo Municipal | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2007 | 11 | 111 (111) | 278 | 257 | 1 / 0 | César Vallejo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2008 | 10 | 135 (135) | 313 | 0 | 0 / 1 | Total Chalaco | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -474,7 +474,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 ### 2005
 
 - rebaixados: AELU, Somos Aduanas, Unión de Campeones, Virgen de Chapi (fontes: RSSSF)
-- decidido fora de campo — AELU Somos Aduanas (2005-09-17): awarded 2-0; abandoned at
+- decidido fora de campo — AELU Somos Aduanas (2005-09-17): awarded 2-0; abandoned at 1-1 when Somos protested a penalty award to AELU
 
 ### 2006
 
@@ -545,8 +545,6 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 - Os jogos do Hijos de Acosvinchos decididos fora de campo contam na tabela da RSSSF de outro jeito (os gols do W.O.). As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - tabela publicada x jogos — peru2012:1180: Alianza Unicachi tabela [18, 4, 1, 13, 11, 36] jogos [18, 4, 1, 13, 11, 33] — a diferença vem de Alianza Unicachi x Hijos de Acosvinchos (2012-06-17), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru2012:1180: Hijos de Acosvinchos tabela [18, 0, 0, 18, 1, 51] jogos [18, 0, 0, 18, 1, 48] — a diferença vem de Alianza Unicachi x Hijos de Acosvinchos (2012-06-17), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- punição: Hijos de Acosvinchos -8 (RSSSF peru2012, linha 1180): os pontos da página são -8 (o sinal de menos se perdeu na leitura)
-- punição: Hijos de Acosvinchos -8 (RSSSF peru2012, linha 1360): os pontos da página são -8 (o sinal de menos se perdeu na leitura)
 - rebaixados: Alianza Unicachi, Hijos de Acosvinchos (fontes: RSSSF)
 - decidido fora de campo — Hijos de Acosvinchos Deportivo Coopsol (2012-06-09): awarded 0-3
 - decidido fora de campo — Alianza Unicachi Hijos de Acosvinchos (2012-06-17): awarded 3-0

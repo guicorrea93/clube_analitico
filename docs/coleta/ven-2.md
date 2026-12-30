@@ -65,7 +65,7 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 | 2023 | 16 | 254 (254) | 579 | 0 | 2 / 2 | Ureña SC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2024 | 16 | 14 (14) | 22 | 0 | 2 / 0 | Yaracuyanos | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2025 | 16 | 14 (14) | 28 | 0 | 2 / 0 | Trujillanos | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2026 | 17 | 267 (267) | 714 | 0 | 1 / 1 | Barquisimeto SC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2026 | 17 | 267 (267) | 714 | 0 | 1 / 1 | Barquisimeto SC | calculada (fase regular pela tabela oficial da Liga FUTVE, as outras fases pelos jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
 
@@ -206,6 +206,7 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 
 - O "Torneo de Ascenso y Permanencia" (venez06, linha 1295 em diante) junta os últimos da 2ª divisão com os primeiros dos Aspirantes (3º nível): fica de fora (como os playoffs contra a 3ª divisão da 2ª argentina). O "Trujillanos FC" desta temporada é o time B (o Trujillanos jogou a 1ª divisão).
 - VEN2-010 (parte 3b): o título e o acesso saem da tabela do Clausura ("Championship Zone", 10 clubes, venez06:1009): abaixo do campeão e do vice, a ordem dela, e depois os que não jogaram o Clausura; a final do Apertura (UPEL Nacional x Deportivo Galicia) não passa mais à frente.
+- VEN2-004 (parecer de 29/12/2026): o Unión Atlético El Vigía e o Hermandad Gallega são rebaixados: "Relegated" no Torneo de Ascenso y Permanencia (RSSSF venez06:1400, grupo 1, e venez06:1496, grupo 2), que fica de fora da edição; nenhum dos dois joga a 2006/07. O UCV FC, também "Relegated" no grupo 2, veio do 3º nível e não está na edição.
 - decidido fora de campo — Deportivo Galicia Deportivo Anzoátegui (2005-10-16): awarded 2-0, Anzoátegui dns
 - decidido fora de campo — Nueva Cádiz Deportivo Anzoátegui (2005-11-27): awarded 0-2
 - não jogado — Portuguesa FC Atlético Zamora (2006-03-19): annulled; originally 2-1,
@@ -285,10 +286,10 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 - tabela publicada x jogos — wiki-es_2011-12:349: Deportivo Táchira (reservas) tabela [14, 5, 5, 4, 15, 13] jogos [14, 5, 5, 4, 16, 14] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2011-12:349: Atlético Socopó tabela [14, 0, 1, 13, 8, 36] jogos [13, 0, 1, 12, 7, 33] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2011-12:487: Arroceros de Calabozo tabela [14, 5, 3, 6, 20, 25] jogos [14, 5, 3, 6, 21, 26] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — wiki-es_2011-12:877: Atlético Venezuela tabela [18, 13, 6, 0, 31, 11] jogos [18, 12, 6, 0, 31, 11] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2011-12:877: Angostura FC tabela [18, 9, 2, 7, 28, 21] jogos [18, 9, 1, 8, 27, 21] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2011-12:877: SC Guaraní (Venezuela) tabela [18, 6, 8, 4, 27, 25] jogos [18, 6, 8, 4, 26, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2011-12:877: Lotería del Táchira tabela [18, 5, 6, 7, 28, 30] jogos [18, 6, 5, 7, 28, 29] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela wiki-es_2011-12:877, Atlético Venezuela: RC5-403: a página dá 18 jogos com 13 vitórias, 6 empates e 0 derrotas (19 jogos); os 42 pontos (12 x 3 + 6), os 18 jogos e os jogos do Clausura no pacote (12-6-0, 31-11) fecham com 12 vitórias
 - rebaixado nas fontes (Wikipédia (es_2011-12, "descienden")), mas joga a edição seguinte desta liga: Arroceros de Calabozo, não marcado
 - rebaixado nas fontes (Wikipédia da temporada seguinte (es_2012-13, descendidos)), mas joga a edição seguinte desta liga: Deportivo Táchira (reservas), não marcado
 - rebaixados: Atlético Socopó, Caroní FC, Deportivo Anzoátegui (reservas), Fundación Cesarger, Minasoro, Real Bolívar, UA Aragua (fontes: Wikipédia)
@@ -329,11 +330,12 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 - tabela publicada x jogos — wiki-es_2014-15:371: Atlético Socopó tabela [16, 10, 3, 3, 23, 10] jogos [15, 9, 3, 3, 22, 10] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — wiki-es_2014-15:371: Ureña SC tabela [16, 8, 2, 6, 19, 19] jogos [16, 8, 2, 6, 20, 19] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2014-15:371: Policía de Lara tabela [16, 5, 7, 4, 22, 17] jogos [15, 5, 7, 3, 21, 16] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — wiki-es_2014-15:371: Atlético El Vigía tabela [16, 7, 1, 6, 25, 31] jogos [16, 7, 1, 8, 25, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — wiki-es_2014-15:371: Atlético El Vigía tabela [16, 7, 1, 8, 25, 31] jogos [16, 7, 1, 8, 25, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2014-15:532: Monagas SC tabela [18, 9, 4, 5, 23, 17] jogos [18, 9, 4, 5, 24, 18] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2014-15:532: Angostura FC tabela [18, 7, 4, 7, 20, 21] jogos [18, 7, 4, 7, 21, 22] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2014-15:1263: Estudiantes de Caracas SC tabela [18, 11, 3, 4, 32, 14] jogos [18, 10, 3, 5, 30, 16] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2014-15:1263: Diamantes de Guayana tabela [18, 6, 4, 8, 23, 32] jogos [18, 7, 4, 7, 25, 30] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela wiki-es_2014-15:371, Atlético El Vigía: RC5-403: a página dá 16 jogos com 7 vitórias, 1 empate e 6 derrotas (14 jogos); os 22 pontos (7 x 3 + 1), os 16 jogos de cada clube do grupo (9 clubes, 2 turnos) e os 16 jogos do pacote (7-1-8) fecham com 8 derrotas; os gols contra (31 na página, 35 nos jogos) ficam como a página dá
 - rebaixados: Carabobo FC (reservas), Deportivo Anzoátegui (reservas), Unión Lara, Zamora FC (reservas) (fontes: Wikipédia)
 - artilheiro da ficha da Wikipédia (José Guerra, 24 gols) fora do pacote: sem 2ª fonte (D-75, VEN2-016)
 
@@ -354,6 +356,7 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 - A fase de grupos só tem a tabela na Wikipédia; os jogos são os dos quadrangulares finais e da final.
 - VEN2-005 (parte 3b): a fase de grupos vai pela "Tabla acumulada 2016" de cada grupo (Apertura + Clausura, 28 jogos; Occidental, Central e Oriental, 24 clubes; antes não era lida e a classificação tinha só os 8 dos quadrangulares); a tabela geral de 24 clubes da mesma seção repete as três e fica de fora.
 - tabela publicada x jogos — wiki-es_2016:976: Atlético El Vigía tabela [6, 3, 2, 1, 8, 3] jogos [6, 3, 2, 1, 8, 6] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela wiki-es_2016:628, Mineros de Guayana B: RC5-403: a página dá 28 jogos com 3 vitórias, 7 empates e 19 derrotas (29 jogos); os 16 pontos (3 x 3 + 7), os 28 jogos de cada clube do grupo Oriental (8 clubes, 4 turnos) e o saldo da linha (23-61, -38) fecham com 18 derrotas
 - fases só com a tabela publicada (sem os jogos): Primeira fase Central (wiki-es_2016:519); Primeira fase Occidental (wiki-es_2016:410); Primeira fase Oriental (wiki-es_2016:628): os números delas entram na campanha da classificação
 - rebaixados das fontes não reconhecidos como clube desta edição: A.C.C.D. Mineros de Guayana "B"; Policía de Lara F.C.
 - rebaixados: Arroceros de Calabozo, Deportivo La Guaira (reservas), Mineros de Guayana (reservas), Policía de Lara (fontes: Wikipédia)
@@ -438,6 +441,7 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 
 - Final Absoluta: Deportivo Lara 1-0 Barquisimeto SC (28/11/2026) e Barquisimeto SC 1-0 Deportivo Lara (06/12/2026), 6-5 nos pênaltis para o Barquisimeto SC (Liga FUTVE e Soccerway; VEN2-006). Antes, sem datas nem pênaltis (a Wikipédia não dá).
 - VEN2-002 (parte 3b): a fase regular vai pelos jogos da Wikipédia (que vêm sem grupo e param antes do fim) e por 31 jogos do Soccerway (as rodadas que a página não tem; 10 deles W.O. contra o CS Marítimo, 0-3), com o grupo de cada jogo pelas tabelas oficiais da Liga FUTVE (Centro-Occidental, 9 clubes, 32 jogos; Centro-Oriental, 8 clubes, 28 jogos). No Centro-Occidental, as rodadas 32 e 33 da página estão trocadas (5 jogos saem, ver as correções) e o grupo fecha com a tabela oficial nas 9 linhas. No Centro-Oriental faltam 4 jogos do CS Marítimo (contra Monagas SC B, Aragua FC, Deportivo Miranda e Atlético Ávila: derrotas pela tabela oficial, que dá ao Marítimo 28 jogos, 5-5-18, 16-55; nenhuma fonte baixada tem o mando e a data): ficam de fora, e as 5 linhas desses clubes não fecham por um jogo. As tabelas da Wikipédia (es_2026:2025 e 2140) são de antes da última rodada (31 e 27 jogos) e não entram.
+- VEN2-002 (parecer de 29/12/2026; D-02, D-74): na classificação, os números da fase regular são os das tabelas oficiais da Liga FUTVE (17 clubes; os 4 W.O. 0-3 do CS Marítimo que faltam nos jogos estão nelas), somados aos jogos das fases finais; antes eram a soma dos jogos. Muda a ordem de quem tem os mesmos pontos de antes: o Deportivo Italia (51 pontos) passa à frente do Zamora FC B (49), e o Atlético Ávila (20, saldo -17) à frente do CS Marítimo (20, saldo -39), como no grupo Centro-Oriental. Campeão, vice e 3º não mudam.
 - campeão pela Wikipédia em espanhol (a lista da RSSSF vai até 2024; D-30: a temporada terminou em 06/12/2026)
 - tabela publicada x jogos — ligafutve_2026_co:0: Monagas SC (reservas) tabela [28, 16, 6, 6, 47, 29] jogos [27, 15, 6, 6, 44, 29] — a diferença vem de CS Marítimo x Monagas SC (reservas) (2026-09-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — ligafutve_2026_co:0: Aragua FC tabela [28, 13, 10, 5, 37, 21] jogos [27, 12, 10, 5, 34, 21] — a diferença vem de CS Marítimo x Aragua FC (2026-10-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
@@ -452,6 +456,7 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 - corrigido — Deportivo Lara x Barquisimeto SC (2026-11-28): VEN2-006: data pelo Soccerway (data/coleta/ven-2/soccerway/)
 - corrigido — Barquisimeto SC x Deportivo Lara (2026-12-06): VEN2-006: data pelo Soccerway (data/coleta/ven-2/soccerway/); pênaltis 6-5 para o Barquisimeto SC pela Liga FUTVE (data/coleta/ven-2/ligafutve/) ("VUELTA: Barquisimeto 1-0 Lara (p. 6-5)") e pela notícia da liga de 06/12/2026 ("sellaron el 6-5 final")
 - VEN2-002: 31 jogos da fase regular que faltam na Wikipédia entram pelo Soccerway (data/coleta/ven-2/soccerway/sw_2026.txt)
+- VEN2-002: a campanha da classificação usa a fase regular das tabelas oficiais da Liga FUTVE (Centro-Occidental: 9 clubes; Centro-Oriental: 8 clubes) e os jogos das outras fases; 5 clubes com números diferentes dos jogos
 - rebaixados das fontes não reconhecidos como clube desta edição: Tercera División de Venezuela
 - decidido fora de campo — CS Marítimo Dynamo Puerto (2026-10-24): jogo dado (W.O.; "Awarded" no Soccerway), 0-3 como na tabela oficial da Liga FUTVE
 - decidido fora de campo — Mineros de Guayana CS Marítimo (2026-10-17): jogo dado (W.O.; "Awarded" no Soccerway), 3-0 como na tabela oficial da Liga FUTVE

@@ -450,7 +450,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ecu-1.md`):
 
 - EC-017 (baixa) C datas (página com data trocada) — 1988, 2006: ESPN (2006): Barcelona 1-0 Liga de Quito em 29/10/2006. 1988: a página (ecua88 linha 174) dá [Apr 20] para um jogo da rodada 11 (rodada 10 foi 23-24/04): provável 30/04. | SUGESTÃO: 2006 = 2006-10-29 (ESPN); 1988 conferi
-- RC5-134 (baixa) C datas (data impossível) — 1969: RSSSF ecua69 linha 140: 'Round 13 [Jan  1]' entre 'Round 12 ... [Sep 7]' e 'Round 21 [Nov 9]': nem 01/01/1969 nem 01/01/1970 cabem na ordem das rodadas (erro de digitação da página) | SUGESTÃO: deixar os 7 jogos sem data
+- RC5-413 (media) C datas (data própria entre colchetes no fim da linha) — 1997; 1998; 2006 (ecu-1); 1996/97; 1998 (col-1): RSSSF ecua97, ecua98 (linhas 49, 55, 61), ecua06:487, col97:166 e :176, col98:151 e :318: a data está entre colchetes no fim da linha do jogo | SUGESTÃO: ler a data do colchete do jogo (com o ano da edição) antes da do c
 
 ## 10. Arquivos e comandos
 

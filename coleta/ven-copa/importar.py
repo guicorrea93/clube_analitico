@@ -219,6 +219,41 @@ for _ed in EDICOES:
     if _ed.ano_inicio >= 2007:
         _ed.datas_wiki = f"Copa Venezuela {_ed.temporada.replace('/', '-')}"
 
+# RC5-400 (revisão de 29/12/2026): Copa Venezuela 2008, quartas de final, a linha "Carabobo FC  3-1  awd Atl. El Vigía FC
+#   [2nd leg in Mérida; awarded 0-3; / originally 1-2]" (venez09:1115) traz a ida (3-1, com os autores na 1ª linha de baixo)
+# e o W.O. da volta, que o leitor comum não lê como ida e volta: virava um jogo só, o W.O. 0-3 com o mando da ida e os
+# autores da ida. Vira dois jogos: a ida Carabobo FC 3-1 Atlético El Vigía (autores da página) e a volta, em Mérida, W.O.
+# 3-0 para o El Vigía (os placares da nota são do ponto de vista do Carabobo: "awarded 0-3", "originally 1-2"), sem autores
+# (os da 2ª linha são do jogo de campo, 2-1 para o El Vigía). Datas pelo colchete "[Oct 8-15]" acima da linha, como os
+# outros confrontos dele: a ida no 1º dia e a volta no último. O El Vigía segue para a semifinal, como na página.
+import copa_rsssf as _copa_rsssf  # noqa: E402
+
+_ler_edicao = _copa_rsssf.ler_edicao
+
+
+def _ler_edicao_rc5_400(copa: Copa, ed: EdicaoCopa):
+    jogos, tabelas = _ler_edicao(copa, ed)
+    if copa.slug != SLUG or ed.temporada != "2008":
+        return jogos, tabelas
+    alvo = [x for x in jogos if x.texto == "venez09:1115" and x.especial == "awd"]
+    assert len(alvo) == 1 and alvo[0].data_entre == ("2008-10-08", "2008-10-15"), "RC5-400: a linha venez09:1115 mudou"
+    x = alvo[0]
+    a, b = x.mandante, re.sub(r"^awd\s+", "", x.visitante)
+    ida = rsssf_sul.Jogo(linha=x.linha, mandante=a, visitante=b, gm=3, gv=1, secao=x.secao, fase=x.fase, grupo=x.grupo,
+                         texto=x.texto, data="2008-10-08", data_intervalo=True,
+                         gols_texto="Rodrigo Prieto 24, 32, 48; Andrés Buelvas 58")
+    volta = rsssf_sul.Jogo(linha=x.linha, mandante=b, visitante=a, gm=None, gv=None, secao=x.secao, fase=x.fase,
+                           grupo=x.grupo, especial="awd", nota="2nd leg in Mérida; awarded 0-3; originally 1-2",
+                           texto=x.texto, data="2008-10-15", data_intervalo=True, gm_of=3, gv_of=0)
+    volta.volta = True
+    volta.obs_corrige = ("volta em Mérida dada 3-0 ao Atlético El Vigía (a nota da página dá os placares do ponto de vista "
+                         "do Carabobo); no campo, 2-1 para o El Vigía (RC5-400)")
+    k = jogos.index(x)
+    return jogos[:k] + [ida, volta] + jogos[k + 1:], tabelas
+
+
+_copa_rsssf.ler_edicao = _ler_edicao_rc5_400   # (o copa_rsssf.importar chama o ler_edicao do módulo)
+
 COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linhas=linhas, clube=clube, clubes=CLUBES,
             autores=autores, campeoes_wiki=CAMPEOES_WIKI, fonte_pagina="https://www.rsssf.org/tablesv/{pagina}.html",
             fases_pontos=[GRU, GR2, FFIN], ignorar=[r"\bxxx\b"])   # linhas das tabelas de confrontos (lidas à parte)

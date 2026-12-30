@@ -234,7 +234,10 @@ def _wo(x: rsssf_sul.Jogo) -> tuple[int, int, str] | None:
         obs = f"W.O.: {quem.group(1).strip()} não compareceu"
     elif re.search(r"not played", x.nota, re.I):
         quando = re.search(r"awarded on (\d{4}) (\w{3}) (\d{1,2})", x.nota)
+        mes = rsssf_sul.MESES.get(quando.group(2).lower()[:3]) if quando else None
+        # (RC5-421, 29/12/2026: a data em português, "em 06/10/2021"; antes "(6 Oct 2021)")
         obs = "W.O.: jogo não disputado, resultado dado fora de campo" + (
+            f" (em {int(quando.group(3)):02d}/{mes:02d}/{quando.group(1)})" if mes else
             f" ({quando.group(3)} {quando.group(2)} {quando.group(1)})" if quando else "")
     else:
         obs = f"W.O. (nota da fonte: {x.nota})"
@@ -380,7 +383,39 @@ def _ida_e_volta(x: rsssf_sul.Jogo) -> list[rsssf_sul.Jogo]:
                            data_entre=None if x.data_volta else x.data_entre)
     x.visitante, x.pen_m, x.pen_v, x.nota = b, None, None, ""
     volta.volta = True   # a linha é a da ida: os autores (se houver) não são da volta
+    if getattr(x, "d257", None):   # D-257: a ida no 1º dia do intervalo do título, a volta no último (só na gravação)
+        x.d257_data, volta.d257_data = x.d257
     return [x, volta]
+
+
+_DIAS_IDA_VOLTA = 14   # D-257: até duas semanas entre o 1º e o último dia do intervalo ("Quarterfinals [Sep 27-Oct 11]")
+
+
+def _intervalo_ida_volta(j: list[rsssf_sul.Jogo]) -> None:
+    """D-257 (Guilherme, 29/12/2026; RC5-399): o intervalo no título de uma fase (ou da rodada) só de ida e volta numa
+    linha ("Quarterfinals [Oct 10-14]" e as linhas "A  1-2 3-2  B", venez08) dá as duas datas, a ida no 1º dia e a volta no
+    último, como o colchete sozinho acima do confronto (o data_volta do leitor comum). Só quando todos os jogos do
+    intervalo são de ida e volta numa linha e cada clube aparece numa linha só (um confronto por clube: mata-mata); o
+    intervalo longo, de mais de duas semanas ("Second Stage [Sep 3-18]" de 2019, a fase de grupos), ou com o mesmo clube
+    em mais de uma linha (grupo) continua sem data (D-228). Marca x.d257 = (1º dia, último dia); o _ida_e_volta passa a
+    data de cada perna para x.d257_data, que só vale na gravação, quando nenhuma outra fonte (ESPN, Wikipédia) deu a data:
+    a ligação com as outras fontes e a ordem dos jogos (e com ela os ids) seguem as de antes."""
+    blocos: dict[tuple, list[rsssf_sul.Jogo]] = defaultdict(list)
+    for x in j:
+        if x.data_entre and not x.data_volta and not x.data:
+            blocos[(x.fase, x.grupo, x.data_entre)].append(x)
+    for (_f, _g, (ini, fim)), xs in blocos.items():
+        dias = (date.fromisoformat(fim) - date.fromisoformat(ini)).days
+        if not 0 < dias <= _DIAS_IDA_VOLTA:
+            continue
+        mv = [re.match(r"^(\d{1,2})-(\d{1,2})\s+(\S.*)$", x.visitante or "") for x in xs]
+        if not all(mv) or any(x.gm is None for x in xs):
+            continue
+        clubes = [x.mandante for x in xs] + [m.group(3).strip() for m in mv]
+        if len(set(clubes)) != len(clubes):
+            continue
+        for x in xs:
+            x.d257 = (ini, fim)
 
 
 def _corrige(ed: EdicaoCopa, achados: dict, pagina: str, ls: list[str], j: list) -> None:
@@ -429,6 +464,7 @@ def ler_edicao(copa: Copa, ed: EdicaoCopa) -> tuple[list[rsssf_sul.Jogo], list[r
                 if re.match(rx, s):
                     regiao = g
             por_linha[i] = regiao
+        _intervalo_ida_volta(j)   # D-257
         j = [y for x in j for y in _ida_e_volta(x)]
         for x in j:
             x.texto = f"{pagina}:{x.linha}"
@@ -660,9 +696,14 @@ def importar(copa: Copa, relatorio: Path) -> None:
                 if est_e or not estadio:   # o estádio da ESPN vale; sem ele, fica o da RSSSF
                     estadio, cidade = est_e, cid_e or (cidade if not est_e else None)
                 fonte_id += f" espn:{eid_espn}"
-            if x.data_entre and not x.data:   # D-228: sem data, com o intervalo da página (nenhuma outra fonte deu a data)
+            # D-257 (29/12/2026): a data da perna pelo intervalo do título da fase, se nenhuma outra fonte deu a data
+            data_j = x.data or getattr(x, "d257_data", None)
+            if x.data_entre and not data_j:   # D-228: sem data, com o intervalo da página (nenhuma outra fonte deu a data)
                 obs.append(rsssf_sul.nota_intervalo(x.data_entre))
-            L["partidas"].append([pid, ed.temporada, j["fase"], j["grupo"], x.rodada if j["fase"] in fases_pontos else None, x.data, hora, j["m"], j["v"], j["gm"],
+            # D-259 (29/12/2026): jogo suspenso e completado em outro dia: a data em que começou, com a nota em português no
+            # lugar do texto da página (RC5-421)
+            data_j, obs = rsssf_sul.suspenso(x, data_j, j["gm"], j["esp"], obs, cru=nota)
+            L["partidas"].append([pid, ed.temporada, j["fase"], j["grupo"], x.rodada if j["fase"] in fases_pontos else None, data_j, hora, j["m"], j["v"], j["gm"],
                                   j["gv"], j["pm"], j["pv"], j["esp"], estadio, cidade, publico, fonte, fonte_id,
                                   "" if sep or not x.gols_texto else x.gols_texto, "; ".join(o for o in obs if o)])
         # classificação: fase alcançada, pontos, vitórias, saldo, gols pró

@@ -10,6 +10,7 @@ Uso direto: python coleta/par-2/ler_rsssf.py [temporada ...]   (resumo de jogos 
 """
 from __future__ import annotations
 
+import datetime as dt
 import re
 import sys
 from functools import lru_cache
@@ -188,6 +189,81 @@ def fim_padrao(ls: tuple[str, ...], ini: int) -> int:
     return len(ls)
 
 
+# coluna "Día" das tabelas de rodada do anexo da Wikipédia (2011): uma célula por linha, "|Sab" ou "|rowspan=6|Dom", e a
+# coluna "Hora" também com rowspan
+_DIA_SEMANA = {"lu": 0, "lun": 0, "ma": 1, "mar": 1, "mi": 2, "mie": 2, "mié": 2, "ju": 3, "jue": 3, "vi": 4, "vie": 4,
+               "sa": 5, "sab": 5, "sáb": 5, "do": 6, "dom": 6}
+_NOMES_DIA = ("seg", "ter", "qua", "qui", "sex", "sáb", "dom")
+_CEL = re.compile(r'^\|\s*(?:rowspan\s*=\s*"?(\d+)"?\s*\|)?(.*)$')
+
+
+def _dias_da_tabela(ls: list[str]) -> dict[int, str]:
+    """Linha da página -> o texto da coluna "Día" da linha de jogo dela (com o rowspan das colunas "Día" e "Hora")."""
+    saida, i = {}, 0
+    while i < len(ls):
+        if not ls[i].lstrip().startswith("{|"):
+            i += 1
+            continue
+        j, linhas_t, cur = i + 1, [], None
+        while j < len(ls) and not ls[j].strip().startswith(("{|", "|}")):
+            s = ls[j].strip()
+            if s.startswith("|-"):
+                cur = []
+                linhas_t.append(cur)
+            elif s.startswith("|") and cur is not None:
+                cur.append((j, s))
+            j += 1
+        pend: dict[int, tuple[int, str]] = {}
+        for r in linhas_t:
+            cels, col, grade = list(r), 0, {}
+            while True:
+                if pend.get(col, (0, ""))[0] > 0:   # célula de cima, com rowspan
+                    n, v = pend[col]
+                    grade[col], pend[col] = v, (n - 1, v)
+                elif cels:
+                    m = _CEL.match(cels.pop(0)[1])
+                    grade[col] = m.group(2).strip()
+                    if int(m.group(1) or 1) > 1:
+                        pend[col] = (int(m.group(1)) - 1, grade[col])
+                else:
+                    break
+                col += 1
+            if 0 in grade and 2 in grade:
+                for k, _ in r:
+                    saida[k] = grade[0]
+        i = j
+    return saida
+
+
+def dia_pela_coluna(chave: str, jogos: list[rsssf_sul.Jogo], ano: int) -> int:
+    """D-258 (29/12/2026, RC5-404; como a col-2 2011): o título de cada rodada do anexo dá só o intervalo ("Fecha 1 (19 y 20
+    de marzo)") e a coluna "Día" de cada jogo dá o dia da semana ("Sab", "Dom", "Lu", com rowspan). Dentro do intervalo, o
+    dia da semana que cai num dia só dá a data, com a nota "dia pela coluna Día da página"; com mais de um dia possível ou
+    sem o dia, fica a D-228 (sem data, com o intervalo). Devolve quantos jogos ganharam a data."""
+    arq = wikipedia_jogos.PASTA / f"es_{chave}.txt"
+    if not arq.exists():
+        return 0
+    dias = _dias_da_tabela(arq.read_text(encoding="utf-8").splitlines())
+    n = 0
+    for x in jogos:
+        if not x.texto.startswith(f"wiki-es_{chave}:") or not (getattr(x, "data_intervalo", False) and getattr(x, "data_entre", None)):
+            continue
+        dia = _DIA_SEMANA.get(re.sub(r"[^a-záéíóú]", "", dias.get(int(x.texto.rsplit(":", 1)[1]), "").lower()))
+        if dia is None:
+            continue
+        d0, d1 = dt.date.fromisoformat(x.data_entre[0]), dt.date.fromisoformat(x.data_entre[1])
+        cands = [d0 + dt.timedelta(days=j) for j in range((d1 - d0).days + 1) if (d0 + dt.timedelta(days=j)).weekday() == dia]
+        if len(cands) != 1:
+            continue
+        x.data = cands[0].isoformat()
+        x.nota = (x.nota + "; " if x.nota else "") + (
+            f"dia pela coluna Día da página ({_NOMES_DIA[dia]}, dentro do intervalo da rodada: {d0.strftime('%d/%m')} a "
+            f"{d1.strftime('%d/%m/%Y')})")
+        x.data_intervalo, x.data_entre = False, None
+        n += 1
+    return n
+
+
 def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
     jogos, tabelas = [], []
     for pagina, ini, fim in e.trechos:
@@ -223,6 +299,7 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
         wj = wikipedia_jogos.jogos(e.wiki)
         if e.wiki_jogos:   # par-2 (2011): fase regular do anexo; da página da temporada, só as outras fases (a final)
             ja = wikipedia_jogos.jogos(e.wiki_jogos)
+            dia_pela_coluna(e.wiki_jogos, ja, e.ano_inicio)   # D-258: o dia pela coluna "Día" dentro do intervalo
             # o anexo traz cada jogo duas vezes: o resumo da "Rueda" (sem rodada; a data às vezes um dia fora, pelo rowspan)
             # e o detalhe de cada rodada (data do jogo): fica o detalhe
             wj = [x for x in ja if x.rodada is not None] + [x for x in wj if x.fase]

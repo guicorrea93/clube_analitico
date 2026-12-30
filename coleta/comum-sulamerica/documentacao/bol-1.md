@@ -52,8 +52,8 @@ Nas edições com jogos incompletos (incompleta), a classificação é a tabela 
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 41.
-- **Edições com alguma tabela divergente** (11; motivo no relatório, na edição): 1950, 1953, 1977, 1995, 1996, 1997, 1998, 1999, 2001, 2002, 2007 Apertura.
+- **Edições em que todas as tabelas fecham com os jogos:** 42.
+- **Edições com alguma tabela divergente** (10; motivo no relatório, na edição): 1950, 1953, 1977, 1995, 1996, 1997, 1998, 1999, 2001, 2007 Apertura.
 - **Edições sem tabela para conferir** (42): 1951, 1952, 1954, 1955, 1956, 1957, 1957 Mixto, 1958, 1959, 1960, 1961, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 2019 Clausura (182 de 181).
@@ -269,8 +269,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 61 edições
-- calculada: 25 edições
+- RSSSF: 62 edições
+- calculada: 24 edições
 - lista de campeões da Wikipédia em inglês: 6 edições
 - lista de campeões: 2 edições
 
@@ -435,6 +435,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1990: Bolívar +2
 - 1990: San José +2
 - 1991: Independiente Petrolero -4
+- 2002: Blooming -3
+- 2002: Mariscal Braun -3
 - 2009 Apertura: Universitario de Sucre -3
 - 2010 Clausura: The Strongest -3
 - 2016/17 Clausura: Bolívar +2
@@ -442,7 +444,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2018 Clausura: Universitario de Sucre -3
 - 2019 Clausura: San José -6
 - 2019 Clausura: Sport Boys Warnes -6
-- 2021: San José +10
+- 2021: San José -12
 - 2023: Jorge Wilstermann -6
 
 ## 7. Correções e decisões (com o motivo)
@@ -457,7 +459,7 @@ Registradas em `coleta/bol-1/explicacoes.py`; cada uma também aparece no relat�
 - **bol77 · 84:** «10 de Agosto» → «20 de Agosto»: o 20 de Agosto (Beni) é o único dos 16 clubes que falta na rodada; "2 de Agosto" e "10 de Agosto" não existem no campeonato de 1977
 - **bol2024 · 325:** «Final» → «Apertura Final»: a final do Apertura 2024 (o título do ano veio do Clausura): o título "Final" sozinho é lido como a final do ano
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 17)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 18)
 
 - **1983 · wiki-es_1983:241:** [fase = Desempate do 2º lugar] "Partido de desempate por el Segundo Lugar" da 1ª fase, não do título (BOL1-003, BOL1-004)
 - **1983 · wiki-es_1983:475:** [fase = Desempate do rebaixamento] "Sistema de Descenso - Partido de desempate": o Independiente caiu (BOL1-003, BOL1-004)
@@ -475,9 +477,10 @@ Registradas em `coleta/bol-1/explicacoes.py`; cada uma também aparece no relat�
 - **1995 · bol95:271:** [fase = Final do Apertura] "Apertura Final" (Guabirá x San José), não a do título (BOL1-003, BOL1-004)
 - **1995 · bol95:276:** [fase = Final do Apertura] "Apertura Final" (Guabirá x San José), não a do título (BOL1-003, BOL1-004)
 - **1995 · bol95:281:** [fase = Final do Apertura] "Apertura Final" (Guabirá x San José), não a do título (BOL1-003, BOL1-004)
+- **2002 · bol02:732:** [wo_m] W.O. dado ao Mariscal Braun pelo árbitro (o Blooming mandou o time juvenil sem documentos); com vencedor é "wo" (RC5-407)
 - **2003 Apertura · bol03:230:** [descartado] jogo interrompido por temporal no intervalo (1-2) e completado depois (linha 233, "[remaining 45']", 2-3): fica a segunda
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 25)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 26)
 
 - **1961:** a lista de campeões da RSSSF dá o vice Aurora e a da Wikipédia em inglês, o The Strongest; fica o da RSSSF (fonte de base)
 - **1963:** a lista de campeões da RSSSF dá o vice Deportivo Municipal e a da Wikipédia em inglês, o Jorge Wilstermann; fica o da RSSSF (fonte de base; a Wikipédia em espanhol também dá o Wilstermann: 2 fontes contra 1, mantido até uma 3ª fonte (D-55 b, 04/12/2026))
@@ -502,6 +505,7 @@ Registradas em `coleta/bol-1/explicacoes.py`; cada uma também aparece no relat�
 - **2016/17 Clausura:** placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Jorge Wilstermann 1-0 San José (27/08/2017; ESPN 0-0); Universitario de Sucre 2-0 Sport Boys Warnes (11/11/2017; ESPN 0-0). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
 - **2018 Clausura:** placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): The Strongest 4-2 San José (22/07/2018; ESPN 3-3). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
 - **2022 Clausura:** placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Real Tomayapo 0-3 Always Ready (05/10/2022; ESPN 0-0). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
+- **2022 Clausura:** Abandonado e sem campeão: sem vice (D-31; RC5-406, 29/12/2026). O Always Ready, 2º da tabela, ficava marcado como vice na classificação final; a marca saiu (a edição já não tinha vice).
 - **2023:** placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Bolívar 3-1 Royal Pari (11/02/2023; ESPN 3-0). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
 - **2024:** placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Universitario de Vinto 2-1 Always Ready (06/04/2024; ESPN 1-1). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
 
@@ -553,7 +557,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/bol-1.md`):
 
-- BOL1-010 (media) A vice (critério) — 1981; 1982; 1983; 1984; 1991: Wikipédia es (lista e páginas das temporadas) usa o 'subcampeón' da FBF (2º representante na Libertadores, às vezes por jogo de definição ou pela 1ª fase): 1981 The Strongest, 1982 Blooming, 1983 Blooming ('al ganar la p
+- RC5-406 (baixa) A vice em edição sem campeão (D-31) — 2022 Clausura: D-31: edição sem campeão não tem vice nem pódio | SUGESTÃO: situacao vazia no Always Ready em 2022 Clausura; fonte: docs/revisao/decisoes-guilherme.md (D-31) ; mexer em: coleta/bol-1/importar.py (situacao da classificaçã
 
 ## 10. Arquivos e comandos
 

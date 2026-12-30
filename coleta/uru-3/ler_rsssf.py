@@ -135,7 +135,9 @@ IDAS: dict[tuple[str, int], tuple] = {}
 
 
 def _arquivo(pagina: str) -> Path:
-    return PASTA_DADOS / "rsssf" / f"{pagina}.html" if pagina.startswith("uru3") or pagina == "uruexchamp" else \
+    # URU3-005 e RC5-416 (D-260, 29/12/2026): a uru2026 de 22/12/2026 (Torneo Final completo e o Segundo Ascenso) fica na
+    # pasta da uru-3; a da uru-1 (19/11/2026) continua a mesma, para não mexer na uru-1
+    return PASTA_DADOS / "rsssf" / f"{pagina}.html" if pagina.startswith("uru3") or pagina in ("uruexchamp", "uru2026") else \
         PASTA_URU1 / f"{pagina}.html"
 
 

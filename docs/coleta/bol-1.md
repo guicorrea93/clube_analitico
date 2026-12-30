@@ -70,7 +70,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 | 1999 | 12 | 236 (236) | 750 | 743 | 3 / 2 | Blooming | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2000 | 12 | 267 (267) | 848 | 825 | 3 / 0 | Jorge Wilstermann | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2001 | 12 | 244 (244) | 805 | 789 | 5 / 2 | Oriente Petrolero | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2002 | 12 | 268 (268) | 913 | 906 | 1 / 2 | Bolívar | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2002 | 12 | 268 (268) | 913 | 906 | 3 / 0 | Bolívar | RSSSF (bol02) |
 | 2003 Apertura | 12 | 132 (132) | 433 | 433 | 1 / 0 | The Strongest | RSSSF (bol03) |
 | 2003 Clausura | 12 | 108 (108) | 318 | 304 | 5 / 0 | The Strongest | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2004 Apertura | 12 | 132 (132) | 424 | 415 | 1 / 0 | Bolívar | RSSSF (bol04) |
@@ -387,12 +387,9 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 ### 2002
 
-- tabela publicada x jogos — bol02:396: Blooming tabela [22, 10, 2, 10, 40, 53] jogos [21, 10, 2, 9, 40, 53] — a outra tabela publicada (bol02) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — bol02:396: Mariscal Braun tabela [22, 5, 3, 14, 21, 44] jogos [21, 4, 3, 14, 21, 44] — a outra tabela publicada (bol02) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — bol02:771: Blooming tabela [44, 22, 3, 19, 83, 98] jogos [43, 22, 3, 18, 83, 98] — a outra tabela publicada (bol02) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — bol02:771: Mariscal Braun tabela [44, 8, 6, 30, 38, 92] jogos [43, 7, 6, 30, 38, 92] — a outra tabela publicada (bol02) fecha com os jogos: o erro é desta tabela
+- corrigido — Mariscal Braun x Blooming (2002-11-24): W.O. dado ao Mariscal Braun pelo árbitro (o Blooming mandou o time juvenil sem documentos); com vencedor é "wo" (RC5-407)
 - não jogado — Bolívar Jorge Wilstermann (2002-10-02): not played due to strike Wilstermann players
-- decidido fora de campo — Mariscal Braun Blooming (2002-11-24)
+- W.O./pontos para o mandante — Mariscal Braun Blooming (2002-11-24)
 
 ### 2003 Apertura
 
@@ -575,6 +572,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 ### 2022 Clausura
 
 - placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Real Tomayapo 0-3 Always Ready (05/10/2022; ESPN 0-0). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
+- Abandonado e sem campeão: sem vice (D-31; RC5-406, 29/12/2026). O Always Ready, 2º da tabela, ficava marcado como vice na classificação final; a marca saiu (a edição já não tinha vice).
 - abandonado (protestos no departamento de Santa Cruz): sem campeão
 - ESPN: 192 jogos casados
 

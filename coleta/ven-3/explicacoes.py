@@ -80,15 +80,25 @@ EXPLICACOES: dict[str, list[str]] = {
                 "principal jogou a 2ª divisão em 2013/14).",
                 "VEN3-017 (24/12/2026): o clube novo \"Fundación Valencia FC\" (nome da Wikipédia es) leva o nome da fonte; "
                 "antes era \"Valencia FC (Venezuela)\", com o sufixo de país, que é para homônimos de outro país."],
+    "2010/11": ["RC5-401 (parecer de 29/12/2026): o 3º volta a ser o Deportivo Lara B (40 pontos), depois o Deportivo Táchira "
+                "B (38) e o Arroceros de Calabozo (22), pelos pontos da campanha toda. Com as fases na ordem das datas (VEN3-014), "
+                "o Arroceros, 2º da fase final do Apertura, tinha passado a 3º; a fase final do Apertura (RSSSF venez2011) e a do "
+                "Clausura (Wikipédia es 2010-11) são do mesmo nível, e nenhuma fonte diz qual vale mais para o 3º (a ficha da "
+                "Wikipédia deixa o 3º vazio)."],
     "2014/15": ["Sem campeão único (sobe o 1º de cada grupo). Dois torneios: o \"Clasificatorio 2014\" e a \"Nivelación "
                 "2015\"; " + _PARCIAL + "."],
     "2015": ["Torneo de Adecuación (semestre de transição): sem campeão único; a página só tem as tabelas dos grupos, sem os "
              "jogos."],
     "2016": ["Fase de grupos (Apertura e Clausura) pela Wikipédia (o Apertura só com as tabelas), quadrangulares só com as "
-             "tabelas (RSSSF e Wikipédia), final pela RSSSF. " + _D197 + "."],
+             "tabelas (RSSSF e Wikipédia), final pela RSSSF. " + _D197 + ".",
+             "RC5-402 (parecer de 29/12/2026): o Ureña SC B, vice, está na lista dos que foram para os Torneos Estadales da "
+             "Wikipédia es de 2017 (es_2017:190) e não joga a 2017: fica vice, com a nota na classificação."],
     "2017": ["Fase de grupos (Apertura e Clausura) e quadrangulares pela Wikipédia, final pela RSSSF. " + _D197 + ". "
              "Zulia FC, Yaracuy FC, Monagas SC, Deportivo La Guaira, Metropolitanos, Carabobo FC e Deportivo Anzoátegui "
-             "sem o \"B\" são os times B (o principal jogou a 1ª ou a 2ª divisão em 2017)."],
+             "sem o \"B\" são os times B (o principal jogou a 1ª ou a 2ª divisão em 2017).",
+             "RC5-402 (parecer de 29/12/2026): o EF Profesor Mejía (19º) é rebaixado: a Wikipédia es de 2018 o escreve "
+             "\"Escuela Profesor Mejías\" na lista dos que foram para os Torneos Estadales (es_2018:159), grafia que o "
+             "cadastro não lia; não joga a 2018."],
     "2018": ["Tudo pela Wikipédia em espanhol: fase de grupos (o Apertura; as tabelas do Clausura estão vazias na página), "
              "quadrangulares e final. " + _D197 + "; o Clausura fica de fora (sem jogos nem tabelas). Zulia FC, Deportivo "
              "La Guaira e Caracas FC sem o \"B\" são os times B.",

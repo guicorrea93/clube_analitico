@@ -54,7 +54,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0021,1997,Primeira fase,,5,1997-09-07,,Oriental de La Paz,Uruguay Montevideo,1,0,,,,,,,RSSSF,rsssf:uru97:727,,
 1997-0022,1997,Primeira fase,,5,1997-09-07,,Villa Teresa,Albion de Montevideo,2,2,,,,,,,RSSSF,rsssf:uru97:728,,
 1997-0023,1997,Primeira fase,,5,1997-09-07,,Platense de Montevideo,Alto Perú,1,0,,,,,,,RSSSF,rsssf:uru97:729,,
-1997-0024,1997,Primeira fase,,5,1997-09-07,,El Tanque Sisley,Parque del Plata,1,0,,,,,,,RSSSF,rsssf:uru97:730,,Sep 10
+1997-0024,1997,Primeira fase,,5,1997-09-10,,El Tanque Sisley,Parque del Plata,1,0,,,,,,,RSSSF,rsssf:uru97:730,,
 1997-0025,1997,Primeira fase,,5,1997-09-07,,Cerrito,Huracán de Paso de la Arena,0,3,,,,,,,RSSSF,rsssf:uru97:731,,
 1997-0026,1997,Primeira fase,,6,1997-09-14,,Albion de Montevideo,Platense de Montevideo,3,1,,,,,,,RSSSF,rsssf:uru97:734,,
 1997-0027,1997,Primeira fase,,6,1997-09-14,,Alto Perú,El Tanque Sisley,0,1,,,,,,,RSSSF,rsssf:uru97:735,,
@@ -92,10 +92,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0002,1998,Primeira fase,,1,1998-08-02,,Parque del Plata,Uruguay Montevideo,1,3,,,,,,,RSSSF,rsssf:uru98:1098,,
 1998-0003,1998,Primeira fase,,1,1998-08-02,,Platense de Montevideo,Cerrito,2,0,,,,,,,RSSSF,rsssf:uru98:1100,,
 1998-0004,1998,Primeira fase,,1,1998-08-02,,Huracán de Paso de la Arena,Albion de Montevideo,2,4,,,,,,,RSSSF,rsssf:uru98:1102,"Gabriel Olivera 10, Gabriel Bellomusto 28, Alejandro Lemos 6, Marcos Sum 12, José Brunell 72, José Saravia 89",
-1998-0005,1998,Primeira fase,,2,1998-08-09,,Alto Perú,Parque del Plata,,,,,awd,,,,RSSSF,rsssf:uru98:1107,Darío Hernández 6; Luis Miraglia 66,*
+1998-0005,1998,Primeira fase,,2,1998-08-09,,Alto Perú,Parque del Plata,1,3,,,awd,,,,RSSSF,rsssf:uru98:1107,Darío Hernández 6; Luis Miraglia 66,"1-1 em campo; jogo dado ao Parque del Plata porque o Alto Perú escalou jogador irregular (RSSSF uru98, linhas 1107 e 1116-1117)"
 1998-0006,1998,Primeira fase,,2,1998-08-09,,Albion de Montevideo,Platense de Montevideo,2,3,,,,,,,RSSSF,rsssf:uru98:1109,,+
 1998-0007,1998,Primeira fase,,2,1998-08-09,,Cerrito,Uruguay Montevideo,2,0,,,,,,,RSSSF,rsssf:uru98:1112,,
-1998-0008,1998,Primeira fase,,2,1998-08-09,,Villa Teresa,Huracán de Paso de la Arena,1,3,,,awd,,,,RSSSF,rsssf:uru98:1114,Martín De Luca 55,"placar em campo 1-0; *]  originally 1-1, awarded 1-3 to Parque del Plata due to Atlo Perú fielding an"
+1998-0008,1998,Primeira fase,,2,1998-08-09,,Villa Teresa,Huracán de Paso de la Arena,1,0,,,,,,,RSSSF,rsssf:uru98:1114,,
 1998-0009,1998,Primeira fase,,3,1998-08-16,,Parque del Plata,Cerrito,0,3,,,,,,,RSSSF,rsssf:uru98:1122,,
 1998-0010,1998,Primeira fase,,3,1998-08-16,,Albion de Montevideo,Villa Teresa,0,1,,,,,,,RSSSF,rsssf:uru98:1124,,
 1998-0011,1998,Primeira fase,,3,1998-08-16,,Uruguay Montevideo,Platense de Montevideo,0,4,,,,,,,RSSSF,rsssf:uru98:1126,,
@@ -117,9 +117,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0027,1998,Primeira fase,,7,1998-09-13,,Alto Perú,Platense de Montevideo,0,7,,,,,,,RSSSF,rsssf:uru98:1171,,
 1998-0028,1998,Primeira fase,,7,1998-09-13,,Cerrito,Huracán de Paso de la Arena,3,1,,,,,,,RSSSF,rsssf:uru98:1174,,
 1998-0029,1998,Fase final,,1,1998-09-27,,Villa Teresa,Platense de Montevideo,1,2,,,,,,,RSSSF,rsssf:uru98:1204,,
-1998-0030,1998,Fase final,,1,1998-09-27,,Cerrito,Parque del Plata,2,0,,,awd,,,,RSSSF,rsssf:uru98:1206,,decidido fora de campo; awarded 2-0 to Cerrito since Parque
+1998-0030,1998,Fase final,,1,1998-09-27,,Cerrito,Parque del Plata,2,0,,,awd,,,,RSSSF,rsssf:uru98:1206,,decidido fora de campo; placar dado 2-0 ao Cerrito: o Parque del Plata não pagou a taxa de inscrição a tempo
 1998-0031,1998,Fase final,,2,1998-10-11,,Cerrito,Platense de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru98:1209,,
-1998-0032,1998,Fase final,,2,1998-10-11,,Villa Teresa,Parque del Plata,2,0,,,awd,,,,RSSSF,rsssf:uru98:1211,,decidido fora de campo; awarded 2-0 to Villa Teresa since Parque
+1998-0032,1998,Fase final,,2,1998-10-11,,Villa Teresa,Parque del Plata,2,0,,,awd,,,,RSSSF,rsssf:uru98:1211,,decidido fora de campo; placar dado 2-0 ao Villa Teresa: o Parque del Plata não pagou a taxa de inscrição a tempo
 1998-0033,1998,Fase final,,3,1998-10-18,,Cerrito,Villa Teresa,1,1,,,,,,,RSSSF,rsssf:uru98:1214,,
 1998-0034,1998,Fase final,,3,1998-10-18,,Platense de Montevideo,Parque del Plata,4,3,,,,,,,RSSSF,rsssf:uru98:1216,,
 1998-0035,1998,Fase final,,4,1998-10-25,,Platense de Montevideo,Villa Teresa,0,2,,,,,,,RSSSF,rsssf:uru98:1221,,
@@ -172,14 +172,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0037,1999,Primeira fase,,8,1999-09-26,,Oriental de La Paz,Parque del Plata,1,0,,,,,,,RSSSF,rsssf:uru3-99:134,,
 1999-0038,1999,Primeira fase,,8,1999-09-26,,Deportivo Italiano de Montevideo,Boston River,3,0,,,,,,,RSSSF,rsssf:uru3-99:136,,
 1999-0039,1999,Primeira fase,,8,1999-09-26,,La Luz,Huracán de Paso de la Arena,0,1,,,,,,,RSSSF,rsssf:uru3-99:138,,
-1999-0040,1999,Primeira fase,,8,1999-09-26,,Villa Teresa,Platense de Montevideo,2,0,,,awd,,,,RSSSF,rsssf:uru3-99:140,,"decidido fora de campo; awarded 2-0, Platense did not play due to"
-1999-0041,1999,Primeira fase,,9,1999-10-03,,Albion de Montevideo,Platense de Montevideo,2,0,,,awd,,,,RSSSF,rsssf:uru3-99:145,,"decidido fora de campo; awarded 2-0, Platense did not play due to"
-1999-0042,1999,Primeira fase,,9,1999-10-03,,Villa Teresa,Uruguay Montevideo,1,1,,,,,,,RSSSF,rsssf:uru3-99:147,,incidents in past rounds]
+1999-0040,1999,Primeira fase,,8,1999-09-26,,Villa Teresa,Platense de Montevideo,2,0,,,awd,,,,RSSSF,rsssf:uru3-99:140,,decidido fora de campo; placar dado 2-0: o Platense não jogou por não ter pago uma dívida de 2.000 dólares por incidentes em rodadas anteriores
+1999-0041,1999,Primeira fase,,9,1999-10-03,,Albion de Montevideo,Platense de Montevideo,2,0,,,awd,,,,RSSSF,rsssf:uru3-99:145,,decidido fora de campo; placar dado 2-0: o Platense não jogou por não ter pago uma dívida de 2.000 dólares por incidentes em rodadas anteriores
+1999-0042,1999,Primeira fase,,9,1999-10-03,,Villa Teresa,Uruguay Montevideo,1,1,,,,,,,RSSSF,rsssf:uru3-99:147,,
 1999-0043,1999,Primeira fase,,9,1999-10-03,,La Luz,Deportivo Italiano de Montevideo,2,2,,,,,,,RSSSF,rsssf:uru3-99:149,,
 1999-0044,1999,Primeira fase,,9,1999-10-03,,Alto Perú,Huracán de Paso de la Arena,2,4,,,,,,,RSSSF,rsssf:uru3-99:152,,
 1999-0045,1999,Primeira fase,,9,1999-10-03,,Boston River,Oriental de La Paz,0,2,,,,,,,RSSSF,rsssf:uru3-99:155,,
-1999-0046,1999,Primeira fase,,10,1999-10-10,,Boston River,Platense de Montevideo,2,0,,,awd,,,,RSSSF,rsssf:uru3-99:160,,"decidido fora de campo; awarded 2-0, Platense did not play due to"
-1999-0047,1999,Primeira fase,,10,1999-10-10,,Deportivo Italiano de Montevideo,Oriental de La Paz,1,1,,,,,,,RSSSF,rsssf:uru3-99:162,,incidents in past rounds]
+1999-0046,1999,Primeira fase,,10,1999-10-10,,Boston River,Platense de Montevideo,2,0,,,awd,,,,RSSSF,rsssf:uru3-99:160,,decidido fora de campo; placar dado 2-0: o Platense não jogou por não ter pago uma dívida de 2.000 dólares por incidentes em rodadas anteriores
+1999-0047,1999,Primeira fase,,10,1999-10-10,,Deportivo Italiano de Montevideo,Oriental de La Paz,1,1,,,,,,,RSSSF,rsssf:uru3-99:162,,
 1999-0048,1999,Primeira fase,,10,1999-10-10,,Parque del Plata,Villa Teresa,2,8,,,,,,,RSSSF,rsssf:uru3-99:164,,
 1999-0049,1999,Primeira fase,,10,1999-10-10,,Huracán de Paso de la Arena,Albion de Montevideo,2,2,,,,,,,RSSSF,rsssf:uru3-99:169,,
 1999-0050,1999,Primeira fase,,10,1999-10-10,,Alto Perú,La Luz,1,1,,,,,,,RSSSF,rsssf:uru3-99:171,,
@@ -187,7 +187,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0052,1999,Primeira fase,,11,1999-10-16,,Villa Teresa,Huracán de Paso de la Arena,4,1,,,,,,,RSSSF,rsssf:uru3-99:180,,
 1999-0053,1999,Primeira fase,,11,1999-10-17,,Oriental de La Paz,Uruguay Montevideo,0,1,,,,,,,RSSSF,rsssf:uru3-99:184,,
 1999-0054,1999,Primeira fase,,11,1999-10-17,,Parque del Plata,Alto Perú,1,6,,,,,,,RSSSF,rsssf:uru3-99:186,,
-1999-0055,1999,Primeira fase,,11,1999-10-17,,La Luz,Platense de Montevideo,2,0,,,awd,,,,RSSSF,rsssf:uru3-99:189,,"decidido fora de campo; awarded 2-0, Platense did not play due to"
+1999-0055,1999,Primeira fase,,11,1999-10-17,,La Luz,Platense de Montevideo,2,0,,,awd,,,,RSSSF,rsssf:uru3-99:189,,decidido fora de campo; placar dado 2-0: o Platense não jogou por não ter pago uma dívida de 2.000 dólares por incidentes em rodadas anteriores
 1999-0056,1999,Segunda fase,,1,1999-10-24,,Villa Teresa,Uruguay Montevideo,5,1,,,,,,,RSSSF,rsssf:uru3-99:225,,
 1999-0057,1999,Segunda fase,,1,1999-10-24,,Oriental de La Paz,Huracán de Paso de la Arena,1,1,,,,,,,RSSSF,rsssf:uru3-99:228,,
 1999-0058,1999,Segunda fase,,2,1999-10-27,,Huracán de Paso de la Arena,Villa Teresa,0,0,,,,,,,RSSSF,rsssf:uru3-99:232,,
@@ -242,7 +242,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0037,2000,Primeira fase,,8,2000-09-02,,Uruguay Montevideo,Albion de Montevideo,7,1,,,,,,,RSSSF,rsssf:uru3-00:133,,
 2000-0038,2000,Primeira fase,,8,2000-09-02,,Oriental de La Paz,Parque del Plata,3,0,,,,,,,RSSSF,rsssf:uru3-00:136,,
 2000-0039,2000,Primeira fase,,8,2000-09-02,,Deportivo Italiano de Montevideo,Huracán de Paso de la Arena,1,2,,,,,,,RSSSF,rsssf:uru3-00:138,,
-2000-0040,2000,Primeira fase,,8,2000-09-02,,Colón de Montevideo,Platense de Montevideo,0,2,,,awd,,,,RSSSF,rsssf:uru3-00:140,"Juan De Cuadro 40pen, Fernando Amarillo 88]   as Carlos López (Platense) not eligible",decidido fora de campo; finished 0-2; points awarded to Colon (goals 0-2)
+2000-0040,2000,Primeira fase,,8,2000-09-02,,Colón de Montevideo,Platense de Montevideo,0,2,,,awd,,,,RSSSF,rsssf:uru3-00:140,"Juan De Cuadro 40pen, Fernando Amarillo 88]   as Carlos López (Platense) not eligible","decidido fora de campo; terminou 0-2; pontos para o Colón (gols 0-2), porque Carlos López (Platense) não tinha condição de jogo"
 2000-0041,2000,Primeira fase,,9,2000-09-17,,Boston River,Oriental de La Paz,3,3,,,,,,,RSSSF,rsssf:uru3-00:145,,
 2000-0042,2000,Primeira fase,,9,2000-09-17,,Parque del Plata,Uruguay Montevideo,0,8,,,,,,,RSSSF,rsssf:uru3-00:148,,
 2000-0043,2000,Primeira fase,,9,2000-09-17,,Colón de Montevideo,Deportivo Italiano de Montevideo,0,2,,,,,,,RSSSF,rsssf:uru3-00:151,,
@@ -300,10 +300,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0034,2001,Primeira fase,,9,2001-10-21,,Parque del Plata,Deportivo Italiano de Montevideo,2,2,,,,,,,RSSSF,rsssf:uru3-01:128,,
 2001-0035,2001,Primeira fase,,9,2001-10-21,,Alto Perú,Albion de Montevideo,1,6,,,,,,,RSSSF,rsssf:uru3-01:130,,
 2001-0036,2001,Primeira fase,,9,2001-10-21,,Uruguay Montevideo,Oriental de La Paz,5,0,,,,,,,RSSSF,rsssf:uru3-01:133,,
-2001-0037,2001,Semifinal,,,2001-11-04,,Boston River,Platense de Montevideo,4,0,,,awd,,,,RSSSF,rsssf:uru3-01:161,"Gonzalo Montes 23, 45+5, Washington Méndez 39,            4-0 following rioting Gonzalo Motta 45",decidido fora de campo; awarded 4-0; abandoned at half-time at
+2001-0037,2001,Semifinal,,,2001-11-04,,Boston River,Platense de Montevideo,4,0,,,awd,,,,RSSSF,rsssf:uru3-01:161,"Gonzalo Montes 23, 45+5, Washington Méndez 39,            4-0 following rioting Gonzalo Motta 45","decidido fora de campo; placar dado 4-0; abandonado no intervalo, com 4-0, por tumulto da torcida do Platense"
 2001-0038,2001,Semifinal,,,2001-11-04,,La Luz,Albion de Montevideo,6,2,,,,,,,RSSSF,rsssf:uru3-01:164,"Alejandro Alonso 6, Sebastián Domínguez 27, 53 and 64, Mariano Santana 47, Francisco Garate 71; Jorge Juan 52, Milton Ferreira 80",
 2001-0039,2001,Final,,,2001-11-18,,Boston River,La Luz,0,1,,,,,,,RSSSF,rsssf:uru3-01:172,,
-2001-0040,2001,Final,,,2001-11-24,,Boston River,La Luz,0,2,,,,,,,RSSSF,rsssf:uru3-01:179,"Mariano Santana 99, Gustavio Piñeiro 113pen LA LUZ TACURÚ: Gustavi Piñeiro; Washington González, Alejandro Alonso,",aet
+2001-0040,2001,Final,,,2001-11-24,,Boston River,La Luz,0,2,,,,,,,RSSSF,rsssf:uru3-01:179,"Mariano Santana 99, Gustavio Piñeiro 113pen LA LUZ TACURÚ: Gustavi Piñeiro; Washington González, Alejandro Alonso,",com prorrogação
 2002-0001,2002,Primeira fase,,1,2002-08-11,,Platense de Montevideo,Parque del Plata,3,1,,,,,,,RSSSF,rsssf:uru3-02:34,,
 2002-0002,2002,Primeira fase,,1,2002-08-11,,Uruguay Montevideo,Oriental de La Paz,1,1,,,,,,,RSSSF,rsssf:uru3-02:37,,
 2002-0003,2002,Primeira fase,,1,2002-08-11,,La Luz,Alto Perú,2,1,,,,,,,RSSSF,rsssf:uru3-02:39,,
@@ -334,7 +334,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0028,2002,Primeira fase,,7,2002-09-22,,Alto Perú,Boston River,0,2,,,,,,,RSSSF,rsssf:uru3-02:109,,
 2002-0029,2002,Segunda fase,,1,2002-09-29,,La Luz,Platense de Montevideo,0,0,,,,,,,RSSSF,rsssf:uru3-02:147,,
 2002-0030,2002,Segunda fase,,1,2002-09-29,,Boston River,Uruguay Montevideo,0,1,,,,,,,RSSSF,rsssf:uru3-02:148,,
-2002-0031,2002,Segunda fase,,2,2002-10-13,,Uruguay Montevideo,La Luz,0,0,,,,,,,RSSSF,rsssf:uru3-02:152,,on Oct 6 abandoned at 0-0 in 22' due to storm
+2002-0031,2002,Segunda fase,,2,2002-10-13,,Uruguay Montevideo,La Luz,0,0,,,,,,,RSSSF,rsssf:uru3-02:152,,"em 6/10, abandonado com 0-0 aos 22 min por causa de temporal"
 2002-0032,2002,Segunda fase,,2,2002-10-13,,Platense de Montevideo,Boston River,1,2,,,,,,,RSSSF,rsssf:uru3-02:154,,
 2002-0033,2002,Segunda fase,,3,2002-10-20,,Platense de Montevideo,Uruguay Montevideo,0,1,,,,,,,RSSSF,rsssf:uru3-02:158,,
 2002-0034,2002,Segunda fase,,3,2002-10-20,,La Luz,Boston River,0,1,,,,,,,RSSSF,rsssf:uru3-02:160,,
@@ -342,8 +342,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0036,2002,Segunda fase,,4,2002-10-27,,Uruguay Montevideo,Boston River,3,0,,,,,,,RSSSF,rsssf:uru3-02:168,,
 2002-0037,2002,Segunda fase,,5,2002-11-03,,La Luz,Uruguay Montevideo,0,4,,,,,,,RSSSF,rsssf:uru3-02:172,,
 2002-0038,2002,Segunda fase,,5,2002-11-03,,Boston River,Platense de Montevideo,2,2,,,,,,,RSSSF,rsssf:uru3-02:174,,
-2002-0039,2002,Segunda fase,,6,2002-11-10,,Uruguay Montevideo,Platense de Montevideo,2,0,,,awd,,,,RSSSF,rsssf:uru3-02:179,,"decidido fora de campo; awarded 2-0, Platense dns"
-2002-0040,2002,Segunda fase,,6,2002-11-10,,Boston River,La Luz,0,2,,,awd,,,,RSSSF,rsssf:uru3-02:180,,"decidido fora de campo; awarded 0-2, Boston River dns"
+2002-0039,2002,Segunda fase,,6,2002-11-10,,Uruguay Montevideo,Platense de Montevideo,2,0,,,awd,,,,RSSSF,rsssf:uru3-02:179,,decidido fora de campo; placar dado 2-0 (o Platense não compareceu)
+2002-0040,2002,Segunda fase,,6,2002-11-10,,Boston River,La Luz,0,2,,,awd,,,,RSSSF,rsssf:uru3-02:180,,decidido fora de campo; placar dado 0-2 (o Boston River não compareceu)
 2002-0041,2002,Desempate do título,,,2002-11-17,,Uruguay Montevideo,La Luz,4,1,,,,,,,RSSSF,rsssf:uru3-02:190,"Raúl Traverso 37, Sebastián Rodríguez 45, Mario Flores 46, Adrián Fernández 85;  Fabio Silva 82 Uruguay M: Sebastián Cola; Nery Rodríguez - Hugo Pilo - Adrián Montero - Leonardo Muslera; Ruben Ruiz [J.Ribas 63",
 2003-0001,2003,Fase única,,1,2003-08-24,,Oriental de La Paz,Boston River,1,0,,,,,,,RSSSF,rsssf:uru3-03:28,,
 2003-0002,2003,Fase única,,1,2003-08-24,,Platense de Montevideo,Albion de Montevideo,0,2,,,,,,,RSSSF,rsssf:uru3-03:30,,
@@ -378,12 +378,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0031,2003,Fase única,,11,2003-11-08,,Oriental de La Paz,Alto Perú,2,1,,,,,,,RSSSF,rsssf:uru3-03:125,,
 2003-0032,2003,Fase única,,11,2003-11-08,,La Luz,Boston River,2,1,,,,,,,RSSSF,rsssf:uru3-03:127,,
 2003-0033,2003,Fase única,,11,2003-11-09,,Platense de Montevideo,Parque del Plata,5,1,,,,,,,RSSSF,rsssf:uru3-03:130,,
-2003-0034,2003,Fase única,,12,2003-11-16,,Parque del Plata,Oriental de La Paz,2,0,,,awd,,,,RSSSF,rsssf:uru3-03:136,,"decidido fora de campo; awarded 2-0, Oriental dns"
+2003-0034,2003,Fase única,,12,2003-11-16,,Parque del Plata,Oriental de La Paz,2,0,,,awd,,,,RSSSF,rsssf:uru3-03:136,,decidido fora de campo; placar dado 2-0 (o Oriental não compareceu)
 2003-0035,2003,Fase única,,12,2003-11-16,,Boston River,Albion de Montevideo,1,6,,,,,,,RSSSF,rsssf:uru3-03:137,,
 2003-0036,2003,Fase única,,12,2003-11-16,,Alto Perú,La Luz,1,3,,,,,,,RSSSF,rsssf:uru3-03:140,,
 2003-0037,2003,Fase única,,13,2003-11-30,,La Luz,Albion de Montevideo,2,2,,,,,,,RSSSF,rsssf:uru3-03:145,,
 2003-0038,2003,Fase única,,13,2003-11-30,,Oriental de La Paz,Platense de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru3-03:147,,
-2003-0039,2003,Fase única,,13,2003-11-30,,Alto Perú,Boston River,2,0,,,awd,,,,RSSSF,rsssf:uru3-03:149,,"decidido fora de campo; awarded 2-0, Boston dns"
+2003-0039,2003,Fase única,,13,2003-11-30,,Alto Perú,Boston River,2,0,,,awd,,,,RSSSF,rsssf:uru3-03:149,,decidido fora de campo; placar dado 2-0 (o Boston não compareceu)
 2004-0001,2004,Apertura,,1,2004-08-07,,Platense de Montevideo,Oriental de La Paz,1,2,,,,,,,RSSSF,rsssf:uru3-04:31,,
 2004-0002,2004,Apertura,,1,2004-08-08,,Boston River,Alto Perú,4,0,,,,,,,RSSSF,rsssf:uru3-04:34,,
 2004-0003,2004,Apertura,,1,2004-08-08,,Mar de Fondo,Parque del Plata,3,0,,,,,,,RSSSF,rsssf:uru3-04:36,,
@@ -426,8 +426,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0040,2004,Clausura,,7,,,Boston River,Albion de Montevideo,2,2,,,,,,,RSSSF,rsssf:uru3-04:200,,
 2004-0041,2004,Clausura,,7,,,Alto Perú,Mar de Fondo,,,,,n/p,,,,RSSSF,rsssf:uru3-04:203,,
 2004-0042,2004,Clausura,,7,,,Oriental de La Paz,Parque del Plata,2,0,,,,,,,RSSSF,rsssf:uru3-04:204,,
-2004-0043,2004,Final,,,2004-12-12,,Oriental de La Paz,Boston River,5,4,,,,,,,RSSSF,rsssf:uru3-04:248,,aet
-2004-0044,2004,Desempate da vaga,,,2004-10-03,,Oriental de La Paz,Mar de Fondo,1,1,3,1,,,,,RSSSF,rsssf:uru3-04:110,"Carlos Buzón 68; Kevin Borrat 2 penalties: O: Jorge Rodao, Carlos Brum, Carlos Buzón, Gabriel Moreira (out); M: Juan Olivera, Diego Vieira (saved), Germán Barreto (out), Yamandú Suárez (saved)",3-1 pen (no extra time)
+2004-0043,2004,Final,,,2004-12-12,,Oriental de La Paz,Boston River,5,4,,,,,,,RSSSF,rsssf:uru3-04:248,,com prorrogação
+2004-0044,2004,Desempate da vaga,,,2004-10-03,,Oriental de La Paz,Mar de Fondo,1,1,3,1,,,,,RSSSF,rsssf:uru3-04:110,"Carlos Buzón 68; Kevin Borrat 2 penalties: O: Jorge Rodao, Carlos Brum, Carlos Buzón, Gabriel Moreira (out); M: Juan Olivera, Diego Vieira (saved), Germán Barreto (out), Yamandú Suárez (saved)",pênaltis 3-1 (sem prorrogação)
 2004-0045,2004,Desempate da vaga,,,2004-12-03,,Boston River,Oriental de La Paz,1,0,,,,,,,RSSSF,rsssf:uru3-04:219,"Marcelo Repetto 33 Boston River: Héctor Gálvez; Matías Galarza, Joao Vargas, Nicolás Bacheta",
 2005-0001,2005,Primeira fase,,1,2005-08-07,,Alto Perú,Mar de Fondo,1,2,,,,,,,RSSSF,rsssf:uru3-05:29,,
 2005-0002,2005,Primeira fase,,1,2005-08-07,,Huracán de Paso de la Arena,Parque del Plata,2,0,,,,,,,RSSSF,rsssf:uru3-05:30,,
@@ -456,7 +456,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0025,2005,Primeira fase,,7,2005-09-18,,Platense de Montevideo,Boston River,2,0,,,,,,,RSSSF,rsssf:uru3-05:76,,
 2005-0026,2005,Primeira fase,,7,2005-09-18,,Albion de Montevideo,Huracán de Paso de la Arena,2,1,,,,,,,RSSSF,rsssf:uru3-05:77,,
 2005-0027,2005,Primeira fase,,7,2005-09-18,,Oriental de La Paz,Mar de Fondo,1,0,,,,,,,RSSSF,rsssf:uru3-05:78,,
-2005-0028,2005,Primeira fase,,7,2005-09-18,,Parque del Plata,Alto Perú,0,2,,,awd,,,,RSSSF,rsssf:uru3-05:79,,"decidido fora de campo; awarded 0-2, Parque dns"
+2005-0028,2005,Primeira fase,,7,2005-09-18,,Parque del Plata,Alto Perú,0,2,,,awd,,,,RSSSF,rsssf:uru3-05:79,,decidido fora de campo; placar dado 0-2 (o Parque não compareceu)
 2005-0029,2005,Segunda fase,,1,2005-10-02,,Oriental de La Paz,Boston River,0,2,,,,,,,RSSSF,rsssf:uru3-05:106,,
 2005-0030,2005,Segunda fase,,1,2005-10-02,,Platense de Montevideo,Huracán de Paso de la Arena,5,0,,,,,,,RSSSF,rsssf:uru3-05:107,,
 2005-0031,2005,Segunda fase,,2,2005-10-09,,Oriental de La Paz,Huracán de Paso de la Arena,2,0,,,,,,,RSSSF,rsssf:uru3-05:110,,
@@ -486,12 +486,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0015,2006,Apertura,,5,2006-10-22,,Boston River,Oriental de La Paz,1,3,,,,,,,RSSSF,rsssf:uru3-06:82,,
 2006-0016,2006,Apertura,,5,2006-10-22,,Huracán de Paso de la Arena,Albion de Montevideo,4,2,,,,,,,RSSSF,rsssf:uru3-06:84,,
 2006-0017,2006,Apertura,,5,2006-10-22,,Mar de Fondo,Parque del Plata,0,2,,,,,,,RSSSF,rsssf:uru3-06:87,,
-2006-0018,2006,Apertura,,6,2006-10-25,,Mar de Fondo,Huracán de Paso de la Arena,,,,,abd,,,,RSSSF,rsssf:uru3-06:92,Sergio Bartora 29og]                         to waterlogged pitch; not,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 55' due
-2006-0019,2006,Apertura,,6,2006-10-25,,Parque del Plata,Albion de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru3-06:94,,continued due to irrelevance;
+2006-0018,2006,Apertura,,6,2006-10-25,,Mar de Fondo,Huracán de Paso de la Arena,1,0,,,,,,,RSSSF,rsssf:uru3-06:92,,abandonado aos 55 min e não continuado; o resultado valeu (uru3-06:92-95)
+2006-0019,2006,Apertura,,6,2006-10-25,,Parque del Plata,Albion de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru3-06:94,,
 2006-0020,2006,Apertura,,6,2006-10-25,,Alto Perú,Boston River,1,0,,,,,,,RSSSF,rsssf:uru3-06:96,,
 2006-0021,2006,Apertura,,7,2006-11-01,,Huracán de Paso de la Arena,Alto Perú,1,2,,,,,,,RSSSF,rsssf:uru3-06:101,,
-2006-0022,2006,Apertura,,7,2006-11-01,,Boston River,Mar de Fondo,,,,,n/p,,,,RSSSF,rsssf:uru3-06:103,,not played due to irrelevance
-2006-0023,2006,Apertura,,7,2006-11-01,,Parque del Plata,Oriental de La Paz,0,2,,,awd,,,,RSSSF,rsssf:uru3-06:104,,"decidido fora de campo; awarded 0-2, Parque del"
+2006-0022,2006,Apertura,,7,2006-11-01,,Boston River,Mar de Fondo,,,,,n/p,,,,RSSSF,rsssf:uru3-06:103,,não jogado (sem importância para a classificação)
+2006-0023,2006,Apertura,,7,2006-11-01,,Parque del Plata,Oriental de La Paz,0,2,,,awd,,,,RSSSF,rsssf:uru3-06:104,,decidido fora de campo; placar dado 0-2 (o Parque del Plata não compareceu)
 2006-0024,2006,Clausura,,1,2006-11-12,,Boston River,Parque del Plata,2,1,,,,,,,RSSSF,rsssf:uru3-06:151,,
 2006-0025,2006,Clausura,,1,2006-11-12,,Mar de Fondo,Alto Perú,2,2,,,,,,,RSSSF,rsssf:uru3-06:153,,
 2006-0026,2006,Clausura,,1,2006-11-12,,Oriental de La Paz,Albion de Montevideo,9,2,,,,,,,RSSSF,rsssf:uru3-06:155,,
@@ -508,11 +508,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0037,2006,Clausura,,5,2006-12-06,,Albion de Montevideo,Huracán de Paso de la Arena,2,5,,,,,,,RSSSF,rsssf:uru3-06:197,,
 2006-0038,2006,Clausura,,5,2006-12-06,,Parque del Plata,Mar de Fondo,0,3,,,,,,,RSSSF,rsssf:uru3-06:200,,
 2006-0039,2006,Clausura,,6,2006-12-10,,Huracán de Paso de la Arena,Mar de Fondo,0,1,,,,,,,RSSSF,rsssf:uru3-06:205,,
-2006-0040,2006,Clausura,,6,2006-12-10,,Albion de Montevideo,Parque del Plata,,,,,n/p,,,,RSSSF,rsssf:uru3-06:207,,not played due to irrelevance
+2006-0040,2006,Clausura,,6,2006-12-10,,Albion de Montevideo,Parque del Plata,,,,,n/p,,,,RSSSF,rsssf:uru3-06:207,,não jogado (sem importância para a classificação)
 2006-0041,2006,Clausura,,6,2006-12-10,,Boston River,Alto Perú,3,1,,,,,,,RSSSF,rsssf:uru3-06:209,,
-2006-0042,2006,Clausura,,7,2006-12-13,,Alto Perú,Huracán de Paso de la Arena,,,,,n/p,,,,RSSSF,rsssf:uru3-06:214,,not played due to irrelevance
+2006-0042,2006,Clausura,,7,2006-12-13,,Alto Perú,Huracán de Paso de la Arena,,,,,n/p,,,,RSSSF,rsssf:uru3-06:214,,não jogado (sem importância para a classificação)
 2006-0043,2006,Clausura,,7,2006-12-13,,Mar de Fondo,Boston River,1,1,,,,,,,RSSSF,rsssf:uru3-06:216,,
-2006-0044,2006,Clausura,,7,2006-12-13,,Oriental de La Paz,Parque del Plata,,,,,n/p,,,,RSSSF,rsssf:uru3-06:218,,not played due to irrelevance
+2006-0044,2006,Clausura,,7,2006-12-13,,Oriental de La Paz,Parque del Plata,,,,,n/p,,,,RSSSF,rsssf:uru3-06:218,,não jogado (sem importância para a classificação)
 2006-0045,2006,Desempate do título,,,2006-12-17,,Alto Perú,Boston River,0,1,,,,,,,RSSSF,rsssf:uru3-06:235,"Claudio Acosta 8pen Boston River: Claudio Hoaguy; Daniel Silva, Alejandro Huelmo, Santiago",
 2007-0001,2007,Apertura,,1,2007-08-26,,Oriental de La Paz,Mar de Fondo,7,0,,,,,,,RSSSF,rsssf:uru3-08:37,,
 2007-0002,2007,Apertura,,1,2007-08-26,,Parque del Plata,Huracán de Paso de la Arena,3,1,,,,,,,RSSSF,rsssf:uru3-08:40,,
@@ -532,7 +532,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0016,2007,Apertura,,6,2007-10-14,,Mar de Fondo,Alto Perú,1,3,,,,,,,RSSSF,rsssf:uru3-08:87,,
 2007-0017,2007,Apertura,,6,2007-10-14,,Oriental de La Paz,Albion de Montevideo,5,0,,,,,,,RSSSF,rsssf:uru3-08:89,,
 2007-0018,2007,Apertura,,6,2007-10-14,,Villa Teresa,Huracán de Paso de la Arena,3,0,,,,,,,RSSSF,rsssf:uru3-08:92,,
-2007-0019,2007,Apertura,,7,2007-10-21,,Albion de Montevideo,Mar de Fondo,2,0,,,awd,,,,RSSSF,rsssf:uru3-08:97,,"decidido fora de campo; awarded 2-0, Mar de Fondo dns"
+2007-0019,2007,Apertura,,7,2007-10-21,,Albion de Montevideo,Mar de Fondo,2,0,,,awd,,,,RSSSF,rsssf:uru3-08:97,,decidido fora de campo; placar dado 2-0 (o Mar de Fondo não compareceu)
 2007-0020,2007,Apertura,,7,2007-10-21,,Alto Perú,Oriental de La Paz,1,1,,,,,,,RSSSF,rsssf:uru3-08:98,,
 2007-0021,2007,Apertura,,7,2007-10-21,,Villa Teresa,Parque del Plata,3,2,,,,,,,RSSSF,rsssf:uru3-08:100,,
 2007-0022,2007,Clausura,,1,2007-10-28,,Mar de Fondo,Oriental de La Paz,1,4,,,,,,,RSSSF,rsssf:uru3-08:129,,
@@ -581,8 +581,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0026,2008/09,Primeira fase,,5,2008-11-08,,Uruguay Montevideo,Huracán de Paso de la Arena,1,1,,,,,,,RSSSF,rsssf:uru3-09:124,,
 2008-09-0027,2008/09,Primeira fase,,5,2008-11-09,,Alto Perú,Oriental de La Paz,0,0,,,,,,,RSSSF,rsssf:uru3-09:127,,
 2008-09-0028,2008/09,Primeira fase,,5,2008-11-09,,Basáñez,Villa Teresa,1,1,,,,,,,RSSSF,rsssf:uru3-09:128,,
-2008-09-0029,2008/09,Primeira fase,,5,2008-11-09,,Mar de Fondo,Parque del Plata,0,2,,,,,,,RSSSF,rsssf:uru3-09:130,"Martín Alvarez 39, Diego Ghione 60]     to injury to Parque player;",abandoned at 0-2 in 82' due
-2008-09-0030,2008/09,Primeira fase,,5,2008-11-09,,Albion de Montevideo,Montevideo City Torque,2,2,,,,,,,RSSSF,rsssf:uru3-09:132,,result stood]
+2008-09-0029,2008/09,Primeira fase,,5,2008-11-09,,Mar de Fondo,Parque del Plata,0,2,,,,,,,RSSSF,rsssf:uru3-09:130,"Martín Alvarez 39, Diego Ghione 60]     to injury to Parque player;",abandonado com 0-2 aos 82 min por lesão de um jogador do Parque del Plata; o resultado ficou
+2008-09-0030,2008/09,Primeira fase,,5,2008-11-09,,Albion de Montevideo,Montevideo City Torque,2,2,,,,,,,RSSSF,rsssf:uru3-09:132,,
 2008-09-0031,2008/09,Primeira fase,,6,2008-11-16,,Parque del Plata,Basáñez,0,4,,,,,,,RSSSF,rsssf:uru3-09:137,,
 2008-09-0032,2008/09,Primeira fase,,6,2008-11-16,,Albion de Montevideo,Alto Perú,1,4,,,,,,,RSSSF,rsssf:uru3-09:140,,
 2008-09-0033,2008/09,Primeira fase,,6,2008-11-16,,Huracán de Paso de la Arena,Platense de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru3-09:143,,
@@ -612,7 +612,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0057,2008/09,Primeira fase,,10,2008-12-13,,Coraceros Polo Club,Montevideo City Torque,2,0,,,,,,,RSSSF,rsssf:uru3-09:203,,
 2008-09-0058,2008/09,Primeira fase,,10,2008-12-13,,Albion de Montevideo,Platense de Montevideo,4,2,,,,,,,RSSSF,rsssf:uru3-09:205,,
 2008-09-0059,2008/09,Primeira fase,,10,2008-12-13,,Parque del Plata,Huracán de Paso de la Arena,0,3,,,,,,,RSSSF,rsssf:uru3-09:208,,
-2008-09-0060,2008/09,Primeira fase,,10,2008-12-13,,Mar de Fondo,Uruguay Montevideo,0,8,,,,,,,RSSSF,rsssf:uru3-09:210,"Sebastián Fernández 8, 26, 29, 57,        Fondo walked off; result stood",abandoned at 0-8 in 70'; Mar de
+2008-09-0060,2008/09,Primeira fase,,10,2008-12-13,,Mar de Fondo,Uruguay Montevideo,0,8,,,,,,,RSSSF,rsssf:uru3-09:210,"Sebastián Fernández 8, 26, 29, 57,        Fondo walked off; result stood",abandonado com 0-8 aos 70 min: o Mar de Fondo saiu de campo; o resultado ficou
 2008-09-0061,2008/09,Primeira fase,,11,2008-12-21,,Basáñez,Mar de Fondo,2,0,,,,,,,RSSSF,rsssf:uru3-09:216,,
 2008-09-0062,2008/09,Primeira fase,,11,2008-12-21,,Alto Perú,Montevideo City Torque,3,2,,,,,,,RSSSF,rsssf:uru3-09:218,,
 2008-09-0063,2008/09,Primeira fase,,11,2008-12-21,,Huracán de Paso de la Arena,Oriental de La Paz,1,2,,,,,,,RSSSF,rsssf:uru3-09:221,,
@@ -625,62 +625,62 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0070,2008/09,Clausura,,1,2009-04-26,,Platense de Montevideo,Montevideo City Torque,1,1,,,,,,,RSSSF,rsssf:uru3-09:286,,
 2008-09-0071,2008/09,Clausura,,1,2009-04-26,,Uruguay Montevideo,Oriental de La Paz,1,1,,,,,,,RSSSF,rsssf:uru3-09:288,,
 2008-09-0072,2008/09,Clausura,,1,2009-04-26,,Coraceros Polo Club,Villa Teresa,0,1,,,,,,,RSSSF,rsssf:uru3-09:290,,
-2008-09-0073,2008/09,Clausura,,2,2009-05-03,,Basáñez,Coraceros Polo Club,0,2,,,awd,,,,RSSSF,rsssf:uru3-09:294,,decidido fora de campo; awarded 0-2; Basáñez suspended
-2008-09-0074,2008/09,Clausura,,2,2009-05-03,,Alto Perú,Uruguay Montevideo,2,8,,,,,,,RSSSF,rsssf:uru3-09:295,,for failing to pay debts]
+2008-09-0073,2008/09,Clausura,,2,2009-05-03,,Basáñez,Coraceros Polo Club,0,2,,,awd,,,,RSSSF,rsssf:uru3-09:294,,decidido fora de campo; placar dado 0-2: o Basáñez estava suspenso por dívidas
+2008-09-0074,2008/09,Clausura,,2,2009-05-03,,Alto Perú,Uruguay Montevideo,2,8,,,,,,,RSSSF,rsssf:uru3-09:295,,
 2008-09-0075,2008/09,Clausura,,2,2009-05-03,,Mar de Fondo,Platense de Montevideo,1,4,,,,,,,RSSSF,rsssf:uru3-09:298,,
 2008-09-0076,2008/09,Clausura,,2,2009-05-03,,Montevideo City Torque,Huracán de Paso de la Arena,2,0,,,,,,,RSSSF,rsssf:uru3-09:301,,
 2008-09-0077,2008/09,Clausura,,2,2009-05-03,,Parque del Plata,Oriental de La Paz,0,1,,,,,,,RSSSF,rsssf:uru3-09:303,,
 2008-09-0078,2008/09,Clausura,,2,2009-05-03,,Villa Teresa,Albion de Montevideo,6,0,,,,,,,RSSSF,rsssf:uru3-09:305,,
 2008-09-0079,2008/09,Clausura,,3,2009-05-17,,Platense de Montevideo,Alto Perú,3,1,,,,,,,RSSSF,rsssf:uru3-09:310,,
-2008-09-0080,2008/09,Clausura,,3,2009-05-17,,Huracán de Paso de la Arena,Basáñez,2,0,,,awd,,,,RSSSF,rsssf:uru3-09:313,,decidido fora de campo; awarded 2-0; Basáñez suspended
-2008-09-0081,2008/09,Clausura,,3,2009-05-17,,Mar de Fondo,Coraceros Polo Club,1,7,,,,,,,RSSSF,rsssf:uru3-09:314,,for failing to pay debts]
+2008-09-0080,2008/09,Clausura,,3,2009-05-17,,Huracán de Paso de la Arena,Basáñez,2,0,,,awd,,,,RSSSF,rsssf:uru3-09:313,,decidido fora de campo; placar dado 2-0: o Basáñez estava suspenso por dívidas
+2008-09-0081,2008/09,Clausura,,3,2009-05-17,,Mar de Fondo,Coraceros Polo Club,1,7,,,,,,,RSSSF,rsssf:uru3-09:314,,
 2008-09-0082,2008/09,Clausura,,3,2009-05-17,,Uruguay Montevideo,Montevideo City Torque,2,2,,,,,,,RSSSF,rsssf:uru3-09:318,,
 2008-09-0083,2008/09,Clausura,,3,2009-05-17,,Oriental de La Paz,Villa Teresa,2,1,,,,,,,RSSSF,rsssf:uru3-09:321,,
 2008-09-0084,2008/09,Clausura,,3,2009-05-17,,Albion de Montevideo,Parque del Plata,0,1,,,,,,,RSSSF,rsssf:uru3-09:323,,
-2008-09-0085,2008/09,Clausura,,4,2009-05-21,,Basáñez,Montevideo City Torque,0,2,,,awd,,,,RSSSF,rsssf:uru3-09:328,,decidido fora de campo; awarded 0-2; Basáñez suspended
-2008-09-0086,2008/09,Clausura,,4,2009-05-21,,Uruguay Montevideo,Platense de Montevideo,4,0,,,,,,,RSSSF,rsssf:uru3-09:329,,for failing to pay debts]
+2008-09-0085,2008/09,Clausura,,4,2009-05-21,,Basáñez,Montevideo City Torque,0,2,,,awd,,,,RSSSF,rsssf:uru3-09:328,,decidido fora de campo; placar dado 0-2: o Basáñez estava suspenso por dívidas
+2008-09-0086,2008/09,Clausura,,4,2009-05-21,,Uruguay Montevideo,Platense de Montevideo,4,0,,,,,,,RSSSF,rsssf:uru3-09:329,,
 2008-09-0087,2008/09,Clausura,,4,2009-05-21,,Coraceros Polo Club,Huracán de Paso de la Arena,2,1,,,,,,,RSSSF,rsssf:uru3-09:332,,
 2008-09-0088,2008/09,Clausura,,4,2009-05-24,,Parque del Plata,Villa Teresa,0,4,,,,,,,RSSSF,rsssf:uru3-09:335,,
 2008-09-0089,2008/09,Clausura,,4,2009-06-03,,Alto Perú,Mar de Fondo,0,0,,,,,,,RSSSF,rsssf:uru3-09:338,,
 2008-09-0090,2008/09,Clausura,,4,2009-06-03,,Albion de Montevideo,Oriental de La Paz,0,3,,,,,,,RSSSF,rsssf:uru3-09:339,,
-2008-09-0091,2008/09,Clausura,,5,2009-05-31,,Villa Teresa,Basáñez,2,0,,,awd,,,,RSSSF,rsssf:uru3-09:343,,decidido fora de campo; awarded 2-0; Basáñez suspended
-2008-09-0092,2008/09,Clausura,,5,2009-05-31,,Platense de Montevideo,Coraceros Polo Club,0,1,,,,,,,RSSSF,rsssf:uru3-09:344,,for failing to pay debts]
+2008-09-0091,2008/09,Clausura,,5,2009-05-31,,Villa Teresa,Basáñez,2,0,,,awd,,,,RSSSF,rsssf:uru3-09:343,,decidido fora de campo; placar dado 2-0: o Basáñez estava suspenso por dívidas
+2008-09-0092,2008/09,Clausura,,5,2009-05-31,,Platense de Montevideo,Coraceros Polo Club,0,1,,,,,,,RSSSF,rsssf:uru3-09:344,,
 2008-09-0093,2008/09,Clausura,,5,2009-05-31,,Huracán de Paso de la Arena,Uruguay Montevideo,1,2,,,,,,,RSSSF,rsssf:uru3-09:346,,
 2008-09-0094,2008/09,Clausura,,5,2009-05-31,,Oriental de La Paz,Alto Perú,4,1,,,,,,,RSSSF,rsssf:uru3-09:348,,
 2008-09-0095,2008/09,Clausura,,5,2009-05-31,,Parque del Plata,Mar de Fondo,2,2,,,,,,,RSSSF,rsssf:uru3-09:351,,
 2008-09-0096,2008/09,Clausura,,5,2009-05-31,,Montevideo City Torque,Albion de Montevideo,5,3,,,,,,,RSSSF,rsssf:uru3-09:353,,
-2008-09-0097,2008/09,Clausura,,6,2009-06-07,,Basáñez,Parque del Plata,0,2,,,awd,,,,RSSSF,rsssf:uru3-09:359,,decidido fora de campo; awarded 0-2; Basáñez suspended
-2008-09-0098,2008/09,Clausura,,6,2009-06-07,,Alto Perú,Albion de Montevideo,2,0,,,,,,,RSSSF,rsssf:uru3-09:360,,for failing to pay debts]
+2008-09-0097,2008/09,Clausura,,6,2009-06-07,,Basáñez,Parque del Plata,0,2,,,awd,,,,RSSSF,rsssf:uru3-09:359,,decidido fora de campo; placar dado 0-2: o Basáñez estava suspenso por dívidas
+2008-09-0098,2008/09,Clausura,,6,2009-06-07,,Alto Perú,Albion de Montevideo,2,0,,,,,,,RSSSF,rsssf:uru3-09:360,,
 2008-09-0099,2008/09,Clausura,,6,2009-06-07,,Platense de Montevideo,Huracán de Paso de la Arena,2,5,,,,,,,RSSSF,rsssf:uru3-09:362,,
 2008-09-0100,2008/09,Clausura,,6,2009-06-07,,Coraceros Polo Club,Uruguay Montevideo,2,1,,,,,,,RSSSF,rsssf:uru3-09:365,,
 2008-09-0101,2008/09,Clausura,,6,2009-06-07,,Mar de Fondo,Oriental de La Paz,1,3,,,,,,,RSSSF,rsssf:uru3-09:367,,
 2008-09-0102,2008/09,Clausura,,6,2009-06-07,,Villa Teresa,Montevideo City Torque,2,2,,,,,,,RSSSF,rsssf:uru3-09:370,,
-2008-09-0103,2008/09,Clausura,,7,2009-06-14,,Uruguay Montevideo,Basáñez,2,0,,,awd,,,,RSSSF,rsssf:uru3-09:374,,decidido fora de campo; awarded 2-0; Basáñez suspended
-2008-09-0104,2008/09,Clausura,,7,2009-06-14,,Alto Perú,Coraceros Polo Club,0,3,,,,,,,RSSSF,rsssf:uru3-09:375,,for failing to pay debts]
-2008-09-0105,2008/09,Clausura,,7,2009-06-14,,Huracán de Paso de la Arena,Villa Teresa,3,2,,,,,,,RSSSF,rsssf:uru3-09:377,"Pablo Frisone 5, Oscar Núñez 74, Pablo García 82;                  stood",abandoned at 3-2 in 82'; result
-2008-09-0106,2008/09,Clausura,,7,2009-06-14,,Oriental de La Paz,Platense de Montevideo,3,1,,,awd,,,,RSSSF,rsssf:uru3-09:380,César Romero 33; Mauricio Vega 45]        Platense fielded ineligible players,"decidido fora de campo; awarded 3-1; originally 1-1,"
+2008-09-0103,2008/09,Clausura,,7,2009-06-14,,Uruguay Montevideo,Basáñez,2,0,,,awd,,,,RSSSF,rsssf:uru3-09:374,,decidido fora de campo; placar dado 2-0: o Basáñez estava suspenso por dívidas
+2008-09-0104,2008/09,Clausura,,7,2009-06-14,,Alto Perú,Coraceros Polo Club,0,3,,,,,,,RSSSF,rsssf:uru3-09:375,,
+2008-09-0105,2008/09,Clausura,,7,2009-06-14,,Huracán de Paso de la Arena,Villa Teresa,3,2,,,,,,,RSSSF,rsssf:uru3-09:377,"Pablo Frisone 5, Oscar Núñez 74, Pablo García 82;                  stood",abandonado com 3-2 aos 82 min; o resultado ficou
+2008-09-0106,2008/09,Clausura,,7,2009-06-14,,Oriental de La Paz,Platense de Montevideo,3,1,,,awd,,,,RSSSF,rsssf:uru3-09:380,César Romero 33; Mauricio Vega 45]        Platense fielded ineligible players,decidido fora de campo; placar dado 3-1 (em campo 1-1): o Platense escalou jogadores irregulares
 2008-09-0107,2008/09,Clausura,,7,2009-06-14,,Albion de Montevideo,Mar de Fondo,1,3,,,,,,,RSSSF,rsssf:uru3-09:382,,
 2008-09-0108,2008/09,Clausura,,7,2009-06-14,,Montevideo City Torque,Parque del Plata,2,0,,,,,,,RSSSF,rsssf:uru3-09:385,,
 2008-09-0109,2008/09,Clausura,,8,2009-06-19,,Coraceros Polo Club,Albion de Montevideo,12,0,,,,,,,RSSSF,rsssf:uru3-09:390,,
-2008-09-0110,2008/09,Clausura,,8,2009-07-05,,Platense de Montevideo,Basáñez,2,0,,,awd,,,,RSSSF,rsssf:uru3-09:395,,decidido fora de campo; awarded 2-0; Basáñez suspended
-2008-09-0111,2008/09,Clausura,,8,2009-07-05,,Huracán de Paso de la Arena,Alto Perú,4,2,,,,,,,RSSSF,rsssf:uru3-09:396,,for failing to pay debts]
+2008-09-0110,2008/09,Clausura,,8,2009-07-05,,Platense de Montevideo,Basáñez,2,0,,,awd,,,,RSSSF,rsssf:uru3-09:395,,decidido fora de campo; placar dado 2-0: o Basáñez estava suspenso por dívidas
+2008-09-0111,2008/09,Clausura,,8,2009-07-05,,Huracán de Paso de la Arena,Alto Perú,4,2,,,,,,,RSSSF,rsssf:uru3-09:396,,
 2008-09-0112,2008/09,Clausura,,8,2009-07-05,,Parque del Plata,Uruguay Montevideo,0,3,,,,,,,RSSSF,rsssf:uru3-09:399,,
 2008-09-0113,2008/09,Clausura,,8,2009-07-05,,Villa Teresa,Mar de Fondo,5,0,,,,,,,RSSSF,rsssf:uru3-09:401,,
 2008-09-0114,2008/09,Clausura,,8,2009-07-05,,Montevideo City Torque,Oriental de La Paz,1,0,,,,,,,RSSSF,rsssf:uru3-09:404,,
-2008-09-0115,2008/09,Clausura,,9,2009-07-11,,Basáñez,Alto Perú,0,2,,,awd,,,,RSSSF,rsssf:uru3-09:408,,decidido fora de campo; awarded 0-2; Basáñez suspended
-2008-09-0116,2008/09,Clausura,,9,2009-07-11,,Albion de Montevideo,Huracán de Paso de la Arena,0,0,,,,,,,RSSSF,rsssf:uru3-09:409,,for failing to pay debts]
+2008-09-0115,2008/09,Clausura,,9,2009-07-11,,Basáñez,Alto Perú,0,2,,,awd,,,,RSSSF,rsssf:uru3-09:408,,decidido fora de campo; placar dado 0-2: o Basáñez estava suspenso por dívidas
+2008-09-0116,2008/09,Clausura,,9,2009-07-11,,Albion de Montevideo,Huracán de Paso de la Arena,0,0,,,,,,,RSSSF,rsssf:uru3-09:409,,
 2008-09-0117,2008/09,Clausura,,9,2009-07-11,,Parque del Plata,Platense de Montevideo,1,4,,,,,,,RSSSF,rsssf:uru3-09:410,,
 2008-09-0118,2008/09,Clausura,,9,2009-07-11,,Mar de Fondo,Montevideo City Torque,0,1,,,,,,,RSSSF,rsssf:uru3-09:413,,
 2008-09-0119,2008/09,Clausura,,9,2009-07-11,,Uruguay Montevideo,Villa Teresa,0,0,,,,,,,RSSSF,rsssf:uru3-09:415,,
 2008-09-0120,2008/09,Clausura,,9,2009-07-11,,Oriental de La Paz,Coraceros Polo Club,0,0,,,,,,,RSSSF,rsssf:uru3-09:416,,
-2008-09-0121,2008/09,Clausura,,10,2009-07-19,,Basáñez,Oriental de La Paz,0,2,,,awd,,,,RSSSF,rsssf:uru3-09:419,,decidido fora de campo; awarded 0-2; Basáñez suspended
-2008-09-0122,2008/09,Clausura,,10,2009-07-19,,Montevideo City Torque,Coraceros Polo Club,1,0,,,,,,,RSSSF,rsssf:uru3-09:420,,for failing to pay debts]
+2008-09-0121,2008/09,Clausura,,10,2009-07-19,,Basáñez,Oriental de La Paz,0,2,,,awd,,,,RSSSF,rsssf:uru3-09:419,,decidido fora de campo; placar dado 0-2: o Basáñez estava suspenso por dívidas
+2008-09-0122,2008/09,Clausura,,10,2009-07-19,,Montevideo City Torque,Coraceros Polo Club,1,0,,,,,,,RSSSF,rsssf:uru3-09:420,,
 2008-09-0123,2008/09,Clausura,,10,2009-07-19,,Alto Perú,Villa Teresa,1,3,,,,,,,RSSSF,rsssf:uru3-09:422,,
 2008-09-0124,2008/09,Clausura,,10,2009-07-19,,Platense de Montevideo,Albion de Montevideo,3,1,,,,,,,RSSSF,rsssf:uru3-09:425,,
 2008-09-0125,2008/09,Clausura,,10,2009-07-19,,Huracán de Paso de la Arena,Parque del Plata,4,1,,,,,,,RSSSF,rsssf:uru3-09:428,,
 2008-09-0126,2008/09,Clausura,,10,2009-07-19,,Uruguay Montevideo,Mar de Fondo,7,0,,,,,,,RSSSF,rsssf:uru3-09:431,,
-2008-09-0127,2008/09,Clausura,,11,2009-07-26,,Basáñez,Mar de Fondo,0,2,,,awd,,,,RSSSF,rsssf:uru3-09:436,,decidido fora de campo; awarded 0-2; Basáñez suspended
-2008-09-0128,2008/09,Clausura,,11,2009-07-26,,Oriental de La Paz,Huracán de Paso de la Arena,1,1,,,,,,,RSSSF,rsssf:uru3-09:437,,for failing to pay debts]
+2008-09-0127,2008/09,Clausura,,11,2009-07-26,,Basáñez,Mar de Fondo,0,2,,,awd,,,,RSSSF,rsssf:uru3-09:436,,decidido fora de campo; placar dado 0-2: o Basáñez estava suspenso por dívidas
+2008-09-0128,2008/09,Clausura,,11,2009-07-26,,Oriental de La Paz,Huracán de Paso de la Arena,1,1,,,,,,,RSSSF,rsssf:uru3-09:437,,
 2008-09-0129,2008/09,Clausura,,11,2009-07-26,,Montevideo City Torque,Alto Perú,3,0,,,,,,,RSSSF,rsssf:uru3-09:439,,
 2008-09-0130,2008/09,Clausura,,11,2009-07-26,,Coraceros Polo Club,Parque del Plata,7,1,,,,,,,RSSSF,rsssf:uru3-09:441,,
 2008-09-0131,2008/09,Clausura,,11,2009-07-26,,Albion de Montevideo,Uruguay Montevideo,0,9,,,,,,,RSSSF,rsssf:uru3-09:444,,
@@ -689,11 +689,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0001,2009/10,Primeira fase,,1,2009-09-26,,Albion de Montevideo,Platense de Montevideo,0,3,,,,,,,RSSSF,rsssf:uru2010:1455,,
 2009-10-0002,2009/10,Primeira fase,,1,2009-09-26,,Uruguay Montevideo,Mar de Fondo,1,0,,,,,,,RSSSF,rsssf:uru2010:1457,,
 2009-10-0003,2009/10,Primeira fase,,1,2009-09-27,,Montevideo City Torque,Colón de Montevideo,4,2,,,,,,,RSSSF,rsssf:uru2010:1460,,
-2009-10-0004,2009/10,Primeira fase,,1,2009-09-27,,Basáñez,Alto Perú,,,,,n/p,,,,RSSSF,rsssf:uru2010:1463,"Diego Machado 70, Adrián Aguilar 77; Gonzalo Caetano 82",jogo anulado (2-1); annulled
+2009-10-0004,2009/10,Primeira fase,,1,2009-09-27,,Basáñez,Alto Perú,,,,,n/p,,,,RSSSF,rsssf:uru2010:1463,"Diego Machado 70, Adrián Aguilar 77; Gonzalo Caetano 82",jogo anulado (2-1)
 2009-10-0005,2009/10,Primeira fase,,1,2009-09-27,,Parque del Plata,Coraceros Polo Club,0,3,,,,,,,RSSSF,rsssf:uru2010:1465,,
 2009-10-0006,2009/10,Primeira fase,,1,2009-09-27,,Villa Teresa,Terremoto,4,1,,,,,,,RSSSF,rsssf:uru2010:1467,,
 2009-10-0007,2009/10,Primeira fase,,2,2009-10-04,,Alto Perú,Uruguay Montevideo,1,2,,,,,,,RSSSF,rsssf:uru2010:1473,,
-2009-10-0008,2009/10,Primeira fase,,2,2009-10-04,,Mar de Fondo,Basáñez,,,,,n/p,,,,RSSSF,rsssf:uru2010:1475,"Diego Machado 34, 55, Cristian Mauvezin 80, 85",jogo anulado (0-4); annulled
+2009-10-0008,2009/10,Primeira fase,,2,2009-10-04,,Mar de Fondo,Basáñez,,,,,n/p,,,,RSSSF,rsssf:uru2010:1475,"Diego Machado 34, 55, Cristian Mauvezin 80, 85",jogo anulado (0-4)
 2009-10-0009,2009/10,Primeira fase,,2,2009-10-04,,Huracán de Paso de la Arena,Colón de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2010:1477,,
 2009-10-0010,2009/10,Primeira fase,,2,2009-10-04,,Terremoto,Montevideo City Torque,0,2,,,,,,,RSSSF,rsssf:uru2010:1479,,
 2009-10-0011,2009/10,Primeira fase,,2,2009-10-04,,Coraceros Polo Club,Albion de Montevideo,4,1,,,,,,,RSSSF,rsssf:uru2010:1481,,
@@ -701,7 +701,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0013,2009/10,Primeira fase,,3,2009-10-18,,Albion de Montevideo,Uruguay Montevideo,1,2,,,,,,,RSSSF,rsssf:uru2010:1489,,
 2009-10-0014,2009/10,Primeira fase,,3,2009-10-18,,Mar de Fondo,Parque del Plata,1,1,,,,,,,RSSSF,rsssf:uru2010:1491,,
 2009-10-0015,2009/10,Primeira fase,,3,2009-10-18,,Montevideo City Torque,Huracán de Paso de la Arena,1,3,,,,,,,RSSSF,rsssf:uru2010:1493,,
-2009-10-0016,2009/10,Primeira fase,,3,2009-10-18,,Basáñez,Villa Teresa,,,,,n/p,,,,RSSSF,rsssf:uru2010:1496,"Alexis Bentancour 31, Maycol Britos 49, Diego Bértola 80",jogo anulado (0-3); annulled
+2009-10-0016,2009/10,Primeira fase,,3,2009-10-18,,Basáñez,Villa Teresa,,,,,n/p,,,,RSSSF,rsssf:uru2010:1496,"Alexis Bentancour 31, Maycol Britos 49, Diego Bértola 80",jogo anulado (0-3)
 2009-10-0017,2009/10,Primeira fase,,3,2009-10-18,,Alto Perú,Terremoto,1,0,,,,,,,RSSSF,rsssf:uru2010:1498,,
 2009-10-0018,2009/10,Primeira fase,,3,2009-10-18,,Platense de Montevideo,Colón de Montevideo,4,1,,,,,,,RSSSF,rsssf:uru2010:1500,,
 2009-10-0019,2009/10,Primeira fase,,4,2009-10-29,,Uruguay Montevideo,Coraceros Polo Club,3,3,,,,,,,RSSSF,rsssf:uru2010:1506,,
@@ -709,7 +709,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0021,2009/10,Primeira fase,,4,2009-10-29,,Montevideo City Torque,Platense de Montevideo,2,0,,,,,,,RSSSF,rsssf:uru2010:1511,,
 2009-10-0022,2009/10,Primeira fase,,4,2009-10-29,,Villa Teresa,Albion de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2010:1513,,
 2009-10-0023,2009/10,Primeira fase,,4,2009-10-29,,Parque del Plata,Alto Perú,1,2,,,,,,,RSSSF,rsssf:uru2010:1515,,
-2009-10-0024,2009/10,Primeira fase,,4,2009-10-29,,Colón de Montevideo,Basáñez,,,,,n/p,,,,RSSSF,rsssf:uru2010:1517,Juan Mesías 63; Yuber Acosta 85,jogo anulado (1-1); annulled
+2009-10-0024,2009/10,Primeira fase,,4,2009-10-29,,Colón de Montevideo,Basáñez,,,,,n/p,,,,RSSSF,rsssf:uru2010:1517,Juan Mesías 63; Yuber Acosta 85,jogo anulado (1-1)
 2009-10-0025,2009/10,Primeira fase,,5,2009-11-01,,Colón de Montevideo,Uruguay Montevideo,0,1,,,,,,,RSSSF,rsssf:uru2010:1524,,
 2009-10-0026,2009/10,Primeira fase,,5,2009-11-01,,Mar de Fondo,Montevideo City Torque,1,2,,,,,,,RSSSF,rsssf:uru2010:1526,,
 2009-10-0027,2009/10,Primeira fase,,5,2009-11-01,,Huracán de Paso de la Arena,Basáñez,,,,,n/p,,,,RSSSF,rsssf:uru2010:1528,,
@@ -751,24 +751,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0063,2009/10,Primeira fase,,11,2009-12-17,,Huracán de Paso de la Arena,Alto Perú,2,0,,,,,,,RSSSF,rsssf:uru2010:1619,,
 2009-10-0064,2009/10,Primeira fase,,11,2009-12-17,,Coraceros Polo Club,Terremoto,6,2,,,,,,,RSSSF,rsssf:uru2010:1621,,
 2009-10-0065,2009/10,Primeira fase,,11,2009-12-17,,Platense de Montevideo,Basáñez,,,,,n/p,,,,RSSSF,rsssf:uru2010:1625,,
-2009-10-0066,2009/10,Primeira fase,,11,2009-12-17,,Villa Teresa,Parque del Plata,3,0,,,awd,,,,RSSSF,rsssf:uru2010:1626,,"decidido fora de campo; awarded 3-0, Parque dns"
+2009-10-0066,2009/10,Primeira fase,,11,2009-12-17,,Villa Teresa,Parque del Plata,3,0,,,awd,,,,RSSSF,rsssf:uru2010:1626,,decidido fora de campo; placar dado 3-0 (o Parque não compareceu)
 2009-10-0067,2009/10,Primeira fase,,12,2009-12-26,,Colón de Montevideo,Villa Teresa,0,0,,,,,,,RSSSF,rsssf:uru2010:1631,,
 2009-10-0068,2009/10,Primeira fase,,12,2009-12-27,,Montevideo City Torque,Alto Perú,1,1,,,,,,,RSSSF,rsssf:uru2010:1633,,
 2009-10-0069,2009/10,Primeira fase,,12,2009-12-27,,Mar de Fondo,Platense de Montevideo,,,,,n/p,,,,RSSSF,rsssf:uru2010:1635,,
-2009-10-0070,2009/10,Primeira fase,,12,2009-12-27,,Coraceros Polo Club,Huracán de Paso de la Arena,0,3,,,awd,,,,RSSSF,rsssf:uru2010:1636,,"decidido fora de campo; awarded 0-3, Coraceros dns"
-2009-10-0071,2009/10,Primeira fase,,12,2009-12-27,,Parque del Plata,Albion de Montevideo,0,3,,,awd,,,,RSSSF,rsssf:uru2010:1637,,"decidido fora de campo; awarded 0-3, Parque dns"
+2009-10-0070,2009/10,Primeira fase,,12,2009-12-27,,Coraceros Polo Club,Huracán de Paso de la Arena,0,3,,,awd,,,,RSSSF,rsssf:uru2010:1636,,decidido fora de campo; placar dado 0-3 (o Coraceros não compareceu)
+2009-10-0071,2009/10,Primeira fase,,12,2009-12-27,,Parque del Plata,Albion de Montevideo,0,3,,,awd,,,,RSSSF,rsssf:uru2010:1637,,decidido fora de campo; placar dado 0-3 (o Parque não compareceu)
 2009-10-0072,2009/10,Primeira fase,,12,2009-12-27,,Terremoto,Basáñez,,,,,n/p,,,,RSSSF,rsssf:uru2010:1638,,
 2009-10-0073,2009/10,Primeira fase,,13,2009-12-30,,Terremoto,Colón de Montevideo,0,3,,,,,,,RSSSF,rsssf:uru2010:1642,,
 2009-10-0074,2009/10,Primeira fase,,13,2009-12-30,,Huracán de Paso de la Arena,Villa Teresa,2,1,,,,,,,RSSSF,rsssf:uru2010:1644,,
 2009-10-0075,2009/10,Primeira fase,,13,2009-12-30,,Albion de Montevideo,Montevideo City Torque,0,5,,,,,,,RSSSF,rsssf:uru2010:1646,,
-2009-10-0076,2009/10,Primeira fase,,13,2009-12-30,,Alto Perú,Mar de Fondo,3,0,,,awd,,,,RSSSF,rsssf:uru2010:1649,,"decidido fora de campo; awarded 3-0, Mar de Fondo dns"
-2009-10-0077,2009/10,Primeira fase,,13,2009-12-30,,Platense de Montevideo,Coraceros Polo Club,3,0,,,awd,,,,RSSSF,rsssf:uru2010:1650,,"decidido fora de campo; awarded 3-0, Coraceros dns"
+2009-10-0076,2009/10,Primeira fase,,13,2009-12-30,,Alto Perú,Mar de Fondo,3,0,,,awd,,,,RSSSF,rsssf:uru2010:1649,,decidido fora de campo; placar dado 3-0 (o Mar de Fondo não compareceu)
+2009-10-0077,2009/10,Primeira fase,,13,2009-12-30,,Platense de Montevideo,Coraceros Polo Club,3,0,,,awd,,,,RSSSF,rsssf:uru2010:1650,,decidido fora de campo; placar dado 3-0 (o Coraceros não compareceu)
 2009-10-0078,2009/10,Primeira fase,,13,2009-12-30,,Basáñez,Uruguay Montevideo,,,,,n/p,,,,RSSSF,rsssf:uru2010:1651,,
 2009-10-0079,2009/10,Primeira fase,,13,2010-01-10,,Huracán de Paso de la Arena,Uruguay Montevideo,2,0,,,,,,,RSSSF,rsssf:uru2010:1672,"Andrés Martínez 53, Daniel Antelo 60 Huracán FC: Carlos Aires; Martín Sanguinetti, Fernando Riestra,",
 2009-10-0080,2009/10,Clausura,,1,2010-04-11,,Albion de Montevideo,Coraceros Polo Club,1,3,,,,,,,RSSSF,rsssf:uru2010:1710,,
 2009-10-0081,2009/10,Clausura,,1,2010-04-11,,Huracán de Paso de la Arena,Montevideo City Torque,1,2,,,,,,,RSSSF,rsssf:uru2010:1712,,
 2009-10-0082,2009/10,Clausura,,1,2010-04-11,,Parque del Plata,Terremoto,0,1,,,,,,,RSSSF,rsssf:uru2010:1714,,
-2009-10-0083,2009/10,Clausura,,1,2010-04-11,,Platense de Montevideo,Uruguay Montevideo,4,7,,,awd,,,,RSSSF,rsssf:uru2010:1716,,"decidido fora de campo; awarded 4-7; originally 4-4; Santiago Pereyra 1, Gustavo Toranza 3,  Platense used suspended players"
+2009-10-0083,2009/10,Clausura,,1,2010-04-11,,Platense de Montevideo,Uruguay Montevideo,4,7,,,awd,,,,RSSSF,rsssf:uru2010:1716,,decidido fora de campo; placar dado 4-7 (em campo 4-4): o Platense escalou jogador suspenso (Fabio Silvera)
 2009-10-0084,2009/10,Clausura,,1,2010-04-11,,Villa Teresa,Alto Perú,3,0,,,,,,,RSSSF,rsssf:uru2010:1720,,
 2009-10-0085,2009/10,Clausura,,1,2010-04-11,,Mar de Fondo,Colón de Montevideo,1,4,,,,,,,RSSSF,rsssf:uru2010:1722,,
 2009-10-0086,2009/10,Clausura,,2,2010-04-24,,Colón de Montevideo,Huracán de Paso de la Arena,0,1,,,,,,,RSSSF,rsssf:uru2010:1727,,
@@ -830,8 +830,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0142,2009/10,Clausura,,11,2010-07-17,,Alto Perú,Montevideo City Torque,0,3,,,,,,,RSSSF,rsssf:uru2010:1878,,
 2009-10-0143,2009/10,Clausura,,11,2010-07-17,,Mar de Fondo,Uruguay Montevideo,1,2,,,,,,,RSSSF,rsssf:uru2010:1880,,
 2009-10-0144,2009/10,Clausura,,11,2010-07-17,,Colón de Montevideo,Coraceros Polo Club,4,1,,,,,,,RSSSF,rsssf:uru2010:1882,,
-2009-10-0145,2009/10,Clausura,,11,2010-07-24,,Terremoto,Villa Teresa,0,3,,,awd,,,,RSSSF,rsssf:uru2010:1886,,"decidido fora de campo; awarded 0-3, Terremoto dns"
-2009-10-0146,2009/10,Final,,,2010-07-24,,Huracán de Paso de la Arena,Uruguay Montevideo,1,1,4,3,,,,,RSSSF,rsssf:uru2010:1911,"Wilman Mendoza 38; Andrés Epifanio 13 penalties: H: Juan Iraola (goal), Matías Bacardac (saved),","aet, 4-3 pen"
+2009-10-0145,2009/10,Clausura,,11,2010-07-24,,Terremoto,Villa Teresa,0,3,,,awd,,,,RSSSF,rsssf:uru2010:1886,,decidido fora de campo; placar dado 0-3 (o Terremoto não compareceu)
+2009-10-0146,2009/10,Final,,,2010-07-24,,Huracán de Paso de la Arena,Uruguay Montevideo,1,1,4,3,,,,,RSSSF,rsssf:uru2010:1911,"Wilman Mendoza 38; Andrés Epifanio 13 penalties: H: Juan Iraola (goal), Matías Bacardac (saved),",com prorrogação; pênaltis 4-3
 2010-11-0001,2010/11,Apertura,,1,2010-09-18,,Coraceros Polo Club,Villa Teresa,0,2,,,,,,,RSSSF,rsssf:uru2011:1307,,
 2010-11-0002,2010/11,Apertura,,1,2010-09-18,,Potencia,Parque del Plata,3,1,,,,,,,RSSSF,rsssf:uru2011:1309,,
 2010-11-0003,2010/11,Apertura,,1,2010-09-18,,Platense de Montevideo,Oriental de La Paz,4,2,,,,,,,RSSSF,rsssf:uru2011:1312,,
@@ -908,7 +908,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0074,2010/11,Apertura,,13,2010-12-19,,Basáñez,Villa Teresa,1,1,,,,,,,RSSSF,rsssf:uru2011:1530,,
 2010-11-0075,2010/11,Apertura,,13,2010-12-19,,Montevideo City Torque,Oriental de La Paz,2,0,,,,,,,RSSSF,rsssf:uru2011:1532,,
 2010-11-0076,2010/11,Apertura,,13,2010-12-19,,Uruguay Montevideo,Coraceros Polo Club,3,2,,,,,,,RSSSF,rsssf:uru2011:1534,,
-2010-11-0077,2010/11,Apertura,,13,2010-12-19,,Parque del Plata,Mar de Fondo,2,0,,,awd,,,,RSSSF,rsssf:uru2011:1536,,"decidido fora de campo; awarded 2-0, match not played"
+2010-11-0077,2010/11,Apertura,,13,2010-12-19,,Parque del Plata,Mar de Fondo,2,0,,,awd,,,,RSSSF,rsssf:uru2011:1536,,"decidido fora de campo; placar dado 2-0, jogo não disputado"
 2010-11-0078,2010/11,Clausura,,1,2011-04-03,,Parque del Plata,Potencia,3,1,,,,,,,RSSSF,rsssf:uru2011:1579,,
 2010-11-0079,2010/11,Clausura,,1,2011-04-03,,Oriental de La Paz,Platense de Montevideo,0,5,,,,,,,RSSSF,rsssf:uru2011:1582,,
 2010-11-0080,2010/11,Clausura,,1,2011-04-03,,Basáñez,Alto Perú,3,1,,,,,,,RSSSF,rsssf:uru2011:1585,,
@@ -973,8 +973,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0139,2010/11,Clausura,,13,2011-07-10,,Alto Perú,Albion de Montevideo,4,0,,,,,,,RSSSF,rsssf:uru2011:1779,,
 2010-11-0140,2010/11,Clausura,,13,2011-07-10,,Villa Teresa,Basáñez,5,0,,,,,,,RSSSF,rsssf:uru2011:1782,,
 2010-11-0141,2010/11,Clausura,,13,2011-07-10,,Oriental de La Paz,Montevideo City Torque,2,3,,,,,,,RSSSF,rsssf:uru2011:1785,,
-2010-11-0142,2010/11,Clausura,,13,2011-07-10,,Colón de Montevideo,Potencia,3,0,,,,,,,RSSSF,rsssf:uru2011:1788,"Sebastián Donnángelo 19, 50,            due to attack on referee; Fabián Dorado 31",abandoned at 3-0 in 63'
-2010-11-0143,2010/11,Semifinal,,,2011-07-23,,Colón de Montevideo,Villa Teresa,1,1,8,7,,,,,RSSSF,rsssf:uru2011:1813,"Jorge Rivero 32; Martín Negro 90+1 Colón: Esteban Correa; Pablo Grille, Pablo Pírez, Jonathan Velazco,",8-7 pen
+2010-11-0142,2010/11,Clausura,,13,2011-07-10,,Colón de Montevideo,Potencia,3,0,,,,,,,RSSSF,rsssf:uru2011:1788,"Sebastián Donnángelo 19, 50,            due to attack on referee; Fabián Dorado 31",abandonado com 3-0 aos 63 min por agressão ao árbitro; o resultado ficou
+2010-11-0143,2010/11,Semifinal,,,2011-07-23,,Colón de Montevideo,Villa Teresa,1,1,8,7,,,,,RSSSF,rsssf:uru2011:1813,"Jorge Rivero 32; Martín Negro 90+1 Colón: Esteban Correa; Pablo Grille, Pablo Pírez, Jonathan Velazco,",pênaltis 8-7
 2010-11-0144,2010/11,Final,,,2011-07-31,,Villa Teresa,Colón de Montevideo,4,1,,,,,,,RSSSF,rsssf:uru2011:1831,"Janéyler Rivas 30, Pablo De Simone 38, Gastón Fonseca 76, César Romero 90+2; Jorge Rivero 67 Villa Teresa: Jorge Rodao; Pablo De Simone, Mayco Britos, Camilo Lima,",
 2012-13-0001,2012/13,Fase final,,1,2013-03-03,,Oriental de La Paz,Uruguay Montevideo,2,1,,,,,,,RSSSF,rsssf:uru2013:1341,,
 2012-13-0002,2012/13,Fase final,,1,2013-03-03,,Canadian,Basáñez,1,0,,,,,,,RSSSF,rsssf:uru2013:1342,,
@@ -1098,31 +1098,31 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-15-0039,2014/15,Apertura,,7,2014-11-20,,Potencia,Los Halcones,2,0,,,,,,,RSSSF,rsssf:uru2015:1588,,
 2014-15-0040,2014/15,Apertura,,7,2014-11-20,,Alto Perú,Artigas de Montevideo,4,0,,,,,,,RSSSF,rsssf:uru2015:1590,,
 2014-15-0041,2014/15,Apertura,,7,2014-11-20,,Colón de Montevideo,Oriental de La Paz,0,2,,,,,,,RSSSF,rsssf:uru2015:1592,,
-2014-15-0042,2014/15,Apertura,,7,2014-11-20,,Albion de Montevideo,Platense de Montevideo,3,0,,,awd,,,,RSSSF,rsssf:uru2015:1594,,decidido fora de campo; awarded 3-0
+2014-15-0042,2014/15,Apertura,,7,2014-11-20,,Albion de Montevideo,Platense de Montevideo,3,0,,,awd,,,,RSSSF,rsssf:uru2015:1594,,decidido fora de campo; placar dado 3-0
 2014-15-0043,2014/15,Apertura,,8,2014-11-22,,Mar de Fondo,Colón de Montevideo,4,0,,,,,,,RSSSF,rsssf:uru2015:1598,,
 2014-15-0044,2014/15,Apertura,,8,2014-11-22,,Artigas de Montevideo,Oriental de La Paz,0,6,,,,,,,RSSSF,rsssf:uru2015:1600,,
 2014-15-0045,2014/15,Apertura,,8,2014-11-23,,Los Halcones,Albion de Montevideo,1,6,,,,,,,RSSSF,rsssf:uru2015:1603,,
 2014-15-0046,2014/15,Apertura,,8,2014-11-23,,Basáñez,Alto Perú,2,0,,,,,,,RSSSF,rsssf:uru2015:1606,,
 2014-15-0047,2014/15,Apertura,,8,2014-11-23,,Potencia,Salus,1,0,,,,,,,RSSSF,rsssf:uru2015:1608,,
-2014-15-0048,2014/15,Apertura,,8,2014-11-23,,Uruguay Montevideo,Platense de Montevideo,3,0,,,awd,,,,RSSSF,rsssf:uru2015:1610,,decidido fora de campo; awarded 3-0
+2014-15-0048,2014/15,Apertura,,8,2014-11-23,,Uruguay Montevideo,Platense de Montevideo,3,0,,,awd,,,,RSSSF,rsssf:uru2015:1610,,decidido fora de campo; placar dado 3-0
 2014-15-0049,2014/15,Apertura,,9,2014-12-04,,Artigas de Montevideo,Potencia,0,5,,,,,,,RSSSF,rsssf:uru2015:1613,,
 2014-15-0050,2014/15,Apertura,,9,2014-12-04,,Colón de Montevideo,Los Halcones,1,0,,,,,,,RSSSF,rsssf:uru2015:1616,,
 2014-15-0051,2014/15,Apertura,,9,2014-12-04,,Salus,Albion de Montevideo,2,0,,,,,,,RSSSF,rsssf:uru2015:1618,,
 2014-15-0052,2014/15,Apertura,,9,2014-12-04,,Alto Perú,Uruguay Montevideo,0,2,,,,,,,RSSSF,rsssf:uru2015:1620,,
 2014-15-0053,2014/15,Apertura,,9,2014-12-04,,Oriental de La Paz,Basáñez,1,6,,,,,,,RSSSF,rsssf:uru2015:1622,,
-2014-15-0054,2014/15,Apertura,,9,2014-12-04,,Platense de Montevideo,Mar de Fondo,0,3,,,awd,,,,RSSSF,rsssf:uru2015:1625,,decidido fora de campo; awarded 0-3
+2014-15-0054,2014/15,Apertura,,9,2014-12-04,,Platense de Montevideo,Mar de Fondo,0,3,,,awd,,,,RSSSF,rsssf:uru2015:1625,,decidido fora de campo; placar dado 0-3
 2014-15-0055,2014/15,Apertura,,10,2014-12-06,,Albion de Montevideo,Oriental de La Paz,1,3,,,,,,,RSSSF,rsssf:uru2015:1628,,
 2014-15-0056,2014/15,Apertura,,10,2014-12-06,,Uruguay Montevideo,Potencia,0,0,,,,,,,RSSSF,rsssf:uru2015:1630,,
 2014-15-0057,2014/15,Apertura,,10,2014-12-06,,Colón de Montevideo,Artigas de Montevideo,0,1,,,,,,,RSSSF,rsssf:uru2015:1631,,
 2014-15-0058,2014/15,Apertura,,10,2014-12-06,,Mar de Fondo,Los Halcones,0,2,,,,,,,RSSSF,rsssf:uru2015:1633,,
 2014-15-0059,2014/15,Apertura,,10,2014-12-06,,Basáñez,Salus,4,1,,,,,,,RSSSF,rsssf:uru2015:1635,,
-2014-15-0060,2014/15,Apertura,,10,2014-12-06,,Alto Perú,Platense de Montevideo,3,0,,,awd,,,,RSSSF,rsssf:uru2015:1637,,decidido fora de campo; awarded 3-0
+2014-15-0060,2014/15,Apertura,,10,2014-12-06,,Alto Perú,Platense de Montevideo,3,0,,,awd,,,,RSSSF,rsssf:uru2015:1637,,decidido fora de campo; placar dado 3-0
 2014-15-0061,2014/15,Apertura,,11,2014-12-14,,Oriental de La Paz,Uruguay Montevideo,2,0,,,,,,,RSSSF,rsssf:uru2015:1640,,
 2014-15-0062,2014/15,Apertura,,11,2014-12-14,,Salus,Colón de Montevideo,4,1,,,,,,,RSSSF,rsssf:uru2015:1642,,
 2014-15-0063,2014/15,Apertura,,11,2014-12-14,,Potencia,Mar de Fondo,1,0,,,,,,,RSSSF,rsssf:uru2015:1643,,
 2014-15-0064,2014/15,Apertura,,11,2014-12-14,,Los Halcones,Basáñez,1,2,,,,,,,RSSSF,rsssf:uru2015:1645,,
 2014-15-0065,2014/15,Apertura,,11,2014-12-14,,Albion de Montevideo,Alto Perú,1,0,,,,,,,RSSSF,rsssf:uru2015:1647,,
-2014-15-0066,2014/15,Apertura,,11,2014-12-14,,Artigas de Montevideo,Platense de Montevideo,3,0,,,awd,,,,RSSSF,rsssf:uru2015:1649,,decidido fora de campo; awarded 3-0
+2014-15-0066,2014/15,Apertura,,11,2014-12-14,,Artigas de Montevideo,Platense de Montevideo,3,0,,,awd,,,,RSSSF,rsssf:uru2015:1649,,decidido fora de campo; placar dado 3-0
 2014-15-0067,2014/15,Fase final,,1,2015-03-08,,Basáñez,Potencia,2,1,,,,,,,RSSSF,rsssf:uru2015:1689,,
 2014-15-0068,2014/15,Fase final,,1,2015-03-08,,Albion de Montevideo,Oriental de La Paz,0,2,,,,,,,RSSSF,rsssf:uru2015:1691,,
 2014-15-0069,2014/15,Fase final,,2,2015-03-15,,Albion de Montevideo,Basáñez,2,3,,,,,,,RSSSF,rsssf:uru2015:1695,,
@@ -1142,7 +1142,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0004,2015/16,Apertura,,1,2015-09-26,,Artigas de Montevideo,La Luz,4,2,,,,,,,RSSSF,rsssf:uru2016:1379,,
 2015-16-0005,2015/16,Apertura,,1,2015-09-26,,Platense de Montevideo,Basáñez,0,0,,,,,,,RSSSF,rsssf:uru2016:1382,,
 2015-16-0006,2015/16,Apertura,,1,2015-09-26,,Los Halcones,Mar de Fondo,0,1,,,,,,,RSSSF,rsssf:uru2016:1383,,
-2015-16-0007,2015/16,Apertura,,2,2015-10-03,,Salus,Uruguay Montevideo,0,4,,,,,,,RSSSF,rsssf:uru2016:1388,,abandoned at 0-4 in 66'; result stood
+2015-16-0007,2015/16,Apertura,,2,2015-10-03,,Salus,Uruguay Montevideo,0,4,,,,,,,RSSSF,rsssf:uru2016:1388,,abandonado com 0-4 aos 66 min; o resultado ficou
 2015-16-0008,2015/16,Apertura,,2,2015-10-03,,La Luz,Platense de Montevideo,2,3,,,,,,,RSSSF,rsssf:uru2016:1390,,
 2015-16-0009,2015/16,Apertura,,2,2015-10-03,,Basáñez,Artigas de Montevideo,3,1,,,,,,,RSSSF,rsssf:uru2016:1392,,
 2015-16-0010,2015/16,Apertura,,2,2015-10-03,,Cerrito,Los Halcones,6,0,,,,,,,RSSSF,rsssf:uru2016:1394,,
@@ -1173,7 +1173,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0035,2015/16,Apertura,,6,2015-11-01,,Artigas de Montevideo,Cerrito,1,3,,,,,,,RSSSF,rsssf:uru2016:1461,,
 2015-16-0036,2015/16,Apertura,,6,2015-11-01,,Potencia,La Luz,3,2,,,,,,,RSSSF,rsssf:uru2016:1464,,
 2015-16-0037,2015/16,Apertura,,7,2015-11-07,,Albion de Montevideo,La Luz,4,2,,,,,,,RSSSF,rsssf:uru2016:1470,,
-2015-16-0038,2015/16,Apertura,,7,2015-11-07,,Alto Perú,Potencia,,,,,awd,,,,RSSSF,rsssf:uru2016:1473,"William Perera 73, 77;                  player Alto Perú; goals stood",pontos para o Potencia (decisão fora de campo); placar em campo 2-2; awarded 2-2 win to Potencia due to ineligibly
+2015-16-0038,2015/16,Apertura,,7,2015-11-07,,Alto Perú,Potencia,,,,,wo,,,,RSSSF,rsssf:uru2016:1473,"William Perera 73, 77;                  player Alto Perú; goals stood",pontos para o Potencia (decisão fora de campo); placar em campo 2-2; o Alto Perú escalou jogador irregular; os gols do jogo ficam
 2015-16-0039,2015/16,Apertura,,7,2015-11-07,,Artigas de Montevideo,Salus,1,3,,,,,,,RSSSF,rsssf:uru2016:1476,,
 2015-16-0040,2015/16,Apertura,,7,2015-11-07,,Mar de Fondo,Uruguay Montevideo,0,3,,,,,,,RSSSF,rsssf:uru2016:1478,,
 2015-16-0041,2015/16,Apertura,,7,2015-11-07,,Colón de Montevideo,Los Halcones,1,0,,,,,,,RSSSF,rsssf:uru2016:1480,,
@@ -1212,7 +1212,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-16-0074,2015/16,Apertura,,13,2015-12-20,,Platense de Montevideo,Artigas de Montevideo,7,2,,,,,,,RSSSF,rsssf:uru2016:1577,,
 2015-16-0075,2015/16,Apertura,,13,2015-12-20,,Basáñez,La Luz,8,0,,,,,,,RSSSF,rsssf:uru2016:1580,,
 2015-16-0076,2015/16,Apertura,,13,2015-12-20,,Salus,Colón de Montevideo,0,3,,,,,,,RSSSF,rsssf:uru2016:1583,,
-2015-16-0077,2015/16,Apertura,,13,2015-12-20,,Cerrito,Mar de Fondo,3,0,,,awd,,,,RSSSF,rsssf:uru2016:1585,,"decidido fora de campo; awarded 3-0, Mar de Fondo dns"
+2015-16-0077,2015/16,Apertura,,13,2015-12-20,,Cerrito,Mar de Fondo,3,0,,,awd,,,,RSSSF,rsssf:uru2016:1585,,decidido fora de campo; placar dado 3-0 (o Mar de Fondo não compareceu)
 2015-16-0078,2015/16,Apertura,,13,2015-12-20,,Potencia,Uruguay Montevideo,1,3,,,,,,,RSSSF,rsssf:uru2016:1586,,
 2015-16-0079,2015/16,Fase final,,1,2016-04-10,,Cerrito,Uruguay Montevideo,0,0,,,,,,,RSSSF,rsssf:uru2016:1619,,
 2015-16-0080,2015/16,Fase final,,1,2016-04-10,,Basáñez,Colón de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru2016:1620,,
@@ -1306,7 +1306,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0078,2017,Apertura,,12,2017-08-13,,La Luz,Potencia,0,1,,,,,,,RSSSF,rsssf:uru2017:1926,,
 2017-0079,2017,Apertura,,12,2017-08-13,,Albion de Montevideo,Los Halcones,3,1,,,,,,,RSSSF,rsssf:uru2017:1928,,
 2017-0080,2017,Apertura,,12,2017-08-13,,Artigas de Montevideo,Colón de Montevideo,1,3,,,,,,,RSSSF,rsssf:uru2017:1930,,
-2017-0081,2017,Apertura,,12,2017-08-13,,Platense de Montevideo,Parque del Plata,,,,,abd,,,,RSSSF,rsssf:uru2017:1933,Nicolás Álvarez 65,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 65' as fence collapsed
+2017-0081,2017,Apertura,,12,2017-08-13,,Platense de Montevideo,Parque del Plata,,,,,abd,,,,RSSSF,rsssf:uru2017:1933,Nicolás Álvarez 65,abandonado ou suspenso; não vale na tabela; abandonado com 1-0 aos 65 min (o alambrado caiu)
 2017-0082,2017,Apertura,,12,2017-08-15,,Huracán Buceo,Rocha FC,2,0,,,,,,,RSSSF,rsssf:uru2017:1936,,
 2017-0083,2017,Apertura,,12,2017-08-15,,Alto Perú,Salus,2,0,,,,,,,RSSSF,rsssf:uru2017:1938,,
 2017-0084,2017,Apertura,,12,2017-08-15,,Basáñez,Uruguay Montevideo,3,0,,,,,,,RSSSF,rsssf:uru2017:1940,,
@@ -1343,7 +1343,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0115,2017,Clausura,A,2,2017-10-14,,Bella Vista,Colón de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2017:2067,,
 2017-0116,2017,Clausura,B,2,2017-10-14,,Huracán Buceo,Platense de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru2017:2069,,
 2017-0117,2017,Clausura,B,2,2017-10-14,,Rocha FC,Basáñez,1,1,,,,,,,RSSSF,rsssf:uru2017:2070,,
-2017-0118,2017,Clausura,A,2,2017-10-15,,Uruguay Montevideo,Albion de Montevideo,,,,,abd,,,,RSSSF,rsssf:uru2017:2072,"Christian Serrón 18; Xavier Páez 9, Leandro Fernández 14",abandonado ou suspenso; não vale na tabela; abandoned at 1-2 in 67'
+2017-0118,2017,Clausura,A,2,2017-10-15,,Uruguay Montevideo,Albion de Montevideo,,,,,abd,,,,RSSSF,rsssf:uru2017:2072,"Christian Serrón 18; Xavier Páez 9, Leandro Fernández 14",abandonado ou suspenso; não vale na tabela; abandonado com 1-2 aos 67 min
 2017-0119,2017,Clausura,A,2,2017-10-15,,Potencia,Artigas de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2017:2074,,
 2017-0120,2017,Clausura,B,2,2017-10-15,,Salus,Alto Perú,1,0,,,,,,,RSSSF,rsssf:uru2017:2076,,
 2017-0121,2017,Clausura,A,2,,,Uruguay Montevideo,Albion de Montevideo,1,3,,,,,,,RSSSF,rsssf:uru2017:2079,"Christian Serrón 18; Xavier Páez 9, Leandro Fernández 14, N.N.",remaining 23'; jogo repetido (o primeiro foi suspenso)
@@ -1388,8 +1388,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0004,2018,Apertura,,1,2018-05-12,,Basáñez,La Luz,0,1,,,,,,,RSSSF,rsssf:uru2018:1614,,
 2018-0005,2018,Apertura,,1,2018-05-13,,Bella Vista,Platense de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru2018:1617,,
 2018-0006,2018,Apertura,,1,2018-05-13,,Artigas de Montevideo,Huracán de Paso de la Arena,0,3,,,,,,,RSSSF,rsssf:uru2018:1619,,
-2018-0007,2018,Apertura,,1,2018-05-13,,Los Halcones,Huracán Buceo,3,0,,,awd,,,,RSSSF,rsssf:uru2018:1621,,decidido fora de campo; awarded 3-0; Huracán Buceo suspended for
-2018-0008,2018,Apertura,,1,2018-05-13,,Salus,Colón de Montevideo,0,2,,,,,,,RSSSF,rsssf:uru2018:1622,,failure to pay fees]
+2018-0007,2018,Apertura,,1,2018-05-13,,Los Halcones,Huracán Buceo,3,0,,,awd,,,,RSSSF,rsssf:uru2018:1621,,decidido fora de campo; placar dado 3-0: o Huracán Buceo estava suspenso por não pagar as taxas
+2018-0008,2018,Apertura,,1,2018-05-13,,Salus,Colón de Montevideo,0,2,,,,,,,RSSSF,rsssf:uru2018:1622,,
 2018-0009,2018,Apertura,,2,2018-05-20,,Uruguay Montevideo,Bella Vista,1,2,,,,,,,RSSSF,rsssf:uru2018:1627,,
 2018-0010,2018,Apertura,,2,2018-05-20,,La Luz,Canadian,1,3,,,,,,,RSSSF,rsssf:uru2018:1629,,
 2018-0011,2018,Apertura,,2,2018-05-20,,Huracán Buceo,Alto Perú,0,1,,,,,,,RSSSF,rsssf:uru2018:1631,,
@@ -1508,7 +1508,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0124,2018,Clausura,,1,2018-09-16,,Rocha FC,Uruguay Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2018:1954,,
 2018-0125,2018,Clausura,,2,2018-09-22,,Huracán de Paso de la Arena,Rocha FC,1,1,,,,,,,RSSSF,rsssf:uru2018:1959,,
 2018-0126,2018,Clausura,,2,2018-09-22,,Basáñez,Uruguay Montevideo,0,3,,,,,,,RSSSF,rsssf:uru2018:1961,,
-2018-0127,2018,Clausura,,2,2018-09-22,,La Luz,Colón de Montevideo,,,,,abd,,,,RSSSF,rsssf:uru2018:1963,"Lucas Suárez Castro 59, Nicolás Correa Bobadilla 88; Lucas Beltrán 43",abandonado ou suspenso; não vale na tabela; abandoned at 2-1 in 89'
+2018-0127,2018,Clausura,,2,2018-09-22,,La Luz,Colón de Montevideo,,,,,abd,,,,RSSSF,rsssf:uru2018:1963,"Lucas Suárez Castro 59, Nicolás Correa Bobadilla 88; Lucas Beltrán 43",abandonado ou suspenso; não vale na tabela; abandonado com 2-1 aos 89 min
 2018-0128,2018,Clausura,,2,2018-09-26,,La Luz,Colón de Montevideo,2,2,,,,,,,RSSSF,rsssf:uru2018:1966,,remaining 1'; jogo repetido (o primeiro foi suspenso)
 2018-0129,2018,Clausura,,2,2018-09-26,,Bella Vista,Huracán Buceo,1,1,,,,,,,RSSSF,rsssf:uru2018:1969,,
 2018-0130,2018,Clausura,,3,2018-10-06,,Huracán Buceo,Huracán de Paso de la Arena,1,0,,,,,,,RSSSF,rsssf:uru2018:1973,,
@@ -1520,7 +1520,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0136,2018,Clausura,,4,2018-10-13,,Colón de Montevideo,Rocha FC,1,1,,,,,,,RSSSF,rsssf:uru2018:1989,,
 2018-0137,2018,Clausura,,4,2018-10-14,,Huracán de Paso de la Arena,La Luz,1,0,,,,,,,RSSSF,rsssf:uru2018:1992,,
 2018-0138,2018,Clausura,,5,2018-10-21,,Bella Vista,Colón de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru2018:1997,,
-2018-0139,2018,Clausura,,5,2018-10-21,,Uruguay Montevideo,Huracán de Paso de la Arena,,,,,abd,,,,RSSSF,rsssf:uru2018:1999,José Ignacio San Martín 31pen,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 73' for security reasons
+2018-0139,2018,Clausura,,5,2018-10-21,,Uruguay Montevideo,Huracán de Paso de la Arena,,,,,abd,,,,RSSSF,rsssf:uru2018:1999,José Ignacio San Martín 31pen,abandonado ou suspenso; não vale na tabela; abandonado com 0-1 aos 73 min por falta de segurança
 2018-0140,2018,Clausura,,5,2018-10-21,,La Luz,Basáñez,0,1,,,,,,,RSSSF,rsssf:uru2018:2001,,
 2018-0141,2018,Clausura,,5,2018-10-21,,Rocha FC,Huracán Buceo,1,1,,,,,,,RSSSF,rsssf:uru2018:2003,,
 2018-0142,2018,Clausura,,5,2018-10-31,,Uruguay Montevideo,Huracán de Paso de la Arena,0,1,,,,,,,RSSSF,rsssf:uru2018:2006,,remaining 17'; jogo repetido (o primeiro foi suspenso)
@@ -1532,10 +1532,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0148,2018,Clausura,,7,2018-11-03,,Basáñez,Huracán Buceo,5,3,,,,,,,RSSSF,rsssf:uru2018:2024,,
 2018-0149,2018,Clausura,,7,2018-11-04,,Bella Vista,Uruguay Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2018:2028,,
 2018-0150,2018,Clausura,,7,2018-11-04,,Huracán de Paso de la Arena,Colón de Montevideo,0,2,,,,,,,RSSSF,rsssf:uru2018:2030,,
-2018-0151,2018,Semifinal,,,2018-11-17,,Bella Vista,Colón de Montevideo,2,4,4,5,,,,,RSSSF,rsssf:uru2018:2080,,"aet, 4-5 pen"
+2018-0151,2018,Semifinal,,,2018-11-17,,Bella Vista,Colón de Montevideo,2,4,4,5,,,,,RSSSF,rsssf:uru2018:2080,,com prorrogação; pênaltis 4-5
 2018-0152,2018,Final,,,2018-11-24,,Bella Vista,Colón de Montevideo,2,2,,,,,,,RSSSF,rsssf:uru2018:2089,,
 2018-0153,2018,Final,,,2018-12-02,,Colón de Montevideo,Bella Vista,1,2,,,,,,,RSSSF,rsssf:uru2018:2093,,
-2018-0154,2018,Desempate da vaga,,,2018-11-10,,Bella Vista,Colón de Montevideo,1,1,4,5,,,,,RSSSF,rsssf:uru2018:2046,,"aet, 4-5 pen"
+2018-0154,2018,Desempate da vaga,,,2018-11-10,,Bella Vista,Colón de Montevideo,1,1,4,5,,,,,RSSSF,rsssf:uru2018:2046,,com prorrogação; pênaltis 4-5
 2019-0001,2019,Apertura,,1,2019-07-06,,Huracán de Paso de la Arena,Artigas de Montevideo,4,1,,,,,,,RSSSF,rsssf:uru2019:1542,,
 2019-0002,2019,Apertura,,1,2019-07-06,,Rocha FC,Los Halcones,5,0,,,,,,,RSSSF,rsssf:uru2019:1545,,
 2019-0003,2019,Apertura,,1,2019-07-06,,Platense de Montevideo,Uruguay Montevideo,2,0,,,,,,,RSSSF,rsssf:uru2019:1547,,
@@ -1585,7 +1585,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0047,2019,Apertura,,6,2019-08-24,,Artigas de Montevideo,Los Halcones,0,5,,,,,,,RSSSF,rsssf:uru2019:1666,,
 2019-0048,2019,Apertura,,6,2019-08-24,,Rocha FC,Basáñez,0,0,,,,,,,RSSSF,rsssf:uru2019:1668,,
 2019-0049,2019,Apertura,,7,2019-08-30,,Huracán de Paso de la Arena,Colón de Montevideo,3,1,,,,,,,RSSSF,rsssf:uru2019:1673,,
-2019-0050,2019,Apertura,,7,2019-08-30,,La Luz,Mar de Fondo,1,1,,,,,,,RSSSF,rsssf:uru2019:1676,,abandoned at 1-1 in 90+3' due to incidents;
+2019-0050,2019,Apertura,,7,2019-08-30,,La Luz,Mar de Fondo,1,1,,,,,,,RSSSF,rsssf:uru2019:1676,,abandonado com 1-1 aos 90+3 min por incidentes; o resultado ficou
 2019-0051,2019,Apertura,,7,2019-08-31,,Huracán Buceo,Artigas de Montevideo,2,0,,,,,,,RSSSF,rsssf:uru2019:1679,,
 2019-0052,2019,Apertura,,7,2019-08-31,,Salus,Platense de Montevideo,0,4,,,,,,,RSSSF,rsssf:uru2019:1681,,
 2019-0053,2019,Apertura,,7,2019-08-31,,Los Halcones,Potencia,1,1,,,,,,,RSSSF,rsssf:uru2019:1683,,
@@ -1704,10 +1704,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0166,2019,Semifinal,,,2020-01-19,,Uruguay Montevideo,Rocha FC,1,1,,,,,,,RSSSF,rsssf:uru2019:2099,,
 2020-0001,2020,Primeira fase,A,1,2020-09-05,,Basáñez,Canadian,4,0,,,,,,,RSSSF,rsssf:uru2020:1685,,
 2020-0002,2020,Primeira fase,A,1,2020-09-05,,Uruguay Montevideo,Miramar Misiones,0,1,,,,,,,RSSSF,rsssf:uru2020:1688,,
-2020-0003,2020,Primeira fase,A,1,2020-09-05,,Oriental de La Paz,Platense de Montevideo,,,,,awd,,,,RSSSF,rsssf:uru2020:1690,Darwin Blanco Zeballos 90+1; Platense fielded ineligible player,pontos para o Oriental de La Paz (decisão fora de campo); placar em campo 0-1; awarded 0-1 win to Oriental; goals stood
+2020-0003,2020,Primeira fase,A,1,2020-09-05,,Oriental de La Paz,Platense de Montevideo,,,,,wo,,,,RSSSF,rsssf:uru2020:1690,Darwin Blanco Zeballos 90+1; Platense fielded ineligible player,pontos para o Oriental de La Paz (decisão fora de campo); placar em campo 0-1; os gols do jogo ficam
 2020-0004,2020,Primeira fase,B,1,2020-09-05,,Huracán de Paso de la Arena,Artigas de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru2020:1692,,
 2020-0005,2020,Primeira fase,B,1,2020-09-05,,Colón de Montevideo,Alto Perú,2,1,,,,,,,RSSSF,rsssf:uru2020:1694,,
-2020-0006,2020,Primeira fase,A,1,2020-09-06,,Los Halcones,Salus,,,,,awd,,,,RSSSF,rsssf:uru2020:1697,"Diego Sosa Roza 19, Gabriel Fernández Sosa 52; Pablo Rodríguez Millacet 3, John Álvarez Irigoitia 56; Halcones fielded ineligible player",pontos para o Salus (decisão fora de campo); placar em campo 2-2; awarded 2-2 win to Salus; goals stood
+2020-0006,2020,Primeira fase,A,1,2020-09-06,,Los Halcones,Salus,,,,,wo,,,,RSSSF,rsssf:uru2020:1697,"Diego Sosa Roza 19, Gabriel Fernández Sosa 52; Pablo Rodríguez Millacet 3, John Álvarez Irigoitia 56; Halcones fielded ineligible player",pontos para o Salus (decisão fora de campo); placar em campo 2-2; os gols do jogo ficam
 2020-0007,2020,Primeira fase,B,1,2020-09-06,,Parque del Plata,La Luz,1,3,,,,,,,RSSSF,rsssf:uru2020:1700,,
 2020-0008,2020,Primeira fase,B,1,2020-09-06,,Bella Vista,Mar de Fondo,2,1,,,,,,,RSSSF,rsssf:uru2020:1703,,
 2020-0009,2020,Primeira fase,A,2,2020-09-11,,Basáñez,Potencia,1,0,,,,,,,RSSSF,rsssf:uru2020:1709,,
@@ -1764,10 +1764,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0060,2020,Primeira fase,A,8,2020-10-21,,Miramar Misiones,Basáñez,1,2,,,,,,,RSSSF,rsssf:uru2020:1851,,
 2020-0061,2020,Primeira fase,B,8,2020-10-21,,Huracán Buceo,Colón de Montevideo,0,2,,,,,,,RSSSF,rsssf:uru2020:1854,,
 2020-0062,2020,Primeira fase,B,8,2020-10-21,,Huracán de Paso de la Arena,Parque del Plata,1,0,,,,,,,RSSSF,rsssf:uru2020:1856,,
-2020-0063,2020,Primeira fase,B,8,2020-10-21,,Alto Perú,Mar de Fondo,,,,,awd,,,,RSSSF,rsssf:uru2020:1858,"Marcos Viera Michelena 15, 36; Alan Olivera Ferreira 47, 56, Exequiel Méndez Silveira 67og; Mar de Fondo fielded ineligible player",pontos para o Alto Perú (decisão fora de campo); placar em campo 2-3; awarded 2-3 win to Alto Perú; goals stood
+2020-0063,2020,Primeira fase,B,8,2020-10-21,,Alto Perú,Mar de Fondo,,,,,wo,,,,RSSSF,rsssf:uru2020:1858,"Marcos Viera Michelena 15, 36; Alan Olivera Ferreira 47, 56, Exequiel Méndez Silveira 67og; Mar de Fondo fielded ineligible player",pontos para o Alto Perú (decisão fora de campo); placar em campo 2-3; os gols do jogo ficam
 2020-0064,2020,Primeira fase,B,8,2020-10-21,,Artigas de Montevideo,Bella Vista,0,1,,,,,,,RSSSF,rsssf:uru2020:1861,,
 2020-0065,2020,Primeira fase,A,9,2020-10-24,,Oriental de La Paz,Miramar Misiones,3,4,,,,,,,RSSSF,rsssf:uru2020:1867,,
-2020-0066,2020,Primeira fase,A,9,2020-10-24,,Basáñez,Platense de Montevideo,,,,,awd,,,,RSSSF,rsssf:uru2020:1871,"Diego Rey Caballero 49, Matías Ocampo Verdes 57, Álvaro Aschieri San Torcuato 64; Marcos Gómez Baute 29, Esteban Fernández Barceló 78, Jhonatan González Silva 83; Platense fielded ineligible player",pontos para o Basáñez (decisão fora de campo); placar em campo 3-3; awarded 3-3 win to Basáñez; goals stood
+2020-0066,2020,Primeira fase,A,9,2020-10-24,,Basáñez,Platense de Montevideo,,,,,wo,,,,RSSSF,rsssf:uru2020:1871,"Diego Rey Caballero 49, Matías Ocampo Verdes 57, Álvaro Aschieri San Torcuato 64; Marcos Gómez Baute 29, Esteban Fernández Barceló 78, Jhonatan González Silva 83; Platense fielded ineligible player",pontos para o Basáñez (decisão fora de campo); placar em campo 3-3; os gols do jogo ficam
 2020-0067,2020,Primeira fase,B,9,2020-10-24,,Huracán Buceo,Alto Perú,3,0,,,,,,,RSSSF,rsssf:uru2020:1876,,
 2020-0068,2020,Primeira fase,B,9,2020-10-31,,Parque del Plata,Artigas de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2020:1880,,
 2020-0069,2020,Primeira fase,A,9,2020-11-01,,Los Halcones,Uruguay Montevideo,1,4,,,,,,,RSSSF,rsssf:uru2020:1883,,
@@ -1778,16 +1778,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0074,2020,Quartas de final,,,2020-11-30,,Huracán de Paso de la Arena,Miramar Misiones,1,1,,,,,,,RSSSF,rsssf:uru2020:1932,,
 2020-0075,2020,Quartas de final,,,2020-11-30,,Uruguay Montevideo,Bella Vista,2,0,,,,,,,RSSSF,rsssf:uru2020:1934,,
 2020-0076,2020,Quartas de final,,,2020-11-30,,Potencia,La Luz,0,0,,,,,,,RSSSF,rsssf:uru2020:1936,,
-2020-0077,2020,Quartas de final,,,2020-12-02,,Basáñez,Colón de Montevideo,0,0,2,4,,,,,RSSSF,rsssf:uru2020:1939,,"aet, 2-4 pen"
+2020-0077,2020,Quartas de final,,,2020-12-02,,Basáñez,Colón de Montevideo,0,0,2,4,,,,,RSSSF,rsssf:uru2020:1939,,com prorrogação; pênaltis 2-4
 2020-0078,2020,Quartas de final,,,2020-12-02,,Miramar Misiones,Huracán de Paso de la Arena,1,2,,,,,,,RSSSF,rsssf:uru2020:1940,,
 2020-0079,2020,Quartas de final,,,2020-12-02,,Bella Vista,Uruguay Montevideo,0,1,,,,,,,RSSSF,rsssf:uru2020:1943,,
 2020-0080,2020,Quartas de final,,,2020-12-02,,La Luz,Potencia,2,0,,,,,,,RSSSF,rsssf:uru2020:1945,,
 2020-0081,2020,Semifinal,,,2020-12-05,,Uruguay Montevideo,La Luz,0,0,,,,,,,RSSSF,rsssf:uru2020:1951,,
 2020-0082,2020,Semifinal,,,2020-12-05,,Colón de Montevideo,Huracán de Paso de la Arena,2,1,,,,,,,RSSSF,rsssf:uru2020:1952,,
-2020-0083,2020,Semifinal,,,2020-12-09,,La Luz,Uruguay Montevideo,3,3,4,5,,,,,RSSSF,rsssf:uru2020:1956,,"aet, 4-5 pen"
+2020-0083,2020,Semifinal,,,2020-12-09,,La Luz,Uruguay Montevideo,3,3,4,5,,,,,RSSSF,rsssf:uru2020:1956,,com prorrogação; pênaltis 4-5
 2020-0084,2020,Semifinal,,,2020-12-09,,Huracán de Paso de la Arena,Colón de Montevideo,1,2,,,,,,,RSSSF,rsssf:uru2020:1960,,
 2020-0085,2020,Final,,,2020-12-12,,Colón de Montevideo,Uruguay Montevideo,1,1,,,,,,,RSSSF,rsssf:uru2020:1967,,
-2020-0086,2020,Final,,,2020-12-15,,Uruguay Montevideo,Colón de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru2020:1971,,aet
+2020-0086,2020,Final,,,2020-12-15,,Uruguay Montevideo,Colón de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru2020:1971,,com prorrogação
 2021-0001,2021,Primeira fase,A,1,2021-09-07,,Huracán de Paso de la Arena,Mar de Fondo,3,1,,,,,,,RSSSF,rsssf:uru2021:1395,,
 2021-0002,2021,Primeira fase,A,1,2021-09-07,,Paysandú FC,Los Halcones,0,0,,,,,,,RSSSF,rsssf:uru2021:1398,,
 2021-0003,2021,Primeira fase,A,1,2021-09-07,,Alto Perú,Huracán Buceo,1,1,,,,,,,RSSSF,rsssf:uru2021:1399,,
@@ -2027,12 +2027,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0108,2022,Primeira fase,B,9,2022-07-27,,Huracán Buceo,Basáñez,1,2,,,,,,,RSSSF,rsssf:uru2022:2087,,
 2022-0109,2022,Primeira fase,B,9,2022-07-27,,Deportivo Colonia,Oriental de La Paz,1,1,,,,,,,RSSSF,rsssf:uru2022:2089,,
 2022-0110,2022,Primeira fase,B,9,2022-07-28,,Platense de Montevideo,Parque del Plata,1,1,,,,,,,RSSSF,rsssf:uru2022:2092,,
-2022-0111,2022,Primeira fase,B,9,2022-07-28,,Artigas de Montevideo,Canadian,,,,,awd,,,,RSSSF,rsssf:uru2022:2094,,pontos para o Canadian (decisão fora de campo); placar em campo 0-0; win awarded to Canadian; goal records unchanged
+2022-0111,2022,Primeira fase,B,9,2022-07-28,,Artigas de Montevideo,Canadian,,,,,wo,,,,RSSSF,rsssf:uru2022:2094,,pontos para o Canadian (decisão fora de campo); placar em campo 0-0; os gols do jogo ficam
 2022-0112,2022,Primeira fase,B,10,2022-07-30,,Potencia,Deportivo Colonia,3,2,,,,,,,RSSSF,rsssf:uru2022:2099,,
 2022-0113,2022,Primeira fase,B,10,2022-07-30,,Oriental de La Paz,Platense de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru2022:2102,,
 2022-0114,2022,Primeira fase,B,10,2022-07-31,,Canadian,Alto Perú,5,1,,,,,,,RSSSF,rsssf:uru2022:2106,,
 2022-0115,2022,Primeira fase,B,10,2022-07-31,,Basáñez,Parque del Plata,3,0,,,,,,,RSSSF,rsssf:uru2022:2110,,
-2022-0116,2022,Primeira fase,B,10,2022-07-31,,Huracán Buceo,Artigas de Montevideo,,,,,awd,,,,RSSSF,rsssf:uru2022:2112,"Facundo Pérez Rodríguez 81, Gianni Badell Grana 82; Rodrigo Nahuel Bardesio Souza 33, 37, Rafael Melo Chauvié 34",pontos para o Huracán Buceo (decisão fora de campo); placar em campo 2-3; win awarded to Huracán Buceo; goal records unchanged
+2022-0116,2022,Primeira fase,B,10,2022-07-31,,Huracán Buceo,Artigas de Montevideo,,,,,wo,,,,RSSSF,rsssf:uru2022:2112,"Facundo Pérez Rodríguez 81, Gianni Badell Grana 82; Rodrigo Nahuel Bardesio Souza 33, 37, Rafael Melo Chauvié 34",pontos para o Huracán Buceo (decisão fora de campo); placar em campo 2-3; os gols do jogo ficam
 2022-0117,2022,Primeira fase,B,11,2022-08-05,,Artigas de Montevideo,Basáñez,1,0,,,,,,,RSSSF,rsssf:uru2022:2119,,
 2022-0118,2022,Primeira fase,B,11,2022-08-06,,Platense de Montevideo,Potencia,0,3,,,,,,,RSSSF,rsssf:uru2022:2122,,
 2022-0119,2022,Primeira fase,B,11,2022-08-06,,Alto Perú,Huracán Buceo,1,1,,,,,,,RSSSF,rsssf:uru2022:2124,,
@@ -2072,7 +2072,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0153,2022,Segunda fase,,7,2022-10-01,,Deportivo Colonia,Villa Teresa,1,0,,,,,,,RSSSF,rsssf:uru2022:2270,,
 2022-0154,2022,Segunda fase,,7,2022-10-01,,Bella Vista,Tacuarembó,1,1,,,,,,,RSSSF,rsssf:uru2022:2272,,
 2022-0155,2022,Segunda fase,,7,2022-10-01,,Durazno FC,Oriental de La Paz,1,1,,,,,,,RSSSF,rsssf:uru2022:2274,,
-2022-0156,2022,Segunda fase,,7,2022-10-02,,Canadian,Mar de Fondo,,,,,awd,,,,RSSSF,rsssf:uru2022:2277,Lionel Andrés Silva Avelino 86; Matías Silveira Duhart 5,pontos para o Mar de Fondo (decisão fora de campo); placar em campo 1-1; win awarded to Mar de Fondo; goal records unchanged
+2022-0156,2022,Segunda fase,,7,2022-10-02,,Canadian,Mar de Fondo,,,,,wo,,,,RSSSF,rsssf:uru2022:2277,Lionel Andrés Silva Avelino 86; Matías Silveira Duhart 5,pontos para o Mar de Fondo (decisão fora de campo); placar em campo 1-1; os gols do jogo ficam
 2022-0157,2022,Segunda fase,,8,2022-10-08,,Deportivo Colonia,Durazno FC,0,0,,,,,,,RSSSF,rsssf:uru2022:2282,,
 2022-0158,2022,Segunda fase,,8,2022-10-08,,Potencia,Tacuarembó,1,2,,,,,,,RSSSF,rsssf:uru2022:2283,,
 2022-0159,2022,Segunda fase,,8,2022-10-09,,Villa Teresa,Colón de Montevideo,2,2,,,,,,,RSSSF,rsssf:uru2022:2286,,
@@ -2122,8 +2122,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0037,2023,Primeira fase,B,3,2023-06-24,,Villa Española,Salto FC,1,1,,,,,,,RSSSF,rsssf:uru2023:2082,,
 2023-0038,2023,Primeira fase,B,3,2023-06-25,,Deportivo Italiano de Montevideo,Parque del Plata,2,1,,,,,,,RSSSF,rsssf:uru2023:2085,,
 2023-0039,2023,Primeira fase,B,3,2023-06-25,,Villa Teresa,Cooper,0,3,,,,,,,RSSSF,rsssf:uru2023:2087,,
-2023-0040,2023,Primeira fase,B,4,2023-07-01,,Cooper,Villa Española,,,,,abd,,,,RSSSF,rsssf:uru2023:2092,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 68' due to insufficient
-2023-0041,2023,Primeira fase,B,4,2023-07-01,,Deportivo Italiano de Montevideo,Villa Teresa,2,1,,,,,,,RSSSF,rsssf:uru2023:2093,,security]
+2023-0040,2023,Primeira fase,B,4,2023-07-01,,Cooper,Villa Española,,,,,abd,,,,RSSSF,rsssf:uru2023:2092,,abandonado ou suspenso; não vale na tabela; abandonado com 0-0 aos 68 min por falta de segurança
+2023-0041,2023,Primeira fase,B,4,2023-07-01,,Deportivo Italiano de Montevideo,Villa Teresa,2,1,,,,,,,RSSSF,rsssf:uru2023:2093,,
 2023-0042,2023,Primeira fase,B,4,2023-07-02,,Parque del Plata,Salto FC,1,2,,,,,,,RSSSF,rsssf:uru2023:2096,,
 2023-0043,2023,Primeira fase,B,4,2023-07-19,,Cooper,Villa Española,1,1,,,,,,,RSSSF,rsssf:uru2023:2099,,jogo repetido (o primeiro foi suspenso)
 2023-0044,2023,Primeira fase,B,5,2023-07-08,,Villa Española,Villa Teresa,0,0,,,,,,,RSSSF,rsssf:uru2023:2104,,
@@ -2259,7 +2259,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0008,2024,Primeira fase,E,1,2024-06-22,,Durazno FC,Huracán de Paso de la Arena,4,2,,,,,,,RSSSF,rsssf:uru2024:1909,,
 2024-0009,2024,Primeira fase,E,1,2024-06-22,,Rocha FC,Deportivo Colonia,0,0,,,,,,,RSSSF,rsssf:uru2024:1912,,
 2024-0010,2024,Primeira fase,A,1,2024-06-23,,Paysandú FC,Terremoto,2,2,,,,,,,RSSSF,rsssf:uru2024:1914,,
-2024-0011,2024,Primeira fase,C,1,2024-06-23,,Alto Perú,Deportivo Italiano de Montevideo,,,,,awd,,,,RSSSF,rsssf:uru2024:1916,"Maximiliano Víquez Acosta 10,           due to ineligible player Italiano",pontos para o Alto Perú (decisão fora de campo); placar em campo 0-2; awarded win to Alto Perú (goal records unchanged)
+2024-0011,2024,Primeira fase,C,1,2024-06-23,,Alto Perú,Deportivo Italiano de Montevideo,,,,,wo,,,,RSSSF,rsssf:uru2024:1916,"Maximiliano Víquez Acosta 10,           due to ineligible player Italiano",pontos para o Alto Perú (decisão fora de campo); placar em campo 0-2; os gols do jogo ficam
 2024-0012,2024,Primeira fase,D,1,2024-06-23,,Salto FC,Villa Teresa,1,1,,,,,,,RSSSF,rsssf:uru2024:1919,,
 2024-0013,2024,Primeira fase,E,1,2024-06-24,,Potencia,Los Halcones,2,2,,,,,,,RSSSF,rsssf:uru2024:1922,,
 2024-0014,2024,Primeira fase,A,2,2024-07-06,,Terremoto,Bella Vista,3,4,,,,,,,RSSSF,rsssf:uru2024:1928,,
@@ -2325,7 +2325,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0074,2024,Primeira fase,E,6,2024-08-03,,Huracán de Paso de la Arena,Durazno FC,0,3,,,,,,,RSSSF,rsssf:uru2024:2071,,
 2024-0075,2024,Primeira fase,E,6,2024-08-03,,Los Halcones,Potencia,0,2,,,,,,,RSSSF,rsssf:uru2024:2074,,
 2024-0076,2024,Primeira fase,,6,2024-08-04,,Villa Española,Central Español,1,1,,,,,,,RSSSF,rsssf:uru2024:2077,,inter-group A-B
-2024-0077,2024,Primeira fase,E,6,2024-08-04,,Deportivo Colonia,Rocha FC,3,0,,,,,,,RSSSF,rsssf:uru2024:2079,,award of win to Rocha revoked
+2024-0077,2024,Primeira fase,E,6,2024-08-04,,Deportivo Colonia,Rocha FC,3,0,,,,,,,RSSSF,rsssf:uru2024:2079,,a vitória dada ao Rocha foi revogada
 2024-0078,2024,Primeira fase,B,6,2024-08-05,,Parque del Plata,Salus,0,0,,,,,,,RSSSF,rsssf:uru2024:2082,,
 2024-0079,2024,Primeira fase,A,7,2024-08-10,,Bella Vista,Terremoto,1,0,,,,,,,RSSSF,rsssf:uru2024:2086,,
 2024-0080,2024,Primeira fase,A,7,2024-08-10,,Bella Italia,Central Español,1,1,,,,,,,RSSSF,rsssf:uru2024:2088,,
@@ -2379,9 +2379,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0128,2024,Primeira fase,,10,2024-09-08,,Mar de Fondo,Deportivo Italiano de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru2024:2202,,inter-group C-D
 2024-0129,2024,Primeira fase,D,10,2024-09-08,,Villa Teresa,Canadian,3,0,,,,,,,RSSSF,rsssf:uru2024:2205,,
 2024-0130,2024,Primeira fase,E,10,2024-09-08,,Huracán de Paso de la Arena,Potencia,1,0,,,,,,,RSSSF,rsssf:uru2024:2208,,
-2024-0131,2024,Apertura: Semifinal,,,2024-09-30,,Villa Española,Villa Teresa,0,0,3,2,,,,,RSSSF,rsssf:uru2024:2267,,3-2 pen (no extra time played)
+2024-0131,2024,Apertura: Semifinal,,,2024-09-30,,Villa Española,Villa Teresa,0,0,3,2,,,,,RSSSF,rsssf:uru2024:2267,,pênaltis 3-2 (sem prorrogação)
 2024-0132,2024,Apertura: Semifinal,,,2024-09-30,,Deportivo Colonia,Frontera Rivera,1,0,,,,,,,RSSSF,rsssf:uru2024:2269,,
-2024-0133,2024,Apertura: Final,,,2024-10-06,,Villa Española,Deportivo Colonia,2,2,5,4,,,,,RSSSF,rsssf:uru2024:2275,,"aet, 5-4 pen"
+2024-0133,2024,Apertura: Final,,,2024-10-06,,Villa Española,Deportivo Colonia,2,2,5,4,,,,,RSSSF,rsssf:uru2024:2275,,com prorrogação; pênaltis 5-4
 2024-0134,2024,Clausura,B,1,2024-10-12,,Bella Vista,Basáñez,1,0,,,,,,,RSSSF,rsssf:uru2024:2308,,
 2024-0135,2024,Clausura,B,1,2024-10-12,,Bella Italia,Villa Española,1,1,,,,,,,RSSSF,rsssf:uru2024:2310,,
 2024-0136,2024,Clausura,B,1,2024-10-12,,Durazno FC,Lito,1,0,,,,,,,RSSSF,rsssf:uru2024:2312,,
@@ -2405,15 +2405,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0154,2024,Clausura,B,4,2024-11-09,,Villa Española,Basáñez,0,1,,,,,,,RSSSF,rsssf:uru2024:2364,,
 2024-0155,2024,Clausura,A,4,2024-11-09,,Mar de Fondo,Frontera Rivera,0,0,,,,,,,RSSSF,rsssf:uru2024:2366,,
 2024-0156,2024,Clausura,A,4,2024-11-09,,Deportivo Colonia,Villa Teresa,1,1,,,,,,,RSSSF,rsssf:uru2024:2367,,
-2024-0157,2024,Clausura,A,4,2024-11-10,,Central Español,Artigas de Montevideo,,,,,awd,,,,RSSSF,rsssf:uru2024:2370,"Raúl Andrés Tarragona Lemos 16; Kevin Nahuel Rivero Cardozo 27, Ánderson Matheos Cuello Rodríguez 66",pontos para o Central Español (decisão fora de campo); placar em campo 1-2; awarded win to Central Español (goal records unchanged)
+2024-0157,2024,Clausura,A,4,2024-11-10,,Central Español,Artigas de Montevideo,,,,,wo,,,,RSSSF,rsssf:uru2024:2370,"Raúl Andrés Tarragona Lemos 16; Kevin Nahuel Rivero Cardozo 27, Ánderson Matheos Cuello Rodríguez 66",pontos para o Central Español (decisão fora de campo); placar em campo 1-2; os gols do jogo ficam
 2024-0158,2024,Clausura,B,5,2024-11-17,,Bella Italia,Bella Vista,0,0,,,,,,,RSSSF,rsssf:uru2024:2375,,
 2024-0159,2024,Clausura,B,5,2024-11-17,,Lito,Basáñez,1,1,,,,,,,RSSSF,rsssf:uru2024:2376,,
 2024-0160,2024,Clausura,B,5,2024-11-17,,Durazno FC,Villa Española,1,0,,,,,,,RSSSF,rsssf:uru2024:2378,,
 2024-0161,2024,Clausura,A,5,2024-11-17,,Villa Teresa,Mar de Fondo,2,3,,,,,,,RSSSF,rsssf:uru2024:2380,,
 2024-0162,2024,Clausura,A,5,2024-11-17,,Frontera Rivera,Artigas de Montevideo,0,1,,,,,,,RSSSF,rsssf:uru2024:2383,,
 2024-0163,2024,Clausura,A,5,2024-11-17,,Deportivo Colonia,Central Español,0,2,,,,,,,RSSSF,rsssf:uru2024:2385,,
-2024-0164,2024,Clausura: Final,,,2024-12-26,,Central Español,Bella Vista,2,1,,,,,,,RSSSF,rsssf:uru2024:2413,,aet
-2024-0165,2024,Desempate do acesso,,,2024-12-30,,Villa Española,Central Español,0,0,4,5,,,,,RSSSF,rsssf:uru2024:2424,,"aet, 4-5 pen"
+2024-0164,2024,Clausura: Final,,,2024-12-26,,Central Español,Bella Vista,2,1,,,,,,,RSSSF,rsssf:uru2024:2413,,com prorrogação
+2024-0165,2024,Desempate do acesso,,,2024-12-30,,Villa Española,Central Español,0,0,4,5,,,,,RSSSF,rsssf:uru2024:2424,,com prorrogação; pênaltis 4-5
 2024-0166,2024,Desempate do título,,,2024-12-22,,Artigas de Montevideo,Central Español,1,0,,,,,,,RSSSF,rsssf:uru2024:2465,,
 2025-0001,2025,Primeira fase,A,1,2025-05-31,,Huracán Buceo,Terremoto,2,0,,,,,,,RSSSF,rsssf:uru2025:1877,,
 2025-0002,2025,Primeira fase,A,1,2025-06-01,,Durazno FC,Deutscher FK,4,1,,,,,,,RSSSF,rsssf:uru2025:1880,,
@@ -2435,8 +2435,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0018,2025,Primeira fase,B,2,2025-06-07,,Lito,Villa Española,0,0,,,,,,,RSSSF,rsssf:uru2025:1934,,
 2025-0019,2025,Primeira fase,B,2,2025-06-07,,Rocha FC,Platense de Montevideo,3,4,,,,,,,RSSSF,rsssf:uru2025:1935,,
 2025-0020,2025,Primeira fase,B,2,2025-06-08,,Paysandú FC,Canadian,1,0,,,,,,,RSSSF,rsssf:uru2025:1939,,
-2025-0021,2025,Primeira fase,C,2,2025-06-08,,Sud América,Alto Perú,,,,,awd,,,,RSSSF,rsssf:uru2025:1943,,"pontos para o Sud América (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Sud América; originally 0-0,"
-2025-0022,2025,Primeira fase,C,2,2025-06-08,,Frontera Rivera,Basáñez,3,1,,,,,,,RSSSF,rsssf:uru2025:1944,,Alto Perú fielded ineligible player]
+2025-0021,2025,Primeira fase,C,2,2025-06-08,,Sud América,Alto Perú,,,,,wo,,,,RSSSF,rsssf:uru2025:1943,,pontos para o Sud América (decisão fora de campo); placar em campo 0-0; o Alto Perú escalou jogador irregular
+2025-0022,2025,Primeira fase,C,2,2025-06-08,,Frontera Rivera,Basáñez,3,1,,,,,,,RSSSF,rsssf:uru2025:1944,,
 2025-0023,2025,Primeira fase,C,2,2025-06-08,,Deportivo Colonia,Deportivo Italiano de Montevideo,0,0,,,,,,,RSSSF,rsssf:uru2025:1946,,
 2025-0024,2025,Primeira fase,C,2,2025-06-08,,Los Halcones,Cooper,0,1,,,,,,,RSSSF,rsssf:uru2025:1947,,
 2025-0025,2025,Primeira fase,A,3,2025-06-14,,Potencia,Durazno FC,1,3,,,,,,,RSSSF,rsssf:uru2025:1954,,
@@ -2521,11 +2521,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0104,2025,Primeira fase,B,9,2025-07-27,,Lito,Canadian,1,0,,,,,,,RSSSF,rsssf:uru2025:2234,,
 2025-0105,2025,Primeira fase,C,9,2025-07-27,,Sud América,Frontera Rivera,0,2,,,,,,,RSSSF,rsssf:uru2025:2238,,
 2025-0106,2025,Primeira fase,C,9,2025-07-27,,Los Halcones,Basáñez,1,2,,,,,,,RSSSF,rsssf:uru2025:2240,,
-2025-0107,2025,Primeira fase,C,9,2025-07-27,,Deportivo Colonia,Alto Perú,3,0,,,awd,,,,RSSSF,rsssf:uru2025:2243,,decidido fora de campo; awarded 3-0; Alto Perú showed with 2 players
+2025-0107,2025,Primeira fase,C,9,2025-07-27,,Deportivo Colonia,Alto Perú,3,0,,,awd,,,,RSSSF,rsssf:uru2025:2243,,decidido fora de campo; placar dado 3-0: o Alto Perú se apresentou com 2 jogadores
 2025-0108,2025,Primeira fase,C,9,2025-07-27,,Huracán de Paso de la Arena,Deportivo Italiano de Montevideo,0,1,,,,,,,RSSSF,rsssf:uru2025:2244,,
 2025-0109,2025,Apertura: Semifinal,,,2025-08-03,,Paysandú FC,Bella Vista,2,0,,,,,,,RSSSF,rsssf:uru2025:2298,,
 2025-0110,2025,Apertura: Semifinal,,,2025-08-03,,Deportivo Italiano de Montevideo,Durazno FC,0,1,,,,,,,RSSSF,rsssf:uru2025:2300,,
-2025-0111,2025,Apertura: Final,,,2025-08-10,,Paysandú FC,Durazno FC,1,1,4,1,,,,,RSSSF,rsssf:uru2025:2306,,4-1 pen
+2025-0111,2025,Apertura: Final,,,2025-08-10,,Paysandú FC,Durazno FC,1,1,4,1,,,,,RSSSF,rsssf:uru2025:2306,,pênaltis 4-1
 2025-0112,2025,Clausura,A,1,2025-08-16,,Huracán de Paso de la Arena,Deportivo Italiano de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru2025:2340,,
 2025-0113,2025,Clausura,B,1,2025-08-16,,Huracán Buceo,Durazno FC,2,1,,,,,,,RSSSF,rsssf:uru2025:2342,,
 2025-0114,2025,Clausura,A,1,2025-08-17,,Villa Teresa,Bella Vista,2,0,,,,,,,RSSSF,rsssf:uru2025:2346,,
@@ -2569,279 +2569,287 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0152,2025,Clausura,B,7,2025-09-28,,Terremoto,Durazno FC,1,0,,,,,,,RSSSF,rsssf:uru2025:2458,,
 2025-0153,2025,Clausura,B,7,2025-09-28,,Deutscher FK,Frontera Rivera,1,1,,,,,,,RSSSF,rsssf:uru2025:2460,,
 2025-0154,2025,Clausura: Final,,,2025-10-05,,Paysandú FC,Huracán de Paso de la Arena,5,0,,,,,,,RSSSF,rsssf:uru2025:2489,,
-2026-0001,2026,Primeira fase,A,1,2026-05-02,,Deportivo Italiano de Montevideo,Deutscher FK,0,1,,,,,,,RSSSF,rsssf:uru2026:1909,,
-2026-0002,2026,Primeira fase,A,1,2026-05-02,,Alto Perú,Cooper,,,,,awd,,,,RSSSF,rsssf:uru2026:1911,,pontos para o Alto Perú (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Alto Perú; Cooper
-2026-0003,2026,Primeira fase,A,1,2026-05-02,,Rocha FC,Frontera Rivera,1,0,,,,,,,RSSSF,rsssf:uru2026:1912,,failed to pay fees]
-2026-0004,2026,Primeira fase,A,1,2026-05-02,,Bella Vista,Los Halcones,,,,,awd,,,,RSSSF,rsssf:uru2026:1914,,"pontos para o Los Halcones (decisão fora de campo); placar em campo 3-0; awarded win to Halcones (goal records unchanged) Elián Osvaldo Peralta Villamayor 8,     because Bella Vista used suspended technical director"
-2026-0005,2026,Primeira fase,A,1,2026-05-07,,Rampla Juniors,Mar de Fondo,3,0,,,,,,,RSSSF,rsssf:uru2026:1918,,
-2026-0006,2026,Primeira fase,B,1,2026-05-02,,Potencia,Salus,0,3,,,,,,,RSSSF,rsssf:uru2026:1923,,
-2026-0007,2026,Primeira fase,B,1,2026-05-02,,Durazno FC,Parque del Plata,2,1,,,,,,,RSSSF,rsssf:uru2026:1925,,
-2026-0008,2026,Primeira fase,B,1,2026-05-02,,Basáñez,Artigas de Montevideo,1,5,,,,,,,RSSSF,rsssf:uru2026:1927,,
-2026-0009,2026,Primeira fase,B,1,2026-05-03,,Canadian,Deportivo LSM,0,1,,,,,,,RSSSF,rsssf:uru2026:1932,,
-2026-0010,2026,Primeira fase,B,1,2026-05-03,,Lito,Platense de Montevideo,3,1,,,,,,,RSSSF,rsssf:uru2026:1934,,
-2026-0011,2026,Primeira fase,C,1,2026-05-02,,Bella Italia,Salto FC,3,0,,,,,,,RSSSF,rsssf:uru2026:1939,,
-2026-0012,2026,Primeira fase,C,1,2026-05-02,,Deportivo Colonia,Sud América,2,1,,,,,,,RSSSF,rsssf:uru2026:1942,,
-2026-0013,2026,Primeira fase,C,1,2026-05-03,,Villa Española,Terremoto,0,1,,,,,,,RSSSF,rsssf:uru2026:1945,,
-2026-0014,2026,Primeira fase,C,1,2026-05-05,,Villa Teresa,Huracán Buceo,0,1,,,,,,,RSSSF,rsssf:uru2026:1948,,
-2026-0015,2026,Primeira fase,A,2,2026-05-10,,Los Halcones,Rocha FC,1,5,,,,,,,RSSSF,rsssf:uru2026:1954,,
-2026-0016,2026,Primeira fase,A,2,2026-05-10,,Bella Vista,Alto Perú,3,0,,,,,,,RSSSF,rsssf:uru2026:1958,,
-2026-0017,2026,Primeira fase,A,2,2026-05-10,,Frontera Rivera,Rampla Juniors,0,4,,,,,,,RSSSF,rsssf:uru2026:1961,,
-2026-0018,2026,Primeira fase,A,2,2026-05-10,,Mar de Fondo,Deutscher FK,2,3,,,,,,,RSSSF,rsssf:uru2026:1964,,
-2026-0019,2026,Primeira fase,A,2,2026-05-10,,Cooper,Deportivo Italiano de Montevideo,,,,,awd,,,,RSSSF,rsssf:uru2026:1968,,pontos para o Deportivo Italiano de Montevideo (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Italiano
-2026-0020,2026,Primeira fase,B,2,2026-05-09,,Lito,Basáñez,3,0,,,,,,,RSSSF,rsssf:uru2026:1971,,
-2026-0021,2026,Primeira fase,B,2,2026-05-10,,Artigas de Montevideo,Potencia,1,0,,,,,,,RSSSF,rsssf:uru2026:1975,,
-2026-0022,2026,Primeira fase,B,2,2026-05-10,,Platense de Montevideo,Canadian,3,1,,,,,,,RSSSF,rsssf:uru2026:1977,,
-2026-0023,2026,Primeira fase,B,2,2026-05-10,,Parque del Plata,Salus,0,0,,,,,,,RSSSF,rsssf:uru2026:1980,,
-2026-0024,2026,Primeira fase,B,2,2026-05-12,,Deportivo LSM,Durazno FC,1,0,,,,,,,RSSSF,rsssf:uru2026:1982,,
-2026-0025,2026,Primeira fase,C,2,2026-05-09,,Sud América,Villa Española,2,0,,,,,,,RSSSF,rsssf:uru2026:1986,,
-2026-0026,2026,Primeira fase,C,2,2026-05-09,,Salto FC,Villa Teresa,1,0,,,,,,,RSSSF,rsssf:uru2026:1988,,
-2026-0027,2026,Primeira fase,C,2,2026-05-09,,Terremoto,Deportivo Colonia,1,1,,,,,,,RSSSF,rsssf:uru2026:1990,,
-2026-0028,2026,Primeira fase,C,2,2026-05-10,,Bella Italia,Los Gorriones,0,1,,,,,,,RSSSF,rsssf:uru2026:1993,,
-2026-0029,2026,Primeira fase,A,3,2026-05-15,,Mar de Fondo,Frontera Rivera,4,2,,,,,,,RSSSF,rsssf:uru2026:2000,,
-2026-0030,2026,Primeira fase,A,3,2026-05-16,,Alto Perú,Rocha FC,0,1,,,,,,,RSSSF,rsssf:uru2026:2004,,
-2026-0031,2026,Primeira fase,A,3,2026-05-16,,Rampla Juniors,Los Halcones,3,2,,,,,,,RSSSF,rsssf:uru2026:2006,,
-2026-0032,2026,Primeira fase,A,3,2026-05-17,,Deportivo Italiano de Montevideo,Bella Vista,1,4,,,,,,,RSSSF,rsssf:uru2026:2010,,
-2026-0033,2026,Primeira fase,A,3,2026-05-17,,Deutscher FK,Cooper,,,,,awd,,,,RSSSF,rsssf:uru2026:2013,,pontos para o Deutscher FK (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Deutscher FK
-2026-0034,2026,Primeira fase,B,3,2026-05-16,,Potencia,Lito,1,3,,,,,,,RSSSF,rsssf:uru2026:2016,,
-2026-0035,2026,Primeira fase,B,3,2026-05-16,,Salus,Artigas de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2019,,
-2026-0036,2026,Primeira fase,B,3,2026-05-16,,Parque del Plata,Deportivo LSM,0,0,,,,,,,RSSSF,rsssf:uru2026:2021,,
-2026-0037,2026,Primeira fase,B,3,2026-05-16,,Basáñez,Canadian,2,1,,,,,,,RSSSF,rsssf:uru2026:2022,,
-2026-0038,2026,Primeira fase,B,3,2026-05-19,,Durazno FC,Platense de Montevideo,0,1,,,,,,,RSSSF,rsssf:uru2026:2025,,
-2026-0039,2026,Primeira fase,C,3,2026-05-16,,Salto FC,Terremoto,1,1,,,,,,,RSSSF,rsssf:uru2026:2029,,
-2026-0040,2026,Primeira fase,C,3,2026-05-16,,Huracán Buceo,Bella Italia,0,0,,,,,,,RSSSF,rsssf:uru2026:2031,,
-2026-0041,2026,Primeira fase,C,3,2026-05-17,,Deportivo Colonia,Sud América,0,1,,,,,,,RSSSF,rsssf:uru2026:2033,,
-2026-0042,2026,Primeira fase,C,3,2026-05-17,,Los Gorriones,Villa Española,1,0,,,,,,,RSSSF,rsssf:uru2026:2035,,
-2026-0043,2026,Primeira fase,A,4,2026-05-23,,Rampla Juniors,Alto Perú,10,0,,,,,,,RSSSF,rsssf:uru2026:2042,,
-2026-0044,2026,Primeira fase,A,4,2026-05-23,,Frontera Rivera,Deutscher FK,0,8,,,,,,,RSSSF,rsssf:uru2026:2046,,
-2026-0045,2026,Primeira fase,A,4,2026-05-23,,Rocha FC,Deportivo Italiano de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2051,,
-2026-0046,2026,Primeira fase,A,4,2026-05-24,,Los Halcones,Mar de Fondo,1,2,,,,,,,RSSSF,rsssf:uru2026:2054,,
-2026-0047,2026,Primeira fase,A,4,2026-05-24,,Bella Vista,Cooper,,,,,awd,,,,RSSSF,rsssf:uru2026:2056,,pontos para o Bella Vista (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Bella Vista
-2026-0048,2026,Primeira fase,B,4,2026-05-23,,Deportivo LSM,Salus,1,1,,,,,,,RSSSF,rsssf:uru2026:2059,,
-2026-0049,2026,Primeira fase,B,4,2026-05-24,,Durazno FC,Basáñez,3,0,,,,,,,RSSSF,rsssf:uru2026:2062,,
-2026-0050,2026,Primeira fase,B,4,2026-05-24,,Canadian,Potencia,1,0,,,,,,,RSSSF,rsssf:uru2026:2064,,
-2026-0051,2026,Primeira fase,B,4,2026-05-24,,Platense de Montevideo,Parque del Plata,0,1,,,,,,,RSSSF,rsssf:uru2026:2066,,
-2026-0052,2026,Primeira fase,B,4,2026-05-26,,Lito,Artigas de Montevideo,0,0,,,,,,,RSSSF,rsssf:uru2026:2069,,
-2026-0053,2026,Primeira fase,C,4,2026-05-23,,Terremoto,Villa Teresa,4,2,,,,,,,RSSSF,rsssf:uru2026:2072,,
-2026-0054,2026,Primeira fase,C,4,2026-05-23,,Deportivo Colonia,Los Gorriones,3,0,,,,,,,RSSSF,rsssf:uru2026:2075,,
-2026-0055,2026,Primeira fase,C,4,2026-05-23,,Villa Española,Huracán Buceo,2,1,,,,,,,RSSSF,rsssf:uru2026:2077,,
-2026-0056,2026,Primeira fase,C,4,2026-05-24,,Sud América,Salto FC,1,0,,,,,,,RSSSF,rsssf:uru2026:2081,,
-2026-0057,2026,Primeira fase,A,5,2026-05-30,,Deutscher FK,Bella Vista,2,0,,,,,,,RSSSF,rsssf:uru2026:2088,,
-2026-0058,2026,Primeira fase,A,5,2026-05-30,,Mar de Fondo,Alto Perú,4,0,,,,,,,RSSSF,rsssf:uru2026:2090,,
-2026-0059,2026,Primeira fase,A,5,2026-05-31,,Frontera Rivera,Los Halcones,2,1,,,,,,,RSSSF,rsssf:uru2026:2094,,
-2026-0060,2026,Primeira fase,A,5,2026-06-01,,Deportivo Italiano de Montevideo,Rampla Juniors,1,1,,,,,,,RSSSF,rsssf:uru2026:2097,,
-2026-0061,2026,Primeira fase,A,5,2026-06-01,,Cooper,Rocha FC,,,,,awd,,,,RSSSF,rsssf:uru2026:2099,,pontos para o Rocha FC (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Rocha
-2026-0062,2026,Primeira fase,B,5,2026-05-29,,Parque del Plata,Basáñez,0,3,,,,,,,RSSSF,rsssf:uru2026:2102,,
-2026-0063,2026,Primeira fase,B,5,2026-05-30,,Salus,Lito,1,1,,,,,,,RSSSF,rsssf:uru2026:2106,,
-2026-0064,2026,Primeira fase,B,5,2026-05-31,,Potencia,Durazno FC,2,1,,,,,,,RSSSF,rsssf:uru2026:2109,,
-2026-0065,2026,Primeira fase,B,5,2026-05-31,,Deportivo LSM,Platense de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2112,,
-2026-0066,2026,Primeira fase,B,5,2026-05-31,,Artigas de Montevideo,Canadian,1,0,,,,,,,RSSSF,rsssf:uru2026:2114,,
-2026-0067,2026,Primeira fase,C,5,2026-05-30,,Huracán Buceo,Deportivo Colonia,1,4,,,,,,,RSSSF,rsssf:uru2026:2118,,
-2026-0068,2026,Primeira fase,C,5,2026-05-30,,Salto FC,Los Gorriones,0,1,,,,,,,RSSSF,rsssf:uru2026:2121,,
-2026-0069,2026,Primeira fase,C,5,2026-05-31,,Villa Teresa,Bella Italia,0,1,,,,,,,RSSSF,rsssf:uru2026:2124,,
-2026-0070,2026,Primeira fase,C,5,2026-06-02,,Terremoto,Sud América,1,0,,,,,,,RSSSF,rsssf:uru2026:2127,,
-2026-0071,2026,Primeira fase,A,6,2026-06-06,,Deportivo Italiano de Montevideo,Mar de Fondo,3,1,,,,,,,RSSSF,rsssf:uru2026:2134,,
-2026-0072,2026,Primeira fase,A,6,2026-06-07,,Los Halcones,Deutscher FK,1,3,,,,,,,RSSSF,rsssf:uru2026:2137,,
-2026-0073,2026,Primeira fase,A,6,2026-06-07,,Alto Perú,Frontera Rivera,0,1,,,,,,,RSSSF,rsssf:uru2026:2140,,
-2026-0074,2026,Primeira fase,A,6,2026-06-08,,Rocha FC,Bella Vista,2,2,,,,,,,RSSSF,rsssf:uru2026:2143,,
-2026-0075,2026,Primeira fase,A,6,2026-06-08,,Rampla Juniors,Cooper,,,,,awd,,,,RSSSF,rsssf:uru2026:2146,,pontos para o Rampla Juniors (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Rampla Juniors
-2026-0076,2026,Primeira fase,B,6,2026-06-06,,Platense de Montevideo,Salus,2,0,,,,,,,RSSSF,rsssf:uru2026:2148,,
-2026-0077,2026,Primeira fase,B,6,2026-06-06,,Durazno FC,Artigas de Montevideo,2,2,,,,,,,RSSSF,rsssf:uru2026:2150,,
-2026-0078,2026,Primeira fase,B,6,2026-06-06,,Potencia,Parque del Plata,2,1,,,,,,,RSSSF,rsssf:uru2026:2153,,
-2026-0079,2026,Primeira fase,B,6,2026-06-06,,Canadian,Lito,1,6,,,,,,,RSSSF,rsssf:uru2026:2155,,
-2026-0080,2026,Primeira fase,B,6,2026-06-06,,Basáñez,Deportivo LSM,0,1,,,,,,,RSSSF,rsssf:uru2026:2159,,
-2026-0081,2026,Primeira fase,C,6,2026-06-06,,Huracán Buceo,Salto FC,0,0,,,,,,,RSSSF,rsssf:uru2026:2163,,
-2026-0082,2026,Primeira fase,C,6,2026-06-06,,Villa Española,Bella Italia,0,1,,,,,,,RSSSF,rsssf:uru2026:2164,,
-2026-0083,2026,Primeira fase,C,6,2026-06-07,,Los Gorriones,Terremoto,1,1,,,,,,,RSSSF,rsssf:uru2026:2167,,
-2026-0084,2026,Primeira fase,C,6,2026-06-07,,Sud América,Villa Teresa,3,1,,,,,,,RSSSF,rsssf:uru2026:2169,,
-2026-0085,2026,Primeira fase,A,7,2026-06-13,,Deutscher FK,Rocha FC,2,1,,,,,,,RSSSF,rsssf:uru2026:2177,,
-2026-0086,2026,Primeira fase,A,7,2026-06-14,,Los Halcones,Alto Perú,1,1,,,,,,,RSSSF,rsssf:uru2026:2181,,
-2026-0087,2026,Primeira fase,A,7,2026-06-14,,Frontera Rivera,Deportivo Italiano de Montevideo,0,3,,,,,,,RSSSF,rsssf:uru2026:2183,,
-2026-0088,2026,Primeira fase,A,7,2026-06-14,,Bella Vista,Rampla Juniors,3,1,,,,,,,RSSSF,rsssf:uru2026:2185,,
-2026-0089,2026,Primeira fase,A,7,2026-06-14,,Cooper,Mar de Fondo,,,,,awd,,,,RSSSF,rsssf:uru2026:2188,,pontos para o Mar de Fondo (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Mar de Fondo
-2026-0090,2026,Primeira fase,B,7,2026-06-13,,Salus,Canadian,4,0,,,,,,,RSSSF,rsssf:uru2026:2191,,
-2026-0091,2026,Primeira fase,B,7,2026-06-13,,Deportivo LSM,Potencia,6,1,,,,,,,RSSSF,rsssf:uru2026:2194,,
-2026-0092,2026,Primeira fase,B,7,2026-06-13,,Artigas de Montevideo,Parque del Plata,1,3,,,,,,,RSSSF,rsssf:uru2026:2198,,
-2026-0093,2026,Primeira fase,B,7,2026-06-14,,Lito,Durazno FC,1,0,,,,,,,RSSSF,rsssf:uru2026:2201,,
-2026-0094,2026,Primeira fase,B,7,2026-06-14,,Platense de Montevideo,Basáñez,2,1,,,,,,,RSSSF,rsssf:uru2026:2203,,
-2026-0095,2026,Primeira fase,C,7,2026-06-13,,Bella Italia,Deportivo Colonia,0,3,,,,,,,RSSSF,rsssf:uru2026:2208,,
-2026-0096,2026,Primeira fase,C,7,2026-06-13,,Terremoto,Huracán Buceo,0,0,,,,,,,RSSSF,rsssf:uru2026:2210,,
-2026-0097,2026,Primeira fase,C,7,2026-06-14,,Sud América,Los Gorriones,0,0,,,,,,,RSSSF,rsssf:uru2026:2212,,
-2026-0098,2026,Primeira fase,C,7,2026-06-14,,Villa Teresa,Villa Española,,,,,abd,,,,RSSSF,rsssf:uru2026:2213,Andrés Alejandro Cardozo Gómez 4,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 63' due to injury player
-2026-0099,2026,Primeira fase,C,7,2026-06-23,,Villa Teresa,Villa Española,0,1,,,,,,,RSSSF,rsssf:uru2026:2216,,remaining 27'; jogo repetido (o primeiro foi suspenso)
-2026-0100,2026,Primeira fase,A,8,2026-06-20,,Rampla Juniors,Rocha FC,1,0,,,,,,,RSSSF,rsssf:uru2026:2223,,
-2026-0101,2026,Primeira fase,A,8,2026-06-20,,Deportivo Italiano de Montevideo,Los Halcones,4,1,,,,,,,RSSSF,rsssf:uru2026:2225,,
-2026-0102,2026,Primeira fase,A,8,2026-06-20,,Mar de Fondo,Bella Vista,0,2,,,,,,,RSSSF,rsssf:uru2026:2228,,
-2026-0103,2026,Primeira fase,A,8,2026-06-21,,Alto Perú,Deutscher FK,1,3,,,,,,,RSSSF,rsssf:uru2026:2231,,
-2026-0104,2026,Primeira fase,A,8,2026-06-21,,Cooper,Frontera Rivera,,,,,awd,,,,RSSSF,rsssf:uru2026:2234,,pontos para o Frontera Rivera (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Frontera Rivera
-2026-0105,2026,Primeira fase,B,8,2026-03-20,,Parque del Plata,Lito,2,1,,,,,,,RSSSF,rsssf:uru2026:2237,,
-2026-0106,2026,Primeira fase,B,8,2026-03-20,,Durazno FC,Canadian,5,0,,,,,,,RSSSF,rsssf:uru2026:2239,,
-2026-0107,2026,Primeira fase,B,8,2026-03-20,,Artigas de Montevideo,Deportivo LSM,3,0,,,,,,,RSSSF,rsssf:uru2026:2242,,
-2026-0108,2026,Primeira fase,B,8,2026-03-21,,Potencia,Platense de Montevideo,0,2,,,,,,,RSSSF,rsssf:uru2026:2245,,
-2026-0109,2026,Primeira fase,B,8,2026-03-21,,Basáñez,Salus,0,5,,,,,,,RSSSF,rsssf:uru2026:2247,,
-2026-0110,2026,Primeira fase,C,8,2026-03-20,,Huracán Buceo,Sud América,0,4,,,,,,,RSSSF,rsssf:uru2026:2252,,
-2026-0111,2026,Primeira fase,C,8,2026-03-20,,Salto FC,Bella Italia,0,1,,,,,,,RSSSF,rsssf:uru2026:2255,,
-2026-0112,2026,Primeira fase,C,8,2026-03-20,,Deportivo Colonia,Villa Española,0,0,,,,,,,RSSSF,rsssf:uru2026:2257,,
-2026-0113,2026,Primeira fase,C,8,2026-03-21,,Los Gorriones,Villa Teresa,0,1,,,,,,,RSSSF,rsssf:uru2026:2259,,
-2026-0114,2026,Primeira fase,A,9,2026-06-27,,Deutscher FK,Rampla Juniors,0,2,,,,,,,RSSSF,rsssf:uru2026:2266,,
-2026-0115,2026,Primeira fase,A,9,2026-06-27,,Bella Vista,Frontera Rivera,9,0,,,,,,,RSSSF,rsssf:uru2026:2268,,
-2026-0116,2026,Primeira fase,A,9,2026-06-27,,Rocha FC,Mar de Fondo,1,1,,,,,,,RSSSF,rsssf:uru2026:2272,,
-2026-0117,2026,Primeira fase,A,9,2026-06-28,,Alto Perú,Deportivo Italiano de Montevideo,0,3,,,,,,,RSSSF,rsssf:uru2026:2275,,
-2026-0118,2026,Primeira fase,A,9,2026-06-28,,Los Halcones,Cooper,,,,,awd,,,,RSSSF,rsssf:uru2026:2277,,pontos para o Los Halcones (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Halcones
-2026-0119,2026,Primeira fase,B,9,2026-06-27,,Basáñez,Potencia,4,1,,,,,,,RSSSF,rsssf:uru2026:2280,,
-2026-0120,2026,Primeira fase,B,9,2026-06-27,,Salus,Durazno FC,1,0,,,,,,,RSSSF,rsssf:uru2026:2283,,
-2026-0121,2026,Primeira fase,B,9,2026-06-28,,Canadian,Parque del Plata,1,4,,,,,,,RSSSF,rsssf:uru2026:2286,,
-2026-0122,2026,Primeira fase,B,9,2026-06-28,,Lito,Deportivo LSM,1,1,,,,,,,RSSSF,rsssf:uru2026:2289,,
-2026-0123,2026,Primeira fase,B,9,2026-06-28,,Platense de Montevideo,Artigas de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru2026:2291,,
-2026-0124,2026,Primeira fase,C,9,2026-06-27,,Villa Teresa,Deportivo Colonia,1,8,,,,,,,RSSSF,rsssf:uru2026:2295,,
-2026-0125,2026,Primeira fase,C,9,2026-06-28,,Los Gorriones,Huracán Buceo,1,2,,,,,,,RSSSF,rsssf:uru2026:2299,,
-2026-0126,2026,Primeira fase,C,9,2026-06-28,,Villa Española,Salto FC,0,2,,,,,,,RSSSF,rsssf:uru2026:2302,,
-2026-0127,2026,Primeira fase,C,9,2026-06-28,,Bella Italia,Terremoto,3,1,,,,,,,RSSSF,rsssf:uru2026:2304,,
-2026-0128,2026,Torneo Inicial: Semifinal,,,2026-07-04,,Deportivo Colonia,Lito,2,0,,,,,,,RSSSF,rsssf:uru2026:2363,,
-2026-0129,2026,Torneo Inicial: Semifinal,,,2026-07-05,,Deutscher FK,Rampla Juniors,1,1,4,2,,,,,RSSSF,rsssf:uru2026:2366,,4-2 pen
-2026-0130,2026,Torneo Inicial: Final,,,2026-07-11,,Deutscher FK,Deportivo Colonia,3,1,,,,,,,RSSSF,rsssf:uru2026:2374,,
-2026-0131,2026,Fase final,,1,2026-07-25,,Bella Vista,Salus,4,2,,,,,,,RSSSF,rsssf:uru2026:2410,,
-2026-0132,2026,Fase final,,1,2026-07-25,,Deutscher FK,Bella Italia,1,2,,,,,,,RSSSF,rsssf:uru2026:2414,,
-2026-0133,2026,Fase final,,1,2026-07-25,,Lito,Terremoto,1,1,,,,,,,RSSSF,rsssf:uru2026:2417,,
-2026-0134,2026,Fase final,,1,2026-07-25,,Artigas de Montevideo,Huracán Buceo,2,0,,,,,,,RSSSF,rsssf:uru2026:2419,,
-2026-0135,2026,Fase final,,1,2026-07-27,,Mar de Fondo,Deportivo Italiano de Montevideo,0,1,,,,,,,RSSSF,rsssf:uru2026:2422,,
-2026-0136,2026,Fase final,,1,2026-07-27,,Platense de Montevideo,Sud América,1,2,,,,,,,RSSSF,rsssf:uru2026:2424,,
-2026-0137,2026,Fase final,,1,2026-07-27,,Deportivo Colonia,Rampla Juniors,1,0,,,,,,,RSSSF,rsssf:uru2026:2427,,
-2026-0138,2026,Fase final,,1,2026-07-27,,Durazno FC,Deportivo LSM,0,0,,,,,,,RSSSF,rsssf:uru2026:2430,,
-2026-0139,2026,Fase final,,1,2026-09-02,,Salto FC,Los Halcones,9,0,,,,,,,RSSSF,rsssf:uru2026:2432,,
-2026-0140,2026,Fase final,,2,2026-08-01,,Deutscher FK,Mar de Fondo,0,1,,,,,,,RSSSF,rsssf:uru2026:2439,,
-2026-0141,2026,Fase final,,2,2026-08-01,,Rampla Juniors,Salus,0,3,,,,,,,RSSSF,rsssf:uru2026:2441,,
-2026-0142,2026,Fase final,,2,2026-08-01,,Deportivo Italiano de Montevideo,Salto FC,1,0,,,,,,,RSSSF,rsssf:uru2026:2443,,
-2026-0143,2026,Fase final,,2,2026-08-01,,Sud América,Durazno FC,1,0,,,,,,,RSSSF,rsssf:uru2026:2445,,
-2026-0144,2026,Fase final,,2,2026-08-01,,Bella Italia,Platense de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2447,,
-2026-0145,2026,Fase final,,2,2026-08-02,,Huracán Buceo,Bella Vista,1,1,,,,,,,RSSSF,rsssf:uru2026:2450,,
-2026-0146,2026,Fase final,,2,2026-08-02,,Los Halcones,Deportivo Colonia,0,6,,,,,,,RSSSF,rsssf:uru2026:2452,,
-2026-0147,2026,Fase final,,2,2026-08-02,,Deportivo LSM,Lito,1,0,,,,,,,RSSSF,rsssf:uru2026:2455,,
-2026-0148,2026,Fase final,,2,2026-08-04,,Terremoto,Artigas de Montevideo,4,0,,,,,,,RSSSF,rsssf:uru2026:2458,,
-2026-0149,2026,Fase final,,3,2026-08-08,,Bella Vista,Rampla Juniors,3,0,,,,,,,RSSSF,rsssf:uru2026:2464,,
-2026-0150,2026,Fase final,,3,2026-08-08,,Salus,Los Halcones,6,0,,,,,,,RSSSF,rsssf:uru2026:2466,,
-2026-0151,2026,Fase final,,3,2026-08-08,,Platense de Montevideo,Mar de Fondo,0,2,,,,,,,RSSSF,rsssf:uru2026:2469,,
-2026-0152,2026,Fase final,,3,2026-08-09,,Huracán Buceo,Terremoto,1,1,,,,,,,RSSSF,rsssf:uru2026:2472,,
-2026-0153,2026,Fase final,,3,2026-08-09,,Lito,Sud América,0,0,,,,,,,RSSSF,rsssf:uru2026:2474,,
-2026-0154,2026,Fase final,,3,2026-08-09,,Salto FC,Deutscher FK,1,0,,,,,,,RSSSF,rsssf:uru2026:2475,,
-2026-0155,2026,Fase final,,3,2026-08-09,,Durazno FC,Bella Italia,0,1,,,,,,,RSSSF,rsssf:uru2026:2477,,
-2026-0156,2026,Fase final,,3,2026-08-09,,Artigas de Montevideo,Deportivo LSM,1,0,,,,,,,RSSSF,rsssf:uru2026:2479,,
-2026-0157,2026,Fase final,,3,2026-08-11,,Deportivo Colonia,Deportivo Italiano de Montevideo,1,2,,,,,,,RSSSF,rsssf:uru2026:2482,,
-2026-0158,2026,Fase final,,4,2026-08-15,,Los Halcones,Rampla Juniors,0,2,,,,,,,RSSSF,rsssf:uru2026:2487,,
-2026-0159,2026,Fase final,,4,2026-08-15,,Terremoto,Bella Vista,1,1,,,,,,,RSSSF,rsssf:uru2026:2489,,
-2026-0160,2026,Fase final,,4,2026-08-15,,Mar de Fondo,Durazno FC,0,3,,,,,,,RSSSF,rsssf:uru2026:2491,,
-2026-0161,2026,Fase final,,4,2026-08-16,,Deportivo LSM,Huracán Buceo,1,0,,,,,,,RSSSF,rsssf:uru2026:2494,,
-2026-0162,2026,Fase final,,4,2026-08-16,,Sud América,Artigas de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru2026:2496,,
-2026-0163,2026,Fase final,,4,2026-08-16,,Deutscher FK,Deportivo Colonia,0,1,,,,,,,RSSSF,rsssf:uru2026:2498,,
-2026-0164,2026,Fase final,,4,2026-08-16,,Deportivo Italiano de Montevideo,Salus,0,0,,,,,,,RSSSF,rsssf:uru2026:2500,,
-2026-0165,2026,Fase final,,4,2026-08-17,,Platense de Montevideo,Salto FC,2,1,,,,,,,RSSSF,rsssf:uru2026:2502,,
-2026-0166,2026,Fase final,,4,2026-08-17,,Bella Italia,Lito,3,0,,,,,,,RSSSF,rsssf:uru2026:2504,,
-2026-0167,2026,Fase final,,5,2026-08-22,,Bella Vista,Los Halcones,5,0,,,,,,,RSSSF,rsssf:uru2026:2510,,jogo repetido (o primeiro foi suspenso)
-2026-0168,2026,Fase final,,5,2026-08-22,,Rampla Juniors,Deportivo Italiano de Montevideo,0,1,,,,,,,RSSSF,rsssf:uru2026:2512,,
-2026-0169,2026,Fase final,,5,2026-08-23,,Lito,Mar de Fondo,0,0,,,,,,,RSSSF,rsssf:uru2026:2515,,
-2026-0170,2026,Fase final,,5,2026-08-23,,Huracán Buceo,Sud América,0,0,,,,,,,RSSSF,rsssf:uru2026:2516,,
-2026-0171,2026,Fase final,,5,2026-08-23,,Durazno FC,Salto FC,0,2,,,,,,,RSSSF,rsssf:uru2026:2517,,
-2026-0172,2026,Fase final,,5,2026-08-23,,Deportivo Colonia,Platense de Montevideo,1,2,,,,,,,RSSSF,rsssf:uru2026:2519,,
-2026-0173,2026,Fase final,,5,2026-08-23,,Terremoto,Deportivo LSM,0,2,,,,,,,RSSSF,rsssf:uru2026:2521,,
-2026-0174,2026,Fase final,,5,2026-08-24,,Salus,Deutscher FK,2,1,,,,,,,RSSSF,rsssf:uru2026:2524,,
-2026-0175,2026,Fase final,,5,2026-09-09,,Artigas de Montevideo,Bella Italia,1,1,,,,,,,RSSSF,rsssf:uru2026:2527,,
-2026-0176,2026,Fase final,,6,2026-08-28,,Mar de Fondo,Artigas de Montevideo,2,3,,,,,,,RSSSF,rsssf:uru2026:2531,,
-2026-0177,2026,Fase final,,6,2026-08-29,,Deutscher FK,Rampla Juniors,1,0,,,,,,,RSSSF,rsssf:uru2026:2535,,
-2026-0178,2026,Fase final,,6,2026-08-29,,Salto FC,Lito,1,0,,,,,,,RSSSF,rsssf:uru2026:2537,,
-2026-0179,2026,Fase final,,6,2026-08-29,,Deportivo Italiano de Montevideo,Los Halcones,3,0,,,,,,,RSSSF,rsssf:uru2026:2539,,
-2026-0180,2026,Fase final,,6,2026-08-29,,Platense de Montevideo,Salus,0,2,,,,,,,RSSSF,rsssf:uru2026:2541,,
-2026-0181,2026,Fase final,,6,2026-08-29,,Bella Italia,Huracán Buceo,1,0,,,,,,,RSSSF,rsssf:uru2026:2543,,
-2026-0182,2026,Fase final,,6,2026-08-30,,Durazno FC,Deportivo Colonia,1,1,,,,,,,RSSSF,rsssf:uru2026:2546,,
-2026-0183,2026,Fase final,,6,2026-08-31,,Sud América,Terremoto,0,0,,,,,,,RSSSF,rsssf:uru2026:2549,,
-2026-0184,2026,Fase final,,6,2026-08-31,,Deportivo LSM,Bella Vista,0,0,,,,,,,RSSSF,rsssf:uru2026:2550,,
-2026-0185,2026,Fase final,,7,2026-09-05,,Bella Vista,Deportivo Italiano de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2554,,
-2026-0186,2026,Fase final,,7,2026-09-05,,Terremoto,Bella Italia,0,1,,,,,,,RSSSF,rsssf:uru2026:2556,,
-2026-0187,2026,Fase final,,7,2026-09-05,,Huracán Buceo,Mar de Fondo,2,1,,,,,,,RSSSF,rsssf:uru2026:2558,,
-2026-0188,2026,Fase final,,7,2026-09-05,,Artigas de Montevideo,Salto FC,0,0,,,,,,,RSSSF,rsssf:uru2026:2561,,
-2026-0189,2026,Fase final,,7,2026-09-06,,Rampla Juniors,Platense de Montevideo,0,0,,,,,,,RSSSF,rsssf:uru2026:2563,,
-2026-0190,2026,Fase final,,7,2026-09-06,,Los Halcones,Deutscher FK,0,2,,,,,,,RSSSF,rsssf:uru2026:2564,,
-2026-0191,2026,Fase final,,7,2026-09-06,,Lito,Deportivo Colonia,0,1,,,,,,,RSSSF,rsssf:uru2026:2566,,
-2026-0192,2026,Fase final,,7,2026-09-06,,Deportivo LSM,Sud América,2,2,,,,,,,RSSSF,rsssf:uru2026:2568,,
-2026-0193,2026,Fase final,,7,2026-09-08,,Salus,Durazno FC,2,2,,,,,,,RSSSF,rsssf:uru2026:2571,,
-2026-0194,2026,Fase final,,8,2026-09-12,,Platense de Montevideo,Los Halcones,4,2,,,,,,,RSSSF,rsssf:uru2026:2577,,
-2026-0195,2026,Fase final,,8,2026-09-12,,Salto FC,Huracán Buceo,2,1,,,,,,,RSSSF,rsssf:uru2026:2581,,
-2026-0196,2026,Fase final,,8,2026-09-13,,Lito,Salus,1,0,,,,,,,RSSSF,rsssf:uru2026:2584,,
-2026-0197,2026,Fase final,,8,2026-09-13,,Deportivo Colonia,Artigas de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2586,,
-2026-0198,2026,Fase final,,8,2026-09-13,,Durazno FC,Rampla Juniors,1,2,,,,,,,RSSSF,rsssf:uru2026:2588,,
-2026-0199,2026,Fase final,,8,2026-09-13,,Sud América,Bella Vista,2,5,,,,,,,RSSSF,rsssf:uru2026:2591,,
-2026-0200,2026,Fase final,,8,2026-09-13,,Bella Italia,Deportivo LSM,1,1,,,,,,,RSSSF,rsssf:uru2026:2595,,
-2026-0201,2026,Fase final,,8,2026-09-14,,Mar de Fondo,Terremoto,2,0,,,,,,,RSSSF,rsssf:uru2026:2598,,
-2026-0202,2026,Fase final,,8,2026-09-15,,Deutscher FK,Deportivo Italiano de Montevideo,3,0,,,,,,,RSSSF,rsssf:uru2026:2601,,
-2026-0203,2026,Fase final,,9,2026-09-19,,Bella Vista,Deutscher FK,3,0,,,,,,,RSSSF,rsssf:uru2026:2607,,
-2026-0204,2026,Fase final,,9,2026-09-19,,Rampla Juniors,Lito,0,1,,,,,,,RSSSF,rsssf:uru2026:2609,,
-2026-0205,2026,Fase final,,9,2026-09-19,,Sud América,Bella Italia,1,4,,,,,,,RSSSF,rsssf:uru2026:2611,,
-2026-0206,2026,Fase final,,9,2026-09-19,,Deportivo LSM,Mar de Fondo,2,3,,,,,,,RSSSF,rsssf:uru2026:2614,,
-2026-0207,2026,Fase final,,9,2026-09-20,,Los Halcones,Durazno FC,0,5,,,,,,,RSSSF,rsssf:uru2026:2618,,
-2026-0208,2026,Fase final,,9,2026-09-20,,Huracán Buceo,Deportivo Colonia,0,0,,,,,,,RSSSF,rsssf:uru2026:2621,,
-2026-0209,2026,Fase final,,9,2026-09-20,,Salus,Artigas de Montevideo,2,2,,,,,,,RSSSF,rsssf:uru2026:2622,,
-2026-0210,2026,Fase final,,9,2026-09-21,,Deportivo Italiano de Montevideo,Platense de Montevideo,3,1,,,,,,,RSSSF,rsssf:uru2026:2626,,
-2026-0211,2026,Fase final,,9,2026-09-22,,Terremoto,Salto FC,2,0,,,,,,,RSSSF,rsssf:uru2026:2630,,
-2026-0212,2026,Fase final,,10,2026-09-25,,Lito,Los Halcones,4,1,,,,,,,RSSSF,rsssf:uru2026:2635,,
-2026-0213,2026,Fase final,,10,2026-09-26,,Deportivo Colonia,Terremoto,2,1,,,,,,,RSSSF,rsssf:uru2026:2640,,
-2026-0214,2026,Fase final,,10,2026-09-26,,Salus,Huracán Buceo,1,2,,,,,,,RSSSF,rsssf:uru2026:2643,,
-2026-0215,2026,Fase final,,10,2026-09-27,,Durazno FC,Deportivo Italiano de Montevideo,2,0,,,,,,,RSSSF,rsssf:uru2026:2647,,
-2026-0216,2026,Fase final,,10,2026-09-27,,Salto FC,Deportivo LSM,0,0,,,,,,,RSSSF,rsssf:uru2026:2649,,
-2026-0217,2026,Fase final,,10,2026-09-27,,Mar de Fondo,Sud América,1,2,,,,,,,RSSSF,rsssf:uru2026:2650,,
-2026-0218,2026,Fase final,,10,2026-09-27,,Platense de Montevideo,Deutscher FK,1,1,,,,,,,RSSSF,rsssf:uru2026:2652,,
-2026-0219,2026,Fase final,,10,2026-09-29,,Bella Italia,Bella Vista,0,1,,,,,,,RSSSF,rsssf:uru2026:2655,,
-2026-0220,2026,Fase final,,10,2026-10-21,,Artigas de Montevideo,Rampla Juniors,3,0,,,awd,,,,RSSSF,rsssf:uru2026:2658,,"decidido fora de campo; awarded 3-0, Rampla dns"
-2026-0221,2026,Fase final,,11,2026-10-03,,Deutscher FK,Durazno FC,1,3,,,,,,,RSSSF,rsssf:uru2026:2662,,
-2026-0222,2026,Fase final,,11,2026-10-03,,Deportivo Italiano de Montevideo,Lito,0,1,,,,,,,RSSSF,rsssf:uru2026:2665,,
-2026-0223,2026,Fase final,,11,2026-10-03,,Los Halcones,Artigas de Montevideo,0,2,,,,,,,RSSSF,rsssf:uru2026:2667,,
-2026-0224,2026,Fase final,,11,2026-10-04,,Rampla Juniors,Huracán Buceo,1,1,,,,,,,RSSSF,rsssf:uru2026:2670,,
-2026-0225,2026,Fase final,,11,2026-10-04,,Bella Vista,Platense de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2672,,
-2026-0226,2026,Fase final,,11,2026-10-04,,Deportivo LSM,Deportivo Colonia,0,1,,,,,,,RSSSF,rsssf:uru2026:2674,,
-2026-0227,2026,Fase final,,11,2026-10-04,,Sud América,Salto FC,0,2,,,,,,,RSSSF,rsssf:uru2026:2676,,
-2026-0228,2026,Fase final,,11,2026-10-04,,Bella Italia,Mar de Fondo,3,3,,,,,,,RSSSF,rsssf:uru2026:2678,,
-2026-0229,2026,Fase final,,11,2026-10-06,,Terremoto,Salus,0,1,,,,,,,RSSSF,rsssf:uru2026:2682,,
-2026-0230,2026,Fase final,,12,2026-10-10,,Rampla Juniors,Terremoto,1,4,,,,,,,RSSSF,rsssf:uru2026:2687,,
-2026-0231,2026,Fase final,,12,2026-10-10,,Mar de Fondo,Bella Vista,0,6,,,,,,,RSSSF,rsssf:uru2026:2689,,
-2026-0232,2026,Fase final,,12,2026-10-10,,Huracán Buceo,Los Halcones,1,0,,,,,,,RSSSF,rsssf:uru2026:2692,,
-2026-0233,2026,Fase final,,12,2026-10-10,,Artigas de Montevideo,Deportivo Italiano de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru2026:2694,,
-2026-0234,2026,Fase final,,12,2026-10-11,,Lito,Deutscher FK,1,0,,,,,,,RSSSF,rsssf:uru2026:2697,,
-2026-0235,2026,Fase final,,12,2026-10-11,,Durazno FC,Platense de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru2026:2699,,
-2026-0236,2026,Fase final,,12,2026-10-11,,Salus,Deportivo LSM,0,1,,,,,,,RSSSF,rsssf:uru2026:2701,,
-2026-0237,2026,Fase final,,12,2026-10-11,,Salto FC,Bella Italia,1,0,,,,,,,RSSSF,rsssf:uru2026:2703,,
-2026-0238,2026,Fase final,,12,2026-10-13,,Deportivo Colonia,Sud América,2,2,,,,,,,RSSSF,rsssf:uru2026:2706,,
-2026-0239,2026,Fase final,,13,2026-10-17,,Platense de Montevideo,Lito,0,2,,,,,,,RSSSF,rsssf:uru2026:2712,,
-2026-0240,2026,Fase final,,13,2026-10-17,,Mar de Fondo,Salto FC,1,2,,,,,,,RSSSF,rsssf:uru2026:2714,,
-2026-0241,2026,Fase final,,13,2026-10-17,,Bella Vista,Durazno FC,2,1,,,,,,,RSSSF,rsssf:uru2026:2717,,
-2026-0242,2026,Fase final,,13,2026-10-17,,Los Halcones,Terremoto,1,3,,,,,,,RSSSF,rsssf:uru2026:2719,,
-2026-0243,2026,Fase final,,13,2026-10-17,,Deutscher FK,Artigas de Montevideo,0,1,,,,,,,RSSSF,rsssf:uru2026:2722,,
-2026-0244,2026,Fase final,,13,2026-10-18,,Deportivo LSM,Rampla Juniors,3,1,,,,,,,RSSSF,rsssf:uru2026:2725,,
-2026-0245,2026,Fase final,,13,2026-10-18,,Sud América,Salus,1,4,,,,,,,RSSSF,rsssf:uru2026:2728,,
-2026-0246,2026,Fase final,,13,2026-10-19,,Deportivo Italiano de Montevideo,Huracán Buceo,1,1,,,,,,,RSSSF,rsssf:uru2026:2732,,
-2026-0247,2026,Fase final,,13,2026-10-20,,Bella Italia,Deportivo Colonia,2,1,,,,,,,RSSSF,rsssf:uru2026:2735,,
-2026-0248,2026,Fase final,,14,2026-10-24,,Lito,Durazno FC,0,0,,,,,,,RSSSF,rsssf:uru2026:2740,,
-2026-0249,2026,Fase final,,14,2026-10-24,,Salus,Bella Italia,0,0,,,,,,,RSSSF,rsssf:uru2026:2741,,
-2026-0250,2026,Fase final,,14,2026-10-24,,Huracán Buceo,Deutscher FK,0,0,,,,,,,RSSSF,rsssf:uru2026:2742,,
-2026-0251,2026,Fase final,,14,2026-10-24,,Deportivo Colonia,Mar de Fondo,4,0,,,,,,,RSSSF,rsssf:uru2026:2743,,
-2026-0252,2026,Fase final,,14,2026-10-24,,Salto FC,Bella Vista,1,2,,,,,,,RSSSF,rsssf:uru2026:2745,,
-2026-0253,2026,Fase final,,14,2026-10-25,,Rampla Juniors,Sud América,4,0,,,,,,,RSSSF,rsssf:uru2026:2749,,
-2026-0254,2026,Fase final,,14,2026-10-25,,Los Halcones,Deportivo LSM,0,8,,,,,,,RSSSF,rsssf:uru2026:2752,,
-2026-0255,2026,Fase final,,14,2026-10-25,,Artigas de Montevideo,Platense de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru2026:2756,,
-2026-0256,2026,Fase final,,14,2026-10-26,,Terremoto,Deportivo Italiano de Montevideo,0,1,,,,,,,RSSSF,rsssf:uru2026:2759,,
-2026-0257,2026,Fase final,,15,2026-10-30,,Deutscher FK,Terremoto,3,0,,,,,,,RSSSF,rsssf:uru2026:2764,,
-2026-0258,2026,Fase final,,15,2026-10-31,,Bella Vista,Lito,1,1,,,,,,,RSSSF,rsssf:uru2026:2768,,
-2026-0259,2026,Fase final,,15,2026-10-31,,Sud América,Los Halcones,6,1,,,,,,,RSSSF,rsssf:uru2026:2770,,
-2026-0260,2026,Fase final,,15,2026-10-31,,Platense de Montevideo,Huracán Buceo,1,1,,,,,,,RSSSF,rsssf:uru2026:2774,,
-2026-0261,2026,Fase final,,15,2026-10-31,,Mar de Fondo,Salus,0,3,,,,,,,RSSSF,rsssf:uru2026:2776,,
-2026-0262,2026,Fase final,,15,2026-11-01,,Durazno FC,Artigas de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2779,,
-2026-0263,2026,Fase final,,15,2026-11-01,,Salto FC,Deportivo Colonia,1,1,,,,,,,RSSSF,rsssf:uru2026:2781,,
-2026-0264,2026,Fase final,,15,2026-11-01,,Bella Italia,Rampla Juniors,1,1,,,,,,,RSSSF,rsssf:uru2026:2783,,
-2026-0265,2026,Fase final,,15,2026-11-02,,Deportivo Italiano de Montevideo,Deportivo LSM,0,3,,,,,,,RSSSF,rsssf:uru2026:2786,,
-2026-0266,2026,Fase final,,16,2026-11-14,,Deportivo Italiano de Montevideo,Sud América,3,0,,,awd,,,,RSSSF,rsssf:uru2026:2791,,"decidido fora de campo; awarded 3-0, Sud América forfeited"
-2026-0267,2026,Fase final,,16,2026-11-14,,Huracán Buceo,Durazno FC,0,5,,,,,,,RSSSF,rsssf:uru2026:2792,,
-2026-0268,2026,Fase final,,16,2026-11-14,,Artigas de Montevideo,Lito,4,2,,,,,,,RSSSF,rsssf:uru2026:2795,,
-2026-0269,2026,Fase final,,16,2026-11-14,,Deportivo LSM,Deutscher FK,2,1,,,,,,,RSSSF,rsssf:uru2026:2799,,
-2026-0270,2026,Fase final,,16,2026-11-14,,Rampla Juniors,Mar de Fondo,1,4,,,,,,,RSSSF,rsssf:uru2026:2802,,
-2026-0271,2026,Fase final,,16,2026-11-14,,Los Halcones,Bella Italia,0,12,,,,,,,RSSSF,rsssf:uru2026:2806,,
-2026-0272,2026,Fase final,,16,2026-11-15,,Salus,Salto FC,1,2,,,,,,,RSSSF,rsssf:uru2026:2811,,
-2026-0273,2026,Fase final,,16,2026-11-16,,Terremoto,Platense de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2815,,
-2026-0274,2026,Fase final,,16,2026-11-16,,Deportivo Colonia,Bella Vista,3,0,,,,,,,RSSSF,rsssf:uru2026:2817,,
-2026-0275,2026,Fase final,,17,,,Deutscher FK,Sud América,3,0,,,awd,,,,RSSSF,rsssf:uru2026:2821,,"decidido fora de campo; awarded 3-0, Sud América forfeited"
-2026-0276,2026,Fase final,,17,,,Deportivo Colonia,Salus,3,0,,,awd,,,,RSSSF,rsssf:uru2026:2822,,"decidido fora de campo; awarded 3-0, Salus forfeited"
+2026-0001,2026,Primeira fase,A,1,2026-05-02,,Deportivo Italiano de Montevideo,Deutscher FK,0,1,,,,,,,RSSSF,rsssf:uru2026:2010,,
+2026-0002,2026,Primeira fase,A,1,2026-05-02,,Alto Perú,Cooper,,,,,wo,,,,RSSSF,rsssf:uru2026:2012,,pontos para o Alto Perú (decisão fora de campo); placar em campo 0-0; o Cooper não pagou as taxas
+2026-0003,2026,Primeira fase,A,1,2026-05-02,,Rocha FC,Frontera Rivera,1,0,,,,,,,RSSSF,rsssf:uru2026:2013,,
+2026-0004,2026,Primeira fase,A,1,2026-05-02,,Bella Vista,Los Halcones,,,,,wo,,,,RSSSF,rsssf:uru2026:2015,"Elián Osvaldo Peralta Villamayor 8; Facundo Ezequiel De Cuadro Melgar 10, 48",pontos para o Los Halcones (decisão fora de campo); placar em campo 3-0; o Bella Vista escalou técnico suspenso; os gols do jogo ficam
+2026-0005,2026,Primeira fase,A,1,2026-05-07,,Rampla Juniors,Mar de Fondo,3,0,,,,,,,RSSSF,rsssf:uru2026:2019,,
+2026-0006,2026,Primeira fase,B,1,2026-05-02,,Potencia,Salus,0,3,,,,,,,RSSSF,rsssf:uru2026:2024,,
+2026-0007,2026,Primeira fase,B,1,2026-05-02,,Durazno FC,Parque del Plata,2,1,,,,,,,RSSSF,rsssf:uru2026:2026,,
+2026-0008,2026,Primeira fase,B,1,2026-05-02,,Basáñez,Artigas de Montevideo,1,5,,,,,,,RSSSF,rsssf:uru2026:2028,,
+2026-0009,2026,Primeira fase,B,1,2026-05-03,,Canadian,Deportivo LSM,0,1,,,,,,,RSSSF,rsssf:uru2026:2033,,
+2026-0010,2026,Primeira fase,B,1,2026-05-03,,Lito,Platense de Montevideo,3,1,,,,,,,RSSSF,rsssf:uru2026:2035,,
+2026-0011,2026,Primeira fase,C,1,2026-05-02,,Bella Italia,Salto FC,3,0,,,,,,,RSSSF,rsssf:uru2026:2040,,
+2026-0012,2026,Primeira fase,C,1,2026-05-02,,Deportivo Colonia,Sud América,2,1,,,,,,,RSSSF,rsssf:uru2026:2043,,
+2026-0013,2026,Primeira fase,C,1,2026-05-03,,Villa Española,Terremoto,0,1,,,,,,,RSSSF,rsssf:uru2026:2046,,
+2026-0014,2026,Primeira fase,C,1,2026-05-05,,Villa Teresa,Huracán Buceo,0,1,,,,,,,RSSSF,rsssf:uru2026:2049,,
+2026-0015,2026,Primeira fase,A,2,2026-05-10,,Los Halcones,Rocha FC,1,5,,,,,,,RSSSF,rsssf:uru2026:2055,,
+2026-0016,2026,Primeira fase,A,2,2026-05-10,,Bella Vista,Alto Perú,3,0,,,,,,,RSSSF,rsssf:uru2026:2059,,
+2026-0017,2026,Primeira fase,A,2,2026-05-10,,Frontera Rivera,Rampla Juniors,0,4,,,,,,,RSSSF,rsssf:uru2026:2062,,
+2026-0018,2026,Primeira fase,A,2,2026-05-10,,Mar de Fondo,Deutscher FK,2,3,,,,,,,RSSSF,rsssf:uru2026:2065,,
+2026-0019,2026,Primeira fase,A,2,2026-05-10,,Cooper,Deportivo Italiano de Montevideo,,,,,wo,,,,RSSSF,rsssf:uru2026:2069,,pontos para o Deportivo Italiano de Montevideo (decisão fora de campo); placar em campo 0-0
+2026-0020,2026,Primeira fase,B,2,2026-05-09,,Lito,Basáñez,3,0,,,,,,,RSSSF,rsssf:uru2026:2072,,
+2026-0021,2026,Primeira fase,B,2,2026-05-10,,Artigas de Montevideo,Potencia,1,0,,,,,,,RSSSF,rsssf:uru2026:2076,,
+2026-0022,2026,Primeira fase,B,2,2026-05-10,,Platense de Montevideo,Canadian,3,1,,,,,,,RSSSF,rsssf:uru2026:2078,,
+2026-0023,2026,Primeira fase,B,2,2026-05-10,,Parque del Plata,Salus,0,0,,,,,,,RSSSF,rsssf:uru2026:2081,,
+2026-0024,2026,Primeira fase,B,2,2026-05-12,,Deportivo LSM,Durazno FC,1,0,,,,,,,RSSSF,rsssf:uru2026:2083,,
+2026-0025,2026,Primeira fase,C,2,2026-05-09,,Sud América,Villa Española,2,0,,,,,,,RSSSF,rsssf:uru2026:2087,,
+2026-0026,2026,Primeira fase,C,2,2026-05-09,,Salto FC,Villa Teresa,1,0,,,,,,,RSSSF,rsssf:uru2026:2089,,
+2026-0027,2026,Primeira fase,C,2,2026-05-09,,Terremoto,Deportivo Colonia,1,1,,,,,,,RSSSF,rsssf:uru2026:2091,,
+2026-0028,2026,Primeira fase,C,2,2026-05-10,,Bella Italia,Los Gorriones,0,1,,,,,,,RSSSF,rsssf:uru2026:2094,,
+2026-0029,2026,Primeira fase,A,3,2026-05-15,,Mar de Fondo,Frontera Rivera,4,2,,,,,,,RSSSF,rsssf:uru2026:2101,,
+2026-0030,2026,Primeira fase,A,3,2026-05-16,,Alto Perú,Rocha FC,0,1,,,,,,,RSSSF,rsssf:uru2026:2105,,
+2026-0031,2026,Primeira fase,A,3,2026-05-16,,Rampla Juniors,Los Halcones,3,2,,,,,,,RSSSF,rsssf:uru2026:2107,,
+2026-0032,2026,Primeira fase,A,3,2026-05-17,,Deportivo Italiano de Montevideo,Bella Vista,1,4,,,,,,,RSSSF,rsssf:uru2026:2111,,
+2026-0033,2026,Primeira fase,A,3,2026-05-17,,Deutscher FK,Cooper,,,,,wo,,,,RSSSF,rsssf:uru2026:2114,,pontos para o Deutscher FK (decisão fora de campo); placar em campo 0-0
+2026-0034,2026,Primeira fase,B,3,2026-05-16,,Potencia,Lito,1,3,,,,,,,RSSSF,rsssf:uru2026:2117,,
+2026-0035,2026,Primeira fase,B,3,2026-05-16,,Salus,Artigas de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2120,,
+2026-0036,2026,Primeira fase,B,3,2026-05-16,,Parque del Plata,Deportivo LSM,0,0,,,,,,,RSSSF,rsssf:uru2026:2122,,
+2026-0037,2026,Primeira fase,B,3,2026-05-16,,Basáñez,Canadian,2,1,,,,,,,RSSSF,rsssf:uru2026:2123,,
+2026-0038,2026,Primeira fase,B,3,2026-05-19,,Durazno FC,Platense de Montevideo,0,1,,,,,,,RSSSF,rsssf:uru2026:2126,,
+2026-0039,2026,Primeira fase,C,3,2026-05-16,,Salto FC,Terremoto,1,1,,,,,,,RSSSF,rsssf:uru2026:2130,,
+2026-0040,2026,Primeira fase,C,3,2026-05-16,,Huracán Buceo,Bella Italia,0,0,,,,,,,RSSSF,rsssf:uru2026:2132,,
+2026-0041,2026,Primeira fase,C,3,2026-05-17,,Deportivo Colonia,Sud América,0,1,,,,,,,RSSSF,rsssf:uru2026:2134,,
+2026-0042,2026,Primeira fase,C,3,2026-05-17,,Los Gorriones,Villa Española,1,0,,,,,,,RSSSF,rsssf:uru2026:2136,,
+2026-0043,2026,Primeira fase,A,4,2026-05-23,,Rampla Juniors,Alto Perú,10,0,,,,,,,RSSSF,rsssf:uru2026:2143,,
+2026-0044,2026,Primeira fase,A,4,2026-05-23,,Frontera Rivera,Deutscher FK,0,8,,,,,,,RSSSF,rsssf:uru2026:2147,,
+2026-0045,2026,Primeira fase,A,4,2026-05-23,,Rocha FC,Deportivo Italiano de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2152,,
+2026-0046,2026,Primeira fase,A,4,2026-05-24,,Los Halcones,Mar de Fondo,1,2,,,,,,,RSSSF,rsssf:uru2026:2155,,
+2026-0047,2026,Primeira fase,A,4,2026-05-24,,Bella Vista,Cooper,,,,,wo,,,,RSSSF,rsssf:uru2026:2157,,pontos para o Bella Vista (decisão fora de campo); placar em campo 0-0
+2026-0048,2026,Primeira fase,B,4,2026-05-23,,Deportivo LSM,Salus,1,1,,,,,,,RSSSF,rsssf:uru2026:2160,,
+2026-0049,2026,Primeira fase,B,4,2026-05-24,,Durazno FC,Basáñez,3,0,,,,,,,RSSSF,rsssf:uru2026:2163,,
+2026-0050,2026,Primeira fase,B,4,2026-05-24,,Canadian,Potencia,1,0,,,,,,,RSSSF,rsssf:uru2026:2165,,
+2026-0051,2026,Primeira fase,B,4,2026-05-24,,Platense de Montevideo,Parque del Plata,0,1,,,,,,,RSSSF,rsssf:uru2026:2167,,
+2026-0052,2026,Primeira fase,B,4,2026-05-26,,Lito,Artigas de Montevideo,0,0,,,,,,,RSSSF,rsssf:uru2026:2170,,
+2026-0053,2026,Primeira fase,C,4,2026-05-23,,Terremoto,Villa Teresa,4,2,,,,,,,RSSSF,rsssf:uru2026:2173,,
+2026-0054,2026,Primeira fase,C,4,2026-05-23,,Deportivo Colonia,Los Gorriones,3,0,,,,,,,RSSSF,rsssf:uru2026:2176,,
+2026-0055,2026,Primeira fase,C,4,2026-05-23,,Villa Española,Huracán Buceo,2,1,,,,,,,RSSSF,rsssf:uru2026:2178,,
+2026-0056,2026,Primeira fase,C,4,2026-05-24,,Sud América,Salto FC,1,0,,,,,,,RSSSF,rsssf:uru2026:2182,,
+2026-0057,2026,Primeira fase,A,5,2026-05-30,,Deutscher FK,Bella Vista,2,0,,,,,,,RSSSF,rsssf:uru2026:2189,,
+2026-0058,2026,Primeira fase,A,5,2026-05-30,,Mar de Fondo,Alto Perú,4,0,,,,,,,RSSSF,rsssf:uru2026:2191,,
+2026-0059,2026,Primeira fase,A,5,2026-05-31,,Frontera Rivera,Los Halcones,2,1,,,,,,,RSSSF,rsssf:uru2026:2195,,
+2026-0060,2026,Primeira fase,A,5,2026-06-01,,Deportivo Italiano de Montevideo,Rampla Juniors,1,1,,,,,,,RSSSF,rsssf:uru2026:2198,,
+2026-0061,2026,Primeira fase,A,5,2026-06-01,,Cooper,Rocha FC,,,,,wo,,,,RSSSF,rsssf:uru2026:2200,,pontos para o Rocha FC (decisão fora de campo); placar em campo 0-0
+2026-0062,2026,Primeira fase,B,5,2026-05-29,,Parque del Plata,Basáñez,0,3,,,,,,,RSSSF,rsssf:uru2026:2203,,
+2026-0063,2026,Primeira fase,B,5,2026-05-30,,Salus,Lito,1,1,,,,,,,RSSSF,rsssf:uru2026:2207,,
+2026-0064,2026,Primeira fase,B,5,2026-05-31,,Potencia,Durazno FC,2,1,,,,,,,RSSSF,rsssf:uru2026:2210,,
+2026-0065,2026,Primeira fase,B,5,2026-05-31,,Deportivo LSM,Platense de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2213,,
+2026-0066,2026,Primeira fase,B,5,2026-05-31,,Artigas de Montevideo,Canadian,1,0,,,,,,,RSSSF,rsssf:uru2026:2215,,
+2026-0067,2026,Primeira fase,C,5,2026-05-30,,Huracán Buceo,Deportivo Colonia,1,4,,,,,,,RSSSF,rsssf:uru2026:2219,,
+2026-0068,2026,Primeira fase,C,5,2026-05-30,,Salto FC,Los Gorriones,0,1,,,,,,,RSSSF,rsssf:uru2026:2222,,
+2026-0069,2026,Primeira fase,C,5,2026-05-31,,Villa Teresa,Bella Italia,0,1,,,,,,,RSSSF,rsssf:uru2026:2225,,
+2026-0070,2026,Primeira fase,C,5,2026-06-02,,Terremoto,Sud América,1,0,,,,,,,RSSSF,rsssf:uru2026:2228,,
+2026-0071,2026,Primeira fase,A,6,2026-06-06,,Deportivo Italiano de Montevideo,Mar de Fondo,3,1,,,,,,,RSSSF,rsssf:uru2026:2235,,
+2026-0072,2026,Primeira fase,A,6,2026-06-07,,Los Halcones,Deutscher FK,1,3,,,,,,,RSSSF,rsssf:uru2026:2238,,
+2026-0073,2026,Primeira fase,A,6,2026-06-07,,Alto Perú,Frontera Rivera,0,1,,,,,,,RSSSF,rsssf:uru2026:2241,,
+2026-0074,2026,Primeira fase,A,6,2026-06-08,,Rocha FC,Bella Vista,2,2,,,,,,,RSSSF,rsssf:uru2026:2244,,
+2026-0075,2026,Primeira fase,A,6,2026-06-08,,Rampla Juniors,Cooper,,,,,wo,,,,RSSSF,rsssf:uru2026:2247,,pontos para o Rampla Juniors (decisão fora de campo); placar em campo 0-0
+2026-0076,2026,Primeira fase,B,6,2026-06-06,,Platense de Montevideo,Salus,2,0,,,,,,,RSSSF,rsssf:uru2026:2249,,
+2026-0077,2026,Primeira fase,B,6,2026-06-06,,Durazno FC,Artigas de Montevideo,2,2,,,,,,,RSSSF,rsssf:uru2026:2251,,
+2026-0078,2026,Primeira fase,B,6,2026-06-06,,Potencia,Parque del Plata,2,1,,,,,,,RSSSF,rsssf:uru2026:2254,,
+2026-0079,2026,Primeira fase,B,6,2026-06-06,,Canadian,Lito,1,6,,,,,,,RSSSF,rsssf:uru2026:2256,,
+2026-0080,2026,Primeira fase,B,6,2026-06-06,,Basáñez,Deportivo LSM,0,1,,,,,,,RSSSF,rsssf:uru2026:2260,,
+2026-0081,2026,Primeira fase,C,6,2026-06-06,,Huracán Buceo,Salto FC,0,0,,,,,,,RSSSF,rsssf:uru2026:2264,,
+2026-0082,2026,Primeira fase,C,6,2026-06-06,,Villa Española,Bella Italia,0,1,,,,,,,RSSSF,rsssf:uru2026:2265,,
+2026-0083,2026,Primeira fase,C,6,2026-06-07,,Los Gorriones,Terremoto,1,1,,,,,,,RSSSF,rsssf:uru2026:2268,,
+2026-0084,2026,Primeira fase,C,6,2026-06-07,,Sud América,Villa Teresa,3,1,,,,,,,RSSSF,rsssf:uru2026:2270,,
+2026-0085,2026,Primeira fase,A,7,2026-06-13,,Deutscher FK,Rocha FC,2,1,,,,,,,RSSSF,rsssf:uru2026:2278,,
+2026-0086,2026,Primeira fase,A,7,2026-06-14,,Los Halcones,Alto Perú,1,1,,,,,,,RSSSF,rsssf:uru2026:2282,,
+2026-0087,2026,Primeira fase,A,7,2026-06-14,,Frontera Rivera,Deportivo Italiano de Montevideo,0,3,,,,,,,RSSSF,rsssf:uru2026:2284,,
+2026-0088,2026,Primeira fase,A,7,2026-06-14,,Bella Vista,Rampla Juniors,3,1,,,,,,,RSSSF,rsssf:uru2026:2286,,
+2026-0089,2026,Primeira fase,A,7,2026-06-14,,Cooper,Mar de Fondo,,,,,wo,,,,RSSSF,rsssf:uru2026:2289,,pontos para o Mar de Fondo (decisão fora de campo); placar em campo 0-0
+2026-0090,2026,Primeira fase,B,7,2026-06-13,,Salus,Canadian,4,0,,,,,,,RSSSF,rsssf:uru2026:2292,,
+2026-0091,2026,Primeira fase,B,7,2026-06-13,,Deportivo LSM,Potencia,6,1,,,,,,,RSSSF,rsssf:uru2026:2295,,
+2026-0092,2026,Primeira fase,B,7,2026-06-13,,Artigas de Montevideo,Parque del Plata,1,3,,,,,,,RSSSF,rsssf:uru2026:2299,,
+2026-0093,2026,Primeira fase,B,7,2026-06-14,,Lito,Durazno FC,1,0,,,,,,,RSSSF,rsssf:uru2026:2302,,
+2026-0094,2026,Primeira fase,B,7,2026-06-14,,Platense de Montevideo,Basáñez,2,1,,,,,,,RSSSF,rsssf:uru2026:2304,,
+2026-0095,2026,Primeira fase,C,7,2026-06-13,,Bella Italia,Deportivo Colonia,0,3,,,,,,,RSSSF,rsssf:uru2026:2309,,
+2026-0096,2026,Primeira fase,C,7,2026-06-13,,Terremoto,Huracán Buceo,0,0,,,,,,,RSSSF,rsssf:uru2026:2311,,
+2026-0097,2026,Primeira fase,C,7,2026-06-14,,Sud América,Los Gorriones,0,0,,,,,,,RSSSF,rsssf:uru2026:2313,,
+2026-0098,2026,Primeira fase,C,7,2026-06-14,,Villa Teresa,Villa Española,,,,,abd,,,,RSSSF,rsssf:uru2026:2314,Andrés Alejandro Cardozo Gómez 4,abandonado ou suspenso; não vale na tabela; abandonado com 0-1 aos 63 min por lesão de jogador
+2026-0099,2026,Primeira fase,C,7,2026-06-23,,Villa Teresa,Villa Española,0,1,,,,,,,RSSSF,rsssf:uru2026:2317,,remaining 27'; jogo repetido (o primeiro foi suspenso)
+2026-0100,2026,Primeira fase,A,8,2026-06-20,,Rampla Juniors,Rocha FC,1,0,,,,,,,RSSSF,rsssf:uru2026:2324,,
+2026-0101,2026,Primeira fase,A,8,2026-06-20,,Deportivo Italiano de Montevideo,Los Halcones,4,1,,,,,,,RSSSF,rsssf:uru2026:2326,,
+2026-0102,2026,Primeira fase,A,8,2026-06-20,,Mar de Fondo,Bella Vista,0,2,,,,,,,RSSSF,rsssf:uru2026:2329,,
+2026-0103,2026,Primeira fase,A,8,2026-06-21,,Alto Perú,Deutscher FK,1,3,,,,,,,RSSSF,rsssf:uru2026:2332,,
+2026-0104,2026,Primeira fase,A,8,2026-06-21,,Cooper,Frontera Rivera,,,,,wo,,,,RSSSF,rsssf:uru2026:2335,,pontos para o Frontera Rivera (decisão fora de campo); placar em campo 0-0
+2026-0105,2026,Primeira fase,B,8,2026-03-20,,Parque del Plata,Lito,2,1,,,,,,,RSSSF,rsssf:uru2026:2338,,
+2026-0106,2026,Primeira fase,B,8,2026-03-20,,Durazno FC,Canadian,5,0,,,,,,,RSSSF,rsssf:uru2026:2340,,
+2026-0107,2026,Primeira fase,B,8,2026-03-20,,Artigas de Montevideo,Deportivo LSM,3,0,,,,,,,RSSSF,rsssf:uru2026:2343,,
+2026-0108,2026,Primeira fase,B,8,2026-03-21,,Potencia,Platense de Montevideo,0,2,,,,,,,RSSSF,rsssf:uru2026:2346,,
+2026-0109,2026,Primeira fase,B,8,2026-03-21,,Basáñez,Salus,0,5,,,,,,,RSSSF,rsssf:uru2026:2348,,
+2026-0110,2026,Primeira fase,C,8,2026-03-20,,Huracán Buceo,Sud América,0,4,,,,,,,RSSSF,rsssf:uru2026:2353,,
+2026-0111,2026,Primeira fase,C,8,2026-03-20,,Salto FC,Bella Italia,0,1,,,,,,,RSSSF,rsssf:uru2026:2356,,
+2026-0112,2026,Primeira fase,C,8,2026-03-20,,Deportivo Colonia,Villa Española,0,0,,,,,,,RSSSF,rsssf:uru2026:2358,,
+2026-0113,2026,Primeira fase,C,8,2026-03-21,,Los Gorriones,Villa Teresa,0,1,,,,,,,RSSSF,rsssf:uru2026:2360,,
+2026-0114,2026,Primeira fase,A,9,2026-06-27,,Deutscher FK,Rampla Juniors,0,2,,,,,,,RSSSF,rsssf:uru2026:2367,,
+2026-0115,2026,Primeira fase,A,9,2026-06-27,,Bella Vista,Frontera Rivera,9,0,,,,,,,RSSSF,rsssf:uru2026:2369,,
+2026-0116,2026,Primeira fase,A,9,2026-06-27,,Rocha FC,Mar de Fondo,1,1,,,,,,,RSSSF,rsssf:uru2026:2373,,
+2026-0117,2026,Primeira fase,A,9,2026-06-28,,Alto Perú,Deportivo Italiano de Montevideo,0,3,,,,,,,RSSSF,rsssf:uru2026:2376,,
+2026-0118,2026,Primeira fase,A,9,2026-06-28,,Los Halcones,Cooper,,,,,wo,,,,RSSSF,rsssf:uru2026:2378,,pontos para o Los Halcones (decisão fora de campo); placar em campo 0-0
+2026-0119,2026,Primeira fase,B,9,2026-06-27,,Basáñez,Potencia,4,1,,,,,,,RSSSF,rsssf:uru2026:2381,,
+2026-0120,2026,Primeira fase,B,9,2026-06-27,,Salus,Durazno FC,1,0,,,,,,,RSSSF,rsssf:uru2026:2384,,
+2026-0121,2026,Primeira fase,B,9,2026-06-28,,Canadian,Parque del Plata,1,4,,,,,,,RSSSF,rsssf:uru2026:2387,,
+2026-0122,2026,Primeira fase,B,9,2026-06-28,,Lito,Deportivo LSM,1,1,,,,,,,RSSSF,rsssf:uru2026:2390,,
+2026-0123,2026,Primeira fase,B,9,2026-06-28,,Platense de Montevideo,Artigas de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru2026:2392,,
+2026-0124,2026,Primeira fase,C,9,2026-06-27,,Villa Teresa,Deportivo Colonia,1,8,,,,,,,RSSSF,rsssf:uru2026:2396,,
+2026-0125,2026,Primeira fase,C,9,2026-06-28,,Los Gorriones,Huracán Buceo,1,2,,,,,,,RSSSF,rsssf:uru2026:2400,,
+2026-0126,2026,Primeira fase,C,9,2026-06-28,,Villa Española,Salto FC,0,2,,,,,,,RSSSF,rsssf:uru2026:2403,,
+2026-0127,2026,Primeira fase,C,9,2026-06-28,,Bella Italia,Terremoto,3,1,,,,,,,RSSSF,rsssf:uru2026:2405,,
+2026-0128,2026,Torneo Inicial: Semifinal,,,2026-07-04,,Deportivo Colonia,Lito,2,0,,,,,,,RSSSF,rsssf:uru2026:2464,,
+2026-0129,2026,Torneo Inicial: Semifinal,,,2026-07-05,,Deutscher FK,Rampla Juniors,1,1,4,2,,,,,RSSSF,rsssf:uru2026:2467,,pênaltis 4-2
+2026-0130,2026,Torneo Inicial: Final,,,2026-07-11,,Deutscher FK,Deportivo Colonia,3,1,,,,,,,RSSSF,rsssf:uru2026:2475,,
+2026-0131,2026,Fase final,,1,2026-07-25,,Bella Vista,Salus,4,2,,,,,,,RSSSF,rsssf:uru2026:2511,,
+2026-0132,2026,Fase final,,1,2026-07-25,,Deutscher FK,Bella Italia,1,2,,,,,,,RSSSF,rsssf:uru2026:2515,,
+2026-0133,2026,Fase final,,1,2026-07-25,,Lito,Terremoto,1,1,,,,,,,RSSSF,rsssf:uru2026:2518,,
+2026-0134,2026,Fase final,,1,2026-07-25,,Artigas de Montevideo,Huracán Buceo,2,0,,,,,,,RSSSF,rsssf:uru2026:2520,,
+2026-0135,2026,Fase final,,1,2026-07-27,,Mar de Fondo,Deportivo Italiano de Montevideo,0,1,,,,,,,RSSSF,rsssf:uru2026:2523,,
+2026-0136,2026,Fase final,,1,2026-07-27,,Platense de Montevideo,Sud América,1,2,,,,,,,RSSSF,rsssf:uru2026:2525,,
+2026-0137,2026,Fase final,,1,2026-07-27,,Deportivo Colonia,Rampla Juniors,1,0,,,,,,,RSSSF,rsssf:uru2026:2528,,
+2026-0138,2026,Fase final,,1,2026-07-27,,Durazno FC,Deportivo LSM,0,0,,,,,,,RSSSF,rsssf:uru2026:2531,,
+2026-0139,2026,Fase final,,1,2026-09-02,,Salto FC,Los Halcones,9,0,,,,,,,RSSSF,rsssf:uru2026:2533,,
+2026-0140,2026,Fase final,,2,2026-08-01,,Deutscher FK,Mar de Fondo,0,1,,,,,,,RSSSF,rsssf:uru2026:2540,,
+2026-0141,2026,Fase final,,2,2026-08-01,,Rampla Juniors,Salus,0,3,,,,,,,RSSSF,rsssf:uru2026:2542,,
+2026-0142,2026,Fase final,,2,2026-08-01,,Deportivo Italiano de Montevideo,Salto FC,1,0,,,,,,,RSSSF,rsssf:uru2026:2544,,
+2026-0143,2026,Fase final,,2,2026-08-01,,Sud América,Durazno FC,1,0,,,,,,,RSSSF,rsssf:uru2026:2546,,
+2026-0144,2026,Fase final,,2,2026-08-01,,Bella Italia,Platense de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2548,,
+2026-0145,2026,Fase final,,2,2026-08-02,,Huracán Buceo,Bella Vista,1,1,,,,,,,RSSSF,rsssf:uru2026:2551,,
+2026-0146,2026,Fase final,,2,2026-08-02,,Los Halcones,Deportivo Colonia,0,6,,,,,,,RSSSF,rsssf:uru2026:2553,,
+2026-0147,2026,Fase final,,2,2026-08-02,,Deportivo LSM,Lito,1,0,,,,,,,RSSSF,rsssf:uru2026:2556,,
+2026-0148,2026,Fase final,,2,2026-08-04,,Terremoto,Artigas de Montevideo,4,0,,,,,,,RSSSF,rsssf:uru2026:2559,,
+2026-0149,2026,Fase final,,3,2026-08-08,,Bella Vista,Rampla Juniors,3,0,,,,,,,RSSSF,rsssf:uru2026:2565,,
+2026-0150,2026,Fase final,,3,2026-08-08,,Salus,Los Halcones,6,0,,,,,,,RSSSF,rsssf:uru2026:2567,,
+2026-0151,2026,Fase final,,3,2026-08-08,,Platense de Montevideo,Mar de Fondo,0,2,,,,,,,RSSSF,rsssf:uru2026:2570,,
+2026-0152,2026,Fase final,,3,2026-08-09,,Huracán Buceo,Terremoto,1,1,,,,,,,RSSSF,rsssf:uru2026:2573,,
+2026-0153,2026,Fase final,,3,2026-08-09,,Lito,Sud América,0,0,,,,,,,RSSSF,rsssf:uru2026:2575,,
+2026-0154,2026,Fase final,,3,2026-08-09,,Salto FC,Deutscher FK,1,0,,,,,,,RSSSF,rsssf:uru2026:2576,,
+2026-0155,2026,Fase final,,3,2026-08-09,,Durazno FC,Bella Italia,0,1,,,,,,,RSSSF,rsssf:uru2026:2578,,
+2026-0156,2026,Fase final,,3,2026-08-09,,Artigas de Montevideo,Deportivo LSM,1,0,,,,,,,RSSSF,rsssf:uru2026:2580,,
+2026-0157,2026,Fase final,,3,2026-08-11,,Deportivo Colonia,Deportivo Italiano de Montevideo,1,2,,,,,,,RSSSF,rsssf:uru2026:2583,,
+2026-0158,2026,Fase final,,4,2026-08-15,,Los Halcones,Rampla Juniors,0,2,,,,,,,RSSSF,rsssf:uru2026:2588,,
+2026-0159,2026,Fase final,,4,2026-08-15,,Terremoto,Bella Vista,1,1,,,,,,,RSSSF,rsssf:uru2026:2590,,
+2026-0160,2026,Fase final,,4,2026-08-15,,Mar de Fondo,Durazno FC,0,3,,,,,,,RSSSF,rsssf:uru2026:2592,,
+2026-0161,2026,Fase final,,4,2026-08-16,,Deportivo LSM,Huracán Buceo,1,0,,,,,,,RSSSF,rsssf:uru2026:2595,,
+2026-0162,2026,Fase final,,4,2026-08-16,,Sud América,Artigas de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru2026:2597,,
+2026-0163,2026,Fase final,,4,2026-08-16,,Deutscher FK,Deportivo Colonia,0,1,,,,,,,RSSSF,rsssf:uru2026:2599,,
+2026-0164,2026,Fase final,,4,2026-08-16,,Deportivo Italiano de Montevideo,Salus,0,0,,,,,,,RSSSF,rsssf:uru2026:2601,,
+2026-0165,2026,Fase final,,4,2026-08-17,,Platense de Montevideo,Salto FC,2,1,,,,,,,RSSSF,rsssf:uru2026:2603,,
+2026-0166,2026,Fase final,,4,2026-08-17,,Bella Italia,Lito,3,0,,,,,,,RSSSF,rsssf:uru2026:2605,,
+2026-0167,2026,Fase final,,5,2026-08-22,,Bella Vista,Los Halcones,5,0,,,,,,,RSSSF,rsssf:uru2026:2611,,jogo repetido (o primeiro foi suspenso)
+2026-0168,2026,Fase final,,5,2026-08-22,,Rampla Juniors,Deportivo Italiano de Montevideo,0,1,,,,,,,RSSSF,rsssf:uru2026:2613,,
+2026-0169,2026,Fase final,,5,2026-08-23,,Lito,Mar de Fondo,0,0,,,,,,,RSSSF,rsssf:uru2026:2616,,
+2026-0170,2026,Fase final,,5,2026-08-23,,Huracán Buceo,Sud América,0,0,,,,,,,RSSSF,rsssf:uru2026:2617,,
+2026-0171,2026,Fase final,,5,2026-08-23,,Durazno FC,Salto FC,0,2,,,,,,,RSSSF,rsssf:uru2026:2618,,
+2026-0172,2026,Fase final,,5,2026-08-23,,Deportivo Colonia,Platense de Montevideo,1,2,,,,,,,RSSSF,rsssf:uru2026:2620,,
+2026-0173,2026,Fase final,,5,2026-08-23,,Terremoto,Deportivo LSM,0,2,,,,,,,RSSSF,rsssf:uru2026:2622,,
+2026-0174,2026,Fase final,,5,2026-08-24,,Salus,Deutscher FK,2,1,,,,,,,RSSSF,rsssf:uru2026:2625,,
+2026-0175,2026,Fase final,,5,2026-09-09,,Artigas de Montevideo,Bella Italia,1,1,,,,,,,RSSSF,rsssf:uru2026:2628,,
+2026-0176,2026,Fase final,,6,2026-08-28,,Mar de Fondo,Artigas de Montevideo,2,3,,,,,,,RSSSF,rsssf:uru2026:2632,,
+2026-0177,2026,Fase final,,6,2026-08-29,,Deutscher FK,Rampla Juniors,1,0,,,,,,,RSSSF,rsssf:uru2026:2636,,
+2026-0178,2026,Fase final,,6,2026-08-29,,Salto FC,Lito,1,0,,,,,,,RSSSF,rsssf:uru2026:2638,,
+2026-0179,2026,Fase final,,6,2026-08-29,,Deportivo Italiano de Montevideo,Los Halcones,3,0,,,,,,,RSSSF,rsssf:uru2026:2640,,
+2026-0180,2026,Fase final,,6,2026-08-29,,Platense de Montevideo,Salus,0,2,,,,,,,RSSSF,rsssf:uru2026:2642,,
+2026-0181,2026,Fase final,,6,2026-08-29,,Bella Italia,Huracán Buceo,1,0,,,,,,,RSSSF,rsssf:uru2026:2644,,
+2026-0182,2026,Fase final,,6,2026-08-30,,Durazno FC,Deportivo Colonia,1,1,,,,,,,RSSSF,rsssf:uru2026:2647,,
+2026-0183,2026,Fase final,,6,2026-08-31,,Sud América,Terremoto,0,0,,,,,,,RSSSF,rsssf:uru2026:2650,,
+2026-0184,2026,Fase final,,6,2026-08-31,,Deportivo LSM,Bella Vista,0,0,,,,,,,RSSSF,rsssf:uru2026:2651,,
+2026-0185,2026,Fase final,,7,2026-09-05,,Bella Vista,Deportivo Italiano de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2655,,
+2026-0186,2026,Fase final,,7,2026-09-05,,Terremoto,Bella Italia,0,1,,,,,,,RSSSF,rsssf:uru2026:2657,,
+2026-0187,2026,Fase final,,7,2026-09-05,,Huracán Buceo,Mar de Fondo,2,1,,,,,,,RSSSF,rsssf:uru2026:2659,,
+2026-0188,2026,Fase final,,7,2026-09-05,,Artigas de Montevideo,Salto FC,0,0,,,,,,,RSSSF,rsssf:uru2026:2662,,
+2026-0189,2026,Fase final,,7,2026-09-06,,Rampla Juniors,Platense de Montevideo,0,0,,,,,,,RSSSF,rsssf:uru2026:2664,,
+2026-0190,2026,Fase final,,7,2026-09-06,,Los Halcones,Deutscher FK,0,2,,,,,,,RSSSF,rsssf:uru2026:2665,,
+2026-0191,2026,Fase final,,7,2026-09-06,,Lito,Deportivo Colonia,0,1,,,,,,,RSSSF,rsssf:uru2026:2667,,
+2026-0192,2026,Fase final,,7,2026-09-06,,Deportivo LSM,Sud América,2,2,,,,,,,RSSSF,rsssf:uru2026:2669,,
+2026-0193,2026,Fase final,,7,2026-09-08,,Salus,Durazno FC,2,2,,,,,,,RSSSF,rsssf:uru2026:2672,,
+2026-0194,2026,Fase final,,8,2026-09-12,,Platense de Montevideo,Los Halcones,4,2,,,,,,,RSSSF,rsssf:uru2026:2678,,
+2026-0195,2026,Fase final,,8,2026-09-12,,Salto FC,Huracán Buceo,2,1,,,,,,,RSSSF,rsssf:uru2026:2682,,
+2026-0196,2026,Fase final,,8,2026-09-13,,Lito,Salus,1,0,,,,,,,RSSSF,rsssf:uru2026:2685,,
+2026-0197,2026,Fase final,,8,2026-09-13,,Deportivo Colonia,Artigas de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2687,,
+2026-0198,2026,Fase final,,8,2026-09-13,,Durazno FC,Rampla Juniors,1,2,,,,,,,RSSSF,rsssf:uru2026:2689,,
+2026-0199,2026,Fase final,,8,2026-09-13,,Sud América,Bella Vista,2,5,,,,,,,RSSSF,rsssf:uru2026:2692,,
+2026-0200,2026,Fase final,,8,2026-09-13,,Bella Italia,Deportivo LSM,1,1,,,,,,,RSSSF,rsssf:uru2026:2696,,
+2026-0201,2026,Fase final,,8,2026-09-14,,Mar de Fondo,Terremoto,2,0,,,,,,,RSSSF,rsssf:uru2026:2699,,
+2026-0202,2026,Fase final,,8,2026-09-15,,Deutscher FK,Deportivo Italiano de Montevideo,3,0,,,,,,,RSSSF,rsssf:uru2026:2702,,
+2026-0203,2026,Fase final,,9,2026-09-19,,Bella Vista,Deutscher FK,3,0,,,,,,,RSSSF,rsssf:uru2026:2708,,
+2026-0204,2026,Fase final,,9,2026-09-19,,Rampla Juniors,Lito,0,1,,,,,,,RSSSF,rsssf:uru2026:2710,,
+2026-0205,2026,Fase final,,9,2026-09-19,,Sud América,Bella Italia,1,4,,,,,,,RSSSF,rsssf:uru2026:2712,,
+2026-0206,2026,Fase final,,9,2026-09-19,,Deportivo LSM,Mar de Fondo,2,3,,,,,,,RSSSF,rsssf:uru2026:2715,,
+2026-0207,2026,Fase final,,9,2026-09-20,,Los Halcones,Durazno FC,0,5,,,,,,,RSSSF,rsssf:uru2026:2719,,
+2026-0208,2026,Fase final,,9,2026-09-20,,Huracán Buceo,Deportivo Colonia,0,0,,,,,,,RSSSF,rsssf:uru2026:2722,,
+2026-0209,2026,Fase final,,9,2026-09-20,,Salus,Artigas de Montevideo,2,2,,,,,,,RSSSF,rsssf:uru2026:2723,,
+2026-0210,2026,Fase final,,9,2026-09-21,,Deportivo Italiano de Montevideo,Platense de Montevideo,3,1,,,,,,,RSSSF,rsssf:uru2026:2727,,
+2026-0211,2026,Fase final,,9,2026-09-22,,Terremoto,Salto FC,2,0,,,,,,,RSSSF,rsssf:uru2026:2731,,
+2026-0212,2026,Fase final,,10,2026-09-25,,Lito,Los Halcones,4,1,,,,,,,RSSSF,rsssf:uru2026:2736,,
+2026-0213,2026,Fase final,,10,2026-09-26,,Deportivo Colonia,Terremoto,2,1,,,,,,,RSSSF,rsssf:uru2026:2741,,
+2026-0214,2026,Fase final,,10,2026-09-26,,Salus,Huracán Buceo,1,2,,,,,,,RSSSF,rsssf:uru2026:2744,,
+2026-0215,2026,Fase final,,10,2026-09-27,,Durazno FC,Deportivo Italiano de Montevideo,2,0,,,,,,,RSSSF,rsssf:uru2026:2748,,
+2026-0216,2026,Fase final,,10,2026-09-27,,Salto FC,Deportivo LSM,0,0,,,,,,,RSSSF,rsssf:uru2026:2750,,
+2026-0217,2026,Fase final,,10,2026-09-27,,Mar de Fondo,Sud América,1,2,,,,,,,RSSSF,rsssf:uru2026:2751,,
+2026-0218,2026,Fase final,,10,2026-09-27,,Platense de Montevideo,Deutscher FK,1,1,,,,,,,RSSSF,rsssf:uru2026:2753,,
+2026-0219,2026,Fase final,,10,2026-09-29,,Bella Italia,Bella Vista,0,1,,,,,,,RSSSF,rsssf:uru2026:2756,,
+2026-0220,2026,Fase final,,10,2026-10-21,,Artigas de Montevideo,Rampla Juniors,3,0,,,awd,,,,RSSSF,rsssf:uru2026:2759,,decidido fora de campo; placar dado 3-0 (o Rampla não compareceu)
+2026-0221,2026,Fase final,,11,2026-10-03,,Deutscher FK,Durazno FC,1,3,,,,,,,RSSSF,rsssf:uru2026:2763,,
+2026-0222,2026,Fase final,,11,2026-10-03,,Deportivo Italiano de Montevideo,Lito,0,1,,,,,,,RSSSF,rsssf:uru2026:2766,,
+2026-0223,2026,Fase final,,11,2026-10-03,,Los Halcones,Artigas de Montevideo,0,2,,,,,,,RSSSF,rsssf:uru2026:2768,,
+2026-0224,2026,Fase final,,11,2026-10-04,,Rampla Juniors,Huracán Buceo,1,1,,,,,,,RSSSF,rsssf:uru2026:2771,,
+2026-0225,2026,Fase final,,11,2026-10-04,,Bella Vista,Platense de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2773,,
+2026-0226,2026,Fase final,,11,2026-10-04,,Deportivo LSM,Deportivo Colonia,0,1,,,,,,,RSSSF,rsssf:uru2026:2775,,
+2026-0227,2026,Fase final,,11,2026-10-04,,Sud América,Salto FC,0,2,,,,,,,RSSSF,rsssf:uru2026:2777,,
+2026-0228,2026,Fase final,,11,2026-10-04,,Bella Italia,Mar de Fondo,3,3,,,,,,,RSSSF,rsssf:uru2026:2779,,
+2026-0229,2026,Fase final,,11,2026-10-06,,Terremoto,Salus,0,1,,,,,,,RSSSF,rsssf:uru2026:2783,,
+2026-0230,2026,Fase final,,12,2026-10-10,,Rampla Juniors,Terremoto,1,4,,,,,,,RSSSF,rsssf:uru2026:2788,,
+2026-0231,2026,Fase final,,12,2026-10-10,,Mar de Fondo,Bella Vista,0,6,,,,,,,RSSSF,rsssf:uru2026:2790,,
+2026-0232,2026,Fase final,,12,2026-10-10,,Huracán Buceo,Los Halcones,1,0,,,,,,,RSSSF,rsssf:uru2026:2793,,
+2026-0233,2026,Fase final,,12,2026-10-10,,Artigas de Montevideo,Deportivo Italiano de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru2026:2795,,
+2026-0234,2026,Fase final,,12,2026-10-11,,Lito,Deutscher FK,1,0,,,,,,,RSSSF,rsssf:uru2026:2798,,
+2026-0235,2026,Fase final,,12,2026-10-11,,Durazno FC,Platense de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru2026:2800,,
+2026-0236,2026,Fase final,,12,2026-10-11,,Salus,Deportivo LSM,0,1,,,,,,,RSSSF,rsssf:uru2026:2802,,
+2026-0237,2026,Fase final,,12,2026-10-11,,Salto FC,Bella Italia,1,0,,,,,,,RSSSF,rsssf:uru2026:2804,,
+2026-0238,2026,Fase final,,12,2026-10-13,,Deportivo Colonia,Sud América,2,2,,,,,,,RSSSF,rsssf:uru2026:2807,,
+2026-0239,2026,Fase final,,13,2026-10-17,,Platense de Montevideo,Lito,0,2,,,,,,,RSSSF,rsssf:uru2026:2813,,
+2026-0240,2026,Fase final,,13,2026-10-17,,Mar de Fondo,Salto FC,1,2,,,,,,,RSSSF,rsssf:uru2026:2815,,
+2026-0241,2026,Fase final,,13,2026-10-17,,Bella Vista,Durazno FC,2,1,,,,,,,RSSSF,rsssf:uru2026:2818,,
+2026-0242,2026,Fase final,,13,2026-10-17,,Los Halcones,Terremoto,1,3,,,,,,,RSSSF,rsssf:uru2026:2820,,
+2026-0243,2026,Fase final,,13,2026-10-17,,Deutscher FK,Artigas de Montevideo,0,1,,,,,,,RSSSF,rsssf:uru2026:2823,,
+2026-0244,2026,Fase final,,13,2026-10-18,,Deportivo LSM,Rampla Juniors,3,1,,,,,,,RSSSF,rsssf:uru2026:2826,,
+2026-0245,2026,Fase final,,13,2026-10-18,,Sud América,Salus,1,4,,,,,,,RSSSF,rsssf:uru2026:2829,,
+2026-0246,2026,Fase final,,13,2026-10-19,,Deportivo Italiano de Montevideo,Huracán Buceo,,,,,wo,,,,RSSSF,rsssf:uru2026:2833,Agustín Francisco Borello Hatay 78; Lucas Nicolás Rodríguez Lavecchia 38,pontos para o Huracán Buceo (decisão fora de campo); placar em campo 1-1; o Italiano escalou jogador irregular; os gols do jogo ficam
+2026-0247,2026,Fase final,,13,2026-10-20,,Bella Italia,Deportivo Colonia,2,1,,,,,,,RSSSF,rsssf:uru2026:2837,,
+2026-0248,2026,Fase final,,14,2026-10-24,,Lito,Durazno FC,0,0,,,,,,,RSSSF,rsssf:uru2026:2842,,
+2026-0249,2026,Fase final,,14,2026-10-24,,Salus,Bella Italia,0,0,,,,,,,RSSSF,rsssf:uru2026:2843,,
+2026-0250,2026,Fase final,,14,2026-10-24,,Huracán Buceo,Deutscher FK,0,0,,,,,,,RSSSF,rsssf:uru2026:2844,,
+2026-0251,2026,Fase final,,14,2026-10-24,,Deportivo Colonia,Mar de Fondo,4,0,,,,,,,RSSSF,rsssf:uru2026:2845,,
+2026-0252,2026,Fase final,,14,2026-10-24,,Salto FC,Bella Vista,1,2,,,,,,,RSSSF,rsssf:uru2026:2847,,
+2026-0253,2026,Fase final,,14,2026-10-25,,Rampla Juniors,Sud América,4,0,,,,,,,RSSSF,rsssf:uru2026:2851,,
+2026-0254,2026,Fase final,,14,2026-10-25,,Los Halcones,Deportivo LSM,0,8,,,,,,,RSSSF,rsssf:uru2026:2854,,
+2026-0255,2026,Fase final,,14,2026-10-25,,Artigas de Montevideo,Platense de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru2026:2858,,
+2026-0256,2026,Fase final,,14,2026-10-26,,Terremoto,Deportivo Italiano de Montevideo,0,1,,,,,,,RSSSF,rsssf:uru2026:2861,,
+2026-0257,2026,Fase final,,15,2026-10-30,,Deutscher FK,Terremoto,3,0,,,,,,,RSSSF,rsssf:uru2026:2866,,
+2026-0258,2026,Fase final,,15,2026-10-31,,Bella Vista,Lito,1,1,,,,,,,RSSSF,rsssf:uru2026:2870,,
+2026-0259,2026,Fase final,,15,2026-10-31,,Sud América,Los Halcones,6,1,,,,,,,RSSSF,rsssf:uru2026:2872,,
+2026-0260,2026,Fase final,,15,2026-10-31,,Platense de Montevideo,Huracán Buceo,1,1,,,,,,,RSSSF,rsssf:uru2026:2876,,
+2026-0261,2026,Fase final,,15,2026-10-31,,Mar de Fondo,Salus,0,3,,,,,,,RSSSF,rsssf:uru2026:2878,,
+2026-0262,2026,Fase final,,15,2026-11-01,,Durazno FC,Artigas de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2881,,
+2026-0263,2026,Fase final,,15,2026-11-01,,Salto FC,Deportivo Colonia,1,1,,,,,,,RSSSF,rsssf:uru2026:2883,,
+2026-0264,2026,Fase final,,15,2026-11-01,,Bella Italia,Rampla Juniors,1,1,,,,,,,RSSSF,rsssf:uru2026:2885,,
+2026-0265,2026,Fase final,,15,2026-11-02,,Deportivo Italiano de Montevideo,Deportivo LSM,0,3,,,,,,,RSSSF,rsssf:uru2026:2888,,
+2026-0266,2026,Fase final,,16,2026-11-14,,Deportivo Italiano de Montevideo,Sud América,3,0,,,awd,,,,RSSSF,rsssf:uru2026:2893,,decidido fora de campo; placar dado 3-0 (o Sud América perdeu por W.O.)
+2026-0267,2026,Fase final,,16,2026-11-14,,Huracán Buceo,Durazno FC,0,5,,,,,,,RSSSF,rsssf:uru2026:2894,,
+2026-0268,2026,Fase final,,16,2026-11-14,,Artigas de Montevideo,Lito,4,2,,,,,,,RSSSF,rsssf:uru2026:2897,,
+2026-0269,2026,Fase final,,16,2026-11-14,,Deportivo LSM,Deutscher FK,2,1,,,,,,,RSSSF,rsssf:uru2026:2901,,
+2026-0270,2026,Fase final,,16,2026-11-14,,Rampla Juniors,Mar de Fondo,1,4,,,,,,,RSSSF,rsssf:uru2026:2904,,
+2026-0271,2026,Fase final,,16,2026-11-14,,Los Halcones,Bella Italia,0,12,,,,,,,RSSSF,rsssf:uru2026:2908,,
+2026-0272,2026,Fase final,,16,2026-11-15,,Salus,Salto FC,1,2,,,,,,,RSSSF,rsssf:uru2026:2913,,
+2026-0273,2026,Fase final,,16,2026-11-16,,Terremoto,Platense de Montevideo,1,0,,,,,,,RSSSF,rsssf:uru2026:2917,,
+2026-0274,2026,Fase final,,16,2026-11-16,,Deportivo Colonia,Bella Vista,3,0,,,,,,,RSSSF,rsssf:uru2026:2919,,
+2026-0275,2026,Fase final,,17,,,Deutscher FK,Sud América,3,0,,,awd,,,,RSSSF,rsssf:uru2026:2923,,decidido fora de campo; placar dado 3-0 (o Sud América perdeu por W.O.)
+2026-0276,2026,Fase final,,17,,,Deportivo Colonia,Salus,3,0,,,awd,,,,RSSSF,rsssf:uru2026:2924,,decidido fora de campo; placar dado 3-0 (o Salus perdeu por W.O.)
+2026-0277,2026,Fase final,,17,2026-11-19,,Lito,Huracán Buceo,2,1,,,,,,,RSSSF,rsssf:uru2026:2926,,
+2026-0278,2026,Fase final,,17,2026-11-19,,Mar de Fondo,Los Halcones,9,1,,,,,,,RSSSF,rsssf:uru2026:2928,,
+2026-0279,2026,Fase final,,17,2026-11-24,,Durazno FC,Terremoto,3,0,,,awd,,,,RSSSF,rsssf:uru2026:2932,,decidido fora de campo; placar dado 3-0 (o Terremoto perdeu por W.O.)
+2026-0280,2026,Fase final,,17,2026-11-24,,Bella Vista,Artigas de Montevideo,2,0,,,,,,,RSSSF,rsssf:uru2026:2933,,
+2026-0281,2026,Fase final,,17,2026-11-24,,Platense de Montevideo,Deportivo LSM,2,3,,,,,,,RSSSF,rsssf:uru2026:2935,,
+2026-0282,2026,Fase final,,17,2026-11-25,,Bella Italia,Deportivo Italiano de Montevideo,3,0,,,awd,,,,RSSSF,rsssf:uru2026:2939,,decidido fora de campo; placar dado 3-0 (o Italiano perdeu por W.O.)
+2026-0283,2026,Fase final,,17,2026-11-25,,Salto FC,Rampla Juniors,3,0,,,awd,,,,RSSSF,rsssf:uru2026:2940,,decidido fora de campo; placar dado 3-0 (o Rampla perdeu por W.O.)
+2026-0284,2026,Desempate do acesso,,,2026-12-13,,Bella Italia,Deutscher FK,2,0,,,,,,,RSSSF,rsssf:uru2026:2971,,

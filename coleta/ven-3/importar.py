@@ -34,7 +34,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao, PASTA_DADOS  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes, ranking, fim_padrao, linhas as linhas_rsssf  # noqa: E402
-from rsssf_sul import chave, nota_intervalo  # noqa: E402
+from rsssf_sul import chave, nota_intervalo, suspenso  # noqa: E402
 
 PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"
 # ordem das fases (quanto maior, mais longe o clube chegou). Os torneios do ano (Apertura e Clausura) ficam no nível 0 e as
@@ -336,7 +336,9 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
         niv_ed = {f: nivel_fase(f, e.temporada) for f in {j["fase"] for j in p["jogos"]} | set(p.get("fases_tabela", ()))}
         fases = ordem_final.ordem_fases(p, p["jogos"], niv_ed, eh_mata, pv, fases_tabela=set(p.get("fases_tabela", ())))
-        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
+        if e.temporada in FASES_FINAIS_SEM_ORDEM:   # RC5-401: as duas fases finais sem ordem entre elas; os pontos da campanha
+            fases = {c: f for c, f in fases.items() if f[0] < FASES_FINAIS_SEM_ORDEM[e.temporada]}
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
@@ -354,6 +356,14 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
 
 VICES: dict[str, str] = {}
 VICE_DECIDIDO: dict[str, str] = {}
+# RC5-401 (parecer de 29/12/2026): edição -> nível das fases finais em que a posição na fase não conta. 2010/11: a fase final
+# do Apertura (RSSSF venez2011: Anzoátegui B, Arroceros, CD Lara B) e a do Clausura (Wikipédia es 2010-11: Guaraní, Anzoátegui
+# B, Táchira B) são do mesmo nível, e nenhuma fonte diz qual vale mais para o 3º (a ficha da Wikipédia deixa "tercero" vazio):
+# abaixo do campeão e do vice, os pontos da campanha toda (a ordem de antes do VEN3-014: Lara B, Táchira B, Arroceros)
+FASES_FINAIS_SEM_ORDEM: dict[str, int] = {"2010/11": 5}
+_RC5_401 = ("RC5-401: 3º a 5º pelos pontos da campanha toda; as fases finais do Apertura (RSSSF venez2011) e do Clausura "
+            "(Wikipédia es 2010-11) são do mesmo nível e nenhuma fonte diz qual vale mais para o 3º (a ficha da Wikipédia "
+            "deixa o 3º vazio)")
 _DA_2A = ("veio da 2ª divisão (um dos 6 piores do Apertura 2005/06) e não voltou a ela (a nota da RSSSF, venez06:1399-1496, é "
           "a queda da 2ª divisão, não desta liga)")
 _SUBIU = "subiu à 2ª divisão de 2006/07 (\"Promoted\" na RSSSF, venez06: top-3 do grupo do Torneo de Ascenso y Permanencia)"
@@ -369,6 +379,11 @@ OBS_CLASSIF: dict[tuple[str, str], str] = {
     **{("2007/08", c): _REB_0708 for c in ("Unión Liga Municipal", "Universitario de Monagas")},
     ("2007/08", "Universitario de Monagas"): _REB_0708[:-1] + "; desistiu no Clausura, venez08:2029)",
     **{("2006/07", c): _REB_0607 for c in ("Club Atlético Táchira", "Deportivo Valera")},
+    **{("2010/11", c): _RC5_401 for c in ("Deportivo Lara (reservas)", "Deportivo Táchira (reservas)", "Arroceros de Calabozo")},
+    # RC5-402 (parecer de 29/12/2026): o vice de 2016 na lista da temporada seguinte; a situação fica "vice"
+    ("2016", "Ureña SC (reservas)"): "RC5-402: a Wikipédia es \"Tercera División de Venezuela 2017\" põe o Ureña SC B na lista "
+                                     "dos que foram para os Torneos Estadales (es_2017:190) e ele não joga a 2017; os acessos à "
+                                     "2ª divisão foram do Atlético Guanare e do Yaracuy FC (time reserva não sobe)",
 }
 # VEN3-003: rebaixados pela regra de posição da página (2006/07 e 2007/08), conferidos com a edição seguinte. Ficam sem a
 # marca os que a regra tira mas jogam a Segunda B seguinte: 2007/08 UA Falcón e UCV Aragua (5ºs); 2006/07 Deportivo Táchira
@@ -484,7 +499,9 @@ def gravar(eds: list[dict]) -> None:
                 venc = j["m"] if j["esp"] == "wo_m" else j["v"]
                 if gm is not None:   # jogo disputado, pontos dados pelo tribunal: o placar de campo vai para a observação
                     obs.append(f"pontos para o {venc} (decisão fora de campo); placar em campo {gm}-{gv}")
-                    esp = "awd"
+                    # RC5-407 (29/12/2026; plano de coleta e D-229): com vencedor e sem placar oficial é "wo" ("awd"
+                    # sem gols é a derrota para os dois)
+                    esp = "wo"
                 else:
                     obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
@@ -562,6 +579,9 @@ def gravar(eds: list[dict]) -> None:
                 data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
                 if not data:
                     obs.append(nota_intervalo(x.data_entre))
+            # D-259 (29/12/2026; o QU-005 como regra comum, rsssf_sul.suspenso): jogo suspenso e completado em outro dia: a
+            # data em que começou, com a nota "suspenso em ... e completado em ..." no lugar do texto da página (RC5-421)
+            data, obs = suspenso(x, data, gm, esp, obs)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,

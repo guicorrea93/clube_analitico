@@ -29,7 +29,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
-from rsssf_sul import chave, nota_intervalo  # noqa: E402
+from rsssf_sul import chave, nota_intervalo, suspenso  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
 # de cada um ficam no nível 0: decidem vaga nas finais do campeonato, não o título
@@ -66,6 +66,16 @@ def especial(esp: str) -> str:
 
 # datas à mão (EC-017: 2006, a ESPN dá 29/10; EC-024: 1969, a maior goleada, 26/10/1969 pela es)
 DATA_FIXA = {("2006", "ecua06:689"): "2006-10-29", ("1969", "ecua69:200"): "1969-10-26"}
+# RC5-413 (29/12/2026): jogo adiado cuja data nova a página dá na linha de baixo, em nota (o leitor comum não a usa: com ela
+# o jogo perdia a ligação com a ESPN). A data entra no gravar, depois da ligação: a ESPN (jogo 198681) dá a data marcada,
+# 20/08/2006, e casa pela data da rodada; dela ficam hora, estádio e gols com minuto
+ADIADO = {
+    ("2006", "ecua06:487"): {
+        "data": "2006-10-03",
+        "nota": "adiado da 8ª rodada (18 a 20/08/2006) para 03/10/2006 pela erupção do vulcão Tungurahua (RSSSF: \"[Oct 3 - "
+                "postponed from Aug 18-20 because of eruption of volcano Tungurahua]\", ecua06:489); a ESPN dá a data marcada, "
+                "20/08/2006 (RC5-413)"},
+}
 
 
 def acerta_datas(e: Edicao, jogos: list[dict]) -> None:
@@ -182,7 +192,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
         # ordem da fase final de liga com todos os grupos (RC4-023: 1988, os dois grupos da 2ª fase por posição e pontos)
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
-        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
         # item 3 da parte 3b do parecer de 23/12/2026: os clubes do grupo do rebaixamento na ordem dele (a tabela publicada; com
         # dois grupos, os 1ºs antes dos 2ºs), no fim da classificação (ordem_final.ordem_rebaixamento, comum desde a parte 3a);
         # só quando todas as tabelas publicadas do grupo fecham com os jogos; senão fica pelos pontos da campanha, com nota
@@ -342,7 +352,9 @@ def gravar(eds: list[dict]) -> None:
                 venc = j["m"] if j["esp"] == "wo_m" else j["v"]
                 if gm is not None:   # jogo disputado, pontos dados pelo tribunal: o placar de campo vai para a observação
                     obs.append(f"pontos para o {venc} (decisão fora de campo); placar em campo {gm}-{gv}")
-                    esp = "awd"
+                    # RC5-407 (29/12/2026; plano de coleta e D-229): com vencedor e sem placar oficial é "wo" ("awd"
+                    # sem gols é a derrota para os dois)
+                    esp = "wo"
                 else:
                     obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
@@ -423,6 +435,14 @@ def gravar(eds: list[dict]) -> None:
                 data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
                 if not data:
                     obs.append(nota_intervalo(x.data_entre))
+            # D-259 (29/12/2026; o QU-005 como regra comum, rsssf_sul.suspenso): jogo suspenso e completado em outro dia: a
+            # data em que começou, com a nota "suspenso em ... e completado em ..." no lugar do texto da página (RC5-421)
+            data, obs = suspenso(x, data, gm, esp, obs)
+            # RC5-413 (29/12/2026): jogo adiado, com a data nova na linha de baixo; a troca vem depois da ligação com a ESPN
+            # (que dá a data marcada e casa pela data da rodada), para não perder hora, estádio e gols com minuto
+            if x and (adiado := ADIADO.get((e.temporada, x.texto))):
+                data = adiado["data"]
+                obs = [o for o in obs if o != x.nota] + [adiado["nota"]]
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,

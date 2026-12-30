@@ -64,7 +64,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 | 1993 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Junior de Barranquilla | RSSSF (col93) |
 | 1994 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Atlético Nacional | RSSSF (col94) |
 | 1995 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Junior de Barranquilla | RSSSF (col95) |
-| 1995/96 | 16 | 455 (456) | 1216 | 0 | 9 / 4 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1995/96 | 16 | 456 (456) | 1216 | 0 | 9 / 4 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1996/97 | 16 | 380 (380) | 948 | 0 | 4 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1998 | 16 | 426 (426) | 1159 | 80 | 0 / 0 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1999 | 16 | 380 (380) | 997 | 1 | 5 / 2 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -836,15 +836,13 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - tabela publicada x jogos — col96:288: Deportivo Pereira tabela [16, 3, 8, 5, 19, 23] jogos [14, 2, 7, 5, 15, 21] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — col96:288: Cortuluá tabela [16, 2, 7, 7, 15, 27] jogos [14, 2, 6, 6, 14, 25] — faltam 2 jogo(s) do clube na página
 - tabela publicada x jogos — col96:360: Deportes Tolima tabela [30, 10, 14, 6, 38, 34] jogos [30, 10, 13, 7, 38, 35] — a diferença é a do Cortuluá ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportes Tolima 1-0 Cortuluá (1996-01-28), Cortuluá 2-1 Deportes Tolima (1996-03-24)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
-- tabela publicada x jogos — col96:360: Envigado tabela [30, 10, 10, 10, 33, 33] jogos [29, 9, 10, 10, 32, 33] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:360: Envigado tabela [30, 10, 10, 10, 33, 33] jogos [30, 9, 11, 10, 32, 33] — a diferença é a do Independiente Santa Fe ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Independiente Santa Fe 1-1 Envigado (1995-08-20), Envigado 0-1 Independiente Santa Fe (1995-10-15), Envigado 1-2 Independiente Santa Fe (1996-01-21), Independiente Santa Fe 1-1 Envigado (1996-03-17), Envigado 2-0 Independiente Santa Fe, Independiente Santa Fe 3-1 Envigado); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - tabela publicada x jogos — col96:360: Cortuluá tabela [30, 10, 9, 11, 35, 43] jogos [30, 11, 8, 11, 36, 43] — a diferença é a do Deportes Tolima ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportes Tolima 1-0 Cortuluá (1996-01-28), Cortuluá 2-1 Deportes Tolima (1996-03-24)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
-- tabela publicada x jogos — col96:360: Atlético Bucaramanga tabela [30, 6, 13, 11, 26, 41] jogos [29, 6, 12, 11, 26, 41] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:360: Independiente Santa Fe tabela [30, 8, 7, 15, 43, 53] jogos [30, 8, 8, 14, 43, 52] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
+- tabela publicada x jogos — col96:360: Independiente Santa Fe tabela [30, 8, 7, 15, 43, 53] jogos [30, 8, 8, 14, 43, 52] — a diferença é a do Envigado ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Independiente Santa Fe 1-1 Envigado (1995-08-20), Envigado 0-1 Independiente Santa Fe (1995-10-15), Envigado 1-2 Independiente Santa Fe (1996-01-21), Independiente Santa Fe 1-1 Envigado (1996-03-17), Envigado 2-0 Independiente Santa Fe, Independiente Santa Fe 3-1 Envigado); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - tabela publicada x jogos — col96:723: Deportes Tolima tabela [48, 18, 19, 11, 60, 58] jogos [48, 18, 18, 12, 60, 59] — a diferença é a do Cortuluá ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportes Tolima 1-0 Cortuluá (1996-01-28), Cortuluá 2-1 Deportes Tolima (1996-03-24)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
-- tabela publicada x jogos — col96:723: Envigado tabela [48, 15, 17, 16, 52, 52] jogos [47, 14, 17, 16, 51, 52] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — col96:723: Atlético Bucaramanga tabela [48, 12, 18, 18, 44, 61] jogos [47, 12, 17, 18, 44, 61] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — col96:723: Envigado tabela [48, 15, 17, 16, 52, 52] jogos [48, 14, 18, 16, 51, 52] — a diferença é a do Independiente Santa Fe ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Independiente Santa Fe 1-1 Envigado (1995-08-20), Envigado 0-1 Independiente Santa Fe (1995-10-15), Envigado 1-2 Independiente Santa Fe (1996-01-21), Independiente Santa Fe 1-1 Envigado (1996-03-17), Envigado 2-0 Independiente Santa Fe, Independiente Santa Fe 3-1 Envigado); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - tabela publicada x jogos — col96:723: Cortuluá tabela [48, 12, 18, 18, 52, 72] jogos [48, 13, 17, 18, 53, 72] — a diferença é a do Deportes Tolima ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Deportes Tolima 1-0 Cortuluá (1996-01-28), Cortuluá 2-1 Deportes Tolima (1996-03-24)); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
-- tabela publicada x jogos — col96:723: Independiente Santa Fe tabela [48, 14, 12, 22, 71, 80] jogos [48, 14, 13, 21, 71, 79] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
+- tabela publicada x jogos — col96:723: Independiente Santa Fe tabela [48, 14, 12, 22, 71, 80] jogos [48, 14, 13, 21, 71, 79] — a diferença é a do Envigado ao contrário: cabe num placar diferente de um jogo entre os dois (na fonte dos jogos: Independiente Santa Fe 1-1 Envigado (1995-08-20), Envigado 0-1 Independiente Santa Fe (1995-10-15), Envigado 1-2 Independiente Santa Fe (1996-01-21), Independiente Santa Fe 1-1 Envigado (1996-03-17), Envigado 2-0 Independiente Santa Fe, Independiente Santa Fe 3-1 Envigado); a página não diz qual, e nenhuma 2ª fonte dos jogos confirma outro placar
 - corrigido — Deportivo Cali x América de Cali (None): 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
 - corrigido — Independiente Medellín x Atlético Nacional (None): 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
 - corrigido — Independiente Santa Fe x Millonarios (None): 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
@@ -853,6 +851,9 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - corrigido — Deportivo Pereira x Once Caldas (None): 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
 - corrigido — Envigado x Atlético Bucaramanga (None): 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
 - corrigido — Deportes Quindío x Cortuluá (None): 2ª cópia da "Fecha 16 (derbies)", rodada interzonal listada também na seção do grupo A (col96:155-162) (RC5-028)
+- corrigido — Atlético Huila x Deportivo Cali (1996-02-21): data própria do jogo, 07/03/1996, escrita no título da rodada de 21/02 (RC5-411)
+- corrigido — Millonarios x Atlético Bucaramanga (1996-02-21): data própria do jogo, 07/03/1996, escrita no título da rodada de 21/02 (RC5-411)
+- corrigido — Deportivo Pereira x América de Cali (1996-03-03): jogo antecipado para 07/03/1996 ("Played ahead (7/03/96)", col96:509) (RC5-411)
 - jogo repetido na página (mesmo placar e data) — América de Cali x Deportivo Cali (col96:225): fica de fora
 - jogo repetido na página (mesmo placar e data) — Atlético Nacional x Independiente Medellín (col96:226): fica de fora
 - jogo repetido na página (mesmo placar e data) — Millonarios x Independiente Santa Fe (col96:227): fica de fora
@@ -861,7 +862,6 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - jogo repetido na página (mesmo placar e data) — Once Caldas x Deportivo Pereira (col96:230): fica de fora
 - jogo repetido na página (mesmo placar e data) — Atlético Bucaramanga x Envigado (col96:231): fica de fora
 - jogo repetido na página (mesmo placar e data) — Cortuluá x Deportes Quindío (col96:232): fica de fora
-- linha lida como jogo e descartada (clube não reconhecido): col96:555 «ATLTICO BUCARAMANGA x ENVIGADO F.C»
 
 ### 1996/97
 

@@ -66,13 +66,13 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 | 1958 | 8 | 0 (0) | 0 | 0 | 0 / 0 | Olimpia | RSSSF (parahist, tabela parcial) |
 | 1959 | 10 | 0 (0) | 0 | 0 | 0 / 0 | Olimpia | RSSSF (parahist, tabela parcial) |
 | 1960 | 10 | 136 (136) | 439 | 0 | 0 / 0 | Olimpia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1961 | 11 | 118 (118) | 384 | 0 | 2 / 0 | Cerro Porteño | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1961 | 11 | 118 (118) | 384 | 0 | 2 / 0 | Cerro Porteño | RSSSF (para61) |
 | 1962 | 11 | 110 (110) | 412 | 0 | 1 / 0 | Olimpia | RSSSF (para62) |
-| 1963 | 11 | 114 (113) | 365 | 0 | 1 / 0 | Cerro Porteño | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1963 | 11 | 114 (113) | 365 | 0 | 1 / 0 | Cerro Porteño | RSSSF (para63) |
 | 1964 | 10 | 90 (90) | 223 | 0 | 1 / 0 | Guaraní de Asunción | RSSSF (para64) |
 | 1965 | 9 | 76 (75) | 204 | 0 | 0 / 1 | Olimpia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1966 | 9 | 72 (72) | 187 | 0 | 1 / 0 | Cerro Porteño | RSSSF (para66) |
-| 1967 | 9 | 110 (110) | 282 | 0 | 1 / 2 | Guaraní de Asunción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1967 | 9 | 110 (110) | 282 | 0 | 1 / 2 | Guaraní de Asunción | RSSSF (para67) |
 | 1968 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Olimpia | lista de campeões e vices da RSSSF (parachamp.html) |
 | 1969 | 3 | 0 (0) | 0 | 0 | 0 / 0 | Guaraní de Asunción | RSSSF (para69, tabela parcial) |
 | 1970 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Cerro Porteño | lista de campeões e vices da RSSSF (parachamp.html) |
@@ -128,7 +128,7 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 | 2014 Apertura | 12 | 132 (132) | 385 | 371 | 1 / 0 | Libertad | RSSSF (para2014) |
 | 2014 Clausura | 12 | 132 (132) | 341 | 334 | 1 / 0 | Libertad | RSSSF (para2014) |
 | 2015 Apertura | 12 | 132 (132) | 372 | 372 | 1 / 0 | Cerro Porteño | RSSSF (para2015) |
-| 2015 Clausura | 12 | 133 (133) | 386 | 386 | 1 / 0 | Olimpia | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2015 Clausura | 12 | 133 (133) | 386 | 386 | 1 / 0 | Olimpia | RSSSF (para2015) |
 | 2016 Apertura | 12 | 132 (132) | 433 | 423 | 1 / 0 | Libertad | RSSSF (para2016) |
 | 2016 Clausura | 12 | 132 (132) | 354 | 354 | 1 / 0 | Guaraní de Asunción | RSSSF (para2016) |
 | 2017 Apertura | 12 | 133 (133) | 340 | 340 | 0 / 0 | Libertad | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |

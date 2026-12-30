@@ -1061,7 +1061,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1939-0058,1939,Primeira fase,,12,,,Defensor Sporting,Sud América,2,1,,,,,,,RSSSF,rsssf:uru39:121,,
 1939-0059,1939,Primeira fase,,12,,,Central Español,River Plate de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru39:122,,
 1939-0060,1939,Primeira fase,,12,,,Racing de Montevideo,Liverpool de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru39:123,,
-1939-0061,1939,Primeira fase,,13,,,Nacional,Racing de Montevideo,,,,,awd,,,,RSSSF,rsssf:uru39:127,,"pontos para o Racing de Montevideo (decisão fora de campo); placar em campo 6-1; *, awarded to Racing"
+1939-0061,1939,Primeira fase,,13,,,Nacional,Racing de Montevideo,,,,,wo,,,,RSSSF,rsssf:uru39:127,,"pontos para o Racing de Montevideo (decisão fora de campo); placar em campo 6-1; *, awarded to Racing"
 1939-0062,1939,Primeira fase,,13,,,Montevideo Wanderers,Peñarol,2,2,,,,,,,RSSSF,rsssf:uru39:128,,
 1939-0063,1939,Primeira fase,,13,,,River Plate de Montevideo,Bella Vista,1,1,,,,,,,RSSSF,rsssf:uru39:129,,
 1939-0064,1939,Primeira fase,,13,,,Liverpool de Montevideo,Sud América,1,0,,,,,,,RSSSF,rsssf:uru39:130,,
@@ -5018,31 +5018,31 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0009,1997,Apertura,,2,1997-03-08,,Danubio,Rentistas,0,1,,,,,,,RSSSF,rsssf:uru97:44,,
 1997-0010,1997,Apertura,,2,1997-03-08,,Racing de Montevideo,Huracán Buceo,0,1,,,,,,,RSSSF,rsssf:uru97:45,,
 1997-0011,1997,Apertura,,2,1997-03-08,,Cerro,Liverpool de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru97:46,,
-1997-0012,1997,Apertura,,2,1997-03-08,,Peñarol,River Plate de Montevideo,2,3,,,,,,,RSSSF,rsssf:uru97:47,,Apr 9
+1997-0012,1997,Apertura,,2,1997-04-09,,Peñarol,River Plate de Montevideo,2,3,,,,,,,RSSSF,rsssf:uru97:47,,
 1997-0013,1997,Apertura,,3,1997-03-15,,Danubio,Nacional,0,1,,,,,,,RSSSF,rsssf:uru97:50,,
 1997-0014,1997,Apertura,,3,1997-03-15,,Rentistas,River Plate de Montevideo,1,4,,,,,,,RSSSF,rsssf:uru97:51,,
 1997-0015,1997,Apertura,,3,1997-03-15,,Defensor Sporting,Cerro,1,0,,,,,,,RSSSF,rsssf:uru97:52,,
 1997-0016,1997,Apertura,,3,1997-03-15,,Liverpool de Montevideo,Montevideo Wanderers,2,1,,,,,,,RSSSF,rsssf:uru97:53,,
 1997-0017,1997,Apertura,,3,1997-03-15,,Huracán Buceo,Rampla Juniors,1,2,,,,,,,RSSSF,rsssf:uru97:54,,
-1997-0018,1997,Apertura,,3,1997-03-15,,Peñarol,Racing de Montevideo,4,0,,,,,,,RSSSF,rsssf:uru97:55,,Mar 25
+1997-0018,1997,Apertura,,3,1997-03-25,,Peñarol,Racing de Montevideo,4,0,,,,,,,RSSSF,rsssf:uru97:55,,
 1997-0019,1997,Apertura,,4,1997-03-22,,Peñarol,Rentistas,3,0,,,,,,,RSSSF,rsssf:uru97:58,,
 1997-0020,1997,Apertura,,4,1997-03-22,,Nacional,Huracán Buceo,5,1,,,,,,,RSSSF,rsssf:uru97:59,,
 1997-0021,1997,Apertura,,4,1997-03-22,,Defensor Sporting,Liverpool de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru97:60,,
 1997-0022,1997,Apertura,,4,1997-03-22,,River Plate de Montevideo,Danubio,3,1,,,,,,,RSSSF,rsssf:uru97:61,,
 1997-0023,1997,Apertura,,4,1997-03-22,,Cerro,Montevideo Wanderers,1,1,,,,,,,RSSSF,rsssf:uru97:62,,
-1997-0024,1997,Apertura,,4,1997-03-22,,Racing de Montevideo,Rampla Juniors,0,1,,,,,,,RSSSF,rsssf:uru97:63,,Mar 30
+1997-0024,1997,Apertura,,4,1997-03-30,,Racing de Montevideo,Rampla Juniors,0,1,,,,,,,RSSSF,rsssf:uru97:63,,
 1997-0025,1997,Apertura,,5,1997-04-05,,Racing de Montevideo,River Plate de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru97:66,,
 1997-0026,1997,Apertura,,5,1997-04-05,,Montevideo Wanderers,Peñarol,1,4,,,,,,,RSSSF,rsssf:uru97:67,,
 1997-0027,1997,Apertura,,5,1997-04-05,,Huracán Buceo,Cerro,1,0,,,,,,,RSSSF,rsssf:uru97:68,,
 1997-0028,1997,Apertura,,5,1997-04-05,,Rentistas,Defensor Sporting,0,4,,,,,,,RSSSF,rsssf:uru97:69,,
 1997-0029,1997,Apertura,,5,1997-04-05,,Danubio,Rampla Juniors,1,0,,,,,,,RSSSF,rsssf:uru97:70,,
-1997-0030,1997,Apertura,,5,1997-04-05,,Liverpool de Montevideo,Nacional,0,3,,,,,,,RSSSF,rsssf:uru97:71,,May 22
+1997-0030,1997,Apertura,,5,1997-05-22,,Liverpool de Montevideo,Nacional,0,3,,,,,,,RSSSF,rsssf:uru97:71,,
 1997-0031,1997,Apertura,,6,1997-04-12,,Peñarol,Defensor Sporting,2,1,,,,,,,RSSSF,rsssf:uru97:74,,
 1997-0032,1997,Apertura,,6,1997-04-12,,Danubio,Racing de Montevideo,4,1,,,,,,,RSSSF,rsssf:uru97:75,,
 1997-0033,1997,Apertura,,6,1997-04-12,,Montevideo Wanderers,Huracán Buceo,2,0,,,,,,,RSSSF,rsssf:uru97:76,,
 1997-0034,1997,Apertura,,6,1997-04-12,,River Plate de Montevideo,Rampla Juniors,4,0,,,,,,,RSSSF,rsssf:uru97:77,,
 1997-0035,1997,Apertura,,6,1997-04-12,,Liverpool de Montevideo,Rentistas,0,0,,,,,,,RSSSF,rsssf:uru97:78,,
-1997-0036,1997,Apertura,,6,1997-04-12,,Nacional,Cerro,5,2,,,,,,,RSSSF,rsssf:uru97:79,,Apr 27
+1997-0036,1997,Apertura,,6,1997-04-27,,Nacional,Cerro,5,2,,,,,,,RSSSF,rsssf:uru97:79,,
 1997-0037,1997,Apertura,,7,1997-04-19,,Montevideo Wanderers,Nacional,0,2,,,,,,,RSSSF,rsssf:uru97:82,,
 1997-0038,1997,Apertura,,7,1997-04-19,,Liverpool de Montevideo,Peñarol,1,1,,,,,,,RSSSF,rsssf:uru97:83,,
 1997-0039,1997,Apertura,,7,1997-04-19,,Defensor Sporting,River Plate de Montevideo,1,2,,,,,,,RSSSF,rsssf:uru97:84,,
@@ -5061,14 +5061,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0052,1997,Apertura,,9,1997-05-10,,Montevideo Wanderers,River Plate de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru97:101,,
 1997-0053,1997,Apertura,,9,1997-05-10,,Danubio,Cerro,1,0,,,,,,,RSSSF,rsssf:uru97:102,,
 1997-0054,1997,Apertura,,9,1997-05-10,,Liverpool de Montevideo,Rampla Juniors,2,0,,,,,,,RSSSF,rsssf:uru97:103,,
-1997-0055,1997,Apertura,,10,1997-05-17,,Danubio,Montevideo Wanderers,1,1,,,,,,,RSSSF,rsssf:uru97:106,,Mar 30
+1997-0055,1997,Apertura,,10,1997-03-30,,Danubio,Montevideo Wanderers,1,1,,,,,,,RSSSF,rsssf:uru97:106,,
 1997-0056,1997,Apertura,,10,1997-05-17,,Nacional,Defensor Sporting,4,2,,,,,,,RSSSF,rsssf:uru97:107,,
 1997-0057,1997,Apertura,,10,1997-05-17,,Cerro,Peñarol,1,1,,,,,,,RSSSF,rsssf:uru97:108,,
 1997-0058,1997,Apertura,,10,1997-05-17,,River Plate de Montevideo,Huracán Buceo,3,3,,,,,,,RSSSF,rsssf:uru97:109,,
 1997-0059,1997,Apertura,,10,1997-05-17,,Rampla Juniors,Rentistas,3,0,,,,,,,RSSSF,rsssf:uru97:110,,
 1997-0060,1997,Apertura,,10,1997-05-17,,Liverpool de Montevideo,Racing de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru97:111,,
-1997-0061,1997,Apertura,,11,1997-05-24,,Liverpool de Montevideo,Danubio,1,0,,,,,,,RSSSF,rsssf:uru97:114,,Apr 27
-1997-0062,1997,Apertura,,11,1997-05-24,,Racing de Montevideo,Montevideo Wanderers,0,0,,,,,,,RSSSF,rsssf:uru97:115,,Apr 27
+1997-0061,1997,Apertura,,11,1997-04-27,,Liverpool de Montevideo,Danubio,1,0,,,,,,,RSSSF,rsssf:uru97:114,,
+1997-0062,1997,Apertura,,11,1997-04-27,,Racing de Montevideo,Montevideo Wanderers,0,0,,,,,,,RSSSF,rsssf:uru97:115,,
 1997-0063,1997,Apertura,,11,1997-05-24,,Huracán Buceo,Peñarol,3,1,,,,,,,RSSSF,rsssf:uru97:116,,
 1997-0064,1997,Apertura,,11,1997-05-24,,Rampla Juniors,Defensor Sporting,1,1,,,,,,,RSSSF,rsssf:uru97:117,,
 1997-0065,1997,Apertura,,11,1997-05-24,,Rentistas,Nacional,1,0,,,,,,,RSSSF,rsssf:uru97:118,,
@@ -5149,7 +5149,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0003,1998,Apertura,,1,1998-03-14,,Montevideo Wanderers,Rampla Juniors,4,2,,,awd,,,,RSSSF,rsssf:uru98:34,,decidido fora de campo; awarded 4-2 due to ineligible player; originally 1-2
 1998-0004,1998,Apertura,,1,1998-03-14,,Huracán Buceo,Bella Vista,0,0,,,,,,,RSSSF,rsssf:uru98:35,,
 1998-0005,1998,Apertura,,1,1998-03-14,,Liverpool de Montevideo,Rentistas,0,0,,,,,,,RSSSF,rsssf:uru98:36,,
-1998-0006,1998,Apertura,,1,1998-03-14,,Nacional,Danubio,7,1,,,,,,,RSSSF,rsssf:uru98:37,,Apr 8
+1998-0006,1998,Apertura,,1,1998-04-08,,Nacional,Danubio,7,1,,,,,,,RSSSF,rsssf:uru98:37,,
 1998-0007,1998,Apertura,,2,1998-03-21,,Danubio,Peñarol,0,1,,,,,,,RSSSF,rsssf:uru98:40,,
 1998-0008,1998,Apertura,,2,1998-03-21,,Nacional,Defensor Sporting,2,1,,,,,,,RSSSF,rsssf:uru98:41,,
 1998-0009,1998,Apertura,,2,1998-03-21,,Huracán Buceo,River Plate de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru98:42,,
@@ -5161,13 +5161,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0015,1998,Apertura,,3,1998-03-28,,Rampla Juniors,Defensor Sporting,1,1,,,,,,,RSSSF,rsssf:uru98:50,,
 1998-0016,1998,Apertura,,3,1998-03-28,,Villa Española,Rentistas,0,0,,,,,,,RSSSF,rsssf:uru98:51,,
 1998-0017,1998,Apertura,,3,1998-03-28,,Montevideo Wanderers,Bella Vista,1,1,,,,,,,RSSSF,rsssf:uru98:52,,
-1998-0018,1998,Apertura,,3,1998-03-28,,Liverpool de Montevideo,Peñarol,1,5,,,,,,,RSSSF,rsssf:uru98:53,,May 2
+1998-0018,1998,Apertura,,3,1998-05-02,,Liverpool de Montevideo,Peñarol,1,5,,,,,,,RSSSF,rsssf:uru98:53,,
 1998-0019,1998,Apertura,,4,1998-04-04,,Peñarol,Huracán Buceo,2,1,,,,,,,RSSSF,rsssf:uru98:56,,
 1998-0020,1998,Apertura,,4,1998-04-04,,Defensor Sporting,Liverpool de Montevideo,2,1,,,,,,,RSSSF,rsssf:uru98:57,,
 1998-0021,1998,Apertura,,4,1998-04-04,,Danubio,River Plate de Montevideo,1,2,,,,,,,RSSSF,rsssf:uru98:58,,
 1998-0022,1998,Apertura,,4,1998-04-04,,Villa Española,Montevideo Wanderers,1,1,,,,,,,RSSSF,rsssf:uru98:59,,
 1998-0023,1998,Apertura,,4,1998-04-04,,Rentistas,Bella Vista,1,1,,,,,,,RSSSF,rsssf:uru98:60,,
-1998-0024,1998,Apertura,,4,1998-04-04,,Nacional,Rampla Juniors,3,1,,,,,,,RSSSF,rsssf:uru98:61,,May 3
+1998-0024,1998,Apertura,,4,1998-05-03,,Nacional,Rampla Juniors,3,1,,,,,,,RSSSF,rsssf:uru98:61,,
 1998-0025,1998,Apertura,,5,1998-04-11,,Montevideo Wanderers,Nacional,2,3,,,,,,,RSSSF,rsssf:uru98:64,,
 1998-0026,1998,Apertura,,5,1998-04-11,,Peñarol,Bella Vista,0,1,,,,,,,RSSSF,rsssf:uru98:65,,
 1998-0027,1998,Apertura,,5,1998-04-11,,Huracán Buceo,Villa Española,0,1,,,,,,,RSSSF,rsssf:uru98:66,,
@@ -5182,7 +5182,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0036,1998,Apertura,,6,1998-04-18,,Defensor Sporting,Danubio,1,3,,,,,,,RSSSF,rsssf:uru98:77,,
 1998-0037,1998,Apertura,,7,1998-04-25,,Bella Vista,Nacional,1,0,,,,,,,RSSSF,rsssf:uru98:80,,
 1998-0038,1998,Apertura,,7,1998-04-25,,Peñarol,Montevideo Wanderers,2,1,,,,,,,RSSSF,rsssf:uru98:81,,
-1998-0039,1998,Apertura,,7,1998-04-25,,Rampla Juniors,River Plate de Montevideo,0,4,,,,,,,RSSSF,rsssf:uru98:82,,abd at 0-1 in 61'; finished Jun 3
+1998-0039,1998,Apertura,,7,1998-04-25,,Rampla Juniors,River Plate de Montevideo,0,4,,,,,,,RSSSF,rsssf:uru98:82,,suspenso em 25/04/1998 (aos 61') e completado em 03/06/1998
 1998-0040,1998,Apertura,,7,1998-04-25,,Liverpool de Montevideo,Huracán Buceo,0,1,,,,,,,RSSSF,rsssf:uru98:83,,
 1998-0041,1998,Apertura,,7,1998-04-25,,Rentistas,Defensor Sporting,0,0,,,,,,,RSSSF,rsssf:uru98:84,,
 1998-0042,1998,Apertura,,7,1998-04-25,,Danubio,Villa Española,2,1,,,,,,,RSSSF,rsssf:uru98:85,,
@@ -5192,13 +5192,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0046,1998,Apertura,,8,1998-05-10,,Huracán Buceo,Defensor Sporting,1,1,,,,,,,RSSSF,rsssf:uru98:91,,
 1998-0047,1998,Apertura,,8,1998-05-10,,River Plate de Montevideo,Bella Vista,2,3,,,,,,,RSSSF,rsssf:uru98:92,,
 1998-0048,1998,Apertura,,8,1998-05-10,,Montevideo Wanderers,Liverpool de Montevideo,0,0,,,,,,,RSSSF,rsssf:uru98:93,,
-1998-0049,1998,Apertura,,9,1998-05-17,,Huracán Buceo,Rampla Juniors,1,1,,,,,,,RSSSF,rsssf:uru98:96,,May 13
-1998-0050,1998,Apertura,,9,1998-05-17,,Rentistas,River Plate de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru98:97,,May 16
+1998-0049,1998,Apertura,,9,1998-05-13,,Huracán Buceo,Rampla Juniors,1,1,,,,,,,RSSSF,rsssf:uru98:96,,
+1998-0050,1998,Apertura,,9,1998-05-16,,Rentistas,River Plate de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru98:97,,
 1998-0051,1998,Apertura,,9,1998-05-17,,Nacional,Peñarol,2,0,,,,,,,RSSSF,rsssf:uru98:98,,
 1998-0052,1998,Apertura,,9,1998-05-17,,Danubio,Bella Vista,0,0,,,,,,,RSSSF,rsssf:uru98:99,,
 1998-0053,1998,Apertura,,9,1998-05-17,,Defensor Sporting,Montevideo Wanderers,1,0,,,,,,,RSSSF,rsssf:uru98:100,,
 1998-0054,1998,Apertura,,9,1998-05-17,,Liverpool de Montevideo,Villa Española,0,1,,,,,,,RSSSF,rsssf:uru98:101,,
-1998-0055,1998,Apertura,,10,1998-05-30,,Villa Española,Rampla Juniors,2,0,,,,,,,RSSSF,rsssf:uru98:104,,May 6
+1998-0055,1998,Apertura,,10,1998-05-06,,Villa Española,Rampla Juniors,2,0,,,,,,,RSSSF,rsssf:uru98:104,,
 1998-0056,1998,Apertura,,10,1998-05-30,,Nacional,Liverpool de Montevideo,2,0,,,,,,,RSSSF,rsssf:uru98:105,,
 1998-0057,1998,Apertura,,10,1998-05-30,,Peñarol,River Plate de Montevideo,1,3,,,,,,,RSSSF,rsssf:uru98:106,,
 1998-0058,1998,Apertura,,10,1998-05-30,,Rentistas,Huracán Buceo,1,3,,,,,,,RSSSF,rsssf:uru98:107,,
@@ -8555,7 +8555,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0066,2011/12,Apertura,,9,2011-10-08,17:00,Peñarol,Fénix,2,1,,,,Centenario,Montevideo,,RSSSF,rsssf:uru2012:211 ogol:2167628 espn:329963,,
 2011-12-0067,2011/12,Apertura,,9,2011-10-09,11:00,River Plate de Montevideo,Cerro Largo,2,1,,,,Parque Federico Omar Saroldi,Montevideo,,RSSSF,rsssf:uru2012:214 ogol:2167629 espn:329966,,
 2011-12-0068,2011/12,Apertura,,9,2011-10-09,16:30,Montevideo Wanderers,Liverpool de Montevideo,0,1,,,,Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2012:216 ogol:2167631 espn:329969,,
-2011-12-0069,2011/12,Apertura,,9,2011-10-09,16:30,Danubio,Racing de Montevideo,,,,,awd,Jardines del Hipódromo,Montevideo,,RSSSF,rsssf:uru2012:218 ogol:2167632 espn:329970,Mathías Guzmán 31; Aníbal Hernández 39]                       ineligible player,pontos para o Danubio (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Danubio; Racing used
+2011-12-0069,2011/12,Apertura,,9,2011-10-09,16:30,Danubio,Racing de Montevideo,,,,,wo,Jardines del Hipódromo,Montevideo,,RSSSF,rsssf:uru2012:218 ogol:2167632 espn:329970,Mathías Guzmán 31; Aníbal Hernández 39]                       ineligible player,pontos para o Danubio (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Danubio; Racing used
 2011-12-0070,2011/12,Apertura,,9,2011-10-09,16:30,Rampla Juniors,Cerrito,1,3,,,,Olímpico,Montevideo,,RSSSF,rsssf:uru2012:220 ogol:2167630 espn:329967,,
 2011-12-0071,2011/12,Apertura,,9,2011-10-09,17:00,Nacional,Rentistas,3,0,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2012:222 ogol:2167633 espn:329965,,
 2011-12-0072,2011/12,Apertura,,9,2011-10-09,19:15,Defensor Sporting,Cerro,2,3,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2012:224 ogol:2167634 espn:329968,,
@@ -9946,7 +9946,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0125,2017,Intermedio,B,1,2017-05-28,19:00,Nacional,River Plate de Montevideo,2,1,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2017:409 ogol:5377320 espn:479220,,
 2017-0126,2017,Intermedio,B,1,2017-05-28,15:30,Juventud de Las Piedras,Montevideo Wanderers,0,1,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2017:411 ogol:5377321 espn:479225,,
 2017-0127,2017,Intermedio,B,1,2017-05-28,15:30,Cerro,Racing de Montevideo,0,2,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2017:413 ogol:5377319 espn:479226,,
-2017-0128,2017,Intermedio,B,1,2017-05-28,15:30,Sud América,Danubio,,,,,awd,Parque Palermo,Montevideo,,RSSSF,rsssf:uru2017:415 ogol:5377322 espn:479222,Agustín González Pereira 57;            Sud América entered the dressing room at half-time; Abdiel Arroyo 50,pontos para o Danubio (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Danubio as suspended coach of
+2017-0128,2017,Intermedio,B,1,2017-05-28,15:30,Sud América,Danubio,,,,,wo,Parque Palermo,Montevideo,,RSSSF,rsssf:uru2017:415 ogol:5377322 espn:479222,Agustín González Pereira 57;            Sud América entered the dressing room at half-time; Abdiel Arroyo 50,pontos para o Danubio (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Danubio as suspended coach of
 2017-0129,2017,Intermedio,A,2,2017-06-03,15:00,Fénix,Liverpool de Montevideo,1,1,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2017:422 ogol:5377296 espn:479215,,
 2017-0130,2017,Intermedio,A,2,2017-06-04,15:00,El Tanque Sisley,Plaza Colonia,0,0,,,,Obdulio Varela,Montevideo,,RSSSF,rsssf:uru2017:425 ogol:5377298 espn:479218,,
 2017-0131,2017,Intermedio,A,2,2017-06-04,15:00,Rampla Juniors,Defensor Sporting,1,2,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2017:426 ogol:5377297 espn:479213,,
@@ -10130,7 +10130,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0005,2018,Apertura,,1,2018-02-04,17:00,Cerro,Liverpool de Montevideo,1,1,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2018:62 ogol:5950959 espn:506696,,
 2018-0006,2018,Apertura,,1,2018-02-04,19:30,Defensor Sporting,Atenas de San Carlos,3,0,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2018:64 ogol:5950961 espn:506692,,
 2018-0007,2018,Apertura,,1,2018-02-04,19:30,Racing de Montevideo,Peñarol,0,2,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:66 ogol:5950962 espn:506698,,
-2018-0008,2018,Apertura,,1,2018-02-04,17:00,Montevideo Wanderers,El Tanque Sisley,,,,,awd,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:68 ogol:5950957 espn:506695,,pontos para o Montevideo Wanderers (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Wanderers
+2018-0008,2018,Apertura,,1,2018-02-04,17:00,Montevideo Wanderers,El Tanque Sisley,,,,,wo,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:68 ogol:5950957 espn:506695,,pontos para o Montevideo Wanderers (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Wanderers
 2018-0009,2018,Apertura,,2,2018-02-10,17:00,Montevideo City Torque,Progreso,0,3,,,,Estadio José Nasazzi,,,RSSSF,rsssf:uru2018:72 ogol:5950965 espn:506690,,
 2018-0010,2018,Apertura,,2,2018-02-10,17:00,Boston River,Montevideo Wanderers,1,3,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2018:74 ogol:5950964 espn:506688,,
 2018-0011,2018,Apertura,,2,2018-02-10,17:00,Rampla Juniors,Nacional,0,3,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:77 ogol:5950966 espn:506689,,
@@ -10138,15 +10138,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0013,2018,Apertura,,2,2018-02-11,17:00,Fénix,Cerro,0,0,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2018:82 ogol:5950968 espn:506685,,
 2018-0014,2018,Apertura,,2,2018-02-11,17:00,Danubio,Defensor Sporting,2,1,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2018:83 ogol:5950967 espn:506686,,
 2018-0015,2018,Apertura,,2,2018-02-11,19:30,Peñarol,River Plate de Montevideo,4,1,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2018:85 ogol:5950970 espn:506684,,
-2018-0016,2018,Apertura,,2,2018-02-11,,Liverpool de Montevideo,El Tanque Sisley,,,,,awd,,,,RSSSF,rsssf:uru2018:88,,pontos para o Liverpool de Montevideo (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Liverpool
-2018-0017,2018,Apertura,,3,2018-02-17,17:00,Liverpool de Montevideo,Boston River,,,,,awd,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2018:92 ogol:5950974 espn:506677,"Federico Martínez Berroa 1, Sebastián Píriz 88; Maximiliano Callorda 27, 46",pontos para o Liverpool de Montevideo (decisão fora de campo); placar em campo 2-2; awarded 2-2 win to Liverpool
+2018-0016,2018,Apertura,,2,2018-02-11,,Liverpool de Montevideo,El Tanque Sisley,,,,,wo,,,,RSSSF,rsssf:uru2018:88,,pontos para o Liverpool de Montevideo (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Liverpool
+2018-0017,2018,Apertura,,3,2018-02-17,17:00,Liverpool de Montevideo,Boston River,,,,,wo,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2018:92 ogol:5950974 espn:506677,"Federico Martínez Berroa 1, Sebastián Píriz 88; Maximiliano Callorda 27, 46",pontos para o Liverpool de Montevideo (decisão fora de campo); placar em campo 2-2; awarded 2-2 win to Liverpool
 2018-0018,2018,Apertura,,3,2018-02-17,17:00,Progreso,Rampla Juniors,4,1,,,,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2018:94 ogol:5950975 espn:506682,,
 2018-0019,2018,Apertura,,3,2018-02-17,17:00,Montevideo Wanderers,Peñarol,1,1,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:97 ogol:5950978 espn:506681,,
 2018-0020,2018,Apertura,,3,2018-02-18,17:00,Racing de Montevideo,Danubio,1,2,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2018:100 ogol:5950976 espn:506678,,
 2018-0021,2018,Apertura,,3,2018-02-18,17:00,River Plate de Montevideo,Atenas de San Carlos,3,1,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2018:102 ogol:5950977 espn:506676,,
 2018-0022,2018,Apertura,,3,2018-02-18,17:00,Defensor Sporting,Montevideo City Torque,2,1,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2018:104 ogol:5950973 espn:506683,,
 2018-0023,2018,Apertura,,3,2018-02-18,19:30,Nacional,Fénix,2,1,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2018:106 ogol:5950972 espn:506680,,
-2018-0024,2018,Apertura,,3,2018-02-18,17:00,Cerro,El Tanque Sisley,,,,,awd,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2018:108 ogol:5950971 espn:506679,,pontos para o Cerro (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Cerro
+2018-0024,2018,Apertura,,3,2018-02-18,17:00,Cerro,El Tanque Sisley,,,,,wo,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2018:108 ogol:5950971 espn:506679,,pontos para o Cerro (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Cerro
 2018-0025,2018,Apertura,,4,2018-02-24,17:00,Rampla Juniors,Defensor Sporting,1,1,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2018:112 ogol:5950986 espn:506670,,
 2018-0026,2018,Apertura,,4,2018-02-24,19:00,Peñarol,Liverpool de Montevideo,2,1,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2018:114 ogol:5950985 espn:506672,,
 2018-0027,2018,Apertura,,4,2018-02-25,17:00,Fénix,Progreso,2,0,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2018:117 ogol:5950984 espn:506674,,
@@ -10154,7 +10154,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0029,2018,Apertura,,4,2018-02-25,17:00,Atenas de San Carlos,Montevideo Wanderers,2,1,,,,Estadio Ateniense (José Frade),,,RSSSF,rsssf:uru2018:121 ogol:5950979 espn:506673,,
 2018-0030,2018,Apertura,,4,2018-02-25,17:00,Danubio,River Plate de Montevideo,1,0,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2018:123 ogol:5950983 espn:506668,,
 2018-0031,2018,Apertura,,4,2018-02-25,19:30,Nacional,Cerro,4,0,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2018:125 ogol:5950982 espn:506669,,
-2018-0032,2018,Apertura,,4,2018-02-25,17:00,Boston River,El Tanque Sisley,,,,,awd,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2018:127 ogol:5950980 espn:506671,,pontos para o Boston River (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Boston River
+2018-0032,2018,Apertura,,4,2018-02-25,17:00,Boston River,El Tanque Sisley,,,,,wo,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2018:127 ogol:5950980 espn:506671,,pontos para o Boston River (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Boston River
 2018-0033,2018,Apertura,,5,2018-03-03,16:30,Montevideo Wanderers,Danubio,0,1,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:131 ogol:5950994 espn:506662,,
 2018-0034,2018,Apertura,,5,2018-03-03,16:30,Liverpool de Montevideo,Atenas de San Carlos,1,0,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2018:133 ogol:5950989 espn:506660,,
 2018-0035,2018,Apertura,,5,2018-03-03,19:30,Cerro,Boston River,2,3,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2018:135 ogol:5950987 espn:506661,,
@@ -10162,7 +10162,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0037,2018,Apertura,,5,2018-03-04,16:30,Racing de Montevideo,Rampla Juniors,2,1,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2018:141 ogol:5950991 espn:506666,,
 2018-0038,2018,Apertura,,5,2018-03-04,16:30,Progreso,Nacional,2,1,,,,Estadio José Nasazzi,,,RSSSF,rsssf:uru2018:143 ogol:5950990 espn:506664,,
 2018-0039,2018,Apertura,,5,2018-03-04,19:30,Defensor Sporting,Fénix,3,2,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2018:145 ogol:5950988 espn:506663,,
-2018-0040,2018,Apertura,,5,2018-03-04,,Peñarol,El Tanque Sisley,,,,,awd,,,,RSSSF,rsssf:uru2018:148,,pontos para o Peñarol (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Peñarol
+2018-0040,2018,Apertura,,5,2018-03-04,,Peñarol,El Tanque Sisley,,,,,wo,,,,RSSSF,rsssf:uru2018:148,,pontos para o Peñarol (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Peñarol
 2018-0041,2018,Apertura,,6,2018-03-10,16:30,Progreso,Cerro,0,1,,,,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2018:152 ogol:5951001 espn:506654,,
 2018-0042,2018,Apertura,,6,2018-03-10,16:30,Danubio,Liverpool de Montevideo,0,3,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2018:154 ogol:5950998 espn:506657,,
 2018-0043,2018,Apertura,,6,2018-03-10,16:30,Peñarol,Boston River,2,1,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2018:156 ogol:5951000 espn:506653,,
@@ -10170,7 +10170,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0045,2018,Apertura,,6,2018-03-11,16:30,Rampla Juniors,River Plate de Montevideo,1,2,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2018:161 ogol:5951002 espn:506652,,
 2018-0046,2018,Apertura,,6,2018-03-11,16:30,Fénix,Racing de Montevideo,0,1,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2018:163 ogol:5950999 espn:506659,,
 2018-0047,2018,Apertura,,6,2018-03-11,16:30,Montevideo City Torque,Montevideo Wanderers,1,2,,,,Estadio José Nasazzi,,,RSSSF,rsssf:uru2018:165 ogol:5950996 espn:506658,,
-2018-0048,2018,Apertura,,6,2018-03-11,17:00,Atenas de San Carlos,El Tanque Sisley,,,,,awd,Campus de Maldonado (Domingo Burgueño Miguel),Maldonado,,RSSSF,rsssf:uru2018:167 ogol:5950995 espn:506656,,pontos para o Atenas de San Carlos (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Atenas
+2018-0048,2018,Apertura,,6,2018-03-11,17:00,Atenas de San Carlos,El Tanque Sisley,,,,,wo,Campus de Maldonado (Domingo Burgueño Miguel),Maldonado,,RSSSF,rsssf:uru2018:167 ogol:5950995 espn:506656,,pontos para o Atenas de San Carlos (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Atenas
 2018-0049,2018,Apertura,,7,2018-03-17,16:30,Defensor Sporting,Progreso,1,1,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2018:171 ogol:5951005 espn:506649,,
 2018-0050,2018,Apertura,,7,2018-03-17,16:30,River Plate de Montevideo,Fénix,2,1,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2018:173 ogol:5951008 espn:506646,,
 2018-0051,2018,Apertura,,7,2018-03-17,16:30,Montevideo Wanderers,Rampla Juniors,1,1,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:175 ogol:5951010 espn:506650,,
@@ -10178,7 +10178,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0053,2018,Apertura,,7,2018-03-21,16:00,Cerro,Peñarol,0,3,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2018:180 ogol:5951004 espn:506648,,
 2018-0054,2018,Apertura,,7,2018-03-22,16:00,Racing de Montevideo,Nacional,0,1,,,,Estadio José Nasazzi,,,RSSSF,rsssf:uru2018:183 ogol:5951007 espn:506647,,
 2018-0055,2018,Apertura,,7,2018-03-22,16:00,Liverpool de Montevideo,Montevideo City Torque,1,0,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2018:185 ogol:5951006 espn:506651,,
-2018-0056,2018,Apertura,,7,2018-03-22,,Danubio,El Tanque Sisley,,,,,awd,,,,RSSSF,rsssf:uru2018:187,,pontos para o Danubio (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Danubio
+2018-0056,2018,Apertura,,7,2018-03-22,,Danubio,El Tanque Sisley,,,,,wo,,,,RSSSF,rsssf:uru2018:187,,pontos para o Danubio (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Danubio
 2018-0057,2018,Apertura,,8,2018-03-24,16:00,Fénix,Montevideo Wanderers,1,1,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2018:191 ogol:5951016 espn:506641,,
 2018-0058,2018,Apertura,,8,2018-03-24,16:00,Defensor Sporting,Cerro,2,1,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2018:193 ogol:5951015 espn:506638,,
 2018-0059,2018,Apertura,,8,2018-03-24,16:00,Danubio,Boston River,0,0,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2018:195 ogol:5951014 espn:506637,,
@@ -10186,7 +10186,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0061,2018,Apertura,,8,2018-03-25,16:00,Rampla Juniors,Liverpool de Montevideo,1,2,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2018:199 ogol:5951018 espn:506640,,
 2018-0062,2018,Apertura,,8,2018-03-25,16:00,Progreso,Racing de Montevideo,3,0,,,,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2018:201 ogol:5951017 espn:506643,,
 2018-0063,2018,Apertura,,8,2018-03-25,18:00,Nacional,River Plate de Montevideo,1,0,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2018:203 ogol:5951013 espn:506636,,
-2018-0064,2018,Apertura,,8,2018-03-25,17:00,Montevideo City Torque,El Tanque Sisley,,,,,awd,Casto Martínez Laguarda,San José de Mayo,,RSSSF,rsssf:uru2018:205 ogol:5951012 espn:506639,,pontos para o Montevideo City Torque (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Torque
+2018-0064,2018,Apertura,,8,2018-03-25,17:00,Montevideo City Torque,El Tanque Sisley,,,,,wo,Casto Martínez Laguarda,San José de Mayo,,RSSSF,rsssf:uru2018:205 ogol:5951012 espn:506639,,pontos para o Montevideo City Torque (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Torque
 2018-0065,2018,Apertura,,9,2018-03-27,16:00,Cerro,Atenas de San Carlos,1,0,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2018:209 ogol:5951020 espn:506628,,
 2018-0066,2018,Apertura,,9,2018-03-27,20:00,Peñarol,Danubio,1,1,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2018:211 ogol:5951022 espn:506629,,
 2018-0067,2018,Apertura,,9,2018-03-28,16:00,Boston River,Montevideo City Torque,1,1,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2018:214 ogol:5951019 espn:506635,,
@@ -10194,7 +10194,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0069,2018,Apertura,,9,2018-03-28,16:00,Racing de Montevideo,Defensor Sporting,2,2,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2018:219 ogol:5951023 espn:506630,,
 2018-0070,2018,Apertura,,9,2018-03-28,16:00,River Plate de Montevideo,Progreso,4,2,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2018:221 ogol:5951024 espn:506633,,
 2018-0071,2018,Apertura,,9,2018-03-28,16:00,Montevideo Wanderers,Nacional,0,2,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:224 ogol:5951026 espn:506632,,
-2018-0072,2018,Apertura,,9,2018-03-28,,Rampla Juniors,El Tanque Sisley,,,,,awd,,,,RSSSF,rsssf:uru2018:226,,pontos para o Rampla Juniors (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Rampla Juniors
+2018-0072,2018,Apertura,,9,2018-03-28,,Rampla Juniors,El Tanque Sisley,,,,,wo,,,,RSSSF,rsssf:uru2018:226,,pontos para o Rampla Juniors (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Rampla Juniors
 2018-0073,2018,Apertura,,10,2018-03-31,15:30,Nacional,Liverpool de Montevideo,0,0,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2018:230 ogol:5951028 espn:506625,,
 2018-0074,2018,Apertura,,10,2018-03-31,16:00,Rampla Juniors,Boston River,0,0,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2018:231 ogol:5951034 espn:506622,,
 2018-0075,2018,Apertura,,10,2018-03-31,16:00,Progreso,Montevideo Wanderers,0,1,,,,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2018:232 ogol:5951032 espn:506626,,
@@ -10202,7 +10202,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0077,2018,Apertura,,10,2018-04-01,16:00,Defensor Sporting,River Plate de Montevideo,5,2,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2018:237 ogol:5951030 espn:506621,,
 2018-0078,2018,Apertura,,10,2018-04-01,16:00,Racing de Montevideo,Cerro,1,2,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2018:241 ogol:5951033 espn:506623,,
 2018-0079,2018,Apertura,,10,2018-04-01,16:00,Danubio,Atenas de San Carlos,5,0,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2018:243 ogol:5951029 espn:506620,,
-2018-0080,2018,Apertura,,10,2018-04-01,16:00,Fénix,El Tanque Sisley,,,,,awd,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2018:245 ogol:5951031 espn:506624,,pontos para o Fénix (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Fénix
+2018-0080,2018,Apertura,,10,2018-04-01,16:00,Fénix,El Tanque Sisley,,,,,wo,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2018:245 ogol:5951031 espn:506624,,pontos para o Fénix (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Fénix
 2018-0081,2018,Apertura,,11,2018-04-06,16:00,Boston River,Fénix,0,3,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2018:249 ogol:5951036 espn:506614,,
 2018-0082,2018,Apertura,,11,2018-04-07,16:00,Cerro,Danubio,3,2,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2018:252 ogol:5951037 espn:506612,,
 2018-0083,2018,Apertura,,11,2018-04-07,16:00,Atenas de San Carlos,Montevideo City Torque,2,0,,,,Estadio Ateniense (José Frade),,,RSSSF,rsssf:uru2018:255 ogol:5951035 espn:506619,,
@@ -10210,7 +10210,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0085,2018,Apertura,,11,2018-04-08,16:00,Montevideo Wanderers,Defensor Sporting,1,2,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:260 ogol:5951042 espn:506613,,
 2018-0086,2018,Apertura,,11,2018-04-08,16:00,River Plate de Montevideo,Racing de Montevideo,1,1,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2018:262 ogol:5951040 espn:506617,,
 2018-0087,2018,Apertura,,11,2018-04-08,19:00,Peñarol,Rampla Juniors,2,1,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2018:264 ogol:5951039 espn:506618,,
-2018-0088,2018,Apertura,,11,2018-04-08,,Nacional,El Tanque Sisley,,,,,awd,,,,RSSSF,rsssf:uru2018:266,,pontos para o Nacional (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Nacional
+2018-0088,2018,Apertura,,11,2018-04-08,,Nacional,El Tanque Sisley,,,,,wo,,,,RSSSF,rsssf:uru2018:266,,pontos para o Nacional (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Nacional
 2018-0089,2018,Apertura,,12,2018-04-13,19:15,Defensor Sporting,Liverpool de Montevideo,1,0,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2018:270 ogol:5951045 espn:506609,,
 2018-0090,2018,Apertura,,12,2018-04-14,16:00,River Plate de Montevideo,Cerro,1,1,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2018:273 ogol:5951050 espn:506606,,
 2018-0091,2018,Apertura,,12,2018-04-14,18:00,Fénix,Peñarol,0,3,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:275 ogol:5951046 espn:506611,,
@@ -10218,7 +10218,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0093,2018,Apertura,,12,2018-04-15,16:00,Racing de Montevideo,Montevideo Wanderers,2,3,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2018:280 ogol:5951048 espn:506610,,
 2018-0094,2018,Apertura,,12,2018-04-15,16:00,Rampla Juniors,Atenas de San Carlos,1,1,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2018:283 ogol:5951049 espn:506604,,
 2018-0095,2018,Apertura,,12,2018-04-15,18:00,Nacional,Boston River,1,0,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2018:285 ogol:5951044 espn:506605,,
-2018-0096,2018,Apertura,,12,2018-04-15,16:00,Progreso,El Tanque Sisley,,,,,awd,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2018:287 ogol:5951047 espn:506608,,pontos para o Progreso (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Progreso
+2018-0096,2018,Apertura,,12,2018-04-15,16:00,Progreso,El Tanque Sisley,,,,,wo,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2018:287 ogol:5951047 espn:506608,,pontos para o Progreso (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Progreso
 2018-0097,2018,Apertura,,13,2018-04-21,15:00,Danubio,Rampla Juniors,3,1,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2018:291 ogol:5951054 espn:506602,,
 2018-0098,2018,Apertura,,13,2018-04-21,16:00,Liverpool de Montevideo,Racing de Montevideo,2,1,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2018:294 ogol:5951055 espn:506601,,
 2018-0099,2018,Apertura,,13,2018-04-21,16:00,Montevideo Wanderers,River Plate de Montevideo,0,3,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:296 ogol:5951058 espn:506596,,
@@ -10226,7 +10226,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0101,2018,Apertura,,13,2018-04-22,11:00,Atenas de San Carlos,Fénix,3,1,,,,Estadio Ateniense (José Frade),,,RSSSF,rsssf:uru2018:301 ogol:5951051 espn:506598,,
 2018-0102,2018,Apertura,,13,2018-04-22,16:00,Boston River,Progreso,3,2,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2018:304 ogol:5951052 espn:506600,,
 2018-0103,2018,Apertura,,13,2018-04-22,16:00,Peñarol,Nacional,1,1,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:307 ogol:5951056 espn:506599,,
-2018-0104,2018,Apertura,,13,2018-04-22,,Defensor Sporting,El Tanque Sisley,,,,,awd,,,,RSSSF,rsssf:uru2018:309,,pontos para o Defensor Sporting (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Defensor Sporting
+2018-0104,2018,Apertura,,13,2018-04-22,,Defensor Sporting,El Tanque Sisley,,,,,wo,,,,RSSSF,rsssf:uru2018:309,,pontos para o Defensor Sporting (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Defensor Sporting
 2018-0105,2018,Apertura,,14,2018-04-28,15:30,Fénix,Danubio,0,1,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2018:313 ogol:5951061 espn:506591,,
 2018-0106,2018,Apertura,,14,2018-04-28,15:30,Montevideo Wanderers,Cerro,0,1,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:315 ogol:5951066 espn:506590,,
 2018-0107,2018,Apertura,,14,2018-04-28,17:00,Nacional,Atenas de San Carlos,2,1,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2018:317 ogol:5951059 espn:506588,,
@@ -10234,7 +10234,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0109,2018,Apertura,,14,2018-04-29,15:30,River Plate de Montevideo,Liverpool de Montevideo,5,0,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2018:322 ogol:5951065 espn:506593,,
 2018-0110,2018,Apertura,,14,2018-04-29,15:30,Rampla Juniors,Montevideo City Torque,2,1,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2018:325 ogol:5951064 espn:506595,,
 2018-0111,2018,Apertura,,14,2018-04-30,19:15,Defensor Sporting,Boston River,2,1,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2018:328 ogol:5951060 espn:506589,,
-2018-0112,2018,Apertura,,14,2018-04-30,16:00,Racing de Montevideo,El Tanque Sisley,,,,,awd,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2018:330 ogol:5951063 espn:506592,,pontos para o Racing de Montevideo (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Racing
+2018-0112,2018,Apertura,,14,2018-04-30,16:00,Racing de Montevideo,El Tanque Sisley,,,,,wo,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2018:330 ogol:5951063 espn:506592,,pontos para o Racing de Montevideo (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Racing
 2018-0113,2018,Apertura,,15,2018-05-05,15:30,Atenas de San Carlos,Progreso,0,6,,,,Estadio Ateniense (José Frade),,,RSSSF,rsssf:uru2018:334 ogol:5951067 espn:506585,,
 2018-0114,2018,Apertura,,15,2018-05-05,15:30,Montevideo City Torque,Fénix,0,2,,,,Casto Martínez Laguarda,San José de Mayo,,RSSSF,rsssf:uru2018:336 ogol:5951070 espn:506582,,
 2018-0115,2018,Apertura,,15,2018-05-05,15:30,Danubio,Nacional,1,2,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2018:338 ogol:5951071 espn:506584,,
@@ -10242,7 +10242,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0117,2018,Apertura,,15,2018-05-06,15:30,Cerro,Rampla Juniors,2,0,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2018:343 ogol:5951069 espn:506587,,
 2018-0118,2018,Apertura,,15,2018-05-06,15:30,Boston River,Racing de Montevideo,2,1,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2018:345 ogol:5951068 espn:506586,,
 2018-0119,2018,Apertura,,15,2018-05-06,15:30,Liverpool de Montevideo,Montevideo Wanderers,2,0,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2018:347 ogol:5951072 espn:506583,,
-2018-0120,2018,Apertura,,15,2018-05-06,,River Plate de Montevideo,El Tanque Sisley,,,,,awd,,,,RSSSF,rsssf:uru2018:349,,pontos para o River Plate de Montevideo (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to River Plate
+2018-0120,2018,Apertura,,15,2018-05-06,,River Plate de Montevideo,El Tanque Sisley,,,,,wo,,,,RSSSF,rsssf:uru2018:349,,pontos para o River Plate de Montevideo (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to River Plate
 2018-0121,2018,Intermedio,A,1,2018-05-09,20:00,Nacional,Fénix,3,1,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2018:406 ogol:6024172 espn:510577,,
 2018-0122,2018,Intermedio,A,1,2018-05-10,15:30,Racing de Montevideo,Liverpool de Montevideo,2,0,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2018:409 ogol:6024173 espn:510576,,
 2018-0123,2018,Intermedio,A,1,2018-05-10,15:30,Rampla Juniors,Cerro,0,1,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2018:411 ogol:6024174 espn:510575,,
@@ -10300,7 +10300,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0175,2018,Clausura,,1,2018-07-22,15:00,Danubio,Progreso,2,2,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2018:639 ogol:6033455 espn:506817,,
 2018-0176,2018,Clausura,,1,2018-07-22,15:00,Atenas de San Carlos,Defensor Sporting,2,5,,,,Campus de Maldonado (Domingo Burgueño Miguel),Maldonado,,RSSSF,rsssf:uru2018:642 ogol:6033454 espn:506814,,
 2018-0177,2018,Clausura,,1,2018-07-22,19:00,Nacional,Montevideo City Torque,3,2,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2018:645 ogol:6033456 espn:506819,,
-2018-0178,2018,Clausura,,1,2018-07-22,,Montevideo Wanderers,El Tanque Sisley,,,,,awd,,,,RSSSF,rsssf:uru2018:648,,pontos para o Montevideo Wanderers (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Wanderers
+2018-0178,2018,Clausura,,1,2018-07-22,,Montevideo Wanderers,El Tanque Sisley,,,,,wo,,,,RSSSF,rsssf:uru2018:648,,pontos para o Montevideo Wanderers (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Wanderers
 2018-0179,2018,Clausura,,2,2018-07-28,15:00,Progreso,Montevideo City Torque,3,1,,,,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2018:652 ogol:6033460 espn:506811,,
 2018-0180,2018,Clausura,,2,2018-07-28,15:00,Defensor Sporting,Danubio,1,2,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2018:654 ogol:6033461 espn:506806,,
 2018-0181,2018,Clausura,,2,2018-07-28,18:00,Nacional,Rampla Juniors,2,1,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2018:656 ogol:6033459 espn:506810,,
@@ -10308,7 +10308,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0183,2018,Clausura,,2,2018-07-29,15:00,Cerro,Fénix,0,5,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2018:660 ogol:6033458 espn:506808,,
 2018-0184,2018,Clausura,,2,2018-07-29,15:00,Montevideo Wanderers,Boston River,3,1,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:663 ogol:6033464 espn:506805,,
 2018-0185,2018,Clausura,,2,2018-07-29,15:00,River Plate de Montevideo,Peñarol,0,1,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2018:666 ogol:6033463 espn:506809,,
-2018-0186,2018,Clausura,,2,2018-07-29,16:00,Liverpool de Montevideo,El Tanque Sisley,,,,,awd,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2018:668 ogol:6033465 espn:527205,,pontos para o Liverpool de Montevideo (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Liverpool
+2018-0186,2018,Clausura,,2,2018-07-29,16:00,Liverpool de Montevideo,El Tanque Sisley,,,,,wo,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2018:668 ogol:6033465 espn:527205,,pontos para o Liverpool de Montevideo (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Liverpool
 2018-0187,2018,Clausura,,3,2018-08-04,15:00,Atenas de San Carlos,River Plate de Montevideo,1,1,,,,Campus de Maldonado (Domingo Burgueño Miguel),Maldonado,,RSSSF,rsssf:uru2018:672 ogol:6033469 espn:506796,,
 2018-0188,2018,Clausura,,3,2018-08-04,15:00,Danubio,Racing de Montevideo,1,1,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2018:674 ogol:6033470 espn:506803,,
 2018-0189,2018,Clausura,,3,2018-08-04,16:00,Peñarol,Montevideo Wanderers,3,0,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2018:676 ogol:6033468 espn:506800,,
@@ -10316,7 +10316,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0191,2018,Clausura,,3,2018-08-05,15:00,Boston River,Liverpool de Montevideo,1,0,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2018:681 ogol:6033467 espn:506799,,
 2018-0192,2018,Clausura,,3,2018-08-05,15:00,Fénix,Nacional,0,3,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:683 ogol:6033473 espn:506801,,
 2018-0193,2018,Clausura,,3,2018-08-05,18:00,Montevideo City Torque,Defensor Sporting,0,0,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:685 ogol:6033471 espn:506798,,
-2018-0194,2018,Clausura,,3,2018-08-05,,Cerro,El Tanque Sisley,,,,,awd,,,,RSSSF,rsssf:uru2018:686,,pontos para o Cerro (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Cerro
+2018-0194,2018,Clausura,,3,2018-08-05,,Cerro,El Tanque Sisley,,,,,wo,,,,RSSSF,rsssf:uru2018:686,,pontos para o Cerro (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Cerro
 2018-0195,2018,Clausura,,4,2018-08-11,15:00,Montevideo Wanderers,Atenas de San Carlos,2,2,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:690 ogol:6033479 espn:506788,,
 2018-0196,2018,Clausura,,4,2018-08-11,15:00,Racing de Montevideo,Montevideo City Torque,0,1,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2018:692 ogol:6033477 espn:506795,,
 2018-0197,2018,Clausura,,4,2018-08-11,15:00,Cerro,Nacional,1,2,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2018:694 ogol:6033474 espn:506792,,
@@ -10324,7 +10324,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0199,2018,Clausura,,4,2018-08-12,15:00,River Plate de Montevideo,Danubio,1,2,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2018:699 ogol:6033478 espn:506790,,
 2018-0200,2018,Clausura,,4,2018-08-12,15:00,Defensor Sporting,Rampla Juniors,2,2,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2018:701 ogol:6033476 espn:506794,,
 2018-0201,2018,Clausura,,4,2018-08-12,15:00,Liverpool de Montevideo,Peñarol,2,4,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2018:704 ogol:6033480 espn:506793,,
-2018-0202,2018,Clausura,,4,2018-08-12,,Boston River,El Tanque Sisley,,,,,awd,,,,RSSSF,rsssf:uru2018:707,,pontos para o Boston River (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Boston River
+2018-0202,2018,Clausura,,4,2018-08-12,,Boston River,El Tanque Sisley,,,,,wo,,,,RSSSF,rsssf:uru2018:707,,pontos para o Boston River (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Boston River
 2018-0203,2018,Clausura,,5,2018-08-18,15:00,Danubio,Montevideo Wanderers,2,2,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2018:711 ogol:6033485 espn:506785,,
 2018-0204,2018,Clausura,,5,2018-08-18,15:00,Atenas de San Carlos,Liverpool de Montevideo,0,1,,,,Estadio Ateniense (José Frade),,,RSSSF,rsssf:uru2018:714 ogol:6033484 espn:506784,,
 2018-0205,2018,Clausura,,5,2018-08-19,15:00,Boston River,Cerro,2,3,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2018:717 ogol:6033482 espn:506781,,
@@ -10332,7 +10332,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0207,2018,Clausura,,5,2018-08-19,15:00,Montevideo City Torque,River Plate de Montevideo,3,0,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:721 ogol:6033486 espn:506780,,
 2018-0208,2018,Clausura,,5,2018-08-19,15:00,Rampla Juniors,Racing de Montevideo,2,0,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2018:723 ogol:6033487 espn:506787,,
 2018-0209,2018,Clausura,,5,2018-08-19,18:00,Nacional,Progreso,1,0,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2018:725 ogol:6033489 espn:506786,,
-2018-0210,2018,Clausura,,5,2018-08-19,16:00,Peñarol,El Tanque Sisley,,,,,awd,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2018:727 ogol:6033483 espn:527202,,pontos para o Peñarol (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Peñarol
+2018-0210,2018,Clausura,,5,2018-08-19,16:00,Peñarol,El Tanque Sisley,,,,,wo,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2018:727 ogol:6033483 espn:527202,,pontos para o Peñarol (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Peñarol
 2018-0211,2018,Clausura,,6,2018-08-25,15:30,Racing de Montevideo,Fénix,2,1,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2018:731 ogol:6033492 espn:506774,,
 2018-0212,2018,Clausura,,6,2018-08-25,15:30,Cerro,Progreso,5,2,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2018:733 ogol:6033490 espn:506777,,
 2018-0213,2018,Clausura,,6,2018-08-26,15:00,Boston River,Peñarol,1,2,,,,Estadio Atilio Paiva Olivera,,,RSSSF,rsssf:uru2018:737 ogol:6033497 espn:506776,,
@@ -10340,7 +10340,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0215,2018,Clausura,,6,2018-08-26,15:30,Montevideo Wanderers,Montevideo City Torque,1,0,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:742 ogol:6033494 espn:506779,,
 2018-0216,2018,Clausura,,6,2018-08-26,15:30,Liverpool de Montevideo,Danubio,3,0,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2018:744 ogol:6033495 espn:506773,,
 2018-0217,2018,Clausura,,6,2018-08-26,18:30,Defensor Sporting,Nacional,2,0,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2018:746 ogol:6033491 espn:506775,,
-2018-0218,2018,Clausura,,6,2018-08-26,,Atenas de San Carlos,El Tanque Sisley,,,,,awd,,,,RSSSF,rsssf:uru2018:748,,pontos para o Atenas de San Carlos (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Atenas
+2018-0218,2018,Clausura,,6,2018-08-26,,Atenas de San Carlos,El Tanque Sisley,,,,,wo,,,,RSSSF,rsssf:uru2018:748,,pontos para o Atenas de San Carlos (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Atenas
 2018-0219,2018,Clausura,,7,2018-09-01,15:30,Rampla Juniors,Montevideo Wanderers,0,1,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2018:752 ogol:6033502 espn:506770,,
 2018-0220,2018,Clausura,,7,2018-09-01,15:30,Fénix,River Plate de Montevideo,1,3,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2018:754 ogol:6033503 espn:506764,,
 2018-0221,2018,Clausura,,7,2018-09-01,16:00,Nacional,Racing de Montevideo,1,0,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2018:756 ogol:6033504 espn:506771,,
@@ -10348,7 +10348,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0223,2018,Clausura,,7,2018-09-02,15:30,Atenas de San Carlos,Boston River,1,0,,,,Campus de Maldonado (Domingo Burgueño Miguel),Maldonado,,RSSSF,rsssf:uru2018:762 ogol:6033499 espn:506765,,
 2018-0224,2018,Clausura,,7,2018-09-02,15:30,Progreso,Defensor Sporting,0,0,,,,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2018:764 ogol:6033505 espn:506767,,
 2018-0225,2018,Clausura,,7,2018-09-02,18:00,Peñarol,Cerro,3,2,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2018:765 ogol:6033498 espn:506766,,
-2018-0226,2018,Clausura,,7,2018-09-02,16:00,Danubio,El Tanque Sisley,,,,,awd,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2018:768 ogol:6033500 espn:527200,,pontos para o Danubio (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Danubio
+2018-0226,2018,Clausura,,7,2018-09-02,16:00,Danubio,El Tanque Sisley,,,,,wo,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2018:768 ogol:6033500 espn:527200,,pontos para o Danubio (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Danubio
 2018-0227,2018,Clausura,,8,2018-09-08,15:30,Cerro,Defensor Sporting,1,1,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2018:772 ogol:6033506 espn:506758,,
 2018-0228,2018,Clausura,,8,2018-09-08,16:00,Peñarol,Atenas de San Carlos,2,0,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2018:774 ogol:6033513 espn:506756,,
 2018-0229,2018,Clausura,,8,2018-09-08,18:30,Montevideo Wanderers,Fénix,1,1,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:776 ogol:6033509 espn:506759,,
@@ -10356,7 +10356,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0231,2018,Clausura,,8,2018-09-09,15:30,Racing de Montevideo,Progreso,2,0,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2018:780 ogol:6033507 espn:506761,,
 2018-0232,2018,Clausura,,8,2018-09-09,15:30,Liverpool de Montevideo,Rampla Juniors,2,0,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2018:782 ogol:6033510 espn:506762,,
 2018-0233,2018,Clausura,,8,2018-09-09,15:30,River Plate de Montevideo,Nacional,0,0,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2018:784 ogol:6033508 espn:506760,,
-2018-0234,2018,Clausura,,8,2018-09-09,,Montevideo City Torque,El Tanque Sisley,,,,,awd,,,,RSSSF,rsssf:uru2018:785,,pontos para o Montevideo City Torque (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Torque
+2018-0234,2018,Clausura,,8,2018-09-09,,Montevideo City Torque,El Tanque Sisley,,,,,wo,,,,RSSSF,rsssf:uru2018:785,,pontos para o Montevideo City Torque (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Torque
 2018-0235,2018,Clausura,,9,2018-09-15,15:30,Montevideo City Torque,Boston River,3,2,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:789 ogol:6033516 espn:506749,,
 2018-0236,2018,Clausura,,9,2018-09-15,18:30,Nacional,Montevideo Wanderers,1,3,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2018:792 ogol:6033519 espn:506753,,
 2018-0237,2018,Clausura,,9,2018-09-16,15:30,Progreso,River Plate de Montevideo,2,2,,,,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2018:795 ogol:6033520 espn:506748,,
@@ -10364,7 +10364,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0239,2018,Clausura,,9,2018-09-16,15:30,Fénix,Liverpool de Montevideo,0,0,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2018:799 ogol:6033518 espn:506752,,
 2018-0240,2018,Clausura,,9,2018-09-16,15:30,Danubio,Peñarol,0,2,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2018:800 ogol:6033515 espn:506754,,
 2018-0241,2018,Clausura,,9,2018-09-16,18:30,Defensor Sporting,Racing de Montevideo,2,1,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2018:802 ogol:6033521 espn:506755,,
-2018-0242,2018,Clausura,,9,2018-09-16,16:00,Rampla Juniors,El Tanque Sisley,,,,,awd,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2018:804 ogol:6033517 espn:527198,,pontos para o Rampla Juniors (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Rampla Juniors
+2018-0242,2018,Clausura,,9,2018-09-16,16:00,Rampla Juniors,El Tanque Sisley,,,,,wo,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2018:804 ogol:6033517 espn:527198,,pontos para o Rampla Juniors (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Rampla Juniors
 2018-0243,2018,Clausura,,10,2018-09-22,16:00,Atenas de San Carlos,Danubio,0,0,,,,Estadio Ateniense (José Frade),,,RSSSF,rsssf:uru2018:808 ogol:6033529 espn:506740,,
 2018-0244,2018,Clausura,,10,2018-09-22,,Liverpool de Montevideo,Nacional,,,,,abd,,,,RSSSF,rsssf:uru2018:809,Alfonso Espino 19,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 58'
 2018-0245,2018,Clausura,,10,2018-09-23,16:00,Peñarol,Montevideo City Torque,1,1,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2018:812 ogol:6033528 espn:506747,,
@@ -10372,7 +10372,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0247,2018,Clausura,,10,2018-09-23,16:00,River Plate de Montevideo,Defensor Sporting,3,2,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2018:816 ogol:6033523 espn:506741,,
 2018-0248,2018,Clausura,,10,2018-09-23,16:00,Boston River,Rampla Juniors,0,0,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2018:818 ogol:6033527 espn:506746,,
 2018-0249,2018,Clausura,,10,2018-09-23,18:30,Montevideo Wanderers,Progreso,3,2,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:819 ogol:6033524 espn:506744,,
-2018-0250,2018,Clausura,,10,2018-09-23,,Fénix,El Tanque Sisley,,,,,awd,,,,RSSSF,rsssf:uru2018:821,,pontos para o Fénix (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Fénix
+2018-0250,2018,Clausura,,10,2018-09-23,,Fénix,El Tanque Sisley,,,,,wo,,,,RSSSF,rsssf:uru2018:821,,pontos para o Fénix (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Fénix
 2018-0251,2018,Clausura,,10,2018-10-04,17:00,Liverpool de Montevideo,Nacional,1,2,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2018:823 ogol:6033525 espn:506743,,remaining 32'; jogo repetido (o primeiro foi suspenso)
 2018-0252,2018,Clausura,,11,2018-10-06,16:00,Progreso,Liverpool de Montevideo,1,1,,,,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2018:828 ogol:6033535 espn:506737,,
 2018-0253,2018,Clausura,,11,2018-10-06,16:00,Montevideo City Torque,Atenas de San Carlos,1,1,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:830 ogol:6033531 espn:506732,,
@@ -10381,7 +10381,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0256,2018,Clausura,,11,2018-10-07,16:00,Racing de Montevideo,River Plate de Montevideo,2,1,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2018:836 ogol:6033537 espn:506733,,
 2018-0257,2018,Clausura,,11,2018-10-07,16:00,Fénix,Boston River,2,1,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2018:838 ogol:6033533 espn:506734,,
 2018-0258,2018,Clausura,,11,2018-10-07,18:00,Rampla Juniors,Peñarol,1,0,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:840 ogol:6033532 espn:506739,,
-2018-0259,2018,Clausura,,11,2018-10-07,16:00,Nacional,El Tanque Sisley,,,,,awd,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2018:842 ogol:6033534 espn:527196,,pontos para o Nacional (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Nacional
+2018-0259,2018,Clausura,,11,2018-10-07,16:00,Nacional,El Tanque Sisley,,,,,wo,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2018:842 ogol:6033534 espn:527196,,pontos para o Nacional (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Nacional
 2018-0260,2018,Clausura,,12,2018-10-13,16:00,Peñarol,Fénix,2,0,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2018:846 ogol:6033543 espn:506726,,
 2018-0261,2018,Clausura,,12,2018-10-13,16:00,Atenas de San Carlos,Rampla Juniors,2,2,,,,Estadio Ateniense (José Frade),,,RSSSF,rsssf:uru2018:848 ogol:6033544 espn:506730,,
 2018-0262,2018,Clausura,,12,2018-10-14,15:00,Liverpool de Montevideo,Defensor Sporting,2,1,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2018:852 ogol:6033540 espn:506725,,
@@ -10389,7 +10389,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0264,2018,Clausura,,12,2018-10-14,16:00,Danubio,Montevideo City Torque,3,1,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2018:856 ogol:6033545 espn:506731,,
 2018-0265,2018,Clausura,,12,2018-10-14,16:00,Cerro,River Plate de Montevideo,4,2,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2018:859 ogol:6033538 espn:506724,,
 2018-0266,2018,Clausura,,12,2018-10-14,18:00,Boston River,Nacional,1,0,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:862 ogol:6033542 espn:506727,,
-2018-0267,2018,Clausura,,12,2018-10-14,,Progreso,El Tanque Sisley,,,,,awd,,,,RSSSF,rsssf:uru2018:864,,pontos para o Progreso (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Progreso
+2018-0267,2018,Clausura,,12,2018-10-14,,Progreso,El Tanque Sisley,,,,,wo,,,,RSSSF,rsssf:uru2018:864,,pontos para o Progreso (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Progreso
 2018-0268,2018,Clausura,,13,2018-10-20,15:00,Nacional,Peñarol,1,1,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:868 ogol:6033549 espn:506723,,
 2018-0269,2018,Clausura,,13,2018-10-21,10:15,Fénix,Atenas de San Carlos,2,1,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2018:871 ogol:6033548 espn:506716,,
 2018-0270,2018,Clausura,,13,2018-10-21,16:00,River Plate de Montevideo,Montevideo Wanderers,0,5,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2018:874 ogol:6033553 espn:506722,,
@@ -10397,7 +10397,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0272,2018,Clausura,,13,2018-10-21,16:00,Racing de Montevideo,Liverpool de Montevideo,1,1,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2018:877 ogol:6033552 espn:506721,,
 2018-0273,2018,Clausura,,13,2018-10-21,16:00,Progreso,Boston River,1,0,,,,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2018:879 ogol:6033550 espn:506717,,
 2018-0274,2018,Clausura,,13,2018-10-21,16:00,Montevideo City Torque,Cerro,0,0,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:881 ogol:6033546 espn:506718,,
-2018-0275,2018,Clausura,,13,2018-10-21,16:00,Defensor Sporting,El Tanque Sisley,,,,,awd,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2018:882 ogol:6033551 espn:527194,,pontos para o Defensor Sporting (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Defensor
+2018-0275,2018,Clausura,,13,2018-10-21,16:00,Defensor Sporting,El Tanque Sisley,,,,,wo,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2018:882 ogol:6033551 espn:527194,,pontos para o Defensor Sporting (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Defensor
 2018-0276,2018,Clausura,,14,2018-10-27,16:30,Montevideo City Torque,Rampla Juniors,0,0,,,,Casto Martínez Laguarda,San José de Mayo,,RSSSF,rsssf:uru2018:886 ogol:6033561 espn:506715,,
 2018-0277,2018,Clausura,,14,2018-10-27,18:30,Peñarol,Progreso,1,0,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2018:887 ogol:6033558 espn:506713,,
 2018-0278,2018,Clausura,,14,2018-10-28,10:15,Danubio,Fénix,1,1,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2018:890 ogol:6033560 espn:506710,,
@@ -10405,7 +10405,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0280,2018,Clausura,,14,2018-10-28,16:30,Cerro,Montevideo Wanderers,1,1,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2018:895 ogol:6033554 espn:506711,,
 2018-0281,2018,Clausura,,14,2018-10-28,16:30,Boston River,Defensor Sporting,3,1,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2018:897 ogol:6033557 espn:506709,,
 2018-0282,2018,Clausura,,14,2018-10-28,18:00,Atenas de San Carlos,Nacional,2,2,,,,Campus de Maldonado (Domingo Burgueño Miguel),Maldonado,,RSSSF,rsssf:uru2018:899 ogol:6033559 espn:506712,,
-2018-0283,2018,Clausura,,14,2018-10-28,,Racing de Montevideo,El Tanque Sisley,,,,,awd,,,,RSSSF,rsssf:uru2018:902,,pontos para o Racing de Montevideo (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Racing
+2018-0283,2018,Clausura,,14,2018-10-28,,Racing de Montevideo,El Tanque Sisley,,,,,wo,,,,RSSSF,rsssf:uru2018:902,,pontos para o Racing de Montevideo (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to Racing
 2018-0284,2018,Clausura,,15,2018-11-03,16:30,Fénix,Montevideo City Torque,2,1,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2018:906 ogol:6033563 espn:506707,,
 2018-0285,2018,Clausura,,15,2018-11-03,16:30,Progreso,Atenas de San Carlos,5,0,,,,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2018:908 ogol:6033565 espn:506700,,
 2018-0286,2018,Clausura,,15,2018-11-04,16:30,Defensor Sporting,Peñarol,1,2,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2018:912 ogol:6033566 espn:506706,,
@@ -10413,7 +10413,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0288,2018,Clausura,,15,2018-11-04,16:30,Racing de Montevideo,Boston River,3,0,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2018:916 ogol:6033567 espn:506701,,
 2018-0289,2018,Clausura,,15,2018-11-04,16:30,Rampla Juniors,Cerro,2,2,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2018:918 ogol:6033562 espn:506702,,
 2018-0290,2018,Clausura,,15,2018-11-04,16:30,Montevideo Wanderers,Liverpool de Montevideo,3,2,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2018:920 ogol:6033569 espn:506705,,
-2018-0291,2018,Clausura,,15,2018-11-04,17:00,River Plate de Montevideo,El Tanque Sisley,,,,,awd,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2018:923 ogol:6033568 espn:527192,,pontos para o River Plate de Montevideo (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to River Plate
+2018-0291,2018,Clausura,,15,2018-11-04,17:00,River Plate de Montevideo,El Tanque Sisley,,,,,wo,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2018:923 ogol:6033568 espn:527192,,pontos para o River Plate de Montevideo (decisão fora de campo); placar em campo 0-0; awarded 0-0 win to River Plate
 2018-0292,2018,Semifinal,,,2018-11-11,16:30,Nacional,Peñarol,1,2,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2018:979 ogol:6352119 espn:528250,"Matías Zunino 48; Fabricio Formiliano 72, Cristian Rodríguez Barotti 96pen Nacional: 1-Esteban Conde (cap); 2-Marcos Angeleri, 5-Rafael García, 6-Alexis Rolín [3-Rodrigo Erramuspe 81",aet
 2019-0001,2019,Apertura,,1,2019-02-16,17:00,Juventud de Las Piedras,Fénix,1,2,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2019:47 ogol:6470959 espn:537047,,
 2019-0002,2019,Apertura,,1,2019-02-16,17:00,Rampla Juniors,Progreso,3,4,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2019:49 ogol:6470960 espn:537051,,
@@ -10660,7 +10660,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0243,2019,Clausura,,9,2019-11-02,16:00,Juventud de Las Piedras,Racing de Montevideo,0,0,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2019:807 ogol:7075064 espn:557575,,
 2019-0244,2019,Clausura,,9,2019-11-02,16:00,Rampla Juniors,Boston River,0,1,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2019:808 ogol:7075069 espn:557569,,
 2019-0245,2019,Clausura,,9,2019-11-02,19:00,Peñarol,Plaza Colonia,2,1,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2019:810 ogol:7075067 espn:557574,,
-2019-0246,2019,Clausura,,9,2019-11-03,16:00,Progreso,Cerro,,,,,awd,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2019:813 ogol:7075068 espn:557570,Emanuel Gularte 15;                     fielded an ineligible player; goals stood,pontos para o Progreso (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Progreso because Cerro
+2019-0246,2019,Clausura,,9,2019-11-03,16:00,Progreso,Cerro,,,,,wo,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2019:813 ogol:7075068 espn:557570,Emanuel Gularte 15;                     fielded an ineligible player; goals stood,pontos para o Progreso (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Progreso because Cerro
 2019-0247,2019,Clausura,,9,2019-11-03,16:00,Fénix,River Plate de Montevideo,1,0,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2019:816 ogol:7075063 espn:557568,,
 2019-0248,2019,Clausura,,9,2019-11-03,16:00,Liverpool de Montevideo,Montevideo Wanderers,2,2,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2019:818 ogol:7075065 espn:557573,,
 2019-0249,2019,Clausura,,9,2019-11-03,19:00,Nacional,Cerro Largo,0,1,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2019:821 ogol:7075066 espn:557571,,
@@ -10896,7 +10896,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0180,2020,Clausura,,1,2021-01-16,10:00,Danubio,Cerro Largo,0,3,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2020:671 ogol:7878623 espn:592543,,
 2020-0181,2020,Clausura,,1,2021-01-16,17:00,Cerro,Peñarol,1,1,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2020:673 ogol:7878624 espn:592544,,
 2020-0182,2020,Clausura,,1,2021-01-17,10:00,Progreso,Montevideo City Torque,0,0,,,,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2020:676 ogol:7878625 espn:592545,,
-2020-0183,2020,Clausura,,1,2021-01-17,17:00,Fénix,River Plate de Montevideo,,,,,awd,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2020:677 ogol:7878626 espn:592546,Luciano Nequecaur 33;                   an ineligible player; goals stood,pontos para o River Plate de Montevideo (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to River Plate; Fénix fielded
+2020-0183,2020,Clausura,,1,2021-01-17,17:00,Fénix,River Plate de Montevideo,,,,,wo,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2020:677 ogol:7878626 espn:592546,Luciano Nequecaur 33;                   an ineligible player; goals stood,pontos para o River Plate de Montevideo (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to River Plate; Fénix fielded
 2020-0184,2020,Clausura,,1,2021-01-17,19:30,Nacional,Rentistas,1,1,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2020:680 ogol:7878627 espn:592547,,
 2020-0185,2020,Clausura,,1,2021-01-17,21:45,Defensor Sporting,Montevideo Wanderers,1,1,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2020:682 ogol:7878628 espn:592548,,
 2020-0186,2020,Clausura,,1,2021-01-18,17:00,Plaza Colonia,Liverpool de Montevideo,0,0,,,,Parque Prandi,Colonia,,RSSSF,rsssf:uru2020:685 ogol:7878629 espn:592549,,
@@ -10995,7 +10995,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0279,2020,Clausura,,13,2021-03-20,16:00,River Plate de Montevideo,Montevideo City Torque,1,1,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2020:968 ogol:7878726 espn:592646,,
 2020-0280,2020,Clausura,,13,2021-03-20,19:00,Peñarol,Plaza Colonia,1,3,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2020:970 ogol:7878725 espn:592644,,
 2020-0281,2020,Clausura,,13,2021-03-21,16:00,Fénix,Cerro Largo,1,0,,,,Estadio Antonio Ubilla,Melo,,RSSSF,rsssf:uru2020:974 ogol:7878723 espn:592640,,
-2020-0282,2020,Clausura,,13,2021-03-21,18:15,Montevideo Wanderers,Progreso,,,,,awd,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2020:976 ogol:7728570 espn:592642,Maximiliano Pérez Tambasco 35;          an ineligible player; goals stood,pontos para o Montevideo Wanderers (decisão fora de campo); placar em campo 1-3; awarded 1-3 win to Wanderers; Progreso fielded
+2020-0282,2020,Clausura,,13,2021-03-21,18:15,Montevideo Wanderers,Progreso,,,,,wo,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2020:976 ogol:7728570 espn:592642,Maximiliano Pérez Tambasco 35;          an ineligible player; goals stood,pontos para o Montevideo Wanderers (decisão fora de campo); placar em campo 1-3; awarded 1-3 win to Wanderers; Progreso fielded
 2020-0283,2020,Clausura,,13,2021-03-21,21:15,Nacional,Liverpool de Montevideo,0,4,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2020:979 ogol:7878719 espn:592643,,
 2020-0284,2020,Clausura,,14,2021-03-23,16:00,Danubio,Deportivo Maldonado,2,2,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2020:985 ogol:7878733 espn:592648,,
 2020-0285,2020,Clausura,,14,2021-03-24,16:00,Liverpool de Montevideo,Montevideo City Torque,4,1,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2020:989 ogol:7878727 espn:592654,,
@@ -11138,7 +11138,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0120,2021,Apertura,,15,2021-08-22,17:30,Cerro Largo,Villa Española,3,1,,,,Estadio Antonio Ubilla,Melo,,RSSSF,rsssf:uru2021:385 ogol:7996844 espn:602250,,
 2021-0121,2021,Clausura,,1,2021-09-11,13:15,Sud América,Montevideo City Torque,1,2,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2021:430 ogol:8170598 espn:619015,,
 2021-0122,2021,Clausura,,1,2021-09-11,15:30,River Plate de Montevideo,Cerrito,1,0,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2021:432 ogol:8170599 espn:619014,,
-2021-0123,2021,Clausura,,1,2021-09-11,18:30,Cerro Largo,Nacional,,,,,awd,Ingeniero Raúl Goyenola,Tacuarembó,,RSSSF,rsssf:uru2021:434 ogol:8170600 espn:619013,Leandro Otormín Fumero 24;              (with goal records unchanged) due to the supposed Mario Risso Caffiro 18,"pontos para o Nacional (decisão fora de campo); placar em campo 1-1; originally 1-1, but awarded a win to Nacional"
+2021-0123,2021,Clausura,,1,2021-09-11,18:30,Cerro Largo,Nacional,,,,,wo,Ingeniero Raúl Goyenola,Tacuarembó,,RSSSF,rsssf:uru2021:434 ogol:8170600 espn:619013,Leandro Otormín Fumero 24;              (with goal records unchanged) due to the supposed Mario Risso Caffiro 18,"pontos para o Nacional (decisão fora de campo); placar em campo 1-1; originally 1-1, but awarded a win to Nacional"
 2021-0124,2021,Clausura,,1,2021-09-12,10:15,Fénix,Rentistas,3,1,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2021:438 ogol:8170601 espn:619012,,
 2021-0125,2021,Clausura,,1,2021-09-12,12:30,Boston River,Montevideo Wanderers,1,3,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2021:440 ogol:8170602 espn:619011,,
 2021-0126,2021,Clausura,,1,2021-09-12,15:30,Plaza Colonia,Peñarol,1,2,,,,Parque Prandi,Colonia,,RSSSF,rsssf:uru2021:443 ogol:8170604 espn:619009,,
@@ -11293,7 +11293,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0034,2022,Apertura,,5,2022-03-04,20:00,Deportivo Maldonado,Liverpool de Montevideo,1,0,,,,Campus de Maldonado (Domingo Burgueño Miguel),Maldonado,,RSSSF,rsssf:uru2022:149 ogol:8568354 espn:632440,,
 2022-0035,2022,Apertura,,5,2022-03-05,09:30,River Plate de Montevideo,Cerro Largo,1,1,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2022:152 ogol:8568355 espn:632441,,
 2022-0036,2022,Apertura,,5,2022-03-05,16:30,Danubio,Peñarol,0,1,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2022:154 ogol:8568356 espn:632442,,
-2022-0037,2022,Apertura,,5,2022-03-11,19:15,Cerrito,Rentistas,,,,,awd,Parque Palermo,Montevideo,,RSSSF,rsssf:uru2022:157 ogol:8568361 espn:632447,"Ricardo Michel Sosa Constantini 23, Facundo Rodríguez Grandillo 52; Luis Acevedo Tabárez 72pen",pontos para o Rentistas (decisão fora de campo); placar em campo 2-1; win awarded to Rentistas; goal records unchanged
+2022-0037,2022,Apertura,,5,2022-03-11,19:15,Cerrito,Rentistas,,,,,wo,Parque Palermo,Montevideo,,RSSSF,rsssf:uru2022:157 ogol:8568361 espn:632447,"Ricardo Michel Sosa Constantini 23, Facundo Rodríguez Grandillo 52; Luis Acevedo Tabárez 72pen",pontos para o Rentistas (decisão fora de campo); placar em campo 2-1; win awarded to Rentistas; goal records unchanged
 2022-0038,2022,Apertura,,5,2022-03-12,16:30,Fénix,Boston River,0,2,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2022:161 ogol:8568358 espn:632444,,
 2022-0039,2022,Apertura,,5,2022-03-12,19:00,Defensor Sporting,Plaza Colonia,0,0,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2022:163 ogol:8568357 espn:632443,,
 2022-0040,2022,Apertura,,5,2022-03-13,16:30,Albion de Montevideo,Montevideo Wanderers,1,1,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2022:165 ogol:8568359 espn:632445,,
@@ -11535,7 +11535,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0276,2022,Clausura,,13,2022-10-11,16:00,Fénix,Deportivo Maldonado,0,1,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2022:919 ogol:8836021 espn:651080,,
 2022-0277,2022,Clausura,,13,2022-10-11,18:30,Cerro Largo,Rentistas,2,1,,,,Estadio Antonio Ubilla,Melo,,RSSSF,rsssf:uru2022:921 ogol:8836020 espn:651076,,
 2022-0278,2022,Clausura,,13,2022-10-12,12:15,Plaza Colonia,Montevideo City Torque,0,2,,,,Parque Prandi,Colonia,,RSSSF,rsssf:uru2022:924 ogol:8836017 espn:651082,,
-2022-0279,2022,Clausura,,13,2022-10-12,19:00,Boston River,Peñarol,,,,,awd,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2022:926 ogol:8836018 espn:651077,"Cristian Olivera Ibarra 30,             87' due to crowd trouble; goal records unchanged",pontos para o Boston River (decisão fora de campo); placar em campo 2-1; win awarded to Boston River; abandoned at 2-1 in
+2022-0279,2022,Clausura,,13,2022-10-12,19:00,Boston River,Peñarol,,,,,wo,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2022:926 ogol:8836018 espn:651077,"Cristian Olivera Ibarra 30,             87' due to crowd trouble; goal records unchanged",pontos para o Boston River (decisão fora de campo); placar em campo 2-1; win awarded to Boston River; abandoned at 2-1 in
 2022-0280,2022,Clausura,,13,2022-10-12,21:30,Defensor Sporting,Danubio,1,1,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2022:929 ogol:8836022 espn:651079,,
 2022-0281,2022,Clausura,,13,2022-10-13,15:00,River Plate de Montevideo,Liverpool de Montevideo,0,1,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2022:932 ogol:8836019 espn:651083,,
 2022-0282,2022,Clausura,,13,2022-10-13,19:00,Albion de Montevideo,Nacional,0,1,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2022:934 ogol:8836023 espn:651078,,
@@ -11587,7 +11587,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0028,2023,Apertura,,4,2023-02-26,09:45,Danubio,Plaza Colonia,5,0,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2023:125 ogol:9265961 espn:665166,,
 2023-0029,2023,Apertura,,4,2023-02-26,17:00,Deportivo Maldonado,Boston River,3,2,,,,Campus de Maldonado (Domingo Burgueño Miguel),Maldonado,,RSSSF,rsssf:uru2023:127 ogol:9265960 espn:665173,,
 2023-0030,2023,Apertura,,4,2023-02-26,20:00,Nacional,Racing de Montevideo,3,1,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2023:130 ogol:9265964 espn:665169,,
-2023-0031,2023,Apertura,,4,2023-02-27,18:30,La Luz,Montevideo City Torque,,,,,awd,Estadio del Parque Liebig's,Fray Bentos,,RSSSF,rsssf:uru2023:133 ogol:9265962 espn:665171,Aníbal Hernández De los Santos 52pen;   ineligible player; goal records unchanged,pontos para o Montevideo City Torque (decisão fora de campo); placar em campo 1-1; awarded win to Torque as La Luz fielded
+2023-0031,2023,Apertura,,4,2023-02-27,18:30,La Luz,Montevideo City Torque,,,,,wo,Estadio del Parque Liebig's,Fray Bentos,,RSSSF,rsssf:uru2023:133 ogol:9265962 espn:665171,Aníbal Hernández De los Santos 52pen;   ineligible player; goal records unchanged,pontos para o Montevideo City Torque (decisão fora de campo); placar em campo 1-1; awarded win to Torque as La Luz fielded
 2023-0032,2023,Apertura,,4,2023-02-27,,Montevideo Wanderers,Liverpool de Montevideo,1,1,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2023:136 ogol:9265963 espn:665170,,
 2023-0033,2023,Apertura,,5,2023-03-03,20:00,Racing de Montevideo,Danubio,1,1,,,,Parque Palermo,Montevideo,,RSSSF,rsssf:uru2023:141 ogol:9265967 espn:665181,,
 2023-0034,2023,Apertura,,5,2023-03-04,09:45,Montevideo City Torque,Defensor Sporting,0,3,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2023:144 ogol:9265970 espn:665176,,

@@ -190,6 +190,12 @@ def _fase(base: str, torneio: str) -> str:
     return torneio if base == "" else f"{torneio}: {base}"
 
 
+# RC5-392 (29/12/2026): 1976, a "First Stage" em dois grupos de 8 (turno triplo): a página põe "Northern Group" e "Southern
+# Group" em cada rodada (chile76:479-745), títulos que o leitor não lê como grupo; vale até a "Relegation Stage" e a
+# "Promotion Stage". (1974 e 1983 têm o mesmo formato na 1ª fase; ficam como estão, sem pedido da revisão)
+GRUPOS_REGIONAIS: dict[str, dict[str, str]] = {"1976": {"Northern Group": "Norte", "Southern Group": "Sul"}}
+
+
 def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
     jogos, tabelas = [], []
     for pagina, ini, fim in e.trechos:
@@ -206,6 +212,15 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))
             if not x.grupo and gru.get(x.linha) and x.fase in ("Intermedio", "Clasificatorio", ""):
                 x.grupo = gru[x.linha]
+        if reg := GRUPOS_REGIONAIS.get(e.temporada):   # RC5-392
+            g, por_linha = "", {}
+            for i in range(ini, fim):
+                s = ls[i].strip()
+                g = reg.get(s, "" if re.match(r"^(Relegation|Promotion) Stage", s) else g)
+                por_linha[i] = g
+            for x in j:
+                if not x.grupo and x.fase == "" and por_linha.get(x.linha):
+                    x.grupo = por_linha[x.linha]
         for x in t:
             x.fase = _fase("" if velha.get(x.linha) else x.fase, tor.get(x.linha, ""))
         jogos += j

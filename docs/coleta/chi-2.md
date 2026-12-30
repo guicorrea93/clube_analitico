@@ -113,47 +113,47 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 ### 1935
 
-- Serie B: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final.
-- a divisão de baixo da liga profissional (RSSSF: só o campeão)
+- Serie B: Campeão pela lista da RSSSF (chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final. Vice pelos historiais das Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020).
+- a divisão de baixo da liga profissional; campeão pela lista da RSSSF e vice pelos historiais das Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020)
 
 ### 1936
 
-- Serie B: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final.
-- a divisão de baixo da liga profissional (RSSSF: só o campeão)
+- Serie B: Campeão pela lista da RSSSF (chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final. Vice pelos historiais das Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020).
+- a divisão de baixo da liga profissional; campeão pela lista da RSSSF e vice pelos historiais das Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020)
 
 ### 1937
 
-- Serie B: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final.
-- a divisão de baixo da liga profissional (RSSSF: só o campeão)
+- Serie B: Campeão pela lista da RSSSF (chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final. Vice pelos historiais das Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020).
+- a divisão de baixo da liga profissional; campeão pela lista da RSSSF e vice pelos historiais das Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020)
 
 ### 1938
 
-- Serie B: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final.
-- a divisão de baixo da liga profissional (RSSSF: só o campeão)
+- Serie B: Campeão pela lista da RSSSF (chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final. Vice pelos historiais das Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020).
+- a divisão de baixo da liga profissional; campeão pela lista da RSSSF e vice pelos historiais das Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020)
 
 ### 1940
 
-- Serie B: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final.
-- a divisão de baixo da liga profissional (RSSSF: só o campeão)
+- Serie B: Campeão pela lista da RSSSF (chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final. Vice pelos historiais das Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020).
+- a divisão de baixo da liga profissional; campeão pela lista da RSSSF e vice pelos historiais das Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020)
 
 ### 1941
 
-- Serie B: o campeão é o Magallanes B (time reserva do Magallanes da 1ª): entra como "Magallanes (reservas)". Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes.
-- a divisão de baixo da liga profissional (RSSSF: só o campeão)
+- Serie B: o campeão é o Magallanes B (time reserva do Magallanes da 1ª): entra como "Magallanes (reservas)". Campeão pela lista da RSSSF (chile2champ.html); sem jogos nem tabela completa nas fontes. Vice pelos historiais das Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020).
+- a divisão de baixo da liga profissional; campeão pela lista da RSSSF e vice pelos historiais das Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020)
 
 ### 1943
 
-- División de Ascenso: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
+- División de Ascenso: Campeão pela lista da RSSSF (chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
 - División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)
 
 ### 1944
 
-- División de Ascenso: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
+- División de Ascenso: Campeão pela lista da RSSSF (chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
 - División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)
 
 ### 1945
 
-- División de Ascenso: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
+- División de Ascenso: Campeão pela lista da RSSSF (chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
 - División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)
 
 ### 1946
@@ -163,17 +163,17 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 ### 1947
 
-- División de Ascenso: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
-- División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)
+- División de Ascenso: Campeão pela lista da RSSSF (chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice Walter Müller só pela lista da RSSSF (fonte única: as Wikipédias não dão o vice de 1947).
+- División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B); vice Walter Müller só pela lista da RSSSF (fonte única: as Wikipédias não dão o vice de 1947)
 
 ### 1948
 
-- División de Ascenso: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
+- División de Ascenso: Campeão pela lista da RSSSF (chile2champ.html); sem jogos nem tabela completa nas fontes. A RSSSF chama o torneio de División de Honor Amateur; o nome é o das Wikipédias em espanhol e em inglês (D-199 B). Vice pelas duas Wikipédias, quando elas dão.
 - División de Ascenso (Asociación Central de Football até 1945, depois a Asociación de Football de Santiago, amadora); o campeão de 1945 subiu à 1ª divisão. A RSSSF a chama de División de Honor Amateur (D-199 B)
 
 ### 1949
 
-- División de Honor Amateur: Só o campeão (lista da RSSSF, chile2champ.html); sem jogos nem tabela completa nas fontes. Vice Maestranza Central pelas Wikipédias em espanhol e em inglês.
+- División de Honor Amateur: Campeão pela lista da RSSSF (chile2champ.html); sem jogos nem tabela completa nas fontes. Vice Maestranza Central pelas Wikipédias em espanhol e em inglês.
 - División de Honor Amateur (Federación de Football de Chile, 1949-1953): a maior divisão fora do profissional enquanto não houve 2ª profissional; o campeão de 1949 subiu (D-199 B)
 
 ### 1950
@@ -663,10 +663,11 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 ### 2014/15
 
 - CHI2-025: as datas dos jogos da fase regular vêm do anexo da Wikipédia em espanhol ("Anexo:Primera B de Chile 2014-2015 - Resultados de la Fase Regular", es_2014-15-resultados.txt), pelo mesmo mandante, visitante e placar.
-- anexo es_2014-15-resultados.txt:2283: data 2014-01-18 fora da temporada (18 de enero de 2014, 18:00): o jogo fica sem data
-- anexo es_2014-15-resultados.txt:2313: data 2014-01-18 fora da temporada (18 de enero de 2014, 18:00): o jogo fica sem data
-- anexo es_2014-15-resultados.txt:2328: data 2014-01-18 fora da temporada (18 de enero de 2014, 21:00): o jogo fica sem data
-- CHI2-025: 263 datas pelo anexo da Wikipédia (es_2014-15-resultados.txt, 266 jogos); 3 jogos sem par único
+- CHI2-025 (reconferência de 29/12/2026): os 3 jogos da Fecha 23 que o anexo data de "18 de enero de 2014" (Curicó Unido 0-1 Rangers, Santiago Morning 1-3 Deportes Temuco e San Luis 1-2 Everton; linhas 2288, 2318 e 2333) ficam com 18/01/2015 e uma nota: o ano é erro de digitação, os outros jogos da rodada são de 17 e 18/01/2015.
+- anexo es_2014-15-resultados.txt:2283: data 2014-01-18 fora da temporada: 2015-01-18, o ano da rodada (nota)
+- anexo es_2014-15-resultados.txt:2313: data 2014-01-18 fora da temporada: 2015-01-18, o ano da rodada (nota)
+- anexo es_2014-15-resultados.txt:2328: data 2014-01-18 fora da temporada: 2015-01-18, o ano da rodada (nota)
+- CHI2-025: 266 datas pelo anexo da Wikipédia (es_2014-15-resultados.txt, 266 jogos); 0 jogos sem par único
 - rebaixados: Lota Schwager (fontes: Wikipédia)
 
 ### 2015/16

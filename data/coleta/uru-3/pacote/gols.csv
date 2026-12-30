@@ -15,6 +15,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0006,Platense de Montevideo,Andrés Bazzano,75,,normal,RSSSF
 1998-0007,Cerrito,Leonardo López,4,,normal,RSSSF
 1998-0007,Cerrito,Alvaro Méndez,46,,normal,RSSSF
+1998-0008,Villa Teresa,Martín De Luca,55,,normal,RSSSF
 1998-0009,Cerrito,Alvaro Méndez,30,,normal,RSSSF
 1998-0009,Cerrito,Alvaro Méndez,40,,normal,RSSSF
 1998-0009,Cerrito,Alvaro Buero,89,,normal,RSSSF
@@ -1087,6 +1088,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0016,Albion de Montevideo,Federico Peluffo,75,,normal,RSSSF
 2006-0017,Parque del Plata,Martín López,29,,normal,RSSSF
 2006-0017,Parque del Plata,Martín Álvarez,31,,normal,RSSSF
+2006-0018,Mar de Fondo,Sergio Bartora,29,,contra,RSSSF
 2006-0019,Parque del Plata,Gabriel Peralta,46,,normal,RSSSF
 2006-0019,Albion de Montevideo,Alexander Tabeira 90] result stood,,,normal,RSSSF
 2006-0020,Alto Perú,Julio Siano,45,,normal,RSSSF
@@ -7187,8 +7189,6 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0245,Salus,Ignacio Gabriel Casas Cousillas,44,,normal,RSSSF
 2026-0245,Salus,Ignacio Gabriel Casas Cousillas,85,,normal,RSSSF
 2026-0245,Salus,Robert Williams Machado Perdomo,74,,normal,RSSSF
-2026-0246,Deportivo Italiano de Montevideo,Agustín Francisco Borello Hatay,78,,normal,RSSSF
-2026-0246,Huracán Buceo,Lucas Nicolás Rodríguez Lavecchia,38,,normal,RSSSF
 2026-0247,Bella Italia,Mario Arbiza De Macedo,8,,normal,RSSSF
 2026-0247,Bella Italia,Iván Gonzalo Rodríguez Márquez,81,,normal,RSSSF
 2026-0247,Deportivo Colonia,Matías Jerónimo Contrera Villar,5,,normal,RSSSF
@@ -7277,3 +7277,25 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0274,Deportivo Colonia,Mateo Schwartz,34,,normal,RSSSF
 2026-0274,Deportivo Colonia,Matías Jerónimo Contrera Villar,42,,normal,RSSSF
 2026-0274,Deportivo Colonia,Rodrigo Javier Trejo,56,,normal,RSSSF
+2026-0277,Lito,Andrés Nicolás García Madruga,53,,normal,RSSSF
+2026-0277,Lito,Lucas Giuliano Galusso Lamas,88,,normal,RSSSF
+2026-0277,Huracán Buceo,Juan Pablo Doncel Guerra,83,,normal,RSSSF
+2026-0278,Mar de Fondo,Nahuel Marzochi Silva,24,,normal,RSSSF
+2026-0278,Mar de Fondo,Nahuel Marzochi Silva,29,,normal,RSSSF
+2026-0278,Mar de Fondo,Nahuel Marzochi Silva,44,,normal,RSSSF
+2026-0278,Mar de Fondo,Nahuel Marzochi Silva,49,,normal,RSSSF
+2026-0278,Mar de Fondo,Nahuel Marzochi Silva,69,,normal,RSSSF
+2026-0278,Mar de Fondo,Nahuel Marzochi Silva,84,,normal,RSSSF
+2026-0278,Mar de Fondo,Franco Damián Olivera Rodríguez,47,,normal,RSSSF
+2026-0278,Mar de Fondo,Luca Gutiérrez Corletto,82,,normal,RSSSF
+2026-0278,Mar de Fondo,Luca Gutiérrez Corletto,87,,normal,RSSSF
+2026-0278,Los Halcones,Guillermo Ezequiel Ferrer Castillo,42,,penalti,RSSSF
+2026-0280,Bella Vista,Diego Román Sena González,12,,normal,RSSSF
+2026-0280,Bella Vista,Nahuel Matías López,49,,normal,RSSSF
+2026-0281,Platense de Montevideo,Lucas Nicolás Ribeiro Nelson,63,,penalti,RSSSF
+2026-0281,Platense de Montevideo,Kevin Ángel Lado Larrosa,73,,normal,RSSSF
+2026-0281,Deportivo LSM,Mateo Ovelar Alcántara,5,,normal,RSSSF
+2026-0281,Deportivo LSM,Santiago Jesús Medina Fernández,59,,normal,RSSSF
+2026-0281,Deportivo LSM,Manuel Romero Echeverría,90,2,normal,RSSSF
+2026-0284,Bella Italia,Enzo Nicolás Lemos Paniagua,67,,normal,RSSSF
+2026-0284,Bella Italia,Felipe Agustín Remualdi Navarro,79,,normal,RSSSF

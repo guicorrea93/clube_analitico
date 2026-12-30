@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 109, de 1912 a 2025; 18 sem jogos.
-- **Jogos:** 17366 (17318 com placar); **gols:** 47546; **gols com autor:** 23570 (50%); **cartões:** 21067.
+- **Jogos:** 17370 (17322 com placar); **gols:** 47557; **gols com autor:** 23581 (50%); **cartões:** 21067.
 - **Clubes:** 166; **artilheiros:** 97 edições com artilheiro (101 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2579 linhas.
 - **No banco:** sim; **último commit do pacote:** 9b13dd49c.
@@ -68,7 +68,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1950s | 10 | 960 | 7% | 0% | 9% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 1264 | 25% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
 | 1970s | 10 | 686 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1980s | 10 | 3043 | 76% | 0% | 74% | 1% | 0% | 0% | 19% | 0.0 |
+| 1980s | 10 | 3047 | 76% | 0% | 74% | 1% | 0% | 0% | 20% | 0.0 |
 | 1990s | 10 | 2145 | 75% | 0% | 98% | 0% | 0% | 0% | 26% | 0.0 |
 | 2000s | 10 | 2964 | 100% | 47% | 99% | 44% | 43% | 0% | 98% | 1.4 |
 | 2010s | 10 | 3217 | 100% | 100% | 99% | 99% | 91% | 1% | 98% | 2.2 |
@@ -112,7 +112,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1980: 17 clubes
 - 1981 a 1982: 16 clubes
 - 1983: 17 clubes
-- 1984: 14 clubes
+- 1984: 16 clubes
 - 1985: 30 clubes
 - 1986: 21 clubes
 - 1987: 30 clubes
@@ -178,7 +178,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1981: 4 grupos + mata-mata + pontos corridos + desempate
 - 1982: 3 grupos + pontos corridos + 2 grupos + pontos corridos
 - 1983: pontos corridos
-- 1984: 4 grupos + pontos corridos
+- 1984: 4 grupos + mata-mata + pontos corridos
 - 1985: 4 grupos + desempate + mata-mata + pontos corridos
 - 1986: pontos corridos + mata-mata + 3 grupos + pontos corridos + mata-mata
 - 1987: 4 grupos + desempate + pontos corridos + desempate + 3 grupos + pontos corridos + mata-mata
@@ -232,9 +232,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1981: Regional (grupos, 4 grupos); Semifinal do Regional (mata_mata, ida_volta); Final do Regional (mata_mata, ida_volta); Primeira fase (liga); Desempate do 2º lugar (mata_mata, ida_volta)
 - 1982: Regional (grupos, 3 grupos); Grupo do rebaixamento (liga); Segunda fase (grupos, 2 grupos); Fase final (liga)
 - 1983: Primeira fase (liga); Fase final (liga)
-- 1984: Primeira fase (grupos, 4 grupos); Fase final (liga)
+- 1984: Primeira fase (grupos, 4 grupos); Repechaje do Regional (mata_mata, ida_volta); Fase final (liga)
 - 1985: Regional (grupos, 4 grupos); Desempate do Regional (mata_mata, jogo_unico); Repechaje do Regional (mata_mata, ida_volta); Quartas de final do Regional (mata_mata, jogo_unico); Semifinal do Regional (mata_mata, jogo_unico); Final do Regional (mata_mata, jogo_unico); Primeira fase (liga); Fase final (liga)
-- 1986: Repechaje (liga); Semifinal do Regional (mata_mata, jogo_unico); Final do Regional (mata_mata, jogo_unico); Primeira fase (grupos, 3 grupos); Fase final (liga); Quartas de final (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
+- 1986: Repechaje (liga); Fase preliminar do Regional (mata_mata, jogo_unico); Quartas de final do Regional (mata_mata, jogo_unico); Semifinal do Regional (mata_mata, jogo_unico); Final do Regional (mata_mata, jogo_unico); Primeira fase (grupos, 3 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
 - 1987: Regional (grupos, 4 grupos); Desempate do 1º lugar (mata_mata, jogo_unico); Fase final do Regional (liga); Desempate do título do Regional (mata_mata, jogo_unico); Primeira fase (grupos, 3 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
 - 1988: Regional (grupos, 4 grupos); Desempate do rebaixamento (mata_mata, jogo_unico); Fase final do Regional (liga); Primeira fase (grupos, 4 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
 - 1989: Regional (grupos, 2 grupos); Primeira fase (grupos, 3 grupos); Quartas de final do Plácido Galindo (mata_mata, ida_volta); Semifinal do Plácido Galindo (mata_mata, ida_volta); Final do Plácido Galindo (mata_mata, ida_volta); Fase final (liga); Final (mata_mata, jogo_unico)
@@ -549,8 +549,15 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **peru2025 · 1058:** «35 -  9 - 20 - 16» → «35 -  9 - 10 - 16»: Comerciantes Unidos com 20 empates na tabela acumulada (9+20+16 não dá 35 jogos); são 10, como na soma do Apertura e do Clausura
 - **peru75 · 406:** «Union Huaraz» → «Unión Huaral»: "Union Huaraz" não está na tabela de 1975; é o Unión Huaral, o único clube da tabela sem esse jogo contra o Juan Aurich
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 54)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 61)
 
+- **1986 · peru86:72:** [fase = Fase preliminar do Regional, data = 1986-10-22] RC5-396: rodada preliminar da Liguilla Regional ("Preliminary Round [Oct 22, 24]"), não o repechaje para o Descentralizado; data de 22/10/1986 pela Wikipédia em espanhol (RC5-397)
+- **1986 · peru86:73:** [fase = Fase preliminar do Regional, data = 1986-10-24, nota = jogo repetido: o 1º, em 22/10/1986, terminou 0-1 (gol do Coronel Bolognesi) e foi anulado pela Comissão de Justiça da ADFP, porque o Coronel Bolognesi, com o voo atrasado, jogou sob protesto (nota 4 da página; Wikipédia em espanhol); o replay foi em 24/10/1986] RC5-396 e RC5-397: rodada preliminar da Liguilla Regional; é o replay, de 24/10/1986 (o "24" do "[Oct 22, 24]" da página; Wikipédia em espanhol), não de 22/10
+- **1986 · peru86:74:** [fase = Fase preliminar do Regional, data = 1986-10-22] RC5-396: rodada preliminar da Liguilla Regional ("Preliminary Round [Oct 22, 24]"), não o repechaje para o Descentralizado; data de 22/10/1986 pela Wikipédia em espanhol (RC5-397)
+- **1986 · peru86:78:** [fase = Quartas de final do Regional] RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
+- **1986 · peru86:79:** [fase = Quartas de final do Regional] RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
+- **1986 · peru86:80:** [fase = Quartas de final do Regional] RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
+- **1986 · peru86:81:** [fase = Quartas de final do Regional] RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
 - **1968 · peru68:34:** [descartado] RC5-133 (parecer de 23/12/2026, parte 2b): o resumo no topo da página (tabela final e desempates) repete os dois desempates, que estão de novo depois da rodada 26 (linhas 359 e 362, já em 1969: "[Jan 15]" depois do "1969:" da página); a cópia do topo saía em 15/01/1968, antes do 1º jogo da temporada, e o jogo contava duas vezes: fica a de baixo, em 15/01/1969
 - **1968 · peru68:37:** [descartado] RC5-133 (parecer de 23/12/2026, parte 2b): o resumo no topo da página (tabela final e desempates) repete os dois desempates, que estão de novo depois da rodada 26 (linhas 359 e 362, já em 1969: "[Jan 15]" depois do "1969:" da página); a cópia do topo saía em 15/01/1968, antes do 1º jogo da temporada, e o jogo contava duas vezes: fica a de baixo, em 15/01/1969
 - **1975 · peru75:494:** [descartado] exemplo da nota (2) das reclamações ("NB: ... for example: Universitario 1-3 Atlético Grau"): repete o jogo da rodada 1 (linha 43), que já está; contava duas vezes (Universitario e Atlético Grau com 35 jogos; a tabela da 1ª fase dá 34)
@@ -606,7 +613,7 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **2021 · peru2021:79:** [anulado] jogo anulado pela FPF: o FC Carlos Stein foi rebaixado por decisão do CAS (nota da página)
 - **2025 · peru2025:978:** [decidido fora de campo, placar oficial 0-3] Ayacucho 1-0 Comerciantes Unidos em campo; as tabelas publicadas (Clausura e acumulada) contam 0-3, vitória dada ao Comerciantes Unidos (a página não traz a nota)
 
-### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 42)
+### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 46)
 
 - **1986:** Sport Boys 0-0 Los Espartanos (Repechaje, rsssf:peru86:63) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; torneio de classificação para o Descentralizado ("Qualification Playoffs [Oct 23, 26]"); Sport Boys classificado
 - **1986:** Los Espartanos 1-1 Sport Boys (Repechaje, rsssf:peru86:63) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; torneio de classificação para o Descentralizado ("Qualification Playoffs [Oct 23, 26]"); Sport Boys classificado
@@ -637,6 +644,10 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **1990:** Sport Boys 1-0 Melgar (Octogonal do Regional II, rsssf:peru90:226) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional II ("Octogonal [Jan 6,13]"); uma vitória para cada lado: Sport Boys classificado nos pênaltis
 - **1990:** Unión Huaral 1-1 Alianza Atlético (Octogonal do Regional II, rsssf:peru90:227) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional II ("Octogonal [Jan 6,13]"); Alianza Atlético classificado
 - **1990:** Alianza Atlético 1-0 Unión Huaral (Octogonal do Regional II, rsssf:peru90:227) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido; "Octogonal" do Regional II ("Octogonal [Jan 6,13]"); Alianza Atlético classificado
+- **1984:** UTC 1-1 Deportivo Municipal (Repechaje do Regional, rsssf:peru84:383) "Playoffs" do Regional de 1984 pelas vagas no Descentralizado (RSSSF peru84:383, "U.T.C. - Dep. Municipal 2-2, 1-1 (Pen: 5-3)"); data, mando, estádio e gols da Wikipédia em espanhol (Play-offs de Clasificación); UTC classificado
+- **1984:** Deportivo Municipal 2-2 UTC (Repechaje do Regional, rsssf:peru84:383) "Playoffs" do Regional de 1984 pelas vagas no Descentralizado (RSSSF peru84:383, "U.T.C. - Dep. Municipal 2-2, 1-1 (Pen: 5-3)"); data, mando, estádio e gols da Wikipédia em espanhol (Play-offs de Clasificación); UTC classificado
+- **1984:** Coronel Bolognesi 2-1 Atlético Chalaco (Repechaje do Regional, rsssf:peru84:385) "Playoffs" do Regional de 1984 pelas vagas no Descentralizado (RSSSF peru84:385, "Bolognesi - Atlético Chalaco 1-1, 2-1"); data, mando, estádio e gols da Wikipédia em espanhol (Play-offs de Clasificación); Coronel Bolognesi classificado
+- **1984:** Atlético Chalaco 1-1 Coronel Bolognesi (Repechaje do Regional, rsssf:peru84:385) "Playoffs" do Regional de 1984 pelas vagas no Descentralizado (RSSSF peru84:385, "Bolognesi - Atlético Chalaco 1-1, 2-1"); data, mando, estádio e gols da Wikipédia em espanhol (Play-offs de Clasificación); Coronel Bolognesi classificado
 - **1991:** Unión Huayllaspanca 0-0 Universitario (Quartas de final do Regional, rsssf:peru91:83) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido
 - **1991:** Universitario 4-0 Unión Huayllaspanca (Quartas de final do Regional, rsssf:peru91:83) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido
 - **1991:** Melgar 3-0 Alianza Lima (Quartas de final do Regional, rsssf:peru91:84) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido
@@ -651,7 +662,7 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **1991:** Defensor Lima 2-1 CNI (Quartas de final do Regional II, rsssf:peru91:197) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido
 - **1999:** Juan Aurich 2-0 Alianza Atlético (Apertura, wikipedia:Campeonato_Descentralizado_1999) jogo que falta na rodada 22 da RSSSF; placar da Wikipédia em espanhol, o único com que a tabela do Apertura da RSSSF fecha; data não publicada (a rodada foi de 16 a 20/06/1999)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 15)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 17)
 
 - **1932:** placar da RSSSF x Wikipédia em espanhol (PE-017): Ciclista Lima 2-2 Sporting Tabaco (es 0-0): fica a RSSSF, com a qual a tabela publicada fecha
 - **1933:** placar da RSSSF x Wikipédia em espanhol (PE-017): Sportivo Unión 1-6 Tarapacá (es 1-3): fica a RSSSF, com a qual a tabela publicada fecha para os dois clubes
@@ -668,6 +679,8 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **1977:** artilheiros pela lista da RSSSF (perutops), igual à Wikipédia em inglês; a es diverge em alguns anos (1934, 1977, 1980, 1981, 1986-1988): fica a RSSSF até uma 3ª fonte (PE-016)
 - **1929:** a página da Wikipédia traz os jogos duas vezes (lista das rodadas 1-9 e tabela de confrontos); em três confrontos os placares das duas não batem (Universitario x Ciclista Lima, Universitario x Unión Buenos Aires, Hidroaviación x Ciclista Lima) e os dois jogos ficam; falta um jogo do Atlético Chalaco
 - **1931:** a tabela publicada soma pontos de bônus da liga de reservas (um quarto dos pontos dela); a conferência usa só J V E D GP GC
+- **1984:** RC5-395: os quatro jogos dos "Playoffs" do Regional (peru84, "U.T.C. - Dep. Municipal 2-2, 1-1 (Pen: 5-3)" e "Bolognesi - Atlético Chalaco 1-1, 2-1", ida e volta numa linha) entram como "Repechaje do Regional", com data, mando, estádio e gols da Wikipédia em espanhol. A classificação continua a tabela final do Descentralizado (CNI 3º, 2º da tabela e da Liguilla); Deportivo Municipal e Atlético Chalaco, eliminados no repechaje, vêm depois (15º e 16º). Numa versão anterior a linha "Bolognesi - Atlético Chalaco" era lida pela metade, como "Semifinal" (Coronel Bolognesi 2-1 Atlético Chalaco), e mexia no 3º lugar
+- **1986:** RC5-396: a preliminar e as quartas da Liguilla Regional são fases do Regional ("Fase preliminar do Regional", "Quartas de final do Regional"), não do Descentralizado; do 3º ao 6º fica a ordem da Liguilla do Descentralizado (peru86: 3. Dep. Municipal, 4. Sport Boys, 5. Sporting Cristal, 6. U.T.C.). RC5-397: a preliminar "[Oct 22, 24]" fica com 22/10 nos dois jogos do dia e 24/10 no replay San Agustín 1-0 Coronel Bolognesi (Wikipédia em espanhol); o 1º jogo, 0-1, anulado, não entra
 
 ### Identidade dos clubes
 
@@ -718,7 +731,9 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/per-1.md`):
 
-- RC5-133 (media) C datas (ano errado) — 1968: RSSSF peru68 linhas 31-35: 'Championship playoff [Jan 15]' e 'Relegation playoff [Jan 15]' depois da tabela final de uma temporada que acaba em jan/1969 | SUGESTÃO: 1969-01-15 nos 2 jogos; fonte: https://www.rsssf.org/ta
+- RC5-395 (media) C jogos / B classificação (regressão) — 1984: peru84:384-386: 'Playoffs' do Torneo Regional: 'U.T.C. - Dep. Municipal 2-2, 1-1 (Pen: 5-3)' e 'Bolognesi - Atlético Chalaco 1-1, 2-1': ida e volta numa linha, com vírgula; não é semifinal do Descentralizado. A tabela do
+- RC5-396 (media) B classificação (ordem das fases) — 1986: peru86:65-90: 'Liguilla Regional (in Lima)': Preliminary Round [Oct 22, 24], Quarterfinals [Oct 26], Semifinals [Oct 29], Final [Nov 2]; peru86:284 'Liguilla [in Lima]' (Sport Boys 2º do grupo C, 'To Liguilla') | SUGESTÃ
+- RC5-397 (baixa) C datas — 1986: peru86:70-74: 'Preliminary Round [Oct 22, 24]' para 3 jogos, um deles repetido ('Match replayed; originally 0-1'): o repetido não pode ser do mesmo dia do original | SUGESTÃO: sem data com 'data entre 22/10/1986 e 24/10/
 
 ## 10. Arquivos e comandos
 

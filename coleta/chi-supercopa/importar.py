@@ -71,7 +71,8 @@ def _ano_edicao(rotulo: str) -> str:
 
 def lista() -> dict[str, dict]:
     """Linhas da lista de finais da RSSSF: edição -> {linha, m, v, gm, gv, pm, pv, aet, data, texto}. Na lista, o 1º clube
-    é o campeão da liga (não o mandante); a data de 2024 é "11 Feb/13 Nov 2024" (fica a da conclusão)."""
+    é o campeão da liga (não o mandante); a data de 2024 é "11 Feb/13 Nov 2024" (aqui a da conclusão; o jogo fica com a do
+    início, D-259: _rsssf)."""
     ls = rsssf_sul.texto(LISTA)
     rx = re.compile(r"^(?P<rot>\d{4}(?:/\d\d)?)\s+(?P<m>.+?)\s+(?P<gm>\d+)-(?P<gv>\d+)\s+(?P<v>.+?)"
                     r"(?:\s+\[(?P<nota>[^*\]][^\]]*)\])?(?:\s+\[\*\d\])?\s+(?P<data>\d{1,2} \w{3}(?:/\d{1,2} \w{3})? \d{4})$")
@@ -176,15 +177,20 @@ def _rsssf(ano: str) -> list:
     # "campo neutro: Estadio Regional Calvo y Bascuñán, Antofagasta"); 2024, com dois estádios, fica só na observação
     nota = "campo neutro"
     estadio, _, cidade = _SEDES[ano].rpartition(", ")
+    data = r["data"]
     if r["duas_datas"]:
         estadio = cidade = ""
-        nota = ("suspenso em 11/02/2024 aos 78', com 0-2, no Estadio Nacional (Santiago), por incidentes da torcida do "
-                "Colo-Colo; os 12' restantes jogados em 13/11/2024 no Estadio El Teniente (Rancagua), sem público; "
+        # RC5-394 (29/12/2026; D-259, regra comum): o jogo suspenso e completado depois fica com a data do início
+        # ("11 Feb/13 Nov 2024" da lista) e a nota "suspenso em ... e completado em ..." (antes, a data da conclusão)
+        mi = re.search(r"(\d{1,2}) (\w{3})/\d{1,2} \w{3} (\d{4})$", r["texto"])
+        data = f"{mi.group(3)}-{_MES[mi.group(2)]:02d}-{int(mi.group(1)):02d}"
+        nota = ("suspenso em 11/02/2024 (aos 78', com 0-2, no Estadio Nacional, em Santiago, por incidentes da torcida do "
+                "Colo-Colo) e completado em 13/11/2024 (os 12' restantes, no Estadio El Teniente, em Rancagua, sem público); "
                 "placar final 0-2")
     gols = f"{', '.join(w['gl'])}; {', '.join(w['gvv'])}" if gm + gv else ""
     for errado, certo in GRAFIAS.items():
         gols = gols.replace(errado, certo)
-    jogo = rsssf_sul.Jogo(r["linha"], m, v, gm, gv, data=r["data"], fase=FIN, pen_m=pm, pen_v=pv, nota=nota,
+    jogo = rsssf_sul.Jogo(r["linha"], m, v, gm, gv, data=data, fase=FIN, pen_m=pm, pen_v=pv, nota=nota,
                           gols_texto=gols, texto=texto)
     jogo.estadio, jogo.cidade = estadio or None, cidade or None   # (o copa_rsssf lê esses atributos do jogo do extras)
     return [jogo]
@@ -234,8 +240,8 @@ EDICOES = [
         + _SL.format("chile2022", "2022")),
     _ed("2024", "Huachipato (Primera División 2023) x Colo-Colo (Copa Chile 2023): suspenso em 11/02/2024 aos 78', com 0-2, "
         "por incidentes da torcida do Colo-Colo no Estadio Nacional, e completado em 13/11/2024 (os 12' restantes) no "
-        "Estadio El Teniente, em Rancagua, sem público; um jogo só, com a data da conclusão (como os jogos suspensos e "
-        "completados das ligas); mandante o Huachipato, como a seção da RSSSF e a Wikipédia (a lista de finais põe o "
+        "Estadio El Teniente, em Rancagua, sem público; um jogo só, com a data do início (D-259, como os jogos suspensos e "
+        "completados das ligas; RC5-394); mandante o Huachipato, como a seção da RSSSF e a Wikipédia (a lista de finais põe o "
         "Colo-Colo primeiro); " + _SL.format("chile2023", "2023")),
     _ed("2025", "Colo-Colo (Primera División 2024) x Universidad de Chile (Copa Chile 2024); adiada desde fevereiro (sem "
         "sede neutra) e jogada em 14/09/2025 no Santa Laura, com público restrito; só a Wikipédia em espanhol (a RSSSF ainda "

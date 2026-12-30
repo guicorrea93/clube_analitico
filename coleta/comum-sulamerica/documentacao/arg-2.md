@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 39168 (38809 com placar); **gols:** 108990; **gols com autor:** 25666 (24%); **cartões:** 45734.
 - **Clubes:** 207; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 115 edições; **tabelas publicadas guardadas para conferência:** 2950 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** c91955e24.
 - **Observação da competição:** 2ª divisão argentina de 1899 a 2026 (2026 pela Wikipédia em espanhol, D-30), com o nome de cada época: Segunda División (1899-1910), Intermedia (1911-1926), Primera División B (1927-1932), Segunda División (1933-1948), Primera B (1949-1985), Nacional B (1986/87-1995/96), Primera B Nacional (1996/97-2018/19) e Primera Nacional (2019/20 em diante). Uma edição por título (lista de campeões da RSSSF): ligas rivais em 1912-1914, 1919-1926 e 1934; dois campeonatos em 1976; duas zonas em 2014. Times reservas campeões ou participantes entram como clube à parte ("<clube> (reservas)"). A AFA conta a história da Primera Nacional desde 1986/87; a Primera B antiga seguiu como Primera B Metropolitana (hoje a 3ª divisão).
 
 ## 2. Edições, fontes e regras
@@ -387,6 +387,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1936: reservas dos clubes da 1ª divisão junto com os de 2ª divisão; campeão: os reservas do Boca (melhor time de 2ª divisão: Sportivo Dock Sud)
 - 1939: reservas dos clubes da 1ª divisão junto com os de 2ª divisão na 1ª fase; o título e o acesso saíram dos torneios de promoção e final, só com os de 2ª divisão
 - 1948: campeonato interrompido pela greve dos jogadores e abandonado, sem campeão (o Argentinos Juniors liderava); a AFA devolveu à 1ª divisão os últimos rebaixados (Atlanta e Ferro Carril Oeste) e não houve rebaixamento
+- 1963: Ferro Carril Oeste, Sarmiento, Unión e San Telmo empataram com 42 pontos e jogaram o desempate do acesso; ordem do 2º ao 4º pela tabela do desempate da RSSSF (2 Sarmiento, 3 Unión, 4 San Telmo, os três com 2 pontos; D-74 A); a página não diz o critério; pelo saldo do desempate seria o Unión
 - 1970: Deportivo Morón foi o 1º da fase regular (30 rodadas); o título foi decidido no grupo final, com Ferro Carril Oeste campeão e Almirante Brown vice (D-26)
 - 1976 1º: primeiro dos dois campeonatos de 1976, cada um com seu campeão e acesso
 - 1976 2º: segundo dos dois campeonatos de 1976, com o grupo do rebaixamento do ano
@@ -627,7 +628,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Gimnasia de Mendoza | Deportivo Madryn |
 | 2026 | Godoy Cruz | Tristán Suárez |
 
-**Rebaixados marcados na classificação:** 117 em 54 edições (só onde a tabela publicada marca a queda); quem mais caiu: Defensores de Belgrano (5), Talleres de Remedios de Escalada (4), Sarmiento (4), Nueva Chicago (3), Argentino de Quilmes (3).
+**Rebaixados marcados na classificação:** 118 em 54 edições (só onde a tabela publicada marca a queda); quem mais caiu: Defensores de Belgrano (5), Talleres de Remedios de Escalada (4), Sarmiento (4), Nueva Chicago (3), Argentino de Quilmes (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -746,9 +747,10 @@ Registradas em `coleta/arg-2/explicacoes.py`; cada uma também aparece no relat�
 - **1970 · arg2-70:695:** [data = 1970-11-07, obs = data pela Wikipédia em espanhol e pelo sitio do Almagro (https://www.elsitiodealmagro.com.ar/torneo/23606/: 17ª rodada em 25/07/1970; última da 1ª fase em 04/11 e 1ª do Reclasificación em 07/11): 07/11/1970 (a RSSSF dá 05/11/1970) (ARG2-012)] data 07/11/1970 pela Wikipédia em espanhol e pelo sitio do Almagro (https://www.elsitiodealmagro.com.ar/torneo/23606/: 17ª rodada em 25/07/1970; última da 1ª fase em 04/11 e 1ª do Reclasificación em 07/11); a RSSSF dá 05/11/1970 (ARG2-012)
 - **2023 · arg2023:1785:** [data = 2023-09-03, obs = data pela Wikipédia em espanhol e pela ESPN (jogo 670386: 03/09/2023, 15h30): 03/09/2023 (a RSSSF dá 02/09/2023) (ARG2-012)] data 03/09/2023 pela Wikipédia em espanhol e pela ESPN (jogo 670386: 03/09/2023, 15h30); a RSSSF dá 02/09/2023 (ARG2-012)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 14)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 15)
 
 - **2016/17:** Paraná x All Boys (27/06/2017): abandonado aos 78' com 0-0; o tribunal deu derrota de 0-1 ao Paraná e empate de 0-0 ao All Boys. O pacote guarda o jogo como 0-1 (awd); a tabela publicada dá ao All Boys um empate, e não uma vitória, desse jogo (1 linha de diferença que fica).
+- **1963:** desempate do acesso (Ferro Carril Oeste, Sarmiento, Unión e San Telmo, todos com 42): ordem do 2º ao 4º pela tabela do desempate da RSSSF (arg2-63, D-74 A): 2 Sarmiento (vice), 3 Unión, 4 San Telmo, os três com 2 pontos; a página não diz o critério; pelo saldo do desempate seria o Unión (+1; San Telmo -2, Sarmiento -4)
 - **1938:** placar da RSSSF fica (ARG2-012): Quilmes 1-1 Argentino de Quilmes (es: 0-1): com o placar da RSSSF as linhas dos dois clubes fecham com a tabela publicada; com o da es, não
 - **1945:** placar da RSSSF fica (ARG2-012): All Boys 1-5 Argentinos Juniors (es: 0-4) e Central Córdoba (Rosario) 5-1 Los Andes (es: 3-1): com os placares da RSSSF as linhas dos quatro clubes fecham com a tabela publicada; com os da es, não
 - **1955:** placar da RSSSF fica (ARG2-012): Central Córdoba (Rosario) 2-1 Argentino de Quilmes (es: 2-2), Sarmiento 1-4 Nueva Chicago (es: 0-3), Sarmiento 2-1 Banfield (es: 2-3), Unión 1-0 Nueva Chicago (es: 2-1), Sarmiento 1-1 Argentino de Quilmes (es: 2-0), Unión 7-0 Dock Sud (es: 6-0) e Talleres (RE) 3-2 Dock Sud (es: 4-2): nenhuma destas trocas, sozinha ou junto com as outras, faz a tabela publicada fechar melhor (sobra 1 gol de diferença em Unión, Talleres, Central Córdoba, Argentino de Quilmes e Banfield); Temperley x Banfield (2-2 em campo) e Nueva Chicago x Argentinos Juniors (1-1 em campo) ficam com a decisão do tribunal, que a es não mostra
@@ -815,7 +817,9 @@ Identidades decididas (com o motivo):
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-2.md`):
 
 - ARG2-012 (media) C placares e datas (amostra) — 1938, 1945, 1955, 1965, 1970, 1975, 1985, 1990/91, 2005/06, 2015, 2023: Wikipédia es (temporadas) x RSSSF (base do pacote); a es cita a RSSSF em parte, então não decide sozinha. | SUGESTÃO: conferir as 30 linhas numa 3ª fonte (jornais El Gráfico/Clarín, BDFA) antes de mexer; lista em revisao
-- RC5-149 (baixa) C observação de jogo suspenso — 2026: ESPN (data/coleta/arg-2/espn/arg.2_2026.json): Güemes x Tristán Suárez 'STATUS_ABANDONED' e Madryn x Maipú 'STATUS_SUSPENDED'; Wikipédia es (data/coleta/arg-2/wikipedia/es_2026.txt): Madryn-Maipú 'Suspendido a los 36 min
+- RC5-417 (alta) A rebaixados (regressão) — 1994/95: RSSSF arg2-95 linhas 851 e 888: 'Deportivo Italiano ... [Relegated; worst average]' e na Relegation Table '20. Deportivo Italiano ... 0,921 [Relegated]'; em 1995/96 ele só entra no Reducido (arg2-96 linhas 1060 e 1067, 2
+- RC5-418 (media) B ordem (regressão do 3º) — 1963: RSSSF arg2-63, 'Tie-break round to decide the promotion', Table: 1 Ferro 6, 2 Sarmiento (Junín) 2 (3-7), 3 Unión (Santa Fe) 2 (6-5), 4 San Telmo 2 (5-7); a tabela da fase regular lista os 4 sem posição | SUGESTÃO: ordem 
+- RC5-421 (baixa) C observação em inglês — vários (arg-1, arg-2, arg-3): as páginas da RSSSF | SUGESTÃO: quando a nota em português existe, tirar o texto em inglês (ou traduzir: 'suspenso aos 42 min'); fonte: as páginas; mexer em: coleta/comum-sulamerica/rsssf_sul.py (nota dos jogos suspensos
 
 ## 10. Arquivos e comandos
 

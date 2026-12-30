@@ -99,7 +99,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 | 1995 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Juventud de Las Piedras | - |
 | 1996 | 9 | 32 (40) | 92 | 0 | 1 / 1 | Villa Española | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1997 | 10 | 57 (57) | 154 | 0 | 1 / 1 | El Tanque Sisley | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1998 | 8 | 45 (45) | 153 | 139 | 1 / 1 | Cerrito | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1998 | 8 | 45 (45) | 154 | 140 | 2 / 0 | Cerrito | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1999 | 11 | 70 (70) | 208 | 200 | 2 / 0 | Villa Teresa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2000 | 11 | 61 (61) | 198 | 194 | 1 / 1 | Colón de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2001 | 9 | 40 (40) | 119 | 103 | 1 / 0 | La Luz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -107,7 +107,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 | 2003 | 7 | 39 (39) | 124 | 120 | 1 / 0 | La Luz | RSSSF (uru3-03) |
 | 2004 | 7 | 45 (45) | 134 | 126 | 1 / 1 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2005 | 8 | 40 (40) | 133 | 45 | 2 / 0 | Platense de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2006 | 7 | 45 (45) | 144 | 129 | 1 / 1 | Boston River | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2006 | 7 | 45 (45) | 145 | 130 | 2 / 0 | Boston River | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2007 | 7 | 39 (39) | 119 | 114 | 2 / 0 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2008/09 | 12 | 133 (133) | 442 | 401 | 2 / 0 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2009/10 | 13 | 146 (146) | 403 | 361 | 1 / 1 | Huracán de Paso de la Arena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -126,7 +126,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 | 2023 | 24 | 166 (166) | 425 | 423 | 6 / 0 | Colón de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2024 | 26 | 166 (166) | 374 | 374 | 8 / 0 | Artigas de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2025 | 27 | 154 (154) | 411 | 408 | 7 / 0 | Paysandú FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2026 | 29 | 276 (276) | 707 | 693 | 4 / 0 | Bella Vista | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2026 | 29 | 284 (284) | 736 | 713 | 4 / 0 | Bella Vista | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 
 ## Conferência e correções, edição a edição
 
@@ -474,12 +474,9 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 1998
 
-- tabela publicada x jogos — uru98:1083: Villa Teresa tabela [7, 7, 0, 0, 17, 4] jogos [7, 6, 0, 1, 17, 7] — a diferença vem de Villa Teresa x Huracán de Paso de la Arena (1998-08-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — uru98:1083: Parque del Plata tabela [7, 3, 1, 3, 11, 15] jogos [6, 2, 1, 3, 8, 14] — a diferença vem de Alto Perú x Parque del Plata (1998-08-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — uru98:1083: Alto Perú tabela [7, 0, 2, 5, 8, 25] jogos [6, 0, 2, 4, 7, 22] — a diferença vem de Alto Perú x Parque del Plata (1998-08-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — uru98:1083: Huracán de Paso de la Arena tabela [7, 0, 1, 6, 5, 13] jogos [7, 1, 1, 5, 8, 13] — a diferença vem de Villa Teresa x Huracán de Paso de la Arena (1998-08-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- corrigido — Alto Perú x Parque del Plata (1998-08-09): nota [*] da página (linhas 1116-1117): 1-1 em campo, 1-3 dado ao Parque del Plata
+- corrigido — Villa Teresa x Huracán de Paso de la Arena (1998-08-09): jogo normal, 1-0 (uru98:1114); a nota [*] é do Alto Perú x Parque del Plata (linha 1107)
 - decidido fora de campo — Alto Perú Parque del Plata (1998-08-09): *
-- decidido fora de campo — Villa Teresa 1-0 Huracán de Paso de la Arena (1998-08-09): *]  originally 1-1, awarded 1-3 to Parque del Plata due to Atlo Perú fielding an
 - decidido fora de campo — Cerrito Parque del Plata (1998-09-27): awarded 2-0 to Cerrito since Parque
 - decidido fora de campo — Villa Teresa Parque del Plata (1998-10-11): awarded 2-0 to Villa Teresa since Parque
 
@@ -525,13 +522,11 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 2006
 
-- tabela publicada x jogos — uru3-06:25: Huracán de Paso de la Arena tabela [6, 2, 0, 4, 6, 8] jogos [5, 2, 0, 3, 6, 7] — a diferença vem de Mar de Fondo x Huracán de Paso de la Arena (2006-10-25), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — uru3-06:25: Mar de Fondo tabela [5, 1, 0, 4, 3, 9] jogos [4, 0, 0, 4, 2, 9] — a diferença vem de Mar de Fondo x Huracán de Paso de la Arena (2006-10-25), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - corrigido — Huracán de Paso de la Arena x Boston River (2006-10-11): abandonado aos 50' com 0-2; o resultado ficou (uru3-06:68): um jogo só (URU3-019)
 - corrigido — Huracán de Paso de la Arena x Boston River (2006-11-01): a mesma partida da linha 65 (o 'result stood' de 01/11): sai (URU3-019)
+- corrigido — Mar de Fondo x Huracán de Paso de la Arena (2006-10-25): abandonado aos 55' com 1-0, não continuado; 'result stood' (uru3-06:92-95): vale 1-0
 - não jogado — Huracán de Paso de la Arena Villa Española (2006-09-24)
 - não jogado — Huracán Buceo Villa Española (2006-10-08)
-- abandonado/suspenso, sem valer — Mar de Fondo Huracán de Paso de la Arena (2006-10-25): abandoned at 1-0 in 55' due
 - não jogado — Boston River Mar de Fondo (2006-11-01): not played due to irrelevance
 - decidido fora de campo — Parque del Plata Oriental de La Paz (2006-11-01): awarded 0-2, Parque del
 - não jogado — Albion de Montevideo Parque del Plata (2006-12-10): not played due to irrelevance
@@ -586,8 +581,6 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 - tabela publicada x jogos — uru2011:1288: Alto Perú tabela [12, 3, 3, 6, 19, 24] jogos [11, 2, 3, 6, 17, 24] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — uru2011:1288: Albion de Montevideo tabela [12, 1, 1, 10, 6, 37] jogos [11, 1, 1, 9, 6, 35] — faltam 1 jogo(s) do clube na página
-- punição: Oriental de La Paz -12 (RSSSF uru2011, linha 1288): os pontos da página são -1 (o sinal de menos se perdeu na leitura)
-- punição: Oriental de La Paz -12 (RSSSF uru2011, linha 1541): os pontos da página são -1 (o sinal de menos se perdeu na leitura)
 - artilheiro fora (D-75): RSSSF Diego Vitabar 21 (contagem dos gols com autor (RSSSF)); Wikipédia em espanhol Jorge Luis Rivero
 - decidido fora de campo — Parque del Plata Mar de Fondo (2010-12-19): awarded 2-0, match not played
 
@@ -673,7 +666,12 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 2026
 
-- Torneo Inicial (três séries e mata-mata) e Torneo Final (turno único entre os 6 primeiros de cada série): a última rodada do Torneo Final e o Segundo Ascenso ainda sem resultado na página (D-30); os Repechajes foram cancelados.
+- Torneo Inicial (três séries e mata-mata) e Torneo Final (turno único entre os 6 primeiros de cada série), com a página da RSSSF de 22/12/2026 (uru2026, guardada na pasta da uru-3): o Torneo Final completo (153 jogos) e o Segundo Ascenso (Bella Italia 2-0 Deutscher FK, 13/12, fora da campanha); vice Sportivo Bella Italia e CD Colonia em 3º (D-260, URU3-005 e RC5-416); os Repechajes foram cancelados.
+- vice Sportivo Bella Italia (decisão do Guilherme de 29/12/2026, D-260): 2º do Torneo Final (35 pontos) e vencedor do Segundo Ascenso (2-0 no Deutscher FK, em 13/12, promovido); CD Colonia em 3º (34 pontos); RSSSF uru2026, versão de 22/12/2026; a Wikipédia em espanhol também dá o Bella Italia como vice
+- corrigido — Bella Vista x Los Halcones (2026-05-02): 3-0 em campo, vitória dada ao Los Halcones (uru2026, linhas 2015 a 2017): autores sem a nota da coluna da direita
+- corrigido — Deportivo Italiano de Montevideo x Huracán Buceo (2026-10-19): 1-1 em campo, vitória dada ao Huracán Buceo (uru2026, linhas 2833 a 2835): autores sem a nota da coluna da direita
+- corrigido — Mar de Fondo x Los Halcones (2026-11-19): Mar de Fondo 9-1 Los Halcones: falta a vírgula entre '84' e 'Franco' na página (uru2026, linhas 2929 e 2930); 9 gols do Mar de Fondo e 1 do Los Halcones
+- artilheiro fora (D-75): RSSSF Nahuel Marzochi Silva 18 (contagem dos gols com autor (RSSSF)); Wikipédia em espanhol Nicolás Royón
 - W.O./pontos para o mandante — Alto Perú 0-0 Cooper (2026-05-02): awarded 0-0 win to Alto Perú; Cooper
 - W.O./pontos para o visitante — Bella Vista 3-0 Los Halcones (2026-05-02): awarded win to Halcones (goal records unchanged) Elián Osvaldo Peralta Villamayor 8,     because Bella Vista used suspended technical director
 - W.O./pontos para o visitante — Cooper 0-0 Deportivo Italiano de Montevideo (2026-05-10): awarded 0-0 win to Italiano
@@ -686,7 +684,11 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 - W.O./pontos para o visitante — Cooper 0-0 Frontera Rivera (2026-06-21): awarded 0-0 win to Frontera Rivera
 - W.O./pontos para o mandante — Los Halcones 0-0 Cooper (2026-06-28): awarded 0-0 win to Halcones
 - decidido fora de campo — Artigas de Montevideo Rampla Juniors (2026-10-21): awarded 3-0, Rampla dns
+- W.O./pontos para o visitante — Deportivo Italiano de Montevideo 1-1 Huracán Buceo (2026-10-19): awarded win to Huracán Buceo  (goal records unchanged);
 - decidido fora de campo — Deportivo Italiano de Montevideo Sud América (2026-11-14): awarded 3-0, Sud América forfeited
 - decidido fora de campo — Deutscher FK Sud América (s/d): awarded 3-0, Sud América forfeited
 - decidido fora de campo — Deportivo Colonia Salus (s/d): awarded 3-0, Salus forfeited
+- decidido fora de campo — Durazno FC Terremoto (2026-11-24): awarded 3-0, Terremoto forfeited
+- decidido fora de campo — Bella Italia Deportivo Italiano de Montevideo (2026-11-25): awarded 3-0, Italiano forfeited
+- decidido fora de campo — Salto FC Rampla Juniors (2026-11-25): awarded 3-0, Rampla forfeited
 

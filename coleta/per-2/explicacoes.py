@@ -22,6 +22,19 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("peru2025", 1598): ("niv. Cesar Vallejo      0-1 Dep. Moquegua", "Cesar Vallejo      0-1 Dep. Moquegua",
                          "PER2-015: ida do \"Second Place definition\" de 2025 [Nov 9] com \"niv.\" antes do mandante "
                          "(lixo da página; a volta, Dep. Moquegua 3-2 Cesar Vallejo, está na linha 1601): o jogo entra"),
+    # RC5-398 (revisão de 29/12/2026): a nota do AELU x Somos Aduanas ("[awarded 2-0; abandoned at 1-1 when Somos protested
+    # a penalty award to AELU]") quebra em três linhas e cai no meio do jogo seguinte e dos autores dele: a observação do
+    # Deportivo Municipal 2-1 Sporting Cristal B saía com o resto da nota e um "]", e os gols dele ficavam sem autor. A nota
+    # volta inteira para a linha do AELU
+    ("peru05", 1351): ("[awarded 2-0; abandoned at",
+                       "[awarded 2-0; abandoned at 1-1 when Somos protested a penalty award to AELU]",
+                       "RC5-398: nota do W.O. AELU x Somos Aduanas quebrada em três linhas (1351 a 1353): fica inteira aqui"),
+    ("peru05", 1352): ("Sporting Cristal B     1-1 when Somos protested", "Sporting Cristal B",
+                       "RC5-398: pedaço da nota do AELU x Somos Aduanas (linha 1351) no fim do jogo seguinte"),
+    ("peru05", 1353): ("[Italo Flores, Marco Portilla; Anghelo Vera]     a penalty award to AELU]",
+                       "[Italo Flores, Marco Portilla; Anghelo Vera]",
+                       "RC5-398: fim da nota do AELU x Somos Aduanas (linha 1351) depois dos autores do Deportivo Municipal 2-1 "
+                       "Sporting Cristal B"),
     ("peru95", 540): ("22  16   5   2   37-17   50", "22  15   5   2   37-17   50",
                       "PER2-001: Deportivo Zúñiga com 16+5+2 = 23 jogos em 22 e 16×3+5 = 53 pontos em 50: são 15 vitórias "
                       "(15+5+2 = 22, 15×3+5 = 50); sem a troca a linha do vice some da tabela"),

@@ -18,7 +18,19 @@ EXTRAS: dict[str, list[dict]] = {
                            "obs": "jogo grudado na linha dos gols de Nacional 5-0 Cali na página da RSSSF (col05:811); "
                                   "confirmado pela ESPN (CO-022)"}],
 }
-CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {}
+CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
+    # RC5-410 (29/12/2026): na rodada de 24/03/96 da Copa Mustang II a página escreve "ATLTICO BUCARAMANGA - ENVIGADO F.C.
+    # 0-0" (col96:555); o nome não era reconhecido e a linha saía calada. Com o jogo, Bucaramanga e Envigado ficam com os 30
+    # jogos da tabela da página (col96:360)
+    ("col96", 555): ("ATLTICO BUCARAMANGA ", "ATLETICO BUCARAMANGA",
+                     "erro de digitação da página (\"ATLTICO\"): o jogo Atlético Bucaramanga 0-0 Envigado de 24/03/1996 "
+                     "sumia (RC5-410)"),
+    # RC5-411 (29/12/2026): o título da rodada "21/02/96 (first 2 matches 7/03/96)" (col96:469) não era lido como data e os
+    # 8 jogos herdavam a de 19/02; fica a data da rodada, e os 2 primeiros jogos levam 07/03/1996 (CORRIGE)
+    ("col96", 469): ("21/02/96 (first 2 matches 7/03/96)", "21/02/96",
+                     "título da rodada com texto depois da data: a data da rodada é 21/02/1996; os 2 primeiros jogos foram "
+                     "em 07/03/1996 (RC5-411)"),
+}
 _FINAL_AP = "final do Apertura (julho), não decide o título do ano: nível 0 (CO-014)"
 CORRIGE: dict[tuple[str, str], dict] = {
     # CO-013 (1957, Wikipédia em espanhol): octogonal cancelado, hexagonais com grupo, desempate do grupo A e final dos hexagonais
@@ -86,6 +98,20 @@ CORRIGE: dict[tuple[str, str], dict] = {
                                     "motivo": "2ª cópia da \"Fecha 16 (derbies)\", rodada interzonal listada também na seção do "
                                               "grupo A (col96:155-162) (RC5-028)"}
        for n in range(277, 285)},
+    # RC5-411 (29/12/2026): jogos da Copa Mustang II jogados fora da data da rodada, com a data escrita na página; a chave
+    # "data" troca a data do jogo (importar.montar). Os 2 primeiros da rodada de 21/02 ("first 2 matches 7/03/96",
+    # col96:469) e o Pereira x América da rodada de 17/03, jogado antes ("Played ahead (7/03/96)", col96:509, e
+    # "[Deportivo Pereira - America played 7/03/96]", col96:533); antes os três herdavam a data da rodada de cima
+    **{("1995/96", f"col96:{n}"): {"data": "1996-03-07",
+                                    "obs": "jogado em 07/03/1996, fora da data da rodada de 21/02/1996 (RSSSF: \"21/02/96 "
+                                           "(first 2 matches 7/03/96)\") (RC5-411)",
+                                    "motivo": "data própria do jogo, 07/03/1996, escrita no título da rodada de 21/02 (RC5-411)"}
+       for n in (470, 471)},
+    ("1995/96", "col96:510"): {"data": "1996-03-07",
+                               "obs": "jogo da rodada de 17/03/1996 jogado antes, em 07/03/1996 (RSSSF: \"Played ahead "
+                                      "(7/03/96)\" e \"[Deportivo Pereira - America played 7/03/96]\" na rodada de 17/03) "
+                                      "(RC5-411)",
+                               "motivo": "jogo antecipado para 07/03/1996 (\"Played ahead (7/03/96)\", col96:509) (RC5-411)"},
 }
 TABELAS_FORA: dict[tuple[str, str], str] = {
     ("2006 Finalización", "col06:484"): "tabela depois da 17ª rodada, no topo da seção (o Finalización teve 18 rodadas; a "

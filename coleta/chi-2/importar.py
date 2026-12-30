@@ -35,7 +35,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao, PASTA_DADOS  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes, ranking, fim_padrao, linhas as linhas_rsssf  # noqa: E402
-from rsssf_sul import chave, nota_intervalo  # noqa: E402
+from rsssf_sul import chave, nota_intervalo, suspenso  # noqa: E402
 
 PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"
 # ordem das fases (quanto maior, mais longe o clube chegou). Os torneios do ano (Apertura e Clausura) ficam no nível 0 e as
@@ -134,12 +134,12 @@ def _nome_wiki(s: str) -> str:
     return links[-1].split("|")[-1].strip() if links else re.sub(r"\[\[.*?\]\]|\{\{.*?\}\}|'''", "", s).strip()
 
 
-def datas_anexo(e: Edicao, jogos: list[dict], log: list[str]) -> dict[int, str]:
-    """{id(jogo): data} pelos {{partidos}} do anexo (fecha = "2 de agosto de 2014, 16:00"; "Fecha N" no título)."""
+def datas_anexo(e: Edicao, jogos: list[dict], log: list[str]) -> dict[int, tuple[str, str]]:
+    """{id(jogo): (data, nota)} pelos {{partidos}} do anexo (fecha = "2 de agosto de 2014, 16:00"; "Fecha N" no título)."""
     from wikipedia_jogos import MESES
     arq = PASTA_DADOS / "wikipedia" / f"es_{DATAS_ANEXO[e.temporada]}.txt"
     ls = arq.read_text(encoding="utf-8").splitlines()
-    anexo, rodada, campos = [], None, None
+    anexo, lidos, rodada, campos = [], [], None, None
     for k, l in enumerate(ls):
         if m := re.match(r"^=+\s*Fecha (\d+)\s*=+", l.strip()):
             rodada = int(m.group(1))
@@ -149,6 +149,7 @@ def datas_anexo(e: Edicao, jogos: list[dict], log: list[str]) -> dict[int, str]:
         if campos is not None:
             if mc := re.match(r"^\|\s*(\w+)\s*=\s*(.*)$", l):
                 campos[mc.group(1).lower()] = mc.group(2)
+                campos[f"linha_{mc.group(1).lower()}"] = k + 1   # CHI2-025: a linha do campo, para a nota
             if l.strip() == "}}":
                 anexo.append(campos)
                 campos = None
@@ -163,11 +164,32 @@ def datas_anexo(e: Edicao, jogos: list[dict], log: list[str]) -> dict[int, str]:
             log.append(f"anexo {arq.name}:{a['linha']}: jogo não lido (clube, placar ou data)")
             continue
         a["data"] = f"{md.group(3)}-{MESES[md.group(2)]:02d}-{int(md.group(1)):02d}"
-        if not f"{e.ano_inicio}-07-01" <= a["data"] <= f"{e.ano_fim}-06-30":   # erro de digitação do ano na página
-            log.append(f"anexo {arq.name}:{a['linha']}: data {a['data']} fora da temporada ({a.get('fecha', '').strip()}): "
-                       f"o jogo fica sem data")
-            continue
-        por_par[(cm, cv, int(mp.group(1)), int(mp.group(2)))].append(a)
+        a["par"] = (cm, cv, int(mp.group(1)), int(mp.group(2)))
+        lidos.append(a)
+    dentro = lambda d: f"{e.ano_inicio}-07-01" <= d <= f"{e.ano_fim}-06-30"
+    dias_rodada: dict = defaultdict(set)
+    for a in lidos:
+        if dentro(a["data"]):
+            dias_rodada[a["rodada"]].add(a["data"])
+    for a in lidos:
+        if not dentro(a["data"]):   # erro de digitação do ano na página
+            # CHI2-025 (reconferência de 29/12/2026): o ano trocado no meio de uma rodada cujos outros jogos são todos do
+            # outro ano da temporada ("18 de enero de 2014" na Fecha 23, de 17 e 18/01/2015): vale o dia e o mês, com o ano
+            # da rodada e uma nota; fora disso, sem data
+            ds = sorted(dias_rodada.get(a["rodada"], ()))
+            outro = next((f"{ano}{a['data'][4:]}" for ano in (e.ano_inicio, e.ano_fim) if ds and
+                          ds[0] <= f"{ano}{a['data'][4:]}" <= ds[-1]), None)
+            if not outro:
+                log.append(f"anexo {arq.name}:{a['linha']}: data {a['data']} fora da temporada ({a.get('fecha', '').strip()}): "
+                           f"o jogo fica sem data")
+                continue
+            dmy = lambda d: f"{d[8:]}/{d[5:7]}/{d[:4]}"
+            a["nota"] = (f"data {dmy(outro)} pelo anexo da Wikipédia em espanhol, com o ano corrigido: o anexo escreve "
+                         f"\"{a.get('fecha', '').split(',')[0].strip()}\" no meio da Fecha {a['rodada']}, cujos outros jogos "
+                         f"são de {' e '.join(dmy(d) for d in ds)} ({arq.name}, linha {a.get('linha_fecha')})")
+            log.append(f"anexo {arq.name}:{a['linha']}: data {a['data']} fora da temporada: {outro}, o ano da rodada (nota)")
+            a["data"] = outro
+        por_par[a["par"]].append(a)
     saida, sem = {}, 0
     for j in jogos:
         x = j["j"]
@@ -177,20 +199,28 @@ def datas_anexo(e: Edicao, jogos: list[dict], log: list[str]) -> dict[int, str]:
         if len(cands) > 1:
             cands = [a for a in cands if a["rodada"] == x.rodada]
         if len(cands) == 1:
-            saida[id(j)] = cands[0]["data"]
+            saida[id(j)] = (cands[0]["data"], cands[0].get("nota", ""))
         else:
             sem += 1
     log.append(f"CHI2-025: {len(saida)} datas pelo anexo da Wikipédia ({arq.name}, {len(anexo)} jogos); {sem} jogos sem par único")
     return saida
 
 
-def _bonus_tabelas(p: dict) -> dict[str, tuple[int, str]]:
+# RC5-390 (29/12/2026): em 1986 e 1987 o bônus vem como "[+N]" ao lado dos pontos, que já o somam (chilecup86:124
+# "O'Higgins 22 11 7 4 45-29 31 [+2]": 2x11 + 7 + 2 = 31; chile87:99 "Deportes La Serena ... 37 [+2]"); a página não diz de
+# onde ele vem. Só nessas duas: nas outras, "[+N]" é ponto levado de uma fase para a outra (ajustes_sul, PER2-008)
+BONUS_MAIS = {"1986", "1987"}
+
+
+def _bonus_tabelas(p: dict, temporada: str = "") -> dict[str, tuple[int, str]]:
     """CHI2-011 (25/12/2026): o bônus do Campeonato de Apertura (Copa Polla) que as tabelas da RSSSF levam nos pontos
-    ("[bônus N]", ler_rsssf._bonus): {clube: (N, fonte)}, o maior de cada clube (as tabelas da 2ª fase repetem o bônus)."""
+    ("[bônus N]", ler_rsssf._bonus): {clube: (N, fonte)}, o maior de cada clube (as tabelas da 2ª fase repetem o bônus).
+    RC5-390: em BONUS_MAIS, também o "[+N]"."""
     saida: dict[str, tuple[int, str]] = {}
+    rx = r"\[(?:bônus |\+)(\d+)\]" if temporada in BONUS_MAIS else r"\[bônus (\d+)\]"
     for tb in p["tabelas"]:
         for r in tb["linhas"]:
-            m = re.search(r"\[bônus (\d+)\]", r.get("obs") or "")
+            m = re.search(rx, r.get("obs") or "")
             if m and int(m.group(1)) > saida.get(r["clube"], (0, ""))[0]:
                 saida[r["clube"]] = (int(m.group(1)), f"{tb['fonte']}, linha {tb['t'].linha}")
     return saida
@@ -329,9 +359,11 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         aj_pub.update({c: v for (t, c), v in AJUSTES_DECIDIDOS.items() if t == e.temporada})   # CHI2-010
         # CHI2-011 (25/12/2026): o bônus do Campeonato de Apertura vale na classificação, como na chi-1 (CH-005); o
         # ajustes_sul deixa os "[bônus N]" de fora (regra da per-2, PER2-008)
-        for c_, (n_, f_) in _bonus_tabelas(p).items():
+        for c_, (n_, f_) in _bonus_tabelas(p, e.temporada).items():
             if c_ in clubes and c_ not in aj_pub:
-                aj_pub[c_] = (n_, f"bônus de pontos do Campeonato de Apertura (+{n_}), tabela da RSSSF ({f_})")
+                aj_pub[c_] = (n_, f"bônus de pontos (+{n_}, marca \"[+{n_}]\" da tabela da fase regular; a página não diz "
+                                  f"de onde vem), tabela da RSSSF ({f_})" if e.temporada in BONUS_MAIS else
+                              f"bônus de pontos do Campeonato de Apertura (+{n_}), tabela da RSSSF ({f_})")
         for c in clubes:
             x = calc.get(c, [0] * 6)
             aj_c, aj_m = aj_pub.get(c, (0, ""))   # parecer de 23/12/2026, item 2: a punição da tabela publicada (ajustes_sul)
@@ -341,11 +373,15 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv,
                                         fases_tabela={tb["t"].fase for tb in p.get("so_tabela", [])})
-        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
         # o vencedor do desempate do título, do 2º lugar ou do rebaixamento fica acima do perdedor (não o da promoção nem
         # o do acesso, que são contra clubes de fora ou de outra posição)
         ordem_final.aplica_desempates(linhas, p["jogos"], lambda f: ordem_final.eh_desempate(f) and
                                       not re.search(r"acesso|promoção|tabela anual", f))
+        # RC5-389 (29/12/2026): na final de mata-mata (a da liguilla de 2024 e 2025, que dá a vaga), o vencedor fica acima
+        # do perdedor; antes, os dois na mesma fase alcançada, valiam os pontos da fase (o campeão e o vice da lista
+        # continuam em 1º e 2º, abaixo)
+        ordem_final.aplica_desempates(linhas, p["jogos"], lambda f: f == "Final")
         # parte 3a do parecer de 23/12/2026 (como a chi-3, CHI3-003): quem terminou no grupo do rebaixamento fica, entre
         # eles, na ordem da tabela publicada do grupo, abaixo de quem não o jogou (antes, pelos pontos da campanha)
         ordem_final.ordem_rebaixamento(p, linhas, nivel, NIVEL_FASE, eh_mata, pv,
@@ -488,7 +524,9 @@ def gravar(eds: list[dict]) -> None:
                 venc = j["m"] if j["esp"] == "wo_m" else j["v"]
                 if gm is not None:   # jogo disputado, pontos dados pelo tribunal: o placar de campo vai para a observação
                     obs.append(f"pontos para o {venc} (decisão fora de campo); placar em campo {gm}-{gv}")
-                    esp = "awd"
+                    # RC5-407 (29/12/2026; plano de coleta e D-229): com vencedor e sem placar oficial é "wo" ("awd"
+                    # sem gols é a derrota para os dois)
+                    esp = "wo"
                 else:
                     obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
@@ -533,7 +571,10 @@ def gravar(eds: list[dict]) -> None:
             rodada, data, hora = (x.rodada if x else None), (x.data if x else ex.get("data")), None
             if "rodada" in j:   # parte 3b: a rodada do CORRIGE (o desempate do 6º lugar de 2002 não é da rodada 14)
                 rodada = j["rodada"]
-            data = data or p.get("datas_anexo", {}).get(id(j))   # CHI2-025 (parte 3b): 2014/15, o anexo da Wikipédia
+            if not data and id(j) in p.get("datas_anexo", {}):   # CHI2-025 (parte 3b): 2014/15, o anexo da Wikipédia
+                data, nota_anexo = p["datas_anexo"][id(j)]
+                if nota_anexo:   # CHI2-025 (29/12/2026): o ano corrigido, com a nota
+                    obs.append(nota_anexo)
             base = ("wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else                 ("wikipedia" if ex["fonte_id"].startswith("wikipedia") else "rsssf")   # EXTRAS da Wikipédia (2021)
             fonte_id = ((f"wikipedia:{x.texto[5:]}" if base == "wikipedia" else f"rsssf:{x.texto}") if x else ex["fonte_id"])
             k = idx[id(j)]
@@ -571,6 +612,9 @@ def gravar(eds: list[dict]) -> None:
                 data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
                 if not data:
                     obs.append(nota_intervalo(x.data_entre))
+            # D-259 (29/12/2026; o QU-005 como regra comum, rsssf_sul.suspenso): jogo suspenso e completado em outro dia: a
+            # data em que começou, com a nota "suspenso em ... e completado em ..." no lugar do texto da página (RC5-421)
+            data, obs = suspenso(x, data, gm, esp, obs)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,

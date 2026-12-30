@@ -31,10 +31,10 @@ import rebaixados_sul  # noqa: E402
 from clubes_ven2 import CLUBES, clube  # noqa: E402
 from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao, PASTA_DADOS  # noqa: E402
-from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, TOPS_CONFERIDOS  # noqa: E402
+from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, FASE_PELA_TABELA, REBAIXADOS_EXTRA, TOPS_CONFERIDOS  # noqa: E402
 import ligafutve  # noqa: E402
 from ler_rsssf import campeoes, ranking, fim_padrao, linhas as linhas_rsssf  # noqa: E402
-from rsssf_sul import chave, nota_intervalo  # noqa: E402
+from rsssf_sul import chave, nota_intervalo, suspenso  # noqa: E402
 
 PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"
 # ordem das fases (quanto maior, mais longe o clube chegou). Os torneios do ano (Apertura e Clausura) ficam no nível 0 e as
@@ -155,6 +155,8 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     clubes = sorted(set(clubes) | {c for _, c, _ in rk if c})
     p["ranking"] = [(pos, c, nota) for pos, c, nota in rk if c]
     calc = soma(jogos, set(clubes))
+    if e.temporada in FASE_PELA_TABELA:
+        calc = campanha_pela_tabela(e, p, jogos, clubes, log)
     # ven-2: fases que só têm a tabela publicada (a fase regular de 2015 a 2019, 2024 e 2025, só com as fases finais em
     # jogos): os números dela entram na campanha dos clubes, somados aos jogos das outras fases
     if not e.sem_jogos:
@@ -184,6 +186,40 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     log += p.pop("log_punicoes", [])   # parecer de 23/12/2026, item 2 (ajustes_sul)
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
             "final": final, "fases": fases}
+
+
+def campanha_pela_tabela(e: Edicao, p: dict, jogos: list[dict], clubes: list[str], log: list[str]) -> dict:
+    """VEN2-002 (parecer de 29/12/2026; D-02, D-74): a campanha com a fase FASE_PELA_TABELA[temporada] pelos números das
+    tabelas oficiais da Liga FUTVE (uma por grupo) e as outras fases pelos jogos. Os clubes em que a tabela e os jogos da fase
+    diferem levam a nota."""
+    f_of = FASE_PELA_TABELA[e.temporada]
+    tabs, grupos = [], set()
+    for tb in p["tabelas"]:
+        if tb["fonte"].startswith("ligafutve") and tb["t"].fase == f_of and tb["t"].grupo not in grupos:
+            grupos.add(tb["t"].grupo)
+            tabs.append(tb)
+    da_tabela = {r["clube"]: [r[k] or 0 for k in ("j", "v", "e", "d", "gp", "gc")] for tb in tabs for r in tb["linhas"]}
+    fase_j = [j for j in jogos if j["fase"] == f_of]
+    nos_jogos = {x for j in fase_j for x in (j["m"], j["v"])}
+    assert nos_jogos <= set(da_tabela) <= set(clubes), (e.temporada, nos_jogos - set(da_tabela), set(da_tabela) - set(clubes))
+    calc = soma([j for j in jogos if j["fase"] != f_of], set(clubes))
+    pelos_jogos = soma(fase_j, set(clubes))
+    for c, x in da_tabela.items():
+        y = calc[c]
+        for k in range(6):
+            y[k] += x[k]
+        z = list(pelos_jogos.get(c) or [0] * 6)
+        if z != x:
+            OBS_CLASSIF[(e.temporada, c)] = (
+                f"VEN2-002: na fase regular, os números da tabela oficial da Liga FUTVE ({x[0]} jogos, {x[1]}-{x[2]}-{x[3]}, "
+                f"{x[4]}-{x[5]}); os jogos do pacote dão {z[0]} jogos, {z[1]}-{z[2]}-{z[3]}, {z[4]}-{z[5]} (faltam os W.O. 0-3 do "
+                "CS Marítimo das rodadas 15 a 18, sem mando nem data nas fontes)")
+    p["fonte_calc"] = ("calculada (fase regular pela tabela oficial da Liga FUTVE, as outras fases pelos jogos; fase alcançada, "
+                       "ordem da fase final, pontos)")
+    log.append("VEN2-002: a campanha da classificação usa a fase regular das tabelas oficiais da Liga FUTVE (" +
+               "; ".join(f"{tb['t'].grupo or 'grupo único'}: {len(tb['linhas'])} clubes" for tb in tabs) + ") e os jogos das "
+               f"outras fases; {sum(1 for c in da_tabela if (e.temporada, c) in OBS_CLASSIF)} clubes com números diferentes dos jogos")
+    return calc
 
 
 def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | None, clubes: list[str]) -> list[dict]:
@@ -231,11 +267,11 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             aj_c, aj_m = aj_pub.get(c, (0, ""))   # parecer de 23/12/2026, item 2: a punição da tabela publicada (ajustes_sul)
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2] + aj_c,
                            "ajuste": aj_c, "aj_motivo": aj_m, "obs": OBS_CLASSIF.get((e.temporada, c), notas.get(c, "")),
-                           "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
+                           "fonte": p.get("fonte_calc") or "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
         nf = {**NIVEL_FASE, **NIVEL_EDICAO.get(e.temporada, {})}
         fases = ordem_final.ordem_fases(p, p["jogos"], nf, eh_mata, pv)
-        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
         # item 3 da parte 3b: os clubes do grupo do rebaixamento na ordem dele (tabela publicada), no fim (comum desde a parte
         # 3a: ordem_final.ordem_rebaixamento); só quando todas as tabelas publicadas do grupo fecham com os jogos (2017: a do
         # grupo Oriental não fecha, e a ordem dos jogos põe o Margarita à frente do Chicó, ao contrário da tabela: fica como
@@ -374,7 +410,9 @@ def gravar(eds: list[dict]) -> None:
                 venc = j["m"] if j["esp"] == "wo_m" else j["v"]
                 if gm is not None:   # jogo disputado, pontos dados pelo tribunal: o placar de campo vai para a observação
                     obs.append(f"pontos para o {venc} (decisão fora de campo); placar em campo {gm}-{gv}")
-                    esp = "awd"
+                    # RC5-407 (29/12/2026; plano de coleta e D-229): com vencedor e sem placar oficial é "wo" ("awd"
+                    # sem gols é a derrota para os dois)
+                    esp = "wo"
                 else:
                     obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
@@ -456,6 +494,9 @@ def gravar(eds: list[dict]) -> None:
                 data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
                 if not data:
                     obs.append(nota_intervalo(x.data_entre))
+            # D-259 (29/12/2026; o QU-005 como regra comum, rsssf_sul.suspenso): jogo suspenso e completado em outro dia: a
+            # data em que começou, com a nota "suspenso em ... e completado em ..." no lugar do texto da página (RC5-421)
+            data, obs = suspenso(x, data, gm, esp, obs)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,
@@ -740,6 +781,12 @@ if __name__ == "__main__":
     for _t, _cs in _reb.marcar.items():
         REBAIXADOS.setdefault(_t, set()).update(_cs)
     REBAIXADOS_FORA.update(_reb.fora)
+    # VEN2-004 (parecer de 29/12/2026): os rebaixados que a regra comum não pega, com a prova na observação
+    for _t, _cs in REBAIXADOS_EXTRA.items():
+        REBAIXADOS.setdefault(_t, set()).update(_cs)
+        for _c, _nota in _cs.items():
+            assert _c not in REBAIXADOS_FORA.get(_t, set()), (_t, _c)
+            OBS_CLASSIF[(_t, _c)] = _nota
     # revisão de 23/12/2026, item 7: linha com placar (ou de tabela) que o leitor comum não leu para o importador antes de
     # gravar, salvo as listadas com o motivo em explicacoes.LINHAS_NAO_LIDAS
     import explicacoes as _expl

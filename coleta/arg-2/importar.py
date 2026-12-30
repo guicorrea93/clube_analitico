@@ -36,7 +36,7 @@ import rebaixados_sul  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao, PASTA_DADOS  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS, OBS_JOGO  # noqa: E402
 from ler_rsssf import campeoes, fim_padrao, linhas as linhas_rsssf  # noqa: E402
-from rsssf_sul import chave, nota_intervalo  # noqa: E402
+from rsssf_sul import chave, nota_intervalo, suspenso  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou)
 NIVEL_FASE = {"": 0, "Apertura": 0, "Clausura": 0, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0,
@@ -88,74 +88,10 @@ FIM_TEMPORADA: dict[str, str] = {}
 DATA_FIXA: dict[tuple[str, str], str] = {}
 
 
-# QU-005 (29/12/2026, parte 4): critério único para jogo suspenso e completado em outro dia (arg-1, arg-2, arg-3): vale a
-# data em que o jogo COMEÇOU, com a nota "suspenso em DD/MM/AAAA e completado em DD/MM/AAAA". Três formas na página da
-# RSSSF: duas linhas (a da suspensão e a da continuação, que o leitor junta: Jogo.data_inicio, ler_rsssf.ler_com_inicio);
-# uma linha na data do início com "continued (on) Mar 14" / "remaining 12 on Sep 21" na nota; uma linha na data do fim
-# com "abd 2-0 53m Mar 6, rem 37m Mar 7" na nota. Só jogo com placar e sem decisão fora de campo; "not continued" e o
-# resto que não foi jogado ("but ... not showed up", "withdrew") ficam como estão.
-_MES_EN = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
-_CONT = re.compile(r"(?:continued|completed|resumed|remaining\s+\d+\s*'?\s*m?(?:in|inutes)?)\s+(?:on\s+|in\s+)?"
-                   r"([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2})\b(?:,\s*(\d{4}))?", re.I)
-_ABD_REM = re.compile(r"\babd\b[^\]]*?\b([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2})\b[^\]]*?\brem\w*\s+\d+\s*'?m?\s+(?:on\s+)?"
-                      r"([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2})\b", re.I)
-
-
-def _dia_antes(mo: int, di: int, ref):
-    """A data de dia/mês dados que vem antes de ref (ou é ref), no máximo um ano antes."""
-    from datetime import date
-    try:
-        return date(ref.year if (mo, di) <= (ref.month, ref.day) else ref.year - 1, mo, di)
-    except ValueError:
-        return None
-
-
-def _dia_depois(mo: int, di: int, ref, ano: int | None = None):
-    from datetime import date
-    try:
-        return date(ano, mo, di) if ano else date(ref.year if (mo, di) >= (ref.month, ref.day) else ref.year + 1, mo, di)
-    except ValueError:
-        return None
-
-
-def data_suspenso(x, data: str | None, gm, esp: str) -> tuple[str | None, str]:
-    """(data do jogo, nota) pelo critério único do QU-005; nota vazia quando o jogo não é suspenso e completado depois."""
-    from datetime import date
-    if not x or not data or gm is None or esp:
-        return data, ""
-    nota = x.nota or ""
-    fim = date.fromisoformat(data)
-    if getattr(x, "data_inicio", None):   # duas linhas: a da suspensão e a da continuação (a data do jogo)
-        ini_pag = date.fromisoformat(x.data_inicio)
-        if ini_pag > fim:   # a linha da continuação ficou com o ano errado (1925 Colegiales x Nueva Chicago: "continued
-            # on Jun 29, 1926" gravado em 1925): vale o início da página e o fim é o 1º dia/mês depois dele
-            fim2 = _dia_depois(fim.month, fim.day, ini_pag)
-            if fim2 and fim2 > ini_pag:
-                return ini_pag.isoformat(), f"suspenso em {ini_pag:%d/%m/%Y} e completado em {fim2:%d/%m/%Y}"
-            return data, ""
-        ini = _dia_antes(ini_pag.month, ini_pag.day, fim)
-        if ini and ini < fim:
-            return ini.isoformat(), f"suspenso em {ini:%d/%m/%Y} e completado em {fim:%d/%m/%Y}"
-        return data, ""
-    if not re.search(r"suspend|interrupt|abandon|\babd\b", nota, re.I) or re.search(r"not continued|not showed|not show up|"
-                                                                                  r"didn.t show|withdrew|annul", nota, re.I):
-        return data, ""
-    if (m := _ABD_REM.search(nota)) and m.group(1).lower() in _MES_EN and m.group(3).lower() in _MES_EN:
-        ini = _dia_antes(_MES_EN[m.group(1).lower()], int(m.group(2)), fim)
-        fim_ = _dia_antes(_MES_EN[m.group(3).lower()], int(m.group(4)), fim)
-        if ini and fim_ == fim and ini < fim:   # a linha está na data do fim
-            return ini.isoformat(), f"suspenso em {ini:%d/%m/%Y} e completado em {fim:%d/%m/%Y}"
-        return data, ""
-    if (m := _CONT.search(nota)) and m.group(1).lower() in _MES_EN:
-        cont = _dia_depois(_MES_EN[m.group(1).lower()], int(m.group(2)), fim, int(m.group(3)) if m.group(3) else None)
-        if cont and cont > fim:   # a linha está na data do início
-            return data, f"suspenso em {fim:%d/%m/%Y} e completado em {cont:%d/%m/%Y}"
-        # a data do jogo é a do fim, que veio de outra fonte (a ESPN: "jogo adiado"); a da página (a da rodada) é o início
-        if cont and cont == fim and x.data and x.data < data:
-            ini = date.fromisoformat(x.data)
-            if (fim - ini).days < 366:
-                return x.data, f"suspenso em {ini:%d/%m/%Y} e completado em {fim:%d/%m/%Y}"
-    return data, ""
+# QU-005 (29/12/2026, parte 4): critério único para jogo suspenso e completado em outro dia: vale a data em que o jogo
+# COMEÇOU, com a nota "suspenso em DD/MM/AAAA e completado em DD/MM/AAAA". Desde 29/12/2026 é a regra comum D-259, no
+# rsssf_sul.py (data_suspenso, suspenso; o Jogo.data_inicio vem do próprio leitor comum): a cópia que ficava aqui (e na
+# arg-1 e na arg-3) saiu.
 
 
 def acerta_ano(e: Edicao, jogos: list[dict]) -> None:
@@ -342,64 +278,20 @@ def artilheiros_rsssf() -> dict[str, list[tuple[str, str, int]]]:
 
 
 # observação de um clube na classificação final (decisões do Guilherme)
-OBS_CLASSIF = {("1970", "Deportivo Morón"): "1º da fase regular (30 rodadas); o título foi decidido no grupo final (D-26)"}
+OBS_CLASSIF = {("1970", "Deportivo Morón"): "1º da fase regular (30 rodadas); o título foi decidido no grupo final (D-26)",
+               ("1963", "Sarmiento"): "vice pela tabela do desempate do acesso da RSSSF (D-74 A): Sarmiento, Unión e San Telmo terminaram com 2 pontos; a página não diz o critério; pelo saldo do desempate seria o Unión (RC5-418)"}
 # ARG2-001 (11/12/2026): a nota da D-26 também na edição (antes só no código: a coluna saía vazia)
 OBS_EDICAO = {"1970": "Deportivo Morón foi o 1º da fase regular (30 rodadas); o título foi decidido no grupo final, "
-                      "com Ferro Carril Oeste campeão e Almirante Brown vice (D-26)"}
+                      "com Ferro Carril Oeste campeão e Almirante Brown vice (D-26)",
+              # RC5-418 (29/12/2026): a ordem do 2º ao 4º é a da tabela do desempate (D-74 A)
+              "1963": "Ferro Carril Oeste, Sarmiento, Unión e San Telmo empataram com 42 pontos e jogaram o desempate do "
+                      "acesso; ordem do 2º ao 4º pela tabela do desempate da RSSSF (2 Sarmiento, 3 Unión, 4 San Telmo, os três "
+                      "com 2 pontos; D-74 A); a página não diz o critério; pelo saldo do desempate seria o Unión"}
 
 
-def ordena_desempates(linhas: list[dict], jogos: list[dict], nivel: dict, pts_de, pv: int, fases: dict | None = None) -> None:
-    """RC5-137 (26/12/2026): os jogos das fases "Desempate ..." ficam fora dos números da campanha (plano de coleta,
-    "Desempate fora da tabela"), mas a ordem entre os clubes empatados continua decidida por eles. Cada desempate (os
-    clubes ligados pelos jogos de uma fase "Desempate ...") só mexe na ordem quando todos os clubes estão na classificação,
-    no mesmo nível de fase e empatados: com os mesmos pontos da ordenação (pts_de(linha)) ou com os mesmos pontos na fase
-    de liga mais alta do nível deles (fases, de ordem_final.ordem_fases: o grupo final de 1964 da arg-2). Aí eles trocam
-    de lugar entre si, nas mesmas posições, pela ordem do desempate: entre dois, o vencedor da série (ordem_final.vencedor;
-    com 3 jogos ou mais, o jogo extra decide); entre três ou mais, os pontos nos jogos do desempate (empate neles: a ordem
-    de antes, porque o desempate só decidiu a vaga). O desempate entre clubes de pontos diferentes (rebaixamento por
-    promédio, vaga de uma fase ou de outra tabela) e a promoção contra a 1ª divisão (o clube de lá não está na
-    classificação) não mexem na ordem.
-    Cópia local (bol-1, ven-1, arg-2, col-2, uru-2); o lugar certo é o ordem_final.py do código comum."""
-    por_fase: dict[str, list[dict]] = defaultdict(list)
-    for j in jogos:
-        if ordem_final.eh_desempate(j["fase"]) and j["m"] and j["v"] and j["m"] != j["v"]:
-            por_fase[j["fase"]].append(j)
-    fases = fases or {}
-
-    def empatados(cs: set[str], idx: dict) -> bool:
-        if len({nivel[c] for c in cs}) > 1:
-            return False
-        pts = {pts_de(linhas[idx[c]]) for c in cs}
-        if len(pts) == 1 and None not in pts:
-            return True
-        fs = [fases.get(c) for c in cs]
-        return all(f and f[0] == nivel[c] for f, c in zip(fs, cs)) and len({(f[0], f[2]) for f in fs}) == 1
-
-    for f in sorted(por_fase, key=lambda f: min(k for k, j in enumerate(jogos) if j["fase"] == f)):
-        js = por_fase[f]
-        comps: list[set[str]] = []   # clubes ligados pelos jogos da fase (dois desempates com o mesmo nome no ano)
-        for j in js:
-            par = {j["m"], j["v"]}
-            juntos = [c for c in comps if c & par]
-            novo = set().union(par, *juntos)
-            comps = [c for c in comps if not c & par] + [novo]
-        for cs in comps:
-            idx = {r["clube"]: k for k, r in enumerate(linhas)}
-            if any(c not in idx for c in cs) or not empatados(cs, idx):
-                continue
-            jc = [j for j in js if j["m"] in cs]
-            if len(cs) == 2:
-                vp = (ordem_final.vencedor(jc[-1:]) if len(jc) >= 3 else None) or ordem_final.vencedor(jc)
-                if not vp:
-                    continue
-                ordem = list(vp)
-            else:
-                t = ordem_final._tabela_jogos(jc, pv)
-                ordem = sorted(cs, key=lambda c: (-t[c][0], idx[c]))
-            vagas = sorted(idx[c] for c in cs)
-            novas = [linhas[idx[c]] for c in ordem]
-            for k, r in zip(vagas, novas):
-                linhas[k] = r
+# RC5-137 (26/12/2026): os desempates fora da campanha, com a ordem entre os empatados decidida por eles; a cópia local
+# (que estava aqui e na bol-1, ven-1, arg-2, col-2 e uru-2) foi para o código comum em 29/12/2026
+ordena_desempates = ordem_final.ordena_desempates
 
 
 def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | None, clubes: list[str]) -> list[dict]:
@@ -422,7 +314,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         # a ordem publicada vale; empates sem número herdam a posição de cima
         # RC5-137: entre os empatados na tabela publicada, a ordem do desempate (1953 da uru-2: Progreso vice pelo
         # triangular; 2013/14 da arg-2: Independiente acima do Huracán)
-        ordena_desempates(linhas, p["jogos"], nivel, lambda r: r["pts"], pv)
+        ordena_desempates(linhas, p["jogos"], nivel, lambda r: r["pts"], pv, tabelas=p["tabelas"])
         for c in sorted(set(clubes) - {r["clube"] for r in linhas} if e.temporada in FORA_DA_TABELA else ()):
             x = calc.get(c, [0] * 6)
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
@@ -460,8 +352,10 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         reg = soma([j for j in p["jogos"] if j["fase"] in ("", "Apertura", "Clausura")], set(clubes))
         pts_reg = {c: x[1] * pv + x[2] for c, x in reg.items()}
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, lambda f: f in MATA, pv)
-        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, pts_reg.get(r["clube"], 0) + (r["ajuste"] or 0), r["gp"] - r["gc"], r["gp"]))   # + a punicao (parecer de 23/12/2026, item 2)
-        ordena_desempates(linhas, p["jogos"], nivel, lambda r: pts_reg.get(r["clube"], 0) + (r["ajuste"] or 0), pv, fases)   # RC5-137
+        linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, pts_reg.get(r["clube"], 0) + (r["ajuste"] or 0), r["gp"] - r["gc"], r["gp"],
+                                                    j=reg.get(r["clube"], [0])[0]))   # D-247: os jogos dos mesmos pontos   # + a punicao (parecer de 23/12/2026, item 2)
+        ordena_desempates(linhas, p["jogos"], nivel, lambda r: pts_reg.get(r["clube"], 0) + (r["ajuste"] or 0), pv, fases,
+                          tabelas=p["tabelas"])   # RC5-137; RC5-418
         # parte 3b do parecer de 23/12/2026 (ordem_final.ordem_rebaixamento, comum desde a parte 3a): quem jogou o grupo do
         # rebaixamento fica abaixo de quem não o jogou e, entre eles, na ordem da tabela publicada do grupo (antes, pelos
         # pontos da campanha: o Tigre, rebaixado, em 13º de 16 em 1970; o Sarmiento e o Dock Sud, rebaixados, acima de três
@@ -580,7 +474,9 @@ def gravar(eds: list[dict]) -> None:
                 venc = j["m"] if j["esp"] == "wo_m" else j["v"]
                 if gm is not None:   # jogo disputado, pontos dados pelo tribunal: o placar de campo vai para a observação
                     obs.append(f"pontos para o {venc} (decisão fora de campo); placar em campo {gm}-{gv}")
-                    esp = "awd"
+                    # RC5-407 (29/12/2026; plano de coleta e D-229): com vencedor e sem placar oficial é "wo" ("awd"
+                    # sem gols é a derrota para os dois)
+                    esp = "wo"
                 else:
                     obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
@@ -674,12 +570,10 @@ def gravar(eds: list[dict]) -> None:
                 data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
                 if not data:
                     obs.append(nota_intervalo(x.data_entre))
-            # QU-005 (29/12/2026, parte 4): jogo suspenso e completado em outro dia: a data em que começou, com a nota
-            data, nota_susp = data_suspenso(x, data, gm, esp)
-            if nota_susp:
-                if x and data == x.data:   # não foi adiado: começou na data da página e terminou na da ESPN
-                    obs = [o for o in obs if not o.startswith("jogo adiado: data da ESPN")]
-                obs.append(nota_susp)
+            # QU-005 (29/12/2026, parte 4) e D-259 (regra comum desde 29/12/2026, rsssf_sul.suspenso): jogo suspenso e
+            # completado em outro dia: a data em que começou, com a nota em português no lugar do texto da página
+            # (RC5-421); sem o "jogo adiado: data da ESPN" quando o jogo começou na data da página
+            data, obs = suspenso(x, data, gm, esp, obs)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,
@@ -921,7 +815,8 @@ if __name__ == "__main__":
     # parecer de 23/12/2026, item 1: rebaixados pela Wikipédia (ficha "descendidos") e pela RSSSF ("Relegated:", linhas "-.",
     # regra no texto, nota da tabela), conferidos entre si e com a edição seguinte (rebaixados_sul.py); as divergências vão
     # para o log de cada edição no relatório
-    _reb = rebaixados_sul.calcular(eds, clube, PASTA_DADOS, linhas_rsssf, fim_padrao, listas={_t: set(_c) for _t, _c in REBAIXADOS.items()})
+    _reb = rebaixados_sul.calcular(eds, clube, PASTA_DADOS, linhas_rsssf, fim_padrao, listas={_t: set(_c) for _t, _c in REBAIXADOS.items()},
+                                  mata=lambda f: f in MATA)   # RC5-417: só a fase regular da edição seguinte conta (comum)
     for _t, _cs in _reb.marcar.items():
         REBAIXADOS.setdefault(_t, set()).update(_cs)
     REBAIXADOS_FORA.update(_reb.fora)

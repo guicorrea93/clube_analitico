@@ -103,7 +103,10 @@ _REGIOES_69 = [(r"^Argentina - Copa", "A"), (r"^Region B:", "B"), (r"^Region C:"
 EDICOES = [
     # anos_leitura (24/12/2026, item 6 da revisão de 23/12): os 68 dias da semana da página ("[Dec 15, Sun]", "[Feb 6, Thu]")
     # só batem com dezembro de 1968 e janeiro a julho de 1969; antes tudo ia um ano depois (dez/1969 a jul/1970)
-    EdicaoCopa("1969", 1969, 1970, "Copa Argentina 1969", _partes_69(), fases=F_1969, anos_leitura=(1968, 1969),
+    # RC5-419 (revisão de 29/12/2026): a edição é de um ano, 1969, como a página ("Copa de Argentina - 1969"), não 1969 a
+    # 1970: os jogos vão de 15/12/1968 (fase regional, que começou antes do ano, como o testar_carga já aceita) a
+    # 27/07/1969. O ano_inicio fica 1969 (o clube() reconhece os nomes da página por ele) e a temporada "1969" (ids iguais)
+    EdicaoCopa("1969", 1969, 1969, "Copa Argentina 1969", _partes_69(), fases=F_1969, anos_leitura=(1968, 1969),
                regioes=_REGIOES_69, fim_regiao=r"^Quarter-finals", fase_padrao="Fase regional",
                obs="vaga na Recopa Sudamericana 1970; sem os três clubes da Libertadores de 1969 (Estudiantes, River Plate e "
                    "Vélez Sarsfield); fase regional do interior (regiões A a D) e segunda fase em chaves A a H, todas em mata-mata"),

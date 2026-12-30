@@ -33,7 +33,7 @@ from conferir import conferir_tabelas, eh_mata, preparar, soma  # noqa: E402
 from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao, PASTA_DADOS  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes, ranking, fim_padrao, linhas as linhas_rsssf  # noqa: E402
-from rsssf_sul import chave, nota_intervalo  # noqa: E402
+from rsssf_sul import chave, nota_intervalo, suspenso  # noqa: E402
 
 PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"
 # ordem das fases (quanto maior, mais longe o clube chegou). Os torneios do ano (Apertura, Clausura, Intermedio, Competencia)
@@ -156,58 +156,9 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
             "final": final, "fases": fases}
 
 
-def ordena_desempates(linhas: list[dict], jogos: list[dict], nivel: dict, pts_de, pv: int, fases: dict | None = None) -> None:
-    """RC5-137 (26/12/2026): os jogos das fases "Desempate ..." ficam fora dos números da campanha (plano de coleta,
-    "Desempate fora da tabela"), mas a ordem entre os clubes empatados continua decidida por eles. Cada desempate (os
-    clubes ligados pelos jogos de uma fase "Desempate ...") só mexe na ordem quando todos os clubes estão na classificação,
-    no mesmo nível de fase e empatados: com os mesmos pontos da ordenação (pts_de(linha)) ou com os mesmos pontos na fase
-    de liga mais alta do nível deles (fases, de ordem_final.ordem_fases: o grupo final de 1964 da arg-2). Aí eles trocam
-    de lugar entre si, nas mesmas posições, pela ordem do desempate: entre dois, o vencedor da série (ordem_final.vencedor;
-    com 3 jogos ou mais, o jogo extra decide); entre três ou mais, os pontos nos jogos do desempate (empate neles: a ordem
-    de antes, porque o desempate só decidiu a vaga). O desempate entre clubes de pontos diferentes (rebaixamento por
-    promédio, vaga de uma fase ou de outra tabela) e a promoção contra a 1ª divisão (o clube de lá não está na
-    classificação) não mexem na ordem.
-    Cópia local (bol-1, ven-1, arg-2, col-2, uru-2); o lugar certo é o ordem_final.py do código comum."""
-    por_fase: dict[str, list[dict]] = defaultdict(list)
-    for j in jogos:
-        if ordem_final.eh_desempate(j["fase"]) and j["m"] and j["v"] and j["m"] != j["v"]:
-            por_fase[j["fase"]].append(j)
-    fases = fases or {}
-
-    def empatados(cs: set[str], idx: dict) -> bool:
-        if len({nivel[c] for c in cs}) > 1:
-            return False
-        pts = {pts_de(linhas[idx[c]]) for c in cs}
-        if len(pts) == 1 and None not in pts:
-            return True
-        fs = [fases.get(c) for c in cs]
-        return all(f and f[0] == nivel[c] for f, c in zip(fs, cs)) and len({(f[0], f[2]) for f in fs}) == 1
-
-    for f in sorted(por_fase, key=lambda f: min(k for k, j in enumerate(jogos) if j["fase"] == f)):
-        js = por_fase[f]
-        comps: list[set[str]] = []   # clubes ligados pelos jogos da fase (dois desempates com o mesmo nome no ano)
-        for j in js:
-            par = {j["m"], j["v"]}
-            juntos = [c for c in comps if c & par]
-            novo = set().union(par, *juntos)
-            comps = [c for c in comps if not c & par] + [novo]
-        for cs in comps:
-            idx = {r["clube"]: k for k, r in enumerate(linhas)}
-            if any(c not in idx for c in cs) or not empatados(cs, idx):
-                continue
-            jc = [j for j in js if j["m"] in cs]
-            if len(cs) == 2:
-                vp = (ordem_final.vencedor(jc[-1:]) if len(jc) >= 3 else None) or ordem_final.vencedor(jc)
-                if not vp:
-                    continue
-                ordem = list(vp)
-            else:
-                t = ordem_final._tabela_jogos(jc, pv)
-                ordem = sorted(cs, key=lambda c: (-t[c][0], idx[c]))
-            vagas = sorted(idx[c] for c in cs)
-            novas = [linhas[idx[c]] for c in ordem]
-            for k, r in zip(vagas, novas):
-                linhas[k] = r
+# RC5-137 (26/12/2026): os desempates fora da campanha, com a ordem entre os empatados decidida por eles; a cópia local
+# (que estava aqui e na bol-1, ven-1, arg-2, col-2 e uru-2) foi para o código comum em 29/12/2026
+ordena_desempates = ordem_final.ordena_desempates
 
 
 def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | None, clubes: list[str]) -> list[dict]:
@@ -274,11 +225,12 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         if playoff_acesso:   # a ordem é a da tabela anual: os pontos sem os jogos do playoff e dos desempates
             reg = soma([j for j in p["jogos"] if not eh_mata(j["fase"])], set(clubes))
             o = {c: (x[1] * pv + x[2] + aj_pub.get(c, (0, ""))[0], x[4] - x[5], x[4]) for c, x in reg.items()}   # + a punicao (parecer de 23/12/2026, item 2)
-            linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, *o.get(r["clube"], (0, 0, 0))))
+            linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, *o.get(r["clube"], (0, 0, 0)),
+                                                        j=reg.get(r["clube"], [0])[0]))   # D-247
             # o vencedor do desempate do 2º lugar / do acesso fica acima do perdedor (2009/10, 2012/13, 2024)
             ordem_final.aplica_desempates(linhas, p["jogos"], lambda f: f.startswith("Desempate") and "rebaixamento" not in f)
         else:
-            linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"]))
+            linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
             ordena_desempates(linhas, p["jogos"], nivel, lambda r: r["pts"], pv, fases)   # RC5-137
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
@@ -396,7 +348,9 @@ def gravar(eds: list[dict]) -> None:
                 venc = j["m"] if j["esp"] == "wo_m" else j["v"]
                 if gm is not None:   # jogo disputado, pontos dados pelo tribunal: o placar de campo vai para a observação
                     obs.append(f"pontos para o {venc} (decisão fora de campo); placar em campo {gm}-{gv}")
-                    esp = "awd"
+                    # RC5-407 (29/12/2026; plano de coleta e D-229): com vencedor e sem placar oficial é "wo" ("awd"
+                    # sem gols é a derrota para os dois)
+                    esp = "wo"
                 else:
                     obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
@@ -474,6 +428,9 @@ def gravar(eds: list[dict]) -> None:
                 data = loc.date().isoformat() if ge else (go["data"] if go and go["data"][:4] != "0000" else None)
                 if not data:
                     obs.append(nota_intervalo(x.data_entre))
+            # D-259 (29/12/2026; o QU-005 como regra comum, rsssf_sul.suspenso): jogo suspenso e completado em outro dia: a
+            # data em que começou, com a nota "suspenso em ... e completado em ..." no lugar do texto da página (RC5-421)
+            data, obs = suspenso(x, data, gm, esp, obs)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,

@@ -199,7 +199,8 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"atletico (el )?fur+e?i?al|atletico fur+eal", "Atlético Furrial", 0, _T), (r"atletico rey", "Atlético Rey", 0, _T),
     (r"(cd )?hermanos hernandez", "Hermanos Hernández", 0, _T), (r"cafetaleros de biscucuy", "Cafetaleros de Biscucuy", 0, _T),
     (r"chorreron( fc)?", "Chorrerón FC", 0, _T), (r"dvo nueva esparta", "Deportivo Nueva Esparta", 0, _T),
-    (r"ef profesor mejias?", "EF Profesor Mejía", 0, _T), (r"ilusion naranja( fc)?", "Ilusión Naranja", 0, _T),
+    (r"(ef|escuela( de futbol)?) profesor mejias?", "EF Profesor Mejía", 0, _T),   # RC5-402: "Escuela Profesor Mejías" (es_2018)
+    (r"ilusion naranja( fc)?", "Ilusión Naranja", 0, _T),
     (r"pacairigua( sc)?", "Pacairigua SC", 0, _T), (r"univ(ersitarios|ers)? de barinas( fc)?", "Universitarios de Barinas", 0, _T),
     (r"(acd|academia) nuevo horizonte", "Academia Nuevo Horizonte", 0, _T), (r"(cd )?agua dulce( fc)?", "Agua Dulce FC", 0, _T),
     (r"alianza monay( fc)?", "Alianza Monay", 0, _T), (r"amazonas( fc)?", "Amazonas FC (Venezuela)", 0, _T),

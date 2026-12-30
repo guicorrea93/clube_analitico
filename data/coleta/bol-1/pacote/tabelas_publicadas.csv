@@ -1527,7 +1527,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2021,Fase única,,13,Real Tomayapo,Real Tomayapo,30,9,5,16,28,45,32,"RSSSF (bol2021, linha 24)"
 2021,Fase única,,14,Blooming,Blooming,30,7,5,18,34,56,26,"RSSSF (bol2021, linha 24)"
 2021,Fase única,,15,Real Potosí,Real Potosí,30,7,4,19,30,63,25,"RSSSF (bol2021, linha 24)"
-2021,Fase única,,16,San José,San José,30,0,1,29,9,96,11,"RSSSF (bol2021, linha 24)"
+2021,Fase única,,16,San José,San José,30,0,1,29,9,96,-11,"RSSSF (bol2021, linha 24)"
 2022 Apertura,Primeira fase,A,1,Atlético Palmaflor,Palmaflor,16,9,1,6,18,21,28,"RSSSF (bol2022, linha 33)"
 2022 Apertura,Primeira fase,A,2,The Strongest,The Strongest,16,7,6,3,21,11,27,"RSSSF (bol2022, linha 33)"
 2022 Apertura,Primeira fase,A,3,Nacional (Potosí),Nacional Potosí,16,7,4,5,31,24,25,"RSSSF (bol2022, linha 33)"

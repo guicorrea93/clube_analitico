@@ -209,7 +209,8 @@ Gerado por `python coleta/col-2/importar.py`. Pacote em `data/coleta/col-2/pacot
 - tabela publicada x jogos — col02:1428: Deportivo Pereira (reservas) tabela [9, 2, 3, 4, 8, 7] jogos [8, 2, 3, 3, 7, 7] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — col02:1428: Escuela Carlos Sarmiento Lora tabela [9, 2, 2, 5, 4, 10] jogos [9, 2, 2, 5, 4, 9] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — col02:1428: Deportivo El Cerrito tabela [8, 1, 2, 5, 6, 14] jogos [9, 1, 2, 6, 6, 14] — sobram 1 jogo(s) do clube na página
-- rebaixados: Real Cartagena (reservas) (fontes: Wikipédia)
+- rebaixado nas fontes (ficha da Wikipédia (es_2002)), não marcado: Real Cartagena (reservas) (o "Descendidos = Real Cartagena" da ficha da Wikipédia é o Real Cartagena da 1ª divisão, que caiu para a B; o rebaixado da B para a Primera C foi o El Cerrito (Tabla del descenso, es_2002.txt:621) (RC5-414))
+- rebaixados: Deportivo El Cerrito (fontes: Wikipédia)
 - decidido fora de campo — Junior de Barranquilla (reservas) 2-0 Atlético Bello (2002-04-28): Awarded 2-0 to Junior; originally 1-1
 
 ### 2003
