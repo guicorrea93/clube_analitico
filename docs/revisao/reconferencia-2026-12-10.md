@@ -797,3 +797,14 @@ Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-br
 
 `achados.csv` em 30/12 (16): 3821 achados: 463 abertos (49 altos, 158 médios, 256 baixos), 2830 corrigidos, 526 `nao-e-erro`, 2 `sem-prova`.
 Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-brasil 68, coleta-sulamerica 35, coleta-africa 20, inventario 7, coleta-concacaf 6.
+
+## 47. Inventário: 4ª reconferência, 2cb4e9845 (30/12/2026)
+
+- Conferido pela revisão (sem revisor à parte): RC5-565 a 569 corrigidos (21 copas para a camada 8, as soviéticas, iugoslavas e a
+  President's Cup coreana na 13; La Paz; Central e Southern League "(desde 2021)" sem id antigo citado; a tabela de 11 camadas no
+  guia; a Copa República de volta à 13). Regressão contra 75a286c18: nenhuma (5.206 linhas, 420 partes; 15 e 19 colunas em todas).
+- **Inventário com 2 abertos** (INVU1-014, motivo aceito; INVR-012, do Guilherme: a D-279 no plano). Pronto para ser a base da
+  coleta nas 6 confederações e no MUNDO. Recado: 30/12 ao inventário (5º).
+
+`achados.csv` em 30/12 (17): 3821 achados: 458 abertos (49 altos, 157 médios, 252 baixos), 2835 corrigidos, 526 `nao-e-erro`, 2 `sem-prova`.
+Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-brasil 68, coleta-sulamerica 35, coleta-africa 20, coleta-concacaf 6, inventario 2.
