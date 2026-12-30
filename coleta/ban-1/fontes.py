@@ -71,6 +71,29 @@ def _publico(autores: str) -> tuple[int | None, str]:
     return n, ("" if re.fullmatch(r"\[\s*\]?", resto) else resto)
 
 
+
+_MESES = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
+
+
+def entre_intervalo(intervalo: str) -> str | None:
+    """D-228 (recado da revisão de 30/12/2026): a nota do jogo da rodada de vários dias, pelo intervalo da página
+    ("Feb 13,14", "Aug 4-7", "Sep 30, Oct 1", "Dec 31-Jan 4"): "data entre 13 e 14/02 (a página dá só o intervalo)";
+    "30/09 e 01/10" quando o mês muda (o formato do coleta/kuw-1). None quando o intervalo não se lê."""
+    m = re.match(r"\s*([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})((?:\s*[,-]\s*(?:[A-Za-z]{3}[a-z]*\.?\s+)?\d{1,2})+)\s*$", intervalo or "")
+    if not m or m.group(1).lower() not in _MESES:
+        return None
+    mes1, dia1 = _MESES[m.group(1).lower()], int(m.group(2))
+    mes2, dia2 = mes1, dia1
+    for o in re.finditer(r"[,-]\s*(?:([A-Za-z]{3})[a-z]*\.?\s+)?(\d{1,2})", m.group(3)):
+        if o.group(1):
+            if o.group(1).lower() not in _MESES:
+                return None
+            mes2 = _MESES[o.group(1).lower()]
+        dia2 = int(o.group(2))
+    dias = f"{dia1} e {dia2}/{mes2:02d}" if mes1 == mes2 else f"{dia1:02d}/{mes1:02d} e {dia2:02d}/{mes2:02d}"
+    return f"data entre {dias} (a página dá só o intervalo)"
+
+
 def _novo(m, v, gm, gv, data, fonte, fonte_id, **extra) -> dict:
     j = {"mandante": m, "visitante": v, "gm": gm, "gv": gv, "pm": None, "pv": None, "prorrogacao": False, "data": data,
          "hora": None, "rodada": None, "fase": "Liga", "grupo": "", "estadio": None, "publico": None, "fonte": fonte,
@@ -78,6 +101,88 @@ def _novo(m, v, gm, gv, data, fonte, fonte_id, **extra) -> dict:
          "gols": [], "cartoes": [], "obs": [], "awd": False, "wo": False, "campo": None}
     j.update(extra)
     return j
+
+
+# D-259 (recado da revisão de 30/12/2026): o resto do jogo abandonado, jogado depois do minuto em que parou
+# ("[remaining 83']", "[second half]", "[remaining injury time first half and second half]")
+RESTO_DO_JOGO = re.compile(r"(?i)\[\s*(?:remaining\b(?![^\]]*\bor replay)|second half\s*\])")   # "[remaining time or replay]": não
+# D-246: o cabeçalho de data com "?" ("[Nov 24?]")
+DATA_INCERTA = re.compile(r"^\[\s*[A-Za-z]{3,9}\.?\s+\d{1,2}\s*\?\s*\]$")
+_ABANDONADOS: dict = {}
+_INCERTAS: dict = {}
+
+
+def _br(d: str) -> str:
+    return f"{d[8:]}/{d[5:7]}/{d[:4]}"
+
+
+def abandonados(tp: str) -> dict[tuple[str, str], list[str]]:
+    """D-259: os jogos abandonados da página ("Musfat B.  abd Umayya  [abandoned at 0-0 in 80']"), pelos nomes da
+    página -> as datas (a do cabeçalho de data de cima)."""
+    if tp not in _ABANDONADOS:
+        saida, data = defaultdict(list), None
+        for linha in ler_rsssf.texto(tp).split("\n"):
+            ab = re.match(r"^\s*(\S.*?)\s+abd\s+(\S.*?)(?:\s{2,}|\s*\[|\s*$)", linha)
+            if ab:
+                saida[(ab.group(1).strip(), ab.group(2).strip())].append(data)
+                continue
+            if linha.strip().startswith("[") or not re.search(r"\d+\s*-\s*\d+|\b(awd|bye|n/p|ppd)\b",
+                                                               re.sub(r"\[[^\]]*\]?", "", linha)):
+                d = ler_rsssf._data(linha.strip(), tp)
+                data = d or data
+        _ABANDONADOS[tp] = saida
+    return _ABANDONADOS[tp]
+
+
+def incertas(tp: str) -> dict[tuple[str, str], str]:
+    """D-246: os jogos logo abaixo de um cabeçalho de data com "?" ("[Nov 24?]"): (a linha do jogo, a data) -> "24/11?"."""
+    if tp not in _INCERTAS:
+        saida, atual = {}, None
+        for linha in ler_rsssf.texto(tp).split("\n"):
+            s = linha.strip()
+            if DATA_INCERTA.match(s):
+                d = ler_rsssf._data(s, tp)
+                atual = (d, f"{d[8:]}/{d[5:7]}?") if d else None
+                continue
+            if not s or s.startswith("[") or not linha[:1].isspace() and not re.search(r"\d+\s*-\s*\d+|\s-\s|\bdrw\b", s):
+                atual = None
+                continue
+            if atual:
+                saida[(s, atual[0])] = atual[1]
+        _INCERTAS[tp] = saida
+    return _INCERTAS[tp]
+
+
+def marca_datas(x: dict, j: dict, tp: str) -> None:
+    """D-259 e D-246 no jogo novo x (j: o da página): só marca; datas_finais aplica no fim, depois das conferências."""
+    if RESTO_DO_JOGO.search(j.get("obs") or "") and j.get("data"):
+        ini = max((d for d in abandonados(tp).get((j["mandante"], j["visitante"]), []) if d and d < j["data"]),
+                  default=None)
+        if ini:
+            x["suspenso_em"] = ini
+    inc = incertas(tp).get(((j.get("linha") or "").strip(), j.get("data")))
+    if inc:
+        x["incerta"] = inc
+
+
+def datas_finais(jogos: list[dict]) -> None:
+    """D-259: o jogo suspenso e completado depois fica com a data do início e a nota "suspenso em ... e completado em
+    ..."; D-246: o dia com "?" da página fica, com a nota "data incerta (a página: 24/11?)", ou sem data quando daria a
+    um clube dois jogos no mesmo dia. A data de antes fica só por dentro (data_ordem: a ordem e os ids não mudam)."""
+    for j in jogos:
+        if j.get("suspenso_em") and j["data"]:
+            j["data_ordem"], j["data"] = j["data"], j["suspenso_em"]
+            j["obs"].append(f"suspenso em {_br(j['data'])} e completado em {_br(j['data_ordem'])}")
+    for j in jogos:
+        if not (j.get("incerta") and j["data"]):
+            continue
+        nota = f"data incerta (a página: {j['incerta']})"
+        dois = [c for c in (j["mandante"], j["visitante"]) if any(
+            k is not j and k["data"] == j["data"] and c in (k["mandante"], k["visitante"]) for k in jogos)]
+        if dois:
+            j["data_ordem"], j["data"] = j.get("data_ordem") or j["data"], None
+            nota += f"; fica sem data: o {' e o '.join(dois)} teria dois jogos nesse dia"
+        j["obs"].append(nota)
 
 
 def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dict]:
@@ -115,8 +220,10 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
             saida[-1]["obs_fonte"] = "bt"
         if re.search(r"(?i)abandoned", j["obs"]) and re.search(r"(?i)result (apparently )?stood", j["obs"]):
             saida[-1]["obs"].append(f"abandonado, com o resultado mantido (RSSSF: \"{j['obs'].strip('[] ')}\")")
-        if j.get("intervalo") and not j["data"]:   # 1998/99: só o intervalo dos dias da rodada
-            saida[-1]["obs"].append(f"sem a data do jogo: a RSSSF dá só os dias da rodada ([{j['intervalo']}])")
+        marca_datas(saida[-1], j, tp)
+        if j.get("intervalo") and not j["data"]:   # só o intervalo dos dias da rodada: sem a data (D-228)
+            saida[-1]["obs"].append(entre_intervalo(j["intervalo"]) or
+                                    f"sem a data do jogo: a RSSSF dá só os dias da rodada ([{j['intervalo']}])")
     if tp in RETOMADA:   # a retomada no ano seguinte (2019/20, covid-19): de julho a dezembro, o ano final
         rod0 = RETOMADA[tp][0]
         for j in saida:

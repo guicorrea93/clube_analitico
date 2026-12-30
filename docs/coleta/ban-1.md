@@ -53,6 +53,15 @@ pênaltis fica em `ajuste_pontos`). Artilheiro: a soma dos gols com autor quando
 gols têm autor (2008/09 e 2009/10, iguais aos da lista da Wikipédia; as grafias do mesmo jogador juntadas em
 `explicacoes.GRAFIA_AUTOR`).
 
+**Regras comuns da Ásia (recado da revisão de 30/12/2026):** a rodada só com o intervalo dos dias na página (1999,
+grupo do rebaixamento, 9 jogos) fica sem data, com "data entre 4 e 7/08 (a página dá só o intervalo)" (D-228; nenhuma
+outra fonte tem o dia); o dia com "?" da página fica, com "data incerta (a página: 24/11?)" (D-246), ou sem data quando
+daria a um clube dois jogos no mesmo dia (2000, Badda Jagoroni x Brothers Union); o jogo abandonado e completado depois
+do minuto em que parou ("[remaining 83']") é um jogo só, com o placar final, a data do início e "suspenso em ... e
+completado em ..." (D-259; 2015, dois jogos, e 2024/25, um); o jogo abandonado e jogado de novo fica com o de novo. A
+ordem das temporadas em fases já é a da página (a numeração seguida da RSSSF nos grupos do título e do rebaixamento):
+não mudou.
+
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (ou a da Wikipédia); a tabela da RSSSF contra a da
 Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 

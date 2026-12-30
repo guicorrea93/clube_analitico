@@ -929,15 +929,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0043,1999,Primeira fase,,1,1999-06-22,,Brothers Union,Rahmatganj MFS,1,1,,,,,,,RSSSF,bang99,,
 1999-0044,1999,Primeira fase,,1,1999-06-22,,Abahani de Dhaka,Arambagh KS,1,1,,,,,,,RSSSF,bang99,,
 1999-0045,1999,Primeira fase,,1,1999-06-22,,Farashganj SC,Fakirerpool YMC,1,0,,,,,,,RSSSF,bang99,,
-1999-0046,1999,Segunda fase,Grupo do rebaixamento,10,,,Badda Jagoroni Sangsad,Mirpur Chalantika,2,0,,,,,,,RSSSF,bang99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Aug 4-7])
-1999-0047,1999,Segunda fase,Grupo do rebaixamento,10,,,Brothers Union,Fakirerpool YMC,3,3,,,,,,,RSSSF,bang99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Aug 4-7])
-1999-0048,1999,Segunda fase,Grupo do rebaixamento,10,,,Farashganj SC,Rahmatganj MFS,2,2,,,,,,,RSSSF,bang99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Aug 4-7])
-1999-0049,1999,Segunda fase,Grupo do rebaixamento,11,,,Fakirerpool YMC,Badda Jagoroni Sangsad,2,1,,,,,,,RSSSF,bang99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Aug 7-10])
-1999-0050,1999,Segunda fase,Grupo do rebaixamento,11,,,Rahmatganj MFS,Brothers Union,5,1,,,,,,,RSSSF,bang99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Aug 7-10])
-1999-0051,1999,Segunda fase,Grupo do rebaixamento,11,,,Farashganj SC,Mirpur Chalantika,1,0,,,,,,,RSSSF,bang99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Aug 7-10])
-1999-0052,1999,Segunda fase,Grupo do rebaixamento,12,,,Badda Jagoroni Sangsad,Rahmatganj MFS,2,2,,,,,,,RSSSF,bang99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Aug 12-19])
-1999-0053,1999,Segunda fase,Grupo do rebaixamento,12,,,Brothers Union,Farashganj SC,1,1,,,,,,,RSSSF,bang99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Aug 12-19])
-1999-0054,1999,Segunda fase,Grupo do rebaixamento,12,,,Fakirerpool YMC,Mirpur Chalantika,5,3,,,,,,,RSSSF,bang99,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Aug 12-19])
+1999-0046,1999,Segunda fase,Grupo do rebaixamento,10,,,Badda Jagoroni Sangsad,Mirpur Chalantika,2,0,,,,,,,RSSSF,bang99,,data entre 4 e 7/08 (a página dá só o intervalo)
+1999-0047,1999,Segunda fase,Grupo do rebaixamento,10,,,Brothers Union,Fakirerpool YMC,3,3,,,,,,,RSSSF,bang99,,data entre 4 e 7/08 (a página dá só o intervalo)
+1999-0048,1999,Segunda fase,Grupo do rebaixamento,10,,,Farashganj SC,Rahmatganj MFS,2,2,,,,,,,RSSSF,bang99,,data entre 4 e 7/08 (a página dá só o intervalo)
+1999-0049,1999,Segunda fase,Grupo do rebaixamento,11,,,Fakirerpool YMC,Badda Jagoroni Sangsad,2,1,,,,,,,RSSSF,bang99,,data entre 7 e 10/08 (a página dá só o intervalo)
+1999-0050,1999,Segunda fase,Grupo do rebaixamento,11,,,Rahmatganj MFS,Brothers Union,5,1,,,,,,,RSSSF,bang99,,data entre 7 e 10/08 (a página dá só o intervalo)
+1999-0051,1999,Segunda fase,Grupo do rebaixamento,11,,,Farashganj SC,Mirpur Chalantika,1,0,,,,,,,RSSSF,bang99,,data entre 7 e 10/08 (a página dá só o intervalo)
+1999-0052,1999,Segunda fase,Grupo do rebaixamento,12,,,Badda Jagoroni Sangsad,Rahmatganj MFS,2,2,,,,,,,RSSSF,bang99,,data entre 12 e 19/08 (a página dá só o intervalo)
+1999-0053,1999,Segunda fase,Grupo do rebaixamento,12,,,Brothers Union,Farashganj SC,1,1,,,,,,,RSSSF,bang99,,data entre 12 e 19/08 (a página dá só o intervalo)
+1999-0054,1999,Segunda fase,Grupo do rebaixamento,12,,,Fakirerpool YMC,Mirpur Chalantika,5,3,,,,,,,RSSSF,bang99,,data entre 12 e 19/08 (a página dá só o intervalo)
 1999-0055,1999,Segunda fase,Grupo do rebaixamento,,1999-09-18,,Rahmatganj MFS,Fakirerpool YMC,3,1,,,,,,,RSSSF,bang99,,
 1999-0056,1999,Segunda fase,Grupo do rebaixamento,,1999-09-18,,Mirpur Chalantika,Fakirerpool YMC,3,2,,,,,,,RSSSF,bang99,Rahmatganj MFS          17      23,
 1999-0057,1999,Segunda fase,Grupo do título,1,,,Mohammedan de Dhaka,Arambagh KS,1,0,,,,,,,RSSSF,bang99,,
@@ -1031,7 +1031,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0071,2000,Segunda fase,Grupo do título,15,2000-11-23,,Muktijoddha Sangsad KC,Mohammedan de Dhaka,1,0,,,,,,,RSSSF,bang00,,
 2000-0072,2000,Segunda fase,Grupo do título,15,2000-11-23,,Rahmatganj MFS,Abahani de Dhaka,1,6,,,,,,,RSSSF,bang00,,
 2000-0073,2000,Fase final,Grupo do rebaixamento,,2000-11-24,,Brothers Union,Victoria SC,4,3,,,,,,,RSSSF,bang00,,
-2000-0074,2000,Fase final,Grupo do rebaixamento,,2000-11-24,,Badda Jagoroni Sangsad,Brothers Union,6,1,,,,,,,RSSSF,bang00,,
+2000-0074,2000,Fase final,Grupo do rebaixamento,,,,Badda Jagoroni Sangsad,Brothers Union,6,1,,,,,,,RSSSF,bang00,,data incerta (a página: 24/11?); fica sem data: o Brothers Union teria dois jogos nesse dia
 2000-0075,2000,Fase final,Grupo do rebaixamento,,2000-11-26,,Victoria SC,Badda Jagoroni Sangsad,2,1,,,,,,,RSSSF,bang00,,
 2000-0076,2000,Fase final,Grupo do título,,2000-11-26,,Muktijoddha Sangsad KC,Mohammedan de Dhaka,1,0,,,,,,,RSSSF,bang00,,
 2000-0077,2000,Fase final,Grupo do título,,2000-11-28,,Mohammedan de Dhaka,Abahani de Dhaka,2,4,,,,,,,RSSSF,bang00,,
@@ -2043,14 +2043,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0044,2015,Liga,,9,2015-05-12,,Team BJMC,Abahani de Chittagong,1,1,,,,,,,RSSSF,bang2015,,
 2015-0045,2015,Liga,,9,2015-05-12,,Rahmatganj MFS,Brothers Union,0,1,,,,,,,RSSSF,bang2015,,
 2015-0046,2015,Liga,,10,2015-05-14,,Dhanmondi SC,Abahani de Dhaka,0,2,,,,,,,RSSSF,bang2015,,
-2015-0047,2015,Liga,,10,2015-05-16,,Mohammedan de Dhaka,Rahmatganj MFS,5,0,,,,,,,RSSSF,bang2015,,
+2015-0047,2015,Liga,,10,2015-05-15,,Mohammedan de Dhaka,Rahmatganj MFS,5,0,,,,,,,RSSSF,bang2015,,suspenso em 15/05/2015 e completado em 16/05/2015
 2015-0048,2015,Liga,,10,2015-05-16,,Brothers Union,Feni SC,3,1,,,,,,,RSSSF,bang2015,,
 2015-0049,2015,Liga,,10,2015-05-17,,Sheikh Russel KC,Abahani de Chittagong,2,0,,,,,,,RSSSF,bang2015,,
 2015-0050,2015,Liga,,10,2015-05-17,,Team BJMC,Farashganj SC,4,0,,,,,,,RSSSF,bang2015,,
 2015-0051,2015,Liga,,11,2015-05-20,,Abahani de Dhaka,Mohammedan de Dhaka,0,1,,,,,,,RSSSF,bang2015,,
 2015-0052,2015,Liga,,11,2015-05-20,,Sheikh Russel KC,Rahmatganj MFS,1,1,,,,,,,RSSSF,bang2015,,
 2015-0053,2015,Liga,,11,2015-05-21,,Brothers Union,Abahani de Chittagong,2,0,,,,,,,RSSSF,bang2015,,
-2015-0054,2015,Liga,,11,2015-05-22,,Farashganj SC,Muktijoddha Sangsad KC,0,3,,,,,,,RSSSF,bang2015,,
+2015-0054,2015,Liga,,11,2015-05-21,,Farashganj SC,Muktijoddha Sangsad KC,0,3,,,,,,,RSSSF,bang2015,,suspenso em 21/05/2015 e completado em 22/05/2015
 2015-0055,2015,Liga,,11,2015-05-24,,Team BJMC,Feni SC,1,0,,,,,,,RSSSF,bang2015,,
 2015-0056,2015,Liga,,12,2015-06-28,,Farashganj SC,Dhanmondi SC,1,9,,,,,,,RSSSF,bang2015,,
 2015-0057,2015,Liga,,12,2015-06-28,,Rahmatganj MFS,Abahani de Dhaka,2,3,,,,,,,RSSSF,bang2015,,
@@ -3128,7 +3128,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202425-0075,2024/25,Liga,,15,2025-05-17,,Dhaka Wanderers,Rahmatganj MFS,1,3,,,,,,,RSSSF,bang2025,,
 202425-0076,2024/25,Liga,,16,2025-05-20,,Fakirerpool YMC,Bashundhara Kings,2,7,,,,,,,RSSSF,bang2025,,
 202425-0077,2024/25,Liga,,16,2025-05-20,,Brothers Union,Dhaka Wanderers,5,0,,,,,,,RSSSF,bang2025,,
-202425-0078,2024/25,Liga,,16,2025-05-21,,Mohammedan de Dhaka,Rahmatganj MFS,3,4,,,,,,,RSSSF,bang2025,,
+202425-0078,2024/25,Liga,,16,2025-05-20,,Mohammedan de Dhaka,Rahmatganj MFS,3,4,,,,,,,RSSSF,bang2025,,suspenso em 20/05/2025 e completado em 21/05/2025
 202425-0079,2024/25,Liga,,16,2025-05-21,,Fortis FC,Bangladesh Police,1,1,,,,,,,RSSSF,bang2025,,
 202425-0080,2024/25,Liga,,16,2025-05-21,,Abahani de Dhaka,Abahani de Chittagong,5,0,,,,,,,RSSSF,bang2025,,
 202425-0081,2024/25,Liga,,17,2025-05-23,,Mohammedan de Dhaka,Brothers Union,3,3,,,,,,,RSSSF,bang2025,,
