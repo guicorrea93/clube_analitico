@@ -60,6 +60,8 @@ discorda da RSSSF ou da matriz da Wikipédia, fica o placar que fecha a tabela d
 ogol é a do dia seguinte ou põe um clube em dois jogos no dia. Jogo de rodada com vários dias na RSSSF ("[Apr 5,6]",
 "[Jul 24-26]", "[23/24.03]"; 40 de 1997, 35 de 1998 e 5 de 1999, sem outra fonte com o dia): sem data, com "data entre
 ... (a página dá só o intervalo)" na observação (D-228, 25/12/2026; o 1º dia só ordena os jogos, e os ids não mudam).
+Jogo suspenso e completado depois do minuto em que parou (3: 2023 e 2024/25): um jogo só, com o placar final, a data do
+início e a nota "suspenso em ... e completado em ..." (D-259; a data do fim só ordena os jogos).
 Autores dos gols das fontes novas só no jogo de mesmo placar e com os gols somando o placar, lado a lado; o público só
 onde o pacote não tinha. Correções com prova em `coleta/mas-1/explicacoes.py`.
 Classificação: a tabela final da RSSSF; quando ela só tem os pontos, as vitórias, empates, derrotas e gols da

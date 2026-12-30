@@ -17,7 +17,9 @@
   Soccerway, o transfermarkt e as caixas de jogo da ms), que refazem a tabela da RSSSF nos 14 clubes; autores dos gols
   e público do transfermarkt por rodada (2016 a 2025/26) e das caixas da Wikipédia ms (2009, 2012, 2016); 2005 conferido
   com o calendário do transfermarkt. D-228: jogo de rodada com vários dias na RSSSF (1997, 1998, 1999) vai sem data, com
-  "data entre ..." na observação; o 1º dia só ordena os jogos (os ids não mudam).
+  "data entre ..." na observação; o 1º dia só ordena os jogos (os ids não mudam). D-259 (30/12/2026): os 3 jogos
+  suspensos e completados depois do minuto em que pararam (2023 e 2024/25; explicacoes.SUSPENSO) ficam com a data do
+  início e a nota; a data do fim só ordena os jogos.
 
 Uso: python coleta/mas-1/importar.py [temporada ...]   (ex.: 1982 2005/06)
 """
@@ -38,7 +40,7 @@ import fontes as F  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_mas import CLUBES, clube  # noqa: E402
 from explicacoes import (ARTILHEIROS, AWD, EDICAO_OBS, GRAFIA_AUTOR, JOGO_CORRIGE, LINHA, ORDEM,  # noqa: E402
-                         TABELA_RSSSF)
+                         SUSPENSO, TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -443,6 +445,11 @@ def edicao(of: dict) -> dict:
     if n_entre:   # D-228 (25/12/2026)
         r["obs"].append(f"{n_entre} jogos de rodada com vários dias na RSSSF (\"[Apr 5,6]\", \"[23/24.03]\") ficam sem data, com "
                         "\"data entre ...\" na observação (D-228); nenhuma outra fonte dá o dia")
+    for j in liga:   # D-259: suspenso e completado depois (explicacoes.SUSPENSO); a data do fim só ordena (o id não muda)
+        s_ = SUSPENSO.get((tp, j["data"], j["mandante"], j["visitante"]))
+        if s_:
+            j.update(data_ordem=j["data"], data=s_[0], hora=None)
+            j["obs"].append(s_[1])
     r["clf"], r["pub"] = classificacao(tp, of, tab, liga, pv, r)
     r["jogos"] = liga
     r["fases"] = fases(liga, bool(tab or liga))
@@ -568,7 +575,8 @@ def main() -> None:
             fa_l.append({"temporada": tp, "ordem": o, "fase": f, "tipo": tipo, "num_grupos": ng, "formato_serie": serie,
                          "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
-        jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE[j["fase"]], j["data"] or "", j.get("rodada") or 0))
+        jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE[j["fase"]], j.get("data_ordem") or j["data"] or "",
+                                                  j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])

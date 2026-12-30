@@ -223,6 +223,21 @@ LINHA: dict = {
 
 # revisão de 16/12/2026 (MAS1-014): a RSSSF (malay2013) põe o PKNS (28 pontos) acima do Perak (29); a Wikipédia en (2013
 # Malaysia Super League) dá Perak 7º e PKNS 8º
+# D-259 (regra comum, 29/12/2026): jogo suspenso e completado depois, do minuto em que parou, é um jogo só, com o placar
+# final, a data do início e a nota; a data do fim só ordena os jogos (o id não muda) e a hora do ogol, que é a do
+# complemento, sai. (temporada, data do fim, mandante, visitante): (data do início, nota)
+SUSPENSO = {
+    ("2023", "2023-05-14", "Negeri Sembilan", "Kuala Lumpur City"): (
+        "2023-03-11", "suspenso em 11/03/2023 e completado em 14/05/2023 (RSSSF malay2023: \"abandoned at 0-0 in first half "
+                      "due to inclement weather\" em 11/03 e \"2-1 [remaining time]\" em 14/05)"),
+    ("2024/25", "2025-03-04", "Sri Pahang", "Kuching City"): (
+        "2024-11-02", "suspenso em 02/11/2024 e completado em 04/03/2025 (RSSSF malay2025: \"abandoned at 0-1 in 31' due to "
+                      "heavy rain\" em 02/11 e \"0-2 [remaining 59']\" em 04/03; a hora do ogol, 22:00, é a do complemento)"),
+    ("2024/25", "2025-03-12", "Kuching City", "Kedah Darul Aman"): (
+        "2025-01-24", "suspenso em 24/01/2025 e completado em 12/03/2025 (RSSSF malay2025: \"abandoned at 0-0 in 16' due to "
+                      "heavy rain\" em 24/01 e \"3-0 [remaining 74']\" em 12/03; a hora do ogol, 21:15, é a do complemento)"),
+}
+
 ORDEM = {
     "2013": {"pos": {"Perak": 7, "PKNS": 8}, "motivo": "Perak 7º e PKNS 8º, pelos pontos (29 e 28) e pela Wikipédia en; a "
                                                        "RSSSF inverte os dois"},

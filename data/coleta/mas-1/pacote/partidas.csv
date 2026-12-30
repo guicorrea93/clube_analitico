@@ -4001,7 +4001,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0067,2023,Liga,,10,2023-04-28,21:00,Terengganu,Sri Pahang,1,2,,,,,,10520,ogol,ogol:9225263,,
 2023-0068,2023,Liga,,10,2023-04-28,21:00,Kelantan,Perak,2,3,,,,,,5148,ogol,ogol:9225267,,
 2023-0069,2023,Liga,,10,2023-05-13,20:15,Johor Darul Ta'zim,Kelantan The Real Warriors,6,0,,,,,,10833,ogol,ogol:9225261,,
-2023-0070,2023,Liga,,,2023-05-14,,Negeri Sembilan,Kuala Lumpur City,2,1,,,,,,452,RSSSF,malay2023,,o ogol não tem o placar deste jogo: entra pela RSSSF
+2023-0070,2023,Liga,,,2023-03-11,,Negeri Sembilan,Kuala Lumpur City,2,1,,,,,,452,RSSSF,malay2023,,"o ogol não tem o placar deste jogo: entra pela RSSSF; suspenso em 11/03/2023 e completado em 14/05/2023 (RSSSF malay2023: ""abandoned at 0-0 in first half due to inclement weather"" em 11/03 e ""2-1 [remaining time]"" em 14/05)"
 2023-0071,2023,Liga,,11,2023-05-18,20:15,PDRM,Negeri Sembilan,1,2,,,,,,153,ogol,ogol:9225354,,
 2023-0072,2023,Liga,,11,2023-05-19,19:30,Sabah,Terengganu,2,2,,,,,,12096,ogol,ogol:9225352,,
 2023-0073,2023,Liga,,11,2023-05-19,20:15,Kuching City,Johor Darul Ta'zim,0,4,,,,,,7690,ogol,ogol:9225353,,
@@ -4241,13 +4241,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202425-0125,2024/25,Liga,,22,2025-02-26,21:00,Negeri Sembilan,Kedah Darul Aman,2,0,,,,,,374,ogol,ogol:10623002,,
 202425-0126,2024/25,Liga,,22,2025-02-27,21:00,Sri Pahang,Terengganu,1,5,,,,,,746,ogol,ogol:10622999,,
 202425-0127,2024/25,Liga,,22,2025-02-27,21:00,Selangor,Sabah,0,0,,,,,,2525,ogol,ogol:10623000,,
-202425-0128,2024/25,Liga,,15,2025-03-04,22:00,Sri Pahang,Kuching City,0,2,,,,,,104,ogol,ogol:10534588,,
+202425-0128,2024/25,Liga,,15,2024-11-02,,Sri Pahang,Kuching City,0,2,,,,,,104,ogol,ogol:10534588,,"suspenso em 02/11/2024 e completado em 04/03/2025 (RSSSF malay2025: ""abandoned at 0-1 in 31' due to heavy rain"" em 02/11 e ""0-2 [remaining 59']"" em 04/03; a hora do ogol, 22:00, é a do complemento)"
 202425-0129,2024/25,Liga,,23,2025-03-07,22:00,Terengganu,Sabah,2,2,,,,,,1483,ogol,ogol:10623004,,
 202425-0130,2024/25,Liga,,23,2025-03-07,22:00,Kedah Darul Aman,Kuala Lumpur City,2,3,,,,,,639,ogol,ogol:10623006,,
 202425-0131,2024/25,Liga,,21,2025-03-08,22:00,Kelantan The Real Warriors,Selangor,0,7,,,,,,1293,ogol,ogol:10622997,,
 202425-0132,2024/25,Liga,,23,2025-03-08,22:00,Perak,Negeri Sembilan,0,0,,,,,,872,ogol,ogol:10623005,,
 202425-0133,2024/25,Liga,,23,2025-03-08,22:00,PDRM,Sri Pahang,1,3,,,,,,92,ogol,ogol:10623008,,
-202425-0134,2024/25,Liga,,19,2025-03-12,21:15,Kuching City,Kedah Darul Aman,3,0,,,,,,2388,ogol,ogol:10622983,,
+202425-0134,2024/25,Liga,,19,2025-01-24,,Kuching City,Kedah Darul Aman,3,0,,,,,,2388,ogol,ogol:10622983,,"suspenso em 24/01/2025 e completado em 12/03/2025 (RSSSF malay2025: ""abandoned at 0-0 in 16' due to heavy rain"" em 24/01 e ""3-0 [remaining 74']"" em 12/03; a hora do ogol, 21:15, é a do complemento)"
 202425-0135,2024/25,Liga,,21,2025-03-15,22:00,PDRM,Negeri Sembilan,2,1,,,,,,103,ogol,ogol:10622993,,
 202425-0136,2024/25,Liga,,23,2025-03-16,21:15,Kuching City,Selangor,2,1,,,,,,5673,ogol,ogol:10623009,,
 202425-0137,2024/25,Liga,,23,2025-03-16,22:00,Penang,Johor Darul Ta'zim,0,3,,,,,,2246,ogol,ogol:10623007,,
