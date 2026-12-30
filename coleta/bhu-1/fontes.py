@@ -72,6 +72,12 @@ def rsssf_jogos(tp: str, p: dict | None = None) -> list[dict]:
             x["obs"].append(f"RSSSF: \"{o}\"")
         if re.search(r"(?i)\baet\b", o):
             x["prorrogacao"] = True
+        ini, fim = j.get("inicio"), j["data"]
+        if ini and fim and ini != fim:   # D-259 (30/12/2026): um jogo só, com a data do início e o placar final
+            x.update(data=ini, data_ordem=fim)   # o id continua na ordem do dia do fim, como antes
+            x["obs"].append(f"suspenso em {ini[8:]}/{ini[5:7]}/{ini[:4]} e completado em {fim[8:]}/{fim[5:7]}/{fim[:4]}")
+        if j.get("incerta"):   # D-246 (30/12/2026): o dia com "?" no colchete da página fica, com a nota
+            x["obs"].append(f"data incerta (a página: {j['incerta']})")
         saida.append(x)
     for j in p["cruzada"]:   # 1986: a tabela de confrontos, um resultado por par
         saida.append(_novo(_c(j["mandante"], tp), _c(j["visitante"], tp), j["gm"], j["gv"], None, "RSSSF", fid,

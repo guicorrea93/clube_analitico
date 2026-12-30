@@ -62,7 +62,9 @@ em 2019, e o ogol dá outro código); o Phuentsholing FC (2012/13, 2013; fundado
 os dois); o Phuentsholing United (2018).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2009: 1; 2016: 5, os do Bhutan Clearing, que abandonou;
-2024: 1); jogo interrompido e completado em outro dia com o placar final (2024 e 2025); resultados sem placar ("bt",
+2024: 1); jogo interrompido e completado em outro dia: um jogo só, com o placar final, a data do início e "suspenso em
+... e completado em ..." (D-259; 2024 e 2025); o dia com "?" fica, com "data incerta (a página: 24/07?)" (D-246; 2003 e
+2007); resultados sem placar ("bt",
 "lt", "drw", "-") fora dos jogos, na observação da edição. Jogos: a RSSSF (com a data; o ano pela temporada: a 2012/13
 de dezembro a fevereiro, a 2022 de agosto a janeiro). O mando: o da lista da RSSSF (em 2009 e 2010 todos os jogos em
 Thimphu, e a lista põe o mesmo clube na frente nos dois jogos de vários pares). Classificação: a tabela final da RSSSF,

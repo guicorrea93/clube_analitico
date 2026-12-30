@@ -16,6 +16,9 @@
 - Jogos: da RSSSF (com a data); o ogol confere (2010, 2012/13, 2013, de 2015 em diante); a tabela da Wikipédia confere
   a da RSSSF.
 - Classificação: a tabela final da RSSSF, com o campeão em cima.
+- Bloco de regras comuns (30/12/2026): D-259 (o jogo interrompido e completado, 2024 e 2025: a data do início, o id na
+  ordem de antes por data_ordem); D-246 (o dia com "?", 2003 e 2007). A ordem de 2001 já seguia a D-263 (pontos crus,
+  grupos do mesmo tamanho).
 
 Uso: python coleta/bhu-1/importar.py [temporada ...]   (ex.: 1986 2022)
 """
@@ -161,7 +164,7 @@ def conferir_ogol(r: dict, liga: list[dict], og: list[dict]) -> None:
             dif += 1
             r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (ogol {x['gm']}-{x['gv']})")
             j["obs"].append(f"o ogol dá {x['gm']}-{x['gv']}")
-        if x["data"] != j["data"]:
+        if x["data"] != j["data"] and x["data"] != j.get("data_ordem"):   # o ogol com o dia do fim do jogo completado (D-259)
             datas += 1
             if j["data"]:
                 j["obs"].append(f"o ogol dá a data {x['data']}")
@@ -373,7 +376,10 @@ def main() -> None:
                          "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j["data"] or "9999", j.get("rodada") or 0))
+        # data_ordem: o dia que ordena os ids quando a data do pacote é outra (D-259: o jogo completado fica com o dia do
+        # início e o id na ordem do dia do fim, como antes)
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "9999",
+                                                  j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])

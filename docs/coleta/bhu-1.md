@@ -45,7 +45,9 @@ em 2019, e o ogol dá outro código); o Phuentsholing FC (2012/13, 2013; fundado
 os dois); o Phuentsholing United (2018).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2009: 1; 2016: 5, os do Bhutan Clearing, que abandonou;
-2024: 1); jogo interrompido e completado em outro dia com o placar final (2024 e 2025); resultados sem placar ("bt",
+2024: 1); jogo interrompido e completado em outro dia: um jogo só, com o placar final, a data do início e "suspenso em
+... e completado em ..." (D-259; 2024 e 2025); o dia com "?" fica, com "data incerta (a página: 24/07?)" (D-246; 2003 e
+2007); resultados sem placar ("bt",
 "lt", "drw", "-") fora dos jogos, na observação da edição. Jogos: a RSSSF (com a data; o ano pela temporada: a 2012/13
 de dezembro a fevereiro, a 2022 de agosto a janeiro). O mando: o da lista da RSSSF (em 2009 e 2010 todos os jogos em
 Thimphu, e a lista põe o mesmo clube na frente nos dois jogos de vários pares). Classificação: a tabela final da RSSSF,
@@ -344,7 +346,7 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 - Jogos: RSSSF.
 - o ogol dá Samtse 0-0 Phuentsholing Heroes (09/10; a RSSSF 1-0, que fecha a tabela); o Phuentsholing Heroes x Tsirang de 21/08 foi interrompido no intervalo, com 1-3, pela chuva, e o 2º tempo foi jogado em 22/08 (RSSSF: "1-6 [second half]"; o 1-6 é o placar final, como o ogol e a tabela da RSSSF); o Transport United x Thimphu City de 05/10 (5-5 em campo) foi dado 3-0 ao Transport United ("Thimphu City fielded five foreign players simultaneously").
 - sem placar na RSSSF, fora dos jogos: Phuentsholing Heroes "abd" Tsirang (2024-08-21) [abandoned at 1-3 at half-time due].
-- ogol: 90 jogos; 88 placares iguais, 1 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 7 datas diferentes.
+- ogol: 90 jogos; 88 placares iguais, 1 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 6 datas diferentes.
 - Wikipédia: 10 linhas da tabela iguais às da RSSSF.
 - Diferenças: 2024-10-09 Samtse FC 1-0 Phuentsholing Heroes (ogol 0-0).
 - Artilheiro: Richard Gadze, 27.

@@ -142,6 +142,18 @@ def _data(s: str, tp: str) -> str | None:
     return datetime.date(ano_escrito or ano_da_data(mes, tp), mes, dia).isoformat()
 
 
+def _incerta(s: str, tp: str) -> str:
+    """D-246 (30/12/2026): o colchete da data com "?" ("[Jul 24?]", "[May 17 (May 22?)]") com os dias em DD/MM
+    ("24/07?", "17/05 (22/05?)"), para a nota "data incerta (a página: ...)"; "" sem o "?"."""
+    m = re.search(r"\[([^\]]*)\]", s)
+    if not m or "?" not in m.group(1) or not re.search(r"\d", m.group(1)):
+        return ""
+
+    def dm(x: re.Match) -> str:
+        return f"{int(x.group(2)):02d}/{MESES.index(x.group(1).lower()[:3]) + 1:02d}"
+    return re.sub(r"(?i)\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})\b", dm, m.group(1)).strip()
+
+
 def autores(txt: str) -> list[tuple[str, int | None, str]]:
     """"[Bullet 21, Wangay Dorji 28; Ugyen-Wangchuk 35]" -> [(nome, minuto, tipo)] na ordem (o ";" separa os lados,
     quem chama divide); "Passang Tshering (17)" vale 17 gols sem o minuto; "own goal" é gol contra sem nome."""
@@ -185,6 +197,8 @@ def pagina(tp: str) -> dict:
     linhas = trecho(tp)
     tabelas, jogos, sem_placar, cruzada, sobras = [], [], [], [], []
     secao, titulo_tab, data, rodada = "", "", None, None
+    incerta = ""   # o dia do cabeçalho com "?" ("[Jul 24?]" -> "24/07?"; D-246, 30/12/2026)
+    abd: dict = {}   # (mandante, visitante) do jogo abandonado ("abd") -> o dia dele (D-259, 30/12/2026)
     ultima_tab = -9
     i = 0
     while i < len(linhas):
@@ -233,9 +247,12 @@ def pagina(tp: str) -> dict:
                 while "]" not in aut and i < len(linhas):
                     aut += " " + linhas[i].strip()
                     i += 1
+            # o resto do jogo abandonado, jogado depois ("[second half]", "[remaining 57']"): o dia do início (D-259)
+            resto = re.fullmatch(r"(?i)\[?(second half|remaining \d+')\]?", obs)
             jogos.append({"data": data, "rodada": rodada, "secao": secao, "mandante": j.group(1).strip(),
                           "visitante": j.group(4).strip(), "gm": int(j.group(2)), "gv": int(j.group(3)), "obs": obs,
-                          "autores": aut, "awd": False, "campo": None, "linha": s})
+                          "autores": aut, "awd": False, "campo": None, "linha": s, "incerta": incerta,
+                          "inicio": abd.get((j.group(1).strip(), j.group(4).strip())) if resto else None})
             continue
         sp = SEM_PLACAR.match(linha)
         if sp:
@@ -251,13 +268,16 @@ def pagina(tp: str) -> dict:
                               "campo": (int(campo.group(1)), int(campo.group(2))) if campo else None, "linha": s})
             else:
                 sem_placar.append(x)
+                if sp.group(2) == "abd":
+                    abd[(x["mandante"], x["visitante"])] = data
             continue
         d = _data(s, tp)
         if s.startswith("[") and d:
             data = d
+            incerta = _incerta(s, tp)
             continue
         if s.startswith("[") and re.match(r"^\[\s*(\w{3})\s*\?\s*\]", s):   # "[Aug ?]", "[Jun ?]": o mês sem o dia
-            data = None
+            data, incerta = None, ""
             continue
         if s.endswith(":") and re.search(r"(?i)table", s):
             titulo_tab = s.rstrip(":")
@@ -273,7 +293,10 @@ def pagina(tp: str) -> dict:
                 rodada = int(r.group(1))
             elif re.match(r"(?i)^(group|semi|third|final)", s):
                 rodada = None
-            data = d if d else (None if re.match(r"(?i)^(round|group|semi|third|final)", s) else data)
+            novo = d if d else (None if re.match(r"(?i)^(round|group|semi|third|final)", s) else data)
+            if novo != data:
+                incerta = _incerta(s, tp) if d else ""
+            data = novo
             continue
         sobras.append(s)
     return {"tabelas": tabelas, "jogos": jogos, "sem_placar": sem_placar, "cruzada": cruzada, "sobras": sobras}
