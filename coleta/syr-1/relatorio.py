@@ -81,6 +81,17 @@ quadrangular final; em 2011/12 a ordem das fases (`parte2.ORDEM_FINAL`). Pontos 
 o publicado pela RSSSF (`explicacoes.ARTILHEIRO_RSSSF`, 11 temporadas) ou a soma dos gols com autor quando ao menos 95%
 dos gols têm autor (2004/05).
 
+**Regras comuns da Ásia (recado da revisão de 30/12/2026):** classificação das temporadas em fases (D-263, D-247,
+D-268): a fase alcançada primeiro; entre os eliminados na mesma fase, pelos pontos dela, depois o saldo e os gols pró,
+por jogo quando vêm de grupos de tamanhos diferentes (1979/80, 7 e 8 clubes; 2015/16, 9 e 10) e crus quando os grupos
+têm o mesmo tamanho (2013, 2014, 2014/15); a posição no grupo não vem antes dos pontos. 2011/12 fica pela numeração da
+página (`parte2.ORDEM_FINAL`). Datas: a rodada só com o intervalo dos dias (1996/97 a 1999/00) fica sem data, com "data
+entre 13 e 14/02 (a página dá só o intervalo)" (D-228; nenhuma outra fonte tem esses anos); os 7 jogos da rodada 17 de
+1998/99 ("[Feb 31-Mar 2]", um dia que não existe) ficam sem data e sem a nota; o jogo abandonado e completado depois do
+minuto em que parou (2013, Musfat Baniyas x Umayya) é um jogo só, com a data do início e "suspenso em 11/03/2013 e
+completado em 20/03/2013" (D-259); o "[remaining time or replay]" de 2008/09 (Al-Foutoua x Umayya) fica como estava (a
+página não diz se foi completado ou jogado de novo).
+
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 

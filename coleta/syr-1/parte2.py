@@ -18,9 +18,12 @@ página (do título "ini" até o título "fim", sem contar as linhas de índice 
 ler_rsssf.pagina(tp, trecho). Opções: "tabela" (a tabela do trecho que confere os jogos, pelo começo do título; o padrão
 é a última), "clf": "acumulada" (a última tabela do trecho soma as fases: dá a ordem e os números dos clubes dela),
 "pv" (pontos por vitória quando o bônus esconde), "secoes_mm" (título da seção -> fase de mata-mata dentro do trecho).
-Classificação: campeão e vice pela final ou pelo desempate do título, depois cada fase, da última para a primeira, pela
-posição no grupo e pelos pontos (ORDEM_FINAL dá a ordem inteira quando ela não segue as fases, 2011/12); os números somam
-as tabelas das fases de grupos (sem o mata-mata).
+Classificação: campeão e vice pela final ou pelo desempate do título, depois cada fase, da última para a primeira (a fase
+alcançada, D-02); entre os eliminados na mesma fase, de um grupo só, a ordem da tabela da fase; de grupos diferentes,
+pelos pontos da fase, saldo e gols pró, por jogo quando os grupos têm tamanhos diferentes (D-263, D-247, D-268; recado
+da revisão de 30/12/2026: a posição no grupo antes dos pontos, a opção C, foi recusada). ORDEM_FINAL dá a ordem inteira
+quando ela não segue as fases (2011/12, a numeração da página); os números somam as tabelas das fases de grupos (sem o
+mata-mata).
 
 Uso: chamado pelo importar.py (edicao(of, I), com I o módulo do importar).
 """
@@ -431,6 +434,23 @@ def _vencedor_serie(js: list[dict], I) -> tuple[str, str] | None:
     return None
 
 
+def _chave_eliminados(tabs: dict[str, list[dict]], resto: list[dict]):
+    """A ordem dos eliminados numa mesma fase (D-263, D-247, D-268; recado da revisão de 30/12/2026): de um grupo só, a
+    ordem da tabela da fase (os pontos e o desempate oficial); de grupos diferentes, pelos pontos da fase, depois o saldo
+    e os gols pró, por jogo quando os grupos têm tamanhos diferentes (D-247; com o mesmo tamanho, os números crus). A
+    posição no grupo não entra antes dos pontos (a opção C, recusada)."""
+    de = {id(x): g for g, t in tabs.items() for x in t}
+    grupos = {de[id(x)] for x in resto}
+    if len(grupos) <= 1:
+        return lambda x: (x["pos"] or 99,)
+    por_jogo = len({len(tabs[g]) for g in grupos}) > 1
+
+    def chave(x: dict) -> tuple:
+        n = (x["jogos"] or 1) if por_jogo else 1
+        return (-(x["pontos"] or 0) / n, -((x["gp"] or 0) - (x["gc"] or 0)) / n, -(x["gp"] or 0) / n, x["pos"] or 99)
+    return chave
+
+
 def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: dict, I,
                   acumulada: dict | None = None) -> tuple[list, list]:
     camp = of["campeao"]
@@ -481,7 +501,7 @@ def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: di
     ordem_fases = list(enumerate(reversed(grupos_fase)))   # "ordem_clf": a posição entre as fases (o padrão é a da página, da última para a primeira)
     for f, tabs in [ft for _, ft in sorted(ordem_fases, key=lambda kft: kft[1][0].get("ordem_clf", kft[0]))]:
         resto = [x for t in tabs.values() for x in t if x["clube"] not in ordem]
-        resto.sort(key=lambda x: (x["pos"] or 99, -(x["pontos"] or 0), -((x["gp"] or 0) - (x["gc"] or 0)), -(x["gp"] or 0)))
+        resto.sort(key=_chave_eliminados(tabs, resto))
         for x in resto:
             ordem.append(x["clube"])
             notas.setdefault(x["clube"], f"{f['fase'].lower()}" + (f", {x['pos']}º no grupo" if x["pos"] and f["tipo"] == "grupos" else ""))
@@ -532,7 +552,10 @@ def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: di
         txt = "cada fase"
     if tp in ORDEM_FINAL:
         txt = "a fase do título, os dois que desistiram dela e a fase do rebaixamento (ORDEM_FINAL)"
-    r["obs"].append(f"classificação: {txt}, da última para a primeira, pela posição no grupo e pelos pontos" +
+    regra = "" if tp in ORDEM_FINAL else (", da última para a primeira (a fase alcançada); entre os eliminados na mesma "
+                                          "fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), "
+                                          "saldo e gols pró")
+    r["obs"].append(f"classificação: {txt}{regra}" +
                     ("; os números somam as tabelas das fases de grupos (sem o mata-mata)" if len(grupos_fase) > 1 or FI in fases_mm
                      else ""))
     return clf, pub

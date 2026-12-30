@@ -90,7 +90,7 @@
 "obs": [
 "quadrangular final: a RSSSF dá 8 pontos ao Al-Horriya com 2 vitórias, 2 empates e 2 derrotas (seriam 6; os jogos da tabela de confrontos fecham as vitórias, os empates e os gols); fica o número da RSSSF, sem explicação (a ordem não muda)",
 "Al-Horriya: +2 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: cada fase, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -250,7 +250,7 @@
 "Al-Foutoua: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "Al-Jihad: -8 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "Al-Shorta de Alepo: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: os 4 primeiros pela tabela acumulada do quadrangular final, depois a fase regular, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: os 4 primeiros pela tabela acumulada do quadrangular final, depois a fase regular, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -447,7 +447,7 @@
 "difs": [],
 "obs": [
 "o Umayya desistiu depois de um jogo (anulado), e o Al-Karama e o Al-Wathba desistiram da fase do título; o Hottin, o Al-Nawair e o Teshrin caíram na tabela, mas ficaram na 1ª divisão de 2013, porque o Al-Foutoua e o Al-Horriya não entraram por causa da guerra (RSSSF)",
-"classificação: a fase do título, os dois que desistiram dela e a fase do rebaixamento (ORDEM_FINAL), da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: a fase do título, os dois que desistiram dela e a fase do rebaixamento (ORDEM_FINAL); os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -458,7 +458,7 @@
 "difs": [],
 "obs": [
 "todos os jogos em Damasco (\"all matches in Damascus\"): o mando da lista da RSSSF é só o da ordem dos clubes (22 pares com o mesmo clube na frente nos dois jogos); o jogo Musfat Baniyas x Umayya da 4ª rodada, abandonado aos 80 minutos com 0-0, foi completado em 20/03/2013 (\"remaining 10'\", 2-0), o mesmo dia do Umayya x Al-Ittihad adiado da 1ª rodada",
-"classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: cada fase, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -475,7 +475,7 @@
 "Al-Shorta de Damasco: +2 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "Musfat Baniyas: +3 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "Homs Al-Fidaa: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: campeão e vice pelo desempate do título, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: campeão e vice pelo desempate do título, depois cada fase, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -492,7 +492,7 @@
 "Al-Ahli de Damasco: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "Musfat Baniyas: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "Al-Mouhafaza: +2 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: cada fase, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -508,7 +508,7 @@
 "Al-Karama: +2 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "Al-Shorta de Damasco: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "Al-Mouhafaza: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: cada fase, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -693,7 +693,7 @@
 "Al-Karama: +4 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "Hottin: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
 "Al-Wahda de Damasco: +2 ponto(s) nas tabelas da RSSSF (punição ou bônus)",
-"classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata)"
+"classificação: cada fase, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata)"
 ],
 "conf": {
 "ogol": [

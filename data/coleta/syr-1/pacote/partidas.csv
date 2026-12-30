@@ -1503,20 +1503,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199697-0019,1996/97,Liga,,3,,,Al-Yaqaza,Al-Jaish de Damasco,1,3,,,,,,,RSSSF,syr97,,
 199697-0020,1996/97,Liga,,3,,,Hottin,Al-Horriya,1,1,,,,,,,RSSSF,syr97,,
 199697-0021,1996/97,Liga,,3,,,Homs Al-Fidaa,Al-Shorta de Damasco,1,0,,,,,,,RSSSF,syr97,,
-199697-0022,1996/97,Liga,,20,,,Al-Wahda de Damasco,Al-Jaish de Damasco,3,2,,,,,,,RSSSF,syr97,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 13,14])"
-199697-0023,1996/97,Liga,,20,,,Teshrin,Al-Karama,1,2,,,,,,,RSSSF,syr97,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 13,14])"
-199697-0024,1996/97,Liga,,20,,,Al-Jihad,Al-Ahli de Damasco,0,3,,,,,,,RSSSF,syr97,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 13,14])"
-199697-0025,1996/97,Liga,,20,,,Al-Shorta de Damasco,Al-Ittihad de Alepo,4,1,,,,,,,RSSSF,syr97,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 13,14])"
-199697-0026,1996/97,Liga,,20,,,Homs Al-Fidaa,Hottin,2,1,,,,,,,RSSSF,syr97,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 13,14])"
-199697-0027,1996/97,Liga,,20,,,Al-Horriya,Al-Foutoua,2,1,,,,,,,RSSSF,syr97,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 13,14])"
-199697-0028,1996/97,Liga,,20,,,Al-Yaqaza,Jabala,2,2,,,,,,,RSSSF,syr97,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 13,14])"
-199697-0029,1996/97,Liga,,21,,,Al-Foutoua,Teshrin,0,2,,,,,,,RSSSF,syr97,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 20,21])"
-199697-0030,1996/97,Liga,,21,,,Al-Jaish de Damasco,Al-Ahli de Damasco,1,0,,,,,,,RSSSF,syr97,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 20,21])"
-199697-0031,1996/97,Liga,,21,,,Al-Karama,Al-Jihad,5,0,,,,,,,RSSSF,syr97,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 20,21])"
-199697-0032,1996/97,Liga,,21,,,Al-Horriya,Al-Shorta de Damasco,0,1,,,,,,,RSSSF,syr97,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 20,21])"
-199697-0033,1996/97,Liga,,21,,,Hottin,Al-Yaqaza,4,2,,,,,,,RSSSF,syr97,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 20,21])"
-199697-0034,1996/97,Liga,,21,,,Jabala,Al-Ittihad de Alepo,1,0,,,,,,,RSSSF,syr97,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 20,21])"
-199697-0035,1996/97,Liga,,21,,,Al-Wahda de Damasco,Homs Al-Fidaa,2,1,,,,,,,RSSSF,syr97,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 20,21])"
+199697-0022,1996/97,Liga,,20,,,Al-Wahda de Damasco,Al-Jaish de Damasco,3,2,,,,,,,RSSSF,syr97,,data entre 13 e 14/02 (a página dá só o intervalo)
+199697-0023,1996/97,Liga,,20,,,Teshrin,Al-Karama,1,2,,,,,,,RSSSF,syr97,,data entre 13 e 14/02 (a página dá só o intervalo)
+199697-0024,1996/97,Liga,,20,,,Al-Jihad,Al-Ahli de Damasco,0,3,,,,,,,RSSSF,syr97,,data entre 13 e 14/02 (a página dá só o intervalo)
+199697-0025,1996/97,Liga,,20,,,Al-Shorta de Damasco,Al-Ittihad de Alepo,4,1,,,,,,,RSSSF,syr97,,data entre 13 e 14/02 (a página dá só o intervalo)
+199697-0026,1996/97,Liga,,20,,,Homs Al-Fidaa,Hottin,2,1,,,,,,,RSSSF,syr97,,data entre 13 e 14/02 (a página dá só o intervalo)
+199697-0027,1996/97,Liga,,20,,,Al-Horriya,Al-Foutoua,2,1,,,,,,,RSSSF,syr97,,data entre 13 e 14/02 (a página dá só o intervalo)
+199697-0028,1996/97,Liga,,20,,,Al-Yaqaza,Jabala,2,2,,,,,,,RSSSF,syr97,,data entre 13 e 14/02 (a página dá só o intervalo)
+199697-0029,1996/97,Liga,,21,,,Al-Foutoua,Teshrin,0,2,,,,,,,RSSSF,syr97,,data entre 20 e 21/02 (a página dá só o intervalo)
+199697-0030,1996/97,Liga,,21,,,Al-Jaish de Damasco,Al-Ahli de Damasco,1,0,,,,,,,RSSSF,syr97,,data entre 20 e 21/02 (a página dá só o intervalo)
+199697-0031,1996/97,Liga,,21,,,Al-Karama,Al-Jihad,5,0,,,,,,,RSSSF,syr97,,data entre 20 e 21/02 (a página dá só o intervalo)
+199697-0032,1996/97,Liga,,21,,,Al-Horriya,Al-Shorta de Damasco,0,1,,,,,,,RSSSF,syr97,,data entre 20 e 21/02 (a página dá só o intervalo)
+199697-0033,1996/97,Liga,,21,,,Hottin,Al-Yaqaza,4,2,,,,,,,RSSSF,syr97,,data entre 20 e 21/02 (a página dá só o intervalo)
+199697-0034,1996/97,Liga,,21,,,Jabala,Al-Ittihad de Alepo,1,0,,,,,,,RSSSF,syr97,,data entre 20 e 21/02 (a página dá só o intervalo)
+199697-0035,1996/97,Liga,,21,,,Al-Wahda de Damasco,Homs Al-Fidaa,2,1,,,,,,,RSSSF,syr97,,data entre 20 e 21/02 (a página dá só o intervalo)
 199697-0036,1996/97,Liga,,25,,,Teshrin,Al-Jaish de Damasco,2,2,,,,,,,RSSSF,syr97,,
 199697-0037,1996/97,Liga,,25,,,Al-Yaqaza,Al-Foutoua,4,2,,,,,,,RSSSF,syr97,,
 199697-0038,1996/97,Liga,,25,,,Al-Ahli de Damasco,Jabala,2,2,,,,,,,RSSSF,syr97,,
@@ -1531,97 +1531,97 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199697-0047,1996/97,Liga,,26,,,Al-Jaish de Damasco,Al-Jihad,2,0,,,,,,,RSSSF,syr97,,
 199697-0048,1996/97,Liga,,26,,,Al-Ittihad de Alepo,Al-Foutoua,3,0,,,,,,,RSSSF,syr97,,
 199697-0049,1996/97,Liga,,26,,,Jabala,Al-Karama,1,0,,,,,,,RSSSF,syr97,,
-199798-0001,1997/98,Liga,,,,,Al-Jaish de Damasco,Al-Jihad,1,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 2,3])"
-199798-0002,1997/98,Liga,,,,,Al-Shorta de Damasco,Al-Karama,0,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 2,3])"
-199798-0003,1997/98,Liga,,,,,Hottin,Al-Ittihad de Alepo,2,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 2,3])"
-199798-0004,1997/98,Liga,,,,,Homs Al-Fidaa,Jabala,3,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 2,3])"
-199798-0005,1997/98,Liga,,,,,Al-Yaqaza,Al-Ahli de Damasco,0,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 2,3])"
-199798-0006,1997/98,Liga,,,,,Al-Shoulah,Teshrin,2,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 2,3])"
-199798-0007,1997/98,Liga,,,,,Al-Horriya,Al-Mayadin,3,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 2,3])"
-199798-0008,1997/98,Liga,,1,,,Al-Shorta de Damasco,Hottin,1,3,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Sep 18,19])"
-199798-0009,1997/98,Liga,,1,,,Al-Ahli de Damasco,Al-Karama,0,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Sep 18,19])"
-199798-0010,1997/98,Liga,,1,,,Teshrin,Jabala,3,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Sep 18,19])"
-199798-0011,1997/98,Liga,,1,,,Homs Al-Fidaa,Al-Jaish de Damasco,0,3,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Sep 18,19])"
-199798-0012,1997/98,Liga,,1,,,Al-Horriya,Al-Ittihad de Alepo,1,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Sep 18,19])"
-199798-0013,1997/98,Liga,,1,,,Al-Shoulah,Al-Yaqaza,1,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Sep 18,19])"
-199798-0014,1997/98,Liga,,1,,,Al-Mayadin,Al-Jihad,0,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Sep 18,19])"
-199798-0015,1997/98,Liga,,3,,,Al-Horriya,Hottin,0,5,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 2,3])"
-199798-0016,1997/98,Liga,,3,,,Teshrin,Al-Ittihad de Alepo,1,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 2,3])"
-199798-0017,1997/98,Liga,,3,,,Al-Ahli de Damasco,Jabala,0,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 2,3])"
-199798-0018,1997/98,Liga,,3,,,Al-Mayadin,Al-Yaqaza,1,4,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 2,3])"
-199798-0019,1997/98,Liga,,3,,,Al-Shorta de Damasco,Homs Al-Fidaa,1,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 2,3])"
-199798-0020,1997/98,Liga,,3,,,Al-Karama,Al-Jihad,5,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 2,3])"
-199798-0021,1997/98,Liga,,3,,,Al-Shoulah,Al-Jaish de Damasco,0,6,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 2,3])"
-199798-0022,1997/98,Liga,,5,,,Al-Ahli de Damasco,Al-Jihad,1,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 16,17])"
-199798-0023,1997/98,Liga,,5,,,Jabala,Al-Ittihad de Alepo,3,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 16,17])"
-199798-0024,1997/98,Liga,,5,,,Teshrin,Hottin,1,3,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 16,17])"
-199798-0025,1997/98,Liga,,5,,,Al-Karama,Al-Yaqaza,3,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 16,17])"
-199798-0026,1997/98,Liga,,5,,,Al-Mayadin,Al-Jaish de Damasco,1,6,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 16,17])"
-199798-0027,1997/98,Liga,,5,,,Al-Horriya,Homs Al-Fidaa,1,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 16,17])"
-199798-0028,1997/98,Liga,,5,,,Al-Shoulah,Al-Shorta de Damasco,1,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 16,17])"
-199798-0029,1997/98,Liga,,6,,,Al-Jaish de Damasco,Al-Horriya,1,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 23,24])"
-199798-0030,1997/98,Liga,,6,,,Al-Shorta de Damasco,Al-Ahli de Damasco,3,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 23,24])"
-199798-0031,1997/98,Liga,,6,,,Homs Al-Fidaa,Al-Shoulah,3,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 23,24])"
-199798-0032,1997/98,Liga,,6,,,Al-Yaqaza,Teshrin,0,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 23,24])"
-199798-0033,1997/98,Liga,,6,,,Al-Ittihad de Alepo,Al-Karama,0,3,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 23,24])"
-199798-0034,1997/98,Liga,,6,,,Al-Jihad,Jabala,2,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 23,24])"
-199798-0035,1997/98,Liga,,6,,,Hottin,Al-Mayadin,1,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 23,24])"
-199798-0036,1997/98,Liga,,8,,,Al-Shorta de Damasco,Al-Horriya,1,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 6,7])"
-199798-0037,1997/98,Liga,,8,,,Al-Jaish de Damasco,Teshrin,2,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 6,7])"
-199798-0038,1997/98,Liga,,8,,,Al-Shoulah,Al-Ahli de Damasco,2,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 6,7])"
-199798-0039,1997/98,Liga,,8,,,Homs Al-Fidaa,Al-Mayadin,4,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 6,7])"
-199798-0040,1997/98,Liga,,8,,,Al-Ittihad de Alepo,Al-Jihad,4,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 6,7])"
-199798-0041,1997/98,Liga,,8,,,Hottin,Al-Karama,0,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 6,7])"
-199798-0042,1997/98,Liga,,8,,,Al-Yaqaza,Jabala,2,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 6,7])"
-199798-0043,1997/98,Liga,,12,,,Al-Shorta de Damasco,Jabala,1,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 4,5])"
-199798-0044,1997/98,Liga,,12,,,Al-Jaish de Damasco,Al-Ittihad de Alepo,2,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 4,5])"
-199798-0045,1997/98,Liga,,12,,,Al-Shoulah,Al-Karama,1,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 4,5])"
-199798-0046,1997/98,Liga,,12,,,Al-Horriya,Teshrin,3,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 4,5])"
-199798-0047,1997/98,Liga,,12,,,Hottin,Al-Yaqaza,7,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 4,5])"
-199798-0048,1997/98,Liga,,12,,,Homs Al-Fidaa,Al-Jihad,1,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 4,5])"
-199798-0049,1997/98,Liga,,12,,,Al-Mayadin,Al-Ahli de Damasco,3,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 4,5])"
-199798-0050,1997/98,Liga,,13,,,Al-Jaish de Damasco,Hottin,0,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 11,12])"
-199798-0051,1997/98,Liga,,13,,,Al-Shorta de Damasco,Al-Ittihad de Alepo,0,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 11,12])"
-199798-0052,1997/98,Liga,,13,,,Al-Horriya,Jabala,3,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 11,12])"
-199798-0053,1997/98,Liga,,13,,,Teshrin,Al-Ahli de Damasco,2,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 11,12])"
-199798-0054,1997/98,Liga,,13,,,Al-Mayadin,Al-Karama,2,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 11,12])"
-199798-0055,1997/98,Liga,,13,,,Homs Al-Fidaa,Al-Yaqaza,6,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 11,12])"
-199798-0056,1997/98,Liga,,13,,,Al-Shoulah,Al-Jihad,0,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 11,12])"
-199798-0057,1997/98,Liga,,15,,,Al-Ahli de Damasco,Al-Jaish de Damasco,0,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 12,13])"
-199798-0058,1997/98,Liga,,15,,,Teshrin,Al-Karama,0,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 12,13])"
-199798-0059,1997/98,Liga,,15,,,Al-Shorta de Damasco,Al-Yaqaza,1,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 12,13])"
-199798-0060,1997/98,Liga,,15,,,Al-Shoulah,Al-Ittihad de Alepo,0,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 12,13])"
-199798-0061,1997/98,Liga,,15,,,Homs Al-Fidaa,Hottin,1,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 12,13])"
-199798-0062,1997/98,Liga,,15,,,Al-Mayadin,Jabala,1,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 12,13])"
-199798-0063,1997/98,Liga,,15,,,Al-Horriya,Al-Jihad,1,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 12,13])"
-199798-0064,1997/98,Liga,,17,,,Al-Shorta de Damasco,Al-Jaish de Damasco,1,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 26,27])"
-199798-0065,1997/98,Liga,,17,,,Al-Karama,Jabala,1,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 26,27])"
-199798-0066,1997/98,Liga,,17,,,Teshrin,Al-Jihad,2,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 26,27])"
-199798-0067,1997/98,Liga,,17,,,Al-Horriya,Al-Yaqaza,1,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 26,27])"
-199798-0068,1997/98,Liga,,17,,,Al-Shoulah,Hottin,1,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 26,27])"
-199798-0069,1997/98,Liga,,17,,,Al-Ahli de Damasco,Homs Al-Fidaa,1,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 26,27])"
-199798-0070,1997/98,Liga,,17,,,Al-Mayadin,Al-Ittihad de Alepo,3,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 26,27])"
-199798-0071,1997/98,Liga,,18,,,Al-Jaish de Damasco,Al-Mayadin,2,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 5,6])"
-199798-0072,1997/98,Liga,,18,,,Al-Jihad,Al-Ahli de Damasco,2,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 5,6])"
-199798-0073,1997/98,Liga,,18,,,Al-Ittihad de Alepo,Jabala,1,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 5,6])"
-199798-0074,1997/98,Liga,,18,,,Hottin,Teshrin,1,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 5,6])"
-199798-0075,1997/98,Liga,,18,,,Al-Yaqaza,Al-Karama,1,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 5,6])"
-199798-0076,1997/98,Liga,,18,,,Homs Al-Fidaa,Al-Horriya,0,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 5,6])"
-199798-0077,1997/98,Liga,,18,,,Al-Shorta de Damasco,Al-Shoulah,2,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 5,6])"
-199798-0078,1997/98,Liga,,20,,,Homs Al-Fidaa,Teshrin,4,2,,,,,,,RSSSF,syr98,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 20-22])
-199798-0079,1997/98,Liga,,20,,,Hottin,Jabala,1,2,,,,,,,RSSSF,syr98,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 20-22])
-199798-0080,1997/98,Liga,,20,,,Al-Ittihad de Alepo,Al-Ahli de Damasco,0,0,,,,,,,RSSSF,syr98,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 20-22])
-199798-0081,1997/98,Liga,,20,,,Al-Yaqaza,Al-Jihad,2,0,,,,,,,RSSSF,syr98,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 20-22])
-199798-0082,1997/98,Liga,,20,,,Al-Shorta de Damasco,Al-Mayadin,2,1,,,,,,,RSSSF,syr98,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 20-22])
-199798-0083,1997/98,Liga,,20,,,Al-Shoulah,Al-Horriya,0,0,,,,,,,RSSSF,syr98,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 20-22])
+199798-0001,1997/98,Liga,,,,,Al-Jaish de Damasco,Al-Jihad,1,0,,,,,,,RSSSF,syr98,,data entre 2 e 3/04 (a página dá só o intervalo)
+199798-0002,1997/98,Liga,,,,,Al-Shorta de Damasco,Al-Karama,0,2,,,,,,,RSSSF,syr98,,data entre 2 e 3/04 (a página dá só o intervalo)
+199798-0003,1997/98,Liga,,,,,Hottin,Al-Ittihad de Alepo,2,2,,,,,,,RSSSF,syr98,,data entre 2 e 3/04 (a página dá só o intervalo)
+199798-0004,1997/98,Liga,,,,,Homs Al-Fidaa,Jabala,3,0,,,,,,,RSSSF,syr98,,data entre 2 e 3/04 (a página dá só o intervalo)
+199798-0005,1997/98,Liga,,,,,Al-Yaqaza,Al-Ahli de Damasco,0,2,,,,,,,RSSSF,syr98,,data entre 2 e 3/04 (a página dá só o intervalo)
+199798-0006,1997/98,Liga,,,,,Al-Shoulah,Teshrin,2,0,,,,,,,RSSSF,syr98,,data entre 2 e 3/04 (a página dá só o intervalo)
+199798-0007,1997/98,Liga,,,,,Al-Horriya,Al-Mayadin,3,0,,,,,,,RSSSF,syr98,,data entre 2 e 3/04 (a página dá só o intervalo)
+199798-0008,1997/98,Liga,,1,,,Al-Shorta de Damasco,Hottin,1,3,,,,,,,RSSSF,syr98,,data entre 18 e 19/09 (a página dá só o intervalo)
+199798-0009,1997/98,Liga,,1,,,Al-Ahli de Damasco,Al-Karama,0,2,,,,,,,RSSSF,syr98,,data entre 18 e 19/09 (a página dá só o intervalo)
+199798-0010,1997/98,Liga,,1,,,Teshrin,Jabala,3,2,,,,,,,RSSSF,syr98,,data entre 18 e 19/09 (a página dá só o intervalo)
+199798-0011,1997/98,Liga,,1,,,Homs Al-Fidaa,Al-Jaish de Damasco,0,3,,,,,,,RSSSF,syr98,,data entre 18 e 19/09 (a página dá só o intervalo)
+199798-0012,1997/98,Liga,,1,,,Al-Horriya,Al-Ittihad de Alepo,1,0,,,,,,,RSSSF,syr98,,data entre 18 e 19/09 (a página dá só o intervalo)
+199798-0013,1997/98,Liga,,1,,,Al-Shoulah,Al-Yaqaza,1,1,,,,,,,RSSSF,syr98,,data entre 18 e 19/09 (a página dá só o intervalo)
+199798-0014,1997/98,Liga,,1,,,Al-Mayadin,Al-Jihad,0,0,,,,,,,RSSSF,syr98,,data entre 18 e 19/09 (a página dá só o intervalo)
+199798-0015,1997/98,Liga,,3,,,Al-Horriya,Hottin,0,5,,,,,,,RSSSF,syr98,,data entre 2 e 3/10 (a página dá só o intervalo)
+199798-0016,1997/98,Liga,,3,,,Teshrin,Al-Ittihad de Alepo,1,1,,,,,,,RSSSF,syr98,,data entre 2 e 3/10 (a página dá só o intervalo)
+199798-0017,1997/98,Liga,,3,,,Al-Ahli de Damasco,Jabala,0,0,,,,,,,RSSSF,syr98,,data entre 2 e 3/10 (a página dá só o intervalo)
+199798-0018,1997/98,Liga,,3,,,Al-Mayadin,Al-Yaqaza,1,4,,,,,,,RSSSF,syr98,,data entre 2 e 3/10 (a página dá só o intervalo)
+199798-0019,1997/98,Liga,,3,,,Al-Shorta de Damasco,Homs Al-Fidaa,1,0,,,,,,,RSSSF,syr98,,data entre 2 e 3/10 (a página dá só o intervalo)
+199798-0020,1997/98,Liga,,3,,,Al-Karama,Al-Jihad,5,2,,,,,,,RSSSF,syr98,,data entre 2 e 3/10 (a página dá só o intervalo)
+199798-0021,1997/98,Liga,,3,,,Al-Shoulah,Al-Jaish de Damasco,0,6,,,,,,,RSSSF,syr98,,data entre 2 e 3/10 (a página dá só o intervalo)
+199798-0022,1997/98,Liga,,5,,,Al-Ahli de Damasco,Al-Jihad,1,0,,,,,,,RSSSF,syr98,,data entre 16 e 17/10 (a página dá só o intervalo)
+199798-0023,1997/98,Liga,,5,,,Jabala,Al-Ittihad de Alepo,3,1,,,,,,,RSSSF,syr98,,data entre 16 e 17/10 (a página dá só o intervalo)
+199798-0024,1997/98,Liga,,5,,,Teshrin,Hottin,1,3,,,,,,,RSSSF,syr98,,data entre 16 e 17/10 (a página dá só o intervalo)
+199798-0025,1997/98,Liga,,5,,,Al-Karama,Al-Yaqaza,3,0,,,,,,,RSSSF,syr98,,data entre 16 e 17/10 (a página dá só o intervalo)
+199798-0026,1997/98,Liga,,5,,,Al-Mayadin,Al-Jaish de Damasco,1,6,,,,,,,RSSSF,syr98,,data entre 16 e 17/10 (a página dá só o intervalo)
+199798-0027,1997/98,Liga,,5,,,Al-Horriya,Homs Al-Fidaa,1,2,,,,,,,RSSSF,syr98,,data entre 16 e 17/10 (a página dá só o intervalo)
+199798-0028,1997/98,Liga,,5,,,Al-Shoulah,Al-Shorta de Damasco,1,2,,,,,,,RSSSF,syr98,,data entre 16 e 17/10 (a página dá só o intervalo)
+199798-0029,1997/98,Liga,,6,,,Al-Jaish de Damasco,Al-Horriya,1,0,,,,,,,RSSSF,syr98,,data entre 23 e 24/10 (a página dá só o intervalo)
+199798-0030,1997/98,Liga,,6,,,Al-Shorta de Damasco,Al-Ahli de Damasco,3,0,,,,,,,RSSSF,syr98,,data entre 23 e 24/10 (a página dá só o intervalo)
+199798-0031,1997/98,Liga,,6,,,Homs Al-Fidaa,Al-Shoulah,3,0,,,,,,,RSSSF,syr98,,data entre 23 e 24/10 (a página dá só o intervalo)
+199798-0032,1997/98,Liga,,6,,,Al-Yaqaza,Teshrin,0,2,,,,,,,RSSSF,syr98,,data entre 23 e 24/10 (a página dá só o intervalo)
+199798-0033,1997/98,Liga,,6,,,Al-Ittihad de Alepo,Al-Karama,0,3,,,,,,,RSSSF,syr98,,data entre 23 e 24/10 (a página dá só o intervalo)
+199798-0034,1997/98,Liga,,6,,,Al-Jihad,Jabala,2,1,,,,,,,RSSSF,syr98,,data entre 23 e 24/10 (a página dá só o intervalo)
+199798-0035,1997/98,Liga,,6,,,Hottin,Al-Mayadin,1,0,,,,,,,RSSSF,syr98,,data entre 23 e 24/10 (a página dá só o intervalo)
+199798-0036,1997/98,Liga,,8,,,Al-Shorta de Damasco,Al-Horriya,1,2,,,,,,,RSSSF,syr98,,data entre 6 e 7/11 (a página dá só o intervalo)
+199798-0037,1997/98,Liga,,8,,,Al-Jaish de Damasco,Teshrin,2,1,,,,,,,RSSSF,syr98,,data entre 6 e 7/11 (a página dá só o intervalo)
+199798-0038,1997/98,Liga,,8,,,Al-Shoulah,Al-Ahli de Damasco,2,0,,,,,,,RSSSF,syr98,,data entre 6 e 7/11 (a página dá só o intervalo)
+199798-0039,1997/98,Liga,,8,,,Homs Al-Fidaa,Al-Mayadin,4,2,,,,,,,RSSSF,syr98,,data entre 6 e 7/11 (a página dá só o intervalo)
+199798-0040,1997/98,Liga,,8,,,Al-Ittihad de Alepo,Al-Jihad,4,0,,,,,,,RSSSF,syr98,,data entre 6 e 7/11 (a página dá só o intervalo)
+199798-0041,1997/98,Liga,,8,,,Hottin,Al-Karama,0,1,,,,,,,RSSSF,syr98,,data entre 6 e 7/11 (a página dá só o intervalo)
+199798-0042,1997/98,Liga,,8,,,Al-Yaqaza,Jabala,2,2,,,,,,,RSSSF,syr98,,data entre 6 e 7/11 (a página dá só o intervalo)
+199798-0043,1997/98,Liga,,12,,,Al-Shorta de Damasco,Jabala,1,1,,,,,,,RSSSF,syr98,,data entre 4 e 5/12 (a página dá só o intervalo)
+199798-0044,1997/98,Liga,,12,,,Al-Jaish de Damasco,Al-Ittihad de Alepo,2,1,,,,,,,RSSSF,syr98,,data entre 4 e 5/12 (a página dá só o intervalo)
+199798-0045,1997/98,Liga,,12,,,Al-Shoulah,Al-Karama,1,2,,,,,,,RSSSF,syr98,,data entre 4 e 5/12 (a página dá só o intervalo)
+199798-0046,1997/98,Liga,,12,,,Al-Horriya,Teshrin,3,1,,,,,,,RSSSF,syr98,,data entre 4 e 5/12 (a página dá só o intervalo)
+199798-0047,1997/98,Liga,,12,,,Hottin,Al-Yaqaza,7,2,,,,,,,RSSSF,syr98,,data entre 4 e 5/12 (a página dá só o intervalo)
+199798-0048,1997/98,Liga,,12,,,Homs Al-Fidaa,Al-Jihad,1,2,,,,,,,RSSSF,syr98,,data entre 4 e 5/12 (a página dá só o intervalo)
+199798-0049,1997/98,Liga,,12,,,Al-Mayadin,Al-Ahli de Damasco,3,1,,,,,,,RSSSF,syr98,,data entre 4 e 5/12 (a página dá só o intervalo)
+199798-0050,1997/98,Liga,,13,,,Al-Jaish de Damasco,Hottin,0,0,,,,,,,RSSSF,syr98,,data entre 11 e 12/12 (a página dá só o intervalo)
+199798-0051,1997/98,Liga,,13,,,Al-Shorta de Damasco,Al-Ittihad de Alepo,0,0,,,,,,,RSSSF,syr98,,data entre 11 e 12/12 (a página dá só o intervalo)
+199798-0052,1997/98,Liga,,13,,,Al-Horriya,Jabala,3,0,,,,,,,RSSSF,syr98,,data entre 11 e 12/12 (a página dá só o intervalo)
+199798-0053,1997/98,Liga,,13,,,Teshrin,Al-Ahli de Damasco,2,1,,,,,,,RSSSF,syr98,,data entre 11 e 12/12 (a página dá só o intervalo)
+199798-0054,1997/98,Liga,,13,,,Al-Mayadin,Al-Karama,2,0,,,,,,,RSSSF,syr98,,data entre 11 e 12/12 (a página dá só o intervalo)
+199798-0055,1997/98,Liga,,13,,,Homs Al-Fidaa,Al-Yaqaza,6,0,,,,,,,RSSSF,syr98,,data entre 11 e 12/12 (a página dá só o intervalo)
+199798-0056,1997/98,Liga,,13,,,Al-Shoulah,Al-Jihad,0,2,,,,,,,RSSSF,syr98,,data entre 11 e 12/12 (a página dá só o intervalo)
+199798-0057,1997/98,Liga,,15,,,Al-Ahli de Damasco,Al-Jaish de Damasco,0,0,,,,,,,RSSSF,syr98,,data entre 12 e 13/02 (a página dá só o intervalo)
+199798-0058,1997/98,Liga,,15,,,Teshrin,Al-Karama,0,2,,,,,,,RSSSF,syr98,,data entre 12 e 13/02 (a página dá só o intervalo)
+199798-0059,1997/98,Liga,,15,,,Al-Shorta de Damasco,Al-Yaqaza,1,1,,,,,,,RSSSF,syr98,,data entre 12 e 13/02 (a página dá só o intervalo)
+199798-0060,1997/98,Liga,,15,,,Al-Shoulah,Al-Ittihad de Alepo,0,1,,,,,,,RSSSF,syr98,,data entre 12 e 13/02 (a página dá só o intervalo)
+199798-0061,1997/98,Liga,,15,,,Homs Al-Fidaa,Hottin,1,1,,,,,,,RSSSF,syr98,,data entre 12 e 13/02 (a página dá só o intervalo)
+199798-0062,1997/98,Liga,,15,,,Al-Mayadin,Jabala,1,0,,,,,,,RSSSF,syr98,,data entre 12 e 13/02 (a página dá só o intervalo)
+199798-0063,1997/98,Liga,,15,,,Al-Horriya,Al-Jihad,1,2,,,,,,,RSSSF,syr98,,data entre 12 e 13/02 (a página dá só o intervalo)
+199798-0064,1997/98,Liga,,17,,,Al-Shorta de Damasco,Al-Jaish de Damasco,1,2,,,,,,,RSSSF,syr98,,data entre 26 e 27/02 (a página dá só o intervalo)
+199798-0065,1997/98,Liga,,17,,,Al-Karama,Jabala,1,1,,,,,,,RSSSF,syr98,,data entre 26 e 27/02 (a página dá só o intervalo)
+199798-0066,1997/98,Liga,,17,,,Teshrin,Al-Jihad,2,1,,,,,,,RSSSF,syr98,,data entre 26 e 27/02 (a página dá só o intervalo)
+199798-0067,1997/98,Liga,,17,,,Al-Horriya,Al-Yaqaza,1,0,,,,,,,RSSSF,syr98,,data entre 26 e 27/02 (a página dá só o intervalo)
+199798-0068,1997/98,Liga,,17,,,Al-Shoulah,Hottin,1,2,,,,,,,RSSSF,syr98,,data entre 26 e 27/02 (a página dá só o intervalo)
+199798-0069,1997/98,Liga,,17,,,Al-Ahli de Damasco,Homs Al-Fidaa,1,0,,,,,,,RSSSF,syr98,,data entre 26 e 27/02 (a página dá só o intervalo)
+199798-0070,1997/98,Liga,,17,,,Al-Mayadin,Al-Ittihad de Alepo,3,2,,,,,,,RSSSF,syr98,,data entre 26 e 27/02 (a página dá só o intervalo)
+199798-0071,1997/98,Liga,,18,,,Al-Jaish de Damasco,Al-Mayadin,2,0,,,,,,,RSSSF,syr98,,data entre 5 e 6/03 (a página dá só o intervalo)
+199798-0072,1997/98,Liga,,18,,,Al-Jihad,Al-Ahli de Damasco,2,0,,,,,,,RSSSF,syr98,,data entre 5 e 6/03 (a página dá só o intervalo)
+199798-0073,1997/98,Liga,,18,,,Al-Ittihad de Alepo,Jabala,1,1,,,,,,,RSSSF,syr98,,data entre 5 e 6/03 (a página dá só o intervalo)
+199798-0074,1997/98,Liga,,18,,,Hottin,Teshrin,1,1,,,,,,,RSSSF,syr98,,data entre 5 e 6/03 (a página dá só o intervalo)
+199798-0075,1997/98,Liga,,18,,,Al-Yaqaza,Al-Karama,1,1,,,,,,,RSSSF,syr98,,data entre 5 e 6/03 (a página dá só o intervalo)
+199798-0076,1997/98,Liga,,18,,,Homs Al-Fidaa,Al-Horriya,0,2,,,,,,,RSSSF,syr98,,data entre 5 e 6/03 (a página dá só o intervalo)
+199798-0077,1997/98,Liga,,18,,,Al-Shorta de Damasco,Al-Shoulah,2,1,,,,,,,RSSSF,syr98,,data entre 5 e 6/03 (a página dá só o intervalo)
+199798-0078,1997/98,Liga,,20,,,Homs Al-Fidaa,Teshrin,4,2,,,,,,,RSSSF,syr98,,data entre 20 e 22/03 (a página dá só o intervalo)
+199798-0079,1997/98,Liga,,20,,,Hottin,Jabala,1,2,,,,,,,RSSSF,syr98,,data entre 20 e 22/03 (a página dá só o intervalo)
+199798-0080,1997/98,Liga,,20,,,Al-Ittihad de Alepo,Al-Ahli de Damasco,0,0,,,,,,,RSSSF,syr98,,data entre 20 e 22/03 (a página dá só o intervalo)
+199798-0081,1997/98,Liga,,20,,,Al-Yaqaza,Al-Jihad,2,0,,,,,,,RSSSF,syr98,,data entre 20 e 22/03 (a página dá só o intervalo)
+199798-0082,1997/98,Liga,,20,,,Al-Shorta de Damasco,Al-Mayadin,2,1,,,,,,,RSSSF,syr98,,data entre 20 e 22/03 (a página dá só o intervalo)
+199798-0083,1997/98,Liga,,20,,,Al-Shoulah,Al-Horriya,0,0,,,,,,,RSSSF,syr98,,data entre 20 e 22/03 (a página dá só o intervalo)
 199798-0084,1997/98,Liga,,20,,,Al-Jaish de Damasco,Al-Karama,3,0,,,awd,,,,RSSSF,syr98,,"decidido fora de campo: placar dado (RSSSF: originally 1-1, awarded 3-0 due to trouble with)"
-199798-0085,1997/98,Liga,,24,,,Al-Shorta de Damasco,Al-Jihad,1,3,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 16,17])"
-199798-0086,1997/98,Liga,,24,,,Hottin,Al-Ahli de Damasco,5,0,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 16,17])"
-199798-0087,1997/98,Liga,,24,,,Homs Al-Fidaa,Al-Ittihad de Alepo,3,2,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 16,17])"
-199798-0088,1997/98,Liga,,24,,,Al-Shoulah,Jabala,1,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 16,17])"
-199798-0089,1997/98,Liga,,24,,,Al-Horriya,Al-Karama,1,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 16,17])"
-199798-0090,1997/98,Liga,,24,,,Al-Mayadin,Teshrin,3,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 16,17])"
-199798-0091,1997/98,Liga,,24,,,Al-Jaish de Damasco,Al-Yaqaza,3,1,,,,,,,RSSSF,syr98,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 16,17])"
+199798-0085,1997/98,Liga,,24,,,Al-Shorta de Damasco,Al-Jihad,1,3,,,,,,,RSSSF,syr98,,data entre 16 e 17/04 (a página dá só o intervalo)
+199798-0086,1997/98,Liga,,24,,,Hottin,Al-Ahli de Damasco,5,0,,,,,,,RSSSF,syr98,,data entre 16 e 17/04 (a página dá só o intervalo)
+199798-0087,1997/98,Liga,,24,,,Homs Al-Fidaa,Al-Ittihad de Alepo,3,2,,,,,,,RSSSF,syr98,,data entre 16 e 17/04 (a página dá só o intervalo)
+199798-0088,1997/98,Liga,,24,,,Al-Shoulah,Jabala,1,1,,,,,,,RSSSF,syr98,,data entre 16 e 17/04 (a página dá só o intervalo)
+199798-0089,1997/98,Liga,,24,,,Al-Horriya,Al-Karama,1,1,,,,,,,RSSSF,syr98,,data entre 16 e 17/04 (a página dá só o intervalo)
+199798-0090,1997/98,Liga,,24,,,Al-Mayadin,Teshrin,3,1,,,,,,,RSSSF,syr98,,data entre 16 e 17/04 (a página dá só o intervalo)
+199798-0091,1997/98,Liga,,24,,,Al-Jaish de Damasco,Al-Yaqaza,3,1,,,,,,,RSSSF,syr98,,data entre 16 e 17/04 (a página dá só o intervalo)
 199798-0092,1997/98,Liga,,2,1997-09-26,,Al-Karama,Teshrin,1,0,,,,,,,RSSSF,syr98,,
 199798-0093,1997/98,Liga,,2,1997-09-26,,Al-Yaqaza,Al-Shorta de Damasco,1,4,,,,,,,RSSSF,syr98,,
 199798-0094,1997/98,Liga,,2,1997-09-26,,Hottin,Homs Al-Fidaa,2,2,,,,,,,RSSSF,syr98,,
@@ -1720,54 +1720,54 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199899-0005,1998/99,Liga,,17,,,Al-Ittihad de Alepo,Jabala,1,0,,,,,,,RSSSF,syr99,,
 199899-0006,1998/99,Liga,,17,,,Al-Shorta de Damasco,Hottin,0,0,,,,,,,RSSSF,syr99,,
 199899-0007,1998/99,Liga,,17,,,Al-Mayadin,Homs Al-Fidaa,3,1,,,,,,,RSSSF,syr99,,
-199899-0008,1998/99,Liga,,18,,,Al-Shorta de Alepo,Al-Jaish de Damasco,2,2,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 4,5])"
-199899-0009,1998/99,Liga,,18,,,Homs Al-Fidaa,Al-Ittihad de Alepo,4,2,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 4,5])"
-199899-0010,1998/99,Liga,,18,,,Al-Jihad,Al-Karama,1,2,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 4,5])"
-199899-0011,1998/99,Liga,,18,,,Al-Wahda de Damasco,Al-Shorta de Damasco,1,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 4,5])"
-199899-0012,1998/99,Liga,,18,,,Jabala,Teshrin,4,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 4,5])"
-199899-0013,1998/99,Liga,,18,,,Hottin,Al-Horriya,1,0,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 4,5])"
-199899-0014,1998/99,Liga,,18,,,Al-Ahli de Damasco,Al-Mayadin,3,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 4,5])"
-199899-0015,1998/99,Liga,,19,,,Al-Horriya,Al-Wahda de Damasco,1,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 11,12])"
-199899-0016,1998/99,Liga,,19,,,Al-Karama,Al-Mayadin,4,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 11,12])"
-199899-0017,1998/99,Liga,,19,,,Teshrin,Homs Al-Fidaa,0,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 11,12])"
-199899-0018,1998/99,Liga,,19,,,Al-Ittihad de Alepo,Al-Ahli de Damasco,5,2,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 11,12])"
-199899-0019,1998/99,Liga,,19,,,Al-Jaish de Damasco,Hottin,2,2,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 11,12])"
-199899-0020,1998/99,Liga,,19,,,Al-Shorta de Damasco,Jabala,0,0,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 11,12])"
-199899-0021,1998/99,Liga,,19,,,Al-Jihad,Al-Shorta de Alepo,1,0,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 11,12])"
-199899-0022,1998/99,Liga,,20,,,Al-Ahli de Damasco,Teshrin,3,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 18,19])"
-199899-0023,1998/99,Liga,,20,,,Al-Mayadin,Al-Ittihad de Alepo,2,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 18,19])"
-199899-0024,1998/99,Liga,,20,,,Jabala,Al-Horriya,1,0,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 18,19])"
-199899-0025,1998/99,Liga,,20,,,Homs Al-Fidaa,Al-Shorta de Damasco,1,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 18,19])"
-199899-0026,1998/99,Liga,,20,,,Al-Shorta de Alepo,Al-Karama,1,2,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 18,19])"
-199899-0027,1998/99,Liga,,20,,,Hottin,Al-Jihad,1,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 18,19])"
-199899-0028,1998/99,Liga,,21,,,Al-Jaish de Damasco,Jabala,0,0,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 25,26])"
-199899-0029,1998/99,Liga,,21,,,Al-Shorta de Alepo,Hottin,3,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 25,26])"
-199899-0030,1998/99,Liga,,21,,,Al-Karama,Al-Ittihad de Alepo,2,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 25,26])"
-199899-0031,1998/99,Liga,,21,,,Al-Shorta de Damasco,Al-Ahli de Damasco,1,0,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 25,26])"
-199899-0032,1998/99,Liga,,21,,,Teshrin,Al-Mayadin,3,2,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 25,26])"
-199899-0033,1998/99,Liga,,21,,,Al-Jihad,Al-Wahda de Damasco,0,0,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 25,26])"
-199899-0034,1998/99,Liga,,21,,,Al-Horriya,Homs Al-Fidaa,1,0,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 25,26])"
-199899-0035,1998/99,Liga,,22,,,Al-Wahda de Damasco,Al-Shorta de Alepo,2,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 1,2])"
-199899-0036,1998/99,Liga,,22,,,Hottin,Al-Karama,0,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 1,2])"
-199899-0037,1998/99,Liga,,22,,,Homs Al-Fidaa,Al-Jaish de Damasco,1,3,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 1,2])"
-199899-0038,1998/99,Liga,,22,,,Al-Ittihad de Alepo,Teshrin,2,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 1,2])"
-199899-0039,1998/99,Liga,,22,,,Jabala,Al-Jihad,1,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 1,2])"
-199899-0040,1998/99,Liga,,22,,,Al-Mayadin,Al-Shorta de Damasco,1,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 1,2])"
-199899-0041,1998/99,Liga,,22,,,Al-Ahli de Damasco,Al-Horriya,0,0,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 1,2])"
-199899-0042,1998/99,Liga,,23,,,Al-Jaish de Damasco,Al-Ahli de Damasco,4,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 7,8])"
-199899-0043,1998/99,Liga,,23,,,Hottin,Al-Wahda de Damasco,0,0,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 7,8])"
-199899-0044,1998/99,Liga,,23,,,Al-Karama,Teshrin,2,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 7,8])"
-199899-0045,1998/99,Liga,,23,,,Al-Shorta de Damasco,Al-Ittihad de Alepo,1,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 7,8])"
-199899-0046,1998/99,Liga,,23,,,Al-Shorta de Alepo,Jabala,1,0,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 7,8])"
-199899-0047,1998/99,Liga,,23,,,Al-Jihad,Homs Al-Fidaa,3,0,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 7,8])"
-199899-0048,1998/99,Liga,,23,,,Al-Horriya,Al-Mayadin,2,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Apr 7,8])"
-199899-0049,1998/99,Liga,,24,,,Al-Ahli de Damasco,Al-Jihad,0,0,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jun 10,11])"
-199899-0050,1998/99,Liga,,24,,,Al-Wahda de Damasco,Al-Karama,1,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jun 10,11])"
-199899-0051,1998/99,Liga,,24,,,Al-Mayadin,Al-Jaish de Damasco,0,4,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jun 10,11])"
-199899-0052,1998/99,Liga,,24,,,Al-Ittihad de Alepo,Al-Horriya,1,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jun 10,11])"
-199899-0053,1998/99,Liga,,24,,,Jabala,Hottin,1,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jun 10,11])"
-199899-0054,1998/99,Liga,,24,,,Homs Al-Fidaa,Al-Shorta de Alepo,1,1,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jun 10,11])"
-199899-0055,1998/99,Liga,,24,,,Teshrin,Al-Shorta de Damasco,1,3,,,,,,,RSSSF,syr99,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jun 10,11])"
+199899-0008,1998/99,Liga,,18,,,Al-Shorta de Alepo,Al-Jaish de Damasco,2,2,,,,,,,RSSSF,syr99,,data entre 4 e 5/03 (a página dá só o intervalo)
+199899-0009,1998/99,Liga,,18,,,Homs Al-Fidaa,Al-Ittihad de Alepo,4,2,,,,,,,RSSSF,syr99,,data entre 4 e 5/03 (a página dá só o intervalo)
+199899-0010,1998/99,Liga,,18,,,Al-Jihad,Al-Karama,1,2,,,,,,,RSSSF,syr99,,data entre 4 e 5/03 (a página dá só o intervalo)
+199899-0011,1998/99,Liga,,18,,,Al-Wahda de Damasco,Al-Shorta de Damasco,1,1,,,,,,,RSSSF,syr99,,data entre 4 e 5/03 (a página dá só o intervalo)
+199899-0012,1998/99,Liga,,18,,,Jabala,Teshrin,4,1,,,,,,,RSSSF,syr99,,data entre 4 e 5/03 (a página dá só o intervalo)
+199899-0013,1998/99,Liga,,18,,,Hottin,Al-Horriya,1,0,,,,,,,RSSSF,syr99,,data entre 4 e 5/03 (a página dá só o intervalo)
+199899-0014,1998/99,Liga,,18,,,Al-Ahli de Damasco,Al-Mayadin,3,1,,,,,,,RSSSF,syr99,,data entre 4 e 5/03 (a página dá só o intervalo)
+199899-0015,1998/99,Liga,,19,,,Al-Horriya,Al-Wahda de Damasco,1,1,,,,,,,RSSSF,syr99,,data entre 11 e 12/03 (a página dá só o intervalo)
+199899-0016,1998/99,Liga,,19,,,Al-Karama,Al-Mayadin,4,1,,,,,,,RSSSF,syr99,,data entre 11 e 12/03 (a página dá só o intervalo)
+199899-0017,1998/99,Liga,,19,,,Teshrin,Homs Al-Fidaa,0,1,,,,,,,RSSSF,syr99,,data entre 11 e 12/03 (a página dá só o intervalo)
+199899-0018,1998/99,Liga,,19,,,Al-Ittihad de Alepo,Al-Ahli de Damasco,5,2,,,,,,,RSSSF,syr99,,data entre 11 e 12/03 (a página dá só o intervalo)
+199899-0019,1998/99,Liga,,19,,,Al-Jaish de Damasco,Hottin,2,2,,,,,,,RSSSF,syr99,,data entre 11 e 12/03 (a página dá só o intervalo)
+199899-0020,1998/99,Liga,,19,,,Al-Shorta de Damasco,Jabala,0,0,,,,,,,RSSSF,syr99,,data entre 11 e 12/03 (a página dá só o intervalo)
+199899-0021,1998/99,Liga,,19,,,Al-Jihad,Al-Shorta de Alepo,1,0,,,,,,,RSSSF,syr99,,data entre 11 e 12/03 (a página dá só o intervalo)
+199899-0022,1998/99,Liga,,20,,,Al-Ahli de Damasco,Teshrin,3,1,,,,,,,RSSSF,syr99,,data entre 18 e 19/03 (a página dá só o intervalo)
+199899-0023,1998/99,Liga,,20,,,Al-Mayadin,Al-Ittihad de Alepo,2,1,,,,,,,RSSSF,syr99,,data entre 18 e 19/03 (a página dá só o intervalo)
+199899-0024,1998/99,Liga,,20,,,Jabala,Al-Horriya,1,0,,,,,,,RSSSF,syr99,,data entre 18 e 19/03 (a página dá só o intervalo)
+199899-0025,1998/99,Liga,,20,,,Homs Al-Fidaa,Al-Shorta de Damasco,1,1,,,,,,,RSSSF,syr99,,data entre 18 e 19/03 (a página dá só o intervalo)
+199899-0026,1998/99,Liga,,20,,,Al-Shorta de Alepo,Al-Karama,1,2,,,,,,,RSSSF,syr99,,data entre 18 e 19/03 (a página dá só o intervalo)
+199899-0027,1998/99,Liga,,20,,,Hottin,Al-Jihad,1,1,,,,,,,RSSSF,syr99,,data entre 18 e 19/03 (a página dá só o intervalo)
+199899-0028,1998/99,Liga,,21,,,Al-Jaish de Damasco,Jabala,0,0,,,,,,,RSSSF,syr99,,data entre 25 e 26/03 (a página dá só o intervalo)
+199899-0029,1998/99,Liga,,21,,,Al-Shorta de Alepo,Hottin,3,1,,,,,,,RSSSF,syr99,,data entre 25 e 26/03 (a página dá só o intervalo)
+199899-0030,1998/99,Liga,,21,,,Al-Karama,Al-Ittihad de Alepo,2,1,,,,,,,RSSSF,syr99,,data entre 25 e 26/03 (a página dá só o intervalo)
+199899-0031,1998/99,Liga,,21,,,Al-Shorta de Damasco,Al-Ahli de Damasco,1,0,,,,,,,RSSSF,syr99,,data entre 25 e 26/03 (a página dá só o intervalo)
+199899-0032,1998/99,Liga,,21,,,Teshrin,Al-Mayadin,3,2,,,,,,,RSSSF,syr99,,data entre 25 e 26/03 (a página dá só o intervalo)
+199899-0033,1998/99,Liga,,21,,,Al-Jihad,Al-Wahda de Damasco,0,0,,,,,,,RSSSF,syr99,,data entre 25 e 26/03 (a página dá só o intervalo)
+199899-0034,1998/99,Liga,,21,,,Al-Horriya,Homs Al-Fidaa,1,0,,,,,,,RSSSF,syr99,,data entre 25 e 26/03 (a página dá só o intervalo)
+199899-0035,1998/99,Liga,,22,,,Al-Wahda de Damasco,Al-Shorta de Alepo,2,1,,,,,,,RSSSF,syr99,,data entre 1 e 2/04 (a página dá só o intervalo)
+199899-0036,1998/99,Liga,,22,,,Hottin,Al-Karama,0,1,,,,,,,RSSSF,syr99,,data entre 1 e 2/04 (a página dá só o intervalo)
+199899-0037,1998/99,Liga,,22,,,Homs Al-Fidaa,Al-Jaish de Damasco,1,3,,,,,,,RSSSF,syr99,,data entre 1 e 2/04 (a página dá só o intervalo)
+199899-0038,1998/99,Liga,,22,,,Al-Ittihad de Alepo,Teshrin,2,1,,,,,,,RSSSF,syr99,,data entre 1 e 2/04 (a página dá só o intervalo)
+199899-0039,1998/99,Liga,,22,,,Jabala,Al-Jihad,1,1,,,,,,,RSSSF,syr99,,data entre 1 e 2/04 (a página dá só o intervalo)
+199899-0040,1998/99,Liga,,22,,,Al-Mayadin,Al-Shorta de Damasco,1,1,,,,,,,RSSSF,syr99,,data entre 1 e 2/04 (a página dá só o intervalo)
+199899-0041,1998/99,Liga,,22,,,Al-Ahli de Damasco,Al-Horriya,0,0,,,,,,,RSSSF,syr99,,data entre 1 e 2/04 (a página dá só o intervalo)
+199899-0042,1998/99,Liga,,23,,,Al-Jaish de Damasco,Al-Ahli de Damasco,4,1,,,,,,,RSSSF,syr99,,data entre 7 e 8/04 (a página dá só o intervalo)
+199899-0043,1998/99,Liga,,23,,,Hottin,Al-Wahda de Damasco,0,0,,,,,,,RSSSF,syr99,,data entre 7 e 8/04 (a página dá só o intervalo)
+199899-0044,1998/99,Liga,,23,,,Al-Karama,Teshrin,2,1,,,,,,,RSSSF,syr99,,data entre 7 e 8/04 (a página dá só o intervalo)
+199899-0045,1998/99,Liga,,23,,,Al-Shorta de Damasco,Al-Ittihad de Alepo,1,1,,,,,,,RSSSF,syr99,,data entre 7 e 8/04 (a página dá só o intervalo)
+199899-0046,1998/99,Liga,,23,,,Al-Shorta de Alepo,Jabala,1,0,,,,,,,RSSSF,syr99,,data entre 7 e 8/04 (a página dá só o intervalo)
+199899-0047,1998/99,Liga,,23,,,Al-Jihad,Homs Al-Fidaa,3,0,,,,,,,RSSSF,syr99,,data entre 7 e 8/04 (a página dá só o intervalo)
+199899-0048,1998/99,Liga,,23,,,Al-Horriya,Al-Mayadin,2,1,,,,,,,RSSSF,syr99,,data entre 7 e 8/04 (a página dá só o intervalo)
+199899-0049,1998/99,Liga,,24,,,Al-Ahli de Damasco,Al-Jihad,0,0,,,,,,,RSSSF,syr99,,data entre 10 e 11/06 (a página dá só o intervalo)
+199899-0050,1998/99,Liga,,24,,,Al-Wahda de Damasco,Al-Karama,1,1,,,,,,,RSSSF,syr99,,data entre 10 e 11/06 (a página dá só o intervalo)
+199899-0051,1998/99,Liga,,24,,,Al-Mayadin,Al-Jaish de Damasco,0,4,,,,,,,RSSSF,syr99,,data entre 10 e 11/06 (a página dá só o intervalo)
+199899-0052,1998/99,Liga,,24,,,Al-Ittihad de Alepo,Al-Horriya,1,1,,,,,,,RSSSF,syr99,,data entre 10 e 11/06 (a página dá só o intervalo)
+199899-0053,1998/99,Liga,,24,,,Jabala,Hottin,1,1,,,,,,,RSSSF,syr99,,data entre 10 e 11/06 (a página dá só o intervalo)
+199899-0054,1998/99,Liga,,24,,,Homs Al-Fidaa,Al-Shorta de Alepo,1,1,,,,,,,RSSSF,syr99,,data entre 10 e 11/06 (a página dá só o intervalo)
+199899-0055,1998/99,Liga,,24,,,Teshrin,Al-Shorta de Damasco,1,3,,,,,,,RSSSF,syr99,,data entre 10 e 11/06 (a página dá só o intervalo)
 199899-0056,1998/99,Liga,,1,1998-10-08,,Al-Ahli de Damasco,Jabala,1,0,,,,,,,RSSSF,syr99,,
 199899-0057,1998/99,Liga,,1,1998-10-08,,Al-Shorta de Alepo,Teshrin,4,1,,,,,,,RSSSF,syr99,,
 199899-0058,1998/99,Liga,,1,1998-10-09,,Al-Horriya,Al-Jaish de Damasco,0,2,,,,,,,RSSSF,syr99,,
@@ -1895,148 +1895,148 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199899-0180,1998/99,Liga,,26,1999-06-26,,Al-Ittihad de Alepo,Al-Jihad,0,0,,,,,,,RSSSF,syr99,,
 199899-0181,1998/99,Liga,,26,1999-06-26,,Homs Al-Fidaa,Al-Wahda de Damasco,2,3,,,,,,,RSSSF,syr99,,
 199899-0182,1998/99,Liga,,26,1999-06-26,,Al-Mayadin,Al-Shorta de Alepo,2,2,,,,,,,RSSSF,syr99,,
-199900-0001,1999/00,Liga,,2,,,Al-Shorta de Damasco,Al-Karama,0,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Sep 30, Oct 1])"
-199900-0002,1999/00,Liga,,2,,,Al-Mouhafaza,Al-Wahda de Damasco,1,5,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Sep 30, Oct 1])"
-199900-0003,1999/00,Liga,,2,,,Hottin,Al-Jihad,3,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Sep 30, Oct 1])"
-199900-0004,1999/00,Liga,,2,,,Jabala,Teshrin,2,2,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Sep 30, Oct 1])"
-199900-0005,1999/00,Liga,,2,,,Homs Al-Fidaa,Al-Horriya,1,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Sep 30, Oct 1])"
-199900-0006,1999/00,Liga,,2,,,Al-Ittihad de Alepo,Al-Foutoua,2,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Sep 30, Oct 1])"
-199900-0007,1999/00,Liga,,3,,,Al-Wahda de Damasco,Hottin,1,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 7,8])"
-199900-0008,1999/00,Liga,,3,,,Al-Mouhafaza,Al-Jaish de Damasco,1,2,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 7,8])"
-199900-0009,1999/00,Liga,,3,,,Al-Karama,Al-Ittihad de Alepo,4,2,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 7,8])"
-199900-0010,1999/00,Liga,,3,,,Teshrin,Al-Ahli de Damasco,1,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 7,8])"
-199900-0011,1999/00,Liga,,3,,,Al-Foutoua,Homs Al-Fidaa,3,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 7,8])"
-199900-0012,1999/00,Liga,,3,,,Al-Jihad,Al-Shorta de Damasco,0,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 7,8])"
+199900-0001,1999/00,Liga,,2,,,Al-Shorta de Damasco,Al-Karama,0,1,,,,,,,RSSSF,syr00,,data entre 30/09 e 01/10 (a página dá só o intervalo)
+199900-0002,1999/00,Liga,,2,,,Al-Mouhafaza,Al-Wahda de Damasco,1,5,,,,,,,RSSSF,syr00,,data entre 30/09 e 01/10 (a página dá só o intervalo)
+199900-0003,1999/00,Liga,,2,,,Hottin,Al-Jihad,3,1,,,,,,,RSSSF,syr00,,data entre 30/09 e 01/10 (a página dá só o intervalo)
+199900-0004,1999/00,Liga,,2,,,Jabala,Teshrin,2,2,,,,,,,RSSSF,syr00,,data entre 30/09 e 01/10 (a página dá só o intervalo)
+199900-0005,1999/00,Liga,,2,,,Homs Al-Fidaa,Al-Horriya,1,1,,,,,,,RSSSF,syr00,,data entre 30/09 e 01/10 (a página dá só o intervalo)
+199900-0006,1999/00,Liga,,2,,,Al-Ittihad de Alepo,Al-Foutoua,2,0,,,,,,,RSSSF,syr00,,data entre 30/09 e 01/10 (a página dá só o intervalo)
+199900-0007,1999/00,Liga,,3,,,Al-Wahda de Damasco,Hottin,1,0,,,,,,,RSSSF,syr00,,data entre 7 e 8/10 (a página dá só o intervalo)
+199900-0008,1999/00,Liga,,3,,,Al-Mouhafaza,Al-Jaish de Damasco,1,2,,,,,,,RSSSF,syr00,,data entre 7 e 8/10 (a página dá só o intervalo)
+199900-0009,1999/00,Liga,,3,,,Al-Karama,Al-Ittihad de Alepo,4,2,,,,,,,RSSSF,syr00,,data entre 7 e 8/10 (a página dá só o intervalo)
+199900-0010,1999/00,Liga,,3,,,Teshrin,Al-Ahli de Damasco,1,0,,,,,,,RSSSF,syr00,,data entre 7 e 8/10 (a página dá só o intervalo)
+199900-0011,1999/00,Liga,,3,,,Al-Foutoua,Homs Al-Fidaa,3,1,,,,,,,RSSSF,syr00,,data entre 7 e 8/10 (a página dá só o intervalo)
+199900-0012,1999/00,Liga,,3,,,Al-Jihad,Al-Shorta de Damasco,0,0,,,,,,,RSSSF,syr00,,data entre 7 e 8/10 (a página dá só o intervalo)
 199900-0013,1999/00,Liga,,3,,,Al-Horriya,Jabala,0,1,,,awd,,,,RSSSF,syr00,,decidido fora de campo: placar dado (RSSSF: awarded 0-1; abandoned at 0-1 in 88' due to crowd trouble)
-199900-0014,1999/00,Liga,,4,,,Al-Mouhafaza,Teshrin,1,2,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 13,14])"
-199900-0015,1999/00,Liga,,4,,,Al-Ahli de Damasco,Al-Horriya,0,3,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 13,14])"
-199900-0016,1999/00,Liga,,4,,,Al-Shorta de Damasco,Al-Wahda de Damasco,1,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 13,14])"
-199900-0017,1999/00,Liga,,4,,,Al-Karama,Al-Foutoua,3,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 13,14])"
-199900-0018,1999/00,Liga,,4,,,Al-Ittihad de Alepo,Al-Jihad,2,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 13,14])"
-199900-0019,1999/00,Liga,,4,,,Hottin,Al-Jaish de Damasco,2,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 13,14])"
-199900-0020,1999/00,Liga,,4,,,Jabala,Homs Al-Fidaa,3,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 13,14])"
-199900-0021,1999/00,Liga,,5,,,Al-Jaish de Damasco,Al-Shorta de Damasco,0,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 21,22])"
-199900-0022,1999/00,Liga,,5,,,Al-Wahda de Damasco,Al-Ittihad de Alepo,1,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 21,22])"
-199900-0023,1999/00,Liga,,5,,,Al-Jihad,Al-Karama,1,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 21,22])"
-199900-0024,1999/00,Liga,,5,,,Teshrin,Hottin,1,3,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 21,22])"
-199900-0025,1999/00,Liga,,5,,,Homs Al-Fidaa,Al-Ahli de Damasco,0,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 21,22])"
-199900-0026,1999/00,Liga,,5,,,Al-Foutoua,Jabala,0,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 21,22])"
-199900-0027,1999/00,Liga,,5,,,Al-Horriya,Al-Mouhafaza,4,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 21,22])"
-199900-0028,1999/00,Liga,,6,,,Al-Shorta de Damasco,Teshrin,2,3,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 27,28])"
-199900-0029,1999/00,Liga,,6,,,Al-Ittihad de Alepo,Al-Jaish de Damasco,1,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 27,28])"
-199900-0030,1999/00,Liga,,6,,,Al-Mouhafaza,Homs Al-Fidaa,1,2,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 27,28])"
-199900-0031,1999/00,Liga,,6,,,Al-Karama,Al-Wahda de Damasco,0,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 27,28])"
-199900-0032,1999/00,Liga,,6,,,Al-Ahli de Damasco,Jabala,2,3,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 27,28])"
-199900-0033,1999/00,Liga,,6,,,Hottin,Al-Horriya,2,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 27,28])"
-199900-0034,1999/00,Liga,,6,,,Al-Jihad,Al-Foutoua,1,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Oct 27,28])"
-199900-0035,1999/00,Liga,,7,,,Homs Al-Fidaa,Hottin,1,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 4,5])"
-199900-0036,1999/00,Liga,,7,,,Al-Wahda de Damasco,Al-Jihad,2,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 4,5])"
-199900-0037,1999/00,Liga,,7,,,Teshrin,Al-Ittihad de Alepo,4,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 4,5])"
-199900-0038,1999/00,Liga,,7,,,Al-Horriya,Al-Shorta de Damasco,1,2,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 4,5])"
-199900-0039,1999/00,Liga,,7,,,Jabala,Al-Mouhafaza,2,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 4,5])"
-199900-0040,1999/00,Liga,,7,,,Al-Foutoua,Al-Ahli de Damasco,0,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 4,5])"
-199900-0041,1999/00,Liga,,8,,,Al-Shorta de Damasco,Homs Al-Fidaa,3,2,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 11,12])"
-199900-0042,1999/00,Liga,,8,,,Hottin,Jabala,1,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 11,12])"
-199900-0043,1999/00,Liga,,8,,,Al-Karama,Teshrin,1,3,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 11,12])"
-199900-0044,1999/00,Liga,,8,,,Al-Foutoua,Al-Wahda de Damasco,2,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 11,12])"
-199900-0045,1999/00,Liga,,8,,,Al-Ahli de Damasco,Al-Mouhafaza,2,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 11,12])"
-199900-0046,1999/00,Liga,,8,,,Al-Ittihad de Alepo,Al-Horriya,0,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 11,12])"
-199900-0047,1999/00,Liga,,9,,,Al-Mouhafaza,Al-Foutoua,1,2,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 17-19])
-199900-0048,1999/00,Liga,,9,,,Al-Ahli de Damasco,Hottin,0,4,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 17-19])
-199900-0049,1999/00,Liga,,9,,,Al-Wahda de Damasco,Al-Jaish de Damasco,0,2,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 17-19])
-199900-0050,1999/00,Liga,,9,,,Jabala,Al-Shorta de Damasco,1,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 17-19])
-199900-0051,1999/00,Liga,,9,,,Homs Al-Fidaa,Al-Ittihad de Alepo,1,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 17-19])
-199900-0052,1999/00,Liga,,9,,,Teshrin,Al-Jihad,1,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 17-19])
-199900-0053,1999/00,Liga,,9,,,Al-Horriya,Al-Karama,0,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 17-19])
-199900-0054,1999/00,Liga,,10,,,Al-Wahda de Damasco,Teshrin,2,1,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 24-26])
-199900-0055,1999/00,Liga,,10,,,Al-Jaish de Damasco,Al-Foutoua,2,2,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 24-26])
-199900-0056,1999/00,Liga,,10,,,Al-Shorta de Damasco,Al-Ahli de Damasco,2,1,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 24-26])
-199900-0057,1999/00,Liga,,10,,,Al-Karama,Homs Al-Fidaa,2,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 24-26])
-199900-0058,1999/00,Liga,,10,,,Hottin,Al-Mouhafaza,5,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 24-26])
-199900-0059,1999/00,Liga,,10,,,Al-Jihad,Al-Horriya,3,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Nov 24-26])
-199900-0060,1999/00,Liga,,11,,,Al-Ahli de Damasco,Al-Ittihad de Alepo,1,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 2,3])"
-199900-0061,1999/00,Liga,,11,,,Teshrin,Al-Jaish de Damasco,1,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 2,3])"
-199900-0062,1999/00,Liga,,11,,,Al-Foutoua,Hottin,1,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 2,3])"
-199900-0063,1999/00,Liga,,11,,,Al-Horriya,Al-Wahda de Damasco,1,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 2,3])"
-199900-0064,1999/00,Liga,,11,,,Homs Al-Fidaa,Al-Jihad,0,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 2,3])"
-199900-0065,1999/00,Liga,,11,,,Al-Shorta de Damasco,Al-Mouhafaza,2,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 2,3])"
-199900-0066,1999/00,Liga,,12,,,Al-Jaish de Damasco,Al-Horriya,2,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 8,9])"
-199900-0067,1999/00,Liga,,12,,,Al-Shorta de Damasco,Hottin,2,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 8,9])"
-199900-0068,1999/00,Liga,,12,,,Teshrin,Al-Foutoua,1,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 8,9])"
-199900-0069,1999/00,Liga,,12,,,Al-Wahda de Damasco,Homs Al-Fidaa,1,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 8,9])"
-199900-0070,1999/00,Liga,,12,,,Al-Karama,Al-Ahli de Damasco,7,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 8,9])"
-199900-0071,1999/00,Liga,,12,,,Al-Ittihad de Alepo,Al-Mouhafaza,1,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 8,9])"
-199900-0072,1999/00,Liga,,12,,,Al-Jihad,Jabala,1,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 8,9])"
-199900-0073,1999/00,Liga,,13,,,Al-Mouhafaza,Al-Karama,0,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 17,18])"
-199900-0074,1999/00,Liga,,13,,,Hottin,Al-Ittihad de Alepo,2,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 17,18])"
-199900-0075,1999/00,Liga,,13,,,Al-Foutoua,Al-Shorta de Damasco,3,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 17,18])"
-199900-0076,1999/00,Liga,,13,,,Jabala,Al-Wahda de Damasco,0,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 17,18])"
-199900-0077,1999/00,Liga,,13,,,Al-Horriya,Teshrin,0,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 17,18])"
-199900-0078,1999/00,Liga,,13,,,Homs Al-Fidaa,Al-Jaish de Damasco,2,5,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 17,18])"
-199900-0079,1999/00,Liga,,13,,,Al-Ahli de Damasco,Al-Jihad,1,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 17,18])"
-199900-0080,1999/00,Liga,,14,,,Al-Mouhafaza,Al-Jihad,0,7,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 29-31])
-199900-0081,1999/00,Liga,,14,,,Al-Shorta de Damasco,Al-Ittihad de Alepo,1,1,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 29-31])
-199900-0082,1999/00,Liga,,14,,,Homs Al-Fidaa,Teshrin,2,1,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 29-31])
-199900-0083,1999/00,Liga,,14,,,Jabala,Al-Jaish de Damasco,2,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 29-31])
-199900-0084,1999/00,Liga,,14,,,Hottin,Al-Karama,1,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 29-31])
-199900-0085,1999/00,Liga,,14,,,Al-Wahda de Damasco,Al-Ahli de Damasco,1,1,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 29-31])
-199900-0086,1999/00,Liga,,14,,,Al-Horriya,Al-Foutoua,1,5,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Dec 29-31])
-199900-0087,1999/00,Liga,,16,,,Al-Shorta de Damasco,Al-Jihad,0,2,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 10-12])
-199900-0088,1999/00,Liga,,16,,,Hottin,Al-Wahda de Damasco,0,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 10-12])
-199900-0089,1999/00,Liga,,16,,,Al-Mouhafaza,Al-Jaish de Damasco,0,2,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 10-12])
-199900-0090,1999/00,Liga,,16,,,Homs Al-Fidaa,Al-Foutoua,1,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 10-12])
-199900-0091,1999/00,Liga,,16,,,Jabala,Al-Horriya,1,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 10-12])
-199900-0092,1999/00,Liga,,16,,,Al-Ittihad de Alepo,Al-Karama,1,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 10-12])
-199900-0093,1999/00,Liga,,16,,,Al-Ahli de Damasco,Teshrin,3,1,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 10-12])
-199900-0094,1999/00,Liga,,17,,,Al-Wahda de Damasco,Al-Shorta de Damasco,2,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 13,14])"
-199900-0095,1999/00,Liga,,17,,,Al-Jaish de Damasco,Hottin,1,2,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 13,14])"
-199900-0096,1999/00,Liga,,17,,,Homs Al-Fidaa,Jabala,0,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 13,14])"
-199900-0097,1999/00,Liga,,17,,,Teshrin,Al-Mouhafaza,3,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 13,14])"
-199900-0098,1999/00,Liga,,17,,,Al-Horriya,Al-Ahli de Damasco,4,3,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 13,14])"
-199900-0099,1999/00,Liga,,17,,,Al-Foutoua,Al-Karama,0,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 13,14])"
-199900-0100,1999/00,Liga,,17,,,Al-Jihad,Al-Ittihad de Alepo,2,2,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Jan 13,14])"
-199900-0101,1999/00,Liga,,20,,,Al-Ahli de Damasco,Al-Foutoua,2,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 10,11])"
-199900-0102,1999/00,Liga,,20,,,Al-Mouhafaza,Jabala,0,2,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 10,11])"
-199900-0103,1999/00,Liga,,20,,,Hottin,Homs Al-Fidaa,5,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 10,11])"
-199900-0104,1999/00,Liga,,20,,,Al-Jihad,Al-Wahda de Damasco,0,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 10,11])"
-199900-0105,1999/00,Liga,,20,,,Al-Ittihad de Alepo,Teshrin,1,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 10,11])"
-199900-0106,1999/00,Liga,,20,,,Al-Shorta de Damasco,Al-Horriya,0,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 10,11])"
-199900-0107,1999/00,Liga,,20,,,Al-Karama,Al-Jaish de Damasco,1,5,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 10,11])"
-199900-0108,1999/00,Liga,,21,,,Al-Mouhafaza,Al-Ahli de Damasco,0,2,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 16-18])
-199900-0109,1999/00,Liga,,21,,,Al-Wahda de Damasco,Al-Foutoua,1,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 16-18])
-199900-0110,1999/00,Liga,,21,,,Homs Al-Fidaa,Al-Shorta de Damasco,0,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 16-18])
-199900-0111,1999/00,Liga,,21,,,Jabala,Hottin,1,1,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 16-18])
-199900-0112,1999/00,Liga,,21,,,Teshrin,Al-Karama,2,1,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 16-18])
-199900-0113,1999/00,Liga,,21,,,Al-Horriya,Al-Ittihad de Alepo,0,0,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 16-18])
-199900-0114,1999/00,Liga,,21,,,Al-Jaish de Damasco,Al-Jihad,3,1,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 16-18])
-199900-0115,1999/00,Liga,,22,,,Al-Ittihad de Alepo,Homs Al-Fidaa,3,4,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 21,22])"
-199900-0116,1999/00,Liga,,22,,,Al-Karama,Al-Horriya,1,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 21,22])"
-199900-0117,1999/00,Liga,,22,,,Al-Foutoua,Al-Mouhafaza,0,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 21,22])"
-199900-0118,1999/00,Liga,,22,,,Al-Jihad,Teshrin,0,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 21,22])"
-199900-0119,1999/00,Liga,,22,,,Al-Jaish de Damasco,Al-Wahda de Damasco,1,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 21,22])"
-199900-0120,1999/00,Liga,,22,,,Hottin,Al-Ahli de Damasco,5,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 21,22])"
-199900-0121,1999/00,Liga,,22,,,Al-Shorta de Damasco,Jabala,2,3,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 21,22])"
-199900-0122,1999/00,Liga,,23,,,Al-Mouhafaza,Hottin,2,4,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 24,25])"
-199900-0123,1999/00,Liga,,23,,,Teshrin,Al-Wahda de Damasco,2,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 24,25])"
-199900-0124,1999/00,Liga,,23,,,Al-Foutoua,Al-Jaish de Damasco,1,2,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 24,25])"
-199900-0125,1999/00,Liga,,23,,,Al-Ahli de Damasco,Al-Shorta de Damasco,1,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 24,25])"
-199900-0126,1999/00,Liga,,23,,,Homs Al-Fidaa,Al-Karama,1,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 24,25])"
-199900-0127,1999/00,Liga,,23,,,Al-Horriya,Al-Jihad,2,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 24,25])"
-199900-0128,1999/00,Liga,,23,,,Jabala,Al-Ittihad de Alepo,1,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Feb 24,25])"
-199900-0129,1999/00,Liga,,24,,,Al-Mouhafaza,Al-Shorta de Damasco,2,4,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 1-3])
-199900-0130,1999/00,Liga,,24,,,Al-Wahda de Damasco,Al-Horriya,2,1,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 1-3])
-199900-0131,1999/00,Liga,,24,,,Al-Ittihad de Alepo,Al-Ahli de Damasco,2,1,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 1-3])
-199900-0132,1999/00,Liga,,24,,,Al-Jihad,Homs Al-Fidaa,4,3,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 1-3])
-199900-0133,1999/00,Liga,,24,,,Hottin,Al-Foutoua,1,1,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 1-3])
-199900-0134,1999/00,Liga,,24,,,Al-Karama,Jabala,0,2,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 1-3])
-199900-0135,1999/00,Liga,,24,,,Al-Jaish de Damasco,Teshrin,2,2,,,,,,,RSSSF,syr00,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 1-3])
-199900-0136,1999/00,Liga,,25,,,Al-Horriya,Al-Jaish de Damasco,1,1,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 9,10])"
-199900-0137,1999/00,Liga,,25,,,Hottin,Al-Shorta de Damasco,1,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 9,10])"
-199900-0138,1999/00,Liga,,25,,,Al-Foutoua,Teshrin,3,2,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 9,10])"
-199900-0139,1999/00,Liga,,25,,,Homs Al-Fidaa,Al-Wahda de Damasco,6,4,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 9,10])"
-199900-0140,1999/00,Liga,,25,,,Al-Ahli de Damasco,Al-Karama,2,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 9,10])"
-199900-0141,1999/00,Liga,,25,,,Al-Mouhafaza,Al-Ittihad de Alepo,0,4,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 9,10])"
-199900-0142,1999/00,Liga,,25,,,Jabala,Al-Jihad,1,0,,,,,,,RSSSF,syr00,,"sem a data do jogo: a RSSSF dá só os dias da rodada ([Mar 9,10])"
+199900-0014,1999/00,Liga,,4,,,Al-Mouhafaza,Teshrin,1,2,,,,,,,RSSSF,syr00,,data entre 13 e 14/10 (a página dá só o intervalo)
+199900-0015,1999/00,Liga,,4,,,Al-Ahli de Damasco,Al-Horriya,0,3,,,,,,,RSSSF,syr00,,data entre 13 e 14/10 (a página dá só o intervalo)
+199900-0016,1999/00,Liga,,4,,,Al-Shorta de Damasco,Al-Wahda de Damasco,1,1,,,,,,,RSSSF,syr00,,data entre 13 e 14/10 (a página dá só o intervalo)
+199900-0017,1999/00,Liga,,4,,,Al-Karama,Al-Foutoua,3,0,,,,,,,RSSSF,syr00,,data entre 13 e 14/10 (a página dá só o intervalo)
+199900-0018,1999/00,Liga,,4,,,Al-Ittihad de Alepo,Al-Jihad,2,0,,,,,,,RSSSF,syr00,,data entre 13 e 14/10 (a página dá só o intervalo)
+199900-0019,1999/00,Liga,,4,,,Hottin,Al-Jaish de Damasco,2,1,,,,,,,RSSSF,syr00,,data entre 13 e 14/10 (a página dá só o intervalo)
+199900-0020,1999/00,Liga,,4,,,Jabala,Homs Al-Fidaa,3,1,,,,,,,RSSSF,syr00,,data entre 13 e 14/10 (a página dá só o intervalo)
+199900-0021,1999/00,Liga,,5,,,Al-Jaish de Damasco,Al-Shorta de Damasco,0,0,,,,,,,RSSSF,syr00,,data entre 21 e 22/10 (a página dá só o intervalo)
+199900-0022,1999/00,Liga,,5,,,Al-Wahda de Damasco,Al-Ittihad de Alepo,1,1,,,,,,,RSSSF,syr00,,data entre 21 e 22/10 (a página dá só o intervalo)
+199900-0023,1999/00,Liga,,5,,,Al-Jihad,Al-Karama,1,0,,,,,,,RSSSF,syr00,,data entre 21 e 22/10 (a página dá só o intervalo)
+199900-0024,1999/00,Liga,,5,,,Teshrin,Hottin,1,3,,,,,,,RSSSF,syr00,,data entre 21 e 22/10 (a página dá só o intervalo)
+199900-0025,1999/00,Liga,,5,,,Homs Al-Fidaa,Al-Ahli de Damasco,0,1,,,,,,,RSSSF,syr00,,data entre 21 e 22/10 (a página dá só o intervalo)
+199900-0026,1999/00,Liga,,5,,,Al-Foutoua,Jabala,0,0,,,,,,,RSSSF,syr00,,data entre 21 e 22/10 (a página dá só o intervalo)
+199900-0027,1999/00,Liga,,5,,,Al-Horriya,Al-Mouhafaza,4,1,,,,,,,RSSSF,syr00,,data entre 21 e 22/10 (a página dá só o intervalo)
+199900-0028,1999/00,Liga,,6,,,Al-Shorta de Damasco,Teshrin,2,3,,,,,,,RSSSF,syr00,,data entre 27 e 28/10 (a página dá só o intervalo)
+199900-0029,1999/00,Liga,,6,,,Al-Ittihad de Alepo,Al-Jaish de Damasco,1,1,,,,,,,RSSSF,syr00,,data entre 27 e 28/10 (a página dá só o intervalo)
+199900-0030,1999/00,Liga,,6,,,Al-Mouhafaza,Homs Al-Fidaa,1,2,,,,,,,RSSSF,syr00,,data entre 27 e 28/10 (a página dá só o intervalo)
+199900-0031,1999/00,Liga,,6,,,Al-Karama,Al-Wahda de Damasco,0,0,,,,,,,RSSSF,syr00,,data entre 27 e 28/10 (a página dá só o intervalo)
+199900-0032,1999/00,Liga,,6,,,Al-Ahli de Damasco,Jabala,2,3,,,,,,,RSSSF,syr00,,data entre 27 e 28/10 (a página dá só o intervalo)
+199900-0033,1999/00,Liga,,6,,,Hottin,Al-Horriya,2,0,,,,,,,RSSSF,syr00,,data entre 27 e 28/10 (a página dá só o intervalo)
+199900-0034,1999/00,Liga,,6,,,Al-Jihad,Al-Foutoua,1,1,,,,,,,RSSSF,syr00,,data entre 27 e 28/10 (a página dá só o intervalo)
+199900-0035,1999/00,Liga,,7,,,Homs Al-Fidaa,Hottin,1,0,,,,,,,RSSSF,syr00,,data entre 4 e 5/11 (a página dá só o intervalo)
+199900-0036,1999/00,Liga,,7,,,Al-Wahda de Damasco,Al-Jihad,2,1,,,,,,,RSSSF,syr00,,data entre 4 e 5/11 (a página dá só o intervalo)
+199900-0037,1999/00,Liga,,7,,,Teshrin,Al-Ittihad de Alepo,4,1,,,,,,,RSSSF,syr00,,data entre 4 e 5/11 (a página dá só o intervalo)
+199900-0038,1999/00,Liga,,7,,,Al-Horriya,Al-Shorta de Damasco,1,2,,,,,,,RSSSF,syr00,,data entre 4 e 5/11 (a página dá só o intervalo)
+199900-0039,1999/00,Liga,,7,,,Jabala,Al-Mouhafaza,2,1,,,,,,,RSSSF,syr00,,data entre 4 e 5/11 (a página dá só o intervalo)
+199900-0040,1999/00,Liga,,7,,,Al-Foutoua,Al-Ahli de Damasco,0,0,,,,,,,RSSSF,syr00,,data entre 4 e 5/11 (a página dá só o intervalo)
+199900-0041,1999/00,Liga,,8,,,Al-Shorta de Damasco,Homs Al-Fidaa,3,2,,,,,,,RSSSF,syr00,,data entre 11 e 12/11 (a página dá só o intervalo)
+199900-0042,1999/00,Liga,,8,,,Hottin,Jabala,1,0,,,,,,,RSSSF,syr00,,data entre 11 e 12/11 (a página dá só o intervalo)
+199900-0043,1999/00,Liga,,8,,,Al-Karama,Teshrin,1,3,,,,,,,RSSSF,syr00,,data entre 11 e 12/11 (a página dá só o intervalo)
+199900-0044,1999/00,Liga,,8,,,Al-Foutoua,Al-Wahda de Damasco,2,0,,,,,,,RSSSF,syr00,,data entre 11 e 12/11 (a página dá só o intervalo)
+199900-0045,1999/00,Liga,,8,,,Al-Ahli de Damasco,Al-Mouhafaza,2,1,,,,,,,RSSSF,syr00,,data entre 11 e 12/11 (a página dá só o intervalo)
+199900-0046,1999/00,Liga,,8,,,Al-Ittihad de Alepo,Al-Horriya,0,0,,,,,,,RSSSF,syr00,,data entre 11 e 12/11 (a página dá só o intervalo)
+199900-0047,1999/00,Liga,,9,,,Al-Mouhafaza,Al-Foutoua,1,2,,,,,,,RSSSF,syr00,,data entre 17 e 19/11 (a página dá só o intervalo)
+199900-0048,1999/00,Liga,,9,,,Al-Ahli de Damasco,Hottin,0,4,,,,,,,RSSSF,syr00,,data entre 17 e 19/11 (a página dá só o intervalo)
+199900-0049,1999/00,Liga,,9,,,Al-Wahda de Damasco,Al-Jaish de Damasco,0,2,,,,,,,RSSSF,syr00,,data entre 17 e 19/11 (a página dá só o intervalo)
+199900-0050,1999/00,Liga,,9,,,Jabala,Al-Shorta de Damasco,1,0,,,,,,,RSSSF,syr00,,data entre 17 e 19/11 (a página dá só o intervalo)
+199900-0051,1999/00,Liga,,9,,,Homs Al-Fidaa,Al-Ittihad de Alepo,1,0,,,,,,,RSSSF,syr00,,data entre 17 e 19/11 (a página dá só o intervalo)
+199900-0052,1999/00,Liga,,9,,,Teshrin,Al-Jihad,1,0,,,,,,,RSSSF,syr00,,data entre 17 e 19/11 (a página dá só o intervalo)
+199900-0053,1999/00,Liga,,9,,,Al-Horriya,Al-Karama,0,0,,,,,,,RSSSF,syr00,,data entre 17 e 19/11 (a página dá só o intervalo)
+199900-0054,1999/00,Liga,,10,,,Al-Wahda de Damasco,Teshrin,2,1,,,,,,,RSSSF,syr00,,data entre 24 e 26/11 (a página dá só o intervalo)
+199900-0055,1999/00,Liga,,10,,,Al-Jaish de Damasco,Al-Foutoua,2,2,,,,,,,RSSSF,syr00,,data entre 24 e 26/11 (a página dá só o intervalo)
+199900-0056,1999/00,Liga,,10,,,Al-Shorta de Damasco,Al-Ahli de Damasco,2,1,,,,,,,RSSSF,syr00,,data entre 24 e 26/11 (a página dá só o intervalo)
+199900-0057,1999/00,Liga,,10,,,Al-Karama,Homs Al-Fidaa,2,0,,,,,,,RSSSF,syr00,,data entre 24 e 26/11 (a página dá só o intervalo)
+199900-0058,1999/00,Liga,,10,,,Hottin,Al-Mouhafaza,5,0,,,,,,,RSSSF,syr00,,data entre 24 e 26/11 (a página dá só o intervalo)
+199900-0059,1999/00,Liga,,10,,,Al-Jihad,Al-Horriya,3,0,,,,,,,RSSSF,syr00,,data entre 24 e 26/11 (a página dá só o intervalo)
+199900-0060,1999/00,Liga,,11,,,Al-Ahli de Damasco,Al-Ittihad de Alepo,1,0,,,,,,,RSSSF,syr00,,data entre 2 e 3/12 (a página dá só o intervalo)
+199900-0061,1999/00,Liga,,11,,,Teshrin,Al-Jaish de Damasco,1,0,,,,,,,RSSSF,syr00,,data entre 2 e 3/12 (a página dá só o intervalo)
+199900-0062,1999/00,Liga,,11,,,Al-Foutoua,Hottin,1,0,,,,,,,RSSSF,syr00,,data entre 2 e 3/12 (a página dá só o intervalo)
+199900-0063,1999/00,Liga,,11,,,Al-Horriya,Al-Wahda de Damasco,1,1,,,,,,,RSSSF,syr00,,data entre 2 e 3/12 (a página dá só o intervalo)
+199900-0064,1999/00,Liga,,11,,,Homs Al-Fidaa,Al-Jihad,0,1,,,,,,,RSSSF,syr00,,data entre 2 e 3/12 (a página dá só o intervalo)
+199900-0065,1999/00,Liga,,11,,,Al-Shorta de Damasco,Al-Mouhafaza,2,0,,,,,,,RSSSF,syr00,,data entre 2 e 3/12 (a página dá só o intervalo)
+199900-0066,1999/00,Liga,,12,,,Al-Jaish de Damasco,Al-Horriya,2,1,,,,,,,RSSSF,syr00,,data entre 8 e 9/12 (a página dá só o intervalo)
+199900-0067,1999/00,Liga,,12,,,Al-Shorta de Damasco,Hottin,2,1,,,,,,,RSSSF,syr00,,data entre 8 e 9/12 (a página dá só o intervalo)
+199900-0068,1999/00,Liga,,12,,,Teshrin,Al-Foutoua,1,0,,,,,,,RSSSF,syr00,,data entre 8 e 9/12 (a página dá só o intervalo)
+199900-0069,1999/00,Liga,,12,,,Al-Wahda de Damasco,Homs Al-Fidaa,1,0,,,,,,,RSSSF,syr00,,data entre 8 e 9/12 (a página dá só o intervalo)
+199900-0070,1999/00,Liga,,12,,,Al-Karama,Al-Ahli de Damasco,7,0,,,,,,,RSSSF,syr00,,data entre 8 e 9/12 (a página dá só o intervalo)
+199900-0071,1999/00,Liga,,12,,,Al-Ittihad de Alepo,Al-Mouhafaza,1,0,,,,,,,RSSSF,syr00,,data entre 8 e 9/12 (a página dá só o intervalo)
+199900-0072,1999/00,Liga,,12,,,Al-Jihad,Jabala,1,1,,,,,,,RSSSF,syr00,,data entre 8 e 9/12 (a página dá só o intervalo)
+199900-0073,1999/00,Liga,,13,,,Al-Mouhafaza,Al-Karama,0,1,,,,,,,RSSSF,syr00,,data entre 17 e 18/12 (a página dá só o intervalo)
+199900-0074,1999/00,Liga,,13,,,Hottin,Al-Ittihad de Alepo,2,0,,,,,,,RSSSF,syr00,,data entre 17 e 18/12 (a página dá só o intervalo)
+199900-0075,1999/00,Liga,,13,,,Al-Foutoua,Al-Shorta de Damasco,3,0,,,,,,,RSSSF,syr00,,data entre 17 e 18/12 (a página dá só o intervalo)
+199900-0076,1999/00,Liga,,13,,,Jabala,Al-Wahda de Damasco,0,0,,,,,,,RSSSF,syr00,,data entre 17 e 18/12 (a página dá só o intervalo)
+199900-0077,1999/00,Liga,,13,,,Al-Horriya,Teshrin,0,0,,,,,,,RSSSF,syr00,,data entre 17 e 18/12 (a página dá só o intervalo)
+199900-0078,1999/00,Liga,,13,,,Homs Al-Fidaa,Al-Jaish de Damasco,2,5,,,,,,,RSSSF,syr00,,data entre 17 e 18/12 (a página dá só o intervalo)
+199900-0079,1999/00,Liga,,13,,,Al-Ahli de Damasco,Al-Jihad,1,1,,,,,,,RSSSF,syr00,,data entre 17 e 18/12 (a página dá só o intervalo)
+199900-0080,1999/00,Liga,,14,,,Al-Mouhafaza,Al-Jihad,0,7,,,,,,,RSSSF,syr00,,data entre 29 e 31/12 (a página dá só o intervalo)
+199900-0081,1999/00,Liga,,14,,,Al-Shorta de Damasco,Al-Ittihad de Alepo,1,1,,,,,,,RSSSF,syr00,,data entre 29 e 31/12 (a página dá só o intervalo)
+199900-0082,1999/00,Liga,,14,,,Homs Al-Fidaa,Teshrin,2,1,,,,,,,RSSSF,syr00,,data entre 29 e 31/12 (a página dá só o intervalo)
+199900-0083,1999/00,Liga,,14,,,Jabala,Al-Jaish de Damasco,2,0,,,,,,,RSSSF,syr00,,data entre 29 e 31/12 (a página dá só o intervalo)
+199900-0084,1999/00,Liga,,14,,,Hottin,Al-Karama,1,0,,,,,,,RSSSF,syr00,,data entre 29 e 31/12 (a página dá só o intervalo)
+199900-0085,1999/00,Liga,,14,,,Al-Wahda de Damasco,Al-Ahli de Damasco,1,1,,,,,,,RSSSF,syr00,,data entre 29 e 31/12 (a página dá só o intervalo)
+199900-0086,1999/00,Liga,,14,,,Al-Horriya,Al-Foutoua,1,5,,,,,,,RSSSF,syr00,,data entre 29 e 31/12 (a página dá só o intervalo)
+199900-0087,1999/00,Liga,,16,,,Al-Shorta de Damasco,Al-Jihad,0,2,,,,,,,RSSSF,syr00,,data entre 10 e 12/01 (a página dá só o intervalo)
+199900-0088,1999/00,Liga,,16,,,Hottin,Al-Wahda de Damasco,0,0,,,,,,,RSSSF,syr00,,data entre 10 e 12/01 (a página dá só o intervalo)
+199900-0089,1999/00,Liga,,16,,,Al-Mouhafaza,Al-Jaish de Damasco,0,2,,,,,,,RSSSF,syr00,,data entre 10 e 12/01 (a página dá só o intervalo)
+199900-0090,1999/00,Liga,,16,,,Homs Al-Fidaa,Al-Foutoua,1,0,,,,,,,RSSSF,syr00,,data entre 10 e 12/01 (a página dá só o intervalo)
+199900-0091,1999/00,Liga,,16,,,Jabala,Al-Horriya,1,0,,,,,,,RSSSF,syr00,,data entre 10 e 12/01 (a página dá só o intervalo)
+199900-0092,1999/00,Liga,,16,,,Al-Ittihad de Alepo,Al-Karama,1,0,,,,,,,RSSSF,syr00,,data entre 10 e 12/01 (a página dá só o intervalo)
+199900-0093,1999/00,Liga,,16,,,Al-Ahli de Damasco,Teshrin,3,1,,,,,,,RSSSF,syr00,,data entre 10 e 12/01 (a página dá só o intervalo)
+199900-0094,1999/00,Liga,,17,,,Al-Wahda de Damasco,Al-Shorta de Damasco,2,0,,,,,,,RSSSF,syr00,,data entre 13 e 14/01 (a página dá só o intervalo)
+199900-0095,1999/00,Liga,,17,,,Al-Jaish de Damasco,Hottin,1,2,,,,,,,RSSSF,syr00,,data entre 13 e 14/01 (a página dá só o intervalo)
+199900-0096,1999/00,Liga,,17,,,Homs Al-Fidaa,Jabala,0,1,,,,,,,RSSSF,syr00,,data entre 13 e 14/01 (a página dá só o intervalo)
+199900-0097,1999/00,Liga,,17,,,Teshrin,Al-Mouhafaza,3,1,,,,,,,RSSSF,syr00,,data entre 13 e 14/01 (a página dá só o intervalo)
+199900-0098,1999/00,Liga,,17,,,Al-Horriya,Al-Ahli de Damasco,4,3,,,,,,,RSSSF,syr00,,data entre 13 e 14/01 (a página dá só o intervalo)
+199900-0099,1999/00,Liga,,17,,,Al-Foutoua,Al-Karama,0,1,,,,,,,RSSSF,syr00,,data entre 13 e 14/01 (a página dá só o intervalo)
+199900-0100,1999/00,Liga,,17,,,Al-Jihad,Al-Ittihad de Alepo,2,2,,,,,,,RSSSF,syr00,,data entre 13 e 14/01 (a página dá só o intervalo)
+199900-0101,1999/00,Liga,,20,,,Al-Ahli de Damasco,Al-Foutoua,2,1,,,,,,,RSSSF,syr00,,data entre 10 e 11/02 (a página dá só o intervalo)
+199900-0102,1999/00,Liga,,20,,,Al-Mouhafaza,Jabala,0,2,,,,,,,RSSSF,syr00,,data entre 10 e 11/02 (a página dá só o intervalo)
+199900-0103,1999/00,Liga,,20,,,Hottin,Homs Al-Fidaa,5,1,,,,,,,RSSSF,syr00,,data entre 10 e 11/02 (a página dá só o intervalo)
+199900-0104,1999/00,Liga,,20,,,Al-Jihad,Al-Wahda de Damasco,0,0,,,,,,,RSSSF,syr00,,data entre 10 e 11/02 (a página dá só o intervalo)
+199900-0105,1999/00,Liga,,20,,,Al-Ittihad de Alepo,Teshrin,1,1,,,,,,,RSSSF,syr00,,data entre 10 e 11/02 (a página dá só o intervalo)
+199900-0106,1999/00,Liga,,20,,,Al-Shorta de Damasco,Al-Horriya,0,0,,,,,,,RSSSF,syr00,,data entre 10 e 11/02 (a página dá só o intervalo)
+199900-0107,1999/00,Liga,,20,,,Al-Karama,Al-Jaish de Damasco,1,5,,,,,,,RSSSF,syr00,,data entre 10 e 11/02 (a página dá só o intervalo)
+199900-0108,1999/00,Liga,,21,,,Al-Mouhafaza,Al-Ahli de Damasco,0,2,,,,,,,RSSSF,syr00,,data entre 16 e 18/02 (a página dá só o intervalo)
+199900-0109,1999/00,Liga,,21,,,Al-Wahda de Damasco,Al-Foutoua,1,0,,,,,,,RSSSF,syr00,,data entre 16 e 18/02 (a página dá só o intervalo)
+199900-0110,1999/00,Liga,,21,,,Homs Al-Fidaa,Al-Shorta de Damasco,0,0,,,,,,,RSSSF,syr00,,data entre 16 e 18/02 (a página dá só o intervalo)
+199900-0111,1999/00,Liga,,21,,,Jabala,Hottin,1,1,,,,,,,RSSSF,syr00,,data entre 16 e 18/02 (a página dá só o intervalo)
+199900-0112,1999/00,Liga,,21,,,Teshrin,Al-Karama,2,1,,,,,,,RSSSF,syr00,,data entre 16 e 18/02 (a página dá só o intervalo)
+199900-0113,1999/00,Liga,,21,,,Al-Horriya,Al-Ittihad de Alepo,0,0,,,,,,,RSSSF,syr00,,data entre 16 e 18/02 (a página dá só o intervalo)
+199900-0114,1999/00,Liga,,21,,,Al-Jaish de Damasco,Al-Jihad,3,1,,,,,,,RSSSF,syr00,,data entre 16 e 18/02 (a página dá só o intervalo)
+199900-0115,1999/00,Liga,,22,,,Al-Ittihad de Alepo,Homs Al-Fidaa,3,4,,,,,,,RSSSF,syr00,,data entre 21 e 22/02 (a página dá só o intervalo)
+199900-0116,1999/00,Liga,,22,,,Al-Karama,Al-Horriya,1,0,,,,,,,RSSSF,syr00,,data entre 21 e 22/02 (a página dá só o intervalo)
+199900-0117,1999/00,Liga,,22,,,Al-Foutoua,Al-Mouhafaza,0,0,,,,,,,RSSSF,syr00,,data entre 21 e 22/02 (a página dá só o intervalo)
+199900-0118,1999/00,Liga,,22,,,Al-Jihad,Teshrin,0,1,,,,,,,RSSSF,syr00,,data entre 21 e 22/02 (a página dá só o intervalo)
+199900-0119,1999/00,Liga,,22,,,Al-Jaish de Damasco,Al-Wahda de Damasco,1,1,,,,,,,RSSSF,syr00,,data entre 21 e 22/02 (a página dá só o intervalo)
+199900-0120,1999/00,Liga,,22,,,Hottin,Al-Ahli de Damasco,5,1,,,,,,,RSSSF,syr00,,data entre 21 e 22/02 (a página dá só o intervalo)
+199900-0121,1999/00,Liga,,22,,,Al-Shorta de Damasco,Jabala,2,3,,,,,,,RSSSF,syr00,,data entre 21 e 22/02 (a página dá só o intervalo)
+199900-0122,1999/00,Liga,,23,,,Al-Mouhafaza,Hottin,2,4,,,,,,,RSSSF,syr00,,data entre 24 e 25/02 (a página dá só o intervalo)
+199900-0123,1999/00,Liga,,23,,,Teshrin,Al-Wahda de Damasco,2,1,,,,,,,RSSSF,syr00,,data entre 24 e 25/02 (a página dá só o intervalo)
+199900-0124,1999/00,Liga,,23,,,Al-Foutoua,Al-Jaish de Damasco,1,2,,,,,,,RSSSF,syr00,,data entre 24 e 25/02 (a página dá só o intervalo)
+199900-0125,1999/00,Liga,,23,,,Al-Ahli de Damasco,Al-Shorta de Damasco,1,1,,,,,,,RSSSF,syr00,,data entre 24 e 25/02 (a página dá só o intervalo)
+199900-0126,1999/00,Liga,,23,,,Homs Al-Fidaa,Al-Karama,1,1,,,,,,,RSSSF,syr00,,data entre 24 e 25/02 (a página dá só o intervalo)
+199900-0127,1999/00,Liga,,23,,,Al-Horriya,Al-Jihad,2,0,,,,,,,RSSSF,syr00,,data entre 24 e 25/02 (a página dá só o intervalo)
+199900-0128,1999/00,Liga,,23,,,Jabala,Al-Ittihad de Alepo,1,0,,,,,,,RSSSF,syr00,,data entre 24 e 25/02 (a página dá só o intervalo)
+199900-0129,1999/00,Liga,,24,,,Al-Mouhafaza,Al-Shorta de Damasco,2,4,,,,,,,RSSSF,syr00,,data entre 1 e 3/03 (a página dá só o intervalo)
+199900-0130,1999/00,Liga,,24,,,Al-Wahda de Damasco,Al-Horriya,2,1,,,,,,,RSSSF,syr00,,data entre 1 e 3/03 (a página dá só o intervalo)
+199900-0131,1999/00,Liga,,24,,,Al-Ittihad de Alepo,Al-Ahli de Damasco,2,1,,,,,,,RSSSF,syr00,,data entre 1 e 3/03 (a página dá só o intervalo)
+199900-0132,1999/00,Liga,,24,,,Al-Jihad,Homs Al-Fidaa,4,3,,,,,,,RSSSF,syr00,,data entre 1 e 3/03 (a página dá só o intervalo)
+199900-0133,1999/00,Liga,,24,,,Hottin,Al-Foutoua,1,1,,,,,,,RSSSF,syr00,,data entre 1 e 3/03 (a página dá só o intervalo)
+199900-0134,1999/00,Liga,,24,,,Al-Karama,Jabala,0,2,,,,,,,RSSSF,syr00,,data entre 1 e 3/03 (a página dá só o intervalo)
+199900-0135,1999/00,Liga,,24,,,Al-Jaish de Damasco,Teshrin,2,2,,,,,,,RSSSF,syr00,,data entre 1 e 3/03 (a página dá só o intervalo)
+199900-0136,1999/00,Liga,,25,,,Al-Horriya,Al-Jaish de Damasco,1,1,,,,,,,RSSSF,syr00,,data entre 9 e 10/03 (a página dá só o intervalo)
+199900-0137,1999/00,Liga,,25,,,Hottin,Al-Shorta de Damasco,1,0,,,,,,,RSSSF,syr00,,data entre 9 e 10/03 (a página dá só o intervalo)
+199900-0138,1999/00,Liga,,25,,,Al-Foutoua,Teshrin,3,2,,,,,,,RSSSF,syr00,,data entre 9 e 10/03 (a página dá só o intervalo)
+199900-0139,1999/00,Liga,,25,,,Homs Al-Fidaa,Al-Wahda de Damasco,6,4,,,,,,,RSSSF,syr00,,data entre 9 e 10/03 (a página dá só o intervalo)
+199900-0140,1999/00,Liga,,25,,,Al-Ahli de Damasco,Al-Karama,2,0,,,,,,,RSSSF,syr00,,data entre 9 e 10/03 (a página dá só o intervalo)
+199900-0141,1999/00,Liga,,25,,,Al-Mouhafaza,Al-Ittihad de Alepo,0,4,,,,,,,RSSSF,syr00,,data entre 9 e 10/03 (a página dá só o intervalo)
+199900-0142,1999/00,Liga,,25,,,Jabala,Al-Jihad,1,0,,,,,,,RSSSF,syr00,,data entre 9 e 10/03 (a página dá só o intervalo)
 199900-0143,1999/00,Liga,,1,1999-09-24,,Al-Wahda de Damasco,Al-Ahli de Damasco,1,0,,,,,,,RSSSF,syr00,,
 199900-0144,1999/00,Liga,,1,1999-09-24,,Teshrin,Homs Al-Fidaa,1,2,,,,,,,RSSSF,syr00,,
 199900-0145,1999/00,Liga,,1,1999-09-24,,Al-Jihad,Al-Mouhafaza,2,0,,,,,,,RSSSF,syr00,,
@@ -4001,7 +4001,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0081,2013,Primeira fase,Grupo 2,7,2013-03-18,,Al-Ahli de Damasco,Al-Karama,1,0,,,,,,,RSSSF,syr2013,,
 2013-0082,2013,Primeira fase,Grupo 2,7,2013-03-18,,Umayya,Al-Taliya,1,1,,,,,,,RSSSF,syr2013,,
 2013-0083,2013,Primeira fase,Grupo 2,1,2013-03-20,,Umayya,Al-Ittihad de Alepo,0,2,,,,,,,RSSSF,syr2013,,
-2013-0084,2013,Primeira fase,Grupo 2,4,2013-03-20,,Musfat Baniyas,Umayya,2,0,,,,,,,RSSSF,syr2013,,
+2013-0084,2013,Primeira fase,Grupo 2,4,2013-03-11,,Musfat Baniyas,Umayya,2,0,,,,,,,RSSSF,syr2013,,suspenso em 11/03/2013 e completado em 20/03/2013
 2013-0085,2013,Primeira fase,Grupo 2,8,2013-04-14,,Al-Jaish de Damasco,Al-Taliya,1,1,,,,,,,RSSSF,syr2013,,
 2013-0086,2013,Primeira fase,Grupo 2,8,2013-04-14,,Al-Karama,Teshrin,0,2,,,,,,,RSSSF,syr2013,,
 2013-0087,2013,Primeira fase,Grupo 2,8,2013-04-14,,Musfat Baniyas,Al-Ahli de Damasco,0,0,,,,,,,RSSSF,syr2013,,

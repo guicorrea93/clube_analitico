@@ -64,6 +64,17 @@ quadrangular final; em 2011/12 a ordem das fases (`parte2.ORDEM_FINAL`). Pontos 
 o publicado pela RSSSF (`explicacoes.ARTILHEIRO_RSSSF`, 11 temporadas) ou a soma dos gols com autor quando ao menos 95%
 dos gols têm autor (2004/05).
 
+**Regras comuns da Ásia (recado da revisão de 30/12/2026):** classificação das temporadas em fases (D-263, D-247,
+D-268): a fase alcançada primeiro; entre os eliminados na mesma fase, pelos pontos dela, depois o saldo e os gols pró,
+por jogo quando vêm de grupos de tamanhos diferentes (1979/80, 7 e 8 clubes; 2015/16, 9 e 10) e crus quando os grupos
+têm o mesmo tamanho (2013, 2014, 2014/15); a posição no grupo não vem antes dos pontos. 2011/12 fica pela numeração da
+página (`parte2.ORDEM_FINAL`). Datas: a rodada só com o intervalo dos dias (1996/97 a 1999/00) fica sem data, com "data
+entre 13 e 14/02 (a página dá só o intervalo)" (D-228; nenhuma outra fonte tem esses anos); os 7 jogos da rodada 17 de
+1998/99 ("[Feb 31-Mar 2]", um dia que não existe) ficam sem data e sem a nota; o jogo abandonado e completado depois do
+minuto em que parou (2013, Musfat Baniyas x Umayya) é um jogo só, com a data do início e "suspenso em 11/03/2013 e
+completado em 20/03/2013" (D-259); o "[remaining time or replay]" de 2008/09 (Al-Foutoua x Umayya) fica como estava (a
+página não diz se foi completado ou jogado de novo).
+
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 
@@ -189,7 +200,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - quadrangular final: a RSSSF dá 8 pontos ao Al-Horriya com 2 vitórias, 2 empates e 2 derrotas (seriam 6; os jogos da tabela de confrontos fecham as vitórias, os empates e os gols); fica o número da RSSSF, sem explicação (a ordem não muda).
 - Al-Horriya: +2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: cada fase, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 1981/82
 
@@ -299,7 +310,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Al-Foutoua: -1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Al-Jihad: -8 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Al-Shorta de Alepo: -2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: os 4 primeiros pela tabela acumulada do quadrangular final, depois a fase regular, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: os 4 primeiros pela tabela acumulada do quadrangular final, depois a fase regular, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Artilheiro: Momen Khalaf (Al-Foutoua), 16.
 
 ### 1996/97
@@ -424,14 +435,14 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Formato: primeira fase em dois grupos (7 e 8 clubes; só as tabelas), o jogo pelo 4º lugar de cada grupo, a fase do título (6 clubes; 2 desistiram) e a fase do rebaixamento (7 clubes), só com as tabelas.
 - Jogos: RSSSF.
 - o Umayya desistiu depois de um jogo (anulado), e o Al-Karama e o Al-Wathba desistiram da fase do título; o Hottin, o Al-Nawair e o Teshrin caíram na tabela, mas ficaram na 1ª divisão de 2013, porque o Al-Foutoua e o Al-Horriya não entraram por causa da guerra (RSSSF).
-- classificação: a fase do título, os dois que desistiram dela e a fase do rebaixamento (ORDEM_FINAL), da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: a fase do título, os dois que desistiram dela e a fase do rebaixamento (ORDEM_FINAL); os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 2013
 
 - Formato: primeira fase em dois grupos de 8 em Damasco e a fase final dos 2 primeiros de cada grupo, em turno único.
 - Jogos: RSSSF.
 - todos os jogos em Damasco ("all matches in Damascus"): o mando da lista da RSSSF é só o da ordem dos clubes (22 pares com o mesmo clube na frente nos dois jogos); o jogo Musfat Baniyas x Umayya da 4ª rodada, abandonado aos 80 minutos com 0-0, foi completado em 20/03/2013 ("remaining 10'", 2-0), o mesmo dia do Umayya x Al-Ittihad adiado da 1ª rodada.
-- classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: cada fase, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 2014
 
@@ -444,7 +455,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Al-Shorta de Damasco: +2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Musfat Baniyas: +3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Homs Al-Fidaa: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: campeão e vice pelo desempate do título, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: campeão e vice pelo desempate do título, depois cada fase, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 2014/15
 
@@ -457,7 +468,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Al-Ahli de Damasco: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Musfat Baniyas: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Al-Mouhafaza: +2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: cada fase, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 2015/16
 
@@ -469,7 +480,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Al-Karama: +2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Al-Shorta de Damasco: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Al-Mouhafaza: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: cada fase, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata).
 
 ### 2016/17
 
@@ -549,7 +560,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Al-Karama: +4 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Hottin: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Al-Wahda de Damasco: +2 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: cada fase, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata).
 - ogol: 65 placares iguais, 0 diferentes.
 - Wikipédia: 64 placares iguais, 0 diferentes.
 
