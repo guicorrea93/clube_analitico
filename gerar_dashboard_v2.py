@@ -901,7 +901,7 @@ def edicoes_detalhe(con: sqlite3.Connection, edp: list[dict], part: dict, cjv: d
         nof = nome_of.get(eds[i][0])   # nome oficial da época ("Premier League", "First Division"), quando não tem o ano no meio (EN-015)
         nof = next((curto for ini, curto in epoca_curta if nof and nof.startswith(ini)), nof)
         saida.append({"id": chave, "ano": edp[i]["ano"], "t": edp[i]["t"], "nome": nof if nof and not any(ch.isdigit() for ch in nof) else comp, "mata": tipo == "mata" or tipo_comp == "copa",
-                      "pv": pv, "nota": notas(con).get(chave, "") or nao_oficial.get(i) or ("" if sem_tit.get(i) is None else "Sem campeão: " + sem_tit[i] + ".") or sem_vice.get(i, "") or obs_ed.get(i, ""), "est": estreia.get(i, 0), "j": len(js) + len(xj),
+                      "pv": pv, "nota": notas(con).get(chave, "") or nao_oficial.get(i) or ("" if sem_tit.get(i) is None else nota_sem_campeao(sem_tit[i])) or sem_vice.get(i, "") or obs_ed.get(i, ""), "est": estreia.get(i, 0), "j": len(js) + len(xj),
                       "g": sum(x[4] + x[5] for x in js + xj), "gol": goleada.get(i, (None, None))[1], "tab": tab,
                       "grupos": grupos, "disputa": disputa, "jogos": [[g, ci[m], ci[vv], a, b, sg] + ([pen[(i, o)]] if (i, o) in pen else []) for o, g, m, vv, a, b, sg in js],
                       **({"dn": dn} if (dn := {n: data_entre[o[3]] for n, (o, *_) in enumerate(js) if o[3] in data_entre}) else {}),   # D-255
@@ -1145,7 +1145,7 @@ FATO_DA_LINHA = re.compile(r"exclu[íi]d|retirou|retirad|desist|fundiu|anulad|li
                            r"perdeu \d+ ponto|reeleit|expuls|abandon|desfiliad|suspens|n[ãa]o compareceu|w\.o\.", re.I)
 COLETA_NA_LINHA = re.compile(r"^(parou em|alcançou|campanha n|soma d|tabela somada|os jogos da matriz|fase nacional entre|play-off europeu: pontos|"
                              r"só na classificação|sem classificação|não há classificação|números d)|pacote", re.I)   # anotação da coleta, não fato
-ID_DA_REVISAO = re.compile(r"\bD-\d+\b|\b[A-Z][A-Z0-9]+-\d{3}\b|\b[Aa]chado\b|revis[ãa]o d[ae] \d|(?i:decis[ãa]o do guilherme)")
+ID_DA_REVISAO = re.compile(r"\bD-\d+\b|\b[A-Z][A-Z0-9]+-\d{3}\b|\b[Aa]chado\b|revis[ãa]o d[ae] \d|(?i:decis[ãa]o do guilherme)|\b[a-z_]+\.[A-Z][A-Z_]{2,}\b")   # o último: código da coleta ("explicacoes.CORRIGE")
 
 
 def _partes(x: str) -> list[str]:
@@ -1213,6 +1213,13 @@ def sem_ids(x: str | None) -> str | None:
     return texto + ponto if texto else ""
 
 
+def nota_sem_campeao(obs: str) -> str:
+    """"Sem campeão: ..." (D-31), sem repetir o "edição sem campeão" com que a observação do pacote às vezes começa
+    (nzl-1 2021: "Sem campeão: edição sem campeão: fase nacional cancelada")."""
+    t = re.sub(r"(?i)^\s*(edi[çc][ãa]o\s+)?sem\s+campe[ãa]o\s*[:;,.]\s*", "", obs).strip().rstrip(".")
+    return "Sem campeão: " + (t or "título não atribuído") + "."
+
+
 def nota_nao_oficial(obs: str | None) -> str:
     """Aviso da edição não oficial (D-10): a observação do pacote já começa por "edição não oficial: ..."."""
     t = (sem_ids((obs or "").strip()) or "").rstrip(".")   # só sem os ids da revisão: as fontes são o fato aqui (RC5-094, RC5-379)
@@ -1246,7 +1253,7 @@ def campeoes(con: sqlite3.Connection) -> list[dict]:
         "SELECT edicao_nacional_id, edicao_id, temporada_id, competicao_nome, temporada, tem_campeao, observacao, co_campeao, oficial, "
         "campeao_oficial, vice_oficial FROM dim_edicao_nacional ORDER BY temporada_id, edicao_nacional_id"):   # a ordem de participacoes()
         e = {"ano": ano, "t": temporada_texto(temporada), "comp": rotulo_ed(con, comp), "campeao": None,
-             "nota": notas(con).get(chave, "") or ("" if tem_campeao else "Sem campeão: " + (obs or "título não atribuído") + ".")}
+             "nota": notas(con).get(chave, "") or ("" if tem_campeao else nota_sem_campeao(obs or "título não atribuído"))}
         edicoes.append(e)
         if not oficial:   # edição não oficial (D-10): fica fora do Pódio, da Corrida e das contagens de títulos
             e.update({"nof": 1, "nota": nota_nao_oficial(obs)})

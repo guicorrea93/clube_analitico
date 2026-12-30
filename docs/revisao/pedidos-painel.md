@@ -1456,3 +1456,25 @@ bra-copa-do-brasil. Todas "-> OK".
 - **Fora:** todo o Brasil (espera a reconferência de 627db01fc, 17483fc10 e 8e11eb4a8), chn-1, ncl-2 e a Europa nova.
 - **Teste:** testar_telas com 881 telas, 0 erro (todas as abas das 27 que mudaram ou entraram e duas telas de cada uma
   das outras 184).
+
+## Agente 1 (30/12/2026): nzl-1 pelo 11475f125 (10º e 12º recados da revisão de 30/12)
+
+- A América do Sul pelo d7c683376 (parte 1) já estava no ar em 970b6678.
+- **nzl-1 pelo 11475f125** (o mesmo commit do main): "-> OK".
+  - 57 edições (eram 56) e 8.079 jogos (eram 7.849: +230), nenhum clube novo.
+  - Os 4 clubes casam com o cadastro que já existia, pelos mesmos ids: Northern Rovers 9003, Otago University 6038,
+    Wainuiomata 6161 e Wairarapa United 6164.
+  - As outras 56 edições estão iguais.
+- **2021 (D-304, RC5-545):** sem campeão e sem vice no banco. Na tela, nenhum pódio, como as outras edições sem campeão
+  (D-31).
+  - O Wellington Olympic é o 1º da classificação, mas não vira campeão. Os pódios dele seguem os de antes (2022, 2023,
+    2025 e 2026).
+  - **Dois ajustes no gerador**, pela nota dessa edição:
+    - a nota "Sem campeão" não repete mais o "edição sem campeão" com que a observação começa (`nota_sem_campeao`, nos
+      dois lugares que montam essa nota). Fica "Sem campeão: fase nacional cancelada; só a fase regional...";
+    - referência a código da coleta ("(explicacoes.CORRIGE)") entra no filtro dos ids (ID_DA_REVISAO) e sai da tela.
+  - Nas outras 210, nenhuma nota mudou.
+- nzl-2 e nzl-copa mudaram só pelo "de onde veio/para onde foi" e pelas curiosidades, que olham a nzl-1.
+- **Fora:** todo o Brasil (RC5-517 a 519), chn-1, ncl-2 e a Europa nova.
+- **Teste:** testar_telas com 477 telas, 0 erro (todas as abas das 3, a nzl-1 2021 e duas telas de cada uma das outras
+  208).
