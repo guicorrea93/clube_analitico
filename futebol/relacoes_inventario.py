@@ -1295,7 +1295,7 @@ SLUGS.setdefault("ARG", {})[("", "Copa de la Superliga")] = "arg-copa-superliga"
 SLUGS.setdefault("BOL", {})[("", "Copa Bolivia")] = "bol-copa-liga"
 SLUGS.setdefault("BOL", {})[("", "Torneo Play Off de la Liga")] = "bol-torneo-play-off"
 
-# D-274: a copa nacional da camada 3, por país: (uf, nome) da linha; sem entrada, o país fica sem copa na camada 3
+# D-274: a copa nacional da camada 4, por país: (uf, nome) da linha; sem entrada, o país fica sem copa na camada 4
 COPA_PRINCIPAL = {
     "ENG": ("", "FA Cup"),
     "ITA": ("", "Coppa Italia"),
@@ -2501,3 +2501,101 @@ ORDEM_MUNDO = [
 
 # INVR-018: a fase nacional do Nepal espera o Guilherme dizer se é parte do nep-1
 MARCAS.setdefault("NEP", {})[("", "ANFA National League")] = "aguarda decisão"
+
+# 2ª reconferência do inventário (30/12/2026): partes novas e trocadas (D-301, D-303, RC5-525, RC5-526, RC5-529 a RC5-531)
+REVISAO2_PARTES = {
+    "BOL": [
+    ("L", "Primera A de la Asociación de Fútbol de La Paz (1950-1953)", "División Profesional del Fútbol Boliviano",
+     "Torneo Profesional da AFLP de 1950 a 1953, o campeonato boliviano da época. No pacote bol-1, já são as edições "
+     "(Campeonato de La Paz 1950 a 1953). Os anos de 1914 a 1949 e de 1954 em diante são linhas próprias.", True, ""),
+    ],
+    "DEN": [
+    ("", "Provinsmesterskabsturneringen", "Landsfodboldturneringen",
+     "Fase provincial do campeonato dinamarquês de 1913 a 1927: o vencedor ia à final contra o campeão de Copenhague."
+     " Já no pacote den-1 (fase Torneio provincial). As edições de 1928 a 1931, torneio à parte e sem vaga, ficam na"
+     " linha Provinsmesterskabsturneringen (1928-1931).", True),
+    ],
+    "COL": [
+    ("", "Torneo Nacional de Reservas (2002)", "Categoría Primera B",
+     "A edição de 2002, jogada junto com a Primera B. No pacote col-2, já estão os jogos; as outras edições ficam na "
+     "linha Torneo Nacional de Reservas.", True),
+    ],
+    "VEN": [
+    ("", "Segunda División amateur de Venezuela", "Segunda División de Venezuela",
+     "2º nível da era amadora em 1939 (clubes de Caracas, com acesso à Primera). O pacote ven-2 tem a de 1944 e não a"
+     " de 1939: ajuste do ven-2, não competição nova.", False),
+    ("", "Torneo Aspirantes de Venezuela", "Tercera División de Venezuela",
+     "Torneio amador de acesso, 3º nível de 1990/91 a 1995/96. O pacote ven-3 tem de 1999/00 a 2005/06 (linha "
+     "Torneo Aspirantes de Venezuela (1999-2005)) e não estes anos: ajuste do ven-3, não competição nova.", False),
+    ],
+    "PER": [
+    ("", "División Intermedia", "Liga 2",
+     "2º nível em 1986 e 1987, com a Segunda División (a RSSSF dá dois campeões da Segunda nesses anos). O pacote "
+     "per-2 tem 1986 e 1987 sem a Intermedia: ajuste do per-2, não competição nova.", False),
+    ("LMA", "Liga Mayor de Fútbol de Lima (1976-1982)", "Liga 2",
+     "2ª divisão de fato de 1976 a 1982, quando não havia Segunda División (1983-1986 na linha própria). O pacote "
+     "per-2 (2º nível de cada época) não tem esses anos: ajuste do per-2, não competição nova, decidido em "
+     "30/12/2026 (D-303).", False, ""),
+    ],
+    "CHI": [
+    ("", "Torneo de Apertura de la Primera B de Chile", "Primera B de Chile",
+     "Turno ou título interno (Primera B de Chile, 2008-2014). No pacote chi-2, já está como fase (Apertura e "
+     "Clausura de 2008 e 2009, Apertura de 2011).", True),
+    ("", "Torneo de Clausura de la Primera B de Chile", "Primera B de Chile",
+     "Turno ou título interno (Primera B de Chile, 2008-2014). No pacote chi-2, já está como fase (Apertura e "
+     "Clausura de 2008 e 2009).", True),
+    ],
+    "ECU": [
+    ("", "Primera Etapa", "Serie A",
+     "Turno ou título interno (Serie A); não é campeonato à parte. No pacote ecu-1, já está na fase 'Primeira fase' "
+     "(as duas etapas).", True),
+    ("", "Segunda Etapa", "Serie A",
+     "Turno ou título interno (Serie A); não é campeonato à parte. No pacote ecu-1, já está na fase 'Primeira fase' "
+     "(as duas etapas).", True),
+    ],
+    "NCL": [
+    ("ILE", "Championnat des Îles", "Super Ligue",
+     "Fase classificatória das ilhas para o título de 2001 a 2011 (fase nacional até 2001, playoff com o campeão "
+     "da Grande Terre de 2002 a 2011), como a Division d'Honneur de Grande Terre. O pacote ncl-1 não tem esses "
+     "jogos: fora, decidido em 30/12/2026 (D-305), como fase classificatória de ilha não coletada (como Bahamas e "
+     "Ilhas Virgens Americanas).", False, ""),
+    ],
+}
+for _pais, _novas in REVISAO2_PARTES.items():
+    _atuais = PARTES.setdefault(_pais, [])
+    for _nova in _novas:
+        _atuais[:] = [_p for _p in _atuais if (_p[0], _p[1]) != (_nova[0], _nova[1])] + [_nova]
+for _t in ("Torneo de Apertura de la Primera B de Chile", "Torneo de Clausura de la Primera B de Chile"):
+    PAI_DO_TURNO["CHI"].pop(("", _t), None)
+
+# RC5-553: a Top 4 do Lesoto é dos 4 primeiros da liga, não copa aberta: o país fica sem copa na camada 4
+COPA_PRINCIPAL.pop("LES", None)
+# D-300: as copas sub-regionais da própria CONCACAF são continentais oficiais (camada 1 ativas, 2 extintas)
+for _n in ("Copa Centroamericana de Concacaf", "CONCACAF Caribbean Cup", "Caribbean Club Shield"):
+    INTERNACIONAL["CONCACAF"][_n] = "continental"
+# D-302: a ANFA National League é competição própria, sem a marca
+MARCAS["NEP"].pop(("", "ANFA National League"), None)
+MARCAS["PER"].pop(("LMA", "Liga Mayor de Fútbol de Lima"), None)
+
+# D-297: o MUNDO em passos: 1 (camada 1) os mundiais; 3 (camada 2) as outras intercontinentais oficiais; 4 (camada 6) as menores.
+# A ordem dentro de cada passo é a de ORDEM_MUNDO.
+ORDEM_MUNDO = [
+    "Copa Mundial de Clubes de la FIFA", "Copa Intercontinental", "Copa Intercontinental de la FIFA",
+    "Copa Rio", "Torneio Octogonal Rivadávia Corrêa Meyer", "Copa Interamericana", "Afro-Asian Club Championship",
+    "Copa Suruga Bank", "Supercopa de Campeones Intercontinentales", "Copa Iberoamericana", "UEFA–CONMEBOL Club Challenge",
+    "Arab Club Champions Cup", "Arab Cup Winners' Cup", "Arab Super Cup", "Coupe des clubs champions de l'Outre-Mer",
+    "Copa Pre-Libertadores", "Copa Gran Almirante Pedro Luis Brion",
+]
+PASSO_MUNDO = {**{n: 1 for n in ORDEM_MUNDO[:3]}, **{n: 2 for n in ORDEM_MUNDO[3:11]}, **{n: 6 for n in ORDEM_MUNDO[11:]}}
+
+# D-298: a copa principal de cada época (antecessora sem unificação da copa da camada 4), na camada logo depois da 7
+COPA_EPOCA = {
+    "ZAM": [("", "Independence Cup")], "SWZ": [("", "Swazi Cup")], "BEN": [("", "Coupe de l'Indépendance")],
+    "TAN": [("", "Nyerere Cup")], "MWI": [("", "Kamuzu Cup")], "BDI": [("", "Coupe du Burundi")],
+    "KSA": [("", "Crown Prince Cup")],
+    "SGP": [("", "Singapore Amateur Football Association Challenge Cup"), ("", "FAS President's Cup")],
+    "MLT": [("", "Cousis Shield")], "MEX": [("", "Copa Tower"), ("", "Copa Eliminatoria")],
+}
+
+# camada dada à mão (pais -> (uf, nome) -> camada); D-302: a ANFA National League com os outros torneios nacionais ativos
+CAMADA_A_MAO = {"NEP": {("", "ANFA National League"): 10}}

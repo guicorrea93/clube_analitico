@@ -16,7 +16,9 @@ o que o Clube Analítico já tem e o que falta, e em que ordem buscar.
 - **Fora do escopo:**
   - feminino, base (sub-23 para baixo), futsal e praia;
   - competições de **seleções nacionais** (Copa do Mundo, Copa América, Eurocopa...);
-  - **amistosos e torneios de convite** (pré-temporada, quadrangulares, troféus de verão);
+  - **amistosos e torneios de convite** (pré-temporada, quadrangulares, troféus de verão). **Exceção** (D-278,
+    30/12/2026): a copa oficial da liga ou da federação, com clubes por direito, fica mesmo jogada na pré-temporada (a
+    Euro Cup de Malta, a Legends Cup de Névis); a regra completa está na seção 4 do `GUIA-PARA-COLETA.md`;
   - **campeonatos amadores** (decisão do Guilherme, 23/12/2026).
 
   Os campeonatos da **era amadora** que eram o principal do país ou do estado (antes do profissionalismo) **entram**:
@@ -46,8 +48,9 @@ Uma etapa grande (Europa, sobretudo) pode ser quebrada em blocos de países. Cad
 Sem um corte, o mundo não acaba. A regra:
 
 1. **Pirâmide nacional:** todas as divisões organizadas em nível nacional. Abaixo delas, as ligas regionais da pirâmide
-   **até o 5º nível**, no máximo. Do 6º nível para baixo fica de fora; anote numa linha da observação da última divisão
-   listada até onde a pirâmide vai.
+   **até o 5º nível**, no máximo. Do 6º nível para baixo fica de fora, salvo o nível histórico (a liga que foi o 5º nível
+   ou mais alto em alguma época: seção 6 do guia); anote numa linha da observação da última divisão listada até onde a
+   pirâmide vai.
 2. **Copas e supercopas nacionais:** todas as da federação ou da liga (copa nacional, copa da liga, supercopa, copas de
    federação extintas).
 3. **Estaduais e equivalentes:** o campeonato de uma subdivisão do país (estado, província, departamento, região,
@@ -63,7 +66,8 @@ Sem um corte, o mundo não acaba. A regra:
    bloco 1 da Europa, 23/12/2026).
 4. **Ligas de cidade** (escopo `local`): só se foram o campeonato de fato do país (a liga de Buenos Aires, de Montevidéu,
    de Lima, de Assunção na era amadora) ou se classificavam para um campeonato nacional (as ligas regionais argentinas do
-   Torneo Regional). Só a 1ª divisão delas.
+   Torneo Regional). Só a 1ª divisão delas. **Exceções:** Port Vila, Honiara e Luganville (D-282), cujas ligas de cidade
+   são o 2º nível nacional, e a Georgetown Football League Second Division (3º nível de hoje); ver a seção 4 do guia.
 5. **Times reservas:** os campeonatos de reservas organizados em nível **nacional** entram (prioridade 6). Os regionais
    de reservas ficam de fora.
 6. **Amistosos, torneios de convite e amadores:** não entram (seção 1). Não liste nem para marcar como fora.
@@ -306,6 +310,22 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
+**2ª reconferência do inventário (30/12/2026, feita):** a revisão reabriu 39 achados (6 altos) e o Guilherme decidiu D-297 a
+D-305 (`docs/revisao/decisoes-guilherme.md`). Bloco novo no fim de `futebol/relacoes_inventario.py` ("2ª reconferência":
+REVISAO2_PARTES, PASSO_MUNDO, COPA_EPOCA, CAMADA_A_MAO, a classe "continental" em INTERNACIONAL); o `montar_inventario.py`
+tem agora 16 camadas (a 8 nova: 2ªs divisões e copas principais de outra época), a camada 5 só para o 2º nível nacional de
+fato, o MUNDO em passos com nomes próprios e a camada de reservas pelo tipo. Total: 4.786 competições e 420 partes. Resumo
+em `duvidas.md`, "2ª reconferência do inventário".
+- **Feitos (37):** INVF-002, INVF-003, INVA-008, RC5-534 (D-301: Bangui, Dhaka, Maekel, Capital Premier, Central
+  Federation, Copa Perú e Primera C partidas em duas linhas da lista; Lesoto 1999 e Laos 2000 com a frase do guia);
+  RC5-526 (La Paz em 3: 1914-1949 na camada 7, 1950-1953 parte do bol-1, desde 1954 na lista); RC5-546 (camada 5);
+  RC5-547 e RC5-549 (D-297); RC5-522 e RC5-548 (D-298); RC5-539 (D-300); INVR-018 (D-302); INVS-039 (D-303); RC5-538
+  e o resto do D-304; RC5-540 (D-305); INVC-023 (Legends Cup de Névis); RC5-523, RC5-524, RC5-525, RC5-527, RC5-528,
+  RC5-529, RC5-530, RC5-531, RC5-532, RC5-533, RC5-535, RC5-536, RC5-537, RC5-541, RC5-542, RC5-543, RC5-544, RC5-550,
+  RC5-551, RC5-552, RC5-553.
+- **Não feitos (2):** INVU1-014 (a URL da RSSSF dos anos 1929-1945 da 1. division dinamarquesa: as páginas tentadas dão
+  404, e a coleta já sabe a fonte); INVR-012 (pôr a D-279 no plano de coleta é do Guilherme; o guia já tem).
+
 **Revisão a fundo do inventário (30/12/2026, feita):** a revisão abriu 193 achados para o inventário (`docs/revisao/achados.csv`,
 ids INVU1, INVU2, INVS, INVF, INVA, INVC, INVO e INVR) e o Guilherme decidiu D-271 a D-284
 (`docs/revisao/decisoes-guilherme.md`). Correções feitas por um workflow com um aplicador por confederação (cada um só nos
@@ -324,7 +344,7 @@ Resumo em `duvidas.md`, "Revisão a fundo do inventário".
   pôr no plano de coleta).
 
 **Ordem de importância (30/12/2026, pedido do Guilherme):** `ordem-de-importancia.csv` (gerado pelo
-`montar_inventario.py`, a cada geração das páginas) põe as competições em 11 camadas, nas fases do plano de coleta, e numera
+`montar_inventario.py`, a cada geração das páginas) põe as competições em 16 camadas (seção 2.1 do guia), nas fases do plano de coleta, e numera
 cada uma dentro da confederação (`pos_conf`) e do país (`pos_pais`), com a coluna `coleta` (temos ou falta). O critério e
 os totais estão em `ordem-de-importancia.md`. O primeiro recado aos agentes de coleta é o da Oceania
 (`recado-coleta-oceania.md`): lotes de 5, pela ordem, cada lote revisado até fechar antes do próximo. O guia para os

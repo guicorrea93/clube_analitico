@@ -3138,8 +3138,9 @@ do COMECE-AQUI.
 - **D-271, linhas partidas (cerca de 60):** os anos que já estão num pacote viraram parte, com os anos no nome. Exemplos:
   Hong Kong First Division League (1908-2013) no hkg-1, Liga Leumit (1955-1999) no isr-1, Coupe du Congo (1964-1997) no
   cod-1, Central League (1970-2020) no nzl-2. A linha da lista ficou só com os anos que faltam.
-- **D-272:** divisão = nível nacional nas 326 ligas estaduais e locais da Argentina, do Paraguai (UFI), do Peru, do Equador e
-  da Bolívia.
+- **D-272:** divisão = nível nacional nas 523 ligas estaduais e locais da Argentina, do Paraguai (UFI), do Peru, do Equador e
+  da Bolívia (238 locais e 8 provinciais argentinas, 195 da UFI, 25 Etapas Departamentales e 6 ligas de Lima, 23 Segundas
+  Categorías provinciais, 28 bolivianas; o número 326 estava errado, RC5-532).
 - **D-273:** marca na ordem (conjunto, sem fonte, em andamento, aguarda decisão) em 657 linhas.
 - **D-274 a D-277:** a ordem refeita em 15 camadas (seção 2.1 do guia).
 - **D-278:** 243 linhas "intermitente" com fim num ano passaram a "extinto". Voltou a Euro Cup de Malta, a copa oficial da
@@ -3161,3 +3162,35 @@ do COMECE-AQUI.
   - as 1ªs divisões de Botsuana Norte e Sul passaram a escopo nacional.
 - **Slugs ligados:** os 14 pacotes da América do Sul que estavam sem linha (as supercopas e as copas da liga) e o
   bol-torneo-play-off.
+
+## 2ª reconferência do inventário (30/12/2026)
+
+A revisão reabriu 39 achados (6 altos) e o Guilherme decidiu D-297 a D-305 (`docs/revisao/decisoes-guilherme.md`). Feitos
+37; ficam 2 (INVU1-014 e INVR-012). Total: 4.786 competições e 420 partes. Os ids estão no COMECE-AQUI, seção 7.
+
+- **D-297 (MUNDO em passos):** camada 1 do MUNDO = Mundial de Clubes, Intercontinental 1960-2004 e Intercontinental da
+  FIFA; camada 2 = Copa Rio, Octogonal, Interamericana, Afro-Asian, Suruga, Supercopa de Campeones, Iberoamericana e
+  UEFA–CONMEBOL Club Challenge; camada 6 = as 3 árabes, a Outre-Mer, a Pre-Libertadores e a Brion. As camadas do MUNDO têm
+  nome próprio. A Club Challenge e a Brion entraram em ORDEM_MUNDO, e o Octogonal veio para logo depois da Copa Rio.
+- **D-298 (nível de outra época):** camada 8 nova, "2ªs divisões e copas principais de outra época": as ligas nacionais e
+  regionais de divisão 2 extintas e a lista COPA_EPOCA (12 copas). As camadas seguintes andaram uma casa (16 no total). Nas
+  históricas (13 e 14) a copa não vai mais atrás das ligas.
+- **D-299:** nada a mudar.
+- **D-300:** Copa Centroamericana, Caribbean Cup e Caribbean Club Shield da CONCACAF com a classe "continental" (camada 1).
+- **D-301 (linha partida com a parte no meio):** 7 linhas partidas em duas linhas da lista (Bangui, Dhaka, Maekel, Capital
+  Premier, Central Federation, Copa Perú, Primera C Metropolitana); La Paz em 3 (RC5-526). A frase do ano a pular (Lesoto
+  1999, Laos 2000) foi para o guia.
+- **D-302:** ANFA National League sem a marca, na camada 10 (CAMADA_A_MAO).
+- **D-303:** Liga Mayor de Fútbol de Lima partida: 1976-1982 é parte do per-2 (ajuste), 1983-1986 fica na lista (3º nível).
+- **D-304:** as observações da Nova Zelândia dizem agora que 2021 entra no nzl-1 como edição só com a fase regional.
+- **D-305:** a relação do Championnat des Îles diz "fora, decidido", sem o resto de instrução.
+- **Camada 5 (RC5-546):** só a liga nacional ou regional de divisão 2, e nas subdivisões só a que é o topo da subdivisão
+  (NPL australianas, regionais do Mali, Bósnia, ligas de província de Vanuatu, associações da Guiana...). As 2ªs de ilha de
+  Cabo Verde, Comores, São Tomé, Gozo, Gaza e Maekel foram para a camada 9, depois da 1ª delas. Os estaduais de 2ª do Brasil
+  também (seguem a divisão do estado).
+- **Outros:** reservas pelo tipo (as 2 paulistas passaram a tipo reservas; o Torneo Aspirantes venezuelano virou parte);
+  as 3 sobras da D-271 viraram partes com slug vazio (RC5-529); Apertura e Clausura da Primera B chilena e as etapas
+  equatorianas com o slug do pai (RC5-530); Reservas colombiano de 2002 como parte do col-2 (RC5-531); Provinsmesterskab
+  1928-1931 em linha própria (RC5-525); Northern League (1965-1969) nova na camada 7 (RC5-538); Legends Cup de Névis nova
+  (INVC-023); Euro Cup desde 1969 (RC5-524); UFI no 4º nível (RC5-527); nota de 2027 nas 237 ligas locais argentinas
+  (RC5-533); Cabo Verde (1952-1973) (RC5-536); Palau até 2018 (RC5-541); Lesoto sem copa na camada 4 (RC5-553).

@@ -209,7 +209,7 @@ def arquivo(conf: str) -> str:
 
 
 def prioridade(x: dict) -> int:
-    reservas = x["tipo"] == "reservas" or any(p in x["nome"] for p in ("Aspirantes", "Segundos Quadros"))
+    reservas = x["tipo"] == "reservas"
     if x["parte_de"]:
         return 7
     if reservas:
@@ -235,12 +235,18 @@ def ordem(x: dict):
 # à mão, em relacoes_inventario.py (COPA_PRINCIPAL, INTERNACIONAL, MARCAS, ORDEM_MUNDO).
 CAMADAS = {1: "continentais oficiais ativas", 2: "continentais oficiais extintas", 3: "1ª divisão nacional",
            4: "copa nacional principal", 5: "2ª divisão nacional", 6: "internacionais de zona",
-           7: "1ªs divisões de outra época", 8: "3ª a 5ª divisão, ligas regionais e estaduais ativas",
-           9: "outros torneios nacionais ativos (supercopa, copa da liga, outras copas) e internacionais menores",
-           10: "copas regionais e estaduais ativas", 11: "ligas ativas do 6º nível para baixo (níveis históricos)",
-           12: "históricas de alcance amplo (nacionais e regionais extintas)", 13: "históricas estaduais e locais",
-           14: "seleções regionais", 15: "times reservas"}
-CAMADAS_DE_LIGA = (3, 5, 7, 8, 11, 12, 13)
+           7: "1ªs divisões de outra época", 8: "2ªs divisões e copas principais de outra época",
+           9: "3ª a 5ª divisão, ligas regionais e estaduais ativas",
+           10: "outros torneios nacionais ativos (supercopa, copa da liga, outras copas) e internacionais menores",
+           11: "copas regionais e estaduais ativas", 12: "ligas ativas do 6º nível para baixo (níveis históricos)",
+           13: "históricas de alcance amplo (nacionais e regionais extintas)", 14: "históricas estaduais e locais",
+           15: "seleções regionais", 16: "times reservas"}
+# o MUNDO tem nomes próprios nas 3 camadas que usa (D-297: os passos do agente "continentais e mundo")
+CAMADAS_MUNDO = {1: "mundiais e intercontinentais principais (passo 1, antes das camadas 1 das confederações)",
+                 2: "outras intercontinentais oficiais (passo 3, com as camadas 2 das confederações)",
+                 6: "intercontinentais e internacionais menores (passo 4, com as camadas 6 das confederações)"}
+# nas camadas de liga a divisão vem antes do país; nas históricas (13 e 14) a copa não vai mais atrás das ligas (D-298)
+CAMADAS_DE_LIGA = (3, 5, 7, 9, 12)
 EXTINTOS = ("YUG", "URS", "TCH", "GDR", "SAA", "ANT")
 
 
@@ -248,38 +254,59 @@ def escolhas() -> tuple[dict, dict, dict, list]:
     """As escolhas à mão de relacoes_inventario.py: copa principal, classe das internacionais, marcas e a ordem do MUNDO."""
     sys.path.insert(0, str(ROOT / "futebol"))
     import relacoes_inventario as r
+    # os passos do MUNDO, as copas de outra época e as camadas dadas à mão ficam em MAO
+    MAO.update(passo=getattr(r, "PASSO_MUNDO", {}), epoca=getattr(r, "COPA_EPOCA", {}), camada=getattr(r, "CAMADA_A_MAO", {}))
     return (getattr(r, "COPA_PRINCIPAL", {}), getattr(r, "INTERNACIONAL", {}), getattr(r, "MARCAS", {}),
             getattr(r, "ORDEM_MUNDO", []))
 
 
+MAO: dict = {}
+# divisão mais alta viva de cada subdivisão (pais, escopo, uf), para a camada 5 (RC5-546)
+TOPO_VIVO: dict = {}
+
+
 def camada(x: dict, copa: dict, inter: dict) -> int:
     viva = x["fim"] == "atual" or x["pais"] in EXTINTOS
-    if x["tipo"] == "reservas" or any(p in x["nome"] for p in ("Aspirantes", "Segundos Quadros")):
-        return 15
+    if x["tipo"] == "reservas":   # pelo tipo, não pelo nome (RC5-528)
+        return 16
     if x["tipo"] == "selecoes":
-        return 14
-    if x["pais"] == "MUNDO":   # o MUNDO numa camada só, na ordem de ORDEM_MUNDO (D-276)
-        return 1
+        return 15
+    mao = MAO.get("camada", {}).get(x["pais"], {}).get((x["uf"], x["nome"]))
+    if mao:
+        return mao
+    if x["pais"] == "MUNDO":   # o MUNDO em passos (D-297), na ordem de ORDEM_MUNDO dentro de cada um
+        return MAO.get("passo", {}).get(x["nome"], 6)
     if x["escopo"] in ("global", "intercontinental", "continental"):
         return 1 if x["fim"] == "atual" else 2
     if x["escopo"] == "internacional":
         classe = inter.get(x["pais"], {}).get(x["nome"], "menor")
+        if classe == "continental":   # as copas sub-regionais da própria confederação (D-300)
+            return 1 if x["fim"] == "atual" else 2
         if classe == "zona":
             return 6
-        return 9 if x["fim"] == "atual" else 12
+        return 10 if x["fim"] == "atual" else 13
     if (x["uf"], x["nome"]) == copa.get(x["pais"]):
         return 4
+    if (x["uf"], x["nome"]) in MAO.get("epoca", {}).get(x["pais"], []):
+        return 8   # a copa principal de outra época (D-298)
     if x["tipo"] == "liga" and x["divisao"] == "1" and x["escopo"] == "nacional" and (viva or x["pais"] in ("NIU", "PLW")):
         return 3   # Niue e Palau na cauda da camada das 1ªs divisões, mesmo extintas (D-282)
-    if x["tipo"] == "liga" and x["divisao"] == "2" and viva:
-        return 5
+    # 2º nível nacional (RC5-546): a liga nacional ou regional de divisão 2 e, nas subdivisões, só a que é o topo da
+    # subdivisão (as ligas paralelas que formam o 2º nível: NPL da Austrália, regionais do Mali, Bósnia); fora o Brasil,
+    # cujos estaduais seguem a divisão do estado
+    if x["tipo"] == "liga" and x["divisao"] == "2" and x["pais"] != "BRA" and (
+            x["escopo"] in ("nacional", "regional") or TOPO_VIVO.get((x["pais"], x["escopo"], x["uf"])) == 2):
+        if viva:
+            return 5
+        if x["escopo"] in ("nacional", "regional"):
+            return 8   # as 2ªs divisões de outra época (D-298)
     if x["tipo"] == "liga" and x["divisao"] == "1" and not viva:
         return 7
     if x["fim"] == "atual":
         if x["tipo"] == "liga":
-            return 8 if not x["divisao"].isdigit() or int(x["divisao"]) <= 5 else 11
-        return 9 if x["escopo"] == "nacional" else 10
-    return 12 if x["escopo"] in ("nacional", "regional") else 13
+            return 9 if not x["divisao"].isdigit() or int(x["divisao"]) <= 5 else 12
+        return 10 if x["escopo"] == "nacional" else 11
+    return 13 if x["escopo"] in ("nacional", "regional") else 14
 
 
 def escrever_ordem(linhas: list) -> Counter:
@@ -302,6 +329,22 @@ def escrever_ordem(linhas: list) -> Counter:
     for nome in ordem_mundo:
         if ("MUNDO", "", nome) not in chaves:
             print(f"  AVISO ORDEM_MUNDO sem linha: {nome}")
+    for pais, d in MAO.get("epoca", {}).items():
+        for (uf, nome) in d:
+            if (pais, uf, nome) not in chaves:
+                print(f"  AVISO COPA_EPOCA sem linha: {pais} {uf} {nome}")
+    for pais, d in MAO.get("camada", {}).items():
+        for (uf, nome) in d:
+            if (pais, uf, nome) not in chaves:
+                print(f"  AVISO CAMADA_A_MAO sem linha: {pais} {uf} {nome}")
+    for x in inteiras:
+        if x["pais"] == "MUNDO" and x["nome"] not in ordem_mundo:
+            print(f"  AVISO linha do MUNDO fora de ORDEM_MUNDO: {x['nome']}")
+    TOPO_VIVO.clear()
+    for x in inteiras:
+        if x["tipo"] == "liga" and x["divisao"].isdigit() and (x["fim"] == "atual" or x["pais"] in EXTINTOS):
+            k = (x["pais"], x["escopo"], x["uf"])
+            TOPO_VIVO[k] = min(TOPO_VIVO.get(k, 99), int(x["divisao"]))
     for x in inteiras:
         x["camada"] = camada(x, copa, inter)
         x["marca"] = marcas.get(x["pais"], {}).get((x["uf"], x["nome"]), "")
@@ -325,7 +368,7 @@ def escrever_ordem(linhas: list) -> Counter:
             no_pais = Counter()
             for i, x in enumerate(sorted((x for x in inteiras if x["conf"] == c), key=chave_), 1):
                 no_pais[x["pais"]] += 1
-                w.writerow({**x, "pos_conf": i, "nome_camada": CAMADAS[x["camada"]], "pos_pais": no_pais[x["pais"]],
+                w.writerow({**x, "pos_conf": i, "nome_camada": (CAMADAS_MUNDO if c == "MUNDO" else CAMADAS)[x["camada"]], "pos_pais": no_pais[x["pais"]],
                             "coleta": "temos" if x["sit"] != "falta" else "falta"})
                 n[(c, x["camada"], x["sit"] != "falta")] += 1
     return n

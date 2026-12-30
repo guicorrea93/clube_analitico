@@ -5,7 +5,8 @@ lista. Ele diz o que cada informação quer dizer, o que já foi decidido e o qu
 
 O inventário é a lista de todas as competições de futebol masculino adulto de clubes, existentes ou extintas, em todos os
 níveis. Ele **não** tem edições, campeões nem jogos: isso é trabalho da coleta. Fechado em 30/12/2026 e corrigido pela
-revisão a fundo do mesmo dia: 4.778 competições e 414 partes, nas seis confederações e nas competições mundiais.
+revisão a fundo e pela 2ª reconferência do mesmo dia: 4.786 competições e 420 partes, nas seis confederações e nas
+competições mundiais.
 
 ## 1. Os arquivos
 
@@ -34,7 +35,7 @@ Ponto e vírgula, UTF-8. Uma linha por competição. **As partes não estão aqu
 |---|---|
 | `conf` | A confederação: `MUNDO`, `CONMEBOL`, `UEFA`, `OFC`, `CONCACAF`, `AFC` ou `CAF`. Filtre pela sua. O agente da América do Sul filtra também `pais` diferente de `BRA`: o Brasil é do agente 2, com a ordem própria da seção 1.2 do plano. |
 | `pos_conf` | A posição na ordem da confederação. 1 é a mais importante. **É a ordem da coleta.** |
-| `camada` e `nome_camada` | O grupo de importância, de 1 a 15 (seção 2.1). |
+| `camada` e `nome_camada` | O grupo de importância, de 1 a 16 (seção 2.1). No MUNDO, as camadas 1, 2 e 6 têm nome próprio (os passos da D-297). |
 | `marca` | Vazia, ou o motivo para a coleta **pular** a linha: `conjunto` (a linha junta muitas ligas, seção 6), `sem fonte` (não há fonte que dê para coletar as edições), `em andamento` (a 1ª edição ainda não terminou) ou `aguarda decisão` (depende do Guilherme). **Linha marcada: pule e siga para a próxima, sem contar no lote.** |
 | `pais` e `pos_pais` | O país e a posição dentro dele. |
 | `escopo`, `uf`, `nome`, `divisao`, `tipo`, `inicio`, `fim`, `situacao` | Os campos da competição (seção 3). |
@@ -48,7 +49,13 @@ divisão, copa nacional, 2ª divisão), cada agente segue a ordem do inventário
 1.2 do plano. O Guilherme vai pôr isso no plano; até lá vale este guia.
 
 **Quem coleta as camadas 1 e 2 e o MUNDO** (D-276): um agente próprio, "continentais e mundo", quando o Guilherme mandar
-começar. O agente de cada confederação pula as camadas 1 e 2.
+começar. O agente de cada confederação pula as camadas 1 e 2. A ordem desse agente vai em 4 passos (D-297, 30/12/2026):
+1. a camada 1 do MUNDO: Mundial de Clubes, Copa Intercontinental (1960-2004) e Intercontinental da FIFA;
+2. as camadas 1 das confederações;
+3. a camada 2 do MUNDO (Copa Rio, Octogonal, Interamericana, Afro-Asian, Suruga, Supercopa de Campeones, Iberoamericana,
+   UEFA–CONMEBOL Club Challenge), com as camadas 2 das confederações;
+4. a camada 6 do MUNDO (as árabes da UAFA, a Outre-Mer, a Pre-Libertadores e a Brion), junto das camadas 6 (internacionais
+   de zona) das confederações, se o Guilherme mandar esse agente pegá-las.
 
 **A ordem das páginas não é a da coleta:** as páginas `inventario-<conf>.html` mostram as prioridades P1 a P7 (seção 5.4 do
 COMECE-AQUI do inventário), que servem para ler o inventário. A ordem da coleta é só a do `ordem-de-importancia.csv`.
@@ -56,31 +63,33 @@ COMECE-AQUI do inventário), que servem para ler o inventário. A ordem da colet
 ### 2.1 As camadas
 
 A ordem segue as fases do plano único de coleta (`docs/coleta/plano-de-coleta.md`, seção 1) e as decisões D-272 a D-277 da
-revisão de 30/12/2026. Nas camadas de liga (3, 5, 7, 8, 11, 12 e 13), vem primeiro o nível (todos os 3ºs níveis antes dos
-4ºs), depois o ranking do país no plano, depois o escopo (nacional antes de regional, estadual e local) e por fim a
-competição mais longa. Nas outras, o ranking do país vem primeiro. Na camada 7, as nacionais de todos os países vêm antes
-das regionais, estaduais e locais.
+revisão de 30/12/2026, com as D-297 a D-302 da 2ª reconferência. Nas camadas de liga (3, 5, 7, 9 e 12), vem primeiro o
+nível (todos os 3ºs níveis antes dos 4ºs), depois o ranking do país no plano, depois o escopo (nacional antes de regional,
+estadual e local) e por fim a competição mais longa. Nas outras, o ranking do país vem primeiro, e nelas a copa não vai
+atrás das ligas (D-298). Na camada 7, as nacionais de todos os países vêm antes das regionais, estaduais e locais.
 
 | Camada | O que entra |
 |---|---|
-| 1 | Continentais oficiais ativas da confederação. No MUNDO, todas as linhas, na ordem de importância escolhida à mão: Mundial de Clubes, Copa Intercontinental (1960-2004), Intercontinental da FIFA, Copa Rio... |
-| 2 | Continentais oficiais extintas (Recopa, Copa da UEFA antiga, Copa Conmebol...). |
+| 1 | Continentais oficiais ativas da confederação, inclusive as copas sub-regionais organizadas pela própria confederação (D-300: Copa Centroamericana, Caribbean Cup e Caribbean Club Shield da CONCACAF). No MUNDO, o passo 1 da D-297. |
+| 2 | Continentais oficiais extintas (Recopa, Copa da UEFA antiga, Copa Conmebol, CONCACAF League...). No MUNDO, o passo 3. |
 | 3 | 1ª divisão nacional de cada país, inclusive a dos países que não existem mais (URSS, Iugoslávia, Tchecoslováquia...). Niue e Palau vêm no fim (D-282). |
-| 4 | Copa nacional principal, escolhida à mão para cada país (D-274): a copa nacional da federação aberta à 1ª divisão (na dúvida, a que dá vaga continental), mesmo extinta. Peru e Bolívia não têm. A escolha está em `COPA_PRINCIPAL`, no `futebol/relacoes_inventario.py`. |
-| 5 | 2ª divisão nacional, inclusive a feita de ligas paralelas ou regionais (Gales, Bósnia, Tchecoslováquia de 1977 a 1993, Botsuana). |
-| 6 | Internacionais de zona (CECAFA, Golfo, ASEAN, UNAF, Mitropa, Copa Latina, Aldao...), ativas e extintas. |
+| 4 | Copa nacional principal, escolhida à mão para cada país (D-274): a copa nacional da federação aberta à 1ª divisão (na dúvida, a que dá vaga continental), mesmo extinta. A escolha está em `COPA_PRINCIPAL`, no `futebol/relacoes_inventario.py`. Peru e Bolívia ficam sem copa nesta camada por decisão de 24/11 (plano, seção 3); as copas que tiveram (Copa Bicentenario, Copa Bolivia) já estão em pacote. O Lesoto também fica sem: a Independence Cup era só dos 4 primeiros da liga, não uma copa aberta (RC5-553). |
+| 5 | 2ª divisão nacional ativa, inclusive a feita de ligas paralelas ou regionais (Gales, Bósnia, Tchecoslováquia de 1977 a 1993, Botsuana, as NPL da Austrália, os regionais do Mali). Numa subdivisão, só entra a liga de divisão 2 que é o topo dela; a 2ª divisão de uma ilha ou de um estado que tem 1ª fica na camada 9, depois da 1ª (RC5-546). O Brasil fica fora: os estaduais seguem a divisão do estado. |
+| 6 | Internacionais de zona (CECAFA, Golfo, ASEAN, UNAF, Mitropa, Copa Latina, Aldao...), ativas e extintas, de entidades que não são a confederação. No MUNDO, o passo 4. |
 | 7 | 1ªs divisões de outra época: ligas nacionais de divisão 1 extintas (o topo de outra época ou um campeonato paralelo) e as ligas regionais, estaduais e locais que foram o topo do país antes do título nacional. |
-| 8 | 3ª a 5ª divisão ativas, e as ligas regionais e estaduais ativas (fase 4a do plano). |
-| 9 | Outros torneios nacionais ativos (supercopa, copa da liga, outras copas) e as internacionais menores ativas (supercopa de dois países, bilaterais) (fase 4b). |
-| 10 | Copas regionais e estaduais ativas (fase 4c). |
-| 11 | Ligas ativas do 6º nível para baixo (os níveis históricos, seção 6). |
-| 12 | Históricas de alcance amplo: nacionais, regionais e internacionais menores extintas. |
-| 13 | Históricas estaduais e locais. |
-| 14 | Campeonatos entre seleções regionais. |
-| 15 | Times reservas. |
+| 8 | 2ªs divisões e copas principais de outra época (D-298): as ligas nacionais e regionais de divisão 2 extintas (inclusive as que juntas formavam o 2º nível, como as Regionalligen alemãs de 1963-74 e as 2. Oberligen) e a copa principal de cada época, antecessora sem unificação da copa da camada 4 (lista à mão em `COPA_EPOCA`: Independence Cup e Mosi Cup da Zâmbia, Swazi Cup, Coupe de l'Indépendance do Benin, Nyerere Cup, Kamuzu Cup, Coupe du Burundi, Crown Prince Cup saudita, as duas de Singapura, Cousis Shield, Copa Tower e Copa Eliminatoria). |
+| 9 | 3ª a 5ª divisão ativas, e as ligas regionais e estaduais ativas (fase 4a do plano). |
+| 10 | Outros torneios nacionais ativos (supercopa, copa da liga, outras copas) e as internacionais menores ativas (supercopa de dois países, bilaterais) (fase 4b). A ANFA National League do Nepal entra aqui à mão (D-302). |
+| 11 | Copas regionais e estaduais ativas (fase 4c). |
+| 12 | Ligas ativas do 6º nível para baixo (os níveis históricos, seção 6). |
+| 13 | Históricas de alcance amplo: nacionais, regionais e internacionais menores extintas. |
+| 14 | Históricas estaduais e locais. |
+| 15 | Campeonatos entre seleções regionais. |
+| 16 | Times reservas (pelo `tipo` = reservas, não pelo nome: RC5-528). |
 
-A classe de cada internacional (de zona ou menor) e as marcas também são escolhas à mão, em `INTERNACIONAL` e `MARCAS`, no
-mesmo arquivo. A ordem do Guilherme vale acima de qualquer uma: se ele mandar outra, siga a dele.
+A classe de cada internacional (continental, de zona ou menor), as marcas, os passos do MUNDO, as copas de outra época e
+as camadas dadas à mão também são escolhas à mão, em `INTERNACIONAL`, `MARCAS`, `PASSO_MUNDO`, `COPA_EPOCA` e
+`CAMADA_A_MAO`, no mesmo arquivo. A ordem do Guilherme vale acima de qualquer uma: se ele mandar outra, siga a dele.
 
 ## 3. Cada campo, um por um
 
@@ -159,12 +168,15 @@ O ano da 1ª e da última edição.
   a observação diz qual.
 - **Numa linha partida pela D-271** (seção 7), `inicio` e `fim` já são só os anos que **faltam** coletar.
 - **Temporada que cruza o ano** usa o ano em que começou: 1952/53 é `1952`.
-- **`fim`:** `atual` quando a competição ainda existe; `?` quando não se sabe.
+- **`fim`:** `atual` quando a competição ainda existe; `?` quando não se sabe. Com `situacao` = `intermitente`, `fim` = `?`
+  quer dizer que a competição teve edições espaçadas e a fonte não diz se ela ainda existe (RC5-550).
 - **`inicio` vazio** quando não se sabe.
 - **Edição começada e não terminada** conta no `fim`.
 - **Torneio curto, de uma sede e de um mês,** usa o ano em que foi jogado.
 - **"Sem fonte":** quando o ano ficou vazio ou `?` por falta de fonte, a observação diz "sem fonte para o ano de início,
   decidido em 30/12/2026". Não é preciso procurar de novo para o inventário, mas, se a coleta achar o ano, diga no recado.
+  Na CAF, muitas linhas dizem só "início a confirmar" ou "período a confirmar na RSSSF": vale o mesmo que "sem fonte" (o
+  inventário procurou e não achou; RC5-535).
 
 ### `situacao`
 - `ativo`: existe hoje e é disputada todo ano, ou num calendário fixo de mais de um ano (o Mundial de Clubes, quadrienal desde
@@ -225,8 +237,10 @@ nem proponha de volta sem falar com o Guilherme.
 - Amadoras fora da pirâmide: ligas de empresa, de bairro, sociais, de veteranos. A amadora entra só quando dá acesso,
   rebaixa ou dá vaga numa disputa de título nacional.
 - Do 6º nível para baixo, salvo o nível histórico (seção 6).
-- De liga de cidade, só a 1ª divisão. As copas de liga de cidade saem. **Exceção** (D-282, 30/12/2026): Port Vila, Honiara e
-  Luganville, cujas ligas de cidade são o 2º nível nacional e cujas divisões de baixo dão acesso a elas.
+- De liga de cidade, só a 1ª divisão. As copas de liga de cidade saem. **Exceções:** Port Vila, Honiara e Luganville (D-282,
+  30/12/2026), cujas ligas de cidade são o 2º nível nacional e cujas divisões de baixo dão acesso a elas; e a Georgetown
+  Football League Second Division, na Guiana (decisão 22 de `concacaf-bloco2-decisoes.md`), que é o 3º nível nacional de
+  hoje. O corte vale para a liga de cidade, não para a associação regional que é nível da pirâmide de hoje (RC5-542).
 - Federação rival ou paralela, sem reconhecimento.
 - Liga de franquias de empresa privada, sem acesso. Exemplo: a Nepal Super League.
 - Ligas étnicas, operárias ou de comunidade, como a liga só de clubes italianos na Líbia. **Exceção:** as ligas do
@@ -243,7 +257,7 @@ Somalilândia fora; as ligas do apartheid; a IFA Shield e a Rovers Cup na Índia
 Uma **parte** é uma competição cujos títulos contam como de outra. Ela tem linha própria no `competicoes.csv`, com
 `parte_de` e `relacao`, mas **não** está no `ordem-de-importancia.csv` e **não** se coleta como competição separada.
 
-Há três tipos:
+Há quatro tipos:
 - **Antecessora contada no mesmo campeonato:** a federação ou o pacote do projeto contam as duas como a mesma.
   Exemplos: a National Soccer League na A-League Men; a Japan Soccer League na J1 League; a Galatama na Super League
   indonésia.
@@ -251,6 +265,10 @@ Há três tipos:
   título (a K League Championship).
 - **Fase classificatória do título:** uma liga regional ou de ilha que só serve para mandar o campeão à fase nacional,
   quando o projeto conta só a fase final. Exemplos: as ligas de ilha das Bahamas e das Ilhas Virgens Americanas.
+- **Anos já coletados de uma linha partida (D-271) ou grupo paralelo do mesmo pacote** (RC5-544): aqui o `parte_de` só
+  aponta a linha que tem o slug do pacote, e **o título é da própria linha**, não do pai. Exemplo: a Central League
+  (1970-2020) é parte da linha Northern League porque o pacote nzl-2 (as ligas regionais do 2º nível, em paralelo) está
+  nela; o título é da Central League. Não conte títulos pelo `parte_de` nesses casos.
 
 O que fazer com uma parte:
 - **A parte já está no pacote do pai** (a linha tem o mesmo `slug` do pai): nada a fazer.
@@ -293,6 +311,11 @@ Antes de começar uma competição:
      Division League (1908-2013)`, parte do hkg-1; `Liga Leumit (1955-1999)`, parte do isr-1;
    - a linha que fica na lista tem `inicio` e `fim` só com os anos que **faltam**. A Liga Leumit da lista começa em 1999, e
      a observação diz "coletar só desde ...".
+   - **Parte no meio** (D-301, 30/12/2026): quando os anos já coletados ficam no meio, o resto vira **duas linhas da lista**,
+     cada uma com anos seguidos e o período no nome. Exemplos: `Ligue de Football de Bangui (1948-1967)` e `Ligue de
+     Football de Bangui (desde 2025)`, com a parte `(1968-2024)` no cta-1; `Copa Perú (1967-2005)` e `Copa Perú (desde
+     2025)`. Quando a parte no meio é de **um ano só** (Lesoto 1999, Laos 2000), a linha não se parte: a observação diz o
+     ano a pular.
    - Colete só os anos da linha da lista. Os da parte já estão no pacote.
 7. **Jogo que vale por duas competições** (INVF-008, 30/12/2026). Numa época em que a liga de zona e o campeonato nacional
    usavam os mesmos jogos (o Cairo e Alexandria de 1948/49 a 1953, no egy-1), colete a liga de zona só fora desses anos.

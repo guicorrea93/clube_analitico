@@ -16,12 +16,12 @@ de propósito, as partes (que não se coletam à parte), as linhas partidas e co
 - `docs/inventario/ordem-de-importancia.csv`, filtrando `conf` = OFC, `coleta` = falta e `marca` vazia, na ordem da coluna
   `pos_conf`. **Pule as camadas 1 e 2** (as continentais): pela D-276, elas são de um agente próprio, "continentais e mundo",
   quando o Guilherme mandar começar.
-- **A Oceania tem 207 competições no inventário:**
+- **A Oceania tem 210 competições no inventário** (depois da 2ª reconferência de 30/12):
   - Já temos 31.
-  - Faltam 176. Delas:
+  - Faltam 179. Delas:
     - 61 têm marca (conjunto, sem fonte ou em andamento) e ficam para depois;
     - 3 são continentais.
-  - **Sobram 112 para você.**
+  - **Sobram 115 para você.**
 - Não repesquise o que já está com `coleta` = temos.
 - As partes (turnos, ligas antecessoras, fases classificatórias e os anos já coletados de uma linha partida) não estão na
   lista, porque vão com o pai.
@@ -54,12 +54,13 @@ O Guilherme pode mudar a ordem a qualquer momento. Se ele mandar, vale o que ele
 | Posição | Competição | id no inventário | Começo |
 |---|---|---|---|
 | 17 | Niue Soccer Tournament (Niue, 1ª divisão, 1985-) | `niu-nac-niue-soccer-tournament` | https://www.rsssf.org/tablesn/niuechamp.html |
-| 18 | Palau Soccer League (Palau, 1ª divisão, 2004-2016) | `plw-nac-palau-soccer-league` | https://www.rsssf.org/tablesp/palauchamp.html |
+| 18 | Palau Soccer League (Palau, 1ª divisão, 2004-2018) | `plw-nac-palau-soccer-league` | https://www.rsssf.org/tablesp/palauchamp.html |
 | 31 | Ligue 2 Moorea (Taiti, liga da ilha de Moorea, 2º nível, 1968-) | `tah-moo-ligue-2-moorea` | https://www.rsssf.org/tablest/tahiti69.html |
 | 42 | VFF Cup (Vanuatu, o campeonato nacional de 2005 a 2010) | `van-nac-vff-cup` | https://www.rsssf.org/tablesv/vanuatuchamp.html |
 | 43 | Papua New Guinea National Club Championship (1976-2006) | `png-nac-papua-new-guinea-national-club-championship` | https://en.wikipedia.org/wiki/Papua_New_Guinea_National_Club_Championship |
 
 Depois vêm, nesta ordem, as ligas regionais antigas da Nova Zelândia que foram o topo antes da National League:
+- a Northern League de 1965-1969 (linha nova, `Northern League (1965-1969)`);
 - a Central League e a Southern League de 1968-1969;
 - a Central Districts League de 1967;
 - a Western League de 1966;
@@ -68,7 +69,8 @@ Depois vêm, nesta ordem, as ligas regionais antigas da Nova Zelândia que foram
 
 Notas sobre o primeiro lote:
 - **Niue e Palau** entraram pela D-282, na cauda das 1ªs divisões. O nome da competição de Niue ainda está "a confirmar":
-  confirme no escopo.
+  confirme no escopo. A edição de 2025 de Niue foi de sete jogadores (seven-a-side): o escopo decide se conta. Palau vai
+  até 2018 (a última com campeão conhecido é 2017).
 - **VFF Cup e o campeonato nacional de clubes de Papua-Nova Guiné** são 1ªs divisões de outra época, antes das ligas de
   hoje (`van-1` e `png-1`). Veja no escopo se o pacote do país já conta algum desses anos. Se contar, diga no recado, para
   a linha ser partida.
