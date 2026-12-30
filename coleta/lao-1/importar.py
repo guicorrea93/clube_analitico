@@ -16,6 +16,11 @@
 - Jogos: da RSSSF (com a data e a rodada); o ogol confere (2013 a 2015, 2017 a 2020 e de 2023 em diante); a tabela e a
   matriz de resultados da Wikipédia conferem (matriz em 2004, 2019, 2020 e 2025/26).
 - Classificação: a tabela final da RSSSF, com o campeão em cima.
+- Regras comuns (30/12/2026, fontes.datas_bloco e fontes.suspensos): D-228 (o jogo com só o intervalo, "[Jan 5,6]",
+  "[Jun 6-14?]", fica sem data, com "data entre ... (a página dá só o intervalo)"; 2005 e 2008); D-246 (o dia com "?",
+  "[Oct 23?]", fica, com "data incerta (a página: 23/10?)"; 2005/06, 2011 e 2014, este com o dia do ogol); D-259 (o jogo
+  completado depois do minuto em que parou fica com a data do início e "suspenso em ... e completado em ..."; 2019). A
+  ordem dos ids não muda (data_ordem). Sem caso de ordem da classificação (D-263): as edições são de fase única.
 
 Uso: python coleta/lao-1/importar.py [temporada ...]   (ex.: 2004 2025/26)
 """
@@ -170,6 +175,7 @@ def conferir_ogol(r: dict, liga: list[dict], og: list[dict]) -> None:
             continue
         if x is None or j["awd"]:
             continue
+        j["_ogol"] = x   # o dia do ogol para a D-246 (datas_bloco)
         if (x["gm"], x["gv"]) == (j["gm"], j["gv"]):
             ok += 1
         else:
@@ -505,6 +511,7 @@ def main() -> None:
     usados = set()
     for r in res:
         of, tp = r["of"], r["tp"]
+        F.datas_bloco(r)   # D-246 e a contagem da D-228 (depois da conferência com o ogol; antes da edição)
         ini, fim = anos(tp)
         usados |= {c for c in (of["campeao"], of["vice"], of["co_campeao"]) if c}
         vice = "" if of["co_campeao"] or of["sem_campeao"] else of["vice"] or (
@@ -522,7 +529,9 @@ def main() -> None:
             fa_l.append({"temporada": tp, "ordem": o, "fase": f, "tipo": tipo, "num_grupos": ng, "formato_serie": serie,
                          "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
-        jogos = sorted(r["jogos"], key=lambda j: (r["ordem_fase"][j["fase"]], j["grupo"], j["data"] or "9999",
+        # a ordem dos ids pela data lida da página (o dia da D-246 e o dia em que o jogo suspenso foi completado, D-259,
+        # ficam só por dentro, em data_ordem)
+        jogos = sorted(r["jogos"], key=lambda j: (r["ordem_fase"][j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "9999",
                                                   j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"

@@ -60,10 +60,13 @@ Luang Prabang FC (2022 em diante), Education Team (1995) e as seleções de prov
 Sayaboury Province, Khammouan Province, Champasak Province).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2005: National University x Na Video, 0-3); jogo
-abandonado e jogado de novo (2014, 2017) ou terminado no dia seguinte (2019) com o placar final, e o abandonado fora;
+abandonado e jogado de novo (2014, 2017) com o placar final, e o abandonado fora; o terminado depois (2019) é um jogo
+só, com o placar final, a data do início e "suspenso em ... e completado em ..." (D-259);
 resultados sem placar ("bt", "lt", "-", "abd") e de adversário desconhecido (2008: "MIC/Ezra") fora dos jogos, na
-observação da edição; data incerta ("[Oct 23?]", "[Jan 5,6]", "[Jun 6-14?]") deixa o jogo sem a data, com o texto na
-observação. O mando: o da lista da RSSSF; nos pares em que ela põe o mesmo clube na frente nos dois jogos (2004, 2005,
+observação da edição; o dia com "?" ("[Oct 23?]") fica, com "data incerta (a página: 23/10?)", ou com o dia do ogol
+quando ele tem o jogo (D-246); o jogo com só o intervalo ("[Jan 5,6]", "[Jun 6-14?]") fica sem data, com "data entre ...
+(a página dá só o intervalo)" (D-228); as outras datas incertas ("[Oct?]", "[date?]") deixam o jogo sem a data, com o
+texto na observação. O mando: o da lista da RSSSF; nos pares em que ela põe o mesmo clube na frente nos dois jogos (2004, 2005,
 2013 a 2015), o mando do ogol quando ele tem o jogo com o mesmo placar (3 jogos), senão a ordem da RSSSF, com a nota.
 Classificação: a tabela final da RSSSF, com o campeão em cima. Pontos por vitória: 3. Artilheiro: o publicado (RSSSF em
 2004, 2005 e 2010; Wikipédia em 2015, 2016, 2020 e de 2022 em diante).
@@ -229,6 +232,7 @@ Wikipédia (iguais).
 - nenhuma outra fonte tem os jogos; a tabela da Wikipédia (copiada da RSSSF) troca os gols do Bank (16-33; a RSSSF 35-16, que os jogos confirmam).
 - a lista da RSSSF põe o mesmo clube na frente nos jogos de 28 pares, e nenhuma outra fonte dá o mando (Bank of Laos x ?; Bank of Laos x ?; Lao Army x ?; Lao Army x ?; Lao Army x ?; Lao Army x ?; Lao Army x ?; Lao Police x ?; Lao Police x ?; Lao Police x ?; Lao Police x ?; Lao-American College x ?; Lao-American College x ?; Lao-American College x ?; Lao-American College x ?; National University of Laos x ?; National University of Laos x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Yotha x ?; Yotha x ?; Yotha x ?; Yotha x ?; Yotha x ?): fica a ordem da RSSSF.
 - correção na página da RSSSF: a nota do jogo dado National University awd Na Video (13/02, "[awarded 0-3, University dns]") continua na linha de baixo, na coluna da direita do Vientiane FC 2-2 MCTPC: juntada na linha do jogo dado.
+- 7 jogo(s) com só o intervalo de datas na RSSSF ("[Jan 5,6]"): sem data, com a nota "data entre ..." (D-228).
 - Wikipédia: 10 linhas da tabela iguais às da RSSSF.
 - Diferenças: tabela RSSSF x Wikipédia, Bank of Laos: (20, 9, 6, 5, 35, 16) x (20, 9, 6, 5, 16, 33).
 - Artilheiro: Vongsackda Chansavang (Ministry of Information and Culture), 24.
@@ -251,6 +255,7 @@ Wikipédia (iguais).
 - sem placar na RSSSF, fora dos jogos: Vientiane FC "-" Lao-American College (2006-04-27).
 - sem placar na RSSSF, fora dos jogos: Lao Army "-" Kavin College (2006-04-29).
 - sem placar na RSSSF, fora dos jogos: Vientiane FC "-" Lao Army (2006-06-07).
+- 4 jogo(s) com o dia marcado como incerto na RSSSF ("[Oct 23?]"): fica o dia, com a nota (D-246).
 
 ### 2006/07
 
@@ -277,6 +282,7 @@ Wikipédia (iguais).
 - sem placar na RSSSF, fora dos jogos: Vientiane FC "-" Ministry of Information and Culture (2008-01-20).
 - sem placar na RSSSF, fora dos jogos: Moon the Night "-" National University of Laos ([tba]).
 - sem placar na RSSSF, fora dos jogos: Vientiane FC "-" Yotha (2008-06-15).
+- 4 jogo(s) com só o intervalo de datas na RSSSF ("[Jan 5,6]"): sem data, com a nota "data entre ..." (D-228).
 
 ### 2010
 
@@ -313,6 +319,7 @@ Wikipédia (iguais).
 - sem placar na RSSSF, fora dos jogos: Lao Police "-" Ezra.
 - sem placar na RSSSF, fora dos jogos: Lao-American College "-" Yotha (2011-06-18).
 - sem placar na RSSSF, fora dos jogos: Lao Army "-" Vientiane FC (2011-06-18).
+- 1 jogo(s) com o dia marcado como incerto na RSSSF ("[Oct 23?]"): fica o dia, com a nota (D-246).
 
 ### 2012
 
@@ -338,6 +345,7 @@ Wikipédia (iguais).
 - o ogol dá outro placar em 6 jogos, não tem 2 e dá outras datas em 55 (quase sempre um dia antes); a tabela da Wikipédia tem um gol a mais ou a menos em 4 clubes; com os placares da RSSSF a tabela dela fecha; fica a RSSSF; o SHB Champasak x Hoang Anh Attapeu de 27/04 foi abandonado com 0-0 e jogado de novo em 08/05 (0-3, "replay").
 - sem placar na RSSSF, fora dos jogos: SHB Vientiane "abd" Hoang Anh Attapeu (2014-04-27) [abandoned at 0-0].
 - a lista da RSSSF põe o mesmo clube na frente nos jogos de 1 pares, e nenhuma outra fonte dá o mando (Hoang Anh Attapeu x ?): fica a ordem da RSSSF.
+- 1 jogo(s) com o dia marcado como incerto na RSSSF ("[Oct 23?]"): fica o dia, com a nota (D-246).
 - ogol: 90 jogos; 81 placares iguais, 6 diferentes, 1 com o mando trocado, 2 jogos da RSSSF sem par no ogol; 55 datas diferentes.
 - Wikipédia: 6 linhas da tabela iguais às da RSSSF.
 - Diferenças: 2014-03-09 FC Chanthabouly 2-1 SHB Vientiane (ogol 4-1); 2014-04-27 Savan United 1-3 FC Chanthabouly (ogol 3-1); 2014-05-03 Yotha 1-5 SHB Vientiane (ogol 0-5); 2014-05-11 Lanexang United 5-1 Yotha (ogol 5-0); 2014-05-11 SHB Vientiane 4-1 Savan United (ogol 4-0); 2014-06-01 FC Chanthabouly 2-0 Lao Police (ogol 0-2); tabela RSSSF x Wikipédia, Lao Police: (18, 10, 3, 5, 45, 24) x (18, 10, 3, 5, 45, 25); tabela RSSSF x Wikipédia, Lanexang United: (18, 10, 3, 5, 28, 23) x (18, 10, 3, 5, 28, 22); tabela RSSSF x Wikipédia, Ezra: (18, 8, 3, 7, 30, 31) x (18, 8, 3, 7, 31, 31); tabela RSSSF x Wikipédia, Yotha: (18, 3, 1, 14, 28, 72) x (18, 3, 1, 14, 28, 73).
@@ -390,8 +398,7 @@ Wikipédia (iguais).
 - Jogos: RSSSF.
 - 6 clubes, três turnos (15 rodadas).
 - o Young Elephant x Lao Army de 17/08 foi interrompido pela chuva aos 81 minutos, com 3-1, e os 9 minutos restantes foram jogados em 18/08 (4-1, o placar final, como a RSSSF e o ogol); o ogol dá 4 jogos do Lao Toyota de março a maio, e a RSSSF de junho a julho (adiados, ao que parece), sem par na conferência.
-- sem placar na RSSSF, fora dos jogos: Young Elephant "abd" Lao Army (2019-08-17) [abandoned at 3-1 in 81'].
-- ogol: 45 jogos; 41 placares iguais, 0 diferentes, 0 com o mando trocado, 4 jogos da RSSSF sem par no ogol; 11 datas diferentes.
+- ogol: 45 jogos; 41 placares iguais, 0 diferentes, 0 com o mando trocado, 4 jogos da RSSSF sem par no ogol; 10 datas diferentes.
 - Matriz da Wikipédia: 10 casas; 10 iguais aos jogos da RSSSF, 0 sem igual.
 - Wikipédia: 6 linhas da tabela iguais às da RSSSF.
 

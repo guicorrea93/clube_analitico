@@ -77,10 +77,13 @@ Luang Prabang FC (2022 em diante), Education Team (1995) e as seleções de prov
 Sayaboury Province, Khammouan Province, Champasak Province).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2005: National University x Na Video, 0-3); jogo
-abandonado e jogado de novo (2014, 2017) ou terminado no dia seguinte (2019) com o placar final, e o abandonado fora;
+abandonado e jogado de novo (2014, 2017) com o placar final, e o abandonado fora; o terminado depois (2019) é um jogo
+só, com o placar final, a data do início e "suspenso em ... e completado em ..." (D-259);
 resultados sem placar ("bt", "lt", "-", "abd") e de adversário desconhecido (2008: "MIC/Ezra") fora dos jogos, na
-observação da edição; data incerta ("[Oct 23?]", "[Jan 5,6]", "[Jun 6-14?]") deixa o jogo sem a data, com o texto na
-observação. O mando: o da lista da RSSSF; nos pares em que ela põe o mesmo clube na frente nos dois jogos (2004, 2005,
+observação da edição; o dia com "?" ("[Oct 23?]") fica, com "data incerta (a página: 23/10?)", ou com o dia do ogol
+quando ele tem o jogo (D-246); o jogo com só o intervalo ("[Jan 5,6]", "[Jun 6-14?]") fica sem data, com "data entre ...
+(a página dá só o intervalo)" (D-228); as outras datas incertas ("[Oct?]", "[date?]") deixam o jogo sem a data, com o
+texto na observação. O mando: o da lista da RSSSF; nos pares em que ela põe o mesmo clube na frente nos dois jogos (2004, 2005,
 2013 a 2015), o mando do ogol quando ele tem o jogo com o mesmo placar (3 jogos), senão a ordem da RSSSF, com a nota.
 Classificação: a tabela final da RSSSF, com o campeão em cima. Pontos por vitória: 3. Artilheiro: o publicado (RSSSF em
 2004, 2005 e 2010; Wikipédia em 2015, 2016, 2020 e de 2022 em diante).

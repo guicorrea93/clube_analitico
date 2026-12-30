@@ -226,23 +226,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0100,2005,Liga,,,2005-07-17,,Lao Police,Lao Army,3,0,,,,,,,RSSSF,laos05,,
 2005-0101,2005,Liga,,,2005-07-20,,Lao Police,Ministry of Information and Culture,4,2,,,,,,,RSSSF,laos05,,a lista da RSSSF põe o mesmo clube na frente nos dois jogos do par: o mando não é conhecido
 2005-0102,2005,Liga,,,2005-07-23,,Yotha,Lao-American College,2,2,,,,,,,RSSSF,laos05,,a lista da RSSSF põe o mesmo clube na frente nos dois jogos do par: o mando não é conhecido
-2005-0103,2005,Liga,,,,,Ministry of Information and Culture,Lao Army,2,3,,,,,,,RSSSF,laos05,,"data incerta na RSSSF: ""[Jun 6-14?]""; resultado inferido pela RSSSF (""Inferred Results"")"
-2005-0104,2005,Liga,,,,,Na Video,Vientiane FC,2,8,,,,,,,RSSSF,laos05,,"data incerta na RSSSF: ""[Jun 6-14?]""; resultado inferido pela RSSSF (""Inferred Results"")"
-2005-0105,2005,Liga,,,,,National University of Laos,Yotha,0,2,,,,,,,RSSSF,laos05,,"data incerta na RSSSF: ""[Jun 6-14?]""; resultado inferido pela RSSSF (""Inferred Results"")"
-2005-0106,2005,Liga,,,,,National University of Laos,No. 8 Road Construction,5,0,,,,,,,RSSSF,laos05,,"data incerta na RSSSF: ""[Jun 6-14?]""; resultado inferido pela RSSSF (""Inferred Results""); a lista da RSSSF põe o mesmo clube na frente nos dois jogos do par: o mando não é conhecido"
-2005-0107,2005,Liga,,,,,Ministry of Information and Culture,Bank of Laos,0,4,,,,,,,RSSSF,laos05,,"data incerta na RSSSF: ""[Jun 6-14?]""; resultado inferido pela RSSSF (""Inferred Results"")"
-2005-0108,2005,Liga,,,,,Lao Police,Prime Minister's Office,4,0,,,,,,,RSSSF,laos05,,"data incerta na RSSSF: ""[Jun 6-14?]""; resultado inferido pela RSSSF (""Inferred Results""); a lista da RSSSF põe o mesmo clube na frente nos dois jogos do par: o mando não é conhecido"
-2005-0109,2005,Liga,,,,,Bank of Laos,Prime Minister's Office,5,0,,,,,,,RSSSF,laos05,,"data incerta na RSSSF: ""[Jun 6-14?]""; resultado inferido pela RSSSF (""Inferred Results""); a lista da RSSSF põe o mesmo clube na frente nos dois jogos do par: o mando não é conhecido"
+2005-0103,2005,Liga,,,,,Ministry of Information and Culture,Lao Army,2,3,,,,,,,RSSSF,laos05,,"data entre 6 e 14/06 (a página dá só o intervalo); resultado inferido pela RSSSF (""Inferred Results"")"
+2005-0104,2005,Liga,,,,,Na Video,Vientiane FC,2,8,,,,,,,RSSSF,laos05,,"data entre 6 e 14/06 (a página dá só o intervalo); resultado inferido pela RSSSF (""Inferred Results"")"
+2005-0105,2005,Liga,,,,,National University of Laos,Yotha,0,2,,,,,,,RSSSF,laos05,,"data entre 6 e 14/06 (a página dá só o intervalo); resultado inferido pela RSSSF (""Inferred Results"")"
+2005-0106,2005,Liga,,,,,National University of Laos,No. 8 Road Construction,5,0,,,,,,,RSSSF,laos05,,"data entre 6 e 14/06 (a página dá só o intervalo); resultado inferido pela RSSSF (""Inferred Results""); a lista da RSSSF põe o mesmo clube na frente nos dois jogos do par: o mando não é conhecido"
+2005-0107,2005,Liga,,,,,Ministry of Information and Culture,Bank of Laos,0,4,,,,,,,RSSSF,laos05,,"data entre 6 e 14/06 (a página dá só o intervalo); resultado inferido pela RSSSF (""Inferred Results"")"
+2005-0108,2005,Liga,,,,,Lao Police,Prime Minister's Office,4,0,,,,,,,RSSSF,laos05,,"data entre 6 e 14/06 (a página dá só o intervalo); resultado inferido pela RSSSF (""Inferred Results""); a lista da RSSSF põe o mesmo clube na frente nos dois jogos do par: o mando não é conhecido"
+2005-0109,2005,Liga,,,,,Bank of Laos,Prime Minister's Office,5,0,,,,,,,RSSSF,laos05,,"data entre 6 e 14/06 (a página dá só o intervalo); resultado inferido pela RSSSF (""Inferred Results""); a lista da RSSSF põe o mesmo clube na frente nos dois jogos do par: o mando não é conhecido"
 2005-0110,2005,Liga,,,,,Lao Army,National University of Laos,2,0,,,,,,,RSSSF,laos05,,"data incerta na RSSSF: ""[date? (inferred)]""; resultado inferido pela RSSSF (""Inferred Results""); a lista da RSSSF põe o mesmo clube na frente nos dois jogos do par: o mando não é conhecido"
 200506-0001,2005/06,Liga,,,2006-01-07,,Lao-American College,Kavin College,2,1,,,,,,,RSSSF,laos06,,
 200506-0002,2005/06,Liga,,,2006-01-22,,Lao-American College,Ministry of Information and Culture,1,1,,,,,,,RSSSF,laos06,,
 200506-0003,2005/06,Liga,,,2006-02-19,,Vilakone,Vientiane FC,1,1,,,,,,,RSSSF,laos06,,
 200506-0004,2005/06,Liga,,,2006-03-18,,Vientiane FC,Lao Army,2,1,,,,,,,RSSSF,laos06,,
 200506-0005,2005/06,Liga,,,2006-05-07,,Vientiane FC,Ministry of Information and Culture,4,0,,,,,,,RSSSF,laos06,,
-200506-0006,2005/06,Liga,,,,,Ministry of Information and Culture,Vilakone,3,0,,,,,,,RSSSF,laos06,,"data incerta na RSSSF: ""[Oct 23?]"""
-200506-0007,2005/06,Liga,,,,,Kavin College,Vientiane Province,1,0,,,,,,,RSSSF,laos06,,"data incerta na RSSSF: ""[Oct 23?]"""
-200506-0008,2005/06,Liga,,,,,Lao Police,Prime Minister's Office,2,2,,,,,,,RSSSF,laos06,,"data incerta na RSSSF: ""[Oct 29?]"""
-200506-0009,2005/06,Liga,,,,,Vientiane Province,Vilakone,3,0,,,,,,,RSSSF,laos06,,"data incerta na RSSSF: ""[Oct 30?]"""
+200506-0006,2005/06,Liga,,,2005-10-23,,Ministry of Information and Culture,Vilakone,3,0,,,,,,,RSSSF,laos06,,data incerta (a página: 23/10?)
+200506-0007,2005/06,Liga,,,2005-10-23,,Kavin College,Vientiane Province,1,0,,,,,,,RSSSF,laos06,,data incerta (a página: 23/10?)
+200506-0008,2005/06,Liga,,,2005-10-29,,Lao Police,Prime Minister's Office,2,2,,,,,,,RSSSF,laos06,,data incerta (a página: 29/10?)
+200506-0009,2005/06,Liga,,,2005-10-30,,Vientiane Province,Vilakone,3,0,,,,,,,RSSSF,laos06,,data incerta (a página: 30/10?)
 200607-0001,2006/07,Liga,,,2007-02-10,,Vientiane FC,Lao-American College,4,0,,,,,,,RSSSF,laos07,,
 200607-0002,2006/07,Liga,,,2007-02-10,,Lao Army,Yotha,1,0,,,,,,,RSSSF,laos07,,
 200607-0003,2006/07,Liga,,,2007-02-11,,Ministry of Information and Culture,Lao Police,3,1,,,,,,,RSSSF,laos07,,
@@ -263,10 +263,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0005,2008,Liga,,3,2008-01-19,,Bank of Laos,Lao Army,1,1,,,,,,,RSSSF,laos08,,
 2008-0006,2008,Liga,,3,2008-01-20,,Ezra,Lao Police,2,1,,,,,,,RSSSF,laos08,,
 2008-0007,2008,Liga,,,2008-06-15,,National University of Laos,Lao Police,0,7,,,,,,,RSSSF,laos08,,
-2008-0008,2008,Liga,,1,,,Bank of Laos,Ezra,0,0,,,,,,,RSSSF,laos08,,"data incerta na RSSSF: ""[Jan 5,6]"""
-2008-0009,2008,Liga,,1,,,Lao Army,National University of Laos,4,0,,,,,,,RSSSF,laos08,,"data incerta na RSSSF: ""[Jan 5,6]"""
-2008-0010,2008,Liga,,1,,,Yotha,Moon the Night,5,1,,,,,,,RSSSF,laos08,,"data incerta na RSSSF: ""[Jan 5,6]"""
-2008-0011,2008,Liga,,2,,,Vientiane FC,Yotha,1,1,,,,,,,RSSSF,laos08,,"data incerta na RSSSF: ""[Jan 12,13]"""
+2008-0008,2008,Liga,,1,,,Bank of Laos,Ezra,0,0,,,,,,,RSSSF,laos08,,data entre 5 e 6/01 (a página dá só o intervalo)
+2008-0009,2008,Liga,,1,,,Lao Army,National University of Laos,4,0,,,,,,,RSSSF,laos08,,data entre 5 e 6/01 (a página dá só o intervalo)
+2008-0010,2008,Liga,,1,,,Yotha,Moon the Night,5,1,,,,,,,RSSSF,laos08,,data entre 5 e 6/01 (a página dá só o intervalo)
+2008-0011,2008,Liga,,2,,,Vientiane FC,Yotha,1,1,,,,,,,RSSSF,laos08,,data entre 12 e 13/01 (a página dá só o intervalo)
 2010-0001,2010,Liga,,1,2010-02-27,,Yotha,Lao Police,2,2,,,,,,,RSSSF,laos2010,,
 2010-0002,2010,Liga,,1,2010-02-27,,Bank of Laos,Ezra,0,0,,,,,,,RSSSF,laos2010,,
 2010-0003,2010,Liga,,1,2010-02-28,,Lao Army,City Copy Centre,0,2,,,,,,,RSSSF,laos2010,,
@@ -295,7 +295,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0008,2011,Liga,,,2011-05-14,,Ezra,Vientiane FC,2,1,,,,,,,RSSSF,laos2011,,
 2011-0009,2011,Liga,,,2011-06-12,,Lao-American College,Lao Army,0,1,,,,,,,RSSSF,laos2011,,
 2011-0010,2011,Liga,,,2011-06-12,,Vientiane FC,Eastern Star (Laos),4,1,,,,,,,RSSSF,laos2011,,
-2011-0011,2011,Liga,,,,,Ezra,Bank of Laos,2,2,,,,,,,RSSSF,laos2011,,"data incerta na RSSSF: ""[Apr 24?]"""
+2011-0011,2011,Liga,,,2011-04-24,,Ezra,Bank of Laos,2,2,,,,,,,RSSSF,laos2011,,data incerta (a página: 24/04?)
 2012-0001,2012,Liga,,,2012-04-05,,Lao Police,Lanexang United,21,0,,,,,,,RSSSF,laos2012,,
 2012-0002,2012,Liga,,,2012-04-05,,Pheuanphatthana,Vientiane FC,1,3,,,,,,,RSSSF,laos2012,,
 2012-0003,2012,Liga,,,2012-04-05,,Lao Army,Yotha,2,1,,,,,,,RSSSF,laos2012,,
@@ -449,7 +449,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0087,2014,Liga,,18,2014-07-27,,Hoang Anh Attapeu,SHB Vientiane,3,3,,,,,,,RSSSF,laos2014,,
 2014-0088,2014,Liga,,18,2014-07-27,,Lao Police,Lanexang United,0,1,,,,,,,RSSSF,laos2014,,
 2014-0089,2014,Liga,,18,2014-07-27,,Lao Army,Eastern Star (Laos),6,3,,,,,,,RSSSF,laos2014,,
-2014-0090,2014,Liga,,3,,,Savan United,Ezra,0,0,,,,,,,RSSSF,laos2014,,"data incerta na RSSSF: ""[May 18?]""; o ogol dá o mando trocado (Ezra 0-0 Savan United, 2014-03-08)"
+2014-0090,2014,Liga,,3,2014-03-08,,Savan United,Ezra,0,0,,,,,,,RSSSF,laos2014,,"o ogol dá o mando trocado (Ezra 0-0 Savan United, 2014-03-08); data incerta (a página: 18/05?; dia do ogol)"
 2015-0001,2015,Liga,,1,2015-02-28,,Hoang Anh Attapeu,Young Elephant,3,0,,,,,,,RSSSF,laos2015,,
 2015-0002,2015,Liga,,1,2015-02-28,,Lanexang United,Champasak Avenir,5,1,,,,,,,RSSSF,laos2015,,
 2015-0003,2015,Liga,,1,2015-02-28,,Lao Police,EDL,2,2,,,,,,,RSSSF,laos2015,,
@@ -895,7 +895,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0039,2019,Liga,,13,2019-08-04,,Lao Police,Master 7,1,3,,,,,,,RSSSF,laos2019,,
 2019-0040,2019,Liga,,14,2019-08-17,,FC Chanthabouly,Master 7,2,4,,,,,,,RSSSF,laos2019,,
 2019-0041,2019,Liga,,14,2019-08-18,,Lao Police,Evo United,5,0,,,,,,,RSSSF,laos2019,,
-2019-0042,2019,Liga,,14,2019-08-20,,Young Elephant,Lao Army,4,1,,,,,,,RSSSF,laos2019,,"RSSSF: ""remaining 9'""; o ogol dá a data 2019-08-17"
+2019-0042,2019,Liga,,14,2019-08-17,,Young Elephant,Lao Army,4,1,,,,,,,RSSSF,laos2019,,"suspenso em 17/08/2019 e completado em 20/08/2019 (os 9' que faltavam; RSSSF: ""[remaining 9']""); o placar é o final"
 2019-0043,2019,Liga,,15,2019-09-13,,Master 7,Lao Army,4,0,,,,,,,RSSSF,laos2019,,
 2019-0044,2019,Liga,,15,2019-09-13,,Young Elephant,Evo United,8,1,,,,,,,RSSSF,laos2019,,
 2019-0045,2019,Liga,,15,2019-09-14,,FC Chanthabouly,Lao Police,4,0,,,,,,,RSSSF,laos2019,,

@@ -16,13 +16,16 @@ import datetime
 import json
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_lao import clube  # noqa: E402
+from datas_rsssf import MES_RX, MESES, mes_dia  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "lao-1" / "ogol"
 # temporada -> edição do ogol (as que têm jogos; as outras 20 edições do seletor, de 1990 a 2012, 2016 e 2022, vêm sem
@@ -71,15 +74,114 @@ def rsssf_jogos(tp: str, p: dict | None = None) -> list[dict]:
             x["obs"].append(f"RSSSF: \"{o}\"")
         if j["data_texto"]:
             inferido = "inferred" in j["data_texto"].lower() or j["secao"].startswith("Inferred")
-            x["obs"].append(f"data incerta na RSSSF: \"{j['data_texto']}\"" +
-                            ("; resultado inferido pela RSSSF (\"Inferred Results\")" if inferido else ""))
+            e = intervalo(j["data_texto"], tp)
+            if e:   # D-228: só o intervalo ("[Jan 5,6]", "[Jun 6-14?]"): sem data, com a nota
+                x["entre"] = e
+                x["obs"].append(entre(*e))
+            elif INCERTO.match(j["data_texto"].strip()):   # D-246: a nota (e a data) saem de datas_bloco, no importar.py
+                x["incerto"] = dia_incerto(j["data_texto"], tp)
+            else:
+                x["obs"].append(f"data incerta na RSSSF: \"{j['data_texto']}\"")
+            if inferido:
+                x["obs"].append("resultado inferido pela RSSSF (\"Inferred Results\")")
         if re.search(r"(?i)\baet\b", o):
             x["prorrogacao"] = True
         saida.append(x)
+    suspensos(saida, p, tp)
     return saida
 
 
+# Regras comuns da Ásia (recado da revisão de 30/12/2026). Os jogos de data incerta já ficavam sem data (e a ordem dos
+# ids os põe no fim da fase): a D-228 só padroniza a nota; a D-246 devolve o dia, que fica fora da ordem (data_ordem).
+_INTERVALO = re.compile(rf"^\[\s*{MES_RX}(?![a-z])\.?\s+(\d{{1,2}})(?!\d)\s*(?:,|-)\s*(?:{MES_RX}(?![a-z])\.?\s+)?"
+                        r"(\d{1,2})(?!\d)\s*\??\s*\]$", re.I)
+INCERTO = re.compile(rf"^\[\s*{MES_RX}(?![a-z])\.?\s+\d{{1,2}}\s*\?\s*\]$", re.I)
+
+
+def dia_incerto(texto: str, tp: str) -> str:
+    mes, dia, ano = mes_dia(texto.replace("?", ""))
+    return datetime.date(ano or ler_rsssf.ano_da_data(mes, tp), mes, dia).isoformat()
+
+
+def intervalo(texto: str, tp: str) -> tuple[str, str] | None:
+    """D-228: o 1º e o último dia de "[Jan 5,6]" ou "[Jun 6-14?]"; None quando não é um intervalo de dias seguidos ("[Nov
+    5 or 12?]", dois dias possíveis, fica como está: sem data, com a nota da página)."""
+    m = _INTERVALO.match((texto or "").strip())
+    if not m:
+        return None
+    d1 = dia_incerto(f"[{m.group(1)} {m.group(2)}]", tp)
+    mes2 = MESES[(m.group(3) or m.group(1)).lower()[:3]]
+    try:
+        d2 = datetime.date(int(d1[:4]) + (1 if mes2 < int(d1[5:7]) else 0), mes2, int(m.group(4))).isoformat()
+    except ValueError:
+        return None
+    return (d1, d2) if d2 > d1 else None
+
+
+def entre(d1: str, d2: str) -> str:
+    """A nota da D-228: "data entre 5 e 6/01 (a página dá só o intervalo)"; "30/09 e 01/10" se o mês muda."""
+    dias = f"{int(d1[8:])} e {int(d2[8:])}/{d2[5:7]}" if d1[5:7] == d2[5:7] else f"{d1[8:]}/{d1[5:7]} e {d2[8:]}/{d2[5:7]}"
+    return f"data entre {dias} (a página dá só o intervalo)"
+
+
+def datas_bloco(r: dict) -> None:
+    """D-246: o dia marcado com "?" ("[Oct 23?]") fica, com a nota "data incerta (a página: 23/10?)"; se o ogol dá o
+    mesmo jogo (o mesmo par e placar, casado pela conferência) em outro dia, fica o dia do ogol, com "data incerta (a
+    página: 18/05?; dia do ogol)"; sem data se um dos clubes ficaria com 2 jogos no mesmo dia. O dia fica fora da ordem
+    dos ids (data_ordem "9999", a posição de antes). Chamado depois da conferência com o ogol. Põe na edição a contagem."""
+    dia = Counter((c, j["data"]) for j in r["jogos"] if j["data"] for c in (j["mandante"], j["visitante"]))
+    n228 = n246 = 0
+    for j in r["jogos"]:
+        if j.get("entre"):
+            n228 += 1
+        if not j.get("incerto"):
+            continue
+        n246 += 1
+        d = j["incerto"]
+        og = (j.get("_ogol") or j.get("_ogol_virado") or {}).get("data")
+        nota = f"data incerta (a página: {d[8:]}/{d[5:7]}?"
+        if og and og != d and not any(dia[(c, og)] for c in (j["mandante"], j["visitante"])):
+            j["obs"].append(nota + "; dia do ogol)")
+            j["data"] = og
+        elif any(dia[(c, d)] for c in (j["mandante"], j["visitante"])):
+            j["obs"].append(f"sem data: o dia incerto da página ({d[8:]}/{d[5:7]}?) daria dois jogos no mesmo dia")
+            continue
+        else:
+            j["obs"].append(nota + ")")
+            j["data"] = d
+        j["data_ordem"] = "9999"
+        for c in (j["mandante"], j["visitante"]):
+            dia[(c, j["data"])] += 1
+    if n228:
+        r["obs"].append(f"{n228} jogo(s) com só o intervalo de datas na RSSSF (\"[Jan 5,6]\"): sem data, com a nota "
+                        "\"data entre ...\" (D-228)")
+    if n246:
+        r["obs"].append(f"{n246} jogo(s) com o dia marcado como incerto na RSSSF (\"[Oct 23?]\"): fica o dia, com a nota (D-246)")
+
+
+def suspensos(saida: list[dict], p: dict, tp: str) -> None:
+    """D-259: o jogo completado depois do minuto em que parou ("[remaining 9']", 2019) é um jogo só, com o placar final, a
+    data do início (a do "abd" do mesmo par, antes) e a nota "suspenso em ... e completado em ..."; a data do fim fica só
+    por dentro (data_ordem: a ordem dos ids não muda). O "abd" sai da lista dos sem placar (rsssf_sem_placar)."""
+    abd = [dict(x, mandante=clube(x["mandante"], tp), visitante=clube(x["visitante"], tp)) for x in p["sem_placar"]
+           if x["tipo"] == "abd" and x["data"]]
+    for x in saida:
+        m = re.fullmatch(r"(?i)remaining (\d+)'", x["obs_fonte"].strip("[] "))
+        if not m or not x["data"]:
+            continue
+        a = [y for y in abd if (y["mandante"], y["visitante"]) == (x["mandante"], x["visitante"]) and y["data"] < x["data"]]
+        if not a:
+            continue
+        ini, fim = max(a, key=lambda y: y["data"])["data"], x["data"]
+        x["data_ordem"], x["data"], x["suspenso_de"] = fim, ini, ini
+        x["obs"] = [o for o in x["obs"] if o != f"RSSSF: \"{m.group(0)}\""]
+        x["obs"].insert(0, f"suspenso em {ini[8:]}/{ini[5:7]}/{ini[:4]} e completado em {fim[8:]}/{fim[5:7]}/{fim[:4]} "
+                           f"(os {m.group(1)}' que faltavam; RSSSF: \"[{m.group(0)}]\"); o placar é o final")
+
+
 def rsssf_sem_placar(tp: str) -> list[dict]:
+    """Sem o "abd" que foi completado depois (D-259: virou um jogo só, rsssf_jogos)."""
+    juntados = {(j["mandante"], j["visitante"], j["suspenso_de"]) for j in rsssf_jogos(tp) if j.get("suspenso_de")}
     saida = []
     for x in ler_rsssf.pagina(tp)["sem_placar"]:
         m, v = clube(x["mandante"], tp), clube(x["visitante"], tp)
@@ -87,7 +189,7 @@ def rsssf_sem_placar(tp: str) -> list[dict]:
             saida.append(dict(x, mandante="(desconhecido)", visitante=v))
         elif "/" in x["visitante"] and m:
             saida.append(dict(x, mandante=m))
-        elif m and v:
+        elif m and v and not (x["tipo"] == "abd" and (m, v, x["data"]) in juntados):
             saida.append(dict(x, mandante=m, visitante=v))
     return saida
 

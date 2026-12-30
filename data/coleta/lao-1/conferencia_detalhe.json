@@ -188,7 +188,8 @@
 "11 clubes, dois turnos; a RSSSF anota entre colchetes os gols da tabela do site do Kanlagna FC, que dão \"a total goal difference of +5\" (National Public Security 41-25, Lao-American College 47-18, No. 8 Road Construction 9-68); 8 resultados (7 de 6 a 14/06 e um sem data) são inferidos pela RSSSF (\"Inferred Results\"); o Prime Minister's Office ganhou a repescagem do Trio FC (sem placar)",
 "nenhuma outra fonte tem os jogos; a tabela da Wikipédia (copiada da RSSSF) troca os gols do Bank (16-33; a RSSSF 35-16, que os jogos confirmam)",
 "a lista da RSSSF põe o mesmo clube na frente nos jogos de 28 pares, e nenhuma outra fonte dá o mando (Bank of Laos x ?; Bank of Laos x ?; Lao Army x ?; Lao Army x ?; Lao Army x ?; Lao Army x ?; Lao Army x ?; Lao Police x ?; Lao Police x ?; Lao Police x ?; Lao Police x ?; Lao-American College x ?; Lao-American College x ?; Lao-American College x ?; Lao-American College x ?; National University of Laos x ?; National University of Laos x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Yotha x ?; Yotha x ?; Yotha x ?; Yotha x ?; Yotha x ?): fica a ordem da RSSSF",
-"correção na página da RSSSF: a nota do jogo dado National University awd Na Video (13/02, \"[awarded 0-3, University dns]\") continua na linha de baixo, na coluna da direita do Vientiane FC 2-2 MCTPC: juntada na linha do jogo dado"
+"correção na página da RSSSF: a nota do jogo dado National University awd Na Video (13/02, \"[awarded 0-3, University dns]\") continua na linha de baixo, na coluna da direita do Vientiane FC 2-2 MCTPC: juntada na linha do jogo dado",
+"7 jogo(s) com só o intervalo de datas na RSSSF (\"[Jan 5,6]\"): sem data, com a nota \"data entre ...\" (D-228)"
 ],
 "conf": {
 "Wikipédia": 10
@@ -213,7 +214,8 @@
 "sem placar na RSSSF, fora dos jogos: Lao Army \"-\" Prime Minister's Office (2006-01-22)",
 "sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" Lao-American College (2006-04-27)",
 "sem placar na RSSSF, fora dos jogos: Lao Army \"-\" Kavin College (2006-04-29)",
-"sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" Lao Army (2006-06-07)"
+"sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" Lao Army (2006-06-07)",
+"4 jogo(s) com o dia marcado como incerto na RSSSF (\"[Oct 23?]\"): fica o dia, com a nota (D-246)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -247,7 +249,8 @@
 "sem placar na RSSSF, fora dos jogos: Moon the Night \"1-0\" Banks/MIC/Ezra ([Jan 12,13])",
 "sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" Ministry of Information and Culture (2008-01-20)",
 "sem placar na RSSSF, fora dos jogos: Moon the Night \"-\" National University of Laos ([tba])",
-"sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" Yotha (2008-06-15)"
+"sem placar na RSSSF, fora dos jogos: Vientiane FC \"-\" Yotha (2008-06-15)",
+"4 jogo(s) com só o intervalo de datas na RSSSF (\"[Jan 5,6]\"): sem data, com a nota \"data entre ...\" (D-228)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -290,7 +293,8 @@
 "sem placar na RSSSF, fora dos jogos: Lao Police \"-\" Lao Army (2011-05-01)",
 "sem placar na RSSSF, fora dos jogos: Lao Police \"-\" Ezra",
 "sem placar na RSSSF, fora dos jogos: Lao-American College \"-\" Yotha (2011-06-18)",
-"sem placar na RSSSF, fora dos jogos: Lao Army \"-\" Vientiane FC (2011-06-18)"
+"sem placar na RSSSF, fora dos jogos: Lao Army \"-\" Vientiane FC (2011-06-18)",
+"1 jogo(s) com o dia marcado como incerto na RSSSF (\"[Oct 23?]\"): fica o dia, com a nota (D-246)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -349,7 +353,8 @@
 "obs": [
 "o ogol dá outro placar em 6 jogos, não tem 2 e dá outras datas em 55 (quase sempre um dia antes); a tabela da Wikipédia tem um gol a mais ou a menos em 4 clubes; com os placares da RSSSF a tabela dela fecha; fica a RSSSF; o SHB Champasak x Hoang Anh Attapeu de 27/04 foi abandonado com 0-0 e jogado de novo em 08/05 (0-3, \"replay\")",
 "sem placar na RSSSF, fora dos jogos: SHB Vientiane \"abd\" Hoang Anh Attapeu (2014-04-27) [abandoned at 0-0]",
-"a lista da RSSSF põe o mesmo clube na frente nos jogos de 1 pares, e nenhuma outra fonte dá o mando (Hoang Anh Attapeu x ?): fica a ordem da RSSSF"
+"a lista da RSSSF põe o mesmo clube na frente nos jogos de 1 pares, e nenhuma outra fonte dá o mando (Hoang Anh Attapeu x ?): fica a ordem da RSSSF",
+"1 jogo(s) com o dia marcado como incerto na RSSSF (\"[Oct 23?]\"): fica o dia, com a nota (D-246)"
 ],
 "conf": {
 "ogol": {
@@ -460,15 +465,14 @@
 "difs": [],
 "obs": [
 "6 clubes, três turnos (15 rodadas)",
-"o Young Elephant x Lao Army de 17/08 foi interrompido pela chuva aos 81 minutos, com 3-1, e os 9 minutos restantes foram jogados em 18/08 (4-1, o placar final, como a RSSSF e o ogol); o ogol dá 4 jogos do Lao Toyota de março a maio, e a RSSSF de junho a julho (adiados, ao que parece), sem par na conferência",
-"sem placar na RSSSF, fora dos jogos: Young Elephant \"abd\" Lao Army (2019-08-17) [abandoned at 3-1 in 81']"
+"o Young Elephant x Lao Army de 17/08 foi interrompido pela chuva aos 81 minutos, com 3-1, e os 9 minutos restantes foram jogados em 18/08 (4-1, o placar final, como a RSSSF e o ogol); o ogol dá 4 jogos do Lao Toyota de março a maio, e a RSSSF de junho a julho (adiados, ao que parece), sem par na conferência"
 ],
 "conf": {
 "ogol": {
 "iguais": 41,
 "diferentes": 0,
 "mando_trocado": 0,
-"datas_diferentes": 11,
+"datas_diferentes": 10,
 "sem_par": 4,
 "jogos_ogol": 45
 },
