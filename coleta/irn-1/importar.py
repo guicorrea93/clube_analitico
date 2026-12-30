@@ -8,7 +8,10 @@
   diante (a RSSSF completa os jogos que faltam no ogol, vale no "awd" e confere os placares). 1973/74-1997/98: só a tabela.
 - Anos de grupos e mata-mata (FASES_ESPECIAIS): 1970/71 e 1971/72 (fase regional em 4 regiões e fase final), 1989/90,
   1992/93 e 1994/95 (dois grupos, semifinais e final). A classificação começa pelo campeão e pelo vice; os números são os
-  da fase de grupos.
+  da fase de grupos. Depois, pela fase alcançada e, na mesma fase, pelos pontos da fase de grupos (D-263; por jogo só com
+  grupos de tamanhos diferentes, D-247: a fase regional de 1970/71 e 1971/72).
+- D-259 (30/12/2026): jogo suspenso e completado depois (explicacoes.SUSPENSO: 2020/21) fica com a data do início e a
+  nota; a data do fim só ordena os jogos.
 - Classificação: a tabela da RSSSF, com o campeão e o vice da lista oficial em cima. Os números são os da tabela.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; RSSSF x ogol nos placares.
 - Pendências de fonte (25/12/2026): autores dos gols de 2006/07 em diante pelas fichas dos jogos (autores_fichas.py:
@@ -38,7 +41,7 @@ import transfermarkt as TM  # noqa: E402
 from campeoes_wiki import lista  # noqa: E402
 from clubes_irn import CIDADE_POR_ANO, CLUBES, clube  # noqa: E402
 from explicacoes import (AWD, DATA_EXTRA, DATA_RSSSF, GOLS_EXTRA, JOGO_CORRIGE, JOGOS_EXTRA, MANDO_RSSSF, PENALTIS,  # noqa: E402
-                         TABELA_RSSSF, ARTILHEIRO_EN, GRAFIA_RSSSF)
+                         SUSPENSO, TABELA_RSSSF, ARTILHEIRO_EN, GRAFIA_RSSSF)
 
 RAIZ = AQUI.parent.parent
 DADOS = RAIZ / "data" / "coleta" / "irn-1"
@@ -326,6 +329,11 @@ def edicao(of: dict) -> dict:
             if (cc.get("jogos"), cc.get("gols_pro"), cc.get("gols_contra")) != (x["jogos"], x["gp"], x["gc"]):
                 r["difs"].append(f"tabela na parada, {c}: RSSSF {x['jogos']} jogos {x['gp']}-{x['gc']}, jogos do ogol "
                                  f"{cc.get('jogos')} jogos {cc.get('gols_pro')}-{cc.get('gols_contra')}")
+    for j in liga:   # D-259: suspenso e completado depois (explicacoes.SUSPENSO); a data do fim só ordena (o id não muda)
+        s_ = SUSPENSO.get((fim, j["data"], j["mandante"], j["visitante"]))
+        if s_:
+            j.update(data_ordem=j.get("data_ordem") or j["data"], data=s_[0])
+            j["obs"].append(s_[1])
     r["clf"], r["pub"] = classificacao(fim, of, tabs, ordem_final, liga, pv, r)
     r["fases"] = fases(fim, tabs, liga)
     r["jogos"] = liga
@@ -369,14 +377,17 @@ def vencedor(jogos: list[dict], a: str, b: str) -> str | None:
 def regionais(fim: int, tabs: list, liga: list, na_final: set, obs_linha: dict) -> list[dict]:
     """1970/71 e 1971/72: os clubes da fase regional que não chegaram à fase final, pela fase alcançada (revisão de
     03/12/2026, IRN1-006): classificado que não jogou a fase final, vice da região, 3º e 4º da região (pelo jogo do 3º
-    lugar), eliminados nos grupos (pela posição e pelos pontos). Os números são os da fase de grupos regional."""
-    linha, regiao_de = {}, {}
+    lugar), eliminados nos grupos. Na mesma fase, pelos pontos da fase de grupos regional (D-263): por jogo quando os
+    clubes vêm de grupos de tamanhos diferentes (D-247), crus quando do mesmo tamanho (ordem_na_fase). Os números são os
+    da fase de grupos regional."""
+    linha, regiao_de, tam = {}, {}, {}
     for t in tabs:
         fase, grupo = fase_da_tabela(fim, t)
         if fase == "Fase regional":
             for x in t:
                 linha.setdefault(x["clube"], x)
                 regiao_de.setdefault(x["clube"], grupo.split(" - ")[0])
+                tam.setdefault(x["clube"], len(t))
     jogos = {f: [j for j in liga if j["fase"] == f"Fase regional - {f}"] for f in ("Final", "Disputa do 3º lugar", "Semifinais")}
     nivel = {}
     for f, venc_nivel, perd_nivel in (("Final", None, 1), ("Disputa do 3º lugar", 2, 3), ("Semifinais", None, 3)):
@@ -388,14 +399,27 @@ def regionais(fim: int, tabs: list, liga: list, na_final: set, obs_linha: dict) 
                         nivel[c] = n
     rotulo = {0: "classificado na fase regional, mas não jogou a fase final", 1: "vice da região", 2: "3º da região",
               3: "4º da região", 4: "eliminado nos grupos"}
-    fora = []
+    por_nivel = defaultdict(list)
     for c, x in linha.items():
         if c in na_final:
             continue
         n = 0 if re.search(r"(?i)qualified", x.get("obs") or "") else nivel.get(c, 4)
         obs_linha[c] = f"fase regional, {regiao_de[c]}: {rotulo[n]}; números da fase de grupos regional"
-        fora.append((n, x["pos"], -(x["pontos"] or 0), -((x["gp"] or 0) - (x["gc"] or 0)), -(x["gp"] or 0), x))
-    return [x for *_, x in sorted(fora, key=lambda k: k[:5])]
+        por_nivel[n].append(x)
+    return [x for n in sorted(por_nivel) for x in ordem_na_fase(por_nivel[n], tam)]
+
+
+def ordem_na_fase(xs: list[dict], tam: dict[str, int]) -> list[dict]:
+    """Os eliminados na mesma fase (D-263, 30/12/2026): pelos pontos da fase de grupos que todos jogaram; por jogo (pontos,
+    saldo e gols pró por jogo) só quando vêm de grupos de tamanhos diferentes (D-247), crus quando do mesmo tamanho;
+    desempate pelo saldo e pelos gols pró (o critério oficial da época não é conhecido). A posição no grupo não vem antes
+    dos pontos (opção C, recusada); ela só desempata o empate completo."""
+    por_jogo = len({tam.get(x["clube"]) for x in xs}) > 1
+
+    def chave(x: dict) -> tuple:
+        d = (x["jogos"] or 1) if por_jogo else 1
+        return (-(x["pontos"] or 0) / d, -((x["gp"] or 0) - (x["gc"] or 0)) / d, -(x["gp"] or 0) / d, x["pos"])
+    return sorted(xs, key=chave)
 
 
 def cidade_da_epoca(c: str, fim: int) -> str:
@@ -415,9 +439,12 @@ def classificacao(fim: int, of: dict, tabs: list, ordem_final: list, liga: list,
                         "fonte": f"RSSSF (iran{fim}: {(x['etapa'] + ' ' if x['etapa'] else '')}{x['secao'][:40]})".strip()})
     obs_linha = {}
     if fim in (1971, 1990, 1993, 1995):
-        # campeão e vice, depois os outros do mata-mata e os da fase de grupos (pela posição no grupo e pelos pontos)
+        # pela fase alcançada (D-02, D-263): campeão e vice (das fontes, D-262), os semifinalistas e os eliminados nos
+        # grupos, na mesma fase pelos pontos da fase de grupos (ordem_na_fase); 1970/71: o 3º e o 4º da "Final Ranking"
+        # da página (D-74)
         grupos = [t for t in tabs if fase_da_tabela(fim, t)[0] in ("Fase final", "Primeira fase")]
         linha = {x["clube"]: x for t in grupos for x in t}
+        tam = {x["clube"]: len(t) for t in grupos for x in t}
         topo = [x["clube"] for x in ordem_final[0]] if ordem_final else [camp, vice]
         semis = [j for j in liga if j["fase"] == "Semifinais"]
         perdedores = []
@@ -425,23 +452,28 @@ def classificacao(fim: int, of: dict, tabs: list, ordem_final: list, liga: list,
             v = vencedor([j for j in semis if {j["mandante"], j["visitante"]} == {a, b}], a, b)
             if v:
                 perdedores.append(b if v == a else a)
-        for c in perdedores:
-            if c not in topo:
-                topo.append(c)
         if fim == 1993:   # o Tractor perdeu a semifinal para o Pas Tehran (JOGOS_EXTRA; já vem dos jogos)
-            topo += [c for c in ("Tractor",) if c not in topo]
-        resto = sorted((x for x in linha.values() if x["clube"] not in topo),
-                       key=lambda x: (x["pos"], -x["pontos"], -((x["gp"] or 0) - (x["gc"] or 0))))
+            perdedores += ["Tractor"]
+        perdedores = [linha[c] for c in dict.fromkeys(perdedores) if c not in topo and c in linha]
+        topo += [x["clube"] for x in ordem_na_fase(perdedores, tam)]
+        resto = ordem_na_fase([x for x in linha.values() if x["clube"] not in topo], tam)
         ordem = [linha[c] for c in topo if c in linha] + resto
         for i, c in enumerate(topo):
             obs_linha[c] = ("campeão" if i == 0 else "vice" if i == 1 else "3º lugar" if i == 2 and ordem_final else
                             "4º lugar" if i == 3 and ordem_final else "semifinalista")
-        r["obs"].append("classificação: campeão, vice e semifinalistas pelo mata-mata, os demais pela posição no grupo e "
-                        "pelos pontos; os números são os da fase de grupos" +
-                        ("; abaixo dos 8 da fase final, os da fase regional pela fase alcançada" if fim == 1971 else ""))
+        r["obs"].append("classificação pela fase alcançada (D-263): campeão e vice das fontes" +
+                        (", 3º e 4º pela \"Final Ranking\" da página (D-74); os eliminados nos grupos da fase final"
+                         if fim == 1971 else "; os semifinalistas e os eliminados nos grupos") +
+                        " pelos pontos da fase de grupos (grupos do mesmo tamanho), depois saldo e gols pró; os números são "
+                        "os da fase de grupos" +
+                        ("; abaixo dos 8 da fase final, os da fase regional pela fase alcançada (na mesma fase, pelos "
+                         "pontos por jogo da fase de grupos regional quando os grupos têm tamanhos diferentes, D-247)"
+                         if fim == 1971 else ""))
     elif fim == 1972:
         ordem = next(t for t in tabs if fase_da_tabela(fim, t)[0] == "Fase final")
-        r["obs"].append("classificação: a fase final; abaixo dos 8, os da fase regional pela fase alcançada")
+        r["obs"].append("classificação: a fase final; abaixo dos 8, os da fase regional pela fase alcançada (na mesma fase, "
+                        "pelos pontos por jogo da fase de grupos regional quando os grupos têm tamanhos diferentes, D-247 "
+                        "e D-263)")
     else:
         ordem = tabs[0]
     if fim in (1971, 1972):

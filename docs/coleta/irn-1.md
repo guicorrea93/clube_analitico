@@ -47,8 +47,11 @@ Sarcheshmeh; o Paykan que passou 2008-2012 em Qazvin fica um clube só (a confir
 **Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação; W.O. (`wo`)
 sem placar. Jogos: da RSSSF até 2005/06 e do ogol de 2006/07 em diante; onde os dois discordam, fica o placar que fecha
 a tabela da RSSSF (e o `awd` da RSSSF vale sobre o ogol); os jogos sem placar no ogol entram pela RSSSF. Classificação: a
-tabela da RSSSF, com o campeão e o vice oficiais em cima; nos anos de grupos e mata-mata, o campeão, o vice e os
-semifinalistas pelo mata-mata e os demais pela posição no grupo (números da fase de grupos). Pontos por vitória tirados
+tabela da RSSSF, com o campeão e o vice oficiais em cima; nos anos de grupos e mata-mata, pela fase alcançada (D-263):
+o campeão e o vice das fontes, e na mesma fase (semifinalistas, eliminados nos grupos) pelos pontos da fase de grupos,
+por jogo só quando os grupos têm tamanhos diferentes (D-247; fase regional de 1970/71 e 1971/72), depois saldo e gols
+pró; a "Final Ranking" da página vale para o 3º e o 4º de 1970/71 (D-74) (números da fase de grupos). Jogo suspenso e
+completado depois: um jogo só, com a data do início e a nota (D-259). Pontos por vitória tirados
 da tabela: 2 até 1994/95 e 3 de 1995/96 em diante; punições em `ajuste_pontos`. Rebaixado: o marcado na tabela da RSSSF.
 Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (fora dos anos de grupos e mata-mata, em
 que só o mata-mata tem jogos).
@@ -114,7 +117,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Formato: fase regional (4 regiões) e fase final (2 grupos de 4, semifinais e final).
 - Jogos: RSSSF.
 - Local League: fase regional em 4 regiões (Kerman, Rezaeieh, Rasht e Isfahan; nas duas últimas, 2 grupos e mata-mata) e fase final em Tehran com os 2 primeiros de cada região (2 grupos de 4, semifinais e final); o Persepolis entrou na fase final no lugar do Paykan (1967), que se desfez. Semifinal Taj x Persepolis abandonada em 1-1 aos 80' (o Persepolis saiu de campo): 3-0 para o Taj; o Persepolis não jogou a disputa do 3º lugar (W.O. para o Taj Abadan). Pênaltis: a RSSSF dá 4-3 (semifinal Arya x Giv) e 3-2 (final da região C), a Wikipédia 5-4 e 4-3; ficam os da RSSSF.
-- classificação: campeão, vice e semifinalistas pelo mata-mata, os demais pela posição no grupo e pelos pontos; os números são os da fase de grupos; abaixo dos 8 da fase final, os da fase regional pela fase alcançada.
+- classificação pela fase alcançada (D-263): campeão e vice das fontes, 3º e 4º pela "Final Ranking" da página (D-74); os eliminados nos grupos da fase final pelos pontos da fase de grupos (grupos do mesmo tamanho), depois saldo e gols pró; os números são os da fase de grupos; abaixo dos 8 da fase final, os da fase regional pela fase alcançada (na mesma fase, pelos pontos por jogo da fase de grupos regional quando os grupos têm tamanhos diferentes, D-247).
 - Paykan (1967): +1 ponto(s) na tabela da RSSSF (punição ou bônus).
 
 ### 1971/72
@@ -122,7 +125,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Formato: fase regional (4 regiões com grupos e mata-mata) e fase final de 8 em pontos corridos.
 - Jogos: RSSSF.
 - Local League: fase regional em 4 regiões, cada uma com 2 grupos, semifinais, 3º lugar e final; os 2 finalistas de cada região foram à fase final de 8 em turno e returno (só a tabela).
-- classificação: a fase final; abaixo dos 8, os da fase regional pela fase alcançada.
+- classificação: a fase final; abaixo dos 8, os da fase regional pela fase alcançada (na mesma fase, pelos pontos por jogo da fase de grupos regional quando os grupos têm tamanhos diferentes, D-247 e D-263).
 
 ### 1973/74
 
@@ -162,7 +165,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Formato: dois grupos, semifinais e final.
 - Jogos: RSSSF.
 - Qods League: 2 grupos de 11 em turno e returno, semifinais de ida e volta e final em jogo único.
-- classificação: campeão, vice e semifinalistas pelo mata-mata, os demais pela posição no grupo e pelos pontos; os números são os da fase de grupos.
+- classificação pela fase alcançada (D-263): campeão e vice das fontes; os semifinalistas e os eliminados nos grupos pelos pontos da fase de grupos (grupos do mesmo tamanho), depois saldo e gols pró; os números são os da fase de grupos.
 
 ### 1991/92
 
@@ -174,7 +177,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Formato: dois grupos, semifinais e final.
 - Jogos: RSSSF e Wikipédia (en e fa).
 - 2 grupos de 8, semifinais e final; semifinal Persepolis x Keshavarz em jogo único e Pas Tehran x Tractor em ida e volta (a RSSSF não tem os placares: 1-0 e 1-1 pelas Wikipédias en e fa); final 1-1 com o Pas nos pênaltis (5-3 pelas Wikipédias en e fa).
-- classificação: campeão, vice e semifinalistas pelo mata-mata, os demais pela posição no grupo e pelos pontos; os números são os da fase de grupos.
+- classificação pela fase alcançada (D-263): campeão e vice das fontes; os semifinalistas e os eliminados nos grupos pelos pontos da fase de grupos (grupos do mesmo tamanho), depois saldo e gols pró; os números são os da fase de grupos.
 - Vahdat Sari: +1 ponto(s) na tabela da RSSSF (punição ou bônus).
 - Aboomoslem: -2 ponto(s) na tabela da RSSSF (punição ou bônus).
 
@@ -189,7 +192,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 - Formato: dois grupos, semifinais e final.
 - Jogos: RSSSF.
 - 2 grupos de 12, semifinais de ida e volta e final; a semifinal Persepolis x Esteghlal (ida) foi abandonada em 2-2 aos 80' por invasão de campo e dada ao Esteghlal por 3-0; na tabela da RSSSF o Zob Ahan e o Nassaji não têm vitórias, empates e derrotas (as Wikipédias en e fa dão 6-11-5 ao Zob Ahan, que soma 23 pontos e não os 24 da RSSSF, e discordam no Nassaji: 5-6-11 na en, 3-9-10 na fa; ficam em branco).
-- classificação: campeão, vice e semifinalistas pelo mata-mata, os demais pela posição no grupo e pelos pontos; os números são os da fase de grupos.
+- classificação pela fase alcançada (D-263): campeão e vice das fontes; os semifinalistas e os eliminados nos grupos pelos pontos da fase de grupos (grupos do mesmo tamanho), depois saldo e gols pró; os números são os da fase de grupos.
 
 ### 1995/96
 

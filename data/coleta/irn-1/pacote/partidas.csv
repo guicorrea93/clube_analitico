@@ -5392,7 +5392,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0013,2020/21,Liga,,2,2020-11-20,,Machine Sazi,Zob Ahan,1,1,,,,,,,ogol,ogol:7788900,,
 2021-0014,2020/21,Liga,,2,2020-11-20,,Foolad,Esteghlal,2,1,,,,,,,ogol,ogol:7788901,,
 2021-0015,2020/21,Liga,,2,2020-11-21,,Persepolis,Sanat Naft,1,0,,,,,,,ogol,ogol:7788911,,
-2021-0016,2020/21,Liga,,2,2020-11-22,,Paykan,Shahr Khodro,1,0,,,,,,,RSSSF,iran2021,,o ogol não tem o placar deste jogo: entra pela RSSSF
+2021-0016,2020/21,Liga,,2,2020-11-21,,Paykan,Shahr Khodro,1,0,,,,,,,RSSSF,iran2021,,"o ogol não tem o placar deste jogo: entra pela RSSSF; suspenso em 21/11/2020 e completado em 22/11/2020 (RSSSF iran2021: ""Peykan abd Shahr Khodro [abandoned at 0-0]"" em 21/11 e ""Peykan 1-0 Shahr Khodro [remaining time]"" em 22/11)"
 2021-0017,2020/21,Liga,,3,2020-11-25,,Gol Gohar,Foolad,1,1,,,,,,,ogol,ogol:7788888,,
 2021-0018,2020/21,Liga,,3,2020-11-25,,Esteghlal,Machine Sazi,1,0,,,,,,,ogol,ogol:7788891,,
 2021-0019,2020/21,Liga,,3,2020-11-25,,Saipa,Nassaji Mazandaran,1,0,,,,,,,ogol,ogol:7788889,,

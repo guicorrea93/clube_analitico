@@ -188,6 +188,15 @@ GOLS_EXTRA = {
         "motivo": "Wikipédia fa (لیگ آزادگان ۱۳۷۱, do livro de Sedaghat); a en não tem os autores"},
 }
 
+# D-259 (regra comum, 29/12/2026): jogo suspenso e completado depois, do minuto em que parou, é um jogo só, com o placar
+# final, a data do início e a nota; a data do fim só ordena os jogos (o id não muda). (fim, data do fim, mandante,
+# visitante): (data do início, nota)
+SUSPENSO = {
+    (2021, "2020-11-22", "Paykan", "Shahr Khodro"): (
+        "2020-11-21", "suspenso em 21/11/2020 e completado em 22/11/2020 (RSSSF iran2021: \"Peykan abd Shahr Khodro "
+                      "[abandoned at 0-0]\" em 21/11 e \"Peykan 1-0 Shahr Khodro [remaining time]\" em 22/11)"),
+}
+
 DATA_EXTRA = {
     (1990, "Esteghlal", "Persepolis", "Final"): {
         "data": "1990-05-25",

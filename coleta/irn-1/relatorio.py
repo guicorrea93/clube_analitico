@@ -64,8 +64,11 @@ Sarcheshmeh; o Paykan que passou 2008-2012 em Qazvin fica um clube só (a confir
 **Regras:** placar oficial; jogo decidido fora de campo (`awd`) com o placar dado e o de campo na observação; W.O. (`wo`)
 sem placar. Jogos: da RSSSF até 2005/06 e do ogol de 2006/07 em diante; onde os dois discordam, fica o placar que fecha
 a tabela da RSSSF (e o `awd` da RSSSF vale sobre o ogol); os jogos sem placar no ogol entram pela RSSSF. Classificação: a
-tabela da RSSSF, com o campeão e o vice oficiais em cima; nos anos de grupos e mata-mata, o campeão, o vice e os
-semifinalistas pelo mata-mata e os demais pela posição no grupo (números da fase de grupos). Pontos por vitória tirados
+tabela da RSSSF, com o campeão e o vice oficiais em cima; nos anos de grupos e mata-mata, pela fase alcançada (D-263):
+o campeão e o vice das fontes, e na mesma fase (semifinalistas, eliminados nos grupos) pelos pontos da fase de grupos,
+por jogo só quando os grupos têm tamanhos diferentes (D-247; fase regional de 1970/71 e 1971/72), depois saldo e gols
+pró; a "Final Ranking" da página vale para o 3º e o 4º de 1970/71 (D-74) (números da fase de grupos). Jogo suspenso e
+completado depois: um jogo só, com a data do início e a nota (D-259). Pontos por vitória tirados
 da tabela: 2 até 1994/95 e 3 de 1995/96 em diante; punições em `ajuste_pontos`. Rebaixado: o marcado na tabela da RSSSF.
 Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (fora dos anos de grupos e mata-mata, em
 que só o mata-mata tem jogos).
