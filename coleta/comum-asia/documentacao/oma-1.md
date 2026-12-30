@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4087 (4087 com placar); **gols:** 10124; **gols com autor:** 680 (7%); **cartões:** 0.
 - **Clubes:** 40; **artilheiros:** 1 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 36 edições; **tabelas publicadas guardadas para conferência:** 435 linhas.
-- **No banco:** ainda não; **último commit do pacote:** db3f8821.
+- **No banco:** ainda não; **último commit do pacote:** 23723038.
 - **Observação da competição:** liga nacional desde 1975/76 pela lista de campeões da RSSSF (Omani League; Oman Mobile League, Oman Elite League e, desde 2013/14, Oman Professional League); de 1975/76 a 1993/94 quase só os campeões
 
 ## 2. Edições, fontes e regras
@@ -143,7 +143,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1982/83: vice: Al-Nasr de Salalah (nota da lista da RSSSF)
 - 1983/84: a RSSSF só tem a ordem final ("Final Ranking", 11 clubes), sem os números; a Wikipédia lista 12 clubes (com o Muttrah), também sem os números
 - 1984/85: vice: Al-Nasr de Salalah (nota da lista da RSSSF)
-- 1985/86: "Super League": dois grupos de 5 (ida e volta) e o grupo do título com os dois primeiros de cada um (turno único); a RSSSF só tem as tabelas; classificação: o grupo do título, depois a primeira fase, pela posição no grupo e pelos pontos; os números somam as tabelas das duas fases
+- 1985/86: "Super League": dois grupos de 5 (ida e volta) e o grupo do título com os dois primeiros de cada um (turno único); a RSSSF só tem as tabelas; classificação: o grupo do título, depois a primeira fase; entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela); os números somam as tabelas das duas fases
 - 1989/90: vice: Al-Nasr de Salalah (nota da lista da RSSSF)
 - 1994/95: a RSSSF só tem os dois primeiros (Sur e Al-Seeb, 58 pontos em 26 jogos) e o desempate do título (Sur 2-1 Al-Seeb, a data do ogol)
 - 1996/97: a RSSSF tem a tabela final e só 4 rodadas (12, 18, 19 e 22); a nota da tabela: "goal difference incorrect"; a RSSSF avisa que o saldo de gols da tabela está errado ("Note: goal difference incorrect": 317 gols pró e 310 contra); sem outra fonte, ficam os números dela; os 24 jogos das 4 rodadas não bastam para conferir; 6 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228)
@@ -362,6 +362,13 @@ das páginas da RSSSF e pela lista de campeões da RSSSF (rsssf/omanchamp.html):
 - De 1998/99 a 2002/03 ficam 32 pares com o mesmo mando nos dois jogos (19 em 2002/03). Não há matriz nem ogol nessas temporadas, e o Soccerway e o transfermarkt começam depois. 2001/02 tem só 58 dos 90 jogos, e a tabela final só dos 3 primeiros. Faltaria uma fonte da época: jornais omanenses (Times of Oman, Oman Daily) ou o arquivo do Kooora.
 - As 15 temporadas sem página na RSSSF (1975/76 a 1982/83, 1984/85, 1986/87, 1988/89 a 1990/91, 1992/93 e 1993/94) têm só o campeão. As tabelas de 1987/88, 1991/92, 1995/96 e 1997/98 não têm jogos. A de 1997/98 tem erro na linha do Al-Oruba (a Wikipédia en e a ar dão 9-6-1, que também não fecha). Faltaria o arquivo da Oman Football Association.
 - Falta a cidade (a sede) do Al-Bashaer. Ele é a fusão de 2002 dos clubes de Adam e de Manah, e a região Ad Dakhiliyah já está no pacote (Oman Daily). A assembleia aprovou desfazer a fusão em 21/11/2026: se ela sair, a identidade dos clubes novos terá de ser vista. (Muscat = Rowi, Ahli Sidab = Al-Ahli e Nizwa = Nazwa confirmados em 24/12: jornal Al-Jazirah de 2006, site da federação e Oman Daily; docstring do clubes_oma.py.)
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/oma-1.md`):
+
+- OMA1-001 (alta) B rebaixados sem marca — 2000/01; 2007/08; 2010/11; 2012/13; 2015/16; 2016/17: RSSSF: oman01 "Relegated: Rowi and Boshar" (a tabela não marca); oman08 "NB: Al-Wahda lost promotion/relegation playoff against Sohar"; oman2011 "Fanja 0-1 Muscat / Muscat 1-2 Fanja [aet] NB: Muscat relegated"; oman2013 
+- OMA1-002 (alta) B rebaixado a mais — 2011/12: RSSSF oman2012: "NB: afterwards it was decided to extend the top level to 14 clubs; due to this, Salalah and Al-Masnaa regained their place at the top level". No kuw-1 o caso igual (Kazma 2012/13, "not relegated as top l
+- OMA1-003 (media) D artilheiro de um jogo só — 1994/95: A edição tem 26 jogos por clube e o pacote só tem o desempate do título (Sur 2-1 Al-Seeb): os 3 gols são os do desempate. A regra dos 95% (importar.py, "if gols_ed and autores_ed >= 0.95 * gols_ed") conta só os gols dos 
+- OMA1-004 (media) D grafias do mesmo jogador — 1998/99 a 2004/05: Na página da RSSSF o mesmo jogador aparece com grafias diferentes de uma rodada para outra; a artilharia por clube no painel vai dividir o jogador (como na QAT1-005) | SUGESTÃO: dicionário de grafias (variante -> nome) p
 
 ## 10. Arquivos e comandos
 

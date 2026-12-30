@@ -417,6 +417,17 @@ Cubs AUS. O Sporting Afrique (2006, jogadores de quatro países africanos) fica 
 - 2003: o Singapore Armed Forces x Tampines Rovers adiado ("p-p", 13/08) não tem placar na RSSSF (pela tabela, 1-3). O transfermarkt só tem a 1ª rodada de 2003 e a Wikipédia não tem a matriz. O Straits Times de agosto a outubro de 2003 (NewspaperSG, que barra a leitura automática) resolveria.
 - Faltam autores em: 2007 (271 de 619; o transfermarkt da saison 2006 não tem o 'Course of play'); 2013 e 2014 na 2ª fase (o transfermarkt só tem a fase regular); 1996 a 2001 (o transfermarkt não tem; a RSSSF só tem parte de 1999); 2003 e 2004, onde faltam 12 gols cada. Sem cartões: o transfermarkt só mostra os vermelhos. Os boletins da spl.sg (Web Archive) dariam os cartões e o resto.
 
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/sgp-1.md`):
+
+- SGP1-001 (alta) B rebaixados — 1991: RSSSF sing91: "7.Gilbraltar Crescent ... Relegation Playoff / 8.Jurong Town ... Relegation Playoff", depois "Promotion/Relegation Playoff: ... Promoted: Redhill Rangers / Relegated: Jurong Town" | SUGESTÃO: Jurong FC reb
+- SGP1-002 (alta) B rebaixados — 1999: RSSSF sing99: "12.Marine Castle United ... Relegated" e logo abaixo "Marine Castle United's relegation apparently annulled."; o clube está na 1ª divisão de 2000 (os mesmos 12 clubes; a S.League não teve rebaixamento) | S
+- SGP1-003 (media) B rebaixados — 1976; 1979; 1985; 1992; 1994: As tabelas da RSSSF desses anos não marcam (só 1982-1984 e 1986). Pistas: 1985 a Wikipédia en ("Singapore Football League", Division 2) dá Changi Constituency e Ayer Rajah Wanderers em 1º e 2º da 2ª divisão de 1985, os d
+- SGP1-004 (alta) A vices — 1987: Wikipédia en ("Singapore Football League", com o Straits Times de 03/01/1987 e 26/03/1987, "Tiong Bahru rule in rugged final"): os 8 primeiros foram a um mata-mata "to determine the champions", e o Tiong Bahru ganhou a f
+- SGP1-005 (alta) A vices — 1988; 1990: GIFFA post 96545 ("The final Premier League table", 1988): Balestier United 2º, fecha (V 44 = D 44, GP 142 = GC 142); post 96569 (1990, "as published in the Straits Times on 31/03/1990"): Jurong Town 2º com 22 pontos, 5 
+- SGP1-006 (media) C datas — 2005; 2014; 2019; 2022; 2023: transfermarkt (rodadas guardadas pela coleta; ids 2437872, 3236083, 3236082, 3739402, 4016190) e ogol (jogos 3345337, 6485430, 6485431, 8524748, 9234996) dão o dia seguinte: 27/02/2014, 14/08/2019, 21/08/2022, 12/08/2023
+- SGP1-007 (baixa) D artilheiros — 2002; 2003: Wikipédia en: 2002 "goalscorer = Mirko Grabovac (36 - all domestic competitions)"; 2003 "Top scorers": Peres de Oliveira 37, Aleksandar Đurić 32, Egmar Goncalves 29, Indra Sahdan 26 (a soma dá 30, 27, 24, 20; a en parece
+- SGP1-008 (baixa) A edições — 1988: A RSSSF tem a página sing88.html, só com a Presidents Cup 1987/88 (nenhuma tabela da liga) | SUGESTÃO: "a página da RSSSF (sing88) só tem a copa"; fonte: https://www.rsssf.org/tabless/sing88.html; mexer em: coleta/sgp-1/
+
 ## 10. Arquivos e comandos
 
 Código em `coleta/sgp-1/`:

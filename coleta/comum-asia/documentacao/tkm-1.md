@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 3740 (3664 com placar); **gols:** 11031; **gols com autor:** 2091 (19%); **cartões:** 0.
 - **Clubes:** 33; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 34 edições; **tabelas publicadas guardadas para conferência:** 332 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 330f3215.
+- **No banco:** ainda não; **último commit do pacote:** 1db46040.
 - **Observação da competição:** Ýokary Liga (Türkmenistan 1. Toparlar), a liga nacional desde a independência, em 1992; o campeonato da RSS Turcomena (1937/38 a 1991), uma liga regional sem os clubes das divisões soviéticas, não entra
 
 ## 2. Edições, fontes e regras
@@ -131,7 +131,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2003: o Garagum foi suspenso depois do 2º turno, e todos os jogos dele no 3º e no 4º turnos foram dados 0-3 (RSSSF: "Garagum were suspended due to repeated failures to show up"); a RSSSF dá três dos quatro jogos entre Asudalyk e Şagadam com o Asudalyk em casa (o 3-0 dado da 6ª rodada, "for Shagadam's breach of regulations", o 0-2 da 15ª e o 2-2 da 33ª); um deve ter o mando trocado, sem dizer qual: fica como na RSSSF (a tabela fecha com os jogos)
 - 2004: o Garagum Türkmenabat (o Lebap) desistiu antes do campeonato, por problemas financeiros (RSSSF)
 - 2005: o Asudalyk desistiu antes do campeonato (RSSSF: "apparently withdrew")
-- 2008: o Köpetdag desistiu antes do campeonato, por problemas financeiros; o Bagtyýarlyk (o Lebap, com o nome de julho em diante) desistiu no meio da temporada, e os jogos restantes dele foram dados 0-3 (RSSSF); a tabela da Wikipédia tem outros gols no FK Aşgabat (48-4) e no Şagadam (20-19); fica a da RSSSF; 36 jogo(s) de rodada com intervalo de datas na RSSSF (D-228): 36 sem data, com o intervalo na observação
+- 2006: 3 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota
+- 2008: o Köpetdag desistiu antes do campeonato, por problemas financeiros; o Bagtyýarlyk (o Lebap, com o nome de julho em diante) desistiu no meio da temporada, e os jogos restantes dele foram dados 0-3 (RSSSF); a tabela da Wikipédia tem outros gols no FK Aşgabat (48-4) e no Şagadam (20-19); fica a da RSSSF; 36 jogo(s) de rodada com intervalo de datas na RSSSF (D-228): 36 sem data, com o intervalo na observação; 8 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota
 - 2009: 38 jogo(s) de rodada com intervalo de datas na RSSSF (D-228): 38 sem data, com o intervalo na observação
 - 2010: a tabela da Wikipédia dá 15 gols pró ao Şagadam, e a da RSSSF 12 (a da RSSSF fecha com os jogos); 1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando); 9 jogo(s) de rodada com intervalo de datas na RSSSF (D-228): 1 sem data, com o intervalo na observação, e 8 com o dia do Soccerway, dentro do intervalo
 - 2011: a RSSSF só tem a tabela, e o ogol não tem os jogos: os jogos são os das duas matrizes de resultados da Wikipédia (turnos 1 e 2, turnos 3 e 4), sem a data; FK Aşgabat x Altyn Asyr (7ª rodada) foi dado como derrota aos dois (RSSSF: "awarded a 0-0 loss to both"; Wikipédia: "Both credited with a forfeit"): fica sem placar; a RSSSF conta o FK Aşgabat x Altyn Asyr da 7ª rodada como derrota dos dois ("2 more losses than wins"), e a Wikipédia como empate com 1 ponto a menos para cada um: os pontos são os mesmos; fica a RSSSF
@@ -145,7 +146,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2019: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2020: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2021: temporada curta (de outubro a dezembro, 14 rodadas); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; 2 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)
-- 2022: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+- 2022: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota
 - 2023: o Arkadag, clube novo da cidade nova de Arkadag, manda os jogos em Aşgabat; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2024: o Energetik Mary desistiu ou foi excluído na metade da temporada, depois de 16 jogos, e fica na tabela sem posição (RSSSF: "-.", "withdrew or excluded at halfway stage"); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2025: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
@@ -349,6 +350,17 @@ pelos números):
 - 1992: a tabela de confrontos dá 3 gols a menos ao Nebitçi do que a tabela final (três casas com 1 gol a menos, sem saber quais). A tabela da Wikipédia ru (93-12) é a soma dos confrontos, sem fonte, e não decide. 2003: um dos três Asudalyk x Şagadam com o Asudalyk em casa deve ter o mando trocado. Resolveria um jornal da época ou o KLISF (fora do ar em 26/12/2026).
 - Sem cartões em nenhuma temporada e sem autores de 2008 a 2024. A RSSSF não os dá. As fichas do ogol vêm sem autores e sem cartões (amostra de 18 fichas, de 2012 a 2024, em 26/12/2026). O transfermarkt não tem a liga. O Soccerway só dá o placar. Resolveria o site da federação ou a imprensa turcomena, jogo a jogo.
 - 1997/98: a tabela final de 28 rodadas existe no Sport-Express de 20/08/1998 (data/cache/se-tkm-1/) e fecha com uma correção (Şagadam 1-2-25). Ela dá o Dagdan em 2º e o Nisa em 3º. Espera a decisão do Guilherme: trocar a tabela de 20 rodadas da RSSSF por esta muda o vice.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tkm-1.md`):
+
+- TKM1-001 (alta) B rebaixados — 2002: A RSSSF dá "9.Akhal Ak-Dashayak ... Relegation play-off" ("no direct relegation, the bottom team to play promotion/relegation games with the first (very amateur) league winners") e o Ahal Ak-Dashayak joga 2003 (turkm03, 
+- TKM1-002 (media) B rebaixados — 1997/98; 2006; 2010; 2014; 2015: 1997/98: a própria RSSSF, depois da tabela, "Relegated: Bezmeyin / Promoted: Akhal Ak-Dashayak and Turan Tashauz" (a Wikipédia ru pinta o Büzmeýin de vermelho). 2006, 2010, 2014, 2015: a Wikipédia en marca "R"/"relegated
+- TKM1-003 (baixa) B saídas sem nota — 1992; 1993; 1994; 1996; 2000; 2003; 2005; 2008; 2011; 2016; 2017: RSSSF: 1992 Akhal "withdrew from the 1993 championship"; 1993 "Balkan, Khazar, Kolkozchi, and TSHT disappeared" (a Wikipédia en marca os 4 como "R"); 2017 Wikipédia en "Exceptionally there will be no relegation". Herdado
+- TKM1-004 (alta) A vice / B classificação — 1997/98: Tabela final de 28 rodadas do Sport-Express de 20/08/1998: Köpetdag 75, Dagdan 64, Nisa 60, Nebitçi 41 (43-48), Lebap 29, Büzmeýin 26, Merw 24, Şagadam 5 (1-2-24: digitação, 1-2-25 fecha). Conferida pela revisão: cada li
+- TKM1-005 (media) C placares — 2015: Fonte nova, Soccerway: Ahal 2-5 FK Aşgabat (26/09) e Altyn Asyr 3-1 FK Aşgabat (25/11), como o ogol. A matriz da Wikipédia en (que a coleta tem e não cita nessa correção) dá Ahal 0–1 Altyn Asyr no 1º turno e Ahal 2–5 FK 
+- TKM1-006 (baixa) C datas (D-246) — 2007; 2008; 2022: D-246: "data incerta (a página: 09/12?)". A coleta já disse que a D-246 falta nestas ligas (bloco de regras comuns). | SUGESTÃO: nota da D-246 nos jogos desses cabeçalhos; fonte: https://www.rsssf.org/tablest/turkm2022.h
+- TKM1-007 (baixa) D artilheiros (D-75) — 2005: D-75: artilheiro só com duas fontes que se conferem. Wikipédia en e ru de 2005 não têm a lista. | SUGESTÃO: tirar o artilheiro de 2005 (ou deixar com nota "só a RSSSF; a soma dos gols com autor dá 27") até uma 2ª fonte; 
+- TKM1-008 (baixa) C mando — 2012: Soccerway (fonte nova) dá Altyn Asyr 2-2 Ahal em 03/10/2012, como o ogol: duas fontes contra a lista da RSSSF; o Altyn Asyr fica com 3 dos 4 jogos do par em casa (comum quando os dois jogam em Aşgabat). | SUGESTÃO: volta
 
 ## 10. Arquivos e comandos
 

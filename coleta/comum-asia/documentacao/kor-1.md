@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 7391 (7389 com placar); **gols:** 18693; **gols com autor:** 18659 (100%); **cartões:** 25492.
 - **Clubes:** 26; **artilheiros:** 44 edições com artilheiro (44 linhas, com empates).
 - **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** bf9fb8f9.
+- **No banco:** sim; **último commit do pacote:** 579d7606.
 - **Observação da competição:** K League (1983-2012) e K League 1 (2013 em diante)
 
 ## 2. Edições, fontes e regras
@@ -350,7 +350,8 @@ CLUBES: código -> (nome de exibição, cidade, província). Código que falta a
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/kor-1.md`):
 
-- RC5-332 (baixa) D autores (fonte do gol) — 1984 a 2002; 2026: A RSSSF confere os de 1991, 1993, 1995, 1996, 1997, 1999, 2001 e 2002 (ex.: skor97 'Kim Pan-Geun 45+', 'Oleg Elyshev 90'); os 6 de 1984 a 1990 só têm a ko. | SUGESTÃO: fonte 'Wikipédia ko (NNNN년 K리그의 경기 결과)' nesses 23 go
+- RC5-353 (media) C data — 1987: a RSSSF dá '1987/04/25 POSCO Atoms 1-5 Yukong Elephants [Pohang]' e '1987/04/22 Lucky-Goldstar 1-0 POSCO Atoms [Olympic Stadium, Seoul]'; a Wikipédia ko também dá 25/04 (a coleta avisou no recado) | SUGESTÃO: 1987-0017 e
+- RC5-354 (baixa) D autores (fonte do gol) — 1990: o mesmo caso do RC5-332, que não estava na lista dos 24 (a coleta avisou no recado) | SUGESTÃO: fonte 'RSSSF e Wikipédia ko (1990년 K리그의 경기 결과)' nesse gol; fonte: https://ko.wikipedia.org/wiki/1990년_K리그의_경기_결과 ; mexer em:
 
 ## 10. Arquivos e comandos
 

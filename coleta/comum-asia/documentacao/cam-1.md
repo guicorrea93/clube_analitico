@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 2219 (2219 com placar); **gols:** 8463; **gols com autor:** 682 (8%); **cartões:** 0.
 - **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 22 edições; **tabelas publicadas guardadas para conferência:** 287 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 8cc9b2b6.
+- **No banco:** ainda não; **último commit do pacote:** 804ad8a8.
 - **Observação da competição:** campeonato nacional desde 1982 (de 1982 a 2002 só o campeão é conhecido; C-League e, desde 2022, Cambodian Premier League); 1965, os anos sem liga (2001, 2003 e 2004) e as copas não entram
 
 ## 2. Edições, fontes e regras
@@ -345,6 +345,14 @@ provada com os clubes de hoje: um cadastro cada.
 - 2005 a 2008 com jogos e tabelas parciais (30, 22, 24 e 75 jogos): 2005 só com o topo da tabela; 2006 só com a tabela da 4ª rodada de 9; 2007 só com jogos, saldo e pontos; 2008 sem os gols dos jogos sem placar. 2000 está sem os jogos da primeira fase. Em 26/12/2026 não deram nada: as colunas do nationalradio.com no Web Archive (só prosa), o globalsportsarchive (2006 a 2008 sem jogos) e o Soccerway (começa em 2010). Resolveriam os arquivos do Cambodge Soir ou do Phnom Penh Post (o site bloqueia, 403).
 - Mando não confiável em 2008 e 2009 (RSSSF) e em 2011 (ogol): o mesmo mandante nos dois turnos em 20, 33 e 20 pares. O globalsportsarchive de 2009 copia a RSSSF; o Soccerway e o globalsportsarchive de 2011 dão o mesmo mando do ogol (conferido em 26/12/2026, coleta/cam-1/conferir_sw_gsa.py). Em 2014 o ogol, o Soccerway e o globalsportsarchive invertem o mando de 22 a 32 jogos; fica o da RSSSF, que só repete 1 par (eles repetem 7 a 9). Resolveriam os boletins da FFC ou uma matriz de resultados de fonte independente.
 - Identidade sem fonte depois das pesquisas de 24/12 e 26/12/2026 (onde se procurou está na docstring do clubes_cam.py): Kampong Cham (2019) x Kampong Cham Province (campeão de 1988), juntos como "a confirmar".
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/cam-1.md`):
+
+- CAM1-001 (alta) B rebaixados — 2011: Wikipédia en 2011 Cambodian League (result9=R, result10=R, "Relegation"); os dois não estão em 2012 (RSSSF cambod2012 e o próprio pacote: entram Boeung Ket e Western Phnom Penh); a RSSSF cambod2011 não marca | SUGESTÃO: 
+- CAM1-002 (alta) B rebaixados — 2019: RSSSF cambod2019: "NB: eventually only Kampong Cham were relegated"; Wikipédia en 2019 (status_KPC=R, "Relegation to 2020 Cambodian Second League"); não está em 2020 | SUGESTÃO: Kampong Cham "rebaixado"; mexer em: coleta
+- CAM1-003 (baixa) B rebaixados (nota D-269) — 2008; 2015: RSSSF cambod08: "NB: Spark FC and Kampot FC were promoted ...; as Kampot withdrew, Phuchung Neak remain in CPL for 2009"; RSSSF cambod2016: o Western Phnom Penh está na 1ª divisão de 2016 (a do Build Bright United, que d
+- CAM1-004 (baixa) E nome de clube — 2000; 2005; 2006: o banco já tem "Royal Navy" como nome de fonte do Royal Navy (Auckland) (nzl-copa, clube_nome) e a hkg-1 usa "Royal Navy (Hong Kong)"; a própria coleta trocou "Military Police" por "Military Police de Phnom Penh" pelo me
+- CAM1-005 (baixa) D artilheiros (fonte nova) — 2011 a 2025/26: os artigos das temporadas na Wikipédia en dão o artilheiro (ex.: 2011 Oiboh Julius 28) e o transfermarkt KHM1 tem a lista de artilheiros (2ª fonte, D-75) | SUGESTÃO: preencher onde as duas batem; mexer em: coleta/cam-1/e
 
 ## 10. Arquivos e comandos
 

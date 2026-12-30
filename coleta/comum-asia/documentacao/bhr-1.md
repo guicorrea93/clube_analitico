@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 2875 (2875 com placar); **gols:** 8345; **gols com autor:** 306 (4%); **cartões:** 0.
 - **Clubes:** 25; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 34 edições; **tabelas publicadas guardadas para conferência:** 375 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 8e36434a.
+- **No banco:** ainda não; **último commit do pacote:** c33835cc.
 - **Observação da competição:** liga nacional desde 1956/57 (Bahraini Premier League; liga de classificação em 2002 e 2008/09; First Division League de 2009/10 a 2016/17); de 1956/57 a 1982/83 e em vários anos dos 80 e 90 só os campeões
 
 ## 2. Edições, fontes e regras
@@ -135,9 +135,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1984/85: na última rodada o Muharraq perdeu por W.O. o jogo com o Al-Ahli, por indisciplina (RSSSF: "had they won the match, they would have won the championship")
 - 1988/89: a RSSSF só tem a tabela do meio do turno (9 rodadas, "Table at half-way stage") e o campeão ("Champions at end of season: Bahrain"); a classificação final só tem o campeão
 - 1994/95: a RSSSF tem a tabela final e só 6 resultados soltos ("Known results", sem a data)
-- 1995/96: a RSSSF e a Wikipédia só têm o quadrangular final ("Championship Playoff", 4 clubes, sem os jogos); a primeira fase não é conhecida; classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos
+- 1995/96: a RSSSF e a Wikipédia só têm o quadrangular final ("Championship Playoff", 4 clubes, sem os jogos); a primeira fase não é conhecida; classificação: cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela)
 - 1998/99: a RSSSF dá a data só de alguns jogos; nos outros, só o intervalo dos dias da rodada ("Round 2 [Dec 2-4]"): pela D-228, o jogo fica sem a data, com "data entre ..." na observação
-- 1999/00: depois da 1ª fase a RSSSF diz que o Al-Hilal não caiu e o Qalali também subiu: 12 clubes em dois grupos; a tabela da 1ª fase da RSSSF dá 11 pontos ao Qalali com 2 vitórias, 4 empates e 4 derrotas (seriam 10; os jogos fecham com as vitórias, os empates e os gols); a Wikipédia copia com "1 bonus point?"; fica o número da RSSSF, sem explicação; Qalali: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus); classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata); correção na página da RSSSF: Championship Playoff, grupo A, 6ª rodada: o jogo abandonado aos 77 minutos com 0-2 conta na tabela da RSSSF com esse placar (Muharraq 6 jogos, 4-2-0, 15-8; East Riffa 6 jogos, 3-1-2, 11-8; sem ele os dois ficam com 5 jogos e 2 gols a menos): o resultado foi mantido
+- 1999/00: depois da 1ª fase a RSSSF diz que o Al-Hilal não caiu e o Qalali também subiu: 12 clubes em dois grupos; a tabela da 1ª fase da RSSSF dá 11 pontos ao Qalali com 2 vitórias, 4 empates e 4 derrotas (seriam 10; os jogos fecham com as vitórias, os empates e os gols); a Wikipédia copia com "1 bonus point?"; fica o número da RSSSF, sem explicação; Qalali: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus); classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata); correção na página da RSSSF: Championship Playoff, grupo A, 6ª rodada: o jogo abandonado aos 77 minutos com 0-2 conta na tabela da RSSSF com esse placar (Muharraq 6 jogos, 4-2-0, 15-8; East Riffa 6 jogos, 3-1-2, 11-8; sem ele os dois ficam com 5 jogos e 2 gols a menos): o resultado foi mantido
 - 2000/01: a RSSSF só tem os jogos do 1º turno (11 rodadas); Malkiya: -3 ponto(s) na tabela (RSSSF; punição ou bônus)
 - 2001/02: liga de classificação de fevereiro a maio de 2002, turno único com 18 clubes, depois das fusões de clubes da reforma de 2001/02 (RSSSF: "top-10 will build Premier Division 2002/03, bottom-8 will form First Division 2002/03"); Al-Muharraq e Al-Ahli empataram nos pontos (46): título do Muharraq pelo saldo
 - 2007/08: a RSSSF dá 56 pontos ao Al-Muharraq com 16 vitórias, 4 empates e 2 derrotas (seriam 52; os jogos fecham com as vitórias, os empates e os gols); a Wikipédia copia com "+4?"; fica o número da RSSSF, sem explicação (o título não muda: o 2º tem 42); Al-Muharraq: +4 ponto(s) na tabela (RSSSF; punição ou bônus)
@@ -349,6 +349,14 @@ pelas tabelas dos artigos das temporadas:
 - Sem cidade conhecida: Al-Nasr (Bahrein), campeão de 1958/59, e Al-Khaleej (Bahrein), de 1988/89; o kooora ou a lista de clubes do Ministério da Juventude e Esportes do Bahrein dariam a cidade (a busca na Wikipédia ar e na web de 26/12/2026 não achou).
 - Pontos sem explicação na RSSSF: Qalali com +1 na 1ª fase de 1999/00 e Al-Muharraq com +4 em 2007/08 (a Wikipédia copia com '?'; o Soccerway de 2007/08 não tem a tabela na página); a imprensa da época explicaria.
 - Identidade sem fonte depois da pesquisa de 24/12 e 26/12/2026 (onde se procurou está na docstring do clubes_bhr.py): Al-Nasr (Bahrein); Al-Khaleej (Bahrein).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/bhr-1.md`):
+
+- BHR1-001 (media) B rebaixados — 1998/99; 2005/06: RSSSF: 2005/06 "eventually Bahrain's relegation was annulled and the top level extended to 12 clubs" (bah06); 1998/99 o Al-Hilal joga o grupo 2 de 1999/00 (bah00; a liga foi a 12). Herdado de UZB1-011 (readmitidos). | SU
+- BHR1-002 (media) B rebaixados — 2003/04; 2004/05; 2006/07; 2008/09; 2023/24: RSSSF: 2004/05 "Manama lost playoff against Malikiya"; 2008/09 "Hadd relegated"; 2006/07 e 2023/24 "Relegation Playoff" e fora em seguida (2024/25: o Soccerway tem Al-Hidd 1-3 Malkiya na repescagem); 2003/04 10º abaixo d
+- BHR1-003 (baixa) B saídas sem nota — 2000/01; 2009/10: RSSSF: 2000/01 sem marca (Qalali se funde no Al-Hidd em 2002); 2010/11 "withdrew, results annulled" (a nota está só em 2010/11). | SUGESTÃO: nota na linha ("fundiu-se no Al-Hidd em 2002"; "desistiu de 2010/11, jogos anul
+- BHR1-004 (baixa) C mando — 2014/15; 2015/16; 2022/23: Soccerway (fonte nova) dá o outro mando nesses 5 jogos, o que equilibra o par. Nos outros 54 jogos em que o Soccerway dá o mando trocado, o par do pacote já é equilibrado (é só a ordem de quem aparece primeiro; quase tud
+- BHR1-005 (baixa) D artilheiros — 2003/04-2024/25: A Wikipédia ar tem a lista "الهدافين" de 2003/04 a 2024/25 (ex.: 2006/07 Rico, Al-Muharraq, 25; 2021/22 Mahdi Abduljabbar, Manama, 17). Com a Wikipédia en das temporadas seriam 2 fontes (D-75), se não forem cópia uma da 
 
 ## 10. Arquivos e comandos
 

@@ -7,8 +7,8 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Edições:** 53, de 1973/74 a 2025/26; 21 sem jogos.
 - **Jogos:** 4581 (4581 com placar); **gols:** 14679; **gols com autor:** 11693 (80%); **cartões:** 5209.
 - **Clubes:** 23; **artilheiros:** 21 edições com artilheiro (21 linhas, com empates).
-- **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 522 linhas.
-- **No banco:** sim; **último commit do pacote:** 0f77fe8f.
+- **Classificação final:** 52 edições; **tabelas publicadas guardadas para conferência:** 528 linhas.
+- **No banco:** sim; **último commit do pacote:** 9f1d5512.
 - **Observação da competição:** UAE Football League (1973/74-2007/08) e UAE Pro League (2008/09 em diante); 1973/74 declarado oficial em 2001
 
 ## 2. Edições, fontes e regras
@@ -110,7 +110,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1991/92: pontos corridos, 16 clubes (sem jogos: só a tabela final)
 - 1992/93: pontos corridos, 12 clubes (sem jogos: só a tabela final)
 - 1993/94: pontos corridos, 10 clubes; desempate do título
-- 1994/95 a 1996/97: pontos corridos, 10 clubes (sem jogos: só a tabela final)
+- 1994/95 a 1995/96: pontos corridos, 10 clubes (sem jogos: só a tabela final)
+- 1996/97: duas fases de pontos corridos (10 clubes e depois 6, com bônus; sem jogos: só as tabelas)
 - 1997/98: duas fases de pontos corridos (10 clubes e depois 8, com bônus)
 - 1998/99 a 2002/03: pontos corridos, 12 clubes
 - 2003/04: dois grupos de 6, grupo final de 4 e playoffs de classificação
@@ -126,6 +127,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Fases e grupos de cada edição com mais de uma fase:**
 
 - 1993/94: Liga (liga); Desempate do título (mata_mata, jogo_unico)
+- 1996/97: Primeira fase (liga); Segunda fase (liga)
 - 1997/98: Primeira fase (liga); Segunda fase (liga)
 - 2003/04: Primeira fase (grupos, 2 grupos); Grupo final (liga); Disputa do 5º lugar (mata_mata, ida_volta); Disputa do 7º lugar (mata_mata, ida_volta); Disputa do 9º lugar (mata_mata, ida_volta); Disputa do 11º lugar (mata_mata, ida_volta)
 - 2005/06: Liga (liga); Desempate do título (mata_mata, jogo_unico)
@@ -141,6 +143,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1988/89: a RSSSF tem só 2 jogo(s) da liga: ficam de fora
 - 1990/91: temporada cancelada (sem campeão)
 - 1995/96: a "Super League" dos 6 primeiros, disputada depois da liga e ganha pelo Al-Nasr, é outro torneio: o campeão oficial de 1995/96 é o Sharjah, 1º da liga (lista oficial)
+- 1996/97: duas fases: a 1ª com 10 clubes; os 6 primeiros foram à 2ª (o Al-Wahda com 3 pontos de bônus, no ajuste_pontos); os 4 últimos foram à 2ª fase da 2ª divisão (fora da edição). Ordem (D-02/D-74, bloco de 30/12/2026): a tabela da 2ª fase e depois os 4 últimos da 1ª; Al-Wahda de Abu Dhabi: +3 ponto(s) na tabela da RSSSF (bônus da 1ª fase)
 - 1997/98: duas fases: a 1ª com 10 clubes; os 8 primeiros foram à 2ª com bônus de 3, 2 e 1 ponto aos três primeiros da 1ª fase (o bônus está no ajuste_pontos); Al-Ain: +1 ponto(s) na tabela da RSSSF (bônus da 1ª fase); Sharjah: +2 ponto(s) na tabela da RSSSF (bônus da 1ª fase); Al-Wahda de Abu Dhabi: +3 ponto(s) na tabela da RSSSF (bônus da 1ª fase)
 - 1999/00: Al-Ain: +1 ponto(s) na tabela da RSSSF (punição ou bônus); Al-Nasr de Dubai: +4 ponto(s) na tabela da RSSSF (punição ou bônus); Al-Wahda de Abu Dhabi: +3 ponto(s) na tabela da RSSSF (punição ou bônus); Al-Wasl: +2 ponto(s) na tabela da RSSSF (punição ou bônus)
 - 2000/01: Ittihad Kalba: -1 ponto(s) na tabela da RSSSF (punição ou bônus)
@@ -242,6 +245,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
+- 1996/97: Al-Wahda de Abu Dhabi +3
 - 1997/98: Al-Ain +1
 - 1997/98: Sharjah +2
 - 1997/98: Al-Wahda de Abu Dhabi +3
@@ -315,10 +319,7 @@ minúsculas) -> nome. Grafia sem regra é erro (de propósito).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/uae-1.md`):
 
-- RC5-328 (media) C jogos (datas e ids mudados sem recado) — 2008/09: As datas novas conferem com a página uae09 da RSSSF (rodada 1 [Sep 19]/[Sep 20], 13 [Feb 20]/[Feb 21], 14 [Feb 28]/[Mar 1], 17 [Apr 17]/[Apr 18]): a mudança é boa; falta o aviso. | SUGESTÃO: pôr no recado as datas de 200
-- RC5-329 (media) E artilheiros (D-75: duas fontes) — 2011/12; 2016/17; 2020/21; 2022/23; 2025/26: A lista 'Top scorers by season' da Wikipédia en (UAE Pro League, com o Soccerway como referência) dá 2011/12 Gyan 22, 2016/17 Mabkhout 33, 2020/21 Mabkhout 25, 2022/23 Kodjo Laba 28 (sozinho) e não tem 2025/26: as duas f
-- RC5-330 (baixa) D autores (pênalti) — 2018/19 a 2025/26: O leitor (coleta/uae-1/baixar_uaepl.py, linha_do_tempo) aceita 'Penalty goal', mas o site não marca o pênalti (nenhum em data/coleta/uae-1/uaepl/*.json): o pênalti vira gol normal. | SUGESTÃO: marcar o pênalti por outra 
-- RC5-334 (baixa) D nomes de jogadores com caractere quebrado — 2002/03 a 2004/05: O apóstrofo do cp1252 lido como latin-1. | SUGESTÃO: 'Simba N’Diaye', 'Ahmed Dia’a'... (decodificar como cp1252); fonte: revisao/RC6/AS9/varredura.txt; mexer em: coleta/uae-1/ler_rsssf.py
+- RC5-344 (baixa) D autores (nomes) — 1998/99 a 2004/05: Mesma página da RSSSF (uae99 a uae05) e o site oficial | SUGESTÃO: a mesma normalização do AS11-N02; fonte: https://www.rsssf.org/tablesu/uae05.html ; mexer em: coleta/uae-1/ler_rsssf.py e coleta/uae-1/importar.py (nomes
 
 ## 10. Arquivos e comandos
 

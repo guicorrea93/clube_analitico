@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 8099 (8099 com placar); **gols:** 21552; **gols com autor:** 15957 (74%); **cartões:** 0.
 - **Clubes:** 133; **artilheiros:** 24 edições com artilheiro (27 linhas, com empates).
 - **Classificação final:** 65 edições; **tabelas publicadas guardadas para conferência:** 1386 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 153726db.
+- **No banco:** ainda não; **último commit do pacote:** 41d747dd.
 - **Observação da competição:** Jia-A League (1994-2003) e Chinese Super League (2004 em diante); de 1951 a 1993 (amador e semiprofissional) na parte 2
 
 ## 2. Edições, fontes e regras
@@ -309,7 +309,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Shanghai Port | Shanghai Shenhua |
 | 2026 | Dalian Yingbo | Chengdu Rongcheng |
 
-**Rebaixados marcados na classificação:** 94 em 40 edições (só onde a tabela publicada marca a queda); quem mais caiu: Yanbian Funde (5), Wuhan Optics Valley (5), Guangzhou FC (5), Guangzhou City (4), Jiangsu FC (3).
+**Rebaixados marcados na classificação:** 137 em 44 edições (só onde a tabela publicada marca a queda); quem mais caiu: Yanbian Funde (7), Wuhan Optics Valley (6), Guangzhou FC (6), Sichuan First City (5), Nanjing Army Unit (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -455,17 +455,11 @@ cada um) e pelo código do clube no ogol (o mesmo código passa por todos os nom
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/chn-1.md`):
 
-- RC5-301 (alta) B rebaixados — 1957, 1978-1982, 1985, 1988-1992: RSSSF chinahist: 1957 "Wuhan Sports Institute relegated."; a linha "-----" marca a zona de queda e a temporada seguinte confirma (os 4 de baixo somem e entram os 4 de cima da Division 2): 1978 13-16 Fujian, Jiangsu FC, S
-- RC5-302 (media) C jogos — 1960, 1963, 1977: Nesses grupos os outros pares que já tinham se enfrentado jogaram de novo com outro placar (1960 16-23: 6 de 7; 1963 13-21: 8 de 9; 1977 G1 1 de 2, 7-12 8 de 9, 23-28 7 de 8, 33-40 2 de 3): o grupo não levava resultados,
-- RC5-303 (media) C jogos — 1962: Em 1962 os pares que já se enfrentaram não jogaram de novo (os outros 13 pares levados têm todos o mesmo placar e o leitor os pulou). Esses 3 escaparam porque o zuqiuziliao muda o nome do time entre os quadros: "化工" x "辽
-- RC5-304 (media) C jogos — 1993: RSSSF china93, Championship Group, [Feb 28]: "Guangdong Hongyuan awd Dalian Hualu [awarded 2-0, Dalian forfeited]"; a tabela final conta o jogo (Dalian 6 1 0/4 1 4-5; Guangdong 9-9). Linha que o leitor não entende ("awd"
-- RC5-305 (alta) A vice — 1953: 3 fontes: RSSSF chinahist e a lista en (que parece copiar a RSSSF) dão NE vice; o zuqiuziliao 1953a (fonte K. Dalglish) dá "华东 - 东北 1:0（林耀清）（华东队获亚军，东北队列第三）" e "华东 - 铁路 2:1"; a 3ª fonte, Wikipédia zh 上海足球队 (citando o livr
-- RC5-306 (media) E clubes — 1960 (e 1956, 1957): A regra da própria coleta (clubes_chn.py: o clube de hoje quando o link da lista de campeões da Wikipédia aponta para ele; Shanghai = Shanghai Shenhua) põe o 3º de 1960 no Shenhua: a lista en dá "[[Shanghai Greenland She
-- RC5-307 (baixa) C fases — 1974, 1956 (e 1961, 1963, 1977): RSSSF chinahist: as frases são notas do texto, não o título do grupo (1974: "Positions 11-23 / Played in Xian. / Shanghai Youth and Gaungdong Youth qualified..."). | SUGESTÃO: 1974 "Positions 11-23" e "Championship Group
-- RC5-308 (baixa) C jogos — 1974, 1988: Nos mesmos grupos 13 (1974) e 13 e 14 (1988) pares jogaram de novo com outro placar; em 1988 todos os 12 já tinham se enfrentado no turno único da 1ª fase. O jogo existe (a contagem está certa); só a nota é falsa. | SUGE
-- RC5-309 (baixa) A edições — 1957, 1958: RSSSF chinahist 1957 e 1958: "NB: 3-2-1 points system" (vitória 3, empate 2, derrota 1; Beijing 1957: 8-3-0 = 30); em 1957 a ordem é pela média de pontos ("Positions decided on points average"). | SUGESTÃO: pontos_vitori
-- RC5-310 (baixa) E clubes — 1961-1963: RSSSF: "Beijing Sports T. [T.=Teachers]"; zuqiuziliao: "北京体师" (北京体育师范学院). | SUGESTÃO: "Beijing Sports Teachers" (B, C); fonte: https://www.rsssf.org/tablesc/chinahist.html ; mexer em: coleta/chn-1/clubes_chn.py, ANTIGAS
-- RC5-311 (baixa) A edições — 1993: RSSSF china93: 1ª rodada [Dec 31], última [Feb 28]. | SUGESTÃO: ano_inicio 1992 (ou nota) e "dezembro de 1992 a fevereiro de 1993"; fonte: https://www.rsssf.org/tablesc/china93.html ; mexer em: coleta/chn-1/historico.py 
+- RC5-337 (alta) B rebaixados — 1977: RSSSF chinahist 1977, Positions 13-18: linha tracejada depois do 16º e "NB: top-16 to first division 1978"; a Division 2 de 1978 (22 clubes) tem 20 deles (Air Force, Sichuan, Jilin, Kunming Army Unit, Anhui, Hunan...). É
+- RC5-338 (alta) B rebaixados — 1984: RSSSF chinahist 1984: a China Cup de outubro foi "to decide the composition of the league 1985"; "NB: group winners qualified for first level 1985 along with first 12 teams": o Sichuan perdeu o Group 1 das Positions 13-1
+- RC5-339 (alta) B rebaixados — 1963: RSSSF chinahist 1963: "NB: top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for 1964" (Shanghai e August 1st contados como 11º e 12º). Atenção: o 1º Beijing Youth e o 8º Liaoning Youth
+- RC5-340 (media) B rebaixados — 1964: RSSSF chinahist: a tabela de 1964 não tem linha, mas a Division 2 de 1964 sobe os 2 de cima da linha (Nanjing Army Unit e Jilin, que jogam o Championship de 1965), e em 1965 o Shenyang Youth está na Division 2 (Shenyang 
+- RC5-341 (baixa) B rebaixados — 1982, 1991: RSSSF chinahist 1983: houve Championship (Northern e Southern Group, "No Overall Champion because of National Games") e os 3 estão na Division 2 de 1983 ("Air Force and Guangzhou Army Unit did not play"; Guangzhou 2º); R
 
 ## 10. Arquivos e comandos
 

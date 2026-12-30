@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 2944 (2941 com placar); **gols:** 8925; **gols com autor:** 1415 (16%); **cartões:** 0.
 - **Clubes:** 57; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 417 linhas.
-- **No banco:** ainda não; **último commit do pacote:** eb950908.
+- **No banco:** ainda não; **último commit do pacote:** bf21215d.
 - **Observação da competição:** Higher League (Ligai Olii Tojikiston), a liga nacional desde a independência, em 1992; o campeonato da RSS Tajique (1937 a 1991), uma liga regional sem os clubes das divisões soviéticas, não entra
 
 ## 2. Edições, fontes e regras
@@ -43,7 +43,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | Década | Edições | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1990s | 8 | 135 | 30% | 0% | 93% | 0% | 0% | 0% | 2% | 0.0 |
-| 2000s | 10 | 836 | 63% | 0% | 69% | 0% | 0% | 6% | 17% | 0.0 |
+| 2000s | 10 | 836 | 56% | 0% | 69% | 0% | 0% | 6% | 17% | 0.0 |
 | 2010s | 10 | 1132 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 7 | 841 | 100% | 0% | 100% | 0% | 0% | 25% | 42% | 0.0 |
 
@@ -126,17 +126,18 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1996: o Pamir Dushanbe deixou de existir (RSSSF: "does not exist anymore, all players moved to Uzbekistan"); o Dinamo Dushanbe, campeão, era um clube novo ("a completely new club based on the Department of the Interior"); a RSSSF só tem a tabela final
 - 1997: o Pofanda (o Bofanda Dushanbe) e o Bokhtar Pyanj (o Bokhtar Panj) desistiram no 2º turno e tiveram todos os jogos dados aos adversários (RSSSF: "had all their matches awarded against them (including the head-to-head game)"); a RSSSF só tem 5 rodadas soltas
 - 1998: o Bakhtiyer Pyanj (o Bokhtar Panj) foi desclassificado depois da 14ª rodada, por não pagar a taxa de inscrição (RSSSF); a RSSSF só tem parte dos jogos ("Only some results available")
-- 1999: a RSSSF só tem parte dos jogos ("Known results"); os resultados sem placar ("bt.", "lt.") ficam de fora
+- 1999: a RSSSF só tem parte dos jogos ("Known results"); os resultados sem placar ("bt.", "lt.") ficam de fora; 5 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota
 - 2000: o Saddam Sarband foi retirado no fim do 2º turno, por não pagar uma multa, e o Umed Dushanbe entrou no lugar dele, fora de concurso ("hors-concours"), só nos 3º e 4º turnos (RSSSF: "Umed Dushanbe were admitted instead, though they play hors-concours"); a tabela final é a da RSSSF (decisão do Guilherme de 23/12/2026), com o Umed em 18 jogos e sem os do Saddam; a RSSSF só tem parte dos jogos ("Known results", das rodadas 19 a 36)
 - 2001: o Ravshan Kolob (o Ravshan Kulob) e o Lokomotiv Dushanbe desistiram antes do campeonato, por problemas financeiros, e foram trocados pelo Bofanda Dushanbe e pelo Poisk Dushanbe (RSSSF); a RSSSF só tem a 8ª rodada
 - 2002: a RSSSF só tem as rodadas 16 e 17
 - 2003: a RSSSF só tem as rodadas 1 a 4
-- 2004: o Safarbek Karimov Gozimalik (o Khuja Karim Gozimalik) desistiu depois da 22ª rodada, e os jogos seguintes dele foram dados aos adversários; o FK Uroteppa (o Istaravshan) foi excluído depois da 31ª rodada, por faltar a dois jogos; o Aviator (o Parvoz) mudou de Chkalovsk para Bobojon Ghafurov no começo da temporada (RSSSF); a RSSSF tem os jogos por rodada, sem as datas, e 4 resultados sem placar, que ficam de fora (16ª rodada: Aviator "drw" Vahsh; 32ª: Regar-TadAZ "bt." Hujand, CSKA "bt." Aviator, Danghara "lt." Vahsh); na 36ª, Uroteppa x Safarbek Karimov foi dado como derrota aos dois ("Awarded 0-3 against both"), sem placar
+- 2004: o Safarbek Karimov Gozimalik (o Khuja Karim Gozimalik) desistiu depois da 22ª rodada, e os jogos seguintes dele foram dados aos adversários; o FK Uroteppa (o Istaravshan) foi excluído depois da 31ª rodada, por faltar a dois jogos; o Aviator (o Parvoz) mudou de Chkalovsk para Bobojon Ghafurov no começo da temporada (RSSSF); a RSSSF tem os jogos por rodada, sem as datas, e 4 resultados sem placar, que ficam de fora (16ª rodada: Aviator "drw" Vahsh; 32ª: Regar-TadAZ "bt." Hujand, CSKA "bt." Aviator, Danghara "lt." Vahsh); na 36ª, Uroteppa x Safarbek Karimov foi dado como derrota aos dois ("Awarded 0-3 against both"), sem placar; 5 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 5 sem data
 - 2005: o BDA Dushanbe (o Varzob) e o FK Uroteppa (o Istaravshan) desistiram antes do campeonato (RSSSF)
-- 2006: a RSSSF só tem parte dos jogos
-- 2007: o Hosilot Danghara desistiu antes do campeonato (RSSSF: "withdrew before start of championship"); 11 clubes, cada um com uma rodada de folga
-- 2008: o Hima Dushanbe desistiu antes da temporada; o CSKA Pamir e o Saroykamar desistiram em novembro, e os jogos restantes deles foram dados 0-3 contra eles (RSSSF)
+- 2006: a RSSSF só tem parte dos jogos; 3 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 3 sem data; 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota
+- 2007: o Hosilot Danghara desistiu antes do campeonato (RSSSF: "withdrew before start of championship"); 11 clubes, cada um com uma rodada de folga; 44 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 44 sem data; 20 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota
+- 2008: o Hima Dushanbe desistiu antes da temporada; o CSKA Pamir e o Saroykamar desistiram em novembro, e os jogos restantes deles foram dados 0-3 contra eles (RSSSF); 3 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 3 sem data; 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota
 - 2009: o Spitamen Navkat desistiu depois do 1º turno, e os jogos restantes dele foram dados 0-3 contra ele (RSSSF: "all remaining matches are awarded 0-3 against them")
+- 2010: 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota
 - 2011: a RSSSF só tem a tabela: os jogos são os do ogol (quatro turnos, 40 rodadas); o ogol põe dois jogos do mesmo clube no mesmo dia em três casos (CSKA Pamir em 26/5, Shodmon em 28/5 e em 13/11): datas erradas do ogol, sem outra fonte para corrigir; os jogos do ogol não fecham a tabela da RSSSF (igual à da Wikipédia) em 3 clubes: Barkchi Hisor (o Energetik) 79-63 nos jogos e 78-64 na tabela; Khayr Vahdat 16-3-21 e 59-63 x 17-3-20 e 61-59; CSKA Pamir 17-4-19 e 68-68 x 16-4-20 e 65-69; a busca dos placares mostra que a tabela fecha com o CSKA Pamir 3-0 Khayr de 19/10 como 0-1 e mais um jogo do Khayr com o Energetik trocado (três combinações possíveis), mas não há outra fonte com os jogos (a RSSSF só tem a tabela, a Wikipédia não tem a matriz): ficam os placares do ogol
 - 2012: um jogo foi dado como derrota aos dois clubes (RSSSF: "2 more losses than wins as one match was awarded a 0-0 loss to both clubs"); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2013: o Pandzhsher (o Panjsher Balkh) desistiu, e todos os resultados dele foram anulados (RSSSF: "withdrew; all results annulled"): os jogos anulados ficam fora da tabela e do pacote (decisão do Guilherme de 23/12/2026); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares

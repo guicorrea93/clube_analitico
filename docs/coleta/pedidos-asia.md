@@ -2925,3 +2925,52 @@ Pendência que não tem como ser analisada depois de procurar de verdade em font
 - **`irn-1`, Sepahan 2000/01, "Amin Musavi" (1) / "Seyyed-Amin Musavi" (2)** (30/12, RC5-351): a lista de artilheiros da iran01 não chega a 3 gols; a Wikipédia en da temporada não tem autores; a busca não achou o jogador.
 - **`mas-1`, 8 pares com e sem prenome** (30/12, RC5-352): 2002 Selangor Aiman Wong / Aiman Wong Abdullah; 2003 Kelantan Akmal Tabarani / Akmal Ahmad Tabarani; 2004 Kedah Akmal Rizal Rakhli / Akmal Rizal Ahmad Rakhli; 2004 Penang Jose Barreto / Jose Marcio Barreto; 2004 Perlis Kaironnisam Hussain / Kaironnisam Sahabuddin Hussain; 2004 Sarawak Rodrigo Anderson / Rodrigo Anderson Silva e Fernando Manuel / Fernando Manuel Co (a soma 8; a RSSSF dá 9 e a en 6); 2009 Johor Darul Ta'zim Nurul Azwan Roya / Md Nurul Azwan Roya (a soma 9; ms e en dão 8). Nenhum dos nomes tem artigo na Wikipédia ms/en (API) e não há lista de artilheiros que feche.
 - **`ksa-1` (7 grupos) e `uae-1` (2 grupos) entre temporadas** (30/12, RC5-343/344): só diferem por apóstrofo ou maiúscula, mas em temporadas diferentes; a regra junta só no mesmo clube e temporada; o site oficial dos Emirados não tem id de jogador. Juntar entre temporadas pede decisão.
+
+## Bloco de regras comuns (parte 2 do recado de 30/12) — 30/12/2026
+
+Parte 2 do recado da revisão de 30/12: o bloco de regras comuns nas 47 ligas, D-263 (ordem: fase alcançada; pontos por jogo só entre os eliminados da mesma fase vindos de grupos de tamanhos diferentes; critério oficial; a classificação da página vale, D-74; a disputa do 3º decide o 3º), D-268 (o isento: a última fase de liga que todos jogaram), D-262 (o vice vem das fontes), D-246 nas que faltavam, D-228 pela página nos lotes 4 a 7, D-258 e D-259. Nas 10 do lote 1 da revisão entrou SÓ o bloco. Commits (no GitHub, push pelo hash; um por liga, de `8125225e` a `04285b90`): ban `8125225e`, phi `4222a10c`, tpe `af11d998`, syr `e0eb771e`, mya `63d599bd`, mng `79a3770e`, bhu `b151cd06`, prk `0c2a66fe`, ple `040176a0`, irq `54133cab`, jor `5f36ee79`, vie `a3bf6a36`, kuw `eb4271d3`, bhr `c33835cc`, tkm `1db46040`, tha `df4383a9`, chn `41d747dd`, bru `e6cb6565`, lao `16d10f94`, mac `448287df`, afg `41af7190`, nep `f2de5a94`, irn `25eecb3d`, mas `54add6fa`, sgp `bcb69008`, idn `bec4857a`, cam `804ad8a8`, oma `23723038`, lib `f3c2a96e`, ind `4d0fccde`, kgz `a15fae9f`, tjk `bf21215d`, qat `8b67f159`, ksa `7130102d`, uae `9f1d5512`, tls `0162574f`, sri `3d04c3b9`, yem `ae1362e0`, pak `4e50462b`, gum `c7862012`, nmi `53689fad`, aus `1e0f2837`, uzb `04285b90`. Sem mudança (já seguiam as regras): `hkg-1`, `mdv-1`, `jpn-1`, `kor-1`.
+
+**O que o bloco mudou no código:** o modelo `parte2.py` (e o código de ordem das outras ligas) ordenava os eliminados de cada fase pela posição no grupo antes dos pontos (opção C, recusada): agora `_ordem_eliminados` / `ordem_na_fase` / `ordem_playoff` (conforme a liga) põem a fase alcançada (o mata-mata conta como fase), e na mesma fase os pontos da última fase de liga que todos jogaram (por jogo só com grupos de tamanhos diferentes), depois saldo e gols pró; no mesmo grupo, a ordem da tabela; quem saiu no meio da fase ou foi desclassificado fica abaixo, com nota. D-259: a data do início fica, a do complemento só por dentro (`data_ordem`), com "suspenso em ... e completado em ...".
+
+**Campeão e vice:** nada mudou (titulos.py [] nas 47). **Rebaixados:** nenhuma marca mudou. **Partida_id:** nenhum mudou de jogo (as datas novas usam `data_ordem`). **Placares:** nenhum.
+
+**O 3º mudou em 18 edições, todas pela D-263 (decisão de 29/12):**
+- Pela disputa do 3º lugar (D-263 item 5): `ksa-1` 1981/82 Al-Nassr -> Al-Hilal (3-1), 1994/95 Al-Ettifaq -> Al-Riyadh (4-0), 1997/98 Al-Najma -> Al-Ahli (2-1); `nmi-1` 2019 Spring Paire -> Latte (7-2).
+- Pela fase alcançada (D-02): `ksa-1` 2002/03 Al-Nassr -> Al-Qadsiah e 2003/04 Al-Hilal -> Al-Ahli (2ª fase do playoff em escada); `nmi-1` 2017 Fall Sun Palace (quartas) -> Kanoa (semifinal).
+- Semifinalistas sem disputa do 3º, pelos pontos da última fase de liga dos dois (D-263 itens 2 e 3, D-268): `vie-1` 1991 Hải Phòng -> Thành phố Hồ Chí Minh (grupos de 6 e 7, por jogo: 1,58 x 1,10; **a RSSSF: "NB: Saigon Port finished 3rd"**); `irn-1` 1989/90 Daraei -> Malavan (28 x 27; **a "Final standings" da Wikipédia en dá o Malavan 3º**) e 1992/93 Keshavarz -> Tractor (21 x 18); `idn-1` 1995/96 Persipura -> Mitra Kukar, 1998/99 PSMS -> Persija, 1999/00 Persija -> Persikota, 2002 PSM -> Semen Padang, 2006 Persmin -> Persekabpas, 2014 Pelita Jaya -> Arema (grupos de 4, pontos crus; nenhuma página dá o 3º); `yem-1` 2019/20 Al-Ahli de Taiz -> Al-Tilal (7 x 5 no grupo B da fase final); `pak-1` 2001 Pakistan Police -> Pakistan Army (o grupo F ficou com 2 clubes pela desistência do KMC; pela ordem dos jogos dá o mesmo).
+
+**Liga a liga (as 10 do lote 1 primeiro, como a revisão pediu):**
+- `irq-1`: ordem muda em 9 edições (2004/05 a 2010/11, 2014/15, 2015/16), nenhum 3º; 2005/06 o Erbil fica 3º (o Al-Quwa, desclassificado da disputa, não sobe); Pires 2009/10 e Duhok 2015/16 (saíram no meio) abaixo, com nota; 2003/04 (abandonada, sem campeão) como estava. D-259: 2010/11 Al-Ramadi 1-0 Al-Sinaa (nota) e 201718-0239 em 27/04/2018.
+- `jor-1`: a ordem não muda (2003/04). D-246: 1999 Al-Jazeera 1-0 Al-Tura, "data incerta (a página: 04/11?)".
+- `vie-1`: ordem muda em 1986, 1987, 1989 e 1991 (o 3º de 1991 acima); Đà Nẵng 1989 (saiu no meio) abaixo, com nota.
+- `sgp-1`: nada muda. 1996 (duas séries que todos jogaram e a final): ficou a soma das séries (D-32, como Apertura/Clausura); pela D-268 ao pé da letra (só a Pioneer Series), o 3º passaria de Balestier Khalsa a Tanjong Pagar United: **pergunta ao Guilherme**.
+- `idn-1`: ordem muda em 12 edições (6 com o 3º acima); 1997/98 (interrompida) como estava. D-259: 22 jogos.
+- `cam-1`: a ordem não muda. D-259: 2015-0060 e 2020-0072.
+- `oma-1`: a ordem não muda (1985/86, só a observação).
+- `kuw-1`: ordem muda em 1991/92 (Kazma 6º, Al-Shabab 7º) e 1998/99 (Al-Yarmouk 6º, Al-Sahel 7º, por jogo); nenhum 3º. D-246: 4 jogos de 1999/00. D-259: 200809-0028 e 201819-0045.
+- `bhr-1`: nada muda (só o texto).
+- `tkm-1`: a ordem não muda. D-246: 11 jogos de 2006 e 2008; 2022-0100 no 30/11 do ogol.
+- `syr-1`: ordem muda em 1979/80, 2013, 2014, 2014/15, 2015/16, nenhum 3º. D-228: nota comum em 293 jogos. D-259: 2013-0084. Os 7 jogos de "[Feb 31-Mar 2]" de 1998/99 (dia que não existe) seguem sem data e sem nota.
+- `prk-1`: 2012 Pyongyang City 6º e Sobaeksu 7º, Kigwancha 10º e Myohyangsan 12º. D-228: nota própria vira a comum (150 jogos). D-246: 12 jogos de 2018/19 ganham o dia.
+- `lib-1`: 1991/92 (Homenmen 14º, Sagesse 15º, Al-Ahli de Saida 16º, Shabiba Mazraa 17º). D-228: 42 jogos. D-259: 202223-0066.
+- `kgz-1`: 1998 e 2003 por jogo (zonas de tamanhos diferentes), 2006. D-228: 6 jogos + 4 com o dia do ogol (D-245). D-246: 13 jogos.
+- `bru-1`: 2002 e 2003. D-228: 10 jogos. D-246: 21 notas. D-259: 3 jogos.
+- `sri-1`: 1988, 1989, 2007, 2008, 2013, 2015. D-246: 85 jogos ganham o dia. D-228: 100 notas. D-259: 12 jogos.
+- `yem-1`: 1990/91, 1999/00, 2019/20 (3º acima). D-228: 470 notas.
+- `pak-1`: 1960, 2001 (3º acima), 2003. D-246: 6 jogos de 2004.
+- `nmi-1`: 2017 Fall e 2019 Spring (3º acima); nota da fase em 6 edições. D-246: 8 jogos.
+- `irn-1`: 1970/71 e 1971/72 (fase regional por jogo), 1989/90, 1992/93 (3º acima), 1994/95. D-259: 2021-0016.
+- `ksa-1`: 5 edições (3º acima). D-246: 2002-0048 no 22/11/2001 do ogol.
+- `uae-1`: 1996/97 com as duas fases da página (a tabela da 2ª fase era lida como 2ª divisão): Al-Shabab 4º, Sharjah 6º; o 3º não muda. **Pergunta ao Guilherme:** 2003/04, a tabela final do grupo do título da página dá o Shabab Al-Ahli em 2º (13) e a lista oficial dá o Al-Shabab de Dubai como vice (não mexido, D-262).
+- `aus-1`: os eliminados na mesma rodada do playoff pela fase regular: 1984 (Melbourne Knights 5º, APIA 6º) e 1985 (Heidelberg 7º, Sydney Olympic 8º). D-259: 202223-0132 em 17/12/2022.
+- `chn-1`: entram 2 linhas que a página numera: 1973 8º Wuhan Optics Valley e 1977 6º Tianjin Jinmen Tiger ("did not participate"). 1961 fica só com os 9 do grupo final (a página não dá ordem nacional aos outros 19): para a revisão.
+- `mng-1`, `afg-1`, `oma-1`, `bhr-1`, `jor-1`: o código novo dá a mesma ordem.
+- Só datas: `ban-1` (D-228 9, D-246 1, D-259 3), `phi-1` (D-259 1), `tpe-1` (D-259 1), `mya-1` (D-246 1, D-259 2), `bhu-1` (D-246 2, D-259 2), `ple-1` (D-246 3, D-259 2), `tha-1` (D-259 1), `lao-1` (D-228 11, D-246 6, D-259 1), `mac-1` (D-228 47, D-246 5, D-259 2), `nep-1` (D-228 66, D-259 3), `mas-1` (D-259 3), `ind-1` (D-228 27, D-245 1), `tjk-1` (D-228 55, D-246 28), `qat-1` (D-259 1), `tls-1` (D-259 2), `gum-1` (D-228 8), `uzb-1` (D-259 2), `mng-1` (D-246 1, D-228 3).
+
+**Rebaixado acima de não rebaixado (só relato; a marca vem da fonte):** `syr-1` 2014 e 2015/16; `irq-1` 2004/05, 2006/07, 2009/10, 2010/11 (e 1993/94, de antes); `kuw-1` 1991/92; `lib-1` 1991/92; `kgz-1` 1998; `idn-1` 1996/97, 2002, 2014; `irn-1` 1994/95; `sri-1` 2015; `yem-1` 1999/00; `vie-1` 1989, 1998, 2012; `jor-1` 2003/04.
+
+**Para a revisão decidir (não aplicado):** `lao-1` 2014-0090 ficou no 08/03 do ogol pela D-246 (a página "[May 18?]" logo depois da 3ª rodada: pode ser adiado); `jpn-1` 2009-0252 Kashima 2-3 Kawasaki (07/10/2009, tufão) pode ser D-259, mas nenhuma página guardada dá o dia do complemento; a hora do ogol nos jogos D-259 de `bru-1` (2023, 2024/25) e `nep-1` (2023) é a do complemento (nas outras ligas a hora saiu); `uzb-1` 2019: a observação ainda conta "8 datas da RSSSF".
+
+**Ao agente 1:** recarregar, depois da reconferência e pelos commits acima, as que estão no banco (`tha-1`, `mas-1`, `aus-1`, `uzb-1`, `irn-1`, `ksa-1`, `uae-1`, `qat-1`); as outras só depois da 1ª revisão.
+
+**Prontas para a 1ª revisão:** ainda nenhuma das 26 dos lotes 4 a 7 (todas têm pendências de fonte: 123 itens; parte 3).

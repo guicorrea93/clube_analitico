@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 5968 (5968 com placar); **gols:** 17193; **gols com autor:** 15474 (90%); **cartões:** 4801.
 - **Clubes:** 43; **artilheiros:** 27 edições com artilheiro (29 linhas, com empates).
 - **Classificação final:** 66 edições; **tabelas publicadas guardadas para conferência:** 670 linhas.
-- **No banco:** sim; **último commit do pacote:** 494ec363.
+- **No banco:** sim; **último commit do pacote:** 7130102d.
 - **Observação da competição:** His Majesty's League (1957/58-1973/74, mata-mata), Liga de Classificação (1974/75), Premier League (1975/76-2006/07) e Pro League (2007/08 em diante), como o relatório oficial da federação (2025)
 
 ## 2. Edições, fontes e regras
@@ -380,9 +380,7 @@ CLUBES: nome de exibição -> (cidade, província). REGRAS: (regex sobre a grafi
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ksa-1.md`):
 
-- RC5-327 (media) C jogos (ids que mudaram de jogo) — 1992/93: Os ids passaram a seguir a ordem das datas novas. | SUGESTÃO: avisar o agente 1 no recado (os 2 ids de 1992/93 trocam de jogo, como a aus-1 1984) ou manter os ids antigos; fonte: git diff e0afcd3af a7661e6c0 -- data/cole
-- RC5-331 (baixa) B datas (finais) — 1992/93; 1993/94: A Wikipédia ar dá 23/07/1993 para a final de 1992/93 e 22/04, 23/04 e 30/04/1994 em 1993/94 (as outras 4 datas novas, as semifinais de 1992/93 e 2001/02, batem); nenhuma das duas cita fonte para o dia. | SUGESTÃO: nota '
-- RC5-333 (baixa) D nomes de jogadores com caractere quebrado — 2002/03 a 2005/06: O apóstrofo e as aspas do cp1252 (’ “ ”) lidos como latin-1. | SUGESTÃO: 'Ala’a Al-Kowaykabi', 'Modi N’Gay', 'Marcelo Tavarez "Camacho"' (decodificar a fonte como cp1252 ou trocar \x92 por ’ e \x93/\x94 por aspas); fonte
+- RC5-343 (baixa) D autores (nomes) — 1998/99 a 2005/06: Mesma página da RSSSF (sau99 a sau06), mesmo jogador | SUGESTÃO: normalizar o nome antes de gravar (comparar sem apóstrofo e aspas; 'al-' -> 'Al-') e unificar pela grafia mais frequente no clube; fonte: https://www.rsssf
 
 ## 10. Arquivos e comandos
 
