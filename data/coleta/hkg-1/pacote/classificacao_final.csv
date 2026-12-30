@@ -696,7 +696,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1990/91,6,Kui Tan,18,5,7,6,20,24,22,,,RSSSF (com o campeão da lista em cima),
 1990/91,7,Eastern (Hong Kong),18,4,8,6,21,22,20,,,RSSSF (com o campeão da lista em cima),
 1990/91,8,Hong Kong FC,18,6,2,10,14,34,20,,,RSSSF (com o campeão da lista em cima),
-1990/91,9,Sing Tao,18,3,5,10,13,35,14,,rebaixado,RSSSF (com o campeão da lista em cima),
+1990/91,9,Sing Tao,18,3,5,10,13,35,14,,,RSSSF (com o campeão da lista em cima),"a RSSSF (hk91) marca ""Relegated"", mas o Sing Tao ficou na 1ª divisão de 1991/92 (4º; o Lai Sun desistiu: ""NB: Lai Sun withdrew for 1991/92""); a Wikipédia dá status ""N"" (não rebaixado)"
 1990/91,10,Martini,18,1,5,12,7,29,8,,rebaixado,RSSSF (com o campeão da lista em cima),
 1991/92,1,South China,18,15,1,2,65,13,46,,campeao,RSSSF (com o campeão da lista em cima),
 1991/92,2,Eastern (Hong Kong),18,14,3,1,55,12,45,,,RSSSF (com o campeão da lista em cima),
@@ -747,14 +747,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1995/96,7,Eastern (Hong Kong),18,6,3,9,17,29,21,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)",
 1995/96,8,Mansion,18,6,2,10,20,37,20,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)",
 1995/96,9,Frankwell,18,4,7,7,23,23,19,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)",
-1995/96,10,Hong Kong FC,18,0,2,16,16,74,2,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)",
+1995/96,10,Hong Kong FC,18,0,2,16,16,74,2,,rebaixado,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","rebaixado (RSSSF hk96: ""Relegated: Hong Kong FC"", depois da tabela; Wikipédia: ""relegated = HKFC"")"
 1996/97,1,South China,24,19,4,1,65,25,61,,campeao,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)",campeão (venceu a final)
 1996/97,2,Double Flower,24,19,3,2,61,14,60,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)",vice (perdeu a final)
 1996/97,3,Sun Hei,24,11,2,11,37,46,35,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)",
 1996/97,4,Sing Tao,24,7,5,12,38,41,26,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)",
 1996/97,5,Happy Valley,24,7,5,12,34,42,26,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)",
 1996/97,6,Rangers (Hong Kong),24,7,2,15,24,51,23,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)",
-1996/97,7,Eastern (Hong Kong),24,2,3,19,20,60,9,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)",
+1996/97,7,Eastern (Hong Kong),24,2,3,19,20,60,9,,rebaixado,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","rebaixado (RSSSF hk97: ""Relegated: Eastern"", depois da tabela; Wikipédia: ""relegated = Eastern"")"
 1997/98,1,Double Flower,20,14,2,4,54,25,44,,campeao,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do título, 1º"
 1997/98,2,South China,20,12,3,5,47,39,39,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do título, 2º"
 1997/98,3,Happy Valley,20,10,4,6,45,28,34,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do título, 3º"
@@ -762,7 +762,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1997/98,5,Rangers (Hong Kong),20,7,5,8,28,33,26,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do rebaixamento, 1º"
 1997/98,6,Yee Hope,20,6,6,8,24,27,24,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do rebaixamento, 2º"
 1997/98,7,Sun Hei,20,5,5,10,24,33,20,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do rebaixamento, 3º"
-1997/98,8,Five-One-Seven,20,1,2,17,18,68,5,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do rebaixamento, 4º"
+1997/98,8,Five-One-Seven,20,1,2,17,18,68,5,,rebaixado,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do rebaixamento, 4º; rebaixado: último do grupo do rebaixamento (RSSSF hk98: ""Relegated"" na tabela do ""Relegation Playoff"", abaixo da linha; Wikipédia: ""relegated = Five-One-Seven"")"
 1998/99,1,Happy Valley,20,12,1,7,41,23,37,,campeao,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","campeão (venceu a final); grupo do título, 2º"
 1998/99,2,South China,20,9,7,4,30,20,34,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","vice (perdeu a final); grupo do título, 1º"
 1998/99,3,Yee Hope,20,8,5,7,41,39,29,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do título, 3º"
@@ -785,8 +785,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2000/01,4,Sun Hei,20,8,6,6,34,27,30,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do título, 4º"
 2000/01,5,Yee Hope,20,12,4,4,48,28,40,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do rebaixamento, 1º"
 2000/01,6,Rangers (Hong Kong),20,4,5,11,17,34,17,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do rebaixamento, 2º"
-2000/01,7,Po Chai Pills,20,1,6,13,14,50,9,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do rebaixamento, 3º"
-2000/01,8,Kitchee,20,1,4,15,9,50,7,,,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do rebaixamento, 4º"
+2000/01,7,Po Chai Pills,20,1,6,13,14,50,9,,rebaixado,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do rebaixamento, 3º; rebaixado: um dos 2 últimos do grupo do rebaixamento (RSSSF hk01: ""Relegated"" na tabela do ""Relegation Playoff""; e ""Relegated: Po Chai Pills, Kitchee""; Wikipédia: ""relegated = Po Chai Pills, Kitchee"")"
+2000/01,8,Kitchee,20,1,4,15,9,50,7,,rebaixado,"RSSSF (os jogos das fases, sem a final; a ordem pela final e pelos grupos)","grupo do rebaixamento, 4º; rebaixado: um dos 2 últimos do grupo do rebaixamento (RSSSF hk01: ""Relegated"" na tabela do ""Relegation Playoff""; e ""Relegated: Po Chai Pills, Kitchee""; Wikipédia: ""relegated = Po Chai Pills, Kitchee"")"
 2001/02,1,Sun Hei,12,8,3,1,27,13,27,,campeao,RSSSF (com o campeão da lista em cima),
 2001/02,2,Happy Valley,12,8,2,2,38,11,26,,,RSSSF (com o campeão da lista em cima),
 2001/02,3,South China,12,7,3,2,27,9,24,,,RSSSF (com o campeão da lista em cima),
@@ -800,8 +800,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002/03,4,South China,14,7,3,4,28,17,24,,,RSSSF (com o campeão da lista em cima),
 2002/03,5,Xiangxue Pharmaceutical de Guangzhou,14,5,2,7,14,19,17,,,RSSSF (com o campeão da lista em cima),
 2002/03,6,Fukien,14,4,2,8,17,33,14,,,RSSSF (com o campeão da lista em cima),
-2002/03,7,Double Flower,14,3,0,11,10,33,9,,,RSSSF (com o campeão da lista em cima),
-2002/03,8,Hong Kong FC,14,2,1,11,15,38,7,,,RSSSF (com o campeão da lista em cima),
+2002/03,7,Double Flower,14,3,0,11,10,33,9,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado (Wikipédia, artigo da temporada: ""relegated = Double Flower, HKFC"", status ""R""; a RSSSF hk03 não marca; não está na 1ª divisão de 2003/04)"
+2002/03,8,Hong Kong FC,14,2,1,11,15,38,7,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado (Wikipédia, artigo da temporada: ""relegated = Double Flower, HKFC"", status ""R""; a RSSSF hk03 não marca; não está na 1ª divisão de 2003/04)"
 2003/04,1,Sun Hei,18,14,2,2,47,18,44,,campeao,RSSSF (com o campeão da lista em cima),
 2003/04,2,Kitchee,18,14,0,4,43,19,42,,,RSSSF (com o campeão da lista em cima),
 2003/04,3,Happy Valley,18,12,2,4,42,23,38,,,RSSSF (com o campeão da lista em cima),
@@ -837,7 +837,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006/07,6,Happy Valley,18,7,4,7,27,29,25,,,RSSSF (com o campeão da lista em cima),
 2006/07,7,Tai Po,18,7,3,8,28,35,24,,,RSSSF (com o campeão da lista em cima),
 2006/07,8,Citizen (Hong Kong),18,5,4,9,26,32,19,,,RSSSF (com o campeão da lista em cima),
-2006/07,9,Hong Kong FC,18,3,2,13,12,46,11,,,RSSSF (com o campeão da lista em cima),
+2006/07,9,Hong Kong FC,18,3,2,13,12,46,11,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado (Wikipédia, artigo da temporada: ""relegated = HKFC"", status ""R""; a RSSSF hk07 não marca; não está na 1ª divisão de 2007/08)"
 2006/07,10,Hong Kong 08,18,1,2,15,11,53,5,,,RSSSF (com o campeão da lista em cima),
 2007/08,1,South China,18,11,3,4,51,17,36,,campeao,RSSSF (com o campeão da lista em cima),
 2007/08,2,Citizen (Hong Kong),18,10,4,4,31,22,34,,,RSSSF (com o campeão da lista em cima),
@@ -905,12 +905,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013/14,1,Kitchee,18,15,3,0,47,12,48,,campeao,RSSSF (com o campeão da lista em cima),
 2013/14,2,Hong Kong Pegasus,18,10,2,6,40,28,32,,,RSSSF (com o campeão da lista em cima),
 2013/14,3,South China,18,8,8,2,35,24,32,,,RSSSF (com o campeão da lista em cima),
-2013/14,4,Southern District,18,5,6,7,25,32,21,,,RSSSF (com o campeão da lista em cima),
+2013/14,4,Southern District,18,5,6,7,25,32,21,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: não entrou na Premier League nova (RSSSF hk2014: ""NB: Southern, Sun Hei and Citizen all relegated to the second level 2014/15""; Wikipédia: status ""R"")"
 2013/14,5,Rangers (Hong Kong),18,5,6,7,23,32,21,,,RSSSF (com o campeão da lista em cima),
 2013/14,6,Eastern (Hong Kong),18,5,6,7,34,37,21,,,RSSSF (com o campeão da lista em cima),
 2013/14,7,Yuen Long,18,5,5,8,25,33,20,,,RSSSF (com o campeão da lista em cima),
-2013/14,8,Sun Hei,18,5,4,9,32,41,19,,,RSSSF (com o campeão da lista em cima),
-2013/14,9,Citizen (Hong Kong),18,4,6,8,25,33,18,,,RSSSF (com o campeão da lista em cima),
+2013/14,8,Sun Hei,18,5,4,9,32,41,19,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: não entrou na Premier League nova (RSSSF hk2014: ""NB: Southern, Sun Hei and Citizen all relegated to the second level 2014/15""; Wikipédia: status ""R"")"
+2013/14,9,Citizen (Hong Kong),18,4,6,8,25,33,18,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: não entrou na Premier League nova (RSSSF hk2014: ""NB: Southern, Sun Hei and Citizen all relegated to the second level 2014/15""; Wikipédia: status ""R"")"
 2013/14,10,Metro Gallery,18,3,4,11,25,39,13,,,RSSSF (com o campeão da lista em cima),
 2014/15,1,Kitchee,16,11,3,2,40,18,36,,campeao,RSSSF (com o campeão da lista em cima),
 2014/15,2,Eastern (Hong Kong),16,10,3,3,34,20,33,,,RSSSF (com o campeão da lista em cima),

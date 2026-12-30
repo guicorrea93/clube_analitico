@@ -11,6 +11,8 @@
   com a divergência.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
   "temporada/assunto" para uma segunda nota).
+- REBAIXADO e NAO_REBAIXADO (revisão do rebaixamento, 30/12/2026): temporada -> {clube: nota com a prova}; o
+  importar.py (rebaixamento) marca ou desmarca o "rebaixado" da classificação final.
 """
 from __future__ import annotations
 
@@ -93,4 +95,35 @@ LINHAS_EXTRA: dict = {
     "1925/26": [(7, "Royal Garrison Artillery", 14, None, None, None, 18, 34, 9,
                  "a RSSSF não dá as vitórias, os empates e as derrotas (\"RGA's W-D-L record listed as 3 4 7, which is "
                  "clearly incorrect and should read either 3 3 8 or 2 5 7\"; a Wikipédia copia o 3-4-7)")],
+}
+
+# Revisão do rebaixamento (30/12/2026): o importar.py só marcava quem tinha "Relegated" na linha da tabela; ficavam de
+# fora o "Relegated: X" escrito depois da tabela, o último do grupo do rebaixamento (parte2.py) e as temporadas em que
+# só a Wikipédia dá o rebaixado. Fica rebaixado só quem a página prova, conferido contra a 1ª divisão do ano seguinte
+# (nenhum destes está nela). Os que caíram e foram readmitidos saem (NAO_REBAIXADO). Não entram: os que desistiram ou
+# não pediram a licença ("withdrew", "resigned", "did not apply"; ex.: Frankwell e Mansion em 1995/96, Metro Gallery em
+# 2015/16), a descida voluntária do Eastern à 3ª divisão em 2009 (só a Wikipédia; 9º de 13, a RSSSF não marca) e o
+# Hong Kong 08 de 2006/07 ("originally relegated, retained by HKFA", e depois desistiu).
+_R_DEPOIS = "rebaixado (RSSSF {arq}: \"Relegated: {txt}\", depois da tabela; Wikipédia: \"relegated = {wiki}\")"
+_R_GRUPO = ("rebaixado: último do grupo do rebaixamento (RSSSF {arq}: \"Relegated\" na tabela do \"Relegation "
+            "Playoff\"{mais}; Wikipédia: \"relegated = {wiki}\")")
+_R_WIKI = ("rebaixado (Wikipédia, artigo da temporada: \"relegated = {wiki}\", status \"R\"; a RSSSF {arq} não marca; "
+           "não está na 1ª divisão de {seg})")
+REBAIXADO: dict = {
+    "1995/96": {"Hong Kong FC": _R_DEPOIS.format(arq="hk96", txt="Hong Kong FC", wiki="HKFC")},
+    "1996/97": {"Eastern (Hong Kong)": _R_DEPOIS.format(arq="hk97", txt="Eastern", wiki="Eastern")},
+    "1997/98": {"Five-One-Seven": _R_GRUPO.format(arq="hk98", mais=", abaixo da linha", wiki="Five-One-Seven")},
+    "2000/01": dict.fromkeys(["Po Chai Pills", "Kitchee"], _R_GRUPO.format(
+        arq="hk01", mais="; e \"Relegated: Po Chai Pills, Kitchee\"", wiki="Po Chai Pills, Kitchee").replace(
+        "último do grupo do rebaixamento", "um dos 2 últimos do grupo do rebaixamento")),
+    "2002/03": dict.fromkeys(["Double Flower", "Hong Kong FC"], _R_WIKI.format(
+        wiki="Double Flower, HKFC", arq="hk03", seg="2003/04")),
+    "2006/07": {"Hong Kong FC": _R_WIKI.format(wiki="HKFC", arq="hk07", seg="2007/08")},
+    "2013/14": dict.fromkeys(["Southern District", "Sun Hei", "Citizen (Hong Kong)"],
+                             "rebaixado: não entrou na Premier League nova (RSSSF hk2014: \"NB: Southern, Sun Hei and "
+                             "Citizen all relegated to the second level 2014/15\"; Wikipédia: status \"R\")"),
+}
+NAO_REBAIXADO: dict = {
+    "1990/91": {"Sing Tao": "a RSSSF (hk91) marca \"Relegated\", mas o Sing Tao ficou na 1ª divisão de 1991/92 (4º; o Lai Sun "
+                            "desistiu: \"NB: Lai Sun withdrew for 1991/92\"); a Wikipédia dá status \"N\" (não rebaixado)"},
 }
