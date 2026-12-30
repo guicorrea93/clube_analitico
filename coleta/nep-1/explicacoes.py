@@ -27,9 +27,10 @@ JOGO_FORA: dict = {
 JOGO_CORRIGE: dict = {
     ("2010", "2010-04-30", "Friends Club", "New Road Team"): {
         "data": "2010-04-29",
-        "motivo": "o jogo começou em 29/04 e foi interrompido aos 38', com 0-2, pelo mau tempo; os 52 minutos restantes "
-                  "foram jogados em 30/04 (RSSSF: \"[remaining 52']\"); o 2-3 é o placar final, e os autores são os da "
-                  "linha de 30/04"},
+        # D-259 (regra comum, 30/12/2026): a nota começa com o texto padrão "suspenso em ... e completado em ..."
+        "motivo": "suspenso em 29/04/2010 e completado em 30/04/2010: o jogo foi interrompido aos 38', com 0-2, pelo mau "
+                  "tempo, e os 52 minutos restantes foram jogados em 30/04 (RSSSF: \"[remaining 52']\"); o 2-3 é o placar "
+                  "final, e os autores são os da linha de 30/04"},
 }
 CAMPO: dict = {
     "2023": "o placar de campo (1-0 para o Three Star, em 10/06/2023), como a tabela final de 11/06/2023 da RSSSF, decisão do "

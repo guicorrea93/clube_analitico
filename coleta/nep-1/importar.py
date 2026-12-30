@@ -15,6 +15,12 @@
 - Classificação: a tabela final da RSSSF, com o campeão em cima. Em 2023 a tabela do campo (11/06/2023), decisão do
   Guilherme (explicacoes.CAMPO).
 
+- Regras comuns (30/12/2026): D-228 (2000: a nota padrão "data entre 3 e 5/05 (a página dá só o intervalo)", fontes.entre);
+  D-259 (o jogo completado depois do minuto em que parou fica com a data do início e "suspenso em ... e completado em
+  ..."; 2010 por explicacoes.JOGO_CORRIGE, 2023 por fontes.suspensos; a ordem dos ids não muda). A ordem da
+  classificação das edições em fases (parte2.py: a Super League e depois os outros pela tabela da primeira fase, de
+  grupo único) já é a da D-263. Sem caso de D-246 e D-258 no trecho da liga.
+
 Uso: python coleta/nep-1/importar.py [temporada ...]   (ex.: 2000 2023)
 """
 from __future__ import annotations
@@ -409,7 +415,9 @@ def main() -> None:
                          "criterio": "pontos, saldo de gols, gols pró"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["data"] or "9999", j.get("rodada") or 0))
+        # a ordem dos ids pela data lida da página (D-259: o dia em que o jogo suspenso foi completado fica só por dentro)
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j.get("data_ordem") or j["data"] or "9999",
+                                                  j.get("rodada") or 0))
         if tp == "2000":   # sem as datas: pela rodada
             jogos = sorted(r["jogos"], key=lambda j: j.get("rodada") or 0)
         for k, j in enumerate(jogos, 1):

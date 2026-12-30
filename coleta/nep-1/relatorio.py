@@ -60,9 +60,10 @@ Alliance. À parte: o Annapurna Club (campeão de 1977 e 1982) do Ranipokhari; o
 (de 1972); o Brigade Boys Club do Boys Sports Club.
 
 **Regras:** placar oficial; o jogo dado de 2023 com o placar de campo (decisão do Guilherme); o jogo interrompido e
-completado no dia seguinte (2010, Friends Club x New Road Team) entra uma vez, com o placar final; jogos abandonados e
+completado depois (2010, Friends Club x New Road Team; 2023, dois jogos) entra uma vez, com o placar final, a data do
+início e "suspenso em ... e completado em ..." (D-259); jogos abandonados e
 jogados de novo ("abd") fora, na observação. Jogos: a RSSSF, com a data (em 2000 só o intervalo de cada rodada; os jogos
-ficam sem a data). O mando: o da lista da RSSSF (a liga é jogada no Dasharath, e a lista às vezes põe o mesmo clube na
+ficam sem a data, com "data entre ... (a página dá só o intervalo)", D-228). O mando: o da lista da RSSSF (a liga é jogada no Dasharath, e a lista às vezes põe o mesmo clube na
 frente nos dois jogos do par). Classificação: a tabela final da RSSSF, com o campeão em cima; nas edições em fases, a
 Super League e depois os outros pela primeira fase. Pontos por vitória: 3 em todas as edições com a tabela (a de 1981/82
 não diz). Artilheiro: o publicado (a lista "Topscorers" da RSSSF de 2000 a 2005/06; a lista de campeões da Wikipédia

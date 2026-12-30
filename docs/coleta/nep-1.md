@@ -43,9 +43,10 @@ Alliance. À parte: o Annapurna Club (campeão de 1977 e 1982) do Ranipokhari; o
 (de 1972); o Brigade Boys Club do Boys Sports Club.
 
 **Regras:** placar oficial; o jogo dado de 2023 com o placar de campo (decisão do Guilherme); o jogo interrompido e
-completado no dia seguinte (2010, Friends Club x New Road Team) entra uma vez, com o placar final; jogos abandonados e
+completado depois (2010, Friends Club x New Road Team; 2023, dois jogos) entra uma vez, com o placar final, a data do
+início e "suspenso em ... e completado em ..." (D-259); jogos abandonados e
 jogados de novo ("abd") fora, na observação. Jogos: a RSSSF, com a data (em 2000 só o intervalo de cada rodada; os jogos
-ficam sem a data). O mando: o da lista da RSSSF (a liga é jogada no Dasharath, e a lista às vezes põe o mesmo clube na
+ficam sem a data, com "data entre ... (a página dá só o intervalo)", D-228). O mando: o da lista da RSSSF (a liga é jogada no Dasharath, e a lista às vezes põe o mesmo clube na
 frente nos dois jogos do par). Classificação: a tabela final da RSSSF, com o campeão em cima; nas edições em fases, a
 Super League e depois os outros pela primeira fase. Pontos por vitória: 3 em todas as edições com a tabela (a de 1981/82
 não diz). Artilheiro: o publicado (a lista "Topscorers" da RSSSF de 2000 a 2005/06; a lista de campeões da Wikipédia
@@ -361,7 +362,7 @@ Wikipédia (2021/22 e 2023).
 - Jogos: RSSSF.
 - 12 clubes em turno e returno (2066/67 BS), a primeira liga desde 2006/07; a liga parou por muito tempo depois da rodada 18 (greve, a AFC President's Cup do Nepal Police e "technical reasons").
 - Friends Club x New Road Team (2010-04-29): a linha de 29/04 ("2-3 [abandoned at 0-2 in 38' due to bad weather]") é o começo do jogo que foi completado em 30/04 ("2-3 [remaining 52']"): fica um jogo só, o de 30/04, com a data de 29/04.
-- Friends Club x New Road Team: corrigido: o jogo começou em 29/04 e foi interrompido aos 38', com 0-2, pelo mau tempo; os 52 minutos restantes foram jogados em 30/04 (RSSSF: "[remaining 52']"); o 2-3 é o placar final, e os autores são os da linha de 30/04.
+- Friends Club x New Road Team: corrigido: suspenso em 29/04/2010 e completado em 30/04/2010: o jogo foi interrompido aos 38', com 0-2, pelo mau tempo, e os 52 minutos restantes foram jogados em 30/04 (RSSSF: "[remaining 52']"); o 2-3 é o placar final, e os autores são os da linha de 30/04.
 - a lista da RSSSF põe o mesmo clube na frente nos dois jogos de 27 pares: o mandante é só a designação da RSSSF (a liga é jogada no Dasharath, em Kathmandu: "all matches at Dasrath stadium", RSSSF 2004 e 2006/07).
 - correção na página da RSSSF: Tribhuvan Army 1-2 APF (rodada 20): o segundo ";" dos autores é vírgula; o 1-2 dá um gol ao Army e dois ao APF, e o Ganesh Lawati e o Top Bahadur Bista marcaram pelo APF em outros jogos da página (rodada 3: "Ganesh Lawati 87"; rodada 18: "Top Bahadur Bista 90").
 - Wikipédia: 12 linhas da tabela iguais às da RSSSF.
@@ -431,9 +432,7 @@ Wikipédia (2021/22 e 2023).
 - Jogos: RSSSF.
 - 14 clubes em turno e returno (2079/80 BS), de 3 de março a 10 de junho de 2023; a tabela é a do campo (11/06/2023), decisão do Guilherme de 23/12/2026: a RSSSF dá também a tabela de 18/06/2025, com o 3-0 dado ao Jawalakhel (o Jawalakhel 40 pontos, o Three Star rebaixado no lugar do APF), que a Wikipédia segue; a decisão foi revogada pelo Tribunal Superior de Patan em 25/02/2026, que mandou julgar de novo; o campeão (Church Boys United) não muda.
 - o ogol dá outro placar em 3 jogos (Nepal Police 0-0 Tribhuvan Army, 21/04: ogol 1-0; Sankata 1-1 New Road Team, 10/06: ogol 0-0; Machhindra 3-1 Manang Marshyangdi, 10/06: ogol 0-1) e o resultado invertido em 3 (Three Star 1-0 Satdobato, 13/03; Friends 2-1 Jawalakhel, 14/03; APF 1-0 Tribhuvan Army, 15/03: o ogol dá a vitória ao outro clube); a matriz de resultados da Wikipédia confirma a RSSSF nos 6, e os placares da RSSSF fecham a tabela; em outros 18 jogos o ogol só põe o outro clube como mandante (todos os jogos no Dasharath; fica o mando da RSSSF); a matriz da Wikipédia dá Khumaltar 3-1 Tribhuvan Army no 1º turno (RSSSF e ogol Tribhuvan Army 2-3 Khumaltar, 15/04) e tem as duas casas de Khumaltar x Sankata do 2º turno diferentes (3-0 e 0-3; a RSSSF e o ogol 0-3, 04/06); a tabela da Wikipédia é a da decisão de 2025 (Jawalakhel 11-7-8, 40-32; Three Star 6-11-9, 17-19); fica a RSSSF.
-- jogo sem placar na RSSSF, fora dos jogos: Himalayan Sherpa Club "abd" Tribhuvan Army Club (2023-04-29) [abandoned at 1-1 in 72' due to rain] (abandonado e jogado de novo).
-- jogo sem placar na RSSSF, fora dos jogos: Sankata Club "abd" Jawalakhel Youth Club (2023-04-29) [abandoned at 0-1 in 50' due to rain] (abandonado e jogado de novo).
-- ogol: 182 jogos; 158 placares iguais, 3 diferentes, 21 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 0 datas diferentes.
+- ogol: 182 jogos; 158 placares iguais, 3 diferentes, 21 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 2 datas diferentes.
 - Wikipédia: 12 linhas da tabela iguais às da RSSSF.
 - Matriz de resultados da Wikipédia: 180 jogos iguais, 1 diferentes, 1 par com as duas casas diferentes.
 - Diferenças: 2023-03-13 Three Star Club 1-0 Satdobato Youth Club (ogol, com o mando trocado: Satdobato Youth Club 1-0 Three Star Club); 2023-03-14 Friends Club 2-1 Jawalakhel Youth Club (ogol, com o mando trocado: Jawalakhel Youth Club 2-1 Friends Club); 2023-03-15 APF FC 1-0 Tribhuvan Army Club (ogol, com o mando trocado: Tribhuvan Army Club 1-0 APF FC); 2023-04-21 Nepal Police Club 0-0 Tribhuvan Army Club (ogol 1-0); 2023-06-10 Sankata Club 1-1 New Road Team (ogol 0-0); 2023-06-10 Machhindra FC 3-1 Manang Marshyangdi Club (ogol 0-1); tabela RSSSF x Wikipédia, Jawalakhel Youth Club: (26, 10, 7, 9, 39, 33) x (26, 11, 7, 8, 40, 32); tabela RSSSF x Wikipédia, Three Star Club: (26, 7, 11, 8, 18, 18) x (26, 6, 11, 9, 17, 19); matriz da Wikipédia FC Khumaltar 3-1 Tribhuvan Army Club, sem jogo do par com esse placar na RSSSF (jogos: Tribhuvan Army Club 2-3 FC Khumaltar, FC Khumaltar 2-2 Tribhuvan Army Club); matriz da Wikipédia com as duas casas diferentes: FC Khumaltar x Sankata Club: a casa do FC Khumaltar dá 3-0 e a do Sankata Club dá 0-3 (do ponto de vista do FC Khumaltar).

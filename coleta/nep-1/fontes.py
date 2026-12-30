@@ -20,8 +20,10 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
+from datas_rsssf import MESES  # noqa: E402
 from clubes_nep import clube  # noqa: E402
 from explicacoes import CAMPO, JOGO_FORA  # noqa: E402
 
@@ -74,20 +76,53 @@ def rsssf_jogos(tp: str, p: dict | None = None) -> list[dict]:
         elif j["awd"]:
             x["obs"].append(f"jogo dado (RSSSF: \"{o}\")")
         elif re.search(r"(?i)remaining", o):
-            pass   # o jogo completado em outro dia (2010): a nota vem de explicacoes.JOGO_CORRIGE
+            pass   # o jogo completado em outro dia: a nota vem de suspensos() (2023) ou de explicacoes.JOGO_CORRIGE (2010)
         elif o and not re.fullmatch(r"\w+\]?", o):
             x["obs"].append(f"RSSSF: \"{o}\"")
         if j["intervalo"] and not j["data"]:
-            x["obs"].append(f"sem a data: a RSSSF dá só o intervalo da rodada ({j['intervalo']})")
+            x["obs"].append(entre(j["intervalo"], tp))
         if re.search(r"(?i)\baet\b", o):
             x["prorrogacao"] = True
         saida.append(x)
+    suspensos(saida, p, tp)
     return saida
 
 
+def entre(intervalo: str, tp: str) -> str:
+    """D-228 (regra comum, 30/12/2026): a nota padrão do jogo da rodada com só o intervalo ("Round 1 [May 3-5]", 2000):
+    "data entre 3 e 5/05 (a página dá só o intervalo)" (antes: "sem a data: a RSSSF dá só o intervalo da rodada (May
+    3-5)"). O jogo já fica sem data (a ordem dos ids de 2000 é a das rodadas). Nenhuma outra fonte tem 2000."""
+    m = re.fullmatch(r"(\w+)\.?\s+(\d{1,2})\s*-\s*(\d{1,2})", intervalo.strip())
+    mes = MESES[m.group(1).lower()[:3]]
+    return f"data entre {int(m.group(2))} e {int(m.group(3))}/{mes:02d} (a página dá só o intervalo)"
+
+
+def suspensos(saida: list[dict], p: dict, tp: str) -> None:
+    """D-259 (regra comum, 30/12/2026): o jogo completado depois do minuto em que parou ("[remaining 40']", 2023) é um jogo
+    só, com o placar final, a data do início (a do "abd" do mesmo par, antes) e a nota "suspenso em ... e completado em
+    ..."; a data do fim fica só por dentro (data_ordem: a ordem dos ids não muda). O "abd" sai da lista dos sem placar.
+    Em 2010 o começo do jogo tem placar (não é "abd"): explicacoes.JOGO_FORA e JOGO_CORRIGE."""
+    abd = [dict(x, mandante=_c(x["mandante"], tp), visitante=_c(x["visitante"], tp)) for x in p["sem_placar"]
+           if x["tipo"] == "abd" and x["data"]]
+    for x in saida:
+        m = re.fullmatch(r"(?i)remaining (\d+)'", x["obs_fonte"].strip("[] "))
+        if not m or not x["data"]:
+            continue
+        a = [y for y in abd if (y["mandante"], y["visitante"]) == (x["mandante"], x["visitante"]) and y["data"] < x["data"]]
+        if not a:
+            continue
+        ini, fim = max(a, key=lambda y: y["data"])["data"], x["data"]
+        x["data_ordem"], x["data"], x["suspenso_de"] = fim, ini, ini
+        x["obs"].insert(0, f"suspenso em {ini[8:]}/{ini[5:7]}/{ini[:4]} e completado em {fim[8:]}/{fim[5:7]}/{fim[:4]} "
+                           f"(os {m.group(1)}' que faltavam; RSSSF: \"[{x['obs_fonte'].strip('[] ')}]\"); o placar é o final")
+
+
 def rsssf_sem_placar(tp: str) -> list[dict]:
-    return [dict(x, mandante=_c(x["mandante"], tp), visitante=_c(x["visitante"], tp))
-            for x in ler_rsssf.pagina(tp)["sem_placar"]]
+    """Sem o "abd" que foi completado depois (D-259: virou um jogo só, rsssf_jogos)."""
+    juntados = {(j["mandante"], j["visitante"], j["suspenso_de"]) for j in rsssf_jogos(tp) if j.get("suspenso_de")}
+    return [y for y in (dict(x, mandante=_c(x["mandante"], tp), visitante=_c(x["visitante"], tp))
+                        for x in ler_rsssf.pagina(tp)["sem_placar"])
+            if not (y["tipo"] == "abd" and (y["mandante"], y["visitante"], y["data"]) in juntados)]
 
 
 def _com_clube(t: list[dict], tp: str) -> list[dict]:
