@@ -49,9 +49,9 @@ Perozi Kabul. As 8 franquias da APL (2012) não têm ligação com os clubes de 
 
 **Regras:** placar oficial; jogos anulados fora (2013: 1; 2024/25: 9); resultados sem placar ("-", 2021) fora dos jogos,
 na observação; prorrogação e pênaltis do mata-mata da APL ("[aet, 7-8 pen]"). Jogos: a RSSSF (com a data; a 2024/25 de
-dezembro a janeiro). Todos os jogos da APL e da ACL de 2025 e 2026 em Cabul (o mandante é só a designação; a RSSSF e o
+dezembro a janeiro; o dia com "?" fica, com "data incerta (a página: 25/03?)", D-246). Todos os jogos da APL e da ACL de 2025 e 2026 em Cabul (o mandante é só a designação; a RSSSF e o
 ogol trocam o mando de alguns jogos). Classificação: a tabela final da RSSSF (2007 e ACL); na APL, o mata-mata e depois
-a fase de grupos, com os números da fase de grupos; em 1984 o pódio; nas outras da liga de Cabul e em 2021 o campeão (e
+os eliminados na fase de grupos pelos pontos dela, saldo e gols pró (D-263), com os números da fase de grupos; em 1984 o pódio; nas outras da liga de Cabul e em 2021 o campeão (e
 o vice). Pontos por vitória: 3. Artilheiro: o do quadro do artigo da temporada na Wikipédia, nos anos com o número de
 gols (2012 a 2015, 2020, 2024/25 e 2025).
 
@@ -237,7 +237,7 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 - Jogos: RSSSF.
 - primeira Afghan Premier League ("Roshan Afghan Premier League"), com as 8 franquias regionais criadas para ela (os jogadores escolhidos num programa de televisão, "Maidan-e-Sabz"); todos os jogos no estádio da federação, em Cabul.
 - autores dos gols de 2 jogo(s) pelas caixas de jogo da Wikipédia (13 gols).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos.
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os eliminados na fase de grupos (os 3ºs e os 4ºs) pelos pontos, saldo e gols pró da fase; os números são os da fase de grupos.
 - Grupo 1: De Maiwand Atalan à frente de De Spin Ghar Bazan com os mesmos 7 pontos (pelo saldo de gols).
 - Grupo 2: Oqaban Hindukush à frente de Mawjhai Amu com 1 ponto cada (pelo saldo de gols).
 - ogol: 15 jogos; 14 placares iguais, 0 diferentes, 1 com o mando trocado, 1 jogos da RSSSF sem par no ogol; 0 datas diferentes.
@@ -251,7 +251,7 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 - Jogos: RSSSF.
 - o Shaheen Asmayee 3-1 Oqaban Hindukush de 23/08 foi anulado ("annulled as both clubs fielded ineligible players") e jogado de novo em 23/09 (1-1): fica só o jogo de novo.
 - a tabela da Wikipédia dá 0-2-1 ao Mawjhai Amu no grupo 1 (com 1 ponto: a soma não fecha) e 8-2 de gols ao Oqaban Hindukush no grupo 2; a RSSSF dá 0-1-2 e 8-3, que os jogos confirmam (Simorgh 2-2 Mawjhai, Toofan 3-0 Mawjhai, Mawjhai 1-2 Spinghar; Shaheen 1-1 Oqaban, Maiwand 1-2 Oqaban, Abasin 1-5 Oqaban); o ogol dá Simorgh Alborz 12-0 Mawjhai Amu (29/08; a RSSSF e a caixa da Wikipédia 2-2, que fecha a tabela) e só tem o Shaheen 3-1 Oqaban anulado de 23/08, sem o jogo de novo de 23/09; fica a RSSSF.
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos.
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os eliminados na fase de grupos (os 3ºs e os 4ºs) pelos pontos, saldo e gols pró da fase; os números são os da fase de grupos.
 - Grupo 2: Oqaban Hindukush à frente de Shaheen Asmayee com os mesmos 7 pontos (pelo saldo de gols).
 - fora dos jogos (anulado): 2013-08-23 Shaheen Asmayee 3-1 Oqaban Hindukush (RSSSF: "annulled as both clubs fielded ineligible players").
 - correção na página da RSSSF: grupo 1: a tabela dá "4." ao De Spinghar Bazan (3 pontos) e "3." ao Mawjhai Amu (1 ponto), nessa ordem; pelos pontos e pela Wikipédia o De Spinghar Bazan é o 3º e o Mawjhai Amu o 4º.
@@ -268,7 +268,7 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 - Jogos: RSSSF.
 - a caixa de jogo e a tabela da Wikipédia dão Toofan Harirod 0-2 De Maiwand Atalan (11/09); a RSSSF e o ogol dão 0-1, que fecha a tabela da RSSSF; a Wikipédia também dá 10 gols sofridos ao Mawjhai Amu (a RSSSF 9, que os jogos confirmam: Oqaban 5-2, Shaheen 4-2 e 2-0 no Abasin); fica a RSSSF.
 - autores dos gols de 7 jogo(s) pelas caixas de jogo da Wikipédia (33 gols).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos.
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os eliminados na fase de grupos (os 3ºs e os 4ºs) pelos pontos, saldo e gols pró da fase; os números são os da fase de grupos.
 - ogol: 19 jogos; 17 placares iguais, 0 diferentes, 0 com o mando trocado, 1 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Tabela da Wikipédia: 5 linhas iguais às da RSSSF, 3 diferentes.
 - Caixas de jogo da Wikipédia: 17 placares iguais, 1 diferentes.
@@ -281,7 +281,7 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 - Jogos: RSSSF.
 - a tabela da Wikipédia dá 2-1-0 ao Mawjhai Amu e 1-1-2 em 3 jogos ao Oqaban Hindukush no grupo A, e 2 pontos ao Simorgh Alborz (1-0-2) no grupo B (as somas não fecham); a RSSSF dá 1-1-1, 1-1-1 e 3 pontos, que os jogos (os mesmos 18 placares no ogol e nas caixas da Wikipédia) confirmam; fica a RSSSF.
 - autores dos gols de 13 jogo(s) pelas caixas de jogo da Wikipédia (34 gols).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos.
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os eliminados na fase de grupos (os 3ºs e os 4ºs) pelos pontos, saldo e gols pró da fase; os números são os da fase de grupos.
 - Grupo A: Mawjhai Amu à frente de Oqaban Hindukush com os mesmos 4 pontos (pelo saldo de gols).
 - Grupo B: De Maiwand Atalan à frente de Toofan Harirod com os mesmos 4 pontos (pelo saldo de gols).
 - ogol: 18 jogos; 18 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 1 datas diferentes.
@@ -295,7 +295,7 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 - Formato: primeira fase (2 grupos de 4, turno único), semifinais em ida e volta, disputa do 3º lugar, final.
 - Jogos: RSSSF.
 - grupo A: De Maiwand Atalan, Shaheen Asmayee e Toofan Harirod com 6 pontos; "De Maiwand Atalan second thanks to head-to-head tie-breaker" (RSSSF).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos.
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os eliminados na fase de grupos (os 3ºs e os 4ºs) pelos pontos, saldo e gols pró da fase; os números são os da fase de grupos.
 - Grupo A: Shaheen Asmayee à frente de De Maiwand Atalan com os mesmos 6 pontos (pelo saldo de gols).
 - Grupo A: De Maiwand Atalan à frente de Toofan Harirod com os mesmos 6 pontos.
 - Grupo B: Simorgh Alborz à frente de Oqaban Hindukush com os mesmos 4 pontos (pelo saldo de gols).
@@ -307,7 +307,7 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 
 - Formato: primeira fase (2 grupos de 4, turno único), semifinais em ida e volta, disputa do 3º lugar, final.
 - Jogos: RSSSF.
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos.
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os eliminados na fase de grupos (os 3ºs e os 4ºs) pelos pontos, saldo e gols pró da fase; os números são os da fase de grupos.
 - Grupo A: Shaheen Asmayee à frente de De Spin Ghar Bazan com os mesmos 6 pontos (pelos gols pró).
 - Grupo A: Oqaban Hindukush à frente de Mawjhai Amu com os mesmos 3 pontos (pelo saldo de gols).
 - ogol: 5 jogos; 4 placares iguais, 0 diferentes, 1 com o mando trocado, 13 jogos da RSSSF sem par no ogol; 0 datas diferentes.
@@ -319,7 +319,7 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 - Formato: primeira fase (2 grupos de 4, turno único), semifinais em jogo único, final.
 - Jogos: RSSSF.
 - sem disputa do 3º lugar: os semifinalistas eliminados ficam em 3º e 4º pela campanha na fase de grupos (pontos, saldo, gols pró).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos.
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os eliminados na fase de grupos (os 3ºs e os 4ºs) pelos pontos, saldo e gols pró da fase; os números são os da fase de grupos.
 - ogol: 15 jogos; 15 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Tabela da Wikipédia: 8 linhas iguais às da RSSSF, 0 diferentes.
 - Caixas de jogo da Wikipédia: 15 placares iguais, 0 diferentes.
@@ -329,7 +329,7 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 - Formato: primeira fase (2 grupos de 4, turno único), semifinais em jogo único, final.
 - Jogos: RSSSF.
 - sem disputa do 3º lugar: os semifinalistas eliminados ficam em 3º e 4º pela campanha na fase de grupos (pontos, saldo, gols pró).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos.
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os eliminados na fase de grupos (os 3ºs e os 4ºs) pelos pontos, saldo e gols pró da fase; os números são os da fase de grupos.
 - Grupo 1: Mawjhai Amu à frente de De Maiwand Atalan com 1 ponto cada (pelo saldo de gols).
 - ogol: 15 jogos; 14 placares iguais, 0 diferentes, 1 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Tabela da Wikipédia: 8 linhas iguais às da RSSSF, 0 diferentes.
@@ -341,7 +341,7 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 - a última Afghan Premier League ("discontinued after 2020", RSSSF).
 - autores dos gols de 14 jogo(s) pelas caixas de jogo da Wikipédia (42 gols).
 - sem disputa do 3º lugar: os semifinalistas eliminados ficam em 3º e 4º pela campanha na fase de grupos (pontos, saldo, gols pró).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos.
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os eliminados na fase de grupos (os 3ºs e os 4ºs) pelos pontos, saldo e gols pró da fase; os números são os da fase de grupos.
 - Grupo B: De Maiwand Atalan à frente de Oqaban Hindukush com os mesmos 2 pontos (pelo saldo de gols).
 - ogol: 15 jogos; 15 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Tabela da Wikipédia: 8 linhas iguais às da RSSSF, 0 diferentes.

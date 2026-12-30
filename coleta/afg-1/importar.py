@@ -15,8 +15,11 @@
   Khadim, excluído depois da 9ª rodada). O ogol confere de 2012 a 2020 e 2022; as caixas de jogo da Wikipédia conferem
   os placares e dão os autores dos gols quando têm todos (2012, 2014, 2015, 2020 e 2024).
 - Classificação: a tabela final da RSSSF (2007 e a ACL); na APL, o mata-mata (campeão e vice pela final, 3º e 4º pela
-  disputa do 3º lugar ou, sem ela, pela fase de grupos) e depois a fase de grupos (os 3ºs e os 4ºs dos grupos pelos
-  pontos, saldo e gols pró), com os números da fase de grupos.
+  disputa do 3º lugar ou, sem ela, pela fase de grupos) e depois os eliminados na fase de grupos (os 3ºs e os 4ºs,
+  juntos, pelos pontos, saldo e gols pró da fase; D-263, 30/12/2026: antes os 3ºs e depois os 4ºs), com os números da
+  fase de grupos.
+- Regras comuns (30/12/2026): D-246 (o dia com "?" da RSSSF fica, com "data incerta (a página: 25/03?)"; 2021). Sem
+  caso de D-228, D-258 e D-259 no trecho da liga.
 
 Uso: python coleta/afg-1/importar.py [temporada ...]   (ex.: 2013 2024/25)
 """
@@ -428,15 +431,18 @@ def edicao_apl(of: dict) -> dict:
         ordem += [(x["clube"], "semifinalista (sem disputa do 3º lugar: a ordem pela fase de grupos)") for x in semif]
         r["obs"].append("sem disputa do 3º lugar: os semifinalistas eliminados ficam em 3º e 4º pela campanha na fase de "
                         "grupos (pontos, saldo, gols pró)")
-    for pos_g in (3, 4):
-        for x in sorted((t[pos_g - 1] for _, t in grupos), key=chave):
-            ordem.append((x["clube"], f"primeira fase, {pos_g}º no grupo"))
+    # os eliminados na fase de grupos (D-263, 30/12/2026; antes: os 3ºs e depois os 4ºs, a opção C recusada): pelos pontos
+    # da fase de grupos, crus (os dois grupos têm 4 clubes; D-247 só para grupos de tamanhos diferentes), saldo e gols pró
+    fora = [(x, pos_g) for _, t in grupos for pos_g, x in enumerate(t, 1) if pos_g >= 3]
+    for x, pos_g in sorted(fora, key=lambda y: chave(y[0])):
+        ordem.append((x["clube"], f"primeira fase, {pos_g}º no grupo"))
     assert [c for c, _ in ordem[:4]] and len(ordem) == 8, (tp, ordem)
     for k, (c, nota) in enumerate(ordem, 1):
         r["clf"].append(_linha(linha[c], k, "campeao" if k == 1 else "vice" if k == 2 else "",
                                "RSSSF (a ordem pelo mata-mata e pela fase alcançada; os números da fase de grupos)", nota))
     r["obs"].append("classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), "
-                    "depois os 3ºs e os 4ºs dos grupos pelos pontos, saldo e gols pró; os números são os da fase de grupos")
+                    "depois os eliminados na fase de grupos (os 3ºs e os 4ºs) pelos pontos, saldo e gols pró da fase; os "
+                    "números são os da fase de grupos")
     for g, t in grupos:
         empates_na_tabela(r, [dict(x, obs=x["obs"]) for x in t], g)
     ida_volta = any(j["perna"] for j in jogos if j["fase"] == "Semifinais")
@@ -574,7 +580,8 @@ def main() -> None:
             fa_l.append({"temporada": tp, "ordem": o, "fase": f, "tipo": tipo, "num_grupos": ng, "formato_serie": serie,
                          "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
-        jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE[j["fase"]], j["grupo"], j["data"] or "9999", j.get("rodada") or 0))
+        jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE[j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "9999",
+                                                  j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])

@@ -16,6 +16,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
@@ -57,8 +58,7 @@ def rsssf_jogos(tp: str, p: dict | None = None) -> list[dict]:
         x = _novo(_c(j["mandante"], tp), _c(j["visitante"], tp), j["gm"], j["gv"], j["data"], "RSSSF", fid,
                   rodada=j["rodada"], autores=j["autores"], obs_fonte=j["obs"], secao=j["secao"], grupo=j["grupo"],
                   perna=j["perna"], anulado=bool(re.search(r"(?i)annulled", o)))
-        if j["data_duvida"]:
-            x["obs"].append("a RSSSF dá a data com \"?\"")
+        x["incerto"] = bool(j["data_duvida"] and j["data"])   # D-246: a nota sai depois do laço
         if re.search(r"(?i)\baet\b", o):
             x["prorrogacao"] = True
         pen = re.search(r"(\d+)-(\d+)\s*pen", o)
@@ -69,6 +69,18 @@ def rsssf_jogos(tp: str, p: dict | None = None) -> list[dict]:
         elif re.search(r"(?i)replay", o):
             x["obs"].append("jogo jogado de novo (RSSSF: \"replay\")")
         saida.append(x)
+    # D-246 (regra comum, 30/12/2026): o dia marcado com "?" na página ("[Mar 25?]", 2021) fica, com "data incerta (a
+    # página: 25/03?)"; sem data (o dia só por dentro, data_ordem: a ordem dos ids não muda) se um dos clubes ficaria com
+    # 2 jogos no mesmo dia. Nenhuma outra fonte tem o jogo (o ogol não tem 2021).
+    dia = Counter((c, x["data"]) for x in saida if x["data"] for c in (x["mandante"], x["visitante"]))
+    for x in saida:
+        if x["incerto"]:
+            d = x["data"]
+            if any(dia[(c, d)] > 1 for c in (x["mandante"], x["visitante"])):
+                x["data_ordem"], x["data"] = d, None
+                x["obs"].append(f"sem data: o dia incerto da página ({d[8:]}/{d[5:7]}?) daria dois jogos no mesmo dia")
+            else:
+                x["obs"].append(f"data incerta (a página: {d[8:]}/{d[5:7]}?)")
     return saida
 
 

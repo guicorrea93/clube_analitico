@@ -154,7 +154,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0014,2020,Semifinais,,,2020-10-13,10:00,Toofan Harirod,Simorgh Alborz,0,2,,,,,Cabul,,RSSSF,afgh2020,,
 2020-0015,2020,Final,,,2020-10-16,09:30,Shaheen Asmayee,Simorgh Alborz,1,0,,,,,Cabul,,RSSSF,afgh2020,,
 2021-0001,2021,Liga,,,2021-03-23,,Atalan,Jabal Siraj,3,1,,,,,,,RSSSF,afgh2021,,
-2021-0002,2021,Liga,,,2021-03-25,,Istiqlal,Jawanan de Laghman,6,1,,,,,,,RSSSF,afgh2021,,"a RSSSF dá a data com ""?"""
+2021-0002,2021,Liga,,,2021-03-25,,Istiqlal,Jawanan de Laghman,6,1,,,,,,,RSSSF,afgh2021,,data incerta (a página: 25/03?)
 2021-0003,2021,Liga,,,2021-03-26,,Istiqlal,Atalan,3,0,,,,,,,RSSSF,afgh2021,,
 2021-0004,2021,Liga,,,2021-04-02,,Khadim,Khurasan,2,1,,,,,,,RSSSF,afgh2021,,
 2021-0005,2021,Liga,,,2021-04-06,,Abu Muslim,Aino Mina,1,1,,,,,,,RSSSF,afgh2021,,
