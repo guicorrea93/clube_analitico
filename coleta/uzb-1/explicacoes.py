@@ -310,11 +310,11 @@ SEGUNDA_FONTE = {
              ("Alisher Kholikov", "Alisher Kholikov", 13, "Wikipédia ru e en 2010 (13 gols; D-75)")],
     "2013": [("Oleksandr Pyshchur", "Oleksandr Pyshchur", 19, "Wikipédia ru e en 2013 (19 gols; D-75)")],
     "2014": [("Artur Gevorkyan", "Artur Gevorkyan", 18, "Wikipédia ru 2014 (18 gols; D-75; a en não dá o artilheiro)")],
-    "2015": [("Igor Sergeev", "Igor Sergeyev", 24, "Wikipédia ru 2015 (24 gols; D-75); a Wikipédia en dá 23")],
-    "2019": [("Dragan Cheran", "Dragan Ćeran", 23, "Wikipédia ru e en 2019 (23 gols; D-75)")],
-    "2020": [("Dragan Cheran", "Dragan Ćeran", 20, "Wikipédia ru e en 2020 (20 gols; D-75), com o gol contra do 2020-0138 "
+    "2015": [("Igor Sergeyev", "Igor Sergeyev", 24, "Wikipédia ru 2015 (24 gols; D-75); a Wikipédia en dá 23")],
+    "2019": [("Dragan Ćeran", "Dragan Ćeran", 23, "Wikipédia ru e en 2019 (23 gols; D-75)")],
+    "2020": [("Dragan Ćeran", "Dragan Ćeran", 20, "Wikipédia ru e en 2020 (20 gols; D-75), com o gol contra do 2020-0138 "
                                                   "(GOL_CORRIGE)")],
-    "2021": [("Dragan Cheran", "Dragan Ćeran", 16, "Wikipédia ru e en 2021 (16 gols; D-75)")],
+    "2021": [("Dragan Ćeran", "Dragan Ćeran", 16, "Wikipédia ru e en 2021 (16 gols; D-75)")],
 }
 # pendências de fonte de 25/12/2026: temporadas em que a soma dos gols com autor (transfermarkt e site da liga) não fecha
 # com nenhuma lista de artilheiros: fica sem artilheiro
@@ -327,6 +327,13 @@ SEM_ARTILHEIRO = {
 # UZB1-013: a RSSSF escreve "Soliyev" em 13 gols do Pakhtakor de 2005 e "Anvar Soliyev" em 16; 13 + 16 = 29, o total do
 # artilheiro na RSSSF e na Wikipédia ru
 NOME_GOL = {("2005", "Pakhtakor", "Soliyev"): "Anvar Soliyev"}
+# RC5-348 (revisão de 29/12/2026): uma grafia só por jogador também nos gols e nos cartões, a dos artilheiros (Wikipédia
+# en; RC5-318), em todas as temporadas: "Dragan Cheran" (site da liga, 2019-2021) e "Dragan Ceran" (transfermarkt, Nasaf 2016-2018) são
+# o Dragan Ćeran (o mesmo jogador 35976 do transfermarkt de 2015 a 2025 e 344 do site de 2019 a 2025; em 2024 o site e a
+# RSSSF dão os mesmos gols como "Dragan Cheran" e "Dragan Ćeran"); "Igor Sergeev" (transfermarkt e site, 2013-2020) é o
+# Igor Sergeyev (o mesmo jogador 185372 do transfermarkt de 2012 a 2024 e 2975 do site de 2019 a 2025; em 2025 o site dá
+# "Igor Sergeev" e a RSSSF, "Igor Sergeyev")
+NOME_UNICO = {"Dragan Cheran": "Dragan Ćeran", "Dragan Ceran": "Dragan Ćeran", "Igor Sergeev": "Igor Sergeyev"}
 # RC5-315 e RC5-317
 GOL_CORRIGE = {
     ("2020", "Surkhon Termez", "Pakhtakor", "Dragan Cheran", 43, 1): {

@@ -45,7 +45,7 @@ import wiki_ru  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_uzb import CLUBES, clube  # noqa: E402
 from explicacoes import (ARTILHEIRO, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, GOL_CORRIGE, JOGO_CORRIGE, MATRIZ_RU,  # noqa: E402
-                         NOME_GOL, NOTA_CLUBE, NOTA_EDICAO, OBS_LINHA, PUNICAO, RSSSF_JOGO, SEGUNDA_FONTE, SEM_ARTILHEIRO,
+                         NOME_GOL, NOME_UNICO, NOTA_CLUBE, NOTA_EDICAO, OBS_LINHA, PUNICAO, RSSSF_JOGO, SEGUNDA_FONTE, SEM_ARTILHEIRO,
                          SITUACAO, TABELA_CORRIGE, TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
 
@@ -406,6 +406,17 @@ def edicao(of: dict) -> dict:
     for k in GOL_CORRIGE:
         if k[0] == tp and k not in usados_gc:
             raise SystemExit(f"GOL_CORRIGE sem o gol no pacote: {k}")
+    # RC5-348: uma grafia só por jogador nos gols e nos cartões, a dos artilheiros (explicacoes.NOME_UNICO)
+    for chave, rotulo in (("gols", "gols"), ("cartoes", "cartões")):
+        unico = Counter()
+        for j in liga:
+            for g in j.get(chave) or []:
+                if g["jogador"] in NOME_UNICO:
+                    unico[(g["jogador"], NOME_UNICO[g["jogador"]])] += 1
+                    g["jogador"] = NOME_UNICO[g["jogador"]]
+        if unico:
+            r["obs"].append(f"{rotulo} com a grafia da Wikipédia en (RC5-318, RC5-348): "
+                            + ", ".join(f"{a} -> {b} ({n})" for (a, b), n in sorted(unico.items())))
     # conferência da tabela (com os jogos todos)
     n_liga = sum(1 for j in liga if j["fase"] == "Liga")
     if tab0 and pv and esperados and n_liga >= esperados:
@@ -488,7 +499,7 @@ def hora_do_site(tp: str, jogos: list[dict], r: dict) -> None:
     fora de 12:00-23:00 em Tashkent (a hora de lançamento do resultado no site, 2020 e 2018), sempre sem hora e sem nota.
     Aqui entram também os jogos do site ainda sem resultado lançado (0-0 sem nenhum lance, 2018 e 2020), que têm a hora
     marcada: os nomes do site são ligados aos do pacote por votos do mesmo dia (sem o placar), e o jogo tem de ser o único
-    do par no dia, no site e no pacote. Como na conferência da revisão (revisao/RC6/AS7/hora_pfl_tm.py), o jogo do
+    do par no dia, no site (sem contar a linha fora de 12:00-23:00; RC5-347) e no pacote. Como na conferência da revisão (revisao/RC6/AS7/hora_pfl_tm.py), o jogo do
     transfermarkt tem o mesmo dia e o mesmo placar do pacote."""
     tmh = F.tm_hora(tp)
     pf = []
@@ -516,12 +527,15 @@ def hora_do_site(tp: str, jogos: list[dict], r: dict) -> None:
     for j in jogos:
         chave = (j["mandante"], j["visitante"], j["data"])
         ps = por_dia.get(chave, [])
-        if len(ps) != 1 or no_pacote[chave] != 1:
+        # RC5-347: o site tem às vezes 2 linhas do jogo no dia (2020, rodada 20: o 0-0 sem lance lançado às ~19:35 UTC,
+        # 00:35 em Tashkent, e o jogo de verdade); a linha fora de 12:00-23:00 sai antes do teste de unicidade
+        dentro = [p for p in ps if 12 <= int(p["hora"][:2]) <= 23]
+        if no_pacote[chave] != 1 or len(dentro) > 1 or (not dentro and len(ps) != 1):
             continue
-        p = ps[0]
-        if not 12 <= int(p["hora"][:2]) <= 23:
+        if not dentro:
             n["fora"] += 1
             continue
+        p = dentro[0]
         ts = [t for t in tmh.get((j["mandante"], j["visitante"]), []) if (t["gm"], t["gv"]) == (j["gm"], j["gv"])
               and _perto(j, t, 1)]
         if any(t["utc"] == p["utc"] and t["data"] == j["data"] for t in ts):

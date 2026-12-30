@@ -6643,13 +6643,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0130,2020,Liga,,19,2020-10-19,18:00,Lokomotiv Tashkent,Bunyodkor,2,1,,,,Lokomotiv,,203,ogol,ogol:7940819,,data da RSSSF e do transfermarkt (o ogol dá 2020-10-18)
 2020-0131,2020,Liga,,19,2020-10-19,18:00,Navbahor Namangan,Metallurg Bekabad,1,1,,,,Markaziy (Namangan),,912,ogol,ogol:7940820,,data da RSSSF e do transfermarkt (o ogol dá 2020-10-18)
 2020-0132,2020,Liga,,17,2020-10-21,16:00,Pakhtakor,Sogdiana Jizzakh,2,0,,,,,,,ogol,ogol:7940806,,data da RSSSF e do transfermarkt (o ogol dá 2020-09-26)
-2020-0133,2020,Liga,,20,2020-10-21,,Nasaf,OKMK,2,0,,,,Markaziy (Qarshi),,998,ogol,ogol:7940821,,data da RSSSF e do transfermarkt (o ogol dá 2020-10-22)
-2020-0134,2020,Liga,,20,2020-10-22,,Mash'al Mubarek,Kokand 1912,1,2,,,,Bakhrom Vafoev,,99,ogol,ogol:7940822,,
-2020-0135,2020,Liga,,20,2020-10-22,,Bunyodkor,Andijon,6,2,,,,Bunyadkar stadium,,170,ogol,ogol:7940823,,
-2020-0136,2020,Liga,,20,2020-10-23,,Metallurg Bekabad,Bukhara,0,0,,,,Metallurg central,,445,ogol,ogol:7940824,,data da RSSSF e do transfermarkt (o ogol dá 2020-10-22)
-2020-0137,2020,Liga,,20,2020-10-23,,Qizilqum,Lokomotiv Tashkent,1,1,,,,Yoshlar SC,,210,ogol,ogol:7940825,,data da RSSSF e do transfermarkt (o ogol dá 2020-10-22)
-2020-0138,2020,Liga,,20,2020-10-24,,Surkhon Termez,Pakhtakor,0,6,,,,Surkhon arena,,138,ogol,ogol:7940826,,"data da RSSSF e do transfermarkt (o ogol dá 2020-10-22); gol corrigido: o 2º gol (43') do Surkhon 0-6 Pakhtakor, que o site da liga dá ao Dragan Cheran, é gol contra do Asror Gafurov (grafia do site nos lances), do Surkhon: notícia do próprio site de 22/12/2020 (""Dragan Cheran hisobiga yozilgan ikkinchi gol ... avtogol deb topildi""; ""Asror G‘ofurov, 43 avtogol (0:2)""; https://web.archive.org/web/20221005223851/https://pfl.uz/uzb/news/detail/12881, cópia em data/coleta/uzb-1/pfl/noticia_12881.txt), citada pela Wikipédia en 2020 (Ćeran com 20 gols)"
-2020-0139,2020,Liga,,20,2020-10-24,,Sogdiana Jizzakh,Navbahor Namangan,1,0,,,,Sogdiyona central,,468,ogol,ogol:7940827,,data da RSSSF e do transfermarkt (o ogol dá 2020-10-22)
+2020-0133,2020,Liga,,20,2020-10-21,18:00,Nasaf,OKMK,2,0,,,,Markaziy (Qarshi),,998,ogol,ogol:7940821,,data da RSSSF e do transfermarkt (o ogol dá 2020-10-22)
+2020-0134,2020,Liga,,20,2020-10-22,16:00,Mash'al Mubarek,Kokand 1912,1,2,,,,Bakhrom Vafoev,,99,ogol,ogol:7940822,,
+2020-0135,2020,Liga,,20,2020-10-22,18:00,Bunyodkor,Andijon,6,2,,,,Bunyadkar stadium,,170,ogol,ogol:7940823,,
+2020-0136,2020,Liga,,20,2020-10-23,16:00,Metallurg Bekabad,Bukhara,0,0,,,,Metallurg central,,445,ogol,ogol:7940824,,data da RSSSF e do transfermarkt (o ogol dá 2020-10-22)
+2020-0137,2020,Liga,,20,2020-10-23,18:00,Qizilqum,Lokomotiv Tashkent,1,1,,,,Yoshlar SC,,210,ogol,ogol:7940825,,data da RSSSF e do transfermarkt (o ogol dá 2020-10-22)
+2020-0138,2020,Liga,,20,2020-10-24,15:30,Surkhon Termez,Pakhtakor,0,6,,,,Surkhon arena,,138,ogol,ogol:7940826,,"data da RSSSF e do transfermarkt (o ogol dá 2020-10-22); gol corrigido: o 2º gol (43') do Surkhon 0-6 Pakhtakor, que o site da liga dá ao Dragan Cheran, é gol contra do Asror Gafurov (grafia do site nos lances), do Surkhon: notícia do próprio site de 22/12/2020 (""Dragan Cheran hisobiga yozilgan ikkinchi gol ... avtogol deb topildi""; ""Asror G‘ofurov, 43 avtogol (0:2)""; https://web.archive.org/web/20221005223851/https://pfl.uz/uzb/news/detail/12881, cópia em data/coleta/uzb-1/pfl/noticia_12881.txt), citada pela Wikipédia en 2020 (Ćeran com 20 gols)"
+2020-0139,2020,Liga,,20,2020-10-24,17:30,Sogdiana Jizzakh,Navbahor Namangan,1,0,,,,Sogdiyona central,,468,ogol,ogol:7940827,,data da RSSSF e do transfermarkt (o ogol dá 2020-10-22)
 2020-0140,2020,Liga,,21,2020-10-26,15:00,Kokand 1912,OKMK,1,0,,,,Markaziy Kokand,,669,ogol,ogol:7940828,,data da RSSSF e do transfermarkt (o ogol dá 2020-10-27)
 2020-0141,2020,Liga,,21,2020-10-26,17:00,Metallurg Bekabad,Nasaf,0,2,,,,Metallurg central,,304,ogol,ogol:7940829,,data da RSSSF e do transfermarkt (o ogol dá 2020-10-27)
 2020-0142,2020,Liga,,21,2020-10-27,15:00,Andijon,Qizilqum,0,0,,,,Bobur arena,,982,ogol,ogol:7940830,,
@@ -6674,7 +6674,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0161,2020,Liga,,23,2020-11-20,,Pakhtakor,Kokand 1912,2,1,,,,,,,ogol,ogol:7940848,,
 2020-0162,2020,Liga,,24,2020-11-24,,Mash'al Mubarek,Navbahor Namangan,3,0,,,,,,,ogol,ogol:7940849,,data da RSSSF e do transfermarkt (o ogol dá 2020-11-25)
 2020-0163,2020,Liga,,24,2020-11-24,,OKMK,Andijon,4,0,,,,,,,ogol,ogol:7940850,,data da RSSSF e do transfermarkt (o ogol dá 2020-11-25)
-2020-0164,2020,Liga,,24,2020-11-24,,Qizilqum,Metallurg Bekabad,1,0,,,,,,,ogol,ogol:7940851,,data da RSSSF e do transfermarkt (o ogol dá 2020-11-25)
+2020-0164,2020,Liga,,24,2020-11-24,,Qizilqum,Metallurg Bekabad,1,0,,,,,,,ogol,ogol:7940851,,"data da RSSSF e do transfermarkt (o ogol dá 2020-11-25); hora: o site da liga e o transfermarkt discordam (site 17:00, transfermarkt 15:15, hora de Tashkent; D-251)"
 2020-0165,2020,Liga,,24,2020-11-25,,Nasaf,Pakhtakor,3,0,,,,,,,ogol,ogol:7940852,,
 2020-0166,2020,Liga,,24,2020-11-25,,Surkhon Termez,Bukhara,1,1,,,,,,,ogol,ogol:7940853,,
 2020-0167,2020,Liga,,24,2020-11-25,,Kokand 1912,Lokomotiv Tashkent,0,1,,,,,,,ogol,ogol:7940854,,

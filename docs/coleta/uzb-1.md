@@ -69,7 +69,7 @@ RSSSF e os que ficam contra a matriz da Wikipédia.
 rodadas de vários dias da RSSSF (D-228) e alguns da RSSSF ("[?]" em 1995, o jogo dado Nurafshon 0-3 Neftchi e o
 Academia 2-1 Pakhtakor de 2001, adiado, que a página põe no dia de outro jogo do Academia: RC5-319).
 
-**Hora:** 1408 jogos, de 2018 a 2026, pela hora de início do site da liga (pfl.uz, em UTC, passada para a de Tashkent,
+**Hora:** 1415 jogos, de 2018 a 2026, pela hora de início do site da liga (pfl.uz, em UTC, passada para a de Tashkent,
 UTC+5), só onde o calendário do transfermarkt dá a mesma hora (D-251, 26/12/2026; `coleta/uzb-1/extrair_tm_hora.py`,
 `data/coleta/uzb-1/transfermarkt/hora_<ano - 1>.json`; a conferência da revisão é `revisao/RC6/AS7/hora_pfl_tm.py`). Nos
 outros jogos com hora no site, sem hora, com a nota "hora: o site da liga e o transfermarkt discordam" (ou "o
@@ -317,6 +317,7 @@ decisão do Guilherme de 24/12/2026.
 - Metallurg Bekabad x Qizilqum: placar da RSSSF (o ogol dá 2-0).
 - Sogdiana Jizzakh x Dinamo Samarqand: placar da RSSSF (o ogol dá 4-2).
 - autores dos gols de 173 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
+- gols com a grafia da Wikipédia en (RC5-318, RC5-348): Igor Sergeev -> Igor Sergeyev (5).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 181 placares iguais, 1 diferentes.
 - transfermarkt: 182 placares iguais, 0 diferentes.
@@ -329,6 +330,7 @@ decisão do Guilherme de 24/12/2026.
 - Jogos: ogol.
 - nenhum rebaixado: a liga passou a 16 clubes em 2015 (RSSSF oez2014: "no clubs relegated as league was extended to 16 clubs for 2015").
 - autores dos gols de 165 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
+- gols com a grafia da Wikipédia en (RC5-318, RC5-348): Igor Sergeev -> Igor Sergeyev (10).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - transfermarkt: 180 placares iguais, 0 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Lokomotiv Tashkent: 26 20-4-2 58-22 x 26 20-4-2 58-21; tabela RSSSF x Wikipédia, Navbahor Namangan: 26 9-3-14 38-41 x 26 9-3-14 38-40; tabela RSSSF x Wikipédia, Bukhara: 26 6-7-13 23-43 x 26 6-7-13 22-42.
@@ -340,6 +342,7 @@ decisão do Guilherme de 24/12/2026.
 - Jogos: ogol.
 - 2 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
 - autores dos gols de 226 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
+- gols com a grafia da Wikipédia en (RC5-318, RC5-348): Igor Sergeev -> Igor Sergeyev (24).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - transfermarkt: 239 placares iguais, 1 diferentes.
 - Diferenças: 2015-09-12 Kokand 1912 2-1 Mash'al Mubarek (transfermarkt 2-2).
@@ -351,6 +354,7 @@ decisão do Guilherme de 24/12/2026.
 - Jogos: ogol.
 - 1 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
 - autores dos gols de 200 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
+- gols com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Ceran -> Dragan Ćeran (11), Igor Sergeev -> Igor Sergeyev (11).
 - Shurtan Guzar: -3 ponto(s) na tabela (RSSSF; 3 pontos tirados, motivo não informado (RSSSF oez2016: "Sho'rtan 3 points deducted"; a Wikipédia ru também só diz "снято 3 очка")).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - transfermarkt: 223 placares iguais, 14 diferentes.
@@ -368,6 +372,7 @@ decisão do Guilherme de 24/12/2026.
 - Dinamo Samarqand x Mash'al Mubarek: placar da RSSSF (o ogol dá 0-1).
 - 4 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
 - autores dos gols de 219 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
+- gols com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Ceran -> Dragan Ćeran (19), Igor Sergeev -> Igor Sergeyev (13).
 - RSSSF: 233 placares iguais, 0 diferentes.
 - transfermarkt: 233 placares iguais, 0 diferentes.
 - Artilheiro: Marat Bikmaev (Lokomotiv Tashkent), 27.
@@ -383,6 +388,7 @@ decisão do Guilherme de 24/12/2026.
 - site da liga (pfl.uz): 16 jogos com o mesmo placar (0 com outro); mesmo dia em 16 (em 0 o site dá outro dia), estádio em 16, público em 5, 61 cartões e os autores de 13 jogos.
 - hora de início pelo site da liga (pfl.uz) em 119 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 9 em que os dois discordam, em 6 sem a hora do transfermarkt para conferir e em 1 com a hora do site fora de 12:00-23:00 (hora de lançamento do resultado).
 - autores dos gols de 106 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
+- gols com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Ceran -> Dragan Ćeran (3), Igor Sergeev -> Igor Sergeyev (1).
 - RSSSF: 132 placares iguais, 0 diferentes.
 - site da liga: 16 placares iguais, 0 diferentes.
 - transfermarkt: 132 placares iguais, 0 diferentes.
@@ -401,6 +407,8 @@ decisão do Guilherme de 24/12/2026.
 - 8 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
 - site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 179 (em 3 o site dá outro dia), estádio em 182, público em 182, 711 cartões e os autores de 166 jogos.
 - hora de início pelo site da liga (pfl.uz) em 152 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 27 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
+- gols com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (23), Igor Sergeev -> Igor Sergeyev (17).
+- cartões com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (4).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 181 placares iguais, 1 diferentes.
 - site da liga: 182 placares iguais, 0 diferentes.
@@ -415,8 +423,9 @@ decisão do Guilherme de 24/12/2026.
 - 115 data(s) da RSSSF no lugar das do ogol (a RSSSF e o transfermarkt dão a mesma).
 - 46 gol(s) com o nome do jogador na grafia da fonte principal da temporada (site da liga (pfl.uz)), pelos jogos em que as duas fontes têm os gols.
 - site da liga (pfl.uz): 143 jogos com o mesmo placar (8 com outro); mesmo dia em 142 (em 1 o site dá outro dia), estádio em 143, público em 55, 572 cartões (3 repetido(s) no site fora: o mesmo jogador, cor e minuto) e os autores de 130 jogos.
-- hora de início pelo site da liga (pfl.uz) em 121 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 10 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir e em 38 com a hora do site fora de 12:00-23:00 (hora de lançamento do resultado).
+- hora de início pelo site da liga (pfl.uz) em 128 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 11 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir e em 38 com a hora do site fora de 12:00-23:00 (hora de lançamento do resultado).
 - autores dos gols de 36 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
+- gols com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (20), Igor Sergeev -> Igor Sergeyev (16).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 181 placares iguais, 1 diferentes.
 - site da liga: 143 placares iguais, 8 diferentes.
@@ -432,6 +441,8 @@ decisão do Guilherme de 24/12/2026.
 - site da liga (pfl.uz): 175 jogos com o mesmo placar (0 com outro); mesmo dia em 174 (em 1 o site dá outro dia), estádio em 173, público em 133, 832 cartões (5 repetido(s) no site fora: o mesmo jogador, cor e minuto) e os autores de 156 jogos.
 - hora de início pelo site da liga (pfl.uz) em 150 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 24 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
 - autores dos gols de 7 jogos pelo transfermarkt (só onde o placar dele é o do pacote e os gols contam o placar passo a passo).
+- gols com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (16).
+- cartões com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (7).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
 - site da liga: 175 placares iguais, 0 diferentes.
@@ -444,6 +455,7 @@ decisão do Guilherme de 24/12/2026.
 - Jogos: ogol.
 - site da liga (pfl.uz): 181 jogos com o mesmo placar (0 com outro); mesmo dia em 178 (em 3 o site dá outro dia), estádio em 177, público em 0, 791 cartões (4 repetido(s) no site fora: o mesmo jogador, cor e minuto) e os autores de 1 jogos.
 - hora de início pelo site da liga (pfl.uz) em 118 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 60 em que os dois discordam, em 1 sem a hora do transfermarkt para conferir.
+- cartões com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (1).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
 - site da liga: 181 placares iguais, 0 diferentes.
@@ -458,6 +470,7 @@ decisão do Guilherme de 24/12/2026.
 - 1 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols.
 - site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 182 (em 0 o site dá outro dia), estádio em 180, público em 0, 772 cartões (1 repetido(s) no site fora: o mesmo jogador, cor e minuto) e os autores de 1 jogos.
 - hora de início pelo site da liga (pfl.uz) em 119 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 63 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
+- cartões com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (5).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 182 placares iguais, 0 diferentes.
 - site da liga: 182 placares iguais, 0 diferentes.
@@ -473,6 +486,7 @@ decisão do Guilherme de 24/12/2026.
 - 53 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols.
 - site da liga (pfl.uz): 182 jogos com o mesmo placar (0 com outro); mesmo dia em 182 (em 0 o site dá outro dia), estádio em 182, público em 91, 714 cartões e os autores de 85 jogos.
 - hora de início pelo site da liga (pfl.uz) em 169 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 13 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
+- cartões com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (3).
 - RSSSF: 181 placares iguais, 0 diferentes.
 - Wikipédia: 157 placares iguais, 0 diferentes.
 - site da liga: 182 placares iguais, 0 diferentes.
@@ -487,6 +501,7 @@ decisão do Guilherme de 24/12/2026.
 - 2 gol(s) com o nome do jogador na grafia da fonte principal da temporada (RSSSF), pelos jogos em que as duas fontes têm os gols.
 - site da liga (pfl.uz): 240 jogos com o mesmo placar (0 com outro); mesmo dia em 240 (em 0 o site dá outro dia), estádio em 240, público em 0, 804 cartões e os autores de 1 jogos.
 - hora de início pelo site da liga (pfl.uz) em 221 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 19 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
+- cartões com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (3), Igor Sergeev -> Igor Sergeyev (1).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 239 placares iguais, 1 diferentes.
 - site da liga: 240 placares iguais, 0 diferentes.
@@ -501,6 +516,7 @@ decisão do Guilherme de 24/12/2026.
 - 1 jogo(s) sem placar no ogol entraram pela RSSSF.
 - site da liga (pfl.uz): 239 jogos com o mesmo placar (0 com outro); mesmo dia em 239 (em 0 o site dá outro dia), estádio em 238, público em 0, 838 cartões e os autores de 0 jogos.
 - hora de início pelo site da liga (pfl.uz) em 239 jogos, onde o transfermarkt dá a mesma (D-251); sem hora em 0 em que os dois discordam, em 0 sem a hora do transfermarkt para conferir.
+- cartões com a grafia da Wikipédia en (RC5-318, RC5-348): Dragan Cheran -> Dragan Ćeran (1).
 - RSSSF: 239 placares iguais, 0 diferentes.
 - Wikipédia: 236 placares iguais, 4 diferentes.
 - site da liga: 239 placares iguais, 0 diferentes.
