@@ -61,10 +61,14 @@ Cidade de Ho Chi Minh). Os dois separados por decisão do Guilherme de 24/12/202
 jogos anulados (o clube que desistiu ou foi excluído: 1999/00, 2013, 2014) ficam de fora. Jogos: a RSSSF; o ogol em
 2011 e 2012 (a RSSSF só tem a tabela), com o placar da matriz da Wikipédia onde os dois discordam e a tabela da RSSSF
 fecha com ele, e para conferir. Correções com prova em `coleta/vie-1/explicacoes.py`. Classificação: a tabela final da
-RSSSF (a da Wikipédia, com a fonte VFF, em 1997 e 1998; os jogos dessas duas pelo PDF da VFF), com o campeão em cima; nas temporadas em fases, a tabela
+RSSSF (em 1997, a tabela final impressa no PDF da VFF, D-287; em 1998, a da Wikipédia, com a fonte VFF; os jogos dessas
+duas pelo PDF da VFF), com o campeão em cima e os empatados em pontos pelo confronto direto (o critério do regulamento,
+D-263); nas temporadas em fases, a tabela
 agregada da RSSSF (1980 a 1985), as tabelas finais dos dois grupos da segunda fase (2020 e 2023) ou o mata-mata e depois
-cada fase, pela posição no grupo (1986 a 1996; 1995, a ordem do artigo). Pontos por vitória tirados da tabela.
-Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (com os
+cada fase, pela posição no grupo (1986 a 1996; 1995, a ordem do artigo; o grupo B de 1987 pela tabela impressa no PDF
+da VFF, D-287). Pontos por vitória tirados da tabela.
+Rebaixado: o marcado na tabela e, com a nota da prova, o que perdeu a repescagem ("NB: X relegated") ou ficou abaixo da
+linha de corte (explicacoes.REBAIXADO_NOTA, 30/12/2026). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (com os
 autores do transfermarkt e da Wikipédia vi, só quando a soma dá a lista da Wikipédia en); em 1997 e 1998, o do PDF da
 VFF. Autores dos gols: a RSSSF; nos jogos sem autor, o transfermarkt e a Wikipédia vi, só quando os gols com autor somam
 o placar do jogo, lado a lado (o placar do pacote não muda; as diferenças ficam na conferência). Datas (regra D-228,

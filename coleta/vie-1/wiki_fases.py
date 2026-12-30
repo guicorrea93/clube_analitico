@@ -200,13 +200,40 @@ def edicao(of: dict, I) -> dict:
             grupos_fase.append(({"fase": f, "tipo": tipo}, tabs))
     # os jogos dos grupos pelo PDF da federação, quando fecham a tabela do grupo (vff.grupos; pendências de fonte de
     # 25/12/2026): 1987, grupo B da primeira fase e grupo 3 da segunda; 1989, grupo B da primeira fase
+    impressas = {(f, g): t for t, f, g in vff.TABELA_IMPRESSA.get(tp, [])}
     for fase, grupo, js in vff.grupos(tp, ss):
         for x in js:
             r["jogos"].append(F._novo(x["mandante"], x["visitante"], x["gm"], x["gv"], None, "VFF", f"vff:{vff.ARQUIVO[tp]}",
                                       fase=fase, grupo=grupo, pm=x["pm"], pv=x["pv"], prorrogacao=x["pm"] is not None))
         r["fonte_jogos"] = "Wikipédia e VFF"
         r["obs"].append(f"{fase.lower()}{', ' + grupo if grupo else ''}: os jogos pelo PDF da federação (VFF), que fecham a "
-                        "tabela do grupo")
+                        "tabela do grupo da Wikipédia" + (" (não a impressa no próprio PDF, que é a que fica: D-287)"
+                                                         if (fase, grupo) in impressas else ""))
+    # D-287 (30/12/2026): a tabela impressa no PDF da VFF, que fecha por dentro, no lugar da da Wikipédia (D-74)
+    fonte_impressa = {}
+    for f, tabs in grupos_fase:
+        for g in list(tabs):
+            titulo = impressas.get((f["fase"], g))
+            if not titulo:
+                continue
+            wp = {x["clube"]: x for x in tabs[g]}
+            pv = I.pontos_vitoria(tabs[g]) or 2
+            novas = []
+            for x in vff.tabela_impressa(tp, titulo, pv):
+                assert x["clube"] in wp, (tp, g, x["clube"])
+                obs = wp[x["clube"]].get("obs", "")
+                novas.append({"pos": x["pos"], "clube": x["clube"], "nome": x["nome"], "jogos": x["jogos"], "v": x["v"],
+                              "e": x["e"], "d": x["d"], "gp": x["gp"], "gc": x["gc"], "pontos": x["pontos"],
+                              "ajuste": x["ajuste"], "obs": obs, "obs_bruta": obs})
+                if x["nota"]:
+                    r["obs"].append(f"{f['fase'].lower()}, {g}, {x['clube']}: {x['nota']}")
+            muda = [f"{x['clube']} {x['pos']}º (Wikipédia {wp[x['clube']]['pos']}º)" for x in novas
+                    if x["pos"] != wp[x["clube"]]["pos"]]
+            r["obs"].append(f"{f['fase'].lower()}, {g}: a tabela impressa no PDF da VFF (\"{titulo}\"), que fecha por "
+                            f"dentro (D-287, D-74), no lugar da da Wikipédia; a ordem muda: {', '.join(muda) or 'nenhum'}")
+            tabs[g] = novas
+            r["fonte_tabela"] = "Wikipédia e VFF"
+            fonte_impressa[(f["fase"], g)] = f"PDF da VFF (vff.org.vn/uploads/docs/{vff.ARQUIVO[tp]}.pdf, \"{titulo}\")"
     for fase, grupo, m, v, gm, gv, pm, pv, obs in JOGOS_RSSSF.get(tp, []):
         j = F._novo(m, v, gm, gv, None, "RSSSF", F.ler_rsssf.ARQUIVO[tp][:-5], fase=fase, grupo=grupo,
                     pm=pm, pv=pv, prorrogacao=pm is not None, obs=[obs] if obs else [])
@@ -236,7 +263,8 @@ def edicao(of: dict, I) -> dict:
                 r["obs"].append(f"{f['fase'].lower()}{', ' + g if g else ''}: {len(js)} dos {esp} jogos")
     r["clf"], r["pub"] = clf, [p for p in pub if p["jogos"] is not None]
     for p in r["pub"]:
-        p["fonte"] = f"Wikipédia (artigo da temporada: {p['fase']}{', ' + p['grupo'] if p['grupo'] else ''})"
+        p["fonte"] = fonte_impressa.get((p["fase"], p["grupo"])) or \
+            f"Wikipédia (artigo da temporada: {p['fase']}{', ' + p['grupo'] if p['grupo'] else ''})"
     r["n"] = len(clf)
     r["pv"] = next((I.pontos_vitoria(t) for _, tabs in reversed(gf) for t in tabs.values()
                     if t and t[0]["v"] is not None and I.pontos_vitoria(t)), None)

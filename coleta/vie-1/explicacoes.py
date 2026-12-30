@@ -51,6 +51,42 @@ VFF_CORRIGE: dict = {
         "motivo": "placar da Wikipédia vi (11/6/1998, gols de Mạnh Dũng, Minh Tiến e Việt Hoàng; Sỹ Thành); o PDF da VFF "
                   "dá o placar ao contrário (1-3); com o 3-1, o Thể Công e o Công An TP Hồ Chí Minh fecham a tabela"},
 }
+VFF_CORRIGE[("1997", "An Giang", "Lâm Đồng")] = {
+    "gm": 0, "gv": 2,
+    "motivo": "placar da grade de jogos da Wikipédia vi (2ª rodada, \"An Giang - Lâm Đồng 0-2\"; as outras 109 partidas "
+              "da grade batem com o PDF); o PDF da VFF dá 2-0, e a tabela de junho da RSSSF conta o 2-0 (talvez o placar "
+              "de campo, mudado depois); o 0-2 fecha a tabela final do Lâm Đồng (a impressa no PDF) e a do An Giang na "
+              "Wikipédia en (VIE1-002)"}
+# os rebaixados que a linha da tabela da RSSSF não marca (a repescagem perdida, a nota "NB: X relegated", a linha de corte;
+# VIE1-004, 30/12/2026): (temporada, clube) -> a prova; nenhum deles está na 1ª divisão do ano seguinte
+REBAIXADO_NOTA: dict = {
+    ("2000/01", "Đồng Tháp"): "rebaixado: abaixo da linha de corte (\"------\") depois do 8º na tabela final da RSSSF "
+                              "(viet01); a Wikipédia vi dá \"xuống hạng\"; não está na 1ª divisão de 2001/02",
+    ("2000/01", "Khánh Hòa (1976)"): "rebaixado: abaixo da linha de corte (\"------\") depois do 8º na tabela final da "
+                                     "RSSSF (viet01); a Wikipédia vi dá \"xuống hạng\"; não está na 1ª divisão de 2001/02",
+    ("2001/02", "Huế"): "rebaixado: perdeu a repescagem para o ACB, 0-1 (fim de maio de 2002; RSSSF viet02: \"ACB (TP Ho "
+                        "Chi Minh) promoted, Thua Thien (Hue) relegated\"; a Wikipédia vi dá o gol de ouro de Takács aos "
+                        "104', no estádio de Vinh)",
+    ("2006", "Hải Phòng"): "rebaixado: 12º, foi à repescagem (RSSSF viet06: \"Relegation Playoff\"; a página não dá o "
+                           "jogo) e perdeu para o Huda Huế, 1-1 e 3-4 nos pênaltis (30/08/2006, estádio Thiên Trường, "
+                           "Nam Định; Wikipédia vi); o Huế sobe em 2007",
+    ("2008", "Bình Định"): "rebaixado: perdeu a repescagem para o Đồng Tháp, 0-1 (27/08/2008, Thống Nhất, TP Hồ Chí Minh; "
+                           "RSSSF viet08: \"NB: B.Binh Dinh relegated, TDCS.Dong Thap promoted\")",
+    ("2014", "An Giang"): "rebaixado: perdeu a repescagem para o Cần Thơ, 0-3 (16/08/2014; RSSSF viet2014: \"NB: An Giang "
+                          "relegated, Cần Thơ promoted\")",
+    ("2025/26", "PVF-CAND"): "rebaixado: perdeu a repescagem para o Bắc Ninh, 1-1 e 4-5 nos pênaltis (12/06/2026; RSSSF "
+                             "viet2026: \"NB: Bắc Ninh promoted, PVF-Công An Nhân Dân relegated\"; a Wikipédia vi igual)",
+}
+# a data de um jogo da RSSSF que está sob o cabeçalho do dia anterior (VIE1-006, 30/12/2026): (temporada, data na
+# RSSSF, mandante, visitante) -> (data, motivo)
+DATA_CORRIGE: dict = {
+    **{("2023", "2023-02-02", m, v): ("2023-02-03", "data do transfermarkt" + (" e do ogol" if og else "") + " (a RSSSF "
+                                                    "põe o jogo sob o cabeçalho \"[Feb 2]\" da 1ª rodada, do dia anterior)")
+       for m, v, og in (("Nam Định", "Thành phố Hồ Chí Minh", False), ("Khánh Hòa", "Thanh Hóa", True),
+                        ("Sông Lam Nghệ An", "Đà Nẵng", True), ("Công An Hà Nội", "Bình Định", True))},
+    ("2024/25", "2025-04-26", "Hà Nội", "Quảng Nam"): (
+        "2025-04-27", "data do transfermarkt e do ogol (a RSSSF põe o jogo sob o cabeçalho do dia anterior)"),
+}
 # jogos do PDF da VFF com o resultado cancelado pela organização (ficam fora, como os anulados): chave (temporada,
 # mandante, visitante) -> motivo
 VFF_CANCELADOS: dict = {
@@ -87,11 +123,13 @@ VICE: dict = {
                         "PDF da federação (VFF) e o Vietnamnet de 2004: o vice é o Quảng Nam-Đà Nẵng (o Đà Nẵng)"),
 }
 TABELA_RSSSF: dict = {
-    "1997": "os 132 jogos do PDF da VFF fecham a tabela da Wikipédia em 10 clubes; o An Giang (8-4-10, 27-38 nos jogos; "
-            "7-4-11, 25-40 na tabela) e o Lâm Đồng (10-2-10, 25-28; 11-2-9, 26-25) não fecham. As 7 primeiras rodadas do "
-            "PDF fecham com a tabela de junho da RSSSF nos 12 clubes (o An Giang 2-0 Lâm Đồng da 2ª rodada está nela), e a "
-            "tabela do próprio PDF dá outros números aos dois (An Giang 6-4-12, 25-41; Lâm Đồng 11-2-9, 27-26): sem outra "
-            "fonte, ficam os jogos e a tabela da Wikipédia",
+    "1997": "a classificação é a tabela final impressa no PDF da VFF (\"Bảng xếp hạng chung cuộc\", pág. 2), que a "
+            "Wikipédia vi copia e que fecha por dentro (103 vitórias e 103 derrotas, 29 empates; 314 gols pró, os \"314 bàn "
+            "thắng\" do texto do PDF, e 315 contra): decisão D-287 (30/12/2026), pela D-74; a da Wikipédia en (a soma dos "
+            "jogos) ficava antes. Os 132 jogos do PDF (317 gols) não fecham essa tabela: dão a da Wikipédia en em 11 "
+            "clubes, e o Lâm Đồng fecha com a impressa (com o 0-2 do An Giang x Lâm Đồng da grade da Wikipédia vi, "
+            "VFF_CORRIGE); sem fonte dos jogos que a fecham, ficam os jogos do PDF e a tabela impressa. Campeão, vice, 3º "
+            "e os dois rebaixados não mudam (o Vĩnh Long passa a 11º e o An Giang a 12º)",
     "1982/83": "os jogos da RSSSF não fecham as tabelas dela em três pares da primeira fase (Công Nhân Xây Dựng Hà Nội x Quân "
                "Khu Thủ Đô, Nam Định x Quân Khu 3, Sở Công nghiệp x Hải Quan: um empate na lista que seria outro placar na "
                "tabela); a tabela agregada dá 23 jogos ao Cảng Hải Phòng e 21 ao Cảng Sài Gòn, e os jogos, o contrário; "

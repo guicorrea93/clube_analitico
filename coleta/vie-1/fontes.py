@@ -28,7 +28,7 @@ sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_vie import clube  # noqa: E402
-from explicacoes import OGOL_CORRIGE, SEM_DATA_RODADA  # noqa: E402
+from explicacoes import DATA_CORRIGE, OGOL_CORRIGE, SEM_DATA_RODADA  # noqa: E402
 from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "vie-1"
@@ -106,6 +106,11 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
         if motivo and j["data"]:
             j["obs"].append(f"sem a data ({motivo})")
             j["data"] = None
+    for j in saida:   # a data de outra fonte para o jogo sob o cabeçalho do dia anterior (explicacoes.DATA_CORRIGE)
+        d = DATA_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
+        if d:
+            j["obs"].append(f"data {d[0][8:]}/{d[0][5:7]}/{d[0][:4]}: {d[1]}; a RSSSF dá {j['data'][8:]}/{j['data'][5:7]}")
+            j["data"] = d[0]
     # a tabela de confrontos completa as rodadas: (1) o mesmo mando e o mesmo placar é o mesmo jogo; (2) o jogo das
     # rodadas sem par na tabela que tem lá o mando e o placar invertidos é o mesmo jogo com o mando trocado na lista das
     # rodadas (1999/00): fica o mando da tabela; (3) o mesmo mando com outro placar é o mesmo jogo, fica o placar das

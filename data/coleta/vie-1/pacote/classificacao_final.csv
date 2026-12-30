@@ -111,7 +111,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1987,3,An Giang,19,10,5,4,28,17,24,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
 1987,4,Khánh Hòa (1976),19,9,5,5,24,16,22,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),4º lugar
 1987,5,Sở Công nghiệp TP Hồ Chí Minh,19,13,4,2,29,16,30,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
-1987,6,Thành phố Hồ Chí Minh,19,10,6,3,29,16,24,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
+1987,6,Thành phố Hồ Chí Minh,19,11,6,2,33,16,26,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
 1987,7,Hải Quan,19,13,2,4,38,20,28,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
 1987,8,Lâm Đồng,19,8,7,4,35,25,20,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),quartas de final
 1987,9,Bình Định,19,7,7,5,25,20,18,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º no grupo"
@@ -120,17 +120,17 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1987,12,Công An TP Hồ Chí Minh (1979),19,6,4,9,17,17,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 4º no grupo"
 1987,13,Công Nhân Xây Dựng Hà Nội,16,6,4,6,10,10,16,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
 1987,14,Dệt Nam Định,16,5,8,3,19,17,14,-4,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
-1987,15,Quân Khu Thủ Đô,16,5,4,7,17,22,14,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
-1987,16,Than Quảng Ninh (1956),16,4,8,4,10,10,12,-4,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
-1987,17,Nam Định,16,4,5,7,24,26,12,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
-1987,18,Tiền Giang,16,4,5,7,20,24,12,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
-1987,19,Công An Quảng Nam-Đà Nẵng,16,4,7,5,18,23,12,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+1987,15,Tiền Giang,16,5,5,6,21,23,14,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+1987,16,Quân Khu Thủ Đô,16,5,4,7,17,22,14,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 5º no grupo"
+1987,17,Than Quảng Ninh (1956),16,4,8,4,10,10,12,-4,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+1987,18,Công An Quảng Nam-Đà Nẵng,16,4,7,5,18,23,12,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
+1987,19,Công An Thanh Hóa,16,4,5,7,19,25,12,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 6º no grupo"
 1987,20,Cảng Hải Phòng,16,4,3,9,18,24,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
 1987,21,Sông Lam Nghệ An,16,4,3,9,11,21,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
-1987,22,Hà Nội (1956),16,3,4,9,11,17,10,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
-1987,23,Công An Thanh Hóa,16,3,5,8,18,27,10,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
-1987,24,Điện Hải Phòng,16,2,8,6,8,18,8,-4,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
-1987,25,Quân Khu 3,16,2,6,8,9,23,8,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
+1987,22,Nam Định,16,3,5,8,22,27,10,-1,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 7º no grupo"
+1987,23,Hà Nội (1956),16,3,4,9,11,17,10,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+1987,24,Điện Hải Phòng,16,1,8,7,8,20,6,-4,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 8º no grupo"
+1987,25,Quân Khu 3,16,1,6,9,9,27,6,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
 1987,26,Long An,16,0,7,9,10,26,4,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
 1987,27,Phòng Không,16,0,6,10,9,31,4,-2,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 9º no grupo"
 1989,1,Đồng Tháp,14,7,3,4,17,12,17,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
@@ -247,18 +247,18 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996,10,Thể Công-Viettel,22,6,8,8,21,30,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),primeira fase
 1996,11,Huế,22,3,9,10,20,33,18,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),primeira fase
 1996,12,Cần Thơ,22,2,12,8,19,27,18,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),primeira fase
-1997,1,Thành phố Hồ Chí Minh,22,12,4,6,22,15,40,,campeao,Wikipédia (com o campeão da lista em cima),
-1997,2,Sông Lam Nghệ An,22,11,3,8,28,17,36,,,Wikipédia (com o campeão da lista em cima),
-1997,3,Lâm Đồng,22,11,2,9,26,25,35,,,Wikipédia (com o campeão da lista em cima),
-1997,4,Thể Công-Viettel,22,8,8,6,28,21,32,,,Wikipédia (com o campeão da lista em cima),
-1997,5,Công An TP Hồ Chí Minh (1979),22,8,7,7,36,31,31,,,Wikipédia (com o campeão da lista em cima),
-1997,6,Hải Quan,22,9,4,9,24,21,31,,,Wikipédia (com o campeão da lista em cima),
-1997,7,Đồng Tháp,22,8,6,8,19,21,30,,,Wikipédia (com o campeão da lista em cima),
-1997,8,Hải Phòng,22,9,2,11,38,38,29,,,Wikipédia (com o campeão da lista em cima),
-1997,9,Khánh Hòa (1976),22,8,4,10,20,23,28,,,Wikipédia (com o campeão da lista em cima),
-1997,10,Công An Hà Nội (1956),22,8,4,10,32,38,28,,,Wikipédia (com o campeão da lista em cima),
-1997,11,An Giang,22,7,4,11,25,40,25,,rebaixado,Wikipédia (com o campeão da lista em cima),
-1997,12,Vĩnh Long,22,3,12,7,18,26,21,,rebaixado,Wikipédia (com o campeão da lista em cima),
+1997,1,Thành phố Hồ Chí Minh,22,11,4,7,20,17,37,,campeao,VFF (com o campeão da lista em cima),
+1997,2,Sông Lam Nghệ An,22,11,3,8,28,17,36,,,VFF (com o campeão da lista em cima),
+1997,3,Lâm Đồng,22,11,2,9,27,26,35,,,VFF (com o campeão da lista em cima),
+1997,4,Công An TP Hồ Chí Minh (1979),22,9,6,7,35,29,33,,,VFF (com o campeão da lista em cima),
+1997,5,Hải Phòng,22,10,2,10,39,37,32,,,VFF (com o campeão da lista em cima),
+1997,6,Hải Quan,22,9,4,9,24,21,31,,,VFF (com o campeão da lista em cima),
+1997,7,Công An Hà Nội (1956),22,9,4,9,33,37,31,,,VFF (com o campeão da lista em cima),
+1997,8,Đồng Tháp,22,8,6,8,19,21,30,,,VFF (com o campeão da lista em cima),
+1997,9,Thể Công-Viettel,22,7,8,7,26,23,29,,,VFF (com o campeão da lista em cima),
+1997,10,Khánh Hòa (1976),22,8,4,10,20,23,28,,,VFF (com o campeão da lista em cima),
+1997,11,Vĩnh Long,22,4,11,7,18,23,23,,rebaixado,VFF (com o campeão da lista em cima),
+1997,12,An Giang,22,6,4,12,25,41,22,,rebaixado,VFF (com o campeão da lista em cima),
 1998,1,Thể Công-Viettel,26,13,8,5,40,20,47,,campeao,Wikipédia (com o campeão da lista em cima),
 1998,2,Sông Lam Nghệ An,26,13,5,8,46,34,44,,,Wikipédia (com o campeão da lista em cima),
 1998,3,Công An TP Hồ Chí Minh (1979),26,12,8,6,41,30,44,,,Wikipédia (com o campeão da lista em cima),
@@ -277,8 +277,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999/00,2,Công An TP Hồ Chí Minh (1979),24,12,6,6,40,27,42,,,RSSSF (com o campeão da lista em cima),
 1999/00,3,Công An Hà Nội (1956),24,10,7,7,25,22,37,,,RSSSF (com o campeão da lista em cima),
 1999/00,4,Thành phố Hồ Chí Minh,24,9,8,7,38,30,35,,,RSSSF (com o campeão da lista em cima),
-1999/00,5,Đồng Tháp,24,9,7,8,27,23,34,,,RSSSF (com o campeão da lista em cima),
-1999/00,6,Nam Định,24,9,7,8,23,25,34,,,RSSSF (com o campeão da lista em cima),
+1999/00,5,Nam Định,24,9,7,8,23,25,34,,,RSSSF (com o campeão da lista em cima),
+1999/00,6,Đồng Tháp,24,9,7,8,27,23,34,,,RSSSF (com o campeão da lista em cima),
 1999/00,7,Huế,24,9,5,10,30,29,32,,,RSSSF (com o campeão da lista em cima),
 1999/00,8,Hải Phòng,24,8,7,9,20,20,31,,,RSSSF (com o campeão da lista em cima),
 1999/00,9,Khánh Hòa (1976),24,9,4,11,33,35,31,,,RSSSF (com o campeão da lista em cima),
@@ -295,8 +295,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2000/01,6,Hải Phòng,18,8,1,9,28,30,25,,,RSSSF (com o campeão da lista em cima),
 2000/01,7,Công An Hà Nội (1956),18,6,6,6,22,19,24,,,RSSSF (com o campeão da lista em cima),
 2000/01,8,Huế,18,6,5,7,16,21,23,,,RSSSF (com o campeão da lista em cima),
-2000/01,9,Đồng Tháp,18,4,7,7,23,32,19,,,RSSSF (com o campeão da lista em cima),
-2000/01,10,Khánh Hòa (1976),18,1,4,13,15,36,7,,,RSSSF (com o campeão da lista em cima),
+2000/01,9,Đồng Tháp,18,4,7,7,23,32,19,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: abaixo da linha de corte (""------"") depois do 8º na tabela final da RSSSF (viet01); a Wikipédia vi dá ""xuống hạng""; não está na 1ª divisão de 2001/02"
+2000/01,10,Khánh Hòa (1976),18,1,4,13,15,36,7,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: abaixo da linha de corte (""------"") depois do 8º na tabela final da RSSSF (viet01); a Wikipédia vi dá ""xuống hạng""; não está na 1ª divisão de 2001/02"
 2001/02,1,Thành phố Hồ Chí Minh,18,9,5,4,20,16,32,,campeao,RSSSF (com o campeão da lista em cima),
 2001/02,2,Sông Lam Nghệ An,18,8,4,6,22,16,28,,,RSSSF (com o campeão da lista em cima),
 2001/02,3,Công An TP Hồ Chí Minh (1979),18,7,5,6,25,20,26,,,RSSSF (com o campeão da lista em cima),
@@ -305,7 +305,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001/02,6,Đà Nẵng,18,6,6,6,14,14,24,,,RSSSF (com o campeão da lista em cima),
 2001/02,7,Thể Công-Viettel,18,6,5,7,16,16,23,,,RSSSF (com o campeão da lista em cima),
 2001/02,8,Công An Hà Nội (1956),18,5,6,7,19,22,21,,,RSSSF (com o campeão da lista em cima),
-2001/02,9,Huế,18,6,3,9,17,24,21,,,RSSSF (com o campeão da lista em cima),
+2001/02,9,Huế,18,6,3,9,17,24,21,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: perdeu a repescagem para o ACB, 0-1 (fim de maio de 2002; RSSSF viet02: ""ACB (TP Ho Chi Minh) promoted, Thua Thien (Hue) relegated""; a Wikipédia vi dá o gol de ouro de Takács aos 104', no estádio de Vinh)"
 2001/02,10,Hải Phòng,18,5,4,9,19,26,19,,rebaixado,RSSSF (com o campeão da lista em cima),
 2003,1,Hoàng Anh Gia Lai,22,12,7,3,41,26,43,,campeao,RSSSF (com o campeão da lista em cima),
 2003,2,Long An,22,11,7,4,34,17,40,,,RSSSF (com o campeão da lista em cima),
@@ -354,7 +354,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006,9,Nam Định,24,9,5,10,22,28,32,,,RSSSF (com o campeão da lista em cima),
 2006,10,Thành phố Hồ Chí Minh,24,7,8,9,35,38,29,,,RSSSF (com o campeão da lista em cima),
 2006,11,Hòa Phát Hà Nội,24,7,6,11,30,41,27,,,RSSSF (com o campeão da lista em cima),
-2006,12,Hải Phòng,24,5,9,10,31,36,24,,,RSSSF (com o campeão da lista em cima),
+2006,12,Hải Phòng,24,5,9,10,31,36,24,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: 12º, foi à repescagem (RSSSF viet06: ""Relegation Playoff""; a página não dá o jogo) e perdeu para o Huda Huế, 1-1 e 3-4 nos pênaltis (30/08/2006, estádio Thiên Trường, Nam Định; Wikipédia vi); o Huế sobe em 2007"
 2006,13,Tiền Giang,24,5,8,11,17,26,23,,rebaixado,RSSSF (com o campeão da lista em cima),
 2007,1,Bình Dương,26,16,7,3,42,22,55,,campeao,RSSSF (com o campeão da lista em cima),
 2007,2,Long An,26,12,8,6,46,31,44,,,RSSSF (com o campeão da lista em cima),
@@ -364,8 +364,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007,6,Bình Định,26,10,6,10,34,36,36,,,RSSSF (com o campeão da lista em cima),
 2007,7,Sông Lam Nghệ An,26,8,11,7,38,35,35,,,RSSSF (com o campeão da lista em cima),
 2007,8,Thành phố Hồ Chí Minh,26,8,10,8,41,40,34,,,RSSSF (com o campeão da lista em cima),
-2007,9,Khánh Hòa (1976),26,10,4,12,30,31,34,,,RSSSF (com o campeão da lista em cima),
-2007,10,Thanh Hóa,26,8,10,8,27,30,34,,,RSSSF (com o campeão da lista em cima),
+2007,9,Thanh Hóa,26,8,10,8,27,30,34,,,RSSSF (com o campeão da lista em cima),
+2007,10,Khánh Hòa (1976),26,10,4,12,30,31,34,,,RSSSF (com o campeão da lista em cima),
 2007,11,Hà Nội (1956),26,8,7,11,30,36,31,,,RSSSF (com o campeão da lista em cima),
 2007,12,Hòa Phát Hà Nội,26,7,9,10,31,41,30,,,RSSSF (com o campeão da lista em cima),
 2007,13,Đồng Tháp,26,3,11,12,21,35,20,,rebaixado,RSSSF (com o campeão da lista em cima),
@@ -374,14 +374,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008,2,Long An,26,13,6,7,51,37,45,,,RSSSF (com o campeão da lista em cima),
 2008,3,Hải Phòng,26,12,8,6,47,25,44,,,RSSSF (com o campeão da lista em cima),
 2008,4,Đà Nẵng,26,12,6,8,44,34,42,,,RSSSF (com o campeão da lista em cima),
-2008,5,Khánh Hòa (1976),26,10,9,7,34,29,39,,,RSSSF (com o campeão da lista em cima),
-2008,6,Hoàng Anh Gia Lai,26,11,6,9,36,35,39,,,RSSSF (com o campeão da lista em cima),
-2008,7,Thành phố Hồ Chí Minh,26,11,6,9,35,35,39,,,RSSSF (com o campeão da lista em cima),
+2008,5,Thành phố Hồ Chí Minh,26,11,6,9,35,35,39,,,RSSSF (com o campeão da lista em cima),
+2008,6,Khánh Hòa (1976),26,10,9,7,34,29,39,,,RSSSF (com o campeão da lista em cima),
+2008,7,Hoàng Anh Gia Lai,26,11,6,9,36,35,39,,,RSSSF (com o campeão da lista em cima),
 2008,8,Thể Công-Viettel,26,10,8,8,28,28,38,,,RSSSF (com o campeão da lista em cima),
 2008,9,Sông Lam Nghệ An,26,10,7,9,46,38,36,-1,,RSSSF (com o campeão da lista em cima),
 2008,10,Thanh Hóa,26,8,9,9,25,32,33,,,RSSSF (com o campeão da lista em cima),
 2008,11,Nam Định,26,9,4,13,24,32,31,,,RSSSF (com o campeão da lista em cima),
-2008,12,Bình Định,26,6,10,10,31,48,28,,,RSSSF (com o campeão da lista em cima),
+2008,12,Bình Định,26,6,10,10,31,48,28,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: perdeu a repescagem para o Đồng Tháp, 0-1 (27/08/2008, Thống Nhất, TP Hồ Chí Minh; RSSSF viet08: ""NB: B.Binh Dinh relegated, TDCS.Dong Thap promoted"")"
 2008,13,Hà Nội (1956),26,4,7,15,26,48,19,,rebaixado,RSSSF (com o campeão da lista em cima),
 2008,14,Hòa Phát Hà Nội,26,2,9,15,21,44,15,,rebaixado,RSSSF (com o campeão da lista em cima),
 2009,1,Đà Nẵng,26,15,5,6,48,30,50,,campeao,RSSSF (com o campeão da lista em cima),
@@ -462,7 +462,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2014,9,Hoàng Anh Gia Lai,22,5,8,9,41,48,23,,,RSSSF (com o campeão da lista em cima),
 2014,10,Hải Phòng,22,5,6,11,26,37,21,,,RSSSF (com o campeão da lista em cima),
 2014,11,Long An,22,5,6,11,29,45,21,,,RSSSF (com o campeão da lista em cima),
-2014,12,An Giang,22,3,3,16,22,44,12,,,RSSSF (com o campeão da lista em cima),
+2014,12,An Giang,22,3,3,16,22,44,12,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: perdeu a repescagem para o Cần Thơ, 0-3 (16/08/2014; RSSSF viet2014: ""NB: An Giang relegated, Cần Thơ promoted"")"
 2015,1,Bình Dương,26,16,4,6,57,33,52,,campeao,RSSSF (com o campeão da lista em cima),
 2015,2,Hà Nội,26,13,7,6,51,30,46,,,RSSSF (com o campeão da lista em cima),
 2015,3,Thanh Hóa,26,13,5,8,42,44,44,,,RSSSF (com o campeão da lista em cima),
@@ -595,8 +595,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023/24,5,Thể Công-Viettel,26,10,8,8,29,28,38,,,RSSSF (com o campeão da lista em cima),
 2023/24,6,Công An Hà Nội,26,11,4,11,44,35,37,,,RSSSF (com o campeão da lista em cima),
 2023/24,7,Hải Phòng,26,9,8,9,42,39,35,,,RSSSF (com o campeão da lista em cima),
-2023/24,8,Bình Dương,26,10,5,11,33,34,35,,,RSSSF (com o campeão da lista em cima),
-2023/24,9,Thanh Hóa,26,9,8,9,34,39,35,,,RSSSF (com o campeão da lista em cima),
+2023/24,8,Thanh Hóa,26,9,8,9,34,39,35,,,RSSSF (com o campeão da lista em cima),
+2023/24,9,Bình Dương,26,10,5,11,33,34,35,,,RSSSF (com o campeão da lista em cima),
 2023/24,10,Quảng Nam,26,8,8,10,34,36,32,,,RSSSF (com o campeão da lista em cima),
 2023/24,11,Hoàng Anh Gia Lai,26,8,8,10,22,35,32,,,RSSSF (com o campeão da lista em cima),
 2023/24,12,Sông Lam Nghệ An,26,7,9,10,27,32,30,,,RSSSF (com o campeão da lista em cima),
@@ -628,5 +628,5 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2025/26,10,Hoàng Anh Gia Lai,26,6,8,12,24,37,26,,,RSSSF (com o campeão da lista em cima),
 2025/26,11,Thanh Hóa,26,5,10,11,26,38,25,,,RSSSF (com o campeão da lista em cima),
 2025/26,12,Đà Nẵng,26,5,9,12,33,39,24,,,RSSSF (com o campeão da lista em cima),
-2025/26,13,PVF-CAND,26,5,9,12,26,44,24,,,RSSSF (com o campeão da lista em cima),
+2025/26,13,PVF-CAND,26,5,9,12,26,44,24,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: perdeu a repescagem para o Bắc Ninh, 1-1 e 4-5 nos pênaltis (12/06/2026; RSSSF viet2026: ""NB: Bắc Ninh promoted, PVF-Công An Nhân Dân relegated""; a Wikipédia vi igual)"
 2025/26,14,Bình Dương,26,6,6,14,31,43,24,,rebaixado,RSSSF (com o campeão da lista em cima),

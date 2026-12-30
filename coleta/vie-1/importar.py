@@ -41,8 +41,8 @@ import wiki_fases  # noqa: E402
 import wiki_vi  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_vie import CLUBES, clube  # noqa: E402
-from explicacoes import (AWD, AWD_SEM_GOLS, JOGO_CORRIGE, MANDO_CORRIGE, TABELA_RSSSF, VFF_CANCELADOS, VFF_CORRIGE,  # noqa: E402
-                         VICE)
+from explicacoes import (AWD, AWD_SEM_GOLS, JOGO_CORRIGE, MANDO_CORRIGE, REBAIXADO_NOTA, TABELA_RSSSF,  # noqa: E402
+                         VFF_CANCELADOS, VFF_CORRIGE, VICE)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -87,8 +87,18 @@ DATA_RODADA_RSSSF = {"1997": {8: ("1997-06-29", "Round 8 [Jun 29, 1997]")}}
 DATA_VFF = {("1997", "Công An Hà Nội (1956)", "An Giang"): (
     "1997-07-09", "nota do PDF da VFF: \"Trong trận đấu lượt đi, ngày 9-7-1997\" (o gol contra de propósito de Lã Xuân "
                   "Thắng, do Công An Hà Nội, suspenso por tempo indeterminado)")}
+# o 1º ano da temporada quando ela começou no fim do ano anterior: temporada -> (ano, nota) (VIE1-007, como a RC5-311
+# da chn-1)
+ANO_INICIO = {"2012": (2011, "de 31/12/2011 a 19/08/2012 (Wikipédia en, \"started on 31 December 2011\"; vi, \"khởi tranh "
+                             "vào ngày 31 tháng 12 năm 2011\")")}
+# a nota do artilheiro pela soma quando outra fonte dá outro número (D-253): temporada -> nota (VIE1-010)
+ARTILHEIRO_NOTA = {"2004": "igual à Wikipédia en (\"top_goalscorer = Amaobi Uzowuru (15 goals)\"; D-75)",
+                   "2005": "a Wikipédia en dá 21 (\"top_goalscorer = Huỳnh Kesley Alves (21 goals)\"); fica a soma (D-253)"}
 TEXTO_TEMPORADA = {
-    "1997": "a tabela final é a da Wikipédia (fonte: VFF); os 132 jogos pelo PDF da federação (VFF, "
+    "1987": "as tabelas impressas no PDF da VFF dos grupos A e C da primeira fase não fecham por dentro (A: o Quân Đội "
+            "com 3-6-2, 11 jogos, e 40 vitórias para 45 derrotas; C: 166 gols pró e 168 contra): ficam as da Wikipédia "
+            "(a D-287 vale para a tabela impressa que fecha, a do grupo B)",
+    "1997": "a tabela final é a impressa no PDF da federação (D-287); os 132 jogos pelo mesmo PDF (VFF, "
             "vff.org.vn/uploads/docs/1997.pdf), com a rodada; a RSSSF só tem a tabela de junho (7 rodadas, que fecha com "
             "os jogos do PDF) e um jogo da 22ª rodada (Cảng Sài Gòn 0-0 Thể Công)",
     "1998": "a tabela final é a da Wikipédia (fonte: VFF); os jogos pelo PDF da federação (VFF, "
@@ -159,6 +169,41 @@ def vencedor(j: dict) -> str | None:
     return None
 
 
+def confronto_direto(tp: str, ordem: list[dict], liga: list[dict], r: dict) -> list[dict]:
+    """VIE1-005 (D-263, 30/12/2026): os empatados em pontos na tabela da RSSSF pelo critério do regulamento (pontos,
+    confronto direto, saldo, gols; a Wikipédia vi segue esse critério): pontos, saldo e gols nos jogos entre eles; com o
+    confronto empatado, fica a ordem da RSSSF (saldo geral). Só com todos os jogos entre eles (turno e returno)."""
+    pv = r.get("pv") or 3
+    saida, i = list(ordem), 0
+    while i < len(saida):
+        k = i
+        while k + 1 < len(saida) and saida[k + 1]["pontos"] is not None and saida[k + 1]["pontos"] == saida[i]["pontos"]:
+            k += 1
+        grupo = saida[i:k + 1]
+        if len(grupo) > 1:
+            cs = {x["clube"] for x in grupo}
+            js = [j for j in liga if j["fase"] == "Liga" and j["gm"] is not None and {j["mandante"], j["visitante"]} <= cs]
+            if len(js) == len(cs) * (len(cs) - 1):
+                cd = {c: [0, 0, 0] for c in cs}
+                for j in js:
+                    for c, gp, gc in ((j["mandante"], j["gm"], j["gv"]), (j["visitante"], j["gv"], j["gm"])):
+                        cd[c][0] += pv if gp > gc else 1 if gp == gc else 0
+                        cd[c][1] += gp - gc
+                        cd[c][2] += gp
+                nova = sorted(grupo, key=lambda x: (-cd[x["clube"]][0], -cd[x["clube"]][1], -cd[x["clube"]][2],
+                                                    grupo.index(x)))
+                if nova != grupo:
+                    saida[i:k + 1] = nova
+                    r["obs"].append(
+                        f"ordem dos empatados com {grupo[0]['pontos']} pontos pelo confronto direto (o critério do "
+                        "regulamento depois dos pontos, como na Wikipédia vi; D-263): " +
+                        ", ".join(f"{x['clube']} ({cd[x['clube']][0]} pontos, saldo {cd[x['clube']][1]:+d}, "
+                                  f"{cd[x['clube']][2]} gols)" for x in nova) +
+                        "; a RSSSF dá " + ", ".join(x["clube"] for x in grupo))
+        i = k + 1
+    return saida
+
+
 def casar(a: list[dict], b: list[dict]) -> dict[int, dict]:
     """id(jogo de a) -> o jogo de b do mesmo par de clubes com a data mais perto; cada jogo de b casa uma vez só."""
     por_par = defaultdict(list)
@@ -183,6 +228,16 @@ def tabela_da_wiki(tp: str) -> list[dict]:
              "secao": "tabela da Wikipédia"} for x in F.wiki_tabela(tp)]
 
 
+def tabela_da_vff(tp: str) -> list[dict]:
+    """D-287 (30/12/2026): a tabela final impressa no PDF da VFF (vff.TABELA_IMPRESSA, 1997), que fecha por dentro (D-74),
+    no formato das linhas da RSSSF; os rebaixados, os da tabela da Wikipédia (os mesmos dois)."""
+    titulo = next(t for t, f, g in vff.TABELA_IMPRESSA[tp] if f == "Liga")
+    caiu = {x["clube"] for x in F.wiki_tabela(tp) if x.get("rebaixado")}
+    return [{"pos": x["pos"], "nome": x["nome"], "clube": x["clube"], "jogos": x["jogos"], "v": x["v"], "e": x["e"],
+             "d": x["d"], "gp": x["gp"], "gc": x["gc"], "pontos": x["pontos"], "nota_vff": x["nota"],
+             "obs": "Relegated" if x["clube"] in caiu else "", "secao": titulo} for x in vff.tabela_impressa(tp, titulo, 3)]
+
+
 def edicao(of: dict) -> dict:
     tp = of["temporada"]
     r = {"of": of, "tp": tp, "jogos": [], "clf": [], "pub": [], "fases": [], "difs": [], "obs": [], "conf": {},
@@ -195,6 +250,11 @@ def edicao(of: dict) -> dict:
     tab = tabs[0] if tabs else []
     if tp in TABELA_WIKI:
         tab, r["fonte_tabela"] = tabela_da_wiki(tp), "Wikipédia"
+    if any(f == "Liga" for _, f, _ in vff.TABELA_IMPRESSA.get(tp, [])):
+        tab, r["fonte_tabela"] = tabela_da_vff(tp), "VFF"
+        for x in tab:
+            if x["nota_vff"]:
+                r["obs"].append(f"{x['clube']} na tabela do PDF: {x['nota_vff']}")
     if tp in SO_PONTOS:
         tab = [{"pos": k, "nome": n, "clube": clube(n, tp), "jogos": jg, "v": None, "e": None, "d": None, "gp": None,
                 "gc": None, "pontos": pt, "obs": "", "secao": "Final Table"} for k, (n, jg, pt) in enumerate(SO_PONTOS[tp], 1)]
@@ -687,7 +747,8 @@ def autores(j: dict) -> tuple[list[dict], str]:
 def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: dict) -> tuple[list, list]:
     camp, vice = of["campeao"], of["vice"]
     fonte_pub = (lambda x: f"RSSSF ({F.ler_rsssf.ARQUIVO[tp][:-5]}: {x['secao'][:40]})") if r["fonte_tabela"] == "RSSSF" \
-        else (lambda x: "Wikipédia (artigo da temporada)")
+        else (lambda x: f"PDF da VFF (vff.org.vn/uploads/docs/{vff.ARQUIVO[tp]}.pdf, \"{x['secao']}\")") \
+        if r["fonte_tabela"] == "VFF" else (lambda x: "Wikipédia (artigo da temporada)")
     publicadas = [(("Liga", ""), x) for x in tab]
     pub = [{"fase": f, "grupo": g, "posicao": x["pos"], "nome_fonte": x["nome"], "clube": x["clube"],
             "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"], "gols_pro": x["gp"],
@@ -696,6 +757,8 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
     if of.get("co_campeao"):
         obs_linha[of["co_campeao"]] = "co-campeão (título dividido; D-07)"
     ordem = list(tab)
+    if r["fonte_tabela"] == "RSSSF":
+        ordem = confronto_direto(tp, ordem, liga, r)
     topo = [c for c in (camp, of.get("co_campeao") or vice) if c]
     if topo:
         ordem = sorted(ordem, key=lambda x: topo.index(x["clube"]) if x["clube"] in topo else len(topo))
@@ -711,6 +774,9 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             obs_linha[x["clube"]] = "participante (a RSSSF só tem a lista dos clubes)"
         elif x.get("pos") is None and r["fonte_tabela"] == "RSSSF":   # "-.": excluído no meio da temporada
             obs_linha[x["clube"]] = "excluído no meio da temporada (RSSSF: sem posição)"
+        if (tp, x["clube"]) in REBAIXADO_NOTA:   # o rebaixado que a linha da tabela não marca (VIE1-004)
+            caiu = True
+            obs_linha[x["clube"]] = "; ".join(o for o in (obs_linha.get(x["clube"]), REBAIXADO_NOTA[(tp, x["clube"])]) if o)
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
@@ -786,6 +852,9 @@ def main() -> None:
     for r in res:
         of, tp = r["of"], r["tp"]
         ini, fim = anos(tp)
+        if tp in ANO_INICIO:   # a temporada que começou no fim do ano anterior (VIE1-007)
+            ini = ANO_INICIO[tp][0]
+            r["obs"].append(ANO_INICIO[tp][1])
         ed_l.append({"temporada": tp, "ano_inicio": ini, "ano_fim": fim, "nome_oficial": nome_oficial(tp, titulos),
                      "num_clubes": r["n"] or "", "pontos_vitoria": r["pv"] or "", "formato": r["formato"],
                      "campeao": of["campeao"] or "",
@@ -836,7 +905,8 @@ def main() -> None:
         for p in r["pub"]:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
-            nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "wikipedia"].add((p["nome_fonte"], ini))
+            nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "vff" if p["fonte"].startswith("PDF da VFF")
+                                    else "wikipedia"].add((p["nome_fonte"], ini))
         so_rsssf = all(g["fonte"] == "RSSSF" for j in jogos for g in j["gols"])
         if tp in ARTILHEIRO_FONTE:
             for jogador, clube_, gols_ in ARTILHEIRO_FONTE[tp][0]:
@@ -853,7 +923,8 @@ def main() -> None:
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
                                      "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})" +
-                                              ("" if so_rsssf else "; igual à lista da Wikipédia en")})
+                                              ("" if so_rsssf else "; igual à lista da Wikipédia en") +
+                                              (f"; {ARTILHEIRO_NOTA[tp]}" if tp in ARTILHEIRO_NOTA else "")})
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",

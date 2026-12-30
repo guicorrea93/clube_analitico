@@ -51,6 +51,8 @@ APELIDO = {
     "xaydunghanoi": "Công nhân xây dựng Hà Nội", "congnhanxaydung": "Công nhân xây dựng Hà Nội", "haihung": "GTVT Hải Hưng",
     "nghiabinh": "CN Nghĩa Bình", "duongsat": "Tổng cục Đường sắt", "dsvn": "Tổng cục Đường sắt",
     "canggaigon": "Cảng Sài Gòn", "conganhano": "Công An Hà Nội", "congnghiepviettrivinhphu": "CN Việt Trì Vĩnh Phú",
+    # as abreviaturas das tabelas impressas (TABELA_IMPRESSA)
+    "slnghean": "Sông Lam Nghệ An", "qd": "Quân Đội", "cnhnninh": "CN Hà Nam Ninh",
 }
 # os apelidos de uma temporada só: (temporada, chave sem espaços) -> grafia
 APELIDO_TP = {
@@ -166,6 +168,56 @@ def grupos(tp: str, secoes_wiki: list[dict]) -> list[tuple[str, str, list[dict]]
                 continue
             if not difs(s["jogos"], t) or not difs(s["jogos"], t, pk=True):
                 saida.append((w["fase"], w["grupo"], s["jogos"]))
+    return saida
+
+
+# D-287 (30/12/2026): as tabelas impressas no PDF que valem como a tabela final (D-74), por fecharem por dentro
+# (vitórias = derrotas, gols pró = gols contra, os jogos de cada clube): temporada -> [(título no PDF, fase, grupo)]
+TABELA_IMPRESSA = {
+    "1997": [("Bảng xếp hạng chung cuộc", "Liga", "")],
+    "1987": [("Xếp hạng bảng B", "Primeira fase", "Grupo B")],
+}
+# erros de digitação das tabelas impressas: (temporada, clube) -> ({campo: valor}, motivo)
+TABELA_CORRIGE = {
+    ("1997", "Hải Quan"): ({"pontos": 31}, "o PDF imprime 21 pontos; 9-4-9 dá 31, e com 31 os pontos fecham a tabela"),
+    ("1987", "Công An Hà Nội (1956)"): ({"gp": 30, "gc": 20},
+                                       "o PDF imprime 31/12; com 30/20 (o saldo da Wikipédia) os gols pró e contra do "
+                                       "grupo fecham (189 e 189)"),
+}
+# "1 Cảng Sài Gòn 11 4 7 20/17 37", "10 . Khánh Hòa 8 4 10 20/23 28"
+LINHA_TABELA = re.compile(r"^(\d+)\s*\.?\s+(.+?)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*/\s*(\d+)\s+(\d+)$")
+
+
+def tabela_impressa(tp: str, titulo: str, pv: int) -> list[dict]:
+    """A tabela impressa no PDF depois do título (TABELA_IMPRESSA), com as correções de TABELA_CORRIGE; o ajuste é a
+    diferença entre os pontos impressos e pv * V + E (as punições, como na Wikipédia)."""
+    linhas = texto(tp).split("\n")
+    i = next(k for k, l in enumerate(linhas) if re.sub(r"\s+", " ", l).strip().rstrip(":").lower() == titulo.lower())
+    saida = []
+    for l in linhas[i + 1:]:
+        s = re.sub(r"\s+", " ", l).strip()
+        if s.startswith("XH "):
+            continue
+        m = LINHA_TABELA.match(s)
+        if not m:
+            break
+        c = clube(m.group(2), tp)
+        x = {"pos": int(m.group(1)), "nome": m.group(2).strip(" ."), "clube": c, "v": int(m.group(3)),
+             "e": int(m.group(4)), "d": int(m.group(5)), "gp": int(m.group(6)), "gc": int(m.group(7)),
+             "pontos": int(m.group(8)), "nota": ""}
+        corr = TABELA_CORRIGE.get((tp, c))
+        if corr:
+            antes = {k: x[k] for k in corr[0]}
+            x.update(corr[0])
+            x["nota"] = f"{', '.join(f'{k} {v}' for k, v in corr[0].items())} ({corr[1]}; impresso: " \
+                        f"{', '.join(f'{k} {v}' for k, v in antes.items())})"
+        x["jogos"] = x["v"] + x["e"] + x["d"]
+        x["ajuste"] = x["pontos"] - (pv * x["v"] + x["e"])
+        saida.append(x)
+    assert sum(x["v"] for x in saida) == sum(x["d"] for x in saida), (tp, titulo, "vitórias != derrotas")
+    assert len({x["jogos"] for x in saida}) == 1, (tp, titulo, "jogos")
+    # 1997: 314 gols pró (os "314 bàn thắng" do texto do PDF) e 315 contra: 1 gol que não fecha, sem como saber de quem
+    assert abs(sum(x["gp"] for x in saida) - sum(x["gc"] for x in saida)) <= 1, (tp, titulo, "gols pró != contra")
     return saida
 
 

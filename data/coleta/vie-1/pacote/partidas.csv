@@ -816,7 +816,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0009,1997,Liga,,2,,,Khánh Hòa (1976),Đồng Tháp,1,0,,,,,,,VFF,vff:1997,,
 1997-0010,1997,Liga,,2,,,Thành phố Hồ Chí Minh,Vĩnh Long,2,1,,,,,,,VFF,vff:1997,,
 1997-0011,1997,Liga,,2,,,Hải Phòng,Sông Lam Nghệ An,1,0,,,,,,,VFF,vff:1997,,
-1997-0012,1997,Liga,,2,,,An Giang,Lâm Đồng,2,0,,,,,,,VFF,vff:1997,,
+1997-0012,1997,Liga,,2,,,An Giang,Lâm Đồng,0,2,,,,,,,VFF,vff:1997,,"placar da grade de jogos da Wikipédia vi (2ª rodada, ""An Giang - Lâm Đồng 0-2""; as outras 109 partidas da grade batem com o PDF); o PDF da VFF dá 2-0, e a tabela de junho da RSSSF conta o 2-0 (talvez o placar de campo, mudado depois); o 0-2 fecha a tabela final do Lâm Đồng (a impressa no PDF) e a do An Giang na Wikipédia en (VIE1-002)"
 1997-0013,1997,Liga,,3,,,Hải Phòng,Thể Công-Viettel,2,2,,,,,,,VFF,vff:1997,,
 1997-0014,1997,Liga,,3,,,An Giang,Khánh Hòa (1976),1,0,,,,,,,VFF,vff:1997,,
 1997-0015,1997,Liga,,3,,,Đồng Tháp,Lâm Đồng,3,1,,,,,,,VFF,vff:1997,,
@@ -4622,10 +4622,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0154,2022,Liga,,26,2022-11-19,,Sông Lam Nghệ An,Nam Định,2,1,,,,,,,RSSSF,viet2022,,
 2022-0155,2022,Liga,,26,2022-11-19,,Hồng Lĩnh Hà Tĩnh,Thanh Hóa,2,1,,,,,,,RSSSF,viet2022,,
 2022-0156,2022,Liga,,26,2022-11-19,,Thể Công-Viettel,Đà Nẵng,3,0,,,,,,,RSSSF,viet2022,,
-2023-0001,2023,Primeira fase,,1,2023-02-02,,Nam Định,Thành phố Hồ Chí Minh,1,0,,,,,,,RSSSF,viet2023,,
-2023-0002,2023,Primeira fase,,1,2023-02-02,,Khánh Hòa,Thanh Hóa,1,2,,,,,,,RSSSF,viet2023,,
-2023-0003,2023,Primeira fase,,1,2023-02-02,,Sông Lam Nghệ An,Đà Nẵng,1,1,,,,,,,RSSSF,viet2023,,
-2023-0004,2023,Primeira fase,,1,2023-02-02,,Công An Hà Nội,Bình Định,5,0,,,,,,,RSSSF,viet2023,,
+2023-0001,2023,Primeira fase,,1,2023-02-03,,Nam Định,Thành phố Hồ Chí Minh,1,0,,,,,,,RSSSF,viet2023,,"data 03/02/2023: data do transfermarkt (a RSSSF põe o jogo sob o cabeçalho ""[Feb 2]"" da 1ª rodada, do dia anterior); a RSSSF dá 02/02"
+2023-0002,2023,Primeira fase,,1,2023-02-03,,Khánh Hòa,Thanh Hóa,1,2,,,,,,,RSSSF,viet2023,,"data 03/02/2023: data do transfermarkt e do ogol (a RSSSF põe o jogo sob o cabeçalho ""[Feb 2]"" da 1ª rodada, do dia anterior); a RSSSF dá 02/02"
+2023-0003,2023,Primeira fase,,1,2023-02-03,,Sông Lam Nghệ An,Đà Nẵng,1,1,,,,,,,RSSSF,viet2023,,"data 03/02/2023: data do transfermarkt e do ogol (a RSSSF põe o jogo sob o cabeçalho ""[Feb 2]"" da 1ª rodada, do dia anterior); a RSSSF dá 02/02"
+2023-0004,2023,Primeira fase,,1,2023-02-03,,Công An Hà Nội,Bình Định,5,0,,,,,,,RSSSF,viet2023,,"data 03/02/2023: data do transfermarkt e do ogol (a RSSSF põe o jogo sob o cabeçalho ""[Feb 2]"" da 1ª rodada, do dia anterior); a RSSSF dá 02/02"
 2023-0005,2023,Primeira fase,,1,2023-02-04,,Hoàng Anh Gia Lai,Hồng Lĩnh Hà Tĩnh,0,0,,,,,,,RSSSF,viet2023,,
 2023-0006,2023,Primeira fase,,1,2023-02-04,,Hải Phòng,Bình Dương,2,2,,,,,,,RSSSF,viet2023,,
 2023-0007,2023,Primeira fase,,1,2023-02-05,,Thể Công-Viettel,Hà Nội,1,1,,,,,,,RSSSF,viet2023,,
@@ -5074,7 +5074,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202425-0134,2024/25,Liga,,20,2025-04-25,,Thành phố Hồ Chí Minh,Hồng Lĩnh Hà Tĩnh,0,1,,,,,,,RSSSF,viet2025,,
 202425-0135,2024/25,Liga,,20,2025-04-25,,Thể Công-Viettel,Sông Lam Nghệ An,1,0,,,,,,,RSSSF,viet2025,,
 202425-0136,2024/25,Liga,,20,2025-04-26,,Nam Định,Bình Dương,3,1,,,,,,,RSSSF,viet2025,,
-202425-0137,2024/25,Liga,,20,2025-04-26,,Hà Nội,Quảng Nam,2,1,,,,,,,RSSSF,viet2025,,
+202425-0137,2024/25,Liga,,20,2025-04-27,,Hà Nội,Quảng Nam,2,1,,,,,,,RSSSF,viet2025,,data 27/04/2025: data do transfermarkt e do ogol (a RSSSF põe o jogo sob o cabeçalho do dia anterior); a RSSSF dá 26/04
 202425-0138,2024/25,Liga,,20,2025-04-27,,Hoàng Anh Gia Lai,Hải Phòng,1,0,,,,,,,RSSSF,viet2025,,
 202425-0139,2024/25,Liga,,20,2025-04-27,,Đà Nẵng,Thanh Hóa,1,0,,,,,,,RSSSF,viet2025,,
 202425-0140,2024/25,Liga,,21,2025-05-02,,Thể Công-Viettel,Đà Nẵng,6,0,,,,,,,RSSSF,viet2025,,
