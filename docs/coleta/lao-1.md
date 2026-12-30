@@ -219,10 +219,10 @@ Wikipédia (iguais).
 - a matriz de resultados do artigo da Wikipédia tem 15 casas diferentes da RSSSF e não fecha com a tabela do próprio artigo (que é a da RSSSF, igual nos 11 clubes): fica a RSSSF; o Bank 3-0 National University de 16/06 tem a nota "earlier reported 2-3; awarded?" (com o 3-0 a tabela fecha).
 - a lista da RSSSF põe o mesmo clube na frente nos jogos de 8 pares, e nenhuma outra fonte dá o mando (Kanlagna x ?; Lao Army x ?; Lao Police x ?; Lao-American College x ?; National University of Laos x ?; Public Health Ministry x ?; Public Health Ministry x ?; Public Health Ministry x ?): fica a ordem da RSSSF.
 - correção na página da RSSSF: a nota "[earlier reported 2-3; awarded?]" do Bank 3-0 National University (16/06) continua na linha de baixo, na coluna da direita do Public Health Ministry 0-1 National Public Security: juntada na linha do jogo a que pertence.
+- sem artilheiro (não há duas fontes que se conferem, D-75): só a RSSSF (laos04: "Topscorers: 24 Bounlap Khenkittisack (MCTPC)"); a Wikipédia e o transfermarkt não têm.
 - Matriz da Wikipédia: 110 casas; 95 iguais aos jogos da RSSSF, 15 sem igual.
 - Wikipédia: 11 linhas da tabela iguais às da RSSSF.
 - Diferenças: matriz da Wikipédia Bank of Laos 1-5 Lao Police sem igual na RSSSF (3-2); matriz da Wikipédia Bank of Laos 1-1 Public Health Ministry sem igual na RSSSF (1-0); matriz da Wikipédia Lao Army 1-0 Bank of Laos sem igual na RSSSF (4-1); matriz da Wikipédia Lao Army 0-4 Yotha sem igual na RSSSF (1-5); matriz da Wikipédia Lao-American College 7-1 Public Health Ministry sem igual na RSSSF (par sem jogo); matriz da Wikipédia National University of Laos 0-1 Kanlagna sem igual na RSSSF (par sem jogo); matriz da Wikipédia National University of Laos 0-3 Lao-American College sem igual na RSSSF (par sem jogo); matriz da Wikipédia National University of Laos 1-0 Lao Police sem igual na RSSSF (par sem jogo); matriz da Wikipédia Public Health Ministry 1-1 Lao Army sem igual na RSSSF (1-2); matriz da Wikipédia Public Health Ministry 1-2 National University of Laos sem igual na RSSSF (1-1); matriz da Wikipédia Vientiane FC 0-3 Lao Army sem igual na RSSSF (par sem jogo); matriz da Wikipédia Vientiane FC 1-6 National University of Laos sem igual na RSSSF (par sem jogo); matriz da Wikipédia Vientiane FC 3-0 Public Health Ministry sem igual na RSSSF (par sem jogo); matriz da Wikipédia Yotha 4-2 Net-Tech sem igual na RSSSF (6-1); matriz da Wikipédia Yotha 3-0 Public Health Ministry sem igual na RSSSF (par sem jogo).
-- Artilheiro: Bounlap Khenkittisack (Yotha), 24.
 
 ### 2005
 
@@ -232,10 +232,10 @@ Wikipédia (iguais).
 - nenhuma outra fonte tem os jogos; a tabela da Wikipédia (copiada da RSSSF) troca os gols do Bank (16-33; a RSSSF 35-16, que os jogos confirmam).
 - a lista da RSSSF põe o mesmo clube na frente nos jogos de 28 pares, e nenhuma outra fonte dá o mando (Bank of Laos x ?; Bank of Laos x ?; Lao Army x ?; Lao Army x ?; Lao Army x ?; Lao Army x ?; Lao Army x ?; Lao Police x ?; Lao Police x ?; Lao Police x ?; Lao Police x ?; Lao-American College x ?; Lao-American College x ?; Lao-American College x ?; Lao-American College x ?; National University of Laos x ?; National University of Laos x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Vientiane FC x ?; Yotha x ?; Yotha x ?; Yotha x ?; Yotha x ?; Yotha x ?): fica a ordem da RSSSF.
 - correção na página da RSSSF: a nota do jogo dado National University awd Na Video (13/02, "[awarded 0-3, University dns]") continua na linha de baixo, na coluna da direita do Vientiane FC 2-2 MCTPC: juntada na linha do jogo dado.
+- sem artilheiro (não há duas fontes que se conferem, D-75): só a RSSSF (laos05: "Topscorer: 24 Vongsackda Chansavang (Lao Journalists' Association)").
 - 7 jogo(s) com só o intervalo de datas na RSSSF ("[Jan 5,6]"): sem data, com a nota "data entre ..." (D-228).
 - Wikipédia: 10 linhas da tabela iguais às da RSSSF.
 - Diferenças: tabela RSSSF x Wikipédia, Bank of Laos: (20, 9, 6, 5, 35, 16) x (20, 9, 6, 5, 16, 33).
-- Artilheiro: Vongsackda Chansavang (Ministry of Information and Culture), 24.
 
 ### 2005/06
 
@@ -300,7 +300,7 @@ Wikipédia (iguais).
 - sem placar na RSSSF, fora dos jogos: Lao Army "-" Yotha (2010-04-10).
 - sem placar na RSSSF, fora dos jogos: Lao-American College "-" Lao Police (2010-04-11).
 - sem placar na RSSSF, fora dos jogos: Vientiane FC "-" Ezra (2010-04-11).
-- Artilheiro: Lamnao Singto (Yotha), 17.
+- sem artilheiro (não há duas fontes que se conferem, D-75): só a RSSSF (laos2010: "Topscorer: 17 Lamnao Singto (MPWT)").
 
 ### 2011
 
@@ -358,19 +358,19 @@ Wikipédia (iguais).
 - Savan United 2-1 Eastern Star (Laos) (2015-05-24): mando do ogol (a lista da RSSSF põe o mesmo clube na frente nos dois jogos do par).
 - FC Chanthabouly 3-1 EDL (2015-06-24): mando do ogol (a lista da RSSSF põe o mesmo clube na frente nos dois jogos do par).
 - a lista da RSSSF põe o mesmo clube na frente nos jogos de 1 pares, e nenhuma outra fonte dá o mando (Lanexang United x ?): fica a ordem da RSSSF.
+- sem artilheiro (não há duas fontes que se conferem, D-75): só a Wikipédia (2015 Lao Premier League: Kazuo Homma, Lao Toyota, 17); o transfermarkt não tem a lista.
 - ogol: 110 jogos; 77 placares iguais, 3 diferentes, 6 com o mando trocado, 24 jogos da RSSSF sem par no ogol; 6 datas diferentes.
 - Wikipédia: 9 linhas da tabela iguais às da RSSSF.
 - Diferenças: 2015-09-16 EDL 5-0 Ezra (ogol 3-0); 2015-09-20 EDL 3-3 Hoang Anh Attapeu (ogol 0-4); 2015-10-04 EDL 0-0 Savan United (ogol, com o mando trocado: Savan United 1-1 EDL); 2015-10-18 Eastern Star (Laos) 0-0 Savan United (ogol 0-6); tabela RSSSF x Wikipédia, SHB Vientiane: (20, 13, 5, 2, 50, 23) x (20, 13, 5, 2, 51, 23); tabela RSSSF x Wikipédia, EDL: (20, 5, 9, 6, 30, 41) x (20, 5, 9, 6, 31, 42).
-- Artilheiro: Kazuo Homma (FC Chanthabouly), 17.
 
 ### 2016
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: RSSSF.
 - o ogol não tem jogos; a tabela da Wikipédia dá 60-83 de gols ao IDSEA Champasak United (a RSSSF 19-60, que os jogos confirmam).
+- sem artilheiro (não há duas fontes que se conferem, D-75): só a Wikipédia (2016 Lao Premier League: Abu Kamara, 19); o transfermarkt não tem a lista.
 - Wikipédia: 13 linhas da tabela iguais às da RSSSF.
 - Diferenças: tabela RSSSF x Wikipédia, Champasak Avenir: (26, 2, 8, 16, 19, 60) x (26, 2, 8, 16, 60, 83).
-- Artilheiro: Abu Kamara, 19.
 
 ### 2017
 
@@ -406,10 +406,10 @@ Wikipédia (iguais).
 
 - Formato: pontos corridos, 7 clubes.
 - Jogos: RSSSF.
+- sem artilheiro (não há duas fontes que se conferem, D-75): a Wikipédia (2020 Lao League 1) dá o Keoviengphet Liththideth com 10 e o transfermarkt (saison_id 2019) dá o Laércio (Lao Toyota) e o Keoviengphet Lithideth (Master 7) com 12.
 - ogol: 42 jogos; 42 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 17 datas diferentes.
 - Matriz da Wikipédia: 42 casas; 42 iguais aos jogos da RSSSF, 0 sem igual.
 - Wikipédia: 7 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Keoviengphet Liththideth, 10.
 
 ### 2021
 
@@ -431,7 +431,7 @@ Wikipédia (iguais).
 - correção na página da RSSSF: "Rouund 17" é a 17ª rodada.
 - Wikipédia: 0 linhas da tabela iguais às da RSSSF.
 - Diferenças: tabela RSSSF x Wikipédia, Young Elephant: (18, 13, 5, 0, 44, 12) x (18, 13, 5, 0, 41, 9); tabela RSSSF x Wikipédia, Master 7: (18, 9, 6, 3, 36, 22) x (18, 9, 6, 3, 31, 17); tabela RSSSF x Wikipédia, Ezra: (18, 8, 5, 5, 28, 24) x (18, 8, 5, 5, 25, 21); tabela RSSSF x Wikipédia, Luang Prabang FC: (18, 5, 4, 9, 27, 31) x (18, 5, 4, 9, 21, 25); tabela RSSSF x Wikipédia, Lao Army: (18, 5, 4, 9, 19, 25) x (18, 5, 4, 9, 15, 21); tabela RSSSF x Wikipédia, Viengchanh: (18, 3, 6, 9, 20, 47) x (18, 3, 6, 9, 17, 44); tabela RSSSF x Wikipédia, Champasak Avenir: (18, 3, 4, 11, 23, 36) x (18, 3, 4, 11, 21, 34).
-- Artilheiro: Keoviengphet Liththideth, 15.
+- Artilheiro: Keoviengphet Liththideth (Master 7), 15.
 
 ### 2023
 
@@ -440,7 +440,7 @@ Wikipédia (iguais).
 - correção na página da RSSSF: a 14ª rodada (a última) foi em 2 de julho, e não em 2 de abril ("Round 14 [Apr 2]"; com 2 de abril o Namtha United e o Champasak jogavam duas vezes no mesmo dia, também na 6ª rodada): o artigo da temporada na Wikipédia ("Viengchanh 0–18 Luang Prabang (2 July 2023)") e os do Luang Prabang FC e do Mazda GB ("On 2 July 2023, Luang Prabang defeated Viengchanh FC 18–0"); o ogol copia o 2 de abril.
 - ogol: 56 jogos; 52 placares iguais, 0 diferentes, 0 com o mando trocado, 4 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Wikipédia: 8 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Rafinha, 18.
+- Artilheiro: Rafinha (Master 7), 18.
 
 ### 2024/25
 
@@ -450,7 +450,7 @@ Wikipédia (iguais).
 - ogol: 56 jogos; 46 placares iguais, 10 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Wikipédia: 6 linhas da tabela iguais às da RSSSF.
 - Diferenças: 2024-09-21 Viengchanh 1-1 Lao Army (ogol 0-0); 2024-10-02 Young Elephant 3-0 Champasak Avenir (ogol 0-0); 2024-11-06 Namtha United 1-2 Luang Prabang FC (ogol 2-2); 2024-10-05 Young Elephant 6-2 Lao Army (ogol 3-0); 2024-10-20 Viengchanh 0-5 Master 7 (ogol 0-0); 2024-11-03 Ezra 12-0 Viengchanh (ogol 0-12); 2025-02-01 Viengchanh 1-6 Luang Prabang FC (ogol 1-2); 2025-02-02 Young Elephant 0-1 Ezra (ogol 0-0); 2025-02-08 Ezra 1-1 Master 7 (ogol 0-1); 2025-02-08 Champasak Avenir 0-3 Young Elephant (ogol 0-0); tabela RSSSF x Wikipédia, Lao Army: (14, 5, 1, 8, 28, 38) x (14, 5, 1, 8, 27, 32); tabela RSSSF x Wikipédia, Namtha United: (14, 3, 3, 8, 23, 24) x (14, 3, 3, 8, 24, 30).
-- Artilheiro: Takumu Nishihara, 26.
+- Artilheiro: Takumu Nishihara (Young Elephant), 26.
 
 ### 2025/26
 
@@ -461,4 +461,4 @@ Wikipédia (iguais).
 - Matriz da Wikipédia: 72 casas; 71 iguais aos jogos da RSSSF, 1 sem igual.
 - Wikipédia: 6 linhas da tabela iguais às da RSSSF.
 - Diferenças: matriz da Wikipédia Master 7 1-2 Namtha United sem igual na RSSSF (0-2); tabela RSSSF x Wikipédia, Champasak Avenir: (18, 8, 4, 6, 34, 20) x (18, 8, 4, 6, 34, 19); tabela RSSSF x Wikipédia, Lao Army: (18, 8, 3, 7, 25, 32) x (18, 8, 3, 7, 24, 32); tabela RSSSF x Wikipédia, Luang Prabang FC: (18, 5, 5, 8, 26, 30) x (18, 5, 5, 8, 25, 30); tabela RSSSF x Wikipédia, Savannakhet FC: (18, 0, 1, 17, 10, 86) x (18, 0, 1, 17, 10, 85).
-- Artilheiro: Koki Narita, 22.
+- Artilheiro: Koki Narita (Ezra), 22.

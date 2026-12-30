@@ -26,6 +26,8 @@ import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_lao import clube  # noqa: E402
 from datas_rsssf import MES_RX, MESES, mes_dia  # noqa: E402
+from ogol import hora_local  # noqa: E402
+from explicacoes import DIA_CONFIRMADO  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "lao-1" / "ogol"
 # temporada -> edição do ogol (as que têm jogos; as outras 20 edições do seletor, de 1990 a 2012, 2016 e 2022, vêm sem
@@ -37,6 +39,12 @@ OGOL_EDICAO = {
 # a rodada que a RSSSF dá a jogos que não são dela (os jogos listados sob "Round 1" de 2006/07 e 2011 são de várias
 # rodadas): temporada -> datas em que a rodada fica vazia (None = a temporada toda)
 SEM_RODADA: dict = {"2011": None, "2006/07": {"2007-02-10", "2007-02-11"}}
+# Hora: o ogol dá a de Brasília (2013, 2015, 2024/25 e 2025/26 têm hora); vai no fuso de Laos (hora_local). Conferida em
+# 30/12/2026 com o gesamtspielplan do transfermarkt (hora da Europa Central): em UTC, 55 de 56 jogos casados iguais em
+# 2024/25 e 59 de 76 em 2025/26 (os outros 17, de 01/10 a 06/11/2025, com meia hora ou uma hora de diferença, e o de
+# 02/10/2024 ficam sem hora: explicacoes.SEM_HORA); 2013 e 2015 não têm hora no transfermarkt. Antes a hora ia como se
+# fosse a local. As páginas do transfermarkt (gesamtspielplan e torschuetzenliste) ficam em data/cache/tm-lao-1/.
+FUSO = "Asia/Vientiane"
 
 
 def _c(nome: str, tp: str) -> str:
@@ -140,7 +148,11 @@ def datas_bloco(r: dict) -> None:
         d = j["incerto"]
         og = (j.get("_ogol") or j.get("_ogol_virado") or {}).get("data")
         nota = f"data incerta (a página: {d[8:]}/{d[5:7]}?"
-        if og and og != d and not any(dia[(c, og)] for c in (j["mandante"], j["visitante"])):
+        conf = DIA_CONFIRMADO.get((r["tp"], j["mandante"], j["visitante"], d))
+        if conf:   # o dia da página confirmado por uma 3ª fonte (explicacoes.DIA_CONFIRMADO)
+            j["obs"] = [o for o in j["obs"] if not o.startswith("o ogol dá o mando trocado")] + [conf]
+            j["data"] = d
+        elif og and og != d and not any(dia[(c, og)] for c in (j["mandante"], j["visitante"])):
             j["obs"].append(nota + "; dia do ogol)")
             j["data"] = og
         elif any(dia[(c, d)] for c in (j["mandante"], j["visitante"])):
@@ -231,7 +243,7 @@ def ogol(tp: str, clubes: set[str]) -> list[dict]:
         if m not in clubes or v not in clubes or o["gols_mandante"] is None:
             continue
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"], o["data"], "ogol", f"ogol:{o['id']}",
-                           hora=o.get("hora"), rodada=o.get("rodada")))
+                           hora=hora_local(o["data"], o.get("hora"), FUSO), rodada=o.get("rodada")))
     return saida
 
 

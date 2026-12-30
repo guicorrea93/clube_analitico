@@ -5,7 +5,13 @@
 - JOGO_CORRIGE: jogos da RSSSF com placar, mando ou data a corrigir (ou só a divergência anotada): chave (temporada,
   data, mandante, visitante) -> {"gm", "gv", "data", "mandante", "visitante" (os que mudam), "motivo"}.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos ou as outras fontes que ficam (explicadas), por temporada.
-- ARTILHEIRO: o artilheiro publicado pela RSSSF (2004, 2005 e 2010) e pelo quadro do artigo da temporada na Wikipédia.
+- ARTILHEIRO: o artilheiro publicado, só onde duas fontes se conferem (D-75: o quadro do artigo da temporada na Wikipédia
+  e a lista do transfermarkt); SEM_ARTILHEIRO: os anos com uma fonte só ou fontes que não batem, com o motivo.
+- DIA_CONFIRMADO: o dia com "?" da página (D-246) que uma 3ª fonte confirma contra o dia do ogol: (temporada, mandante,
+  visitante, dia) -> nota.
+- SEM_HORA: os jogos em que o transfermarkt não confirma a hora do ogol (ficam sem hora, com a nota).
+- REBAIXADO: a marca de rebaixado que muda em relação à coluna da tabela da RSSSF (só com prova): (temporada, clube) ->
+  (rebaixado?, nota).
 """
 from __future__ import annotations
 
@@ -79,25 +85,71 @@ TABELA_RSSSF: dict = {
                "United (a RSSSF e o ogol 0-2); a tabela da Wikipédia tem um gol a mais ou a menos em 4 clubes; com os "
                "placares da RSSSF a tabela dela fecha; fica a RSSSF",
 }
+# D-75 (artilheiro só com duas fontes que se conferem), conferido em 30/12/2026 com o transfermarkt (torschuetzenliste,
+# wettbewerb LAO1: saison_id 2021 = 2022, 2022 = 2023, 2024 = 2024/25, 2025 = 2025/26; nada antes de 2020)
+_TM = "transfermarkt (Lao League 1, lista de artilheiros, saison_id {s}: {j}, {c}, {g})"
 ARTILHEIRO: dict = {
-    "2004": [{"jogador": "Bounlap Khenkittisack", "clube": "Yotha", "gols": 24,
-              "fonte": "RSSSF (laos04: \"Topscorers: 24 Bounlap Khenkittisack (MCTPC)\")"}],
-    "2005": [{"jogador": "Vongsackda Chansavang", "clube": "Ministry of Information and Culture", "gols": 24,
-              "fonte": "RSSSF (laos05: \"Topscorer: 24 Vongsackda Chansavang (Lao Journalists' Association)\")"}],
-    "2010": [{"jogador": "Lamnao Singto", "clube": "Yotha", "gols": 17,
-              "fonte": "RSSSF (laos2010: \"Topscorer: 17 Lamnao Singto (MPWT)\")"}],
-    "2015": [{"jogador": "Kazuo Homma", "clube": "FC Chanthabouly", "gols": 17,
-              "fonte": "Wikipédia (2015 Lao Premier League, \"Top scorers\": Kazuo Homma, Lao Toyota, 17)"}],
-    "2016": [{"jogador": "Abu Kamara", "clube": "", "gols": 19,
-              "fonte": "Wikipédia (2016 Lao Premier League, quadro: \"top_goalscorer\")"}],
-    "2020": [{"jogador": "Keoviengphet Liththideth", "clube": "", "gols": 10,
-              "fonte": "Wikipédia (2020 Lao League 1, quadro: \"top_goalscorer\")"}],
-    "2022": [{"jogador": "Keoviengphet Liththideth", "clube": "", "gols": 15,
-              "fonte": "Wikipédia (2022 Lao League 1, quadro: \"top_goalscorer\")"}],
-    "2023": [{"jogador": "Rafinha", "clube": "", "gols": 18,
-              "fonte": "Wikipédia (2023 Lao League 1, quadro: \"top_goalscorer\")"}],
-    "2024/25": [{"jogador": "Takumu Nishihara", "clube": "", "gols": 26,
-                 "fonte": "Wikipédia (2024–25 Lao League 1, quadro: \"top_goalscorer\")"}],
-    "2025/26": [{"jogador": "Koki Narita", "clube": "", "gols": 22,
-                 "fonte": "Wikipédia (2025–26 Lao League 1, quadro: \"top_goalscorer\")"}],
+    "2022": [{"jogador": "Keoviengphet Liththideth", "clube": "Master 7", "gols": 15,
+              "fonte": "Wikipédia (2022 Lao League 1, quadro: \"top_goalscorer\") e "
+                       + _TM.format(s=2021, j="Keoviengphet Lithideth", c="Master 7 FC", g=15)}],
+    "2023": [{"jogador": "Rafinha", "clube": "Master 7", "gols": 18,
+              "fonte": "Wikipédia (2023 Lao League 1, quadro: \"top_goalscorer\") e "
+                       + _TM.format(s=2022, j="Rafinha", c="Master 7 FC", g=18)}],
+    "2024/25": [{"jogador": "Takumu Nishihara", "clube": "Young Elephant", "gols": 26,
+                 "fonte": "Wikipédia (2024–25 Lao League 1, quadro: \"top_goalscorer\") e "
+                          + _TM.format(s=2024, j="Takumu Nishihara", c="Young Elephants", g=26)}],
+    "2025/26": [{"jogador": "Koki Narita", "clube": "Ezra", "gols": 22,
+                 "fonte": "Wikipédia (2025–26 Lao League 1, quadro: \"top_goalscorer\") e "
+                          + _TM.format(s=2025, j="Koki Narita", c="Ezra FC", g=22)}],
+}
+SEM_ARTILHEIRO: dict = {
+    "2004": "só a RSSSF (laos04: \"Topscorers: 24 Bounlap Khenkittisack (MCTPC)\"); a Wikipédia e o transfermarkt não têm",
+    "2005": "só a RSSSF (laos05: \"Topscorer: 24 Vongsackda Chansavang (Lao Journalists' Association)\")",
+    "2010": "só a RSSSF (laos2010: \"Topscorer: 17 Lamnao Singto (MPWT)\")",
+    "2015": "só a Wikipédia (2015 Lao Premier League: Kazuo Homma, Lao Toyota, 17); o transfermarkt não tem a lista",
+    "2016": "só a Wikipédia (2016 Lao Premier League: Abu Kamara, 19); o transfermarkt não tem a lista",
+    "2020": "a Wikipédia (2020 Lao League 1) dá o Keoviengphet Liththideth com 10 e o transfermarkt (saison_id 2019) dá o "
+            "Laércio (Lao Toyota) e o Keoviengphet Lithideth (Master 7) com 12",
+}
+# a marca de rebaixado conferida com a página e a temporada seguinte (30/12/2026)
+REBAIXADO: dict = {
+    ("2004", "Thongkahnkham South"): (True, "caiu: a RSSSF (laos04) dá \"Relegation Playoff\" (sem o resultado) e o clube "
+                                            "jogou a Lao League 2 de 2005 (RSSSF laos05: \"Thongkahnkham South (village)\", "
+                                            "5º na \"Top Final Table\")"),
+    ("2012", "Eastern Star (Laos)"): (False, "a RSSSF (laos2012) o dá como \"Relegated\", mas ele foi readmitido: \"top "
+                                             "level extended to 12 clubs 2013; ... as Eastern Star FC were readmitted\" "
+                                             "(jogou a liga de 2013)"),
+}
+
+# a hora do ogol (já no fuso de Laos) que o transfermarkt (gesamtspielplan, hora da Europa Central) não confirma: o jogo
+# fica sem hora, com a nota (conferência de 30/12/2026; fontes.FUSO)
+SEM_HORA: dict = {
+    ("2024/25", "2024-10-02", "Young Elephant", "Champasak Avenir"): "o ogol dá 16:00 e o transfermarkt 19:00",
+    ("2025/26", "2025-10-01", "Ezra", "Luang Prabang FC"): "o ogol dá 16:00 e o transfermarkt 15:00",
+    ("2025/26", "2025-10-04", "Ezra", "Salavan United"): "o ogol dá 15:30 e o transfermarkt 16:00",
+    ("2025/26", "2025-10-04", "Luang Prabang FC", "Viengchanh"): "o ogol dá 15:30 e o transfermarkt 16:00",
+    ("2025/26", "2025-10-18", "Ezra", "Lao Army"): "o ogol dá 15:30 e o transfermarkt 16:00",
+    ("2025/26", "2025-10-19", "Savannakhet FC", "Salavan United"): "o ogol dá 15:30 e o transfermarkt 16:00",
+    ("2025/26", "2025-10-19", "Namtha United", "Luang Prabang FC"): "o ogol dá 15:30 e o transfermarkt 16:00",
+    ("2025/26", "2025-10-19", "Champasak Avenir", "Young Elephant"): "o ogol dá 15:30 e o transfermarkt 16:00",
+    ("2025/26", "2025-10-19", "Viengchanh", "Master 7"): "o ogol dá 15:30 e o transfermarkt 16:00",
+    ("2025/26", "2025-10-25", "Lao Army", "Salavan United"): "o ogol dá 15:30 e o transfermarkt 16:00",
+    ("2025/26", "2025-10-26", "Viengchanh", "Champasak Avenir"): "o ogol dá 15:30 e o transfermarkt 16:00",
+    ("2025/26", "2025-11-01", "Lao Army", "Master 7"): "o ogol dá 15:30 e o transfermarkt 16:00",
+    ("2025/26", "2025-11-01", "Young Elephant", "Namtha United"): "o ogol dá 15:30 e o transfermarkt 16:00",
+    ("2025/26", "2025-11-02", "Viengchanh", "Salavan United"): "o ogol dá 15:30 e o transfermarkt 16:00",
+    ("2025/26", "2025-11-02", "Champasak Avenir", "Savannakhet FC"): "o ogol dá 15:30 e o transfermarkt 16:00",
+    ("2025/26", "2025-11-05", "Viengchanh", "Namtha United"): "o ogol dá 15:30 e o transfermarkt 16:00",
+    ("2025/26", "2025-11-06", "Salavan United", "Master 7"): "o ogol dá 15:30 e o transfermarkt 16:00",
+    ("2025/26", "2025-11-06", "Young Elephant", "Ezra"): "o ogol dá 15:30 e o transfermarkt 16:00",
+}
+
+# 2014-0090 (pedido da revisão de 30/12/2026): Savan United 0-0 Ezra vem na página como "[May 18?]" logo depois dos jogos
+# da 3ª rodada; o ogol dá 08/03 (o dia da 3ª rodada, com o mando trocado), mas o ogol põe todos os jogos do Savannakhet
+# do começo da liga no dia da rodada (1ª, 2ª e 4ª: 22/02, 01/03 e 15/03), que a RSSSF dá adiados (25/05, 22/04 e
+# 24/04). O transfermarkt (gesamtspielplan 2014, 3ª rodada) dá Savannakhet FC x Ezra FC em 18/05/2014: o jogo foi adiado
+DIA_CONFIRMADO: dict = {
+    ("2014", "Savan United", "Ezra", "2014-05-18"):
+        "adiado da 3ª rodada para 18/05/2014: a página dá \"[May 18?]\" e o transfermarkt (3ª rodada, Savannakhet FC x "
+        "Ezra FC) 18/05/2014; o ogol dá o dia da rodada (08/03), com o mando trocado",
 }

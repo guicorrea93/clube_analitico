@@ -39,7 +39,8 @@ import fontes as F  # noqa: E402
 import ler_rsssf  # noqa: E402
 from campeoes import lista, wiki_lista  # noqa: E402
 from clubes_lao import CLUBES, clube  # noqa: E402
-from explicacoes import ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
+from explicacoes import (ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, REBAIXADO, SEM_ARTILHEIRO, SEM_HORA,  # noqa: E402
+                         TABELA_RSSSF)
 from ler_rsssf import ARQUIVO, anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -186,7 +187,11 @@ def conferir_ogol(r: dict, liga: list[dict], og: list[dict]) -> None:
             datas += 1
             if j["data"] and F.dias(x["data"], j["data"]) > 1:
                 j["obs"].append(f"o ogol dá a data {x['data']}")
-        j["hora"] = j.get("hora") or x.get("hora")
+        sh = SEM_HORA.get((r["tp"], j["data"], j["mandante"], j["visitante"]))
+        if sh and x.get("hora"):   # a hora que o transfermarkt não confirma (explicacoes.SEM_HORA)
+            j["obs"].append(f"sem hora: {sh}")
+        else:
+            j["hora"] = j.get("hora") or x.get("hora")
     r["conf"]["ogol"] = {"iguais": ok, "diferentes": dif, "mando_trocado": trocado, "datas_diferentes": datas,
                          "sem_par": len(liga) - len(idx) - len(vir), "jogos_ogol": len(og)}
 
@@ -451,6 +456,9 @@ def classificacao(tp: str, of: dict, tab: list, r: dict) -> tuple[list, list]:
             obs = "a RSSSF anota os gols " + re.search(r"\[(\d+-\d+)\?\]", nota).group(1) + " (tabela do site do Kanlagna FC)"
         if x.get("saldo") is not None:
             obs = f"saldo de gols {x['saldo']:+d} (a RSSSF não tem os gols)"
+        if (tp, x["clube"]) in REBAIXADO:   # conferido com a página e a temporada seguinte (explicacoes.REBAIXADO)
+            caiu, nota_r = REBAIXADO[(tp, x["clube"])]
+            obs = f"{obs}; {nota_r}" if obs else nota_r
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
         clf.append(linha_clf(i, x["clube"], x, sit, "RSSSF" + (" (com o campeão da lista em cima)" if camp else
                                                               " (a tabela do abandono)"), obs, ajuste))
@@ -503,6 +511,8 @@ def main() -> None:
     for r in res:
         r["obs"] += [f"correção na página da RSSSF: {motivo}" for (t, _), (_, _, motivo) in CONSERTA_TEXTO.items()
                      if t == r["tp"]]
+        if r["tp"] in SEM_ARTILHEIRO:   # D-75: sem duas fontes que se conferem
+            r["obs"].append(f"sem artilheiro (não há duas fontes que se conferem, D-75): {SEM_ARTILHEIRO[r['tp']]}")
         of = r["of"]
         w = wl.get(r["tp"])
         if w is not None and sorted(w) != sorted(c for c in (of["campeao"], of["co_campeao"]) if c):
