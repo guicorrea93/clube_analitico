@@ -2238,3 +2238,10 @@ Ordem do Guilherme (30/12): o parecer da revisão sobre e3b124fb (RC5-471, RC5-4
 5. **Ainda não feito:** NZL1-004 (a data de 1994) e NZLC-005 (1964, 1972, 1989) pedem o The Press no Papers Past (só no
    navegador).
 6. **Ids corrigidos (para a revisão reconferir):** RC5-471, RC5-472, RC5-473.
+
+## Parecer de 30/12, 3º: o detalhe da fonte de 2004 — 30/12/2026
+
+A revisão (30/12, 3º) conferiu a60abe8e sem achado novo: RC5-471, RC5-472 e RC5-473 corrigidos; abertos só NZL1-004 e
+NZLC-005 (pedem o The Press). O detalhe sugerido foi feito: a nota dos 3 jogos de 2004 da fij-copa leva a URL do Internet
+Archive do site da Fiji FA (web.archive.org/web/20041029/http://www.fijifootball.com/show/FijiFACT/2004/Fact2004.html, cópia
+de 29/10/2004). Só a fij-copa muda (3 notas); carga OK nos dois testes.

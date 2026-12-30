@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 518 (514 com placar); **gols:** 1175; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 14; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 246 linhas.
-- **No banco:** sim; **último commit do pacote:** e3b124fb2.
+- **No banco:** sim; **último commit do pacote:** a60abe8e7.
 - **Observação da competição:** A copa nacional de Fiji (Fiji FA Cup Tournament, ou FF Cup), desde 1991, entre os distritos da 1ª divisão: um torneio de poucos dias numa sede só, com dois grupos, semifinais e final. Não houve em 2021 (covid); em 1997 o título foi dividido entre Ba e Labasa.
 
 ## 2. Edições, fontes e regras
@@ -250,11 +250,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 - 1991, 1995-1999: só o mata-mata ou só a final na RSSSF; 1992: grupos só pela tabela; 1993 e 1994: só a final, da lista de campeões (a página de 1993 põe outra final, Ba 1-0 Labasa, que fica de fora).
 - 5 jogos sem resultado na RSSSF (2002, 2011, 2013) ficam de fora; tabelas publicadas que não batem com os jogos em 2000, 2009 e 2012 (erros da página). 1997: título dividido (co-campeões Ba e Labasa).
 - Autores dos gols só em algumas finais; cartões e público não coletados. Clubes = os da fij-1 (clubes_fij.py).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/fij-copa.md`):
-
-- RC5-472 (baixa) C datas (semifinal com dia de fonte independente; final fora do intervalo) — 2001: Fiji Times, 'Work takes Stallions home', 'Published in The Fiji Times on Tuesday, May 29, 2001': a semifinal Nadroga 1-0 Lautoka (gol de William Work, 42') foi 'yesterday' (segunda, 28/05/2001) em Lawaqa Park, e o Nadrog
-- RC5-473 (baixa) C jogos (placar diferente entre duas fontes sem a divergência escrita) — 2004: A coleta diz que o site da Fiji FA (fijifootball.com no Internet Archive) dá Navua 0-2 Labasa, Lautoka 1-1 Rewa e Nadi 2-2 Nasinu (pedidos-oceania 30/12); sem 3ª fonte (a busca da revisão achou só a RSSSF; a Fiji Times d
 
 ## 10. Arquivos e comandos
 

@@ -494,11 +494,13 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    Harbour (NZ Herald) e 2000-0072 Marist Palmerston North (RSSSF). FIJC-002: RSSSF confirmada (Fiji Village, fijilive,
    Fiji FA); semifinal de 2011 Labasa 1-0 Lautoka (CORRIGE; o "bt" com placar troca a nota). Fontes úteis para todos:
    seção "Parecer de 30/12 e busca de fontes" do pedidos-oceania, item 3 (Papers Past só no navegador). Carga OK nas 19.
-60. **Parecer de 30/12, 2º (RC5-471 a 473; ordem do Guilherme, 30/12).** No GitHub (HASH60). nzl-copa `clubes_copa.REGRAS`:
+60. **Parecer de 30/12, 2º (RC5-471 a 473; ordem do Guilherme, 30/12).** No GitHub (a60abe8e). nzl-copa `clubes_copa.REGRAS`:
    "Motoroa", "Olympic Wellington", "Palm Nth Marist" (RC5-471: 3 jogos de 2000 com a data, e o Marist Palmerston North
    casado com a RSSSF em 1999, 2003 e 2005). fij-copa CORRIGE: chave nova "nota_data" (troca a nota do intervalo); 2001
    semifinal em 28/05 pela Fiji Times (D-245) e a final "depois de 28/05" (RC5-472); 2004, 3 notas com o placar do site da
    Fiji FA (RC5-473). Carga OK nas 2.
+61. **Parecer de 30/12, 3º (sem achado novo).** No GitHub (HASH61). A nota dos 3 jogos de 2004 da fij-copa leva a URL do
+   Internet Archive (`FIJI_FA_2004` no importar). Abertos: NZL1-004 e NZLC-005, que pedem o The Press no Papers Past.
 
 ### Decisões do Guilherme (23/11)
 

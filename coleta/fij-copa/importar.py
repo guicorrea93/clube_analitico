@@ -40,6 +40,8 @@ SO_LISTA = {1993, 1994}   # sem seção da FACT que valha: a final vem da lista 
 CO_CAMPEAO = {1997: ("Ba FC", "Labasa")}
 
 # (ano, mandante, resultado, visitante) como a RSSSF escreve -> mudanças no jogo
+FIJI_FA_2004 = (" (web.archive.org/web/20041029/http://www.fijifootball.com/show/FijiFACT/2004/Fact2004.html, cópia de "
+                "29/10/2004)")   # a fonte da nota dos 3 jogos de 2004 (RC5-473)
 CORRIGE: dict[tuple, dict] = {
     (1999, "Labasa", "abd", "Lautoka"): {"especial": "awd", "gm": 2, "gv": 1, "aet": True, "vencedor": "Labasa",
                                          "obs": "abandonado na prorrogação com 2-1 para o Labasa: o Lautoka saiu de campo; a "
@@ -60,9 +62,9 @@ CORRIGE: dict[tuple, dict] = {
                                                       "estava \"just a game away\")"},
     # 2004 (RC5-473): o placar da RSSSF fica; o do site da Fiji FA (fijifootball.com/show/FijiFACT/2004/Fact2004.html, no
     # Internet Archive) vai para a nota (D-42, D-55, D-205)
-    (2004, "Navua", "2-0", "Labasa"): {"obs": "o site da Fiji FA dá Navua 0-2 Labasa"},
-    (2004, "Lautoka", "2-2", "Rewa"): {"obs": "o site da Fiji FA dá Lautoka 1-1 Rewa"},
-    (2004, "Nadi", "1-1", "Nasinu"): {"obs": "o site da Fiji FA dá Nadi 2-2 Nasinu"},
+    (2004, "Navua", "2-0", "Labasa"): {"obs": "o site da Fiji FA dá Navua 0-2 Labasa" + FIJI_FA_2004},
+    (2004, "Lautoka", "2-2", "Rewa"): {"obs": "o site da Fiji FA dá Lautoka 1-1 Rewa" + FIJI_FA_2004},
+    (2004, "Nadi", "1-1", "Nasinu"): {"obs": "o site da Fiji FA dá Nadi 2-2 Nasinu" + FIJI_FA_2004},
     # a semifinal que a RSSSF dá só "bt": 1-0 pela Fiji Village (archive.fijivillage.com/article.php?id=171102, 13/06/2011:
     # "Labasa defeated host Lautoka 1-0 a few minutes ago in the second semifinal"; busca de 30/12/2026, FIJC-002)
     (2011, "Labasa", "bt", "Lautoka"): {"especial": "", "gm": 1, "gv": 0,

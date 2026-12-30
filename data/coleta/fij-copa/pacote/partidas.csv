@@ -107,7 +107,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0021,2003,Semifinal,,,2003-06-02,,Lautoka,Rewa,0,1,,,,Ratu Cakobau Park,Nausori,,RSSSF,rsssf:fiji03:362,,
 2003-0022,2003,Semifinal,,,2003-06-02,,Ba FC,Navua,0,1,,,,Ratu Cakobau Park,Nausori,,RSSSF,rsssf:fiji03:363,,
 2003-0023,2003,Final,,,2003-06-02,,Navua,Rewa,1,0,,,,Ratu Cakobau Park,Nausori,,RSSSF,rsssf:fiji03:366,Esala Ali,depois da prorrogação
-2004-0001,2004,Fase de grupos,1,1,2004-06-11,,Navua,Labasa,2,0,,,,,,,RSSSF,rsssf:fiji04:326,,o site da Fiji FA dá Navua 0-2 Labasa
+2004-0001,2004,Fase de grupos,1,1,2004-06-11,,Navua,Labasa,2,0,,,,,,,RSSSF,rsssf:fiji04:326,,"o site da Fiji FA dá Navua 0-2 Labasa (web.archive.org/web/20041029/http://www.fijifootball.com/show/FijiFACT/2004/Fact2004.html, cópia de 29/10/2004)"
 2004-0002,2004,Fase de grupos,1,1,2004-06-11,,Ba FC,Lautoka,1,1,,,,,,,RSSSF,rsssf:fiji04:327,,
 2004-0003,2004,Fase de grupos,2,1,2004-06-11,,Tavua,Nasinu,0,2,,,,,,,RSSSF,rsssf:fiji04:328,,
 2004-0004,2004,Fase de grupos,2,1,2004-06-11,,Nadi,Nadroga,3,0,,,,,,,RSSSF,rsssf:fiji04:329,,
@@ -124,9 +124,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0015,2004,Fase de grupos,2,4,2004-06-13,,Nadi,Tavua,1,0,,,,,,,RSSSF,rsssf:fiji04:346,,
 2004-0016,2004,Fase de grupos,2,4,2004-06-13,,Suva,Nadroga,1,0,,,,,,,RSSSF,rsssf:fiji04:347,,
 2004-0017,2004,Fase de grupos,1,5,2004-06-13,,Ba FC,Navua,0,0,,,,,,,RSSSF,rsssf:fiji04:350,,
-2004-0018,2004,Fase de grupos,1,5,2004-06-13,,Lautoka,Rewa,2,2,,,,,,,RSSSF,rsssf:fiji04:351,,o site da Fiji FA dá Lautoka 1-1 Rewa
+2004-0018,2004,Fase de grupos,1,5,2004-06-13,,Lautoka,Rewa,2,2,,,,,,,RSSSF,rsssf:fiji04:351,,"o site da Fiji FA dá Lautoka 1-1 Rewa (web.archive.org/web/20041029/http://www.fijifootball.com/show/FijiFACT/2004/Fact2004.html, cópia de 29/10/2004)"
 2004-0019,2004,Fase de grupos,2,5,2004-06-13,,Tavua,Suva,1,4,,,,,,,RSSSF,rsssf:fiji04:352,,
-2004-0020,2004,Fase de grupos,2,5,2004-06-13,,Nadi,Nasinu,1,1,,,,,,,RSSSF,rsssf:fiji04:353,,o site da Fiji FA dá Nadi 2-2 Nasinu
+2004-0020,2004,Fase de grupos,2,5,2004-06-13,,Nadi,Nasinu,1,1,,,,,,,RSSSF,rsssf:fiji04:353,,"o site da Fiji FA dá Nadi 2-2 Nasinu (web.archive.org/web/20041029/http://www.fijifootball.com/show/FijiFACT/2004/Fact2004.html, cópia de 29/10/2004)"
 2004-0021,2004,Semifinal,,,2004-06-14,,Ba FC,Nadi,1,1,5,3,,,,,RSSSF,rsssf:fiji04:372,,
 2004-0022,2004,Semifinal,,,2004-06-14,,Suva,Rewa,1,0,,,,,,,RSSSF,rsssf:fiji04:373,,
 2004-0023,2004,Final,,,2004-06-14,,Ba FC,Suva,2,0,,,,,,,RSSSF,rsssf:fiji04:376,Manoa Masi (2),
