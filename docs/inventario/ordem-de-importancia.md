@@ -4,6 +4,8 @@ Pedido do Guilherme (30/12/2026): pôr as competições do inventário em ordem 
 completa está em `ordem-de-importancia.csv`, nesta pasta. Ela é gerada pelo `futebol/montar_inventario.py` (funções
 `camada` e `escrever_ordem`) a cada vez que as páginas são geradas, então acompanha o inventário.
 
+O guia para quem coleta, com cada campo explicado, está em `GUIA-PARA-COLETA.md`.
+
 ## Como ler o CSV
 
 - Uma linha por competição. As partes (turnos, ligas antecessoras já contadas, fases) não entram, porque vão com o pai.

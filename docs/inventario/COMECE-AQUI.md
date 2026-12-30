@@ -310,7 +310,9 @@ contas e acusa erro de JavaScript e rolagem lateral.
 `montar_inventario.py`, a cada geração das páginas) põe as competições em 11 camadas, nas fases do plano de coleta, e numera
 cada uma dentro da confederação (`pos_conf`) e do país (`pos_pais`), com a coluna `coleta` (temos ou falta). O critério e
 os totais estão em `ordem-de-importancia.md`. O primeiro recado aos agentes de coleta é o da Oceania
-(`recado-coleta-oceania.md`): lotes de 5, pela ordem, cada lote revisado até fechar antes do próximo.
+(`recado-coleta-oceania.md`): lotes de 5, pela ordem, cada lote revisado até fechar antes do próximo. O guia para os
+agentes de coleta e de revisão, com cada campo, o que ficou de fora, as partes e como evitar retrabalho, é o
+`GUIA-PARA-COLETA.md` (30/12/2026); mantenha-o em dia quando uma regra mudar.
 
 **INVENTÁRIO COMPLETO em 30/12/2026, sem nenhuma dúvida aberta:** as seis confederações e o mundo, com 4.779 competições
 e 357 partes (Mundo 16, CONMEBOL 932, UEFA 1.647, OFC 206, CONCACAF 508, AFC 558, CAF 912). Uma página por confederação

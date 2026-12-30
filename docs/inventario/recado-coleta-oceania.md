@@ -3,6 +3,9 @@
 Ordem do Guilherme (30/12/2026): a coleta da Oceania recomeça pelo inventário de competições, por ordem de importância,
 em lotes de 5. Esta ordem substitui a fase 4 do plano, que estava parada. Ela vale até o Guilherme pedir outra.
 
+**Leia antes `docs/inventario/GUIA-PARA-COLETA.md`:** ele explica cada campo do inventário, o que ficou de fora de
+propósito, as partes (que não se coletam à parte) e como evitar retrabalho.
+
 ## De onde sai a lista
 
 - `docs/inventario/ordem-de-importancia.csv`, filtrando `conf` = OFC e `coleta` = falta, na ordem da coluna `pos_conf`.
