@@ -1325,3 +1325,19 @@ A checagem nova foi testada com um "NaN" posto de propósito numa tela, e acusou
 - **Teste:** testar_telas com 789 telas, 0 erro:
   - 450: todas as abas das 2 recarregadas e duas telas de cada uma das outras;
   - 339: o Duelo de todas as edições sem pontuação com jogos.
+
+## Agente 1 (30/12/2026): recarga da Oceania pelo 7eba611be
+
+- **Recarregadas pelo 7eba611be** (o mesmo commit do main nos 10 pacotes): nzl-1, nzl-2, fij-1, fij-2, fij-copa, cok-1,
+  tah-1, ncl-copa, van-2 e sam-1. Todas "-> OK", nenhum clube novo.
+- **No painel:**
+  - Nenhum campeão, vice ou 3º mudou.
+  - Mudaram só os jogos (EDS) de nzl-1, nzl-2, sam-1 e tah-1. Na sam-1 2017 são 55 jogos (eram 57; D-261).
+  - fij-1, fij-2, fij-copa, cok-1, ncl-copa e van-2 saíram iguais no painel.
+  - Os arquivos regravados só com outra ordem das chaves de CONF.niveis (fij-1, fij-2, fij-copa, tah-2, tah-copa)
+    ficaram de fora do commit.
+- Nada do painel usa o `partida_id` do pacote: a carga refaz a competição inteira.
+- **Fora:** a ncl-2 (D-227).
+- **Teste:** testar_telas com 590 telas, 0 erro:
+  - todas as abas das 10, mais as da sam-1 2017;
+  - duas telas de cada uma das outras 198.
