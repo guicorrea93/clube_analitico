@@ -17,11 +17,11 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     "Barrio Nuevo": ("Caracas", "Distrito Capital"), "San Bernardino": ("Caracas", "Distrito Capital"),
     # 2007 em diante (Segunda e Tercera División, amadores)
     "Academia Emeritense": ("Mérida", "Mérida"), "Academia San José": SEM, "América FC (Venezuela)": SEM,
-    "Atlético Cojedes": ("San Carlos", "Cojedes"), "Atlético Córdova": SEM, "Atlético Furrial": ("El Furrial", "Monagas"),
+    "Atlético Cojedes": ("San Carlos", "Cojedes"), "Atlético Córdoba (Venezuela)": ("Santa Ana", "Táchira"), "Atlético Furrial": ("El Furrial", "Monagas"),
     "Atlético Guanare": ("Guanare", "Portuguesa"), "Atlético La Cruz": SEM, "Atlético Miranda": SEM,
     "Atlético Nacional (Venezuela)": SEM, "Atlético Orinoco": SEM, "Atlético PDVSA Gas": ("", "Anzoátegui"),
     "Atlético Turén": ("Turén", "Portuguesa"), "Atlético Varyná": ("Barinas", "Barinas"), "Baralt FC": ("", "Zulia"),
-    "Bolívar SC": SEM, "CALH FC": SEM, "Cenfemaca FC": SEM, "Chicó de Guayana": ("Ciudad Guayana", "Bolívar"),
+    "Bolívar SC": SEM, "CALH FC": SEM, "Cenfemaca FC": ("Santa Bárbara", "Zulia"), "Chicó de Guayana": ("Ciudad Guayana", "Bolívar"),
     "Ciudad Vinotinto": SEM, "Deportivo Apure": ("", "Apure"), "Deportivo Barinas": ("Barinas", "Barinas"),
     "Deportivo Madeirense": SEM, "Deportivo Metropolitano": SEM, "Deportivo Nueva Esparta": ("", "Nueva Esparta"),
     "Deportivo Peñarol": SEM, "Deportivo San Antonio": ("San Antonio del Táchira", "Táchira"),
@@ -29,8 +29,8 @@ CLUBES_COPA: dict[str, tuple[str, str]] = {
     "Fundación AIFI": SEM, "Fundación Cesarger": SEM, "Guatire FC": ("Guatire", "Miranda"), "Hermandad Gallega": ("Valencia", "Carabobo"),
     "Independiente La Fría": ("La Fría", "Táchira"), "Internacional Turén": ("Turén", "Portuguesa"),
     "La Victoria FC": ("La Victoria", "Aragua"), "Libertador FC": SEM, "Lotería del Táchira": ("San Cristóbal", "Táchira"),
-    "Margarita FC": ("", "Nueva Esparta"), "Marineros FC": SEM, "Minasoro": SEM, "Olímpico de Guárico": ("", "Guárico"),
-    "Omega FC": SEM, "Orinoco FC": SEM, "Pacairigua": ("Guatire", "Miranda"), "Pellícanos FC": ("Maiquetía", "Vargas"),   # Pellicano de Vargas FC (Wikipédia es; ven-3, 24/12/2026)
+    "Margarita FC": ("", "Nueva Esparta"), "Marineros de Margarita": ("Porlamar", "Nueva Esparta"), "Minasoro": SEM, "Olímpico de Guárico": ("", "Guárico"),
+    "Omega FC": SEM, "Orinoco FC": SEM, "Pacairigua SC": ("Guatire", "Miranda"), "Pellícanos FC": ("Maiquetía", "Vargas"),   # Pellicano de Vargas FC (Wikipédia es; ven-3, 24/12/2026)
     "Petroleros de Anzoátegui": ("", "Anzoátegui"), "Policía de Lara": ("Barquisimeto", "Lara"), "Potros de Barinas": ("Barinas", "Barinas"),
     "REDI Colón": SEM, "Real Anzoátegui": ("", "Anzoátegui"), "Real Bolívar": ("", "Bolívar"), "Real Frontera": ("", "Táchira"),
     "Santa Bárbara FC": SEM, "SC Guaraní (Venezuela)": SEM, "TFC Maracaibo": ("Maracaibo", "Zulia"), "Talentos del Sur": SEM,
@@ -65,6 +65,12 @@ CLUBES_COPA.update({
     "Barquisimeto SC": ("Barquisimeto", "Lara"),
 })
 del CLUBES_COPA["Academia Rey"], CLUBES_COPA["TFC Maracaibo"]
+# RC5-564 (revisão de 30/12/2026): o mesmo clube com o nome da ven-3, nos mesmos anos e com o mesmo nome da fonte. "Atl.
+# Córdova" (RSSSF 2008 e 2009 aqui e na ven-3) é o Atlético Córdoba de Santa Ana del Táchira (Wikipédia es "Atlético Córdoba
+# (Venezuela)"; a ven-3 tem "Atl. Córdoba FC" em 2009; o "(Venezuela)" separa do Atlético Córdoba de Lima, per-1); "Marineros
+# FC" (RSSSF 2008 aqui e 2009 na ven-3) é o Marineros de Margarita, de Porlamar (Wikipédia es da copa 2008: "Marineros de
+# Margarita FC"); "Pacairigua" (RSSSF 2017) é o Pacairigua SC de Guatire (Wikipédia es "Pacairigua Sport Club", copa e
+# Tercera de 2017). O Cenfemaca FC ganha a cidade da ven-3 (Santa Bárbara, Zulia)
 _T = 9999
 # (regex sobre a chave do nome, nome de exibição, primeiro ano, último ano); casa o nome inteiro
 REGRAS_COPA: list[tuple[str, str, int, int]] = [
@@ -84,7 +90,7 @@ REGRAS_COPA: list[tuple[str, str, int, int]] = [
     (r"barrio nuevo fbc", "Barrio Nuevo", 0, _T), (r"san bernardino fbc", "San Bernardino", 0, _T),
     (r"acad(emia)? emeritense", "Academia Emeritense", 0, _T), (r"acad san jose", "Academia San José", 0, _T),
     (r"america fc", "América FC (Venezuela)", 2000, _T), (r"(atl|atletico) cojedes", "Atlético Cojedes", 0, _T),
-    (r"(atl|atletico) cordova", "Atlético Córdova", 0, _T), (r"(atl|atletico) furrial", "Atlético Furrial", 0, _T),
+    (r"(atl|atletico) cordova", "Atlético Córdoba (Venezuela)", 0, _T), (r"(atl|atletico) furrial", "Atlético Furrial", 0, _T),
     (r"atletico guanare", "Atlético Guanare", 0, _T), (r"atletico la cruz", "Atlético La Cruz", 0, _T),
     (r"(atletico|ca) miranda", "Atlético Miranda", 0, _T), (r"atletico nacional", "Atlético Nacional (Venezuela)", 0, _T),
     (r"atl orinoco", "Atlético Orinoco", 0, _T), (r"(atl|atletico) pdvsa ?gas fc", "Atlético PDVSA Gas", 0, _T),
@@ -101,8 +107,8 @@ REGRAS_COPA: list[tuple[str, str, int, int]] = [
     (r"independiente la fria", "Independiente La Fría", 0, _T), (r"internacional turen", "Internacional Turén", 0, _T),
     (r"la victoria fc", "La Victoria FC", 0, _T), (r"libertador", "Libertador FC", 0, _T),
     (r"loteria del tachira( fc)?", "Lotería del Táchira", 0, _T), (r"margarita( fc)?", "Margarita FC", 0, _T),
-    (r"marineros fc", "Marineros FC", 0, _T), (r"minasoro( fc)?", "Minasoro", 0, _T), (r"olimpico de guarico", "Olímpico de Guárico", 0, _T),
-    (r"omega fc", "Omega FC", 0, _T), (r"orinoco fc", "Orinoco FC", 0, _T), (r"pacairigua", "Pacairigua", 0, _T),
+    (r"marineros fc", "Marineros de Margarita", 0, _T), (r"minasoro( fc)?", "Minasoro", 0, _T), (r"olimpico de guarico", "Olímpico de Guárico", 0, _T),
+    (r"omega fc", "Omega FC", 0, _T), (r"orinoco fc", "Orinoco FC", 0, _T), (r"pacairigua", "Pacairigua SC", 0, _T),
     (r"pellicanos? fc", "Pellícanos FC", 0, _T), (r"petroleros( de anzoategui)?", "Petroleros de Anzoátegui", 2015, _T),
     (r"policia de lara( fc)?", "Policía de Lara", 0, _T), (r"potros de barinas", "Potros de Barinas", 0, _T),
     (r"redi colon", "REDI Colón", 0, _T), (r"real anzoategui", "Real Anzoátegui", 0, _T), (r"real bolivar( fc)?", "Real Bolívar", 0, _T),

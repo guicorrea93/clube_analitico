@@ -49,7 +49,7 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     "Unión Liga Municipal": ("Valera", "Trujillo"), "OD Cachimbos": ("Los Teques", "Miranda"),
     "Los Castores FC": ("San Antonio de los Altos", "Miranda"), "Magallanes FC (Venezuela)": CC,
     "Club Paracotos": ("Paracotos", "Miranda"), "Peñalver FC": ("Puerto Ordaz", "Bolívar"),
-    "Sur del Lago FC": ("El Chivo", "Zulia"), "Cenfemeca FC": ("Santa Bárbara", "Zulia"), "Cojedes FC": ("San Carlos", "Cojedes"),
+    "Sur del Lago FC": ("El Chivo", "Zulia"), "Cenfemaca FC": ("Santa Bárbara", "Zulia"), "Cojedes FC": ("San Carlos", "Cojedes"),
     "Colonia Caribe": ("Maiquetía", "Vargas"), "Deportivo Génesis": ("Charallave", "Miranda"),
     "Deportivo Padre Noguera": ("Abejales", "Táchira"), "Estudiantes de Guárico": ("San Juan de los Morros", "Guárico"),
     "IUTEP FC": ("Acarigua", "Portuguesa"), "La Pica FC": ("Maracay", "Aragua"), "Limenor FC": CC,
@@ -112,6 +112,10 @@ CLUBES_3: dict[str, tuple[str, str]] = {
     "Pellícanos FC": ("Maiquetía", "Vargas"),
     "Funda UAM": SEM, "EF Jesús Yendis": SEM, "Academia Deportiva César Maita": SEM, "Academia HG Sport": SEM,
     }
+# RC5-564 (revisão de 30/12/2026): um nome só com a ven-copa para o mesmo clube. "Cenfemaca FC" (RSSSF "CENFEMACA FC" em 2007
+# na ven-3 e na ven-copa, "CENFEMECA FC" só em 2005; Wikipédia es "Cenfemaca Fútbol Club", de Santa Bárbara del Zulia), o
+# nome da ven-copa (era "Cenfemeca FC" aqui). Atlético Córdoba (Venezuela), Marineros de Margarita e Pacairigua SC ficam com
+# o nome daqui, e a ven-copa passou a usá-lo (coleta/ven-copa/clubes_copa.py)
 REGRAS_3: list[tuple[str, str, int, int]] = [
     # 2004/05: o "Aragua de Maturín" da RSSSF é a UD Aragua de Maturín (Monagas), não o Aragua FC (Maracay)
     (r"(ud |union deportivo )?aragua de maturin( fc)?", "UD Aragua de Maturín", 0, _T),
@@ -129,7 +133,7 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"penalver( fc)?", "Peñalver FC", 0, _T), (r"san cristobal( fc)?", "FA San Cristóbal", 0, _T),
     (r"sur del? lago( fc)?", "Sur del Lago FC", 0, _T), (r"atl(etico)? el pinal( fc)?", "Atlético El Piñal", 0, 2014),
     (r"(fc )?el pinal", "FC El Piñal", 2015, _T), (r"atl(etico)? zulia", "Atlético Zulia (2005)", 2005, 2005),
-    (r"(ca|c a|club atletico) tachira", "Club Atlético Táchira", 0, _T), (r"cenfem[ae]ca( fc)?", "Cenfemeca FC", 0, _T),
+    (r"(ca|c a|club atletico) tachira", "Club Atlético Táchira", 0, _T), (r"cenfem[ae]ca( fc)?", "Cenfemaca FC", 0, _T),
     (r"cojedes( fc)?", "Cojedes FC", 0, _T), (r"(dep|deportivo) genesis", "Deportivo Génesis", 0, _T),
     (r"(dep|deportivo) padre noguera", "Deportivo Padre Noguera", 0, _T),
     (r"(dep|deportivo|dvo|union deportivo) valera", "Deportivo Valera", 0, _T),

@@ -3483,3 +3483,24 @@ recomendação):
    BOL2-003, BOL2-010, BOL2-021, BOL3-006, PAR2-020, PAR3-006, CO-016 (agente 1), CO-020, CO-022, EC-017, ECU2-006 e
    ARG2-012.
 9. **Próximo:** esperar a reconferência. Nenhuma liga nova; nada de campeonato novo sem o Guilherme.
+
+## Recado — recado da revisão de 30/12 (4º): RC5-564 (nomes de clube da ven-3 e da ven-copa) — 30/12/2026
+
+1. **Feito, RC5-564:** um nome só nos dois pacotes (clubes.csv, partidas, classificação, gols e tabelas), pela grafia da
+   fonte; os dois nomes já estavam no banco, então a carga não cria cadastro novo e apaga os que ficam sem uso (1 na ven-3
+   e 3 na ven-copa: devem ser o 12401, 8670, 8686 e 8691):
+   - **Cenfemaca FC** (fica o 8674): RSSSF "CENFEMACA FC" em 2007 nos dois ("CENFEMECA" só em 2005); Wikipédia es
+     "Cenfemaca Fútbol Club", de Santa Bárbara del Zulia;
+   - **Atlético Córdoba (Venezuela)** (fica o 12383): Wikipédia es "Atlético Córdoba (Venezuela)", de Santa Ana del
+     Táchira; RSSSF "Atl. Córdova" em 2008 e "Atl. Córdoba FC" em 2009; o "(Venezuela)" separa do Atlético Córdoba de Lima;
+   - **Pacairigua SC** (fica o 12468): Wikipédia es "Pacairigua Sport Club", de Guatire;
+   - **Marineros de Margarita** (fica o 12460): Wikipédia es "Marineros de Margarita", de Porlamar; a copa 2008 dá
+     "Marineros de Margarita FC".
+   Na ven-copa, Cenfemaca, Córdoba e Marineros ganharam a cidade e o estado que a ven-3 já tinha.
+2. **Não unificados (clubes diferentes):** Orinoco SC (Ciudad Bolívar) x Orinoco FC (Puerto Ordaz), com artigos separados
+   na Wikipédia es; Deportivo La Fría (RSSSF 2004/05 e 2005/06) x Atlético La Fría ("Fundado en 2011", sem nome anterior).
+3. **Mudou:** ven-3 (38 jogos do Cenfemaca; 2 linhas de classificação; 3 de tabelas) e ven-copa (7 jogos: 4 Pacairigua SC, 2
+   Córdoba, 1 Marineros; 4 linhas de classificação; 1 de gols; 1 de tabelas). Campeão, vice, posições, situação e
+   partida_id iguais ao 76d1f5d49 (nenhum id trocou, sumiu ou é novo).
+4. **Teste de carga:** ven-3 e ven-copa passam nos dois testes, com 0 clubes novos.
+5. **Commit:** o deste recado (`RC5-564: um nome só para 4 clubes na ven-3 e na ven-copa`).

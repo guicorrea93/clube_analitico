@@ -106,14 +106,14 @@ Gerado por `python coleta/ven-3/importar.py`. Pacote em `data/coleta/ven-3/pacot
 - abandonado/suspenso, sem valer — Orinoco FC UCV Aragua (2007-11-04): abandoned at 1-0 in 40'
 - decidido fora de campo — UCV Aragua Universitario de Monagas (2007-11-11): awarded 3-0, Universitario dns
 - decidido fora de campo — Hermandad Gallega Unión Liga Municipal (2007-11-17): awarded 3-0, UL Municipal dns
-- decidido fora de campo — Orinoco FC Cenfemeca FC (2007-11-18): awarded 3-0, Cenfemaca FC dns
+- decidido fora de campo — Orinoco FC Cenfemaca FC (2007-11-18): awarded 3-0, Cenfemaca FC dns
 - decidido fora de campo — Deportivo Táchira (reservas) Universitario de Monagas (2007-11-18): awarded 3-0, Universitario dns
 - decidido fora de campo — Hermandad Gallega Universitario de Monagas (2007-11-24): awarded 3-0, Universitario dns
 - decidido fora de campo — Universitario de Monagas Unión Atlético Falcón (2007-11-29): awarded 0-3, Universitario dns
 - não jogado — Universitario de Monagas Orinoco FC (2008-02-09)
-- decidido fora de campo — Cenfemeca FC Unión Atlético Falcón (2008-03-15): awarded 3-0, UA Falcón dns
+- decidido fora de campo — Cenfemaca FC Unión Atlético Falcón (2008-03-15): awarded 3-0, UA Falcón dns
 - decidido fora de campo — Unión Atlético Falcón Yaracuyanos (2008-04-09): awarded 0-3, Falcón dns
-- decidido fora de campo — Cenfemeca FC Orinoco FC (2008-05-03): awarded 3-0, Orinoco dns
+- decidido fora de campo — Cenfemaca FC Orinoco FC (2008-05-03): awarded 3-0, Orinoco dns
 
 ### 2008/09
 
