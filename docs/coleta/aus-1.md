@@ -60,7 +60,7 @@ do ogol contra os da RSSSF e os que ficam contra a matriz da Wikipédia.
 
 **Edições sem os jogos da fase regular:** 1 (1986).
 
-**Resumo:** 8384 jogos, 19001 gols com autor, 11400 cartões (ESPN, A-League), 2919 jogos com estádio, 6390 com
+**Resumo:** 8384 jogos, 19001 gols com autor, 11396 cartões (ESPN, A-League), 2919 jogos com estádio, 6390 com
 público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
@@ -72,7 +72,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 | 1981 | 16 | 240 | 626 | 0 | ogol | Hakoah Sydney City East | South Melbourne |
 | 1982 | 16 | 240 | 701 | 0 | ogol | Hakoah Sydney City East | St George |
 | 1983 | 16 | 240 | 638 | 0 | ogol | St George | Hakoah Sydney City East |
-| 1984 | 24 | 350 | 969 | 869 | ozfootball | South Melbourne | Sydney Olympic |
+| 1984 | 24 | 350 | 969 | 867 | ozfootball | South Melbourne | Sydney Olympic |
 | 1985 | 24 | 278 | 757 | 694 | ozfootball | Brunswick Zebras | Hakoah Sydney City East |
 | 1986 | 24 | 0 | 0 | 0 | nenhuma | Adelaide City | Sydney Olympic |
 | 1987 | 13 | 30 | 78 | 0 | RSSSF | APIA Leichhardt | Preston Lions |
@@ -81,8 +81,8 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 | 1989/90 | 14 | 188 | 513 | 497 | ozfootball | Sydney Olympic | Marconi Stallions |
 | 1990/91 | 14 | 188 | 508 | 468 | ozfootball | South Melbourne | Melbourne Knights |
 | 1991/92 | 14 | 188 | 430 | 423 | ozfootball | Adelaide City | Melbourne Knights |
-| 1992/93 | 14 | 191 | 554 | 552 | ozfootball | Marconi Stallions | Adelaide City |
-| 1993/94 | 14 | 191 | 515 | 509 | ozfootball | Adelaide City | Melbourne Knights |
+| 1992/93 | 14 | 191 | 554 | 551 | ozfootball | Marconi Stallions | Adelaide City |
+| 1993/94 | 14 | 191 | 515 | 508 | ozfootball | Adelaide City | Melbourne Knights |
 | 1994/95 | 13 | 165 | 473 | 447 | ozfootball | Melbourne Knights | Adelaide City |
 | 1995/96 | 12 | 207 | 599 | 582 | ozfootball | Melbourne Knights | Marconi Stallions |
 | 1996/97 | 14 | 191 | 598 | 572 | RSSSF | Brisbane Strikers | Sydney United |
@@ -423,7 +423,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - Jogos: ogol.
 - hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo; a ESPN completa onde pode (dados_espn).
 - transfermarkt (rodadas e fase final): autores dos gols em 25 jogo(s) e público em 27 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
-- ESPN (só no jogo com o mesmo placar): estádio em 88 jogo(s), 314 cartões em 84 jogo(s), sem 3 cartão(ões) repetido(s) do feed em 2 jogo(s) (o mesmo jogador, cor e minuto a até 1; RC5-313), público em mais 20, autores em mais 51, hora em 68 jogo(s) que não tinham.
+- ESPN (só no jogo com o mesmo placar): estádio em 88 jogo(s), 315 cartões em 84 jogo(s), sem 3 cartão(ões) repetido(s) do feed em 2 jogo(s) (o mesmo jogador, cor e minuto a até 1; RC5-313), público em mais 20, autores em mais 51, hora em 68 jogo(s) que não tinham.
 - autores do transfermarkt x ESPN (gols de cada lado): 22 jogos iguais, 0 diferentes.
 - o New Zealand Knights perdeu a licença depois da temporada (Wikipédia en New Zealand Knights FC).
 - Sydney FC: -3 ponto(s) na tabela (RSSSF; 3 pontos tirados por estourar o teto salarial (Wikipédia en: "penalised three competition points following round 18 due to salary cap breaches")).
@@ -439,7 +439,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - Jogos: ogol.
 - hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo; a ESPN completa onde pode (dados_espn).
 - transfermarkt (rodadas e fase final): autores dos gols em 8 jogo(s) e público em 15 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
-- ESPN (só no jogo com o mesmo placar): estádio em 88 jogo(s), 424 cartões em 88 jogo(s), sem 25 cartão(ões) repetido(s) do feed em 7 jogo(s) (o mesmo jogador, cor e minuto a até 1; RC5-313), público em mais 3, autores em mais 69, hora em 46 jogo(s) que não tinham.
+- ESPN (só no jogo com o mesmo placar): estádio em 88 jogo(s), 423 cartões em 88 jogo(s), sem 25 cartão(ões) repetido(s) do feed em 7 jogo(s) (o mesmo jogador, cor e minuto a até 1; RC5-313), público em mais 3, autores em mais 69, hora em 46 jogo(s) que não tinham.
 - autores do transfermarkt x ESPN (gols de cada lado): 5 jogos iguais, 0 diferentes.
 - melhor campanha da fase regular (Premier): Central Coast Mariners; o campeão é o vencedor da Grand Final.
 - RSSSF: 84 placares iguais, 0 diferentes.
@@ -471,7 +471,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (130 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
 - transfermarkt (rodadas e fase final): autores dos gols em 126 jogo(s) e público em 136 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
 - hora do ogol x transfermarkt: 82 iguais (até 5 minutos), 16 diferentes.
-- ESPN (só no jogo com o mesmo placar): estádio em 138 jogo(s), 389 cartões em 120 jogo(s), sem 39 cartão(ões) repetido(s) do feed em 17 jogo(s) (o mesmo jogador, cor e minuto a até 1; RC5-313), hora em 2 jogo(s) que não tinham.
+- ESPN (só no jogo com o mesmo placar): estádio em 138 jogo(s), 386 cartões em 120 jogo(s), sem 39 cartão(ões) repetido(s) do feed em 17 jogo(s) (o mesmo jogador, cor e minuto a até 1; RC5-313), hora em 2 jogo(s) que não tinham.
 - hora do ogol x ESPN: 68 iguais (até 5 minutos), 58 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 71 jogos iguais, 1 diferentes.
 - RSSSF: 135 placares iguais, 0 diferentes.
@@ -487,7 +487,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (154 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
 - transfermarkt (rodadas e fase final): autores dos gols em 157 jogo(s) e público em 171 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
 - hora do ogol x transfermarkt: 133 iguais (até 5 minutos), 19 diferentes.
-- ESPN (só no jogo com o mesmo placar): estádio em 171 jogo(s), 568 cartões em 162 jogo(s), sem 13 cartão(ões) repetido(s) do feed em 5 jogo(s) (o mesmo jogador, cor e minuto a até 1; RC5-313), autores em mais 1, hora em 8 jogo(s) que não tinham.
+- ESPN (só no jogo com o mesmo placar): estádio em 171 jogo(s), 567 cartões em 162 jogo(s), sem 13 cartão(ões) repetido(s) do feed em 5 jogo(s) (o mesmo jogador, cor e minuto a até 1; RC5-313), autores em mais 1, hora em 8 jogo(s) que não tinham.
 - hora do ogol x ESPN: 76 iguais (até 5 minutos), 77 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 140 jogos iguais, 0 diferentes.
 - o North Queensland Fury foi tirado da liga em 01/03/2011, depois da temporada (Wikipédia en).
@@ -504,7 +504,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (132 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
 - transfermarkt (rodadas e fase final): autores dos gols em 129 jogo(s) e público em 136 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
 - hora do ogol x transfermarkt: 122 iguais (até 5 minutos), 4 diferentes.
-- ESPN (só no jogo com o mesmo placar): estádio em 139 jogo(s), 432 cartões em 129 jogo(s), sem 6 cartão(ões) repetido(s) do feed em 4 jogo(s) (o mesmo jogador, cor e minuto a até 1; RC5-313), autores em mais 2, hora em 2 jogo(s) que não tinham.
+- ESPN (só no jogo com o mesmo placar): estádio em 139 jogo(s), 433 cartões em 129 jogo(s), sem 6 cartão(ões) repetido(s) do feed em 4 jogo(s) (o mesmo jogador, cor e minuto a até 1; RC5-313), autores em mais 2, hora em 2 jogo(s) que não tinham.
 - hora do ogol x ESPN: 36 iguais (até 5 minutos), 94 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 97 jogos iguais, 1 diferentes.
 - o Gold Coast United perdeu a licença em 29/02/2012 ("FFA revoked Palmer's Gold Coast United A-League licence"; Wikipédia en).
@@ -551,7 +551,7 @@ público, 2681 com hora. Sem cartões e estádio na NSL (nenhuma fonte acessíve
 - hora: a local da cidade do mandante (o ogol dá a de Brasília); a do ogol sozinha não vale antes de 2009/10, nos jogos fora de casa da covid e quando a data local não é a do jogo (131 jogos com a hora do ogol); a ESPN completa onde pode (dados_espn).
 - transfermarkt (rodadas e fase final): autores dos gols em 130 jogo(s) e público em 140 (só onde o placar é o do pacote e os gols somam o placar, lado a lado).
 - hora do ogol x transfermarkt: 86 iguais (até 5 minutos), 45 diferentes.
-- ESPN (só no jogo com o mesmo placar): estádio em 139 jogo(s), 587 cartões em 134 jogo(s), hora em 5 jogo(s) que não tinham.
+- ESPN (só no jogo com o mesmo placar): estádio em 139 jogo(s), 586 cartões em 134 jogo(s), hora em 5 jogo(s) que não tinham.
 - hora do ogol x ESPN: 88 iguais (até 5 minutos), 42 diferentes (fica a do ogol).
 - autores do transfermarkt x ESPN (gols de cada lado): 124 jogos iguais, 1 diferentes.
 - RSSSF: 134 placares iguais, 0 diferentes.

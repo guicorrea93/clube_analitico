@@ -43,7 +43,8 @@ import fontes as F  # noqa: E402
 import ozfootball  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_aus import CLUBES, clube  # noqa: E402
-from explicacoes import (AJUSTE_MOTIVO, ARTILHEIROS, AWD, AWD_FONTE, DATA_OGOL_FICA, FASE_SEM_TITULO, JOGO_CORRIGE,  # noqa: E402
+from explicacoes import (AJUSTE_MOTIVO, ARTILHEIROS, AWD, AWD_FONTE, CARTOES_CORRIGE, DATA_OGOL_FICA, FASE_SEM_TITULO,  # noqa: E402
+                         JOGO_CORRIGE,
                          NOTA_DATAS, NOTA_MATRIZ, OZ_GOLS_COPIADOS, REBAIXADOS, RSSSF_CORRIGE, SAIDAS, TABELA_RSSSF,
                          DATA_INCERTA)
 from ler_rsssf import anos  # noqa: E402
@@ -253,6 +254,37 @@ def cartoes_sem_repeticao(cart: list[dict]) -> tuple[list[dict], int]:
     return [c for i, c in enumerate(cart) if i in fica], len(cart) - len(fica)
 
 
+CARTOES_USADOS: set = set()
+
+
+def cartoes_corrige(j: dict, cart: list[dict]) -> list[dict]:
+    """RC5-346: os cartões da ESPN conferidos numa 2ª fonte (explicacoes.CARTOES_CORRIGE); a nota vai na observação."""
+    for k, ((acao, mi, ac), motivo) in CARTOES_CORRIGE.items():
+        if k[:3] != (j["data"], j["mandante"], j["visitante"]):
+            continue
+        dele = [c for c in cart if c["jogador"] == k[3]]
+        if not dele:
+            raise SystemExit(f"{k}: nenhum cartão do jogador na ESPN (CARTOES_CORRIGE)")
+        if acao == "tira":
+            fora = [c for c in dele if c["cor"] == "amarelo" and c["minuto"] == mi]
+            if len(fora) != 1:
+                raise SystemExit(f"{k}: o amarelo aos {mi} não está na ESPN (CARTOES_CORRIGE)")
+            cart = [c for c in cart if c is not fora[0]]
+        elif acao == "vermelho":
+            if any(c["cor"] == "vermelho" for c in dele):
+                raise SystemExit(f"{k}: a ESPN já dá o vermelho (CARTOES_CORRIGE)")
+            cart.insert(cart.index(dele[-1]) + 1, dict(dele[-1], minuto=mi, acrescimo=ac, cor="vermelho",
+                                                       fonte="transfermarkt"))
+        else:
+            cart.insert(cart.index(dele[0]), dict(dele[0], minuto=None, acrescimo=None, cor="amarelo",
+                                                  fonte="sfcstatistics.com"))
+        nota = f"cartões: {motivo}"
+        if nota not in j["obs"]:
+            j["obs"].append(nota)
+        CARTOES_USADOS.add(k)
+    return cart
+
+
 def dados_espn(tp: str, liga: list[dict], r: dict) -> None:
     """Estádio, cartões, público e hora da ESPN (baixar_espn.py; pendências de fonte de 25/12/2026), de 2005/06 em
     diante. Os nomes da ESPN vão para os do pacote por votos (mesmo placar, a data local do jogo a até 1 dia da do
@@ -329,6 +361,7 @@ def dados_espn(tp: str, liga: list[dict], r: dict) -> None:
             j["gols_texto"] = ""
             n["gols"] += 1
         cart, tirados = cartoes_sem_repeticao(cart)
+        cart = cartoes_corrige(j, cart)
         if tirados:
             n["cartoes_repetidos"] += tirados
             n["jogos_repetidos"] += 1
@@ -1235,6 +1268,8 @@ def main() -> None:
     so = set(sys.argv[1:])
     titulos: dict[str, str] = {}
     res = [edicao(o) for o in lista() if not so or o["temporada"] in so]
+    if not so and set(CARTOES_CORRIGE) - CARTOES_USADOS:
+        raise SystemExit(f"CARTOES_CORRIGE sem jogo: {sorted(set(CARTOES_CORRIGE) - CARTOES_USADOS)}")
     art_al = [linha for r in res for linha in artilheiros_aleague(r)]   # antes das edições: a nota vai na observação
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l, ca_l = [], [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
@@ -1285,7 +1320,8 @@ def main() -> None:
             gols_ed += (j["gm"] or 0) + (j["gv"] or 0)
             for g in j["gols"]:
                 go_l.append(dict(g, partida_id=pid))
-                autores_ed += 1
+                if g.get("jogador"):   # RC5-345: o gol sem autor (o lado copiado do RC5-312) não conta como gol com autor
+                    autores_ed += 1
             for c in j.get("cartoes") or []:   # ESPN (dados_espn)
                 ca_l.append(dict(c, partida_id=pid))
         for c in r["clf"]:

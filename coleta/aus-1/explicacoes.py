@@ -76,6 +76,38 @@ OZ_GOLS_COPIADOS = {
     ("1993/94", "1994-03-27", "Melbourne Knights", "Eastern Pride"):
         ("Eastern Pride", "Vlado Vanis está na escalação do Melbourne Knights"),
 }
+# RC5-346 (revisão de 29/12/2026): jogador com 2 amarelos da ESPN e sem vermelho (ou 1 amarelo e 1 vermelho), conferido
+# numa 2ª fonte. (data, mandante, visitante, jogador do pacote) -> (o que fazer, motivo). "tira": sai o amarelo do minuto
+# dado (é repetição ou é de outro jogador; a 2ª fonte dá 1 amarelo só); "vermelho": entra o vermelho do 2º amarelo no
+# minuto dado (minuto, acréscimo), como a ESPN dá a expulsão; "amarelo": entra o amarelo que falta, sem minuto. As páginas
+# das 2ªs fontes ficam em data/cache/tm-aus-1/spielbericht_<id>.html e data/cache/cartoes-aus-1/.
+CARTOES_CORRIGE = {
+    ("2007-11-02", "Perth Glory", "Wellington Phoenix", "Richard Johnson"):
+        (("tira", 81, None), "o relato do jogo do ultimatenzsoccer.com dá 1 amarelo de Richard Johnson, aos 78, e nenhuma "
+                             "expulsão: o amarelo aos 81 da ESPN sai"),
+    ("2009-12-05", "Sydney FC", "North Queensland Fury", "Matthew Smith"):
+        (("tira", 57, None), "o sfcstatistics.com (aos 54) e o transfermarkt dão 1 amarelo de Matthew Smith e nenhum vermelho: "
+                             "o amarelo aos 57 da ESPN sai"),
+    ("2010-01-22", "Perth Glory", "Wellington Phoenix", "Manny Muscat"):
+        (("tira", 8, None), "o ultimatenzsoccer.com (aos 60) e o transfermarkt dão 1 amarelo de Manny Muscat e nenhum vermelho: "
+                            "o amarelo aos 8 da ESPN sai (o ultimatenzsoccer.com dá aos 8 o de Tim Brown)"),
+    ("2010-03-20", "Melbourne Victory", "Sydney FC", "Sebastian Ryall"):
+        (("tira", 82, None), "o sfcstatistics.com e a Wikipédia en (2010 A-League Grand Final) dão 1 amarelo de Sebastian Ryall, "
+                             "aos 26, e nenhum vermelho: o amarelo aos 82 da ESPN sai"),
+    ("2010-08-29", "Melbourne City", "Perth Glory", "Matt Thompson"):
+        (("tira", 52, None), "a ficha do jogo do perthglory.com.au (Srhoj 52, Thompson 82) e o transfermarkt dão 1 amarelo de "
+                             "Matt Thompson e nenhum vermelho: o amarelo aos 52 da ESPN sai"),
+    ("2012-02-11", "Newcastle Jets", "Melbourne City", "Curtis Good"):
+        (("vermelho", 90, 4), "o transfermarkt dá a expulsão de Curtis Good pelo 2º amarelo (aos 90): entra o vermelho no "
+                              "minuto do 2º amarelo da ESPN (90+4)"),
+    ("2015-02-22", "Wellington Phoenix", "Newcastle Jets", "Edson Montano"):
+        (("tira", 0, None), "o ultimatenzsoccer.com dá 1 amarelo de Edson Montano (aos 17) e nenhum vermelho (o transfermarkt "
+                            "não dá cartão dele): o amarelo do minuto 0 da ESPN sai e fica o dos 13"),
+    ("2007-01-20", "Brisbane Roar", "Sydney FC", "Ufuk Talay"):
+        (("amarelo", None, None), "o sfcstatistics.com dá a expulsão de Ufuk Talay pelo 2º amarelo (amarelos aos 14 e aos 81); a "
+                                  "ESPN dá amarelo aos 82 e vermelho aos 84: entra o 1º amarelo, sem minuto (o 14 só no "
+                                  "sfcstatistics.com)"),
+}
 _LIONS = ("o ogol põe o \"Brisbane Roar\" na NSL de {t}, mas o Roar só nasceu em 2004 (A-League); a tabela da RSSSF tem o "
           "Brisbane Lions (o Queensland Lions de hoje, que segue existindo à parte do Roar)")
 _FURY = ("o ogol põe o \"North Queensland Thunder\" na A-League de {t}; quem jogou foi o North Queensland Fury (2009-2011, "

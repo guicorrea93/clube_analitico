@@ -5615,7 +5615,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200607-0079,2006/07,Liga,,20,2007-01-14,17:30,Adelaide United,Sydney FC,1,0,,,,Hindmarsh Stadium,,,ogol,ogol:9856106,,
 200607-0080,2006/07,Liga,,20,2007-01-14,,Perth Glory,Newcastle Jets,3,3,,,,Members Equity Stadium,,,ogol,ogol:9856107,,
 200607-0081,2006/07,Liga,,21,2007-01-19,20:00,Newcastle Jets,Melbourne Victory,4,0,,,,Energy Australia Stadium,,,ogol,ogol:9856108,,
-200607-0082,2006/07,Liga,,21,2007-01-20,19:00,Brisbane Roar,Sydney FC,1,1,,,,Suncorp Stadium,,,ogol,ogol:9856109,,
+200607-0082,2006/07,Liga,,21,2007-01-20,19:00,Brisbane Roar,Sydney FC,1,1,,,,Suncorp Stadium,,,ogol,ogol:9856109,,"cartões: o sfcstatistics.com dá a expulsão de Ufuk Talay pelo 2º amarelo (amarelos aos 14 e aos 81); a ESPN dá amarelo aos 82 e vermelho aos 84: entra o 1º amarelo, sem minuto (o 14 só no sfcstatistics.com)"
 200607-0083,2006/07,Liga,,21,2007-01-21,19:00,New Zealand Knights,Perth Glory,2,0,,,,North Harbour Stadium,,4136,ogol,ogol:9856110,,
 200607-0084,2006/07,Liga,,21,2007-01-21,19:30,Central Coast Mariners,Adelaide United,1,3,,,,Bluetongue Central Coast Stdm,,,ogol,ogol:9856111,,
 200607-0085,2006/07,Semifinal menor,,,2007-01-26,,Sydney FC,Newcastle Jets,2,1,,,,Sydney Football Stadium,,21122,RSSSF,aus07,,
@@ -5665,7 +5665,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200708-0039,2007/08,Liga,,10,2007-10-28,,Sydney FC,Central Coast Mariners,3,2,,,,Sydney Football Stadium,,,ogol,ogol:9856336,,
 200708-0040,2007/08,Liga,,10,2007-10-28,,Adelaide United,Wellington Phoenix,4,1,,,,Hindmarsh Stadium,,,ogol,ogol:9856337,,
 200708-0041,2007/08,Liga,,11,2007-11-02,19:30,Adelaide United,Brisbane Roar,0,1,,,,Hindmarsh Stadium,,,ogol,ogol:9856338,,
-200708-0042,2007/08,Liga,,11,2007-11-02,,Perth Glory,Wellington Phoenix,0,1,,,,Members Equity Stadium,,,ogol,ogol:9856339,,
+200708-0042,2007/08,Liga,,11,2007-11-02,,Perth Glory,Wellington Phoenix,0,1,,,,Members Equity Stadium,,,ogol,ogol:9856339,,"cartões: o relato do jogo do ultimatenzsoccer.com dá 1 amarelo de Richard Johnson, aos 78, e nenhuma expulsão: o amarelo aos 81 da ESPN sai"
 200708-0043,2007/08,Liga,,11,2007-11-03,19:00,Newcastle Jets,Sydney FC,0,1,,,,Energy Australia Stadium,,,ogol,ogol:9856340,,
 200708-0044,2007/08,Liga,,11,2007-11-04,17:00,Central Coast Mariners,Melbourne Victory,2,1,,,,Bluetongue Central Coast Stdm,,,ogol,ogol:9856341,,
 200708-0045,2007/08,Liga,,12,2007-11-09,20:00,Newcastle Jets,Perth Glory,1,4,,,,Energy Australia Stadium,,,ogol,ogol:9856342,,
@@ -5886,7 +5886,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0080,2009/10,Liga,,16,2009-11-29,18:00,Brisbane Roar,Wellington Phoenix,4,1,,,,Suncorp Stadium,,6307,ogol,ogol:811189,,
 200910-0081,2009/10,Liga,,17,2009-12-04,,Wellington Phoenix,Melbourne Victory,1,1,,,,Sky Stadium,,8200,ogol,ogol:811190,,data da RSSSF (o ogol dá 2009-12-05)
 200910-0082,2009/10,Liga,,17,2009-12-04,19:30,Adelaide United,Newcastle Jets,0,2,,,,Hindmarsh Stadium,,8502,ogol,ogol:811191,,data da RSSSF (o ogol dá 2009-12-05)
-200910-0083,2009/10,Liga,,17,2009-12-05,19:00,Sydney FC,North Queensland Fury,4,1,,,,Sydney Football Stadium,,11818,ogol,ogol:811192,,
+200910-0083,2009/10,Liga,,17,2009-12-05,19:00,Sydney FC,North Queensland Fury,4,1,,,,Sydney Football Stadium,,11818,ogol,ogol:811192,,cartões: o sfcstatistics.com (aos 54) e o transfermarkt dão 1 amarelo de Matthew Smith e nenhum vermelho: o amarelo aos 57 da ESPN sai
 200910-0084,2009/10,Liga,,17,2009-12-05,20:00,Gold Coast United,Central Coast Mariners,2,1,,,,Skilled Park,,4117,ogol,ogol:811193,,
 200910-0085,2009/10,Liga,,17,2009-12-06,16:00,Perth Glory,Brisbane Roar,1,1,,,,Members Equity Stadium,,7217,ogol,ogol:811194,,
 200910-0086,2009/10,Liga,,18,2009-12-11,19:30,North Queensland Fury,Perth Glory,1,0,,,,Dairy Farmers Stadium,,5287,ogol,ogol:811195,,
@@ -5919,7 +5919,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0113,2009/10,Liga,,23,2010-01-17,17:00,Sydney FC,Gold Coast United,0,1,,,,Sydney Football Stadium,,14941,ogol,ogol:811224,,
 200910-0114,2009/10,Liga,,19,2010-01-19,19:30,Adelaide United,Perth Glory,2,3,,,,Hindmarsh Stadium,,8904,ogol,ogol:811203,,
 200910-0115,2009/10,Liga,,24,2010-01-22,22:00,Central Coast Mariners,Gold Coast United,1,1,,,,Central Coast Stadium,,5724,ogol,ogol:811225,,
-200910-0116,2009/10,Liga,,24,2010-01-22,21:00,Perth Glory,Wellington Phoenix,2,0,,,,Members Equity Stadium,,9368,ogol,ogol:811226,,
+200910-0116,2009/10,Liga,,24,2010-01-22,21:00,Perth Glory,Wellington Phoenix,2,0,,,,Members Equity Stadium,,9368,ogol,ogol:811226,,cartões: o ultimatenzsoccer.com (aos 60) e o transfermarkt dão 1 amarelo de Manny Muscat e nenhum vermelho: o amarelo aos 8 da ESPN sai (o ultimatenzsoccer.com dá aos 8 o de Tim Brown)
 200910-0117,2009/10,Liga,,24,2010-01-23,19:00,Melbourne Victory,Adelaide United,2,0,,,,Telstra Dome,,20361,ogol,ogol:811227,,
 200910-0118,2009/10,Liga,,24,2010-01-23,20:00,North Queensland Fury,Brisbane Roar,1,1,,,,Dairy Farmers Stadium,,7610,ogol,ogol:811228,,
 200910-0119,2009/10,Liga,,24,2010-01-24,17:00,Newcastle Jets,Sydney FC,1,3,,,,Sydney Football Stadium,,9892,ogol,ogol:811229,,
@@ -5945,7 +5945,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0139,2009/10,Semifinal maior,,,2010-03-07,,Sydney FC,Melbourne Victory,2,2,,,,Sydney Football Stadium,,23818,RSSSF,aus2010,,com prorrogação
 200910-0140,2009/10,Semifinal menor,,,2010-03-07,,Wellington Phoenix,Newcastle Jets,3,1,,,,Sky Stadium,,32792,RSSSF,aus2010,,com prorrogação
 200910-0141,2009/10,Preliminar da Grand Final,,,2010-03-13,,Sydney FC,Wellington Phoenix,4,2,,,,Sydney Football Stadium,,,RSSSF,aus2010,,
-200910-0142,2009/10,Final,,,2010-03-20,,Melbourne Victory,Sydney FC,1,1,2,4,,Telstra Dome,,,RSSSF,aus2010,,com prorrogação; Sydney FC venceu nos pênaltis por 4-2
+200910-0142,2009/10,Final,,,2010-03-20,,Melbourne Victory,Sydney FC,1,1,2,4,,Telstra Dome,,,RSSSF,aus2010,,"cartões: o sfcstatistics.com e a Wikipédia en (2010 A-League Grand Final) dão 1 amarelo de Sebastian Ryall, aos 26, e nenhum vermelho: o amarelo aos 82 da ESPN sai; com prorrogação; Sydney FC venceu nos pênaltis por 4-2"
 201011-0001,2010/11,Liga,,1,2010-08-05,19:30,Melbourne City,Central Coast Mariners,0,1,,,,AAMI Park,,11050,ogol,ogol:1252043,,
 201011-0002,2010/11,Liga,,1,2010-08-06,19:30,Adelaide United,Newcastle Jets,0,0,,,,Hindmarsh Stadium,,8479,ogol,ogol:1252044,,
 201011-0003,2010/11,Liga,,1,2010-08-06,20:00,Perth Glory,North Queensland Fury,3,3,,,,Members Equity Stadium,,16019,ogol,ogol:1252045,,
@@ -5965,7 +5965,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201011-0017,2010/11,Liga,,4,2010-08-28,17:15,North Queensland Fury,Adelaide United,2,3,,,,Dairy Farmers Stadium,,6130,ogol,ogol:1252059,,
 201011-0018,2010/11,Liga,,4,2010-08-28,19:30,Sydney FC,Central Coast Mariners,1,1,,,,Sydney Football Stadium,,10147,ogol,ogol:1252060,,
 201011-0019,2010/11,Liga,,4,2010-08-29,15:00,Gold Coast United,Melbourne Victory,0,1,,,,Skilled Park,,3624,ogol,ogol:1252061,,
-201011-0020,2010/11,Liga,,4,2010-08-29,17:00,Melbourne City,Perth Glory,2,2,,,,AAMI Park,,5878,ogol,ogol:1252062,,
+201011-0020,2010/11,Liga,,4,2010-08-29,17:00,Melbourne City,Perth Glory,2,2,,,,AAMI Park,,5878,ogol,ogol:1252062,,"cartões: a ficha do jogo do perthglory.com.au (Srhoj 52, Thompson 82) e o transfermarkt dão 1 amarelo de Matt Thompson e nenhum vermelho: o amarelo aos 52 da ESPN sai"
 201011-0021,2010/11,Liga,,5,2010-09-03,20:00,Central Coast Mariners,Melbourne Victory,2,0,,,,Central Coast Stadium,,6829,ogol,ogol:1252063,,
 201011-0022,2010/11,Liga,,5,2010-09-04,17:15,Melbourne City,North Queensland Fury,1,0,,,,AAMI Park,,7000,ogol,ogol:1252064,,
 201011-0023,2010/11,Liga,,5,2010-09-04,19:30,Sydney FC,Adelaide United,1,3,,,,Sydney Football Stadium,,7558,ogol,ogol:1252065,,
@@ -6218,7 +6218,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201112-0098,2011/12,Liga,,18,2012-02-05,17:00,Sydney FC,Newcastle Jets,2,5,,,,Sydney Football Stadium,,10232,ogol,ogol:1708982,,
 201112-0099,2011/12,Liga,,18,2012-02-06,19:00,Perth Glory,Gold Coast United,4,0,,,,Members Equity Stadium,,7861,ogol,ogol:1708983,,
 201112-0100,2011/12,Liga,,19,2012-02-10,20:00,Melbourne Victory,Central Coast Mariners,2,1,,,,AAMI Park,,14060,ogol,ogol:1708984,,
-201112-0101,2011/12,Liga,,19,2012-02-11,17:30,Newcastle Jets,Melbourne City,3,0,,,,Energy Australia Stadium,,10619,ogol,ogol:1708985,,
+201112-0101,2011/12,Liga,,19,2012-02-11,17:30,Newcastle Jets,Melbourne City,3,0,,,,Energy Australia Stadium,,10619,ogol,ogol:1708985,,cartões: o transfermarkt dá a expulsão de Curtis Good pelo 2º amarelo (aos 90): entra o vermelho no minuto do 2º amarelo da ESPN (90+4)
 201112-0102,2011/12,Liga,,19,2012-02-11,19:45,Sydney FC,Perth Glory,2,1,,,,Sydney Football Stadium,,8508,ogol,ogol:1708986,,
 201112-0103,2011/12,Liga,,19,2012-02-12,17:00,Wellington Phoenix,Brisbane Roar,0,2,,,,Sky Stadium,,13009,ogol,ogol:1708987,,
 201112-0104,2011/12,Liga,,19,2012-02-12,16:30,Gold Coast United,Adelaide United,1,2,,,,Skilled Park,,1723,ogol,ogol:1708988,,
@@ -6625,7 +6625,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201415-0083,2014/15,Liga,,17,2015-02-15,16:30,Adelaide United,Perth Glory,1,1,,,,Coopers Stadium,,9711,ogol,ogol:3574093,,
 201415-0084,2014/15,Liga,,18,2015-02-21,17:00,Sydney FC,Central Coast Mariners,4,2,,,,Allianz Stadium,,14239,ogol,ogol:3574095,,
 201415-0085,2014/15,Liga,,18,2015-02-21,19:15,Adelaide United,Western Sydney Wanderers,2,1,,,,Coopers Stadium,,9212,ogol,ogol:3574096,,
-201415-0086,2014/15,Liga,,18,2015-02-22,17:00,Wellington Phoenix,Newcastle Jets,2,2,,,,Hutt Recreational Ground,,8437,ogol,ogol:3574097,,
+201415-0086,2014/15,Liga,,18,2015-02-22,17:00,Wellington Phoenix,Newcastle Jets,2,2,,,,Hutt Recreational Ground,,8437,ogol,ogol:3574097,,cartões: o ultimatenzsoccer.com dá 1 amarelo de Edson Montano (aos 17) e nenhum vermelho (o transfermarkt não dá cartão dele): o amarelo do minuto 0 da ESPN sai e fica o dos 13
 201415-0087,2014/15,Liga,,18,2015-02-22,17:00,Melbourne City,Perth Glory,0,0,,,,AAMI Park,,6486,ogol,ogol:3574098,,
 201415-0088,2014/15,Liga,,19,2015-02-27,19:30,Melbourne City,Adelaide United,3,1,,,,AAMI Park,,7345,ogol,ogol:3574099,,
 201415-0089,2014/15,Liga,,19,2015-02-28,17:00,Newcastle Jets,Central Coast Mariners,0,0,,,,McDonald Jones Stadium,,7991,ogol,ogol:3574100,,

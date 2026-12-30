@@ -586,6 +586,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 200607-0081,Newcastle Jets,Mark Bridge,61,,amarelo,ESPN
 200607-0081,Melbourne Victory,Kevin Muscat,75,,amarelo,ESPN
 200607-0081,Newcastle Jets,Matt Thompson,80,,amarelo,ESPN
+200607-0082,Sydney FC,Ufuk Talay,,,amarelo,sfcstatistics.com
 200607-0082,Sydney FC,Ufuk Talay,82,,amarelo,ESPN
 200607-0082,Sydney FC,Clint Bolton,84,,amarelo,ESPN
 200607-0082,Sydney FC,Ufuk Talay,84,,vermelho,ESPN
@@ -814,7 +815,6 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 200708-0042,Perth Glory,Nikolai ToporStanley,68,,amarelo,ESPN
 200708-0042,Wellington Phoenix,Daniel,75,,amarelo,ESPN
 200708-0042,Wellington Phoenix,Richard Johnson,78,,amarelo,ESPN
-200708-0042,Wellington Phoenix,Richard Johnson,81,,amarelo,ESPN
 200708-0042,Wellington Phoenix,Jeremy Christie,85,,amarelo,ESPN
 200708-0043,Sydney FC,Mark Milligan,22,,amarelo,ESPN
 200708-0043,Newcastle Jets,Denni,25,,amarelo,ESPN
@@ -1591,7 +1591,6 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 200910-0082,Newcastle Jets,Jobe Wheelhouse,86,,amarelo,ESPN
 200910-0083,North Queensland Fury,Rostyn Griffiths,19,,amarelo,ESPN
 200910-0083,North Queensland Fury,Matthew Smith,54,,amarelo,ESPN
-200910-0083,North Queensland Fury,Matthew Smith,57,,amarelo,ESPN
 200910-0083,Sydney FC,Simon Colosimo,68,,amarelo,ESPN
 200910-0084,Central Coast Mariners,Dean Heffernan,40,,amarelo,ESPN
 200910-0084,Gold Coast United,Kristian Rees,74,,amarelo,ESPN
@@ -1681,7 +1680,6 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 200910-0114,Adelaide United,Travis Dodd,90,6,amarelo,ESPN
 200910-0115,Central Coast Mariners,Nigel Boogaard,69,,amarelo,ESPN
 200910-0115,Central Coast Mariners,Nigel Boogaard,90,1,vermelho,ESPN
-200910-0116,Wellington Phoenix,Manny Muscat,8,,amarelo,ESPN
 200910-0116,Wellington Phoenix,Eugene Dadi,25,,amarelo,ESPN
 200910-0116,Wellington Phoenix,Manny Muscat,61,,amarelo,ESPN
 200910-0116,Perth Glory,Naum Sekulovski,72,,amarelo,ESPN
@@ -1758,7 +1756,6 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 200910-0142,Sydney FC,Mark Bridge,31,,amarelo,ESPN
 200910-0142,Sydney FC,Simon Colosimo,45,6,amarelo,ESPN
 200910-0142,Melbourne Victory,Kevin Muscat,62,,amarelo,ESPN
-200910-0142,Sydney FC,Sebastian Ryall,82,,amarelo,ESPN
 200910-0142,Sydney FC,Karol Kisel,82,,amarelo,ESPN
 200910-0142,Melbourne Victory,Evan Berger,101,,amarelo,ESPN
 201011-0001,Central Coast Mariners,Pedj Bojic,1,,amarelo,ESPN
@@ -1818,7 +1815,6 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 201011-0018,Sydney FC,Scott Jamieson,77,,amarelo,ESPN
 201011-0019,Gold Coast United,Kristian Rees,24,,amarelo,ESPN
 201011-0020,Perth Glory,Naum Sekulovski,4,,amarelo,ESPN
-201011-0020,Melbourne City,Matt Thompson,52,,amarelo,ESPN
 201011-0020,Melbourne City,Matt Thompson,82,,amarelo,ESPN
 201011-0020,Melbourne City,Dean Heffernan,88,,amarelo,ESPN
 201011-0020,Melbourne City,Brendan Hamill,89,,amarelo,ESPN
@@ -2609,6 +2605,7 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 201112-0101,Melbourne City,Rutger Worm,69,,amarelo,ESPN
 201112-0101,Melbourne City,Simon Colosimo,84,,amarelo,ESPN
 201112-0101,Melbourne City,Curtis Good,90,4,amarelo,ESPN
+201112-0101,Melbourne City,Curtis Good,90,4,vermelho,transfermarkt
 201112-0102,Perth Glory,Jacob Burns,15,,amarelo,ESPN
 201112-0103,Wellington Phoenix,Vince Lia,29,,amarelo,ESPN
 201112-0103,Brisbane Roar,Mohamed Adnan,38,,amarelo,ESPN
@@ -4004,7 +4001,6 @@ partida_id,clube,jogador,minuto,acrescimo,cor,fonte
 201415-0085,Adelaide United,Isaías,70,,amarelo,ESPN
 201415-0085,Western Sydney Wanderers,Matthew Spiranovic,83,,vermelho,ESPN
 201415-0085,Western Sydney Wanderers,Tomi Juric,90,1,amarelo,ESPN
-201415-0086,Newcastle Jets,Edson Montano,0,,amarelo,ESPN
 201415-0086,Newcastle Jets,Andrew Hoole,6,,amarelo,ESPN
 201415-0086,Wellington Phoenix,Manny Muscat,11,,amarelo,ESPN
 201415-0086,Newcastle Jets,Edson Montano,13,,amarelo,ESPN
