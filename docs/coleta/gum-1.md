@@ -53,7 +53,9 @@ jogos anulados da U16 National Academy (2025) fora, na observação; o jogo não
 RSSSF (os jogos são quase todos no mesmo campo, o da GFA em Dededo e Harmon; os turnos repetidos dão o mesmo par com o
 mesmo mando, daí os avisos "mesmo mando repetido" da varredura). Classificação: a tabela final da RSSSF, com o campeão em
 cima; nas edições em fases, o mata-mata e depois a tabela (de 2000 a 2006, a Fall League, depois os clubes que só
-jogaram a Spring, sem os números). Pontos por vitória: 3 em todas as edições com tabela. Artilheiro: o publicado (a lista
+jogaram a Spring, sem os números); os eliminados na mesma rodada do mata-mata pela tabela da fase regular (uma tabela só;
+em 2024 a tabela geral das três fases de grupos, com os números levados). O jogo da rodada de vários dias ("[Jun 7,8]",
+"[Sep 15-17]", 2006) fica sem data, com "data entre 7 e 8/06 (a página dá só o intervalo)" (D-228). Pontos por vitória: 3 em todas as edições com tabela. Artilheiro: o publicado (a lista
 "Topscorers" da RSSSF; a tabela "Top goalscorers" da Wikipédia, que cita a GFA).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições de 2007 em diante e nas fases

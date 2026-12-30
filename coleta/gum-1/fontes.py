@@ -50,6 +50,20 @@ def _novo(m, v, gm, gv, data, fonte, fonte_id, **extra) -> dict:
 
 
 PEN = re.compile(r"(\d+)-(\d+)\s*pen", re.I)
+_M = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?"
+_INTERVALO = re.compile(rf"^{_M}\s+(\d{{1,2}})\s*(?:,|-)\s*(?:{_M}\s+)?(\d{{1,2}})$", re.I)
+_DIA_INCERTO = re.compile(rf"^{_M}\s+\d{{1,2}}\s*\?$", re.I)
+
+
+def _entre(m: re.Match) -> str:
+    """D-228 (regra comum, 30/12/2026): o jogo da rodada de vários dias ("[Jun 7,8]", "[Sep 15-17]", 2006) fica sem data,
+    com "data entre 7 e 8/06 (a página dá só o intervalo)"; nenhuma fonte independente dá o dia (o ogol começa em
+    2008/09)."""
+    me = ler_rsssf.MESES
+    m1, d1 = me[m.group(1).lower()], int(m.group(2))
+    m2, d2 = me[(m.group(3) or m.group(1)).lower()], int(m.group(4))
+    dias = f"{d1} e {d2}/{m2:02d}" if m1 == m2 else f"{d1:02d}/{m1:02d} e {d2:02d}/{m2:02d}"
+    return f"data entre {dias} (a página dá só o intervalo)"
 
 
 def rsssf_fase(tp: str, f: dict, linhas: list[str]) -> dict:
@@ -83,9 +97,28 @@ def rsssf_fase(tp: str, f: dict, linhas: list[str]) -> dict:
             x["prorrogacao"] = bool(re.search(r"(?i)\baet\b", o))
         if re.search(r"(?i)\basdet\b", o):
             x["obs"].append("decidido na prorrogação com gol de ouro (RSSSF: \"asdet\")")
-        if j["sem_data"] or (j["data"] is None and f["tipo"] != "mata_mata"):
+        intervalo = _INTERVALO.match(j.get("data_txt") or "")
+        if j["sem_data"] and intervalo:
+            x["obs"].append(_entre(intervalo))
+        elif j["sem_data"] or (j["data"] is None and f["tipo"] != "mata_mata"):
             x["obs"].append("sem a data (a RSSSF não dá a data do jogo)")
+        if j["data"] and _DIA_INCERTO.match(j.get("data_txt") or ""):
+            x["incerto"] = j["data"]
         jogos.append(x)
+    # D-246 (regra comum, 30/12/2026): o dia com "?" ("[Nov 23?]") fica, com "data incerta (a página: 23/11?)"; sem data
+    # se o clube jogaria duas vezes no mesmo dia. Nenhum caso nos trechos da liga (30/12/2026: os "?" das páginas são de
+    # outras competições, como o "[Nov 23?]" da 2ª divisão de 2008/09)
+    dia = {}
+    for x in jogos:
+        for c in (x["mandante"], x["visitante"]):
+            dia[(c, x["data"])] = dia.get((c, x["data"]), 0) + 1
+    for x in jogos:
+        d = x.pop("incerto", None)
+        if d and any(dia[(c, d)] > 1 for c in (x["mandante"], x["visitante"])):
+            x["data_ordem"], x["data"] = d, None
+            x["obs"].append(f"sem data: o dia incerto da página ({d[8:]}/{d[5:7]}?) daria dois jogos no mesmo dia")
+        elif d:
+            x["obs"].append(f"data incerta (a página: {d[8:]}/{d[5:7]}?)")
     sem = [dict(x, mandante=_c(x["mandante"], tp), visitante=_c(x["visitante"], tp)) for x in p["sem_placar"]]
     tabs = []
     for t in p["tabelas"]:

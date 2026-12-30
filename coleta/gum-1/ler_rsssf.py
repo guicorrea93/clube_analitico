@@ -254,6 +254,12 @@ def _mes_dia(s: str) -> tuple[int, int, int | None] | None | str:
     return None
 
 
+def _colchete(s: str) -> str:
+    """O texto do colchete da data ("Semifinals [Jun 7,8]" -> "Jun 7,8")."""
+    m = re.search(r"\[([^\]]*)\]", s)
+    return m.group(1).strip() if m else ""
+
+
 def _data(md, tp: str, outono: bool) -> str | None:
     if not md or md == "?":
         return None
@@ -300,6 +306,7 @@ def _tabela(linha: str) -> dict | None:
 def pagina(tp: str, linhas: list[str], outono: bool = False) -> dict:
     tabelas, jogos, sem_placar, sobras = [], [], [], []
     titulo_tab, grupo, data, rodada, sem_data, rodada_com_data, nb = "", "", None, None, False, False, False
+    data_txt = ""   # o colchete da data de cima ("Jun 7,8", "Nov 23?"): as regras comuns D-228 e D-246 (fontes.py)
     ultima_tab = -9
     aberta: dict | None = None   # o jogo cuja nota entre colchetes continua nas linhas de baixo
     col = 0
@@ -358,7 +365,7 @@ def pagina(tp: str, linhas: list[str], outono: bool = False) -> dict:
                     i += 1
             x = {"data": data, "rodada": rodada, "grupo": grupo, "mandante": j.group(1).strip(),
                  "visitante": j.group(3).strip(), "obs": obs, "autores": aut, "awd": False, "campo": None,
-                 "sem_data": sem_data, "linha": s, "sinal": sinal}
+                 "sem_data": sem_data, "linha": s, "sinal": sinal, "data_txt": data_txt}
             if obs.startswith("[") and "]" not in obs:
                 aberta, col = x, linha.find("[", linha.find(j.group(3)) + len(j.group(3)))
             m = re.fullmatch(r"(\d+)-(\d+)", sinal)
@@ -384,6 +391,7 @@ def pagina(tp: str, linhas: list[str], outono: bool = False) -> dict:
         md = _mes_dia(s)
         if s.startswith("[") and md:
             data, sem_data = _data(md, tp, outono), md == "?"
+            data_txt = _colchete(s)
             # a rodada com a data na própria linha ("Week 6? [May 18]") acaba na data seguinte sem rodada (2003: "[May
             # 25]" é outra rodada, sem número); a rodada sem data ("Round 1", "[Sep 27]", "[Sep 29]") continua
             if rodada_com_data:
@@ -393,6 +401,7 @@ def pagina(tp: str, linhas: list[str], outono: bool = False) -> dict:
         if r:
             rodada = int(r.group(1))
             data, sem_data = _data(md, tp, outono) if md else None, md == "?"
+            data_txt = _colchete(s) if md else ""
             rodada_com_data = bool(md)
             continue
         if re.match(r"(?i)^group\s+[a-z]$", s):
@@ -409,6 +418,7 @@ def pagina(tp: str, linhas: list[str], outono: bool = False) -> dict:
                                                        r"seventh place|preliminary|playoff|overall championship|"
                                                        r"qualifying|championship final)", s)):
             data, sem_data = (_data(md, tp, outono), md == "?") if md else (None, False)
+            data_txt = _colchete(s) if md else ""
             rodada = None
             continue
         sobras.append(s)

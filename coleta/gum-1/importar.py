@@ -422,7 +422,7 @@ def main() -> None:
                          "criterio": "pontos, confronto direto, saldo de gols" if tipo != "mata_mata" else ""})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["data"] or "9999", j.get("rodada") or 0))
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], (j["data_ordem"] if "data_ordem" in j else j["data"]) or "9999", j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
