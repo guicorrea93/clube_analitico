@@ -89,10 +89,10 @@ transfermarkt só mostra os vermelhos; nenhuma fonte acessível tem os amarelos)
 | 1984 | 10 | 0 | 0 | 0 | nenhuma | Tampines Rovers | Farrer Park United |
 | 1985 | 10 | 0 | 0 | 0 | nenhuma | Lion City Sailors | Farrer Park United |
 | 1986 | 10 | 0 | 0 | 0 | nenhuma | Warriors | Tanjong Pagar United |
-| 1987 | 10 | 0 | 0 | 0 | nenhuma | Tanjong Pagar United | — |
-| 1988 |  | 0 | 0 | 0 | nenhuma | Geylang International | — |
+| 1987 | 10 | 0 | 0 | 0 | nenhuma | Tanjong Pagar United | Tampines Rovers |
+| 1988 | 8 | 0 | 0 | 0 | nenhuma | Geylang International | Balestier Khalsa |
 | 1989 | 7 | 0 | 0 | 0 | nenhuma | Geylang International | Jurong FC |
-| 1990 |  | 0 | 0 | 0 | nenhuma | Geylang International | — |
+| 1990 |  | 0 | 0 | 0 | nenhuma | Geylang International | Jurong FC |
 | 1991 | 8 | 0 | 0 | 0 | nenhuma | Geylang International | Tanjong Pagar United |
 | 1992 | 8 | 0 | 0 | 0 | nenhuma | Geylang International | Tanjong Pagar United |
 | 1993 | 8 | 0 | 0 | 0 | nenhuma | Geylang International | Tanjong Pagar United |
@@ -209,13 +209,15 @@ transfermarkt só mostra os vermelhos; nenhuma fonte acessível tem os amarelos)
 
 - Formato: turno único, 10 clubes (a tabela da primeira fase, sem os jogos), e mata-mata dos 8 primeiros.
 - Jogos: nenhuma.
-- a liga foi em turno único e os 8 primeiros foram ao mata-mata, com a final Tiong Bahru 2-1 Tampines Rovers (Wikipédia, com o Straits Times de 26/03/1987); a RSSSF tem uma "Table in June" de 3 rodadas, que não é a da liga, e a lista da Wikipédia dá o Police SA de vice, contra o texto do próprio artigo: sem vice. A classificação é a tabela da primeira fase (os 9 jogos de cada clube, Straits Times de 24/02/1987) pelo fórum GIFFA (giffas.proboards.com/post/96678; fecha: 33 vitórias e 33 derrotas, 123 gols pró e contra, 3 pontos por vitória), com o Tiong Bahru (o Tanjong Pagar United) em 1º; sem os jogos do mata-mata.
+- a liga foi em turno único e os 8 primeiros foram ao mata-mata, com a final Tiong Bahru 2-1 Tampines Rovers (Wikipédia, com o Straits Times de 26/03/1987); a RSSSF tem uma "Table in June" de 3 rodadas, que não é a da liga, e a lista da Wikipédia dá o Police SA de vice, contra o texto do próprio artigo: o vice é o Tampines Rovers, perdedor da final (decisão do Guilherme, D-286, 30/12/2026), em 2º na classificação. A classificação é a tabela da primeira fase (os 9 jogos de cada clube, Straits Times de 24/02/1987) pelo fórum GIFFA (giffas.proboards.com/post/96678; fecha: 33 vitórias e 33 derrotas, 123 gols pró e contra, 3 pontos por vitória), com o Tiong Bahru (o Tanjong Pagar United) em 1º e o Tampines Rovers em 2º (o vice); sem os jogos do mata-mata.
+- vice: decisão do Guilherme (D-286, 30/12/2026): o perdedor da final do mata-mata que decidiu o título (Tiong Bahru 2-1 Tampines Rovers, Straits Times de 26/03/1987, pela Wikipédia en "Singapore Football League"); a lista da Wikipédia dá o Police SA, 2º da primeira fase.
 
 ### 1988
 
-- Formato: pontos corridos (sem a tabela: só o campeão).
+- Formato: pontos corridos, 8 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
-- a primeira FAS Premier League (semiprofissional, 8 clubes); a RSSSF não tem a página da temporada: só o campeão.
+- a primeira FAS Premier League (semiprofissional, 8 clubes); a página da RSSSF (sing88) só tem a copa (Presidents Cup 1987/88): o campeão pela lista da RSSSF e a tabela final pelo fórum GIFFA (giffas.proboards.com/post/96545, "The final Premier League table", a fonte da Wikipédia en; fecha: 44 vitórias e 44 derrotas, 142 gols pró e contra, 2 pontos por vitória), com o vice Balestier Khalsa (Balestier United) e o Tampines Rovers rebaixado (decisão do Guilherme, D-286, 30/12/2026); sem os jogos.
+- vice: decisão do Guilherme (D-286, 30/12/2026): o 2º da tabela final do fórum GIFFA (giffas.proboards.com/post/96545, "The final Premier League table"; Balestier United, o Balestier Khalsa), a mesma da lista da Wikipédia en, que cita o GIFFA.
 
 ### 1989
 
@@ -226,7 +228,8 @@ transfermarkt só mostra os vermelhos; nenhuma fonte acessível tem os amarelos)
 
 - Formato: pontos corridos (sem a tabela: só o campeão).
 - Jogos: nenhuma.
-- a RSSSF não tem a página da temporada: só o campeão.
+- a RSSSF não tem a página da temporada: o campeão pela lista da RSSSF e o vice (Jurong FC) pela tabela do fórum GIFFA (decisão do Guilherme, D-286, 30/12/2026); a tabela do GIFFA não entra (não fecha: o SAFSA com 3-5-7 em 14 jogos).
+- vice: decisão do Guilherme (D-286, 30/12/2026): o 2º da tabela do Straits Times de 31/03/1990 no fórum GIFFA (giffas.proboards.com/post/96569; Jurong Town, 22 pontos, atrás do Geylang International no saldo de gols), como a lista da Wikipédia en e o artigo do Jurong FC na en ("finished second in the Premier League with goal difference to Geylang United"); a tabela não entra (o SAFSA com 3-5-7 em 14 jogos: não fecha).
 
 ### 1991
 
@@ -438,6 +441,7 @@ transfermarkt só mostra os vermelhos; nenhuma fonte acessível tem os amarelos)
 - Formato: primeira fase em turno e returno (12 clubes), segunda fase em dois grupos em turno único (título, 6 clubes; rebaixamento, 6) com os pontos da primeira.
 - Jogos: RSSSF.
 - classificação: o grupo do título (1º ao 6º) e o do rebaixamento (7º ao 12º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo.
+- Tanjong Pagar United x Hougang United: data 2014-02-27 (transfermarkt (id 2437872) e ogol (jogo 3345337); a RSSSF dá 2014-02-26).
 - autores dos gols de 128 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2013; 132 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar).
 - ogol: 162 iguais, 0 diferentes.
 - transfermarkt: 132 iguais, 0 diferentes.
@@ -495,6 +499,8 @@ transfermarkt só mostra os vermelhos; nenhuma fonte acessível tem os amarelos)
 - Formato: pontos corridos, 9 clubes.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- Geylang International x Tampines Rovers: data 2019-08-14 (transfermarkt (id 3236083) e ogol (jogo 6485430); a página da RSSSF repete o cabeçalho "[Aug 13]"; a RSSSF dá 2019-08-13).
+- Lion City Sailors x Balestier Khalsa: data 2019-08-14 (transfermarkt (id 3236082) e ogol (jogo 6485431); a página da RSSSF repete o cabeçalho "[Aug 13]"; a RSSSF dá 2019-08-13).
 - autores dos gols de 103 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2018; 108 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar).
 - ogol: 108 iguais, 0 diferentes.
 - tabela da Wikipédia: 9 iguais, 0 diferentes.
@@ -532,6 +538,7 @@ transfermarkt só mostra os vermelhos; nenhuma fonte acessível tem os amarelos)
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- Geylang International x Balestier Khalsa: data 2022-08-21 (transfermarkt (id 3739402) e ogol (jogo 8524748); a página da RSSSF repete o cabeçalho "[Aug 20]"; a RSSSF dá 2022-08-20).
 - autores dos gols de 110 jogos e público de 10 pelo transfermarkt (páginas de rodada, saison_id 2021; 112 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar).
 - ogol: 112 iguais, 0 diferentes.
 - tabela da Wikipédia: 8 iguais, 0 diferentes.
@@ -543,6 +550,7 @@ transfermarkt só mostra os vermelhos; nenhuma fonte acessível tem os amarelos)
 - Formato: pontos corridos, 9 clubes.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- Geylang International x Balestier Khalsa: data 2023-08-12 (transfermarkt (id 4016190) e ogol (jogo 9234996); a RSSSF dá 2023-08-11).
 - autores dos gols de 108 jogos e público de 3 pelo transfermarkt (páginas de rodada, saison_id 2022; 108 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar).
 - ogol: 108 iguais, 0 diferentes.
 - tabela da Wikipédia: 9 iguais, 0 diferentes.

@@ -1356,8 +1356,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0050,2005,Liga,,10,2005-05-15,,Geylang International,Lion City Sailors,0,3,,,,,,3377,RSSSF,sing05,,
 2005-0051,2005,Liga,,11,2005-05-17,,Woodlands Wellington,Sinchi,3,1,,,,,,3233,RSSSF,sing05,,
 2005-0052,2005,Liga,,11,2005-05-18,,Albirex Niigata (S),Geylang International,4,1,,,,,,2013,RSSSF,sing05,,
-2005-0053,2005,Liga,,11,2005-05-18,,Tampines Rovers,Young Lions,1,0,,,,,,2921,RSSSF,sing05,,
-2005-0054,2005,Liga,,11,2005-05-18,,Lion City Sailors,Warriors,0,1,,,,,,2356,RSSSF,sing05,,
+2005-0053,2005,Liga,,11,2005-05-19,,Tampines Rovers,Young Lions,1,0,,,,,,2921,RSSSF,sing05,,"a data da página da RSSSF (""[May 19}"", com chave) passou a ser lida (antes ficava 18/05, a do jogo anterior); o transfermarkt também dá 19/05 (id 1150666; SGP1-006)"
+2005-0054,2005,Liga,,11,2005-05-19,,Lion City Sailors,Warriors,0,1,,,,,,2356,RSSSF,sing05,,"a data da página da RSSSF (""[May 19}"", com chave) passou a ser lida (antes ficava 18/05, a do jogo anterior); o transfermarkt também dá 19/05 (id 1150667; SGP1-006)"
 2005-0055,2005,Liga,,11,2005-05-20,,Balestier Khalsa,Paya Lebar Punggol,3,1,,,,,,2177,RSSSF,sing05,,
 2005-0056,2005,Liga,,12,2005-05-26,,Young Lions,Albirex Niigata (S),0,0,,,,,,3048,RSSSF,sing05,,
 2005-0057,2005,Liga,,12,2005-05-26,,Woodlands Wellington,Warriors,2,0,,,,,,3037,RSSSF,sing05,,
@@ -2885,7 +2885,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0004,2014,Primeira fase,,1,2014-02-23,,Young Lions,Balestier Khalsa,0,4,,,,,,,RSSSF,sing2014,,
 2014-0005,2014,Primeira fase,,1,2014-02-23,,Warriors,Geylang International,2,1,,,,,,,RSSSF,sing2014,,
 2014-0006,2014,Primeira fase,,1,2014-02-24,,Harimau Muda B,Tanjong Pagar United,1,2,,,,,,,RSSSF,sing2014,,
-2014-0007,2014,Primeira fase,,2,2014-02-26,,Tanjong Pagar United,Hougang United,1,2,,,,,,,RSSSF,sing2014,,
+2014-0007,2014,Primeira fase,,2,2014-02-27,,Tanjong Pagar United,Hougang United,1,2,,,,,,,RSSSF,sing2014,,data do transfermarkt (id 2437872) e ogol (jogo 3345337) (a RSSSF dá 2014-02-26: põe o jogo sob o cabeçalho do dia anterior)
 2014-0008,2014,Primeira fase,,2,2014-02-27,,Albirex Niigata (S),Harimau Muda B,3,0,,,,,,,RSSSF,sing2014,,
 2014-0009,2014,Primeira fase,,2,2014-02-28,,Woodlands Wellington,Balestier Khalsa,1,1,,,,,,,RSSSF,sing2014,,
 2014-0010,2014,Primeira fase,,2,2014-02-28,,DPMM,Warriors,2,0,,,,,,,RSSSF,sing2014,,
@@ -3582,8 +3582,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0080,2019,Liga,,20,2019-08-04,,Balestier Khalsa,Hougang United,3,4,,,,,,,RSSSF,sing2019,,
 2019-0081,2019,Liga,,26,2019-08-07,,Young Lions,DPMM,1,1,,,,,,,RSSSF,sing2019,,
 2019-0082,2019,Liga,,21,2019-08-13,,Hougang United,Warriors,3,1,,,,,,,RSSSF,sing2019,,
-2019-0083,2019,Liga,,21,2019-08-13,,Geylang International,Tampines Rovers,2,1,,,,,,,RSSSF,sing2019,,
-2019-0084,2019,Liga,,21,2019-08-13,,Lion City Sailors,Balestier Khalsa,1,3,,,,,,,RSSSF,sing2019,,
+2019-0083,2019,Liga,,21,2019-08-14,,Geylang International,Tampines Rovers,2,1,,,,,,,RSSSF,sing2019,,"data do transfermarkt (id 3236083) e ogol (jogo 6485430); a página da RSSSF repete o cabeçalho ""[Aug 13]"" (a RSSSF dá 2019-08-13: põe o jogo sob o cabeçalho do dia anterior)"
+2019-0084,2019,Liga,,21,2019-08-14,,Lion City Sailors,Balestier Khalsa,1,3,,,,,,,RSSSF,sing2019,,"data do transfermarkt (id 3236082) e ogol (jogo 6485431); a página da RSSSF repete o cabeçalho ""[Aug 13]"" (a RSSSF dá 2019-08-13: põe o jogo sob o cabeçalho do dia anterior)"
 2019-0085,2019,Liga,,22,2019-08-17,,Warriors,Lion City Sailors,1,3,,,,,,,RSSSF,sing2019,,
 2019-0086,2019,Liga,,22,2019-08-18,,Balestier Khalsa,Geylang International,3,4,,,,,,,RSSSF,sing2019,,
 2019-0087,2019,Liga,,22,2019-08-18,,Tampines Rovers,Albirex Niigata (S),2,0,,,,,,,RSSSF,sing2019,,
@@ -3830,7 +3830,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0080,2022,Liga,,21,2022-08-19,,Albirex Niigata (S),Tampines Rovers,4,2,,,,,,,RSSSF,sing2022,,
 2022-0081,2022,Liga,,21,2022-08-20,,Hougang United,Young Lions,5,1,,,,,,,RSSSF,sing2022,,
 2022-0082,2022,Liga,,21,2022-08-20,,Lion City Sailors,Tanjong Pagar United,7,0,,,,,,,RSSSF,sing2022,,
-2022-0083,2022,Liga,,21,2022-08-20,,Geylang International,Balestier Khalsa,3,0,,,,,,,RSSSF,sing2022,,
+2022-0083,2022,Liga,,21,2022-08-21,,Geylang International,Balestier Khalsa,3,0,,,,,,,RSSSF,sing2022,,"data do transfermarkt (id 3739402) e ogol (jogo 8524748); a página da RSSSF repete o cabeçalho ""[Aug 20]"" (a RSSSF dá 2022-08-20: põe o jogo sob o cabeçalho do dia anterior)"
 2022-0084,2022,Liga,,9,2022-08-24,,Young Lions,Tampines Rovers,0,1,,,,,,,RSSSF,sing2022,,
 2022-0085,2022,Liga,,22,2022-08-26,,Hougang United,Lion City Sailors,4,9,,,,,,,RSSSF,sing2022,,
 2022-0086,2022,Liga,,22,2022-08-27,,Tanjong Pagar United,Albirex Niigata (S),1,2,,,,,,,RSSSF,sing2022,,
@@ -3957,7 +3957,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0095,2023,Liga,,24,2023-08-04,,Tampines Rovers,Lion City Sailors,2,5,,,,,,,RSSSF,sing2023,,
 2023-0096,2023,Liga,,24,2023-08-05,,Tanjong Pagar United,Young Lions,3,2,,,,,,,RSSSF,sing2023,,
 2023-0097,2023,Liga,,25,2023-08-11,,Tanjong Pagar United,Albirex Niigata (S),2,3,,,,,,,RSSSF,sing2023,,
-2023-0098,2023,Liga,,25,2023-08-11,,Geylang International,Balestier Khalsa,2,6,,,,,,,RSSSF,sing2023,,
+2023-0098,2023,Liga,,25,2023-08-12,,Geylang International,Balestier Khalsa,2,6,,,,,,,RSSSF,sing2023,,data do transfermarkt (id 4016190) e ogol (jogo 9234996) (a RSSSF dá 2023-08-11: põe o jogo sob o cabeçalho do dia anterior)
 2023-0099,2023,Liga,,25,2023-08-12,,Young Lions,DPMM,0,2,,,,,,,RSSSF,sing2023,,
 2023-0100,2023,Liga,,25,2023-08-13,,Hougang United,Lion City Sailors,2,8,,,,,,,RSSSF,sing2023,,
 2023-0101,2023,Liga,,26,2023-08-18,,Tampines Rovers,DPMM,2,2,,,,,,,RSSSF,sing2023,,

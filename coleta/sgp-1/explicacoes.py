@@ -14,6 +14,10 @@
   "temporada/assunto" para uma segunda nota).
 - CAMPEAO: o campeão da lista da RSSSF trocado: temporada -> (campeão, motivo).
 - VICE: o vice das temporadas sem a tabela inteira (a lista da RSSSF só tem o campeão): temporada -> (vice, motivo).
+- REBAIXADOS, NAO_REBAIXADO, OBS_LINHA: a marca de rebaixado que a tabela não dá (ou dá a mais), com a prova
+  (2º parecer da revisão, 30/12/2026).
+- DATA_CORRIGE, NOTA_JOGO: datas da RSSSF trocadas pela do transfermarkt e do ogol; nota de um jogo.
+- ARTILHEIRO_NOTA: a nota do artilheiro quando outra fonte dá outro número (D-253).
 """
 from __future__ import annotations
 
@@ -30,6 +34,10 @@ CONSERTA_TEXTO: dict = {
                   "a 22ª rodada (de 08 a 10/08) traz o Gombak United 0-3 Home United e o Geylang United 2-1 Jurong em "
                   "\"[May 25]\", o dia dos jogos dos quatro na 11ª rodada (Home United 2-0 Gombak United e Jurong 3-2 "
                   "Geylang United): a data está errada e os dois ficam sem a data (agosto de 2001)"),
+    ("2005", 1): ("[May 19}", "[May 19]",
+                  "a data do Tampines Rovers 1-0 Young Lions e do Home United 0-1 SAFFC (11ª rodada, \"[May 19}\", com "
+                  "chave) não era lida e os dois ficavam com a data do jogo anterior (18/05); o transfermarkt também dá "
+                  "19/05 (ids 1150666 e 1150667; SGP1-006, 30/12/2026)"),
     ("2004", 1): ("Masrezwan Masturi 87\n[Aug 25]", "Masrezwan Masturi 87]\n[Aug 25]",
                   "o colchete dos autores do Tanjong Pagar United 3-3 Woodlands Wellington (24/08) não fecha e engolia a "
                   "data da linha de baixo"),
@@ -87,11 +95,102 @@ VICE: dict = {
     "1981": ("Farrer Park United", "a lista da RSSSF só tem o campeão; o vice pela Wikipédia (\"Singapore National "
                                    "Football League\", com o Straits Times de 05/11/1981, \"Police's loss is F.Park's "
                                    "gain\")"),
+    # D-286 (decisão do Guilherme, 30/12/2026; SGP1-004 e SGP1-005)
+    "1987": ("Tampines Rovers", "decisão do Guilherme (D-286, 30/12/2026): o perdedor da final do mata-mata que decidiu o "
+                                "título (Tiong Bahru 2-1 Tampines Rovers, Straits Times de 26/03/1987, pela Wikipédia en "
+                                "\"Singapore Football League\"); a lista da Wikipédia dá o Police SA, 2º da primeira fase"),
+    "1988": ("Balestier Khalsa", "decisão do Guilherme (D-286, 30/12/2026): o 2º da tabela final do fórum GIFFA "
+                                 "(giffas.proboards.com/post/96545, \"The final Premier League table\"; Balestier United, o "
+                                 "Balestier Khalsa), a mesma da lista da Wikipédia en, que cita o GIFFA"),
+    "1990": ("Jurong FC", "decisão do Guilherme (D-286, 30/12/2026): o 2º da tabela do Straits Times de 31/03/1990 no fórum "
+                          "GIFFA (giffas.proboards.com/post/96569; Jurong Town, 22 pontos, atrás do Geylang International "
+                          "no saldo de gols), como a lista da Wikipédia en e o artigo do Jurong FC na en (\"finished second "
+                          "in the Premier League with goal difference to Geylang United\"); a tabela não entra (o SAFSA "
+                          "com 3-5-7 em 14 jogos: não fecha)"),
     "1993": ("Tanjong Pagar United", "a RSSSF dá só os dois primeiros (\"Top Final Table\": Geylang International, Tiong "
                                      "Bahru), como a tabela do Straits Times de 27/12/1993 no fórum GIFFA"),
     "1995": ("Singapore FA", "a seleção de Singapura (\"Singapore Lions\"), 1ª da tabela da RSSSF e fora da disputa do "
                              "título: fica em 2º, atrás do campeão; o 2º com direito ao título foi o Tiong Bahru (o "
                              "Tanjong Pagar United), 3º da tabela"),
+}
+# rebaixados que a tabela da RSSSF não marca (ou marca só "Relegation Playoff"), com a prova: (temporada, clube) ->
+# nota. Cada um conferido com a temporada seguinte do pacote (o clube não está na 1ª divisão do ano seguinte).
+# 2º parecer da revisão de 30/12/2026 (SGP1-001, SGP1-003, D-286)
+REBAIXADOS: dict = {
+    ("1976", "Jalan Besar"): "9º, saiu da 1ª divisão (a RSSSF não tem a página da temporada): não está na tabela de 1977 do "
+                             "GIFFA (post 96550), em que entram o Changi United e o Sembawang, campeão e vice da Division "
+                             "Two de 1976 (Wikipédia en, \"Singapore Football League\")",
+    ("1976", "Jurong FC"): "10º e último, saiu da 1ª divisão: não está na tabela de 1977 do GIFFA (post 96550), em que entram "
+                           "o Changi United e o Sembawang, campeão e vice da Division Two de 1976 (Wikipédia en, \"Singapore "
+                           "Football League\"); o artigo do Jurong FC na en: \"relegated to Division Two till 1987\"",
+    ("1979", "Cairnhill"): "9º, saiu da 1ª divisão (a tabela da RSSSF, sing79, não marca): não está na tabela de 1980 do "
+                           "GIFFA (post 96579), em que entram o Tiong Bahru e o Mountbatten, 1º e 2º da Division 2 de 1979 "
+                           "(RSSSF sing79 e Wikipédia en, \"Singapore Football League\")",
+    ("1979", "Ponggol"): "10º e último, saiu da 1ª divisão (a tabela da RSSSF, sing79, não marca): não está na tabela de 1980 "
+                         "do GIFFA (post 96579), em que entram o Tiong Bahru e o Mountbatten, 1º e 2º da Division 2 de 1979 "
+                         "(RSSSF sing79 e Wikipédia en, \"Singapore Football League\")",
+    ("1985", "Changi United"): "9º, saiu da 1ª divisão (a tabela da RSSSF, sing85, não marca): não está na de 1986 (RSSSF "
+                               "sing86), em que entram o Changi CSC (Changi Constituency) e o Ayer Rajah Wanderers, "
+                               "campeão e vice da Division Two de 1985 (Wikipédia en, \"Singapore Football League\")",
+    ("1985", "South Avenue"): "10º e último, saiu da 1ª divisão (a tabela da RSSSF, sing85, não marca): não está na de 1986 "
+                              "(RSSSF sing86), em que entram o Changi CSC (Changi Constituency) e o Ayer Rajah Wanderers, "
+                              "campeão e vice da Division Two de 1985 (Wikipédia en, \"Singapore Football League\")",
+    ("1988", "Tampines Rovers"): "8º e último da tabela do GIFFA (post 96545); o artigo do clube na Wikipédia en: \"Tampines "
+                                 "Rovers were relegated to the second tier in 1988\" (D-286)",
+    ("1991", "Jurong FC"): "perdeu a repescagem contra o Redhill Rangers, campeão da NFL Division 1 (RSSSF sing91: "
+                           "\"Promotion/Relegation Playoff ... Promoted: Redhill Rangers / Relegated: Jurong Town\"; o artigo "
+                           "do Jurong FC na Wikipédia en: \"In 1991, Jurong Town was relegated\"); a repescagem fica fora "
+                           "da tabela",
+}
+# a observação da linha da classificação, sem mudar a situação: quem foi à repescagem e ficou, e quem saiu da 1ª
+# divisão sem prova de rebaixamento (D-266, SGP1-003): (temporada, clube) -> nota
+OBS_LINHA: dict = {
+    ("1991", "Gibraltar Crescent"): "foi à repescagem (\"Relegation Playoff\") e ficou na 1ª divisão: a RSSSF dá só o "
+                                    "Jurong Town rebaixado",
+    ("1992", "Gombak United"): "o Redhill Rangers não está na 1ª divisão de 1993 (tabela do GIFFA, post 96608), em que entra "
+                               "o Jurong Town, vice da NFL Division 1 de 1992 (Wikipédia en); o 8º (SAFSA) ficou e nenhuma "
+                               "fonte diz se ele caiu ou perdeu uma repescagem: sem a marca de rebaixado (D-266, falta de "
+                               "prova)",
+    ("1994", "Tyrwhitt Soccerites"): "não está na 1ª divisão de 1995 (RSSSF sing95), em que entram a seleção (Singapore "
+                                     "Lions) e o Tampines Rovers, campeão da NFL Division 1 de 1994; o 9º (Balestier "
+                                     "United) ficou e nenhuma fonte diz se ele caiu ou saiu: sem a marca de rebaixado "
+                                     "(D-266, falta de prova)",
+    ("1994", "Jurong FC"): "não está na 1ª divisão de 1995 (RSSSF sing95), em que entram a seleção (Singapore Lions) e o "
+                           "Tampines Rovers, campeão da NFL Division 1 de 1994; o 9º (Balestier United) ficou e nenhuma "
+                           "fonte diz se ele caiu ou saiu: sem a marca de rebaixado (D-266, falta de prova)",
+}
+# marcados "Relegated" na tabela da RSSSF que ficaram na 1ª divisão: (temporada, clube) -> nota
+NAO_REBAIXADO: dict = {
+    ("1999", "Hougang United"): "a RSSSF dá o rebaixamento (\"Relegated\"), mas ele foi anulado (\"Marine Castle United's "
+                                "relegation apparently annulled\"): o clube jogou a 1ª divisão de 2000 (SGP1-002)",
+}
+# datas da RSSSF trocadas pela do transfermarkt e do ogol (a RSSSF põe o jogo sob o cabeçalho do dia anterior):
+# (temporada, mandante, visitante, data da RSSSF) -> (data, motivo). A data da RSSSF fica por dentro (data_ordem), para
+# a ordem e os ids dos jogos. SGP1-006 (30/12/2026)
+DATA_CORRIGE: dict = {
+    ("2014", "Tanjong Pagar United", "Hougang United", "2014-02-26"): (
+        "2014-02-27", "transfermarkt (id 2437872) e ogol (jogo 3345337)"),
+    ("2019", "Geylang International", "Tampines Rovers", "2019-08-13"): (
+        "2019-08-14", "transfermarkt (id 3236083) e ogol (jogo 6485430); a página da RSSSF repete o cabeçalho \"[Aug 13]\""),
+    ("2019", "Lion City Sailors", "Balestier Khalsa", "2019-08-13"): (
+        "2019-08-14", "transfermarkt (id 3236082) e ogol (jogo 6485431); a página da RSSSF repete o cabeçalho \"[Aug 13]\""),
+    ("2022", "Geylang International", "Balestier Khalsa", "2022-08-20"): (
+        "2022-08-21", "transfermarkt (id 3739402) e ogol (jogo 8524748); a página da RSSSF repete o cabeçalho \"[Aug 20]\""),
+    ("2023", "Geylang International", "Balestier Khalsa", "2023-08-11"): (
+        "2023-08-12", "transfermarkt (id 4016190) e ogol (jogo 9234996)"),
+}
+# a observação de um jogo (sem mudar nada nele): (temporada, mandante, visitante, data) -> nota
+NOTA_JOGO: dict = {
+    ("2005", "Tampines Rovers", "Young Lions", "2005-05-19"): "a data da página da RSSSF (\"[May 19}\", com chave) passou "
+        "a ser lida (antes ficava 18/05, a do jogo anterior); o transfermarkt também dá 19/05 (id 1150666; SGP1-006)",
+    ("2005", "Lion City Sailors", "Warriors", "2005-05-19"): "a data da página da RSSSF (\"[May 19}\", com chave) passou "
+        "a ser lida (antes ficava 18/05, a do jogo anterior); o transfermarkt também dá 19/05 (id 1150667; SGP1-006)",
+}
+# nota do artilheiro quando o número de outra fonte não bate (D-253: fica a soma, que cobre 95% ou mais): temporada ->
+# nota (SGP1-007, 30/12/2026)
+ARTILHEIRO_NOTA: dict = {
+    "2002": "a Wikipédia en dá 36, \"all domestic competitions\"",
+    "2003": "a Wikipédia en dá 37 (\"Top scorers\"; parece contar outras competições)",
 }
 # os pontos tirados na tabela, com o motivo: (temporada, clube) -> motivo
 PUNICAO: dict = {

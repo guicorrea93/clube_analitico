@@ -4,7 +4,7 @@ ou com a tabela da RSSSF.
 - giffa_tabela(tp): a tabela final do fórum GIFFA (giffas.proboards.com, que reconstrói as tabelas com o Straits Times
   e o New Nation), transcrita em data/coleta/sgp-1/giffa/tabelas.json, nas temporadas sem a tabela da RSSSF. Só as que
   fecham ("usa": V = D, GP = GC, pontos = 2 ou 3 por vitória + empates, o campeão e o vice do pacote em cima): 1976,
-  1987 (a primeira fase), 1993 e 1995. As outras ficam no arquivo com o motivo.
+  1987 (a primeira fase), 1988 (D-286, 30/12/2026), 1993 e 1995. As outras ficam no arquivo com o motivo.
 - autores(tp, liga, r): autores dos gols e público pelas páginas de rodada do transfermarkt (tm_rodadas.py; o "Course
   of play" existe da temporada 2006 em diante), só nos jogos sem autores no pacote, com o mesmo placar e com os gols
   somando o placar, lado a lado, todos com o nome do jogador. Confere os placares do pacote.

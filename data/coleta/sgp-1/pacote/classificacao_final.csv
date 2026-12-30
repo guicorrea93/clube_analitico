@@ -7,8 +7,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1976,6,Ponggol,18,5,6,7,40,53,16,,,GIFFA (com o campeão da lista em cima),
 1976,7,Queenstown United,18,5,3,10,39,49,13,,,GIFFA (com o campeão da lista em cima),
 1976,8,Changi CSC,18,6,1,11,33,60,13,,,GIFFA (com o campeão da lista em cima),
-1976,9,Jalan Besar,18,1,4,13,30,52,6,,,GIFFA (com o campeão da lista em cima),
-1976,10,Jurong FC,18,1,2,15,24,76,4,,,GIFFA (com o campeão da lista em cima),
+1976,9,Jalan Besar,18,1,4,13,30,52,6,,rebaixado,GIFFA (com o campeão da lista em cima),"9º, saiu da 1ª divisão (a RSSSF não tem a página da temporada): não está na tabela de 1977 do GIFFA (post 96550), em que entram o Changi United e o Sembawang, campeão e vice da Division Two de 1976 (Wikipédia en, ""Singapore Football League"")"
+1976,10,Jurong FC,18,1,2,15,24,76,4,,rebaixado,GIFFA (com o campeão da lista em cima),"10º e último, saiu da 1ª divisão: não está na tabela de 1977 do GIFFA (post 96550), em que entram o Changi United e o Sembawang, campeão e vice da Division Two de 1976 (Wikipédia en, ""Singapore Football League""); o artigo do Jurong FC na en: ""relegated to Division Two till 1987"""
 1979,1,Tampines Rovers,18,15,2,1,45,16,32,,campeao,RSSSF (com o campeão da lista em cima),
 1979,2,Geylang International,18,10,4,4,43,30,24,,,RSSSF (com o campeão da lista em cima),
 1979,3,Toa Payoh United,18,10,2,6,34,23,22,,,RSSSF (com o campeão da lista em cima),
@@ -17,8 +17,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1979,6,Changi CSC,18,6,5,7,20,28,17,,,RSSSF (com o campeão da lista em cima),
 1979,7,Farrer Park United,18,6,3,9,26,34,15,,,RSSSF (com o campeão da lista em cima),
 1979,8,Changi United,18,4,5,9,25,43,13,,,RSSSF (com o campeão da lista em cima),
-1979,9,Cairnhill,18,2,6,10,21,35,10,,,RSSSF (com o campeão da lista em cima),
-1979,10,Ponggol,18,3,2,13,27,46,8,,,RSSSF (com o campeão da lista em cima),
+1979,9,Cairnhill,18,2,6,10,21,35,10,,rebaixado,RSSSF (com o campeão da lista em cima),"9º, saiu da 1ª divisão (a tabela da RSSSF, sing79, não marca): não está na tabela de 1980 do GIFFA (post 96579), em que entram o Tiong Bahru e o Mountbatten, 1º e 2º da Division 2 de 1979 (RSSSF sing79 e Wikipédia en, ""Singapore Football League"")"
+1979,10,Ponggol,18,3,2,13,27,46,8,,rebaixado,RSSSF (com o campeão da lista em cima),"10º e último, saiu da 1ª divisão (a tabela da RSSSF, sing79, não marca): não está na tabela de 1980 do GIFFA (post 96579), em que entram o Tiong Bahru e o Mountbatten, 1º e 2º da Division 2 de 1979 (RSSSF sing79 e Wikipédia en, ""Singapore Football League"")"
 1982,1,Farrer Park United,18,14,1,3,50,12,43,,campeao,RSSSF (com o campeão da lista em cima),
 1982,2,Lion City Sailors,18,13,1,4,33,12,40,,,RSSSF (com o campeão da lista em cima),
 1982,3,Tanjong Pagar United,18,10,3,5,37,17,33,,,RSSSF (com o campeão da lista em cima),
@@ -57,8 +57,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1985,6,Geylang International,18,7,5,6,26,22,26,,,RSSSF (com o campeão da lista em cima),
 1985,7,Tanjong Pagar United,18,4,8,6,30,29,20,,,RSSSF (com o campeão da lista em cima),
 1985,8,Farrer Park Dynamos,18,5,2,11,21,33,17,,,RSSSF (com o campeão da lista em cima),
-1985,9,Changi United,18,3,5,10,17,36,14,,,RSSSF (com o campeão da lista em cima),
-1985,10,South Avenue,18,3,3,12,20,41,12,,,RSSSF (com o campeão da lista em cima),
+1985,9,Changi United,18,3,5,10,17,36,14,,rebaixado,RSSSF (com o campeão da lista em cima),"9º, saiu da 1ª divisão (a tabela da RSSSF, sing85, não marca): não está na de 1986 (RSSSF sing86), em que entram o Changi CSC (Changi Constituency) e o Ayer Rajah Wanderers, campeão e vice da Division Two de 1985 (Wikipédia en, ""Singapore Football League"")"
+1985,10,South Avenue,18,3,3,12,20,41,12,,rebaixado,RSSSF (com o campeão da lista em cima),"10º e último, saiu da 1ª divisão (a tabela da RSSSF, sing85, não marca): não está na de 1986 (RSSSF sing86), em que entram o Changi CSC (Changi Constituency) e o Ayer Rajah Wanderers, campeão e vice da Division Two de 1985 (Wikipédia en, ""Singapore Football League"")"
 1986,1,Warriors,18,15,1,2,54,12,46,,campeao,RSSSF (com o campeão da lista em cima),
 1986,2,Tanjong Pagar United,18,15,1,2,36,10,46,,,RSSSF (com o campeão da lista em cima),
 1986,3,Farrer Park United,18,10,3,5,35,23,33,,,RSSSF (com o campeão da lista em cima),
@@ -70,15 +70,23 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1986,9,Geylang International,18,3,5,10,8,24,14,,rebaixado,RSSSF (com o campeão da lista em cima),
 1986,10,Farrer Park Dynamos,18,0,3,15,11,60,3,,rebaixado,RSSSF (com o campeão da lista em cima),
 1987,1,Tanjong Pagar United,9,5,3,1,14,5,18,,campeao,GIFFA (com o campeão da lista em cima),
-1987,2,Lion City Sailors,9,5,2,2,17,7,17,,,GIFFA (com o campeão da lista em cima),
-1987,3,Pioneer Arsenal,9,5,2,2,13,6,17,,,GIFFA (com o campeão da lista em cima),
-1987,4,Warriors,9,5,2,2,16,12,17,,,GIFFA (com o campeão da lista em cima),
-1987,5,Tampines Rovers,9,4,2,3,16,11,14,,,GIFFA (com o campeão da lista em cima),
+1987,2,Tampines Rovers,9,4,2,3,16,11,14,,,GIFFA (com o campeão da lista em cima),
+1987,3,Lion City Sailors,9,5,2,2,17,7,17,,,GIFFA (com o campeão da lista em cima),
+1987,4,Pioneer Arsenal,9,5,2,2,13,6,17,,,GIFFA (com o campeão da lista em cima),
+1987,5,Warriors,9,5,2,2,16,12,17,,,GIFFA (com o campeão da lista em cima),
 1987,6,Changi CSC,9,3,3,3,9,11,12,,,GIFFA (com o campeão da lista em cima),
 1987,7,Farrer Park United,9,3,0,6,18,22,9,,,GIFFA (com o campeão da lista em cima),
 1987,8,Toa Payoh United,9,1,4,4,6,11,7,,,GIFFA (com o campeão da lista em cima),
 1987,9,Kaki Bukit SC,9,1,4,4,8,16,7,,,GIFFA (com o campeão da lista em cima),
 1987,10,Ayer Rajah Wanderers,9,1,2,6,6,22,5,,,GIFFA (com o campeão da lista em cima),
+1988,1,Geylang International,14,8,4,2,23,8,20,,campeao,GIFFA (com o campeão da lista em cima),
+1988,2,Balestier Khalsa,14,7,4,3,22,14,18,,,GIFFA (com o campeão da lista em cima),
+1988,3,Jurong FC,14,7,3,4,18,13,17,,,GIFFA (com o campeão da lista em cima),
+1988,4,Lion City Sailors,14,7,3,4,17,13,17,,,GIFFA (com o campeão da lista em cima),
+1988,5,Warriors,14,7,2,5,20,14,16,,,GIFFA (com o campeão da lista em cima),
+1988,6,Changi CSC,14,4,4,6,12,17,12,,,GIFFA (com o campeão da lista em cima),
+1988,7,Tanjong Pagar United,14,4,0,10,21,23,8,,,GIFFA (com o campeão da lista em cima),
+1988,8,Tampines Rovers,14,0,4,10,9,40,4,,rebaixado,GIFFA (com o campeão da lista em cima),"8º e último da tabela do GIFFA (post 96545); o artigo do clube na Wikipédia en: ""Tampines Rovers were relegated to the second tier in 1988"" (D-286)"
 1989,1,Geylang International,12,8,3,1,25,10,19,,campeao,RSSSF (com o campeão da lista em cima),
 1989,2,Jurong FC,12,7,3,2,24,12,17,,,RSSSF (com o campeão da lista em cima),
 1989,3,Balestier Khalsa,12,7,2,3,25,21,16,,,RSSSF (com o campeão da lista em cima),
@@ -92,15 +100,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1991,4,Lion City Sailors,14,5,3,6,11,13,13,,,RSSSF (com o campeão da lista em cima),
 1991,5,Warriors,14,5,3,6,8,13,13,,,RSSSF (com o campeão da lista em cima),
 1991,6,Tyrwhitt Soccerites,14,6,1,7,18,24,13,,,RSSSF (com o campeão da lista em cima),
-1991,7,Gibraltar Crescent,14,2,4,8,14,30,8,,,RSSSF (com o campeão da lista em cima),
-1991,8,Jurong FC,14,2,2,10,6,34,6,,,RSSSF (com o campeão da lista em cima),
+1991,7,Gibraltar Crescent,14,2,4,8,14,30,8,,,RSSSF (com o campeão da lista em cima),"foi à repescagem (""Relegation Playoff"") e ficou na 1ª divisão: a RSSSF dá só o Jurong Town rebaixado"
+1991,8,Jurong FC,14,2,2,10,6,34,6,,rebaixado,RSSSF (com o campeão da lista em cima),"perdeu a repescagem contra o Redhill Rangers, campeão da NFL Division 1 (RSSSF sing91: ""Promotion/Relegation Playoff ... Promoted: Redhill Rangers / Relegated: Jurong Town""; o artigo do Jurong FC na Wikipédia en: ""In 1991, Jurong Town was relegated""); a repescagem fica fora da tabela"
 1992,1,Geylang International,14,11,2,1,45,11,24,,campeao,RSSSF (com o campeão da lista em cima),
 1992,2,Tanjong Pagar United,14,10,3,1,42,9,23,,,RSSSF (com o campeão da lista em cima),
 1992,3,Balestier Khalsa,14,9,2,3,39,20,20,,,RSSSF (com o campeão da lista em cima),
 1992,4,Gibraltar Crescent,14,5,2,7,21,45,12,,,RSSSF (com o campeão da lista em cima),
 1992,5,Lion City Sailors,14,4,1,9,21,45,9,,,RSSSF (com o campeão da lista em cima),
 1992,6,Tyrwhitt Soccerites,14,4,1,9,15,33,9,,,RSSSF (com o campeão da lista em cima),
-1992,7,Gombak United,14,3,2,9,15,33,8,,,RSSSF (com o campeão da lista em cima),
+1992,7,Gombak United,14,3,2,9,15,33,8,,,RSSSF (com o campeão da lista em cima),"o Redhill Rangers não está na 1ª divisão de 1993 (tabela do GIFFA, post 96608), em que entra o Jurong Town, vice da NFL Division 1 de 1992 (Wikipédia en); o 8º (SAFSA) ficou e nenhuma fonte diz se ele caiu ou perdeu uma repescagem: sem a marca de rebaixado (D-266, falta de prova)"
 1992,8,Warriors,14,3,1,10,15,27,7,,,RSSSF (com o campeão da lista em cima),
 1993,1,Geylang International,14,13,1,0,41,4,27,,campeao,GIFFA (com o campeão da lista em cima),
 1993,2,Tanjong Pagar United,14,9,4,1,33,11,22,,,GIFFA (com o campeão da lista em cima),
@@ -117,9 +125,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1994,5,Gibraltar Crescent,18,9,3,6,29,22,21,,,RSSSF (com o campeão da lista em cima),
 1994,6,Warriors,18,7,2,9,20,32,16,,,RSSSF (com o campeão da lista em cima),
 1994,7,Lion City Sailors,18,5,3,10,25,34,13,,,RSSSF (com o campeão da lista em cima),
-1994,8,Tyrwhitt Soccerites,18,3,3,12,24,45,9,,,RSSSF (com o campeão da lista em cima),
+1994,8,Tyrwhitt Soccerites,18,3,3,12,24,45,9,,,RSSSF (com o campeão da lista em cima),"não está na 1ª divisão de 1995 (RSSSF sing95), em que entram a seleção (Singapore Lions) e o Tampines Rovers, campeão da NFL Division 1 de 1994; o 9º (Balestier United) ficou e nenhuma fonte diz se ele caiu ou saiu: sem a marca de rebaixado (D-266, falta de prova)"
 1994,9,Balestier Khalsa,18,3,2,13,17,46,8,,,RSSSF (com o campeão da lista em cima),
-1994,10,Jurong FC,18,2,1,15,23,69,5,,,RSSSF (com o campeão da lista em cima),
+1994,10,Jurong FC,18,2,1,15,23,69,5,,,RSSSF (com o campeão da lista em cima),"não está na 1ª divisão de 1995 (RSSSF sing95), em que entram a seleção (Singapore Lions) e o Tampines Rovers, campeão da NFL Division 1 de 1994; o 9º (Balestier United) ficou e nenhuma fonte diz se ele caiu ou saiu: sem a marca de rebaixado (D-266, falta de prova)"
 1995,1,Geylang International,14,7,4,3,23,18,25,,campeao,GIFFA (com o campeão da lista em cima),
 1995,2,Singapore FA,14,13,1,0,68,4,40,,,GIFFA (com o campeão da lista em cima),"a seleção de Singapura (""Singapore Lions""), 1ª da tabela da RSSSF, fora da disputa do título"
 1995,3,Tanjong Pagar United,14,6,4,4,20,18,22,,,GIFFA (com o campeão da lista em cima),
@@ -167,7 +175,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999,9,Woodlands Wellington,22,6,4,12,30,44,22,,,RSSSF (com o campeão da lista em cima),
 1999,10,Tampines Rovers,22,4,8,10,25,39,20,,,RSSSF (com o campeão da lista em cima),
 1999,11,Clementi Khalsa,22,3,6,13,29,55,15,,,RSSSF (com o campeão da lista em cima),
-1999,12,Hougang United,22,3,3,16,21,56,12,,rebaixado,RSSSF (com o campeão da lista em cima),
+1999,12,Hougang United,22,3,3,16,21,56,12,,,RSSSF (com o campeão da lista em cima),"a RSSSF dá o rebaixamento (""Relegated""), mas ele foi anulado (""Marine Castle United's relegation apparently annulled""): o clube jogou a 1ª divisão de 2000 (SGP1-002)"
 2000,1,Warriors,22,16,4,2,53,15,52,,campeao,RSSSF (com o campeão da lista em cima),
 2000,2,Tanjong Pagar United,22,12,7,3,50,23,43,,,RSSSF (com o campeão da lista em cima),
 2000,3,Geylang International,22,13,2,7,42,29,41,,,RSSSF (com o campeão da lista em cima),
