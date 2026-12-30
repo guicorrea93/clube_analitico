@@ -639,6 +639,67 @@ def nome_oficial(tp: str, titulos: dict[str, str]) -> str:
     return f"{nome} {tp}"
 
 
+def _dm(d: str) -> str:
+    return f"{d[8:]}/{d[5:7]}"
+
+
+def regras_datas(tp: str, r: dict) -> None:
+    """As datas da RSSSF pelas regras comuns (30/12/2026); o dia que estava fica só por dentro ("data_ordem": a ordem dos
+    jogos e os ids não mudam):
+    - D-228: o jogo da rodada de vários dias ("Round 7 [Jun 5,6]", 2010; "[Sep 16-20]", 2009) fica sem data, com "data
+      entre 5 e 6/06 (a página dá só o intervalo)"; D-245: com o mesmo jogo (par, mando e placar) no ogol num dia do
+      intervalo, fica o dia do ogol, com "...; dia do ogol)";
+    - D-246: o dia com "?" ("[Sep 5?]", 2009, 2012, 2014) fica, com "data incerta (a página: 05/09?)"; com o mesmo jogo
+      no ogol em outro dia, fica o dia do ogol, com a nota; sem data se o dia daria dois jogos no mesmo dia a um clube."""
+    og = [x for x in F.ogol(tp) if x["data"]]
+    mesmo = lambda j: [x for x in og if (x["mandante"], x["visitante"], x["gm"], x["gv"]) ==
+                       (j["mandante"], j["visitante"], j["gm"], j["gv"])]
+    n228 = n245 = n246 = 0
+    for j in r["jogos"]:
+        mk = j.get("marca_data") or {}
+        if j["fonte"] != "RSSSF" or "entre" not in mk:
+            continue
+        d1, d2 = mk["entre"]
+        j["data_ordem"] = j["data"]
+        dias = {x["data"] for x in mesmo(j) if d1 <= x["data"] <= d2}
+        nota = f"{int(d1[8:])} e {int(d2[8:])}/{d2[5:7]}" if d1[5:7] == d2[5:7] else f"{_dm(d1)} e {_dm(d2)}"
+        if len(dias) == 1:
+            j["data"] = dias.pop()
+            j["obs"].append(f"data entre {nota} (a página dá só o intervalo; dia do ogol)")
+            n245 += 1
+        else:
+            j["data"] = None
+            j["obs"].append(f"data entre {nota} (a página dá só o intervalo)")
+        n228 += 1
+    dia = Counter((c, j["data"]) for j in r["jogos"] if j["data"] for c in (j["mandante"], j["visitante"]))
+    for j in r["jogos"]:
+        mk = j.get("marca_data") or {}
+        if j["fonte"] != "RSSSF" or "incerto" not in mk or j["data"] != mk["incerto"]:
+            continue
+        d = j["data"]
+        j["data_ordem"] = d
+        cand = {x["data"] for x in mesmo(j) if abs((date.fromisoformat(x["data"]) - date.fromisoformat(d)).days) <= 15}
+        novo = cand.pop() if len(cand) == 1 else None
+        n246 += 1
+        if novo and novo != d and not any(dia[(c, novo)] for c in (j["mandante"], j["visitante"])):
+            for c in (j["mandante"], j["visitante"]):
+                dia[(c, d)] -= 1
+                dia[(c, novo)] += 1
+            j["data"] = novo
+            j["obs"].append(f"data incerta na página ({_dm(d)}?): fica o dia do ogol, {_dm(novo)}")
+        elif any(dia[(c, d)] > 1 for c in (j["mandante"], j["visitante"])):
+            j["data"] = None
+            j["obs"].append(f"sem data: o dia incerto da página ({_dm(d)}?) daria dois jogos no mesmo dia")
+        else:
+            j["obs"].append(f"data incerta (a página: {_dm(d)}?)")
+    if n228:
+        r["obs"].append(f"{n228} jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): "
+                        + ", ".join(t for t in (f"{n228 - n245} sem data" if n228 > n245 else "",
+                                                f"{n245} com o dia do ogol, dentro do intervalo (D-245)" if n245 else "") if t))
+    if n246:
+        r["obs"].append(f"{n246} jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota")
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     PACOTE.mkdir(parents=True, exist_ok=True)
@@ -657,6 +718,7 @@ def main() -> None:
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
         of, tp = r["of"], r["tp"]
+        regras_datas(tp, r)
         ini, fim = anos(tp)
         ed_l.append({"temporada": tp, "ano_inicio": ini, "ano_fim": fim, "nome_oficial": nome_oficial(tp, titulos),
                      "num_clubes": r["n"] or "", "pontos_vitoria": r["pv"] or "", "formato": r["formato"],
@@ -672,7 +734,8 @@ def main() -> None:
                          "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j["data"] or "", j.get("rodada") or 0))
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("data_ordem", j["data"]) or "",
+                                                  j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])

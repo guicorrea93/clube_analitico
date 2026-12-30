@@ -12,7 +12,10 @@ grupos de cada fase e os pontos acumulados de 2013 e 2014):
   jogo de ouro (Dordoy-Dinamo x Abdish-Ata);
 - 2013 e 2014: a primeira fase (8 clubes) e os grupos do título ("Super League") e do rebaixamento ("Relegation
   Playoff"), com os números da primeira fase somados nas tabelas ("teams retain record first stage").
-A classificação: a última fase primeiro, pela posição no grupo, e depois os eliminados nas fases de antes; os números
+A classificação (D-02, D-263): a última fase primeiro e depois os eliminados nas fases de antes; entre os eliminados na
+mesma fase, num grupo só, a ordem da tabela; os grupos do título e do rebaixamento de 2013 e 2014, um depois do outro;
+entre as zonas em paralelo, pelos pontos da fase (por jogo só quando as zonas têm tamanhos diferentes, D-247: 1998, 2003,
+2006), depois o saldo e os gols pró (a posição no grupo antes dos pontos, a opção C da D-247, foi recusada); os números
 somam as tabelas das fases (em 2013 e 2014, a tabela final do grupo, que já soma).
 
 Cada temporada tem em FASES as suas fases, na ordem: o nome, os grupos (nome, título do começo e título do fim, os dois
@@ -182,9 +185,25 @@ def edicao(of: dict, I) -> dict:
     return r
 
 
+def _ordem_eliminados(f: dict, bloco: list[tuple[str, dict, int]]) -> list[tuple[str, dict]]:
+    """Os clubes que pararam na fase f (D-02, D-263): num grupo só, a ordem da tabela; os grupos em sequência da fase
+    acumulada (o do título acima do do rebaixamento), um depois do outro, cada um na ordem da tabela; entre grupos em
+    paralelo (as zonas), pelos pontos da fase (por jogo, com o saldo e os gols pró por jogo, só quando os grupos têm
+    tamanhos diferentes, D-247), depois o saldo e os gols pró; no mesmo grupo e com os mesmos números, a ordem da tabela.
+    A posição no grupo antes dos pontos (opção C da D-247) foi recusada."""
+    seq = [g for g, *_ in f["grupos"]]
+    if f.get("acumulada") or len({g for g, _, _ in bloco}) <= 1:
+        return [(g, x) for g, x, _ in sorted(bloco, key=lambda b: (seq.index(b[0]) if b[0] in seq else 99, b[1]["pos"] or 99))]
+    por_jogo = len({n for _, _, n in bloco}) > 1
+    val = lambda x, v: v / (x["jogos"] or 1) if por_jogo else v
+    chave = lambda x: (-val(x, x["pontos"] or 0), -val(x, (x["gp"] or 0) - (x["gc"] or 0)), -val(x, x["gp"] or 0),
+                       x["pos"] or 99)
+    return [(g, x) for g, x, _ in sorted(bloco, key=lambda b: chave(b[1]))]
+
+
 def classificacao(tp: str, of: dict, tabs: list, r: dict, I) -> list[dict]:
-    """A última fase primeiro, pela posição no grupo (os grupos da mesma fase intercalados pela posição e pelos pontos);
-    os números somam as tabelas das fases (a fase acumulada já soma a de antes: fica só ela)."""
+    """A última fase primeiro e depois os eliminados nas fases de antes (_ordem_eliminados); os números somam as tabelas
+    das fases (a fase acumulada já soma a de antes: fica só ela)."""
     camp = of["campeao"]
     linha_de = defaultdict(list)
     for f, g, tab in tabs:
@@ -195,9 +214,8 @@ def classificacao(tp: str, of: dict, tabs: list, r: dict, I) -> list[dict]:
                 linha_de[x["clube"]].append((f, tab, x))
     ordem, notas = [], {}
     for f in reversed(FASES[tp]):
-        resto = [(g, x) for ff, g, tab in tabs if ff is f for x in tab if x["clube"] not in ordem]
-        resto.sort(key=lambda gx: (gx[1]["pos"] or 99, -(gx[1]["pontos"] or 0)))
-        for g, x in resto:
+        resto = [(g, x, len(tab)) for ff, g, tab in tabs if ff is f for x in tab if x["clube"] not in ordem]
+        for g, x in _ordem_eliminados(f, resto):
             ordem.append(x["clube"])
             notas[x["clube"]] = f"{f['fase'].lower()}{', ' + g.lower() if g else ''}"
     if camp and ordem and ordem[0] != camp:
@@ -226,7 +244,9 @@ def classificacao(tp: str, of: dict, tabs: list, r: dict, I) -> list[dict]:
                     "fonte": "RSSSF (" + ("a tabela final do grupo, que soma as duas fases" if any(f.get("acumulada") for f in FASES[tp])
                                           else "as fases somadas") + "; a ordem pela fase alcançada)",
                     "observacao": "; ".join(n for n in (notas.get(c, ""), *notas_clube(tp, c)) if n)})
-    r["obs"].append("classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; "
+    r["obs"].append("classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na "
+                    "mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os "
+                    "gols pró (num grupo só, a ordem da tabela); "
                     + ("os números são os da tabela final do grupo (com a primeira fase)" if any(f.get("acumulada") for f in FASES[tp])
                        else "os números somam as fases"))
     return clf

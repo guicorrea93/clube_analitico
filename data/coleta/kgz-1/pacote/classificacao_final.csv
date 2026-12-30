@@ -89,17 +89,17 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998,7,Shakhtyor Kyzyl-Kiya,36,20,4,12,79,34,64,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
 1998,8,FC Jalal-Abad,36,15,5,16,59,66,50,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
 1998,9,Zhashtyk-Ak-Altyn Kara-Suu,22,13,3,6,61,35,42,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
-1998,10,Kyrgyzaltyn,14,6,0,8,20,36,18,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
-1998,11,Energetik Kara-Kul,22,9,6,7,32,35,33,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
-1998,12,Dinamo Alamedin,14,4,2,8,19,24,14,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
-1998,13,FC Nookat,22,8,5,9,30,39,29,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
-1998,14,Orto-Nur Sokuluk,14,1,1,12,8,41,4,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+1998,10,Energetik Kara-Kul,22,9,6,7,32,35,33,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+1998,11,FC Nookat,22,8,5,9,30,39,29,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+1998,12,Kyrgyzaltyn,14,6,0,8,20,36,18,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+1998,13,Dinamo Alamedin,14,4,2,8,19,24,14,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+1998,14,Aldiyer Kurshab,22,6,3,13,33,45,21,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
 1998,15,SKA-Alay Osh,22,6,3,13,34,61,21,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
-1998,16,Dinamo Kant,14,0,2,12,3,39,2,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
-1998,17,Aldiyer Kurshab,22,6,3,13,33,45,21,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
-1998,18,Svetotekhnika Mailuu-Suu,22,4,3,15,30,69,15,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
-1998,19,Bazar-Korgon-Babur,22,4,1,17,21,65,13,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
-1998,20,Neftchi Kochkor-Ata,22,3,3,16,26,68,12,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+1998,16,Svetotekhnika Mailuu-Suu,22,4,3,15,30,69,15,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+1998,17,Bazar-Korgon-Babur,22,4,1,17,21,65,13,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+1998,18,Neftchi Kochkor-Ata,22,3,3,16,26,68,12,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+1998,19,Orto-Nur Sokuluk,14,1,1,12,8,41,4,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+1998,20,Dinamo Kant,14,0,2,12,3,39,2,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
 1999,1,Dinamo Bishkek,22,17,3,2,60,12,54,,campeao,RSSSF (com o campeão da lista em cima),
 1999,2,Alga Bishkek,22,14,6,2,60,14,48,,,RSSSF (com o campeão da lista em cima),"o Alga de hoje, o Alga (2010), se diz o mesmo clube do Alga Bishkek (fundado em 1947; Wikipédias en e ru), mas o clube foi dissolvido em 2006 e recriado em 2010 (""История футбольных клубов"": ""расформирован"", ""воссоздан""; Wikipédia ru: ""прекратил существование"", ""был возрождён""): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026)"
 1999,3,Zhashtyk-Ak-Altyn Kara-Suu,22,15,2,5,48,18,47,,,RSSSF (com o campeão da lista em cima),
@@ -151,15 +151,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003,7,Alay Osh,26,11,0,15,37,67,33,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
 2003,8,Ak-Bula Aravan,26,5,3,18,28,85,18,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
 2003,9,Issyk-Kul Karakol,20,10,2,8,39,40,32,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
-2003,10,Neftchi Kochkor-Ata,12,3,1,8,13,41,10,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
-2003,11,Kyrgyzaltyn,20,8,4,8,33,51,28,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
-2003,12,Kelechek Osh,12,2,2,8,18,37,8,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
-2003,13,Abdysh-Ata Kant,20,8,3,9,41,46,27,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
-2003,14,FC Uzgen,12,1,0,11,15,50,3,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
-2003,15,Orto-Nur Sokuluk,20,5,3,12,27,53,18,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
-2003,16,Olimpia-85 Bishkek,20,5,1,14,24,61,16,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
-2003,17,Dinamo Bishkek,20,4,3,13,21,50,15,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
-2003,18,FC Talas,20,2,1,17,17,79,7,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2003,10,Kyrgyzaltyn,20,8,4,8,33,51,28,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2003,11,Abdysh-Ata Kant,20,8,3,9,41,46,27,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2003,12,Orto-Nur Sokuluk,20,5,3,12,27,53,18,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2003,13,Neftchi Kochkor-Ata,12,3,1,8,13,41,10,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+2003,14,Olimpia-85 Bishkek,20,5,1,14,24,61,16,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2003,15,Dinamo Bishkek,20,4,3,13,21,50,15,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2003,16,Kelechek Osh,12,2,2,8,18,37,8,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
+2003,17,FC Talas,20,2,1,17,17,79,7,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2003,18,FC Uzgen,12,1,0,11,15,50,3,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
 2004,1,Dordoi Bishkek,36,32,2,2,126,17,98,,campeao,RSSSF (com o campeão da lista em cima),
 2004,2,Alga Bishkek,36,30,3,3,107,20,93,,,RSSSF (com o campeão da lista em cima),"o Alga de hoje, o Alga (2010), se diz o mesmo clube do Alga Bishkek (fundado em 1947; Wikipédias en e ru), mas o clube foi dissolvido em 2006 e recriado em 2010 (""История футбольных клубов"": ""расформирован"", ""воссоздан""; Wikipédia ru: ""прекратил существование"", ""был возрождён""): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026)"
 2004,3,Zhashtyk-Ak-Altyn Kara-Suu,36,25,2,9,84,38,77,,,RSSSF (com o campeão da lista em cima),
@@ -187,8 +187,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006,7,Shakhtyor Kyzyl-Kiya,10,6,0,4,32,23,18,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, grupo b"
 2006,8,Ak-Bura Osh,10,3,1,6,11,26,10,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, grupo b"
 2006,9,Dinamo Aravan,10,3,1,6,11,36,10,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, grupo b"
-2006,10,Kyrgyzstan U-17,16,1,0,15,13,63,3,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, grupo a"
-2006,11,FC Uzgen,10,2,0,8,14,48,6,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, grupo b"
+2006,10,FC Uzgen,10,2,0,8,14,48,6,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, grupo b"
+2006,11,Kyrgyzstan U-17,16,1,0,15,13,63,3,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, grupo a"
 2007,1,Dordoi Bishkek,32,24,4,4,73,19,76,,campeao,RSSSF (com o campeão da lista em cima),
 2007,2,Abdysh-Ata Kant,32,20,7,5,65,23,67,,,RSSSF (com o campeão da lista em cima),
 2007,3,Zhashtyk-Ak-Altyn Kara-Suu,32,16,7,9,58,39,55,,,RSSSF (com o campeão da lista em cima),

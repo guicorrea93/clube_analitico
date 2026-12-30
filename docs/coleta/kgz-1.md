@@ -118,7 +118,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - na primeira fase, as tabelas das zonas não contam os gols dos W.O. ("+:-"): esses jogos ficam sem placar, com o vencedor; na segunda fase contam 3-0; a segunda fase não leva os pontos da primeira.
 - na Zona B, a tabela de confrontos dá uma vitória a mais ao Alai Gulcha (o SKA-Alay) e uma a menos ao Dinamo Osh (1 gol de diferença para cada um): um dos dois jogos do par (Alai Gulcha 3-2 Dinamo Osh, Dinamo Osh 0-1 Alai Gulcha) deve ter o placar invertido, sem dizer qual; ficam os confrontos.
-- classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números somam as fases.
+- classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as fases.
 - Diferenças: tabela, Primeira fase (Zona B), SKA-Alay Osh: RSSSF {'jogos': 14, 'vitorias': 9, 'empates': 1, 'derrotas': 4, 'gols_pro': 17, 'gols_contra': 12}, jogos {'jogos': 14, 'vitorias': 10, 'empates': 1, 'derrotas': 3, 'gols_pro': 18, 'gols_contra': 11}; tabela, Primeira fase (Zona B), Dinamo-UVD Osh: RSSSF {'jogos': 14, 'vitorias': 8, 'empates': 3, 'derrotas': 3, 'gols_pro': 31, 'gols_contra': 14}, jogos {'jogos': 14, 'vitorias': 7, 'empates': 3, 'derrotas': 4, 'gols_pro': 30, 'gols_contra': 15}.
 
 ### 1996
@@ -142,7 +142,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - o Dordoy-Zhashtyk-SKIF desistiu na Zona Norte depois de 5 jogos, e os jogos dele foram anulados (RSSSF: "withdrew; all results annulled").
 - na Zona Sul, os jogos dão ao Energetik uma vitória a menos, ao Aldiyer uma a mais e ao Svetotekhnika um empate no lugar de uma vitória, com os mesmos gols: resultados de jogos dados que a página não diz; ficam os jogos.
-- classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números somam as fases.
+- classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as fases.
 - Diferenças: tabela, Primeira fase (Zona Sul), Energetik Kara-Kul: RSSSF {'jogos': 22, 'vitorias': 9, 'empates': 6, 'derrotas': 7, 'gols_pro': 32, 'gols_contra': 35}, jogos {'jogos': 22, 'vitorias': 8, 'empates': 6, 'derrotas': 8, 'gols_pro': 32, 'gols_contra': 35}; tabela, Primeira fase (Zona Sul), Aldiyer Kurshab: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 3, 'derrotas': 13, 'gols_pro': 33, 'gols_contra': 45}, jogos {'jogos': 22, 'vitorias': 7, 'empates': 3, 'derrotas': 12, 'gols_pro': 33, 'gols_contra': 45}; tabela, Primeira fase (Zona Sul), Svetotekhnika Mailuu-Suu: RSSSF {'jogos': 22, 'vitorias': 4, 'empates': 3, 'derrotas': 15, 'gols_pro': 30, 'gols_contra': 69}, jogos {'jogos': 22, 'vitorias': 3, 'empates': 4, 'derrotas': 15, 'gols_pro': 30, 'gols_contra': 69}.
 
 ### 1999
@@ -175,7 +175,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - o Doma Ata Jalal-Abad desistiu na 3ª rodada da Zona Sul e fica fora da tabela.
 - na Zona Sul, a tabela conta o Alay 0-0 Neftchi KPK como vitória do Alay por 3-0 (o Alay com 8 vitórias e 20-17, o Neftchi com 1 empate e 41 gols contra), provavelmente um jogo dado que a página não marca; na Zona Norte, 1 gol de diferença no Issyk-Kul (o Kol Tor), no Orto-Nur e no FC Talas (o Manas Ordo); ficam os jogos.
-- classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números somam as fases.
+- classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as fases.
 - Diferenças: tabela, Primeira fase (Zona Norte), Issyk-Kul Karakol: RSSSF {'jogos': 20, 'vitorias': 10, 'empates': 2, 'derrotas': 8, 'gols_pro': 39, 'gols_contra': 40}, jogos {'jogos': 20, 'vitorias': 10, 'empates': 2, 'derrotas': 8, 'gols_pro': 39, 'gols_contra': 41}; tabela, Primeira fase (Zona Norte), Orto-Nur Sokuluk: RSSSF {'jogos': 20, 'vitorias': 5, 'empates': 3, 'derrotas': 12, 'gols_pro': 27, 'gols_contra': 53}, jogos {'jogos': 20, 'vitorias': 5, 'empates': 3, 'derrotas': 12, 'gols_pro': 27, 'gols_contra': 52}; tabela, Primeira fase (Zona Norte), FC Talas: RSSSF {'jogos': 20, 'vitorias': 2, 'empates': 1, 'derrotas': 17, 'gols_pro': 17, 'gols_contra': 79}, jogos {'jogos': 20, 'vitorias': 2, 'empates': 1, 'derrotas': 17, 'gols_pro': 16, 'gols_contra': 78}; tabela, Primeira fase (Zona Sul), Alay Osh: RSSSF {'jogos': 12, 'vitorias': 8, 'empates': 0, 'derrotas': 4, 'gols_pro': 20, 'gols_contra': 20}, jogos {'jogos': 12, 'vitorias': 7, 'empates': 1, 'derrotas': 4, 'gols_pro': 17, 'gols_contra': 20}; tabela, Primeira fase (Zona Sul), Neftchi Kochkor-Ata: RSSSF {'jogos': 12, 'vitorias': 3, 'empates': 1, 'derrotas': 8, 'gols_pro': 13, 'gols_contra': 41}, jogos {'jogos': 12, 'vitorias': 3, 'empates': 2, 'derrotas': 7, 'gols_pro': 13, 'gols_contra': 38}.
 
 ### 2004
@@ -195,7 +195,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: primeira fase (2 grupos), fase final, com desempate do título.
 - Jogos: RSSSF.
 - o Shakhtyor Kyzyl-Kiya desistiu antes da fase final; o título foi decidido no jogo de ouro (Dordoy-Dinamo 1-0 Abdish-Ata), depois do empate em 24 pontos.
-- classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números somam as fases.
+- classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as fases.
 - Artilheiro: Vyacheslav Pryanishnikov (Abdysh-Ata Kant), 24.
 
 ### 2007
@@ -216,7 +216,9 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: fase regular, grupo do título, com desempate do título.
 - Jogos: RSSSF.
 - o título foi decidido no jogo de ouro entre o Dordoy-Dinamo e o Abdish-Ata, empatados em 11 pontos no grupo do título.
-- classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números somam as fases.
+- classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as fases.
+- 6 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 6 sem data.
+- 5 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
 
 ### 2010
 
@@ -225,6 +227,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - o Alay desistiu (fica fora da tabela), e o 3º turno previsto foi cancelado (RSSSF).
 - o ogol troca os placares dos dois jogos entre o Abdysh-Ata e o Alga (5-0 em casa e 0-3 fora; a RSSSF dá 3-0 e 0-5, que fecham a tabela); a tabela da Wikipédia dá 43 gols pró ao Dordoy, e a da RSSSF 49 (que fecha).
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- 4 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 4 com o dia do ogol, dentro do intervalo (D-245).
 - ogol: 46 placares iguais, 2 diferentes.
 - Diferenças: 2010-09-12 Abdysh-Ata Kant 3-0 Alga (2010) (ogol 5-0); 2010-09-05 Alga (2010) 0-5 Abdysh-Ata Kant (ogol 0-3); tabela RSSSF x Wikipédia, Dordoi Bishkek: 20 13-3-4 49-18 x 20 13-3-4 43-18.
 
@@ -247,6 +250,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Ala-Too (2012) x Alga (2010) (2012-10-12): mando do ogol (a RSSSF repete o mando do outro jogo do par).
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - Kyrgyzaltyn x Abdysh-Ata Kant: data do ogol (2012-09-16; a RSSSF dá 2012-10-30).
+- 7 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
 - ogol: 91 placares iguais, 2 diferentes.
 - Diferenças: 2012-09-17 Dinamo Bishkek 2-1 Alga (2010) (ogol 6-0); 2012-09-19 Abdysh-Ata Kant 6-0 FC-95 (ogol 1-2).
 
@@ -255,13 +259,14 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: primeira fase, segunda fase (2 grupos) com os pontos da primeira.
 - Jogos: RSSSF.
 - o FC-95 e o FC-96, seleções de base, passaram a se chamar Issyk-Kol e Manas em 13 de maio.
-- classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números são os da tabela final do grupo (com a primeira fase).
+- classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números são os da tabela final do grupo (com a primeira fase).
 
 ### 2014
 
 - Formato: primeira fase, segunda fase (2 grupos) com os pontos da primeira.
 - Jogos: RSSSF.
-- classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números são os da tabela final do grupo (com a primeira fase).
+- classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números são os da tabela final do grupo (com a primeira fase).
+- 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
 
 ### 2015
 

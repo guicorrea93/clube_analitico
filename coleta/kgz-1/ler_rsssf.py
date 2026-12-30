@@ -119,6 +119,36 @@ def _data(s: str, tp: str) -> str | None:
     return datetime.date(ano_escrito or (ini if ini == fim or mes >= 8 else fim), mes, dia).isoformat()
 
 
+_MES = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
+_MX = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?"
+_FAIXA = re.compile(rf"(?i)^{_MX}\s+\d{{1,2}}(?:\s*(?:,|-|&|/)\s*(?:{_MX}\s+)?\d{{1,2}})+\s*\??$")
+_INCERTO = re.compile(rf"(?i)^{_MX}\s+\d{{1,2}}\s*\?$")
+
+
+def marca_data(s: str, tp: str) -> dict:
+    """A marca da data do 1º colchete de s (só o colchete inteiro de data): {"entre": (1º dia, último dia)} no intervalo
+    da rodada ("[Jun 5,6]", "[Sep 16-20]"; D-228), {"incerto": dia} no dia com "?" ("[Sep 5?]"; D-246); {} nos outros."""
+    m = re.search(r"\[([^\]]*)\]", s or "")
+    if not m:
+        return {}
+    c = m.group(1).strip()
+    ini, fim = anos(tp)
+    iso = lambda mes, dia: datetime.date(ini if ini == fim or mes >= 8 else fim, mes, dia).isoformat()
+    if _FAIXA.match(c):
+        ps = re.findall(r"(?i)(?:([a-z]{3})[a-z]*\.?\s+)?(\d{1,2})", c)
+        m1 = _MES[ps[0][0].lower()]
+        m2 = next((_MES[a.lower()] for a, _ in reversed(ps) if a), m1)
+        try:
+            d1, d2 = iso(m1, int(ps[0][1])), iso(m2, int(ps[-1][1]))
+        except ValueError:
+            return {}
+        return {"entre": (d1, d2)} if d2 > d1 else {}
+    if _INCERTO.match(c):
+        md = mes_dia("[" + c + "]")
+        return {"incerto": iso(md[0], md[1])} if md else {}
+    return {}
+
+
 def _apostrofo(s: str) -> str:
     """O formato de 1997 e 1998 ("Irgeshev'40/'45/'60", "Bekir'89pen", "Teplyakov'57own") no formato comum
     ("Irgeshev 40, 45, 60", "Bekir 89 pen", "Teplyakov 57 og")."""
@@ -263,6 +293,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
     linhas = texto(tp).split("\n") if trecho is None else trecho
     tabelas, jogos, cruzadas = [], [], []
     secao, data, fora, viu_liga, bloco = "", None, False, False, ""
+    marca: dict = {}   # a marca da data corrente (marca_data: o intervalo da rodada, D-228; o dia com "?", D-246)
     i = 0
     while i < len(linhas):
         linha = linhas[i]
@@ -314,6 +345,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                 if d is None:
                     raise SystemExit(f"jogo dado sem placar: {s!r} ({tp}; explicacoes.CONSERTA_TEXTO)")
                 jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": _data(txt, tp) or data,
+                              "marca_data": marca_data(txt, tp) if _data(txt, tp) else marca,
                               "mandante": a.group(1).strip(), "visitante": a.group(2).strip(), "obs": txt.strip(" []"),
                               "linha": s, "autores": "", "gm": d["gm"], "gv": d["gv"], "awd": True, "campo": None,
                               "vencedor": d["vencedor"]})
@@ -323,6 +355,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
         if sp:
             tipo, nota = sp.group(2), (sp.group(4) or "").strip(" []")
             j = {"secao": secao, "bloco": bloco, "fora": fora, "data": _data(nota, tp) or data,
+                 "marca_data": marca_data(nota, tp) if _data(nota, tp) else marca,
                  "mandante": sp.group(1).strip(), "visitante": sp.group(3).strip(), "obs": nota, "linha": s,
                  "autores": "", "campo": None, "marca": tipo}
             if tipo == "-/-":   # "Neftchi  -/- Shoro  [Awarded 0-3 both]" (2004): a derrota dada aos dois
@@ -348,6 +381,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
             else:
                 mand, vis, gm, gv, resto = j.group(1), j.group(4), int(j.group(2)), int(j.group(3)), j.group(5)
             d = _data(resto, tp) or data
+            mk = marca_data(resto, tp) if _data(resto, tp) else marca
             aut, obs = "", resto.strip()
             r0 = resto.strip()
             if r0.startswith("[") and not _data(r0, tp) and not NOTA.match(r0):
@@ -383,14 +417,14 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
             dado = re.search(r"(?i)awarded (\d+)\s*-\s*(\d+)", obs)
             if dado and (int(dado.group(1)), int(dado.group(2))) != (gm, gv):
                 campo, gm, gv = (gm, gv), int(dado.group(1)), int(dado.group(2))
-            jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": d, "mandante": mand.strip(),
+            jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": d, "marca_data": mk, "mandante": mand.strip(),
                           "visitante": vis.strip(), "obs": obs, "linha": s, "autores": aut,
                           "gm": gm, "gv": gv, "awd": awd, "campo": campo, "vencedor": None})
             viu_liga = viu_liga or not fora
             continue
         d = _data(s, tp)
         if d:
-            data = d
+            data, marca = d, marca_data(s, tp)
             cab = re.sub(r"\[[^\]]*\]", "", s).strip()
             if cab and not cab.startswith("["):
                 secao = cab
@@ -398,7 +432,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                     fora = True
             continue
         if SEM_DATA.match(s):
-            data = None
+            data, marca = None, marca_data(s, tp)   # "[Sep 16-20]" (2009): sem a data, com o intervalo
             continue
         if s.startswith("["):
             continue
@@ -408,7 +442,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
             secao = s
             if re.match(r"(?i)^(round|week|matchday|semi|quarter|final\b|first leg|second leg|playoff|postponed|"
                         r"moved|rescheduled)", s):
-                data = None
+                data, marca = None, {}
             if not re.match(r"(?i)^(round|week|first legs?|second legs?|final table|tables?|halfway|table at|"
                             r"postponed|moved|rescheduled|known scores|standings)", s):
                 bloco = s

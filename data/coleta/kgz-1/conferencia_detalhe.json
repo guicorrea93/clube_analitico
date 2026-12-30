@@ -57,7 +57,7 @@
 "obs": [
 "na primeira fase, as tabelas das zonas não contam os gols dos W.O. (\"+:-\"): esses jogos ficam sem placar, com o vencedor; na segunda fase contam 3-0; a segunda fase não leva os pontos da primeira",
 "na Zona B, a tabela de confrontos dá uma vitória a mais ao Alai Gulcha (o SKA-Alay) e uma a menos ao Dinamo Osh (1 gol de diferença para cada um): um dos dois jogos do par (Alai Gulcha 3-2 Dinamo Osh, Dinamo Osh 0-1 Alai Gulcha) deve ter o placar invertido, sem dizer qual; ficam os confrontos",
-"classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números somam as fases"
+"classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as fases"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -101,7 +101,7 @@
 "obs": [
 "o Dordoy-Zhashtyk-SKIF desistiu na Zona Norte depois de 5 jogos, e os jogos dele foram anulados (RSSSF: \"withdrew; all results annulled\")",
 "na Zona Sul, os jogos dão ao Energetik uma vitória a menos, ao Aldiyer uma a mais e ao Svetotekhnika um empate no lugar de uma vitória, com os mesmos gols: resultados de jogos dados que a página não diz; ficam os jogos",
-"classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números somam as fases"
+"classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as fases"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -159,7 +159,7 @@
 "obs": [
 "o Doma Ata Jalal-Abad desistiu na 3ª rodada da Zona Sul e fica fora da tabela",
 "na Zona Sul, a tabela conta o Alay 0-0 Neftchi KPK como vitória do Alay por 3-0 (o Alay com 8 vitórias e 20-17, o Neftchi com 1 empate e 41 gols contra), provavelmente um jogo dado que a página não marca; na Zona Norte, 1 gol de diferença no Issyk-Kul (o Kol Tor), no Orto-Nur e no FC Talas (o Manas Ordo); ficam os jogos",
-"classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números somam as fases"
+"classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as fases"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -190,7 +190,7 @@
 "difs": [],
 "obs": [
 "o Shakhtyor Kyzyl-Kiya desistiu antes da fase final; o título foi decidido no jogo de ouro (Dordoy-Dinamo 1-0 Abdish-Ata), depois do empate em 24 pontos",
-"classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números somam as fases"
+"classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as fases"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -221,7 +221,9 @@
 "difs": [],
 "obs": [
 "o título foi decidido no jogo de ouro entre o Dordoy-Dinamo e o Abdish-Ata, empatados em 11 pontos no grupo do título",
-"classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números somam as fases"
+"classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as fases",
+"6 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 6 sem data",
+"5 jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -237,7 +239,8 @@
 "obs": [
 "o Alay desistiu (fica fora da tabela), e o 3º turno previsto foi cancelado (RSSSF)",
 "o ogol troca os placares dos dois jogos entre o Abdysh-Ata e o Alga (5-0 em casa e 0-3 fora; a RSSSF dá 3-0 e 0-5, que fecham a tabela); a tabela da Wikipédia dá 43 gols pró ao Dordoy, e a da RSSSF 49 (que fecha)",
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"4 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 4 com o dia do ogol, dentro do intervalo (D-245)"
 ],
 "conf": {
 "ogol": [
@@ -286,7 +289,8 @@
 "FC-95 x Dordoi Bishkek (2012-09-04): mando do ogol (a RSSSF repete o mando do outro jogo do par)",
 "Ala-Too (2012) x Alga (2010) (2012-10-12): mando do ogol (a RSSSF repete o mando do outro jogo do par)",
 "jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
-"Kyrgyzaltyn x Abdysh-Ata Kant: data do ogol (2012-09-16; a RSSSF dá 2012-10-30)"
+"Kyrgyzaltyn x Abdysh-Ata Kant: data do ogol (2012-09-16; a RSSSF dá 2012-10-30)",
+"7 jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota"
 ],
 "conf": {
 "ogol": [
@@ -302,7 +306,7 @@
 "difs": [],
 "obs": [
 "o FC-95 e o FC-96, seleções de base, passaram a se chamar Issyk-Kol e Manas em 13 de maio",
-"classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números são os da tabela final do grupo (com a primeira fase)"
+"classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números são os da tabela final do grupo (com a primeira fase)"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -312,7 +316,8 @@
 "temporada": "2014",
 "difs": [],
 "obs": [
-"classificação: a última fase primeiro (pela posição no grupo), depois os eliminados nas fases de antes; os números são os da tabela final do grupo (com a primeira fase)"
+"classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números são os da tabela final do grupo (com a primeira fase)",
+"1 jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",

@@ -96,6 +96,7 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
                            rodada=int(rod.group(1)) if rod else None, autores=autores, obs_fonte=j["obs"],
                            secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False), campo=j.get("campo"),
                            perna=j.get("perna"), fase="Desempate do título" if desempate else "Liga",
+                           marca_data=j.get("marca_data") or {},
                            pm=int(pen.group(1)) if pen else None, pv=int(pen.group(2)) if pen else None,
                            prorrogacao=bool(pen) or bool(re.search(r"(?i)\baet\b", j["obs"]))))
     for j in saida:   # a rodada com a data repetida de outra (explicacoes.SEM_DATA_RODADA): sem a data
