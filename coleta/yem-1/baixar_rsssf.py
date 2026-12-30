@@ -22,7 +22,7 @@ from baixar import pegar  # noqa: E402
 RAIZ = AQUI.parent.parent
 PASTA = RAIZ / "data" / "coleta" / "yem-1" / "rsssf"
 BASE = "https://www.rsssf.org/tablesy/"
-EXTRA: list[str] = []   # páginas que a lista não liga (preenchido depois de ver as temporadas)
+EXTRA: list[str] = ["yementops.html"]   # páginas que a lista não liga (a lista de artilheiros, ligada só das temporadas; D-75)
 
 
 def texto(b: bytes) -> str:

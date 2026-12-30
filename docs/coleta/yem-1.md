@@ -63,9 +63,12 @@ excluído sai da tabela. Jogos: a RSSSF; o ogol só confere. O mando é o da lis
 em casa nos dois jogos do par, fica a lista, com a nota (não há matriz de resultados). Correções com prova em
 `coleta/yem-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases,
 a final, o 3º lugar, os semifinalistas e depois cada fase (os números somam as tabelas das fases de grupos). Pontos por
-vitória tirados da tabela (2 até 1993/94, 3 depois). Rebaixado: o marcado na tabela (e os da repescagem de 1999/2000 e
-2021). Artilheiro: o publicado pela RSSSF (1991/92 a 1996/97 e 1999/2000) ou pela lista de campeões da Wikipédia (até
-2011/12).
+vitória tirados da tabela (2 até 1993/94, 3 depois). Rebaixado: o marcado na tabela, os que perderam a repescagem
+(1999/2000, 2005, 2007 e 2021) e, em 1990/91, os 4 últimos de cada grupo, que jogaram a 2ª divisão de 1991/92 ("bottom-4
+of each group played 2nd level 1991/92", como a D-113). Artilheiro (D-75, duas fontes que se conferem): o da lista de
+campeões da Wikipédia conferido com a lista de artilheiros da RSSSF (yementops, 1991/92 a 2002/03), com a página da
+temporada (2003/04; 2005 pela soma dos autores dos gols) ou com o national-football-teams.com (2006); 1990/91 e 2007 a
+2011/12 sem artilheiro (só a Wikipédia, ou as fontes não se conferem).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol.
@@ -111,7 +114,7 @@ da RSSSF contra os do ogol.
 - Jogos: RSSSF.
 - primeira liga do Iêmen unificado: 16 clubes do Norte e 16 do Sul em 4 grupos de 8 (4 de cada lado em cada grupo; jogados de 01/11/1990 a 15/03/1991; a RSSSF só tem as tabelas), os campeões dos grupos nas semifinais, a disputa do 3º lugar e a final em ida e volta; os 4 primeiros de cada grupo formaram a 1ª divisão de 1991/92.
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
-- Artilheiro: Munif Shaif (Al-Minaa de Áden), 16.
+- artilheiro fora (D-75: só a lista de campeões da Wikipédia o dá; a RSSSF não tem a lista dessa temporada; a yementops começa em 1991/92).
 
 ### 1991/92
 
@@ -219,7 +222,7 @@ da RSSSF contra os do ogol.
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: RSSSF.
-- o 10º e o 11º (Al-Wahda de Sanaa e Al-Yarmuk Al-Rawda) jogaram a repescagem ("Relegation Playoff"), que fica de fora.
+- o 10º e o 11º (Al-Wahda de Sanaa e Al-Yarmuk Al-Rawda) jogaram a repescagem ("Relegation Playoff", 19/08/2005: Al-Yarmuk Al-Rawda 3-1 Al-Wahda de Sanaa), que fica de fora; o Al-Wahda de Sanaa caiu.
 - 1 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista).
 - a Wikipédia chama a temporada de 2004–05.
 - correção na página da RSSSF: 17ª rodada: "Shabab H" é o Al-Sha'ab Hadramaut ("Sha'ab H" nas outras rodadas); com o "Shabab", o Shabab Al-Jeel ficaria com 27 jogos e o Al-Sha'ab Hadramaut com 25, e com o Al-Sha'ab Hadramaut as duas linhas da tabela da RSSSF fecham (26 jogos cada).
@@ -240,55 +243,55 @@ da RSSSF contra os do ogol.
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: RSSSF.
-- o 10º e o 11º (Al-Tilal e Al-Wahda de Sanaa) jogaram a repescagem ("Relegation Playoff"), que fica de fora.
+- o 10º e o 11º (Al-Tilal e Al-Wahda de Sanaa) jogaram a repescagem ("Relegation Playoff", 04/08/2007: 1-1 e 1-3 nos pênaltis para o Al-Wahda de Sanaa), que fica de fora; o Al-Tilal caiu ("NB: Al-Tilal relegated").
 - a tabela da Wikipédia difere em 1 gol em 4 linhas: fica a da RSSSF, que fecha com os jogos.
 - a Wikipédia chama a temporada de 2006–07.
+- artilheiro fora (D-75: só a lista de campeões da Wikipédia o dá; a RSSSF não tem a lista dessa temporada; procurado em 30/12/2026 no national-football-teams.com, que não dá gols ao Al-Hilal de Hodeida de 2007).
 - tabela da Wikipédia: 10 linhas iguais à tabela da RSSSF, 4 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Al-Sha'ab Hadramaut: 26 11-4-11 27-27 x 26 11-4-11 27-28; tabela RSSSF x Wikipédia, Al-Tilal: 26 8-10-8 30-23 x 26 8-10-8 29-23; tabela RSSSF x Wikipédia, Al-Ittihad de Ibb: 26 8-9-9 27-28 x 26 8-9-9 27-27; tabela RSSSF x Wikipédia, Al-Shabab de Al-Bayda: 26 5-7-14 27-45 x 26 5-7-14 28-45.
-- Artilheiro: Berhanu Kaseem (Al-Hilal de Hodeida), 15.
 
 ### 2007/08
 
 - Formato: pontos corridos, 14 clubes, com desempate do 2º lugar.
 - Jogos: RSSSF.
+- artilheiro fora (D-75: só a lista de campeões da Wikipédia o dá; a RSSSF não tem a lista dessa temporada; o national-football-teams.com dá 15 gols ao Ali Al-Nono em 2007/08, e não 11: as fontes não se conferem).
 - tabela da Wikipédia: 14 linhas iguais à tabela da RSSSF, 0 diferentes.
-- Artilheiro: Ali Al-Nono (Al-Ahli de Sanaa), 11.
 
 ### 2008/09
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: RSSSF.
+- artilheiro fora (D-75: só a lista de campeões da Wikipédia o dá; a RSSSF não tem a lista dessa temporada; o national-football-teams.com do Al-Ahli de Sanaa de 2008/09 não tem o Lomi Antita).
 - tabela da Wikipédia: 14 linhas iguais à tabela da RSSSF, 0 diferentes.
-- Artilheiro: Lomi Antita (Al-Ahli de Sanaa), 13.
 
 ### 2009/10
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: RSSSF.
 - 1 par(es) com o mesmo mandante nos dois jogos na lista da RSSSF (o mando fica o da lista).
+- artilheiro fora (D-75: só a lista de campeões da Wikipédia o dá; a RSSSF não tem a lista dessa temporada; o national-football-teams.com do Al-Saqr de 2009/10 não tem gols).
 - tabela da Wikipédia: 14 linhas iguais à tabela da RSSSF, 0 diferentes.
-- Artilheiro: Mboyo Iyomi (Al-Saqr), 15.
 
 ### 2010/11
 
 - Formato: pontos corridos, 11 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
-- o Al-Rasheed de Taiz, o Al-Saqr e o Hassan Abyan foram excluídos ("excluded") e saem da tabela; a RSSSF só tem a tabela final, sem os jogos.
+- o Al-Rasheed de Taiz, o Al-Saqr e o Hassan Abyan foram excluídos ("excluded") e saem da tabela (não jogaram a 1ª divisão de 2011/12: o Al-Saqr e o Al-Rasheed de Taiz voltaram a subir da 2ª divisão no fim dela, "Promoted" na RSSSF yemen2012); a RSSSF só tem a tabela final, sem os jogos.
 - a tabela da Wikipédia difere em 1 gol em 2 linhas (o Al-Ahli de Sanaa e o Al-Sha'ab de Ibb): fica a da RSSSF (sem jogos para decidir).
 - fora da tabela: Al-Rasheed de Taiz (RSSSF: "excluded"; os jogos dele foram anulados).
 - fora da tabela: Al-Saqr (RSSSF: "excluded"; os jogos dele foram anulados).
 - fora da tabela: Hassan Abyan (RSSSF: "excluded"; os jogos dele foram anulados).
+- artilheiro fora (D-75: só a lista de campeões da Wikipédia o dá; a RSSSF não tem a lista dessa temporada, com 14 gols ao Tesfaye Tafese; a tabela "Top scorers by season" do mesmo artigo e o national-football-teams.com dão 15: as fontes não se conferem).
 - tabela da Wikipédia: 9 linhas iguais à tabela da RSSSF, 2 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Al-Ahli de Sanaa: 20 9-4-7 27-17 x 20 9-4-7 26-17; tabela RSSSF x Wikipédia, Al-Sha'ab de Ibb: 20 6-6-8 15-23 x 20 6-6-8 15-22.
-- Artilheiro: Tesfaye Tafese (Al-Tilal), 14.
 
 ### 2011/12
 
 - Formato: pontos corridos, 14 clubes (sem jogos: só a tabela final), com desempate do título.
 - Jogos: RSSSF.
 - a RSSSF só tem a tabela final e o desempate do título entre o Al-Sha'ab de Ibb e o Al-Ittihad de Ibb (48 pontos), em 25/07/2012: 3-2 para o Al-Sha'ab; não houve liga em 2012 (a seguinte é a de 2013).
+- artilheiro fora (D-75: só a lista de campeões da Wikipédia o dá; a RSSSF não tem a lista dessa temporada; o national-football-teams.com do Al-Urooba de 2011/12 não tem gols).
 - tabela da Wikipédia: 14 linhas iguais à tabela da RSSSF, 0 diferentes.
-- Artilheiro: Shaaban Naggar (Al-Urooba de Zabid), 14.
 
 ### 2013
 

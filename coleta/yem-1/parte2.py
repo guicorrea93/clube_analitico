@@ -80,8 +80,21 @@ FASES: dict[str, list[dict]] = {
 # a ordem final inteira, quando ela não segue as fases (nenhuma)
 ORDEM_FINAL: dict = {}
 # rebaixados que a tabela não marca
-REBAIXADOS: dict = {"1999/00": {"Al-Sharara", "Shamsan"},   # "Al-Sharara and Shamsan relegated" (depois da repescagem)
-                    "2021": {"Shabab Al-Jeel"}}   # "Shabab al-Jeel relegated" (perdeu a repescagem nos pênaltis)
+# temporada -> {clube: a prova}
+_U4 = ("entre os 4 últimos do grupo, jogou a 2ª divisão de 1991/92 (RSSSF yemen91: \"top-4 of each group played first "
+       "level 1991/92; bottom-4 of each group played 2nd level 1991/92\"; rebaixado como na D-113)")
+REBAIXADOS: dict = {
+    "1990/91": {c: _U4 for c in ("Al-Taliya de Taiz", "Al-Khanfar", "Al-Ahli de Ghayl Ba Wazir", "Al-Najma de Dhamar",
+                                 "Al-Ahli de Taiz", "Al-Mukalla", "Al-Saqr", "Al-Taliya de Lahij",
+                                 "Al-Ahli de Hodeida", "Shabab Al-Jeel", "Al-Jeel Al-Saeid", "Al-Shabab de Hodeida",
+                                 "Al-Ittihad de Ibb", "Al-Majd de Sanaa", "Al-Sharara", "Al-Siham")},
+    "1999/00": {"Al-Sharara": "perdeu a repescagem (\"Sharara 0-3 Sha'ab S\"; \"Al-Sharara and Shamsan relegated\", "
+                              "RSSSF yemen00)",
+                "Shamsan": "perdeu a repescagem (\"Hassan 2-1 Shamsan\"; \"Al-Sharara and Shamsan relegated\", RSSSF "
+                           "yemen00)"},
+    "2021": {"Shabab Al-Jeel": "perdeu a repescagem nos pênaltis (\"Shabab al-Jeel 2-2 Sha'ab Ibb [3-4 pen]\"; "
+                               "\"NB: Shabab al-Jeel relegated\", RSSSF yemen2022)"},
+}
 # temporadas com a segunda fase de pontos acumulados pelo mecanismo do Kuwait (nenhuma: 1995/96 usa "clf")
 ACUMULADAS: dict[str, list[dict]] = {}
 # o título do grupo, na coluna 0 ("Group 1 (North)", "Group 3a (Central; ...)", "Northern Group")
@@ -540,7 +553,8 @@ def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: di
                     "fonte": "RSSSF (a tabela acumulada das duas fases)" if c in acum_de else
                     "RSSSF (fases somadas; a ordem pela final e pela fase alcançada)" if tp not in ORDEM_FINAL else
                     "RSSSF (fases somadas; a ordem pelas fases, ORDEM_FINAL)",
-                    "observacao": notas.get(c, "")})
+                    "observacao": "; ".join(x for x in (notas.get(c, ""), "rebaixado: " + REBAIXADOS[tp][c]
+                                                         if c in REBAIXADOS.get(tp, {}) else "") if x)})
     fases_mm = {j["fase"] for j in jogos}
     if FI in fases_mm:
         txt = "campeão e vice pela final, " + ("3º e 4º pela disputa do 3º lugar, " if TL in fases_mm else "") + \

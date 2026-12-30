@@ -12,6 +12,12 @@
   "temporada#assunto" para uma segunda nota).
 - WIKI_CORRIGE: casas da matriz de resultados da Wikipédia com o clube trocado (o Iêmen não tem matriz: vazio).
 - ARTILHEIRO_RSSSF: o artilheiro publicado na página da RSSSF de cada temporada.
+- ARTILHEIRO_CONFERE / ARTILHEIRO_FORA (30/12/2026, D-75: artilheiro só com duas fontes que se conferem): o artilheiro
+  da lista de campeões da Wikipédia entra só quando outra fonte dá o mesmo jogador com os mesmos gols (temporada ->
+  a segunda fonte); nas outras temporadas fica de fora, com o motivo na observação da edição.
+- NOME_JOGADOR: duas grafias do mesmo jogador nos autores da RSSSF (2002/03, 2003/04 e 2005): chave (clube, nome na
+  RSSSF) -> nome único. Só no mesmo clube, nas mesmas páginas, onde só a transliteração do nome árabe muda (o "y" ou
+  "i" final, a consoante dobrada, "Omar"/"Umar", "Nassir"/"Nasir", a inicial do meio).
 """
 from __future__ import annotations
 
@@ -44,6 +50,74 @@ AWD_SEM_GOLS: set = set()
 SEM_DATA_RODADA: dict = {}
 VICE: dict = {}
 ARTILHEIRO_RSSSF: dict = {}
+_TOPS = "RSSSF (yementops: lista de artilheiros, atualizada em 16/12/2003"
+ARTILHEIRO_CONFERE: dict = {
+    "1991/92": _TOPS + ", \"Sharaf Mahfud, Tilal, 30\")",
+    "1993/94": _TOPS + ", \"Muhammad Al-Azazy, Zohra Sanaa, 19\")",
+    "1994/95": _TOPS + ", \"Jiab Bashafaay, Hassan, 25\")",
+    "1996/97": _TOPS + ", \"Jameel Maktry, Shamsan, 21\")",
+    "1997/98": _TOPS + ", \"Adel Al-Salimi, Ahly Sanaa, 20\")",
+    "1998/99": _TOPS + ", \"Fathi Jabir, Tilal, 22\")",
+    "1999/00": _TOPS + ", \"Adel Al-Salimi, Ahly Sanaa, 17\"; e yemen00: \"Topscorer: Adel al-Salimi (al-Ahli Sana) 17 "
+                       "goals\")",
+    "2000/01": _TOPS + ", \"Ali Al-Nuno, Ahly Sanaa, 24\")",
+    "2002": _TOPS + ", \"2001/02 Adel Al-Salimy, Ahly Sanaa, 18\": a temporada de janeiro a junho de 2002)",
+    "2002/03": _TOPS + ", \"Fikri Al-Habishi, Shaab Ibb, 13\"; e yemen03: \"Topscorers: Fikri al-Habishi (Sha'ab I) "
+                       "13\")",
+    "2003/04": "RSSSF (yemen04: \"Topscorers: 15 Yourdanus (Saqr)\")",
+    "2005": "RSSSF (yemen05: a soma dos autores dos gols da página dá 16 ao \"Yourdanus\" do Al-Saqr, o maior; 457 dos "
+            "490 gols com autor)",
+    "2006": "national-football-teams.com (Al-Sha'ab Ibb 2006, Division 1: Fekri Al-Hubaishi, 26 gols; "
+            "https://www.national-football-teams.com/club/2979/2006/Al_Sha_Ab_Ibb.html)",
+}
+_SO_WIKI = "artilheiro fora (D-75: só a lista de campeões da Wikipédia o dá; a RSSSF não tem a lista dessa temporada"
+ARTILHEIRO_FORA: dict = {
+    "1990/91": _SO_WIKI + "; a yementops começa em 1991/92)",
+    "2007": _SO_WIKI + "; procurado em 30/12/2026 no national-football-teams.com, que não dá gols ao Al-Hilal de "
+                       "Hodeida de 2007)",
+    "2007/08": _SO_WIKI + "; o national-football-teams.com dá 15 gols ao Ali Al-Nono em 2007/08, e não 11: as fontes não "
+                          "se conferem)",
+    "2008/09": _SO_WIKI + "; o national-football-teams.com do Al-Ahli de Sanaa de 2008/09 não tem o Lomi Antita)",
+    "2009/10": _SO_WIKI + "; o national-football-teams.com do Al-Saqr de 2009/10 não tem gols)",
+    "2010/11": _SO_WIKI + ", com 14 gols ao Tesfaye Tafese; a tabela \"Top scorers by season\" do mesmo artigo e o "
+                          "national-football-teams.com dão 15: as fontes não se conferem)",
+    "2011/12": _SO_WIKI + "; o national-football-teams.com do Al-Urooba de 2011/12 não tem gols)",
+}
+NOME_JOGADOR: dict = {   # (clube, nome nos autores da RSSSF) -> nome único (a grafia mais usada nas páginas)
+    ("22 May", "Assad al-Zubair"): "Asaad al-Zubair",
+    ("22 May", "Dail al-Shamiri"): "Dayl al-Shamiri",
+    ("22 May", "Muhammad al-Azazy"): "Muhammad al-Azazi",
+    ("Al-Ahli de Sanaa", "Adil al-Salimy"): "Adil al-Salimi",
+    ("Al-Ahli de Sanaa", "Ali al-Nono"): "Ali al-Nuno",
+    ("Al-Ahli de Sanaa", "Ibrahim Hassan"): "Ibrahim Hasan",
+    ("Al-Ahli de Sanaa", "Zaid al-Najar"): "Zaid al-Najjar",
+    ("Al-Hilal de Hodeida", "Yasir Basahi"): "Yassir Basahi",
+    ("Al-Ittihad de Ibb", "Taha M. al-Mahmoudi"): "Taha al-Mahmoudi",
+    ("Al-Ittihad de Ibb", "Omar al-Aisos"): "Omar al-Aisus",
+    ("Al-Saqr", "Yordanos"): "Yourdanus",
+    ("Al-Sha'ab Hadramaut", "Khalid bin Brik"): "Khalid Bin Brik",
+    ("Al-Sha'ab Hadramaut", "Salih bin Rabia'a"): "Salih Bin Rabia",
+    ("Al-Sha'ab de Ibb", "Yasir al-Badaani"): "Yasir al-Badani",
+    ("Al-Sha'ab de Sanaa", "Abdo al-Idrisi"): "Abdu al-Idrisi",
+    ("Al-Sha'ab de Sanaa", "Omar al-Sadik"): "Umar Sadik",
+    ("Al-Shabab de Al-Bayda", "Abdul al-Ghani al-Ghurabi"): "Abdul Ghani al-Ghurabi",
+    ("Al-Shabab de Al-Bayda", "Muhammad al-Izzy"): "Muhammad al-Izzi",
+    ("Al-Shula", "Mazin Abdul Raqeeb"): "Mazin Abdul Raqib",
+    ("Al-Tilal", "Ambo"): "Ambu",
+    ("Al-Tilal", "Fathi al-Jabir"): "Fathi al-Jabbir",
+    ("Al-Wahda de Sanaa", "Ibrahim Arasi"): "Ibrahim al-Arasi",
+    ("Al-Wahda de Sanaa", "Muhsin Abdul Raqib"): "Muhsin Abdul Raqeeb",
+    ("Al-Wahda de Sanaa", "Nassir Ghazi"): "Nasir Ghazi",
+    ("Al-Wahda de Sanaa", "Waleed Swaid"): "Walid Swaid",
+    ("Al-Yarmuk Al-Rawda", "Abdul Razak Muhammad"): "Abdul Razzak Muhammad",
+    ("Al-Yarmuk Al-Rawda", "Abdul Razak al-Ushbi"): "Abdul Razzak al-Ushbi",
+    ("Al-Yarmuk Al-Rawda", "Muhamad al-Ansi"): "Muhammad al-Ansi",
+    ("Hassan Abyan", "Majid Husain"): "Majid Hussain",
+    ("Hassan Abyan", "Wasim al-Ka'ar"): "Wasim al-Kaar",
+    ("Hassan Abyan", "Waseem al-Kaar"): "Wasim al-Kaar",
+    ("Shabab Al-Jeel", "Muhammad al-Tahos"): "Muhammad al-Tahus",
+    ("Shabab Al-Jeel", "Muhamad al-Tahus"): "Muhammad al-Tahus",
+}
 WIKI_CORRIGE: dict = {}
 TABELA_RSSSF: dict = {
     "2002/03": "a tabela da RSSSF do Al-Ahli de Sanaa (7-8-7, 22-20) e do Al-Ahli de Hodeida (5-9-8, 22-29) fecha com os "

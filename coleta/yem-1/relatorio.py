@@ -81,9 +81,12 @@ excluído sai da tabela. Jogos: a RSSSF; o ogol só confere. O mando é o da lis
 em casa nos dois jogos do par, fica a lista, com a nota (não há matriz de resultados). Correções com prova em
 `coleta/yem-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases,
 a final, o 3º lugar, os semifinalistas e depois cada fase (os números somam as tabelas das fases de grupos). Pontos por
-vitória tirados da tabela (2 até 1993/94, 3 depois). Rebaixado: o marcado na tabela (e os da repescagem de 1999/2000 e
-2021). Artilheiro: o publicado pela RSSSF (1991/92 a 1996/97 e 1999/2000) ou pela lista de campeões da Wikipédia (até
-2011/12).
+vitória tirados da tabela (2 até 1993/94, 3 depois). Rebaixado: o marcado na tabela, os que perderam a repescagem
+(1999/2000, 2005, 2007 e 2021) e, em 1990/91, os 4 últimos de cada grupo, que jogaram a 2ª divisão de 1991/92 ("bottom-4
+of each group played 2nd level 1991/92", como a D-113). Artilheiro (D-75, duas fontes que se conferem): o da lista de
+campeões da Wikipédia conferido com a lista de artilheiros da RSSSF (yementops, 1991/92 a 2002/03), com a página da
+temporada (2003/04; 2005 pela soma dos autores dos gols) ou com o national-football-teams.com (2006); 1990/91 e 2007 a
+2011/12 sem artilheiro (só a Wikipédia, ou as fontes não se conferem).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol.

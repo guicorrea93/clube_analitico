@@ -34,8 +34,8 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_yem import CLUBES, clube  # noqa: E402
-from explicacoes import (ARTILHEIRO_RSSSF, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, TABELA_RSSSF, VICE,  # noqa: E402
-                         WIKI_CORRIGE)
+from explicacoes import (ARTILHEIRO_CONFERE, ARTILHEIRO_FORA, ARTILHEIRO_RSSSF, AWD, AWD_SEM_GOLS,  # noqa: E402
+                         CONSERTA_TEXTO, JOGO_CORRIGE, NOME_JOGADOR, TABELA_RSSSF, VICE, WIKI_CORRIGE)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -47,6 +47,15 @@ ORDEM_FASE = {"Liga": 0, "Desempate do 2º lugar": 1, "Desempate do título": 2,
 PONTOS_VITORIA: dict[str, int] = {}
 # as temporadas em fases pela RSSSF (parte2.py)
 PARTE_2 = {"1990/91", "1999/00", "2019/20", "2021", "2023/24"}
+# rebaixados que a tabela não marca (a repescagem, "Relegation Playoff", fora do pacote): temporada -> {clube: a prova}
+REBAIXADOS: dict = {
+    "2005": {"Al-Wahda de Sanaa": "perdeu a repescagem (\"Relegation Playoff [Aug 19]: Yarmuk 3-1 Wahda S\", RSSSF yemen05) "
+                                  "e jogou a 2ª divisão de 2006 (subiu como 1º do grupo A: \"Al-Wahda (Sanaa) ... "
+                                  "Promoted\", RSSSF yemen06)"},
+    "2007": {"Al-Tilal": "perdeu a repescagem nos pênaltis (\"Tilal 1-1 Wahda S [aet, 1-3 pen]\"; \"NB: Al-Tilal "
+                         "relegated\", RSSSF yemen07) e jogou a 2ª divisão de 2007/08 (subiu como 1º do grupo B: "
+                         "\"Al-Tilal (Aden) ... Promoted\", RSSSF yemen08)"},
+}
 PARTE_2_PENDENTE: set = set()
 SEM_WIKI: set = set()
 SO_PONTOS: dict = {}
@@ -77,13 +86,15 @@ TEXTO_TEMPORADA = {
     "2000/01": "a RSSSF tem as rodadas 1 a 15 (com jogos adiados, \"ppd\") e jogos soltos das rodadas 16 a 18 e 24: 119 dos "
                "240 jogos; o Al-Wahda de Sanaa perdeu 4 pontos (\"[-4]\" na tabela)",
     "2002": "a RSSSF tem todas as rodadas, mas 15 jogos vêm sem o resultado (\"-\")",
-    "2005": "o 10º e o 11º (Al-Wahda de Sanaa e Al-Yarmuk Al-Rawda) jogaram a repescagem (\"Relegation Playoff\"), que fica "
-            "de fora",
+    "2005": "o 10º e o 11º (Al-Wahda de Sanaa e Al-Yarmuk Al-Rawda) jogaram a repescagem (\"Relegation Playoff\", "
+            "19/08/2005: Al-Yarmuk Al-Rawda 3-1 Al-Wahda de Sanaa), que fica de fora; o Al-Wahda de Sanaa caiu",
     "2006": "os 4 jogos da 1ª rodada em que um dos clubes não compareceu (\"dns\") foram dados (3-0 ou 0-3); o Al-Taawun "
             "x Shabab Al-Jeel tinha sido dado como 1-3 (\"earlier reported 1-3\")",
-    "2007": "o 10º e o 11º (Al-Tilal e Al-Wahda de Sanaa) jogaram a repescagem (\"Relegation Playoff\"), que fica de fora",
-    "2010/11": "o Al-Rasheed de Taiz, o Al-Saqr e o Hassan Abyan foram excluídos (\"excluded\") e saem da tabela; a RSSSF "
-               "só tem a tabela final, sem os jogos",
+    "2007": "o 10º e o 11º (Al-Tilal e Al-Wahda de Sanaa) jogaram a repescagem (\"Relegation Playoff\", 04/08/2007: 1-1 "
+            "e 1-3 nos pênaltis para o Al-Wahda de Sanaa), que fica de fora; o Al-Tilal caiu (\"NB: Al-Tilal relegated\")",
+    "2010/11": "o Al-Rasheed de Taiz, o Al-Saqr e o Hassan Abyan foram excluídos (\"excluded\") e saem da tabela (não "
+               "jogaram a 1ª divisão de 2011/12: o Al-Saqr e o Al-Rasheed de Taiz voltaram a subir da 2ª divisão no fim "
+               "dela, \"Promoted\" na RSSSF yemen2012); a RSSSF só tem a tabela final, sem os jogos",
     "2011/12": "a RSSSF só tem a tabela final e o desempate do título entre o Al-Sha'ab de Ibb e o Al-Ittihad de Ibb (48 "
                "pontos), em 25/07/2012: 3-2 para o Al-Sha'ab; não houve liga em 2012 (a seguinte é a de 2013)",
     "2013": "primeira temporada de ano civil depois da 2011/12",
@@ -614,6 +625,8 @@ def autores(j: dict) -> tuple[list[dict], str]:
         return [], j["autores"].strip("[] ")
     gols = [{"clube": lados[i], "jogador": re.sub(r"\s+", " ", nome).strip(" .,'"), "minuto": mi, "acrescimo": None,
              "tipo": tipo, "fonte": "RSSSF"} for i, lado in enumerate(a) for nome, mi, tipo in lado]
+    for g in gols:   # duas grafias do mesmo jogador (explicacoes.NOME_JOGADOR)
+        g["jogador"] = NOME_JOGADOR.get((g["clube"], g["jogador"]), g["jogador"])
     if len(gols) != j["gm"] + j["gv"] or sum(1 for g in gols if g["clube"] == j["mandante"]) != j["gm"]:
         return [], j["autores"].strip("[] ")
     for g in gols:
@@ -646,7 +659,9 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             ajuste = x["pontos"] - (pv * x["v"] + PE(pv) * x["e"])
             r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela ({r['fonte_tabela']}; punição ou bônus)")
         nota = x.get("obs_bruta") or x.get("obs") or ""
-        caiu = re.search(r"(?i)relegat|demot", nota) and not re.search(r"(?i)playoff", nota)
+        caiu = (re.search(r"(?i)relegat|demot", nota) and not re.search(r"(?i)playoff", nota)) or x["clube"] in REBAIXADOS.get(tp, {})
+        if x["clube"] in REBAIXADOS.get(tp, {}):
+            obs_linha[x["clube"]] = "rebaixado: " + REBAIXADOS[tp][x["clube"]]
         if tp in PARTICIPANTES or (tp in ORDEM and x.get("pos") is None):
             obs_linha[x["clube"]] = "participante, posição não conhecida (a RSSSF só tem a lista dos outros clubes)"
         elif tp in ORDEM and sum(1 for y in ordem if y.get("pos") == x["pos"]) > 1:
@@ -733,6 +748,10 @@ def main() -> None:
                                 f"{r['clf'][pos_k]['clube']} ({pos_k + 1}º)")
         if r["of"].get("vice_motivo"):
             r["obs"].append("vice: " + r["of"]["vice_motivo"])
+        if of_.get("artilheiro_wiki"):   # D-75: o artilheiro da Wikipédia só entra conferido por outra fonte
+            assert (r["tp"] in ARTILHEIRO_CONFERE) != (r["tp"] in ARTILHEIRO_FORA), r["tp"]
+            if r["tp"] in ARTILHEIRO_FORA:
+                r["obs"].append(ARTILHEIRO_FORA[r["tp"]])
         r["obs"] += [f"correção na página da RSSSF: {motivo}" for (t, _), (_, _, motivo) in CONSERTA_TEXTO.items()
                      if t == r["tp"]]
         for (t, m, v), (m2, v2, motivo) in WIKI_CORRIGE.items():   # a casa da matriz da Wikipédia com o clube trocado
@@ -806,23 +825,12 @@ def main() -> None:
                 usados.add(cl_)
                 ar_l.append({"temporada": tp, "jogador": jog, "clube": cl_, "gols": n_,
                              "fonte": f"RSSSF ({F.ler_rsssf.ARQUIVO[tp][:-5]}: Topscorer)"})
-        elif of.get("artilheiro_wiki"):   # a lista de campeões da Wikipédia (artilheiro, clube e gols)
+        elif of.get("artilheiro_wiki") and tp in ARTILHEIRO_CONFERE:   # a lista de campeões da Wikipédia, conferida (D-75)
             jog, cl_, n_ = of["artilheiro_wiki"]
             usados.add(cl_)
             ar_l.append({"temporada": tp, "jogador": jog, "clube": cl_, "gols": n_,
-                         "fonte": "Wikipédia (lista de campeões do artigo \"Yemeni League\")"})
-        elif gols_ed and autores_ed >= 0.95 * gols_ed:
-            por = defaultdict(Counter)
-            for j in jogos:
-                for g in j["gols"]:
-                    if g["tipo"] != "contra":
-                        por[g["jogador"]][g["clube"]] += 1
-            if por:
-                topo = max(sum(c.values()) for c in por.values())
-                for p_, c in por.items():
-                    if sum(c.values()) == topo:
-                        ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                         "fonte": f"Wikipédia (lista de campeões do artigo \"Yemeni League\") e {ARTILHEIRO_CONFERE[tp]}"})
+        # a soma dos gols com autor de uma fonte só não dá o artilheiro (D-75: duas fontes que se conferem)
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",
