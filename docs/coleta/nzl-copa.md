@@ -4,10 +4,10 @@ Gerado por `python coleta/nzl-copa/importar.py`. Pacote em `data/coleta/nzl-copa
 
 ## Resumo
 
-- 98 edições (1923 a 2026, sem 1937, 1941, 1942, 1943, 1944, 2020); 8360 jogos, 36706 gols, 4934 com autor.
+- 98 edições (1923 a 2026, sem 1937, 1941, 1942, 1943, 1944, 2020); 8360 jogos, 36707 gols, 4934 com autor.
   - parte 1 (1923-1964): 37 edições, 577 jogos, 2808 gols, 1763 com autor;
   - parte 2 (1965-1997): 33 edições, 4190 jogos, 17551 gols, 153 com autor;
-  - parte 3 (1998-2026): 28 edições, 3593 jogos, 16347 gols, 3018 com autor;
+  - parte 3 (1998-2026): 28 edições, 3593 jogos, 16348 gols, 3018 com autor;
 - Escopo aprovado pelo Guilherme em 16/12/2026 (docstring de `coleta/nzl-copa/edicoes.py`): de 1923 a 2026, todas as fases que as fontes têm, em três partes (1923-1964, 1965-1997, 1998-2026); 1952 com dois campeões (D-162); escanteios e cara ou coroa = empate com quem passou na observação; jogos repetidos separados.
 - Clubes: o critério da nzl-1 (troca de nome = um clube; fusão = outro); os que estão na nzl-1 com o nome de lá; o link da Wikipédia não decide (docstring de `coleta/nzl-copa/clubes_copa.py`).
 
@@ -121,6 +121,7 @@ Partes 2 e 3 (1965-2026): cada jogo do Ultimate NZ Soccer foi casado com o da RS
 - 1989, 3ª fase: Waihopai 2-2 Roslyn-Wakari (placar 2-2 da Wikipédia; o Ultimate NZ Soccer dá 1-1)
 - 1992, 3ª fase: Christchurch Rangers 5-2 Halswell United (placar 5-2 da Wikipédia; o Ultimate NZ Soccer dá 5-3)
 - 1998, 3ª fase: Auckland University 7-1 Manurewa (placar 7-1 do Ultimate NZ Soccer e da RSSSF; a Wikipédia dá 7-0)
+- 1999, 2ª fase: Marist Palmerston North 1-3 Gisborne Thistle (placar 1-3 da RSSSF; o Ultimate NZ Soccer dá 1-2)
 - 1999, 2ª fase: Waihopai 5-0 Green Island (placar 5-0 da RSSSF; o Ultimate NZ Soccer dá 5-4)
 - 1999, 3ª fase: Eastern Suburbs 1-1 West Harbour (placar 1-1 do Ultimate NZ Soccer e da Wikipédia; a RSSSF dá 3-2)
 - 1999, semifinal: Dunedin Technical 2-1 Napier City Rovers (placar 2-1 da RSSSF e da Wikipédia; o Ultimate NZ Soccer dá 2-0)
@@ -162,7 +163,7 @@ Partes 2 e 3 (1965-2026): cada jogo do Ultimate NZ Soccer foi casado com o da RS
 - 2026, 2ª fase: Ferrymead Bays 2-1 Western AFC (placar 2-1 da Wikipédia; o Ultimate NZ Soccer dá 3-0)
 - 2026, 3ª fase: Tawa 1-4 Stop Out (placar 1-4 da Wikipédia; o Ultimate NZ Soccer dá 1-3)
 
-Nomes da RSSSF e da Wikipédia que não casaram com nenhum jogo do Ultimate NZ Soccer (149; em geral seleções provinciais e outros torneios da página, patrocinadores e abreviações): esses jogos só ficam sem a segunda fonte.
+Nomes da RSSSF e da Wikipédia que não casaram com nenhum jogo do Ultimate NZ Soccer (142; em geral seleções provinciais e outros torneios da página, patrocinadores e abreviações): esses jogos só ficam sem a segunda fonte.
 
 
 ## Edição a edição
@@ -240,7 +241,7 @@ Nomes da RSSSF e da Wikipédia que não casaram com nenhum jogo do Ultimate NZ S
 | 1996 | 126 | 584 | 4 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Waitakere City | Mount Wellington | final e semifinais iguais nas fontes |
 | 1997 | 133 | 628 | 19 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Central United | Napier City Rovers | final e semifinais iguais nas fontes |
 | 1998 | 129 | 583 | 5 | Fase preliminar, 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Central United | Dunedin Technical | final e semifinais iguais nas fontes |
-| 1999 | 131 | 687 | 11 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Dunedin Technical | Waitakere City | final e semifinais iguais nas fontes |
+| 1999 | 131 | 688 | 11 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Dunedin Technical | Waitakere City | final e semifinais iguais nas fontes |
 | 2000 | 127 | 571 | 59 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Napier City Rovers | Central United | final e semifinais iguais nas fontes |
 | 2001 | 135 | 574 | 54 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Mount Wellington | Central United | final e semifinais iguais nas fontes |
 | 2002 | 135 | 528 | 20 | 1ª fase, 2ª fase, 3ª fase, 4ª fase, 5ª fase, Quartas de final, Semifinal, Final | Napier City Rovers | Tauranga City | final e semifinais iguais nas fontes |

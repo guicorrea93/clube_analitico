@@ -484,7 +484,7 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    as 8 expressões que procuram a nota do intervalo aceitam essa parte; os 8 ler.py das ligas não apagam mais o "?";
    saiu a troca de texto da van-2 ("[Mar 2,3?]" -> "[Mar 2 or 3]"). `ftf_jogos.GRAFIAS`: "M.Nui Teata" = Maire Nui
    Teata. Carga OK nas 11.
-59. **Parecer de 30/12 e busca de fontes dos 4 abertos (ordem do Guilherme, 30/12).** No GitHub (HASH59).
+59. **Parecer de 30/12 e busca de fontes dos 4 abertos (ordem do Guilherme, 30/12).** No GitHub (e3b124fb).
    D-246 no leitor comum (`nota_incerta()`, `NOTA_INCERTA`): "data incerta (a página: 18/05?)" no lugar de "data
    aproximada (RSSSF)" (135 jogos); `asa-1`/`tga-1` ler e importar, fij-2, fij-copa, ncl-copa, ncl-2, nzl-copa
    (`ler_moderno`), ncl-1 (CORRIGE "nota"). nzl-2 `datas_rsssf`: "nthn"/"nth" e a abreviação única antes da semelhança
@@ -494,6 +494,11 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    Harbour (NZ Herald) e 2000-0072 Marist Palmerston North (RSSSF). FIJC-002: RSSSF confirmada (Fiji Village, fijilive,
    Fiji FA); semifinal de 2011 Labasa 1-0 Lautoka (CORRIGE; o "bt" com placar troca a nota). Fontes úteis para todos:
    seção "Parecer de 30/12 e busca de fontes" do pedidos-oceania, item 3 (Papers Past só no navegador). Carga OK nas 19.
+60. **Parecer de 30/12, 2º (RC5-471 a 473; ordem do Guilherme, 30/12).** No GitHub (HASH60). nzl-copa `clubes_copa.REGRAS`:
+   "Motoroa", "Olympic Wellington", "Palm Nth Marist" (RC5-471: 3 jogos de 2000 com a data, e o Marist Palmerston North
+   casado com a RSSSF em 1999, 2003 e 2005). fij-copa CORRIGE: chave nova "nota_data" (troca a nota do intervalo); 2001
+   semifinal em 28/05 pela Fiji Times (D-245) e a final "depois de 28/05" (RC5-472); 2004, 3 notas com o placar do site da
+   Fiji FA (RC5-473). Carga OK nas 2.
 
 ### Decisões do Guilherme (23/11)
 

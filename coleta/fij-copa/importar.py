@@ -50,6 +50,19 @@ CORRIGE: dict[tuple, dict] = {
     (2005, "Nadi", "awd", "Nasinu"): {"gm": 1, "gv": 0, "vencedor": "Nadi",
                                       "obs": "vitória dada ao Nadi: o jogo foi abandonado com 1-0, depois de uma briga e da saída "
                                              "do Nasinu; vale o 1-0 (é o que a tabela da RSSSF conta)"},
+    # 2001 (revisão de 30/12/2026, RC5-472): a Fiji Times de 29/05/2001 ("Published in The Fiji Times on Tuesday, May 29,
+    # 2001": "Nadroga sent defending champions Lautoka out of the Fiji Bitter FACT tournament at Lawaqa Park yesterday ...
+    # just a game away") dá a semifinal em 28/05 (D-245) e a final depois dela
+    (2001, "Lautoka", "0-1", "Nadroga"): {"data": "2001-05-28",
+                                          "nota_data": "data entre 24 e 28/05 (a página dá só o intervalo; dia da Fiji Times)"},
+    (2001, "Nadroga", "1-1", "Labasa"): {"nota_data": "data depois de 28/05 (a página dá \"May 24-28\"; a semifinal Nadroga "
+                                                      "1-0 Lautoka foi em 28/05, e no dia seguinte a Fiji Times diz que o Nadroga "
+                                                      "estava \"just a game away\")"},
+    # 2004 (RC5-473): o placar da RSSSF fica; o do site da Fiji FA (fijifootball.com/show/FijiFACT/2004/Fact2004.html, no
+    # Internet Archive) vai para a nota (D-42, D-55, D-205)
+    (2004, "Navua", "2-0", "Labasa"): {"obs": "o site da Fiji FA dá Navua 0-2 Labasa"},
+    (2004, "Lautoka", "2-2", "Rewa"): {"obs": "o site da Fiji FA dá Lautoka 1-1 Rewa"},
+    (2004, "Nadi", "1-1", "Nasinu"): {"obs": "o site da Fiji FA dá Nadi 2-2 Nasinu"},
     # a semifinal que a RSSSF dá só "bt": 1-0 pela Fiji Village (archive.fijivillage.com/article.php?id=171102, 13/06/2011:
     # "Labasa defeated host Lautoka 1-0 a few minutes ago in the second semifinal"; busca de 30/12/2026, FIJC-002)
     (2011, "Labasa", "bt", "Lautoka"): {"especial": "", "gm": 1, "gv": 0,
@@ -142,6 +155,8 @@ def resolver(j: L.Jogo) -> bool:
                 setattr(j, k, c[k])
         if "vencedor" in c:
             j.vencedor = L.clube(c["vencedor"], j.ano)
+        if c.get("nota_data"):   # a nota da data no lugar da do intervalo (D-245; RC5-472)
+            j.obs = [c["nota_data"] if o.startswith("data entre") else o for o in j.obs]
         if c.get("obs"):
             j.obs = [c["obs"]] if j.especial in ("emp", "awd") or j.res in ("lt", "bt") else j.obs + [c["obs"]]
     elif resto:

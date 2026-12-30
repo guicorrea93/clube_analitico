@@ -2210,3 +2210,31 @@ que servir às outras coletas; e o parecer da revisão de 30/12 (D-246 nos "data
    no navegador; FIJC-002 2000 e 2002 sem fonte.
 8. **Ids corrigidos (para a revisão reconferir):** D-246 (135), RC5-451, RC5-452, NZL2-009, NZLC-005 (1999 e 2000),
    FIJC-002 (confirmado; e a semifinal de 2011), NZL1-004 (os autores da final de 1994).
+
+## Parecer de 30/12, 2º: RC5-471 a 473 — 30/12/2026
+
+Ordem do Guilherme (30/12): o parecer da revisão sobre e3b124fb (RC5-471, RC5-472, RC5-473).
+
+1. **O que foi feito:**
+   - **RC5-471 (nzl-copa 2000):** a nzl-copa lê as grafias da RSSSF nz00 que o casamento não pegava: "Motoroa" (Moturoa),
+     "Olympic Wellington" (Wellington Olympic) e "Palm Nth Marist"/"Palm.North Marist" (Marist Palmerston North). Os 3 jogos
+     de 2000 ganham a data da RSSSF (Moturoa 5-0 Red Sox Riverside e Marist Palmerston North 0-2 Wairarapa United em 29/04;
+     Wellington Olympic 2-0 Wanganui East Athletic em 30/04). Do mesmo jeito, o Marist Palmerston North casa com a RSSSF em
+     1999, 2003 e 2005: 2003 (02/06) e 2005 (11/06) ganham a data, 2005 (21-22/05) a nota do intervalo, e todos o grupo
+     "Central"; 1999 Marist Palmerston North x Gisborne Thistle passa a 1-3, o placar da RSSSF ("Palm.North Marist 1-3
+     Gisborne Thistle"), com o 1-2 do Ultimate NZ Soccer na nota, pela regra que a nzl-copa já usa (o Gisborne Thistle
+     passa nos dois). Os ids de 2000 se renumeram pela ordem nova (grupo e data).
+   - **RC5-472 (fij-copa 2001):** a semifinal Lautoka 0-1 Nadroga fica em 28/05/2001 com "data entre 24 e 28/05 (a página
+     dá só o intervalo; dia da Fiji Times)" (D-245: Fiji Times de 29/05/2001, "Nadroga sent defending champions Lautoka out
+     of the Fiji Bitter FACT tournament at Lawaqa Park yesterday"). A final fica sem data, com "data depois de 28/05 (a
+     página dá "May 24-28"; a semifinal Nadroga 1-0 Lautoka foi em 28/05, e no dia seguinte a Fiji Times diz que o Nadroga
+     estava "just a game away")". A outra semifinal segue com o intervalo.
+   - **RC5-473 (fij-copa 2004):** o placar da RSSSF fica e o do site da Fiji FA vai para a nota (D-42, D-55, D-205):
+     Navua 2-0 Labasa ("o site da Fiji FA dá Navua 0-2 Labasa"), Lautoka 2-2 Rewa (1-1), Nadi 1-1 Nasinu (2-2). Conferido de
+     novo no Internet Archive (fijifootball.com/show/FijiFACT/2004/Fact2004.html).
+2. **Ligas que mudaram:** nzl-copa, fij-copa.
+3. **Testes de carga:** OK nos dois testes nas 2 (avisos de mata-mata da nzl-copa: 41, os de antes).
+4. **Nada muda campeão, vice ou 3º.** Número de jogos igual. Na nzl-copa 1999, +1 gol (o 1-3 da RSSSF).
+5. **Ainda não feito:** NZL1-004 (a data de 1994) e NZLC-005 (1964, 1972, 1989) pedem o The Press no Papers Past (só no
+   navegador).
+6. **Ids corrigidos (para a revisão reconferir):** RC5-471, RC5-472, RC5-473.

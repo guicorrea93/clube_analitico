@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 518 (514 com placar); **gols:** 1175; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 14; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 246 linhas.
-- **No banco:** sim; **último commit do pacote:** 7eba611be.
+- **No banco:** sim; **último commit do pacote:** e3b124fb2.
 - **Observação da competição:** A copa nacional de Fiji (Fiji FA Cup Tournament, ou FF Cup), desde 1991, entre os distritos da 1ª divisão: um torneio de poucos dias numa sede só, com dois grupos, semifinais e final. Não houve em 2021 (covid); em 1997 o título foi dividido entre Ba e Labasa.
 
 ## 2. Edições, fontes e regras
@@ -253,7 +253,8 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/fij-copa.md`):
 
-- FIJC-002 (baixa) C datas (semifinal e final no mesmo dia) — 2000; 2002-2012: É o que a RSSSF escreve ("Semifinals [Jun 14]" / "Final [Jun 14]" em fiji04; o mesmo em fiji00, 02 a 12); nenhuma fonte independente confirmou (FBC, Fiji Times e Fiji Sun dão os placares, mas não achei as datas; fiji03 d
+- RC5-472 (baixa) C datas (semifinal com dia de fonte independente; final fora do intervalo) — 2001: Fiji Times, 'Work takes Stallions home', 'Published in The Fiji Times on Tuesday, May 29, 2001': a semifinal Nadroga 1-0 Lautoka (gol de William Work, 42') foi 'yesterday' (segunda, 28/05/2001) em Lawaqa Park, e o Nadrog
+- RC5-473 (baixa) C jogos (placar diferente entre duas fontes sem a divergência escrita) — 2004: A coleta diz que o site da Fiji FA (fijifootball.com no Internet Archive) dá Navua 0-2 Labasa, Lautoka 1-1 Rewa e Nadi 2-2 Nasinu (pedidos-oceania 30/12); sem 3ª fonte (a busca da revisão achou só a RSSSF; a Fiji Times d
 
 ## 10. Arquivos e comandos
 

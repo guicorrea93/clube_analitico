@@ -172,7 +172,10 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(wellington )?marist( old boys)?( wellington)?$|^marist wellington$", "Wellington Marist"),
     (r"^metro( college)?$", "Metro FC"),
     (r"^mosgiel( afc)?$", "Mosgiel"),
-    (r"^moturoa( afc)?$", "Moturoa"),
+    (r"^mot[ou]roa( afc)?$", "Moturoa"),   # "Motoroa" (RSSSF nz00; revisão de 30/12/2026, RC5-471)
+    # grafias da RSSSF nz00 que o casamento não pegava (RC5-471)
+    (r"^olympic wellington$", "Wellington Olympic"),
+    (r"^(palm|palmerston) (nth|north) marist$|^pn marist$", "Marist Palmerston North"),
     (r"^(mt|mount) roskill$", "Mount Roskill"),
     (r"^(mt|mount) wellington$", "Mount Wellington"),
     (r"^(mt|mount) albert grammar old boys$", "Mount Albert Grammar Old Boys"),
