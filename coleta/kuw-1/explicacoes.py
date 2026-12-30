@@ -34,8 +34,8 @@ CONSERTA_TEXTO: dict = {
                      "Al-Shabab    awd Al-Tadamon          [awarded 3-0; abandoned at 2-1 and awarded to Al-Shabab, "
                      "presumably by 3-0]",
                      "Silver 4 (5º ao 8º lugar), volta da semifinal: o jogo abandonado com 2-1 e dado ao Al-Shabab vem "
-                     "como \"abd\" (abandonado) e ficava fora; entra como jogo dado, com o 3-0 que a RSSSF presume "
-                     "(\"presumably by 3-0\")"),
+                     "como \"abd\" (abandonado) e ficava fora; entra como jogo dado (o 3-0 do texto só serve à leitura: o "
+                     "jogo fica sem placar, AWD_SEM_PLACAR, KUW1-013)"),
     ("1991/92", 1): ("Final [Kazma FC Stadium, Mar 12]", "Final [Mar 12]",
                      "o estádio antes da data no título da final (o leitor só lê a data no começo do colchete)"),
 }
@@ -65,4 +65,91 @@ TABELA_RSSSF: dict = {
                "ficam os jogos e a tabela publicada",
     "2014/15": "a tabela do artigo da Wikipédia tem outros números em 13 dos 14 clubes (sem fonte); a da RSSSF fecha com os "
                "jogos dela",
+}
+
+# ---- 2º parecer da revisão (30/12/2026, docs/revisao/kuw-1.md) ----
+# KUW1-002 (alta): o vice de 2017/18 depois da punição da FIFA ao Al-Salmiya
+_FIFA_2018 = ("a FIFA tirou 3 pontos do Al-Salmiya na liga 2017/18 em 23/06/2018, por dívida com o técnico (kora.com, "
+              "23/06/2018, cópia do Web Archive: \"قرر الاتحاد الدولي لكرة القدم فيفا خصم ثلاث نقاط من نادي السالمية\"; o "
+              "porta-voz da federação: o Al-Salmiya cai para 3º, trocando de lugar com o Al-Qadsia; a Wikipédia ar 2017-18 "
+              "dá a mesma ordem e \"خسر نادي السالمية 3 نقاط بقرار من الفيفا في 24 يونيو 2018 ليصبح رصيده 30 نقطة\"); a "
+              "tabela da RSSSF (kuw2018) é a de antes da punição")
+VICE["2017/18"] = ("Al-Qadsia de Kuwait City", "Al-Qadsia, pela punição ao Al-Salmiya: " + _FIFA_2018)
+# punições depois da tabela da fonte: temporada -> {clube: (pontos, motivo)}
+PUNICAO: dict = {"2017/18": {"Al-Salmiya": (-3, _FIFA_2018)}}
+# KUW1-013: jogo dado sem placar (D-59): (temporada, mandante, visitante) -> (vencedor, placar de campo, o texto da
+# RSSSF, nota)
+AWD_SEM_PLACAR: dict = {
+    ("2003/04", "Al-Shabab de Ahmadi", "Al-Tadamon de Farwaniya"): (
+        "Al-Shabab de Ahmadi", (2, 1), "abandoned at 2-1 and awarded to Al-Shabab (presumably by 3-0)",
+        "abandonado em 2-1; o 3-0 é só o que a página presume, não o placar dado (D-59: vitória sem gols)"),
+}
+# KUW1-012: o mando trocado num jogo da RSSSF quando o ogol e o Soccerway dão os dois o mando invertido, no mesmo dia e
+# com o mesmo placar (temporadas de três turnos: o mando não se deduz pelo returno): (temporada, data, mandante e
+# visitante da RSSSF) -> motivo
+MANDO_TROCADO: dict = {
+    ("2008/09", "2008-11-10", "Al-Qadsia de Kuwait City", "Al-Nasr de Jleeb Al-Shuyoukh"): "temporada de três turnos",
+    ("2008/09", "2009-04-11", "Al-Arabi de Kuwait City", "Al-Qadsia de Kuwait City"): "temporada de três turnos",
+}
+# KUW1-009: notas de jogo: (temporada, mandante, visitante) -> nota
+NOTA_JOGO: dict = {
+    ("1980/81", "Al-Salmiya", "Al-Arabi de Kuwait City"): (
+        "a Wikipédia ar (1980-81) dá \"نادي السالمية × النادي العربي (1:4) ضربات جزاء ترجيحية\" (4-1 nos pênaltis, sem o "
+        "placar do jogo); fica o 4-1 da RSSSF (\"Championship Playoff [Mar 5] Salmiya 4-1 Al-Arabi\"), sem 3ª fonte "
+        "(Wikipédia en sem o jogo; o Web Archive do goalzz/kooora só guardou a tabela final das temporadas antigas)"),
+}
+# KUW1-006: grafias do mesmo jogador no mesmo clube e na mesma temporada (RSSSF e goalzz), juntas na mais usada (prova:
+# o mesmo clube e a mesma temporada, e o nome que só muda na transliteração: "Al-", vogal, letra dobrada, acento, erro de
+# digitação; revisao/KUW1/variantes_nomes.txt). Ficam separados os pares em que muda o nome (Hassan Salman e Hassan
+# Suleyman, Nawwaf Al-Zaeir e Nawwaf Al-Zeid) ou entra um nome do meio (Mohamed Saeed Ajab, Hussein Ali Baba, Jarrah Ayed
+# Al-Dhafiri): sem prova de que são o mesmo jogador. temporada -> {clube: {grafia: grafia que fica}}
+GRAFIAS: dict = {
+    "1999/00": {
+        "Al-Jahra": {"Jassem Jaze'e": "Jassem Jazeh", "Khalaf Al-Salama": "Khalaf Salama"},
+        "Al-Nasr de Jleeb Al-Shuyoukh": {"Moshel Nayef": "Meshel Nayef"},
+        "Al-Qadsia de Kuwait City": {"Badr Al-Shemari": "Badr Al-Shemmari"},
+        "Al-Tadamon de Farwaniya": {"Adullah Wabran": "Abdullah Wabran"},
+        "Al-Yarmouk de Mishref": {"Hamad Othman": "Hamad Al-Othman", "Hamed Othman": "Hamad Al-Othman"},
+        "Kazma": {"Abdullah Al-Duwaisan": "Abdullah Al-Duwaysan", "Isam Sakin": "Issam Sakin"},
+        "Khaitan": {"Mohamed Al-Malla": "Mohamed Al-Mulla", "Omar Bakayoko": "Omar Bagayogo"},
+    },
+    "2000/01": {
+        "Al-Qadsia de Kuwait City": {"Nhair Al-Shemmari": "Nheir Al-Shemmari"},
+        "Kazma": {"Fahad Fahad": "Fahad Al-Fahad"},
+    },
+    "2001/02": {
+        "Al-Nasr de Jleeb Al-Shuyoukh": {"Adel Fadel": "Adel Fadhel"},
+        "Al-Qadsia de Kuwait City": {"Mohamed Ghaith": "Mohamed Al-Ghaith"},
+        "Al-Sahel de Abu Halifa": {"Mshari Barak": "Meshari Barrak"},
+    },
+    "2002/03": {"Al-Qadsia de Kuwait City": {"Badr Al-Mutawa": "Badr Al-Motawah"}},
+    "2003/04": {
+        "Al-Arabi de Kuwait City": {"Jassem Al-Ouwayssi": "Jassem Al-Owayssi"},
+        "Al-Fahaheel": {"Ahmed Al-Ousfour": "Ahmed Al-Asfour"},
+        "Al-Jahra": {"Abdulaziz Al-Farraj": "Abdulaziz Farraj"},
+        "Al-Qadsia de Kuwait City": {"Meshal A-Saeed": "Meshal Al-Saeed"},
+        "Al-Salmiya": {"Abdulaziz Al-Ali": "Abdulaziz Ali", "Saeed Al-Kharazi": "Saeed Kharazi"},
+        "Al-Tadamon de Farwaniya": {"Abbdulaziz Ashwan": "Abdulaziz Ashwan", "Adulaziz Ashwan": "Abdulaziz Ashwan"},
+        "Khaitan": {"Yaaqoub Douma": "Ya'aqoub Douma"},
+    },
+    "2004/05": {
+        "Al-Arabi de Kuwait City": {"Abdullah Al-Motawwah": "Abdullah Al-Mutawwah", "Khaled Kahalf": "Khaled Khalaf",
+                                    "Ya'akoub Goma": "Yaakoub Gouma"},
+        "Al-Jahra": {"Saad Nazal": "Saad Nazzal"},
+        "Al-Kuwait": {"Abdulah Nahar": "Abdullah Nahar"},
+        "Al-Qadsia de Kuwait City": {"Badr Al-Motawwah": "Badr Al-Mutawwah", "Badr Al-Mutawah": "Badr Al-Mutawwah",
+                                     "Sido Traore": "Sido Traoré"},
+        "Al-Sulaibikhat": {"Meshal zyab": "Meshal Zyab"},
+        "Al-Tadamon de Farwaniya": {"Abdullah Mshaylah": "Abdullah Moshayleh", "Abdullah Mshayleh": "Abdullah Moshayleh"},
+        "Al-Yarmouk de Mishref": {"Mubarak Al-Namsh": "Mubarak Al-Namash"},
+        "Kazma": {"Marcio Hernández": "Marcio Hernandez"},
+    },
+    "2005/06": {
+        "Al-Fahaheel": {"Ahmed Al-Omayr": "Ahmed Omayr"},
+        "Al-Jahra": {"Abdulaiz Farraj": "Abdulaziz Farraj", "Abdulaziz Al-Farraj": "Abdulaziz Farraj",
+                     "Adel Zaher": "Adel Al-Zaher"},
+        "Al-Qadsia de Kuwait City": {"Nhair Al-Shemmari": "Nheir Al-Shemmari"},
+        "Al-Tadamon de Farwaniya": {"Abdullah Msheylah": "Abdullah Mshaylah", "Fahad Ayed Al-Rashidi": "Fahad Ayedh Al-Rashidi"},
+        "Al-Yarmouk de Mishref": {"Abdulaziz Al-Faylakawi": "Abdulaziz Faylakawi"},
+    },
 }

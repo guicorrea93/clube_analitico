@@ -104,6 +104,25 @@ FASES: dict[str, list[dict]] = {
 # Shabab (these teams will constitute a newly formed 2nd division 1992/93)")
 REBAIXADOS: dict = {"1991/92": {"Al-Sulaibikhat", "Al-Nasr de Jleeb Al-Shuyoukh", "Al-Tadamon de Farwaniya", "Khaitan",
                                 "Al-Sahel de Abu Halifa", "Al-Shabab de Ahmadi"}}
+# com a nota da prova (KUW1-001 e KUW1-003, revisão de 30/12/2026): temporada -> {clube: nota}
+_N1999 = ("rebaixado: não ficou entre os 2 primeiros do grupo do rebaixamento (RSSSF kuw00: a linha tracejada depois do 8º "
+          "e \"Promoted: Al-Arabi and Al-Nasr\"; não joga 2000/01)")
+_N2020 = ("rebaixado: caiu para a First League (2ª divisão) na fase de classificação (RSSSF kuw2021, 11º a 15º \"First "
+          "League\"; Wikipédia ar 2020-21: \"والهابطة إلى دوري الدرجة الأولى\"); não subiu na First League e não joga "
+          "2021/22")
+REBAIXADOS_NOTA: dict = {
+    "1999/00": {c: _N1999 for c in ("Al-Shabab de Ahmadi", "Al-Sahel de Abu Halifa", "Khaitan", "Al-Yarmouk de Mishref",
+                                    "Al-Fahaheel", "Al-Sulaibikhat")},
+    "2020/21": {c: _N2020 for c in ("Burgan", "Al-Jahra", "Al-Sulaibikhat")},
+}
+for _tp, _cs in REBAIXADOS_NOTA.items():
+    REBAIXADOS.setdefault(_tp, set()).update(_cs)
+# nota de quem caiu e voltou na mesma temporada (KUW1-003): temporada -> {clube: nota}
+NOTA_LINHA: dict = {
+    "2020/21": {c: "sem a marca de rebaixado: caiu na fase de classificação e voltou pela First League (RSSSF kuw2021: "
+                   f"\"{n}.{x} ... Promoted\"); joga 2021/22"
+                for c, n, x in (("Al-Tadamon de Farwaniya", 1, "Al-Tadamon"), ("Al-Yarmouk de Mishref", 2, "Al-Yarmouk"))},
+}
 # a fase regular e a segunda fase em dois grupos com os pontos acumulados (2022/23 a 2025/26: a fase regular de 10 clubes
 # em turno e returno, 18 rodadas; depois os 6 primeiros no grupo do título e os 4 últimos no do rebaixamento, em turno e
 # returno em 2022/23 e 2023/24 e em turno único em 2024/25 e 2025/26, com os pontos da fase regular; a tabela final de
@@ -221,6 +240,10 @@ def _mata_mata(tp: str, f: dict, p: dict, fid: str) -> list[dict]:
             j["pm"], j["pv"] = int(pen.group(1)), int(pen.group(2))
         if re.search(r"(?i)\basdet\b", txt):
             j["obs"].append("decidido na prorrogação com gol de ouro (RSSSF: \"asdet\")")
+        d = F.AWD_SEM_PLACAR.get((tp, m, v))
+        if d and j["awd"]:   # o jogo dado sem placar (D-59; KUW1-013)
+            j.update(gm=None, gv=None, vencedor=d[0], campo=d[1], obs_fonte=d[2])
+            j["obs"].append(d[3])
         saida.append(j)
     return saida
 
@@ -315,6 +338,9 @@ def _vencedor_serie(js: list[dict], I) -> tuple[str, str] | None:
     if not js:
         return None
     a, b = js[0]["mandante"], js[0]["visitante"]
+    dado = next((j["vencedor"] for j in js if j["gm"] is None and j.get("vencedor")), None)
+    if dado:   # o jogo dado sem placar (D-59; 2003/04, KUW1-013): o confronto vai a quem recebeu o jogo
+        return dado, b if dado == a else a
     if len(js) == 1:
         v = I.vencedor(js[0])
         return (v, b if v == a else a) if v else None
@@ -449,7 +475,8 @@ def classificacao(tp: str, of: dict, grupos_fase: list, r: dict, I) -> tuple[lis
                     "derrotas": soma("d"), "gols_pro": soma("gp"), "gols_contra": soma("gc"), "pontos": soma("pontos"),
                     "ajuste_pontos": ajuste or "", "situacao": "campeao" if camp and c == camp else "rebaixado" if caiu else "",
                     "fonte": "RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada)",
-                    "observacao": notas.get(c, "")})
+                    "observacao": "; ".join(x for x in (notas.get(c, ""), REBAIXADOS_NOTA.get(tp, {}).get(c, ""),
+                                                        NOTA_LINHA.get(tp, {}).get(c, "")) if x)})
     fases_mm = {j["fase"] for j in jogos}
     if FI in fases_mm:
         txt = "campeão e vice pela final, " + ("3º e 4º pela disputa do 3º lugar, " if TL in fases_mm else "") + \

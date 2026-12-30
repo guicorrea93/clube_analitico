@@ -103,7 +103,7 @@ os nomes em árabe).
 | 2000/01 | 8 | 56 | 131 | 131 | RSSSF | Al-Kuwait | Al-Salmiya |
 | 2001/02 | 8 | 56 | 161 | 156 | RSSSF | Al-Arabi de Kuwait City | Al-Qadsia de Kuwait City |
 | 2002/03 | 8 | 56 | 156 | 22 | RSSSF | Al-Qadsia de Kuwait City | Al-Arabi de Kuwait City |
-| 2003/04 | 14 | 103 | 272 | 248 | RSSSF | Al-Qadsia de Kuwait City | Al-Salmiya |
+| 2003/04 | 14 | 103 | 269 | 248 | RSSSF | Al-Qadsia de Kuwait City | Al-Salmiya |
 | 2004/05 | 14 | 103 | 312 | 292 | RSSSF | Al-Qadsia de Kuwait City | Al-Kuwait |
 | 2005/06 | 14 | 182 | 518 | 423 | RSSSF | Al-Kuwait | Al-Qadsia de Kuwait City |
 | 2006/07 | 8 | 57 | 157 | 2 | RSSSF | Al-Kuwait | Kazma |
@@ -117,7 +117,7 @@ os nomes em árabe).
 | 2014/15 | 14 | 182 | 578 | 0 | RSSSF | Al-Kuwait | Al-Arabi de Kuwait City |
 | 2015/16 | 13 | 156 | 484 | 0 | RSSSF | Al-Qadsia de Kuwait City | Al-Salmiya |
 | 2016/17 | 15 | 210 | 640 | 0 | RSSSF | Al-Kuwait | Al-Qadsia de Kuwait City |
-| 2017/18 | 8 | 84 | 279 | 0 | RSSSF | Al-Kuwait | Al-Salmiya |
+| 2017/18 | 8 | 84 | 279 | 0 | RSSSF | Al-Kuwait | Al-Qadsia de Kuwait City |
 | 2018/19 | 10 | 90 | 263 | 0 | RSSSF | Al-Kuwait | Al-Qadsia de Kuwait City |
 | 2019/20 | 10 | 90 | 263 | 0 | RSSSF | Al-Kuwait | Al-Qadsia de Kuwait City |
 | 2020/21 | 15 | 195 | 545 | 0 | RSSSF | Al-Arabi de Kuwait City | Al-Qadsia de Kuwait City |
@@ -247,42 +247,49 @@ os nomes em árabe).
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: RSSSF.
-- sem rebaixamento nem acesso (RSSSF: "no relegation nor promotion").
+- sem rebaixamento nem acesso (RSSSF: "no relegation nor promotion"); pontos por vitória: 3, como na RSSSF (que cita o goalzz); a Wikipédia ar dá 2 pontos por vitória de 1981/82 a 1993/94, o que muda a ordem de clubes empatados (D-289: fica a RSSSF até uma 3ª fonte).
 
 ### 1984/85
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: RSSSF.
+- pontos por vitória: 3, como na RSSSF (que cita o goalzz); a Wikipédia ar dá 2 pontos por vitória de 1981/82 a 1993/94, o que muda a ordem de clubes empatados (D-289: fica a RSSSF até uma 3ª fonte).
 
 ### 1985/86
 
 - Formato: pontos corridos, 7 clubes.
 - Jogos: RSSSF.
+- pontos por vitória: 3, como na RSSSF (que cita o goalzz); a Wikipédia ar dá 2 pontos por vitória de 1981/82 a 1993/94, o que muda a ordem de clubes empatados (D-289: fica a RSSSF até uma 3ª fonte).
 
 ### 1986/87
 
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
+- pontos por vitória: 3, como na RSSSF (que cita o goalzz); a Wikipédia ar dá 2 pontos por vitória de 1981/82 a 1993/94, o que muda a ordem de clubes empatados (D-289: fica a RSSSF até uma 3ª fonte).
 
 ### 1987/88
 
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
+- pontos por vitória: 3, como na RSSSF (que cita o goalzz); a Wikipédia ar dá 2 pontos por vitória de 1981/82 a 1993/94, o que muda a ordem de clubes empatados (D-289: fica a RSSSF até uma 3ª fonte).
 
 ### 1988/89
 
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
+- pontos por vitória: 3, como na RSSSF (que cita o goalzz); a Wikipédia ar dá 2 pontos por vitória de 1981/82 a 1993/94, o que muda a ordem de clubes empatados (D-289: fica a RSSSF até uma 3ª fonte).
 
 ### 1989/90
 
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
+- pontos por vitória: 3, como na RSSSF (que cita o goalzz); a Wikipédia ar dá 2 pontos por vitória de 1981/82 a 1993/94, o que muda a ordem de clubes empatados (D-289: fica a RSSSF até uma 3ª fonte).
 
 ### 1991/92
 
 - Formato: primeira fase (2 grupos: grupo a, 7, grupo b, 7), semifinais, disputa do 3º lugar, final, repescagem do rebaixamento.
 - Jogos: RSSSF.
+- pontos por vitória: 3, como na RSSSF (que cita o goalzz); a Wikipédia ar dá 2 pontos por vitória de 1981/82 a 1993/94, o que muda a ordem de clubes empatados (D-289: fica a RSSSF até uma 3ª fonte).
 - Primeira fase Grupo A: só a tabela (a RSSSF não tem os 42 jogos).
 - Primeira fase Grupo B: só a tabela (a RSSSF não tem os 42 jogos).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
@@ -291,11 +298,13 @@ os nomes em árabe).
 
 - Formato: pontos corridos, 8 clubes (sem jogos: só a tabela final).
 - Jogos: nenhuma.
+- pontos por vitória: 3, como na RSSSF (que cita o goalzz); a Wikipédia ar dá 2 pontos por vitória de 1981/82 a 1993/94, o que muda a ordem de clubes empatados (D-289: fica a RSSSF até uma 3ª fonte); vice: Al-Salmiya (27 pontos, à frente do Al-Qadsia pelo saldo); com 2 pontos por vitória, como na Wikipédia ar (Al-Arabi 21, Al-Qadsia 20, Al-Salmiya 19), o vice seria o Al-Qadsia.
 
 ### 1993/94
 
 - Formato: primeira fase (2 grupos: grupo 1, 4, grupo 2, 4), disputa do 3º lugar, final.
 - Jogos: RSSSF.
+- pontos por vitória: 3, como na RSSSF (que cita o goalzz); a Wikipédia ar dá 2 pontos por vitória de 1981/82 a 1993/94, o que muda a ordem de clubes empatados (D-289: fica a RSSSF até uma 3ª fonte).
 - Primeira fase Grupo 1: só a tabela (a RSSSF não tem os 12 jogos).
 - Primeira fase Grupo 2: só a tabela (a RSSSF não tem os 12 jogos).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
@@ -356,11 +365,13 @@ os nomes em árabe).
 - classificação: cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - 80 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 - 4 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
+- 16 gol(s) com a grafia do jogador unificada no clube (a RSSSF e o goalzz escrevem o mesmo jogador de vários jeitos).
 
 ### 2000/01
 
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
+- 2 gol(s) com a grafia do jogador unificada no clube (a RSSSF e o goalzz escrevem o mesmo jogador de vários jeitos).
 - Artilheiro: Faraj Laheeb (Al-Kuwait), 10; Bashar Abdullah (Al-Salmiya), 10.
 
 ### 2001/02
@@ -368,6 +379,7 @@ os nomes em árabe).
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
 - os jogos dão ao Al-Sahel 14 gols pró e a tabela da RSSSF (e a da Wikipédia, que cita a RSSSF), 15; a tabela do goalzz e do kooora (Web Archive, temporada c=1588) também dá 15 ao Al-Sahel e dá 14 gols contra ao Al-Qadsia (a da RSSSF dá 13 e não soma: 162 gols pró e 161 contra): o gol que falta é do Al-Sahel num dos dois jogos com o Al-Qadsia (Al-Sahel 0-2 Al-Qadsia, 29/10, e Al-Qadsia 4-0 Al-Sahel, 19/12, os dois com os autores da RSSSF), sem fonte que diga qual (o calendário do goalzz dessa temporada não foi guardado); ficam os jogos e a tabela publicada.
+- 3 gol(s) com a grafia do jogador unificada no clube (a RSSSF e o goalzz escrevem o mesmo jogador de vários jeitos).
 - Diferenças: tabela, Al-Sahel de Abu Halifa: RSSSF {'jogos': 14, 'vitorias': 3, 'empates': 5, 'derrotas': 6, 'gols_pro': 15, 'gols_contra': 25}, jogos {'jogos': 14, 'vitorias': 3, 'empates': 5, 'derrotas': 6, 'gols_pro': 14, 'gols_contra': 25}.
 - Artilheiro: Malek John (Kazma), 10.
 
@@ -375,16 +387,18 @@ os nomes em árabe).
 
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
-- a temporada parou em março de 2003 pela guerra do Iraque e voltou em outubro (RSSSF: "season suspended due to attack on Iraq and resumed in October"): jogada toda em 2003.
+- a temporada parou em março de 2003 pela guerra do Iraque e voltou em outubro (RSSSF: "season suspended due to attack on Iraq and resumed in October"): jogada toda em 2003; o Al-Sahel caiu (RSSSF: "Relegated: Al-Sahel") e o Al-Nasr perdeu a repescagem (Al-Nasr 1-3 Khitan), mas a liga de 2003/04 passou a 14 clubes e os dois ficaram ("in January 2004, it was announced that the top level 2004 will comprise all 14 first and second level clubs 2003"): sem a marca de rebaixado.
 - autores dos gols de 9 jogo(s) pelo goalzz (calendário arquivado; a RSSSF não os tem).
+- 1 gol(s) com a grafia do jogador unificada no clube (a RSSSF e o goalzz escrevem o mesmo jogador de vários jeitos).
 
 ### 2003/04
 
 - Formato: primeira fase (14 clubes), semifinais do 5º ao 8º lugar, disputa do 7º lugar, disputa do 5º lugar, semifinais, disputa do 3º lugar, final.
 - Jogos: RSSSF.
-- a volta da semifinal do 5º ao 8º lugar (Al-Shabab x Al-Tadamon) foi abandonada com 2-1 e dada ao Al-Shabab; o placar dado, 3-0, é o que a RSSSF presume ("presumably by 3-0").
+- a volta da semifinal do 5º ao 8º lugar (Al-Shabab x Al-Tadamon) foi abandonada com 2-1 e dada ao Al-Shabab; fica sem placar, com a vitória do Al-Shabab (D-59): o 3-0 é só o que a RSSSF presume ("presumably by 3-0").
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, 5º a 8º pelas disputas do 5º e do 7º lugar, depois cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - autores dos gols de 5 jogo(s) pelo goalzz (calendário arquivado; a RSSSF não os tem).
+- 10 gol(s) com a grafia do jogador unificada no clube (a RSSSF e o goalzz escrevem o mesmo jogador de vários jeitos).
 
 ### 2004/05
 
@@ -397,6 +411,7 @@ os nomes em árabe).
 - Al-Nasr de Jleeb Al-Shuyoukh: +1 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição).
 - Al-Sahel de Abu Halifa: +3 ponto(s) nas tabelas da RSSSF (pontos de bônus da primeira fase ou punição).
 - classificação: cada fase, da última para a primeira; entre os eliminados na mesma fase, pelos pontos da última fase de liga que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- 14 gol(s) com a grafia do jogador unificada no clube (a RSSSF e o goalzz escrevem o mesmo jogador de vários jeitos).
 - ogol: 101 placares iguais, 0 diferentes.
 
 ### 2005/06
@@ -409,6 +424,7 @@ os nomes em árabe).
 - Al-Kuwait x Al-Shabab de Ahmadi (2005-12-12): mando trocado (o ogol dá Al-Kuwait 3-1 Al-Shabab de Ahmadi em 2005-12-12; a RSSSF dá os dois jogos com o Al-Shabab de Ahmadi em casa).
 - Al-Kuwait x Al-Jahra (2005-12-15): mando trocado (o ogol dá Al-Kuwait 2-0 Al-Jahra em 2005-12-15; a RSSSF dá os dois jogos com o Al-Jahra em casa).
 - Al-Yarmouk de Mishref x Al-Salmiya (2005-12-24): mando trocado (o ogol dá Al-Yarmouk de Mishref 1-5 Al-Salmiya em 2005-12-24; a RSSSF dá os dois jogos com o Al-Salmiya em casa).
+- 10 gol(s) com a grafia do jogador unificada no clube (a RSSSF e o goalzz escrevem o mesmo jogador de vários jeitos).
 - ogol: 182 placares iguais, 0 diferentes.
 
 ### 2006/07
@@ -433,8 +449,10 @@ os nomes em árabe).
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- Al-Nasr de Jleeb Al-Shuyoukh x Al-Qadsia de Kuwait City (2008-11-10): mando pelo ogol e pelo Soccerway (a RSSSF dá Al-Qadsia de Kuwait City 1-0 Al-Nasr de Jleeb Al-Shuyoukh).
+- Al-Qadsia de Kuwait City x Al-Arabi de Kuwait City (2009-04-11): mando pelo ogol e pelo Soccerway (a RSSSF dá Al-Arabi de Kuwait City 3-0 Al-Qadsia de Kuwait City).
 - a tabela do artigo da Wikipédia difere da da RSSSF em 3 clube(s) (quase sempre 1 ou 2 gols); a da RSSSF fecha com os jogos (RSSSF) e fica.
-- ogol: 82 placares iguais, 0 diferentes.
+- ogol: 84 placares iguais, 0 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Al-Qadsia de Kuwait City: 21 12-4-5 32-22 x 21 12-4-5 31-23; tabela RSSSF x Wikipédia, Al-Tadamon de Farwaniya: 21 4-7-10 19-30 x 21 4-7-10 18-29; tabela RSSSF x Wikipédia, Al-Shabab de Ahmadi: 21 2-7-12 22-35 x 21 2-7-12 21-34.
 
 ### 2009/10
@@ -512,7 +530,10 @@ os nomes em árabe).
 
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
+- o Al-Tadamon (8º) ficou na 1ª divisão com a ampliação da liga a 10 clubes (RSSSF: "Tadamon reprieved from relegation as top level was extended to 10 clubs for 2018/19"), e o Al-Jahra (7º) ganhou a repescagem (Jahra 6-0 Fehayheel, 22/04/2018; "both remain at former level"): ninguém caiu.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- Al-Salmiya: -3 pontos depois da tabela da RSSSF (a FIFA tirou 3 pontos do Al-Salmiya na liga 2017/18 em 23/06/2018, por dívida com o técnico (kora.com, 23/06/2018, cópia do Web Archive: "قرر الاتحاد الدولي لكرة القدم فيفا خصم ثلاث نقاط من نادي السالمية"; o porta-voz da federação: o Al-Salmiya cai para 3º, trocando de lugar com o Al-Qadsia; a Wikipédia ar 2017-18 dá a mesma ordem e "خسر نادي السالمية 3 نقاط بقرار من الفيفا في 24 يونيو 2018 ليصبح رصيده 30 نقطة"); a tabela da RSSSF (kuw2018) é a de antes da punição).
+- vice: Al-Qadsia, pela punição ao Al-Salmiya: a FIFA tirou 3 pontos do Al-Salmiya na liga 2017/18 em 23/06/2018, por dívida com o técnico (kora.com, 23/06/2018, cópia do Web Archive: "قرر الاتحاد الدولي لكرة القدم فيفا خصم ثلاث نقاط من نادي السالمية"; o porta-voz da federação: o Al-Salmiya cai para 3º, trocando de lugar com o Al-Qadsia; a Wikipédia ar 2017-18 dá a mesma ordem e "خسر نادي السالمية 3 نقاط بقرار من الفيفا في 24 يونيو 2018 ليصبح رصيده 30 نقطة"); a tabela da RSSSF (kuw2018) é a de antes da punição.
 - ogol: 81 placares iguais, 1 diferentes.
 - Diferenças: 2018-04-10 Kazma 4-2 Al-Nasr de Jleeb Al-Shuyoukh (ogol 1-1).
 

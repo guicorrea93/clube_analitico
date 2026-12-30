@@ -28,7 +28,7 @@ sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_kuw import clube  # noqa: E402
-from explicacoes import OGOL_CORRIGE, SEM_DATA_RODADA  # noqa: E402
+from explicacoes import AWD_SEM_PLACAR, OGOL_CORRIGE, SEM_DATA_RODADA  # noqa: E402
 from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "kuw-1"
@@ -76,6 +76,35 @@ def _novo(m, v, gm, gv, data, fonte, fonte_id, **extra) -> dict:
          "gols": [], "cartoes": [], "obs": [], "awd": False, "wo": False, "campo": None}
     j.update(extra)
     return j
+
+
+def _setembro_depois_do_verao(tp: str, jogos: list[dict]) -> None:
+    """KUW1-004 (revisão de 30/12/2026): a janela fixa da temporada (comum-asia/datas_rsssf.ano_na_temporada) põe setembro
+    sempre no 1º ano; em 2019/20 a liga parou pela covid e voltou em agosto de 2020 (rodada 17, "[Aug 30]" e "[Aug 31]"), e
+    a rodada 18, "[Sep 3]", é de 2020 (o Soccerway, results 2019-2020, dá os 5 jogos em 03/09/2020). Na ordem da página,
+    depois de uma data de janeiro a junho e de uma de julho ou agosto do 2º ano, o setembro a dezembro é do 2º ano. A
+    data antiga fica em "data_ordem" (só por dentro: a ordem dos jogos e os ids não mudam)."""
+    ini, fim = ler_rsssf.anos(tp)
+    if ini == fim or tp in ler_rsssf.ANO_FIXO:
+        return
+    virou = verao = False
+    for j in jogos:
+        d = j["data"]
+        if not d:
+            continue
+        ano, mes = int(d[:4]), int(d[5:7])
+        if ano == fim and mes <= 6:
+            virou = True
+        elif virou and ano == fim and mes in (7, 8):
+            verao = True
+        elif verao and ano == fim - 1 and mes >= 9:
+            novo = f"{fim}{d[4:]}"
+            j["data_ordem"] = d
+            j["data"] = novo
+            if j.get("entre"):
+                j["entre"] = tuple(f"{fim}{x[4:]}" if x[:4] == str(fim - 1) else x for x in j["entre"])
+            j["obs"].append(f"data de {novo[8:]}/{novo[5:7]}/{novo[:4]}: a rodada veio depois da volta de agosto de {fim} "
+                            "(a RSSSF dá só o dia e o mês; o Soccerway dá o mesmo dia)")
 
 
 def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dict]:
@@ -131,6 +160,12 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
         if motivo and j["data"]:
             j["obs"].append(f"sem a data ({motivo})")
             j["data"] = None
+    _setembro_depois_do_verao(tp, saida)
+    for j in saida:   # o jogo dado sem placar (explicacoes.AWD_SEM_PLACAR, KUW1-013; D-59)
+        d = AWD_SEM_PLACAR.get((tp, j["mandante"], j["visitante"]))
+        if d and j["awd"]:
+            j.update(gm=None, gv=None, vencedor=d[0], campo=d[1], obs_fonte=d[2])
+            j["obs"].append(d[3])
     # a tabela de confrontos completa as rodadas: (1) o mesmo mando e o mesmo placar é o mesmo jogo; (2) o jogo das
     # rodadas sem par na tabela que tem lá o mando e o placar invertidos é o mesmo jogo com o mando trocado na lista das
     # rodadas (1999/00): fica o mando da tabela; (3) o mesmo mando com outro placar é o mesmo jogo, fica o placar das
@@ -249,8 +284,9 @@ def ogol_sem_placar(tp: str) -> list[dict]:
 
 
 def soccerway(tp: str) -> list[dict]:
-    """Os jogos com placar da página de resultados do Soccerway da temporada (soccerway.py; de 2014/15, 2015/16, 2018/19,
-    2021/22 e 2022/23, os ~104 últimos jogos de cada uma): segunda fonte do mando no importar.mando_repetido."""
+    """Os jogos com placar da página de resultados do Soccerway da temporada (soccerway.py; de 2008/09, 2014/15, 2015/16,
+    2018/19, 2021/22 e 2022/23, os ~104 últimos jogos de cada uma): segunda fonte do mando no importar.mando_repetido e,
+    com o ogol, no importar.trocar_mando (2008/09, KUW1-012)."""
     ini = int(tp[:4])
     arq = DADOS / "soccerway" / f"{ini}-{ini + 1}.json"
     if not arq.exists():

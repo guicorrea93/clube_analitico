@@ -32,7 +32,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0001,Kazma,Fawwaz Marzouq Bakhit,58,,normal,RSSSF
 199900-0001,Kazma,Abduulhamid Al-Asoussi,87,,normal,RSSSF
 199900-0001,Kazma,Saleh Al-Mtiri,89,,normal,RSSSF
-199900-0001,Kazma,Abdullah Al-Duwaisan,90,,normal,RSSSF
+199900-0001,Kazma,Abdullah Al-Duwaysan,90,,normal,RSSSF
 199900-0002,Al-Salmiya,Saleh Al-Briki,30,,normal,RSSSF
 199900-0002,Al-Salmiya,Bashar Abdullah,48,,penalti,RSSSF
 199900-0002,Al-Salmiya,Bashar Abdullah,71,,normal,RSSSF
@@ -40,7 +40,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0002,Al-Tadamon de Farwaniya,Fahad Klamil,43,,normal,RSSSF
 199900-0002,Al-Tadamon de Farwaniya,Adel Abdulnabi,70,,normal,RSSSF
 199900-0003,Al-Kuwait,Abdulaziz Al-Ammar,50,,normal,RSSSF
-199900-0003,Khaitan,Omar Bakayoko,10,,normal,RSSSF
+199900-0003,Khaitan,Omar Bagayogo,10,,normal,RSSSF
 199900-0005,Al-Arabi de Kuwait City,Malek Al-Qallaf,22,,normal,RSSSF
 199900-0005,Al-Arabi de Kuwait City,Mansour Ayando,79,,normal,RSSSF
 199900-0005,Al-Jahra,Gharab Mefreh,55,,normal,RSSSF
@@ -60,7 +60,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0010,Al-Nasr de Jleeb Al-Shuyoukh,Adel Fadel,45,,penalti,RSSSF
 199900-0010,Al-Nasr de Jleeb Al-Shuyoukh,Ammar Rihawi,46,,normal,RSSSF
 199900-0010,Al-Nasr de Jleeb Al-Shuyoukh,Ammar Rihawi,51,,normal,RSSSF
-199900-0010,Al-Nasr de Jleeb Al-Shuyoukh,Moshel Nayef,67,,normal,RSSSF
+199900-0010,Al-Nasr de Jleeb Al-Shuyoukh,Meshel Nayef,67,,normal,RSSSF
 199900-0010,Al-Nasr de Jleeb Al-Shuyoukh,Hisham Lewis,90,,normal,RSSSF
 199900-0011,Al-Shabab de Ahmadi,Mansour Mubarak,37,,normal,RSSSF
 199900-0011,Al-Qadsia de Kuwait City,Mohamed Bnayyan,45,,normal,RSSSF
@@ -73,7 +73,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0013,Al-Kuwait,Adel Aqla,52,,penalti,RSSSF
 199900-0013,Al-Kuwait,John Malek,79,,normal,RSSSF
 199900-0014,Al-Fahaheel,Hussein Siraj,67,,normal,RSSSF
-199900-0014,Al-Jahra,Khalaf Al-Salama,65,,normal,RSSSF
+199900-0014,Al-Jahra,Khalaf Salama,65,,normal,RSSSF
 199900-0014,Al-Jahra,Fahad Ali,85,,normal,RSSSF
 199900-0014,Al-Jahra,Ahmed Abdulkarim,90,,normal,RSSSF
 199900-0015,Al-Salmiya,Bashar Abdullah,35,,normal,RSSSF
@@ -92,7 +92,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0024,Al-Yarmouk de Mishref,Savio Anderson,3,,normal,RSSSF
 199900-0024,Al-Yarmouk de Mishref,Savio Anderson,70,,normal,RSSSF
 199900-0024,Al-Yarmouk de Mishref,Khaled Shabib,12,,normal,RSSSF
-199900-0024,Khaitan,Mohamed Al-Malla,37,,normal,RSSSF
+199900-0024,Khaitan,Mohamed Al-Mulla,37,,normal,RSSSF
 199900-0024,Khaitan,Omar Bagayogo,45,,normal,RSSSF
 199900-0025,Al-Tadamon de Farwaniya,Nasser Al-Souhi,70,,penalti,RSSSF
 199900-0026,Al-Kuwait,Adel Aqla,44,,penalti,RSSSF
@@ -142,7 +142,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0040,Al-Sahel de Abu Halifa,Dawari Madloul,44,,contra,RSSSF
 199900-0040,Al-Nasr de Jleeb Al-Shuyoukh,Adel Fadel,69,,normal,RSSSF
 199900-0040,Al-Nasr de Jleeb Al-Shuyoukh,Hamad Al-Harbi,86,,normal,RSSSF
-199900-0041,Al-Jahra,Jassem Jaze'e,90,,normal,RSSSF
+199900-0041,Al-Jahra,Jassem Jazeh,90,,normal,RSSSF
 199900-0041,Al-Salmiya,Bashar Abdullah,4,,normal,RSSSF
 199900-0041,Al-Salmiya,Bashar Abdullah,46,,normal,RSSSF
 199900-0041,Al-Salmiya,Abdulaziz Al-Eid,48,,normal,RSSSF
@@ -185,7 +185,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0060,Al-Tadamon de Farwaniya,Nasser Al-Souhi,58,,normal,RSSSF
 199900-0060,Al-Tadamon de Farwaniya,Adel Abdulnabi,85,,normal,RSSSF
 199900-0060,Al-Nasr de Jleeb Al-Shuyoukh,Ammar Rihawi,70,,normal,RSSSF
-199900-0062,Al-Yarmouk de Mishref,Hamed Othman,45,,normal,RSSSF
+199900-0062,Al-Yarmouk de Mishref,Hamad Al-Othman,45,,normal,RSSSF
 199900-0062,Al-Yarmouk de Mishref,Savio Anderson,88,,normal,RSSSF
 199900-0063,Al-Kuwait,John Malek,19,,normal,RSSSF
 199900-0063,Al-Kuwait,Adel Aqla,25,,normal,RSSSF
@@ -216,7 +216,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0073,Kazma,Abdullah Al-Duwaysan,71,,normal,RSSSF
 199900-0073,Al-Qadsia de Kuwait City,Badr Al-Shemmari,29,,normal,RSSSF
 199900-0074,Al-Nasr de Jleeb Al-Shuyoukh,Adel Fadel,57,,penalti,RSSSF
-199900-0074,Al-Yarmouk de Mishref,Hamad Othman,42,,normal,RSSSF
+199900-0074,Al-Yarmouk de Mishref,Hamad Al-Othman,42,,normal,RSSSF
 199900-0075,Al-Jahra,Ahmed Abdulkarim,87,,normal,RSSSF
 199900-0078,Al-Tadamon de Farwaniya,Nasser Al-Souhi,52,,normal,RSSSF
 199900-0078,Al-Shabab de Ahmadi,Mashel Abdulhadi,17,,normal,RSSSF
@@ -262,12 +262,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0157,Al-Salmiya,Nasser Al-Othman,76,,normal,RSSSF
 199900-0157,Al-Salmiya,Mohamed Al-Briki,38,,normal,RSSSF
 199900-0157,Al-Salmiya,Abdulaziz Al-Eid,70,,normal,RSSSF
-199900-0158,Al-Qadsia de Kuwait City,Badr Al-Shemari,31,,normal,RSSSF
-199900-0158,Al-Qadsia de Kuwait City,Badr Al-Shemari,69,,normal,RSSSF
+199900-0158,Al-Qadsia de Kuwait City,Badr Al-Shemmari,31,,normal,RSSSF
+199900-0158,Al-Qadsia de Kuwait City,Badr Al-Shemmari,69,,normal,RSSSF
 199900-0159,Kazma,Abdullah Al-Duwaysan,9,,normal,RSSSF
 199900-0159,Kazma,Abdullah Al-Duwaysan,23,,normal,RSSSF
 199900-0159,Kazma,Abdullah Al-Duwaysan,73,,normal,RSSSF
-199900-0159,Kazma,Isam Sakin,41,,normal,RSSSF
+199900-0159,Kazma,Issam Sakin,41,,normal,RSSSF
 199900-0159,Kazma,Badr Hajji,58,,normal,RSSSF
 199900-0159,Al-Tadamon de Farwaniya,Bashir Salboukh,43,,normal,RSSSF
 199900-0159,Al-Tadamon de Farwaniya,Bashir Salboukh,68,,normal,RSSSF
@@ -284,8 +284,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0162,Al-Jahra,Khalaf Salama,11,,normal,RSSSF
 199900-0162,Al-Jahra,Ahmed Touhab,63,,normal,RSSSF
 199900-0162,Al-Jahra,Walid Nasser,79,,normal,RSSSF
-199900-0166,Al-Tadamon de Farwaniya,Adullah Wabran,9,,normal,RSSSF
-199900-0166,Al-Tadamon de Farwaniya,Adullah Wabran,21,,normal,RSSSF
+199900-0166,Al-Tadamon de Farwaniya,Abdullah Wabran,9,,normal,RSSSF
+199900-0166,Al-Tadamon de Farwaniya,Abdullah Wabran,21,,normal,RSSSF
 199900-0166,Al-Salmiya,Bashar Abdullah,30,,penalti,RSSSF
 199900-0167,Al-Qadsia de Kuwait City,Meshel Al-Saeed,32,,normal,RSSSF
 199900-0167,Al-Qadsia de Kuwait City,Badr Al-Shemmari,55,,normal,RSSSF
@@ -309,9 +309,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0173,Al-Qadsia de Kuwait City,Badr Al-Shemmari,59,,normal,RSSSF
 199900-0174,Kazma,Saleh Al-Enazi,47,,normal,RSSSF
 199900-0174,Kazma,Issam Sakin,51,,normal,RSSSF
-199900-0174,Kazma,Abdullah Al-Duwaisan,60,,normal,RSSSF
-199900-0174,Kazma,Abdullah Al-Duwaisan,65,,normal,RSSSF
-199900-0174,Kazma,Abdullah Al-Duwaisan,68,,normal,RSSSF
+199900-0174,Kazma,Abdullah Al-Duwaysan,60,,normal,RSSSF
+199900-0174,Kazma,Abdullah Al-Duwaysan,65,,normal,RSSSF
+199900-0174,Kazma,Abdullah Al-Duwaysan,68,,normal,RSSSF
 199900-0174,Kazma,Badr Al-Rashidi,75,,normal,RSSSF
 199900-0174,Kazma,Badr Al-Rashidi,80,,normal,RSSSF
 199900-0175,Al-Salmiya,Fawwaz Al-Mtiri,29,,normal,RSSSF
@@ -389,7 +389,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0028,Al-Jahra,Falah Farhan,15,,normal,RSSSF
 200001-0028,Al-Jahra,Walid Nasser,20,,normal,RSSSF
 200001-0029,Al-Qadsia de Kuwait City,Mohamed Al-Ghayth,10,,normal,RSSSF
-200001-0029,Al-Qadsia de Kuwait City,Nhair Al-Shemmari,69,,normal,RSSSF
+200001-0029,Al-Qadsia de Kuwait City,Nheir Al-Shemmari,69,,normal,RSSSF
 200001-0030,Al-Salmiya,Bashar Abdullah,19,,normal,RSSSF
 200001-0030,Al-Salmiya,Bashar Abdullah,84,,normal,RSSSF
 200001-0030,Al-Salmiya,Fawwaz Al-Mtiri,70,,normal,RSSSF
@@ -400,7 +400,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200001-0031,Al-Arabi de Kuwait City,Ali Omar,83,,normal,RSSSF
 200001-0031,Al-Kuwait,Faraj Laheeb,16,,normal,RSSSF
 200001-0031,Al-Kuwait,Jarrah Al-Atiqi,45,,normal,RSSSF
-200001-0032,Kazma,Fahad Fahad,5,,normal,RSSSF
+200001-0032,Kazma,Fahad Al-Fahad,5,,normal,RSSSF
 200001-0033,Al-Qadsia de Kuwait City,Ali Bousweihy,2,,normal,RSSSF
 200001-0033,Al-Kuwait,Carlos Eduardo,74,,normal,RSSSF
 200001-0033,Al-Kuwait,Adel Aqla,82,,normal,RSSSF
@@ -567,7 +567,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0037,Al-Kuwait,Adel Aqla,85,,normal,RSSSF
 200102-0038,Al-Sahel de Abu Halifa,Mohamed Ajab,26,,normal,RSSSF
 200102-0039,Kazma,Abdullah Al-Duwaysan,57,,normal,RSSSF
-200102-0039,Al-Qadsia de Kuwait City,Mohamed Ghaith,45,,normal,RSSSF
+200102-0039,Al-Qadsia de Kuwait City,Mohamed Al-Ghaith,45,,normal,RSSSF
 200102-0040,Al-Salmiya,Carlos Oliveira,18,,normal,RSSSF
 200102-0040,Al-Salmiya,Ali Marwi,76,,normal,RSSSF
 200102-0040,Al-Tadamon de Farwaniya,Nawwaf Al-Masha'ane,90,,normal,RSSSF
@@ -575,8 +575,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0041,Al-Arabi de Kuwait City,Mansour Basha,36,,normal,RSSSF
 200102-0041,Al-Arabi de Kuwait City,Charles Dago,40,,normal,RSSSF
 200102-0041,Al-Arabi de Kuwait City,Faysal Bourqaba,85,,normal,RSSSF
-200102-0041,Al-Sahel de Abu Halifa,Mshari Barak,81,,normal,RSSSF
-200102-0042,Al-Nasr de Jleeb Al-Shuyoukh,Adel Fadel,30,,normal,RSSSF
+200102-0041,Al-Sahel de Abu Halifa,Meshari Barrak,81,,normal,RSSSF
+200102-0042,Al-Nasr de Jleeb Al-Shuyoukh,Adel Fadhel,30,,normal,RSSSF
 200102-0042,Al-Qadsia de Kuwait City,Mohamed Al-Ghaith,65,,normal,RSSSF
 200102-0043,Al-Kuwait,Khalaf Al-Salama,7,,penalti,RSSSF
 200102-0043,Al-Kuwait,Jay Baye,38,,normal,RSSSF
@@ -616,7 +616,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0056,Al-Kuwait,Faraj Laheeb,40,,normal,RSSSF
 200203-0009,Al-Qadsia de Kuwait City,Meshal Al-Saeed,55,,normal,RSSSF
 200203-0009,Al-Qadsia de Kuwait City,Ahmed Al-Bulooshi,70,,normal,RSSSF
-200203-0009,Al-Qadsia de Kuwait City,Badr Al-Mutawa,87,,normal,RSSSF
+200203-0009,Al-Qadsia de Kuwait City,Badr Al-Motawah,87,,normal,RSSSF
 200203-0009,Al-Qadsia de Kuwait City,Saleh Al-Sheikh,89,,normal,RSSSF
 200203-0029,Kazma,Fawwaz Bkhit,9,,normal,goalzz
 200203-0029,Al-Qadsia de Kuwait City,Glaucio,21,,normal,goalzz
@@ -655,7 +655,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0011,Al-Qadsia de Kuwait City,Khalaf Al-Salama,6,,penalti,RSSSF
 200304-0011,Al-Qadsia de Kuwait City,Khalaf Al-Salama,17,,normal,RSSSF
 200304-0011,Al-Qadsia de Kuwait City,Khalaf Al-Salama,31,,normal,RSSSF
-200304-0011,Al-Qadsia de Kuwait City,Meshal A-Saeed,51,,normal,RSSSF
+200304-0011,Al-Qadsia de Kuwait City,Meshal Al-Saeed,51,,normal,RSSSF
 200304-0011,Al-Qadsia de Kuwait City,Glaucio,52,,normal,RSSSF
 200304-0011,Al-Qadsia de Kuwait City,Mohamed Rashed,85,,normal,RSSSF
 200304-0012,Khaitan,Ya'aqoub Douma,33,,penalti,RSSSF
@@ -690,7 +690,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0024,Al-Tadamon de Farwaniya,Hassan Al-Rashidi,70,,normal,RSSSF
 200304-0024,Al-Tadamon de Farwaniya,Abdullah Wabran,88,,normal,RSSSF
 200304-0024,Al-Jahra,Walid Nasser,22,,penalti,RSSSF
-200304-0024,Al-Jahra,Abdulaziz Al-Farraj,61,,normal,RSSSF
+200304-0024,Al-Jahra,Abdulaziz Farraj,61,,normal,RSSSF
 200304-0025,Al-Salmiya,Abdulaziz Al-Ammar,20,,normal,RSSSF
 200304-0025,Al-Salmiya,Abdulaziz Al-Ammar,25,,normal,RSSSF
 200304-0025,Al-Salmiya,Abdulaziz Al-Ammar,69,,normal,RSSSF
@@ -701,8 +701,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0026,Al-Nasr de Jleeb Al-Shuyoukh,Meshari Fayhan,52,,normal,RSSSF
 200304-0026,Al-Nasr de Jleeb Al-Shuyoukh,Meshal Nayef,77,,normal,RSSSF
 200304-0027,Al-Shabab de Ahmadi,Raed Abdulrazzaq,22,,normal,RSSSF
-200304-0027,Al-Fahaheel,Ahmed Al-Ousfour,11,,normal,RSSSF
-200304-0027,Al-Fahaheel,Ahmed Al-Ousfour,39,,normal,RSSSF
+200304-0027,Al-Fahaheel,Ahmed Al-Asfour,11,,normal,RSSSF
+200304-0027,Al-Fahaheel,Ahmed Al-Asfour,39,,normal,RSSSF
 200304-0028,Kazma,Issam Sakin,26,,normal,RSSSF
 200304-0029,Al-Kuwait,Paulo Alessandro,59,,normal,RSSSF
 200304-0029,Al-Kuwait,Denis Oliveira,79,,normal,RSSSF
@@ -726,7 +726,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0037,Al-Qadsia de Kuwait City,Khalaf Al-Salama,25,,normal,RSSSF
 200304-0038,Al-Nasr de Jleeb Al-Shuyoukh,Hamad Al-Harbi,1,,normal,RSSSF
 200304-0038,Al-Salmiya,Ali Abdulridha,4,,normal,RSSSF
-200304-0039,Al-Tadamon de Farwaniya,Abbdulaziz Ashwan,45,,normal,RSSSF
+200304-0039,Al-Tadamon de Farwaniya,Abdulaziz Ashwan,45,,normal,RSSSF
 200304-0039,Al-Tadamon de Farwaniya,Hassan Salman,81,,normal,RSSSF
 200304-0039,Al-Tadamon de Farwaniya,Edu,89,,normal,RSSSF
 200304-0039,Kazma,Marcio Hernandez,32,,normal,RSSSF
@@ -785,7 +785,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0060,Al-Sahel de Abu Halifa,Ahmed Ajab,83,,normal,RSSSF
 200304-0060,Al-Sahel de Abu Halifa,Ahmed Ajab,84,,normal,RSSSF
 200304-0061,Al-Qadsia de Kuwait City,Glaucio,11,,normal,RSSSF
-200304-0062,Khaitan,Yaaqoub Douma,69,,normal,RSSSF
+200304-0062,Khaitan,Ya'aqoub Douma,69,,normal,RSSSF
 200304-0062,Khaitan,Walid Ali,82,,normal,RSSSF
 200304-0064,Kazma,Marcio Hernandez,49,,normal,RSSSF
 200304-0065,Al-Jahra,Fahad Ali,81,,normal,RSSSF
@@ -803,7 +803,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0069,Al-Shabab de Ahmadi,Ali Al-Mulla,2,,normal,RSSSF
 200304-0069,Al-Shabab de Ahmadi,Paulo Anderson,40,,normal,RSSSF
 200304-0070,Al-Salmiya,Thamer Al-Marta,59,,normal,RSSSF
-200304-0070,Al-Salmiya,Saeed Al-Kharazi,73,,normal,RSSSF
+200304-0070,Al-Salmiya,Saeed Kharazi,73,,normal,RSSSF
 200304-0070,Al-Sulaibikhat,Sami Anad,81,,normal,RSSSF
 200304-0071,Al-Salmiya,Jarrah Abdullatif,33,,normal,RSSSF
 200304-0071,Al-Salmiya,Jassem Al-Houwaidi,50,,normal,RSSSF
@@ -811,7 +811,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0071,Al-Salmiya,Bashar Abdullah,85,,normal,RSSSF
 200304-0071,Al-Salmiya,Hussein Al-Khodari,89,,normal,RSSSF
 200304-0072,Al-Tadamon de Farwaniya,Sattam Al-Shemmari,26,,normal,RSSSF
-200304-0072,Al-Tadamon de Farwaniya,Adulaziz Ashwan,57,,normal,RSSSF
+200304-0072,Al-Tadamon de Farwaniya,Abdulaziz Ashwan,57,,normal,RSSSF
 200304-0072,Al-Tadamon de Farwaniya,Fahad Dabes,90,,normal,RSSSF
 200304-0073,Khaitan,Walid Ali,30,,penalti,RSSSF
 200304-0073,Khaitan,Faysal Al-Waqyan,62,,normal,RSSSF
@@ -820,7 +820,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0074,Al-Jahra,Walid Nasser,24,,normal,RSSSF
 200304-0075,Al-Arabi de Kuwait City,Firas Al-Khatib,29,,penalti,RSSSF
 200304-0075,Al-Arabi de Kuwait City,Mohamed Ashkenani,78,,normal,RSSSF
-200304-0075,Al-Arabi de Kuwait City,Jassem Al-Ouwayssi,90,,normal,RSSSF
+200304-0075,Al-Arabi de Kuwait City,Jassem Al-Owayssi,90,,normal,RSSSF
 200304-0075,Al-Qadsia de Kuwait City,Khalaf Al-Salama,79,,normal,RSSSF
 200304-0076,Kazma,Mohamed Al-Abbad,18,,normal,RSSSF
 200304-0076,Kazma,Issam Sakin,55,,normal,RSSSF
@@ -839,7 +839,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0080,Al-Qadsia de Kuwait City,Glaucio,44,,normal,RSSSF
 200304-0080,Al-Qadsia de Kuwait City,Khalaf Al-Salama,47,,normal,RSSSF
 200304-0081,Al-Salmiya,Bashar Abdullah,35,,normal,RSSSF
-200304-0081,Al-Salmiya,Abdulaziz Al-Ali,87,,normal,RSSSF
+200304-0081,Al-Salmiya,Abdulaziz Ali,87,,normal,RSSSF
 200304-0082,Al-Kuwait,Ahmed Sbeih,8,,normal,RSSSF
 200304-0082,Al-Tadamon de Farwaniya,Fahad Ayedh,41,,normal,RSSSF
 200304-0083,Al-Nasr de Jleeb Al-Shuyoukh,Fahad Al-Adwani,19,,normal,RSSSF
@@ -900,12 +900,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0003,Al-Yarmouk de Mishref,William Oliveira,26,,normal,RSSSF
 200405-0003,Al-Yarmouk de Mishref,Mohamed Habib,28,,normal,RSSSF
 200405-0004,Al-Fahaheel,Mohamed Adnan,77,,normal,RSSSF
-200405-0006,Al-Arabi de Kuwait City,Ya'akoub Goma,6,,normal,RSSSF
+200405-0006,Al-Arabi de Kuwait City,Yaakoub Gouma,6,,normal,RSSSF
 200405-0006,Al-Sahel de Abu Halifa,Celiso Abdul,90,,normal,RSSSF
 200405-0008,Al-Kuwait,Abdullah Nahar,51,,normal,RSSSF
 200405-0008,Al-Kuwait,Vampeta,72,,normal,RSSSF
 200405-0009,Al-Qadsia de Kuwait City,Khalaf Al-Salama,21,,normal,RSSSF
-200405-0009,Al-Qadsia de Kuwait City,Sido Traore,87,,normal,RSSSF
+200405-0009,Al-Qadsia de Kuwait City,Sido Traoré,87,,normal,RSSSF
 200405-0010,Al-Salmiya,Saoud Fraydoun,68,,normal,RSSSF
 200405-0010,Al-Salmiya,Eka Dumba,79,,normal,RSSSF
 200405-0011,Al-Kuwait,Vampeta,18,,normal,RSSSF
@@ -939,13 +939,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0020,Al-Arabi de Kuwait City,Khaled Khalaf,69,,normal,RSSSF
 200405-0021,Al-Sulaibikhat,Meshari Anad,30,,normal,RSSSF
 200405-0021,Al-Sulaibikhat,Mohamed Awda,36,,normal,RSSSF
-200405-0021,Al-Sulaibikhat,Meshal zyab,75,,normal,RSSSF
+200405-0021,Al-Sulaibikhat,Meshal Zyab,75,,normal,RSSSF
 200405-0021,Al-Fahaheel,Ali Sobhi,76,,normal,RSSSF
 200405-0022,Kazma,Fahad Al-Fahad,25,,normal,RSSSF
 200405-0022,Kazma,Mohamed Al-Abbad,36,,normal,RSSSF
-200405-0022,Kazma,Marcio Hernández,57,,normal,RSSSF
+200405-0022,Kazma,Marcio Hernandez,57,,normal,RSSSF
 200405-0023,Al-Arabi de Kuwait City,Firas Al-Khatib,16,,normal,RSSSF
-200405-0023,Al-Qadsia de Kuwait City,Badr Al-Mutawah,76,,penalti,RSSSF
+200405-0023,Al-Qadsia de Kuwait City,Badr Al-Mutawwah,76,,penalti,RSSSF
 200405-0023,Al-Qadsia de Kuwait City,Saqr Khodair,83,,normal,RSSSF
 200405-0024,Al-Salmiya,Eka Dumba Ozoma,20,,normal,RSSSF
 200405-0024,Al-Salmiya,Charles Dago,26,,normal,RSSSF
@@ -992,7 +992,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0036,Al-Tadamon de Farwaniya,Fahad Dabes,49,,normal,RSSSF
 200405-0036,Al-Arabi de Kuwait City,Yaakoub Gouma,45,,normal,RSSSF
 200405-0037,Al-Sahel de Abu Halifa,Khaled Ali,7,,normal,RSSSF
-200405-0038,Al-Qadsia de Kuwait City,Sido Traore,26,,normal,RSSSF
+200405-0038,Al-Qadsia de Kuwait City,Sido Traoré,26,,normal,RSSSF
 200405-0038,Al-Qadsia de Kuwait City,Khalaf Al-Salama,40,,normal,RSSSF
 200405-0038,Al-Kuwait,Meshal Humayyed,71,,normal,RSSSF
 200405-0039,Al-Sulaibikhat,Mohamed Awda,5,,normal,RSSSF
@@ -1020,7 +1020,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0047,Al-Qadsia de Kuwait City,Abel Oliveira,46,,normal,RSSSF
 200405-0047,Al-Qadsia de Kuwait City,Abel Oliveira,54,,normal,RSSSF
 200405-0047,Al-Qadsia de Kuwait City,Mohamed Rashed,86,,normal,RSSSF
-200405-0048,Al-Kuwait,Abdulah Nahar,25,,normal,RSSSF
+200405-0048,Al-Kuwait,Abdullah Nahar,25,,normal,RSSSF
 200405-0048,Al-Kuwait,Meshal Humayyed,28,,normal,RSSSF
 200405-0048,Al-Kuwait,Talal Youssouf,64,,normal,RSSSF
 200405-0048,Al-Kuwait,Talal Youssouf,73,,normal,RSSSF
@@ -1033,7 +1033,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0053,Al-Shabab de Ahmadi,Ahmed Al-Eydan,60,,contra,RSSSF
 200405-0054,Al-Qadsia de Kuwait City,Sido Traoré,86,,normal,RSSSF
 200405-0054,Al-Yarmouk de Mishref,Hashem Al-Ramzi,15,,normal,RSSSF
-200405-0054,Al-Yarmouk de Mishref,Mubarak Al-Namsh,72,,normal,RSSSF
+200405-0054,Al-Yarmouk de Mishref,Mubarak Al-Namash,72,,normal,RSSSF
 200405-0055,Khaitan,Hussein Mostaheel,75,,normal,RSSSF
 200405-0055,Khaitan,Ismail Dashti,79,,normal,RSSSF
 200405-0055,Al-Sulaibikhat,Meshal Zyab,31,,normal,RSSSF
@@ -1084,13 +1084,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0071,Al-Salmiya,Nasser Al-Othman,90,,normal,RSSSF
 200405-0072,Al-Kuwait,Faraj Laheeb,30,,normal,RSSSF
 200405-0072,Al-Kuwait,Abdullah Nahar,88,,normal,RSSSF
-200405-0073,Al-Jahra,Saad Nazal,40,,normal,RSSSF
+200405-0073,Al-Jahra,Saad Nazzal,40,,normal,RSSSF
 200405-0074,Kazma,Nawaf Al-Humaydan,90,,normal,RSSSF
 200405-0075,Al-Sahel de Abu Halifa,Imad Ben-Rabeh,74,,normal,RSSSF
 200405-0075,Al-Sahel de Abu Halifa,Meshari Barrak,90,,normal,RSSSF
 200405-0075,Al-Qadsia de Kuwait City,Fayez Bandar,11,,normal,RSSSF
 200405-0075,Al-Qadsia de Kuwait City,Goran Stepanovic,34,,normal,RSSSF
-200405-0075,Al-Qadsia de Kuwait City,Badr Al-Motawwah,63,,normal,RSSSF
+200405-0075,Al-Qadsia de Kuwait City,Badr Al-Mutawwah,63,,normal,RSSSF
 200405-0075,Al-Qadsia de Kuwait City,Ahmed Al-Bloushi,77,,normal,RSSSF
 200405-0075,Al-Qadsia de Kuwait City,Ahmed Al-Bloushi,84,,normal,RSSSF
 200405-0076,Al-Arabi de Kuwait City,Firas Al-Khatib,76,,normal,RSSSF
@@ -1117,7 +1117,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0081,Al-Fahaheel,Mohamed Keita Ibrahim,61,,normal,RSSSF
 200405-0081,Al-Fahaheel,Mohamed Keita Ibrahim,75,,normal,RSSSF
 200405-0081,Al-Tadamon de Farwaniya,Mohamed Salah Abou-Greyshah,20,,normal,RSSSF
-200405-0081,Al-Tadamon de Farwaniya,Abdullah Mshaylah,36,,normal,RSSSF
+200405-0081,Al-Tadamon de Farwaniya,Abdullah Moshayleh,36,,normal,RSSSF
 200405-0082,Al-Kuwait,Faraj Laheeb,15,,normal,RSSSF
 200405-0082,Al-Kuwait,Mubarak Abdulaziz,51,,normal,RSSSF
 200405-0082,Al-Kuwait,Youssouf Al-Youha,65,,normal,RSSSF
@@ -1139,7 +1139,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0088,Al-Sulaibikhat,Peter Akwadle,4,,normal,RSSSF
 200405-0089,Al-Arabi de Kuwait City,Firas Al-Khatib,4,,normal,RSSSF
 200405-0089,Al-Arabi de Kuwait City,Malek Al-Qallaf,56,,penalti,RSSSF
-200405-0089,Al-Arabi de Kuwait City,Abdullah Al-Motawwah,67,,normal,RSSSF
+200405-0089,Al-Arabi de Kuwait City,Abdullah Al-Mutawwah,67,,normal,RSSSF
 200405-0089,Al-Fahaheel,Kofi Ake,73,,normal,RSSSF
 200405-0090,Al-Sahel de Abu Halifa,Ahmed Ajab,12,,normal,RSSSF
 200405-0090,Al-Sahel de Abu Halifa,Ahmed Ajab,35,,normal,RSSSF
@@ -1148,7 +1148,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0090,Al-Sahel de Abu Halifa,Khaled Nassar,44,,normal,RSSSF
 200405-0090,Al-Sahel de Abu Halifa,Seif Faleh,65,,normal,RSSSF
 200405-0090,Al-Sahel de Abu Halifa,Youssouf Dabes,68,,normal,RSSSF
-200405-0090,Al-Tadamon de Farwaniya,Abdullah Mshayleh,61,,normal,RSSSF
+200405-0090,Al-Tadamon de Farwaniya,Abdullah Moshayleh,61,,normal,RSSSF
 200405-0090,Al-Tadamon de Farwaniya,Fahad Ayedh,78,,normal,RSSSF
 200405-0090,Al-Tadamon de Farwaniya,Sattam Al-Shemmari,89,,normal,RSSSF
 200405-0091,Kazma,Dawood Abdulaziz,50,,normal,RSSSF
@@ -1175,7 +1175,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0103,Al-Arabi de Kuwait City,Firas Al-Khatib,16,,normal,RSSSF
 200405-0103,Al-Arabi de Kuwait City,Firas Al-Khatib,49,,normal,RSSSF
 200405-0103,Al-Arabi de Kuwait City,Firas Al-Khatib,84,,normal,RSSSF
-200405-0103,Al-Arabi de Kuwait City,Khaled Kahalf,52,,normal,RSSSF
+200405-0103,Al-Arabi de Kuwait City,Khaled Khalaf,52,,normal,RSSSF
 200506-0001,Al-Arabi de Kuwait City,Raja Rafee,9,,normal,RSSSF
 200506-0001,Al-Arabi de Kuwait City,Firas Al-Khatib,65,,normal,RSSSF
 200506-0001,Al-Arabi de Kuwait City,Mohamed Jarragh,87,,normal,RSSSF
@@ -1190,7 +1190,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0003,Al-Salmiya,Saleh Al-Briki,60,,normal,RSSSF
 200506-0004,Al-Sahel de Abu Halifa,Mohamed Ajab,12,,normal,RSSSF
 200506-0004,Al-Tadamon de Farwaniya,Abdullah Mshaylah,44,,normal,RSSSF
-200506-0005,Al-Qadsia de Kuwait City,Nhair Al-Shemmari,17,,normal,RSSSF
+200506-0005,Al-Qadsia de Kuwait City,Nheir Al-Shemmari,17,,normal,RSSSF
 200506-0005,Al-Qadsia de Kuwait City,Ahmed Al-Bloushi,29,,normal,RSSSF
 200506-0005,Al-Qadsia de Kuwait City,Ahmed Al-Bloushi,58,,normal,RSSSF
 200506-0005,Al-Qadsia de Kuwait City,Saleh Al-Sheikh,70,,normal,RSSSF
@@ -1212,7 +1212,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0008,Al-Yarmouk de Mishref,Abdullah Ibrahim,55,,normal,RSSSF
 200506-0009,Al-Shabab de Ahmadi,Zeeb Al-Qahtani,38,,normal,RSSSF
 200506-0009,Al-Jahra,Adel Al-Zaher,22,,normal,RSSSF
-200506-0009,Al-Jahra,Abdulaiz Farraj,66,,normal,RSSSF
+200506-0009,Al-Jahra,Abdulaziz Farraj,66,,normal,RSSSF
 200506-0010,Al-Tadamon de Farwaniya,Sattam Al-Shemmari,71,,normal,RSSSF
 200506-0010,Al-Arabi de Kuwait City,Firas Al-Khatib,44,,normal,RSSSF
 200506-0011,Al-Qadsia de Kuwait City,Ahmed Al-Bloushi,29,,normal,RSSSF
@@ -1226,7 +1226,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0014,Al-Kuwait,Mohamed Armomen,39,,normal,RSSSF
 200506-0014,Al-Kuwait,Youssef Al-Youha,22,,normal,RSSSF
 200506-0014,Al-Kuwait,Adel Aqla,56,,normal,RSSSF
-200506-0015,Al-Jahra,Abdulaziz Al-Farraj,26,,normal,RSSSF
+200506-0015,Al-Jahra,Abdulaziz Farraj,26,,normal,RSSSF
 200506-0015,Al-Qadsia de Kuwait City,Khalaf Al-Salama,37,,normal,RSSSF
 200506-0015,Al-Qadsia de Kuwait City,Khalaf Al-Salama,73,,normal,RSSSF
 200506-0016,Al-Sulaibikhat,Adel Al-Haddad,86,,normal,RSSSF
@@ -1247,8 +1247,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0021,Al-Arabi de Kuwait City,Firas Al-Khatib,59,,normal,RSSSF
 200506-0021,Al-Arabi de Kuwait City,Saoud Suwayyed,81,,normal,RSSSF
 200506-0022,Al-Fahaheel,Moussa Traore,12,,normal,RSSSF
-200506-0023,Al-Jahra,Adel Zaher,12,,normal,RSSSF
-200506-0023,Al-Jahra,Abdulaziz Al-Farraj,50,,normal,RSSSF
+200506-0023,Al-Jahra,Adel Al-Zaher,12,,normal,RSSSF
+200506-0023,Al-Jahra,Abdulaziz Farraj,50,,normal,RSSSF
 200506-0023,Al-Tadamon de Farwaniya,Zakaria Olembe,40,,normal,RSSSF
 200506-0023,Al-Tadamon de Farwaniya,Youssef Al-Msheyfri,81,,normal,RSSSF
 200506-0024,Al-Kuwait,Faraj Laheeb,4,,normal,RSSSF
@@ -1371,7 +1371,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0061,Al-Kuwait,Mohamed Armomen,27,,normal,RSSSF
 200506-0061,Al-Kuwait,Mohamed Armomen,61,,normal,RSSSF
 200506-0061,Al-Kuwait,Hussein Ali Baba,73,,normal,RSSSF
-200506-0061,Al-Tadamon de Farwaniya,Abdullah Msheylah,63,,normal,RSSSF
+200506-0061,Al-Tadamon de Farwaniya,Abdullah Mshaylah,63,,normal,RSSSF
 200506-0062,Al-Sulaibikhat,Abdulrahman Al-Tarqi,37,,normal,RSSSF
 200506-0062,Al-Shabab de Ahmadi,Nayef Al-Ajami,11,,normal,RSSSF
 200506-0062,Al-Shabab de Ahmadi,Miroslav Jovanovic,61,,normal,RSSSF
@@ -1379,7 +1379,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0062,Al-Shabab de Ahmadi,Mohamed Fatis,88,,normal,RSSSF
 200506-0063,Khaitan,Mohamed Othman,21,,normal,RSSSF
 200506-0063,Khaitan,Sultan Farhan,81,,normal,RSSSF
-200506-0063,Al-Jahra,Abdulaziz Al-Farraj,89,,normal,RSSSF
+200506-0063,Al-Jahra,Abdulaziz Farraj,89,,normal,RSSSF
 200506-0064,Al-Qadsia de Kuwait City,Abdulrahman Al-Moussa,47,,normal,RSSSF
 200506-0064,Al-Qadsia de Kuwait City,Lucio,55,,normal,RSSSF
 200506-0064,Al-Qadsia de Kuwait City,Badr Al-Motawah,85,,normal,RSSSF
@@ -1393,7 +1393,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0067,Al-Kuwait,Walid Ali,81,,normal,RSSSF
 200506-0068,Al-Shabab de Ahmadi,Abdulrahman Badr,35,,normal,RSSSF
 200506-0068,Al-Fahaheel,Moussa Traore,18,,normal,RSSSF
-200506-0068,Al-Fahaheel,Ahmed Al-Omayr,89,,penalti,RSSSF
+200506-0068,Al-Fahaheel,Ahmed Omayr,89,,penalti,RSSSF
 200506-0070,Al-Jahra,Abdulaziz Farraj,63,,normal,RSSSF
 200506-0070,Al-Sulaibikhat,Fred Abiagot,43,,normal,RSSSF
 200506-0070,Al-Sulaibikhat,Suwaid Obaid,75,,normal,RSSSF
@@ -1431,7 +1431,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0084,Al-Shabab de Ahmadi,Abdulrahman Badr,26,,normal,RSSSF
 200506-0084,Al-Sahel de Abu Halifa,Saif Faleh,66,,normal,RSSSF
 200506-0085,Khaitan,Mohamed Othman,57,,normal,RSSSF
-200506-0085,Al-Yarmouk de Mishref,Abdulaziz Al-Faylakawi,7,,penalti,RSSSF
+200506-0085,Al-Yarmouk de Mishref,Abdulaziz Faylakawi,7,,penalti,RSSSF
 200506-0086,Al-Arabi de Kuwait City,Nawaf Showayeh,21,,normal,RSSSF
 200506-0086,Al-Arabi de Kuwait City,Firas Al-Khatib,29,,normal,RSSSF
 200506-0086,Al-Arabi de Kuwait City,Raja Rafee,81,,normal,RSSSF
@@ -1490,7 +1490,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0107,Al-Sulaibikhat,Meshal Saad,31,,normal,RSSSF
 200506-0107,Al-Sulaibikhat,Hussein Al-Handal,77,,normal,RSSSF
 200506-0108,Al-Tadamon de Farwaniya,Zachariah,6,,normal,RSSSF
-200506-0108,Al-Tadamon de Farwaniya,Fahad Ayed Al-Rashidi,75,,normal,RSSSF
+200506-0108,Al-Tadamon de Farwaniya,Fahad Ayedh Al-Rashidi,75,,normal,RSSSF
 200506-0108,Al-Shabab de Ahmadi,Abdullah Al-Dabbous,17,,normal,RSSSF
 200506-0109,Al-Nasr de Jleeb Al-Shuyoukh,Abdullah Mamdouh,63,,normal,RSSSF
 200506-0109,Al-Yarmouk de Mishref,Ali Adel,1,,normal,RSSSF

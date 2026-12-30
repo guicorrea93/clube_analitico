@@ -18,6 +18,12 @@
 - Regras comuns (30/12/2026): D-246 (d228: o dia com "?" da RSSSF fica, com "data incerta (a página: 15/05?)"; 1999/00);
   D-259 (fontes.rsssf_jogos: o jogo suspenso e completado depois, "abd" e "[remaining 10']", é um jogo só, com a data do
   início no pacote e a nota; 2008/09 e 2018/19); a ordem da classificação nas temporadas em fases (parte2.py, D-263).
+- 2º parecer da revisão (30/12/2026, docs/revisao/kuw-1.md): rebaixados de 1984/85 e 2009/10 (REBAIXADOS) e de 1999/00 e
+  2020/21 (parte2.REBAIXADOS_NOTA); 2017/18 vice Al-Qadsia e -3 do Al-Salmiya (explicacoes.VICE e PUNICAO); D-289 (3 pontos
+  por vitória de 1983/84 a 1993/94, com a nota da Wikipédia ar); a data de 2019/20 depois da volta de agosto
+  (fontes._setembro_depois_do_verao); o jogo dado sem placar de 2003/04 (explicacoes.AWD_SEM_PLACAR); o mando de 2 jogos de
+  2008/09 pelo ogol e pelo Soccerway (trocar_mando); as grafias do mesmo jogador (juntar_grafias); os excluídos de
+  1980/81 sem posição; notas de 1980/81, 2002/03, 2017/18 e dos artilheiros (ARTILHEIRO_NOTA).
 
 Uso: python coleta/kuw-1/importar.py [temporada ...]   (ex.: 1983/84 2010/11)
 """
@@ -40,7 +46,8 @@ import kooora as K  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_kuw import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, AWD_SEM_GOLS, JOGO_CORRIGE, RODADA_REPETIDA, TABELA_RSSSF, VICE  # noqa: E402
+from explicacoes import (AWD, AWD_SEM_GOLS, GRAFIAS, JOGO_CORRIGE, MANDO_TROCADO, NOTA_JOGO, PUNICAO,  # noqa: E402
+                         RODADA_REPETIDA, TABELA_RSSSF, VICE)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -64,7 +71,18 @@ TABELA_WIKI: set = set()
 SEM_JOGOS_RSSSF: set = set()
 # rebaixados que a tabela não marca: temporada -> {clube: motivo}
 REBAIXADOS = {"1977/78": {"Al-Sulaibikhat": "perdeu a repescagem interna do rebaixamento (Al-Shabab 3-2 Solaybeekhat, "
-                                            "18/4/1978; RSSSF), que fica fora do pacote"}}
+                                            "18/4/1978; RSSSF), que fica fora do pacote"},
+              # KUW1-001 (revisão de 30/12/2026): RSSSF kuw85, "NB: top-5 plus Al-Yarmouk and Fehayheel (presumably after
+              # playoffs) remained at top level; remaining 7 clubs relegated"; nenhum dos 7 joga 1985/86
+              "1984/85": {c: "rebaixado na redução da liga a 7 clubes (RSSSF kuw85: \"top-5 plus Al-Yarmouk and Fehayheel "
+                             "... remained at top level; remaining 7 clubs relegated\")"
+                          for c in ("Al-Tadamon de Farwaniya", "Al-Jahra", "Al-Shabab de Ahmadi", "Al-Sahel de Abu Halifa",
+                                    "Al-Nasr de Jleeb Al-Shuyoukh", "Khaitan", "Al-Sulaibikhat")},
+              # KUW1-001: RSSSF kuw2010, "Promotion/Relegation Playoff [May 12] Tadamon 1-1 Jahra [6-7 pen] NB: Tadamon
+              # relegated, Jahra promoted"
+              "2009/10": {"Al-Tadamon de Farwaniya": "perdeu a repescagem contra o Al-Jahra (2ª divisão), 1-1 e 6-7 nos "
+                                                     "pênaltis (12/05/2010; RSSSF kuw2010: \"Tadamon relegated, Jahra "
+                                                     "promoted\"), que fica fora do pacote"}}
 TEXTO_TEMPORADA = {
     "1961/62": "a liga tinha times de colégio, de faculdade e da polícia (Thanwit Al-Shoike, Thanwit Kifan, Al-Kalia "
                "Al-Saneia, Al-Shorta); \"since 1963/64 only 'proper' sports or football clubs were represented\" (RSSSF)",
@@ -75,7 +93,10 @@ TEXTO_TEMPORADA = {
                "half season\"): ficam no fim da tabela, sem posição, com os 13 jogos que fizeram",
     "1983/84": "sem rebaixamento nem acesso (RSSSF: \"no relegation nor promotion\")",
     "2002/03": "a temporada parou em março de 2003 pela guerra do Iraque e voltou em outubro (RSSSF: \"season suspended "
-               "due to attack on Iraq and resumed in October\"): jogada toda em 2003",
+               "due to attack on Iraq and resumed in October\"): jogada toda em 2003; o Al-Sahel caiu (RSSSF: \"Relegated: "
+               "Al-Sahel\") e o Al-Nasr perdeu a repescagem (Al-Nasr 1-3 Khitan), mas a liga de 2003/04 passou a 14 clubes "
+               "e os dois ficaram (\"in January 2004, it was announced that the top level 2004 will comprise all 14 first "
+               "and second level clubs 2003\"): sem a marca de rebaixado",
     "2006/07": "o desempate do rebaixamento (Al-Arabi x Al-Tadamon, empatados em 6º) não foi jogado (RSSSF: \"relegation "
                "playoff cancelled after 3 postponements; both clubs remain at 1st level\")",
     "2015/16": "o Al-Tadamon não jogou (RSSSF: \"Al-Tadamon went bankrupt\"); voltou em 2016/17; o Al-Nasr x Al-Sahel da "
@@ -83,7 +104,8 @@ TEXTO_TEMPORADA = {
                "loss against both\"; \"2 more losses than wins and overall goal difference -6\"): no placar fica 0-3 ao "
                "mandante, e a tabela conta a derrota para os dois",
     "2003/04": "a volta da semifinal do 5º ao 8º lugar (Al-Shabab x Al-Tadamon) foi abandonada com 2-1 e dada ao Al-Shabab; "
-               "o placar dado, 3-0, é o que a RSSSF presume (\"presumably by 3-0\")",
+               "fica sem placar, com a vitória do Al-Shabab (D-59): o 3-0 é só o que a RSSSF presume (\"presumably by "
+               "3-0\")",
     "1998/99": "a temporada começou em janeiro de 1999 (RSSSF: \"season started only in January 1999 due to several other "
                "competitions\"); dois placares da primeira fase com dúvida na RSSSF (\"[0-1?]\"): ficam os da lista, que "
                "fecham a tabela",
@@ -92,12 +114,22 @@ TEXTO_TEMPORADA = {
     "2020/21": "fase de classificação em turno único (15 clubes); os 10 primeiros jogaram a \"Premier League\" (tabela "
                "nova, sem os pontos da primeira fase) e os 5 últimos a \"First League\", que é a 2ª divisão de 2021/22 e "
                "fica de fora (os 11º a 15º saem da fase de classificação)",
+    "2017/18": "o Al-Tadamon (8º) ficou na 1ª divisão com a ampliação da liga a 10 clubes (RSSSF: \"Tadamon reprieved "
+               "from relegation as top level was extended to 10 clubs for 2018/19\"), e o Al-Jahra (7º) ganhou a repescagem "
+               "(Jahra 6-0 Fehayheel, 22/04/2018; \"both remain at former level\"): ninguém caiu",
     "2016/17": "15 clubes (a volta do Al-Tadamon e a estreia do Burgan); 7 rebaixados, a liga passou a 8 clubes",
     "2019/20": "parada pela pandemia de covid-19 e retomada em agosto de 2020; ninguém caiu (RSSSF: \"no clubs were "
                "relegated and all five second level clubs promoted\")",
     "2025/26": "ninguém caiu: a liga passou a 12 clubes (RSSSF: \"eventually no clubs were relegated as the top level is "
                "extended to 12 clubs\")",
 }
+# D-289 (30/12/2026, KUW1-D1): de 1983/84 a 1993/94 fica a RSSSF, com 3 pontos por vitória, e a nota da divergência
+_D289 = ("pontos por vitória: 3, como na RSSSF (que cita o goalzz); a Wikipédia ar dá 2 pontos por vitória de 1981/82 a "
+         "1993/94, o que muda a ordem de clubes empatados (D-289: fica a RSSSF até uma 3ª fonte)")
+for _tp in ("1983/84", "1984/85", "1985/86", "1986/87", "1987/88", "1988/89", "1989/90", "1991/92", "1992/93", "1993/94"):
+    TEXTO_TEMPORADA[_tp] = "; ".join(x for x in (TEXTO_TEMPORADA.get(_tp), _D289) if x)
+TEXTO_TEMPORADA["1992/93"] += ("; vice: Al-Salmiya (27 pontos, à frente do Al-Qadsia pelo saldo); com 2 pontos por vitória, "
+                               "como na Wikipédia ar (Al-Arabi 21, Al-Qadsia 20, Al-Salmiya 19), o vice seria o Al-Qadsia")
 
 
 def tabela(jogos: list[dict], pv: int, sem_gols_awd: bool = False) -> dict[str, dict]:
@@ -327,6 +359,7 @@ def edicao(of: dict) -> dict:
             r["obs"].append(f"{viradas} jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)")
     if r["fonte_jogos"] == "RSSSF":
         mando_repetido(liga, og_conf + F.soccerway(tp), wr, r)
+        trocar_mando(r, liga, og_conf + F.soccerway(tp))
     idx = casar(liga, rj)
     # onde a RSSSF e a matriz da Wikipédia dão o mesmo placar e o ogol outro, fica o das duas
     if r["fonte_jogos"] == "ogol" and rj and wr:
@@ -507,6 +540,54 @@ def edicao(of: dict) -> dict:
     r["fases"] = fases(liga, bool(tab or liga))
     r["formato"] = formato(tp, r)
     return r
+
+
+# a 2ª fonte do artilheiro (D-75; KUW1-011): a Wikipédia ar (الدوري_الكويتي, "قائمة هدافي كل موسم")
+ARTILHEIRO_NOTA = {
+    ("2000/01", "Bashar Abdullah"): "confere com a Wikipédia ar (10 gols)",
+    ("2000/01", "Faraj Laheeb"): "só a RSSSF (a soma e a lista \"Topscorers\" da mesma página); a Wikipédia ar dá só o Bashar "
+                                    "Abdullah",
+    ("2001/02", "Malek John"): "confere com a Wikipédia ar (10 gols)",
+}
+
+
+def juntar_grafias(r: dict) -> None:
+    """KUW1-006: o mesmo jogador com outra grafia no mesmo clube e na mesma temporada fica na grafia mais usada
+    (explicacoes.GRAFIAS)."""
+    gr = GRAFIAS.get(r["tp"], {})
+    if not gr:
+        return
+    n = 0
+    for j in r["jogos"]:
+        for g in j["gols"]:
+            novo = gr.get(g["clube"], {}).get(g["jogador"])
+            if novo:
+                g["jogador"] = novo
+                n += 1
+    if n:
+        r["obs"].append(f"{n} gol(s) com a grafia do jogador unificada no clube (a RSSSF e o goalzz escrevem o mesmo "
+                        "jogador de vários jeitos)")
+
+
+def trocar_mando(r: dict, liga: list[dict], outras: list[dict]) -> None:
+    """KUW1-012: o mando trocado nos jogos de explicacoes.MANDO_TROCADO, só quando o ogol e o Soccerway dão os dois o
+    jogo com o mando e o placar invertidos no mesmo dia."""
+    tp = r["tp"]
+    for j in liga:
+        motivo = MANDO_TROCADO.get((tp, j["data"], j["mandante"], j["visitante"]))
+        if not motivo:
+            continue
+        m, v = j["mandante"], j["visitante"]
+        fontes_ = sorted({x["fonte"] for x in outras if (x["mandante"], x["visitante"], x["gm"], x["gv"], x["data"]) ==
+                          (v, m, j["gv"], j["gm"], j["data"])})
+        if fontes_ != ["Soccerway", "ogol"]:
+            r["difs"].append(f"mando de {m} x {v} ({j['data']}): sem as duas fontes ({fontes_})")
+            continue
+        antes = f"{m} {j['gm']}-{j['gv']} {v}"
+        j.update(mandante=v, visitante=m, gm=j["gv"], gv=j["gm"], lados_trocados=not j.get("lados_trocados"))
+        j["obs"].append(f"mando trocado: a RSSSF dá {antes}; o ogol e o Soccerway dão {v} {j['gm']}-{j['gv']} {m} no mesmo "
+                        f"dia ({motivo}: o mando não se deduz pelo returno)")
+        r["obs"].append(f"{v} x {m} ({j['data']}): mando pelo ogol e pelo Soccerway (a RSSSF dá {antes})")
 
 
 def _chave_nome(n: str) -> str:
@@ -695,9 +776,19 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
         if x["clube"] in REBAIXADOS.get(tp, {}):
             caiu = True
             obs_linha[x["clube"]] = REBAIXADOS[tp][x["clube"]]
+        pontos = x["pontos"]
+        if x["clube"] in PUNICAO.get(tp, {}):   # punição depois da tabela da fonte (KUW1-002)
+            pu, motivo = PUNICAO[tp][x["clube"]]
+            pontos += pu
+            ajuste = (ajuste or 0) + pu
+            obs_linha[x["clube"]] = f"{pu:+d} pontos: {motivo}"
+            r["obs"].append(f"{x['clube']}: {pu:+d} pontos depois da tabela da {r['fonte_tabela']} ({motivo})")
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
-        clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
-                    "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
+        # o excluído no meio da temporada ("-." da RSSSF, KUW1-010) fica sem número de posição
+        sem_pos = x.get("pos") is None and r["fonte_tabela"] == "RSSSF" and tp not in PARTICIPANTES
+        clf.append({"posicao": "" if sem_pos else i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"],
+                    "empates": x["e"], "derrotas": x["d"],
+                    "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": pontos, "ajuste_pontos": ajuste,
                     "situacao": sit, "fonte": r["fonte_tabela"] + (" (com o campeão da lista em cima)" if camp else ""),
                     "observacao": obs_linha.get(x["clube"], "")})
     return clf, pub
@@ -772,6 +863,11 @@ def main() -> None:
                     grafias[g["clube"]][g["jogador"]] += 1
     for r in res:
         autores_goalzz(r, grafias)
+        juntar_grafias(r)
+        for j in r["jogos"]:
+            nota = NOTA_JOGO.get((r["tp"], j["mandante"], j["visitante"]))
+            if nota:
+                j["obs"].append(nota)
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -791,7 +887,8 @@ def main() -> None:
                          "gols no agregado, gols fora de casa, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j["data"] or "", j.get("rodada") or 0))
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "",
+                                                j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
@@ -843,7 +940,8 @@ def main() -> None:
                 for p_, c in por.items():
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"
+                                              + (f"; {ARTILHEIRO_NOTA[(tp, p_)]}" if (tp, p_) in ARTILHEIRO_NOTA else "")})
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",

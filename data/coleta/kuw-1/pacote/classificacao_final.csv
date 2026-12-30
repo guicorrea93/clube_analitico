@@ -147,8 +147,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1980/81,10,Al-Shabab de Ahmadi,24,2,5,17,21,63,9,,,RSSSF (com o campeão da lista em cima),
 1980/81,11,Khaitan,24,2,2,20,27,79,6,,,RSSSF (com o campeão da lista em cima),
 1980/81,12,Al-Jahra,24,2,2,20,17,69,6,,,RSSSF (com o campeão da lista em cima),
-1980/81,13,Al-Tadamon de Farwaniya,13,6,3,4,19,14,15,,,RSSSF (com o campeão da lista em cima),excluído no meio da temporada (RSSSF: sem posição)
-1980/81,14,Al-Sulaibikhat,13,3,3,7,21,24,9,,,RSSSF (com o campeão da lista em cima),excluído no meio da temporada (RSSSF: sem posição)
+1980/81,,Al-Tadamon de Farwaniya,13,6,3,4,19,14,15,,,RSSSF (com o campeão da lista em cima),excluído no meio da temporada (RSSSF: sem posição)
+1980/81,,Al-Sulaibikhat,13,3,3,7,21,24,9,,,RSSSF (com o campeão da lista em cima),excluído no meio da temporada (RSSSF: sem posição)
 1981/82,1,Al-Arabi de Kuwait City,26,18,6,2,50,12,42,,campeao,RSSSF (com o campeão da lista em cima),
 1981/82,2,Al-Qadsia de Kuwait City,26,14,9,3,41,22,37,,,RSSSF (com o campeão da lista em cima),
 1981/82,3,Al-Salmiya,26,14,9,3,38,22,37,,,RSSSF (com o campeão da lista em cima),
@@ -196,15 +196,15 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1984/85,3,Kazma,26,16,6,4,44,22,54,,,RSSSF (com o campeão da lista em cima),
 1984/85,4,Al-Salmiya,26,12,8,6,41,24,44,,,RSSSF (com o campeão da lista em cima),
 1984/85,5,Al-Qadsia de Kuwait City,26,12,5,9,55,32,41,,,RSSSF (com o campeão da lista em cima),
-1984/85,6,Al-Tadamon de Farwaniya,26,11,7,8,35,33,40,,,RSSSF (com o campeão da lista em cima),
-1984/85,7,Al-Jahra,26,10,7,9,37,33,37,,,RSSSF (com o campeão da lista em cima),
+1984/85,6,Al-Tadamon de Farwaniya,26,11,7,8,35,33,40,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado na redução da liga a 7 clubes (RSSSF kuw85: ""top-5 plus Al-Yarmouk and Fehayheel ... remained at top level; remaining 7 clubs relegated"")"
+1984/85,7,Al-Jahra,26,10,7,9,37,33,37,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado na redução da liga a 7 clubes (RSSSF kuw85: ""top-5 plus Al-Yarmouk and Fehayheel ... remained at top level; remaining 7 clubs relegated"")"
 1984/85,8,Al-Yarmouk de Mishref,26,10,5,11,32,37,35,,,RSSSF (com o campeão da lista em cima),
 1984/85,9,Al-Fahaheel,26,7,10,9,32,31,31,,,RSSSF (com o campeão da lista em cima),
-1984/85,10,Al-Shabab de Ahmadi,26,8,6,12,35,42,30,,,RSSSF (com o campeão da lista em cima),
-1984/85,11,Al-Sahel de Abu Halifa,26,6,4,16,21,45,22,,,RSSSF (com o campeão da lista em cima),
-1984/85,12,Al-Nasr de Jleeb Al-Shuyoukh,26,4,5,17,30,57,17,,,RSSSF (com o campeão da lista em cima),
-1984/85,13,Khaitan,26,3,7,16,24,57,16,,,RSSSF (com o campeão da lista em cima),
-1984/85,14,Al-Sulaibikhat,26,2,2,22,14,79,8,,,RSSSF (com o campeão da lista em cima),
+1984/85,10,Al-Shabab de Ahmadi,26,8,6,12,35,42,30,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado na redução da liga a 7 clubes (RSSSF kuw85: ""top-5 plus Al-Yarmouk and Fehayheel ... remained at top level; remaining 7 clubs relegated"")"
+1984/85,11,Al-Sahel de Abu Halifa,26,6,4,16,21,45,22,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado na redução da liga a 7 clubes (RSSSF kuw85: ""top-5 plus Al-Yarmouk and Fehayheel ... remained at top level; remaining 7 clubs relegated"")"
+1984/85,12,Al-Nasr de Jleeb Al-Shuyoukh,26,4,5,17,30,57,17,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado na redução da liga a 7 clubes (RSSSF kuw85: ""top-5 plus Al-Yarmouk and Fehayheel ... remained at top level; remaining 7 clubs relegated"")"
+1984/85,13,Khaitan,26,3,7,16,24,57,16,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado na redução da liga a 7 clubes (RSSSF kuw85: ""top-5 plus Al-Yarmouk and Fehayheel ... remained at top level; remaining 7 clubs relegated"")"
+1984/85,14,Al-Sulaibikhat,26,2,2,22,14,79,8,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado na redução da liga a 7 clubes (RSSSF kuw85: ""top-5 plus Al-Yarmouk and Fehayheel ... remained at top level; remaining 7 clubs relegated"")"
 1985/86,1,Kazma,12,8,2,2,21,8,26,,campeao,RSSSF (com o campeão da lista em cima),
 1985/86,2,Al-Qadsia de Kuwait City,12,7,3,2,20,10,24,,,RSSSF (com o campeão da lista em cima),
 1985/86,3,Al-Arabi de Kuwait City,12,5,4,3,11,10,19,,,RSSSF (com o campeão da lista em cima),
@@ -351,12 +351,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999/00,6,Al-Tadamon de Farwaniya,23,9,2,12,32,44,29,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do título, 6º"
 1999/00,7,Al-Arabi de Kuwait City,27,14,11,2,57,18,53,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 7º"
 1999/00,8,Al-Nasr de Jleeb Al-Shuyoukh,27,13,11,3,48,29,50,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 8º"
-1999/00,9,Al-Shabab de Ahmadi,27,10,6,11,33,37,36,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 9º"
-1999/00,10,Al-Sahel de Abu Halifa,27,6,7,14,29,47,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 10º"
-1999/00,11,Khaitan,27,6,10,11,33,41,28,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 11º"
-1999/00,12,Al-Yarmouk de Mishref,27,9,8,10,29,36,35,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 12º"
-1999/00,13,Al-Fahaheel,27,6,9,12,35,47,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 13º"
-1999/00,14,Al-Sulaibikhat,27,2,6,19,26,80,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 14º"
+1999/00,9,Al-Shabab de Ahmadi,27,10,6,11,33,37,36,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 9º; rebaixado: não ficou entre os 2 primeiros do grupo do rebaixamento (RSSSF kuw00: a linha tracejada depois do 8º e ""Promoted: Al-Arabi and Al-Nasr""; não joga 2000/01)"
+1999/00,10,Al-Sahel de Abu Halifa,27,6,7,14,29,47,25,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 10º; rebaixado: não ficou entre os 2 primeiros do grupo do rebaixamento (RSSSF kuw00: a linha tracejada depois do 8º e ""Promoted: Al-Arabi and Al-Nasr""; não joga 2000/01)"
+1999/00,11,Khaitan,27,6,10,11,33,41,28,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 11º; rebaixado: não ficou entre os 2 primeiros do grupo do rebaixamento (RSSSF kuw00: a linha tracejada depois do 8º e ""Promoted: Al-Arabi and Al-Nasr""; não joga 2000/01)"
+1999/00,12,Al-Yarmouk de Mishref,27,9,8,10,29,36,35,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 12º; rebaixado: não ficou entre os 2 primeiros do grupo do rebaixamento (RSSSF kuw00: a linha tracejada depois do 8º e ""Promoted: Al-Arabi and Al-Nasr""; não joga 2000/01)"
+1999/00,13,Al-Fahaheel,27,6,9,12,35,47,27,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 13º; rebaixado: não ficou entre os 2 primeiros do grupo do rebaixamento (RSSSF kuw00: a linha tracejada depois do 8º e ""Promoted: Al-Arabi and Al-Nasr""; não joga 2000/01)"
+1999/00,14,Al-Sulaibikhat,27,2,6,19,26,80,12,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo do rebaixamento, 14º; rebaixado: não ficou entre os 2 primeiros do grupo do rebaixamento (RSSSF kuw00: a linha tracejada depois do 8º e ""Promoted: Al-Arabi and Al-Nasr""; não joga 2000/01)"
 2000/01,1,Al-Kuwait,14,8,4,2,22,11,28,,campeao,RSSSF (com o campeão da lista em cima),
 2000/01,2,Al-Salmiya,14,7,3,4,21,15,24,,,RSSSF (com o campeão da lista em cima),
 2000/01,3,Al-Arabi de Kuwait City,14,6,6,2,15,10,24,,,RSSSF (com o campeão da lista em cima),
@@ -454,7 +454,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009/10,4,Kazma,21,11,4,6,40,26,37,,,RSSSF (com o campeão da lista em cima),
 2009/10,5,Al-Arabi de Kuwait City,21,7,9,5,31,17,30,,,RSSSF (com o campeão da lista em cima),
 2009/10,6,Al-Salmiya,21,5,5,11,24,44,20,,,RSSSF (com o campeão da lista em cima),
-2009/10,7,Al-Tadamon de Farwaniya,21,2,2,17,13,45,8,,,RSSSF (com o campeão da lista em cima),
+2009/10,7,Al-Tadamon de Farwaniya,21,2,2,17,13,45,8,,rebaixado,RSSSF (com o campeão da lista em cima),"perdeu a repescagem contra o Al-Jahra (2ª divisão), 1-1 e 6-7 nos pênaltis (12/05/2010; RSSSF kuw2010: ""Tadamon relegated, Jahra promoted""), que fica fora do pacote"
 2009/10,8,Al-Sulaibikhat,21,2,0,19,15,60,6,,rebaixado,RSSSF (com o campeão da lista em cima),
 2010/11,1,Al-Qadsia de Kuwait City,21,16,3,2,47,10,51,,campeao,RSSSF (com o campeão da lista em cima),
 2010/11,2,Al-Kuwait,21,14,5,2,46,17,47,,,RSSSF (com o campeão da lista em cima),
@@ -537,8 +537,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2016/17,14,Al-Sulaibikhat,28,5,6,17,27,41,21,,rebaixado,RSSSF (com o campeão da lista em cima),
 2016/17,15,Burgan,28,3,2,23,23,90,11,,rebaixado,RSSSF (com o campeão da lista em cima),
 2017/18,1,Al-Kuwait,21,15,4,2,51,18,49,,campeao,RSSSF (com o campeão da lista em cima),
-2017/18,2,Al-Salmiya,21,10,3,8,31,32,33,,,RSSSF (com o campeão da lista em cima),
-2017/18,3,Al-Qadsia de Kuwait City,21,9,6,6,37,25,33,,,RSSSF (com o campeão da lista em cima),
+2017/18,2,Al-Qadsia de Kuwait City,21,9,6,6,37,25,33,,,RSSSF (com o campeão da lista em cima),
+2017/18,3,Al-Salmiya,21,10,3,8,31,32,30,-3,,RSSSF (com o campeão da lista em cima),"-3 pontos: a FIFA tirou 3 pontos do Al-Salmiya na liga 2017/18 em 23/06/2018, por dívida com o técnico (kora.com, 23/06/2018, cópia do Web Archive: ""قرر الاتحاد الدولي لكرة القدم فيفا خصم ثلاث نقاط من نادي السالمية""; o porta-voz da federação: o Al-Salmiya cai para 3º, trocando de lugar com o Al-Qadsia; a Wikipédia ar 2017-18 dá a mesma ordem e ""خسر نادي السالمية 3 نقاط بقرار من الفيفا في 24 يونيو 2018 ليصبح رصيده 30 نقطة""); a tabela da RSSSF (kuw2018) é a de antes da punição"
 2017/18,4,Kazma,21,6,11,4,29,28,29,,,RSSSF (com o campeão da lista em cima),
 2017/18,5,Al-Arabi de Kuwait City,21,7,6,8,30,29,27,,,RSSSF (com o campeão da lista em cima),
 2017/18,6,Al-Nasr de Jleeb Al-Shuyoukh,21,8,2,11,30,39,26,,,RSSSF (com o campeão da lista em cima),
@@ -574,11 +574,11 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2020/21,8,Al-Fahaheel,32,8,10,14,34,48,34,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 8º"
 2020/21,9,Khaitan,32,8,8,16,37,65,32,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 9º"
 2020/21,10,Al-Sahel de Abu Halifa,32,8,6,18,35,51,30,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 10º"
-2020/21,11,Burgan,14,4,5,5,13,16,17,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 11º"
-2020/21,12,Al-Jahra,14,2,5,7,13,20,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 12º"
-2020/21,13,Al-Yarmouk de Mishref,14,2,2,10,22,36,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 13º"
-2020/21,14,Al-Tadamon de Farwaniya,14,2,2,10,14,31,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 14º"
-2020/21,15,Al-Sulaibikhat,14,1,2,11,9,33,5,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 15º"
+2020/21,11,Burgan,14,4,5,5,13,16,17,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 11º; rebaixado: caiu para a First League (2ª divisão) na fase de classificação (RSSSF kuw2021, 11º a 15º ""First League""; Wikipédia ar 2020-21: ""والهابطة إلى دوري الدرجة الأولى""); não subiu na First League e não joga 2021/22"
+2020/21,12,Al-Jahra,14,2,5,7,13,20,11,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 12º; rebaixado: caiu para a First League (2ª divisão) na fase de classificação (RSSSF kuw2021, 11º a 15º ""First League""; Wikipédia ar 2020-21: ""والهابطة إلى دوري الدرجة الأولى""); não subiu na First League e não joga 2021/22"
+2020/21,13,Al-Yarmouk de Mishref,14,2,2,10,22,36,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 13º; sem a marca de rebaixado: caiu na fase de classificação e voltou pela First League (RSSSF kuw2021: ""2.Al-Yarmouk ... Promoted""); joga 2021/22"
+2020/21,14,Al-Tadamon de Farwaniya,14,2,2,10,14,31,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 14º; sem a marca de rebaixado: caiu na fase de classificação e voltou pela First League (RSSSF kuw2021: ""1.Al-Tadamon ... Promoted""); joga 2021/22"
+2020/21,15,Al-Sulaibikhat,14,1,2,11,9,33,5,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 15º; rebaixado: caiu para a First League (2ª divisão) na fase de classificação (RSSSF kuw2021, 11º a 15º ""First League""; Wikipédia ar 2020-21: ""والهابطة إلى دوري الدرجة الأولى""); não subiu na First League e não joga 2021/22"
 2021/22,1,Al-Kuwait,18,13,3,2,37,11,42,,campeao,RSSSF (com o campeão da lista em cima),
 2021/22,2,Kazma,18,10,5,3,24,17,35,,,RSSSF (com o campeão da lista em cima),
 2021/22,3,Al-Arabi de Kuwait City,18,10,2,6,32,23,32,,,RSSSF (com o campeão da lista em cima),

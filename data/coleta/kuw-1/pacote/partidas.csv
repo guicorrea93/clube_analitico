@@ -1,7 +1,7 @@
 id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_visitante,penaltis_mandante,penaltis_visitante,resultado_especial,estadio,cidade,publico,fonte,fonte_id,gols_texto,observacao
 196364-0001,1963/64,Desempate do título,,,1964-05-01,,Al-Arabi de Kuwait City,Al-Qadsia de Kuwait City,2,1,,,,,,,RSSSF,kuw60s,,
 197172-0001,1971/72,Desempate do título,,,1972-05-02,,Al-Kuwait,Al-Qadsia de Kuwait City,1,0,,,,,,,RSSSF,kuw70s,,
-198081-0001,1980/81,Desempate do título,,,1981-03-05,,Al-Salmiya,Al-Arabi de Kuwait City,4,1,,,,,,,RSSSF,kuw81,,
+198081-0001,1980/81,Desempate do título,,,1981-03-05,,Al-Salmiya,Al-Arabi de Kuwait City,4,1,,,,,,,RSSSF,kuw81,,"a Wikipédia ar (1980-81) dá ""نادي السالمية × النادي العربي (1:4) ضربات جزاء ترجيحية"" (4-1 nos pênaltis, sem o placar do jogo); fica o 4-1 da RSSSF (""Championship Playoff [Mar 5] Salmiya 4-1 Al-Arabi""), sem 3ª fonte (Wikipédia en sem o jogo; o Web Archive do goalzz/kooora só guardou a tabela final das temporadas antigas)"
 198384-0001,1983/84,Liga,,1,1983-09-23,,Kazma,Al-Arabi de Kuwait City,1,2,,,,,,,RSSSF,kuw84,,
 198384-0002,1983/84,Liga,,1,1983-09-24,,Al-Jahra,Khaitan,0,1,,,,,,,RSSSF,kuw84,,
 198384-0003,1983/84,Liga,,1,1983-09-24,,Al-Sahel de Abu Halifa,Al-Qadsia de Kuwait City,0,2,,,,,,,RSSSF,kuw84,,
@@ -1276,7 +1276,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200304-0092,2003/04,Semifinais do 5º ao 8º lugar,,,2004-05-15,,Al-Tadamon de Farwaniya,Al-Shabab de Ahmadi,1,2,,,,,,,RSSSF,kuw04,,
 200304-0093,2003/04,Semifinais do 5º ao 8º lugar,,,2004-05-15,,Kazma,Al-Jahra,4,1,,,,,,,RSSSF,kuw04,,
 200304-0094,2003/04,Semifinais do 5º ao 8º lugar,,,2004-05-19,,Al-Jahra,Kazma,2,1,,,,,,,RSSSF,kuw04,,
-200304-0095,2003/04,Semifinais do 5º ao 8º lugar,,,2004-05-19,,Al-Shabab de Ahmadi,Al-Tadamon de Farwaniya,3,0,,,awd,,,,RSSSF,kuw04,,"decidido fora de campo: placar dado (RSSSF: awarded 3-0; abandoned at 2-1 and awarded to Al-Shabab, presumably by 3-0)"
+200304-0095,2003/04,Semifinais do 5º ao 8º lugar,,,2004-05-19,,Al-Shabab de Ahmadi,Al-Tadamon de Farwaniya,,,,,awd,,,,RSSSF,kuw04,,"abandonado em 2-1; o 3-0 é só o que a página presume, não o placar dado (D-59: vitória sem gols); vitória dada ao Al-Shabab de Ahmadi sem gols (RSSSF: ""abandoned at 2-1 and awarded to Al-Shabab (presumably by 3-0)""); fica sem placar"
 200304-0096,2003/04,Disputa do 7º lugar,,,2004-05-22,,Al-Jahra,Al-Tadamon de Farwaniya,0,1,,,,,,,RSSSF,kuw04,,"decidido na prorrogação com gol de ouro (RSSSF: ""asdet""); com prorrogação"
 200304-0097,2003/04,Disputa do 5º lugar,,,2004-05-22,,Al-Shabab de Ahmadi,Kazma,1,2,,,,,,,RSSSF,kuw04,,autores dos gols do goalzz (calendário arquivado no Web Archive; a RSSSF não tem os autores)
 200304-0098,2003/04,Semifinais,,,2004-05-01,,Al-Qadsia de Kuwait City,Al-Kuwait,3,0,,,,,,,RSSSF,kuw04,,
@@ -1722,7 +1722,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200809-0021,2008/09,Liga,,6,2008-11-09,,Al-Tadamon de Farwaniya,Kazma,0,1,,,,,,,RSSSF,kuw09,,
 200809-0022,2008/09,Liga,,6,2008-11-09,,Al-Shabab de Ahmadi,Al-Arabi de Kuwait City,2,1,,,,,,,RSSSF,kuw09,,
 200809-0023,2008/09,Liga,,6,2008-11-10,,Al-Salmiya,Al-Kuwait,1,1,,,,,,,RSSSF,kuw09,,
-200809-0024,2008/09,Liga,,6,2008-11-10,,Al-Qadsia de Kuwait City,Al-Nasr de Jleeb Al-Shuyoukh,1,0,,,,,,,RSSSF,kuw09,,
+200809-0024,2008/09,Liga,,6,2008-11-10,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Qadsia de Kuwait City,0,1,,,,,,,RSSSF,kuw09,,mando trocado: a RSSSF dá Al-Qadsia de Kuwait City 1-0 Al-Nasr de Jleeb Al-Shuyoukh; o ogol e o Soccerway dão Al-Nasr de Jleeb Al-Shuyoukh 0-1 Al-Qadsia de Kuwait City no mesmo dia (temporada de três turnos: o mando não se deduz pelo returno)
 200809-0025,2008/09,Liga,,7,2008-11-23,,Kazma,Al-Nasr de Jleeb Al-Shuyoukh,1,1,,,,,,,RSSSF,kuw09,,
 200809-0026,2008/09,Liga,,7,2008-11-23,,Al-Shabab de Ahmadi,Al-Salmiya,1,3,,,,,,,RSSSF,kuw09,,
 200809-0027,2008/09,Liga,,7,2008-11-24,,Al-Tadamon de Farwaniya,Al-Arabi de Kuwait City,0,2,,,,,,,RSSSF,kuw09,,
@@ -1769,7 +1769,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200809-0068,2008/09,Liga,,17,2009-04-03,,Al-Salmiya,Al-Arabi de Kuwait City,1,0,,,,,,,RSSSF,kuw09,,
 200809-0069,2008/09,Liga,,18,2009-04-11,,Al-Kuwait,Kazma,2,3,,,,,,,RSSSF,kuw09,,
 200809-0070,2008/09,Liga,,18,2009-04-11,,Al-Shabab de Ahmadi,Al-Tadamon de Farwaniya,1,1,,,,,,,RSSSF,kuw09,,
-200809-0071,2008/09,Liga,,18,2009-04-11,,Al-Arabi de Kuwait City,Al-Qadsia de Kuwait City,3,0,,,,,,,RSSSF,kuw09,,
+200809-0071,2008/09,Liga,,18,2009-04-11,,Al-Qadsia de Kuwait City,Al-Arabi de Kuwait City,0,3,,,,,,,RSSSF,kuw09,,mando trocado: a RSSSF dá Al-Arabi de Kuwait City 3-0 Al-Qadsia de Kuwait City; o ogol e o Soccerway dão Al-Qadsia de Kuwait City 0-3 Al-Arabi de Kuwait City no mesmo dia (temporada de três turnos: o mando não se deduz pelo returno)
 200809-0072,2008/09,Liga,,18,2009-04-11,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Salmiya,3,1,,,,,,,RSSSF,kuw09,,
 200809-0073,2008/09,Liga,,19,2009-04-14,,Al-Tadamon de Farwaniya,Al-Nasr de Jleeb Al-Shuyoukh,2,1,,,,,,,RSSSF,kuw09,,
 200809-0074,2008/09,Liga,,19,2009-04-14,,Al-Arabi de Kuwait City,Al-Kuwait,1,1,,,,,,,RSSSF,kuw09,,
@@ -3023,11 +3023,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201819-0088,2018/19,Liga,,18,2019-05-09,,Al-Kuwait,Al-Salmiya,4,1,,,,,,,RSSSF,kuw2019,,
 201819-0089,2018/19,Liga,,18,2019-05-09,,Al-Qadsia de Kuwait City,Al-Shabab de Ahmadi,0,1,,,,,,,RSSSF,kuw2019,,
 201819-0090,2018/19,Liga,,18,2019-05-09,,Kazma,Al-Nasr de Jleeb Al-Shuyoukh,3,1,,,,,,,RSSSF,kuw2019,,
-201920-0001,2019/20,Liga,,18,2019-09-03,,Al-Arabi de Kuwait City,Al-Tadamon de Farwaniya,2,0,,,,,,,RSSSF,kuw2020,,
-201920-0002,2019/20,Liga,,18,2019-09-03,,Al-Yarmouk de Mishref,Al-Salmiya,2,4,,,,,,,RSSSF,kuw2020,,
-201920-0003,2019/20,Liga,,18,2019-09-03,,Al-Shabab de Ahmadi,Al-Kuwait,1,5,,,,,,,RSSSF,kuw2020,,
-201920-0004,2019/20,Liga,,18,2019-09-03,,Al-Qadsia de Kuwait City,Al-Nasr de Jleeb Al-Shuyoukh,0,1,,,,,,,RSSSF,kuw2020,,
-201920-0005,2019/20,Liga,,18,2019-09-03,,Al-Sahel de Abu Halifa,Kazma,1,4,,,,,,,RSSSF,kuw2020,,
+201920-0001,2019/20,Liga,,18,2020-09-03,,Al-Arabi de Kuwait City,Al-Tadamon de Farwaniya,2,0,,,,,,,RSSSF,kuw2020,,data de 03/09/2020: a rodada veio depois da volta de agosto de 2020 (a RSSSF dá só o dia e o mês; o Soccerway dá o mesmo dia)
+201920-0002,2019/20,Liga,,18,2020-09-03,,Al-Yarmouk de Mishref,Al-Salmiya,2,4,,,,,,,RSSSF,kuw2020,,data de 03/09/2020: a rodada veio depois da volta de agosto de 2020 (a RSSSF dá só o dia e o mês; o Soccerway dá o mesmo dia)
+201920-0003,2019/20,Liga,,18,2020-09-03,,Al-Shabab de Ahmadi,Al-Kuwait,1,5,,,,,,,RSSSF,kuw2020,,data de 03/09/2020: a rodada veio depois da volta de agosto de 2020 (a RSSSF dá só o dia e o mês; o Soccerway dá o mesmo dia)
+201920-0004,2019/20,Liga,,18,2020-09-03,,Al-Qadsia de Kuwait City,Al-Nasr de Jleeb Al-Shuyoukh,0,1,,,,,,,RSSSF,kuw2020,,data de 03/09/2020: a rodada veio depois da volta de agosto de 2020 (a RSSSF dá só o dia e o mês; o Soccerway dá o mesmo dia)
+201920-0005,2019/20,Liga,,18,2020-09-03,,Al-Sahel de Abu Halifa,Kazma,1,4,,,,,,,RSSSF,kuw2020,,data de 03/09/2020: a rodada veio depois da volta de agosto de 2020 (a RSSSF dá só o dia e o mês; o Soccerway dá o mesmo dia)
 201920-0006,2019/20,Liga,,1,2019-09-14,,Al-Salmiya,Al-Arabi de Kuwait City,3,3,,,,,,,RSSSF,kuw2020,,
 201920-0007,2019/20,Liga,,1,2019-09-15,,Al-Yarmouk de Mishref,Al-Shabab de Ahmadi,1,2,,,,,,,RSSSF,kuw2020,,
 201920-0008,2019/20,Liga,,1,2019-09-15,,Al-Qadsia de Kuwait City,Al-Tadamon de Farwaniya,3,0,,,,,,,RSSSF,kuw2020,,

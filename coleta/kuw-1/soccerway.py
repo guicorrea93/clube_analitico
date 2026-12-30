@@ -30,7 +30,7 @@ RAIZ = AQUI.parent.parent
 CACHE = RAIZ / "data" / "cache" / "sw-kuw-1"
 PASTA = RAIZ / "data" / "coleta" / "kuw-1" / "soccerway"
 URL = "https://www.soccerway.com/kuwait/premier-league-{}/results/"
-ROTULOS = ["2014-2015", "2015-2016", "2018-2019", "2021-2022", "2022-2023"]
+ROTULOS = ["2008-2009", "2014-2015", "2015-2016", "2018-2019", "2021-2022", "2022-2023"]
 KUW = ZoneInfo("Asia/Kuwait")
 
 
