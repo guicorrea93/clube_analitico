@@ -18,6 +18,8 @@
 - Revisão de 26/12/2026 (parecer 2): rebaixados (REBAIXADO, RC5-301; NOTA_LINHA), pódio e 2 placares de 1953 (PODIO e
   JOGO_CORRIGE, D-249), o jogo dado de 1993 (RC5-304), 1993 começando em 1992 (ANO_INICIO), pontos 3-2-1 em 1957 e
   1958 (PONTOS_321), os ids vagos dos 3 jogos repetidos de 1962 (IDS_VAGOS) e os jogos novos no fim da temporada ("fim").
+- Revisão de 29/12/2026: rebaixados de 1963, 1964, 1977 e 1984 (REBAIXADO, RC5-337 a RC5-340: a 1ª divisão do ano
+  seguinte pela frase da RSSSF e a do zuqiuziliao) e o texto das notas de 1982 e 1991 (RC5-341).
 - Pontos: os da tabela (vitória valendo 2 até 1993, menos 1957 e 1958, 3-2-1; de 1981 a 1985 os empates eram decididos na prorrogação ou nos
   pênaltis, sem empate na tabela; bônus por jogador na seleção e, em 1973 e 1985, por gol de cabeça; meio ponto em 1988).
 """
@@ -127,16 +129,46 @@ _LINHA = "rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final;
 _1988 = ("rebaixado: a Jia A de 1989 ficou com os 8 primeiros (RSSSF chinahist: linha tracejada depois do 8º da "
          "classificação agregada; Wikipédia zh 中国足球甲级A组联赛: \"获得1988年最后一届甲级联赛前八名的球队参加\")")
 _1988_B = _1988[:-1] + "; e abaixo da 2ª linha tracejada da RSSSF, depois do 18º)"
+# Revisão de 29/12/2026 (RC5-337 a RC5-341): 1963, 1964, 1977 e 1984, a 1ª divisão do ano seguinte decidida pela
+# colocação (ou pela China Cup de 1984), com a frase da RSSSF e a do zuqiuziliao (Web Archive); notas de 1982 e 1991
+_1963 = ("rebaixado: a 1ª divisão de 1964 ficou com os 9 primeiros, o Shanghai, o August 1st e o Beijing Sports Institute "
+         "(RSSSF chinahist: \"top-9 plus Shanghai, August 1st and Beijing Sports Institute form new first division for "
+         "1964\"; zuqiuziliao 1963a: \"1964年实际参加甲级联赛的队伍为1963年的前9名及上海队、八一队、北京体院队\")")
+_1964 = ("rebaixado: um dos 2 últimos (zuqiuziliao 1964a: \"排名最后的两支球队降为次年乙级队\"); na Division 2 de 1965 "
+         "(RSSSF chinahist; subiram o Nanjing Army Unit e o Jilin)")
+_1977 = ("rebaixado: a 1ª divisão de 1978 ficou com os 16 primeiros (RSSSF chinahist: \"NB: top-16 to first division "
+         "1978\"; zuqiuziliao 1977a: \"打进前16名的为1978年的甲级队，其余为乙级队\")")
+_1977_JOV = _1977[:-1] + "; time de juventude, dos 4 primeiros do campeonato nacional de juventude, que o zuqiuziliao " \
+                         "1977a inclui: \"其中包括全国青年联赛前四名\"; não está na Division 2 de 1978 da RSSSF)"
+_1984 = ("rebaixado: a China Cup de 1984 decidiu a 1ª divisão de 1985 (RSSSF chinahist: \"NB: group winners qualified for "
+         "first level 1985 along with first 12 teams\"; zuqiuziliao 1984a: \"凡获前16名者，定为1985年甲级队\"); ")
+_1982 = ("rebaixado (RSSSF chinahist: abaixo da linha tracejada da tabela final); não está na 1ª divisão de 1983, que teve "
+         "campeonato sem campeão nacional (\"No Overall Champion because of National Games\"): ")
 REBAIXADO = {
-    "1957": {"Wuhan Sports Institute": "rebaixado (RSSSF chinahist: \"Wuhan Sports Institute relegated.\"; não está na "
+    "1963": dict.fromkeys(["Beijing Sports Teachers", "Nanjing Army Unit", "Bayi Youth", "Yanbian Funde", "Sichuan Youth",
+                           "Shaanxi", "Wuhan Optics Valley", "Heilongjiang", "Guangzhou FC", "Liaoning B",
+                           "Shenyang Army Unit", "Shanghai Yangpu", "Sichuan First City", "Guangdong Meixian"], _1963),
+    "1964": dict.fromkeys(["Shenyang Youth", "Shanghai Youth"], _1964),
+    "1977": {**dict.fromkeys(["Xinjiang", "Yanbian Funde", "Jiangxi", "Kunming Army Unit", "Sichuan First City", "Anhui",
+                              "Heilongjiang", "Air Force de Beijing", "Shanxi", "Guangxi", "Gansu", "Hunan", "Qinghai",
+                              "Nanjing Army Unit", "Inner Mongolia", "Henan FC", "Chengdu Army Unit", "Tibet", "Guizhou",
+                              "Ningxia"], _1977[:-1] + "; na Division 2 de 1978 da RSSSF)"),
+             **dict.fromkeys(["Liaoning Youth", "Guangdong Youth A", "Guangdong Youth B", "Beijing Youth"], _1977_JOV)},
+    "1984": {"Sichuan First City": _1984 + "perdeu o Group 1 das posições 13-16 para o Nanjing Army Unit",
+             "Kunming Army Unit": _1984 + "perdeu o Group 4 das posições 13-16 para o Tianjin Youth",
+             "Anhui": _1984 + "não jogou a fase das posições 13-16 (RSSSF: \"unclear why Anhui and Fujian did not enter "
+                              "this stage\")"},
+    "1957":{"Wuhan Sports Institute": "rebaixado (RSSSF chinahist: \"Wuhan Sports Institute relegated.\"; não está na "
                                        "1ª divisão de 1958)"},
     "1978": dict.fromkeys(["Fujian", "Jiangsu FC", "Shaanxi", "Yunnan"], _LINHA.format(1979)),
     "1979": dict.fromkeys(["Air Force de Beijing", "Sichuan First City", "Yanbian Funde", "Wuhan Optics Valley"],
                           _LINHA.format(1980)),
     "1980": dict.fromkeys(["Shanghai Shenhua", "Qinghai", "Fujian", "Shaanxi"], _LINHA.format(1981)),
     "1981": dict.fromkeys(["Wuhan Optics Valley", "Nanjing Army Unit", "Guangxi", "Hebei"], _LINHA.format(1982)),
-    "1982": dict.fromkeys(["Air Force de Beijing", "Guangzhou FC", "Guangzhou Army Unit"],
-                          _LINHA.format("1984 (1983 sem campeonato nacional)")),
+    "1982": {"Guangzhou FC": _1982 + "na Division 2 de 1983 (2º)",   # RC5-341
+             **dict.fromkeys(["Air Force de Beijing", "Guangzhou Army Unit"],
+                             _1982 + "na Division 2 de 1983, que não jogou (RSSSF: \"Air Force and Guangzhou Army Unit "
+                                     "did not play\")")},
     "1985": dict.fromkeys(["Beijing Army Unit", "Hebei", "Nanjing Army Unit", "Yanbian Funde"], _LINHA.format(1986)),
     "1988": {**dict.fromkeys(["Beijing Guoan", "Dalian Shide", "Tianjin B", "Henan FC", "Shenyang Army Unit",
                               "Jiangsu FC", "Wuhan Optics Valley", "Guangzhou City", "Beijing Army Unit", "Hunan"], _1988),
@@ -146,9 +178,10 @@ REBAIXADO = {
                           "chinahist: abaixo da linha tracejada; não está na Jia A de 1990)"),
     "1990": dict.fromkeys(["Guangdong Hongyuan", "Henan FC"],
                           "rebaixado para a Jia B (RSSSF china90: \"Relegated\"; não está na Jia A de 1991)"),
-    "1991": {"Tianjin Jinmen Tiger": "rebaixado para a Jia B: último (Wikipédia zh 中国足球甲级A组联赛, 1990: \"赛制同前一年\", "
-                                     "a queda dos dois últimos de 1989; RSSSF china91: \"China Olympic XI and Tianjin did not "
-                                     "participate in 1992\")"},
+    "1991": {"Tianjin Jinmen Tiger": "rebaixado: último, saiu da Jia A (Wikipédia zh 中国足球甲级A组联赛, 1990: \"赛制同前一年\", "
+                                     "a queda dos dois últimos de 1989); não jogou a liga de 1992 e voltou na Jia B de 1993 "
+                                     "(RSSSF china91: \"China Olympic XI and Tianjin did not participate in 1992\"; china92: "
+                                     "\"promoted to new Jia B 1993, in which also Tianjin and Tianjin B were included\")"},
     "1992": {"Guangzhou City": "rebaixado para a Jia B: último (Wikipédia zh 中国足球甲级A组联赛, 1993: \"92年的甲A第八名降组的沈阳"
                                "...则参加了甲B联赛\")"},
 }
