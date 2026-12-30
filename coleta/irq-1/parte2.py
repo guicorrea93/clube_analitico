@@ -491,6 +491,7 @@ def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: di
                 ordem.append(c)
                 notas[c] = f"fase regional ({g}; a RSSSF não tem os resultados)"
     clf = []
+    sem_queda = F.sem_rebaixamento(tp)
     for i, c in enumerate(ordem, 1):
         ls = linha_de.get(c, [])
         soma = lambda k: sum(x[k] for _, _, x in ls) if ls and all(x[k] is not None for _, _, x in ls) else None
@@ -502,6 +503,10 @@ def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: di
         if ajuste:
             r["obs"].append(f"{c}: {ajuste:+d} ponto(s) nas tabelas da RSSSF (punição ou bônus)")
         caiu = any(re.search(r"(?i)relegat|demot", x.get("obs_bruta") or x.get("obs") or "") for _, _, x in ls)
+        if caiu and sem_queda:   # revisão de 30/12/2026, IRQ1-001: "NB: eventually no ... relegated" (2006/07, 2008/09)
+            caiu = False
+            notas[c] = (notas.get(c, "") + "; " if notas.get(c) else "") + \
+                f"a tabela da RSSSF marca \"Relegated\", mas no fim ninguém caiu (RSSSF: \"{sem_queda}\")"
         clf.append({"posicao": i, "clube": c, "jogos": soma("jogos"), "vitorias": soma("v"), "empates": soma("e"),
                     "derrotas": soma("d"), "gols_pro": soma("gp"), "gols_contra": soma("gc"), "pontos": soma("pontos"),
                     "ajuste_pontos": ajuste or "", "situacao": "campeao" if camp and c == camp else "rebaixado" if caiu else "",

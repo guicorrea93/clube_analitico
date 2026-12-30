@@ -155,7 +155,50 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
         if not x["usado"]:
             saida.append(_novo(x["m"], x["v"], x["gm"], x["gv"], None, "RSSSF", fid,
                                obs_fonte=f"tabela de confrontos: {x['marca']}", secao=x["titulo"],
-                               awd=x.get("awd", False), cruzada=True))
+                               awd=x.get("awd", False), cruzada=True, no_fim=(tp, x["m"], x["v"], None) in NO_FIM))
+    for j in saida:   # a data de antes da janela nova (ler_rsssf.JANELA_ANTES): só para a ordem e os ids
+        if j["data"] and (tp, j["data"]) in ler_rsssf.ORDEM:
+            j["data_ordem"] = ler_rsssf.ORDEM[(tp, j["data"])]
+    return saida
+
+
+# "NB: eventually no teams were relegated" (2006/07), "NB: eventually no relegation took place" (2008/09): a tabela marca
+# "Relegated", mas ninguém caiu (revisão de 30/12/2026, IRQ1-001)
+SEM_QUEDA = re.compile(r"(?i)^NB:.*\b(eventually no (teams were |clubs were )?relegat\w*|no relegation took place)")
+
+
+def sem_rebaixamento(tp: str) -> str | None:
+    """O "NB" da página da RSSSF que diz que no fim ninguém caiu (o texto), ou None."""
+    for l in ler_rsssf.texto(tp).split("\n"):
+        m = SEM_QUEDA.match(l.strip())
+        if m:
+            return l.strip()[4:].strip()
+    return None
+
+
+def rebaixados_repescagem(tp: str) -> dict[str, str]:
+    """Quem perdeu a repescagem (Promotion/Relegation Playoff) e caiu, pelo "NB: X promoted, Y relegated" logo depois dos
+    jogos dela (2020/21, 2024/25, 2025/26; o "elegated" de 2020/21 é erro de digitação da página): clube -> o trecho da
+    página. Revisão de 30/12/2026, IRQ1-002 (antes, a linha "Relegation Playoff" da tabela não era lida)."""
+    saida, na_rep = {}, False
+    for l in ler_rsssf.texto(tp).split("\n"):
+        s = l.strip()
+        if re.match(r"(?i)^(promotion/)?relegation play-?off\s*$", s):
+            na_rep = True
+            continue
+        if na_rep and s.startswith("NB:"):
+            for parte in s[3:].split(","):
+                m = re.match(r"^\s*(.+?)\s+r?elegated\s*$", parte)
+                if m:
+                    nome = re.sub(r"\s*\([^)]*\)", "", m.group(1)).strip()
+                    c = clube(nome, tp)
+                    if c is None:
+                        raise SystemExit(f"{tp}: rebaixado da repescagem sem clube: {nome!r}")
+                    saida[c] = re.sub(r"\s+", " ", parte.strip())
+            na_rep = False
+        elif na_rep and s and not s.startswith("[") and not re.match(r"(?i)^(first|second) leg", s) and \
+                not re.search(r"\d\s*-\s*\d", s) and s[:1].isupper() and not s.startswith("NB"):
+            na_rep = False   # outra seção
     return saida
 
 

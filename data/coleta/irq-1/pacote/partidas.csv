@@ -44,7 +44,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 197475-0043,1974/75,Liga,,9,,,Al-Sinaa,Al-Jaish,2,0,,,,,,,RSSSF,iraq75,,
 197475-0044,1974/75,Liga,,9,,,Al-Muwasalat,Al-Rafidain,3,0,,,,,,,RSSSF,iraq75,,
 197475-0045,1974/75,Liga,,9,,,Al-Naqil,Babil,1,0,,,,,,,RSSSF,iraq75,,
-197475-0046,1974/75,Liga,,10,,,Al-Quwa Al-Jawiya,Babil,3,0,,,,,,,RSSSF,iraq75,,
+197475-0046,1974/75,Liga,,10,,,Babil,Al-Quwa Al-Jawiya,0,3,,,,,,,RSSSF,iraq75,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Quwa Al-Jawiya em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 197475-0047,1974/75,Liga,,10,,,Al-Shorta,Amanat Baghdad,1,2,,,,,,,RSSSF,iraq75,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197475-0048,1974/75,Liga,,10,,,Al-Jaish,Al-Samawa,1,1,,,,,,,RSSSF,iraq75,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197475-0049,1974/75,Liga,,10,,,Al-Sinaa,Al-Muwasalat,1,3,,,,,,,RSSSF,iraq75,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
@@ -52,7 +52,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 197475-0051,1974/75,Liga,,11,,,Al-Naqil,Al-Quwa Al-Jawiya,1,1,,,,,,,RSSSF,iraq75,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197475-0052,1974/75,Liga,,11,,,Al-Shorta,Al-Sinaa,2,0,,,,,,,RSSSF,iraq75,,
 197475-0053,1974/75,Liga,,11,,,Al-Samawa,Amanat Baghdad,3,0,,,,,,,RSSSF,iraq75,,
-197475-0054,1974/75,Liga,,11,,,Al-Muwasalat,Babil,1,0,,,,,,,RSSSF,iraq75,,
+197475-0054,1974/75,Liga,,11,,,Babil,Al-Muwasalat,0,1,,,,,,,RSSSF,iraq75,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Muwasalat em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 197475-0055,1974/75,Liga,,11,,,Al-Jaish,Al-Rafidain,0,0,,,,,,,RSSSF,iraq75,,
 197475-0056,1974/75,Liga,,12,,,Al-Quwa Al-Jawiya,Al-Muwasalat,2,1,,,,,,,RSSSF,iraq75,,
 197475-0057,1974/75,Liga,,12,,,Babil,Al-Shorta,1,3,,,,,,,RSSSF,iraq75,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
@@ -72,7 +72,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 197475-0071,1974/75,Liga,,15,,,Amanat Baghdad,Al-Quwa Al-Jawiya,0,1,,,,,,,RSSSF,iraq75,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197475-0072,1974/75,Liga,,15,,,Al-Samawa,Al-Shorta,2,0,,,,,,,RSSSF,iraq75,,
 197475-0073,1974/75,Liga,,15,,,Al-Rafidain,Al-Muwasalat,0,1,,,,,,,RSSSF,iraq75,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-197475-0074,1974/75,Liga,,15,,,Al-Sinaa,Al-Jaish,2,0,,,,,,,RSSSF,iraq75,,
+197475-0074,1974/75,Liga,,15,,,Al-Jaish,Al-Sinaa,0,2,,,,,,,RSSSF,iraq75,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Sinaa em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 197475-0075,1974/75,Liga,,15,,,Babil,Al-Naqil,0,5,,,,,,,RSSSF,iraq75,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197475-0076,1974/75,Liga,,16,,,Al-Samawa,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq75,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197475-0077,1974/75,Liga,,16,,,Babil,Al-Jaish,0,3,,,,,,,RSSSF,iraq75,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
@@ -84,7 +84,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 197475-0083,1974/75,Liga,,17,,,Al-Rafidain,Al-Samawa,1,2,,,,,,,RSSSF,iraq75,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197475-0084,1974/75,Liga,,17,,,Al-Jaish,Al-Muwasalat,1,2,,,,,,,RSSSF,iraq75,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197475-0085,1974/75,Liga,,17,,,Al-Shorta,Al-Naqil,1,2,,,,,,,RSSSF,iraq75,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-197475-0086,1974/75,Liga,,18,,,Al-Quwa Al-Jawiya,Al-Rafidain,3,0,,,,,,,RSSSF,iraq75,,
+197475-0086,1974/75,Liga,,18,,,Al-Rafidain,Al-Quwa Al-Jawiya,0,3,,,,,,,RSSSF,iraq75,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Quwa Al-Jawiya em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 197475-0087,1974/75,Liga,,18,,,Babil,Al-Sinaa,0,6,,,,,,,RSSSF,iraq75,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197475-0088,1974/75,Liga,,18,,,Al-Shorta,Al-Jaish,4,1,,,,,,,RSSSF,iraq75,,
 197475-0089,1974/75,Liga,,18,,,Al-Samawa,Al-Naqil,0,1,,,,,,,RSSSF,iraq75,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
@@ -161,24 +161,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 197576-0070,1975/76,Liga,,12,,,Al-Quwa Al-Jawiya,Al-Samawa,2,0,,,,,,,RSSSF,iraq76,,
 197576-0071,1975/76,Liga,,12,,,Babil,Al-Talaba,2,1,,,,,,,RSSSF,iraq76,,
 197576-0072,1975/76,Liga,,12,,,Al-Shorta,Diyala,1,1,,,,,,,RSSSF,iraq76,,
-197576-0073,1975/76,Liga,,16,,,Al-Zawraa,Amanat Baghdad,2,1,,,,,,,RSSSF,iraq76,,
+197576-0073,1975/76,Liga,,16,,,Amanat Baghdad,Al-Zawraa,1,2,,,,,,,RSSSF,iraq76,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Zawraa em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 197576-0074,1975/76,Liga,,16,,,Al-Jaish,Al-Talaba,0,2,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197576-0075,1975/76,Liga,,16,,,Al-Tijara,Al-Minaa,0,0,,,,,,,RSSSF,iraq76,,
-197576-0076,1975/76,Liga,,16,,,Diyala,Al-Samawa,2,1,,,,,,,RSSSF,iraq76,,
+197576-0076,1975/76,Liga,,16,,,Al-Samawa,Diyala,1,2,,,,,,,RSSSF,iraq76,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Diyala em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 197576-0077,1975/76,Liga,,16,,,Al-Sinaa,Babil,0,2,,,,,,,RSSSF,iraq76,,
 197576-0078,1975/76,Liga,,16,,,Al-Hilla,Al-Quwa Al-Jawiya,2,1,,,,,,,RSSSF,iraq76,,
-197576-0079,1975/76,Liga,,17,,,Al-Tijara,Al-Talaba,1,0,,,,,,,RSSSF,iraq76,,
+197576-0079,1975/76,Liga,,17,,,Al-Talaba,Al-Tijara,0,1,,,,,,,RSSSF,iraq76,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Tijara em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 197576-0080,1975/76,Liga,,17,,,Al-Sinaa,Al-Minaa,0,3,,,,,,,RSSSF,iraq76,,
 197576-0081,1975/76,Liga,,17,,,Babil,Al-Samawa,0,3,,,,,,,RSSSF,iraq76,,
 197576-0082,1975/76,Liga,,17,,,Al-Hilla,Al-Zawraa,1,2,,,,,,,RSSSF,iraq76,,
 197576-0083,1975/76,Liga,,17,,,Diyala,Al-Quwa Al-Jawiya,0,2,,,,,,,RSSSF,iraq76,,
 197576-0084,1975/76,Liga,,17,,,Al-Jaish,Al-Shorta,1,0,,,,,,,RSSSF,iraq76,,
 197576-0085,1975/76,Liga,,18,,,Babil,Al-Quwa Al-Jawiya,2,2,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-197576-0086,1975/76,Liga,,18,,,Al-Shorta,Al-Tijara,0,0,,,,,,,RSSSF,iraq76,,
+197576-0086,1975/76,Liga,,18,,,Al-Tijara,Al-Shorta,0,0,,,,,,,RSSSF,iraq76,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Shorta em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 197576-0087,1975/76,Liga,,18,,,Al-Sinaa,Al-Talaba,2,2,,,,,,,RSSSF,iraq76,,
 197576-0088,1975/76,Liga,,18,,,Amanat Baghdad,Al-Hilla,2,1,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197576-0089,1975/76,Liga,,18,,,Diyala,Al-Zawraa,1,2,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-197576-0090,1975/76,Liga,,18,,,Al-Minaa,Al-Samawa,1,0,,,,,,,RSSSF,iraq76,,
+197576-0090,1975/76,Liga,,18,,,Al-Samawa,Al-Minaa,0,1,,,,,,,RSSSF,iraq76,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Minaa em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 197576-0091,1975/76,Liga,,19,,,Al-Tijara,Al-Jaish,3,2,,,,,,,RSSSF,iraq76,,
 197576-0092,1975/76,Liga,,19,,,Diyala,Amanat Baghdad,1,1,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197576-0093,1975/76,Liga,,19,,,Al-Sinaa,Al-Shorta,0,4,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
@@ -187,7 +187,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 197576-0096,1975/76,Liga,,19,,,Al-Quwa Al-Jawiya,Al-Minaa,1,1,,,,,,,RSSSF,iraq76,,
 197576-0097,1975/76,Liga,,20,,,Al-Sinaa,Al-Jaish,1,2,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197576-0098,1975/76,Liga,,20,,,Babil,Amanat Baghdad,2,3,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-197576-0099,1975/76,Liga,,20,,,Al-Shorta,Al-Samawa,5,0,,,,,,,RSSSF,iraq76,,
+197576-0099,1975/76,Liga,,20,,,Al-Samawa,Al-Shorta,0,5,,,,,,,RSSSF,iraq76,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Shorta em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 197576-0100,1975/76,Liga,,20,,,Al-Minaa,Al-Zawraa,0,2,,,,,,,RSSSF,iraq76,,
 197576-0101,1975/76,Liga,,20,,,Al-Quwa Al-Jawiya,Al-Talaba,3,1,,,,,,,RSSSF,iraq76,,
 197576-0102,1975/76,Liga,,20,,,Diyala,Al-Hilla,0,3,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
@@ -201,7 +201,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 197576-0110,1975/76,Liga,,22,,,Al-Zawraa,Al-Shorta,2,1,,,,,,,RSSSF,iraq76,,
 197576-0111,1975/76,Liga,,22,,,Al-Talaba,Amanat Baghdad,0,2,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197576-0112,1975/76,Liga,,22,,,Babil,Diyala,0,0,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-197576-0113,1975/76,Liga,,22,,,Al-Tijara,Al-Samawa,2,1,,,,,,,RSSSF,iraq76,,
+197576-0113,1975/76,Liga,,22,,,Al-Samawa,Al-Tijara,1,2,,,,,,,RSSSF,iraq76,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Tijara em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 197576-0114,1975/76,Liga,,22,,,Al-Quwa Al-Jawiya,Al-Jaish,2,1,,,,,,,RSSSF,iraq76,,
 197576-0115,1975/76,Liga,,23,,,Diyala,Al-Minaa,0,1,,,,,,,RSSSF,iraq76,,
 197576-0116,1975/76,Liga,,23,,,Al-Tijara,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
@@ -228,9 +228,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 197576-0137,1975/76,Liga,,15,1976-02-23,,Al-Tijara,Babil,2,0,,,,,,,RSSSF,iraq76,,
 197576-0138,1975/76,Liga,,15,1976-02-23,,Diyala,Al-Sinaa,1,1,,,,,,,RSSSF,iraq76,,
 197576-0139,1975/76,Liga,,24,1976-06-24,,Babil,Al-Minaa,1,1,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-197576-0140,1975/76,Liga,,24,1976-06-24,,Al-Zawraa,Al-Tijara,3,0,,,,,,,RSSSF,iraq76,,
+197576-0140,1975/76,Liga,,24,1976-06-24,,Al-Tijara,Al-Zawraa,0,3,,,,,,,RSSSF,iraq76,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Zawraa em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 197576-0141,1975/76,Liga,,24,1976-06-24,,Al-Hilla,Al-Shorta,2,1,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-197576-0142,1975/76,Liga,,24,1976-06-24,,Al-Jaish,Amanat Baghdad,2,0,,,,,,,RSSSF,iraq76,,
+197576-0142,1975/76,Liga,,24,1976-06-24,,Amanat Baghdad,Al-Jaish,0,2,,,,,,,RSSSF,iraq76,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Jaish em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 197576-0143,1975/76,Liga,,24,1976-06-24,,Al-Sinaa,Al-Quwa Al-Jawiya,0,1,,,,,,,RSSSF,iraq76,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 197576-0144,1975/76,Liga,,24,1976-06-24,,Diyala,Al-Talaba,0,1,,,,,,,RSSSF,iraq76,,
 197576-0145,1975/76,Liga,,25,1976-07-06,,Al-Zawraa,Al-Sinaa,3,0,,,,,,,RSSSF,iraq76,,
@@ -2740,7 +2740,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199192-0370,1991/92,Liga,,18,,,Al-Kut,Erbil,2,1,,,,,,,RSSSF,iraq92,,data entre 18 e 19/06 (a página dá só o intervalo)
 199192-0371,1991/92,Liga,,19,1992-06-25,,Al-Tijara,Al-Khutoot,0,1,,,,,,,RSSSF,iraq92,,
 199192-0372,1991/92,Liga,,19,1992-06-25,,Samarra,Al-Karkh,0,2,,,,,,,RSSSF,iraq92,,
-199192-0373,1991/92,Liga,,19,1992-06-25,,Al-Minaa,Al-Salam,0,1,,,,,,,RSSSF,iraq92,,
+199192-0373,1991/92,Liga,,19,1992-06-25,,Al-Minaa,Al-Salam,1,0,,,,,,,RSSSF,iraq92,,placar da matriz de resultados da Wikipédia (1-0; a RSSSF dá 0-1): com ele a tabela da RSSSF fecha
 199192-0374,1991/92,Liga,,19,1992-06-25,,Erbil,Al-Naft,0,1,,,,,,,RSSSF,iraq92,,
 199192-0375,1991/92,Liga,,19,1992-06-25,,Salahaddin,Al-Shabab de Baghdad,0,0,,,,,,,RSSSF,iraq92,,
 199192-0376,1991/92,Liga,,19,1992-06-25,,Al-Talaba,Al-Sulaikh,0,0,,,,,,,RSSSF,iraq92,,
@@ -2847,7 +2847,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199293-0097,1992/93,Liga,,,,,Al-Jaish,Al-Karkh,4,2,,,,,,,RSSSF,iraq93,,
 199293-0098,1992/93,Liga,,,,,Al-Jaish,Al-Naft,0,0,,,,,,,RSSSF,iraq93,,
 199293-0099,1992/93,Liga,,,,,Al-Jaish,Al-Sinaa,1,1,,,,,,,RSSSF,iraq93,,
-199293-0100,1992/93,Liga,,,,,Al-Jaish,Samarra,3,0,,,awd,,,,RSSSF,iraq93,,o ogol dá 2-0 (placar de campo); decidido fora de campo: placar dado; 2-0 em campo (RSSSF: tabela de confrontos: 3a0)
+199293-0100,1992/93,Liga,,,,,Al-Jaish,Samarra,2,0,,,,,,,RSSSF,iraq93,,
 199293-0101,1992/93,Liga,,,,,Al-Jaish,Salahaddin,1,0,,,,,,,RSSSF,iraq93,,
 199293-0102,1992/93,Liga,,,,,Al-Jaish,Al-Minaa,1,1,,,,,,,RSSSF,iraq93,,
 199293-0103,1992/93,Liga,,,,,Al-Jaish,Al-Khutoot,2,0,,,,,,,RSSSF,iraq93,,
@@ -3022,7 +3022,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199293-0272,1992/93,Liga,,,,,Al-Khutoot,Al-Shabab de Baghdad,3,1,,,,,,,RSSSF,iraq93,,
 199293-0273,1992/93,Liga,,,,,Al-Khutoot,Al-Salam,2,0,,,,,,,RSSSF,iraq93,,
 199293-0274,1992/93,Liga,,,,,Al-Khutoot,Erbil,0,0,,,,,,,RSSSF,iraq93,,
-199293-0275,1992/93,Liga,,,,,Al-Khutoot,Kirkuk,3,0,,,awd,,,,RSSSF,iraq93,,o ogol dá 2-0 (placar de campo); decidido fora de campo: placar dado; 2-0 em campo (RSSSF: tabela de confrontos: 3a0)
+199293-0275,1992/93,Liga,,,,,Al-Khutoot,Kirkuk,2,0,,,,,,,RSSSF,iraq93,,
 199293-0276,1992/93,Liga,,,,,Al-Khutoot,Al-Dawr Al-Ahli,3,0,,,,,,,RSSSF,iraq93,,
 199293-0277,1992/93,Liga,,,,,Al-Kut,Al-Talaba,2,2,,,,,,,RSSSF,iraq93,,
 199293-0278,1992/93,Liga,,,,,Al-Kut,Al-Zawraa,0,1,,,,,,,RSSSF,iraq93,,
@@ -4500,7 +4500,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199495-0272,1994/95,Liga,,,,,Al-Ramadi,Al-Umal,1,0,,,,,,,RSSSF,iraq95,,
 199495-0273,1994/95,Liga,,,,,Al-Ramadi,Al-Amarah,3,1,,,,,,,RSSSF,iraq95,,
 199495-0274,1994/95,Liga,,,,,Al-Ramadi,Erbil,5,0,,,,,,,RSSSF,iraq95,,
-199495-0275,1994/95,Liga,,,,,Al-Ramadi,Kirkuk,1,0,,,,,,,RSSSF,iraq95,,
+199495-0275,1994/95,Liga,,,,,Al-Ramadi,Kirkuk,11,0,,,,,,,RSSSF,iraq95,,
 199495-0276,1994/95,Liga,,,,,Diyala,Al-Zawraa,0,0,,,,,,,RSSSF,iraq95,,
 199495-0277,1994/95,Liga,,,,,Diyala,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq95,,
 199495-0278,1994/95,Liga,,,,,Diyala,Al-Najaf,0,1,,,,,,,RSSSF,iraq95,,
@@ -4777,6 +4777,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199495-0549,1994/95,Liga,,,,,Kirkuk,Al-Amarah,0,0,,,,,,,RSSSF,iraq95,,
 199495-0550,1994/95,Liga,,,,,Kirkuk,Erbil,1,0,,,,,,,RSSSF,iraq95,,
 199495-0551,1994/95,Liga,,,,,Kirkuk,Al-Diwaniya,3,1,,,,,,,RSSSF,iraq95,,
+199495-0552,1994/95,Liga,,,,,Al-Ramadi,Al-Diwaniya,0,1,,,,,,,RSSSF,iraq95,,
 199596-0001,1995/96,Liga,,,,,Al-Zawraa,Al-Najaf,3,2,,,,,,,RSSSF,iraq96,,
 199596-0002,1995/96,Liga,,,,,Al-Zawraa,Al-Shorta,0,0,,,,,,,RSSSF,iraq96,,
 199596-0003,1995/96,Liga,,,,,Al-Zawraa,Al-Ramadi,2,0,,,,,,,RSSSF,iraq96,,
@@ -5129,13 +5130,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199697-0218,1996/97,Liga,,29,,,Al-Kut,Al-Zawraa,1,2,,,,,,,RSSSF,iraq97,"M.Mahdi; H.Ali, N.Saddem (pen)",
 199697-0219,1996/97,Liga,,29,,,Al-Talaba,Al-Mosul,3,0,,,,,,,RSSSF,iraq97,"M.Louis (2), M.Kareem",
 199697-0220,1996/97,Liga,,29,,,Al-Sinaa,Al-Najaf,1,0,,,,,,,RSSSF,iraq97,J.Saleh,
-199697-0221,1996/97,Liga,,29,,,Al-Shorta,Samarra,2,0,,,,,,,RSSSF,iraq97,"S.Sabbar, A.Ali",a tabela de confrontos da RSSSF dá 5-0
+199697-0221,1996/97,Liga,,29,,,Al-Shorta,Samarra,5,0,,,,,,,RSSSF,iraq97,"S.Sabbar, A.Ali",a tabela de confrontos da RSSSF dá 5-0; placar da matriz de resultados da Wikipédia (5-0; a RSSSF dá 2-0): com ele a tabela da RSSSF fecha
 199697-0222,1996/97,Liga,,29,,,Al-Naft,Salahaddin,2,2,,,,,,,RSSSF,iraq97,"M.Jsam, H.Kamal; A.Hussein, B.Bahman",
 199697-0223,1996/97,Liga,,29,,,Al-Sulaikh,Al-Ramadi,1,1,,,,,,,RSSSF,iraq97,A.Hameed; J.Farhan,
 199697-0224,1996/97,Liga,,29,,,Al-Kadhimiya,Al-Karkh,0,0,,,,,,,RSSSF,iraq97,,mando da tabela de confrontos da RSSSF (Al-Kadhimiya 0-0 Al-Karkh; a lista da rodada dá Al-Karkh 0-0 Al-Kadhimiya)
 199697-0225,1996/97,Liga,,30,,,Al-Zawraa,Al-Quwa Al-Jawiya,5,3,,,,,,,RSSSF,iraq97,"Al Mohamed (3), M.Joodi, A.Ra'oof (og); A.Emanual (2), H.Kazern",
 199697-0226,1996/97,Liga,,30,,,Al-Kut,Al-Najaf,0,1,,,,,,,RSSSF,iraq97,H.Jawad,mando da tabela de confrontos da RSSSF (Al-Kut 0-1 Al-Najaf; a lista da rodada dá Al-Najaf 1-0 Al-Kut)
-199697-0227,1996/97,Liga,,30,,,Al-Mosul,Al-Sinaa,2,1,,,,,,,RSSSF,iraq97,"S.Adelhakim, A.Hamee; A.Khudeir",a tabela de confrontos da RSSSF dá 1-0
+199697-0227,1996/97,Liga,,30,,,Al-Mosul,Al-Sinaa,1,0,,,,,,,RSSSF,iraq97,"S.Adelhakim, A.Hamee; A.Khudeir",a tabela de confrontos da RSSSF dá 1-0; placar da matriz de resultados da Wikipédia (1-0; a RSSSF dá 2-1): com ele a tabela da RSSSF fecha
 199697-0228,1996/97,Liga,,30,,,Al-Sulaikh,Al-Shorta,2,1,,,,,,,RSSSF,iraq97,,
 199697-0229,1996/97,Liga,,30,,,Salahaddin,Al-Talaba,1,1,,,,,,,RSSSF,iraq97,M.Louis; A.Hussein,mando da tabela de confrontos da RSSSF (Salahaddin 1-1 Al-Talaba; a lista da rodada dá Al-Talaba 1-1 Salahaddin)
 199697-0230,1996/97,Liga,,30,,,Al-Minaa,Al-Karkh,1,1,,,,,,,RSSSF,iraq97,,mando da tabela de confrontos da RSSSF (Al-Minaa 1-1 Al-Karkh; a lista da rodada dá Al-Karkh 1-1 Al-Minaa)
@@ -6098,7 +6099,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0467,1999/00,Liga,,25,,,Salahaddin,Diyala,1,2,,,,,,,RSSSF,iraq00,,
 199900-0468,1999/00,Liga,,25,,,Al-Ramadi,Karbalaa,2,1,,,,,,,RSSSF,iraq00,,
 199900-0469,1999/00,Liga,,25,,,Al-Diwaniya,Maysan,0,0,,,,,,,RSSSF,iraq00,,
-199900-0470,1999/00,Liga,,25,,,Haifa,Al-Nasiriya,0,0,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 1-1
+199900-0470,1999/00,Liga,,25,,,Haifa,Al-Nasiriya,1,1,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 1-1; placar da matriz de resultados da Wikipédia (1-1; a RSSSF dá 0-0): com ele a tabela da RSSSF fecha
 199900-0471,1999/00,Liga,,26,,,Al-Quwa Al-Jawiya,Al-Ramadi,2,0,,,,,,,RSSSF,iraq00,,
 199900-0472,1999/00,Liga,,26,,,Al-Nasiriya,Al-Talaba,4,3,,,,,,,RSSSF,iraq00,,
 199900-0473,1999/00,Liga,,26,,,Al-Shorta,Samarra,0,0,,,,,,,RSSSF,iraq00,,
@@ -6113,7 +6114,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0482,1999/00,Liga,,28,,,Duhok,Al-Shorta,2,0,,,,,,,RSSSF,iraq00,,
 199900-0483,1999/00,Liga,,28,,,Al-Talaba,Maysan,7,1,,,,,,,RSSSF,iraq00,,
 199900-0484,1999/00,Liga,,28,,,Al-Diwaniya,Al-Karkh,0,1,,,,,,,RSSSF,iraq00,,mando e placar da tabela de confrontos da RSSSF (Al-Diwaniya 0-1 Al-Karkh; a lista da rodada dá Al-Karkh 8-0 Al-Diwaniya)
-199900-0485,1999/00,Liga,,28,,,Salahaddin,Al-Kadhimiya,2,0,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 2-1
+199900-0485,1999/00,Liga,,28,,,Salahaddin,Al-Kadhimiya,2,1,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 2-1; placar da matriz de resultados da Wikipédia (2-1; a RSSSF dá 2-0): com ele a tabela da RSSSF fecha
 199900-0486,1999/00,Liga,,28,,,Al-Zawraa,Al-Naft,1,0,,,,,,,RSSSF,iraq00,,
 199900-0487,1999/00,Liga,,28,,,Diyala,Al-Minaa,1,1,,,,,,,RSSSF,iraq00,,mando da tabela de confrontos da RSSSF (Diyala 1-1 Al-Minaa; a lista da rodada dá Al-Minaa 1-1 Diyala)
 199900-0488,1999/00,Liga,,28,,,Kirkuk,Al-Najaf,0,1,,,,,,,RSSSF,iraq00,,
@@ -6122,7 +6123,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0491,1999/00,Liga,,28,,,Al-Nasiriya,Al-Jaish,2,0,,,,,,,RSSSF,iraq00,,
 199900-0492,1999/00,Liga,,28,,,Al-Mosul,Samarra,2,0,,,,,,,RSSSF,iraq00,,
 199900-0493,1999/00,Liga,,28,,,Karbalaa,Haifa,0,1,,,,,,,RSSSF,iraq00,,mando da tabela de confrontos da RSSSF (Karbalaa 0-1 Haifa; a lista da rodada dá Haifa 1-0 Karbalaa)
-199900-0494,1999/00,Liga,,31,,,Al-Zawraa,Diyala,3,2,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 3-0
+199900-0494,1999/00,Liga,,31,,,Al-Zawraa,Diyala,3,0,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 3-0; placar da matriz de resultados da Wikipédia (3-0; a RSSSF dá 3-2): com ele a tabela da RSSSF fecha
 199900-0495,1999/00,Liga,,31,,,Duhok,Al-Talaba,1,0,,,,,,,RSSSF,iraq00,,
 199900-0496,1999/00,Liga,,31,,,Al-Quwa Al-Jawiya,Karbalaa,1,1,,,,,,,RSSSF,iraq00,,
 199900-0497,1999/00,Liga,,31,,,Al-Karkh,Al-Kadhimiya,2,0,,,,,,,RSSSF,iraq00,,
@@ -6144,7 +6145,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0513,1999/00,Liga,,32,,,Kirkuk,Al-Nasiriya,1,3,,,,,,,RSSSF,iraq00,,
 199900-0514,1999/00,Liga,,32,,,Salahaddin,Al-Najaf,0,0,,,,,,,RSSSF,iraq00,,
 199900-0515,1999/00,Liga,,32,,,Samarra,Diyala,1,0,,,,,,,RSSSF,iraq00,,
-199900-0516,1999/00,Liga,,33,,,Al-Zawraa,Samarra,2,0,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 2-1
+199900-0516,1999/00,Liga,,33,,,Al-Zawraa,Samarra,2,1,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 2-1; placar da matriz de resultados da Wikipédia (2-1; a RSSSF dá 2-0): com ele a tabela da RSSSF fecha
 199900-0517,1999/00,Liga,,33,,,Karbalaa,Al-Talaba,2,2,,,,,,,RSSSF,iraq00,,
 199900-0518,1999/00,Liga,,33,,,Al-Quwa Al-Jawiya,Haifa,6,0,,,,,,,RSSSF,iraq00,,
 199900-0519,1999/00,Liga,,33,,,Al-Shorta,Al-Ramadi,1,0,,,,,,,RSSSF,iraq00,,
@@ -6152,12 +6153,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0521,1999/00,Liga,,33,,,Maysan,Al-Karkh,1,1,,,,,,,RSSSF,iraq00,,
 199900-0522,1999/00,Liga,,33,,,Al-Najaf,Al-Jaish,1,0,,,,,,,RSSSF,iraq00,,
 199900-0523,1999/00,Liga,,33,,,Al-Naft,Erbil,0,0,,,,,,,RSSSF,iraq00,,
-199900-0524,1999/00,Liga,,33,,,Al-Nasiriya,Al-Difaa Al-Jawi,0,0,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 0-1
+199900-0524,1999/00,Liga,,33,,,Al-Nasiriya,Al-Difaa Al-Jawi,0,1,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 0-1; placar da matriz de resultados da Wikipédia (0-1; a RSSSF dá 0-0): com ele a tabela da RSSSF fecha
 199900-0525,1999/00,Liga,,33,,,Duhok,Salahaddin,2,2,,,,,,,RSSSF,iraq00,,
 199900-0526,1999/00,Liga,,33,,,Al-Minaa,Al-Mosul,2,0,,,,,,,RSSSF,iraq00,,
-199900-0527,1999/00,Liga,,33,,,Diyala,Al-Kut,0,0,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 0-1
+199900-0527,1999/00,Liga,,33,,,Diyala,Al-Kut,0,1,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 0-1; placar da matriz de resultados da Wikipédia (0-1; a RSSSF dá 0-0): com ele a tabela da RSSSF fecha
 199900-0528,1999/00,Liga,,33,,,Al-Diwaniya,Al-Samawa,2,2,,,,,,,RSSSF,iraq00,,
-199900-0529,1999/00,Liga,,34,,,Erbil,Al-Zawraa,0,2,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 1-2
+199900-0529,1999/00,Liga,,34,,,Erbil,Al-Zawraa,1,2,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 1-2; placar da matriz de resultados da Wikipédia (1-2; a RSSSF dá 0-2): com ele a tabela da RSSSF fecha
 199900-0530,1999/00,Liga,,34,,,Al-Talaba,Al-Quwa Al-Jawiya,1,1,,,,,,,RSSSF,iraq00,,
 199900-0531,1999/00,Liga,,34,,,Al-Diwaniya,Al-Shorta,1,1,,,,,,,RSSSF,iraq00,,
 199900-0532,1999/00,Liga,,34,,,Al-Karkh,Karbalaa,6,0,,,,,,,RSSSF,iraq00,,
@@ -6178,7 +6179,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0547,1999/00,Liga,,35,,,Al-Ramadi,Samarra,0,1,,,,,,,RSSSF,iraq00,,
 199900-0548,1999/00,Liga,,35,,,Salahaddin,Erbil,2,0,,,,,,,RSSSF,iraq00,,
 199900-0549,1999/00,Liga,,35,,,Al-Najaf,Al-Nasiriya,3,1,,,,,,,RSSSF,iraq00,,
-199900-0550,1999/00,Liga,,35,,,Diyala,Maysan,2,1,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 0-0
+199900-0550,1999/00,Liga,,35,,,Diyala,Maysan,0,0,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 0-0; placar da matriz de resultados da Wikipédia (0-0; a RSSSF dá 2-1): com ele a tabela da RSSSF fecha
 199900-0551,1999/00,Liga,,35,,,Al-Kadhimiya,Al-Kut,1,0,,,,,,,RSSSF,iraq00,,mando e placar da tabela de confrontos da RSSSF (Al-Kadhimiya 1-0 Al-Kut; a lista da rodada dá Al-Kut 1-0 Al-Kadhimiya)
 199900-0552,1999/00,Liga,,35,,,Al-Mosul,Al-Diwaniya,2,1,,,,,,,RSSSF,iraq00,,
 199900-0553,1999/00,Liga,,35,,,Al-Naft,Kirkuk,3,0,,,,,,,RSSSF,iraq00,,mando e placar da tabela de confrontos da RSSSF (Al-Naft 3-0 Kirkuk; a lista da rodada dá Kirkuk 1-1 Al-Naft)
@@ -6189,10 +6190,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0558,1999/00,Liga,,39,,,Al-Najaf,Al-Ramadi,0,1,,,,,,,RSSSF,iraq00,,mando da tabela de confrontos da RSSSF (Al-Najaf 0-1 Al-Ramadi; a lista da rodada dá Al-Ramadi 1-0 Al-Najaf)
 199900-0559,1999/00,Liga,,39,,,Erbil,Diyala,0,0,,,,,,,RSSSF,iraq00,,mando da tabela de confrontos da RSSSF (Erbil 0-0 Diyala; a lista da rodada dá Diyala 0-0 Erbil)
 199900-0560,1999/00,Liga,,39,,,Karbalaa,Al-Minaa,0,2,,,,,,,RSSSF,iraq00,,mando da tabela de confrontos da RSSSF (Karbalaa 0-2 Al-Minaa; a lista da rodada dá Al-Minaa 2-0 Karbalaa)
-199900-0561,1999/00,Liga,,39,,,Salahaddin,Al-Samawa,3,1,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 2-1
+199900-0561,1999/00,Liga,,39,,,Salahaddin,Al-Samawa,2,1,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 2-1; placar da matriz de resultados da Wikipédia (2-1; a RSSSF dá 3-1): com ele a tabela da RSSSF fecha
 199900-0562,1999/00,Liga,,39,,,Al-Naft,Al-Mosul,2,1,,,,,,,RSSSF,iraq00,,mando da tabela de confrontos da RSSSF (Al-Naft 2-1 Al-Mosul; a lista da rodada dá Al-Mosul 1-2 Al-Naft)
-199900-0563,1999/00,Liga,,39,,,Al-Kut,Maysan,2,0,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 3-0
-199900-0564,1999/00,Liga,,39,,,Al-Difaa Al-Jawi,Haifa,3,0,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 2-1
+199900-0563,1999/00,Liga,,39,,,Al-Kut,Maysan,3,0,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 3-0; placar da matriz de resultados da Wikipédia (3-0; a RSSSF dá 2-0): com ele a tabela da RSSSF fecha
+199900-0564,1999/00,Liga,,39,,,Al-Difaa Al-Jawi,Haifa,2,1,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 2-1; placar da matriz de resultados da Wikipédia (2-1; a RSSSF dá 3-0): com ele a tabela da RSSSF fecha
 199900-0565,1999/00,Liga,,39,,,Al-Nasiriya,Al-Diwaniya,1,2,,,,,,,RSSSF,iraq00,,
 199900-0566,1999/00,Liga,,39,,,Duhok,Al-Kadhimiya,2,1,,,,,,,RSSSF,iraq00,,
 199900-0567,1999/00,Liga,,49,,,Al-Jaish,Kirkuk,1,0,,,,,,,RSSSF,iraq00,,
@@ -6239,7 +6240,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0608,1999/00,Liga,,5,1999-10-15,,Al-Kut,Kirkuk,3,1,,,,,,,RSSSF,iraq00,,
 199900-0609,1999/00,Liga,,5,1999-10-15,,Erbil,Maysan,1,0,,,,,,,RSSSF,iraq00,,
 199900-0610,1999/00,Liga,,5,1999-10-15,,Al-Samawa,Al-Kadhimiya,1,2,,,,,,,RSSSF,iraq00,,mando da tabela de confrontos da RSSSF (Al-Samawa 1-2 Al-Kadhimiya; a lista da rodada dá Al-Kadhimiya 2-1 Al-Samawa)
-199900-0611,1999/00,Liga,,5,1999-10-15,,Haifa,Al-Diwaniya,1,0,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 2-0
+199900-0611,1999/00,Liga,,5,1999-10-15,,Haifa,Al-Diwaniya,2,0,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 2-0; placar da matriz de resultados da Wikipédia (2-0; a RSSSF dá 1-0): com ele a tabela da RSSSF fecha
 199900-0612,1999/00,Liga,,5,1999-10-15,,Al-Shorta,Al-Najaf,2,1,,,,,,,RSSSF,iraq00,,
 199900-0613,1999/00,Liga,,5,1999-10-15,,Al-Mosul,Diyala,1,3,,,,,,,RSSSF,iraq00,,mando da tabela de confrontos da RSSSF (Al-Mosul 1-3 Diyala; a lista da rodada dá Diyala 3-1 Al-Mosul)
 199900-0614,1999/00,Liga,,5,1999-10-15,,Al-Jaish,Al-Minaa,0,0,,,,,,,RSSSF,iraq00,,
@@ -6268,7 +6269,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0637,1999/00,Liga,,10,1999-11-01,,Maysan,Diyala,1,1,,,,,,,RSSSF,iraq00,,
 199900-0638,1999/00,Liga,,10,1999-11-01,,Al-Nasiriya,Al-Najaf,0,1,,,,,,,RSSSF,iraq00,,
 199900-0639,1999/00,Liga,,10,1999-11-01,,Samarra,Al-Ramadi,0,3,,,,,,,RSSSF,iraq00,,
-199900-0640,1999/00,Liga,,11,1999-11-05,,Al-Talaba,Haifa,2,2,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 2-0
+199900-0640,1999/00,Liga,,11,1999-11-05,,Al-Talaba,Haifa,2,0,,,,,,,RSSSF,iraq00,,a tabela de confrontos da RSSSF dá 2-0; placar da matriz de resultados da Wikipédia (2-0; a RSSSF dá 2-2): com ele a tabela da RSSSF fecha
 199900-0641,1999/00,Liga,,11,1999-11-05,,Erbil,Al-Karkh,3,2,,,,,,,RSSSF,iraq00,,
 199900-0642,1999/00,Liga,,11,1999-11-05,,Al-Mosul,Al-Kadhimiya,1,0,,,,,,,RSSSF,iraq00,,
 199900-0643,1999/00,Liga,,11,1999-11-05,,Al-Jaish,Al-Diwaniya,1,1,,,,,,,RSSSF,iraq00,,
@@ -6708,7 +6709,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200102-0187,2001/02,Liga,,20,2002-02-13,,Al-Minaa,Al-Shorta,2,1,,,,,,,RSSSF,iraq02,,
 200102-0188,2001/02,Liga,,20,2002-02-13,,Duhok,Al-Nasiriya,4,1,,,,,,,RSSSF,iraq02,,
 200102-0189,2001/02,Liga,,20,2002-02-13,,Samarra,Al-Najaf,2,0,,,,,,,RSSSF,iraq02,,
-200102-0190,2001/02,Liga,,20,2002-02-13,,Erbil,Al-Difaa Al-Jawi,1,1,,,,,,,RSSSF,iraq02,,
+200102-0190,2001/02,Liga,,20,2002-02-13,,Al-Difaa Al-Jawi,Erbil,1,1,,,,,,,RSSSF,iraq02,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Erbil em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 200102-0191,2001/02,Liga,,20,2002-02-13,,Kirkuk,Al-Talaba,0,2,,,,,,,RSSSF,iraq02,,
 200102-0192,2001/02,Liga,,21,2002-02-16,,Al-Zawraa,Al-Ramadi,6,0,,,,,,,RSSSF,iraq02,,
 200102-0193,2001/02,Liga,,21,2002-02-16,,Erbil,Al-Jaish,1,2,,,,,,,RSSSF,iraq02,,
@@ -6737,7 +6738,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200102-0216,2001/02,Liga,,23,2002-02-22,,Kirkuk,Al-Quwa Al-Jawiya,0,1,,,,,,,RSSSF,iraq02,,
 200102-0217,2001/02,Liga,,23,2002-02-22,,Al-Shorta,Al-Nasiriya,5,0,,,,,,,RSSSF,iraq02,"Hashim Ridha 2, Abbas Rahim, Mahir Ogla 2",
 200102-0218,2001/02,Liga,,23,2002-02-22,,Al-Diwaniya,Al-Talaba,1,4,,,,,,,RSSSF,iraq02,"Alaa Khadium, Sahib Abbas, Muyad Joodi, Alaa Neruz 90; Haidar Salih",mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-200102-0219,2001/02,Liga,,23,2002-02-22,,Al-Najaf,Al-Samawa,1,0,,,,,,,RSSSF,iraq02,,
+200102-0219,2001/02,Liga,,23,2002-02-22,,Al-Samawa,Al-Najaf,0,1,,,,,,,RSSSF,iraq02,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Najaf em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 200102-0220,2001/02,Liga,,23,2002-02-24,,Duhok,Al-Kadhimiya,2,1,,,,,,,RSSSF,iraq02,,
 200102-0221,2001/02,Liga,,23,2002-02-24,,Al-Jaish,Al-Minaa,0,2,,,,,,,RSSSF,iraq02,,
 200102-0222,2001/02,Liga,,,2002-02-25,,Al-Najaf,Al-Shorta,0,1,,,,,,,RSSSF,iraq02,,
@@ -6795,7 +6796,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200102-0274,2001/02,Liga,,28,2002-03-19,,Al-Diwaniya,Al-Ramadi,2,1,,,,,,,RSSSF,iraq02,,
 200102-0275,2001/02,Liga,,28,2002-03-19,,Kirkuk,Duhok,1,2,,,,,,,RSSSF,iraq02,"Haidar Hamed 53, Hussein Abdullah 65; Rahim Saeed 85pen",mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 200102-0276,2001/02,Liga,,28,2002-03-19,,Al-Minaa,Al-Talaba,0,0,,,,,,,RSSSF,iraq02,,
-200102-0277,2001/02,Liga,,29,2002-03-22,,Al-Talaba,Samarra,3,0,,,,,,,RSSSF,iraq02,,
+200102-0277,2001/02,Liga,,29,2002-03-22,,Samarra,Al-Talaba,0,3,,,,,,,RSSSF,iraq02,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Talaba em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 200102-0278,2001/02,Liga,,29,2002-03-22,,Al-Nasiriya,Al-Minaa,2,3,,,,,,,RSSSF,iraq02,"Nassir Talaa 10, 54, Ahsan Hadi 45; Haidar Ayad 72, Baqar Hassan 78",mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 200102-0279,2001/02,Liga,,29,2002-03-22,,Duhok,Al-Najaf,3,1,,,,,,,RSSSF,iraq02,,
 200102-0280,2001/02,Liga,,29,2002-03-22,,Al-Karkh,Al-Shorta,1,2,,,,,,,RSSSF,iraq02,,
@@ -6828,7 +6829,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200102-0307,2001/02,Liga,,32,2002-04-04,,Al-Diwaniya,Kirkuk,0,1,,,,,,,RSSSF,iraq02,,
 200102-0308,2001/02,Liga,,32,2002-04-04,,Al-Jaish,Al-Karkh,1,2,,,,,,,RSSSF,iraq02,"Omar Khamis 10, Abbas Hassan 82; Abbas Shalal 57",mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 200102-0309,2001/02,Liga,,32,2002-04-04,,Al-Nasiriya,Al-Zawraa,2,3,,,,,,,RSSSF,iraq02,"Hisham Mohamad 11, 81, Laith Hussein 44; Haidar Ayad  32, 75",mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-200102-0310,2001/02,Liga,,32,2002-04-04,,Al-Ramadi,Al-Naft,1,0,,,,,,,RSSSF,iraq02,,
+200102-0310,2001/02,Liga,,32,2002-04-04,,Al-Naft,Al-Ramadi,0,1,,,,,,,RSSSF,iraq02,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Ramadi em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 200102-0311,2001/02,Liga,,32,2002-04-04,,Al-Samawa,Al-Talaba,0,1,,,,,,,RSSSF,iraq02,,
 200102-0312,2001/02,Liga,,32,2002-04-04,,Al-Minaa,Al-Kadhimiya,0,1,,,,,,,RSSSF,iraq02,,
 200102-0313,2001/02,Liga,,32,2002-04-04,,Samarra,Al-Quwa Al-Jawiya,1,1,,,,,,,RSSSF,iraq02,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
@@ -7103,7 +7104,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200203-0204,2002/03,Liga,,21,2003-01-31,,Al-Minaa,Al-Difaa Al-Jawi,1,0,,,,,,,RSSSF,iraq03,,
 200203-0205,2002/03,Liga,,21,2003-01-31,,Al-Zawraa,Al-Samawa,5,0,,,,,,,RSSSF,iraq03,,
 200203-0206,2002/03,Liga,,21,2003-01-31,,Zakho,Al-Sinaa,4,0,,,,,,,RSSSF,iraq03,,
-200203-0207,2002/03,Liga,,21,2003-01-31,,Al-Quwa Al-Jawiya,Al-Jaish,2,1,,,,,,,RSSSF,iraq03,,
+200203-0207,2002/03,Liga,,21,2003-01-31,,Al-Jaish,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq03,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Quwa Al-Jawiya em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 200203-0208,2002/03,Liga,,21,2003-01-31,,Al-Nasiriya,Al-Mosul,1,2,,,,,,,RSSSF,iraq03,,
 200203-0209,2002/03,Liga,,21,2003-01-31,,Al-Karkh,Erbil,1,0,,,,,,,RSSSF,iraq03,,
 200203-0210,2002/03,Liga,,22,2003-02-07,,Al-Zawraa,Al-Quwa Al-Jawiya,5,0,,,,,,,RSSSF,iraq03,,
@@ -7112,7 +7113,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200203-0213,2002/03,Liga,,22,2003-02-07,,Al-Mosul,Al-Difaa Al-Jawi,0,0,,,,,,,RSSSF,iraq03,,
 200203-0214,2002/03,Liga,,22,2003-02-07,,Al-Jaish,Al-Karkh,1,1,,,,,,,RSSSF,iraq03,,
 200203-0215,2002/03,Liga,,22,2003-02-07,,Erbil,Zakho,2,1,,,,,,,RSSSF,iraq03,,
-200203-0216,2002/03,Liga,,22,2003-02-07,,Al-Naft,Basra,1,0,,,,,,,RSSSF,iraq03,,
+200203-0216,2002/03,Liga,,22,2003-02-07,,Basra,Al-Naft,0,1,,,,,,,RSSSF,iraq03,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Naft em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 200203-0217,2002/03,Liga,,22,2003-02-07,,Al-Samawa,Duhok,2,2,,,,,,,RSSSF,iraq03,,
 200203-0218,2002/03,Liga,,22,2003-02-07,,Al-Talaba,Al-Minaa,1,1,,,,,,,RSSSF,iraq03,,
 200203-0219,2002/03,Liga,,22,2003-02-07,,Samarra,Kirkuk,4,1,,,,,,,RSSSF,iraq03,,
@@ -7139,7 +7140,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200203-0240,2002/03,Liga,,25,2003-02-27,,Al-Difaa Al-Jawi,Al-Quwa Al-Jawiya,2,2,,,,,,,RSSSF,iraq03,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 200203-0241,2002/03,Liga,,25,2003-02-28,,Al-Zawraa,Al-Shorta,1,1,,,,,,,RSSSF,iraq03,,
 200203-0242,2002/03,Liga,,25,2003-02-28,,Al-Sinaa,Basra,1,0,,,,,,,RSSSF,iraq03,,
-200203-0243,2002/03,Liga,,25,2003-02-28,,Al-Jaish,Kirkuk,0,0,,,,,,,RSSSF,iraq03,,
+200203-0243,2002/03,Liga,,25,2003-02-28,,Kirkuk,Al-Jaish,0,0,,,,,,,RSSSF,iraq03,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Jaish em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 200203-0244,2002/03,Liga,,25,2003-02-28,,Al-Nasiriya,Al-Karkh,0,0,,,,,,,RSSSF,iraq03,,
 200203-0245,2002/03,Liga,,25,2003-02-28,,Al-Mosul,Al-Najaf,2,1,,,,,,,RSSSF,iraq03,,
 200203-0246,2002/03,Liga,,25,2003-02-28,,Erbil,Al-Naft,1,0,,,,,,,RSSSF,iraq03,,
@@ -9937,52 +9938,52 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201112-0364,2011/12,Liga,,,,,Zakho,Karbalaa,3,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
 201112-0365,2011/12,Liga,,,,,Zakho,Kirkuk,2,0,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
 201112-0366,2011/12,Liga,,,,,Zakho,Al-Najaf,2,1,,,,,,,Wikipédia,wikipedia:2011/12,,da matriz de resultados da Wikipédia (sem a data)
-201213-0001,2012/13,Liga,,31,2012-08-05,,Al-Minaa,Kirkuk,3,0,,,awd,,,,RSSSF,iraq2013,,decidido fora de campo: placar dado (RSSSF: awarded 3-0)
-201213-0002,2012/13,Liga,,31,2012-08-05,,Naft Al-Basra,Karbalaa,2,2,,,,,,,RSSSF,iraq2013,,
-201213-0003,2012/13,Liga,,31,2012-08-06,,Al-Naft,Amanat Baghdad,2,4,,,,,,,RSSSF,iraq2013,,
-201213-0004,2012/13,Liga,,31,2012-08-06,,Zakho,Sulaymaniya,1,1,,,,,,,RSSSF,iraq2013,,
-201213-0005,2012/13,Liga,,31,2012-08-07,,Masafi Al-Wasat,Al-Sinaa,2,2,,,,,,,RSSSF,iraq2013,,
-201213-0006,2012/13,Liga,,31,2012-08-07,,Al-Quwa Al-Jawiya,Al-Najaf,1,0,,,,,,,RSSSF,iraq2013,,
-201213-0007,2012/13,Liga,,31,2012-08-07,,Al-Shorta,Duhok,4,3,,,,,,,RSSSF,iraq2013,,
-201213-0008,2012/13,Liga,,31,2012-08-07,,Erbil,Al-Zawraa,2,1,,,,,,,RSSSF,iraq2013,,
-201213-0009,2012/13,Liga,,31,2012-08-07,,Al-Kahrabaa,Al-Talaba,0,1,,,,,,,RSSSF,iraq2013,,
-201213-0010,2012/13,Liga,,23,2012-08-11,,Duhok,Al-Sinaa,1,1,,,,,,,RSSSF,iraq2013,,
-201213-0011,2012/13,Liga,,23,2012-08-11,,Al-Naft,Erbil,1,2,,,,,,,RSSSF,iraq2013,,
-201213-0012,2012/13,Liga,,26,2012-08-11,,Karbalaa,Al-Kahrabaa,0,1,,,,,,,RSSSF,iraq2013,,
-201213-0013,2012/13,Liga,,28,2012-08-11,,Al-Zawraa,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq2013,,
-201213-0014,2012/13,Liga,,20,2012-08-13,,Erbil,Masafi Al-Wasat,3,0,,,,,,,RSSSF,iraq2013,,
-201213-0015,2012/13,Liga,,26,2012-08-13,,Duhok,Al-Quwa Al-Jawiya,1,0,,,,,,,RSSSF,iraq2013,,
-201213-0016,2012/13,Liga,,32,2012-08-18,,Al-Quwa Al-Jawiya,Zakho,1,0,,,,,,,RSSSF,iraq2013,,
-201213-0017,2012/13,Liga,,32,2012-08-18,,Al-Sinaa,Al-Kahrabaa,1,1,,,,,,,RSSSF,iraq2013,,
-201213-0018,2012/13,Liga,,32,2012-08-18,,Al-Talaba,Erbil,2,2,,,,,,,RSSSF,iraq2013,,
-201213-0019,2012/13,Liga,,32,2012-08-18,,Al-Zawraa,Al-Naft,4,0,,,,,,,RSSSF,iraq2013,,
-201213-0020,2012/13,Liga,,32,2012-08-18,,Amanat Baghdad,Al-Shorta,1,1,,,,,,,RSSSF,iraq2013,,
-201213-0021,2012/13,Liga,,32,2012-08-18,,Duhok,Al-Minaa,1,0,,,,,,,RSSSF,iraq2013,,
-201213-0022,2012/13,Liga,,32,2012-08-18,,Karbalaa,Sulaymaniya,0,0,,,,,,,RSSSF,iraq2013,,
-201213-0023,2012/13,Liga,,32,2012-08-18,,Kirkuk,Naft Al-Basra,1,2,,,,,,,RSSSF,iraq2013,,
-201213-0024,2012/13,Liga,,32,2012-08-18,,Al-Najaf,Masafi Al-Wasat,1,0,,,,,,,RSSSF,iraq2013,,
-201213-0025,2012/13,Liga,,24,2012-08-22,,Al-Shorta,Erbil,1,1,,,,,,,RSSSF,iraq2013,,
-201213-0026,2012/13,Liga,,28,2012-08-22,,Karbalaa,Al-Naft,0,3,,,,,,,RSSSF,iraq2013,,
-201213-0027,2012/13,Liga,,27,2012-08-23,,Al-Quwa Al-Jawiya,Amanat Baghdad,1,0,,,,,,,RSSSF,iraq2013,,
-201213-0028,2012/13,Liga,,27,2012-08-26,,Erbil,Karbalaa,3,0,,,awd,,,,RSSSF,iraq2013,,"decidido fora de campo: placar dado (RSSSF: awarded 3-0, Karbala dns)"
-201213-0029,2012/13,Liga,,33,2012-08-31,,Al-Naft,Al-Talaba,1,2,,,,,,,RSSSF,iraq2013,,
-201213-0030,2012/13,Liga,,33,2012-08-31,,Kirkuk,Karbalaa,0,1,,,,,,,RSSSF,iraq2013,,
-201213-0031,2012/13,Liga,,33,2012-08-31,,Sulaymaniya,Al-Quwa Al-Jawiya,1,1,,,,,,,RSSSF,iraq2013,,
-201213-0032,2012/13,Liga,,33,2012-08-31,,Erbil,Al-Sinaa,1,0,,,,,,,RSSSF,iraq2013,,
-201213-0033,2012/13,Liga,,33,2012-08-31,,Al-Minaa,Amanat Baghdad,2,1,,,,,,,RSSSF,iraq2013,,
-201213-0034,2012/13,Liga,,33,2012-08-31,,Al-Kahrabaa,Al-Najaf,1,0,,,,,,,RSSSF,iraq2013,,
-201213-0035,2012/13,Liga,,33,2012-08-31,,Naft Al-Basra,Duhok,1,1,,,,,,,RSSSF,iraq2013,,
-201213-0036,2012/13,Liga,,33,2012-08-31,,Masafi Al-Wasat,Zakho,2,1,,,,,,,RSSSF,iraq2013,,
-201213-0037,2012/13,Liga,,33,2012-08-31,,Al-Shorta,Al-Zawraa,1,1,,,,,,,RSSSF,iraq2013,,
-201213-0038,2012/13,Liga,,34,2012-09-03,,Al-Sinaa,Al-Naft,0,1,,,,,,,RSSSF,iraq2013,,
-201213-0039,2012/13,Liga,,34,2012-09-03,,Naft Al-Basra,Amanat Baghdad,0,3,,,,,,,RSSSF,iraq2013,,
-201213-0040,2012/13,Liga,,34,2012-09-04,,Al-Talaba,Al-Shorta,0,3,,,,,,,RSSSF,iraq2013,,
-201213-0041,2012/13,Liga,,34,2012-09-04,,Al-Zawraa,Al-Minaa,0,0,,,,,,,RSSSF,iraq2013,,
-201213-0042,2012/13,Liga,,34,2012-09-04,,Duhok,Karbalaa,2,1,,,,,,,RSSSF,iraq2013,,
-201213-0043,2012/13,Liga,,34,2012-09-04,,Sulaymaniya,Kirkuk,6,2,,,,,,,RSSSF,iraq2013,,
-201213-0044,2012/13,Liga,,34,2012-09-04,,Zakho,Al-Kahrabaa,5,2,,,,,,,RSSSF,iraq2013,,
-201213-0045,2012/13,Liga,,34,2012-09-04,,Al-Najaf,Erbil,0,1,,,,,,,RSSSF,iraq2013,,
-201213-0046,2012/13,Liga,,34,2012-09-04,,Al-Quwa Al-Jawiya,Masafi Al-Wasat,2,0,,,,,,,RSSSF,iraq2013,,
+201213-0001,2012/13,Liga,,31,2013-08-05,,Al-Minaa,Kirkuk,3,0,,,awd,,,,RSSSF,iraq2013,,decidido fora de campo: placar dado (RSSSF: awarded 3-0)
+201213-0002,2012/13,Liga,,31,2013-08-05,,Naft Al-Basra,Karbalaa,2,2,,,,,,,RSSSF,iraq2013,,
+201213-0003,2012/13,Liga,,31,2013-08-06,,Al-Naft,Amanat Baghdad,2,4,,,,,,,RSSSF,iraq2013,,
+201213-0004,2012/13,Liga,,31,2013-08-06,,Zakho,Sulaymaniya,1,1,,,,,,,RSSSF,iraq2013,,
+201213-0005,2012/13,Liga,,31,2013-08-07,,Masafi Al-Wasat,Al-Sinaa,2,2,,,,,,,RSSSF,iraq2013,,
+201213-0006,2012/13,Liga,,31,2013-08-07,,Al-Quwa Al-Jawiya,Al-Najaf,1,0,,,,,,,RSSSF,iraq2013,,
+201213-0007,2012/13,Liga,,31,2013-08-07,,Al-Shorta,Duhok,4,3,,,,,,,RSSSF,iraq2013,,
+201213-0008,2012/13,Liga,,31,2013-08-07,,Erbil,Al-Zawraa,2,1,,,,,,,RSSSF,iraq2013,,
+201213-0009,2012/13,Liga,,31,2013-08-07,,Al-Kahrabaa,Al-Talaba,0,1,,,,,,,RSSSF,iraq2013,,
+201213-0010,2012/13,Liga,,23,2013-08-11,,Duhok,Al-Sinaa,1,1,,,,,,,RSSSF,iraq2013,,
+201213-0011,2012/13,Liga,,23,2013-08-11,,Al-Naft,Erbil,1,2,,,,,,,RSSSF,iraq2013,,
+201213-0012,2012/13,Liga,,26,2013-08-11,,Karbalaa,Al-Kahrabaa,0,1,,,,,,,RSSSF,iraq2013,,
+201213-0013,2012/13,Liga,,28,2013-08-11,,Al-Zawraa,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq2013,,
+201213-0014,2012/13,Liga,,20,2013-08-13,,Erbil,Masafi Al-Wasat,3,0,,,,,,,RSSSF,iraq2013,,
+201213-0015,2012/13,Liga,,26,2013-08-13,,Duhok,Al-Quwa Al-Jawiya,1,0,,,,,,,RSSSF,iraq2013,,
+201213-0016,2012/13,Liga,,32,2013-08-18,,Al-Quwa Al-Jawiya,Zakho,1,0,,,,,,,RSSSF,iraq2013,,
+201213-0017,2012/13,Liga,,32,2013-08-18,,Al-Sinaa,Al-Kahrabaa,1,1,,,,,,,RSSSF,iraq2013,,
+201213-0018,2012/13,Liga,,32,2013-08-18,,Al-Talaba,Erbil,2,2,,,,,,,RSSSF,iraq2013,,
+201213-0019,2012/13,Liga,,32,2013-08-18,,Al-Zawraa,Al-Naft,4,0,,,,,,,RSSSF,iraq2013,,
+201213-0020,2012/13,Liga,,32,2013-08-18,,Amanat Baghdad,Al-Shorta,1,1,,,,,,,RSSSF,iraq2013,,
+201213-0021,2012/13,Liga,,32,2013-08-18,,Duhok,Al-Minaa,1,0,,,,,,,RSSSF,iraq2013,,
+201213-0022,2012/13,Liga,,32,2013-08-18,,Karbalaa,Sulaymaniya,0,0,,,,,,,RSSSF,iraq2013,,
+201213-0023,2012/13,Liga,,32,2013-08-18,,Kirkuk,Naft Al-Basra,1,2,,,,,,,RSSSF,iraq2013,,
+201213-0024,2012/13,Liga,,32,2013-08-18,,Al-Najaf,Masafi Al-Wasat,1,0,,,,,,,RSSSF,iraq2013,,
+201213-0025,2012/13,Liga,,24,2013-08-22,,Al-Shorta,Erbil,1,1,,,,,,,RSSSF,iraq2013,,
+201213-0026,2012/13,Liga,,28,2013-08-22,,Karbalaa,Al-Naft,0,3,,,,,,,RSSSF,iraq2013,,
+201213-0027,2012/13,Liga,,27,2013-08-23,,Al-Quwa Al-Jawiya,Amanat Baghdad,1,0,,,,,,,RSSSF,iraq2013,,
+201213-0028,2012/13,Liga,,27,2013-08-26,,Erbil,Karbalaa,3,0,,,awd,,,,RSSSF,iraq2013,,"decidido fora de campo: placar dado (RSSSF: awarded 3-0, Karbala dns)"
+201213-0029,2012/13,Liga,,33,2013-08-31,,Al-Naft,Al-Talaba,1,2,,,,,,,RSSSF,iraq2013,,
+201213-0030,2012/13,Liga,,33,2013-08-31,,Kirkuk,Karbalaa,0,1,,,,,,,RSSSF,iraq2013,,
+201213-0031,2012/13,Liga,,33,2013-08-31,,Sulaymaniya,Al-Quwa Al-Jawiya,1,1,,,,,,,RSSSF,iraq2013,,
+201213-0032,2012/13,Liga,,33,2013-08-31,,Erbil,Al-Sinaa,1,0,,,,,,,RSSSF,iraq2013,,
+201213-0033,2012/13,Liga,,33,2013-08-31,,Al-Minaa,Amanat Baghdad,2,1,,,,,,,RSSSF,iraq2013,,
+201213-0034,2012/13,Liga,,33,2013-08-31,,Al-Kahrabaa,Al-Najaf,1,0,,,,,,,RSSSF,iraq2013,,
+201213-0035,2012/13,Liga,,33,2013-08-31,,Naft Al-Basra,Duhok,1,1,,,,,,,RSSSF,iraq2013,,
+201213-0036,2012/13,Liga,,33,2013-08-31,,Masafi Al-Wasat,Zakho,2,1,,,,,,,RSSSF,iraq2013,,
+201213-0037,2012/13,Liga,,33,2013-08-31,,Al-Shorta,Al-Zawraa,1,1,,,,,,,RSSSF,iraq2013,,
+201213-0038,2012/13,Liga,,34,2013-09-03,,Al-Sinaa,Al-Naft,0,1,,,,,,,RSSSF,iraq2013,,
+201213-0039,2012/13,Liga,,34,2013-09-03,,Naft Al-Basra,Amanat Baghdad,0,3,,,,,,,RSSSF,iraq2013,,
+201213-0040,2012/13,Liga,,34,2013-09-04,,Al-Talaba,Al-Shorta,0,3,,,,,,,RSSSF,iraq2013,,
+201213-0041,2012/13,Liga,,34,2013-09-04,,Al-Zawraa,Al-Minaa,0,0,,,,,,,RSSSF,iraq2013,,
+201213-0042,2012/13,Liga,,34,2013-09-04,,Duhok,Karbalaa,2,1,,,,,,,RSSSF,iraq2013,,
+201213-0043,2012/13,Liga,,34,2013-09-04,,Sulaymaniya,Kirkuk,6,2,,,,,,,RSSSF,iraq2013,,
+201213-0044,2012/13,Liga,,34,2013-09-04,,Zakho,Al-Kahrabaa,5,2,,,,,,,RSSSF,iraq2013,,
+201213-0045,2012/13,Liga,,34,2013-09-04,,Al-Najaf,Erbil,0,1,,,,,,,RSSSF,iraq2013,,
+201213-0046,2012/13,Liga,,34,2013-09-04,,Al-Quwa Al-Jawiya,Masafi Al-Wasat,2,0,,,,,,,RSSSF,iraq2013,,
 201213-0047,2012/13,Liga,,1,2012-10-19,,Al-Quwa Al-Jawiya,Al-Kahrabaa,3,1,,,,,,,RSSSF,iraq2013,,
 201213-0048,2012/13,Liga,,1,2012-10-19,,Karbalaa,Amanat Baghdad,2,1,,,,,,,RSSSF,iraq2013,,
 201213-0049,2012/13,Liga,,1,2012-10-19,,Naft Al-Basra,Al-Zawraa,2,2,,,,,,,RSSSF,iraq2013,,
@@ -10173,7 +10174,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201213-0234,2012/13,Liga,,22,2013-05-10,,Al-Minaa,Al-Quwa Al-Jawiya,1,3,,,,,,,RSSSF,iraq2013,,
 201213-0235,2012/13,Liga,,22,2013-05-10,,Al-Sinaa,Kirkuk,0,1,,,,,,,RSSSF,iraq2013,,
 201213-0236,2012/13,Liga,,22,2013-05-10,,Naft Al-Basra,Zakho,3,3,,,,,,,RSSSF,iraq2013,,
-201213-0237,2012/13,Liga,,22,2013-05-10,,Al-Naft,Al-Kahrabaa,1,2,,,,,,,RSSSF,iraq2013,,
+201213-0237,2012/13,Liga,,22,2013-05-10,,Al-Kahrabaa,Al-Naft,2,1,,,,,,,RSSSF,iraq2013,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Naft em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 201213-0238,2012/13,Liga,,22,2013-05-10,,Erbil,Sulaymaniya,4,1,,,,,,,RSSSF,iraq2013,,
 201213-0239,2012/13,Liga,,22,2013-05-11,,Al-Zawraa,Amanat Baghdad,2,2,,,,,,,RSSSF,iraq2013,,
 201213-0240,2012/13,Liga,,23,2013-05-14,,Al-Najaf,Kirkuk,1,0,,,,,,,RSSSF,iraq2013,,
@@ -10805,31 +10806,31 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201516-0196,2015/16,Fase final,,7,2016-05-20,,Naft Al-Wasat,Al-Minaa,2,2,,,,,,,RSSSF,iraq2016,,
 201516-0197,2015/16,Fase final,,7,2016-05-21,,Al-Talaba,Amanat Baghdad,2,1,,,,,,,RSSSF,iraq2016,,
 201516-0198,2015/16,Fase final,,7,2016-05-22,,Al-Zawraa,Al-Naft,1,1,,,,,,,RSSSF,iraq2016,,
-201617-0001,2016/17,Liga,,36,2016-08-01,,Al-Najaf,Al-Minaa,2,3,,,,,,,RSSSF,iraq2017,,
-201617-0002,2016/17,Liga,,36,2016-08-01,,Al-Hudood,Al-Kahrabaa,1,2,,,,,,,RSSSF,iraq2017,,
-201617-0003,2016/17,Liga,,36,2016-08-01,,Al-Talaba,Zakho,4,1,,,,,,,RSSSF,iraq2017,,
-201617-0004,2016/17,Liga,,36,2016-08-02,,Al-Hussein,Amanat Baghdad,1,1,,,,,,,RSSSF,iraq2017,,
-201617-0005,2016/17,Liga,,36,2016-08-02,,Al-Quwa Al-Jawiya,Naft Maysan,2,1,,,,,,,RSSSF,iraq2017,,
-201617-0006,2016/17,Liga,,36,2016-08-02,,Naft Al-Basra,Al-Bahri,0,1,,,,,,,RSSSF,iraq2017,,
-201617-0007,2016/17,Liga,,36,2016-08-02,,Al-Samawa,Karbalaa,2,2,,,,,,,RSSSF,iraq2017,,
-201617-0008,2016/17,Liga,,36,2016-08-02,,Al-Zawraa,Al-Karkh,4,1,,,,,,,RSSSF,iraq2017,,
-201617-0009,2016/17,Liga,,37,2016-08-05,,Al-Talaba,Al-Minaa,0,1,,,,,,,RSSSF,iraq2017,,
-201617-0010,2016/17,Liga,,37,2016-08-05,,Al-Kahrabaa,Zakho,0,0,,,,,,,RSSSF,iraq2017,,
-201617-0011,2016/17,Liga,,37,2016-08-06,,Al-Shorta,Al-Najaf,3,2,,,,,,,RSSSF,iraq2017,,
-201617-0012,2016/17,Liga,,37,2016-08-06,,Al-Hudood,Al-Zawraa,0,2,,,,,,,RSSSF,iraq2017,,
-201617-0013,2016/17,Liga,,37,2016-08-06,,Al-Bahri,Amanat Baghdad,2,1,,,,,,,RSSSF,iraq2017,,
-201617-0014,2016/17,Liga,,37,2016-08-06,,Naft Maysan,Karbalaa,2,0,,,,,,,RSSSF,iraq2017,,
-201617-0015,2016/17,Liga,,37,2016-08-06,,Al-Naft,Naft Al-Basra,3,0,,,,,,,RSSSF,iraq2017,,
-201617-0016,2016/17,Liga,,37,2016-08-06,,Al-Karkh,Al-Quwa Al-Jawiya,2,2,,,,,,,RSSSF,iraq2017,,
-201617-0017,2016/17,Liga,,38,2016-08-10,,Karbalaa,Al-Karkh,0,1,,,,,,,RSSSF,iraq2017,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-201617-0018,2016/17,Liga,,38,2016-08-10,,Al-Hudood,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq2017,,
-201617-0019,2016/17,Liga,,38,2016-08-10,,Al-Samawa,Naft Al-Basra,3,1,,,,,,,RSSSF,iraq2017,,
-201617-0020,2016/17,Liga,,38,2016-08-10,,Amanat Baghdad,Al-Naft,0,1,,,,,,,RSSSF,iraq2017,,
-201617-0021,2016/17,Liga,,38,2016-08-10,,Al-Hussein,Al-Najaf,0,0,,,,,,,RSSSF,iraq2017,,
-201617-0022,2016/17,Liga,,38,2016-08-10,,Al-Bahri,Naft Al-Wasat,2,0,,,,,,,RSSSF,iraq2017,,
-201617-0023,2016/17,Liga,,38,2016-08-10,,Al-Kahrabaa,Al-Talaba,1,1,,,,,,,RSSSF,iraq2017,,
-201617-0024,2016/17,Liga,,38,2016-08-10,,Zakho,Al-Zawraa,0,0,,,,,,,RSSSF,iraq2017,,
-201617-0025,2016/17,Liga,,38,2016-08-10,,Al-Minaa,Al-Shorta,1,0,,,,,,,RSSSF,iraq2017,,
+201617-0001,2016/17,Liga,,36,2017-08-01,,Al-Najaf,Al-Minaa,2,3,,,,,,,RSSSF,iraq2017,,
+201617-0002,2016/17,Liga,,36,2017-08-01,,Al-Hudood,Al-Kahrabaa,1,2,,,,,,,RSSSF,iraq2017,,
+201617-0003,2016/17,Liga,,36,2017-08-01,,Al-Talaba,Zakho,4,1,,,,,,,RSSSF,iraq2017,,
+201617-0004,2016/17,Liga,,36,2017-08-02,,Al-Hussein,Amanat Baghdad,1,1,,,,,,,RSSSF,iraq2017,,
+201617-0005,2016/17,Liga,,36,2017-08-02,,Al-Quwa Al-Jawiya,Naft Maysan,2,1,,,,,,,RSSSF,iraq2017,,
+201617-0006,2016/17,Liga,,36,2017-08-02,,Naft Al-Basra,Al-Bahri,0,1,,,,,,,RSSSF,iraq2017,,
+201617-0007,2016/17,Liga,,36,2017-08-02,,Al-Samawa,Karbalaa,2,2,,,,,,,RSSSF,iraq2017,,
+201617-0008,2016/17,Liga,,36,2017-08-02,,Al-Zawraa,Al-Karkh,4,1,,,,,,,RSSSF,iraq2017,,
+201617-0009,2016/17,Liga,,37,2017-08-05,,Al-Talaba,Al-Minaa,0,1,,,,,,,RSSSF,iraq2017,,
+201617-0010,2016/17,Liga,,37,2017-08-05,,Al-Kahrabaa,Zakho,0,0,,,,,,,RSSSF,iraq2017,,
+201617-0011,2016/17,Liga,,37,2017-08-06,,Al-Shorta,Al-Najaf,3,2,,,,,,,RSSSF,iraq2017,,
+201617-0012,2016/17,Liga,,37,2017-08-06,,Al-Hudood,Al-Zawraa,0,2,,,,,,,RSSSF,iraq2017,,
+201617-0013,2016/17,Liga,,37,2017-08-06,,Al-Bahri,Amanat Baghdad,2,1,,,,,,,RSSSF,iraq2017,,
+201617-0014,2016/17,Liga,,37,2017-08-06,,Naft Maysan,Karbalaa,2,0,,,,,,,RSSSF,iraq2017,,
+201617-0015,2016/17,Liga,,37,2017-08-06,,Al-Naft,Naft Al-Basra,3,0,,,,,,,RSSSF,iraq2017,,
+201617-0016,2016/17,Liga,,37,2017-08-06,,Al-Karkh,Al-Quwa Al-Jawiya,2,2,,,,,,,RSSSF,iraq2017,,
+201617-0017,2016/17,Liga,,38,2017-08-10,,Karbalaa,Al-Karkh,0,1,,,,,,,RSSSF,iraq2017,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
+201617-0018,2016/17,Liga,,38,2017-08-10,,Al-Hudood,Al-Quwa Al-Jawiya,1,2,,,,,,,RSSSF,iraq2017,,
+201617-0019,2016/17,Liga,,38,2017-08-10,,Al-Samawa,Naft Al-Basra,3,1,,,,,,,RSSSF,iraq2017,,
+201617-0020,2016/17,Liga,,38,2017-08-10,,Amanat Baghdad,Al-Naft,0,1,,,,,,,RSSSF,iraq2017,,
+201617-0021,2016/17,Liga,,38,2017-08-10,,Al-Hussein,Al-Najaf,0,0,,,,,,,RSSSF,iraq2017,,
+201617-0022,2016/17,Liga,,38,2017-08-10,,Al-Bahri,Naft Al-Wasat,2,0,,,,,,,RSSSF,iraq2017,,
+201617-0023,2016/17,Liga,,38,2017-08-10,,Al-Kahrabaa,Al-Talaba,1,1,,,,,,,RSSSF,iraq2017,,
+201617-0024,2016/17,Liga,,38,2017-08-10,,Zakho,Al-Zawraa,0,0,,,,,,,RSSSF,iraq2017,,
+201617-0025,2016/17,Liga,,38,2017-08-10,,Al-Minaa,Al-Shorta,1,0,,,,,,,RSSSF,iraq2017,,
 201617-0026,2016/17,Liga,,1,2016-09-15,,Al-Talaba,Al-Shorta,1,1,,,,,,,RSSSF,iraq2017,,
 201617-0027,2016/17,Liga,,1,2016-09-15,,Al-Kahrabaa,Al-Zawraa,0,2,,,,,,,RSSSF,iraq2017,,
 201617-0028,2016/17,Liga,,1,2016-09-15,,Al-Minaa,Al-Hussein,3,1,,,,,,,RSSSF,iraq2017,,
@@ -11000,7 +11001,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201617-0193,2016/17,Liga,,15,2017-02-17,,Naft Al-Wasat,Al-Najaf,1,3,,,,,,,RSSSF,iraq2017,,
 201617-0194,2016/17,Liga,,13,2017-02-20,,Al-Samawa,Zakho,0,0,,,,,,,RSSSF,iraq2017,,
 201617-0195,2016/17,Liga,,20,2017-02-24,,Al-Bahri,Al-Najaf,1,2,,,,,,,RSSSF,iraq2017,,
-201617-0196,2016/17,Liga,,20,2017-02-24,,Amanat Baghdad,Al-Samawa,1,0,,,,,,,RSSSF,iraq2017,,
+201617-0196,2016/17,Liga,,20,2017-02-24,,Al-Samawa,Amanat Baghdad,0,1,,,,,,,RSSSF,iraq2017,,"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o Amanat Baghdad em casa nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)"
 201617-0197,2016/17,Liga,,20,2017-02-24,,Al-Hussein,Al-Minaa,0,1,,,,,,,RSSSF,iraq2017,,
 201617-0198,2016/17,Liga,,20,2017-02-24,,Al-Quwa Al-Jawiya,Zakho,1,0,,,,,,,RSSSF,iraq2017,,
 201617-0199,2016/17,Liga,,20,2017-02-24,,Karbalaa,Al-Hudood,1,1,,,,,,,RSSSF,iraq2017,,
@@ -13584,12 +13585,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202425-0090,2024/25,Liga,,10,2024-12-07,,Al-Shorta,Zakho,0,1,,,,,,,RSSSF,iraq2025,,
 202425-0091,2024/25,Liga,,10,2024-12-08,,Al-Naft,Al-Quwa Al-Jawiya,0,1,,,,,,,RSSSF,iraq2025,,
 202425-0092,2024/25,Liga,,10,2024-12-08,,Duhok,Diyala,3,1,,,,,,,RSSSF,iraq2025,,
-202425-0093,2024/25,Liga,,11,2024-12-10,,Al-Minaa,Al-Qasim,0,0,,,,,,,RSSSF,iraq2025,,
-202425-0094,2024/25,Liga,,11,2024-12-10,,Naft Al-Basra,Al-Najaf,0,3,,,awd,,,,RSSSF,iraq2025,,"o ogol dá 0-0 (placar de campo); decidido fora de campo: placar dado; 0-0 em campo (RSSSF: awarded 0-3; originally 0-0, Nafit)"
-202425-0095,2024/25,Liga,,11,2024-12-10,,Karbalaa,Al-Zawraa,1,3,,,,,,,RSSSF,iraq2025,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-202425-0096,2024/25,Liga,,11,2024-12-11,,Naft Maysan,Newroz,1,0,,,,,,,RSSSF,iraq2025,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-202425-0097,2024/25,Liga,,11,2024-12-11,,Al-Karkh,Al-Shorta,1,2,,,,,,,RSSSF,iraq2025,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-202425-0098,2024/25,Liga,,11,2024-12-11,,Erbil,Al-Kahrabaa,4,3,,,,,,,RSSSF,iraq2025,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
+202425-0093,2024/25,Liga,,11,2024-12-10,,Al-Qasim,Al-Minaa,0,0,,,,,,,RSSSF,iraq2025,,mando do ogol e da matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Minaa em casa nos dois jogos)
+202425-0094,2024/25,Liga,,11,2024-12-10,,Al-Najaf,Naft Al-Basra,0,0,,,,,,,RSSSF,iraq2025,,mando do ogol e da matriz de resultados da Wikipédia (a lista da RSSSF põe o Naft Al-Basra em casa nos dois jogos)
+202425-0095,2024/25,Liga,,11,2024-12-10,,Karbalaa,Al-Zawraa,1,3,,,,,,,RSSSF,iraq2025,,mando do ogol e da matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Zawraa em casa nos dois jogos)
+202425-0096,2024/25,Liga,,11,2024-12-11,,Naft Maysan,Newroz,1,0,,,,,,,RSSSF,iraq2025,,mando do ogol e da matriz de resultados da Wikipédia (a lista da RSSSF põe o Newroz em casa nos dois jogos)
+202425-0097,2024/25,Liga,,11,2024-12-11,,Al-Karkh,Al-Shorta,1,2,,,,,,,RSSSF,iraq2025,,mando do ogol e da matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Shorta em casa nos dois jogos)
+202425-0098,2024/25,Liga,,11,2024-12-11,,Erbil,Al-Kahrabaa,4,3,,,,,,,RSSSF,iraq2025,,mando do ogol e da matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Kahrabaa em casa nos dois jogos)
 202425-0099,2024/25,Liga,,11,2024-12-12,,Al-Hudood,Duhok,1,4,,,,,,,RSSSF,iraq2025,,
 202425-0100,2024/25,Liga,,11,2024-12-12,,Diyala,Al-Talaba,0,1,,,,,,,RSSSF,iraq2025,,
 202425-0101,2024/25,Liga,,11,2024-12-12,,Al-Naft,Zakho,2,0,,,,,,,RSSSF,iraq2025,,
@@ -13670,14 +13671,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202425-0176,2024/25,Liga,,18,2025-02-04,,Al-Minaa,Newroz,1,5,,,,,,,RSSSF,iraq2025,,
 202425-0177,2024/25,Liga,,18,2025-02-04,,Al-Najaf,Al-Karkh,0,1,,,,,,,RSSSF,iraq2025,,
 202425-0178,2024/25,Liga,,18,2025-02-04,,Erbil,Al-Quwa Al-Jawiya,0,2,,,,,,,RSSSF,iraq2025,,
-202425-0179,2024/25,Liga,,19,2025-02-08,,Naft Maysan,Al-Talaba,1,0,,,,,,,RSSSF,iraq2025,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-202425-0180,2024/25,Liga,,19,2025-02-08,,Diyala,Al-Karkh,1,3,,,,,,,RSSSF,iraq2025,,
-202425-0181,2024/25,Liga,,19,2025-02-08,,Al-Minaa,Al-Karma,0,2,,,,,,,RSSSF,iraq2025,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
+202425-0179,2024/25,Liga,,19,2025-02-08,,Naft Maysan,Al-Talaba,1,0,,,,,,,RSSSF,iraq2025,,mando do ogol e da matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Talaba em casa nos dois jogos)
+202425-0180,2024/25,Liga,,19,2025-02-08,,Al-Karkh,Diyala,3,1,,,,,,,RSSSF,iraq2025,,mando do ogol e da matriz de resultados da Wikipédia (a lista da RSSSF põe o Diyala em casa nos dois jogos)
+202425-0181,2024/25,Liga,,19,2025-02-08,,Al-Minaa,Al-Karma,0,2,,,,,,,RSSSF,iraq2025,,mando do ogol e da matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Karma em casa nos dois jogos)
 202425-0182,2024/25,Liga,,19,2025-02-08,,Al-Shorta,Al-Zawraa,0,0,,,,,,,RSSSF,iraq2025,,
-202425-0183,2024/25,Liga,,19,2025-02-09,,Naft Al-Basra,Al-Hudood,3,1,,,,,,,RSSSF,iraq2025,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-202425-0184,2024/25,Liga,,19,2025-02-09,,Duhok,Al-Naft,1,0,,,,,,,RSSSF,iraq2025,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-202425-0185,2024/25,Liga,,19,2025-02-09,,Al-Kahrabaa,Al-Najaf,0,0,,,,,,,RSSSF,iraq2025,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
-202425-0186,2024/25,Liga,,19,2025-02-09,,Zakho,Al-Qasim,6,2,,,,,,,RSSSF,iraq2025,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
+202425-0183,2024/25,Liga,,19,2025-02-09,,Naft Al-Basra,Al-Hudood,3,1,,,,,,,RSSSF,iraq2025,,mando do ogol e da matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Hudood em casa nos dois jogos)
+202425-0184,2024/25,Liga,,19,2025-02-09,,Duhok,Al-Naft,1,0,,,,,,,RSSSF,iraq2025,,mando do ogol e da matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Naft em casa nos dois jogos)
+202425-0185,2024/25,Liga,,19,2025-02-09,,Al-Kahrabaa,Al-Najaf,0,0,,,,,,,RSSSF,iraq2025,,mando do ogol e da matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Najaf em casa nos dois jogos)
+202425-0186,2024/25,Liga,,19,2025-02-09,,Zakho,Al-Qasim,6,2,,,,,,,RSSSF,iraq2025,,mando do ogol e da matriz de resultados da Wikipédia (a lista da RSSSF põe o Al-Qasim em casa nos dois jogos)
 202425-0187,2024/25,Liga,,19,2025-02-10,,Newroz,Erbil,2,0,,,,,,,RSSSF,iraq2025,,
 202425-0188,2024/25,Liga,,19,2025-02-10,,Al-Quwa Al-Jawiya,Karbalaa,1,0,,,,,,,RSSSF,iraq2025,,
 202425-0189,2024/25,Liga,,20,2025-02-13,,Al-Karkh,Naft Al-Basra,1,0,,,,,,,RSSSF,iraq2025,,
@@ -13883,7 +13884,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202526-0009,2025/26,Liga,,1,2025-09-15,20:30,Al-Karkh,Al-Quwa Al-Jawiya,0,1,,,,,,,ogol,ogol:11446289,,
 202526-0010,2025/26,Liga,,2,2025-09-19,18:00,Al-Najaf,Diyala,0,1,,,,,,,ogol,ogol:11446296,,
 202526-0011,2025/26,Liga,,2,2025-09-19,20:30,Zakho,Al-Quwa Al-Jawiya,2,1,,,,,,,ogol,ogol:11446293,,
-202526-0012,2025/26,Liga,,2,2025-09-20,18:00,Newroz,Naft Maysan,1,2,,,,,,,ogol,ogol:11446294,,
+202526-0012,2025/26,Liga,,2,2025-09-20,18:00,Naft Maysan,Newroz,2,1,,,,,,,ogol,ogol:11446294,,"corrigido: mando do transfermarkt (Naft Missan 2-1 Newroz, rodada 2) e da matriz de resultados da Wikipédia (o Naft Maysan em casa, 2-1; o Newroz recebe o Naft Maysan em 31/03/2026, 2-0); o ogol dá Newroz 1-2 Naft Maysan"
 202526-0013,2025/26,Liga,,2,2025-09-20,18:00,Al-Karkh,Al-Qasim,2,1,,,,,,,ogol,ogol:11446299,,
 202526-0014,2025/26,Liga,,2,2025-09-20,20:30,Al-Minaa,Erbil,1,3,,,,,,,ogol,ogol:11446295,,
 202526-0015,2025/26,Liga,,2,2025-09-20,20:30,Al-Karma,Al-Naft,2,1,,,,,,,ogol,ogol:11446297,,
@@ -14094,7 +14095,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202526-0220,2025/26,Liga,,23,2026-03-18,23:15,Duhok,Erbil,0,2,,,,,,,ogol,ogol:12133519,,
 202526-0221,2025/26,Liga,,23,2026-03-18,23:15,Zakho,Al-Karma,2,2,,,,,,,ogol,ogol:12133520,,
 202526-0222,2025/26,Liga,,23,2026-03-19,21:00,Newroz,Al-Qasim,2,1,,,,,,,ogol,ogol:12133526,,
-202526-0223,2025/26,Liga,,18,2026-03-21,19:30,Al-Shorta,Al-Naft,1,0,,,,,,,ogol,ogol:12039173,,placar da Wikipédia (1-0; o ogol dá 1-1): a tabela da RSSSF fecha com ele
+202526-0223,2025/26,Liga,,18,2026-03-21,19:30,Al-Shorta,Al-Naft,1,1,,,,,,,ogol,ogol:12039173,,"divergência: fica 1-1, o placar do ogol e do transfermarkt (com os dois gols); a matriz de resultados da Wikipédia dá 1-0, o placar do outro jogo do Al-Shorta em casa contra o Al-Naft (01/05/2026; o transfermarkt também põe o Al-Shorta em casa nos dois); com 1-1 a tabela da RSSSF fecha"
 202526-0224,2025/26,Liga,,18,2026-03-21,19:30,Al-Zawraa,Amanat Baghdad,3,2,,,,,,,ogol,ogol:12039174,,
 202526-0225,2025/26,Liga,,21,2026-03-22,19:30,Al-Mosul,Zakho,2,0,,,,,,,ogol,ogol:12133501,,
 202526-0226,2025/26,Liga,,20,2026-03-23,19:30,Erbil,Diyala,2,0,,,,,,,ogol,ogol:12133495,,
@@ -14165,7 +14166,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202526-0291,2025/26,Liga,,30,2026-04-23,19:30,Zakho,Al-Kahrabaa,2,1,,,,,,,ogol,ogol:12182442,,
 202526-0292,2025/26,Liga,,30,2026-04-23,19:30,Al-Quwa Al-Jawiya,Erbil,1,1,,,,,,,ogol,ogol:12182443,,
 202526-0293,2025/26,Liga,,31,2026-04-26,17:00,Al-Qasim,Al-Karma,2,2,,,,,,,ogol,ogol:12202312,,
-202526-0294,2025/26,Liga,,31,2026-04-26,17:00,Naft Maysan,Al-Shorta,2,2,,,,,,,ogol,ogol:12202317,,
+202526-0294,2025/26,Liga,,31,2026-04-26,17:00,Naft Maysan,Al-Shorta,0,3,,,awd,,,,ogol,ogol:12202317,,"placar dado 0-3 pelo transfermarkt e pela matriz de resultados da Wikipédia (o ogol dá 2-2, o placar de campo, e os gols do transfermarkt chegam a 2-2); com 0-3 a tabela da RSSSF fecha; decidido fora de campo: placar dado; 2-2 em campo"
 202526-0295,2025/26,Liga,,31,2026-04-26,19:30,Diyala,Al-Mosul,1,4,,,,,,,ogol,ogol:12202313,,
 202526-0296,2025/26,Liga,,31,2026-04-26,19:30,Amanat Baghdad,Al-Zawraa,2,2,,,,,,,ogol,ogol:12202320,,
 202526-0297,2025/26,Liga,,31,2026-04-27,17:00,Al-Naft,Zakho,1,1,,,,,,,ogol,ogol:12202314,,
@@ -14243,3 +14244,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202526-0369,2025/26,Liga,,38,2026-06-02,18:00,Erbil,Amanat Baghdad,3,1,,,,,,,ogol,ogol:12236918,,
 202526-0370,2025/26,Liga,,38,2026-06-02,18:00,Al-Quwa Al-Jawiya,Zakho,3,2,,,,,,,ogol,ogol:12236921,,
 202526-0371,2025/26,Liga,,38,2026-06-02,20:30,Al-Shorta,Al-Minaa,0,0,,,,,,,ogol,ogol:12236919,,
+202526-0372,2025/26,Liga,,3,2025-09-25,18:00,Al-Naft,Al-Talaba,3,0,,,awd,,,,ogol,ogol:11446303,,"o ogol marca ""DA"" (decisão administrativa) e não dá o placar; 3-0 dado pelo transfermarkt (só um pênalti perdido nos lances) e pela matriz da Wikipédia; decidido fora de campo: placar dado"
+202526-0373,2025/26,Liga,,4,2025-10-05,18:00,Al-Mosul,Diyala,0,3,,,awd,,,,ogol,ogol:11529016,,"o ogol marca ""DA"" (decisão administrativa) e não dá o placar; 0-3 dado pelo transfermarkt (os gols dele chegam a 2-2) e pela matriz da Wikipédia; decidido fora de campo: placar dado"
+202526-0374,2025/26,Liga,,16,2026-01-31,15:00,Amanat Baghdad,Erbil,3,0,,,awd,,,,ogol,ogol:12027360,,"o ogol marca ""DA"" (decisão administrativa) e não dá o placar; 3-0 dado pelo transfermarkt (os gols dele chegam a 1-1) e pela matriz da Wikipédia; decidido fora de campo: placar dado"
+202526-0375,2025/26,Liga,,17,2026-02-05,15:00,Al-Najaf,Al-Qasim,3,0,,,awd,,,,ogol,ogol:12039159,,"o ogol marca ""DA"" (decisão administrativa) e não dá o placar; 3-0 dado pelo transfermarkt (os gols dele chegam a 1-1) e pela matriz da Wikipédia; decidido fora de campo: placar dado"
+202526-0376,2025/26,Liga,,26,2026-04-03,19:30,Amanat Baghdad,Zakho,3,0,,,awd,,,,ogol,ogol:12155888,,"o ogol marca ""DA"" (decisão administrativa) e não dá o placar; 3-0 dado pelo transfermarkt (os gols dele chegam a 1-2) e pela matriz da Wikipédia; decidido fora de campo: placar dado"
+202526-0377,2025/26,Liga,,29,2026-04-17,17:00,Al-Kahrabaa,Naft Maysan,1,3,,,,,,,ogol,ogol:12182437,,"o ogol marca ""DA"" (decisão administrativa) e não dá o placar; 1-3 do transfermarkt (com os quatro gols, até o placar final) e da matriz da Wikipédia"
+202526-0378,2025/26,Liga,,32,2026-05-02,19:30,Al-Kahrabaa,Al-Najaf,3,0,,,awd,,,,ogol,ogol:12202327,,"o ogol marca ""DA"" (decisão administrativa) e não dá o placar; 3-0 dado pelo transfermarkt (sem lances) e pela matriz da Wikipédia; decidido fora de campo: placar dado"
+202526-0379,2025/26,Liga,,38,2026-06-01,18:00,Al-Mosul,Al-Qasim,3,0,,,awd,,,,ogol,ogol:12236915,,"o ogol marca ""DA"" (decisão administrativa) e não dá o placar; 3-0 dado pelo transfermarkt (sem lances) e pela matriz da Wikipédia; decidido fora de campo: placar dado"
+202526-0380,2025/26,Liga,,38,2026-06-02,18:00,Al-Kahrabaa,Al-Karma,0,3,,,awd,,,,ogol,ogol:12236916,,"o ogol marca ""DA"" (decisão administrativa) e não dá o placar; 0-3 dado pelo transfermarkt (sem lances) e pela matriz da Wikipédia; decidido fora de campo: placar dado"

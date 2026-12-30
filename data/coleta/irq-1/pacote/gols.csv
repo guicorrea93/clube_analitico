@@ -711,8 +711,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0188,Al-Nasiriya,Haidar Ayad,81,,normal,RSSSF
 200102-0189,Samarra,Silwan Mohamad,13,,normal,RSSSF
 200102-0189,Samarra,Ali Ghazi,79,,normal,RSSSF
-200102-0190,Erbil,Rafid Badraddin,21,,normal,RSSSF
 200102-0190,Al-Difaa Al-Jawi,Wisam Zaki,88,,normal,RSSSF
+200102-0190,Erbil,Rafid Badraddin,21,,normal,RSSSF
 200102-0191,Al-Talaba,Arkan Najib,7,,normal,RSSSF
 200102-0191,Al-Talaba,Sahib Abbas,84,,normal,RSSSF
 200102-0192,Al-Zawraa,Hussam Fawzi,8,,normal,RSSSF
@@ -1565,9 +1565,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0206,Zakho,Qasim Farhan,55,,normal,RSSSF
 200203-0206,Zakho,Naji Omar,83,,normal,RSSSF
 200203-0206,Zakho,Manhal Mashal,90,1,normal,RSSSF
+200203-0207,Al-Jaish,Amer Qasim,87,,penalti,RSSSF
 200203-0207,Al-Quwa Al-Jawiya,Ghanim Khudhair,56,,normal,RSSSF
 200203-0207,Al-Quwa Al-Jawiya,Walid Dhahid,83,,normal,RSSSF
-200203-0207,Al-Jaish,Amer Qasim,87,,penalti,RSSSF
 200203-0208,Al-Nasiriya,Mohammed Salih,66,,normal,RSSSF
 200203-0208,Al-Mosul,Omar Ahmed,52,,normal,RSSSF
 200203-0208,Al-Mosul,Arkan Houhas,90,1,contra,RSSSF
@@ -5417,6 +5417,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202425-0178,Al-Quwa Al-Jawiya,Saad Abdulameer,37,,normal,transfermarkt
 202425-0178,Al-Quwa Al-Jawiya,Essam Al-Subhi,48,,normal,transfermarkt
 202425-0179,Naft Maysan,Alaa Saad,16,,normal,transfermarkt
+202425-0180,Diyala,Collins Opare,16,,penalti,transfermarkt
+202425-0180,Al-Karkh,Ifeanyi Eze,36,,normal,transfermarkt
+202425-0180,Al-Karkh,Benjamin Okoronkwo,45,2,penalti,transfermarkt
+202425-0180,Al-Karkh,Benjamin Okoronkwo,58,,normal,transfermarkt
 202425-0181,Al-Karma,Moamel Abdulridha,23,,normal,transfermarkt
 202425-0181,Al-Karma,Mohammed Adnan,83,,normal,transfermarkt
 202425-0183,Naft Al-Basra,Hussam Malek,57,,normal,transfermarkt
@@ -5905,6 +5909,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0011,Al-Quwa Al-Jawiya,Al-Hareth Hatam,48,,normal,transfermarkt
 202526-0011,Zakho,Amjad Attwan,65,,normal,transfermarkt
 202526-0011,Zakho,Nasser Mohammedoh,76,,normal,transfermarkt
+202526-0012,Naft Maysan,Dare Olatunji,33,,normal,transfermarkt
+202526-0012,Newroz,Aso Rostam,45,5,penalti,transfermarkt
+202526-0012,Naft Maysan,Ali Lateef Raheem,49,,normal,transfermarkt
 202526-0013,Al-Karkh,Mohammed Kofi,73,,normal,transfermarkt
 202526-0013,Al-Qasim,Haider Abd Al-Rahim,80,,penalti,transfermarkt
 202526-0013,Al-Karkh,Younis Ghani,90,,normal,transfermarkt
@@ -6745,3 +6752,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0370,Zakho,Hady Saleh Karim,63,,normal,transfermarkt
 202526-0370,Al-Quwa Al-Jawiya,Mustafa Walid,82,,normal,transfermarkt
 202526-0370,Zakho,Matheus Lucas,90,7,normal,transfermarkt
+202526-0377,Naft Maysan,Alaa Saad,56,,normal,transfermarkt
+202526-0377,Naft Maysan,Nassim Sioud,88,,normal,transfermarkt
+202526-0377,Al-Kahrabaa,Yasser Naji Kudhair,90,2,normal,transfermarkt
+202526-0377,Naft Maysan,Ahmed Abdulridha,90,12,normal,transfermarkt

@@ -9,7 +9,7 @@
 ],
 "obs": [
 "primeira temporada da liga nacional de clubes (criada em 18/08/1974); a RSSSF não dá as datas dos jogos",
-"33 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)"
+"37 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)"
 ],
 "conf": {
 "Wikipédia": [
@@ -29,7 +29,7 @@
 "tabela RSSSF x Wikipédia, Babil: 24 4-7-13 16-37 x 24 5-7-12 17-36"
 ],
 "obs": [
-"33 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
+"42 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
 "12 jogo(s) sem data: o cabeçalho da rodada na RSSSF dá vários dias (D-228; \"data entre ...\" na observação)"
 ],
 "conf": {
@@ -360,13 +360,10 @@
 "1992-01-23 Al-Quwa Al-Jawiya 0-0 Al-Shabab de Baghdad (Wikipédia 1-1)",
 "1992-06-11 Al-Shabab de Baghdad 0-1 Al-Quwa Al-Jawiya (Wikipédia 1-0)",
 "1992-06-18 Al-Mosul 0-1 Al-Quwa Al-Jawiya (Wikipédia 1-1)",
-"1992-06-25 Al-Minaa 0-1 Al-Salam (Wikipédia 1-0)",
 "1992-06-25 Al-Zawraa 0-1 Al-Quwa Al-Jawiya (Wikipédia 3-1)",
 "tabela, Al-Quwa Al-Jawiya: RSSSF {'jogos': 38, 'vitorias': 27, 'empates': 9, 'derrotas': 2, 'gols_pro': 56, 'gols_contra': 17}, jogos {'jogos': 38, 'vitorias': 25, 'empates': 9, 'derrotas': 4, 'gols_pro': 54, 'gols_contra': 19}",
 "tabela, Al-Karkh: RSSSF {'jogos': 38, 'vitorias': 26, 'empates': 8, 'derrotas': 4, 'gols_pro': 70, 'gols_contra': 29}, jogos {'jogos': 38, 'vitorias': 25, 'empates': 8, 'derrotas': 5, 'gols_pro': 69, 'gols_contra': 30}",
 "tabela, Al-Talaba: RSSSF {'jogos': 38, 'vitorias': 24, 'empates': 7, 'derrotas': 7, 'gols_pro': 66, 'gols_contra': 29}, jogos {'jogos': 38, 'vitorias': 25, 'empates': 7, 'derrotas': 6, 'gols_pro': 67, 'gols_contra': 28}",
-"tabela, Al-Minaa: RSSSF {'jogos': 38, 'vitorias': 12, 'empates': 13, 'derrotas': 13, 'gols_pro': 39, 'gols_contra': 42}, jogos {'jogos': 38, 'vitorias': 11, 'empates': 13, 'derrotas': 14, 'gols_pro': 38, 'gols_contra': 43}",
-"tabela, Al-Salam: RSSSF {'jogos': 38, 'vitorias': 10, 'empates': 13, 'derrotas': 15, 'gols_pro': 32, 'gols_contra': 34}, jogos {'jogos': 38, 'vitorias': 11, 'empates': 13, 'derrotas': 14, 'gols_pro': 33, 'gols_contra': 33}",
 "tabela, Al-Shabab de Baghdad: RSSSF {'jogos': 38, 'vitorias': 6, 'empates': 21, 'derrotas': 11, 'gols_pro': 28, 'gols_contra': 39}, jogos {'jogos': 38, 'vitorias': 5, 'empates': 21, 'derrotas': 12, 'gols_pro': 26, 'gols_contra': 41}",
 "tabela, Al-Kut: RSSSF {'jogos': 38, 'vitorias': 6, 'empates': 15, 'derrotas': 17, 'gols_pro': 22, 'gols_contra': 48}, jogos {'jogos': 38, 'vitorias': 7, 'empates': 15, 'derrotas': 16, 'gols_pro': 24, 'gols_contra': 46}",
 "tabela, Al-Sulaikh: RSSSF {'jogos': 38, 'vitorias': 3, 'empates': 13, 'derrotas': 22, 'gols_pro': 12, 'gols_contra': 51}, jogos {'jogos': 38, 'vitorias': 5, 'empates': 13, 'derrotas': 20, 'gols_pro': 14, 'gols_contra': 49}",
@@ -375,12 +372,13 @@
 "obs": [
 "a RSSSF avisa que na lista de jogos o mando nem sempre segue a ordem dos times; os jogos da lista ficam a 22 pontos de erro da tabela da RSSSF (8 clubes) e a matriz de resultados da Wikipédia, a 96: ficam os da lista",
 "2 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
+"1 placar(es) da matriz de resultados da Wikipédia no lugar dos da RSSSF (com eles a tabela da RSSSF fecha)",
 "370 jogo(s) sem data: o cabeçalho da rodada na RSSSF dá vários dias (D-228; \"data entre ...\" na observação)"
 ],
 "conf": {
 "Wikipédia": [
-306,
-30
+307,
+29
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -389,14 +387,10 @@
 {
 "temporada": "1992/93",
 "difs": [
-"tabela, Al-Jaish: RSSSF {'jogos': 69, 'vitorias': 29, 'empates': 29, 'derrotas': 11, 'gols_pro': 83, 'gols_contra': 48}, jogos {'jogos': 69, 'vitorias': 29, 'empates': 29, 'derrotas': 11, 'gols_pro': 84, 'gols_contra': 48}",
-"tabela, Samarra: RSSSF {'jogos': 69, 'vitorias': 24, 'empates': 24, 'derrotas': 21, 'gols_pro': 83, 'gols_contra': 81}, jogos {'jogos': 69, 'vitorias': 24, 'empates': 24, 'derrotas': 21, 'gols_pro': 83, 'gols_contra': 82}",
-"tabela, Al-Khutoot: RSSSF {'jogos': 69, 'vitorias': 23, 'empates': 22, 'derrotas': 24, 'gols_pro': 59, 'gols_contra': 62}, jogos {'jogos': 69, 'vitorias': 23, 'empates': 22, 'derrotas': 24, 'gols_pro': 60, 'gols_contra': 62}",
 "tabela, Al-Umal: RSSSF {'jogos': 69, 'vitorias': 16, 'empates': 27, 'derrotas': 26, 'gols_pro': 55, 'gols_contra': 83}, jogos {'jogos': 23, 'vitorias': 6, 'empates': 9, 'derrotas': 8, 'gols_pro': 16, 'gols_contra': 28}",
 "tabela, Al-Nasiriya: RSSSF {'jogos': 69, 'vitorias': 17, 'empates': 25, 'derrotas': 27, 'gols_pro': 61, 'gols_contra': 94}, jogos {'jogos': 23, 'vitorias': 8, 'empates': 5, 'derrotas': 10, 'gols_pro': 24, 'gols_contra': 35}",
 "tabela, Diyala: RSSSF {'jogos': 69, 'vitorias': 14, 'empates': 25, 'derrotas': 30, 'gols_pro': 63, 'gols_contra': 96}, jogos {'jogos': 23, 'vitorias': 10, 'empates': 9, 'derrotas': 4, 'gols_pro': 29, 'gols_contra': 21}",
 "tabela, Karbalaa: RSSSF {'jogos': 69, 'vitorias': 11, 'empates': 24, 'derrotas': 34, 'gols_pro': 36, 'gols_contra': 88}, jogos {'jogos': 23, 'vitorias': 5, 'empates': 6, 'derrotas': 12, 'gols_pro': 16, 'gols_contra': 29}",
-"tabela, Kirkuk: RSSSF {'jogos': 69, 'vitorias': 7, 'empates': 24, 'derrotas': 38, 'gols_pro': 49, 'gols_contra': 114}, jogos {'jogos': 69, 'vitorias': 7, 'empates': 24, 'derrotas': 38, 'gols_pro': 49, 'gols_contra': 115}",
 "tabela, Sulaymaniya: RSSSF {'jogos': 69, 'vitorias': 7, 'empates': 11, 'derrotas': 51, 'gols_pro': 45, 'gols_contra': 161}, jogos {'jogos': 23, 'vitorias': 1, 'empates': 2, 'derrotas': 20, 'gols_pro': 8, 'gols_contra': 64}"
 ],
 "obs": [
@@ -428,12 +422,10 @@
 },
 {
 "temporada": "1994/95",
-"difs": [
-"None Al-Ramadi 1-0 Kirkuk (Wikipédia 11-0)"
-],
+"difs": [],
 "obs": [
 "bônus de pontos por vitória por 3 gols ou mais de diferença (RSSSF: entre colchetes; fica como ajuste de pontos); a liga reduzida a 12 clubes: os 12 de baixo rebaixados, sem promovidos",
-"551 jogo(s) só na tabela de confrontos da RSSSF (sem a data)",
+"552 jogo(s) só na tabela de confrontos da RSSSF (sem a data)",
 "Al-Zawraa: +16 ponto(s) na tabela (RSSSF; punição ou bônus)",
 "Al-Quwa Al-Jawiya: +12 ponto(s) na tabela (RSSSF; punição ou bônus)",
 "Al-Najaf: +14 ponto(s) na tabela (RSSSF; punição ou bônus)",
@@ -457,12 +449,12 @@
 ],
 "conf": {
 "Wikipédia": [
-533,
-1
+535,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
-"formato": "pontos corridos, 24 clubes (jogos incompletos)"
+"formato": "pontos corridos, 24 clubes"
 },
 {
 "temporada": "1995/96",
@@ -485,21 +477,15 @@
 },
 {
 "temporada": "1996/97",
-"difs": [
-"None Al-Shorta 2-0 Samarra (Wikipédia 5-0)",
-"None Al-Mosul 2-1 Al-Sinaa (Wikipédia 1-0)",
-"tabela, Al-Shorta: RSSSF {'jogos': 30, 'vitorias': 12, 'empates': 10, 'derrotas': 8, 'gols_pro': 48, 'gols_contra': 33}, jogos {'jogos': 30, 'vitorias': 12, 'empates': 10, 'derrotas': 8, 'gols_pro': 45, 'gols_contra': 33}",
-"tabela, Al-Mosul: RSSSF {'jogos': 30, 'vitorias': 12, 'empates': 7, 'derrotas': 11, 'gols_pro': 38, 'gols_contra': 48}, jogos {'jogos': 30, 'vitorias': 12, 'empates': 7, 'derrotas': 11, 'gols_pro': 39, 'gols_contra': 49}",
-"tabela, Samarra: RSSSF {'jogos': 30, 'vitorias': 10, 'empates': 9, 'derrotas': 11, 'gols_pro': 36, 'gols_contra': 45}, jogos {'jogos': 30, 'vitorias': 10, 'empates': 9, 'derrotas': 11, 'gols_pro': 36, 'gols_contra': 42}",
-"tabela, Al-Sinaa: RSSSF {'jogos': 30, 'vitorias': 7, 'empates': 8, 'derrotas': 15, 'gols_pro': 21, 'gols_contra': 42}, jogos {'jogos': 30, 'vitorias': 7, 'empates': 8, 'derrotas': 15, 'gols_pro': 22, 'gols_contra': 43}"
-],
+"difs": [],
 "obs": [
-"191 jogo(s) só na tabela de confrontos da RSSSF (sem a data)"
+"191 jogo(s) só na tabela de confrontos da RSSSF (sem a data)",
+"2 placar(es) da matriz de resultados da Wikipédia no lugar dos da RSSSF (com eles a tabela da RSSSF fecha)"
 ],
 "conf": {
 "Wikipédia": [
-223,
-2
+225,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -537,41 +523,15 @@
 },
 {
 "temporada": "1999/00",
-"difs": [
-"1999-10-15 Haifa 1-0 Al-Diwaniya (Wikipédia 2-0)",
-"1999-11-05 Al-Talaba 2-2 Haifa (Wikipédia 2-0)",
-"None Haifa 0-0 Al-Nasiriya (Wikipédia 1-1)",
-"None Salahaddin 2-0 Al-Kadhimiya (Wikipédia 2-1)",
-"None Al-Zawraa 3-2 Diyala (Wikipédia 3-0)",
-"None Al-Zawraa 2-0 Samarra (Wikipédia 2-1)",
-"None Al-Nasiriya 0-0 Al-Difaa Al-Jawi (Wikipédia 0-1)",
-"None Diyala 0-0 Al-Kut (Wikipédia 0-1)",
-"None Erbil 0-2 Al-Zawraa (Wikipédia 1-2)",
-"None Diyala 2-1 Maysan (Wikipédia 0-0)",
-"None Salahaddin 3-1 Al-Samawa (Wikipédia 2-1)",
-"None Al-Kut 2-0 Maysan (Wikipédia 3-0)",
-"None Al-Difaa Al-Jawi 3-0 Haifa (Wikipédia 2-1)",
-"tabela, Al-Talaba: RSSSF {'jogos': 50, 'vitorias': 30, 'empates': 10, 'derrotas': 10, 'gols_pro': 116, 'gols_contra': 56}, jogos {'jogos': 50, 'vitorias': 29, 'empates': 11, 'derrotas': 10, 'gols_pro': 116, 'gols_contra': 58}",
-"tabela, Salahaddin: RSSSF {'jogos': 50, 'vitorias': 22, 'empates': 19, 'derrotas': 9, 'gols_pro': 61, 'gols_contra': 39}, jogos {'jogos': 50, 'vitorias': 22, 'empates': 19, 'derrotas': 9, 'gols_pro': 62, 'gols_contra': 38}",
-"tabela, Erbil: RSSSF {'jogos': 50, 'vitorias': 20, 'empates': 10, 'derrotas': 20, 'gols_pro': 69, 'gols_contra': 66}, jogos {'jogos': 50, 'vitorias': 20, 'empates': 10, 'derrotas': 20, 'gols_pro': 68, 'gols_contra': 66}",
-"tabela, Al-Difaa Al-Jawi: RSSSF {'jogos': 50, 'vitorias': 19, 'empates': 13, 'derrotas': 18, 'gols_pro': 58, 'gols_contra': 57}, jogos {'jogos': 50, 'vitorias': 18, 'empates': 14, 'derrotas': 18, 'gols_pro': 58, 'gols_contra': 56}",
-"tabela, Diyala: RSSSF {'jogos': 50, 'vitorias': 17, 'empates': 14, 'derrotas': 19, 'gols_pro': 56, 'gols_contra': 63}, jogos {'jogos': 50, 'vitorias': 18, 'empates': 14, 'derrotas': 18, 'gols_pro': 60, 'gols_contra': 63}",
-"tabela, Samarra: RSSSF {'jogos': 50, 'vitorias': 17, 'empates': 12, 'derrotas': 21, 'gols_pro': 49, 'gols_contra': 67}, jogos {'jogos': 50, 'vitorias': 17, 'empates': 12, 'derrotas': 21, 'gols_pro': 48, 'gols_contra': 67}",
-"tabela, Al-Nasiriya: RSSSF {'jogos': 50, 'vitorias': 14, 'empates': 10, 'derrotas': 26, 'gols_pro': 62, 'gols_contra': 81}, jogos {'jogos': 50, 'vitorias': 14, 'empates': 11, 'derrotas': 25, 'gols_pro': 61, 'gols_contra': 79}",
-"tabela, Al-Diwaniya: RSSSF {'jogos': 50, 'vitorias': 11, 'empates': 18, 'derrotas': 21, 'gols_pro': 41, 'gols_contra': 60}, jogos {'jogos': 50, 'vitorias': 11, 'empates': 18, 'derrotas': 21, 'gols_pro': 41, 'gols_contra': 59}",
-"tabela, Al-Samawa: RSSSF {'jogos': 50, 'vitorias': 13, 'empates': 11, 'derrotas': 26, 'gols_pro': 56, 'gols_contra': 90}, jogos {'jogos': 50, 'vitorias': 13, 'empates': 11, 'derrotas': 26, 'gols_pro': 56, 'gols_contra': 91}",
-"tabela, Al-Kadhimiya: RSSSF {'jogos': 50, 'vitorias': 13, 'empates': 11, 'derrotas': 26, 'gols_pro': 47, 'gols_contra': 84}, jogos {'jogos': 50, 'vitorias': 13, 'empates': 11, 'derrotas': 26, 'gols_pro': 46, 'gols_contra': 84}",
-"tabela, Al-Kut: RSSSF {'jogos': 50, 'vitorias': 11, 'empates': 15, 'derrotas': 24, 'gols_pro': 45, 'gols_contra': 78}, jogos {'jogos': 50, 'vitorias': 10, 'empates': 16, 'derrotas': 24, 'gols_pro': 43, 'gols_contra': 78}",
-"tabela, Maysan: RSSSF {'jogos': 50, 'vitorias': 8, 'empates': 14, 'derrotas': 28, 'gols_pro': 34, 'gols_contra': 83}, jogos {'jogos': 50, 'vitorias': 8, 'empates': 13, 'derrotas': 29, 'gols_pro': 35, 'gols_contra': 84}",
-"tabela, Haifa: RSSSF {'jogos': 50, 'vitorias': 3, 'empates': 9, 'derrotas': 38, 'gols_pro': 27, 'gols_contra': 114}, jogos {'jogos': 50, 'vitorias': 3, 'empates': 10, 'derrotas': 37, 'gols_pro': 26, 'gols_contra': 114}"
-],
+"difs": [],
 "obs": [
-"447 jogo(s) só na tabela de confrontos da RSSSF (sem a data)"
+"447 jogo(s) só na tabela de confrontos da RSSSF (sem a data)",
+"13 placar(es) da matriz de resultados da Wikipédia no lugar dos da RSSSF (com eles a tabela da RSSSF fecha)"
 ],
 "conf": {
 "Wikipédia": [
-622,
-13
+635,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -607,7 +567,7 @@
 "tabela RSSSF x Wikipédia, Al-Kadhimiya: 38 5-12-21 28-65 x 38 6-12-20 29-64"
 ],
 "obs": [
-"38 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)"
+"42 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)"
 ],
 "conf": {
 "Wikipédia": [
@@ -629,7 +589,7 @@
 ],
 "obs": [
 "a RSSSF põe dois jogos do Al-Zawraa no mesmo dia (21/03/2003, rodadas 28 e 29); sem outra fonte, fica assim",
-"14 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
+"17 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
 "sem campeão: campeonato abandonado pela guerra de 2003 (RSSSF: \"abandoned\"); a classificação é a tabela no momento do abandono"
 ],
 "conf": {
@@ -756,11 +716,13 @@
 {
 "temporada": "2012/13",
 "difs": [
-"2012-09-04 Zakho 5-2 Al-Kahrabaa (Wikipédia 6-2)",
+"2013-09-04 Zakho 5-2 Al-Kahrabaa (Wikipédia 6-2)",
 "tabela RSSSF x Wikipédia, Zakho: 34 14-10-10 47-41 x 34 14-10-10 48-41",
 "tabela RSSSF x Wikipédia, Al-Kahrabaa: 33 9-7-17 30-48 x 33 9-7-17 30-49"
 ],
-"obs": [],
+"obs": [
+"1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)"
+],
 "conf": {
 "Wikipédia": [
 282,
@@ -811,7 +773,7 @@
 "temporada": "2016/17",
 "difs": [],
 "obs": [
-"5 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)"
+"6 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)"
 ],
 "conf": {
 "Wikipédia": [
@@ -1016,35 +978,44 @@
 "difs": [
 "2025-05-01 Naft Al-Basra 0-1 Duhok (ogol 0-3)",
 "2025-01-07 Karbalaa 1-2 Duhok (Wikipédia 0-3)",
-"2025-02-08 Diyala 1-3 Al-Karkh (Wikipédia 2-1)",
 "2025-04-16 Diyala 2-1 Al-Quwa Al-Jawiya (Wikipédia 1-0)",
 "2025-06-14 Diyala 2-0 Al-Karkh (Wikipédia 2-1)",
 "2025-06-19 Al-Qasim 0-1 Diyala (Wikipédia 1-0)",
 "2025-01-07 Karbalaa 1-2 Duhok (transfermarkt 0-3)",
-"2025-02-08 Diyala 1-3 Al-Karkh (transfermarkt 2-0)",
 "2025-02-08 Al-Shorta 0-0 Al-Zawraa (transfermarkt 0-1)",
-"2025-05-01 Naft Al-Basra 0-1 Duhok (transfermarkt 0-3)",
-"tabela, Al-Najaf: RSSSF {'jogos': 38, 'vitorias': 12, 'empates': 12, 'derrotas': 14, 'gols_pro': 40, 'gols_contra': 36}, jogos {'jogos': 38, 'vitorias': 13, 'empates': 11, 'derrotas': 14, 'gols_pro': 43, 'gols_contra': 36}",
-"tabela, Naft Al-Basra: RSSSF {'jogos': 38, 'vitorias': 8, 'empates': 8, 'derrotas': 22, 'gols_pro': 32, 'gols_contra': 58}, jogos {'jogos': 38, 'vitorias': 8, 'empates': 7, 'derrotas': 23, 'gols_pro': 32, 'gols_contra': 61}"
+"2025-05-01 Naft Al-Basra 0-1 Duhok (transfermarkt 0-3)"
 ],
 "obs": [
 "jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
-"11 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
+"Al-Qasim x Al-Minaa (2024-12-10): mando do ogol e da matriz da Wikipédia (a lista da RSSSF põe o Al-Minaa em casa nos dois jogos)",
+"Al-Najaf x Naft Al-Basra (2024-12-10): mando do ogol e da matriz da Wikipédia (a lista da RSSSF põe o Naft Al-Basra em casa nos dois jogos)",
+"Karbalaa x Al-Zawraa (2024-12-10): mando do ogol e da matriz da Wikipédia (a lista da RSSSF põe o Al-Zawraa em casa nos dois jogos)",
+"Naft Maysan x Newroz (2024-12-11): mando do ogol e da matriz da Wikipédia (a lista da RSSSF põe o Newroz em casa nos dois jogos)",
+"Al-Karkh x Al-Shorta (2024-12-11): mando do ogol e da matriz da Wikipédia (a lista da RSSSF põe o Al-Shorta em casa nos dois jogos)",
+"Erbil x Al-Kahrabaa (2024-12-11): mando do ogol e da matriz da Wikipédia (a lista da RSSSF põe o Al-Kahrabaa em casa nos dois jogos)",
+"Naft Maysan x Al-Talaba (2025-02-08): mando do ogol e da matriz da Wikipédia (a lista da RSSSF põe o Al-Talaba em casa nos dois jogos)",
+"Al-Karkh x Diyala (2025-02-08): mando do ogol e da matriz da Wikipédia (a lista da RSSSF põe o Diyala em casa nos dois jogos)",
+"Al-Minaa x Al-Karma (2025-02-08): mando do ogol e da matriz da Wikipédia (a lista da RSSSF põe o Al-Karma em casa nos dois jogos)",
+"Naft Al-Basra x Al-Hudood (2025-02-09): mando do ogol e da matriz da Wikipédia (a lista da RSSSF põe o Al-Hudood em casa nos dois jogos)",
+"Duhok x Al-Naft (2025-02-09): mando do ogol e da matriz da Wikipédia (a lista da RSSSF põe o Al-Naft em casa nos dois jogos)",
+"Al-Kahrabaa x Al-Najaf (2025-02-09): mando do ogol e da matriz da Wikipédia (a lista da RSSSF põe o Al-Najaf em casa nos dois jogos)",
+"Zakho x Al-Qasim (2025-02-09): mando do ogol e da matriz da Wikipédia (a lista da RSSSF põe o Al-Qasim em casa nos dois jogos)",
+"1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)",
 "Al-Zawraa x Al-Minaa: data do ogol (2025-06-25; a RSSSF dá 2025-06-21)",
-"autores dos gols do transfermarkt em 330 jogo(s) (só onde os gols somam o placar, lado a lado)"
+"autores dos gols do transfermarkt em 331 jogo(s) (só onde os gols somam o placar, lado a lado)"
 ],
 "conf": {
 "ogol": [
-371,
+374,
 1
 ],
 "Wikipédia": [
-356,
-5
+358,
+4
 ],
 "transfermarkt": [
-371,
-4
+373,
+3
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -1053,34 +1024,41 @@
 {
 "temporada": "2025/26",
 "difs": [
-"2025-09-20 Newroz 1-2 Naft Maysan (Wikipédia 2-0)",
 "2026-01-28 Al-Kahrabaa 0-2 Al-Quwa Al-Jawiya (Wikipédia 2-3)",
 "2026-02-22 Al-Kahrabaa 5-0 Amanat Baghdad (Wikipédia 1-0)",
+"2026-03-21 Al-Shorta 1-1 Al-Naft (Wikipédia 1-0)",
 "2026-04-09 Al-Quwa Al-Jawiya 5-0 Al-Qasim (Wikipédia 2-0)",
-"2026-04-26 Naft Maysan 2-2 Al-Shorta (Wikipédia 0-3)",
-"2026-05-15 Amanat Baghdad 0-1 Al-Kahrabaa (Wikipédia 0-5)",
-"2025-09-20 Newroz 1-2 Naft Maysan (transfermarkt 2-0)",
-"2026-04-26 Naft Maysan 2-2 Al-Shorta (transfermarkt 0-3)"
+"2026-05-15 Amanat Baghdad 0-1 Al-Kahrabaa (Wikipédia 0-5)"
 ],
 "obs": [
+"Newroz x Naft Maysan (2025-09-20): corrigido: mando do transfermarkt (Naft Missan 2-1 Newroz, rodada 2) e da matriz de resultados da Wikipédia (o Naft Maysan em casa, 2-1; o Newroz recebe o Naft Maysan em 31/03/2026, 2-0); o ogol dá Newroz 1-2 Naft Maysan",
+"Al-Shorta x Al-Naft (2026-03-21): divergência: fica 1-1, o placar do ogol e do transfermarkt (com os dois gols); a matriz de resultados da Wikipédia dá 1-0, o placar do outro jogo do Al-Shorta em casa contra o Al-Naft (01/05/2026; o transfermarkt também põe o Al-Shorta em casa nos dois); com 1-1 a tabela da RSSSF fecha",
+"Al-Naft 3-0 Al-Talaba (2025-09-25): o ogol marca \"DA\" (decisão administrativa) e não dá o placar; 3-0 dado pelo transfermarkt (só um pênalti perdido nos lances) e pela matriz da Wikipédia",
+"Al-Mosul 0-3 Diyala (2025-10-05): o ogol marca \"DA\" (decisão administrativa) e não dá o placar; 0-3 dado pelo transfermarkt (os gols dele chegam a 2-2) e pela matriz da Wikipédia",
+"Amanat Baghdad 3-0 Erbil (2026-01-31): o ogol marca \"DA\" (decisão administrativa) e não dá o placar; 3-0 dado pelo transfermarkt (os gols dele chegam a 1-1) e pela matriz da Wikipédia",
+"Al-Najaf 3-0 Al-Qasim (2026-02-05): o ogol marca \"DA\" (decisão administrativa) e não dá o placar; 3-0 dado pelo transfermarkt (os gols dele chegam a 1-1) e pela matriz da Wikipédia",
+"Amanat Baghdad 3-0 Zakho (2026-04-03): o ogol marca \"DA\" (decisão administrativa) e não dá o placar; 3-0 dado pelo transfermarkt (os gols dele chegam a 1-2) e pela matriz da Wikipédia",
+"Al-Kahrabaa 1-3 Naft Maysan (2026-04-17): o ogol marca \"DA\" (decisão administrativa) e não dá o placar; 1-3 do transfermarkt (com os quatro gols, até o placar final) e da matriz da Wikipédia",
+"Al-Kahrabaa 3-0 Al-Najaf (2026-05-02): o ogol marca \"DA\" (decisão administrativa) e não dá o placar; 3-0 dado pelo transfermarkt (sem lances) e pela matriz da Wikipédia",
+"Al-Mosul 3-0 Al-Qasim (2026-06-01): o ogol marca \"DA\" (decisão administrativa) e não dá o placar; 3-0 dado pelo transfermarkt (sem lances) e pela matriz da Wikipédia",
+"Al-Kahrabaa 0-3 Al-Karma (2026-06-02): o ogol marca \"DA\" (decisão administrativa) e não dá o placar; 0-3 dado pelo transfermarkt (sem lances) e pela matriz da Wikipédia",
 "Diyala x Al-Minaa: placar da Wikipédia (o ogol dá 0-0)",
 "Al-Kahrabaa x Al-Qasim: placar da Wikipédia (o ogol dá 2-0)",
 "Al-Shorta x Diyala: placar da Wikipédia (o ogol dá 2-1)",
-"Al-Shorta x Al-Naft: placar da Wikipédia (o ogol dá 1-1)",
 "Al-Naft x Al-Qasim: placar da Wikipédia (o ogol dá 0-2)",
-"autores dos gols do transfermarkt em 331 jogo(s) (só onde os gols somam o placar, lado a lado)"
+"autores dos gols do transfermarkt em 333 jogo(s) (só onde os gols somam o placar, lado a lado)"
 ],
 "conf": {
 "Wikipédia": [
-351,
-6
+352,
+5
 ],
 "transfermarkt": [
-361,
-2
+363,
+0
 ]
 },
 "fonte_jogos": "ogol",
-"formato": "pontos corridos, 20 clubes (jogos incompletos)"
+"formato": "pontos corridos, 20 clubes"
 }
 ]

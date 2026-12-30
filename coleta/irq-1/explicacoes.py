@@ -66,7 +66,10 @@ OBS_RSSSF: dict = {
 }
 # jogos da RSSSF que entraram depois da coleta (o leitor não os via): vão para o fim da temporada, para os ids dos outros
 # não mudarem; chave (temporada, mandante, visitante, data)
-NO_FIM: set = {("2003/04", "Al-Minaa", "Al-Samawa", "2004-01-09")}
+NO_FIM: set = {("2003/04", "Al-Minaa", "Al-Samawa", "2004-01-09"),
+               # revisão de 30/12/2026 (IRQ1-006): com o "11-0" lido certo, a célula da linha do Al-Ramadi na coluna do
+               # Al-Diwaniya ("0-1", antes engolida pela célula de 4 caracteres) entra: o jogo que faltava (551 -> 552)
+               ("1994/95", "Al-Ramadi", "Al-Diwaniya", None)}
 # D-259 (30/12/2026): jogo suspenso e completado depois (do minuto em que parou), um jogo só, com o placar final e a data
 # do início; a ordem e o id seguem a data de antes. Chave (temporada, mandante, visitante, data de antes) -> (início, fim)
 SUSPENSO: dict = {
@@ -83,9 +86,123 @@ JOGO_A_MAIS: dict = {
                                     "ele os 182 jogos do grupo fecham a tabela da RSSSF"}],
 }
 OGOL_CORRIGE: dict = {}
-AWD: dict = {}
-JOGO_CORRIGE: dict = {}
+AWD: dict = {
+    # revisão de 30/12/2026 (IRQ1-004): o ogol dá 2-2 e os gols do transfermarkt chegam a 2-2, mas o placar do
+    # transfermarkt e o da matriz de resultados da Wikipédia é 0-3 (placar dado; as fontes não dizem a causa); com 0-3 a
+    # tabela da RSSSF fecha
+    ("2025/26", "Naft Maysan", "Al-Shorta"): {
+        "gm": 0, "gv": 3, "campo": (2, 2),
+        "motivo": "placar dado 0-3 pelo transfermarkt e pela matriz de resultados da Wikipédia (o ogol dá 2-2, o placar de "
+                  "campo, e os gols do transfermarkt chegam a 2-2); com 0-3 a tabela da RSSSF fecha"},
+}
+# jogos que o ogol marca "DA" (decisão administrativa), sem placar: o placar pelo transfermarkt (calendário da IRQ1,
+# saison_id 2025) e pela matriz de resultados da Wikipédia, que dão o mesmo; com eles a tabela da RSSSF fecha (revisão de
+# 30/12/2026, IRQ1-004). Chave (temporada, mandante, visitante, data do ogol) -> {"gm", "gv", "awd" (placar dado ou de
+# campo), "motivo"}. Entram no fim da temporada (os ids dos outros não mudam).
+_DA = "o ogol marca \"DA\" (decisão administrativa) e não dá o placar; "
+JOGO_DA: dict = {
+    ("2025/26", "Al-Naft", "Al-Talaba", "2025-09-25"): {"gm": 3, "gv": 0, "awd": True, "motivo": _DA +
+        "3-0 dado pelo transfermarkt (só um pênalti perdido nos lances) e pela matriz da Wikipédia"},
+    ("2025/26", "Al-Mosul", "Diyala", "2025-10-05"): {"gm": 0, "gv": 3, "awd": True, "motivo": _DA +
+        "0-3 dado pelo transfermarkt (os gols dele chegam a 2-2) e pela matriz da Wikipédia"},
+    ("2025/26", "Amanat Baghdad", "Erbil", "2026-01-31"): {"gm": 3, "gv": 0, "awd": True, "motivo": _DA +
+        "3-0 dado pelo transfermarkt (os gols dele chegam a 1-1) e pela matriz da Wikipédia"},
+    ("2025/26", "Al-Najaf", "Al-Qasim", "2026-02-05"): {"gm": 3, "gv": 0, "awd": True, "motivo": _DA +
+        "3-0 dado pelo transfermarkt (os gols dele chegam a 1-1) e pela matriz da Wikipédia"},
+    ("2025/26", "Amanat Baghdad", "Zakho", "2026-04-03"): {"gm": 3, "gv": 0, "awd": True, "motivo": _DA +
+        "3-0 dado pelo transfermarkt (os gols dele chegam a 1-2) e pela matriz da Wikipédia"},
+    ("2025/26", "Al-Kahrabaa", "Naft Maysan", "2026-04-17"): {"gm": 1, "gv": 3, "awd": False, "motivo": _DA +
+        "1-3 do transfermarkt (com os quatro gols, até o placar final) e da matriz da Wikipédia"},
+    ("2025/26", "Al-Kahrabaa", "Al-Najaf", "2026-05-02"): {"gm": 3, "gv": 0, "awd": True, "motivo": _DA +
+        "3-0 dado pelo transfermarkt (sem lances) e pela matriz da Wikipédia"},
+    ("2025/26", "Al-Mosul", "Al-Qasim", "2026-06-01"): {"gm": 3, "gv": 0, "awd": True, "motivo": _DA +
+        "3-0 dado pelo transfermarkt (sem lances) e pela matriz da Wikipédia"},
+    ("2025/26", "Al-Kahrabaa", "Al-Karma", "2026-06-02"): {"gm": 0, "gv": 3, "awd": True, "motivo": _DA +
+        "0-3 dado pelo transfermarkt (sem lances) e pela matriz da Wikipédia"},
+}
+JOGO_CORRIGE: dict = {
+    # revisão de 30/12/2026 (IRQ1-004)
+    ("2025/26", "2025-09-20", "Newroz", "Naft Maysan"): {
+        "mandante": "Naft Maysan", "visitante": "Newroz", "gm": 2, "gv": 1,
+        "motivo": "mando do transfermarkt (Naft Missan 2-1 Newroz, rodada 2) e da matriz de resultados da Wikipédia (o "
+                  "Naft Maysan em casa, 2-1; o Newroz recebe o Naft Maysan em 31/03/2026, 2-0); o ogol dá Newroz 1-2 Naft "
+                  "Maysan"},
+    ("2025/26", "2026-03-21", "Al-Shorta", "Al-Naft"): {
+        "gm": 1, "gv": 1,
+        "motivo": "fica 1-1, o placar do ogol e do transfermarkt (com os dois gols); a matriz de resultados da Wikipédia dá "
+                  "1-0, o placar do outro jogo do Al-Shorta em casa contra o Al-Naft (01/05/2026; o transfermarkt também "
+                  "põe o Al-Shorta em casa nos dois); com 1-1 a tabela da RSSSF fecha"},
+}
 AWD_SEM_GOLS: set = set()
+# rebaixados pela repescagem que a página diz de outro jeito (sem o "NB: X relegated"): (temporada, clube) -> a nota
+# (revisão de 30/12/2026; o rebaixamento pela repescagem antes não era lido)
+_R8586 = ("perdeu a repescagem (RSSSF 1985/86: \"bottom-6 played off with top-4 from second level\"; \"both finalists "
+          "qualified for top level 1986/87\": só o Al-Naft e o Al-Bahri); não está na liga de 1986/87")
+REPESCAGEM_PERDEU: dict = {
+    ("1985/86", "Al-Sulaikh"): _R8586, ("1985/86", "Amanat Baghdad"): _R8586, ("1985/86", "Kirkuk"): _R8586,
+    ("1985/86", "Al-Minaa"): _R8586, ("1985/86", "Al-Tijara"): _R8586,
+    ("1991/92", "Al-Sulaikh"): "perdeu a repescagem (RSSSF 1991/92: \"Al-Tijara, Al-Sulaikh and Arbil played off with "
+                               "Al-Bahri (Basra) for 2 places, won by Al-Tijara and Arbil\"); não está na liga de 1992/93",
+}
+# placares da RSSSF trocados pelos da matriz de resultados do artigo da temporada na Wikipédia en: com eles a tabela da
+# RSSSF fecha (1999/00: 26 de 26 linhas; 1996/97: 16 de 16; 1991/92: o par Al-Minaa/Al-Salam), a regra já usada em
+# 1979/80 (Al-Bahri x Al-Talaba) e 2010/11 (Al-Diwaniya x Al-Hasanain). Revisão de 30/12/2026, IRQ1-005. Chave
+# (temporada, mandante, visitante) -> (placar da RSSSF, placar da matriz)
+PLACAR_MATRIZ: dict = {
+    ("1991/92", "Al-Minaa", "Al-Salam"): ((0, 1), (1, 0)),
+    ("1996/97", "Al-Shorta", "Samarra"): ((2, 0), (5, 0)),
+    ("1996/97", "Al-Mosul", "Al-Sinaa"): ((2, 1), (1, 0)),
+    ("1999/00", "Haifa", "Al-Diwaniya"): ((1, 0), (2, 0)),   # a tabela de confrontos da RSSSF também dá 2-0
+    ("1999/00", "Al-Talaba", "Haifa"): ((2, 2), (2, 0)),
+    ("1999/00", "Haifa", "Al-Nasiriya"): ((0, 0), (1, 1)),
+    ("1999/00", "Salahaddin", "Al-Kadhimiya"): ((2, 0), (2, 1)),
+    ("1999/00", "Al-Zawraa", "Diyala"): ((3, 2), (3, 0)),
+    ("1999/00", "Al-Zawraa", "Samarra"): ((2, 0), (2, 1)),
+    ("1999/00", "Al-Nasiriya", "Al-Difaa Al-Jawi"): ((0, 0), (0, 1)),
+    ("1999/00", "Diyala", "Al-Kut"): ((0, 0), (0, 1)),
+    ("1999/00", "Erbil", "Al-Zawraa"): ((0, 2), (1, 2)),
+    ("1999/00", "Diyala", "Maysan"): ((2, 1), (0, 0)),
+    ("1999/00", "Salahaddin", "Al-Samawa"): ((3, 1), (2, 1)),
+    ("1999/00", "Al-Kut", "Maysan"): ((2, 0), (3, 0)),
+    ("1999/00", "Al-Difaa Al-Jawi", "Haifa"): ((3, 0), (2, 1)),
+}
+# a linha da classificação que fica pelos jogos e pela Wikipédia, e não pela tabela da RSSSF (a tabela publicada fica a da
+# página): (temporada, clube) -> {"v", "e", "d", "motivo"}. Revisão de 30/12/2026, IRQ1-010
+LINHA_CORRIGE: dict = {
+    ("1979/80", "Al-Sinaa"): {"v": 7, "e": 8, "d": 7,
+                              "motivo": "a tabela da RSSSF dá 6-10-6; os 22 jogos (lista da RSSSF) e a tabela da Wikipédia "
+                                        "dão 7-8-7, com os mesmos 22 pontos e 16-27 de gols"},
+}
+# artilheiro pela D-75 (duas fontes que se conferem): o 1º da lista "Topscorers" da RSSSF e o "top_goalscorer" do artigo
+# da temporada na Wikipédia en dão o mesmo jogador e os mesmos gols (revisão de 30/12/2026, IRQ1-011). Temporada ->
+# [(nome na Wikipédia, nome na RSSSF, clube na RSSSF, gols)]; o importar confere os dois textos
+ARTILHEIRO_2F: dict = {
+    "1975/76": [("Thamer Yousif", "Thamir Yosif", "Al-Zawraa", 13)],
+    "1976/77": [("Zahrawi Jaber", "Zahrawi Jabir", "Al-Shurta", 6)],
+    "1977/78": [("Jalil Hanoon", "Jalil Hanoon", "Al-Minaa", 11)],
+    "1978/79": [("Falah Hassan", "Falah Hassan", "Al-Zawraa", 7)],
+    "1979/80": [("Ali Hussein Mahmoud", "Ali Husain Mahmud", "Al-Shurta", 18)],
+    "1980/81": [("Hussein Saeed", "Husain Saeed", "Al-Talaba", 11)],
+    "1981/82": [("Thamer Yousif", "Thamir Yousef", "Al-Zawraa", 14)],
+    "1982/83": [("Hussein Saeed", "Husain Saeed", "Al-Talaba", 17)],
+    "1985/86": [("Hussein Saeed", "Husain Saeed", "Talaba", 9), ("Ahmed Radhi", "Ahmed Radi", "Rasheed", 9),
+                ("Rahim Hameed", "Raheem Hameed", "Jaish", 9)],
+    "1986/87": [("Rahim Hameed", "Raheem Hameed", "Al-Jaish", 14)],
+    "1988/89": [("Karim Saddam", "Kareem Saddam", "Zawraa", 22)],
+    "1989/90": [("Karim Saddam", "Kareem Saddam", "Zawraa", 13), ("Majeed Abdul-Ridha", "Majeed Abdul Rida", "Shabab", 13)],
+    "1990/91": [("Karim Saddam", "Kareem Saddam", "Al-Zawraa", 20)],
+    "1991/92": [("Ahmed Radhi", "Ahmed Radi", "Al-Zawraa", 34)],
+    "1993/94": [("Younis Abid Ali", "Yonis Abid Ali", "Shurta", 36)],
+    "1994/95": [("Muayad Judi", "Muaid Judi", "Karkh", 30)],
+    "1995/96": [("Hussam Fawzi", "Husam Fauzi", "Zawraa", 11), ("Ali Hassan", "Ali Hassan", "Karkh", 11)],
+    "1996/97": [("Ali Hashim", "Ali Hashim", "Najaf", 19)],
+    "1997/98": [("Mahmoud Majeed", "Mahmud Majeed", "Shurta", 22)],
+    "1998/99": [("Ahmed Khudhair", "Ahmed Khudhair", "Al-Quwa Al-Jawiya", 19), ("Hashim Ridha", "Hashim Ridha", "Al-Shurta", 19)],
+    "1999/00": [("Haidar Ayed", "Haider Aid", "Nasiriya", 28)],
+    "2000/01": [("Hussein Abdullah", "Husain Abdulla", "Duhok", 21)],
+    "2001/02": [("Hashim Ridha", "Hashim Ridha", "Al-Shurta", 32)],
+    "2004/05": [("Mustafa Karim", "Mustafa Karim", "Kahraba", 16)],
+}
 TABELA_RSSSF = {
     "1977/78": "a RSSSF põe dois jogos do Salahaddin no mesmo dia (25/10/1977, rodada 4); sem outra fonte, fica assim",
     "1991/92": "a RSSSF avisa que na lista de jogos o mando nem sempre segue a ordem dos times; os jogos da lista ficam a 22 "

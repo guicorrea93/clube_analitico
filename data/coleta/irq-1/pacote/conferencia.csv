@@ -17,14 +17,14 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 1989/90,182,182,1,0,369,0,"1990-01-25 Samarra 0-1 Al-Shorta (Wikipédia 1-2); tabela RSSSF x Wikipédia, Al-Shorta: 26 15-6-5 31-13 x 26 15-6-5 32-14; tabela RSSSF x Wikipédia, Samarra: 26 4-6-16 16-38 x 26 4-6-16 17-39"
 1990/91,211,211,1,0,437,0,
 1991/92,380,380,1,1,751,25,1991-10-03 Al-Minaa 2-2 Al-Quwa Al-Jawiya (Wikipédia 0-1); 1992-02-20 Al-Quwa Al-Jawiya 1-1 Al-Minaa (Wikipédia 0-0); 1991-10-10 Al-Karkh 2-3 Al-Quwa Al-Jawiya (Wikipédia 1-0)
-1992/93,828,828,1,1,1841,0,"tabela, Al-Jaish: RSSSF {'jogos': 69, 'vitorias': 29, 'empates': 29, 'derrotas': 11, 'gols_pro': 83, 'gols_contra': 48}, jogos {'jogos': 69, 'vitorias': 29, 'empates': 29, 'derrotas': 11, 'gols_pro': 84, 'gols_contra': 48}; tabela, Samarra: RSSSF {'jogos': 69, 'vitorias': 24, 'empates': 24, 'derrotas': 21, 'gols_pro': 83, 'gols_contra': 81}, jogos {'jogos': 69, 'vitorias': 24, 'empates': 24, 'derrotas': 21, 'gols_pro': 83, 'gols_contra': 82}; tabela, Al-Khutoot: RSSSF {'jogos': 69, 'vitorias': 23, 'empates': 22, 'derrotas': 24, 'gols_pro': 59, 'gols_contra': 62}, jogos {'jogos': 69, 'vitorias': 23, 'empates': 22, 'derrotas': 24, 'gols_pro': 60, 'gols_contra': 62}"
+1992/93,828,828,1,1,1839,0,"tabela, Al-Umal: RSSSF {'jogos': 69, 'vitorias': 16, 'empates': 27, 'derrotas': 26, 'gols_pro': 55, 'gols_contra': 83}, jogos {'jogos': 23, 'vitorias': 6, 'empates': 9, 'derrotas': 8, 'gols_pro': 16, 'gols_contra': 28}; tabela, Al-Nasiriya: RSSSF {'jogos': 69, 'vitorias': 17, 'empates': 25, 'derrotas': 27, 'gols_pro': 61, 'gols_contra': 94}, jogos {'jogos': 23, 'vitorias': 8, 'empates': 5, 'derrotas': 10, 'gols_pro': 24, 'gols_contra': 35}; tabela, Diyala: RSSSF {'jogos': 69, 'vitorias': 14, 'empates': 25, 'derrotas': 30, 'gols_pro': 63, 'gols_contra': 96}, jogos {'jogos': 23, 'vitorias': 10, 'empates': 9, 'derrotas': 4, 'gols_pro': 29, 'gols_contra': 21}"
 1993/94,650,650,1,1,1559,0,"tabela, Babil: RSSSF {'jogos': 50, 'vitorias': 9, 'empates': 10, 'derrotas': 31, 'gols_pro': 44, 'gols_contra': 85}, jogos {'jogos': 25, 'vitorias': 1, 'empates': 2, 'derrotas': 22, 'gols_pro': 11, 'gols_contra': 56}"
-1994/95,551,552,0,0,1528,0,None Al-Ramadi 1-0 Kirkuk (Wikipédia 11-0)
+1994/95,552,552,1,0,1539,0,
 1995/96,132,132,1,0,310,0,"None Samarra 2-0 Al-Sinaa (Wikipédia 2-1); tabela RSSSF x Wikipédia, Samarra: 22 6-5-11 21-34 x 22 6-5-11 21-35; tabela RSSSF x Wikipédia, Al-Sinaa: 22 3-5-14 19-38 x 22 3-5-14 20-38"
-1996/97,240,240,1,1,596,0,"None Al-Shorta 2-0 Samarra (Wikipédia 5-0); None Al-Mosul 2-1 Al-Sinaa (Wikipédia 1-0); tabela, Al-Shorta: RSSSF {'jogos': 30, 'vitorias': 12, 'empates': 10, 'derrotas': 8, 'gols_pro': 48, 'gols_contra': 33}, jogos {'jogos': 30, 'vitorias': 12, 'empates': 10, 'derrotas': 8, 'gols_pro': 45, 'gols_contra': 33}"
+1996/97,240,240,1,0,597,0,
 1997/98,240,240,1,0,647,0,
 1998/99,240,240,1,0,677,0,
-1999/00,650,650,1,1,1619,0,1999-10-15 Haifa 1-0 Al-Diwaniya (Wikipédia 2-0); 1999-11-05 Al-Talaba 2-2 Haifa (Wikipédia 2-0); None Haifa 0-0 Al-Nasiriya (Wikipédia 1-1)
+1999/00,650,650,1,0,1620,0,
 2000/01,240,240,1,0,596,195,
 2001/02,378,380,0,0,971,862,"2001-09-22 Al-Minaa 0-1 Al-Shorta (Wikipédia 1-2); 2002-02-13 Al-Minaa 2-1 Al-Shorta (Wikipédia 1-2); tabela RSSSF x Wikipédia, Al-Shorta: 38 24-8-6 87-37 x 38 24-8-6 86-36"
 2002/03,269,270,0,0,667,601,"tabela RSSSF x Wikipédia, Al-Zawraa: 29 18-9-2 63-17 x 27 17-8-2 59-16; tabela RSSSF x Wikipédia, Al-Najaf: 27 19-5-3 44-13 x 26 19-5-2 44-12; tabela RSSSF x Wikipédia, Al-Quwa Al-Jawiya: 28 18-4-6 50-30 x 27 17-4-6 49-30"
@@ -37,7 +37,7 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2009/10,637,637,1,0,1376,1263,
 2010/11,366,366,1,0,785,743,
 2011/12,366,380,0,0,808,0,"tabela RSSSF x Wikipédia, Duhok: 38 21-13-4 56-21 x 38 21-13-4 57-21; tabela RSSSF x Wikipédia, Al-Sinaa: 38 10-17-11 29-32 x 38 10-17-11 29-33"
-2012/13,305,305,1,0,775,0,"2012-09-04 Zakho 5-2 Al-Kahrabaa (Wikipédia 6-2); tabela RSSSF x Wikipédia, Zakho: 34 14-10-10 47-41 x 34 14-10-10 48-41; tabela RSSSF x Wikipédia, Al-Kahrabaa: 33 9-7-17 30-48 x 33 9-7-17 30-49"
+2012/13,305,305,1,0,775,0,"2013-09-04 Zakho 5-2 Al-Kahrabaa (Wikipédia 6-2); tabela RSSSF x Wikipédia, Zakho: 34 14-10-10 47-41 x 34 14-10-10 48-41; tabela RSSSF x Wikipédia, Al-Kahrabaa: 33 9-7-17 30-48 x 33 9-7-17 30-49"
 2013/14,177,177,1,0,400,0,
 2014/15,188,188,1,0,385,0,
 2015/16,198,198,1,0,410,0,
@@ -50,5 +50,5 @@ temporada,jogos,jogos_esperados,tabelas_conferidas,tabelas_divergentes,gols,gols
 2021/22,380,380,1,0,766,0,2022-01-01 Al-Qasim 3-2 Naft Al-Basra (ogol 3-1); 2022-01-10 Erbil 4-2 Newroz (Wikipédia 4-0); 2021-11-21 Zakho 1-0 Erbil (transfermarkt 3-1)
 2022/23,380,380,1,0,828,0,2023-06-24 Naft Maysan 2-2 Al-Kahrabaa (ogol 1-1); 2023-06-24 Al-Qasim 0-0 Duhok (Wikipédia 0-3); 2023-07-21 Zakho 2-2 Naft Al-Basra (Wikipédia 3-0)
 2023/24,380,380,1,0,872,20,2023-12-30 Naft Al-Basra 0-1 Al-Shorta (ogol 1-2); 2024-04-01 Naft Al-Basra 0-1 Al-Minaa (ogol 0-0); 2024-04-01 Al-Shorta 2-0 Al-Hudood (ogol 0-0)
-2024/25,380,380,1,1,866,847,2025-05-01 Naft Al-Basra 0-1 Duhok (ogol 0-3); 2025-01-07 Karbalaa 1-2 Duhok (Wikipédia 0-3); 2025-02-08 Diyala 1-3 Al-Karkh (Wikipédia 2-1)
-2025/26,371,380,0,0,904,868,2025-09-20 Newroz 1-2 Naft Maysan (Wikipédia 2-0); 2026-01-28 Al-Kahrabaa 0-2 Al-Quwa Al-Jawiya (Wikipédia 2-3); 2026-02-22 Al-Kahrabaa 5-0 Amanat Baghdad (Wikipédia 1-0)
+2024/25,380,380,1,0,863,851,2025-05-01 Naft Al-Basra 0-1 Duhok (ogol 0-3); 2025-01-07 Karbalaa 1-2 Duhok (Wikipédia 0-3); 2025-04-16 Diyala 2-1 Al-Quwa Al-Jawiya (Wikipédia 1-0)
+2025/26,380,380,1,0,932,875,2026-01-28 Al-Kahrabaa 0-2 Al-Quwa Al-Jawiya (Wikipédia 2-3); 2026-02-22 Al-Kahrabaa 5-0 Amanat Baghdad (Wikipédia 1-0); 2026-03-21 Al-Shorta 1-1 Al-Naft (Wikipédia 1-0)

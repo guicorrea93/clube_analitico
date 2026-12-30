@@ -11,7 +11,8 @@ as ligas do Curdistão, a repescagem), que vão para `fora`. A liga vem em um ou
   Shurta", DUPLA: o primeiro em casa no 1º jogo; o 2º placar na ordem dos nomes; lidas desde 25/12/2026).
 D-228 (25/12/2026): no cabeçalho de vários dias ("Round 1 [Oct 3, 4]", "[Jan 12-13]"), o jogo leva em "varios" os dias
 ("3 e 4/10"; intervalo()) e a data do 1º dia, que só serve para a ordem (o pacote grava a data vazia).
-O ano da data sem ano sai da janela da temporada (agosto a dezembro no primeiro ano; JANELA para as exceções).
+O ano da data sem ano sai da janela da temporada (agosto a dezembro no primeiro ano; JANELA para as exceções; desde
+30/12/2026 também 2012/13 e 2016/17, com a data de antes em ORDEM só para a ordem e os ids).
 
 Uso como biblioteca: pagina(temporada) -> {"tabelas": [...], "jogos": [...], "cruzadas": [[{mandante, visitante,
 gm, gv}...]...]}; para ver: python coleta/irq-1/ler_rsssf.py <temporada>   (ex.: 1982/83)
@@ -64,7 +65,12 @@ ARQUIVO: dict[str, str] = {f"{a - 1}/{a % 100:02d}": f"iraq{a % 100:02d}.html" f
 ARQUIVO.update({f"{a - 1}/{a % 100:02d}": f"iraq{a}.html" for a in range(2010, 2027)})
 ARQUIVO["2020"] = "iraq2020.html"   # a temporada curta de 2020 (janeiro a junho), na página de 2019/20
 # primeiro mês do primeiro ano, quando não é agosto (as temporadas que acabam em agosto ou setembro)
-JANELA: dict[str, int] = {"2007/08": 9, "2009/10": 10, "2010/11": 9}
+JANELA: dict[str, int] = {"2007/08": 9, "2009/10": 10, "2010/11": 9, "2012/13": 10, "2016/17": 9}
+# a janela de antes da revisão de 30/12/2026 (IRQ1-007: 2012/13 começa em 19/10/2012 e vai até setembro de 2013; 2016/17
+# começa em 15/09/2016 e vai até agosto de 2017): a data de antes fica só para a ordem dos jogos (os ids não mudam)
+JANELA_ANTES: dict[str, int] = {"2012/13": 8, "2016/17": 8}
+# (temporada, data nova) -> a data de antes (para a ordem e os ids), preenchido por _data
+ORDEM: dict[tuple[str, str], str] = {}
 
 
 def anos(tp: str) -> tuple[int, int]:
@@ -97,7 +103,14 @@ def _data(s: str, tp: str) -> str | None:
     if not md:
         return None
     mes, dia, ano_escrito = md
-    return datetime.date(ano_escrito or ano_da_data(mes, tp), mes, dia).isoformat()
+    ano = ano_escrito or ano_da_data(mes, tp)
+    d = datetime.date(ano, mes, dia).isoformat()
+    if not ano_escrito and tp in JANELA_ANTES:
+        ini, fim = anos(tp)
+        antes = ini if mes >= JANELA_ANTES[tp] else fim
+        if antes != ano:
+            ORDEM[(tp, d)] = datetime.date(antes, mes, dia).isoformat()
+    return d
 
 
 def intervalo(s: str) -> str | None:
@@ -193,6 +206,13 @@ def _cruzada(linhas: list[str], i: int) -> tuple[list[dict], int]:
         if not nome or not re.match(r"[A-Za-z']", nome):
             break
         cel = [l[a:b].strip() if a < len(l) else "" for a, b in zip(pos, pos[1:] + [pos[-1] + 4])]
+        # a célula de 4 caracteres ("11-0") começa uma coluna antes do código: o 1º dígito cai no fim da célula de
+        # antes ("0-1 1"), e a fatia corta o resto ("1-0"); volta para a célula dela (1994/95, Al-Ramadi 11-0 Kirkuk;
+        # revisão de 30/12/2026, IRQ1-006)
+        for q in range(len(cel) - 1):
+            m4 = re.match(r"^(\S+)\s+(\d+)$", cel[q])
+            if m4 and re.match(r"^\d", cel[q + 1]):
+                cel[q], cel[q + 1] = m4.group(1), m4.group(2) + cel[q + 1]
         if not any(c == "xxx" for c in cel):
             break
         linhas_t.append((nome, cel))

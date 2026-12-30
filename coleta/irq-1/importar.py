@@ -39,7 +39,8 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_irq import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, AWD_SEM_GOLS, JOGO_CORRIGE, SUSPENSO, TABELA_RSSSF  # noqa: E402
+from explicacoes import (ARTILHEIRO_2F, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, JOGO_DA, LINHA_CORRIGE, PLACAR_MATRIZ,  # noqa: E402
+                         REPESCAGEM_PERDEU, SUSPENSO, TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -180,10 +181,12 @@ def edicao(of: dict) -> dict:
         c = JOGO_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
         if c:
             muda = {k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data")}
-            r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): " + ("corrigido: " if muda else "divergência: ")
+            # o placar que só fica (o mesmo do ogol) também trava o jogo: as trocas pela tabela não mexem nele
+            mudou = any(j[k] != v for k, v in muda.items())
+            r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): " + ("corrigido: " if mudou else "divergência: ")
                             + c["motivo"])
             j.update(muda, corrigido=bool(muda))
-            j["obs"].append(("corrigido: " if muda else "divergência: ") + c["motivo"])
+            j["obs"].append(("corrigido: " if mudou else "divergência: ") + c["motivo"])
     # a tabela que confere os jogos da fase "Liga"
     tab_liga = tab
     if tab_liga and all(x["jogos"] for x in tab_liga):
@@ -235,6 +238,12 @@ def edicao(of: dict) -> dict:
                                 rodada=o.get("rodada"), awd=True, campo=d.get("campo"), obs=[d["motivo"]]))
             r["obs"].append(f"{o['mandante']} {d['gm']}-{d['gv']} {o['visitante']} ({o['data']}), decidido fora de campo: "
                             + d["motivo"])
+        d = JOGO_DA.get((tp, o["mandante"], o["visitante"], o["data"]))
+        if d and o["resultado"] == "DA":   # revisão de 30/12/2026 (IRQ1-004): no fim da temporada (os ids não mudam)
+            liga.append(F._novo(o["mandante"], o["visitante"], d["gm"], d["gv"], o["data"], "ogol", f"ogol:{o['id']}",
+                                hora=F._hora(o["data"], o.get("hora")), rodada=o.get("rodada"), awd=d["awd"],
+                                corrigido=True, no_fim=True, obs=[d["motivo"]]))
+            r["obs"].append(f"{o['mandante']} {d['gm']}-{d['gv']} {o['visitante']} ({o['data']}): " + d["motivo"])
     # jogo do ogol com o placar de campo de um jogo decidido fora de campo (explicacoes.AWD)
     for j in liga:
         if j["fonte"] != "ogol":
@@ -244,8 +253,14 @@ def edicao(of: dict) -> dict:
             j.update(gm=d["gm"], gv=d["gv"], awd=True, campo=d.get("campo"), corrigido=True)
             j["obs"].append(d["motivo"])
     # jogo decidido fora de campo na RSSSF ("awd"): vale o placar dado, também sobre o ogol
+    # o jogo do mesmo par com a data mais perto (revisão de 30/12/2026, IRQ1-003: em 2024/25 a RSSSF põe o Naft Al-Basra
+    # em casa nos dois jogos contra o Al-Najaf, e o 0-3 dado da rodada 33 caía também no 0-0 da rodada 11)
+    def _dist(a, b):
+        return abs((date.fromisoformat(a["data"]) - date.fromisoformat(b["data"])).days) if a["data"] and b["data"] else 999
+
     for x in (x for x in rj if x["awd"]):
-        alvo = next((j for j in liga if (j["mandante"], j["visitante"]) == (x["mandante"], x["visitante"])), None)
+        mesmos = [j for j in liga if (j["mandante"], j["visitante"]) == (x["mandante"], x["visitante"])]
+        alvo = min(mesmos, key=lambda j: (j is not x, _dist(j, x))) if mesmos else None
         if alvo is not None and alvo is not x:
             if (alvo["gm"], alvo["gv"]) != (x["gm"], x["gv"]):
                 alvo["obs"].append(f"o ogol dá {alvo['gm']}-{alvo['gv']} (placar de campo)")
@@ -261,6 +276,30 @@ def edicao(of: dict) -> dict:
     # o mando pela matriz da Wikipédia nos pares de dois jogos que a lista da RSSSF dá sem o mando certo (a lista das
     # rodadas não diz o mando: os dois jogos com o mesmo time na frente, 1974/75 e 1975/76, ou os dois virados, 1981/82):
     # se os mandos da lista não batem com a matriz nos dois jogos e outra combinação (um jogo em cada mando) bate, fica ela
+    # o par com o mesmo clube em casa nos dois jogos na lista da RSSSF, onde o ogol (na mesma data) e a matriz da Wikipédia
+    # põem o outro clube em casa num deles: fica o mando das duas (revisão de 30/12/2026, IRQ1-003 e IRQ1-008: 2024/25)
+    if r["fonte_jogos"] == "RSSSF" and og_conf and wr:
+        por_par = defaultdict(list)
+        for j in liga:
+            if not j.get("cruzada") and not j.get("mando_nb"):
+                por_par[frozenset((j["mandante"], j["visitante"]))].append(j)
+        perto = lambda x, j: x["data"] and j["data"] and abs((date.fromisoformat(x["data"]) - date.fromisoformat(j["data"])).days) <= 1
+        for jj in por_par.values():
+            if len(jj) != 2 or (jj[0]["mandante"], jj[0]["visitante"]) != (jj[1]["mandante"], jj[1]["visitante"]):
+                continue
+            m_, v_ = jj[0]["mandante"], jj[0]["visitante"]
+            for j in jj:
+                virado = [x for x in og_conf if (x["mandante"], x["visitante"]) == (v_, m_) and perto(x, j)]
+                igual = [x for x in og_conf if (x["mandante"], x["visitante"]) == (m_, v_) and perto(x, j)]
+                if j.get("awd") or len(virado) != 1 or igual or (virado[0]["gm"], virado[0]["gv"]) != (j["gv"], j["gm"]) \
+                        or wr.get((v_, m_)) != (j["gv"], j["gm"]):
+                    continue
+                j.update(mandante=v_, visitante=m_, gm=j["gv"], gv=j["gm"], inverte_autores=True)
+                j["obs"].append(f"mando do ogol e da matriz de resultados da Wikipédia (a lista da RSSSF põe o {m_} em casa "
+                                "nos dois jogos)")
+                r["obs"].append(f"{v_} x {m_} ({j['data']}): mando do ogol e da matriz da Wikipédia (a lista da RSSSF põe o "
+                                f"{m_} em casa nos dois jogos)")
+                break
     if r["fonte_jogos"] == "RSSSF" and wr:
         por_par = defaultdict(list)
         for j in liga:
@@ -280,6 +319,16 @@ def edicao(of: dict) -> dict:
                 continue
             atual = [(j["mandante"], j["visitante"]) for j in jj]
             if all(wr.get(m_v) == (j["gm"], j["gv"]) for m_v, j in zip(atual, jj)):
+                # o mesmo clube em casa nos dois jogos, com o mesmo placar, e a matriz dá um jogo em cada mando (os dois
+                # placares iguais): vira o 2º jogo, o returno (revisão de 30/12/2026, IRQ1-008; antes o par passava
+                # porque "os dois batem" com a mesma célula)
+                m_, v_ = atual[0]
+                if atual[0] == atual[1] and wr.get((v_, m_)) == (jj[1]["gv"], jj[1]["gm"]):
+                    seg = sorted(jj, key=lambda j: (j["data"] or "", j.get("rodada") or 0))[1]
+                    seg.update(mandante=v_, visitante=m_, gm=seg["gv"], gv=seg["gm"], inverte_autores=True)
+                    seg["obs"].append(f"mando pela matriz de resultados da Wikipédia (a lista da RSSSF põe o {m_} em casa "
+                                      "nos dois jogos, com o mesmo placar; vira o 2º jogo, o returno)")
+                    viradas += 1
                 continue
             for casa_a in (jj[0], jj[1]):   # o jogo que fica com o `a` em casa
                 fora_a = jj[1] if casa_a is jj[0] else jj[0]
@@ -293,6 +342,19 @@ def edicao(of: dict) -> dict:
                     break
         if viradas:
             r["obs"].append(f"{viradas} jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)")
+    # o placar da matriz da Wikipédia que fecha a tabela da RSSSF (explicacoes.PLACAR_MATRIZ; revisão de 30/12/2026, IRQ1-005)
+    trocas = [(k, de, para) for k, (de, para) in PLACAR_MATRIZ.items() if k[0] == tp]
+    for (_, m_, v_), de, para in trocas:
+        alvos = [j for j in liga if (j["mandante"], j["visitante"], j["gm"], j["gv"]) == (m_, v_) + de and not j.get("awd")]
+        if len(alvos) != 1 or wr.get((m_, v_)) != para:
+            raise SystemExit(f"{tp}: PLACAR_MATRIZ {m_} x {v_}: {len(alvos)} jogo(s) com {de}; matriz {wr.get((m_, v_))}")
+        j = alvos[0]
+        j.update(gm=para[0], gv=para[1], corrigido=True)
+        j["obs"].append(f"placar da matriz de resultados da Wikipédia ({para[0]}-{para[1]}; a RSSSF dá {de[0]}-{de[1]}): com "
+                        "ele a tabela da RSSSF fecha")
+    if trocas:
+        r["obs"].append(f"{len(trocas)} placar(es) da matriz de resultados da Wikipédia no lugar dos da RSSSF (com eles a tabela "
+                        "da RSSSF fecha)")
     idx = casar(liga, rj)
     # onde a RSSSF e a matriz da Wikipédia dão o mesmo placar e o ogol outro, fica o das duas
     if r["fonte_jogos"] == "ogol" and rj and wr:
@@ -513,6 +575,39 @@ def artilheiro_rsssf(tp: str) -> tuple[int, str, str] | None:
     return None
 
 
+def artilheiro_wiki(tp: str) -> str:
+    """O "top_goalscorer" do artigo da temporada na Wikipédia en (o texto, sem os links), ou ""."""
+    arq = DADOS / "wikipedia" / "temporadas" / f"{tp.replace('/', '-')}.txt"
+    if not arq.exists():
+        return ""
+    m = re.search(r"top_goalscorer\s*=\s*(.*?)\n\|", arq.read_text(encoding="utf-8"), re.S)
+    return re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", m.group(1)) if m else ""
+
+
+def artilheiro_2f(tp: str) -> list[dict]:
+    """D-75 (revisão de 30/12/2026, IRQ1-011): o artilheiro pela lista "Topscorers" da RSSSF e pelo "top_goalscorer" do
+    artigo da temporada na Wikipédia en, quando os dois dão o mesmo jogador e os mesmos gols (explicacoes.ARTILHEIRO_2F;
+    o nome da Wikipédia, o clube da RSSSF). Confere os dois textos: o nome da RSSSF com os gols nas linhas da lista, o nome
+    e os gols ("(13 goals") no da Wikipédia."""
+    linhas = F.ler_rsssf.texto(tp).split("\n")
+    k = next(i for i, l in enumerate(linhas) if re.match(r"(?i)\s*top ?scorers", l))
+    lista = linhas[k + 1:k + 8]
+    w = (DADOS / "wikipedia" / "temporadas" / f"{tp.replace('/', '-')}.txt").read_text(encoding="utf-8")
+    m = re.search(r"top_goalscorer\s*=\s*(.*?)\n\|", w, re.S)
+    wk = m.group(1) if m else ""
+    saida = []
+    for nome_w, nome_r, cl, gols in ARTILHEIRO_2F[tp]:
+        ok_r = any(nome_r in l and re.search(rf"\b{gols}\b", l.split(nome_r, 1)[1]) for l in lista)
+        ok_w = nome_w in wk and re.search(rf"\({gols} goals", wk)
+        c = clube(cl.replace("Al-(", "Al-").strip("()"), tp)
+        if not (ok_r and ok_w and c):
+            raise SystemExit(f"{tp}: ARTILHEIRO_2F {nome_w}/{nome_r} {gols}: RSSSF {bool(ok_r)}, Wikipédia {bool(ok_w)}, clube {c}")
+        saida.append({"temporada": tp, "jogador": nome_w, "clube": c, "gols": gols,
+                      "fonte": f"lista de artilheiros da RSSSF (\"{nome_r}\") e Wikipédia en (artigo da temporada): o mesmo "
+                               "jogador e os mesmos gols (D-75)"})
+    return saida
+
+
 def autores_tm(tp: str, liga: list[dict], r: dict) -> None:
     """Autores dos gols das rodadas do transfermarkt (baixar_tm_gols.py; pendência de fonte de 25/12/2026, como no
     ksa-1) nos jogos da liga sem autor. Os nomes do transfermarkt vão para os do pacote por votos (mesmo placar com até 1
@@ -586,6 +681,8 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
     if topo:
         ordem = sorted(ordem, key=lambda x: topo.index(x["clube"]) if x["clube"] in topo else len(topo))
     clf = []
+    sem_queda = F.sem_rebaixamento(tp)
+    repescagem = F.rebaixados_repescagem(tp)
     for i, x in enumerate(ordem, 1):
         ajuste = ""
         if pv and x.get("v") is not None and x["pontos"] is not None and x["pontos"] != pv * x["v"] + x["e"]:
@@ -593,13 +690,37 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela ({r['fonte_tabela']}; punição ou bônus)")
         nota = x.get("obs_bruta") or x.get("obs") or ""
         caiu = re.search(r"(?i)relegat|demot", nota) and not re.search(r"(?i)playoff", nota)
+        notas = [obs_linha[x["clube"]]] if x["clube"] in obs_linha else []
         if x.get("pos") is None and r["fonte_tabela"] == "RSSSF":   # "-.": excluído no meio da temporada
-            obs_linha[x["clube"]] = "excluído no meio da temporada (RSSSF: sem posição)"
+            notas = ["excluído no meio da temporada (RSSSF: sem posição)"]
+        # revisão de 30/12/2026: a queda que a página desfaz depois (IRQ1-001) e a da repescagem (IRQ1-002)
+        if caiu and sem_queda:
+            caiu = False
+            notas.append(f"a tabela da RSSSF marca \"Relegated\", mas no fim ninguém caiu (RSSSF: \"{sem_queda}\")")
+        if x["clube"] in repescagem:
+            caiu = True
+            notas.append(f"perdeu a repescagem (RSSSF: \"{repescagem[x['clube']]}\")")
+        if (tp, x["clube"]) in REPESCAGEM_PERDEU:
+            caiu = True
+            notas.append(REPESCAGEM_PERDEU[(tp, x["clube"])])
+        # "includes record": a linha junta a campanha de quem saiu no meio (IRQ1-009)
+        inc = re.search(r"(?i)includes record\s+(.+?)(?:\s*\((\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)-(\d+)\s+(\d+)\))?\s*\]", nota)
+        if inc:
+            outro = "da seleção sub-19 do Iraque" if inc.group(1).strip().lower().startswith("iraq u-19") else \
+                "do " + (clube(inc.group(1).strip(), tp) or inc.group(1).strip()) + ", que deu a vaga no meio da temporada"
+            num = (f": {inc.group(2)} jogos, {inc.group(3)}-{inc.group(4)}-{inc.group(5)}, {inc.group(6)}-{inc.group(7)}, "
+                   f"{inc.group(8)} pontos") if inc.group(2) else ""
+            notas.append(f"inclui a campanha {outro}{num} (RSSSF: \"includes record {inc.group(1).strip()}\")")
+        v, e, d = x["v"], x["e"], x["d"]
+        lc = LINHA_CORRIGE.get((tp, x["clube"]))
+        if lc:   # IRQ1-010: a linha pelos jogos e pela Wikipédia (a tabela publicada fica a da página)
+            v, e, d = lc["v"], lc["e"], lc["d"]
+            notas.append(lc["motivo"])
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
-        clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
+        clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": v, "empates": e, "derrotas": d,
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
                     "situacao": sit, "fonte": r["fonte_tabela"] + (" (com o campeão da lista em cima)" if camp else ""),
-                    "observacao": obs_linha.get(x["clube"], "")})
+                    "observacao": "; ".join(notas)})
     return clf, pub
 
 
@@ -665,11 +786,12 @@ def main() -> None:
             fa_l.append({"temporada": tp, "ordem": o, "fase": f, "tipo": tipo, "num_grupos": ng, "formato_serie": serie,
                          "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else
                          "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
-        gols_ed = autores_ed = 0
+        gols_ed = autores_ed = gols_campo = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
         # o jogo que entrou depois da coleta (explicacoes.NO_FIM, JOGO_A_MAIS) vai para o fim: os ids dos outros não mudam
-        jogos = sorted(r["jogos"], key=lambda j: (1 if j.get("no_fim") else 0, ordem_fase[j["fase"]], j["grupo"], j["data"] or "",
-                                                  j.get("rodada") or 0))
+        # data_ordem: a data de antes de uma correção do ano (ler_rsssf.JANELA_ANTES), só para a ordem e os ids
+        jogos = sorted(r["jogos"], key=lambda j: (1 if j.get("no_fim") else 0, ordem_fase[j["fase"]], j["grupo"],
+                                                  j.get("data_ordem") or j["data"] or "", j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
@@ -705,6 +827,7 @@ def main() -> None:
                          "observacao": "; ".join(obs)})
             usados |= {j["mandante"], j["visitante"]}
             gols_ed += (j["gm"] or 0) + (j["gv"] or 0)
+            gols_campo += 0 if j.get("awd") else (j["gm"] or 0) + (j["gv"] or 0)   # o placar dado não tem autor
             for g in j["gols"]:
                 go_l.append(dict(g, partida_id=pid))
                 autores_ed += 1
@@ -723,17 +846,29 @@ def main() -> None:
         if por:
             topo = max(sum(c.values()) for c in por.values())
             lideres = [(p_, c.most_common(1)[0][0]) for (p_, _), c in por.items() if sum(c.values()) == topo]
-            fonte_art = f"soma dos gols com autor ({autores_ed} de {gols_ed})"
-            if autores_ed < 0.95 * gols_ed:
+            fonte_art = f"soma dos gols com autor ({autores_ed} de {gols_campo}" + \
+                (", fora os dos jogos dados)" if gols_campo != gols_ed else ")")
+            rs = artilheiro_rsssf(tp)
+            ok_rs = rs and len(lideres) == 1 and rs[0] == topo and rs[2] == lideres[0][1] and \
+                re.sub(r"\W", "", rs[1].lower()) == re.sub(r"\W", "", lideres[0][0].lower())
+            if autores_ed < 0.95 * gols_campo:
                 # menos de 95% com autor: vale quando o líder da soma é o 1º da lista de artilheiros da RSSSF, com os
                 # mesmos gols (2010/11: 743 de 785 gols com autor depois do 3-0 do Al-Diwaniya; 25/12/2026)
-                rs = artilheiro_rsssf(tp)
-                ok = rs and len(lideres) == 1 and rs[0] == topo and rs[2] == lideres[0][1] and \
-                    re.sub(r"\W", "", rs[1].lower()) == re.sub(r"\W", "", lideres[0][0].lower())
-                lideres = lideres if ok else []
+                lideres = lideres if ok_rs else []
                 fonte_art += "; igual ao 1º da lista de artilheiros da RSSSF"
+            elif ok_rs:
+                fonte_art += "; igual ao 1º da lista de artilheiros da RSSSF"
+            else:
+                # D-75 (revisão de 30/12/2026): a soma num jogo só não basta; vale com o "top_goalscorer" do artigo da
+                # temporada na Wikipédia en, com os mesmos jogadores e os mesmos gols
+                wk = artilheiro_wiki(tp)
+                ok_w = bool(wk) and f"({topo} goals" in wk and all(p_ in wk for p_, _ in lideres)
+                lideres = lideres if ok_w else []
+                fonte_art += "; igual ao artilheiro do artigo da temporada na Wikipédia en (D-75)"
             for p_, cl in lideres:
                 ar_l.append({"temporada": tp, "jogador": p_, "clube": cl, "gols": topo, "fonte": fonte_art})
+        if tp in ARTILHEIRO_2F and not any(a["temporada"] == tp for a in ar_l):
+            ar_l += artilheiro_2f(tp)
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",
