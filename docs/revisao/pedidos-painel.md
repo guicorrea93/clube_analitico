@@ -1385,3 +1385,31 @@ das outras 183).
   - nzl-copa: os jogos e o que vem deles (participações, vitórias, curiosidades e textos), com o gol a mais de 1999.
 - **Teste:** testar_telas com 454 telas, 0 erro (todas as abas das 2 e duas telas de cada uma das outras 208).
 - **Não carregado:** o eb678bc0, que a coleta pediu em 30/12 (3 notas a mais na fij-copa 2004). Espera a revisão.
+
+## Agente 1 (30/12/2026): Brasil pelo f0a64d701 (8º recado da revisão de 30/12)
+
+**Recarregadas pelo f0a64d701** (o mesmo commit do main nos 22 pacotes): bra-ac-1, al-1, ap-1, ce-1, df-1, es-1, go-1,
+ms-1, mt-1, pb-1, pe-1, pi-1, pr-1, rj-1, ro-1, rr-1, sp-1, to-1, bra-sp-2, bra-serie-c, bra-serie-d e
+bra-copa-do-brasil. Todas "-> OK".
+- **Dom Pedro → Real Brasília (D-187):** um cadastro só. O antigo (clube 1285) saiu depois de DF, Série C, Série D e
+  Copa recarregadas.
+- **3º Distrito (MT 1942, Várzea Grande):** clube novo.
+- **Renomeações 1484 "13 de Maio", 1495 "Atlético Três Corações" e 1532 "Nacional de Muriaé":** os nomes novos estão
+  no pacote da bra-mg-1, que espera. O 1495 está também no da Série C.
+  - A Série C recarregada criou um cadastro novo "Atlético Três Corações" (12367), porque a carga casa os clubes pelo
+    nome exato e o 1495 ainda tinha o nome antigo.
+  - Para não duplicar e cumprir o pedido: no banco, troquei o nome dos três (1484, 1495 e 1532) para os do pacote e
+    recarreguei a Série C pelo mesmo f0a64d701. Ela passou a usar o 1495 (12 jogos), e o 12367 saiu (sem jogo).
+  - Os escudos dos três foram renomeados no acervo (data/escudos e ogol_auto.json) e continuam.
+  - Na bra-mg-1 mudam só esses três nomes (ED igual). Quando ela for liberada, o pacote já casa pelo nome novo.
+- **Muda no ar:**
+  - vices: PR 1926 Athletico-PR (D-264), MT 1942 Dom Bosco-MT (D-262), e DF 1999 e 2008, que trocam Dom Pedro por Real
+    Brasília (o mesmo clube);
+  - rebaixados: AL 2025 (Igaci), PE 2020 (Decisão e Petrolina) e DF (Real Brasília no lugar de Dom Pedro);
+  - 36 terceiros nas ligas recarregadas: PR 8, CE 6, GO 4, PB 3, PE 3, AC 2, AP 2, MT 2, RJ 2, AL 1, DF 1, MS 1, RO 1;
+  - nenhum campeão.
+- sp-1, sp-2 e Série D saíram iguais no painel.
+- **Esperam:** bra-am-1, ba-1, ma-1, mg-1 (só os 3 nomes mudam), pa-1, rn-1, rs-1, sc-1 e se-1.
+- Nada do painel usa o `partida_id` do pacote.
+- **Teste:** testar_telas com 760 telas, 0 erro (todas as abas das 20 que mudaram e duas telas de cada uma das outras
+  190).
