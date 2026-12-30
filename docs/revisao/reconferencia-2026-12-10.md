@@ -656,3 +656,8 @@ Abertos por dono: Europa 141, Brasil 77, banco e painel 72, América do Sul 39, 
 
 `achados.csv` em 30/12 (4): 3404 achados, 382 abertos (31 altos, 129 médios, 222 baixos), 2534 corrigidos, 488 `nao-e-erro`.
 Abertos por dono: Europa 141, Brasil 77, banco e painel 72, América do Sul 39, Ásia 22, África 20, CONCACAF 6, Oceania 5.
+
+## 37. Oceania: 2º parecer de 30/12 (a60abe8e), reconferência de 30/12/2026
+
+- **OC15:** os 3 ids (RC5-471 a 473) corrigidos; NZL1-004 e NZLC-005 abertos sem fonte; nenhuma regressão; nzl-copa e fij-copa
+  recarregam pelo a60abe8e7. Sem achados novos. Recados: 30/12 (3) à Oceania e 30/12 (5) ao agente 1.

@@ -1,0 +1,168 @@
+===== nzl-copa =====
+  edicoes: igual (98 -> 98)
+  gols: igual (4934 -> 4934)
+  artilheiros: igual (0 -> 0)
+  fases: igual (649 -> 649)
+  tabelas_publicadas: igual (0 -> 0)
+  top3 mudou: []
+  classificação: clubes saíram [], entraram []
+    ('1999', 'Gisborne Thistle'): gols_pro: 2->3
+    ('1999', 'Marist Palmerston North'): gols_contra: 2->3
+  partidas 8360 -> 8360; jogos por temporada mudou: []
+  jogos (temporada, fase, mandante, visitante) só na base: []
+  só no novo: []
+  1999-0020->1999-0020 1999 2ª fase Marist Palmerston North x Gisborne Thistle: grupo: '' -> 'Central' | gols_visitante: '2' -> '3' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:1999:16:5' -> 'unzs:1999:16:5|rsssf:nz99:511' | observacao: '' -> 'placar 1-3 da RSSSF; o Ultimate NZ Soccer dá 1-2'
+  2000-0065->2000-0067 2000 2ª fase Gisborne City x Gisborne Thistle: 
+  2000-0066->2000-0069 2000 2ª fase Green Island x Waihopai: 
+  2000-0067->2000-0070 2000 2ª fase Halswell United x Western AFC: 
+  2000-0072->2000-0057 2000 2ª fase Marist Palmerston North x Wairarapa United: grupo: '' -> 'Central' | data: '' -> '2000-04-29' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:2000:32:1' -> 'unzs:2000:32:1|rsssf:nz00:469' | observacao: 'corrigido: o mandante é o Palmerston North Marist, como na RSSSF (nz00: "Palm Nth Marist 0-2 Wairarapa United"); o Ultimate NZ Soccer escreve Palmerston North End, que caiu na fase anterior' -> 'data da RSSSF; corrigido: o mandante é o Palmerston North Marist, como na RSSSF (nz00: "Palm Nth Marist 0-2 Wairarapa United"); o Ultimate NZ Soccer escreve Palmerston North End, que caiu na fase anterior'
+  2000-0068->2000-0071 2000 2ª fase Marlborough United x Christchurch Rangers: 
+  2000-0069->2000-0051 2000 2ª fase Moturoa x Red Sox Riverside: grupo: '' -> 'Central' | data: '' -> '2000-04-29' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:2000:28:1' -> 'unzs:2000:28:1|rsssf:nz00:467' | observacao: '' -> 'data da RSSSF'
+  2000-0051->2000-0052 2000 2ª fase Mount Albert Grammar x Onehunga Sports: 
+  2000-0052->2000-0053 2000 2ª fase Mt Albert-Ponsonby x Bay Olympic: 
+  2000-0053->2000-0054 2000 2ª fase Naenae x Kapiti Hearts: 
+  2000-0070->2000-0072 2000 2ª fase New Brighton x Christchurch High School Old Boys: 
+  2000-0054->2000-0055 2000 2ª fase Ngaruawahia United x Oratia United: 
+  2000-0071->2000-0073 2000 2ª fase Northern AFC x Caversham: 
+  2000-0055->2000-0056 2000 2ª fase Northland United x Onehunga-Mangere United: 
+  2000-0056->2000-0058 2000 2ª fase Petone x Levin United: 
+  2000-0073->2000-0074 2000 2ª fase Queenstown Rovers x Roslyn-Wakari: 
+  2000-0057->2000-0059 2000 2ª fase Seatoun x North Wellington: 
+  2000-0058->2000-0060 2000 2ª fase Taradale x Wellington Marist: 
+  2000-0059->2000-0061 2000 2ª fase Taupo x Manurewa: 
+  2000-0060->2000-0062 2000 2ª fase Upper Hutt City x Western Suburbs: 
+  2000-0061->2000-0063 2000 2ª fase Victoria University x Waterside Karori: 
+  2000-0062->2000-0064 2000 2ª fase Warkworth x Bohemian Celtic: 
+  2000-0074->2000-0068 2000 2ª fase Wellington Olympic x Wanganui East Athletic: grupo: '' -> 'Central' | data: '' -> '2000-04-30' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:2000:36:5' -> 'unzs:2000:36:5|rsssf:nz00:472' | observacao: '' -> 'data da RSSSF'
+  2000-0063->2000-0065 2000 2ª fase Wellington United x Wanganui City: 
+  2000-0064->2000-0066 2000 2ª fase Western Springs x Te Awamutu: 
+  2003-0096->2003-0097 2003 3ª fase Caversham x Nomads United: 
+  2003-0099->2003-0079 2003 3ª fase Marist Palmerston North x Napier City Rovers: grupo: '' -> 'Central' | data: '' -> '2003-06-02' | fonte: 'Ultimate NZ Soccer + Wikipédia' -> 'Ultimate NZ Soccer + RSSSF + Wikipédia' | fonte_id: 'unzs:2003:43:1|wikipedia:2003:245' -> 'unzs:2003:43:1|rsssf:nz03:516|wikipedia:2003:245' | observacao: '' -> 'data da RSSSF'
+  2003-0079->2003-0080 2003 3ª fase Melville United x Tauranga City: 
+  2003-0080->2003-0081 2003 3ª fase Mount Albert Grammar x Oratia United: 
+  2003-0087->2003-0088 2003 3ª fase Mount Wellington x Eastern Suburbs: 
+  2003-0081->2003-0082 2003 3ª fase NZ Celtic Supporters x Birkenhead United: 
+  2003-0098->2003-0099 2003 3ª fase Nelson Suburbs x Christchurch Rangers: 
+  2003-0097->2003-0098 2003 3ª fase Northern AFC x Roslyn-Wakari: 
+  2003-0082->2003-0083 2003 3ª fase Otahuhu United x Foss United: 
+  2003-0083->2003-0084 2003 3ª fase Peringa United x Massey University: 
+  2003-0084->2003-0085 2003 3ª fase Petone x Brooklyn Northern United: 
+  2003-0085->2003-0086 2003 3ª fase Red Sox Riverside x Gisborne City: 
+  2003-0086->2003-0087 2003 3ª fase Taupo x West Auckland: 
+  2003-0088->2003-0089 2003 3ª fase Upper Hutt City x Wellington United: 
+  2003-0089->2003-0090 2003 3ª fase Wainuiomata x Wellington College: 
+  2003-0090->2003-0091 2003 3ª fase Wellington Olympic x Wellington Marist: 
+  2003-0093->2003-0094 2003 3ª fase West Hamilton United x Bohemian Celtic: 
+  2003-0095->2003-0096 2003 3ª fase Western AFC x Halswell United: 
+  2003-0091->2003-0092 2003 3ª fase Western Springs x Bay Olympic: 
+  2003-0092->2003-0093 2003 3ª fase Western Suburbs x Miramar Rangers: 
+  2003-0094->2003-0095 2003 3ª fase Whakatane Town x Hamilton Boys High School: 
+  2005-0079->2005-0079 2005 3ª fase Marist Palmerston North x Wanganui City: grupo: '' -> 'Central' | fonte: 'Ultimate NZ Soccer + Wikipédia' -> 'Ultimate NZ Soccer + RSSSF + Wikipédia' | fonte_id: 'unzs:2005:44:5|wikipedia:2005:268' -> 'unzs:2005:44:5|rsssf:nz05:463|wikipedia:2005:268' | observacao: '' -> 'data entre 21 e 22/05 (a página dá só o intervalo)'
+  2005-0112->2005-0113 2005 4ª fase Bay Olympic x Glenfield Rovers: 
+  2005-0113->2005-0101 2005 4ª fase Marist Palmerston North x Whanganui Athletic: grupo: '' -> 'Central' | data: '' -> '2005-06-11' | fonte: 'Ultimate NZ Soccer + Wikipédia' -> 'Ultimate NZ Soccer + RSSSF + Wikipédia' | fonte_id: 'unzs:2005:57:1|wikipedia:2005:524' -> 'unzs:2005:57:1|rsssf:nz05:500|wikipedia:2005:524' | observacao: '' -> 'data da RSSSF'
+  2005-0110->2005-0111 2005 4ª fase Mount Wellington x Papakura: 
+  2005-0108->2005-0109 2005 4ª fase Napier City Rovers x Gisborne City: 
+  2005-0101->2005-0102 2005 4ª fase Ngaruawahia United x Tauranga City: 
+  2005-0102->2005-0103 2005 4ª fase Nomads United x Halswell United: 
+  2005-0109->2005-0110 2005 4ª fase North Shore United x Albany United: 
+  2005-0103->2005-0104 2005 4ª fase North Wellington x Naenae: 
+  2005-0104->2005-0105 2005 4ª fase Petone x Wellington Olympic: 
+  2005-0105->2005-0106 2005 4ª fase Upper Hutt City x Lower Hutt City: 
+  2005-0111->2005-0112 2005 4ª fase Waitakere City x Central United: 
+  2005-0106->2005-0107 2005 4ª fase Western AFC x Mosgiel: 
+  2005-0107->2005-0108 2005 4ª fase Whakatane Town x Hamilton Wanderers: 
+  2005-0117->2005-0117 2005 5ª fase Marist Palmerston North x Naenae: grupo: '' -> 'Central' | fonte: 'Ultimate NZ Soccer + Wikipédia' -> 'Ultimate NZ Soccer + RSSSF + Wikipédia' | fonte_id: 'unzs:2005:65:1|wikipedia:2005:646' -> 'unzs:2005:65:1|rsssf:nz05:534|wikipedia:2005:646'
+  2005-0125->2005-0125 2005 Quartas de final Marist Palmerston North x Lower Hutt City: fonte: 'Ultimate NZ Soccer + Wikipédia' -> 'Ultimate NZ Soccer + RSSSF + Wikipédia' | fonte_id: 'unzs:2005:70:5|wikipedia:2005:745' -> 'unzs:2005:70:5|rsssf:nz05:560|wikipedia:2005:745'
+  jogos que perderam a data: []
+  partida_id que mudaram de jogo (58):
+    2000-0051: Mount Albert Grammar x Onehunga Sports -> Moturoa x Red Sox Riverside
+    2000-0052: Mt Albert-Ponsonby x Bay Olympic -> Mount Albert Grammar x Onehunga Sports
+    2000-0053: Naenae x Kapiti Hearts -> Mt Albert-Ponsonby x Bay Olympic
+    2000-0054: Ngaruawahia United x Oratia United -> Naenae x Kapiti Hearts
+    2000-0055: Northland United x Onehunga-Mangere United -> Ngaruawahia United x Oratia United
+    2000-0056: Petone x Levin United -> Northland United x Onehunga-Mangere United
+    2000-0057: Seatoun x North Wellington -> Marist Palmerston North x Wairarapa United
+    2000-0058: Taradale x Wellington Marist -> Petone x Levin United
+    2000-0059: Taupo x Manurewa -> Seatoun x North Wellington
+    2000-0060: Upper Hutt City x Western Suburbs -> Taradale x Wellington Marist
+    2000-0061: Victoria University x Waterside Karori -> Taupo x Manurewa
+    2000-0062: Warkworth x Bohemian Celtic -> Upper Hutt City x Western Suburbs
+    2000-0063: Wellington United x Wanganui City -> Victoria University x Waterside Karori
+    2000-0064: Western Springs x Te Awamutu -> Warkworth x Bohemian Celtic
+    2000-0065: Gisborne City x Gisborne Thistle -> Wellington United x Wanganui City
+    2000-0066: Green Island x Waihopai -> Western Springs x Te Awamutu
+    2000-0067: Halswell United x Western AFC -> Gisborne City x Gisborne Thistle
+    2000-0068: Marlborough United x Christchurch Rangers -> Wellington Olympic x Wanganui East Athletic
+    2000-0069: Moturoa x Red Sox Riverside -> Green Island x Waihopai
+    2000-0070: New Brighton x Christchurch High School Old Boys -> Halswell United x Western AFC
+    2000-0071: Northern AFC x Caversham -> Marlborough United x Christchurch Rangers
+    2000-0072: Marist Palmerston North x Wairarapa United -> New Brighton x Christchurch High School Old Boys
+    2000-0073: Queenstown Rovers x Roslyn-Wakari -> Northern AFC x Caversham
+    2000-0074: Wellington Olympic x Wanganui East Athletic -> Queenstown Rovers x Roslyn-Wakari
+    2003-0079: Melville United x Tauranga City -> Marist Palmerston North x Napier City Rovers
+    2003-0080: Mount Albert Grammar x Oratia United -> Melville United x Tauranga City
+    2003-0081: NZ Celtic Supporters x Birkenhead United -> Mount Albert Grammar x Oratia United
+    2003-0082: Otahuhu United x Foss United -> NZ Celtic Supporters x Birkenhead United
+    2003-0083: Peringa United x Massey University -> Otahuhu United x Foss United
+    2003-0084: Petone x Brooklyn Northern United -> Peringa United x Massey University
+    2003-0085: Red Sox Riverside x Gisborne City -> Petone x Brooklyn Northern United
+    2003-0086: Taupo x West Auckland -> Red Sox Riverside x Gisborne City
+    2003-0087: Mount Wellington x Eastern Suburbs -> Taupo x West Auckland
+    2003-0088: Upper Hutt City x Wellington United -> Mount Wellington x Eastern Suburbs
+    2003-0089: Wainuiomata x Wellington College -> Upper Hutt City x Wellington United
+    2003-0090: Wellington Olympic x Wellington Marist -> Wainuiomata x Wellington College
+    2003-0091: Western Springs x Bay Olympic -> Wellington Olympic x Wellington Marist
+    2003-0092: Western Suburbs x Miramar Rangers -> Western Springs x Bay Olympic
+    2003-0093: West Hamilton United x Bohemian Celtic -> Western Suburbs x Miramar Rangers
+    2003-0094: Whakatane Town x Hamilton Boys High School -> West Hamilton United x Bohemian Celtic
+    2003-0095: Western AFC x Halswell United -> Whakatane Town x Hamilton Boys High School
+    2003-0096: Caversham x Nomads United -> Western AFC x Halswell United
+    2003-0097: Northern AFC x Roslyn-Wakari -> Caversham x Nomads United
+    2003-0098: Nelson Suburbs x Christchurch Rangers -> Northern AFC x Roslyn-Wakari
+    2003-0099: Marist Palmerston North x Napier City Rovers -> Nelson Suburbs x Christchurch Rangers
+    2005-0101: Ngaruawahia United x Tauranga City -> Marist Palmerston North x Whanganui Athletic
+    2005-0102: Nomads United x Halswell United -> Ngaruawahia United x Tauranga City
+    2005-0103: North Wellington x Naenae -> Nomads United x Halswell United
+    2005-0104: Petone x Wellington Olympic -> North Wellington x Naenae
+    2005-0105: Upper Hutt City x Lower Hutt City -> Petone x Wellington Olympic
+    2005-0106: Western AFC x Mosgiel -> Upper Hutt City x Lower Hutt City
+    2005-0107: Whakatane Town x Hamilton Wanderers -> Western AFC x Mosgiel
+    2005-0108: Napier City Rovers x Gisborne City -> Whakatane Town x Hamilton Wanderers
+    2005-0109: North Shore United x Albany United -> Napier City Rovers x Gisborne City
+    2005-0110: Mount Wellington x Papakura -> North Shore United x Albany United
+    2005-0111: Waitakere City x Central United -> Mount Wellington x Papakura
+    2005-0112: Bay Olympic x Glenfield Rovers -> Waitakere City x Central United
+    2005-0113: Marist Palmerston North x Whanganui Athletic -> Bay Olympic x Glenfield Rovers
+  clube com 2 jogos no dia (novo): []
+  clube com 2 jogos no dia (base): []
+  clube contra ele mesmo: []
+  jogo repetido: []
+  datas vazias 5370 -> 5365
+  gols nas partidas 36706 -> 36707
+===== fij-copa =====
+  edicoes: igual (35 -> 35)
+  gols: igual (0 -> 0)
+  artilheiros: igual (0 -> 0)
+  fases: igual (96 -> 96)
+  tabelas_publicadas: igual (246 -> 246)
+  top3 mudou: []
+  classificação: clubes saíram [], entraram []
+  partidas 518 -> 518; jogos por temporada mudou: []
+  jogos (temporada, fase, mandante, visitante) só na base: []
+  só no novo: []
+  2001-0023->2001-0023 2001 Final Nadroga x Labasa: observacao: 'data entre 24 e 28/05 (a página dá só o intervalo)' -> 'data depois de 28/05 (a página dá "May 24-28"; a semifinal Nadroga 1-0 Lautoka foi em 28/05, e no dia seguinte a Fiji Times diz que o Nadroga estava "just a game away")'
+  2001-0022->2001-0021 2001 Semifinal Labasa x Nadi: 
+  2001-0021->2001-0022 2001 Semifinal Lautoka x Nadroga: data: '' -> '2001-05-28' | observacao: 'data entre 24 e 28/05 (a página dá só o intervalo)' -> 'data entre 24 e 28/05 (a página dá só o intervalo; dia da Fiji Times)'
+  2004-0018->2004-0018 2004 Fase de grupos Lautoka x Rewa: observacao: '' -> 'o site da Fiji FA dá Lautoka 1-1 Rewa'
+  2004-0020->2004-0020 2004 Fase de grupos Nadi x Nasinu: observacao: '' -> 'o site da Fiji FA dá Nadi 2-2 Nasinu'
+  2004-0001->2004-0001 2004 Fase de grupos Navua x Labasa: observacao: '' -> 'o site da Fiji FA dá Navua 0-2 Labasa'
+  jogos que perderam a data: []
+  partida_id que mudaram de jogo (2):
+    2001-0021: Lautoka x Nadroga -> Labasa x Nadi
+    2001-0022: Labasa x Nadi -> Lautoka x Nadroga
+  clube com 2 jogos no dia (novo): [('2000-07-22', 'Navua'), ('2000-07-22', 'Suva'), ('2000-07-22', 'Labasa'), ('2000-07-22', 'Tavua'), ('2000-07-22', 'Nadroga'), ('2000-07-22', 'Rewa'), ('2000-07-23', 'Tavua'), ('2000-07-23', 'Nasinu'), ('2000-07-23', 'Nadi'), ('2000-07-23', 'Lautoka'), ('2000-07-23', 'Suva'), ('2000-07-23', 'Ba FC'), ('2000-07-24', 'Lautoka'), ('2000-07-24', 'Nadroga'), ('2002-05-25', 'Nasinu'), ('2002-05-25', 'Navua'), ('2002-05-25', 'Tavua'), ('2002-05-25', 'Suva'), ('2002-05-25', 'Labasa'), ('2002-05-25', 'Ba FC'), ('2002-05-26', 'Rewa'), ('2002-05-26', 'Lautoka'), ('2002-05-26', 'Nadroga'), ('2002-05-26', 'Suva'), ('2002-05-27', 'Lautoka'), ('2002-05-27', 'Nasinu'), ('2003-05-31', 'Navua'), ('2003-05-31', 'Nadroga'), ('2003-05-31', 'Tavua'), ('2003-05-31', 'Suva'), ('2003-05-31', 'Lautoka'), ('2003-05-31', 'Nasinu'), ('2003-06-01', 'Rewa'), ('2003-06-01', 'Labasa'), ('2003-06-01', 'Ba FC'), ('2003-06-01', 'Nadi'), ('2003-06-01', 'Suva'), ('2003-06-02', 'Rewa'), ('2003-06-02', 'Navua'), ('2004-06-12', 'Rewa'), ('2004-06-12', 'Navua'), ('2004-06-12', 'Labasa'), ('2004-06-12', 'Suva'), ('2004-06-12', 'Nasinu'), ('2004-06-12', 'Nadroga'), ('2004-06-13', 'Ba FC'), ('2004-06-13', 'Rewa'), ('2004-06-13', 'Lautoka'), ('2004-06-13', 'Nadi'), ('2004-06-13', 'Tavua'), ('2004-06-13', 'Suva'), ('2004-06-14', 'Ba FC'), ('2004-06-14', 'Suva'), ('2005-05-06', 'Nasinu'), ('2005-05-06', 'Tavua'), ('2005-05-06', 'Rewa'), ('2005-05-06', 'Labasa'), ('2005-05-06', 'Navua'), ('2005-05-06', 'Suva'), ('2005-05-07', 'Lautoka'), ('2005-05-07', 'Labasa'), ('2005-05-07', 'Nadroga'), ('2005-05-07', 'Nasinu'), ('2005-05-07', 'Nadi'), ('2005-05-07', 'Ba FC'), ('2005-05-08', 'Nadi'), ('2005-05-08', 'Ba FC'), ('2006-05-27', 'Nadroga'), ('2006-05-27', 'Tavua'), ('2006-05-28', 'Nasinu'), ('2006-05-28', 'Lautoka'), ('2006-05-29', 'Labasa'), ('2006-05-29', 'Ba FC'), ('2007-05-04', 'Tavua'), ('2007-05-04', 'Nasinu'), ('2007-05-04', 'Navua'), ('2007-05-04', 'Labasa'), ('2007-05-04', 'Nadroga'), ('2007-05-04', 'Rewa'), ('2007-05-05', 'Suva'), ('2007-05-05', 'Nadroga'), ('2007-05-05', 'Ba FC'), ('2007-05-05', 'Nasinu'), ('2007-05-05', 'Nadi'), ('2007-05-05', 'Lautoka'), ('2007-05-06', 'Ba FC'), ('2007-05-06', 'Labasa'), ('2008-05-30', 'Rewa'), ('2008-05-30', 'Nadroga'), ('2008-05-30', 'Navua'), ('2008-05-30', 'Labasa'), ('2008-05-30', 'Tavua'), ('2008-05-30', 'Lautoka'), ('2008-05-31', 'Navua'), ('2008-05-31', 'Nadroga'), ('2008-05-31', 'Suva'), ('2008-05-31', 'Nadi'), ('2008-05-31', 'Nasinu'), ('2008-05-31', 'Ba FC'), ('2008-06-01', 'Navua'), ('2008-06-01', 'Labasa'), ('2009-06-13', 'Nadi'), ('2009-06-13', 'Lautoka'), ('2009-06-14', 'Nasinu'), ('2009-06-14', 'Nadroga'), ('2009-06-15', 'Navua'), ('2009-06-15', 'Lautoka'), ('2010-05-28', 'Rewa'), ('2010-05-28', 'Nadroga'), ('2010-05-29', 'Nasinu'), ('2010-05-29', 'Lautoka'), ('2010-05-30', 'Ba FC'), ('2010-05-30', 'Navua'), ('2011-06-11', 'Nadroga'), ('2011-06-11', 'Tavua'), ('2011-06-12', 'Savusavu'), ('2011-06-12', 'Navua'), ('2011-06-13', 'Rewa'), ('2011-06-13', 'Labasa'), ('2012-05-11', 'Navua'), ('2012-05-11', 'Nadi'), ('2012-05-19', 'Labasa'), ('2012-05-19', 'Savusavu'), ('2012-05-20', 'Ba FC'), ('2012-05-20', 'Suva')]
+  clube com 2 jogos no dia (base): [('2000-07-22', 'Navua'), ('2000-07-22', 'Suva'), ('2000-07-22', 'Labasa'), ('2000-07-22', 'Tavua'), ('2000-07-22', 'Nadroga'), ('2000-07-22', 'Rewa'), ('2000-07-23', 'Tavua'), ('2000-07-23', 'Nasinu'), ('2000-07-23', 'Nadi'), ('2000-07-23', 'Lautoka'), ('2000-07-23', 'Suva'), ('2000-07-23', 'Ba FC'), ('2000-07-24', 'Lautoka'), ('2000-07-24', 'Nadroga'), ('2002-05-25', 'Nasinu'), ('2002-05-25', 'Navua'), ('2002-05-25', 'Tavua'), ('2002-05-25', 'Suva'), ('2002-05-25', 'Labasa'), ('2002-05-25', 'Ba FC'), ('2002-05-26', 'Rewa'), ('2002-05-26', 'Lautoka'), ('2002-05-26', 'Nadroga'), ('2002-05-26', 'Suva'), ('2002-05-27', 'Lautoka'), ('2002-05-27', 'Nasinu'), ('2003-05-31', 'Navua'), ('2003-05-31', 'Nadroga'), ('2003-05-31', 'Tavua'), ('2003-05-31', 'Suva'), ('2003-05-31', 'Lautoka'), ('2003-05-31', 'Nasinu'), ('2003-06-01', 'Rewa'), ('2003-06-01', 'Labasa'), ('2003-06-01', 'Ba FC'), ('2003-06-01', 'Nadi'), ('2003-06-01', 'Suva'), ('2003-06-02', 'Rewa'), ('2003-06-02', 'Navua'), ('2004-06-12', 'Rewa'), ('2004-06-12', 'Navua'), ('2004-06-12', 'Labasa'), ('2004-06-12', 'Suva'), ('2004-06-12', 'Nasinu'), ('2004-06-12', 'Nadroga'), ('2004-06-13', 'Ba FC'), ('2004-06-13', 'Rewa'), ('2004-06-13', 'Lautoka'), ('2004-06-13', 'Nadi'), ('2004-06-13', 'Tavua'), ('2004-06-13', 'Suva'), ('2004-06-14', 'Ba FC'), ('2004-06-14', 'Suva'), ('2005-05-06', 'Nasinu'), ('2005-05-06', 'Tavua'), ('2005-05-06', 'Rewa'), ('2005-05-06', 'Labasa'), ('2005-05-06', 'Navua'), ('2005-05-06', 'Suva'), ('2005-05-07', 'Lautoka'), ('2005-05-07', 'Labasa'), ('2005-05-07', 'Nadroga'), ('2005-05-07', 'Nasinu'), ('2005-05-07', 'Nadi'), ('2005-05-07', 'Ba FC'), ('2005-05-08', 'Nadi'), ('2005-05-08', 'Ba FC'), ('2006-05-27', 'Nadroga'), ('2006-05-27', 'Tavua'), ('2006-05-28', 'Nasinu'), ('2006-05-28', 'Lautoka'), ('2006-05-29', 'Labasa'), ('2006-05-29', 'Ba FC'), ('2007-05-04', 'Tavua'), ('2007-05-04', 'Nasinu'), ('2007-05-04', 'Navua'), ('2007-05-04', 'Labasa'), ('2007-05-04', 'Nadroga'), ('2007-05-04', 'Rewa'), ('2007-05-05', 'Suva'), ('2007-05-05', 'Nadroga'), ('2007-05-05', 'Ba FC'), ('2007-05-05', 'Nasinu'), ('2007-05-05', 'Nadi'), ('2007-05-05', 'Lautoka'), ('2007-05-06', 'Ba FC'), ('2007-05-06', 'Labasa'), ('2008-05-30', 'Rewa'), ('2008-05-30', 'Nadroga'), ('2008-05-30', 'Navua'), ('2008-05-30', 'Labasa'), ('2008-05-30', 'Tavua'), ('2008-05-30', 'Lautoka'), ('2008-05-31', 'Navua'), ('2008-05-31', 'Nadroga'), ('2008-05-31', 'Suva'), ('2008-05-31', 'Nadi'), ('2008-05-31', 'Nasinu'), ('2008-05-31', 'Ba FC'), ('2008-06-01', 'Navua'), ('2008-06-01', 'Labasa'), ('2009-06-13', 'Nadi'), ('2009-06-13', 'Lautoka'), ('2009-06-14', 'Nasinu'), ('2009-06-14', 'Nadroga'), ('2009-06-15', 'Navua'), ('2009-06-15', 'Lautoka'), ('2010-05-28', 'Rewa'), ('2010-05-28', 'Nadroga'), ('2010-05-29', 'Nasinu'), ('2010-05-29', 'Lautoka'), ('2010-05-30', 'Ba FC'), ('2010-05-30', 'Navua'), ('2011-06-11', 'Nadroga'), ('2011-06-11', 'Tavua'), ('2011-06-12', 'Savusavu'), ('2011-06-12', 'Navua'), ('2011-06-13', 'Rewa'), ('2011-06-13', 'Labasa'), ('2012-05-11', 'Navua'), ('2012-05-11', 'Nadi'), ('2012-05-19', 'Labasa'), ('2012-05-19', 'Savusavu'), ('2012-05-20', 'Ba FC'), ('2012-05-20', 'Suva')]
+  clube contra ele mesmo: []
+  jogo repetido: []
+  datas vazias 38 -> 37
+  gols nas partidas 1175 -> 1175
