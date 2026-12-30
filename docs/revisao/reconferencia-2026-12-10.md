@@ -627,3 +627,11 @@ Oceania 7, CONCACAF 6.
 
 `achados.csv` em 30/12: 3383 achados, 402 abertos (30 altos, 143 médios, 229 baixos), 2494 corrigidos, 487 `nao-e-erro`.
 Abertos por dono: Europa 141, Brasil 77, banco e painel 72, América do Sul 58, Ásia 22, África 20, Oceania 6, CONCACAF 6.
+
+## 34. Conferência de 43d7be47 e 5044675b do agente 1 (30/12/2026)
+
+- **T14:** site = GitHub (208); SP e TO pelo fa589a5a9 e as 10 da Oceania pelo 7eba611be iguais ao pacote; nada fora da lista
+  mudou. RC5-426 corrigido (339 de 339 Duelos). Novo RC5-453 (baixo: Duelo sem adversário comum). Recado: 30/12 (2) ao
+  agente 1. Scripts: `revisao/RC6/T14/`.
+
+`achados.csv` em 30/12 (2): 3384 achados, 402 abertos (30 altos, 142 médios, 230 baixos), 2495 corrigidos, 487 `nao-e-erro`.

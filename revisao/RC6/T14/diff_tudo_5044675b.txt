@@ -1,0 +1,7 @@
+nzl-1	ESC +0 -0 ~0 (antes 48, depois 48; clubes 102)	resto:{'EDS/*/dn': 1}
+nzl-2	ESC +0 -0 ~0 (antes 35, depois 35; clubes 16)	resto:{'EDS/*/dn/*': 79, 'EDS/*/jogos/*/*': 9014, 'EDS/*/dn': 1}
+sam-1	ESC +0 -0 ~0 (antes 18, depois 18; clubes 37)	resto:{'EDS/*/sp': 1}
+tah-1	ESC +0 -0 ~0 (antes 15, depois 15; clubes 32)	resto:{'EDS/*/art/*/*': 1, 'EDS/*/jogos/*/*': 58}
+
+caminhos (nº de competições): {'EDS/*/dn': 2, 'EDS/*/dn/*': 1, 'EDS/*/jogos/*/*': 2, 'EDS/*/sp': 1, 'EDS/*/art/*/*': 1}
+ESC: +0 -0 ~0 em 0 competições
