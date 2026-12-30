@@ -4,8 +4,9 @@ coleta/mng-1/importar.py.
 - Edições: o escopo aprovado pelo Guilherme em 23/12/2026 (opção A: as 62 edições da lista de campeões da RSSSF,
   pakichamp.html), em duas partes no mesmo pacote. Campeão e vice: a lista (campeoes.py).
   - Parte 1, a liga (National A Division Football League em 2004, Pakistan Premier League depois), de 2004 a 2021/22: 13
-    edições em pontos corridos (edicao): tabela e jogos da RSSSF; 2011 só com a tabela; 2021/22 abandonada, sem campeão,
-    com a tabela e os jogos do abandono; 2018/19 sem os jogos anulados do Ashraf Sugar.
+    edições em pontos corridos (edicao): tabela e jogos da RSSSF; 2011 com a tabela da RSSSF e os jogos do Soccerway
+    (soccerway.py); 2021/22 abandonada, sem campeão, com a tabela e os jogos do abandono; 2018/19 sem os jogos anulados do
+    Ashraf Sugar.
   - Parte 2, o National Football Championship, de 1948 a 2003: 49 edições (parte2.py). Em fases (grupos e mata-mata) com
     as fichas da Wikipédia em 1957, 1960, 1961/62, 1981, 1983 a 1985, 1991 e 1999 a 2003; com a página da RSSSF em 1975-2,
     1994, 1997-1 e 1997-2; em liga, só com a tabela, em 1992/93 e 1993/94 (edicao); as outras só com o campeão e o vice
@@ -31,6 +32,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 import parte2  # noqa: E402
+import soccerway as SW  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_pak import CLUBES, clube  # noqa: E402
 from explicacoes import (ARTILHEIROS, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, CORRIGE_RSSSF, EXTRAS, JOGO_CORRIGE,  # noqa: E402
@@ -51,8 +53,47 @@ PARTICIPANTES: dict = {}
 SEM_JOGOS_RSSSF: set = {"2011", "1992/93", "1993/94"}
 # as temporadas com os jogos que faltam na RSSSF completados pela matriz de resultados da Wikipédia
 COMPLETA_WIKI: set = {"2004"}
-# rebaixados que a tabela não marca: temporada -> {clube: motivo}
-REBAIXADOS: dict = {}
+# jogos que entraram depois da 1ª carga (30/12/2026), postos no fim da temporada na ordem dos ids: (temporada, mandante,
+# visitante, data)
+NO_FIM: set = {("2005", "WAPDA", "PTCL", "2005-10-13")}
+# o dia de jogos da matriz da Wikipédia (sem data) pelo jornal, com o mesmo placar: (temporada, mandante, visitante, gm,
+# gv) -> (data, nota). Pesquisa de 30/12/2026: o Dawn de 8/9/2004 ("Thumping victory for Army", dawn.com/news/369895;
+# lido pelo resumo da busca: a página recusa a leitura direta) dá o Pakistan Army 6-0 no Afghan Club, Chaman, "while
+# Naka Muhammadan, Karachi, beat Mardan Club 5-2 in matches of the National Football League on Tuesday" (7/9/2004), os
+# placares que a matriz dá aos dois jogos que a RSSSF não tem (a lista da RSSSF não tem jogo de 29/8 a 8/9)
+_DAWN = ("o dia pelo Dawn de 8/9/2004 (\"Thumping victory for Army\", dawn.com/news/369895: o jogo \"on Tuesday\", "
+         "7/9/2004, com o mesmo placar da matriz da Wikipédia)")
+DATA_JORNAL: dict = {
+    ("2004", "Pakistan Army", "Afghan Chaman", 6, 0): ("2004-09-07", _DAWN),
+    ("2004", "Mardan FC", "Naka Muhammadan", 2, 5): ("2004-09-07", _DAWN),
+}
+# rebaixados que a tabela não marca ("Relegated" na linha): temporada -> {clube: motivo}. Conferidos em 30/12/2026 em
+# todas as edições da liga (2004 a 2021/22) contra a página da RSSSF, a Wikipédia (status R) e a temporada seguinte:
+# 2005, 2007/08, 2008 (2008/09), 2010 (2010/11), 2012/13, 2013/14, 2014/15 e 2018/19 já vêm marcados na linha da RSSSF
+REBAIXADOS: dict = {
+    "2004": {c: "rebaixado: a liga caiu para 12 clubes em 2005 (RSSSF: \"6 teams to be relegated and 2 promoted as league "
+                "reduced to 12 teams for 2005; Panther Club escaped relegation thanks to the withdrawal of ABL\"; abaixo da "
+                "linha de corte da tabela; a Wikipédia também o dá como rebaixado); não está na liga de 2005"
+             for c in ("Young Eleven", "Mauripur Baloch", "Baloch Quetta", "Naka Muhammadan", "Mardan FC")},
+    "2011": {c: "rebaixado: abaixo da linha de corte da tabela da RSSSF; a Wikipédia (\"Both Pakistan Police F.C. and PEL "
+                "F.C. were relegated\", status R) e a temporada seguinte (Wohaib e ZTBL no lugar dele em 2012/13) confirmam"
+             for c in ("Pakistan Police", "Pak Elektron")},
+}
+# nota na linha de quem não fica rebaixado embora uma fonte o dê (temporada -> {clube: nota})
+NAO_REBAIXADOS: dict = {
+    "2004": {"Allied Bank": "não rebaixado: a Wikipédia o põe entre os rebaixados, mas o Allied Bank terminou no meio da "
+                            "tabela e saiu da liga de 2005 por desistência (RSSSF: \"Panther Club escaped relegation thanks "
+                            "to the withdrawal of ABL from the 2005 league\")",
+             "Panther Club": "não rebaixado: o 11º caía (6 rebaixados), mas ficou com a vaga do Allied Bank, que desistiu "
+                             "da liga de 2005 (RSSSF e Wikipédia)"},
+    "2006/07": {"Habib Bank": "não rebaixado: abaixo da linha de corte da RSSSF e rebaixado na Wikipédia (status R), mas "
+                              "readmitido para 2007/08, quando a liga passou a 14 clubes (RSSSF 2007/08: \"NB: HBL and PIA "
+                              "readmitted\"; Wikipédia 2007-08: \"had been granted permission to field its team\")"},
+    "2009": {c: "não rebaixado: o rebaixamento do PMC Athletico e do Baloch Nushki foi revogado com a liga de 2010 em 16 "
+                "clubes (RSSSF: \"relegations of PMC and Baloch later revoked as top level was extended to 16 clubs for "
+                "2010 season\"; a Wikipédia: \"the league was expanded at the end of the season and the bottom two teams "
+                "survived relegation\")" for c in ("PMC Athletico", "Baloch Nushki")},
+}
 TEXTO_TEMPORADA = {
     "1992/93": "a 40ª edição em formato de liga (\"Final Table\"), em Rawalpindi, Karachi e Lahore, de 20/10/1992 a "
                "14/2/1993; a RSSSF e a Wikipédia só têm a tabela final",
@@ -62,7 +103,10 @@ TEXTO_TEMPORADA = {
             "Bank dissolveu o time em junho e voltou depois (RSSSF: \"[*1] ABL disbanded their team in June ...; they "
             "meanwhile restored their team and returned playing\"); o Naka Muhammadan desistiu antes do jogo de 14/7 e "
             "voltou depois",
-    "2011": "a RSSSF só tem a tabela final, sem os jogos",
+    "2011": "a RSSSF só tem a tabela final; os 240 jogos são do Soccerway (pendência de fonte, 30/12/2026), com a data, e "
+            "fecham a tabela da RSSSF clube a clube; os 25 jogos do KRL de 6/7 a 29/11 batem no dia, no mando e no placar "
+            "com a página da RSSSF da série invicta do KRL (\"KRL's series of 32 matches unbeaten in the Pakistani League\", "
+            "miscellaneous/unb-krl-32.html)",
     "2018/19": "o Ashraf Sugar Mills desistiu depois de 10 jogos e todos os resultados dele foram anulados (RSSSF: "
                "\"withdrew; all results annulled\"): fica fora da tabela e dos jogos; o PIA desistiu antes do começo (os "
                "jogos dele, \"n/p\", não entram); título no saldo de gols (KRL 51 pontos e +28, PAF 51 e +27)",
@@ -165,6 +209,10 @@ def edicao(of: dict) -> dict:
     liga = list(rj)
     if rj:
         r["fonte_jogos"] = "RSSSF"
+    elif SW.jogos(tp):   # 2011: a RSSSF só tem a tabela; os jogos do Soccerway (soccerway.py)
+        liga = [F._novo(x["mandante"], x["visitante"], x["gm"], x["gv"], x["data"], "Soccerway", f"soccerway:{x['id']}")
+                for x in SW.jogos(tp)]
+        r["fonte_jogos"] = "Soccerway"
         if og:
             r["obs"].append("jogos pela RSSSF; o ogol confere os placares")
     for j in liga:   # placares da lista corrigidos com prova (explicacoes.CORRIGE_RSSSF)
@@ -173,6 +221,10 @@ def edicao(of: dict) -> dict:
             j["obs"].append(f"corrigido: {c[2]}")
             r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): {c[2]}")
             j.update(gm=c[0], gv=c[1], corrigido=True)
+    # jogo que entrou depois da 1ª carga: vai para o fim da temporada na ordem dos ids (os ids dos outros não mudam)
+    for j in liga:
+        if (tp, j["mandante"], j["visitante"], j["data"]) in NO_FIM:
+            j["data_ordem"] = "9999-12-31"
     # jogo dado fora de campo que a RSSSF não marca (explicacoes.AWD)
     for j in liga:
         d = AWD.get((tp, j["mandante"], j["visitante"]))
@@ -189,6 +241,11 @@ def edicao(of: dict) -> dict:
             liga += novos
             r["fonte_jogos"] = "RSSSF e Wikipédia"
             r["obs"].append(f"{len(novos)} jogo(s) que a RSSSF não tem, pela matriz de resultados da Wikipédia (sem a data)")
+            for j in novos:   # o dia pelo jornal, quando ele dá o jogo com o placar da matriz (a ordem dos ids fica)
+                d = DATA_JORNAL.get((tp, j["mandante"], j["visitante"], j["gm"], j["gv"]))
+                if d:
+                    j["data"], j["data_ordem"] = d[0], ""
+                    j["obs"] = [o.replace(" (sem a data)", "") for o in j["obs"]] + [d[1]]
     # placares RSSSF x ogol
     if rj and og:
         outro = casar(liga, og)
@@ -371,6 +428,9 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
         if x["clube"] in REBAIXADOS.get(tp, {}):
             caiu = True
             obs_linha[x["clube"]] = REBAIXADOS[tp][x["clube"]]
+        if x["clube"] in NAO_REBAIXADOS.get(tp, {}):
+            caiu = False
+            obs_linha[x["clube"]] = NAO_REBAIXADOS[tp][x["clube"]]
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"],
                     "derrotas": x["d"], "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"],
@@ -574,7 +634,9 @@ def main() -> None:
             nomes_fonte[c]["rsssf"].add((nm, ini))
         for nome_a, clube_a, gols_a, fonte_a in ARTILHEIROS.get(tp, []):
             ar_l.append({"temporada": tp, "jogador": nome_a, "clube": clube_a, "gols": gols_a, "fonte": fonte_a})
-        if gols_ed and autores_ed >= 0.95 * gols_ed and tp not in ARTILHEIROS and tp not in parte2.WIKI:
+        # a soma dos autores (95% dos gols com autor) não dá o artilheiro: é uma fonte só (D-75, revisto em 30/12/2026;
+        # o artilheiro só pela lista de duas fontes que se conferem, explicacoes.ARTILHEIROS)
+        if False and gols_ed and autores_ed >= 0.95 * gols_ed and tp not in ARTILHEIROS and tp not in parte2.WIKI:
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:

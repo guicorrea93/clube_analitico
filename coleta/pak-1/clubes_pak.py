@@ -53,7 +53,8 @@ conferidas casando a tabela da RSSSF com os jogos e com a tabela da Wikipédia p
   as KMC)"; o órgão mudou de nome, o time é o mesmo).
 - Higher Education Commission = University Grants Commission = UGC (o artigo: "previously known as University Grants
   Commission").
-- PMC Athletico = Punjab Medical College = PMC Club Athletico Faisalabad (o artigo: o mesmo clube, renomeado).
+- PMC Athletico = Punjab Medical College = PMC Club Athletico Faisalabad (o artigo: o mesmo clube, renomeado) = Athletico
+  Faisalabad (Soccerway, 2011: os números do clube nos jogos são os da linha do PMC na tabela da RSSSF).
 - Lyallpur FC (Faisalabad; o artigo: "previously known as University Football Club").
 - Zarai Taraqiati Bank = ZTBL; Pak Afghan Clearing = PACA; Civil Aviation Authority = PCAA = CAA; Sui Southern Gas = SSGC;
   Sui Northern Gas = SNGPL; Pak Elektron = PEL; Pakistan Television = PTV; Pakistan Public Works Department = PWD;
@@ -170,7 +171,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(pel|pak elektron( limited)?)$", "Pak Elektron"),
     (r"^(pak(istan)? steel)$", "Pakistan Steel"),
     (r"^(ptv|pakistan television)$", "Pakistan Television"),
-    (r"^(pmc( athletico| club athletico faisalabad)?|punjab medical college( athletico)?)$", "PMC Athletico"),
+    (r"^(pmc( athletico| club athletico faisalabad)?|punjab medical college( athletico)?|athletico faisalabad)$", "PMC Athletico"),
     (r"^(ztbl|zarai taraqiati( bank)?( ltd)?)$", "Zarai Taraqiati Bank"),
     (r"^(paca|pak afghan clearing( agency)?)$", "Pak Afghan Clearing"),
     (r"^ashraf sugar( mills)?$", "Ashraf Sugar Mills"),

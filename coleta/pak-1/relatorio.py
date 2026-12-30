@@ -25,7 +25,7 @@ mesmo pacote. Campeão e vice: a lista. Títulos: {titulos}.
 
 - **Parte 1, a liga (edições 50 a 62), de 2004 a 2021/22:** National A Division Football League em 2004, Pakistan Premier
   League depois; pontos corridos. Tabela e jogos da RSSSF (2004 com 51 dos 240 jogos pela matriz de resultados da
-  Wikipédia; 2011 só a tabela). 2021/22 abandonada e anulada, sem campeão, com a tabela e os 71 jogos do abandono. Sem
+  Wikipédia, 2 deles com o dia pelo Dawn; 2011 com a tabela da RSSSF e os 240 jogos do Soccerway, que a fecham). 2021/22 abandonada e anulada, sem campeão, com a tabela e os 71 jogos do abandono. Sem
   liga de 2015 a 2018 e de 2019 a 2021.
 - **Parte 2, o National Football Championship (edições 1 a 49), de 1948 a 2003:** um torneio por ano em sede única, de
   seleções de província e de divisão e times de departamento. Com os jogos (as fichas dos artigos da Wikipédia, que a
@@ -49,7 +49,10 @@ da lista, não pelo título da página: `paki08.html` diz "2008/09" e é a liga 
 lida só no trecho dela, `ler_rsssf.TRECHO`); Wikipédia em inglês (os artigos das 28 temporadas, com as fichas de jogo
 do campeonato nacional e a tabela e a matriz de resultados da liga; os artigos dos clubes em
 `data/coleta/pak-1/wikipedia/clubes/`); ogol (competição "liga-paquistao", id 703: só 2018/19 e 2021/22 têm o
-calendário, e conferem os placares; as outras edições do ogol só têm o campeão, com os rótulos trocados).
+calendário, e conferem os placares; as outras edições do ogol só têm o campeão, com os rótulos trocados); Soccerway
+(`coleta/pak-1/soccerway.py`, `data/coleta/pak-1/soccerway/`: os 240 jogos de 2011, que a RSSSF não tem; fecham a tabela
+da RSSSF clube a clube, e os 25 do KRL até 29/11 batem com a página da RSSSF da série invicta do KRL); Dawn (8/9/2004: o
+dia de 2 jogos de 2004 da matriz da Wikipédia).
 
 **Clubes:** {n_cl} ({n_ban} de Bangladesh). Nome atual, sem "FC", na grafia do artigo da Wikipédia; "Pakistan" na frente dos
 times das Forças Armadas, das ferrovias e da polícia (Army, Navy, Air Force, Railways e Police já existem em outros
@@ -66,7 +69,7 @@ países); as seleções de divisão com "Division". Identidade pela regra D-29 a
 - separados: o Baloch Nushki (de 2009 em diante) e o Baloch Quetta (2004 e 2014/15).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; os jogos anulados (2018/19, o Ashraf Sugar) e o
-abandonado de 2021/22 ficam fora. Na liga, os jogos são da RSSSF; o ogol e a matriz da Wikipédia conferem; o mando é o da
+abandonado de 2021/22 ficam fora. Na liga, os jogos são da RSSSF (2011: do Soccerway); o ogol e a matriz da Wikipédia conferem; o mando é o da
 lista da RSSSF (no par com os dois jogos no mesmo mando, a matriz da Wikipédia decide quando bate com os placares e o ogol
 não confirma a lista). No campeonato nacional, a fase sai do título da seção do artigo; no mata-mata com jogo de
 desempate ("replay", 1957 a 1961/62), o confronto é do vencedor do último jogo. Correções com prova em
@@ -76,9 +79,13 @@ o vice da lista e depois a fase alcançada (D-02, D-263; entre os eliminados na 
 grupos que todos jogaram, por jogo só com grupos de tamanhos diferentes, D-247, depois o saldo e os gols pró); nas edições
 só com o campeão, os dois sem números. O dia com "?" da RSSSF ("[Jul 12?]", 2004) fica, com "data incerta (a página:
 12/07?)" (D-246). Pontos por vitória tirados
-da tabela (2 até 1994; 3 de 1999 em diante). Artilheiro: a lista final da RSSSF ou da Wikipédia
-(`explicacoes.ARTILHEIROS`: 1997-1, 2000, 2001, 2003, 2005, 2008, 2009, 2010 e 2012/13); a soma dos autores das fichas
-não serve (o mesmo jogador com o nome inteiro numa ficha e só o sobrenome em outra).
+da tabela (2 até 1994; 3 de 1999 em diante). Rebaixados: os que a tabela da RSSSF marca ("Relegated") e os de
+`importar.REBAIXADOS` (2004: os 5 que caíram com a liga reduzida a 12; 2011: os 2 abaixo da linha de corte, com a
+Wikipédia e a temporada seguinte); sem a marca, com a nota, quem foi readmitido ou teve o rebaixamento revogado
+(`importar.NAO_REBAIXADOS`: 2004 Allied Bank e Panther Club, 2006/07 Habib Bank, 2009 PMC Athletico e Baloch Nushki).
+Artilheiro: só com a lista final de duas fontes que se conferem, a RSSSF e a Wikipédia (D-75;
+`explicacoes.ARTILHEIROS`: 2000, 2003, 2005, 2007/08, 2008, 2009, 2010 e 2012/13); a soma dos autores não serve (uma
+fonte só, e o mesmo jogador com o nome inteiro numa ficha e só o sobrenome em outra).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (na liga) e contra a dos grupos (no campeonato nacional);
 a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a matriz da Wikipédia e as fichas.

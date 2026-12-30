@@ -16,7 +16,13 @@
 - VICE: o vice da lista trocado por outra fonte (nenhum).
 - ARTILHEIROS: o artilheiro da edição pela lista da fonte (a soma dos autores das fichas da Wikipédia não serve: o mesmo
   jogador aparece com o nome inteiro numa ficha e só com o sobrenome em outra): temporada -> [(jogador, clube, gols,
-  fonte)]. Só as listas finais; as do meio da temporada (2004, "early Sep"; 2007/08, "Jan 29") ficam fora.
+  fonte)]. Só com duas fontes que se conferem (D-75; revisto em 30/12/2026): a lista da RSSSF e a da Wikipédia com o
+  mesmo jogador e o mesmo número. Só as listas finais: a de 2004 da RSSSF é do começo de setembro ("early Sep": Imran
+  Hussain 20) e não bate com a final da Wikipédia (Arif Mehmood 20); a de 2007/08 da RSSSF é de 29/1/2008, depois do
+  último jogo do WAPDA (só o Afghan x KPT de 30/1 vem depois), e bate com a da Wikipédia. Ficaram fora por ter uma
+  fonte só: 1997-1 (Zahid Niaz, PIA, 7: só a RSSSF; a Wikipédia não tem o artigo), 2001 (Allah Nawaz, KRL, e Gohar
+  Zaman, Allied Bank, 6: só a Wikipédia; a RSSSF não tem a lista e os autores dela, em 31 dos 37 jogos, dão 2 ao Gohar
+  Zaman), 2006/07, 2014/15 e 2018/19 (só a Wikipédia).
 """
 from __future__ import annotations
 
@@ -27,6 +33,11 @@ CONSERTA_TEXTO: dict = {
                      "WAPDA           2-1 Army",
                      "o fim da nota do Afghan x NBP de 28/1/2008 (\"not played due to heavy snowfall; awarded 0-0\") vem na "
                      "coluna da direita da linha de baixo, a do WAPDA 2-1 Army: a nota volta para o jogo dela"),
+    ("2005", 1): ("[Oct 13]\nwAPDA                   1-2 PTCL", "[Oct 13]\nWAPDA                   1-2 PTCL",
+                  "o WAPDA 1-2 PTCL de 13/10/2005 vem com a sigla em minúscula (\"wAPDA\") e não era lido: é o segundo "
+                  "PTCL x WAPDA, que faltava (com ele a lista tem os 132 jogos e a tabela da RSSSF fecha nas linhas dos "
+                  "dois clubes); o mando é o da lista (os dois jogos do par com o WAPDA na frente; nenhuma outra fonte "
+                  "tem o jogo)"),
 }
 FORA_RSSSF: dict = {
     ("2001", "KMC", "PIA"): "jogo antes da fase de grupos (RSSSF: \"Matches scheduled before actual group stage "
@@ -60,15 +71,16 @@ SEM_DATA_RODADA: dict = {}
 VICE: dict = {}
 EXTRAS: dict = {}
 TABELA_RSSSF: dict = {
-    "2004": "a RSSSF tem 189 dos 240 jogos; os 51 que faltam vêm da matriz de resultados da Wikipédia, sem a data. A tabela "
+    "2004": "a RSSSF tem 189 dos 240 jogos; os 51 que faltam vêm da matriz de resultados da Wikipédia, sem a data (2 deles, "
+            "o Pakistan Army 6-0 Afghan Club e o Mardan FC 2-5 Naka Muhammadan, com o dia 7/9/2004 pelo Dawn). A tabela "
             "da RSSSF não fecha em quatro clubes, por 1 gol ou 1 resultado: o Pakistan Navy 2-0 KPT de 17/9 (a RSSSF dá os "
             "dois autores do Navy, Nomi Martin e Abdul Khalid; a matriz da Wikipédia dá 1-1, que fecharia a tabela: Navy "
             "14-11-5, 62-28; KPT 18-7-5, 68-34) e os gols do Naka Muhammadan x Mardan FC (a tabela dá um gol a mais ao "
             "Naka, 32-154, e um sofrido a mais ao Mardan, 20-116; a RSSSF dá 2-1 em 6/8 com os três autores, e a matriz dá "
             "3-1 nesse jogo e 2-5 no outro, que a RSSSF não tem): ficam os placares da RSSSF, com os autores; a matriz da "
             "Wikipédia também erra o Wohaib 1-0 Panther Club de 6/6 (dá 5-0, e a tabela fecha com 1-0)",
-    "2005": "a RSSSF tem 131 dos 132 jogos: falta o segundo PTCL x WAPDA (o primeiro, WAPDA 0-1 PTCL, está na lista); o "
-            "Afghan Club x Panther Club (\"bt\", \"missing goals of 1 match\") entra só com o vencedor; a tabela da "
+    "2005": "a RSSSF tem os 132 jogos (o segundo PTCL x WAPDA, de 13/10, entrou em 30/12/2026: a sigla \"wAPDA\" em "
+            "minúscula impedia a leitura; com ele a tabela da RSSSF fecha com os jogos); o Afghan Club x Panther Club (\"bt\", \"missing goals of 1 match\") entra só com o vencedor; a tabela da "
             "Wikipédia dá 24-26 de gols ao Habib Bank (a RSSSF 24-36)",
     "2007/08": "a tabela da Wikipédia dá ao Pakistan Railways 4-7-15, 22-51 (a RSSSF 5-6-15, 23-49, que fecha com os jogos)",
     "2009": "a matriz de resultados da Wikipédia difere da RSSSF em 5 placares; em três deles dá 0-3 (Baloch Nushki x "
@@ -97,14 +109,14 @@ TABELA_RSSSF: dict = {
             "(8-1) fecha com eles: ficam os jogos",
 }
 ARTILHEIROS: dict = {
-    "1997-1": [("Zahid Niaz", "PIA", 7, "RSSSF (paki97: \"Topscorer: Zahid Niaz (PIA) 7\")")],
-    "2000": [("Gohar Zaman", "Allied Bank", 7, "RSSSF (paki00: \"Topscorer: Gohar Zaman (ABL) 7 goals\")")],
-    "2001": [("Allah Nawaz", "KRL", 6, "Wikipédia (artigo da temporada: \"Top goalscorers\")"),
-             ("Gohar Zaman", "Allied Bank", 6, "Wikipédia (artigo da temporada: \"Top goalscorers\")")],
+    "2000": [("Gohar Zaman", "Allied Bank", 7, "RSSSF (paki00: \"Topscorer: Gohar Zaman (ABL) 7 goals\") e Wikipédia "
+                                               "(artigo da temporada: \"top_goal_scorer\", 7 gols)")],
     "2003": [("Imran Hussain", "Pakistan Army", 7, "RSSSF (paki03: \"Topscorers\") e Wikipédia")],
-    "2005": [("Imran Hussain", "Pakistan Army", 21, "RSSSF (paki05: \"Topscorers\")")],
-    "2008": [("Muhammad Rasool", "KRL", 22, "RSSSF (paki08: \"Topscorer\")")],
-    "2009": [("Arif Mehmood", "WAPDA", 20, "RSSSF (paki09: \"Topscorers\")")],
-    "2010": [("Arif Mehmood", "WAPDA", 21, "RSSSF (paki2010: \"Topscorers\")")],
-    "2012/13": [("Kaleemullah", "KRL", 35, "RSSSF (paki2012: \"Topscorer\")")],
+    "2005": [("Imran Hussain", "Pakistan Army", 21, "RSSSF (paki05: \"Topscorers\") e Wikipédia (\"Top scorers\")")],
+    "2007/08": [("Arif Mehmood", "WAPDA", 21, "RSSSF (paki07: \"Topscorers (Jan 29)\", depois do último jogo do WAPDA) "
+                                             "e Wikipédia (\"Top scorers\")")],
+    "2008": [("Muhammad Rasool", "KRL", 22, "RSSSF (paki08: \"Topscorer\") e Wikipédia (\"Top scorer\")")],
+    "2009": [("Arif Mehmood", "WAPDA", 20, "RSSSF (paki09: \"Topscorers\") e Wikipédia (\"Top goalscorers\")")],
+    "2010": [("Arif Mehmood", "WAPDA", 21, "RSSSF (paki2010: \"Topscorers\") e Wikipédia (\"Top goalscorers\")")],
+    "2012/13": [("Kaleemullah", "KRL", 35, "RSSSF (paki2012: \"Topscorer\") e Wikipédia (\"Top scorers\")")],
 }

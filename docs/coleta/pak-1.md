@@ -8,7 +8,7 @@ mesmo pacote. Campeão e vice: a lista. Títulos: PIA 9, Punjab 8, WAPDA 8, Kara
 
 - **Parte 1, a liga (edições 50 a 62), de 2004 a 2021/22:** National A Division Football League em 2004, Pakistan Premier
   League depois; pontos corridos. Tabela e jogos da RSSSF (2004 com 51 dos 240 jogos pela matriz de resultados da
-  Wikipédia; 2011 só a tabela). 2021/22 abandonada e anulada, sem campeão, com a tabela e os 71 jogos do abandono. Sem
+  Wikipédia, 2 deles com o dia pelo Dawn; 2011 com a tabela da RSSSF e os 240 jogos do Soccerway, que a fecham). 2021/22 abandonada e anulada, sem campeão, com a tabela e os 71 jogos do abandono. Sem
   liga de 2015 a 2018 e de 2019 a 2021.
 - **Parte 2, o National Football Championship (edições 1 a 49), de 1948 a 2003:** um torneio por ano em sede única, de
   seleções de província e de divisão e times de departamento. Com os jogos (as fichas dos artigos da Wikipédia, que a
@@ -32,7 +32,10 @@ da lista, não pelo título da página: `paki08.html` diz "2008/09" e é a liga 
 lida só no trecho dela, `ler_rsssf.TRECHO`); Wikipédia em inglês (os artigos das 28 temporadas, com as fichas de jogo
 do campeonato nacional e a tabela e a matriz de resultados da liga; os artigos dos clubes em
 `data/coleta/pak-1/wikipedia/clubes/`); ogol (competição "liga-paquistao", id 703: só 2018/19 e 2021/22 têm o
-calendário, e conferem os placares; as outras edições do ogol só têm o campeão, com os rótulos trocados).
+calendário, e conferem os placares; as outras edições do ogol só têm o campeão, com os rótulos trocados); Soccerway
+(`coleta/pak-1/soccerway.py`, `data/coleta/pak-1/soccerway/`: os 240 jogos de 2011, que a RSSSF não tem; fecham a tabela
+da RSSSF clube a clube, e os 25 do KRL até 29/11 batem com a página da RSSSF da série invicta do KRL); Dawn (8/9/2004: o
+dia de 2 jogos de 2004 da matriz da Wikipédia).
 
 **Clubes:** 73 (6 de Bangladesh). Nome atual, sem "FC", na grafia do artigo da Wikipédia; "Pakistan" na frente dos
 times das Forças Armadas, das ferrovias e da polícia (Army, Navy, Air Force, Railways e Police já existem em outros
@@ -49,7 +52,7 @@ países); as seleções de divisão com "Division". Identidade pela regra D-29 a
 - separados: o Baloch Nushki (de 2009 em diante) e o Baloch Quetta (2004 e 2014/15).
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; os jogos anulados (2018/19, o Ashraf Sugar) e o
-abandonado de 2021/22 ficam fora. Na liga, os jogos são da RSSSF; o ogol e a matriz da Wikipédia conferem; o mando é o da
+abandonado de 2021/22 ficam fora. Na liga, os jogos são da RSSSF (2011: do Soccerway); o ogol e a matriz da Wikipédia conferem; o mando é o da
 lista da RSSSF (no par com os dois jogos no mesmo mando, a matriz da Wikipédia decide quando bate com os placares e o ogol
 não confirma a lista). No campeonato nacional, a fase sai do título da seção do artigo; no mata-mata com jogo de
 desempate ("replay", 1957 a 1961/62), o confronto é do vencedor do último jogo. Correções com prova em
@@ -59,16 +62,20 @@ o vice da lista e depois a fase alcançada (D-02, D-263; entre os eliminados na 
 grupos que todos jogaram, por jogo só com grupos de tamanhos diferentes, D-247, depois o saldo e os gols pró); nas edições
 só com o campeão, os dois sem números. O dia com "?" da RSSSF ("[Jul 12?]", 2004) fica, com "data incerta (a página:
 12/07?)" (D-246). Pontos por vitória tirados
-da tabela (2 até 1994; 3 de 1999 em diante). Artilheiro: a lista final da RSSSF ou da Wikipédia
-(`explicacoes.ARTILHEIROS`: 1997-1, 2000, 2001, 2003, 2005, 2008, 2009, 2010 e 2012/13); a soma dos autores das fichas
-não serve (o mesmo jogador com o nome inteiro numa ficha e só o sobrenome em outra).
+da tabela (2 até 1994; 3 de 1999 em diante). Rebaixados: os que a tabela da RSSSF marca ("Relegated") e os de
+`importar.REBAIXADOS` (2004: os 5 que caíram com a liga reduzida a 12; 2011: os 2 abaixo da linha de corte, com a
+Wikipédia e a temporada seguinte); sem a marca, com a nota, quem foi readmitido ou teve o rebaixamento revogado
+(`importar.NAO_REBAIXADOS`: 2004 Allied Bank e Panther Club, 2006/07 Habib Bank, 2009 PMC Athletico e Baloch Nushki).
+Artilheiro: só com a lista final de duas fontes que se conferem, a RSSSF e a Wikipédia (D-75;
+`explicacoes.ARTILHEIROS`: 2000, 2003, 2005, 2007/08, 2008, 2009, 2010 e 2012/13); a soma dos autores não serve (uma
+fonte só, e o mesmo jogador com o nome inteiro numa ficha e só o sobrenome em outra).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (na liga) e contra a dos grupos (no campeonato nacional);
 a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a matriz da Wikipédia e as fichas.
 
-**Edições sem jogos:** 31 (1948, 1950, 1952, 1953, 1954, 1955, 1956, 1958, 1959, 1962, 1963, 1964/65, 1966, 1968, 1969, 1969/70, 1971, 1972, 1973, 1976, 1978, 1979, 1980, 1986, 1987, 1989-1, 1989-2, 1990, 1992/93, 1993/94, 2011).
+**Edições sem jogos:** 30 (1948, 1950, 1952, 1953, 1954, 1955, 1956, 1958, 1959, 1962, 1963, 1964/65, 1966, 1968, 1969, 1969/70, 1971, 1972, 1973, 1976, 1978, 1979, 1980, 1986, 1987, 1989-1, 1989-2, 1990, 1992/93, 1993/94).
 
-**Resumo:** 2410 jogos, 2489 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 2651 jogos, 2492 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -122,13 +129,13 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 | 2001 | 23 | 37 | 106 | 106 | Wikipédia | WAPDA | KRL |
 | 2003 | 25 | 42 | 105 | 105 | Wikipédia | WAPDA | Pakistan Army |
 | 2004 | 16 | 240 | 869 | 351 | RSSSF e Wikipédia | WAPDA | Pakistan Army |
-| 2005 | 12 | 131 | 343 | 274 | RSSSF | Pakistan Army | WAPDA |
+| 2005 | 12 | 132 | 346 | 277 | RSSSF | Pakistan Army | WAPDA |
 | 2006/07 | 11 | 110 | 244 | 160 | RSSSF | Pakistan Army | WAPDA |
 | 2007/08 | 14 | 182 | 448 | 404 | RSSSF | WAPDA | Pakistan Army |
 | 2008 | 14 | 182 | 487 | 421 | RSSSF | WAPDA | Pakistan Army |
 | 2009 | 14 | 182 | 454 | 378 | RSSSF | KRL | Pakistan Army |
 | 2010 | 16 | 240 | 615 | 0 | RSSSF | WAPDA | KRL |
-| 2011 | 16 | 0 | 0 | 0 | nenhuma | KRL | Afghan Chaman |
+| 2011 | 16 | 240 | 564 | 0 | Soccerway | KRL | Afghan Chaman |
 | 2012/13 | 16 | 240 | 550 | 0 | RSSSF | KRL | K-Electric |
 | 2013/14 | 16 | 240 | 564 | 0 | RSSSF | KRL | K-Electric |
 | 2014/15 | 12 | 132 | 308 | 0 | RSSSF | K-Electric | Pakistan Army |
@@ -444,7 +451,6 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - 44ª edição, em Sahiwal, de 30/3 a 13/4 (lista de campeões da RSSSF).
 - 24 clubes em 8 grupos de 3 e o mata-mata, em Sahiwal; da fase de grupos a RSSSF só tem um resultado ("Known data of league stage: 24 matches, 3 drawn, 92 goals scored").
 - classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela).
-- Artilheiro: Zahid Niaz (PIA), 7.
 
 ### 1997-2
 
@@ -489,7 +495,6 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - fase de grupos, grupo c: a ordem do grupo é a da RSSSF (Punjab, National Bank of Pakistan, Pakistan Navy); a tabela da Wikipédia dá Pakistan Navy, National Bank of Pakistan, Punjab.
 - classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as tabelas dos grupos (sem o mata-mata).
 - RSSSF: 37 iguais, 0 diferentes.
-- Artilheiro: Allah Nawaz (KRL), 6; Gohar Zaman (Allied Bank), 6.
 
 ### 2003
 
@@ -506,7 +511,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - Formato: pontos corridos, 16 clubes, turno e returno.
 - Jogos: RSSSF e Wikipédia.
 - a primeira liga nacional (National A Division Football League), com 16 clubes em turno e returno; o Allied Bank dissolveu o time em junho e voltou depois (RSSSF: "[*1] ABL disbanded their team in June ...; they meanwhile restored their team and returned playing"); o Naka Muhammadan desistiu antes do jogo de 14/7 e voltou depois.
-- a RSSSF tem 189 dos 240 jogos; os 51 que faltam vêm da matriz de resultados da Wikipédia, sem a data. A tabela da RSSSF não fecha em quatro clubes, por 1 gol ou 1 resultado: o Pakistan Navy 2-0 KPT de 17/9 (a RSSSF dá os dois autores do Navy, Nomi Martin e Abdul Khalid; a matriz da Wikipédia dá 1-1, que fecharia a tabela: Navy 14-11-5, 62-28; KPT 18-7-5, 68-34) e os gols do Naka Muhammadan x Mardan FC (a tabela dá um gol a mais ao Naka, 32-154, e um sofrido a mais ao Mardan, 20-116; a RSSSF dá 2-1 em 6/8 com os três autores, e a matriz dá 3-1 nesse jogo e 2-5 no outro, que a RSSSF não tem): ficam os placares da RSSSF, com os autores; a matriz da Wikipédia também erra o Wohaib 1-0 Panther Club de 6/6 (dá 5-0, e a tabela fecha com 1-0).
+- a RSSSF tem 189 dos 240 jogos; os 51 que faltam vêm da matriz de resultados da Wikipédia, sem a data (2 deles, o Pakistan Army 6-0 Afghan Club e o Mardan FC 2-5 Naka Muhammadan, com o dia 7/9/2004 pelo Dawn). A tabela da RSSSF não fecha em quatro clubes, por 1 gol ou 1 resultado: o Pakistan Navy 2-0 KPT de 17/9 (a RSSSF dá os dois autores do Navy, Nomi Martin e Abdul Khalid; a matriz da Wikipédia dá 1-1, que fecharia a tabela: Navy 14-11-5, 62-28; KPT 18-7-5, 68-34) e os gols do Naka Muhammadan x Mardan FC (a tabela dá um gol a mais ao Naka, 32-154, e um sofrido a mais ao Mardan, 20-116; a RSSSF dá 2-1 em 6/8 com os três autores, e a matriz dá 3-1 nesse jogo e 2-5 no outro, que a RSSSF não tem): ficam os placares da RSSSF, com os autores; a matriz da Wikipédia também erra o Wohaib 1-0 Panther Club de 6/6 (dá 5-0, e a tabela fecha com 1-0).
 - KRL x Pakistan Army (2004-06-08): a lista da RSSSF dá KRL 0-1 Army em 8/6, sem autores; a matriz de resultados da Wikipédia dá 1-0 para o KRL, e com 1-0 a tabela da própria RSSSF fecha nas linhas dos dois clubes (KRL 23-4-3, 98-24; Army 23-5-2, 98-16; com 0-1 seriam 22-4-4 e 24-5-1).
 - PTCL x Young Eleven (2004-08-12): a lista da RSSSF dá PTCL 4-1 Young XI DIK em 12/8, sem autores; a matriz da Wikipédia dá 4-2, e com 4-2 a tabela da RSSSF fecha nas linhas dos dois clubes (PTCL 63-29, Young XI 38-90; com 4-1 seriam 63-28 e 37-90).
 - Wohaib x Pakistan Navy (2004-09-26): mando trocado (a matriz de resultados da Wikipédia dá Wohaib 0-2 Pakistan Navy; na lista da RSSSF os dois jogos têm o Pakistan Navy na frente).
@@ -525,10 +530,10 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 
 ### 2005
 
-- Formato: pontos corridos, 12 clubes, turno e returno (jogos incompletos).
+- Formato: pontos corridos, 12 clubes, turno e returno.
 - Jogos: RSSSF.
-- a RSSSF tem 131 dos 132 jogos: falta o segundo PTCL x WAPDA (o primeiro, WAPDA 0-1 PTCL, está na lista); o Afghan Club x Panther Club ("bt", "missing goals of 1 match") entra só com o vencedor; a tabela da Wikipédia dá 24-26 de gols ao Habib Bank (a RSSSF 24-36).
-- 131 dos 132 jogos na RSSSF.
+- a RSSSF tem os 132 jogos (o segundo PTCL x WAPDA, de 13/10, entrou em 30/12/2026: a sigla "wAPDA" em minúscula impedia a leitura; com ele a tabela da RSSSF fecha com os jogos); o Afghan Club x Panther Club ("bt", "missing goals of 1 match") entra só com o vencedor; a tabela da Wikipédia dá 24-26 de gols ao Habib Bank (a RSSSF 24-36).
+- correção na página da RSSSF: o WAPDA 1-2 PTCL de 13/10/2005 vem com a sigla em minúscula ("wAPDA") e não era lido: é o segundo PTCL x WAPDA, que faltava (com ele a lista tem os 132 jogos e a tabela da RSSSF fecha nas linhas dos dois clubes); o mando é o da lista (os dois jogos do par com o WAPDA na frente; nenhuma outra fonte tem o jogo).
 - tabela da Wikipédia: 11 iguais, 1 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Habib Bank: 22 7-5-10 24-36 x 22 7-5-10 24-26.
 - Artilheiro: Imran Hussain (Pakistan Army), 21.
@@ -547,6 +552,7 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - correção na página da RSSSF: o fim da nota do Afghan x NBP de 28/1/2008 ("not played due to heavy snowfall; awarded 0-0") vem na coluna da direita da linha de baixo, a do WAPDA 2-1 Army: a nota volta para o jogo dela.
 - tabela da Wikipédia: 13 iguais, 1 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Pakistan Railways: 26 5-6-15 23-49 x 26 4-7-15 22-51.
+- Artilheiro: Arif Mehmood (WAPDA), 21.
 
 ### 2008
 
@@ -577,9 +583,9 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 
 ### 2011
 
-- Formato: pontos corridos, 16 clubes, turno e returno (sem jogos: só a tabela final).
-- Jogos: nenhuma.
-- a RSSSF só tem a tabela final, sem os jogos.
+- Formato: pontos corridos, 16 clubes, turno e returno.
+- Jogos: Soccerway.
+- a RSSSF só tem a tabela final; os 240 jogos são do Soccerway (pendência de fonte, 30/12/2026), com a data, e fecham a tabela da RSSSF clube a clube; os 25 jogos do KRL de 6/7 a 29/11 batem no dia, no mando e no placar com a página da RSSSF da série invicta do KRL ("KRL's series of 32 matches unbeaten in the Pakistani League", miscellaneous/unb-krl-32.html).
 - a RSSSF só tem a tabela; a da Wikipédia difere em 6 clubes por 1 ou 2 gols (KRL 56-10 x 54-9, WAPDA 41-25 x 40-23...); fica a da RSSSF.
 - tabela da Wikipédia: 10 iguais, 6 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, KRL: 30 24-5-1 54-9 x 30 24-5-1 56-10; tabela RSSSF x Wikipédia, WAPDA: 30 15-7-8 40-23 x 30 15-7-8 41-25; tabela RSSSF x Wikipédia, PIA: 30 14-7-9 49-33 x 30 14-7-9 50-33; tabela RSSSF x Wikipédia, Habib Bank: 30 10-10-10 34-31 x 30 10-10-10 34-29; tabela RSSSF x Wikipédia, Karachi Port Trust: 30 9-5-16 40-58 x 30 9-5-16 38-58; tabela RSSSF x Wikipédia, Pakistan Police: 30 7-3-20 28-62 x 30 7-3-20 28-63.
@@ -618,7 +624,6 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - a liga foi organizada pela PFF de Faisal Saleh Hayat, numa época de duas federações rivais; a RSSSF e a Wikipédia dão o título ao KRL (51 pontos, saldo +28; o PAF também fez 51, com +27), e a FIFA e a AFC teriam deixado de reconhecê-la; fica oficial (decisão do Guilherme de 23/12/2026).
 - o Ashraf Sugar Mills desistiu depois de 10 jogos e todos os resultados dele foram anulados (RSSSF: "withdrew; all results annulled"): fica fora da tabela e dos jogos; o PIA desistiu antes do começo (os jogos dele, "n/p", não entram); título no saldo de gols (KRL 51 pontos e +28, PAF 51 e +27).
 - a matriz de resultados da Wikipédia difere da RSSSF em 6 placares: em três pares (KRL x Navy, NBP x Afghan e Army x Baloch Nushki, em 16/11/2018 e em 1 e 2/1/2019) a RSSSF e o ogol dão os dois jogos com o mesmo mandante, e a matriz põe um deles no outro mando; nos outros três a matriz erra (a tabela da RSSSF e o ogol fecham com a RSSSF).
-- jogos pela RSSSF; o ogol confere os placares.
 - ogol: 182 iguais, 0 diferentes.
 - Wikipédia: 176 iguais, 6 diferentes.
 - tabela da Wikipédia: 14 iguais, 0 diferentes.
@@ -629,7 +634,6 @@ a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra o ogol, a 
 - Formato: pontos corridos, 12 clubes (abandonada).
 - Jogos: RSSSF.
 - o KESC (K-Electric), o NBP e o Afghan FC desistiram antes do começo; a liga parou em novembro de 2021 e foi anulada; o Pakistan Army x Pakistan Navy de 30/8 (o "abd" da RSSSF) foi abandonado com 1 a 1 por falta de luz e não entra (a tabela do abandono não o conta).
-- jogos pela RSSSF; o ogol confere os placares.
 - sem campeão: a liga foi abandonada em novembro de 2021 e anulada (RSSSF: "abandoned"; "league apparently abandoned"); a classificação é a tabela no momento do abandono.
 - ogol: 71 iguais, 0 diferentes.
 - tabela da Wikipédia: 12 iguais, 0 diferentes.
