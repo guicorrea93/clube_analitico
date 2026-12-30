@@ -432,6 +432,26 @@ def formato(tp: str, r: dict) -> str:
     return s
 
 
+def d246(r: dict) -> None:
+    """D-246 (regra comum, 30/12/2026): o dia marcado com "?" na página ("[Jul 12?]", 2004) fica, com "data incerta (a
+    página: 12/07?)"; sem data se o clube jogaria duas vezes no mesmo dia (o dia fica por dentro, em data_ordem: a ordem
+    dos jogos e os ids não mudam). Nenhuma outra fonte dá o dia desses jogos (a Wikipédia de 2004 só tem a matriz)."""
+    dia = Counter((c, j["data"]) for j in r["jogos"] if j["data"] for c in (j["mandante"], j["visitante"]))
+    n = 0
+    for j in r["jogos"]:
+        d = j.pop("incerto", None)
+        if not d or j["data"] != d:
+            continue
+        n += 1
+        if any(dia[(c, d)] > 1 for c in (j["mandante"], j["visitante"])):
+            j["data_ordem"], j["data"] = d, None
+            j["obs"].append(f"sem data: o dia incerto da página ({d[8:]}/{d[5:7]}?) daria dois jogos no mesmo dia")
+        else:
+            j["obs"].append(f"data incerta (a página: {d[8:]}/{d[5:7]}?)")
+    if n:
+        r["obs"].append(f"{n} jogo(s) com o dia marcado como incerto na RSSSF (\"?\"): fica o dia, com a nota (D-246)")
+
+
 def escrever(nome: str, campos: list[str], linhas: list[dict]) -> None:
     with (PACOTE / f"{nome}.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=campos, extrasaction="ignore", lineterminator="\n")
@@ -497,6 +517,7 @@ def main() -> None:
         usados |= {c for c in (of["campeao"], of["vice"]) if c}
         for n_lista, c in zip(of.get("nomes", ()), (of["campeao"], of["vice"])):
             nomes_fonte[c]["rsssf"].add((n_lista, ini))
+        d246(r)
         ed_l.append({"temporada": tp, "ano_inicio": ini, "ano_fim": fim, "nome_oficial": nome_oficial(tp),
                      "num_clubes": r["n"] or "", "pontos_vitoria": r["pv"] or "", "formato": r["formato"],
                      "campeao": of["campeao"] or "", "vice": of["vice"] or "", "co_campeao": "",
@@ -509,7 +530,8 @@ def main() -> None:
                          "jogo de desempate (replay) no empate" if tp in parte2.REPLAY else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase.get(j["fase"], 99), j["grupo"], j["data"] or "",
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase.get(j["fase"], 99), j["grupo"],
+                                                   (j["data_ordem"] if "data_ordem" in j else j["data"]) or "",
                                                    j.get("rodada") or 0, j.get("_ordem", 0)))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"

@@ -13,9 +13,12 @@ Duas fontes de estrutura:
   Wikipédia não tem e entra com os jogos que faltam na Wikipédia (JOGOS_SO_RSSSF).
 - FASES: a página da RSSSF só (1975-2, 1994, 1997-1 e 1997-2), com a fase pelo título da seção.
 
-Classificação: o campeão e o vice da lista (a final), depois as fases da última para a primeira: no mata-mata, os
-eliminados (o vencedor do confronto é o do último jogo do par: o jogo de desempate vale); nos grupos, pela posição no
-grupo e pelos pontos. Os números somam as tabelas dos grupos (sem o mata-mata).
+Classificação: o campeão e o vice da lista (a final), depois as fases da última para a primeira (D-02, D-263): no
+mata-mata, os eliminados (o vencedor do confronto é o do último jogo do par: o jogo de desempate vale); nos grupos, os
+que não passaram. Entre os eliminados na mesma fase, pelos pontos da última fase de grupos que todos jogaram (D-268), por
+jogo só quando vêm de grupos de tamanhos diferentes (D-247), depois o saldo e os gols pró (num grupo só, a ordem da
+tabela); sem fase de grupos antes (as rodadas eliminatórias de 1957 a 1961/62), a ordem dos jogos. A posição no grupo
+antes dos pontos (a opção C da D-247) foi recusada. Os números somam as tabelas dos grupos (sem o mata-mata).
 
 Uso: chamado pelo importar.py (edicao(of, I), com I o módulo do importar).
 """
@@ -24,6 +27,7 @@ from __future__ import annotations
 import re
 import sys
 from collections import defaultdict
+from functools import cmp_to_key
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
@@ -387,20 +391,45 @@ def _vencedor(js: list[dict], I) -> tuple[str, str] | None:
     return v, ult["visitante"] if v == ult["mandante"] else ult["mandante"]
 
 
+def _ordem_eliminados(clubes: list[str], fases_liga: list[dict]) -> list[str]:
+    """Os eliminados na mesma fase (D-02, D-263), pela última fase de grupos que todos eles jogaram (D-268): num grupo só,
+    a ordem da tabela; entre grupos, os pontos (por jogo, com o saldo e os gols pró por jogo, só quando os grupos têm
+    tamanhos diferentes, D-247), depois o saldo e os gols pró (no mesmo grupo e com os mesmos pontos, a ordem da tabela).
+    Sem essa fase, a ordem que veio (a dos jogos)."""
+    for f in reversed(fases_liga):
+        linha = {x["clube"]: (g, x, len(t)) for g, t in f["tabs"].items() for x in t}
+        if clubes and all(c in linha for c in clubes):
+            break
+    else:
+        return list(clubes)
+    grupos = {linha[c][0] for c in clubes}
+    por_jogo = len({linha[c][2] for c in clubes}) > 1
+
+    def val(c, k):
+        x = linha[c][1]
+        v = (x["pontos"] or 0) if k == "p" else ((x["gp"] or 0) - (x["gc"] or 0)) if k == "s" else (x["gp"] or 0)
+        return v / (x["jogos"] or 1) if por_jogo else v
+
+    def cmp(a, b):
+        if len(grupos) > 1 and val(a, "p") != val(b, "p"):
+            return -1 if val(a, "p") > val(b, "p") else 1
+        if len(grupos) > 1 and linha[a][0] != linha[b][0]:
+            for k in ("s", "g"):
+                if val(a, k) != val(b, k):
+                    return -1 if val(a, k) > val(b, k) else 1
+        return (linha[a][1]["pos"] or 99) - (linha[b][1]["pos"] or 99)
+
+    return sorted(clubes, key=cmp_to_key(cmp))
+
+
 def classificacao(tp: str, of: dict, fs: list[dict], r: dict, I) -> tuple[list, list]:
     camp, vice = of["campeao"], of["vice"]
     ordem, notas, eliminados = [], {}, {}
-    pontos_grupo: dict[str, tuple[int, int, int]] = {}   # clube -> (pontos, saldo, gols pró) somados nos grupos
-    for f in fs:
-        for t in f["tabs"].values():
-            for x in t:
-                p, s_, g_ = pontos_grupo.get(x["clube"], (0, 0, 0))
-                pontos_grupo[x["clube"]] = (p + (x["pontos"] or 0), s_ + (x["gp"] or 0) - (x["gc"] or 0), g_ + (x["gp"] or 0))
-    for f in reversed(fs):
+    for k_f in range(len(fs) - 1, -1, -1):
+        f = fs[k_f]
         if f["tabs"]:
-            linhas = [(g, x) for g, t in f["tabs"].items() for x in t if x["clube"] not in ordem]
-            linhas.sort(key=lambda gx: (gx[1]["pos"] or 99, -(gx[1]["pontos"] or 0), -((gx[1]["gp"] or 0) - (gx[1]["gc"] or 0)),
-                                        -(gx[1]["gp"] or 0)))
+            lin = {x["clube"]: (g, x) for g, t in f["tabs"].items() for x in t if x["clube"] not in ordem}
+            linhas = [lin[c] for c in _ordem_eliminados(list(lin), [f])]
             for g, x in linhas:
                 ordem.append(x["clube"])
                 notas[x["clube"]] = f"{f['fase'].lower()}" + (f", {g.lower()}, {x['pos']}º" if g else f", {x['pos']}º")
@@ -423,11 +452,12 @@ def classificacao(tp: str, of: dict, fs: list[dict], r: dict, I) -> tuple[list, 
                 ordem.append(res[1])
                 notas[res[1]] = f"eliminado: {f['fase'].lower()}"
                 eliminados.setdefault(f["fase"], []).append(res[1])
-        # os eliminados na mesma rodada, pelos pontos, pelo saldo e pelos gols nos grupos (quando há grupos)
+        # os eliminados na mesma rodada, pela última fase de grupos que todos jogaram (D-268; antes, a soma dos grupos)
         mesmos = eliminados.get(f["fase"], [])
-        if len(mesmos) > 1 and any(c in pontos_grupo for c in mesmos):
+        if len(mesmos) > 1:
             k0 = ordem.index(mesmos[0])
-            ordem[k0:k0 + len(mesmos)] = sorted(mesmos, key=lambda c: pontos_grupo.get(c, (0, 0, 0)), reverse=True)
+            assert ordem[k0:k0 + len(mesmos)] == mesmos, (tp, f["fase"])
+            ordem[k0:k0 + len(mesmos)] = _ordem_eliminados(mesmos, [x for x in fs[:k_f] if x["tabs"]])
     # quem jogou e não foi posto (o confronto sem vencedor conhecido)
     for f in fs:
         for j in f["jogos"]:
@@ -468,7 +498,9 @@ def classificacao(tp: str, of: dict, fs: list[dict], r: dict, I) -> tuple[list, 
                     "fonte": ("Wikipédia" if tp in WIKI else "RSSSF") + " (o campeão e o vice da lista; depois a fase "
                              "alcançada)", "observacao": notas.get(c, "")})
     r["obs"].append("classificação: o campeão e o vice da lista; depois as fases, da última para a primeira (no mata-mata, "
-                    "os eliminados; nos grupos, pela posição e pelos pontos)" +
+                    "os eliminados; nos grupos, os que não passaram); entre os eliminados na mesma fase, pelos pontos da "
+                    "última fase de grupos que todos jogaram (por jogo só entre grupos de tamanhos diferentes), depois o "
+                    "saldo e os gols pró (num grupo só, a ordem da tabela)" +
                     ("; os números somam as tabelas dos grupos (sem o mata-mata)" if pub else ""))
     return clf, pub
 

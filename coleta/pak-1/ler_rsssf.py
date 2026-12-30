@@ -82,6 +82,9 @@ TRECHO: dict[str, tuple[str, str, str]] = {
 }
 ARQUIVO: dict[str, str] = {tp: x[0] for tp, x in TRECHO.items()}
 ARQUIVO["1948"] = "paki48.html"
+# o dia marcado como incerto ("[Jul 12?]", 2004): D-246, o dia fica, com a nota "data incerta" (datas_rsssf.mes_dia
+# lê o dia sem avisar)
+INCERTO = re.compile(r"\[[A-Za-z]{3,9}\.?\s+\d{1,2}\s*\?")
 # o intervalo dos dias da rodada no lugar da data ("[Jul 30-Aug 1]")
 FAIXA = re.compile(r"\[([A-Za-z]{3,9}\.?\s+\d{1,2}\s*(?:,\s*\d{1,2}|-\s*(?:[A-Za-z]{3,9}\.?\s+)?\d{1,2})+)\]")
 
@@ -208,6 +211,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
     tabelas, jogos = [], []
     secao, data, bloco = "", None, ""
     intervalo = ""
+    incerto = False   # o dia do cabeçalho marcado com "?" ("[Jul 12?]", D-246)
     virou = False   # a página já passou por uma data de janeiro a junho
     i = 0
 
@@ -301,15 +305,18 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                 campo, gm, gv = (gm, gv), int(dado.group(1)), int(dado.group(2))
             jogos.append({"secao": secao, "bloco": bloco, "data": d, "mandante": j.group(1).strip(),
                           "visitante": j.group(4).strip(), "obs": obs, "linha": s, "autores": "" if awd else aut,
-                          "gm": gm, "gv": gv, "awd": awd, "campo": campo, "intervalo": "" if proprio else intervalo})
+                          "gm": gm, "gv": gv, "awd": awd, "campo": campo, "intervalo": "" if proprio else intervalo,
+                          "incerto": bool(INCERTO.search(j.group(5))) if proprio else incerto})
             continue
         if SEM_DATA.match(s):
-            data, intervalo = None, ""
+            data, intervalo, incerto = None, "", False
             continue
         if s.startswith("NB"):   # a nota fecha a data de cima ("NB: ZTBL withdrew and had all 13 remaining matches
-            data, intervalo = None, ""   # awarded 0-3 against them:", 2013/14: os jogos dados não têm data)
+            data, intervalo, incerto = None, "", False   # awarded 0-3 against them:", 2013/14: os jogos dados não têm data)
             continue
         d = ler_data(s)
+        if d:
+            incerto = bool(INCERTO.search(s))
         if d and s.startswith("["):
             data = d
             faixa = FAIXA.search(s)
@@ -335,7 +342,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
             secao = s
             if re.match(r"(?i)^(round|week|matchday|semi|quarter|final\b|first leg|second leg|playoff|1/8|"
                         r"third place|fourth place|fifth place|championship|group|pool)", s):
-                data, intervalo = None, ""
+                data, intervalo, incerto = None, "", False
             if not re.match(r"(?i)^(round|week|first legs?|second legs?|final table|tables?|halfway|table at|table:)", s):
                 bloco = s
     return {"tabelas": tabelas, "jogos": jogos}

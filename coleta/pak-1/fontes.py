@@ -58,6 +58,22 @@ def _novo(m, v, gm, gv, data, fonte, fonte_id, **extra) -> dict:
     return j
 
 
+_M = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?"
+_INTERVALO = re.compile(rf"^{_M}\s+(\d{{1,2}})\s*(?:,|-)\s*(?:{_M}\s+)?(\d{{1,2}})$", re.I)
+_MESES = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
+
+
+def entre(intervalo: str) -> str:
+    """D-228 (regra comum, 30/12/2026): o jogo da rodada de vários dias ("[Jul 30-Aug 1]") fica sem data, com "data entre
+    30/07 e 01/08 (a página dá só o intervalo)"."""
+    m = _INTERVALO.match(intervalo.strip())
+    assert m, intervalo
+    m1, d1 = _MESES[m.group(1).lower()], int(m.group(2))
+    m2, d2 = _MESES[(m.group(3) or m.group(1)).lower()], int(m.group(4))
+    dias = f"{d1} e {d2}/{m2:02d}" if m1 == m2 else f"{d1:02d}/{m1:02d} e {d2:02d}/{m2:02d}"
+    return f"data entre {dias} (a página dá só o intervalo)"
+
+
 def rsssf_jogos(tp: str, p: dict | None = None) -> list[dict]:
     """Os jogos do trecho (ou da página já lida p, um trecho de fase: parte2.py)."""
     p = p or ler_rsssf.pagina(tp)
@@ -91,7 +107,9 @@ def rsssf_jogos(tp: str, p: dict | None = None) -> list[dict]:
                            pm=int(pen.group(1)) if pen else None, pv=int(pen.group(2)) if pen else None,
                            prorrogacao=bool(re.search(r"(?i)\baet\b|\basdet\b", j["obs"]))))
         if j.get("intervalo") and not j["data"]:
-            saida[-1]["obs"].append(f"sem a data do jogo: a RSSSF dá só os dias da rodada ([{j['intervalo']}])")
+            saida[-1]["obs"].append(entre(j["intervalo"]))
+        if j.get("incerto") and j["data"]:
+            saida[-1]["incerto"] = j["data"]
     for j in saida:
         motivo = SEM_DATA_RODADA.get(tp, {}).get(j["rodada"])
         if motivo and j["data"]:

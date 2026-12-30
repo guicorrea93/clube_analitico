@@ -34,9 +34,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1960,3,Punjab,3,2,0,1,10,8,4,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: semifinais
 1960,4,Pakistan Railways,3,2,0,1,4,7,4,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: semifinais
 1960,5,NWFP,3,1,0,2,3,11,2,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo 1, 3º"
-1960,6,Pakistan Army,3,0,1,2,3,5,1,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo 2, 3º"
-1960,7,Balochistan,3,0,2,1,5,6,2,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo 1, 4º"
-1960,8,Karachi B,3,1,0,2,4,6,2,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo 2, 4º"
+1960,6,Balochistan,3,0,2,1,5,6,2,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo 1, 4º"
+1960,7,Karachi B,3,1,0,2,4,6,2,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo 2, 4º"
+1960,8,Pakistan Army,3,0,1,2,3,5,1,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo 2, 3º"
 1960,9,Hyderabad Division,,,,,,,,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: fase eliminatória
 1960,10,Pakistan Air Force,,,,,,,,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: fase eliminatória
 1960,11,Bahawalpur Division,,,,,,,,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: fase eliminatória
@@ -232,8 +232,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2000,24,Punjab B,2,0,0,2,2,12,0,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo e, 3º"
 2001,1,WAPDA,2,1,1,0,7,1,4,,campeao,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),campeão
 2001,2,KRL,2,2,0,0,6,1,6,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),vice
-2001,3,Pakistan Police,2,1,0,1,6,3,3,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: semifinais
-2001,4,Pakistan Army,1,1,0,0,2,0,3,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: semifinais
+2001,3,Pakistan Army,1,1,0,0,2,0,3,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: semifinais
+2001,4,Pakistan Police,2,1,0,1,6,3,3,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: semifinais
 2001,5,PIA,2,2,0,0,6,1,6,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: quartas de final
 2001,6,PTCL,2,1,1,0,3,0,4,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: quartas de final
 2001,7,Allied Bank,2,1,0,1,4,3,3,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: quartas de final
@@ -257,9 +257,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003,2,Pakistan Army,3,3,0,0,12,1,9,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),vice
 2003,3,KRL,2,1,1,0,6,2,4,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: semifinais
 2003,4,Habib Bank,2,1,1,0,4,0,4,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: semifinais
-2003,5,FATA,3,2,0,1,7,2,6,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: quartas de final
-2003,6,PTCL,2,2,0,0,4,0,6,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: quartas de final
-2003,7,Pakistan Navy,2,1,1,0,6,0,4,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: quartas de final
+2003,5,PTCL,2,2,0,0,4,0,6,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: quartas de final
+2003,6,Pakistan Navy,2,1,1,0,6,0,4,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: quartas de final
+2003,7,FATA,3,2,0,1,7,2,6,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: quartas de final
 2003,8,Sindh,2,1,1,0,4,1,4,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: quartas de final
 2003,9,Allied Bank,2,1,1,0,6,0,4,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: oitavas de final
 2003,10,PIA,2,1,1,0,3,2,4,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),eliminado: oitavas de final
@@ -272,12 +272,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003,17,National Bank of Pakistan,2,0,1,1,3,4,1,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo g, 3º"
 2003,18,Punjab B,2,0,1,1,0,4,1,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo b, 3º"
 2003,19,Karachi Metropolitan Corporation,3,0,1,2,0,6,1,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo e, 3º"
-2003,20,Sui Southern Gas,2,0,0,2,2,4,0,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo a, 3º"
-2003,21,Balochistan,2,0,0,2,1,4,0,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo c, 3º"
-2003,22,NWFP B,2,0,0,2,0,6,0,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo f, 3º"
-2003,23,Higher Education Commission,2,0,0,2,1,8,0,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo h, 3º"
-2003,24,Sindh B,2,0,0,2,0,12,0,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo d, 3º"
-2003,25,Punjab,3,0,1,2,0,10,1,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo e, 4º"
+2003,20,Punjab,3,0,1,2,0,10,1,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo e, 4º"
+2003,21,Sui Southern Gas,2,0,0,2,2,4,0,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo a, 3º"
+2003,22,Balochistan,2,0,0,2,1,4,0,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo c, 3º"
+2003,23,NWFP B,2,0,0,2,0,6,0,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo f, 3º"
+2003,24,Higher Education Commission,2,0,0,2,1,8,0,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo h, 3º"
+2003,25,Sindh B,2,0,0,2,0,12,0,,,Wikipédia (o campeão e o vice da lista; depois a fase alcançada),"fase de grupos, grupo d, 3º"
 2004,1,WAPDA,30,23,5,2,98,12,74,,campeao,RSSSF (com o campeão da lista em cima),
 2004,2,Pakistan Army,30,23,5,2,98,16,74,,,RSSSF (com o campeão da lista em cima),
 2004,3,KRL,30,23,4,3,98,24,73,,,RSSSF (com o campeão da lista em cima),

@@ -72,7 +72,10 @@ não confirma a lista). No campeonato nacional, a fase sai do título da seção
 desempate ("replay", 1957 a 1961/62), o confronto é do vencedor do último jogo. Correções com prova em
 `coleta/pak-1/explicacoes.py` (`CONSERTA_TEXTO`, `CORRIGE_RSSSF`, `WIKI_CORRIGE`, `WIKI_FORA`, `FORA_RSSSF`,
 `TABELA_RSSSF`). Classificação: na liga, a tabela final da RSSSF com o campeão em cima; no campeonato nacional, o campeão e
-o vice da lista e depois a fase alcançada; nas edições só com o campeão, os dois sem números. Pontos por vitória tirados
+o vice da lista e depois a fase alcançada (D-02, D-263; entre os eliminados na mesma fase, os pontos da última fase de
+grupos que todos jogaram, por jogo só com grupos de tamanhos diferentes, D-247, depois o saldo e os gols pró); nas edições
+só com o campeão, os dois sem números. O dia com "?" da RSSSF ("[Jul 12?]", 2004) fica, com "data incerta (a página:
+12/07?)" (D-246). Pontos por vitória tirados
 da tabela (2 até 1994; 3 de 1999 em diante). Artilheiro: a lista final da RSSSF ou da Wikipédia
 (`explicacoes.ARTILHEIROS`: 1997-1, 2000, 2001, 2003, 2005, 2008, 2009, 2010 e 2012/13); a soma dos autores das fichas
 não serve (o mesmo jogador com o nome inteiro numa ficha e só o sobrenome em outra).
