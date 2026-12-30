@@ -1,0 +1,2 @@
+id,situacao_nova,nota
+RC5-453,aberto,"abd276ea e 9f10f112 recarregaram nzl-copa e fij-copa, mas o index.html só mudou a VERSAO (eba54c78d9, 4b2653b470): a função duelo() segue igual; o texto sem adversário comum continua como no achado (no ar)."

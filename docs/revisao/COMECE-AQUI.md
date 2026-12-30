@@ -97,9 +97,9 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 
 ## 4. Números do `achados.csv` (30/12/2026)
 
-- 3404 achados: 379 abertos (31 altos, 129 médios, 219 baixos), 2537 corrigidos, 488 `nao-e-erro`.
+- 3408 achados: 381 abertos (33 altos, 129 médios, 219 baixos), 2537 corrigidos, 488 `nao-e-erro`, 2 `sem-prova` (D-266).
 - Abertos por quem corrige: banco e painel 72, Brasil 77, CONCACAF 6, África 20, Europa 141,
-  América do Sul 39, Oceania 2, Ásia 22.
+  América do Sul 43, Oceania 0, Ásia 22.
 - "Corrigido" quer dizer certo no pacote; se a nota termina em "banco/site: falta recarga", o banco e o site ainda não têm.
 
 Números de 03/12 (4ª rodada):
@@ -166,9 +166,10 @@ Números de 03/12 (4ª rodada):
    conserta RC5-269 primeiro).
    29/12: Ásia (2º parecer) e Brasil (6121ddd97 e lotes 1-4) reconferidos (seção 25); 9 da Ásia e 27 do Brasil liberadas;
    chn-1, RN e RO esperam. 6691e064 e e01a5777 do agente 1 conferidos (seção 26); Oceania 16520fc9 reconferida (seção 27; 15 recarregam).
-   América do Sul reconferida (seção 28; 30 sobem, 15 recarregam). a46affd3 do agente 1 conferido (seção 29); Oceania 7d95b2cf (seção 30). f38e8ff4, 18a5b1ea e 5dc177ad do agente 1 (seção 31). Brasil partes A, B, C reconferidas (seção 32; a ordem nova piorou: D-263). 30/12: Oceania 7eba611b (seção 33). 43d7be47 e 5044675b do agente 1 (seção 34). América do Sul 95cd0159 (seção 35; a chave da ordem larga demais, D-263). Oceania e3b124fb (seção 36) e a60abe8e (seção 37). Em curso: T15 (abd276ea do agente 1). Falta: Brasil a8310fbb2 (RN, RO), Europa ex-URSS 4e9213e58, África
+   América do Sul reconferida (seção 28; 30 sobem, 15 recarregam). a46affd3 do agente 1 conferido (seção 29); Oceania 7d95b2cf (seção 30). f38e8ff4, 18a5b1ea e 5dc177ad do agente 1 (seção 31). Brasil partes A, B, C reconferidas (seção 32; a ordem nova piorou: D-263). 30/12: Oceania 7eba611b (seção 33). 43d7be47 e 5044675b do agente 1 (seção 34). América do Sul 95cd0159 (seção 35; a chave da ordem larga demais, D-263). Oceania e3b124fb (seção 36) e a60abe8e (seção 37). abd276ea e 9f10f112 do agente 1 (seção 38). Em curso: Brasil 2º parecer de 29/12 (BR21 a BR25). Falta: Brasil a8310fbb2 (RN, RO), Europa ex-URSS 4e9213e58, África
    b07617608, CONCACAF 430c1fe4, 
-   Decisões até D-265, todas respondidas (D-228 e D-245: intervalo de datas; D-246: dia com "?"; D-247: D-02 por pontos por jogo).
+   30/12: D-266, fechado por falta de prova (situação "sem-prova"); Oceania sem abertos.
+   Decisões até D-267, todas respondidas (D-228 e D-245: intervalo de datas; D-246: dia com "?"; D-247: D-02 por pontos por jogo).
    Primeira revisão: roteiro `revisao/rodada4/briefing-revisao-v4.md` (modelo `civ-1.md`); juntar com
    `python -I revisao/RC6/consolidar_novas.py <SCRATCH> <PREFIXO>`.
    **5ª rodada concluída em 11/12** (etapas 1 a 3; TUN1-002 fechado pela D-61 estrita). Próximo: reconferir cada agente

@@ -16,7 +16,7 @@ for g in GRUPOS:
     ids = [u["id"] for u in rec]
     assert set(ids) == ent and len(ids) == len(ent), (g, set(ids) ^ ent)
     for u in rec:
-        assert u["situacao_nova"] in ("corrigido", "aberto", "nao-e-erro"), u
+        assert u["situacao_nova"] in ("corrigido", "aberto", "nao-e-erro", "sem-prova"), u
         r = idx[u["id"]]
         assert r["situacao"] == "aberto" and f"RECONF {DATA}" not in r["o_que_a_fonte_diz"], u["id"]
         r["situacao"] = u["situacao_nova"]

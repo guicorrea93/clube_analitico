@@ -198,6 +198,8 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-263 (Brasil, regra comum da ordem, 29/12):** a D-247 vale só no caso dela (A): primeiro a fase alcançada (D-02); pontos por jogo só entre os eliminados na MESMA fase em grupos de tamanhos diferentes; desempate pelo critério oficial da competição (vitórias, depois saldo); quando a página dá a classificação final, vale a da página (D-74). Desfaz a ordem da parte C (fa589a5a9), que aplicou pontos por jogo a todos os que caíram antes da fase final.
 - **D-264 (Brasil, PR 1926, 29/12, prova nova contra a D-262):** vice Athletico-PR (A): a tabela da página dá Atlético 2º (13) e Coritiba 3º (11), o Futebol Nacional dá o Athletico; nenhuma fonte dá o Coritiba.
 - **D-265 (Brasil, SE 1999, 29/12, prova nova contra a D-262):** vice Lagartense (A): o quadrangular final da página dá "2) Lagartense 8, 3) Itabaiana Coritiba 6" e a Wikipédia dá o Lagartense; o Futebol Nacional guardado não traz vice.
+- **D-266 (regra comum, 30/12):** pendência que não tem como ser analisada, depois de procurar de verdade em fontes novas, fecha "por falta de prova": o pacote fica como está, com as notas que já existem; o motivo e as fontes tentadas ficam escritos; o item reabre se aparecer fonte nova. No achados.csv, situação nova "sem-prova". Primeiros: NZL1-004 e NZLC-005 (Oceania, 8e68b1db).
+- **D-267 (América do Sul, per-1 1931 e 1933, 30/12):** vale a tabela oficial publicada (D-74), com os pontos de bônus da liga de reservas como ajuste de pontos e nota (A); o 3º passa a Alianza Frigorífico (1931) e Ciclista Lima (1933).
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -4030,6 +4032,18 @@ D-247; MT 1942" de docs/coleta/pedidos.md.
 
 Prova: revisao/RC6/BR20/ (terceiros.txt: 131 terceiros mudados na parte C; desempate_vitorias: 337 pares; ordem_x_tabela) e os
 achados RC5 do BR20 (BA 2022 e AM 2019 rebaixados; PR 1926 e SE 1999).
+
+## Decisões novas (30/12/2026, regra comum: fechado por falta de prova)
+
+| D | Competição | Pergunta | Resposta |
+|---|---|---|---|
+| D-266 | todas as coletas | O que fazer com a pendência que não tem como ser analisada, depois de procurar fontes novas? | fecha "por falta de prova" (situação "sem-prova"): o pacote fica, o motivo e as fontes tentadas ficam escritos, reabre com fonte nova (**respondida 30/12**) |
+
+## Decisões novas (30/12/2026, América do Sul: bônus da liga de reservas)
+
+| D | Competição | Pergunta | Resposta |
+|---|---|---|---|
+| D-267 | per-1 | 1931 e 1933: a tabela oficial soma o bônus da liga de reservas; somar? | A: somar, como ajuste de pontos com nota (**respondida 30/12**) |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

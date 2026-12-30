@@ -1,0 +1,5 @@
+fij-copa	ESC +0 -0 ~0 (antes 14, depois 14; clubes 14)	resto:{'EDS/*/dn/*': 2, 'EDS/*/jogos/*/*': 8}
+nzl-copa	ESC +0 -0 ~0 (antes 46, depois 46; clubes 659)	resto:{'CJV/*/*/*': 2, 'CUR/edicoes/mais_gols/g': 1, 'CUR/edicoes/por_ed/*/g': 1, 'CUR/jogos/placar/*/*': 2, 'EDS/*/g': 1, 'EDS/*/jogos/*/*': 121, 'EDS/*/mv/*/*': 6, 'EDS/*/tab/*/*': 19, 'EDS/*/jogos/*': 2, 'EDS/*/dn/*': 1, 'PART/*/*/*': 10, 'TX/cartoes': 1, 'TX/gl-info': 1, 'VIT/*/*': 2}
+
+caminhos (nº de competições): {'EDS/*/dn/*': 2, 'EDS/*/jogos/*/*': 2, 'CJV/*/*/*': 1, 'CUR/edicoes/mais_gols/g': 1, 'CUR/edicoes/por_ed/*/g': 1, 'CUR/jogos/placar/*/*': 1, 'EDS/*/g': 1, 'EDS/*/mv/*/*': 1, 'EDS/*/tab/*/*': 1, 'EDS/*/jogos/*': 1, 'PART/*/*/*': 1, 'TX/cartoes': 1, 'TX/gl-info': 1, 'VIT/*/*': 1}
+ESC: +0 -0 ~0 em 0 competições

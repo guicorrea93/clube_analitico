@@ -661,3 +661,17 @@ Abertos por dono: Europa 141, Brasil 77, banco e painel 72, América do Sul 39, 
 
 - **OC15:** os 3 ids (RC5-471 a 473) corrigidos; NZL1-004 e NZLC-005 abertos sem fonte; nenhuma regressão; nzl-copa e fij-copa
   recarregam pelo a60abe8e7. Sem achados novos. Recados: 30/12 (3) à Oceania e 30/12 (5) ao agente 1.
+- **eb678bc0 (Oceania, 30/12):** só as 3 notas da fij-copa 2004 com a URL do Internet Archive (conferido pelo diff do pacote);
+  a fij-copa recarrega pelo eb678bc0b.
+- **D-266 (30/12, regra comum):** pendência sem como ser analisada, depois de procurar fontes novas, fecha "por falta de prova"
+  (situação nova "sem-prova" no achados.csv; o pacote fica, o motivo e as fontes tentadas ficam escritos, reabre com fonte
+  nova). Aplicada na Oceania (8e68b1db, sem mudança de dados): NZL1-004 e NZLC-005. **A Oceania fica sem abertos.**
+
+## 38. Conferência de abd276ea e 9f10f112 do agente 1 (30/12/2026)
+
+- **T15:** site = GitHub (210); as 42 recargas e subidas (Oceania e3b124fb2 e a60abe8e7, América do Sul 95cd0159e) iguais ao
+  pacote; os 3º que mudaram no ar certos pela página (arg-2 1931 e 1971 também). Achou 3 pódios errados que já estavam no ar
+  (coleta América do Sul): RC5-474 (alto, arg-2 1932, jogo anulado contado), RC5-475 (alto, arg-1 1919 e arg-2 1959, desempate
+  da página), RC5-476 (médio, per-1 1931 e 1933, D-267: somar o bônus da liga de reservas), RC5-477 (baixo).
+- **Decisões:** D-266 (fechado por falta de prova, "sem-prova"; Oceania sem abertos) e D-267.
+- Recados: 30/12 (7) ao agente 1 e 30/12 (2) à América do Sul.
