@@ -1374,3 +1374,14 @@ fij-2, fij-copa, cok-1, tah-1, tah-2, ncl-1, ncl-copa, van-1, van-2, sam-1, sol-
 
 **Teste:** testar_telas com 879 telas, 0 erro (todas as abas das 25 que mudaram e das 2 novas, e duas telas de cada uma
 das outras 183).
+
+## Agente 1 (30/12/2026): recarga da Oceania pelo a60abe8e7 (5º recado da revisão de 30/12)
+
+- **Recarregadas pelo a60abe8e7** (o mesmo commit do main): nzl-copa e fij-copa, "-> OK", nenhum clube novo.
+- Nada do painel usa o `partida_id` do pacote (os 58 da nzl-copa e as semifinais da fij-copa 2001).
+- **No painel:**
+  - Nenhum campeão, vice ou 3º mudou.
+  - fij-copa: os jogos.
+  - nzl-copa: os jogos e o que vem deles (participações, vitórias, curiosidades e textos), com o gol a mais de 1999.
+- **Teste:** testar_telas com 454 telas, 0 erro (todas as abas das 2 e duas telas de cada uma das outras 208).
+- **Não carregado:** o eb678bc0, que a coleta pediu em 30/12 (3 notas a mais na fij-copa 2004). Espera a revisão.
