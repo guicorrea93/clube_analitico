@@ -9324,7 +9324,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201011-0117,2010/11,Fase de grupos,Grupo Norte,18,2011-04-11,,Peshmerga Sulaymaniya,Samarra,0,0,,,,,,,RSSSF,iraq2011,,
 201011-0118,2010/11,Fase de grupos,Grupo Norte,18,2011-04-11,,Al-Kahrabaa,Al-Naft,0,0,,,,,,,RSSSF,iraq2011,,
 201011-0119,2010/11,Fase de grupos,Grupo Norte,18,2011-04-11,,Diyala,Zakho,0,1,,,,,,,RSSSF,iraq2011,,
-201011-0120,2010/11,Fase de grupos,Grupo Norte,18,2011-04-11,,Al-Ramadi,Al-Sinaa,1,0,,,,,,,RSSSF,iraq2011,,
+201011-0120,2010/11,Fase de grupos,Grupo Norte,18,2011-04-11,,Al-Ramadi,Al-Sinaa,1,0,,,,,,,RSSSF,iraq2011,,suspenso em 11/04/2011 e completado em 20/05/2011
 201011-0121,2010/11,Fase de grupos,Grupo Norte,18,2011-04-11,,Al-Jaish,Al-Shorta,2,2,,,,,,,RSSSF,iraq2011,,
 201011-0122,2010/11,Fase de grupos,Grupo Norte,19,2011-04-16,,Al-Naft,Samarra,1,2,,,,,,,RSSSF,iraq2011,,
 201011-0123,2010/11,Fase de grupos,Grupo Norte,19,2011-04-16,,Erbil,Diyala,4,0,,,,,,,RSSSF,iraq2011,,
@@ -11385,7 +11385,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201718-0236,2017/18,Liga,,24,2018-04-29,,Naft Maysan,Al-Naft,0,1,,,,,,,RSSSF,iraq2018,,
 201718-0237,2017/18,Liga,,24,2018-04-29,,Al-Zawraa,Al-Bahri,0,0,,,,,,,RSSSF,iraq2018,,
 201718-0238,2017/18,Liga,,24,2018-04-29,,Al-Minaa,Al-Diwaniya,4,2,,,,,,,RSSSF,iraq2018,,
-201718-0239,2017/18,Liga,,24,2018-04-30,,Al-Hudood,Al-Shorta,0,1,,,,,,,RSSSF,iraq2018,,
+201718-0239,2017/18,Liga,,24,2018-04-27,,Al-Hudood,Al-Shorta,0,1,,,,,,,RSSSF,iraq2018,,suspenso em 27/04/2018 e completado em 30/04/2018
 201718-0240,2017/18,Liga,,25,2018-05-02,,Amanat Baghdad,Al-Quwa Al-Jawiya,0,1,,,,,,,RSSSF,iraq2018,,
 201718-0241,2017/18,Liga,,25,2018-05-02,,Al-Najaf,Al-Bahri,2,0,,,,,,,RSSSF,iraq2018,,
 201718-0242,2017/18,Liga,,25,2018-05-03,,Al-Diwaniya,Al-Zawraa,1,3,,,,,,,RSSSF,iraq2018,,

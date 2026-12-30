@@ -67,6 +67,15 @@ OBS_RSSSF: dict = {
 # jogos da RSSSF que entraram depois da coleta (o leitor não os via): vão para o fim da temporada, para os ids dos outros
 # não mudarem; chave (temporada, mandante, visitante, data)
 NO_FIM: set = {("2003/04", "Al-Minaa", "Al-Samawa", "2004-01-09")}
+# D-259 (30/12/2026): jogo suspenso e completado depois (do minuto em que parou), um jogo só, com o placar final e a data
+# do início; a ordem e o id seguem a data de antes. Chave (temporada, mandante, visitante, data de antes) -> (início, fim)
+SUSPENSO: dict = {
+    # RSSSF: "Match abandoned at half-time with Ramadi leading 1-0 ... Second half played on May 20, with the game ending
+    # 1-0 to Ramadi"
+    ("2010/11", "Al-Ramadi", "Al-Sinaa", "2011-04-11"): ("2011-04-11", "2011-05-20"),
+    # RSSSF: "[Apr 27] Hudod abd Shurta [abandoned at 0-1 at half-time]" e "[Apr 30] Hudod 0-1 Shurta [second half]"
+    ("2017/18", "Al-Hudood", "Al-Shorta", "2018-04-30"): ("2018-04-27", "2018-04-30"),
+}
 # jogos que faltam na RSSSF, de outra fonte (parte 2): temporada -> [{fase, grupo, mandante, visitante, gm, gv, motivo}]
 JOGO_A_MAIS: dict = {
     "2010/11": [{"fase": "Fase de grupos", "grupo": "Grupo Norte", "mandante": "Samarra", "visitante": "Zakho", "gm": 1,

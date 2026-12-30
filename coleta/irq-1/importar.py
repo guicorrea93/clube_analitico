@@ -12,6 +12,8 @@
   resultados da Wikipédia, sem a data.
 - D-228 (25/12/2026): jogo sob um cabeçalho de vários dias ("Round 1 [Oct 3, 4]", "[Jan 12-13]") fica sem data, com
   "data entre ..." na observação; o 1º dia fica só por dentro, para a ordem e os ids (1975/76, 1991/92 e 2004/05).
+- D-259 (30/12/2026): o jogo suspenso e completado depois é um jogo só, com o placar final, a data do início e
+  "suspenso em ... e completado em ..." (explicacoes.SUSPENSO: 2010/11 e 2017/18); a ordem e o id pela data de antes.
 - Autores dos gols: os da RSSSF e, de 2023/24 em diante, os das rodadas do transfermarkt (autores_tm; só onde os gols
   somam o placar, lado a lado; pendência de fonte de 25/12/2026).
 - Classificação: a tabela final da RSSSF (a da Wikipédia quando a RSSSF não tem), com o campeão em cima; os excluídos no
@@ -37,7 +39,7 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_irq import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
+from explicacoes import AWD, AWD_SEM_GOLS, JOGO_CORRIGE, SUSPENSO, TABELA_RSSSF  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -690,6 +692,11 @@ def main() -> None:
             if j.get("varios_dias"):   # D-228 (25/12/2026): o 1º dia fica só por dentro, para a ordem e os ids
                 data = None
                 obs.append(f"data entre {j['varios_dias']} (a página dá só o intervalo)")
+            susp = SUSPENSO.get((tp, j["mandante"], j["visitante"], j["data"]))
+            if susp:   # D-259: a data do início (a ordem e o id ficam pela data de antes)
+                data = susp[0]
+                br = lambda d: f"{d[8:]}/{d[5:7]}/{d[:4]}"
+                obs.append(f"suspenso em {br(susp[0])} e completado em {br(susp[1])}")
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": data,
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
