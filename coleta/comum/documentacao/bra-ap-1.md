@@ -42,7 +42,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2010s | 296 | 100% | 54% | 65% | 0% | 0% | 0% | 65% | 0.0 |
 | 2020s | 215 | 100% | 56% | 46% | 0% | 0% | 0% | 79% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 1155; Futebol Nacional: 222.
+**Fonte de cada jogo:** RSSSF Brasil: 1154; Futebol Nacional: 223.
 
 ## 5. Formato ao longo do tempo
 

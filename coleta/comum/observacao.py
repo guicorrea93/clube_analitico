@@ -75,6 +75,15 @@ TRADUCOES: list[tuple[str, str]] = [
      lambda m: f"pontos dados ao {m[1]} em {int(m[3]):02d}/"
                f"{'jan feb mar apr may jun jul aug sep oct nov dec'.split().index(m[2].lower()[:3]) + 1:02d}"),
     (r"points awarded to (.+)", r"pontos dados ao \1"),
+    # a frase inteira, antes da troca de "fielded" (o começo seguia em inglês: "o Alecrim won the points because América
+    # escalou um jogador irregular", RN 1944, PB 1934, MA 1998; RC5-434)
+    (r"(.+?) won the points (?:because|as|since) (.+?) fielded (?:an?|one) (?:irregular|ineligible) player",
+     r"pontos dados ao \1: o \2 escalou um jogador irregular"),
+    (r"replayed (?:on )?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? (\d{1,2})(?:st|nd|rd|th)?",
+     lambda m: f"jogo refeito em {int(m[2]):02d}/"
+               f"{'jan feb mar apr may jun jul aug sep oct nov dec'.split().index(m[1].lower()[:3]) + 1:02d}"),
+    (r"originally (\d+-\d+),? but (.+?) fielded (?:an?|one) (?:irregular|ineligible) player",
+     r"o jogo terminou \1, mas o \2 escalou um jogador irregular"),
     (r"(.+?) fielded (an?|one|two|three|four|five|six|\d+) (?:irregular|ineligible) players?",
      lambda m: f"o {m[1]} escalou {dict(a='um', an='um', one='um', two='dois', three='três', four='quatro', five='cinco', six='seis').get(m[2].lower(), m[2])} "
                f"jogador{'' if m[2].lower() in ('a', 'an', 'one', '1') else 'es'} irregular{'' if m[2].lower() in ('a', 'an', 'one', '1') else 'es'}"),

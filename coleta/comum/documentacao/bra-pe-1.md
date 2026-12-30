@@ -198,6 +198,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1991: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol só tem a final
 - 1992: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol não tem os jogos
 - 1993: jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+- 2020: rebaixados: Petrolina e Decisão, os dois últimos do Quadrangular de Descenso da página (Sport 9, Vitória das Tabocas 4, Petrolina 2, Decisão 1; "os dois últimos são rebaixados"; RC5-430)
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -214,7 +215,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 34 no total; quem mais teve: Central (3), Petrolina (3), Cabense (2), Belo Jardim (2), Vera Cruz-PE (2), Vitória das Tabocas (2), América-PE (2), Porto-PE (2).
+**Rebaixamentos:** 35 no total; quem mais teve: Petrolina (4), Central (3), Cabense (2), Belo Jardim (2), Vera Cruz-PE (2), Vitória das Tabocas (2), América-PE (2), Porto-PE (2).
 
 **Punições em pontos:**
 

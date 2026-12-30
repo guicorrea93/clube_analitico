@@ -104,6 +104,12 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
     from edicoes import ano_de as _ano_de, pagina_rsssf as _pagina
     _txt = lambda t: rsssf.texto(_ano_de(t), _pagina(t)) if rsssf_pe1.tem_pagina(t) else ""
     rebaixamento.calcular(edicoes, _txt, rebaixados_rsssf, nome, log)
+    for t, (clube, motivo) in REBAIXADOS_PAGINA.items():   # rebaixado que a tabela da própria página dá
+        e = edicoes.get(t) or edicoes.get(int(t))
+        cid = next((c for p in (e or {}).get("partidas", []) for c in (p.mandante, p.visitante) if nome(c) == clube), None)
+        assert cid, f"{t}: {clube} não está na edição"
+        e["_rebaixados"] = set(e.get("_rebaixados") or rebaixados_rsssf(e)) | {cid}
+        OBS_EDICAO.setdefault(str(t), []).append(motivo)
     for ano, e in edicoes.items():
         ps = e["partidas"]
         pref = "fn" if str(ano) in edicoes_fn.FUTEBOL_NACIONAL else "rsssf"   # D-60: nomes do Futebol Nacional
@@ -333,6 +339,14 @@ def formato(desenho: list[str]) -> str:
     if all(d == "mata-mata" for d in saida):
         return "mata-mata"
     return " + ".join(saida)
+
+
+# rebaixado que a regra da página dá ("os dois últimos") pela tabela de uma fase dela, e que a ordem geral não põe nos
+# últimos lugares: temporada -> (clube, nota da edição)
+REBAIXADOS_PAGINA: dict[str, tuple[str, str]] = {
+    "2020": ("Petrolina", "rebaixados: Petrolina e Decisão, os dois últimos do Quadrangular de Descenso da página (Sport 9, "
+                          "Vitória das Tabocas 4, Petrolina 2, Decisão 1; \"os dois últimos são rebaixados\"; RC5-430)"),
+}
 
 
 def rebaixados_rsssf(e: dict) -> set[str]:

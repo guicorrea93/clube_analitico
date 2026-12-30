@@ -221,7 +221,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0031,Libermorro,,,,normal,RSSSF
 2004-0031,Libermorro,,,,normal,RSSSF
 2004-0031,Libermorro,,,,normal,RSSSF
-2004-0031,Libermorro,Bruno p,,,normal,RSSSF
+2004-0031,Libermorro,Bruno,,,penalti,RSSSF
 2004-0031,Princesa,,,,normal,RSSSF
 2004-0031,Princesa,,,,normal,RSSSF
 2004-0031,Princesa,,,,normal,RSSSF
@@ -1362,7 +1362,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2013-0006,Penarol-AM,Robemar,25,,normal,RSSSF
 2013-0006,Penarol-AM,Robemar,81,,penalti,RSSSF
 2013-0006,Penarol-AM,França,45,,normal,RSSSF
-2013-0006,Penarol-AM,Thompson p,,,normal,RSSSF
+2013-0006,Penarol-AM,Thompson,,,penalti,RSSSF
 2013-0007,Princesa,Léo,50,,normal,RSSSF
 2013-0007,São Raimundo,Maílson,75,,normal,RSSSF
 2013-0008,Fast-AM,Bruno Recife,58,,normal,RSSSF

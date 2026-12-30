@@ -67,6 +67,8 @@ def _lado(texto: str) -> list[dict] | None:
         penal = False
         if mpn := re.search(r"\s*(?:/\s*pen|\[\s*pen\s*\])(?=[\s\d']|$)|\s+pen\.?$", parte, re.I):   # e "Willian pen"
             parte, penal = (parte[:mpn.start()] + " " + parte[mpn.end():]).strip(), True
+        elif mpn := re.search(r"\s+p$", parte):   # "Alcimar p", sem minuto (Piauiense 2004; só o "p" minúsculo; RC5-443)
+            parte, penal = parte[:mpn.start()].strip(), True
         # minuto desconhecido ("Bararu ?p", "Zé Rebite ??", "?'", "??p", "Azevedo ?f"): o "?" ia para o nome; sozinho, o
         # autor é desconhecido e fica vazio (revisão de 23/12, item 9)
         if mq := re.match(r"^(?P<nome>.*?)(?:^|\s+)\?+'?\s*(?P<marca>og|pen|pk|p|f|c)?$", parte, re.I):
@@ -100,7 +102,30 @@ def _lado(texto: str) -> list[dict] | None:
             for g in novos:
                 g["tipo"] = "contra" if contra else "penalti"
         gols += novos
+    for g in gols:
+        if g["jogador"] and "�" in g["jogador"]:
+            g["jogador"] = _ACENTOS_AUTORES_RE.sub(lambda m: _ACENTOS_AUTORES.get(m[0], m[0]), g["jogador"])
     return gols
+
+
+# as letras acentuadas que a página perdeu nos nomes dos autores (o caractere de substituição gravado nela; "?" aqui), só
+# os de uma leitura só (RJ 2003-2004, GO 2001, BA 2003-2004; RC5-429, como o BRAC1-012 e o RC5-364). Ficam como estão os
+# de duas: N?lson (Nélson ou Nílson), Al?, Ed?lson, Ariv?lton, Or?quio, T?o, Cac?, N?bio, Cl?sio
+_ACENTOS_AUTORES = {k.replace("?", "�"): v for k, v in (
+    ("Adem?lson", "Ademílson"), ("Andr?", "André"), ("Ant?nio", "Antônio"), ("Aur?lio", "Aurélio"), ("Cad?o", "Cadão"),
+    ("C?sar", "César"), ("Fabr?cio", "Fabrício"), ("Fl?vio", "Flávio"), ("F?bio", "Fábio"), ("Josaf?", "Josafá"),
+    ("Jo?lson", "Joélson"), ("Jo?o", "João"), ("Leandr?o", "Leandrão"), ("L?o", "Léo"), ("M?rcio", "Márcio"),
+    ("Ping?im", "Pingüim"), ("Ram?n", "Ramón"), ("Rog?rio", "Rogério"), ("Rom?rio", "Romário"), ("S?rgio", "Sérgio"),
+    ("Z?", "Zé"), ("?nderson", "Ánderson"), ("?ndio", "Índio"), ("?verton", "Éverton"), ("Ara?jo", "Araújo"),
+    ("Bugr?o", "Bugrão"), ("Cl?ber", "Cléber"), ("Cl?udio", "Cláudio"), ("Corr?a", "Corrêa"), ("Crici?ma", "Criciúma"),
+    ("Den?lson", "Denílson"), ("Edm?lson", "Edmílson"), ("Eus?bio", "Eusébio"), ("Fernand?o", "Fernandão"),
+    ("Gen?lson", "Genílson"), ("J?lio", "Júlio"), ("J?nior", "Júnior"), ("Marab?", "Marabá"), ("Maur?cio", "Maurício"),
+    ("Mois?s", "Moisés"), ("M?rio", "Mário"), ("Os?ias", "Oséias"), ("Rodrig?o", "Rodrigão"), ("R?bson", "Róbson"),
+    ("S?lvio", "Sílvio"), ("T?lio", "Túlio"), ("?der", "Éder"), ("?gor", "Ígor"), ("?merson", "Émerson"),
+    ("Ben?cio", "Benício"), ("Bra?na", "Braúna"), ("Faf?", "Fafá"), ("Jos?", "José"), ("Jo?ozinho", "Joãozinho"),
+    ("J?nio", "Júnio"), ("Kl?ber", "Kléber"), ("Nic?cio", "Nicácio"), ("N?dson", "Nádson"),
+)}
+_ACENTOS_AUTORES_RE = re.compile(r"[\w�]*�[\w�]*")
 
 
 def ler(texto: str, gm: int | None, gv: int | None, mandante: str = "", visitante: str = "") -> list[dict] | None:

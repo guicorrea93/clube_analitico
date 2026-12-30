@@ -356,6 +356,8 @@ def ler_rsssf(ano: int, mapa: dict[str, str], rs: list) -> list[Partida]:
         p = Partida(ano, j.fase, j.grupo, j.rodada, j.data, m, v, j.gm, j.gv, hora=j.hora or None, especial=j.especial,
                     estadio=j.estadio or None, publico=j.publico, fonte=fonte_rsssf(ano), gols_texto=j.gols, obs=j.nota, linha=j.linha)
         p.pen_m, p.pen_v = penaltis(f"{j.nota} {j.gols}")
+        if (j.nota or "").startswith("jogo do Futebol Nacional"):   # o jogo que a correção da página põe (1975, BRAP1-011)
+            p.fonte = "https://futebolnacional.com.br (resumo da competição)"   # a fonte é o FN, não a página (RC5-444)
         if j.gm is None and j.especial == "emp":   # "[Tie]": empate de placar desconhecido (revisão de 23/12, item 1)
             p.obs = "; ".join(x for x in ["placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)",
                                           re.sub(r"^(?:score unknown;\s*)?draw;?\s*", "", j.nota or "").strip(" ;")] if x)

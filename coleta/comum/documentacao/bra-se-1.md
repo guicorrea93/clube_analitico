@@ -6,7 +6,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 - **Edições:** 103, de 1918 a 2026; sem nenhum jogo: 1920, 1921, 1922, 1923, 1924, 1927, 1928, 1929, 1932, 1933, 1934, 1935, 1936, 1937, 1939, 1940, 1941, 1942, 1962, 1963, 1964, 1965, 1966, 1967.
 - **Jogos:** 7187; **gols:** 18729; **gols com autor:** 3051 (16%); **cartões:** 0.
-- **Clubes:** 55; **artilheiros:** 46 temporadas com artilheiro (53 linhas, com empates).
+- **Clubes:** 55; **artilheiros:** 48 temporadas com artilheiro (55 linhas, com empates).
 - **Classificação final:** 79 temporadas; **rodada a rodada:** 28 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1750 linhas.
 - **No banco (`db/futebol.db`):** sim (103 edições, 7188 jogos).

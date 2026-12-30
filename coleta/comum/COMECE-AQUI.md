@@ -9,8 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 30/12/2026 (parecer de 29/12, 2º: parte 2, os médios; seção 6, "Parte 2 do 2º parecer").
-Antes: 30/12/2026 (parte 1, D-263 e os altos). Antes: 29/12/2026 (parte C: código e cadastro comuns, RC5-380, BRAMG1-009 e BRC-001; seção 6, "Parte C"). Antes: 29/12/2026 (parte B: o parecer de 29/12 e o resto do recado de 26/12; seção 6, "Parte B"). Antes:
+Última atualização: 30/12/2026 (parecer de 29/12, 2º: parte 3, os baixos; seção 6, "Parte 3 do 2º parecer").
+Antes: 30/12/2026 (parte 2, os médios). Antes: 30/12/2026 (parte 1, D-263 e os altos). Antes: 29/12/2026 (parte C: código e cadastro comuns, RC5-380, BRAMG1-009 e BRC-001; seção 6, "Parte C"). Antes: 29/12/2026 (parte B: o parecer de 29/12 e o resto do recado de 26/12; seção 6, "Parte B"). Antes:
 29/12/2026 (parte A do resto do recado de 26/12: datas, D-245, D-246; e RC5-360 e 367 do parecer de 29/12;
 seção 6, "Datas do recado de 26/12"). Antes: 29/12/2026 (recado da revisão de 26/12, 2º, D-254: RC5-269, 270, 273 e 241; seção 6, "Consertos que estão no
 ar"). Antes: 26/12/2026 (médios e baixos da revisão de 23/12, lote 4: AC, ES, TO e AP, com as D-179, D-190, D-191,
@@ -1403,7 +1403,15 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
 - **Leitor comum:** `NOTA_EM_COLUNA` ligado também no RN e no PB, e a nota pode abrir numa linha de W.O.
 - **Jogos:** RN e PB 1972 interrompidos e refeitos: "abd"; RN 1970 desempate do 4º lugar = "Desempate da vaga".
 - **Não feito:** CE 1994 e 1948, PI 1961 e 1963 (sem classificação final na página; o `_turnos` do CE não está ligado).
-- **Falta (parte 3):** os baixos (RC5-428 a 431, 434, 436, 442 a 444, BRSE1-013).
+
+**Parte 3 do 2º parecer de 29/12 (30/12): os baixos**
+- **Leitor comum de autores (`gols.py`):** `_ACENTOS_AUTORES` (letras perdidas, só as de uma leitura) e o "p" sem minuto
+  no fim do nome é pênalti.
+- **Observações:** "X won the points because Y fielded an irregular player", "originally a-b but ..." e "replayed Mon DD".
+- **Rebaixados:** `REBAIXADOS_PAGINA` (pacote do PE, 2020) e `REBAIXADOS_FONTES` (pacote do BA, 2022).
+- **SE:** `ARTILHEIRO_MANUAL` no pacote (2022, 2023; BRSE1-013).
+- **Não feitos:** SC 2015 (2º rebaixado sem fonte), RN 2018 (datas só do ogol), CE 1994 e 1948, PI 1961 e 1963 (parte 2).
+- **Conferências (scratchpad):** d263/terceiros.py (3º e rebaixados contra o site) e d263/ids_site.py (partida_id contra o site).
 
 ## 7. Decisões do Guilherme já tomadas
 

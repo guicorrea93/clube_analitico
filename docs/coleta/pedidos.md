@@ -4274,3 +4274,28 @@ Seridoense), SC 2015 (+Marcílio Dias), SC 2016 (+Guarani-SC); DF e MG só os no
 voltaram); RN 1970 (13: a fase do desempate) e 1972 (9: o jogo que voltou e o refeito). Teste de carga: OK nas 27.
 
 **Agente 1:** ainda não recarregar (falta a parte 3 e a reconferência).
+
+## Parecer da revisão de 29/12 (2º, Brasil): parte 3, os baixos — 30/12/2026
+
+Nenhum campeão ou vice muda nesta parte.
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-428 | feito | os partida_id que mudam de jogo contra o site estão abaixo, liga a liga (a conta do recado de 29/12 era só contra o commit anterior) |
+| RC5-429 | feito | leitor comum de autores (`gols._ACENTOS_AUTORES`): as letras perdidas com uma leitura só (Fábio, Romário, Túlio, César, Mário, Zé, Sérgio e outras): RJ 2003-2004, GO 2001 e BA 2003-2004 de 229 autores com o caractere quebrado para 20; ficam os de duas leituras (N?lson, Al?, Ed?lson, Ariv?lton, Or?quio, T?o, Cac?, N?bio, Cl?sio) |
+| RC5-430 | feito em parte | PE 2020: Petrolina e Decisão rebaixados, os dois últimos do Quadrangular de Descenso da página (`REBAIXADOS_PAGINA` no pacote do PE, com a nota). SC 2015: **não feito**, o 2º rebaixado precisa de fonte (fica só o Marcílio Dias) |
+| RC5-431 (RN 2004) | feito | volta da semifinal São Gonçalo 1-1 Potiguar: Allison no São Gonçalo e Canindezinho no Potiguar (o colchete da volta já vem na ordem do mandante dela; correção da página) |
+| RC5-434 | feito | as frases inteiras traduzidas: "pontos dados ao Alecrim: o América escalou um jogador irregular" (RN 1944), o mesmo no PB 1934, e MA 1998 "jogo refeito em 29/06; o jogo terminou 3-2, mas o Imperatriz escalou um jogador irregular" |
+| RC5-436 (RN 2018) | não feito | sem 2ª fonte: o 2018 vem só do ogol, e nem a coleta nem a revisão têm o Futebol Nacional ou o Bola n@ Área desse ano |
+| RC5-442 (RR 2024, 1978) | feito | pela ordem da D-263 (parte 1): 2024 Monte Roraima 3º, 1978 Baré 3º, como o site |
+| RC5-443 (PI 2004) | feito | leitor comum de autores: o "p" sem minuto no fim do nome ("Alcimar p", "Sílvio p") é pênalti |
+| RC5-444 (AP 1975) | feito | o São José 1-1 Trem de 26/10 com a fonte "Futebol Nacional" |
+| BRSE1-013 | feito | SE 2022 Renan Gorne (Confiança) 11 e 2023 Neto Oliveira (Falcon FC) 6, pelo Futebol Nacional e pela Wikipédia pt (D-75; `ARTILHEIRO_MANUAL` no pacote do SE) |
+
+**partida_id que mudam de jogo contra o site (6121ddd97; RN e RO contra dfd9b513), todas as partes desde então:** al-1: 1927 2, 2004 2, 2008 2; am-1: 2020 13; ap-1: 1975 6, 2007 1, 2008 1, 2011 2;  novos 1; ba-1: 1953 23, 1960 38, 1997 4, 1999 4;  novos 3; es-1: 2005 3, 2009 22, 2013 12; ma-1: 2008 26;  sumidos 1; mg-1: 1933 1; mt-1: 1942 13;  novos 7; pb-1: 1974 76, 1996 114, 2016 18;  novos 2; pr-1: 1926 22, 1935 8, 1963 129;  novos 10; rj-1: 1997 99, 1998 64;  sumidos 1; rn-1: 1943 15, 1970 13, 1972 8, 1988 20, 1990 18, 1993 62, 1994 72, 1997 6, 1999 39, 2003 25, 2006 43, 2008 77, 2011 47, 2012 51;  novos 2;  sumidos 3; ro-1: 2003 10; rs-1: 1979 9, 1995 23; se-1: 1999 5;  sumidos 1; sp-1: 1969 27, 1988 12, 1994 112, 1995 108, 1998 11, 2004 6, 2014 61. Total: 1.585 ids.
+
+**Mudam (parte 3):** os 27 estaduais pelos autores e pelas observações do leitor comum (poucas linhas fora do RJ, GO, BA, PI,
+RN, PB, MA, SE, PE e AP). Nenhum partida_id muda de jogo nesta parte. Teste de carga: OK nas 27.
+
+**Agente 1:** recarregar os 27 estaduais, a A2, as Séries C e D e a Copa do Brasil depois da reconferência; renomear os clubes
+1484, 1495 e 1532 e o Dom Pedro (Real Brasília) (parte C); o clube novo 3º Distrito (MT 1942).

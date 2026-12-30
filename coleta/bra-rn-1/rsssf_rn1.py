@@ -367,6 +367,11 @@ _POR_PAGINA: list[tuple[str, list]] = [
 _POR_PAGINA.append(("rn1972.htm", [(r"(?m)^(\S[^\n]*?)[ \t]+\d{1,2}-\d{1,2}[ \t]+(\S[^\n]*?)[ \t]+(\[interrupted at[^\]\n]*"
                                     r"(?:replayed|[Rr]escheduled)[^\]\n]*\])", r"\1  abd  \2  \3",
                                     "jogo interrompido e refeito: \"abd\", sem gols")]))
+# 2004: "Potiguar/M 1-0 1-1 São Gonçalo [Canindezinho 59'] [Allison; Canindezinho]": o colchete da volta (em São Gonçalo)
+# já vem na ordem do mandante da volta; o leitor das duas chaves (RC5-146) troca os lados e dava o Canindezinho, artilheiro
+# do Potiguar (14 gols, Bola n@ Área), ao São Gonçalo. Num 1-1 o placar não decide (RC5-431)
+_POR_PAGINA.append(("rn2004.htm", [(r"\[Allison; Canindezinho\]", "[Canindezinho; Allison]",
+                                    "autores da volta da semifinal na ordem do mandante da volta")]))
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)
 

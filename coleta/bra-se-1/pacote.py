@@ -22,6 +22,12 @@ from rsssf_se1 import rsssf
 # artilheiro pela contagem dos gols numa edição sem o calendário do ogol: só quando outra fonte o confere (D-75):
 # temporada -> fonte
 CONTAGEM_CONFERIDA: dict[str, str] = {}
+# artilheiro que a página não dá, com duas fontes (D-75): temporada -> [(jogador, clube, gols, fonte)] (BRSE1-013)
+_SE_DUAS = "Futebol Nacional e Wikipédia pt da edição (BRSE1-013)"
+ARTILHEIRO_MANUAL: dict[str, list[tuple[str, str, int, str]]] = {
+    "2022": [("Renan Gorne", "Confiança", 11, _SE_DUAS)],
+    "2023": [("Neto Oliveira", "Falcon FC", 6, _SE_DUAS)],
+}
 
 def _ano_fim(ano, ps) -> int:
     """Ano do último jogo da edição, até o ano seguinte (o campeonato que termina em janeiro: Maranhense 1978, com
@@ -178,7 +184,10 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                                   r["gp"], r["gc"], r["pts"], fonte_rsssf(ano)])
         # artilheiros
         lista = artilheiros_rsssf.get(ano)
-        if lista:
+        if str(ano) in ARTILHEIRO_MANUAL:
+            for jog, clube_art, n, fonte_art in ARTILHEIRO_MANUAL[str(ano)]:
+                linhas_art.append([str(ano), jog, clube_art, n, fonte_art])
+        elif lista:
             for jog, clube_txt, n in lista:
                 linhas_art.append([str(ano), jog, casar_clube_texto(clube_txt, ps, e["mapa"]), n, "RSSSF (setops.htm)"])
         elif ib["artilheiros"]:

@@ -643,26 +643,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0105,Vitória,André,44,,normal,RSSSF
 2002-0105,Vitória,André,67,,normal,RSSSF
 2002-0105,Vitória,André,78,,normal,RSSSF
-2003-0001,Bahia,Kl�ber,77,,contra,RSSSF
+2003-0001,Bahia,Kléber,77,,contra,RSSSF
 2003-0001,Bahia,Nilson,80,,normal,RSSSF
 2003-0001,Atlético-BA,Alex,10,,normal,RSSSF
-2003-0002,Vitória,N�dson,7,,normal,RSSSF
+2003-0002,Vitória,Nádson,7,,normal,RSSSF
 2003-0002,Vitória,Leandro Domingues,77,,normal,RSSSF
 2003-0002,Catuense,Rena,46,,normal,RSSSF
 2003-0003,Catuense,Kel,31,,normal,RSSSF
 2003-0003,Catuense,Fabinho,42,,normal,RSSSF
-2003-0003,Catuense,Bra�na,67,,normal,RSSSF
-2003-0004,Camaçari,Faf�,5,,normal,RSSSF
+2003-0003,Catuense,Braúna,67,,normal,RSSSF
+2003-0004,Camaçari,Fafá,5,,normal,RSSSF
 2003-0009,Atlético-BA,Gil,28,,normal,RSSSF
-2003-0009,Atlético-BA,F�bio,89,,normal,RSSSF
+2003-0009,Atlético-BA,Fábio,89,,normal,RSSSF
 2003-0011,Vitória,Dudu Cearense,24,,normal,RSSSF
-2003-0011,Vitória,Z� Roberto,61,,normal,RSSSF
+2003-0011,Vitória,Zé Roberto,61,,normal,RSSSF
 2003-0011,Vitória,Alecsandro,85,,normal,RSSSF
-2003-0011,Atlético-BA,Jo�ozinho,50,,normal,RSSSF
+2003-0011,Atlético-BA,Joãozinho,50,,normal,RSSSF
 2003-0011,Atlético-BA,Alex,66,,normal,RSSSF
 2003-0013,Atlético-BA,Neto,15,,normal,RSSSF
 2003-0013,Atlético-BA,Evanilson,62,,normal,RSSSF
-2003-0013,Bahia,Cl�udio,81,,normal,RSSSF
+2003-0013,Bahia,Cláudio,81,,normal,RSSSF
 2003-0014,Camaçari,Adelson,19,,normal,RSSSF
 2003-0014,Vitória,Alecsandro,9,,normal,RSSSF
 2003-0014,Vitória,Vander,45,,normal,RSSSF
@@ -677,8 +677,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0026,Fluminense-BA,Lulinha,,,normal,RSSSF
 2003-0027,Fluminense-BA,Jean Michel,52,,normal,RSSSF
 2003-0033,Itabuna-BA,Celso,22,,normal,RSSSF
-2003-0033,Itabuna-BA,Z� M�rio,63,,normal,RSSSF
-2003-0033,Itabuna-BA,Z� M�rio,85,,normal,RSSSF
+2003-0033,Itabuna-BA,Zé Mário,63,,normal,RSSSF
+2003-0033,Itabuna-BA,Zé Mário,85,,normal,RSSSF
 2003-0033,Poções,Arlan,90,,normal,RSSSF
 2003-0034,Serrano-BA,Juleone,70,,normal,RSSSF
 2003-0034,Serrano-BA,Dadai,81,,normal,RSSSF
@@ -689,55 +689,55 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0036,Serrano-BA,Juca,,,normal,RSSSF
 2003-0036,Serrano-BA,Cris,,,normal,RSSSF
 2003-0038,Serrano-BA,Juca,,,normal,RSSSF
-2003-0038,Itabuna-BA,Z� M�rio,,,normal,RSSSF
-2003-0050,Camaçari,Faf�,,,normal,RSSSF
+2003-0038,Itabuna-BA,Zé Mário,,,normal,RSSSF
+2003-0050,Camaçari,Fafá,,,normal,RSSSF
 2003-0050,Camaçari,Ney Mineiro,,,normal,RSSSF
 2003-0053,Catuense,Rena,,,normal,RSSSF
 2003-0053,Catuense,Rena,,,normal,RSSSF
 2003-0053,Camaçari,Ney Mineiro,,,normal,RSSSF
 2003-0054,Vitória,Alecsandro,,,normal,RSSSF
-2003-0055,Vitória,N�dson,,,normal,RSSSF
-2003-0055,Vitória,N�dson,,,normal,RSSSF
+2003-0055,Vitória,Nádson,,,normal,RSSSF
+2003-0055,Vitória,Nádson,,,normal,RSSSF
 2003-0056,Catuense,Gustavo,,,normal,RSSSF
-2003-0058,Vitória,Z� Roberto,2,,normal,RSSSF
-2003-0058,Vitória,Z� Roberto,70,,normal,RSSSF
+2003-0058,Vitória,Zé Roberto,2,,normal,RSSSF
+2003-0058,Vitória,Zé Roberto,70,,normal,RSSSF
 2003-0058,Vitória,Marcelo Heleno,39,,normal,RSSSF
 2003-0058,Vitória,Almir,66,,normal,RSSSF
 2003-0058,Catuense,Gustavo,63,,normal,RSSSF
 2004-0001,Bahia,Paulo Roberto,14,,normal,RSSSF
-2004-0001,Bahia,Ant�nio Moraes,61,,normal,RSSSF
+2004-0001,Bahia,Antônio Moraes,61,,normal,RSSSF
 2004-0002,Bahia,Danilo,25,,normal,RSSSF
-2004-0002,Bahia,Marcelo Nic�cio,41,,normal,RSSSF
+2004-0002,Bahia,Marcelo Nicácio,41,,normal,RSSSF
 2004-0002,Atlético-BA,Edvan,27,,normal,RSSSF
 2004-0002,Atlético-BA,Jamaica,45,1,normal,RSSSF
 2004-0003,Camaçari,Marcelo Alessandro,45,,normal,RSSSF
 2004-0003,Catuense,Elzon,56,,normal,RSSSF
 2004-0003,Catuense,Elzon,70,,normal,RSSSF
 2004-0005,Bahia,Danilo,42,,normal,RSSSF
-2004-0005,Bahia,Marcelo Nic�cio,50,,normal,RSSSF
+2004-0005,Bahia,Marcelo Nicácio,50,,normal,RSSSF
 2004-0017,Catuense,Ednei dos Reis,56,,normal,RSSSF
 2004-0017,Vitória,Arivelton,34,,normal,RSSSF
 2004-0017,Vitória,Leonardo Silva,51,,normal,RSSSF
-2004-0017,Vitória,Cl�ber,72,,normal,RSSSF
+2004-0017,Vitória,Cléber,72,,normal,RSSSF
 2004-0018,Bahia,Leonardo,32,,normal,RSSSF
 2004-0021,Palmeiras Nordeste,Rodrigo Silva,27,,normal,RSSSF
-2004-0022,Camaçariense,Jos� Ramos,21,,normal,RSSSF
-2004-0023,Camaçariense,Jos� Gerson,,,normal,RSSSF
-2004-0024,Fluminense-BA,Ben�cio Gomes,4,,normal,RSSSF
+2004-0022,Camaçariense,José Ramos,21,,normal,RSSSF
+2004-0023,Camaçariense,José Gerson,,,normal,RSSSF
+2004-0024,Fluminense-BA,Benício Gomes,4,,normal,RSSSF
 2004-0024,Fluminense-BA,Jean Michel,57,,normal,RSSSF
 2004-0024,Palmeiras Nordeste,Rafael,68,,normal,RSSSF
-2004-0033,Colo Colo-BA,M�rio Riberto,58,,normal,RSSSF
+2004-0033,Colo Colo-BA,Mário Riberto,58,,normal,RSSSF
 2004-0034,Itabuna-BA,Sandro,28,,normal,RSSSF
 2004-0034,Itabuna-BA,Samuel,38,,normal,RSSSF
-2004-0034,Itabuna-BA,J�nio,78,,normal,RSSSF
-2004-0035,Colo Colo-BA,M�rio Roberto,75,,normal,RSSSF
+2004-0034,Itabuna-BA,Júnio,78,,normal,RSSSF
+2004-0035,Colo Colo-BA,Mário Roberto,75,,normal,RSSSF
 2004-0036,Itabuna-BA,Samuel,50,,normal,RSSSF
 2004-0036,Itabuna-BA,Samuel,66,,normal,RSSSF
 2004-0049,Itabuna-BA,Luizinho,32,,normal,RSSSF
 2004-0049,Poções,Sandro,30,,contra,RSSSF
 2004-0049,Poções,Itamar,85,,normal,RSSSF
-2004-0050,Colo Colo-BA,Z� M�rio,11,,normal,RSSSF
-2004-0050,Colo Colo-BA,Z� M�rio,28,,normal,RSSSF
+2004-0050,Colo Colo-BA,Zé Mário,11,,normal,RSSSF
+2004-0050,Colo Colo-BA,Zé Mário,28,,normal,RSSSF
 2004-0051,Camaçariense,Gerson,20,,normal,RSSSF
 2004-0052,Vitória,Obina,46,,normal,RSSSF
 2004-0052,Vitória,Gilamr,48,,normal,RSSSF
