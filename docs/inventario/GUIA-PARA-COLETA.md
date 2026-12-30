@@ -5,7 +5,7 @@ lista. Ele diz o que cada informação quer dizer, o que já foi decidido e o qu
 
 O inventário é a lista de todas as competições de futebol masculino adulto de clubes, existentes ou extintas, em todos os
 níveis. Ele **não** tem edições, campeões nem jogos: isso é trabalho da coleta. Fechado em 30/12/2026 e corrigido pela
-revisão a fundo e pelas 2ª e 3ª reconferências do mesmo dia: 4.786 competições e 420 partes, nas seis confederações e nas
+revisão a fundo e pelas 2ª, 3ª e 4ª reconferências do mesmo dia: 4.786 competições e 420 partes, nas seis confederações e nas
 competições mundiais.
 
 ## 1. Os arquivos
@@ -81,7 +81,7 @@ atrás das ligas (D-298). Na camada 7, as nacionais de todos os países vêm ant
 | 5 | 2ª divisão nacional ativa, inclusive a feita de ligas paralelas ou regionais (Gales, Bósnia, Tchecoslováquia de 1977 a 1993, Botsuana, as NPL da Austrália, os regionais do Mali), inclusive a dos países que não existem mais (DDR-Liga, Druga savezna liga, Pervaya liga SSSR, 2. československá liga), como na camada 3. Numa subdivisão, só entra a liga de divisão 2 que é o topo dela; a 2ª divisão de uma ilha ou de um estado que tem 1ª fica na camada 9, depois da 1ª (RC5-546). Os estaduais do Brasil ficam fora, porque seguem a divisão do estado; a Série B fica nesta camada (RC5-559). |
 | 6 | Internacionais de zona (CECAFA, Golfo, ASEAN, UNAF, Mitropa, Copa Latina, Aldao...), ativas e extintas, de entidades que não são a confederação. No MUNDO, o passo 4. |
 | 7 | 1ªs divisões de outra época: ligas nacionais de divisão 1 extintas (o topo de outra época ou um campeonato paralelo) e as ligas regionais, estaduais e locais que foram o topo do país antes do título nacional. |
-| 8 | 2ªs divisões e copas principais de outra época (D-298): as ligas nacionais e regionais de divisão 2 extintas (inclusive as que juntas formavam o 2º nível, como as Regionalligen alemãs de 1963-74 e as 2. Oberligen) e a copa principal de cada época, antecessora sem unificação da copa da camada 4 (lista à mão em `COPA_EPOCA`, 38 copas, como a Independence Cup e Mosi Cup da Zâmbia, a Swazi Cup, a Crown Prince Cup saudita, as copas antigas de Bermudas, do Marrocos e de Aruba, a Coupe d'Algérie de 1957-1962, o Campeonato de Portugal de 1922-1938, a Australia Cup de 1962-1968, a NSL Cup, o Torneo República do Paraguai e a Copa Tower). As copas das repúblicas soviéticas ficam na camada 13: os clubes de cima jogavam a Copa da URSS. A SASF Cup (federação paralela da África do Sul) também. |
+| 8 | 2ªs divisões e copas principais de outra época (D-298): as ligas nacionais e regionais de divisão 2 extintas (inclusive as que juntas formavam o 2º nível, como as Regionalligen alemãs de 1963-74 e as 2. Oberligen) e a copa principal de cada época, antecessora sem unificação da copa da camada 4 (lista à mão em `COPA_EPOCA`, 58 copas, como a Independence Cup e Mosi Cup da Zâmbia, a Swazi Cup, a Crown Prince Cup saudita, as copas antigas de Bermudas, do Marrocos e de Aruba, a Coupe d'Algérie de 1957-1962, o Campeonato de Portugal de 1922-1938, a Australia Cup de 1962-1968, a NSL Cup, o Torneo República do Paraguai, a Copa Tower, o Campeonato de Apertura do Chile, a Challenge Trophy do Canadá e as copas antigas da Coreia, de Taiwan e de Curaçao). As copas das repúblicas soviéticas e iugoslavas ficam na camada 13: os clubes de cima jogavam a copa da URSS ou da Iugoslávia. Também ficam na 13 a SASF Cup (federação paralela da África do Sul), a President's Cup coreana (paralela ao campeonato nacional) e a Copa República paraguaia de 1964-1966 (um jogo entre dois campeões, RC5-569). |
 | 9 | 3ª a 5ª divisão ativas, e as ligas regionais e estaduais ativas (fase 4a do plano). |
 | 10 | Outros torneios nacionais ativos (supercopa, copa da liga, outras copas) e as internacionais menores ativas (supercopa de dois países, bilaterais) (fase 4b). A ANFA National League do Nepal entra aqui à mão (D-302). |
 | 11 | Copas regionais e estaduais ativas (fase 4c). |
@@ -97,9 +97,11 @@ as camadas dadas à mão também são escolhas à mão, em `INTERNACIONAL`, `MAR
 
 **Números de camada nas decisões** (RC5-561): as decisões usam a numeração do dia em que foram tomadas. A de hoje (16
 camadas, desde a 2ª reconferência de 30/12/2026) corresponde assim:
-- **Numeração de 11 camadas** (a 1ª ordem, antes da D-274): 3 = copa principal (hoje 4).
-- **D-274 a D-277** (logo depois da 1ª ordem): "copa da camada 3" = hoje 4; "2ªs paralelas na camada 4" = hoje 5; "logo
-  depois da camada 4" (as 1ªs de outra época) = hoje 7.
+- **Numeração de 11 camadas** (a 1ª ordem, a das D-274, D-275 e D-282; RC5-568): 1 = hoje 1 e 2; 2 = 3; 3 = 4; 4 = 5;
+  5 = 9; 6 = 10; 7 = 11; 8 = 13; 9 = 14; 10 = 15; 11 = 16. Por isso a "cauda da camada 2" da D-282 (Niue e Palau) é hoje
+  a 3, e a "camada 6" da D-274 e da D-275 (as outras copas e os torneios menores) é hoje a 10.
+- **D-277** (que criou a camada das 1ªs de outra época): "2ªs paralelas na camada 4" = hoje 5; "logo depois da camada 4"
+  = hoje 7.
 - **Numeração de 15 camadas** (de e7eb66540 a D-302): 8 a 15 de então = 9 a 16 de hoje. Por isso "camadas 12 e 13" da D-298
   = hoje 13 e 14, e "camada 9" da D-302 = hoje 10. As camadas 1 a 7 não mudaram. A ordem do Guilherme vale acima de qualquer uma: se ele mandar outra, siga a dele.
 
@@ -182,7 +184,7 @@ O ano da 1ª e da última edição.
 - **Temporada que cruza o ano** usa o ano em que começou: 1952/53 é `1952`.
 - **O período no nome segue a fonte** (RC5-558): `Vidéki bajnokság (1924-1926)` tem `fim` 1925, porque a última
   temporada é 1925/26. Os anos que valem são `inicio` e `fim`. Nas partes que continuam (fim `atual`), o nome é
-  `(desde AAAA)`, como nas linhas da D-301: `Central League (desde 2022)`.
+  `(desde AAAA)`, como nas linhas da D-301: `Central League (desde 2021)`.
 - **`fim`:** `atual` quando a competição ainda existe; `?` quando não se sabe (ver `intermitente`, abaixo).
 - **`inicio` vazio** quando não se sabe.
 - **Edição começada e não terminada** conta no `fim`.

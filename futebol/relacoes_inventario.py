@@ -1205,16 +1205,16 @@ REVISAO_PARTES = {
      "Grupo Central League do pacote nzl-2 (ligas regionais da Nova Zelândia, 2º nível, cujo slug está na linha "
      "Northern League): 1970-1999 e 2005-2020 (1978-1979 só a tabela). O título é da Central League, não da "
      "Northern; os anos que faltam (1968-1969) ficam na linha Central League.", True),
-    ("", "Central League (desde 2022)", "New Zealand National League",
-     "Fase regional da National League desde 2022: grupo Central League da fase regional do pacote nzl-1 (3 vagas "
-     "na fase de campeonato). O título é regional, mas os jogos já estão no nzl-1. 2021 entra no nzl-1 como edição só com a fase regional (D-304).", True),
+    ("", "Central League (desde 2021)", "New Zealand National League",
+     "Fase regional da National League desde 2021 (2021 só a fase regional, sem campeão, D-304): grupo Central League da fase regional do pacote nzl-1 (3 vagas "
+     "na fase de campeonato). O título é regional, mas os jogos já estão no nzl-1.", True),
     ("", "Southern League (1970-2019)", "Northern League",
      "Grupos Southern League, Southern League Norte e Sul e a decisão no pacote nzl-2 (2º nível, slug na linha "
      "Northern League) de 1970 a 1999 (jogos desde 1980), e a 2ª fase Southern League de 2018-2019. O título é da "
      "Southern League; 1968-1969 ficam na linha Southern League.", True),
-    ("", "Southern League (desde 2022)", "New Zealand National League",
-     "Fase regional da National League desde 2022: grupo Southern League da fase regional do pacote nzl-1 (2 vagas"
-     " na fase de campeonato). O título é regional, mas os jogos já estão no nzl-1. 2021 entra no nzl-1 como edição só com a fase regional (D-304).", True),
+    ("", "Southern League (desde 2021)", "New Zealand National League",
+     "Fase regional da National League desde 2021 (2021 só a fase regional, sem campeão, D-304): grupo Southern League da fase regional do pacote nzl-1 (2 vagas"
+     " na fase de campeonato). O título é regional, mas os jogos já estão no nzl-1.", True),
     ("", "NRFL Championship (desde 2021)", "Northern League",
      "Grupo NRFL Championship do pacote nzl-2 (2º nível, slug na linha Northern League) de 2021 a 2026. 1965-2020 "
      "ficam na linha NRFL Championship.", True),
@@ -2610,9 +2610,24 @@ for _pais, _uf_nome in [
     ("COD", "Coupe de l'ARSC"), ("MLI", "Coupe du Soudan Français"), ("GUI", "Coupe Vadier"),
     ("NIG", "Coupe du Gouvernement du Niger"), ("GNB", "Taça da Guiné"), ("HAI", "Coupe Borno"),
     ("SLV", "Torneo de Copa de El Salvador"), ("SLV", "Copa El Salvador"), ("ARU", "Koningin Wilhelmina Wisselbeker"),
-    ("ARU", "Koningin Juliana Beker"), ("PAR", "Copa República (1964-1966)"), ("PAR", "Torneo República"),
+    ("ARU", "Koningin Juliana Beker"), ("PAR", "Torneo República"),
     ("DEN", "Danmarkspokalturneringen"), ("SUI", "Och-Cup"), ("POR", "Campeonato de Portugal (1922-1938)"),
     ("AUS", "Australia Cup (1962-1968)"), ("AUS", "NSL Cup"), ("JAM", "All-Island Knockout Championship"),
     ("UGA", "UFA Cup"), ("PHI", "PFF National Men's Club Championship"),
 ]:
     COPA_EPOCA.setdefault(_pais, []).append(("", _uf_nome))
+
+# RC5-565 (4º recado da revisão, 30/12/2026): mais copas principais de outra época pelo mesmo critério. A Copa República
+# do Paraguai de 1964-1966 saiu (RC5-569): era um jogo entre dois campeões, não a copa principal. A President's Cup coreana,
+# paralela ao campeonato nacional, fica na 13. As copas das repúblicas soviéticas e iugoslavas também.
+for _pais, _nome in [
+    ("CHI", "Campeonato de Apertura de Chile"), ("CHN", "Chinese FA Cup (1956-1992)"),
+    ("KOR", "All Joseon Football Championship"), ("KOR", "Korean National Football Championship"),
+    ("TPE", "CTFA Cup"), ("TPE", "Chung Cheng Cup"), ("VGB", "Terry Evans Knockout Cup"),
+    ("CUW", "Koningin Wilhelmina Wisselbeker"), ("CUW", "Koningin Juliana Wisselbeker"), ("NAM", "Mainstay Cup"),
+    ("ZIM", "Austen Cup"), ("CMR", "Coupe du Cameroun (1941-1959)"), ("CAN", "Challenge Trophy"),
+    ("ESP", "Copa de la Coronación"), ("AUT", "Niederösterreichischer Cup (1915-1918)"), ("FRA", "Coupe de France du CFI"),
+    ("KEN", "Girouard Cup"), ("MTQ", "Coupe Théolade"), ("NCA", "Copa de Nicaragua"), ("TCA", "TCIFA FA Cup"),
+    ("NCL", "Coupe Gillespie"),
+]:
+    COPA_EPOCA.setdefault(_pais, []).append(("", _nome))

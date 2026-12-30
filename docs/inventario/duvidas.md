@@ -3202,3 +3202,10 @@ A revisão conferiu o cdedbc9c2 e abriu 10 achados, todos feitos (ids no COMECE-
 13, porque não eram a copa principal do país (os clubes de cima jogavam a Copa da URSS; a SASF era federação paralela). As
 8 partes com fim atual passaram a "(desde AAAA)" (RC5-558). Ficam INVU1-014 e INVR-012.
 
+## 4ª reconferência do inventário (30/12/2026)
+
+Parecer da revisão: o inventário está pronto para ser a base da coleta. Os 5 achados novos foram feitos (ids no COMECE-AQUI,
+seção 7). A COPA_EPOCA tem agora 58 copas: mais 21 (RC5-565), e a Copa República paraguaia de 1964-1966 saiu (RC5-569). As 8
+"a ver" entraram porque a observação de cada uma diz que veio antes da copa da camada 4. A President's Cup coreana fica na
+13: era paralela ao campeonato nacional, que entrou. As copas das repúblicas iugoslavas ficam na 13, como as soviéticas.
+

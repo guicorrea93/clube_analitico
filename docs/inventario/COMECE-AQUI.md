@@ -310,6 +310,26 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
+**4ª reconferência do inventário (30/12/2026, feita):** a revisão conferiu o 75a286c18 (os 10 ids e os 2 consertos certos,
+nenhuma regressão) e deu o parecer: o inventário está pronto para ser a base da coleta nas 6 confederações e no MUNDO.
+Abriu 5 achados, nenhum alto. Feitos os 5:
+- **RC5-565:** mais 21 copas na COPA_EPOCA, que tem agora 58.
+  - As 13 fortes: Campeonato de Apertura do Chile, Chinese FA Cup (1956-1992), All Joseon e Korean National Football
+    Championship, CTFA Cup e Chung Cheng Cup, Terry Evans Knockout Cup, as duas copas de Curaçao, Mainstay Cup, Austen
+    Cup, Coupe du Cameroun (1941-1959) e Challenge Trophy.
+  - As 8 "a ver", decididas pela observação (todas vieram antes da copa da camada 4): Copa de la Coronación,
+    Niederösterreichischer Cup (1915-1918), Coupe de France du CFI, Girouard Cup, Coupe Théolade, Copa de Nicaragua,
+    TCIFA FA Cup e Coupe Gillespie (esta mantém a marca "sem fonte").
+  - Ficam na 13, com o motivo no guia: a President's Cup coreana (paralela) e as copas das repúblicas soviéticas e
+    iugoslavas.
+- **RC5-566:** as duas linhas de La Paz dizem "1950 a 1957" e "topo até 1957".
+- **RC5-567:** as partes Central e Southern League passam a "(desde 2021)", inicio 2021. As observações da Northern,
+  Central e Southern League dizem que 2021 já está no nzl-1.
+- **RC5-568:** no guia 2.1, a tabela inteira da numeração de 11 camadas (a "cauda da camada 2" da D-282 é hoje a 3).
+- **RC5-569:** a Copa República (1964-1966) do Paraguai sai da COPA_EPOCA e volta à 13 (era um jogo entre dois campeões).
+- **Ficam abertos:** INVU1-014 e INVR-012.
+Total sem mudança: 4.786 competições e 420 partes.
+
 **3ª reconferência do inventário (30/12/2026, feita):** a revisão conferiu o cdedbc9c2 (37 dos 39 corrigidos, nenhuma
 regressão de linha) e abriu 10 achados novos (1 alto). Feitos os 10:
 - **RC5-554 (alto):** La Paz: a parte do bol-1 passa a (1950-1957), com o Torneo Integrado de 1954-1957, e a linha da lista
