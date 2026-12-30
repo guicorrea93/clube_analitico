@@ -1,0 +1,33 @@
+### bra-ms-1: edições base 48, novo 48
+1985
+  p3: Ubiratan -> Douradense
+  ordem mudou em 2 posições: 3:Douradense 4:Ubiratan
+1995
+  ordem mudou em 3 posições: 9:Comercial-MS 10:Operário de Dourados 11:Paranaibense
+1998
+  ordem mudou em 10 posições: 5:Comercial-MS 6:Cassilandense 7:União-MS 8:Botafogo (Aquidauana) 9:Independente (Sidrolândia) 10:Ponta Porã 11:Marítimos 18:Pantanal 19:Maracaju 20:ARBA
+2000
+  ordem mudou em 6 posições: 9:Taveirópolis 10:CENE 11:Operário-MS 12:Mundo Novo EC 15:União-MS 16:Maracaju
+2001
+  ajustes: (('Moreninhas', '-3'),) -> ()
+  ordem mudou em 4 posições: 9:Pantanal 10:Mundo Novo EC 11:Riachuelo (Corumbá) 12:Maracaju
+  pontos: Moreninhas 4->7
+2002
+  ajustes: (('Moreninhas', '1'), ('Ponta Porã', '-1')) -> (('Moreninhas', '1'),)
+  ordem mudou em 2 posições: 11:Operário-MS 12:Coxim
+  pontos: Ponta Porã 22->23
+2003
+  ajustes: (('Pantanal', '-3'),) -> ()
+  ordem mudou em 4 posições: 10:União-MS 11:Paranaibense 12:Ivinhema AC 13:Maracaju
+  pontos: Pantanal 10->13
+2007
+  ordem mudou em 2 posições: 5:Coxim 6:Corumbaense
+2008
+  ajustes: (('Misto', '2'),) -> ()
+  ordem mudou em 4 posições: 7:Comercial-MS 8:Operário-MS 14:Rio Verde-MS 15:Aquidauanense
+  pontos: Misto 48->46
+2009
+  ordem mudou em 3 posições: 6:CENE 7:Nova Andradina 8:Misto
+2021
+  ajustes: (('Costa Rica EC', '-3'),) -> ()
+  pontos: Costa Rica EC 42->45

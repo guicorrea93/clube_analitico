@@ -1,0 +1,38 @@
+#### bra-rr-1 .../coleta/bra-rr-1/pacote/classificacao_final.csv | 476 ++++++++++----------- |  1 file changed, 238 insertions(+), 238 deletions(-)
+  partidas mudadas por campos: {}
+#### bra-ro-1 .../coleta/bra-ro-1/pacote/classificacao_final.csv | 608 ++++++++++----------- |  1 file changed, 304 insertions(+), 304 deletions(-)
+  partidas mudadas por campos: {}
+#### bra-pi-1 .../coleta/bra-pi-1/pacote/classificacao_final.csv | 782 ++++++++++----------- |  data/coleta/bra-pi-1/pacote/gols.csv               |   4 +- |  2 files changed, 393 insertions(+), 393 deletions(-)
+  partidas mudadas por campos: {}
+  gol SAIU ('2004-0065', 'River-PI', 'Sílvio p', '', '', 'normal', 'RSSSF')
+  gol SAIU ('2004-0065', 'Parnaíba', 'Alcimar p', '', '', 'normal', 'RSSSF')
+  gol ENTROU ('2004-0065', 'River-PI', 'Sílvio', '', '', 'penalti', 'RSSSF')
+  gol ENTROU ('2004-0065', 'Parnaíba', 'Alcimar', '', '', 'penalti', 'RSSSF')
+#### bra-ac-1 .../coleta/bra-ac-1/pacote/classificacao_final.csv | 604 ++++++++++----------- |  data/coleta/bra-ac-1/pacote/fases.csv              |   2 +- |  data/coleta/bra-ac-1/pacote/partidas.csv           |  42 +- |  data/coleta/bra-ac-1/pacote/tabelas_publicadas.csv |  14 +- |  4 files changed, 331 insertions(+), 331 deletions(-)
+  partidas mudadas por campos: {('fase',): 21}
+  fases.csv: -1 +1
+    - 2003,3,Segunda fase,liga,,pontos_corridos,
+    + 2003,3,2º Turno,liga,,pontos_corridos,
+  tabelas_publicadas.csv: -7 +7
+    - 2003,Segunda fase,,1,Rio Branco,Rio Branco-AC,6,5,1,0,18,1,16,https://rsssfbrasil.com/tablesae/ac2003.htm
+    - 2003,Segunda fase,,2,Vasco da Gama,Vasco da Gama-AC,6,4,0,2,13,8,12,https://rsssfbrasil.com/tablesae/ac2003.htm
+    - 2003,Segunda fase,,3,Juventus,Juventus-AC,6,3,1,2,9,8,10,https://rsssfbrasil.com/tablesae/ac2003.htm
+    - 2003,Segunda fase,,4,ADESG,ADESG,6,3,1,2,13,13,10,https://rsssfbrasil.com/tablesae/ac2003.htm
+    - 2003,Segunda fase,,5,Andirá,Andirá-AC,6,2,0,4,7,10,6,https://rsssfbrasil.com/tablesae/ac2003.htm
+    - 2003,Segunda fase,,6,Independência,Independência,6,1,1,4,8,14,4,https://rsssfbrasil.com/tablesae/ac2003.htm
+    - 2003,Segunda fase,,7,Atlético,Atlético-AC,6,1,0,5,5,19,3,https://rsssfbrasil.com/tablesae/ac2003.htm
+    + 2003,2º Turno,,1,Rio Branco,Rio Branco-AC,6,5,1,0,18,1,16,https://rsssfbrasil.com/tablesae/ac2003.htm
+    + 2003,2º Turno,,2,Vasco da Gama,Vasco da Gama-AC,6,4,0,2,13,8,12,https://rsssfbrasil.com/tablesae/ac2003.htm
+    + 2003,2º Turno,,3,Juventus,Juventus-AC,6,3,1,2,9,8,10,https://rsssfbrasil.com/tablesae/ac2003.htm
+    + 2003,2º Turno,,4,ADESG,ADESG,6,3,1,2,13,13,10,https://rsssfbrasil.com/tablesae/ac2003.htm
+    + 2003,2º Turno,,5,Andirá,Andirá-AC,6,2,0,4,7,10,6,https://rsssfbrasil.com/tablesae/ac2003.htm
+    + 2003,2º Turno,,6,Independência,Independência,6,1,1,4,8,14,4,https://rsssfbrasil.com/tablesae/ac2003.htm
+    + 2003,2º Turno,,7,Atlético,Atlético-AC,6,1,0,5,5,19,3,https://rsssfbrasil.com/tablesae/ac2003.htm
+#### bra-es-1 .../coleta/bra-es-1/pacote/classificacao_final.csv | 1276 ++++++++++---------- |  1 file changed, 638 insertions(+), 638 deletions(-)
+  partidas mudadas por campos: {}
+#### bra-to-1 .../coleta/bra-to-1/pacote/classificacao_final.csv | 312 ++++++++++----------- |  1 file changed, 156 insertions(+), 156 deletions(-)
+  partidas mudadas por campos: {}
+#### bra-ap-1 .../coleta/bra-ap-1/pacote/classificacao_final.csv | 576 ++++++++++----------- |  data/coleta/bra-ap-1/pacote/edicoes.csv            |  16 +- |  data/coleta/bra-ap-1/pacote/partidas.csv           |   2 +- |  3 files changed, 297 insertions(+), 297 deletions(-)
+  partida 1975-0033 São José-AP x Trem {'fonte': ('RSSSF Brasil', 'Futebol Nacional')}
+  partidas mudadas por campos: {('fonte',): 1}
+  edicoes.csv: -8 +8

@@ -200,6 +200,9 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-265 (Brasil, SE 1999, 29/12, prova nova contra a D-262):** vice Lagartense (A): o quadrangular final da página dá "2) Lagartense 8, 3) Itabaiana Coritiba 6" e a Wikipédia dá o Lagartense; o Futebol Nacional guardado não traz vice.
 - **D-266 (regra comum, 30/12):** pendência que não tem como ser analisada, depois de procurar de verdade em fontes novas, fecha "por falta de prova": o pacote fica como está, com as notas que já existem; o motivo e as fontes tentadas ficam escritos; o item reabre se aparecer fonte nova. No achados.csv, situação nova "sem-prova". Primeiros: NZL1-004 e NZLC-005 (Oceania, 8e68b1db).
 - **D-267 (América do Sul, per-1 1931 e 1933, 30/12):** vale a tabela oficial publicada (D-74), com os pontos de bônus da liga de reservas como ajuste de pontos e nota (A); o 3º passa a Alianza Frigorífico (1931) e Ciclista Lima (1933).
+- **D-268 (regra comum da ordem, 30/12):** clube isento de uma fase não perde por não tê-la jogado: entre os que chegaram à mesma fase, a ordem é pelos pontos da última fase de liga que todos jogaram (A), não pela campanha toda. Casos: AM 2002, MG 1999 e 2000, PA 2003, RN 2013, RS 1978, 2000, 2001 e 2002, SE 2002 (RC5-487).
+- **D-269 (Brasil, SC 2015, 30/12):** o Guarani de Palhoça é o 2º rebaixado de 2015 (caiu no campo, Wikipédia), com a nota de que ficou na 1ª divisão em 2016 pela desistência do Hermann Aichinger (A) (RC5-430).
+- **D-270 (Brasil, TO 2003, 30/12):** vale a classificação final da página (D-263 item 4), não a fase alcançada da BRTO1-004 (A).
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -4044,6 +4047,14 @@ achados RC5 do BR20 (BA 2022 e AM 2019 rebaixados; PR 1926 e SE 1999).
 | D | Competição | Pergunta | Resposta |
 |---|---|---|---|
 | D-267 | per-1 | 1931 e 1933: a tabela oficial soma o bônus da liga de reservas; somar? | A: somar, como ajuste de pontos com nota (**respondida 30/12**) |
+
+## Decisões novas (30/12/2026, Brasil: isento, SC 2015 e TO 2003)
+
+| D | Competição | Pergunta | Resposta |
+|---|---|---|---|
+| D-268 | regra comum da ordem | O clube isento da 1ª fase fica atrás de quem jogou a preliminar (campanha toda)? | A: não; vale a última fase de liga comum (**respondida 30/12**) |
+| D-269 | bra-sc-1 | 2015: o 2º rebaixado é o Guarani de Palhoça? | A: sim, com nota da permanência em 2016 (**respondida 30/12**) |
+| D-270 | bra-to-1 | 2003: 6º e 7º pela fase alcançada (BRTO1-004) ou pela página (D-263)? | A: pela página (**respondida 30/12**) |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

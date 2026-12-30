@@ -675,3 +675,17 @@ Abertos por dono: Europa 141, Brasil 77, banco e painel 72, América do Sul 39, 
   da página), RC5-476 (médio, per-1 1931 e 1933, D-267: somar o bônus da liga de reservas), RC5-477 (baixo).
 - **Decisões:** D-266 (fechado por falta de prova, "sem-prova"; Oceania sem abertos) e D-267.
 - Recados: 30/12 (7) ao agente 1 e 30/12 (2) à América do Sul.
+
+## 39. Brasil: 2º parecer de 29/12 (d372daa31, 5d8e9cac6, f0a64d701), reconferência de 30/12/2026
+
+- **BR21 a BR25:** 77 ids contra o site: 24 corrigidos, 53 abertos; os 5 altos corrigidos (BA 2022, AM 2019, pódio, PR 1926,
+  SE 1999). **O Brasil fica sem nenhum alto** (68 abertos). A ordem da D-263 devolveu 91 dos 131 terceiros estragados pela parte C;
+  dos 72 que mudam contra o site, 66 estão certos. Novos RC5-478 a 492 (médios: isento da 1ª fase, punição fora da chave, SC 2022,
+  MA 1974, a tabela final da página que o pacote não usa em 14 terceiros, SE 1953/1954/1989, MS 2003, PB 1996).
+- **Decisões:** D-268 (o isento: a última fase de liga comum), D-269 (SC 2015 Guarani de Palhoça rebaixado, com nota), D-270
+  (TO 2003 pela tabela da página).
+- Recarregam pelo f0a64d701: 18 estaduais, a A2, as Séries C e D e a Copa; esperam am, ba, ma, mg, pa, rn, rs, sc, se.
+  Recados: 30/12 ao Brasil e 30/12 (8) ao agente 1. Roteiro: `revisao/RC6/brutos/brief-br-30-12.md`.
+
+`achados.csv` em 30/12 (7): 3423 achados, 372 abertos (28 altos, 129 médios, 215 baixos), 2561 corrigidos, 488 `nao-e-erro`, 2 `sem-prova`.
+Abertos por dono: europa 141, banco-painel 72, brasil 68, sulamerica 43, asia 22, africa 20, concacaf 6.

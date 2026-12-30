@@ -1,0 +1,174 @@
+
+##################### bra-rr-1
+edições: 73 -> 73
+classificação:
+  1978 pódio: ['Atlético Roraima', 'GAS', 'River-RR'] -> ['Atlético Roraima', 'GAS', 'Baré']
+  1983 ordem: [(6, 'Progresso-RR', 'Rio Negro-RR'), (7, 'São Raimundo-RR', 'Progresso-RR'), (8, 'Rio Negro-RR', 'São Raimundo-RR')]
+  2004 ordem: [(5, 'Progresso-RR', 'Náutico-RR'), (6, 'Náutico-RR', 'Progresso-RR'), (7, 'Rio Negro-RR', 'GAS'), (8, 'GAS', 'Rio Negro-RR')]
+  2024 pódio: ['GAS', 'São Raimundo-RR', 'River-RR'] -> ['GAS', 'São Raimundo-RR', 'Monte Roraima']
+partidas: 1011 -> 1011
+  partida_id com outro jogo: 0 []
+  ids sumidos: [] novos: []
+  observação de partida mudou: 0
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (1803, {'normal': 1664, 'penalti': 103, 'falta': 12, 'contra': 24}, 2, 1) -> (1803, {'normal': 1664, 'penalti': 103, 'falta': 12, 'contra': 24}, 2, 1)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 0 (novos desde fa589a5a9: [])
+
+##################### bra-ro-1
+edições: 82 -> 82
+classificação:
+  1975 pódio: ['Moto Clube-RO', 'Flamengo-RO', 'Ferroviário-RO'] -> ['Moto Clube-RO', 'Flamengo-RO', 'Ypiranga-RO']
+  1976 ordem: [(5, 'Cruzeiro-RO', 'São Domingos-RO'), (6, 'São Domingos-RO', 'Flamengo-RO'), (7, 'Flamengo-RO', 'Cruzeiro-RO')]
+  1983 ordem: [(5, 'Comercial (V)', 'Ypiranga-RO'), (6, 'Ypiranga-RO', 'Vera Cruz (Ji-Paraná)'), (7, 'Vera Cruz (Ji-Paraná)', 'Comercial (V)')]
+  1984 ordem: [(9, 'Corinthians (Cacoal)', 'Ypiranga (JP)'), (10, 'Ypiranga (JP)', 'Corinthians (Cacoal)')]
+  1985 ordem: [(6, 'Vera Cruz (Ji-Paraná)', 'Corinthians (Cacoal)'), (7, 'Corinthians (Cacoal)', 'Vera Cruz (Ji-Paraná)')]
+  1991 ordem: [(4, 'Flamengo-RO', 'Operário-RO'), (5, 'Operário-RO', 'Flamengo-RO')]
+  1999 ordem: [(6, 'Guajará', 'União Cacoalense'), (7, 'União Cacoalense', 'Guajará')]
+  2003 pódio: ['União Cacoalense', 'CFA', 'Ji-Paraná'] -> ['União Cacoalense', 'CFA', 'Guajará']
+  2004 ordem: [(7, 'Pimentense', 'Shallon'), (8, 'Shallon', 'Pimentense')]
+  2017 ordem: [(5, 'Ariquemes', 'Rondoniense'), (6, 'Rondoniense', 'Ariquemes')]
+  2023 pódio: ['Gazin Porto Velho EC', 'Ji-Paraná', 'União Cacoalense'] -> ['Gazin Porto Velho EC', 'Ji-Paraná', 'Real Ariquemes']
+partidas: 2106 -> 2106
+  partida_id com outro jogo: 0 []
+  ids sumidos: [] novos: []
+  observação de partida mudou: 0
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (2004, {'normal': 1875, 'contra': 29, 'penalti': 78, 'falta': 22}, 6, 0) -> (2004, {'normal': 1875, 'contra': 29, 'penalti': 78, 'falta': 22}, 6, 0)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 0 (novos desde fa589a5a9: [])
+
+##################### bra-pi-1
+edições: 128 -> 128
+classificação:
+  1980 ordem: [(5, 'Parnaíba', 'Picos'), (6, 'Picos', 'Parnaíba')]
+  1984 ordem: [(7, 'Parnaíba', 'Caiçara'), (8, 'Caiçara', 'Parnaíba')]
+  1987 ordem: [(4, 'Tiradentes-PI', 'Comercial-PI'), (6, 'Comercial-PI', 'Tiradentes-PI')]
+  1988 ordem: [(7, 'Comercial-PI', 'Piauí'), (8, 'Piauí', 'Comercial-PI'), (9, 'Auto Esporte-PI', 'Tiradentes-PI'), (10, 'Tiradentes-PI', 'Auto Esporte-PI')]
+  1989 ordem: [(6, 'Parnaíba', 'Paysandu-PI'), (7, 'Paysandu-PI', 'Parnaíba')]
+  1990 ordem: [(4, 'Comercial-PI', '4 de Julho'), (5, '4 de Julho', 'Comercial-PI')]
+  1991 ordem: [(7, 'Corisabbá', 'Auto Esporte-PI'), (8, 'Auto Esporte-PI', 'Corisabbá')]
+  1998 ordem: [(5, 'Parnaíba', 'Caiçara'), (7, 'Caiçara', 'River-PI'), (8, 'River-PI', 'Parnaíba')]
+  2000 ordem: [(5, 'Parnaíba', 'Corisabbá'), (6, 'Corisabbá', 'Parnaíba')]
+  2003 ordem: [(5, 'Oeiras AC', 'Comercial-PI'), (6, 'Comercial-PI', 'Piauí'), (7, '4 de Julho', 'Oeiras AC'), (8, 'Picos', '4 de Julho'), (9, 'Piauí', 'Picos')]
+  2005 ordem: [(6, 'Oeiras AC', '4 de Julho'), (7, '4 de Julho', 'Oeiras AC')]
+  2006 pódio: ['Parnaíba', 'Barras', 'Piauí'] -> ['Parnaíba', 'Barras', '4 de Julho']
+  2014 ordem: [(6, 'Barras', '4 de Julho'), (7, '4 de Julho', 'Barras')]
+partidas: 3658 -> 3658
+  partida_id com outro jogo: 0 []
+  ids sumidos: [] novos: []
+  observação de partida mudou: 0
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (2333, {'normal': 2170, 'penalti': 111, 'contra': 31, 'falta': 21}, 4, 0) -> (2333, {'normal': 2168, 'penalti': 113, 'contra': 31, 'falta': 21}, 4, 0)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 1 (novos desde fa589a5a9: [])
+
+##################### bra-ac-1
+edições: 98 -> 98
+classificação:
+  1984 ordem: [(5, 'Vasco da Gama-AC', 'Amapá-AC'), (6, 'Amapá-AC', 'Vasco da Gama-AC')]
+  1994 ordem: [(7, 'Grêmio Acreano', 'ADESG'), (8, 'ADESG', 'Grêmio Acreano')]
+  2001 pódio: ['Vasco da Gama-AC', 'Rio Branco-AC', 'Andirá-AC'] -> ['Vasco da Gama-AC', 'Rio Branco-AC', 'Independência']
+  2003 ordem: [(5, 'Andirá-AC', 'Independência'), (6, 'Independência', 'Atlético-AC'), (7, 'Atlético-AC', 'Andirá-AC')]
+  2008 ordem: [(4, 'Independência', 'Plácido de Castro'), (5, 'Plácido de Castro', 'Independência')]
+  2009 ordem: [(8, 'Independência', 'ADESG'), (9, 'ADESG', 'Independência')]
+  2020 ordem: [(5, 'Andirá-AC', 'Náuas'), (6, 'Náuas', 'SC Humaitá'), (7, 'SC Humaitá', 'Andirá-AC')]
+partidas: 1764 -> 1764
+  MUDOU 2003 ADESG x Atlético-AC [2003-06-21]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 ADESG x Rio Branco-AC [2003-06-08]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Andirá-AC x ADESG [2003-06-27]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Andirá-AC x Juventus-AC [2003-06-20]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Andirá-AC x Rio Branco-AC [2003-06-13]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Andirá-AC x Vasco da Gama-AC [2003-06-10]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Atlético-AC x Andirá-AC [2003-07-08]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Atlético-AC x Rio Branco-AC [2003-06-24]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Atlético-AC x Vasco da Gama-AC [2003-06-17]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Independência x ADESG [2003-06-13]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Independência x Andirá-AC [2003-07-01]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Independência x Atlético-AC [2003-07-04]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Independência x Vasco da Gama-AC [2003-06-24]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Juventus-AC x ADESG [2003-06-17]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Juventus-AC x Atlético-AC [2003-06-10]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Juventus-AC x Independência [2003-06-27]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Juventus-AC x Rio Branco-AC [2003-07-01]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Juventus-AC x Vasco da Gama-AC [2003-07-08]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Rio Branco-AC x Independência [2003-06-20]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Rio Branco-AC x Vasco da Gama-AC [2003-07-11]: fase:'Segunda fase'->'2º Turno'
+  MUDOU 2003 Vasco da Gama-AC x ADESG [2003-07-04]: fase:'Segunda fase'->'2º Turno'
+  partida_id com outro jogo: 0 []
+  ids sumidos: [] novos: []
+  observação de partida mudou: 0
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (2452, {'normal': 2299, 'contra': 31, 'penalti': 104, 'falta': 18}, 7, 12) -> (2452, {'normal': 2299, 'contra': 31, 'penalti': 104, 'falta': 18}, 7, 12)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 0 (novos desde fa589a5a9: [])
+
+##################### bra-es-1
+edições: 110 -> 110
+classificação:
+  1919 pódio: ['Rio Branco-ES', 'Vitória-ES', 'São Cristóvão-ES'] -> ['Rio Branco-ES', 'Vitória-ES', 'Moscoso']
+  1921 pódio: ['Rio Branco-ES', 'Vitória-ES', 'América-ES'] -> ['Rio Branco-ES', 'Vitória-ES', 'Moscoso']
+  1926 ordem: [(6, 'Moscoso', 'Uruguaiano'), (7, 'Uruguaiano', 'Moscoso')]
+  1929 ordem: [(4, 'Botafogo de Vitória', 'Santo Antônio-ES'), (5, 'Santo Antônio-ES', 'Botafogo de Vitória')]
+  1956 ordem: [(4, 'Caxias-ES', 'Vale do Rio Doce'), (5, 'Vale do Rio Doce', 'Caxias-ES')]
+  1957 ordem: [(6, 'Americano-ES', 'Ferroviário-ES'), (7, 'Ferroviário-ES', 'Americano-ES')]
+  1970 ordem: [(7, 'Industrial-ES', 'Santos de Barra de São Francisco'), (8, 'Santos de Barra de São Francisco', 'Industrial-ES')]
+  1973 ordem: [(4, 'Industrial-ES', 'Santo Antônio-ES'), (5, 'Santo Antônio-ES', 'Industrial-ES')]
+  1976 ordem: [(5, 'São Mateus', 'São Silvano'), (7, 'São Silvano', 'São Mateus'), (8, 'Caxias-ES', 'Guarapari'), (9, 'Guarapari', 'Caxias-ES')]
+  1977 ordem: [(5, 'Vitória-ES', 'Santos de Barra de São Francisco'), (7, 'Santo Antônio-ES', 'Vitória-ES'), (8, 'Santos de Barra de São Francisco', 'Santo Antônio-ES'), (11, 'Veneciano', 'Caxias-ES'), (12, 'Caxias-ES', 'III de Maio'), (13, 'III de Maio', 'Veneciano')]
+  1980 ordem: [(6, 'Estrela do Norte', 'Barrense'), (7, 'Barrense', 'Estrela do Norte')]
+  1989 ordem: [(5, 'Guarapari', 'Ibiraçu'), (7, 'Ibiraçu', 'Guarapari')]
+  1990 ordem: [(4, 'Muniz Freire', 'Rio Branco-ES'), (5, 'Rio Branco-ES', 'Muniz Freire'), (6, 'Estrela do Norte', 'Vitória-ES'), (7, 'Ibiraçu', 'Estrela do Norte'), (8, 'Vitória-ES', 'Ibiraçu')]
+  1991 ordem: [(8, 'Guarapari', 'Estrela do Norte'), (9, 'Estrela do Norte', 'Guarapari'), (12, 'Comercial de Alegre', 'Aracruz'), (13, 'Aracruz', 'Comercial de Alegre')]
+  1992 ordem: [(9, 'Muniz Freire', 'Rio Pardo-ES'), (10, 'Rio Pardo-ES', 'Muniz Freire'), (17, 'Ipiranga de Afonso Cláudio', 'Colatina'), (18, 'Colatina', 'Ipiranga de Afonso Cláudio')]
+  1993 ordem: [(6, 'Estrela do Norte', 'Desportiva-ES'), (7, 'Desportiva-ES', 'Estrela do Norte'), (9, 'Alfredo Chaves', 'São Mateus'), (10, 'São Mateus', 'Alfredo Chaves'), (12, 'Colatina', 'Rio Pardo-ES'), (13, 'Rio Pardo-ES', 'Colatina')]
+  1995 ordem: [(9, 'Colatina', 'Alfredo Chaves'), (10, 'Alfredo Chaves', 'Comercial de Alegre'), (11, 'Comercial de Alegre', 'Colatina')]
+  1996 ordem: [(9, 'São Mateus', 'Comercial de Alegre'), (10, 'Comercial de Alegre', 'São Mateus')]
+  1998 ordem: [(5, 'Serra', 'Aracruz'), (6, 'Aracruz', 'Serra'), (7, 'Comercial de Alegre', 'Mimosense'), (8, 'Mimosense', 'Comercial de Alegre')]
+  1999 ordem: [(9, 'Aracruz', 'Comercial de Alegre'), (10, 'Comercial de Alegre', 'Aracruz')]
+  2000 pódio: ['Desportiva-ES', 'Serra', 'Rio Branco-ES'] -> ['Desportiva-ES', 'Serra', 'Estrela do Norte']
+  2004 ordem: [(6, 'CTE Colatina', 'Vilavelhense'), (7, 'Vilavelhense', 'CTE Colatina')]
+  2007 pódio: ['Linhares FC', 'Jaguaré', 'Vilavelhense'] -> ['Linhares FC', 'Jaguaré', 'Colatinense']
+  2014 ordem: [(6, 'Real Noroeste', 'Desportiva-ES'), (7, 'Desportiva-ES', 'Real Noroeste')]
+  2017 ordem: [(7, 'Desportiva-ES', 'Real Noroeste'), (8, 'Rio Branco-ES', 'Desportiva-ES'), (9, 'Real Noroeste', 'Rio Branco-ES')]
+  2022 ordem: [(7, 'Desportiva-ES', 'Vilavelhense'), (8, 'Vilavelhense', 'Desportiva-ES')]
+  2026 ordem: [(5, 'Rio Branco-ES', 'Real Noroeste'), (6, 'Real Noroeste', 'Rio Branco-ES')]
+partidas: 5527 -> 5527
+  partida_id com outro jogo: 0 []
+  ids sumidos: [] novos: []
+  observação de partida mudou: 0
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (3343, {'normal': 3296, 'penalti': 12, 'contra': 34, 'falta': 1}, 1, 12) -> (3343, {'normal': 3296, 'penalti': 12, 'contra': 34, 'falta': 1}, 1, 12)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 24 (novos desde fa589a5a9: [])
+
+##################### bra-to-1
+edições: 34 -> 34
+classificação:
+  2026 ordem: [(4, 'Araguaína', 'Capital FC'), (5, 'Bela Vista-TO', 'Araguaína'), (6, 'Capital FC', 'Bela Vista-TO')]
+partidas: 1874 -> 1874
+  partida_id com outro jogo: 0 []
+  ids sumidos: [] novos: []
+  observação de partida mudou: 0
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (1818, {'normal': 1676, 'contra': 19, 'penalti': 113, 'falta': 10}, 2, 0) -> (1818, {'normal': 1676, 'contra': 19, 'penalti': 113, 'falta': 10}, 2, 0)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 0 (novos desde fa589a5a9: [])
+
+##################### bra-ap-1
+edições: 81 -> 81
+  1945 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Bola n@ Área (D-194 A);' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); era amadora (o profissionalismo começa em 1991); vice: Panair (o Macapá), pela Wikipédia e pelo Bola n@ Área (D-194 A); o Futebol Nacional não dá o vi'
+  1952 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Bola n@ Área (D-194 A);' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); era amadora (o profissionalismo começa em 1991); campeão o Trem, então Trem Beneficente (o Futebol Nacional escreve "Trem Beneficente"); vice: Macapá,'
+  1960 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Bola n@ Área (D-194 A);' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); era amadora (o profissionalismo começa em 1991); vice: Trem, pela Wikipédia e pelo Bola n@ Área (D-194 A); o Futebol Nacional não dá o vice'
+  1969 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Bola n@ Área (D-194 A);' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); era amadora (o profissionalismo começa em 1991); vice: Ypiranga, pela Wikipédia e pelo Bola n@ Área (D-194 A); o Futebol Nacional não dá o vice'
+  1979 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Bola n@ Área (D-194 A);' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); era amadora (o profissionalismo começa em 1991); vice: Trem, pela Wikipédia e pelo Bola n@ Área (D-194 A); o Futebol Nacional não dá o vice'
+  1981 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Bola n@ Área (D-194 A);' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); era amadora (o profissionalismo começa em 1991); vice: Independente, pela Wikipédia e pelo Bola n@ Área (D-194 A); o Futebol Nacional não dá o vice'
+  1982 observacao: 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); vice pela Wikipédia e pelo Bola n@ Área (D-194 A);' -> 'edição sem jogos em nenhuma fonte; campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); era amadora (o profissionalismo começa em 1991); vice: Amapá, pela Wikipédia e pelo Bola n@ Área (D-194 A); o Futebol Nacional não dá o vice'
+  1989 observacao: 'edição só com campeão e vice (o Futebol Nacional tem uns poucos jogos, sem a final); campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); ' -> 'edição só com campeão e vice (o Futebol Nacional tem uns poucos jogos, sem a final); campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional); era amadora (o profissionalismo começa em 1991); vice: Amapá, pela Wikipédia e pelo Bola n@ Área (D-'
+classificação:
+  1964 pódio: ['Juventus-AP', 'Amapá', 'Santana'] -> ['Juventus-AP', 'Santana', 'Amapá']
+  1976 pódio: ['Ypiranga-AP', 'Santana', 'Guarany-AP'] -> ['Ypiranga-AP', 'Santana', 'Amapá']
+  2003 ordem: [(4, 'Trem', 'Cristal'), (5, 'Amapá', 'Trem'), (6, 'Cristal', 'Amapá')]
+  2009 ordem: [(4, 'Ypiranga-AP', 'São Paulo-AP'), (6, 'São Paulo-AP', 'Ypiranga-AP'), (7, 'Trem', 'Oratório'), (8, 'Oratório', 'Trem')]
+  2011 pódio: ['Trem', 'Santos-AP', 'Mazagão'] -> ['Trem', 'Santos-AP', 'Oratório']
+partidas: 1377 -> 1377
+  partida_id com outro jogo: 0 []
+  ids sumidos: [] novos: []
+  observação de partida mudou: 0
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (1434, {'normal': 1309, 'contra': 26, 'penalti': 69, 'falta': 30}, 11, 0) -> (1434, {'normal': 1309, 'contra': 26, 'penalti': 69, 'falta': 30}, 11, 0)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 0 (novos desde fa589a5a9: [])

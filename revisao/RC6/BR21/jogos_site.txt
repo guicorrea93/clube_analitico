@@ -1,0 +1,193 @@
+
+######## bra-sc-1: 10376 -> 10376
+  1951 MUDOU: 1952-04-27 Criciúma 0-1 Hercílio Luz awd [Quartas de final]  =>  1952-04-27 Criciúma - Hercílio Luz awd [Quartas de final]
+  2000 MUDOU: 2000-03-19 Marcílio Dias 1-0 Fraiburgo awd [Primeira fase]  =>  2000-03-19 Marcílio Dias - Fraiburgo awd [Primeira fase]
+  2008 MUDOU: 2008-03-16 Hermann Aichinger 0-3 Avaí awd [Segunda fase]  =>  2008-03-16 Hermann Aichinger - Avaí awd [Segunda fase]
+  TOTAL partida_id mudados: 0; datas mudadas: 0
+
+######## bra-sp-1: 21849 -> 21849
+  TOTAL partida_id mudados: 0; datas mudadas: 0
+
+######## bra-pa-1: 4664 -> 4664
+  2006 MUDOU: 2005-12-14 Castanhal 1-0 Tiradentes-PA awd [Fase preliminar]  =>  2005-12-14 Castanhal - Tiradentes-PA awd [Fase preliminar]
+  TOTAL partida_id mudados: 0; datas mudadas: 0
+
+######## bra-al-1: 3928 -> 3928
+  1927 DATA: 1927-09-11 CRB - Flamengo-AL awd [Fase única]  =>  vazia
+  1927 DATA: 1927-09-11 Tiradentes-AL - Flamengo-AL awd [Fase única]  =>  vazia
+  1940 MUDOU: ---------- Barroso 0-2 Nordeste awd [2º Turno]  =>  ---------- Barroso - Nordeste awd [2º Turno]
+  2004 partida_id com outro jogo/jogo com outro id: 2 de 74
+  2004 DATA: 2004-05-09 Coruripe 3-2 Corinthians-AL  [Final]  =>  vazia
+  2008 DATA: 2008-04-20 ASA 2-2 CRB  [2º Turno - Semifinal]  =>  vazia
+  2008 DATA: 2008-04-20 CSA 1-1 Coruripe  [2º Turno - Semifinal]  =>  vazia
+  2025 FASE: 2025-04-02 CSA 0-0 CSE  [Primeira fase] grupo '' => 'Torneio extra' grupo ''
+  2025 FASE: 2025-04-06 CSE 0-1 CSA  [Primeira fase] grupo '' => 'Torneio extra' grupo ''
+  TOTAL partida_id mudados: 2; datas mudadas: 5
+
+######## bra-am-1: 3755 -> 3755
+  2007 MUDOU: 2007-05-10 Princesa 1-0 Rio Negro-AM awd [2º Turno - Semifinal]  =>  2007-05-10 Princesa - Rio Negro-AM awd [2º Turno - Semifinal]
+  2020 DATA: 2020-02-17 Fast-AM 3-0 Iranduba  [Segunda fase]  =>  2021-02-17
+  2020 DATA: 2020-02-21 Iranduba 2-4 São Raimundo  [Segunda fase]  =>  2021-02-21
+  2020 DATA: 2020-02-24 São Raimundo 1-0 Fast-AM  [Segunda fase]  =>  2021-02-24
+  2020 DATA: 2020-02-15 Amazonas 2-1 Nacional-AM  [Segunda fase]  =>  2021-02-15
+  2020 DATA: 2020-02-19 Penarol-AM 0-0 Nacional-AM  [Segunda fase]  =>  2021-02-19
+  2020 DATA: 2020-02-21 Manaus FC 1-0 Amazonas  [Segunda fase]  =>  2021-02-21
+  2020 DATA: 2020-02-23 Penarol-AM 3-0 Amazonas  [Segunda fase]  =>  2021-02-23
+  2020 DATA: 2020-02-23 Nacional-AM 0-1 Manaus FC  [Segunda fase]  =>  2021-02-23
+  2020 DATA: 2020-02-25 Manaus FC 2-0 Penarol-AM  [Segunda fase]  =>  2021-02-25
+  2020 DATA: 2020-02-27 Manaus FC 2-0 Fast-AM  [Semifinal]  =>  2021-02-27
+  2020 DATA: 2020-02-27 São Raimundo 0-1 Penarol-AM  [Semifinal]  =>  2021-02-27
+  2020 DATA: 2020-03-01 São Raimundo 0-1 Fast-AM  [Disputa do 3º lugar]  =>  2021-03-01
+  2020 DATA: 2020-03-01 Manaus FC 1-1 Penarol-AM  [Final]  =>  2021-03-01
+  TOTAL partida_id mudados: 0; datas mudadas: 13
+
+######## bra-ba-1: 8635 -> 8638
+  1953 JOGO ENTROU: 1953-0041 1953-09-26 Ypiranga-BA - Guarany-BA awd [2º Turno]
+  1953 partida_id com outro jogo/jogo com outro id: 23 de 64
+  1960 JOGO ENTROU: 1960-0036 1960-10-23 Bahia - Fluminense-BA awd [1º Turno]
+  1960 JOGO ENTROU: 1960-0043 1960-11-20 Botafogo-BA - Fluminense-BA awd [2º Turno]
+  1960 partida_id com outro jogo/jogo com outro id: 38 de 75
+  1997 DATA: 1997-05-28 Juazeiro 1-1 Bahia  [Semifinal]  =>  1997-05-29
+  1997 DATA: 1997-05-28 Poções 0-4 Vitória  [Semifinal]  =>  1997-05-29
+  1997 DATA: 1997-05-31 Bahia 4-2 Juazeiro  [Semifinal]  =>  1997-06-01
+  1997 DATA: 1997-05-31 Vitória 2-1 Poções  [Semifinal]  =>  1997-06-02
+  1999 partida_id com outro jogo/jogo com outro id: 4 de 59
+  1999 DATA: 1999-03-15 Bahia 1-1 Camaçari  [Semifinal]  =>  1999-05-15
+  1999 DATA: 1999-03-15 Vitória 1-0 Poções  [Semifinal]  =>  1999-05-16
+  TOTAL partida_id mudados: 65; datas mudadas: 6
+
+######## bra-go-1: 8759 -> 8759
+  1953 MUDOU: 1953-05-31 Atlético-GO 1-0 Anapolina awd [Fase única]  =>  1953-05-31 Atlético-GO - Anapolina awd [Fase única]
+  1997 MUDOU: 1997-03-05 Aparecidense 1-0 América-GO awd [Primeira fase]  =>  1997-03-05 Aparecidense - América-GO awd [Primeira fase]
+  1998 MUDOU: 1998-04-26 Itumbiara 0-1 Goiás awd [Quartas de final]  =>  1998-04-26 Itumbiara - Goiás awd [Quartas de final]
+  2000 MUDOU: 2000-03-15 Aparecida-GO 0-1 Goiânia awd [Primeira fase]  =>  2000-03-15 Aparecida-GO - Goiânia awd [Primeira fase]
+  TOTAL partida_id mudados: 0; datas mudadas: 0
+
+######## bra-mg-1: 11516 -> 11516
+  1933 DATA: 1933-12-10 América-MG 4-1 Retiro  [Fase única]  =>  1934-01-21
+  1970 NOMES: Atl. Três Corações -> Atlético Três Corações; Nacional Atl. Muriaé -> Nacional de Muriaé
+  1971 NOMES: Atl. Três Corações -> Atlético Três Corações; Nacional Atl. Muriaé -> Nacional de Muriaé
+  1972 NOMES: Atl. Três Corações -> Atlético Três Corações; Nacional Atl. Muriaé -> Nacional de Muriaé
+  1973 NOMES: Atl. Três Corações -> Atlético Três Corações; Nacional Atl. Muriaé -> Nacional de Muriaé
+  1974 NOMES: Nacional Atl. Muriaé -> Nacional de Muriaé; Atl. Três Corações -> Atlético Três Corações
+  1975 NOMES: Nacional Atl. Muriaé -> Nacional de Muriaé
+  1976 NOMES: Nacional Atl. Muriaé -> Nacional de Muriaé; 13 De Maio -> 13 de Maio
+  1977 NOMES: Nacional Atl. Muriaé -> Nacional de Muriaé
+  1978 NOMES: Nacional Atl. Muriaé -> Nacional de Muriaé
+  1979 NOMES: Nacional Atl. Muriaé -> Nacional de Muriaé
+  1980 NOMES: Nacional Atl. Muriaé -> Nacional de Muriaé; Atl. Três Corações -> Atlético Três Corações
+  1987 NOMES: Atl. Três Corações -> Atlético Três Corações
+  1993 NOMES: Atl. Três Corações -> Atlético Três Corações
+  1994 NOMES: Atl. Três Corações -> Atlético Três Corações
+  TOTAL partida_id mudados: 0; datas mudadas: 1
+
+######## bra-pe-1: 9329 -> 9329
+  1985 MUDOU: 1985-05-12 Ferroviário do Recife 0-1 Íbis awd [1º Turno - Desempate]  =>  1985-05-12 Ferroviário do Recife - Íbis awd [1º Turno - Desempate]
+  2000 JOGO SAIU: 2000-0070 2000-04-22 Ferroviário Serra Talhada 0-3 Santa Cruz  [Segunda fase]
+  2000 JOGO ENTROU: 2000-0070 2000-04-22 Ferroviário Serra Talhada 0-3 Vitória das Tabocas  [Segunda fase]
+  TOTAL partida_id mudados: 0; datas mudadas: 0
+
+######## bra-pr-1: 14560 -> 14570
+  1926 JOGO SAIU: 1926-0017 1926-11-07 Coritiba 13-1 Paraná SC  [Segunda fase]
+  1926 JOGO ENTROU: 1926-0004 1926-05-09 Palestra Itália 2-1 Athletico-PR  [Primeira fase]
+  1926 JOGO ENTROU: 1926-0012 1926-06-13 Coritiba - Campo Alegre awd [Primeira fase]
+  1926 JOGO ENTROU: 1926-0014 1926-06-20 Palestra Itália - Campo Alegre awd [Primeira fase]
+  1926 JOGO ENTROU: 1926-0017 1926-08-01 Palestra Itália - Paraná SC awd [Primeira fase]
+  1926 JOGO ENTROU: 1926-0021 1926-09-12 Athletico-PR - Campo Alegre awd [Primeira fase]
+  1926 JOGO ENTROU: 1926-0022 1926-10-31 Palestra Itália - Água Verde awd [Segunda fase]
+  1926 JOGO ENTROU: 1926-0031 1927-01-23 Athletico-PR - Água Verde awd [Segunda fase]
+  1926 partida_id com outro jogo/jogo com outro id: 21 de 31
+  1935 JOGO ENTROU: 1935-0026 1935-09-29 Nacional de Curitiba - Ferroviário-PR awd [1º Turno]
+  1935 JOGO ENTROU: 1935-0030 1935-10-20 Nacional de Curitiba - Britânia awd [1º Turno]
+  1935 partida_id com outro jogo/jogo com outro id: 8 de 35
+  1963 JOGO ENTROU: 1963-0261 1963-09-29 Cambará - Santa Mariana awd [2º Turno]
+  1963 JOGO ENTROU: 1963-0283 ---------- Cambará - Santa Mariana awd [2º Turno]
+  1963 partida_id com outro jogo/jogo com outro id: 133 de 395
+  1963 DATA: 1963-11-17 Guarani (Bandeirantes) 1-3 Cambará  [2º Turno]  =>  vazia
+  1979 MUDOU: 1979-03-28 Athletico-PR 1-0 Umuarama awd [Primeira fase]  =>  1979-03-28 Athletico-PR - Umuarama awd [Primeira fase]
+  1980 NOMES: Toledo -> Toledo FC
+  1996 NOMES: Maringá -> Maringá FC 1995; Toledo -> Toledo FC
+  2000 MUDOU: 2000-04-05 Londrina 0-1 Coritiba awd [Primeira fase]  =>  2000-04-05 Londrina - Coritiba awd [Primeira fase]
+  2022 MUDOU: 2022-01-22 FC Cascavel 3-0 Rio Branco-PR  [Primeira fase]  =>  2022-01-22 FC Cascavel - Rio Branco-PR awd [Primeira fase]
+  TOTAL partida_id mudados: 162; datas mudadas: 1
+
+######## bra-rs-1: 12887 -> 12887
+  1979 DATA: 1979-04-01 Brasil de Pelotas 1-0 Bagé  [1º Turno]  =>  1979-04-04
+  1979 DATA: 1979-04-01 Caxias 1-1 Esportivo-RS  [1º Turno]  =>  1979-04-04
+  1979 DATA: 1979-04-01 Estrela-RS 1-1 Gaúcho  [1º Turno]  =>  1979-04-04
+  1979 DATA: 1979-04-01 SE São Borja 0-0 São Paulo-RS  [1º Turno]  =>  1979-04-05
+  1979 DATA: 1979-04-01 Avenida 2-1 Guarany de Bagé  [1º Turno]  =>  1979-04-05
+  1979 DATA: 1979-04-01 Cachoeira 0-0 Riograndense  [1º Turno]  =>  1979-04-05
+  1979 DATA: 1979-04-01 Novo Hamburgo 1-0 14 de Julho-PF  [1º Turno]  =>  1979-04-05
+  1979 DATA: 1979-04-01 Inter de Santa Maria 0-0 Juventude  [1º Turno]  =>  1979-04-05
+  1979 DATA: 1979-04-01 Grêmio 3-1 Farroupilha  [1º Turno]  =>  1979-04-05
+  1995 partida_id com outro jogo/jogo com outro id: 24 de 320
+  1995 DATA: 1995-04-12 Ypiranga-RS 1-0 Internacional  [Primeira fase]  =>  1995-04-15
+  1995 DATA: 1995-04-15 Ypiranga-RS 1-0 Internacional  [Fase final]  =>  1995-07-19
+  2003 MUDOU: 2003-04-27 Palmeirense 1-0 São Gabriel awd [Primeira fase]  =>  2003-04-27 Palmeirense - São Gabriel awd [Primeira fase]
+  2003 MUDOU: 2003-05-18 Palmeirense 0-1 Esportivo-RS awd [Primeira fase]  =>  2003-05-18 Palmeirense - Esportivo-RS awd [Primeira fase]
+  TOTAL partida_id mudados: 24; datas mudadas: 11
+
+######## bra-rj-1: 14088 -> 14087
+  1997 JOGO SAIU: 1997-0028 1997-02-23 Botafogo 4-1 Fluminense  [1º Turno]
+  1997 partida_id com outro jogo/jogo com outro id: 102 de 112
+  1997 DATA: 1997-01-22 Vasco 1-1 Volta Redonda  [1º Turno]  =>  1997-01-19
+  1997 DATA: 1997-02-02 Fluminense 1-4 Botafogo  [1º Turno]  =>  1997-02-23
+  1997 DATA: 1997-03-02 Madureira 2-0 Volta Redonda  [1º Turno]  =>  1997-03-01
+  1997 DATA: 1997-03-05 Flamengo 7-0 Madureira  [1º Turno]  =>  1997-03-06
+  1997 DATA: 1997-03-19 Madureira 2-4 Bangu  [1º Turno]  =>  1997-03-22
+  1997 DATA: 1997-03-19 Fluminense 0-0 Barreira  [1º Turno]  =>  1997-03-18
+  1997 DATA: 1997-05-07 Flamengo 1-1 Botafogo  [Terceira fase]  =>  1997-05-10
+  1998 partida_id com outro jogo/jogo com outro id: 63 de 85
+  1998 DATA: 1998-01-25 Madureira 0-0 Friburguense  [Primeira fase]  =>  1998-01-24
+  1998 DATA: 1998-02-01 Madureira 3-1 América-RJ  [Primeira fase]  =>  1998-01-31
+  1998 DATA: 1998-02-14 América-RJ 2-0 Volta Redonda  [Primeira fase]  =>  1998-02-15
+  1998 DATA: 1998-03-10 Madureira 3-2 Botafogo  [Primeira fase]  =>  1998-03-07
+  1998 DATA: 1998-03-10 Vasco 4-3 Fluminense  [Primeira fase]  =>  1998-03-08
+  1998 DATA: 1998-03-18 Vasco 5-0 Americano-RJ  [Primeira fase]  =>  1998-02-01
+  1998 DATA: 1998-03-22 Botafogo 0-2 Friburguense  [Primeira fase]  =>  1998-03-24
+  1998 DATA: 1998-04-01 Vasco 1-0 Bangu  [Primeira fase]  =>  1998-01-18
+  1998 DATA: 1998-04-01 Madureira 2-2 Americano-RJ  [Primeira fase]  =>  1998-04-02
+  1998 DATA: 1998-04-08 Bangu 2-1 Fluminense  [Primeira fase]  =>  1998-04-05
+  1998 DATA: 1998-05-06 Americano-RJ 1-0 Madureira  [Segunda fase]  =>  1998-05-07
+  1998 DATA: 1998-05-13 Vasco 2-0 Madureira  [Segunda fase]  =>  1998-04-29
+  1998 DATA: 1998-05-13 Bangu 0-0 Americano-RJ  [Segunda fase]  =>  1998-05-12
+  1998 DATA: 1998-05-17 Botafogo 2-0 Americano-RJ  [Segunda fase]  =>  1998-05-16
+  2015 FASE: 2015-04-23 Nova Iguaçu 0-3 Boavista-RJ  [Segunda fase] grupo '' => 'Torneio de rebaixamento' grupo ''
+  2015 FASE: 2015-04-26 Boavista-RJ 2-0 Nova Iguaçu  [Segunda fase] grupo '' => 'Torneio de rebaixamento' grupo ''
+  TOTAL partida_id mudados: 165; datas mudadas: 21
+
+######## bra-ce-1: 8603 -> 8603
+  TOTAL partida_id mudados: 0; datas mudadas: 0
+
+######## bra-mt-1: 4027 -> 4034
+  1942 JOGO ENTROU: 1942-0003 1942-04-26 Mixto 1-1 3º Distrito  [Fase única]
+  1942 JOGO ENTROU: 1942-0006 1942-05-10 Dom Bosco-MT 4-2 3º Distrito  [Fase única]
+  1942 JOGO ENTROU: 1942-0008 1942-05-24 Americano-MT 5-2 3º Distrito  [Fase única]
+  1942 JOGO ENTROU: 1942-0010 1942-06-07 Paulistano-MT 2-0 3º Distrito  [Fase única]
+  1942 JOGO ENTROU: 1942-0014 1942-07-05 3º Distrito 5-1 Estado Novo  [Fase única]
+  1942 JOGO ENTROU: 1942-0018 1942-08-05 Mixto 5-5 3º Distrito  [Fase única]
+  1942 JOGO ENTROU: 1942-0021 1942-08-23 Dom Bosco-MT 8-0 3º Distrito  [Fase única]
+  1942 partida_id com outro jogo/jogo com outro id: 13 de 22
+  1996 MUDOU: 1996-04-21 Cáceres 0-1 EC Operário-MT awd [Primeira fase]  =>  1996-04-21 Cáceres - EC Operário-MT awd [Primeira fase]
+  2000 MUDOU: 2000-06-03 União-MT 0-1 Sinop awd [Segunda fase]  =>  2000-06-03 União-MT - Sinop awd [Segunda fase]
+  TOTAL partida_id mudados: 13; datas mudadas: 0
+
+######## bra-sp-2: 9214 -> 9214
+  TOTAL partida_id mudados: 0; datas mudadas: 0
+
+######## bra-serie-c: 8703 -> 8703
+  1995 NOMES: Paraíso -> Intercap
+  1999 NOMES: Dom Pedro -> Real Brasília
+  2000 NOMES: Dom Pedro -> Real Brasília
+  2001 NOMES: Atl. Três Corações -> Atlético Três Corações
+  2008 NOMES: Dom Pedro -> Real Brasília
+  TOTAL partida_id mudados: 0; datas mudadas: 0
+
+######## bra-serie-d: 6032 -> 6032
+  TOTAL partida_id mudados: 0; datas mudadas: 0
+
+######## bra-copa-do-brasil: 4165 -> 4165
+  2000 NOMES: Dom Pedro -> Real Brasília
+  2009 NOMES: Dom Pedro -> Real Brasília
+  TOTAL partida_id mudados: 0; datas mudadas: 0

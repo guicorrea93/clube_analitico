@@ -1,0 +1,9 @@
+bra-se-1 mudam de jogo: 6 ['1999-0054', '1999-0055', '1999-0077', '1999-0078', '1999-0079', '1999-0080'] | sumidos: ['1999-0081'] | novos: []
+   1999-0054 ('1999', 'Vasco-SE', 'Estanciano', '1', '0', '') -> ('1999', 'Sergipe', 'Coritiba-SE', '1', '0', '1999-06-29')
+   1999-0055 ('1999', 'Sergipe', 'Coritiba-SE', '1', '0', '') -> ('1999', 'Vasco-SE', 'Estanciano', '1', '0', '')
+   1999-0077 ('1999', 'Coritiba-SE', 'Sergipe', '0', '3', '1999-05-11') -> ('1999', 'Sergipe', 'Coritiba-SE', '1', '0', '1999-05-01')
+   1999-0078 ('1999', 'Sergipe', 'Lagartense', '4', '0', '1999-06-13') -> ('1999', 'Coritiba-SE', 'Sergipe', '0', '3', '1999-05-11')
+   1999-0079 ('1999', 'Confiança', 'Sergipe', '1', '1', '1999-07-08') -> ('1999', 'Sergipe', 'Lagartense', '4', '0', '1999-06-13')
+   1999-0080 ('1999', 'Sergipe', 'Coritiba-SE', '1', '0', '') -> ('1999', 'Confiança', 'Sergipe', '1', '1', '1999-07-08')
+bra-df-1 mudam de jogo: 0 [] | sumidos: [] | novos: []
+bra-ms-1 mudam de jogo: 0 [] | sumidos: [] | novos: []

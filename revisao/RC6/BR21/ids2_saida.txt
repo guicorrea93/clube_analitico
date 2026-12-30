@@ -1,0 +1,121 @@
+## bra-sp-1
+  1969 {'clubes+data': 10, 'clubes': 19}
+      1969-0065 1969-03-22 Portuguesa Santista 2-3 Juventus-SP => 1969-03-22 Palmeiras 3-2 Santos 
+      1969-0067 1969-03-23 Paulista 0-3 Corinthians => 1969-03-23 Ferroviária-SP 1-1 América-SP 
+  1988 {'clubes+data': 7, 'clubes': 6}
+      1988-0171 1988-05-22 Corinthians 2-0 São Bento => 1988-05-22 Santo André 2-2 Portuguesa 
+      1988-0172 1988-05-22 Santo André 2-2 Portuguesa => 1988-05-22 São José-SP 3-0 América-SP 
+  1994 {'clubes': 90, 'clubes+data': 29}
+      1994-0002 1994-01-23 Palmeiras 1-1 Rio Branco-SP => 1994-01-23 Portuguesa 1-3 Corinthians 
+      1994-0003 1994-01-23 Portuguesa 1-3 Corinthians => 1994-01-23 Guarani 1-2 América-SP 
+  1995 {'clubes': 41, 'clubes+data': 69}
+      1995-0011 1995-02-05 Corinthians 0-0 Santos => 1995-02-05 Rio Branco-SP 2-1 Juventus-SP 
+      1995-0012 1995-02-05 Rio Branco-SP 2-1 Juventus-SP => 1995-02-05 Guarani 3-0 Ferroviária-SP 
+  1998 {'clubes': 7, 'clubes+data': 4, 'data': 1}
+      1998-0020 1998-02-11 Ituano 5-1 União São João => 1998-02-11 Portuguesa Santista 2-1 Juventus-SP 
+      1998-0022 1998-02-14 Portuguesa 5-1 Juventus-SP => 1998-02-14 União São João 2-0 São José-SP 
+      1998-0134 1998-04-18 Palmeiras 1-2 São Paulo => 1998-04-19 Palmeiras 1-2 São Paulo 
+  2004 {'clubes+data': 2, 'clubes': 4}
+      2004-0017 2004-02-08 Atlético Sorocaba 0-0 Portuguesa Santista => 2004-02-08 Rio Branco-SP 1-0 Juventus-SP 
+      2004-0018 2004-02-08 Rio Branco-SP 1-0 Juventus-SP => 2004-02-08 Ponte Preta 0-0 União Barbarense 
+  2014 {'clubes': 44, 'clubes+data': 18}
+      2014-0009 2014-01-19 Ponte Preta 1-3 Ituano => 2014-01-19 Oeste 1-0 Penapolense 
+      2014-0011 2014-01-21 Linense 0-0 Rio Claro => 2014-01-21 Osasco Audax 1-1 Santos 
+## bra-pr-1
+  1926 {'clubes+data': 21, 'clubes': 1}
+      1926-0009 1926-06-06 Britânia 7-0 Paraná SC => 1926-06-06 Água Verde 5-0 Campo Alegre 
+  1935 {'clubes+data': 8}
+  1963 {'clubes+data': 76, 'clubes': 55, 'data+placar': 2}
+      1963-0262 1963-10-13 Sertaneja 2-5 Guarani (Bandeirantes) => 1963-10-13 Santa Mariana 2-0 Platinense 
+      1963-0263 1963-10-13 Andiraense 0-2 Jacarezinho => 1963-10-13 Sertaneja 2-5 Guarani (Bandeirantes) 
+      1963-0391 1964-03-15 Grêmio Maringá 3-1 Cambará => 1964-03-01 Cambará 2-3 Grêmio Maringá 
+      1963-0392 1964-03-22 Ferroviário-PR 4-2 Cambará => 1964-03-08 Cambará 2-3 Ferroviário-PR 
+  1979 {'placar': 1}
+      1979-0054 1979-03-28 Athletico-PR 1-0 Umuarama => 1979-03-28 Athletico-PR - Umuarama awd
+  2000 {'placar': 1}
+      2000-0038 2000-04-05 Londrina 0-1 Coritiba => 2000-04-05 Londrina - Coritiba awd
+  2006 {'clubes': 14}
+      2006-0057 2006-01-11 Coritiba 1-1 Toledo => 2006-01-11 Coritiba 1-1 Toledo 
+      2006-0062 2006-01-15 Toledo 1-2 ADAP => 2006-01-15 Toledo 1-2 ADAP 
+  2008 {'clubes': 23}
+      2008-0006 2008-01-09 Cascavel CR 1-0 Toledo => 2008-01-09 Cascavel CR 1-0 Toledo 
+      2008-0016 2008-01-13 Toledo 4-1 Cianorte => 2008-01-13 Toledo 4-1 Cianorte 
+  2009 {'clubes': 14}
+      2009-0004 2009-01-25 Engenheiro Beltrão 0-0 Toledo => 2009-01-25 Engenheiro Beltrão 0-0 Toledo 
+      2009-0012 2009-01-28 Toledo 1-1 J.Malucelli => 2009-01-28 Toledo 1-1 J.Malucelli 
+  2010 {'clubes': 13}
+      2010-0003 2010-01-17 Toledo 1-1 Athletico-PR => 2010-01-17 Toledo 1-1 Athletico-PR 
+      2010-0011 2010-01-20 Cascavel CR 2-1 Toledo => 2010-01-20 Cascavel CR 2-1 Toledo 
+  2012 {'clubes': 22}
+      2012-0005 2012-01-22 Toledo 0-2 Coritiba => 2012-01-22 Toledo 0-2 Coritiba 
+      2012-0011 2012-01-25 Rio Branco-PR 3-2 Toledo => 2012-01-25 Rio Branco-PR 3-2 Toledo 
+  2013 {'clubes': 22}
+      2013-0003 2013-01-20 Londrina 4-2 Toledo => 2013-01-20 Londrina 4-2 Toledo 
+      2013-0010 2013-01-23 Toledo 0-0 Paraná => 2013-01-23 Toledo 0-0 Paraná 
+  2014 {'clubes': 33}
+      2014-0003 2014-01-19 Operário-PR 1-1 Toledo => 2014-01-19 Operário-PR 1-1 Toledo 
+      2014-0004 2014-01-19 Maringá 2-1 Coritiba => 2014-01-19 Maringá 2-1 Coritiba 
+  2015 {'clubes': 13}
+      2015-0003 2015-02-01 Maringá 1-1 Operário-PR => 2015-02-01 Maringá 1-1 Operário-PR 
+      2015-0007 2015-02-04 Coritiba 3-1 Maringá => 2015-02-04 Coritiba 3-1 Maringá 
+  2016 {'clubes': 23}
+      2016-0002 2016-01-31 Toledo 0-1 Foz do Iguaçu => 2016-01-31 Toledo 0-1 Foz do Iguaçu 
+      2016-0005 2016-01-31 Maringá 1-0 Rio Branco-PR => 2016-01-31 Maringá 1-0 Rio Branco-PR 
+  2017 {'clubes': 11}
+      2017-0002 2017-01-29 PSTC 1-1 Toledo => 2017-01-29 PSTC 1-1 Toledo 
+      2017-0014 2017-02-05 Toledo 2-1 Londrina => 2017-02-05 Toledo 2-1 Londrina 
+  2018 {'clubes': 22}
+      2018-0002 2018-01-20 Athletico-PR 2-1 Maringá => 2018-01-20 Athletico-PR 2-1 Maringá 
+      2018-0006 2018-01-21 Toledo 1-0 FC Cascavel => 2018-01-21 Toledo 1-0 FC Cascavel 
+  2019 {'clubes': 25}
+      2019-0003 2019-01-20 Maringá 1-1 Rio Branco-PR => 2019-01-20 Maringá 1-1 Rio Branco-PR 
+      2019-0005 2019-01-20 FC Cascavel 0-0 Toledo => 2019-01-20 FC Cascavel 0-0 Toledo 
+  2020 {'clubes': 11}
+      2020-0002 2020-01-19 Toledo 0-1 Cianorte => 2020-01-19 Toledo 0-1 Cianorte 
+      2020-0008 2020-01-22 Toledo 1-1 União Beltrão => 2020-01-22 Toledo 1-1 União Beltrão 
+  2021 {'clubes': 23}
+      2021-0003 2021-03-11 Londrina 1-1 Maringá => 2021-03-11 Londrina 1-1 Maringá 
+      2021-0005 2021-03-11 Toledo 0-1 Rio Branco-PR => 2021-03-11 Toledo 0-1 Rio Branco-PR 
+  2022 {'placar': 1, 'clubes': 17}
+      2022-0002 2022-01-22 FC Cascavel 3-0 Rio Branco-PR => 2022-01-22 FC Cascavel - Rio Branco-PR awd
+      2022-0004 2022-01-23 Londrina 2-1 Maringá => 2022-01-23 Londrina 2-1 Maringá 
+      2022-0010 2022-01-27 Maringá 0-0 Athletico-PR => 2022-01-27 Maringá 0-0 Athletico-PR 
+  2023 {'clubes': 15}
+      2023-0003 2023-01-14 Maringá 1-0 Foz do Iguaçu => 2023-01-14 Maringá 1-0 Foz do Iguaçu 
+      2023-0007 2023-01-17 Maringá 2-0 Rio Branco-PR => 2023-01-17 Maringá 2-0 Rio Branco-PR 
+  2024 {'clubes': 17}
+      2024-0003 2024-01-17 Maringá 3-0 Galo Maringá 2020 => 2024-01-17 Maringá 3-0 Galo Maringá 2020 
+      2024-0007 2024-01-20 Maringá 3-0 Andraus => 2024-01-20 Maringá 3-0 Andraus 
+  2025 {'clubes': 17}
+      2025-0006 2025-01-12 Maringá 2-1 São Joseense => 2025-01-12 Maringá 2-1 São Joseense 
+      2025-0010 2025-01-15 Maringá 0-1 Cianorte => 2025-01-15 Maringá 0-1 Cianorte 
+  2026 {'clubes': 8}
+      2026-0003 2026-01-07 Cianorte 3-3 Maringá => 2026-01-07 Cianorte 3-3 Maringá 
+      2026-0007 2026-01-10 Operário-PR 1-1 Maringá => 2026-01-10 Operário-PR 1-1 Maringá 
+## bra-rj-1
+  1997 {'data': 3, 'clubes': 57, 'clubes+data': 42, 'placar': 1}
+      1997-0006 1997-01-22 Vasco 1-1 Volta Redonda => 1997-01-19 Vasco 1-1 Volta Redonda 
+      1997-0111 1997-03-30 Botafogo 1-0 Vasco => 1997-07-05 Vasco 1-0 Botafogo 
+      1997-0011 1997-02-02 Fluminense 1-4 Botafogo => 1997-02-02 Barreira 1-3 Vasco 
+      1997-0013 1997-02-05 Itaperuna 1-0 Americano-RJ => 1997-02-05 Volta Redonda 3-1 Olaria 
+      1997-0028 1997-02-23 Botafogo 4-1 Fluminense => 1997-02-23 Fluminense 1-4 Botafogo 
+  1998 {'clubes+data': 39, 'clubes': 24, 'data': 2}
+      1998-0003 1998-01-25 Olaria 0-0 Volta Redonda => 1998-01-25 América-RJ 1-0 Itaperuna awd
+      1998-0005 1998-01-28 Friburguense 0-0 Olaria => 1998-01-28 Volta Redonda 0-1 América-RJ 
+      1998-0078 1998-05-13 Bangu 0-0 Americano-RJ => 1998-05-12 Bangu 0-0 Americano-RJ 
+      1998-0082 1998-05-17 Botafogo 2-0 Americano-RJ => 1998-05-16 Botafogo 2-0 Americano-RJ 
+## bra-rs-1
+  1979 {'data': 9}
+      1979-0081 1979-04-01 Brasil de Pelotas 1-0 Bagé => 1979-04-04 Brasil de Pelotas 1-0 Bagé 
+      1979-0082 1979-04-01 Caxias 1-1 Esportivo-RS => 1979-04-04 Caxias 1-1 Esportivo-RS 
+  1995 {'clubes+data': 11, 'clubes': 13}
+      1995-0296 1995-07-01 Esportivo-RS 0-2 Internacional => 1995-07-01 Ypiranga-RS 2-1 Juventude 
+      1995-0297 1995-07-01 Ypiranga-RS 2-1 Juventude => 1995-07-01 Grêmio 6-1 Atlético-RS 
+  2003 {'placar': 2}
+      2003-0110 2003-04-27 Palmeirense 1-0 São Gabriel => 2003-04-27 Palmeirense - São Gabriel awd
+      2003-0152 2003-05-18 Palmeirense 0-1 Esportivo-RS => 2003-05-18 Palmeirense - Esportivo-RS awd
+## bra-pe-1
+  1985 {'placar': 1}
+      1985-0042 1985-05-12 Ferroviário do Recife 0-1 Íbis => 1985-05-12 Ferroviário do Recife - Íbis awd
+  2000 {'clubes': 1}
+      2000-0070 2000-04-22 Ferroviário Serra Talhada 0-3 Santa Cruz => 2000-04-22 Ferroviário Serra Talhada 0-3 Vitória das Tabocas 

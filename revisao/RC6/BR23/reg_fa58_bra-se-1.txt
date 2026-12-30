@@ -1,0 +1,95 @@
+### bra-se-1: edições base 103, novo 103
+1943
+  p3: Socialista -> Pirambu
+  ordem mudou em 6 posições: 3:Pirambu 4:Vasco-SE 5:Cotinguiba 6:Paulistano-SE 7:Palestra-SE 8:Socialista
+1945
+  p3: Riachuelo-SE -> Vasco-SE
+  ordem mudou em 2 posições: 3:Vasco-SE 4:Riachuelo-SE
+1946
+  ordem mudou em 9 posições: 4:Cotinguiba 5:Vasco-SE 6:Sergipe 7:Paulistano-SE 8:Rio Branco-SE 9:Riachuelo-SE 10:América-SE 11:Socialista 12:Propriá
+1947
+  p3: Cotinguiba -> Vasco-SE
+  ordem mudou em 2 posições: 3:Vasco-SE 4:Cotinguiba
+1948
+  ordem mudou em 7 posições: 4:Palestra-SE 5:Sergipe 6:Cotinguiba 7:Propriá 8:Rio Branco-SE 9:Atlântico-SE 10:Socialista
+1949
+  p3: Propriá -> Sergipe
+  ordem mudou em 11 posições: 3:Sergipe 4:Pirambu 5:Vasco-SE 6:Paulistano-SE 7:Atlântico-SE 8:Socialista 9:Ipiranga (Maruim) 10:Propriá 11:Riachuelo-SE 12:América-SE 14:Confiança
+1950
+  p3: Socialista -> Pirambu
+  ordem mudou em 8 posições: 3:Pirambu 4:Confiança 5:Riachuelo-SE 6:Sergipe 7:Vasco-SE 8:Palestra-SE 9:Rio Branco-SE 10:Socialista
+1951
+  p3: Itabaiana -> Pirambu
+  ordem mudou em 7 posições: 3:Pirambu 4:Sergipe 5:Cotinguiba 6:Vasco-SE 7:Paulistano-SE 8:Palestra-SE 9:Itabaiana
+1952
+  ordem mudou em 6 posições: 4:Sergipe 5:Vasco-SE 6:Palestra-SE 7:Paulistano-SE 9:Atlético-SE 10:Riachuelo-SE
+1954
+  ordem mudou em 6 posições: 4:Paulistano-SE 5:Sergipe 6:Vasco-SE 7:Cotinguiba 9:Atlético-SE 10:Riachuelo-SE
+1956
+  p3: Passagem -> Sergipe
+  ordem mudou em 9 posições: 3:Sergipe 5:Palestra-SE 6:Madureira-SE 7:Cotinguiba 8:Vasco-SE 9:América-SE 10:Passagem 13:Itabaiana 14:Rio Branco-SE
+1957
+  ordem mudou em 10 posições: 5:Paulistano-SE 6:Madureira-SE 7:Sergipe 8:Atlético-SE 9:Confiança 10:Palestra-SE 11:América-SE 12:Propriá 13:Passagem 14:Rio Branco-SE
+1958
+  p3: Pirambu -> Paulistano-SE
+  ordem mudou em 4 posições: 3:Paulistano-SE 4:Pirambu 5:Cotinguiba 6:Vasco-SE
+1959
+  ordem mudou em 4 posições: 12:Palestra-SE 13:Riachuelo-SE 15:Brasiliense-SE 16:Cantagalo
+1971
+  ordem mudou em 4 posições: 5:Pirambu 6:Vasco-SE 7:Propriá 8:Santa Cruz-SE
+1972
+  ordem mudou em 2 posições: 7:Vasco-SE 8:Pirambu
+1973
+  ordem mudou em 4 posições: 5:Lagarto EC 6:Confiança 7:Estanciano 8:Santa Cruz-SE
+1974
+  p3: Cotinguiba -> Itabaiana
+  ordem mudou em 2 posições: 3:Itabaiana 5:Cotinguiba
+1976
+  ordem mudou em 2 posições: 10:Propriá 11:Estanciano
+1977
+  ordem mudou em 2 posições: 9:América-SE 10:Maruinense
+1981
+  ordem mudou em 2 posições: 6:Pirambu 7:Estanciano
+1985
+  ordem mudou em 2 posições: 4:Estanciano 5:Santa Cruz-SE
+1990
+  p3: Maruinense -> Itabaiana
+  ordem mudou em 2 posições: 3:Itabaiana 4:Maruinense
+1997
+  ajustes: (('Confiança', '5'), ('Itabaiana', '1'), ('Sergipe', '1'), ('Vasco-SE', '3')) -> (('Confiança', '5'), ('Itabaiana', '1'), ('Sergipe', '1'))
+  ordem mudou em 2 posições: 7:Maruinense 8:Vasco-SE
+  pontos: Vasco-SE 37->34
+1998
+  ordem mudou em 2 posições: 6:Confiança 7:Maruinense
+1999
+  vice: Coritiba-SE -> Lagartense
+  p3: Lagartense -> Coritiba-SE
+  njogos: 81 -> 80
+  gols: 222 -> 221
+  vazias: 4 -> 1
+  ordem mudou em 2 posições: 2:Lagartense 3:Coritiba-SE
+  pontos: Sergipe 61->58
+  - jogo ('', 'Sergipe', 'Coritiba-SE', '1', '0', '')
+  - jogo ('', 'Sergipe', 'Coritiba-SE', '1', '0', '')
+  - jogo ('', 'Sergipe', 'Coritiba-SE', '1', '0', '')
+  + jogo ('1999-06-29', 'Sergipe', 'Coritiba-SE', '1', '0', '')
+  + jogo ('1999-05-01', 'Sergipe', 'Coritiba-SE', '1', '0', '')
+  partida_id com outro jogo: 6 (ex.: ['1999-0054', '1999-0055', '1999-0077'])
+2002
+  p3: Sergipe -> Guarany-SE
+  ordem mudou em 5 posições: 3:Guarany-SE 4:Lagartense 6:Sergipe 11:Gararu 12:São Cristóvão (Carmópolis)
+2005
+  ordem mudou em 2 posições: 4:Boca Júnior-SE 5:Olímpico-SE
+2009
+  ordem mudou em 4 posições: 5:São Domingos-SE 6:América-SE 7:Olímpico-SE 8:Guarany-SE
+2014
+  p3: Sergipe -> Estanciano
+  ordem mudou em 2 posições: 3:Estanciano 4:Sergipe
+2016
+  ordem mudou em 2 posições: 4:Boca Júnior-SE 5:Dorense
+2017
+  ordem mudou em 6 posições: 4:Amadense 5:Boca Júnior-SE 6:Dorense 7:Estanciano 8:Frei Paulistano 9:Lagarto
+2018
+  ordem mudou em 2 posições: 4:Lagarto 5:Olímpico-SE
+2024
+  ordem mudou em 2 posições: 5:Dorense 6:Falcon FC

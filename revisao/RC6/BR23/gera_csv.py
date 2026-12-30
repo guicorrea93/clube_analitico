@@ -1,0 +1,43 @@
+"""BR23: grava reconf_BR23.csv e novos_BR23.csv no SCRATCH (só os dois arquivos de saída)."""
+import csv
+S = r"C:\Users\GUILHE~1\AppData\Local\Temp\claude\c--Users-guilhermecorrea-Downloads-Gui-GitHub\a75361b9-f474-4b01-be59-ef64c90aa262\scratchpad\RC6"
+R = [
+ ("BRSE1-008", "aberto", "RECONF 30/12: pacote f0a64d701 igual ao de fa589a5a9 nesses jogos: falta 2005-02-13 Riachuelo-SE 2-2 Olímpico-SE (2005-0005; FN e Bola 1-1; sem nota da divergência) e 2015 semifinal Estanciano 0-1 Confiança em 2015-04-24 (2015-0060; FN 23/04, Bola 22/04); o resto (2005, 2009, 2015, 2018) segue feito; não tratado nas partes 1-3. no ar: sim"),
+ ("BRSE1-012", "aberto", "RECONF 30/12: pacote igual: um cadastro 'Pirambu' (cidade Pirambu), sem as cidades de época; nomes de época só no nomes_fonte e no relatório; não tratado nas partes 1-3. no ar: sim"),
+ ("BRSE1-013", "corrigido", "RECONF 30/12: artilheiros.csv com 2022 Renan Gorne (Confiança) 11 e 2023 Neto Oliveira (Falcon FC) 6, fonte 'Futebol Nacional e Wikipédia pt da edição (BRSE1-013)', iguais à Wikipédia pt e ao FN; 1918, 1922, 1939, 1944, 1955, 2013, 2021 e 2024 seguem sem artilheiro (só o FN). D-75 aplicada: sim. banco/site: falta recarga"),
+ ("BRDF1-007", "aberto", "RECONF 30/12: pacote igual a fa589a5a9: feitos os pênaltis dos 24 empates, o +1 de Guará, Taguatinga e Ceilândia e a regra 3-2-1-0 na observação de 1989; falta a tabela dos turnos com 3-2-1-0 (conferência 1989: 2 conferidas, 6 divergentes). no ar: sim"),
+ ("BRDF1-013", "aberto", "RECONF 30/12: pacote igual: tabelas repetidas em 1962, 1987, 1998 e 2010; não feito, motivo confere (só a conferência usa o rótulo). no ar: não"),
+ ("BRMS1-003", "aberto", "RECONF 30/12: pacote igual: 1999 com os 95 jogos e os placares da página (18/04 Maracaju 1-1 Corinthians, 25/04 Taveirópolis 1-1 Cassilandense, 03/06 Paranaibense 2-1 União-MS; final com 2 jogos); sem 3ª fonte. no ar: sim"),
+ ("BRMS1-007", "aberto", "RECONF 30/12: pacote igual: tabelas repetidas em 1980, 1981, 2001, 2007, 2009, 2021, 2022; 2011 o Grupo B sem rótulo (8 linhas sem grupo); não feito, motivo confere. no ar: não"),
+ ("RC5-287", "aberto", "RECONF 30/12: igual: 12 de 14 feitos; faltam os 2 'apparently': 1954-0006 Cotinguiba 1-1 Confiança (22/05; nota em inglês 'Confiança apparently won the points of this match') e 1998-0056 Sergipe 0-0 Estanciano (sem data; 'apparently awarded to Sergipe') com o placar de campo; as tabelas da página os contam como vitória; não tratado nas partes 1-3. no ar: sim"),
+ ("RC5-365", "corrigido", "RECONF 30/12: 1997 Vasco-SE sem ajuste (7V 13E 11D, 34 p, ajuste 0; 8º); seguem certos 1975 Confiança 27, 2000 Coritiba-SE 21, os bônus de 1997 (Confiança +5, Itabaiana +1, Sergipe +1) e 1998 Lagartense +2 com a nota da página; 3º de 1997 Sergipe (como no recado). banco/site: falta recarga"),
+ ("RC5-450", "corrigido", "RECONF 30/12: 1999 vice Lagartense (2º, 24 J 36 p) e Coritiba-SE 3º (26 J 37 p), como a página ('2) Lagartense 8, 3) Itabaiana Coritiba 6') e a Wikipédia; 80 jogos (81 no site): o Sergipe 1-0 Coritiba-SE da final da 2ª fase e da ida da final do 1º estágio fica uma vez (1999-0077, 'Fase final', 1999-05-01 do FN; a página dá 'May 2nd', sem nota da divergência) e o da 2ª fase do 2º estágio ganha 1999-06-29 (página); sai o 1999-0081; 6 partida_id mudam de jogo (0054, 0055, 0077 a 0080; a lista da parte 3 diz 5). D-265 aplicada: sim. banco/site: falta recarga"),
+]
+with open(S + r"\reconf_BR23.csv", "w", encoding="utf-8", newline="") as f:
+    w = csv.writer(f)
+    w.writerow(["id", "situacao_nova", "nota"])
+    w.writerows(R)
+
+N = [
+ ("BR23-N01", "bra-se-1", "A ordem: finalista da Divisão Principal (RC5-437) e D-247 entre divisões", "1953; 1954", "Sergipe; Paulistano-SE; ADM; Passagem",
+  "pacote f0a64d701: 1953 3º Confiança, 4º ADM (4 J, 5 p), 5º Pirambu, 6º Sergipe (16 J, finalista da Divisão Principal), 9º Passagem (finalista do Interior); no site: Confiança 3º, Sergipe 4º, ADM 9º (o ADM 4º e o Sergipe 6º são novos: pontos por jogo entre a Divisão Principal (8 clubes) e as zonas do Interior (3), caso que a coleta não listou entre os da D-247); 1954 3º Pirambu e 4º Paulistano-SE (finalista da Divisão Principal), como o site",
+  "se1953 'Final division standings': Divisão Principal 1) Vasco 2) Sergipe 3) Confiança (o Sergipe perdeu a final da divisão para o Vasco); Interior 1) Riachuelo 2) Passagem 3) ADM; se1954: Divisão Principal 1) Confiança 2) Paulistano 3) Olímpico. É o caso do RC5-437 (SE 1945, 1956, 1958), que não pegou 1953 e 1954 (as zonas do Interior de 1953 têm 3 clubes) | SUGESTÃO: os finalistas da Divisão Principal à frente dos eliminados antes (D-02; D-74 pela classificação da divisão): 1953 3º Sergipe, 1954 3º Paulistano-SE; as zonas do Interior fora dos pontos por jogo junto com a Divisão Principal (o ADM, 4 jogos, não fica à frente de quem jogou a Divisão Principal inteira); fonte: https://www.rsssfbrasil.com/tablessz/se1953.htm ; https://www.rsssfbrasil.com/tablessz/se1954.htm ; mexer em: coleta/bra-se-1/importar.py classificacao() (alcance da final de divisão) e a regra do grupo de liga da D-263",
+  "https://www.rsssfbrasil.com/tablessz/se1953.htm", "media", "coleta-brasil", "aberto"),
+ ("BR23-N02", "bra-se-1", "A ordem: finais do campeonato lidas como 2º turno", "1989", "Itabaiana; Lagarto EC; Vasco-SE",
+  "pacote: as finais do campeonato (Sergipe, Confiança, Itabaiana, Lagarto; 12 jogos de 29/07 a 27/08) entram na fase '2º Turno - Segunda fase' (24 jogos); 3º Lagarto EC (30 J), 4º Vasco-SE (18 J, não foi às finais), 5º Itabaiana (24 J, finalista); igual ao site",
+  "se1989 'LEAGUE FINALS' (4 clubes) e 'Final standings': 1.Sergipe 2.Confiança 3.Itabaiana 4.Lagarto 5.Vasco 6.Santa Cruz 7.Maruinense; na tabela das finais Itabaiana 10 e Lagarto 9 | SUGESTÃO: fase própria ('Fase final') para os 12 jogos das finais e a ordem pela classificação final da página (D-74): 3º Itabaiana, 4º Lagarto EC, 5º Vasco-SE; fonte: https://www.rsssfbrasil.com/tablessz/se1989.htm ; mexer em: coleta/bra-se-1/importar.py (fases de 1989, leitor de turnos) e Tabela.classificacao_final do leitor comum (a tabela com colunas 'D1/WP/LP' não é lida)",
+  "https://www.rsssfbrasil.com/tablessz/se1989.htm", "media", "coleta-brasil", "aberto"),
+ ("BR23-N03", "bra-ms-1", "A ordem e rebaixados: classificação final da página (D-74)", "2003", "Mundo Novo EC; União-MS; Paranaibense",
+  "pacote (fonte 'calculada'): 7 Águia Negra, 8 Pantanal, 9 Moreninhas (rebaixado), 10 União-MS, 11 Paranaibense, 12 Ivinhema AC (rebaixado), 13 Maracaju (rebaixado), 14 Mundo Novo EC (15 p, 1º do grupo de rebaixamento); 3 rebaixados; igual ao site nos rebaixados e no Mundo Novo 14º",
+  "ms2003 'Final Standings': 7.União 8.Águia Negra 9.Mundo Novo 10.Ladário Pantanal 11.Moreninhas Relegated 12.Ivinhema Relegated 13.Maracaju Relegated 14.Paranaibense Relegated; e 'Relegation Group: Ivinhema and Paranibense forfeited and were relegated' | SUGESTÃO: a ordem da 'Final Standings' da página do 7º ao 14º (D-74) e o Paranaibense rebaixado (4 rebaixados); fonte: https://rsssfbrasil.com/tablesfq/ms2003.htm ; mexer em: Tabela.classificacao_final do leitor comum (a tabela entra como 'Fase final' em tabelas_publicadas, 13 linhas) ou coleta/bra-ms-1/importar.py (rebaixados pela página)",
+  "https://rsssfbrasil.com/tablesfq/ms2003.htm", "media", "coleta-brasil", "aberto"),
+ ("BR23-N04", "bra-se-1", "A ordem: hexagonal e quadrangular do rebaixamento na mesma fase", "2017", "Frei Paulistano; Dorense; Estanciano; Lagarto",
+  "pacote: 'Segunda fase' sem grupo com os 42 jogos do Hexagonal (6) e do Quadrangular do Rebaixamento (4); 6º Dorense (15 J), 7º Estanciano (15 J), 8º Frei Paulistano (19 J, do Hexagonal), 9º Lagarto (15 J); no site o Frei Paulistano é 9º",
+  "se2017: 'Second Phase - Hexagonal' (os 6 primeiros da 1ª fase: Itabaiana, Confiança, Sergipe, Amadense, Boca Júnior, Frei Paulistano) e 'Second Phase - Quadrangular do Rebaixamento' (Dorense 13, Lagarto 11, Estanciano 10, Botafogo 0) | SUGESTÃO: grupos 'Hexagonal' e 'Quadrangular do Rebaixamento' na Segunda fase e o hexagonal acima (fase alcançada, D-02): 6º Frei Paulistano, depois os do quadrangular; fonte: https://www.rsssfbrasil.com/tablessz/se2017.htm ; mexer em: coleta/bra-se-1/importar.py (fases de 2017) e classificacao()",
+  "https://www.rsssfbrasil.com/tablessz/se2017.htm", "baixa", "coleta-brasil", "aberto"),
+]
+with open(S + r"\novos_BR23.csv", "w", encoding="utf-8", newline="") as f:
+    w = csv.writer(f)
+    w.writerow(["id", "competicao", "item", "edicao", "clube", "o_que_esta_no_painel", "o_que_a_fonte_diz", "fonte", "gravidade", "quem_corrige", "situacao"])
+    w.writerows(N)
+print("ok")

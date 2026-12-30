@@ -1,0 +1,9 @@
+BR23 (30/12/2026): bra-se-1, bra-df-1, bra-ms-1 no commit f0a64d701 contra 6121ddd97 (site) e fa589a5a9 (revisão de 29/12).
+Scripts: regressao.py e varreduras.py (de BR18), ordem_x_site.py, final_pagina.py (D-74: a classificação final da página contra o pacote), ids.py, gera_csv.py.
+Saídas: reg_site_<slug>.txt, reg_fa58_<slug>.txt, ordem_x_site.txt, final_pagina.txt, varreduras.txt, ids.txt.
+Campeões: iguais. Vices: só SE 1999 Coritiba-SE -> Lagartense (D-265). Rebaixados: iguais (DF só nomes, D-187).
+Terceiros contra o site: SE 1974 Itabaiana (Final standings da página), SE 1997 Sergipe (RC5-365), SE 1999 Coritiba-SE (D-265),
+  SE 2002 Guarany-SE (D-02 A campanha toda; o Sergipe teve folga na 1ª fase), MS 1985 Douradense (página), DF 2009 só o nome: os 6 da lista da coleta.
+Jogos: só SE 1999 (sai o Sergipe 1-0 Coritiba-SE repetido; 81 -> 80) e SE 2008 awd sem gols (D-59, já visto). Nenhum clube novo com 2 jogos no dia.
+partida_id: só SE 1999, 6 mudam (0054, 0055, 0077-0080) e 0081 some; a lista da parte 3 diz 5.
+Novos: BR23-N01 (SE 1953/1954 finalista da Divisão Principal; 1953 ADM 4º novo), N02 (SE 1989 finais como 2º turno), N03 (MS 2003 Final Standings, Paranaibense rebaixado), N04 (SE 2017 hexagonal x quadrangular).

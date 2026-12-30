@@ -1,0 +1,680 @@
+
+######## bra-sc-1 (f0a64d701 x fa589a5a9)
+  CF 1936: Atlético Catarinense de Florianópolis: posicao 5->3; Tamandaré: posicao 3->4; Avaí: posicao 4->5
+  PÓDIO 1936: [('1', 'Figueirense'), ('2', 'Iris'), ('3', 'Tamandaré')] -> [('1', 'Figueirense'), ('2', 'Iris'), ('3', 'Atlético Catarinense de Florianópolis')]
+  CF 1948: Ipiranga-SC: posicao 4->3; Blumenau: posicao 3->4
+  PÓDIO 1948: [('1', 'América-SC'), ('2', 'Paula Ramos-SC'), ('3', 'Blumenau')] -> [('1', 'América-SC'), ('2', 'Paula Ramos-SC'), ('3', 'Ipiranga-SC')]
+  CF 1951: Olímpico-SC: posicao 4->3; Cruzeiro-SC: posicao 3->4
+  PÓDIO 1951: [('1', 'América-SC'), ('2', 'Avaí'), ('3', 'Cruzeiro-SC')] -> [('1', 'América-SC'), ('2', 'Avaí'), ('3', 'Olímpico-SC')]
+  CF 1953: Cruzeiro-SC: posicao 7->5; Grêmio-SC: posicao 5->6; Hercílio Luz: posicao 6->7
+  CF 1960: Hercílio Luz: posicao 6->4; Caxias-SC: posicao 4->5; Ferroviário-SC: posicao 5->6
+  CF 1962: Hercílio Luz: posicao 5->4; Almirante Barroso: posicao 4->5
+  CF 1964: Guarani (Blumenau): posicao 11->10; Santa Cruz-SC: posicao 10->11; Estrella: posicao 37->13; Carlos Renaux: posicao 19->14; Blumenau: posicao 24->15; Guatá: posicao 22->16; 14 de Julho-SC: posicao 29->17; Atlético-SC: posicao 27->18; Paysandu-SC: posicao 23->19; Ferroviário-SC: posicao 21->20; Baependi: posicao 33->21; Videirense: posicao 13->22; Juventus (Porto União): posicao 14->23; Comercial-SC: posicao 15->24; Imbituba: posicao 31->25; USATI: posicao 32->26; Operário-SC: posicao 18->27; Vasco da Gama-SC: posicao 20->29; Grêmio Caçadorense: posicao 26->30; Torino-SC: posicao 16->31; Sadia: posicao 17->32; Olinkraft: posicao 25->33; Urussanga: posicao 30->34; Ypiranga-SC: posicao 39->35; Postal Telegráfico: posicao 38->36; Minerasil: posicao 36->37; Hervalense: posicao 34->38; Pery Ferroviário: posicao 35->39; Tamandaré (Porto União): posicao 42->40; Atlético Operário: posicao 40->42
+  CF 1965: Figueirense: posicao 11->10; Santa Cruz-SC: posicao 10->11; Próspera: posicao 18->15; Atlético Catarinense de Florianópolis: posicao 25->16; Almirante Barroso: posicao 20->17; Carlos Renaux: posicao 17->18; Guarany-SC: posicao 33->20; Imbituba: posicao 27->21; Atlético-SC: posicao 29->22; América-SC: posicao 26->23; Vasco da Gama-SC: posicao 22->24; Ferroviário-SC: posicao 28->25; São Paulo-SC: posicao 37->26; Tamandaré: posicao 38->27; Paysandu-SC: posicao 30->28; Itaúna: posicao 31->29; Atlético Operário: posicao 23->30; Nevada: posicao 24->31; Cruzeiro-SC: posicao 15->33; Atlético (C): posicao 16->35; Blumenau: posicao 35->36; Tupy-SC: posicao 36->37; Pery Ferroviário: posicao 21->38; Atlético Mineiro de Barro Branco: posicao 41->40; Urussanga: posicao 40->41
+  CF 1966: Atlético (C): posicao 10->8; Blumenau: posicao 8->9; América-SC: posicao 9->10; Figueirense: posicao 18->16; Avaí: posicao 19->17; Imbituba: posicao 16->18; Guaycurus: posicao 17->19
+  CF 1967: Olímpico-SC: posicao 7->6; América-SC: posicao 8->7; Blumenau: posicao 6->8; Hercílio Luz: posicao 10->9; Criciúma: posicao 12->10; Próspera: posicao 13->11; Almirante Barroso: posicao 14->12; Caxias-SC: posicao 9->13; Internacional-SC: posicao 11->14; Avaí: posicao 17->15; Comercial-SC: posicao 18->16; Carlos Renaux: posicao 16->17; Cruzeiro-SC: posicao 15->18
+  CF 1968: Metropol: posicao 4->3; Próspera: posicao 3->4; Figueirense: posicao 8->7; Blumenau: posicao 7->8; Atlético Operário: posicao 12->11; Ferroviário-SC: posicao 11->12
+  PÓDIO 1968: [('1', 'Criciúma'), ('2', 'Caxias-SC'), ('3', 'Próspera')] -> [('1', 'Criciúma'), ('2', 'Caxias-SC'), ('3', 'Metropol')]
+  CF 1969: Hercílio Luz: posicao 13->8; Atlético Operário: posicao 12->9; Perdigão: posicao 8->10; Olímpico-SC: posicao 9->11; Vasco da Gama-SC: posicao 10->12; Marcílio Dias: posicao 11->13; Próspera: posicao 16->14; Avaí: posicao 17->15; Guarani (Lages): posicao 14->16; Juventus de Rio do Sul: posicao 15->17; Comercial-SC: posicao 20->19; Carlos Renaux: posicao 21->20; Paysandu-SC: posicao 22->21; Figueirense: posicao 19->22
+  CF 1970: Próspera: posicao 4->3; América-SC: posicao 3->4; Avaí: posicao 6->5; Juventus de Rio do Sul: posicao 5->6; Paysandu-SC: posicao 10->9; Hercílio Luz: posicao 9->10
+  PÓDIO 1970: [('1', 'Ferroviário-SC'), ('2', 'Olímpico-SC'), ('3', 'América-SC')] -> [('1', 'Ferroviário-SC'), ('2', 'Olímpico-SC'), ('3', 'Próspera')]
+  CF 1971: Juventus de Rio do Sul: posicao 4->3; Caxias-SC: posicao 3->4; Blumenau: posicao 6->5; Figueirense: posicao 5->6; Hercílio Luz: posicao 9->8; Paysandu-SC: posicao 8->9
+  PÓDIO 1971: [('1', 'América-SC'), ('2', 'Próspera'), ('3', 'Caxias-SC')] -> [('1', 'América-SC'), ('2', 'Próspera'), ('3', 'Juventus de Rio do Sul')]
+  CF 1972: Próspera: posicao 9->8; Juventus de Rio do Sul: posicao 8->9
+  CF 1974: Caxias-SC: posicao 6->5; Chapecoense: posicao 5->6; Carlos Renaux: posicao 11->10; Próspera: posicao 10->11
+  CF 1975: Juventus de Rio do Sul: posicao 6->5; América-SC: posicao 5->6; Marcílio Dias: posicao 9->8; Caxias-SC: posicao 8->9
+  CF 1976: Blumenau: posicao 6->4; Figueirense: posicao 4->5; Carlos Renaux: posicao 5->6; Guarani (São Miguel do Oeste): posicao 12->11; Chapecoense: posicao 11->12
+  CF 1977: Xanxerense: posicao 16->7; Juventus Jaraguá: posicao 14->8; Joaçaba EC: posicao 7->10; Internacional-SC: posicao 8->11; Carlos Renaux: posicao 10->12; Palmitos: posicao 11->14; Avaí/Kindermann: posicao 17->16; Operário-SC: posicao 18->17; Guarani-SC: posicao 12->18
+  CF 1978: Carlos Renaux: posicao 11->7; Figueirense: posicao 9->8; Juventus de Rio do Sul: posicao 12->9; Blumenau: posicao 7->10; Juventus Jaraguá: posicao 8->11; Caçadorense: posicao 14->12; Marcílio Dias: posicao 10->13; Operário-SC: posicao 13->14
+  CF 1979: Internacional-SC: posicao 9->7; Rio do Sul: posicao 7->8; Blumenau: posicao 8->9; Juventus Jaraguá: posicao 12->10; Paysandu-SC: posicao 14->11; Marcílio Dias: posicao 10->12; Avaí: posicao 11->14
+  CF 1980: Rio do Sul: posicao 13->11; Caçadorense: posicao 11->12; Juventus Jaraguá: posicao 15->13; Mafra: posicao 12->15
+  CF 1982: Avaí: posicao 5->4; Figueirense: posicao 6->5; Blumenau: posicao 4->6; Rio do Sul: posicao 9->8; Chapecoense: posicao 8->9; Carlos Renaux: posicao 12->11; Joaçaba EC: posicao 11->12
+  CF 1983: Marcílio Dias: posicao 7->5; Internacional-SC: posicao 5->6; Chapecoense: posicao 9->7; Blumenau: posicao 6->8; Paysandu-SC: posicao 8->9
+  CF 1984: Hercílio Luz: posicao 9->6; Chapecoense: posicao 6->7; Marcílio Dias: posicao 7->9; Rio do Sul: posicao 12->11; Carlos Renaux: posicao 11->12
+  CF 1985: Chapecoense: posicao 9->8; Blumenau: posicao 10->9; Ferroviário-SC: posicao 8->10
+  CF 1986: Figueirense: posicao 8->7; Internacional-SC: posicao 7->8
+  CF 1988: Chapecoense: posicao 8->7; Figueirense: posicao 7->8; Próspera: posicao 10->9; Ferroviário-SC: posicao 9->10
+  CF 1989: Chapecoense: posicao 8->6; Avaí: posicao 6->8
+  CF 1993: Joaçaba EC: posicao 14->7; Juventus Jaraguá: posicao 7->8; Concórdia: posicao 10->9; Internacional-SC: posicao 13->10; Tubarão FC: posicao 8->11; Brusque: posicao 11->12; Avaí: posicao 12->13; Joinville: posicao 9->14
+  CF 1995: Blumenau: posicao 9->8; Joinville: posicao 8->9; Araranguá: posicao 15->14; Avaí: posicao 16->15; Hercílio Luz: posicao 17->16; Brusque: posicao 14->17
+  CF 1996: Criciúma: posicao 6->4; Jaraguá-SC: posicao 4->5; Figueirense: posicao 5->6
+  CF 2000: Brusque: posicao 11->10; Avaí/Kindermann: posicao 10->11
+  CF 2001: Avaí/Kindermann: posicao 5->4; Atlético Alto Vale: posicao 6->5; Figueirense: posicao 4->6; Chapecoense: posicao 10->7; Internacional-SC: posicao 12->8; Avaí: posicao 11->10; Joaçaba EC: posicao 7->11; Fraiburgo: posicao 8->12
+  CF 2002: Avaí: posicao 8->7; Marcílio Dias: posicao 12->8; Hermann Aichinger: posicao 14->9; Tubarão FC: posicao 9->10; Joinville: posicao 10->11; Fraiburgo: posicao 7->12; Atlético Chapecó: posicao 11->13; Tiradentes-SC: posicao 13->14; Águia do Vale: posicao 16->15; Caxias-SC: posicao 15->16
+  CF 2003: Tubarão FC: posicao 11->10; Tiradentes-SC: posicao 10->11
+  CF 2007: Metropolitano: posicao 9->8; Brusque: posicao 8->9
+  CF 2008: Juventus Jaraguá: posicao 12->11; Brusque: posicao 11->12
+  CF 2015: Metropolitano: posicao 7->5; Guarani-SC: posicao 5->6; Criciúma: posicao 8->7; Hermann Aichinger: posicao 6->8
+  CF 2017: Internacional-SC: posicao 8->7; Figueirense: posicao 7->8; Almirante Barroso: posicao 10->9; Metropolitano: posicao 9->10
+  CF 2018: Joinville: posicao 6->5; Avaí: posicao 5->6
+  CF 2021: Próspera: posicao 8->6; Figueirense: posicao 6->7; Joinville: posicao 7->8
+  CF 2022: Figueirense: posicao 6->5; Chapecoense: posicao 5->6; Barra-SC: posicao 11->10; Próspera: posicao 10->11
+  CF 2026: Figueirense: posicao 10->9; Santa Catarina: posicao 9->10
+  (classificação: 0 linhas com observação mudada, 1041 com fonte mudada)
+  partidas 10376 -> 10376
+  gols 4191 -> 4191 (+0); por ano: {}
+    mesma contagem; linhas diferentes 1
+
+######## bra-sp-1 (f0a64d701 x fa589a5a9)
+  partidas 21849 -> 21849
+
+######## bra-pa-1 (f0a64d701 x fa589a5a9)
+  CF 1913: Panther: posicao 5->4; Internacional-PA: posicao 4->5
+  CF 1920: Recreativa: posicao 6->5; Brasil-PA: posicao 5->6
+  CF 1922: Guarany-PA: posicao 5->4; União Sportiva: posicao 4->5
+  CF 1938: União Sportiva: posicao 7->4; Remo: posicao 4->5; Transviário: posicao 5->6; Júlio César: posicao 6->7
+  CF 1939: Transviário: posicao 5->4; Nacional-PA: posicao 4->5
+  CF 1974: Sporting-PA: posicao 5->4; Liberato de Castro: posicao 6->5; Sport Belém: posicao 4->6
+  CF 1977: Castanhal: posicao 6->5; Altamira: posicao 5->6; Santarém: posicao 9->8; Abaetetubense: posicao 8->9; Liberato de Castro: posicao 12->10; Júlio César: posicao 10->12
+  CF 1981: Tuna Luso: posicao 4->3; Izabelense: posicao 3->4
+  PÓDIO 1981: [('1', 'Paysandu'), ('2', 'Remo'), ('3', 'Izabelense')] -> [('1', 'Paysandu'), ('2', 'Remo'), ('3', 'Tuna Luso')]
+  CF 1982: Tuna Luso: posicao 5->4; Sport Belém: posicao 4->5
+  CF 1984: Pinheirense: posicao 6->4; Sport Belém: posicao 4->5; Izabelense: posicao 5->6
+  CF 1988: Santa Rosa: posicao 7->6; Tiradentes-PA: posicao 6->7
+  CF 1992: Independente Tucuruí: posicao 8->4; Izabelense: posicao 4->5; Pinheirense: posicao 5->8
+  CF 1993: Izabelense: posicao 7->6; Bragantino-PA: posicao 6->7; Tiradentes-PA: posicao 10->9; Independente Tucuruí: posicao 9->10
+  CF 1998: Bragantino-PA: posicao 4->3; Tuna Luso: posicao 3->4; Vênus-PA: posicao 6->5; São Raimundo-PA: posicao 5->6
+  PÓDIO 1998: [('1', 'Paysandu'), ('2', 'Remo'), ('3', 'Tuna Luso')] -> [('1', 'Paysandu'), ('2', 'Remo'), ('3', 'Bragantino-PA')]
+  CF 2000: Águia: posicao 9->5; São Francisco-PA: posicao 5->6; Carajás: posicao 6->7; Vênus-PA: posicao 7->8; Sport Belém: posicao 8->9
+  CF 2001: Pedreira-PA: posicao 5->4; Carajás: posicao 6->5; Tuna Luso: posicao 4->6; Bragantino-PA: posicao 8->7; Águia: posicao 7->8
+  CF 2002: Ananindeua: posicao 4->3; Remo: posicao 3->4
+  PÓDIO 2002: [('1', 'Paysandu'), ('2', 'Tuna Luso'), ('3', 'Remo')] -> [('1', 'Paysandu'), ('2', 'Tuna Luso'), ('3', 'Ananindeua')]
+  CF 2003: Águia: posicao 4->3; Paysandu: posicao 3->4
+  PÓDIO 2003: [('1', 'Remo'), ('2', 'Tuna Luso'), ('3', 'Paysandu')] -> [('1', 'Remo'), ('2', 'Tuna Luso'), ('3', 'Águia')]
+  CF 2005: Águia: posicao 6->5; Pedreira-PA: posicao 8->6; Castanhal: posicao 5->7; Ananindeua: posicao 7->8; Bragantino-PA: posicao 10->9; Carajás: posicao 9->10
+  CF 2006: Castanhal: posicao 5->4; Abaeté: posicao 4->5
+  CF 2008: Castanhal: posicao 5->3; Vila Rica: posicao 6->4; Paysandu: posicao 3->5; Ananindeua: posicao 4->6; Pedreira-PA: posicao 10->9; Tuna Luso: posicao 9->10
+  PÓDIO 2008: [('1', 'Remo'), ('2', 'Águia'), ('3', 'Paysandu')] -> [('1', 'Remo'), ('2', 'Águia'), ('3', 'Castanhal')]
+  CF 2009: Castanhal: posicao 6->5; Vila Rica: posicao 5->6
+  CF 2013: São Francisco-PA: posicao 6->5; Cametá: posicao 5->6; Tuna Luso: posicao 8->7; Águia: posicao 7->8
+  CF 2015: Paragominas: posicao 7->6; São Francisco-PA: posicao 6->7
+  CF 2016: Remo: posicao 5->4; Paragominas: posicao 4->5; Cametá: posicao 7->6; Águia: posicao 6->7
+  CF 2021: Itupiranga: posicao 6->5; Independente Tucuruí: posicao 5->6
+  CF 2023: Tapajós: posicao 10->9; Bragantino-PA: posicao 9->10; Itupiranga: posicao 12->11; Independente Tucuruí: posicao 11->12
+  (classificação: 0 linhas com observação mudada, 600 com fonte mudada)
+  partidas 4664 -> 4664
+
+######## bra-al-1 (f0a64d701 x fa589a5a9)
+  CF 1927: Barroso: posicao 6->5; Uruguai: posicao 5->6
+  CF 1938: Vasco da Gama-AL: posicao 5->4; Barroso: posicao 4->5
+  CF 1973: ASA: posicao 6->4; Ferroviário-AL: posicao 4->5; CSE: posicao 5->6
+  CF 1996: ASA: posicao 6->4; Comercial-AL: posicao 4->5; Zumbi: posicao 8->6; Capela: posicao 5->7; Batalhense: posicao 7->8
+  CF 1997: Sporting FC: posicao 7->6; Zumbi: posicao 6->7
+  CF 1999: Corinthians-AL: posicao 6->4; Murici: posicao 4->5; ASA: posicao 5->6; Jaciobá: posicao 8->7; Comercial-AL: posicao 7->8
+  CF 2004: ASA: posicao 5->4; Bom Jesus-AL: posicao 4->5
+  CF 2006: Corinthians-AL: posicao 4->3; Murici: posicao 5->4; ASA: posicao 6->5; CRB: posicao 3->6
+  PÓDIO 2006: [('1', 'Coruripe'), ('2', 'CSA'), ('3', 'CRB')] -> [('1', 'Coruripe'), ('2', 'CSA'), ('3', 'Corinthians-AL')]
+  CF 2008: Coruripe: posicao 7->5; Igaci: posicao 8->6; Murici: posicao 6->7; Ipanema-AL: posicao 5->8
+  CF 2013: ASA: posicao 6->3; CEO: posicao 5->4; Murici: posicao 3->5; Corinthians-AL: posicao 4->6; Comercial-AL: posicao 8->7; CSE: posicao 9->8; União-AL: posicao 10->9; Sport Atalaia: posicao 7->10
+  PÓDIO 2013: [('1', 'CRB'), ('2', 'CSA'), ('3', 'Murici')] -> [('1', 'CRB'), ('2', 'CSA'), ('3', 'ASA')]
+  CF 2016: Sporting FC: posicao 8->7; CSE: posicao 7->8
+  CF 2019: Murici: posicao 7->6; ASA: posicao 6->7
+  (classificação: 0 linhas com observação mudada, 367 com fonte mudada)
+  partidas 3928 -> 3928
+  P 1927-0020 [1927 Fase única | CRB x Flamengo-AL]: data '1927-09-11'->''
+  P 1927-0021 [1927 Fase única | Tiradentes-AL x Flamengo-AL]: data '1927-09-11'->''
+  P 2008-0080 [2008 2º Turno - Semifinal | ASA x CRB]: data '2008-04-13'->''
+  P 2008-0081 [2008 2º Turno - Semifinal | CSA x Coruripe]: data '2008-04-13'->''
+  (saíram 6 casos clube-dia)
+  datas vazias 274 -> 278
+
+######## bra-am-1 (f0a64d701 x fa589a5a9)
+  CF 1958: Internacional-AM: posicao 10->9; Educandos: posicao 9->10
+  CF 1964: América-AM: posicao 4->3; Fast-AM: posicao 3->4
+  PÓDIO 1964: [('1', 'Nacional-AM'), ('2', 'São Raimundo'), ('3', 'Fast-AM')] -> [('1', 'Nacional-AM'), ('2', 'São Raimundo'), ('3', 'América-AM')]
+  CF 1969: Rio Negro-AM: posicao 5->4; América-AM: posicao 4->5
+  CF 1971: América-AM: posicao 7->6; Rio Negro-AM: posicao 6->7
+  CF 1972: Rio Negro-AM: posicao 5->4; Rodoviária: posicao 4->5
+  CF 1979: São Raimundo: posicao 7->6; Libermorro: posicao 6->7
+  CF 1983: América-AM: posicao 5->4; Libermorro: posicao 4->5
+  CF 1984: Penarol-AM: posicao 5->4; Libermorro: posicao 4->5
+  CF 1986: América-AM: posicao 8->7; Libermorro: posicao 7->8
+  CF 1987: Sul América: posicao 7->6; Fast-AM: posicao 6->7
+  CF 1990: América-AM: posicao 6->5; Princesa: posicao 5->6
+  CF 1999: Cliper: posicao 7->6; Sul América: posicao 6->7
+  CF 2002: Fast-AM: posicao 4->3; Sul América: posicao 5->4; São Raimundo: posicao 3->5
+  PÓDIO 2002: [('1', 'Nacional-AM'), ('2', 'Cliper'), ('3', 'São Raimundo')] -> [('1', 'Nacional-AM'), ('2', 'Cliper'), ('3', 'Fast-AM')]
+  CF 2006: Rio Negro-AM: posicao 4->3; Nacional-AM: posicao 3->4
+  PÓDIO 2006: [('1', 'São Raimundo'), ('2', 'Fast-AM'), ('3', 'Nacional-AM')] -> [('1', 'São Raimundo'), ('2', 'Fast-AM'), ('3', 'Rio Negro-AM')]
+  CF 2012: Iranduba: posicao 6->4; São Raimundo: posicao 4->5; Princesa: posicao 7->6; Holanda-AM: posicao 5->7
+  CF 2013: São Raimundo: posicao 7->5; Iranduba: posicao 5->6; Sul América: posicao 6->7
+  CF 2014: Fast-AM: posicao 4->3; Nacional Borbense: posicao 3->4
+  PÓDIO 2014: [('1', 'Nacional-AM'), ('2', 'Princesa'), ('3', 'Nacional Borbense')] -> [('1', 'Nacional-AM'), ('2', 'Princesa'), ('3', 'Fast-AM')]
+  CF 2016: São Raimundo: posicao 6->5; Manaus FC: posicao 5->6
+  CF 2019: Iranduba: posicao 7->6; Rio Negro-AM: posicao 6->7, situacao ->rebaixado
+  REBAIXADOS 2019: ['Sul América'] -> ['Rio Negro-AM', 'Sul América']
+  (classificação: 0 linhas com observação mudada, 474 com fonte mudada)
+  partidas 3755 -> 3755
+  gols 2809 -> 2809 (+0); por ano: {}
+    mesma contagem; linhas diferentes 2
+
+######## bra-ba-1 (f0a64d701 x fa589a5a9)
+  (edições com observação mudada: 1)
+  CF 1923: Vitória: posicao 5->4; Democrata: posicao 4->5; São Bento-BA: posicao 11->10; Internacional de Cricket: posicao 10->11
+  CF 1924: Ypiranga-BA: posicao 4->3; Botafogo-BA: posicao 3->4
+  PÓDIO 1924: [('1', 'AA da Bahia'), ('2', 'Bahiano de Tênis'), ('3', 'Botafogo-BA')] -> [('1', 'AA da Bahia'), ('2', 'Bahiano de Tênis'), ('3', 'Ypiranga-BA')]
+  CF 1935: Fluminense de Salvador: posicao 7->6; Energia Circular: posicao 8->7; Ypiranga-BA: posicao 6->8
+  CF 1948: Vitória: posicao 4->3; Ypiranga-BA: posicao 3->4
+  PÓDIO 1948: [('1', 'Bahia'), ('2', 'Galícia'), ('3', 'Ypiranga-BA')] -> [('1', 'Bahia'), ('2', 'Galícia'), ('3', 'Vitória')]
+  CF 1954: Fluminense-BA: posicao 5->4; Ypiranga-BA: posicao 4->5
+  CF 1956: Ypiranga-BA: posicao 4->3; Vitória: posicao 3->4
+  PÓDIO 1956: [('1', 'Bahia'), ('2', 'Fluminense-BA'), ('3', 'Vitória')] -> [('1', 'Bahia'), ('2', 'Fluminense-BA'), ('3', 'Ypiranga-BA')]
+  CF 1960: Leônico-BA: posicao 4->3; Fluminense-BA: posicao 3->4; Vitória: posicao 6->5; Galícia: posicao 5->6
+  PÓDIO 1960: [('1', 'Bahia'), ('2', 'Ypiranga-BA'), ('3', 'Fluminense-BA')] -> [('1', 'Bahia'), ('2', 'Ypiranga-BA'), ('3', 'Leônico-BA')]
+  CF 1961: Vitória: posicao 5->4; Galícia: posicao 6->5; Ypiranga-BA: posicao 4->6
+  CF 1964: Leônico-BA: posicao 5->3; Galícia: posicao 6->4; Botafogo-BA: posicao 3->5; Fluminense-BA: posicao 4->6
+  PÓDIO 1964: [('1', 'Vitória'), ('2', 'Bahia'), ('3', 'Botafogo-BA')] -> [('1', 'Vitória'), ('2', 'Bahia'), ('3', 'Leônico-BA')]
+  CF 1965: Galícia: posicao 6->5; Bahia: posicao 5->6; Guarany-BA: posicao 8->7; Leônico-BA: posicao 7->8
+  CF 1966: Ypiranga-BA: posicao 4->3; Botafogo-BA: posicao 6->4; Fluminense-BA: posicao 3->5; Bahia: posicao 5->6; São Cristóvão-BA: posicao 8->7; Galícia: posicao 7->8
+  PÓDIO 1966: [('1', 'Leônico-BA'), ('2', 'Vitória'), ('3', 'Fluminense-BA')] -> [('1', 'Leônico-BA'), ('2', 'Vitória'), ('3', 'Ypiranga-BA')]
+  CF 1967: Itabuna-BA: posicao 6->5; Vitória: posicao 7->6; Leônico-BA: posicao 5->7
+  CF 1968: Colo Colo-BA: posicao 11->10; Botafogo-BA: posicao 12->11; Flamengo-BA: posicao 10->12
+  CF 1969: São Cristóvão-BA: posicao 15->14; Colo Colo-BA: posicao 14->15
+  CF 1972: Conquista 1967: posicao 9->8; Jequié: posicao 10->9; Botafogo-BA: posicao 8->10
+  CF 1973: Jequié: posicao 9->8; Ilhéus: posicao 8->9
+  CF 1976: Jequié: posicao 7->5; Fluminense-BA: posicao 9->6; Itabuna-BA: posicao 5->7; Botafogo-BA: posicao 6->8; Galícia: posicao 8->9
+  CF 1979: Itabuna-BA: posicao 6->4; Botafogo-BA: posicao 7->5; Atlético-BA: posicao 4->6; Fluminense-BA: posicao 5->7
+  CF 1980: Redenção: posicao 8->7; Fluminense-BA: posicao 10->8; Humaitá-BA: posicao 7->9; Botafogo-BA: posicao 9->10
+  CF 1981: Fluminense-BA: posicao 7->6; Galícia: posicao 6->7
+  CF 1983: Serrano-BA: posicao 5->4; Vitória: posicao 4->5; Botafogo-BA: posicao 11->10; Atlético-BA: posicao 10->11
+  CF 1985: Ypiranga-BA: posicao 8->7; Fluminense-BA: posicao 7->8; Botafogo-BA: posicao 11->10; Atlético-BA: posicao 10->11
+  CF 1987: Atlético-BA: posicao 8->6; Fluminense-BA: posicao 6->7; Botafogo-BA: posicao 7->8
+  CF 1988: Serrano-BA: posicao 6->5; Itabuna-BA: posicao 5->6; Botafogo-BA: posicao 8->7; Atlético-BA: posicao 7->8
+  CF 1990: Jacuipense: posicao 8->7; Atlético-BA: posicao 9->8; Catuense: posicao 7->9
+  CF 1991: Itabuna-BA: posicao 9->7; Ypiranga-BA: posicao 7->8; Atlético-BA: posicao 8->9
+  CF 2001: Colo Colo-BA: posicao 4->3; Vitória: posicao 3->4; Poções: posicao 6->5; Camaçari: posicao 5->6
+  PÓDIO 2001: [('1', 'Bahia'), ('2', 'Juazeiro'), ('3', 'Vitória')] -> [('1', 'Bahia'), ('2', 'Juazeiro'), ('3', 'Colo Colo-BA')]
+  CF 2002: Palmeiras Nordeste: posicao 4->3; Cruzeiro-BA: posicao 5->4; Catuense: posicao 6->5; Camaçari: posicao 3->6; Atlético-BA: posicao 10->8; Juazeiro: posicao 11->9; Poções: posicao 9->10; Bahia: posicao 8->11
+  PÓDIO 2002: [('1', 'Vitória'), ('2', 'Fluminense-BA'), ('3', 'Camaçari')] -> [('1', 'Vitória'), ('2', 'Fluminense-BA'), ('3', 'Palmeiras Nordeste')]
+  CF 2003: Colo Colo-BA: posicao 8->7; Juazeiro: posicao 7->8
+  CF 2007: Camaçari: posicao 8->7; Vitória da Conquista: posicao 7->8
+  CF 2008: Ipitanga: posicao 8->7; Feirense: posicao 7->8
+  CF 2012: Fluminense-BA: posicao 10->9; Serrano-BA: posicao 9->10
+  CF 2016: Feirense: posicao 12->11; Colo Colo-BA: posicao 11->12
+  CF 2022: Vitória da Conquista: posicao 10->9; UNIRB: posicao 9->10, situacao ->rebaixado
+  REBAIXADOS 2022: ['Vitória da Conquista'] -> ['UNIRB', 'Vitória da Conquista']
+  CF 2025: Jequié: posicao 8->7; Barcelona de Ilhéus: posicao 7->8
+  CF 2026: Galícia: posicao 9->8; Bahia de Feira: posicao 8->9
+  (classificação: 0 linhas com observação mudada, 864 com fonte mudada)
+  partidas 8638 -> 8638
+  gols 3170 -> 3170 (+0); por ano: {}
+    mesma contagem; linhas diferentes 28
+
+######## bra-go-1 (f0a64d701 x fa589a5a9)
+  CF 1956: São Paulo-GO: posicao 8->7; Vila Nova-GO: posicao 7->8
+  CF 1964: Anápolis: posicao 7->6; Vila Nova-GO: posicao 6->7
+  CF 1968: Atlético-GO: posicao 8->7; Anapolina: posicao 7->8
+  CF 1969: Atlético-GO: posicao 7->6; Goiânia: posicao 6->7
+  CF 1974: Vila Nova-GO: posicao 4->3; Atlético-GO: posicao 3->4; Anápolis: posicao 7->6; Itumbiara: posicao 6->7
+  PÓDIO 1974: [('1', 'Goiânia'), ('2', 'Goiás'), ('3', 'Atlético-GO')] -> [('1', 'Goiânia'), ('2', 'Goiás'), ('3', 'Vila Nova-GO')]
+  CF 1976: Itumbiara: posicao 5->4; Vila Nova-GO: posicao 6->5; Rio Verde-GO: posicao 7->6; Goiatuba EC: posicao 8->7; Anápolis: posicao 9->8; Santa Helena: posicao 10->9; Jataiense: posicao 11->10; Anapolina: posicao 12->11; Inhumas: posicao 13->12; GOLAS: posicao 4->13
+  CF 1978: Anápolis: posicao 9->8; Jataiense: posicao 8->9; Goiatuba EC: posicao 11->10; Ipiranga-GO: posicao 12->11; Mineiros: posicao 10->12
+  CF 1981: Anápolis: posicao 5->4; Atlético-GO: posicao 4->5; Rio Verde-GO: posicao 7->6; Itumbiara: posicao 6->7
+  CF 1983: Goiânia: posicao 7->4; Vila Nova-GO: posicao 4->5; Anápolis: posicao 5->6; Atlético-GO: posicao 6->7
+  CF 1984: Atlético-GO: posicao 5->4; Rio Verde-GO: posicao 4->5
+  CF 1988: Santa Helena: posicao 9->5; Itumbiara: posicao 8->6; América-GO: posicao 5->7; Novo Horizonte: posicao 10->8; Ceres: posicao 6->9; Vila Nova-GO: posicao 11->10; Goiânia: posicao 7->11
+  CF 1991: Santa Helena: posicao 9->8; Novo Horizonte: posicao 8->9
+  CF 1992: Atlético-GO: posicao 4->3; Vila Nova-GO: posicao 3->4; Pires do Rio: posicao 11->10; Santa Helena: posicao 10->11
+  PÓDIO 1992: [('1', 'Goiatuba EC'), ('2', 'Goiás'), ('3', 'Vila Nova-GO')] -> [('1', 'Goiatuba EC'), ('2', 'Goiás'), ('3', 'Atlético-GO')]
+  CF 1993: CRAC: posicao 16->15; América-GO: posicao 15->16
+  CF 1994: Inhumas: posicao 13->12; CRAC: posicao 12->13; Quirinópolis: posicao 17->16; Piracanjuba: posicao 16->17
+  CF 1995: Atlético-GO: posicao 11->10; Santa Helena: posicao 13->11; Caldas: posicao 14->12; América-GO: posicao 15->13; Itapuranga: posicao 10->14; Luziânia: posicao 12->15
+  CF 1998: Atlético-GO: posicao 6->5; Jataiense: posicao 5->6; Santa Helena: posicao 8->7; Itumbiara: posicao 7->8
+  CF 1999: Anapolina: posicao 4->3; Atlético-GO: posicao 3->4; Rioverdense: posicao 9->5; Goiânia: posicao 7->6; Goiatuba EC: posicao 5->7; CRAC: posicao 10->8; Jataiense: posicao 6->9; Itumbiara: posicao 8->10
+  PÓDIO 1999: [('1', 'Goiás'), ('2', 'Vila Nova-GO'), ('3', 'Atlético-GO')] -> [('1', 'Goiás'), ('2', 'Vila Nova-GO'), ('3', 'Anapolina')]
+  CF 2000: Minaçu: posicao 9->8; União Inhumas: posicao 8->9
+  CF 2001: Novo Horizonte: posicao 8->7; Goiânia: posicao 7->8
+  CF 2005: Goiatuba EC: posicao 7->6; CRAC: posicao 6->7
+  CF 2007: Rioverdense: posicao 12->11; Goiânia: posicao 11->12
+  CF 2018: Itumbiara: posicao 9->8; Anápolis: posicao 8->9
+  CF 2020: Grêmio Anápolis: posicao 10->9; Iporá: posicao 9->10
+  CF 2021: CRAC: posicao 11->10; Jaraguá: posicao 10->11
+  (classificação: 0 linhas com observação mudada, 505 com fonte mudada)
+  partidas 8759 -> 8759
+  gols 2965 -> 2965 (+0); por ano: {}
+    mesma contagem; linhas diferentes 107
+
+######## bra-mg-1 (f0a64d701 x fa589a5a9)
+  CF 1918: Luzitano-MG: posicao 5->4; Sete de Setembro-MG: posicao 4->5
+  CF 1927: Sete de Setembro-MG: posicao 7->6; Retiro: posicao 6->7
+  CF 1932 LMDT: Guarany B. Horizonte: posicao 4->3; Alves Nogueira: posicao 3->4
+  PÓDIO 1932 LMDT: [('1', 'Atlético-MG'), ('2', 'Retiro'), ('3', 'Alves Nogueira')] -> [('1', 'Atlético-MG'), ('2', 'Retiro'), ('3', 'Guarany B. Horizonte')]
+  CF 1933: Siderúrgica: posicao 4->3; Atlético-MG: posicao 5->4; Tupynambás: posicao 3->5
+  PÓDIO 1933: [('1', 'Villa Nova-MG'), ('2', 'Tupi'), ('3', 'Tupynambás')] -> [('1', 'Villa Nova-MG'), ('2', 'Tupi'), ('3', 'Siderúrgica')]
+  CF 1934: Retiro: posicao 6->5; Cruzeiro: posicao 5->6
+  CF 1945: Sete de Setembro-MG: posicao 6->5; Uberaba: posicao 5->6
+  CF 1957: Siderúrgica: posicao 4->3; Atlético-MG: posicao 3->4
+  PÓDIO 1957: [('1', 'América-MG'), ('2', 'Democrata-SL'), ('3', 'Atlético-MG')] -> [('1', 'América-MG'), ('2', 'Democrata-SL'), ('3', 'Siderúrgica')]
+  CF 1958: Cruzeiro: posicao 4->3; Siderúrgica: posicao 3->4; Asas: posicao 12->11; Pedro Leopoldo FC: posicao 11->12
+  PÓDIO 1958: [('1', 'Atlético-MG'), ('2', 'América-MG'), ('3', 'Siderúrgica')] -> [('1', 'Atlético-MG'), ('2', 'América-MG'), ('3', 'Cruzeiro')]
+  CF 1960: Pedro Leopoldo FC: posicao 8->7; Valeriodoce: posicao 7->8
+  CF 1961: Democrata-SL: posicao 5->4; Guarani-MG: posicao 4->5; Pedro Leopoldo FC: posicao 9->8; Villa Nova-MG: posicao 10->9; Valeriodoce: posicao 11->10; Renascença: posicao 8->11
+  CF 1962: Valeriodoce: posicao 7->6; Democrata-SL: posicao 6->7; Renascença: posicao 11->10; Guarani-MG: posicao 10->11
+  CF 1963: Pedro Leopoldo FC: posicao 10->9; Villa Nova-MG: posicao 9->10
+  CF 1965: Nacional Uberaba: posicao 8->7; Uberaba: posicao 7->8
+  CF 1966: Villa Nova-MG: posicao 6->5; América-MG: posicao 5->6
+  CF 1967: Araxá: posicao 6->4; Formiga: posicao 4->6; Democrata-SL: posicao 10->8; Villa Nova-MG: posicao 8->9; Uberlândia: posicao 9->10
+  CF 1970: Araxá: posicao 19->18; Paraense-MG: posicao 18->19; Nacional Uberaba: posicao 22->21; Formiga: posicao 21->22
+  CF 1971: Uberlândia: posicao 6->5; Valeriodoce: posicao 5->6; Nacional Uberaba: posicao 20->18; Democrata-GV: posicao 18->19; Olympic-MG: posicao 19->20
+  CF 1974: Sete de Setembro-MG: posicao 12->10; União Tijucana: posicao 10->11; Uberlândia: posicao 11->12
+  CF 1975: ESAB: posicao 6->5; Uberaba: posicao 5->6
+  CF 1976: Uberlândia: posicao 6->5; Guarani-MG: posicao 5->6; Valeriodoce: posicao 12->11; Nacional de Muriaé: posicao 13->12; Nacional Uberaba: posicao 15->13; 13 de Maio: posicao 11->14; Tupi: posicao 16->15; URT: posicao 14->16; União Tijucana: posicao 20->19; Democrata-GV: posicao 19->20
+  CF 1977: Caldense: posicao 6->5; Valeriodoce: posicao 5->6
+  CF 1978: Araxá: posicao 9->8; Nacional de Muriaé: posicao 10->9; Uberlândia: posicao 8->10
+  CF 1979: Valeriodoce: posicao 8->7; Nacional de Muriaé: posicao 9->8; Villa Nova-MG: posicao 7->9
+  CF 1980: Atlético Três Corações: posicao 12->11; Nacional de Muriaé: posicao 11->12; Araguari: posicao 16->14; Caldense: posicao 14->15; Araxá: posicao 15->16
+  CF 1984: Guarani-MG: posicao 8->7; Democrata-SL: posicao 7->8; Valeriodoce: posicao 11->10; Nacional Uberaba: posicao 10->11
+  CF 1985: Tupi: posicao 5->4; Valeriodoce: posicao 4->5; Uberaba: posicao 7->6; Uberlândia: posicao 6->7; XV Uber: posicao 12->11; Nacional Uberaba: posicao 14->12; Villa Nova-MG: posicao 11->14
+  CF 1986: Caldense: posicao 9->8; Tupi: posicao 10->9; Uberaba: posicao 8->10; Nacional Uberaba: posicao 13->11; Democrata-GV: posicao 11->13
+  CF 1987: Tupi: posicao 4->3; Uberlândia: posicao 3->4; Uberaba: posicao 7->6; Esportivo-MG: posicao 6->7
+  PÓDIO 1987: [('1', 'Cruzeiro'), ('2', 'Atlético-MG'), ('3', 'Uberlândia')] -> [('1', 'Cruzeiro'), ('2', 'Atlético-MG'), ('3', 'Tupi')]
+  CF 1988: Fabril: posicao 7->3; Uberlândia: posicao 8->5; Esportivo-MG: posicao 3->6; América-MG: posicao 6->7; Democrata-SL: posicao 5->8; Caldense: posicao 10->9; Uberaba: posicao 16->10; Tupi: posicao 14->11; Villa Nova-MG: posicao 11->12; Nacional Uberaba: posicao 15->13; Rio Branco-MG: posicao 9->14; Sport-MG: posicao 12->15; Minas EC: posicao 13->16
+  PÓDIO 1988: [('1', 'Atlético-MG'), ('2', 'Cruzeiro'), ('3', 'Esportivo-MG')] -> [('1', 'Atlético-MG'), ('2', 'Cruzeiro'), ('3', 'Fabril')]
+  CF 1989: Pouso Alegre: posicao 12->11; Flamengo-MG: posicao 11->12
+  CF 1990: Uberlândia: posicao 8->7; Paraisense: posicao 7->8; Caldense: posicao 11->10; Fabril: posicao 12->11; Valeriodoce: posicao 10->12
+  CF 1992: Esportivo-MG: posicao 10->9; CA Patrocinense: posicao 11->10; Araxá: posicao 9->11; Mamoré: posicao 17->14; Paraisense: posicao 16->15; Ipiranga: posicao 14->16; Flamengo-MG: posicao 15->17
+  CF 1999: Democrata-GV: posicao 5->3; URT: posicao 6->4; Caldense: posicao 4->5; Valeriodoce: posicao 8->6; Cruzeiro: posicao 3->7; Villa Nova-MG: posicao 7->8; Ipiranga: posicao 10->9; Rio Branco-MG: posicao 9->10
+  PÓDIO 1999: [('1', 'Atlético-MG'), ('2', 'América-MG'), ('3', 'Cruzeiro')] -> [('1', 'Atlético-MG'), ('2', 'América-MG'), ('3', 'Democrata-GV')]
+  CF 2000: Rio Branco-MG: posicao 5->4; URT: posicao 7->5; Democrata-GV: posicao 8->6; América-MG: posicao 4->7; Villa Nova-MG: posicao 6->8
+  CF 2004: Mamoré: posicao 12->10; Uberaba: posicao 10->11; Social: posicao 11->12
+  CF 2013: Tupi: posicao 6->5; Caldense: posicao 5->6
+  CF 2020: Uberlândia: posicao 7->6; Boa Esporte: posicao 6->7
+  CF 2026: Itabirito FC: posicao 12->11; Athletic Club: posicao 11->12
+  (classificação: 0 linhas com observação mudada, 997 com fonte mudada)
+  partidas 11516 -> 11516
+
+######## bra-pe-1 (f0a64d701 x fa589a5a9)
+  (edições com observação mudada: 1)
+  CF 1920: Varzeano: posicao 6->5; Náutico: posicao 7->6; Peres: posicao 8->7; América-PE: posicao 5->8
+  CF 1933: Flamengo Recife: posicao 9->8; Encruzilhada: posicao 10->9; América-PE: posicao 8->10
+  CF 1937: América-PE: posicao 8->7; Great Western: posicao 7->8
+  CF 1940: Great Western: posicao 5->4; Tramways-PE: posicao 4->5
+  CF 1947: Sport: posicao 4->3; Náutico: posicao 5->4; Flamengo Recife: posicao 3->5
+  PÓDIO 1947: [('1', 'Santa Cruz'), ('2', 'América-PE'), ('3', 'Flamengo Recife')] -> [('1', 'Santa Cruz'), ('2', 'América-PE'), ('3', 'Sport')]
+  CF 1948: Náutico: posicao 4->3; Santa Cruz: posicao 3->4
+  PÓDIO 1948: [('1', 'Sport'), ('2', 'América-PE'), ('3', 'Santa Cruz')] -> [('1', 'Sport'), ('2', 'América-PE'), ('3', 'Náutico')]
+  CF 1954: Auto Esporte-PE: posicao 4->3; Íbis: posicao 3->4
+  PÓDIO 1954: [('1', 'Náutico'), ('2', 'Sport'), ('3', 'Íbis')] -> [('1', 'Náutico'), ('2', 'Sport'), ('3', 'Auto Esporte-PE')]
+  CF 1955: Estudantes do Recife: posicao 6->5; Ferroviário do Recife: posicao 5->6
+  CF 1957: Íbis: posicao 7->6; Estudantes do Recife: posicao 6->7
+  CF 1961: Ferroviário do Recife: posicao 7->6; Asas-PE: posicao 6->7
+  CF 1963: América-PE: posicao 6->5; Centro Limoeirense: posicao 5->6
+  CF 1965: Central: posicao 7->6; América-PE: posicao 6->7
+  CF 1968: Ferroviário do Recife: posicao 8->6; Santo Amaro-PE: posicao 6->7; Íbis: posicao 7->8
+  CF 1969: Santo Amaro-PE: posicao 7->6; Ferroviário do Recife: posicao 6->7
+  CF 1970: Santo Amaro-PE: posicao 7->6; Ferroviário do Recife: posicao 6->7
+  CF 1980: Santo Amaro-PE: posicao 7->6; Comercial-PE: posicao 6->7; Ferroviário do Recife: posicao 10->9; Íbis: posicao 9->10
+  CF 1985: Paulistano-PE: posicao 6->5; Ferroviário do Recife: posicao 5->6; Atlético Caruaru: posicao 10->9; Íbis: posicao 9->10
+  CF 1986: Náutico: posicao 6->4; Atlético Caruaru: posicao 4->5; América-PE: posicao 5->6
+  CF 1987: Central: posicao 7->4; Paulistano-PE: posicao 8->5; Santo Amaro-PE: posicao 5->6; Atlético Caruaru: posicao 9->7; Sete de Setembro-PE: posicao 4->8; Ferroviário do Recife: posicao 6->9
+  CF 1988: Sete de Setembro-PE: posicao 8->6; Santo Amaro-PE: posicao 10->7; Paulistano-PE: posicao 9->8; Ferroviário do Recife: posicao 6->9; Íbis: posicao 7->10
+  CF 1989: Estudantes: posicao 6->5; América-PE: posicao 9->6; Sete de Setembro-PE: posicao 10->7; Ferroviário do Recife: posicao 5->9; Atlético Caruaru: posicao 7->10
+  CF 1990: América-PE: posicao 7->6; Santo Amaro-PE: posicao 10->7; Estudantes: posicao 11->8; Sete de Setembro-PE: posicao 12->9; Atlético Caruaru: posicao 6->10; Ferroviário do Recife: posicao 8->11; Íbis: posicao 9->12
+  CF 1991: América-PE: posicao 10->7; Ferroviário do Recife: posicao 7->9; Sete de Setembro-PE: posicao 9->10
+  CF 1994: Santa Cruz: posicao 7->3; Central: posicao 9->5; Vitória-PE: posicao 10->6; Sete de Setembro-PE: posicao 3->7; Ypiranga-PE: posicao 5->8; Destilaria: posicao 12->9; América-PE: posicao 13->10; Casa Caiada: posicao 8->11; Centro Limoeirense: posicao 6->12; Flamengo-PE: posicao 11->13
+  PÓDIO 1994: [('1', 'Sport'), ('2', 'Náutico'), ('3', 'Sete de Setembro-PE')] -> [('1', 'Sport'), ('2', 'Náutico'), ('3', 'Santa Cruz')]
+  CF 1995: América-PE: posicao 10->9; Estudantes: posicao 9->10
+  CF 2000: Íbis: posicao 10->9; Ferroviário Serra Talhada: posicao 9->10
+  CF 2004: Santo Amaro-PE: posicao 8->7; Petrolina: posicao 7->8
+  CF 2012: Serra Talhada: posicao 10->9; Central: posicao 9->10
+  CF 2014: Porto-PE: posicao 11->10; América-PE: posicao 10->11
+  CF 2015: Central: posicao 4->3; Sport: posicao 3->4; Ypiranga-PE: posicao 12->11; Náutico: posicao 11->12
+  PÓDIO 2015: [('1', 'Santa Cruz'), ('2', 'Salgueiro'), ('3', 'Sport')] -> [('1', 'Santa Cruz'), ('2', 'Salgueiro'), ('3', 'Central')]
+  CF 2017: América-PE: posicao 9->8; Afogados da Ingazeira: posicao 8->9
+  CF 2018: Vitória das Tabocas: posicao 6->5; Santa Cruz: posicao 5->6; Pesqueira: posicao 11->10; Belo Jardim: posicao 10->11
+  CF 2020: Petrolina: situacao ->rebaixado
+  REBAIXADOS 2020: ['Decisão'] -> ['Decisão', 'Petrolina']
+  CF 2023: Central: posicao 8->7; Porto-PE: posicao 7->8
+  CF 2024: Santa Cruz: posicao 4->3; Retrô FC: posicao 3->4
+  PÓDIO 2024: [('1', 'Sport'), ('2', 'Náutico'), ('3', 'Retrô FC')] -> [('1', 'Sport'), ('2', 'Náutico'), ('3', 'Santa Cruz')]
+  (classificação: 0 linhas com observação mudada, 867 com fonte mudada)
+  partidas 9329 -> 9329
+
+######## bra-pr-1 (f0a64d701 x fa589a5a9)
+  ED 1926 vice: 'Coritiba' -> 'Athletico-PR'
+  (edições com observação mudada: 1)
+  CF 1916: América-PR: posicao 6->5; Internacional-PR: posicao 5->6
+  CF 1923: Coritiba: posicao 4->3; Água Verde: posicao 3->4
+  PÓDIO 1923: [('1', 'Britânia'), ('2', 'Palestra Itália'), ('3', 'Água Verde')] -> [('1', 'Britânia'), ('2', 'Palestra Itália'), ('3', 'Coritiba')]
+  CF 1926: Palestra Itália: jogos 6->10, vitorias 4->8, gols_pro 17->19, gols_contra 9->10, pontos 8->16; Athletico-PR: posicao 3->2, situacao ->vice, jogos 7->10, vitorias 4->6, derrotas 2->3, gols_pro 21->22, gols_contra 14->16, pontos 9->13; Coritiba: posicao 2->3, situacao vice->, gols_pro 42->29, gols_contra 21->20; Água Verde: jogos 8->10, derrotas 3->5; Paraná SC: gols_pro 6->5, gols_contra 36->23; Campo Alegre: jogos 3->6, derrotas 3->6
+  PÓDIO 1926: [('1', 'Palestra Itália'), ('2', 'Coritiba'), ('3', 'Athletico-PR')] -> [('1', 'Palestra Itália'), ('2', 'Athletico-PR'), ('3', 'Coritiba')]
+  CF 1932: Athletico-PR: posicao 8->7; Iraty: posicao 7->8
+  CF 1934: Britânia: posicao 4->3; Palestra Itália: posicao 3->4; Coritiba: posicao 6->5; Ferroviário-PR: posicao 5->6
+  PÓDIO 1934: [('1', 'Athletico-PR'), ('2', 'Operário-PR'), ('3', 'Palestra Itália')] -> [('1', 'Athletico-PR'), ('2', 'Operário-PR'), ('3', 'Britânia')]
+  CF 1935: União-PR: posicao 6->5; Operário-PR: posicao 5->6; Britânia: posicao 9->8; Palestra Itália: posicao 8->9; Junak: posicao 13->12; Nacional de Curitiba: posicao 12->13
+  CF 1938: Coritiba: posicao 7->6; Britânia: posicao 8->7; Palestra Itália: posicao 6->8
+  CF 1940: Britânia: posicao 4->3; Coritiba: posicao 3->4
+  PÓDIO 1940: [('1', 'Athletico-PR'), ('2', 'Ferroviário-PR'), ('3', 'Coritiba')] -> [('1', 'Athletico-PR'), ('2', 'Ferroviário-PR'), ('3', 'Britânia')]
+  CF 1941: Palestra Itália: posicao 6->5; Ferroviário-PR: posicao 7->6; Britânia: posicao 5->7
+  CF 1945: Palestra Itália: posicao 5->4; Ferroviário-PR: posicao 4->5
+  CF 1948: Coritiba: posicao 6->5; Palestra Itália: posicao 8->6; Britânia: posicao 9->7; Juventus-PR: posicao 10->8; Rio Branco-PR: posicao 5->9; Água Verde: posicao 12->10; Guarani-PR: posicao 7->11; Iraty: posicao 11->12
+  CF 1950: Athletico-PR: posicao 6->5; Água Verde: posicao 5->6
+  CF 1951: Monte Alegre: posicao 7->6; Athletico-PR: posicao 6->7
+  CF 1953: Monte Alegre: posicao 5->4; Água Verde: posicao 4->5
+  CF 1954: Ferroviário-PR: posicao 5->4; Athletico-PR: posicao 4->5
+  CF 1955: Operário-PR: posicao 7->6; Água Verde: posicao 6->7
+  CF 1960: Guarani-PR: posicao 8->6; Arapongas FC: posicao 6->7; Londrina: posicao 7->8; Athletico-PR: posicao 10->9; Rio Branco-PR: posicao 9->10; Ferroviário-PR: posicao 13->11; Operário-PR: posicao 11->12; Iraty: posicao 12->13; Astorga: posicao 17->15; Gera: posicao 15->16; Britânia: posicao 16->17; Independente-PR: posicao 21->20; Palestra Itália: posicao 20->21
+  CF 1961: Iraty: posicao 10->9; Guarani (Bandeirantes): posicao 11->10; Nacional-PR: posicao 17->11; Arapongas FC: posicao 9->13; Paranavaí: posicao 13->14; Rio Branco-PR: posicao 14->15; Guarani-PR: posicao 15->16; Água Verde: posicao 16->17; Ribeirão Claro: posicao 22->21; VII de Setembro: posicao 21->22; Araucaria/SAP: posicao 25->24; Tavorense: posicao 24->25; Seleto: posicao 29->28; Apucarana: posicao 28->29
+  CF 1962: Santa Mariana: posicao 8->4; Operário (Cambará): posicao 4->5; Ferroviário-PR: posicao 5->6; Operário-PR: posicao 6->7; Apucarana: posicao 7->8; Mandaguari: posicao 13->12; Jacarezinho: posicao 12->13; Ribeirão Claro: posicao 25->21; Tavorense: posicao 21->25; Cambé: posicao 28->27; Sertaneja: posicao 27->28; Britânia: posicao 38->37; Astorga: posicao 37->38
+  CF 1963: Água Verde: posicao 7->4; Athletico-PR: posicao 6->5; Rio Branco-PR: posicao 8->6; Iraty: posicao 10->7; União Olímpico: posicao 9->8; Seleto: posicao 14->9; Coritiba: posicao 13->10; Operário-PR: posicao 17->11; Jacarezinho: posicao 4->12; Primavera-PR: posicao 21->13; Guarani-PR: posicao 22->14; Londrina: posicao 11->15; Cambé: posicao 12->16; Platinense: posicao 5->17; Arapongas FC: posicao 15->18; Apucarana: posicao 16->19; Mandaguari: posicao 18->20; Britânia: posicao 27->21; Paranavaí: posicao 19->22; Caramuru: posicao 31->23; Nova Esperança: posicao 25->24; Palestra Itália: posicao 32->25; Uraí: posicao 20->26; Santa Mariana: posicao 23->27; Independente-PR: posicao 30->29; Nacional-PR: posicao 29->30; Sertaneja: posicao 24->31; Guarani (Bandeirantes): posicao 26->32
+  CF 1964: Água Verde: posicao 11->6; Arapongas FC: posicao 8->7; Gera: posicao 7->8; Mandaguari: posicao 12->11; Cambé: posicao 14->12; Primavera-PR: posicao 15->14; Nacional-PR: posicao 16->15; Rio Branco-PR: posicao 17->16; Britânia: posicao 18->17; Iraty: posicao 19->18; Jacarezinho: posicao 6->19; Operário-PR: posicao 24->20; Guarani-PR: posicao 25->21; Estrela do Norte-PR: posicao 32->22; Jandaia: posicao 33->23; XV de Novembro: posicao 23->24; Bela Vista (Bela Vista do Paraíso): posicao 36->25; Coritiba: posicao 20->26; Astorga: posicao 35->27; Comercial-PR: posicao 30->28; União Olímpico: posicao 21->29; Caramuru: posicao 22->30; Guarani (Bandeirantes): posicao 29->31; Bloco Morgenau: posicao 26->32; Ferroviário-PR: posicao 27->33; Palestra Itália: posicao 28->34; VII de Setembro: posicao 31->35; Pindorama-PR: posicao 34->36
+  CF 1965: Apucarana: posicao 7->5; São Paulo-PR: posicao 8->6; Paranavaí: posicao 10->7; Jacarezinho: posicao 14->8; Cambará: posicao 16->9; Coritiba: posicao 5->10; Arapongas FC: posicao 17->11; Jandaia: posicao 18->12; Água Verde: posicao 6->13; CAFE: posicao 20->14; Athletico-PR: posicao 9->15; Seleto: posicao 11->16; Primavera-PR: posicao 12->17; Britânia: posicao 13->18; Rio Branco-PR: posicao 15->19; Cambé: posicao 21->20; Guarani-PR: posicao 19->21; Estrela do Norte-PR: posicao 23->22; Mandaguari: posicao 25->23; Palestra Itália: posicao 22->25; Comercial-PR: posicao 28->27; União Olímpico: posicao 27->28
+  CF 1969: Grêmio Oeste: posicao 13->12; Seleto: posicao 12->13
+  CF 1970: Água Verde: posicao 8->7; Ferroviário-PR: posicao 7->8; Apucarana: posicao 11->10; Paranavaí: posicao 10->11
+  CF 1971: Paranavaí: posicao 9->8; Água Verde: posicao 8->9; Mourãoense: posicao 16->15; Rio Branco-PR: posicao 15->16
+  CF 1972: Londrina: posicao 5->4; Pinheiros-PR: posicao 4->5
+  CF 1973: Rio Branco-PR: posicao 12->11; Mourãoense: posicao 11->12
+  CF 1975: Rio Branco-PR: posicao 11->10; Operário-PR: posicao 10->11
+  CF 1977: Umuarama: posicao 15->14; Operário-PR: posicao 14->15
+  CF 1978: Umuarama: posicao 11->9; Matsubara: posicao 12->10; Rio Branco-PR: posicao 10->11; Palmeiras de Pato Branco: posicao 13->12; 9 de Julho: posicao 9->13
+  CF 1980: União Bandeirante: posicao 9->7; Toledo FC: posicao 12->8; Athletico-PR: posicao 7->9; Pato Branco: posicao 8->10; Matsubara: posicao 10->11; União Beltrão: posicao 11->12
+  CF 1981: Colorado-PR: posicao 8->7; Cascavel: posicao 7->8
+  CF 1982: Operário-PR: posicao 7->6; Matsubara: posicao 6->7
+  CF 1983: Londrina: posicao 5->3; União Bandeirante: posicao 3->4; Pinheiros-PR: posicao 4->5; Colorado-PR: posicao 8->6; Toledo FC: posicao 6->8
+  PÓDIO 1983: [('1', 'Athletico-PR'), ('2', 'Coritiba'), ('3', 'União Bandeirante')] -> [('1', 'Athletico-PR'), ('2', 'Coritiba'), ('3', 'Londrina')]
+  CF 1984: Cascavel: posicao 9->8; Pato Branco: posicao 8->9; Toledo FC: posicao 11->10; Matsubara: posicao 10->11
+  CF 1985: Coritiba: posicao 5->3; União Bandeirante: posicao 3->4; Cascavel: posicao 4->5; Londrina: posicao 9->8; Matsubara: posicao 8->9; Colorado-PR: posicao 11->10; Toledo FC: posicao 10->11
+  PÓDIO 1985: [('1', 'Athletico-PR'), ('2', 'Pinheiros-PR'), ('3', 'União Bandeirante')] -> [('1', 'Athletico-PR'), ('2', 'Pinheiros-PR'), ('3', 'Coritiba')]
+  CF 1987: Apucarana: posicao 11->10; Pato Branco: posicao 10->11
+  CF 1988: Londrina: posicao 11->10; Coritiba: posicao 10->11
+  CF 1990: Apucarana: posicao 11->9; Batel: posicao 12->11; Toledo FC: posicao 9->12; Platinense: posicao 14->13; Pato Branco: posicao 13->14
+  CF 1991: Grêmio Maringá: posicao 4->3; Coritiba: posicao 3->4; Cascavel: posicao 10->9; Apucarana: posicao 9->10; Umuarama: posicao 17->16; União Bandeirante: posicao 18->17; Mixto Bordô: posicao 21->18; Pato Branco: posicao 20->19; Goioerê: posicao 19->20; Batel: posicao 22->21; Platinense: posicao 24->22; Maringá Atlético: posicao 16->24
+  PÓDIO 1991: [('1', 'Paraná'), ('2', 'Athletico-PR'), ('3', 'Coritiba')] -> [('1', 'Paraná'), ('2', 'Athletico-PR'), ('3', 'Grêmio Maringá')]
+  CF 1993: Iguaçu: posicao 17->16; Umuarama: posicao 16->17
+  CF 1996: União Bandeirante: posicao 7->4; Paranavaí: posicao 4->5; Maringá FC 1995: posicao 5->6; Ponta Grossa: posicao 6->7; Grêmio Maringá: posicao 12->11; Francisco Beltrão: posicao 11->12
+  CF 1998: Iraty: posicao 8->4; Apucarana: posicao 4->5; Rio Branco-PR: posicao 5->6; Francisco Beltrão: posicao 6->7; União Bandeirante: posicao 7->8; Matsubara: posicao 10->9; Ponta Grossa: posicao 9->10
+  CF 2004: J.Malucelli: posicao 11->10; Rio Branco-PR: posicao 10->11
+  CF 2006: Galo Maringá: posicao 12->11; Paranavaí: posicao 11->12
+  CF 2008: Iraty: posicao 6->5; J.Malucelli: posicao 5->6; Paranavaí: posicao 12->11; Londrina: posicao 11->12
+  CF 2010: Rio Branco-PR: posicao 11->10; Toledo: posicao 10->11
+  CF 2018: Maringá: posicao 6->5; Cianorte: posicao 5->6; Londrina: posicao 9->7; FC Cascavel: posicao 7->8; Toledo: posicao 8->9
+  CF 2019: FC Cascavel: posicao 7->6; Paraná: posicao 6->7; Cascavel CR: posicao 10->9; Cianorte: posicao 9->10
+  (classificação: 0 linhas com observação mudada, 1299 com fonte mudada)
+  partidas 14564 -> 14570
+  P 1926-0004 [1926 Primeira fase | Água Verde x Britânia]: data '1926-05-13'->'1926-05-09'; gols_mandante '3'->'2'; gols_visitante '2'->'1'
+  P 1926-0005 [1926 Primeira fase | Paraná SC x Campo Alegre]: data '1926-05-16'->'1926-05-13'; gols_mandante '2'->'3'; gols_visitante '1'->'2'
+  P 1926-0006 [1926 Primeira fase | Coritiba x Athletico-PR]: data '1926-05-23'->'1926-05-16'; gols_mandante '3'->'2'
+  P 1926-0007 [1926 Primeira fase | Palestra Itália x Britânia]: data '1926-05-30'->'1926-05-23'; gols_mandante '4'->'3'
+  P 1926-0008 [1926 Primeira fase | Água Verde x Campo Alegre]: data '1926-06-06'->'1926-05-30'; gols_mandante '5'->'4'; gols_visitante '0'->'1'
+  P 1926-0009 [1926 Primeira fase | Britânia x Paraná SC]: gols_mandante '7'->'5'
+  P 1926-0010 [1926 Primeira fase | Athletico-PR x Paraná SC]: data '1926-06-13'->'1926-06-06'; gols_mandante '4'->'7'
+  P 1926-0011 [1926 Primeira fase | Água Verde x Paraná SC]: data '1926-06-20'->'1926-06-13'; gols_mandante '7'->'4'
+  P 1926-0012 [1926 Primeira fase | Coritiba x Britânia]: data '1926-07-25'->'1926-06-13'; gols_mandante '4'->''; gols_visitante '1'->''; resultado_especial ''->'awd'
+  P 1926-0013 [1926 Primeira fase | Água Verde x Coritiba]: data '1926-08-01'->'1926-06-20'; gols_mandante '2'->'7'; gols_visitante '1'->'0'
+  P 1926-0014 [1926 Primeira fase | Britânia x Athletico-PR]: data '1926-08-29'->'1926-06-20'; gols_mandante '4'->''; gols_visitante '2'->''; resultado_especial ''->'awd'
+  P 1926-0015 [1926 Primeira fase | Palestra Itália x Coritiba]: data '1926-09-05'->'1926-07-25'; gols_mandante '3'->'4'; gols_visitante '2'->'1'
+  P 1926-0016 [1926 Primeira fase | Athletico-PR x Água Verde]: data '1926-09-07'->'1926-08-01'; gols_mandante '5'->'2'; gols_visitante '3'->'1'
+  P 1926-0017 [1926 Primeira fase | Coritiba x Paraná SC]: fase 'Segunda fase'->'Primeira fase'; data '1926-11-07'->'1926-08-01'; gols_mandante '13'->''; gols_visitante '1'->''; resultado_especial ''->'awd'
+  P 1926-0018 [1926 Primeira fase | Palestra Itália x Athletico-PR]: fase 'Segunda fase'->'Primeira fase'; data '1926-11-21'->'1926-08-29'; gols_mandante '2'->'4'; gols_visitante '3'->'2'
+  P 1926-0019 [1926 Primeira fase | Britânia x Água Verde]: fase 'Segunda fase'->'Primeira fase'; data '1926-11-28'->'1926-09-05'; gols_mandante '2'->'3'; gols_visitante '1'->'2'
+  P 1926-0020 [1926 Primeira fase | Athletico-PR x Coritiba]: fase 'Segunda fase'->'Primeira fase'; data '1926-12-02'->'1926-09-07'; gols_mandante '2'->'5'; gols_visitante '2'->'3'
+  P 1926-0021 [1926 Primeira fase | Palestra Itália x Britânia]: fase 'Segunda fase'->'Primeira fase'; data '1926-12-19'->'1926-09-12'; gols_mandante '4'->''; gols_visitante '1'->''; resultado_especial ''->'awd'
+  P 1926-0022 [1926 Segunda fase | Britânia x Coritiba]: data '1926-12-26'->'1926-10-31'; gols_mandante '4'->''; gols_visitante '3'->''; resultado_especial ''->'awd'
+  P 1926-0023 [1926 Segunda fase | Coritiba x Água Verde]: data '1927-01-02'->'1926-11-21'; gols_mandante '9'->'2'; gols_visitante '0'->'3'
+  P 1926-0024 [1926 Segunda fase | Athletico-PR x Britânia]: data '1927-01-09'->'1926-11-28'; gols_mandante '4'->'2'; gols_visitante '0'->'1'
+  P 1926-0025 [1926 Segunda fase | Palestra Itália x Coritiba]: data '1927-01-16'->'1926-12-02'; gols_mandante '4'->'2'; gols_visitante '1'->'2'
+  NOME 1926: 'Athletico-PR' -> 'Britânia' (2 lados)
+  NOME 1926: 'Athletico-PR' -> 'Campo Alegre' (2 lados)
+  NOME 1926: 'Athletico-PR' -> 'Água Verde' (1 lados)
+  NOME 1926: 'Britânia' -> 'Athletico-PR' (2 lados)
+  NOME 1926: 'Britânia' -> 'Campo Alegre' (2 lados)
+  NOME 1926: 'Britânia' -> 'Palestra Itália' (3 lados)
+  NOME 1926: 'Britânia' -> 'Água Verde' (2 lados)
+  NOME 1926: 'Campo Alegre' -> 'Britânia' (2 lados)
+  NOME 1926: 'Coritiba' -> 'Britânia' (1 lados)
+  NOME 1926: 'Coritiba' -> 'Palestra Itália' (2 lados)
+  NOME 1926: 'Coritiba' -> 'Paraná SC' (2 lados)
+  NOME 1926: 'Coritiba' -> 'Água Verde' (2 lados)
+  NOME 1926: 'Palestra Itália' -> 'Athletico-PR' (2 lados)
+  NOME 1926: 'Palestra Itália' -> 'Britânia' (1 lados)
+  NOME 1926: 'Palestra Itália' -> 'Coritiba' (2 lados)
+  NOME 1926: 'Paraná SC' -> 'Campo Alegre' (1 lados)
+  NOME 1926: 'Paraná SC' -> 'Água Verde' (1 lados)
+  NOME 1926: 'Água Verde' -> 'Athletico-PR' (2 lados)
+  NOME 1926: 'Água Verde' -> 'Coritiba' (2 lados)
+  NOME 1926: 'Água Verde' -> 'Palestra Itália' (2 lados)
+  (campos menores mudados: {'observacao': 5})
+  ID NOVO 1926-0026: 1926 1926-12-19 Palestra Itália 4-1 Britânia 
+  ID NOVO 1926-0027: 1926 1926-12-26 Britânia 4-3 Coritiba 
+  ID NOVO 1926-0028: 1926 1927-01-02 Coritiba 9-0 Água Verde 
+  ID NOVO 1926-0029: 1926 1927-01-09 Athletico-PR 4-0 Britânia 
+  ID NOVO 1926-0030: 1926 1927-01-16 Palestra Itália 4-1 Coritiba 
+  ID NOVO 1926-0031: 1926 1927-01-23 Athletico-PR - Água Verde awd
+
+######## bra-rs-1 (f0a64d701 x fa589a5a9)
+  (edições com observação mudada: 1)
+  CF 1925: Pelotas: posicao 7->6; Bataclan: posicao 8->7; Guarany-RS: posicao 6->8
+  CF 1926: Juventude: posicao 7->6; Gaúcho: posicao 8->7; Brasil de Pelotas: posicao 9->8; Bagé: posicao 6->9
+  CF 1927: Gaúcho: posicao 8->6; Riograndense: posicao 9->7; Guarany-RS: posicao 6->8; Brasil de Pelotas: posicao 10->9; Livramento: posicao 7->10
+  CF 1931: Juventude: posicao 7->6; São Paulo-RS: posicao 6->7
+  CF 1934: 14 de Julho: posicao 7->6; Riograndense (Cruz Alta): posicao 6->7
+  CF 1935: Juventude: posicao 10->9; Brasil de Pelotas: posicao 9->10; General Osório (Jaguarão): posicao 12->11; Riograndense (Cruz Alta): posicao 11->12; SC Rio Branco-RS: posicao 17->15; São Paulo-RS: posicao 15->16; Tamandaré (Cachoeira do Sul): posicao 16->17
+  CF 1939: Pelotas: posicao 8->6; Riograndense (Cruz Alta): posicao 9->7; Juventude: posicao 6->8; Riograndense: posicao 7->9; Rio Branco (Santa Vitória do Palmar): posicao 11->10; Guarany (Cachoeira do Sul): posicao 10->11
+  CF 1940: FC Riograndense: posicao 6->4; Uruguaiana: posicao 4->5; Guarany (Cachoeira do Sul): posicao 7->6; Riograndense (Passo Fundo): posicao 5->7; Escola de Comércio de Carazinho: posicao 9->8; Bancário: posicao 8->9
+  CF 1941: Riograndense: posicao 4->3; Riograndense (Passo Fundo): posicao 3->4; Novo Hamburgo: posicao 8->7; 14 de Julho Erechim: posicao 7->8
+  PÓDIO 1941: [('1', 'Internacional'), ('2', 'Rio Grande'), ('3', 'Riograndense (Passo Fundo)')] -> [('1', 'Internacional'), ('2', 'Rio Grande'), ('3', 'Riograndense')]
+  CF 1961: Farroupilha: posicao 4->3; Novo Hamburgo: posicao 3->4
+  PÓDIO 1961: [('1', 'Internacional'), ('2', 'Grêmio'), ('3', 'Novo Hamburgo')] -> [('1', 'Internacional'), ('2', 'Grêmio'), ('3', 'Farroupilha')]
+  CF 1963: Novo Hamburgo: posicao 6->5; Rio Grande: posicao 5->6
+  CF 1964: Farroupilha: posicao 8->6; Aimoré: posicao 6->7; Pelotas: posicao 7->8
+  CF 1966: Brasil de Pelotas: posicao 8->7; Novo Hamburgo: posicao 7->8
+  CF 1968: Juventude: posicao 5->4; Brasil de Pelotas: posicao 4->5
+  CF 1970: 14 de Julho-PF: posicao 10->9; Pelotas: posicao 9->10
+  CF 1971: Bagé: posicao 17->16; Ypiranga-RS: posicao 18->17; Guarany de Bagé: posicao 16->18; Santa Cruz-RS: posicao 20->19; Avenida: posicao 19->20
+  CF 1972: Gaúcho: posicao 6->4; Esportivo-RS: posicao 10->5; Caxias: posicao 4->6; Novo Hamburgo: posicao 5->7; Cruzeiro-RS: posicao 11->8; Aimoré: posicao 12->9; Santa Cruz-RS: posicao 13->10; Cachoeira: posicao 8->11; Bagé: posicao 7->12; São José-RS: posicao 9->13; Tamoio: posicao 17->15; Inter de Santa Maria: posicao 15->16; São Paulo-RS: posicao 16->17; Ypiranga-RS: posicao 20->18; Nacional (São Leopoldo): posicao 18->20
+  CF 1973: Atlético-RS: posicao 17->16; Cruzeiro-RS: posicao 16->17
+  CF 1974: Santa Cruz-RS: posicao 9->7; Ypiranga-RS: posicao 10->8; Gaúcho: posicao 11->9; Encantado: posicao 12->10; Novo Hamburgo: posicao 7->11; São Luiz: posicao 8->12
+  CF 1975: Inter de Santa Maria: posicao 6->5; Atlético-RS: posicao 7->6; São Luiz: posicao 8->7; Gaúcho: posicao 9->8; Bagé: posicao 10->9; Ypiranga-RS: posicao 11->10; FC Riograndense: posicao 12->11; São José-RS: posicao 13->12; AE Santo Ângelo: posicao 14->13; Internacional (São Borja): posicao 18->14; Rio Grande: posicao 19->15; Cachoeira: posicao 17->16; Lajeado: posicao 15->17; Guarani de Alegrete: posicao 16->18; São Paulo-RS: posicao 29->19; Novo Hamburgo: posicao 30->20; Guarany de Bagé: posicao 5->21; Alegrete: posicao 20->22; Pelotas: posicao 21->23; Aimoré: posicao 22->24; Grêmio Santanense: posicao 23->25; Elite: posicao 25->26; Encantado: posicao 24->27; Farroupilha: posicao 26->28; Atlântico: posicao 27->29; Tupy: posicao 28->30
+  CF 1976: Santa Cruz-RS: posicao 16->15; São Luiz: posicao 15->16; Pradense: posicao 31->30; Armour: posicao 30->31
+  CF 1977: AE Santo Ângelo: posicao 19->18; Gaúcho: posicao 18->19; São Paulo-RS: posicao 22->21; Ypiranga-RS: posicao 21->22
+  CF 1978: Esportivo-RS: posicao 5->3; Novo Hamburgo: posicao 6->4; Caxias: posicao 3->5; Juventude: posicao 4->6; Cruzeiro-RS: posicao 9->8; SE São Borja: posicao 12->9; Estrela-RS: posicao 8->10; Gaúcho: posicao 10->11; Bagé: posicao 19->12; Guarany de Bagé: posicao 16->15; Santa Cruz-RS: posicao 17->16; São Paulo-RS: posicao 18->17; AE Santo Ângelo: posicao 20->18; Brasil de Pelotas: posicao 11->19; Farroupilha: posicao 15->20
+  PÓDIO 1978: [('1', 'Internacional'), ('2', 'Grêmio'), ('3', 'Caxias')] -> [('1', 'Internacional'), ('2', 'Grêmio'), ('3', 'Esportivo-RS')]
+  CF 1981: São Gabriel: posicao 11->10; Juventude: posicao 10->11
+  CF 1985: Aimoré: posicao 12->11; SE São Borja: posicao 11->12
+  CF 1986: Santa Cruz-RS: posicao 7->6; Inter de Santa Maria: posicao 6->7; Esportivo-RS: posicao 11->10; São Paulo-RS: posicao 10->11
+  CF 1987: Caxias: posicao 5->4; Juventude: posicao 4->5; Inter de Santa Maria: posicao 10->7; Santa Cruz-RS: posicao 7->8; São Paulo-RS: posicao 8->9; Passo Fundo: posicao 9->10
+  CF 1989: Caxias: posicao 5->4; Esportivo-RS: posicao 4->5
+  CF 1990: Juventude: posicao 7->5; Ypiranga-RS: posicao 5->6; Guarany-RS: posicao 6->7
+  CF 1991: Caxias: posicao 14->13; Novo Hamburgo: posicao 13->14
+  CF 1992: Grêmio Santanense: posicao 15->14; Dínamo de Santa Rosa: posicao 14->15; Ypiranga-RS: posicao 18->17; Guarany-RS: posicao 17->18
+  CF 1993: Brasil de Farroupilha: posicao 20->18; Guarani V. Aires: posicao 18->19; Brasil de Pelotas: posicao 19->20
+  CF 1995: Brasil de Farroupilha: posicao 7->6; Atlético-RS: posicao 6->7; Santa Cruz-RS: posicao 16->15; Brasil de Pelotas: posicao 15->16; 15 de Novembro: posicao 19->17; Passo Fundo: posicao 17->19; Inter de Santa Maria: posicao 21->20; Lajeadense: posicao 20->21
+  CF 1996: Santo Ângelo: posicao 6->3; Brasil de Pelotas: posicao 5->4; Caxias: posicao 3->5; Passo Fundo: posicao 4->6; Internacional: posicao 9->8; Ypiranga-RS: posicao 10->9; Palmeirense: posicao 11->10; Santa Cruz-RS: posicao 13->11; Aimoré: posicao 14->12; Glória: posicao 18->13; São Luiz: posicao 8->14; GA Guarany: posicao 12->15; Brasil de Farroupilha: posicao 15->16; Taquariense: posicao 22->17; Grêmio Santanense: posicao 19->18; Veranópolis: posicao 20->19; Pelotas: posicao 21->20; Esportivo-RS: posicao 24->21; Atlético-RS: posicao 23->22; São Paulo-RS: posicao 17->23; 14 de Julho: posicao 16->24
+  PÓDIO 1996: [('1', 'Grêmio'), ('2', 'Juventude'), ('3', 'Caxias')] -> [('1', 'Grêmio'), ('2', 'Juventude'), ('3', 'Santo Ângelo')]
+  CF 1997: Santa Cruz-RS: posicao 11->6; 15 de Novembro: posicao 6->8; Inter de Santa Maria: posicao 8->9; Passo Fundo: posicao 9->10; São Paulo-RS: posicao 10->11; Glória: posicao 18->17; Ypiranga-RS: posicao 17->18
+  CF 1998: São Luiz: posicao 6->5; Santa Cruz-RS: posicao 7->6; Glória: posicao 8->7; Grêmio: posicao 5->8; São José-RS: posicao 10->9; Esportivo-RS: posicao 9->10; Grêmio Santanense: posicao 13->12; Lajeadense: posicao 12->13
+  CF 1999: Veranópolis: posicao 6->3; Juventude: posicao 7->4; Avenida: posicao 3->6; Santa Cruz-RS: posicao 8->7; São José-RS: posicao 4->8
+  PÓDIO 1999: [('1', 'Grêmio'), ('2', 'Internacional'), ('3', 'Avenida')] -> [('1', 'Grêmio'), ('2', 'Internacional'), ('3', 'Veranópolis')]
+  CF 2000: 15 de Novembro: posicao 5->3; Esportivo-RS: posicao 6->4; Passo Fundo: posicao 7->5; Internacional: posicao 3->6; Santa Cruz-RS: posicao 8->7; Juventude: posicao 4->8; São Luiz: posicao 16->15; Inter de Santa Maria: posicao 15->16
+  PÓDIO 2000: [('1', 'Caxias'), ('2', 'Grêmio'), ('3', 'Internacional')] -> [('1', 'Caxias'), ('2', 'Grêmio'), ('3', '15 de Novembro')]
+  CF 2001: Santa Cruz-RS: posicao 7->5; Esportivo-RS: posicao 8->6; Internacional: posicao 5->7; Caxias: posicao 6->8; Santo Ângelo: posicao 16->15; Novo Hamburgo: posicao 15->16
+  CF 2002: São Gabriel: posicao 4->3; Esportivo-RS: posicao 5->4; Guarani V. Aires: posicao 6->5; Juventude: posicao 3->6
+  PÓDIO 2002: [('1', 'Internacional'), ('2', '15 de Novembro'), ('3', 'Juventude')] -> [('1', 'Internacional'), ('2', '15 de Novembro'), ('3', 'São Gabriel')]
+  CF 2003: Santa Cruz-RS: posicao 6->5; Glória: posicao 5->6; Palmeirense: pontos 21->19, ajuste_pontos 0->-2
+  CF 2007: São José-RS: posicao 13->12; Santa Cruz-RS: posicao 12->13
+  CF 2008: Esportivo-RS: posicao 10->9; São Luiz: posicao 9->10
+  CF 2011: Caxias: posicao 6->5; São José-RS: posicao 5->6; Lajeadense: posicao 9->8; Novo Hamburgo: posicao 8->9; Veranópolis: posicao 11->10; Santa Cruz-RS: posicao 10->11; São Luiz: posicao 14->12; Pelotas: posicao 12->13; Canoas: posicao 13->14
+  CF 2012: Pelotas: posicao 9->8; Cruzeiro-RS: posicao 8->9; Canoas: posicao 13->12; São Luiz: posicao 12->13
+  CF 2014: Novo Hamburgo: posicao 7->6; Juventude: posicao 6->7
+  CF 2020: Ypiranga-RS: posicao 6->5; São José-RS: posicao 5->6
+  CF 2022: São José-RS: posicao 7->6; Novo Hamburgo: posicao 6->7
+  CF 2026: Guarany de Bagé: posicao 11->10; Avenida: posicao 10->11
+  (classificação: 1 linhas com observação mudada, 1306 com fonte mudada)
+  partidas 12887 -> 12887
+
+######## bra-rj-1 (f0a64d701 x fa589a5a9)
+  CF 1916: Bangu: posicao 4->3; Flamengo: posicao 3->4
+  PÓDIO 1916: [('1', 'América-RJ'), ('2', 'Botafogo'), ('3', 'Flamengo')] -> [('1', 'América-RJ'), ('2', 'Botafogo'), ('3', 'Bangu')]
+  CF 1918: Villa Isabel: posicao 9->8; Andarahy: posicao 8->9
+  CF 1921: Andarahy: posicao 4->3; Bangu: posicao 3->4
+  PÓDIO 1921: [('1', 'Flamengo'), ('2', 'América-RJ'), ('3', 'Bangu')] -> [('1', 'Flamengo'), ('2', 'América-RJ'), ('3', 'Andarahy')]
+  CF 1928: Fluminense: posicao 5->4; Botafogo: posicao 4->5
+  CF 1931: Carioca FC: posicao 10->8; São Cristóvão: posicao 8->9; SC Brasil-RJ: posicao 9->10
+  CF 1932: São Cristóvão: posicao 6->5; Bangu: posicao 5->6
+  CF 1933 AMEA: River-RJ: posicao 10->9; SC Brasil-RJ: posicao 9->10
+  CF 1934 LCF: Bangu: posicao 4->3; América-RJ: posicao 3->4
+  PÓDIO 1934 LCF: [('1', 'Vasco'), ('2', 'São Cristóvão'), ('3', 'América-RJ')] -> [('1', 'Vasco'), ('2', 'São Cristóvão'), ('3', 'Bangu')]
+  CF 1936 FMD: São Cristóvão: posicao 4->3; Botafogo: posicao 3->4
+  PÓDIO 1936 FMD: [('1', 'Vasco'), ('2', 'Madureira'), ('3', 'Botafogo')] -> [('1', 'Vasco'), ('2', 'Madureira'), ('3', 'São Cristóvão')]
+  CF 1941: Canto do Rio: posicao 8->7; América-RJ: posicao 7->8
+  CF 1945: América-RJ: posicao 4->3; Flamengo: posicao 3->4; Bonsucesso: posicao 10->9; Madureira: posicao 9->10
+  PÓDIO 1945: [('1', 'Vasco'), ('2', 'Botafogo'), ('3', 'Flamengo')] -> [('1', 'Vasco'), ('2', 'Botafogo'), ('3', 'América-RJ')]
+  CF 1948: Flamengo: posicao 4->3; Fluminense: posicao 3->4
+  PÓDIO 1948: [('1', 'Botafogo'), ('2', 'Vasco'), ('3', 'Fluminense')] -> [('1', 'Botafogo'), ('2', 'Vasco'), ('3', 'Flamengo')]
+  CF 1954: Madureira: posicao 9->8; Bonsucesso: posicao 8->9
+  CF 1972: São Cristóvão: posicao 9->8; Campo Grande-RJ: posicao 8->9; Bangu: posicao 11->10; Portuguesa-RJ: posicao 10->11
+  CF 1973: Botafogo: posicao 5->4; América-RJ: posicao 4->5; Olaria: posicao 7->6; Bonsucesso: posicao 6->7
+  CF 1975: Bangu: posicao 7->6; Madureira: posicao 8->7; Bonsucesso: posicao 6->8; Portuguesa-RJ: posicao 10->9; São Cristóvão: posicao 9->10
+  CF 1976: Volta Redonda: posicao 12->11; Portuguesa-RJ: posicao 11->12
+  CF 1979: Bonsucesso: posicao 13->12; Fluminense Nova Friburgo: posicao 12->13; Volta Redonda: posicao 15->14; Madureira: posicao 14->15
+  CF 1980: América-RJ: posicao 9->8; Americano-RJ: posicao 8->9; Volta Redonda: posicao 11->10; Goytacaz: posicao 10->11; Portuguesa-RJ: posicao 17->16; Madureira: posicao 16->17
+  CF 1987: AA Cabofriense: posicao 11->10; Olaria: posicao 10->11
+  CF 1988: AA Cabofriense: posicao 9->8; Volta Redonda: posicao 8->9
+  CF 1991: São Cristóvão: posicao 11->10; Bonsucesso: posicao 12->11; Volta Redonda: posicao 10->12; Olaria: posicao 17->16; Paduano: posicao 16->17; Itaperuna: posicao 21->20; Bangu: posicao 20->21; Portuguesa-RJ: posicao 23->22; Nova Cidade: posicao 22->23
+  CF 1992: Olaria: posicao 6->5; Friburguense: posicao 5->6; Campo Grande-RJ: posicao 23->22; América-RJ: posicao 22->23
+  CF 1993: América-RJ: posicao 9->8; Barreira: posicao 8->9; Saquarema FC: posicao 12->10; Madureira: posicao 10->11; Campo Grande-RJ: posicao 11->12
+  CF 1994: Volta Redonda: posicao 8->7; Madureira: posicao 7->8
+  CF 1996: Olaria: posicao 9->7; Bangu: posicao 7->9
+  CF 1997: Itaperuna: posicao 11->10; Olaria: posicao 10->11
+  CF 2003: América-RJ: posicao 7->6; Bangu: posicao 6->7; Madureira: posicao 10->9; Friburguense: posicao 9->10
+  CF 2004: Americano-RJ: posicao 5->4; Botafogo: posicao 4->5
+  CF 2005: Flamengo: posicao 8->7; Madureira: posicao 7->8; Portuguesa-RJ: posicao 11->10; América-RJ: posicao 10->11
+  CF 2006: América-RJ: posicao 4->3; Americano-RJ: posicao 5->4; Cabofriense: posicao 3->5; Volta Redonda: posicao 8->7; Fluminense: posicao 7->8
+  PÓDIO 2006: [('1', 'Botafogo'), ('2', 'Madureira'), ('3', 'Cabofriense')] -> [('1', 'Botafogo'), ('2', 'Madureira'), ('3', 'América-RJ')]
+  CF 2007: Cabofriense: posicao 9->8; Fluminense: posicao 8->9
+  CF 2009: Bangu: posicao 7->6; Friburguense: posicao 8->7; Boavista-RJ: posicao 6->8
+  CF 2011: Boavista-RJ: posicao 5->4; Olaria: posicao 6->5; Vasco: posicao 4->6; Duque de Caxias: posicao 10->8; Americano-RJ: posicao 8->10; Bangu: posicao 13->12; Macaé: posicao 14->13; Volta Redonda: posicao 12->14
+  CF 2013: Macaé: posicao 13->12; Duque de Caxias: posicao 12->13
+  CF 2014: Madureira: posicao 14->12; Bonsucesso: posicao 12->13; Resende: posicao 13->14
+  CF 2019: Fluminense: posicao 4->3; Bangu: posicao 3->4
+  PÓDIO 2019: [('1', 'Flamengo'), ('2', 'Vasco'), ('3', 'Bangu')] -> [('1', 'Flamengo'), ('2', 'Vasco'), ('3', 'Fluminense')]
+  CF 2020: América-RJ: posicao 15->14; Friburguense: posicao 14->15
+  CF 2021: Resende: posicao 10->9; Boavista-RJ: posicao 9->10
+  CF 2022: Portuguesa-RJ: posicao 8->7; Boavista-RJ: posicao 7->8; Audax Rio: posicao 10->9; Madureira: posicao 9->10
+  (classificação: 0 linhas com observação mudada, 1313 com fonte mudada)
+  partidas 14087 -> 14087
+  gols 3419 -> 3419 (+0); por ano: {}
+    mesma contagem; linhas diferentes 66
+
+######## bra-ce-1 (f0a64d701 x fa589a5a9)
+  CF 1939: Ferroviário-CE: posicao 5->3; Penarol-CE: posicao 3->4; Maguari: posicao 4->5
+  PÓDIO 1939: [('1', 'Ceará'), ('2', 'Estrela do Mar-CE'), ('3', 'Penarol-CE')] -> [('1', 'Ceará'), ('2', 'Estrela do Mar-CE'), ('3', 'Ferroviário-CE')]
+  CF 1950: Gentilândia: posicao 5->4; América-CE: posicao 4->5
+  CF 1953: Ceará: posicao 6->5; Calouros do Ar: posicao 5->6
+  CF 1961: Nacional-CE: posicao 7->6; Gentilândia: posicao 6->7
+  CF 1971: Tiradentes-CE: posicao 7->6; Quixadá: posicao 6->7
+  CF 1974: Tiradentes-CE: posicao 5->4; Icasa: posicao 4->5
+  CF 1975: Calouros do Ar: posicao 9->6; Guarani de Juazeiro: posicao 6->7; Icasa: posicao 7->9
+  CF 1976: Guarany: posicao 4->3; Ferroviário-CE: posicao 3->4; Tiradentes-CE: posicao 8->6; América-CE: posicao 6->7; Guarani de Juazeiro: posicao 7->8
+  PÓDIO 1976: [('1', 'Ceará'), ('2', 'Fortaleza'), ('3', 'Ferroviário-CE')] -> [('1', 'Ceará'), ('2', 'Fortaleza'), ('3', 'Guarany')]
+  CF 1978: Calouros do Ar: posicao 10->9; América-CE: posicao 9->10
+  CF 1979: Calouros do Ar: posicao 10->9; Quixadá: posicao 9->10
+  CF 1985: Guarani de Juazeiro: posicao 7->6; Tiradentes-CE: posicao 6->7; Calouros do Ar: posicao 9->8; Quixadá: posicao 8->9
+  CF 1986: Guarani de Juazeiro: posicao 6->5; Tiradentes-CE: posicao 5->6
+  CF 1990: Tiradentes-CE: posicao 4->3; Quixadá: posicao 6->4; Ferroviário-CE: posicao 3->5; Icasa: posicao 5->6
+  PÓDIO 1990: [('1', 'Ceará'), ('2', 'Fortaleza'), ('3', 'Ferroviário-CE')] -> [('1', 'Ceará'), ('2', 'Fortaleza'), ('3', 'Tiradentes-CE')]
+  CF 1991: Guarany: posicao 7->6; Quixadá: posicao 6->7
+  CF 1992: Quixadá: posicao 8->7; Guarany: posicao 7->8
+  CF 1995: Guarany: posicao 9->6; Quixadá: posicao 6->7; Tiradentes-CE: posicao 7->8; EC Limoeiro: posicao 8->9
+  CF 1996: América-R: posicao 11->7; Tiradentes-CE: posicao 7->8; Portuguesa-CE: posicao 10->9; Icasa: posicao 8->10; Iguatu 1996: posicao 9->11; Guarani de Juazeiro: posicao 13->12; EC Limoeiro: posicao 12->13
+  CF 1998: Icasa: posicao 4->3; Quixadá: posicao 3->4; Fortaleza: posicao 7->6; Uruburetama: posicao 6->7
+  PÓDIO 1998: [('1', 'Ceará'), ('2', 'Ferroviário-CE'), ('3', 'Quixadá')] -> [('1', 'Ceará'), ('2', 'Ferroviário-CE'), ('3', 'Icasa')]
+  CF 2004: Atlético Cearense: posicao 6->4; Itapipoca: posicao 4->5; Quixadá: posicao 5->6
+  CF 2006: Quixadá: posicao 6->5; Maranguape: posicao 5->6; Atlético Cearense: posicao 8->7; Itapipoca: posicao 7->8
+  CF 2009: Ferroviário-CE: posicao 4->3; Guarany: posicao 3->4
+  PÓDIO 2009: [('1', 'Fortaleza'), ('2', 'Ceará'), ('3', 'Guarany')] -> [('1', 'Fortaleza'), ('2', 'Ceará'), ('3', 'Ferroviário-CE')]
+  CF 2010: Guarany: posicao 4->3; Horizonte: posicao 3->4
+  PÓDIO 2010: [('1', 'Fortaleza'), ('2', 'Ceará'), ('3', 'Horizonte')] -> [('1', 'Fortaleza'), ('2', 'Ceará'), ('3', 'Guarany')]
+  CF 2011: Fortaleza: posicao 4->3; Horizonte: posicao 3->4
+  PÓDIO 2011: [('1', 'Ceará'), ('2', 'Guarani de Juazeiro'), ('3', 'Horizonte')] -> [('1', 'Ceará'), ('2', 'Guarani de Juazeiro'), ('3', 'Fortaleza')]
+  CF 2022: Iguatu: posicao 4->3; Ferroviário-CE: posicao 3->4; Pacajus: posicao 6->5; Ceará: posicao 5->6
+  PÓDIO 2022: [('1', 'Fortaleza'), ('2', 'Caucaia'), ('3', 'Ferroviário-CE')] -> [('1', 'Fortaleza'), ('2', 'Caucaia'), ('3', 'Iguatu')]
+  CF 2023: Barbalha: posicao 9->8; Pacajus: posicao 8->9
+  CF 2026: Iguatu: posicao 6->5; Maranguape: posicao 5->6
+  (classificação: 0 linhas com observação mudada, 788 com fonte mudada)
+  partidas 8603 -> 8603
+
+######## bra-mt-1 (f0a64d701 x fa589a5a9)
+  ED 1942 num_clubes: '5' -> '6'
+  ED 1942 vice: 'Paulistano-MT' -> 'Dom Bosco-MT'
+  (edições com observação mudada: 1)
+  CF 1942 clubes: saíram [] entraram ['3º Distrito']
+  CF 1942: Americano-MT: jogos 6->7, vitorias 4->5, gols_pro 14->19, gols_contra 9->11, pontos 9->11; Dom Bosco-MT: posicao 5->2, situacao ->vice, jogos 5->7, vitorias 2->4, gols_pro 8->20, gols_contra 11->13, pontos 4->8; Paulistano-MT: posicao 2->3, situacao vice->, jogos 7->8, vitorias 3->4, gols_pro 20->22, pontos 6->8; Mixto: posicao 3->4, jogos 6->8, empates 2->4, gols_pro 14->20, gols_contra 12->18, pontos 6->8; Estado Novo: posicao 4->5, jogos 6->7, derrotas 3->4, gols_pro 12->13, gols_contra 18->23
+  PÓDIO 1942: [('1', 'Americano-MT'), ('2', 'Paulistano-MT'), ('3', 'Mixto')] -> [('1', 'Americano-MT'), ('2', 'Dom Bosco-MT'), ('3', 'Paulistano-MT')]
+  CF 1979: União-MT: posicao 4->3; Dom Bosco-MT: posicao 3->4
+  PÓDIO 1979: [('1', 'Mixto'), ('2', 'CEOV Operário'), ('3', 'Dom Bosco-MT')] -> [('1', 'Mixto'), ('2', 'CEOV Operário'), ('3', 'União-MT')]
+  CF 1988: Dom Bosco-MT: posicao 8->7; União-MT: posicao 9->8; Tubarão-MT: posicao 7->9
+  CF 1991: Barra do Garças: posicao 5->4; Sinop: posicao 4->5
+  CF 1997: Sorriso EC: posicao 6->5; Barra do Garças: posicao 5->6
+  CF 1998: Barra do Garças: posicao 4->3; União-MT: posicao 3->4
+  PÓDIO 1998: [('1', 'Sinop'), ('2', 'EC Operário-MT'), ('3', 'União-MT')] -> [('1', 'Sinop'), ('2', 'EC Operário-MT'), ('3', 'Barra do Garças')]
+  CF 1999: Mato Grosso EC: posicao 4->3; Diamantino: posicao 3->4; Grêmio Jaciara: posicao 8->7; Barra do Garças: posicao 7->8; Araguaia: posicao 11->10; São José-MT: posicao 10->11
+  PÓDIO 1999: [('1', 'Sinop'), ('2', 'Juventude-MT'), ('3', 'Diamantino')] -> [('1', 'Sinop'), ('2', 'Juventude-MT'), ('3', 'Mato Grosso EC')]
+  CF 2002: União-MT: posicao 4->3; Arsenal-MT: posicao 3->4; Dom Bosco-MT: posicao 6->5; Santa Cruz-MT: posicao 5->6; Vila Aurora: posicao 11->10; Berga: posicao 10->11
+  PÓDIO 2002: [('1', 'EC Operário-MT'), ('2', 'Juventude-MT'), ('3', 'Arsenal-MT')] -> [('1', 'EC Operário-MT'), ('2', 'Juventude-MT'), ('3', 'União-MT')]
+  CF 2005: Santa Cruz-MT: posicao 10->9; Tangará: posicao 9->10; São José-MT: posicao 12->11; Mixto: posicao 11->12
+  CF 2009: Sorriso EC: posicao 4->3; Vila Aurora: posicao 3->4; Mixto: posicao 8->7; União-MT: posicao 7->8; Operário-MT: posicao 10->9; Mato Grosso EC: posicao 11->10; Sinop: posicao 12->11; Rondonópolis: posicao 13->12; Cáceres: posicao 14->13; Tangará: posicao 15->14; Grêmio Jaciara: posicao 9->15
+  PÓDIO 2009: [('1', 'Luverdense'), ('2', 'Araguaia'), ('3', 'Vila Aurora')] -> [('1', 'Luverdense'), ('2', 'Araguaia'), ('3', 'Sorriso EC')]
+  CF 2011: Sinop: posicao 10->9; CRAC-MT: posicao 9->10
+  CF 2012: Vila Aurora: posicao 4->3; Mixto: posicao 3->4; Mato Grosso EC: posicao 9->7; Rondonópolis: posicao 7->8; Sorriso EC: posicao 8->9
+  PÓDIO 2012: [('1', 'Luverdense'), ('2', 'Cuiabá'), ('3', 'Mixto')] -> [('1', 'Luverdense'), ('2', 'Cuiabá'), ('3', 'Vila Aurora')]
+  CF 2016: Cacerense: posicao 6->5; CEOV Operário: posicao 7->6; Dom Bosco-MT: posicao 5->7
+  CF 2017: AA Araguaia: posicao 9->8; Operário-MT: posicao 10->9; Cacerense: posicao 8->10
+  (classificação: 0 linhas com observação mudada, 413 com fonte mudada)
+  partidas 4027 -> 4034
+  P 1942-0003 [1942 Fase única | Americano-MT x Paulistano-MT]: data '1942-05-01'->'1942-04-26'; gols_mandante '4'->'1'; gols_visitante '3'->'1'
+  P 1942-0004 [1942 Fase única | Mixto x Estado Novo]: data '1942-05-03'->'1942-05-01'; gols_mandante '2'->'4'; gols_visitante '2'->'3'
+  P 1942-0005 [1942 Fase única | Paulistano-MT x Mixto]: data '1942-05-17'->'1942-05-03'; gols_mandante '3'->'2'
+  P 1942-0006 [1942 Fase única | Estado Novo x Dom Bosco-MT]: data '1942-05-31'->'1942-05-10'; gols_mandante '3'->'4'; gols_visitante '1'->'2'
+  P 1942-0007 [1942 Fase única | Dom Bosco-MT x Mixto]: data '1942-06-14'->'1942-05-17'
+  P 1942-0008 [1942 Fase única | Estado Novo x Americano-MT]: data '1942-06-21'->'1942-05-24'; gols_mandante '3'->'5'; gols_visitante '1'->'2'
+  P 1942-0009 [1942 Fase única | Dom Bosco-MT x Paulistano-MT]: data '1942-06-28'->'1942-05-31'; gols_mandante '2'->'3'
+  P 1942-0010 [1942 Fase única | Mixto x Americano-MT]: data '1942-07-12'->'1942-06-07'; gols_mandante '1'->'2'; gols_visitante '1'->'0'
+  P 1942-0011 [1942 Fase única | Paulistano-MT x Estado Novo]: data '1942-07-19'->'1942-06-14'; gols_mandante '8'->'3'; gols_visitante '1'->'2'
+  P 1942-0012 [1942 Fase única | Americano-MT x Dom Bosco-MT]: data '1942-07-26'->'1942-06-21'
+  P 1942-0013 [1942 Fase única | Americano-MT x Paulistano-MT]: data '1942-08-09'->'1942-06-28'; gols_mandante '3'->'2'; gols_visitante '0'->'1'
+  P 1942-0014 [1942 Fase única | Mixto x Estado Novo]: data '1942-08-16'->'1942-07-05'; gols_mandante '3'->'5'
+  P 1942-0015 [1942 Fase única | Mixto x Paulistano-MT]: data '1942-08-30'->'1942-07-12'; gols_mandante '4'->'1'; gols_visitante '2'->'1'
+  NOME 1942: 'Americano-MT' -> '3º Distrito' (2 lados)
+  NOME 1942: 'Americano-MT' -> 'Dom Bosco-MT' (1 lados)
+  NOME 1942: 'Americano-MT' -> 'Estado Novo' (1 lados)
+  NOME 1942: 'Americano-MT' -> 'Mixto' (1 lados)
+  NOME 1942: 'Dom Bosco-MT' -> '3º Distrito' (1 lados)
+  NOME 1942: 'Dom Bosco-MT' -> 'Americano-MT' (1 lados)
+  NOME 1942: 'Dom Bosco-MT' -> 'Estado Novo' (1 lados)
+  NOME 1942: 'Dom Bosco-MT' -> 'Paulistano-MT' (1 lados)
+  NOME 1942: 'Estado Novo' -> 'Americano-MT' (1 lados)
+  NOME 1942: 'Estado Novo' -> 'Dom Bosco-MT' (1 lados)
+  NOME 1942: 'Estado Novo' -> 'Mixto' (1 lados)
+  NOME 1942: 'Estado Novo' -> 'Paulistano-MT' (1 lados)
+  NOME 1942: 'Mixto' -> '3º Distrito' (1 lados)
+  NOME 1942: 'Mixto' -> 'Americano-MT' (1 lados)
+  NOME 1942: 'Mixto' -> 'Estado Novo' (1 lados)
+  NOME 1942: 'Mixto' -> 'Paulistano-MT' (1 lados)
+  NOME 1942: 'Paulistano-MT' -> '3º Distrito' (1 lados)
+  NOME 1942: 'Paulistano-MT' -> 'Americano-MT' (1 lados)
+  NOME 1942: 'Paulistano-MT' -> 'Dom Bosco-MT' (2 lados)
+  NOME 1942: 'Paulistano-MT' -> 'Mixto' (1 lados)
+  ID NOVO 1942-0016: 1942 1942-07-19 Paulistano-MT 8-1 Estado Novo 
+  ID NOVO 1942-0017: 1942 1942-07-26 Americano-MT 3-1 Dom Bosco-MT 
+  ID NOVO 1942-0018: 1942 1942-08-05 Mixto 5-5 3º Distrito 
+  ID NOVO 1942-0019: 1942 1942-08-09 Americano-MT 3-0 Paulistano-MT 
+  ID NOVO 1942-0020: 1942 1942-08-16 Mixto 3-1 Estado Novo 
+  ID NOVO 1942-0021: 1942 1942-08-23 Dom Bosco-MT 8-0 3º Distrito 
+  ID NOVO 1942-0022: 1942 1942-08-30 Mixto 4-2 Paulistano-MT 
+  [clubes.csv] 71 -> 72; saíram 0, entraram 1
+      + ('3º Distrito', 'MT', 'Várzea Grande', 'BRA', 'rsssf:3º Distrito:1942')
+  [tabelas_publicadas.csv] 1072 -> 1073; saíram 0, entraram 1
+      + ('1942', 'Fase única', '', '6', '3º Distrito', '3º Distrito', '7', '1', '2', '4', '15', '26', '4', 'https://rsssfbrasil.com/tablesfq/mt1942.htm')
+
+######## bra-sp-2 (f0a64d701 x fa589a5a9)
+  partidas 9214 -> 9214
+
+######## bra-serie-c (f0a64d701 x fa589a5a9)
+  partidas 8703 -> 8703
+
+######## bra-serie-d (f0a64d701 x fa589a5a9)
+  partidas 6032 -> 6032
+
+######## bra-copa-do-brasil (f0a64d701 x fa589a5a9)
+  partidas 4165 -> 4165

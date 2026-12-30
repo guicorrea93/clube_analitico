@@ -1,0 +1,138 @@
+
+##################### bra-pb-1
+edições: 104 -> 104
+classificação:
+  1940 pódio: ['Treze', 'Botafogo-PB', 'Felipeia'] -> ['Treze', 'Botafogo-PB', 'Auto Esporte']
+  1944 ordem: [(7, 'Tibiri (Santa Rita)', 'Palmeiras-PB'), (8, 'Palmeiras-PB', 'Tibiri (Santa Rita)')]
+  1956 ordem: [(4, 'Vasco da Gama-PB', 'Oitizeiro'), (5, 'Oitizeiro', 'Vasco da Gama-PB')]
+  1972 ordem: [(7, 'União-PB', 'Auto Esporte'), (8, 'Auto Esporte', 'Esporte de Patos'), (9, 'Esporte de Patos', 'União-PB')]
+  1974 ordem: [(4, 'Auto Esporte', 'Nacional-PB'), (5, 'Santos-PB', 'Auto Esporte'), (6, 'Nacional-PB', 'Santos-PB')]
+  1986 ordem: [(4, 'Nacional de Cabedelo', 'Nacional-PB'), (5, 'Nacional-PB', 'Nacional de Cabedelo')]
+  1988 ordem: [(5, 'Nacional-PB', 'Auto Esporte'), (6, 'Auto Esporte', 'Nacional-PB'), (7, 'Esporte de Patos', 'Santos-PB'), (8, 'Santos-PB', 'Guarabira EC'), (9, 'Nacional de Cabedelo', 'Esporte de Patos'), (10, 'Guarabira EC', 'Nacional de Cabedelo')]
+  1991 ordem: [(5, 'Treze', 'Santos-PB'), (6, 'Esporte de Patos', 'Treze'), (7, 'Santos-PB', 'Esporte de Patos')]
+  1997 pódio: ['Confiança-PB', 'Botafogo-PB', 'Treze'] -> ['Confiança-PB', 'Botafogo-PB', 'Atlético-PB']
+  1998 pódio: ['Botafogo-PB', 'Campinense', 'Atlético-PB'] -> ['Botafogo-PB', 'Campinense', 'Treze']
+  2000 ordem: [(4, 'Sousa', 'Campinense'), (5, 'Campinense', 'Sousa'), (6, 'Serrano-PB', 'Guarabira EC'), (7, 'Atlético-PB', 'Nacional-PB'), (8, 'Guarabira EC', 'Atlético-PB'), (9, 'Socremo', 'Serrano-PB'), (10, 'Nacional-PB', 'Socremo')]
+  2002 ordem: [(11, 'Guarabira EC', 'Miramar-PB'), (12, 'Perilima', 'Guarabira EC'), (13, 'Miramar-PB', 'Perilima')]
+  2014 ordem: [(6, 'Treze', 'Atlético-PB'), (7, 'Atlético-PB', 'Treze')]
+  2016 ajustes: {'Santa Cruz-PB': '-1'} -> {}
+  2018 ordem: [(6, 'Atlético-PB', 'Sousa'), (7, 'Auto Esporte', 'Atlético-PB'), (8, 'Desportiva Guarabira', 'CSP'), (9, 'Sousa', 'Auto Esporte'), (10, 'CSP', 'Desportiva Guarabira')]
+  2020 ordem: [(8, 'CSP', 'Perilima'), (9, 'Perilima', 'CSP')]
+partidas: 7844 -> 7846
+  1944 jogos/gols/sem-data: [29, 132, 0] -> [29, 131, 0]
+  1953 jogos/gols/sem-data: [19, 73, 0] -> [19, 72, 0]
+  1972 jogos/gols/sem-data: [80, 227, 0] -> [80, 226, 0]
+  1974 jogos/gols/sem-data: [103, 242, 0] -> [104, 246, 0]
+  1980 jogos/gols/sem-data: [99, 237, 0] -> [99, 236, 0]
+  1995 jogos/gols/sem-data: [156, 411, 0] -> [156, 410, 0]
+  1996 jogos/gols/sem-data: [161, 403, 0] -> [162, 403, 0]
+  MUDOU 1944 Palmeiras-PB x Felipeia [1944-06-11]: gols_mandante:'0'->''; gols_visitante:'1'->''
+  MUDOU 1953 União-PB x Treze [1953-11-08]: gols_mandante:'0'->''; gols_visitante:'1'->''
+  MUDOU 1972 Botafogo-PB x Campinense [1972-05-07]: gols_mandante:'0'->''; gols_visitante:'1'->''; resultado_especial:''->'abd'
+  MUDOU 1972 Guarabira EC x Campinense [1972-05-28]: gols_mandante:'0'->''; gols_visitante:'0'->''; resultado_especial:''->'abd'
+  ENTROU 1974 Treze x Botafogo (Cajazeiras) ('1974-04-16', 'Primeira fase', '4', '0', '', '', '')
+  MUDOU 1980 Botafogo-PB x Treze [1980-08-24]: gols_mandante:'1'->''; gols_visitante:'0'->''
+  MUDOU 1983 Campinense x Treze [1983-12-18]: fase:'2º Turno - Final'->'Final'
+  MUDOU 1983 Treze x Campinense [1983-12-08]: fase:'2º Turno - Final'->'Final'
+  MUDOU 1983 Treze x Campinense [1983-12-11]: fase:'2º Turno - Final'->'Final'
+  MUDOU 1995 Nacional-PB x Sociedade [1995-07-02]: gols_mandante:'1'->''; gols_visitante:'0'->''
+  MUDOU 1996 Botafogo-PB x Atalaia [1996-04-14]: gols_mandante:'1'->''; gols_visitante:'0'->''
+  ENTROU 1996 Conceição x Auto Esporte ('1996-04-14', '1º Turno', '1', '0', '', '', '')
+  MUDOU 2016 Serra Branca-PB x Treze [2016-01-11]: data:'2016-01-11'->'2016-02-11'
+  partida_id com outro jogo: 215 ['1974-0025', '1974-0026', '1974-0027', '1974-0028', '1974-0029', '1974-0030', '1974-0031', '1974-0032', '1974-0033', '1974-0034', '1974-0035', '1974-0036', '1974-0037', '1974-0038', '1974-0039']
+  ids sumidos: [] novos: ['1974-0104', '1996-0162']
+  observação de partida mudou: 92
+    1923-0006 Cabo Branco x Brasil FC-PB: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1931-0001 Pitaguares x Santa Cruz (João Pessoa): 'placar desconhecido: vitória do Santa Cruz (João Pessoa) (a página diz só quem venceu; con' -> 'placar desconhecido: vitória do Santa Cruz (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1931-0002 Internacional (João Pessoa) x Santa Cruz (João Pessoa): 'placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; ' -> 'placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1931-0012 Internacional (João Pessoa) x Pitaguares: 'placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitóri' -> 'placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1931-0013 Palmeiras-PB x Vasco da Gama-PB: 'placar desconhecido: vitória do Vasco da Gama-PB (a página diz só quem venceu; conta como ' -> 'placar desconhecido: vitória do Vasco da Gama-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1931-0016 Pitaguares x Vasco da Gama-PB: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1931-0020 Santa Cruz (João Pessoa) x Pitaguares: 'placar desconhecido: vitória do Santa Cruz (João Pessoa) (a página diz só quem venceu; con' -> 'placar desconhecido: vitória do Santa Cruz (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0001 Pitaguares x Miramar-PB: 'placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitóri' -> 'placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0002 Cabo Branco x Palmeiras-PB: 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0003 Internacional (João Pessoa) x Vasco da Gama-PB: 'placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; ' -> 'placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0004 Santa Cruz (João Pessoa) x Vencedor: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1932-0005 Miramar-PB x Cabo Branco: 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0009 Miramar-PB x Palmeiras-PB: 'placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitó' -> 'placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0011 Santa Cruz (João Pessoa) x Internacional (João Pessoa): 'placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; ' -> 'placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0012 Vasco da Gama-PB x Miramar-PB: 'placar desconhecido: vitória do Vasco da Gama-PB (a página diz só quem venceu; conta como ' -> 'placar desconhecido: vitória do Vasco da Gama-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0013 Vencedor x Palmeiras-PB: 'placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitó' -> 'placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0014 Pitaguares x Santa Cruz (João Pessoa): 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1932-0015 Cabo Branco x Internacional (João Pessoa): 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0017 Miramar-PB x Vencedor: 'placar desconhecido: vitória do Vencedor (a página diz só quem venceu; conta como vitória ' -> 'placar desconhecido: vitória do Vencedor (a página diz só quem venceu; conta como vitória sem gols, como o W.O.); Vencedor won. Miramar abandoned the pitch and '
+    1932-0019 Pitaguares x Internacional (João Pessoa): 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1932-0023 Cabo Branco x Vencedor: 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0025 Internacional (João Pessoa) x Palmeiras-PB: 'placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; ' -> 'placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0028 Vencedor x Pitaguares: 'placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitóri' -> 'placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0029 Palmeiras-PB x Cabo Branco: 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0030 Vencedor x Santa Cruz (João Pessoa): 'placar desconhecido: vitória do Santa Cruz (João Pessoa) (a página diz só quem venceu; con' -> 'placar desconhecido: vitória do Santa Cruz (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0031 Cabo Branco x Pitaguares: 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0032 Palmeiras-PB x Vencedor: 'placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitó' -> 'placar desconhecido: vitória do Palmeiras-PB (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0033 Santa Cruz (João Pessoa) x Pitaguares: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1932-0034 Internacional (João Pessoa) x Cabo Branco: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1932-0035 Cabo Branco x Santa Cruz (João Pessoa): 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0036 Internacional (João Pessoa) x Pitaguares: 'placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; ' -> 'placar desconhecido: vitória do Internacional (João Pessoa) (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1932-0037 Vencedor x Cabo Branco: 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1933-0038 Sol Levante x Cabo Branco: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1933-0043 Sol Levante x Vencedor: 'placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1934-0003 Pitaguares x Botafogo-PB: 'placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitóri' -> 'placar desconhecido: vitória do Pitaguares (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1934-0005 Botafogo-PB x Cabo Branco: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1934-0007 Sport-PB x Cabo Branco: 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1934-0008 Botafogo-PB x Sol Levante: 'placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Sol Levante (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1934-0009 Pitaguares x Sport-PB: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1934-0010 Cabo Branco x Pitaguares: 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitór' -> 'placar desconhecido: vitória do Cabo Branco (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (2599, {'normal': 2441, 'penalti': 108, 'contra': 29, 'falta': 21}, 5, 0) -> (2630, {'normal': 2471, 'penalti': 109, 'contra': 29, 'falta': 21}, 5, 0)
+varreduras (atual):
+  DATA FORA 1956-0029 1956 1958-03-02
+  DATA FORA 1956-0030 1956 1958-03-09
+  REPETIDO 1929-07-21 ['Palmeiras-PB', 'Vasco da Gama-PB'] x3
+  REPETIDO 1986-04-20 ['Campinense', 'Esporte de Patos'] x2
+  REPETIDO 1986-04-23 ['Nacional-PB', 'Santos-PB'] x2
+  clube com 2 jogos no mesmo dia: 29 (novos desde 6121ddd97: [])
+
+##################### bra-ma-1
+edições: 105 -> 105
+classificação:
+  1974 pódio: ['Moto Club', 'Maranhão', 'Sampaio Corrêa'] -> ['Moto Club', 'Maranhão', 'Ferroviário-MA']
+  1985 pódio: ['Sampaio Corrêa', 'Moto Club', 'Maranhão'] -> ['Sampaio Corrêa', 'Moto Club', 'Imperatriz']
+  1998 ordem: [(4, 'Bacabal', 'Moto Club'), (5, 'Moto Club', 'Bacabal')]
+  2001 ordem: [(8, 'Bacabal', 'Lago Verde'), (9, 'Lago Verde', 'Bacabal'), (10, 'Tocantins-MA', 'Imperatriz'), (11, 'Imperatriz', 'Expressinho'), (12, 'Expressinho', 'Tocantins-MA')]
+  2004 ordem: [(4, 'Santa Inês', 'Chapadinha'), (5, 'Maranhão', 'Santa Inês'), (6, 'Chapadinha', 'Maranhão')]
+  2008 ajustes: {'Sampaio Corrêa': '-1'} -> {}
+  2008 ordem: [(7, 'Itinga', 'Maranhão'), (8, 'Luminense', 'Itinga'), (9, 'Chapadinha', 'Luminense'), (10, 'Maranhão', 'Chapadinha')]
+  2009 ordem: [(6, 'Imperatriz', 'Maranhão'), (7, 'Maranhão', 'Imperatriz')]
+  2013 ordem: [(5, 'Cordino', 'SE Balsas FC'), (6, 'SE Balsas FC', 'Cordino'), (7, 'São José-MA', 'Luminense'), (8, 'Luminense', 'São José-MA')]
+  2022 pódio: ['Sampaio Corrêa', 'Cordino', 'IAPE'] -> ['Sampaio Corrêa', 'Cordino', 'Moto Club']
+partidas: 4602 -> 4601
+  2008 jogos/gols/sem-data: [105, 266, 0] -> [104, 264, 0]
+  SAIU 2008 Chapadinha x Imperatriz ('2008-09-28', 'Segunda fase', '1', '1', '', '', '')
+  partida_id com outro jogo: 26 ['2008-0079', '2008-0080', '2008-0081', '2008-0082', '2008-0083', '2008-0084', '2008-0085', '2008-0086', '2008-0087', '2008-0088', '2008-0089', '2008-0090', '2008-0091', '2008-0092', '2008-0093']
+  ids sumidos: ['2008-0105'] novos: []
+  observação de partida mudou: 23
+    1921-0005 Vasco da Gama-MA x Fênix-MA: 'W.O.: vitória do Fênix-MA; O Vasco cedeu os pontos por achar-se desfalcado (A Pacotinha, 2' -> 'W.O.: vitória do Fênix-MA; O Vasco cedeu os pontos por achar-se desfalcado (A Pacotinha, 22/10/1921, pg 2)'
+    1921-0006 Vasco da Gama-MA x Luso Brasileiro-MA: 'W.O.: vitória do Luso Brasileiro-MA; O Vasco cedeu os pontos por achar-se desfalcado (A Pa' -> 'W.O.: vitória do Luso Brasileiro-MA; O Vasco cedeu os pontos por achar-se desfalcado (A Pacotinha, 29/10/1921, pg 1)'
+    1981-0004 Moto Club x Vitória do Mar: '' -> 'data incerta (a página: Jun 23 or 25?)'
+    1981-0005 Expressinho x Tocantins-MA: '' -> 'data incerta (a página: Jun 23 or 25?)'
+    1981-0007 Moto Club x São José (São Luís): '' -> 'data incerta (a página: Jun 27 or 28?)'
+    1981-0008 Maranhão x Lago Verde: '' -> 'data incerta (a página: Jun 27 or 28?)'
+    1981-0010 Sampaio Corrêa x São José (São Luís): '' -> 'data incerta (a página: Jul 1 or 7?)'
+    1981-0033 Imperatriz x Vitória do Mar: '' -> 'data incerta (a página: Jul 26 or 28?)'
+    1981-0038 Moto Club x Vitória do Mar: '' -> 'data incerta (a página: Aug 5 or 6?)'
+    1981-0039 Imperatriz x São José (São Luís): '' -> 'data incerta (a página: Aug 5 or 6?)'
+    1981-0040 Maranhão x Lago Verde: '' -> 'data incerta (a página: Aug 5 or 6?)'
+    1981-0043 Moto Club x Lago Verde: '' -> 'data incerta (a página: Aug 8 or 9?)'
+    1981-0059 Tocantins-MA x Vitória do Mar: '' -> 'data incerta (a página: Sep 1 or 2?)'
+    1981-0065 Expressinho x Tocantins-MA: '' -> 'data incerta (a página: Sep 9 or Oct 6?)'
+    1988-0005 Moto Club x Vitória do Mar: 'placar desconhecido: vitória do Moto Club (a página diz só quem venceu; conta como vitória' -> 'placar desconhecido: vitória do Moto Club (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1988-0014 Americano-MA x Sampaio Corrêa: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1988-0017 Expressinho x Tupan: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1988-0026 Lago Verde x Vitória do Mar: 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols' -> 'placar desconhecido: empate (a página diz só que empataram; conta como empate sem gols)'
+    1996-0004 Caxiense x Expressinho: 'W.O.: vitória do Caxiense (placar dado 1-0); awarded 1-0 since Expressinho did not show as' -> 'W.O.: vitória do Caxiense; awarded 1-0 since Expressinho did not show as a result of their bus breaking in the Round 2                               road to Cax'
+    1998-0045 Ferroviário-MA x Imperatriz: 'placar desconhecido: vitória do Ferroviário-MA (a página diz só quem venceu; conta como vi' -> 'placar desconhecido: vitória do Ferroviário-MA (a página diz só quem venceu; conta como vitória sem gols, como o W.O.)'
+    1998-0084 Imperatriz x Maranhão: 'replayed June 29th; originally 3-2 but Imperatriz fielded an ineligible player' -> 'jogo refeito em 29/06; o jogo terminou 3-2, mas o Imperatriz escalou um jogador irregular'
+    2001-0139 Viana x Sampaio Corrêa: 'W.O.: vitória do Sampaio Corrêa (placar dado 0-1); awarded 0-1, originally 1-1, Viana used' -> 'W.O.: vitória do Sampaio Corrêa; awarded 0-1, originally 1-1, Viana used an ineligible player (Cidinho)'
+    2010-0031 Nacional-MA x Bacabal: 'W.O.: vitória do Nacional-MA; O Bacabal não compareceu e perdeu 6 pontos (3 pela derrota e' -> 'W.O.: vitória do Nacional-MA; O Bacabal não compareceu e perdeu 6 pontos (3 pela derrota e 3 por não comparecer)'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (3259, {'normal': 3027, 'penalti': 192, 'contra': 19, 'falta': 21}, 9, 48) -> (3264, {'normal': 3032, 'penalti': 192, 'contra': 19, 'falta': 21}, 9, 1)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 7 (novos desde 6121ddd97: [])

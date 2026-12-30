@@ -1,0 +1,60 @@
+### bra-se-1: edições base 103, novo 103
+1953
+  ordem mudou em 9 posições: 4:ADM 6:Sergipe 7:Cotinguiba 8:Propriá 9:Passagem 10:Paulistano-SE 11:América-SE 12:Atlético-SE 13:Palestra-SE
+1974
+  p3: Cotinguiba -> Itabaiana
+  ordem mudou em 2 posições: 3:Itabaiana 5:Cotinguiba
+1975
+  ajustes: (('Confiança', '-1'),) -> ()
+  pontos: Confiança 26->27
+1985
+  ordem mudou em 2 posições: 4:Estanciano 5:Santa Cruz-SE
+1997
+  p3: Olímpico-SE -> Sergipe
+  ajustes: (('Vasco-SE', '3'),) -> (('Confiança', '5'), ('Itabaiana', '1'), ('Sergipe', '1'))
+  ordem mudou em 7 posições: 3:Sergipe 4:Olímpico-SE 6:Guarany-SE 7:Maruinense 8:Vasco-SE 9:Pirambu 10:Estanciano
+  pontos: Itabaiana 94->95; Confiança 106->111; Sergipe 66->67; Vasco-SE 37->34
+  obs: ''
+     -> 'ajuste de pontos pela página: "Table [bonus points between square brackets]" da fase final: Confiança [5], Itabaiana [1] e Sergipe [1] (RC5-365)'
+1998
+  ajustes: (('Vasco-SE', '1'),) -> (('Lagartense', '2'), ('Vasco-SE', '1'))
+  pontos: Lagartense 42->44
+  obs: ''
+     -> 'ajuste de pontos pela página: "Olimpico Lagartense ... 2 extra points Final Stage" (RC5-365)'
+1999
+  vice: Coritiba-SE -> Lagartense
+  p3: Lagartense -> Coritiba-SE
+  njogos: 81 -> 80
+  gols: 222 -> 221
+  vazias: 4 -> 1
+  ordem mudou em 2 posições: 2:Lagartense 3:Coritiba-SE
+  pontos: Sergipe 61->58
+  - jogo ('', 'Sergipe', 'Coritiba-SE', '1', '0', '')
+  - jogo ('', 'Sergipe', 'Coritiba-SE', '1', '0', '')
+  - jogo ('', 'Sergipe', 'Coritiba-SE', '1', '0', '')
+  + jogo ('1999-06-29', 'Sergipe', 'Coritiba-SE', '1', '0', '')
+  + jogo ('1999-05-01', 'Sergipe', 'Coritiba-SE', '1', '0', '')
+  partida_id com outro jogo: 6 (ex.: ['1999-0054', '1999-0055', '1999-0077'])
+2000
+  ajustes: (('Coritiba-SE', '1'),) -> ()
+  ordem mudou em 4 posições: 7:Itabaiana 10:Maruinense 11:Propriá 12:Pirambu
+  pontos: Coritiba-SE 22->21
+2002
+  p3: Sergipe -> Guarany-SE
+  ordem mudou em 4 posições: 3:Guarany-SE 4:Lagartense 5:Olímpico-SE 6:Sergipe
+2008
+  gols: 303 -> 300
+  - jogo ('2008-05-01', 'Itabaiana', 'Confiança', '0', '3', 'awd')
+  + jogo ('2008-05-01', 'Itabaiana', 'Confiança', '', '', 'awd')
+2009
+  ordem mudou em 4 posições: 5:São Domingos-SE 6:América-SE 7:Olímpico-SE 8:Guarany-SE
+2011
+  ordem mudou em 2 posições: 4:Confiança 6:Socorrense-SE
+2014
+  ordem mudou em 2 posições: 6:Amadense 8:Lagarto
+2016
+  ordem mudou em 2 posições: 4:Boca Júnior-SE 5:Dorense
+2017
+  ordem mudou em 5 posições: 4:Amadense 5:Boca Júnior-SE 6:Dorense 8:Frei Paulistano 9:Lagarto
+2019
+  ordem mudou em 2 posições: 4:Lagarto 5:Dorense

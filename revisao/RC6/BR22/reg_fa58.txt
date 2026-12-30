@@ -1,0 +1,144 @@
+
+##################### bra-rn-1
+edições: 107 -> 107
+  1970 formato: 'pontos corridos + mata-mata' -> 'pontos corridos + mata-mata + pontos corridos'
+classificação:
+  1948 ordem: [(4, 'Atlético Potiguar', 'Santa Cruz Esporte e Cultura'), (5, 'Santa Cruz Esporte e Cultura', 'Atlético Potiguar')]
+  1964 ordem: [(4, 'Atlético Potiguar', 'Globo SC'), (5, 'Globo SC', 'Potiguar de Parnamirim'), (6, 'Potiguar de Parnamirim', 'Atlético Potiguar')]
+  1966 ordem: [(4, 'Atlético Potiguar', 'Riachuelo-RN'), (5, 'Riachuelo-RN', 'Atlético Potiguar')]
+  1970 pódio: ['ABC', 'América-RN', 'Riachuelo-RN'] -> ['ABC', 'América-RN', 'Alecrim']
+  1972 pódio: ['ABC', 'Alecrim', 'Força e Luz-RN'] -> ['ABC', 'Alecrim', 'América-RN']
+  1974 ordem: [(6, 'Atlético Potiguar', 'Alecrim'), (7, 'Alecrim', 'Atlético Potiguar')]
+  1976 ordem: [(6, 'Riachuelo-RN', 'Potyguar Seridoense'), (7, 'Potyguar Seridoense', 'Riachuelo-RN')]
+  1979 ordem: [(5, 'Força e Luz-RN', 'Alecrim'), (6, 'Alecrim', 'Força e Luz-RN')]
+  1987 ordem: [(4, 'Alecrim', 'ABC'), (6, 'ABC', 'Alecrim')]
+  1989 pódio: ['América-RN', 'ABC', 'Potiguar'] -> ['América-RN', 'ABC', 'Alecrim']
+  1994 ordem: [(6, 'Alecrim', 'Desportiva Vale do Açu'), (7, 'Currais Novos', 'Alecrim'), (9, 'Desportiva Vale do Açu', 'Currais Novos')]
+  1996 pódio: ['América-RN', 'ABC', 'Pauferrense'] -> ['América-RN', 'ABC', 'Caicó']
+  1997 ordem: [(5, 'Parnamirim SC', 'Baraúnas'), (6, 'Baraúnas', 'Pauferrense'), (7, 'Pauferrense', 'Parnamirim SC'), (8, 'Fluminense-RN', 'Força e Luz-RN'), (9, 'Força e Luz-RN', 'Fluminense-RN')]
+  2003 ordem: [(4, 'ASSU', 'ABC'), (5, 'ABC', 'ASSU')]
+  2004 ordem: [(11, 'Alecrim', 'Pauferrense'), (12, 'Pauferrense', 'Alecrim')]
+  2006 ordem: [(6, 'Santa Cruz-RN', 'Alecrim'), (7, 'Alecrim', 'Santa Cruz-RN')]
+  2007 ordem: [(6, 'Macau', 'Coríntians-RN'), (7, 'Coríntians-RN', 'Macau')]
+  2008 pódio: ['ABC', 'Potiguar', 'Potyguar Seridoense'] -> ['ABC', 'Potiguar', 'América-RN']
+  2009 ordem: [(4, 'Potiguar', 'Santa Cruz-RN'), (5, 'Santa Cruz-RN', 'América-RN'), (6, 'América-RN', 'Baraúnas'), (7, 'Baraúnas', 'Potiguar'), (10, 'Macau', 'Real Independente'), (11, 'Real Independente', 'Macau')]
+  2013 pódio: ['Potiguar', 'América-RN', 'ABC'] -> ['Potiguar', 'América-RN', 'ASSU']
+  2014 ordem: [(4, 'Alecrim', 'Baraúnas'), (5, 'Baraúnas', 'Alecrim'), (6, 'Potiguar', 'Coríntians-RN'), (7, 'Coríntians-RN', 'Santa Cruz-RN'), (8, 'Santa Cruz-RN', 'Potiguar')]
+  2015 ordem: [(9, 'Coríntians-RN', 'Força e Luz-RN'), (10, 'Força e Luz-RN', 'Coríntians-RN')]
+  2019 ordem: [(6, 'Santa Cruz de Natal', 'Palmeira do Potengi'), (7, 'Palmeira do Potengi', 'Santa Cruz de Natal')]
+partidas: 5737 -> 5738
+  1972 jogos/gols/sem-data: [43, 108, 0] -> [44, 113, 0]
+  MUDOU 1970 Ferroviário-RN x Riachuelo-RN [1970-05-28]: fase:'Desempate'->'Desempate da vaga'
+  MUDOU 1972 Força e Luz-RN x ABC [1972-05-21]: gols_mandante:'0'->''; gols_visitante:'0'->''; resultado_especial:''->'abd'
+  ENTROU 1972 Força e Luz-RN x Alecrim ('1972-06-25', '2º Turno', '2', '3', '', '', '')
+  partida_id com outro jogo: 21 ['1970-0043', '1970-0044', '1970-0045', '1970-0046', '1970-0047', '1970-0048', '1970-0049', '1970-0050', '1970-0051', '1970-0052', '1970-0053', '1970-0054', '1970-0055', '1972-0036', '1972-0037']
+  ids sumidos: [] novos: ['1972-0044']
+  observação de partida mudou: 2
+    1944-0001 América-RN x Alecrim: 'W.O.: vitória do Alecrim; pontos dados fora de campo; placar de campo 2-0; o Alecrim won t' -> 'W.O.: vitória do Alecrim; pontos dados fora de campo; placar de campo 2-0; pontos dados ao Alecrim: o América escalou um jogador irregular'
+    1972-0035 Riachuelo-RN x Ferroviário-RN: 'First league matches ever to be played at the new Castelão stadium. Before this date, all ' -> 'First league matches ever to be played at the new Castelão stadium. Before this date, all but one match ever since the league creation were played at Juvenal La'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (2492, {'normal': 2423, 'contra': 24, 'penalti': 32, 'falta': 13}, 12, 0) -> (2492, {'normal': 2423, 'contra': 24, 'penalti': 32, 'falta': 13}, 12, 0)
+varreduras (atual):
+  REPETIDO 2018-03-18 ['América-RN', 'Santa Cruz de Natal'] x2
+  clube com 2 jogos no mesmo dia: 11 (novos desde fa589a5a9: [])
+
+##################### bra-pb-1
+edições: 104 -> 104
+classificação:
+  1932 ordem: [(5, 'Santa Cruz (João Pessoa)', 'Vencedor'), (6, 'Vencedor', 'Santa Cruz (João Pessoa)')]
+  1934 pódio: ['Cabo Branco', 'Sol Levante', 'Pitaguares'] -> ['Cabo Branco', 'Sol Levante', 'Botafogo-PB']
+  1939 ordem: [(4, 'Palmeiras-PB', 'União-PB'), (5, 'União-PB', 'Palmeiras-PB')]
+  1947 ordem: [(5, 'União-PB', 'Central-PB'), (6, 'Central-PB', 'União-PB')]
+  1953 pódio: ['Botafogo-PB', 'Treze', 'Auto Esporte'] -> ['Botafogo-PB', 'Treze', 'União-PB']
+  1956 ordem: [(4, 'Vasco da Gama-PB', 'Oitizeiro'), (5, 'Oitizeiro', 'Vasco da Gama-PB')]
+  1959 pódio: ['Estrela do Mar-PB', 'Auto Esporte', 'Botafogo-PB'] -> ['Estrela do Mar-PB', 'Auto Esporte', 'Santos-PB']
+  1972 ordem: [(6, 'Auto Esporte', 'Santos-PB'), (7, 'Esporte de Patos', 'Auto Esporte'), (8, 'União-PB', 'Esporte de Patos'), (9, 'Santos-PB', 'União-PB')]
+  1973 ordem: [(4, 'Auto Esporte', 'Santa Cruz-PB'), (5, 'Santa Cruz-PB', 'Auto Esporte')]
+  1976 ordem: [(4, 'Campinense', 'Auto Esporte'), (5, 'Auto Esporte', 'Campinense'), (7, 'Nacional-PB', 'Guarabira EC'), (8, 'Santos-PB', 'Nacional-PB'), (9, 'Guarabira EC', 'Santos-PB')]
+  1980 ordem: [(6, 'Santa Cruz-PB', 'Guarabira EC'), (7, 'Guarabira EC', 'Santa Cruz-PB')]
+  1983 ordem: [(5, 'Santa Cruz-PB', 'Guarabira EC'), (6, 'Guarabira EC', 'Santa Cruz-PB')]
+  1984 ordem: [(4, 'Guarabira EC', 'Santa Cruz-PB'), (5, 'Santa Cruz-PB', 'Auto Esporte'), (7, 'Auto Esporte', 'Guarabira EC')]
+  1986 ordem: [(4, 'Nacional de Cabedelo', 'Nacional-PB'), (5, 'Nacional-PB', 'Nacional de Cabedelo')]
+  1988 ordem: [(5, 'Nacional-PB', 'Auto Esporte'), (6, 'Auto Esporte', 'Nacional-PB'), (7, 'Esporte de Patos', 'Santos-PB'), (8, 'Nacional de Cabedelo', 'Guarabira EC'), (9, 'Santos-PB', 'Esporte de Patos'), (10, 'Guarabira EC', 'Nacional de Cabedelo')]
+  1991 ordem: [(5, 'Treze', 'Santos-PB'), (6, 'Esporte de Patos', 'Treze'), (7, 'Santa Cruz-PB', 'Esporte de Patos'), (8, 'Guarabira EC', 'Santa Cruz-PB'), (9, 'Santos-PB', 'Nacional de Cabedelo'), (10, 'Nacional de Cabedelo', 'Guarabira EC')]
+  1993 ordem: [(6, 'Guarabira EC', 'Sousa'), (7, 'Sousa', 'Guarabira EC')]
+  1995 ordem: [(6, 'Vila Branca', 'Socremo'), (7, 'Socremo', 'Vila Branca'), (9, 'Atlético-PB', 'Campinense'), (10, 'Campinense', 'Atlético-PB')]
+  1997 pódio: ['Confiança-PB', 'Botafogo-PB', 'Treze'] -> ['Confiança-PB', 'Botafogo-PB', 'Atlético-PB']
+  1998 pódio: ['Botafogo-PB', 'Campinense', 'Atlético-PB'] -> ['Botafogo-PB', 'Campinense', 'Treze']
+  1999 pódio: ['Botafogo-PB', 'Treze', 'Sousa'] -> ['Botafogo-PB', 'Treze', 'Nacional-PB']
+  2002 ordem: [(7, 'Santa Cruz-PB', 'Vila Branca'), (8, 'Vila Branca', 'Santa Cruz-PB'), (13, 'Nacional-PB', 'Perilima'), (14, 'Perilima', 'Nacional-PB')]
+  2003 ordem: [(5, 'Campinense', 'Treze'), (6, 'Treze', 'Campinense'), (9, 'Serrano-PB', 'Perilima'), (10, 'Perilima', 'Serrano-PB')]
+  2004 ordem: [(8, 'Auto Esporte', 'Miramar-PB'), (9, 'Miramar-PB', 'Auto Esporte')]
+  2006 ordem: [(4, 'Esporte de Patos', 'Nacional-PB'), (5, 'Nacional-PB', 'Esporte de Patos')]
+  2014 ordem: [(6, 'Treze', 'Atlético-PB'), (7, 'Atlético-PB', 'Treze')]
+  2018 ordem: [(5, 'Sousa', 'Nacional-PB'), (6, 'Nacional-PB', 'Sousa')]
+  2020 ordem: [(8, 'CSP', 'Perilima'), (9, 'Perilima', 'CSP')]
+  2026 ordem: [(4, 'Nacional-PB', 'Serra Branca-PB'), (5, 'Serra Branca-PB', 'Nacional-PB')]
+partidas: 7844 -> 7846
+  1972 jogos/gols/sem-data: [80, 227, 0] -> [80, 226, 0]
+  1974 jogos/gols/sem-data: [103, 242, 0] -> [104, 246, 0]
+  1996 jogos/gols/sem-data: [161, 402, 0] -> [162, 403, 0]
+  MUDOU 1972 Botafogo-PB x Campinense [1972-05-07]: gols_mandante:'0'->''; gols_visitante:'1'->''; resultado_especial:''->'abd'
+  MUDOU 1972 Guarabira EC x Campinense [1972-05-28]: gols_mandante:'0'->''; gols_visitante:'0'->''; resultado_especial:''->'abd'
+  ENTROU 1974 Treze x Botafogo (Cajazeiras) ('1974-04-16', 'Primeira fase', '4', '0', '', '', '')
+  ENTROU 1996 Conceição x Auto Esporte ('1996-04-14', '1º Turno', '1', '0', '', '', '')
+  partida_id com outro jogo: 197 ['1974-0025', '1974-0026', '1974-0027', '1974-0028', '1974-0029', '1974-0030', '1974-0031', '1974-0032', '1974-0033', '1974-0034', '1974-0035', '1974-0036', '1974-0037', '1974-0038', '1974-0039']
+  ids sumidos: [] novos: ['1974-0104', '1996-0162']
+  observação de partida mudou: 19
+    1934-0013 Botafogo-PB x Pitaguares: 'W.O.: vitória do Pitaguares; o Pitaguares won the points as Botafogo escalou um jogador ir' -> 'W.O.: vitória do Pitaguares; pontos dados ao Pitaguares: o Botafogo escalou um jogador irregular'
+    1974-0024 Auto Esporte x Santos-PB: 'W.O.: vitória do Santos-PB; pontos dados ao Santos, Auto Esporte used Treze         4-0  B' -> 'W.O.: vitória do Santos-PB; pontos dados ao Santos, Auto Esporte used an inelible player, originally 1-0'
+    1974-0051 Campinense x Santos-PB: 'W.O.: vitória do Treze; pontos dados ao Treze, Botafogo used an ineligible player, origina' -> ''
+    1974-0052 Treze x Botafogo (Cajazeiras): '' -> 'W.O.: vitória do Treze; pontos dados ao Treze, Botafogo used an ineligible player, originally 1-2'
+    1974-0062 Nacional-PB x Santos-PB: 'W.O.: vitória do Santos-PB; pontos dados ao Santos' -> ''
+    1974-0063 Santos-PB x Esporte de Patos: '' -> 'W.O.: vitória do Santos-PB; pontos dados ao Santos'
+    1974-0064 Nacional-PB x Treze: 'pontos dados ao Campinense, Botafogo used an ineligible player, originally 0-0' -> ''
+    1974-0065 Campinense x Botafogo (Cajazeiras): '' -> 'pontos dados ao Campinense, Botafogo used an ineligible player, originally 0-0'
+    1974-0098 Treze x Campinense: 'W.O.: vitória do Auto Esporte; pontos dados ao Auto Esporte' -> ''
+    1974-0099 Auto Esporte x Nacional-PB: '' -> 'W.O.: vitória do Auto Esporte; pontos dados ao Auto Esporte'
+    1974-0102 Botafogo-PB x Treze: 'W.O.: vitória do Santos-PB; pontos dados ao Santos' -> ''
+    1974-0103 Nacional-PB x Santos-PB: '' -> 'W.O.: vitória do Santos-PB; pontos dados ao Santos'
+    1996-0043 Botafogo-PB x Atalaia: "W.O.: vitória do Botafogo-PB; awarded 1-0, since at 50' Atalaia had 5  Conceição     1-0  " -> "W.O.: vitória do Botafogo-PB; awarded 1-0, since at 50' Atalaia had 5  players sent off"
+    1996-0071 Vila Branca x Atlético-PB: 'Guarabira could not find a transport to the stadium, FA awarded a WO victory to Conceição' -> ''
+    1996-0072 Conceição x Guarabira EC: '' -> 'Guarabira could not find a transport to the stadium, FA awarded a WO victory to Conceição'
+    1996-0149 Guarabira EC x Conceição: 'W.O.: vitória do Atalaia' -> ''
+    1996-0150 Atalaia x Auto Esporte: '' -> 'W.O.: vitória do Atalaia'
+    1996-0155 Conceição x Sousa: 'W.O.: vitória do Guarabira EC' -> ''
+    1996-0156 Guarabira EC x Atlético-PB: '' -> 'W.O.: vitória do Guarabira EC'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (2630, {'normal': 2471, 'penalti': 109, 'contra': 29, 'falta': 21}, 5, 0) -> (2630, {'normal': 2471, 'penalti': 109, 'contra': 29, 'falta': 21}, 5, 0)
+varreduras (atual):
+  DATA FORA 1956-0029 1956 1958-03-02
+  DATA FORA 1956-0030 1956 1958-03-09
+  REPETIDO 1929-07-21 ['Palmeiras-PB', 'Vasco da Gama-PB'] x3
+  REPETIDO 1986-04-20 ['Campinense', 'Esporte de Patos'] x2
+  REPETIDO 1986-04-23 ['Nacional-PB', 'Santos-PB'] x2
+  clube com 2 jogos no mesmo dia: 29 (novos desde fa589a5a9: [])
+
+##################### bra-ma-1
+edições: 105 -> 105
+classificação:
+  1967 ordem: [(5, 'Sampaio Corrêa', 'Maranhão'), (6, 'Maranhão', 'Sampaio Corrêa')]
+  1974 pódio: ['Moto Club', 'Maranhão', 'Sampaio Corrêa'] -> ['Moto Club', 'Maranhão', 'Ferroviário-MA']
+  1982 ordem: [(4, 'Imperatriz', 'Tupan'), (5, 'Tupan', 'Imperatriz')]
+  1984 ordem: [(5, 'Tocantins-MA', 'Imperatriz'), (6, 'Imperatriz', 'Expressinho'), (7, 'Expressinho', 'Tocantins-MA')]
+  1985 pódio: ['Sampaio Corrêa', 'Moto Club', 'Maranhão'] -> ['Sampaio Corrêa', 'Moto Club', 'Imperatriz']
+  1990 ordem: [(11, 'Lago Verde', 'Vitória do Mar'), (12, 'Vitória do Mar', 'Lago Verde')]
+  1991 ordem: [(9, 'Caxiense', 'Tupan'), (10, 'Tupan', 'Caxiense')]
+  1994 ordem: [(8, 'Porto Franco', 'Tupan'), (9, 'Tupan', 'Porto Franco')]
+  1996 pódio: ['Bacabal', 'Sampaio Corrêa', 'Moto Club'] -> ['Bacabal', 'Sampaio Corrêa', 'Codó']
+  1998 pódio: ['Sampaio Corrêa', 'Maranhão', 'Moto Club'] -> ['Sampaio Corrêa', 'Maranhão', 'Viana']
+  1999 pódio: ['Maranhão', 'Sampaio Corrêa', 'Bacabal'] -> ['Maranhão', 'Sampaio Corrêa', 'Moto Club']
+  2002 ordem: [(4, 'Maranhão', 'Viana'), (5, 'Viana', 'Maranhão')]
+  2003 ordem: [(5, 'Santa Inês', 'Moto Club'), (6, 'Moto Club', 'Santa Inês')]
+  2004 ordem: [(8, 'Lago Verde', 'Viana'), (9, 'Viana', 'Lago Verde')]
+  2007 pódio: ['Maranhão', 'Imperatriz', 'Chapadinha'] -> ['Maranhão', 'Imperatriz', 'Bacabal']
+  2009 ordem: [(6, 'Imperatriz', 'Maranhão'), (7, 'Maranhão', 'Imperatriz')]
+  2013 ordem: [(6, 'Luminense', 'Cordino'), (7, 'Cordino', 'Luminense')]
+  2014 ordem: [(8, 'Maranhão', 'SE Balsas FC'), (9, 'SE Balsas FC', 'Maranhão')]
+  2022 ordem: [(5, 'Pinheiro-MA', 'São José-MA'), (6, 'São José-MA', 'Pinheiro-MA')]
+partidas: 4601 -> 4601
+  partida_id com outro jogo: 0 []
+  ids sumidos: [] novos: []
+  observação de partida mudou: 1
+    1998-0084 Imperatriz x Maranhão: 'replayed June 29th; o originally 3-2 but Imperatriz escalou um jogador irregular' -> 'jogo refeito em 29/06; o jogo terminou 3-2, mas o Imperatriz escalou um jogador irregular'
+gols (n, tipos, sem jogador, com ?/U+FFFD/Ã/OG): (3264, {'normal': 3032, 'penalti': 192, 'contra': 19, 'falta': 21}, 9, 1) -> (3264, {'normal': 3032, 'penalti': 192, 'contra': 19, 'falta': 21}, 9, 1)
+varreduras (atual):
+  clube com 2 jogos no mesmo dia: 7 (novos desde fa589a5a9: [])

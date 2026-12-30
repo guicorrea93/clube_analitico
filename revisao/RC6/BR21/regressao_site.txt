@@ -1,0 +1,1560 @@
+
+######## bra-sc-1 (f0a64d701 x 6121ddd97)
+  CF 1951: Hercílio Luz: gols_pro 6->5; Criciúma: gols_contra 3->2
+  CF 1974: Caxias-SC: posicao 7->5; Chapecoense: posicao 5->6; Blumenau: posicao 8->7; Marcílio Dias: posicao 6->8
+  CF 1976: Blumenau: posicao 6->4; Figueirense: posicao 4->5; Carlos Renaux: posicao 7->6; Marcílio Dias: posicao 5->7
+  CF 1977: Joinville: posicao 4->3; Criciúma: posicao 3->4; Xanxerense: posicao 8->7; Juventus Jaraguá: posicao 9->8; Blumenau: posicao 7->9; Palmitos: posicao 15->14; Figueirense: posicao 14->15
+  PÓDIO 1977: [('1', 'Chapecoense'), ('2', 'Avaí'), ('3', 'Criciúma')] -> [('1', 'Chapecoense'), ('2', 'Avaí'), ('3', 'Joinville')]
+  CF 1978: Carlos Renaux: posicao 12->7; Figueirense: posicao 7->8; Juventus de Rio do Sul: posicao 13->9; Blumenau: posicao 8->10; Juventus Jaraguá: posicao 14->11; Caçadorense: posicao 9->12; Marcílio Dias: posicao 10->13; Operário-SC: posicao 11->14
+  CF 1979: Internacional-SC: posicao 9->7; Rio do Sul: posicao 7->8; Blumenau: posicao 8->9; Juventus Jaraguá: posicao 11->10; Paysandu-SC: posicao 12->11; Marcílio Dias: posicao 10->12; Carlos Renaux: posicao 14->13; Avaí: posicao 13->14
+  CF 1980: Rio do Sul: posicao 12->11; Caçadorense: posicao 11->12
+  CF 1991: Juventus Jaraguá: posicao 7->6; Internacional-SC: posicao 6->7; Avaí: posicao 10->9; Brusque: posicao 11->10; Caçadorense: posicao 9->11; Marcílio Dias: posicao 13->12; Ferroviário-SC: posicao 12->13
+  CF 1993: Juventus Jaraguá: posicao 12->8; Concórdia: posicao 8->9; Internacional-SC: posicao 9->10; Tubarão FC: posicao 13->11; Brusque: posicao 10->12; Avaí: posicao 11->13
+  CF 1994: Tubarão FC: posicao 6->5; Blumenau: posicao 7->6; Marcílio Dias: posicao 8->7; Internacional-SC: posicao 5->8
+  CF 1995: Joinville: posicao 10->9; Atlético Alto Vale: posicao 9->10
+  CF 1996: Criciúma: posicao 5->4; Jaraguá-SC: posicao 6->5; Figueirense: posicao 4->6; Blumenau: posicao 8->7; Avaí: posicao 7->8
+  CF 1997: Marcílio Dias: posicao 9->8; Criciúma: posicao 8->9
+  CF 1999: Chapecoense: posicao 6->5; Tubarão FC: posicao 5->6; Fraiburgo: posicao 8->7; Avaí/Kindermann: posicao 9->8; Atlético Alto Vale: posicao 7->9
+  CF 2000: Marcílio Dias: gols_pro 50->49; Avaí: posicao 7->5; Fraiburgo: posicao 5->7, gols_contra 31->30
+  CF 2001: Avaí/Kindermann: posicao 5->4; Atlético Alto Vale: posicao 4->5; Figueirense: posicao 7->6; Chapecoense: posicao 6->7; Avaí: posicao 12->10; Fraiburgo: posicao 10->12
+  CF 2002: Hermann Aichinger: posicao 10->9; Tubarão FC: posicao 12->10; Joinville: posicao 9->11; Fraiburgo: posicao 13->12; Atlético Chapecó: posicao 11->13; Tiradentes-SC: posicao 15->14; Águia do Vale: posicao 16->15; Caxias-SC: posicao 14->16
+  CF 2005: Figueirense: posicao 6->5; Guarani-SC: posicao 5->6
+  CF 2006: Brusque: posicao 7->5; Metropolitano: posicao 5->6; Marcílio Dias: posicao 6->7
+  CF 2007: Hermann Aichinger: posicao 5->3; Avaí: posicao 3->4; Figueirense: posicao 4->5; Juventus Jaraguá: posicao 11->6; Guarani-SC: posicao 6->7; Metropolitano: posicao 7->8; Brusque: posicao 8->9; Marcílio Dias: posicao 9->10; Joinville: posicao 10->11
+  PÓDIO 2007: [('1', 'Chapecoense'), ('2', 'Criciúma'), ('3', 'Avaí')] -> [('1', 'Chapecoense'), ('2', 'Criciúma'), ('3', 'Hermann Aichinger')]
+  CF 2008: Avaí: gols_pro 60->57; Metropolitano: posicao 5->4; Marcílio Dias: posicao 6->5; Joinville: posicao 7->6; Hermann Aichinger: posicao 8->7, gols_contra 37->34; Chapecoense: posicao 9->8; Atlético Tubarão: posicao 4->9; Guarani-SC: posicao 12->10; Juventus Jaraguá: posicao 10->11; Brusque: posicao 11->12
+  CF 2009: Figueirense: posicao 6->5; Hermann Aichinger: posicao 8->6; Metropolitano: posicao 5->8
+  CF 2013: Figueirense: posicao 4->3; Avaí: posicao 3->4; Metropolitano: posicao 6->5; Joinville: posicao 8->6; Hermann Aichinger: posicao 5->7; Juventus Jaraguá: posicao 9->8; Guarani-SC: posicao 7->9
+  PÓDIO 2013: [('1', 'Criciúma'), ('2', 'Chapecoense'), ('3', 'Avaí')] -> [('1', 'Criciúma'), ('2', 'Chapecoense'), ('3', 'Figueirense')]
+  CF 2015: Metropolitano: posicao 9->5; Guarani-SC: posicao 7->6; Criciúma: posicao 10->7; Hermann Aichinger: posicao 5->8; Avaí: posicao 6->9; Marcílio Dias: posicao 8->10, situacao ->rebaixado
+  REBAIXADOS 2015: [] -> ['Marcílio Dias']
+  CF 2016: Criciúma: posicao 4->3; Figueirense: posicao 3->4; Brusque: posicao 7->5; Internacional-SC: posicao 8->6; Metropolitano: posicao 5->7; Avaí: posicao 10->8; Guarani-SC: posicao 6->9, situacao ->rebaixado; Camboriú: posicao 9->10
+  PÓDIO 2016: [('1', 'Chapecoense'), ('2', 'Joinville'), ('3', 'Figueirense')] -> [('1', 'Chapecoense'), ('2', 'Joinville'), ('3', 'Criciúma')]
+  REBAIXADOS 2016: ['Camboriú'] -> ['Camboriú', 'Guarani-SC']
+  CF 2021: Juventus Jaraguá: posicao 7->5; Próspera: posicao 8->6; Figueirense: posicao 5->7; Joinville: posicao 6->8
+  CF 2022: Hercílio Luz: posicao 7->3; Figueirense: posicao 3->5; Chapecoense: posicao 5->6; Marcílio Dias: posicao 8->7; Avaí: posicao 6->8
+  PÓDIO 2022: [('1', 'Brusque'), ('2', 'Camboriú'), ('3', 'Figueirense')] -> [('1', 'Brusque'), ('2', 'Camboriú'), ('3', 'Hercílio Luz')]
+  CF 2026: Avaí: posicao 6->5; Brusque: posicao 5->6; Santa Catarina: posicao 12->10; Concórdia: posicao 10->11; Joinville: posicao 11->12
+  (classificação: 22 linhas com observação mudada, 22 com fonte mudada)
+  partidas 10376 -> 10376
+  P 1951-0011 [1951 Quartas de final | Criciúma x Hercílio Luz]: gols_mandante '0'->''; gols_visitante '1'->''
+  P 2000-0016 [2000 Primeira fase | Marcílio Dias x Fraiburgo]: gols_mandante '1'->''; gols_visitante '0'->''
+  P 2008-0094 [2008 Segunda fase | Hermann Aichinger x Avaí]: gols_mandante '0'->''; gols_visitante '3'->''
+  (campos menores mudados: {'observacao': 3, 'gols_texto': 2})
+  gols 4177 -> 4191 (+14); por ano: {'2003': 14}
+
+######## bra-sp-1 (f0a64d701 x fa589a5a9)
+  partidas 21849 -> 21849
+
+######## bra-pa-1 (f0a64d701 x 6121ddd97)
+  CF 1974: Sporting-PA: posicao 5->4; Liberato de Castro: posicao 6->5; Sport Belém: posicao 4->6
+  CF 1977: Santarém: posicao 9->8; Abaetetubense: posicao 10->9; Liberato de Castro: posicao 8->10
+  CF 1981: Tuna Luso: posicao 4->3; Izabelense: posicao 3->4; Pinheirense: posicao 6->5; Sport Belém: posicao 5->6
+  PÓDIO 1981: [('1', 'Paysandu'), ('2', 'Remo'), ('3', 'Izabelense')] -> [('1', 'Paysandu'), ('2', 'Remo'), ('3', 'Tuna Luso')]
+  CF 1982: Tuna Luso: posicao 5->4; Sport Belém: posicao 4->5
+  CF 1986: Santa Rosa: posicao 6->5; Izabelense: posicao 5->6
+  CF 1989: Izabelense: posicao 6->5; Pinheirense: posicao 7->6; Sport Belém: posicao 5->7
+  CF 1993: Tiradentes-PA: posicao 10->9; Independente Tucuruí: posicao 9->10
+  CF 1998: Bragantino-PA: posicao 4->3; Tuna Luso: posicao 3->4; Vênus-PA: posicao 6->5; São Raimundo-PA: posicao 5->6; São Francisco-PA: posicao 8->7; Santa Rosa: posicao 7->8
+  PÓDIO 1998: [('1', 'Paysandu'), ('2', 'Remo'), ('3', 'Tuna Luso')] -> [('1', 'Paysandu'), ('2', 'Remo'), ('3', 'Bragantino-PA')]
+  CF 2001: Pedreira-PA: posicao 8->4; Carajás: posicao 4->5; Águia: posicao 5->8
+  CF 2002: Pedreira-PA: posicao 6->5; São Raimundo-PA: posicao 5->6
+  CF 2003: Águia: posicao 4->3; Paysandu: posicao 3->4; Carajás: posicao 6->5; São Raimundo-PA: posicao 5->6; Sport Belém: posicao 8->7; Ananindeua: posicao 7->8
+  PÓDIO 2003: [('1', 'Remo'), ('2', 'Tuna Luso'), ('3', 'Paysandu')] -> [('1', 'Remo'), ('2', 'Tuna Luso'), ('3', 'Águia')]
+  CF 2005: Águia: posicao 6->5; Pedreira-PA: posicao 8->6; Castanhal: posicao 5->7; Ananindeua: posicao 7->8
+  CF 2006: Castanhal: gols_pro 49->48; Tiradentes-PA: gols_contra 18->17
+  CF 2016: São Raimundo-PA: posicao 6->3; Remo: posicao 3->4; Paragominas: posicao 7->5; Cametá: posicao 8->6; Águia: posicao 4->7; Parauapebas: posicao 5->8
+  PÓDIO 2016: [('1', 'Paysandu'), ('2', 'São Francisco-PA'), ('3', 'Remo')] -> [('1', 'Paysandu'), ('2', 'São Francisco-PA'), ('3', 'São Raimundo-PA')]
+  (classificação: 28 linhas com observação mudada, 67 com fonte mudada)
+  partidas 4664 -> 4664
+  P 2006-0028 [2006 Fase preliminar | Castanhal x Tiradentes-PA]: gols_mandante '1'->''; gols_visitante '0'->''
+  (campos menores mudados: {'observacao': 16, 'gols_texto': 1})
+  gols 3589 -> 3596 (+7); por ano: {'2003': 7}
+
+######## bra-al-1 (f0a64d701 x 6121ddd97)
+  (edições com observação mudada: 1)
+  CF 1938: Vasco da Gama-AL: posicao 5->4; Barroso: posicao 4->5
+  CF 1940: Nordeste: gols_pro 17->15; Barroso: gols_contra 19->17
+  CF 1996: Zumbi: posicao 9->6; Capela: posicao 6->7; Batalhense: posicao 7->8; Cruzeiro-AL: posicao 8->9
+  CF 2002: Bom Jesus-AL: posicao 7->6; Capela: posicao 6->7
+  CF 2006: Murici: posicao 6->4; ASA: posicao 4->5; CRB: posicao 5->6
+  CF 2013: Comercial-AL: posicao 8->7; CSE: posicao 9->8; União-AL: posicao 10->9; Sport Atalaia: posicao 7->10
+  CF 2016: Murici: posicao 4->3; Coruripe: posicao 3->4; ASA: posicao 6->5; Santa Rita: posicao 5->6
+  PÓDIO 2016: [('1', 'CRB'), ('2', 'CSA'), ('3', 'Coruripe')] -> [('1', 'CRB'), ('2', 'CSA'), ('3', 'Murici')]
+  CF 2017: Sporting FC: posicao 7->6; Santa Rita: posicao 8->7; Coruripe: posicao 6->8; CEO: posicao 10->9; Miguelense: posicao 9->10
+  CF 2025 clubes: saíram [] entraram ['Igaci']
+  CF 2025: CRB: jogos 10->11, vitorias 5->6, pontos 19->22; ASA: jogos 10->11, vitorias 3->4, pontos 14->17; CSA: jogos 10->11, vitorias 5->6, pontos 18->21; Penedense: jogos 8->9, vitorias 3->4, pontos 12->15; Coruripe: jogos 6->7, vitorias 0->1, pontos 5->8; Murici: jogos 6->7, vitorias 0->1, pontos 3->6; CSE: jogos 8->9, vitorias 0->1, pontos 3->6
+  REBAIXADOS 2025: [] -> ['Igaci']
+  (classificação: 12 linhas com observação mudada, 63 com fonte mudada)
+  partidas 3928 -> 3928
+  P 1927-0020 [1927 Fase única | CRB x Flamengo-AL]: data '1927-09-11'->''
+  P 1927-0021 [1927 Fase única | Tiradentes-AL x Flamengo-AL]: data '1927-09-11'->''
+  P 1940-0022 [1940 2º Turno | Barroso x Nordeste]: gols_mandante '0'->''; gols_visitante '2'->''
+  P 2004-0073 [2004 Final | Coruripe x Corinthians-AL]: gols_mandante '3'->'2'; gols_visitante '2'->'0'
+  P 2004-0074 [2004 Final | Corinthians-AL x Coruripe]: data '2004-05-09'->''; gols_mandante '2'->'3'; gols_visitante '0'->'2'
+  P 2008-0080 [2008 2º Turno - Semifinal | ASA x CRB]: data '2008-04-20'->''
+  P 2008-0081 [2008 2º Turno - Semifinal | CSA x Coruripe]: data '2008-04-20'->''
+  P 2025-0029 [2025 Torneio extra | CSA x CSE]: fase 'Primeira fase'->'Torneio extra'
+  P 2025-0030 [2025 Torneio extra | CSE x CSA]: fase 'Primeira fase'->'Torneio extra'
+  NOME 2004: 'Corinthians-AL' -> 'Coruripe' (2 lados)
+  NOME 2004: 'Coruripe' -> 'Corinthians-AL' (2 lados)
+  (campos menores mudados: {'observacao': 40, 'fonte_id': 2})
+  (saíram 6 casos clube-dia)
+  datas vazias 273 -> 278
+  [fases.csv] 179 -> 180; saíram 2, entraram 3
+      - ('2025', '2', 'Semifinal', 'mata_mata', '', 'ida_volta', '')
+      - ('2025', '3', 'Final', 'mata_mata', '', 'ida_volta', '')
+      + ('2025', '2', 'Torneio extra', 'mata_mata', '', 'ida_volta', '')
+      + ('2025', '3', 'Semifinal', 'mata_mata', '', 'ida_volta', '')
+      + ('2025', '4', 'Final', 'mata_mata', '', 'ida_volta', '')
+
+######## bra-am-1 (f0a64d701 x 6121ddd97)
+  ED 2020 ano_fim: '2020' -> '2021'
+  CF 1963: São Raimundo: posicao 6->5; Auto Esporte-AM: posicao 5->6; Sul América: posicao 8->7; Labor: posicao 7->8
+  CF 1988: Nacional-AM: posicao 5->4; Penarol-AM: posicao 4->5
+  CF 1996: Fast-AM: posicao 7->5; Sul América: posicao 5->7; América-AM: posicao 9->8; Libermorro: posicao 8->9
+  CF 1998: Princesa: posicao 6->5; América-AM: posicao 7->6; Libermorro: posicao 5->7
+  CF 1999: Cliper: posicao 7->6; Sul América: posicao 6->7
+  CF 2002: Fast-AM: posicao 6->3; São Raimundo: posicao 3->5; Rio Negro-AM: posicao 5->6
+  PÓDIO 2002: [('1', 'Nacional-AM'), ('2', 'Cliper'), ('3', 'São Raimundo')] -> [('1', 'Nacional-AM'), ('2', 'Cliper'), ('3', 'Fast-AM')]
+  CF 2003: Cliper: posicao 6->5; América-AM: posicao 5->6
+  CF 2007: Princesa: gols_pro 32->31; Rio Negro-AM: gols_contra 25->24
+  (classificação: 10 linhas com observação mudada, 13 com fonte mudada)
+  partidas 3755 -> 3755
+  P 2007-0041 [2007 2º Turno - Semifinal | Princesa x Rio Negro-AM]: gols_mandante '1'->''; gols_visitante '0'->''
+  P 2020-0032 [2020 Segunda fase | Fast-AM x Iranduba]: data '2020-02-17'->'2021-02-17'
+  P 2020-0033 [2020 Segunda fase | Iranduba x São Raimundo]: data '2020-02-21'->'2021-02-21'
+  P 2020-0034 [2020 Segunda fase | São Raimundo x Fast-AM]: data '2020-02-24'->'2021-02-24'
+  P 2020-0035 [2020 Segunda fase | Amazonas x Nacional-AM]: data '2020-02-15'->'2021-02-15'
+  P 2020-0036 [2020 Segunda fase | Penarol-AM x Nacional-AM]: data '2020-02-19'->'2021-02-19'
+  P 2020-0037 [2020 Segunda fase | Manaus FC x Amazonas]: data '2020-02-21'->'2021-02-21'
+  P 2020-0038 [2020 Segunda fase | Penarol-AM x Amazonas]: data '2020-02-23'->'2021-02-23'
+  P 2020-0039 [2020 Segunda fase | Nacional-AM x Manaus FC]: data '2020-02-23'->'2021-02-23'
+  P 2020-0040 [2020 Segunda fase | Manaus FC x Penarol-AM]: data '2020-02-25'->'2021-02-25'
+  P 2020-0041 [2020 Semifinal | Manaus FC x Fast-AM]: data '2020-02-27'->'2021-02-27'
+  P 2020-0042 [2020 Semifinal | São Raimundo x Penarol-AM]: data '2020-02-27'->'2021-02-27'
+  P 2020-0043 [2020 Disputa do 3º lugar | São Raimundo x Fast-AM]: data '2020-03-01'->'2021-03-01'
+  P 2020-0044 [2020 Final | Manaus FC x Penarol-AM]: data '2020-03-01'->'2021-03-01'
+  (campos menores mudados: {'observacao': 1})
+  (saíram 3 casos clube-dia)
+  gols 2809 -> 2809 (+0); por ano: {}
+    mesma contagem; linhas diferentes 2
+
+######## bra-ba-1 (f0a64d701 x 6121ddd97)
+  (edições com observação mudada: 2)
+  CF 1923: Democrata: posicao 8->5; Bahiano de Tênis: posicao 5->6; Ypiranga-BA: posicao 6->7; Auto Bahia: posicao 7->8; Fluminense de Salvador: posicao 10->9; São Bento-BA: posicao 9->10
+  CF 1948: Vitória: posicao 4->3; Ypiranga-BA: posicao 3->4
+  PÓDIO 1948: [('1', 'Bahia'), ('2', 'Galícia'), ('3', 'Ypiranga-BA')] -> [('1', 'Bahia'), ('2', 'Galícia'), ('3', 'Vitória')]
+  CF 1951: Guarany-BA: pontos 12->10, ajuste_pontos 0->-2
+  CF 1953: Ypiranga-BA: jogos 17->18, vitorias 8->9, pontos 20->22; Guarany-BA: jogos 17->18, derrotas 12->13
+  CF 1960: Bahia: jogos 18->19, vitorias 15->16, pontos 31->33; Fluminense-BA: jogos 14->16, derrotas 2->4; Botafogo-BA: jogos 15->16, vitorias 4->5, pontos 12->14
+  CF 1968: Leônico-BA: posicao 10->9; Colo Colo-BA: posicao 13->10; Botafogo-BA: posicao 9->11; Ypiranga-BA: posicao 11->13
+  CF 1983: Botafogo-BA: posicao 11->10; Atlético-BA: posicao 10->11
+  CF 1997: São Francisco 1996: posicao 4->3; Juazeiro: posicao 3->4; Catuense: posicao 9->8; Fluminense-BA: posicao 8->9
+  PÓDIO 1997: [('1', 'Vitória'), ('2', 'Bahia'), ('3', 'Juazeiro')] -> [('1', 'Vitória'), ('2', 'Bahia'), ('3', 'São Francisco 1996')]
+  CF 1999: Poções: posicao 6->5; Camaçari: posicao 5->6; Atlético-BA: posicao 8->7; Cruzeiro-BA: posicao 7->8
+  CF 2000: Juazeiro: posicao 5->3; Camaçari: posicao 3->4; Cruzeiro-BA: posicao 4->5; Fluminense-BA: posicao 8->7; Colo Colo-BA: posicao 7->8
+  PÓDIO 2000: [('1', 'Vitória'), ('2', 'Bahia'), ('3', 'Camaçari')] -> [('1', 'Vitória'), ('2', 'Bahia'), ('3', 'Juazeiro')]
+  CF 2001: Poções: posicao 6->5; Camaçari: posicao 5->6; Fluminense-BA: posicao 8->7; Barreiras: posicao 7->8
+  CF 2004: Juazeiro: posicao 12->11; Atlético-BA: posicao 11->12
+  CF 2006: Fluminense-BA: posicao 8->6; Camaçari: posicao 9->7; Catuense: posicao 7->8; Juazeiro: posicao 6->9
+  CF 2010: Atlético-BA: posicao 8->6; Feirense: posicao 6->8
+  CF 2022: Vitória da Conquista: situacao ->rebaixado
+  REBAIXADOS 2022: ['UNIRB'] -> ['UNIRB', 'Vitória da Conquista']
+  (classificação: 15 linhas com observação mudada, 50 com fonte mudada)
+  partidas 8635 -> 8638
+  P 1953-0041 [1953 2º Turno | Vitória x Bahia]: data '1953-09-27'->'1953-09-26'; gols_mandante '2'->''; gols_visitante '1'->''; resultado_especial ''->'awd'
+  P 1953-0042 [1953 2º Turno | Guarany-BA x Galícia]: fase '3º Turno'->'2º Turno'; data '1953-10-18'->'1953-09-27'; gols_visitante '4'->'1'
+  P 1953-0043 [1953 3º Turno | Ypiranga-BA x São Cristóvão-BA]: data '1953-10-24'->'1953-10-18'; gols_mandante '1'->'2'; gols_visitante '0'->'4'
+  P 1953-0044 [1953 3º Turno | Vitória x Botafogo-BA]: data '1953-10-25'->'1953-10-24'; gols_mandante '5'->'1'
+  P 1953-0045 [1953 3º Turno | Bahia x São Cristóvão-BA]: data '1953-10-30'->'1953-10-25'
+  P 1953-0046 [1953 3º Turno | Galícia x Ypiranga-BA]: data '1953-11-01'->'1953-10-30'; gols_mandante '0'->'5'; gols_visitante '2'->'0'
+  P 1953-0047 [1953 3º Turno | Vitória x Guarany-BA]: data '1953-11-07'->'1953-11-01'; gols_mandante '6'->'0'; gols_visitante '0'->'2'
+  P 1953-0048 [1953 3º Turno | Bahia x Botafogo-BA]: data '1953-11-08'->'1953-11-07'; gols_mandante '2'->'6'; gols_visitante '1'->'0'
+  P 1953-0049 [1953 3º Turno | Galícia x São Cristóvão-BA]: data '1953-11-14'->'1953-11-08'; gols_mandante '6'->'2'; gols_visitante '0'->'1'
+  P 1953-0050 [1953 3º Turno | Vitória x Ypiranga-BA]: data '1953-11-15'->'1953-11-14'; gols_mandante '3'->'6'; gols_visitante '1'->'0'
+  P 1953-0051 [1953 3º Turno | Guarany-BA x Botafogo-BA]: data '1953-11-20'->'1953-11-15'; gols_mandante '0'->'3'; gols_visitante '0'->'1'
+  P 1953-0052 [1953 3º Turno | Galícia x Bahia]: data '1953-11-22'->'1953-11-20'
+  P 1953-0053 [1953 3º Turno | Vitória x São Cristóvão-BA]: data '1954-02-06'->'1953-11-22'; gols_mandante '3'->'0'; gols_visitante '2'->'0'
+  P 1953-0054 [1953 3º Turno | Ypiranga-BA x Botafogo-BA]: data '1954-02-07'->'1954-02-06'; gols_mandante '1'->'3'; gols_visitante '1'->'2'
+  P 1953-0055 [1953 3º Turno | Bahia x Guarany-BA]: data '1954-02-13'->'1954-02-07'; gols_mandante '2'->'1'; gols_visitante '0'->'1'
+  P 1953-0056 [1953 3º Turno | Vitória x Galícia]: data '1954-02-14'->'1954-02-13'; gols_visitante '1'->'0'
+  P 1953-0057 [1953 3º Turno | Botafogo-BA x São Cristóvão-BA]: data '1954-02-20'->'1954-02-14'; gols_mandante '3'->'2'; gols_visitante '0'->'1'
+  P 1953-0058 [1953 3º Turno | Bahia x Ypiranga-BA]: data '1954-02-21'->'1954-02-20'; gols_mandante '2'->'3'; gols_visitante '1'->'0'
+  P 1953-0059 [1953 3º Turno | São Cristóvão-BA x Guarany-BA]: data '1954-03-07'->'1954-02-21'
+  P 1953-0060 [1953 3º Turno | Galícia x Botafogo-BA]: data '1954-03-08'->'1954-03-07'; gols_visitante '2'->'1'
+  P 1953-0061 [1953 3º Turno | Ypiranga-BA x Guarany-BA]: data '1954-03-13'->'1954-03-08'; gols_mandante '3'->'2'; gols_visitante '1'->'2'
+  P 1953-0062 [1953 3º Turno | Vitória x Bahia]: data '1954-03-14'->'1954-03-13'; gols_mandante '2'->'3'
+  P 1953-0063 [1953 3º Turno | Vitória x Botafogo-BA]: fase 'Final'->'3º Turno'; data '1954-03-21'->'1954-03-14'; gols_mandante '3'->'2'; gols_visitante '0'->'1'
+  P 1960-0036 [1960 1º Turno | Ypiranga-BA x Bahia]: data '1960-11-02'->'1960-10-23'; gols_mandante '2'->''; gols_visitante '0'->''; resultado_especial ''->'awd'
+  P 1960-0037 [1960 1º Turno | Galícia x Leônico-BA]: fase '2º Turno'->'1º Turno'; data '1960-10-31'->'1960-11-02'; gols_mandante '0'->'2'
+  P 1960-0038 [1960 2º Turno | Vitória x São Cristóvão-BA]: data '1960-11-06'->'1960-10-31'; gols_mandante '4'->'0'; gols_visitante '2'->'0'
+  P 1960-0039 [1960 2º Turno | Ypiranga-BA x Guarany-BA]: data '1960-11-09'->'1960-11-06'; gols_visitante '1'->'2'
+  P 1960-0040 [1960 2º Turno | Bahia x Botafogo-BA]: data '1960-11-13'->'1960-11-09'; gols_mandante '2'->'4'; gols_visitante '0'->'1'
+  P 1960-0041 [1960 2º Turno | Bahia x São Cristóvão-BA]: data '1960-11-15'->'1960-11-13'
+  P 1960-0042 [1960 2º Turno | Leônico-BA x Ypiranga-BA]: data '1960-11-20'->'1960-11-15'; gols_mandante '1'->'2'
+  P 1960-0043 [1960 2º Turno | Vitória x Guarany-BA]: data '1960-11-23'->'1960-11-20'; gols_mandante '2'->''; gols_visitante '2'->''; resultado_especial ''->'awd'
+  P 1960-0044 [1960 2º Turno | Ypiranga-BA x Galícia]: data '1960-11-27'->'1960-11-20'; gols_mandante '4'->'1'; gols_visitante '3'->'0'
+  P 1960-0045 [1960 2º Turno | Bahia x Guarany-BA]: data '1960-12-01'->'1960-11-23'; gols_mandante '5'->'2'; gols_visitante '1'->'2'
+  P 1960-0046 [1960 2º Turno | Leônico-BA x Vitória]: data '1960-12-04'->'1960-11-27'; gols_mandante '2'->'4'; gols_visitante '1'->'3'
+  P 1960-0047 [1960 2º Turno | Vitória x Galícia]: data '1960-12-08'->'1960-12-01'; gols_mandante '0'->'5'; gols_visitante '0'->'1'
+  P 1960-0048 [1960 2º Turno | Botafogo-BA x São Cristóvão-BA]: data '1960-12-15'->'1960-12-04'; gols_mandante '1'->'2'
+  P 1960-0049 [1960 2º Turno | São Cristóvão-BA x Galícia]: data '1960-12-20'->'1960-12-08'; gols_mandante '1'->'0'
+  P 1960-0050 [1960 2º Turno | Leônico-BA x Guarany-BA]: data '1960-12-22'->'1960-12-15'; gols_mandante '4'->'1'; gols_visitante '0'->'1'
+  P 1960-0051 [1960 2º Turno | Ypiranga-BA x Botafogo-BA]: data '1960-12-25'->'1960-12-20'; gols_mandante '3'->'1'; gols_visitante '1'->'0'
+  P 1960-0052 [1960 2º Turno | Vitória x Fluminense-BA]: data '1960-12-26'->'1960-12-22'; gols_visitante '2'->'0'
+  P 1960-0053 [1960 2º Turno | Galícia x Guarany-BA]: data '1960-12-28'->'1960-12-25'; gols_mandante '2'->'3'
+  P 1960-0054 [1960 2º Turno | Bahia x Fluminense-BA]: data '1961-01-01'->'1960-12-26'; gols_mandante '6'->'4'; gols_visitante '0'->'2'
+  P 1960-0055 [1960 2º Turno | Vitória x Botafogo-BA]: data '1961-01-04'->'1960-12-28'; gols_mandante '0'->'2'; gols_visitante '0'->'1'
+  P 1960-0056 [1960 2º Turno | Bahia x Leônico-BA]: data '1961-01-06'->'1961-01-01'; gols_mandante '5'->'6'; gols_visitante '1'->'0'
+  P 1960-0057 [1960 2º Turno | Ypiranga-BA x São Cristóvão-BA]: data '1961-01-08'->'1961-01-04'; gols_mandante '5'->'0'; gols_visitante '3'->'0'
+  P 1960-0058 [1960 2º Turno | Botafogo-BA x Guarany-BA]: data '1961-01-09'->'1961-01-06'; gols_mandante '3'->'5'
+  P 1960-0059 [1960 2º Turno | Fluminense-BA x Leônico-BA]: data '1961-01-13'->'1961-01-08'; gols_mandante '1'->'5'; gols_visitante '0'->'3'
+  P 1960-0060 [1960 2º Turno | Ypiranga-BA x Vitória]: data '1961-01-15'->'1961-01-09'; gols_mandante '2'->'3'
+  P 1960-0061 [1960 2º Turno | Bahia x Galícia]: data '1961-01-22'->'1961-01-13'
+  P 1960-0062 [1960 2º Turno | Leônico-BA x Botafogo-BA]: data '1961-01-29'->'1961-01-15'; gols_mandante '3'->'2'; gols_visitante '2'->'1'
+  P 1960-0063 [1960 2º Turno | Fluminense-BA x Galícia]: data '1961-01-29'->'1961-01-22'; gols_visitante '1'->'0'
+  P 1960-0064 [1960 2º Turno | São Cristóvão-BA x Guarany-BA]: data '1961-02-01'->'1961-01-29'; gols_mandante '1'->'3'; gols_visitante '0'->'2'
+  P 1960-0065 [1960 2º Turno | Bahia x Ypiranga-BA]: data '1961-02-05'->'1961-01-29'; gols_mandante '3'->'1'; gols_visitante '2'->'1'
+  P 1960-0066 [1960 2º Turno | Botafogo-BA x Galícia]: data '1961-02-07'->'1961-02-01'; gols_mandante '3'->'1'; gols_visitante '2'->'0'
+  P 1960-0067 [1960 2º Turno | Leônico-BA x São Cristóvão-BA]: data '1961-02-19'->'1961-02-05'
+  P 1960-0068 [1960 2º Turno | Ypiranga-BA x Fluminense-BA]: data '1961-02-26'->'1961-02-07'; gols_mandante '0'->'3'; gols_visitante '0'->'2'
+  P 1960-0069 [1960 2º Turno | Bahia x Vitória]: data '1961-02-26'->'1961-02-19'; gols_mandante '2'->'3'; gols_visitante '0'->'2'
+  P 1960-0070 [1960 2º Turno | Fluminense-BA x Guarany-BA]: gols_mandante '2'->'0'; gols_visitante '1'->'0'
+  P 1960-0071 [1960 2º Turno | Fluminense-BA x São Cristóvão-BA]: gols_visitante '2'->'0'
+  P 1960-0072 [1960 2º Turno | Bahia x Ypiranga-BA]: fase 'Final'->'2º Turno'; data '1961-03-05'->'1961-02-26'; gols_visitante '0'->'1'
+  P 1960-0073 [1960 2º Turno | Bahia x Ypiranga-BA]: fase 'Final'->'2º Turno'; data '1961-03-12'->'1961-02-26'; gols_visitante '1'->'2'
+  P 1997-0105 [1997 Semifinal | Juazeiro x Bahia]: data '1997-05-28'->'1997-05-29'
+  P 1997-0106 [1997 Semifinal | Poções x Vitória]: data '1997-05-28'->'1997-05-29'
+  P 1997-0107 [1997 Semifinal | Bahia x Juazeiro]: data '1997-05-31'->'1997-06-01'
+  P 1997-0108 [1997 Semifinal | Vitória x Poções]: data '1997-05-31'->'1997-06-02'
+  P 1999-0050 [1999 Semifinal | Bahia x Camaçari]: data '1999-03-15'->'1999-05-09'; gols_visitante '1'->'2'
+  P 1999-0051 [1999 Semifinal | Vitória x Poções]: data '1999-03-15'->'1999-05-09'; gols_mandante '1'->'2'; gols_visitante '0'->'3'
+  P 1999-0052 [1999 Semifinal | Poções x Vitória]: data '1999-05-09'->'1999-05-15'; gols_visitante '2'->'1'
+  P 1999-0053 [1999 Semifinal | Camaçari x Bahia]: data '1999-05-09'->'1999-05-16'; gols_mandante '2'->'1'; gols_visitante '3'->'0'
+  NOME 1953: 'Bahia' -> 'Botafogo-BA' (2 lados)
+  NOME 1960: 'Bahia' -> 'Fluminense-BA' (5 lados)
+  NOME 1953: 'Bahia' -> 'Guarany-BA' (2 lados)
+  NOME 1960: 'Bahia' -> 'Leônico-BA' (1 lados)
+  NOME 1999: 'Bahia' -> 'Poções' (2 lados)
+  NOME 1953: 'Bahia' -> 'Vitória' (2 lados)
+  NOME 1960: 'Bahia' -> 'Vitória' (2 lados)
+  NOME 1953: 'Bahia' -> 'Ypiranga-BA' (1 lados)
+  NOME 1960: 'Bahia' -> 'Ypiranga-BA' (1 lados)
+  NOME 1953: 'Botafogo-BA' -> 'Bahia' (1 lados)
+  NOME 1960: 'Botafogo-BA' -> 'Bahia' (1 lados)
+  NOME 1960: 'Botafogo-BA' -> 'Galícia' (1 lados)
+  NOME 1953: 'Botafogo-BA' -> 'Guarany-BA' (2 lados)
+  NOME 1960: 'Botafogo-BA' -> 'Guarany-BA' (2 lados)
+  NOME 1960: 'Botafogo-BA' -> 'Leônico-BA' (1 lados)
+  NOME 1953: 'Botafogo-BA' -> 'São Cristóvão-BA' (2 lados)
+  NOME 1960: 'Botafogo-BA' -> 'São Cristóvão-BA' (1 lados)
+  NOME 1953: 'Botafogo-BA' -> 'Vitória' (1 lados)
+  NOME 1960: 'Botafogo-BA' -> 'Vitória' (1 lados)
+  NOME 1953: 'Botafogo-BA' -> 'Ypiranga-BA' (1 lados)
+  NOME 1999: 'Camaçari' -> 'Vitória' (2 lados)
+  NOME 1960: 'Fluminense-BA' -> 'Bahia' (2 lados)
+  NOME 1960: 'Fluminense-BA' -> 'Galícia' (1 lados)
+  NOME 1960: 'Fluminense-BA' -> 'Guarany-BA' (1 lados)
+  NOME 1960: 'Fluminense-BA' -> 'Ypiranga-BA' (2 lados)
+  NOME 1953: 'Galícia' -> 'Bahia' (3 lados)
+  NOME 1953: 'Galícia' -> 'Guarany-BA' (2 lados)
+  NOME 1960: 'Galícia' -> 'Guarany-BA' (2 lados)
+  NOME 1960: 'Galícia' -> 'Leônico-BA' (1 lados)
+  NOME 1953: 'Galícia' -> 'São Cristóvão-BA' (1 lados)
+  NOME 1960: 'Galícia' -> 'Ypiranga-BA' (3 lados)
+  NOME 1953: 'Guarany-BA' -> 'Botafogo-BA' (2 lados)
+  NOME 1960: 'Guarany-BA' -> 'Botafogo-BA' (2 lados)
+  NOME 1960: 'Guarany-BA' -> 'Fluminense-BA' (2 lados)
+  NOME 1960: 'Guarany-BA' -> 'Leônico-BA' (1 lados)
+  NOME 1960: 'Guarany-BA' -> 'São Cristóvão-BA' (2 lados)
+  NOME 1953: 'Guarany-BA' -> 'Vitória' (2 lados)
+  NOME 1953: 'Guarany-BA' -> 'Ypiranga-BA' (2 lados)
+  NOME 1960: 'Leônico-BA' -> 'Bahia' (3 lados)
+  NOME 1960: 'Leônico-BA' -> 'Botafogo-BA' (1 lados)
+  NOME 1960: 'Leônico-BA' -> 'Fluminense-BA' (1 lados)
+  NOME 1960: 'Leônico-BA' -> 'São Cristóvão-BA' (1 lados)
+  NOME 1960: 'Leônico-BA' -> 'Ypiranga-BA' (2 lados)
+  NOME 1999: 'Poções' -> 'Bahia' (2 lados)
+  NOME 1953: 'São Cristóvão-BA' -> 'Bahia' (2 lados)
+  NOME 1953: 'São Cristóvão-BA' -> 'Botafogo-BA' (2 lados)
+  NOME 1960: 'São Cristóvão-BA' -> 'Botafogo-BA' (2 lados)
+  NOME 1953: 'São Cristóvão-BA' -> 'Galícia' (2 lados)
+  NOME 1960: 'São Cristóvão-BA' -> 'Leônico-BA' (2 lados)
+  NOME 1960: 'São Cristóvão-BA' -> 'Vitória' (3 lados)
+  NOME 1960: 'São Cristóvão-BA' -> 'Ypiranga-BA' (1 lados)
+  NOME 1953: 'Vitória' -> 'Bahia' (1 lados)
+  NOME 1960: 'Vitória' -> 'Bahia' (1 lados)
+  NOME 1960: 'Vitória' -> 'Botafogo-BA' (1 lados)
+  NOME 1999: 'Vitória' -> 'Camaçari' (2 lados)
+  NOME 1953: 'Vitória' -> 'Galícia' (3 lados)
+  NOME 1960: 'Vitória' -> 'Galícia' (3 lados)
+  NOME 1960: 'Vitória' -> 'Guarany-BA' (1 lados)
+  NOME 1960: 'Vitória' -> 'Leônico-BA' (1 lados)
+  NOME 1960: 'Vitória' -> 'São Cristóvão-BA' (1 lados)
+  NOME 1953: 'Vitória' -> 'Ypiranga-BA' (3 lados)
+  NOME 1960: 'Ypiranga-BA' -> 'Bahia' (1 lados)
+  NOME 1960: 'Ypiranga-BA' -> 'Botafogo-BA' (2 lados)
+  NOME 1953: 'Ypiranga-BA' -> 'Galícia' (1 lados)
+  NOME 1960: 'Ypiranga-BA' -> 'Galícia' (1 lados)
+  NOME 1953: 'Ypiranga-BA' -> 'Guarany-BA' (1 lados)
+  NOME 1960: 'Ypiranga-BA' -> 'Guarany-BA' (1 lados)
+  NOME 1960: 'Ypiranga-BA' -> 'Leônico-BA' (1 lados)
+  NOME 1953: 'Ypiranga-BA' -> 'São Cristóvão-BA' (3 lados)
+  NOME 1960: 'Ypiranga-BA' -> 'São Cristóvão-BA' (3 lados)
+  NOME 1953: 'Ypiranga-BA' -> 'Vitória' (1 lados)
+  NOME 1960: 'Ypiranga-BA' -> 'Vitória' (2 lados)
+  (campos menores mudados: {'gols_texto': 3, 'observacao': 4, 'fonte_id': 4})
+  ID NOVO 1953-0064: 1953 1954-03-21 Vitória 3-0 Botafogo-BA 
+  ID NOVO 1960-0074: 1960 1961-03-05 Bahia 2-0 Ypiranga-BA 
+  ID NOVO 1960-0075: 1960 1961-03-12 Bahia 2-1 Ypiranga-BA 
+  gols 3170 -> 3170 (+0); por ano: {}
+    mesma contagem; linhas diferentes 28
+
+######## bra-go-1 (f0a64d701 x 6121ddd97)
+  CF 1953: Atlético-GO: gols_pro 40->39; Anapolina: gols_contra 42->41
+  CF 1974: Vila Nova-GO: posicao 5->3; Independente-GO: posicao 3->5; Anápolis: posicao 7->6; Itumbiara: posicao 6->7
+  PÓDIO 1974: [('1', 'Goiânia'), ('2', 'Goiás'), ('3', 'Independente-GO')] -> [('1', 'Goiânia'), ('2', 'Goiás'), ('3', 'Vila Nova-GO')]
+  CF 1976: Goiânia: pontos 33->34, ajuste_pontos -1->0; Anápolis: posicao 9->8; Santa Helena: posicao 10->9; Jataiense: posicao 8->10
+  CF 1977: Goiatuba EC: posicao 10->9; Mineiros: posicao 9->10
+  CF 1978: Anapolina: posicao 5->4; Goiânia: posicao 4->5; Rio Verde-GO: posicao 8->7; Anápolis: posicao 7->8; Ipiranga-GO: posicao 12->11; Mineiros: posicao 11->12
+  CF 1981: Rio Verde-GO: posicao 8->6; Itumbiara: posicao 6->7; Goiânia: posicao 7->8
+  CF 1983: Goiânia: posicao 7->4; Vila Nova-GO: posicao 4->5; Anápolis: posicao 5->6; Atlético-GO: posicao 6->7
+  CF 1984: Anapolina: posicao 8->7; Anápolis: posicao 7->8
+  CF 1988: Santa Helena: posicao 9->5; Itumbiara: posicao 8->6; América-GO: posicao 5->7; Novo Horizonte: posicao 10->8; Ceres: posicao 6->9; Vila Nova-GO: posicao 11->10; Goiânia: posicao 7->11
+  CF 1992: Atlético-GO: posicao 4->3; Vila Nova-GO: posicao 3->4
+  PÓDIO 1992: [('1', 'Goiatuba EC'), ('2', 'Goiás'), ('3', 'Vila Nova-GO')] -> [('1', 'Goiatuba EC'), ('2', 'Goiás'), ('3', 'Atlético-GO')]
+  CF 1993: Inhumas: posicao 7->6; Atlético-GO: posicao 6->7; CRAC: posicao 16->15; América-GO: posicao 15->16
+  CF 1994: Rio Verde-GO: posicao 6->5; Itumbiara: posicao 5->6; Caldas: posicao 8->7; Anápolis: posicao 7->8; Inhumas: posicao 17->12; CRAC: posicao 12->13; Anapolina: posicao 13->14; Piracanjuba: posicao 14->17
+  CF 1995: Rio Verde-GO: posicao 4->3; CRAC: posicao 3->4; Caldas: posicao 15->12; América-GO: posicao 14->13; Itapuranga: posicao 12->14; Luziânia: posicao 13->15
+  PÓDIO 1995: [('1', 'Vila Nova-GO'), ('2', 'Anápolis'), ('3', 'CRAC')] -> [('1', 'Vila Nova-GO'), ('2', 'Anápolis'), ('3', 'Rio Verde-GO')]
+  CF 1997: Anapolina: posicao 11->10; Goiânia: posicao 10->11; América-GO: gols_contra 37->36; Aparecidense: gols_pro 17->16
+  CF 1998: Goiás: gols_pro 77->76; Itumbiara: gols_contra 39->38
+  CF 1999: Anapolina: posicao 4->3; Atlético-GO: posicao 3->4; Rioverdense: posicao 9->5; Goiânia: posicao 7->6; Goiatuba EC: posicao 5->7; CRAC: posicao 10->8; Jataiense: posicao 6->9; Itumbiara: posicao 8->10
+  PÓDIO 1999: [('1', 'Goiás'), ('2', 'Vila Nova-GO'), ('3', 'Atlético-GO')] -> [('1', 'Goiás'), ('2', 'Vila Nova-GO'), ('3', 'Anapolina')]
+  CF 2000: Goiânia: gols_pro 57->56; Rioverdense: posicao 9->7; Minaçu: posicao 7->8; União Inhumas: posicao 10->9; Atlético-GO: posicao 8->10; Aparecida-GO: gols_contra 58->57
+  CF 2002: Anapolina: pontos 43->46, ajuste_pontos -3->0; Santa Helena: pontos 19->20, ajuste_pontos -1->0
+  CF 2021: CRAC: posicao 11->10; Jaraguá: posicao 10->11
+  (classificação: 20 linhas com observação mudada, 161 com fonte mudada)
+  partidas 8759 -> 8759
+  P 1953-0022 [1953 Fase única | Atlético-GO x Anapolina]: gols_mandante '1'->''; gols_visitante '0'->''
+  P 1997-0049 [1997 Primeira fase | Aparecidense x América-GO]: gols_mandante '1'->''; gols_visitante '0'->''
+  P 1998-0145 [1998 Quartas de final | Itumbiara x Goiás]: gols_mandante '0'->''; gols_visitante '1'->''
+  P 2000-0068 [2000 Primeira fase | Aparecida-GO x Goiânia]: gols_mandante '0'->''; gols_visitante '1'->''
+  (campos menores mudados: {'observacao': 6})
+  gols 2965 -> 2965 (+0); por ano: {}
+    mesma contagem; linhas diferentes 107
+
+######## bra-mg-1 (f0a64d701 x 6121ddd97)
+  CF 1941: Cruzeiro: posicao 4->3; América-MG: posicao 3->4
+  PÓDIO 1941: [('1', 'Atlético-MG'), ('2', 'Siderúrgica'), ('3', 'América-MG')] -> [('1', 'Atlético-MG'), ('2', 'Siderúrgica'), ('3', 'Cruzeiro')]
+  CF 1953: Sete de Setembro-MG: posicao 6->4; Cruzeiro: posicao 4->5; América-MG: posicao 9->6; Asas: posicao 5->7; Meridional: posicao 10->8; Metalusina: posicao 8->9; Democrata-SL: posicao 7->10
+  CF 1954: Siderúrgica: posicao 5->4; Asas: posicao 4->5
+  CF 1956: Siderúrgica: posicao 6->4; América-MG: posicao 4->5; Sete de Setembro-MG: posicao 5->6; Asas: posicao 8->7; Villa Nova-MG: posicao 7->8
+  CF 1957: Meridional: posicao 8->7; Asas: posicao 7->8; Metalusina: posicao 10->9; Sete de Setembro-MG: posicao 9->10
+  CF 1958: Democrata-SL: posicao 6->5; Uberaba: posicao 5->6
+  CF 1961: Pedro Leopoldo FC: posicao 9->8; Villa Nova-MG: posicao 10->9; Valeriodoce: posicao 12->10; Renascença: posicao 8->11; Bela Vista-MG: posicao 11->12; Sete de Setembro-MG: posicao 14->13; Meridional: posicao 13->14
+  CF 1970 clubes: saíram ['Atl. Três Corações', 'Nacional Atl. Muriaé'] entraram ['Atlético Três Corações', 'Nacional de Muriaé']
+  CF 1971 clubes: saíram ['Atl. Três Corações', 'Nacional Atl. Muriaé'] entraram ['Atlético Três Corações', 'Nacional de Muriaé']
+  CF 1971: Democrata-SL: posicao 14->13; Araguari: posicao 13->14; Caldense: posicao 18->17; Nacional Uberaba: posicao 17->18; Olympic-MG: posicao 21->20; Araxá: posicao 20->21
+  CF 1972 clubes: saíram ['Atl. Três Corações', 'Nacional Atl. Muriaé'] entraram ['Atlético Três Corações', 'Nacional de Muriaé']
+  CF 1972: Caldense: posicao 7->5; Valeriodoce: posicao 5->6; Uberlândia: posicao 6->7; Uberaba: posicao 13->14; Cassimiro de Abreu: posicao 16->15; Flamengo FC-MG: posicao 17->16; Araguari: posicao 15->17
+  CF 1973 clubes: saíram ['Atl. Três Corações', 'Nacional Atl. Muriaé'] entraram ['Atlético Três Corações', 'Nacional de Muriaé']
+  CF 1973: Villa Nova-MG: posicao 6->5
+  CF 1974 clubes: saíram ['Atl. Três Corações', 'Nacional Atl. Muriaé'] entraram ['Atlético Três Corações', 'Nacional de Muriaé']
+  CF 1975 clubes: saíram ['Nacional Atl. Muriaé'] entraram ['Nacional de Muriaé']
+  CF 1975: ESAB: posicao 8->5; Uberaba: posicao 5->6; Villa Nova-MG: posicao 6->7; União Tijucana: posicao 7->8
+  CF 1976 clubes: saíram ['13 De Maio', 'Nacional Atl. Muriaé'] entraram ['13 de Maio', 'Nacional de Muriaé']
+  CF 1976: Uberlândia: posicao 6->5; Guarani-MG: posicao 5->6
+  CF 1977 clubes: saíram ['Nacional Atl. Muriaé'] entraram ['Nacional de Muriaé']
+  CF 1977: Villa Nova-MG: posicao 7->4; Caldense: posicao 4->5; Valeriodoce: posicao 5->6; Uberaba: posicao 6->7; Guarani-MG: posicao 9->8; Uberlândia: posicao 8->9
+  CF 1978 clubes: saíram ['Nacional Atl. Muriaé'] entraram ['Nacional de Muriaé']
+  CF 1978: Caldense: posicao 8->5; Uberaba: posicao 5->6; Villa Nova-MG: posicao 6->7; Araxá: posicao 9->8; Uberlândia: posicao 11->10; Guarani-MG: posicao 10->11
+  CF 1979 clubes: saíram ['Nacional Atl. Muriaé'] entraram ['Nacional de Muriaé']
+  CF 1979: Esportiva Guaxupé: posicao 13->10; Caldense: posicao 10->11; Araxá: posicao 11->12; Nacional Uberaba: posicao 12->13
+  CF 1980 clubes: saíram ['Atl. Três Corações', 'Nacional Atl. Muriaé'] entraram ['Atlético Três Corações', 'Nacional de Muriaé']
+  CF 1985: América-MG: posicao 5->3; Valeriodoce: posicao 3->5; Uberaba: posicao 7->6; Uberlândia: posicao 6->7
+  PÓDIO 1985: [('1', 'Atlético-MG'), ('2', 'Cruzeiro'), ('3', 'Valeriodoce')] -> [('1', 'Atlético-MG'), ('2', 'Cruzeiro'), ('3', 'América-MG')]
+  CF 1986: Caldense: posicao 9->8; Tupi: posicao 10->9; Uberaba: posicao 8->10; Nacional Uberaba: posicao 12->11; Democrata-SL: posicao 13->12; Democrata-GV: posicao 11->13
+  CF 1987 clubes: saíram ['Atl. Três Corações'] entraram ['Atlético Três Corações']
+  CF 1988: Fabril: posicao 7->3; Uberlândia: posicao 8->5; Esportivo-MG: posicao 3->6; América-MG: posicao 5->7; Democrata-SL: posicao 6->8; Caldense: posicao 10->9; Uberaba: posicao 16->10; Tupi: posicao 14->11; Villa Nova-MG: posicao 11->12; Nacional Uberaba: posicao 15->13; Rio Branco-MG: posicao 9->14; Sport-MG: posicao 12->15; Minas EC: posicao 13->16
+  PÓDIO 1988: [('1', 'Atlético-MG'), ('2', 'Cruzeiro'), ('3', 'Esportivo-MG')] -> [('1', 'Atlético-MG'), ('2', 'Cruzeiro'), ('3', 'Fabril')]
+  CF 1990: Pouso Alegre: posicao 6->5; Esportivo-MG: posicao 5->6; Democrata-SL: posicao 12->9; Caldense: posicao 13->10; Fabril: posicao 9->11; Valeriodoce: posicao 16->12; Villa Nova-MG: posicao 10->13; Uberaba: posicao 11->14; Juventus de Divinópolis: posicao 14->15; Tupi: posicao 15->16; Flamengo-MG: posicao 18->17; Nacional Uberaba: posicao 17->18
+  CF 1993 clubes: saíram ['Atl. Três Corações'] entraram ['Atlético Três Corações']
+  CF 1993: CA Patrocinense: posicao 13->14; Rio Branco-MG: posicao 16->15; Mamoré: posicao 14->16; Trespontano: posicao 20->19; Juventus de Divinópolis: posicao 21->20; Uberaba: posicao 19->21; Alfenense: posicao 23->22; Nacional Uberaba: posicao 22->23
+  CF 1994 clubes: saíram ['Atl. Três Corações'] entraram ['Atlético Três Corações']
+  REBAIXADOS 1994: ['Alfenense', 'Atl. Três Corações', 'CA Patrocinense', 'Villa Nova-MG'] -> ['Alfenense', 'Atlético Três Corações', 'CA Patrocinense', 'Villa Nova-MG']
+  CF 1996: Democrata-GV: posicao 8->7; Mamoré: posicao 10->8; Rio Branco-MG: posicao 11->9; Guarani-MG: posicao 7->10; Valeriodoce: posicao 9->11
+  CF 1999: Democrata-GV: posicao 5->3; URT: posicao 7->4; Caldense: posicao 6->5; Valeriodoce: posicao 8->6; Cruzeiro: posicao 3->7; Villa Nova-MG: posicao 4->8
+  PÓDIO 1999: [('1', 'Atlético-MG'), ('2', 'América-MG'), ('3', 'Cruzeiro')] -> [('1', 'Atlético-MG'), ('2', 'América-MG'), ('3', 'Democrata-GV')]
+  CF 2000: Ipatinga: posicao 4->3; Rio Branco-MG: posicao 6->4; URT: posicao 7->5; Democrata-GV: posicao 8->6; América-MG: posicao 3->7; Villa Nova-MG: posicao 5->8
+  PÓDIO 2000: [('1', 'Atlético-MG'), ('2', 'Cruzeiro'), ('3', 'América-MG')] -> [('1', 'Atlético-MG'), ('2', 'Cruzeiro'), ('3', 'Ipatinga')]
+  CF 2001: Mamoré: posicao 5->4; Villa Nova-MG: posicao 4->5; Ipatinga: posicao 7->6; Caldense: posicao 6->7
+  (classificação: 19 linhas com observação mudada, 81 com fonte mudada)
+  partidas 11516 -> 11516
+  P 1933-0071 [1933 Fase única | América-MG x Retiro]: data '1933-12-10'->'1934-01-21'
+  NOME 1976: '13 De Maio' -> '13 de Maio' (10 lados)
+  NOME 1970: 'Atl. Três Corações' -> 'Atlético Três Corações' (36 lados)
+  NOME 1971: 'Atl. Três Corações' -> 'Atlético Três Corações' (26 lados)
+  NOME 1972: 'Atl. Três Corações' -> 'Atlético Três Corações' (33 lados)
+  NOME 1973: 'Atl. Três Corações' -> 'Atlético Três Corações' (18 lados)
+  NOME 1974: 'Atl. Três Corações' -> 'Atlético Três Corações' (6 lados)
+  NOME 1980: 'Atl. Três Corações' -> 'Atlético Três Corações' (6 lados)
+  NOME 1987: 'Atl. Três Corações' -> 'Atlético Três Corações' (30 lados)
+  NOME 1993: 'Atl. Três Corações' -> 'Atlético Três Corações' (10 lados)
+  NOME 1994: 'Atl. Três Corações' -> 'Atlético Três Corações' (22 lados)
+  NOME 1970: 'Nacional Atl. Muriaé' -> 'Nacional de Muriaé' (14 lados)
+  NOME 1971: 'Nacional Atl. Muriaé' -> 'Nacional de Muriaé' (5 lados)
+  NOME 1972: 'Nacional Atl. Muriaé' -> 'Nacional de Muriaé' (8 lados)
+  NOME 1973: 'Nacional Atl. Muriaé' -> 'Nacional de Muriaé' (14 lados)
+  NOME 1974: 'Nacional Atl. Muriaé' -> 'Nacional de Muriaé' (27 lados)
+  NOME 1975: 'Nacional Atl. Muriaé' -> 'Nacional de Muriaé' (8 lados)
+  NOME 1976: 'Nacional Atl. Muriaé' -> 'Nacional de Muriaé' (15 lados)
+  NOME 1977: 'Nacional Atl. Muriaé' -> 'Nacional de Muriaé' (22 lados)
+  NOME 1978: 'Nacional Atl. Muriaé' -> 'Nacional de Muriaé' (22 lados)
+  NOME 1979: 'Nacional Atl. Muriaé' -> 'Nacional de Muriaé' (30 lados)
+  NOME 1980: 'Nacional Atl. Muriaé' -> 'Nacional de Muriaé' (6 lados)
+  (campos menores mudados: {'observacao': 12, 'gols_texto': 2})
+  gols 24324 -> 24335 (+11); por ano: {'1920': 3, '1933': 8}
+  [clubes.csv] 96 -> 96; saíram 5, entraram 5
+      - ('13 De Maio', 'MG', 'Frutal', 'BRA', 'ogol:13 De Maio:1976|rsssf:13 de Maio:1976')
+      - ('Atl. Três Corações', 'MG', 'Três Corações', 'BRA', 'ogol:Atl. Três Corações:1970-1994|rsssf:Atlético-TC:1970-1987|rsssf:Atlético/TC:1980-1994')
+      - ('Hellênico-MG', 'MG', '', 'BRA', 'rsssf:Hellênico:1921')
+      - ('Ipanema', 'MG', '', 'BRA', 'rsssf:Ipanema:1921')
+      - ('Nacional Atl. Muriaé', 'MG', 'Muriaé', 'BRA', 'ogol:Nacional Atl. Muriaé:1970-1980|rsssf:Nacional:1977|rsssf:Nacional-M:1970-1978|rsssf:Nacional/M:1979-1980')
+      + ('13 de Maio', 'MG', 'Frutal', 'BRA', 'ogol:13 De Maio:1976|rsssf:13 de Maio:1976')
+      + ('Atlético Três Corações', 'MG', 'Três Corações', 'BRA', 'ogol:Atl. Três Corações:1970-1994|rsssf:Atlético-TC:1970-1987|rsssf:Atlético/TC:1980-1994')
+      + ('Hellênico-MG', 'MG', 'Belo Horizonte', 'BRA', 'rsssf:Hellênico:1921')
+      + ('Ipanema', 'MG', 'Belo Horizonte', 'BRA', 'rsssf:Ipanema:1921')
+      + ('Nacional de Muriaé', 'MG', 'Muriaé', 'BRA', 'ogol:Nacional Atl. Muriaé:1970-1980|rsssf:Nacional:1977|rsssf:Nacional-M:1970-1978|rsssf:Nacional/M:1979-1980')
+  [tabelas_publicadas.csv] 2517 -> 2517; saíram 40, entraram 40
+      - ('1970', 'Fase classificatória', 'Grupo B', '2', 'Nacional-M', 'Nacional Atl. Muriaé', '14', '7', '2', '5', '20', '16', '16', 'https://rsssfbrasil.com/tablesfq/mg1970.htm')
+      - ('1970', 'Fase classificatória', 'Grupo C', '2', 'Atlético-TC', 'Atl. Três Corações', '14', '8', '4', '2', '19', '7', '20', 'https://rsssfbrasil.com/tablesfq/mg1970.htm')
+      - ('1970', 'Fase final', '', '9', 'Atlético-TC', 'Atl. Três Corações', '22', '6', '6', '10', '17', '27', '18', 'https://rsssfbrasil.com/tablesfq/mg1970.htm')
+      - ('1970', 'Fase final', '', '9', 'Atlético-TC', 'Atl. Três Corações', '36', '14', '10', '12', '36', '34', '38', 'https://rsssfbrasil.com/tablesfq/mg1970.htm')
+      - ('1970', 'Fase final', '', '15', 'Nacional-M', 'Nacional Atl. Muriaé', '14', '7', '2', '5', '20', '16', '16', 'https://rsssfbrasil.com/tablesfq/mg1970.htm')
+      - ('1971', 'Fase classificatória', 'Grupo B', '2', 'Nacional-M', 'Nacional Atl. Muriaé', '4', '2', '1', '1', '4', '3', '5', 'https://rsssfbrasil.com/tablesfq/mg1971.htm')
+      + ('1970', 'Fase classificatória', 'Grupo B', '2', 'Nacional-M', 'Nacional de Muriaé', '14', '7', '2', '5', '20', '16', '16', 'https://rsssfbrasil.com/tablesfq/mg1970.htm')
+      + ('1970', 'Fase classificatória', 'Grupo C', '2', 'Atlético-TC', 'Atlético Três Corações', '14', '8', '4', '2', '19', '7', '20', 'https://rsssfbrasil.com/tablesfq/mg1970.htm')
+      + ('1970', 'Fase final', '', '9', 'Atlético-TC', 'Atlético Três Corações', '22', '6', '6', '10', '17', '27', '18', 'https://rsssfbrasil.com/tablesfq/mg1970.htm')
+      + ('1970', 'Fase final', '', '9', 'Atlético-TC', 'Atlético Três Corações', '36', '14', '10', '12', '36', '34', '38', 'https://rsssfbrasil.com/tablesfq/mg1970.htm')
+      + ('1970', 'Fase final', '', '15', 'Nacional-M', 'Nacional de Muriaé', '14', '7', '2', '5', '20', '16', '16', 'https://rsssfbrasil.com/tablesfq/mg1970.htm')
+      + ('1971', 'Fase classificatória', 'Grupo B', '2', 'Nacional-M', 'Nacional de Muriaé', '4', '2', '1', '1', '4', '3', '5', 'https://rsssfbrasil.com/tablesfq/mg1971.htm')
+
+######## bra-pe-1 (f0a64d701 x 6121ddd97)
+  (edições com observação mudada: 1)
+  CF 1917: Casa Forte: posicao 6->3; Torre: posicao 3->4; Flamengo Recife: posicao 4->5; América-PE: posicao 5->6
+  PÓDIO 1917: [('1', 'Sport'), ('2', 'Santa Cruz'), ('3', 'Torre')] -> [('1', 'Sport'), ('2', 'Santa Cruz'), ('3', 'Casa Forte')]
+  CF 1932: Náutico: posicao 5->4; América-PE: posicao 4->5; Torre: posicao 8->7; Great Western: posicao 7->8
+  CF 1933: Great Western: posicao 13->12; Israelita: posicao 14->13; Torre: posicao 12->14
+  CF 1977: Central: posicao 5->4; América-PE: posicao 6->5; Caruaru: posicao 4->6
+  CF 1985: Ferroviário do Recife: gols_contra 30->29; Íbis: gols_pro 20->19
+  CF 1986: Ferroviário do Recife: posicao 8->7; Paulistano-PE: posicao 7->8
+  CF 1994: Santa Cruz: posicao 7->3; Central: posicao 8->5; Vitória-PE: posicao 9->6; Sete de Setembro-PE: posicao 5->7; Ypiranga-PE: posicao 3->8; Destilaria: posicao 10->9; América-PE: posicao 11->10; Casa Caiada: posicao 12->11; Centro Limoeirense: posicao 6->12
+  PÓDIO 1994: [('1', 'Sport'), ('2', 'Náutico'), ('3', 'Ypiranga-PE')] -> [('1', 'Sport'), ('2', 'Náutico'), ('3', 'Santa Cruz')]
+  CF 1996: Vitória-PE: posicao 6->4; Cabense: posicao 4->6
+  CF 1998: Santa Cruz: posicao 5->4; Ferroviário Serra Talhada: posicao 6->5; Santo Amaro-PE: posicao 4->6
+  CF 2000: Santa Cruz: jogos 30->29, vitorias 15->14, gols_pro 53->50, pontos 55->52; Náutico: posicao 5->3; Santo Amaro-PE: posicao 3->5; Vitória das Tabocas: jogos 17->18, vitorias 3->4, gols_pro 20->23, pontos 13->16
+  PÓDIO 2000: [('1', 'Sport'), ('2', 'Santa Cruz'), ('3', 'Santo Amaro-PE')] -> [('1', 'Sport'), ('2', 'Santa Cruz'), ('3', 'Náutico')]
+  CF 2002: Central: posicao 6->4; Intercontinental: posicao 4->6
+  CF 2004: Sport: pontos 31->34, ajuste_pontos -3->0; Porto-PE: posicao 10->6; Central: posicao 6->9; AGA: posicao 9->10
+  CF 2006: Serrano-PE: posicao 8->6; Estudantes: posicao 6->7; Central: posicao 7->8
+  CF 2014: Central: posicao 9->5; Pesqueira: posicao 5->7; Chã Grande: posicao 10->8; Ypiranga-PE: posicao 7->9; Porto-PE: posicao 12->10; América-PE: posicao 8->11; Vitória das Tabocas: posicao 11->12
+  CF 2015: Vera Cruz-PE: posicao 9->7; Serra Talhada: posicao 10->8; Atlético Pernambucano: posicao 7->9; América-PE: posicao 8->10; Ypiranga-PE: posicao 12->11; Náutico: posicao 11->12
+  CF 2017: Vitória das Tabocas: posicao 7->6; Serra Talhada: posicao 8->7; América-PE: posicao 9->8; Afogados da Ingazeira: posicao 6->9
+  CF 2020: Retrô FC: posicao 9->6; Central: posicao 10->7; Petrolina: posicao 7->8, situacao ->rebaixado; Vitória das Tabocas: posicao 6->9; Decisão: posicao 8->10, situacao ->rebaixado
+  REBAIXADOS 2020: [] -> ['Decisão', 'Petrolina']
+  (classificação: 4 linhas com observação mudada, 63 com fonte mudada)
+  partidas 9329 -> 9329
+  P 1985-0042 [1985 1º Turno - Desempate | Ferroviário do Recife x Íbis]: gols_mandante '0'->''; gols_visitante '1'->''
+  NOME 2000: 'Santa Cruz' -> 'Vitória das Tabocas' (1 lados)
+  (campos menores mudados: {'observacao': 20})
+  (saíram 1 casos clube-dia)
+
+######## bra-pr-1 (f0a64d701 x 6121ddd97)
+  ED 1926 vice: 'Coritiba' -> 'Athletico-PR'
+  (edições com observação mudada: 1)
+  CF 1921: Água Verde: posicao 4->3; Coritiba: posicao 5->4; Internacional-PR: posicao 3->5; Paraná SC: posicao 7->6; América-PR: posicao 6->7
+  PÓDIO 1921: [('1', 'Britânia'), ('2', 'Palestra Itália'), ('3', 'Internacional-PR')] -> [('1', 'Britânia'), ('2', 'Palestra Itália'), ('3', 'Água Verde')]
+  CF 1926: Palestra Itália: jogos 6->10, vitorias 4->8, gols_pro 17->19, gols_contra 9->10, pontos 8->16; Athletico-PR: posicao 3->2, situacao ->vice, jogos 7->10, vitorias 4->6, derrotas 2->3, gols_pro 21->22, gols_contra 14->16, pontos 9->13; Coritiba: posicao 2->3, situacao vice->, gols_pro 42->29, gols_contra 21->20; Água Verde: jogos 8->10, derrotas 3->5; Paraná SC: gols_pro 6->5, gols_contra 36->23; Campo Alegre: jogos 3->6, derrotas 3->6
+  PÓDIO 1926: [('1', 'Palestra Itália'), ('2', 'Coritiba'), ('3', 'Athletico-PR')] -> [('1', 'Palestra Itália'), ('2', 'Athletico-PR'), ('3', 'Coritiba')]
+  CF 1935: Ferroviário-PR: posicao 9->7, jogos 6->7, vitorias 3->4, pontos 7->9; Britânia: posicao 10->8, jogos 6->7, vitorias 3->4, pontos 6->8; Palestra Itália: posicao 7->9; Athletico-PR: posicao 8->10; Nacional de Curitiba: jogos 5->7, derrotas 2->4
+  CF 1937: Britânia: posicao 9->8; Palestra Itália: posicao 8->9
+  CF 1940: Britânia: posicao 4->3; Coritiba: posicao 3->4
+  PÓDIO 1940: [('1', 'Athletico-PR'), ('2', 'Ferroviário-PR'), ('3', 'Coritiba')] -> [('1', 'Athletico-PR'), ('2', 'Ferroviário-PR'), ('3', 'Britânia')]
+  CF 1941: Palestra Itália: posicao 8->5; Ferroviário-PR: posicao 5->6; Britânia: posicao 6->7; Juventus-PR: posicao 7->8
+  CF 1942: Palestra Itália: posicao 7->5; Juventus-PR: posicao 5->6; Água Verde: posicao 6->7
+  CF 1945: Palestra Itália: posicao 6->4; Ferroviário-PR: posicao 4->5; Britânia: posicao 5->6
+  CF 1950: Athletico-PR: posicao 6->5; Água Verde: posicao 5->6
+  CF 1951: Monte Alegre: posicao 7->6; Athletico-PR: posicao 6->7
+  CF 1961: Mandaguari: posicao 7->6; Santa Mariana: posicao 16->7; Athletico-PR: posicao 6->8; Iraty: posicao 8->9; Guarani (Bandeirantes): posicao 19->10; Nacional-PR: posicao 18->11; Londrina: posicao 17->12; Arapongas FC: posicao 14->13; Paranavaí: posicao 15->14; Rio Branco-PR: posicao 9->15; Guarani-PR: posicao 10->16; Água Verde: posicao 11->17; Pindorama-PR: posicao 22->18; Primavera-PR: posicao 12->19; União Olímpico: posicao 13->20; Ribeirão Claro: posicao 24->21; VII de Setembro: posicao 25->22; Independente-PR: posicao 21->23; Araucaria/SAP: posicao 27->24; Tavorense: posicao 28->25; Cambé: posicao 23->26; Operário (Cambará): posicao 30->27; Seleto: posicao 20->28; Apucarana: posicao 31->29; Astorga: posicao 33->30; Britânia: posicao 26->31; Caramuru: posicao 29->32; Nova Esperança: posicao 34->33; Bloco Morgenau: posicao 32->34
+  CF 1962: Santa Mariana: posicao 12->4; Operário (Cambará): posicao 14->5; Ferroviário-PR: posicao 4->6; Operário-PR: posicao 5->7; Apucarana: posicao 9->8; Athletico-PR: posicao 6->9; Guarani-PR: posicao 8->10; Água Verde: posicao 7->11; Mandaguari: posicao 13->12; Jacarezinho: posicao 15->13; Rio Branco-PR: posicao 10->14; Seleto: posicao 11->15; VII de Setembro: posicao 22->18; Ribeirão Claro: posicao 30->21; Iraty: posicao 18->22; Tavorense: posicao 27->25; União Olímpico: posicao 21->26; Cambé: posicao 28->27; Sertaneja: posicao 29->28; Palestra Itália: posicao 26->29; Primavera-PR: posicao 25->30; Carlópolis: posicao 37->33; Bloco Morgenau: posicao 33->34; Araucária: posicao 34->35; Pindorama-PR: posicao 35->36; Britânia: posicao 36->37
+  CF 1963: Cambará: jogos 20->22, vitorias 13->15, pontos 28->32; Santa Mariana: jogos 15->17, derrotas 6->8
+  CF 1965: Londrina: posicao 11->3; União Bandeirante: posicao 14->4; Apucarana: posicao 12->5; São Paulo-PR: posicao 13->6; Paranavaí: posicao 15->7; Jacarezinho: posicao 16->8; Cambará: posicao 17->9; Coritiba: posicao 3->10; Arapongas FC: posicao 23->11; Jandaia: posicao 21->12; Água Verde: posicao 4->13; CAFE: posicao 19->14; Athletico-PR: posicao 5->15; Seleto: posicao 6->16; Primavera-PR: posicao 7->17; Britânia: posicao 8->18; Rio Branco-PR: posicao 9->19; Guarani-PR: posicao 10->21; Mandaguari: posicao 30->23; Nacional-PR: posicao 25->24; Palestra Itália: posicao 18->25; Ribeirão Claro: posicao 29->26; União Olímpico: posicao 24->28; Operário-PR: posicao 26->29; Caramuru: posicao 28->30
+  PÓDIO 1965: [('1', 'Ferroviário-PR'), ('2', 'Grêmio Maringá'), ('3', 'Coritiba')] -> [('1', 'Ferroviário-PR'), ('2', 'Grêmio Maringá'), ('3', 'Londrina')]
+  CF 1972: Colorado-PR: pontos 57->58, ajuste_pontos -1->0; Londrina: posicao 5->4; Pinheiros-PR: posicao 7->5; Pontagrossense: posicao 8->7; Grêmio Maringá: posicao 4->8
+  CF 1974: Operário-PR: posicao 9->8; Umuarama: posicao 8->9
+  CF 1976: União Bandeirante: posicao 7->5; Grêmio Maringá: posicao 5->6; Pinheiros-PR: posicao 6->7
+  CF 1977: Londrina: posicao 6->5; Matsubara: posicao 5->6; Centenário: posicao 8->7; União Bandeirante: posicao 7->8
+  CF 1978: Umuarama: posicao 11->9; Matsubara: posicao 9->10; Rio Branco-PR: posicao 13->11; Palmeiras de Pato Branco: posicao 10->12; 9 de Julho: posicao 12->13
+  CF 1979: Athletico-PR: gols_pro 65->64; Matsubara: posicao 6->5; Londrina: posicao 5->6; Palmeiras de Pato Branco: posicao 12->10; Guarapuava: posicao 10->11; Agroceres: posicao 11->12; Umuarama: gols_contra 43->42; Centenário: posicao 18->16; Apucarana: posicao 16->17; Rio Branco-PR: posicao 17->18
+  CF 1980 clubes: saíram ['Toledo'] entraram ['Toledo FC']
+  CF 1981: Athletico-PR: posicao 4->3; Matsubara: posicao 3->4; Cascavel: posicao 9->8; União Bandeirante: posicao 10->9; Paranavaí: posicao 12->10; Pinheiros-PR: posicao 8->12
+  PÓDIO 1981: [('1', 'Londrina'), ('2', 'Grêmio Maringá'), ('3', 'Matsubara')] -> [('1', 'Londrina'), ('2', 'Grêmio Maringá'), ('3', 'Athletico-PR')]
+  CF 1983: Londrina: posicao 5->3; União Bandeirante: posicao 3->4; Pinheiros-PR: posicao 4->5; Colorado-PR: posicao 8->6; Toledo FC: posicao 6->8
+  PÓDIO 1983: [('1', 'Athletico-PR'), ('2', 'Coritiba'), ('3', 'União Bandeirante')] -> [('1', 'Athletico-PR'), ('2', 'Coritiba'), ('3', 'Londrina')]
+  CF 1984: Londrina: posicao 8->7; Cascavel: posicao 9->8; Pato Branco: posicao 7->9
+  CF 1985: Coritiba: posicao 5->3; União Bandeirante: posicao 3->4; Cascavel: posicao 4->5; Londrina: posicao 9->8; Matsubara: posicao 8->9; Colorado-PR: posicao 11->10; Toledo FC: posicao 10->11
+  PÓDIO 1985: [('1', 'Athletico-PR'), ('2', 'Pinheiros-PR'), ('3', 'União Bandeirante')] -> [('1', 'Athletico-PR'), ('2', 'Pinheiros-PR'), ('3', 'Coritiba')]
+  CF 1993: Cascavel: posicao 7->6; Coritiba: posicao 8->7; Toledo FC: posicao 6->8; Goioerê: posicao 12->10; Francisco Beltrão: posicao 10->11; Platinense: posicao 15->12; Operário-PR: posicao 16->13; Grêmio Maringá: posicao 13->14; Paranavaí: posicao 11->15; Iguaçu: posicao 18->16; Umuarama: posicao 14->17; Apucarana: posicao 17->18
+  CF 1995: Rio Branco-PR: posicao 7->6; Batel: posicao 6->7
+  CF 1996 clubes: saíram ['Maringá', 'Toledo'] entraram ['Maringá FC 1995', 'Toledo FC']
+  CF 1996: Paranavaí: posicao 7->5; Ponta Grossa: posicao 5->7; Rio Branco-PR: posicao 6->8; Londrina: posicao 10->9; Cascavel: posicao 9->10; Grêmio Maringá: posicao 12->11; Francisco Beltrão: posicao 11->12; Apucarana: posicao 14->13; Jandaia: posicao 15->14; Matsubara: posicao 13->15
+  CF 1997: Platinense: posicao 12->10; Cascavel: posicao 16->11; Maringá FC 1995: posicao 10->12; Ponta Grossa: posicao 15->13; Rio Branco-PR: posicao 11->14; Londrina: posicao 13->15; Toledo FC: posicao 14->16
+  CF 1998: Paraná: posicao 4->3; Iraty: posicao 3->4; Rio Branco-PR: posicao 11->6; Francisco Beltrão: posicao 6->7; União Bandeirante: posicao 7->8; Londrina: posicao 8->11
+  PÓDIO 1998: [('1', 'Athletico-PR'), ('2', 'Coritiba'), ('3', 'Iraty')] -> [('1', 'Athletico-PR'), ('2', 'Coritiba'), ('3', 'Paraná')]
+  CF 2000: Coritiba: gols_pro 58->57; União Bandeirante: posicao 8->7; Londrina: posicao 7->8, gols_contra 31->30
+  CF 2004: ADAP: posicao 7->5; Paranavaí: posicao 5->6; Roma Apucarana: posicao 6->7
+  CF 2007: Cianorte: posicao 7->6; Rio Branco-PR: posicao 6->7
+  CF 2008: Iraty: posicao 7->5; J.Malucelli: posicao 5->6; Engenheiro Beltrão: posicao 6->7
+  CF 2011: Arapongas: posicao 6->5; Roma Apucarana: posicao 9->6; Paranavaí: posicao 8->7; Iraty: posicao 11->8; J.Malucelli: posicao 10->9; Rio Branco-PR: posicao 7->10; Paraná: posicao 5->11
+  CF 2022: FC Cascavel: gols_pro 14->11; Rio Branco-PR: gols_contra 19->16
+  (classificação: 41 linhas com observação mudada, 194 com fonte mudada)
+  partidas 14560 -> 14570
+  P 1926-0004 [1926 Primeira fase | Água Verde x Britânia]: data '1926-05-13'->'1926-05-09'; gols_mandante '3'->'2'; gols_visitante '2'->'1'
+  P 1926-0005 [1926 Primeira fase | Paraná SC x Campo Alegre]: data '1926-05-16'->'1926-05-13'; gols_mandante '2'->'3'; gols_visitante '1'->'2'
+  P 1926-0006 [1926 Primeira fase | Coritiba x Athletico-PR]: data '1926-05-23'->'1926-05-16'; gols_mandante '3'->'2'
+  P 1926-0007 [1926 Primeira fase | Palestra Itália x Britânia]: data '1926-05-30'->'1926-05-23'; gols_mandante '4'->'3'
+  P 1926-0008 [1926 Primeira fase | Água Verde x Campo Alegre]: data '1926-06-06'->'1926-05-30'; gols_mandante '5'->'4'; gols_visitante '0'->'1'
+  P 1926-0009 [1926 Primeira fase | Britânia x Paraná SC]: gols_mandante '7'->'5'
+  P 1926-0010 [1926 Primeira fase | Athletico-PR x Paraná SC]: data '1926-06-13'->'1926-06-06'; gols_mandante '4'->'7'
+  P 1926-0011 [1926 Primeira fase | Água Verde x Paraná SC]: data '1926-06-20'->'1926-06-13'; gols_mandante '7'->'4'
+  P 1926-0012 [1926 Primeira fase | Coritiba x Britânia]: data '1926-07-25'->'1926-06-13'; gols_mandante '4'->''; gols_visitante '1'->''; resultado_especial ''->'awd'
+  P 1926-0013 [1926 Primeira fase | Água Verde x Coritiba]: data '1926-08-01'->'1926-06-20'; gols_mandante '2'->'7'; gols_visitante '1'->'0'
+  P 1926-0014 [1926 Primeira fase | Britânia x Athletico-PR]: data '1926-08-29'->'1926-06-20'; gols_mandante '4'->''; gols_visitante '2'->''; resultado_especial ''->'awd'
+  P 1926-0015 [1926 Primeira fase | Palestra Itália x Coritiba]: data '1926-09-05'->'1926-07-25'; gols_mandante '3'->'4'; gols_visitante '2'->'1'
+  P 1926-0016 [1926 Primeira fase | Athletico-PR x Água Verde]: data '1926-09-07'->'1926-08-01'; gols_mandante '5'->'2'; gols_visitante '3'->'1'
+  P 1926-0017 [1926 Primeira fase | Coritiba x Paraná SC]: fase 'Segunda fase'->'Primeira fase'; data '1926-11-07'->'1926-08-01'; gols_mandante '13'->''; gols_visitante '1'->''; resultado_especial ''->'awd'
+  P 1926-0018 [1926 Primeira fase | Palestra Itália x Athletico-PR]: fase 'Segunda fase'->'Primeira fase'; data '1926-11-21'->'1926-08-29'; gols_mandante '2'->'4'; gols_visitante '3'->'2'
+  P 1926-0019 [1926 Primeira fase | Britânia x Água Verde]: fase 'Segunda fase'->'Primeira fase'; data '1926-11-28'->'1926-09-05'; gols_mandante '2'->'3'; gols_visitante '1'->'2'
+  P 1926-0020 [1926 Primeira fase | Athletico-PR x Coritiba]: fase 'Segunda fase'->'Primeira fase'; data '1926-12-02'->'1926-09-07'; gols_mandante '2'->'5'; gols_visitante '2'->'3'
+  P 1926-0021 [1926 Primeira fase | Palestra Itália x Britânia]: fase 'Segunda fase'->'Primeira fase'; data '1926-12-19'->'1926-09-12'; gols_mandante '4'->''; gols_visitante '1'->''; resultado_especial ''->'awd'
+  P 1926-0022 [1926 Segunda fase | Britânia x Coritiba]: data '1926-12-26'->'1926-10-31'; gols_mandante '4'->''; gols_visitante '3'->''; resultado_especial ''->'awd'
+  P 1926-0023 [1926 Segunda fase | Coritiba x Água Verde]: data '1927-01-02'->'1926-11-21'; gols_mandante '9'->'2'; gols_visitante '0'->'3'
+  P 1926-0024 [1926 Segunda fase | Athletico-PR x Britânia]: data '1927-01-09'->'1926-11-28'; gols_mandante '4'->'2'; gols_visitante '0'->'1'
+  P 1926-0025 [1926 Segunda fase | Palestra Itália x Coritiba]: data '1927-01-16'->'1926-12-02'; gols_mandante '4'->'2'; gols_visitante '1'->'2'
+  P 1935-0026 [1935 1º Turno | Athletico-PR x Junak]: data '1935-10-06'->'1935-09-29'; gols_mandante '5'->''; gols_visitante '1'->''; resultado_especial ''->'awd'
+  P 1935-0027 [1935 1º Turno | Ferroviário-PR x Água Verde]: data '1935-10-13'->'1935-10-06'; gols_visitante '2'->'1'
+  P 1935-0028 [1935 1º Turno | Água Verde x Athletico-PR]: data '1935-10-20'->'1935-10-13'; gols_mandante '4'->'5'; gols_visitante '4'->'2'
+  P 1935-0029 [1935 1º Turno | Olinda x União-PR]: fase 'Semifinal'->'1º Turno'; data '1936-02-09'->'1935-10-20'; gols_mandante '5'->'4'; gols_visitante '3'->'4'
+  P 1935-0030 [1935 1º Turno | Oceania x Matarazzo]: fase 'Semifinal'->'1º Turno'; data '1936-02-09'->'1935-10-20'; gols_mandante '4'->''; gols_visitante '3'->''; resultado_especial ''->'awd'
+  P 1935-0031 [1935 Semifinal | Olinda x Operário-PR]: data '1936-02-16'->'1936-02-09'; gols_mandante '6'->'5'
+  P 1935-0032 [1935 Semifinal | Coritiba x Olinda]: fase 'Final'->'Semifinal'; data '1936-03-01'->'1936-02-09'; gols_mandante '3'->'4'; gols_visitante '0'->'3'
+  P 1935-0033 [1935 Semifinal | Coritiba x Olinda]: fase 'Final'->'Semifinal'; data '1936-03-08'->'1936-02-16'; gols_mandante '2'->'6'; gols_visitante '0'->'3'
+  P 1963-0261 [1963 2º Turno | Santa Mariana x Platinense]: data '1963-10-13'->'1963-09-29'; gols_mandante '2'->''; gols_visitante '0'->''; resultado_especial ''->'awd'
+  P 1963-0262 [1963 2º Turno | Sertaneja x Guarani (Bandeirantes)]: gols_visitante '5'->'0'
+  P 1963-0263 [1963 2º Turno | Andiraense x Jacarezinho]: gols_mandante '0'->'2'; gols_visitante '2'->'5'
+  P 1963-0264 [1963 2º Turno | Andiraense x Cambará]: data '1963-10-20'->'1963-10-13'; gols_mandante '1'->'0'
+  P 1963-0266 [1963 2º Turno | Uraí x Sertaneja]: gols_mandante '3'->'1'; gols_visitante '0'->'2'
+  P 1963-0267 [1963 2º Turno | Platinense x Jacarezinho]: data '1963-10-27'->'1963-10-20'; gols_mandante '2'->'3'; gols_visitante '2'->'0'
+  P 1963-0268 [1963 2º Turno | Ribeirão Claro x Cambará]: gols_mandante '0'->'2'; gols_visitante '1'->'2'
+  P 1963-0269 [1963 2º Turno | Santa Mariana x Guarani (Bandeirantes)]: gols_mandante '1'->'0'; gols_visitante '3'->'1'
+  P 1963-0270 [1963 2º Turno | Platinense x Guarani (Bandeirantes)]: data '1963-11-03'->'1963-10-27'; gols_visitante '1'->'3'
+  P 1963-0271 [1963 2º Turno | Sertaneja x Santa Mariana]: gols_visitante '2'->'1'
+  P 1963-0273 [1963 2º Turno | Andiraense x Ribeirão Claro]: gols_mandante '0'->'1'
+  P 1963-0274 [1963 2º Turno | Santa Mariana x Andiraense]: data '1963-11-10'->'1963-11-03'; gols_mandante '3'->'0'
+  P 1963-0275 [1963 2º Turno | Platinense x Uraí]: gols_mandante '2'->'3'; gols_visitante '0'->'2'
+  P 1963-0276 [1963 2º Turno | Ribeirão Claro x Sertaneja]: gols_mandante '0'->'2'
+  P 1963-0277 [1963 2º Turno | Jacarezinho x Guarani (Bandeirantes)]: gols_mandante '1'->'0'
+  P 1963-0278 [1963 2º Turno | Uraí x Andiraense]: data '1963-11-17'->'1963-11-10'; gols_mandante '2'->'1'
+  P 1963-0280 [1963 2º Turno | Guarani (Bandeirantes) x Ribeirão Claro]: gols_mandante '3'->'2'; gols_visitante '2'->'0'
+  P 1963-0281 [1963 2º Turno | Sertaneja x Platinense]: gols_mandante '1'->'3'; gols_visitante '1'->'2'
+  P 1963-0282 [1963 2º Turno | Guarani (Bandeirantes) x Cambará]: gols_visitante '3'->'1'
+  P 1963-0283 [1963 2º Turno | Britânia x Seleto]: grupo 'Zona Sul'->'Norte Velho'; data '1963-08-31'->''; gols_mandante '0'->''; gols_visitante '5'->''; resultado_especial ''->'awd'
+  P 1963-0284 [1963 2º Turno | União Olímpico x Primavera-PR]: grupo 'Zona Sul'->'Norte Velho'; data '1963-08-31'->''; gols_mandante '0'->'1'; gols_visitante '0'->'3'
+  P 1963-0285 [1963 2º Turno | Iraty x Água Verde]: data '1963-09-01'->'1963-08-31'; gols_mandante '4'->'0'; gols_visitante '1'->'5'
+  P 1963-0286 [1963 2º Turno | Athletico-PR x Palestra Itália]: data '1963-09-01'->'1963-08-31'; gols_mandante '1'->'0'; gols_visitante '1'->'0'
+  P 1963-0287 [1963 2º Turno | Rio Branco-PR x Coritiba]: gols_mandante '2'->'4'
+  P 1963-0288 [1963 2º Turno | Operário-PR x Caramuru]: gols_mandante '5'->'1'; gols_visitante '0'->'1'
+  P 1963-0289 [1963 2º Turno | Bloco Morgenau x Guarani-PR]: gols_mandante '1'->'2'; gols_visitante '3'->'1'
+  P 1963-0290 [1963 2º Turno | Britânia x Água Verde]: data '1963-09-07'->'1963-09-01'; gols_mandante '4'->'5'; gols_visitante '1'->'0'
+  P 1963-0291 [1963 2º Turno | Primavera-PR x Athletico-PR]: data '1963-09-07'->'1963-09-01'; gols_mandante '0'->'1'; gols_visitante '1'->'3'
+  P 1963-0292 [1963 2º Turno | Coritiba x Bloco Morgenau]: data '1963-09-08'->'1963-09-07'; gols_mandante '1'->'4'; gols_visitante '2'->'1'
+  P 1963-0293 [1963 2º Turno | Palestra Itália x Operário-PR]: data '1963-09-08'->'1963-09-07'; gols_mandante '1'->'0'
+  P 1963-0294 [1963 2º Turno | Guarani-PR x União Olímpico]: gols_mandante '4'->'1'
+  P 1963-0295 [1963 2º Turno | Caramuru x Ferroviário-PR]: gols_visitante '2'->'1'
+  P 1963-0296 [1963 2º Turno | Iraty x Rio Branco-PR]: gols_visitante '0'->'2'
+  P 1963-0297 [1963 2º Turno | Primavera-PR x Iraty]: data '1963-09-14'->'1963-09-08'; gols_mandante '3'->'1'
+  P 1963-0298 [1963 2º Turno | Água Verde x Ferroviário-PR]: data '1963-09-14'->'1963-09-08'; gols_mandante '3'->'4'; gols_visitante '1'->'0'
+  P 1963-0299 [1963 2º Turno | Guarani-PR x Coritiba]: gols_mandante '2'->'3'; gols_visitante '3'->'2'
+  P 1963-0300 [1963 2º Turno | Operário-PR x Rio Branco-PR]: gols_visitante '2'->'1'
+  P 1963-0301 [1963 2º Turno | Seleto x Caramuru]: gols_visitante '1'->'3'
+  P 1963-0302 [1963 2º Turno | Palestra Itália x Britânia]: data '1963-09-15'->'1963-09-14'; gols_mandante '1'->'3'; gols_visitante '1'->'2'
+  P 1963-0303 [1963 2º Turno | Athletico-PR x Bloco Morgenau]: data '1963-09-15'->'1963-09-14'; gols_mandante '4'->'2'
+  P 1963-0304 [1963 2º Turno | Britânia x Operário-PR]: data '1963-09-21'->'1963-09-15'; gols_mandante '5'->'1'; gols_visitante '3'->'1'
+  P 1963-0305 [1963 2º Turno | Água Verde x União Olímpico]: data '1963-09-21'->'1963-09-15'; gols_mandante '0'->'4'; gols_visitante '2'->'1'
+  P 1963-0306 [1963 2º Turno | Coritiba x Caramuru]: data '1963-09-22'->'1963-09-21'; gols_mandante '2'->'5'; gols_visitante '1'->'3'
+  P 1963-0307 [1963 2º Turno | Guarani-PR x Palestra Itália]: data '1963-09-22'->'1963-09-21'; gols_mandante '4'->'0'; gols_visitante '1'->'2'
+  P 1963-0308 [1963 2º Turno | Athletico-PR x Seleto]: gols_mandante '3'->'2'
+  P 1963-0309 [1963 2º Turno | Iraty x Ferroviário-PR]: gols_mandante '1'->'4'; gols_visitante '0'->'1'
+  P 1963-0310 [1963 2º Turno | Rio Branco-PR x Bloco Morgenau]: gols_mandante '4'->'3'; gols_visitante '0'->'1'
+  P 1963-0311 [1963 2º Turno | Bloco Morgenau x Seleto]: data '1963-09-28'->'1963-09-22'; gols_visitante '1'->'0'
+  P 1963-0312 [1963 2º Turno | Ferroviário-PR x Guarani-PR]: data '1963-09-28'->'1963-09-22'
+  P 1963-0313 [1963 2º Turno | Caramuru x Primavera-PR]: data '1963-09-29'->'1963-09-28'; gols_mandante '3'->'1'; gols_visitante '4'->'1'
+  P 1963-0314 [1963 2º Turno | Operário-PR x Coritiba]: data '1963-09-29'->'1963-09-28'; gols_mandante '1'->'4'; gols_visitante '4'->'0'
+  P 1963-0315 [1963 2º Turno | Athletico-PR x Iraty]: gols_mandante '2'->'3'; gols_visitante '0'->'4'
+  P 1963-0316 [1963 2º Turno | União Olímpico x Britânia]: gols_mandante '6'->'1'; gols_visitante '2'->'4'
+  P 1963-0317 [1963 2º Turno | Rio Branco-PR x Água Verde]: gols_mandante '3'->'2'; gols_visitante '2'->'0'
+  P 1963-0318 [1963 2º Turno | Operário-PR x Ferroviário-PR]: data '1963-10-12'->'1963-09-29'; gols_mandante '2'->'6'; gols_visitante '1'->'2'
+  P 1963-0319 [1963 2º Turno | Athletico-PR x Caramuru]: data '1963-10-12'->'1963-09-29'; gols_mandante '6'->'3'; gols_visitante '0'->'2'
+  P 1963-0320 [1963 2º Turno | Bloco Morgenau x Primavera-PR]: data '1963-10-13'->'1963-10-12'; gols_mandante '0'->'2'; gols_visitante '0'->'1'
+  P 1963-0321 [1963 2º Turno | Água Verde x Coritiba]: data '1963-10-13'->'1963-10-12'; gols_mandante '3'->'6'; gols_visitante '2'->'0'
+  P 1963-0322 [1963 2º Turno | Seleto x Iraty]: gols_mandante '2'->'0'; gols_visitante '1'->'0'
+  P 1963-0323 [1963 2º Turno | Guarani-PR x Rio Branco-PR]: gols_mandante '2'->'3'; gols_visitante '3'->'2'
+  P 1963-0324 [1963 2º Turno | União Olímpico x Palestra Itália]: gols_mandante '1'->'2'
+  P 1963-0325 [1963 2º Turno | Primavera-PR x Coritiba]: data '1963-10-19'->'1963-10-13'; gols_mandante '1'->'2'; gols_visitante '0'->'3'
+  P 1963-0326 [1963 2º Turno | Ferroviário-PR x Seleto]: data '1963-10-19'->'1963-10-13'; gols_mandante '2'->'1'; gols_visitante '0'->'1'
+  P 1963-0327 [1963 2º Turno | Palestra Itália x Iraty]: data '1963-10-20'->'1963-10-19'; gols_mandante '2'->'1'; gols_visitante '1'->'0'
+  P 1963-0328 [1963 2º Turno | Caramuru x Britânia]: data '1963-10-20'->'1963-10-19'; gols_visitante '1'->'0'
+  P 1963-0330 [1963 2º Turno | Rio Branco-PR x Athletico-PR]: gols_mandante '3'->'2'; gols_visitante '2'->'1'
+  P 1963-0331 [1963 2º Turno | União Olímpico x Bloco Morgenau]: gols_mandante '3'->'2'; gols_visitante '0'->'1'
+  P 1963-0332 [1963 2º Turno | Ferroviário-PR x Primavera-PR]: data '1963-10-26'->'1963-10-20'; gols_mandante '4'->'3'; gols_visitante '1'->'2'
+  P 1963-0333 [1963 2º Turno | Bloco Morgenau x Britânia]: data '1963-10-27'->'1963-10-20'; gols_mandante '1'->'3'; gols_visitante '3'->'0'
+  P 1963-0334 [1963 2º Turno | Rio Branco-PR x Seleto]: data '1963-10-27'->'1963-10-26'; gols_mandante '3'->'4'; gols_visitante '2'->'1'
+  P 1963-0335 [1963 2º Turno | Athletico-PR x Coritiba]: gols_visitante '1'->'3'
+  P 1963-0336 [1963 2º Turno | Caramuru x Palestra Itália]: gols_mandante '0'->'3'
+  P 1963-0337 [1963 2º Turno | União Olímpico x Iraty]: data '1963-10-30'->'1963-10-27'; gols_mandante '0'->'1'
+  P 1963-0338 [1963 2º Turno | Operário-PR x Guarani-PR]: data '1963-10-30'->'1963-10-27'; gols_mandante '4'->'0'; gols_visitante '0'->'2'
+  P 1963-0339 [1963 2º Turno | Coritiba x Britânia]: data '1963-11-01'->'1963-10-30'; gols_mandante '3'->'0'
+  P 1963-0340 [1963 2º Turno | Primavera-PR x Água Verde]: data '1963-11-02'->'1963-10-30'; gols_mandante '2'->'4'; gols_visitante '2'->'0'
+  P 1963-0341 [1963 2º Turno | Ferroviário-PR x União Olímpico]: data '1963-11-02'->'1963-11-01'; gols_mandante '1'->'3'; gols_visitante '0'->'1'
+  P 1963-0342 [1963 2º Turno | Seleto x Guarani-PR]: data '1963-11-03'->'1963-11-02'; gols_visitante '1'->'2'
+  P 1963-0343 [1963 2º Turno | Palestra Itália x Rio Branco-PR]: data '1963-11-03'->'1963-11-02'; gols_mandante '0'->'1'
+  P 1963-0344 [1963 2º Turno | Caramuru x Bloco Morgenau]: gols_mandante '5'->'2'; gols_visitante '4'->'1'
+  P 1963-0345 [1963 2º Turno | Operário-PR x Athletico-PR]: gols_mandante '1'->'0'; gols_visitante '1'->'0'
+  P 1963-0346 [1963 2º Turno | Britânia x Primavera-PR]: data '1963-11-09'->'1963-11-03'; gols_mandante '2'->'5'; gols_visitante '5'->'4'
+  P 1963-0347 [1963 2º Turno | Guarani-PR x Iraty]: data '1963-11-10'->'1963-11-03'; gols_mandante '3'->'1'
+  P 1963-0348 [1963 2º Turno | Seleto x Palestra Itália]: data '1963-11-10'->'1963-11-09'; gols_mandante '4'->'2'; gols_visitante '3'->'5'
+  P 1963-0349 [1963 2º Turno | Água Verde x Caramuru]: gols_mandante '7'->'3'; gols_visitante '0'->'1'
+  P 1963-0350 [1963 2º Turno | Rio Branco-PR x Ferroviário-PR]: gols_mandante '1'->'4'; gols_visitante '0'->'3'
+  P 1963-0351 [1963 2º Turno | Bloco Morgenau x Operário-PR]: gols_mandante '1'->'7'; gols_visitante '3'->'0'
+  P 1963-0352 [1963 2º Turno | União Olímpico x Athletico-PR]: gols_visitante '2'->'0'
+  P 1963-0353 [1963 2º Turno | União Olímpico x Seleto]: data '1963-11-16'->'1963-11-10'; gols_visitante '1'->'3'
+  P 1963-0354 [1963 2º Turno | Palestra Itália x Primavera-PR]: data '1963-11-16'->'1963-11-10'
+  P 1963-0355 [1963 2º Turno | Caramuru x Guarani-PR]: data '1963-11-17'->'1963-11-16'
+  P 1963-0356 [1963 2º Turno | Athletico-PR x Britânia]: data '1963-11-17'->'1963-11-16'; gols_mandante '2'->'1'
+  P 1963-0357 [1963 2º Turno | Operário-PR x Iraty]: gols_mandante '4'->'1'; gols_visitante '0'->'1'
+  P 1963-0358 [1963 2º Turno | Bloco Morgenau x Água Verde]: gols_mandante '0'->'2'
+  P 1963-0359 [1963 2º Turno | Ferroviário-PR x Coritiba]: data '1963-11-19'->'1963-11-17'; gols_visitante '2'->'0'
+  P 1963-0360 [1963 2º Turno | Britânia x Ferroviário-PR]: data '1963-11-23'->'1963-11-17'; gols_mandante '1'->'0'; gols_visitante '4'->'2'
+  P 1963-0361 [1963 2º Turno | Rio Branco-PR x União Olímpico]: data '1963-11-23'->'1963-11-19'; gols_mandante '2'->'4'
+  P 1963-0362 [1963 2º Turno | Água Verde x Athletico-PR]: data '1963-11-24'->'1963-11-23'; gols_mandante '3'->'1'; gols_visitante '2'->'4'
+  P 1963-0363 [1963 2º Turno | Seleto x Operário-PR]: data '1963-11-24'->'1963-11-23'; gols_mandante '3'->'2'; gols_visitante '0'->'2'
+  P 1963-0364 [1963 2º Turno | Coritiba x Palestra Itália]: gols_mandante '2'->'3'; gols_visitante '1'->'2'
+  P 1963-0365 [1963 2º Turno | Iraty x Caramuru]: gols_visitante '1'->'0'
+  P 1963-0366 [1963 2º Turno | Guarani-PR x Primavera-PR]: gols_visitante '2'->'1'
+  P 1963-0367 [1963 2º Turno | Ferroviário-PR x Athletico-PR]: data '1963-11-30'->'1963-11-24'
+  P 1963-0368 [1963 2º Turno | Coritiba x Seleto]: data '1963-11-30'->'1963-11-24'; gols_visitante '0'->'2'
+  P 1963-0369 [1963 2º Turno | Palestra Itália x Bloco Morgenau]: data '1963-12-01'->'1963-11-30'; gols_mandante '2'->'3'; gols_visitante '2'->'1'
+  P 1963-0370 [1963 2º Turno | Primavera-PR x Rio Branco-PR]: data '1963-12-01'->'1963-11-30'; gols_visitante '2'->'0'
+  P 1963-0371 [1963 2º Turno | Guarani-PR x Água Verde]: gols_mandante '1'->'2'; gols_visitante '7'->'2'
+  P 1963-0372 [1963 2º Turno | Iraty x Britânia]: gols_mandante '3'->'2'; gols_visitante '0'->'2'
+  P 1963-0373 [1963 2º Turno | Rio Branco-PR x Caramuru]: data '1963-12-07'->'1963-12-01'; gols_mandante '7'->'1'; gols_visitante '0'->'7'
+  P 1963-0374 [1963 2º Turno | Bloco Morgenau x Ferroviário-PR]: data '1963-12-07'->'1963-12-01'; gols_mandante '1'->'3'; gols_visitante '8'->'0'
+  P 1963-0375 [1963 2º Turno | Seleto x Primavera-PR]: data '1963-12-08'->'1963-12-07'; gols_mandante '2'->'7'; gols_visitante '2'->'0'
+  P 1963-0376 [1963 2º Turno | Britânia x Guarani-PR]: data '1963-12-08'->'1963-12-07'; gols_mandante '4'->'1'; gols_visitante '3'->'8'
+  P 1963-0377 [1963 2º Turno | Operário-PR x União Olímpico]: gols_mandante '1'->'2'
+  P 1963-0378 [1963 2º Turno | Água Verde x Palestra Itália]: gols_mandante '2'->'4'; gols_visitante '0'->'3'
+  P 1963-0379 [1963 2º Turno | Palestra Itália x Ferroviário-PR]: data '1963-12-12'->'1963-12-08'; gols_mandante '2'->'1'; gols_visitante '6'->'2'
+  P 1963-0380 [1963 2º Turno | Britânia x Rio Branco-PR]: data '1963-12-14'->'1963-12-08'; gols_mandante '1'->'2'
+  P 1963-0381 [1963 2º Turno | Coritiba x União Olímpico]: data '1963-12-15'->'1963-12-12'; gols_mandante '3'->'2'; gols_visitante '0'->'6'
+  P 1963-0382 [1963 2º Turno | Primavera-PR x Operário-PR]: data '1963-12-15'->'1963-12-14'; gols_mandante '2'->'1'; gols_visitante '1'->'0'
+  P 1963-0383 [1963 2º Turno | Seleto x Água Verde]: gols_mandante '2'->'3'; gols_visitante '2'->'0'
+  P 1963-0384 [1963 2º Turno | Água Verde x Ferroviário-PR]: fase '2º Turno - Final'->'2º Turno'; grupo ''->'Zona Sul'; data '1964-01-19'->'1963-12-15'; gols_mandante '3'->'2'; gols_visitante '3'->'1'
+  P 1963-0385 [1963 2º Turno | Ferroviário-PR x Água Verde]: fase '2º Turno - Final'->'2º Turno'; grupo ''->'Zona Sul'; data '1964-01-26'->'1963-12-15'; gols_mandante '1'->'2'; gols_visitante '0'->'2'
+  P 1963-0386 [1963 2º Turno - Final | Iraty x Ferroviário-PR]: fase 'Primeira fase - Final'->'2º Turno - Final'; data '1964-02-02'->'1964-01-19'; gols_mandante '0'->'3'
+  P 1963-0387 [1963 2º Turno - Final | Ferroviário-PR x Iraty]: fase 'Primeira fase - Final'->'2º Turno - Final'; data '1964-02-06'->'1964-01-26'; gols_mandante '3'->'1'; gols_visitante '1'->'0'
+  P 1963-0388 [1963 Primeira fase - Final | Grêmio Maringá x Ferroviário-PR]: fase 'Fase final'->'Primeira fase - Final'; data '1964-02-23'->'1964-02-02'; gols_mandante '3'->'0'; gols_visitante '2'->'3'
+  P 1963-0389 [1963 Primeira fase - Final | Cambará x Grêmio Maringá]: fase 'Fase final'->'Primeira fase - Final'; data '1964-03-01'->'1964-02-06'; gols_mandante '2'->'3'; gols_visitante '3'->'1'
+  P 1963-0390 [1963 Fase final | Cambará x Ferroviário-PR]: data '1964-03-08'->'1964-02-23'; gols_mandante '2'->'3'; gols_visitante '3'->'2'
+  P 1963-0391 [1963 Fase final | Grêmio Maringá x Cambará]: data '1964-03-15'->'1964-03-01'; gols_mandante '3'->'2'; gols_visitante '1'->'3'
+  P 1963-0392 [1963 Fase final | Ferroviário-PR x Cambará]: data '1964-03-22'->'1964-03-08'; gols_mandante '4'->'2'; gols_visitante '2'->'3'
+  P 1963-0393 [1963 Fase final | Ferroviário-PR x Grêmio Maringá]: data '1964-03-29'->'1964-03-15'; gols_mandante '2'->'3'; gols_visitante '2'->'1'
+  P 1979-0054 [1979 Primeira fase | Athletico-PR x Umuarama]: gols_mandante '1'->''; gols_visitante '0'->''
+  P 2000-0038 [2000 Primeira fase | Londrina x Coritiba]: gols_mandante '0'->''; gols_visitante '1'->''
+  P 2022-0002 [2022 Primeira fase | FC Cascavel x Rio Branco-PR]: gols_mandante '3'->''; gols_visitante '0'->''; resultado_especial ''->'awd'
+  NOME 1963: 'Andiraense' -> 'Guarani (Bandeirantes)' (1 lados)
+  NOME 1963: 'Andiraense' -> 'Ribeirão Claro' (1 lados)
+  NOME 1963: 'Andiraense' -> 'Sertaneja' (1 lados)
+  NOME 1963: 'Andiraense' -> 'Uraí' (1 lados)
+  NOME 1963: 'Athletico-PR' -> 'Bloco Morgenau' (1 lados)
+  NOME 1926: 'Athletico-PR' -> 'Britânia' (2 lados)
+  NOME 1963: 'Athletico-PR' -> 'Britânia' (1 lados)
+  NOME 1926: 'Athletico-PR' -> 'Campo Alegre' (2 lados)
+  NOME 1963: 'Athletico-PR' -> 'Caramuru' (2 lados)
+  NOME 1963: 'Athletico-PR' -> 'Coritiba' (1 lados)
+  NOME 1963: 'Athletico-PR' -> 'Ferroviário-PR' (2 lados)
+  NOME 1963: 'Athletico-PR' -> 'Guarani-PR' (1 lados)
+  NOME 1935: 'Athletico-PR' -> 'Nacional de Curitiba' (1 lados)
+  NOME 1963: 'Athletico-PR' -> 'Palestra Itália' (1 lados)
+  NOME 1963: 'Athletico-PR' -> 'Rio Branco-PR' (2 lados)
+  NOME 1963: 'Athletico-PR' -> 'Seleto' (1 lados)
+  NOME 1963: 'Athletico-PR' -> 'União Olímpico' (1 lados)
+  NOME 1926: 'Athletico-PR' -> 'Água Verde' (1 lados)
+  NOME 1935: 'Athletico-PR' -> 'Água Verde' (1 lados)
+  NOME 1963: 'Bloco Morgenau' -> 'Athletico-PR' (2 lados)
+  NOME 1963: 'Bloco Morgenau' -> 'Caramuru' (1 lados)
+  NOME 1963: 'Bloco Morgenau' -> 'Guarani-PR' (1 lados)
+  NOME 1963: 'Bloco Morgenau' -> 'Iraty' (2 lados)
+  NOME 1963: 'Bloco Morgenau' -> 'Operário-PR' (2 lados)
+  NOME 1963: 'Bloco Morgenau' -> 'Rio Branco-PR' (1 lados)
+  NOME 1963: 'Bloco Morgenau' -> 'Seleto' (1 lados)
+  NOME 1963: 'Bloco Morgenau' -> 'União Olímpico' (1 lados)
+  NOME 1963: 'Bloco Morgenau' -> 'Água Verde' (2 lados)
+  NOME 1926: 'Britânia' -> 'Athletico-PR' (2 lados)
+  NOME 1963: 'Britânia' -> 'Bloco Morgenau' (3 lados)
+  NOME 1963: 'Britânia' -> 'Cambará' (1 lados)
+  NOME 1926: 'Britânia' -> 'Campo Alegre' (2 lados)
+  NOME 1963: 'Britânia' -> 'Caramuru' (1 lados)
+  NOME 1963: 'Britânia' -> 'Coritiba' (1 lados)
+  NOME 1963: 'Britânia' -> 'Iraty' (1 lados)
+  NOME 1963: 'Britânia' -> 'Operário-PR' (1 lados)
+  NOME 1926: 'Britânia' -> 'Palestra Itália' (3 lados)
+  NOME 1963: 'Britânia' -> 'Palestra Itália' (1 lados)
+  NOME 1963: 'Britânia' -> 'Primavera-PR' (1 lados)
+  NOME 1963: 'Britânia' -> 'Rio Branco-PR' (2 lados)
+  NOME 1963: 'Britânia' -> 'Seleto' (1 lados)
+  NOME 1926: 'Britânia' -> 'Água Verde' (2 lados)
+  NOME 1963: 'Britânia' -> 'Água Verde' (1 lados)
+  NOME 1963: 'Cambará' -> 'Ferroviário-PR' (2 lados)
+  NOME 1963: 'Cambará' -> 'Grêmio Maringá' (2 lados)
+  NOME 1963: 'Cambará' -> 'Jacarezinho' (2 lados)
+  NOME 1963: 'Cambará' -> 'Platinense' (1 lados)
+  NOME 1963: 'Cambará' -> 'Santa Mariana' (1 lados)
+  NOME 1963: 'Cambará' -> 'Uraí' (1 lados)
+  NOME 1926: 'Campo Alegre' -> 'Britânia' (2 lados)
+  NOME 1963: 'Caramuru' -> 'Bloco Morgenau' (1 lados)
+  NOME 1963: 'Caramuru' -> 'Coritiba' (1 lados)
+  NOME 1963: 'Caramuru' -> 'Ferroviário-PR' (1 lados)
+  NOME 1963: 'Caramuru' -> 'Iraty' (1 lados)
+  NOME 1963: 'Caramuru' -> 'Operário-PR' (2 lados)
+  NOME 1963: 'Caramuru' -> 'Palestra Itália' (2 lados)
+  NOME 1963: 'Caramuru' -> 'Rio Branco-PR' (1 lados)
+  NOME 1963: 'Caramuru' -> 'Seleto' (1 lados)
+  NOME 1963: 'Caramuru' -> 'União Olímpico' (1 lados)
+  NOME 1963: 'Caramuru' -> 'Água Verde' (2 lados)
+  NOME 1926: 'Coritiba' -> 'Britânia' (1 lados)
+  NOME 1963: 'Coritiba' -> 'Britânia' (3 lados)
+  NOME 1963: 'Coritiba' -> 'Caramuru' (1 lados)
+  NOME 1963: 'Coritiba' -> 'Guarani-PR' (2 lados)
+  NOME 1963: 'Coritiba' -> 'Iraty' (2 lados)
+  NOME 1935: 'Coritiba' -> 'Oceania' (1 lados)
+  NOME 1935: 'Coritiba' -> 'Olinda' (1 lados)
+  NOME 1926: 'Coritiba' -> 'Palestra Itália' (2 lados)
+  NOME 1963: 'Coritiba' -> 'Palestra Itália' (1 lados)
+  NOME 1926: 'Coritiba' -> 'Paraná SC' (2 lados)
+  NOME 1963: 'Coritiba' -> 'Rio Branco-PR' (1 lados)
+  NOME 1963: 'Coritiba' -> 'União Olímpico' (1 lados)
+  NOME 1926: 'Coritiba' -> 'Água Verde' (2 lados)
+  NOME 1963: 'Coritiba' -> 'Água Verde' (2 lados)
+  NOME 1935: 'Ferroviário-PR' -> 'Athletico-PR' (1 lados)
+  NOME 1963: 'Ferroviário-PR' -> 'Britânia' (2 lados)
+  NOME 1963: 'Ferroviário-PR' -> 'Cambará' (1 lados)
+  NOME 1963: 'Ferroviário-PR' -> 'Coritiba' (1 lados)
+  NOME 1963: 'Ferroviário-PR' -> 'Grêmio Maringá' (1 lados)
+  NOME 1963: 'Ferroviário-PR' -> 'Iraty' (1 lados)
+  NOME 1963: 'Ferroviário-PR' -> 'Operário-PR' (3 lados)
+  NOME 1963: 'Ferroviário-PR' -> 'Palestra Itália' (2 lados)
+  NOME 1963: 'Ferroviário-PR' -> 'Rio Branco-PR' (3 lados)
+  NOME 1963: 'Ferroviário-PR' -> 'Seleto' (1 lados)
+  NOME 1963: 'Ferroviário-PR' -> 'União Olímpico' (2 lados)
+  NOME 1963: 'Ferroviário-PR' -> 'Água Verde' (1 lados)
+  NOME 1963: 'Grêmio Maringá' -> 'Cambará' (2 lados)
+  NOME 1963: 'Grêmio Maringá' -> 'Iraty' (2 lados)
+  NOME 1963: 'Guarani (Bandeirantes)' -> 'Cambará' (2 lados)
+  NOME 1963: 'Guarani (Bandeirantes)' -> 'Platinense' (1 lados)
+  NOME 1963: 'Guarani (Bandeirantes)' -> 'Sertaneja' (2 lados)
+  NOME 1963: 'Guarani-PR' -> 'Bloco Morgenau' (1 lados)
+  NOME 1963: 'Guarani-PR' -> 'Coritiba' (3 lados)
+  NOME 1963: 'Guarani-PR' -> 'Ferroviário-PR' (1 lados)
+  NOME 1963: 'Guarani-PR' -> 'Operário-PR' (1 lados)
+  NOME 1963: 'Guarani-PR' -> 'Palestra Itália' (2 lados)
+  NOME 1963: 'Guarani-PR' -> 'Primavera-PR' (1 lados)
+  NOME 1963: 'Guarani-PR' -> 'Seleto' (1 lados)
+  NOME 1963: 'Guarani-PR' -> 'Água Verde' (3 lados)
+  NOME 1963: 'Iraty' -> 'Athletico-PR' (1 lados)
+  NOME 1963: 'Iraty' -> 'Britânia' (1 lados)
+  NOME 1963: 'Iraty' -> 'Coritiba' (2 lados)
+  NOME 1963: 'Iraty' -> 'Ferroviário-PR' (1 lados)
+  NOME 1963: 'Iraty' -> 'Guarani-PR' (3 lados)
+  NOME 1963: 'Iraty' -> 'Primavera-PR' (3 lados)
+  NOME 1963: 'Iraty' -> 'Seleto' (1 lados)
+  NOME 1963: 'Iraty' -> 'Água Verde' (2 lados)
+  NOME 1963: 'Jacarezinho' -> 'Andiraense' (1 lados)
+  NOME 1963: 'Jacarezinho' -> 'Cambará' (1 lados)
+  NOME 1963: 'Jacarezinho' -> 'Guarani (Bandeirantes)' (1 lados)
+  NOME 1963: 'Jacarezinho' -> 'Ribeirão Claro' (1 lados)
+  NOME 1963: 'Jacarezinho' -> 'Sertaneja' (1 lados)
+  NOME 1935: 'Junak' -> 'Ferroviário-PR' (1 lados)
+  NOME 1996: 'Maringá' -> 'Maringá FC 1995' (24 lados)
+  NOME 1935: 'Matarazzo' -> 'Britânia' (1 lados)
+  NOME 1935: 'Oceania' -> 'Nacional de Curitiba' (1 lados)
+  NOME 1935: 'Olinda' -> 'Matarazzo' (1 lados)
+  NOME 1935: 'Olinda' -> 'Operário-PR' (1 lados)
+  NOME 1935: 'Olinda' -> 'Água Verde' (1 lados)
+  NOME 1963: 'Operário-PR' -> 'Athletico-PR' (2 lados)
+  NOME 1963: 'Operário-PR' -> 'Britânia' (1 lados)
+  NOME 1963: 'Operário-PR' -> 'Caramuru' (3 lados)
+  NOME 1963: 'Operário-PR' -> 'Ferroviário-PR' (1 lados)
+  NOME 1963: 'Operário-PR' -> 'Iraty' (1 lados)
+  NOME 1963: 'Operário-PR' -> 'Palestra Itália' (1 lados)
+  NOME 1963: 'Operário-PR' -> 'Rio Branco-PR' (1 lados)
+  NOME 1963: 'Operário-PR' -> 'Seleto' (1 lados)
+  NOME 1963: 'Operário-PR' -> 'União Olímpico' (2 lados)
+  NOME 1935: 'Operário-PR' -> 'União-PR' (1 lados)
+  NOME 1963: 'Operário-PR' -> 'Água Verde' (1 lados)
+  NOME 1926: 'Palestra Itália' -> 'Athletico-PR' (2 lados)
+  NOME 1963: 'Palestra Itália' -> 'Athletico-PR' (1 lados)
+  NOME 1926: 'Palestra Itália' -> 'Britânia' (1 lados)
+  NOME 1926: 'Palestra Itália' -> 'Coritiba' (2 lados)
+  NOME 1963: 'Palestra Itália' -> 'Ferroviário-PR' (2 lados)
+  NOME 1963: 'Palestra Itália' -> 'Guarani-PR' (1 lados)
+  NOME 1963: 'Palestra Itália' -> 'Iraty' (1 lados)
+  NOME 1963: 'Palestra Itália' -> 'Operário-PR' (2 lados)
+  NOME 1963: 'Palestra Itália' -> 'Primavera-PR' (4 lados)
+  NOME 1963: 'Palestra Itália' -> 'Seleto' (1 lados)
+  NOME 1963: 'Palestra Itália' -> 'União Olímpico' (2 lados)
+  NOME 1926: 'Paraná SC' -> 'Campo Alegre' (1 lados)
+  NOME 1926: 'Paraná SC' -> 'Água Verde' (1 lados)
+  NOME 1963: 'Platinense' -> 'Ribeirão Claro' (1 lados)
+  NOME 1963: 'Platinense' -> 'Santa Mariana' (3 lados)
+  NOME 1963: 'Platinense' -> 'Uraí' (1 lados)
+  NOME 1963: 'Primavera-PR' -> 'Athletico-PR' (2 lados)
+  NOME 1963: 'Primavera-PR' -> 'Bloco Morgenau' (2 lados)
+  NOME 1963: 'Primavera-PR' -> 'Britânia' (1 lados)
+  NOME 1963: 'Primavera-PR' -> 'Cambará' (1 lados)
+  NOME 1963: 'Primavera-PR' -> 'Caramuru' (2 lados)
+  NOME 1963: 'Primavera-PR' -> 'Coritiba' (1 lados)
+  NOME 1963: 'Primavera-PR' -> 'Ferroviário-PR' (1 lados)
+  NOME 1963: 'Primavera-PR' -> 'Guarani-PR' (1 lados)
+  NOME 1963: 'Primavera-PR' -> 'Operário-PR' (1 lados)
+  NOME 1963: 'Primavera-PR' -> 'Palestra Itália' (1 lados)
+  NOME 1963: 'Primavera-PR' -> 'Seleto' (1 lados)
+  NOME 1963: 'Ribeirão Claro' -> 'Andiraense' (1 lados)
+  NOME 1963: 'Ribeirão Claro' -> 'Cambará' (1 lados)
+  NOME 1963: 'Ribeirão Claro' -> 'Jacarezinho' (1 lados)
+  NOME 1963: 'Ribeirão Claro' -> 'Platinense' (2 lados)
+  NOME 1963: 'Rio Branco-PR' -> 'Athletico-PR' (2 lados)
+  NOME 1963: 'Rio Branco-PR' -> 'Caramuru' (1 lados)
+  NOME 1963: 'Rio Branco-PR' -> 'Coritiba' (1 lados)
+  NOME 1963: 'Rio Branco-PR' -> 'Ferroviário-PR' (3 lados)
+  NOME 1963: 'Rio Branco-PR' -> 'Guarani-PR' (1 lados)
+  NOME 1963: 'Rio Branco-PR' -> 'Iraty' (1 lados)
+  NOME 1963: 'Rio Branco-PR' -> 'Palestra Itália' (1 lados)
+  NOME 1963: 'Rio Branco-PR' -> 'Seleto' (2 lados)
+  NOME 1963: 'Rio Branco-PR' -> 'União Olímpico' (2 lados)
+  NOME 1963: 'Santa Mariana' -> 'Andiraense' (1 lados)
+  NOME 1963: 'Santa Mariana' -> 'Cambará' (1 lados)
+  NOME 1963: 'Santa Mariana' -> 'Guarani (Bandeirantes)' (1 lados)
+  NOME 1963: 'Santa Mariana' -> 'Ribeirão Claro' (1 lados)
+  NOME 1963: 'Seleto' -> 'Bloco Morgenau' (1 lados)
+  NOME 1963: 'Seleto' -> 'Britânia' (1 lados)
+  NOME 1963: 'Seleto' -> 'Caramuru' (1 lados)
+  NOME 1963: 'Seleto' -> 'Coritiba' (1 lados)
+  NOME 1963: 'Seleto' -> 'Ferroviário-PR' (1 lados)
+  NOME 1963: 'Seleto' -> 'Guarani-PR' (1 lados)
+  NOME 1963: 'Seleto' -> 'Operário-PR' (1 lados)
+  NOME 1963: 'Seleto' -> 'Palestra Itália' (1 lados)
+  NOME 1963: 'Seleto' -> 'Primavera-PR' (3 lados)
+  NOME 1963: 'Seleto' -> 'Rio Branco-PR' (2 lados)
+  NOME 1963: 'Seleto' -> 'Santa Mariana' (1 lados)
+  NOME 1963: 'Sertaneja' -> 'Guarani (Bandeirantes)' (1 lados)
+  NOME 1963: 'Sertaneja' -> 'Jacarezinho' (1 lados)
+  NOME 1963: 'Sertaneja' -> 'Platinense' (1 lados)
+  NOME 1963: 'Sertaneja' -> 'Santa Mariana' (1 lados)
+  NOME 1963: 'Sertaneja' -> 'Uraí' (1 lados)
+  NOME 1980: 'Toledo' -> 'Toledo FC' (33 lados)
+  NOME 1996: 'Toledo' -> 'Toledo FC' (9 lados)
+  NOME 1963: 'União Olímpico' -> 'Athletico-PR' (1 lados)
+  NOME 1963: 'União Olímpico' -> 'Bloco Morgenau' (3 lados)
+  NOME 1963: 'União Olímpico' -> 'Britânia' (1 lados)
+  NOME 1963: 'União Olímpico' -> 'Coritiba' (1 lados)
+  NOME 1963: 'União Olímpico' -> 'Ferroviário-PR' (1 lados)
+  NOME 1963: 'União Olímpico' -> 'Guarani (Bandeirantes)' (1 lados)
+  NOME 1963: 'União Olímpico' -> 'Operário-PR' (1 lados)
+  NOME 1963: 'União Olímpico' -> 'Primavera-PR' (1 lados)
+  NOME 1963: 'União Olímpico' -> 'Rio Branco-PR' (1 lados)
+  NOME 1963: 'União Olímpico' -> 'Seleto' (1 lados)
+  NOME 1963: 'União Olímpico' -> 'Água Verde' (1 lados)
+  NOME 1935: 'União-PR' -> 'Athletico-PR' (1 lados)
+  NOME 1963: 'Uraí' -> 'Andiraense' (1 lados)
+  NOME 1963: 'Uraí' -> 'Jacarezinho' (1 lados)
+  NOME 1963: 'Uraí' -> 'Ribeirão Claro' (1 lados)
+  NOME 1963: 'Uraí' -> 'Sertaneja' (1 lados)
+  NOME 1926: 'Água Verde' -> 'Athletico-PR' (2 lados)
+  NOME 1963: 'Água Verde' -> 'Athletico-PR' (2 lados)
+  NOME 1963: 'Água Verde' -> 'Bloco Morgenau' (1 lados)
+  NOME 1963: 'Água Verde' -> 'Britânia' (3 lados)
+  NOME 1963: 'Água Verde' -> 'Caramuru' (1 lados)
+  NOME 1926: 'Água Verde' -> 'Coritiba' (2 lados)
+  NOME 1935: 'Água Verde' -> 'Ferroviário-PR' (1 lados)
+  NOME 1963: 'Água Verde' -> 'Guarani-PR' (2 lados)
+  NOME 1963: 'Água Verde' -> 'Iraty' (2 lados)
+  NOME 1935: 'Água Verde' -> 'Junak' (1 lados)
+  NOME 1926: 'Água Verde' -> 'Palestra Itália' (2 lados)
+  NOME 1963: 'Água Verde' -> 'Palestra Itália' (1 lados)
+  NOME 1963: 'Água Verde' -> 'Primavera-PR' (1 lados)
+  NOME 1963: 'Água Verde' -> 'Seleto' (1 lados)
+  NOME 1963: 'Água Verde' -> 'União Olímpico' (1 lados)
+  (campos menores mudados: {'observacao': 16, 'gols_texto': 1})
+  ID NOVO 1926-0026: 1926 1926-12-19 Palestra Itália 4-1 Britânia 
+  ID NOVO 1926-0027: 1926 1926-12-26 Britânia 4-3 Coritiba 
+  ID NOVO 1926-0028: 1926 1927-01-02 Coritiba 9-0 Água Verde 
+  ID NOVO 1926-0029: 1926 1927-01-09 Athletico-PR 4-0 Britânia 
+  ID NOVO 1926-0030: 1926 1927-01-16 Palestra Itália 4-1 Coritiba 
+  ID NOVO 1926-0031: 1926 1927-01-23 Athletico-PR - Água Verde awd
+  ID NOVO 1935-0034: 1935 1936-03-01 Coritiba 3-0 Olinda 
+  ID NOVO 1935-0035: 1935 1936-03-08 Coritiba 2-0 Olinda 
+  ID NOVO 1963-0394: 1963 1964-03-22 Ferroviário-PR 4-2 Cambará 
+  ID NOVO 1963-0395: 1963 1964-03-29 Ferroviário-PR 2-2 Grêmio Maringá 
+  (saíram 2 casos clube-dia)
+  datas vazias 63 -> 65
+  [clubes.csv] 144 -> 144; saíram 4, entraram 4
+      - ('Maringá', 'PR', 'Maringá', 'BRA', 'fn:Maringá FC:1996|ogol:Maringá:2014-2026|rsssf:MARINGÁ:2024-2025|rsssf:MARINGÁ FC:2024|rsssf:Maringá:2014-2026|rsssf:Maringá F. C:2023')
+      - ('Maringá FC 1995', 'PR', 'Maringá', 'BRA', 'rsssf:Maringá:1997-1998')
+      - ('Toledo', 'PR', 'Toledo', 'BRA', 'fn:Toledo EC:1996|fn:Toledo FC:1980|ogol:Toledo:2006-2021|rsssf:TCW:2006|rsssf:Toledo:2012-2021|rsssf:Toledo CW:2008-2016|rsssf:Toledo Colônia:2014')
+      - ('Toledo FC', 'PR', 'Toledo', 'BRA', 'rsssf:TOLEDO:1992-1993|rsssf:Toledo:1979-1997|rsssf:Toledo F. C:1981')
+      + ('Maringá', 'PR', 'Maringá', 'BRA', 'ogol:Maringá:2014-2026|rsssf:MARINGÁ:2024-2025|rsssf:MARINGÁ FC:2024|rsssf:Maringá:2014-2026|rsssf:Maringá F. C:2023')
+      + ('Maringá FC 1995', 'PR', 'Maringá', 'BRA', 'fn:Maringá FC:1996|rsssf:Maringá:1997-1998')
+      + ('Toledo', 'PR', 'Toledo', 'BRA', 'ogol:Toledo:2006-2021|rsssf:TCW:2006|rsssf:Toledo:2012-2021|rsssf:Toledo CW:2008-2016|rsssf:Toledo Colônia:2014')
+      + ('Toledo FC', 'PR', 'Toledo', 'BRA', 'fn:Toledo EC:1996|fn:Toledo FC:1980|rsssf:TOLEDO:1992-1993|rsssf:Toledo:1979-1997|rsssf:Toledo F. C:1981')
+
+######## bra-rs-1 (f0a64d701 x 6121ddd97)
+  (edições com observação mudada: 2)
+  CF 1972: Gaúcho: posicao 6->4; Esportivo-RS: posicao 7->5; Caxias: posicao 4->6; Novo Hamburgo: posicao 5->7; Tamoio: posicao 17->15; Inter de Santa Maria: posicao 15->16; São Paulo-RS: posicao 16->17; Ypiranga-RS: posicao 20->18; Sá Viana: posicao 18->19; Nacional (São Leopoldo): posicao 19->20
+  CF 1976: Internacional (São Borja): posicao 7->6; Juventude: posicao 10->7; Bagé: posicao 12->10; Guarany de Bagé: posicao 15->11; Atlético-RS: posicao 6->12; Ypiranga-RS: posicao 11->13; Gaúcho: posicao 13->14; Santa Cruz-RS: posicao 14->15; São Luiz: posicao 17->16; Cruzeiro-RS: posicao 16->17
+  CF 1977: Pelotas: posicao 9->7; Brasil de Pelotas: posicao 10->9; Cruzeiro-RS: posicao 7->10
+  CF 1978: Esportivo-RS: posicao 4->3; Novo Hamburgo: posicao 6->4; Caxias: posicao 3->5; Juventude: posicao 5->6; Pelotas: posicao 8->7; Cruzeiro-RS: posicao 12->8; SE São Borja: posicao 14->9; Estrela-RS: posicao 7->10; Gaúcho: posicao 13->11; Bagé: posicao 19->12; Inter de Santa Maria: posicao 9->13; 14 de Julho-PF: posicao 10->14; Santa Cruz-RS: posicao 17->16; São Paulo-RS: posicao 18->17; AE Santo Ângelo: posicao 20->18; Brasil de Pelotas: posicao 16->19; Farroupilha: posicao 11->20
+  PÓDIO 1978: [('1', 'Internacional'), ('2', 'Grêmio'), ('3', 'Caxias')] -> [('1', 'Internacional'), ('2', 'Grêmio'), ('3', 'Esportivo-RS')]
+  CF 1986: Caxias: posicao 7->5; Santa Cruz-RS: posicao 9->6; Inter de Santa Maria: posicao 11->7; Brasil de Pelotas: posicao 5->8; SE São Borja: posicao 8->9; Esportivo-RS: posicao 13->10; São Paulo-RS: posicao 6->11; Pelotas: posicao 10->12; Aimoré: posicao 12->13
+  CF 1987: Caxias: posicao 5->4; Juventude: posicao 4->5; Santa Cruz-RS: posicao 9->8; São Paulo-RS: posicao 10->9; Passo Fundo: posicao 8->10; Pelotas: posicao 12->11; Lajeadense: posicao 13->12; Novo Hamburgo: posicao 11->13
+  CF 1989: Esportivo-RS: pontos 30->31, ajuste_pontos 0->1; Aimoré: pontos 28->30, ajuste_pontos 0->2; Inter de Santa Maria: pontos 20->15, ajuste_pontos 0->-5; Passo Fundo: pontos 23->24, ajuste_pontos -1->0
+  CF 1991: Guarani V. Aires: posicao 8->5; Glória: posicao 5->7; São Luiz: posicao 7->8
+  CF 1993: Glória: posicao 12->11; GA Guarany: posicao 13->12; Esportivo-RS: posicao 11->13
+  CF 1995: Caxias: posicao 14->10; Guarani V. Aires: posicao 10->11; Grêmio Santanense: posicao 13->12; Veranópolis: posicao 11->13; Pelotas: posicao 12->14
+  CF 1996: Caxias: posicao 8->5; Passo Fundo: posicao 5->6; Inter de Santa Maria: posicao 6->7; Internacional: posicao 14->8; Ypiranga-RS: posicao 11->9; Palmeirense: posicao 7->10; Santa Cruz-RS: posicao 9->11; Aimoré: posicao 10->12; Glória: posicao 15->13; São Luiz: posicao 18->14; GA Guarany: posicao 12->15; Brasil de Farroupilha: posicao 22->16; Taquariense: posicao 13->17; Grêmio Santanense: posicao 19->18; Veranópolis: posicao 27->19, pontos 13->14, ajuste_pontos -1->0; Pelotas: posicao 26->20; Esportivo-RS: posicao 25->21; Atlético-RS: posicao 20->22; São Paulo-RS: posicao 16->23; 14 de Julho: posicao 17->24; Guarani V. Aires: posicao 21->25; Pratense: posicao 23->26; Rio Grande: posicao 24->27
+  CF 1997: Taquariense: posicao 8->7; 15 de Novembro: posicao 11->8; Inter de Santa Maria: posicao 7->9; São Paulo-RS: posicao 9->11; São José-RS: posicao 19->16; GA Guarany: posicao 21->19; Palmeirense: posicao 22->21; Brasil de Farroupilha: posicao 16->22
+  CF 1998: Inter de Santa Maria: posicao 14->11; Grêmio Santanense: posicao 15->12; Lajeadense: posicao 11->13; Ypiranga-RS: posicao 12->14; Santo Ângelo: posicao 13->15; 15 de Novembro: posicao 18->17; Novo Hamburgo: posicao 17->18; Pelotas: posicao 21->20; Caxias: posicao 22->21; Guarani V. Aires: posicao 23->22; São Paulo-RS: posicao 20->23
+  CF 1999: Caxias: posicao 6->5; Avenida: posicao 5->6; Inter de Santa Maria: posicao 11->9; Santo Ângelo: posicao 9->10; São Luiz: posicao 12->11; Guarani V. Aires: posicao 10->12
+  CF 2000: 15 de Novembro: posicao 5->3; Esportivo-RS: posicao 7->4; Passo Fundo: posicao 6->5; Internacional: posicao 3->6; Santa Cruz-RS: posicao 8->7; Juventude: posicao 4->8
+  PÓDIO 2000: [('1', 'Caxias'), ('2', 'Grêmio'), ('3', 'Internacional')] -> [('1', 'Caxias'), ('2', 'Grêmio'), ('3', '15 de Novembro')]
+  CF 2001: Pelotas: posicao 5->3; São José-RS: posicao 6->4; Santa Cruz-RS: posicao 8->5; Esportivo-RS: posicao 7->6; Internacional: posicao 4->7; Caxias: posicao 3->8
+  PÓDIO 2001: [('1', 'Grêmio'), ('2', 'Juventude'), ('3', 'Caxias')] -> [('1', 'Grêmio'), ('2', 'Juventude'), ('3', 'Pelotas')]
+  CF 2002: São Gabriel: posicao 6->3; Esportivo-RS: posicao 8->4; Guarani V. Aires: posicao 7->5; Juventude: posicao 3->6; Grêmio: posicao 4->7; Pelotas: posicao 5->8; São Luiz: posicao 13->11; São José-RS: posicao 11->12; Passo Fundo: posicao 12->13; Santa Cruz-RS: posicao 16->14; Veranópolis: posicao 14->15; Palmeirense: posicao 15->16
+  PÓDIO 2002: [('1', 'Internacional'), ('2', '15 de Novembro'), ('3', 'Juventude')] -> [('1', 'Internacional'), ('2', '15 de Novembro'), ('3', 'São Gabriel')]
+  CF 2003: São Gabriel: gols_contra 39->38; Esportivo-RS: gols_pro 37->36; Caxias: posicao 17->12; Pelotas: posicao 12->13; Passo Fundo: posicao 13->14; Veranópolis: posicao 14->15; Palmeirense: posicao 15->16, gols_pro 25->24, gols_contra 52->51; São Luiz: posicao 16->17
+  CF 2005: Caxias: posicao 5->4; Grêmio: posicao 4->5; Brasil de Pelotas: posicao 7->6; Juventude: posicao 6->7
+  CF 2006: São José-RS: posicao 6->5; Novo Hamburgo: posicao 7->6; Veranópolis: posicao 5->7
+  (classificação: 32 linhas com observação mudada, 14 com fonte mudada)
+  partidas 12887 -> 12887
+  P 1979-0081 [1979 1º Turno | Brasil de Pelotas x Bagé]: data '1979-04-01'->'1979-04-04'
+  P 1979-0082 [1979 1º Turno | Caxias x Esportivo-RS]: data '1979-04-01'->'1979-04-04'
+  P 1979-0083 [1979 1º Turno | Estrela-RS x Gaúcho]: data '1979-04-01'->'1979-04-04'
+  P 1979-0084 [1979 1º Turno | SE São Borja x São Paulo-RS]: data '1979-04-01'->'1979-04-05'
+  P 1979-0085 [1979 1º Turno | Avenida x Guarany de Bagé]: data '1979-04-01'->'1979-04-05'
+  P 1979-0086 [1979 1º Turno | Cachoeira x Riograndense]: data '1979-04-01'->'1979-04-05'
+  P 1979-0087 [1979 1º Turno | Novo Hamburgo x 14 de Julho-PF]: data '1979-04-01'->'1979-04-05'
+  P 1979-0088 [1979 1º Turno | Inter de Santa Maria x Juventude]: data '1979-04-01'->'1979-04-05'
+  P 1979-0089 [1979 1º Turno | Grêmio x Farroupilha]: data '1979-04-01'->'1979-04-05'
+  P 1995-0095 [1995 Primeira fase | Ypiranga-RS x Internacional]: data '1995-04-12'->'1995-04-13'; gols_mandante '1'->'2'; gols_visitante '0'->'2'
+  P 1995-0096 [1995 Primeira fase | Santa Cruz-RS x Pelotas]: rodada '11'->''; data '1995-04-13'->'1995-04-14'; gols_mandante '2'->'1'; gols_visitante '2'->'0'
+  P 1995-0097 [1995 Primeira fase | 15 de Novembro x Aimoré]: rodada ''->'11'; data '1995-04-14'->'1995-04-15'
+  P 1995-0295 [1995 Fase final | Ypiranga-RS x Internacional]: rodada '5'->'1'; data '1995-04-15'->'1995-07-01'; gols_mandante '1'->'0'; gols_visitante '0'->'2'
+  P 1995-0296 [1995 Fase final | Esportivo-RS x Internacional]: gols_mandante '0'->'2'; gols_visitante '2'->'1'
+  P 1995-0297 [1995 Fase final | Ypiranga-RS x Juventude]: gols_mandante '2'->'6'
+  P 1995-0298 [1995 Fase final | Grêmio x Atlético-RS]: gols_mandante '6'->'2'; gols_visitante '1'->'0'
+  P 1995-0299 [1995 Fase final | Brasil de Farroupilha x São Luiz]: data '1995-07-01'->'1995-07-05'; gols_mandante '2'->'3'; gols_visitante '0'->'1'
+  P 1995-0300 [1995 Fase final | Internacional x Ypiranga-RS]: gols_visitante '1'->'0'
+  P 1995-0301 [1995 Fase final | Juventude x Esportivo-RS]: gols_mandante '3'->'1'; gols_visitante '0'->'2'
+  P 1995-0302 [1995 Fase final | São Luiz x Grêmio]: gols_mandante '1'->'0'; gols_visitante '2'->'0'
+  P 1995-0303 [1995 Fase final | Atlético-RS x Brasil de Farroupilha]: rodada '1'->'3'; data '1995-07-05'->'1995-07-08'
+  P 1995-0304 [1995 Fase final | Brasil de Farroupilha x Grêmio]: data '1995-07-08'->'1995-07-09'; gols_visitante '0'->'2'
+  P 1995-0305 [1995 Fase final | Internacional x Juventude]: gols_visitante '2'->'0'
+  P 1995-0306 [1995 Fase final | Esportivo-RS x Ypiranga-RS]: gols_mandante '0'->'2'
+  P 1995-0307 [1995 Fase final | São Luiz x Atlético-RS]: data '1995-07-09'->'1995-07-12'; gols_mandante '2'->'0'
+  P 1995-0308 [1995 Fase final | Juventude x Internacional]: gols_mandante '0'->'1'
+  P 1995-0310 [1995 Fase final | Grêmio x Brasil de Farroupilha]: gols_mandante '1'->'0'
+  P 1995-0311 [1995 Fase final | Atlético-RS x São Luiz]: rodada '3'->'5'; data '1995-07-12'->'1995-07-15'; gols_visitante '0'->'1'
+  P 1995-0312 [1995 Fase final | Atlético-RS x Grêmio]: data '1995-07-15'->'1995-07-16'; gols_mandante '0'->'4'; gols_visitante '1'->'0'
+  P 1995-0313 [1995 Fase final | Internacional x Esportivo-RS]: gols_mandante '4'->'3'; gols_visitante '0'->'2'
+  P 1995-0314 [1995 Fase final | Juventude x Ypiranga-RS]: gols_mandante '3'->'1'; gols_visitante '2'->'0'
+  P 1995-0315 [1995 Fase final | São Luiz x Brasil de Farroupilha]: data '1995-07-16'->'1995-07-19'
+  P 2003-0110 [2003 Primeira fase | Palmeirense x São Gabriel]: gols_mandante '1'->''; gols_visitante '0'->''
+  P 2003-0152 [2003 Primeira fase | Palmeirense x Esportivo-RS]: gols_mandante '0'->''; gols_visitante '1'->''
+  NOME 1995: '15 de Novembro' -> 'Ypiranga-RS' (1 lados)
+  NOME 1995: 'Aimoré' -> 'Internacional' (1 lados)
+  NOME 1995: 'Atlético-RS' -> 'Brasil de Farroupilha' (1 lados)
+  NOME 1995: 'Atlético-RS' -> 'Internacional' (2 lados)
+  NOME 1995: 'Atlético-RS' -> 'São Luiz' (1 lados)
+  NOME 1995: 'Brasil de Farroupilha' -> 'Grêmio' (1 lados)
+  NOME 1995: 'Brasil de Farroupilha' -> 'Internacional' (3 lados)
+  NOME 1995: 'Brasil de Farroupilha' -> 'São Luiz' (1 lados)
+  NOME 1995: 'Esportivo-RS' -> 'Brasil de Farroupilha' (1 lados)
+  NOME 1995: 'Esportivo-RS' -> 'Grêmio' (1 lados)
+  NOME 1995: 'Esportivo-RS' -> 'São Luiz' (1 lados)
+  NOME 1995: 'Esportivo-RS' -> 'Ypiranga-RS' (2 lados)
+  NOME 1995: 'Grêmio' -> 'Atlético-RS' (1 lados)
+  NOME 1995: 'Grêmio' -> 'Brasil de Farroupilha' (2 lados)
+  NOME 1995: 'Grêmio' -> 'Esportivo-RS' (1 lados)
+  NOME 1995: 'Grêmio' -> 'Juventude' (1 lados)
+  NOME 1995: 'Internacional' -> 'Esportivo-RS' (2 lados)
+  NOME 1995: 'Internacional' -> 'Juventude' (3 lados)
+  NOME 1995: 'Internacional' -> 'Pelotas' (1 lados)
+  NOME 1995: 'Juventude' -> 'Atlético-RS' (1 lados)
+  NOME 1995: 'Juventude' -> 'São Luiz' (2 lados)
+  NOME 1995: 'Juventude' -> 'Ypiranga-RS' (2 lados)
+  NOME 1995: 'Pelotas' -> 'Aimoré' (1 lados)
+  NOME 1995: 'Santa Cruz-RS' -> '15 de Novembro' (1 lados)
+  NOME 1995: 'São Luiz' -> 'Atlético-RS' (1 lados)
+  NOME 1995: 'São Luiz' -> 'Grêmio' (1 lados)
+  NOME 1995: 'São Luiz' -> 'Juventude' (1 lados)
+  NOME 1995: 'São Luiz' -> 'Ypiranga-RS' (2 lados)
+  NOME 1995: 'Ypiranga-RS' -> 'Atlético-RS' (1 lados)
+  NOME 1995: 'Ypiranga-RS' -> 'Brasil de Farroupilha' (1 lados)
+  NOME 1995: 'Ypiranga-RS' -> 'Esportivo-RS' (2 lados)
+  NOME 1995: 'Ypiranga-RS' -> 'Grêmio' (2 lados)
+  NOME 1995: 'Ypiranga-RS' -> 'Santa Cruz-RS' (1 lados)
+  (campos menores mudados: {'observacao': 6, 'fonte_id': 21})
+  (saíram 16 casos clube-dia)
+
+######## bra-rj-1 (f0a64d701 x 6121ddd97)
+  CF 1924 LMDT: São Paulo-Rio: posicao 5->4; Andarahy: posicao 4->5; SC Everest-RJ: posicao 8->7; Fidalgo: posicao 7->8; Olaria: posicao 16->15; Americano FC Rio: posicao 15->16
+  CF 1997: Botafogo: jogos 27->26, vitorias 19->18, gols_pro 46->42, gols_contra 19->18, pontos 66->63; Flamengo: posicao 5->3; Fluminense: posicao 3->4, jogos 24->23, derrotas 6->5, gols_pro 33->32, gols_contra 27->23; Americano-RJ: posicao 4->5
+  PÓDIO 1997: [('1', 'Botafogo'), ('2', 'Vasco'), ('3', 'Fluminense')] -> [('1', 'Botafogo'), ('2', 'Vasco'), ('3', 'Flamengo')]
+  CF 2002: Vasco: posicao 7->5; Volta Redonda: posicao 8->6; Botafogo: posicao 5->7; Flamengo: posicao 6->8
+  CF 2004: Olaria: pontos 7->8, ajuste_pontos -1->0
+  CF 2006: América-RJ: posicao 5->3; Americano-RJ: posicao 3->4; Cabofriense: posicao 4->5
+  PÓDIO 2006: [('1', 'Botafogo'), ('2', 'Madureira'), ('3', 'Americano-RJ')] -> [('1', 'Botafogo'), ('2', 'Madureira'), ('3', 'América-RJ')]
+  CF 2009: Boavista-RJ: posicao 9->8; Resende: posicao 8->9
+  CF 2011: Boavista-RJ: posicao 5->4; Olaria: posicao 6->5; Vasco: posicao 4->6; Duque de Caxias: posicao 10->8; Americano-RJ: posicao 8->10; Bangu: posicao 13->12; Macaé: posicao 14->13; Volta Redonda: posicao 12->14
+  CF 2015: Madureira: posicao 7->5; Macaé: posicao 8->6; Volta Redonda: posicao 9->7; Bangu: posicao 10->8; Resende: posicao 11->9; Friburguense: posicao 12->10; Cabofriense: posicao 13->11; Bonsucesso: posicao 14->12; Tigres do Brasil: posicao 15->13; Boavista-RJ: posicao 5->14; Nova Iguaçu: posicao 6->15
+  CF 2017: Bonsucesso: posicao 16->15; Tigres do Brasil: posicao 15->16
+  CF 2019: Nova Iguaçu: posicao 15->13; América-RJ: posicao 13->14; Macaé: posicao 14->15
+  CF 2020: Friburguense: posicao 16->15; Nova Iguaçu: posicao 15->16
+  (classificação: 15 linhas com observação mudada, 64 com fonte mudada)
+  partidas 14088 -> 14087
+  P 1997-0006 [1997 1º Turno | Vasco x Volta Redonda]: data '1997-01-22'->'1997-01-19'
+  P 1997-0011 [1997 1º Turno | Fluminense x Botafogo]: rodada '4'->'5'; gols_visitante '4'->'3'
+  P 1997-0012 [1997 1º Turno | Barreira x Vasco]: data '1997-02-02'->'1997-02-05'; gols_visitante '3'->'0'
+  P 1997-0013 [1997 1º Turno | Itaperuna x Americano-RJ]: rodada '5'->'8'; gols_mandante '1'->'3'; gols_visitante '0'->'1'
+  P 1997-0014 [1997 1º Turno | Volta Redonda x Olaria]: rodada '8'->'1'; data '1997-02-05'->'1997-02-07'; gols_mandante '3'->'2'
+  P 1997-0015 [1997 1º Turno | Fluminense x Itaperuna]: data '1997-02-07'->'1997-02-08'; gols_mandante '2'->'1'; gols_visitante '1'->'0'
+  P 1997-0016 [1997 1º Turno | Botafogo x Madureira]: rodada '1'->'6'; gols_mandante '1'->'2'; gols_visitante '0'->'2'
+  P 1997-0017 [1997 1º Turno | Olaria x Bangu]: rodada '6'->'1'; data '1997-02-08'->'1997-02-13'; gols_mandante '2'->'5'; gols_visitante '2'->'1'
+  P 1997-0018 [1997 1º Turno | Flamengo x Volta Redonda]: rodada '1'->'4'; gols_mandante '5'->'0'; gols_visitante '1'->'2'
+  P 1997-0019 [1997 1º Turno | Olaria x Vasco]: rodada '4'->'2'; data '1997-02-13'->'1997-02-16'; gols_mandante '0'->'2'; gols_visitante '2'->'1'
+  P 1997-0020 [1997 1º Turno | Botafogo x Olaria]: gols_mandante '2'->'0'
+  P 1997-0022 [1997 1º Turno | Barreira x América-RJ]: gols_mandante '0'->'1'; gols_visitante '1'->'3'
+  P 1997-0023 [1997 1º Turno | Americano-RJ x Fluminense]: rodada '2'->'3'; data '1997-02-16'->'1997-02-19'; gols_mandante '1'->'4'; gols_visitante '3'->'1'
+  P 1997-0024 [1997 1º Turno | Flamengo x Americano-RJ]: gols_mandante '4'->'6'; gols_visitante '1'->'2'
+  P 1997-0025 [1997 1º Turno | Botafogo x Barreira]: gols_mandante '6'->'1'; gols_visitante '2'->'1'
+  P 1997-0026 [1997 1º Turno | Fluminense x América-RJ]: rodada '3'->'4'; data '1997-02-19'->'1997-02-22'; gols_mandante '1'->'3'; gols_visitante '1'->'0'
+  P 1997-0027 [1997 1º Turno | Madureira x Barreira]: data '1997-02-22'->'1997-02-23'; gols_mandante '3'->'0'
+  P 1997-0028 [1997 1º Turno | Botafogo x Fluminense]: rodada ''->'4'; gols_mandante '4'->'1'; gols_visitante '1'->'4'
+  P 1997-0029 [1997 1º Turno | América-RJ x Flamengo]: rodada '4'->'7'; gols_mandante '0'->'1'
+  P 1997-0030 [1997 1º Turno | Vasco x Americano-RJ]: rodada '7'->'6'; data '1997-02-23'->'1997-03-01'; gols_mandante '1'->'2'
+  P 1997-0031 [1997 1º Turno | Madureira x Volta Redonda]: gols_mandante '2'->'1'; gols_visitante '0'->'1'
+  P 1997-0032 [1997 1º Turno | América-RJ x Americano-RJ]: gols_mandante '1'->'0'; gols_visitante '1'->'5'
+  P 1997-0033 [1997 1º Turno | Barreira x Flamengo]: gols_mandante '0'->'4'; gols_visitante '5'->'2'
+  P 1997-0034 [1997 1º Turno | Botafogo x Itaperuna]: gols_mandante '4'->'1'; gols_visitante '2'->'0'
+  P 1997-0035 [1997 1º Turno | Vasco x Fluminense]: rodada '6'->'5'; data '1997-03-02'->'1997-03-05'; gols_visitante '0'->'1'
+  P 1997-0036 [1997 1º Turno | América-RJ x Volta Redonda]: gols_mandante '1'->'0'; gols_visitante '1'->'5'
+  P 1997-0037 [1997 1º Turno | Bangu x Botafogo]: gols_mandante '0'->'3'; gols_visitante '5'->'1'
+  P 1997-0038 [1997 1º Turno | Fluminense x Olaria]: data '1997-03-05'->'1997-03-06'; gols_mandante '3'->'7'; gols_visitante '1'->'0'
+  P 1997-0039 [1997 1º Turno | Flamengo x Madureira]: rodada '5'->'9'; data '1997-03-05'->'1997-03-09'; gols_mandante '7'->'1'
+  P 1997-0040 [1997 1º Turno | Madureira x América-RJ]: gols_visitante '0'->'1'
+  P 1997-0041 [1997 1º Turno | Flamengo x Bangu]: gols_mandante '1'->'0'
+  P 1997-0042 [1997 1º Turno | Volta Redonda x Fluminense]: gols_mandante '0'->'2'
+  P 1997-0043 [1997 1º Turno | Olaria x Americano-RJ]: gols_mandante '2'->'1'; gols_visitante '1'->'0'
+  P 1997-0044 [1997 1º Turno | Barreira x Itaperuna]: gols_visitante '0'->'2'
+  P 1997-0045 [1997 1º Turno | Vasco x Botafogo]: rodada '9'->'11'; data '1997-03-09'->'1997-03-12'; gols_mandante '1'->'2'; gols_visitante '2'->'3'
+  P 1997-0046 [1997 1º Turno | Itaperuna x Vasco]: rodada '11'->'8'; data '1997-03-12'->'1997-03-16'; gols_mandante '2'->'0'; gols_visitante '3'->'1'
+  P 1997-0047 [1997 1º Turno | Americano-RJ x Botafogo]: gols_mandante '0'->'5'; gols_visitante '1'->'2'
+  P 1997-0048 [1997 1º Turno | Bangu x Barreira]: gols_mandante '5'->'0'
+  P 1997-0049 [1997 1º Turno | Itaperuna x Madureira]: gols_mandante '0'->'3'; gols_visitante '2'->'1'
+  P 1997-0050 [1997 1º Turno | Vasco x América-RJ]: gols_mandante '3'->'1'
+  P 1997-0051 [1997 1º Turno | Fluminense x Flamengo]: rodada '8'->'7'; data '1997-03-16'->'1997-03-18'; gols_mandante '1'->'0'; gols_visitante '1'->'0'
+  P 1997-0052 [1997 1º Turno | Madureira x Bangu]: gols_visitante '4'->'1'
+  P 1997-0053 [1997 1º Turno | Fluminense x Barreira]: gols_mandante '0'->'2'; gols_visitante '0'->'4'
+  P 1997-0054 [1997 1º Turno | Itaperuna x América-RJ]: gols_mandante '2'->'0'
+  P 1997-0055 [1997 1º Turno | Olaria x Flamengo]: data '1997-03-19'->'1997-03-22'
+  P 1997-0056 [1997 1º Turno | Volta Redonda x Botafogo]: rodada '7'->'10'; data '1997-03-19'->'1997-03-23'; gols_mandante '0'->'1'; gols_visitante '1'->'2'
+  P 1997-0057 [1997 1º Turno | América-RJ x Botafogo]: gols_visitante '2'->'0'
+  P 1997-0059 [1997 1º Turno | Americano-RJ x Madureira]: gols_mandante '1'->'2'; gols_visitante '0'->'1'
+  P 1997-0060 [1997 1º Turno | Volta Redonda x Barreira]: gols_mandante '2'->'1'
+  P 1997-0061 [1997 1º Turno | Itaperuna x Olaria]: gols_mandante '1'->'3'
+  P 1997-0062 [1997 1º Turno | Flamengo x Vasco]: rodada '10'->'11'; data '1997-03-23'->'1997-03-26'; gols_mandante '3'->'1'
+  P 1997-0063 [1997 1º Turno | Barreira x Olaria]: gols_visitante '1'->'0'
+  P 1997-0064 [1997 1º Turno | Americano-RJ x Volta Redonda]: gols_mandante '1'->'2'; gols_visitante '0'->'1'
+  P 1997-0065 [1997 1º Turno | Madureira x Fluminense]: gols_mandante '2'->'1'; gols_visitante '1'->'0'
+  P 1997-0066 [1997 1º Turno | Botafogo x Flamengo]: gols_visitante '0'->'1'
+  P 1997-0067 [1997 2º Turno | Bangu x América-RJ]: fase '1º Turno'->'2º Turno'; rodada '11'->'1'; data '1997-03-26'->'1997-04-02'; gols_visitante '1'->'0'
+  P 1997-0068 [1997 2º Turno | Botafogo x Americano-RJ]: data '1997-04-02'->'1997-04-03'; gols_visitante '0'->'1'
+  P 1997-0069 [1997 2º Turno | Fluminense x Madureira]: rodada '1'->'2'; data '1997-04-03'->'1997-04-06'; gols_mandante '1'->'2'; gols_visitante '1'->'2'
+  P 1997-0070 [1997 2º Turno | Botafogo x Flamengo]: gols_mandante '2'->'0'; gols_visitante '2'->'0'
+  P 1997-0071 [1997 2º Turno | Bangu x Vasco]: gols_mandante '0'->'2'; gols_visitante '0'->'1'
+  P 1997-0072 [1997 2º Turno | Fluminense x Volta Redonda]: gols_mandante '2'->'3'; gols_visitante '1'->'5'
+  P 1997-0073 [1997 2º Turno | Madureira x Americano-RJ]: rodada '2'->'3'; data '1997-04-06'->'1997-04-13'; gols_mandante '3'->'1'; gols_visitante '5'->'1'
+  P 1997-0075 [1997 2º Turno | Madureira x Flamengo]: gols_mandante '1'->'0'
+  P 1997-0076 [1997 2º Turno | Fluminense x Vasco]: gols_mandante '0'->'1'; gols_visitante '1'->'2'
+  P 1997-0077 [1997 2º Turno | Volta Redonda x Botafogo]: rodada '3'->'1'; data '1997-04-13'->'1997-04-16'; gols_mandante '1'->'2'; gols_visitante '2'->'1'
+  P 1997-0078 [1997 2º Turno | Vasco x Volta Redonda]: rodada '1'->'4'; data '1997-04-16'->'1997-04-20'; gols_mandante '2'->'1'; gols_visitante '1'->'0'
+  P 1997-0079 [1997 2º Turno | Americano-RJ x Vasco]: gols_mandante '1'->'3'
+  P 1997-0080 [1997 2º Turno | Bangu x Volta Redonda]: gols_mandante '3'->'2'; gols_visitante '0'->'3'
+  P 1997-0081 [1997 2º Turno | Flamengo x Fluminense]: gols_mandante '2'->'0'; gols_visitante '3'->'0'
+  P 1997-0082 [1997 2º Turno | Madureira x Botafogo]: rodada '4'->'5'; data '1997-04-20'->'1997-04-22'; gols_mandante '0'->'1'; gols_visitante '0'->'3'
+  P 1997-0083 [1997 2º Turno | Volta Redonda x Flamengo]: data '1997-04-22'->'1997-04-23'; gols_mandante '1'->'0'; gols_visitante '3'->'2'
+  P 1997-0084 [1997 2º Turno | Americano-RJ x Fluminense]: gols_mandante '0'->'2'; gols_visitante '2'->'1'
+  P 1997-0086 [1997 2º Turno | Vasco x Madureira]: rodada '5'->'6'; data '1997-04-23'->'1997-04-27'; gols_mandante '2'->'0'; gols_visitante '1'->'2'
+  P 1997-0087 [1997 2º Turno | Bangu x Fluminense]: gols_mandante '0'->'1'; gols_visitante '2'->'0'
+  P 1997-0088 [1997 2º Turno | Botafogo x Vasco]: gols_mandante '1'->'3'
+  P 1997-0089 [1997 2º Turno | Flamengo x Americano-RJ]: gols_mandante '3'->'2'; gols_visitante '0'->'1'
+  P 1997-0090 [1997 2º Turno | Volta Redonda x Madureira]: rodada '6'->'1'; data '1997-04-27'->'1997-04-30'; gols_mandante '2'->'3'
+  P 1997-0091 [1997 2º Turno | Flamengo x Bangu]: rodada '1'->'7'; data '1997-04-30'->'1997-05-03'; gols_mandante '3'->'1'; gols_visitante '1'->'2'
+  P 1997-0092 [1997 2º Turno | Vasco x Flamengo]: gols_mandante '1'->'0'; gols_visitante '2'->'0'
+  P 1997-0093 [1997 2º Turno | Madureira x Bangu]: gols_mandante '0'->'1'; gols_visitante '0'->'1'
+  P 1997-0094 [1997 2º Turno | Americano-RJ x Volta Redonda]: data '1997-05-03'->'1997-05-04'; gols_mandante '1'->'0'; gols_visitante '1'->'0'
+  P 1997-0095 [1997 Terceira fase | Fluminense x Botafogo]: fase '2º Turno'->'Terceira fase'; rodada '7'->'1'; data '1997-05-04'->'1997-05-07'; gols_mandante '0'->'1'; gols_visitante '0'->'1'
+  P 1997-0096 [1997 Terceira fase | Vasco x Americano-RJ]: data '1997-05-07'->'1997-05-10'
+  P 1997-0097 [1997 Terceira fase | Flamengo x Botafogo]: data '1997-05-07'->'1997-05-11'; gols_mandante '1'->'2'
+  P 1997-0098 [1997 Terceira fase | Fluminense x Bangu]: rodada '1'->'2'; data '1997-05-11'->'1997-05-14'; gols_visitante '1'->'2'
+  P 1997-0099 [1997 Terceira fase | Vasco x Fluminense]: gols_mandante '2'->'0'; gols_visitante '2'->'0'
+  P 1997-0100 [1997 Terceira fase | Bangu x Botafogo]: rodada '2'->'3'; data '1997-05-14'->'1997-05-17'; gols_visitante '0'->'2'
+  P 1997-0101 [1997 Terceira fase | Flamengo x Fluminense]: data '1997-05-17'->'1997-05-18'; gols_visitante '2'->'1'
+  P 1997-0102 [1997 Terceira fase | Americano-RJ x Botafogo]: gols_mandante '0'->'4'; gols_visitante '1'->'0'
+  P 1997-0103 [1997 Terceira fase | Vasco x Bangu]: rodada '3'->'4'; data '1997-05-18'->'1997-05-25'; gols_mandante '4'->'1'; gols_visitante '0'->'1'
+  P 1997-0104 [1997 Terceira fase | Fluminense x Americano-RJ]: gols_mandante '1'->'0'
+  P 1997-0105 [1997 Terceira fase | Bangu x Flamengo]: gols_visitante '1'->'2'
+  P 1997-0106 [1997 Terceira fase | Botafogo x Vasco]: rodada '4'->'5'; data '1997-05-25'->'1997-05-31'; gols_mandante '0'->'2'; gols_visitante '2'->'1'
+  P 1997-0107 [1997 Terceira fase | Americano-RJ x Bangu]: rodada '5'->'2'; data '1997-05-31'->'1997-07-01'; gols_mandante '2'->''; gols_visitante '1'->''; resultado_especial ''->'awd'
+  P 1997-0108 [1997 Terceira fase | Americano-RJ x Flamengo]: rodada '2'->'5'; data '1997-07-01'->'1997-07-02'; gols_mandante ''->'2'; gols_visitante ''->'1'; resultado_especial 'awd'->''
+  P 1997-0109 [1997 Terceira fase | Fluminense x Botafogo]: data '1997-07-02'->'1997-07-03'; gols_mandante '2'->''; gols_visitante '1'->''; resultado_especial ''->'awd'
+  P 1997-0110 [1997 Final | Flamengo x Vasco]: fase 'Terceira fase'->'Final'; rodada '5'->''; data '1997-07-03'->'1997-03-30'; gols_mandante ''->'1'; gols_visitante ''->'0'; resultado_especial 'awd'->''
+  P 1997-0111 [1997 Final | Botafogo x Vasco]: data '1997-03-30'->'1997-07-05'
+  P 1997-0112 [1997 Final | Vasco x Botafogo]: data '1997-07-05'->'1997-07-08'
+  P 1998-0001 [1998 Primeira fase | Madureira x Friburguense]: rodada '1'->'6'; data '1998-01-25'->'1998-01-18'; gols_mandante '0'->'1'
+  P 1998-0002 [1998 Primeira fase | América-RJ x Itaperuna]: data '1998-01-25'->'1998-01-24'; gols_mandante '1'->'0'; resultado_especial 'awd'->''
+  P 1998-0003 [1998 Primeira fase | Olaria x Volta Redonda]: gols_mandante '0'->'1'; resultado_especial ''->'awd'
+  P 1998-0004 [1998 Primeira fase | Volta Redonda x América-RJ]: rodada '2'->'1'; data '1998-01-28'->'1998-01-25'; gols_visitante '1'->'0'
+  P 1998-0005 [1998 Primeira fase | Friburguense x Olaria]: gols_visitante '0'->'1'
+  P 1998-0006 [1998 Primeira fase | Itaperuna x Madureira]: gols_visitante '1'->'0'; resultado_especial 'awd'->''
+  P 1998-0007 [1998 Primeira fase | Madureira x América-RJ]: rodada '3'->'2'; data '1998-02-01'->'1998-01-28'; gols_mandante '3'->'0'; resultado_especial ''->'awd'
+  P 1998-0008 [1998 Primeira fase | Olaria x Itaperuna]: data '1998-02-01'->'1998-01-31'
+  P 1998-0009 [1998 Primeira fase | Friburguense x Volta Redonda]: gols_mandante '2'->'3'
+  P 1998-0010 [1998 Primeira fase | Madureira x Volta Redonda]: rodada '4'->'3'; data '1998-02-04'->'1998-02-01'; gols_mandante '0'->'2'
+  P 1998-0011 [1998 Primeira fase | Itaperuna x Friburguense]: rodada '4'->'3'; data '1998-02-04'->'1998-02-01'; gols_mandante '1'->'5'; gols_visitante '3'->'0'
+  P 1998-0012 [1998 Primeira fase | América-RJ x Olaria]: gols_visitante '2'->'1'
+  P 1998-0013 [1998 Primeira fase | Olaria x Madureira]: rodada '5'->'4'; data '1998-02-08'->'1998-02-04'; gols_mandante '0'->'1'; gols_visitante '0'->'3'
+  P 1998-0014 [1998 Primeira fase | Volta Redonda x Itaperuna]: rodada '5'->'4'; data '1998-02-08'->'1998-02-04'; gols_visitante '1'->'2'
+  P 1998-0015 [1998 Primeira fase | América-RJ x Friburguense]: gols_visitante '1'->'0'
+  P 1998-0016 [1998 Primeira fase | Friburguense x Madureira]: rodada '6'->'5'; data '1998-02-12'->'1998-02-08'; gols_mandante '4'->'0'; gols_visitante '2'->'1'
+  P 1998-0017 [1998 Primeira fase | Volta Redonda x Olaria]: rodada '6'->'5'; data '1998-02-12'->'1998-02-08'; gols_mandante '2'->'0'
+  P 1998-0018 [1998 Primeira fase | Itaperuna x América-RJ]: gols_mandante '1'->'4'; gols_visitante '1'->'2'
+  P 1998-0019 [1998 Primeira fase | Madureira x Itaperuna]: rodada '7'->'6'; data '1998-02-14'->'1998-02-12'; gols_mandante '4'->'2'; gols_visitante '0'->'1'
+  P 1998-0020 [1998 Primeira fase | América-RJ x Volta Redonda]: rodada '7'->'6'; data '1998-02-14'->'1998-02-12'; gols_mandante '2'->'1'; gols_visitante '0'->'1'
+  P 1998-0021 [1998 Primeira fase | Olaria x Friburguense]: gols_mandante '3'->'4'; gols_visitante '3'->'0'
+  P 1998-0022 [1998 Primeira fase | América-RJ x Madureira]: rodada '8'->'7'; data '1998-02-18'->'1998-02-14'; gols_mandante '1'->'3'; gols_visitante '1'->'3'
+  P 1998-0023 [1998 Primeira fase | Volta Redonda x Friburguense]: rodada '8'->'7'; data '1998-02-18'->'1998-02-15'; gols_mandante '1'->'2'
+  P 1998-0024 [1998 Primeira fase | Itaperuna x Olaria]: gols_mandante '0'->'1'; gols_visitante '2'->'1'
+  P 1998-0025 [1998 Primeira fase | Friburguense x Itaperuna]: rodada '9'->'8'; data '1998-02-26'->'1998-02-18'; gols_mandante '3'->'1'
+  P 1998-0026 [1998 Primeira fase | Olaria x América-RJ]: rodada '9'->'8'; data '1998-02-26'->'1998-02-18'; gols_mandante '3'->'0'; gols_visitante '0'->'2'
+  P 1998-0027 [1998 Primeira fase | Volta Redonda x Madureira]: gols_mandante '0'->'3'; gols_visitante '2'->'0'
+  P 1998-0028 [1998 Primeira fase | Madureira x Olaria]: rodada '10'->'9'; data '1998-03-01'->'1998-02-26'; gols_visitante '1'->'0'
+  P 1998-0029 [1998 Primeira fase | Itaperuna x Volta Redonda]: rodada '10'->'9'; data '1998-03-01'->'1998-02-26'; gols_mandante '3'->'0'; gols_visitante '4'->'2'
+  P 1998-0030 [1998 Primeira fase | Friburguense x América-RJ]: gols_mandante '2'->'3'
+  P 1998-0031 [1998 Primeira fase | Madureira x Botafogo]: rodada '1'->'10'; data '1998-03-10'->'1998-03-01'; gols_visitante '2'->'4'
+  P 1998-0032 [1998 Primeira fase | Americano-RJ x Friburguense]: rodada '1'->'10'; data '1998-03-10'->'1998-03-01'; gols_mandante '1'->'2'
+  P 1998-0033 [1998 Primeira fase | Vasco x Fluminense]: data '1998-03-10'->'1998-03-07'; gols_mandante '4'->'3'; gols_visitante '3'->'2'
+  P 1998-0034 [1998 Primeira fase | Bangu x Flamengo]: data '1998-03-10'->'1998-03-08'; gols_mandante '2'->'4'; gols_visitante '1'->'3'
+  P 1998-0035 [1998 Primeira fase | Bangu x Madureira]: rodada '2'->'1'; data '1998-03-14'->'1998-03-10'; gols_visitante '3'->'1'
+  P 1998-0036 [1998 Primeira fase | Flamengo x Botafogo]: rodada '2'->'1'; data '1998-03-14'->'1998-03-10'; gols_mandante '3'->'2'; gols_visitante '0'->'1'
+  P 1998-0037 [1998 Primeira fase | Fluminense x Americano-RJ]: gols_visitante '1'->'3'
+  P 1998-0038 [1998 Primeira fase | Vasco x Americano-RJ]: rodada '3'->'2'; data '1998-03-18'->'1998-03-14'; gols_mandante '5'->'3'
+  P 1998-0039 [1998 Primeira fase | Friburguense x Fluminense]: rodada '3'->'2'; data '1998-03-18'->'1998-03-14'; gols_visitante '2'->'1'
+  P 1998-0040 [1998 Primeira fase | Botafogo x Bangu]: gols_mandante '0'->'1'; gols_visitante '0'->'2'
+  P 1998-0041 [1998 Primeira fase | Flamengo x Madureira]: gols_mandante '2'->'0'
+  P 1998-0042 [1998 Primeira fase | Botafogo x Friburguense]: rodada '4'->'3'; data '1998-03-22'->'1998-03-18'; gols_mandante '0'->'2'; gols_visitante '2'->'0'
+  P 1998-0045 [1998 Primeira fase | Fluminense x Madureira]: rodada '5'->'4'; data '1998-03-29'->'1998-03-24'; gols_mandante '2'->'0'; gols_visitante '0'->'2'
+  P 1998-0046 [1998 Primeira fase | Americano-RJ x Flamengo]: gols_mandante '1'->'2'; gols_visitante '2'->'0'
+  P 1998-0048 [1998 Primeira fase | Friburguense x Bangu]: gols_visitante '1'->'2'
+  P 1998-0049 [1998 Primeira fase | Vasco x Bangu]: rodada '6'->'5'; data '1998-04-01'->'1998-03-29'; gols_visitante '0'->'1'
+  P 1998-0051 [1998 Primeira fase | Madureira x Americano-RJ]: gols_mandante '2'->'1'; gols_visitante '2'->'1'
+  P 1998-0052 [1998 Primeira fase | Botafogo x Fluminense]: data '1998-04-01'->'1998-04-02'; gols_mandante '1'->'2'; gols_visitante '1'->'2'
+  P 1998-0053 [1998 Primeira fase | Friburguense x Vasco]: rodada '2'->'7'; data '1998-04-07'->'1998-04-05'; gols_mandante '0'->'2'; gols_visitante '3'->'1'
+  P 1998-0054 [1998 Primeira fase | Americano-RJ x Botafogo]: rodada '7'->'2'; data '1998-04-08'->'1998-04-07'; gols_mandante '1'->'0'; gols_visitante '2'->'3'
+  P 1998-0055 [1998 Primeira fase | Bangu x Fluminense]: gols_mandante '2'->'1'; gols_visitante '1'->'2'
+  P 1998-0067 [1998 Segunda fase | Bangu x Friburguense]: rodada '3'->'6'; data '1998-04-30'->'1998-04-29'
+  P 1998-0068 [1998 Segunda fase | Madureira x Fluminense]: data '1998-05-01'->'1998-04-30'; gols_mandante '1'->'2'
+  P 1998-0069 [1998 Segunda fase | Madureira x Flamengo]: rodada '4'->'3'; data '1998-05-03'->'1998-05-01'; gols_mandante '2'->'1'; gols_visitante '3'->'0'
+  P 1998-0070 [1998 Segunda fase | Friburguense x Americano-RJ]: gols_mandante '3'->'2'; gols_visitante '1'->'3'
+  P 1998-0071 [1998 Segunda fase | Bangu x Botafogo]: gols_mandante '2'->'3'
+  P 1998-0072 [1998 Segunda fase | Friburguense x Flamengo]: rodada '5'->'4'; data '1998-05-06'->'1998-05-03'; gols_mandante '0'->'2'
+  P 1998-0073 [1998 Segunda fase | Fluminense x Botafogo]: gols_mandante '1'->'0'
+  P 1998-0074 [1998 Segunda fase | Americano-RJ x Madureira]: gols_visitante '0'->'1'
+  P 1998-0075 [1998 Segunda fase | Flamengo x Americano-RJ]: rodada '3'->'5'; data '1998-05-10'->'1998-05-07'; gols_mandante '4'->'1'; gols_visitante '2'->'0'
+  P 1998-0076 [1998 Segunda fase | Madureira x Friburguense]: rodada '7'->'3'; gols_mandante '1'->'4'
+  P 1998-0077 [1998 Segunda fase | Vasco x Madureira]: rodada '6'->'7'; data '1998-05-13'->'1998-05-10'; gols_mandante '2'->'1'; gols_visitante '0'->'2'
+  P 1998-0078 [1998 Segunda fase | Bangu x Americano-RJ]: data '1998-05-13'->'1998-05-12'
+  P 1998-0082 [1998 Segunda fase | Botafogo x Americano-RJ]: data '1998-05-17'->'1998-05-16'
+  P 2015-0125 [2015 Torneio de rebaixamento | Nova Iguaçu x Boavista-RJ]: fase 'Segunda fase'->'Torneio de rebaixamento'
+  P 2015-0126 [2015 Torneio de rebaixamento | Boavista-RJ x Nova Iguaçu]: fase 'Segunda fase'->'Torneio de rebaixamento'
+  NOME 1997: 'Americano-RJ' -> 'Bangu' (2 lados)
+  NOME 1997: 'Americano-RJ' -> 'Barreira' (1 lados)
+  NOME 1997: 'Americano-RJ' -> 'Botafogo' (2 lados)
+  NOME 1998: 'Americano-RJ' -> 'Botafogo' (1 lados)
+  NOME 1997: 'Americano-RJ' -> 'Flamengo' (4 lados)
+  NOME 1998: 'Americano-RJ' -> 'Flamengo' (1 lados)
+  NOME 1997: 'Americano-RJ' -> 'Fluminense' (2 lados)
+  NOME 1998: 'Americano-RJ' -> 'Fluminense' (3 lados)
+  NOME 1998: 'Americano-RJ' -> 'Friburguense' (2 lados)
+  NOME 1997: 'Americano-RJ' -> 'Itaperuna' (1 lados)
+  NOME 1997: 'Americano-RJ' -> 'Madureira' (3 lados)
+  NOME 1998: 'Americano-RJ' -> 'Madureira' (2 lados)
+  NOME 1997: 'Americano-RJ' -> 'Olaria' (1 lados)
+  NOME 1997: 'Americano-RJ' -> 'Vasco' (1 lados)
+  NOME 1997: 'Americano-RJ' -> 'Volta Redonda' (2 lados)
+  NOME 1997: 'América-RJ' -> 'Americano-RJ' (1 lados)
+  NOME 1997: 'América-RJ' -> 'Bangu' (3 lados)
+  NOME 1997: 'América-RJ' -> 'Barreira' (2 lados)
+  NOME 1997: 'América-RJ' -> 'Botafogo' (1 lados)
+  NOME 1997: 'América-RJ' -> 'Flamengo' (1 lados)
+  NOME 1997: 'América-RJ' -> 'Fluminense' (1 lados)
+  NOME 1998: 'América-RJ' -> 'Itaperuna' (1 lados)
+  NOME 1998: 'América-RJ' -> 'Madureira' (4 lados)
+  NOME 1998: 'América-RJ' -> 'Olaria' (4 lados)
+  NOME 1997: 'América-RJ' -> 'Vasco' (1 lados)
+  NOME 1998: 'América-RJ' -> 'Volta Redonda' (1 lados)
+  NOME 1997: 'Bangu' -> 'Americano-RJ' (2 lados)
+  NOME 1998: 'Bangu' -> 'Americano-RJ' (2 lados)
+  NOME 1997: 'Bangu' -> 'América-RJ' (1 lados)
+  NOME 1997: 'Bangu' -> 'Botafogo' (3 lados)
+  NOME 1998: 'Bangu' -> 'Botafogo' (1 lados)
+  NOME 1997: 'Bangu' -> 'Flamengo' (4 lados)
+  NOME 1997: 'Bangu' -> 'Fluminense' (4 lados)
+  NOME 1998: 'Bangu' -> 'Fluminense' (1 lados)
+  NOME 1998: 'Bangu' -> 'Friburguense' (1 lados)
+  NOME 1997: 'Bangu' -> 'Itaperuna' (1 lados)
+  NOME 1997: 'Bangu' -> 'Madureira' (2 lados)
+  NOME 1998: 'Bangu' -> 'Vasco' (2 lados)
+  NOME 1997: 'Bangu' -> 'Volta Redonda' (2 lados)
+  NOME 1997: 'Barreira' -> 'Americano-RJ' (2 lados)
+  NOME 1997: 'Barreira' -> 'América-RJ' (1 lados)
+  NOME 1997: 'Barreira' -> 'Botafogo' (1 lados)
+  NOME 1997: 'Barreira' -> 'Flamengo' (2 lados)
+  NOME 1997: 'Barreira' -> 'Itaperuna' (1 lados)
+  NOME 1997: 'Barreira' -> 'Madureira' (1 lados)
+  NOME 1997: 'Barreira' -> 'Olaria' (1 lados)
+  NOME 1997: 'Barreira' -> 'Vasco' (1 lados)
+  NOME 1997: 'Botafogo' -> 'Americano-RJ' (2 lados)
+  NOME 1998: 'Botafogo' -> 'Americano-RJ' (1 lados)
+  NOME 1997: 'Botafogo' -> 'Bangu' (4 lados)
+  NOME 1997: 'Botafogo' -> 'Barreira' (1 lados)
+  NOME 1997: 'Botafogo' -> 'Flamengo' (2 lados)
+  NOME 1998: 'Botafogo' -> 'Flamengo' (4 lados)
+  NOME 1997: 'Botafogo' -> 'Fluminense' (5 lados)
+  NOME 1998: 'Botafogo' -> 'Friburguense' (1 lados)
+  NOME 1997: 'Botafogo' -> 'Itaperuna' (1 lados)
+  NOME 1998: 'Botafogo' -> 'Madureira' (1 lados)
+  NOME 1997: 'Botafogo' -> 'Olaria' (2 lados)
+  NOME 1997: 'Botafogo' -> 'Vasco' (7 lados)
+  NOME 1998: 'Botafogo' -> 'Vasco' (1 lados)
+  NOME 1997: 'Botafogo' -> 'Volta Redonda' (1 lados)
+  NOME 1998: 'Botafogo' -> 'Volta Redonda' (1 lados)
+  NOME 1997: 'Flamengo' -> 'Americano-RJ' (2 lados)
+  NOME 1998: 'Flamengo' -> 'Americano-RJ' (1 lados)
+  NOME 1997: 'Flamengo' -> 'América-RJ' (2 lados)
+  NOME 1997: 'Flamengo' -> 'Bangu' (2 lados)
+  NOME 1998: 'Flamengo' -> 'Bangu' (1 lados)
+  NOME 1997: 'Flamengo' -> 'Barreira' (2 lados)
+  NOME 1997: 'Flamengo' -> 'Botafogo' (3 lados)
+  NOME 1998: 'Flamengo' -> 'Botafogo' (2 lados)
+  NOME 1997: 'Flamengo' -> 'Fluminense' (2 lados)
+  NOME 1998: 'Flamengo' -> 'Fluminense' (2 lados)
+  NOME 1997: 'Flamengo' -> 'Itaperuna' (1 lados)
+  NOME 1997: 'Flamengo' -> 'Madureira' (2 lados)
+  NOME 1998: 'Flamengo' -> 'Madureira' (1 lados)
+  NOME 1997: 'Flamengo' -> 'Olaria' (1 lados)
+  NOME 1997: 'Flamengo' -> 'Vasco' (4 lados)
+  NOME 1997: 'Flamengo' -> 'Volta Redonda' (2 lados)
+  NOME 1997: 'Fluminense' -> 'Americano-RJ' (2 lados)
+  NOME 1998: 'Fluminense' -> 'Americano-RJ' (2 lados)
+  NOME 1997: 'Fluminense' -> 'Bangu' (2 lados)
+  NOME 1998: 'Fluminense' -> 'Bangu' (1 lados)
+  NOME 1997: 'Fluminense' -> 'Barreira' (1 lados)
+  NOME 1997: 'Fluminense' -> 'Botafogo' (6 lados)
+  NOME 1998: 'Fluminense' -> 'Botafogo' (3 lados)
+  NOME 1997: 'Fluminense' -> 'Flamengo' (3 lados)
+  NOME 1998: 'Fluminense' -> 'Friburguense' (2 lados)
+  NOME 1997: 'Fluminense' -> 'Madureira' (3 lados)
+  NOME 1997: 'Fluminense' -> 'Olaria' (1 lados)
+  NOME 1997: 'Fluminense' -> 'Vasco' (3 lados)
+  NOME 1997: 'Fluminense' -> 'Volta Redonda' (2 lados)
+  NOME 1998: 'Friburguense' -> 'Americano-RJ' (2 lados)
+  NOME 1998: 'Friburguense' -> 'América-RJ' (1 lados)
+  NOME 1998: 'Friburguense' -> 'Bangu' (3 lados)
+  NOME 1998: 'Friburguense' -> 'Fluminense' (1 lados)
+  NOME 1998: 'Friburguense' -> 'Itaperuna' (1 lados)
+  NOME 1998: 'Friburguense' -> 'Madureira' (5 lados)
+  NOME 1998: 'Friburguense' -> 'Olaria' (1 lados)
+  NOME 1998: 'Friburguense' -> 'Vasco' (1 lados)
+  NOME 1998: 'Friburguense' -> 'Volta Redonda' (4 lados)
+  NOME 1997: 'Itaperuna' -> 'Americano-RJ' (1 lados)
+  NOME 1998: 'Itaperuna' -> 'América-RJ' (2 lados)
+  NOME 1997: 'Itaperuna' -> 'Barreira' (1 lados)
+  NOME 1997: 'Itaperuna' -> 'Botafogo' (1 lados)
+  NOME 1997: 'Itaperuna' -> 'Flamengo' (1 lados)
+  NOME 1997: 'Itaperuna' -> 'Fluminense' (1 lados)
+  NOME 1998: 'Itaperuna' -> 'Friburguense' (4 lados)
+  NOME 1997: 'Itaperuna' -> 'Madureira' (1 lados)
+  NOME 1998: 'Itaperuna' -> 'Olaria' (2 lados)
+  NOME 1997: 'Itaperuna' -> 'Vasco' (1 lados)
+  NOME 1998: 'Itaperuna' -> 'Vasco' (1 lados)
+  NOME 1997: 'Itaperuna' -> 'Volta Redonda' (2 lados)
+  NOME 1998: 'Itaperuna' -> 'Volta Redonda' (1 lados)
+  NOME 1997: 'Madureira' -> 'Americano-RJ' (1 lados)
+  NOME 1997: 'Madureira' -> 'América-RJ' (4 lados)
+  NOME 1997: 'Madureira' -> 'Bangu' (3 lados)
+  NOME 1998: 'Madureira' -> 'Bangu' (2 lados)
+  NOME 1997: 'Madureira' -> 'Barreira' (1 lados)
+  NOME 1997: 'Madureira' -> 'Botafogo' (1 lados)
+  NOME 1998: 'Madureira' -> 'Botafogo' (2 lados)
+  NOME 1997: 'Madureira' -> 'Flamengo' (2 lados)
+  NOME 1998: 'Madureira' -> 'Flamengo' (1 lados)
+  NOME 1997: 'Madureira' -> 'Fluminense' (2 lados)
+  NOME 1998: 'Madureira' -> 'Friburguense' (6 lados)
+  NOME 1997: 'Madureira' -> 'Itaperuna' (1 lados)
+  NOME 1998: 'Madureira' -> 'Itaperuna' (4 lados)
+  NOME 1998: 'Madureira' -> 'Olaria' (2 lados)
+  NOME 1998: 'Madureira' -> 'Vasco' (1 lados)
+  NOME 1997: 'Madureira' -> 'Volta Redonda' (1 lados)
+  NOME 1998: 'Madureira' -> 'Volta Redonda' (1 lados)
+  NOME 1998: 'Olaria' -> 'América-RJ' (3 lados)
+  NOME 1997: 'Olaria' -> 'Barreira' (1 lados)
+  NOME 1997: 'Olaria' -> 'Botafogo' (1 lados)
+  NOME 1997: 'Olaria' -> 'Flamengo' (2 lados)
+  NOME 1998: 'Olaria' -> 'Friburguense' (1 lados)
+  NOME 1997: 'Olaria' -> 'Itaperuna' (1 lados)
+  NOME 1998: 'Olaria' -> 'Itaperuna' (2 lados)
+  NOME 1997: 'Olaria' -> 'Madureira' (2 lados)
+  NOME 1998: 'Olaria' -> 'Madureira' (3 lados)
+  NOME 1997: 'Olaria' -> 'Vasco' (1 lados)
+  NOME 1997: 'Olaria' -> 'Volta Redonda' (1 lados)
+  NOME 1998: 'Olaria' -> 'Volta Redonda' (1 lados)
+  NOME 1997: 'Vasco' -> 'Americano-RJ' (3 lados)
+  NOME 1998: 'Vasco' -> 'Americano-RJ' (1 lados)
+  NOME 1997: 'Vasco' -> 'América-RJ' (1 lados)
+  NOME 1997: 'Vasco' -> 'Bangu' (3 lados)
+  NOME 1997: 'Vasco' -> 'Botafogo' (4 lados)
+  NOME 1997: 'Vasco' -> 'Flamengo' (1 lados)
+  NOME 1998: 'Vasco' -> 'Flamengo' (1 lados)
+  NOME 1997: 'Vasco' -> 'Fluminense' (2 lados)
+  NOME 1998: 'Vasco' -> 'Fluminense' (1 lados)
+  NOME 1998: 'Vasco' -> 'Friburguense' (1 lados)
+  NOME 1997: 'Vasco' -> 'Itaperuna' (1 lados)
+  NOME 1997: 'Vasco' -> 'Madureira' (2 lados)
+  NOME 1998: 'Vasco' -> 'Madureira' (2 lados)
+  NOME 1997: 'Vasco' -> 'Olaria' (2 lados)
+  NOME 1997: 'Vasco' -> 'Volta Redonda' (2 lados)
+  NOME 1997: 'Volta Redonda' -> 'Americano-RJ' (3 lados)
+  NOME 1997: 'Volta Redonda' -> 'América-RJ' (1 lados)
+  NOME 1998: 'Volta Redonda' -> 'América-RJ' (4 lados)
+  NOME 1997: 'Volta Redonda' -> 'Botafogo' (2 lados)
+  NOME 1997: 'Volta Redonda' -> 'Flamengo' (1 lados)
+  NOME 1997: 'Volta Redonda' -> 'Fluminense' (3 lados)
+  NOME 1998: 'Volta Redonda' -> 'Friburguense' (1 lados)
+  NOME 1997: 'Volta Redonda' -> 'Itaperuna' (1 lados)
+  NOME 1998: 'Volta Redonda' -> 'Itaperuna' (2 lados)
+  NOME 1998: 'Volta Redonda' -> 'Madureira' (1 lados)
+  NOME 1997: 'Volta Redonda' -> 'Olaria' (1 lados)
+  NOME 1998: 'Volta Redonda' -> 'Olaria' (1 lados)
+  NOME 1997: 'Volta Redonda' -> 'Vasco' (3 lados)
+  (campos menores mudados: {'observacao': 72, 'fonte_id': 136, 'fonte': 1, 'hora': 8, 'gols_texto': 5})
+  ID SAIU 1997-0113: 1997 1997-07-08 Botafogo 1-0 Vasco 
+  gols 3400 -> 3419 (+19); por ano: {'2003': 19}
+  [fases.csv] 370 -> 371; saíram 1, entraram 2
+      - ('2015', '3', 'Final', 'mata_mata', '', 'ida_volta', '')
+      + ('2015', '3', 'Torneio de rebaixamento', 'mata_mata', '', 'ida_volta', '')
+      + ('2015', '4', 'Final', 'mata_mata', '', 'ida_volta', '')
+  [tabelas_publicadas.csv] 2559 -> 2559; saíram 2, entraram 2
+      - ('2015', 'Segunda fase', '', '1', 'Boavista', 'Boavista-RJ', '2', '2', '0', '0', '5', '0', '6', 'https://rsssfbrasil.com/tablesr/rj2015.htm')
+      - ('2015', 'Segunda fase', '', '2', 'Nova Iguaçu', 'Nova Iguaçu', '2', '0', '0', '2', '0', '5', '0', 'https://rsssfbrasil.com/tablesr/rj2015.htm')
+      + ('2015', 'Torneio de rebaixamento', '', '1', 'Boavista', 'Boavista-RJ', '2', '2', '0', '0', '5', '0', '6', 'https://rsssfbrasil.com/tablesr/rj2015.htm')
+      + ('2015', 'Torneio de rebaixamento', '', '2', 'Nova Iguaçu', 'Nova Iguaçu', '2', '0', '0', '2', '0', '5', '0', 'https://rsssfbrasil.com/tablesr/rj2015.htm')
+
+######## bra-ce-1 (f0a64d701 x 6121ddd97)
+  CF 1948: Fortaleza: posicao 5->3; Gentilândia: posicao 3->5
+  PÓDIO 1948: [('1', 'Ceará'), ('2', 'América-CE'), ('3', 'Gentilândia')] -> [('1', 'Ceará'), ('2', 'América-CE'), ('3', 'Fortaleza')]
+  CF 1960: América-CE: posicao 5->4; Ceará: posicao 6->5; Usina Ceará: posicao 4->6
+  CF 1977: Ferroviário-CE: posicao 4->3; Icasa: posicao 3->4
+  PÓDIO 1977: [('1', 'Ceará'), ('2', 'Fortaleza'), ('3', 'Icasa')] -> [('1', 'Ceará'), ('2', 'Fortaleza'), ('3', 'Ferroviário-CE')]
+  CF 1978: Icasa: posicao 6->5; Tiradentes-CE: posicao 7->6; Guarani de Juazeiro: posicao 5->7
+  CF 1981: Tiradentes-CE: posicao 5->4; Guarany: posicao 4->5
+  CF 1982: Guarani de Juazeiro: posicao 6->5; Tiradentes-CE: posicao 5->6
+  CF 1994: América-CE: pontos 7->8, ajuste_pontos -1->0
+  CF 1997: Quixadá: posicao 5->4; Icasa: posicao 4->5
+  CF 2000: Tiradentes-CE: posicao 8->7; Ferroviário-CE: posicao 7->8
+  CF 2004: Limoeiro: posicao 6->3; Atlético Cearense: posicao 3->4; Itapipoca: posicao 4->5; Quixadá: posicao 5->6
+  PÓDIO 2004: [('1', 'Fortaleza'), ('2', 'Ceará'), ('3', 'Atlético Cearense')] -> [('1', 'Fortaleza'), ('2', 'Ceará'), ('3', 'Limoeiro')]
+  CF 2009: Ferroviário-CE: posicao 4->3; Guarany: posicao 3->4
+  PÓDIO 2009: [('1', 'Fortaleza'), ('2', 'Ceará'), ('3', 'Guarany')] -> [('1', 'Fortaleza'), ('2', 'Ceará'), ('3', 'Ferroviário-CE')]
+  CF 2010: Guarany: posicao 4->3; Horizonte: posicao 3->4
+  PÓDIO 2010: [('1', 'Fortaleza'), ('2', 'Ceará'), ('3', 'Horizonte')] -> [('1', 'Fortaleza'), ('2', 'Ceará'), ('3', 'Guarany')]
+  CF 2011: Fortaleza: posicao 4->3; Horizonte: posicao 3->4
+  PÓDIO 2011: [('1', 'Ceará'), ('2', 'Guarani de Juazeiro'), ('3', 'Horizonte')] -> [('1', 'Ceará'), ('2', 'Guarani de Juazeiro'), ('3', 'Fortaleza')]
+  CF 2013: Horizonte: posicao 6->5; Tiradentes-CE: posicao 5->6
+  CF 2019: Barbalha: posicao 8->7; Horizonte: posicao 7->8
+  CF 2020: Barbalha: posicao 8->6; Caucaia: posicao 6->7; Pacajus: posicao 7->8
+  CF 2021: Icasa: posicao 8->7; Crato: posicao 7->8
+  (classificação: 13 linhas com observação mudada, 75 com fonte mudada)
+  partidas 8603 -> 8603
+  (campos menores mudados: {'observacao': 2, 'gols_texto': 9})
+  gols 2890 -> 2939 (+49); por ano: {'2004': 19, '2005': 30}
+
+######## bra-mt-1 (f0a64d701 x 6121ddd97)
+  ED 1942 num_clubes: '5' -> '6'
+  ED 1942 vice: 'Paulistano-MT' -> 'Dom Bosco-MT'
+  (edições com observação mudada: 2)
+  CF 1942 clubes: saíram [] entraram ['3º Distrito']
+  CF 1942: Americano-MT: jogos 6->7, vitorias 4->5, gols_pro 14->19, gols_contra 9->11, pontos 9->11; Dom Bosco-MT: posicao 5->2, situacao ->vice, jogos 5->7, vitorias 2->4, gols_pro 8->20, gols_contra 11->13, pontos 4->8; Paulistano-MT: posicao 2->3, situacao vice->, jogos 7->8, vitorias 3->4, gols_pro 20->22, pontos 6->8; Mixto: posicao 3->4, jogos 6->8, empates 2->4, gols_pro 14->20, gols_contra 12->18, pontos 6->8; Estado Novo: posicao 4->5, jogos 6->7, derrotas 3->4, gols_pro 12->13, gols_contra 18->23
+  PÓDIO 1942: [('1', 'Americano-MT'), ('2', 'Paulistano-MT'), ('3', 'Mixto')] -> [('1', 'Americano-MT'), ('2', 'Dom Bosco-MT'), ('3', 'Paulistano-MT')]
+  CF 1979: União-MT: posicao 4->3; Dom Bosco-MT: posicao 3->4
+  PÓDIO 1979: [('1', 'Mixto'), ('2', 'CEOV Operário'), ('3', 'Dom Bosco-MT')] -> [('1', 'Mixto'), ('2', 'CEOV Operário'), ('3', 'União-MT')]
+  CF 1991: Mixto: posicao 10->8; Tangará: posicao 11->9; Cáceres: posicao 8->10; Gabirobense: posicao 9->11
+  CF 1994: Cáceres: posicao 12->11; União-MT: posicao 13->12; Grêmio Jaciara: posicao 11->13
+  CF 1996: EC Operário-MT: gols_pro 26->25; Cáceres: gols_contra 19->18
+  CF 2000: Sinop: gols_pro 57->56; União-MT: gols_contra 29->28; Grêmio Jaciara: posicao 8->7; EC Operário-MT: posicao 7->8
+  CF 2004: Sinop: posicao 10->8; Santa Cruz-MT: posicao 8->9; Luverdense: posicao 9->10
+  CF 2005: Santa Cruz-MT: posicao 11->9; Tangará: posicao 9->10; São José-MT: posicao 10->11
+  CF 2016: CEOV Operário: posicao 7->6; Dom Bosco-MT: posicao 8->7; União-MT: posicao 6->8
+  CF 2021: União-MT: posicao 7->5; Luverdense: posicao 5->6; Sorriso FC: posicao 6->7
+  (classificação: 16 linhas com observação mudada, 36 com fonte mudada)
+  partidas 4027 -> 4034
+  P 1942-0003 [1942 Fase única | Americano-MT x Paulistano-MT]: data '1942-05-01'->'1942-04-26'; gols_mandante '4'->'1'; gols_visitante '3'->'1'
+  P 1942-0004 [1942 Fase única | Mixto x Estado Novo]: data '1942-05-03'->'1942-05-01'; gols_mandante '2'->'4'; gols_visitante '2'->'3'
+  P 1942-0005 [1942 Fase única | Paulistano-MT x Mixto]: data '1942-05-17'->'1942-05-03'; gols_mandante '3'->'2'
+  P 1942-0006 [1942 Fase única | Estado Novo x Dom Bosco-MT]: data '1942-05-31'->'1942-05-10'; gols_mandante '3'->'4'; gols_visitante '1'->'2'
+  P 1942-0007 [1942 Fase única | Dom Bosco-MT x Mixto]: data '1942-06-14'->'1942-05-17'
+  P 1942-0008 [1942 Fase única | Estado Novo x Americano-MT]: data '1942-06-21'->'1942-05-24'; gols_mandante '3'->'5'; gols_visitante '1'->'2'
+  P 1942-0009 [1942 Fase única | Dom Bosco-MT x Paulistano-MT]: data '1942-06-28'->'1942-05-31'; gols_mandante '2'->'3'
+  P 1942-0010 [1942 Fase única | Mixto x Americano-MT]: data '1942-07-12'->'1942-06-07'; gols_mandante '1'->'2'; gols_visitante '1'->'0'
+  P 1942-0011 [1942 Fase única | Paulistano-MT x Estado Novo]: data '1942-07-19'->'1942-06-14'; gols_mandante '8'->'3'; gols_visitante '1'->'2'
+  P 1942-0012 [1942 Fase única | Americano-MT x Dom Bosco-MT]: data '1942-07-26'->'1942-06-21'
+  P 1942-0013 [1942 Fase única | Americano-MT x Paulistano-MT]: data '1942-08-09'->'1942-06-28'; gols_mandante '3'->'2'; gols_visitante '0'->'1'
+  P 1942-0014 [1942 Fase única | Mixto x Estado Novo]: data '1942-08-16'->'1942-07-05'; gols_mandante '3'->'5'
+  P 1942-0015 [1942 Fase única | Mixto x Paulistano-MT]: data '1942-08-30'->'1942-07-12'; gols_mandante '4'->'1'; gols_visitante '2'->'1'
+  P 1996-0024 [1996 Primeira fase | Cáceres x EC Operário-MT]: gols_mandante '0'->''; gols_visitante '1'->''
+  P 2000-0067 [2000 Segunda fase | União-MT x Sinop]: gols_mandante '0'->''; gols_visitante '1'->''
+  NOME 1942: 'Americano-MT' -> '3º Distrito' (2 lados)
+  NOME 1942: 'Americano-MT' -> 'Dom Bosco-MT' (1 lados)
+  NOME 1942: 'Americano-MT' -> 'Estado Novo' (1 lados)
+  NOME 1942: 'Americano-MT' -> 'Mixto' (1 lados)
+  NOME 1942: 'Dom Bosco-MT' -> '3º Distrito' (1 lados)
+  NOME 1942: 'Dom Bosco-MT' -> 'Americano-MT' (1 lados)
+  NOME 1942: 'Dom Bosco-MT' -> 'Estado Novo' (1 lados)
+  NOME 1942: 'Dom Bosco-MT' -> 'Paulistano-MT' (1 lados)
+  NOME 1942: 'Estado Novo' -> 'Americano-MT' (1 lados)
+  NOME 1942: 'Estado Novo' -> 'Dom Bosco-MT' (1 lados)
+  NOME 1942: 'Estado Novo' -> 'Mixto' (1 lados)
+  NOME 1942: 'Estado Novo' -> 'Paulistano-MT' (1 lados)
+  NOME 1942: 'Mixto' -> '3º Distrito' (1 lados)
+  NOME 1942: 'Mixto' -> 'Americano-MT' (1 lados)
+  NOME 1942: 'Mixto' -> 'Estado Novo' (1 lados)
+  NOME 1942: 'Mixto' -> 'Paulistano-MT' (1 lados)
+  NOME 1942: 'Paulistano-MT' -> '3º Distrito' (1 lados)
+  NOME 1942: 'Paulistano-MT' -> 'Americano-MT' (1 lados)
+  NOME 1942: 'Paulistano-MT' -> 'Dom Bosco-MT' (2 lados)
+  NOME 1942: 'Paulistano-MT' -> 'Mixto' (1 lados)
+  (campos menores mudados: {'observacao': 7})
+  ID NOVO 1942-0016: 1942 1942-07-19 Paulistano-MT 8-1 Estado Novo 
+  ID NOVO 1942-0017: 1942 1942-07-26 Americano-MT 3-1 Dom Bosco-MT 
+  ID NOVO 1942-0018: 1942 1942-08-05 Mixto 5-5 3º Distrito 
+  ID NOVO 1942-0019: 1942 1942-08-09 Americano-MT 3-0 Paulistano-MT 
+  ID NOVO 1942-0020: 1942 1942-08-16 Mixto 3-1 Estado Novo 
+  ID NOVO 1942-0021: 1942 1942-08-23 Dom Bosco-MT 8-0 3º Distrito 
+  ID NOVO 1942-0022: 1942 1942-08-30 Mixto 4-2 Paulistano-MT 
+  [clubes.csv] 71 -> 72; saíram 0, entraram 1
+      + ('3º Distrito', 'MT', 'Várzea Grande', 'BRA', 'rsssf:3º Distrito:1942')
+  [tabelas_publicadas.csv] 1072 -> 1073; saíram 0, entraram 1
+      + ('1942', 'Fase única', '', '6', '3º Distrito', '3º Distrito', '7', '1', '2', '4', '15', '26', '4', 'https://rsssfbrasil.com/tablesfq/mt1942.htm')
+
+######## bra-sp-2 (f0a64d701 x 6121ddd97)
+  ED 1948 ano_fim: '1948' -> '1949'
+  ED 1949 ano_fim: '1949' -> '1950'
+  ED 1950 ano_fim: '1950' -> '1951'
+  ED 1951 ano_fim: '1951' -> '1952'
+  ED 1952 ano_fim: '1952' -> '1953'
+  ED 1953 ano_fim: '1953' -> '1954'
+  ED 1954 ano_fim: '1954' -> '1955'
+  ED 1955 ano_fim: '1955' -> '1956'
+  ED 1956 ano_fim: '1956' -> '1957'
+  ED 1958 ano_fim: '1958' -> '1959'
+  ED 1959 ano_fim: '1959' -> '1960'
+  ED 1962 ano_fim: '1962' -> '1963'
+  ED 1963 ano_fim: '1963' -> '1964'
+  ED 1964 ano_fim: '1964' -> '1965'
+  ED 1967 ano_fim: '1967' -> '1968'
+  ED 1978 ano_fim: '1978' -> '1979'
+  ED 1986 ano_fim: '1986' -> '1987'
+  partidas 9214 -> 9214
+  (campos menores mudados: {'observacao': 8})
+
+######## bra-serie-c (f0a64d701 x 6121ddd97)
+  ED 1987 Branco ano_fim: '1987' -> '1988'
+  CF 1995 clubes: saíram ['Paraíso'] entraram ['Intercap']
+  CF 1999 clubes: saíram ['Dom Pedro'] entraram ['Real Brasília']
+  CF 2000 clubes: saíram ['Dom Pedro'] entraram ['Real Brasília']
+  CF 2001 clubes: saíram ['Atl. Três Corações'] entraram ['Atlético Três Corações']
+  CF 2008 clubes: saíram ['Dom Pedro'] entraram ['Real Brasília']
+  partidas 8703 -> 8703
+  NOME 2001: 'Atl. Três Corações' -> 'Atlético Três Corações' (12 lados)
+  NOME 1999: 'Dom Pedro' -> 'Real Brasília' (10 lados)
+  NOME 2000: 'Dom Pedro' -> 'Real Brasília' (16 lados)
+  NOME 2008: 'Dom Pedro' -> 'Real Brasília' (12 lados)
+  NOME 1995: 'Paraíso' -> 'Intercap' (10 lados)
+  (campos menores mudados: {'observacao': 1, 'gols_texto': 36})
+  gols 6055 -> 6271 (+216); por ano: {'1990': 2, '1997': 5, '1999': 22, '2002': 23, '2003': 15, '2004': 104, '2005': 45}
+  [clubes.csv] 379 -> 379; saíram 3, entraram 3
+      - ('Atl. Três Corações', 'MG', 'Três Corações', 'BRA', 'ogol:Atl. Três Corações:2001|rsssf:Atlético/TC:2001')
+      - ('Dom Pedro', 'DF', 'Núcleo Bandeirante', 'BRA', 'bola:Dom Pedro II:2000|ogol:Dom Pedro:1999-2008|rsssf:Dom Pedro II:1999-2008')
+      - ('Paraíso', 'TO', 'Paraíso', 'BRA', 'ogol:Paraíso:1995|rsssf:INTERCAP(TO):1995|rsssf:Intercap:1995|rsssf:Intercap(TO):1995|rsssf:Intercap-TO:1995')
+      + ('Atlético Três Corações', 'MG', 'Três Corações', 'BRA', 'ogol:Atl. Três Corações:2001|rsssf:Atlético/TC:2001')
+      + ('Intercap', 'TO', 'Paraíso do Tocantins', 'BRA', 'rsssf:INTERCAP(TO):1995|rsssf:Intercap:1995|rsssf:Intercap(TO):1995|rsssf:Intercap-TO:1995')
+      + ('Real Brasília', 'DF', 'Núcleo Bandeirante', 'BRA', 'bola:Dom Pedro II:2000|ogol:Dom Pedro:1999-2008|rsssf:Dom Pedro II:1999-2008')
+  [tabelas_publicadas.csv] 1963 -> 1963; saíram 5, entraram 5
+      - ('1995', 'Primeira fase', 'Grupo 7', '1', 'INTERCAP(TO)', 'Paraíso', '4', '2', '1', '1', '2', '1', '7', 'https://rsssfbrasil.com/tablesae/br1995l3.htm')
+      - ('1999', 'Primeira fase', 'Grupo D', '6', 'Dom Pedro II', 'Dom Pedro', '10', '0', '2', '8', '6', '21', '2', 'https://rsssfbrasil.com/tablesae/br1999l3.htm')
+      - ('2001', 'Primeira fase', 'Grupo H', '4', 'Atlético/TC-MG', 'Atl. Três Corações', '12', '4', '3', '5', '11', '18', '15', 'https://rsssfbrasil.com/tablesae/br2001l3.htm')
+      - ('2008', 'Primeira fase', 'Grupo 10', '1', 'Dom Pedro II', 'Dom Pedro', '6', '2', '3', '1', '8', '8', '9', 'https://rsssfbrasil.com/tablesae/br2008l3.htm')
+      - ('2008', 'Segunda fase', 'Grupo 21', '3', 'Dom Pedro II', 'Dom Pedro', '6', '2', '1', '3', '9', '12', '7', 'https://rsssfbrasil.com/tablesae/br2008l3.htm')
+      + ('1995', 'Primeira fase', 'Grupo 7', '1', 'INTERCAP(TO)', 'Intercap', '4', '2', '1', '1', '2', '1', '7', 'https://rsssfbrasil.com/tablesae/br1995l3.htm')
+      + ('1999', 'Primeira fase', 'Grupo D', '6', 'Dom Pedro II', 'Real Brasília', '10', '0', '2', '8', '6', '21', '2', 'https://rsssfbrasil.com/tablesae/br1999l3.htm')
+      + ('2001', 'Primeira fase', 'Grupo H', '4', 'Atlético/TC-MG', 'Atlético Três Corações', '12', '4', '3', '5', '11', '18', '15', 'https://rsssfbrasil.com/tablesae/br2001l3.htm')
+      + ('2008', 'Primeira fase', 'Grupo 10', '1', 'Dom Pedro II', 'Real Brasília', '6', '2', '3', '1', '8', '8', '9', 'https://rsssfbrasil.com/tablesae/br2008l3.htm')
+      + ('2008', 'Segunda fase', 'Grupo 21', '3', 'Dom Pedro II', 'Real Brasília', '6', '2', '1', '3', '9', '12', '7', 'https://rsssfbrasil.com/tablesae/br2008l3.htm')
+
+######## bra-serie-d (f0a64d701 x 6121ddd97)
+  partidas 6032 -> 6032
+  (campos menores mudados: {'observacao': 19})
+
+######## bra-copa-do-brasil (f0a64d701 x 6121ddd97)
+  CF 2000 clubes: saíram ['Dom Pedro'] entraram ['Real Brasília']
+  CF 2009 clubes: saíram ['Dom Pedro'] entraram ['Real Brasília']
+  CF 2009: Itumbiara: posicao 51->50; J.Malucelli: posicao 52->51
+  partidas 4165 -> 4165
+  NOME 2000: 'Dom Pedro' -> 'Real Brasília' (2 lados)
+  NOME 2009: 'Dom Pedro' -> 'Real Brasília' (1 lados)
+  (campos menores mudados: {'observacao': 65, 'gols_texto': 2})
+  [clubes.csv] 416 -> 415; saíram 2, entraram 1
+      - ('Dom Pedro', 'DF', 'Núcleo Bandeirante', 'BRA', 'ogol:Dom Pedro:2000-2009|rsssf:Dom Pedro II(DF):2000-2009')
+      - ('Real Brasília', 'DF', 'Núcleo Bandeirante', 'BRA', 'ogol:Real Brasília:2021-2024|rsssf:Real Brasília-DF:2021-2024')
+      + ('Real Brasília', 'DF', 'Núcleo Bandeirante', 'BRA', 'ogol:Dom Pedro:2000-2009|ogol:Real Brasília:2021-2024|rsssf:Dom Pedro II(DF):2000-2009|rsssf:Real Brasília-DF:2021-2024')
