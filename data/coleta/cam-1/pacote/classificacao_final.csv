@@ -4,7 +4,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2000,3,Sala Vekvoeun Yothes,18,8,5,5,31,24,29,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),3º lugar; 4º na primeira fase
 2000,4,Royal Cambodian Armed Forces,18,12,1,5,38,21,37,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),4º lugar; 2º na primeira fase
 2000,5,Nokorbal Krung Phnom Penh,18,7,7,4,32,21,28,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),5º na primeira fase
-2000,6,Royal Navy,18,7,5,6,40,27,26,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),6º na primeira fase
+2000,6,Royal Navy (Camboja),18,7,5,6,40,27,26,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),6º na primeira fase
 2000,7,Prey Veng Province,18,5,2,11,32,49,17,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),7º na primeira fase
 2000,8,Khemara Keila,18,5,1,12,30,58,16,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),8º na primeira fase
 2000,9,Kampot Province,18,4,3,11,18,40,15,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),9º na primeira fase
@@ -16,7 +16,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005,5,Royal Cambodian Armed Forces,17,,,,,,25,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),5º na primeira fase
 2005,6,General Logistics,,,,,,,,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),primeira fase; ordem do 6º ao 8º desconhecida
 2005,7,Koh Kong Province,,,,,,,,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),primeira fase; ordem do 6º ao 8º desconhecida
-2005,8,Royal Navy,,,,,,,,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),primeira fase; ordem do 6º ao 8º desconhecida
+2005,8,Royal Navy (Camboja),,,,,,,,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),primeira fase; ordem do 6º ao 8º desconhecida
 2005,9,Kandal Province,,,,,,,,,rebaixado,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),primeira fase
 2005,10,Siem Reap Province,,,,,,,,,rebaixado,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),primeira fase
 2006,1,Khemara Keila,,,,,,,,,campeao,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),"campeão; 2º na primeira fase (""Top Final Table"")"
@@ -27,7 +27,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006,6,Military Police de Phnom Penh,,,,,,,,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),6º na tabela da 4ª rodada (a ordem final da primeira fase não é conhecida)
 2006,7,Khmer Empire,,,,,,,,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),7º na tabela da 4ª rodada (a ordem final da primeira fase não é conhecida)
 2006,8,Royal Cambodian Armed Forces,,,,,,,,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),8º na tabela da 4ª rodada (a ordem final da primeira fase não é conhecida)
-2006,9,Royal Navy,,,,,,,,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),9º na tabela da 4ª rodada (a ordem final da primeira fase não é conhecida)
+2006,9,Royal Navy (Camboja),,,,,,,,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),9º na tabela da 4ª rodada (a ordem final da primeira fase não é conhecida)
 2006,10,General Logistics,,,,,,,,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),10º na tabela da 4ª rodada (a ordem final da primeira fase não é conhecida)
 2007,1,Nagaworld,14,12,2,0,,,38,,campeao,RSSSF (a tabela final),saldo +69
 2007,2,Khemara Keila,14,,,,,,30,,,RSSSF (a tabela final),saldo +37
@@ -45,7 +45,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008,6,Khemara Keila,18,7,2,9,29,26,23,,,RSSSF (com o campeão da lista em cima),"saldo real +3 (RSSSF; os gols da tabela são os dos jogos com placar conhecido, faltam os de 1 jogo(s))"
 2008,7,Kirivong Sok Sen Chey,18,5,4,9,25,36,19,,,RSSSF (com o campeão da lista em cima),"saldo real -13 (RSSSF; os gols da tabela são os dos jogos com placar conhecido, faltam os de 1 jogo(s))"
 2008,8,Post Tel,18,5,2,11,25,36,17,,,RSSSF (com o campeão da lista em cima),"saldo real -14 (RSSSF; os gols da tabela são os dos jogos com placar conhecido, faltam os de 3 jogo(s))"
-2008,9,Phuchung Neak,18,3,4,11,26,50,13,,rebaixado,RSSSF (com o campeão da lista em cima),"saldo real -26 (RSSSF; os gols da tabela são os dos jogos com placar conhecido, faltam os de 1 jogo(s))"
+2008,9,Phuchung Neak,18,3,4,11,26,50,13,,rebaixado,RSSSF (com o campeão da lista em cima),"saldo real -26 (RSSSF; os gols da tabela são os dos jogos com placar conhecido, faltam os de 1 jogo(s)); caiu no campo (D-269) e ficou na 1ª divisão em 2009 pela desistência do Kampot FC, promovido (RSSSF cambod08: ""as Kampot withdrew, Phuchung Neak remain in CPL for 2009"")"
 2008,10,Moha Garuda,18,3,3,12,13,35,12,,rebaixado,RSSSF (com o campeão da lista em cima),"saldo real -26 (RSSSF; os gols da tabela são os dos jogos com placar conhecido, faltam os de 3 jogo(s))"
 2009,1,Nagaworld,18,10,3,5,44,26,33,,campeao,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),campeão; 4º na primeira fase
 2009,2,Khemara Keila,18,10,5,3,40,21,35,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),vice; 3º na primeira fase
@@ -75,8 +75,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2011,6,Kirivong Sok Sen Chey,18,8,2,8,38,32,26,,,RSSSF (com o campeão da lista em cima),
 2011,7,MOI Kompong Dewa,18,7,2,9,26,35,23,,,RSSSF (com o campeão da lista em cima),
 2011,8,Chhlam Samuth,18,5,1,12,31,52,16,,,RSSSF (com o campeão da lista em cima),
-2011,9,Prek Pra Keila,18,4,3,11,16,42,15,,,RSSSF (com o campeão da lista em cima),
-2011,10,Rithy Sen,18,0,2,16,12,90,2,,,RSSSF (com o campeão da lista em cima),
+2011,9,Prek Pra Keila,18,4,3,11,16,42,15,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: a Wikipédia en (2011 Cambodian League, ""result9=R"", ""Relegation""); não está na 1ª divisão de 2012 (RSSSF cambod2012: entram Boeung Ket e Western Phnom Penh); a RSSSF cambod2011 não marca"
+2011,10,Rithy Sen,18,0,2,16,12,90,2,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: a Wikipédia en (2011 Cambodian League, ""result10=R"", ""Relegation""); não está na 1ª divisão de 2012 (RSSSF cambod2012: entram Boeung Ket e Western Phnom Penh); a RSSSF cambod2011 não marca"
 2012,1,Boeung Ket,18,11,3,4,51,22,36,,campeao,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),campeão; 2º na primeira fase
 2012,2,Nagaworld,18,11,5,2,49,21,38,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),vice; 1º na primeira fase
 2012,3,Preah Khan Reach Svay Rieng,18,10,3,5,49,27,33,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),3º lugar; 3º na primeira fase
@@ -119,7 +119,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2015,8,Build Bright United,22,7,6,9,39,46,27,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),8º na primeira fase
 2015,9,CMAC United,22,4,5,13,29,63,17,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),9º na primeira fase
 2015,10,Asia Euro United,22,4,2,16,36,75,14,,,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),10º na primeira fase
-2015,11,Western Phnom Penh,22,4,1,17,37,82,13,,rebaixado,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),11º na primeira fase
+2015,11,Western Phnom Penh,22,4,1,17,37,82,13,,rebaixado,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),"11º na primeira fase; caiu no campo (D-269) e ficou na 1ª divisão em 2016 pela desistência do Build Bright United (RSSSF cambod2016: ""NB: Build Bright United withdrew"")"
 2015,12,Kirivong Sok Sen Chey,22,3,2,17,29,71,11,,rebaixado,RSSSF (a ordem pelo playoff e pela primeira fase; os números da primeira fase),12º na primeira fase
 2016,1,Boeung Ket,18,15,2,1,56,15,47,,campeao,RSSSF (com o campeão da lista em cima),
 2016,2,Royal Cambodian Armed Forces,18,15,1,2,45,15,46,,,RSSSF (com o campeão da lista em cima),
@@ -167,7 +167,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2019,10,Asia Euro United,26,10,4,12,47,57,34,,,RSSSF (com o campeão da lista em cima),
 2019,11,MOI Kompong Dewa,26,8,4,14,58,59,28,,,RSSSF (com o campeão da lista em cima),
 2019,12,Électricité du Cambodge,26,5,1,20,24,75,16,,,RSSSF (com o campeão da lista em cima),
-2019,13,Kampong Cham,26,2,0,24,10,180,6,,,RSSSF (com o campeão da lista em cima),
+2019,13,Kampong Cham,26,2,0,24,10,180,6,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: RSSSF cambod2019, ""NB: eventually only Kampong Cham were relegated""; a Wikipédia en dá ""Relegation to 2020 Cambodian Second League""; não está na 1ª divisão de 2020"
 2019,14,Bati Academy,26,1,1,24,25,112,4,,,RSSSF (com o campeão da lista em cima),
 2020,1,Boeung Ket,17,12,5,0,47,16,41,,campeao,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
 2020,2,Preah Khan Reach Svay Rieng,17,13,2,2,58,18,41,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título

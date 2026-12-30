@@ -355,6 +355,9 @@ def classificacao(tp: str, of: dict, liga_f: dict, tab: list[dict], r: dict, I) 
             obs.append(f"{x['pos']}º na primeira fase" if not (tp in MANUAL and x["pontos"] is None) else "primeira fase")
         if tp in MANUAL and re.search(r"saldo|ordem", nota):
             obs.append(re.sub(r";?\s*Relegated", "", nota))
+        if (tp, c) in I.REBAIXADO_NOTA:   # o rebaixado que a linha não marca; quem caiu e ficou (CAM1-003)
+            caiu = caiu or I.REBAIXADO_NOTA[(tp, c)][0]
+            obs.append(I.REBAIXADO_NOTA[(tp, c)][1])
         clf.append({"posicao": i, "clube": c, "jogos": num("jogos"), "vitorias": num("v"), "empates": num("e"),
                     "derrotas": num("d"), "gols_pro": num("gp"), "gols_contra": num("gc"), "pontos": num("pontos"),
                     "ajuste_pontos": ajuste, "situacao": "campeao" if camp and c == camp else "rebaixado" if caiu else "",

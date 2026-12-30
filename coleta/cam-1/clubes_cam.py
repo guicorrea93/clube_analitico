@@ -5,7 +5,9 @@ Nome de exibição: o nome atual do clube, sem o patrocinador ("Tiffy Army", "Me
 província dos anos 2000 com "Province" (Kandal Province, Siem Reap Province), como a Wikipédia os chama; os nomes em
 khmer da página de 2000 da RSSSF ("Sala Vekvoeun Yothes" = Military Training School, "Nokorbal Krung Phnom Penh" =
 Phnom Penh Police) ficam como estão, com a tradução da RSSSF no relatório. "Military Police" já é de um clube de
-Uganda no banco: aqui fica "Military Police de Phnom Penh".
+Uganda no banco: aqui fica "Military Police de Phnom Penh". Pelo mesmo motivo, "Royal Navy" (o nome de fonte do Royal
+Navy de Auckland no banco; a hkg-1 usa "Royal Navy (Hong Kong)") fica "Royal Navy (Camboja)" (revisão de 30/12/2026,
+CAM1-004).
 
 Identidade (regra D-29 a: (1) mudança de cidade do mesmo clube = mesmo clube; (2) compra de vaga ou de franquia que
 cria time novo, e refundação = outro clube; (3) troca só de nome ou de sociedade na mesma cidade = mesmo clube; (4) fusão
@@ -51,7 +53,7 @@ campeões da RSSSF (rsssf/cambodchamp.html, que conta os títulos juntos onde di
   before January 2015 and Sparta Phnom Penh");
 - Électricité du Cambodge = EDC FC ("EDL FC" no ogol), extinto em 2023;
 - Bati Academy = Bati Academy U-18 = "National Sports Academy" (ogol 2020): o time sub-18 da federação;
-- Royal Navy = Kangtorp Choeung Tek (2000; RSSSF: "= Navy");
+- Royal Navy (Camboja) = Kangtorp Choeung Tek (2000; RSSSF: "= Navy");
 - Siem Reap Province: o "Siem Reap" de 2000 e o de 2005 (o time da província);
 - Kampong Cham (2019) = Kampong Cham Province (campeão de 1988): a lista de campeões da Wikipédia liga o título de 1988
   ao Kampong Cham FC (a confirmar: os dois são o time da província; "Klœ̆b Băltoăt Khétt Kâmpóng Cham", o clube da
@@ -118,7 +120,7 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Rithy Sen": ("Phnom Penh", "Phnom Penh", "CAM"),
     "Royal Cambodian Armed Forces": ("Phnom Penh", "Phnom Penh", "CAM"),
     "Royal Dolphins": ("Phnom Penh", "Phnom Penh", "CAM"),
-    "Royal Navy": ("Phnom Penh", "Phnom Penh", "CAM"),
+    "Royal Navy (Camboja)": ("Phnom Penh", "Phnom Penh", "CAM"),
     "Sala Vekvoeun Yothes": ("Phnom Penh", "Phnom Penh", "CAM"),
     "Senate Secretariat": ("Phnom Penh", "Phnom Penh", "CAM"),
     "Siem Reap Province": ("Siem Reap", "Siem Reap", "CAM"),
@@ -151,7 +153,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(western (university|phnom penh)|sparta (cambodia|phnom penh))$", "Western Phnom Penh"),
     (r"^(electricite (de|du) cambodge|edc|edl)$", "Électricité du Cambodge"),
     (r"^(bati (academy|youth)( u 18)?|national sports academy)$", "Bati Academy"),
-    (r"^(kangtorp choeung tek|royal navy)$", "Royal Navy"),
+    (r"^(kangtorp choeung tek|royal navy)$", "Royal Navy (Camboja)"),
     (r"^(siem reap|seam reap|siem reap province)$", "Siem Reap Province"),
     (r"^kampong cham( province)?$", "Kampong Cham"),
     (r"^(kirivong sok sen chey|kirivong sok)$", "Kirivong Sok Sen Chey"),

@@ -42,7 +42,8 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_cam import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, AWD_SEM_GOLS, JOGO_CORRIGE, OGOL_CORRIGE, SUSPENSO, TABELA_RSSSF, TEXTO_TEMPORADA  # noqa: E402
+from explicacoes import (ARTILHEIRO_FONTE, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, OGOL_CORRIGE, REBAIXADO_NOTA, SUSPENSO, TABELA_RSSSF,  # noqa: E402
+                         TEXTO_TEMPORADA)
 from ler_rsssf import anos, entre  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -564,6 +565,10 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             obs_linha[x["clube"]] = (f"saldo real {real.group(1)}{real.group(2)} (RSSSF; os gols da tabela são os dos jogos "
                                      "com placar conhecido" + (f", faltam os de {real.group(3)} jogo(s)" if real.group(3) else "")
                                      + ")")
+        if (tp, x["clube"]) in REBAIXADO_NOTA:   # o rebaixado que a linha da tabela não marca; quem caiu e ficou
+            marca, nota_r = REBAIXADO_NOTA[(tp, x["clube"])]
+            caiu = caiu or marca
+            obs_linha[x["clube"]] = "; ".join(o for o in (obs_linha.get(x["clube"]), nota_r) if o)
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
@@ -724,7 +729,10 @@ def main() -> None:
         for chave_nome, chave_clube in (("nome_campeao", "campeao"), ("nome_vice", "vice")):   # a lista de campeões
             if of.get(chave_nome) and of.get(chave_clube):
                 nomes_fonte[of[chave_clube]]["rsssf"].add((of[chave_nome], ini))
-        if gols_ed and autores_ed >= 0.95 * gols_ed:
+        if tp in ARTILHEIRO_FONTE:   # o artilheiro publicado em duas fontes que batem (D-75, CAM1-005)
+            for jogador, clube_, gols_ in ARTILHEIRO_FONTE[tp][0]:
+                ar_l.append({"temporada": tp, "jogador": jogador, "clube": clube_, "gols": gols_, "fonte": ARTILHEIRO_FONTE[tp][1]})
+        elif gols_ed and autores_ed >= 0.95 * gols_ed:
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:

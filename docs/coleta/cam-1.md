@@ -29,7 +29,8 @@ globalsportsarchive (os jogos de 2009 em diante; 2006 a 2008 sem jogos): não de
 (04/09, não 04/08).
 
 **Clubes:** 53, todos do Camboja. Nome atual, sem o patrocinador ("Tiffy Army", "Metfone") e sem o "FC";
-"Military Police de Phnom Penh" (o nome já é de um clube de Uganda). Identidade pela regra D-29 a, pelos artigos dos
+"Military Police de Phnom Penh" (o nome já é de um clube de Uganda) e "Royal Navy (Camboja)" (o "Royal Navy" é o do de
+Auckland no banco). Identidade pela regra D-29 a, pelos artigos dos
 clubes na Wikipédia e pelas notas da RSSSF (motivos no `coleta/cam-1/clubes_cam.py`): Phnom Penh Crown = Samart United
 = Hello United = Phnom Penh United = Phnom Penh Empire; Nagaworld = Naga Corp; Royal Cambodian Armed Forces = Ministry
 of Defense (campeão de 1985, 1986 e 1993; a RSSSF conta à parte) = Kang Yothipoi Khemara Phumin = National Defense
@@ -50,8 +51,11 @@ observação (D-228: 33 jogos, 2005 7, 2006 14, 2008 12). Jogos: a RSSSF; o ogol
 2012 (a RSSSF só tem a tabela), e para conferir. Correções com prova em `coleta/cam-1/explicacoes.py`. Classificação: a
 tabela final da RSSSF, com o campeão em cima; nas de playoff, a final, o 3º lugar, os semifinalistas (pela posição na
 primeira fase) e depois a primeira fase, com os números da primeira fase; nas acumuladas, as tabelas finais dos grupos
-e o resto da fase regular. Pontos por vitória tirados da tabela. Rebaixado: o marcado na tabela. Artilheiro: a soma dos
-gols com autor quando ao menos 95% dos gols têm autor (nenhuma edição chega a isso).
+e o resto da fase regular. Pontos por vitória tirados da tabela. Rebaixado: o marcado na tabela e, com a nota da prova,
+o que a tabela não marca (2011 pela Wikipédia en e a temporada seguinte; 2019 pela nota da RSSSF); quem caiu e ficou pela
+desistência de outro fica rebaixado, com a nota (D-269; explicacoes.REBAIXADO_NOTA, 30/12/2026). Artilheiro: o
+publicado, só onde duas fontes dão o mesmo nome e os mesmos gols (D-75: RSSSF ou transfermarkt com a Wikipédia en; 2005,
+2009, 2014, 2024/25 e 2025/26; explicacoes.ARTILHEIRO_FONTE); a soma dos gols com autor não chega a 95% em nenhuma.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à parte) e contra a matriz da Wikipédia.
@@ -218,6 +222,7 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 - primeira fase: 26 jogos na RSSSF (a página não tem os outros).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff).
 - 7 jogo(s) com só o intervalo de datas na página ("[Jul 16,17]"): sem data, com a nota "data entre ..." na observação do jogo (D-228).
+- Artilheiro: Hok Sochivorn (Phnom Penh Crown), 22.
 
 ### 2006
 
@@ -248,6 +253,7 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 - Jogos: RSSSF.
 - a lista da RSSSF dá o mesmo clube como mandante nos dois turnos em 33 dos 45 pares; sem outra fonte com os jogos (o ogol e a Wikipédia de 2009 não têm): fica como na RSSSF, e o mando não é confiável; o globalsportsarchive (conferido em 26/12/2026) dá os mesmos 90 jogos, com o mesmo mando e a mesma data (cópia da RSSSF: não decide).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff).
+- Artilheiro: Justine Uche Prince (Wat Phnom), 21.
 
 ### 2010
 
@@ -291,6 +297,7 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 - ogol: 101 placares iguais, 0 diferentes.
 - ogol (mando trocado): 31 placares iguais, 0 diferentes.
 - Diferenças: 2014-02-01 Angkor Tiger 2-1 Boeung Ket (mando trocado no ogol: Boeung Ket 1-2 Angkor Tiger); 2014-02-01 Kirivong Sok Sen Chey 0-0 Nagaworld (mando trocado no ogol: Nagaworld 0-0 Kirivong Sok Sen Chey); 2014-02-01 Albirex Niigata Phnom Penh 2-6 Preah Khan Reach Svay Rieng (mando trocado no ogol: Preah Khan Reach Svay Rieng 6-2 Albirex Niigata Phnom Penh); 2014-02-02 Royal Cambodian Armed Forces 1-1 Phnom Penh Crown (mando trocado no ogol: Phnom Penh Crown 1-1 Royal Cambodian Armed Forces); 2014-02-02 MOI Kompong Dewa 1-1 Build Bright United (mando trocado no ogol: Build Bright United 1-1 MOI Kompong Dewa); 2014-02-08 Nagaworld 5-0 Build Bright United (mando trocado no ogol: Build Bright United 0-5 Nagaworld); 2014-02-08 Angkor Tiger 8-1 Albirex Niigata Phnom Penh (mando trocado no ogol: Albirex Niigata Phnom Penh 1-8 Angkor Tiger); 2014-02-22 Kirivong Sok Sen Chey 1-1 Asia Euro United (mando trocado no ogol: Asia Euro United 1-1 Kirivong Sok Sen Chey); 2014-02-22 Phnom Penh Crown 1-3 Boeung Ket (mando trocado no ogol: Boeung Ket 3-1 Phnom Penh Crown); 2014-02-23 Nagaworld 2-0 Albirex Niigata Phnom Penh (mando trocado no ogol: Albirex Niigata Phnom Penh 0-2 Nagaworld); 2014-04-06 Royal Cambodian Armed Forces 1-7 Boeung Ket (mando trocado no ogol: Boeung Ket 7-1 Royal Cambodian Armed Forces); 2014-05-21 Preah Khan Reach Svay Rieng 3-3 Phnom Penh Crown (mando trocado no ogol: Phnom Penh Crown 3-3 Preah Khan Reach Svay Rieng); 2014-05-10 Albirex Niigata Phnom Penh 0-3 Build Bright United (mando trocado no ogol: Build Bright United 3-0 Albirex Niigata Phnom Penh); 2014-05-10 Angkor Tiger 1-0 Kirivong Sok Sen Chey (mando trocado no ogol: Kirivong Sok Sen Chey 0-1 Angkor Tiger); 2014-05-10 Royal Cambodian Armed Forces 2-0 MOI Kompong Dewa (mando trocado no ogol: MOI Kompong Dewa 0-2 Royal Cambodian Armed Forces); 2014-05-10 Western Phnom Penh 0-1 Phnom Penh Crown (mando trocado no ogol: Phnom Penh Crown 1-0 Western Phnom Penh); 2014-05-11 Asia Euro United 1-1 Nagaworld (mando trocado no ogol: Nagaworld 1-1 Asia Euro United); 2014-06-04 Boeung Ket 2-1 Preah Khan Reach Svay Rieng (mando trocado no ogol: Preah Khan Reach Svay Rieng 1-2 Boeung Ket); 2014-05-17 MOI Kompong Dewa 5-0 Kirivong Sok Sen Chey (mando trocado no ogol: Kirivong Sok Sen Chey 0-5 MOI Kompong Dewa); 2014-05-17 Angkor Tiger 0-1 Build Bright United (mando trocado no ogol: Build Bright United 1-0 Angkor Tiger); 2014-05-18 Royal Cambodian Armed Forces 2-1 Nagaworld (mando trocado no ogol: Nagaworld 1-2 Royal Cambodian Armed Forces); 2014-05-24 Boeung Ket 2-1 Angkor Tiger (mando trocado no ogol: Angkor Tiger 1-2 Boeung Ket); 2014-05-25 Phnom Penh Crown 2-1 Royal Cambodian Armed Forces (mando trocado no ogol: Royal Cambodian Armed Forces 1-2 Phnom Penh Crown); 2014-05-25 Build Bright United 0-1 MOI Kompong Dewa (mando trocado no ogol: MOI Kompong Dewa 1-0 Build Bright United); 2014-06-11 Preah Khan Reach Svay Rieng 3-0 Albirex Niigata Phnom Penh (mando trocado no ogol: Albirex Niigata Phnom Penh 0-3 Preah Khan Reach Svay Rieng); 2014-05-31 Albirex Niigata Phnom Penh 1-1 Angkor Tiger (mando trocado no ogol: Angkor Tiger 1-1 Albirex Niigata Phnom Penh); 2014-06-11 Build Bright United 1-1 Nagaworld (mando trocado no ogol: Nagaworld 1-1 Build Bright United); 2014-06-14 Kirivong Sok Sen Chey 1-4 Angkor Tiger (mando trocado no ogol: Angkor Tiger 4-1 Kirivong Sok Sen Chey); 2014-06-15 Preah Khan Reach Svay Rieng 2-1 Boeung Ket (mando trocado no ogol: Boeung Ket 1-2 Preah Khan Reach Svay Rieng); 2014-06-15 Nagaworld 3-1 Asia Euro United (mando trocado no ogol: Asia Euro United 1-3 Nagaworld); 2014-07-27 Boeung Ket 1-2 Phnom Penh Crown (mando trocado no ogol: Phnom Penh Crown 2-1 Boeung Ket).
+- Artilheiro: Dzarma Bata (Preah Khan Reach Svay Rieng), 23.
 
 ### 2015
 
@@ -391,6 +398,7 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 - classificação: o grupo do título (1º ao 6º) e o do rebaixamento (7º ao 11º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo.
 - ogol: 151 placares iguais, 0 diferentes.
 - tabela da Wikipédia: 11 placares iguais, 0 diferentes.
+- Artilheiro: Andrés Nieto (Phnom Penh Crown), 21; Ramon Tanque (Visakha), 21.
 
 ### 2025/26
 
@@ -400,3 +408,4 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 - classificação: o grupo do título (1º ao 6º) e o do rebaixamento (7º ao 11º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo.
 - ogol: 159 placares iguais, 0 diferentes.
 - tabela da Wikipédia: 11 placares iguais, 0 diferentes.
+- Artilheiro: Kwame Peprah (Preah Khan Reach Svay Rieng), 24.

@@ -46,7 +46,8 @@ globalsportsarchive (os jogos de 2009 em diante; 2006 a 2008 sem jogos): não de
 (04/09, não 04/08).
 
 **Clubes:** {n_cl}, todos do Camboja. Nome atual, sem o patrocinador ("Tiffy Army", "Metfone") e sem o "FC";
-"Military Police de Phnom Penh" (o nome já é de um clube de Uganda). Identidade pela regra D-29 a, pelos artigos dos
+"Military Police de Phnom Penh" (o nome já é de um clube de Uganda) e "Royal Navy (Camboja)" (o "Royal Navy" é o do de
+Auckland no banco). Identidade pela regra D-29 a, pelos artigos dos
 clubes na Wikipédia e pelas notas da RSSSF (motivos no `coleta/cam-1/clubes_cam.py`): Phnom Penh Crown = Samart United
 = Hello United = Phnom Penh United = Phnom Penh Empire; Nagaworld = Naga Corp; Royal Cambodian Armed Forces = Ministry
 of Defense (campeão de 1985, 1986 e 1993; a RSSSF conta à parte) = Kang Yothipoi Khemara Phumin = National Defense
@@ -67,8 +68,11 @@ observação (D-228: {n228}). Jogos: a RSSSF; o ogol em 2011 e na primeira fase 
 2012 (a RSSSF só tem a tabela), e para conferir. Correções com prova em `coleta/cam-1/explicacoes.py`. Classificação: a
 tabela final da RSSSF, com o campeão em cima; nas de playoff, a final, o 3º lugar, os semifinalistas (pela posição na
 primeira fase) e depois a primeira fase, com os números da primeira fase; nas acumuladas, as tabelas finais dos grupos
-e o resto da fase regular. Pontos por vitória tirados da tabela. Rebaixado: o marcado na tabela. Artilheiro: a soma dos
-gols com autor quando ao menos 95% dos gols têm autor (nenhuma edição chega a isso).
+e o resto da fase regular. Pontos por vitória tirados da tabela. Rebaixado: o marcado na tabela e, com a nota da prova,
+o que a tabela não marca (2011 pela Wikipédia en e a temporada seguinte; 2019 pela nota da RSSSF); quem caiu e ficou pela
+desistência de outro fica rebaixado, com a nota (D-269; explicacoes.REBAIXADO_NOTA, 30/12/2026). Artilheiro: o
+publicado, só onde duas fontes dão o mesmo nome e os mesmos gols (D-75: RSSSF ou transfermarkt com a Wikipédia en; 2005,
+2009, 2014, 2024/25 e 2025/26; explicacoes.ARTILHEIRO_FONTE); a soma dos gols com autor não chega a 95% em nenhuma.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à parte) e contra a matriz da Wikipédia.

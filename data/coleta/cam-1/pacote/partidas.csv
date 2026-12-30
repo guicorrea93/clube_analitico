@@ -6,15 +6,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0001,2005,Primeira fase,,,,,Phnom Penh Crown,Military Police de Phnom Penh,2,1,,,,,,,RSSSF,cambod05,,
 2005-0002,2005,Primeira fase,,,,,Phnom Penh Crown,Koh Kong Province,2,2,,,,,,,RSSSF,cambod05,,
 2005-0003,2005,Primeira fase,,,,,Royal Cambodian Armed Forces,Siem Reap Province,8,1,,,,,,,RSSSF,cambod05,,
-2005-0004,2005,Primeira fase,,,,,Royal Navy,Khemara Keila,0,1,,,,,,,RSSSF,cambod05,,
+2005-0004,2005,Primeira fase,,,,,Royal Navy (Camboja),Khemara Keila,0,1,,,,,,,RSSSF,cambod05,,
 2005-0005,2005,Primeira fase,,13,,,Siem Reap Province,Kandal Province,2,2,,,,,,,RSSSF,cambod05,,
 2005-0006,2005,Primeira fase,,14,,,Phnom Penh Crown,Royal Cambodian Armed Forces,5,2,,,,,,,RSSSF,cambod05,,
 2005-0007,2005,Primeira fase,,14,,,Khemara Keila,Koh Kong Province,4,0,,,,,,,RSSSF,cambod05,,
 2005-0008,2005,Primeira fase,,17,,,Phnom Penh Crown,General Logistics,7,3,,,,,,,RSSSF,cambod05,,
 2005-0009,2005,Primeira fase,,17,,,Royal Cambodian Armed Forces,Siem Reap Province,2,1,,,,,,,RSSSF,cambod05,,
 2005-0010,2005,Primeira fase,,17,,,Nagaworld,Kandal Province,5,1,,,,,,,RSSSF,cambod05,,
-2005-0011,2005,Primeira fase,,17,,,Khemara Keila,Royal Navy,9,4,,,,,,,RSSSF,cambod05,,
-2005-0012,2005,Primeira fase,,1,2005-04-23,,Phnom Penh Crown,Royal Navy,6,0,,,,,,,RSSSF,cambod05,,
+2005-0011,2005,Primeira fase,,17,,,Khemara Keila,Royal Navy (Camboja),9,4,,,,,,,RSSSF,cambod05,,
+2005-0012,2005,Primeira fase,,1,2005-04-23,,Phnom Penh Crown,Royal Navy (Camboja),6,0,,,,,,,RSSSF,cambod05,,
 2005-0013,2005,Primeira fase,,1,2005-06-21,,Phnom Penh Crown,Royal Cambodian Armed Forces,1,2,,,,,,,RSSSF,cambod05,,
 2005-0014,2005,Primeira fase,,1,2005-06-21,,Nagaworld,Kandal Province,5,1,,,,,,,RSSSF,cambod05,,
 2005-0015,2005,Primeira fase,,1,2005-06-21,,Khemara Keila,Koh Kong Province,5,1,,,,,,,RSSSF,cambod05,,
@@ -28,13 +28,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0023,2005,Primeira fase,,6,,,Khemara Keila,Nagaworld,1,1,,,,,,,RSSSF,cambod05,,data entre 16 e 17/07 (a página dá só o intervalo)
 2005-0024,2005,Primeira fase,,6,,,Military Police de Phnom Penh,Koh Kong Province,3,1,,,,,,,RSSSF,cambod05,,data entre 16 e 17/07 (a página dá só o intervalo)
 2005-0025,2005,Primeira fase,,6,,,Kandal Province,Siem Reap Province,5,2,,,,,,,RSSSF,cambod05,,data entre 16 e 17/07 (a página dá só o intervalo)
-2005-0026,2005,Primeira fase,,6,,,Royal Navy,Royal Cambodian Armed Forces,2,2,,,,,,,RSSSF,cambod05,,data entre 16 e 17/07 (a página dá só o intervalo)
+2005-0026,2005,Primeira fase,,6,,,Royal Navy (Camboja),Royal Cambodian Armed Forces,2,2,,,,,,,RSSSF,cambod05,,data entre 16 e 17/07 (a página dá só o intervalo)
 2005-0027,2005,Semifinais,,,,,Phnom Penh Crown,Nagaworld,4,2,,,,,,,RSSSF,cambod05,,data entre 5 e 6/10 (a página dá só o intervalo)
 2005-0028,2005,Semifinais,,,,,Khemara Keila,Military Police de Phnom Penh,2,1,,,,,,,RSSSF,cambod05,,data entre 5 e 6/10 (a página dá só o intervalo)
 2005-0029,2005,Disputa do 3º lugar,,,,,Military Police de Phnom Penh,Nagaworld,3,0,,,,,,,RSSSF,cambod05,,
 2005-0030,2005,Final,,,2005-10-09,,Khemara Keila,Phnom Penh Crown,3,0,,,,,,,RSSSF,cambod05,,
 2006-0001,2006,Primeira fase,,1,2006-03-04,,Khemara Keila,Phnom Penh Crown,1,1,,,,,,,RSSSF,cambod06,,
-2006-0002,2006,Primeira fase,,1,2006-03-04,,Royal Cambodian Armed Forces,Royal Navy,4,0,,,,,,,RSSSF,cambod06,,
+2006-0002,2006,Primeira fase,,1,2006-03-04,,Royal Cambodian Armed Forces,Royal Navy (Camboja),4,0,,,,,,,RSSSF,cambod06,,
 2006-0003,2006,Primeira fase,,1,2006-03-04,,Koh Kong Province,General Logistics,2,0,,,,,,,RSSSF,cambod06,,
 2006-0004,2006,Primeira fase,,1,2006-03-04,,Keila Rith,Khmer Empire,5,1,,,,,,,RSSSF,cambod06,,
 2006-0005,2006,Primeira fase,,1,2006-03-04,,Nagaworld,Military Police de Phnom Penh,4,4,,,,,,,RSSSF,cambod06,,
@@ -45,10 +45,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0010,2006,Primeira fase,,3,,,Khemara Keila,Khmer Empire,9,1,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 18 e 19/03 (a página dá só o intervalo)"
 2006-0011,2006,Primeira fase,,3,,,Nagaworld,Keila Rith,2,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 18 e 19/03 (a página dá só o intervalo)"
 2006-0012,2006,Primeira fase,,3,,,Phnom Penh Crown,Royal Cambodian Armed Forces,3,1,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 18 e 19/03 (a página dá só o intervalo)"
-2006-0013,2006,Primeira fase,,3,,,Koh Kong Province,Royal Navy,3,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 18 e 19/03 (a página dá só o intervalo)"
+2006-0013,2006,Primeira fase,,3,,,Koh Kong Province,Royal Navy (Camboja),3,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 18 e 19/03 (a página dá só o intervalo)"
 2006-0014,2006,Primeira fase,,3,,,Military Police de Phnom Penh,General Logistics,5,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 18 e 19/03 (a página dá só o intervalo)"
 2006-0015,2006,Primeira fase,,4,,,Khemara Keila,Koh Kong Province,4,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 25 e 26/03 (a página dá só o intervalo)"
-2006-0016,2006,Primeira fase,,4,,,Nagaworld,Royal Navy,7,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 25 e 26/03 (a página dá só o intervalo)"
+2006-0016,2006,Primeira fase,,4,,,Nagaworld,Royal Navy (Camboja),7,0,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 25 e 26/03 (a página dá só o intervalo)"
 2006-0017,2006,Primeira fase,,4,,,Phnom Penh Crown,General Logistics,8,1,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 25 e 26/03 (a página dá só o intervalo)"
 2006-0018,2006,Primeira fase,,4,,,Keila Rith,Military Police de Phnom Penh,5,1,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 25 e 26/03 (a página dá só o intervalo)"
 2006-0019,2006,Primeira fase,,4,,,Khmer Empire,Royal Cambodian Armed Forces,5,3,,,,,,,RSSSF,cambod06,,"mando incerto (RSSSF: ""home/away unclear""); data entre 25 e 26/03 (a página dá só o intervalo)"

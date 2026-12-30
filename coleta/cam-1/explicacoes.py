@@ -107,3 +107,41 @@ SUSPENSO: dict = {
     # "Asia Euro United abd Boeung Ket [abandoned at 0-0 after 20' due to heavy rain]" (Aug 16)
     ("2020", "Asia Euro United", "Boeung Ket", "2020-08-17"): ("2020-08-16", "2020-08-17"),
 }
+# os rebaixados que a linha da tabela da RSSSF não marca e a nota de quem caiu e ficou (revisão de 30/12/2026, CAM1-001,
+# CAM1-002 e CAM1-003): (temporada, clube) -> (marca rebaixado, nota com a prova)
+REBAIXADO_NOTA: dict = {
+    ("2011", "Prek Pra Keila"): (True, "rebaixado: a Wikipédia en (2011 Cambodian League, \"result9=R\", \"Relegation\"); "
+                                       "não está na 1ª divisão de 2012 (RSSSF cambod2012: entram Boeung Ket e Western Phnom "
+                                       "Penh); a RSSSF cambod2011 não marca"),
+    ("2011", "Rithy Sen"): (True, "rebaixado: a Wikipédia en (2011 Cambodian League, \"result10=R\", \"Relegation\"); não "
+                                  "está na 1ª divisão de 2012 (RSSSF cambod2012: entram Boeung Ket e Western Phnom Penh); a "
+                                  "RSSSF cambod2011 não marca"),
+    ("2019", "Kampong Cham"): (True, "rebaixado: RSSSF cambod2019, \"NB: eventually only Kampong Cham were relegated\"; a "
+                                     "Wikipédia en dá \"Relegation to 2020 Cambodian Second League\"; não está na 1ª divisão "
+                                     "de 2020"),
+    ("2008", "Phuchung Neak"): (False, "caiu no campo (D-269) e ficou na 1ª divisão em 2009 pela desistência do Kampot FC, "
+                                       "promovido (RSSSF cambod08: \"as Kampot withdrew, Phuchung Neak remain in CPL for "
+                                       "2009\")"),
+    ("2015", "Western Phnom Penh"): (False, "caiu no campo (D-269) e ficou na 1ª divisão em 2016 pela desistência do Build "
+                                            "Bright United (RSSSF cambod2016: \"NB: Build Bright United withdrew\")"),
+}
+# o artilheiro publicado, só onde duas fontes dão o mesmo nome e os mesmos gols (D-75; revisão de 30/12/2026, CAM1-005):
+# temporada -> ([(jogador, clube, gols)], fontes). A Wikipédia en dá o artilheiro de 2005 e de 2008 a 2025/26; a 2ª fonte:
+# a RSSSF (só 2005, 2009 e 2014 têm "Topscorer") e o transfermarkt (torschuetzenliste KHM1; tabela só em 2020, 2022,
+# 2023/24, 2024/25 e 2025/26, cópia em data/cache/tm-cam-1/). Não batem (ficam sem artilheiro): 2020 (en Privat Mbarga
+# 16, transfermarkt 15), 2022 (en Marcus Haber 25, tm 24) e 2023/24 (en Marcus Haber 31, tm 29); os outros anos têm uma
+# fonte só
+ARTILHEIRO_FONTE: dict = {
+    "2005": ([("Hok Sochivorn", "Phnom Penh Crown", 22)],
+             "RSSSF cambod05 (\"Topscorer: 22 Hok Sochivorn (Hello United)\") e Wikipédia en (\"Hok Sochivorn (22 goals)\")"),
+    "2009": ([("Justine Uche Prince", "Wat Phnom", 21)],
+             "RSSSF cambod09 (\"21 Justine Uch Prince (Spark FC)\") e Wikipédia en (\"Justine Uche Prince\", Spark FC, 21)"),
+    "2014": ([("Dzarma Bata", "Preah Khan Reach Svay Rieng", 23)],
+             "RSSSF cambod2014 (\"Topscorer: 23 Dzarma Bata (Svay Rieng)\") e Wikipédia en (\"Dzarma Bata (23 goals)\")"),
+    "2024/25": ([("Andrés Nieto", "Phnom Penh Crown", 21), ("Ramon Tanque", "Visakha", 21)],
+                "Wikipédia en (\"Top scorers\": Andres Nieto e Ramon Tanque, 21) e transfermarkt (KHM1 2024/25: Ramon "
+                "Tanque e Andrés Nieto, 21)"),
+    "2025/26": ([("Kwame Peprah", "Preah Khan Reach Svay Rieng", 24)],
+                "Wikipédia en (\"Kwame Peprah (24 goals)\", PKR Svay Rieng) e transfermarkt (KHM1 2025/26: Kwame Peprah, "
+                "Svay Rieng, 24)"),
+}
