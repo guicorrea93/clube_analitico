@@ -54,6 +54,12 @@ final da RSSSF, com o campeão em cima. 3 pontos por vitória em todas as ediç�
 de jogo da Wikipédia (2013 em diante; só nos jogos com o mesmo placar e com o autor de todos os gols) e a RSSSF (2002/03 e
 2008/09, poucos jogos). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 
+**Regras comuns da Ásia (recado da revisão de 30/12/2026):** o dia com "?" da página fica, com "data incerta (a página:
+25/08?)" (D-246; 2014, Manaw Myay x Zwekapin United); o jogo abandonado e completado depois ("[second half]") é um jogo
+só, com a data do início e "suspenso em ... e completado em ..." (D-259; 2018, Yangon United x Hantharwady United, e
+2024/25, Yadanarbon x ISPE); o abandonado e jogado de novo ("[replay]") fica com o de novo. Sem intervalo de datas
+(D-228) na liga. Todas as edições são de fase única (a ordem não muda).
+
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições com todos os jogos); a tabela
 da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 

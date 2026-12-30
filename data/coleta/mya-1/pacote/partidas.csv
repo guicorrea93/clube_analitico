@@ -936,7 +936,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0111,2014,Liga,,19,2014-08-24,,Shan United,Chin United,2,3,,,,"Bogyoke Aung San Stadium, Yangon",,,RSSSF,myan2014,,
 2014-0112,2014,Liga,,19,2014-08-24,,Nay Pyi Taw,Yangon United,0,1,,,,"Paung Laung Stadium, Naypyidaw",,,RSSSF,myan2014,,
 2014-0113,2014,Liga,,19,2014-08-25,,Zeyar Shwe Myay,Yadanarbon,1,3,,,,"Monywa Stadium, Monywa",,,RSSSF,myan2014,,
-2014-0114,2014,Liga,,19,2014-08-25,,Manaw Myay,Zwekapin United,1,1,,,,"Thuwunna Stadium, Yangon",,,RSSSF,myan2014,,
+2014-0114,2014,Liga,,19,2014-08-25,,Manaw Myay,Zwekapin United,1,1,,,,"Thuwunna Stadium, Yangon",,,RSSSF,myan2014,,data incerta (a página: 25/08?)
 2014-0115,2014,Liga,,21,2014-08-27,,Yadanarbon,Ayeyawady United,2,0,,,,,,,RSSSF,myan2014,,
 2014-0116,2014,Liga,,21,2014-08-28,,Nay Pyi Taw,Zwekapin United,1,4,,,,"Paung Laung Stadium, Naypyidaw",,,RSSSF,myan2014,,
 2014-0117,2014,Liga,,20,2014-09-12,,Ayeyawady United,Zwekapin United,3,2,,,,"Bogyoke Aung San Stadium, Yangon",,,RSSSF,myan2014,,
@@ -1470,7 +1470,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0117,2018,Liga,,13,2018-07-18,,Magwe,Myawady,3,1,,,,"Thuwunna Stadium, Yangon",,,RSSSF,myan2018,,
 2018-0118,2018,Liga,,13,2018-07-22,,Shan United,Zwekapin United,1,1,,,,"Taunggyi Stadium, Taunggyi",,,RSSSF,myan2018,,
 2018-0119,2018,Liga,,13,2018-07-22,,Ayeyawady United,Yadanarbon,2,1,,,,"Ayar stadium, Pathein",,,RSSSF,myan2018,,
-2018-0120,2018,Liga,,13,2018-09-11,,Yangon United,Hantharwady United,0,1,,,,,,,RSSSF,myan2018,,
+2018-0120,2018,Liga,,13,2018-07-22,,Yangon United,Hantharwady United,0,1,,,,,,,RSSSF,myan2018,,suspenso em 22/07/2018 e completado em 11/09/2018
 2018-0121,2018,Liga,,21,2018-09-14,,Yangon United,Myawady,4,1,,,,"YUSC Stadium, Yangon",,,RSSSF,myan2018,,
 2018-0122,2018,Liga,,21,2018-09-14,,Rakhine United,Shan United,0,2,,,,"Thuwunna Stadium, Yangon",,,RSSSF,myan2018,,
 2018-0123,2018,Liga,,21,2018-09-14,,Hantharwady United,Yadanarbon,2,2,,,,"Grand Royal Stadium, Bago",,,RSSSF,myan2018,,
@@ -1992,7 +1992,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202425-0063,2024/25,Liga,,11,2024-09-22,,Dagon Port,ISPE,0,0,,,,"Thuwunna Stadium, Yangon",,,RSSSF,myan2024,,
 202425-0064,2024/25,Liga,,11,2024-09-23,,Rakhine United,Hantharwady United,0,4,,,,"Taunggyi Stadium, Taunggyi",,,RSSSF,myan2024,,
 202425-0065,2024/25,Liga,,11,2024-09-23,,Thitsar Arman,Yangon United,1,2,,,,"Thuwunna Stadium, Yangon",,,RSSSF,myan2024,,
-202425-0066,2024/25,Liga,,9,2024-09-26,,Yadanarbon,ISPE,1,1,,,,,,,RSSSF,myan2024,,
+202425-0066,2024/25,Liga,,9,2024-09-06,,Yadanarbon,ISPE,1,1,,,,,,,RSSSF,myan2024,,suspenso em 06/09/2024 e completado em 26/09/2024
 202425-0067,2024/25,Liga,,12,2024-10-19,,Shan United,Ayeyawady United,2,0,,,,,,,RSSSF,myan2024,,
 202425-0068,2024/25,Liga,,12,2024-10-19,,Yangon United,Dagon Port,5,1,,,,"YUSC, Yangon",,,RSSSF,myan2024,,
 202425-0069,2024/25,Liga,,12,2024-10-19,,Hantharwady United,Sagaing United,3,2,,,,"Thuwunna Stadium, Yangon",,,RSSSF,myan2024,,
