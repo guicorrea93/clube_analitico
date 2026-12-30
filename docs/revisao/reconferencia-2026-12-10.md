@@ -646,3 +646,13 @@ Abertos por dono: Europa 141, Brasil 77, banco e painel 72, América do Sul 58, 
 
 `achados.csv` em 30/12 (3): 3401 achados, 383 abertos (31 altos, 130 médios, 222 baixos), 2531 corrigidos, 487 `nao-e-erro`.
 Abertos por dono: Europa 141, Brasil 77, banco e painel 72, América do Sul 39, Ásia 22, África 20, Oceania 6, CONCACAF 6.
+
+## 36. Oceania: parecer de 30/12 e fontes dos 4 abertos (e3b124fb), reconferência de 30/12/2026
+
+- **OC14:** 6 ids: 3 corrigidos (RC5-451, RC5-452, NZL2-009), FIJC-002 `nao-e-erro` (prova nova), 2 abertos (NZLC-005 em parte,
+  NZL1-004); D-246 certa nas 135 notas; nenhuma regressão. Os dois "para decidir" a regra decide (fica a base com a divergência;
+  D-245 na semifinal de 2001). Novos RC5-471 a 473 (baixos). As 19 recarregam pelo e3b124fb2.
+- Recados: 30/12 (2) à Oceania e 30/12 (4) ao agente 1.
+
+`achados.csv` em 30/12 (4): 3404 achados, 382 abertos (31 altos, 129 médios, 222 baixos), 2534 corrigidos, 488 `nao-e-erro`.
+Abertos por dono: Europa 141, Brasil 77, banco e painel 72, América do Sul 39, Ásia 22, África 20, CONCACAF 6, Oceania 5.

@@ -1,0 +1,415 @@
+===== nzl-1 =====
+  partidas 7849 -> 7849; saíram []; entraram []
+  RESUMO linhas mudadas 0; D-246 puras 0; colunas {}; mando/placar/clube mudou []; perderam data: []
+  gols 2894 -> 2898
+    + ('1994-0274', 'Napier City Rovers', '', '', '', 'contra', 'Ultimate NZ Soccer')
+    + ('1994-0274', 'North Shore United', 'M Elrick', '', '', 'normal', 'Ultimate NZ Soccer')
+    + ('1994-0274', 'North Shore United', 'S Nickson', '', '', 'normal', 'Ultimate NZ Soccer')
+    + ('1994-0274', 'North Shore United', 'S Nickson', '', '', 'normal', 'Ultimate NZ Soccer')
+  [conferencia] - {'temporada': '1994', 'jogos': '274', 'jogos_esperados': '302', 'tabelas_conferidas': '3', 'tabelas_divergentes': '0', 'gols': '957', 'gols_com_autor': '0', 'observacao': 'campeão North Shore United (RSSSF: North Shore United; Wikipédia: sem a informação); a fase nacional só tem a tabela final na RSSSF (os 28 jogos ficam de fora)'}
+  [conferencia] + {'temporada': '1994', 'jogos': '274', 'jogos_esperados': '302', 'tabelas_conferidas': '3', 'tabelas_divergentes': '0', 'gols': '957', 'gols_com_autor': '4', 'observacao': 'campeão North Shore United (RSSSF: North Shore United; Wikipédia: sem a informação); a fase nacional só tem a tabela final na RSSSF (os 28 jogos ficam de fora)'}
+===== nzl-2 =====
+  partidas 20670 -> 20670; saíram []; entraram []
+  1996-0271 Ashburton 0-3 Parklands [Ligas regionais]: visitante: 'Parklands' -> 'Parklands United'
+  1996-0280 Avon United 5-1 Parklands [Ligas regionais]: visitante: 'Parklands' -> 'Parklands United'
+  1996-0289 Burnside 3-0 Parklands [Ligas regionais]: visitante: 'Parklands' -> 'Parklands United'
+  1996-0298 University of Canterbury 2-1 Parklands [Ligas regionais]: visitante: 'Parklands' -> 'Parklands United'
+  1996-0307 Cashmere Wanderers 2-1 Parklands [Ligas regionais]: visitante: 'Parklands' -> 'Parklands United'
+  1996-0316 Kaiapoi Town 2-1 Parklands [Ligas regionais]: visitante: 'Parklands' -> 'Parklands United'
+  1996-0325 Northern Hearts 7-1 Parklands [Ligas regionais]: visitante: 'Parklands' -> 'Parklands United'
+  1996-0328 Parklands 6-0 Ashburton [Ligas regionais]: mandante: 'Parklands' -> 'Parklands United'
+  1996-0329 Parklands 0-4 Avon United [Ligas regionais]: mandante: 'Parklands' -> 'Parklands United'
+  1996-0330 Parklands 1-6 Burnside [Ligas regionais]: mandante: 'Parklands' -> 'Parklands United'
+  1996-0331 Parklands 0-2 University of Canterbury [Ligas regionais]: mandante: 'Parklands' -> 'Parklands United'
+  1996-0332 Parklands 2-5 Cashmere Wanderers [Ligas regionais]: mandante: 'Parklands' -> 'Parklands United'
+  1996-0333 Parklands 1-2 Kaiapoi Town [Ligas regionais]: mandante: 'Parklands' -> 'Parklands United'
+  1996-0334 Parklands 1-5 Northern Hearts [Ligas regionais]: mandante: 'Parklands' -> 'Parklands United'
+  1996-0335 Parklands - Timaru City [Ligas regionais]: mandante: 'Parklands' -> 'Parklands United'
+  1996-0336 Parklands 2-4 Western AFC [Ligas regionais]: mandante: 'Parklands' -> 'Parklands United'
+  1996-0344 Timaru City 3-2 Parklands [Ligas regionais]: visitante: 'Parklands' -> 'Parklands United'
+  1996-0353 Western AFC 5-1 Parklands [Ligas regionais]: visitante: 'Parklands' -> 'Parklands United'
+  2000-0447 Caversham 8-0 Northern Hearts [Ligas regionais]: rodada: '' -> '17' | data: '' -> '2000-07-22' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:FootballSouth_2000:1' -> 'unzs:FootballSouth_2000:1|rsssf:nz00:2142' | observacao: '' -> 'data e rodada da RSSSF'
+  2000-0493 Northern Hearts 1-3 Otago University [Ligas regionais]: rodada: '' -> '19' | data: '' -> '2000-08-05' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:FootballSouth_2000:6' -> 'unzs:FootballSouth_2000:6|rsssf:nz00:2161' | observacao: '' -> 'data e rodada da RSSSF'
+  2000-0511 Roslyn-Wakari 1-2 Northern Hearts [Ligas regionais]: rodada: '' -> '20' | data: '' -> '2000-08-12' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:FootballSouth_2000:8' -> 'unzs:FootballSouth_2000:8|rsssf:nz00:2166' | observacao: '' -> 'data e rodada da RSSSF'
+  2000-0529 Waihopai 0-3 Northern Hearts [Ligas regionais]: rodada: '' -> '18' | data: '' -> '2000-07-29' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:FootballSouth_2000:10' -> 'unzs:FootballSouth_2000:10|rsssf:nz00:2152' | observacao: '' -> 'data e rodada da RSSSF'
+  2002-0219 Western Suburbs 10-2 Wairarapa United [Ligas regionais]: rodada: '' -> '17' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2002:10' -> 'unzs:Capital_2002:10|rsssf:nz02:1409' | observacao: '' -> 'rodada da RSSSF; data entre 27 e 28/07 (a página dá só o intervalo)'
+  2002-0223 Gisborne City 3-2 Havelock North Wanderers [Ligas regionais]: rodada: '' -> '5' | data: '' -> '2002-05-25' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:CentralFootball_2002:1' -> 'unzs:CentralFootball_2002:1|rsssf:nz02:1084' | observacao: '' -> 'data e rodada da RSSSF'
+  2002-0232 Havelock North Wanderers 3-1 Gisborne City [Ligas regionais]: rodada: '' -> '14' | data: '' -> '2002-07-27' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:CentralFootball_2002:2' -> 'unzs:CentralFootball_2002:2|rsssf:nz02:1156' | observacao: '' -> 'data e rodada da RSSSF'
+  2002-0235 Havelock North Wanderers 4-3 Moturoa [Ligas regionais]: rodada: '' -> '12' | data: '' -> '2002-07-13' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:CentralFootball_2002:2' -> 'unzs:CentralFootball_2002:2|rsssf:nz02:1140' | observacao: '' -> 'data e rodada da RSSSF'
+  2002-0237 Havelock North Wanderers 3-0 Red Sox Riverside [Ligas regionais]: rodada: '' -> '16' | data: '' -> '2002-08-10' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:CentralFootball_2002:2' -> 'unzs:CentralFootball_2002:2|rsssf:nz02:1176' | observacao: '' -> 'data e rodada da RSSSF'
+  2002-0238 Havelock North Wanderers 3-3 Taradale [Ligas regionais]: rodada: '' -> '16' | data: '' -> '2002-08-11' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:CentralFootball_2002:2' -> 'unzs:CentralFootball_2002:2|rsssf:nz02:1184' | observacao: '' -> 'data e rodada da RSSSF'
+  2002-0242 Manawatu AFC B 3-1 Havelock North Wanderers [Ligas regionais]: rodada: '' -> '18' | data: '' -> '2002-08-25' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:CentralFootball_2002:3' -> 'unzs:CentralFootball_2002:3|rsssf:nz02:1207' | observacao: '' -> 'data e rodada da RSSSF'
+  2002-0260 Moturoa 0-5 Havelock North Wanderers [Ligas regionais]: rodada: '' -> '3' | data: '' -> '2002-05-11' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:CentralFootball_2002:5' -> 'unzs:CentralFootball_2002:5|rsssf:nz02:1070' | observacao: '' -> 'data e rodada da RSSSF'
+  2002-0269 Napier City Rovers B 0-1 Havelock North Wanderers [Ligas regionais]: rodada: '' -> '13' | data: '' -> '2002-07-20' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:CentralFootball_2002:6' -> 'unzs:CentralFootball_2002:6|rsssf:nz02:1151' | observacao: '' -> 'data e rodada da RSSSF'
+  2002-0278 Red Sox Riverside 0-5 Havelock North Wanderers [Ligas regionais]: rodada: '' -> '7' | data: '' -> '2002-06-08' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:CentralFootball_2002:7' -> 'unzs:CentralFootball_2002:7|rsssf:nz02:1103' | observacao: '' -> 'data e rodada da RSSSF'
+  2002-0287 Taradale 2-2 Havelock North Wanderers [Ligas regionais]: rodada: '' -> '1' | data: '' -> '2002-04-20' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:CentralFootball_2002:8' -> 'unzs:CentralFootball_2002:8|rsssf:nz02:1055' | observacao: '' -> 'data e rodada da RSSSF'
+  2002-0296 Wanganui City 2-6 Havelock North Wanderers [Ligas regionais]: rodada: '' -> '11' | data: '' -> '2002-07-06' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:CentralFootball_2002:9' -> 'unzs:CentralFootball_2002:9|rsssf:nz02:1136' | observacao: '' -> 'data e rodada da RSSSF'
+  2004-0191 Brooklyn Northern United 1-7 Western Suburbs [Ligas regionais]: rodada: '' -> '15' | data: '' -> '2004-07-17' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:1' -> 'unzs:Capital_2004:1|rsssf:nz04:816' | observacao: '' -> 'data e rodada da RSSSF'
+  2004-0200 Island Bay United 1-3 Western Suburbs [Ligas regionais]: rodada: '' -> '1' | data: '' -> '2004-04-03' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:2' -> 'unzs:Capital_2004:2|rsssf:nz04:695' | observacao: '' -> 'data e rodada da RSSSF'
+  2004-0209 Lower Hutt City 0-1 Western Suburbs [Ligas regionais]: rodada: '' -> '18' | data: '' -> '2004-08-07' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:3' -> 'unzs:Capital_2004:3|rsssf:nz04:846' | observacao: '' -> 'data e rodada da RSSSF'
+  2004-0218 Miramar Rangers 2-2 Western Suburbs [Ligas regionais]: rodada: '' -> '11' | data: '' -> '2004-06-19' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:4' -> 'unzs:Capital_2004:4|rsssf:nz04:784' | observacao: '' -> 'data e rodada da RSSSF'
+  2004-0227 Petone 0-1 Western Suburbs [Ligas regionais]: rodada: '' -> '5' | data: '' -> '2004-04-24' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:5' -> 'unzs:Capital_2004:5|rsssf:nz04:730' | observacao: '' -> 'data e rodada da RSSSF'
+  2004-0236 Tawa 2-4 Western Suburbs [Ligas regionais]: rodada: '' -> '3' | data: '' -> '2004-04-12' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:6' -> 'unzs:Capital_2004:6|rsssf:nz04:715' | observacao: '' -> 'data e rodada da RSSSF'
+  2004-0245 Waterside Karori 0-3 Western Suburbs [Ligas regionais]: rodada: '' -> '16' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:7' -> 'unzs:Capital_2004:7|rsssf:nz04:830' | observacao: '' -> 'rodada da RSSSF; data entre 24 e 25/07 (a página dá só o intervalo)'
+  2004-0263 Wellington United 0-1 Western Suburbs [Ligas regionais]: rodada: '' -> '8' | data: '' -> '2004-05-29' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:9' -> 'unzs:Capital_2004:9|rsssf:nz04:757' | observacao: '' -> 'data e rodada da RSSSF'
+  2004-0264 Western Suburbs 3-0 Brooklyn Northern United [Ligas regionais]: rodada: '' -> '6' | data: '' -> '2004-05-07' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:10' -> 'unzs:Capital_2004:10|rsssf:nz04:738' | observacao: '' -> 'data e rodada da RSSSF'
+  2004-0265 Western Suburbs 3-3 Island Bay United [Ligas regionais]: rodada: '' -> '10' | data: '' -> '2004-06-07' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:10' -> 'unzs:Capital_2004:10|rsssf:nz04:776' | observacao: '' -> 'data e rodada da RSSSF'
+  2004-0266 Western Suburbs 1-1 Lower Hutt City [Ligas regionais]: rodada: '' -> '9' | data: '' -> '2004-06-04' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:10' -> 'unzs:Capital_2004:10|rsssf:nz04:765' | observacao: '' -> 'data e rodada da RSSSF'
+  2004-0267 Western Suburbs 1-3 Miramar Rangers [Ligas regionais]: rodada: '' -> '2' | data: '' -> '2004-04-10' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:10' -> 'unzs:Capital_2004:10|rsssf:nz04:708' | observacao: '' -> 'data e rodada da RSSSF'
+  2004-0268 Western Suburbs 5-0 Petone [Ligas regionais]: rodada: '' -> '14' | data: '' -> '2004-07-09' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:10' -> 'unzs:Capital_2004:10|rsssf:nz04:807' | observacao: '' -> 'data e rodada da RSSSF'
+  2004-0269 Western Suburbs 6-2 Tawa [Ligas regionais]: rodada: '' -> '12' | data: '' -> '2004-06-25' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:10' -> 'unzs:Capital_2004:10|rsssf:nz04:791' | observacao: '' -> 'data e rodada da RSSSF'
+  2004-0270 Western Suburbs 1-1 Waterside Karori [Ligas regionais]: rodada: '' -> '7' | data: '' -> '2004-05-14' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:10' -> 'unzs:Capital_2004:10|rsssf:nz04:747' | observacao: '' -> 'data e rodada da RSSSF'
+  2004-0272 Western Suburbs 4-2 Wellington United [Ligas regionais]: rodada: '' -> '17' | data: '' -> '2004-07-31' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Capital_2004:10' -> 'unzs:Capital_2004:10|rsssf:nz04:840' | observacao: '' -> 'data e rodada da RSSSF'
+  2005-0141 Gisborne City 0-0 Western Suburbs [Ligas regionais]: rodada: '' -> '10' | data: '' -> '2005-06-06' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Central_2005:1' -> 'unzs:Central_2005:1|rsssf:nz05:1027' | observacao: '' -> 'data e rodada da RSSSF'
+  2005-0219 Western Suburbs 6-2 Napier City Rovers [Ligas regionais]: rodada: '' -> '12' | data: '' -> '2005-06-25' | fonte: 'Ultimate NZ Soccer' -> 'Ultimate NZ Soccer + RSSSF' | fonte_id: 'unzs:Central_2005:10' -> 'unzs:Central_2005:10|rsssf:nz05:1046' | observacao: '' -> 'data e rodada da RSSSF'
+  RESUMO linhas mudadas 52; D-246 puras 0; colunas {'visitante': 9, 'mandante': 9, 'rodada': 34, 'data': 32, 'fonte': 34, 'fonte_id': 34, 'observacao': 34}; mando/placar/clube mudou ['1996-0271', '1996-0280', '1996-0289', '1996-0298', '1996-0307', '1996-0316', '1996-0325', '1996-0328', '1996-0329', '1996-0330', '1996-0331', '1996-0332', '1996-0333', '1996-0334', '1996-0335', '1996-0336', '1996-0344', '1996-0353']; perderam data: []
+  gols 51 -> 51
+  [clubes] - {'clube': 'Papanui Redwood', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'unzs:Papanui Redwood:1999'}
+  [clubes] - {'clube': 'Papanui Working Mens Club', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'unzs:Papanui Working Mens Club:1979'}
+  [clubes] - {'clube': 'Parklands', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'unzs:Parklands:1996'}
+  [clubes] - {'clube': 'Parklands United', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'rsssf:Parklands United:2023-2024'}
+  [clubes] + {'clube': 'Papanui Redwood', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'unzs:Papanui Redwood:1999|unzs:Papanui Working Mens Club:1979'}
+  [clubes] + {'clube': 'Parklands United', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'rsssf:Parklands United:2023-2024|unzs:Parklands:1996'}
+  [tabelas_publicadas] - {'temporada': '1979', 'fase': 'Ligas regionais', 'grupo': 'Southern League', 'posicao': '8', 'nome_fonte': 'Papanui Working Mens Club', 'clube': 'Papanui Working Mens Club', 'jogos': '18', 'vitorias': '4', 'empates': '4', 'derrotas': '10', 'gols_pro': '22', 'gols_contra': '53', 'pontos': '12', 'fonte': 'Ultimate NZ Soccer (Southern_1979)'}
+  [tabelas_publicadas] - {'temporada': '1996', 'fase': 'Ligas regionais', 'grupo': 'Southern League Norte', 'posicao': '9', 'nome_fonte': 'Parklands', 'clube': 'Parklands', 'jogos': '17', 'vitorias': '2', 'empates': '0', 'derrotas': '15', 'gols_pro': '24', 'gols_contra': '57', 'pontos': '6', 'fonte': 'Ultimate NZ Soccer (Southern_1996)'}
+  [tabelas_publicadas] + {'temporada': '1979', 'fase': 'Ligas regionais', 'grupo': 'Southern League', 'posicao': '8', 'nome_fonte': 'Papanui Working Mens Club', 'clube': 'Papanui Redwood', 'jogos': '18', 'vitorias': '4', 'empates': '4', 'derrotas': '10', 'gols_pro': '22', 'gols_contra': '53', 'pontos': '12', 'fonte': 'Ultimate NZ Soccer (Southern_1979)'}
+  [tabelas_publicadas] + {'temporada': '1996', 'fase': 'Ligas regionais', 'grupo': 'Southern League Norte', 'posicao': '9', 'nome_fonte': 'Parklands', 'clube': 'Parklands United', 'jogos': '17', 'vitorias': '2', 'empates': '0', 'derrotas': '15', 'gols_pro': '24', 'gols_contra': '57', 'pontos': '6', 'fonte': 'Ultimate NZ Soccer (Southern_1996)'}
+===== nzl-copa =====
+  EDICAO 2000: num_clubes: '127' -> '128'
+  CLASSIFICACAO: saíram [('1976', 'Papanui Suburbs'), ('1977', 'Papanui Suburbs'), ('1978', 'Papanui Suburbs'), ('1979', 'Papanui Suburbs'), ('1982', 'North Beach United'), ('1983', 'North Beach United'), ('1983', 'Papanui Suburbs'), ('1984', 'North Beach Parklands'), ('1984', 'Papanui Suburbs'), ('1985', 'North Beach Parklands'), ('1985', 'Papanui Suburbs'), ('1986', 'Papanui Suburbs'), ('1988', 'North Beach Parklands'), ('1991', 'North Beach Parklands'), ('1993', 'North Beach Parklands'), ('1994', 'North Beach Parklands'), ('1995', 'North Beach Parklands')]; entraram [('1976', 'Papanui Redwood'), ('1977', 'Papanui Redwood'), ('1978', 'Papanui Redwood'), ('1979', 'Papanui Redwood'), ('1982', 'Parklands United'), ('1983', 'Papanui Redwood'), ('1983', 'Parklands United'), ('1984', 'Papanui Redwood'), ('1984', 'Parklands United'), ('1985', 'Papanui Redwood'), ('1985', 'Parklands United'), ('1986', 'Papanui Redwood'), ('1988', 'Parklands United'), ('1991', 'Parklands United'), ('1993', 'Parklands United'), ('1994', 'Parklands United'), ('1995', 'Parklands United'), ('2000', 'Marist Palmerston North')]
+    ('1994', 'Pakuranga Town'): posicao: '126'->'125'
+    ('1999', 'Avon United'): posicao: '66'->'65'
+    ('1999', 'Birkenhead United'): posicao: '35'->'36'
+    ('1999', 'Brooklyn Northern United'): posicao: '37'->'38'
+    ('1999', 'Cambridge'): posicao: '53'->'54'
+    ('1999', 'Christchurch Technical'): posicao: '82'->'81'
+    ('1999', 'Christchurch United'): posicao: '48'->'49'
+    ('1999', 'Dispensary Bar'): posicao: '59'->'60'
+    ('1999', 'East Coast Bays'): posicao: '55'->'56'
+    ('1999', 'Ellerslie'): posicao: '50'->'51'
+    ('1999', 'Gisborne Thistle'): posicao: '61'->'62'
+    ('1999', 'Glenfield Rovers'): posicao: '57'->'58'
+    ('1999', 'Hibiscus Coast'): posicao: '51'->'52'
+    ('1999', 'Lower Hutt City'): posicao: '42'->'43'
+    ('1999', 'Lynn-Avon United'): posicao: '77'->'76'
+    ('1999', 'Manawatu AFC'): posicao: '70'->'69'
+    ('1999', 'Manurewa'): posicao: '45'->'46'
+    ('1999', 'Marist Palmerston North'): posicao: '78'->'77'
+    ('1999', 'Metro FC'): posicao: '36'->'37'
+    ('1999', 'Moturoa'): posicao: '56'->'57'
+    ('1999', 'Naenae'): posicao: '60'->'61'
+    ('1999', 'Onehunga Sports'): posicao: '40'->'41'
+    ('1999', 'Onehunga-Mangere United'): posicao: '43'->'44'
+    ('1999', 'Oratia United'): posicao: '79'->'78'
+    ('1999', 'Otago University'): posicao: '44'->'45'
+    ('1999', 'Otahuhu United'): posicao: '62'->'82' | jogos: '2'->'1' | empates: '1'->'0' | gols_pro: '4'->'3' | gols_contra: '6'->'5' | pontos: '1'->'0' | observacao: 'alcançou: 3ª fase'->'alcançou: 2ª fase'
+    ('1999', 'Papakura City'): posicao: '49'->'50'
+    ('1999', 'Papamoa'): posicao: '80'->'79'
+    ('1999', 'Papatoetoe'): posicao: '74'->'73'
+    ('1999', 'Petone'): posicao: '54'->'55'
+    ('1999', 'Polska'): posicao: '69'->'68'
+    ('1999', 'Pukekohe'): posicao: '81'->'80'
+    ('1999', 'Red Sox Riverside'): posicao: '41'->'42'
+    ('1999', 'Royal Navy (Auckland)'): posicao: '75'->'74'
+    ('1999', 'Royal Oak'): posicao: '71'->'70'
+    ('1999', 'South Auckland Rangers'): posicao: '39'->'40'
+    ('1999', 'Tikipunga'): posicao: '58'->'59'
+    ('1999', 'University of Canterbury'): posicao: '68'->'67'
+    ('1999', 'Victoria University'): posicao: '72'->'71'
+    ('1999', 'Wainuiomata'): posicao: '47'->'48'
+    ('1999', 'Wanganui East Athletic'): posicao: '76'->'75'
+    ('1999', 'Waterside Karori'): posicao: '38'->'39'
+    ('1999', 'Wellington College'): posicao: '52'->'53'
+    ('1999', 'Wellington United'): posicao: '73'->'72'
+    ('1999', 'West Harbour'): posicao: '65'->'35' | jogos: '1'->'2' | empates: '0'->'1' | gols_pro: '5'->'6' | gols_contra: '3'->'4' | pontos: '3'->'4' | observacao: 'alcançou: 2ª fase'->'alcançou: 3ª fase'
+    ('1999', 'Western AFC'): posicao: '67'->'66'
+    ('1999', 'Whangarei'): posicao: '46'->'47'
+    ('2000', 'Avon United'): posicao: '106'->'107'
+    ('2000', 'Burnside'): posicao: '119'->'120'
+    ('2000', 'Carlton'): posicao: '123'->'124'
+    ('2000', 'Central Brown'): posicao: '122'->'123'
+    ('2000', 'Central Hawkes Bay'): posicao: '121'->'122'
+    ('2000', 'Feilding United'): posicao: '120'->'121'
+    ('2000', 'Greerton Alarms'): posicao: '107'->'108'
+    ('2000', 'Howick College'): posicao: '115'->'116'
+    ('2000', 'Inglewood'): posicao: '81'->'82'
+    ('2000', 'Kaiapoi Town'): posicao: '100'->'101'
+    ('2000', 'Kings Arms Cosmos'): posicao: '124'->'125'
+    ('2000', 'Marist Gisborne'): posicao: '102'->'103'
+    ('2000', 'Melchester Rovers'): posicao: '103'->'104'
+    ('2000', 'Mornington'): posicao: '112'->'113'
+    ('2000', 'Oratia Wanderers'): posicao: '116'->'117'
+    ('2000', 'Otago University'): posicao: '108'->'109'
+    ('2000', 'Otahuhu United'): posicao: '104'->'105'
+    ('2000', 'Otorohanga Wanderers'): posicao: '118'->'119'
+    ('2000', 'Palmerston North End'): posicao: '84'->'100' | jogos: '2'->'1' | derrotas: '2'->'1' | gols_contra: '3'->'1' | observacao: 'alcançou: 2ª fase'->'alcançou: 1ª fase'
+    ('2000', 'Paraparaumu United'): posicao: '82'->'83'
+    ('2000', 'Polska'): posicao: '125'->'126'
+    ('2000', 'Pukekohe'): posicao: '113'->'114'
+    ('2000', 'Putaruru'): posicao: '126'->'127'
+    ('2000', 'Stokes Valley'): posicao: '101'->'102'
+    ('2000', 'Takaro'): posicao: '105'->'106'
+    ('2000', 'Te Aroha Cobras'): posicao: '110'->'111'
+    ('2000', 'Te Atatu'): posicao: '111'->'112'
+    ('2000', 'Tokoroa'): posicao: '117'->'118'
+    ('2000', 'Waikato Unicol'): posicao: '109'->'110'
+    ('2000', 'Wanganui City'): posicao: '83'->'84'
+    ('2000', 'Wanganui East Athletic'): posicao: '80'->'81'
+    ('2000', 'West Hamilton United'): posicao: '127'->'128'
+    ('2000', 'Whangarei'): posicao: '114'->'115'
+  partidas 8360 -> 8360; saíram []; entraram []
+  1976-0031 Western AFC 0-1 Papanui Suburbs [1ª fase]: visitante: 'Papanui Suburbs' -> 'Papanui Redwood'
+  1976-0078 Papanui Suburbs 1-0 Nomads United [2ª fase]: mandante: 'Papanui Suburbs' -> 'Papanui Redwood'
+  1976-0114 Woolston 3-4 Papanui Suburbs [3ª fase]: visitante: 'Papanui Suburbs' -> 'Papanui Redwood'
+  1976-0116 Christchurch Rangers 3-0 Papanui Suburbs [4ª fase]: visitante: 'Papanui Suburbs' -> 'Papanui Redwood'
+  1977-0019 Rangiora 1-5 Papanui Suburbs [1ª fase]: visitante: 'Papanui Suburbs' -> 'Papanui Redwood'
+  1977-0079 Papanui Suburbs 1-5 Christchurch Rangers [2ª fase]: mandante: 'Papanui Suburbs' -> 'Papanui Redwood'
+  1978-0062 Hornby United 0-6 Papanui Suburbs [2ª fase]: visitante: 'Papanui Suburbs' -> 'Papanui Redwood'
+  1978-0094 Christchurch Technical 2-0 Papanui Suburbs [3ª fase]: visitante: 'Papanui Suburbs' -> 'Papanui Redwood'
+  1979-0067 Rangiora 1-3 Papanui Suburbs [2ª fase]: visitante: 'Papanui Suburbs' -> 'Papanui Redwood'
+  1979-0099 Woolston 3-1 Papanui Suburbs [3ª fase]: visitante: 'Papanui Suburbs' -> 'Papanui Redwood'
+  1982-0007 St Albans Shirley 3-2 North Beach United [Fase preliminar]: visitante: 'North Beach United' -> 'Parklands United'
+  1983-0018 Papanui Suburbs 3-2 Riccarton [1ª fase]: mandante: 'Papanui Suburbs' -> 'Papanui Redwood'
+  1983-0034 Burndale United 3-0 North Beach United [1ª fase]: visitante: 'North Beach United' -> 'Parklands United'
+  1983-0075 Papanui Suburbs 0-3 Western AFC [2ª fase]: mandante: 'Papanui Suburbs' -> 'Papanui Redwood'
+  1984-0021 North Beach Parklands 1-3 Riccarton [1ª fase]: mandante: 'North Beach Parklands' -> 'Parklands United'
+  1984-0025 Papanui Suburbs 2-3 Halswell United [1ª fase]: mandante: 'Papanui Suburbs' -> 'Papanui Redwood'
+  1985-0008 Papanui Suburbs 2-6 West Coast [Fase preliminar]: mandante: 'Papanui Suburbs' -> 'Papanui Redwood'
+  1985-0013 Kaiapoi Town 4-0 North Beach Parklands [1ª fase]: visitante: 'North Beach Parklands' -> 'Parklands United'
+  1986-0061 Papanui Suburbs 0-9 New Brighton [2ª fase]: mandante: 'Papanui Suburbs' -> 'Papanui Redwood'
+  1988-0030 North Beach Parklands 0-11 Halswell United [1ª fase]: mandante: 'North Beach Parklands' -> 'Parklands United'
+  1991-0019 Hornby United 1-0 North Beach Parklands [1ª fase]: visitante: 'North Beach Parklands' -> 'Parklands United'
+  1993-0016 Ferrymead Bays 0-1 North Beach Parklands [1ª fase]: visitante: 'North Beach Parklands' -> 'Parklands United'
+  1993-0070 North Beach Parklands 0-1 Cashmere Wanderers [2ª fase]: mandante: 'North Beach Parklands' -> 'Parklands United'
+  1994-0014 North Beach Parklands 0-3 Kaiapoi Town [1ª fase]: mandante: 'North Beach Parklands' -> 'Parklands United'
+  1995-0007 North Beach Parklands 1-1 St Albans Shirley [1ª fase]: mandante: 'North Beach Parklands' -> 'Parklands United'
+  1999-0076 Eastern Suburbs 1-1 Otahuhu United [3ª fase]: visitante: 'Otahuhu United' -> 'West Harbour' | observacao: 'depois da prorrogação; placar 1-1 do Ultimate NZ Soccer e da Wikipédia; a RSSSF dá 3-2' -> 'depois da prorrogação; placar 1-1 do Ultimate NZ Soccer e da Wikipédia; a RSSSF dá 3-2; corrigido: o adversário é o West Harbour, não o Otahuhu United (que caiu antes, 5-3 para o West Harbour): NZ Herald (Terry Maddaford, "Soccer: Chatham Cup cakewalk for champions Central", maio de 1999): "Suburbs should go at least another round after being drawn against non-league West Harbour"'
+  2000-0072 Palmerston North End 0-2 Wairarapa United [2ª fase]: mandante: 'Palmerston North End' -> 'Marist Palmerston North' | observacao: '' -> 'corrigido: o mandante é o Palmerston North Marist, como na RSSSF (nz00: "Palm Nth Marist 0-2 Wairarapa United"); o Ultimate NZ Soccer escreve Palmerston North End, que caiu na fase anterior'
+  RESUMO linhas mudadas 27; D-246 puras 0; colunas {'visitante': 14, 'mandante': 13, 'observacao': 2}; mando/placar/clube mudou ['1976-0031', '1976-0078', '1976-0114', '1976-0116', '1977-0019', '1977-0079', '1978-0062', '1978-0094', '1979-0067', '1979-0099', '1982-0007', '1983-0018', '1983-0034', '1983-0075', '1984-0021', '1984-0025', '1985-0008', '1985-0013', '1986-0061', '1988-0030', '1991-0019', '1993-0016', '1993-0070', '1994-0014', '1995-0007', '1999-0076', '2000-0072']; perderam data: []
+  gols 4934 -> 4934
+  [clubes] - {'clube': 'Marist Palmerston North', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'rsssf:Marist (Palmerston North):2015|rsssf:Marist Palmerston North:2010-2011|rsssf:Palmerston North Marist:1997-2023|unzs:Marist Palm. North:2004|unzs:Marist Palmerston North:1990-2026|wikipedia:Palmerston North Marist:1994-2026'}
+  [clubes] - {'clube': 'North Beach Parklands', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'rsssf:North Beach:1985|rsssf:North Beach-Parklands:1984|unzs:North Beach Parklands:1984-1995'}
+  [clubes] - {'clube': 'North Beach United', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'rsssf:North Beach United:1982-1983|unzs:North Beach United:1982-1983'}
+  [clubes] - {'clube': 'Otahuhu United', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'rsssf:Otahuhu:1999|rsssf:Otahuhu United:1983-2021|rsssf:Otahuhu Utd:1985-1998|unzs:Otahuhu U:1984|unzs:Otahuhu United:1983-2026|wikipedia:Otahuhu United:1983-2026'}
+  [clubes] - {'clube': 'Papanui Redwood', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'rsssf:Papanui Redwood:2002|unzs:Papanui Redwood:2002'}
+  [clubes] - {'clube': 'Papanui Suburbs', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'rsssf:Papanui:1977-1985|rsssf:Papanui Suburbs:1976|rsssf:Papanui-Redwood:1986|unzs:Papanui Suburbs:1976-1986|wikipedia:Papanui Suburbs:1976-1979'}
+  [clubes] - {'clube': 'Parklands United', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'rsssf:Parklands United:2014-2023|rsssf:Parlands United:2021|unzs:Parklands United:2014-2026|wikipedia:Parklands United:2014-2026'}
+  [clubes] - {'clube': 'West Harbour', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'rsssf:West Harbour:1998-1999|unzs:West Harbour:1991-1999|wikipedia:West Harbour:1995|wikipedia:West Harbour (Auckland):1994-1997'}
+  [clubes] + {'clube': 'Marist Palmerston North', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'rsssf:Marist (Palmerston North):2015|rsssf:Marist Palmerston North:2010-2011|rsssf:Palmerston North Marist:1997-2023|unzs:Marist Palm. North:2004|unzs:Marist Palmerston North:1990-2026|unzs:Palmerston North End:2000|wikipedia:Palmerston North Marist:1994-2026'}
+  [clubes] + {'clube': 'Otahuhu United', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'rsssf:Otahuhu United:1983-2021|rsssf:Otahuhu Utd:1985-1998|unzs:Otahuhu U:1984|unzs:Otahuhu United:1983-2026|wikipedia:Otahuhu United:1983-2026'}
+  [clubes] + {'clube': 'Papanui Redwood', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'rsssf:Papanui:1977-1985|rsssf:Papanui Redwood:2002|rsssf:Papanui Suburbs:1976|rsssf:Papanui-Redwood:1986|unzs:Papanui Redwood:2002|unzs:Papanui Suburbs:1976-1986|wikipedia:Papanui Suburbs:1976-1979'}
+  [clubes] + {'clube': 'Parklands United', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'rsssf:North Beach:1985|rsssf:North Beach United:1982-1983|rsssf:North Beach-Parklands:1984|rsssf:Parklands United:2014-2023|rsssf:Parlands United:2021|unzs:North Beach Parklands:1984-1995|unzs:North Beach United:1982-1983|unzs:Parklands United:2014-2026|wikipedia:Parklands United:2014-2026'}
+  [clubes] + {'clube': 'West Harbour', 'regiao': '', 'cidade': '', 'pais': 'NZL', 'nomes_fonte': 'rsssf:Otahuhu:1999|rsssf:West Harbour:1998-1999|unzs:Otahuhu United:1999|unzs:West Harbour:1991-1999|wikipedia:Otahuhu United:1999|wikipedia:West Harbour:1995|wikipedia:West Harbour (Auckland):1994-1997'}
+===== asa-1 =====
+  partidas 1068 -> 1068; saíram []; entraram []
+  D246 2014-0015 2014-10-11 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 11/10?)'
+  D246 2014-0016 2014-10-11 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 11/10?)'
+  D246 2014-0017 2014-10-18 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 18/10?)'
+  D246 2014-0018 2014-10-18 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 18/10?)'
+  D246 2023-0051 2023-10-09 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 09/10?)'
+  D246 2023-0052 2023-10-09 | 'jogo não disputado: placar dado pela federação; awarded 3-0; data aproximada (RSSSF)' -> 'jogo não disputado: placar dado pela federação; awarded 3-0; data incerta (a página: 09/10?)'
+  D246 2023-0053 2023-10-09 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 09/10?)'
+  RESUMO linhas mudadas 7; D-246 puras 7; colunas {'observacao': 7}; mando/placar/clube mudou []; perderam data: []
+  gols 9 -> 9
+===== asa-2 =====
+  partidas 102 -> 102; saíram []; entraram []
+  D246 2013-0016 2013-12-14 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 14/12?)'
+  RESUMO linhas mudadas 1; D-246 puras 1; colunas {'observacao': 1}; mando/placar/clube mudou []; perderam data: []
+  gols 0 -> 0
+===== fij-1 =====
+  partidas 2175 -> 2175; saíram []; entraram []
+  D246 1999-0018 1999-05-18 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 18/05?)'
+  D246 1999-0019 1999-05-18 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 18/05?)'
+  D246 1999-0020 1999-05-18 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 18/05?)'
+  D246 1999-0021 1999-07-03 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 03/07?)'
+  D246 1999-0022 1999-07-03 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 03/07?)'
+  D246 1999-0023 1999-07-03 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 03/07?)'
+  D246 1999-0024 1999-07-03 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 03/07?)'
+  D246 2001-0071 2001-08-04 | 'corrected from 0-0; data aproximada (RSSSF)' -> 'corrected from 0-0; data incerta (a página: 04/08?)'
+  D246 2005-0052 2005-08-26 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 26/08?)'
+  D246 2005-0056 2005-09-03 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 03/09?)'
+  D246 2005-0065 2005-09-24 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 24/09?)'
+  D246 2005-0071 2005-08-06 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 06/08?)'
+  D246 2006-0061 2006-06-16 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 16/06?)'
+  RESUMO linhas mudadas 13; D-246 puras 13; colunas {'observacao': 13}; mando/placar/clube mudou []; perderam data: []
+  gols 326 -> 326
+===== fij-2 =====
+  partidas 526 -> 526; saíram []; entraram []
+  D246 2009-0004 2009-09-06 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 06/09?)'
+  RESUMO linhas mudadas 1; D-246 puras 1; colunas {'observacao': 1}; mando/placar/clube mudou []; perderam data: []
+  gols 17 -> 17
+===== fij-copa =====
+  CLASSIFICACAO: saíram []; entraram []
+    ('2011', 'Labasa'): gols_pro: '2'->'3'
+    ('2011', 'Lautoka'): gols_contra: '2'->'3'
+  partidas 518 -> 518; saíram []; entraram []
+  D246 2002-0020 2002-05-27 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 27/05?)'
+  D246 2002-0021 2002-05-27 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 27/05?)'
+  2011-0019 Labasa - Lautoka [Semifinal]: gols_mandante: '' -> '1' | gols_visitante: '' -> '0' | resultado_especial: 'vit_m' -> '' | observacao: 'vitória do Labasa sem placar conhecido (a RSSSF diz só quem venceu)' -> '1-0 pela Fiji Village (13/06/2011, gol de Maciu Dunadamu); a RSSSF diz só que o Labasa venceu'
+  RESUMO linhas mudadas 3; D-246 puras 2; colunas {'observacao': 3, 'gols_mandante': 1, 'gols_visitante': 1, 'resultado_especial': 1}; mando/placar/clube mudou ['2011-0019']; perderam data: []
+  gols 0 -> 0
+  [conferencia] - {'temporada': '2011', 'jogos': '20', 'jogos_esperados': '23', 'tabelas_conferidas': '2', 'tabelas_divergentes': '0', 'gols': '31', 'gols_com_autor': '0', 'observacao': 'final: 1-0'}
+  [conferencia] + {'temporada': '2011', 'jogos': '20', 'jogos_esperados': '23', 'tabelas_conferidas': '2', 'tabelas_divergentes': '0', 'gols': '32', 'gols_com_autor': '0', 'observacao': 'final: 1-0'}
+===== cok-1 =====
+  partidas 817 -> 817; saíram []; entraram []
+  D246 2001-0002 2001-10-09 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 09/10?)'
+  D246 2001-0003 2001-10-09 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 09/10?)'
+  D246 2001-0004 2001-10-09 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 09/10?)'
+  D246 2004-0002 2004-09-04 | 'before Sep 11; data aproximada (RSSSF)' -> 'before Sep 11; data incerta (a página: 04/09?)'
+  D246 2004-0005 2004-09-22 | 'postponed from Sep 11; data aproximada (RSSSF)' -> 'postponed from Sep 11; data incerta (a página: 22/09?)'
+  D246 2006-0007 2006-10-07 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 07/10?)'
+  D246 2006-0008 2006-10-07 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 07/10?)'
+  D246 2006-0009 2006-10-07 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 07/10?)'
+  D246 2023-0011 2023-09-02 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 02/09?)'
+  D246 2023-0015 2023-09-18 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 18/09?)'
+  RESUMO linhas mudadas 10; D-246 puras 10; colunas {'observacao': 10}; mando/placar/clube mudou []; perderam data: []
+  gols 0 -> 0
+===== tah-1 =====
+  partidas 2647 -> 2647; saíram []; entraram []
+  D246 1970-0031 1970-04-21 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 21/04?)'
+  D246 1998-99-0001 1999-02-07 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 07/02?)'
+  D246 1998-99-0002 1999-02-07 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 07/02?)'
+  D246 1998-99-0003 1999-02-07 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 07/02?)'
+  D246 1998-99-0004 1999-02-07 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 07/02?)'
+  D246 1998-99-0005 1999-02-21 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 21/02?)'
+  D246 1998-99-0006 1999-02-21 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 21/02?)'
+  D246 1999-00-0006 1999-11-07 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 07/11?)'
+  D246 1999-00-0007 1999-11-07 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 07/11?)'
+  D246 2000-01-0015 2001-02-18 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 18/02?)'
+  D246 2001-02-0001 2001-12-09 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 09/12?)'
+  D246 2002-03-0033 2002-12-10 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 10/12?)'
+  D246 2003-04-0025 2003-10-26 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 26/10?)'
+  D246 2003-04-0026 2003-10-26 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 26/10?)'
+  D246 2003-04-0027 2003-10-26 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 26/10?)'
+  D246 2005-06-0079 2006-03-24 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 24/03?)'
+  D246 2005-06-0080 2006-03-26 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 26/03?)'
+  D246 2005-06-0086 2006-04-22 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 22/04?)'
+  D246 2005-06-0091 2006-06-02 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 02/06?)'
+  D246 2005-06-0092 2006-06-03 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 03/06?)'
+  D246 2006-07-0057 2007-01-29 | 'scheduled Jan 22 but postponed; data aproximada (RSSSF)' -> 'scheduled Jan 22 but postponed; data incerta (a página: 29/01?)'
+  D246 2006-07-0058 2007-01-29 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 29/01?)'
+  D246 2006-07-0059 2007-02-02 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 02/02?)'
+  D246 2006-07-0065 2007-02-11 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 11/02?)'
+  RESUMO linhas mudadas 24; D-246 puras 24; colunas {'observacao': 24}; mando/placar/clube mudou []; perderam data: []
+  gols 4996 -> 4996
+===== tah-2 =====
+  partidas 1995 -> 1995; saíram []; entraram []
+  D246 2006-07-0056 2007-03-07 | 'RSSSF: data aproximada (RSSSF)' -> 'RSSSF: data incerta (a página: 07/03?)'
+  D246 2006-07-0057 2007-03-07 | 'RSSSF: data aproximada (RSSSF)' -> 'RSSSF: data incerta (a página: 07/03?)'
+  D246 2007-08-0118 2008-05-23 | 'RSSSF: data aproximada (RSSSF)' -> 'RSSSF: data incerta (a página: 23/05?)'
+  D246 2007-08-0127 2008-05-14 | 'RSSSF: data aproximada (RSSSF)' -> 'RSSSF: data incerta (a página: 14/05?)'
+  RESUMO linhas mudadas 4; D-246 puras 4; colunas {'observacao': 4}; mando/placar/clube mudou []; perderam data: []
+  gols 4580 -> 4580
+===== ncl-1 =====
+  partidas 2473 -> 2473; saíram []; entraram []
+  2001-0012 AS Mont-Dore 0-1 JS Baco [Final]: observacao: 'corrigido: data aproximada da final ("[Stade Numa-Daly, Nouméa, Nov 18?]"; o leitor não acha a data depois do estádio)' -> 'data incerta (a página: 18/11?); corrigido: data incerta da final ("[Stade Numa-Daly, Nouméa, Nov 18?]"; o leitor não acha a data depois do estádio)'
+  D246 2003-04-0076 2004-02-19 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 19/02?)'
+  D246 2003-04-0077 2004-02-21 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 21/02?)'
+  D246 2003-04-0078 2004-02-21 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 21/02?)'
+  D246 2003-04-0079 2004-02-21 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 21/02?)'
+  D246 2003-04-0080 2004-02-21 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 21/02?)'
+  D246 2004-05-0031 2004-10-16 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 16/10?)'
+  D246 2004-05-0032 2004-10-16 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 16/10?)'
+  D246 2004-05-0033 2004-10-16 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 16/10?)'
+  D246 2004-05-0034 2004-10-16 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 16/10?)'
+  D246 2004-05-0035 2004-10-16 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 16/10?)'
+  D246 2004-05-0089 2005-02-23 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 23/02?)'
+  RESUMO linhas mudadas 12; D-246 puras 11; colunas {'observacao': 12}; mando/placar/clube mudou []; perderam data: []
+  gols 188 -> 188
+===== ncl-2 =====
+  partidas 1287 -> 1287; saíram []; entraram []
+  D246 2002-0068 2002-02-27 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 27/02?)'
+  D246 2002-0069 2002-02-27 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 27/02?)'
+  D246 2002-0070 2002-02-27 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 27/02?)'
+  D246 2002-0071 2002-02-27 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 27/02?)'
+  D246 2002-0072 2002-02-27 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 27/02?)'
+  D246 2002-0090 2002-06-05 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 05/06?)'
+  D246 2002-03-0027 2003-02-12 | 'vitória do CMO La Foa sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [0-6?; 1-7?]; data aproximada (RSSSF)' -> 'vitória do CMO La Foa sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [0-6?; 1-7?]; data incerta (a página: 12/02?)'
+  D246 2002-03-0028 2003-02-12 | 'RSSSF: [played in Mar]; data aproximada (RSSSF)' -> 'RSSSF: [played in Mar]; data incerta (a página: 12/02?)'
+  D246 2002-03-0029 2003-02-12 | 'vitória do JS Ny sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [1-4?; 0-3?; 2-5?]; data aproximada (RSSSF)' -> 'vitória do JS Ny sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [1-4?; 0-3?; 2-5?]; data incerta (a página: 12/02?)'
+  D246 2002-03-0030 2003-02-12 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 12/02?)'
+  D246 2002-03-0031 2003-02-12 | 'vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [5-0?]; data aproximada (RSSSF)' -> 'vitória do Gaïtcha FC sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [5-0?]; data incerta (a página: 12/02?)'
+  D246 2004-05-0026 2004-10-09 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 09/10?)'
+  D246 2004-05-0027 2004-10-09 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 09/10?)'
+  D246 2004-05-0028 2004-10-09 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 09/10?)'
+  D246 2004-05-0029 2004-10-09 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 09/10?)'
+  D246 2004-05-0030 2004-10-09 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 09/10?)'
+  D246 2004-05-0098 2004-10-09 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 09/10?)'
+  D246 2004-05-0099 2004-10-09 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 09/10?)'
+  D246 2004-05-0100 2004-10-09 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 09/10?)'
+  D246 2005-06-0035 2005-12-21 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 21/12?)'
+  D246 2005-06-0074 2006-05-27 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 27/05?)'
+  D246 2005-06-0075 2006-05-27 | 'não jogado; RSSSF: [Auteuil excluded]; data aproximada (RSSSF)' -> 'não jogado; RSSSF: [Auteuil excluded]; data incerta (a página: 27/05?)'
+  D246 2005-06-0076 2006-05-27 | 'W.O.: vitória do AS Kunié sem placar; RSSSF: [forfait Ny]; data aproximada (RSSSF)' -> 'W.O.: vitória do AS Kunié sem placar; RSSSF: [forfait Ny]; data incerta (a página: 27/05?)'
+  D246 2007-08-0010 2007-11-28 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 28/11?)'
+  D246 2008-09-0021 2008-12-20 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 20/12?)'
+  D246 2009-0035 2009-10-28 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 28/10?)'
+  D246 2009-0086 2009-12-02 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 02/12?)'
+  D246 2010-0017 2010-03-10 | 'vitória do ASC Boulouparis sem placar conhecido (a RSSSF diz só quem venceu); data aproximada (RSSSF)' -> 'vitória do ASC Boulouparis sem placar conhecido (a RSSSF diz só quem venceu); data incerta (a página: 10/03?)'
+  RESUMO linhas mudadas 28; D-246 puras 28; colunas {'observacao': 28}; mando/placar/clube mudou []; perderam data: []
+  gols 0 -> 0
+===== ncl-copa =====
+  partidas 549 -> 549; saíram []; entraram []
+  D246 2000-0001 2000-09-03 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 03/09?)'
+  D246 2000-0002 2000-09-03 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 03/09?)'
+  D246 2000-0003 2000-09-03 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 03/09?)'
+  D246 2000-0004 2000-09-03 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 03/09?)'
+  D246 2000-0005 2000-09-03 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 03/09?)'
+  D246 2000-0006 2000-09-03 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 03/09?)'
+  D246 2000-0007 2000-09-03 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 03/09?)'
+  D246 2000-0008 2000-09-06 | 'depois da prorrogação; data aproximada (RSSSF)' -> 'depois da prorrogação; data incerta (a página: 06/09?)'
+  RESUMO linhas mudadas 8; D-246 puras 8; colunas {'observacao': 8}; mando/placar/clube mudou []; perderam data: []
+  gols 0 -> 0
+===== van-1 =====
+  partidas 259 -> 259; saíram []; entraram []
+  D246 2010-0019 2010-06-25 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 25/06?)'
+  RESUMO linhas mudadas 1; D-246 puras 1; colunas {'observacao': 1}; mando/placar/clube mudou []; perderam data: []
+  gols 57 -> 57
+===== van-2 =====
+  partidas 1067 -> 1067; saíram []; entraram []
+  D246 2021-22-0005 2021-11-03 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 03/11?)'
+  D246 2021-22-0015 2021-11-03 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 03/11?)'
+  RESUMO linhas mudadas 2; D-246 puras 2; colunas {'observacao': 2}; mando/placar/clube mudou []; perderam data: []
+  gols 107 -> 107
+===== sam-1 =====
+  partidas 1449 -> 1449; saíram []; entraram []
+  D246 2002-0005 2002-09-01 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 01/09?)'
+  D246 2002-0006 2002-09-01 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 01/09?)'
+  D246 2002-0007 2002-09-01 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 01/09?)'
+  D246 2002-0008 2002-09-01 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 01/09?)'
+  D246 2002-0009 2002-09-08 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 08/09?)'
+  D246 2002-0010 2002-09-08 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 08/09?)'
+  D246 2002-0011 2002-09-08 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 08/09?)'
+  D246 2002-0016 2002-09-22 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 22/09?)'
+  D246 2002-0017 2002-09-22 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 22/09?)'
+  D246 2002-0018 2002-09-22 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 22/09?)'
+  D246 2002-0019 2002-09-22 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 22/09?)'
+  D246 2005-0023 2005-07-16 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 16/07?)'
+  D246 2005-0024 2005-07-16 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 16/07?)'
+  D246 2005-0025 2005-07-16 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 16/07?)'
+  D246 2005-0026 2005-07-16 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 16/07?)'
+  RESUMO linhas mudadas 15; D-246 puras 15; colunas {'observacao': 15}; mando/placar/clube mudou []; perderam data: []
+  gols 23 -> 23
+===== sol-1 =====
+  partidas 1464 -> 1464; saíram []; entraram []
+  D246 2015-16-0032 2015-10-21 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 21/10?)'
+  D246 2016-0007 2016-08-17 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 17/08?)'
+  D246 2016-0008 2016-09-14 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 14/09?)'
+  D246 2016-0033 2016-09-14 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 14/09?)'
+  D246 2016-0047 2016-11-15 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 15/11?)'
+  D246 2016-0057 2016-11-15 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 15/11?)'
+  RESUMO linhas mudadas 6; D-246 puras 6; colunas {'observacao': 6}; mando/placar/clube mudou []; perderam data: []
+  gols 104 -> 104
+===== png-1 =====
+  partidas 1337 -> 1337; saíram []; entraram []
+  D246 2022-0066 2022-11-26 | 'data aproximada (RSSSF)' -> 'data incerta (a página: 26/11?)'
+  RESUMO linhas mudadas 1; D-246 puras 1; colunas {'observacao': 1}; mando/placar/clube mudou []; perderam data: []
+  gols 541 -> 541
+===== tga-1 =====
+  partidas 237 -> 237; saíram []; entraram []
+  RESUMO linhas mudadas 0; D-246 puras 0; colunas {}; mando/placar/clube mudou []; perderam data: []
+  gols 3 -> 3
+===== tah-copa =====
+  partidas 612 -> 612; saíram []; entraram []
+  RESUMO linhas mudadas 0; D-246 puras 0; colunas {}; mando/placar/clube mudou []; perderam data: []
+  gols 967 -> 967
