@@ -9,6 +9,9 @@
   resultados sem placar ("bt", "lt", "drw") e os W.O. entram com o código de resultado_especial (vit_m, vit_v, emp,
   wo_m, wo_v, awd); os "-" e "n/p" ficam fora (na observação). Os playoffs são fases da edição (decisão do Guilherme):
   quartas, semifinal, 3º lugar, final; 2014 Fall com a M-League Cup; 2022 Fall com os "jogos finais".
+  2021 Fall: os 15 jogos da fase regular, que a RSSSF não tem, das notas do Saipan Tribune e do Marianas Variety
+  republicadas no site da NMIFA (explicacoes.JOGOS_NMIFA; cache em data/coleta/nmi-1/nmifa/posts.json), com o id depois
+  dos jogos da RSSSF (os ids de antes não mudam).
 - Classificação: a tabela final da RSSSF (ou a do abandono, ou a última que houver: CLASSIFICACAO), com o campeão e o
   vice (o finalista) em cima, depois a fase alcançada no playoff (D-02, D-263: o 3º e o 4º pela disputa do 3º lugar; os
   perdedores da semifinal, os das quartas e os da rodada preliminar, cada um na ordem da tabela) e os outros na ordem da
@@ -35,8 +38,8 @@ import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_nmi import CLUBES, clube  # noqa: E402
-from explicacoes import (ARTILHEIRO, CLASSIFICACAO_EXTRA, CONSERTA_TEXTO, SEM_VICE, TABELA_RSSSF,  # noqa: E402
-                         TEXTO_TEMPORADA)
+from explicacoes import (ARTILHEIRO, ARTILHEIRO_FORA, CLASSIFICACAO_EXTRA, CONSERTA_TEXTO, JOGOS_NMIFA,  # noqa: E402
+                         OBS_JOGO, REBAIXADOS_NOTA, SEM_VICE, TABELA_RSSSF, TEXTO_TEMPORADA)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -165,6 +168,13 @@ def edicao(of: dict) -> dict:
     jogos, sem, fora = F.rsssf_jogos(tp, div)
     if jogos:
         r["fonte_jogos"] = "RSSSF"
+    if tp in JOGOS_NMIFA:   # os jogos que a RSSSF não tem (explicacoes.JOGOS_NMIFA), com o id depois dos da RSSSF
+        jogos += [nmifa_jogo(x, tp, k) for k, x in enumerate(JOGOS_NMIFA[tp])]
+        r["fonte_jogos"] = "RSSSF e NMIFA (notas do Saipan Tribune e do Marianas Variety)"
+    for j in jogos:
+        nota = OBS_JOGO.get((tp, j["fase"], j["mandante"], j["visitante"]))
+        if nota:
+            j["obs"].append(nota)
     if sem:
         r["obs"].append("sem resultado na RSSSF, fora dos jogos (\"-\" ou \"n/p\": não jogado ou sem o resultado): "
                         + "; ".join(f"{x['mandante']} x {x['visitante']}" + (f" ({x['data']})" if x["data"] else "")
@@ -197,9 +207,11 @@ def edicao(of: dict) -> dict:
     else:
         linhas = [dict(x) for x in tab]
         if tp in CLASSIFICACAO_EXTRA:   # os que faltam na tabela, sem os números (explicacoes.CLASSIFICACAO_EXTRA)
-            for c, fonte in CLASSIFICACAO_EXTRA[tp]:
-                linhas.append({"clube": c, "nome": c, "jogos": None, "v": None, "e": None, "d": None, "gp": None,
-                               "gc": None, "pontos": None, "obs": "", "fonte_extra": fonte})
+            for c, fonte, *nums in CLASSIFICACAO_EXTRA[tp]:   # com a campanha, quando a fonte a dá (2021 Fall)
+                x = {"clube": c, "nome": c, "jogos": None, "v": None, "e": None, "d": None, "gp": None, "gc": None,
+                     "pontos": None, "obs": "", "fonte_extra": fonte}
+                x.update(nums[0] if nums else {})
+                linhas.append(x)
         if not vice and camp and tp not in SEM_VICE:
             outros = [x["clube"] for x in linhas if x["clube"] != camp]
             vice = outros[0] if outros else None
@@ -219,6 +231,8 @@ def edicao(of: dict) -> dict:
         obs = "campeão (venceu a final)" if c == camp and ganhou == camp else \
               "vice (perdeu a final)" if c == vice and ganhou == camp else ""
         obs = obs or nota_mm.get(c, "")
+        if sit == "rebaixado":
+            obs = "; ".join(x for x in (obs, REBAIXADOS_NOTA[(tp, c)]) if x)   # a prova (explicacoes.REBAIXADOS_NOTA)
         if tp in PELO_PLAYOFF:
             obs = {1: "campeão (venceu a final)", 2: "vice (perdeu a final)", 3: "venceu a disputa do 3º lugar",
                    4: "perdeu a disputa do 3º lugar"}.get(i, "")
@@ -239,7 +253,7 @@ def edicao(of: dict) -> dict:
     r["n"] = len(part)
     # tabela calculada x a da RSSSF (só os números que a RSSSF dá)
     calc = tabela_calc(liga)
-    for x in tab if liga else []:   # sem os jogos da fase regular (2013 Spring, 2016 Spring, 2021 Fall) não há o que conferir
+    for x in tab if liga else []:   # sem os jogos da fase regular (2013 Spring, 2016 Spring) não há o que conferir
         if x["jogos"] is None and x["pontos"] is None:
             continue
         cc = calc.get(x["clube"], {"jogos": 0, "v": 0, "e": 0, "d": 0, "gp": 0, "gc": 0, "pontos": 0, "sem_gols": 0})
@@ -261,12 +275,45 @@ def edicao(of: dict) -> dict:
     conferir_wiki(r, tab, liga)
     if tp in TABELA_RSSSF:
         r["obs"].append(TABELA_RSSSF[tp])
+    if tp in ARTILHEIRO_FORA:
+        r["obs"].append(ARTILHEIRO_FORA[tp])
     r["jogos"] = jogos
     fases = [f for f in ORDEM_FASE if any(j["fase"] == f for j in jogos)]
     r["fases"] = [(f, "liga" if f == "Liga" else "mata_mata", "pontos_corridos" if f == "Liga" else "jogo_unico")
                   for f in fases]
     r["formato"] = formato(r, tab, liga, fases)
     return r
+
+
+def nmifa_jogo(x: dict, tp: str, k: int) -> dict:
+    """O jogo de explicacoes.JOGOS_NMIFA no formato de fontes.rsssf_jogos (fase "Liga"; "novo": o id vem depois dos da
+    RSSSF, para os ids de antes não mudarem)."""
+    lados = (x["mandante"], x["visitante"])
+    gols = []
+    for lado, nome, mi, tipo in x.get("gols", []):
+        mi, ac = mi if isinstance(mi, tuple) else (mi, None)
+        gols.append({"clube": lados[lado == "v"], "jogador": nome, "minuto": mi, "acrescimo": ac, "tipo": tipo,
+                     "fonte": "NMIFA"})
+    if gols:
+        assert (sum(g["clube"] == lados[0] for g in gols), sum(g["clube"] == lados[1] for g in gols)) ==                (x["gm"], x["gv"]), (tp, x)
+    post = next(p for p in nmifa_posts() if p["id"] == x["post"])
+    return {"mandante": x["mandante"], "visitante": x["visitante"], "gm": x.get("gm"), "gv": x.get("gv"), "pm": None,
+            "pv": None, "prorrogacao": False, "data": x["data"], "rodada": None, "fase": "Liga", "grupo": "",
+            "estadio": "NMI Soccer Training Center", "cidade": "Koblerville", "fonte": "NMIFA",
+            "fonte_id": post["link"].split("nmifa.com/")[1].strip("/"), "autores": "", "nota": "", "esp": x.get("esp", ""),
+            "campo": None, "obs": [x["nota"]], "gols": gols, "gols_texto": x.get("gols_texto", ""), "linha": "",
+            "ordem": (x["data"] or x["data_ordem"], 10000 + k), "novo": True,
+            **({"data_ordem": x["data_ordem"]} if x.get("data_ordem") and not x["data"] else {})}
+
+
+_POSTS: list[dict] = []
+
+
+def nmifa_posts() -> list[dict]:
+    """As notas da NMIFA guardadas em data/coleta/nmi-1/nmifa/posts.json (id, data, link, título e texto)."""
+    if not _POSTS:
+        _POSTS.extend(json.loads((DADOS / "nmifa" / "posts.json").read_text(encoding="utf-8")))
+    return _POSTS
 
 
 def conferir_wiki(r: dict, tab: list[dict], liga: list[dict]) -> None:
@@ -348,13 +395,13 @@ FORMATO = {
     "2010": "pontos corridos, 8 clubes, turno e returno",
     "2011": "pontos corridos, 6 clubes, turno e returno",
     "2016 Fall": "pontos corridos, 6 clubes, turno único",
-    "2021 Fall": "fase regular com 6 clubes (só os 2 primeiros da tabela, sem os jogos)",
+    "2021 Fall": "pontos corridos, 6 clubes, turno único",
     "2022 Spring": "fase regular, 5 clubes (tabela de 3/06) e playoff com 8 clubes (5 da divisão A e 3 da divisão B; só a final)",
     "2023 Spring": "pontos corridos, 6 clubes, turno e returno",
     "2023 Fall": "pontos corridos, 6 clubes, turno e returno",
 }
 # as edições com só parte dos jogos (a tabela não dá o número de jogos de cada clube, ou a fase regular falta)
-INCOMPLETOS = {"2008 Fall", "2010", "2011", "2016 Fall", "2021 Fall", "2022 Spring", "2023 Spring", "2023 Fall"}
+INCOMPLETOS = {"2008 Fall", "2010", "2011", "2016 Fall", "2022 Spring", "2023 Spring", "2023 Fall"}
 
 
 def autores(j: dict) -> tuple[list[dict], str]:
@@ -452,12 +499,18 @@ def main() -> None:
                          "criterio": "pontos, saldo de gols, gols pró" if tipo == "liga" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         # pela fase e pela data; o jogo sem data fica onde a página o põe (depois do jogo de cima)
-        jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE.index(j["fase"]),
-                                                   (j["data_ordem"] if "data_ordem" in j else j["data"]) or j["ordem"][0],
-                                                   j["ordem"][1]))
+        def chave(j: dict) -> tuple:
+            return (ORDEM_FASE.index(j["fase"]), (j["data_ordem"] if "data_ordem" in j else j["data"]) or j["ordem"][0],
+                    j["ordem"][1])
+        # o id pela ordem dos jogos da RSSSF; os de outra fonte (JOGOS_NMIFA, "novo") ganham os números seguintes, para os
+        # ids de antes não mudarem; o arquivo sai na ordem dos jogos
         base = tp.replace("/", "").replace(" ", "-").lower()
-        for k, j in enumerate(jogos, 1):
-            pid = f"{base}-{k:04d}"
+        velhos = sorted([j for j in r["jogos"] if not j.get("novo")], key=chave)
+        novos = sorted([j for j in r["jogos"] if j.get("novo")], key=chave)
+        num = {id(j): k for k, j in enumerate(velhos + novos, 1)}
+        jogos = sorted(r["jogos"], key=chave)
+        for j in jogos:
+            pid = f"{base}-{num[id(j)]:04d}"
             obs = list(j["obs"])
             if j["prorrogacao"]:
                 obs.append("com prorrogação")
@@ -467,7 +520,8 @@ def main() -> None:
             if j["esp"] == "awd" and j["campo"]:
                 obs.append(f"decidido fora de campo: placar dado; {j['campo'][0]}-{j['campo'][1]} em campo")
             if j["gols_texto"]:
-                obs.append("autores da RSSSF que não fecham com o placar, em gols_texto")
+                obs.append("autores da RSSSF que não fecham com o placar, em gols_texto" if j["fonte"] == "RSSSF" else
+                           "autores da nota em gols_texto (ela não dá todos, ou sem o autor de um gol)")
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": "", "rodada": j["rodada"],
                          "data": j["data"], "hora": "", "mandante": j["mandante"], "visitante": j["visitante"],
                          "gols_mandante": j["gm"], "gols_visitante": j["gv"], "penaltis_mandante": j["pm"],

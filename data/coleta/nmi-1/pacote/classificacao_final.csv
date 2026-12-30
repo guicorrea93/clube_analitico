@@ -36,12 +36,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012 Spring,2,Inter Godfather's,8,4,2,2,19,11,14,,,RSSSF (nmarianas2012: Final Table),
 2012 Spring,3,Paire,8,2,3,3,10,14,9,,,RSSSF (nmarianas2012: Final Table),
 2012 Spring,4,KFAS,8,2,3,3,13,14,9,,,RSSSF (nmarianas2012: Final Table),
-2012 Spring,5,SKY FC,8,0,2,6,5,27,2,,rebaixado,RSSSF (nmarianas2012: Final Table),
+2012 Spring,5,SKY FC,8,0,2,6,5,27,2,,rebaixado,RSSSF (nmarianas2012: Final Table),"rebaixado: ""Relegated"" na tabela final da A Division (RSSSF), abaixo da linha de corte; o Tan Holdings (o Latte), 1º da B Division (""Promoted""), entra no Fall de 2012"
 2012 Fall,1,Latte,8,5,2,1,13,6,17,,campeao,RSSSF (nmarianas2012: Final Table),
 2012 Fall,2,Wild Bill's,8,5,1,2,11,8,16,,,RSSSF (nmarianas2012: Final Table),
 2012 Fall,3,Inter Godfather's,8,3,1,4,13,16,10,,,RSSSF (nmarianas2012: Final Table),
 2012 Fall,4,KFAS,8,2,1,5,13,17,7,,,RSSSF (nmarianas2012: Final Table),
-2012 Fall,5,Paire,8,2,1,5,9,12,7,,rebaixado,RSSSF (nmarianas2012: Final Table),
+2012 Fall,5,Paire,8,2,1,5,9,12,7,,rebaixado,RSSSF (nmarianas2012: Final Table),"rebaixado: ""Relegated"" na tabela final da A Division (RSSSF), abaixo da linha de corte; o MP United, 1º da B Division (""Promoted""), entra no Spring de 2013; o Paire volta no 2013/14, com a divisão 1 de 8 clubes"
 2013 Spring,1,Wild Bill's,10,8,0,2,,,24,,campeao,RSSSF (nmarianas2013: Top Final Table),
 2013 Spring,2,MP United,10,,,,,,19,,,RSSSF (nmarianas2013: Top Final Table),
 2013/14,1,Wild Bill's,21,17,4,0,68,11,55,,campeao,RSSSF (nmarianas2013: Final Standings),
@@ -51,7 +51,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013/14,5,Paire,21,8,3,10,31,36,27,,,RSSSF (nmarianas2013: Final Standings),
 2013/14,6,MP United,21,7,1,13,,,22,,,RSSSF (nmarianas2013: Final Standings),
 2013/14,7,Kanoa,21,4,1,16,,,13,,,RSSSF (nmarianas2013: Final Standings),
-2013/14,8,Matansa,21,0,0,21,17,104,0,,rebaixado,RSSSF (nmarianas2013: Final Standings),
+2013/14,8,Matansa,21,0,0,21,17,104,0,,rebaixado,RSSSF (nmarianas2013: Final Standings),"rebaixado: ""Relegated"" na classificação final (RSSSF), abaixo da linha de corte; joga a Division 2 de 2014"
 2014 Fall,1,MP United,4,2,1,1,12,3,7,,campeao,RSSSF (nmi2014: Final Table),campeão (venceu a final)
 2014 Fall,2,Inter Godfather's,4,4,0,0,8,2,12,,,RSSSF (nmi2014: Final Table),vice (perdeu a final)
 2014 Fall,3,Wild Bill's,4,3,0,1,12,4,9,,,RSSSF (nmi2014: Final Table),eliminado na semifinal
@@ -73,8 +73,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2016 Fall,2,Latte,,,,,,,,,,RSSSF (nmi2016: Final Standings),
 2016 Fall,3,Sun Palace,,,,,,,8,,,RSSSF (nmi2016: Final Standings),
 2016 Fall,4,Paire,,,,,,,7,,,RSSSF (nmi2016: Final Standings),
-2016 Fall,5,Matansa,,,,,,,4,,rebaixado,RSSSF (nmi2016: Final Standings),
-2016 Fall,6,KFAS,,,,,,,3,,rebaixado,RSSSF (nmi2016: Final Standings),
+2016 Fall,5,Matansa,,,,,,,4,,rebaixado,RSSSF (nmi2016: Final Standings),"rebaixado: ""Relegated"" na classificação final da Division A (RSSSF); o Kanoa e o Under-16 (o Teen Ayuyu), ""Promoted"" da Division B, entram no Spring de 2017, e o Matansa joga a Division B de 2017"
+2016 Fall,6,KFAS,,,,,,,3,,rebaixado,RSSSF (nmi2016: Final Standings),"rebaixado: ""Relegated"" na classificação final da Division A (RSSSF); o Kanoa e o Under-16 (o Teen Ayuyu), ""Promoted"" da Division B, entram no Spring de 2017, e o KFAS joga a Division B de 2017"
 2017 Spring,1,MP United,10,7,1,2,32,13,22,,campeao,RSSSF (nmi2017: Final Table),
 2017 Spring,2,Teen Ayuyu,10,7,1,2,20,10,22,,,RSSSF (nmi2017: Final Table),
 2017 Spring,3,Latte,10,7,0,3,33,14,21,,,RSSSF (nmi2017: Final Table),
@@ -130,6 +130,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2021 Spring,8,The Old B Bank,14,1,1,12,6,53,4,,,RSSSF (nmi2021: Final Table),
 2021 Fall,1,Teen Ayuyu,5,4,0,1,,,12,,campeao,RSSSF (nmi2021: Top Final Table),campeão (venceu a final)
 2021 Fall,2,Latte,5,5,0,0,,,15,,,RSSSF (nmi2021: Top Final Table),vice (perdeu a final)
+2021 Fall,3,Paire,5,2,0,3,,,6,,,"NMIFA (Saipan Tribune, 30/11/2021: a campanha da fase regular, sem os gols)",eliminado na semifinal
+2021 Fall,4,Matansa,5,1,0,4,,,3,,,"NMIFA (Saipan Tribune, 30/11/2021: a campanha da fase regular, sem os gols)",eliminado na semifinal
+2021 Fall,5,Kanoa,5,3,0,2,,,9,,,"NMIFA (Saipan Tribune, 30/11/2021: a campanha da fase regular, sem os gols)",eliminado nas quartas de final
+2021 Fall,6,The Old B Bank,5,0,0,5,,,0,,,"NMIFA (Saipan Tribune, 30/11/2021: a campanha da fase regular, sem os gols)",eliminado nas quartas de final
 2022 Spring,1,Matansa,5,2,1,2,,,7,,campeao,RSSSF (nmi2022: Table (Jun 3)),
 2022 Spring,2,Latte,6,6,0,0,,,18,,,RSSSF (nmi2022: Table (Jun 3)),
 2022 Spring,3,Paire,5,3,0,2,,,9,,,RSSSF (nmi2022: Table (Jun 3)),

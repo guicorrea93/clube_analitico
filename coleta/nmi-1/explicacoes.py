@@ -6,7 +6,7 @@
 - TABELA_RSSSF: as diferenças entre a tabela da RSSSF e os jogos (ou a Wikipédia) que ficam, explicadas.
 - CLASSIFICACAO_EXTRA: os clubes que entram na classificação sem os números (a tabela final da RSSSF não os tem).
 - SEM_VICE: as edições sem vice conhecido (a tabela que há não é a final).
-- ARTILHEIRO: o artilheiro publicado (RSSSF ou Wikipédia).
+- ARTILHEIRO: o artilheiro publicado, onde duas fontes se conferem (D-75); ARTILHEIRO_FORA: os que ficaram fora.
 """
 from __future__ import annotations
 
@@ -52,17 +52,18 @@ TEXTO_TEMPORADA: dict = {
             "Guns\"; da 13ª à final, a 13ª e o MP United 5-0 Young Guns de 25/07); a classificação são só os 3 primeiros "
             "da \"Top Final Table\" (o MP United, 13-1-0, 64-8; o Korean Senior e o Inter Godfather's sem os gols), e a "
             "última tabela completa é a da 11ª rodada (em tabelas_publicadas); o Young Guns era o time sub-18 do "
-            "Independents (\"the only U-18 team in this adult league\"); a lista de títulos da Wikipédia dá 15 gols ao "
-            "artilheiro, o Joe Miller (MP United)",
+            "Independents (\"the only U-18 team in this adult league\")",
     "2011": "a Division A de março a maio de 2011, em turno e returno com 6 clubes: a RSSSF tem 30 jogos (alguns só com o "
             "vencedor ou o empate, \"bt\"/\"lt\"/\"drw\", e 4 sem resultado), a tabela da 5ª rodada e o campeão "
             "(\"Champions: Inter Godfather's\"): a classificação é só o campeão; o Inter Godfather's 4-2 Paire da 1ª "
             "rodada foi dado depois ao Paire (\"apparently later awarded as a win to Paire\"; a tabela da 5ª rodada "
             "conta a vitória do Paire); a Cup de outubro a dezembro (\"also known as Fall League\", com os clubes das "
             "divisões A e B em 2 grupos e playoff, ganha também pelo Inter Godfather's, 4-1 no Wild Bill's na final de "
-            "18/12) fica de fora: a lista de campeões da RSSSF tem um título só em 2011 (o Marianas Variety de "
-            "19/12/2011, citado pela Wikipédia, chama a final da Cup de \"men's league title\": a confirmar qual dos dois "
-            "torneios é o título; o campeão é o mesmo)",
+            "18/12) fica de fora: a lista de campeões da RSSSF tem um título só em 2011, o da Division A (a que ela "
+            "marca \"Champions\"); o torneio de dezembro é uma copa: a RSSSF o chama de \"Cup\" e o Saipan Tribune dá à "
+            "mesma final o título \"Inter Godfather's rules FA Cup\" (saipantribune.com/?p=157509; o site está fora do "
+            "ar em 30/12/2026, visto só o título na busca); o Marianas Variety de 19/12/2011, citado pela Wikipédia, a "
+            "chama de \"men's league title\"; o campeão é o mesmo nos dois torneios)",
     "2012 Spring": "a Spring League (A Division, a 1ª das duas divisões; o nome M-League é de agosto de 2012) de março a "
                    "maio de 2012, em turno e returno com 5 clubes, todos os jogos no Oleai Sports Complex; o SKY FC caiu e "
                    "o Tan Holdings subiu; os jogos entre as divisões de depois (\"Inter-Group Play\", \"only some results "
@@ -120,11 +121,16 @@ TEXTO_TEMPORADA: dict = {
     "2021 Spring": "a 1ª Marianas Soccer League, de fevereiro a junho de 2021, em turno e returno com 8 clubes; vale a "
                    "\"skunk rule\" (a vitória conta por no máximo 5 gols: o placar de campo está na observação do jogo); "
                    "o Teen Ayuyu jogou como \"U-18 National Team A\", e o \"U-18 National Team B\" é outro time",
-    "2021 Fall": "a fase regular (a RSSSF só tem os 2 primeiros: Tan Holdings, 5 jogos, 5-0-0, 15 pontos; U-18 National "
-                 "Team A, 4-0-1, 12 pontos; sem os jogos nem os outros 4) e o playoff (1ª rodada, semifinal e final); o "
-                 "campeão é o \"CNMI U-18\" da RSSSF (o Teen Ayuyu, \"NMI U18\" nos jogos, que ganhou a final do Tan "
-                 "Holdings nos pênaltis, 2-2 e 4-3; decisão do Guilherme de 23/12/2026); a lista de campeões da "
-                 "Wikipédia (\"Marianas Soccer League 1\") dá o título ao All Blue; o Eleven Tiger é o Matansa",
+    "2021 Fall": "a fase regular (\"MSL Cup\") de outubro a novembro de 2021, em turno único com 6 clubes, e o playoff "
+                 "(1ª rodada, semifinal e final); a RSSSF só tem os 2 primeiros da fase regular (Tan Holdings, 5 jogos, "
+                 "5-0-0, 15 pontos; U-18 National Team A, 4-0-1, 12 pontos) e o playoff: os 15 jogos da fase regular e "
+                 "a campanha dos outros 4 (Kanoa 3-0-2, Paire 2-0-3, Eleven Tiger 1-0-4, The Old B Bank 0-0-5) são das "
+                 "notas do Saipan Tribune e do Marianas Variety republicadas no site da NMIFA (nmifa.com, de 21/10 a "
+                 "30/11/2021; cache em data/coleta/nmi-1/nmifa/posts.json), e fecham com a tabela da RSSSF; 5 deles só "
+                 "com o vencedor (as notas dão a campanha, não o placar); o campeão é o \"CNMI U-18\" da RSSSF (o Teen "
+                 "Ayuyu, \"NMI U18\" nos jogos, que ganhou a final do Tan Holdings nos pênaltis, 2-2 e 4-3; decisão do "
+                 "Guilherme de 23/12/2026); a lista de campeões da Wikipédia (\"Marianas Soccer League 1\") dá o título "
+                 "ao All Blue; o Eleven Tiger é o Matansa",
     "2022 Spring": "a fase regular de abril a maio de 2022, com 5 clubes (a RSSSF tem 8 jogos e a tabela de 3/06, sem os "
                    "gols), e o playoff dos 5 da divisão A com os 3 primeiros da divisão B (Hana, Matansa B e The Old B "
                    "Bank), do qual a RSSSF só tem a final (Tan Holdings 2-4 Eleven Tiger, 15/06): o Eleven Tiger (o "
@@ -195,22 +201,144 @@ CLASSIFICACAO_EXTRA: dict = {
     "2008 Spring": [(c, "RSSSF (nmarianas08: a ordem da tabela da 8ª rodada; sem os números finais)")
                     for c in ("Wild Bill's", "Multinational FC", "Ol' Aces")],
     "2023 Fall": [("Kanoa", "Wikipédia (Kanoa FC: \"Runners-up: 2023 Fall\"); sem os números")],
+    # a campanha da fase regular no Saipan Tribune de 30/11/2021 ("NMI U18, TanHoldings move to semis", na NMIFA):
+    # "No. 3 Kanoa (3-0-2)", "Paire (2-0-3), which was ranked No. 4", "Eleven Tiger (1-0-4)", "No. 6 Old B Bank (0-0-5)";
+    # fecha com os jogos de JOGOS_NMIFA (sem os gols: 5 jogos só com o vencedor)
+    "2021 Fall": [(c, "NMIFA (Saipan Tribune, 30/11/2021: a campanha da fase regular, sem os gols)",
+                   dict(jogos=5, v=v, e=0, d=5 - v, pontos=3 * v))
+                  for c, v in (("Kanoa", 3), ("Paire", 2), ("Matansa", 1), ("The Old B Bank", 0))],
 }
 SEM_VICE = {"2011", "2016 Spring"}
 
+# D-75 (artilheiro só onde duas fontes se conferem), revisto em 30/12/2026: 2009 e 2024 Fall (RSSSF e Wikipédia), 2024
+# Fall também na NMIFA ("Jack Unsa", 11); 2025 Spring pela NMIFA e pelo artigo da temporada na Wikipédia (12). Os que
+# saíram estão em ARTILHEIRO_FORA (com a fonte única ou a divergência), na observação da edição.
 ARTILHEIRO: dict = {
     "2009": [{"jogador": "Joe Miller", "clube": "MP United", "gols": 23,
               "fonte": "RSSSF (nmarianas09: \"Topscorers (Sep 14): 23 Joe Miller (MP United)\") e Wikipédia"}],
-    "2010": [{"jogador": "Joe Miller", "clube": "MP United", "gols": 15,
-              "fonte": "Wikipédia (\"Marianas Soccer League 1\", Top goalscorers; Saipan Tribune, 27/07/2010)"}],
-    "2020 Spring": [{"jogador": "Andrw Omelau", "clube": "", "gols": 8,
-                     "fonte": "Wikipédia (\"Marianas Soccer League 1\", Top goalscorers, sem o clube; o nome assim na fonte)"}],
-    "2024 Spring": [{"jogador": "Markus Toves", "clube": "Kanoa", "gols": 13,
-                     "fonte": "Wikipédia (\"Marianas Soccer League 1\", Top goalscorers; NMIFA, \"Kanoa FC bags MSL 1 and 2 "
-                              "titles\")"}],
     "2024 Fall": [{"jogador": "Tanapon Unsa", "clube": "Matansa", "gols": 11,
-                   "fonte": "RSSSF (nmi2024: \"Topscorer: 11 Tanapon Unsa (Matansa)\") e Wikipédia"}],
-    "2025 Spring": [{"jogador": "Paul Lizama", "clube": "Kanoa", "gols": 14,
-                     "fonte": "Wikipédia (\"Marianas Soccer League 1\", Top goalscorers; o artigo da temporada dá 12 em "
-                              "14/05/2025, antes da final)"}],
+                   "fonte": "RSSSF (nmi2024: \"Topscorer: 11 Tanapon Unsa (Matansa)\"), Wikipédia e NMIFA (\"Matansa wins "
+                            "MSL 1 title\", 20/11/2024: \"Jack Unsa\", 11 gols)"}],
+    "2025 Spring": [{"jogador": "Paul Lizama", "clube": "Kanoa", "gols": 12,
+                     "fonte": "NMIFA (\"Marianas Soccer League 1 Finals\", 19/05/2025: \"Golden Boot: Paul Lizama (Kanoa FC) - "
+                              "12 goals\") e Wikipédia (\"2025 Marianas Soccer League 1\": 12)"}],
+}
+# os artilheiros que ficam fora pela D-75 (uma fonte só, ou as fontes não se conferem): temporada -> nota
+ARTILHEIRO_FORA: dict = {
+    "2010": "artilheiro fora (D-75, uma fonte só): a lista da Wikipédia (\"Marianas Soccer League 1\") dá 15 gols ao Joe "
+            "Miller (MP United), citando o Saipan Tribune de 27/07/2010 (fora do ar; o Web Archive recusou em 30/12/2026); "
+            "a nota do Marianas Variety (\"MP United Football Club crowned champions\", mvariety.com/?p=119882, lida só "
+            "no trecho da busca: o site recusou) dá a Chuteira de Ouro ao Miller com 21",
+    "2020 Spring": "artilheiro fora (D-75, uma fonte só): a lista da Wikipédia (\"Marianas Soccer League 1\") dá 8 gols ao "
+                   "\"Andrw Omelau\", sem o clube",
+    "2024 Spring": "artilheiro fora (D-75, as fontes não se conferem): Markus Toves (Kanoa), 13 gols na lista da Wikipédia "
+                   "(\"Marianas Soccer League 1\") e 14 na NMIFA (\"Kanoa FC bags MSL 1 and 2 titles\", 29/05/2024: \"The "
+                   "Golden Boot Award winner for MSL 1 was Markus Toves who scored 14 goals\"), a fonte que a Wikipédia "
+                   "cita",
+}
+
+
+# jogos de outra fonte que a RSSSF não tem: temporada -> jogos. 2021 Fall: a fase regular ("MSL Cup", turno único com 6
+# clubes, 15 jogos), das notas do Saipan Tribune (ST) e do Marianas Variety (MV) republicadas no site da NMIFA (cache em
+# data/coleta/nmi-1/nmifa/posts.json; "post" é o id da nota lá). A data sai do dia da nota ("last Sunday", "on Sunday",
+# "last Wednesday"); sem o dia, fica sem data e "data_ordem" põe o jogo na ordem. Os 5 jogos sem placar vêm da campanha
+# de cada clube nas notas (o "bt" da RSSSF): o NMI U18 tinha 2-0-0 depois de jogar com o Kanoa (21/10) e o Old B Bank; o
+# Kanoa, 3-0-2, perdeu só para o NMI U18 e o Tan Holdings; o Paire perdeu para o NMI U18 por W.O. ("won by forfeit", MV
+# 18/11/2021); o Tan Holdings acabou 5-0-0 e o Eleven Tiger 1-0-4 (a vitória sobre o Old B Bank). Os gols (lado,
+# jogador, minuto, tipo) só onde a nota dá todos; senão o texto da nota fica em gols_texto. Tudo fecha com a "Top Final
+# Table" da RSSSF (Tan Holdings 5-0-0, 15; U-18 National Team A 4-0-1, 12) e com a campanha de CLASSIFICACAO_EXTRA.
+_ST, _MV = "Saipan Tribune", "Marianas Variety"
+_SKUNK = ("placar de campo: a RSSSF não diz se a \"skunk rule\" do Spring de 2021 (a vitória conta por no máximo 5 gols) "
+          "valeu no Fall, e o playoff dela tem o Paire 6-0 The Old B Bank sem a regra")
+JOGOS_NMIFA: dict = {
+    "2021 Fall": [
+        dict(mandante="Latte", visitante="The Old B Bank", gm=5, gv=0, data="2021-10-17", post=1790,
+             nota=f"{_ST}, 21/10/2021 (\"kicked off last Sunday\")",
+             gols=[("m", "Michiteru Mita", 27, "normal"), ("m", "Michiteru Mita", 52, "normal"),
+                   ("m", "Michiteru Mita", 66, "normal"), ("m", "Joshua Waldo", 41, "normal"),
+                   ("m", "Rakib Hassan", 89, "normal")]),
+        dict(mandante="Paire", visitante="Matansa", gm=5, gv=3, data="2021-10-17", post=1790,
+             nota=f"{_ST}, 21/10/2021 (\"kicked off last Sunday\"; o Matansa como Eleven Tiger)",
+             gols=[("m", "Jireh Yobech", 26, "normal"), ("m", "Ryuto Yanai", 51, "normal"),
+                   ("m", "Pete Loken", 57, "normal"), ("m", "Mareko Tekopua", 64, "normal"),
+                   ("m", "Steve McKagan", 78, "normal"), ("v", "Nick Holt", 23, "normal"),
+                   ("v", "Tanapon Unsa", 87, "normal"), ("v", "Tanapon Unsa", 89, "normal")]),
+        dict(mandante="Kanoa", visitante="Teen Ayuyu", esp="vit_v", data=None, data_ordem="2021-10-21", post=1790,
+             nota=f"vitória do NMI U18 sem placar conhecido: o {_ST} de 21/10/2021 anuncia o jogo (\"Kanoa will collide "
+                  f"against the NMI Boys U18 National Team tonight\"), e o de "
+                  f"28/10/2021 dá ao NMI U18 2-0-0 depois do 7-0 no Old B Bank; o Kanoa acabou 3-0-2 (30/11/2021)"),
+        dict(mandante="Teen Ayuyu", visitante="The Old B Bank", gm=7, gv=0, data="2021-10-24", post=1780,
+             nota=f"{_ST}, 28/10/2021 (\"last Sunday\"; {_SKUNK})",
+             gols_texto="NMI U18: Kohtaro Goto (3), Richard Steele (2), Akira Kadokura, Phillip Megino (sem os minutos)"),
+        dict(mandante="Latte", visitante="Paire", gm=7, gv=0, data="2021-10-24", post=1780,
+             nota=f"{_ST}, 28/10/2021 (\"last Sunday\"; \"hammered Paire Football Club in similar scores\" ao 7-0 do NMI "
+                  f"U18, com 6 gols de jogadores e 1 contra listados; {_SKUNK})",
+             gols_texto="Tan Holdings: Dylan Mister 17, Martin Jambor 32, Gabriel Arkoh Jr. 44, Rakib Hassan 50, Michiteru "
+                        "Mita 64, Richard Castro 79, gol contra no 2º tempo (sem o autor)"),
+        dict(mandante="Latte", visitante="Teen Ayuyu", gm=2, gv=1, data="2021-11-07", post=1772,
+             nota=f"{_ST}, 10/11/2021 (\"last Sunday\")",
+             gols=[("m", "Jersh Angeles", 89, "normal"), ("m", "Michiteru Mita", (90, 5), "penalti"),
+                   ("v", "Kohtaro Goto", 37, "normal")]),
+        dict(mandante="Kanoa", visitante="Paire", esp="vit_m", data=None, data_ordem="2021-11-07", post=1765,
+             nota=f"vitória do Kanoa sem placar conhecido: \"Kanoa, which defeated Paire FC in a previous game\" ({_MV}, "
+                  f"18/11/2021), antes de 14/11"),
+        dict(mandante="Kanoa", visitante="The Old B Bank", gm=4, gv=1, data="2021-11-14", post=1765,
+             nota=f"{_MV}, 18/11/2021 (\"on Nov. 14\")",
+             gols=[("m", "Vicente Reyes", 20, "normal"), ("m", "John Canape", 63, "normal"),
+                   ("m", "John Canape", None, "normal"), ("m", "Ruben Guerrero", 80, "normal"),
+                   ("v", "Akira Kadokura", None, "normal")]),
+        dict(mandante="Teen Ayuyu", visitante="Paire", esp="wo_m", data=None, data_ordem="2021-11-14", post=1765,
+             nota=f"W.O.: \"Against Paire FC, the NMI U18 team won by forfeit\" ({_MV}, 18/11/2021), entre 8 e 18/11"),
+        dict(mandante="Latte", visitante="Matansa", esp="vit_m", data=None, data_ordem="2021-11-16", post=1755,
+             nota=f"vitória do Tan Holdings sem placar conhecido: o Tan Holdings tinha 3 vitórias em 18/11 ({_MV}), venceu "
+                  f"a 5ª no Kanoa em 21/11 ({_MV}, 25/11/2021) e acabou 5-0-0; o Eleven Tiger (o Matansa) acabou 1-0-4 "
+                  f"({_ST}, 30/11/2021)"),
+        dict(mandante="Latte", visitante="Kanoa", gm=3, gv=0, data="2021-11-21", post=1757,
+             nota=f"{_MV}, 25/11/2021 (\"on Sunday\")",
+             gols=[("m", "Martin Jambor", 52, "normal"), ("m", "Martin Jambor", None, "normal"),
+                   ("m", "Rakib Hassan", None, "normal")]),
+        dict(mandante="Paire", visitante="The Old B Bank", gm=2, gv=1, data="2021-11-21", post=1757,
+             nota=f"{_MV}, 25/11/2021 (\"on Sunday\")",
+             gols=[("m", "Alex Megino", 74, "normal"), ("m", "Alex Megino", 86, "normal"),
+                   ("v", "Albert Bergancia", None, "normal")]),
+        dict(mandante="Kanoa", visitante="Matansa", esp="vit_m", data=None, data_ordem="2021-11-23", post=1755,
+             nota=f"vitória do Kanoa sem placar conhecido: o Kanoa acabou 3-0-2 (perdeu só para o NMI U18 e o Tan "
+                  f"Holdings) e o Eleven Tiger (o Matansa) 1-0-4 ({_ST}, 30/11/2021)"),
+        dict(mandante="Teen Ayuyu", visitante="Matansa", gm=15, gv=0, data="2021-11-24", post=1755,
+             nota=f"{_ST}, 30/11/2021 (\"last Wednesday\"; o Matansa como Eleven Tiger; {_SKUNK})",
+             gols_texto="NMI U18: Brian Lubao (4), Reginald Pascual (3), Akira Kadokura (2), Richard Steele (2) e outros 4 "
+                        "(a nota não dá todos)"),
+        dict(mandante="Matansa", visitante="The Old B Bank", gm=5, gv=4, data="2021-11-28", post=1755,
+             nota=f"{_ST}, 30/11/2021 (\"last Sunday\"; o Matansa como Eleven Tiger)",
+             gols_texto="Eleven Tiger: Bada Lee, Tanapon Unsa (3), JC Piring; Old B Bank: Suguru Takahashi e outros (a nota "
+                        "não dá todos)"),
+    ],
+}
+# notas de jogos da RSSSF (outra fonte diverge; fica a RSSSF): (temporada, fase, mandante, visitante) -> nota
+OBS_JOGO: dict = {
+    ("2021 Fall", "Final", "Latte", "Teen Ayuyu"): "autores: a RSSSF dá os 2 gols do Tan Holdings ao Sunjoon Tenorio (81 e "
+        "90); o Marianas Variety de 15/12/2021 (na NMIFA) os dá ao Dylan Mister (81 e 90); fica a RSSSF",
+}
+
+# a prova de cada rebaixado (o importar.py marca "rebaixado" quem tem "Relegated" na linha da tabela da RSSSF; revisto
+# em 30/12/2026 contra a temporada seguinte do pacote e a divisão B da página). Não há outros: a Wikipédia ("Marianas
+# Soccer League 1" e "2") diz "there is no regular promotion/relegation between the two competitions", e as outras
+# saídas da 1ª divisão (2013/14 Kanoa, 7º, na Division 2 de 2014 com a liga encolhendo de 8 para 6; 2018 Spring
+# Okadaya e Winners & Pacific Eco.; 2019 Spring Kanoa e Matansa, na Division B do Fall; 2019 Fall KFAS; 2024 Spring e
+# 2025 Spring Paire e Matansa, na MSL 2) não têm "relegated" nem nota de rebaixamento na página: ficam sem a marca.
+# (temporada, clube) -> nota
+REBAIXADOS_NOTA: dict = {
+    ("2012 Spring", "SKY FC"): "rebaixado: \"Relegated\" na tabela final da A Division (RSSSF), abaixo da linha de corte; "
+                               "o Tan Holdings (o Latte), 1º da B Division (\"Promoted\"), entra no Fall de 2012",
+    ("2012 Fall", "Paire"): "rebaixado: \"Relegated\" na tabela final da A Division (RSSSF), abaixo da linha de corte; o "
+                            "MP United, 1º da B Division (\"Promoted\"), entra no Spring de 2013; o Paire volta no "
+                            "2013/14, com a divisão 1 de 8 clubes",
+    ("2013/14", "Matansa"): "rebaixado: \"Relegated\" na classificação final (RSSSF), abaixo da linha de corte; joga a "
+                            "Division 2 de 2014",
+    ("2016 Fall", "Matansa"): "rebaixado: \"Relegated\" na classificação final da Division A (RSSSF); o Kanoa e o "
+                              "Under-16 (o Teen Ayuyu), \"Promoted\" da Division B, entram no Spring de 2017, e o "
+                              "Matansa joga a Division B de 2017",
+    ("2016 Fall", "KFAS"): "rebaixado: \"Relegated\" na classificação final da Division A (RSSSF); o Kanoa e o Under-16 "
+                           "(o Teen Ayuyu), \"Promoted\" da Division B, entram no Spring de 2017, e o KFAS joga a Division B "
+                           "de 2017",
 }

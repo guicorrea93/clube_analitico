@@ -39,9 +39,10 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2019 Fall,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 2020 Spring,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 2021 Spring,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
-2021 Fall,1,Quartas de final,mata_mata,,jogo_unico,prorrogação e pênaltis
-2021 Fall,2,Semifinal,mata_mata,,jogo_unico,prorrogação e pênaltis
-2021 Fall,3,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2021 Fall,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+2021 Fall,2,Quartas de final,mata_mata,,jogo_unico,prorrogação e pênaltis
+2021 Fall,3,Semifinal,mata_mata,,jogo_unico,prorrogação e pênaltis
+2021 Fall,4,Final,mata_mata,,jogo_unico,prorrogação e pênaltis
 2022 Spring,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 2022 Fall,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 2022 Fall,2,Jogos finais,mata_mata,,jogo_unico,prorrogação e pênaltis

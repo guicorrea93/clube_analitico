@@ -61,7 +61,7 @@ ogol contra a lista (o ogol erra 2010, 2011 e 2019).
 
 **Edições sem jogos:** 2 (2013 Spring, 2016 Spring).
 
-**Resumo:** 703 jogos, 77 gols com autor (2012 Fall: 51, 2014 Fall: 2, 2017 Fall: 3, 2018 Spring: 4, 2019 Spring: 5, 2021 Fall: 4, 2023 Spring: 3, 2024 Fall: 5); sem cartões (nenhuma fonte os tem).
+**Resumo:** 718 jogos, 104 gols com autor (2012 Fall: 51, 2014 Fall: 2, 2017 Fall: 3, 2018 Spring: 4, 2019 Spring: 5, 2021 Fall: 31, 2023 Spring: 3, 2024 Fall: 5); sem cartões (nenhuma fonte os tem).
 
 | Temporada | Clubes | Jogos | Esperados | Gols | c/ autor | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -88,7 +88,7 @@ ogol contra a lista (o ogol erra 2010, 2011 e 2019).
 | 2019 Fall | 5 | 20 | 20 | 117 | 0 | All Blue | Paire |
 | 2020 Spring | 6 | 9 | 9 | 67 | 0 | — | — |
 | 2021 Spring | 8 | 56 | 56 | 223 | 0 | Latte | Teen Ayuyu |
-| 2021 Fall | 6 | 5 | ? | 16 | 4 | Teen Ayuyu | Latte |
+| 2021 Fall | 6 | 20 | 20 | 81 | 31 | Teen Ayuyu | Latte |
 | 2022 Spring | 5 | 8 | 14 | 58 | 0 | Matansa | Latte |
 | 2022 Fall | 5 | 13 | 13 | 59 | 0 | Latte | Northern Mariana Islands U-17 |
 | 2023 Spring | 6 | 24 | ? | 85 | 3 | Matansa | MP United |
@@ -152,19 +152,19 @@ ogol contra a lista (o ogol erra 2010, 2011 e 2019).
 
 - Formato: jogos incompletos; pontos corridos, 8 clubes, turno e returno.
 - Jogos: RSSSF.
-- a NMIFA Men's Invitational Football League de março a julho de 2010, em turno e returno com 8 clubes (14 jogos cada): a RSSSF tem só parte dos jogos (a 5ª e a 8ª rodadas em parte só com o vencedor, "bt" [inferred]; a 12ª só com os vencedores, sem os adversários: "Inter Godfather's bt [?]", "[?] bt Young Guns"; da 13ª à final, a 13ª e o MP United 5-0 Young Guns de 25/07); a classificação são só os 3 primeiros da "Top Final Table" (o MP United, 13-1-0, 64-8; o Korean Senior e o Inter Godfather's sem os gols), e a última tabela completa é a da 11ª rodada (em tabelas_publicadas); o Young Guns era o time sub-18 do Independents ("the only U-18 team in this adult league"); a lista de títulos da Wikipédia dá 15 gols ao artilheiro, o Joe Miller (MP United).
+- a NMIFA Men's Invitational Football League de março a julho de 2010, em turno e returno com 8 clubes (14 jogos cada): a RSSSF tem só parte dos jogos (a 5ª e a 8ª rodadas em parte só com o vencedor, "bt" [inferred]; a 12ª só com os vencedores, sem os adversários: "Inter Godfather's bt [?]", "[?] bt Young Guns"; da 13ª à final, a 13ª e o MP United 5-0 Young Guns de 25/07); a classificação são só os 3 primeiros da "Top Final Table" (o MP United, 13-1-0, 64-8; o Korean Senior e o Inter Godfather's sem os gols), e a última tabela completa é a da 11ª rodada (em tabelas_publicadas); o Young Guns era o time sub-18 do Independents ("the only U-18 team in this adult league").
 - a lista da RSSSF põe o mesmo clube na frente em mais de um jogo de 4 par(es) (MP United x Young Guns; MP United x KFAS; Inter Godfather's x Latte; MP United x Inter Godfather's): a liga joga num campo só por vez (o Oleai Sports Complex, o Hopwood Middle School, o NMI Soccer Training Center), e o mandante é só o da lista.
 - a "Top Final Table" (14 jogos) conta os jogos que a página não tem: há 36 dos 56 (5 só com o vencedor); a matriz "Known results" da Wikipédia (um jogo por par) é igual nos 28 jogos que ela tem; o ogol (edição "2010", só com o campeão) dá o Inter Godfather's: erro do ogol (a RSSSF, a Wikipédia e o Saipan Tribune de 27/07/2010, "MP United rules men's league", dão o MP United).
+- artilheiro fora (D-75, uma fonte só): a lista da Wikipédia ("Marianas Soccer League 1") dá 15 gols ao Joe Miller (MP United), citando o Saipan Tribune de 27/07/2010 (fora do ar; o Web Archive recusou em 30/12/2026); a nota do Marianas Variety ("MP United Football Club crowned champions", mvariety.com/?p=119882, lida só no trecho da busca: o site recusou) dá a Chuteira de Ouro ao Miller com 21.
 - Wikipédia: 3 linhas iguais às da RSSSF.
 - matriz da Wikipédia: 28 placares iguais aos da RSSSF.
 - Diferenças: tabela, MP United: RSSSF {'jogos': 14, 'v': 13, 'e': 1, 'd': 0, 'pontos': 40, 'gp': 64, 'gc': 8}, jogos {'jogos': 10, 'v': 9, 'e': 1, 'd': 0, 'pontos': 28, 'gp': 39, 'gc': 6}; tabela, KFAS: RSSSF {'jogos': 14, 'v': 10, 'e': 2, 'd': 2, 'pontos': 32}, jogos {'jogos': 9, 'v': 7, 'e': 0, 'd': 2, 'pontos': 21}; tabela, Inter Godfather's: RSSSF {'jogos': 14, 'v': 8, 'e': 1, 'd': 5, 'pontos': 25}, jogos {'jogos': 10, 'v': 6, 'e': 1, 'd': 3, 'pontos': 19}; o ogol (edição "2010", só com o campeão) dá Inter Godfather's Saipan.
-- Artilheiro: Joe Miller (MP United), 15.
 
 ### 2011
 
 - Formato: jogos incompletos; pontos corridos, 6 clubes, turno e returno.
 - Jogos: RSSSF.
-- a Division A de março a maio de 2011, em turno e returno com 6 clubes: a RSSSF tem 30 jogos (alguns só com o vencedor ou o empate, "bt"/"lt"/"drw", e 4 sem resultado), a tabela da 5ª rodada e o campeão ("Champions: Inter Godfather's"): a classificação é só o campeão; o Inter Godfather's 4-2 Paire da 1ª rodada foi dado depois ao Paire ("apparently later awarded as a win to Paire"; a tabela da 5ª rodada conta a vitória do Paire); a Cup de outubro a dezembro ("also known as Fall League", com os clubes das divisões A e B em 2 grupos e playoff, ganha também pelo Inter Godfather's, 4-1 no Wild Bill's na final de 18/12) fica de fora: a lista de campeões da RSSSF tem um título só em 2011 (o Marianas Variety de 19/12/2011, citado pela Wikipédia, chama a final da Cup de "men's league title": a confirmar qual dos dois torneios é o título; o campeão é o mesmo).
+- a Division A de março a maio de 2011, em turno e returno com 6 clubes: a RSSSF tem 30 jogos (alguns só com o vencedor ou o empate, "bt"/"lt"/"drw", e 4 sem resultado), a tabela da 5ª rodada e o campeão ("Champions: Inter Godfather's"): a classificação é só o campeão; o Inter Godfather's 4-2 Paire da 1ª rodada foi dado depois ao Paire ("apparently later awarded as a win to Paire"; a tabela da 5ª rodada conta a vitória do Paire); a Cup de outubro a dezembro ("also known as Fall League", com os clubes das divisões A e B em 2 grupos e playoff, ganha também pelo Inter Godfather's, 4-1 no Wild Bill's na final de 18/12) fica de fora: a lista de campeões da RSSSF tem um título só em 2011, o da Division A (a que ela marca "Champions"); o torneio de dezembro é uma copa: a RSSSF o chama de "Cup" e o Saipan Tribune dá à mesma final o título "Inter Godfather's rules FA Cup" (saipantribune.com/?p=157509; o site está fora do ar em 30/12/2026, visto só o título na busca); o Marianas Variety de 19/12/2011, citado pela Wikipédia, a chama de "men's league title"; o campeão é o mesmo nos dois torneios).
 - sem resultado na RSSSF, fora dos jogos ("-" ou "n/p": não jogado ou sem o resultado): KFAS x Wild Bill's (2011-04-24); Paire x Inter Godfather's (2011-04-26); Inter Godfather's x Wild Bill's; Inter Godfather's x MP United.
 - a lista da RSSSF põe o mesmo clube na frente em mais de um jogo de 5 par(es) (Baek Du San x Wild Bill's; Inter Godfather's x Baek Du San; MP United x KFAS; Paire x Baek Du San; Paire x KFAS): a liga joga num campo só por vez (o Oleai Sports Complex, o Hopwood Middle School, o NMI Soccer Training Center), e o mandante é só o da lista.
 - o ogol (edição "2011", só com o campeão) dá o MP United: erro do ogol (a RSSSF e o Marianas Variety de 19/12/2011, "Inter Godfather's bags men's league title", dão o Inter Godfather's).
@@ -289,7 +289,7 @@ ogol contra a lista (o ogol erra 2010, 2011 e 2019).
 - Formato: pontos corridos, 6 clubes, turno único (abandonada: a tabela do abandono).
 - Jogos: RSSSF.
 - abandonada, sem campeão: a liga parou em 16/03/2020, depois de 3 rodadas, pela pandemia de covid-19 ("suspended as of Mar 16 and later abandoned"); a tabela é a do abandono; o Fall de 2020 não foi disputado.
-- Artilheiro: Andrw Omelau, 8.
+- artilheiro fora (D-75, uma fonte só): a lista da Wikipédia ("Marianas Soccer League 1") dá 8 gols ao "Andrw Omelau", sem o clube.
 
 ### 2021 Spring
 
@@ -300,9 +300,9 @@ ogol contra a lista (o ogol erra 2010, 2011 e 2019).
 
 ### 2021 Fall
 
-- Formato: jogos incompletos; fase regular com 6 clubes (só os 2 primeiros da tabela, sem os jogos) e playoff (quartas de final, semifinal e final).
-- Jogos: RSSSF.
-- a fase regular (a RSSSF só tem os 2 primeiros: Tan Holdings, 5 jogos, 5-0-0, 15 pontos; U-18 National Team A, 4-0-1, 12 pontos; sem os jogos nem os outros 4) e o playoff (1ª rodada, semifinal e final); o campeão é o "CNMI U-18" da RSSSF (o Teen Ayuyu, "NMI U18" nos jogos, que ganhou a final do Tan Holdings nos pênaltis, 2-2 e 4-3; decisão do Guilherme de 23/12/2026); a lista de campeões da Wikipédia ("Marianas Soccer League 1") dá o título ao All Blue; o Eleven Tiger é o Matansa.
+- Formato: pontos corridos, 6 clubes, turno único e playoff (quartas de final, semifinal e final).
+- Jogos: RSSSF e NMIFA (notas do Saipan Tribune e do Marianas Variety).
+- a fase regular ("MSL Cup") de outubro a novembro de 2021, em turno único com 6 clubes, e o playoff (1ª rodada, semifinal e final); a RSSSF só tem os 2 primeiros da fase regular (Tan Holdings, 5 jogos, 5-0-0, 15 pontos; U-18 National Team A, 4-0-1, 12 pontos) e o playoff: os 15 jogos da fase regular e a campanha dos outros 4 (Kanoa 3-0-2, Paire 2-0-3, Eleven Tiger 1-0-4, The Old B Bank 0-0-5) são das notas do Saipan Tribune e do Marianas Variety republicadas no site da NMIFA (nmifa.com, de 21/10 a 30/11/2021; cache em data/coleta/nmi-1/nmifa/posts.json), e fecham com a tabela da RSSSF; 5 deles só com o vencedor (as notas dão a campanha, não o placar); o campeão é o "CNMI U-18" da RSSSF (o Teen Ayuyu, "NMI U18" nos jogos, que ganhou a final do Tan Holdings nos pênaltis, 2-2 e 4-3; decisão do Guilherme de 23/12/2026); a lista de campeões da Wikipédia ("Marianas Soccer League 1") dá o título ao All Blue; o Eleven Tiger é o Matansa.
 
 ### 2022 Spring
 
@@ -342,9 +342,9 @@ ogol contra a lista (o ogol erra 2010, 2011 e 2019).
 - Jogos: RSSSF.
 - a fase regular de março a maio de 2024, em turno e returno com 5 clubes (a tabela final da RSSSF sem os gols; a da Wikipédia tem os gols), e o playoff dos 4 primeiros (semifinal, 3º lugar e final, no NMI Soccer Training Center); o Eleven Tiger voltou a se chamar Matansa.
 - a tabela final da RSSSF (sem os gols) conta os 20 jogos da fase regular; a página tem 15; a tabela da Wikipédia tem os mesmos números e os gols (Kanoa 29-9, MP United 21-12, Matansa 21-12, Paire 16-28, Development Team 6-32).
+- artilheiro fora (D-75, as fontes não se conferem): Markus Toves (Kanoa), 13 gols na lista da Wikipédia ("Marianas Soccer League 1") e 14 na NMIFA ("Kanoa FC bags MSL 1 and 2 titles", 29/05/2024: "The Golden Boot Award winner for MSL 1 was Markus Toves who scored 14 goals"), a fonte que a Wikipédia cita.
 - Wikipédia: 5 linhas iguais às da RSSSF.
 - Diferenças: tabela, Kanoa: RSSSF {'jogos': 8, 'v': 6, 'e': 2, 'd': 0, 'pontos': 20}, jogos {'jogos': 7, 'v': 6, 'e': 1, 'd': 0, 'pontos': 19}; tabela, MP United: RSSSF {'jogos': 8, 'v': 4, 'e': 3, 'd': 1, 'pontos': 15}, jogos {'jogos': 6, 'v': 4, 'e': 1, 'd': 1, 'pontos': 13}; tabela, Matansa: RSSSF {'jogos': 8, 'v': 3, 'e': 3, 'd': 2, 'pontos': 12}, jogos {'jogos': 5, 'v': 1, 'e': 2, 'd': 2, 'pontos': 5}; tabela, Paire: RSSSF {'jogos': 8, 'v': 2, 'e': 0, 'd': 6, 'pontos': 6}, jogos {'jogos': 6, 'v': 2, 'e': 0, 'd': 4, 'pontos': 6}; tabela, Marianas Development Team: RSSSF {'jogos': 8, 'v': 1, 'e': 0, 'd': 7, 'pontos': 3}, jogos {'jogos': 6, 'v': 0, 'e': 0, 'd': 6, 'pontos': 0}.
-- Artilheiro: Markus Toves (Kanoa), 13.
 
 ### 2024 Fall
 
@@ -364,7 +364,7 @@ ogol contra a lista (o ogol erra 2010, 2011 e 2019).
 - Wikipédia: 1 linhas iguais às da RSSSF.
 - matriz da Wikipédia: 15 placares iguais aos da RSSSF.
 - Diferenças: tabela RSSSF x Wikipédia, Kanoa: {'jogos': 8, 'v': 8, 'e': 0, 'd': 0, 'gp': 34, 'gc': 3} x {'jogos': 8, 'v': 8, 'e': 0, 'd': 0, 'gp': 42, 'gc': 3}; tabela RSSSF x Wikipédia, MP United: {'jogos': 8, 'v': 4, 'e': 0, 'd': 4, 'gp': 22, 'gc': 20} x {'jogos': 8, 'v': 4, 'e': 0, 'd': 4, 'gp': 34, 'gc': 21}; tabela RSSSF x Wikipédia, Marianas Development Team: {'jogos': 8, 'v': 1, 'e': 1, 'd': 6, 'gp': 5, 'gc': 28} x {'jogos': 8, 'v': 1, 'e': 1, 'd': 6, 'gp': 6, 'gc': 28}; tabela RSSSF x Wikipédia, Marianas Development Team 2: {'jogos': 8, 'v': 0, 'e': 1, 'd': 7, 'gp': 3, 'gc': 35} x {'jogos': 8, 'v': 0, 'e': 1, 'd': 7, 'gp': 3, 'gc': 55}; 2025-03-05 MP United 5-0 Marianas Development Team 2 (matriz da Wikipédia: 14-0); 2025-03-23 Matansa 5-0 MP United (matriz da Wikipédia: 7-0); 2025-03-30 MP United 2-0 Marianas Development Team (matriz da Wikipédia: 2-1); 2025-04-09 Marianas Development Team 2 2-7 MP United (matriz da Wikipédia: 2-10); 2025-04-30 Marianas Development Team 2 0-5 Kanoa (matriz da Wikipédia: 0-13).
-- Artilheiro: Paul Lizama (Kanoa), 14.
+- Artilheiro: Paul Lizama (Kanoa), 12.
 
 ### 2025 Fall
 
