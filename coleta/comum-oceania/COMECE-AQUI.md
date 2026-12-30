@@ -499,8 +499,11 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    casado com a RSSSF em 1999, 2003 e 2005). fij-copa CORRIGE: chave nova "nota_data" (troca a nota do intervalo); 2001
    semifinal em 28/05 pela Fiji Times (D-245) e a final "depois de 28/05" (RC5-472); 2004, 3 notas com o placar do site da
    Fiji FA (RC5-473). Carga OK nas 2.
-61. **Parecer de 30/12, 3º (sem achado novo).** No GitHub (HASH61). A nota dos 3 jogos de 2004 da fij-copa leva a URL do
+61. **Parecer de 30/12, 3º (sem achado novo).** No GitHub (eb678bc0). A nota dos 3 jogos de 2004 da fij-copa leva a URL do
    Internet Archive (`FIJI_FA_2004` no importar). Abertos: NZL1-004 e NZLC-005, que pedem o The Press no Papers Past.
+62. **NZL1-004 e NZLC-005 fechados por falta de prova (decisão do Guilherme, 30/12).** Pendência que não tem como ser
+   analisada, depois de procurar de verdade, fecha "por falta de prova": o pacote fica como está e o motivo fica escrito
+   (pedidos-oceania, seção "Fechados por falta de prova"). Vale para as próximas. A Oceania fica sem abertos.
 
 ### Decisões do Guilherme (23/11)
 

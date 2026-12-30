@@ -2245,3 +2245,19 @@ A revisão (30/12, 3º) conferiu a60abe8e sem achado novo: RC5-471, RC5-472 e RC
 NZLC-005 (pedem o The Press). O detalhe sugerido foi feito: a nota dos 3 jogos de 2004 da fij-copa leva a URL do Internet
 Archive do site da Fiji FA (web.archive.org/web/20041029/http://www.fijifootball.com/show/FijiFACT/2004/Fact2004.html, cópia
 de 29/10/2004). Só a fij-copa muda (3 notas); carga OK nos dois testes.
+
+## Fechados por falta de prova: NZL1-004 e NZLC-005 — 30/12/2026
+
+Decisão do Guilherme (30/12/2026): pendência que não tem como ser analisada, depois de procurar de verdade, fecha "por falta
+de prova". O pacote fica como está (o que as fontes de referência dão, com as notas que já existem) e o motivo fica escrito.
+Vale para as próximas pendências do mesmo tipo.
+
+- **NZL1-004 (nzl-1 1994):** as datas das semifinais, da final preliminar e da final ficam vazias. Procurado: RSSSF nz94,
+  Wikipédia en, es e fr (a fr copia 1993), Ultimate NZ Soccer (Classics, páginas de clube e de finais), Papers Past (The
+  Press de agosto a outubro de 1994, buscado pelo Guilherme no navegador em 30/12), DigitalNZ, Trove, zerozero,
+  worldfootball. Nenhuma fonte dá o dia.
+- **NZLC-005 (nzl-copa 1964, 1972 e 1989):** os jogos ficam como as fontes dão (1999 e 2000 já corrigidos). Procurado:
+  RSSSF, Ultimate NZ Soccer, Wikipédia en, NZ Herald, Papers Past (The Press de maio de 1964 e das buscas de 1972 e 1989,
+  pelo Guilherme no navegador em 30/12: em 1964 só os jogos da liga de Auckland de 2 e 16/05, nada da Chatham Cup; as edições
+  de 11 e 25/05/1964 bloqueadas pelo site), DigitalNZ, Trove. Nenhuma fonte independente.
+- Se uma fonte nova aparecer, o item reabre.
