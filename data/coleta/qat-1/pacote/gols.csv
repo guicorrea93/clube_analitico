@@ -704,8 +704,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0029,Al-Sadd,Ahmed Khalifa,28,,penalti,RSSSF
 2003-0029,Al-Rayyan,Anderson,8,,penalti,RSSSF
 2003-0029,Al-Rayyan,Abdelhafiz Tisfaout,54,,normal,RSSSF
-2003-0030,Al-Ahli de Doha,Carlos Pedro,77,,normal,RSSSF
-2003-0031,Al-Ahli de Doha,Carlos Pedro,45,,normal,RSSSF
+2003-0030,Al-Ahli de Doha,Carlos Pedro (Calo),77,,normal,RSSSF
+2003-0031,Al-Ahli de Doha,Carlos Pedro (Calo),45,,normal,RSSSF
 2003-0032,Al-Shamal,Hashem Redha,2,,normal,RSSSF
 2003-0032,Al-Arabi de Doha,Ahmed Fares,40,,normal,RSSSF
 2003-0032,Al-Arabi de Doha,Abdulnaser Al-Obaidli,90,,normal,RSSSF
@@ -718,7 +718,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0035,Qatar SC,Mohammed Zeyara,9,,normal,RSSSF
 2003-0035,Qatar SC,Juma Moosa,85,,normal,RSSSF
 2003-0036,Al-Ahli de Doha,Abdullah Jassem,6,,normal,RSSSF
-2003-0036,Al-Ahli de Doha,Carlos Pedro,30,,normal,RSSSF
+2003-0036,Al-Ahli de Doha,Carlos Pedro (Calo),30,,normal,RSSSF
 2003-0037,Al-Rayyan,Alouma Bika,39,,normal,RSSSF
 2003-0037,Al-Rayyan,Anderson,55,,normal,RSSSF
 2003-0037,Al-Rayyan,Abdelhafiz Tisfaout,58,,normal,RSSSF
@@ -779,7 +779,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0057,Al-Arabi de Doha,Salah Ismail,7,,normal,RSSSF
 2003-0057,Al-Arabi de Doha,Armoumen,72,,normal,RSSSF
 2003-0058,Al-Gharafa,Baki,13,,normal,RSSSF
-2003-0059,Al-Ahli de Doha,Carlos Pedro,38,,normal,RSSSF
+2003-0059,Al-Ahli de Doha,Carlos Pedro (Calo),38,,normal,RSSSF
 2003-0059,Qatar SC,Fabrice Akwa,24,,normal,RSSSF
 2003-0060,Al-Shamal,Heidar Mahmood,66,,normal,RSSSF
 2003-0060,Al-Sadd,Zamel Al-Kawari,35,,normal,RSSSF
@@ -805,7 +805,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0069,Al-Rayyan,Victor Aristizabal,53,,normal,RSSSF
 2003-0070,Al-Wakrah,Ali Qassem,77,,normal,RSSSF
 2003-0071,Al-Markhiya,Louis Zika,67,,normal,RSSSF
-2003-0071,Al-Ahli de Doha,Carlos Pedro,57,,penalti,RSSSF
+2003-0071,Al-Ahli de Doha,Carlos Pedro (Calo),57,,penalti,RSSSF
 2003-0071,Al-Ahli de Doha,Ali Al-Malki,74,,contra,RSSSF
 2003-0072,Al-Shamal,Ahmed Abduljabbar,90,1,normal,RSSSF
 2003-0073,Qatar SC,Saeed Sheiba,45,,normal,RSSSF
@@ -882,7 +882,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0005,Al-Gharafa,Kaba Diawara,43,,normal,RSSSF
 2004-0006,Al-Gharafa,Abdullah Al-Mazrouyi,89,,normal,RSSSF
 2004-0007,Al-Ahli de Doha,Thiago Oliveira Santos,2,,normal,RSSSF
-2004-0007,Al-Ahli de Doha,Carlos Pedro,26,,normal,RSSSF
+2004-0007,Al-Ahli de Doha,Carlos Pedro (Calo),26,,normal,RSSSF
 2004-0007,Al-Ahli de Doha,Meshal Abdullah,57,,normal,RSSSF
 2004-0007,Al-Arabi de Doha,Gabriel Batistuta,90,1,penalti,RSSSF
 2004-0008,Al-Sadd,Carlos Tenorio,23,,normal,RSSSF
@@ -940,7 +940,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0021,Al-Wakrah,Rock Buskapa,21,,normal,RSSSF
 2004-0021,Al-Wakrah,Rock Buskapa,90,1,normal,RSSSF
 2004-0022,Al-Sailiya,David Mazzoncini,9,,normal,RSSSF
-2004-0022,Al-Sailiya,Aboubacer 'Titi' Camara,43,,normal,RSSSF
+2004-0022,Al-Sailiya,Titi Camara,43,,normal,RSSSF
 2004-0022,Al-Sailiya,Salah Al-Mulla,71,,normal,RSSSF
 2004-0022,Al-Rayyan,Hierro,22,,normal,RSSSF
 2004-0022,Al-Rayyan,Naser Kameel,33,,normal,RSSSF
@@ -962,7 +962,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0027,Al-Gharafa,Fahad Al-Shemmari,28,,normal,RSSSF
 2004-0027,Al-Gharafa,Pius N'Diefi,30,,normal,RSSSF
 2004-0027,Al-Gharafa,Sghayer Al-Shummeri,87,,normal,RSSSF
-2004-0027,Al-Sailiya,Aboubacer 'Titi' Camara,66,,normal,RSSSF
+2004-0027,Al-Sailiya,Titi Camara,66,,normal,RSSSF
 2004-0028,Al-Sadd,Fahad Al-Kaabi,90,4,contra,RSSSF
 2004-0029,Al-Rayyan,Fernando Hierro,90,,normal,RSSSF
 2004-0029,Al-Arabi de Doha,Walid Hamza,24,,normal,RSSSF
@@ -973,7 +973,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0031,Al-Sadd,Frank Leboeuf,43,,normal,RSSSF
 2004-0031,Al-Sadd,Mohamed Gholam,63,,normal,RSSSF
 2004-0031,Al-Sadd,Youssef Chippo,79,,normal,RSSSF
-2004-0032,Al-Ahli de Doha,Carlos Pedro,3,,normal,RSSSF
+2004-0032,Al-Ahli de Doha,Carlos Pedro (Calo),3,,normal,RSSSF
 2004-0032,Al-Ahli de Doha,Meshal Abdullah,59,,normal,RSSSF
 2004-0032,Al-Gharafa,Kaba Diawara,58,,normal,RSSSF
 2004-0033,Al-Shamal,Jean Leon,90,,normal,RSSSF
@@ -990,10 +990,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0036,Al-Arabi de Doha,Gabriel Batistuta,72,,normal,RSSSF
 2004-0037,Al-Ahli de Doha,Thiago Oliveira Santos,40,,normal,RSSSF
 2004-0037,Al-Ahli de Doha,Meshal Abdullah,76,,normal,RSSSF
-2004-0037,Al-Ahli de Doha,Carlos Pedro Silva Morais (Calo),90,1,normal,RSSSF
+2004-0037,Al-Ahli de Doha,Carlos Pedro (Calo),90,1,normal,RSSSF
 2004-0039,Al-Gharafa,Imad Mohamed,25,,normal,RSSSF
 2004-0040,Al-Sailiya,Karim Karkar,16,,normal,RSSSF
-2004-0040,Al-Sailiya,Aboubacer 'Titi' Camara,44,,normal,RSSSF
+2004-0040,Al-Sailiya,Titi Camara,44,,normal,RSSSF
 2004-0040,Al-Shamal,Felix,14,,normal,RSSSF
 2004-0040,Al-Shamal,Qadr Moosa,46,,normal,RSSSF
 2004-0041,Al-Sadd,Carlos Tenorio,30,,normal,RSSSF
@@ -1034,13 +1034,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0049,Al-Rayyan,Fernando Hierro,34,,normal,RSSSF
 2004-0049,Al-Rayyan,Nasser Kamil,38,,normal,RSSSF
 2004-0049,Al-Rayyan,Nasser Kamil,79,,normal,RSSSF
-2004-0049,Al-Rayyan,Bouchaib El-Moubarki,71,,normal,RSSSF
+2004-0049,Al-Rayyan,Boushaib Lembarki,71,,normal,RSSSF
 2004-0050,Al-Wakrah,Omar Moussa,52,,normal,RSSSF
 2004-0050,Al-Wakrah,Soumah Osman,67,,normal,RSSSF
 2004-0052,Al-Arabi de Doha,Stefan Effenberg,13,,penalti,RSSSF
 2004-0052,Al-Arabi de Doha,Gabriel Batistuta,51,,penalti,RSSSF
-2004-0052,Al-Ahli de Doha,Carlos Pedro Silva Morais (Calo),38,,normal,RSSSF
-2004-0052,Al-Ahli de Doha,Carlos Pedro Silva Morais (Calo),63,,normal,RSSSF
+2004-0052,Al-Ahli de Doha,Carlos Pedro (Calo),38,,normal,RSSSF
+2004-0052,Al-Ahli de Doha,Carlos Pedro (Calo),63,,normal,RSSSF
 2004-0053,Qatar SC,Saeed Al-Sheeba,38,,normal,RSSSF
 2004-0053,Qatar SC,Claudio Caniggia,44,,normal,RSSSF
 2004-0054,Al-Gharafa,Youssouf Adam,41,,penalti,RSSSF
@@ -1192,13 +1192,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0005,Al-Gharafa,Rodrigo Mendes,9,,normal,RSSSF
 2005-0005,Al-Gharafa,Mohamed Hubail,70,,normal,RSSSF
 2005-0005,Al-Ahli de Doha,Josep Guardiola,27,,normal,RSSSF
-2005-0005,Al-Ahli de Doha,Carlos Pedro,39,,normal,RSSSF
+2005-0005,Al-Ahli de Doha,Carlos Pedro (Calo),39,,normal,RSSSF
 2005-0006,Al-Arabi de Doha,Abdulaziz Karim,14,,normal,RSSSF
 2005-0006,Al-Arabi de Doha,Guillermo Amaya,34,,normal,RSSSF
 2005-0006,Al-Arabi de Doha,Guillermo Amaya,47,,normal,RSSSF
 2005-0006,Al-Arabi de Doha,Messad Farhan,60,,normal,RSSSF
 2005-0006,Al-Arabi de Doha,Sayyed Bashir,81,,normal,RSSSF
-2005-0006,Al-Khor,Youmes Mahmood,11,,normal,RSSSF
+2005-0006,Al-Khor,Younes Mahmoud,11,,normal,RSSSF
 2005-0006,Al-Khor,Rachid Rouki,86,,normal,RSSSF
 2005-0007,Al-Shamal,Qadar Moussa,23,,normal,RSSSF
 2005-0007,Qatar SC,Fabrice Akwa,29,,normal,RSSSF
@@ -1484,7 +1484,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0102,Al-Arabi de Doha,Abdulaziz Karim,70,,normal,RSSSF
 2005-0102,Al-Arabi de Doha,Mohamed Salmeen,84,,normal,RSSSF
 2005-0103,Al-Wakrah,Boushaib Lembarki,89,,normal,RSSSF
-2005-0103,Al-Ahli de Doha,Carlos Pedro,43,,normal,RSSSF
+2005-0103,Al-Ahli de Doha,Carlos Pedro (Calo),43,,normal,RSSSF
 2005-0104,Al-Kharaitiyat,Kaba Diawara,56,,normal,RSSSF
 2005-0104,Al-Arabi de Doha,Walid Hamza,10,,normal,RSSSF
 2005-0104,Al-Arabi de Doha,Walid Hamza,51,,normal,RSSSF
@@ -1589,7 +1589,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0135,Al-Gharafa,Rodrigo Mendes,29,,normal,RSSSF
 2005-0135,Al-Gharafa,Othman Al-Assas,45,,penalti,RSSSF
 2005-0135,Al-Gharafa,Othman Al-Assas,70,,normal,RSSSF
-2006-0001,Al-Sailiya,Carlos Pedro,41,,penalti,RSSSF
+2006-0001,Al-Sailiya,Carlos Pedro (Calo),41,,penalti,RSSSF
 2006-0001,Al-Sailiya,Alou Fadi,90,,normal,RSSSF
 2006-0001,Qatar SC,Sebastián Soria,80,,normal,RSSSF
 2006-0001,Qatar SC,Sebastián Soria,86,,normal,RSSSF
@@ -1619,7 +1619,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0013,Qatar SC,Ali Benarbia,3,,normal,RSSSF
 2006-0013,Qatar SC,Sebastián Soria,67,,normal,RSSSF
 2006-0014,Al-Khor,Younes Mahmoud,90,,normal,RSSSF
-2006-0014,Al-Rayyan,Ali Rahmeh,88,,normal,RSSSF
+2006-0014,Al-Rayyan,Ali Rahma,88,,normal,RSSSF
 2006-0015,Al-Sadd,Marcio Emerson,42,,normal,RSSSF
 2006-0015,Al-Sadd,Marcio Emerson,78,,penalti,RSSSF
 2006-0015,Al-Sadd,Wissam Rizq,48,,normal,RSSSF
@@ -1669,7 +1669,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0027,Al-Ahli de Doha,Mohamed Dargo,74,,contra,RSSSF
 2006-0028,Al-Arabi de Doha,Sayyed Bashir,51,,normal,RSSSF
 2006-0028,Al-Sailiya,Alou Fadi,22,,penalti,RSSSF
-2006-0028,Al-Sailiya,Carlos Pedro 'Calo,83,,normal,RSSSF
+2006-0028,Al-Sailiya,Carlos Pedro (Calo),83,,normal,RSSSF
 2006-0029,Al-Sadd,Marcio Emerson,48,,normal,RSSSF
 2006-0029,Al-Sadd,Abdullah Kouni,65,,normal,RSSSF
 2006-0029,Al-Gharafa,Hussein Ali,17,,normal,RSSSF
@@ -1718,7 +1718,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0042,Al-Ahli de Doha,Meshal Abdullah,59,,normal,RSSSF
 2006-0043,Qatar SC,Ali Benarbia,20,,normal,RSSSF
 2006-0043,Qatar SC,Ali Benarbia,87,,penalti,RSSSF
-2006-0044,Al-Sailiya,Carlos Pedro 'Calo,19,,normal,RSSSF
+2006-0044,Al-Sailiya,Carlos Pedro (Calo),19,,normal,RSSSF
 2006-0044,Al-Sailiya,Alou Fadi,61,,normal,RSSSF
 2006-0044,Al-Shamal,Simba N'Diaye,33,,normal,RSSSF
 2006-0045,Al-Arabi de Doha,Walid Hamza,7,,normal,RSSSF
@@ -1737,7 +1737,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0050,Qatar SC,Mohamed Hubail,87,,normal,RSSSF
 2006-0050,Al-Sailiya,Alou Fadi,71,,normal,RSSSF
 2006-0051,Al-Sailiya,Alou Fadi,47,,normal,RSSSF
-2006-0051,Al-Sailiya,Carlos Pedro 'Calo,61,,normal,RSSSF
+2006-0051,Al-Sailiya,Carlos Pedro (Calo),61,,normal,RSSSF
 2006-0051,Al-Rayyan,Sonny Anderson,44,,penalti,RSSSF
 2006-0051,Al-Rayyan,Fabrice Fiorese,66,,normal,RSSSF
 2006-0051,Al-Rayyan,Ibrahim Zafor,90,,contra,RSSSF
@@ -1778,7 +1778,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0060,Al-Rayyan,Sonny Anderson,75,,normal,RSSSF
 2006-0060,Al-Khor,Rachid Rouki,71,,normal,RSSSF
 2006-0060,Al-Khor,Al-Sayyed Adnan,76,,normal,RSSSF
-2006-0061,Al-Sailiya,Carlos Pedro 'Calo,57,,normal,RSSSF
+2006-0061,Al-Sailiya,Carlos Pedro (Calo),57,,normal,RSSSF
 2006-0061,Al-Gharafa,Freddy Santos,51,,normal,RSSSF
 2006-0061,Al-Gharafa,Freddy Santos,60,,normal,RSSSF
 2006-0061,Al-Gharafa,Freddy Santos,73,,normal,RSSSF
@@ -1787,8 +1787,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0062,Al-Sadd,Carlos Tenorio,67,,normal,RSSSF
 2006-0063,Al-Rayyan,Nasser Kamil,61,,normal,RSSSF
 2006-0065,Al-Arabi de Doha,Sayyed Bashir,59,,normal,RSSSF
-2006-0066,Al-Sailiya,Carlos Pedro 'Calo,34,,normal,RSSSF
-2006-0066,Al-Sailiya,Carlos Pedro 'Calo,49,,normal,RSSSF
+2006-0066,Al-Sailiya,Carlos Pedro (Calo),34,,normal,RSSSF
+2006-0066,Al-Sailiya,Carlos Pedro (Calo),49,,normal,RSSSF
 2006-0066,Al-Wakrah,Fawzi Bashir,55,,normal,RSSSF
 2006-0066,Al-Wakrah,Fawzi Bashir,86,,normal,RSSSF
 2006-0067,Qatar SC,Mohamed Hubail,22,,normal,RSSSF
@@ -1824,7 +1824,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0072,Al-Wakrah,Ali Mejbel,11,,normal,RSSSF
 2006-0072,Al-Wakrah,Youssef Chippo,62,,normal,RSSSF
 2006-0072,Al-Wakrah,Nayef Al-Khater,90,,normal,RSSSF
-2006-0073,Al-Sailiya,Carlos Pedro 'Calo,35,,normal,RSSSF
+2006-0073,Al-Sailiya,Carlos Pedro (Calo),35,,normal,RSSSF
 2006-0073,Al-Arabi de Doha,Fabio Cesar,7,,normal,RSSSF
 2006-0075,Al-Rayyan,Adel Lami,78,,normal,RSSSF
 2006-0076,Al-Khor,Rachid Rouki,75,,normal,RSSSF
@@ -1854,7 +1854,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0090,Al-Arabi de Doha,Ciprian Danciu,33,,normal,RSSSF
 2006-0090,Al-Arabi de Doha,Salman Essa,71,,normal,RSSSF
 2006-0091,Al-Sailiya,Flavio Robson,84,,normal,RSSSF
-2006-0091,Al-Sailiya,Carlos Pedro 'Calo,87,,normal,RSSSF
+2006-0091,Al-Sailiya,Carlos Pedro (Calo),87,,normal,RSSSF
 2006-0091,Qatar SC,Amin Al-Rabati,33,,normal,RSSSF
 2006-0091,Qatar SC,Sebastián Soria,82,,normal,RSSSF
 2006-0091,Qatar SC,Francisco Gouvinho Lima,90,,normal,RSSSF
@@ -1871,7 +1871,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0094,Al-Gharafa,Rodrigo Fabiano Mendes,72,,normal,RSSSF
 2006-0095,Al-Rayyan,Boushaib Lembarki,37,,normal,RSSSF
 2006-0096,Al-Sailiya,Jacek Bak,28,,contra,RSSSF
-2006-0096,Al-Sailiya,Carlos Pedro 'Calo,38,,normal,RSSSF
+2006-0096,Al-Sailiya,Carlos Pedro (Calo),38,,normal,RSSSF
 2006-0097,Al-Gharafa,Ala'a Hubail,17,,normal,RSSSF
 2006-0097,Al-Shamal,Hashem Saleh,31,,normal,RSSSF
 2006-0097,Al-Shamal,Hashem Saleh,74,,normal,RSSSF
@@ -1933,7 +1933,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0120,Qatar SC,Imad Ali Al-Housni,33,,normal,RSSSF
 2006-0120,Al-Rayyan,Boushaib Lembarki,66,,normal,RSSSF
 2006-0121,Al-Sailiya,Alou Fadi,39,,normal,RSSSF
-2006-0121,Al-Sailiya,Carlos Pedro 'Calo,73,,normal,RSSSF
+2006-0121,Al-Sailiya,Carlos Pedro (Calo),73,,normal,RSSSF
 2006-0121,Al-Khor,Mubarak Mustapha,26,,normal,RSSSF
 2006-0121,Al-Khor,Khaled Jabarti,38,,contra,RSSSF
 2006-0121,Al-Khor,Younes Mahmoud,73,,normal,RSSSF
@@ -1950,7 +1950,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0126,Al-Wakrah,Youssef Chippo,45,,normal,RSSSF
 2006-0127,Al-Ahli de Doha,Meshal Abdullah,20,,penalti,RSSSF
 2006-0127,Al-Ahli de Doha,Khaled Soheil,51,,normal,RSSSF
-2006-0127,Al-Sailiya,Carlos Pedro 'Calo,45,,penalti,RSSSF
+2006-0127,Al-Sailiya,Carlos Pedro (Calo),45,,penalti,RSSSF
 2006-0129,Al-Arabi de Doha,Ciprian Danciu,4,,normal,RSSSF
 2006-0129,Al-Arabi de Doha,Ahmed Fares,9,,normal,RSSSF
 2006-0129,Al-Arabi de Doha,Sayyed Bashir,55,,normal,RSSSF

@@ -21,6 +21,8 @@ D-228 (25/12/2026) não está aqui: a regra vale para todo jogo da RSSSF em roda
 Revisão de 26/12/2026 (QAT1): NOMES_JOGADOR (as grafias da RSSSF do mesmo jogador no mesmo clube, QAT1-005),
 SEM_ARTILHEIRO (QAT1-004), ARTILHEIRO_IGUAL (QAT1-003), OBS_CLASSIFICACAO (QAT1-013); o rebaixado no playoff contra a
 2ª divisão sai da linha "NB: X promoted, Y relegated" da página (fontes.rsssf_playoff, QAT1-001).
+Revisão de 29/12/2026: RC5-342 (mais grafias do mesmo jogador no NOMES_JOGADOR, só com prova; o apelido entre aspas
+simples vira parênteses em ler_rsssf.texto) e a data do Qatar SC x Al-Khor de 2010/11 pelo qsl.qa (JOGO_CORRIGE).
 """
 from __future__ import annotations
 
@@ -98,6 +100,12 @@ JOGO_CORRIGE = {
         "motivo": "jogo adiado da rodada 1: o ogol dá 15/09/2010, a data da rodada; o site da liga (qsl.qa, arquivo "
                   "2010/2011, Week 1: 2010-11-14 17:30 Al Ahli 1-7 Al Gharafa) e o transfermarkt (gesamtspielplan QSL 2010: "
                   "Sun 14/11/10 Al-Ahli SC 1:7 Al-Gharafa) dão 14/11/2010"},
+    # revisão de 29/12/2026 (sem decisão, 2011-0077): sem 3ª fonte, fica a data do site da liga, com a do ogol na nota
+    (2011, "2011-02-13", "Qatar SC", "Al-Khor"): {
+        "data": "2011-03-13", "hora": "18:00", "data_ordem": "2011-02-13",
+        "motivo": "o ogol dá 13/02/2011, a data da rodada 13; o site da liga (qsl.qa, arquivo 2010/2011, Week 13: "
+                  "2011-03-13 18:00 Qatar SC 3-1 Al Khor, listado entre os jogos de 12/03 e de 18/03) dá 13/03/2011 (jogo "
+                  "adiado?); sem 3ª fonte, fica a do site da liga"},
     (2017, "2016-11-04", "Umm Salal", "Al-Kharaitiyat"): {
         "mandante": "Al-Kharaitiyat", "visitante": "Umm Salal", "gm": 0, "gv": 2, "data": "2016-11-03",
         "motivo": "o ogol dá o Umm Salal mandante nos dois jogos do par (04/11/2016 e 04/02/2017); a RSSSF (qat2017) dá "
@@ -194,6 +202,11 @@ _GRAFIAS = {
         "Younes Ali": ["Youses Ali"],
         "Albouri Lah": ["Albouki Lah"],
         "Ahmed Rahmeh": ["Ahmed Rahme"],
+        # RC5-342: Caló (Carlos Pedro Silva Morais, Cabo Verde): o único "Carlos Pedro" do clube (a lista de estrangeiros
+        # da RSSSF qat04: "'Calo' Carlos Pedro Silva Morais (Cape Verde)"; a Wikipédia en, "Caló (footballer)", dá o
+        # Al-Ahli de 2002 a 2006); o mesmo nome do Al-Sailiya. "Kalou", "Jose Kalou" e "Jose Carlos Pedro (Kalou)" ficam:
+        # o Al-Ahli de 2003/04 tinha dois cabo-verdianos ("Calo" e "José", qat04), sem prova de qual é o "Kalou"
+        "Carlos Pedro (Calo)": ["Carlos Pedro", "Carlos Pedro Silva Morais (Calo)"],
     },
     "Al-Arabi de Doha": {
         "Sayyed Bashir": ["Sayyed Al-Bashir", "Sayed Bashir", "Sayyed A-Bashir", "Sayed Al-Baseeir", "Sayed Al-Basheer",
@@ -237,6 +250,8 @@ _GRAFIAS = {
         "Rinaldo": ["Rimaldo"],
         "Ali Juma": ["Ali Jumaa"],
         "Mohamed Sayyed Adnan": ["Mohammed Sayyed Adnan"],
+        # RC5-342: o Younis Mahmoud (Iraque) do Al-Khor de 2004 a 2006; a Wikipédia en dá 19 gols em 2004/05 (18 + 1)
+        "Younes Mahmoud": ["Youmes Mahmood"],
     },
     "Al-Rayyan": {
         "Walid Jassem": ["Walid Jasem"],
@@ -248,7 +263,13 @@ _GRAFIAS = {
         "Sahan Al-Shemmari": ["Sahan Al-Shummari"],
         "Abdulrahman Al-Kawari": ["Abdulrahman Al-Kowari"],
         "Alouma Bika": ["Alou Mabika"],
-        "Ali Rahma": ["Ali Rhama"],
+        # RC5-342: Ali Rahma Al-Marri, no Al-Rayyan de 2001 a 2007; a Wikipédia en e o national-football-teams dão 2 gols
+        # em 2005/06 (1 + 1)
+        "Ali Rahma": ["Ali Rhama", "Ali Rahmeh"],
+        # RC5-342: o único Bouchaib do clube em 2003/04 (a lista de estrangeiros da RSSSF qat04: "Bouchaib El-Moubarki
+        # (Morocco, from Al-Ahly (Jeddah))"; a lista de artilheiros da página: "Boushaib Lembarki (Al-Rayyan)"); a
+        # Wikipédia en (Bouchaib El Moubarki) dá o Al-Rayyan em 2003/04 e de novo depois
+        "Boushaib Lembarki": ["Bouchaib El-Moubarki"],
     },
     "Al-Sadd": {
         "Khalfan Ibrahim": ["Khalfan ibrahim"],
@@ -263,6 +284,13 @@ _GRAFIAS = {
         "Bouchaib El-Mbarki": ["El-Mbarki Boshib", "El-Mbarki Bochoaib", "Boushaib Lembarki", "Bushaib El-Mbarki",
                                "Bou-Shouaib Mbarki", "Bu-Shieb El-Mbarki"],
         "Abdulnasser Al-Obaidly": ["Abdulnasser Al-Obaydli"],
+    },
+    "Al-Sailiya": {
+        # RC5-342: o apelido entre aspas simples fica entre parênteses (ler_rsssf.texto); o "Carlos Pedro" de 2005/06 é o
+        # mesmo gol do "Carlos Pedro 'Calo'" na 2ª linha de autores do jogo (qat06, rodada 1: "Carlos Pedro 41pen" e
+        # "Carlos Pedro 'Calo' 41pen"); o "Aboubacer 'Titi' Camara" é o único Camara da lista de estrangeiros (qat04)
+        "Carlos Pedro (Calo)": ["Carlos Pedro"],
+        "Titi Camara": ["Aboubacer Camara (Titi)"],
     },
     "Al-Shamal": {
         "Doaij Nasser": ["Duaij Nasser"],

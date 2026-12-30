@@ -70,6 +70,10 @@ def texto(fim: int) -> str:
             # aspas duplas, como o "\x93Kalou\x94"; o apóstrofo ("Ala\x92a Hubail") vira "'"
             t = re.sub(r"\x91([^\x91\x92\n]{1,30})\x92", r'"\1"', t)
             t = t.replace("\x92", "'").replace("\x91", "'").replace("\x93", '"').replace("\x94", '"')
+            # RC5-342: o apelido entre aspas simples retas ("Carlos Pedro 'Calo' 41pen", "Aboubacer 'Titi' Camara") também
+            # fica entre aspas duplas (senão o leitor dos autores come a aspa do fim: "Carlos Pedro 'Calo"); o apóstrofo
+            # dentro do nome ("Ala'a", "N'Diaye") tem letra antes e não entra
+            t = re.sub(r"(?<![A-Za-z'])'([A-Z][a-z]{1,20})'(?![A-Za-z])", r'"\1"', t)
             t = re.sub(r"(?m)^(\s*\[[^\]\n]*)\}\s*$", r"\1]", t)   # "[... att: 50}" (2000/01): fecha com "]"
             for (ano, _), (antes, depois, _motivo) in CONSERTA_TEXTO.items():
                 if ano == fim:
