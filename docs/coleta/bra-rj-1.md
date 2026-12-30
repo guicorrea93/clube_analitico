@@ -134,11 +134,11 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 2006 | RSSSF + ogol | 12 | 74 (74) | 248 | 0 | 3 / 2 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 76 (76) | 266 | 0 | 4 / 2 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 16 | 128 (128) | 421 | 0 | 5 / 0 | Flamengo | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 16 | 128 (128) | 393 | 0 | 4 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 16 | 132 (132) | 403 | 399 | 1 / 5 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 16 | 126 (132) | 367 | 358 | 2 / 3 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 16 | 128 (128) | 393 | 0 | 4 / 1 | Flamengo | RSSSF (classificação geral publicada) |
+| 2010 | RSSSF + ogol | 16 | 132 (132) | 403 | 399 | 1 / 5 | Botafogo | RSSSF (classificação geral publicada) |
+| 2011 | RSSSF + ogol | 16 | 126 (132) | 367 | 358 | 2 / 3 | Flamengo | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 16 | 128 (134) | 369 | 361 | 3 / 3 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 16 | 126 (126) | 323 | 0 | 4 / 1 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 16 | 126 (126) | 323 | 0 | 4 / 1 | Botafogo | RSSSF (classificação geral publicada) |
 | 2014 | RSSSF + ogol | 16 | 126 (126) | 340 | 340 | 2 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 16 | 128 (128) | 324 | 318 | 4 / 0 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 16 | 127 (127) | 314 | 0 | 6 / 0 | Vasco | RSSSF (classificação geral publicada) |

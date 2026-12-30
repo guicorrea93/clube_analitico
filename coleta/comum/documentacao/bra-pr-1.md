@@ -262,8 +262,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1993: Matsubara 1
 - 1993: Cascavel 1
 - 1993: Coritiba 1
-- 1993: Paranavaí -5
 - 1993: Goioerê -1
+- 1993: Paranavaí -5
 - 1997: Athletico-PR 2
 - 1997: Coritiba 1
 - 1997: Iguaçu -5

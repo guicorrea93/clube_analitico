@@ -1191,12 +1191,15 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         # incompleta, não grupos de tamanhos diferentes: MT 1980, PR 1965 e 1983, RS 1996)
         return (len(fases_nivel[a]) == 1 and None not in fases_nivel[a] and len(tamanhos) > 1
                 and all(g for _, g in grupos_nivel[a]))
+    # os pontos da última fase só ordenam quem chegou à fase final (a de maior alcance); quem caiu antes fica pela
+    # campanha (D-02 A: RC5-014, CE 2004 Limoeiro, CE 2009 Ferroviário; BRPI1-018, BRAC1-007), salvo no caso da D-247
+    max_alcance = max(alcance.values(), default=0)
     def ult(c):
         v = pts_ultima(c)
         if por_jogo(alcance[c]):
             j = (campanha(na_ultima[c]).get(c) or [0])[0]
             return v / j if j else 0
-        return v
+        return v if alcance[c] == max_alcance else 0
     def chave(c):
         x = camp[c]
         return (c != campeao, c not in co, c != vice, -alcance[c], -ult(c), -pts_nivel(c), -pts(c), -x[1],

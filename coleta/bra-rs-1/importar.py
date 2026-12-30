@@ -1182,12 +1182,15 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         # incompleta, não grupos de tamanhos diferentes: MT 1980, PR 1965 e 1983, RS 1996)
         return (len(fases_nivel[a]) == 1 and None not in fases_nivel[a] and len(tamanhos) > 1
                 and all(g for _, g in grupos_nivel[a]))
+    # os pontos da última fase só ordenam quem chegou à fase final (a de maior alcance); quem caiu antes fica pela
+    # campanha (D-02 A: RC5-014, CE 2004 Limoeiro, CE 2009 Ferroviário; BRPI1-018, BRAC1-007), salvo no caso da D-247
+    max_alcance = max(alcance.values(), default=0)
     def ult(c):
         v = pts_ultima(c)
         if por_jogo(alcance[c]):
             j = (campanha(na_ultima[c]).get(c) or [0])[0]
             return v / j if j else 0
-        return v
+        return v if alcance[c] == max_alcance else 0
     def chave(c):
         x = camp[c]
         return (c != campeao, c not in co, c != vice, -alcance[c], -ult(c), -pts_nivel(c), -pts(c), -x[1],
@@ -1221,7 +1224,11 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         topo = list(linhas)[:2]
         # a ordem das linhas é a ordem da tabela; só quando ela começa pelo campeão e pelo vice da final (2013: a "Final
         # Standings" é a soma dos pontos, com o Juazeirense em 1º)
-        if bate >= 0.9 * len(camp) and (not campeao or topo[0] == campeao) and (not vice or topo[1:] == [vice] or co):
+        # ... e a classificação final que a página publica ("Final standings", "Classificação final") vale mesmo quando
+        # os números não fecham com os jogos (D-263 e D-74; RC5-014: CE 2009 Ferroviário 3º, CE 2011 Fortaleza 3º)
+        final_pag = getattr(tb, "classificacao_final", False)   # no título ou no lugar da fase (rsssf.Tabela)
+        if (bate >= 0.9 * len(camp) or final_pag) and (not campeao or topo[0] == campeao) and \
+                (not vice or topo[1:] == [vice] or co):
             ordem = list(linhas) + [c for c in ordem if c not in linhas]
             fonte = "RSSSF (classificação geral publicada)"
     # clube com os jogos anulados pela federação depois do campeonato: vai para o fim da classificação (NO_FIM)
@@ -1314,8 +1321,8 @@ NO_FIM: dict[str, dict[str, str]] = {}
 SEM_VICE: dict[str, str] = {}
 # observação de cada edição (coluna "observacao" de edicoes.csv)
 # ajuste da página que punicoes.das_tabelas não pega: temporada -> {(fase, clube): pontos} (revisão de 26 e 29/12)
-AJUSTE_MANUAL: dict[str, dict[tuple[str, str], int]] = {'1989': {('Segunda fase', 'Inter de Santa Maria'): -5, ('Segunda fase', 'Aimoré'): 2, ('Segunda fase', 'Esportivo-RS'): 1}}
-NOTA_AJUSTE: dict[str, str] = {'1989': '"*Inter/SM are punished with 5 pts reduced" e "**Aimoré have 2 pts of bonification and Esportivo 1 pt bonification for have 7º and 8º places and first phase" (RC5-356)'}
+AJUSTE_MANUAL: dict[str, dict[tuple[str, str], int]] = {'1989': {('Segunda fase', 'Inter de Santa Maria'): -5, ('Segunda fase', 'Aimoré'): 2, ('Segunda fase', 'Esportivo-RS'): 1}, '2003': {('Primeira fase', 'Palmeirense'): -2}}
+NOTA_AJUSTE: dict[str, str] = {'2003': 'desconto de 2 pontos do Palmeirense: a tabela da página ("13.Palmeirense 26 5 6 15 25-52 19") não fecha sem ele (5 V e 6 E dão 21; RC5-427)', '1989': '"*Inter/SM are punished with 5 pts reduced" e "**Aimoré have 2 pts of bonification and Esportivo 1 pt bonification for have 7º and 8º places and first phase" (RC5-356)'}
 OBS_EDICAO: dict[str, list[str]] = {
     "1918": ["edição não oficial: campeonato suspenso pela gripe espanhola; Brasil de Pelotas, Cruzeiro e 14 de Julho são "
              "campeões honoríficos, reconhecidos pela FGF em dez/2021; não é título oficial (FGF, 12/04/2022; D-27)"],

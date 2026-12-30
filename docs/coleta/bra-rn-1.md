@@ -42,7 +42,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1939 | RSSSF | 5 | 14 (0) | 75 | 0 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1940 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1941 | RSSSF | 7 | 42 (0) | 236 | 7 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1943 | RSSSF | 6 | 30 (0) | 114 | 0 | 2 / 1 | Santa Cruz Esporte e Cultura | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1943 | RSSSF | 6 | 30 (0) | 114 | 0 | 2 / 1 | Santa Cruz Esporte e Cultura | RSSSF (classificação geral publicada) |
 | 1944 | RSSSF | 5 | 19 (0) | 110 | 0 | 1 / 2 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1945 | RSSSF | 5 | 19 (0) | 105 | 82 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1946 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -52,51 +52,51 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1950 | RSSSF | 8 | 49 (0) | 166 | 0 | 0 / 1 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1951 | RSSSF | 7 | 33 (0) | 131 | 0 | 0 / 2 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1952 | RSSSF | 6 | 29 (0) | 99 | 0 | 0 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1953 | RSSSF | 7 | 45 (0) | 179 | 0 | 1 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF | 7 | 45 (0) | 179 | 0 | 1 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 1954 | RSSSF | 6 | 42 (0) | 171 | 0 | 3 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 1955 | RSSSF | 6 | 41 (0) | 158 | 155 | 3 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 1956 | RSSSF | 8 | 56 (0) | 202 | 0 | 2 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1957 | RSSSF | 7 | 51 (0) | 187 | 0 | 1 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1958 | RSSSF | 6 | 51 (0) | 214 | 0 | 4 / 1 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1958 | RSSSF | 6 | 51 (0) | 214 | 0 | 4 / 1 | ABC | RSSSF (classificação geral publicada) |
 | 1959 | RSSSF | 6 | 51 (0) | 192 | 0 | 5 / 0 | ABC | RSSSF (classificação geral publicada) |
-| 1960 | RSSSF | 5 | 32 (0) | 118 | 0 | 2 / 2 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1961 | RSSSF | 6 | 50 (0) | 184 | 0 | 1 / 3 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1960 | RSSSF | 5 | 32 (0) | 118 | 0 | 2 / 2 | ABC | RSSSF (classificação geral publicada) |
+| 1961 | RSSSF | 6 | 50 (0) | 184 | 0 | 1 / 3 | ABC | RSSSF (classificação geral publicada) |
 | 1962 | RSSSF | 8 | 58 (0) | 205 | 0 | 3 / 0 | ABC | RSSSF (classificação geral publicada) |
-| 1963 | RSSSF | 8 | 66 (0) | 281 | 0 | 2 / 3 | Alecrim | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1964 | RSSSF | 8 | 54 (0) | 167 | 0 | 2 / 5 | Alecrim | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1965 | RSSSF | 6 | 46 (0) | 140 | 0 | 2 / 1 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1966 | RSSSF | 7 | 61 (0) | 191 | 0 | 2 / 1 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1963 | RSSSF | 8 | 66 (0) | 281 | 0 | 2 / 3 | Alecrim | RSSSF (classificação geral publicada) |
+| 1964 | RSSSF | 8 | 54 (0) | 167 | 0 | 2 / 5 | Alecrim | RSSSF (classificação geral publicada) |
+| 1965 | RSSSF | 6 | 46 (0) | 140 | 0 | 2 / 1 | ABC | RSSSF (classificação geral publicada) |
+| 1966 | RSSSF | 7 | 61 (0) | 191 | 0 | 2 / 1 | ABC | RSSSF (classificação geral publicada) |
 | 1967 | RSSSF | 6 | 33 (0) | 89 | 0 | 2 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1968 | RSSSF | 6 | 30 (0) | 83 | 0 | 3 / 0 | Alecrim | RSSSF (classificação geral publicada) |
-| 1969 | RSSSF | 7 | 59 (0) | 184 | 0 | 2 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1969 | RSSSF | 7 | 59 (0) | 184 | 0 | 2 / 1 | América-RN | RSSSF (classificação geral publicada) |
 | 1970 | RSSSF | 7 | 55 (0) | 190 | 0 | 2 / 1 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1971 | RSSSF | 8 | 57 (0) | 158 | 0 | 3 / 1 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1972 | RSSSF | 7 | 43 (0) | 108 | 0 | 1 / 2 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1973 | RSSSF | 7 | 33 (0) | 99 | 0 | 2 / 2 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1971 | RSSSF | 8 | 57 (0) | 158 | 0 | 3 / 1 | ABC | RSSSF (classificação geral publicada) |
+| 1972 | RSSSF | 7 | 44 (0) | 113 | 0 | 2 / 1 | ABC | RSSSF (classificação geral publicada) |
+| 1973 | RSSSF | 7 | 33 (0) | 99 | 0 | 2 / 2 | ABC | RSSSF (classificação geral publicada) |
 | 1974 | RSSSF | 8 | 55 (0) | 140 | 0 | 7 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 8 | 49 (0) | 148 | 0 | 8 / 0 | América-RN | RSSSF (classificação geral publicada) |
-| 1976 | RSSSF | 10 | 81 (0) | 209 | 0 | 7 / 2 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 10 | 81 (0) | 209 | 0 | 7 / 2 | ABC | RSSSF (classificação geral publicada) |
 | 1977 | RSSSF | 11 | 84 (0) | 217 | 0 | 2 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 12 | 101 (0) | 286 | 0 | 9 / 0 | ABC | RSSSF (classificação geral publicada) |
-| 1979 | RSSSF | 12 | 105 (0) | 282 | 0 | 6 / 3 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1980 | RSSSF | 6 | 82 (0) | 186 | 0 | 4 / 3 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1981 | RSSSF | 8 | 68 (0) | 199 | 0 | 6 / 6 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1982 | RSSSF | 8 | 89 (0) | 208 | 0 | 2 / 3 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF | 12 | 105 (0) | 282 | 0 | 6 / 3 | América-RN | RSSSF (classificação geral publicada) |
+| 1980 | RSSSF | 6 | 82 (0) | 186 | 0 | 4 / 3 | América-RN | RSSSF (classificação geral publicada) |
+| 1981 | RSSSF | 8 | 68 (0) | 199 | 0 | 6 / 6 | América-RN | RSSSF (classificação geral publicada) |
+| 1982 | RSSSF | 8 | 89 (0) | 208 | 0 | 2 / 3 | América-RN | RSSSF (classificação geral publicada) |
 | 1983 | RSSSF | 8 | 123 (0) | 349 | 1 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1984 | RSSSF | 8 | 123 (0) | 275 | 0 | 5 / 2 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF | 8 | 123 (0) | 275 | 0 | 5 / 2 | ABC | RSSSF (classificação geral publicada) |
 | 1985 | RSSSF | 7 | 72 (0) | 155 | 0 | 10 / 0 | Alecrim | RSSSF (classificação geral publicada) |
-| 1986 | RSSSF | 7 | 74 (0) | 149 | 0 | 6 / 3 | Alecrim | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF | 7 | 74 (0) | 149 | 0 | 6 / 3 | Alecrim | RSSSF (classificação geral publicada) |
 | 1987 | RSSSF | 7 | 80 (0) | 148 | 0 | 4 / 8 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 7 | 111 (0) | 245 | 0 | 6 / 3 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1989 | RSSSF | 6 | 67 (0) | 118 | 0 | 6 / 3 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF | 6 | 67 (0) | 118 | 0 | 6 / 3 | América-RN | RSSSF (classificação geral publicada) |
 | 1990 | RSSSF | 5 | 44 (0) | 92 | 0 | 4 / 1 | ABC | RSSSF (classificação geral publicada) |
-| 1991 | RSSSF | 6 | 72 (0) | 157 | 143 | 2 / 3 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF | 6 | 72 (0) | 157 | 143 | 2 / 3 | América-RN | RSSSF (classificação geral publicada) |
 | 1992 | RSSSF | 6 | 65 (0) | 142 | 0 | 4 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 8 | 96 (0) | 268 | 4 | 7 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 1994 | RSSSF | 10 | 138 (0) | 356 | 277 | 4 / 4 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 12 | 144 (0) | 354 | 0 | 6 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 12 | 121 (0) | 315 | 0 | 6 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 9 | 96 (0) | 308 | 0 | 2 / 2 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 9 | 96 (0) | 308 | 0 | 2 / 2 | ABC | RSSSF (classificação geral publicada) |
 | 1998 | RSSSF | 6 | 60 (0) | 164 | 0 | 3 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 1999 | RSSSF | 8 | 73 (0) | 239 | 0 | 1 / 1 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 10 | 116 (0) | 322 | 0 | 3 / 5 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -492,12 +492,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1972
 
-- tabela publicada x jogos — 2º Turno / -: ABC tabela [6, 5, 1, 0, 15, 0] jogos [7, 5, 2, 0, 15, 0] — a tabela conta 6 jogos e as fontes trazem 7
-- tabela publicada x jogos — 2º Turno / -: Alecrim tabela [6, 4, 2, 0, 13, 4] jogos [5, 3, 2, 0, 10, 2] — a tabela conta 6 jogos e as fontes trazem 5
-- tabela publicada x jogos — 2º Turno / -: Força e Luz-RN tabela [6, 3, 0, 3, 12, 9] jogos [6, 3, 1, 2, 10, 6] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: ABC tabela [12, 9, 2, 1, 27, 3] jogos [14, 10, 3, 1, 29, 3] — a tabela conta 12 jogos e as fontes trazem 14
-- tabela publicada x jogos — Fase final / -: Alecrim tabela [12, 8, 3, 1, 20, 6] jogos [12, 7, 3, 2, 17, 6] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Fase final / -: Força e Luz-RN tabela [12, 6, 2, 4, 19, 11] jogos [12, 6, 3, 3, 17, 8] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase final / -: ABC tabela [12, 9, 2, 1, 27, 3] jogos [13, 10, 2, 1, 29, 3] — a tabela conta 12 jogos e as fontes trazem 13
+- tabela publicada x jogos — Fase final / -: Alecrim tabela [12, 8, 3, 1, 20, 6] jogos [13, 8, 3, 2, 20, 8] — a tabela conta 12 jogos e as fontes trazem 13
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ferroviário
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Riachuelo
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-RN)

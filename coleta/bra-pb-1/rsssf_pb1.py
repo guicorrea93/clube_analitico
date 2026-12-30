@@ -18,6 +18,10 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum"))
 sys.path.insert(0, str(AQUI))
 import rsssf  # noqa: E402
+
+# a nota que continua à direita do jogo de baixo ("[points awarded to Santos, Auto Esporte used" / "Treze  4-0  Botafogo/C
+# an inelible player ...]"): o jogo de baixo entrava na nota e sumia (1974 e 1996; RC5-432)
+rsssf.NOTA_EM_COLUNA = True
 from observacao import penaltis_da_nota  # noqa: E402
 from edicoes import PASTA_DADOS, TEMPORADAS, ano_de, pagina_rsssf  # noqa: E402
 
@@ -347,6 +351,11 @@ _POR_PAGINA: list[tuple[str, list]] = [
     ("pb2002.htm", [(r"(?m)^\[Apr 24\]([ \t]+in the stadium\])[ \t]*$", r"\1\n[Apr 24]",
                      "data do Santa Cruz x Auto Esporte refeito em linha própria")]),
 ]
+# 1972: Botafogo 0-1 Campinense de 07/05 e Guarabira 0-0 Campinense de 28/05 foram interrompidos e refeitos ("[interrupted
+# at 75' ... Rescheduled to May 9]"): "abd", sem gols, e vale o jogo refeito, como no Piauiense 1990 (BRPI1-006; RC5-433)
+_POR_PAGINA.append(("pb1972.htm", [(r"(?m)^(\S[^\n]*?)[ \t]+\d{1,2}-\d{1,2}[ \t]+(\S[^\n]*?)[ \t]+(\[interrupted at[^\]\n]*"
+                                    r"(?:replayed|[Rr]escheduled)[^\]\n]*\])", r"\1  abd  \2  \3",
+                                    "jogo interrompido e refeito: \"abd\", sem gols")]))
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)
 

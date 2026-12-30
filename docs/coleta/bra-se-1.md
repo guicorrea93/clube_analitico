@@ -69,28 +69,28 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1971 | RSSSF | 11 | 131 (0) | 396 | 217 | 0 / 0 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1972 | RSSSF | 12 | 83 (0) | 271 | 0 | 1 / 1 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1973 | RSSSF | 11 | 86 (0) | 195 | 0 | 2 / 2 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 12 | 96 (0) | 232 | 0 | 2 / 2 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF | 12 | 96 (0) | 232 | 0 | 2 / 2 | Sergipe | RSSSF (classificação geral publicada) |
 | 1975 | RSSSF | 12 | 100 (0) | 226 | 0 | 3 / 1 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF | 12 | 96 (0) | 269 | 0 | 2 / 2 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 12 | 182 (0) | 530 | 0 | 7 / 1 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1978 | RSSSF | 9 | 165 (0) | 402 | 0 | 1 / 9 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1978 | RSSSF | 9 | 165 (0) | 402 | 0 | 1 / 9 | Itabaiana | RSSSF (classificação geral publicada) |
 | 1979 | RSSSF | 12 | 78 (0) | 171 | 0 | 7 / 0 | Itabaiana | RSSSF (classificação geral publicada) |
 | 1980 | RSSSF | 12 | 166 (0) | 369 | 0 | 2 / 3 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF | 8 | 92 (0) | 225 | 0 | 5 / 2 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 8 | 136 (0) | 287 | 0 | 6 / 2 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 8 | 80 (0) | 171 | 0 | 3 / 1 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF | 8 | 121 (0) | 247 | 0 | 3 / 2 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF | 8 | 102 (0) | 180 | 0 | 3 / 4 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 8 | 102 (0) | 180 | 0 | 3 / 4 | Sergipe | RSSSF (classificação geral publicada) |
 | 1986 | RSSSF | 8 | 89 (0) | 162 | 0 | 4 / 4 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 8 | 128 (0) | 228 | 0 | 2 / 2 | Vasco-SE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 8 | 111 (0) | 216 | 0 | 2 / 3 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 7 | 78 (0) | 174 | 0 | 0 / 10 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF | 9 | 72 (0) | 128 | 0 | 0 / 1 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1991 | RSSSF | 9 | 119 (0) | 242 | 0 | 3 / 2 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF | 9 | 119 (0) | 242 | 0 | 3 / 2 | Sergipe | RSSSF (classificação geral publicada) |
 | 1992 | RSSSF | 9 | 111 (0) | 258 | 0 | 6 / 2 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 10 | 216 (0) | 424 | 0 | 6 / 0 | Sergipe | RSSSF (classificação geral publicada) |
 | 1994 | RSSSF | 10 | 216 (0) | 534 | 0 | 5 / 1 | Sergipe | RSSSF (classificação geral publicada) |
-| 1995 | RSSSF | 10 | 206 (0) | 505 | 0 | 3 / 1 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF | 10 | 206 (0) | 505 | 0 | 3 / 1 | Sergipe | RSSSF (classificação geral publicada) |
 | 1996 | RSSSF | 10 | 114 (0) | 250 | 0 | 3 / 3 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 10 | 175 (0) | 430 | 0 | 3 / 6 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 8 | 66 (0) | 163 | 0 | 1 / 1 | Lagartense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -103,10 +103,10 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF + ogol | 10 | 90 (90) | 273 | 14 | 0 / 1 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF | 10 | 50 (0) | 139 | 131 | 0 / 1 | Pirambu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 10 | 102 (102) | 260 | 0 | 3 / 0 | América-SE | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 10 | 102 (102) | 300 | 0 | 0 / 3 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 10 | 104 (104) | 276 | 270 | 1 / 2 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 10 | 102 (102) | 300 | 0 | 0 / 3 | Confiança | RSSSF (classificação geral publicada) |
+| 2009 | RSSSF + ogol | 10 | 104 (104) | 276 | 270 | 1 / 2 | Confiança | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 102 (102) | 275 | 275 | 4 / 0 | River Plate-SE | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 10 | 104 (104) | 256 | 253 | 0 / 5 | River Plate-SE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 10 | 104 (104) | 256 | 253 | 0 / 5 | River Plate-SE | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 10 | 104 (104) | 228 | 0 | 0 / 2 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 10 | 124 (124) | 285 | 94 | 4 / 0 | Sergipe | RSSSF (classificação geral publicada) |
 | 2014 | RSSSF + ogol | 10 | 124 (124) | 280 | 270 | 1 / 2 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1116,6 +1116,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fase final: Confiança +5 ponto(s) (AJUSTE_MANUAL)
 - Fase final: Itabaiana +1 ponto(s) (AJUSTE_MANUAL)
 - Fase final: Sergipe +1 ponto(s) (AJUSTE_MANUAL)
+- Segunda fase: Vasco-SE sem o ajuste de +3 (a tabela do 3º turno da página dá 17 pontos com 4 V e 2 E (são 14), sem nota (RC5-365))
 
 ### 1998
 

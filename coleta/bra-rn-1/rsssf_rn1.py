@@ -18,6 +18,10 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI.parent / "comum"))
 sys.path.insert(0, str(AQUI))
 import rsssf  # noqa: E402
+
+# a nota que continua à direita do jogo de baixo ("[First league matches ... Before this date, all" / "Força e Luz  2-3
+# Alecrim  but one match ...]"): o jogo de baixo entrava na nota e sumia (1972; RC5-432)
+rsssf.NOTA_EM_COLUNA = True
 from observacao import penaltis_da_nota  # noqa: E402
 from edicoes import PASTA_DADOS, TEMPORADAS, ano_de, pagina_rsssf  # noqa: E402
 
@@ -358,6 +362,11 @@ _POR_PAGINA: list[tuple[str, list]] = [
                     (r"(?m)^[ \t]*2\. Fase\W+grupo dos Classificados[ \t]*$", "Segunda fase\nGrupo dos Classificados",
                      "\"2. Fase – grupo dos Classificados\" (o leitor tomava o \"2.\" por linha de tabela)")]),
 ]
+# 1972: o Força e Luz 0-0 ABC de 21/05 foi interrompido no intervalo e refeito no dia seguinte ("[interrupted at halftime
+# ... replayed the next day]"): "abd", sem gols, e vale o jogo refeito, como no Piauiense 1990 (BRPI1-006; RC5-433)
+_POR_PAGINA.append(("rn1972.htm", [(r"(?m)^(\S[^\n]*?)[ \t]+\d{1,2}-\d{1,2}[ \t]+(\S[^\n]*?)[ \t]+(\[interrupted at[^\]\n]*"
+                                    r"(?:replayed|[Rr]escheduled)[^\]\n]*\])", r"\1  abd  \2  \3",
+                                    "jogo interrompido e refeito: \"abd\", sem gols")]))
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)
 
@@ -466,7 +475,11 @@ rsssf.FASE = re.compile(rsssf.FASE.pattern[:-1] + r"|tournament|^league$|tie-?br
 # nome da fase em português, por temporada, quando o nome da página não basta: temporada -> nome na página (sem ":" no
 # fim) -> fase. O importador usa o nome como está.
 # "fase|grupo": a fase e o grupo
-FASE_ANO: dict[str, dict[str, str]] = {}
+FASE_ANO: dict[str, dict[str, str]] = {
+    # 1970: o desempate do 4º lugar do 1º turno (a vaga no 2º turno) não é fase alcançada: o Riachuelo, que perdeu, ficava
+    # à frente do Alecrim e do Ferroviário, que jogaram o 2º turno (RC5-435)
+    "1970": {"Fourth place tiebreak (Desempate do quarto lugar)": "Desempate da vaga"},
+}
 
 # grafias erradas da página (as páginas dos anos 1960-1990 vêm de texto escaneado): nome na página -> nome certo
 GRAFIAS: dict[str, str] = {

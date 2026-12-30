@@ -238,12 +238,13 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
                    if int(str(ano)[:4]) in edicoes_fn.TRES_A_NOVE else "edição sem jogos em nenhuma fonte")
             camp_txt = ("campeão pela Wikipédia e pelo Futebol Nacional (a RSSSF dá título dividido)" if str(ano) == "1972"
                         else "campeão pelas três listas (RSSSF, Wikipédia e Futebol Nacional)")
-            # (o vice da D-194 vem da Wikipédia e do Bola n@ Área: a nota dela já está na observação; RC5-371)
-            vice_txt = ("vice pela Wikipédia e pelo Bola n@ Área (D-194 A)" if vice and str(ano) in _imp._VICE_D194 else
+            # (o vice da D-194 vem da Wikipédia e do Bola n@ Área: a nota dela já está na observação e o pódio não a repete;
+            # RC5-371)
+            vice_txt = ("" if vice and str(ano) in _imp._VICE_D194 else
                         "vice pela Wikipédia e pelo Futebol Nacional" if vice else
                         "vice indefinido (só a Wikipédia o dá)" if _imp.VICES_WIKI.get(str(ano)) else
                         "vice indefinido (nenhuma das listas o dá)")
-            obs.insert(0, f"{sem}; {camp_txt}; {vice_txt}")
+            obs.insert(0, "; ".join(x for x in (sem, camp_txt, vice_txt) if x))
         # título dividido (D-07): o outro campeão na coluna co_campeao (formato do agente 1, 23/11); depois do pódio das
         # edições sem jogos (1938)
         co_campeao = " / ".join(n for n in CAMPEOES_DIVIDIDOS.get(str(ano), []) if n != nome_campeao)

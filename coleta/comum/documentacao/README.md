@@ -24,8 +24,8 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Paraense | 114 (1908–2026) | 4664 | 3596 | 0 | 67 | 213 / 87 | sim (114 edições, 4664 jogos) | 5 | [bra-pa-1](bra-pa-1.md) |
 | Campeonato Mato-Grossense | 88 (1936–2026) | 4034 | 2283 | 0 | 72 | 152 / 58 | sim (88 edições, 4027 jogos) | 5 | [bra-mt-1](bra-mt-1.md) |
 | Campeonato Amazonense | 110 (1914–2026) | 3755 | 2809 | 0 | 47 | 156 / 63 | sim (110 edições, 3755 jogos) | 5 | [bra-am-1](bra-am-1.md) |
-| Campeonato Potiguar | 107 (1919–2026) | 5737 | 2492 | 0 | 51 | 227 / 108 | sim (107 edições, 5739 jogos) | 5 | [bra-rn-1](bra-rn-1.md) |
-| Campeonato Paraibano | 104 (1919–2026) | 7844 | 2630 | 0 | 76 | 222 / 114 | sim (104 edições, 7844 jogos) | 5 | [bra-pb-1](bra-pb-1.md) |
+| Campeonato Potiguar | 107 (1919–2026) | 5738 | 2492 | 0 | 51 | 228 / 107 | sim (107 edições, 5739 jogos) | 5 | [bra-rn-1](bra-rn-1.md) |
+| Campeonato Paraibano | 104 (1919–2026) | 7846 | 2630 | 0 | 76 | 223 / 113 | sim (104 edições, 7844 jogos) | 5 | [bra-pb-1](bra-pb-1.md) |
 | Campeonato Maranhense | 105 (1918–2026) | 4601 | 3264 | 0 | 69 | 190 / 112 | sim (105 edições, 4602 jogos) | 5 | [bra-ma-1](bra-ma-1.md) |
 | Campeonato Sergipano | 103 (1918–2026) | 7187 | 3051 | 0 | 55 | 151 / 117 | sim (103 edições, 7188 jogos) | 4 | [bra-se-1](bra-se-1.md) |
 | Campeonato Sul-Mato-Grossense | 48 (1979–2026) | 3520 | 2434 | 0 | 66 | 151 / 25 | sim (48 edições, 3520 jogos) | 4 | [bra-ms-1](bra-ms-1.md) |

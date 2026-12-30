@@ -36,7 +36,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1935 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1936 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1937 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1938 | RSSSF | 6 | 31 (0) | 128 | 7 | 0 / 3 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1938 | RSSSF | 6 | 31 (0) | 128 | 7 | 0 / 3 | CRB | RSSSF (classificação geral publicada) |
 | 1939 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1940 | RSSSF | 6 | 26 (0) | 132 | 0 | 0 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1941 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -80,7 +80,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1980 | RSSSF | 8 | 114 (0) | 282 | 1 | 7 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1983 | RSSSF | 9 | 127 (0) | 331 | 0 | 3 / 4 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 9 | 127 (0) | 331 | 0 | 3 / 4 | CRB | RSSSF (classificação geral publicada) |
 | 1984 | RSSSF | 8 | 33 (0) | 66 | 0 | 1 / 1 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF | 8 | 15 (0) | 27 | 0 | 0 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 8 | 74 (0) | 153 | 0 | 4 / 4 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -93,14 +93,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1994 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1995 | RSSSF + ogol | 10 | 202 (202) | 543 | 0 | 5 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF + ogol | 12 | 146 (146) | 376 | 0 | 5 / 5 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF + ogol | 12 | 146 (146) | 376 | 0 | 5 / 5 | CSA | RSSSF (classificação geral publicada) |
 | 1997 | RSSSF + ogol | 10 | 118 (117) | 340 | 0 | 2 / 8 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 12 | 146 (146) | 467 | 0 | 3 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 12 | 140 (139) | 344 | 0 | 1 / 1 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 9 | 87 (87) | 221 | 0 | 2 / 0 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 8 | 72 (71) | 173 | 0 | 1 / 1 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 8 | 99 (95) | 267 | 0 | 1 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 8 | 62 (62) | 177 | 177 | 1 / 1 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 8 | 62 (62) | 177 | 177 | 1 / 1 | ASA | RSSSF (classificação geral publicada) |
 | 2004 | RSSSF + ogol | 8 | 74 (72) | 221 | 24 | 1 / 2 | Corinthians-AL | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 9 | 128 (128) | 388 | 272 | 0 / 0 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 10 | 162 (162) | 444 | 403 | 0 / 1 | Coruripe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -109,15 +109,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2009 | RSSSF + ogol | 10 | 102 (102) | 295 | 224 | 5 / 0 | ASA | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 98 (98) | 303 | 0 | 2 / 0 | Murici | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 98 (98) | 300 | 26 | 2 / 0 | ASA | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 10 | 104 (104) | 313 | 3 | 2 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 10 | 104 (92) | 292 | 292 | 2 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 10 | 104 (104) | 313 | 3 | 2 / 2 | CRB | RSSSF (classificação geral publicada) |
+| 2013 | RSSSF + ogol | 10 | 104 (92) | 292 | 292 | 2 / 2 | CRB | RSSSF (classificação geral publicada) |
 | 2014 | RSSSF + ogol | 10 | 90 (90) | 230 | 73 | 1 / 0 | Coruripe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 9 | 73 (73) | 172 | 152 | 1 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 10 | 83 (83) | 206 | 201 | 3 / 1 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 10 | 85 (85) | 199 | 199 | 8 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 9 | 42 (42) | 101 | 46 | 1 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 8 | 36 (36) | 99 | 89 | 5 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 8 | 34 (34) | 69 | 0 | 1 / 1 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 8 | 34 (34) | 69 | 0 | 1 / 1 | CRB | RSSSF (classificação geral publicada) |
 | 2021 | RSSSF + ogol | 9 | 47 (46) | 104 | 0 | 0 / 1 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2022 | RSSSF + ogol | 8 | 38 (38) | 93 | 0 | 1 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 8 | 36 (36) | 89 | 0 | 0 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

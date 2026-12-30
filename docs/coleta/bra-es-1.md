@@ -88,7 +88,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1977 | RSSSF | 14 | 174 (0) | 314 | 0 | 3 / 1 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 10 | 103 (0) | 178 | 0 | 3 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 | RSSSF | 11 | 122 (0) | 218 | 0 | 2 / 1 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1980 | RSSSF | 16 | 188 (0) | 435 | 205 | 4 / 1 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF | 16 | 188 (0) | 435 | 205 | 4 / 1 | Desportiva-ES | RSSSF (classificação geral publicada) |
 | 1981 | RSSSF | 8 | 119 (0) | 202 | 0 | 1 / 3 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 8 | 99 (0) | 143 | 0 | 4 / 4 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 8 | 110 (0) | 195 | 0 | 1 / 1 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -117,9 +117,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2006 | RSSSF + ogol | 10 | 51 (51) | 160 | 148 | 4 / 1 | Vitória-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 10 | 51 (51) | 132 | 128 | 2 / 3 | Linhares FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 10 | 96 (96) | 291 | 0 | 2 / 0 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 10 | 96 (96) | 283 | 0 | 0 / 2 | São Mateus | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 10 | 96 (96) | 283 | 0 | 0 / 2 | São Mateus | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 96 (96) | 308 | 308 | 2 / 0 | Rio Branco-ES | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 8 | 62 (62) | 176 | 176 | 1 / 1 | São Mateus | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 8 | 62 (62) | 176 | 176 | 1 / 1 | São Mateus | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 10 | 96 (96) | 269 | 269 | 2 / 0 | Aracruz | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 10 | 96 (96) | 284 | 279 | 2 / 0 | Desportiva-ES | RSSSF (classificação geral publicada) |
 | 2014 | RSSSF + ogol | 9 | 78 (78) | 210 | 175 | 0 / 1 | Estrela do Norte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

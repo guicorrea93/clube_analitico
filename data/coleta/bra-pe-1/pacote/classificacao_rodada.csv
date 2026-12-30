@@ -4080,7 +4080,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,1,Salgueiro,7,0,1,0,0,1,1,2,meio
 2020,Primeira fase,1,Vitória das Tabocas,8,0,1,0,0,1,0,1,meio
 2020,Primeira fase,1,Central,9,0,1,0,0,1,0,2,meio
-2020,Primeira fase,1,Petrolina,10,0,1,0,0,1,0,3,meio
+2020,Primeira fase,1,Petrolina,10,0,1,0,0,1,0,3,rebaixamento
 2020,Primeira fase,2,Afogados da Ingazeira,1,6,2,2,0,0,6,1,meio
 2020,Primeira fase,2,Santa Cruz,2,6,2,2,0,0,5,1,meio
 2020,Primeira fase,2,Náutico,3,4,2,1,1,0,2,1,meio
@@ -4090,7 +4090,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,2,Salgueiro,7,1,2,0,1,1,2,3,meio
 2020,Primeira fase,2,Vitória das Tabocas,8,1,2,0,1,1,1,2,meio
 2020,Primeira fase,2,Central,9,1,2,0,1,1,1,3,meio
-2020,Primeira fase,2,Petrolina,10,0,2,0,0,2,0,4,meio
+2020,Primeira fase,2,Petrolina,10,0,2,0,0,2,0,4,rebaixamento
 2020,Primeira fase,3,Santa Cruz,1,9,3,3,0,0,6,1,meio
 2020,Primeira fase,3,Afogados da Ingazeira,2,7,3,2,1,0,8,3,meio
 2020,Primeira fase,3,Náutico,3,7,3,2,1,0,6,1,meio
@@ -4100,7 +4100,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,3,Decisão,7,3,3,1,0,2,1,8,meio
 2020,Primeira fase,3,Vitória das Tabocas,8,1,3,0,1,2,1,3,meio
 2020,Primeira fase,3,Central,9,1,3,0,1,2,1,4,meio
-2020,Primeira fase,3,Petrolina,10,0,3,0,0,3,0,6,meio
+2020,Primeira fase,3,Petrolina,10,0,3,0,0,3,0,6,rebaixamento
 2020,Primeira fase,4,Náutico,1,10,4,3,1,0,8,2,meio
 2020,Primeira fase,4,Santa Cruz,2,10,4,3,1,0,6,1,meio
 2020,Primeira fase,4,Afogados da Ingazeira,3,8,4,2,2,0,10,5,meio
@@ -4110,7 +4110,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,4,Decisão,7,4,4,1,1,2,1,8,meio
 2020,Primeira fase,4,Central,8,2,4,0,2,2,1,4,meio
 2020,Primeira fase,4,Vitória das Tabocas,9,1,4,0,1,3,2,5,meio
-2020,Primeira fase,4,Petrolina,10,1,4,0,1,3,2,8,meio
+2020,Primeira fase,4,Petrolina,10,1,4,0,1,3,2,8,rebaixamento
 2020,Primeira fase,5,Santa Cruz,1,13,5,4,1,0,8,2,meio
 2020,Primeira fase,5,Náutico,2,11,5,3,2,0,9,3,meio
 2020,Primeira fase,5,Afogados da Ingazeira,3,9,5,2,3,0,11,6,meio
@@ -4120,7 +4120,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,5,Central,7,5,5,1,2,2,2,4,meio
 2020,Primeira fase,5,Petrolina,8,4,5,1,1,3,4,9,meio
 2020,Primeira fase,5,Decisão,9,4,5,1,1,3,2,10,meio
-2020,Primeira fase,5,Vitória das Tabocas,10,1,5,0,1,4,2,6,meio
+2020,Primeira fase,5,Vitória das Tabocas,10,1,5,0,1,4,2,6,rebaixamento
 2020,Primeira fase,6,Santa Cruz,1,16,6,5,1,0,10,2,meio
 2020,Primeira fase,6,Náutico,2,11,6,3,2,1,9,4,meio
 2020,Primeira fase,6,Salgueiro,3,10,6,3,1,2,8,6,meio
@@ -4130,7 +4130,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,6,Sport,7,7,6,1,4,1,5,5,meio
 2020,Primeira fase,6,Petrolina,8,5,6,1,2,3,5,10,meio
 2020,Primeira fase,6,Decisão,9,4,6,1,1,4,4,15,meio
-2020,Primeira fase,6,Vitória das Tabocas,10,2,6,0,2,4,3,7,meio
+2020,Primeira fase,6,Vitória das Tabocas,10,2,6,0,2,4,3,7,rebaixamento
 2020,Primeira fase,7,Santa Cruz,1,19,7,6,1,0,12,2,meio
 2020,Primeira fase,7,Salgueiro,2,13,7,4,1,2,10,7,meio
 2020,Primeira fase,7,Retrô FC,3,11,7,3,2,2,13,8,meio
@@ -4140,7 +4140,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,7,Central,7,9,7,2,3,2,4,5,meio
 2020,Primeira fase,7,Petrolina,8,6,7,1,3,3,6,11,meio
 2020,Primeira fase,7,Decisão,9,4,7,1,1,5,5,17,meio
-2020,Primeira fase,7,Vitória das Tabocas,10,2,7,0,2,5,3,9,meio
+2020,Primeira fase,7,Vitória das Tabocas,10,2,7,0,2,5,3,9,rebaixamento
 2020,Primeira fase,8,Santa Cruz,1,22,8,7,1,0,14,3,meio
 2020,Primeira fase,8,Salgueiro,2,16,8,5,1,2,11,7,meio
 2020,Primeira fase,8,Retrô FC,3,12,8,3,3,2,15,10,meio
@@ -4150,7 +4150,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,8,Central,7,10,8,2,4,2,5,6,meio
 2020,Primeira fase,8,Petrolina,8,7,8,1,4,3,6,11,meio
 2020,Primeira fase,8,Decisão,9,4,8,1,1,6,6,19,meio
-2020,Primeira fase,8,Vitória das Tabocas,10,2,8,0,2,6,3,10,meio
+2020,Primeira fase,8,Vitória das Tabocas,10,2,8,0,2,6,3,10,rebaixamento
 2020,Primeira fase,9,Santa Cruz,1,25,9,8,1,0,16,4,meio
 2020,Primeira fase,9,Salgueiro,2,16,9,5,1,3,12,9,meio
 2020,Primeira fase,9,Retrô FC,3,15,9,4,3,2,20,10,meio
@@ -4160,7 +4160,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2020,Primeira fase,9,Sport,7,11,9,2,5,2,10,7,meio
 2020,Primeira fase,9,Petrolina,8,7,9,1,4,4,6,16,meio
 2020,Primeira fase,9,Decisão,9,4,9,1,1,7,6,24,meio
-2020,Primeira fase,9,Vitória das Tabocas,10,2,9,0,2,7,3,11,meio
+2020,Primeira fase,9,Vitória das Tabocas,10,2,9,0,2,7,3,11,rebaixamento
 2024,Fase única,1,Retrô FC,1,3,1,1,0,0,4,0,meio
 2024,Fase única,1,Central,2,3,1,1,0,0,4,1,meio
 2024,Fase única,1,Náutico,3,3,1,1,0,0,2,0,meio

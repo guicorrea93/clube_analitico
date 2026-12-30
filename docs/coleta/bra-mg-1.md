@@ -68,13 +68,13 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1952 | RSSSF + ogol | 9 | 74 (73) | 268 | 268 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1953 | RSSSF + ogol | 10 | 93 (93) | 328 | 314 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF + ogol | 9 | 98 (97) | 310 | 293 | 3 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1955 | RSSSF + ogol | 9 | 92 (92) | 308 | 286 | 3 / 3 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1955 | RSSSF + ogol | 9 | 92 (92) | 308 | 286 | 3 / 3 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1956 | RSSSF + ogol | 10 | 96 (96) | 322 | 320 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1957 | RSSSF + ogol | 10 | 96 (96) | 312 | 253 | 1 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1958 | RSSSF + ogol | 16 | 182 (182) | 629 | 603 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1959 | RSSSF + ogol | 17 | 194 (194) | 636 | 625 | 4 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1960 | RSSSF + ogol | 16 | 240 (240) | 771 | 757 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1961 | RSSSF + ogol | 14 | 185 (185) | 552 | 550 | 0 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1961 | RSSSF + ogol | 14 | 185 (185) | 552 | 550 | 0 / 2 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 1962 | RSSSF + ogol | 12 | 135 (135) | 373 | 365 | 1 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1963 | RSSSF + ogol | 12 | 132 (132) | 315 | 299 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1964 | RSSSF + ogol | 12 | 132 (132) | 352 | 343 | 1 / 0 | Siderúrgica | RSSSF (classificação geral publicada) |
@@ -98,10 +98,10 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 1982 | RSSSF + ogol | 12 | 200 (201) | 393 | 366 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF + ogol | 12 | 191 (191) | 418 | 412 | 1 / 5 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF + ogol | 14 | 194 (194) | 375 | 373 | 3 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF + ogol | 14 | 210 (207) | 371 | 236 | 1 / 4 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF + ogol | 16 | 240 (240) | 500 | 264 | 0 / 4 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF + ogol | 14 | 210 (207) | 371 | 236 | 1 / 4 | Atlético-MG | RSSSF (classificação geral publicada) |
+| 1986 | RSSSF + ogol | 16 | 240 (240) | 500 | 264 | 0 / 4 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1987 | RSSSF + ogol | 16 | 248 (248) | 429 | 421 | 0 / 4 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF + ogol | 16 | 240 (240) | 522 | 2 | 1 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF + ogol | 16 | 240 (240) | 522 | 2 | 1 / 2 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1989 | RSSSF + ogol | 17 | 192 (188) | 409 | 0 | 5 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF + ogol | 18 | 307 (307) | 686 | 1 | 2 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF + ogol | 24 | 288 (288) | 553 | 0 | 8 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
@@ -122,7 +122,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 | 2006 | RSSSF + ogol | 12 | 72 (72) | 218 | 214 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 72 (72) | 201 | 201 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 12 | 72 (72) | 208 | 208 | 2 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 12 | 80 (80) | 220 | 220 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 12 | 80 (80) | 220 | 220 | 1 / 1 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 12 | 80 (80) | 248 | 248 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 12 | 72 (72) | 246 | 211 | 2 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 12 | 72 (72) | 195 | 190 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |

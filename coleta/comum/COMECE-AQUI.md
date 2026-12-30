@@ -9,8 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 30/12/2026 (parecer de 29/12, 2º: parte 1, D-263 e os altos; seção 6, "Parte 1 do 2º parecer").
-Antes: 29/12/2026 (parte C: código e cadastro comuns, RC5-380, BRAMG1-009 e BRC-001; seção 6, "Parte C"). Antes: 29/12/2026 (parte B: o parecer de 29/12 e o resto do recado de 26/12; seção 6, "Parte B"). Antes:
+Última atualização: 30/12/2026 (parecer de 29/12, 2º: parte 2, os médios; seção 6, "Parte 2 do 2º parecer").
+Antes: 30/12/2026 (parte 1, D-263 e os altos). Antes: 29/12/2026 (parte C: código e cadastro comuns, RC5-380, BRAMG1-009 e BRC-001; seção 6, "Parte C"). Antes: 29/12/2026 (parte B: o parecer de 29/12 e o resto do recado de 26/12; seção 6, "Parte B"). Antes:
 29/12/2026 (parte A do resto do recado de 26/12: datas, D-245, D-246; e RC5-360 e 367 do parecer de 29/12;
 seção 6, "Datas do recado de 26/12"). Antes: 29/12/2026 (recado da revisão de 26/12, 2º, D-254: RC5-269, 270, 273 e 241; seção 6, "Consertos que estão no
 ar"). Antes: 26/12/2026 (médios e baixos da revisão de 23/12, lote 4: AC, ES, TO e AP, com as D-179, D-190, D-191,
@@ -1395,6 +1395,15 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
 - **BA 2022:** `REBAIXADOS_FONTES` (pacote.py): o Vitória da Conquista também cai (Wikipédia pt e Futebol Nacional).
 - **Falta:** os médios (RC5-014 CE, 427, 432, 433, 435, 437 a 441, 365, 279, BRAC1-007, BRPI1-018, 371) e os baixos
   (RC5-428 a 431, 434, 436, 442 a 444, BRSE1-013).
+
+**Parte 2 do 2º parecer de 29/12 (30/12): os médios**
+- **Ordem:** os pontos da última fase só para quem chegou à fase final; os outros pela campanha (D-02 A); a classificação
+  final da página vale mesmo sem fechar com os jogos (`rsssf.Tabela.classificacao_final`, também com o título no lugar
+  da fase; D-74, D-263). Comparador dos terceiros contra o site: scratchpad d263/terceiros.py (72 mudanças, lista no pedidos.md).
+- **Leitor comum:** `NOTA_EM_COLUNA` ligado também no RN e no PB, e a nota pode abrir numa linha de W.O.
+- **Jogos:** RN e PB 1972 interrompidos e refeitos: "abd"; RN 1970 desempate do 4º lugar = "Desempate da vaga".
+- **Não feito:** CE 1994 e 1948, PI 1961 e 1963 (sem classificação final na página; o `_turnos` do CE não está ligado).
+- **Falta (parte 3):** os baixos (RC5-428 a 431, 434, 436, 442 a 444, BRSE1-013).
 
 ## 7. Decisões do Guilherme já tomadas
 

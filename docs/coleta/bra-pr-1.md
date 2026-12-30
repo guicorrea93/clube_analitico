@@ -44,9 +44,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1937 | RSSSF | 11 | 49 (0) | 194 | 0 | 2 / 0 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1938 | RSSSF | 11 | 43 (0) | 186 | 0 | 0 / 1 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1939 | RSSSF | 8 | 46 (0) | 210 | 0 | 2 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1940 | RSSSF | 7 | 41 (0) | 172 | 0 | 1 / 2 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1940 | RSSSF | 7 | 41 (0) | 172 | 0 | 1 / 2 | Athletico-PR | RSSSF (classificação geral publicada) |
 | 1941 | RSSSF | 9 | 43 (0) | 179 | 0 | 1 / 2 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1942 | RSSSF | 7 | 65 (0) | 298 | 0 | 0 / 3 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1942 | RSSSF | 7 | 65 (0) | 298 | 0 | 0 / 3 | Coritiba | RSSSF (classificação geral publicada) |
 | 1943 | RSSSF | 7 | 43 (0) | 174 | 0 | 5 / 0 | Athletico-PR | RSSSF (classificação geral publicada) |
 | 1944 | RSSSF | 6 | 29 (0) | 144 | 0 | 1 / 0 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1945 | RSSSF | 7 | 44 (0) | 165 | 0 | 1 / 2 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -54,8 +54,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1947 | RSSSF | 7 | 40 (0) | 151 | 0 | 3 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1948 | RSSSF | 14 | 55 (0) | 263 | 0 | 0 / 1 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1949 | RSSSF | 7 | 42 (0) | 210 | 0 | 1 / 0 | Athletico-PR | RSSSF (classificação geral publicada) |
-| 1950 | RSSSF | 8 | 54 (0) | 198 | 0 | 0 / 1 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1951 | RSSSF | 9 | 68 (0) | 272 | 0 | 0 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1950 | RSSSF | 8 | 54 (0) | 198 | 0 | 0 / 1 | Ferroviário-PR | RSSSF (classificação geral publicada) |
+| 1951 | RSSSF | 9 | 68 (0) | 272 | 0 | 0 / 1 | Coritiba | RSSSF (classificação geral publicada) |
 | 1952 | RSSSF | 10 | 86 (0) | 392 | 0 | 1 / 0 | Coritiba | RSSSF (classificação geral publicada) |
 | 1953 | RSSSF | 10 | 85 (0) | 354 | 0 | 1 / 5 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 10 | 107 (0) | 399 | 0 | 2 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -65,8 +65,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1958 | RSSSF | 11 | 110 (0) | 401 | 0 | 1 / 0 | Athletico-PR | RSSSF (classificação geral publicada) |
 | 1959 | RSSSF | 19 | 194 (0) | 733 | 0 | 1 / 5 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1960 | RSSSF | 25 | 317 (0) | 1081 | 6 | 1 / 4 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1961 | RSSSF | 37 | 435 (0) | 1446 | 0 | 2 / 9 | Comercial-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1962 | RSSSF | 38 | 444 (0) | 1588 | 0 | 3 / 8 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1961 | RSSSF | 37 | 435 (0) | 1446 | 0 | 2 / 9 | Comercial-PR | RSSSF (classificação geral publicada) |
+| 1962 | RSSSF | 38 | 444 (0) | 1588 | 0 | 3 / 8 | Londrina | RSSSF (classificação geral publicada) |
 | 1963 | RSSSF | 35 | 395 (0) | 1347 | 0 | 4 / 4 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1964 | RSSSF | 36 | 365 (0) | 1175 | 0 | 3 / 6 | Grêmio Maringá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1965 | RSSSF + ogol | 30 | 431 (2) | 1411 | 0 | 0 / 7 | Ferroviário-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -76,7 +76,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1969 | RSSSF | 14 | 167 (0) | 476 | 0 | 0 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1970 | RSSSF | 14 | 211 (0) | 556 | 4 | 0 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1971 | RSSSF | 20 | 237 (0) | 630 | 0 | 0 / 3 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1972 | RSSSF | 15 | 268 (0) | 686 | 0 | 0 / 3 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1972 | RSSSF | 15 | 268 (0) | 686 | 0 | 0 / 3 | Coritiba | RSSSF (classificação geral publicada) |
 | 1973 | RSSSF | 12 | 160 (0) | 354 | 0 | 1 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF | 11 | 131 (0) | 285 | 0 | 0 / 2 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 12 | 166 (0) | 384 | 0 | 2 / 4 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -87,9 +87,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1980 | Futebol Nacional | 20 | 390 (0) | 836 | 0 | 0 / 0 | Colorado-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF | 13 | 165 (0) | 313 | 1 | 1 / 4 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 13 | 204 (0) | 408 | 5 | 2 / 5 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1983 | RSSSF | 12 | 224 (0) | 378 | 0 | 2 / 9 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 12 | 224 (0) | 378 | 0 | 2 / 9 | Athletico-PR | RSSSF (classificação geral publicada) |
 | 1984 | RSSSF | 12 | 208 (0) | 403 | 0 | 2 / 2 | Pinheiros-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF | 12 | 167 (0) | 286 | 0 | 3 / 3 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 12 | 167 (0) | 286 | 0 | 3 / 3 | Athletico-PR | RSSSF (classificação geral publicada) |
 | 1986 | RSSSF | 12 | 158 (0) | 332 | 0 | 1 / 4 | Coritiba | RSSSF (classificação geral publicada) |
 | 1987 | RSSSF | 12 | 162 (0) | 318 | 0 | 2 / 2 | Pinheiros-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 12 | 138 (0) | 232 | 0 | 1 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -112,11 +112,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2004 | RSSSF + ogol | 16 | 104 (104) | 329 | 0 | 4 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 16 | 122 (122) | 364 | 2 | 2 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 16 | 126 (126) | 395 | 0 | 2 / 0 | Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 16 | 149 (149) | 468 | 0 | 2 / 2 | Paranavaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 16 | 149 (149) | 468 | 0 | 2 / 2 | Paranavaí | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 16 | 150 (150) | 436 | 0 | 3 / 0 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 15 | 133 (133) | 351 | 0 | 2 / 0 | Athletico-PR | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 14 | 119 (119) | 323 | 312 | 1 / 2 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 12 | 134 (132) | 392 | 0 | 2 / 1 | Coritiba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF + ogol | 14 | 119 (119) | 323 | 312 | 1 / 2 | Coritiba | RSSSF (classificação geral publicada) |
+| 2011 | RSSSF + ogol | 12 | 134 (132) | 392 | 0 | 2 / 1 | Coritiba | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 12 | 136 (136) | 377 | 373 | 2 / 1 | Coritiba | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 12 | 136 (134) | 351 | 351 | 2 / 1 | Coritiba | RSSSF (classificação geral publicada) |
 | 2014 | RSSSF + ogol | 12 | 92 (94) | 241 | 241 | 2 / 0 | Londrina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

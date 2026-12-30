@@ -74,7 +74,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1973 | RSSSF | 2 | 1 (0) | 3 | 3 | 0 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1975 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1976 | RSSSF | 8 | 43 (0) | 155 | 0 | 1 / 2 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 8 | 43 (0) | 155 | 0 | 1 / 2 | Juventus-AC | RSSSF (classificação geral publicada) |
 | 1977 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1978 | RSSSF | 3 | 2 (0) | 19 | 0 | 0 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -106,11 +106,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF + ogol | 6 | 33 (33) | 103 | 103 | 2 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 8 | 34 (34) | 115 | 79 | 5 / 0 | ADESG | RSSSF (classificação geral publicada) |
 | 2007 | RSSSF + ogol | 7 | 42 (42) | 135 | 0 | 3 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 9 | 51 (51) | 189 | 0 | 1 / 2 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 9 | 51 (51) | 189 | 0 | 1 / 2 | Rio Branco-AC | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 10 | 51 (26) | 205 | 152 | 0 / 0 | Juventus-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 10 | 51 (50) | 192 | 0 | 2 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 8 | 62 (62) | 207 | 0 | 2 / 0 | Rio Branco-AC | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 8 | 62 (62) | 223 | 0 | 0 / 2 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 8 | 62 (62) | 223 | 0 | 0 / 2 | Rio Branco-AC | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 8 | 62 (62) | 216 | 14 | 1 / 0 | Plácido de Castro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 8 | 62 (62) | 195 | 195 | 1 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 8 | 62 (62) | 213 | 210 | 3 / 0 | Rio Branco-AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

@@ -101,15 +101,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1996 | RSSSF + ogol | 9 | 84 (84) | 195 | 0 | 5 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF + ogol | 7 | 46 (46) | 137 | 0 | 3 / 0 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF + ogol | 8 | 52 (52) | 191 | 0 | 2 / 0 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF + ogol | 7 | 42 (42) | 145 | 0 | 2 / 1 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF + ogol | 7 | 42 (42) | 145 | 0 | 2 / 1 | São Raimundo | RSSSF (classificação geral publicada) |
 | 2000 | RSSSF + ogol | 8 | 56 (56) | 162 | 0 | 9 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 9 | 60 (60) | 198 | 176 | 3 / 0 | Rio Negro-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 9 | 61 (61) | 212 | 0 | 2 / 1 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 6 | 32 (32) | 143 | 0 | 3 / 1 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 6 | 32 (32) | 143 | 0 | 3 / 1 | Nacional-AM | RSSSF (classificação geral publicada) |
 | 2004 | RSSSF + ogol | 10 | 92 (92) | 350 | 255 | 2 / 1 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 8 | 43 (43) | 166 | 157 | 3 / 0 | Grêmio Coariense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 10 | 68 (68) | 243 | 0 | 1 / 3 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 8 | 45 (45) | 192 | 0 | 3 / 1 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 8 | 45 (45) | 192 | 0 | 3 / 1 | Nacional-AM | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 10 | 70 (70) | 249 | 0 | 4 / 0 | Holanda-AM | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 10 | 70 (70) | 201 | 183 | 4 / 0 | América-AM | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 70 (70) | 230 | 168 | 4 / 0 | Penarol-AM | RSSSF (classificação geral publicada) |

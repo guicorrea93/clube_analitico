@@ -54,7 +54,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1973 | RSSSF | 2 | 1 (0) | 0 | 0 | 0 / 0 | São Domingos-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1975 | RSSSF | 9 | 65 (0) | 169 | 0 | 2 / 3 | Moto Clube-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1976 | RSSSF | 9 | 56 (0) | 157 | 0 | 4 / 2 | Moto Clube-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 9 | 56 (0) | 157 | 0 | 4 / 2 | Moto Clube-RO | RSSSF (classificação geral publicada) |
 | 1977 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1978 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1979 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -63,13 +63,13 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1982 | RSSSF | 8 | 15 (0) | 41 | 5 | 0 / 0 | Flamengo-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 8 | 14 (0) | 34 | 0 | 0 / 0 | Flamengo-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF | 15 | 28 (0) | 62 | 26 | 0 / 0 | Ypiranga-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF | 9 | 64 (0) | 125 | 88 | 0 / 3 | Flamengo-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 9 | 64 (0) | 125 | 88 | 0 / 3 | Flamengo-RO | RSSSF (classificação geral publicada) |
 | 1986 | RSSSF | 7 | 46 (0) | 113 | 107 | 4 / 0 | Ferroviário-RO | RSSSF (classificação geral publicada) |
 | 1987 | RSSSF | 5 | 9 (0) | 25 | 9 | 0 / 0 | Ferroviário-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1991 | RSSSF + ogol | 9 | 74 (74) | 147 | 0 | 1 / 2 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF + ogol | 9 | 74 (74) | 147 | 0 | 1 / 2 | Ji-Paraná | RSSSF (classificação geral publicada) |
 | 1992 | RSSSF | 11 | 112 (0) | 282 | 0 | 6 / 0 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 11 | 107 (0) | 249 | 0 | 10 / 0 | SE Ariquemes | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 7 | 54 (0) | 104 | 0 | 5 / 0 | SE Ariquemes | RSSSF (classificação geral publicada) |
@@ -85,12 +85,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2004 | RSSSF | 8 | 38 (0) | 137 | 0 | 2 / 1 | União Cacoalense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF | 7 | 47 (0) | 169 | 163 | 0 / 1 | Vilhena | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF | 7 | 48 (0) | 177 | 21 | 0 / 1 | Ulbra-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 7 | 48 (48) | 155 | 0 | 1 / 1 | Ulbra-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 7 | 48 (48) | 155 | 0 | 1 / 1 | Ulbra-RO | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 8 | 62 (62) | 164 | 0 | 2 / 0 | Ulbra-RO | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 8 | 62 (62) | 255 | 0 | 2 / 0 | Vilhena | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 8 | 62 (62) | 224 | 147 | 0 / 2 | Vilhena | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | RSSSF + ogol | 6 | 36 (36) | 93 | 0 | 2 / 0 | Espigão | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 8 | 62 (62) | 196 | 0 | 0 / 2 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 8 | 62 (62) | 196 | 0 | 0 / 2 | Ji-Paraná | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 7 | 48 (48) | 139 | 0 | 2 / 0 | Vilhena | RSSSF (classificação geral publicada) |
 | 2014 | RSSSF + ogol | 7 | 48 (48) | 137 | 137 | 1 / 0 | Vilhena | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 5 | 26 (26) | 66 | 66 | 5 / 0 | Genus | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

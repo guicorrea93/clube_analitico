@@ -18,8 +18,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1927-0017,1927,Fase única,,,1927-08-28,,Vera Cruz-AL,Uruguai,3,1,,,,,,,RSSSF Brasil,,,
 1927-0018,1927,Fase única,,,1927-09-04,,CRB,CSA,2,0,,,,,,,RSSSF Brasil,,,
 1927-0019,1927,Fase única,,,1927-09-11,,CRB,Barroso,6,0,,,,,,,RSSSF Brasil,,,
-1927-0020,1927,Fase única,,,1927-09-11,,CRB,Flamengo-AL,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do CRB
-1927-0021,1927,Fase única,,,1927-09-11,,Tiradentes-AL,Flamengo-AL,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Tiradentes-AL
+1927-0020,1927,Fase única,,,,,CRB,Flamengo-AL,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do CRB
+1927-0021,1927,Fase única,,,,,Tiradentes-AL,Flamengo-AL,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Tiradentes-AL
 1938-0001,1938,Primeira fase,,,,,CSA,Barroso,5,0,,,,,,,RSSSF Brasil,,,
 1938-0002,1938,Primeira fase,,,,,Santa Cruz-AL,Vasco da Gama-AL,4,2,,,,,,,RSSSF Brasil,,,
 1938-0003,1938,Primeira fase,,,,,CRB,Nordeste,2,0,,,,,,,RSSSF Brasil,,,
@@ -2745,8 +2745,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0077,2008,2º Turno,,10,2008-04-13,,Santa Rita,Ipanema-AL,1,2,,,,,,,RSSSF Brasil,ogol:543199,,
 2008-0078,2008,2º Turno - Semifinal,,,2008-04-09,,CRB,ASA,1,1,,,,,,,RSSSF Brasil,ogol:543200,,
 2008-0079,2008,2º Turno - Semifinal,,,2008-04-09,,Coruripe,CSA,1,2,,,,,,,RSSSF Brasil,ogol:543201,,
-2008-0080,2008,2º Turno - Semifinal,,,2008-04-13,,ASA,CRB,2,2,,,,,,,RSSSF Brasil,ogol:543202,,
-2008-0081,2008,2º Turno - Semifinal,,,2008-04-13,,CSA,Coruripe,1,1,,,,,,,RSSSF Brasil,ogol:543203,"[Ricardo Miranda, Ivan]",
+2008-0080,2008,2º Turno - Semifinal,,,,,ASA,CRB,2,2,,,,,,,RSSSF Brasil,ogol:543202,,
+2008-0081,2008,2º Turno - Semifinal,,,,,CSA,Coruripe,1,1,,,,,,,RSSSF Brasil,ogol:543203,"[Ricardo Miranda, Ivan]",
 2008-0082,2008,2º Turno - Final,,,2008-04-16,,CSA,ASA,3,0,,,,,,,RSSSF Brasil,ogol:543204,,
 2008-0083,2008,2º Turno - Final,,,2008-04-20,,ASA,CSA,1,2,,,,,,,RSSSF Brasil,ogol:543205,,
 2008-0084,2008,Final,,,2008-05-01,,ASA,CSA,1,2,,,,,,,RSSSF Brasil,ogol:543206,,

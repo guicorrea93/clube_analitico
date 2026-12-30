@@ -237,7 +237,6 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1997: Itabaiana 1
 - 1997: Confiança 5
 - 1997: Sergipe 1
-- 1997: Vasco-SE 3
 - 1998: Lagartense 2
 - 1998: Vasco-SE 1
 - 2005: Maruinense -3

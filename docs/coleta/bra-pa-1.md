@@ -79,14 +79,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1971 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1972 | RSSSF | 7 | 57 (0) | 113 | 0 | 3 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1973 | RSSSF | 8 | 44 (0) | 120 | 0 | 1 / 1 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 9 | 45 (0) | 103 | 0 | 4 / 5 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF | 9 | 45 (0) | 103 | 0 | 4 / 5 | Remo | RSSSF (classificação geral publicada) |
 | 1975 | RSSSF | 8 | 56 (0) | 173 | 0 | 4 / 2 | Remo | RSSSF (classificação geral publicada) |
 | 1976 | RSSSF | 12 | 64 (0) | 179 | 1 | 7 / 0 | Paysandu | RSSSF (classificação geral publicada) |
 | 1977 | RSSSF | 14 | 89 (0) | 211 | 0 | 11 / 4 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 7 | 46 (0) | 142 | 0 | 1 / 2 | Remo | RSSSF (classificação geral publicada) |
-| 1979 | RSSSF | 6 | 65 (0) | 220 | 3 | 3 / 4 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF | 6 | 65 (0) | 220 | 3 | 3 / 4 | Remo | RSSSF (classificação geral publicada) |
 | 1980 | RSSSF | 7 | 71 (0) | 183 | 2 | 5 / 0 | Paysandu | RSSSF (classificação geral publicada) |
-| 1981 | RSSSF | 7 | 69 (0) | 176 | 0 | 3 / 3 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1981 | RSSSF | 7 | 69 (0) | 176 | 0 | 3 / 3 | Paysandu | RSSSF (classificação geral publicada) |
 | 1982 | RSSSF | 7 | 83 (0) | 205 | 0 | 3 / 3 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 8 | 87 (0) | 221 | 0 | 4 / 1 | Tuna Luso | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF | 8 | 78 (0) | 195 | 0 | 2 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -94,11 +94,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1986 | RSSSF | 7 | 49 (0) | 104 | 0 | 1 / 2 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 10 | 119 (0) | 322 | 0 | 5 / 0 | Paysandu | RSSSF (classificação geral publicada) |
 | 1988 | RSSSF | 9 | 89 (0) | 203 | 0 | 1 / 4 | Tuna Luso | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1989 | RSSSF | 11 | 114 (0) | 306 | 0 | 0 / 3 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF | 11 | 114 (0) | 306 | 0 | 0 / 3 | Remo | RSSSF (classificação geral publicada) |
 | 1990 | RSSSF | 10 | 78 (0) | 196 | 0 | 4 / 0 | Remo | RSSSF (classificação geral publicada) |
-| 1991 | RSSSF | 9 | 84 (0) | 210 | 0 | 2 / 3 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF | 9 | 84 (0) | 210 | 0 | 2 / 3 | Remo | RSSSF (classificação geral publicada) |
 | 1992 | RSSSF | 10 | 36 (0) | 81 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1993 | RSSSF | 11 | 72 (0) | 196 | 0 | 6 / 5 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1993 | RSSSF | 11 | 72 (0) | 196 | 0 | 6 / 5 | Remo | RSSSF (classificação geral publicada) |
 | 1994 | RSSSF | 8 | 28 (0) | 62 | 0 | 0 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF | 8 | 55 (0) | 151 | 0 | 2 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 9 | 84 (0) | 250 | 0 | 1 / 4 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -110,7 +110,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2002 | RSSSF + ogol | 14 | 107 (107) | 289 | 0 | 2 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 14 | 81 (81) | 259 | 204 | 3 / 1 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 14 | 101 (102) | 303 | 267 | 4 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF + ogol | 14 | 103 (103) | 297 | 191 | 4 / 3 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 14 | 103 (103) | 297 | 191 | 4 / 3 | Paysandu | RSSSF (classificação geral publicada) |
 | 2006 | RSSSF + ogol | 14 | 105 (104) | 319 | 208 | 1 / 4 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 14 | 143 (143) | 368 | 172 | 4 / 0 | Remo | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 13 | 134 (134) | 418 | 0 | 2 / 2 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

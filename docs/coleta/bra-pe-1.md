@@ -75,8 +75,8 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 1968 | RSSSF | 8 | 63 (0) | 191 | 0 | 2 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1969 | RSSSF | 8 | 90 (0) | 281 | 0 | 2 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1970 | RSSSF | 8 | 89 (0) | 228 | 0 | 2 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1971 | RSSSF | 6 | 48 (0) | 127 | 0 | 1 / 3 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1972 | RSSSF | 8 | 86 (0) | 228 | 0 | 1 / 2 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1971 | RSSSF | 6 | 48 (0) | 127 | 0 | 1 / 3 | Santa Cruz | RSSSF (classificação geral publicada) |
+| 1972 | RSSSF | 8 | 86 (0) | 228 | 0 | 1 / 2 | Santa Cruz | RSSSF (classificação geral publicada) |
 | 1973 | RSSSF | 8 | 120 (0) | 339 | 0 | 4 / 0 | Santa Cruz | RSSSF (classificação geral publicada) |
 | 1974 | RSSSF | 9 | 104 (0) | 301 | 0 | 0 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 8 | 107 (0) | 307 | 0 | 1 / 3 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -90,7 +90,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 1983 | RSSSF | 11 | 166 (0) | 473 | 0 | 5 / 13 | Santa Cruz | RSSSF (classificação geral publicada) |
 | 1984 | RSSSF | 11 | 155 (0) | 414 | 0 | 0 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF | 11 | 158 (0) | 414 | 0 | 8 / 4 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF | 11 | 114 (0) | 325 | 0 | 9 / 2 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF | 11 | 114 (0) | 325 | 0 | 9 / 2 | Santa Cruz | RSSSF (classificação geral publicada) |
 | 1987 | RSSSF | 11 | 160 (0) | 375 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 10 | 101 (0) | 268 | 0 | 4 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 12 | 143 (0) | 370 | 0 | 4 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -98,7 +98,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 1991 | RSSSF + ogol | 13 | 91 (2) | 286 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF | 9 | 101 (0) | 255 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 9 | 93 (0) | 273 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1994 | RSSSF | 16 | 177 (0) | 512 | 0 | 3 / 6 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF | 16 | 177 (0) | 512 | 0 | 3 / 6 | Sport | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF | 10 | 184 (0) | 571 | 0 | 4 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 9 | 124 (0) | 322 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 12 | 112 (0) | 295 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -116,7 +116,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 2009 | RSSSF + ogol | 12 | 132 (132) | 373 | 0 | 3 / 0 | Sport | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 12 | 144 (144) | 409 | 284 | 3 / 0 | Sport | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 12 | 144 (144) | 378 | 0 | 2 / 0 | Santa Cruz | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 12 | 138 (138) | 357 | 0 | 1 / 1 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 12 | 138 (138) | 357 | 0 | 1 / 1 | Santa Cruz | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 12 | 138 (138) | 380 | 242 | 2 / 6 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 12 | 140 (110) | 311 | 309 | 3 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 12 | 124 (124) | 292 | 292 | 5 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -125,7 +125,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 2018 | RSSSF + ogol | 11 | 64 (64) | 145 | 140 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 10 | 54 (54) | 153 | 146 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 10 | 57 (57) | 134 | 125 | 3 / 0 | Salgueiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2021 | RSSSF + ogol | 10 | 57 (57) | 142 | 0 | 1 / 3 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 10 | 57 (57) | 142 | 0 | 1 / 3 | Náutico | RSSSF (classificação geral publicada) |
 | 2022 | RSSSF + ogol | 10 | 57 (57) | 167 | 0 | 1 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 13 | 84 (84) | 198 | 40 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 10 | 53 (53) | 134 | 0 | 1 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1965,9 +1965,8 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - 4 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 - mando invertido no ogol — RSSSF Petrolina 1-1 Vitória das Tabocas, ogol Vitória das Tabocas 1-1 Petrolina (2020-08-01); fica a RSSSF
 - "os dois 
-últimos são rebaixad" na página, mas Retrô FC joga a edição seguinte: não marcado
-- "os dois 
-últimos são rebaixad" na página, mas Central joga a edição seguinte: não marcado
+últimos são rebaixad" na página, mas Vitória das Tabocas joga a edição seguinte: não marcado
+- rebaixados pela regra escrita na página (os últimos da classificação final): Decisão
 
 ### 2021
 

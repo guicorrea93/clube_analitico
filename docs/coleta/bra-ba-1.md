@@ -56,12 +56,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1940 | RSSSF | 5 | 21 (0) | 116 | 0 | 1 / 0 | Bahia | RSSSF (classificação geral publicada) |
 | 1941 | RSSSF | 5 | 20 (0) | 84 | 0 | 1 / 0 | Galícia | RSSSF (classificação geral publicada) |
 | 1942 | RSSSF | 6 | 29 (0) | 141 | 0 | 0 / 1 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1943 | RSSSF | 6 | 39 (0) | 185 | 0 | 1 / 3 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1943 | RSSSF | 6 | 39 (0) | 185 | 0 | 1 / 3 | Galícia | RSSSF (classificação geral publicada) |
 | 1944 | RSSSF | 6 | 30 (0) | 135 | 0 | 1 / 0 | Bahia | RSSSF (classificação geral publicada) |
-| 1945 | RSSSF | 6 | 48 (0) | 240 | 0 | 2 / 3 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1945 | RSSSF | 6 | 48 (0) | 240 | 0 | 2 / 3 | Bahia | RSSSF (classificação geral publicada) |
 | 1946 | RSSSF | 7 | 48 (0) | 195 | 0 | 3 / 0 | Guarany-BA | RSSSF (classificação geral publicada) |
 | 1947 | RSSSF | 7 | 64 (0) | 295 | 0 | 4 / 0 | Bahia | RSSSF (classificação geral publicada) |
-| 1948 | RSSSF | 7 | 71 (0) | 281 | 0 | 1 / 4 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1948 | RSSSF | 7 | 71 (0) | 281 | 0 | 1 / 4 | Bahia | RSSSF (classificação geral publicada) |
 | 1949 | RSSSF | 7 | 46 (0) | 167 | 0 | 2 / 2 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1950 | RSSSF | 7 | 44 (0) | 167 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1951 | RSSSF | 7 | 64 (0) | 219 | 0 | 0 / 3 | Ypiranga-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -96,7 +96,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1980 | RSSSF | 13 | 191 (0) | 410 | 0 | 0 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF | 12 | 182 (0) | 442 | 0 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1983 | RSSSF | 12 | 191 (0) | 362 | 0 | 6 / 3 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 12 | 191 (0) | 362 | 0 | 6 / 3 | Bahia | RSSSF (classificação geral publicada) |
 | 1984 | RSSSF | 10 | 148 (0) | 307 | 0 | 4 / 4 | Bahia | RSSSF (classificação geral publicada) |
 | 1985 | RSSSF | 12 | 154 (0) | 327 | 0 | 2 / 5 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 12 | 148 (0) | 325 | 0 | 5 / 1 | Bahia | RSSSF (classificação geral publicada) |
@@ -122,7 +122,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2006 | RSSSF + ogol | 12 | 162 (162) | 515 | 0 | 1 / 5 | Colo Colo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 144 (144) | 460 | 0 | 1 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 12 | 144 (144) | 428 | 0 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 12 | 138 (138) | 392 | 284 | 1 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 12 | 138 (138) | 392 | 284 | 1 / 0 | Vitória | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 12 | 114 (114) | 319 | 282 | 4 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | RSSSF + ogol | 12 | 114 (114) | 316 | 7 | 6 / 0 | Bahia de Feira | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 12 | 140 (140) | 405 | 313 | 1 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

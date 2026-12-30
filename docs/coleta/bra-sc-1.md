@@ -101,8 +101,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF + ogol | 12 | 90 (90) | 271 | 268 | 4 / 0 | Criciúma | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 12 | 90 (90) | 289 | 0 | 3 / 1 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 134 (134) | 433 | 422 | 2 / 1 | Chapecoense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2008 | RSSSF + ogol | 12 | 134 (134) | 476 | 0 | 1 / 2 | Figueirense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 10 | 104 (104) | 328 | 0 | 4 / 1 | Avaí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 12 | 134 (134) | 476 | 0 | 1 / 2 | Figueirense | RSSSF (classificação geral publicada) |
+| 2009 | RSSSF + ogol | 10 | 104 (104) | 328 | 0 | 4 / 1 | Avaí | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 98 (98) | 309 | 309 | 2 / 2 | Avaí | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 98 (98) | 315 | 2 | 2 / 2 | Chapecoense | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 10 | 96 (96) | 323 | 0 | 4 / 0 | Avaí | RSSSF (classificação geral publicada) |
@@ -2061,8 +2061,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Primeira fase: Marcílio Dias -6 ponto(s) (tabela da página: 2 pontos com 2 V e 2 E; punição ou bônus)
 - Primeira fase: Avaí -6 ponto(s) (tabela da página: 1 pontos com 1 V e 4 E; punição ou bônus)
 - Segunda fase: Joinville -4 ponto(s) (tabela da página: 19 pontos com 7 V e 2 E; punição ou bônus)
-- "Os dois últimos são rebaixad" na página, mas Metropolitano joga a edição seguinte: não marcado
-- "Os dois últimos são rebaixad" na página, mas Criciúma joga a edição seguinte: não marcado
+- "Os dois últimos são rebaixad" na página, mas Avaí joga a edição seguinte: não marcado
+- rebaixados pela regra escrita na página (os últimos da classificação final): Marcílio Dias
 
 ### 2016
 

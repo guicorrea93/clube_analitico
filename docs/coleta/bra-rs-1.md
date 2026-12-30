@@ -88,7 +88,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1984 | RSSSF + ogol | 14 | 344 (344) | 601 | 0 | 4 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF + ogol | 14 | 182 (182) | 364 | 0 | 2 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF + ogol | 14 | 194 (194) | 425 | 0 | 2 / 2 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1987 | RSSSF + ogol | 14 | 237 (237) | 457 | 0 | 1 / 6 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF + ogol | 14 | 237 (237) | 457 | 0 | 1 / 6 | Grêmio | RSSSF (classificação geral publicada) |
 | 1988 | RSSSF + ogol | 14 | 183 (127) | 349 | 5 | 3 / 5 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF + ogol | 14 | 189 (133) | 392 | 0 | 0 / 18 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF + ogol | 14 | 197 (195) | 404 | 0 | 1 / 7 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -2608,6 +2608,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Primeira fase / Grupo 2: Palmeirense tabela [26, 5, 6, 15, 25, 52] jogos [26, 5, 6, 15, 24, 51] — placar diverge entre RSSSF e ogol em Palmeirense x São Gabriel (None-None x 1-0) e nenhuma das versões fecha com a tabela; fica a RSSSF
 - Primeira fase / Grupo 2: Palmeirense com 19 pontos na tabela (-2), mas a linha não fecha com os jogos lidos: sem ajuste
 - Primeira fase / Grupo 2: São Luiz -1 ponto(s) (tabela da página: 17 pontos com 4 V e 6 E; punição ou bônus)
+- Primeira fase: Palmeirense -2 ponto(s) (AJUSTE_MANUAL)
 
 ### 2004
 

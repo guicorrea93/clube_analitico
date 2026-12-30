@@ -89,6 +89,10 @@ class Jogo:
     publico: int | None = None   # quando a página traz ("att: 18.865", 2005)
 
 
+_CLASSIFICACAO_FINAL = re.compile(r"(?i)final\s+(?:standings|table|placings|classification)|classifica[çc][ãa]o\s+"
+                                  r"(?:final|geral)|overall\s+(?:table|standings|classification)")
+
+
 @dataclass
 class Tabela:
     fase: str
@@ -96,6 +100,14 @@ class Tabela:
     titulo: str
     linhas: list[dict] = field(default_factory=list)
     linha: int = 0
+    # a classificação final que a página publica ("Final standings:" no título ou no lugar da fase, CE 2009): o importador
+    # dá a ordem da página (D-263 e D-74; RC5-014); a fase é traduzida depois
+    classificacao_final: bool = False
+
+    def __post_init__(self):
+        self.classificacao_final = bool(_CLASSIFICACAO_FINAL.search(f"{self.fase or ''} | {self.titulo or ''}"))
+
+
 
 
 CABECA_TABELA = re.compile(r"^\s*(?P<pos>\d{1,2})\s*(?:[.\-*)]\s*|\s+|(?=[^\d\s]))(?P<nome>[^\d\s|][^\d|]*?)\s+(?P<nums>-?\d[\d\s\-|]*)")
@@ -470,7 +482,9 @@ def nota_em_coluna(t: str) -> str:
                 continue
             aberta = None
         saida.append(l)
-        if re.search(r"\s\d{1,2}\s*[-x]\s*\d{1,2}\s", l) and (l.count("[") > l.count("]") or l.count("(") > l.count(")")):
+        # (também a linha de W.O., sem placar: "Auto Esporte  awd  Santos  [points awarded to Santos, ..."; PB 1974, RC5-432)
+        if re.search(r"\s\d{1,2}\s*[-x]\s*\d{1,2}\s|\s(?:awd|wo|dns)\s", l, re.I) and \
+                (l.count("[") > l.count("]") or l.count("(") > l.count(")")):
             aberta = len(saida) - 1
     return "\n".join(saida)
 

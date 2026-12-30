@@ -88,9 +88,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1960 | RSSSF | 10 | 51 (0) | 242 | 0 | 3 / 0 | River-PI | RSSSF (classificação geral publicada) |
 | 1961 | RSSSF | 10 | 60 (0) | 179 | 0 | 1 / 2 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1962 | RSSSF | 7 | 48 (0) | 152 | 0 | 3 / 0 | River-PI | RSSSF (classificação geral publicada) |
-| 1963 | RSSSF | 7 | 59 (0) | 177 | 3 | 0 / 3 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1963 | RSSSF | 7 | 59 (0) | 177 | 3 | 0 / 3 | River-PI | RSSSF (classificação geral publicada) |
 | 1964 | RSSSF | 7 | 58 (0) | 169 | 0 | 5 / 1 | Flamengo-PI | RSSSF (classificação geral publicada) |
-| 1965 | RSSSF | 7 | 57 (0) | 169 | 0 | 3 / 2 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1965 | RSSSF | 7 | 57 (0) | 169 | 0 | 3 / 2 | Flamengo-PI | RSSSF (classificação geral publicada) |
 | 1966 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1967 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1968 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -99,7 +99,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1971 | RSSSF | 6 | 39 (0) | 131 | 0 | 5 / 0 | Flamengo-PI | RSSSF (classificação geral publicada) |
 | 1972 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1973 | RSSSF | 6 | 48 (0) | 117 | 0 | 2 / 1 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 6 | 59 (0) | 160 | 0 | 3 / 2 | Tiradentes-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF | 6 | 59 (0) | 160 | 0 | 3 / 2 | Tiradentes-PI | RSSSF (classificação geral publicada) |
 | 1975 | RSSSF | 9 | 78 (0) | 270 | 0 | 5 / 0 | Tiradentes-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 | RSSSF | 8 | 64 (0) | 205 | 205 | 15 / 2 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 8 | 100 (0) | 302 | 0 | 6 / 0 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -111,11 +111,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1983 | RSSSF | 8 | 117 (0) | 324 | 0 | 5 / 2 | Auto Esporte-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1984 | RSSSF | 8 | 95 (0) | 278 | 0 | 7 / 0 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1986 | RSSSF | 8 | 67 (0) | 163 | 0 | 1 / 4 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF | 8 | 67 (0) | 163 | 0 | 1 / 4 | Flamengo-PI | RSSSF (classificação geral publicada) |
 | 1987 | RSSSF | 8 | 70 (0) | 135 | 0 | 4 / 0 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF | 10 | 78 (0) | 159 | 0 | 6 / 0 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 10 | 54 (0) | 123 | 0 | 3 / 0 | River-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1990 | RSSSF | 10 | 61 (0) | 134 | 0 | 4 / 1 | Tiradentes-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF | 10 | 61 (0) | 134 | 0 | 4 / 1 | Tiradentes-PI | RSSSF (classificação geral publicada) |
 | 1991 | RSSSF | 12 | 146 (0) | 299 | 0 | 2 / 0 | Picos | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -133,9 +133,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2005 | RSSSF + ogol | 8 | 70 (70) | 185 | 60 | 2 / 1 | Parnaíba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 10 | 70 (70) | 155 | 21 | 4 / 0 | Parnaíba | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 8 | 62 (62) | 157 | 0 | 2 / 0 | River-PI | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 8 | 62 (62) | 157 | 0 | 0 / 2 | Barras | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 8 | 62 (62) | 157 | 0 | 0 / 2 | Barras | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 12 | 100 (100) | 291 | 0 | 6 / 1 | Flamengo-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2010 | RSSSF + ogol | 9 | 84 (84) | 224 | 183 | 2 / 1 | Comercial-PI | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF + ogol | 9 | 84 (84) | 224 | 183 | 2 / 1 | Comercial-PI | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 9 | 86 (86) | 223 | 0 | 3 / 0 | 4 de Julho | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 8 | 62 (62) | 174 | 0 | 2 / 0 | Parnaíba | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 8 | 62 (62) | 181 | 0 | 2 / 0 | Parnaíba | RSSSF (classificação geral publicada) |

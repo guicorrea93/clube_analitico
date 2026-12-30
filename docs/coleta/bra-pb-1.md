@@ -37,12 +37,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1934 | RSSSF | 5 | 14 (0) | 20 | 0 | 0 / 0 | Cabo Branco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1935 | RSSSF | 6 | 22 (0) | 23 | 0 | 0 / 2 | Palmeiras-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1936 | RSSSF | 6 | 30 (0) | 125 | 0 | 1 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
-| 1937 | RSSSF | 7 | 47 (0) | 135 | 0 | 0 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1938 | RSSSF | 7 | 44 (0) | 161 | 0 | 1 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1937 | RSSSF | 7 | 47 (0) | 135 | 0 | 0 / 2 | Botafogo-PB | RSSSF (classificação geral publicada) |
+| 1938 | RSSSF | 7 | 44 (0) | 161 | 0 | 1 / 2 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1939 | RSSSF | 8 | 20 (0) | 94 | 0 | 0 / 1 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1940 | RSSSF | 6 | 31 (0) | 170 | 0 | 2 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1940 | RSSSF | 6 | 31 (0) | 170 | 0 | 2 / 1 | Treze | RSSSF (classificação geral publicada) |
 | 1941 | RSSSF | 6 | 29 (0) | 149 | 0 | 0 / 3 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1942 | RSSSF | 5 | 18 (0) | 79 | 0 | 2 / 1 | Astréa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1942 | RSSSF | 5 | 18 (0) | 79 | 0 | 2 / 1 | Astréa | RSSSF (classificação geral publicada) |
 | 1943 | RSSSF | 4 | 9 (0) | 61 | 0 | 5 / 0 | Astréa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1944 | RSSSF | 8 | 29 (0) | 131 | 0 | 1 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1945 | RSSSF | 5 | 21 (0) | 105 | 0 | 3 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
@@ -55,11 +55,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1953 | RSSSF | 5 | 19 (0) | 72 | 0 | 0 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 | RSSSF | 6 | 15 (0) | 72 | 0 | 1 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1955 | RSSSF | 6 | 19 (0) | 74 | 0 | 3 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
-| 1956 | RSSSF | 6 | 30 (0) | 109 | 0 | 1 / 3 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1956 | RSSSF | 6 | 30 (0) | 109 | 0 | 1 / 3 | Auto Esporte | RSSSF (classificação geral publicada) |
 | 1957 | RSSSF | 5 | 20 (0) | 76 | 0 | 0 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1958 | RSSSF | 7 | 37 (0) | 130 | 0 | 2 / 1 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1959 | RSSSF | 8 | 53 (0) | 174 | 0 | 2 / 1 | Estrela do Mar-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1960 | RSSSF | 8 | 58 (0) | 208 | 0 | 1 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1958 | RSSSF | 7 | 37 (0) | 130 | 0 | 2 / 1 | Auto Esporte | RSSSF (classificação geral publicada) |
+| 1959 | RSSSF | 8 | 53 (0) | 174 | 0 | 2 / 1 | Estrela do Mar-PB | RSSSF (classificação geral publicada) |
+| 1960 | RSSSF | 8 | 58 (0) | 208 | 0 | 1 / 2 | Campinense | RSSSF (classificação geral publicada) |
 | 1961 | RSSSF | 6 | 32 (0) | 121 | 0 | 3 / 0 | Campinense | RSSSF (classificação geral publicada) |
 | 1962 | RSSSF | 8 | 58 (0) | 204 | 3 | 3 / 0 | Campinense | RSSSF (classificação geral publicada) |
 | 1963 | RSSSF | 7 | 45 (0) | 152 | 0 | 3 / 0 | Campinense | RSSSF (classificação geral publicada) |
@@ -67,44 +67,44 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1965 | RSSSF | 10 | 106 (0) | 341 | 0 | 0 / 3 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1966 | RSSSF | 8 | 56 (0) | 168 | 0 | 3 / 0 | Treze | RSSSF (classificação geral publicada) |
 | 1967 | RSSSF | 8 | 68 (0) | 204 | 0 | 2 / 1 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1968 | RSSSF | 8 | 91 (0) | 297 | 0 | 2 / 3 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1968 | RSSSF | 8 | 91 (0) | 297 | 0 | 2 / 3 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1969 | RSSSF | 8 | 51 (0) | 199 | 0 | 5 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1970 | RSSSF | 7 | 44 (0) | 160 | 0 | 4 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1971 | RSSSF | 8 | 61 (0) | 185 | 0 | 4 / 0 | Campinense | RSSSF (classificação geral publicada) |
-| 1972 | RSSSF | 9 | 80 (0) | 227 | 0 | 2 / 4 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1972 | RSSSF | 9 | 80 (0) | 226 | 0 | 3 / 3 | Campinense | RSSSF (classificação geral publicada) |
 | 1973 | RSSSF | 8 | 61 (0) | 163 | 0 | 2 / 0 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1974 | RSSSF | 10 | 103 (0) | 242 | 2 | 1 / 3 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF | 10 | 104 (0) | 246 | 2 | 1 / 3 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 11 | 108 (0) | 284 | 0 | 3 / 0 | Treze | RSSSF (classificação geral publicada) |
 | 1976 | RSSSF | 13 | 115 (0) | 349 | 0 | 2 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 12 | 103 (0) | 269 | 0 | 5 / 1 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 6 | 45 (0) | 129 | 0 | 4 / 0 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1979 | RSSSF | 10 | 125 (0) | 368 | 0 | 8 / 2 | Campinense | RSSSF (classificação geral publicada) |
-| 1980 | RSSSF | 9 | 99 (0) | 236 | 0 | 5 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1981 | RSSSF | 9 | 146 (0) | 422 | 0 | 5 / 2 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1982 | RSSSF | 10 | 175 (0) | 483 | 0 | 3 / 4 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1983 | RSSSF | 10 | 223 (0) | 657 | 0 | 1 / 4 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF | 9 | 99 (0) | 236 | 0 | 5 / 2 | Campinense | RSSSF (classificação geral publicada) |
+| 1981 | RSSSF | 9 | 146 (0) | 422 | 0 | 5 / 2 | Treze | RSSSF (classificação geral publicada) |
+| 1982 | RSSSF | 10 | 175 (0) | 483 | 0 | 3 / 4 | Treze | RSSSF (classificação geral publicada) |
+| 1983 | RSSSF | 10 | 223 (0) | 657 | 0 | 1 / 4 | Treze | RSSSF (classificação geral publicada) |
 | 1984 | RSSSF | 10 | 145 (0) | 375 | 0 | 1 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF | 10 | 106 (0) | 270 | 0 | 1 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF | 10 | 106 (0) | 270 | 0 | 1 / 2 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1987 | RSSSF | 10 | 136 (0) | 342 | 0 | 1 / 2 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1988 | RSSSF | 10 | 115 (0) | 280 | 0 | 4 / 4 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 10 | 115 (0) | 280 | 0 | 4 / 4 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1989 | RSSSF | 10 | 216 (0) | 524 | 0 | 6 / 0 | Treze | RSSSF (classificação geral publicada) |
 | 1990 | RSSSF | 10 | 102 (0) | 238 | 0 | 5 / 0 | Auto Esporte | RSSSF (classificação geral publicada) |
 | 1991 | RSSSF | 10 | 144 (0) | 317 | 0 | 4 / 0 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1992 | RSSSF | 12 | 269 (0) | 721 | 0 | 3 / 2 | Auto Esporte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF | 12 | 269 (0) | 721 | 0 | 3 / 2 | Auto Esporte | RSSSF (classificação geral publicada) |
 | 1993 | RSSSF | 12 | 294 (0) | 704 | 4 | 7 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 12 | 234 (0) | 492 | 0 | 5 / 5 | Sousa | RSSSF (classificação geral publicada) |
-| 1995 | RSSSF | 12 | 156 (0) | 410 | 0 | 4 / 5 | Santa Cruz-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF | 13 | 161 (0) | 402 | 0 | 2 / 2 | Santa Cruz-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 15 | 204 (0) | 481 | 0 | 7 / 2 | Confiança-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF | 12 | 216 (0) | 562 | 0 | 0 / 4 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF | 12 | 156 (0) | 410 | 0 | 4 / 5 | Santa Cruz-PB | RSSSF (classificação geral publicada) |
+| 1996 | RSSSF | 13 | 162 (0) | 403 | 0 | 2 / 2 | Santa Cruz-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 15 | 204 (0) | 481 | 0 | 7 / 2 | Confiança-PB | RSSSF (classificação geral publicada) |
+| 1998 | RSSSF | 12 | 216 (0) | 562 | 0 | 0 / 4 | Botafogo-PB | RSSSF (classificação geral publicada) |
 | 1999 | RSSSF | 16 | 232 (0) | 664 | 0 | 2 / 2 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 10 | 102 (0) | 273 | 0 | 1 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 102 (102) | 296 | 0 | 0 / 3 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 15 | 88 (88) | 277 | 0 | 3 / 1 | Atlético-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 104 (104) | 340 | 171 | 2 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 9 | 86 (86) | 260 | 175 | 2 / 1 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 9 | 86 (86) | 260 | 175 | 2 / 1 | Campinense | RSSSF (classificação geral publicada) |
 | 2005 | RSSSF + ogol | 8 | 68 (68) | 230 | 230 | 2 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 9 | 86 (86) | 246 | 0 | 1 / 2 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 9 | 86 (86) | 246 | 0 | 1 / 2 | Treze | RSSSF (classificação geral publicada) |
 | 2007 | RSSSF + ogol | 10 | 104 (104) | 356 | 0 | 1 / 2 | Nacional-PB | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 10 | 104 (104) | 322 | 0 | 1 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 8 | 70 (70) | 188 | 0 | 3 / 0 | Sousa | RSSSF (classificação geral publicada) |
@@ -118,9 +118,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2017 | RSSSF + ogol | 10 | 96 (96) | 213 | 207 | 4 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2018 | RSSSF + ogol | 10 | 72 (71) | 157 | 152 | 8 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2019 | RSSSF + ogol | 10 | 56 (56) | 136 | 136 | 5 / 0 | Botafogo-PB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2020 | RSSSF + ogol | 10 | 56 (56) | 128 | 126 | 2 / 1 | Treze | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 10 | 56 (56) | 128 | 126 | 2 / 1 | Treze | RSSSF (classificação geral publicada) |
 | 2021 | RSSSF + ogol | 8 | 34 (34) | 64 | 0 | 1 / 0 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 10 | 48 (48) | 137 | 122 | 1 / 2 | Campinense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 10 | 48 (48) | 137 | 122 | 1 / 2 | Campinense | RSSSF (classificação geral publicada) |
 | 2023 | RSSSF + ogol | 10 | 51 (51) | 106 | 0 | 1 / 1 | Treze | RSSSF (classificação geral publicada) |
 | 2024 | RSSSF + ogol | 10 | 51 (51) | 108 | 0 | 1 / 0 | Sousa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2025 | ogol | 10 | 51 (51) | 146 | 0 | 0 / 0 | Sousa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -715,19 +715,15 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1972
 
-- tabela publicada x jogos — 1º Turno / -: Botafogo-PB tabela [8, 7, 1, 0, 17, 5] jogos [9, 7, 1, 1, 17, 6] — a tabela conta 8 jogos e as fontes trazem 9
-- tabela publicada x jogos — 1º Turno / -: Campinense tabela [8, 4, 2, 2, 17, 8] jogos [9, 5, 2, 2, 18, 8] — a tabela conta 8 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / -: Campinense tabela [5, 3, 1, 1, 10, 4] jogos [10, 4, 4, 2, 14, 8] — a tabela conta 5 jogos e as fontes trazem 10
+- tabela publicada x jogos — 2º Turno / -: Campinense tabela [5, 3, 1, 1, 10, 4] jogos [9, 4, 3, 2, 14, 8] — a tabela conta 5 jogos e as fontes trazem 9
 - tabela publicada x jogos — 2º Turno / -: Botafogo-PB tabela [5, 3, 1, 1, 8, 3] jogos [9, 4, 2, 3, 12, 9] — a tabela conta 5 jogos e as fontes trazem 9
 - tabela publicada x jogos — 2º Turno / -: Treze tabela [5, 2, 3, 0, 8, 3] jogos [9, 4, 4, 1, 13, 6] — a tabela conta 5 jogos e as fontes trazem 9
-- tabela publicada x jogos — 2º Turno / -: Guarabira EC tabela [5, 2, 0, 3, 7, 10] jogos [6, 2, 1, 3, 7, 10] — a tabela conta 5 jogos e as fontes trazem 6
 - tabela publicada x jogos — Desempate / -: Treze tabela [4, 2, 1, 1, 5, 3] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Desempate / -: Campinense tabela [4, 1, 2, 1, 4, 4] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
 - tabela publicada x jogos — Desempate / -: Botafogo-PB tabela [4, 1, 1, 2, 4, 6] jogos None — o clube não aparece nos jogos desse bloco (tabela de outra fase ou grupo da página)
-- tabela publicada x jogos — Fase final / -: Campinense tabela [22, 14, 5, 3, 49, 16] jogos [28, 16, 8, 4, 54, 20] — a tabela conta 22 jogos e as fontes trazem 28
+- tabela publicada x jogos — Fase final / -: Campinense tabela [22, 14, 5, 3, 49, 16] jogos [26, 15, 7, 4, 53, 20] — a tabela conta 22 jogos e as fontes trazem 26
 - tabela publicada x jogos — Fase final / -: Treze tabela [22, 10, 7, 5, 44, 25] jogos [26, 12, 8, 6, 49, 28] — a tabela conta 22 jogos e as fontes trazem 26
-- tabela publicada x jogos — Fase final / -: Botafogo-PB tabela [22, 13, 5, 4, 39, 18] jogos [27, 14, 6, 7, 43, 25] — a tabela conta 22 jogos e as fontes trazem 27
-- tabela publicada x jogos — Fase final / -: Guarabira EC tabela [18, 4, 3, 11, 20, 39] jogos [19, 4, 4, 11, 20, 39] — a tabela conta 18 jogos e as fontes trazem 19
+- tabela publicada x jogos — Fase final / -: Botafogo-PB tabela [22, 13, 5, 4, 39, 18] jogos [26, 14, 6, 6, 43, 24] — a tabela conta 22 jogos e as fontes trazem 26
 - jogo anulado ou cancelado fica de fora: Guarabira 1-0 Auto Esporte (1972-02-28) [annulled]
 - jogo anulado ou cancelado fica de fora: Treze 0-2 Botafogo (1972-08-02) [Match ended at 62' after pitch invasion and after the referee was assaulted by Zé Luiz (Treze). Match annulled and rescheduled to May 27, 1963]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Santos
@@ -744,9 +740,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1974
 
-- tabela publicada x jogos — Primeira fase / -: Treze tabela [9, 4, 4, 1, 19, 8] jogos [8, 3, 4, 1, 15, 8] — a tabela conta 9 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / -: Auto Esporte tabela [9, 4, 2, 3, 12, 6] jogos [9, 4, 2, 3, 11, 6] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — Primeira fase / -: Botafogo (Cajazeiras) tabela [9, 4, 2, 3, 10, 10] jogos [8, 4, 2, 2, 10, 6] — a tabela conta 9 jogos e as fontes trazem 8
 - tabela publicada x jogos — Primeira fase / -: Santos-PB tabela [9, 3, 0, 6, 8, 17] jogos [9, 4, 0, 5, 8, 16] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Campinense tabela [7, 6, 1, 0, 8, 2] jogos [7, 5, 2, 0, 8, 2] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Segunda fase / -: Treze tabela [7, 3, 3, 1, 6, 5] jogos [7, 3, 3, 1, 5, 3] — há jogo do clube sem conferência no ogol
@@ -1038,14 +1032,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1996
 
-- tabela publicada x jogos — 1º Turno / -: Conceição tabela [12, 5, 5, 2, 14, 11] jogos [10, 3, 5, 2, 13, 11] — a tabela conta 12 jogos e as fontes trazem 10
+- tabela publicada x jogos — 1º Turno / -: Conceição tabela [12, 5, 5, 2, 14, 11] jogos [11, 4, 5, 2, 14, 11] — a tabela conta 12 jogos e as fontes trazem 11
 - tabela publicada x jogos — 1º Turno / -: Botafogo-PB tabela [12, 4, 3, 5, 14, 14] jogos [12, 4, 3, 5, 13, 14] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 1º Turno / -: Atalaia tabela [12, 2, 6, 4, 7, 11] jogos [12, 2, 6, 4, 7, 10] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 1º Turno / -: Auto Esporte tabela [12, 2, 2, 8, 12, 28] jogos [11, 2, 2, 7, 12, 27] — a tabela conta 12 jogos e as fontes trazem 11
 - tabela publicada x jogos — 1º Turno / -: Guarabira EC tabela [12, 1, 1, 10, 3, 18] jogos [11, 1, 1, 9, 3, 18] — a tabela conta 12 jogos e as fontes trazem 11
 - tabela publicada x jogos — 2º Turno / -: Botafogo-PB tabela [24, 11, 7, 6, 37, 22] jogos [24, 11, 7, 6, 36, 22] — há jogo do clube sem conferência no ogol
-- tabela publicada x jogos — 2º Turno / -: Conceição tabela [24, 11, 7, 6, 32, 24] jogos [22, 9, 7, 6, 31, 24] — a tabela conta 24 jogos e as fontes trazem 22
-- tabela publicada x jogos — 2º Turno / -: Auto Esporte tabela [24, 7, 4, 13, 28, 49] jogos [23, 7, 4, 12, 28, 48] — a tabela conta 24 jogos e as fontes trazem 23
+- tabela publicada x jogos — 2º Turno / -: Conceição tabela [24, 11, 7, 6, 32, 24] jogos [23, 10, 7, 6, 32, 24] — a tabela conta 24 jogos e as fontes trazem 23
 - tabela publicada x jogos — 2º Turno / -: Atlético-PB tabela [24, 6, 6, 12, 48, 22] jogos [24, 6, 6, 12, 18, 32] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Atalaia tabela [24, 4, 11, 9, 20, 31] jogos [24, 4, 11, 9, 20, 30] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — 2º Turno / -: Guarabira EC tabela [24, 3, 4, 17, 12, 41] jogos [23, 3, 4, 16, 12, 41] — a tabela conta 24 jogos e as fontes trazem 23

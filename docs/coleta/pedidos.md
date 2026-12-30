@@ -4243,3 +4243,34 @@ Seridoense: a página "Potyguar(CN) e Globo foram rebaixados"), SC 2016 (+Guaran
 vitórias, saldo, gols pró)"). Teste de carga: OK nas 27.
 
 **Agente 1:** ainda não recarregar (esperam os médios e os baixos e a reconferência); SP e TO já liberados pela revisão.
+
+## Parecer da revisão de 29/12 (2º, Brasil): parte 2, os médios — 30/12/2026
+
+Nenhum campeão ou vice muda nesta parte.
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-014, BRPI1-018, BRAC1-007 (D-02 A) | feito | os pontos da última fase só ordenam quem chegou à fase final; quem caiu antes fica pela campanha toda (e pelos pontos por jogo só no caso da D-247). CE 2004 Limoeiro 3º; AC 2000, 2004 e os outros do BRAC1-007 pela campanha |
+| RC5-014 (CE 2009, 2011), D-263 (4), D-74 | feito | a classificação final que a página publica ("Final standings", "Classificação final", "Overall table") vale mesmo quando os números não fecham com os jogos (com o campeão e o vice no topo, como antes): o leitor comum marca a tabela (`Tabela.classificacao_final`, também quando o título está no lugar da fase). CE 2009 Ferroviário 3º, CE 2011 Fortaleza 3º; também RN 1970 Alecrim 3º, RN 1972 América 3º, PR 1985 Coritiba 3º |
+| RC5-014 (CE 1994, 1948), BRPI1-018 (PI 1961, 1963) | não feito | a página não publica a classificação final e, no CE 1994, as finais de turno seguem gravadas como "Semifinal" e "Fase final" (o leitor de turnos do CE existe, mas não está ligado: 12 páginas, 1973 a 2011, para a próxima parte, com a reconferência); PI 1961 e 1963 têm a fase final de liga (Auto Esporte com mais pontos nela) |
+| RC5-435 | feito | RN 1989, PB 1934, 1953, 1959 e MA 2007 como a tabela final (a ordem da D-263); RN 1970: o desempate do 4º lugar do 1º turno é "Desempate da vaga" (não é fase alcançada): Alecrim 3º, Riachuelo 4º |
+| RC5-437 | feito | SE 1945, 1956 e 1958: os finalistas da Divisão Principal à frente (as chaves do interior não contam como grupo de liga) |
+| RC5-438, 439, 440, 441 | feito | DF 1973 Atlético 3º e Serviço Gráfico 7º; DF 2013 Ceilândia 3º; RO 1975 Ypiranga 3º e Ferroviário 6º; RO 1976 São Domingos 5º; RO 2023 Real Ariquemes 3º; PI 1990 4 de Julho 4º; PI 2006 4 de Julho 3º; AP 2009 São Paulo 4º; AP 2011 Oratório 3º |
+| RC5-446 | feito | as vitórias voltam a desempatar antes do saldo (a ordem da D-263): MG 1934 Retiro 5º, BA 1960 Leônico 3º, BA 2025 Jequié 7º, CE 2006 Quixadá 5º e Atlético Cearense 7º |
+| RC5-427 (RS 2003) | feito | Palmeirense -2 (19 pontos), `AJUSTE_MANUAL` com a nota: a tabela da página não fecha sem ele |
+| RC5-432 | feito | a nota que continua à direita do jogo de baixo não engole o jogo (`NOTA_EM_COLUNA` ligado no RN e no PB; o leitor comum também abre a nota numa linha de W.O.): voltam RN 1972 Força e Luz 2-3 Alecrim, PB 1974 Treze 4-0 Botafogo (Cajazeiras) e PB 1996 Conceição 1-0 Auto Esporte |
+| RC5-433 | feito | RN 1972 Força e Luz x ABC de 21/05, PB 1972 Botafogo x Campinense de 07/05 e Guarabira x Campinense de 28/05: "abd", sem gols (vale o jogo refeito), como o BRPI1-006 |
+| RC5-365 (SE 1997) | feito | Vasco-SE sem o +3 (34 pontos; `SEM_AJUSTE`) |
+| RC5-279 | feito | AL 1927: os dois W.O. contra o Flamengo-AL sem data (a correção da página aceita "W0-0" e o CRLF); AL 2008: as voltas das semifinais do 2º turno sem data (a página dá 13/04, o dia da rodada 10 em que o CSA joga com o CRB; o ogol, 20/04, o dia da 2ª final) |
+| BRAC1-007 (AC 2003) | feito | a "Second Stage" é o 2º turno (alcance de turno): Independência 5º (13) e Andirá 7º (6) |
+| RC5-371 (AP) | feito | o pódio das 8 edições da D-194 não repete a frase do vice (fica a nota da D-194) |
+
+**Terceiros que mudam contra o site (6121ddd97; RN e RO contra dfd9b513), partes 1 e 2 (72):** AC 2000 Andirá-AC -> Atlético-AC; AC 2004 Independência -> Vasco da Gama-AC; AL 2016 Coruripe -> Murici; AM 2002 São Raimundo -> Fast-AM; AP 1976 Macapá -> Amapá; AP 1993 Independente-AP -> Ypiranga-AP; BA 1948 Ypiranga-BA -> Vitória; BA 1997 Juazeiro -> São Francisco 1996; BA 2000 Camaçari -> Juazeiro; CE 1948 Gentilândia -> Fortaleza; CE 1977 Icasa -> Ferroviário-CE; CE 2004 Atlético Cearense -> Limoeiro; CE 2009 Guarany -> Ferroviário-CE; CE 2010 Horizonte -> Guarany; CE 2011 Horizonte -> Fortaleza; DF 2009 Dom Pedro -> Real Brasília; GO 1974 Independente-GO -> Vila Nova-GO; GO 1992 Vila Nova-GO -> Atlético-GO; GO 1995 CRAC -> Rio Verde-GO; GO 1999 Atlético-GO -> Anapolina; MA 1974 Sampaio Corrêa -> Ferroviário-MA; MA 1985 Maranhão -> Imperatriz; MA 2022 IAPE -> Moto Club; MG 1941 América-MG -> Cruzeiro; MG 1985 Valeriodoce -> América-MG; MG 1988 Esportivo-MG -> Fabril; MG 1999 Cruzeiro -> Democrata-GV; MG 2000 América-MG -> Ipatinga; MS 1985 Ubiratan -> Douradense; MT 1942 Mixto -> Paulistano-MT; MT 1979 Dom Bosco-MT -> União-MT; PA 1981 Izabelense -> Tuna Luso; PA 1998 Tuna Luso -> Bragantino-PA; PA 2003 Paysandu -> Águia; PA 2016 Remo -> São Raimundo-PA; PB 1940 Felipeia -> Auto Esporte; PB 1997 Treze -> Atlético-PB; PB 1998 Atlético-PB -> Treze; PE 1917 Torre -> Casa Forte; PE 1994 Ypiranga-PE -> Santa Cruz; PE 2000 Santo Amaro-PE -> Náutico; PR 1921 Internacional-PR -> Água Verde; PR 1926 Athletico-PR -> Coritiba; PR 1940 Coritiba -> Britânia; PR 1965 Coritiba -> Londrina; PR 1981 Matsubara -> Athletico-PR; PR 1983 União Bandeirante -> Londrina; PR 1985 União Bandeirante -> Coritiba; PR 1998 Iraty -> Paraná; RJ 1997 Fluminense -> Flamengo; RJ 2006 Americano-RJ -> América-RJ; RN 1943 Atlético Potiguar -> ABC; RN 1966 Riachuelo-RN -> América-RN; RN 1970 Ferroviário-RN -> Alecrim; RN 1972 Força e Luz-RN -> América-RN; RN 2013 ABC -> ASSU; RN 2014 Alecrim -> ABC; RN 2017 Potiguar -> América-RN; RO 2003 Ji-Paraná -> Guajará; RS 1978 Caxias -> Esportivo-RS; RS 2000 Internacional -> 15 de Novembro; RS 2001 Caxias -> Pelotas; RS 2002 Juventude -> São Gabriel; SC 1977 Criciúma -> Joinville; SC 2007 Avaí -> Hermann Aichinger; SC 2013 Avaí -> Figueirense; SC 2016 Figueirense -> Criciúma; SC 2022 Figueirense -> Hercílio Luz; SE 1974 Cotinguiba -> Itabaiana; SE 1997 Olímpico-SE -> Sergipe; SE 1999 Lagartense -> Coritiba-SE; SE 2002 Sergipe -> Guarany-SE.
+
+Rebaixados que mudam contra o site: AL 2025 (+Igaci), BA 2022 (+Vitória da Conquista), PE 2020 (+Decisão), RN 2026 (+Potyguar
+Seridoense), SC 2015 (+Marcílio Dias), SC 2016 (+Guarani-SC); DF e MG só os nomes. PE 2020 e SC 2015 são do RC5-430 (parte 3).
+
+**partida_id que mudam de jogo (contra d372daa31):** PB 1972 (2: os refeitos sem gols), 1974 (79) e 1996 (118) (os jogos que
+voltaram); RN 1970 (13: a fase do desempate) e 1972 (9: o jogo que voltou e o refeito). Teste de carga: OK nas 27.
+
+**Agente 1:** ainda não recarregar (falta a parte 3 e a reconferência).

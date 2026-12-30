@@ -577,8 +577,10 @@ FASE_ANO: dict[str, dict[str, str]] = {
     # 1996: dois turnos, cada um com a sua final, e o hexagonal final ("THIRD STAGE"), que dá o campeão
     "1996": {"3. Turno": "Fase final"},
     # 2003: o desempate do 1º turno (BRAC1-006)
+    # 2003: a "Second Stage" é o 2º turno, com os 7 clubes (não fase final: o Andirá, 6 pontos, ficava à frente do
+    # Independência, 13; BRAC1-007)
     "2003": {"First Stage": "Primeira fase", "First Stage tie-breaking match": "Primeira fase - Desempate",
-             "Second Stage": "Segunda fase"},
+             "Second Stage": "2º Turno"},
     # 2023: a 1ª fase em dois grupos e o hexagonal final (BRAC1-013, como 2022 e 2024)
     "2023": {"First Stage - First Phase": "Primeira fase", "Second Stage - Second Phase": "Fase final"},
     # 2005: a decisão em três jogos entre os vencedores dos turnos ("Final Stage")

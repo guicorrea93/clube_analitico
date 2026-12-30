@@ -147,7 +147,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2024: 2 grupos + mata-mata + pontos corridos
 - 2025 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (25); Final (21); Fase única (18); Segunda fase (14); 2º Turno (13); 1º Turno (13); Fase final (11); 2º Turno - Final (9); 1º Turno - Final (8); Semifinal (8); 1º Turno - Semifinal (5); 2º Turno - Semifinal (5); Terceira fase (1); 3º Turno (1); 1º Turno - Desempate (1); Primeira fase - Desempate (1); Torneio de rebaixamento (1); Disputa do 3º lugar (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (25); Final (21); Fase única (18); 2º Turno (14); Segunda fase (13); 1º Turno (13); Fase final (11); 2º Turno - Final (9); 1º Turno - Final (8); Semifinal (8); 1º Turno - Semifinal (5); 2º Turno - Semifinal (5); Terceira fase (1); 3º Turno (1); 1º Turno - Desempate (1); Primeira fase - Desempate (1); Torneio de rebaixamento (1); Disputa do 3º lugar (1).
 
 **Observações das edições:**
 
@@ -339,7 +339,7 @@ Registradas nos módulos de `coleta/bra-ac-1/`; cada uma também aparece no rela
 - **2001:** First Stage → 1º Turno; First Stage tie-breaking match → 1º Turno - Desempate; Second Stage → 2º Turno; Chapionship decision → Final
 - **1984:** 3. Turno → Terceira fase
 - **1996:** 3. Turno → Fase final
-- **2003:** First Stage → Primeira fase; First Stage tie-breaking match → Primeira fase - Desempate; Second Stage → Segunda fase
+- **2003:** First Stage → Primeira fase; First Stage tie-breaking match → Primeira fase - Desempate; Second Stage → 2º Turno
 - **2023:** First Stage - First Phase → Primeira fase; Second Stage - Second Phase → Fase final
 - **2005:** Final Stage → Final
 - **2014:** Second Phase - Semifinal → Semifinal; Third Phase - Final → Final

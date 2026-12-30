@@ -60,5 +60,5 @@ temporada,data_pacote,mandante,visitante,placar,data_certa,fonte
 2021,2021-03-20,Murici,Desportivo Aliança,0-1,2021-03-21,Bola n@ Área e ogol (a página da RSSSF dá outra data; BRAL1-005)
 2022,2022-02-02,Murici,Cruzeiro-AL,1-0,2022-02-03,Bola n@ Área e Futebol Nacional e ogol (a página da RSSSF dá outra data; BRAL1-005)
 2004,2004-05-09,Coruripe,Corinthians-AL,3-2,,"sem data: a página escreve ""[May 59]"" na ida e ""[May 9]"" na volta; o ogol dá 09/05 à ida e 15/05 à volta (RC5-279)"
-2008,2008-04-20,ASA,CRB,2-2,2008-04-13,"página da RSSSF (""Second Leg [Apr 13]""); o ogol dá 20/04, o dia da 2ª final (ASA 1-2 CSA) (RC5-279)"
-2008,2008-04-20,CSA,Coruripe,1-1,2008-04-13,"página da RSSSF (""Second Leg [Apr 13]""); o ogol dá 20/04, o dia da 2ª final (ASA 1-2 CSA) (RC5-279)"
+2008,2008-04-20,ASA,CRB,2-2,,"sem data: a página dá 13/04 (""Second Leg [Apr 13]""), o dia da rodada 10 do 2º turno, em que o CSA joga com o CRB; o ogol dá 20/04, o dia da 2ª final (ASA 1-2 CSA) (RC5-279)"
+2008,2008-04-20,CSA,Coruripe,1-1,,"sem data: a página dá 13/04 (""Second Leg [Apr 13]""), o dia da rodada 10 do 2º turno, em que o CSA joga com o CRB; o ogol dá 20/04, o dia da 2ª final (ASA 1-2 CSA) (RC5-279)"

@@ -195,6 +195,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1918: edição sem jogos; edição não oficial: campeonato suspenso pela gripe espanhola; Brasil de Pelotas, Cruzeiro e 14 de Julho são campeões honoríficos, reconhecidos pela FGF em dez/2021; não é título oficial (FGF, 12/04/2022; D-27)
 - 1930: organizado pela FAGET (Federação Atlética Gaúcha de Esportes Terrestres): a FRGD não conseguiu organizar o seu campeonato
 - 1989: ajuste de pontos pela página: "*Inter/SM are punished with 5 pts reduced" e "**Aimoré have 2 pts of bonification and Esportivo 1 pt bonification for have 7º and 8º places and first phase" (RC5-356)
+- 2003: ajuste de pontos pela página: desconto de 2 pontos do Palmeirense: a tabela da página ("13.Palmeirense 26 5 6 15 25-52 19") não fecha sem ele (5 V e 6 E dão 21; RC5-427)
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -249,6 +250,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1997: Esportivo-RS -1
 - 1999: Caxias 1
 - 1999: Santo Ângelo 1
+- 2003: Palmeirense -2
 - 2003: São Luiz -1
 - 2004: São Gabriel 1
 - 2012: Cruzeiro-RS -6
@@ -267,6 +269,7 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 
 - **1918:** edição não oficial: campeonato suspenso pela gripe espanhola; Brasil de Pelotas, Cruzeiro e 14 de Julho são campeões honoríficos, reconhecidos pela FGF em dez/2021; não é título oficial (FGF, 12/04/2022; D-27)
 - **1930:** organizado pela FAGET (Federação Atlética Gaúcha de Esportes Terrestres): a FRGD não conseguiu organizar o seu campeonato
+- **2003:** ajuste de pontos pela página: desconto de 2 pontos do Palmeirense: a tabela da página ("13.Palmeirense 26 5 6 15 25-52 19") não fecha sem ele (5 V e 6 E dão 21; RC5-427)
 - **1989:** ajuste de pontos pela página: "*Inter/SM are punished with 5 pts reduced" e "**Aimoré have 2 pts of bonification and Esportivo 1 pt bonification for have 7º and 8º places and first phase" (RC5-356)
 
 ### Clube trocado pelo ogol numa temporada (código -> código) (`importar.CORRIGE_OGOL`)
@@ -288,6 +291,7 @@ Registradas nos módulos de `coleta/bra-rs-1/`; cada uma também aparece no rela
 ### Punições em pontos (`importar.AJUSTE_MANUAL`)
 
 - **1989:** ('Segunda fase', 'Inter de Santa Maria') → -5; ('Segunda fase', 'Aimoré') → 2; ('Segunda fase', 'Esportivo-RS') → 1
+- **2003:** ('Primeira fase', 'Palmeirense') → -2
 
 ### Fases da página renomeadas (por temporada) (`rsssf_rs1.FASE_ANO`)
 

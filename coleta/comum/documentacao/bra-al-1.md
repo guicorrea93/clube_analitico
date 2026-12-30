@@ -33,7 +33,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 | Década | Jogos | data | hora | rodada | estádio | cidade | público | gols c/ autor | cartões/jogo |
 |---|---|---|---|---|---|---|---|---|---|
-| 1920s | 21 | 100% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
+| 1920s | 21 | 90% | 0% | 0% | 0% | 0% | 0% | 2% | 0.0 |
 | 1930s | 31 | 0% | 0% | 0% | 0% | 0% | 0% | 5% | 0.0 |
 | 1940s | 75 | 3% | 0% | 0% | 0% | 0% | 0% | 1% | 0.0 |
 | 1950s | 2 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
