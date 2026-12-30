@@ -9,6 +9,11 @@
 - JOGO_CORRIGE: jogos do ogol com placar, mando ou data errados: chave (temporada, data no ogol, mandante, visitante) ->
   {"mandante", "visitante", "gm", "gv", "data" (os que mudam), "motivo"}.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada.
+- REBAIXADO_POS: as posições que caem e a tabela não marca, com a prova (conferência do rebaixamento, 30/12/2026):
+  temporada -> {posição: nota}. Só 2008/09: a nota da página ("top-10 qualify for Division A, teams 11-20 for Division B,
+  bottom-2 clubs relegated to 3rd level"); nenhum dos 12 joga a 2009/10. Nas outras temporadas a tabela da RSSSF já
+  marca os que caem ("Relegated") e a temporada seguinte confere; em 2005/06 ("8 clubs to be relegated") o fim não se
+  sabe e ninguém fica marcado.
 """
 from __future__ import annotations
 
@@ -65,7 +70,9 @@ SEM_DATA_RODADA: dict = {}
 VICE: dict = {}
 TABELA_RSSSF: dict = {
     "2008/09": "a tabela do artigo da Wikipédia dá 35 gols contra ao Ahli Al-Khalil (a RSSSF, 32): os jogos da RSSSF fecham "
-               "com 32",
+               "com 32; as rodadas 1 e 2 (de 21 a 31 de agosto, 22 jogos) são de 2008 (a página não dá o ano; até "
+               "30/12/2026 iam para 2009, porque o desempate do 10º lugar, de janeiro, vem antes das rodadas na página, "
+               "e caíam em cima das rodadas de agosto de 2009 da temporada seguinte)",
     "2009/10": "a tabela do artigo da Wikipédia dá ao Thaqafi Tulkarm 11 vitórias, 2 empates e 6 derrotas (19 jogos, e não "
                "22): erro do artigo; a RSSSF fecha com os jogos",
     "2011/12": "sem os jogos: a tabela do artigo da Wikipédia troca um resultado entre o Jabal Al-Mukaber e o Thaqafi "
@@ -77,3 +84,11 @@ TABELA_RSSSF: dict = {
                "ogol dá 2-2, como a RSSSF, e os jogos da RSSSF fecham com a tabela dela",
 }
 EXTRAS: dict = {}
+
+_DIV_B = ("rebaixado: a nova 1ª divisão (Division A) ficou com os 10 primeiros (o 10º pelo desempate); RSSSF: \"top-10 "
+          "qualify for Division A, teams 11-20 for Division B, bottom-2 clubs relegated to 3rd level (Class 1)\"; não "
+          "joga a 2009/10")
+REBAIXADO_POS: dict = {
+    "2008/09": {**{p: _DIV_B.replace("rebaixado:", "rebaixado para a Division B (2ª divisão):") for p in range(11, 21)},
+                **{p: _DIV_B.replace("rebaixado:", "rebaixado para a 3ª divisão (Class 1):") for p in (21, 22)}},
+}

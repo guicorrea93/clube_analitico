@@ -146,6 +146,10 @@ def pagina(tp: str) -> dict:
         i += 1
         if not s:
             continue
+        if re.match(r"(?i)^round 1(\s|\[|$)", s):
+            # a 1ª rodada é do 1º ano: em 2008/09 o desempate do 10º lugar ("Playoff for Tenth Place [Jan 16]") vem antes
+            # das rodadas na página e levava as rodadas de agosto de 2008 para 2009 (conferência de 30/12/2026)
+            virou = False
         logo = tabelas and (tabelas[-1].get("_linha") == i - 1 or
                             tabelas[-1].get("_linha") == i - 2 and re.fullmatch(r"[\s-]*", linhas[i - 2]))
         tsp = TABELA_SEM_POS.match(linha) if logo else None

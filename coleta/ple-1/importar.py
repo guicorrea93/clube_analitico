@@ -21,6 +21,9 @@ AFC), em data/coleta/ple-1/pacote/.
   placares.
 - Bloco de regras comuns (30/12/2026): D-259 (o resto do jogo abandonado jogado depois, 2018/19 e 2019/20: a data do
   início, o id na ordem de antes por data_ordem); D-246 (o dia com "?", 2009/10).
+- Conferência de 30/12/2026: os rebaixados de 2008/09 pela nota da página (explicacoes.REBAIXADO_POS); as rodadas de
+  agosto de 2008 (1 e 2) estavam em 2009 (o desempate de janeiro vem antes das rodadas na página; ler_rsssf.py), com o id
+  na ordem de antes (data_ordem).
 
 Uso: python coleta/ple-1/importar.py [temporada ...]   (ex.: 2008/09 2018/19)
 """
@@ -39,7 +42,7 @@ sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_ple import CLUBES, clube  # noqa: E402
-from explicacoes import AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, OGOL_DIVERGE, TABELA_RSSSF, VICE  # noqa: E402
+from explicacoes import AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, OGOL_DIVERGE, REBAIXADO_POS, TABELA_RSSSF, VICE  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -356,6 +359,9 @@ def classificacao(tp: str, of: dict, tab: list, pv: int | None, r: dict) -> tupl
         obs = ""
         if tp == "2008/09" and x["clube"] in ("Shabab Al-Khalil", "Markaz Askar"):
             obs = "empatou em 10º com 32 pontos; o desempate (Shabab Al-Khalil 2-1 Markaz Askar) decidiu a vaga na Division A"
+        if i in REBAIXADO_POS.get(tp, {}) and sit != "campeao":   # a queda que a tabela não marca (30/12/2026)
+            sit = "rebaixado"
+            obs = "; ".join(o for o in (obs, REBAIXADO_POS[tp][i]) if o)
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
                     "situacao": sit, "fonte": r["fonte_tabela"] + (" (com o campeão da lista em cima)" if camp else ""),
@@ -475,6 +481,10 @@ def main() -> None:
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
         # data_ordem: o dia que ordena os ids quando a data do pacote é outra (D-259: o jogo completado fica com o dia do
         # início e o id na ordem do dia do fim, como antes)
+        if tp == "2008/09":   # as rodadas de agosto de 2008 iam para 2009 (conferência de 30/12/2026): o id na ordem de antes
+            for j in r["jogos"]:
+                if j["data"] and j["data"].startswith("2008-08") and not j.get("data_ordem"):
+                    j["data_ordem"] = "2009" + j["data"][4:]
         jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "9999",
                                                   j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
