@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 76; **artilheiros:** 57 temporadas com artilheiro (58 linhas, com empates).
 - **Classificação final:** 98 temporadas; **rodada a rodada:** 43 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2278 linhas.
-- **No banco (`db/futebol.db`):** sim (104 edições, 7844 jogos).
+- **No banco (`db/futebol.db`):** sim (104 edições, 7846 jogos).
 - **Observação da competição:** 1ª divisão da Paraíba, de 1919 a 2026 (sem 1922, Torneio Centenário da Independência; 1930, abandonado pela Revolução; 1951, não realizado; e 1985, não concluído). Título dividido em 1975 (Treze, Campinense e Botafogo). Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
 ## 2. Fontes e regras

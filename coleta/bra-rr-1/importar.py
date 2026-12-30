@@ -1104,8 +1104,11 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
     # total (1921: o Luzitano, que jogou o torneio eliminatório, passava o Atlético, vice)
     camp_nivel = campanha([p for p in partidas if ordem_fase[p.fase] >= 1])
     ajustes_fase = ajustes_fase or {}
+    fases_jogos = {p.fase for p in partidas}
     def aj(c, fases):   # punições e bônus das fases dadas (punicoes.das_tabelas)
-        return sum(d for (f, k), d in ajustes_fase.items() if k == c and f in fases)
+        # (o ajuste de uma tabela de fase sem jogos vale em toda conta: o -5 do São Francisco do BA 1997 está na tabela
+        # "Fase final" e os jogos na "Segunda fase"; RC5-488)
+        return sum(d for (f, k), d in ajustes_fase.items() if k == c and (f in fases or f not in fases_jogos))
     def pts_nivel(c):
         # ... só quando há fase de liga a partir da 1ª: sem ela, seriam os pontos do mata-mata, e quem cai na mesma fase fica
         # pela campanha toda (D-02 A; MS 2000 e 2011: a "Fase classificatória" é a 1ª fase de todos e depois só há mata-mata,
@@ -1157,15 +1160,44 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         # incompleta, não grupos de tamanhos diferentes: MT 1980, PR 1965 e 1983, RS 1996)
         return (len(fases_nivel[a]) == 1 and None not in fases_nivel[a] and len(tamanhos) > 1
                 and all(g for _, g in grupos_nivel[a]))
-    # os pontos da última fase só ordenam quem chegou à fase final (a de maior alcance); quem caiu antes fica pela
-    # campanha (D-02 A: RC5-014, CE 2004 Limoeiro, CE 2009 Ferroviário; BRPI1-018, BRAC1-007), salvo no caso da D-247
+    # D-268 (30/12): entre os que pararam no mesmo alcance, os pontos da última fase de liga que todos eles jogaram (o
+    # isento de uma fase não perde por não tê-la jogado: RS 2000, o Internacional, 30 pontos no octogonal, à frente do 15 de
+    # Novembro, 18; RC5-487); os turnos do mesmo alcance somam; sem fase de liga comum, a campanha (D-02 A); D-247 à parte
+    fases_clube: dict[str, set] = defaultdict(set)
+    for p in partidas:
+        if p.fase in fases_liga and ordem_fase.get(p.fase, 0) > 0:   # sem o torneio de rebaixamento (fora do alcance)
+            fases_clube[p.mandante].add(p.fase)
+            fases_clube[p.visitante].add(p.fase)
+    nivel: dict = defaultdict(list)
+    for c in camp:
+        nivel[alcance[c]].append(c)
+    fases_comuns: dict = {}
+    for a, cs in nivel.items():
+        comuns = set.intersection(*(fases_clube[c] for c in cs))
+        topo_f = max((ordem_fase.get(f, 0) for f in comuns), default=None)
+        # (todas as fases dessa ordem que alguém do nível jogou: os dois turnos somam, e o expulso depois do 1º turno não
+        # sobe por ter jogado menos, D-263: RO 1975, o Ferroviário)
+        todas = set().union(*(fases_clube[c] for c in cs))
+        fases_comuns[a] = {f for f in todas if ordem_fase.get(f, 0) == topo_f} if topo_f is not None else set()
+    camp_fases: dict = {}
+    def pts_fases(c, fs):
+        k = frozenset(fs)
+        if k not in camp_fases:
+            camp_fases[k] = campanha([p for p in partidas if p.fase in fs])
+        x = camp_fases[k].get(c)
+        return pv * x[1] + x[2] + aj(c, fs) if x else 0
+    # ... quando todos do mesmo alcance caíram numa fase de liga (MA 1974, RS 2000); quem caiu no mata-mata (semifinal,
+    # disputa do 3º lugar) fica como antes: pela campanha (D-02 A; PE 2014, o Salgueiro venceu a disputa do 3º lugar)
+    caiu_em_liga = {a: all(any(p.fase in fases_liga for p in na_ultima[c]) for c in cs) for a, cs in nivel.items()}
     max_alcance = max(alcance.values(), default=0)
     def ult(c):
-        v = pts_ultima(c)
         if por_jogo(alcance[c]):
             j = (campanha(na_ultima[c]).get(c) or [0])[0]
-            return v / j if j else 0
-        return v if alcance[c] == max_alcance else 0
+            return pts_ultima(c) / j if j else 0
+        if caiu_em_liga[alcance[c]]:
+            fs = fases_comuns[alcance[c]]
+            return pts_fases(c, fs) if fs else pts(c)
+        return pts_ultima(c) if alcance[c] == max_alcance else 0
     def chave(c):
         x = camp[c]
         return (c != campeao, c not in co, c != vice, -alcance[c], -ult(c), -pts_nivel(c), -pts(c), -x[1],

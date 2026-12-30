@@ -4299,3 +4299,24 @@ RN, PB, MA, SE, PE e AP). Nenhum partida_id muda de jogo nesta parte. Teste de c
 
 **Agente 1:** recarregar os 27 estaduais, a A2, as Séries C e D e a Copa do Brasil depois da reconferência; renomear os clubes
 1484, 1495 e 1532 e o Dom Pedro (Real Brasília) (parte C); o clube novo 3º Distrito (MT 1942).
+
+## Parecer da revisão de 30/12 (Brasil): parte 1, D-268, D-269, D-270 e os médios que impedem a recarga — 30/12/2026
+
+Nenhum campeão ou vice muda nesta parte.
+
+| id | situação | como está no pacote |
+|---|---|---|
+| D-268, RC5-487 | feito | nos 26 `classificacao()`: quando todos os que pararam no mesmo alcance caíram numa fase de liga, ficam pelos pontos da última fase de liga que todos jogaram (somando as fases da mesma ordem, como os dois turnos, para que o expulso não suba por ter jogado menos; sem o torneio de rebaixamento, fora do alcance); quem caiu no mata-mata (semifinal, disputa do 3º lugar) fica como antes, pela campanha (D-02 A; PE 2014: o Salgueiro venceu a disputa do 3º lugar). AM 2002 São Raimundo, MG 1999 Cruzeiro, MG 2000 América-MG, PA 2003 Paysandu, RN 2013 ABC, RS 1978 Caxias, RS 2000 Internacional, RS 2001 Caxias, RS 2002 Juventude, SE 2002 Sergipe: todos como o site |
+| RC5-488 | feito | o ajuste de uma tabela de fase sem jogos vale em toda conta dos pontos (BA 1997: o -5 do São Francisco está na tabela "Fase final" e os jogos na "Segunda fase"): Juazeiro 3º, São Francisco 5º. PR 1993: a ordem do meio da tabela segue os pontos da Segunda fase (D-268); o -5 do Paranavaí é do torneio de rebaixamento (a tabela dá 4 pontos com 2 V e 5 E), fora do alcance |
+| RC5-489 (SC 2022) | feito | colchetes de autores sem o "]" fechados na página (a continuação da nota engolia o título "SEMIFINAIS"): 4 jogos de semifinal, Concórdia 3º |
+| RC5-480 (MA 1974) | feito | pela D-268 (o Third Stage é a última fase de liga comum): Sampaio 3º, Ferroviário 4º |
+| D-269 (SC 2015) | feito | rebaixados Marcílio Dias e Guarani de Palhoça, com a nota (o Guarani ficou na 1ª divisão em 2016 pela desistência do Hermann Aichinger); `REBAIXADOS_DECISAO` no pacote do SC |
+| D-270 (TO 2003) | feito | vale a classificação final da página: Tocantins 6º, Interporto 7º |
+
+Terceiros que mudam contra o site depois desta parte: 47 (eram 72). Dos que saíram da lista, a maior parte voltou ao do site pela
+D-268. Novos nesta parte: PE 1997 (Santa Cruz 3º, 33 pontos na última fase de liga comum, à frente do Santo Amaro) e RS 2013
+(Juventude 3º à frente do São Luiz).
+
+**partida_id que mudam de jogo (contra f0a64d701):** SC 2022 (2: as semifinais). Teste de carga: OK nas 27.
+
+**Agente 1:** am, ba, ma, mg, pa, rn, rs, sc e se ainda esperam a reconferência desta parte.

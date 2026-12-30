@@ -1027,7 +1027,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - Fase final: Maruinense com 61 pontos na tabela (+1), fora da ordem da tabela (erro da página?): sem ajuste
 - classificação geral da página: Sergipe +4 ponto(s) no total (75 pontos com 29 V e 13 E)
 - classificação geral da página: Vasco-SE +2 ponto(s) no total (61 pontos com 22 V e 15 E)
-- vice pela Wikipédia: Vasco-SE (Wikipédia e Futebol Nacional (Vasco); o 2º da tabela é o Maruinense)
 
 ### 1994
 

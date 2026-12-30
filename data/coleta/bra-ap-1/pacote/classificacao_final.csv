@@ -55,8 +55,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1975,8,Guarany-AP,7,1,0,6,9,27,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1976,1,Ypiranga-AP,4,1,2,1,10,4,4,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1976,2,Santana,5,4,1,0,13,4,9,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1976,3,Amapá,5,3,0,2,8,5,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1976,4,Macapá,4,1,3,0,2,1,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1976,3,Macapá,4,1,3,0,2,1,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1976,4,Amapá,5,3,0,2,8,5,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1976,5,Guarany-AP,3,1,2,0,4,3,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1976,6,São José-AP,3,1,1,1,3,3,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1976,7,Trem,2,0,1,1,1,2,1,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -69,10 +69,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1991,2,Amapá,17,8,6,3,20,13,22,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1991,3,Ypiranga-AP,16,7,6,3,15,9,20,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1991,4,Independente-AP,14,5,5,4,16,10,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1991,5,Trem,14,4,5,5,15,12,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1991,6,Cristal,14,1,8,5,10,15,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1991,7,Oratório,14,2,4,8,7,20,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1991,8,Londrina-AP,14,2,3,9,6,21,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1991,5,Londrina-AP,14,2,3,9,6,21,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1991,6,Trem,14,4,5,5,15,12,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1991,7,Cristal,14,1,8,5,10,15,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1991,8,Oratório,14,2,4,8,7,20,8,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1992,1,Ypiranga-AP,18,14,3,1,38,12,32,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",bônus de 1 ponto (tabela ou nota da página)
 1992,2,Trem,18,7,8,3,30,21,22,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1992,3,Independente-AP,15,5,4,6,24,22,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -82,8 +82,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1992,7,Oratório,12,1,2,9,6,34,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1993,1,São José-AP,18,10,7,1,32,12,28,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",bônus de 1 ponto (tabela ou nota da página)
 1993,2,Amapá,18,9,5,4,28,15,23,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1993,3,Ypiranga-AP,15,4,7,4,21,21,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1993,4,Independente-AP,15,3,7,5,13,18,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1993,3,Independente-AP,15,3,7,5,13,18,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1993,4,Ypiranga-AP,15,4,7,4,21,21,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1993,5,Trem,12,4,6,2,8,6,14,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1993,6,Macapá,12,1,5,6,7,19,7,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1993,7,Cristal,12,0,3,9,4,22,3,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -109,8 +109,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998,2,Amapá,9,2,6,1,11,9,12,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1998,3,Ypiranga-AP,8,3,3,2,8,6,12,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1998,4,Independente-AP,5,1,3,1,5,4,6,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1998,5,Santos-AP,7,1,2,4,6,13,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1998,6,São Paulo-AP,5,2,0,3,3,6,3,-3,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",desconto de 3 pontos (tabela ou nota da página)
+1998,5,São Paulo-AP,5,2,0,3,3,6,3,-3,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",desconto de 3 pontos (tabela ou nota da página)
+1998,6,Santos-AP,7,1,2,4,6,13,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1999,1,Ypiranga-AP,11,6,4,1,15,8,22,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1999,2,Aliança-AP,10,3,5,2,13,11,14,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1999,3,Santos-AP,9,4,3,2,15,8,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -141,8 +141,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002,2,Independente-AP,14,8,4,2,40,21,30,2,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",bônus de 2 pontos (tabela ou nota da página)
 2002,3,Mazagão,10,5,2,3,15,11,17,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2002,4,São José-AP,9,4,3,2,18,10,15,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2002,5,Cristal,8,2,4,2,5,8,11,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",bônus de 1 ponto (tabela ou nota da página)
-2002,6,São Paulo-AP,9,2,3,4,12,15,10,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",bônus de 1 ponto (tabela ou nota da página)
+2002,5,São Paulo-AP,9,2,3,4,12,15,10,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",bônus de 1 ponto (tabela ou nota da página)
+2002,6,Cristal,8,2,4,2,5,8,11,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",bônus de 1 ponto (tabela ou nota da página)
 2002,7,Santos-AP,10,2,3,5,12,21,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2002,8,Aliança-AP,6,0,3,3,2,8,4,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",bônus de 1 ponto (tabela ou nota da página)
 2002,9,Amapá,7,0,2,5,3,21,2,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -164,8 +164,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005,2,Amapá,12,6,3,3,23,16,21,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2005,3,Ypiranga-AP,10,5,4,1,21,9,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2005,4,Trem,10,3,2,5,17,27,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2005,5,Macapá,10,2,2,6,16,23,8,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2005,6,Cristal,10,0,5,5,9,17,5,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2005,5,Cristal,10,0,5,5,9,17,5,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2005,6,Macapá,10,2,2,6,16,23,8,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2006,1,São José-AP,13,6,4,3,23,17,22,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2006,2,Amapá,13,6,4,3,18,14,22,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2006,3,Trem,12,8,1,3,25,17,25,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -206,8 +206,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010,5,Oratório,8,1,1,6,8,15,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2011,1,Trem,13,5,5,3,8,5,20,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2011,2,Santos-AP,13,5,5,3,15,8,20,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2011,3,Oratório,12,6,5,1,17,6,23,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-2011,4,Mazagão,11,7,1,3,20,8,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2011,3,Mazagão,11,7,1,3,20,8,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+2011,4,Oratório,12,6,5,1,17,6,23,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2011,5,Ypiranga-AP,12,6,4,2,16,5,22,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2011,6,São José-AP,9,4,1,4,12,9,13,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 2011,7,Independente-AP,9,2,3,4,9,12,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",

@@ -454,6 +454,9 @@ _POR_PAGINA: list[tuple[str, list]] = [
     ("sc1988.htm", [(r"(?m)^(\[[A-Z][a-z]{2} \d{1,2}, \d{4}\])[ \t]*-[ \t]*\d+ª (?:E ÚLTIMA )?RODADA[ \t]*$", r"\1",
                      "data com a rodada na mesma linha"),
                     (r"(?m)^(2\. TURNO - 1ª FASE)[ \t]*-[ \t]*1ª RODADA[ \t]*$", r"\1", "título da fase com a rodada")]),
+    # 2022: colchetes de autores sem o "]" ("[Rodriguinho (Chape) 20 (2T), Ruy (Concórdia) 38 (2T)"): a continuação da nota
+    # engolia o título "SEMIFINAIS", e as semifinais ficavam nas quartas (o Hercílio Luz, das quartas, ficava 3º; RC5-489)
+    ("sc2022.htm", [(r"(?m)^([ \t]*\[[^\]\n]*?)[ \t]*$", r"\1]", "colchete de autores sem o \"]\"")]),
 ]
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)

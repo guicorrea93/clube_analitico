@@ -238,7 +238,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 22 no total; quem mais teve: Cordino (3), Chapadinha (2), Bacabal (2), Tuntum (2), Expressinho (1), Tocantins-MA (1), Falcão (1), Lago Verde (1).
+**Rebaixamentos:** 22 no total; quem mais teve: Cordino (3), Chapadinha (2), Bacabal (2), Tuntum (2), Tocantins-MA (1), Expressinho (1), Falcão (1), Lago Verde (1).
 
 **Punições em pontos:**
 
@@ -270,8 +270,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1995: Sampaio Corrêa -3
 - 1996: Americano-MA -5
 - 1998: Sampaio Corrêa 2
-- 1998: Moto Club 2
 - 1998: Bacabal 2
+- 1998: Moto Club 2
 - 1999: Sampaio Corrêa 2
 - 1999: Moto Club 1
 - 2000: Sampaio Corrêa 1

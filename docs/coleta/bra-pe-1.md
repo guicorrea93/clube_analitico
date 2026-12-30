@@ -1965,8 +1965,9 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - 4 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 - mando invertido no ogol — RSSSF Petrolina 1-1 Vitória das Tabocas, ogol Vitória das Tabocas 1-1 Petrolina (2020-08-01); fica a RSSSF
 - "os dois 
-últimos são rebaixad" na página, mas Vitória das Tabocas joga a edição seguinte: não marcado
-- rebaixados pela regra escrita na página (os últimos da classificação final): Decisão
+últimos são rebaixad" na página, mas Retrô FC joga a edição seguinte: não marcado
+- "os dois 
+últimos são rebaixad" na página, mas Central joga a edição seguinte: não marcado
 
 ### 2021
 

@@ -1909,7 +1909,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,1,Marcílio Dias,6,1,1,0,1,0,1,1,meio
 2015,Primeira fase,1,Metropolitano,7,1,1,0,1,0,1,1,meio
 2015,Primeira fase,1,Hermann Aichinger,8,0,1,0,0,1,0,1,meio
-2015,Primeira fase,1,Guarani-SC,9,0,1,0,0,1,1,3,meio
+2015,Primeira fase,1,Guarani-SC,9,0,1,0,0,1,1,3,rebaixamento
 2015,Primeira fase,1,Internacional-SC,10,0,1,0,0,1,0,5,rebaixamento
 2015,Primeira fase,2,Chapecoense,1,6,2,2,0,0,8,1,meio
 2015,Primeira fase,2,Criciúma,2,4,2,1,1,0,3,1,meio
@@ -1919,7 +1919,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,2,Joinville,6,2,2,0,2,0,2,2,meio
 2015,Primeira fase,2,Metropolitano,7,2,2,0,2,0,2,2,meio
 2015,Primeira fase,2,Hermann Aichinger,8,1,2,0,1,1,0,1,meio
-2015,Primeira fase,2,Internacional-SC,9,1,2,0,1,1,1,6,meio
+2015,Primeira fase,2,Internacional-SC,9,1,2,0,1,1,1,6,rebaixamento
 2015,Primeira fase,2,Guarani-SC,10,0,2,0,0,2,2,6,rebaixamento
 2015,Primeira fase,3,Chapecoense,1,9,3,3,0,0,10,1,meio
 2015,Primeira fase,3,Figueirense,2,6,3,2,0,1,6,5,meio
@@ -1929,7 +1929,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,3,Hermann Aichinger,6,4,3,1,1,1,1,1,meio
 2015,Primeira fase,3,Guarani-SC,7,3,3,1,0,2,4,6,meio
 2015,Primeira fase,3,Avaí,8,2,3,0,2,1,2,3,meio
-2015,Primeira fase,3,Metropolitano,9,2,3,0,2,1,2,4,meio
+2015,Primeira fase,3,Metropolitano,9,2,3,0,2,1,2,4,rebaixamento
 2015,Primeira fase,3,Internacional-SC,10,1,3,0,1,2,2,8,rebaixamento
 2015,Primeira fase,4,Chapecoense,1,12,4,4,0,0,11,1,meio
 2015,Primeira fase,4,Figueirense,2,9,4,3,0,1,8,6,meio
@@ -1939,7 +1939,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,4,Criciúma,6,4,4,1,1,2,4,5,meio
 2015,Primeira fase,4,Hermann Aichinger,7,4,4,1,1,2,1,2,meio
 2015,Primeira fase,4,Guarani-SC,8,3,4,1,0,3,5,8,meio
-2015,Primeira fase,4,Avaí,9,2,4,0,2,2,2,4,meio
+2015,Primeira fase,4,Avaí,9,2,4,0,2,2,2,4,rebaixamento
 2015,Primeira fase,4,Internacional-SC,10,2,4,0,2,2,3,9,rebaixamento
 2015,Primeira fase,5,Chapecoense,1,12,5,4,0,1,11,2,meio
 2015,Primeira fase,5,Figueirense,2,12,5,4,0,1,9,6,meio
@@ -1949,7 +1949,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,5,Joinville,6,6,5,1,3,1,5,6,meio
 2015,Primeira fase,5,Hermann Aichinger,7,5,5,1,2,2,4,5,meio
 2015,Primeira fase,5,Internacional-SC,8,5,5,1,2,2,5,10,meio
-2015,Primeira fase,5,Guarani-SC,9,4,5,1,1,3,8,11,meio
+2015,Primeira fase,5,Guarani-SC,9,4,5,1,1,3,8,11,rebaixamento
 2015,Primeira fase,5,Avaí,10,2,5,0,2,3,3,6,rebaixamento
 2015,Primeira fase,6,Figueirense,1,15,6,5,0,1,10,6,meio
 2015,Primeira fase,6,Chapecoense,2,13,6,4,1,1,12,3,meio
@@ -1959,7 +1959,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,6,Joinville,6,7,6,1,4,1,6,7,meio
 2015,Primeira fase,6,Hermann Aichinger,7,6,6,1,3,2,6,7,meio
 2015,Primeira fase,6,Internacional-SC,8,6,6,1,3,2,7,12,meio
-2015,Primeira fase,6,Avaí,9,5,6,1,2,3,7,9,meio
+2015,Primeira fase,6,Avaí,9,5,6,1,2,3,7,9,rebaixamento
 2015,Primeira fase,6,Guarani-SC,10,5,6,1,2,3,9,12,rebaixamento
 2015,Primeira fase,7,Chapecoense,1,16,7,5,1,1,14,3,meio
 2015,Primeira fase,7,Figueirense,2,15,7,5,0,2,10,7,meio
@@ -1969,7 +1969,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,7,Criciúma,6,7,7,2,1,4,8,10,meio
 2015,Primeira fase,7,Marcílio Dias,7,7,7,2,1,4,10,13,meio
 2015,Primeira fase,7,Avaí,8,6,7,1,3,3,9,11,meio
-2015,Primeira fase,7,Guarani-SC,9,6,7,1,3,3,11,14,meio
+2015,Primeira fase,7,Guarani-SC,9,6,7,1,3,3,11,14,rebaixamento
 2015,Primeira fase,7,Hermann Aichinger,10,6,7,1,3,3,7,10,rebaixamento
 2015,Primeira fase,8,Chapecoense,1,19,8,6,1,1,17,3,meio
 2015,Primeira fase,8,Figueirense,2,16,8,5,1,2,11,8,meio
@@ -1979,7 +1979,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,8,Guarani-SC,6,9,8,2,3,3,13,14,meio
 2015,Primeira fase,8,Internacional-SC,7,9,8,2,3,3,10,15,meio
 2015,Primeira fase,8,Marcílio Dias,8,7,8,2,1,5,10,14,meio
-2015,Primeira fase,8,Avaí,9,7,8,1,4,3,10,12,meio
+2015,Primeira fase,8,Avaí,9,7,8,1,4,3,10,12,rebaixamento
 2015,Primeira fase,8,Hermann Aichinger,10,6,8,1,3,4,7,13,rebaixamento
 2015,Primeira fase,9,Chapecoense,1,20,9,6,2,1,17,3,meio
 2015,Primeira fase,9,Figueirense,2,19,9,6,1,2,13,9,meio
@@ -1989,7 +1989,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Primeira fase,9,Joinville,6,11,9,2,5,2,7,8,meio
 2015,Primeira fase,9,Guarani-SC,7,10,9,2,4,3,14,15,meio
 2015,Primeira fase,9,Marcílio Dias,8,8,9,2,2,5,11,15,meio
-2015,Primeira fase,9,Avaí,9,7,9,1,4,4,10,14,meio
+2015,Primeira fase,9,Avaí,9,7,9,1,4,4,10,14,rebaixamento
 2015,Primeira fase,9,Hermann Aichinger,10,6,9,1,3,5,8,16,rebaixamento
 2015,Segunda fase,1,Avaí,1,3,1,1,0,0,2,0,meio
 2015,Segunda fase,1,Joinville,2,3,1,1,0,0,2,1,meio
@@ -1999,7 +1999,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Segunda fase,1,Figueirense,6,1,1,0,1,0,1,1,meio
 2015,Segunda fase,1,Internacional-SC,7,1,1,0,1,0,1,1,meio
 2015,Segunda fase,1,Metropolitano,8,0,1,0,0,1,1,2,meio
-2015,Segunda fase,1,Guarani-SC,9,0,1,0,0,1,0,1,meio
+2015,Segunda fase,1,Guarani-SC,9,0,1,0,0,1,0,1,rebaixamento
 2015,Segunda fase,1,Hermann Aichinger,10,0,1,0,0,1,0,2,rebaixamento
 2015,Segunda fase,2,Chapecoense,1,4,2,1,1,0,3,1,meio
 2015,Segunda fase,2,Figueirense,2,4,2,1,1,0,3,1,meio
@@ -2009,7 +2009,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Segunda fase,2,Marcílio Dias,6,3,2,1,0,1,2,2,meio
 2015,Segunda fase,2,Hermann Aichinger,7,3,2,1,0,1,2,3,meio
 2015,Segunda fase,2,Joinville,8,3,2,1,0,1,2,3,meio
-2015,Segunda fase,2,Criciúma,9,1,2,0,1,1,1,3,meio
+2015,Segunda fase,2,Criciúma,9,1,2,0,1,1,1,3,rebaixamento
 2015,Segunda fase,2,Internacional-SC,10,1,2,0,1,1,1,3,rebaixamento
 2015,Segunda fase,3,Figueirense,1,7,3,2,1,0,7,1,meio
 2015,Segunda fase,3,Hermann Aichinger,2,6,3,2,0,1,5,4,meio
@@ -2019,7 +2019,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Segunda fase,3,Joinville,6,4,3,1,1,1,2,3,meio
 2015,Segunda fase,3,Avaí,7,3,3,1,0,2,6,7,meio
 2015,Segunda fase,3,Guarani-SC,8,3,3,1,0,2,6,7,meio
-2015,Segunda fase,3,Metropolitano,9,3,3,1,0,2,3,6,meio
+2015,Segunda fase,3,Metropolitano,9,3,3,1,0,2,3,6,rebaixamento
 2015,Segunda fase,3,Criciúma,10,1,3,0,1,2,1,5,rebaixamento
 2015,Segunda fase,4,Figueirense,1,8,4,2,2,0,7,1,meio
 2015,Segunda fase,4,Chapecoense,2,8,4,2,2,0,4,1,meio
@@ -2029,7 +2029,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Segunda fase,4,Hermann Aichinger,6,6,4,2,0,2,5,7,meio
 2015,Segunda fase,4,Marcílio Dias,7,6,4,2,0,2,4,6,meio
 2015,Segunda fase,4,Internacional-SC,8,4,4,1,1,2,3,4,meio
-2015,Segunda fase,4,Metropolitano,9,3,4,1,0,3,3,7,meio
+2015,Segunda fase,4,Metropolitano,9,3,4,1,0,3,3,7,rebaixamento
 2015,Segunda fase,4,Criciúma,10,2,4,0,2,2,1,5,rebaixamento
 2015,Segunda fase,5,Figueirense,1,11,5,3,2,0,9,2,meio
 2015,Segunda fase,5,Joinville,2,10,5,3,1,1,5,3,meio
@@ -2039,7 +2039,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Segunda fase,5,Internacional-SC,6,7,5,2,1,2,5,4,meio
 2015,Segunda fase,5,Guarani-SC,7,6,5,2,0,3,9,11,meio
 2015,Segunda fase,5,Marcílio Dias,8,6,5,2,0,3,5,10,meio
-2015,Segunda fase,5,Metropolitano,9,3,5,1,0,4,3,9,meio
+2015,Segunda fase,5,Metropolitano,9,3,5,1,0,4,3,9,rebaixamento
 2015,Segunda fase,5,Criciúma,10,2,5,0,2,3,1,7,rebaixamento
 2015,Segunda fase,6,Joinville,1,13,6,4,1,1,6,3,meio
 2015,Segunda fase,6,Figueirense,2,12,6,3,3,0,10,3,meio
@@ -2049,7 +2049,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Segunda fase,6,Chapecoense,6,9,6,2,3,1,6,4,meio
 2015,Segunda fase,6,Internacional-SC,7,8,6,2,2,2,6,5,meio
 2015,Segunda fase,6,Marcílio Dias,8,6,6,2,0,4,5,11,meio
-2015,Segunda fase,6,Metropolitano,9,4,6,1,1,4,4,10,meio
+2015,Segunda fase,6,Metropolitano,9,4,6,1,1,4,4,10,rebaixamento
 2015,Segunda fase,6,Criciúma,10,2,6,0,2,4,1,8,rebaixamento
 2015,Segunda fase,7,Joinville,1,16,7,5,1,1,8,4,meio
 2015,Segunda fase,7,Figueirense,2,15,7,4,3,0,11,3,meio
@@ -2059,7 +2059,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Segunda fase,7,Guarani-SC,6,9,6,3,0,3,10,11,meio
 2015,Segunda fase,7,Internacional-SC,7,8,7,2,2,3,7,7,meio
 2015,Segunda fase,7,Marcílio Dias,8,6,6,2,0,4,5,11,meio
-2015,Segunda fase,7,Metropolitano,9,4,7,1,1,5,5,13,meio
+2015,Segunda fase,7,Metropolitano,9,4,7,1,1,5,5,13,rebaixamento
 2015,Segunda fase,7,Criciúma,10,2,7,0,2,5,1,9,rebaixamento
 2015,Segunda fase,8,Joinville,1,19,8,6,1,1,10,4,meio
 2015,Segunda fase,8,Figueirense,2,18,8,5,3,0,12,3,meio
@@ -2069,7 +2069,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Segunda fase,8,Hermann Aichinger,6,10,6,3,1,2,9,8,meio
 2015,Segunda fase,8,Guarani-SC,7,9,6,3,0,3,10,11,meio
 2015,Segunda fase,8,Marcílio Dias,8,6,6,2,0,4,5,11,meio
-2015,Segunda fase,8,Metropolitano,9,4,8,1,1,6,5,14,meio
+2015,Segunda fase,8,Metropolitano,9,4,8,1,1,6,5,14,rebaixamento
 2015,Segunda fase,8,Criciúma,10,2,8,0,2,6,1,11,rebaixamento
 2015,Segunda fase,9,Joinville,1,22,9,7,1,1,13,5,meio
 2015,Segunda fase,9,Figueirense,2,18,9,5,3,1,13,6,meio
@@ -2079,7 +2079,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Segunda fase,9,Hermann Aichinger,6,10,6,3,1,2,9,8,meio
 2015,Segunda fase,9,Guarani-SC,7,9,6,3,0,3,10,11,meio
 2015,Segunda fase,9,Marcílio Dias,8,6,6,2,0,4,5,11,meio
-2015,Segunda fase,9,Criciúma,9,5,9,1,2,6,2,11,meio
+2015,Segunda fase,9,Criciúma,9,5,9,1,2,6,2,11,rebaixamento
 2015,Segunda fase,9,Metropolitano,10,4,9,1,1,7,5,15,rebaixamento
 2015,Segunda fase,10,Joinville,1,23,10,7,2,1,13,5,meio
 2015,Segunda fase,10,Figueirense,2,21,10,6,3,1,15,6,meio
@@ -2089,7 +2089,7 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 2015,Segunda fase,10,Hermann Aichinger,6,10,6,3,1,2,9,8,meio
 2015,Segunda fase,10,Guarani-SC,7,9,6,3,0,3,10,11,meio
 2015,Segunda fase,10,Marcílio Dias,8,6,6,2,0,4,5,11,meio
-2015,Segunda fase,10,Metropolitano,9,5,10,1,2,7,5,15,meio
+2015,Segunda fase,10,Metropolitano,9,5,10,1,2,7,5,15,rebaixamento
 2015,Segunda fase,10,Criciúma,10,5,10,1,2,7,2,12,rebaixamento
 2016,Primeira fase,1,Chapecoense,1,3,1,1,0,0,2,1,meio
 2016,Primeira fase,1,Figueirense,2,3,1,1,0,0,2,1,meio

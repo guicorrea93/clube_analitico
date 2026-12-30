@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 144; **artilheiros:** 112 temporadas com artilheiro (133 linhas, com empates).
 - **Classificação final:** 113 temporadas; **rodada a rodada:** 24 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 3105 linhas.
-- **No banco (`db/futebol.db`):** sim (113 edições, 14560 jogos).
+- **No banco (`db/futebol.db`):** sim (113 edições, 14570 jogos).
 - **Observação da competição:** 1ª divisão do Paraná, de 1915 a 2026. 1980 teve título dividido (Colorado e Cascavel). Em 2002 houve dois torneios: o campeonato oficial da FPF ("2002", sem os clubes da Copa Sul-Minas) e o Supercampeonato ("2002 Supercampeonato", edição não oficial, coluna oficial = não).
 
 ## 2. Fontes e regras
@@ -262,8 +262,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1993: Matsubara 1
 - 1993: Cascavel 1
 - 1993: Coritiba 1
-- 1993: Goioerê -1
 - 1993: Paranavaí -5
+- 1993: Goioerê -1
 - 1997: Athletico-PR 2
 - 1997: Coritiba 1
 - 1997: Iguaçu -5

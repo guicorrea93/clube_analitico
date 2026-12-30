@@ -34,7 +34,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 2000 | RSSSF | 6 | 37 (0) | 92 | 0 | 2 / 0 | Palmas | RSSSF (classificação geral publicada) |
 | 2001 | RSSSF | 9 | 44 (0) | 124 | 0 | 1 / 1 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF | 10 | 102 (0) | 351 | 0 | 1 / 0 | Tocantinópolis | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF | 10 | 52 (0) | 182 | 0 | 3 / 0 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF | 10 | 52 (0) | 182 | 0 | 3 / 0 | Palmas | RSSSF (classificação geral publicada) |
 | 2004 | RSSSF | 10 | 59 (0) | 175 | 157 | 2 / 0 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF | 10 | 104 (0) | 338 | 235 | 1 / 1 | Colinas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF | 11 | 75 (0) | 226 | 0 | 0 / 3 | Araguaína | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -113,7 +113,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 ### 2003
 
-- a classificação geral da página não segue a fase alcançada (D-02): fica a calculada
+- sem ocorrências
 
 ### 2004
 

@@ -104,6 +104,12 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
     from edicoes import ano_de as _ano_de, pagina_rsssf as _pagina
     _txt = lambda t: rsssf.texto(_ano_de(t), _pagina(t)) if rsssf_sc1.tem_pagina(t) else ""
     rebaixamento.calcular(edicoes, _txt, rebaixados_rsssf, nome, log)
+    for t, (clubes, motivo) in REBAIXADOS_DECISAO.items():   # rebaixados por decisão do Guilherme
+        e = edicoes.get(t) or edicoes.get(int(t))
+        cids = {c for p in (e or {}).get("partidas", []) for c in (p.mandante, p.visitante) if nome(c) in clubes}
+        assert len(cids) == len(clubes), f"{t}: {clubes} não estão na edição"
+        e["_rebaixados"] = set(e.get("_rebaixados") or rebaixados_rsssf(e)) | cids
+        OBS_EDICAO.setdefault(str(t), []).append(motivo)
     for ano, e in edicoes.items():
         ps = e["partidas"]
         pref = "fn" if str(ano) in edicoes_fn.FUTEBOL_NACIONAL else "rsssf"   # D-60: nomes do Futebol Nacional
@@ -339,6 +345,13 @@ def formato(desenho: list[str]) -> str:
     if all(d == "mata-mata" for d in saida):
         return "mata-mata"
     return " + ".join(saida)
+
+
+# rebaixados por decisão do Guilherme: temporada -> (clubes, nota da edição)
+REBAIXADOS_DECISAO: dict[str, tuple[set[str], str]] = {
+    "2015": ({"Marcílio Dias", "Guarani-SC"}, "rebaixados: Marcílio Dias e Guarani de Palhoça, que caiu no campo (Wikipédia); o Guarani ficou na "
+                           "1ª divisão em 2016 pela desistência do Hermann Aichinger (D-269, RC5-430)"),
+}
 
 
 def rebaixados_rsssf(e: dict) -> set[str]:
