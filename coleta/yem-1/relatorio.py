@@ -40,14 +40,17 @@ Decisões do Guilherme (23/12/2026):
 O que há em cada período:
 - só a tabela, com 1 ou 2 resultados soltos: 1991/92, 1993/94, 1994/95, 1996/97; 1997/98 com 7 jogos; 2010/11 sem
   jogos; 2011/12 só com o desempate do título;
-- jogos sem a data de cada jogo (a RSSSF dá o intervalo dos dias da rodada): a maior parte de 1998/99, 1999/2000,
-  2002/03 e 2003/04; jogos com data de 2000/01 e de 2002 a 2014/15, 2021 e 2023/24;
+- jogos sem a data de cada jogo (a RSSSF dá o intervalo dos dias da rodada; ficam sem data, com "data entre 4 e 5/12 (a
+  página dá só o intervalo)", D-228): a maior parte de 1998/99, 1999/2000, 2002/03 e 2003/04; jogos com data de 2000/01
+  e de 2002 a 2014/15, 2021 e 2023/24;
 - jogos incompletos: 1998/99 (139 dos 182), 2000/01 (119 dos 240) e 2002 (167 dos 182), os outros sem resultado na
   RSSSF ("-", "ppd");
 - autores dos gols em 2002/03 (alguns), 2003/04 e 2005;
 - em fases: 1990/91 (4 grupos só com as tabelas, semifinais, 3º lugar e final em ida e volta), 1999/2000 (2 grupos e o
   playoff do título), 2019/20 (fase regional e fase final), 2021 (2 grupos, semifinais, 3º lugar e final) e 2023/24 (2
-  grupos e o "Golden Square"); desempates do título em 2011/12 e do 2º lugar em 2007/08.
+  grupos e o "Golden Square"); desempates do título em 2011/12 e do 2º lugar em 2007/08. A ordem nas edições em fases:
+  a fase alcançada (D-02, D-263) e, entre os eliminados na mesma fase, os pontos da última fase de liga que todos
+  jogaram (por jogo só com grupos de tamanhos diferentes: a fase classificatória de 2019/20; D-247), o saldo e os gols pró.
 
 **Fora do pacote:** as copas (President Cup, Unity Cup, September 26 Cup, Super Cup, Naseem, Tourism, Ali Mohsen
 Al-Muraisi Cup...), a 2ª divisão, a repescagem ("Relegation Playoff" de 1999/2000, 2005, 2007 e 2021), as ligas

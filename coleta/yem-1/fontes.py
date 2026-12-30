@@ -4,7 +4,8 @@ a da lista de campeões da RSSSF ("1990/91", "1999/00"; "2002", "2005", "2006", 
 - rsssf_jogos(tp): jogos da página da RSSSF da temporada que são da 1ª divisão (as copas, a 2ª divisão, a repescagem e
   as ligas regionais ficam fora; ler_rsssf.py). Os anulados ("n/p": 2021, os três clubes de Áden; 2023/24, o Al-Saqr e
   o Al-Taliya de Taiz, excluídos depois de faltar a dois jogos) já ficam fora na leitura; os do ogol também
-  (ANULADOS). O jogo sem data leva o intervalo dos dias da rodada na observação;
+  (ANULADOS). O jogo sem data leva o intervalo dos dias da rodada na observação, "data entre 4 e 5/12 (a página dá
+  só o intervalo)" (D-228, entre());
 - rsssf_tabelas(tp): a tabela final da liga (a de mais jogos da página; a "Halfway Table" tem menos); os excluídos (linhas
   "-." sem números) ficam em EXCLUIDOS;
 - ogol(tp): jogos do calendário do ogol (só há jogos em 2019/20, a final; 2021, rótulo "2020/21"; e 2023/24; nas
@@ -68,6 +69,24 @@ def _novo(m, v, gm, gv, data, fonte, fonte_id, **extra) -> dict:
     return j
 
 
+_M = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?"
+_INTERVALO = re.compile(rf"^{_M}\s+(\d{{1,2}})\s*(?:,|-)\s*(?:{_M}\s+)?(\d{{1,2}})$", re.I)
+_MESES = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
+
+
+def entre(intervalo: str) -> str:
+    """D-228 (regra comum, 30/12/2026): o jogo da rodada de vários dias ("[Dec 4,5]", "[May 30-Jun 1]", "[Oct 31, Nov
+    1]") fica sem data, com "data entre 4 e 5/12 (a página dá só o intervalo)". Nenhuma fonte independente dá o dia
+    desses jogos (o ogol só tem 2019/20, 2021 e 2023/24)."""
+    m = _INTERVALO.match(intervalo.strip())
+    assert m, intervalo
+    m1, d1 = _MESES[m.group(1).lower()], int(m.group(2))
+    m2, d2 = _MESES[(m.group(3) or m.group(1)).lower()], int(m.group(4))
+    assert (m1, d1) != (m2, d2), intervalo
+    dias = f"{d1} e {d2}/{m2:02d}" if m1 == m2 else f"{d1:02d}/{m1:02d} e {d2:02d}/{m2:02d}"
+    return f"data entre {dias} (a página dá só o intervalo)"
+
+
 def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dict]:
     """Com p (um trecho já lido, parte2.py) e todos, sem o corte dos jogos de mata-mata."""
     p = p or ler_rsssf.pagina(tp)
@@ -100,7 +119,7 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
                            prorrogacao=bool(pen) or bool(re.search(r"(?i)\baet\b", j["obs"]))))
         x = saida[-1]
         if j.get("intervalo") and not j["data"]:
-            x["obs"].append(f"sem a data do jogo: a RSSSF dá só os dias da rodada ([{j['intervalo']}])")
+            x["obs"].append(entre(j["intervalo"]))
         if SOLTOS.match(j["secao"]) or SOLTOS.match(j["bloco"]):
             x["obs"].append("resultado solto, sem a data e sem a rodada (\"Known Result\"; a RSSSF não tem os outros jogos)")
         if re.match(r"(?i)^final round", j["secao"]):
