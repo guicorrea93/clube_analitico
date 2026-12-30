@@ -474,7 +474,8 @@ def main() -> None:
                          "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else
                          "gols no agregado, prorrogação e pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
-        jogos = sorted(r["jogos"], key=lambda j: (r["ordem_fase"][j["fase"]], j["grupo"], j["data"] or "9999",
+        jogos = sorted(r["jogos"], key=lambda j: (r["ordem_fase"][j["fase"]], j["grupo"],
+                                                  (j["data_ordem"] if "data_ordem" in j else j["data"]) or "9999",
                                                   j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '').replace(' ', '-')}-{k:04d}"

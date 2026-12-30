@@ -23,7 +23,7 @@ import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_ind import clube  # noqa: E402
 from edicoes import POR_TP, anos  # noqa: E402
-from explicacoes import OGOL_CORRIGE  # noqa: E402
+from explicacoes import DIA_OUTRA_FONTE, OGOL_CORRIGE  # noqa: E402
 from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "ind-1"
@@ -41,6 +41,20 @@ def _c(nome: str, tp: str, ogol_id: str | None = None) -> str:
     if c is None:
         raise SystemExit(f"clube sem regra: {nome!r} ({tp}; acrescente em clubes_ind.REGRAS)")
     return c
+
+
+_MES = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
+
+
+def entre(dias: str) -> str:
+    """Nota D-228 dos dias da rodada da RSSSF ("Dec 17,18,19", "Dec 31, Jan 3"): "data entre 17 e 19/12 (a página dá só
+    o intervalo)"; "31/12 e 03/01" quando o mês muda."""
+    ps = re.findall(r"(?i)(?:([a-z]{3})[a-z]*\.?\s+)?(\d{1,2})", dias)
+    m1 = _MES[ps[0][0].lower()]
+    m2 = next((_MES[a.lower()] for a, _ in reversed(ps) if a), m1)
+    d1, d2 = int(ps[0][1]), int(ps[-1][1])
+    txt = f"{d1} e {d2}/{m2:02d}" if m1 == m2 else f"{d1:02d}/{m1:02d} e {d2:02d}/{m2:02d}"
+    return f"data entre {txt} (a página dá só o intervalo)"
 
 
 def novo(m, v, gm, gv, data, fonte, fonte_id, **extra) -> dict:
@@ -113,8 +127,13 @@ def rsssf_fase(tp: str, f: dict) -> dict:
                  autores=x["autores"], rodada=x["rodada"] if f["tipo"] != "mata_mata" else None,
                  grupo=grupo_cab if f["tipo"] == "grupos" else "")
         j.update(_placar_nota(x["nota"]))
-        if x["dias"]:
-            j["obs"].append(f"sem a data do jogo: a RSSSF dá só os dias da rodada ({x['dias']})")
+        if x["dias"]:   # D-228: sem data, com o intervalo na nota; D-245: o dia de outra fonte, quando há
+            nota_ = entre(x["dias"])
+            dia = DIA_OUTRA_FONTE.get((tp, m, v, x["gm"], x["gv"]))
+            if dia:
+                j["data"], j["data_ordem"] = dia[0], None   # a ordem dos jogos (os ids) fica a de antes
+                nota_ = nota_[:-1] + f"; dia da {dia[1]})"
+            j["obs"].append(nota_)
         if x["especial"] == "awd":
             d = re.search(r"awarded (\d+)\s*-\s*(\d+)(?: to ([^;\]]+))?", x["nota"])
             if not d:

@@ -42,6 +42,12 @@ DERROTA_DUPLA: dict[tuple[str, str, str], str] = {
                                            "dois (RSSSF: \"awarded as a 0-0 defeat against both teams\")",
 }
 ANULADOS: dict[tuple[str, str], str] = {}
+# D-245 (26/12/2026): jogo da rodada de vários dias (D-228) com o dia dado por outra fonte independente, para o mesmo par
+# e placar: (temporada, mandante, visitante, gm, gv) -> (data, fonte). O 1º jogo da NFL (East Bengal 2-1 Mohammedan
+# Sporting, 17/12/1996, no Salt Lake Stadium): o artigo da Wikipédia (nfl_1996-97), com a Indian Express de 18/12/1996.
+DIA_OUTRA_FONTE: dict[tuple, tuple[str, str]] = {
+    ("1996/97", "East Bengal", "Mohammedan de Calcutá", 2, 1): ("1996-12-17", "Wikipédia"),
+}
 PONTO_DADO: dict[tuple[str, str], tuple[int, str]] = {
     (tp_, c): (1, "o jogo Minerva Punjab x Real Kashmir (fevereiro de 2019, adiado depois do atentado de Pulwama) não foi "
                   "disputado e a AIFF deu 1 ponto a cada um (reunião do comitê da liga de 13/04/2019; a nota da tabela da "

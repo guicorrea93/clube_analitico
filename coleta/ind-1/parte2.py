@@ -10,8 +10,9 @@ módulo só monta a classificação e a conta dos jogos esperados de cada fase):
   6º), em importar.py.
 
 classificacao_fases(partes) -> [linhas]: a tabela da última fase (nas acumuladas, o grupo do título e depois o do
-rebaixamento, com as posições da RSSSF) e, abaixo, os eliminados de cada fase anterior, pela posição no grupo, pelos
-pontos, pelo saldo e pelos gols pró. Nas fases sem pontos acumulados os números somam as tabelas das fases (os jogos
+rebaixamento, com as posições da RSSSF) e, abaixo, os eliminados de cada fase anterior (D-02, D-263): pelos pontos da
+fase (por jogo só entre grupos de tamanhos diferentes, D-247), pelo saldo e pelos gols pró, não pela posição no grupo
+(a opção C, recusada). Nas fases sem pontos acumulados os números somam as tabelas das fases (os jogos
 todos da edição); nas acumuladas, os da tabela da segunda fase.
 """
 from __future__ import annotations
@@ -23,6 +24,19 @@ def _soma(linhas: list[dict]) -> dict:
         for k in s:
             s[k] += x[k]
     return s
+
+
+def _ordem_eliminados(bloco: list[tuple[dict, str, int]]) -> list[dict]:
+    """Os eliminados na mesma fase (D-02, D-263): num grupo só, a ordem da tabela; entre grupos em paralelo, pelos pontos
+    da fase (por jogo, com o saldo e os gols pró por jogo, só quando os grupos têm tamanhos diferentes, D-247), depois o
+    saldo e os gols pró; no mesmo grupo e com os mesmos números, a ordem da tabela. A posição no grupo antes dos pontos
+    (opção C da D-247) foi recusada."""
+    if len({g for _, g, _ in bloco}) <= 1:
+        return [x for x, _, _ in sorted(bloco, key=lambda b: b[0]["pos"])]
+    por_jogo = len({n for _, _, n in bloco}) > 1
+    val = lambda x, v: v / (x["jogos"] or 1) if por_jogo else v
+    return [x for x, _, _ in sorted(bloco, key=lambda b: (-val(b[0], b[0]["pontos"]), -val(b[0], b[0]["gp"] - b[0]["gc"]),
+                                                           -val(b[0], b[0]["gp"]), b[0]["pos"]))]
 
 
 def classificacao_fases(partes: list[tuple[dict, dict]]) -> list[dict]:
@@ -49,9 +63,8 @@ def classificacao_fases(partes: list[tuple[dict, dict]]) -> list[dict]:
         for g, ls in d["tabelas"].items():
             for x in ls:
                 if x["clube"] not in vistos:
-                    bloco.append(x)
-        bloco.sort(key=lambda x: (x["pos"], -x["pontos"], -(x["gp"] - x["gc"]), -x["gp"]))
-        for x in bloco:
+                    bloco.append((x, g, len(ls)))
+        for x in _ordem_eliminados(bloco):
             vistos.add(x["clube"])
             s = _soma(por_clube[x["clube"]])
             saida.append(dict(x, **s, fase_final=f["nome"]))

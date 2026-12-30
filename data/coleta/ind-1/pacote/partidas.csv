@@ -2,33 +2,33 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199697-0001,1996/97,Primeira fase,Grupo A,2,1996-12-21,,East Bengal,Indian Bank,1,0,,,,,,,RSSSF,india97,,
 199697-0002,1996/97,Primeira fase,Grupo A,2,1996-12-21,,Mohammedan de Calcutá,ITI,2,1,,,,,,,RSSSF,india97,,
 199697-0003,1996/97,Primeira fase,Grupo A,2,1997-01-01,,JCT,Salgaocar,0,0,,,,,,,RSSSF,india97,,
-199697-0004,1996/97,Primeira fase,Grupo A,1,,,East Bengal,Mohammedan de Calcutá,2,1,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 17,18,19)"
-199697-0005,1996/97,Primeira fase,Grupo A,1,,,JCT,Indian Bank,3,0,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 17,18,19)"
-199697-0006,1996/97,Primeira fase,Grupo A,1,,,Salgaocar,ITI,0,0,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 17,18,19)"
-199697-0007,1996/97,Primeira fase,Grupo A,3,,,Indian Bank,Salgaocar,0,1,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 23,24)"
-199697-0008,1996/97,Primeira fase,Grupo A,3,,,Mohammedan de Calcutá,JCT,0,1,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 23,24)"
-199697-0009,1996/97,Primeira fase,Grupo A,3,,,East Bengal,ITI,2,0,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 23,24)"
-199697-0010,1996/97,Primeira fase,Grupo A,4,,,Indian Bank,Mohammedan de Calcutá,1,0,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 26,28)"
-199697-0011,1996/97,Primeira fase,Grupo A,4,,,Salgaocar,East Bengal,0,0,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 26,28)"
-199697-0012,1996/97,Primeira fase,Grupo A,4,,,ITI,JCT,2,4,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 26,28)"
-199697-0013,1996/97,Primeira fase,Grupo A,5,,,East Bengal,JCT,1,1,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 26,30)"
-199697-0014,1996/97,Primeira fase,Grupo A,5,,,Mohammedan de Calcutá,Salgaocar,0,1,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 26,30)"
-199697-0015,1996/97,Primeira fase,Grupo A,5,,,Indian Bank,ITI,2,0,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 26,30)"
-199697-0016,1996/97,Primeira fase,Grupo B,1,,,Dempo,Churchill Brothers,1,0,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 19,20)"
-199697-0017,1996/97,Primeira fase,Grupo B,1,,,Mohun Bagan,Air India,0,0,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 19,20)"
-199697-0018,1996/97,Primeira fase,Grupo B,1,,,Kerala Police,Mahindra United,0,1,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 19,20)"
-199697-0019,1996/97,Primeira fase,Grupo B,2,,,Dempo,Air India,0,1,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 22,23)"
-199697-0020,1996/97,Primeira fase,Grupo B,2,,,Churchill Brothers,Mahindra United,2,1,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 22,23)"
-199697-0021,1996/97,Primeira fase,Grupo B,2,,,Mohun Bagan,Kerala Police,4,2,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 22,23)"
-199697-0022,1996/97,Primeira fase,Grupo B,3,,,Dempo,Mahindra United,3,0,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 26,27)"
-199697-0023,1996/97,Primeira fase,Grupo B,3,,,Air India,Kerala Police,2,1,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 26,27)"
-199697-0024,1996/97,Primeira fase,Grupo B,3,,,Churchill Brothers,Mohun Bagan,1,1,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 26,27)"
-199697-0025,1996/97,Primeira fase,Grupo B,4,,,Dempo,Kerala Police,2,0,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 28,29)"
-199697-0026,1996/97,Primeira fase,Grupo B,4,,,Mahindra United,Mohun Bagan,1,1,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 28,29)"
-199697-0027,1996/97,Primeira fase,Grupo B,4,,,Air India,Churchill Brothers,3,2,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 28,29)"
-199697-0028,1996/97,Primeira fase,Grupo B,5,,,Dempo,Mohun Bagan,1,0,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 31, Jan 3); RSSSF: ""2-0?"""
-199697-0029,1996/97,Primeira fase,Grupo B,5,,,Churchill Brothers,Kerala Police,2,0,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 31, Jan 3)"
-199697-0030,1996/97,Primeira fase,Grupo B,5,,,Mahindra United,Air India,3,1,,,,,,,RSSSF,india97,,"sem a data do jogo: a RSSSF dá só os dias da rodada (Dec 31, Jan 3)"
+199697-0004,1996/97,Primeira fase,Grupo A,1,1996-12-17,,East Bengal,Mohammedan de Calcutá,2,1,,,,,,,RSSSF,india97,,data entre 17 e 19/12 (a página dá só o intervalo; dia da Wikipédia)
+199697-0005,1996/97,Primeira fase,Grupo A,1,,,JCT,Indian Bank,3,0,,,,,,,RSSSF,india97,,data entre 17 e 19/12 (a página dá só o intervalo)
+199697-0006,1996/97,Primeira fase,Grupo A,1,,,Salgaocar,ITI,0,0,,,,,,,RSSSF,india97,,data entre 17 e 19/12 (a página dá só o intervalo)
+199697-0007,1996/97,Primeira fase,Grupo A,3,,,Indian Bank,Salgaocar,0,1,,,,,,,RSSSF,india97,,data entre 23 e 24/12 (a página dá só o intervalo)
+199697-0008,1996/97,Primeira fase,Grupo A,3,,,Mohammedan de Calcutá,JCT,0,1,,,,,,,RSSSF,india97,,data entre 23 e 24/12 (a página dá só o intervalo)
+199697-0009,1996/97,Primeira fase,Grupo A,3,,,East Bengal,ITI,2,0,,,,,,,RSSSF,india97,,data entre 23 e 24/12 (a página dá só o intervalo)
+199697-0010,1996/97,Primeira fase,Grupo A,4,,,Indian Bank,Mohammedan de Calcutá,1,0,,,,,,,RSSSF,india97,,data entre 26 e 28/12 (a página dá só o intervalo)
+199697-0011,1996/97,Primeira fase,Grupo A,4,,,Salgaocar,East Bengal,0,0,,,,,,,RSSSF,india97,,data entre 26 e 28/12 (a página dá só o intervalo)
+199697-0012,1996/97,Primeira fase,Grupo A,4,,,ITI,JCT,2,4,,,,,,,RSSSF,india97,,data entre 26 e 28/12 (a página dá só o intervalo)
+199697-0013,1996/97,Primeira fase,Grupo A,5,,,East Bengal,JCT,1,1,,,,,,,RSSSF,india97,,data entre 26 e 30/12 (a página dá só o intervalo)
+199697-0014,1996/97,Primeira fase,Grupo A,5,,,Mohammedan de Calcutá,Salgaocar,0,1,,,,,,,RSSSF,india97,,data entre 26 e 30/12 (a página dá só o intervalo)
+199697-0015,1996/97,Primeira fase,Grupo A,5,,,Indian Bank,ITI,2,0,,,,,,,RSSSF,india97,,data entre 26 e 30/12 (a página dá só o intervalo)
+199697-0016,1996/97,Primeira fase,Grupo B,1,,,Dempo,Churchill Brothers,1,0,,,,,,,RSSSF,india97,,data entre 19 e 20/12 (a página dá só o intervalo)
+199697-0017,1996/97,Primeira fase,Grupo B,1,,,Mohun Bagan,Air India,0,0,,,,,,,RSSSF,india97,,data entre 19 e 20/12 (a página dá só o intervalo)
+199697-0018,1996/97,Primeira fase,Grupo B,1,,,Kerala Police,Mahindra United,0,1,,,,,,,RSSSF,india97,,data entre 19 e 20/12 (a página dá só o intervalo)
+199697-0019,1996/97,Primeira fase,Grupo B,2,,,Dempo,Air India,0,1,,,,,,,RSSSF,india97,,data entre 22 e 23/12 (a página dá só o intervalo)
+199697-0020,1996/97,Primeira fase,Grupo B,2,,,Churchill Brothers,Mahindra United,2,1,,,,,,,RSSSF,india97,,data entre 22 e 23/12 (a página dá só o intervalo)
+199697-0021,1996/97,Primeira fase,Grupo B,2,,,Mohun Bagan,Kerala Police,4,2,,,,,,,RSSSF,india97,,data entre 22 e 23/12 (a página dá só o intervalo)
+199697-0022,1996/97,Primeira fase,Grupo B,3,,,Dempo,Mahindra United,3,0,,,,,,,RSSSF,india97,,data entre 26 e 27/12 (a página dá só o intervalo)
+199697-0023,1996/97,Primeira fase,Grupo B,3,,,Air India,Kerala Police,2,1,,,,,,,RSSSF,india97,,data entre 26 e 27/12 (a página dá só o intervalo)
+199697-0024,1996/97,Primeira fase,Grupo B,3,,,Churchill Brothers,Mohun Bagan,1,1,,,,,,,RSSSF,india97,,data entre 26 e 27/12 (a página dá só o intervalo)
+199697-0025,1996/97,Primeira fase,Grupo B,4,,,Dempo,Kerala Police,2,0,,,,,,,RSSSF,india97,,data entre 28 e 29/12 (a página dá só o intervalo)
+199697-0026,1996/97,Primeira fase,Grupo B,4,,,Mahindra United,Mohun Bagan,1,1,,,,,,,RSSSF,india97,,data entre 28 e 29/12 (a página dá só o intervalo)
+199697-0027,1996/97,Primeira fase,Grupo B,4,,,Air India,Churchill Brothers,3,2,,,,,,,RSSSF,india97,,data entre 28 e 29/12 (a página dá só o intervalo)
+199697-0028,1996/97,Primeira fase,Grupo B,5,,,Dempo,Mohun Bagan,1,0,,,,,,,RSSSF,india97,,"data entre 31/12 e 03/01 (a página dá só o intervalo); RSSSF: ""2-0?"""
+199697-0029,1996/97,Primeira fase,Grupo B,5,,,Churchill Brothers,Kerala Police,2,0,,,,,,,RSSSF,india97,,data entre 31/12 e 03/01 (a página dá só o intervalo)
+199697-0030,1996/97,Primeira fase,Grupo B,5,,,Mahindra United,Air India,3,1,,,,,,,RSSSF,india97,,data entre 31/12 e 03/01 (a página dá só o intervalo)
 199697-0031,1996/97,Segunda fase,,5,1997-01-25,,Indian Bank,Salgaocar,1,1,,,,,,,RSSSF,india97,,
 199697-0032,1996/97,Segunda fase,,5,1997-01-25,,Dempo,Churchill Brothers,2,3,,,,,,,RSSSF,india97,,
 199697-0033,1996/97,Segunda fase,,5,1997-01-27,,East Bengal,Indian Bank,0,0,,,,,,,RSSSF,india97,,
