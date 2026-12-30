@@ -1432,3 +1432,27 @@ bra-copa-do-brasil. Todas "-> OK".
   jogo com data.
 - **O painel não mudou** (as duas competições saíram iguais, a mesma VERSAO cdbad99664): nada a publicar.
 - **Teste:** testar_telas com 454 telas, 0 erro (todas as abas das 2 e duas telas de cada uma das outras 208).
+
+## Agente 1 (30/12/2026): América do Sul pelo d7c683376 (10º recado da revisão de 30/12)
+
+- **Recarregadas pelo d7c683376** (o mesmo commit do main nos 28 pacotes; 27): arg-1, arg-2, arg-3, bol-1, bol-2,
+  chi-1, chi-2, chi-3, chi-copa, col-1, col-2, ecu-1, ecu-2, ecu-3, par-1, par-2, par-3, per-1, per-2, per-3, uru-1,
+  uru-2, uru-3, uru-copa, ven-1, ven-2 e ven-copa. Todas "-> OK".
+- **NOVA na LIBERADAS:** ven-3 (24 edições, 2.927 jogos, 146 clubes novos; 9 de 184 clubes com escudo). **211
+  competições no site.**
+- **Jogos que saíram** (conferido pelo clube, pela data e pelo placar, não pelo id):
+  - arg-1: de 43.698 para 43.695.
+    - Saiu o Newell's × Lanús de 19/07/1968, sem placar, que repetia o W.O. de 16/06 (fica o W.O., com a nota).
+    - Os dois jogos de 1976 gravados duas vezes (Atlanta × Estudiantes e Ferro Carril Oeste × Vélez Sarsfield) viraram
+      um só cada, com o placar e a data do início (D-259).
+    - Nenhum jogo certo sumiu.
+  - bol-2: de 2.487 para 2.490, sem nenhum que saísse. Os 3 novos: Fancesa 3-1 Real Tomayapo (2020), Universitario de
+    Beni 2-1 24 de Septiembre e 24 de Septiembre 1-3 Torre Fuerte (2023).
+- **3º que mudaram no ar** (nenhum campeão ou vice):
+  - bol-2: 2008 (Universidad Cruceña → Fancesa) e 2020 (Vaca Díez → Fancesa);
+  - chi-2: 2024 (Rangers de Talca → Deportes Limache) e 2025 (Cobreloa → Deportes Concepción).
+- ecu-1 e ecu-2 saíram iguais no painel. Na ven-supercopa entrou só o nome da 3ª divisão (CONF.niveis), porque a ven-3
+  entrou no site.
+- **Fora:** todo o Brasil (espera a reconferência de 627db01fc, 17483fc10 e 8e11eb4a8), chn-1, ncl-2 e a Europa nova.
+- **Teste:** testar_telas com 881 telas, 0 erro (todas as abas das 27 que mudaram ou entraram e duas telas de cada uma
+  das outras 184).

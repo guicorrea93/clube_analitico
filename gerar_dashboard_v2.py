@@ -152,7 +152,8 @@ LIBERADAS = {"bra-serie-c", "bra-serie-d", "bra-copa-do-brasil", "bra-sp-1", "ar
              "par-supercopa", "ecu-3", "ecu-supercopa", "col-3", "col-supercopa", "ven-supercopa", "uru-supercopa", "arg-3",
              "arg-copa-liga", "arg-copa-superliga", "arg-copa-campeonato", "arg-supercopa", "arg-supercopa-internacional",
              "arg-trofeo-campeones",
-             "ven-2", "uru-3"}   # América do Sul (revisão de 30/12, 3º recado, pelo 95cd0159e)
+             "ven-2", "uru-3",   # América do Sul (revisão de 30/12, 3º recado, pelo 95cd0159e)
+             "ven-3"}   # (revisão de 30/12, 10º recado, pelo d7c683376)
 
 
 def competicoes_dos_pacotes() -> None:
