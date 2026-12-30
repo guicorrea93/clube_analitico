@@ -64,7 +64,12 @@ ARQUIVO: dict[str, str] = {t.replace("Jordan ", "").strip(): a for a, t in
                            json.loads((PASTA / "paginas.json").read_text(encoding="utf-8")).items()
                            if a != "jordchamp.html"} if (PASTA / "paginas.json").exists() else {}
 # primeiro mês do primeiro ano, quando não é agosto
-JANELA: dict[str, int] = {"2020/21": 3}   # 2020/21: de março de 2020 a janeiro de 2021 (a pausa da covid)
+# 2002/03 (JOR1-003, 2º parecer da revisão de 30/12/2026): a página abre com a "Round 1 [Jul 12]", antes das rodadas de
+# agosto de 2002 (a temporada acaba em março de 2003): julho é de 2002
+JANELA: dict[str, int] = {"2020/21": 3,   # 2020/21: de março de 2020 a janeiro de 2021 (a pausa da covid)
+                          "2002/03": 7}
+# a janela de antes do conserto, só para a ordem dos jogos (data_ordem: os ids não mudam)
+JANELA_ANTES: dict[str, int] = {"2002/03": 8}
 SEM_HIFEN = {"2003/04"}
 # o título da liga depois de outra competição do começo da página (2001: o "League Shield" de pré-temporada vem antes
 # da "League Championship 2001"): a leitura volta a valer
@@ -93,9 +98,17 @@ def texto(tp: str) -> str:
     return t
 
 
-def ano_da_data(mes: int, tp: str) -> int:
+def ano_da_data(mes: int, tp: str, janela: dict | None = None) -> int:
     ini, fim = anos(tp)
-    return ini if ini == fim or mes >= JANELA.get(tp, 8) else fim
+    return ini if ini == fim or mes >= (JANELA if janela is None else janela).get(tp, 8) else fim
+
+
+def data_ordem(data: str | None, tp: str) -> str | None:
+    """A data com a janela de antes (JANELA_ANTES), quando o ano muda: só ordena os jogos (os ids não mudam)."""
+    if not data or tp not in JANELA_ANTES:
+        return None
+    ano = ano_da_data(int(data[5:7]), tp, JANELA_ANTES)
+    return f"{ano}{data[4:]}" if ano != int(data[:4]) else None
 
 
 def _data(s: str, tp: str) -> str | None:

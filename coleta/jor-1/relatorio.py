@@ -40,7 +40,7 @@ e 2012/13, que só mostra os ~103 últimos jogos de cada temporada; `coleta/jor-
 é também de um clube de outro país (Al-Faisaly de Amman, Al-Ahli de Amman, Al-Jazeera de Amman, Al-Arabi de Irbid,
 Al-Hussein de Irbid...). Identidade pela regra D-29 a, pelos artigos dos clubes e pela RSSSF (motivos no
 `coleta/jor-1/clubes_jor.py`): Al-Wehdat = Al-Deffatain (1986-1989); Al-Ahli = Koban Club (1944); Ittihad Al-Ramtha =
-"Ramtha Union"; Al-Sarhan = Sama Al-Sarhan; a confirmar: Shabab Al-Ordon = Al-Qadisiya; separados: Moghayer Al-Sarhan ≠
+"Ramtha Union"; Al-Sarhan = Sama Al-Sarhan; Shabab Al-Ordon = Al-Qadisiya (decisão D-288, 30/12/2026); separados: Moghayer Al-Sarhan ≠
 Al-Sarhan, Al-Hussein ≠ Shabab Al-Hussein, Al-Ramtha ≠ Ittihad Al-Ramtha.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem placar dado fica de fora. Jogos: a
@@ -51,8 +51,10 @@ jogo; o resto da tabela de confrontos entra sem a data); o ogol em 2025/26 e par
 o jogo fica sem data, com "data entre ... (a página dá só o intervalo)" na observação ({d228}). O desempate do título (1972, 1977, 1996/97, 2011/12) na fase
 "Desempate do título". Correções com prova em `coleta/jor-1/explicacoes.py`. Classificação: a tabela final da RSSSF (a da
 Wikipédia em 1996/97, quando a RSSSF só tem os pontos), com o campeão em cima; 2003/04 em fases (`parte2.py`). Pontos por
-vitória tirados da tabela. Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos
-gols têm autor.
+vitória tirados da tabela. Rebaixado: o marcado na tabela, o perdedor da "Relegation Playoff" da página (1976, 1988,
+2010/11, 2013/14) e os de `explicacoes.REBAIXADO` (1996/97, a marca da RSSSF; 2005/06, o excluído), conferidos com a
+temporada seguinte. Artilheiro (D-75): só quando duas fontes dão o mesmo jogador com os mesmos gols, entre a soma dos gols
+com autor (95% dos gols e a temporada com todos os jogos), a lista "Topscorers" da RSSSF e o top_goalscorer da Wikipédia en.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares da
 RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia; o Soccerway contra os jogos da RSSSF (2012/13) e da
@@ -108,7 +110,7 @@ def main() -> None:
         if d["difs"]:
             linhas.append("- Diferenças: " + "; ".join(d["difs"]) + ".")
         if t in arts:
-            linhas.append("- Artilheiro: " + "; ".join(f"{a['jogador']} ({a['clube']}), {a['gols']}" for a in arts[t]) + ".")
+            linhas.append("- Artilheiro: " + "; ".join(f"{a['jogador']} ({a['clube']}), {a['gols']} ({a['fonte']})" for a in arts[t]) + ".")
         out += linhas + [""]
     ARQ.write_text("\n".join(out), encoding="utf-8")
     print("relatório:", ARQ)

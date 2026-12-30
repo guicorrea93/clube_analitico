@@ -14,7 +14,8 @@ artigos dos clubes na Wikipédia em inglês (data/coleta/jor-1/wikipedia/clubes/
   (1944; o campeão "Jordan" de 1946); Ittihad Al-Ramtha = "Ramtha Union" (2002/03); Al-Karmel = Al-Karmal (1988-1997 e
   2009/10, o mesmo artigo); Al-Jalil = Al-Jaleel; Al-Sarhan = "Sama Al-Sarhan" ("also known as Sama Al-Sarhan");
   Shabab Al-Aqaba = "Al-Aqaba" da RSSSF; Al-Fuheis = "Al-Fahis" (2000); Al-Russeifa = "Al-Rusayfi" (1995/96);
-- a confirmar: Shabab Al-Ordon = Al-Qadisiya ("established in 2002, but originated from its club Al-Qadisiyah"; a RSSSF
+- o mesmo clube, com o nome de hoje (decisão D-288 do Guilherme, 30/12/2026; era "a confirmar"): Shabab Al-Ordon (desde
+  2002) = Al-Qadisiya (1980-2001) ("established in 2002, but originated from its club Al-Qadisiyah"; a RSSSF
   conta os títulos sob um só nome, "Shabab Al-Ordon Al-Qadisiya", e o clube guarda o "Al-Qadisiya" no nome oficial).
   Onde se procurou, sem prova da fusão ou da refundação (24 e 25/12/2026; cópias em data/cache/ident-jor-1/ e
   data/cache/wiki-ar-jor-1/): os artigos en e ar do clube (a ar só dá a fundação em 2002, pelo guia de entidades civis

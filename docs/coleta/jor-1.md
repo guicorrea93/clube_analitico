@@ -23,7 +23,7 @@ e 2012/13, que só mostra os ~103 últimos jogos de cada temporada; `coleta/jor-
 é também de um clube de outro país (Al-Faisaly de Amman, Al-Ahli de Amman, Al-Jazeera de Amman, Al-Arabi de Irbid,
 Al-Hussein de Irbid...). Identidade pela regra D-29 a, pelos artigos dos clubes e pela RSSSF (motivos no
 `coleta/jor-1/clubes_jor.py`): Al-Wehdat = Al-Deffatain (1986-1989); Al-Ahli = Koban Club (1944); Ittihad Al-Ramtha =
-"Ramtha Union"; Al-Sarhan = Sama Al-Sarhan; a confirmar: Shabab Al-Ordon = Al-Qadisiya; separados: Moghayer Al-Sarhan ≠
+"Ramtha Union"; Al-Sarhan = Sama Al-Sarhan; Shabab Al-Ordon = Al-Qadisiya (decisão D-288, 30/12/2026); separados: Moghayer Al-Sarhan ≠
 Al-Sarhan, Al-Hussein ≠ Shabab Al-Hussein, Al-Ramtha ≠ Ittihad Al-Ramtha.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem placar dado fica de fora. Jogos: a
@@ -34,8 +34,10 @@ jogo; o resto da tabela de confrontos entra sem a data); o ogol em 2025/26 e par
 o jogo fica sem data, com "data entre ... (a página dá só o intervalo)" na observação (89 jogos: 1998 61, 1999 28). O desempate do título (1972, 1977, 1996/97, 2011/12) na fase
 "Desempate do título". Correções com prova em `coleta/jor-1/explicacoes.py`. Classificação: a tabela final da RSSSF (a da
 Wikipédia em 1996/97, quando a RSSSF só tem os pontos), com o campeão em cima; 2003/04 em fases (`parte2.py`). Pontos por
-vitória tirados da tabela. Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos
-gols têm autor.
+vitória tirados da tabela. Rebaixado: o marcado na tabela, o perdedor da "Relegation Playoff" da página (1976, 1988,
+2010/11, 2013/14) e os de `explicacoes.REBAIXADO` (1996/97, a marca da RSSSF; 2005/06, o excluído), conferidos com a
+temporada seguinte. Artilheiro (D-75): só quando duas fontes dão o mesmo jogador com os mesmos gols, entre a soma dos gols
+com autor (95% dos gols e a temporada com todos os jogos), a lista "Topscorers" da RSSSF e o top_goalscorer da Wikipédia en.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares da
 RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia; o Soccerway contra os jogos da RSSSF (2012/13) e da
@@ -277,6 +279,7 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Jogos: RSSSF.
 - 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
 - Wikipédia: 90 placares iguais, 0 diferentes.
+- Artilheiro: Sahil Ghazawy (Al-Hussein de Irbid), 14 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 1981
 
@@ -284,12 +287,14 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Jogos: RSSSF.
 - 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
 - Wikipédia: 90 placares iguais, 0 diferentes.
+- Artilheiro: Khalid Alzaabi (Al-Ramtha), 14 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 1982
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Artilheiro: Munir Misbah (Al-Hussein de Irbid), 9 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 1983
 
@@ -297,6 +302,7 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Jogos: RSSSF.
 - 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
 - Al-Hussein de Irbid: +2 ponto(s) na tabela (RSSSF; punição ou bônus).
+- Artilheiro: Ibrahim Sadiya (Amman), 13 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 1984
 
@@ -305,30 +311,36 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - os jogos da tabela de confrontos dão ao Al-Nasr 4-9-9, 27-34 e ao Ain Karem 6-7-9, 19-28, e a tabela da RSSSF, 5-8-9, 27-33 e 6-6-10, 18-28 (um dos jogos entre os dois, empatado na tabela de confrontos, vale vitória do Al-Nasr na tabela); sem outra fonte, ficam os jogos.
 - 132 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
 - Diferenças: tabela, Al-Nasr de Amman: RSSSF {'jogos': 22, 'vitorias': 5, 'empates': 8, 'derrotas': 9, 'gols_pro': 27, 'gols_contra': 33}, jogos {'jogos': 22, 'vitorias': 4, 'empates': 9, 'derrotas': 9, 'gols_pro': 27, 'gols_contra': 34}; tabela, Ain Karem: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 6, 'derrotas': 10, 'gols_pro': 18, 'gols_contra': 28}, jogos {'jogos': 22, 'vitorias': 6, 'empates': 7, 'derrotas': 9, 'gols_pro': 19, 'gols_contra': 28}.
+- Artilheiro: Jamal Ibrahim (Al-Nasr de Amman), 12 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 1985
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
 - 132 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Artilheiro: Jamal Ibrahim (Al-Nasr de Amman), 15 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 1986
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
+- título decidido num desempate entre o Al-Faisaly e o Al-Wehdat (os dois com 25 pontos), abandonado com 2-0 para o Al-Faisaly no 1º tempo (RSSSF: "abandoned after serious crowd disturbances"); o jogo fica fora (sem placar final); o Al-Wehdat, com saldo melhor, fica em 2º.
 - 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Artilheiro: Ratib Al-Dawood (Al-Ramtha), 12 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 1987
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Artilheiro: Faiz Bidaiwi (Al-Ramtha), 9 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 1988
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - 90 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Artilheiro: Faiz Bidaiwi (Al-Ramtha), 10 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 1989
 
@@ -341,6 +353,7 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - 81 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Artilheiro: Arif Hussain (Al-Hussein de Irbid), 11 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 1991/92
 
@@ -357,6 +370,7 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Formato: pontos corridos (só os dois primeiros, com os jogos e os pontos).
 - Jogos: nenhuma.
 - a RSSSF só tem os dois primeiros, com os jogos e os pontos (a tabela da Wikipédia, sem fonte, dá outra ordem: não entra).
+- Artilheiro: Jeries Tadros (Al-Faisaly de Amman), 19 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 1994/95
 
@@ -374,7 +388,6 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Jogos: RSSSF.
 - o título decidido no desempate (Al-Wehdat 1-1 Al-Faisaly, 4-2 nos pênaltis); a tabela da RSSSF só tem os pontos: os números são os da tabela da Wikipédia, que bate com os pontos da RSSSF.
 - tabela da Wikipédia (a RSSSF só tem os pontos ou não tem a tabela inteira).
-- Artilheiro: Abdullah Abu Zamaa (Al-Wehdat), 1; Jerus Tadrus (Al-Faisaly de Amman), 1.
 
 ### 1997
 
@@ -399,25 +412,26 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Jogos: RSSSF.
 - 28 jogos sem data: a rodada da RSSSF dá só o intervalo de dias ("Round 1 [Apr 20-22]"; regra D-228, 25/12/2026: "data entre ..." na observação do jogo).
 - Diferenças: tabela RSSSF x Wikipédia, Al-Ahli de Amman: 22 11-4-7 54-48 x 22 11-4-7 47-29.
+- Artilheiro: Bassam Al-Khatib (Al-Ahli de Amman), 22 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 2000
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- Artilheiro: Jeries Tadros (Al-Faisaly de Amman), 23.
+- Artilheiro: Jeries Tadros (Al-Faisaly de Amman), 23 (soma dos gols com autor (299 de 304) e lista de artilheiros da RSSSF (D-75)).
 
 ### 2001
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - a página da RSSSF começa pelo "League Shield" de pré-temporada (fica fora); a liga é a "League Championship 2001".
-- Artilheiro: Fadi Lafi (Al-Wehdat), 16.
+- Artilheiro: Fadi Lafi (Al-Wehdat), 16 (soma dos gols com autor (261 de 263) e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 2002/03
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- Artilheiro: Mahmood Shalabaya (Al-Wehdat), 11.
+- rodadas 1 a 4 (20 jogos) em julho de 2002: a página abre com a "Round 1 [Jul 12]", antes das rodadas de agosto de 2002 (antes, julho de 2003).
 
 ### 2003/04
 
@@ -425,13 +439,12 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Jogos: RSSSF.
 - fase preliminar em turno único (10 clubes), depois o grupo do título (os 4 primeiros) e o do rebaixamento (os 4 últimos; a RSSSF não tem os resultados: "relegated: Al-Jazeera and Al-Yarmouk").
 - classificação: cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
-- Artilheiro: Awadh Ragheb (Al-Wehdat), 6; Hassan Abdulfattah (Al-Wehdat), 6; Thaer Ibrahim (Kfarsoum), 6.
 
 ### 2004/05
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- Artilheiro: Mustapha Shahda (Al-Baqa'a), 12.
+- Artilheiro: Ala'a Ibrahim (Al-Wehdat), 14 (soma dos gols com autor (281 de 288) e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 2005/06
 
@@ -578,4 +591,6 @@ matriz da Wikipédia (2011/12), no placar e na data.
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: ogol.
-- três turnos (27 rodadas): cada par joga três vezes, um dos clubes duas em casa; o ogol põe o Al-Baqa'a em dois jogos em 31/10/2025 (o da 9ª rodada, adiado, e o da 10ª).
+- três turnos (27 rodadas): cada par joga três vezes, um dos clubes duas em casa; o ogol põe o Al-Baqa'a em dois jogos em 31/10/2025 (o da 9ª rodada, adiado, e o da 10ª): o da 9ª fica com a data do transfermarkt, 20/01/2026 (JOGO_CORRIGE).
+- Shabab Al-Ordon x Al-Ahli de Amman (2025-09-02): corrigido: data do transfermarkt, calendário JO1L 2025 (data/cache/tm-jor-1/2025.html): 2:0 em 25/09/2025 (rodada 8); o ogol dá 02/09/2025.
+- Al-Wehdat x Al-Baqa'a (2025-10-31): corrigido: data do transfermarkt, calendário JO1L 2025 (data/cache/tm-jor-1/2025.html): 4:2 em 20/01/2026 (rodada 9 adiada); o ogol dá 31/10/2025, o dia em que o Al-Baqa'a jogou a rodada 10 com o Al-Sarhan.

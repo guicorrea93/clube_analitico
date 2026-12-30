@@ -250,3 +250,75 @@ def wiki_tabela(tp: str) -> list[dict]:
 
 def wiki_resultados(tp: str) -> dict[tuple[str, str], tuple[int, int]]:
     return wiki.resultados(tp)
+
+
+# artilheiros (D-75; 2º parecer da revisão, 30/12/2026): a lista "Topscorers" da RSSSF e o top_goalscorer da Wikipédia en
+TOPO_RSSSF = re.compile(r"(?im)^\s*top ?scorers?\s*:?\s*$")
+LINHA_ART = [   # "14 Sahil Ghazawy (Hussein)"; "1. Bassam Al-Khatib (Al-Ahly)   22"; "Jeris Tadros (Al Faysali)   19 goals"
+    re.compile(r"^\s*(?P<g>\d+)\s+(?P<n>[A-Za-z][^()]*?)\s*\((?P<c>[^)]+)\)\s*$"),
+    re.compile(r"^\s*\d+\.\s+(?P<n>[A-Za-z][^()]*?)\s*\((?P<c>[^)]+)\)\s+(?P<g>\d+)\s*$"),
+    re.compile(r"^\s*(?P<n>[A-Za-z][^()]*?)\s*\((?P<c>[^)]+)\)\s+(?P<g>\d+)\s*(goals)?\s*$"),
+]
+
+
+def rsssf_artilheiro(tp: str) -> tuple[str, str, int] | None:
+    """O 1º da lista "Topscorers" da página da RSSSF: (jogador, clube como a página escreve, gols); None sem a lista ou com
+    o 1º lugar dividido (a linha de baixo sem número, ou com os mesmos gols)."""
+    t = ler_rsssf.texto(tp)
+    m = TOPO_RSSSF.search(t)
+    if not m:
+        return None
+    linhas = [ln for ln in t[m.end():].lstrip("\n").split("\n\n")[0].splitlines() if ln.strip()]
+    lidas = []
+    for ln in linhas[:2]:
+        x = next((r.match(ln) for r in LINHA_ART if r.match(ln)), None)
+        if x is None:   # "   Wqalid al-Shakran (Ramtha)": o mesmo número do de cima
+            lidas.append(None)
+            continue
+        lidas.append((x.group("n").strip(), x.group("c").strip(), int(x.group("g"))))
+    if not lidas or lidas[0] is None:
+        return None
+    if len(lidas) > 1 and (lidas[1] is None or lidas[1][2] == lidas[0][2]):
+        return None
+    return lidas[0]
+
+
+def wiki_artilheiro(tp: str) -> tuple[str, str, int] | None:
+    """O top_goalscorer do artigo da temporada na Wikipédia en: (jogador, clube de exibição ou "", gols); None sem o campo
+    ou com mais de um jogador."""
+    t = wiki._texto(tp)
+    m = re.search(r"(?ims)^\s*\|\s*top_goalscorer\s*=\s*(.*?)(?=^\s*\||^\s*\}\}|\Z)", t)
+    if not m:
+        return None
+    s = re.split(r"\s\|\s*\w+\s*=", m.group(1).replace("\n", " "))[0]   # o campo seguinte na mesma linha
+    s = re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>|<ref.*$", "", s)
+    s = re.sub(r"\{\{flagicon\|[^}]*\}\}|<br\s*/?>|&nbsp;|'''", " ", s)
+    s = re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]", r"\1", s)
+    s = re.sub(r"<[^>]+>", " ", s)
+    g = re.search(r"(\d+)\s*goals", s)
+    nome = s.split("(")[0].strip(" ,")
+    if not g or not nome or "," in nome:
+        return None
+    cl = re.search(r"\(([^()]*?)\s*(?:-\s*\d|\)|\d)", s)
+    c = clube(cl.group(1).strip(" -"), tp) if cl else None
+    return re.sub(r"\s+", " ", nome).strip(), c or "", int(g.group(1))
+
+
+def _chave_jogador(nome: str) -> str:
+    import unicodedata
+    s = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"['`´]", "", s)
+    partes = [re.sub(r"^(al|el)[\s-]+", "", p) for p in re.split(r"\s+(?=\S)", s.replace("-", " - "))]
+    s = re.sub(r"\b(al|el)\s+", "", " ".join(partes))
+    return re.sub(r"[^a-z]", "", s)
+
+
+def mesmo_jogador(a: str, b: str) -> bool:
+    """A mesma pessoa em duas grafias da transliteração do árabe ("Khalid Alzaabi" e "Khalid al-Zaaby", "Arif Hussain" e
+    "Aref Hussein"): a mesma inicial e 75% de semelhança sem o "Al-", os hífens e os apóstrofos. Só vale junto com os
+    mesmos gols (artilheiro do importar.py)."""
+    from difflib import SequenceMatcher
+    x, y = _chave_jogador(a), _chave_jogador(b)
+    if x and y and x.startswith("al") != y.startswith("al"):
+        x, y = re.sub(r"^al", "", x), re.sub(r"^al", "", y)
+    return bool(x) and bool(y) and x[0] == y[0] and SequenceMatcher(None, x, y).ratio() >= 0.75

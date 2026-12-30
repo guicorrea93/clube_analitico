@@ -314,6 +314,7 @@
 "temporada": "1986",
 "difs": [],
 "obs": [
+"título decidido num desempate entre o Al-Faisaly e o Al-Wehdat (os dois com 25 pontos), abandonado com 2-0 para o Al-Faisaly no 1º tempo (RSSSF: \"abandoned after serious crowd disturbances\"); o jogo fica fora (sem placar final); o Al-Wehdat, com saldo melhor, fica em 2º",
 "90 jogo(s) só na tabela de confrontos da RSSSF (sem a data)"
 ],
 "conf": {},
@@ -473,7 +474,9 @@
 {
 "temporada": "2002/03",
 "difs": [],
-"obs": [],
+"obs": [
+"rodadas 1 a 4 (20 jogos) em julho de 2002: a página abre com a \"Round 1 [Jul 12]\", antes das rodadas de agosto de 2002 (antes, julho de 2003)"
+],
 "conf": {},
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 10 clubes"
@@ -798,7 +801,9 @@
 "temporada": "2025/26",
 "difs": [],
 "obs": [
-"três turnos (27 rodadas): cada par joga três vezes, um dos clubes duas em casa; o ogol põe o Al-Baqa'a em dois jogos em 31/10/2025 (o da 9ª rodada, adiado, e o da 10ª)"
+"três turnos (27 rodadas): cada par joga três vezes, um dos clubes duas em casa; o ogol põe o Al-Baqa'a em dois jogos em 31/10/2025 (o da 9ª rodada, adiado, e o da 10ª): o da 9ª fica com a data do transfermarkt, 20/01/2026 (JOGO_CORRIGE)",
+"Shabab Al-Ordon x Al-Ahli de Amman (2025-09-02): corrigido: data do transfermarkt, calendário JO1L 2025 (data/cache/tm-jor-1/2025.html): 2:0 em 25/09/2025 (rodada 8); o ogol dá 02/09/2025",
+"Al-Wehdat x Al-Baqa'a (2025-10-31): corrigido: data do transfermarkt, calendário JO1L 2025 (data/cache/tm-jor-1/2025.html): 4:2 em 20/01/2026 (rodada 9 adiada); o ogol dá 31/10/2025, o dia em que o Al-Baqa'a jogou a rodada 10 com o Al-Sarhan"
 ],
 "conf": {},
 "fonte_jogos": "ogol",

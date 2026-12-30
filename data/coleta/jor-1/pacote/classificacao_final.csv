@@ -44,7 +44,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1976,3,Al-Ahli de Amman,10,4,3,3,18,18,11,,,RSSSF (com o campeão da lista em cima),
 1976,4,Al-Jeel,10,3,4,3,14,17,10,,,RSSSF (com o campeão da lista em cima),
 1976,5,Al-Jazeera de Amman,10,1,3,6,10,15,5,,,RSSSF (com o campeão da lista em cima),
-1976,6,Al-Wehdat,10,0,5,5,15,26,5,,,RSSSF (com o campeão da lista em cima),
+1976,6,Al-Wehdat,10,0,5,5,15,26,5,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: perdeu a repescagem para o Al-Jazeera de Amman (RSSSF: ""Relegation Playoff Al-Jazira 2-1 Al-Wehdat"")"
 1977,1,Al-Faisaly de Amman,10,5,4,1,17,8,14,,campeao,RSSSF (com o campeão da lista em cima),
 1977,2,Al-Jeel,10,5,4,1,21,16,14,,,RSSSF (com o campeão da lista em cima),
 1977,3,Al-Ramtha,10,4,3,3,17,17,11,,,RSSSF (com o campeão da lista em cima),
@@ -129,7 +129,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1985,10,Ain Karem,22,3,9,10,20,34,15,,rebaixado,RSSSF (com o campeão da lista em cima),
 1985,11,Al-Arabi de Irbid,22,3,8,11,14,26,14,,rebaixado,RSSSF (com o campeão da lista em cima),
 1985,12,Al-Baqa'a,22,2,1,19,20,74,5,,rebaixado,RSSSF (com o campeão da lista em cima),
-1986,1,Al-Faisaly de Amman,18,9,7,2,28,11,25,,campeao,RSSSF (com o campeão da lista em cima),
+1986,1,Al-Faisaly de Amman,18,9,7,2,28,11,25,,campeao,RSSSF (com o campeão da lista em cima),"campeão num desempate com o Al-Wehdat (os dois com 25 pontos), abandonado com 2-0 para o Al-Faisaly no 1º tempo por briga na torcida (RSSSF: ""Faysali won championship after a playoff against Wahdat, which was abandoned after serious crowd disturbances with the score 2-0 to Faysali in the first half""); o jogo fica fora (sem placar final)"
 1986,2,Al-Wehdat,18,10,5,3,34,11,25,,,RSSSF (com o campeão da lista em cima),
 1986,3,Al-Ahli de Amman,18,9,5,4,29,18,23,,,RSSSF (com o campeão da lista em cima),
 1986,4,Al-Ramtha,18,5,10,3,26,16,20,,,RSSSF (com o campeão da lista em cima),
@@ -157,7 +157,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1988,6,Al-Ahli de Amman,18,5,7,6,14,15,17,,,RSSSF (com o campeão da lista em cima),
 1988,7,Shabab Al-Ordon,18,4,6,8,12,18,14,,,RSSSF (com o campeão da lista em cima),
 1988,8,Sahab,18,5,3,10,14,23,13,,,RSSSF (com o campeão da lista em cima),
-1988,9,Amman,18,5,3,10,11,20,13,,,RSSSF (com o campeão da lista em cima),
+1988,9,Amman,18,5,3,10,11,20,13,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: perdeu a repescagem para o Sahab (RSSSF: ""Relegation Playoff Sahab w/o Amman [Amman dns]"")"
 1988,10,Al-Karmel,18,4,0,14,11,31,8,,rebaixado,RSSSF (com o campeão da lista em cima),
 1989,1,Al-Faisaly de Amman,18,13,4,1,32,8,30,,campeao,RSSSF (com o campeão da lista em cima),
 1989,2,Al-Ramtha,18,13,2,3,31,12,28,,,RSSSF (com o campeão da lista em cima),
@@ -211,8 +211,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996/97,6,Al-Hussein de Irbid,18,5,7,6,24,28,22,,,Wikipédia (com o campeão da lista em cima),
 1996/97,7,Shabab Al-Ordon,18,5,6,7,26,30,21,,,Wikipédia (com o campeão da lista em cima),
 1996/97,8,Shabab Al-Hussein,18,4,5,9,21,35,17,,,Wikipédia (com o campeão da lista em cima),
-1996/97,9,Kfarsoum,18,3,6,9,20,32,15,,,Wikipédia (com o campeão da lista em cima),
-1996/97,10,Al-Qawqazi,18,1,4,13,12,47,7,,,Wikipédia (com o campeão da lista em cima),
+1996/97,9,Kfarsoum,18,3,6,9,20,32,15,,rebaixado,Wikipédia (com o campeão da lista em cima),"rebaixado: RSSSF (jord97): ""9.Kfarsum 18 15 Relegated""; Wikipédia: ""relegated = Kufrsoum""; fora de 1997"
+1996/97,10,Al-Qawqazi,18,1,4,13,12,47,7,,rebaixado,Wikipédia (com o campeão da lista em cima),"rebaixado: RSSSF (jord97): ""10.Al Qawqazi 18 7 Relegated""; Wikipédia: ""relegated = Al-Qawqazi""; fora de 1997"
 1997,1,Al-Wehdat,18,15,2,1,36,5,47,,campeao,RSSSF (com o campeão da lista em cima),
 1997,2,Al-Faisaly de Amman,18,15,1,2,59,15,46,,,RSSSF (com o campeão da lista em cima),
 1997,3,Al-Hussein de Irbid,18,8,4,6,30,26,30,2,,RSSSF (com o campeão da lista em cima),
@@ -281,10 +281,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003/04,4,Al-Baqa'a,12,5,4,3,20,15,19,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),grupo do título
 2003/04,5,Shabab Al-Hussein,9,3,3,3,13,13,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),primeira fase
 2003/04,6,Al-Ramtha,9,3,2,4,11,13,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),primeira fase
-2003/04,7,Kfarsoum,9,2,2,5,13,23,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),primeira fase
-2003/04,8,Al-Jazeera de Amman,9,1,3,5,8,18,6,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),primeira fase
-2003/04,9,Al-Yarmouk de Amman,9,1,2,6,7,17,5,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),primeira fase
-2003/04,10,Al-Ahli de Amman,9,1,1,7,11,22,4,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),primeira fase
+2003/04,7,Kfarsoum,9,2,2,5,13,23,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),primeira fase; grupo do rebaixamento (a RSSSF não tem os resultados): ficou na liga
+2003/04,8,Al-Ahli de Amman,9,1,1,7,11,22,4,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),primeira fase; grupo do rebaixamento (a RSSSF não tem os resultados): ficou na liga
+2003/04,9,Al-Jazeera de Amman,9,1,3,5,8,18,6,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),primeira fase; grupo do rebaixamento (a RSSSF não tem os resultados): rebaixado
+2003/04,10,Al-Yarmouk de Amman,9,1,2,6,7,17,5,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),primeira fase; grupo do rebaixamento (a RSSSF não tem os resultados): rebaixado
 2004/05,1,Al-Wehdat,18,16,2,0,41,8,50,,campeao,RSSSF (com o campeão da lista em cima),
 2004/05,2,Al-Hussein de Irbid,18,11,3,4,48,27,36,,,RSSSF (com o campeão da lista em cima),
 2004/05,3,Al-Faisaly de Amman,18,10,1,7,31,19,31,,,RSSSF (com o campeão da lista em cima),
@@ -302,7 +302,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005/06,5,Al-Ramtha,18,7,5,6,23,28,26,,,RSSSF (com o campeão da lista em cima),
 2005/06,6,Al-Baqa'a,18,6,4,8,23,23,22,,,RSSSF (com o campeão da lista em cima),
 2005/06,7,Al-Yarmouk de Amman,18,4,5,9,19,29,17,,,RSSSF (com o campeão da lista em cima),
-2005/06,8,Shabab Al-Hussein,18,4,3,11,25,37,15,,,RSSSF (com o campeão da lista em cima),
+2005/06,8,Shabab Al-Hussein,18,4,3,11,25,37,15,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: excluído da liga (RSSSF: ""8.Shabab Al-Hussein ... Expelled""; Wikipédia: na lista dos rebaixados, ""(expelled)""); fora de 2006/07"
 2005/06,9,Al-Jazeera de Amman,18,3,5,10,19,33,14,,,RSSSF (com o campeão da lista em cima),
 2005/06,10,Kfarsoum,18,2,4,12,17,42,10,,rebaixado,RSSSF (com o campeão da lista em cima),
 2006/07,1,Al-Wehdat,18,13,5,0,40,11,44,,campeao,RSSSF (com o campeão da lista em cima),
@@ -392,7 +392,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013/14,8,Al-Sareeh,22,5,11,6,25,26,26,,,RSSSF (com o campeão da lista em cima),
 2013/14,9,Shabab Al-Ordon,22,7,5,10,32,42,26,,,RSSSF (com o campeão da lista em cima),
 2013/14,10,Mansheyat Bani Hasan,22,6,7,9,27,29,25,,,RSSSF (com o campeão da lista em cima),
-2013/14,11,Al-Arabi de Irbid,22,7,4,11,29,36,25,,,RSSSF (com o campeão da lista em cima),
+2013/14,11,Al-Arabi de Irbid,22,7,4,11,29,36,25,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: perdeu a repescagem para o Mansheyat Bani Hasan (RSSSF: ""Relegation Playoff [May 28] Mansheyat 0-0 Arabi [aet, 3-2 pen]"")"
 2013/14,12,Al-Sheikh Hussein,22,3,1,18,21,46,10,,rebaixado,RSSSF (com o campeão da lista em cima),
 2014/15,1,Al-Wehdat,22,14,6,2,39,10,48,,campeao,RSSSF (com o campeão da lista em cima),
 2014/15,2,Al-Jazeera de Amman,22,11,8,3,25,15,41,,,RSSSF (com o campeão da lista em cima),

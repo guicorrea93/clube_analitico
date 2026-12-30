@@ -33,6 +33,8 @@ FASES: dict[str, list[dict]] = {
 # rebaixados que a tabela não marca (2003/04: o grupo do rebaixamento sem resultados; RSSSF: "results not known;
 # relegated: Al-Jazeera and Al-Yarmouk")
 REBAIXADOS = {"2003/04": {"Al-Jazeera de Amman", "Al-Yarmouk de Amman"}}
+# os 4 do grupo do rebaixamento ("NB: ... bottom-4 against 2 relegation spots")
+GRUPO_REBAIXAMENTO = {"2003/04": ("Kfarsoum", "Al-Jazeera de Amman", "Al-Yarmouk de Amman", "Al-Ahli de Amman")}
 # o título do grupo, na coluna 0 ("Group 1 (North)", "Group 3a (Central; ...)", "Northern Group")
 GRUPO = re.compile(r"^(?:Group\s+(\w+)(?:\s*\(([^);]*))?|(Northern|Southern|Central|Baghdad|Western|Euphrates)\s+Group)\b")
 PT = {"North": "Norte", "South": "Sul", "Central": "Centro", "Northern": "Norte", "Southern": "Sul", "Baghdad": "Bagdá",
@@ -375,6 +377,14 @@ def classificacao(tp: str, of: dict, grupos_fase: list, sem_numeros: dict, r: di
             if c not in ordem:
                 ordem.append(c)
                 notas[c] = f"fase regional ({g}; a RSSSF não tem os resultados)"
+    # o grupo do rebaixamento sem os resultados (2003/04; JOR1-007, 2º parecer da revisão de 30/12/2026): pela fase
+    # alcançada (D-263), os que ficaram na liga acima dos rebaixados; entre eles, a ordem da primeira fase
+    if tp in GRUPO_REBAIXAMENTO:
+        grupo = GRUPO_REBAIXAMENTO[tp]
+        ordem = [c for c in ordem if c not in REBAIXADOS[tp]] + [c for c in ordem if c in REBAIXADOS[tp]]
+        for c in grupo:
+            notas[c] = notas.get(c, "primeira fase") + "; grupo do rebaixamento (a RSSSF não tem os resultados): " + \
+                ("rebaixado" if c in REBAIXADOS[tp] else "ficou na liga")
     clf = []
     for i, c in enumerate(ordem, 1):
         ls = linha_de.get(c, [])

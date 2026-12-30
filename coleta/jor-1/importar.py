@@ -18,7 +18,13 @@
 - D-246 (30/12/2026): o dia marcado com "?" na RSSSF fica, com "data incerta (a página: DD/MM?)"
   (explicacoes.DATA_INCERTA: 1999, rodada 13).
 - Classificação: a tabela final da RSSSF (a da Wikipédia quando a RSSSF não tem a tabela inteira: 1996/97), com o campeão
-  em cima.
+  em cima. Rebaixado: a marca "Relegated" da tabela, o perdedor da "Relegation Playoff" da página (repescagem(): 1976,
+  1988, 2010/11, 2013/14; a repescagem fica fora do pacote) e explicacoes.REBAIXADO (2º parecer da revisão, 30/12/2026).
+- Artilheiro (D-75; 2º parecer da revisão, 30/12/2026): só quando duas fontes dão o mesmo jogador com os mesmos gols
+  (artilheiro()): a soma dos gols com autor (95% dos gols e a temporada com todos os jogos), a lista "Topscorers" da RSSSF
+  e o top_goalscorer da Wikipédia en. Antes, só a soma (o de 1996/97 saía do único jogo da temporada, o desempate).
+- 2002/03 (JOR1-003): as rodadas 1 a 4 em julho de 2002 (ler_rsssf.JANELA); a data de antes fica em data_ordem (os ids
+  não mudam).
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
 
@@ -40,7 +46,8 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_jor import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, AWD_SEM_GOLS, DATA_INCERTA, DATA_SOCCERWAY, JOGO_CORRIGE, REBAIXADO, TABELA_RSSSF  # noqa: E402
+from explicacoes import (AWD, AWD_SEM_GOLS, DATA_INCERTA, DATA_SOCCERWAY, JOGO_CORRIGE, NOME_JOGADOR, NOTA_LINHA,  # noqa: E402
+                         REBAIXADO, TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -69,6 +76,11 @@ TEXTO_TEMPORADA = {
     "2010/11": "o Al-Ahli de Amman desistiu no meio da temporada e os jogos dele foram anulados (RSSSF: \"withdrew, all "
                "matches annulled\"; o Soccerway não os tem); o Kfarsoum e o Al-Hussein de Irbid empataram em 10º e foram à "
                "repescagem (Kfarsoum 3-1, fora do pacote, como as outras repescagens)",
+    "1986": "título decidido num desempate entre o Al-Faisaly e o Al-Wehdat (os dois com 25 pontos), abandonado com 2-0 para o "
+            "Al-Faisaly no 1º tempo (RSSSF: \"abandoned after serious crowd disturbances\"); o jogo fica fora (sem placar "
+            "final); o Al-Wehdat, com saldo melhor, fica em 2º",
+    "2002/03": "rodadas 1 a 4 (20 jogos) em julho de 2002: a página abre com a \"Round 1 [Jul 12]\", antes das rodadas de "
+               "agosto de 2002 (antes, julho de 2003)",
     "2003/04": "fase preliminar em turno único (10 clubes), depois o grupo do título (os 4 primeiros) e o do rebaixamento "
                "(os 4 últimos; a RSSSF não tem os resultados: \"relegated: Al-Jazeera and Al-Yarmouk\")",
 }
@@ -165,6 +177,9 @@ def edicao(of: dict) -> dict:
     pv = pontos_vitoria(tab) or PONTOS_VITORIA.get(tp)
     r["pv"] = pv
     rj = F.rsssf_jogos(tp)
+    for j in rj:   # a data de antes do conserto da janela do ano (2002/03): só a ordem dos ids
+        if F.ler_rsssf.data_ordem(j["data"], tp):
+            j["data_ordem"] = F.ler_rsssf.data_ordem(j["data"], tp)
     for j in rj:   # D-246: o dia com "?" na página fica, com a nota (explicacoes.DATA_INCERTA)
         if (tp, j["data"], j["mandante"], j["visitante"]) in DATA_INCERTA:
             j["obs"].append(f"data incerta (a página: {j['data'][8:]}/{j['data'][5:7]}?)")
@@ -179,7 +194,9 @@ def edicao(of: dict) -> dict:
     for j in og:
         c = JOGO_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
         if c:
-            muda = {k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data")}
+            muda = {k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data", "hora")}
+            if "data" in muda:   # a data de antes ordena os ids (não mudam)
+                j["data_ordem"] = j["data"]
             r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): " + ("corrigido: " if muda else "divergência: ")
                             + c["motivo"])
             j.update(muda, corrigido=bool(muda))
@@ -620,6 +637,63 @@ def com_soccerway(tp: str, liga: list[dict], r: dict, tab0: dict) -> list[dict]:
     return liga
 
 
+def jogador(nome: str) -> str:
+    """A grafia que fica para o jogador (explicacoes.NOME_JOGADOR)."""
+    return NOME_JOGADOR[nome][0] if nome in NOME_JOGADOR else nome
+
+
+def repescagem(tp: str) -> dict[str, str]:
+    """O perdedor da "Relegation Playoff" da página da RSSSF (a seção depois da tabela) -> a nota com a prova. "A w/o B":
+    o A venceu (o B não jogou, "dns")."""
+    t = F.ler_rsssf.texto(tp)
+    m = re.search(r"(?m)^Relegation Play-?off(.*)$", t)
+    if not m:
+        return {}
+    cab = m.group(0).strip()
+    saida = {}
+    for ln in t[m.end():].split("\n\n\n")[0].strip("\n").splitlines():
+        j, w = F.ler_rsssf.JOGO.match(ln), F.ler_rsssf.AWD.match(ln)
+        if j:
+            a, b, ga, gb, resto = clube(j.group(1), tp), clube(j.group(4), tp), int(j.group(2)), int(j.group(3)), j.group(5)
+            pen = re.search(r"(\d+)-(\d+)\s*pen", resto)
+            if ga == gb and pen:
+                ga, gb = int(pen.group(1)), int(pen.group(2))
+            if ga == gb or not a or not b:
+                continue
+            venc, perd = (a, b) if ga > gb else (b, a)
+        elif w and "w/o" in ln:
+            venc, perd = clube(w.group(1), tp), clube(w.group(2), tp)
+            if not venc or not perd:
+                continue
+        else:
+            continue
+        linha = re.sub(r"\s+", " ", ln.strip())
+        saida[perd] = f"perdeu a repescagem para o {venc} (RSSSF: \"{cab} {linha}\")"
+    return saida
+
+
+def artilheiro(tp: str, soma: list[tuple[str, str, int]] | None) -> tuple[list[dict], str]:
+    """O artilheiro pela D-75: as fontes que dão o mesmo jogador com os mesmos gols, entre a soma dos gols com autor
+    (soma: [(jogador, clube, gols)] dos que dividem o 1º lugar; None quando a soma não vale), a lista "Topscorers" da
+    RSSSF (o 1º, só quando não há empate) e o top_goalscorer da Wikipédia en. Devolve as linhas e o texto das fontes."""
+    fontes = []
+    if soma and len(soma) == 1:
+        fontes.append(("soma dos gols com autor", soma[0][0], soma[0][1], soma[0][2]))
+    r = F.rsssf_artilheiro(tp)
+    if r:
+        fontes.append(("lista de artilheiros da RSSSF", jogador(r[0]), clube(r[1], tp) or "", r[2]))
+    w = F.wiki_artilheiro(tp)
+    if w:
+        fontes.append(("Wikipédia en (top_goalscorer)", w[0], w[1], w[2]))
+    for i in range(len(fontes)):
+        bate = [f for f in fontes[i + 1:] if f[3] == fontes[i][3] and F.mesmo_jogador(f[1], fontes[i][1])]
+        if bate:
+            nome, cl = fontes[i][1], fontes[i][2] or next((f[2] for f in bate if f[2]), "")
+            return [{"temporada": tp, "jogador": nome, "clube": cl, "gols": fontes[i][3],
+                     "fonte": " e ".join([fontes[i][0]] + [f[0] for f in bate]) + " (D-75)"}], ""
+    return [], "; ".join(f"{f[0]}: {f[1]} {f[3]}" for f in fontes)
+
+
 def autores(j: dict) -> tuple[list[dict], str]:
     if not j["gm"] and not j["gv"]:   # 0-0: o colchete só tem a temperatura ou o pênalti perdido
         return [], ""
@@ -627,7 +701,7 @@ def autores(j: dict) -> tuple[list[dict], str]:
     if not a:
         return [], j["autores"].strip("[] ")
     lados = (j["mandante"], j["visitante"])
-    gols = [{"clube": lados[i], "jogador": re.sub(r"\s+", " ", nome).strip(" .,'"), "minuto": mi, "acrescimo": None,
+    gols = [{"clube": lados[i], "jogador": jogador(re.sub(r"\s+", " ", nome).strip(" .,'")), "minuto": mi, "acrescimo": None,
              "tipo": tipo, "fonte": "RSSSF"} for i, lado in enumerate(a) for nome, mi, tipo in lado]
     if len(gols) != j["gm"] + j["gv"] or sum(1 for g in gols if g["clube"] == j["mandante"]) != j["gm"]:
         return [], j["autores"].strip("[] ")
@@ -653,6 +727,7 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
     if topo:
         ordem = sorted(ordem, key=lambda x: topo.index(x["clube"]) if x["clube"] in topo else len(topo))
     clf = []
+    perdeu = repescagem(tp) if r["fonte_tabela"] == "RSSSF" else {}
     for i, x in enumerate(ordem, 1):
         ajuste = ""
         if pv and x.get("v") is not None and x["pontos"] is not None and x["pontos"] != pv * x["v"] + x["e"]:
@@ -664,9 +739,14 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             obs_linha[x["clube"]] = "participante (a RSSSF só tem a lista dos clubes)"
         elif x.get("pos") is None and r["fonte_tabela"] == "RSSSF":   # "-.": excluído no meio da temporada
             obs_linha[x["clube"]] = "excluído no meio da temporada (RSSSF: sem posição)"
+        if x["clube"] in perdeu and re.search(r"(?i)play-?off", nota):   # "Relegation Playoff" na linha da tabela
+            caiu = True
+            obs_linha[x["clube"]] = "rebaixado: " + perdeu[x["clube"]]
         if x["clube"] in REBAIXADO.get(tp, {}):
             caiu = True
             obs_linha[x["clube"]] = "rebaixado: " + REBAIXADO[tp][x["clube"]]
+        if x["clube"] in NOTA_LINHA.get(tp, {}):
+            obs_linha[x["clube"]] = "; ".join(o for o in (obs_linha.get(x["clube"]), NOTA_LINHA[tp][x["clube"]]) if o)
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
@@ -725,6 +805,7 @@ def main() -> None:
     res = [edicao(o) if o["temporada"] not in PARTE_2 else parte2.edicao(o, sys.modules[__name__])
            for o in lista() if not so or o["temporada"] in so]
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
+    art_sem = []   # as temporadas com artilheiro de uma fonte só ou de fontes que não batem (fica sem, D-75)
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
         of, tp = r["of"], r["tp"]
@@ -743,7 +824,8 @@ def main() -> None:
                          "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j["data"] or "", j.get("rodada") or 0))
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "",
+                                                  j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
@@ -782,18 +864,28 @@ def main() -> None:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "wikipedia"].add((p["nome_fonte"], ini))
-        if gols_ed and autores_ed >= 0.95 * gols_ed:
-            por = defaultdict(Counter)
+        # a soma dos gols com autor vale como fonte com 95% dos gols e a temporada com todos os jogos da liga (em 1996/97 o
+        # pacote só tem o desempate); as grafias que só mudam no apóstrofo, no hífen ou no espaço são a mesma, no mesmo
+        # clube (2004/05: "Ala'a Ibrahim" e "Alaa Ibrahim", Al-Wehdat)
+        soma = None
+        n_liga_ed = sum(1 for j in jogos if j["fase"] == "Liga")
+        if gols_ed and autores_ed >= 0.95 * gols_ed and r["esperados"] and n_liga_ed >= r["esperados"]:
+            por, grafia = Counter(), defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:
                     if g["tipo"] != "contra":
-                        por[g["jogador"]][g["clube"]] += 1
+                        k = (re.sub(r"[\s'\-]", "", g["jogador"]).lower(), g["clube"])
+                        por[k] += 1
+                        grafia[k][g["jogador"]] += 1
             if por:
-                topo = max(sum(c.values()) for c in por.values())
-                for p_, c in por.items():
-                    if sum(c.values()) == topo:
-                        ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                topo = max(por.values())
+                soma = [(grafia[k].most_common(1)[0][0], k[1], topo) for k, n in por.items() if n == topo]
+        linhas_art, sem = artilheiro(tp, soma)
+        for a_ in linhas_art:
+            a_["fonte"] = a_["fonte"].replace("soma dos gols com autor", f"soma dos gols com autor ({autores_ed} de {gols_ed})")
+        ar_l.extend(linhas_art)
+        if sem and not linhas_art:
+            art_sem.append((tp, sem))
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",
@@ -845,7 +937,9 @@ def main() -> None:
     escrever("artilheiros", ["temporada", "jogador", "clube", "gols", "fonte"], ar_l)
     escrever("conferencia", ["temporada", "jogos", "jogos_esperados", "tabelas_conferidas", "tabelas_divergentes", "gols",
                              "gols_com_autor", "observacao"], co_l)
-    print(f"{len(ed_l)} edições, {len(pa_l)} jogos, {len(go_l)} gols com autor, {len(cl_l)} clubes")
+    print(f"{len(ed_l)} edições, {len(pa_l)} jogos, {len(go_l)} gols com autor, {len(cl_l)} clubes, {len(ar_l)} artilheiros")
+    for tp, sem in art_sem:
+        print("  sem artilheiro (D-75):", tp, "|", sem)
     for r in res:
         print(r["tp"], "|", r["fonte_jogos"], "| jogos", len(r["jogos"]), "esp", r["esperados"], "| pv", r["pv"],
               "| conf", r["conf"], "| difs", len(r["difs"]), r["difs"][:2], "|", "; ".join(r["obs"])[:90])
