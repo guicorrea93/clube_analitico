@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 30, de 1995/96 a 2025/26; 9 sem jogos.
 - **Jogos:** 2192 (2192 com placar); **gols:** 6627; **gols com autor:** 4052 (61%); **cartões:** 0.
-- **Clubes:** 45; **artilheiros:** 4 edições com artilheiro (4 linhas, com empates).
+- **Clubes:** 45; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 24 edições; **tabelas publicadas guardadas para conferência:** 301 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 63d599bd.
+- **No banco:** ainda não; **último commit do pacote:** c7316093.
 - **Observação da competição:** a Premier League de Rangum (1995/96 a 2008/09, liga dos clubes dos ministérios, a 1ª divisão do país) e a Myanmar National League (2009/10 em diante, profissional); 2021 não foi disputada (o golpe militar); de 1995/96 a 2001/02 e em 2006/07 só o campeão
 
 ## 2. Edições, fontes e regras
@@ -133,9 +133,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2015: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 42 jogo(s) pelas caixas de jogo do artigo da Wikipédia (152 gols)
 - 2016: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 114 jogo(s) pelas caixas de jogo do artigo da Wikipédia (339 gols)
 - 2017: o Nay Pyi Taw abandonou a liga no 2º turno: os 5 jogos que faltavam dele foram dados ao adversário por 3-0 (RSSSF: "awarded 0-3, Nay Pyi Taw forfeited"); o GFA x Yadanarbon também foi dado (0-3); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 108 jogo(s) pelas caixas de jogo do artigo da Wikipédia (306 gols)
-- 2018: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; 1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando); autores dos gols de 123 jogo(s) pelas caixas de jogo do artigo da Wikipédia (387 gols)
-- 2019: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 117 jogo(s) pelas caixas de jogo do artigo da Wikipédia (372 gols)
-- 2020: a liga parou de 24/03 a 21/08/2020 pela covid-19; na parada, o Chin United e o Zwekapin United desistiram e os jogos deles foram anulados (RSSSF: "withdrew; all results annulled", 21 jogos): a tabela válida tem 10 clubes e 90 jogos, e o Shan United é o campeão (decisão do Guilherme de 23/12/2026); os jogos anulados ficam fora; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 84 jogo(s) pelas caixas de jogo do artigo da Wikipédia (275 gols)
+- 2018: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; 1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando); autores dos gols de 123 jogo(s) pelas caixas de jogo do artigo da Wikipédia (387 gols); artilheiro: a soma dos gols com autor (387 de 392) dá Joseph Mpande (17) e a Wikipédia en (Myanmar National League, Golden Boot), Joseph Mpande (18); sem duas fontes iguais, fica de fora (D-75)
+- 2019: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 117 jogo(s) pelas caixas de jogo do artigo da Wikipédia (372 gols); artilheiro: a soma dos gols com autor (372 de 389) dá Win Naing Soe (14) e a Wikipédia en (Myanmar National League, Golden Boot), Win Naing Soe (18); sem duas fontes iguais, fica de fora (D-75)
+- 2020: a liga parou de 24/03 a 21/08/2020 pela covid-19; na parada, o Chin United e o Zwekapin United desistiram e os jogos deles foram anulados (RSSSF: "withdrew; all results annulled", 21 jogos): a tabela válida tem 10 clubes e 90 jogos, e o Shan United é o campeão (decisão do Guilherme de 23/12/2026); os jogos anulados ficam fora; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 84 jogo(s) pelas caixas de jogo do artigo da Wikipédia (275 gols); artilheiro: a soma dos gols com autor (275 de 284) dá Success (14) e a Wikipédia en (Myanmar National League, Golden Boot), Raphael Success (16); sem duas fontes iguais, fica de fora (D-75)
 - 2022: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 80 jogo(s) pelas caixas de jogo do artigo da Wikipédia (264 gols)
 - 2023: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 116 jogo(s) pelas caixas de jogo do artigo da Wikipédia (397 gols)
 - 2024/25: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 115 jogo(s) pelas caixas de jogo do artigo da Wikipédia (416 gols)
@@ -187,7 +187,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Shan United | Yangon United |
 | 2025/26 | Shan United | Yangon United |
 
-**Rebaixados marcados na classificação:** 24 em 14 edições (só onde a tabela publicada marca a queda); quem mais caiu: Ministry of Electric Power (3), Chinland (3), Rakhine United (2), Southern Myanmar (2), Nay Pyi Taw (2).
+**Rebaixados marcados na classificação:** 24 em 14 edições (só onde a tabela publicada marca a queda); quem mais caiu: Chinland (3), Ministry of Electric Power (2), Chin United (2), Rakhine United (2), Southern Myanmar (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -292,11 +292,7 @@ País: todos MYA.
 
 ## 9. Pendências e próximos passos
 
-- Premier League de Rangum: 1995/96, 1996/97, 1997/98, 1998/99, 2000/01 e 2001/02 só com o campeão, e 2006/07 só com os participantes. Uma fonte birmanesa (New Light of Myanmar, Myanmar Times, arquivos da MFF) poderia dar as tabelas.
-- Jogos parciais: 2002/03 (42 dos 91), 2003/04 (7 dos 120) e 2004/05 (41 dos 120; o Padamya Naga sem os números). 2008/09 tem só a tabela de março, os 5 primeiros e 2 jogos. 1999/00 e 2007/08 não têm jogos, e a tabela de 2007/08 é incoerente. A imprensa birmanesa da época resolveria.
-- Mando de 2009/10 (20 pares) e de 2010 (12 pares) com o mesmo clube na frente nos dois jogos, na RSSSF e no ogol. Em 2011, 1 par no ogol. O site da MNL (themnl.com, arquivado) ou o soccermyanmar.com resolveriam.
-- Autores: só de 2013 em diante, pelas caixas da Wikipédia (2015 quase sem autores). 2009/10 a 2012 estão sem autores; a imprensa ou o arquivo do themnl.com dariam. 2016-08-13 Ayeyawady United 3-1 Zeyar Shwe Myay: a RSSSF dá 3-1; o ogol e a Wikipédia dão 2-1.
-- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Myawady x Tatmadaw (e Ministry of Defence); Banner x Myanmar Railways (MRT); Royal FC (Mianmar) (1999/00) x Royal Eleven (2007/08).
+- nenhuma
 
 ## 10. Arquivos e comandos
 

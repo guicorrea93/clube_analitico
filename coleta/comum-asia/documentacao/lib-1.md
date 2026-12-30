@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 ## 1. O que temos
 
 - **Edições:** 66, de 1933/34 a 2025/26; 27 sem jogos.
-- **Jogos:** 5115 (5115 com placar); **gols:** 13232; **gols com autor:** 3008 (23%); **cartões:** 0.
-- **Clubes:** 43; **artilheiros:** 16 edições com artilheiro (17 linhas, com empates).
+- **Jogos:** 5119 (5119 com placar); **gols:** 13247; **gols com autor:** 3008 (23%); **cartões:** 0.
+- **Clubes:** 43; **artilheiros:** 15 edições com artilheiro (16 linhas, com empates).
 - **Classificação final:** 41 edições; **tabelas publicadas guardadas para conferência:** 563 linhas.
-- **No banco:** ainda não; **último commit do pacote:** f3c2a96e.
+- **No banco:** ainda não; **último commit do pacote:** 90bd6377.
 - **Observação da competição:** liga nacional desde 1933/34 (a Edmond Rubeiz Cup, em mata-mata; depois Lebanese Premier League), com muitos anos sem campeonato (a guerra civil de 1975 a 1987); de 1934/35 a 1972/73 só os campeões; 2000/01 (anulada) e 2019/20 (cancelada) sem campeão
 
 ## 2. Edições, fontes e regras
@@ -34,7 +34,7 @@ Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, 
 - **Edições em que todas as tabelas fecham com os jogos:** 34.
 - **Edições com alguma tabela divergente** (1; motivo no relatório, na edição): 2010/11.
 - **Edições sem tabela para conferir** (31): 1933/34, 1934/35, 1935/36, 1936/37, 1937/38, 1938/39, 1940/41, 1941/42, 1942/43, 1943/44, 1944/45, 1945/46, 1946/47, 1947/48, 1948/49, 1950/51, 1953/54, 1954/55, 1955/56, 1956/57, 1960/61, 1962/63, 1964/65, 1966/67, 1968/69, 1969/70, 1972/73, 1974/75, 1997/98, 2011/12, 2025/26.
-- **Edições com menos jogos que o esperado:** 1992/93 (274 de 272), 1997/98 (161 de 182), 2011/12 (123 de 132), 2025/26 (116 de 139).
+- **Edições com menos jogos que o esperado:** 1992/93 (274 de 272), 1997/98 (161 de 182), 2011/12 (123 de 132), 2025/26 (120 de 139).
 
 ## 4. Cobertura de cada campo, por década
 
@@ -51,7 +51,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 10 | 1795 | 96% | 0% | 100% | 0% | 0% | 0% | 15% | 0.0 |
 | 2000s | 10 | 1296 | 100% | 0% | 100% | 0% | 0% | 0% | 65% | 0.0 |
 | 2010s | 10 | 1194 | 79% | 0% | 79% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 6 | 766 | 100% | 15% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 6 | 770 | 100% | 15% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
 
@@ -157,7 +157,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1998/99: Al-Bourj: -6 ponto(s) na tabela (RSSSF; punição ou bônus); correção na página da RSSSF: a tabela final da RSSSF dá ao Al-Ahli de Saida 5 vitórias, 6 empates e 10 derrotas (21, para 22 jogos); os 22 jogos da página dão 5-7-10, que fecham os 22 pontos (5x3+7), e a tabela da Wikipédia também dá 5-7-10
 - 1999/00: correção na página da RSSSF: autores com aspas duplas no lugar do apóstrofo do minuto ("(47\")"): o 47º minuto; correção na página da RSSSF: autores com o parêntese dos minutos sem fechar ("(56'; 68' -"): os dois gols do Didier Tanboura; correção na página da RSSSF: 5ª rodada: a linha dos autores de Salam 1-2 Ansar não fecha o colchete, e a leitura engolia o jogo seguinte (Akha'a Al-Ahli 0-1 Tadamon); com o colchete a temporada tem os 132 jogos e a tabela fecha
 - 2000/01: os jogos da temporada inteira e a tabela "revogada" da RSSSF ("Revoked Final Table"); os 6 jogos manipulados ficaram com a derrota por 0-2 dada aos dois clubes; a federação primeiro anulou os jogos dos 7 clubes envolvidos (a tabela oficial provisória, só com Ansar, Nejmeh, Sagesse, Racing e Homenetmen, deu o título ao Ansar) e em outubro de 2001 cancelou o campeonato: sem campeão, sem rebaixamento, e dois clubes subiram (Bourj e Ahed); sem campeão: temporada anulada pelo escândalo de manipulação de resultados (RSSSF: "withheld", "Season annulled"; Wikipédia: "Abandoned"): o título foi dado primeiro ao Tadamon, depois ao Nejmeh e ao Ansar, e em outubro de 2001 a federação cancelou o campeonato (sem campeão, sem rebaixamento); a classificação é a tabela revogada da RSSSF (a de todos os jogos)
-- 2002/03: Al-Bourj: -6 ponto(s) na tabela da RSSSF (punição); classificação: o grupo do título (1º ao 4º), os da fase regular que não jogaram a segunda fase (5º ao 8º), o grupo do rebaixamento (9º ao 12º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo; correção na página da RSSSF: 14ª rodada: o Olympic 3-0 Bourj abandonado aos 77 minutos (o Bourj abandonou o campo e perdeu 6 pontos) vale com o placar de campo ("result stood"); a página o marca "awd" sem o placar dado, e o jogo não era lido; com ele a tabela da fase regular fecha (Olympic Beirut 22 jogos, 39-12; Bourj 22 jogos, 21-46)
+- 2002/03: sem artilheiro (D-75, 30/12/2026): a RSSSF dá Ahmed Itani (Al-Ahed) com 16 e a Wikipédia en (lista dos artilheiros e artigo da temporada) dá Sílvio (Olympic Beirut) com 18; a soma dos gols com autor cobre só 140 dos 400 gols; Al-Bourj: -6 ponto(s) na tabela da RSSSF (punição); classificação: o grupo do título (1º ao 4º), os da fase regular que não jogaram a segunda fase (5º ao 8º), o grupo do rebaixamento (9º ao 12º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo; correção na página da RSSSF: 14ª rodada: o Olympic 3-0 Bourj abandonado aos 77 minutos (o Bourj abandonou o campo e perdeu 6 pontos) vale com o placar de campo ("result stood"); a página o marca "awd" sem o placar dado, e o jogo não era lido; com ele a tabela da fase regular fecha (Olympic Beirut 22 jogos, 39-12; Bourj 22 jogos, 21-46)
 - 2003/04: correção na página da RSSSF: 1ª rodada: a linha dos autores de Homenetmen 1-1 Safa não fecha o colchete, e a leitura engolia a data seguinte ([Oct 26]): os jogos de 26/10 ficavam com a data de 25/10
 - 2004/05: Al-Akha'a Al-Ahli: -6 ponto(s) na tabela (RSSSF; punição ou bônus)
 - 2006/07: Salam Zgharta: -6 ponto(s) na tabela (RSSSF; punição ou bônus)
@@ -177,7 +177,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2022/23: classificação: o grupo do título, o grupo do rebaixamento; os números são os da temporada inteira (fase regular + grupo) e os pontos, os oficiais (a tabela final do grupo, com a metade dos pontos da fase regular arredondada para cima): a diferença para 3 por vitória e 1 por empate fica em ajuste_pontos
 - 2023/24: classificação: o grupo do título, o grupo do rebaixamento; os números são os da temporada inteira (fase regular + grupo) e os pontos, os oficiais (a tabela final do grupo, com a metade dos pontos da fase regular arredondada para cima): a diferença para 3 por vitória e 1 por empate fica em ajuste_pontos
 - 2024/25: classificação: o grupo do título, o grupo do rebaixamento; os números são os da temporada inteira (fase regular + grupo) e os pontos, os oficiais (a tabela final do grupo, com a metade dos pontos da fase regular arredondada para cima): a diferença para 3 por vitória e 1 por empate fica em ajuste_pontos
-- 2025/26: a RSSSF e a Wikipédia só têm as tabelas; os jogos da fase regular vêm do ogol (116 com placar dos 121; o ogol não tem Racing Beirut x Safa, Safa x Shabab Al-Sahel, Shabab Al-Sahel x Al-Ansar, Al-Ansar x Al-Bourj e tem sem placar, "ANU", o Racing Beirut x Al-Mabarra de 11/06/2026); pela tabela da RSSSF esses 5 jogos teriam sido Safa 6-1 Racing, Safa 1-0 Shabab Al-Sahel, Shabab Al-Sahel 1-1 Al-Ansar, Al-Ansar 4-1 Al-Bourj e Al-Mabarra 1-0 Racing (sem o mando nem a data; não entram). O Al-Bourj desistiu em janeiro de 2026, depois de 11 jogos (RSSSF: "Withdrew"; os jogos que faltavam foram cancelados). A liga parou de março a maio de 2026 pelos ataques israelenses e acabou em julho; a segunda fase fica só com as tabelas; Al-Tadamon de Tiro 1-0 Jwaya (2026-02-27), no ogol: corrigido: o ogol dá Al-Tadamon de Tiro 1-0 Jwaya; a tabela da RSSSF dá ao Jwaya 11-5-5 e 31-14 e ao Tadamon 3-8-10 e 12-26 (o ogol, 10-5-6 e 30-15; 4-8-9 e 13-25): o placar está invertido, 0-1; Riyadi Al-Abbassieh 3-0 Shabab Al-Sahel (2026-06-24), no ogol: corrigido: o ogol põe o Riyadi Al-Abbassieh como mandante nos dois jogos do par (0-0 em 13/12/2025 e 3-0 em 24/06/2026); a tabela da RSSSF dá ao Riyadi 5-5-11 e 16-30 (o ogol, 6-5-10 e 19-27): o 3-0 foi do Shabab Al-Sahel, em casa; Al-Mabarra 4-2 Sagesse (2026-06-25), no ogol: corrigido: o ogol põe o Al-Mabarra como mandante nos dois jogos do par (2-1 em 14/12/2025 e 4-2 em 25/06/2026); a tabela da RSSSF dá ao Sagesse 9-3-9 e 29-27 (o ogol, 8-3-10 e 27-29): o 4-2 foi do Sagesse, em casa; Al-Tadamon de Tiro 0-0 Sagesse (2026-12-09), no ogol: corrigido: o ogol põe este jogo da 10ª rodada (os outros são de 19 a 21/12/2025) em 09/12/2026, depois do fim da temporada (julho de 2026): a data não é conhecida; fase regular: 116 dos 121 jogos; a tabela da RSSSF confere com os jogos nos 6 clubes que têm todos (Nejmeh, Al-Ahed, Jwaya, Sagesse, Riyadi Al-Abbassieh, Al-Tadamon de Tiro); a segunda fase fica sem os jogos (a RSSSF, a Wikipédia e o ogol só têm as tabelas finais dos grupos); classificação: o grupo do título, os da fase regular que não jogaram a segunda fase, o grupo do rebaixamento e quem desistiu; os números são os da temporada inteira (fase regular + grupo) e os pontos, os oficiais (a tabela final do grupo, com a metade dos pontos da fase regular arredondada para cima): a diferença para 3 por vitória e 1 por empate fica em ajuste_pontos
+- 2025/26: a RSSSF e a Wikipédia só têm as tabelas; os jogos da fase regular vêm do ogol (116 com placar dos 121) e, os 4 adiados das rodadas 5 e 6 que o ogol não tem, de outras fontes (explicacoes.JOGOS_EXTRA, 30/12/2026: Racing Beirut 1-6 Safa e Shabab Al-Sahel 1-1 Al-Ansar em 02/12/2025, Safa 1-0 Shabab Al-Sahel e Al-Ansar 4-1 Al-Bourj em 30/12/2025, os placares que a tabela da RSSSF pede); fica de fora o Racing Beirut x Al-Mabarra de 11/06/2026, sem placar no ogol ("ANU"; pela tabela da RSSSF, Al-Mabarra 1-0, sem fonte). O Al-Bourj desistiu em janeiro de 2026, depois de 11 jogos (RSSSF: "Withdrew"; os jogos que faltavam foram cancelados). A liga parou de março a maio de 2026 pelos ataques israelenses e acabou em julho; a segunda fase fica só com as tabelas; Al-Tadamon de Tiro 1-0 Jwaya (2026-02-27), no ogol: corrigido: o ogol dá Al-Tadamon de Tiro 1-0 Jwaya; a tabela da RSSSF dá ao Jwaya 11-5-5 e 31-14 e ao Tadamon 3-8-10 e 12-26 (o ogol, 10-5-6 e 30-15; 4-8-9 e 13-25): o placar está invertido, 0-1; Riyadi Al-Abbassieh 3-0 Shabab Al-Sahel (2026-06-24), no ogol: corrigido: o ogol põe o Riyadi Al-Abbassieh como mandante nos dois jogos do par (0-0 em 13/12/2025 e 3-0 em 24/06/2026); a tabela da RSSSF dá ao Riyadi 5-5-11 e 16-30 (o ogol, 6-5-10 e 19-27): o 3-0 foi do Shabab Al-Sahel, em casa; Al-Mabarra 4-2 Sagesse (2026-06-25), no ogol: corrigido: o ogol põe o Al-Mabarra como mandante nos dois jogos do par (2-1 em 14/12/2025 e 4-2 em 25/06/2026); a tabela da RSSSF dá ao Sagesse 9-3-9 e 29-27 (o ogol, 8-3-10 e 27-29): o 4-2 foi do Sagesse, em casa; Al-Tadamon de Tiro 0-0 Sagesse (2026-12-09), no ogol: corrigido: o ogol põe este jogo da 10ª rodada (os outros são de 19 a 21/12/2025) em 09/12/2026, depois do fim da temporada (julho de 2026): a data não é conhecida; fase regular: 120 dos 121 jogos; a tabela da RSSSF confere com os jogos nos 10 clubes que têm todos (Al-Ansar de Beirute, Nejmeh, Al-Ahed, Jwaya, Safa, Sagesse, Shabab Al-Sahel, Riyadi Al-Abbassieh, Al-Tadamon de Tiro, Al-Bourj); a segunda fase fica sem os jogos (a RSSSF, a Wikipédia e o ogol só têm as tabelas finais dos grupos); classificação: o grupo do título, os da fase regular que não jogaram a segunda fase, o grupo do rebaixamento e quem desistiu; os números são os da temporada inteira (fase regular + grupo) e os pontos, os oficiais (a tabela final do grupo, com a metade dos pontos da fase regular arredondada para cima): a diferença para 3 por vitória e 1 por empate fica em ajuste_pontos
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -268,7 +268,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Al-Ansar de Beirute | Safa |
 | 2025/26 | Al-Ansar de Beirute | Nejmeh |
 
-**Rebaixados marcados na classificação:** 75 em 34 edições (só onde a tabela publicada marca a queda); quem mais caiu: Salam Zgharta (8), Al-Ahli de Saida (7), Shabab Al-Ghazieh (5), Sagesse (4), Racing Beirut (4).
+**Rebaixados marcados na classificação:** 79 em 35 edições (só onde a tabela publicada marca a queda); quem mais caiu: Salam Zgharta (8), Al-Ahli de Saida (7), Sagesse (5), Racing Beirut (5), Shabab Al-Ghazieh (5).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -362,8 +362,9 @@ Akha-Ahly    0-1 Tadamon»: 5ª rodada: a linha dos autores de Salam 1-2 Ansar n
 [Mar 11]                               result apparently stood]» → «Safa             0-0 Hikma            [abandoned at 0-0 due to heavy rain; result apparently stood]
 [Mar 11]»: grupo do rebaixamento, 12ª rodada: a nota do Safa 0-0 Hikma abandonado pela chuva continua na linha de baixo, ao lado da data seguinte, e o jogo ficava fora; o resultado foi mantido ("result apparently stood"), e com ele a tabela do grupo fecha (Sagesse e Safa com 21 jogos)
 
-### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 4)
+### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 5)
 
+- **2002/03/artilheiro:** sem artilheiro (D-75, 30/12/2026): a RSSSF dá Ahmed Itani (Al-Ahed) com 16 e a Wikipédia en (lista dos artilheiros e artigo da temporada) dá Sílvio (Olympic Beirut) com 18; a soma dos gols com autor cobre só 140 dos 400 gols
 - **1974/75:** a própria RSSSF avisa que os números da tabela "reported" não fecham: "10 more losses than wins; goal record of bottom-2 clubes cannot be correct (more losses than goals conceded) unless numerous matches were awarded 0-0 losses against them"; fica a tabela como publicada
 - **2010/11:** os jogos da matriz da Wikipédia fecham a tabela da RSSSF, menos 1 gol: a RSSSF dá ao Safa 37 gols pró e ao Shabab Al-Ghazieh 36 contra; a matriz, com o Safa 3-0 Shabab Al-Ghazieh, dá 38 e 37 (a tabela da Wikipédia também dá 38 e 37); sem terceira fonte, fica a matriz
 - **2011/12:** a matriz da Wikipédia tem 123 dos 132 jogos (sem a data); a tabela da Wikipédia difere da da RSSSF em 8 clubes, nos gols e, no Al-Ansar, nas vitórias e derrotas; os 9 jogos que faltam não são conhecidos
@@ -457,9 +458,8 @@ RSSSF e pelas tabelas dos artigos das temporadas:
 
 ## 9. Pendências e próximos passos
 
-- 2025/26: faltam 5 jogos da fase regular (Racing x Safa, Safa x Shabab Al-Sahel, Shabab Al-Sahel x Al-Ansar, Al-Ansar x Al-Bourj; Racing x Al-Mabarra, "ANU" no ogol) e todos os jogos da segunda fase (só as tabelas); resolveriam o Kooora/Goalzz, a Global Sports Archive ou o site da federação (the-lfa.com.lb).
+- 2025/26: falta o Racing x Mabarra (o ogol dá "ANU", sem placar; sem prova) e os cerca de 60 jogos da 2ª fase (só nos sites de placar ao vivo, jogo a jogo). Os outros 4 jogos que faltavam entraram em 30/12.
 - 2010/11 e 2011/12 sem as datas (jogos da matriz da Wikipédia; a RSSSF só tem a tabela) e 2011/12 com 9 jogos a menos, mais 1997/98 sem as rodadas 24 a 26: Kooora ou os jornais da época (An-Nahar, As-Safir).
-- O mando de 68 pares de 1987/88 a 2021/22, em que a lista da RSSSF põe o mesmo clube na frente nos dois jogos: só uma matriz de resultados ou a escala da federação resolveria (Kooora).
 - Autores de gol só em 1987/88 e de 1998/99 a 2007/08; nas outras temporadas, só o artilheiro da RSSSF: Kooora ou a federação.
 - De 1934/35 a 1972/73 só o campeão (e 1962/63 só jogos e pontos): as tabelas sairiam dos jornais Le Jour e L'Orient ou do livro de Sakr (1992), citado pela Wikipédia.
 

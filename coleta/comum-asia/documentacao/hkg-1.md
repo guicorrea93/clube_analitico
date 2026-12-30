@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 2707 (2707 com placar); **gols:** 9294; **gols com autor:** 4055 (44%); **cartões:** 0.
 - **Clubes:** 122; **artilheiros:** 12 edições com artilheiro (15 linhas, com empates).
 - **Classificação final:** 98 edições; **tabelas publicadas guardadas para conferência:** 1091 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 22c2c0a5.
+- **No banco:** ainda não; **último commit do pacote:** bcec07cb.
 - **Observação da competição:** liga desde 1908/09 (Hong Kong First Division League até 2013/14; Hong Kong Premier League de 2014/15 em diante); de 1942 a 1945 não houve campeonato (a guerra); antes de 1995/96 só as tabelas (e o campeão nos anos sem tabela); a federação só reconhece os títulos desde 1945 (RSSSF), mas os de antes da guerra entram, como na Wikipédia e no South China
 
 ## 2. Edições, fontes e regras
@@ -482,7 +482,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Tai Po | Lee Man |
 | 2025/26 | Kitchee | Tai Po |
 
-**Rebaixados marcados na classificação:** 88 em 48 edições (só onde a tabela publicada marca a queda); quem mais caiu: Hong Kong FC (12), Police (Hong Kong) (7), Caroline Hill (5), Army (Hong Kong) (4), Rangers (Hong Kong) (4).
+**Rebaixados marcados na classificação:** 98 em 55 edições (só onde a tabela publicada marca a queda); quem mais caiu: Hong Kong FC (15), Police (Hong Kong) (7), Caroline Hill (5), Army (Hong Kong) (4), Rangers (Hong Kong) (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -628,10 +628,7 @@ inglês (data/coleta/hkg-1/wikipedia/clubes/, consulta de 23/12/2026) e pelas ta
 
 ## 9. Pendências e próximos passos
 
-- Os jogos de 1908/09 a 1994/95 não existem nas fontes acessíveis. Só há as tabelas, o campeão e os jogos de 1963/64. Os arquivos de jornal de Hong Kong (South China Morning Post, Hong Kong Sunday Herald) e o blog elevenstrokes, citado pela RSSSF, resolveriam.
 - Faltam os autores dos gols antes de 2004/05 e em parte de 2004/05, 2006/07, 2011/12, 2013/14 e 2023/24. 2016/17, 2024/25 e 2025/26 ficam sem nenhum, porque a Wikipédia não tem caixas de jogo. As súmulas da HKFA (hkfa.com) resolveriam, e trariam os cartões.
-- Cinco tabelas não fecham com os jogos (1995/96, 1996/97, 1997/98, 1998/99 e 2010/11). O Tai Chung x South China de 2009/10 também está em aberto (1-1 ou 0-3). Os relatórios da HKFA ou os jornais da época resolveriam.
-- As datas de três jogos da tabela de confrontos de 1996/97 estão erradas, e 2010/11 está sem datas. As súmulas da HKFA resolveriam.
 - Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Po Chai Pills; Lai Sun.
 
 ## 10. Arquivos e comandos

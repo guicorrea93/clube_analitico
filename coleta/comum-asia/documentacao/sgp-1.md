@@ -7,8 +7,8 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Edições:** 51, de 1975 a 2025/26; 20 sem jogos.
 - **Jogos:** 4197 (4197 com placar); **gols:** 13707; **gols com autor:** 10737 (78%); **cartões:** 0.
 - **Clubes:** 45; **artilheiros:** 18 edições com artilheiro (18 linhas, com empates).
-- **Classificação final:** 44 edições; **tabelas publicadas guardadas para conferência:** 472 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 825d6632.
+- **Classificação final:** 45 edições; **tabelas publicadas guardadas para conferência:** 480 linhas.
+- **No banco:** ainda não; **último commit do pacote:** eb0ca76e.
 - **Observação da competição:** liga nacional desde 1975: National Football League Division One (1975-1987), FAS Premier League (1988-1995, semiprofissional), S.League (1996-2017, profissional) e Singapore Premier League (desde 2018); a liga da FAS de 1904 a 1974 não entra
 
 ## 2. Edições, fontes e regras
@@ -61,7 +61,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1979: 10 clubes
 - 1980 a 1981:  clubes
 - 1982 a 1987: 10 clubes
-- 1988:  clubes
+- 1988: 8 clubes
 - 1989: 7 clubes
 - 1990:  clubes
 - 1991 a 1993: 8 clubes
@@ -91,8 +91,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1979: 2
 - 1980 a 1981: 
 - 1982 a 1987: 3
-- 1988: 
-- 1989: 2
+- 1988 a 1989: 2
 - 1990: 
 - 1991 a 1994: 2
 - 1995 a 2025/26: 3
@@ -113,7 +112,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1980 a 1981: pontos corridos (sem a tabela: só o campeão)
 - 1982 a 1986: pontos corridos, 10 clubes (sem jogos: só a tabela final)
 - 1987: turno único, 10 clubes (a tabela da primeira fase, sem os jogos), e mata-mata dos 8 primeiros
-- 1988: pontos corridos (sem a tabela: só o campeão)
+- 1988: pontos corridos, 8 clubes (sem jogos: só a tabela final)
 - 1989: pontos corridos, 7 clubes (sem jogos: só a tabela final)
 - 1990: pontos corridos (sem a tabela: só o campeão)
 - 1991 a 1993: pontos corridos, 8 clubes (sem jogos: só a tabela final)
@@ -146,7 +145,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
 - RSSSF: 40 edições
-- GIFFA: 4 edições
+- GIFFA: 5 edições
 
 **Observações das edições:**
 
@@ -158,9 +157,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1981: a RSSSF não tem a página da temporada: só o campeão (lista da RSSSF) e o vice (Wikipédia); a NFL passou a dar 3 pontos por vitória (Wikipédia, Straits Times de 25/03/1981); vice: a lista da RSSSF só tem o campeão; o vice pela Wikipédia ("Singapore National Football League", com o Straits Times de 05/11/1981, "Police's loss is F.Park's gain")
 - 1984: a RSSSF dá entre colchetes, como de outra fonte ([Sim 85]), outros gols para o Farrer Park United (37-16), o Tiong Bahru (24-19) e o Jubilee SA (12-35); ficam os da tabela
 - 1985: a RSSSF anota "total goal difference -5" (a soma dos saldos da tabela não fecha em zero); ficam os números da tabela, com os 28 pontos do SAFSA (ver CONSERTA_TEXTO)
-- 1987: a liga foi em turno único e os 8 primeiros foram ao mata-mata, com a final Tiong Bahru 2-1 Tampines Rovers (Wikipédia, com o Straits Times de 26/03/1987); a RSSSF tem uma "Table in June" de 3 rodadas, que não é a da liga, e a lista da Wikipédia dá o Police SA de vice, contra o texto do próprio artigo: sem vice. A classificação é a tabela da primeira fase (os 9 jogos de cada clube, Straits Times de 24/02/1987) pelo fórum GIFFA (giffas.proboards.com/post/96678; fecha: 33 vitórias e 33 derrotas, 123 gols pró e contra, 3 pontos por vitória), com o Tiong Bahru (o Tanjong Pagar United) em 1º; sem os jogos do mata-mata
-- 1988: a primeira FAS Premier League (semiprofissional, 8 clubes); a RSSSF não tem a página da temporada: só o campeão
-- 1990: a RSSSF não tem a página da temporada: só o campeão
+- 1987: a liga foi em turno único e os 8 primeiros foram ao mata-mata, com a final Tiong Bahru 2-1 Tampines Rovers (Wikipédia, com o Straits Times de 26/03/1987); a RSSSF tem uma "Table in June" de 3 rodadas, que não é a da liga, e a lista da Wikipédia dá o Police SA de vice, contra o texto do próprio artigo: o vice é o Tampines Rovers, perdedor da final (decisão do Guilherme, D-286, 30/12/2026), em 2º na classificação. A classificação é a tabela da primeira fase (os 9 jogos de cada clube, Straits Times de 24/02/1987) pelo fórum GIFFA (giffas.proboards.com/post/96678; fecha: 33 vitórias e 33 derrotas, 123 gols pró e contra, 3 pontos por vitória), com o Tiong Bahru (o Tanjong Pagar United) em 1º e o Tampines Rovers em 2º (o vice); sem os jogos do mata-mata; vice: decisão do Guilherme (D-286, 30/12/2026): o perdedor da final do mata-mata que decidiu o título (Tiong Bahru 2-1 Tampines Rovers, Straits Times de 26/03/1987, pela Wikipédia en "Singapore Football League"); a lista da Wikipédia dá o Police SA, 2º da primeira fase
+- 1988: a primeira FAS Premier League (semiprofissional, 8 clubes); a página da RSSSF (sing88) só tem a copa (Presidents Cup 1987/88): o campeão pela lista da RSSSF e a tabela final pelo fórum GIFFA (giffas.proboards.com/post/96545, "The final Premier League table", a fonte da Wikipédia en; fecha: 44 vitórias e 44 derrotas, 142 gols pró e contra, 2 pontos por vitória), com o vice Balestier Khalsa (Balestier United) e o Tampines Rovers rebaixado (decisão do Guilherme, D-286, 30/12/2026); sem os jogos; vice: decisão do Guilherme (D-286, 30/12/2026): o 2º da tabela final do fórum GIFFA (giffas.proboards.com/post/96545, "The final Premier League table"; Balestier United, o Balestier Khalsa), a mesma da lista da Wikipédia en, que cita o GIFFA
+- 1990: a RSSSF não tem a página da temporada: o campeão pela lista da RSSSF e o vice (Jurong FC) pela tabela do fórum GIFFA (decisão do Guilherme, D-286, 30/12/2026); a tabela do GIFFA não entra (não fecha: o SAFSA com 3-5-7 em 14 jogos); vice: decisão do Guilherme (D-286, 30/12/2026): o 2º da tabela do Straits Times de 31/03/1990 no fórum GIFFA (giffas.proboards.com/post/96569; Jurong Town, 22 pontos, atrás do Geylang International no saldo de gols), como a lista da Wikipédia en e o artigo do Jurong FC na en ("finished second in the Premier League with goal difference to Geylang United"); a tabela não entra (o SAFSA com 3-5-7 em 14 jogos: não fecha)
 - 1992: a soma dos saldos da tabela da RSSSF dá -10: o Gibraltar Crescent e o Police SA têm os mesmos gols (21-45), e o Tyrwhitt Soccerites e o Redhill Rangers também (15-33), o que sugere linhas copiadas; sem outra fonte, ficam os números da tabela
 - 1993: a RSSSF dá só os dois primeiros ("Top Final Table"); a tabela final é a do Straits Times de 27/12/1993 pelo fórum GIFFA (giffas.proboards.com/post/96608; fecha: 49 vitórias e 49 derrotas, 204 gols pró e contra, 2 pontos por vitória), com os mesmos dois primeiros; sem os jogos; vice: a RSSSF dá só os dois primeiros ("Top Final Table": Geylang International, Tiong Bahru), como a tabela do Straits Times de 27/12/1993 no fórum GIFFA
 - 1994: a RSSSF tem a tabela e só os 18 jogos do Perth Kangaroos ("Results Perth Kangaroos"); o Perth Kangaroos e o Darwin Cubs eram convidados da Austrália; a RSSSF anota "total goal difference +6" (a soma dos saldos da tabela não fecha em zero); ficam os números da tabela
@@ -178,16 +177,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2011: a RSSSF só tem a tabela: os 198 jogos são do ogol e fecham a tabela da RSSSF sem nenhuma diferença; a matriz da Wikipédia tem só dois dos três turnos; as datas do ogol (que às vezes grava o dia seguinte nos jogos da noite) conferidas com o transfermarkt em 26/12/2026: as 198 iguais; jogos pelo ogol (a RSSSF só tem a tabela), conferidos com a tabela da RSSSF; Étoile FC: -5 pontos (Wikipédia: "deducted five points each for gross misconduct and bringing the game into disrepute which led to their match on 23 May 2011 being called off before kick-off" (o jogo com o Hougang United)); Hougang United: -5 pontos (Wikipédia: "deducted five points each for gross misconduct and bringing the game into disrepute which led to their match on 23 May 2011 being called off before kick-off" (o jogo com o Étoile FC)); datas conferidas com o transfermarkt (pendência de fonte de 26/12/2026): 198 dos 198 jogos com a mesma data nas duas fontes; autores dos gols de 192 jogos e público de 198 pelo transfermarkt (páginas de rodada, saison_id 2010; 198 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
 - 2012: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 142 jogos e público de 93 pelo transfermarkt (páginas de rodada, saison_id 2011; 156 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
 - 2013: classificação: o grupo do título (1º ao 6º) e o do rebaixamento (7º ao 12º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo; autores dos gols de 118 jogos e público de 8 pelo transfermarkt (páginas de rodada, saison_id 2012; 132 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
-- 2014: classificação: o grupo do título (1º ao 6º) e o do rebaixamento (7º ao 12º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo; autores dos gols de 128 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2013; 132 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
+- 2014: classificação: o grupo do título (1º ao 6º) e o do rebaixamento (7º ao 12º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo; Tanjong Pagar United x Hougang United: data 2014-02-27 (transfermarkt (id 2437872) e ogol (jogo 3345337); a RSSSF dá 2014-02-26); autores dos gols de 128 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2013; 132 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
 - 2015: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 126 jogos e público de 2 pelo transfermarkt (páginas de rodada, saison_id 2014; 135 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
 - 2016: a tabela da Wikipédia dá ao Hougang United 35 gols pró; a da RSSSF, 33, que fecha com os jogos; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 104 jogos e público de 2 pelo transfermarkt (páginas de rodada, saison_id 2015; 108 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
 - 2017: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 103 jogos e público de 75 pelo transfermarkt (páginas de rodada, saison_id 2016; 108 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
 - 2018: o ogol dá Warriors 0-3 DPMM (15/09) e Balestier Khalsa 2-2 DPMM (29/09); a RSSSF, 1-2 e 0-0, que fecham a tabela dela e a da Wikipédia: fica a RSSSF; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 105 jogos e público de 2 pelo transfermarkt (páginas de rodada, saison_id 2017; 108 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
-- 2019: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 103 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2018; 108 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
+- 2019: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; Geylang International x Tampines Rovers: data 2019-08-14 (transfermarkt (id 3236083) e ogol (jogo 6485430); a página da RSSSF repete o cabeçalho "[Aug 13]"; a RSSSF dá 2019-08-13); Lion City Sailors x Balestier Khalsa: data 2019-08-14 (transfermarkt (id 3236082) e ogol (jogo 6485431); a página da RSSSF repete o cabeçalho "[Aug 13]"; a RSSSF dá 2019-08-13); autores dos gols de 103 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2018; 108 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
 - 2020: turno e returno com 8 clubes (a pandemia de covid-19); o DPMM desistiu em 26/10/2020 e o único jogo dele foi anulado (RSSSF: "withdrew on Oct 26; result annulled"): fica fora da tabela; a tabela da RSSSF conta o Tanjong Pagar United 0-1 Geylang International (04/11) com o placar de campo; o jogo foi dado 0-3 ao Geylang (a matriz e a tabela da Wikipédia, com a nota da liga): a classificação fica com os gols do 0-3 (Geylang 18-22, Tanjong Pagar 14-33) e a tabela publicada, com os da RSSSF (16-22 e 14-31); o transfermarkt dá outro placar em 3 jogos da 11ª rodada (17/11/2020): Albirex Niigata (S) 0-2 Balestier Khalsa, Hougang United 3-0 Lion City Sailors e Young Lions 1-0 Tampines Rovers; ficam os da RSSSF (2-0, 1-3 e 1-3), iguais aos do ogol e da matriz da Wikipédia, e esses jogos ficam sem os autores do transfermarkt; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 51 jogos e público de 5 pelo transfermarkt (páginas de rodada, saison_id 2019; 53 placares iguais, 3 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
 - 2021: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 82 jogos e público de 14 pelo transfermarkt (páginas de rodada, saison_id 2020; 84 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
-- 2022: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 110 jogos e público de 10 pelo transfermarkt (páginas de rodada, saison_id 2021; 112 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
-- 2023: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 108 jogos e público de 3 pelo transfermarkt (páginas de rodada, saison_id 2022; 108 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
+- 2022: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; Geylang International x Balestier Khalsa: data 2022-08-21 (transfermarkt (id 3739402) e ogol (jogo 8524748); a página da RSSSF repete o cabeçalho "[Aug 20]"; a RSSSF dá 2022-08-20); autores dos gols de 110 jogos e público de 10 pelo transfermarkt (páginas de rodada, saison_id 2021; 112 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
+- 2023: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; Geylang International x Balestier Khalsa: data 2023-08-12 (transfermarkt (id 4016190) e ogol (jogo 9234996); a RSSSF dá 2023-08-11); autores dos gols de 108 jogos e público de 3 pelo transfermarkt (páginas de rodada, saison_id 2022; 108 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
 - 2024/25: temporada de transição para o calendário de agosto a maio (10/05/2024 a 25/05/2025), em quatro turnos; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 140 jogos e público de 1 pelo transfermarkt (páginas de rodada, saison_id 2024; 144 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
 - 2025/26: o ogol repete o Albirex Niigata (S) 3-0 Young Lions de 16/05 e não tem o Albirex Niigata (S) 1-0 Young Lions de 04/05 (a RSSSF tem os dois, e a tabela dela e a da Wikipédia fecham com eles); o Hougang United 2-0 Young Lions de 30/01 foi dado 0-3 por escalação irregular (Gloire Amanda; a RSSSF, "awarded 0-3", e a Wikipédia); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols de 81 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2025; 84 placares iguais, 0 diferentes; pendência de fonte de 26/12/2026: só nos jogos com os gols somando o placar)
 
@@ -222,10 +221,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1984 | Tampines Rovers | Farrer Park United |
 | 1985 | Lion City Sailors | Farrer Park United |
 | 1986 | Warriors | Tanjong Pagar United |
-| 1987 | Tanjong Pagar United | — |
-| 1988 | Geylang International | — |
+| 1987 | Tanjong Pagar United | Tampines Rovers |
+| 1988 | Geylang International | Balestier Khalsa |
 | 1989 | Geylang International | Jurong FC |
-| 1990 | Geylang International | — |
+| 1990 | Geylang International | Jurong FC |
 | 1991 | Geylang International | Tanjong Pagar United |
 | 1992 | Geylang International | Tanjong Pagar United |
 | 1993 | Geylang International | Tanjong Pagar United |
@@ -262,7 +261,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Lion City Sailors | Tampines Rovers |
 | 2025/26 | Lion City Sailors | Tampines Rovers |
 
-**Rebaixados marcados na classificação:** 9 em 5 edições (só onde a tabela publicada marca a queda); quem mais caiu: Jubilee SA (2), Sembawang SC (1), Cairnhill (1), Kaki Bukit SC (1), Changi CSC (1).
+**Rebaixados marcados na classificação:** 16 em 9 edições (só onde a tabela publicada marca a queda); quem mais caiu: Jurong FC (2), Cairnhill (2), Jubilee SA (2), Jalan Besar (1), Ponggol (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -289,13 +288,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/sgp-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 5)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 6)
 
 - **1985 · 1:** «3.Singapore Armed Forces SA 18   9  1  8  25-25  38» → «3.Singapore Armed Forces SA 18   9  1  8  25-25  28»: o SAFSA com 38 pontos em 9 vitórias e 1 empate (3 pontos por vitória desde 1981): são 28 (9 x 3 + 1), o que também o deixa entre o 2º (38) e o 4º (27), como está na tabela
 - **1994 · 1:** «{Jun ?]» → «[date ?]»: a data do Jurong Town 0-3 Perth Kangaroos ("{Jun ?]", com chave) não era lida e o jogo ficava com a data do anterior (11/06), com o Perth em dois jogos no dia: fica sem a data (junho de 1994)
 - **2001 · 1:** «Clementi Khalsa        0-0 Tampines Rovers         
 [May 25]» → «Clementi Khalsa        0-0 Tampines Rovers         
 [date ?]»: a 22ª rodada (de 08 a 10/08) traz o Gombak United 0-3 Home United e o Geylang United 2-1 Jurong em "[May 25]", o dia dos jogos dos quatro na 11ª rodada (Home United 2-0 Gombak United e Jurong 3-2 Geylang United): a data está errada e os dois ficam sem a data (agosto de 2001)
+- **2005 · 1:** «[May 19}» → «[May 19]»: a data do Tampines Rovers 1-0 Young Lions e do Home United 0-1 SAFFC (11ª rodada, "[May 19}", com chave) não era lida e os dois ficavam com a data do jogo anterior (18/05); o transfermarkt também dá 19/05 (ids 1150666 e 1150667; SGP1-006, 30/12/2026)
 - **2004 · 1:** «Masrezwan Masturi 87
 [Aug 25]» → «Masrezwan Masturi 87]
 [Aug 25]»: o colchete dos autores do Tanjong Pagar United 3-3 Woodlands Wellington (24/08) não fecha e engolia a data da linha de baixo

@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 ## 1. O que temos
 
 - **Edições:** 35, de 1992 a 2026; 5 sem jogos.
-- **Jogos:** 2944 (2941 com placar); **gols:** 8925; **gols com autor:** 1415 (16%); **cartões:** 0.
-- **Clubes:** 57; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
+- **Jogos:** 2944 (2941 com placar); **gols:** 8925; **gols com autor:** 2641 (30%); **cartões:** 1939.
+- **Clubes:** 57; **artilheiros:** 6 edições com artilheiro (6 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 417 linhas.
-- **No banco:** ainda não; **último commit do pacote:** bf21215d.
+- **No banco:** ainda não; **último commit do pacote:** c044c2dc.
 - **Observação da competição:** Higher League (Ligai Olii Tojikiston), a liga nacional desde a independência, em 1992; o campeonato da RSS Tajique (1937 a 1991), uma liga regional sem os clubes das divisões soviéticas, não entra
 
 ## 2. Edições, fontes e regras
@@ -21,11 +21,11 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Edições:** 35. Escopo aprovado pelo Guilherme em 23/12/2026 (opção A: de 1992 a 2026, as 35 edições da Higher League desde a independência, da lista de campeões da RSSSF, `tajichamp.html`). Decisões do Guilherme: 1995 com o Pamir Dushanbe campeão (1º da tabela, como a lista da RSSSF e a Wikipédia; a página da temporada marca o Sitora, 3º); 2022 e 2023 com a fase regular e os grupos do título e do rebaixamento na mesma edição (campeão = 1º do grupo do título), pelo `parte2.py`; 2000 (o Umed fora de concurso no lugar do Saddam Sarband), 2009 e 2013 (os resultados do Spitamen e do Pandzhsher anulados) pela tabela final da RSSSF, com os jogos anulados fora e nota. Campeão: a lista da RSSSF; o vice, da tabela. Títulos: Istiqlol 15, Regar-TadAZ 7, Vakhsh Bokhtar 3, Varzob Dushanbe 3, Pamir Dushanbe 2, Sitora Dushanbe 2, Ravshan Kulob 2, Dinamo Dushanbe 1.
 
-**Fontes:** RSSSF (`data/coleta/tjk-1/rsssf/`, pasta `tablest/`: uma página por temporada; de 1992 a 1996 só a tabela; de 1997 a 2003 e em 2006 a tabela e parte dos jogos; 2004 e 2005 com os jogos todos, 2004 sem as datas; de 2007 em diante os jogos com a data, menos 2011, só com a tabela; autores em parte de 2000, 2004, 2005, 2007 e 2008 e quase todos em 2022, 2025 e 2026); ogol (competição "liga-tajiquistao", jogos de 2011 em diante; `data/coleta/tjk-1/ogol/` e `data/cache/ogol-tjk-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela e, em 2009, 2012 e de 2014 em diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/tjk-1/wikipedia/`).
+**Fontes:** RSSSF (`data/coleta/tjk-1/rsssf/`, pasta `tablest/`: uma página por temporada; de 1992 a 1996 só a tabela; de 1997 a 2003 e em 2006 a tabela e parte dos jogos; 2004 e 2005 com os jogos todos, 2004 sem as datas; de 2007 em diante os jogos com a data, menos 2011, só com a tabela; autores em parte de 2000, 2004, 2005, 2007 e 2008 e quase todos em 2022, 2025 e 2026); transfermarkt (súmulas de 2020, 2021, 2023 e 2024, com os gols e os cartões; `data/coleta/tjk-1/transfermarkt/`); ogol (competição "liga-tajiquistao", jogos de 2011 em diante; `data/coleta/tjk-1/ogol/` e `data/cache/ogol-tjk-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela e, em 2009, 2012 e de 2014 em diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/tjk-1/wikipedia/`).
 
 **Clubes:** 57, todos do Tajiquistão. Nome na grafia inglesa da Wikipédia, sem patrocinador, com a cidade quando o nome sozinho é genérico ou já existe (Pakhtakor Proletarsk, Dinamo Dushanbe, CSKA Dushanbe, Zarafshon Panjakent). Identidade pela regra D-29 a, pelos artigos dos clubes, pelas notas de troca de nome da RSSSF e pelas tabelas da Wikipédia (motivos no `coleta/tjk-1/clubes_tjk.py`): Vakhsh Bokhtar = Stroitel = Nuri Vakhsh = Khatlon (2018 a 2023); FK Khujand = Khodjent = Mekhnat Hojent; Ravshan Kulob = Ansol = Olimp-Ansol; Hosilot Farkhor = Khosilot Parkhar = SKA Hatlon Farhor; Panjsher Balkh = SKA-Panjsher = Pyanjsher Kolkhozabad; Varzob = BDA; Parvoz = Aviator; Barkchi Hisor = Energetik Dushanbe = Barki Tajik; CSKA Pamir Dushanbe = SKA Pamir = CSKA/SSKA/KMVA Pomir = KMVA; Hulbuk Vose = Khulbuk = Ranjbar Vose (1993 a 1999); Istaravshan = Istravshan Ura-Tyube = FK Uroteppa (1992 a 2013); Saykhun Chkalovsk = Saikhun Khodjent (1992, em Khujand; a cidade de cada época na observação). Refundações, outro clube (decisão do Guilherme de 24/12/2026, com a nota nos dois): Istaravshan (2017), que voltou depois da falência de 2013, e Hulbuk (2005), reativado depois da dissolução de 1999. Separados: o Pamir Dushanbe de 1992 a 1995 (campeão em 1992 e 1995; dissolvido em 1996, e o CSKA Pamir foi recriado em 1997: refundação, outro clube; a Wikipédia dá os 2 títulos ao CSKA Pamir; confirmado separado em 24/12/2026); o CSKA Dushanbe (SKA Dushanbe) ≠ CSKA Pamir; Daleron-Uroteppa ≠ Istaravshan; Lokomotiv Dushanbe (1999, 2000) ≠ Lokomotiv-Pamir (2020); Dushanbe-83 ≠ Eskhata Khujand; Oriyono ≠ Dinamo Dushanbe.
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; a derrota dada aos dois (1999, 2004 e 2012) fica sem placar e conta derrota para os dois. Jogos: a RSSSF quando tem todos (fecha a tabela final); o ogol em 2011, a temporada em que a RSSSF só tem a tabela. Correções com prova em `coleta/tjk-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; em 2022 e 2023, os grupos do título e do rebaixamento (com os pontos das duas fases). Pontos por vitória tirados da tabela (2 até 1994, 3 desde 1995). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor e a temporada tem todos os jogos.
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; a derrota dada aos dois (1999, 2004 e 2012) fica sem placar e conta derrota para os dois. Jogos: a RSSSF quando tem todos (fecha a tabela final); o ogol em 2011, a temporada em que a RSSSF só tem a tabela. Correções com prova em `coleta/tjk-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; em 2022 e 2023, os grupos do título e do rebaixamento (com os pontos das duas fases). Pontos por vitória tirados da tabela (2 até 1994, 3 desde 1995). Rebaixado: o marcado na tabela, conferido contra a temporada seguinte e corrigido por prova (`explicacoes.REBAIXAMENTO`: 1995 Shukhrat e 1999 Lokomotiv e Vakhsh sem a marca; 2009 Guardia e 2025 Hulbuk com ela). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor e a temporada tem todos os jogos, só quando a lista da RSSSF ou a da Wikipédia confere (D-75). Autores dos gols e cartões de 2020, 2021, 2023 e 2024 pelas súmulas do transfermarkt (`fontes.sumulas_tm`; as de 2017 a 2019 vêm sem os lances), casadas pelo par e pelo placar.
 
 ## 3. Conferência
 
@@ -45,7 +45,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 8 | 135 | 30% | 0% | 93% | 0% | 0% | 0% | 2% | 0.0 |
 | 2000s | 10 | 836 | 56% | 0% | 69% | 0% | 0% | 6% | 17% | 0.0 |
 | 2010s | 10 | 1132 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 7 | 841 | 100% | 0% | 100% | 0% | 0% | 25% | 42% | 0.0 |
+| 2020s | 7 | 841 | 100% | 0% | 100% | 0% | 0% | 25% | 98% | 2.3 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
 
@@ -147,11 +147,11 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2017: a tabela da Wikipédia dá ao Hosilot Farkhor 17-55 (a RSSSF, 16-52, que fecha com os jogos); o ogol dá Istiqlol 5-4 CSKA Pamir em 25/11 (a RSSSF e a matriz da Wikipédia, 2-0): fica a RSSSF; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2018: o Vakhsh passou a se chamar Khatlon, quando a cidade de Qurghonteppa passou a se chamar Bokhtar; o Barki (o Barkchi) mudou de Dushanbe para Hisor (RSSSF); o ogol dá o outro mando, com o placar espelhado, em 5 jogos (Istiqlol x Regar-TadAZ em 1/4, Istiqlol x Kuktosh em 4/4, Vakhsh x Istiqlol em 19/8, Istiqlol x CSKA Pamir e Kuktosh x Regar-TadAZ em 7/11); a lista da RSSSF e as matrizes da Wikipédia (3 turnos, em duas matrizes) têm os mesmos jogos de cada mando, menos um (a matriz dá Istiqlol 3-1 Vakhsh; a RSSSF, Vakhsh 0-1 Istiqlol): fica a RSSSF, que fecha a tabela; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2019: a RSSSF e o ogol dão os três jogos entre Istiqlol e Vakhsh (Khatlon) na casa do Istiqlol (3-1, 5-0 e 2-2); a matriz da Wikipédia põe o 2-2 na casa do Vakhsh: fica a RSSSF, com o ogol; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
-- 2020: o ogol tem 7 placares diferentes da RSSSF, quase todos trocados entre os jogos do mesmo par (Istiqlol 7-0 Dushanbe-83 em 8/4 e Dushanbe-83 1-2 Istiqlol em 4/10 no ogol estão nas datas trocadas); fica a RSSSF, que fecha a tabela e bate com a matriz da Wikipédia nos 90 jogos; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
-- 2021: temporada em três turnos (27 rodadas); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+- 2020: o ogol tem 7 placares diferentes da RSSSF, quase todos trocados entre os jogos do mesmo par (Istiqlol 7-0 Dushanbe-83 em 8/4 e Dushanbe-83 1-2 Istiqlol em 4/10 no ogol estão nas datas trocadas); fica a RSSSF, que fecha a tabela e bate com a matriz da Wikipédia nos 90 jogos; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols e cartões das súmulas do transfermarkt em 87 de 90 jogos (263 gols, 321 cartões); 3 jogo(s) sem súmula que feche com o placar
+- 2021: temporada em três turnos (27 rodadas); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; autores dos gols e cartões das súmulas do transfermarkt em 134 de 135 jogos (362 gols, 626 cartões); 1 jogo(s) sem súmula que feche com o placar
 - 2022: a tabela da fase regular da Wikipédia dá ao Ravshan Kulob 19-16 (a RSSSF, 20-17) e ao Ravshan Zafarobod 20-35 (a RSSSF, 19-34); a matriz dá Ravshan Kulob 3-0 Regar-TadAZ (a RSSSF, 2-0, com os dois autores); fica a RSSSF, que fecha as tabelas; classificação: o grupo do título (1º ao 5º) e o do rebaixamento (6º ao 10º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo
-- 2023: classificação: o grupo do título (1º ao 5º) e o do rebaixamento (6º ao 10º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo
-- 2024: o Khatlon voltou ao nome Vakhsh (RSSSF: "Xatlon reverted to their former name Vahsh"); a tabela da Wikipédia dá ao Istiqlol 59-11 (a RSSSF, 62-11) e ao Eskhata 34-31 (a RSSSF, 34-34), e a matriz dá CSKA Pamir 5-0 Hosilot Farkhor (a RSSSF e o ogol, 1-1); fica a RSSSF, que fecha a tabela; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; 1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)
+- 2023: classificação: o grupo do título (1º ao 5º) e o do rebaixamento (6º ao 10º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo; autores dos gols e cartões das súmulas do transfermarkt em 107 de 110 jogos (262 gols, 439 cartões); 3 jogo(s) sem súmula que feche com o placar
+- 2024: o Khatlon voltou ao nome Vakhsh (RSSSF: "Xatlon reverted to their former name Vahsh"); a tabela da Wikipédia dá ao Istiqlol 59-11 (a RSSSF, 62-11) e ao Eskhata 34-31 (a RSSSF, 34-34), e a matriz dá CSKA Pamir 5-0 Hosilot Farkhor (a RSSSF e o ogol, 1-1); fica a RSSSF, que fecha a tabela; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; 1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando); autores dos gols e cartões das súmulas do transfermarkt em 132 de 132 jogos (339 gols, 553 cartões)
 - 2025: a matriz da Wikipédia dá Regar-TadAZ 2-1 FK Khujand (a RSSSF e o ogol, 1-0, com o autor do gol); fica a RSSSF; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2026: a Wikipédia põe o Ravshan Kulob em 6º, o Vakhsh em 7º e o Barkchi em 8º (os três com 30 pontos); a RSSSF os ordena pelo confronto direto (Vakhsh 7, Barkchi 5, Ravshan 4 pontos entre eles): fica a ordem da RSSSF; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 
@@ -208,7 +208,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Istiqlol | Vakhsh Bokhtar |
 | 2026 | Istiqlol | Regar-TadAZ |
 
-**Rebaixados marcados na classificação:** 29 em 19 edições (só onde a tabela publicada marca a queda); quem mais caiu: Hosilot Farkhor (2), Panjsher Balkh (2), Kuktosh Rudaki (2), Istaravshan (2017) (2), Orzu Shahrinav (1).
+**Rebaixados marcados na classificação:** 28 em 19 edições (só onde a tabela publicada marca a queda); quem mais caiu: Guardia Dushanbe (2), Hosilot Farkhor (2), Panjsher Balkh (2), Kuktosh Rudaki (2), Istaravshan (2017) (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -388,15 +388,13 @@ tabelas da Wikipédia (casado com a tabela da RSSSF pelos números) e pelo códi
 - **Fora do pacote:** o campeonato da RSS Tajique (1937 e de 1948 a 1991: uma liga regional, sem os clubes que jogavam as divisões soviéticas), a copa, a supercopa, a copa da federação (FFT Cup), a copa da liga, a 2ª divisão (Liga Avval / Pervaya Liga / Ligai Yakum) e a repescagem.
 - **Edições sem jogos:** 5 (1992, 1993, 1994, 1995, 1996).
 - **Edições sem jogos** (5): 1992, 1993, 1994, 1995, 1996.
-- **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
-- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s, 2020s.
+- **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s.
+- **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1990s, 2000s, 2010s.
 - Estatísticas de jogo (chutes, faltas, escanteios): não coletadas.
 
 ## 9. Pendências e próximos passos
 
-- De 1992 a 1996 só a tabela final, e de 1997 a 2003 e em 2006 só parte dos jogos (a RSSSF tem os "Known results"); jornais da época (Varzish Sport) ou o arquivo da federação (fft.tj) completariam.
-- 2011: os jogos são os do ogol, que não fecham a tabela da RSSSF em 3 clubes (Energetik, Khayr Vahdat, CSKA Pamir) e têm 3 datas erradas; uma segunda fonte com os jogos (fft.tj, transfermarkt) resolveria.
-- Autores dos gols quase só em 2000, 2022, 2025 e 2026 (e em parte de 2004, 2005, 2007 e 2008); os boletins da federação (fft.tj) ou o transfermarkt teriam os outros anos; sem cartões em nenhuma fonte.
+- nenhuma
 
 ## 10. Arquivos e comandos
 
@@ -406,6 +404,7 @@ Código em `coleta/tjk-1/`:
 |---|---|
 | `baixar_ogol.py` | Baixa o calendário de cada edição da liga do Tajiquistão no ogol ("liga-tajiquistao") para |
 | `baixar_rsssf.py` | Baixa as páginas da RSSSF da liga do Tajiquistão para data/coleta/tjk-1/rsssf/: a lista de campeões |
+| `baixar_transfermarkt.py` | Baixa do transfermarkt (competição TAD1), para data/coleta/tjk-1/transfermarkt/ (pendências de fonte de 30/12/2026): |
 | `baixar_wikipedia.py` | Baixa da Wikipédia em inglês, para data/coleta/tjk-1/wikipedia/: |
 | `campeoes.py` | Campeão de cada temporada da liga do Tajiquistão pela lista da RSSSF (data/coleta/tjk-1/rsssf/tajichamp.html, de |
 | `clubes_tjk.py` | Identidade dos clubes da liga do Tajiquistão (Higher League, Ligai Olii): cada grafia de cada fonte (RSSSF, ogol, |
@@ -424,6 +423,7 @@ Código em `coleta/tjk-1/`:
 ```
 python coleta/tjk-1/baixar_ogol.py
 python coleta/tjk-1/baixar_rsssf.py
+python coleta/tjk-1/baixar_transfermarkt.py
 python coleta/tjk-1/baixar_wikipedia.py
 python coleta/tjk-1/importar.py
 python coleta/tjk-1/conferir.py [-v temporada]   # divergências

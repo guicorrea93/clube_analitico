@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 42, de 1984/85 a 2026; 15 sem jogos.
 - **Jogos:** 1847 (1820 com placar); **gols:** 7958; **gols com autor:** 692 (9%); **cartões:** 0.
-- **Clubes:** 44; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
+- **Clubes:** 44; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 41 edições; **tabelas publicadas guardadas para conferência:** 272 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 448287df.
+- **No banco:** ainda não; **último commit do pacote:** 57000bc0.
 - **Observação da competição:** a 1ª divisão de Macau desde 1984/85, como a contagem de títulos da RSSSF (Campeonato da 1ª Divisão do Futebol; Liga de Elite desde 2017); de 1984/85 a 1998/99 só o campeão; 2020 não oficial (a Macau Cup, na covid-19); os campeões soltos de antes de 1984 não entram
 
 ## 2. Edições, fontes e regras
@@ -132,7 +132,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2001/02: dados incompletos: a RSSSF tem a tabela final e 34 dos 56 jogos, 16 deles só com o vencedor ou o empate ("bt", "lt", "drw"; quase todos "[inferred]", tirados da tabela), sem o placar; a tabela dá saldo +8 no total ("possible Heng Tai have 16-38"); a RSSSF dá o mesmo mandante nos dois jogos do par (Heng Tai x Ip U); o mandante fica o da lista (sem outra fonte para o mando); 4 jogo(s) com só o intervalo de datas na RSSSF ("[Dec 2,3]"): sem data, com a nota "data entre ..." (D-228)
 - 2002/03: dados incompletos: a RSSSF tem a tabela depois da 11ª rodada (só os pontos, e os números do 2º e do 3º), o topo da tabela final (os 2 primeiros) e 13 jogos; os rebaixados: Hoi Fan e Kuan Tai; 4 jogo(s) com só o intervalo de datas na RSSSF ("[Dec 2,3]"): sem data, com a nota "data entre ..." (D-228); 1 jogo(s) com o dia marcado como incerto na RSSSF ("[Apr 20?]"): fica o dia, com a nota (D-246)
 - 2003/04: dados incompletos: a RSSSF tem a tabela de 14/03/2004 (depois da 10ª de 14 rodadas, sem os gols) e 21 jogos; "Monte Carlo won championship"; a liga parou quase todo o mês de janeiro; sem a tabela final, a classificação fica só com o campeão e o vice; a RSSSF dá o mesmo mandante nos dois jogos do par (Heng Tai x Lam Pak; Heng Tai x Vá Luen); o mandante fica o da lista (sem outra fonte para o mando); 12 jogo(s) com só o intervalo de datas na RSSSF ("[Dec 2,3]"): sem data, com a nota "data entre ..." (D-228); vice: a Wikipédia em português ("2004 Monte Carlo || Polícia"); a RSSSF só tem a tabela de 14/03/2004, com a Polícia em 2º, 7 pontos atrás do Monte Carlo, a 4 rodadas do fim (a confirmar)
-- 2005: o Kuan Tai, 7º, escapou da queda com o aumento da 1ª divisão para 10 clubes (com a seleção sub-18 de Macau); a RSSSF dá o mesmo mandante nos dois jogos do par (Vá Luen x Kei Lun; Kuan Tai x Heng Tai); o mandante fica o da lista (sem outra fonte para o mando)
+- 2005: o Kuan Tai, 7º, escapou da queda com o aumento da 1ª divisão para 10 clubes (com a seleção sub-18 de Macau); sem artilheiro (não há duas fontes que se conferem, D-75): a RSSSF (macao05) dá o Ka Li Man (Polícia) com 20 e a Wikipédia en (Liga de Elite, "Top Goalscorers") o Cheang Chon Man (Polícia) com 20; nada prova que sejam a mesma pessoa; a RSSSF dá o mesmo mandante nos dois jogos do par (Vá Luen x Kei Lun; Kuan Tai x Heng Tai); o mandante fica o da lista (sem outra fonte para o mando)
 - 2006: a seleção sub-18 de Macau (MFA Development) entrou na 1ª divisão, sem poder cair, até os Jogos da Ásia Oriental de 2009; a tabela da RSSSF dá à Polícia de Segurança Pública 37 gols contra e à seleção sub-18 (MFA Development) 23 gols pró, um a mais que os jogos dela (os dois jogos do par: Polícia 2-0 sub-18 na 2ª rodada e sub-18 2-4 Polícia na 11ª): um dos dois placares tem um gol a menos na lista, sem como saber qual (não há outra fonte de 2006: o ogol começa em 2007/08 e a Wikipédia em 2009); ficam os jogos da RSSSF, e a tabela dela fica em tabelas_publicadas; 9 jogo(s) com só o intervalo de datas na RSSSF ("[Dec 2,3]"): sem data, com a nota "data entre ..." (D-228); 4 jogo(s) com o dia marcado como incerto na RSSSF ("[Apr 20?]"): fica o dia, com a nota (D-246)
 - 2007: o Keong Sai foi excluído depois de 8 jogos (2 deles sem jogadores suficientes) e os jogos que faltavam foram dados 0-3 contra ele ("remaining matches awarded 0-3 against them"); a RSSSF dá o mesmo mandante nos dois jogos do par (MFA Development x Vá Luen); o mandante fica o da lista (sem outra fonte para o mando)
 - 2007/08: a seleção sub-21 de Macau (MFA Development) não caiu: o Monte Carlo e o Vá Luen foram excluídos da liga de 2009; correção na página da RSSSF: o fim da linha dos autores do Heng Tai 0-4 Vong Chiu (11ª rodada, 05/04/2008) foi parar na linha do jogo ("Heng Tai 0-4 Vong Chiu 42, Cheang Kin Man 77]" e, embaixo, "[Iu Hok Man 20, 39, Sin Ka Iu"): juntos, são os 4 gols do Vong Chiu
@@ -217,7 +217,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Must IPO | Shao Jiang |
 | 2026 | Shao Jiang | Must IPO |
 
-**Rebaixados marcados na classificação:** 39 em 23 edições (só onde a tabela publicada marca a queda); quem mais caiu: MFA Development (4), Kuan Tai (3), Ip U (2), Tim Iec (2), Kei Lun (2).
+**Rebaixados marcados na classificação:** 37 em 23 edições (só onde a tabela publicada marca a queda); quem mais caiu: MFA Development (3), Ip U (2), Tim Iec (2), Kei Lun (2), Hoi Fan (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -330,10 +330,7 @@ País: todos MAC (o código da FIFA).
 
 ## 9. Pendências e próximos passos
 
-- De 1984/85 a 1998/99 só há o campeão (a RSSSF não tem a página do ano): a imprensa de Macau (Jornal Tribuna de Macau, Ponto Final, Macao Daily) ou o arquivo da AFM resolveriam tabelas e vices.
-- 2001/02, 2002/03 e 2003/04 têm só 34, 13 e 21 dos 56 jogos, muitos sem placar, e 2003/04 não tem a tabela final (vice pela Wikipédia em português, a confirmar); a mesma imprensa resolveria.
-- Números da RSSSF a confirmar: 2006 (um gol a mais num dos dois jogos Polícia x sub-18), Polícia 2000/01 (20 pontos para 6-5-3) e Sporting de Macau 2024 (9 pontos para 3-3-11, os jogos dão 12); os relatórios de jogo da AFM (macaufa.com) resolveriam.
-- Autores só em 2007/08, 2009, parte de 2005 e 2011 (RSSSF) e nas caixas da Wikipédia de 2014 a 2016; cartões nenhum: os PDFs de jogo da AFM (macaufa.com/pdf/<ano>/match_info, citados nas caixas de 2014) dariam autores e cartões de 2014 em diante.
+- Autores e cartões: só em 2007/08, 2009, parte de 2005 e 2011 (RSSSF) e nas caixas de 2014 a 2016; os PDFs da AFM existem (baixado o de 2014/1), mas o texto sai embaralhado por coluna.
 
 ## 10. Arquivos e comandos
 

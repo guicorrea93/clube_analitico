@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 41, de 1982 a 2025/26; 19 sem jogos.
 - **Jogos:** 2219 (2219 com placar); **gols:** 8463; **gols com autor:** 682 (8%); **cartões:** 0.
-- **Clubes:** 53; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 53; **artilheiros:** 5 edições com artilheiro (6 linhas, com empates).
 - **Classificação final:** 22 edições; **tabelas publicadas guardadas para conferência:** 287 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 804ad8a8.
+- **No banco:** ainda não; **último commit do pacote:** d0c890a4.
 - **Observação da competição:** campeonato nacional desde 1982 (de 1982 a 2002 só o campeão é conhecido; C-League e, desde 2022, Cambodian Premier League); 1965, os anos sem liga (2001, 2003 e 2004) e as copas não entram
 
 ## 2. Edições, fontes e regras
@@ -23,9 +23,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Fontes:** RSSSF (`data/coleta/cam-1/rsssf/`, pasta `tablesc/`: uma página por temporada de 2000 em diante, menos 2001; tabela e jogos com a data; autores em 2005 e de 2007 a 2010); ogol (competição "liga-camboja", jogos de 2010 em diante, `data/coleta/cam-1/ogol/` e `data/cache/ogol-cam-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela e, de 2016 em diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/cam-1/wikipedia/`). Conferidos em 26/12/2026 (`coleta/cam-1/conferir_sw_gsa.py`): o Soccerway (desde 2010, os ~105 últimos jogos de cada temporada) e o globalsportsarchive (os jogos de 2009 em diante; 2006 a 2008 sem jogos): não decidem o mando de 2009, 2011 e 2014 (o de 2009 copia a RSSSF; os de 2011 e 2014 dão o mando do ogol) e corrigem a data de Phnom Penh Crown 3-3 Nagaworld de 2011 (04/09, não 04/08).
 
-**Clubes:** 53, todos do Camboja. Nome atual, sem o patrocinador ("Tiffy Army", "Metfone") e sem o "FC"; "Military Police de Phnom Penh" (o nome já é de um clube de Uganda). Identidade pela regra D-29 a, pelos artigos dos clubes na Wikipédia e pelas notas da RSSSF (motivos no `coleta/cam-1/clubes_cam.py`): Phnom Penh Crown = Samart United = Hello United = Phnom Penh United = Phnom Penh Empire; Nagaworld = Naga Corp; Royal Cambodian Armed Forces = Ministry of Defense (campeão de 1985, 1986 e 1993; a RSSSF conta à parte) = Kang Yothipoi Khemara Phumin = National Defense Ministry = Tiffy Army; Preah Khan Reach Svay Rieng = Preah Khan Reach = Royal Sword = Svay Rieng (mudou para Svay Rieng em 2013); Boeung Ket = Boeung Ket Rubber Field = Boeung Ket Angkor; MOI Kompong Dewa = Nokorbal Cheat (National Police, campeão de 2000) = National Police Commissary = Ministry of Interior FA; Angkor Tiger = TriAsia Phnom Penh = Cambodian Tiger (mudou para Siem Reap em 2017); Khemara Keila = Khemara/Khemera; Wat Phnom = Spark; Post Tel = Intry Kraham Post; Western Phnom Penh = Western University; Asia Euro United = Asia Euro University; Kampong Cham (2019) = Kampong Cham Province (campeão de 1988; a confirmar). Separados: Prey Veng Province (2000) ≠ Prey Veng (2020); Khmer Empire ≠ Phnom Penh Crown; Red Eagle ≠ Royal Cambodian Armed Forces; Military Police de Phnom Penh ≠ MOI Kompong Dewa; Wat Phnom ≠ Chhlam Samuth (confirmado em 26/12/2026). Os campeões de 1982 a 1999 com nome de ministério ou de órgão (Ministry of Commerce, Ministry of Health, Ministry of Transports, Department of Municipal Constructions, Civil Aviation, Body Guards Club, Royal Dolphins) ficam com um cadastro cada.
+**Clubes:** 53, todos do Camboja. Nome atual, sem o patrocinador ("Tiffy Army", "Metfone") e sem o "FC"; "Military Police de Phnom Penh" (o nome já é de um clube de Uganda) e "Royal Navy (Camboja)" (o "Royal Navy" é o do de Auckland no banco). Identidade pela regra D-29 a, pelos artigos dos clubes na Wikipédia e pelas notas da RSSSF (motivos no `coleta/cam-1/clubes_cam.py`): Phnom Penh Crown = Samart United = Hello United = Phnom Penh United = Phnom Penh Empire; Nagaworld = Naga Corp; Royal Cambodian Armed Forces = Ministry of Defense (campeão de 1985, 1986 e 1993; a RSSSF conta à parte) = Kang Yothipoi Khemara Phumin = National Defense Ministry = Tiffy Army; Preah Khan Reach Svay Rieng = Preah Khan Reach = Royal Sword = Svay Rieng (mudou para Svay Rieng em 2013); Boeung Ket = Boeung Ket Rubber Field = Boeung Ket Angkor; MOI Kompong Dewa = Nokorbal Cheat (National Police, campeão de 2000) = National Police Commissary = Ministry of Interior FA; Angkor Tiger = TriAsia Phnom Penh = Cambodian Tiger (mudou para Siem Reap em 2017); Khemara Keila = Khemara/Khemera; Wat Phnom = Spark; Post Tel = Intry Kraham Post; Western Phnom Penh = Western University; Asia Euro United = Asia Euro University; Kampong Cham (2019) = Kampong Cham Province (campeão de 1988; a confirmar). Separados: Prey Veng Province (2000) ≠ Prey Veng (2020); Khmer Empire ≠ Phnom Penh Crown; Red Eagle ≠ Royal Cambodian Armed Forces; Military Police de Phnom Penh ≠ MOI Kompong Dewa; Wat Phnom ≠ Chhlam Samuth (confirmado em 26/12/2026). Os campeões de 1982 a 1999 com nome de ministério ou de órgão (Ministry of Commerce, Ministry of Health, Ministry of Transports, Department of Municipal Constructions, Civil Aviation, Body Guards Club, Royal Dolphins) ficam com um cadastro cada.
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora (o jogo de novo entra); data em intervalo ("[Jul 9-12]", "Round 6 [Jul 16,17]") fica vazia, com "data entre ..." na observação (D-228: 33 jogos, 2005 7, 2006 14, 2008 12). Jogos: a RSSSF; o ogol em 2011 e na primeira fase de 2012 (a RSSSF só tem a tabela), e para conferir. Correções com prova em `coleta/cam-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas de playoff, a final, o 3º lugar, os semifinalistas (pela posição na primeira fase) e depois a primeira fase, com os números da primeira fase; nas acumuladas, as tabelas finais dos grupos e o resto da fase regular. Pontos por vitória tirados da tabela. Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (nenhuma edição chega a isso).
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora (o jogo de novo entra); data em intervalo ("[Jul 9-12]", "Round 6 [Jul 16,17]") fica vazia, com "data entre ..." na observação (D-228: 33 jogos, 2005 7, 2006 14, 2008 12). Jogos: a RSSSF; o ogol em 2011 e na primeira fase de 2012 (a RSSSF só tem a tabela), e para conferir. Correções com prova em `coleta/cam-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas de playoff, a final, o 3º lugar, os semifinalistas (pela posição na primeira fase) e depois a primeira fase, com os números da primeira fase; nas acumuladas, as tabelas finais dos grupos e o resto da fase regular. Pontos por vitória tirados da tabela. Rebaixado: o marcado na tabela e, com a nota da prova, o que a tabela não marca (2011 pela Wikipédia en e a temporada seguinte; 2019 pela nota da RSSSF); quem caiu e ficou pela desistência de outro fica rebaixado, com a nota (D-269; explicacoes.REBAIXADO_NOTA, 30/12/2026). Artilheiro: o publicado, só onde duas fontes dão o mesmo nome e os mesmos gols (D-75: RSSSF ou transfermarkt com a Wikipédia en; 2005, 2009, 2014, 2024/25 e 2025/26; explicacoes.ARTILHEIRO_FONTE); a soma dos gols com autor não chega a 95% em nenhuma.
 
 ## 3. Conferência
 
@@ -218,7 +218,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Preah Khan Reach Svay Rieng | Phnom Penh Crown |
 | 2025/26 | Preah Khan Reach Svay Rieng | Phnom Penh Crown |
 
-**Rebaixados marcados na classificação:** 23 em 12 edições (só onde a tabela publicada marca a queda); quem mais caiu: Western Phnom Penh (3), Phuchung Neak (2), Kirivong Sok Sen Chey (2), Kandal Province (1), Siem Reap Province (1).
+**Rebaixados marcados na classificação:** 26 em 14 edições (só onde a tabela publicada marca a queda); quem mais caiu: Western Phnom Penh (3), Phuchung Neak (2), Kirivong Sok Sen Chey (2), Kandal Province (1), Siem Reap Province (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -268,7 +268,9 @@ Nome de exibição: o nome atual do clube, sem o patrocinador ("Tiffy Army", "Me
 província dos anos 2000 com "Province" (Kandal Province, Siem Reap Province), como a Wikipédia os chama; os nomes em
 khmer da página de 2000 da RSSSF ("Sala Vekvoeun Yothes" = Military Training School, "Nokorbal Krung Phnom Penh" =
 Phnom Penh Police) ficam como estão, com a tradução da RSSSF no relatório. "Military Police" já é de um clube de
-Uganda no banco: aqui fica "Military Police de Phnom Penh".
+Uganda no banco: aqui fica "Military Police de Phnom Penh". Pelo mesmo motivo, "Royal Navy" (o nome de fonte do Royal
+Navy de Auckland no banco; a hkg-1 usa "Royal Navy (Hong Kong)") fica "Royal Navy (Camboja)" (revisão de 30/12/2026,
+CAM1-004).
 
 Identidade (regra D-29 a: (1) mudança de cidade do mesmo clube = mesmo clube; (2) compra de vaga ou de franquia que
 cria time novo, e refundação = outro clube; (3) troca só de nome ou de sociedade na mesma cidade = mesmo clube; (4) fusão
@@ -314,7 +316,7 @@ campeões da RSSSF (rsssf/cambodchamp.html, que conta os títulos juntos onde di
   before January 2015 and Sparta Phnom Penh");
 - Électricité du Cambodge = EDC FC ("EDL FC" no ogol), extinto em 2023;
 - Bati Academy = Bati Academy U-18 = "National Sports Academy" (ogol 2020): o time sub-18 da federação;
-- Royal Navy = Kangtorp Choeung Tek (2000; RSSSF: "= Navy");
+- Royal Navy (Camboja) = Kangtorp Choeung Tek (2000; RSSSF: "= Navy");
 - Siem Reap Province: o "Siem Reap" de 2000 e o de 2005 (o time da província);
 - Kampong Cham (2019) = Kampong Cham Province (campeão de 1988): a lista de campeões da Wikipédia liga o título de 1988
   ao Kampong Cham FC (a confirmar: os dois são o time da província; "Klœ̆b Băltoăt Khétt Kâmpóng Cham", o clube da

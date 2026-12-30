@@ -4,11 +4,11 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 ## 1. O que temos
 
-- **Edições:** 71, de 1948 a 2025/26; 40 sem jogos.
-- **Jogos:** 3232 (3223 com placar); **gols:** 9378; **gols com autor:** 2878 (31%); **cartões:** 0.
+- **Edições:** 71, de 1948 a 2025/26; 38 sem jogos.
+- **Jogos:** 3420 (3410 com placar); **gols:** 9887; **gols com autor:** 2878 (29%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 43 edições; **tabelas publicadas guardadas para conferência:** 538 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 8125225e.
+- **No banco:** ainda não; **último commit do pacote:** b8c666a8.
 - **Observação da competição:** a liga de Dhaka de 1948 a 2005 (Dhaka First Division League até 1991/92, Dhaka Premier Division League de 1993 em diante; a 1ª divisão do país, com os anos do Paquistão Oriental) e a liga nacional desde 2007 (B.League, Bangladesh League, Bangladesh Premier League, Bangladesh Football League): a contagem oficial de 69 títulos; de 1949 a 1983 quase só os campeões
 
 ## 2. Edições, fontes e regras
@@ -25,15 +25,15 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 **Clubes:** 55, todos de Bangladesh. Nome do artigo da Wikipédia em inglês, sem o "Limited" e sem o patrocinador; os de mesmo nome em cidades diferentes levam a cidade: Abahani de Dhaka, Abahani de Chittagong e Abahani de Khulna; Mohammedan de Dhaka e Mohammedan de Chittagong (o Mohammedan de Calcutá, da Índia, é outro). Identidade pela regra D-29 a (motivos no `coleta/ban-1/clubes_ban.py`): Abahani de Dhaka = Abahani Krira Chakra (1972, a reorganização do Iqbal SC) = Abahani Ltd.; Dhanmondi SC = Dhanmondi Club (1962) = Lt. Sheikh Jamal Dhanmondi Club (2010) = Dhanmondi Sports Club (2026); Team BJMC = EPIDC = BIDC/BJIC (a RSSSF soma os 5 títulos); Bangladesh Police = Police AC; PWD SC = B.P.W.D.; BG Press = Bengal Government Press = EGP Press; Bangladesh Railway = East Bengal Railway = P.E. Railway; Border Guard Bangladesh = East Pakistan Rifles; Adamjee SSC = Adamjee Jute Mills; Fakirerpool YMC = Fakirerpool SC; Mirpur Chalantika = Chalantika KC; AFC Uttara = Azampur FC Uttara.
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; vitória sem o placar ("bt", o W.O. que a tabela conta sem gols) com o vencedor e sem placar; jogo abandonado e repetido: fica o repetido; jogos do clube que desistiu e saiu da tabela (1962, 1963) ficam de fora. Jogos: a RSSSF; o ogol confere e completa o 2º turno de 2010/11 (o ogol junta os dois Mohammedan num clube só de 2008/09 a 2010/11: qual é qual sai da RSSSF, `fontes._mohammedan`); a Wikipédia nas fichas dos anos 60 e na 1ª fase de 1997/98. O mando: o da lista da RSSSF; onde a matriz da Wikipédia tem os dois jogos do par, o mando sai dela. Classificação: a tabela final da RSSSF (ou da Wikipédia), com o campeão em cima; nas temporadas em fases, cada clube com a linha da última fase em que jogou, na ordem da posição da RSSSF; em 1964 a 1966, a tabela calculada dos jogos. Pontos por vitória tirados da tabela: 2 até 1983 e de 1987 a 1994, 3 de 1984 a 1986 e de 1995 em diante; de 2000 a 2002 o empate era decidido nos pênaltis (3, 2 e 1 pontos; o ponto a mais da vitória nos pênaltis fica em `ajuste_pontos`). Artilheiro: a soma dos gols com autor quando todos os jogos estão e ao menos 95% dos gols têm autor (2008/09 e 2009/10, iguais aos da lista da Wikipédia; as grafias do mesmo jogador juntadas em `explicacoes.GRAFIA_AUTOR`).
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado; vitória sem o placar ("bt", o W.O. que a tabela conta sem gols) com o vencedor e sem placar; jogo abandonado e repetido: fica o repetido; jogos do clube que desistiu e saiu da tabela (1962, 1963) ficam de fora; a derrota dada aos dois (2001) fica sem placar. Jogos: a RSSSF; o ogol confere e completa o 2º turno de 2010/11 (conferido com o transfermarkt) (o ogol junta os dois Mohammedan num clube só de 2008/09 a 2010/11: qual é qual sai da RSSSF, `fontes._mohammedan`); a Wikipédia nas fichas dos anos 60 e na 1ª fase de 1997/98. O mando: o da lista da RSSSF; onde a matriz da Wikipédia tem os dois jogos do par, o mando sai dela. Classificação: a tabela final da RSSSF (ou da Wikipédia), com o campeão em cima; nas temporadas em fases, cada clube com a linha da última fase em que jogou, na ordem da posição da RSSSF; em 1964 a 1966, a tabela calculada dos jogos. Pontos por vitória tirados da tabela: 2 até 1983 e de 1987 a 1994, 3 de 1984 a 1986 e de 1995 em diante; de 2000 a 2002 o empate era decidido nos pênaltis (3, 2 e 1 pontos; o ponto a mais da vitória nos pênaltis fica em `ajuste_pontos`). Artilheiro: a soma dos gols com autor quando todos os jogos estão e ao menos 95% dos gols têm autor (2008/09 e 2009/10, iguais aos da lista da Wikipédia; as grafias do mesmo jogador juntadas em `explicacoes.GRAFIA_AUTOR`). Rebaixado: o marcado na tabela, conferido contra a temporada seguinte e corrigido por prova (`explicacoes.REBAIXAMENTO`: 1999 Fakirerpool e Mirpur Chalantika, pela nota da RSSSF depois da repescagem; 2016 Feni e Uttar Baridhara, rebaixados pela BFF).
 
 ## 3. Conferência
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 23.
+- **Edições em que todas as tabelas fecham com os jogos:** 25.
 - **Edições com alguma tabela divergente** (2; motivo no relatório, na edição): 1997/98, 1999.
-- **Edições sem tabela para conferir** (46): 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988/89, 1989/90, 1991/92, 1993, 1994, 1995, 1996, 2001, 2012.
+- **Edições sem tabela para conferir** (44): 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988/89, 1989/90, 1991/92, 1993, 1994, 1995, 1996.
 - **Edições com menos jogos que o esperado:** 1969 (121 de 124), 1991/92 (1 de 190), 1997/98 (105 de 110), 1999 (74 de 72), 2005 (91 de 90).
 
 ## 4. Cobertura de cada campo, por década
@@ -48,8 +48,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 9 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 1 | 100% | 0% | 0% | 0% | 0% | 0% | 100% | 0.0 |
 | 1990s | 7 | 180 | 34% | 0% | 41% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 8 | 700 | 99% | 0% | 99% | 0% | 0% | 0% | 37% | 0.0 |
-| 2010s | 8 | 869 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 8 | 778 | 99% | 0% | 97% | 0% | 0% | 0% | 33% | 0.0 |
+| 2010s | 8 | 979 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 7 | 704 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
@@ -123,15 +123,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1993 a 1996: pontos corridos, 10 clubes (sem jogos: só a tabela final)
 - 1997/98: primeira fase em turno e returno (10 clubes), segunda fase em dois grupos (título e rebaixamento) com os pontos da primeira
 - 1999: primeira fase em turno único (10 clubes), segunda fase em dois grupos (título e rebaixamento) com os pontos da primeira
-- 2000: primeira fase em turno único (10 clubes), segunda fase em dois grupos (título e rebaixamento) com os pontos da primeira, e fase final nas duas pontas, de novo com os pontos acumulados
-- 2001: primeira fase em turno único (10 clubes), segunda fase em dois grupos (título e rebaixamento) com os pontos da primeira, e fase final nas duas pontas, de novo com os pontos acumulados (sem jogos: só as tabelas)
+- 2000 a 2001: primeira fase em turno único (10 clubes), segunda fase em dois grupos (título e rebaixamento) com os pontos da primeira, e fase final nas duas pontas, de novo com os pontos acumulados
 - 2002: primeira fase em turno único (10 clubes), segunda fase em dois grupos (título e rebaixamento) com os pontos da primeira
 - 2003/04: pontos corridos, 10 clubes
 - 2005: pontos corridos, 10 clubes, com desempate do título
 - 2007 a 2008/09: pontos corridos, 11 clubes
 - 2009/10: pontos corridos, 13 clubes
 - 2010/11: pontos corridos, 12 clubes
-- 2012: pontos corridos, 11 clubes (sem jogos: só a tabela final)
+- 2012: pontos corridos, 11 clubes
 - 2012/13: pontos corridos, 9 clubes
 - 2013/14: pontos corridos, 10 clubes
 - 2015: pontos corridos, 11 clubes
@@ -155,8 +154,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 36 edições
-- Wikipédia: 4 edições
+- RSSSF: 37 edições
+- Wikipédia: 3 edições
 - jogos: 3 edições
 
 **Observações das edições:**
@@ -183,15 +182,15 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1997/98: a tabela da 1ª fase da RSSSF não fecha em si (61 vitórias e 60 derrotas): o Abahani tem 11-6-1, com a vitória do jogo repetido contra o Agrani Bank (13/12/1997), e o Agrani 2-8-8, com o empate do jogo abandonado (10/12/1997); os jogos ficam com o repetido. Brothers Union, Rahmatganj e Fakirerpool têm 1 ou 2 gols de diferença entre a matriz da Wikipédia e a tabela. Na 2ª fase, a RSSSF avisa que os gols do Brothers Union e do Farashganj não batem com a 1ª fase ("[17-24]", "[18-33]"), e o grupo do rebaixamento só tem 5 dos 10 jogos ("Rahmatganj - Victoria" e "Fakirerpool draw Agrani Bank" sem placar); a RSSSF dá 36 pontos ao Abahani na 1ª fase com 11 vitórias e 6 empates (seriam 39) e 42 na tabela final (seriam 45); a Wikipédia também; sem explicação (talvez uma punição); a primeira fase pela matriz de resultados da Wikipédia (a RSSSF só tem parte dos jogos, os "Known results", que dão as datas); as fases finais pela RSSSF; Abahani de Dhaka: -3 ponto(s) na tabela (RSSSF; punição, bônus ou erro da fonte)
 - 1999: o grupo do rebaixamento: a RSSSF tem a tabela depois da 12ª rodada e mais dois jogos de 18/09/1999 (Rahmatganj 3-1 Fakirerpool e Mirpur Chalantika 3-2 Fakirerpool, os dois no mesmo dia), com os pontos finais de só três clubes ("Rahmatganj MFS 17 23", "Fakirerpool SC 17 14", "Mirpur Chalantika SC 17 4"); a classificação do 5º ao 10º é a da tabela da 12ª rodada; correção na página da RSSSF: grupo do rebaixamento, 12ª rodada: o jogo repetido do Badda Jagarani com o Rahmatganj (o primeiro foi abandonado com 1-1 pela chuva) está numa linha só com "Replay 2-2", sem os clubes
 - 2000: a RSSSF põe dois jogos do Rahmatganj em 06/09/2000 (a 2ª rodada contra o Abahani e a 3ª contra o Mohammedan; a 3ª rodada vai de 6 a 11/09) e dois do Brothers Union em 24/11/2000 ("[Nov 24]" e "[Nov 24?]" na fase final do rebaixamento); as datas ficam como estão. O jogo da 12ª rodada Farashganj x Arambagh ("drw", "Farashganj on pen") entra sem placar: a tabela conta o empate sem os gols ("[*12] w/o goals rd 12"); empate decidido nos pênaltis: 3 pontos pela vitória, 2 pela vitória nos pênaltis e 1 pela derrota nos pênaltis ("empates" na tabela = as vitórias e as derrotas nos pênaltis)
-- 2001: não há página da RSSSF da liga de Dhaka de 2001 (a "bang01" é o Campeonato Nacional): a tabela é a da Wikipédia; empate decidido nos pênaltis: 3 pontos pela vitória, 2 pela vitória nos pênaltis e 1 pela derrota nos pênaltis ("empates" na tabela = as vitórias e as derrotas nos pênaltis)
+- 2001: a liga de Dhaka de 2001 está no fim da página "Bangladesh 2001/02" da RSSSF (bang01), depois do Campeonato Nacional de 2001/02: os jogos e as tabelas são os dela (as tabelas são as mesmas do artigo da Wikipédia, que era a fonte até a pendência de 30/12/2026); empate decidido nos pênaltis: 3 pontos pela vitória, 2 pela vitória nos pênaltis e 1 pela derrota nos pênaltis ("empates" na tabela = as vitórias e as derrotas nos pênaltis); correção na página da RSSSF: o cabeçalho da data do Abahani 1-0 Mohammedan do grupo do título está sem o colchete de abrir ("Sep 3]"): sem a correção, o jogo herdava a data de cima (31/08, a do jogo repetido); correção na página da RSSSF: o último jogo da repescagem, Farashganj 1-1 Agrani Bank, tem só o mês ("[Sep ?]"): fica sem a data (em setembro, depois de 10/09), em vez de herdar a do jogo de cima
 - 2002: empate decidido nos pênaltis: 3 pontos pela vitória, 2 pela vitória nos pênaltis e 1 pela derrota nos pênaltis ("empates" na tabela = as vitórias e as derrotas nos pênaltis)
 - 2003/04: a vitória do Arambagh sobre o Dhaka Wanderers na 8ª rodada é um W.O. sem gols ("bt", "[*] w/o goals rd 8"): a tabela da RSSSF não conta gols e a da Wikipédia conta 1-0; o Mohammedan perdeu 1 ponto além do jogo dado ao Muktijoddha, por abandonar o campo na 8ª rodada (RSSSF: "with an additional 1-point deduction for Mohammedan"); 5 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando); Mohammedan de Dhaka: -1 ponto(s) na tabela (RSSSF; punição ou bônus); correção na página da RSSSF: 8ª rodada: o placar dado ("awarded 0-2") está na 2ª linha da nota do jogo abandonado; juntadas numa linha só para o leitor achar o placar dado
 - 2005: 21 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando); correção na página da RSSSF: a data da 18ª rodada está como "[Sep m6]"
 - 2007: correção na página da RSSSF: a posição do Abahani de Chittagong está como "11." (é o 10º; o Rahmatganj é o 11º)
 - 2008/09: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2009/10: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
-- 2010/11: a RSSSF só tem os jogos do 1º turno (11 rodadas, 66 dos 132 jogos)
-- 2012: a RSSSF e a Wikipédia só têm a tabela final
+- 2010/11: a RSSSF só tem os jogos do 1º turno (11 rodadas, 66 dos 132 jogos); o 2º turno vem do ogol, conferido com o calendário do transfermarkt (os 132 jogos com o mesmo placar e a mesma data)
+- 2012: a RSSSF e a Wikipédia só têm a tabela final; os jogos são os do transfermarkt; jogos do calendário do transfermarkt (os 110 fecham a tabela final da RSSSF em todas as linhas), com a data e a rodada, sem a hora e sem os autores
 - 2012/13: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2013/14: três turnos (27 rodadas, cada par se enfrenta três vezes): o mesmo mando aparece duas vezes em cada par; os 4 placares do ogol diferentes da RSSSF são de pares que se enfrentam três vezes, com os placares trocados entre os jogos; a RSSSF fecha a tabela final; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2015: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
@@ -300,7 +299,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Mohammedan de Dhaka | Abahani de Dhaka |
 | 2025/26 | Bashundhara Kings | Abahani de Dhaka |
 
-**Rebaixados marcados na classificação:** 50 em 28 edições (só onde a tabela publicada marca a queda); quem mais caiu: Rahmatganj MFS (4), Victoria SC (4), Farashganj SC (4), East End Club (2), Wari Club (2).
+**Rebaixados marcados na classificação:** 54 em 30 edições (só onde a tabela publicada marca a queda); quem mais caiu: Rahmatganj MFS (4), Victoria SC (4), Farashganj SC (4), Fakirerpool YMC (3), Uttar Baridhara (3).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -346,8 +345,14 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/ban-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 10)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 12)
 
+- **2001 · 1:** «Sep 3]
+Abahani         1-0     Mohammedan» → «[Sep 3]
+Abahani         1-0     Mohammedan»: o cabeçalho da data do Abahani 1-0 Mohammedan do grupo do título está sem o colchete de abrir ("Sep 3]"): sem a correção, o jogo herdava a data de cima (31/08, a do jogo repetido)
+- **2001 · 2:** «[Sep ?]
+Farashganj      1-1     Agrani Bank» → «[?]
+Farashganj      1-1     Agrani Bank»: o último jogo da repescagem, Farashganj 1-1 Agrani Bank, tem só o mês ("[Sep ?]"): fica sem a data (em setembro, depois de 10/09), em vez de herdar a do jogo de cima
 - **1987 · 1:** «{Samrat Hossain Emily 19, Emeka Ezeugo 55]» → «[Samrat Hossain Emily 19, Emeka Ezeugo 55]»: o colchete dos autores do jogo extra do título abre com "{"
 - **1986 · 1:** «19.Dhanmondi Club» → «10.Dhanmondi Club»: a posição do Dhanmondi Club na tabela está como "19." (é a 10ª: a "Single Round League" vai do 9º ao 12º)
 - **1986 · 2:** «10.East End Club» → «16.East End Club»: a posição do East End Club na tabela está como "10." (é a 16ª, a última da "Relegation League", do 13º ao 16º)
@@ -419,8 +424,8 @@ campeões da RSSSF (bangchamp.html), conferida casando a tabela da RSSSF com os 
   - Bangladesh Railway = East Bengal Railway = Pakistan Eastern Railway (P.E. Railway; o artigo "Bangladesh Railway
     S.A."); Border Guard Bangladesh = East Pakistan Rifles (EP Rifles; o artigo "Border Guard Bangladesh S.A.");
   - Adamjee SSC = Adamjee Jute Mills = Adamjee SCC; Fakirerpool YMC = Fakirerpool SC (a RSSSF: "Fakirerpool aka Young
-    Men's Fakirerpool"); Mirpur Chalantika = Chalantika KC; BRTC SC = Road Transport Corporation; Bangladesh WAPDA =
-    EPWAPDA; Muktijoddha Sangsad KC = Muktijoddha SKC; Azampur FC Uttara = AFC Uttara;
+    Men's Fakirerpool"; "YC Fakirerpool" em 2001); Mirpur Chalantika = Chalantika KC; BRTC SC = Road Transport
+    Corporation; Bangladesh WAPDA = EPWAPDA; Muktijoddha Sangsad KC = Muktijoddha SKC; Azampur FC Uttara = AFC Uttara;
 - 1948 (a lista dos participantes da RSSSF): o East Bengal Railway é o Bangladesh Railway; o Mahuttuli Club, o New
   East Bengal, o Tikatuli SC e o Dhaka Electric Supply só aparecem ali (clubes à parte, sem artigo);
 - separados: os três Abahani e os dois Mohammedan (clubes de cidades diferentes, cada um com o seu artigo: o Abahani de
@@ -430,8 +435,8 @@ campeões da RSSSF (bangchamp.html), conferida casando a tabela da RSSSF com os 
 ## 8. O que não deu para coletar
 
 - **Fora do pacote:** o Campeonato Nacional (2000 a 2005/06, uma copa em paralelo, que a federação não contava como 1º nível), a Federation Cup, a Independence Cup, a Super Cup, a Sher-e-Bangla Cup, as divisões de baixo de Dhaka, a Championship League (2ª divisão nacional), as ligas de Chittagong e das outras cidades, os campeonatos de Dhaka antes de 1948 (não reconhecidos) e a 2026/27 (em andamento).
-- **Edições sem jogos:** 40 (1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1967, 1968, 1970, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988/89, 1989/90, 1993, 1994, 1995, 1996, 2001, 2012).
-- **Edições sem jogos** (40): 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1967, 1968, 1970, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988/89, 1989/90, 1993, 1994, 1995, 1996, 2001, 2012.
+- **Edições sem jogos:** 38 (1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1967, 1968, 1970, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988/89, 1989/90, 1993, 1994, 1995, 1996).
+- **Edições sem jogos** (38): 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1967, 1968, 1970, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988/89, 1989/90, 1993, 1994, 1995, 1996.
 - **Décadas com menos da metade dos gols com autor:** 1990s, 2000s, 2010s, 2020s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1960s, 1980s, 1990s, 2000s, 2010s, 2020s.
 - Estatísticas de jogo (chutes, faltas, escanteios): não coletadas.
@@ -440,9 +445,6 @@ campeões da RSSSF (bangchamp.html), conferida casando a tabela da RSSSF com os 
 
 - Só o campeão em 29 edições da liga de Dhaka (1949 a 1961, 1967, 1968, 1970 e 1973 a 1983) e só a tabela de 1984 a 1996, sem jogos: o arquivo do Pakistan Observer e do Bangladesh Observer no gpa.eastview.com, que a Wikipédia já usa para as fichas de 1962 a 1969, resolveria.
 - 1969 tem 121 fichas para 124 jogos da tabela da Wikipédia e não fecha em 11 clubes; 1964 a 1966 não têm tabela publicada (a classificação é a calculada dos jogos); faltam fichas de 1967, 1968 e 1970 (o mesmo arquivo de jornais).
-- 1997/98: a tabela da 1ª fase da RSSSF não fecha em si (61 vitórias, 60 derrotas) e o grupo do rebaixamento tem 5 dos 10 jogos; 1999: o grupo do rebaixamento só até a 12ª rodada; 2001: só as tabelas da Wikipédia, sem jogos (não há página da RSSSF); 2012: só a tabela (o ogol e a Wikipédia não têm os jogos). A Daily Star e o arquivo da BFF resolveriam.
-- 2010/11: o 2º turno só pelo ogol, sem segunda fonte; autores só de 1962 a 1969 (Wikipédia) e em 2008/09 e 2009/10 (RSSSF); sem cartões; o mando de quase todos os jogos é o da ordem da lista da RSSSF (jogos em campo neutro em Dhaka).
-- Pontos sem explicação na RSSSF: Muktijoddha +1 em 1996 e Abahani -3 em 1997/98.
 
 ## 10. Arquivos e comandos
 
@@ -452,6 +454,7 @@ Código em `coleta/ban-1/`:
 |---|---|
 | `baixar_ogol.py` | Baixa a liga de Bangladesh do ogol ("liga-bangladexe"; as edições com o nome "liga-bangladexe-AAAA-AAAA") para |
 | `baixar_rsssf.py` | Baixa as páginas da RSSSF da liga de Bangladesh para data/coleta/ban-1/rsssf/: a lista de campeões (bangchamp.html) |
+| `baixar_transfermarkt.py` | Baixa do transfermarkt o calendário com os placares ("gesamtspielplan", competição BGD1) das temporadas em que a |
 | `baixar_wikipedia.py` | Baixa da Wikipédia em inglês, para data/coleta/ban-1/wikipedia/: |
 | `campeoes.py` | Campeão e vice de cada temporada da liga de Bangladesh pela lista da RSSSF (data/coleta/ban-1/rsssf/bangchamp.html, de |
 | `clubes_ban.py` | Identidade dos clubes da liga de Bangladesh: cada grafia de cada fonte (RSSSF, ogol, Wikipédia, lista de campeões) |
@@ -470,6 +473,7 @@ Código em `coleta/ban-1/`:
 ```
 python coleta/ban-1/baixar_ogol.py
 python coleta/ban-1/baixar_rsssf.py
+python coleta/ban-1/baixar_transfermarkt.py
 python coleta/ban-1/baixar_wikipedia.py
 python coleta/ban-1/importar.py
 python coleta/ban-1/conferir.py [-v temporada]   # divergências

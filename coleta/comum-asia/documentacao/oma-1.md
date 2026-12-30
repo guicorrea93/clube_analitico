@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 51, de 1975/76 a 2025/26; 20 sem jogos.
 - **Jogos:** 4087 (4087 com placar); **gols:** 10124; **gols com autor:** 680 (7%); **cartões:** 0.
-- **Clubes:** 40; **artilheiros:** 1 edições com artilheiro (3 linhas, com empates).
+- **Clubes:** 40; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 36 edições; **tabelas publicadas guardadas para conferência:** 435 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 23723038.
+- **No banco:** ainda não; **último commit do pacote:** 43947e98.
 - **Observação da competição:** liga nacional desde 1975/76 pela lista de campeões da RSSSF (Omani League; Oman Mobile League, Oman Elite League e, desde 2013/14, Oman Professional League); de 1975/76 a 1993/94 quase só os campeões
 
 ## 2. Edições, fontes e regras
@@ -246,7 +246,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Al-Seeb | Al-Nahda de Buraimi |
 | 2025/26 | Al-Seeb | Al-Shabab de Barka |
 
-**Rebaixados marcados na classificação:** 65 em 27 edições (só onde a tabela publicada marca a queda); quem mais caiu: Ahli Sidab (4), Al-Khaburah (4), Oman Club (4), Al-Ittihad de Salalah (4), Al-Suwaiq (3).
+**Rebaixados marcados na classificação:** 71 em 28 edições (só onde a tabela publicada marca a queda); quem mais caiu: Al-Khaburah (5), Ahli Sidab (4), Muscat (4), Oman Club (4), Al-Ittihad de Salalah (4).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 

@@ -2974,3 +2974,206 @@ Parte 2 do recado da revisão de 30/12: o bloco de regras comuns nas 47 ligas, D
 **Ao agente 1:** recarregar, depois da reconferência e pelos commits acima, as que estão no banco (`tha-1`, `mas-1`, `aus-1`, `uzb-1`, `irn-1`, `ksa-1`, `uae-1`, `qat-1`); as outras só depois da 1ª revisão.
 
 **Prontas para a 1ª revisão:** ainda nenhuma das 26 dos lotes 4 a 7 (todas têm pendências de fonte: 123 itens; parte 3).
+
+## 2º parecer de 30/12 (lote 1) e pendências de fonte dos lotes 4 a 7 (parte 3) — 30/12/2026
+
+Dois blocos: os 92 achados da 1ª revisão do lote 1 (`irq jor vie sgp idn cam oma kuw bhr tkm`) com as decisões D-285 a D-290, e a parte 3 do recado de 30/12 (as pendências de fonte das 26 ligas dos lotes 4 a 7, com a conferência do rebaixamento e os defeitos que se repetem). Push pelo hash, um commit por liga. (O `01f336ca` é uma cópia vazia do commit da tkm-1, sem arquivo: um envio a mais do meu script, sem efeito.)
+
+**Commits.** Lote 1: idn `c1ee7ee7`, sgp `eb0ca76e`, oma `43947e98`, kuw `98d61c84`, irq `8f7115ac`, tkm `4019502a`, jor `36334c85`, bhr `0faf1f25`, vie `e705f364`, cam `d0c890a4`. Parte 3: hkg `bcec07cb`, lib `90bd6377`, ind `c542cfbd`, kgz `8418f966`, tjk `c044c2dc`, ban `b8c666a8`, phi `2a055650`, tpe `b62d87ac`, syr `178c5f25`, mya `c7316093`, mng `e67674a0`, bhu `bbc09381`, prk `33bc7e5a`, mdv `114110dc`, ple `82833e40`, bru `a175f61b`, lao `f33b456d`, mac `57000bc0`, afg `a93e93f2`, nep `66b2d781`, tls `ada501ca`, sri `abf832e9`, yem `30aa9a8a`, pak `b26ceb0e`, gum `b2778463`, nmi `0b347abd`.
+
+**Campeão:** nenhum mudou. **Vice:** só os das decisões: D-285 `tkm-1` 1997/98 Nisa -> Dagdan (Nisa 3º); D-286 `sgp-1` 1987 Tampines Rovers, 1988 Balestier Khalsa, 1990 Jurong FC (antes sem vice); `kuw-1` 2017/18 Al-Salmiya -> Al-Qadsia (KUW1-002, alto: a FIFA tirou 3 pontos do Al-Salmiya em 23/06/2018; kora.com e Wikipédia ar); D-289 `kuw-1` 1992/93 fica Al-Salmiya. **Clube:** D-288 `jor-1` Shabab Al-Ordon = Al-Qadisiya (já era um só no pacote; 2 títulos e 1 vice). **3º:** só `tkm-1` 1997/98 (Dagdan -> Nisa), `kuw-1` 2017/18 (Al-Qadsia -> Al-Salmiya), `sgp-1` 1987 (Lion City Sailors) e 1988 (Jurong FC) pelas decisões, e `nmi-1` 2021 Fall (Paire: a edição ganhou os jogos da fase regular, D-02). **Partida_id:** nenhum jogo que já existia mudou de id; jogos novos no fim da temporada: `idn-1` 2002-0279; `irq-1` 199495-0552 e 202526-0372 a 0380; `lib-1` 202526-0117 a 0120; `pak-1` 2005-0132 e 2011-0001 a 0240; `ban-1` os 78 de 2001 e os 110 de 2012; `nmi-1` 2021-fall-0006 a 0020; `prk-1` 2014-0001 e 0002. (`cam-1`: 7 jogos de 2005-2006 mudam só o nome do clube, "Royal Navy (Camboja)".)
+
+### Lote 1 (1ª revisão de 30/12)
+
+- **`idn-1`:** IDN1-001 a 006 (altos) rebaixados de 1995/96, 1998/99, 2003, 2005, 2008/09 e 2010/11 (`explicacoes.REBAIXADOS`; o parte2.py tinha `REBAIXADOS = {}`); D-290 (2007 os 18 fora da ISL nova; 2004 sem a marca, nota da anulação pela PSSI); IDN1-007 (semifinal de 1999/00 0-0, 3-4 nos pênaltis), 008 (4 placares de 1999/00 pelo Arsip), 009 (2 datas), 010 (2002 Bontang 3-1 Persebaya awd; as tabelas de 2002 fecham), 015 (1 data; 4 não-é-erro), 016 (Cristian Gonzales e Boaz Solossa, 137 gols), 017 (8 artilheiros com transfermarkt + Wikipédia), 018, 019; 011 conferido (bloco); 014 sem prova.
+- **`kuw-1`:** KUW1-001 (14 rebaixados: 1984/85, 1999/00, 2009/10), 002 (vice 2017/18), D-289, 003 (2020/21), 004 (2019/20 em 03/09/2020), 006 (52 de 57 grafias), 009 a 014; 005 conferido (bloco); 007 sem prova.
+- **`irq-1`:** IRQ1-001 ("eventually no teams were relegated": 8 clubes sem a marca em 2006/07 e 2008/09), 002 (perdedores da repescagem; mais 1985/86 e 1991/92 pela página), 003 (awd só no jogo do par com a data mais perto; 3 placares de campo voltam em 2024/25 e 1992/93), 004 (os 9 "DA" do ogol de 2025/26), 005, 006 (célula "11-0" e o jogo que faltava em 1994/95), 007 (janela do ano em 2012/13 e 2016/17), 008 (mandos pela matriz), 009, 010, 011 (24 artilheiros com 2 fontes; a regra dos 95% sozinha saiu); 012 conferido.
+- **`vie-1`:** VIE1-004 (7 rebaixados), D-287 (1997 pela tabela impressa da VFF, Hải Quan 31 pela conta 9-4-9; grupo B de 1987), 002, 005 (desempate pelo confronto direto em 1999/00, 2007, 2008, 2023/24; o bloco já tinha as fases), 006, 007, 010. **Grupos A e C de 1987:** as tabelas impressas não fecham (no A o Quân Đội tem 11 jogos e há 40 vitórias para 45 derrotas; no C 166 gols pró e 168 contra): ficam os da Wikipédia; aplicar a D-287 neles pede decisão.
+- **`cam-1`:** CAM1-001, 002, 003 (notas D-269), 004, 005 (6 artilheiros com 2 fontes; 2020, 2022 e 2023/24 sem, as fontes divergem).
+- **`sgp-1`:** D-286, SGP1-001 (1991 Jurong), 002 (1999 Hougang sem a marca), 003 (1976, 1979, 1985 com 2 fontes; 1992 e 1994 sem prova), 006 (5 datas e o "[May 19}" de 2005), 007, 008.
+- **`oma-1`:** OMA1-001 (rebaixados de 2000/01 e os perdedores da repescagem de 2007/08, 2010/11, 2012/13, 2015/16, 2016/17), 002 (2011/12 Al-Musannah sem a marca), 003 (artilheiro só com a liga completa), 004 (17 grafias).
+- **`jor-1`:** D-288, JOR1-001 (leitor da Relegation Playoff e mais 3), 002 e 006 (artilheiros pela D-75: 9 -> 15; **2004/05 Ala'a Ibrahim 14** entrou juntando "Ala'a" e "Alaa", que só diferem no apóstrofo, e bate com a Wikipédia: a revisão confere), 003, 004, 005, 009. **JOR1-007 não estava no bloco** (o 5f36ee79 não mudou 2003/04): feito agora (Kfarsoum 7º, Al-Ahli 8º, os rebaixados 9º e 10º).
+- **`bhr-1`:** BHR1-001 (readmitidos sem a marca), 002 (5 rebaixados), 003, 004 (5 mandos pelo Soccerway); 005 sem prova.
+- **`tkm-1`:** D-285, TKM1-001 (2002 Ahal sem a marca), 002 (5 rebaixados; Hazyna 2015 dissolvido, nota), 003, 005 (2 placares de 2015), 006 (2022-0100 de volta em 09/12 com o ogol e o Soccerway na nota), 007, 008.
+
+### Parte 3 (lotes 4 a 7)
+
+`documentar.PENDENCIAS` de 199 para 95 itens: 97 fechados por falta de prova (D-266, seção abaixo), 7 feitos; ficam os que pedem coleta jogo a jogo (autores e cartões pelas súmulas, jornais) ou decisão (sri-1 2026, yem-1 2025/26, nep-1 2023). Em todas: o rebaixamento conferido edição a edição (só com prova; readmitidos sem a marca) e a D-75 nos artilheiros (a regra dos 95% sozinha saiu: o artilheiro só com 2 fontes que se conferem).
+- `hkg-1`: 10 rebaixados entram, 1990/91 Sing Tao sai.
+- `lib-1`: 2025/26 com 4 dos 5 jogos que faltavam; 4 rebaixados; 7 mandos não-é-erro.
+- `ind-1`: 6 rebaixados; ISL 2025/26 (data e mando); 2 datas de 2008/09 com o ano errado na RSSSF.
+- `kgz-1`: 2 rebaixados entram, 1 sai; 4 mandos de 2013 pelo ogol.
+- `tjk-1`: autores e cartões de 2020 a 2024 pelas súmulas do transfermarkt (1.226 gols); 2 rebaixados entram, 3 saem.
+- `ban-1`: 2001 (78 jogos, fim da página bang01) e 2012 (110 jogos, transfermarkt) entram; 4 rebaixados; 3 prorrogações erradas em jogos de pênaltis.
+- `phi-1`: autores e cartões de 2020 em diante (transfermarkt, 1.790 gols); placares conferidos.
+- `tpe-1`: autores e cartões de 2020 em diante (1.368 gols); 2023 mando conferido; 3 rebaixados.
+- `syr-1`: 2010/11 com data e rodada do Soccerway; 9 rebaixados entram, 3 saem; "[Feb 31-Mar 2]" de 1998/99 com a nota (o fim do intervalo escolhido como 28/02: pode ser "entre 20/02 e 02/03").
+- `mya-1`: 2 saem, 2 entram; o "*" da Wikipédia saiu do nome de 52 autores.
+- `mng-1`: nada muda no rebaixamento; artilheiro de 2003 com 2 fontes.
+- `bhu-1`: o Soccerway confere 2014, 2017-2019, 2021; 9 rebaixados.
+- `prk-1`: fonte nova, os boletins da KCNA (2010-2016): 2 jogos de 2014 entram; 2018/19 Kalmaegi rebaixado.
+- `mdv-1`: autores e cartões de 2012 e 2014 (Wikipédia); 10 rebaixados.
+- `ple-1`: 2008/09 do 11º ao 22º rebaixados; 22 datas de 2008/09 de volta em 2008.
+- `bru-1`: hora do ogol convertida de Brasília para o Brunei; 11 rebaixados.
+- `lao-1`: **2014-0090 em 18/05/2014** (o transfermarkt confirma o "[May 18?]" da página); hora convertida; 1 entra, 1 sai.
+- `mac-1`: 2 rebaixados saem ("spared relegation", "eventually were not relegated").
+- `afg-1`: 2024/25 Adalat rebaixado; hora das caixas da Wikipédia (AFT).
+- `nep-1`: hora convertida; a do complemento dos jogos D-259 de 2023 saiu.
+- `tls-1`: 14 rebaixados pelo "Relegated" da RSSSF (antes só na observação); 2026 Coração e Assalam com "a confirmar".
+- `sri-1`: 201112-0092 Navy 3-0 awd (Sunday Times); 13 rebaixados entram (as reformas de 2000/01 e 2018/19), 2003 Matara City sai (readmitido).
+- `yem-1`: 18 rebaixados (1990/91 os 16 da reforma, como a D-113; 2005; 2007); 33 grafias juntadas.
+- `pak-1`: 2011 com os 240 jogos do Soccerway; o 2º PTCL x WAPDA de 2005; 7 rebaixados.
+- `gum-1`: 9 rebaixados (2015/16 e os 7 de 2024 que foram para a Lagu Division).
+- `nmi-1`: 2021 Fall com os 15 jogos da fase regular (site da NMIFA).
+
+### Perguntas ao Guilherme (mudam campeão, vice ou clube; nada aplicado)
+1. `sri-1` 1997: a página nova da RSSSF (srilanka97) dá a final Saunders bt Renown: o Renown viraria vice (hoje vazio).
+2. `pak-1`: a Wikipédia ("Karachi Division football team") separa o Karachi de até 1960 do Karachi Division de 1961 em diante: mudaria o clube campeão de 1963, 1964/65, 1966, 1973, 1979 e 1980.
+3. `mdv-1` 2018: TC Sports x Club Eagles de 30/11: a RSSSF dá 3-4; a caixa da Wikipédia e o raajje.mv dão 4-4; com o 4-4 o Maziya passaria o Club Eagles no 2º lugar (vice). Ficou a RSSSF, com nota.
+4. `vie-1` 1987: aplicar a D-287 também nos grupos A e C, cujas tabelas impressas não fecham?
+5. Do bloco (parte 2): `sgp-1` 1996 (soma das séries ou só a última fase: Balestier Khalsa ou Tanjong Pagar em 3º); `uae-1` 2003/04 (a tabela do grupo do título da página dá o Shabab Al-Ahli 2º; a lista oficial, o Al-Shabab de Dubai); `chn-1` 1961 (só os 9 do grupo final).
+
+### Para a revisão olhar
+- `phi-1` 2024/25 Maharlika 0-1 Cebu: o ogol e o transfermarkt dão o mando ao Cebu; ficou a RSSSF (a regra de virar o mando pede ogol + Wikipédia).
+- `sri-1` 2003 Matara City: a página diz "Relegated", mas jogou 2004/05: a marca saiu (como os readmitidos da `bhr-1`); pela D-269 ficaria a marca com nota.
+- Rebaixamento por reforma da liga marcado (como a D-113 e a D-290): `yem-1` 1990/91 (16), `sri-1` 2000/01 (8) e 2018/19 (5), `gum-1` 2024 (7), `ple-1` 2008/09 (12), `bru-1` 2003 (10).
+- `chn-1` 1977 (parte 1): os 4 times de juventude marcados rebaixados.
+- `irn-1`: o prenome do Mešanovic (Anis na RSSSF, Enes na Wikipédia en).
+- `kuw-1` KUW1-011: o Faraj Laheeb de 2000/01 fica com uma fonte só (a revisão sugeriu manter); pela D-75 estrita, sai.
+- `bhr-1` BHR1-005: se a Wikipédia en e a ar valem como duas fontes, entram 4 artilheiros.
+- Grafias entre temporadas (o mesmo jogador com nome diferente em anos de fontes diferentes, ex. `tjk-1` Manuchehr Jalilov / Manuchekhr Dzhalilov; `ksa-1` 7 e `uae-1` 2 grupos): a regra junta só no mesmo clube e temporada.
+
+**Testes:** as 36 ligas foram refeitas e saíram iguais às dos agentes; teste de carga OK em todas; difpartidas: nenhum id antigo trocou de jogo.
+
+**Ao agente 1:** nenhuma destas está no banco; carregar só depois da 1ª revisão (lote 2) ou da reconferência (lote 1).
+
+**Prontas para a 1ª revisão (lote 2 da revisão, posições 22 a 47):** `hkg-1`, `lib-1`, `ind-1`, `kgz-1`, `tjk-1`, `ban-1`, `phi-1`, `tpe-1`, `syr-1`, `mya-1`, `mng-1`, `bhu-1`, `prk-1`, `mdv-1`, `ple-1`, `bru-1`, `lao-1`, `mac-1`, `afg-1`, `nep-1`, `tls-1`, `sri-1`, `yem-1`, `pak-1`, `gum-1`, `nmi-1` (as 26; o bloco de regras comuns e as pendências de fonte feitos; o que sobra na PENDENCIAS de cada uma é coleta jogo a jogo ou decisão, e está na ficha). **Prontas para a reconferência:** as 10 do lote 1.
+
+## Fechados por falta de prova (D-266), 30/12 — parte 3 e parecer do lote 1
+
+Itens da `documentar.PENDENCIAS` dos lotes 4 a 7 fechados por falta de prova depois da busca de 30/12 (o pacote fica; reabrem com fonte nova). Por liga: o item (resumido) e as fontes tentadas.
+
+- **`hkg-1`** (fontes tentadas: RSSSF, Wikipédia en, ogol, Soccerway (inacessível), SCMP e elevenstrokes (sem acesso daqui)):
+  - Os jogos de 1908/09 a 1994/95 não existem nas fontes acessíveis. Só há as tabelas, o campeão e os jogos de 1963/64. Os arquivos de jornal de Hong Kong (South China Morning Post, Hong Kong Sunday Herald) e o blog elevenstrokes,...
+  - Cinco tabelas não fecham com os jogos (1995/96, 1996/97, 1997/98, 1998/99 e 2010/11). O Tai Chung x South China de 2009/10 também está em aberto (1-1 ou 0-3). Os relatórios da HKFA ou os jornais da época resolveriam.
+  - As datas de três jogos da tabela de confrontos de 1996/97 estão erradas, e 2010/11 está sem datas. As súmulas da HKFA resolveriam.
+- **`lib-1`** (fontes tentadas: ogol (sem placar ou sem os anos), Wikipédia (sem matriz)):
+  - O mando de 68 pares de 1987/88 a 2021/22, em que a lista da RSSSF põe o mesmo clube na frente nos dois jogos: só uma matriz de resultados ou a escala da federação resolveria (Kooora).
+- **`ind-1`** (fontes tentadas: RSSSF, ogol, Wikipédia):
+  - NFL 1996/97: os 30 jogos da primeira fase estão sem data, porque a RSSSF dá só os dias da rodada e o ogol só tem a segunda fase. Resolveriam jornais da época (The Telegraph, Sportstar).
+  - Mando de 37 pares das NFL de 1996/97 a 2005/06: a RSSSF e o ogol põem o mesmo clube na frente nos dois jogos, e a Wikipédia não tem a matriz. Resolveriam o arquivo da AIFF (the-aiff.com) ou o Indian Football Network.
+- **`kgz-1`** (fontes tentadas: RSSSF, Wikipédia en e ru (só a tabela), ogol (não cobre), klisf.info (fora do ar)):
+  - 1999, 2000 e 2001 têm só parte dos jogos (92 de 132, 70 de 132 e 65 de 112). A RSSSF não tem o resto, o ogol não cobre esses anos e a Wikipédia só tem a tabela. A imprensa quirguiz da época (por exemplo, o arquivo do...
+  - 1996 e a Zona B de 1995: a tabela de confrontos da RSSSF não fecha com a tabela final (casas trocadas). Só outra fonte com os jogos, como o klisf.info ou a imprensa de 1995 e 1996, diria quais casas estão erradas.
+  - Mando incerto em uns 15 pares de ligas de 2 turnos (1997, 2002, 2003, 2008, 2013), em que a lista da RSSSF põe o mesmo clube em casa nos dois jogos. Não há outra fonte de mando para esses anos.
+- **`tjk-1`** (fontes tentadas: Sport-Express 1997, footballfacts, fft.tj e tfl.tj (sem arquivo antigo), transfermarkt (desde 2017; súmulas sem lances antes de 2020), Soccerway (só por JS), Web Archive (429), Wikipédia ru (sem matriz)):
+  - De 1992 a 1996 só a tabela final, e de 1997 a 2003 e em 2006 só parte dos jogos (a RSSSF tem os "Known results"); jornais da época (Varzish Sport) ou o arquivo da federação (fft.tj) completariam.
+  - 2011: os jogos são os do ogol, que não fecham a tabela da RSSSF em 3 clubes (Energetik, Khayr Vahdat, CSKA Pamir) e têm 3 datas erradas; uma segunda fonte com os jogos (fft.tj, transfermarkt) resolveria.
+  - Autores dos gols quase só em 2000, 2022, 2025 e 2026 (e em parte de 2004, 2005, 2007 e 2008); os boletins da federação (fft.tj) ou o transfermarkt teriam os outros anos; sem cartões em nenhuma fonte.
+- **`ban-1`** (fontes tentadas: transfermarkt (desde 2007/08; súmulas sem lances), Daily Star, Wikipédia, busca):
+  - 1997/98: a tabela da 1ª fase da RSSSF não fecha em si (61 vitórias, 60 derrotas) e o grupo do rebaixamento tem 5 dos 10 jogos; 1999: o grupo do rebaixamento só até a 12ª rodada; 2001: só as tabelas da Wikipédia, sem jogos (não...
+  - 2010/11: o 2º turno só pelo ogol, sem segunda fonte; autores só de 1962 a 1969 (Wikipédia) e em 2008/09 e 2009/10 (RSSSF); sem cartões; o mando de quase todos os jogos é o da ordem da lista da RSSSF (jogos em campo neutro em...
+  - Pontos sem explicação na RSSSF: Muktijoddha +1 em 1996 e Abahani -3 em 1997/98.
+- **`phi-1`** (fontes tentadas: transfermarkt (súmulas sem lances antes de 2020; o mesmo cadastro do PYNT e do ADT não prova a identidade), Wikipédia):
+  - Autores de gol só na final de 2017 (5 gols) e nenhum cartão: a RSSSF, o ogol e a Wikipédia não têm os outros; o site da PFL (pfl.org.ph) ou o Matchday.ph (citado pela Wikipédia) poderiam resolver.
+  - 2022/23: o mando dos dois jogos do returno Mendiola 1991 x Kaya-Iloilo diverge entre a RSSSF e a matriz da Wikipédia, e o ogol tem a edição vazia; o transfermarkt ou o site da PFL resolveriam.
+  - Confirmar se o Philippine Youth National Team (2024/25) continua o Azkals Development Team (2020, 2022/23): hoje ficam separados; um comunicado da PFF resolveria.
+- **`tpe-1`** (fontes tentadas: transfermarkt (desde 2017), CTFA (sem arquivo), o site de Michael Chen (não achado), ogol):
+  - Autores dos gols só de 2005 a 2007, das caixas de jogo da Wikipédia (143 de 319 gols; completos em 2007), muitos nomes em caracteres chineses sem romanização. Nenhuma página da RSSSF tem autores; resolveria o site da CTFA...
+  - De 1983 a 2004 não há jogos. 1984, 1998, 1999, 2001/02, 2002/03 e 2004 só têm o top-4; 1983, 1986 a 1993, 1995 e 1996 só têm o top-4 e a lista dos participantes, sem pontos. Resolveriam o site de Michael Chen (em chinês, fonte...
+  - O mando de 2005 a 2013 é a ordem da lista da RSSSF: os jogos eram em sede fixa por rodada, e em 2023 o ogol troca o mando de 24 jogos. Uma fonte de mando e estádio por jogo (os boletins da CTFA) resolveria.
+  - O ogol não tem 1983 a 2008, 2010 e 2015/16, e em 2013 dá o mesmo código ao Taichung City e aos Taipei City Dragons; em 2010 e 2015/16 só a RSSSF e a Wikipédia conferem.
+- **`syr-1`** (fontes tentadas: Wikipédia ar (sem artigo das temporadas antigas), kooora (arquivo desde 1994/95), goalzz (fora do ar), Soccerway (desde 2004/05), Web Archive (429)):
+  - Sem os jogos em 1967/68, 1969/70, 1975/76, 1984/85, 1988/89, 1990/91, 2011/12 e 2025/26, e com só 49 dos 182 jogos em 1996/97; em 1991/92 faltam os 11 jogos em casa do Al-Foutoua (a linha que falta na tabela de confrontos da...
+  - Datas: os jogos de 1966/67 a 1996/97 não têm data, e de 1997/98 a 2002/03 parte dos jogos só tem o intervalo dos dias da rodada; 2010/11 (pela matriz da Wikipédia) também sem data. O ogol não tem esses anos; o kooora teria.
+  - O mando da lista da RSSSF repete o mesmo clube nos dois jogos do par em 78 casos (1985/86 a 2003/04, 1995/96, 2013 e 2014); sem matriz de resultados nesses anos, não há como conferir.
+- **`mya-1`** (fontes tentadas: Wikipédia my e en (copiam a RSSSF), Soccerway (desde 2010), Myanmar Times e NLM (só pelo Web Archive, bloqueado)):
+  - Premier League de Rangum: 1995/96, 1996/97, 1997/98, 1998/99, 2000/01 e 2001/02 só com o campeão, e 2006/07 só com os participantes. Uma fonte birmanesa (New Light of Myanmar, Myanmar Times, arquivos da MFF) poderia dar as...
+  - Jogos parciais: 2002/03 (42 dos 91), 2003/04 (7 dos 120) e 2004/05 (41 dos 120; o Padamya Naga sem os números). 2008/09 tem só a tabela de março, os 5 primeiros e 2 jogos. 1999/00 e 2007/08 não têm jogos, e a tabela de 2007/08...
+  - Mando de 2009/10 (20 pares) e de 2010 (12 pares) com o mesmo clube na frente nos dois jogos, na RSSSF e no ogol. Em 2011, 1 par no ogol. O site da MNL (themnl.com, arquivado) ou o soccermyanmar.com resolveriam.
+  - Autores: só de 2013 em diante, pelas caixas da Wikipédia (2015 quase sem autores). 2009/10 a 2012 estão sem autores; a imprensa ou o arquivo do themnl.com dariam. 2016-08-13 Ayeyawady United 3-1 Zeyar Shwe Myay: a RSSSF dá...
+  - Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Myawady x Tatmadaw (e Ministry of Defence); Banner x Myanmar Railways (MRT); Royal FC (Mianmar) (1999/00) x Royal...
+- **`mng-1`** (fontes tentadas: Wikipédia mn e en, Soccerway (desde 2011), mujweb (só pelo Web Archive, bloqueado)):
+  - Os anos de 1955 a 1995 têm só o campeão (e o pódio em 5 anos): a RSSSF não tem as tabelas e diz 'not known' para 1956-63, 1986 e 1991-93; os jornais mongóis da época (Novosti Mongolii, Unen) ou a MFF poderiam completar.
+  - De 1996 e de 1998 a 2002 só os três primeiros, e de 2004 e 2005 só o mata-mata; a fonte da RSSSF (mujweb.cz/maramara, de Hans Schöggl) ou o arquivo da MFF poderiam dar as tabelas.
+  - Sem data: 1997, 2003 e 2006 inteiros, as semifinais de 2005, a final de 1989 e um jogo de 2009 (data da RSSSF errada); o mando de 1997, 2003 e 2008 não é conhecido (a lista repete a ordem do 1º turno). A Wikipédia em mongol ou...
+  - 2008: a RSSSF dá -3 pontos ao Ulaanbaataryn Unaganuud e +3 ao Mazaalaynuud sem motivo (talvez o 3-1 da 12ª rodada dado ao Mazaalaynuud); sem cartões e com poucos autores de gol fora de 2003 em todas as temporadas.
+  - Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Darkhan; Zamchin; Udriin Od (Ordiin-Od, Odriin-Od); ITR Bank; ITI Bank-Bars.
+- **`bhu-1`** (fontes tentadas: Kuensel e BFF (só pelo Web Archive, bloqueado), Soccerway (desde 2012/13)):
+  - De 1996 a 2000, em 2002, 2004 e 2006 só há o campeão, e em 2003, 2005, 2007 e 2008 a tabela é sem os gols ou parcial, com 5 a 10 jogos. Resolveriam o arquivo do jornal Kuensel (kuenselonline.com) ou o arquivo da federação...
+  - Sem autores dos gols e sem cartões de 2009 a 2026: a RSSSF não os dá e o ogol só tem os placares. As fichas de jogo do ogol, do soccerway ou do Facebook da BFF/BPL resolveriam.
+  - 1986, 2009 e 2010: o mando não é conhecido (todos os jogos em Thimphu, e a lista da RSSSF põe o mesmo clube na frente nos dois jogos de 19 pares em 2009 e em 2010); 1986 também não tem as datas. A Kuensel da época resolveria.
+  - Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Samtse FC (2012/13) = Samtse FC (2024, 2025); Samtse FC (2001) à parte.
+- **`prk-1`** (fontes tentadas: KCNA e KCNA Watch, o blog Chollima Football Fans (até 2016), Wikipédia, national-football-teams):
+  - 2013: faltam 7 dos 45 jogos (3 sem resultado conhecido e 4 só com o vencedor provável); os boletins da KCNA e do Pyongyang Times de outubro de 2013 (arquivados no Naenara ou no KCNA Watch) resolveriam.
+  - 2014 e 2016 ficaram sem jogos: os 16 resultados soltos de 2014 misturam a liga com o Pochonbo Torch Prize, e de 2016 só há 2 jogos das quartas; as notas da KCNA e do Pyongyang Times desses anos diriam quais jogos são da liga.
+  - 26 edições só com o campeão e 12 só com o pódio (1985-1994, os anos 2000, 2010, 2015 a 2017 e de 2021/22 em diante); as tabelas poderiam vir do livro norte-coreano citado pela Wikipédia (현대조선축구가 걸어온 길, 2014) ou do KCNA Watch.
+  - 2017/18: o placar do Sobaeksu x Ryomyong da 8ª rodada (0-1 na RSSSF, 0-2 na matriz da Wikipédia) e as datas exatas (a RSSSF só dá os dois dias do fim de semana; 10 jogos vêm da matriz, sem data); os boletins da KCNA de...
+- **`mdv-1`** (fontes tentadas: RSSSF, Wikipédia ("results missing"), Soccerway (o arquivo antigo não existe mais), ogol (desde 2017)):
+  - 2000 tem só os 22 jogos conhecidos da RSSSF (um 23º sem placar), e o número de jogos da liga não é conhecido; um jornal da época (Haveeru) ou a FAM resolveriam.
+  - O ogol só tem jogos de 2017 em diante, e 2018 incompleto (34 de 73); de 2000 a 2016 não há uma segunda fonte para os placares, fora a tabela e a matriz da Wikipédia de 2007 em diante.
+  - Diferenças que ficaram com a RSSSF: o Victory de 2014 (8-2-9 na Wikipédia), 4 placares das caixas de 2018 e o Eagles x Maziya de 2023 (0-0 no ogol); um relatório de jogo resolveria.
+  - Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Thoddoo FC (2010) = Kalhaidhoo ZJ (2008, 2009); Mahibadhoo ZG (2004) = Mahibadhoo ZJ (2006).
+- **`ple-1`** (fontes tentadas: BetExplorer (bloqueado no Brasil), Soccerway (não mostra os jogos), [Kha 13] e al-Fajr (não achados), kooora):
+  - 2005/06 só tem as 7 primeiras rodadas e fica sem campeão ("not known, possibly abandoned"). O fim da temporada e o campeão que o ogol e a Wikipédia dão (Markaz Tulkarm) poderiam sair do kooora.com ou do arquivo da federação...
+  - 2010/11 e 2011/12 só têm a tabela final da RSSSF: nem o ogol nem a Wikipédia têm os jogos. As rodadas poderiam vir do kooora.com ou do goalzz. Em 2011/12 elas também decidiriam a divergência Jabal Al-Mukaber x Thaqafi Tulkarm...
+  - De 1976/77 a 1997 e em 2006/07 só há o campeão ou os primeiros colocados. As tabelas completas poderiam vir da fonte [Kha 13] da RSSSF (Issam Khalidi) ou da imprensa da época (al-Fajr). A Wikipédia dá números sem fonte para...
+  - Nenhuma fonte tem os autores dos gols nem os cartões; o kooora.com tem as súmulas das temporadas recentes. Em 2009/10 o Jabal Al-Mukaber x Hilal Al-Quds tem o mesmo mando nos dois turnos, sem outra fonte para decidir.
+  - Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Shabab Azzaririya (1981/82); Islami Bethlehem = 'Al-Islam' (2005/06).
+- **`bru-1`** (fontes tentadas: RSSSF, Wikipédia (as fontes que ela cita dão 403), ogol (desde 2014)):
+  - 1984 a 1993 têm só o campeão: não há vice, tabela nem jogos do playoff entre os campeões distritais. A fonte da RSSSF é [Grü 07]; um arquivo do Borneo Bulletin ou da Pelita Brunei resolveria. A final da President's Cup de 1984...
+  - Autores dos gols só em 2007/08 e 2009/10 (701 de 822 gols), da RSSSF. As outras temporadas não têm autores em nenhuma das fontes baixadas. Os relatórios de jogo da FABD (2023 em diante) ou o Borneo Bulletin poderiam completar.
+  - Mando desconhecido em 10 pares (2004, 2005/06, 2007/08, 2015 e 2018/19), em que a RSSSF põe o mesmo clube na frente nos dois jogos. Não há matriz de resultados na Wikipédia nesses anos.
+- **`lao-1`** (fontes tentadas: RSSSF, Wikipédia, ogol (desde 2013), transfermarkt (desde 2013), Web Archive (laofootball.blogspot.com, laoleague.com), busca):
+  - De 1990 a 2003 só há o campeão (às vezes o vice ou a final): nem a RSSSF, nem a Wikipédia, nem o ogol têm tabela ou jogos; jornais laosianos (Vientiane Times) ou a federação (LFF) resolveriam.
+  - 2002, 2003, 2005/06, 2006/07, 2008, 2010, 2011 e 2012 têm só parte dos jogos (de 3 a 18) e, de 2002 a 2008, nenhuma tabela final; os blogs citados pela RSSSF (Lao Football Fanclub, laofootball.blogspot.com, Kanlagna FC) e o...
+  - O mando de 37 pares de 2004, 2005, 2008, 2014 e 2015 não é conhecido (a RSSSF põe o mesmo clube na frente nos dois jogos; a matriz da Wikipédia de 2004 não fecha com a tabela do próprio artigo); uma súmula oficial ou o...
+  - Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Vientiane Municipality x Vientiane FC; Education Team (1995) x Education Ministry (2003).
+- **`mac-1`** (fontes tentadas: RSSSF, Wikipédia en e pt, busca em português, Soccerway (sem a tabela)):
+  - De 1984/85 a 1998/99 só há o campeão (a RSSSF não tem a página do ano): a imprensa de Macau (Jornal Tribuna de Macau, Ponto Final, Macao Daily) ou o arquivo da AFM resolveriam tabelas e vices.
+  - 2001/02, 2002/03 e 2003/04 têm só 34, 13 e 21 dos 56 jogos, muitos sem placar, e 2003/04 não tem a tabela final (vice pela Wikipédia em português, a confirmar); a mesma imprensa resolveria.
+  - Números da RSSSF a confirmar: 2006 (um gol a mais num dos dois jogos Polícia x sub-18), Polícia 2000/01 (20 pontos para 6-5-3) e Sporting de Macau 2024 (9 pontos para 3-3-11, os jogos dão 12); os relatórios de jogo da AFM...
+- **`afg-1`** (fontes tentadas: busca em inglês e persa, RSSSF, Web Archive do site da APL (429), Wikipédia):
+  - A liga de Cabul (1946 a 2011) tem só o campeão em 18 das 22 edições, de fonte secundária ([Grü 07]). Há o pódio de 1984, a tabela de 2007 e 3 jogos soltos de 2006 e 2010. Os anos 'not known' (1956 a 1982, 1985 a 1994, 1996,...
+  - A Champions League de 2021 só tem 5 placares (3 jogos sem placar), o campeão e o vice (este pela Wikipédia). Os relatórios da federação (aff.org.af) ou da Ariana News/Tolo News resolveriam a tabela e os jogos.
+  - Autores dos gols só em 2012 (2 jogos), 2014, 2015, 2018 (final), 2020 e 2024 (30 jogos), pelas caixas da Wikipédia e pela RSSSF. Faltam 2013, 2016 a 2019, 2022 e de 2024/25 em diante. O site da Afghan Premier League...
+  - O ogol não tem 2021 nem de 2024 em diante, e em 2016 e 2017 só tem o mata-mata. A ACL de 2026 não tem artigo na Wikipédia: a ACL de 2024/25 a 2026 fica só com a RSSSF (mais a Wikipédia em 2024/25 e 2025).
+  - Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Shiva (vice de 1984, "Shiwa") = Shiva Kabul FC (2007); Toofan Herat (= Sarrafan, 2024/25 a 2026) x Toofan Harirod...
+- **`nep-1`** (fontes tentadas: RSSSF, Wikipédia en, busca em nepali e em inglês):
+  - As 29 edições de 1954/55 a 1998 sem tabela (só o campeão) e as tabelas de 1981/82 (só o pódio) e 1985 (só os 4 primeiros): os arquivos da ANFA ou dos jornais nepaleses (The Rising Nepal, Gorkhapatra, Kathmandu Post) resolveriam.
+  - 1997: a tabela da RSSSF não fecha nos pontos do Three Star (24 com 8-3-0) e do Friends Club (15 com 7-1-3), e a causa não é conhecida. Os jogos de 1997 (ou outra fonte da tabela) resolveriam.
+  - Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "Police Force" (1955/56, 1956/57) = Nepal Police Club (Mahendra Police Club); Annapurna Club (títulos de 1977 e...
+- **`tls-1`** (fontes tentadas: ogol (sem eventos), bola.com, Tatoli, globalsportsarchive, Facebook da LFA (não abre), Wikipédia de, en e fr):
+  - Autores de gol só em 2021 (52 de 52). De 2016 a 2019 e em 2023, 2025 e 2026 nenhuma fonte acessível tem os autores. As páginas da LFTL no Facebook e as fichas do ogol de cada jogo poderiam resolver.
+  - Sem cartões em nenhuma temporada. Só as súmulas da FFTL/LFTL teriam.
+  - Mando sem prova em dois jogos. Em 2017, Carsae x Cacusan de 01/07: a Wikipédia dá o mando ao Cacusan, a RSSSF e o ogol ao Carsae. Em 2026, Emmanuel x Aitana de 27/06: o ogol dá ao Aitana. As postagens da LFTL ou o...
+- **`sri-1`** (fontes tentadas: RSSSF (páginas antigas dão 404), Daily News (403), Web Archive (429), Sunday Times):
+  - Anos antigos só com o campeão (1986, 1987, 1990, 1992 a 1995, 1997, 1999/00) e o vice de 1991: a RSSSF não tem as tabelas. Jornais cingaleses (Daily News, Sunday Observer, The Island) ou o AFC Media Guide poderiam dar tabelas...
+  - Jogos parciais e tabelas parciais em 1996, 1998/99, 2000/01, 2001/02, 2002 e 2003; 8 jogos de 2005/06 só com o vencedor ou o empate. O arquivo do Daily News e do Sunday Times do Sri Lanka resolveria.
+  - 2011/12: os jogos do ogol não fecham a tabela da RSSSF em 4 clubes (Navy, Don Bosco, Air Force, New Young's). Um placar de New Young's x Air Force e um de Navy x Don Bosco a confirmar na imprensa local.
+  - Autores de gol só em 140 gols (as finais e o mata-mata na RSSSF; 2021 pelas caixas da Wikipédia); faltam o York SC de 1996 (Kandy ou Colombo) e a cidade do Sunny Mount e do Serendib.
+  - Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): "York" de 1996 = York SC (Kandy); Sunny Mount SC (1985, 1988, 1989) e Serendib SC (1985): cidade; Navy, Don Bosco,...
+- **`yem-1`** (fontes tentadas: yemsport.com (não existe mais), Web Archive, kooora, futbol24, globalsportsarchive):
+  - Edições sem os jogos: só as tabelas nos grupos de 1990/91, de 1991/92 a 1997/98, em 2010/11, em 2011/12 e nas duas fases de grupos de 2019/20. Faltam ainda 43 jogos de 1998/99, 121 de 2000/01 e 15 de 2002, sem resultado na...
+  - Sem a data de cada jogo, só o intervalo dos dias da rodada: a maior parte de 1998/99, 1999/2000, 2002/03 e 2003/04. Há também 44 pares com o mesmo mandante nos dois jogos na lista da RSSSF (28 só em 2002/03), sem matriz de...
+  - 2002/03: o Al-Ahli de Hodeida x Al-Ahli de Sanaa da 15ª rodada vem 0-1, e a tabela da RSSSF só fecha com 1-0. Ficou a lista. Os autores dos gols de 2002/03 estão incompletos (103 de 314), e não há autores antes de 2002/03 nem...
+  - Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Al-Samoon (Al-Samoun de 1990/91 e 1991/92; Samoon de 2023/24).
+- **`pak-1`** (fontes tentadas: Wikipédia, RSSSF, Dawn (403), British Newspaper Archive (pago), ogol, Soccerway):
+  - De 1948 a 1991, 28 edições só com o campeão e o vice e 3 só com a final da lista (1975-1, 1982, 1995); os jornais da época (Dawn, The Pakistan Observer e o Civil & Military Gazette no British Newspaper Archive, as fontes dos...
+  - 1985, 1992/93, 1993/94 e 1994 só com as tabelas; 1981, 1991, 1997-1 e 1997-2 sem a fase de grupos; 1983 e 1984 com fichas sem placar ("N/A"): a RSSSF e a Wikipédia não têm mais.
+  - 2004: 51 jogos sem data (pela matriz de resultados da Wikipédia) e a tabela da RSSSF não fecha em 4 clubes (Navy 2-0 KPT ou 1-1; os gols de Naka x Mardan); 2005 sem o segundo PTCL x WAPDA; 2011 sem os jogos (a RSSSF só tem a...
+  - Autores de gols só até 2009 (RSSSF) e nas fichas da Wikipédia; de 2010 a 2021/22 nenhum (a RSSSF quase não dá e o ogol só tem o calendário de 2018/19 e 2021/22, sem os eventos baixados).
+  - Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Karachi Greens (1984) como Karachi B; Karachi Blues como Karachi; Segundos times "B" das seleções de 1997 a 2003...
+- **`gum-1`** (fontes tentadas: RSSSF, Wikipédia en, guamfa.com (403), Pacific Daily News (não aparece), Web Archive):
+  - De 1990 a 1997 só há o campeão, e de 1998 e 1999 o campeão e o vice, sem o placar da final geral: a RSSSF não tem as páginas; o arquivo do Pacific Daily News (o jornal de Guam) ou o site antigo da GFA (guamfa.com no Web...
+  - De 2000 a 2006 os dados são falhos: muitos jogos sem placar na RSSSF (bt, lt, drw, w/o; a fase regular da Spring de 2002 sem nenhum placar; a Spring de 2000 só com o campeão) e tabelas parciais ou presumidas; o Pacific Daily...
+  - Autores dos gols só nas finais de 2017/18 e de 2024; os PDFs de estatísticas da GFA (citados pela Wikipédia, no Web Archive) dariam os autores e os artilheiros, inclusive o de 2026, que nenhuma fonte tem.
+  - O ogol não tem jogos de 2015/16, 2016/17 e 2019/20 e tem só 28 dos 60 jogos de 2025: a conferência dessas edições ficou só com a Wikipédia (até 2019/20).
+  - Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Tigers FC (Guam): 2002 a 2006 x 2024; Anderson Bombers x Wild Bill's II; Carpet Masters x Tumon Taivon.
+- **`nmi-1`** (fontes tentadas: site da NMIFA, Saipan Tribune, Marianas Variety e Web Archive (recusaram o acesso)):
+  - Jogos incompletos em 2010 (36 de 56), 2011, 2013/14 (55 de 84), 2016 Fall, 2021 Fall, 2022 Spring (8 de 14), 2023 Spring, 2023 Fall e 2024 Spring (15 de 20): a RSSSF não tem os outros. Os resultados semanais da NMIFA...
+  - 2013 Spring e 2016 Spring estão sem jogos: só os 2 primeiros da tabela final e a tabela de 21/04, e 2016 Spring sem vice. 2010, 2011, 2021 Fall e 2023 Fall estão só com o topo da classificação. Os jornais de Saipan (Saipan...
+  - 2011: falta confirmar se o título é o da Division A (o que a RSSSF marca) ou o da Cup/Fall League de dezembro, que o Marianas Variety de 19/12/2011 chama de "men's league title"; os dois são do Inter Godfather's.
+  - Artilheiros sem edição certa: Martin Jambor (Tan Holdings, 14, "2016") e Sunjoon Tenorio (MP United, 15, "2018") na Wikipédia, sem dizer se Spring ou Fall; Masatoshi Otsuka (2007) sem o número. O artigo "Marianas Soccer League...
+  - Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Marianas Development Team (2024, 2026) x Men's Development Team 1 (2025); Korean One (2006/07) x KFAS (Korean FA /...
+- **Lote 1 (achados da 1ª revisão):** IDN1-014 (RSSSF 0-1 x Arsip 2-2, as duas tabelas fecham; fica o 0-1), IDN1-015 (2013-0024, 2014-0083 e 21 datas do Arsip de 1998/99 a 2004), IDN1-017 (artilheiros de 2011/12, 2014, 2023/24 com gols diferentes e os de uma fonte só), KUW1-007 (grupo do rebaixamento; o Web Archive recusou), BHR1-005 (artilheiros em que a Wikipédia en e a ar batem, sem mostrar que uma não copia a outra), SGP1-003 (1992 e 1994: saíram da 1ª divisão, sem prova de rebaixamento), OMA1-004 e KUW1-006 (pares de grafias diferentes no nome).

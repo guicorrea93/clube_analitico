@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4295 (4294 com placar); **gols:** 11105; **gols com autor:** 3083 (28%); **cartões:** 0.
 - **Clubes:** 56; **artilheiros:** 10 edições com artilheiro (10 linhas, com empates).
 - **Classificação final:** 38 edições; **tabelas publicadas guardadas para conferência:** 467 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 4d0fccde.
+- **No banco:** ainda não; **último commit do pacote:** c542cfbd.
 - **Observação da competição:** a liga nacional desde 1996/97: a National Football League (1996/97 a 2006/07), a I-League (2007/08 a 2021/22) e a Indian Super League (desde 2014; não oficial de 2014 a 2016); de 2017/18 a 2021/22 as duas ligas dividiram o 1º nível e cada uma é uma edição da temporada ("2017/18 I-League" e "2017/18 ISL"); desde 2022/23 a ISL é a única 1ª divisão
 
 ## 2. Edições, fontes e regras
@@ -179,7 +179,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2005/06: o Fransa-Pax abandonou o campeonato depois do primeiro turno (o dono acusou a federação de querer rebaixar o clube; o artigo do clube dá 30/01/2006): o jogo com o Air-India de 03/02/2006 foi dado 0-3 ("Fransa dns") e os 9 do returno não foram disputados (RSSSF: "n/p"); o Fransa-Pax fica na tabela com os 9 jogos; Liga: em 2 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (Dempo x Mahindra United, Dempo x Air India); o ogol também (2 deles); sem outra fonte do mando, fica a ordem da RSSSF
 - 2006/07: a última NFL (a RSSSF já conta como I-League, a Wikipédia ainda como NFL)
 - 2007/08: primeira I-League (a RSSSF chama de "12th National Football League")
-- 2008/09: Vasco Sports Club: +9 ponto(s) na tabela (RSSSF; punição)
+- 2008/09: Mahindra United x Dempo (2009-01-19): corrigido: a RSSSF dá "19-Jan-08", mas a temporada começou em 26/09/2008; o worldfootball.net (calendário do Mahindra United na I-League 2008/2009) dá 19/01/2009, Mahindra United 3-1 Dempo; Mumbai FC x Mohammedan de Calcutá (2009-01-20): corrigido: a RSSSF dá "20-Jan-08", mas a temporada começou em 26/09/2008 (e os dois clubes subiram para a I-League de 2008/09); o worldfootball.net dá 20/01/2009, Mumbai FC 3-0 Mohammedan; Vasco Sports Club: +9 ponto(s) na tabela (RSSSF; punição)
 - 2010/11: jogos pelo ogol (a RSSSF só tem a tabela final)
 - 2011/12: jogos pelo ogol (a RSSSF só tem a tabela final)
 - 2012/13: o Mohun Bagan perdeu 12 pontos pelo jogo contra o East Bengal (9 de dezembro de 2012), abandonado com 1-0 para o East Bengal no intervalo, quando um jogador do Mohun Bagan foi atingido por um objeto atirado pela própria torcida e o time não voltou: o jogo foi dado ao East Bengal por 3-0 (o Mohun Bagan foi excluído e readmitido em 15/01/2013, com a perda dos pontos); Mohun Bagan: -12 ponto(s) na tabela (RSSSF; punição)
@@ -199,7 +199,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2022/23: a ISL passa a ser a única 1ª divisão, com acesso da I-League; playoff de 6 (a eliminatória do 3º ao 6º, as semifinais em ida e volta e a final); o campeão é o ATK Mohun Bagan, vencedor do playoff, como a RSSSF, a ESPN e o anúncio da AIFF ("2022/23 é a última temporada em que o vencedor do playoff é o campeão"; decisão do Guilherme de 23/12/2026); a lista de campeões da Wikipédia dá o título ao Mumbai City, do Shield; o 1º da fase de liga (League Winners Shield) foi o Mumbai City; campeão: o vencedor do playoff (a final)
 - 2023/24: a tabela da Wikipédia dá ao NorthEast United 28-32 em gols; a da RSSSF (30-34) fecha com os jogos, que batem com a matriz de resultados da Wikipédia; playoff: Mumbai City venceu a final contra o Mohun Bagan (o campeão é o do Shield, Mohun Bagan); campeão: o vencedor do League Winners Shield (1º da fase de liga), pela regra da AIFF para 2023/24 e 2024/25; a RSSSF dá o Mumbai City, que venceu o playoff
 - 2024/25: playoff: Mohun Bagan venceu a final contra o Bengaluru FC (o campeão é o do Shield, Mohun Bagan); campeão: o vencedor do League Winners Shield (o 1º da fase de liga), pela regra da AIFF
-- 2025/26: turno único de 13 rodadas, de fevereiro a maio de 2026, sem playoff (a temporada atrasou: o contrato comercial da liga, o "Master Rights Agreement" da FSDL com a AIFF, venceu em dezembro de 2025 e a concorrência de outubro de 2025 não teve propostas); o Hyderabad FC mudou para Nova Délhi como Sporting Club Delhi; 1 jogo(s) que o ogol não tem, pela matriz de resultados da Wikipédia (sem a data); jogos pelo ogol (a RSSSF só tem a tabela final); Inter Kashi x NorthEast United (2026-05-02): divergência: a matriz de resultados da Wikipédia dá o NorthEast United em casa (3-2); fica o mando do ogol, o único com a data (o Inter Kashi mandava os jogos em Calcutá); campeão: o 1º da tabela (sem playoff)
+- 2025/26: turno único de 13 rodadas, de fevereiro a maio de 2026, sem playoff (a temporada atrasou: o contrato comercial da liga, o "Master Rights Agreement" da FSDL com a AIFF, venceu em dezembro de 2025 e a concorrência de outubro de 2025 não teve propostas); o Hyderabad FC mudou para Nova Délhi como Sporting Club Delhi; 1 jogo(s) que o ogol não tem, pela matriz de resultados da Wikipédia (sem a data); jogos pelo ogol (a RSSSF só tem a tabela final); NorthEast United x Inter Kashi (2026-05-02): corrigido: mando trocado no ogol (Inter Kashi 2-3 NorthEast United): o site da ISL (indiansuperleague.com, "Parthib Gogoi's late strike helps NorthEast United edge Inter Kashi"), o ESPN e a Outlook India dão NorthEast United 3-2 Inter Kashi em 02/05/2026, no Indira Gandhi Athletic Stadium, em Guwahati, como a matriz de resultados da Wikipédia (30/12/2026); Odisha FC x Punjab FC (2026-05-16): corrigido: a data do ESPN (Odisha 2-3 Punjab FC, 16/05/2026, no Pandit Jawaharlal Nehru Stadium, em Fatorda) e da Outlook India (13ª rodada); o jogo fica no lugar de antes na ordem dos ids (30/12/2026); campeão: o 1º da tabela (sem playoff)
 
 ## 6. Campeões, rebaixados e ajustes de pontos
 
@@ -265,7 +265,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Mohun Bagan | FC Goa |
 | 2025/26 | East Bengal | Mohun Bagan |
 
-**Rebaixados marcados na classificação:** 32 em 18 edições (só onde a tabela publicada marca a queda); quem mais caiu: Mohammedan de Calcutá (5), Hindustan Aeronautics (3), Air India (2), Indian Bank (2), Dempo (2).
+**Rebaixados marcados na classificação:** 38 em 21 edições (só onde a tabela publicada marca a queda); quem mais caiu: Mohammedan de Calcutá (5), Air India (3), Hindustan Aeronautics (3), Indian Bank (2), Dempo (2).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -291,11 +291,14 @@ Registradas em `coleta/ind-1/explicacoes.py`; cada uma também aparece no relat�
 - **2020/21 ISL:** a matriz de resultados da Wikipédia dá Mumbai City 1-1 Hyderabad (16/01/2021); fica o 0-0 da RSSSF, que fecha a tabela da RSSSF e a da Wikipédia
 - **2023/24:** a tabela da Wikipédia dá ao NorthEast United 28-32 em gols; a da RSSSF (30-34) fecha com os jogos, que batem com a matriz de resultados da Wikipédia
 
-### Jogos do ogol com placar, mando ou data corrigidos, ou com divergência (com a prova) (`JOGO_CORRIGE`, 3)
+### Jogos do ogol com placar, mando ou data corrigidos, ou com divergência (com a prova) (`JOGO_CORRIGE`, 6)
 
 - **2015 · ATK · FC Goa · 2015-10-07:** [mandante = FC Goa, visitante = ATK] mando trocado na lista da RSSSF ("Atlético de Kolkata 1-1 FC Goa"): o ogol dá FC Goa 1-1 Atlético de Kolkata e o returno foi em Calcutá (ATK 4-0 FC Goa, 22/11/2015, no Salt Lake Stadium, pela tabela de público da Wikipédia)
 - **1997/98 · Churchill Brothers · Mahindra United · 1998-01-08:** a RSSSF e o ogol dão 08/01/1998, o mesmo dia do FC Kochin x Mahindra United (4ª rodada); pela rodada (a 9ª, de 25 a 30/01) deve ser 28/01, mas fica a data das duas fontes
-- **2025/26 · Inter Kashi · NorthEast United · 2026-05-02:** a matriz de resultados da Wikipédia dá o NorthEast United em casa (3-2); fica o mando do ogol, o único com a data (o Inter Kashi mandava os jogos em Calcutá)
+- **2008/09 · Mahindra United · Dempo · 2008-01-19:** [data = 2009-01-19, data_ordem = 2008-01-19] a RSSSF dá "19-Jan-08", mas a temporada começou em 26/09/2008; o worldfootball.net (calendário do Mahindra United na I-League 2008/2009) dá 19/01/2009, Mahindra United 3-1 Dempo
+- **2008/09 · Mumbai FC · Mohammedan de Calcutá · 2008-01-20:** [data = 2009-01-20, data_ordem = 2008-01-20] a RSSSF dá "20-Jan-08", mas a temporada começou em 26/09/2008 (e os dois clubes subiram para a I-League de 2008/09); o worldfootball.net dá 20/01/2009, Mumbai FC 3-0 Mohammedan
+- **2025/26 · Inter Kashi · NorthEast United · 2026-05-02:** [mandante = NorthEast United, visitante = Inter Kashi, gm = 3, gv = 2] mando trocado no ogol (Inter Kashi 2-3 NorthEast United): o site da ISL (indiansuperleague.com, "Parthib Gogoi's late strike helps NorthEast United edge Inter Kashi"), o ESPN e a Outlook India dão NorthEast United 3-2 Inter Kashi em 02/05/2026, no Indira Gandhi Athletic Stadium, em Guwahati, como a matriz de resultados da Wikipédia (30/12/2026)
+- **2025/26 · Odisha FC · Punjab FC · None:** [data = 2026-05-16, data_ordem = None] a data do ESPN (Odisha 2-3 Punjab FC, 16/05/2026, no Pandit Jawaharlal Nehru Stadium, em Fatorda) e da Outlook India (13ª rodada); o jogo fica no lugar de antes na ordem dos ids (30/12/2026)
 
 ### Identidade dos clubes
 
@@ -354,9 +357,6 @@ como "Mohun Bagan Super Giant" (o ogol junta os dois).
 ## 9. Pendências e próximos passos
 
 - Autores de 2009/10 em diante (I-League e ISL) e cartões de todas as edições: a RSSSF não tem. Resolveriam as páginas de jogo do ogol (não baixadas) ou o site oficial da ISL e da AIFF.
-- NFL 1996/97: os 30 jogos da primeira fase estão sem data, porque a RSSSF dá só os dias da rodada e o ogol só tem a segunda fase. Resolveriam jornais da época (The Telegraph, Sportstar).
-- Mando de 37 pares das NFL de 1996/97 a 2005/06: a RSSSF e o ogol põem o mesmo clube na frente nos dois jogos, e a Wikipédia não tem a matriz. Resolveriam o arquivo da AIFF (the-aiff.com) ou o Indian Football Network.
-- ISL 2025/26: o Odisha 2-3 Punjab veio só da matriz da Wikipédia, sem data, e o mando de Inter Kashi x NorthEast diverge entre o ogol e a Wikipédia. Resolveria o site da ISL (indiansuperleague.com).
 - 26 jogos de 1997/98 a 2008/09 têm os autores só no gols_texto (marca de clube ambígua, "2x" sem minuto, minuto com "?"). Resolveria a revisão à mão contra o ogol ou o Sportstar.
 
 ## 10. Arquivos e comandos

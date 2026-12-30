@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 4200 (4173 com placar); **gols:** 13731; **gols com autor:** 5205 (38%); **cartões:** 0.
 - **Clubes:** 72; **artilheiros:** 5 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 35 edições; **tabelas publicadas guardadas para conferência:** 414 linhas.
-- **No banco:** ainda não; **último commit do pacote:** a15fae9f.
+- **No banco:** ainda não; **último commit do pacote:** 8418f966.
 - **Observação da competição:** Top Liga / Premier League / Jogorku Liga, a liga nacional desde a independência, em 1992; o campeonato da RSS Quirguiz (1934 a 1991), um torneio regional sem os clubes das divisões soviéticas, não entra
 
 ## 2. Edições, fontes e regras
@@ -160,7 +160,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2010: o Alay desistiu (fica fora da tabela), e o 3º turno previsto foi cancelado (RSSSF); o ogol troca os placares dos dois jogos entre o Abdysh-Ata e o Alga (5-0 em casa e 0-3 fora; a RSSSF dá 3-0 e 0-5, que fecham a tabela); a tabela da Wikipédia dá 43 gols pró ao Dordoy, e a da RSSSF 49 (que fecha); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; 4 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 4 com o dia do ogol, dentro do intervalo (D-245)
 - 2011: o Isik-Köl desistiu depois do 1º turno, e os jogos dele continuaram valendo ("their record remained valid"); a tabela da Wikipédia conta os 10 jogos restantes do Isik-Köl, que desistiu, como vitórias por 3-0 dos adversários (20 jogos por clube); a RSSSF só conta os jogos disputados ("their record remained valid"): fica a RSSSF; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2012: o FC-95 era a seleção sub-17 (jogadores nascidos em 1995 ou depois); FC-95 x Dordoi Bishkek (2012-09-04): mando do ogol (a RSSSF repete o mando do outro jogo do par); Ala-Too (2012) x Alga (2010) (2012-10-12): mando do ogol (a RSSSF repete o mando do outro jogo do par); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; Kyrgyzaltyn x Abdysh-Ata Kant: data do ogol (2012-09-16; a RSSSF dá 2012-10-30); 7 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota
-- 2013: o FC-95 e o FC-96, seleções de base, passaram a se chamar Issyk-Kol e Manas em 13 de maio; classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números são os da tabela final do grupo (com a primeira fase)
+- 2013: o FC-95 e o FC-96, seleções de base, passaram a se chamar Issyk-Kol e Manas em 13 de maio; FC-95 x Alga (2010) (2013-05-18): mando do ogol (a RSSSF repete o mando do outro jogo do par); Ala-Too (2012) x Dordoi Bishkek (2013-05-22): mando do ogol (a RSSSF repete o mando do outro jogo do par); FC-95 x Ala-Too (2012) (2013-06-07): mando do ogol (a RSSSF repete o mando do outro jogo do par); KG United x Abdysh-Ata Kant (2013-06-11): mando do ogol (a RSSSF repete o mando do outro jogo do par); classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números são os da tabela final do grupo (com a primeira fase)
 - 2014: classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números são os da tabela final do grupo (com a primeira fase); 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota
 - 2016: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2017: o ogol inverte os placares dos dois Kyrgyzaltyn (Kara-Balta) x Alga (1-2 e 1-2; a RSSSF dá 2-1 e 2-1, que fecham a tabela); a tabela da Wikipédia dá 15 gols contra ao Dordoy, e a da RSSSF 18; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
@@ -229,7 +229,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Bars Issyk-Kul | Muras United |
 | 2026 | Bars Issyk-Kul | FC Uzgen |
 
-**Rebaixados marcados na classificação:** 18 em 6 edições (só onde a tabela publicada marca a queda); quem mais caiu: Uchkun Kara-Suu (1), Shakhtyor Tash-Kumyr (1), FC Nookat (1), Dinamo Alamedin (1), Aldiyer Kurshab (1).
+**Rebaixados marcados na classificação:** 19 em 8 edições (só onde a tabela publicada marca a queda); quem mais caiu: Uchkun Kara-Suu (1), Shakhtyor Tash-Kumyr (1), Ak-Maral Tokmak (1), FC Nookat (1), Dinamo Alamedin (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -394,10 +394,7 @@ rejoined in 1994]"):
 
 ## 9. Pendências e próximos passos
 
-- 1999, 2000 e 2001 têm só parte dos jogos (92 de 132, 70 de 132 e 65 de 112). A RSSSF não tem o resto, o ogol não cobre esses anos e a Wikipédia só tem a tabela. A imprensa quirguiz da época (por exemplo, o arquivo do kyrgyzfootball/ffkr) ou o klisf.info poderiam completar.
 - Os autores dos gols faltam em 1992 a 1996, em 2003 (liga) e de 2010 a 2021, 2023 e 2024: a RSSSF não os publica. O ogol tem os jogos de 2010 a 2013 e de 2016 em diante, mas o calendário não traz autores; as fichas dos jogos do ogol ou o kpl.kg resolveriam.
-- 1996 e a Zona B de 1995: a tabela de confrontos da RSSSF não fecha com a tabela final (casas trocadas). Só outra fonte com os jogos, como o klisf.info ou a imprensa de 1995 e 1996, diria quais casas estão erradas.
-- Mando incerto em uns 15 pares de ligas de 2 turnos (1997, 2002, 2003, 2008, 2013), em que a lista da RSSSF põe o mesmo clube em casa nos dois jogos. Não há outra fonte de mando para esses anos.
 
 ## 10. Arquivos e comandos
 

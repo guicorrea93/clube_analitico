@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 
 - **Edições:** 55, de 1966/67 a 2025/26; 13 sem jogos.
 - **Jogos:** 5995 (5995 com placar); **gols:** 14168; **gols com autor:** 2762 (19%); **cartões:** 0.
-- **Clubes:** 36; **artilheiros:** 12 edições com artilheiro (13 linhas, com empates).
+- **Clubes:** 36; **artilheiros:** 11 edições com artilheiro (11 linhas, com empates).
 - **Classificação final:** 55 edições; **tabelas publicadas guardadas para conferência:** 751 linhas.
-- **No banco:** ainda não; **último commit do pacote:** e0eb771e.
+- **No banco:** ainda não; **último commit do pacote:** 178c5f25.
 - **Observação da competição:** liga nacional desde 1966/67 (Syrian League; First Division; Syrian Premier League); sem liga em 1970/71, 1971/72, 1973/74, 1977/78 e 1980/81; 2013 e 2014 em ano civil; 2010/11 sem campeão (abandonada pela guerra civil); dos anos 60 e 70 só as tabelas ou a ordem final
 
 ## 2. Edições, fontes e regras
@@ -47,7 +47,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 9 | 800 | 0% | 0% | 63% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 1210 | 21% | 0% | 89% | 0% | 0% | 0% | 30% | 0.0 |
 | 2000s | 10 | 1732 | 98% | 0% | 100% | 0% | 0% | 0% | 41% | 0.0 |
-| 2010s | 10 | 1507 | 93% | 0% | 93% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 10 | 1507 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 6 | 678 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
@@ -197,10 +197,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1999/00: Al-Karama: -2 ponto(s) na tabela (RSSSF; punição ou bônus); Al-Ittihad de Alepo: -1 ponto(s) na tabela (RSSSF; punição ou bônus); Al-Horriya: -3 ponto(s) na tabela (RSSSF; punição ou bônus); correção na página da RSSSF: 3ª rodada: o jogo abandonado aos 88 minutos com 0-1 tem a nota continuada na coluna da direita da linha de baixo ("score awarded as 0-1"); fica dado 0-1 ao Jabala, como a tabela da RSSSF conta
 - 2000/01: o quadrangular final entre Al-Jaish, Al-Karama, Al-Ittihad e Al-Horriya foi cancelado pela federação, que declarou o Al-Jaish campeão e dissolveu as diretorias de 7 clubes por manipulação de resultados (RSSSF); Al-Jihad: -6 ponto(s) na tabela (RSSSF; punição ou bônus); Homs Al-Fidaa: -3 ponto(s) na tabela (RSSSF; punição ou bônus); Al-Foutoua: -6 ponto(s) na tabela (RSSSF; punição ou bônus)
 - 2001/02: o Al-Jihad e o Teshrin foram excluídos depois da 21ª rodada e os jogos deles foram anulados (RSSSF: "excluded from the championship and their matches annulled after round 21"); saem da tabela; fora da tabela: Al-Jihad (RSSSF: "Relegated  [Qameshli]"); fora da tabela: Teshrin (RSSSF: "Relegated [Latakia]")
-- 2004/05: correção na página da RSSSF: 1ª rodada, Al-Ittihad 5-0 Al-Horriya: a lista dos autores fecha com "}" no lugar de "]" (sem a troca, a leitura dos autores seguia pelas linhas de baixo)
+- 2004/05: correção na página da RSSSF: 1ª rodada, Al-Ittihad 5-0 Al-Horriya: a lista dos autores fecha com "}" no lugar de "]" (sem a troca, a leitura dos autores seguia pelas linhas de baixo); artilheiro: a soma dos gols com autor (409 de 418) dá Madio Konati, Maher Al-Sayyed (11) e a Wikipédia en, Raja Rafe (14); sem duas fontes iguais, fica de fora (D-75)
 - 2008/09: Al-Ittihad de Alepo e Al-Karama empataram em pontos (52): desempate do título em 12/06/2009, vencido pelo Al-Karama (2-1); no mesmo dia, o desempate do 5º lugar entre Al-Wathba e Al-Majd (37 pontos; 3-2 para o Al-Wathba); o Al-Foutoua x Umayya abandonado com 2-1 em 13/03/2009 (19ª rodada) teve o tempo que faltava ou um novo jogo em 31/03/2009 (2-2, "remaining time or replay"; o 2-2 fecha a tabela); jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; correção na página da RSSSF: 10ª rodada: o jogo abandonado com 0-3 vem com "awd" e sem o "awarded"; a nota diz que o resultado ficou ("result stood"): fica 0-3
 - 2009/10: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
-- 2010/11: a liga parou na 15ª rodada pela guerra civil (último jogo em 20/03/2011) e a federação cancelou o título em 11/08/2011 (decisão do Guilherme de 23/12/2026: sem campeão; a RSSSF dá o título ao Al-Shorta); a final Al-Jaish x Al-Shorta de setembro (0-0 e 1-0) só deu a vaga na Copa da AFC e fica numa fase à parte; os jogos da liga são os da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm), sem a data; jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data; sem campeão: a liga parou na 15ª rodada (último jogo em 20/03/2011) pela guerra civil; a federação cancelou o título em 11/08/2011 (a Wikipédia: "No Championship"); a final Al-Shorta x Al-Jaish de setembro (0-0 e 1-0) só deu a vaga na Copa da AFC (decisão do Guilherme de 23/12/2026; a RSSSF dá o título ao Al-Shorta, "criteria for qualification unclear"); a classificação é a tabela no momento do abandono; correção na matriz da Wikipédia (Al-Shorta de Damasco x Al-Taliya, que ela põe como Al-Shorta de Damasco x Al-Nawair): a matriz dá ao Al-Nawair 16 jogos (com um 1-3 fora contra o Al-Shorta) e ao Al-Taliya 14, e as tabelas da RSSSF e da Wikipédia dão 15 a cada um: com o 3-1 do Al-Shorta contra o Al-Taliya, as duas fecham (Al-Nawair 4-8-3, 16-15; Al-Taliya 3-5-7, 12-21); os dois são de Hama e o Al-Nawair já tem o 1-1 com o Al-Shorta em casa
+- 2010/11: a liga parou na 15ª rodada pela guerra civil (último jogo em 20/03/2011) e a federação cancelou o título em 11/08/2011 (decisão do Guilherme de 23/12/2026: sem campeão; a RSSSF dá o título ao Al-Shorta); a final Al-Jaish x Al-Shorta de setembro (0-0 e 1-0) só deu a vaga na Copa da AFC e fica numa fase à parte; os jogos da liga são os da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm), com a data e a rodada do Soccerway; jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data; 105 jogo(s) com a data e a rodada do Soccerway (página de resultados da Premier League 2010-2011, guardada em 30/12/2026); sem campeão: a liga parou na 15ª rodada (último jogo em 20/03/2011) pela guerra civil; a federação cancelou o título em 11/08/2011 (a Wikipédia: "No Championship"); a final Al-Shorta x Al-Jaish de setembro (0-0 e 1-0) só deu a vaga na Copa da AFC (decisão do Guilherme de 23/12/2026; a RSSSF dá o título ao Al-Shorta, "criteria for qualification unclear"); a classificação é a tabela no momento do abandono; correção na matriz da Wikipédia (Al-Shorta de Damasco x Al-Taliya, que ela põe como Al-Shorta de Damasco x Al-Nawair): a matriz dá ao Al-Nawair 16 jogos (com um 1-3 fora contra o Al-Shorta) e ao Al-Taliya 14, e as tabelas da RSSSF e da Wikipédia dão 15 a cada um: com o 3-1 do Al-Shorta contra o Al-Taliya, as duas fecham (Al-Nawair 4-8-3, 16-15; Al-Taliya 3-5-7, 12-21); os dois são de Hama e o Al-Nawair já tem o 1-1 com o Al-Shorta em casa
 - 2011/12: o Umayya desistiu depois de um jogo (anulado), e o Al-Karama e o Al-Wathba desistiram da fase do título; o Hottin, o Al-Nawair e o Teshrin caíram na tabela, mas ficaram na 1ª divisão de 2013, porque o Al-Foutoua e o Al-Horriya não entraram por causa da guerra (RSSSF); classificação: a fase do título, os dois que desistiram dela e a fase do rebaixamento (ORDEM_FINAL); os números somam as tabelas das fases de grupos (sem o mata-mata)
 - 2013: todos os jogos em Damasco ("all matches in Damascus"): o mando da lista da RSSSF é só o da ordem dos clubes (22 pares com o mesmo clube na frente nos dois jogos); o jogo Musfat Baniyas x Umayya da 4ª rodada, abandonado aos 80 minutos com 0-0, foi completado em 20/03/2013 ("remaining 10'", 2-0), o mesmo dia do Umayya x Al-Ittihad adiado da 1ª rodada; classificação: cada fase, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata)
 - 2014: todos os jogos da primeira fase em Damasco ("all matches in Damascus"): o mando da lista da RSSSF é só o da ordem dos clubes; o grupo 1 tem jogos que não foram feitos (a tabela tem de 14 a 16 jogos por clube); Al-Jaish e Al-Wahda empataram no topo da fase final (12 pontos com o bônus) e o Al-Wahda ganhou o desempate do título (1-0, 08/08/2014); Al-Wahda de Damasco: +3 ponto(s) nas tabelas da RSSSF (punição ou bônus); Al-Jaish de Damasco: +2 ponto(s) nas tabelas da RSSSF (punição ou bônus); Al-Mouhafaza: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus); Al-Shorta de Damasco: +2 ponto(s) nas tabelas da RSSSF (punição ou bônus); Musfat Baniyas: +3 ponto(s) nas tabelas da RSSSF (punição ou bônus); Homs Al-Fidaa: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus); classificação: campeão e vice pelo desempate do título, depois cada fase, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata)
@@ -213,7 +213,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2020/21: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2021/22: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
 - 2022/23: o Al-Jazira desistiu e todos os jogos dele foram anulados (RSSSF: "withdrew; all results annulled"); sai da tabela; jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
-- 2023/24: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares
+- 2023/24: jogos pela RSSSF (fecha a tabela final); o ogol confere os placares; 1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)
 - 2024/25: Al-Ittihad de Alepo: +3 ponto(s) nas tabelas da RSSSF (punição ou bônus); Al-Karama: +4 ponto(s) nas tabelas da RSSSF (punição ou bônus); Hottin: +1 ponto(s) nas tabelas da RSSSF (punição ou bônus); Al-Wahda de Damasco: +2 ponto(s) nas tabelas da RSSSF (punição ou bônus); classificação: cada fase, da última para a primeira (a fase alcançada); entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), saldo e gols pró; os números somam as tabelas das fases de grupos (sem o mata-mata)
 - 2025/26: a RSSSF e a Wikipédia só têm a tabela final (o ogol não tem a edição): sem os jogos
 
@@ -293,7 +293,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2024/25 | Al-Ittihad de Alepo | Al-Karama |
 | 2025/26 | Al-Ittihad de Alepo | Homs Al-Fidaa |
 
-**Rebaixados marcados na classificação:** 76 em 36 edições (só onde a tabela publicada marca a queda); quem mais caiu: Al-Jihad (6), Al-Jazira de Hasaka (5), Al-Yaqaza (5), Al-Ahli de Damasco (5), Al-Foutoua (5).
+**Rebaixados marcados na classificação:** 81 em 40 edições (só onde a tabela publicada marca a queda); quem mais caiu: Al-Jazira de Hasaka (6), Al-Yaqaza (6), Al-Jihad (6), Al-Ahli de Damasco (5), Al-Foutoua (5).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -449,10 +449,7 @@ Al-Soori]") e pelos artigos dos clubes na Wikipédia em inglês (data/coleta/syr
 
 ## 9. Pendências e próximos passos
 
-- 1978/79 só com a linha inteira do Al-Jaish e os pontos dos outros, e os grupos de 1979/80 sem jogos: os 28 resultados do Al-Jaish e os 12 do Al-Shorta da RSSSF vêm sem o mando; um jornal sírio da época (Tishreen, Al-Thawra) ou o kooora diriam o mando.
-- Sem os jogos em 1967/68, 1969/70, 1975/76, 1984/85, 1988/89, 1990/91, 2011/12 e 2025/26, e com só 49 dos 182 jogos em 1996/97; em 1991/92 faltam os 11 jogos em casa do Al-Foutoua (a linha que falta na tabela de confrontos da RSSSF): o kooora e o goalzz têm partes desses anos.
-- Datas: os jogos de 1966/67 a 1996/97 não têm data, e de 1997/98 a 2002/03 parte dos jogos só tem o intervalo dos dias da rodada; 2010/11 (pela matriz da Wikipédia) também sem data. O ogol não tem esses anos; o kooora teria.
-- O mando da lista da RSSSF repete o mesmo clube nos dois jogos do par em 78 casos (1985/86 a 2003/04, 1995/96, 2013 e 2014); sem matriz de resultados nesses anos, não há como conferir.
+- 2011/12 e 2025/26 sem todos os jogos: o Soccerway tem só parte (cerca de 109 jogos de 2011/12, a partir da 3ª rodada, e as rodadas 18 a 30 de 2025/26) e não fecha a tabela; os anos antigos fecharam por falta de prova em 30/12.
 
 ## 10. Arquivos e comandos
 

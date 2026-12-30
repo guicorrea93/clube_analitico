@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-asia/documentar.py` a partir do pacote `data/col
 - **Jogos:** 1077 (1077 com placar); **gols:** 4825; **gols com autor:** 31 (1%); **cartões:** 0.
 - **Clubes:** 50; **artilheiros:** 8 edições com artilheiro (8 linhas, com empates).
 - **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 178 linhas.
-- **No banco:** ainda não; **último commit do pacote:** b151cd06.
+- **No banco:** ainda não; **último commit do pacote:** bbc09381.
 - **Observação da competição:** a A-Division de Thimphu (1986 e de 1996 a 2011, a 1ª divisão de fato) e a liga nacional (National League de 2012/13 a 2018, Premier League de 2019 em diante); de 1987 a 1995 não há edição; de 1996 a 2008 e em 2011 só o campeão ou dados parciais
 
 ## 2. Edições, fontes e regras
@@ -45,7 +45,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 1 | 45 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 4 | 0 | — | — | — | — | — | — | — | — |
 | 2000s | 10 | 94 | 100% | 0% | 72% | 0% | 0% | 0% | 6% | 0.0 |
-| 2010s | 10 | 342 | 100% | 41% | 74% | 0% | 0% | 0% | 0% | 0.0 |
+| 2010s | 10 | 342 | 100% | 40% | 74% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 7 | 596 | 100% | 89% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro: só onde a fonte tem (na J1, na observação de cada jogo). Estatísticas (chutes, faltas, escanteios) não são coletadas.
@@ -136,12 +136,13 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2011: turno único ("played as single round robin due to planned National League which eventually was cancelled"); a RSSSF e a Wikipédia só têm a ordem de chegada, sem os números
 - 2012/13: 1ª National League, de dezembro de 2012 a fevereiro de 2013: os 3 primeiros da A-Division de Thimphu de 2012 e 3 clubes dos distritos; o ogol não tem 3 jogos e dá 1-1 em Thimphu City x Ugyen Academy (23/12/2012; a RSSSF 0-1, que fecha a tabela); fica a RSSSF
 - 2013: a National League de setembro a novembro de 2013 (a segunda edição do ano, depois da 2012/13); o ogol dá outros placares em 4 jogos (Druk Pol 2-2 Thimphu City, Phuentsholing FC 0-0 Yeedzin, Druk Pol 0-4 Ugyen Academy, Phuentsholing FC 1-0 Thimphu City; a RSSSF 1-1, 1-10, 0-5 e 1-2, que fecham a tabela); a tabela da Wikipédia dá 15-17 de gols ao Druk Pol (a RSSSF 26-18, que os jogos confirmam, com o 15-1 no Phuentsholing FC); fica a RSSSF; Thimphu City x Druk Pol: corrigido: mando do ogol (Thimphu City 3-3 Druk Pol FC, 03/11/2013): a lista da RSSSF põe o Druk Pol na frente nos dois jogos do par (o outro, 1-1 em 28/09, o ogol também dá com o Druk Pol em casa); o empate não muda a tabela
+- 2014: o ogol não tem a National League de 2014; o Soccerway tem os 30 jogos, com o mando e a data iguais e o placar igual em 28 (nos 2 outros, Druk United x Bhutan Clearing, o Soccerway dá a versão "also reported" da RSSSF, 4-0 e 1-5; a tabela não muda); Druk United x Bhutan Clearing: o Soccerway dá 4-0, a versão "also reported" da RSSSF; fica o 4-1 da RSSSF (a tabela não muda); Bhutan Clearing x Druk United: o Soccerway dá 1-5, a versão "also reported" da RSSSF; fica o 0-5 da RSSSF (a tabela não muda)
 - 2015: a tabela da Wikipédia dá 26-11 ao Thimphu City e 11-37 ao Bhutan Clearing (a RSSSF 27-11 e 11-38, que os jogos da RSSSF e do ogol confirmam: os 30 placares são iguais); fica a RSSSF
-- 2016: o Bhutan Clearing abandonou no meio do turno ("apparently withdrew at the halfway stage"): os 5 jogos do returno foram dados 3-0 aos adversários; a tabela da Wikipédia conta a vitória dada ao Ugyen Academy sobre o Paro United (0-3), que a RSSSF diz que foi revogada ("1-1 [award of 0-3 revoked]"), e tem outros gols em 3 clubes; os 25 placares jogados batem com o ogol; fica a RSSSF
-- 2017: o ogol só tem 20 dos 30 jogos, com datas diferentes em 13
-- 2018: o ogol só tem 12 dos 30 jogos
-- 2019: o ogol só tem 72 dos 90 jogos e dá a toda a rodada a data do primeiro jogo dela (55 datas diferentes); fica a data da RSSSF
-- 2021: o ogol só tem 72 dos 90 jogos
+- 2016: o Bhutan Clearing abandonou no meio do turno ("apparently withdrew at the halfway stage"): os 5 jogos do returno foram dados 3-0 aos adversários; a tabela da Wikipédia conta a vitória dada ao Ugyen Academy sobre o Paro United (0-3), que a RSSSF diz que foi revogada ("1-1 [award of 0-3 revoked]"), e tem outros gols em 3 clubes; os 25 placares jogados batem com o ogol; fica a RSSSF; o Soccerway tem os 30, com os placares e os mandos iguais e 2 datas diferentes (02/08 e 11/08); Paro United x Druk United: corrigido: data 03/07/2016 pelo Soccerway (Premier League 2016, "Paro United 1-3 Druk United", 03/07/2016, 1ª rodada, um dia depois dos outros dois jogos da rodada); a RSSSF e o ogol dão 03/06/2016, um mês antes da 1ª rodada (02/07) e durante a Thimphu League (03/04 a 19/06, Wikipédia en), em que o Druk United jogava; Paro United x Ugyen Academy: o Soccerway dá a data 17/07/2016; Thimphu City x Druk United: o Soccerway dá a data 13/08/2016
+- 2017: o ogol só tem 20 dos 30 jogos, com datas diferentes em 13; o Soccerway tem os 30, com o placar, o mando e a data iguais aos da RSSSF
+- 2018: o ogol só tem 12 dos 30 jogos; o Soccerway tem os 30, com o placar, o mando e a data iguais aos da RSSSF (o Paro FC é "Paro United" no Soccerway)
+- 2019: o ogol só tem 72 dos 90 jogos e dá a toda a rodada a data do primeiro jogo dela (55 datas diferentes); fica a data da RSSSF; o Soccerway tem os 90, com os placares iguais, 2 datas a um dia (28/06 e 12/09) e 1 mando trocado (24/10); BFF Academy x Phuentsholing United: o Soccerway dá a data 29/06/2019; Thimphu City x Druk Stars: o Soccerway dá a data 11/09/2019; High Quality United x Transport United: o Soccerway dá o mando trocado (Transport United 4-3 High Quality United)
+- 2021: o ogol só tem 72 dos 90 jogos; o Soccerway tem os 90, com o placar, o mando e a data iguais aos da RSSSF (o FC Gelephu é "Gel-Sar United" no Soccerway)
 - 2022: a temporada "2022/23" da RSSSF, de agosto de 2022 a 6 de janeiro de 2023 (a "2022" da lista de campeões, da Wikipédia e do ogol); o High Quality United desistiu antes de começar ("apparently withdrew"); o ogol dá Royal Thimphu College 1-3 Ugyen Academy (03/11/2022; a RSSSF 1-2, que fecha a tabela) e os dois jogos do Ugyen Academy com o Paro Rinpung com o Ugyen em casa, o de 01/01/2023 como 6-7 (a RSSSF dá Paro Rinpung 6-7 Ugyen Academy, que fecha a tabela); fica a RSSSF
 - 2024: o ogol dá Samtse 0-0 Phuentsholing Heroes (09/10; a RSSSF 1-0, que fecha a tabela); o Phuentsholing Heroes x Tsirang de 21/08 foi interrompido no intervalo, com 1-3, pela chuva, e o 2º tempo foi jogado em 22/08 (RSSSF: "1-6 [second half]"; o 1-6 é o placar final, como o ogol e a tabela da RSSSF); o Transport United x Thimphu City de 05/10 (5-5 em campo) foi dado 3-0 ao Transport United ("Thimphu City fielded five foreign players simultaneously"); sem placar na RSSSF, fora dos jogos: Phuentsholing Heroes "abd" Tsirang (2024-08-21) [abandoned at 1-3 at half-time due]
 - 2025: o RTC x Paro de 15/09 foi interrompido aos 33 minutos, com 0-0, pela chuva, e os 57 minutos restantes foram jogados em 16/09 (RSSSF: "2-0 [remaining 57']"; o placar final, como o ogol); sem placar na RSSSF, fora dos jogos: Royal Thimphu College "abd" Paro FC (2025-09-15) [abandoned at 0-0 in 33' due to heavy rain]
@@ -198,7 +199,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 | Paro FC | Thimphu City |
 | 2026 | Paro FC | Thimphu City |
 
-**Rebaixados marcados na classificação:** 3 em 2 edições (só onde a tabela publicada marca a queda); quem mais caiu: Druk United (1), Rigzung (1), Tensung (1).
+**Rebaixados marcados na classificação:** 11 em 6 edições (só onde a tabela publicada marca a queda); quem mais caiu: Druk United (1), RIHS (1), Rigzung (1), Tensung (1), Ugyen Academy (1).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -212,23 +213,32 @@ Registradas em `coleta/bhu-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **2001 · 1:** «[Auf 13]» → «[Aug 13]»: grupo B, 2ª rodada: "[Auf 13]" é 13 de agosto (o grupo A jogou em 12, 13 e 14/08)
 
-### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 12)
+### Linhas da tabela da RSSSF que não fecham com os jogos (e a prova) (`TABELA_RSSSF`, 13)
 
 - **2010:** o ogol dá Druk Stars 1-12 Druk Athletic (01/07; a RSSSF 12-1, que fecha a tabela) e as datas um dia antes das da RSSSF em todos os 42 jogos; fica a RSSSF
 - **2012/13:** o ogol não tem 3 jogos e dá 1-1 em Thimphu City x Ugyen Academy (23/12/2012; a RSSSF 0-1, que fecha a tabela); fica a RSSSF
 - **2013:** o ogol dá outros placares em 4 jogos (Druk Pol 2-2 Thimphu City, Phuentsholing FC 0-0 Yeedzin, Druk Pol 0-4 Ugyen Academy, Phuentsholing FC 1-0 Thimphu City; a RSSSF 1-1, 1-10, 0-5 e 1-2, que fecham a tabela); a tabela da Wikipédia dá 15-17 de gols ao Druk Pol (a RSSSF 26-18, que os jogos confirmam, com o 15-1 no Phuentsholing FC); fica a RSSSF
+- **2014:** o ogol não tem a National League de 2014; o Soccerway tem os 30 jogos, com o mando e a data iguais e o placar igual em 28 (nos 2 outros, Druk United x Bhutan Clearing, o Soccerway dá a versão "also reported" da RSSSF, 4-0 e 1-5; a tabela não muda)
 - **2015:** a tabela da Wikipédia dá 26-11 ao Thimphu City e 11-37 ao Bhutan Clearing (a RSSSF 27-11 e 11-38, que os jogos da RSSSF e do ogol confirmam: os 30 placares são iguais); fica a RSSSF
-- **2016:** a tabela da Wikipédia conta a vitória dada ao Ugyen Academy sobre o Paro United (0-3), que a RSSSF diz que foi revogada ("1-1 [award of 0-3 revoked]"), e tem outros gols em 3 clubes; os 25 placares jogados batem com o ogol; fica a RSSSF
-- **2017:** o ogol só tem 20 dos 30 jogos, com datas diferentes em 13
-- **2018:** o ogol só tem 12 dos 30 jogos
-- **2019:** o ogol só tem 72 dos 90 jogos e dá a toda a rodada a data do primeiro jogo dela (55 datas diferentes); fica a data da RSSSF
-- **2021:** o ogol só tem 72 dos 90 jogos
+- **2016:** a tabela da Wikipédia conta a vitória dada ao Ugyen Academy sobre o Paro United (0-3), que a RSSSF diz que foi revogada ("1-1 [award of 0-3 revoked]"), e tem outros gols em 3 clubes; os 25 placares jogados batem com o ogol; fica a RSSSF; o Soccerway tem os 30, com os placares e os mandos iguais e 2 datas diferentes (02/08 e 11/08)
+- **2017:** o ogol só tem 20 dos 30 jogos, com datas diferentes em 13; o Soccerway tem os 30, com o placar, o mando e a data iguais aos da RSSSF
+- **2018:** o ogol só tem 12 dos 30 jogos; o Soccerway tem os 30, com o placar, o mando e a data iguais aos da RSSSF (o Paro FC é "Paro United" no Soccerway)
+- **2019:** o ogol só tem 72 dos 90 jogos e dá a toda a rodada a data do primeiro jogo dela (55 datas diferentes); fica a data da RSSSF; o Soccerway tem os 90, com os placares iguais, 2 datas a um dia (28/06 e 12/09) e 1 mando trocado (24/10)
+- **2021:** o ogol só tem 72 dos 90 jogos; o Soccerway tem os 90, com o placar, o mando e a data iguais aos da RSSSF (o FC Gelephu é "Gel-Sar United" no Soccerway)
 - **2022:** o ogol dá Royal Thimphu College 1-3 Ugyen Academy (03/11/2022; a RSSSF 1-2, que fecha a tabela) e os dois jogos do Ugyen Academy com o Paro Rinpung com o Ugyen em casa, o de 01/01/2023 como 6-7 (a RSSSF dá Paro Rinpung 6-7 Ugyen Academy, que fecha a tabela); fica a RSSSF
 - **2024:** o ogol dá Samtse 0-0 Phuentsholing Heroes (09/10; a RSSSF 1-0, que fecha a tabela); o Phuentsholing Heroes x Tsirang de 21/08 foi interrompido no intervalo, com 1-3, pela chuva, e o 2º tempo foi jogado em 22/08 (RSSSF: "1-6 [second half]"; o 1-6 é o placar final, como o ogol e a tabela da RSSSF); o Transport United x Thimphu City de 05/10 (5-5 em campo) foi dado 3-0 ao Transport United ("Thimphu City fielded five foreign players simultaneously")
 - **2025:** o RTC x Paro de 15/09 foi interrompido aos 33 minutos, com 0-0, pela chuva, e os 57 minutos restantes foram jogados em 16/09 (RSSSF: "2-0 [remaining 57']"; o placar final, como o ogol)
 
-### Jogos do ogol com placar, mando ou data corrigidos, ou com divergência (com a prova) (`JOGO_CORRIGE`, 1)
+### Jogos do ogol com placar, mando ou data corrigidos, ou com divergência (com a prova) (`JOGO_CORRIGE`, 9)
 
+- **2014 · 2014-08-06 · Druk United · Bhutan Clearing:** o Soccerway dá 4-0, a versão "also reported" da RSSSF; fica o 4-1 da RSSSF (a tabela não muda)
+- **2014 · 2014-08-19 · Bhutan Clearing · Druk United:** o Soccerway dá 1-5, a versão "also reported" da RSSSF; fica o 0-5 da RSSSF (a tabela não muda)
+- **2016 · 2016-08-02 · Paro United · Ugyen Academy:** o Soccerway dá a data 17/07/2016
+- **2016 · 2016-08-11 · Thimphu City · Druk United:** o Soccerway dá a data 13/08/2016
+- **2019 · 2019-06-28 · BFF Academy · Phuentsholing United:** o Soccerway dá a data 29/06/2019
+- **2019 · 2019-09-12 · Thimphu City · Druk Stars:** o Soccerway dá a data 11/09/2019
+- **2019 · 2019-10-24 · High Quality United · Transport United:** o Soccerway dá o mando trocado (Transport United 4-3 High Quality United)
+- **2016 · 2016-06-03 · Paro United · Druk United:** [data = 2016-07-03, data_ordem = 2016-06-03] data 03/07/2016 pelo Soccerway (Premier League 2016, "Paro United 1-3 Druk United", 03/07/2016, 1ª rodada, um dia depois dos outros dois jogos da rodada); a RSSSF e o ogol dão 03/06/2016, um mês antes da 1ª rodada (02/07) e durante a Thimphu League (03/04 a 19/06, Wikipédia en), em que o Druk United jogava
 - **2013 · 2013-11-03 · Druk Pol · Thimphu City:** [mandante = Thimphu City, visitante = Druk Pol] mando do ogol (Thimphu City 3-3 Druk Pol FC, 03/11/2013): a lista da RSSSF põe o Druk Pol na frente nos dois jogos do par (o outro, 1-1 em 28/09, o ogol também dá com o Druk Pol em casa); o empate não muda a tabela
 
 ### Identidade dos clubes
@@ -301,11 +311,7 @@ Uso: clube(nome, temporada) -> nome de exibição ou None; CLUBES[exibição] = 
 
 ## 9. Pendências e próximos passos
 
-- De 1996 a 2000, em 2002, 2004 e 2006 só há o campeão, e em 2003, 2005, 2007 e 2008 a tabela é sem os gols ou parcial, com 5 a 10 jogos. Resolveriam o arquivo do jornal Kuensel (kuenselonline.com) ou o arquivo da federação (bhutanfootball.org).
-- Sem autores dos gols e sem cartões de 2009 a 2026: a RSSSF não os dá e o ogol só tem os placares. As fichas de jogo do ogol, do soccerway ou do Facebook da BFF/BPL resolveriam.
-- 1986, 2009 e 2010: o mando não é conhecido (todos os jogos em Thimphu, e a lista da RSSSF põe o mesmo clube na frente nos dois jogos de 19 pares em 2009 e em 2010); 1986 também não tem as datas. A Kuensel da época resolveria.
-- O ogol não tem a National League de 2014 e está incompleto em 2017, 2018, 2019 e 2021; o 2016 tem o Paro United x Druk United em 03/06, um mês antes da 1ª rodada (a RSSSF dá o mesmo dia, e não há terceira fonte).
-- Identidade sem fonte depois da pesquisa de 24/12/2026 (onde se procurou está na docstring do clubes_<pais>.py): Samtse FC (2012/13) = Samtse FC (2024, 2025); Samtse FC (2001) à parte.
+- nenhuma
 
 ## 10. Arquivos e comandos
 
