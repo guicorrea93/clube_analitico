@@ -812,3 +812,1692 @@ PAI_DO_TURNO = {"BRA": {("RJ", "Taça Santos Dumont"): "Campeonato Carioca - Sé
                 # AFC, bloco 2 (29/12/2026)
                 "AUS": {("", "NSL Premiership"): "National Soccer League"},
                 "HKG": {("", "Hong Kong First Division Grand Final"): "Hong Kong First Division League"}}
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Revisão a fundo do inventário (30/12/2026): achados INVU1, INVU2, INVS, INVF, INVA, INVC, INVO e INVR de
+# docs/revisao/achados.csv e as decisões D-271 a D-284. As partes abaixo trocam as de mesmo (uf, filho) que já existiam
+# (as linhas partidas pela D-271 viram parte do pacote nos anos dele); o resto são as escolhas à mão da ordem de
+# importância (montar_inventario.py): a copa principal de cada país (D-274), a classe das internacionais (D-275), as
+# marcas que a coleta pula (D-273) e a ordem do MUNDO (D-276).
+REVISAO_PARTES = {
+    "HUN": [
+    ("", "Vidéki bajnokság (1924-1926)", "Nemzeti Bajnokság I",
+     "Edições de 1924-25 e 1925-26 do campeonato do interior, que viraram o mata-mata nacional com os campeões de "
+     "Budapeste; já no pacote hun-1 (fases Campeonato nacional e Final nacional).", True),
+    ],
+    "YUG": [
+    ("", "Hrvatsko-slovenska liga (1939-1940)", "Prva savezna liga",
+     "Grupo classificatório do campeonato iugoslavo de 1939-40, com clubes croatas e eslovenos (a edição de "
+     "1939-40 da linha CRO Prvenstvo Banovine Hrvatske u nogometu): os 3 primeiros iam à fase final. Já no pacote "
+     "yug-1 (grupo Hrvatsko-slovenačka Liga).", True),
+    ("", "Srpska liga (1939-1940)", "Prva savezna liga",
+     "Grupo classificatório do campeonato iugoslavo de 1939-40 (a edição de 1939-40 da linha SRB Srpska liga "
+     "(1939-1944)): os 3 primeiros iam à fase final. Já no pacote yug-1 (grupo Srpska Liga).", True),
+    ],
+    "ISR": [
+    ("", "Liga Leumit (1955-1999)", "Ligat ha'Al",
+     "1ª divisão israelense de 1955-56 a 1998-99, contada pela IFA no mesmo campeonato israelense; já no pacote "
+     "isr-1. A Liga Leumit de 2º nível, desde 1999-2000, é a linha Liga Leumit.", True),
+    ("", "Liga Alef (1949-1955)", "Ligat ha'Al",
+     "1ª divisão israelense de 1949-50 a 1954-55 (Israeli League em 1949-50), contada pela IFA no mesmo campeonato"
+     " israelense; já no pacote isr-1. A Liga Alef desde 1955-56 é a linha Liga Alef.", True),
+    ],
+    "LVA": [
+    ("", "Latvijas PSR futbola Augstākā līga (1991)", "Virslīga",
+     "Liga da RSS da Letônia de 1991, contada como título letão (RSSSF); já no pacote lva-1.", True),
+    ],
+    "ITA": [
+    ("", "Prima Divisione della CCI", "Serie A",
+     "Campeonato paralelo da Confederazione Calcistica Italiana na cisão de 1921-22; a FIGC conta o título da Pro "
+     "Vercelli como scudetto, ao lado do da Novese. Já no pacote ita-1 (edição 1921/22 (CCI)).", True),
+    ("", "Girone Finale", "Serie A",
+     "Fase final do campeonato italiano, que deu o título em várias edições até 1913 e em 1926-28; a FIGC conta "
+     "esses títulos como scudetti. Já no pacote ita-1.", True),
+    ("", "Finale della Lega Nord", "Serie A",
+     "Final da Lega Nord da Prima Divisione de 1922 a 1926, que apontava o finalista do Norte para a Finale "
+     "Nazionale. Já no pacote ita-1 (fase Liga Norte · Finais da Liga Norte).", True),
+    ("", "Campionato Centro-Meridionale", "Serie A",
+     "Seção Centro-Sul do campeonato italiano de 1912 a 1926; o campeão ia à Finale Nazionale. Já no pacote ita-1 "
+     "(fases Torneio do Centro-Sul e Liga Sul).", True),
+    ("", "Finale Nazionale", "Serie A",
+     "Final entre o campeão do Norte e o do Centro-Sul, que deu o título de 1913-14 a 1925-26; a FIGC conta os "
+     "títulos. Já no pacote ita-1 (fase Final nacional).", True),
+    ("", "Campionato Federale di Prima Categoria", "Serie A",
+     "Só a edição paralela de 1908, aberta a estrangeiros (Juventus), com o título anulado pela FIGC. O torneio de"
+     " mesmo nome de 1909 é a edição oficial (Pro Vercelli), já no pacote ita-1.", False),
+    ("", "Campionato Italiano di Prima Categoria", "Serie A",
+     "Só a edição paralela de 1909, só com italianos (Juventus), renegada pela federação. O torneio de mesmo nome "
+     "de 1908 é a edição oficial (Pro Vercelli), já no pacote ita-1.", False),
+    ],
+    "DEN": [
+    ("", "Provinsmesterskabsturneringen", "Landsfodboldturneringen",
+     "Fase provincial do campeonato dinamarquês: de 1913 a 1927 já está no pacote den-1 (fase Torneio provincial);"
+     " as edições de 1928 a 1931, torneio à parte e sem vaga, não estão.", True),
+    ],
+    "SWE": [
+    ("", "Allsvenskan play-off", "Allsvenskan",
+     "Play-off do título da Allsvenskan de 1982 a 1990; já no pacote swe-1 (fases Play-off).", True),
+    ("", "Mästerskapsserien", "Allsvenskan",
+     "Grupo do título da Allsvenskan em 1991 e 1992; já no pacote swe-1 (edições 'Allsvenskan e "
+     "Mästerskapsserien').", True),
+    ],
+    "LTU": [
+    ("KU", "Kauno apygardos pirmenybės", "Lietuvos futbolo pirmenybės",
+     "Grupo regional da apygarda de Kaunas no campeonato lituano (1924-1930): o campeão ia ao torneio final do "
+     "título. Já no pacote ltu-1 (fases Fase regional e Final regional).", True, ""),
+    ("KL", "Klaipėdos apygardos pirmenybės", "Lietuvos futbolo pirmenybės",
+     "Grupo regional da apygarda de Klaipėda no campeonato lituano (1924-1930): o campeão ia ao torneio final do "
+     "título. Já no pacote ltu-1 (fases Fase regional e Final regional).", True, ""),
+    ("SA", "Šiaulių apygardos pirmenybės", "Lietuvos futbolo pirmenybės",
+     "Grupo regional da apygarda de Šiauliai no campeonato lituano (1925-1930): o campeão ia ao torneio final do "
+     "título. Já no pacote ltu-1 (fases Fase regional e Final regional).", True, ""),
+    ],
+    "RUS": [
+    ("", "Pervenstvo RSFSR po futbolu sredi klubnykh komand", "Pervenstvo RSFSR po futbolu sredi KFK",
+     "Título de campeão da RSFSR dos clubes de mestres, disputado nas zonas russas da liga soviética (linhas URS "
+     "Pervaya liga SSSR e Vtoraya liga SSSR) e num torneio final. Os jogos das zonas ficam no pacote dessas linhas"
+     " URS. O pacote do pai só leva o título (e o torneio final). Fica ligado ao campeonato da república, que deu "
+     "o título em 1948-1959 e correu à parte, num nível abaixo, em 1976-1991.", False),
+    ],
+    "ARM": [
+    ("", "Haykakan KhSH futboli arrajnutyun (zona Armenii vtoroi nizshei ligi)", "Haykakan KhSH futboli arrajnutyun",
+     "Título de campeão da RSS da Armênia dado ao primeiro da II Zona (só clubes armênios) da Vtoraya nizshaya "
+     "liga soviética em 1990 e 1991. Os jogos ficam no pacote da linha URS Vtoraya nizshaya liga SSSR, e o pacote "
+     "do pai só leva o título.", False),
+    ],
+    "KAZ": [
+    ("", "Chempionat Kazakhskoi SSR (zona Kazakhstana klassa B i vtoroi ligi)", "Chempionat Kazakhskoi SSR",
+     "Título de campeão da RSS do Cazaquistão dado ao primeiro da zona cazaque da liga soviética (Classe B em "
+     "1968-1970 e zona 8 da Segunda Liga em 1982-1991). Os jogos ficam no pacote das linhas URS Pervaya liga SSSR "
+     "e Vtoraya liga SSSR, e o pacote do pai só leva o título.", False),
+    ],
+    "FIN": [
+    ("", "Mestaruussarja", "Jalkapalloliiga",
+     "1ª divisão finlandesa de 1930 a 1989. Não houve unificação formal, mas o SPL e a RSSSF contam os títulos "
+     "numa lista só, e o pacote fin-1 já os tem como edições.", True),
+    ("", "Jalkapallon SM-kilpailu (cup)", "Jalkapalloliiga",
+     "Campeonato finlandês do SPL decidido em mata-mata (1908-1929, 1940 e 1942); os vencedores são campeões "
+     "finlandeses na lista do SPL. No pacote fin-1, já são edições.", True),
+    ("", "Jalkapallon SM-kilpailu (1945-1948)", "Jalkapalloliiga",
+     "Fase final entre os clubes do SPL e do TUL que deu o título finlandês de 1945 a 1947; em 1948 o título saiu "
+     "de uma liga única de outono com os clubes das duas (RSSSF). No pacote fin-1, já são edições.", True),
+    ],
+    "PER": [
+    ("", "Copa Federación", "Supercopa Peruana",
+     "II edição da Supercopa Peruana na contagem da Wikipédia em espanhol (campeão do Descentralizado 2011 x "
+     "campeão do Torneo del Inca 2011). No pacote per-supercopa, já é a edição de 2012.", True),
+    ("", "División Intermedia (1984-1985)", "Liga 2",
+     "2º nível entre a Primera e a Segunda División em 1984 e 1985. No pacote per-2, já são as edições 1984 "
+     "Intermedia e 1985 Intermedia; 1986-1987 ficam na linha División Intermedia (ajuste do per-2).", True),
+    ("", "Copa Perú (2006-2024)", "Liga 3",
+     "Etapa Nacional da Copa Perú de 2006 a 2024, o 3º nível da época. No pacote per-3 (3º nível de cada época), "
+     "já são as edições (o mata-mata da Etapa Nacional, sem as etapas de baixo).", True),
+    ("", "Torneo Apertura", "Liga 1",
+     "Turno ou título interno (Liga 1); não é campeonato à parte. No pacote per-1, já está como edição ou como "
+     "fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo Clausura", "Liga 1",
+     "Turno ou título interno (Liga 1); não é campeonato à parte. No pacote per-1, já está como edição ou como "
+     "fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo de Verano", "Liga 1",
+     "Turno ou título interno (Liga 1); não é campeonato à parte. No pacote per-1, já está como edição ou como "
+     "fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Fase 1 (Liga 1)", "Liga 1",
+     "Turno ou título interno (Liga 1); não é campeonato à parte. No pacote per-1, já está como edição ou como "
+     "fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Fase 2 (Liga 1)", "Liga 1",
+     "Turno ou título interno (Liga 1); não é campeonato à parte. No pacote per-1, já está como edição ou como "
+     "fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo Regional", "Liga 1",
+     "Turno ou título interno (Liga 1); não é campeonato à parte. No pacote per-1, já está como edição ou como "
+     "fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo Plácido Galindo", "Liga 1",
+     "Turno ou título interno (Liga 1); não é campeonato à parte. No pacote per-1, já está como edição ou como "
+     "fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ],
+    "ARG": [
+    ("", "Trofeo de Campeones de la Superliga", "Trofeo de Campeones de la Liga Profesional",
+     "Edição de 2019 (Racing x Tigre) da mesma decisão entre os campeões da temporada, antes da troca da Superliga"
+     " pela LPF; decisão do Guilherme de 30/12/2026 (D-284). No pacote arg-trofeo-campeones, já é a edição de "
+     "2019.", True),
+    ("", "División Intermedia", "Primera Nacional",
+     "2º nível da AAF de 1911 a 1926 (Intermedia, com as edições das ligas rivais FAF e AAm). No pacote arg-2 (2º "
+     "nível de cada época), já são edições.", True),
+    ("", "División Intermedia (1927-1932)", "Primera B Metropolitana",
+     "3º nível da AFA de 1927 a 1932, abaixo da Primera División B. No pacote arg-3 (3º nível de cada época), já "
+     "são edições.", True),
+    ("", "Primera C Metropolitana (1900-1910 e 1933-1985)", "Primera B Metropolitana",
+     "Os anos de 3º nível da linhagem da Primera C (Tercera División, Primera Amateur, Segunda e Primera C). No "
+     "pacote arg-3 (3º nível de cada época), já são edições; a Primera C Metropolitana fica com os anos de 4º "
+     "nível.", True),
+    ("", "Copa de Honor (1936)", "Primera División",
+     "Turno ou título interno (Primera División); não é campeonato à parte. No pacote arg-1, já está como edição "
+     "ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Copa Campeonato (1936)", "Primera División",
+     "Turno ou título interno (Primera División); não é campeonato à parte. No pacote arg-1, já está como edição "
+     "ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo Apertura", "Primera División",
+     "Turno ou título interno (Primera División); não é campeonato à parte. No pacote arg-1, já está como edição "
+     "ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo Clausura", "Primera División",
+     "Turno ou título interno (Primera División); não é campeonato à parte. No pacote arg-1, já está como edição "
+     "ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo Inicial", "Primera División",
+     "Turno ou título interno (Primera División); não é campeonato à parte. No pacote arg-1, já está como edição "
+     "ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo Final", "Primera División",
+     "Turno ou título interno (Primera División); não é campeonato à parte. No pacote arg-1, já está como edição "
+     "ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ],
+    "PAR": [
+    ("", "Primera División C (Paraguay) (1939-1996)", "Primera División B (Paraguay)",
+     "Os anos de 3º nível da linhagem da Primera C (Tercera División 1939-1951 e Segunda de Ascenso 1952-1996). No"
+     " pacote par-3 (3º nível de cada época), já são edições; a Primera División C (Paraguay) fica com os anos de "
+     "4º nível, desde 1997.", True),
+    ("", "Torneo Apertura (Paraguay)", "Primera División de Paraguay",
+     "Turno ou título interno (Primera División de Paraguay); não é campeonato à parte. No pacote par-1, já está "
+     "como edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo Clausura (Paraguay)", "Primera División de Paraguay",
+     "Turno ou título interno (Primera División de Paraguay); não é campeonato à parte. No pacote par-1, já está "
+     "como edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ],
+    "CHI": [
+    ("", "Tercera División A de Chile (1981-2011)", "Segunda División Profesional de Chile",
+     "Os anos de 3º nível da Tercera División (Tercera A desde 2009), a mesma competição de hoje no 4º nível. No "
+     "pacote chi-3 (3º nível de cada época), já são edições.", True),
+    ("", "Serie B Profesional", "Primera B de Chile",
+     "2º nível profissional de 1935 a 1941 (Sección Profesional). No pacote chi-2, já são as 6 edições.", True),
+    ("", "División de Honor Amateur (DIVHA)", "Primera B de Chile",
+     "2º nível de 1943 a 1951 (División de Ascenso 1943-1948 e DIVHA 1949-1951, da Asociación de Fútbol de "
+     "Santiago, pela RSSSF). No pacote chi-2, já são edições.", True),
+    ("", "Torneo de Apertura de la Primera División de Chile", "Primera División de Chile",
+     "Turno ou título interno (Primera División de Chile); não é campeonato à parte. No pacote chi-1, já está como"
+     " edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo de Clausura de la Primera División de Chile", "Primera División de Chile",
+     "Turno ou título interno (Primera División de Chile); não é campeonato à parte. No pacote chi-1, já está como"
+     " edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo de Transición de la Primera División de Chile", "Primera División de Chile",
+     "Turno ou título interno (Primera División de Chile); não é campeonato à parte. No pacote chi-1, já está como"
+     " edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ],
+    "VEN": [
+    ("", "Segunda División B de Venezuela", "Tercera División de Venezuela",
+     "3º nível de 2006/07 a 2011/12. No pacote ven-3 (3º nível de cada época), já são as 6 edições.", True),
+    ("", "Torneo Aspirantes de Venezuela (1999-2005)", "Tercera División de Venezuela",
+     "Torneio amador de acesso, 3º nível de 1999/00 a 2005/06. No pacote ven-3, já são as 7 edições; 1990-1995 "
+     "ficam na linha Torneo Aspirantes de Venezuela (ajuste do ven-3).", True),
+    ("", "Segunda División amateur de Venezuela (1944)", "Segunda División de Venezuela",
+     "2º nível da era amadora em 1944 (clubes de Caracas). No pacote ven-2, já é a edição de 1944; 1939 fica na "
+     "linha Segunda División amateur de Venezuela (ajuste do ven-2).", True),
+    ("", "Torneo Apertura (Primera División de Venezuela)", "Primera División de Venezuela",
+     "Turno ou título interno (Primera División de Venezuela); não é campeonato à parte. No pacote ven-1, já está "
+     "como edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo Clausura (Primera División de Venezuela)", "Primera División de Venezuela",
+     "Turno ou título interno (Primera División de Venezuela); não é campeonato à parte. No pacote ven-1, já está "
+     "como edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ],
+    "ECU": [
+    ("", "Copa Ecuador (1970)", "Copa Ecuador",
+     "Edição única de 1970 (torneio de 3 clubes); a FEF diz que não tem vínculo com a Copa Ecuador atual, mas o "
+     "pacote ecu-copa a conta como edição. No pacote ecu-copa, já é a edição de 1970.", True),
+    ("", "Torneo Apertura", "Serie A",
+     "Turno ou título interno (Serie A); não é campeonato à parte. No pacote ecu-1, já está como edição ou como "
+     "fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo Clausura", "Serie A",
+     "Turno ou título interno (Serie A); não é campeonato à parte. No pacote ecu-1, já está como edição ou como "
+     "fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ],
+    "BOL": [
+    ("", "Torneo Apertura (Bolivia)", "División Profesional del Fútbol Boliviano",
+     "Turno ou título interno (División Profesional del Fútbol Boliviano); não é campeonato à parte. No pacote "
+     "bol-1, já está como edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo Clausura (Bolivia)", "División Profesional del Fútbol Boliviano",
+     "Turno ou título interno (División Profesional del Fútbol Boliviano); não é campeonato à parte. No pacote "
+     "bol-1, já está como edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo de Adecuación (Bolivia)", "División Profesional del Fútbol Boliviano",
+     "Turno ou título interno (División Profesional del Fútbol Boliviano); não é campeonato à parte. No pacote "
+     "bol-1, já está como edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ],
+    "COL": [
+    ("", "Torneo Apertura (Categoría Primera A)", "Categoría Primera A",
+     "Turno ou título interno (Categoría Primera A); não é campeonato à parte. No pacote col-1, já está como "
+     "edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo Finalización (Categoría Primera A)", "Categoría Primera A",
+     "Turno ou título interno (Categoría Primera A); não é campeonato à parte. No pacote col-1, já está como "
+     "edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo I (Categoría Primera B)", "Categoría Primera B",
+     "Turno ou título interno (Categoría Primera B); não é campeonato à parte. No pacote col-2, já está como "
+     "edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo II (Categoría Primera B)", "Categoría Primera B",
+     "Turno ou título interno (Categoría Primera B); não é campeonato à parte. No pacote col-2, já está como "
+     "edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ],
+    "URU": [
+    ("", "Torneo Apertura (Uruguay)", "Primera División de Uruguay",
+     "Turno ou título interno (Primera División de Uruguay); não é campeonato à parte. No pacote uru-1, já está "
+     "como edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo Clausura (Uruguay)", "Primera División de Uruguay",
+     "Turno ou título interno (Primera División de Uruguay); não é campeonato à parte. No pacote uru-1, já está "
+     "como edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ("", "Torneo Intermedio (Uruguay)", "Primera División de Uruguay",
+     "Turno ou título interno (Primera División de Uruguay); não é campeonato à parte. No pacote uru-1, já está "
+     "como edição ou como fase (edicoes.csv ou a coluna fase do partidas.csv).", True),
+    ],
+    "COD": [
+    ("", "Coupe du Congo (1964-1997)", "Linafoot Ligue 1",
+     "É a Coupe du Congo/Zaïre de 1964 a 1989 e de 1992 a 1997, quando ela foi o campeonato nacional entre os "
+     "campeões regionais: o pacote cod-1 e a RSSSF contam essas edições como títulos de campeonato, e a RSSSF "
+     "também na lista da copa (títulos de campeonato e de copa ao mesmo tempo).", True),
+    ],
+    "ERI": [
+    ("MA", "Maekel League (1994-2023)", "Eritrean Premier League",
+     "São as edições da liga da Zona Central (Zoba Maekel, Asmara) de 1994/95 a 2023 que valeram como o campeonato"
+     " da Eritreia: o pacote eri-1 e a RSSSF as contam como títulos nacionais. Fica de fora a de 2006, quando o "
+     "título saiu do National Championship entre as regiões.", True, ""),
+    ],
+    "CTA": [
+    ("BGF", "Ligue de Football de Bangui (1968-2024)", "Super Ligue",
+     "São os anos em que a liga da cidade de Bangui foi o campeonato da República Centro-Africana: o Championnat "
+     "National de 1968 a 2006, só com clubes de Bangui, e a 1ª divisão da Ligue de Bangui de 2008 a 2024/25. O "
+     "pacote cta-1 conta esses anos como títulos nacionais, como a lista da RSSSF.", True, ""),
+    ],
+    "MLI": [
+    ("BKO", "Championnat du District de Bamako (1966-1979)", "Ligue 1",
+     "São os anos de 1966 a 1979, quando o título do Mali era disputado só entre os clubes de Bamako "
+     "('apparently', RSSSF): o pacote mli-1 conta essas 12 edições como Championnat de Bamako, títulos da Ligue 1.", True, ""),
+    ],
+    "BDI": [
+    ("BM", "Championnat de la Fédération de Football de Bujumbura (2001-2004)", "Burundi Ligue A",
+     "São as edições de 2001, 2003 e 2004, quando a liga de Bujumbura foi o 1º nível do Burundi: o pacote bdi-1 as"
+     " conta como campeonato nacional (a de 2003 foi interrompida, sem campeão).", True, ""),
+    ],
+    "LES": [
+    ("", "Lesotho Independence Cup (1999)", "Lesotho Premier League",
+     "É a edição de outubro de 1999 da Independence Cup (grupo dos 4 primeiros), que foi o 'Championship Playoff' "
+     "da liga de 1999 (RSSSF): o pacote les-1 a conta como a fase final dessa edição (decisão do Guilherme de "
+     "23/12/2026).", True),
+    ],
+    "HKG": [
+    ("", "Hong Kong First Division League (1908-2013)", "Hong Kong Premier League",
+     "Era de topo da Hong Kong First Division League (1908-09 a 2013-14), o campeonato de Hong Kong antes da "
+     "Premier League; o pacote hkg-1 conta essas 103 temporadas no Campeonato Honconguês (a liga segue no 2º nível"
+     " desde 2014-15, em linha própria).", True),
+    ],
+    "IND": [
+    ("", "Indian Football League (2007-2021)", "Indian Super League",
+     "A I-League no 1º nível, de 2007/08 a 2021/22 (dividido com a ISL desde 2017/18); o pacote ind-1 conta essas "
+     "15 temporadas no Campeonato Indiano. Desde 2022/23 a liga segue no 2º nível, em linha própria.", True),
+    ],
+    "SRI": [
+    ("", "Sri Lanka Champions League (1985-2018)", "Sri Lanka Super League",
+     "A liga da FFSL no 1º nível, de 1985 a 2018/19 (Colombo Football League, Bristol League, Premier League e "
+     "Champions League); o pacote sri-1 conta essas 34 temporadas no Campeonato Cingalês. Desde 2022 a liga segue "
+     "no 2º nível, em linha própria.", True),
+    ],
+    "SGP": [
+    ("", "Singapore Football League Division One (1975-1987)", "Singapore Premier League",
+     "A NFL Division One no 1º nível, de 1975 a 1987, antes da FAS Premier League; o pacote sgp-1 conta essas 13 "
+     "temporadas no Campeonato Singapuriano. Desde 1988 a liga segue no 2º nível, em linha própria.", True),
+    ],
+    "IRN": [
+    ("", "Azadegan League (1991-2000)", "Persian Gulf Pro League",
+     "A Azadegan League no 1º nível, de 1991/92 a 2000/01, antes da Iran Pro League; o pacote irn-1 conta essas 10"
+     " temporadas no campeonato iraniano. Desde 2001/02 a liga segue no 2º nível, em linha própria.", True),
+    ],
+    "AFG": [
+    ("KAB", "Kabul A Division Football League (1946-2006)", "Afghanistan Champions League",
+     "A liga da cidade de Cabul (Kabul City League na RSSSF) como 1º nível de fato do país, de 1946 a 2006; o "
+     "pacote afg-1 conta as 18 temporadas com campeão conhecido no Campeonato Afegão. Desde 2007 a liga segue num "
+     "nível de baixo, em linha própria.", True, ""),
+    ("KAB", "Kabul Premier League (2007-2011)", "Afghanistan Champions League",
+     "A liga de Cabul como 1º nível de fato do país, de 2007 a 2011, antes da Afghan Premier League; o pacote "
+     "afg-1 conta as 4 temporadas com campeão (2007 e 2009 a 2011) no Campeonato Afegão. Desde 2012 a liga segue "
+     "no 3º nível, em linha própria.", True, ""),
+    ],
+    "BAN": [
+    ("DHA", "Dhaka First Division League (1948-1991)", "Bangladesh Football League",
+     "A liga de Dhaka como 1º nível de fato do Paquistão Oriental e de Bangladesh, de 1948 a 1991/92; o pacote "
+     "ban-1 conta essas 42 temporadas no Campeonato Bangladês. A liga seguiu no 2º nível de 1993 a 2006, em linha "
+     "própria.", True, ""),
+    ],
+    "BHU": [
+    ("15", "Thimphu League (1986-2011)", "Bhutan Premier League",
+     "A liga de Thimphu (A-Division) como 1º nível de fato do Butão, em 1986 e de 1996 a 2011; o pacote bhu-1 "
+     "conta essas 17 temporadas no Campeonato Butanês. Desde 2012 a liga segue num nível de baixo, em linha "
+     "própria.", True, ""),
+    ],
+    "PHI": [
+    ("", "Philippines Football League Finals Series (2017)", "Philippines Football League",
+     "Mata-mata dos 4 primeiros que decidiu o campeão da PFL de 2017; o pacote phi-1 conta esses jogos dentro da "
+     "edição de 2017. A edição de 2025, à parte e sem dar o título, fica em linha própria.", True),
+    ],
+    "LAO": [
+    ("", "National Games Football Tournament (2000)", "Lao League 1",
+     "O torneio de futebol dos 6º Jogos Nacionais (Vientiane, novembro de 2000), que a RSSSF e o pacote lao-1 "
+     "contam como o campeonato do país de 2000. As outras edições ficam em linha própria.", True),
+    ],
+    "KSA": [
+    ("WES", "Western Region League (1957-1960)", "His Majesty's League",
+     "A liga da Região Ocidental que, de 1957/58 a 1960/61, foi a própria fase nacional, por pontos: as 4 "
+     "primeiras edições do His Majesty's League (comissão de documentação da SAFF, Al-Jazirah de 09/08/2026), que "
+     "o pacote ksa-1 conta no campeonato saudita. De 1961/62 a 1973/74 a liga foi a fase regional, em linha "
+     "própria.", True, ""),
+    ],
+    "BAH": [
+    ("NP", "New Providence Football League", "BFA Senior League",
+     "Liga da ilha de New Providence: de 1990-91 a 2007, a fase classificatória da final nacional da BFA, e em "
+     "2008-09 renomeada BFA Senior League (RSSSF); os anos em que foi o topo do país (1954 a 1989-90) são linha "
+     "própria, a New Providence Football League (1954-1990), D-281.", False, ""),
+    ],
+    "VIR": [
+    ("STX", "St. Croix Soccer League", "U.S. Virgin Islands Premier League",
+     "Liga da ilha de Saint Croix que, desde 1997-98, manda os 2 primeiros ao quadrangular final da USVISA, que dá"
+     " o título nacional; é fase classificatória do título (o pacote vir-1 conta só a fase final); os anos antes "
+     "de 1997-98 são linha própria, a St. Croix Soccer League (1968-1997), D-281.", False, ""),
+    ("STT", "St. Thomas and St. John Soccer League", "U.S. Virgin Islands Premier League",
+     "Liga das ilhas de Saint Thomas e Saint John que, desde 1997-98, manda os 2 primeiros ao quadrangular final "
+     "da USVISA, que dá o título nacional; é fase classificatória do título (o pacote vir-1 conta só a fase "
+     "final); os anos antes de 1997-98 são linha própria, a St. Thomas and St. John Soccer League (1971-1997), "
+     "D-281.", False, ""),
+    ],
+    "NZL": [
+    ("", "Central League (1970-2020)", "Northern League",
+     "Grupo Central League do pacote nzl-2 (ligas regionais da Nova Zelândia, 2º nível, cujo slug está na linha "
+     "Northern League): 1970-1999 e 2005-2020 (1978-1979 só a tabela). O título é da Central League, não da "
+     "Northern; os anos que faltam (1968-1969) ficam na linha Central League.", True),
+    ("", "Central League (2022-2026)", "New Zealand National League",
+     "Fase regional da National League desde 2022: grupo Central League da fase regional do pacote nzl-1 (3 vagas "
+     "na fase de campeonato). O título é regional, mas os jogos já estão no nzl-1. 2021 é lacuna de pacote.", True),
+    ("", "Southern League (1970-2019)", "Northern League",
+     "Grupos Southern League, Southern League Norte e Sul e a decisão no pacote nzl-2 (2º nível, slug na linha "
+     "Northern League) de 1970 a 1999 (jogos desde 1980), e a 2ª fase Southern League de 2018-2019. O título é da "
+     "Southern League; 1968-1969 ficam na linha Southern League.", True),
+    ("", "Southern League (2022-2026)", "New Zealand National League",
+     "Fase regional da National League desde 2022: grupo Southern League da fase regional do pacote nzl-1 (2 vagas"
+     " na fase de campeonato). O título é regional, mas os jogos já estão no nzl-1. 2021 é lacuna de pacote.", True),
+    ("", "NRFL Championship (2021-2026)", "Northern League",
+     "Grupo NRFL Championship do pacote nzl-2 (2º nível, slug na linha Northern League) de 2021 a 2026. 1965-2020 "
+     "ficam na linha NRFL Championship.", True),
+    ("", "Central League 2", "Northern League",
+     "Grupo Central League 2 do pacote nzl-2 (2º nível, slug na linha Northern League) desde a criação, em 2025.", True),
+    ("CAN", "Canterbury Premiership League", "Northern League",
+     "Grupo Mainland Premier League (1998-2021, com jogos) e Canterbury Premier League (2023-2025, só a tabela) do"
+     " pacote nzl-2 (2º nível, slug na linha Northern League). 2022, 2026 e os jogos de 2023-2025 são ajuste do "
+     "nzl-2.", True, ""),
+    ("NSN", "Nelson Bays Premiership League (2023-2025)", "Northern League",
+     "Grupo Nelson Premiership do pacote nzl-2 (2º nível, slug na linha Northern League): tabela final e campeão "
+     "de 2023 a 2025, sem jogos. Os jogos e 2026 em diante são ajuste do nzl-2; os anos até 2022 ficam na linha "
+     "Nelson Bays Premiership League.", True, ""),
+    ("SOU", "FootballSouth Premier League", "Northern League",
+     "Grupo Football South Premier League do pacote nzl-2 (2º nível, slug na linha Northern League) em todas as "
+     "temporadas de 2000 a 2026, com a 2ª fase Football South Championship de 2018, 2019 e 2021.", True, ""),
+    ("CAP", "Capital Premier (2000-2004)", "Northern League",
+     "Grupo Capital Premier League do pacote nzl-2 (slug na linha Northern League) de 2000 a 2004, anos de 2º "
+     "nível sem a Central League. Os anos de 3º nível ficam na linha Capital Premier.", True, ""),
+    ("CAP", "Capital Premier (2021-2024)", "Northern League",
+     "Grupo Capital Premier League do pacote nzl-2 (slug na linha Northern League) de 2021 a 2024, anos de 2º "
+     "nível abaixo da Central League (1ª fase da National League).", True, ""),
+    ("CEN", "Central Federation League (2000-2004)", "Northern League",
+     "Grupo Central Federation League do pacote nzl-2 (slug na linha Northern League) de 2000 a 2004, anos de 2º "
+     "nível sem a Central League. Os anos de 3º nível ficam na linha Central Federation League.", True, ""),
+    ("CEN", "Central Federation League (2021-2024)", "Northern League",
+     "Grupo Central Federation League do pacote nzl-2 (slug na linha Northern League) de 2021 a 2024, anos de 2º "
+     "nível abaixo da Central League.", True, ""),
+    ],
+    "NCL": [
+    ("ILE", "Championnat des Îles", "Super Ligue",
+     "Fase classificatória das ilhas para o título de 2001 a 2011 (fase nacional até 2001, playoff com o campeão "
+     "da Grande Terre de 2002 a 2011), como a Division d'Honneur de Grande Terre. O pacote ncl-1 não tem esses "
+     "jogos: ajuste do ncl-1, ou fora, a revisão decide. SUBSTITUI a entrada atual de PARTES (que liga esta linha "
+     "à Promotion d'Honneur).", False, ""),
+    ("ILE", "Championnat des Îles (2012-2026)", "Promotion d'Honneur",
+     "Grupo das ilhas (Lifou, Maré, Ouvéa) no 2º nível desde 2012; o vencedor vai ao acesso à Super Ligue. O "
+     "pacote ncl-2 o tem como grupo: jogos em 2014, 2016-2018, 2020, 2022 e 2026, e só o promovido ou o campeão em"
+     " 2013, 2015, 2019 e 2023. 2012 e os anos sem jogos são ajuste do ncl-2.", True, ""),
+    ("LIF", "Championnat de Lifou (2022-2026)", "Promotion d'Honneur",
+     "Grupo PH Lifou da Promotion d'Honneur no pacote ncl-2 desde 2022 (jogos em 2022 e 2026). 2023-2025 são "
+     "ajuste do ncl-2; os anos até 2021 ficam na linha Championnat de Lifou.", True, ""),
+    ("MAR", "Championnat de Maré (2022-2026)", "Promotion d'Honneur",
+     "Grupo PH Maré da Promotion d'Honneur no pacote ncl-2 desde 2022 (jogos em 2026; em 2022 só os nomes dos "
+     "clubes). 2023-2025 são ajuste do ncl-2; os anos até 2021 ficam na linha Championnat de Maré.", True, ""),
+    ("OUV", "Championnat d'Ouvéa (2022-2026)", "Promotion d'Honneur",
+     "Grupo PH Ouvéa da Promotion d'Honneur no pacote ncl-2 desde 2022 (jogos em 2026 e a tabela de 2022). "
+     "2023-2025 são ajuste do ncl-2; os anos até 2021 ficam na linha Championnat d'Ouvéa.", True, ""),
+    ],
+    "VAN": [
+    ("", "Vanuatu Club Championship", "VFF Champions League",
+     "Decisão do título geral entre o campeão nacional e o de Port Vila nos anos sem os clubes de Port Vila no "
+     "nacional (2016, 2018, 2019). O pacote van-1 a conta como fase 'Desempate do título' dessas edições.", True),
+    ],
+}
+for _pais, _novas in REVISAO_PARTES.items():
+    _atuais = PARTES.setdefault(_pais, [])
+    for _nova in _novas:
+        _atuais[:] = [_p for _p in _atuais if (_p[0], _p[1]) != (_nova[0], _nova[1])] + [_nova]
+
+# turnos que viraram parte (INVU2-005) e o pai novo do Grand Final de Hong Kong (INVA-001)
+PAI_DO_TURNO["RUS"].pop(("", "Pervenstvo RSFSR po futbolu sredi klubnykh komand"), None)
+PAI_DO_TURNO["HKG"][("", "Hong Kong First Division Grand Final")] = "Hong Kong First Division League (1908-2013)"
+
+# pacotes que existiam sem linha ligada (INVS)
+SLUGS.setdefault("VEN", {})[("", "Supercopa de Venezuela")] = "ven-supercopa"
+SLUGS.setdefault("CHI", {})[("", "Supercopa de Chile")] = "chi-supercopa"
+SLUGS.setdefault("CHI", {})[("", "Copa de la Liga de Chile")] = "chi-copa-liga"
+SLUGS.setdefault("COL", {})[("", "Superliga de Colombia")] = "col-supercopa"
+SLUGS.setdefault("ECU", {})[("", "Supercopa Ecuador")] = "ecu-supercopa"
+SLUGS.setdefault("URU", {})[("", "Supercopa Uruguaya")] = "uru-supercopa"
+SLUGS.setdefault("PER", {})[("", "Copa Bicentenario")] = "per-copa-bicentenario"
+SLUGS.setdefault("PER", {})[("", "Copa de la Liga")] = "per-copa-liga"
+SLUGS.setdefault("PER", {})[("", "Torneo del Inca")] = "per-torneo-inca"
+SLUGS.setdefault("PER", {})[("", "Supercopa Peruana")] = "per-supercopa"
+SLUGS.setdefault("PAR", {})[("", "Supercopa Paraguay")] = "par-supercopa"
+SLUGS.setdefault("ARG", {})[("", "Copa de la Superliga")] = "arg-copa-superliga"
+SLUGS.setdefault("BOL", {})[("", "Copa Bolivia")] = "bol-copa-liga"
+SLUGS.setdefault("BOL", {})[("", "Torneo Play Off de la Liga")] = "bol-torneo-play-off"
+
+# D-274: a copa nacional da camada 3, por país: (uf, nome) da linha; sem entrada, o país fica sem copa na camada 3
+COPA_PRINCIPAL = {
+    "ENG": ("", "FA Cup"),
+    "ITA": ("", "Coppa Italia"),
+    "ESP": ("", "Copa del Rey"),
+    "GER": ("", "DFB-Pokal"),
+    "GDR": ("", "FDGB-Pokal"),
+    "FRA": ("", "Coupe de France"),
+    "POR": ("", "Taça de Portugal"),
+    "BEL": ("", "Beker van België"),
+    "NED": ("", "KNVB Beker"),
+    "TUR": ("", "Türkiye Kupası"),
+    "GRE": ("", "Kypello Elladas"),
+    "CZE": ("", "Pohár FAČR"),
+    "TCH": ("", "Československý pohár"),
+    "POL": ("", "Puchar Polski"),
+    "NOR": ("", "Norgesmesterskapet i fotball"),
+    "DEN": ("", "Landspokalturneringen"),
+    "CYP": ("", "Kypello Kyprou"),
+    "SUI": ("", "Schweizer Cup"),
+    "AUT": ("", "ÖFB-Cup"),
+    "HUN": ("", "Magyar Kupa"),
+    "CRO": ("", "Hrvatski nogometni kup"),
+    "SWE": ("", "Svenska Cupen"),
+    "SCO": ("", "Scottish Cup"),
+    "ROU": ("", "Cupa României"),
+    "UKR": ("", "Kubok Ukrainy"),
+    "AZE": ("", "Azərbaycan Kuboku"),
+    "ISR": ("", "Gvia HaMedina"),
+    "SVN": ("", "Pokal Nogometne zveze Slovenije"),
+    "SVK": ("", "Slovenský pohár"),
+    "BUL": ("", "Kupa na Bulgaria"),
+    "SRB": ("", "Kup Srbije"),
+    "YUG": ("", "Kup maršala Tita"),
+    "RUS": ("", "Kubok Rossii po futbolu"),
+    "URS": ("", "Kubok SSSR po futbolu"),
+    "ISL": ("", "Mjólkurbikarinn"),
+    "IRL": ("", "FAI Cup"),
+    "ARM": ("", "Hayastani Gavat"),
+    "LVA": ("", "Latvijas kauss"),
+    "BIH": ("", "Kup Bosne i Hercegovine"),
+    "KVX": ("", "Kupa e Kosovës"),
+    "FIN": ("", "Suomen Cup"),
+    "KAZ": ("", "Qazaqstan Kubogy"),
+    "MDA": ("", "Cupa Moldovei"),
+    "FRO": ("", "Løgmanssteypið"),
+    "ALB": ("", "Kupa e Shqipërisë"),
+    "MKD": ("", "Kup na Makedonija"),
+    "BLR": ("", "Kubak Belarusi"),
+    "LTU": ("", "LFF taurė"),
+    "GIB": ("", "Rock Cup"),
+    "AND": ("", "Copa Constitució"),
+    "MLT": ("", "Maltese FA Trophy"),
+    "EST": ("", "Eesti karikas"),
+    "GEO": ("", "Sakartvelos Tasi"),
+    "NIR": ("", "Irish Cup"),
+    "LUX": ("", "Coupe de Luxembourg"),
+    "MNE": ("", "Kup Crne Gore"),
+    "WAL": ("", "Welsh Cup"),
+    "SMR": ("", "Coppa Titano"),
+    "LIE": ("", "Liechtensteiner Cup"),
+    "ARG": ("", "Copa Argentina"),
+    "BRA": ("", "Copa do Brasil"),
+    "CHI": ("", "Copa Chile"),
+    "COL": ("", "Copa Colombia"),
+    "ECU": ("", "Copa Ecuador"),
+    "PAR": ("", "Copa Paraguay"),
+    "URU": ("", "Copa AUF Uruguay"),
+    "VEN": ("", "Copa Venezuela"),
+    "ALG": ("", "Coupe d'Algérie"),
+    "ANG": ("", "Taça de Angola"),
+    "BDI": ("", "Coupe du Président de la République"),
+    "BEN": ("", "Coupe du Bénin"),
+    "BFA": ("", "Coupe du Faso"),
+    "BOT": ("", "Botswana FA Challenge Cup"),
+    "CGO": ("", "Coupe du Congo"),
+    "CHA": ("", "Coupe du Tchad"),
+    "CIV": ("", "Coupe de Côte d'Ivoire"),
+    "CMR": ("", "Coupe du Cameroun"),
+    "COD": ("", "Coupe du Congo"),
+    "COM": ("", "Coupe des Comores"),
+    "CPV": ("", "Taça Nacional de Cabo Verde"),
+    "CTA": ("", "Coupe de Centrafrique"),
+    "DJI": ("", "Coupe de Djibouti"),
+    "EGY": ("", "Egypt Cup"),
+    "EQG": ("", "Copa de S.E. el Presidente de la República"),
+    "ERI": ("", "Eritrean Cup"),
+    "ETH": ("", "Ethiopian Cup"),
+    "GAB": ("", "Coupe du Gabon Interclubs"),
+    "GAM": ("", "GFF Cup"),
+    "GHA": ("", "Ghana FA Cup"),
+    "GNB": ("", "Taça Nacional da Guiné-Bissau"),
+    "GUI": ("", "Coupe de Guinée"),
+    "KEN": ("", "FKF Cup"),
+    "LBR": ("", "Liberian FA Cup"),
+    "LBY": ("", "Libyan Cup"),
+    "LES": ("", "Lesotho Independence Cup"),
+    "MAD": ("", "Coupe de Madagascar"),
+    "MAR": ("", "Coupe du Trône"),
+    "MLI": ("", "Coupe du Mali"),
+    "MOZ": ("", "Taça de Moçambique"),
+    "MRI": ("", "MFA Cup"),
+    "MTN": ("", "Coupe du Président de la République"),
+    "MWI": ("", "FAM Cup"),
+    "NAM": ("", "NFA Cup"),
+    "NGA": ("", "Federation Cup"),
+    "NIG": ("", "Coupe du Niger"),
+    "RSA": ("", "Nedbank Cup"),
+    "RWA": ("", "Rwanda Peace Cup"),
+    "SDN": ("", "Sudan Cup"),
+    "SEN": ("", "Coupe du Sénégal"),
+    "SEY": ("", "Seychelles FA Cup"),
+    "SLE": ("", "Sierra Leonean FA Cup"),
+    "SOM": ("", "Somalia Cup"),
+    "SSD": ("", "South Sudan National Cup"),
+    "STP": ("", "Taça Nacional de São Tomé e Príncipe"),
+    "SWZ": ("", "Ingwenyama Cup"),
+    "TAN": ("", "Federation Cup"),
+    "TOG": ("", "Coupe du Togo"),
+    "TUN": ("", "Coupe de Tunisie"),
+    "UGA": ("", "Uganda Cup"),
+    "ZAM": ("", "ABSA Cup"),
+    "ZAN": ("", "Zanzibar FA Cup"),
+    "ZIM": ("", "Cup of Zimbabwe"),
+    "AUS": ("", "Australia Cup"),
+    "BAN": ("", "Federation Cup"),
+    "BHR": ("", "Bahraini King's Cup"),
+    "BRU": ("", "Brunei FA Cup"),
+    "CAM": ("", "Hun Sen Cup"),
+    "CHN": ("", "Chinese FA Cup"),
+    "GUM": ("", "Guam FA Cup"),
+    "HKG": ("", "Hong Kong FA Cup"),
+    "IDN": ("", "Piala Indonesia"),
+    "IND": ("", "AIFF Super Cup"),
+    "IRN": ("", "Hazfi Cup"),
+    "IRQ": ("", "Iraq FA Cup"),
+    "JOR": ("", "Jordan FA Cup"),
+    "JPN": ("", "Emperor's Cup"),
+    "KGZ": ("", "Kyrgyzstan Cup"),
+    "KOR": ("", "Korea Cup"),
+    "KSA": ("", "King's Cup"),
+    "KUW": ("", "Kuwait Emir Cup"),
+    "LAO": ("", "Prime Minister's Cup"),
+    "LIB": ("", "Lebanese FA Cup"),
+    "MAC": ("", "Taça de Macau"),
+    "MAS": ("", "Malaysia FA Cup"),
+    "MDV": ("", "Maldives FA Cup"),
+    "MNG": ("", "MFF Cup"),
+    "MYA": ("", "M League Cup"),
+    "NEP": ("", "National League Cup"),
+    "OMA": ("", "Sultan Qaboos Cup"),
+    "PAK": ("", "PFF National Challenge Cup"),
+    "PHI": ("", "Copa Paulino Alcantara"),
+    "PLE": ("", "Palestine Cup"),
+    "PRK": ("", "Hwaebul Cup"),
+    "QAT": ("", "Amir of Qatar Cup"),
+    "SGP": ("", "Singapore Cup"),
+    "SRI": ("", "Sri Lanka FA Cup"),
+    "SYR": ("", "Syrian Cup"),
+    "THA": ("", "Thai FA Cup"),
+    "TJK": ("", "Tajikistan Cup"),
+    "TKM": ("", "Turkmenistan Cup"),
+    "TLS": ("", "Taça 12 de Novembro"),
+    "TPE": ("", "Taiwan President FA Cup"),
+    "UAE": ("", "UAE President's Cup"),
+    "UZB": ("", "Uzbekistan Cup"),
+    "VIE": ("", "Vietnamese National Cup"),
+    "YEM": ("", "Yemeni President Cup"),
+    "MEX": ("", "Copa México"),
+    "USA": ("", "U.S. Open Cup"),
+    "CAN": ("", "Canadian Championship"),
+    "CRC": ("", "Torneo de Copa de Costa Rica"),
+    "PAN": ("", "Torneo de Copa de Panamá"),
+    "JAM": ("", "JFF Champions Cup"),
+    "HON": ("", "Copa de Honduras"),
+    "GUA": ("", "Copa de Guatemala"),
+    "SLV": ("", "Copa Presidente"),
+    "NCA": ("", "Copa Primera"),
+    "BLZ": ("", "FFB Cup"),
+    "CUW": ("", "Kopa Kòrsou"),
+    "HAI": ("", "Coupe d'Haïti"),
+    "DOM": ("", "Copa Dominicana de Fútbol"),
+    "PUR": ("", "Copa Luis Villarejo"),
+    "TRI": ("", "FA Trophy"),
+    "GUY": ("", "GFF Super 16 Cup"),
+    "SUR": ("", "Beker van Suriname"),
+    "AIA": ("", "AFA President's Cup"),
+    "BAH": ("", "BFA FA Cup"),
+    "BER": ("", "Bermuda FA Cup"),
+    "CAY": ("", "CIFA FA Cup"),
+    "TCA": ("", "PPL Cup"),
+    "VGB": ("", "BVIFA FA Cup"),
+    "VIR": ("", "USVI President's Cup"),
+    "ATG": ("", "Antigua and Barbuda FA Cup"),
+    "BRB": ("", "Barbados FA Cup"),
+    "DMA": ("", "DFA Knock-Out Tournament"),
+    "GRN": ("", "GFA Super Cup"),
+    "LCA": ("", "Saint Lucia FA Cup"),
+    "SKN": ("", "Saint Kitts and Nevis National Cup"),
+    "VIN": ("", "SVGFF Knock-Out Cup"),
+    "ARU": ("", "Copa Betico Croes"),
+    "GLP": ("", "Coupe de Guadeloupe"),
+    "GUF": ("", "Coupe de Guyane"),
+    "MTQ": ("", "Coupe de la Martinique"),
+    "SMN": ("", "Coupe de Saint-Martin"),
+    "SXM": ("", "SXMFF League Cup"),
+    "NZL": ("", "Chatham Cup"),
+    "SOL": ("", "Knockout Championship"),
+    "FIJ": ("", "Fiji FA Cup Tournament"),
+    "NCL": ("", "Coupe de Calédonie"),
+    "TAH": ("", "Coupe de Polynésie"),
+    "COK": ("", "Cook Islands Cup"),
+    "SAM": ("", "Samoa Cup"),
+    "ASA": ("", "FFAS President's Cup"),
+    "TGA": ("", "Tonga Cup"),
+    "TUV": ("", "Independence Cup"),
+}
+
+# D-275: classe das linhas de escopo internacional: "zona" (logo depois da 2ª divisão) ou "menor" (com os torneios
+# nacionais secundários); sem entrada, "menor"
+INTERNACIONAL = {
+    "UEFA": {
+        "Inter-Cities Fairs Cup": "zona",
+        "Mitropa Cup": "zona",
+        "Mitropa Super Cup": "menor",
+        "Copa Latina": "zona",
+        "Balkans Cup": "zona",
+        "Coppa delle Alpi": "menor",
+        "International Football Cup": "zona",
+        "Challenge-Cup": "zona",
+        "Copa dels Pirineus": "zona",
+        "Anglo-Italian Cup": "menor",
+        "Anglo-Italian League Cup": "menor",
+        "Texaco Cup": "menor",
+        "Texaco (All-Ireland) Cup": "menor",
+        "Anglo-Scottish Cup": "menor",
+        "Dublin and Belfast Inter-City Cup": "menor",
+        "North-South Cup": "menor",
+        "Blaxnit Cup": "menor",
+        "Tyler Cup": "menor",
+        "Setanta Sports Cup": "menor",
+        "Champions Cup": "menor",
+        "Royal League": "zona",
+        "Baltic League": "zona",
+        "Commonwealth of Independent States Cup": "zona",
+        "Copa Ibérica": "menor",
+        "Atlantic Cup": "menor",
+        "Česko-slovenský Superpohár": "menor",
+        "Baltic League (1990)": "zona",
+        "Challenge International du Nord": "zona",
+        "Liivimaa karikas": "menor",
+    },
+    "CONMEBOL": {
+        "Tie Cup": "zona",
+        "Copa de Honor Cousenier": "zona",
+        "Copa Aldao": "zona",
+        "Copa Simón Bolívar": "zona",
+        "Copa de Confraternidad Escobar-Gerona": "menor",
+        "Copa del Atlántico de Clubes": "menor",
+    },
+    "CAF": {
+        "CECAFA Club Championship": "zona",
+        "CECAFA Nile Basin Cup": "zona",
+        "Coupe nord-africaine des clubs champions": "zona",
+        "Coupe nord-africaine des vainqueurs de coupe": "zona",
+        "Supercoupe de l'UNAF": "zona",
+        "Coupe de l'UNAF des clubs": "zona",
+        "Coupe du Maghreb des clubs champions": "zona",
+        "Coupe du Maghreb des vainqueurs de coupe": "zona",
+        "Coupe UNIFFAC des clubs": "zona",
+        "WAFU Club Championship": "zona",
+        "Coupe des clubs champions de l'océan Indien": "zona",
+        "Éliminatoires zone Océan Indien": "menor",
+        "Championnat d'Afrique du Nord": "zona",
+        "Coupe d'Afrique du Nord": "zona",
+        "Coupe de l'A.O.F.": "zona",
+        "Coupe de l'A.E.F.": "menor",
+        "Professional Rhodesia and Nyasaland Football League": "menor",
+        "Inter-Rhodesia Castle Cup": "menor",
+        "Stanley Pool Championship": "menor",
+        "Stanley Pool Cup": "menor",
+        "Championnat de l'Est": "zona",
+    },
+    "AFC": {
+        "Gulf Club Champions League": "zona",
+        "ASEAN Club Championship": "zona",
+        "Mekong Club Championship": "zona",
+        "A3 Champions Cup": "zona",
+        "Marianas Club Championship": "menor",
+        "FAM-FAS League Champions Cup": "menor",
+        "FAM-FAS Cup Champions Cup": "menor",
+        "Qatar-UAE Super Shield": "menor",
+        "Qatar-UAE Super Cup": "menor",
+        "Qatar-UAE Challenge Shield": "menor",
+        "Qatar-UAE Challenge Cup": "menor",
+    },
+    "CONCACAF": {
+        "Campeonato Centroamericano de Clubes": "zona",
+        "Copa Centroamericana de Concacaf": "zona",
+        "Copa Interclubes UNCAF": "zona",
+        "Copa Fraternidad": "zona",
+        "CFU Club Championship": "zona",
+        "CONCACAF Caribbean Cup": "zona",
+        "Caribbean Club Shield": "zona",
+        "Leagues Cup": "zona",
+        "Campeones Cup": "menor",
+        "North American SuperLiga": "menor",
+        "North American Club Championship": "menor",
+        "Coupe D.O.M.": "zona",
+        "ABC Cup": "menor",
+        "Kopa ABC": "menor",
+        "Division Excellence": "menor",
+        "SXM Elite Championship": "menor",
+        "Ligue des Antilles": "zona",
+        "Coupe La Protectrice": "menor",
+        "Coupe des Coupes": "menor",
+    },
+    "MUNDO": {
+        "Copa Gran Almirante Pedro Luis Brion": "menor",
+        "Arab Club Champions Cup": "zona",
+        "Arab Cup Winners' Cup": "zona",
+        "Arab Super Cup": "zona",
+        "Coupe des clubs champions de l'Outre-Mer": "menor",
+    },
+    "OFC": {
+        "Coupe T.O.M.": "menor",
+    },
+}
+
+# D-273: linhas que a coleta pula (conjunto, sem fonte, em andamento, aguarda decisão)
+MARCAS = {
+    "ITA": {
+        ("", "Terza Divisione"): "conjunto",
+        ("", "Quarta Divisione"): "conjunto",
+        ("", "Seconda Divisione (regionale)"): "conjunto",
+        ("", "Prima Divisione (regionale)"): "conjunto",
+        ("", "Promozione Regionale"): "conjunto",
+        ("", "Prima Categoria"): "conjunto",
+        ("", "Promozione (dal 1967)"): "conjunto",
+    },
+    "ESP": {
+        ("", "Primera Categoría Regional"): "conjunto",
+        ("", "Campeonatos regionales de segunda categoría"): "conjunto",
+        ("", "Regional Preferente"): "conjunto",
+        ("", "Primera Categoría Regional (1943-1977)"): "conjunto",
+        ("", "Segunda Categoría Regional (1943-1977)"): "conjunto",
+    },
+    "GER": {
+        ("", "Bezirksklasse (1933-1945)"): "conjunto",
+        ("", "2. Amateurliga (1950-1978)"): "conjunto",
+        ("", "Bezirksliga (1950-1978)"): "conjunto",
+        ("", "Landesliga (Bayern e Hessen)"): "conjunto",
+        ("", "Landesliga (desde 1978)"): "conjunto",
+        ("", "Bezirksoberliga (Bayern)"): "conjunto",
+    },
+    "GDR": {
+        ("", "Bezirksklasse (RDA)"): "conjunto",
+    },
+    "FRA": {
+        ("", "Promotion d'Honneur"): "conjunto",
+    },
+    "POR": {
+        ("", "2ª Divisão Distrital"): "conjunto",
+    },
+    "BEL": {
+        ("", "Eerste provinciale"): "conjunto",
+        ("", "Tweede provinciale"): "conjunto",
+        ("VLG", "Beker van Vlaanderen"): "em andamento",
+    },
+    "NED": {
+        ("", "Eerste Klasse (amateur)"): "conjunto",
+        ("", "Tweede Klasse"): "conjunto",
+        ("", "Derde Klasse"): "conjunto",
+        ("", "Vierde Klasse"): "conjunto",
+    },
+    "TUR": {
+        ("", "Süper Amatör Lig"): "conjunto",
+        ("", "1. Amatör Küme"): "conjunto",
+        ("", "2. Amatör Küme"): "conjunto",
+        ("", "Mahalli futbol ligleri"): "conjunto",
+    },
+    "GRE": {
+        ("", "A' Katigoria EPS"): "conjunto",
+        ("", "B' Katigoria EPS"): "conjunto",
+        ("", "G' Katigoria EPS"): "conjunto",
+        ("", "Kypello EPS"): "conjunto",
+    },
+    "TCH": {
+        ("", "Krajské přebory (1949-1960)"): "conjunto",
+        ("", "Mistrovství žup (1919-1924)"): "conjunto",
+    },
+    "CZE": {
+        ("", "I. A třída"): "conjunto",
+        ("", "I. B třída"): "conjunto",
+        ("", "Okresní přebor"): "conjunto",
+    },
+    "POL": {
+        ("", "Liga okręgowa (1957-1966)"): "conjunto",
+        ("", "IV liga makroregionalna"): "conjunto",
+        ("", "Klasa okręgowa"): "conjunto",
+        ("", "V liga"): "conjunto",
+        ("", "Klasa A"): "conjunto",
+        ("", "Klasa B"): "conjunto",
+        ("", "Klasa C"): "conjunto",
+    },
+    "NOR": {
+        ("", "Kretsserier"): "conjunto",
+    },
+    "CRO": {
+        ("", "Druga županijska nogometna liga"): "conjunto",
+        ("", "Zonske lige (Hrvatska)"): "conjunto",
+    },
+    "SVN": {
+        ("", "Medobčinske nogometne lige"): "conjunto",
+        ("", "Slovenska conska liga"): "conjunto",
+    },
+    "CYP": {
+        ("", "Protathlimata Topikon Omospondion STOK"): "conjunto",
+    },
+    "HUN": {
+        ("", "Kerületi bajnokságok (MLSZ)"): "conjunto",
+    },
+    "SUI": {
+        ("", "2. Liga (regional)"): "conjunto",
+        ("", "3. Liga"): "conjunto",
+    },
+    "AUT": {
+        ("", "Ligas do 6º nível dos Landesverbände"): "conjunto",
+        ("", "Regionalliga Nord"): "em andamento",
+        ("", "Regionalliga Süd"): "em andamento",
+    },
+    "SWE": {
+        ("", "Division 4"): "conjunto",
+    },
+    "ROU": {
+        ("", "Campionatul Regional"): "conjunto",
+        ("", "Liga IV"): "conjunto",
+        ("", "Liga V"): "conjunto",
+    },
+    "BUL": {
+        ("", "A oblastna futbolna grupa"): "conjunto",
+        ("", "B oblastna futbolna grupa"): "conjunto",
+    },
+    "UKR": {
+        ("", "Chempionaty oblastei"): "conjunto",
+    },
+    "SRB": {
+        ("", "Zonska liga"): "conjunto",
+        ("", "Okružne lige"): "conjunto",
+        ("", "Kupovi regionalnih fudbalskih saveza"): "conjunto",
+    },
+    "RUS": {
+        ("", "Chempionaty subyektov Rossiyskoy Federatsii"): "conjunto",
+    },
+    "LVA": {
+        ("", "Latvijas novadu futbola čempionāti"): "conjunto",
+    },
+    "BIH": {
+        ("", "Zonske lige (Bosna i Hercegovina)"): "conjunto",
+    },
+    "FIN": {
+        ("", "Nelonen"): "conjunto",
+    },
+    "MDA": {
+        ("", "Campionatele raionale"): "conjunto",
+    },
+    "MKD": {
+        ("", "Opštinski fudbalski ligi"): "conjunto",
+        ("", "Opštinski fudbalski ligi (5. MFL)"): "conjunto",
+    },
+    "WAL": {
+        ("", "Ligas regionais de 5º nível (até 2020)"): "conjunto",
+    },
+    "ENG": {
+        ("", "Football League Regional Leagues 1939-40"): "conjunto",
+    },
+    "NIR": {
+        ("", "NCL Premier"): "em andamento",
+    },
+    "MLT": {
+        ("GOZ", "Gozo Third Division"): "sem fonte",
+    },
+    "ARG": {
+        ("U", "Liga de Fútbol de Comodoro Rivadavia"): "conjunto",
+        ("U", "Liga de Fútbol del Oeste del Chubut"): "conjunto",
+        ("U", "Liga de Fútbol Valle del Chubut"): "conjunto",
+        ("Q", "Liga de Fútbol del Neuquén"): "conjunto",
+        ("R", "Liga de Fútbol de Bariloche"): "conjunto",
+        ("R", "Liga de Fútbol de Río Colorado"): "conjunto",
+        ("R", "Liga Deportiva Confluencia"): "conjunto",
+        ("R", "Liga Regional de Fútbol Avellaneda"): "conjunto",
+        ("R", "Liga Rionegrina de Fútbol"): "conjunto",
+        ("Z", "Liga de Fútbol Centro de Santa Cruz"): "conjunto",
+        ("Z", "Liga de Fútbol Norte de Santa Cruz"): "conjunto",
+        ("Z", "Liga de Fútbol Sur de Santa Cruz"): "conjunto",
+        ("Z", "Liga Cuenca Carbonífera"): "conjunto",
+        ("V", "Liga Oficial de Fútbol Río Grande"): "conjunto",
+        ("V", "Liga Ushuaiense de Fútbol"): "conjunto",
+        ("L", "Liga Cultural de Fútbol (Santa Rosa)"): "conjunto",
+        ("L", "Liga Pampeana de Fútbol"): "conjunto",
+        ("L", "Liga Regional Sureña"): "conjunto",
+        ("B", "Liga Ayacuchense de Fútbol"): "conjunto",
+        ("B", "Liga Juarense de Fútbol"): "conjunto",
+        ("B", "Liga Rauchense de Fútbol"): "conjunto",
+        ("B", "Liga Tandilense de Fútbol"): "conjunto",
+        ("B", "Liga Alvearense de Fútbol (Buenos Aires)"): "conjunto",
+        ("B", "Liga de Fútbol de Las Flores"): "conjunto",
+        ("B", "Liga Deportiva de Saladillo"): "conjunto",
+        ("B", "Liga de Fútbol de Azul"): "conjunto",
+        ("B", "Liga del Sur (Bahía Blanca)"): "conjunto",
+        ("B", "Liga Balcarceña de Fútbol"): "conjunto",
+        ("B", "Liga de Fútbol de Coronel Dorrego"): "conjunto",
+        ("B", "Liga Pringles de Fútbol"): "conjunto",
+        ("B", "Liga Regional de Fútbol (Coronel Suárez)"): "conjunto",
+        ("B", "Liga de Equipos Unidos de Fútbol de Mar Chiquita"): "conjunto",
+        ("B", "Liga Dolorense de Fútbol (Dolores)"): "conjunto",
+        ("B", "Liga Madariaguense de Fútbol"): "conjunto",
+        ("B", "Liga de Fútbol de General Villegas"): "conjunto",
+        ("B", "Liga Lapridense de Fútbol"): "conjunto",
+        ("B", "Liga Maipuense de Fútbol"): "conjunto",
+        ("B", "Liga de Fútbol del Partido de la Costa"): "conjunto",
+        ("B", "Liga de Fútbol de Villarino"): "conjunto",
+        ("B", "Liga de Fútbol de General Alvarado"): "conjunto",
+        ("B", "Liga Necochense de Fútbol"): "conjunto",
+        ("B", "Liga de Fútbol de Olavarría"): "conjunto",
+        ("B", "Liga Pehuajense de Fútbol"): "conjunto",
+        ("B", "Liga de Fútbol del Oeste (Rivadavia)"): "conjunto",
+        ("B", "Liga Deportiva de Bolívar"): "conjunto",
+        ("B", "Liga Trenquelauquense de Fútbol"): "conjunto",
+        ("B", "Liga Regional Tresarroyense de Fútbol"): "conjunto",
+        ("B", "Liga Cultural Deportiva (Tres Lomas)"): "conjunto",
+        ("B", "Liga Veinticinqueña de Fútbol (Buenos Aires)"): "conjunto",
+        ("B", "Liga Marplatense de Fútbol"): "conjunto",
+        ("B", "Liga Deportiva de General Arenales"): "conjunto",
+        ("B", "Liga Deportiva de Chacabuco"): "conjunto",
+        ("B", "Liga Deportiva del Oeste (Junín)"): "conjunto",
+        ("B", "Liga Bragadense de Fútbol"): "conjunto",
+        ("B", "Liga Casarense de Fútbol"): "conjunto",
+        ("B", "Liga Chascomunense de Fútbol"): "conjunto",
+        ("B", "Liga Escobarense de Fútbol"): "conjunto",
+        ("B", "Liga Amateur Platense de Fútbol"): "conjunto",
+        ("B", "Liga Amateur de Deportes (Lincoln)"): "conjunto",
+        ("B", "Liga Lobense de Fútbol"): "conjunto",
+        ("B", "Liga Toldense de Fútbol"): "conjunto",
+        ("B", "Liga Lujanense de Fútbol"): "conjunto",
+        ("B", "Liga Nuevejuliense de Fútbol"): "conjunto",
+        ("B", "Liga Pilarense de Fútbol"): "conjunto",
+        ("B", "Liga Deportiva Central Vedia"): "conjunto",
+        ("B", "Liga de Fútbol de Pergamino"): "conjunto",
+        ("B", "Liga Deportiva de Salto"): "conjunto",
+        ("B", "Liga Nicoleña de Fútbol"): "conjunto",
+        ("B", "Liga Zarateña de Fútbol"): "conjunto",
+        ("B", "Liga Deportiva de Colón"): "conjunto",
+        ("B", "Liga Deportiva de Fútbol (Rojas)"): "conjunto",
+        ("B", "Liga de Fútbol de Arrecifes"): "conjunto",
+        ("B", "Liga de Fútbol de Baradero"): "conjunto",
+        ("B", "Liga Campanense de Fútbol"): "conjunto",
+        ("B", "Liga Chivilcoyana de Fútbol"): "conjunto",
+        ("B", "Liga Mercedina de Fútbol"): "conjunto",
+        ("B", "Liga Deportiva de San Antonio de Areco"): "conjunto",
+        ("B", "Liga Deportiva Sampedrina"): "conjunto",
+        ("B", "Liga Metropolitana de Fútbol de San Vicente"): "conjunto",
+        ("B", "Liga Costera del Río de la Plata"): "conjunto",
+        ("B", "Liga Deportiva de Carmen de Areco"): "conjunto",
+        ("M", "Liga Alvearense de Fútbol (Mendoza)"): "conjunto",
+        ("M", "Liga de Fútbol de Tunuyán"): "conjunto",
+        ("M", "Liga Independiente de Fútbol Amateur"): "conjunto",
+        ("M", "Liga Mendocina de Fútbol"): "conjunto",
+        ("M", "Liga Rivadaviense de Fútbol"): "conjunto",
+        ("M", "Liga Sancarlina de Fútbol"): "conjunto",
+        ("M", "Liga Sanrafaelina de Fútbol"): "conjunto",
+        ("M", "Liga Tupungatina de Fútbol"): "conjunto",
+        ("J", "Liga Calingastina de Fútbol"): "conjunto",
+        ("J", "Liga Caucetera San Martiniana de Fútbol"): "conjunto",
+        ("J", "Liga de Fútbol de Albardón-Angaco"): "conjunto",
+        ("J", "Liga de Fútbol de Santa Lucía"): "conjunto",
+        ("J", "Liga Iglesiana de Fútbol"): "conjunto",
+        ("J", "Liga Jachallera de Fútbol"): "conjunto",
+        ("J", "Liga Sanjuanina de Fútbol"): "conjunto",
+        ("J", "Liga Sarmientina de Fútbol"): "conjunto",
+        ("J", "Liga Vallista de Fútbol"): "conjunto",
+        ("J", "Liga Veinticinqueña de Fútbol (San Juan)"): "conjunto",
+        ("D", "Liga de Fútbol de Villa Mercedes"): "conjunto",
+        ("D", "Liga de Fútbol del Norte Puntano"): "conjunto",
+        ("D", "Liga Futbolística y Deportiva Valle del Conlara"): "conjunto",
+        ("D", "Liga Sanluiseña de Fútbol"): "conjunto",
+        ("K", "Liga Andalgalense de Fútbol"): "conjunto",
+        ("K", "Liga Belenista de Fútbol"): "conjunto",
+        ("K", "Liga Catamarqueña de Fútbol"): "conjunto",
+        ("K", "Liga Chacarera de Fútbol"): "conjunto",
+        ("K", "Liga de Fútbol del Departamento de Santa Rosa"): "conjunto",
+        ("K", "Liga Departamental de Fútbol de Pomán"): "conjunto",
+        ("K", "Liga Departamental de Fútbol de Recreo"): "conjunto",
+        ("K", "Liga Fiambalense de Fútbol"): "conjunto",
+        ("K", "Liga Santamariana de Fútbol"): "conjunto",
+        ("K", "Liga Tinogasteña de Fútbol"): "conjunto",
+        ("X", "Liga Bellvillense de Fútbol"): "conjunto",
+        ("X", "Liga Cordobesa de Fútbol"): "conjunto",
+        ("X", "Liga Cruzdelejeña de Fútbol"): "conjunto",
+        ("X", "Liga Departamental de Fútbol de Punilla"): "conjunto",
+        ("X", "Liga Dolorense de Fútbol (Villa Dolores)"): "conjunto",
+        ("X", "Liga Independiente de Fútbol (Oncativo)"): "conjunto",
+        ("X", "Liga Ischilín de Fútbol"): "conjunto",
+        ("X", "Liga Regional Colón (Jesús María)"): "conjunto",
+        ("X", "Liga Regional de Fútbol de Canals"): "conjunto",
+        ("X", "Liga Regional de Fútbol de Laboulaye"): "conjunto",
+        ("X", "Liga Regional de Fútbol de Río Cuarto"): "conjunto",
+        ("X", "Liga Regional de Fútbol del Sur (Corral de Bustos)"): "conjunto",
+        ("X", "Liga Regional de Fútbol Doctor Adrián Beccar Varela"): "conjunto",
+        ("X", "Liga Regional de Fútbol General Roca"): "conjunto",
+        ("X", "Liga Regional de Fútbol San Alberto"): "conjunto",
+        ("X", "Liga Regional de Fútbol San Francisco"): "conjunto",
+        ("X", "Liga Regional Riotercerense de Fútbol"): "conjunto",
+        ("X", "Liga Villamariense de Fútbol"): "conjunto",
+        ("F", "Liga Aimogasteña de Fútbol"): "conjunto",
+        ("F", "Liga Chileciteña de Fútbol"): "conjunto",
+        ("F", "Liga Cultural y Deportiva (Los Llanos)"): "conjunto",
+        ("F", "Liga de Fútbol del Oeste Riojano"): "conjunto",
+        ("F", "Liga de Fútbol del Sur Riojano"): "conjunto",
+        ("F", "Liga Riojana de Fútbol"): "conjunto",
+        ("G", "Liga Añatuyense de Fútbol"): "conjunto",
+        ("G", "Liga Copeña de Fútbol"): "conjunto",
+        ("G", "Liga Cultural de Fútbol de Frías"): "conjunto",
+        ("G", "Liga de Fútbol del Noroeste Santiagueño"): "conjunto",
+        ("G", "Liga Loretana de Fútbol"): "conjunto",
+        ("G", "Liga Pellegrinense de Fútbol"): "conjunto",
+        ("G", "Liga Quimilense de Fútbol"): "conjunto",
+        ("G", "Liga Santiagueña de Fútbol"): "conjunto",
+        ("G", "Liga Termense de Fútbol"): "conjunto",
+        ("Y", "Liga del Ramal Jujeña de Fútbol"): "conjunto",
+        ("Y", "Liga Departamental de Fútbol de El Carmen"): "conjunto",
+        ("Y", "Liga Jujeña de Fútbol"): "conjunto",
+        ("Y", "Liga Puneña de Fútbol"): "conjunto",
+        ("Y", "Liga Quebradeña de Fútbol"): "conjunto",
+        ("Y", "Liga Regional Jujeña de Fútbol"): "conjunto",
+        ("A", "Liga Anteña de Fútbol"): "conjunto",
+        ("A", "Liga de Fútbol del Valle de Lerma"): "conjunto",
+        ("A", "Liga Calchaquí de Fútbol"): "conjunto",
+        ("A", "Liga de Fútbol de Rosario de la Frontera"): "conjunto",
+        ("A", "Liga Departamental de Fútbol General San Martín"): "conjunto",
+        ("A", "Liga Güemense de Fútbol"): "conjunto",
+        ("A", "Liga Metanense de Fútbol"): "conjunto",
+        ("A", "Liga Regional de Fútbol del Bermejo"): "conjunto",
+        ("A", "Liga Salteña de Fútbol"): "conjunto",
+        ("T", "Liga Tucumana de Fútbol"): "conjunto",
+        ("H", "Asociación de Fútbol del Oeste Chaqueño"): "conjunto",
+        ("H", "Liga Chaqueña de Fútbol"): "conjunto",
+        ("H", "Liga de Fútbol del Noroeste Chaqueño"): "conjunto",
+        ("H", "Liga de Fútbol del Norte (Chaco)"): "conjunto",
+        ("H", "Liga Deportiva y Cultural Las Palmas"): "conjunto",
+        ("H", "Liga Quitilipense de Fútbol"): "conjunto",
+        ("H", "Liga Regional de Fútbol (Machagai)"): "conjunto",
+        ("H", "Liga Saenzpeñense de Fútbol"): "conjunto",
+        ("W", "Liga Bellavistense de Fútbol"): "conjunto",
+        ("W", "Liga Correntina de Fútbol"): "conjunto",
+        ("W", "Liga Cruceña de Fútbol"): "conjunto",
+        ("W", "Liga de Fútbol General Belgrano"): "conjunto",
+        ("W", "Liga Deportiva Casereña General San Martín"): "conjunto",
+        ("W", "Liga Esquinense de Fútbol"): "conjunto",
+        ("W", "Liga Goyana de Fútbol"): "conjunto",
+        ("W", "Liga Ituzaingueña de Fútbol"): "conjunto",
+        ("W", "Liga Libreña de Fútbol General Madariaga"): "conjunto",
+        ("W", "Liga Mercedeña de Fútbol"): "conjunto",
+        ("W", "Liga Saladeña de Fútbol"): "conjunto",
+        ("W", "Liga Santotomeña de Fútbol"): "conjunto",
+        ("W", "Liga Sauceña de Fútbol"): "conjunto",
+        ("W", "Liga Virasoreña de Fútbol"): "conjunto",
+        ("P", "Liga Clorindense de Fútbol"): "conjunto",
+        ("P", "Liga de Fútbol de Laguna Blanca"): "conjunto",
+        ("P", "Liga de Fútbol del Centro (Formosa)"): "conjunto",
+        ("P", "Liga de Fútbol del Sur (Formosa)"): "conjunto",
+        ("P", "Liga Formoseña de Fútbol"): "conjunto",
+        ("P", "Liga Piranense de Fútbol"): "conjunto",
+        ("N", "Liga Apostoleña de Fútbol"): "conjunto",
+        ("N", "Liga de Fútbol de Eldorado"): "conjunto",
+        ("N", "Liga Posadeña de Fútbol"): "conjunto",
+        ("N", "Liga Regional de Fútbol de Iguazú"): "conjunto",
+        ("N", "Liga Regional de Fútbol de Puerto Rico"): "conjunto",
+        ("N", "Liga Regional de Fútbol Nordeste Argentino"): "conjunto",
+        ("N", "Liga Regional Obereña de Fútbol"): "conjunto",
+        ("E", "Liga Concordiense de Fútbol"): "conjunto",
+        ("E", "Liga de Fútbol de Chajarí"): "conjunto",
+        ("E", "Liga de Fútbol de Concepción del Uruguay"): "conjunto",
+        ("E", "Liga de Fútbol de Paraná Campaña"): "conjunto",
+        ("E", "Liga Departamental de Fútbol de Gualeguaychú"): "conjunto",
+        ("E", "Liga Departamental de Fútbol de Colón"): "conjunto",
+        ("E", "Liga Departamental de Fútbol de Gualeguay"): "conjunto",
+        ("E", "Liga Diamantina de Fútbol"): "conjunto",
+        ("E", "Liga Federaense de Fútbol"): "conjunto",
+        ("E", "Liga Federalense de Fútbol"): "conjunto",
+        ("E", "Liga Felicianense de Fútbol"): "conjunto",
+        ("E", "Liga Paceña de Fútbol"): "conjunto",
+        ("E", "Liga Paranaense de Fútbol"): "conjunto",
+        ("E", "Liga Regional de Fútbol de Basavilbaso"): "conjunto",
+        ("E", "Liga Santaelenense de Fútbol"): "conjunto",
+        ("E", "Liga Villaguayense de Fútbol"): "conjunto",
+        ("E", "Liga Departamental de Fútbol de Nogoyá"): "conjunto",
+        ("E", "Liga Victoriense de Fútbol"): "conjunto",
+        ("E", "Liga Departamental de Fútbol de Rosario del Tala"): "conjunto",
+        ("S", "Asociación Rosarina de Fútbol"): "conjunto",
+        ("S", "Liga Cañadense de Fútbol"): "conjunto",
+        ("S", "Liga Casildense de Fútbol"): "conjunto",
+        ("S", "Liga de Fútbol Regional del Sud"): "conjunto",
+        ("S", "Liga Departamental de Fútbol San Martín"): "conjunto",
+        ("S", "Liga Deportiva del Sur (Alcorta)"): "conjunto",
+        ("S", "Liga Esperancina de Fútbol"): "conjunto",
+        ("S", "Liga Galvense de Fútbol"): "conjunto",
+        ("S", "Liga Interprovincial de Fútbol Dr. Ramón Pereyra"): "conjunto",
+        ("S", "Liga Ocampense de Fútbol"): "conjunto",
+        ("S", "Liga Rafaelina de Fútbol"): "conjunto",
+        ("S", "Liga Reconquistense de Fútbol"): "conjunto",
+        ("S", "Liga Regional Ceresina de Fútbol"): "conjunto",
+        ("S", "Liga Regional Paivense de Fútbol"): "conjunto",
+        ("S", "Liga Regional Sanlorencina de Fútbol"): "conjunto",
+        ("S", "Liga Regional Totorense de Fútbol"): "conjunto",
+        ("S", "Liga Santafesina de Fútbol"): "conjunto",
+        ("S", "Liga Venadense de Fútbol"): "conjunto",
+        ("S", "Liga Verense de Fútbol"): "conjunto",
+        ("B", "Unión Regional Deportiva"): "conjunto",
+        ("E", "Unión Deportiva de Ligas (Nogoyá-Tala-Victoria)"): "conjunto",
+        ("", "Torneo Argentino del Interior"): "em andamento",
+    },
+    "PAR": {
+        ("1", "Liga Beleana de Fútbol"): "conjunto",
+        ("1", "Liga Concepcionera de Fútbol"): "conjunto",
+        ("1", "Liga Deportiva Vallemí"): "conjunto",
+        ("1", "Liga Horqueteña de Fútbol"): "conjunto",
+        ("1", "Liga Loreteña de Fútbol"): "conjunto",
+        ("1", "Liga Ybyyauense de Fútbol"): "conjunto",
+        ("1", "Liga Itacueña de Fútbol"): "conjunto",
+        ("1", "Liga Deportiva Barreteña de Fútbol"): "conjunto",
+        ("1", "Liga Deportiva de Arroyito"): "conjunto",
+        ("2", "Liga Aguaray de Fútbol"): "conjunto",
+        ("2", "Liga Deportiva Capiibary"): "conjunto",
+        ("2", "Liga Deportiva de Choré"): "conjunto",
+        ("2", "Liga Deportiva de Guayaybí"): "conjunto",
+        ("2", "Liga Deportiva General Resquín"): "conjunto",
+        ("2", "Liga Deportiva Yataity del Norte"): "conjunto",
+        ("2", "Liga Deportiva Yrybucuá"): "conjunto",
+        ("2", "Liga General Aquino de Fútbol"): "conjunto",
+        ("2", "Liga Germanina de Deportes"): "conjunto",
+        ("2", "Liga Residenta de Fútbol"): "conjunto",
+        ("2", "Liga Rosarina de Deportes"): "conjunto",
+        ("2", "Liga Sampedrana de Deportes"): "conjunto",
+        ("2", "Liga Santaniana de Deportes"): "conjunto",
+        ("2", "Liga Santarroseña de Deportes"): "conjunto",
+        ("2", "Liga Tacuateña de Deportes"): "conjunto",
+        ("2", "Liga 25 de Diciembre de Deportes"): "conjunto",
+        ("2", "Liga Social Cultural y Deportiva Liberación"): "conjunto",
+        ("2", "Liga Deportiva San Vicente"): "conjunto",
+        ("2", "Liga Unionense de Fútbol"): "conjunto",
+        ("3", "Liga Alteña de Fútbol"): "conjunto",
+        ("3", "Liga Arroyense de Fútbol"): "conjunto",
+        ("3", "Liga Atyreña de Deportes"): "conjunto",
+        ("3", "Liga Barrereña de Deportes"): "conjunto",
+        ("3", "Liga Caacupeña de Deportes"): "conjunto",
+        ("3", "Liga Caraguatay de Deportes"): "conjunto",
+        ("3", "Liga Isla Pucú de Deportes"): "conjunto",
+        ("3", "Liga de Fútbol San Bernardino"): "conjunto",
+        ("3", "Liga Primero de Marzo de Deportes"): "conjunto",
+        ("3", "Liga Deportiva del Yhaguy"): "conjunto",
+        ("3", "Liga Deportiva Nueva Colombia"): "conjunto",
+        ("3", "Liga Deportiva Piribebuy"): "conjunto",
+        ("3", "Liga San José Obrero"): "conjunto",
+        ("3", "Liga Emboscadeña de Deportes"): "conjunto",
+        ("3", "Liga Juandemenina de Deportes"): "conjunto",
+        ("3", "Liga Deportiva Lomagrandense"): "conjunto",
+        ("3", "Liga Tobateña de Deportes"): "conjunto",
+        ("4", "Liga Azucarera de Fútbol"): "conjunto",
+        ("4", "Liga Borjeña de Fútbol"): "conjunto",
+        ("4", "Liga Deportiva General Eugenio A. Garay"): "conjunto",
+        ("4", "Liga Deportiva José Fassardi"): "conjunto",
+        ("4", "Liga Deportiva de Mauricio José Troche"): "conjunto",
+        ("4", "Liga Deportiva Paso Yobai"): "conjunto",
+        ("4", "Liga Guaireña de Fútbol"): "conjunto",
+        ("4", "Liga Independencia de Fútbol"): "conjunto",
+        ("4", "Liga Itapeña de Fútbol"): "conjunto",
+        ("4", "Liga de Fútbol de Iturbe"): "conjunto",
+        ("4", "Liga Deportiva de Ybytyruzú"): "conjunto",
+        ("5", "Liga Caaguazú de Fútbol"): "conjunto",
+        ("5", "Liga de Fútbol Dr. Cecilio Báez"): "conjunto",
+        ("5", "Liga Deportiva 3 de Febrero"): "conjunto",
+        ("5", "Liga Deportiva Agro-Yguazú"): "conjunto",
+        ("5", "Liga Deportiva Campo 9"): "conjunto",
+        ("5", "Liga Deportiva de Carayao"): "conjunto",
+        ("5", "Liga Deportiva Yhuense"): "conjunto",
+        ("5", "Liga Deportiva La Pastora"): "conjunto",
+        ("5", "Liga Deportiva de Pastoreo"): "conjunto",
+        ("5", "Liga Deportiva San Joaquín"): "conjunto",
+        ("5", "Liga Ocampeña de Deportes"): "conjunto",
+        ("5", "Liga Ovetense de Fútbol"): "conjunto",
+        ("5", "Liga Repatriación de Fútbol"): "conjunto",
+        ("5", "Liga Sanjosiana de Deportes"): "conjunto",
+        ("5", "Liga Santarroseña de Fútbol"): "conjunto",
+        ("5", "Liga Deportiva Tembiaporã"): "conjunto",
+        ("5", "Liga Vaquería de Fútbol"): "conjunto",
+        ("5", "Liga Deportiva Simón Bolívar"): "conjunto",
+        ("5", "Liga Toledense de Deportes"): "conjunto",
+        ("5", "Liga Londinense de Fútbol"): "conjunto",
+        ("6", "Liga 3 de Mayo de Fútbol"): "conjunto",
+        ("6", "Liga Abaiense de Fútbol"): "conjunto",
+        ("6", "Liga Buenavisteña de Fútbol"): "conjunto",
+        ("6", "Liga Caazapeña de Fútbol"): "conjunto",
+        ("6", "Liga de Fútbol Gobernador Rivera"): "conjunto",
+        ("6", "Liga Deportiva General H. Morínigo"): "conjunto",
+        ("6", "Liga Yegreña de Fútbol"): "conjunto",
+        ("6", "Liga Yuteña de Fútbol"): "conjunto",
+        ("6", "Liga Tavaiense de Fútbol"): "conjunto",
+        ("6", "Liga Soseña de Fútbol"): "conjunto",
+        ("7", "Liga Alto Paraná de Fútbol"): "conjunto",
+        ("7", "Liga Alto Verá de Fútbol"): "conjunto",
+        ("7", "Liga Artigueña de Fútbol"): "conjunto",
+        ("7", "Liga Carlense de Fútbol"): "conjunto",
+        ("7", "Liga Deportiva Cambyretá"): "conjunto",
+        ("7", "Liga Deportiva Capitán Meza"): "conjunto",
+        ("7", "Liga Deportiva María Auxiliadora"): "conjunto",
+        ("7", "Liga de Fútbol General José María Delgado"): "conjunto",
+        ("7", "Liga Deportiva Otañense de Fútbol"): "conjunto",
+        ("7", "Liga Domingo Robledo de Fútbol"): "conjunto",
+        ("7", "Liga Edelira de Deportes"): "conjunto",
+        ("7", "Liga Encarnacena de Fútbol"): "conjunto",
+        ("7", "Liga Frameña de Fútbol"): "conjunto",
+        ("7", "Liga Itapúa Poty de Fútbol"): "conjunto",
+        ("7", "Liga Sancosmeña de Deportes"): "conjunto",
+        ("7", "Liga Tacuary de Deportes"): "conjunto",
+        ("7", "Liga Tebicuary de Fútbol"): "conjunto",
+        ("7", "Liga Deportiva José Leandro Oviedo"): "conjunto",
+        ("7", "Liga Deportiva San Rafael del Paraná"): "conjunto",
+        ("7", "Liga Deportiva Nueva Alborada"): "conjunto",
+        ("8", "Liga Ignaciana de Deportes"): "conjunto",
+        ("8", "Liga Misionera de Fútbol"): "conjunto",
+        ("8", "Liga Misionera del Sur"): "conjunto",
+        ("8", "Liga Deportiva Yasyretá"): "conjunto",
+        ("8", "Liga Deportiva Santa María de Fe"): "conjunto",
+        ("9", "Liga Acahaiense de Fútbol"): "conjunto",
+        ("9", "Liga Agrícola de Fútbol"): "conjunto",
+        ("9", "Liga Caapuqueña de Deportes"): "conjunto",
+        ("9", "Liga Carapegueña de Fútbol"): "conjunto",
+        ("9", "Liga Colmenense de Fútbol"): "conjunto",
+        ("9", "Liga Mbuyapeyense de Fútbol"): "conjunto",
+        ("9", "Liga Pirayuense de Deportes"): "conjunto",
+        ("9", "Liga Quiindyense de Fútbol"): "conjunto",
+        ("9", "Liga Quyquyense de Fútbol"): "conjunto",
+        ("9", "Liga Regional de Fútbol Paraguarí"): "conjunto",
+        ("9", "Liga Sapuqueña de Fútbol"): "conjunto",
+        ("9", "Liga Tebicuarymiense de Fútbol"): "conjunto",
+        ("9", "Liga Yaguaronina de Deportes"): "conjunto",
+        ("9", "Liga Ybytymiense de Fútbol"): "conjunto",
+        ("9", "Liga Roquegonzaleña de Fútbol"): "conjunto",
+        ("9", "Liga Deportiva Caballerense"): "conjunto",
+        ("9", "Liga Mariantoniense de Fútbol"): "conjunto",
+        ("10", "Liga Ka'arendy de Fútbol"): "conjunto",
+        ("10", "Liga Deportiva del Norte"): "conjunto",
+        ("10", "Liga Deportiva Paranaense"): "conjunto",
+        ("10", "Liga Franqueña de Fútbol"): "conjunto",
+        ("10", "Liga Hernandariense de Fútbol"): "conjunto",
+        ("10", "Liga Itakyry de Deportes"): "conjunto",
+        ("10", "Liga Minguera de Fútbol"): "conjunto",
+        ("10", "Liga Minga Porá de Deportes"): "conjunto",
+        ("10", "Liga Ñacundayense de Fútbol"): "conjunto",
+        ("10", "Liga Oleariense de Fútbol"): "conjunto",
+        ("10", "Liga Santarriteña de Fútbol"): "conjunto",
+        ("10", "Liga Yguazú de Fútbol"): "conjunto",
+        ("11", "Liga Deportiva Capiateña de Fútbol"): "conjunto",
+        ("11", "Liga Central de Deportes"): "conjunto",
+        ("11", "Liga Deportiva de Nueva Italia"): "conjunto",
+        ("11", "Liga Deportiva de Fernando de la Mora"): "conjunto",
+        ("11", "Liga Deportiva Julián Augusto Saldivar"): "conjunto",
+        ("11", "Liga Deportiva de Mariano Roque Alonso"): "conjunto",
+        ("11", "Liga Deportiva Ypané"): "conjunto",
+        ("11", "Liga Itaugüeña de Fútbol"): "conjunto",
+        ("11", "Liga Iteña de Deportes"): "conjunto",
+        ("11", "Liga Lambareña de Fútbol"): "conjunto",
+        ("11", "Liga Limpeña de Fútbol"): "conjunto",
+        ("11", "Liga Luqueña de Fútbol"): "conjunto",
+        ("11", "Liga Regional Aregueña de Fútbol"): "conjunto",
+        ("11", "Liga Regional de Fútbol Ypacaraí"): "conjunto",
+        ("11", "Liga Regional del Sud de Fútbol"): "conjunto",
+        ("11", "Liga Sanlorenzana de Fútbol"): "conjunto",
+        ("11", "Liga Villetana de Fútbol"): "conjunto",
+        ("12", "Liga Alberdeña de Fútbol"): "conjunto",
+        ("12", "Liga Ganadera de Fútbol"): "conjunto",
+        ("12", "Liga Pilarense de Fútbol"): "conjunto",
+        ("12", "Liga Humaiteña de Fútbol"): "conjunto",
+        ("13", "Liga Badeña de Deportes"): "conjunto",
+        ("13", "Liga Bellavisteña de Fútbol"): "conjunto",
+        ("13", "Liga Deportiva del Amambay"): "conjunto",
+        ("13", "Liga Deportiva Cerro Corá"): "conjunto",
+        ("13", "Liga Deportiva Karapaiense de Fútbol"): "conjunto",
+        ("13", "Liga Deportiva Zanjapyteña de Fútbol"): "conjunto",
+        ("14", "Liga Curuguateña de Fútbol"): "conjunto",
+        ("14", "Liga Deportiva Canindeyú"): "conjunto",
+        ("14", "Liga General Bernardino Caballero"): "conjunto",
+        ("14", "Liga Deportiva Nueva Esperanza"): "conjunto",
+        ("14", "Liga Deportiva Salto del Guairá"): "conjunto",
+        ("14", "Liga Maracaná de Fútbol"): "conjunto",
+        ("14", "Liga Mbaracayuense de Deportes"): "conjunto",
+        ("14", "Liga Yasy Cañy de Fútbol"): "conjunto",
+        ("14", "Liga Ygatimiense de Deportes"): "conjunto",
+        ("14", "Liga Deportiva Corpus Christi"): "conjunto",
+        ("14", "Liga Yvypytãense de Deportes"): "conjunto",
+        ("15", "Liga Chiveto González"): "conjunto",
+        ("15", "Liga Irala Fernández"): "conjunto",
+        ("15", "Liga Benjamín Aceval de Fútbol"): "conjunto",
+        ("15", "Liga Deportiva José Gaspar de Francia"): "conjunto",
+        ("15", "Liga Villahayense de Fútbol"): "conjunto",
+        ("15", "Liga Pinasqueña de Deportes"): "conjunto",
+        ("15", "Liga Deportiva Campo Aceval"): "conjunto",
+        ("16", "Liga Bahianegrense de Fútbol"): "conjunto",
+        ("16", "Liga Deportiva Carmelo Peralta"): "conjunto",
+        ("16", "Liga Deportiva Casadeña"): "conjunto",
+        ("16", "Liga Guaraniense de Fútbol"): "conjunto",
+        ("16", "Liga Olimpeña de Fútbol"): "conjunto",
+        ("16", "Liga Deportiva Sastreña"): "conjunto",
+        ("19", "Liga Deportiva Boquerón"): "conjunto",
+        ("19", "Liga Deportiva Defensores del Chaco"): "conjunto",
+        ("19", "Liga Deportiva Aborígenes del Chaco Central"): "conjunto",
+        ("19", "Liga Deportiva Loma Platense"): "conjunto",
+    },
+    "BOL": {
+        ("L", "Primera B de la Asociación de Fútbol de La Paz"): "sem fonte",
+        ("L", "Primera de Ascenso de la Asociación de Fútbol de La Paz"): "sem fonte",
+        ("S", "Primera B de la Asociación Cruceña de Fútbol"): "sem fonte",
+        ("S", "Primera de Ascenso de la Asociación Cruceña de Fútbol"): "sem fonte",
+        ("C", "Primera B de la Asociación de Fútbol Cochabamba"): "sem fonte",
+        ("C", "Primera de Ascenso de la Asociación de Fútbol Cochabamba"): "sem fonte",
+        ("H", "Primera B de la Asociación Chuquisaqueña de Fútbol"): "sem fonte",
+        ("H", "Primera de Ascenso de la Asociación Chuquisaqueña de Fútbol"): "sem fonte",
+        ("T", "Primera B de la Asociación Tarijeña de Fútbol"): "sem fonte",
+        ("T", "Primera de Ascenso de la Asociación Tarijeña de Fútbol"): "sem fonte",
+        ("L", "Torneo Interprovincial de la Asociación de Fútbol de La Paz"): "sem fonte",
+        ("S", "Torneo Interprovincial de la Asociación de Fútbol de Santa Cruz"): "sem fonte",
+        ("C", "Torneo Interprovincial de la Asociación de Fútbol de Cochabamba"): "sem fonte",
+        ("O", "Torneo Interprovincial de la Asociación de Fútbol de Oruro"): "sem fonte",
+        ("P", "Torneo Interprovincial de la Asociación de Fútbol de Potosí"): "sem fonte",
+        ("H", "Torneo Interprovincial de la Asociación de Fútbol de Chuquisaca"): "sem fonte",
+        ("T", "Torneo Interprovincial de la Asociación de Fútbol de Tarija"): "sem fonte",
+        ("B", "Torneo Interprovincial de la Asociación de Fútbol de Beni"): "sem fonte",
+        ("N", "Torneo Interprovincial de la Asociación de Fútbol de Pando"): "sem fonte",
+    },
+    "PER": {
+        ("LMA", "Liga Mayor de Fútbol de Lima"): "aguarda decisão",
+    },
+    "SDN": {
+        ("", "Sudan Local Leagues"): "conjunto",
+    },
+    "MAR": {
+        ("", "Division Excellence des Ligues Régionales"): "conjunto",
+    },
+    "ALG": {
+        ("", "Régionale 2"): "conjunto",
+    },
+    "RSA": {
+        ("", "SAFA Regional League"): "conjunto",
+        ("", "LFA Super League"): "conjunto",
+    },
+    "TAN": {
+        ("", "Ligi ya Mkoa"): "conjunto",
+    },
+    "ANG": {
+        ("", "Campeonatos Distritais de Angola"): "conjunto",
+    },
+    "COD": {
+        ("", "Division 1 des Ententes Urbaines"): "conjunto",
+        ("", "Division 2 des Ententes Urbaines"): "conjunto",
+    },
+    "MLI": {
+        ("", "Divisions Régionales Inférieures"): "conjunto",
+    },
+    "CIV": {
+        ("", "Division Régionale"): "conjunto",
+        ("", "Championnat de District"): "conjunto",
+    },
+    "CMR": {
+        ("", "Ligues Départementales"): "conjunto",
+    },
+    "ZAM": {
+        ("", "Zambian Division Three"): "conjunto",
+    },
+    "MOZ": {
+        ("", "Campeonatos Distritais de Moçambique"): "conjunto",
+    },
+    "SWZ": {
+        ("", "Eswatini Regional Promotion Leagues"): "conjunto",
+    },
+    "GHA": {
+        ("", "Division Three League"): "conjunto",
+    },
+    "TOG": {
+        ("", "Championnats des Ligues Régionales"): "conjunto",
+    },
+    "UGA": {
+        ("", "Second Division"): "conjunto",
+        ("", "District Division One Leagues"): "conjunto",
+        ("", "District Division Two Leagues"): "conjunto",
+    },
+    "BFA": {
+        ("", "Championnats des Ligues Régionales"): "conjunto",
+    },
+    "BEN": {
+        ("", "Championnats des Ligues Régionales et Départementales"): "conjunto",
+    },
+    "SLE": {
+        ("", "SLFA Division Two"): "conjunto",
+        ("", "District Second Divisions"): "conjunto",
+    },
+    "LBR": {
+        ("", "LFA Fourth Division"): "conjunto",
+    },
+    "GAB": {
+        ("", "Championnats Provinciaux du Gabon"): "conjunto",
+    },
+    "CTA": {
+        ("", "Ligues Régionales de Centrafrique"): "conjunto",
+    },
+    "CHA": {
+        ("", "Ligues Provinciales du Tchad"): "conjunto",
+    },
+    "ZIM": {
+        ("", "Zimbabwe Division Three"): "conjunto",
+    },
+    "NAM": {
+        ("", "Namibia Third Division"): "conjunto",
+    },
+    "MWI": {
+        ("", "Regional Football League Division One"): "conjunto",
+    },
+    "LES": {
+        ("", "Lesotho District Leagues"): "conjunto",
+    },
+    "BDI": {
+        ("", "Troisième Division"): "conjunto",
+    },
+    "MAD": {
+        ("", "Division 2 des ligues régionales"): "conjunto",
+    },
+    "MRI": {
+        ("", "Mauritius Regional Leagues"): "conjunto",
+        ("", "Mauritius Regional Leagues Division 2"): "conjunto",
+    },
+    "EGY": {
+        ("BAHARY", "Bahary League"): "sem fonte",
+    },
+    "IDN": {
+        ("", "I-League Cup"): "em andamento",
+    },
+    "QAT": {
+        ("", "Qatar Stars League 3"): "em andamento",
+    },
+    "PRK": {
+        ("", "DPR Korea Football League 2"): "sem fonte",
+        ("", "DPR Korea Football League 3"): "sem fonte",
+    },
+    "IND": {
+        ("", "Indian State Leagues"): "conjunto",
+    },
+    "UZB": {
+        ("", "Viloyat chempionatlari"): "conjunto",
+    },
+    "JPN": {
+        ("", "Prefectural Leagues"): "conjunto",
+        ("", "Regional Leagues Division 2"): "conjunto",
+    },
+    "IRN": {
+        ("", "Provincial leagues"): "conjunto",
+    },
+    "CHN": {
+        ("", "Chinese provincial amateur leagues"): "conjunto",
+    },
+    "AFG": {
+        ("", "Afghanistan Provincial Leagues"): "conjunto",
+    },
+    "BHU": {
+        ("", "Dzongkhag Leagues"): "conjunto",
+    },
+    "MYA": {
+        ("", "State and Region Leagues"): "conjunto",
+    },
+    "PAN": {
+        ("", "Ligas Distritoriales de Panamá"): "conjunto",
+    },
+    "HAI": {
+        ("", "Championnats des ligues régionales"): "conjunto",
+    },
+    "NCA": {
+        ("", "Ascenso Departamental"): "conjunto",
+    },
+    "LCA": {
+        ("", "Saint Lucia District Leagues"): "conjunto",
+    },
+    "VIN": {
+        ("", "Saint Vincent Regional Leagues"): "conjunto",
+    },
+    "SLV": {
+        ("", "Liga Mayor de Fútbol Aficionado"): "conjunto",
+        ("", "Liga de Ascenso de Fútbol de El Salvador"): "em andamento",
+    },
+    "HON": {
+        ("", "Liga Intermedia de Honduras"): "sem fonte",
+    },
+    "MEX": {
+        ("", "Premier A"): "em andamento",
+    },
+    "CAN": {
+        ("", "Prairies Premier League"): "em andamento",
+    },
+    "KIR": {
+        ("", "KIFF Pro League"): "em andamento",
+        ("", "KIFF Pro League League 2"): "em andamento",
+    },
+    "VAN": {
+        ("SEE", "Shefa Football League"): "sem fonte",
+        ("TAE", "Tafea Football League"): "sem fonte",
+        ("SAM", "Sanma Football League"): "sem fonte",
+        ("MAP", "Malampa Football League"): "sem fonte",
+        ("PAM", "Penama Football League"): "sem fonte",
+        ("TOB", "Torba Football League"): "sem fonte",
+        ("LUG", "Luganville Football League"): "sem fonte",
+        ("LUG", "Luganville First Division"): "sem fonte",
+    },
+    "SOL": {
+        ("CT", "HFA Division One"): "sem fonte",
+        ("CT", "HFA Division Two"): "sem fonte",
+        ("", "Provincial FA leagues"): "conjunto",
+    },
+    "NZL": {
+        ("CAN", "Canterbury Championship League"): "sem fonte",
+        ("NSN", "Nelson Bays Division 2"): "sem fonte",
+        ("MBH", "Marlborough Division 1"): "sem fonte",
+        ("SCA", "South Canterbury Division 1"): "sem fonte",
+        ("OTA", "Otago Division 1"): "sem fonte",
+        ("STL", "Southland Division 1"): "sem fonte",
+        ("NRF", "NRF League One"): "sem fonte",
+        ("WBP", "WaiBOP League One"): "sem fonte",
+        ("CAN", "Canterbury Division 1"): "sem fonte",
+        ("NSN", "Nelson Bays Division 3"): "sem fonte",
+        ("MBH", "Marlborough Division 2"): "sem fonte",
+        ("SCA", "South Canterbury Division 2"): "sem fonte",
+        ("OTA", "Otago Division 2"): "sem fonte",
+        ("STL", "Southland Division 2"): "sem fonte",
+        ("NTL", "NRF Northland Division 1"): "sem fonte",
+        ("AUK", "NRF Division 1"): "sem fonte",
+        ("WKO", "Waikato Division 1"): "sem fonte",
+        ("BOP", "Bay League Division 1"): "sem fonte",
+        ("MWT", "Horizons Championship"): "sem fonte",
+        ("HKB", "Hawke's Bay Championship"): "sem fonte",
+        ("GIS", "Tairāwhiti Championship"): "sem fonte",
+        ("TKI", "Taranaki Championship"): "sem fonte",
+        ("CAP", "Capital 2"): "sem fonte",
+        ("CAN", "Canterbury Division 2"): "sem fonte",
+        ("NSN", "Nelson Bays Division 4"): "sem fonte",
+        ("SCA", "South Canterbury Division 3"): "sem fonte",
+        ("OTA", "Otago Division 3"): "sem fonte",
+        ("OTA", "North Otago Championship"): "sem fonte",
+    },
+    "NCL": {
+        ("NOU", "Ligue de Nouméa"): "sem fonte",
+        ("", "Ligues régionales de la Grande Terre"): "conjunto",
+        ("", "Championnats de district de la Grande Terre"): "conjunto",
+        ("", "Coupe Gillespie"): "sem fonte",
+    },
+    "TAH": {
+        ("", "Coupe des Îles"): "sem fonte",
+    },
+    "FIJ": {
+        ("", "Ricarnie Cup"): "sem fonte",
+    },
+    "PNG": {
+        ("", "Highlands Regional Championship"): "sem fonte",
+        ("NCD", "Port Moresby Soccer Association Premier Division"): "sem fonte",
+        ("LAE", "Lae Soccer Association League"): "sem fonte",
+        ("LAE", "Lahi Regional League"): "sem fonte",
+        ("GKA", "Goroka Soccer Association League"): "sem fonte",
+        ("HGU", "Mount Hagen Soccer Association League"): "sem fonte",
+        ("WAU", "Wau Kik"): "sem fonte",
+        ("WBG", "Wabag Soccer Association League"): "sem fonte",
+        ("KIM", "Kimbe Soccer Association League"): "sem fonte",
+        ("MAG", "Madang Soccer Association League"): "sem fonte",
+        ("MRL", "Manus Soccer League"): "sem fonte",
+        ("EBR", "East New Britain Soccer League"): "sem fonte",
+        ("NSB", "Bougainville League"): "sem fonte",
+        ("", "National District Championship"): "sem fonte",
+    },
+}
+
+# D-276: o MUNDO por importância
+ORDEM_MUNDO = [
+    "Copa Mundial de Clubes de la FIFA",
+    "Copa Intercontinental",
+    "Copa Intercontinental de la FIFA",
+    "Copa Rio",
+    "Copa Interamericana",
+    "Afro-Asian Club Championship",
+    "Copa Suruga Bank",
+    "Supercopa de Campeones Intercontinentales",
+    "Torneio Octogonal Rivadávia Corrêa Meyer",
+    "Copa Iberoamericana",
+    "Arab Club Champions Cup",
+    "Arab Cup Winners' Cup",
+    "Arab Super Cup",
+    "Coupe des clubs champions de l'Outre-Mer",
+    "Copa Pre-Libertadores",
+]
+
+# INVR-018: a fase nacional do Nepal espera o Guilherme dizer se é parte do nep-1
+MARCAS.setdefault("NEP", {})[("", "ANFA National League")] = "aguarda decisão"

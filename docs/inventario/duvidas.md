@@ -3127,3 +3127,37 @@ fonte ..., decidido em 30/12/2026" na observação da linha). As decisões, uma 
 - **Ásia e África:** entrou a liga de reservas dos Emirados (2008-2012, sem limite de idade); a liga do norte da Tasmânia
   começa em 1912; Teerã fica sem divisão de acesso, a Excellence do Marrocos fica e as ligas distritais da Zâmbia ficam
   sem linha, com a nota.
+
+## Revisão a fundo do inventário (30/12/2026)
+
+A revisão (pedido do Guilherme de 30/12) abriu 193 achados para o inventário em `docs/revisao/achados.csv` (ids INVU1,
+INVU2, INVS, INVF, INVA, INVC, INVO e INVR), e o Guilherme decidiu D-271 a D-284 (`docs/revisao/decisoes-guilherme.md`).
+Um workflow com um aplicador por confederação corrigiu os brutos; a ordem, o guia, o recado da Oceania e o MUNDO foram à
+mão. O inventário ficou com 4.778 competições e 414 partes (eram 4.779 e 357). Os ids feitos e não feitos estão na seção 7
+do COMECE-AQUI.
+- **D-271, linhas partidas (cerca de 60):** os anos que já estão num pacote viraram parte, com os anos no nome. Exemplos:
+  Hong Kong First Division League (1908-2013) no hkg-1, Liga Leumit (1955-1999) no isr-1, Coupe du Congo (1964-1997) no
+  cod-1, Central League (1970-2020) no nzl-2. A linha da lista ficou só com os anos que faltam.
+- **D-272:** divisão = nível nacional nas 326 ligas estaduais e locais da Argentina, do Paraguai (UFI), do Peru, do Equador e
+  da Bolívia.
+- **D-273:** marca na ordem (conjunto, sem fonte, em andamento, aguarda decisão) em 657 linhas.
+- **D-274 a D-277:** a ordem refeita em 15 camadas (seção 2.1 do guia).
+- **D-278:** 243 linhas "intermitente" com fim num ano passaram a "extinto". Voltou a Euro Cup de Malta, a copa oficial da
+  liga jogada na pré-temporada.
+- **D-281 a D-284:**
+  - linhas próprias para as ligas que foram o topo antes do título nacional (Bahamas, Ilhas Virgens Americanas) e para o
+    campeonato colonial de Cabo Verde;
+  - Niue e Palau entram;
+  - a exceção de Port Vila também vale para Honiara e Luganville;
+  - Regionalliga Mitte extinta, a Nord e a Süd "em andamento";
+  - o Trofeo de Campeones de 2019 é parte do arg-trofeo-campeones.
+- **Saíram:**
+  - a Football League Centenary Trophy (comemorativa de edição única);
+  - a Cassar Cup de Malta (beneficente, contra seleções militares);
+  - a Supercopa Movistar do Peru.
+- **Mudaram de país ou de nome:**
+  - a Copa Pre-Libertadores passou para MUNDO;
+  - a Veikkausliiga é agora Jalkapalloliiga;
+  - as 1ªs divisões de Botsuana Norte e Sul passaram a escopo nacional.
+- **Slugs ligados:** os 14 pacotes da América do Sul que estavam sem linha (as supercopas e as copas da liga) e o
+  bol-torneo-play-off.

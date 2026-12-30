@@ -306,6 +306,23 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
+**Revisão a fundo do inventário (30/12/2026, feita):** a revisão abriu 193 achados para o inventário (`docs/revisao/achados.csv`,
+ids INVU1, INVU2, INVS, INVF, INVA, INVC, INVO e INVR) e o Guilherme decidiu D-271 a D-284
+(`docs/revisao/decisoes-guilherme.md`). Correções feitas por um workflow com um aplicador por confederação (cada um só nos
+brutos dela) e, à mão, a ordem, o guia, o recado e o MUNDO. O bloco novo de `futebol/relacoes_inventario.py` ("Revisão a fundo")
+tem as partes que trocaram as antigas, os slugs e as escolhas à mão da ordem (COPA_PRINCIPAL, INTERNACIONAL, MARCAS,
+ORDEM_MUNDO); o `montar_inventario.py` tem as 15 camadas novas e a coluna marca. Total: 4.778 competições e 414 partes.
+Resumo em `duvidas.md`, "Revisão a fundo do inventário".
+- **Feitos:** INVU1-001 a 015 (menos 014), INVU2-001 a 019, INVS-001 a 045, INVF-001 a 015 (menos 007), INVA-001 a 026,
+  INVC-001 a 023 (menos 023), INVO-001 a 032, INVR-001 a 019.
+- **Não feitos:** INVU1-014 (a URL da RSSSF dos anos 1929-1945 da 1. division dinamarquesa: a nota cita a RSSSF sem
+  endereço); INVF-007 (conferir na RSSSF se a Zona de N'Djaména de 2016-2017 é a liga da cidade: fica a nota condicional, para
+  a coleta ou a revisão); INVC-023 (a Legends Cup de Névis não entrou: falta prova de que é a copa da Nevis FA).
+- **Em parte:** INVC-016 (o critério "inicio = 1ª edição conhecida" está no guia e foi aplicado nas 4 linhas do achado; as
+  linhas antigas que usam a fundação dizem isso na observação); INVO-021 (as ligas neozelandesas de 3º a 5º nível levam a
+  marca "sem fonte" pela prova do achado, sem conferência nova na web); INVR-012 (a D-279 está no guia; falta o Guilherme
+  pôr no plano de coleta).
+
 **Ordem de importância (30/12/2026, pedido do Guilherme):** `ordem-de-importancia.csv` (gerado pelo
 `montar_inventario.py`, a cada geração das páginas) põe as competições em 11 camadas, nas fases do plano de coleta, e numera
 cada uma dentro da confederação (`pos_conf`) e do país (`pos_pais`), com a coluna `coleta` (temos ou falta). O critério e

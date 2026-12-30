@@ -54,11 +54,11 @@ PAISES = {"MUNDO": "Mundo (globais e intercontinentais)", "CONMEBOL": "América 
           "BLR": "Belarus", "LTU": "Lituânia", "GIB": "Gibraltar", "AND": "Andorra", "MLT": "Malta", "EST": "Estônia",
           "GEO": "Geórgia", "NIR": "Irlanda do Norte", "LUX": "Luxemburgo", "MNE": "Montenegro", "WAL": "País de Gales",
           "SMR": "San Marino",
-          # OFC, pelo ranking FIFA de 18/11/2026 (coleta/comum-oceania/COMECE-AQUI.md); Tuvalu e Kiribati (fora da FIFA) no fim
+          # OFC, pelo ranking FIFA de 18/11/2026 (coleta/comum-oceania/COMECE-AQUI.md); Tuvalu e Kiribati (fora da FIFA) no fim, e Niue e Palau (D-282, 30/12/2026) depois
           "OFC": "Oceania (continentais e internacionais)",
           "NZL": "Nova Zelândia", "SOL": "Ilhas Salomão", "FIJ": "Fiji", "NCL": "Nova Caledônia", "TAH": "Taiti",
           "VAN": "Vanuatu", "PNG": "Papua-Nova Guiné", "COK": "Ilhas Cook", "SAM": "Samoa", "ASA": "Samoa Americana",
-          "TGA": "Tonga", "TUV": "Tuvalu", "KIR": "Kiribati",
+          "TGA": "Tonga", "TUV": "Tuvalu", "KIR": "Kiribati", "NIU": "Niue", "PLW": "Palau",
           # CONCACAF, pelo ranking FIFA de 18/11/2026 (coleta/comum-concacaf/COMECE-AQUI.md, 3.1); as Antilhas Holandesas
           # (extintas em 2010) logo depois de Curaçao; as 6 de fora da FIFA no fim
           "CONCACAF": "América do Norte, Central e Caribe (continentais e internacionais)",
@@ -108,7 +108,7 @@ PREPOSICAO = {"ARG": "da", "COL": "da", "VEN": "da", "BOL": "da",
               "CYP": "do", "AZE": "do", "KAZ": "do", "LIE": "de", "FRO": "das", "GIB": "de", "AND": "de", "MLT": "de",
               "LUX": "de", "MNE": "de", "WAL": "do", "SMR": "de", "SAA": "do",
               "NZL": "da", "SOL": "das", "FIJ": "de", "NCL": "da", "TAH": "do", "VAN": "de", "PNG": "de", "COK": "das",
-              "SAM": "de", "ASA": "da", "TGA": "de", "TUV": "de", "KIR": "de",
+              "SAM": "de", "ASA": "da", "TGA": "de", "TUV": "de", "KIR": "de", "NIU": "de", "PLW": "de",
               "USA": "dos", "CRC": "da", "JAM": "da", "HON": "de", "CUW": "de", "ANT": "das", "GUA": "da",
               "SLV": "de", "TRI": "de", "NCA": "da", "DOM": "da", "GUY": "da", "SKN": "de", "PUR": "de", "CUB": "de",
               "LCA": "de", "ATG": "de", "VIN": "de", "GRN": "de", "BER": "das", "BRB": "de", "MSR": "de",
@@ -128,7 +128,7 @@ CONFEDERACAO = {"MUNDO": "MUNDO", "CONMEBOL": "CONMEBOL", "BRA": "CONMEBOL", "AR
                 "URU": "CONMEBOL", "ECU": "CONMEBOL", "PAR": "CONMEBOL", "VEN": "CONMEBOL", "CHI": "CONMEBOL",
                 "PER": "CONMEBOL", "BOL": "CONMEBOL",
                 **{p: "UEFA" for p in ("UEFA", "ENG", "ITA", "ESP", "GER", "GDR", "SAA", "FRA", "POR", "BEL", "NED", "TUR", "GRE", "CZE", "TCH", "POL", "NOR", "DEN", "CYP", "SUI", "AUT", "HUN", "CRO", "SWE", "SCO", "ROU", "UKR", "AZE", "ISR", "SVN", "SVK", "BUL", "SRB", "YUG", "RUS", "URS", "ISL", "IRL", "ARM", "LVA", "BIH", "KVX", "FIN", "KAZ", "LIE", "MDA", "FRO", "ALB", "MKD", "BLR", "LTU", "GIB", "AND", "MLT", "EST", "GEO", "NIR", "LUX", "MNE", "WAL", "SMR")},
-                **{p: "OFC" for p in ("OFC", "NZL", "SOL", "FIJ", "NCL", "TAH", "VAN", "PNG", "COK", "SAM", "ASA", "TGA", "TUV", "KIR")},
+                **{p: "OFC" for p in ("OFC", "NZL", "SOL", "FIJ", "NCL", "TAH", "VAN", "PNG", "COK", "SAM", "ASA", "TGA", "TUV", "KIR", "NIU", "PLW")},
                 **{p: "CONCACAF" for p in ("CONCACAF", "MEX", "USA", "CAN", "PAN", "CRC", "JAM", "HON", "CUW", "ANT", "HAI", "GUA", "SLV", "TRI", "SUR", "NCA", "DOM", "GUY", "SKN", "PUR", "CUB", "LCA", "ATG", "VIN", "GRN", "BER", "BRB", "MSR", "BLZ", "ARU", "DMA", "CAY", "TCA", "VIR", "BAH", "VGB", "AIA", "GUF", "GLP", "MTQ", "SXM", "SMN", "BON")},
                 **{p: "AFC" for p in ("AFC", "KSA", "JPN", "KOR", "UAE", "IRN", "QAT", "THA", "MAS", "AUS", "UZB", "CHN", "IRQ", "JOR", "VIE", "SGP", "IDN", "CAM", "OMA", "KUW", "BHR", "TKM", "HKG", "LIB", "IND", "KGZ", "TJK", "BAN", "PHI", "TPE", "SYR", "MYA", "MNG", "BHU", "PRK", "MDV", "PLE", "BRU", "LAO", "MAC", "AFG", "NEP", "TLS", "SRI", "YEM", "PAK", "GUM", "NMI")},
                 **{p: "CAF" for p in ("CAF", "EGY", "MAR", "ALG", "RSA", "TAN", "ZAN", "TUN", "ANG", "COD", "SDN", "MLI", "CIV", "NGA", "LBY", "CGO", "ZAM", "GHA", "GUI", "MTN", "BOT", "SEN", "CMR", "KEN", "UGA", "MOZ", "TOG", "NIG", "SWZ", "BFA", "CPV", "BEN", "GAB", "COM", "GAM", "EQG", "MAD", "GNB", "RWA", "ZIM", "NAM", "MWI", "SLE", "BDI", "LBR", "ETH", "LES", "CTA", "SSD", "MRI", "CHA", "ERI", "STP", "DJI", "SOM", "SEY")}}
@@ -227,57 +227,96 @@ def ordem(x: dict):
             int(x["divisao"]) if x["divisao"].isdigit() else 99, -anos(x), x["nome"])
 
 
-# ordem de importância (pedido do Guilherme de 30/12/2026), nas fases do plano único de coleta
-# (docs/coleta/plano-de-coleta.md, 1): 1ª divisão, copa nacional, 2ª divisão e o resto; as continentais ativas na frente e o
-# histórico depois do que está vivo. Dentro de cada camada, o nível (divisão) e depois o ranking dos países (a ordem de
-# PAISES): todos os 3ºs níveis antes dos 4ºs.
-CAMADAS = {1: "continentais e internacionais ativas", 2: "1ª divisão nacional", 3: "copa nacional principal",
-           4: "2ª divisão nacional", 5: "3ª divisão e abaixo, ligas regionais e estaduais ativas",
-           6: "outros torneios nacionais ativos (supercopa, copa da liga, outras copas)", 7: "copas regionais e estaduais ativas",
-           8: "históricas de alcance amplo (continentais, nacionais e regionais extintas)",
-           9: "históricas estaduais e locais", 10: "seleções regionais", 11: "times reservas"}
+# ordem de importância (pedido do Guilherme de 30/12/2026; refeita com as decisões D-272 a D-279 da revisão de 30/12), nas fases
+# do plano único de coleta (docs/coleta/plano-de-coleta.md, 1): 1ª divisão, copa nacional, 2ª divisão e o resto, com as
+# continentais na frente (as extintas logo depois das ativas) e o histórico depois do que está vivo. Nas camadas de liga, o
+# nível (divisão) vem primeiro e depois o ranking dos países (a ordem de PAISES): todos os 3ºs níveis antes dos 4ºs. Nas outras,
+# o ranking dos países. A copa principal de cada país, a classe das internacionais, as marcas e a ordem do MUNDO são escolhas
+# à mão, em relacoes_inventario.py (COPA_PRINCIPAL, INTERNACIONAL, MARCAS, ORDEM_MUNDO).
+CAMADAS = {1: "continentais oficiais ativas", 2: "continentais oficiais extintas", 3: "1ª divisão nacional",
+           4: "copa nacional principal", 5: "2ª divisão nacional", 6: "internacionais de zona",
+           7: "1ªs divisões de outra época", 8: "3ª a 5ª divisão, ligas regionais e estaduais ativas",
+           9: "outros torneios nacionais ativos (supercopa, copa da liga, outras copas) e internacionais menores",
+           10: "copas regionais e estaduais ativas", 11: "ligas ativas do 6º nível para baixo (níveis históricos)",
+           12: "históricas de alcance amplo (nacionais e regionais extintas)", 13: "históricas estaduais e locais",
+           14: "seleções regionais", 15: "times reservas"}
+CAMADAS_DE_LIGA = (3, 5, 7, 8, 11, 12, 13)
 EXTINTOS = ("YUG", "URS", "TCH", "GDR", "SAA", "ANT")
 
 
-def camada(x: dict, copa_principal: set) -> int:
+def escolhas() -> tuple[dict, dict, dict, list]:
+    """As escolhas à mão de relacoes_inventario.py: copa principal, classe das internacionais, marcas e a ordem do MUNDO."""
+    sys.path.insert(0, str(ROOT / "futebol"))
+    import relacoes_inventario as r
+    return (getattr(r, "COPA_PRINCIPAL", {}), getattr(r, "INTERNACIONAL", {}), getattr(r, "MARCAS", {}),
+            getattr(r, "ORDEM_MUNDO", []))
+
+
+def camada(x: dict, copa: dict, inter: dict) -> int:
     viva = x["fim"] == "atual" or x["pais"] in EXTINTOS
     if x["tipo"] == "reservas" or any(p in x["nome"] for p in ("Aspirantes", "Segundos Quadros")):
-        return 11
+        return 15
     if x["tipo"] == "selecoes":
-        return 10
-    if x["escopo"] in ("global", "intercontinental", "continental", "internacional"):
-        return 1 if x["fim"] == "atual" else 8
-    if viva and x["escopo"] == "nacional" and x["tipo"] == "liga" and x["divisao"] in ("1", "2"):
-        return 2 if x["divisao"] == "1" else 4
-    if x["id"] in copa_principal:
-        return 3
+        return 14
+    if x["pais"] == "MUNDO":   # o MUNDO numa camada só, na ordem de ORDEM_MUNDO (D-276)
+        return 1
+    if x["escopo"] in ("global", "intercontinental", "continental"):
+        return 1 if x["fim"] == "atual" else 2
+    if x["escopo"] == "internacional":
+        classe = inter.get(x["pais"], {}).get(x["nome"], "menor")
+        if classe == "zona":
+            return 6
+        return 9 if x["fim"] == "atual" else 12
+    if (x["uf"], x["nome"]) == copa.get(x["pais"]):
+        return 4
+    if x["tipo"] == "liga" and x["divisao"] == "1" and x["escopo"] == "nacional" and (viva or x["pais"] in ("NIU", "PLW")):
+        return 3   # Niue e Palau na cauda da camada das 1ªs divisões, mesmo extintas (D-282)
+    if x["tipo"] == "liga" and x["divisao"] == "2" and viva:
+        return 5
+    if x["tipo"] == "liga" and x["divisao"] == "1" and not viva:
+        return 7
     if x["fim"] == "atual":
         if x["tipo"] == "liga":
-            return 5
-        return 6 if x["escopo"] == "nacional" else 7
-    return 8 if x["escopo"] in ("nacional", "regional") else 9
+            return 8 if not x["divisao"].isdigit() or int(x["divisao"]) <= 5 else 11
+        return 9 if x["escopo"] == "nacional" else 10
+    return 12 if x["escopo"] in ("nacional", "regional") else 13
 
 
 def escrever_ordem(linhas: list) -> Counter:
     """docs/inventario/ordem-de-importancia.csv: as competições (sem as partes, que vão com o pai) na ordem de importância,
     por confederação e, dentro dela, por país."""
     inteiras = [x for x in linhas if not x["parte_de"]]
-    copa_principal = set()
-    por_pais = defaultdict(list)
+    copa, inter, marcas, ordem_mundo = escolhas()
+    chaves = {(x["pais"], x["uf"], x["nome"]) for x in inteiras}
+    for pais, (uf, nome) in copa.items():
+        if (pais, uf, nome) not in chaves:
+            print(f"  AVISO COPA_PRINCIPAL sem linha: {pais} {uf} {nome}")
+    for pais, d in marcas.items():
+        for (uf, nome) in d:
+            if (pais, uf, nome) not in chaves:
+                print(f"  AVISO MARCAS sem linha: {pais} {uf} {nome}")
+    for pais, d in inter.items():
+        for nome in d:
+            if (pais, "", nome) not in chaves:
+                print(f"  AVISO INTERNACIONAL sem linha: {pais} {nome}")
+    for nome in ordem_mundo:
+        if ("MUNDO", "", nome) not in chaves:
+            print(f"  AVISO ORDEM_MUNDO sem linha: {nome}")
     for x in inteiras:
-        if x["escopo"] == "nacional" and x["tipo"] == "copa" and (x["fim"] == "atual" or x["pais"] in EXTINTOS):
-            por_pais[x["pais"]].append(x)
-    for pais, xs in por_pais.items():   # a do slug <pais>-copa; sem ela, a mais antiga
-        copa_principal.add(next((x for x in xs if x["slug"] == f"{pais.lower()}-copa"),
-                                max(xs, key=lambda x: (anos(x), -len(x["nome"]))))["id"])
-    for x in inteiras:
-        x["camada"] = camada(x, copa_principal)
+        x["camada"] = camada(x, copa, inter)
+        x["marca"] = marcas.get(x["pais"], {}).get((x["uf"], x["nome"]), "")
     rank = {p: i for i, p in enumerate(PAISES)}
-    chave_ = lambda x: (x["camada"], int(x["divisao"]) if x["divisao"].isdigit() else 99, rank.get(x["pais"], 999),
-                        ESCOPOS.index(x["escopo"]) if x["escopo"] in ESCOPOS else 9, -anos(x), x["nome"])
+    mundo = {n: i for i, n in enumerate(ordem_mundo)}
+
+    def chave_(x: dict):
+        div = int(x["divisao"]) if x["camada"] in CAMADAS_DE_LIGA and x["divisao"].isdigit() else 99
+        if x["camada"] == 7:   # as nacionais de outra época de todos os países antes das regionais, estaduais e locais
+            div = ESCOPOS.index(x["escopo"]) if x["escopo"] in ESCOPOS else 9
+        return (x["camada"], mundo.get(x["nome"], 999) if x["pais"] == "MUNDO" else 0, div, rank.get(x["pais"], 999),
+                ESCOPOS.index(x["escopo"]) if x["escopo"] in ESCOPOS else 9, -anos(x), x["nome"])
     confs = sorted({x["conf"] for x in inteiras}, key=lambda c: min(rank.get(x["pais"], 999) for x in inteiras if x["conf"] == c))
-    campos = ["conf", "pos_conf", "camada", "nome_camada", "pais", "pos_pais", "escopo", "uf", "nome", "divisao", "tipo",
-              "inicio", "fim", "situacao", "coleta", "slug", "id", "fonte"]
+    campos = ["conf", "pos_conf", "camada", "nome_camada", "marca", "pais", "pos_pais", "escopo", "uf", "nome", "divisao",
+              "tipo", "inicio", "fim", "situacao", "coleta", "slug", "id", "fonte"]
     n = Counter()
     with open(PASTA / "ordem-de-importancia.csv", "w", encoding="utf-8", newline="") as s:
         w = csv.DictWriter(s, fieldnames=campos, delimiter=";", lineterminator="\n", extrasaction="ignore")
