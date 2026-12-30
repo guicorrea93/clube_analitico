@@ -21,9 +21,11 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_afg import clube  # noqa: E402
+from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "afg-1"
 # temporada -> edição do ogol (os rótulos do seletor batem com o ano)
@@ -31,6 +33,11 @@ OGOL_ID = {"2012": 55300, "2013": 62544, "2014": 84026, "2015": 92302, "2016": 1
            "2018": 131161, "2019": 147480, "2020": 150045, "2022": 175688}
 # (temporada, nome no ogol) -> clube, quando a regra do nome não serve
 OGOL_NOME = {("2022", "De Maiwand Atalan"): "Atalan"}
+# Hora: o ogol dá a de Brasília (2012, 2013 e 2020 têm hora); vai no fuso do Afeganistão (hora_local). Conferida em
+# 30/12/2026 com as caixas de jogo da Wikipédia (hora local, "16:00 AFT"): 2012 e 2013 batem depois da conversão (11 de
+# 11), 2020 não (0 de 15: meia hora ou duas horas de diferença). A hora da caixa da Wikipédia, quando há, vale sobre a do
+# ogol (importar.caixas_wiki). Antes a hora do ogol ia como se fosse a local.
+FUSO = "Asia/Kabul"
 
 
 def _c(nome: str, tp: str) -> str:
@@ -120,7 +127,7 @@ def ogol(tp: str) -> list[dict]:
         if m is None or v is None or o["gols_mandante"] is None:
             continue
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"], o["data"], "ogol", f"ogol:{o['id']}",
-                           hora=o.get("hora"), rodada=o.get("rodada"), fase_ogol=o.get("fase"),
+                           hora=hora_local(o["data"], o.get("hora"), FUSO), rodada=o.get("rodada"), fase_ogol=o.get("fase"),
                            resultado=o.get("resultado", "")))
     return saida
 

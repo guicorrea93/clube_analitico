@@ -40,7 +40,7 @@ import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_afg import CLUBES, clube  # noqa: E402
-from explicacoes import ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
+from explicacoes import ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, REBAIXADO, SEM_ARTILHEIRO, TABELA_RSSSF  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -206,6 +206,10 @@ def caixas_wiki(r: dict, jogos: list[dict]) -> None:
         iguais += 1
         if x.get("trocada"):
             j["obs"].append("a caixa de jogo da Wikipédia dá o mando trocado")
+        if x.get("hora"):   # a hora local da caixa vale sobre a do ogol (fontes.FUSO)
+            if j.get("hora") and j["hora"] != x["hora"]:
+                j["obs"].append(f"hora da caixa de jogo da Wikipédia (o ogol dá {j['hora']})")
+            j["hora"] = x["hora"]
         if not j["gols"] and x["gols1"] is not None and x["gols2"] is not None and \
                 (len(x["gols1"]), len(x["gols2"])) == (j["gm"], j["gv"]) and (j["gm"] or j["gv"]):
             j["gols"] = [{"clube": c, "jogador": nome, "minuto": mi, "acrescimo": ac, "tipo": tipo, "fonte": "Wikipédia"}
@@ -556,6 +560,13 @@ def main() -> None:
     for r in res:
         r["obs"] += [f"correção na página da RSSSF: {motivo}" for (t, _), (_, _, motivo) in CONSERTA_TEXTO.items()
                      if t == r["tp"]]
+        if r["tp"] in SEM_ARTILHEIRO:   # D-75: sem duas fontes que se conferem
+            r["obs"].append(f"sem artilheiro (não há duas fontes que se conferem, D-75): {SEM_ARTILHEIRO[r['tp']]}")
+        for c in r["clf"]:   # a marca de rebaixado conferida com a página e a temporada seguinte (explicacoes.REBAIXADO)
+            if (r["tp"], c["clube"]) in REBAIXADO:
+                caiu, nota = REBAIXADO[(r["tp"], c["clube"])]
+                c["situacao"] = "rebaixado" if caiu else ("" if c["situacao"] == "rebaixado" else c["situacao"])
+                c["observacao"] = "; ".join(x for x in (c["observacao"], nota) if x)
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados = set()
     nomes_fonte = defaultdict(lambda: defaultdict(set))

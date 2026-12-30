@@ -240,10 +240,10 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os eliminados na fase de grupos (os 3ºs e os 4ºs) pelos pontos, saldo e gols pró da fase; os números são os da fase de grupos.
 - Grupo 1: De Maiwand Atalan à frente de De Spin Ghar Bazan com os mesmos 7 pontos (pelo saldo de gols).
 - Grupo 2: Oqaban Hindukush à frente de Mawjhai Amu com 1 ponto cada (pelo saldo de gols).
+- sem artilheiro (não há duas fontes que se conferem, D-75): só a Wikipédia (2012 Afghan Premier League, quadro: Hamidullah Karimi, 9); nenhuma 2ª fonte.
 - ogol: 15 jogos; 14 placares iguais, 0 diferentes, 1 com o mando trocado, 1 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Tabela da Wikipédia: 8 linhas iguais às da RSSSF, 0 diferentes.
 - Caixas de jogo da Wikipédia: 15 placares iguais, 0 diferentes.
-- Artilheiro: Hamidullah Karimi, 9.
 
 ### 2013
 
@@ -256,11 +256,11 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 - fora dos jogos (anulado): 2013-08-23 Shaheen Asmayee 3-1 Oqaban Hindukush (RSSSF: "annulled as both clubs fielded ineligible players").
 - correção na página da RSSSF: grupo 1: a tabela dá "4." ao De Spinghar Bazan (3 pontos) e "3." ao Mawjhai Amu (1 ponto), nessa ordem; pelos pontos e pela Wikipédia o De Spinghar Bazan é o 3º e o Mawjhai Amu o 4º.
 - correção na página da RSSSF: grupo 1: a outra metade da troca das posições.
+- sem artilheiro (não há duas fontes que se conferem, D-75): só a Wikipédia (2013 Afghan Premier League, quadro: Hamidullah Karimi e Hashmatullah Barakzai, 7 cada); nenhuma 2ª fonte.
 - ogol: 18 jogos; 16 placares iguais, 1 diferentes, 0 com o mando trocado, 1 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Tabela da Wikipédia: 6 linhas iguais às da RSSSF, 2 diferentes.
 - Caixas de jogo da Wikipédia: 16 placares iguais, 0 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Mawjhai Amu: (3, 0, 1, 2, 3, 7) x (3, 0, 2, 1, 3, 7); tabela RSSSF x Wikipédia, Oqaban Hindukush: (3, 2, 1, 0, 8, 3) x (3, 2, 1, 0, 8, 2); 2013-08-29 Simorgh Alborz 2-2 Mawjhai Amu (ogol 12-0).
-- Artilheiro: Hamidullah Karimi, 7; Hashmatullah Barakzai, 7.
 
 ### 2014
 
@@ -269,11 +269,11 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 - a caixa de jogo e a tabela da Wikipédia dão Toofan Harirod 0-2 De Maiwand Atalan (11/09); a RSSSF e o ogol dão 0-1, que fecha a tabela da RSSSF; a Wikipédia também dá 10 gols sofridos ao Mawjhai Amu (a RSSSF 9, que os jogos confirmam: Oqaban 5-2, Shaheen 4-2 e 2-0 no Abasin); fica a RSSSF.
 - autores dos gols de 7 jogo(s) pelas caixas de jogo da Wikipédia (33 gols).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os eliminados na fase de grupos (os 3ºs e os 4ºs) pelos pontos, saldo e gols pró da fase; os números são os da fase de grupos.
+- sem artilheiro (não há duas fontes que se conferem, D-75): só a Wikipédia (2014 Afghan Premier League, quadro: M. Riza Rizayee, 6); nenhuma 2ª fonte.
 - ogol: 19 jogos; 17 placares iguais, 0 diferentes, 0 com o mando trocado, 1 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Tabela da Wikipédia: 5 linhas iguais às da RSSSF, 3 diferentes.
 - Caixas de jogo da Wikipédia: 17 placares iguais, 1 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Mawjhai Amu: (3, 1, 0, 2, 6, 9) x (3, 1, 0, 2, 6, 10); tabela RSSSF x Wikipédia, De Maiwand Atalan: (3, 2, 0, 1, 4, 2) x (3, 2, 0, 1, 5, 2); tabela RSSSF x Wikipédia, Toofan Harirod: (3, 1, 1, 1, 4, 3) x (3, 1, 1, 1, 4, 4); 2014-09-11 Toofan Harirod 0-1 De Maiwand Atalan (caixa da Wikipédia 0-2).
-- Artilheiro: M. Riza Rizayee, 6.
 
 ### 2015
 
@@ -284,11 +284,11 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os eliminados na fase de grupos (os 3ºs e os 4ºs) pelos pontos, saldo e gols pró da fase; os números são os da fase de grupos.
 - Grupo A: Mawjhai Amu à frente de Oqaban Hindukush com os mesmos 4 pontos (pelo saldo de gols).
 - Grupo B: De Maiwand Atalan à frente de Toofan Harirod com os mesmos 4 pontos (pelo saldo de gols).
+- sem artilheiro (não há duas fontes que se conferem, D-75): só a Wikipédia (2015 Afghan Premier League, quadro: Mustafa Afshar, 5); nenhuma 2ª fonte.
 - ogol: 18 jogos; 18 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 1 datas diferentes.
 - Tabela da Wikipédia: 6 linhas iguais às da RSSSF, 2 diferentes.
 - Caixas de jogo da Wikipédia: 18 placares iguais, 0 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Mawjhai Amu: (3, 1, 1, 1, 3, 3) x (3, 2, 1, 0, 3, 3); tabela RSSSF x Wikipédia, Oqaban Hindukush: (3, 1, 1, 1, 2, 3) x (3, 1, 1, 2, 2, 3).
-- Artilheiro: Mustafa Afshar, 5.
 
 ### 2016
 
@@ -343,10 +343,10 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 - sem disputa do 3º lugar: os semifinalistas eliminados ficam em 3º e 4º pela campanha na fase de grupos (pontos, saldo, gols pró).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar (ou pela fase de grupos), depois os eliminados na fase de grupos (os 3ºs e os 4ºs) pelos pontos, saldo e gols pró da fase; os números são os da fase de grupos.
 - Grupo B: De Maiwand Atalan à frente de Oqaban Hindukush com os mesmos 2 pontos (pelo saldo de gols).
+- sem artilheiro (não há duas fontes que se conferem, D-75): só a Wikipédia (2020 Afghan Premier League, quadro: Javid Mirzad e Mostafa Rezaei, 3 cada); nenhuma 2ª fonte.
 - ogol: 15 jogos; 15 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Tabela da Wikipédia: 8 linhas iguais às da RSSSF, 0 diferentes.
 - Caixas de jogo da Wikipédia: 15 placares iguais, 0 diferentes.
-- Artilheiro: Javid Mirzad (Oqaban Hindukush), 3; Mostafa Rezaei (Simorgh Alborz), 3.
 
 ### 2021
 
@@ -387,10 +387,10 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 - Abu Muslim à frente de Attack Energy com os mesmos 28 pontos (pelo saldo de gols).
 - Toofan Herat à frente de Khurasan com os mesmos 12 pontos (pelo saldo de gols).
 - Aino Mina à frente de Jawanan Perozi com os mesmos 8 pontos (pelo saldo de gols).
+- sem artilheiro (não há duas fontes que se conferem, D-75): só a Wikipédia (2024–25 Afghanistan Champions League, quadro: Farhad Alizada, Sorkh Poshan, 18); nenhuma 2ª fonte.
 - Tabela da Wikipédia: 11 linhas iguais às da RSSSF, 0 diferentes.
 - Matriz de resultados da Wikipédia: 52 de 54 casas iguais.
 - Diferenças: 2024-12-30 Jawanan Perozi 2-3 Abu Muslim (matriz da Wikipédia 1-2); 2025-01-07 Adalat 2-3 Khurasan (matriz da Wikipédia 3-2).
-- Artilheiro: Farhad Alizada (Sorkh Poshan), 18.
 
 ### 2025
 
@@ -399,9 +399,9 @@ caixas de jogo e da matriz da Wikipédia (o jogo com o mando trocado à parte).
 - todos os jogos em Cabul, de 22 de novembro a 18 de dezembro de 2025 (a "2025–26" da Wikipédia); "Arman FC were admitted for unknown reasons, whereas three clubs which had qualified to enter did not: Attack Energy FC (Herat), Mawj Sahel (Takhar) and promoted side Piruzi (Kunduz)" (RSSSF).
 - a tabela da Wikipédia dá 10-11 de gols ao Khurasan (a RSSSF 9-10, que os 9 jogos da RSSSF confirmam); fica a RSSSF.
 - Istiqlal à frente de Sarsabz Yashlar com os mesmos 8 pontos (pelo confronto direto, RSSSF: "[3-1]" e "[1-3]").
+- sem artilheiro (não há duas fontes que se conferem, D-75): só a Wikipédia (2025 Afghanistan Champions League, quadro: Farhad Alizada, Abu Muslim, 9); nenhuma 2ª fonte.
 - Tabela da Wikipédia: 9 linhas iguais às da RSSSF, 1 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Khurasan: (9, 3, 3, 3, 9, 10) x (9, 3, 3, 3, 10, 11).
-- Artilheiro: Farhad Alizada (Abu Muslim), 9.
 
 ### 2026
 

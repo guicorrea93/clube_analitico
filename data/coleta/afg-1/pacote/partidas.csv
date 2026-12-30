@@ -2,76 +2,76 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0001,2006,Primeira fase,Grupo B,,2006-06-24,,Rosta,Feruzi,0,6,,,,,Cabul,,RSSSF,afgh06,,
 2010-0001,2010,Liga,,1,2010-06-07,,Feruzi,Shoa,6,2,,,,,Cabul,,RSSSF,afgh2010,,
 2010-0002,2010,Liga,,2,2010-06-14,,Feruzi,Pamir de Cabul,3,0,,,,,Cabul,,RSSSF,afgh2010,,
-2012-0001,2012,Primeira fase,Grupo 1,1,2012-09-18,08:00,De Maiwand Atalan,Shaheen Asmayee,3,1,,,,,Cabul,,RSSSF,afgh2012,,
-2012-0002,2012,Primeira fase,Grupo 1,1,2012-09-20,,De Abasin Sape,De Spin Ghar Bazan,0,1,,,,,Cabul,,RSSSF,afgh2012,,
-2012-0003,2012,Primeira fase,Grupo 1,2,2012-09-25,,Shaheen Asmayee,De Spin Ghar Bazan,0,1,,,,,Cabul,,RSSSF,afgh2012,,
-2012-0004,2012,Primeira fase,Grupo 1,2,2012-09-27,,De Maiwand Atalan,De Abasin Sape,3,0,,,,,Cabul,,RSSSF,afgh2012,,
-2012-0005,2012,Primeira fase,Grupo 1,3,2012-10-02,,De Maiwand Atalan,De Spin Ghar Bazan,1,1,,,,,Cabul,,RSSSF,afgh2012,,
-2012-0006,2012,Primeira fase,Grupo 1,3,2012-10-04,,Shaheen Asmayee,De Abasin Sape,3,0,,,,,Cabul,,RSSSF,afgh2012,,
-2012-0007,2012,Primeira fase,Grupo 2,1,2012-09-19,,Mawjhai Amu,Oqaban Hindukush,2,2,,,,,Cabul,,RSSSF,afgh2012,,
-2012-0008,2012,Primeira fase,Grupo 2,1,2012-09-21,,Simorgh Alborz,Toofan Harirod,1,4,,,,,Cabul,,RSSSF,afgh2012,,
-2012-0009,2012,Primeira fase,Grupo 2,2,2012-09-26,,Toofan Harirod,Oqaban Hindukush,4,0,,,,,Cabul,,RSSSF,afgh2012,,
-2012-0010,2012,Primeira fase,Grupo 2,2,2012-09-28,,Simorgh Alborz,Mawjhai Amu,4,2,,,,,Cabul,,RSSSF,afgh2012,,
-2012-0011,2012,Primeira fase,Grupo 2,3,2012-10-03,,Simorgh Alborz,Oqaban Hindukush,2,1,,,,,Cabul,,RSSSF,afgh2012,,
-2012-0012,2012,Primeira fase,Grupo 2,3,2012-10-05,,Toofan Harirod,Mawjhai Amu,4,0,,,,,Cabul,,RSSSF,afgh2012,,
-2012-0013,2012,Semifinais,,,2012-10-11,,De Maiwand Atalan,Simorgh Alborz,1,2,,,,,Cabul,,RSSSF,afgh2012,,
-2012-0014,2012,Semifinais,,,2012-10-12,,Toofan Harirod,De Spin Ghar Bazan,10,0,,,,,Cabul,,RSSSF,afgh2012,,"o ogol dá o mando trocado (De Spin Ghar Bazan 0-10 Toofan Harirod, 2012-10-12); a caixa de jogo da Wikipédia dá o mando trocado"
+2012-0001,2012,Primeira fase,Grupo 1,1,2012-09-18,15:30,De Maiwand Atalan,Shaheen Asmayee,3,1,,,,,Cabul,,RSSSF,afgh2012,,
+2012-0002,2012,Primeira fase,Grupo 1,1,2012-09-20,15:30,De Abasin Sape,De Spin Ghar Bazan,0,1,,,,,Cabul,,RSSSF,afgh2012,,
+2012-0003,2012,Primeira fase,Grupo 1,2,2012-09-25,15:30,Shaheen Asmayee,De Spin Ghar Bazan,0,1,,,,,Cabul,,RSSSF,afgh2012,,
+2012-0004,2012,Primeira fase,Grupo 1,2,2012-09-27,15:30,De Maiwand Atalan,De Abasin Sape,3,0,,,,,Cabul,,RSSSF,afgh2012,,
+2012-0005,2012,Primeira fase,Grupo 1,3,2012-10-02,15:30,De Maiwand Atalan,De Spin Ghar Bazan,1,1,,,,,Cabul,,RSSSF,afgh2012,,
+2012-0006,2012,Primeira fase,Grupo 1,3,2012-10-04,15:30,Shaheen Asmayee,De Abasin Sape,3,0,,,,,Cabul,,RSSSF,afgh2012,,
+2012-0007,2012,Primeira fase,Grupo 2,1,2012-09-19,15:30,Mawjhai Amu,Oqaban Hindukush,2,2,,,,,Cabul,,RSSSF,afgh2012,,
+2012-0008,2012,Primeira fase,Grupo 2,1,2012-09-21,15:30,Simorgh Alborz,Toofan Harirod,1,4,,,,,Cabul,,RSSSF,afgh2012,,
+2012-0009,2012,Primeira fase,Grupo 2,2,2012-09-26,15:30,Toofan Harirod,Oqaban Hindukush,4,0,,,,,Cabul,,RSSSF,afgh2012,,
+2012-0010,2012,Primeira fase,Grupo 2,2,2012-09-28,15:30,Simorgh Alborz,Mawjhai Amu,4,2,,,,,Cabul,,RSSSF,afgh2012,,
+2012-0011,2012,Primeira fase,Grupo 2,3,2012-10-03,15:30,Simorgh Alborz,Oqaban Hindukush,2,1,,,,,Cabul,,RSSSF,afgh2012,,
+2012-0012,2012,Primeira fase,Grupo 2,3,2012-10-05,15:30,Toofan Harirod,Mawjhai Amu,4,0,,,,,Cabul,,RSSSF,afgh2012,,
+2012-0013,2012,Semifinais,,,2012-10-11,14:30,De Maiwand Atalan,Simorgh Alborz,1,2,,,,,Cabul,,RSSSF,afgh2012,,
+2012-0014,2012,Semifinais,,,2012-10-12,14:30,Toofan Harirod,De Spin Ghar Bazan,10,0,,,,,Cabul,,RSSSF,afgh2012,,"o ogol dá o mando trocado (De Spin Ghar Bazan 0-10 Toofan Harirod, 2012-10-12); a caixa de jogo da Wikipédia dá o mando trocado"
 2012-0015,2012,Disputa do 3º lugar,,,2012-10-18,,De Maiwand Atalan,De Spin Ghar Bazan,3,2,,,,,Cabul,,RSSSF,afgh2012,,
-2012-0016,2012,Final,,,2012-10-19,,Toofan Harirod,Simorgh Alborz,2,1,,,,,Cabul,,RSSSF,afgh2012,,a caixa de jogo da Wikipédia dá o mando trocado
-2013-0001,2013,Primeira fase,Grupo 1,1,2013-08-22,08:30,Toofan Harirod,De Spin Ghar Bazan,5,0,,,,,Cabul,,RSSSF,afgh2013,,
-2013-0002,2013,Primeira fase,Grupo 1,1,2013-08-29,,Simorgh Alborz,Mawjhai Amu,2,2,,,,,Cabul,,RSSSF,afgh2013,,o ogol dá 12-0
-2013-0003,2013,Primeira fase,Grupo 1,2,2013-09-05,08:30,Simorgh Alborz,De Spin Ghar Bazan,5,0,,,,,Cabul,,RSSSF,afgh2013,,
-2013-0004,2013,Primeira fase,Grupo 1,2,2013-09-13,08:30,Toofan Harirod,Mawjhai Amu,3,0,,,,,Cabul,,RSSSF,afgh2013,,
-2013-0005,2013,Primeira fase,Grupo 1,3,2013-09-19,08:30,Toofan Harirod,Simorgh Alborz,3,3,,,,,Cabul,,RSSSF,afgh2013,,
-2013-0006,2013,Primeira fase,Grupo 1,3,2013-09-26,08:30,Mawjhai Amu,De Spin Ghar Bazan,1,2,,,,,Cabul,,RSSSF,afgh2013,,
-2013-0007,2013,Primeira fase,Grupo 2,1,2013-08-30,08:30,De Maiwand Atalan,De Abasin Sape,0,2,,,,,Cabul,,RSSSF,afgh2013,,
-2013-0008,2013,Primeira fase,Grupo 2,2,2013-09-06,08:30,De Maiwand Atalan,Oqaban Hindukush,1,2,,,,,Cabul,,RSSSF,afgh2013,,
-2013-0009,2013,Primeira fase,Grupo 2,3,2013-09-12,08:30,De Abasin Sape,Oqaban Hindukush,1,5,,,,,Cabul,,RSSSF,afgh2013,,
-2013-0010,2013,Primeira fase,Grupo 2,3,2013-09-20,08:30,Shaheen Asmayee,De Maiwand Atalan,2,0,,,,,Cabul,,RSSSF,afgh2013,,
+2012-0016,2012,Final,,,2012-10-19,14:30,Toofan Harirod,Simorgh Alborz,2,1,,,,,Cabul,,RSSSF,afgh2012,,a caixa de jogo da Wikipédia dá o mando trocado
+2013-0001,2013,Primeira fase,Grupo 1,1,2013-08-22,16:00,Toofan Harirod,De Spin Ghar Bazan,5,0,,,,,Cabul,,RSSSF,afgh2013,,
+2013-0002,2013,Primeira fase,Grupo 1,1,2013-08-29,16:00,Simorgh Alborz,Mawjhai Amu,2,2,,,,,Cabul,,RSSSF,afgh2013,,o ogol dá 12-0
+2013-0003,2013,Primeira fase,Grupo 1,2,2013-09-05,16:00,Simorgh Alborz,De Spin Ghar Bazan,5,0,,,,,Cabul,,RSSSF,afgh2013,,
+2013-0004,2013,Primeira fase,Grupo 1,2,2013-09-13,16:00,Toofan Harirod,Mawjhai Amu,3,0,,,,,Cabul,,RSSSF,afgh2013,,
+2013-0005,2013,Primeira fase,Grupo 1,3,2013-09-19,16:00,Toofan Harirod,Simorgh Alborz,3,3,,,,,Cabul,,RSSSF,afgh2013,,
+2013-0006,2013,Primeira fase,Grupo 1,3,2013-09-26,16:00,Mawjhai Amu,De Spin Ghar Bazan,1,2,,,,,Cabul,,RSSSF,afgh2013,,
+2013-0007,2013,Primeira fase,Grupo 2,1,2013-08-30,16:00,De Maiwand Atalan,De Abasin Sape,0,2,,,,,Cabul,,RSSSF,afgh2013,,
+2013-0008,2013,Primeira fase,Grupo 2,2,2013-09-06,16:00,De Maiwand Atalan,Oqaban Hindukush,1,2,,,,,Cabul,,RSSSF,afgh2013,,
+2013-0009,2013,Primeira fase,Grupo 2,3,2013-09-12,16:00,De Abasin Sape,Oqaban Hindukush,1,5,,,,,Cabul,,RSSSF,afgh2013,,
+2013-0010,2013,Primeira fase,Grupo 2,3,2013-09-20,16:00,Shaheen Asmayee,De Maiwand Atalan,2,0,,,,,Cabul,,RSSSF,afgh2013,,
 2013-0011,2013,Primeira fase,Grupo 2,1,2013-09-23,,Shaheen Asmayee,Oqaban Hindukush,1,1,,,,,Cabul,,RSSSF,afgh2013,,"jogo jogado de novo (RSSSF: ""replay"")"
-2013-0012,2013,Primeira fase,Grupo 2,2,2013-09-27,08:30,Shaheen Asmayee,De Abasin Sape,1,0,,,,,Cabul,,RSSSF,afgh2013,,
-2013-0013,2013,Semifinais,,,2013-10-03,07:30,Toofan Harirod,Shaheen Asmayee,2,0,,,,,Cabul,,RSSSF,afgh2013,,jogo de ida
-2013-0014,2013,Semifinais,,,2013-10-04,07:30,Oqaban Hindukush,Simorgh Alborz,2,1,,,,,Cabul,,RSSSF,afgh2013,,jogo de ida
-2013-0015,2013,Semifinais,,,2013-10-06,07:00,Shaheen Asmayee,Toofan Harirod,3,0,,,,,Cabul,,RSSSF,afgh2013,,"jogo de volta; corrigido: ida e volta nas semifinais, todos os jogos no estádio de Cabul: a RSSSF e a Wikipédia repetem no jogo de volta o mandante do jogo de ida; o ogol dá o mando trocado, como em todas as outras semifinais de ida e volta (2014 a 2017) (Shaheen Asmayee 3-0 Toofan Harirod, 06/10/2013); a caixa de jogo da Wikipédia dá o mando trocado"
-2013-0016,2013,Semifinais,,,2013-10-07,07:00,Simorgh Alborz,Oqaban Hindukush,3,1,,,,,Cabul,,RSSSF,afgh2013,,"jogo de volta; corrigido: ida e volta nas semifinais, todos os jogos no estádio de Cabul: a RSSSF e a Wikipédia repetem no jogo de volta o mandante do jogo de ida; o ogol dá o mando trocado, como em todas as outras semifinais de ida e volta (2014 a 2017) (Simorgh Alborz 3-1 Oqaban Hindukush, 07/10/2013, com prorrogação); a caixa de jogo da Wikipédia dá o mando trocado; com prorrogação"
-2013-0017,2013,Disputa do 3º lugar,,,2013-10-10,06:30,Toofan Harirod,Oqaban Hindukush,4,0,,,,,Cabul,,RSSSF,afgh2013,,
-2013-0018,2013,Final,,,2013-10-11,07:00,Shaheen Asmayee,Simorgh Alborz,3,1,,,,,Cabul,,RSSSF,afgh2013,,com prorrogação
-2014-0001,2014,Primeira fase,Grupo 1,1,2014-08-28,,Shaheen Asmayee,De Abasin Sape,5,1,,,,,Cabul,,RSSSF,afgh2014,,
-2014-0002,2014,Primeira fase,Grupo 1,1,2014-08-30,,Oqaban Hindukush,Mawjhai Amu,5,2,,,,,Cabul,,RSSSF,afgh2014,,
-2014-0003,2014,Primeira fase,Grupo 1,2,2014-09-04,,Shaheen Asmayee,Mawjhai Amu,4,2,,,,,Cabul,,RSSSF,afgh2014,,
-2014-0004,2014,Primeira fase,Grupo 1,2,2014-09-10,,Oqaban Hindukush,De Abasin Sape,5,1,,,,,Cabul,,RSSSF,afgh2014,,
-2014-0005,2014,Primeira fase,Grupo 1,3,2014-09-12,,Shaheen Asmayee,Oqaban Hindukush,1,2,,,,,Cabul,,RSSSF,afgh2014,,
-2014-0006,2014,Primeira fase,Grupo 1,3,2014-09-18,,Mawjhai Amu,De Abasin Sape,2,0,,,,,Cabul,,RSSSF,afgh2014,,
-2014-0007,2014,Primeira fase,Grupo 2,1,2014-08-29,,Simorgh Alborz,De Maiwand Atalan,1,3,,,,,Cabul,,RSSSF,afgh2014,,
-2014-0008,2014,Primeira fase,Grupo 2,1,2014-09-03,,Toofan Harirod,De Spin Ghar Bazan,1,1,,,,,Cabul,,RSSSF,afgh2014,,
-2014-0009,2014,Primeira fase,Grupo 2,2,2014-09-05,,Simorgh Alborz,De Spin Ghar Bazan,1,2,,,,,Cabul,,RSSSF,afgh2014,,
+2013-0012,2013,Primeira fase,Grupo 2,2,2013-09-27,16:00,Shaheen Asmayee,De Abasin Sape,1,0,,,,,Cabul,,RSSSF,afgh2013,,
+2013-0013,2013,Semifinais,,,2013-10-03,15:00,Toofan Harirod,Shaheen Asmayee,2,0,,,,,Cabul,,RSSSF,afgh2013,,jogo de ida
+2013-0014,2013,Semifinais,,,2013-10-04,15:00,Oqaban Hindukush,Simorgh Alborz,2,1,,,,,Cabul,,RSSSF,afgh2013,,jogo de ida
+2013-0015,2013,Semifinais,,,2013-10-06,14:30,Shaheen Asmayee,Toofan Harirod,3,0,,,,,Cabul,,RSSSF,afgh2013,,"jogo de volta; corrigido: ida e volta nas semifinais, todos os jogos no estádio de Cabul: a RSSSF e a Wikipédia repetem no jogo de volta o mandante do jogo de ida; o ogol dá o mando trocado, como em todas as outras semifinais de ida e volta (2014 a 2017) (Shaheen Asmayee 3-0 Toofan Harirod, 06/10/2013); a caixa de jogo da Wikipédia dá o mando trocado"
+2013-0016,2013,Semifinais,,,2013-10-07,14:30,Simorgh Alborz,Oqaban Hindukush,3,1,,,,,Cabul,,RSSSF,afgh2013,,"jogo de volta; corrigido: ida e volta nas semifinais, todos os jogos no estádio de Cabul: a RSSSF e a Wikipédia repetem no jogo de volta o mandante do jogo de ida; o ogol dá o mando trocado, como em todas as outras semifinais de ida e volta (2014 a 2017) (Simorgh Alborz 3-1 Oqaban Hindukush, 07/10/2013, com prorrogação); a caixa de jogo da Wikipédia dá o mando trocado; com prorrogação"
+2013-0017,2013,Disputa do 3º lugar,,,2013-10-10,14:00,Toofan Harirod,Oqaban Hindukush,4,0,,,,,Cabul,,RSSSF,afgh2013,,
+2013-0018,2013,Final,,,2013-10-11,14:30,Shaheen Asmayee,Simorgh Alborz,3,1,,,,,Cabul,,RSSSF,afgh2013,,com prorrogação
+2014-0001,2014,Primeira fase,Grupo 1,1,2014-08-28,16:00,Shaheen Asmayee,De Abasin Sape,5,1,,,,,Cabul,,RSSSF,afgh2014,,
+2014-0002,2014,Primeira fase,Grupo 1,1,2014-08-30,16:00,Oqaban Hindukush,Mawjhai Amu,5,2,,,,,Cabul,,RSSSF,afgh2014,,
+2014-0003,2014,Primeira fase,Grupo 1,2,2014-09-04,16:00,Shaheen Asmayee,Mawjhai Amu,4,2,,,,,Cabul,,RSSSF,afgh2014,,
+2014-0004,2014,Primeira fase,Grupo 1,2,2014-09-10,16:00,Oqaban Hindukush,De Abasin Sape,5,1,,,,,Cabul,,RSSSF,afgh2014,,
+2014-0005,2014,Primeira fase,Grupo 1,3,2014-09-12,16:00,Shaheen Asmayee,Oqaban Hindukush,1,2,,,,,Cabul,,RSSSF,afgh2014,,
+2014-0006,2014,Primeira fase,Grupo 1,3,2014-09-18,15:00,Mawjhai Amu,De Abasin Sape,2,0,,,,,Cabul,,RSSSF,afgh2014,,
+2014-0007,2014,Primeira fase,Grupo 2,1,2014-08-29,16:00,Simorgh Alborz,De Maiwand Atalan,1,3,,,,,Cabul,,RSSSF,afgh2014,,
+2014-0008,2014,Primeira fase,Grupo 2,1,2014-09-03,16:00,Toofan Harirod,De Spin Ghar Bazan,1,1,,,,,Cabul,,RSSSF,afgh2014,,
+2014-0009,2014,Primeira fase,Grupo 2,2,2014-09-05,16:00,Simorgh Alborz,De Spin Ghar Bazan,1,2,,,,,Cabul,,RSSSF,afgh2014,,
 2014-0010,2014,Primeira fase,Grupo 2,2,2014-09-11,,Toofan Harirod,De Maiwand Atalan,0,1,,,,,Cabul,,RSSSF,afgh2014,,a caixa de jogo da Wikipédia dá 0-2
-2014-0011,2014,Primeira fase,Grupo 2,3,2014-09-17,,Simorgh Alborz,Toofan Harirod,1,3,,,,,Cabul,,RSSSF,afgh2014,,
-2014-0012,2014,Primeira fase,Grupo 2,3,2014-09-19,,De Spin Ghar Bazan,De Maiwand Atalan,1,0,,,,,Cabul,,RSSSF,afgh2014,,
-2014-0013,2014,Semifinais,,,2014-09-22,,Oqaban Hindukush,De Maiwand Atalan,1,1,,,,,Cabul,,RSSSF,afgh2014,,jogo de ida
-2014-0014,2014,Semifinais,,,2014-09-23,,De Spin Ghar Bazan,Shaheen Asmayee,1,1,,,,,Cabul,,RSSSF,afgh2014,,jogo de ida
-2014-0015,2014,Semifinais,,,2014-09-25,,De Maiwand Atalan,Oqaban Hindukush,1,1,7,8,,,Cabul,,RSSSF,afgh2014,,jogo de volta; com prorrogação; Oqaban Hindukush venceu nos pênaltis por 8-7
-2014-0016,2014,Semifinais,,,2014-09-26,,Shaheen Asmayee,De Spin Ghar Bazan,3,0,,,,,Cabul,,RSSSF,afgh2014,,jogo de volta
-2014-0017,2014,Disputa do 3º lugar,,,2014-10-02,,De Spin Ghar Bazan,De Maiwand Atalan,5,5,4,2,,,Cabul,,RSSSF,afgh2014,,com prorrogação; De Spin Ghar Bazan venceu nos pênaltis por 4-2
-2014-0018,2014,Final,,,2014-10-03,,Shaheen Asmayee,Oqaban Hindukush,3,2,,,,,Cabul,,RSSSF,afgh2014,,com prorrogação
-2015-0001,2015,Primeira fase,Grupo A,1,2015-08-28,,Oqaban Hindukush,De Abasin Sape,1,1,,,,,Cabul,,RSSSF,afgh2015,,
-2015-0002,2015,Primeira fase,Grupo A,1,2015-09-02,,De Spin Ghar Bazan,Mawjhai Amu,2,2,,,,,Cabul,,RSSSF,afgh2015,,o ogol dá a data 2015-08-28
-2015-0003,2015,Primeira fase,Grupo A,2,2015-09-04,,Oqaban Hindukush,Mawjhai Amu,1,0,,,,,Cabul,,RSSSF,afgh2015,,
-2015-0004,2015,Primeira fase,Grupo A,2,2015-09-10,,De Spin Ghar Bazan,De Abasin Sape,3,1,,,,,Cabul,,RSSSF,afgh2015,,
-2015-0005,2015,Primeira fase,Grupo A,3,2015-09-16,,Oqaban Hindukush,De Spin Ghar Bazan,0,2,,,,,Cabul,,RSSSF,afgh2015,,
-2015-0006,2015,Primeira fase,Grupo A,3,2015-09-18,,Mawjhai Amu,De Abasin Sape,1,0,,,,,Cabul,,RSSSF,afgh2015,,
-2015-0007,2015,Primeira fase,Grupo B,1,2015-08-27,,Shaheen Asmayee,Simorgh Alborz,1,3,,,,,Cabul,,RSSSF,afgh2015,,
-2015-0008,2015,Primeira fase,Grupo B,1,2015-08-29,,Toofan Harirod,De Maiwand Atalan,2,2,,,,,Cabul,,RSSSF,afgh2015,,
-2015-0009,2015,Primeira fase,Grupo B,2,2015-09-03,,Shaheen Asmayee,Toofan Harirod,3,0,,,,,Cabul,,RSSSF,afgh2015,,
-2015-0010,2015,Primeira fase,Grupo B,2,2015-09-09,,De Maiwand Atalan,Simorgh Alborz,2,1,,,,,Cabul,,RSSSF,afgh2015,,
-2015-0011,2015,Primeira fase,Grupo B,3,2015-09-11,,Shaheen Asmayee,De Maiwand Atalan,1,0,,,,,Cabul,,RSSSF,afgh2015,,
-2015-0012,2015,Primeira fase,Grupo B,3,2015-09-17,,Toofan Harirod,Simorgh Alborz,3,2,,,,,Cabul,,RSSSF,afgh2015,,
-2015-0013,2015,Semifinais,,,2015-09-26,,De Spin Ghar Bazan,De Maiwand Atalan,0,1,,,,,Cabul,,RSSSF,afgh2015,,jogo de ida
-2015-0014,2015,Semifinais,,,2015-09-27,,Shaheen Asmayee,Mawjhai Amu,3,2,,,,,Cabul,,RSSSF,afgh2015,,jogo de ida
-2015-0015,2015,Semifinais,,,2015-09-28,,De Maiwand Atalan,De Spin Ghar Bazan,1,2,2,4,,,Cabul,,RSSSF,afgh2015,,jogo de volta; com prorrogação; De Spin Ghar Bazan venceu nos pênaltis por 4-2
-2015-0016,2015,Semifinais,,,2015-09-29,,Mawjhai Amu,Shaheen Asmayee,1,1,,,,,Cabul,,RSSSF,afgh2015,,jogo de volta
-2015-0017,2015,Disputa do 3º lugar,,,2015-10-01,,De Maiwand Atalan,Mawjhai Amu,5,1,,,,,Cabul,,RSSSF,afgh2015,,a caixa de jogo da Wikipédia dá o mando trocado
-2015-0018,2015,Final,,,2015-10-02,,De Spin Ghar Bazan,Shaheen Asmayee,0,0,4,3,,,Cabul,,RSSSF,afgh2015,,a caixa de jogo da Wikipédia dá o mando trocado; com prorrogação; De Spin Ghar Bazan venceu nos pênaltis por 4-3
+2014-0011,2014,Primeira fase,Grupo 2,3,2014-09-17,16:00,Simorgh Alborz,Toofan Harirod,1,3,,,,,Cabul,,RSSSF,afgh2014,,
+2014-0012,2014,Primeira fase,Grupo 2,3,2014-09-19,16:00,De Spin Ghar Bazan,De Maiwand Atalan,1,0,,,,,Cabul,,RSSSF,afgh2014,,
+2014-0013,2014,Semifinais,,,2014-09-22,15:30,Oqaban Hindukush,De Maiwand Atalan,1,1,,,,,Cabul,,RSSSF,afgh2014,,jogo de ida
+2014-0014,2014,Semifinais,,,2014-09-23,15:30,De Spin Ghar Bazan,Shaheen Asmayee,1,1,,,,,Cabul,,RSSSF,afgh2014,,jogo de ida
+2014-0015,2014,Semifinais,,,2014-09-25,15:30,De Maiwand Atalan,Oqaban Hindukush,1,1,7,8,,,Cabul,,RSSSF,afgh2014,,jogo de volta; com prorrogação; Oqaban Hindukush venceu nos pênaltis por 8-7
+2014-0016,2014,Semifinais,,,2014-09-26,14:30,Shaheen Asmayee,De Spin Ghar Bazan,3,0,,,,,Cabul,,RSSSF,afgh2014,,jogo de volta
+2014-0017,2014,Disputa do 3º lugar,,,2014-10-02,14:30,De Spin Ghar Bazan,De Maiwand Atalan,5,5,4,2,,,Cabul,,RSSSF,afgh2014,,com prorrogação; De Spin Ghar Bazan venceu nos pênaltis por 4-2
+2014-0018,2014,Final,,,2014-10-03,14:30,Shaheen Asmayee,Oqaban Hindukush,3,2,,,,,Cabul,,RSSSF,afgh2014,,com prorrogação
+2015-0001,2015,Primeira fase,Grupo A,1,2015-08-28,16:00,Oqaban Hindukush,De Abasin Sape,1,1,,,,,Cabul,,RSSSF,afgh2015,,
+2015-0002,2015,Primeira fase,Grupo A,1,2015-09-02,16:00,De Spin Ghar Bazan,Mawjhai Amu,2,2,,,,,Cabul,,RSSSF,afgh2015,,o ogol dá a data 2015-08-28
+2015-0003,2015,Primeira fase,Grupo A,2,2015-09-04,16:00,Oqaban Hindukush,Mawjhai Amu,1,0,,,,,Cabul,,RSSSF,afgh2015,,
+2015-0004,2015,Primeira fase,Grupo A,2,2015-09-10,16:00,De Spin Ghar Bazan,De Abasin Sape,3,1,,,,,Cabul,,RSSSF,afgh2015,,
+2015-0005,2015,Primeira fase,Grupo A,3,2015-09-16,16:00,Oqaban Hindukush,De Spin Ghar Bazan,0,2,,,,,Cabul,,RSSSF,afgh2015,,
+2015-0006,2015,Primeira fase,Grupo A,3,2015-09-18,16:00,Mawjhai Amu,De Abasin Sape,1,0,,,,,Cabul,,RSSSF,afgh2015,,
+2015-0007,2015,Primeira fase,Grupo B,1,2015-08-27,16:00,Shaheen Asmayee,Simorgh Alborz,1,3,,,,,Cabul,,RSSSF,afgh2015,,
+2015-0008,2015,Primeira fase,Grupo B,1,2015-08-29,16:00,Toofan Harirod,De Maiwand Atalan,2,2,,,,,Cabul,,RSSSF,afgh2015,,
+2015-0009,2015,Primeira fase,Grupo B,2,2015-09-03,16:00,Shaheen Asmayee,Toofan Harirod,3,0,,,,,Cabul,,RSSSF,afgh2015,,
+2015-0010,2015,Primeira fase,Grupo B,2,2015-09-09,16:00,De Maiwand Atalan,Simorgh Alborz,2,1,,,,,Cabul,,RSSSF,afgh2015,,
+2015-0011,2015,Primeira fase,Grupo B,3,2015-09-11,16:00,Shaheen Asmayee,De Maiwand Atalan,1,0,,,,,Cabul,,RSSSF,afgh2015,,
+2015-0012,2015,Primeira fase,Grupo B,3,2015-09-17,16:00,Toofan Harirod,Simorgh Alborz,3,2,,,,,Cabul,,RSSSF,afgh2015,,
+2015-0013,2015,Semifinais,,,2015-09-26,15:30,De Spin Ghar Bazan,De Maiwand Atalan,0,1,,,,,Cabul,,RSSSF,afgh2015,,jogo de ida
+2015-0014,2015,Semifinais,,,2015-09-27,15:30,Shaheen Asmayee,Mawjhai Amu,3,2,,,,,Cabul,,RSSSF,afgh2015,,jogo de ida
+2015-0015,2015,Semifinais,,,2015-09-28,15:30,De Maiwand Atalan,De Spin Ghar Bazan,1,2,2,4,,,Cabul,,RSSSF,afgh2015,,jogo de volta; com prorrogação; De Spin Ghar Bazan venceu nos pênaltis por 4-2
+2015-0016,2015,Semifinais,,,2015-09-29,14:30,Mawjhai Amu,Shaheen Asmayee,1,1,,,,,Cabul,,RSSSF,afgh2015,,jogo de volta
+2015-0017,2015,Disputa do 3º lugar,,,2015-10-01,14:30,De Maiwand Atalan,Mawjhai Amu,5,1,,,,,Cabul,,RSSSF,afgh2015,,a caixa de jogo da Wikipédia dá o mando trocado
+2015-0018,2015,Final,,,2015-10-02,14:30,De Spin Ghar Bazan,Shaheen Asmayee,0,0,4,3,,,Cabul,,RSSSF,afgh2015,,a caixa de jogo da Wikipédia dá o mando trocado; com prorrogação; De Spin Ghar Bazan venceu nos pênaltis por 4-3
 2016-0001,2016,Primeira fase,Grupo A,1,2016-08-26,,Shaheen Asmayee,Toofan Harirod,0,2,,,,,Cabul,,RSSSF,afgh2016,,
 2016-0002,2016,Primeira fase,Grupo A,1,2016-08-31,,De Maiwand Atalan,De Abasin Sape,3,0,,,,,Cabul,,RSSSF,afgh2016,,
 2016-0003,2016,Primeira fase,Grupo A,2,2016-09-02,,De Abasin Sape,Shaheen Asmayee,0,5,,,,,Cabul,,RSSSF,afgh2016,,
@@ -108,21 +108,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0016,2017,Semifinais,,,2017-10-20,,Simorgh Alborz,Shaheen Asmayee,3,4,,,,,Cabul,,RSSSF,afgh2017,,jogo de volta
 2017-0017,2017,Disputa do 3º lugar,,,2017-10-26,,Simorgh Alborz,De Spin Ghar Bazan,0,1,,,,,Cabul,,RSSSF,afgh2017,,
 2017-0018,2017,Final,,,2017-10-27,,Shaheen Asmayee,De Maiwand Atalan,4,3,,,,,Cabul,,RSSSF,afgh2017,,com prorrogação
-2018-0001,2018,Primeira fase,Grupo A,,2018-10-07,,Shaheen Asmayee,Mawjhai Amu,2,0,,,,,Cabul,,RSSSF,afgh2018,,
-2018-0002,2018,Primeira fase,Grupo A,,2018-10-09,,De Spin Ghar Bazan,De Abasin Sape,2,3,,,,,Cabul,,RSSSF,afgh2018,,
-2018-0003,2018,Primeira fase,Grupo A,,2018-10-11,,Shaheen Asmayee,De Abasin Sape,1,0,,,,,Cabul,,RSSSF,afgh2018,,
-2018-0004,2018,Primeira fase,Grupo A,,2018-10-13,,De Spin Ghar Bazan,Mawjhai Amu,1,1,,,,,Cabul,,RSSSF,afgh2018,,
-2018-0005,2018,Primeira fase,Grupo A,,2018-10-15,,Shaheen Asmayee,De Spin Ghar Bazan,3,1,,,,,Cabul,,RSSSF,afgh2018,,
-2018-0006,2018,Primeira fase,Grupo A,,2018-10-17,,De Abasin Sape,Mawjhai Amu,1,1,,,,,Cabul,,RSSSF,afgh2018,,
-2018-0007,2018,Primeira fase,Grupo B,,2018-10-08,,De Maiwand Atalan,Oqaban Hindukush,2,0,,,,,Cabul,,RSSSF,afgh2018,,
-2018-0008,2018,Primeira fase,Grupo B,,2018-10-10,,Simorgh Alborz,Toofan Harirod,0,1,,,,,Cabul,,RSSSF,afgh2018,,
-2018-0009,2018,Primeira fase,Grupo B,,2018-10-12,,De Maiwand Atalan,Toofan Harirod,0,3,,,,,Cabul,,RSSSF,afgh2018,,
-2018-0010,2018,Primeira fase,Grupo B,,2018-10-14,,Simorgh Alborz,Oqaban Hindukush,3,1,,,,,Cabul,,RSSSF,afgh2018,,
-2018-0011,2018,Primeira fase,Grupo B,,2018-10-16,,De Maiwand Atalan,Simorgh Alborz,2,0,,,,,Cabul,,RSSSF,afgh2018,,
-2018-0012,2018,Primeira fase,Grupo B,,2018-10-18,,Toofan Harirod,Oqaban Hindukush,3,0,,,,,Cabul,,RSSSF,afgh2018,,
-2018-0013,2018,Semifinais,,,2018-10-22,,Shaheen Asmayee,De Maiwand Atalan,1,0,,,,,Cabul,,RSSSF,afgh2018,,
-2018-0014,2018,Semifinais,,,2018-10-23,,Toofan Harirod,De Abasin Sape,4,0,,,,,Cabul,,RSSSF,afgh2018,,
-2018-0015,2018,Final,,,2018-10-25,,Shaheen Asmayee,Toofan Harirod,0,1,,,,,Cabul,,RSSSF,afgh2018,,com prorrogação
+2018-0001,2018,Primeira fase,Grupo A,,2018-10-07,17:30,Shaheen Asmayee,Mawjhai Amu,2,0,,,,,Cabul,,RSSSF,afgh2018,,
+2018-0002,2018,Primeira fase,Grupo A,,2018-10-09,17:30,De Spin Ghar Bazan,De Abasin Sape,2,3,,,,,Cabul,,RSSSF,afgh2018,,
+2018-0003,2018,Primeira fase,Grupo A,,2018-10-11,17:30,Shaheen Asmayee,De Abasin Sape,1,0,,,,,Cabul,,RSSSF,afgh2018,,
+2018-0004,2018,Primeira fase,Grupo A,,2018-10-13,17:30,De Spin Ghar Bazan,Mawjhai Amu,1,1,,,,,Cabul,,RSSSF,afgh2018,,
+2018-0005,2018,Primeira fase,Grupo A,,2018-10-15,17:30,Shaheen Asmayee,De Spin Ghar Bazan,3,1,,,,,Cabul,,RSSSF,afgh2018,,
+2018-0006,2018,Primeira fase,Grupo A,,2018-10-17,17:30,De Abasin Sape,Mawjhai Amu,1,1,,,,,Cabul,,RSSSF,afgh2018,,
+2018-0007,2018,Primeira fase,Grupo B,,2018-10-08,17:30,De Maiwand Atalan,Oqaban Hindukush,2,0,,,,,Cabul,,RSSSF,afgh2018,,
+2018-0008,2018,Primeira fase,Grupo B,,2018-10-10,17:30,Simorgh Alborz,Toofan Harirod,0,1,,,,,Cabul,,RSSSF,afgh2018,,
+2018-0009,2018,Primeira fase,Grupo B,,2018-10-12,17:30,De Maiwand Atalan,Toofan Harirod,0,3,,,,,Cabul,,RSSSF,afgh2018,,
+2018-0010,2018,Primeira fase,Grupo B,,2018-10-14,17:30,Simorgh Alborz,Oqaban Hindukush,3,1,,,,,Cabul,,RSSSF,afgh2018,,
+2018-0011,2018,Primeira fase,Grupo B,,2018-10-16,17:30,De Maiwand Atalan,Simorgh Alborz,2,0,,,,,Cabul,,RSSSF,afgh2018,,
+2018-0012,2018,Primeira fase,Grupo B,,2018-10-18,17:30,Toofan Harirod,Oqaban Hindukush,3,0,,,,,Cabul,,RSSSF,afgh2018,,
+2018-0013,2018,Semifinais,,,2018-10-22,17:30,Shaheen Asmayee,De Maiwand Atalan,1,0,,,,,Cabul,,RSSSF,afgh2018,,
+2018-0014,2018,Semifinais,,,2018-10-23,17:30,Toofan Harirod,De Abasin Sape,4,0,,,,,Cabul,,RSSSF,afgh2018,,
+2018-0015,2018,Final,,,2018-10-25,17:30,Shaheen Asmayee,Toofan Harirod,0,1,,,,,Cabul,,RSSSF,afgh2018,,com prorrogação
 2019-0001,2019,Primeira fase,Grupo 1,,2019-08-20,,Toofan Harirod,Simorgh Alborz,1,0,,,,,Cabul,,RSSSF,afgh2019,,
 2019-0002,2019,Primeira fase,Grupo 1,,2019-08-22,,De Maiwand Atalan,Mawjhai Amu,1,1,,,,,Cabul,,RSSSF,afgh2019,,
 2019-0003,2019,Primeira fase,Grupo 1,,2019-08-28,,Toofan Harirod,Mawjhai Amu,3,2,,,,,Cabul,,RSSSF,afgh2019,,
@@ -138,21 +138,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0013,2019,Semifinais,,,2019-09-12,,Toofan Harirod,De Spin Ghar Bazan,2,0,,,,,Cabul,,RSSSF,afgh2019,,
 2019-0014,2019,Semifinais,,,2019-09-13,,Shaheen Asmayee,Simorgh Alborz,5,0,,,,,Cabul,,RSSSF,afgh2019,,
 2019-0015,2019,Final,,,2019-09-20,,Shaheen Asmayee,Toofan Harirod,0,1,,,,,Cabul,,RSSSF,afgh2019,,"o ogol dá o mando trocado (Toofan Harirod 1-0 Shaheen Asmayee, 2019-09-20); com prorrogação"
-2020-0001,2020,Primeira fase,Grupo A,,2020-09-24,09:30,Toofan Harirod,De Abasin Sape,1,0,,,,,Cabul,,RSSSF,afgh2020,,
-2020-0002,2020,Primeira fase,Grupo A,,2020-09-28,08:00,De Spin Ghar Bazan,Mawjhai Amu,1,0,,,,,Cabul,,RSSSF,afgh2020,,
-2020-0003,2020,Primeira fase,Grupo A,,2020-09-30,08:00,Toofan Harirod,Mawjhai Amu,4,1,,,,,Cabul,,RSSSF,afgh2020,,
-2020-0004,2020,Primeira fase,Grupo A,,2020-10-02,10:00,De Spin Ghar Bazan,De Abasin Sape,4,1,,,,,Cabul,,RSSSF,afgh2020,,
-2020-0005,2020,Primeira fase,Grupo A,,2020-10-06,08:00,Toofan Harirod,De Spin Ghar Bazan,2,0,,,,,Cabul,,RSSSF,afgh2020,,
-2020-0006,2020,Primeira fase,Grupo A,,2020-10-08,10:00,Mawjhai Amu,De Abasin Sape,1,3,,,,,Cabul,,RSSSF,afgh2020,,
-2020-0007,2020,Primeira fase,Grupo B,,2020-09-25,09:30,Shaheen Asmayee,De Maiwand Atalan,3,0,,,,,Cabul,,RSSSF,afgh2020,,
-2020-0008,2020,Primeira fase,Grupo B,,2020-09-29,08:00,Simorgh Alborz,Oqaban Hindukush,5,0,,,,,Cabul,,RSSSF,afgh2020,,
-2020-0009,2020,Primeira fase,Grupo B,,2020-10-01,10:00,Shaheen Asmayee,Oqaban Hindukush,1,1,,,,,Cabul,,RSSSF,afgh2020,,
-2020-0010,2020,Primeira fase,Grupo B,,2020-10-05,08:00,Simorgh Alborz,De Maiwand Atalan,1,1,,,,,Cabul,,RSSSF,afgh2020,,
-2020-0011,2020,Primeira fase,Grupo B,,2020-10-07,08:00,Shaheen Asmayee,Simorgh Alborz,3,1,,,,,Cabul,,RSSSF,afgh2020,,
-2020-0012,2020,Primeira fase,Grupo B,,2020-10-09,10:00,Oqaban Hindukush,De Maiwand Atalan,2,2,,,,,Cabul,,RSSSF,afgh2020,,
-2020-0013,2020,Semifinais,,,2020-10-12,10:00,Shaheen Asmayee,De Spin Ghar Bazan,2,0,,,,,Cabul,,RSSSF,afgh2020,,
-2020-0014,2020,Semifinais,,,2020-10-13,10:00,Toofan Harirod,Simorgh Alborz,0,2,,,,,Cabul,,RSSSF,afgh2020,,
-2020-0015,2020,Final,,,2020-10-16,09:30,Shaheen Asmayee,Simorgh Alborz,1,0,,,,,Cabul,,RSSSF,afgh2020,,
+2020-0001,2020,Primeira fase,Grupo A,,2020-09-24,19:00,Toofan Harirod,De Abasin Sape,1,0,,,,,Cabul,,RSSSF,afgh2020,,hora da caixa de jogo da Wikipédia (o ogol dá 17:00)
+2020-0002,2020,Primeira fase,Grupo A,,2020-09-28,16:00,De Spin Ghar Bazan,Mawjhai Amu,1,0,,,,,Cabul,,RSSSF,afgh2020,,hora da caixa de jogo da Wikipédia (o ogol dá 15:30)
+2020-0003,2020,Primeira fase,Grupo A,,2020-09-30,16:00,Toofan Harirod,Mawjhai Amu,4,1,,,,,Cabul,,RSSSF,afgh2020,,hora da caixa de jogo da Wikipédia (o ogol dá 15:30)
+2020-0004,2020,Primeira fase,Grupo A,,2020-10-02,18:00,De Spin Ghar Bazan,De Abasin Sape,4,1,,,,,Cabul,,RSSSF,afgh2020,,hora da caixa de jogo da Wikipédia (o ogol dá 17:30)
+2020-0005,2020,Primeira fase,Grupo A,,2020-10-06,16:00,Toofan Harirod,De Spin Ghar Bazan,2,0,,,,,Cabul,,RSSSF,afgh2020,,hora da caixa de jogo da Wikipédia (o ogol dá 15:30)
+2020-0006,2020,Primeira fase,Grupo A,,2020-10-08,15:00,Mawjhai Amu,De Abasin Sape,1,3,,,,,Cabul,,RSSSF,afgh2020,,hora da caixa de jogo da Wikipédia (o ogol dá 17:30)
+2020-0007,2020,Primeira fase,Grupo B,,2020-09-25,18:00,Shaheen Asmayee,De Maiwand Atalan,3,0,,,,,Cabul,,RSSSF,afgh2020,,hora da caixa de jogo da Wikipédia (o ogol dá 17:00)
+2020-0008,2020,Primeira fase,Grupo B,,2020-09-29,16:00,Simorgh Alborz,Oqaban Hindukush,5,0,,,,,Cabul,,RSSSF,afgh2020,,hora da caixa de jogo da Wikipédia (o ogol dá 15:30)
+2020-0009,2020,Primeira fase,Grupo B,,2020-10-01,18:00,Shaheen Asmayee,Oqaban Hindukush,1,1,,,,,Cabul,,RSSSF,afgh2020,,hora da caixa de jogo da Wikipédia (o ogol dá 17:30)
+2020-0010,2020,Primeira fase,Grupo B,,2020-10-05,16:00,Simorgh Alborz,De Maiwand Atalan,1,1,,,,,Cabul,,RSSSF,afgh2020,,hora da caixa de jogo da Wikipédia (o ogol dá 15:30)
+2020-0011,2020,Primeira fase,Grupo B,,2020-10-07,16:00,Shaheen Asmayee,Simorgh Alborz,3,1,,,,,Cabul,,RSSSF,afgh2020,,hora da caixa de jogo da Wikipédia (o ogol dá 15:30)
+2020-0012,2020,Primeira fase,Grupo B,,2020-10-09,18:00,Oqaban Hindukush,De Maiwand Atalan,2,2,,,,,Cabul,,RSSSF,afgh2020,,hora da caixa de jogo da Wikipédia (o ogol dá 17:30)
+2020-0013,2020,Semifinais,,,2020-10-12,18:00,Shaheen Asmayee,De Spin Ghar Bazan,2,0,,,,,Cabul,,RSSSF,afgh2020,,hora da caixa de jogo da Wikipédia (o ogol dá 17:30)
+2020-0014,2020,Semifinais,,,2020-10-13,18:00,Toofan Harirod,Simorgh Alborz,0,2,,,,,Cabul,,RSSSF,afgh2020,,hora da caixa de jogo da Wikipédia (o ogol dá 17:30)
+2020-0015,2020,Final,,,2020-10-16,18:00,Shaheen Asmayee,Simorgh Alborz,1,0,,,,,Cabul,,RSSSF,afgh2020,,hora da caixa de jogo da Wikipédia (o ogol dá 17:00)
 2021-0001,2021,Liga,,,2021-03-23,,Atalan,Jabal Siraj,3,1,,,,,,,RSSSF,afgh2021,,
 2021-0002,2021,Liga,,,2021-03-25,,Istiqlal,Jawanan de Laghman,6,1,,,,,,,RSSSF,afgh2021,,data incerta (a página: 25/03?)
 2021-0003,2021,Liga,,,2021-03-26,,Istiqlal,Atalan,3,0,,,,,,,RSSSF,afgh2021,,
@@ -224,36 +224,36 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0064,2022,Liga,,11,2022-12-08,,Abu Muslim,Wahidy,7,4,,,,,,,RSSSF,afgh2022,,
 2022-0065,2022,Liga,,11,2022-12-09,,Khurasan,Maiwand de Helmand,0,1,,,,,,,RSSSF,afgh2022,,
 2022-0066,2022,Liga,,11,2022-12-09,,Sorkh Poshan,Aino Mina,0,1,,,,,,,RSSSF,afgh2022,,
-2024-0001,2024,Liga,,1,2024-04-20,,Abu Muslim,Sarsabz Yashlar,2,0,,,,,,,RSSSF,afgh2024,,
-2024-0002,2024,Liga,,1,2024-04-20,,Sorkh Poshan,Khurasan,1,0,,,,,,,RSSSF,afgh2024,,
-2024-0003,2024,Liga,,1,2024-04-21,,Istiqlal,Aino Mina,0,3,,,,,,,RSSSF,afgh2024,,
-2024-0004,2024,Liga,,1,2024-04-21,,Khadim,Attack Energy,0,3,,,,,,,RSSSF,afgh2024,,
-2024-0005,2024,Liga,,1,2024-04-22,,Wahidy,Mawj Sahel,0,1,,,,,,,RSSSF,afgh2024,,
-2024-0006,2024,Liga,,1,2024-04-22,,Adalat,Maiwand de Helmand,1,2,,,,,,,RSSSF,afgh2024,,
-2024-0007,2024,Liga,,2,2024-04-23,,Abu Muslim,Khurasan,6,0,,,,,,,RSSSF,afgh2024,,
-2024-0008,2024,Liga,,2,2024-04-23,,Sarsabz Yashlar,Aino Mina,0,4,,,,,,,RSSSF,afgh2024,,
-2024-0009,2024,Liga,,2,2024-04-24,,Sorkh Poshan,Attack Energy,0,1,,,,,,,RSSSF,afgh2024,,
-2024-0010,2024,Liga,,2,2024-04-24,,Istiqlal,Mawj Sahel,2,1,,,,,,,RSSSF,afgh2024,,
-2024-0011,2024,Liga,,2,2024-04-25,,Khadim,Maiwand de Helmand,2,0,,,,,,,RSSSF,afgh2024,,
-2024-0012,2024,Liga,,2,2024-04-25,,Wahidy,Adalat,1,1,,,,,,,RSSSF,afgh2024,,
-2024-0013,2024,Liga,,3,2024-04-26,,Attack Energy,Khurasan,5,0,,,,,,,RSSSF,afgh2024,,a caixa de jogo da Wikipédia dá o mando trocado
-2024-0014,2024,Liga,,3,2024-04-26,,Abu Muslim,Aino Mina,2,1,,,,,,,RSSSF,afgh2024,,
-2024-0015,2024,Liga,,3,2024-04-27,,Maiwand de Helmand,Sorkh Poshan,0,6,,,,,,,RSSSF,afgh2024,,a caixa de jogo da Wikipédia dá o mando trocado
+2024-0001,2024,Liga,,1,2024-04-20,13:00,Abu Muslim,Sarsabz Yashlar,2,0,,,,,,,RSSSF,afgh2024,,
+2024-0002,2024,Liga,,1,2024-04-20,15:30,Sorkh Poshan,Khurasan,1,0,,,,,,,RSSSF,afgh2024,,
+2024-0003,2024,Liga,,1,2024-04-21,13:00,Istiqlal,Aino Mina,0,3,,,,,,,RSSSF,afgh2024,,
+2024-0004,2024,Liga,,1,2024-04-21,15:30,Khadim,Attack Energy,0,3,,,,,,,RSSSF,afgh2024,,
+2024-0005,2024,Liga,,1,2024-04-22,13:00,Wahidy,Mawj Sahel,0,1,,,,,,,RSSSF,afgh2024,,
+2024-0006,2024,Liga,,1,2024-04-22,15:30,Adalat,Maiwand de Helmand,1,2,,,,,,,RSSSF,afgh2024,,
+2024-0007,2024,Liga,,2,2024-04-23,13:00,Abu Muslim,Khurasan,6,0,,,,,,,RSSSF,afgh2024,,
+2024-0008,2024,Liga,,2,2024-04-23,15:30,Sarsabz Yashlar,Aino Mina,0,4,,,,,,,RSSSF,afgh2024,,
+2024-0009,2024,Liga,,2,2024-04-24,13:00,Sorkh Poshan,Attack Energy,0,1,,,,,,,RSSSF,afgh2024,,
+2024-0010,2024,Liga,,2,2024-04-24,15:30,Istiqlal,Mawj Sahel,2,1,,,,,,,RSSSF,afgh2024,,
+2024-0011,2024,Liga,,2,2024-04-25,13:00,Khadim,Maiwand de Helmand,2,0,,,,,,,RSSSF,afgh2024,,
+2024-0012,2024,Liga,,2,2024-04-25,15:30,Wahidy,Adalat,1,1,,,,,,,RSSSF,afgh2024,,
+2024-0013,2024,Liga,,3,2024-04-26,13:00,Attack Energy,Khurasan,5,0,,,,,,,RSSSF,afgh2024,,a caixa de jogo da Wikipédia dá o mando trocado
+2024-0014,2024,Liga,,3,2024-04-26,15:30,Abu Muslim,Aino Mina,2,1,,,,,,,RSSSF,afgh2024,,
+2024-0015,2024,Liga,,3,2024-04-27,15:30,Maiwand de Helmand,Sorkh Poshan,0,6,,,,,,,RSSSF,afgh2024,,a caixa de jogo da Wikipédia dá o mando trocado
 2024-0016,2024,Liga,,3,2024-04-27,,Sarsabz Yashlar,Mawj Sahel,1,2,,,,,,,RSSSF,afgh2024,,
-2024-0017,2024,Liga,,3,2024-04-28,,Istiqlal,Adalat,2,1,,,,,,,RSSSF,afgh2024,,
-2024-0018,2024,Liga,,3,2024-04-28,,Khadim,Wahidy,6,0,,,,,,,RSSSF,afgh2024,,
-2024-0019,2024,Liga,,4,2024-04-29,,Abu Muslim,Attack Energy,0,4,,,,,,,RSSSF,afgh2024,,
-2024-0020,2024,Liga,,4,2024-04-29,,Aino Mina,Mawj Sahel,0,3,,,,,,,RSSSF,afgh2024,,
-2024-0021,2024,Liga,,4,2024-04-30,,Khurasan,Maiwand de Helmand,3,1,,,,,,,RSSSF,afgh2024,,
-2024-0022,2024,Liga,,4,2024-04-30,,Sarsabz Yashlar,Adalat,2,0,,,,,,,RSSSF,afgh2024,,
-2024-0023,2024,Liga,,4,2024-05-01,,Wahidy,Sorkh Poshan,0,3,,,,,,,RSSSF,afgh2024,,a caixa de jogo da Wikipédia dá o mando trocado
-2024-0024,2024,Liga,,4,2024-05-01,,Istiqlal,Khadim,1,2,,,,,,,RSSSF,afgh2024,,
-2024-0025,2024,Liga,,5,2024-05-02,,Abu Muslim,Mawj Sahel,2,1,,,,,,,RSSSF,afgh2024,,
-2024-0026,2024,Liga,,5,2024-05-02,,Attack Energy,Maiwand de Helmand,3,0,,,,,,,RSSSF,afgh2024,,
-2024-0027,2024,Liga,,5,2024-05-03,,Aino Mina,Adalat,2,1,,,,,,,RSSSF,afgh2024,,
-2024-0028,2024,Liga,,5,2024-05-03,,Khurasan,Wahidy,2,1,,,,,,,RSSSF,afgh2024,,
-2024-0029,2024,Liga,,5,2024-05-04,,Sarsabz Yashlar,Khadim,2,1,,,,,,,RSSSF,afgh2024,,
-2024-0030,2024,Liga,,5,2024-05-04,,Sorkh Poshan,Istiqlal,6,0,,,,,,,RSSSF,afgh2024,,
+2024-0017,2024,Liga,,3,2024-04-28,13:00,Istiqlal,Adalat,2,1,,,,,,,RSSSF,afgh2024,,
+2024-0018,2024,Liga,,3,2024-04-28,15:30,Khadim,Wahidy,6,0,,,,,,,RSSSF,afgh2024,,
+2024-0019,2024,Liga,,4,2024-04-29,13:00,Abu Muslim,Attack Energy,0,4,,,,,,,RSSSF,afgh2024,,
+2024-0020,2024,Liga,,4,2024-04-29,15:30,Aino Mina,Mawj Sahel,0,3,,,,,,,RSSSF,afgh2024,,
+2024-0021,2024,Liga,,4,2024-04-30,13:00,Khurasan,Maiwand de Helmand,3,1,,,,,,,RSSSF,afgh2024,,
+2024-0022,2024,Liga,,4,2024-04-30,15:30,Sarsabz Yashlar,Adalat,2,0,,,,,,,RSSSF,afgh2024,,
+2024-0023,2024,Liga,,4,2024-05-01,13:00,Wahidy,Sorkh Poshan,0,3,,,,,,,RSSSF,afgh2024,,a caixa de jogo da Wikipédia dá o mando trocado
+2024-0024,2024,Liga,,4,2024-05-01,15:30,Istiqlal,Khadim,1,2,,,,,,,RSSSF,afgh2024,,
+2024-0025,2024,Liga,,5,2024-05-02,13:00,Abu Muslim,Mawj Sahel,2,1,,,,,,,RSSSF,afgh2024,,
+2024-0026,2024,Liga,,5,2024-05-02,15:30,Attack Energy,Maiwand de Helmand,3,0,,,,,,,RSSSF,afgh2024,,
+2024-0027,2024,Liga,,5,2024-05-03,13:00,Aino Mina,Adalat,2,1,,,,,,,RSSSF,afgh2024,,
+2024-0028,2024,Liga,,5,2024-05-03,15:30,Khurasan,Wahidy,2,1,,,,,,,RSSSF,afgh2024,,
+2024-0029,2024,Liga,,5,2024-05-04,13:00,Sarsabz Yashlar,Khadim,2,1,,,,,,,RSSSF,afgh2024,,
+2024-0030,2024,Liga,,5,2024-05-04,15:30,Sorkh Poshan,Istiqlal,6,0,,,,,,,RSSSF,afgh2024,,
 2024-0031,2024,Liga,,6,2024-05-05,,Adalat,Mawj Sahel,3,0,,,,,,,RSSSF,afgh2024,,
 2024-0032,2024,Liga,,6,2024-05-05,,Abu Muslim,Maiwand de Helmand,9,1,,,,,,,RSSSF,afgh2024,,
 2024-0033,2024,Liga,,6,2024-05-06,,Attack Energy,Wahidy,7,0,,,,,,,RSSSF,afgh2024,,

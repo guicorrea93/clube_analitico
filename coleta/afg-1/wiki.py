@@ -318,7 +318,10 @@ def caixas(tp: str) -> list[dict]:
             continue
         pub = re.sub(r"\D", "", _limpo(_campo(b, "attendance")).split("(")[0])
         l1, l2 = _lado(_campo(b, "goals1")), _lado(_campo(b, "goals2"))
+        # a hora local da caixa ("16:00 AFT", "<small>14:30 AFT</small>", "15:30"; "13:0", quebrada, fica sem)
+        hr = re.search(r"(?<!\d)(\d{1,2})[:.](\d{2})\b", _campo(b, "time"))
         saida.append({"data": _data(_campo(b, "date")), "rodada": _limpo(_campo(b, "round")),
+                      "hora": f"{int(hr.group(1)):02d}:{hr.group(2)}" if hr else None,
                       "mandante": c1, "visitante": c2, "gm": int(sc.group(1)), "gv": int(sc.group(2)),
                       "placar_texto": _limpo(_campo(b, "score")),
                       "estadio": _limpo(_campo(b, "stadium")).split(",")[0].strip() or None,

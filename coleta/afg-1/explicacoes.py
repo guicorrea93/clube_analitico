@@ -6,7 +6,10 @@
   "gv", "mandante", "visitante" (os que mudam), "motivo"}.
 - TABELA_RSSSF: as diferenças das outras fontes que ficam explicadas, por temporada (a tabela da RSSSF fecha com os jogos
   da RSSSF em todas as edições com os jogos inteiros).
-- ARTILHEIRO: o artilheiro publicado (o quadro do artigo da temporada na Wikipédia, nos anos com o número de gols).
+- ARTILHEIRO: o artilheiro publicado, só onde duas fontes se conferem (D-75); SEM_ARTILHEIRO: os anos com o artilheiro
+  de uma fonte só (o quadro do artigo da temporada na Wikipédia), com o motivo.
+- REBAIXADO: a marca de rebaixado que muda em relação à coluna da tabela da RSSSF (só com prova): (temporada, clube) ->
+  (rebaixado?, nota).
 """
 from __future__ import annotations
 
@@ -45,23 +48,21 @@ TABELA_RSSSF: dict = {
     "2025": "a tabela da Wikipédia dá 10-11 de gols ao Khurasan (a RSSSF 9-10, que os 9 jogos da RSSSF confirmam); fica "
             "a RSSSF",
 }
-ARTILHEIRO: dict = {
-    "2012": [{"jogador": "Hamidullah Karimi", "clube": "", "gols": 9,
-              "fonte": "Wikipédia (2012 Afghan Premier League, quadro: \"top_goalscorer\")"}],
-    "2013": [{"jogador": "Hamidullah Karimi", "clube": "", "gols": 7,
-              "fonte": "Wikipédia (2013 Afghan Premier League, quadro: \"7 goals each\")"},
-             {"jogador": "Hashmatullah Barakzai", "clube": "", "gols": 7,
-              "fonte": "Wikipédia (2013 Afghan Premier League, quadro: \"7 goals each\")"}],
-    "2014": [{"jogador": "M. Riza Rizayee", "clube": "", "gols": 6,
-              "fonte": "Wikipédia (2014 Afghan Premier League, quadro: \"top_goalscorer\")"}],
-    "2015": [{"jogador": "Mustafa Afshar", "clube": "", "gols": 5,
-              "fonte": "Wikipédia (2015 Afghan Premier League, quadro: \"top_goalscorer\")"}],
-    "2020": [{"jogador": "Javid Mirzad", "clube": "Oqaban Hindukush", "gols": 3,
-              "fonte": "Wikipédia (2020 Afghan Premier League, quadro: \"3 goals each\")"},
-             {"jogador": "Mostafa Rezaei", "clube": "Simorgh Alborz", "gols": 3,
-              "fonte": "Wikipédia (2020 Afghan Premier League, quadro: \"3 goals each\")"}],
-    "2024/25": [{"jogador": "Farhad Alizada", "clube": "Sorkh Poshan", "gols": 18,
-                 "fonte": "Wikipédia (2024–25 Afghanistan Champions League, quadro: \"top_goalscorer\")"}],
-    "2025": [{"jogador": "Farhad Alizada", "clube": "Abu Muslim", "gols": 9,
-              "fonte": "Wikipédia (2025 Afghanistan Champions League, quadro: \"top_goalscorer\")"}],
+# D-75 (artilheiro só com duas fontes que se conferem), conferido em 30/12/2026: todos os artilheiros vinham só do quadro
+# do artigo da temporada na Wikipédia; nenhuma 2ª fonte achada (RSSSF: só a lista de 2024, de uma liga regional; o site
+# da Afghan Premier League, arquivado, não abriu no Web Archive; busca na web). Saem para SEM_ARTILHEIRO.
+ARTILHEIRO: dict = {}
+_W = "só a Wikipédia ({a}, quadro: {q}); nenhuma 2ª fonte"
+SEM_ARTILHEIRO: dict = {
+    "2012": _W.format(a="2012 Afghan Premier League", q="Hamidullah Karimi, 9"),
+    "2013": _W.format(a="2013 Afghan Premier League", q="Hamidullah Karimi e Hashmatullah Barakzai, 7 cada"),
+    "2014": _W.format(a="2014 Afghan Premier League", q="M. Riza Rizayee, 6"),
+    "2015": _W.format(a="2015 Afghan Premier League", q="Mustafa Afshar, 5"),
+    "2020": _W.format(a="2020 Afghan Premier League", q="Javid Mirzad e Mostafa Rezaei, 3 cada"),
+    "2024/25": _W.format(a="2024–25 Afghanistan Champions League", q="Farhad Alizada, Sorkh Poshan, 18"),
+    "2025": _W.format(a="2025 Afghanistan Champions League", q="Farhad Alizada, Abu Muslim, 9"),
+}
+REBAIXADO: dict = {
+    ("2024/25", "Adalat"): (True, "rebaixado: a RSSSF (afgh2025) dá \"Relegated\" na 2ª tabela final da página (a 1ª, do "
+                                  "começo, não tem as notas) e o clube não está na liga de 2025"),
 }
