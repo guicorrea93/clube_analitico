@@ -28,6 +28,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -38,6 +39,7 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_bhu import CLUBES, clube  # noqa: E402
+from explicacoes import REBAIXAMENTO  # noqa: E402
 from explicacoes import ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, TABELA_RSSSF  # noqa: E402
 from ler_rsssf import ARQUIVO, anos  # noqa: E402
 
@@ -193,7 +195,7 @@ def edicao(of: dict) -> dict:
     for j in liga:   # correções com prova (explicacoes.JOGO_CORRIGE)
         c = JOGO_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
         if c:
-            muda = {k: v for k, v in c.items() if k in ("gm", "gv", "data", "mandante", "visitante")}
+            muda = {k: v for k, v in c.items() if k in ("gm", "gv", "data", "data_ordem", "mandante", "visitante")}
             j.update(muda)
             j["obs"].append(("corrigido: " if muda else "") + c["motivo"])
             r["obs"].append(f"{j['mandante']} x {j['visitante']}: " + ("corrigido: " if muda else "") + c["motivo"])
@@ -325,6 +327,33 @@ def formato(tp: str, r: dict) -> str:
     return s
 
 
+def _tipografia(nome: str) -> str:
+    """A grafia sem as diferenças de tipografia: maiúsculas, acentos, hífen ou espaço, apóstrofo, hífen dobrado."""
+    n = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[\s'\-]+", " ", n).strip()
+
+
+def juntar_grafias(res: list[dict]) -> None:
+    """O mesmo jogador escrito de jeitos que só diferem na tipografia (maiúsculas, acentos, hífen, apóstrofo), no mesmo
+    clube: fica a grafia mais usada na liga (parecer da revisão de 30/12/2026). Grafias com outra letra ou sem o artigo
+    não se juntam: sem prova de que é o mesmo jogador."""
+    cont = defaultdict(Counter)
+    for r in res:
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                cont[(g["clube"], _tipografia(g["jogador"]))][g["jogador"]] += 1
+    canon = {}
+    for k, c in cont.items():
+        if len(c) > 1:
+            melhor = sorted(c.items(), key=lambda x: (-x[1], x[0]))[0][0]
+            for nome in c:
+                canon[(k[0], nome)] = melhor
+    for r in res:
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                g["jogador"] = canon.get((g["clube"], g["jogador"]), g["jogador"])
+
+
 def escrever(nome: str, campos: list[str], linhas: list[dict]) -> None:
     with (PACOTE / f"{nome}.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=campos, extrasaction="ignore", lineterminator="\n")
@@ -355,6 +384,20 @@ def main() -> None:
     for r in res:
         r["obs"] += [f"correção na página da RSSSF: {motivo}" for (t, _), (_, _, motivo) in CONSERTA_TEXTO.items()
                      if t == r["tp"]]
+    for r in res:   # o rebaixamento que a tabela não marca ou que a página desfaz (explicacoes.REBAIXAMENTO)
+        for c, (caiu, nota) in REBAIXAMENTO.get(r["tp"], {}).items():
+            linha = next((x for x in r["clf"] if x["clube"] == c), None)
+            if linha is None:
+                if not caiu:
+                    continue
+                linha = {"posicao": len(r["clf"]) + 1, "clube": c, "jogos": None, "vitorias": None, "empates": None,
+                         "derrotas": None, "gols_pro": None, "gols_contra": None, "pontos": None, "ajuste_pontos": "",
+                         "situacao": "", "fonte": "RSSSF (a nota da página)", "observacao": ""}
+                r["clf"].append(linha)
+            if linha["situacao"] != "campeao":
+                linha["situacao"] = "rebaixado" if caiu else ""
+            linha["observacao"] = "; ".join(x for x in (linha["observacao"], nota) if x)
+    juntar_grafias(res)
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados = set()
     for r in res:

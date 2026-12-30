@@ -258,6 +258,9 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 
 - Formato: pontos corridos, 6 clubes.
 - Jogos: RSSSF.
+- o ogol não tem a National League de 2014; o Soccerway tem os 30 jogos, com o mando e a data iguais e o placar igual em 28 (nos 2 outros, Druk United x Bhutan Clearing, o Soccerway dá a versão "also reported" da RSSSF, 4-0 e 1-5; a tabela não muda).
+- Druk United x Bhutan Clearing: o Soccerway dá 4-0, a versão "also reported" da RSSSF; fica o 4-1 da RSSSF (a tabela não muda).
+- Bhutan Clearing x Druk United: o Soccerway dá 1-5, a versão "also reported" da RSSSF; fica o 0-5 da RSSSF (a tabela não muda).
 - Wikipédia: 6 linhas da tabela iguais às da RSSSF.
 
 ### 2015
@@ -275,8 +278,11 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 - Formato: pontos corridos, 6 clubes.
 - Jogos: RSSSF.
 - o Bhutan Clearing abandonou no meio do turno ("apparently withdrew at the halfway stage"): os 5 jogos do returno foram dados 3-0 aos adversários.
-- a tabela da Wikipédia conta a vitória dada ao Ugyen Academy sobre o Paro United (0-3), que a RSSSF diz que foi revogada ("1-1 [award of 0-3 revoked]"), e tem outros gols em 3 clubes; os 25 placares jogados batem com o ogol; fica a RSSSF.
-- ogol: 30 jogos; 25 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 0 datas diferentes.
+- a tabela da Wikipédia conta a vitória dada ao Ugyen Academy sobre o Paro United (0-3), que a RSSSF diz que foi revogada ("1-1 [award of 0-3 revoked]"), e tem outros gols em 3 clubes; os 25 placares jogados batem com o ogol; fica a RSSSF; o Soccerway tem os 30, com os placares e os mandos iguais e 2 datas diferentes (02/08 e 11/08).
+- Paro United x Druk United: corrigido: data 03/07/2016 pelo Soccerway (Premier League 2016, "Paro United 1-3 Druk United", 03/07/2016, 1ª rodada, um dia depois dos outros dois jogos da rodada); a RSSSF e o ogol dão 03/06/2016, um mês antes da 1ª rodada (02/07) e durante a Thimphu League (03/04 a 19/06, Wikipédia en), em que o Druk United jogava.
+- Paro United x Ugyen Academy: o Soccerway dá a data 17/07/2016.
+- Thimphu City x Druk United: o Soccerway dá a data 13/08/2016.
+- ogol: 29 jogos; 24 placares iguais, 0 diferentes, 0 com o mando trocado, 1 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Wikipédia: 1 linhas da tabela iguais às da RSSSF.
 - Diferenças: tabela RSSSF x Wikipédia, Thimphu City: (10, 7, 1, 2, 27, 13) x (10, 7, 1, 2, 25, 12); tabela RSSSF x Wikipédia, Druk United: (10, 6, 2, 2, 21, 14) x (10, 6, 2, 2, 20, 12); tabela RSSSF x Wikipédia, Paro United: (10, 4, 3, 3, 12, 16) x (10, 3, 3, 4, 9, 19); tabela RSSSF x Wikipédia, Ugyen Academy: (10, 4, 2, 4, 21, 12) x (10, 5, 1, 4, 23, 11); tabela RSSSF x Wikipédia, Bhutan Clearing: (10, 0, 0, 10, 2, 38) x (10, 0, 1, 9, 3, 36).
 - Artilheiro: Chencho Gyeltshen (Thimphu FC), 15.
@@ -285,7 +291,7 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 
 - Formato: pontos corridos, 6 clubes.
 - Jogos: RSSSF.
-- o ogol só tem 20 dos 30 jogos, com datas diferentes em 13.
+- o ogol só tem 20 dos 30 jogos, com datas diferentes em 13; o Soccerway tem os 30, com o placar, o mando e a data iguais aos da RSSSF.
 - ogol: 20 jogos; 20 placares iguais, 0 diferentes, 0 com o mando trocado, 10 jogos da RSSSF sem par no ogol; 13 datas diferentes.
 - Wikipédia: 6 linhas da tabela iguais às da RSSSF.
 - Artilheiro: Chencho Gyeltshen, 22.
@@ -294,7 +300,7 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 
 - Formato: pontos corridos, 6 clubes.
 - Jogos: RSSSF.
-- o ogol só tem 12 dos 30 jogos.
+- o ogol só tem 12 dos 30 jogos; o Soccerway tem os 30, com o placar, o mando e a data iguais aos da RSSSF (o Paro FC é "Paro United" no Soccerway).
 - ogol: 12 jogos; 12 placares iguais, 0 diferentes, 0 com o mando trocado, 18 jogos da RSSSF sem par no ogol; 7 datas diferentes.
 - Wikipédia: 6 linhas da tabela iguais às da RSSSF.
 
@@ -302,7 +308,10 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- o ogol só tem 72 dos 90 jogos e dá a toda a rodada a data do primeiro jogo dela (55 datas diferentes); fica a data da RSSSF.
+- o ogol só tem 72 dos 90 jogos e dá a toda a rodada a data do primeiro jogo dela (55 datas diferentes); fica a data da RSSSF; o Soccerway tem os 90, com os placares iguais, 2 datas a um dia (28/06 e 12/09) e 1 mando trocado (24/10).
+- BFF Academy x Phuentsholing United: o Soccerway dá a data 29/06/2019.
+- Thimphu City x Druk Stars: o Soccerway dá a data 11/09/2019.
+- High Quality United x Transport United: o Soccerway dá o mando trocado (Transport United 4-3 High Quality United).
 - ogol: 72 jogos; 72 placares iguais, 0 diferentes, 0 com o mando trocado, 18 jogos da RSSSF sem par no ogol; 55 datas diferentes.
 - Wikipédia: 10 linhas da tabela iguais às da RSSSF.
 - Artilheiro: Ellon Maxwell, 39.
@@ -318,7 +327,7 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- o ogol só tem 72 dos 90 jogos.
+- o ogol só tem 72 dos 90 jogos; o Soccerway tem os 90, com o placar, o mando e a data iguais aos da RSSSF (o FC Gelephu é "Gel-Sar United" no Soccerway).
 - ogol: 72 jogos; 72 placares iguais, 0 diferentes, 0 com o mando trocado, 18 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Wikipédia: 10 linhas da tabela iguais às da RSSSF.
 - Artilheiro: Yeshi Dorji, 24.
