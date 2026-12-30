@@ -1,0 +1,2441 @@
+{
+"3539664": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Jui-Chieh Chen",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Wei-Chuan Chen",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "contra"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Ange Kouamé",
+"minuto": 19,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ching-Hsuan Chen",
+"minuto": 38,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Yi Hsu",
+"minuto": 44,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alim Zumakulov",
+"minuto": 49,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539665": {
+"placar": "0:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Chao-An Chen",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hsiang-Wei Lee",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Po-An Hsieh",
+"minuto": 32,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Sin-Long Jiang",
+"minuto": 85,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Quan Hu",
+"minuto": 90,
+"acrescimo": 3,
+"cor": "amarelo"
+}
+]
+},
+"3539663": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Naoyuki Yamazaki",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Keisuke Ogawa",
+"minuto": 18,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Keisuke Ogawa",
+"minuto": 42,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "m",
+"jogador": "Cheng-Hung Hsiao",
+"minuto": 61,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Wen-Jui Ling",
+"minuto": 70,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539662": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Chih-Hsuan Lin",
+"minuto": 30,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Chen-Ui Li",
+"minuto": 87,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539667": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Vladislav Nuriev",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Cheng Chou",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"3539666": {
+"placar": "0:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Hao-Wei Chang",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hirokimi Harada",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hirokimi Harada",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Chun-Yao Chiang",
+"minuto": 49,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539668": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Ange Kouamé",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Zeljko Filip Engelman",
+"minuto": 48,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mao Li",
+"minuto": 82,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539669": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Chao-An Chen",
+"minuto": 50,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Michael O'Gorman",
+"minuto": 53,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Yi Hsu",
+"minuto": 74,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Atsushi Shimono",
+"minuto": 89,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Hsiang-Wei Lee",
+"minuto": 90,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jhih-Wen Liu",
+"minuto": 90,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539670": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Chun-Ting Chen",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Vladislav Nuriev",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"3539671": {
+"placar": "3:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Ange Kouamé",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Marc Fenelus",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Marc Fenelus",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Chun-Kai Lin",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"3539672": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Yi Hsu",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Chia-Ming Liu",
+"minuto": 53,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539673": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Chao-An Chen",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Elias Argueta",
+"minuto": 46,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Wei-Min Huang",
+"minuto": 60,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Bo-Jin Huang",
+"minuto": 68,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Han-Sheng Huang",
+"minuto": 68,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539674": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "You-Wei Huang",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Chun-Yao Chiang",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Po-Yu Chen",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Chia-Ming Liu",
+"minuto": 26,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "He-Chiang Yang",
+"minuto": 62,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Chun-Fu Chen",
+"minuto": 73,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Yen-Shu Wu",
+"minuto": 84,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539675": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Elias Argueta",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jui-Chieh Chen",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Chun-Ching Wu",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Shih-Cheng Hung",
+"minuto": 80,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539676": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Onur Dogan",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Yoshitaka Komori",
+"minuto": 44,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Chih-Huan Cheng",
+"minuto": 45,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539677": {
+"placar": "0:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Cheng-Yi Lin",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ho-Shen Yen",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "I-Huan Chiu",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Cheng-Yi Lin",
+"minuto": 40,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kuan-Ju Wang",
+"minuto": 79,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539678": {
+"placar": "2:4",
+"gols": [
+{
+"lado": "v",
+"jogador": "Jhon Benchy",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ange Kouamé",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ange Kouamé",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Po-Hsun Chen",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jhon Benchy",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Po-Yu Chen",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"3539681": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Chien-Hsun Lin",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Ting-Yang Chen",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Cheng-Yi Lin",
+"minuto": 71,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Hsuan Tuan",
+"minuto": 77,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Onur Dogan",
+"minuto": 87,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539680": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "You-Wei Huang",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Chih-Huan Cheng",
+"minuto": 26,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Wei-Chieh Lin",
+"minuto": 27,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Judelín Aveska",
+"minuto": 84,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Igor Mauricio",
+"minuto": 90,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539679": {
+"placar": "1:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Vladislav Nuriev",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Matías Godoy",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Vladislav Nuriev",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ben Amed Ouédraogo",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Ting-Han Yen",
+"minuto": 37,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Soufiane Khoulal",
+"minuto": 84,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539682": {
+"placar": "0:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Onur Dogan",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Naoyuki Yamazaki",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ik-seong Joo",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Keisuke Ogawa",
+"minuto": 44,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ying-Qun Yang",
+"minuto": 80,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Onur Dogan",
+"minuto": 85,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539684": {
+"placar": "2:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Marc Fenelus",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Chun-Hsien Cheng",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Marc Fenelus",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Marc Fenelus",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Matías Godoy",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"3539683": {
+"placar": "3:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Pei-Lun Wei",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Hao-Wei Chang",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ching-Hsuan Chen",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Yu-Chieh Tsou",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Po-Hao Chen",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Wei-Min Huang",
+"minuto": 72,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Yi Hsu",
+"minuto": 74,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Wei-Min Huang",
+"minuto": 83,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "m",
+"jogador": "Shao-Yu Pai",
+"minuto": 87,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Michael O'Gorman",
+"minuto": 87,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539685": {
+"placar": "0:5",
+"gols": [
+{
+"lado": "v",
+"jogador": "Chao-An Chen",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hsiang-Wei Lee",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Wei-Jie Gao",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Wei-Jie Gao",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Wei-Jie Gao",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Ming-Hsiu Chao",
+"minuto": 64,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539688": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "You-Wei Huang",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Li-Peng Fang",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Chun-Hsien Cheng",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Ting-Han Yen",
+"minuto": 45,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Wei-Pin Weng",
+"minuto": 87,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539686": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Wei-Chieh Lin",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Ying-Qun Yang",
+"minuto": 63,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Po-Hsun Chen",
+"minuto": 74,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539687": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Jyun-Wun Huang",
+"minuto": 65,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Meng-Chi Wu",
+"minuto": 88,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Hirokimi Harada",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "amarelo"
+}
+]
+},
+"3539689": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Chien-Hsun Lin",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Alim Zumakulov",
+"minuto": 35,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jian-Liang Lee",
+"minuto": 58,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Chun-Ching Wu",
+"minuto": 89,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Po-An Hsieh",
+"minuto": 90,
+"acrescimo": 5,
+"cor": "amarelo"
+}
+]
+},
+"3539690": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Ben Amed Ouédraogo",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Fu-Sheng Hsu",
+"minuto": 25,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Cheng-Ju Tsai",
+"minuto": 30,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Chun-Kai Lin",
+"minuto": 69,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "You-Lin Chen",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Chun-Kai Lin",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Ben Amed Ouédraogo",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "amarelo"
+}
+]
+},
+"3539691": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Vladislav Nuriev",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Massamba Sambou",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Naoyuki Yamazaki",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Vladislav Nuriev",
+"minuto": 27,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Tzu-Kuei Hung",
+"minuto": 36,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Chun-Hsien Cheng",
+"minuto": 53,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Chien-Liang Lin",
+"minuto": 88,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shuo-Che Tsai",
+"minuto": 90,
+"acrescimo": 5,
+"cor": "amarelo"
+}
+]
+},
+"3539693": {
+"placar": "4:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Chih-Hsuan Lai",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Chien-Hsun Lin",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Yu-Ting Ko",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Yu-Ting Ko",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Wei-Jie Gao",
+"minuto": 11,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Sin-Long Jiang",
+"minuto": 90,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539692": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Rong-Chueh Wu",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Judelín Aveska",
+"minuto": 17,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Marc Fenelus",
+"minuto": 70,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539697": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Yen-Shu Wu",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "I-Huan Chiu",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Chih-Wei Tseng",
+"minuto": 54,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Che-Yuan Chan",
+"minuto": 83,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539694": {
+"placar": "3:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Elias Argueta",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Elias Argueta",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Po-Hao Chen",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"3539695": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Wei-Pin Weng",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Matías Godoy",
+"minuto": 50,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "You-Lin Chen",
+"minuto": 54,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Yu-Ting Pan",
+"minuto": 85,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539696": {
+"placar": "3:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Chia-Huang Yu",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Naoyuki Yamazaki",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Alim Zumakulov",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jui-Chieh Chen",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Hao Cheng",
+"minuto": 31,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Yoshitaka Komori",
+"minuto": 71,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539698": {
+"placar": "0:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Zacchary Meftah",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Kai-Wen Chen",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Cheng Chou",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Yun-Hao Tseng",
+"minuto": 5,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539699": {
+"placar": "0:5",
+"gols": [
+{
+"lado": "v",
+"jogador": "Jhon Benchy",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ange Kouamé",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jhon Benchy",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ange Kouamé",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Marc Fenelus",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Hao-Wei Tu",
+"minuto": 26,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "You-Lin Chen",
+"minuto": 79,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539700": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Ik-seong Joo",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Chia-Ming Liu",
+"minuto": 55,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mao Li",
+"minuto": 70,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ik-seong Joo",
+"minuto": 81,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Atsushi Shimono",
+"minuto": 90,
+"acrescimo": 5,
+"cor": "amarelo"
+}
+]
+},
+"3539701": {
+"placar": "3:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Yu-Ting Ko",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Gerardo Rabre",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Hsiang-Wei Lee",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Chao-An Chen",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Chun-Hung Kao",
+"minuto": 45,
+"acrescimo": 3,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Yu-Lin Chen",
+"minuto": 90,
+"acrescimo": 2,
+"cor": "amarelo"
+}
+]
+},
+"3539704": {
+"placar": "1:4",
+"gols": [
+{
+"lado": "v",
+"jogador": "Chun-Ching Wu",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jhon Benchy",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Hirokimi Harada",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ange Kouamé",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Jhon Benchy",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Ben Amed Ouédraogo",
+"minuto": 50,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Po-Wei Kuo",
+"minuto": 88,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539702": {
+"placar": "3:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Yen-Shu Wu",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Wei Lai",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Yen-Shu Wu",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Yen-Shu Wu",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Po-Yu Chen",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"3539703": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Mao Li",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Po-Jui Chiu",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Shao-Chieh Tu",
+"minuto": 45,
+"acrescimo": 2,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Massamba Sambou",
+"minuto": 65,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539705": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Ho-Shen Yen",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Cheng Chou",
+"minuto": 45,
+"acrescimo": 3,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Cheng-Yi Lin",
+"minuto": 41,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Yu-Ting Ko",
+"minuto": 71,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Po-An Hsieh",
+"minuto": 71,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Matías Godoy",
+"minuto": 71,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Chun-Hsien Cheng",
+"minuto": 84,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539706": {
+"placar": "0:9",
+"gols": [
+{
+"lado": "v",
+"jogador": "Jhon Benchy",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ange Kouamé",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jui-Chieh Chen",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jhon Benchy",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Jui-Chieh Chen",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Marc Fenelus",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ange Kouamé",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Marc Fenelus",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Marc Fenelus",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Hung-Wei Ho",
+"minuto": 61,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539708": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Yu-Chieh Tsou",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Cheng-En Lu",
+"minuto": 33,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "You-Lin Chen",
+"minuto": 52,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Judelín Aveska",
+"minuto": 81,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Chih-Huan Cheng",
+"minuto": 90,
+"acrescimo": 3,
+"cor": "amarelo"
+}
+]
+},
+"3539709": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Yu-Ting Ko",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Chien-Hsun Lin",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sheng-Chieh Huang",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Ruei Wang",
+"minuto": 88,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "I-Huan Chiu",
+"minuto": 90,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Chih-Wei Tseng",
+"minuto": 90,
+"acrescimo": 2,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Chien-Hsun Lin",
+"minuto": 90,
+"acrescimo": 8,
+"cor": "amarelo"
+}
+]
+},
+"3539707": {
+"placar": "2:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Gerardo Rabre",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Matías Godoy",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Cheng Chou",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Hirokimi Harada",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ben Amed Ouédraogo",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Chih-Hsuan Lin",
+"minuto": 12,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Han-ki Song",
+"minuto": 41,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shuo-Che Tsai",
+"minuto": 61,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Wei-Pin Weng",
+"minuto": 71,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539710": {
+"placar": "1:4",
+"gols": [
+{
+"lado": "v",
+"jogador": "Shohei Yokoyama",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Po-Hsun Chen",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Shohei Yokoyama",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Hao-Wei Chen",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Shohei Yokoyama",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Yun-Hao Tseng",
+"minuto": 30,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Tzu-Ming Huang",
+"minuto": 43,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539711": {
+"placar": "4:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Marc Fenelus",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Hao Cheng",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Ange Kouamé",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jui-Chieh Chen",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jui-Chieh Chen",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Han-ki Song",
+"minuto": 49,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ko-Chi Yao",
+"minuto": 88,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539712": {
+"placar": "2:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Yu-Chieh Tsou",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Elias Argueta",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ben Amed Ouédraogo",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Yen-Shu Wu",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Atsushi Shimono",
+"minuto": 18,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Po-Hao Chen",
+"minuto": 49,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Gerardo Rabre",
+"minuto": 90,
+"acrescimo": 2,
+"cor": "vermelho"
+}
+]
+},
+"3539713": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Yu-Ting Ko",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Wei-Chieh Lin",
+"minuto": 57,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Chien-Hsun Lin",
+"minuto": 85,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539714": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Wei-Chieh Chao",
+"minuto": 2,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Yun-Hao Tseng",
+"minuto": 70,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539715": {
+"placar": "3:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Yi Hsu",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Li-Peng Fang",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Yen-Shu Wu",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Matías Godoy",
+"minuto": 62,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Yen-Shu Wu",
+"minuto": 66,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Yu-Ting Pan",
+"minuto": 88,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Chia-Pao Yang",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "amarelo"
+}
+]
+},
+"3539716": {
+"placar": "1:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Hung-Wei Chen",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ben Amed Ouédraogo",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Shohei Yokoyama",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Shohei Yokoyama",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Pin-Hsien Lee",
+"minuto": 16,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Shohei Yokoyama",
+"minuto": 40,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Massamba Sambou",
+"minuto": 85,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3539717": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Marc Fenelus",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Yen-Jui Chen",
+"minuto": 47,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Jian-Liang Lee",
+"minuto": 58,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alim Zumakulov",
+"minuto": 63,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ko-Chi Yao",
+"minuto": 88,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Wen-Chieh Pan",
+"minuto": 89,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "De-Cai Su",
+"minuto": 90,
+"acrescimo": 8,
+"cor": "amarelo"
+}
+]
+}
+}

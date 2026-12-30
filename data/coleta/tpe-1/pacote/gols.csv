@@ -142,3 +142,1371 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0011,Tatung,Chuang Wei-lun,23,,normal,Wikipédia
 2007-0012,National Sports Training Center,Wang Yong-lun,75,,normal,Wikipédia
 2007-0012,Fubon Financial,Huang Cheng-tsung,14,,normal,Wikipédia
+2020-0001,Taichung Futuro,Ting-Yang Chen,51,,normal,transfermarkt
+2020-0001,Taichung Futuro,Tzu-Kuei Hung,80,,normal,transfermarkt
+2020-0001,National Taiwan University of Sport,Tzu-Ming Huang,90,3,normal,transfermarkt
+2020-0002,Hang Yuan,Ching-Hsuan Chen,11,,normal,transfermarkt
+2020-0002,Hang Yuan,Yen-Shu Wu,31,,normal,transfermarkt
+2020-0002,Hang Yuan,Rong-Chueh Wu,58,,normal,transfermarkt
+2020-0002,Hang Yuan,Yu-Chieh Tsou,82,,normal,transfermarkt
+2020-0003,Tatung,Ange Kouamé,45,1,penalti,transfermarkt
+2020-0003,Taipower,Chao-An Chen,65,,normal,transfermarkt
+2020-0003,Taipower,Hsiang-Wei Lee,75,,normal,transfermarkt
+2020-0003,Tatung,Shao-Yu Pai,80,,normal,transfermarkt
+2020-0003,Taipower,Hsiang-Wei Lee,90,1,normal,transfermarkt
+2020-0004,Tainan City,Marc Fenelus,20,,normal,transfermarkt
+2020-0004,Tainan City,Matías Godoy,35,,normal,transfermarkt
+2020-0004,Ming Chuan University,Po-Jui Chiu,38,,normal,transfermarkt
+2020-0004,Tainan City,Jhon Benchy,57,,normal,transfermarkt
+2020-0004,Tainan City,Jhon Benchy,73,,normal,transfermarkt
+2020-0004,Ming Chuan University,Yuan-Kuan Hsiung,90,2,normal,transfermarkt
+2020-0005,Taichung Futuro,Mao Li,12,,normal,transfermarkt
+2020-0005,Hang Yuan,Yen-Shu Wu,66,,normal,transfermarkt
+2020-0006,Taipower,Chao-An Chen,43,,normal,transfermarkt
+2020-0007,Tatung,Ange Kouamé,6,,normal,transfermarkt
+2020-0007,Tatung,Ange Kouamé,20,,normal,transfermarkt
+2020-0007,Tatung,Ben Amed Ouédraogo,35,,normal,transfermarkt
+2020-0007,Tatung,Ange Kouamé,58,,normal,transfermarkt
+2020-0008,Ming Chuan University,Shao-Chieh Tu,18,,normal,transfermarkt
+2020-0008,National Taiwan University of Sport,Yi-Shan Tan,42,,normal,transfermarkt
+2020-0008,National Taiwan University of Sport,Yi-Shan Tan,50,,normal,transfermarkt
+2020-0008,Ming Chuan University,Shih-Hsun Chen,77,,normal,transfermarkt
+2020-0009,Taichung Futuro,Ting-Yang Chen,33,,normal,transfermarkt
+2020-0009,Tatung,Ange Kouamé,49,,normal,transfermarkt
+2020-0009,Taichung Futuro,Chi-Wei Chen,52,,normal,transfermarkt
+2020-0009,Tatung,Hao-Wei Chang,77,,normal,transfermarkt
+2020-0010,Taipei Red Lions,You-Lin Chen,14,,normal,transfermarkt
+2020-0010,Tainan City,Chun-Ching Wu,23,,normal,transfermarkt
+2020-0010,Tainan City,Marc Fenelus,54,,normal,transfermarkt
+2020-0010,Taipei Red Lions,Wei-Chieh Lin,70,,normal,transfermarkt
+2020-0010,Tainan City,Marc Fenelus,84,,normal,transfermarkt
+2020-0011,Taipower,Hsiang-Wei Lee,1,,normal,transfermarkt
+2020-0011,Taipower,Hsiang-Wei Lee,40,,normal,transfermarkt
+2020-0012,Hang Yuan,Luan Anderson,24,,normal,transfermarkt
+2020-0012,Hang Yuan,Luan Anderson,70,,normal,transfermarkt
+2020-0013,Taichung Futuro,Ik-seong Joo,58,,normal,transfermarkt
+2020-0014,Tatung,Ange Kouamé,44,,normal,transfermarkt
+2020-0014,Tatung,Ange Kouamé,50,,normal,transfermarkt
+2020-0014,National Taiwan University of Sport,Po-Yu Chen,53,,normal,transfermarkt
+2020-0014,Tatung,Hirokimi Harada,71,,normal,transfermarkt
+2020-0014,Tatung,Hirokimi Harada,73,,normal,transfermarkt
+2020-0014,Tatung,Ange Kouamé,82,,normal,transfermarkt
+2020-0015,Taipower,Chao-An Chen,3,,normal,transfermarkt
+2020-0015,Taipower,Chao-An Chen,28,,normal,transfermarkt
+2020-0015,Taipower,Che-Yuan Chan,41,,normal,transfermarkt
+2020-0015,Taipower,Hsiang-Wei Lee,61,,normal,transfermarkt
+2020-0015,Taipower,Chien-Hsun Lin,66,,normal,transfermarkt
+2020-0015,Taipei Red Lions,Hsiang-Yi Wang,76,,normal,transfermarkt
+2020-0015,Taipower,I-Huan Chiu,87,,normal,transfermarkt
+2020-0016,Hang Yuan,Judelín Aveska,42,,normal,transfermarkt
+2020-0018,Tainan City,Wei-Chuan Chen,10,,normal,transfermarkt
+2020-0018,Tainan City,Hao Cheng,45,2,normal,transfermarkt
+2020-0018,Tainan City,Chun-Ching Wu,69,,normal,transfermarkt
+2020-0018,Tainan City,Vitor Alves,80,,normal,transfermarkt
+2020-0020,Ming Chuan University,Chun-Hsien Cheng,15,,normal,transfermarkt
+2020-0020,Ming Chuan University,Sheng-Chieh Huang,40,,normal,transfermarkt
+2020-0020,Ming Chuan University,Ping-Sheng Kuo,53,,penalti,transfermarkt
+2020-0020,Ming Chuan University,Chun-Hsien Cheng,70,,normal,transfermarkt
+2020-0020,Ming Chuan University,Shih-Hsun Chen,78,,normal,transfermarkt
+2020-0020,Ming Chuan University,Shih-Hsun Chen,87,,normal,transfermarkt
+2020-0021,Taichung Futuro,Ik-seong Joo,41,,normal,transfermarkt
+2020-0021,Taichung Futuro,Ik-seong Joo,45,3,normal,transfermarkt
+2020-0021,Taichung Futuro,Ik-seong Joo,58,,normal,transfermarkt
+2020-0021,Taichung Futuro,Chung-Yun Li,90,4,normal,transfermarkt
+2020-0022,National Taiwan University of Sport,Wei-Jie Gao,40,,normal,transfermarkt
+2020-0022,National Taiwan University of Sport,Wei-Jie Gao,47,,normal,transfermarkt
+2020-0022,Taipower,Chang-Lun Lin,64,,normal,transfermarkt
+2020-0023,Hang Yuan,Ching-Hsuan Chen,47,,normal,transfermarkt
+2020-0024,Tatung,Jui-Chieh Chen,2,,normal,transfermarkt
+2020-0024,Tatung,Onur Dogan,8,,normal,transfermarkt
+2020-0024,Tatung,Ange Kouamé,48,,normal,transfermarkt
+2020-0024,Tatung,Jui-Chieh Chen,60,,normal,transfermarkt
+2020-0024,Ming Chuan University,Hao-Yu Lan,89,,normal,transfermarkt
+2020-0025,National Taiwan University of Sport,Chun-Ting Chen,31,,normal,transfermarkt
+2020-0026,Taichung Futuro,Ting-Yang Chen,45,2,normal,transfermarkt
+2020-0027,Tainan City,Jhon Benchy,36,,normal,transfermarkt
+2020-0027,Tainan City,Po-Wei Kuo,44,,normal,transfermarkt
+2020-0027,Tainan City,Jhon Benchy,71,,normal,transfermarkt
+2020-0027,Tatung,Hirokimi Harada,83,,normal,transfermarkt
+2020-0029,National Taiwan University of Sport,Po-Yu Chen,5,,normal,transfermarkt
+2020-0029,Taichung Futuro,Ik-seong Joo,18,,normal,transfermarkt
+2020-0029,Taichung Futuro,Keita Yamauchi,56,,normal,transfermarkt
+2020-0029,Taichung Futuro,Ik-seong Joo,85,,penalti,transfermarkt
+2020-0029,National Taiwan University of Sport,Po-Yu Chen,90,4,normal,transfermarkt
+2020-0031,Taipower,Chien-Hsun Lin,42,,normal,transfermarkt
+2020-0032,Taichung Futuro,Ik-seong Joo,39,,penalti,transfermarkt
+2020-0033,Tainan City,Hao Cheng,9,,normal,transfermarkt
+2020-0033,Tainan City,Chun-Ching Wu,12,,normal,transfermarkt
+2020-0033,Taipower,Alim Zumakulov,13,,contra,transfermarkt
+2020-0033,Taipower,Hsiang-Wei Lee,42,,normal,transfermarkt
+2020-0033,Taipower,Kai-Chun Huang,77,,normal,transfermarkt
+2020-0034,Taipei Red Lions,Gerardo Rabre,43,,normal,transfermarkt
+2020-0034,Taipei Red Lions,Gerardo Rabre,57,,normal,transfermarkt
+2020-0035,National Taiwan University of Sport,Wei-Jie Gao,24,,normal,transfermarkt
+2020-0035,National Taiwan University of Sport,Po-Yu Chen,33,,normal,transfermarkt
+2020-0035,National Taiwan University of Sport,Po-Yu Chen,37,,normal,transfermarkt
+2020-0035,National Taiwan University of Sport,Yen-Kai Chen,73,,penalti,transfermarkt
+2020-0035,National Taiwan University of Sport,Yu-Cheng Yang,76,,normal,transfermarkt
+2020-0035,National Taiwan University of Sport,Po-Yu Chen,90,3,normal,transfermarkt
+2020-0036,National Taiwan University of Sport,Po-Yu Chen,5,,normal,transfermarkt
+2020-0036,National Taiwan University of Sport,Wei-Jie Gao,56,,normal,transfermarkt
+2020-0036,Hang Yuan,Luan Anderson,63,,normal,transfermarkt
+2020-0036,Hang Yuan,Judelín Aveska,83,,normal,transfermarkt
+2020-0036,Hang Yuan,Yen-Shu Wu,87,,normal,transfermarkt
+2020-0037,Tatung,Ange Kouamé,29,,normal,transfermarkt
+2020-0038,Tainan City,Chun-Ching Wu,90,,normal,transfermarkt
+2020-0039,Taipower,Kai-Chun Huang,45,3,normal,transfermarkt
+2020-0039,Taipower,Chao-An Chen,68,,normal,transfermarkt
+2020-0039,Taipower,I-Huan Chiu,79,,normal,transfermarkt
+2020-0040,Tainan City,Jhon Benchy,15,,normal,transfermarkt
+2020-0041,Tatung,Hao-Wei Chang,28,,normal,transfermarkt
+2020-0041,Tatung,Shao-Yu Pai,33,,normal,transfermarkt
+2020-0041,Tatung,Hao-Wei Chang,40,,normal,transfermarkt
+2020-0041,Tatung,Ange Kouamé,44,,normal,transfermarkt
+2020-0041,National Taiwan University of Sport,Hung-Wei Chen,52,,normal,transfermarkt
+2020-0041,Tatung,Ange Kouamé,60,,normal,transfermarkt
+2020-0041,Tatung,Ben Amed Ouédraogo,69,,normal,transfermarkt
+2020-0041,Tatung,Pin-Hsien Lee,77,,normal,transfermarkt
+2020-0042,Taipower,Cheng-Yi Lin,7,,normal,transfermarkt
+2020-0042,Taipei Red Lions,Esteban Vasquez,14,,normal,transfermarkt
+2020-0042,Taipower,Kai-Chun Huang,18,,normal,transfermarkt
+2020-0042,Taipei Red Lions,Gerardo Rabre,59,,normal,transfermarkt
+2020-0042,Taipower,Chih-Hsuan Lai,73,,normal,transfermarkt
+2020-0042,Taipei Red Lions,Wei-Chieh Lin,77,,normal,transfermarkt
+2020-0042,Taipei Red Lions,Hsiang-Yi Wang,84,,normal,transfermarkt
+2020-0042,Taipower,Yu-Ting Ko,86,,normal,transfermarkt
+2020-0042,Taipower,Chien-Hsun Lin,90,4,penalti,transfermarkt
+2020-0043,Hang Yuan,Atsushi Shimono,33,,normal,transfermarkt
+2020-0043,Hang Yuan,Luan Anderson,90,4,normal,transfermarkt
+2020-0044,Hang Yuan,Yu-Chieh Tsou,76,,normal,transfermarkt
+2020-0045,Tainan City,Marc Fenelus,2,,normal,transfermarkt
+2020-0045,Tainan City,Ya-She Li,56,,contra,transfermarkt
+2020-0045,National Taiwan University of Sport,Yen-Kai Chen,63,,normal,transfermarkt
+2020-0045,Tainan City,Chun-Ching Wu,82,,normal,transfermarkt
+2020-0045,Tainan City,Yi-Xuan Chen,90,2,normal,transfermarkt
+2020-0046,Taipower,Chih-Hsuan Lai,13,,normal,transfermarkt
+2020-0046,Taichung Futuro,Ik-seong Joo,30,,normal,transfermarkt
+2020-0046,Taichung Futuro,Ik-seong Joo,53,,normal,transfermarkt
+2020-0046,Taipower,Yu-Ting Ko,87,,normal,transfermarkt
+2020-0046,Taichung Futuro,Chung-Yun Li,90,7,normal,transfermarkt
+2020-0047,Taipei Red Lions,Wen-Yen Chin,14,,normal,transfermarkt
+2020-0047,Ming Chuan University,Shih-Hsun Chen,45,1,normal,transfermarkt
+2020-0048,Tainan City,Jhon Benchy,12,,normal,transfermarkt
+2020-0048,Ming Chuan University,Wen-Hao Liao,34,,normal,transfermarkt
+2020-0048,Tainan City,Marc Fenelus,54,,normal,transfermarkt
+2020-0048,Ming Chuan University,Po-Jui Chiu,65,,normal,transfermarkt
+2020-0048,Tainan City,Jhon Benchy,84,,normal,transfermarkt
+2020-0049,Taichung Futuro,Mao Li,18,,normal,transfermarkt
+2020-0049,Taichung Futuro,Hao-Ren Jiang,45,,normal,transfermarkt
+2020-0049,Taipei Red Lions,Wei-Chieh Lin,49,,normal,transfermarkt
+2020-0049,Taichung Futuro,Ik-seong Joo,81,,penalti,transfermarkt
+2020-0050,Taipower,Hsiang-Wei Lee,17,,normal,transfermarkt
+2020-0050,Taipower,Hsiang-Wei Lee,45,2,normal,transfermarkt
+2020-0051,Tainan City,Jhon Benchy,2,,normal,transfermarkt
+2020-0052,Tatung,Ben Amed Ouédraogo,90,2,penalti,transfermarkt
+2020-0053,Tatung,Elias Argueta,16,,normal,transfermarkt
+2020-0053,Tatung,Onur Dogan,19,,normal,transfermarkt
+2020-0053,Tainan City,Marc Fenelus,42,,penalti,transfermarkt
+2020-0053,Tainan City,Alim Zumakulov,56,,normal,transfermarkt
+2020-0053,Tainan City,Yi-Xuan Chen,88,,normal,transfermarkt
+2020-0055,National Taiwan University of Sport,Ya-She Li,50,,normal,transfermarkt
+2020-0055,National Taiwan University of Sport,Yen-Kai Chen,90,4,normal,transfermarkt
+2020-0056,Taichung Futuro,Hao-Ren Jiang,49,,normal,transfermarkt
+2020-0057,Taichung Futuro,Ik-seong Joo,30,,normal,transfermarkt
+2020-0057,Taichung Futuro,Hao-Ren Jiang,42,,normal,transfermarkt
+2020-0057,Taichung Futuro,Ik-seong Joo,90,,normal,transfermarkt
+2020-0057,Taichung Futuro,Ik-seong Joo,90,4,normal,transfermarkt
+2020-0058,Hang Yuan,Judelín Aveska,6,,normal,transfermarkt
+2020-0058,Taipei Red Lions,Chun-Kai Lin,46,,normal,transfermarkt
+2020-0058,Taipei Red Lions,Wei-Chieh Lin,76,,normal,transfermarkt
+2020-0058,Hang Yuan,Atsushi Shimono,85,,normal,transfermarkt
+2020-0059,Taipower,Chao-An Chen,61,,normal,transfermarkt
+2020-0060,Tainan City,Jhon Benchy,38,,normal,transfermarkt
+2020-0060,Tainan City,Marc Fenelus,58,,normal,transfermarkt
+2020-0060,Tainan City,Marc Fenelus,71,,normal,transfermarkt
+2020-0060,Tainan City,Marc Fenelus,73,,normal,transfermarkt
+2020-0060,Ming Chuan University,Hao-Yu Lan,90,2,normal,transfermarkt
+2020-0061,Hang Yuan,Ying-Qun Yang,22,,contra,transfermarkt
+2020-0062,Taichung Futuro,Ik-seong Joo,28,,normal,transfermarkt
+2020-0062,Tatung,Jui-Chieh Chen,51,,normal,transfermarkt
+2020-0062,Tatung,Shih-Cheng Hung,67,,normal,transfermarkt
+2020-0063,Tainan City,Jhon Benchy,3,,normal,transfermarkt
+2020-0063,Tainan City,Marc Fenelus,27,,normal,transfermarkt
+2020-0063,Tainan City,Shao-Chi Fong,41,,normal,transfermarkt
+2020-0063,Tainan City,Po-Wei Kuo,75,,normal,transfermarkt
+2020-0063,Taipei Red Lions,Jyun-Wun Huang,80,,normal,transfermarkt
+2020-0063,Tainan City,Ko-Chi Yao,89,,normal,transfermarkt
+2020-0063,Taipei Red Lions,Cheng-Chun Yang,90,2,normal,transfermarkt
+2020-0064,Ming Chuan University,Sheng-Chieh Huang,45,,normal,transfermarkt
+2020-0064,Ming Chuan University,Yao-Hsing Yu,67,,normal,transfermarkt
+2020-0064,Taipower,Hsiang-Wei Lee,77,,normal,transfermarkt
+2020-0064,Taipower,Hsiang-Wei Lee,83,,normal,transfermarkt
+2020-0064,Taipower,Po-An Hsieh,90,5,normal,transfermarkt
+2020-0065,Taichung Futuro,Ik-seong Joo,84,,normal,transfermarkt
+2020-0066,Tainan City,Chia-Huang Yu,4,,normal,transfermarkt
+2020-0066,Tainan City,Marc Fenelus,9,,normal,transfermarkt
+2020-0066,Tainan City,Jhon Benchy,13,,normal,transfermarkt
+2020-0066,Tainan City,Chun-Ching Wu,28,,normal,transfermarkt
+2020-0066,Tainan City,Marc Fenelus,38,,normal,transfermarkt
+2020-0066,Tainan City,Jhon Benchy,50,,normal,transfermarkt
+2020-0066,Tainan City,Marc Fenelus,51,,normal,transfermarkt
+2020-0066,Taipower,Chih-Wei Tseng,81,,normal,transfermarkt
+2020-0066,Tainan City,De-Cai Su,86,,normal,transfermarkt
+2020-0066,Tainan City,Marc Fenelus,90,,normal,transfermarkt
+2020-0066,Taipower,Chih-Wei Tseng,90,3,normal,transfermarkt
+2020-0067,Tatung,Ange Kouamé,38,,normal,transfermarkt
+2020-0067,Tatung,Onur Dogan,53,,normal,transfermarkt
+2020-0067,Tatung,Ange Kouamé,59,,normal,transfermarkt
+2020-0067,Tatung,Yunosuke Fukasawa,64,,normal,transfermarkt
+2020-0068,National Taiwan University of Sport,Po-Yu Chen,52,,normal,transfermarkt
+2020-0068,National Taiwan University of Sport,Chun-Yao Chiang,78,,normal,transfermarkt
+2020-0069,Taichung Futuro,Ik-seong Joo,20,,normal,transfermarkt
+2020-0069,Tainan City,Chia-Huang Yu,50,,normal,transfermarkt
+2020-0069,Tainan City,Jhon Benchy,86,,normal,transfermarkt
+2020-0070,Tatung,Ange Kouamé,28,,normal,transfermarkt
+2020-0070,Tatung,Ange Kouamé,30,,normal,transfermarkt
+2020-0070,National Taiwan University of Sport,Chu-Hsuan Huang,47,,contra,transfermarkt
+2020-0070,Tatung,Ange Kouamé,80,,normal,transfermarkt
+2020-0071,Hang Yuan,Yi Hsu,8,,normal,transfermarkt
+2020-0071,Hang Yuan,Atsushi Shimono,26,,normal,transfermarkt
+2020-0071,Ming Chuan University,Ping-Sheng Kuo,27,,normal,transfermarkt
+2020-0071,Ming Chuan University,Po-Yu Li,51,,normal,transfermarkt
+2020-0071,Hang Yuan,Ming-Wei Lin,60,,normal,transfermarkt
+2020-0072,Taipower,Wei-Jie Gao,83,,normal,transfermarkt
+2020-0073,Taipower,Hsiang-Wei Lee,27,,normal,transfermarkt
+2020-0074,Tatung,Ben Amed Ouédraogo,73,,normal,transfermarkt
+2020-0074,Hang Yuan,Louis Emmanuel,90,4,normal,transfermarkt
+2020-0075,Tainan City,Chia-Huang Yu,2,,normal,transfermarkt
+2020-0075,Tainan City,Jhon Benchy,57,,normal,transfermarkt
+2020-0075,Tainan City,Jhon Benchy,60,,normal,transfermarkt
+2020-0075,Tainan City,Marc Fenelus,64,,normal,transfermarkt
+2020-0075,Tainan City,Marc Fenelus,72,,normal,transfermarkt
+2020-0076,Taipei Red Lions,Wei-Chieh Lin,40,,normal,transfermarkt
+2020-0076,Taipei Red Lions,You-Lin Chen,74,,normal,transfermarkt
+2020-0076,Taipei Red Lions,You-Lin Chen,90,,normal,transfermarkt
+2020-0077,Taichung Futuro,Yoshitaka Komori,25,,normal,transfermarkt
+2020-0077,Taichung Futuro,Ik-seong Joo,50,,penalti,transfermarkt
+2020-0077,Taichung Futuro,Ik-seong Joo,73,,normal,transfermarkt
+2020-0077,Taichung Futuro,Ik-seong Joo,82,,normal,transfermarkt
+2020-0078,National Taiwan University of Sport,Chun-Ting Chen,29,,normal,transfermarkt
+2020-0078,Taipower,Chao-An Chen,90,2,normal,transfermarkt
+2020-0079,Tainan City,Marc Fenelus,10,,normal,transfermarkt
+2020-0079,Tainan City,Marc Fenelus,60,,penalti,transfermarkt
+2020-0079,Tainan City,Jhon Benchy,68,,normal,transfermarkt
+2020-0079,Hang Yuan,Yu-Chieh Tsou,89,,normal,transfermarkt
+2020-0080,Tatung,Ange Kouamé,11,,penalti,transfermarkt
+2020-0080,Tatung,Ange Kouamé,48,,normal,transfermarkt
+2020-0080,Ming Chuan University,Po-Yu Li,76,,normal,transfermarkt
+2020-0081,Tatung,Wei-Min Huang,26,,normal,transfermarkt
+2020-0081,Tainan City,Marc Fenelus,31,,normal,transfermarkt
+2020-0081,Tatung,Ben Amed Ouédraogo,50,,normal,transfermarkt
+2020-0081,Tatung,Ange Kouamé,65,,normal,transfermarkt
+2020-0082,Hang Yuan,Yu-Chieh Tsou,2,,normal,transfermarkt
+2020-0082,Taipower,Hsiang-Wei Lee,31,,normal,transfermarkt
+2020-0082,Taipower,Chao-An Chen,33,,normal,transfermarkt
+2020-0082,Taipower,Chien-Hsun Lin,39,,normal,transfermarkt
+2020-0083,National Taiwan University of Sport,Chi-Fu Lin,30,,normal,transfermarkt
+2020-0083,Taipei Red Lions,Hsiang-Yi Wang,32,,normal,transfermarkt
+2020-0083,National Taiwan University of Sport,Chun-Ting Chen,41,,normal,transfermarkt
+2020-0084,Ming Chuan University,Shao-Chieh Tu,30,,penalti,transfermarkt
+2021-0001,Tainan City,Jui-Chieh Chen,60,,normal,transfermarkt
+2021-0001,Hang Yuan,Wei-Chuan Chen,90,3,contra,transfermarkt
+2021-0002,Taipower,Chao-An Chen,39,,normal,transfermarkt
+2021-0002,Taipower,Hsiang-Wei Lee,51,,normal,transfermarkt
+2021-0004,Taichung Futuro,Naoyuki Yamazaki,36,,normal,transfermarkt
+2021-0005,Tatung,Hao-Wei Chang,28,,normal,transfermarkt
+2021-0005,Tatung,Hirokimi Harada,70,,normal,transfermarkt
+2021-0005,Tatung,Hirokimi Harada,90,,normal,transfermarkt
+2021-0006,CPC Corporation,Vladislav Nuriev,74,,normal,transfermarkt
+2021-0006,CPC Corporation,Cheng Chou,80,,normal,transfermarkt
+2021-0007,Tainan City,Ange Kouamé,63,,normal,transfermarkt
+2021-0009,National Taiwan University of Sport,Chun-Ting Chen,62,,normal,transfermarkt
+2021-0009,CPC Corporation,Vladislav Nuriev,78,,normal,transfermarkt
+2021-0010,Tainan City,Ange Kouamé,56,,normal,transfermarkt
+2021-0010,Tainan City,Marc Fenelus,62,,penalti,transfermarkt
+2021-0010,Tainan City,Marc Fenelus,75,,normal,transfermarkt
+2021-0010,Taipei Elite,Chun-Kai Lin,90,1,normal,transfermarkt
+2021-0011,Hang Yuan,Yi Hsu,17,,normal,transfermarkt
+2021-0012,Taipower,Chao-An Chen,8,,normal,transfermarkt
+2021-0013,Hang Yuan,You-Wei Huang,45,1,normal,transfermarkt
+2021-0013,National Taiwan University of Sport,Chun-Yao Chiang,51,,normal,transfermarkt
+2021-0013,National Taiwan University of Sport,Po-Yu Chen,88,,normal,transfermarkt
+2021-0014,Tatung,Elias Argueta,4,,normal,transfermarkt
+2021-0014,Tainan City,Jui-Chieh Chen,22,,normal,transfermarkt
+2021-0014,Tainan City,Chun-Ching Wu,55,,normal,transfermarkt
+2021-0015,Taichung Futuro,Onur Dogan,40,,normal,transfermarkt
+2021-0016,Taipower,Cheng-Yi Lin,33,,normal,transfermarkt
+2021-0016,Taipower,Ho-Shen Yen,45,,normal,transfermarkt
+2021-0016,Taipower,I-Huan Chiu,90,4,normal,transfermarkt
+2021-0017,Tainan City,Jhon Benchy,15,,normal,transfermarkt
+2021-0017,Tainan City,Ange Kouamé,19,,normal,transfermarkt
+2021-0017,Tainan City,Ange Kouamé,34,,normal,transfermarkt
+2021-0017,National Taiwan University of Sport,Po-Hsun Chen,35,,normal,transfermarkt
+2021-0017,Tainan City,Jhon Benchy,56,,normal,transfermarkt
+2021-0017,National Taiwan University of Sport,Po-Yu Chen,84,,normal,transfermarkt
+2021-0018,CPC Corporation,Vladislav Nuriev,22,,normal,transfermarkt
+2021-0018,CPC Corporation,Matías Godoy,55,,normal,transfermarkt
+2021-0018,CPC Corporation,Vladislav Nuriev,59,,normal,transfermarkt
+2021-0018,Tatung,Ben Amed Ouédraogo,85,,normal,transfermarkt
+2021-0019,Hang Yuan,You-Wei Huang,34,,normal,transfermarkt
+2021-0020,Taipower,Chien-Hsun Lin,79,,penalti,transfermarkt
+2021-0020,Taichung Futuro,Ting-Yang Chen,88,,normal,transfermarkt
+2021-0021,Taichung Futuro,Onur Dogan,17,,normal,transfermarkt
+2021-0021,Taichung Futuro,Naoyuki Yamazaki,26,,normal,transfermarkt
+2021-0021,Taichung Futuro,Ik-seong Joo,90,1,normal,transfermarkt
+2021-0022,Tainan City,Marc Fenelus,27,,normal,transfermarkt
+2021-0022,CPC Corporation,Chun-Hsien Cheng,29,,normal,transfermarkt
+2021-0022,Tainan City,Marc Fenelus,71,,normal,transfermarkt
+2021-0022,Tainan City,Marc Fenelus,90,3,normal,transfermarkt
+2021-0022,CPC Corporation,Matías Godoy,90,4,normal,transfermarkt
+2021-0023,Tatung,Pei-Lun Wei,16,,normal,transfermarkt
+2021-0023,Tatung,Hao-Wei Chang,19,,normal,transfermarkt
+2021-0023,Hang Yuan,Ching-Hsuan Chen,27,,normal,transfermarkt
+2021-0023,Hang Yuan,Yu-Chieh Tsou,79,,normal,transfermarkt
+2021-0023,Tatung,Po-Hao Chen,90,,normal,transfermarkt
+2021-0024,Taipower,Chao-An Chen,40,,normal,transfermarkt
+2021-0024,Taipower,Hsiang-Wei Lee,66,,normal,transfermarkt
+2021-0024,Taipower,Wei-Jie Gao,78,,normal,transfermarkt
+2021-0024,Taipower,Wei-Jie Gao,87,,normal,transfermarkt
+2021-0024,Taipower,Wei-Jie Gao,89,,normal,transfermarkt
+2021-0025,Hang Yuan,You-Wei Huang,80,,normal,transfermarkt
+2021-0025,Hang Yuan,Li-Peng Fang,87,,normal,transfermarkt
+2021-0025,CPC Corporation,Chun-Hsien Cheng,90,,normal,transfermarkt
+2021-0026,Taipei Elite,Wei-Chieh Lin,90,2,normal,transfermarkt
+2021-0028,Tatung,Ben Amed Ouédraogo,83,,normal,transfermarkt
+2021-0029,CPC Corporation,Vladislav Nuriev,31,,normal,transfermarkt
+2021-0029,Taichung Futuro,Massamba Sambou,48,,normal,transfermarkt
+2021-0029,Taichung Futuro,Naoyuki Yamazaki,82,,normal,transfermarkt
+2021-0030,Taipower,Chih-Hsuan Lai,3,,normal,transfermarkt
+2021-0030,Taipower,Chien-Hsun Lin,8,,normal,transfermarkt
+2021-0030,Taipower,Yu-Ting Ko,68,,normal,transfermarkt
+2021-0030,Taipower,Yu-Ting Ko,75,,normal,transfermarkt
+2021-0031,Hang Yuan,Yen-Shu Wu,73,,normal,transfermarkt
+2021-0031,Taipower,I-Huan Chiu,74,,normal,transfermarkt
+2021-0032,Tatung,Elias Argueta,20,,normal,transfermarkt
+2021-0032,Tatung,Elias Argueta,34,,normal,transfermarkt
+2021-0032,Tatung,Po-Hao Chen,49,,normal,transfermarkt
+2021-0033,CPC Corporation,Wei-Pin Weng,47,,normal,transfermarkt
+2021-0034,Taipower,Chien-Hsun Lin,79,,penalti,transfermarkt
+2021-0035,Tainan City,Chia-Huang Yu,45,1,normal,transfermarkt
+2021-0035,Taichung Futuro,Naoyuki Yamazaki,50,,normal,transfermarkt
+2021-0035,Tainan City,Alim Zumakulov,62,,normal,transfermarkt
+2021-0035,Tainan City,Jui-Chieh Chen,78,,normal,transfermarkt
+2021-0036,CPC Corporation,Zacchary Meftah,14,,normal,transfermarkt
+2021-0036,CPC Corporation,Kai-Wen Chen,44,,normal,transfermarkt
+2021-0036,CPC Corporation,Cheng Chou,55,,normal,transfermarkt
+2021-0037,Tainan City,Jhon Benchy,2,,normal,transfermarkt
+2021-0037,Tainan City,Ange Kouamé,6,,normal,transfermarkt
+2021-0037,Tainan City,Jhon Benchy,22,,normal,transfermarkt
+2021-0037,Tainan City,Ange Kouamé,25,,normal,transfermarkt
+2021-0037,Tainan City,Marc Fenelus,53,,normal,transfermarkt
+2021-0038,Taichung Futuro,Ik-seong Joo,84,,normal,transfermarkt
+2021-0039,Taipower,Yu-Ting Ko,15,,normal,transfermarkt
+2021-0039,Tatung,Gerardo Rabre,25,,normal,transfermarkt
+2021-0039,Taipower,Hsiang-Wei Lee,60,,normal,transfermarkt
+2021-0039,Taipower,Chao-An Chen,70,,normal,transfermarkt
+2021-0040,Tainan City,Chun-Ching Wu,60,,normal,transfermarkt
+2021-0040,Tainan City,Jhon Benchy,65,,normal,transfermarkt
+2021-0040,Tatung,Hirokimi Harada,71,,normal,transfermarkt
+2021-0040,Tainan City,Ange Kouamé,90,3,penalti,transfermarkt
+2021-0040,Tainan City,Jhon Benchy,90,5,normal,transfermarkt
+2021-0041,Hang Yuan,Yen-Shu Wu,16,,normal,transfermarkt
+2021-0041,National Taiwan University of Sport,Wei Lai,52,,normal,transfermarkt
+2021-0041,Hang Yuan,Yen-Shu Wu,54,,normal,transfermarkt
+2021-0041,Hang Yuan,Yen-Shu Wu,56,,penalti,transfermarkt
+2021-0041,National Taiwan University of Sport,Po-Yu Chen,85,,normal,transfermarkt
+2021-0042,Taichung Futuro,Mao Li,55,,normal,transfermarkt
+2021-0042,Taichung Futuro,Po-Jui Chiu,77,,normal,transfermarkt
+2021-0043,Taipower,Ho-Shen Yen,36,,normal,transfermarkt
+2021-0043,CPC Corporation,Cheng Chou,45,3,normal,transfermarkt
+2021-0044,Tainan City,Jhon Benchy,11,,normal,transfermarkt
+2021-0044,Tainan City,Ange Kouamé,24,,normal,transfermarkt
+2021-0044,Tainan City,Jui-Chieh Chen,40,,normal,transfermarkt
+2021-0044,Tainan City,Jhon Benchy,43,,penalti,transfermarkt
+2021-0044,Tainan City,Jui-Chieh Chen,51,,normal,transfermarkt
+2021-0044,Tainan City,Marc Fenelus,73,,normal,transfermarkt
+2021-0044,Tainan City,Ange Kouamé,86,,normal,transfermarkt
+2021-0044,Tainan City,Marc Fenelus,88,,normal,transfermarkt
+2021-0044,Tainan City,Marc Fenelus,90,,normal,transfermarkt
+2021-0045,Hang Yuan,Yu-Chieh Tsou,45,,normal,transfermarkt
+2021-0046,Taipower,Yu-Ting Ko,41,,normal,transfermarkt
+2021-0046,Taipower,Chien-Hsun Lin,85,,normal,transfermarkt
+2021-0046,Taichung Futuro,Sheng-Chieh Huang,90,2,normal,transfermarkt
+2021-0047,Tatung,Gerardo Rabre,14,,normal,transfermarkt
+2021-0047,CPC Corporation,Matías Godoy,29,,normal,transfermarkt
+2021-0047,CPC Corporation,Cheng Chou,42,,normal,transfermarkt
+2021-0047,Tatung,Hirokimi Harada,54,,normal,transfermarkt
+2021-0047,Tatung,Ben Amed Ouédraogo,62,,penalti,transfermarkt
+2021-0048,Taichung Futuro,Shohei Yokoyama,9,,normal,transfermarkt
+2021-0048,National Taiwan University of Sport,Po-Hsun Chen,22,,normal,transfermarkt
+2021-0048,Taichung Futuro,Shohei Yokoyama,45,2,penalti,transfermarkt
+2021-0048,Taichung Futuro,Hao-Wei Chen,61,,normal,transfermarkt
+2021-0048,Taichung Futuro,Shohei Yokoyama,64,,normal,transfermarkt
+2021-0049,Hang Yuan,Yu-Chieh Tsou,61,,normal,transfermarkt
+2021-0049,Tatung,Elias Argueta,70,,normal,transfermarkt
+2021-0049,Tatung,Ben Amed Ouédraogo,78,,normal,transfermarkt
+2021-0049,Hang Yuan,Yen-Shu Wu,84,,normal,transfermarkt
+2021-0050,Tainan City,Marc Fenelus,23,,penalti,transfermarkt
+2021-0050,CPC Corporation,Hao Cheng,37,,contra,transfermarkt
+2021-0050,Tainan City,Ange Kouamé,46,,normal,transfermarkt
+2021-0050,Tainan City,Jui-Chieh Chen,59,,normal,transfermarkt
+2021-0050,Tainan City,Jui-Chieh Chen,84,,normal,transfermarkt
+2021-0051,Taipower,Yu-Ting Ko,44,,normal,transfermarkt
+2021-0053,Taichung Futuro,Hung-Wei Chen,7,,normal,transfermarkt
+2021-0053,Tatung,Ben Amed Ouédraogo,17,,normal,transfermarkt
+2021-0053,Taichung Futuro,Shohei Yokoyama,48,,normal,transfermarkt
+2021-0053,Taichung Futuro,Shohei Yokoyama,60,,normal,transfermarkt
+2021-0054,Hang Yuan,Yi Hsu,71,,normal,transfermarkt
+2021-0054,Hang Yuan,Li-Peng Fang,79,,normal,transfermarkt
+2021-0054,Hang Yuan,Yen-Shu Wu,85,,normal,transfermarkt
+2021-0055,Tainan City,Marc Fenelus,31,,penalti,transfermarkt
+2021-0056,Hang Yuan,Rong-Chueh Wu,90,3,normal,transfermarkt
+2022-0001,Hang Yuan,Ik-seong Joo,52,,normal,transfermarkt
+2022-0001,Hang Yuan,Yu-Chieh Tsou,53,,normal,transfermarkt
+2022-0001,Hang Yuan,Ik-seong Joo,68,,normal,transfermarkt
+2022-0001,Hang Yuan,Shunya Ando,71,,normal,transfermarkt
+2022-0001,Ming Chuan University,Po-Yu Li,77,,normal,transfermarkt
+2022-0001,Ming Chuan University,Wen-Hao Liao,85,,penalti,transfermarkt
+2022-0002,Taipower,Chih-Hao Wen,15,,normal,transfermarkt
+2022-0002,Taipower,Chih-Hao Wen,35,,normal,transfermarkt
+2022-0002,Taipower,Chun-Chia Lee,45,1,normal,transfermarkt
+2022-0002,Taipower,Che-Yuan Chan,51,,normal,transfermarkt
+2022-0002,AC Taipei,Meng-Cheng Tsai,85,,normal,transfermarkt
+2022-0003,Taichung Futuro,Shohei Yokoyama,38,,normal,transfermarkt
+2022-0003,Tatung,Pei-Lun Wei,51,,normal,transfermarkt
+2022-0005,Ming Chuan University,Yao-Hsing Yu,30,,normal,transfermarkt
+2022-0005,Tatung,Ben Amed Ouédraogo,45,1,normal,transfermarkt
+2022-0005,Tatung,Po-Hao Chen,82,,normal,transfermarkt
+2022-0006,AC Taipei,Tsung-Yang Lee,8,,normal,transfermarkt
+2022-0006,Tainan City,Ange Kouamé,13,,normal,transfermarkt
+2022-0006,Tainan City,Chia-Huang Yu,26,,normal,transfermarkt
+2022-0006,Tainan City,Woon-sub Sim,28,,normal,transfermarkt
+2022-0006,Tainan City,Jui-Chieh Chen,38,,normal,transfermarkt
+2022-0006,Tainan City,Marc Fenelus,59,,penalti,transfermarkt
+2022-0006,Tainan City,Ange Kouamé,85,,penalti,transfermarkt
+2022-0006,AC Taipei,Meng-Cheng Tsai,90,3,normal,transfermarkt
+2022-0007,Tainan City,Ange Kouamé,15,,normal,transfermarkt
+2022-0007,Tainan City,Marc Fenelus,16,,normal,transfermarkt
+2022-0007,Tainan City,Marc Fenelus,36,,penalti,transfermarkt
+2022-0007,Hang Yuan,Chia-Pao Yang,54,,normal,transfermarkt
+2022-0008,Taichung Futuro,Mao Li,1,,normal,transfermarkt
+2022-0008,Taichung Futuro,Jhon Benchy,25,,normal,transfermarkt
+2022-0008,Taichung Futuro,Jhon Benchy,43,,normal,transfermarkt
+2022-0008,AC Taipei,Yong-myung Oh,56,,normal,transfermarkt
+2022-0008,Taichung Futuro,Heng-Pin Hsu,88,,normal,transfermarkt
+2022-0008,Taichung Futuro,Jhon Benchy,90,2,penalti,transfermarkt
+2022-0009,Taipower,Chih-Hao Wen,78,,normal,transfermarkt
+2022-0010,Tainan City,Marc Fenelus,84,,normal,transfermarkt
+2022-0010,Tainan City,Marc Fenelus,89,,normal,transfermarkt
+2022-0011,Taichung Futuro,Onur Dogan,29,,normal,transfermarkt
+2022-0011,Taichung Futuro,Shohei Yokoyama,57,,normal,transfermarkt
+2022-0011,Taichung Futuro,Ming-You Hsieh,70,,contra,transfermarkt
+2022-0011,Taichung Futuro,Jhon Benchy,72,,normal,transfermarkt
+2022-0012,Hang Yuan,Shunya Ando,2,,penalti,transfermarkt
+2022-0012,Hang Yuan,Ik-seong Joo,43,,penalti,transfermarkt
+2022-0012,AC Taipei,Yong-myung Oh,64,,penalti,transfermarkt
+2022-0013,Tatung,Ben Amed Ouédraogo,30,,normal,transfermarkt
+2022-0013,Hang Yuan,Ik-seong Joo,90,2,normal,transfermarkt
+2022-0015,Tatung,Shih-Cheng Hung,23,,normal,transfermarkt
+2022-0015,Tatung,Chih-Hsuan Lin,42,,normal,transfermarkt
+2022-0016,Tainan City,Ange Kouamé,6,,normal,transfermarkt
+2022-0016,Tainan City,Marc Fenelus,8,,normal,transfermarkt
+2022-0016,Tainan City,Marc Fenelus,64,,normal,transfermarkt
+2022-0016,Tainan City,Marc Fenelus,69,,normal,transfermarkt
+2022-0016,Tainan City,Luan Anderson,85,,normal,transfermarkt
+2022-0017,Tatung,Pin-Hsien Lee,14,,normal,transfermarkt
+2022-0018,Taipower,Chao-An Chen,14,,normal,transfermarkt
+2022-0018,Taipower,Hsiang-Wei Lee,20,,normal,transfermarkt
+2022-0018,Tainan City,Marc Fenelus,73,,normal,transfermarkt
+2022-0019,AC Taipei,Sheng-Chieh Huang,61,,normal,transfermarkt
+2022-0019,Ming Chuan University,Yamato Kumagai,65,,penalti,transfermarkt
+2022-0019,AC Taipei,Sheng-Chieh Huang,66,,normal,transfermarkt
+2022-0021,Taipower,Chih-Hao Wen,18,,normal,transfermarkt
+2022-0021,Hang Yuan,Chia-Pao Yang,30,,normal,transfermarkt
+2022-0022,Taichung Futuro,Keisuke Ogawa,44,,normal,transfermarkt
+2022-0022,Taichung Futuro,Jhon Benchy,90,,penalti,transfermarkt
+2022-0022,Taichung Futuro,Jhon Benchy,90,7,normal,transfermarkt
+2022-0023,Taipower,Chien-Hsun Lin,19,,normal,transfermarkt
+2022-0024,Hang Yuan,Chia-Pao Yang,9,,normal,transfermarkt
+2022-0024,Hang Yuan,You-Wei Huang,12,,normal,transfermarkt
+2022-0024,Ming Chuan University,Yao-Hsing Yu,28,,normal,transfermarkt
+2022-0024,Hang Yuan,Shunya Ando,62,,normal,transfermarkt
+2022-0024,Hang Yuan,Ik-seong Joo,76,,normal,transfermarkt
+2022-0025,Taipower,Hsiang-Wei Lee,12,,normal,transfermarkt
+2022-0025,Ming Chuan University,Yao-Hsing Yu,46,,normal,transfermarkt
+2022-0025,Taipower,Ho-Shen Yen,70,,normal,transfermarkt
+2022-0025,Taipower,Chih-Hao Wen,90,7,normal,transfermarkt
+2022-0026,Tainan City,Ange Kouamé,24,,normal,transfermarkt
+2022-0026,Hang Yuan,Ik-seong Joo,30,,normal,transfermarkt
+2022-0026,Hang Yuan,Yen-Shu Wu,82,,normal,transfermarkt
+2022-0026,Tainan City,Jhih-Wen Liu,89,,contra,transfermarkt
+2022-0027,AC Taipei,Tsung-Yang Lee,8,,normal,transfermarkt
+2022-0027,Taichung Futuro,Jhon Benchy,18,,normal,transfermarkt
+2022-0027,Taichung Futuro,Jhon Benchy,38,,penalti,transfermarkt
+2022-0027,AC Taipei,Pui-Hei Ng,42,,normal,transfermarkt
+2022-0027,Taichung Futuro,Ting-Yang Chen,62,,normal,transfermarkt
+2022-0027,AC Taipei,Sheng-Chieh Huang,81,,normal,transfermarkt
+2022-0028,Tainan City,Marc Fenelus,7,,normal,transfermarkt
+2022-0028,Tatung,Elias Argueta,40,,normal,transfermarkt
+2022-0028,Tainan City,Marc Fenelus,49,,penalti,transfermarkt
+2022-0028,Tatung,Ben Amed Ouédraogo,78,,normal,transfermarkt
+2022-0029,Hang Yuan,Shunya Ando,5,,normal,transfermarkt
+2022-0029,Hang Yuan,Ik-seong Joo,19,,normal,transfermarkt
+2022-0029,Hang Yuan,Chia-Pao Yang,39,,normal,transfermarkt
+2022-0029,AC Taipei,Sheng-Chieh Huang,88,,normal,transfermarkt
+2022-0030,Taichung Futuro,Jhon Benchy,82,,penalti,transfermarkt
+2022-0031,Hang Yuan,Jhih-Wen Liu,28,,normal,transfermarkt
+2022-0031,Hang Yuan,You-Wei Huang,40,,normal,transfermarkt
+2022-0032,Taichung Futuro,Onur Dogan,7,,normal,transfermarkt
+2022-0032,Taichung Futuro,Takeo Miyazaki,21,,normal,transfermarkt
+2022-0032,Taichung Futuro,Jhon Benchy,32,,normal,transfermarkt
+2022-0033,Tatung,Naoyuki Yamazaki,11,,normal,transfermarkt
+2022-0033,AC Taipei,Sheng-Chieh Huang,26,,normal,transfermarkt
+2022-0033,AC Taipei,Tsuyoshi Kusuyama,41,,normal,transfermarkt
+2022-0033,Tatung,Elias Argueta,90,,normal,transfermarkt
+2022-0034,Taipower,Hsiang-Wei Lee,14,,normal,transfermarkt
+2022-0034,Taipower,Hsiang-Wei Lee,35,,normal,transfermarkt
+2022-0034,Taipower,Chien-Hsun Lin,51,,penalti,transfermarkt
+2022-0034,Taipower,Hsiang-Wei Lee,57,,normal,transfermarkt
+2022-0034,Tatung,Gerardo Rabre,61,,normal,transfermarkt
+2022-0034,Taipower,Wei-Jie Gao,73,,normal,transfermarkt
+2022-0034,Tatung,Shih-Cheng Hung,88,,normal,transfermarkt
+2022-0034,Tatung,Pei-Lun Wei,90,3,normal,transfermarkt
+2022-0035,Taichung Futuro,Onur Dogan,19,,normal,transfermarkt
+2022-0035,Hang Yuan,Yen-Shu Wu,68,,normal,transfermarkt
+2022-0035,Taichung Futuro,Jhon Benchy,71,,normal,transfermarkt
+2022-0035,Hang Yuan,Ik-seong Joo,86,,penalti,transfermarkt
+2022-0035,Taichung Futuro,Koki Narita,88,,penalti,transfermarkt
+2022-0035,Taichung Futuro,Hao-Wei Chen,90,6,normal,transfermarkt
+2022-0036,AC Taipei,Yih-Yan Chen,8,,normal,transfermarkt
+2022-0036,Tainan City,Marc Fenelus,10,,normal,transfermarkt
+2022-0036,Tainan City,Ange Kouamé,47,,normal,transfermarkt
+2022-0036,AC Taipei,Sheng-Chieh Huang,75,,normal,transfermarkt
+2022-0039,Hang Yuan,Ik-seong Joo,28,,normal,transfermarkt
+2022-0039,Hang Yuan,Yen-Shu Wu,32,,normal,transfermarkt
+2022-0039,Hang Yuan,Cheng-En Lu,62,,normal,transfermarkt
+2022-0039,Tatung,Ben Amed Ouédraogo,74,,normal,transfermarkt
+2022-0040,Ming Chuan University,Chun-Hsien Cheng,45,,normal,transfermarkt
+2022-0040,AC Taipei,Yong-myung Oh,68,,normal,transfermarkt
+2022-0041,Tainan City,Jui-Chieh Chen,7,,normal,transfermarkt
+2022-0041,Taipower,Yi-Xuan Chen,47,,contra,transfermarkt
+2022-0041,Tainan City,Ange Kouamé,62,,normal,transfermarkt
+2022-0041,Taipower,Chih-Wei Tseng,77,,normal,transfermarkt
+2022-0042,Tainan City,Woon-sub Sim,45,,normal,transfermarkt
+2022-0042,Tainan City,Wei-Chieh Lin,62,,normal,transfermarkt
+2022-0042,Ming Chuan University,Yamato Kumagai,65,,normal,transfermarkt
+2022-0042,Tainan City,Marc Fenelus,90,,normal,transfermarkt
+2022-0042,Tainan City,Jui-Chieh Chen,90,2,normal,transfermarkt
+2022-0043,Taipower,Tzu-Kuei Hung,13,,normal,transfermarkt
+2022-0043,AC Taipei,Vladislav Nuriev,61,,normal,transfermarkt
+2022-0043,Taipower,Yu-Ting Ko,90,1,normal,transfermarkt
+2022-0044,Hang Yuan,Ik-seong Joo,10,,penalti,transfermarkt
+2022-0044,Hang Yuan,Ik-seong Joo,25,,normal,transfermarkt
+2022-0044,Hang Yuan,Ik-seong Joo,90,,penalti,transfermarkt
+2022-0044,Hang Yuan,Li-Peng Fang,90,4,normal,transfermarkt
+2022-0045,Taichung Futuro,Jhon Benchy,13,,penalti,transfermarkt
+2022-0045,Taichung Futuro,Hao-Wei Chen,40,,normal,transfermarkt
+2022-0045,Tatung,Pei-Lun Wei,56,,normal,transfermarkt
+2022-0046,Tainan City,Ange Kouamé,19,,normal,transfermarkt
+2022-0046,Tainan City,Marc Fenelus,26,,normal,transfermarkt
+2022-0046,Tainan City,Ange Kouamé,37,,normal,transfermarkt
+2022-0046,Tainan City,Marc Fenelus,77,,normal,transfermarkt
+2022-0046,Tainan City,Marc Fenelus,81,,normal,transfermarkt
+2022-0046,Tainan City,Hao-Wei Chang,85,,normal,transfermarkt
+2022-0046,Tainan City,Ange Kouamé,90,,normal,transfermarkt
+2022-0048,Ming Chuan University,Yueh-Hui Hsiao,21,,normal,transfermarkt
+2022-0048,Tatung,Po-Hao Chen,37,,normal,transfermarkt
+2022-0048,Tatung,Pei-Lun Wei,83,,normal,transfermarkt
+2022-0049,AC Taipei,Wei-Chieh Huang,8,,normal,transfermarkt
+2022-0049,Taichung Futuro,Jhon Benchy,14,,normal,transfermarkt
+2022-0049,Taichung Futuro,Jhon Benchy,51,,normal,transfermarkt
+2022-0050,Tainan City,Marc Fenelus,16,,normal,transfermarkt
+2022-0050,Hang Yuan,Ik-seong Joo,48,,normal,transfermarkt
+2022-0050,Hang Yuan,Rong-Chueh Wu,62,,normal,transfermarkt
+2022-0050,Tainan City,Jui-Chieh Chen,72,,normal,transfermarkt
+2022-0050,Tainan City,Jui-Chieh Chen,81,,normal,transfermarkt
+2022-0051,Taipower,Wei-Jie Gao,20,,normal,transfermarkt
+2022-0051,Taipower,Ho-Shen Yen,89,,normal,transfermarkt
+2022-0052,AC Taipei,You-Lin Chen,6,,normal,transfermarkt
+2022-0052,Hang Yuan,Shunya Ando,17,,normal,transfermarkt
+2022-0052,Hang Yuan,Rong-Chueh Wu,45,,normal,transfermarkt
+2022-0052,Hang Yuan,Chia-Pao Yang,47,,normal,transfermarkt
+2022-0052,AC Taipei,Tsung-Yang Lee,54,,normal,transfermarkt
+2022-0052,Hang Yuan,Ik-seong Joo,59,,normal,transfermarkt
+2022-0053,Tainan City,Wei-Chieh Lin,68,,normal,transfermarkt
+2022-0054,Taichung Futuro,Jhon Benchy,14,,normal,transfermarkt
+2022-0054,Taichung Futuro,Koki Narita,31,,normal,transfermarkt
+2022-0054,Taichung Futuro,Jhon Benchy,45,,normal,transfermarkt
+2022-0055,Tatung,Naoyuki Yamazaki,66,,normal,transfermarkt
+2022-0055,Tatung,Naoyuki Yamazaki,72,,normal,transfermarkt
+2022-0056,Tainan City,Marc Fenelus,12,,penalti,transfermarkt
+2022-0056,Tainan City,Ko-Chi Yao,55,,normal,transfermarkt
+2022-0056,Tainan City,Marc Fenelus,81,,normal,transfermarkt
+2022-0057,Ming Chuan University,Yao-Hsing Yu,51,,normal,transfermarkt
+2022-0057,Ming Chuan University,Yamato Kumagai,86,,penalti,transfermarkt
+2022-0058,Taipower,Chih-Hao Wen,58,,normal,transfermarkt
+2022-0058,Hang Yuan,Judelín Aveska,90,4,normal,transfermarkt
+2022-0059,Tainan City,Wen-Chieh Pan,60,,contra,transfermarkt
+2022-0060,Tatung,Yugo Ichiyanagi,8,,contra,transfermarkt
+2022-0060,AC Taipei,Tsung-Yang Lee,13,,normal,transfermarkt
+2022-0060,Tatung,Ben Amed Ouédraogo,89,,normal,transfermarkt
+2022-0061,Taichung Futuro,Mao Li,7,,normal,transfermarkt
+2022-0061,Taichung Futuro,Jhon Benchy,34,,normal,transfermarkt
+2022-0061,Taichung Futuro,Chia-Pao Yang,51,,contra,transfermarkt
+2022-0061,Taichung Futuro,Jhon Benchy,64,,normal,transfermarkt
+2022-0061,Taichung Futuro,Shohei Yokoyama,72,,normal,transfermarkt
+2022-0061,Hang Yuan,Yen-Hung Pan,78,,normal,transfermarkt
+2022-0062,Taipower,Chih-Hao Wen,5,,normal,transfermarkt
+2022-0062,Tatung,Pin-Hsien Lee,35,,normal,transfermarkt
+2022-0063,Tainan City,Ange Kouamé,5,,normal,transfermarkt
+2022-0063,Tainan City,Ange Kouamé,17,,normal,transfermarkt
+2022-0063,Tainan City,Chia-Huang Yu,89,,normal,transfermarkt
+2023-0001,Taichung Futuro,Jhon Benchy,53,,normal,transfermarkt
+2023-0001,Taichung Futuro,Mao Li,81,,normal,transfermarkt
+2023-0001,Taichung Futuro,Jhon Benchy,85,,normal,transfermarkt
+2023-0002,Taipei Elite,Chun-Kai Lin,30,,normal,transfermarkt
+2023-0002,Taipower,Wei-Jie Gao,36,,normal,transfermarkt
+2023-0002,Taipower,Cheng-Yi Lin,61,,normal,transfermarkt
+2023-0003,Tainan City,Marc Fenelus,45,1,normal,transfermarkt
+2023-0003,Tainan City,Marc Fenelus,81,,normal,transfermarkt
+2023-0004,AC Taipei,Sheng-Chieh Huang,45,1,normal,transfermarkt
+2023-0004,AC Taipei,Wei-Chieh Huang,53,,normal,transfermarkt
+2023-0004,AC Taipei,Wei-Chieh Huang,87,,normal,transfermarkt
+2023-0005,Taipower,Wei-Jie Gao,2,,normal,transfermarkt
+2023-0005,Taichung Futuro,Shohei Yokoyama,83,,normal,transfermarkt
+2023-0006,Hang Yuan,Ik-seong Joo,56,,penalti,transfermarkt
+2023-0006,Taipei Elite,Chien-Wei Liu,57,,normal,transfermarkt
+2023-0007,Tainan City,Chia-Huang Yu,9,,normal,transfermarkt
+2023-0008,Tatung,Onur Dogan,32,,penalti,transfermarkt
+2023-0008,Ming Chuan University,Ming-You Hsieh,45,,normal,transfermarkt
+2023-0008,Tatung,Ji-Xian Ro,49,,normal,transfermarkt
+2023-0008,Ming Chuan University,Wen-Hao Liao,50,,normal,transfermarkt
+2023-0008,Ming Chuan University,Shih-Hsun Chen,52,,normal,transfermarkt
+2023-0008,Tatung,Naoyuki Yamazaki,62,,normal,transfermarkt
+2023-0008,Tatung,Chih-Hsuan Lin,84,,normal,transfermarkt
+2023-0009,Tatung,Onur Dogan,62,,normal,transfermarkt
+2023-0010,Taichung Futuro,Jhon Benchy,54,,normal,transfermarkt
+2023-0011,AC Taipei,Yong-myung Oh,25,,normal,transfermarkt
+2023-0011,Hang Yuan,Ik-seong Joo,42,,penalti,transfermarkt
+2023-0011,Hang Yuan,Li-Peng Fang,90,,normal,transfermarkt
+2023-0012,Taipower,Po-Jui Chiu,11,,normal,transfermarkt
+2023-0012,Ming Chuan University,Shih-Hsun Chen,39,,normal,transfermarkt
+2023-0012,Ming Chuan University,Chun-Hsien Cheng,55,,normal,transfermarkt
+2023-0012,Ming Chuan University,Che-Wei Chang,75,,normal,transfermarkt
+2023-0013,Tainan City,Sung-kyum Kim,45,,normal,transfermarkt
+2023-0014,AC Taipei,You-Lin Chen,64,,normal,transfermarkt
+2023-0015,Tainan City,Ko-Chi Yao,2,,normal,transfermarkt
+2023-0015,Tainan City,Marc Fenelus,6,,normal,transfermarkt
+2023-0015,Taipei Elite,Chien-Wei Liu,19,,normal,transfermarkt
+2023-0015,Taipei Elite,Chien-Wei Liu,33,,normal,transfermarkt
+2023-0015,Tainan City,Wei-Chieh Lin,53,,normal,transfermarkt
+2023-0015,Tainan City,Ange Kouamé,89,,normal,transfermarkt
+2023-0015,Tainan City,Ange Kouamé,90,3,normal,transfermarkt
+2023-0016,Tatung,Yung-Chun Huang,53,,contra,transfermarkt
+2023-0016,Tatung,Hao-Yu Lan,74,,normal,transfermarkt
+2023-0017,Ming Chuan University,Sheng-Han Wang,4,,normal,transfermarkt
+2023-0017,Ming Chuan University,Yuan-Kuan Hsiung,45,,normal,transfermarkt
+2023-0018,AC Taipei,Wei-Chieh Huang,47,,normal,transfermarkt
+2023-0020,Ming Chuan University,Ming-You Hsieh,4,,normal,transfermarkt
+2023-0020,Hang Yuan,Atsushi Shimono,25,,normal,transfermarkt
+2023-0020,Hang Yuan,You-Wei Huang,51,,normal,transfermarkt
+2023-0021,Tainan City,Sung-kyum Kim,44,,normal,transfermarkt
+2023-0021,Tainan City,Wei-Chieh Lin,80,,normal,transfermarkt
+2023-0022,Tatung,Ji-Xian Ro,17,,normal,transfermarkt
+2023-0022,Taipei Elite,Cheng-Chun Yang,20,,normal,transfermarkt
+2023-0022,Tatung,Hao-Yu Lan,86,,normal,transfermarkt
+2023-0023,AC Taipei,Wei-Chieh Huang,44,,normal,transfermarkt
+2023-0023,AC Taipei,Sheng-Chieh Huang,86,,normal,transfermarkt
+2023-0024,Hang Yuan,You-Wei Huang,4,,normal,transfermarkt
+2023-0024,Hang Yuan,Cheng-Yi Lin,30,,contra,transfermarkt
+2023-0024,Taipower,Hsiang-Wei Lee,86,,normal,transfermarkt
+2023-0025,Tainan City,Fan-Yu Meng,17,,contra,transfermarkt
+2023-0025,Tainan City,Ko-Chi Yao,42,,normal,transfermarkt
+2023-0025,Tainan City,Po-Wei Kuo,73,,normal,transfermarkt
+2023-0026,Taichung Futuro,Mao Li,45,2,normal,transfermarkt
+2023-0026,Tatung,Po-Hao Chen,59,,normal,transfermarkt
+2023-0026,Tatung,Naoyuki Yamazaki,75,,penalti,transfermarkt
+2023-0026,Taichung Futuro,Takayuki Morimoto,90,2,normal,transfermarkt
+2023-0027,Hang Yuan,Ik-seong Joo,45,,normal,transfermarkt
+2023-0027,Tainan City,Marc Fenelus,57,,normal,transfermarkt
+2023-0027,Tainan City,Marc Fenelus,87,,normal,transfermarkt
+2023-0028,Ming Chuan University,Yuan-Kuan Hsiung,52,,normal,transfermarkt
+2023-0029,Taipei Elite,Chien-Wei Liu,36,,normal,transfermarkt
+2023-0029,Taipower,Po-Yu Chen,50,,normal,transfermarkt
+2023-0029,Taipower,Wei-Chieh Chao,53,,contra,transfermarkt
+2023-0029,Taipower,Wei-Jie Gao,72,,normal,transfermarkt
+2023-0031,Taipower,Po-Yu Chen,20,,penalti,transfermarkt
+2023-0031,Taipower,Po-Yu Chen,34,,normal,transfermarkt
+2023-0031,Taipower,Chih-Hsuan Lai,44,,normal,transfermarkt
+2023-0031,Taipower,Wei-Jie Gao,90,6,normal,transfermarkt
+2023-0032,Hang Yuan,Yu-Chieh Tsou,14,,normal,transfermarkt
+2023-0032,Hang Yuan,Ik-seong Joo,71,,normal,transfermarkt
+2023-0033,Tatung,Naoyuki Yamazaki,72,,normal,transfermarkt
+2023-0033,Ming Chuan University,Yuan-Kuan Hsiung,75,,penalti,transfermarkt
+2023-0034,Tainan City,Ange Kouamé,31,,normal,transfermarkt
+2023-0034,Tainan City,Jui-Chieh Chen,84,,normal,transfermarkt
+2023-0035,Taipower,Po-Yu Chen,19,,normal,transfermarkt
+2023-0035,Taipower,Po-Yu Chen,42,,normal,transfermarkt
+2023-0035,Taipower,Chien-Hsun Lin,50,,normal,transfermarkt
+2023-0035,Taipower,Chao-An Chen,57,,normal,transfermarkt
+2023-0035,Taipower,Po-Yu Chen,82,,penalti,transfermarkt
+2023-0036,Taichung Futuro,Jhon Benchy,8,,normal,transfermarkt
+2023-0036,Taichung Futuro,Kaoru Takayama,31,,normal,transfermarkt
+2023-0036,Taichung Futuro,Kaoru Takayama,49,,normal,transfermarkt
+2023-0036,Taichung Futuro,Mao Li,53,,normal,transfermarkt
+2023-0036,Taipei Elite,Cheng-Hsi Shih,77,,normal,transfermarkt
+2023-0036,Taichung Futuro,Shohei Yokoyama,80,,normal,transfermarkt
+2023-0036,Taichung Futuro,Jhon Benchy,81,,normal,transfermarkt
+2023-0036,Taipei Elite,Chien-Wei Liu,89,,normal,transfermarkt
+2023-0037,AC Taipei,Meng-Cheng Tsai,53,,normal,transfermarkt
+2023-0038,Tatung,Pei-Lun Wei,90,1,normal,transfermarkt
+2023-0039,Hang Yuan,Ik-seong Joo,82,,normal,transfermarkt
+2023-0040,Ming Chuan University,Yuan-Kuan Hsiung,7,,normal,transfermarkt
+2023-0040,Ming Chuan University,Yuan-Kuan Hsiung,53,,normal,transfermarkt
+2023-0040,Taipei Elite,Chun-Kai Lin,63,,normal,transfermarkt
+2023-0041,Tainan City,Marc Fenelus,21,,normal,transfermarkt
+2023-0041,Tainan City,Shao-Yu Pai,45,,normal,transfermarkt
+2023-0041,Taipower,Ho-Shen Yen,90,2,normal,transfermarkt
+2023-0042,Taipei Elite,Chun-Kai Lin,13,,normal,transfermarkt
+2023-0042,Tainan City,Marc Fenelus,21,,normal,transfermarkt
+2023-0042,Tainan City,Marc Fenelus,45,2,normal,transfermarkt
+2023-0042,Tainan City,Sung-kyum Kim,55,,normal,transfermarkt
+2023-0043,Taipower,Chih-Wei Tseng,9,,normal,transfermarkt
+2023-0043,Taipower,Chao-An Chen,45,,normal,transfermarkt
+2023-0043,Taipower,Yu-Ting Ko,55,,normal,transfermarkt
+2023-0043,Taipower,Chien-Hsun Lin,63,,normal,transfermarkt
+2023-0044,Tatung,Naoyuki Yamazaki,58,,normal,transfermarkt
+2023-0044,Tatung,Onur Dogan,64,,normal,transfermarkt
+2023-0044,Hang Yuan,Ik-seong Joo,66,,normal,transfermarkt
+2023-0044,Hang Yuan,You-Wei Huang,77,,normal,transfermarkt
+2023-0044,Tatung,Shih-Cheng Hung,90,4,normal,transfermarkt
+2023-0045,Taichung Futuro,Jhon Benchy,45,2,normal,transfermarkt
+2023-0045,Taichung Futuro,Kaoru Takayama,69,,normal,transfermarkt
+2023-0045,Taichung Futuro,Mao Li,75,,normal,transfermarkt
+2023-0045,Taichung Futuro,Mao Li,83,,normal,transfermarkt
+2023-0045,Taichung Futuro,Matías Godoy,90,3,normal,transfermarkt
+2023-0045,Taichung Futuro,Mao Li,90,4,normal,transfermarkt
+2023-0046,Taipei Elite,Chia-En Peng,28,,normal,transfermarkt
+2023-0046,AC Taipei,Wei-Chieh Huang,64,,normal,transfermarkt
+2023-0048,Ming Chuan University,Chun-Hsien Cheng,60,,normal,transfermarkt
+2023-0048,Hang Yuan,Chen Lin,90,,normal,transfermarkt
+2023-0049,Taichung Futuro,Kaoru Takayama,40,,normal,transfermarkt
+2023-0049,Taichung Futuro,Shohei Yokoyama,63,,normal,transfermarkt
+2023-0050,Hang Yuan,Ik-seong Joo,35,,normal,transfermarkt
+2023-0050,Hang Yuan,Gerardo Rabre,52,,normal,transfermarkt
+2023-0050,Taipower,Hsiang-Wei Lee,90,4,normal,transfermarkt
+2023-0051,Taichung Futuro,Jhon Benchy,18,,normal,transfermarkt
+2023-0051,AC Taipei,Tsung-Yang Lee,58,,normal,transfermarkt
+2023-0052,Tatung,Hirokimi Harada,1,,normal,transfermarkt
+2023-0052,Tatung,Hirokimi Harada,53,,normal,transfermarkt
+2023-0052,Tatung,Hirokimi Harada,54,,normal,transfermarkt
+2023-0052,Tatung,Po-Hao Chen,63,,normal,transfermarkt
+2023-0052,Tatung,Naoyuki Yamazaki,69,,normal,transfermarkt
+2023-0053,Tainan City,Ange Kouamé,75,,normal,transfermarkt
+2023-0054,Tatung,Onur Dogan,16,,normal,transfermarkt
+2023-0054,AC Taipei,Chih-Hao Wen,47,,normal,transfermarkt
+2023-0054,Tatung,Hirokimi Harada,55,,normal,transfermarkt
+2023-0054,Tatung,Ji-Xian Ro,78,,normal,transfermarkt
+2023-0054,Tatung,Ji-Xian Ro,87,,normal,transfermarkt
+2023-0055,Ming Chuan University,Chun-Hsien Cheng,54,,normal,transfermarkt
+2023-0055,Ming Chuan University,Tsu-Le Tseng,88,,normal,transfermarkt
+2023-0055,Ming Chuan University,Yao-Hsing Yu,90,2,normal,transfermarkt
+2023-0056,Taichung Futuro,Jhon Benchy,22,,normal,transfermarkt
+2023-0056,Taichung Futuro,Che-Yu Lin,79,,normal,transfermarkt
+2023-0056,Hang Yuan,Judelín Aveska,85,,normal,transfermarkt
+2023-0056,Taichung Futuro,Amari Oki,90,1,normal,transfermarkt
+2023-0057,Taipower,Chao-An Chen,28,,normal,transfermarkt
+2023-0057,Taipei Elite,Chien-Wei Liu,35,,normal,transfermarkt
+2023-0057,Taipower,Chao-An Chen,45,2,normal,transfermarkt
+2023-0057,Taipower,Yu-Ting Ko,80,,normal,transfermarkt
+2023-0058,AC Taipei,Wei-Chieh Huang,4,,normal,transfermarkt
+2023-0058,AC Taipei,Yugo Ichiyanagi,11,,penalti,transfermarkt
+2023-0058,AC Taipei,Wei-Chieh Huang,51,,normal,transfermarkt
+2023-0058,AC Taipei,Wei-Chieh Huang,90,4,normal,transfermarkt
+2023-0059,Tatung,Hirokimi Harada,15,,normal,transfermarkt
+2023-0059,Tatung,Hirokimi Harada,77,,normal,transfermarkt
+2023-0059,Tatung,Taiyo Izumi,80,,normal,transfermarkt
+2023-0060,Tainan City,Jui-Chieh Chen,2,,normal,transfermarkt
+2023-0060,Tainan City,Jui-Chieh Chen,11,,normal,transfermarkt
+2023-0060,Tainan City,Ange Kouamé,31,,normal,transfermarkt
+2023-0060,Tainan City,Jean Moser,42,,normal,transfermarkt
+2023-0060,Tainan City,Alim Zumakulov,56,,normal,transfermarkt
+2023-0061,Taipower,Po-Jui Chiu,2,,normal,transfermarkt
+2023-0061,Taipower,Hsiang-Wei Lee,41,,normal,transfermarkt
+2023-0061,Taichung Futuro,Jhon Benchy,43,,penalti,transfermarkt
+2023-0061,Taipower,Yu-Ting Ko,54,,normal,transfermarkt
+2023-0061,Taipower,Yu-Ting Ko,66,,normal,transfermarkt
+2023-0061,Taipower,Yu-Ting Ko,76,,normal,transfermarkt
+2023-0061,Taichung Futuro,Chieh-Hsun Tsai,84,,normal,transfermarkt
+2023-0062,Hang Yuan,Yen-Hung Pan,34,,normal,transfermarkt
+2023-0062,Hang Yuan,Ik-seong Joo,84,,normal,transfermarkt
+2023-0062,Hang Yuan,Yung-Chun Huang,87,,normal,transfermarkt
+2023-0063,Tainan City,Ko-Chi Yao,15,,normal,transfermarkt
+2023-0063,AC Taipei,Wei-Chieh Huang,30,,normal,transfermarkt
+2023-0063,AC Taipei,Chia-Pao Yang,90,3,normal,transfermarkt
+2023-0064,Ming Chuan University,Shih-Hsun Chen,45,,normal,transfermarkt
+2023-0064,Tatung,Naoyuki Yamazaki,65,,normal,transfermarkt
+2023-0065,Hang Yuan,Ik-seong Joo,8,,normal,transfermarkt
+2023-0065,Hang Yuan,Yu-Chieh Tsou,33,,normal,transfermarkt
+2023-0066,Taichung Futuro,Meng-Hsin Liang,2,,normal,transfermarkt
+2023-0066,Taipei Elite,Cheng-Ju Tsai,15,,normal,transfermarkt
+2023-0066,Taipei Elite,Cheng-Ju Tsai,82,,normal,transfermarkt
+2023-0067,Tainan City,Ange Kouamé,24,,normal,transfermarkt
+2023-0067,Tatung,Hirokimi Harada,64,,normal,transfermarkt
+2023-0067,Tainan City,Sung-kyum Kim,76,,normal,transfermarkt
+2023-0068,Taipower,Chao-An Chen,3,,normal,transfermarkt
+2023-0068,Taipower,Yu-Hao Liu,23,,contra,transfermarkt
+2023-0068,Taipower,Yu-Ting Ko,35,,normal,transfermarkt
+2023-0069,Tatung,Pin-Hsien Lee,59,,normal,transfermarkt
+2023-0070,Taichung Futuro,Chieh-Hsun Tsai,24,,normal,transfermarkt
+2023-0070,Taichung Futuro,Carlo Finotti,76,,normal,transfermarkt
+2023-0071,Tainan City,Ko-Chi Yao,44,,normal,transfermarkt
+2023-0071,Tainan City,Ange Kouamé,61,,normal,transfermarkt
+2023-0071,Tainan City,Jean Moser,72,,normal,transfermarkt
+2023-0072,Taipei Elite,Chun-Kai Lin,58,,normal,transfermarkt
+2023-0073,Tatung,Naoyuki Yamazaki,71,,normal,transfermarkt
+2023-0073,Tatung,Hirokimi Harada,78,,normal,transfermarkt
+2023-0073,Tatung,Po-Hao Chen,84,,normal,transfermarkt
+2023-0073,Hang Yuan,Ik-seong Joo,90,4,penalti,transfermarkt
+2023-0074,Tainan City,Ange Kouamé,10,,normal,transfermarkt
+2023-0074,Tainan City,Jean Moser,20,,normal,transfermarkt
+2023-0074,Tainan City,Ange Kouamé,65,,normal,transfermarkt
+2023-0074,Taipei Elite,Cheng-Chun Yang,67,,normal,transfermarkt
+2023-0074,Tainan City,Po-Wei Kuo,82,,normal,transfermarkt
+2023-0075,AC Taipei,Chih-Hao Wen,37,,normal,transfermarkt
+2023-0075,AC Taipei,Wei-Chieh Huang,57,,normal,transfermarkt
+2023-0075,AC Taipei,Wei-Chieh Huang,70,,normal,transfermarkt
+2023-0076,Taichung Futuro,Heng-Pin Hsu,54,,normal,transfermarkt
+2023-0077,AC Taipei,Chih-Hao Wen,25,,normal,transfermarkt
+2023-0077,AC Taipei,Chia-Pao Yang,41,,normal,transfermarkt
+2023-0077,AC Taipei,Wei-Chieh Huang,68,,normal,transfermarkt
+2023-0077,AC Taipei,Wei-Chieh Huang,90,2,normal,transfermarkt
+2023-0078,Taipower,Sheng-Han Wang,15,,normal,transfermarkt
+2023-0079,Tainan City,Jean Moser,11,,normal,transfermarkt
+2023-0079,Tainan City,Ange Kouamé,21,,normal,transfermarkt
+2023-0079,Taichung Futuro,Hao Cheng,36,,normal,transfermarkt
+2023-0079,Taichung Futuro,Kakeru Gunji,44,,normal,transfermarkt
+2023-0079,Tainan City,Ange Kouamé,90,4,normal,transfermarkt
+2023-0080,Hang Yuan,Judelín Aveska,68,,normal,transfermarkt
+2023-0080,Ming Chuan University,Chan-Cheng Liu,71,,normal,transfermarkt
+2023-0082,Tatung,Pei-Lun Wei,17,,normal,transfermarkt
+2023-0082,Tatung,Hirokimi Harada,18,,normal,transfermarkt
+2023-0082,Taipei Elite,Chih-Chuan Wei,21,,normal,transfermarkt
+2023-0082,Tatung,Hirokimi Harada,22,,normal,transfermarkt
+2023-0082,Tatung,Wen-Yen Chin,61,,contra,transfermarkt
+2023-0082,Taipei Elite,Chun-Kai Lin,75,,normal,transfermarkt
+2023-0082,Tatung,Naoyuki Yamazaki,81,,normal,transfermarkt
+2023-0082,Tatung,Hirokimi Harada,89,,normal,transfermarkt
+2023-0083,Hang Yuan,Ik-seong Joo,24,,normal,transfermarkt
+2023-0083,Taipower,Cheng-Yi Lin,70,,normal,transfermarkt
+2023-0083,Taipower,Chao-An Chen,73,,normal,transfermarkt
+2023-0083,Taipower,Yu-Fan Wu,80,,normal,transfermarkt
+2023-0084,Tainan City,Wei-Chieh Lin,14,,normal,transfermarkt
+2023-0084,Tainan City,Po-Yu Chen,22,,normal,transfermarkt
+2023-0084,Tainan City,Po-Yu Chen,37,,normal,transfermarkt
+2023-0084,Tainan City,Jean Moser,53,,normal,transfermarkt
+2023-0084,Tainan City,Wei-Chieh Lin,86,,normal,transfermarkt
+2024-0001,Taichung Futuro,Mao Li,45,,normal,transfermarkt
+2024-0001,Tainan City,Jui-Chieh Chen,72,,normal,transfermarkt
+2024-0003,Taipower,Wei-Jie Gao,7,,normal,transfermarkt
+2024-0003,AC Taipei,Sheng-Chieh Huang,15,,normal,transfermarkt
+2024-0004,Tatung,Po-Hao Chen,83,,normal,transfermarkt
+2024-0005,AC Taipei,Wei-Chieh Huang,5,,normal,transfermarkt
+2024-0005,AC Taipei,Meng-Cheng Tsai,15,,normal,transfermarkt
+2024-0005,AC Taipei,Meng-Cheng Tsai,43,,normal,transfermarkt
+2024-0005,Taipei Vikings,Matías Godoy,58,,normal,transfermarkt
+2024-0005,Taipei Vikings,Matías Godoy,65,,normal,transfermarkt
+2024-0005,AC Taipei,Hsuan-Kai Mu,90,1,normal,transfermarkt
+2024-0006,Taichung Futuro,Mao Li,24,,normal,transfermarkt
+2024-0006,Taichung Futuro,Mao Li,37,,normal,transfermarkt
+2024-0006,Taichung Futuro,Shohei Yokoyama,76,,normal,transfermarkt
+2024-0006,Taichung Futuro,Shohei Yokoyama,90,4,normal,transfermarkt
+2024-0007,Tainan City,Wei-Chuan Chen,14,,normal,transfermarkt
+2024-0007,Taipower,Chao-An Chen,15,,normal,transfermarkt
+2024-0008,Hang Yuan,Pao-Chun Chen,12,,normal,transfermarkt
+2024-0008,Hang Yuan,Genki Tateiwa,40,,normal,transfermarkt
+2024-0008,Tatung,Po-Hao Chen,78,,normal,transfermarkt
+2024-0009,Taichung Futuro,Kaoru Takayama,22,,normal,transfermarkt
+2024-0010,Tainan City,Jui-Chieh Chen,7,,normal,transfermarkt
+2024-0010,Tainan City,Soh Narita,19,,normal,transfermarkt
+2024-0010,Tainan City,Mauricio Cortés,29,,normal,transfermarkt
+2024-0011,Taipower,Wei-Jie Gao,19,,normal,transfermarkt
+2024-0011,Taipower,Yen-Shu Wu,59,,penalti,transfermarkt
+2024-0011,Taipower,He-Chiang Yang,64,,penalti,transfermarkt
+2024-0011,Taipei Vikings,Yunosuke Fukasawa,75,,normal,transfermarkt
+2024-0012,Tatung,Pin-Hsien Lee,45,2,normal,transfermarkt
+2024-0012,Tatung,Po-Hao Chen,90,6,normal,transfermarkt
+2024-0013,AC Taipei,Wei-Chieh Huang,17,,normal,transfermarkt
+2024-0013,AC Taipei,Kai-Wen Chen,83,,normal,transfermarkt
+2024-0014,Taipei Vikings,Jhon Benchy,6,,penalti,transfermarkt
+2024-0014,Tainan City,Wei-Chuan Chen,11,,normal,transfermarkt
+2024-0014,Tainan City,Mauricio Cortés,35,,normal,transfermarkt
+2024-0014,Tainan City,Chun-Hsiang Yu,42,,contra,transfermarkt
+2024-0014,Tainan City,Po-Wei Kuo,86,,normal,transfermarkt
+2024-0014,Taipei Vikings,Jhon Benchy,90,3,penalti,transfermarkt
+2024-0015,Hang Yuan,Tsong-Hung Lin,45,,normal,transfermarkt
+2024-0015,Hang Yuan,Tsong-Hung Lin,65,,normal,transfermarkt
+2024-0015,Hang Yuan,Jhih-Wen Liu,90,1,normal,transfermarkt
+2024-0016,Taipower,Yen-Shu Wu,9,,penalti,transfermarkt
+2024-0017,Taipei Vikings,Matías Godoy,66,,normal,transfermarkt
+2024-0017,Tatung,Naoyuki Yamazaki,69,,penalti,transfermarkt
+2024-0017,Tatung,Guo-Fu Huang,71,,normal,transfermarkt
+2024-0017,Taipei Vikings,Jhon Benchy,78,,normal,transfermarkt
+2024-0017,Tatung,Hao-Wei Chang,82,,normal,transfermarkt
+2024-0018,Taichung Futuro,Nagisa Sakurauchi,45,2,normal,transfermarkt
+2024-0018,Taichung Futuro,Hao Cheng,66,,normal,transfermarkt
+2024-0019,AC Taipei,Jun Uchida,4,,normal,transfermarkt
+2024-0019,AC Taipei,Sheng-Chieh Huang,33,,normal,transfermarkt
+2024-0019,Ming Chuan University,Yamato Kumagai,38,,penalti,transfermarkt
+2024-0020,Hang Yuan,Chun-Lin Huang,11,,normal,transfermarkt
+2024-0020,Tainan City,Mauricio Cortés,18,,normal,transfermarkt
+2024-0020,Tainan City,Ko-Chi Yao,44,,normal,transfermarkt
+2024-0020,Tainan City,Wei-Chuan Chen,51,,normal,transfermarkt
+2024-0020,Tainan City,Po-Wei Kuo,88,,normal,transfermarkt
+2024-0020,Hang Yuan,Genki Tateiwa,90,1,penalti,transfermarkt
+2024-0021,Taichung Futuro,Kaoru Takayama,8,,normal,transfermarkt
+2024-0021,Taichung Futuro,Mao Li,30,,normal,transfermarkt
+2024-0021,Taichung Futuro,Mao Li,32,,normal,transfermarkt
+2024-0021,Taichung Futuro,Hao Cheng,68,,normal,transfermarkt
+2024-0021,Taipei Vikings,Chia-En Nien,77,,normal,transfermarkt
+2024-0021,Taichung Futuro,Hao Cheng,80,,normal,transfermarkt
+2024-0022,Tainan City,Mauricio Cortés,33,,normal,transfermarkt
+2024-0022,Tainan City,Chun-Ching Wu,57,,normal,transfermarkt
+2024-0022,Tainan City,Chun-Ching Wu,84,,normal,transfermarkt
+2024-0023,Ming Chuan University,Yao-Hsing Yu,28,,normal,transfermarkt
+2024-0023,Taipower,Chao-An Chen,39,,normal,transfermarkt
+2024-0023,Ming Chuan University,Yamato Kumagai,45,,normal,transfermarkt
+2024-0023,Ming Chuan University,Pui-Hei Ng,79,,normal,transfermarkt
+2024-0024,Hang Yuan,Hao-Lin Wang,9,,normal,transfermarkt
+2024-0024,AC Taipei,Yan-Ruei Chen,23,,normal,transfermarkt
+2024-0024,AC Taipei,Meng-Cheng Tsai,43,,normal,transfermarkt
+2024-0025,Tatung,Cheng-Hsi Shih,40,,normal,transfermarkt
+2024-0026,Taichung Futuro,Shohei Yokoyama,76,,normal,transfermarkt
+2024-0027,Taipower,Shao-Chieh Tu,59,,normal,transfermarkt
+2024-0027,Taipower,Yu-Fan Wu,68,,normal,transfermarkt
+2024-0027,Taipower,Po-Chieh Hsu,71,,normal,transfermarkt
+2024-0027,Taipower,Sheng-Han Wang,90,2,normal,transfermarkt
+2024-0028,Tainan City,Jui-Chieh Chen,25,,normal,transfermarkt
+2024-0029,Taipower,Shao-Chieh Tu,45,6,normal,transfermarkt
+2024-0029,Taipower,Chao-An Chen,51,,normal,transfermarkt
+2024-0029,Taipower,Yu-Fan Wu,57,,normal,transfermarkt
+2024-0029,Taipower,Yu-Fan Wu,63,,normal,transfermarkt
+2024-0030,Taichung Futuro,Chieh-Hsun Tsai,48,,normal,transfermarkt
+2024-0031,Taipei Vikings,Yi-An Chen,22,,normal,transfermarkt
+2024-0031,Tainan City,Kai-Rui Liu,26,,contra,transfermarkt
+2024-0031,Tainan City,Mauricio Cortés,67,,normal,transfermarkt
+2024-0031,Tainan City,Ming-Wei Lin,84,,normal,transfermarkt
+2024-0032,Ming Chuan University,Yao-Hsing Yu,59,,normal,transfermarkt
+2024-0032,Hang Yuan,Yao-Hsing Yu,74,,contra,transfermarkt
+2024-0033,AC Taipei,Jun Uchida,2,,normal,transfermarkt
+2024-0033,AC Taipei,Jun Uchida,22,,normal,transfermarkt
+2024-0033,AC Taipei,Tsung-Yang Lee,26,,normal,transfermarkt
+2024-0033,AC Taipei,Jun Uchida,29,,normal,transfermarkt
+2024-0033,AC Taipei,Gustavo Arreaga,49,,normal,transfermarkt
+2024-0034,Taichung Futuro,Shohei Yokoyama,53,,penalti,transfermarkt
+2024-0034,Taipower,Po-Hsun Chen,70,,normal,transfermarkt
+2024-0034,Taichung Futuro,Hao Cheng,85,,normal,transfermarkt
+2024-0035,Tainan City,Sung-kyum Kim,3,,normal,transfermarkt
+2024-0035,Hang Yuan,Naoki Kaneko,38,,normal,transfermarkt
+2024-0036,Tatung,Cheng-Hsi Shih,17,,normal,transfermarkt
+2024-0036,Tatung,Naoyuki Yamazaki,20,,normal,transfermarkt
+2024-0036,Taipei Vikings,Cheng-Chun Yang,59,,normal,transfermarkt
+2024-0036,Taipei Vikings,Yi-An Chen,61,,normal,transfermarkt
+2024-0036,Taipei Vikings,Yao-Ming Chen,88,,normal,transfermarkt
+2024-0036,Tatung,Naoyuki Yamazaki,90,1,normal,transfermarkt
+2024-0037,Taichung Futuro,Kaoru Takayama,9,,normal,transfermarkt
+2024-0037,Taichung Futuro,Chih-Hao Wen,14,,normal,transfermarkt
+2024-0037,Taipei Vikings,Cheng-Chun Yang,16,,normal,transfermarkt
+2024-0037,Taichung Futuro,Mao Li,18,,normal,transfermarkt
+2024-0037,Taichung Futuro,Mao Li,46,,normal,transfermarkt
+2024-0037,Taichung Futuro,Meng-Hsin Liang,61,,normal,transfermarkt
+2024-0037,Taichung Futuro,Ya-She Li,80,,normal,transfermarkt
+2024-0038,Hang Yuan,Jhon Benchy,32,,normal,transfermarkt
+2024-0038,Hang Yuan,Cheng-En Lu,90,2,normal,transfermarkt
+2024-0039,Tainan City,Jui-Chieh Chen,33,,normal,transfermarkt
+2024-0039,Tainan City,Ko-Chi Yao,44,,normal,transfermarkt
+2024-0039,Tainan City,Mohamed Sakkouh,59,,penalti,transfermarkt
+2024-0040,Taipower,Po-Jui Chiu,38,,normal,transfermarkt
+2024-0040,Taipower,Po-Hsun Chen,45,3,normal,transfermarkt
+2024-0040,Taipower,Ho-Shen Yen,56,,normal,transfermarkt
+2024-0040,Ming Chuan University,Yi-Jui Tsai,73,,normal,transfermarkt
+2024-0040,Taipower,Wei-Jie Gao,84,,normal,transfermarkt
+2024-0040,Taipower,Wei-Jie Gao,90,5,normal,transfermarkt
+2024-0041,Tainan City,Shao-Chi Fong,67,,normal,transfermarkt
+2024-0041,AC Taipei,Chia-Pao Yang,75,,normal,transfermarkt
+2024-0042,Taichung Futuro,Heng-Pin Hsu,30,,normal,transfermarkt
+2024-0042,Tatung,Elias Argueta,36,,normal,transfermarkt
+2024-0043,Taipower,Wei-Jie Gao,30,,normal,transfermarkt
+2024-0043,Taipower,Po-Jui Chiu,41,,penalti,transfermarkt
+2024-0044,Taipei Vikings,Yi-An Chen,43,,normal,transfermarkt
+2024-0044,Ming Chuan University,Pui-Hei Ng,45,2,normal,transfermarkt
+2024-0044,Ming Chuan University,Yamato Kumagai,57,,penalti,transfermarkt
+2024-0045,Hang Yuan,Yung-Chun Huang,23,,normal,transfermarkt
+2024-0045,Hang Yuan,Shingo Koreeda,35,,normal,transfermarkt
+2024-0045,Hang Yuan,Jhon Benchy,40,,normal,transfermarkt
+2024-0045,Hang Yuan,Shingo Koreeda,81,,normal,transfermarkt
+2024-0046,Taipower,Wei-Jie Gao,12,,normal,transfermarkt
+2024-0046,Taipower,Wei Lai,84,,normal,transfermarkt
+2024-0046,AC Taipei,Yugo Ichiyanagi,88,,penalti,transfermarkt
+2024-0047,Taichung Futuro,Mao Li,18,,normal,transfermarkt
+2024-0048,Ming Chuan University,Matías Godoy,43,,penalti,transfermarkt
+2024-0048,Ming Chuan University,Yamato Kumagai,51,,normal,transfermarkt
+2024-0048,Tatung,Naoyuki Yamazaki,58,,normal,transfermarkt
+2024-0048,Tatung,Po-Hao Chen,68,,normal,transfermarkt
+2024-0048,Ming Chuan University,Matías Godoy,82,,normal,transfermarkt
+2024-0049,AC Taipei,Yugo Ichiyanagi,6,,penalti,transfermarkt
+2024-0049,AC Taipei,Ryosei Kamata,10,,normal,transfermarkt
+2024-0049,AC Taipei,Wei-Chieh Huang,46,,normal,transfermarkt
+2024-0049,AC Taipei,Hsuan-Kai Mu,90,1,normal,transfermarkt
+2024-0050,Hang Yuan,Yu-Chieh Tsou,24,,normal,transfermarkt
+2024-0050,Hang Yuan,Genki Tateiwa,61,,normal,transfermarkt
+2024-0051,Tainan City,Matheus Porto,42,,normal,transfermarkt
+2024-0052,Taichung Futuro,Takuro Uehara,1,,normal,transfermarkt
+2024-0052,Taichung Futuro,Kaoru Takayama,4,,normal,transfermarkt
+2024-0052,Taichung Futuro,Heng-Pin Hsu,8,,normal,transfermarkt
+2024-0052,Taichung Futuro,Mao Li,49,,normal,transfermarkt
+2024-0053,Ming Chuan University,Matías Godoy,3,,normal,transfermarkt
+2024-0053,Ming Chuan University,Matías Godoy,90,6,penalti,transfermarkt
+2024-0054,Taichung Futuro,Nagisa Sakurauchi,23,,normal,transfermarkt
+2024-0054,Taichung Futuro,Kaoru Takayama,28,,normal,transfermarkt
+2024-0054,Tatung,Naoyuki Yamazaki,50,,normal,transfermarkt
+2024-0055,Hang Yuan,Shingo Koreeda,13,,normal,transfermarkt
+2024-0055,Taipower,Yu-Fan Wu,34,,normal,transfermarkt
+2024-0055,Hang Yuan,Jhon Benchy,39,,normal,transfermarkt
+2024-0056,Tainan City,Yi-Xuan Chen,67,,normal,transfermarkt
+2024-0057,Taichung Futuro,Ting-Yang Chen,8,,normal,transfermarkt
+2024-0057,Taichung Futuro,Takuro Uehara,41,,normal,transfermarkt
+2024-0057,Taichung Futuro,Chih-Hao Wen,55,,normal,transfermarkt
+2024-0057,Taichung Futuro,Toshio Shimakawa,82,,normal,transfermarkt
+2024-0058,Tainan City,Antônio Gamaroni,64,,normal,transfermarkt
+2024-0058,Tainan City,Jui-Chieh Chen,74,,normal,transfermarkt
+2024-0058,Tainan City,Antônio Gamaroni,79,,normal,transfermarkt
+2024-0058,Tainan City,Antônio Gamaroni,84,,normal,transfermarkt
+2024-0058,Tainan City,Mauricio Cortés,86,,normal,transfermarkt
+2024-0059,Taipower,Wei-Jie Gao,47,,normal,transfermarkt
+2024-0059,Ming Chuan University,Pui-Hei Ng,71,,normal,transfermarkt
+2024-0059,Taipower,Wei-Jie Gao,82,,penalti,transfermarkt
+2024-0060,Hang Yuan,Jhon Benchy,23,,normal,transfermarkt
+2024-0060,AC Taipei,Yugo Ichiyanagi,79,,normal,transfermarkt
+2024-0060,AC Taipei,Jun Uchida,90,4,normal,transfermarkt
+2024-0061,Hang Yuan,Jhon Benchy,21,,normal,transfermarkt
+2024-0061,Hang Yuan,Genki Tateiwa,36,,normal,transfermarkt
+2024-0061,Hang Yuan,Jhon Benchy,43,,normal,transfermarkt
+2024-0061,Hang Yuan,Emilio Estevez,52,,normal,transfermarkt
+2024-0062,AC Taipei,Kai-Wen Chen,9,,normal,transfermarkt
+2024-0062,Taipower,Chao-An Chen,39,,normal,transfermarkt
+2024-0062,AC Taipei,Yugo Ichiyanagi,67,,normal,transfermarkt
+2024-0063,Tainan City,Antônio Gamaroni,10,,normal,transfermarkt
+2024-0063,Tainan City,Matheus Porto,18,,normal,transfermarkt
+2024-0063,Taichung Futuro,Wei-Chuan Chen,22,,contra,transfermarkt
+2024-0063,Tainan City,Mauricio Cortés,45,4,normal,transfermarkt
+2024-0063,Tainan City,Antônio Gamaroni,63,,normal,transfermarkt
+2024-0063,Taichung Futuro,Kaoru Takayama,67,,penalti,transfermarkt
+2024-0063,Taichung Futuro,Kaoru Takayama,78,,normal,transfermarkt
+2024-0063,Tainan City,Mauricio Cortés,80,,normal,transfermarkt
+2024-0063,Tainan City,Chun-Ching Wu,88,,normal,transfermarkt
+2024-0063,Tainan City,Po-Wei Kuo,90,,normal,transfermarkt
+2024-0064,Ming Chuan University,Matías Godoy,11,,normal,transfermarkt
+2024-0064,Tatung,Po-Hao Chen,26,,normal,transfermarkt
+2024-0064,Tatung,Taiyo Izumi,74,,penalti,transfermarkt
+2024-0065,Tainan City,Antônio Gamaroni,18,,normal,transfermarkt
+2024-0065,Tainan City,Matheus Porto,36,,normal,transfermarkt
+2024-0065,Tainan City,Mauricio Cortés,50,,normal,transfermarkt
+2024-0065,Tainan City,Mauricio Cortés,63,,normal,transfermarkt
+2024-0066,Ming Chuan University,Matías Godoy,6,,normal,transfermarkt
+2024-0066,Ming Chuan University,Yamato Kumagai,25,,normal,transfermarkt
+2024-0066,Taipei Vikings,Chia-En Nien,35,,normal,transfermarkt
+2024-0066,Ming Chuan University,Matías Godoy,45,1,normal,transfermarkt
+2024-0066,Taipei Vikings,Chia-En Nien,65,,normal,transfermarkt
+2024-0067,AC Taipei,Meng-Cheng Tsai,39,,normal,transfermarkt
+2024-0067,AC Taipei,Jun Uchida,49,,normal,transfermarkt
+2024-0067,AC Taipei,Yugo Ichiyanagi,75,,penalti,transfermarkt
+2024-0067,AC Taipei,Yugo Ichiyanagi,90,4,normal,transfermarkt
+2024-0068,Taichung Futuro,Te-Lung Tseng,58,,normal,transfermarkt
+2024-0068,Ming Chuan University,Pui-Hei Ng,90,4,normal,transfermarkt
+2024-0069,Tainan City,Chun-Chia Lee,22,,contra,transfermarkt
+2024-0069,Tainan City,Mauricio Cortés,62,,normal,transfermarkt
+2024-0069,Tainan City,Antônio Gamaroni,90,1,normal,transfermarkt
+2024-0070,Hang Yuan,Yu-Chieh Tsou,44,,normal,transfermarkt
+2024-0071,Taipower,Chao-An Chen,17,,normal,transfermarkt
+2024-0071,Hang Yuan,Genki Tateiwa,57,,normal,transfermarkt
+2024-0071,Hang Yuan,Genki Tateiwa,82,,normal,transfermarkt
+2024-0073,AC Taipei,Gustavo Arreaga,43,,normal,transfermarkt
+2024-0073,AC Taipei,Chia-Pao Yang,65,,normal,transfermarkt
+2024-0074,Taipei Vikings,Chia-En Nien,6,,normal,transfermarkt
+2024-0074,Taipower,Chao-An Chen,12,,normal,transfermarkt
+2024-0074,Taipower,Tzu-Ming Huang,18,,normal,transfermarkt
+2024-0074,Taipower,Shao-Chieh Tu,37,,normal,transfermarkt
+2024-0074,Taipower,He-Chiang Yang,44,,normal,transfermarkt
+2024-0074,Taipower,Wei-Jie Gao,67,,normal,transfermarkt
+2024-0076,AC Taipei,Yugo Ichiyanagi,90,1,penalti,transfermarkt
+2024-0078,Hang Yuan,Jhon Benchy,16,,penalti,transfermarkt
+2024-0079,Tainan City,Chia-Cheng Kuo,10,,contra,transfermarkt
+2024-0079,Tainan City,Chun-Kai Lin,30,,normal,transfermarkt
+2024-0079,Tainan City,Po-Yu Chen,43,,normal,transfermarkt
+2024-0079,Ming Chuan University,Matías Godoy,80,,penalti,transfermarkt
+2024-0080,Tatung,Naoyuki Yamazaki,6,,normal,transfermarkt
+2024-0080,Tatung,Nichodemus Malika,22,,normal,transfermarkt
+2024-0080,Tatung,Shao-Yu Pai,33,,normal,transfermarkt
+2024-0080,Tatung,Shao-Yu Pai,65,,normal,transfermarkt
+2024-0080,Tatung,Guo-Fu Huang,68,,normal,transfermarkt
+2024-0080,Tatung,Shao-Yu Pai,79,,normal,transfermarkt
+2024-0080,Tatung,Elias Argueta,82,,normal,transfermarkt
+2024-0081,Taipower,Po-Chieh Hsu,47,,normal,transfermarkt
+2024-0081,Taichung Futuro,Mao Li,65,,penalti,transfermarkt
+2024-0081,Taichung Futuro,Hao Cheng,86,,normal,transfermarkt
+2024-0082,Hang Yuan,Po-Ying Wang,32,,normal,transfermarkt
+2024-0082,Hang Yuan,Po-Ying Wang,48,,normal,transfermarkt
+2024-0082,Tainan City,Antônio Gamaroni,88,,normal,transfermarkt
+2024-0083,AC Taipei,Jun Uchida,13,,normal,transfermarkt
+2024-0083,AC Taipei,Meng-Cheng Tsai,17,,normal,transfermarkt
+2024-0083,Ming Chuan University,Chi-Lung Chu,45,1,normal,transfermarkt
+2024-0083,Ming Chuan University,Matías Godoy,90,1,normal,transfermarkt
+2024-0084,Tainan City,Soh Narita,10,,normal,transfermarkt
+2024-0084,Tainan City,Ko-Chi Yao,14,,normal,transfermarkt
+2024-0084,Tainan City,Antônio Gamaroni,25,,normal,transfermarkt
+2024-0084,Tainan City,Ko-Chi Yao,35,,normal,transfermarkt
+2024-0084,Tainan City,Mauricio Cortés,40,,normal,transfermarkt
+2024-0084,Tainan City,Soh Narita,53,,normal,transfermarkt
+2024-0084,Tainan City,Chia-Huang Yu,58,,normal,transfermarkt
+2024-0084,Tainan City,Mauricio Cortés,77,,normal,transfermarkt
+2024-0084,Tainan City,Po-Yu Chen,87,,normal,transfermarkt
+2024-0084,Tainan City,Po-Yu Chen,90,,normal,transfermarkt
+202526-0001,Taichung Rock,Chih-Yu Kung,8,,normal,transfermarkt
+202526-0001,Taichung Rock,Sora Yamauchi,17,,normal,transfermarkt
+202526-0001,Hang Yuan,Tae-won Kang,90,8,normal,transfermarkt
+202526-0002,AC Taipei,Naoyuki Yamazaki,28,,normal,transfermarkt
+202526-0002,AC Taipei,Hayato Takayama,87,,normal,transfermarkt
+202526-0002,Taichung Futuro,Nagisa Sakurauchi,90,8,normal,transfermarkt
+202526-0003,Tatung,Chia-Huang Yu,30,,normal,transfermarkt
+202526-0003,Tatung,Pei-Lun Wei,37,,normal,transfermarkt
+202526-0003,Ming Chuan University,Pui-Hei Ng,45,5,normal,transfermarkt
+202526-0003,Tatung,Ertuğrul Baştuğ,73,,normal,transfermarkt
+202526-0003,Tatung,Jui-Chieh Chen,82,,normal,transfermarkt
+202526-0003,Tatung,Taiyo Izumi,90,2,normal,transfermarkt
+202526-0004,Tainan City,Sang-jun Kim,45,1,normal,transfermarkt
+202526-0004,Taipower,Chao-An Chen,62,,normal,transfermarkt
+202526-0004,Taipower,Ching-Chun Yeh,85,,normal,transfermarkt
+202526-0005,Hang Yuan,En-Chi Tsai,6,,normal,transfermarkt
+202526-0007,Taichung Futuro,Mao Li,16,,normal,transfermarkt
+202526-0008,AC Taipei,Ryosei Kamata,82,,normal,transfermarkt
+202526-0008,Taipower,Ching-Chun Yeh,90,8,normal,transfermarkt
+202526-0008,AC Taipei,Chia-Hsing Lien,90,9,normal,transfermarkt
+202526-0009,Hang Yuan,Genki Tateiwa,7,,normal,transfermarkt
+202526-0009,Hang Yuan,Chen Lin,58,,normal,transfermarkt
+202526-0010,Taipower,Po-Chieh Hsu,41,,normal,transfermarkt
+202526-0010,Taipower,Chao-An Chen,48,,normal,transfermarkt
+202526-0011,Tainan City,Matheus Porto,5,,normal,transfermarkt
+202526-0011,Tainan City,Ko-Chi Yao,9,,normal,transfermarkt
+202526-0011,Tainan City,Jhon Benchy,23,,normal,transfermarkt
+202526-0011,Tainan City,Mohamed Sakkouh,45,3,normal,transfermarkt
+202526-0011,Tainan City,Ko-Chi Yao,53,,normal,transfermarkt
+202526-0011,Tainan City,Ko-Chi Yao,84,,normal,transfermarkt
+202526-0012,Ming Chuan University,Matías Godoy,43,,normal,transfermarkt
+202526-0012,Taichung Futuro,Ryota Saito,73,,normal,transfermarkt
+202526-0012,Ming Chuan University,Ji-Xian Ro,90,3,normal,transfermarkt
+202526-0013,Tatung,Shi-Sian Chen,5,,normal,transfermarkt
+202526-0013,Taichung Rock,Chih-Yu Kung,45,3,normal,transfermarkt
+202526-0013,Tatung,Jui-Chieh Chen,71,,normal,transfermarkt
+202526-0013,Taichung Rock,Wei-Chieh Chao,90,2,contra,transfermarkt
+202526-0014,Tainan City,Matheus Porto,9,,normal,transfermarkt
+202526-0015,Hang Yuan,Po-Sheng Wu,66,,normal,transfermarkt
+202526-0015,Taipower,Chen-Ying Yang,85,,normal,transfermarkt
+202526-0016,Taichung Futuro,Ryota Saito,51,,normal,transfermarkt
+202526-0016,Taipower,Ching-Chun Yeh,59,,normal,transfermarkt
+202526-0017,Hang Yuan,Chen Lin,69,,penalti,transfermarkt
+202526-0017,Hang Yuan,William López,81,,normal,transfermarkt
+202526-0017,Tatung,Taiyo Izumi,90,5,penalti,transfermarkt
+202526-0018,AC Taipei,Jun Uchida,13,,normal,transfermarkt
+202526-0018,AC Taipei,Jun Uchida,31,,normal,transfermarkt
+202526-0018,Ming Chuan University,Chi-Lung Chu,60,,normal,transfermarkt
+202526-0019,Tainan City,Shao-Chi Fong,21,,normal,transfermarkt
+202526-0019,Tainan City,Matheus Porto,47,,normal,transfermarkt
+202526-0019,Tainan City,Matheus Porto,54,,normal,transfermarkt
+202526-0019,Taichung Rock,Chun-Kai Lin,66,,normal,transfermarkt
+202526-0019,Taichung Rock,Chien-Wei Liu,74,,normal,transfermarkt
+202526-0019,Taichung Rock,Wei-Chieh Lin,83,,normal,transfermarkt
+202526-0020,Taichung Rock,Sora Yamauchi,2,,penalti,transfermarkt
+202526-0020,AC Taipei,Tsuyoshi Kusuyama,18,,normal,transfermarkt
+202526-0020,Taichung Rock,Sora Yamauchi,51,,penalti,transfermarkt
+202526-0020,AC Taipei,Naoyuki Yamazaki,77,,penalti,transfermarkt
+202526-0021,Taichung Futuro,Yi-Chiao Lai,5,,normal,transfermarkt
+202526-0021,Taichung Futuro,Yi-Chiao Lai,23,,normal,transfermarkt
+202526-0021,Taichung Futuro,Yi-Chiao Lai,40,,normal,transfermarkt
+202526-0021,Taichung Futuro,Chih-Hao Wen,45,,normal,transfermarkt
+202526-0021,Taichung Futuro,Mao Li,68,,normal,transfermarkt
+202526-0022,Ming Chuan University,Matías Godoy,8,,normal,transfermarkt
+202526-0022,Ming Chuan University,Matías Godoy,39,,normal,transfermarkt
+202526-0022,Taipower,Ching-Chun Yeh,45,2,normal,transfermarkt
+202526-0022,Taipower,Chao-An Chen,46,,normal,transfermarkt
+202526-0022,Taipower,Ching-Chun Yeh,65,,penalti,transfermarkt
+202526-0022,Ming Chuan University,Pui-Hei Ng,83,,normal,transfermarkt
+202526-0022,Taipower,Po-Jui Chiu,87,,normal,transfermarkt
+202526-0023,AC Taipei,Tsuyoshi Kusuyama,49,,normal,transfermarkt
+202526-0023,AC Taipei,Gustavo Arreaga,65,,normal,transfermarkt
+202526-0023,Hang Yuan,Po-Sheng Wu,90,1,normal,transfermarkt
+202526-0024,Taichung Rock,Yun-Hao Tseng,52,,normal,transfermarkt
+202526-0025,Taipower,Shao-Chieh Tu,54,,normal,transfermarkt
+202526-0025,Tatung,Chia-Huang Yu,68,,normal,transfermarkt
+202526-0025,Tatung,Jui-Chieh Chen,82,,normal,transfermarkt
+202526-0026,Tatung,Benson Lin,32,,normal,transfermarkt
+202526-0026,Tatung,Chia-Huang Yu,55,,normal,transfermarkt
+202526-0026,Tatung,Chia-Huang Yu,57,,normal,transfermarkt
+202526-0026,Tatung,Cheng-Chun Yang,67,,normal,transfermarkt
+202526-0027,AC Taipei,Jun Uchida,29,,normal,transfermarkt
+202526-0028,Hang Yuan,Hung-Chun Li,16,,contra,transfermarkt
+202526-0028,Hang Yuan,Shingo Koreeda,33,,normal,transfermarkt
+202526-0028,Hang Yuan,Po-Ying Wang,56,,normal,transfermarkt
+202526-0029,Tainan City,Diocounda Gory,5,,normal,transfermarkt
+202526-0029,Tainan City,Mohamed Sakkouh,30,,normal,transfermarkt
+202526-0029,Tainan City,Diocounda Gory,45,3,normal,transfermarkt
+202526-0030,Tatung,Chia-Huang Yu,58,,penalti,transfermarkt
+202526-0030,Tainan City,Facundo Aranda,81,,penalti,transfermarkt
+202526-0030,Tainan City,Shao-Chi Fong,87,,normal,transfermarkt
+202526-0032,Hang Yuan,Tae-won Kang,11,,normal,transfermarkt
+202526-0032,Hang Yuan,Shingo Koreeda,15,,normal,transfermarkt
+202526-0032,Hang Yuan,Yung-Chun Huang,37,,normal,transfermarkt
+202526-0032,Hang Yuan,Tae-won Kang,60,,normal,transfermarkt
+202526-0032,Hang Yuan,Chun-Lin Huang,76,,normal,transfermarkt
+202526-0032,Hang Yuan,Tae-won Kang,83,,normal,transfermarkt
+202526-0032,Hang Yuan,Naoki Kaneko,85,,normal,transfermarkt
+202526-0033,Taichung Futuro,Ryota Saito,42,,normal,transfermarkt
+202526-0033,Taichung Futuro,Hung-Wei Chen,63,,normal,transfermarkt
+202526-0033,Taichung Futuro,Ryota Saito,65,,normal,transfermarkt
+202526-0033,Taichung Futuro,Hao Cheng,79,,normal,transfermarkt
+202526-0034,Hang Yuan,Tae-won Kang,42,,normal,transfermarkt
+202526-0034,Hang Yuan,Tae-won Kang,50,,normal,transfermarkt
+202526-0034,Taichung Futuro,Ting-Yang Chen,81,,normal,transfermarkt
+202526-0035,Taipower,Wei-Jie Gao,11,,normal,transfermarkt
+202526-0035,Taichung Rock,Sora Yamauchi,18,,normal,transfermarkt
+202526-0035,Taichung Rock,Yu-Lin Li,27,,normal,transfermarkt
+202526-0036,Tainan City,Matheus Porto,26,,normal,transfermarkt
+202526-0036,Tainan City,Matheus Porto,29,,normal,transfermarkt
+202526-0036,Tainan City,Jhon Benchy,58,,normal,transfermarkt
+202526-0036,Tainan City,Ying-Jun Lin,67,,contra,transfermarkt
+202526-0036,Tainan City,Jhon Benchy,90,1,normal,transfermarkt
+202526-0037,AC Taipei,Naoyuki Yamazaki,6,,normal,transfermarkt
+202526-0037,Tatung,Jui-Chieh Chen,22,,normal,transfermarkt
+202526-0037,AC Taipei,Naoyuki Yamazaki,54,,normal,transfermarkt
+202526-0037,Tatung,Pei-Lun Wei,63,,normal,transfermarkt
+202526-0038,Tatung,Chia-Huang Yu,59,,normal,transfermarkt
+202526-0039,Tainan City,Ruei Wang,37,,normal,transfermarkt
+202526-0039,Tainan City,Diocounda Gory,89,,normal,transfermarkt
+202526-0039,AC Taipei,Sheng-Chieh Huang,90,4,normal,transfermarkt
+202526-0039,AC Taipei,Yugo Ichiyanagi,90,6,normal,transfermarkt
+202526-0040,Taichung Futuro,Hung-Wei Chen,4,,normal,transfermarkt
+202526-0040,Ming Chuan University,Matías Godoy,19,,penalti,transfermarkt
+202526-0040,Taichung Futuro,Yi-Chiao Lai,45,9,normal,transfermarkt
+202526-0040,Taichung Futuro,Heng-Pin Hsu,72,,normal,transfermarkt
+202526-0041,Hang Yuan,Naoki Kaneko,7,,normal,transfermarkt
+202526-0041,Hang Yuan,Tae-won Kang,90,4,normal,transfermarkt
+202526-0042,Hang Yuan,Tae-won Kang,40,,normal,transfermarkt
+202526-0044,AC Taipei,Chia-Pao Yang,11,,normal,transfermarkt
+202526-0044,AC Taipei,Sheng-Chieh Huang,19,,normal,transfermarkt
+202526-0044,AC Taipei,Wei-Chieh Huang,71,,normal,transfermarkt
+202526-0045,Taipower,Po-Jui Chiu,15,,normal,transfermarkt
+202526-0045,Taichung Futuro,Shohei Yokoyama,69,,penalti,transfermarkt
+202526-0045,Taichung Futuro,Yi-Chiao Lai,90,4,normal,transfermarkt
+202526-0046,Taipower,Chao-An Chen,10,,normal,transfermarkt
+202526-0046,Ming Chuan University,Matías Godoy,26,,normal,transfermarkt
+202526-0046,Taipower,Jackson Etheridge,73,,contra,transfermarkt
+202526-0046,Taipower,Ho-Shen Yen,75,,normal,transfermarkt
+202526-0047,Tatung,Shi-Sian Chen,4,,normal,transfermarkt
+202526-0047,Taichung Futuro,Orkhon Munkh-Orgil,73,,normal,transfermarkt
+202526-0047,Taichung Futuro,Yi-Chiao Lai,87,,normal,transfermarkt
+202526-0048,Taichung Rock,Chien-Wei Liu,8,,normal,transfermarkt
+202526-0048,AC Taipei,Wei-Chieh Huang,13,,normal,transfermarkt
+202526-0048,Taichung Rock,Sora Yamauchi,37,,normal,transfermarkt
+202526-0048,Taichung Rock,Kuan-Yu Kao,72,,normal,transfermarkt
+202526-0049,Hang Yuan,Naoki Kaneko,11,,normal,transfermarkt
+202526-0049,Tainan City,Sung-kyum Kim,61,,normal,transfermarkt
+202526-0049,Tainan City,Po-Wei Kuo,90,,normal,transfermarkt
+202526-0050,Tatung,Jie-Yang Liao,15,,contra,transfermarkt
+202526-0051,Taichung Futuro,Ting-Yang Chen,22,,normal,transfermarkt
+202526-0051,Taichung Futuro,Nagisa Sakurauchi,28,,normal,transfermarkt
+202526-0051,Tainan City,Ko-Chi Yao,33,,normal,transfermarkt
+202526-0051,Tainan City,Matheus Porto,45,1,penalti,transfermarkt
+202526-0051,Taichung Futuro,Meng-Hsin Liang,50,,normal,transfermarkt
+202526-0052,Ming Chuan University,Yu-Jen Hsu,17,,normal,transfermarkt
+202526-0052,Taichung Rock,Chien-Wei Liu,52,,normal,transfermarkt
+202526-0053,Hang Yuan,Tae-won Kang,56,,normal,transfermarkt
+202526-0054,AC Taipei,Ming-You Hsieh,10,,normal,transfermarkt
+202526-0054,Tatung,Nichodemus Malika,29,,normal,transfermarkt
+202526-0055,Tainan City,Chun-Ching Wu,75,,normal,transfermarkt
+202526-0056,Taichung Rock,Chun-Lin Huang,6,,contra,transfermarkt
+202526-0056,Taichung Rock,Hung-Chun Li,45,1,normal,transfermarkt
+202526-0057,AC Taipei,Wei-Chieh Huang,31,,normal,transfermarkt
+202526-0057,AC Taipei,Wei-Chieh Huang,63,,normal,transfermarkt
+202526-0057,Taichung Futuro,Mao Li,90,7,normal,transfermarkt
+202526-0058,Tatung,Chia-Huang Yu,20,,normal,transfermarkt
+202526-0058,Ming Chuan University,Matías Godoy,28,,penalti,transfermarkt
+202526-0058,Tatung,Shi-Sian Chen,45,1,normal,transfermarkt
+202526-0058,Tatung,Chia-Huang Yu,45,2,normal,transfermarkt
+202526-0058,Tatung,Po-Hao Chen,90,6,normal,transfermarkt
+202526-0059,Tainan City,Jhon Benchy,6,,normal,transfermarkt
+202526-0059,Taipower,Chen Lin,22,,normal,transfermarkt
+202526-0059,Tainan City,Jhon Benchy,27,,normal,transfermarkt
+202526-0059,Taipower,Chun-Chia Lee,37,,normal,transfermarkt
+202526-0059,Taipower,Chen-Ying Yang,45,,normal,transfermarkt
+202526-0059,Tainan City,Jhon Benchy,45,3,normal,transfermarkt
+202526-0059,Tainan City,Young-geun Kim,77,,normal,transfermarkt
+202526-0060,Tainan City,Ko-Chi Yao,81,,normal,transfermarkt
+202526-0061,AC Taipei,Chia-Pao Yang,90,2,normal,transfermarkt
+202526-0062,Taichung Rock,Yun-Hao Tseng,90,,normal,transfermarkt
+202526-0063,Hang Yuan,Tae-won Kang,21,,normal,transfermarkt
+202526-0063,Hang Yuan,Naoki Kaneko,38,,normal,transfermarkt
+202526-0063,Ming Chuan University,Damien Zabramba Gael,45,1,normal,transfermarkt
+202526-0063,Hang Yuan,Shingo Koreeda,58,,penalti,transfermarkt
+202526-0063,Ming Chuan University,Pui-Hei Ng,69,,penalti,transfermarkt
+202526-0064,Taichung Futuro,Hao Cheng,25,,normal,transfermarkt
+202526-0065,Tainan City,Matheus Porto,5,,normal,transfermarkt
+202526-0065,Tainan City,Jhon Benchy,40,,normal,transfermarkt
+202526-0065,Tainan City,Jhon Benchy,49,,normal,transfermarkt
+202526-0065,Tainan City,Matheus Porto,78,,normal,transfermarkt
+202526-0066,Taipower,Chen Lin,30,,normal,transfermarkt
+202526-0066,Taipower,Wei Lai,58,,normal,transfermarkt
+202526-0066,Taichung Rock,Chien-Wei Liu,72,,normal,transfermarkt
+202526-0066,Taichung Rock,Wei-Chieh Lin,90,7,normal,transfermarkt
+202526-0067,AC Taipei,Wei-Chieh Huang,8,,normal,transfermarkt
+202526-0067,Tatung,Chia-Huang Yu,50,,normal,transfermarkt
+202526-0068,AC Taipei,Wei-Chieh Huang,14,,normal,transfermarkt
+202526-0069,Taichung Rock,Sora Yamauchi,62,,normal,transfermarkt
+202526-0070,Taichung Futuro,Hao Cheng,5,,normal,transfermarkt
+202526-0070,Taichung Futuro,Shohei Yokoyama,50,,normal,transfermarkt
+202526-0070,Taichung Futuro,Yi-Chiao Lai,79,,normal,transfermarkt
+202526-0070,Taichung Futuro,Ryota Saito,80,,normal,transfermarkt
+202526-0071,Hang Yuan,Kuan-Lin Chen,42,,normal,transfermarkt
+202526-0071,Hang Yuan,Tae-won Kang,53,,normal,transfermarkt
+202526-0072,Tainan City,Sang-jun Kim,3,,normal,transfermarkt
+202526-0072,Taichung Rock,Chien-Wei Liu,16,,normal,transfermarkt
+202526-0072,Tainan City,Jhon Benchy,18,,normal,transfermarkt
+202526-0072,Tainan City,Sang-jun Kim,24,,normal,transfermarkt
+202526-0072,Taichung Rock,Sora Yamauchi,49,,penalti,transfermarkt
+202526-0072,Tainan City,Chun-Ching Wu,90,,normal,transfermarkt
+202526-0073,AC Taipei,Ming-You Hsieh,27,,normal,transfermarkt
+202526-0073,Ming Chuan University,Yi-Jui Tsai,47,,normal,transfermarkt
+202526-0073,AC Taipei,Wei-Chieh Huang,58,,normal,transfermarkt
+202526-0074,Hang Yuan,Po-Ying Wang,11,,normal,transfermarkt
+202526-0074,Hang Yuan,Tae-won Kang,20,,normal,transfermarkt
+202526-0074,Hang Yuan,En-Chi Tsai,69,,normal,transfermarkt
+202526-0075,Taichung Futuro,Ryota Saito,26,,normal,transfermarkt
+202526-0075,Taipower,Chao-An Chen,54,,penalti,transfermarkt
+202526-0075,Taichung Futuro,Yi-Chiao Lai,79,,normal,transfermarkt
+202526-0076,Taipower,Shao-Chieh Tu,23,,normal,transfermarkt
+202526-0076,Taipower,Wei Lai,42,,normal,transfermarkt
+202526-0076,Taipower,He-Chiang Yang,44,,normal,transfermarkt
+202526-0077,AC Taipei,Wei-Chieh Huang,53,,penalti,transfermarkt
+202526-0077,AC Taipei,Jun Uchida,68,,normal,transfermarkt
+202526-0077,Taichung Rock,Yu-Chieh Tsou,90,7,normal,transfermarkt
+202526-0078,Taichung Futuro,Shohei Yokoyama,78,,normal,transfermarkt
+202526-0080,Hang Yuan,Kuan-Lin Chen,28,,normal,transfermarkt
+202526-0080,Hang Yuan,En-Chi Tsai,55,,normal,transfermarkt
+202526-0081,Taipower,Cheng-Hsi Shih,11,,contra,transfermarkt
+202526-0081,Tatung,Chia-Huang Yu,42,,penalti,transfermarkt
+202526-0082,Taichung Rock,Heng Zhang,42,,normal,transfermarkt
+202526-0082,Taichung Rock,Ching-Tang Shih,70,,normal,transfermarkt
+202526-0082,Taichung Rock,Ching-Tang Shih,82,,normal,transfermarkt
+202526-0083,Tainan City,Matheus Porto,23,,normal,transfermarkt
+202526-0083,Taichung Futuro,Ryota Saito,58,,normal,transfermarkt
+202526-0083,Tainan City,Chun-Ching Wu,59,,normal,transfermarkt
+202526-0084,Tainan City,Jhon Benchy,24,,normal,transfermarkt

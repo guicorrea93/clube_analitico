@@ -50,9 +50,14 @@ a data e, em 2006 a 2008, o estádio). O mando é a ordem da lista da RSSSF: nas
 fixa por rodada e a lista põe às vezes o mesmo clube na frente nos dois jogos do par (2005: três jogos com o mando da
 caixa da Wikipédia). Correções com prova em `coleta/tpe-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o
 campeão em cima; nas temporadas em fases, a regra de cada uma (`parte2.py`). Pontos por vitória tirados da tabela (2 em
-1985 e 1994, 3 de 1997 em diante). Rebaixado: o marcado na tabela ou na lista de participantes. Autores dos gols: só os
-das caixas de jogo da Wikipédia de 2005 a 2007, nos jogos em que os gols dos dois lados estão todos lá (nomes como o
-artigo os escreve, muitos em caracteres chineses); artilheiro só quando ao menos 95% dos gols têm autor.
+1985 e 1994, 3 de 1997 em diante). Rebaixado: o marcado na tabela ou na lista de participantes, conferido contra a
+temporada seguinte; quem perdeu a repescagem entra por prova (`explicacoes.REBAIXAMENTO`: 2017 Ming Chuan, 2018 Royal
+Blues, 2021 Taipei Elite). Autores dos gols: os das caixas de jogo da Wikipédia de 2005 a 2007, nos jogos em que os
+gols dos dois lados estão todos lá (nomes como o artigo os escreve, muitos em caracteres chineses), e, de 2020 em diante,
+os das súmulas do transfermarkt, com os cartões (`fontes.sumulas_tm`; casadas pelo par e pelo placar; as súmulas de 2017
+a 2019 vêm sem os lances); artilheiro só quando ao menos 95% dos gols têm autor e uma segunda fonte confere (D-75;
+`explicacoes.ARTILHEIRO_CONFERE`). De 2017 em diante, o calendário do transfermarkt confere os placares e o mando
+(`fontes.transfermarkt`).
 
 **Regras comuns da Ásia (recado da revisão de 30/12/2026):** o jogo abandonado e completado depois (2020, Tainan City x
 Ming Chuan University) é um jogo só, com a data do início e "suspenso em 14/06/2020 e completado em 29/07/2020" (D-259).
@@ -66,7 +71,7 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 
 **Edições sem jogos:** 21 (1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000/01, 2001/02, 2002/03, 2004).
 
-**Resumo:** 1229 jogos, 143 gols com autor, 67 cartões.
+**Resumo:** 1229 jogos, 1511 gols com autor, 1344 cartões.
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -105,12 +110,12 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 | 2017 | 8 | 116 | 466 | 0 | RSSSF | Tatung | Taipower |
 | 2018 | 8 | 84 | 341 | 0 | RSSSF | Tatung | Taipower |
 | 2019 | 8 | 84 | 330 | 0 | RSSSF | Tatung | Taipower |
-| 2020 | 8 | 84 | 270 | 0 | RSSSF | Tainan City | Taipower |
-| 2021 | 8 | 56 | 152 | 0 | RSSSF | Tainan City | Taipower |
-| 2022 | 7 | 63 | 200 | 0 | RSSSF | Tainan City | Taichung Futuro |
-| 2023 | 8 | 84 | 245 | 0 | RSSSF | Tainan City | Tatung |
-| 2024 | 8 | 84 | 269 | 0 | RSSSF | Tainan City | Taichung Futuro |
-| 2025/26 | 8 | 84 | 238 | 0 | RSSSF | Tainan City | Hang Yuan |
+| 2020 | 8 | 84 | 270 | 267 | RSSSF | Tainan City | Taipower |
+| 2021 | 8 | 56 | 152 | 152 | RSSSF | Tainan City | Taipower |
+| 2022 | 7 | 63 | 200 | 200 | RSSSF | Tainan City | Taichung Futuro |
+| 2023 | 8 | 84 | 245 | 245 | RSSSF | Tainan City | Tatung |
+| 2024 | 8 | 84 | 269 | 266 | RSSSF | Tainan City | Taichung Futuro |
+| 2025/26 | 8 | 84 | 238 | 238 | RSSSF | Tainan City | Hang Yuan |
 
 ## Conferência e observações, edição a edição
 
@@ -255,13 +260,13 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 - Formato: pontos corridos, 4 clubes.
 - Jogos: RSSSF.
 - 4 clubes em dois turnos (o 1º em Fongshan em janeiro, o 2º em Taipei em abril, com a pausa para a seleção olímpica); o Chateau Kenting era o time do National Sports Training Center e o Fubon Financial, a seleção sub-23 (Wikipédia).
+- sem artilheiro (D-75, duas fontes que se conferem): a soma dos gols com autor (41 de 41, das caixas de jogo da Wikipédia) dá Chiang Shih-lu (Taipower) com 4, como o "top_scorer" do mesmo artigo, mas é uma fonte só (a RSSSF não tem autores, o transfermarkt e o ogol não têm a temporada; procurado em 30/12/2026).
 - 4 jogo(s) com o mando trocado na matriz da Wikipédia (fica o da RSSSF).
 - caixas de jogo da Wikipédia: 12 jogos casados; autores dos gols completos em 12; os nomes dos jogadores como o artigo os escreve (muitos em caracteres chineses).
 - em 2 dos 6 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade).
 - Wikipédia (tabela): 4 iguais, 0 diferentes.
 - Wikipédia (matriz): 12 iguais, 0 diferentes.
 - Wikipédia (caixas): 12 iguais, 0 diferentes.
-- Artilheiro: Chiang Shih-lu (Taipower), 4.
 
 ### 2008
 
@@ -362,10 +367,13 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 - a tabela da fase regular da Wikipédia dá 43 gols pró à Taiwan Sports University (a RSSSF, 46): os jogos da RSSSF somam 46 e os 114 do ogol batem com eles.
 - em 25 dos 28 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade).
 - o ogol não tem 2 dos 116 jogos.
+- o calendário do transfermarkt confere 109 jogo(s) com o mesmo placar, todos com o mesmo mando.
+- 3 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela.
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a fase regular; os números são os da fase regular (sem o mata-mata).
 - Wikipédia (tabelas): 7 iguais, 1 diferentes.
 - ogol: 114 iguais, 0 diferentes.
-- Diferenças: tabela RSSSF x Wikipédia, Fase regular, National Taiwan University of Sport: 13-6-9 46-36 x 13-6-9 43-36.
+- transfermarkt: 109 iguais, 3 diferentes.
+- Diferenças: tabela RSSSF x Wikipédia, Fase regular, National Taiwan University of Sport: 13-6-9 46-36 x 13-6-9 43-36; 2017-09-13 Taipower 3-1 National Taiwan University of Sport (transfermarkt 2-1, 2017-09-13); 2017-07-22 Ming Chuan University 3-2 National Sports Training Center (transfermarkt 4-0, 2017-07-22); 2017-10-18 Hang Yuan 4-0 Tainan City (transfermarkt 0-1, 2017-10-18).
 
 ### 2018
 
@@ -373,22 +381,28 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 - Jogos: RSSSF.
 - o NSTC não se apresentou na 14ª rodada (Royal Blues 5-0, "NSTC dns") e deixou a liga depois da temporada.
 - o ogol não tem 1 dos 83 jogos.
+- o calendário do transfermarkt confere 82 jogo(s) com o mesmo placar, todos com o mesmo mando.
 - em 5 dos 28 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade).
-- 2 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia).
+- 3 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia).
 - correção na página da RSSSF: o colchete da data da 21ª rodada fecha com chave ("[Sep 30}").
 - Wikipédia (tabela): 8 iguais, 0 diferentes.
 - ogol: 80 iguais, 2 diferentes.
-- Diferenças: 2018-09-12 Taipower 3-0 Royal Blues (ogol 2-0, 2018-09-12); 2018-09-30 Tatung 1-1 Taipower (ogol 2-2, 2018-09-30).
+- transfermarkt: 82 iguais, 1 diferentes.
+- Diferenças: 2018-09-12 Taipower 3-0 Royal Blues (ogol 2-0, 2018-09-12); 2018-09-30 Tatung 1-1 Taipower (ogol 2-2, 2018-09-30); 2018-06-17 Tatung 2-0 Hang Yuan (transfermarkt 3-2, 2018-06-17).
 
 ### 2019
 
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
 - 10 data(s) do ogol a mais de um dia da da RSSSF (fica a da RSSSF).
+- o calendário do transfermarkt confere 83 jogo(s) com o mesmo placar, todos com o mesmo mando.
 - em 7 dos 28 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade).
+- 1 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia).
 - ogol: o ogol de 2019 chama de "Taichung City" (o código 92662, o do Taichung City de 2013 e 2014) o 8º clube, que a RSSSF chama de Taipei Red Lion (FC Taicheng renomeado): os 21 jogos casam com os do Taipei Red Lion (1-0 Ming Chuan em 14/04, 1-2 Taipower em 28/04...).
 - Wikipédia (tabela): 8 iguais, 0 diferentes.
 - ogol: 84 iguais, 0 diferentes.
+- transfermarkt: 83 iguais, 1 diferentes.
+- Diferenças: 2019-08-25 Tainan City 4-1 Tatung (transfermarkt 4-0, 2019-08-25).
 
 ### 2020
 
@@ -397,13 +411,16 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 - o Taiwan Steel x Ming Chuan da 8ª rodada foi abandonado com 1-1 no fim do 1º tempo (14/06) e terminou em 29/07 com 3-2 (RSSSF); o ogol dá 4-2; fica a RSSSF, que fecha a tabela.
 - 11 jogo(s) com o mando trocado no ogol (fica o da RSSSF).
 - 6 data(s) do ogol a mais de um dia da da RSSSF (fica a da RSSSF).
+- o calendário do transfermarkt confere 83 jogo(s) com o mesmo placar, 4 com o mando trocado (fica o da RSSSF).
 - 11 jogo(s) com o mando trocado na matriz da Wikipédia (fica o da RSSSF).
 - em 7 dos 28 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade).
 - 3 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia).
 - correção na página da RSSSF: a nota do jogo dado (Tatung 3-0 Hang Yuen, 5ª rodada) continua na coluna da direita das duas linhas de baixo ("2-2; Hang Yuen used too many foreign", "players]"): junta a nota na linha do jogo (o placar de campo, 2-2, fica no jogo).
 - correção na página da RSSSF: a nota do jogo abandonado (Taiwan Steel x Ming Chuan, 8ª rodada, 14/06) continua na coluna da direita da linha de baixo ("due to rain; ..."): junta a nota na linha do jogo; o jogo terminou em 29/07 (3-2).
+- autores dos gols e cartões das súmulas do transfermarkt em 83 de 83 jogos (267 gols, 216 cartões).
 - Wikipédia (tabela): 8 iguais, 0 diferentes.
 - ogol: 81 iguais, 2 diferentes.
+- transfermarkt: 83 iguais, 0 diferentes.
 - Wikipédia (matriz): 81 iguais, 1 diferentes.
 - Diferenças: 2020-07-29 Tainan City 3-2 Ming Chuan University (ogol 4-2, 2020-04-12); 2020-09-20 Tainan City 5-2 Taipei Red Lions (ogol 3-2, 2020-04-26); 2020-09-27 Hang Yuan 0-1 Taichung Futuro (matriz da Wikipédia com o mando trocado, Taichung Futuro 0-0 Hang Yuan).
 
@@ -413,10 +430,13 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 - Jogos: RSSSF.
 - 4 jogo(s) com o mando trocado no ogol (fica o da RSSSF).
 - o ogol não tem 1 dos 56 jogos.
+- o calendário do transfermarkt confere 56 jogo(s) com o mesmo placar, todos com o mesmo mando.
 - em 8 dos 28 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade).
 - 1 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia).
+- autores dos gols e cartões das súmulas do transfermarkt em 56 de 56 jogos (152 gols, 142 cartões).
 - Wikipédia (tabela): 8 iguais, 0 diferentes.
 - ogol: 54 iguais, 1 diferentes.
+- transfermarkt: 56 iguais, 0 diferentes.
 - Diferenças: 2021-11-28 National Taiwan University of Sport 0-3 CPC Corporation (ogol 0-5, 2021-11-28).
 
 ### 2022
@@ -424,11 +444,14 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 - Formato: pontos corridos, 7 clubes.
 - Jogos: RSSSF.
 - o CPC desistiu antes do começo (RSSSF: "withdrew"): 7 clubes, cada um com 3 rodadas de folga.
+- o calendário do transfermarkt confere 63 jogo(s) com o mesmo placar, todos com o mesmo mando.
 - 1 jogo(s) com o mando trocado na matriz da Wikipédia (fica o da RSSSF).
 - em 3 dos 21 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade).
 - 2 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia).
+- autores dos gols e cartões das súmulas do transfermarkt em 63 de 63 jogos (200 gols, 183 cartões).
 - Wikipédia (tabela): 7 iguais, 0 diferentes.
 - ogol: 63 iguais, 0 diferentes.
+- transfermarkt: 63 iguais, 0 diferentes.
 - Wikipédia (matriz): 60 iguais, 2 diferentes.
 - Diferenças: 2022-08-21 Tainan City 2-2 AC Taipei (matriz da Wikipédia 0-0); 2022-08-21 Taichung Futuro 0-0 Taipower (matriz da Wikipédia 2-2).
 
@@ -436,22 +459,28 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
-- o ogol troca o mando de 15 jogos (quase todos das rodadas 15 a 21) sem trocar o placar, o que troca o vencedor ("Tainan City 0-3 Taipower" no lugar de Taipower 0-3 Tainan City, em 26/11), e copia no Taichung Futuro x Taipei Tianlong da 10ª rodada o placar do jogo da 17ª; fica a RSSSF, que fecha a tabela; não há artigo da temporada na Wikipédia para desempatar.
+- o ogol troca o mando de 15 jogos (quase todos das rodadas 15 a 21) sem trocar o placar, o que troca o vencedor ("Tainan City 0-3 Taipower" no lugar de Taipower 0-3 Tainan City, em 26/11), e copia no Taichung Futuro x Taipei Tianlong da 10ª rodada o placar do jogo da 17ª; fica a RSSSF, que fecha a tabela; não há artigo da temporada na Wikipédia, mas o calendário do transfermarkt desempata: dá os 84 jogos com o placar e o mando da RSSSF (pendência de 30/12/2026).
 - 24 jogo(s) com o mando trocado no ogol (fica o da RSSSF).
 - o ogol não tem 1 dos 84 jogos.
+- o calendário do transfermarkt confere 84 jogo(s) com o mesmo placar, 2 com o mando trocado (fica o da RSSSF).
 - em 13 dos 28 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade).
 - 15 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela.
+- autores dos gols e cartões das súmulas do transfermarkt em 84 de 84 jogos (245 gols, 183 cartões).
 - ogol: 68 iguais, 15 diferentes.
+- transfermarkt: 84 iguais, 0 diferentes.
 - Diferenças: 2023-05-28 Taichung Futuro 6-2 Taipei Elite (ogol com o mando trocado, Taipei Elite 2-1 Taichung Futuro, 2023-05-28); 2023-05-31 Ming Chuan University 2-1 Taipei Elite (ogol com o mando trocado, Taipei Elite 0-1 Ming Chuan University, 2023-05-31); 2023-10-28 Taipower 3-1 Taipei Elite (ogol com o mando trocado, Taipei Elite 3-1 Taipower, 2023-10-28); 2023-10-29 Taichung Futuro 0-3 Tatung (ogol com o mando trocado, Tatung 0-3 Taichung Futuro, 2023-10-29); 2023-10-29 Tainan City 5-0 Hang Yuan (ogol com o mando trocado, Hang Yuan 5-0 Tainan City, 2023-10-29); 2023-11-01 Taichung Futuro 2-5 Taipower (ogol com o mando trocado, Taipower 2-5 Taichung Futuro, 2023-11-01); 2023-11-01 Taipei Elite 0-3 Hang Yuan (ogol com o mando trocado, Hang Yuan 0-3 Taipei Elite, 2023-11-01); 2023-11-05 Tainan City 2-1 Tatung (ogol com o mando trocado, Tatung 2-1 Tainan City, 2023-11-05); 2023-11-05 Ming Chuan University 0-3 Taipower (ogol com o mando trocado, Taipower 0-3 Ming Chuan University, 2023-11-05); 2023-11-26 Taichung Futuro 2-0 Hang Yuan (ogol com o mando trocado, Hang Yuan 2-0 Taichung Futuro, 2023-11-26); 2023-11-26 Taipower 0-3 Tainan City (ogol com o mando trocado, Tainan City 0-3 Taipower, 2023-11-26); 2023-12-02 Tatung 3-1 Hang Yuan (ogol com o mando trocado, Hang Yuan 3-1 Tatung, 2023-12-02); 2023-12-03 Tainan City 4-1 Taipei Elite (ogol com o mando trocado, Taipei Elite 4-1 Tainan City, 2023-12-03); 2023-12-06 Taipower 1-0 Tatung (ogol com o mando trocado, Tatung 1-0 Taipower, 2023-12-06); 2023-12-10 Taipower 3-1 Hang Yuan (ogol com o mando trocado, Hang Yuan 3-1 Taipower, 2023-12-10).
 
 ### 2024
 
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
+- o calendário do transfermarkt confere 84 jogo(s) com o mesmo placar, todos com o mesmo mando.
 - em 2 dos 28 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade).
 - 5 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia).
+- autores dos gols e cartões das súmulas do transfermarkt em 83 de 84 jogos (266 gols, 264 cartões); 1 jogo(s) sem súmula que feche com o placar.
 - Wikipédia (tabela): 8 iguais, 0 diferentes.
 - ogol: 82 iguais, 2 diferentes.
+- transfermarkt: 84 iguais, 0 diferentes.
 - Wikipédia (matriz): 81 iguais, 3 diferentes.
 - Diferenças: 2024-04-14 Hang Yuan 0-0 Taipei Vikings (ogol 0-1, 2024-04-14); 2024-05-05 Tatung 2-0 AC Taipei (ogol 0-0, 2024-05-05); 2024-10-16 Tainan City 4-0 AC Taipei (matriz da Wikipédia 1-0); 2024-10-16 Taipei Vikings 2-3 Ming Chuan University (matriz da Wikipédia 0-2); 2024-10-24 Tatung 0-0 Taichung Futuro (matriz da Wikipédia 1-2).
 
@@ -461,9 +490,13 @@ matriz de resultados da Wikipédia e os das caixas de jogo.
 - Jogos: RSSSF.
 - 2 jogo(s) com o mando trocado no ogol (fica o da RSSSF).
 - o ogol não tem 2 dos 84 jogos.
+- o calendário do transfermarkt confere 84 jogo(s) com o mesmo placar, 1 com o mando trocado (fica o da RSSSF).
 - 1 jogo(s) com o mando trocado na matriz da Wikipédia (fica o da RSSSF).
 - 3 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia).
+- autores dos gols e cartões das súmulas do transfermarkt em 84 de 84 jogos (238 gols, 289 cartões).
 - Wikipédia (tabela): 8 iguais, 0 diferentes.
 - ogol: 80 iguais, 2 diferentes.
+- transfermarkt: 84 iguais, 0 diferentes.
 - Wikipédia (matriz): 67 iguais, 1 diferentes.
 - Diferenças: 2026-03-15 Taichung Futuro 0-1 Tainan City (ogol 1-2, 2026-04-12); 2025-09-28 Hang Yuan 2-1 Tatung (ogol 1-2, 2025-11-02); 2026-05-17 Hang Yuan 0-0 Tainan City (matriz da Wikipédia 1-1).
+- Artilheiro: Tae-won Kang (Hang Yuan), 12.

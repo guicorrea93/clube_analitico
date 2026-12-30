@@ -31,6 +31,7 @@ AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 import ler_rsssf as L  # noqa: E402
+from explicacoes import rebaixamento  # noqa: E402
 
 TL, FI = "Disputa do 3º lugar", "Final"
 FASES: dict[str, list[dict]] = {
@@ -132,6 +133,8 @@ def _linha(x: dict, i: int, camp: str, pv: int | None, fonte: str, obs: str, r: 
     if ajuste:
         r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela da RSSSF (punição ou bônus)")
     caiu = re.search(r"(?i)\brelegated\b", x.get("obs_bruta") or "") and not re.search(r"(?i)playoff", x.get("obs_bruta") or "")
+    caiu, nota_reb = rebaixamento(r["tp"], x["clube"], bool(caiu))
+    obs = "; ".join(n for n in (obs, *nota_reb) if n)
     return {"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"],
             "derrotas": x["d"], "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"],
             "ajuste_pontos": ajuste or "", "situacao": "campeao" if x["clube"] == camp else "rebaixado" if caiu else "",
@@ -219,6 +222,7 @@ def edicao(of: dict, I) -> dict:
         if f["tipo"] in ("liga", "acumulada"):
             I.mando_repetido(r, [j for j in r["jogos"] if j["fase"] == f["fase"]])
     I.conferir_ogol(r, tp, r["jogos"])
+    I.conferir_tm(r, tp, r["jogos"])
     I.conferir_matriz(r, tp, liga)
     I.placar_outro(r)
     # classificação

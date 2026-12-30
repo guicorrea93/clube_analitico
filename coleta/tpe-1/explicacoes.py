@@ -76,5 +76,39 @@ TABELA_RSSSF: dict = {
     "2023/ogol": "o ogol troca o mando de 15 jogos (quase todos das rodadas 15 a 21) sem trocar o placar, o que troca o "
                  "vencedor (\"Tainan City 0-3 Taipower\" no lugar de Taipower 0-3 Tainan City, em 26/11), e copia no Taichung "
                  "Futuro x Taipei Tianlong da 10ª rodada o placar do jogo da 17ª; fica a RSSSF, que fecha a tabela; não há "
-                 "artigo da temporada na Wikipédia para desempatar",
+                 "artigo da temporada na Wikipédia, mas o calendário do transfermarkt desempata: dá os 84 jogos com o "
+                 "placar e o mando da RSSSF (pendência de 30/12/2026)",
+    "2007/artilheiro": "sem artilheiro (D-75, duas fontes que se conferem): a soma dos gols com autor (41 de 41, das caixas "
+                       "de jogo da Wikipédia) dá Chiang Shih-lu (Taipower) com 4, como o \"top_scorer\" do mesmo artigo, "
+                       "mas é uma fonte só (a RSSSF não tem autores, o transfermarkt e o ogol não têm a temporada; "
+                       "procurado em 30/12/2026)",
 }
+# D-75: a temporada em que a soma dos gols com autor tem uma segunda fonte que confere o artilheiro: temporada -> texto
+ARTILHEIRO_CONFERE: dict = {
+    "2025/26": "confere com a Wikipédia (\"top_goalscorer = Kang Tae-won (12 goals)\" e a tabela \"Top goalscorers\"); "
+               "os gols com autor são os das súmulas do transfermarkt",
+}
+# (2020 a 2024 ficam sem artilheiro: a Wikipédia só tem a tabela de 2024, com Li Mao e 9 gols, e a soma das súmulas do
+# transfermarkt dá Mauricio Cortés (Tainan City) com 13; nas outras, nenhuma segunda fonte; D-75)
+# a conferência do rebaixamento (parecer da revisão de 30/12/2026): o leitor só via "relegated" na linha da tabela final
+# (e deixava de fora quem tinha "Relegation Playoff"); aqui, por prova, quem perdeu a repescagem, conferido contra a
+# temporada seguinte: (temporada, clube) -> (rebaixado, nota)
+REBAIXAMENTO = {
+    ("2017", "Ming Chuan University"): (True, "rebaixado: 7º, foi à repescagem (\"Promotion/Relegation Playoff\", jogada em "
+                                              "janeiro de 2018) e ficou em 3º (RSSSF: \"3.Ming Chuan University ... "
+                                              "Relegated\"; \"condemned them to third place and relegation\"); não está em "
+                                              "2018"),
+    ("2018", "Royal Blues"): (True, "rebaixado: 7º, foi à repescagem (\"Qualification Playoff\") e ficou em 3º (RSSSF: "
+                                    "\"3.Royal Blues ... Relegated\"); não está em 2019"),
+    ("2021", "Taipei Elite"): (True, "rebaixado: 7º (Taipei Flight Skywalkers), perdeu a repescagem para o Ming Chuan (0-2, "
+                                     "31/12/2021; RSSSF: \"Ming Chuan University promoted, Taipei Flight Skywalkers "
+                                     "relegated\"); não está em 2022"),
+}
+
+
+def rebaixamento(tp: str, c: str, caiu: bool) -> tuple[bool, list[str]]:
+    """A marca de rebaixado da linha, com a correção por prova (REBAIXAMENTO) e a nota dela."""
+    if (tp, c) in REBAIXAMENTO:
+        v, nota = REBAIXAMENTO[(tp, c)]
+        return v, [nota]
+    return bool(caiu), []

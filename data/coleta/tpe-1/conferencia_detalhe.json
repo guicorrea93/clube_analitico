@@ -247,6 +247,7 @@
 "difs": [],
 "obs": [
 "4 clubes em dois turnos (o 1º em Fongshan em janeiro, o 2º em Taipei em abril, com a pausa para a seleção olímpica); o Chateau Kenting era o time do National Sports Training Center e o Fubon Financial, a seleção sub-23 (Wikipédia)",
+"sem artilheiro (D-75, duas fontes que se conferem): a soma dos gols com autor (41 de 41, das caixas de jogo da Wikipédia) dá Chiang Shih-lu (Taipower) com 4, como o \"top_scorer\" do mesmo artigo, mas é uma fonte só (a RSSSF não tem autores, o transfermarkt e o ogol não têm a temporada; procurado em 30/12/2026)",
 "4 jogo(s) com o mando trocado na matriz da Wikipédia (fica o da RSSSF)",
 "caixas de jogo da Wikipédia: 12 jogos casados; autores dos gols completos em 12; os nomes dos jogadores como o artigo os escreve (muitos em caracteres chineses)",
 "em 2 dos 6 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade)"
@@ -467,13 +468,18 @@
 {
 "temporada": "2017",
 "difs": [
-"tabela RSSSF x Wikipédia, Fase regular, National Taiwan University of Sport: 13-6-9 46-36 x 13-6-9 43-36"
+"tabela RSSSF x Wikipédia, Fase regular, National Taiwan University of Sport: 13-6-9 46-36 x 13-6-9 43-36",
+"2017-09-13 Taipower 3-1 National Taiwan University of Sport (transfermarkt 2-1, 2017-09-13)",
+"2017-07-22 Ming Chuan University 3-2 National Sports Training Center (transfermarkt 4-0, 2017-07-22)",
+"2017-10-18 Hang Yuan 4-0 Tainan City (transfermarkt 0-1, 2017-10-18)"
 ],
 "obs": [
 "a 1ª Taiwan Football Premier League, a \"2016/17\" da RSSSF (os jogos de janeiro a novembro de 2017; decisão do Guilherme de 23/12/2026: fica \"2017\", como a Wikipédia e a liga); o classificatório de julho e agosto de 2016 e a \"Qualification Playoff\" de janeiro de 2018 ficam fora; o Taichung City não se inscreveu; a final: Tatung campeão pelo gol fora (1-1 em Kaohsiung, 0-0 em Taipei); o Fujen University (o Hang Yuan) em 3º",
 "a tabela da fase regular da Wikipédia dá 43 gols pró à Taiwan Sports University (a RSSSF, 46): os jogos da RSSSF somam 46 e os 114 do ogol batem com eles",
 "em 25 dos 28 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade)",
 "o ogol não tem 2 dos 116 jogos",
+"o calendário do transfermarkt confere 109 jogo(s) com o mesmo placar, todos com o mesmo mando",
+"3 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela",
 "classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a fase regular; os números são os da fase regular (sem o mata-mata)"
 ],
 "conf": {
@@ -484,6 +490,10 @@
 "ogol": [
 114,
 0
+],
+"transfermarkt": [
+109,
+3
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -493,13 +503,15 @@
 "temporada": "2018",
 "difs": [
 "2018-09-12 Taipower 3-0 Royal Blues (ogol 2-0, 2018-09-12)",
-"2018-09-30 Tatung 1-1 Taipower (ogol 2-2, 2018-09-30)"
+"2018-09-30 Tatung 1-1 Taipower (ogol 2-2, 2018-09-30)",
+"2018-06-17 Tatung 2-0 Hang Yuan (transfermarkt 3-2, 2018-06-17)"
 ],
 "obs": [
 "o NSTC não se apresentou na 14ª rodada (Royal Blues 5-0, \"NSTC dns\") e deixou a liga depois da temporada",
 "o ogol não tem 1 dos 83 jogos",
+"o calendário do transfermarkt confere 82 jogo(s) com o mesmo placar, todos com o mesmo mando",
 "em 5 dos 28 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade)",
-"2 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia)",
+"3 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia)",
 "correção na página da RSSSF: o colchete da data da 21ª rodada fecha com chave (\"[Sep 30}\")"
 ],
 "conf": {
@@ -510,6 +522,10 @@
 "ogol": [
 80,
 2
+],
+"transfermarkt": [
+82,
+1
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -517,10 +533,14 @@
 },
 {
 "temporada": "2019",
-"difs": [],
+"difs": [
+"2019-08-25 Tainan City 4-1 Tatung (transfermarkt 4-0, 2019-08-25)"
+],
 "obs": [
 "10 data(s) do ogol a mais de um dia da da RSSSF (fica a da RSSSF)",
+"o calendário do transfermarkt confere 83 jogo(s) com o mesmo placar, todos com o mesmo mando",
 "em 7 dos 28 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade)",
+"1 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia)",
 "ogol: o ogol de 2019 chama de \"Taichung City\" (o código 92662, o do Taichung City de 2013 e 2014) o 8º clube, que a RSSSF chama de Taipei Red Lion (FC Taicheng renomeado): os 21 jogos casam com os do Taipei Red Lion (1-0 Ming Chuan em 14/04, 1-2 Taipower em 28/04...)"
 ],
 "conf": {
@@ -531,6 +551,10 @@
 "ogol": [
 84,
 0
+],
+"transfermarkt": [
+83,
+1
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -547,11 +571,13 @@
 "o Taiwan Steel x Ming Chuan da 8ª rodada foi abandonado com 1-1 no fim do 1º tempo (14/06) e terminou em 29/07 com 3-2 (RSSSF); o ogol dá 4-2; fica a RSSSF, que fecha a tabela",
 "11 jogo(s) com o mando trocado no ogol (fica o da RSSSF)",
 "6 data(s) do ogol a mais de um dia da da RSSSF (fica a da RSSSF)",
+"o calendário do transfermarkt confere 83 jogo(s) com o mesmo placar, 4 com o mando trocado (fica o da RSSSF)",
 "11 jogo(s) com o mando trocado na matriz da Wikipédia (fica o da RSSSF)",
 "em 7 dos 28 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade)",
 "3 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia)",
 "correção na página da RSSSF: a nota do jogo dado (Tatung 3-0 Hang Yuen, 5ª rodada) continua na coluna da direita das duas linhas de baixo (\"2-2; Hang Yuen used too many foreign\", \"players]\"): junta a nota na linha do jogo (o placar de campo, 2-2, fica no jogo)",
-"correção na página da RSSSF: a nota do jogo abandonado (Taiwan Steel x Ming Chuan, 8ª rodada, 14/06) continua na coluna da direita da linha de baixo (\"due to rain; ...\"): junta a nota na linha do jogo; o jogo terminou em 29/07 (3-2)"
+"correção na página da RSSSF: a nota do jogo abandonado (Taiwan Steel x Ming Chuan, 8ª rodada, 14/06) continua na coluna da direita da linha de baixo (\"due to rain; ...\"): junta a nota na linha do jogo; o jogo terminou em 29/07 (3-2)",
+"autores dos gols e cartões das súmulas do transfermarkt em 83 de 83 jogos (267 gols, 216 cartões)"
 ],
 "conf": {
 "Wikipédia (tabela)": [
@@ -561,6 +587,10 @@
 "ogol": [
 81,
 2
+],
+"transfermarkt": [
+83,
+0
 ],
 "Wikipédia (matriz)": [
 81,
@@ -578,8 +608,10 @@
 "obs": [
 "4 jogo(s) com o mando trocado no ogol (fica o da RSSSF)",
 "o ogol não tem 1 dos 56 jogos",
+"o calendário do transfermarkt confere 56 jogo(s) com o mesmo placar, todos com o mesmo mando",
 "em 8 dos 28 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade)",
-"1 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia)"
+"1 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia)",
+"autores dos gols e cartões das súmulas do transfermarkt em 56 de 56 jogos (152 gols, 142 cartões)"
 ],
 "conf": {
 "Wikipédia (tabela)": [
@@ -589,6 +621,10 @@
 "ogol": [
 54,
 1
+],
+"transfermarkt": [
+56,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -602,9 +638,11 @@
 ],
 "obs": [
 "o CPC desistiu antes do começo (RSSSF: \"withdrew\"): 7 clubes, cada um com 3 rodadas de folga",
+"o calendário do transfermarkt confere 63 jogo(s) com o mesmo placar, todos com o mesmo mando",
 "1 jogo(s) com o mando trocado na matriz da Wikipédia (fica o da RSSSF)",
 "em 3 dos 21 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade)",
-"2 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia)"
+"2 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia)",
+"autores dos gols e cartões das súmulas do transfermarkt em 63 de 63 jogos (200 gols, 183 cartões)"
 ],
 "conf": {
 "Wikipédia (tabela)": [
@@ -612,6 +650,10 @@
 0
 ],
 "ogol": [
+63,
+0
+],
+"transfermarkt": [
 63,
 0
 ],
@@ -643,16 +685,22 @@
 "2023-12-10 Taipower 3-1 Hang Yuan (ogol com o mando trocado, Hang Yuan 3-1 Taipower, 2023-12-10)"
 ],
 "obs": [
-"o ogol troca o mando de 15 jogos (quase todos das rodadas 15 a 21) sem trocar o placar, o que troca o vencedor (\"Tainan City 0-3 Taipower\" no lugar de Taipower 0-3 Tainan City, em 26/11), e copia no Taichung Futuro x Taipei Tianlong da 10ª rodada o placar do jogo da 17ª; fica a RSSSF, que fecha a tabela; não há artigo da temporada na Wikipédia para desempatar",
+"o ogol troca o mando de 15 jogos (quase todos das rodadas 15 a 21) sem trocar o placar, o que troca o vencedor (\"Tainan City 0-3 Taipower\" no lugar de Taipower 0-3 Tainan City, em 26/11), e copia no Taichung Futuro x Taipei Tianlong da 10ª rodada o placar do jogo da 17ª; fica a RSSSF, que fecha a tabela; não há artigo da temporada na Wikipédia, mas o calendário do transfermarkt desempata: dá os 84 jogos com o placar e o mando da RSSSF (pendência de 30/12/2026)",
 "24 jogo(s) com o mando trocado no ogol (fica o da RSSSF)",
 "o ogol não tem 1 dos 84 jogos",
+"o calendário do transfermarkt confere 84 jogo(s) com o mesmo placar, 2 com o mando trocado (fica o da RSSSF)",
 "em 13 dos 28 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade)",
-"15 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela"
+"15 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela",
+"autores dos gols e cartões das súmulas do transfermarkt em 84 de 84 jogos (245 gols, 183 cartões)"
 ],
 "conf": {
 "ogol": [
 68,
 15
+],
+"transfermarkt": [
+84,
+0
 ]
 },
 "fonte_jogos": "RSSSF",
@@ -668,8 +716,10 @@
 "2024-10-24 Tatung 0-0 Taichung Futuro (matriz da Wikipédia 1-2)"
 ],
 "obs": [
+"o calendário do transfermarkt confere 84 jogo(s) com o mesmo placar, todos com o mesmo mando",
 "em 2 dos 28 pares a RSSSF põe o mesmo clube na frente em mais da metade dos jogos (o mando é a ordem da lista dela; nas temporadas de sede fixa por rodada não há mando de verdade)",
-"5 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia)"
+"5 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia)",
+"autores dos gols e cartões das súmulas do transfermarkt em 83 de 84 jogos (266 gols, 264 cartões); 1 jogo(s) sem súmula que feche com o placar"
 ],
 "conf": {
 "Wikipédia (tabela)": [
@@ -679,6 +729,10 @@
 "ogol": [
 82,
 2
+],
+"transfermarkt": [
+84,
+0
 ],
 "Wikipédia (matriz)": [
 81,
@@ -698,8 +752,10 @@
 "obs": [
 "2 jogo(s) com o mando trocado no ogol (fica o da RSSSF)",
 "o ogol não tem 2 dos 84 jogos",
+"o calendário do transfermarkt confere 84 jogo(s) com o mesmo placar, 1 com o mando trocado (fica o da RSSSF)",
 "1 jogo(s) com o mando trocado na matriz da Wikipédia (fica o da RSSSF)",
-"3 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia)"
+"3 placar(es) diferente(s) em outra fonte (ogol ou Wikipédia): fica o da RSSSF, cujos jogos fecham a tabela final dela (igual à da Wikipédia)",
+"autores dos gols e cartões das súmulas do transfermarkt em 84 de 84 jogos (238 gols, 289 cartões)"
 ],
 "conf": {
 "Wikipédia (tabela)": [
@@ -709,6 +765,10 @@
 "ogol": [
 80,
 2
+],
+"transfermarkt": [
+84,
+0
 ],
 "Wikipédia (matriz)": [
 67,

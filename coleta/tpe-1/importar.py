@@ -36,7 +36,8 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_tpe import CLUBES, clube  # noqa: E402
-from explicacoes import CIDADE_EPOCA, CONSERTA_TEXTO, DATA_CORRIGE, OGOL_CORRIGE, TABELA_RSSSF  # noqa: E402
+from explicacoes import (ARTILHEIRO_CONFERE, CIDADE_EPOCA, CONSERTA_TEXTO, DATA_CORRIGE, OGOL_CORRIGE,  # noqa: E402
+                         TABELA_RSSSF, rebaixamento)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -97,6 +98,68 @@ TEXTO_TEMPORADA = {
     "2018": "o NSTC não se apresentou na 14ª rodada (Royal Blues 5-0, \"NSTC dns\") e deixou a liga depois da temporada",
     "2022": "o CPC desistiu antes do começo (RSSSF: \"withdrew\"): 7 clubes, cada um com 3 rodadas de folga",
 }
+
+
+def sumulas_tm(r: dict, tp: str, jogos: list[dict]) -> None:
+    """Os autores dos gols e os cartões das súmulas do transfermarkt (de 2020 em diante; pendência de 30/12/2026): cada
+    jogo da RSSSF casa com o jogo do calendário do transfermarkt do mesmo par, com o mesmo placar (no mesmo mando ou no
+    mando trocado), até 3 dias de diferença na data (ou o único que sobra com esse placar); entra só a súmula cujo placar final e cujos gols de cada lado fecham
+    com o placar do jogo. O clube de cada gol é o que ganhou o gol (o placar parcial da súmula), também no gol contra."""
+    sm = F.sumulas_tm(tp)
+    if not sm:
+        return
+    tm = F.transfermarkt(tp)
+    usados: set = set()
+    dist = lambda j, x: abs((date.fromisoformat(j["data"]) - date.fromisoformat(x["data"])).days) if j["data"] and x["data"] else 99
+    n_gols = n_jogos = n_cart = sem = 0
+    alvo = [j for j in jogos if not j.get("awd") and j["gm"] is not None]
+
+    def chave(j: dict) -> tuple:   # o par e os gols de cada clube, sem o mando
+        return tuple(sorted(((j["mandante"], j["gm"]), (j["visitante"], j["gv"]))))
+    # 1º o jogo do transfermarkt com a mesma chave até 3 dias (o mais perto); depois, o que sobrar com a mesma chave
+    # quando sobra um só de cada lado (o transfermarkt às vezes põe o jogo na data de outra rodada: 2022/23, Maharlika
+    # 1-4 Kaya-Iloilo em 22/10 em vez de 22/09)
+    casado: dict[int, dict] = {}
+    for j in alvo:
+        cands = [(dist(j, x), x["mandante"] != j["mandante"], k, x) for k, x in enumerate(tm)
+                 if id(x) not in usados and chave(x) == chave(j) and dist(j, x) <= 3]
+        if cands:
+            x = min(cands, key=lambda t: t[:3])[3]
+            casado[id(j)] = x
+            usados.add(id(x))
+    sobra_j = defaultdict(list)
+    for j in alvo:
+        if id(j) not in casado:
+            sobra_j[chave(j)].append(j)
+    sobra_x = defaultdict(list)
+    for x in tm:
+        if id(x) not in usados:
+            sobra_x[chave(x)].append(x)
+    for k, js in sobra_j.items():
+        if len(js) == 1 and len(sobra_x.get(k, [])) == 1:
+            casado[id(js[0])] = sobra_x[k][0]
+    for j in alvo:
+        x = casado.get(id(j))
+        s = sm.get(x["fonte_id"].split(":")[1]) if x else None
+        if not s or s["placar"] != f"{x['gm']}:{x['gv']}":
+            sem += 1
+            continue
+        lados = {"m": x["mandante"], "v": x["visitante"]}
+        gols = [{"clube": lados[g["lado"]], "jogador": g["jogador"], "minuto": g["minuto"], "acrescimo": g["acrescimo"],
+                 "tipo": g["tipo"], "fonte": "transfermarkt"} for g in s["gols"]]
+        if j["gm"] + j["gv"] and (len(gols) != j["gm"] + j["gv"]
+                                  or sum(1 for g in gols if g["clube"] == j["mandante"]) != j["gm"]):
+            sem += 1
+            continue
+        n_jogos += 1
+        if not j["gols"]:
+            j["gols"] = gols
+            n_gols += len(gols)
+        j["cartoes"] = [{"clube": lados[c["lado"]], "jogador": c["jogador"], "minuto": c["minuto"],
+                         "acrescimo": c["acrescimo"], "cor": c["cor"], "fonte": "transfermarkt"} for c in s["cartoes"]]
+        n_cart += len(j["cartoes"])
+    r["obs"].append(f"autores dos gols e cartões das súmulas do transfermarkt em {n_jogos} de {len(alvo)} jogos ({n_gols} "
+                    f"gols, {n_cart} cartões)" + (f"; {sem} jogo(s) sem súmula que feche com o placar" if sem else ""))
 
 
 def tabela(jogos: list[dict], pv: int) -> dict[str, dict]:
@@ -231,6 +294,29 @@ def conferir_ogol(r: dict, tp: str, jogos: list[dict]) -> None:
         r["obs"].append(f"o ogol não tem {falta} dos {len(liga)} jogos")
     if datas:
         r["obs"].append(f"{datas} data(s) do ogol a mais de um dia da da RSSSF (fica a da RSSSF)")
+
+
+def conferir_tm(r: dict, tp: str, jogos: list[dict]) -> None:
+    """RSSSF x calendário do transfermarkt (de 2017 em diante; pendências de 30/12/2026), só para conferir: o placar e o
+    mando (_pares); nada muda nos jogos."""
+    tm = F.transfermarkt(tp)
+    if not tm:
+        return
+    liga = [j for j in jogos if not j.get("awd")]
+    ok = dif = trocado = 0
+    for j, x, troca in _pares(liga, tm):
+        pl = (x["gv"], x["gm"]) if troca else (x["gm"], x["gv"])
+        trocado += troca
+        if pl == (j["gm"], j["gv"]):
+            ok += 1
+        else:
+            dif += 1
+            r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (transfermarkt "
+                             + (f"com o mando trocado, {x['mandante']} {x['gm']}-{x['gv']} {x['visitante']}" if troca else
+                                f"{x['gm']}-{x['gv']}") + f", {x['data']})")
+    r["conf"]["transfermarkt"] = (ok, dif)
+    r["obs"].append(f"o calendário do transfermarkt confere {ok} jogo(s) com o mesmo placar"
+                    + (f", {trocado} com o mando trocado (fica o da RSSSF)" if trocado else ", todos com o mesmo mando"))
 
 
 def conferir_matriz(r: dict, tp: str, jogos: list[dict]) -> None:
@@ -429,6 +515,7 @@ def edicao(of: dict) -> dict:
         if r["esperados"] and len(jogos) != r["esperados"]:
             r["difs"].append(f"{len(jogos)} jogos para {r['esperados']} esperados")
         conferir_ogol(r, tp, jogos)
+        conferir_tm(r, tp, jogos)
         conferir_matriz(r, tp, jogos)
         caixas_wiki(r, tp, jogos)
     mando_repetido(r, jogos)
@@ -453,10 +540,11 @@ def classificacao(tp: str, of: dict, tab: list, r: dict) -> list[dict]:
             ajuste = x["pontos"] - (r["pv"] * x["v"] + x["e"])
             r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela da RSSSF (punição ou bônus)")
         caiu = re.search(r"(?i)\brelegated\b", x["obs_bruta"]) and not re.search(r"(?i)playoff", x["obs_bruta"])
+        caiu, nota_reb = rebaixamento(tp, x["clube"], bool(caiu))
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"],
                     "derrotas": x["d"], "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"],
                     "ajuste_pontos": ajuste, "situacao": "campeao" if x["clube"] == camp else "rebaixado" if caiu else "",
-                    "fonte": "RSSSF (tabela final)", "observacao": ""})
+                    "fonte": "RSSSF (tabela final)", "observacao": "; ".join(nota_reb)})
     return clf
 
 
@@ -497,6 +585,7 @@ def main() -> None:
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
         of, tp = r["of"], r["tp"]
+        sumulas_tm(r, tp, r["jogos"])
         ini, fim = anos(tp)
         usados.add(of["campeao"])
         for k, nm in zip(("campeao", "vice", "terceiro", "quarto"), of["nomes"]):
@@ -562,7 +651,7 @@ def main() -> None:
                 for nm, c in ((j.get("nome_m"), j["mandante"]), (j.get("nome_v"), j["visitante"])):
                     if nm:
                         nomes_fonte[c]["rsssf"].add((nm, ini))
-        if gols_ed and autores_ed >= 0.95 * gols_ed:
+        if gols_ed and autores_ed >= 0.95 * gols_ed and tp in ARTILHEIRO_CONFERE:   # D-75: só com a segunda fonte
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:
@@ -573,7 +662,8 @@ def main() -> None:
                 for p_, c in por.items():
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed}); "
+                                              + ARTILHEIRO_CONFERE[tp]})
         n_liga = r.get("n_conf", len(jogos))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if jogos else "",

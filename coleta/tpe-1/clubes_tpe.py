@@ -132,7 +132,7 @@ CLUBES: dict[str, tuple[str, str, str]] = {
 # chave normalizada (sem acento, minúscula, sem pontuação, sem o "fc"/"football club" do fim)
 REGRAS: list[tuple[str, str]] = [
     (r"^(taipower|tai power|taiwan power( company)?|(kaohsiung )?(county |cty )?taipower)$", "Taipower"),
-    (r"^(ta ?tung|tatun|taipei (city )?(ta ?tung)|taiwan shihu|leopard cat|tatung taiwan leopard cat)$", "Tatung"),
+    (r"^(ta ?tung|tatun|taipei (city )?(ta ?tung)|taiwan shihu|(taiwan )?leopard cat|tatung taiwan leopard cat)$", "Tatung"),
     (r"^(flying camel|fei to)$", "Flying Camel"),
     (r"^(taipei (city )?bank|city bank)$", "Taipei City Bank"),
     (r"^(lu ?kuang|army|lu kuang army|chateau( kenting)?|kenting chateau|nstc( football team)?|"
@@ -170,7 +170,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(taichung )?futuro$|^taichung futuro$", "Taichung Futuro"),
     (r"^((taiwan )?cpc( corporation)?|china petroleum corp)$", "CPC Corporation"),
     (r"^(taipei |zhanyi )?(fl|flight) skywalkers$|^zhanyi skywalkers$|^taipei (tianlong|dragons|elite( sc)?)$", "Taipei Elite"),
-    (r"^(sunny bank )?ac taipei$|^andy chen academy$", "AC Taipei"),
+    (r"^(sunny bank )?ac taipei$|^andy chen academy$|^athletic club taipei$", "AC Taipei"),   # o transfermarkt
     (r"^(taipei|fc) vikings$", "Taipei Vikings"),
     (r"^taichung (panshi|rock)$", "Taichung Rock"),
 ]

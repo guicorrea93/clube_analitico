@@ -69,9 +69,14 @@ a data e, em 2006 a 2008, o estádio). O mando é a ordem da lista da RSSSF: nas
 fixa por rodada e a lista põe às vezes o mesmo clube na frente nos dois jogos do par (2005: três jogos com o mando da
 caixa da Wikipédia). Correções com prova em `coleta/tpe-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o
 campeão em cima; nas temporadas em fases, a regra de cada uma (`parte2.py`). Pontos por vitória tirados da tabela (2 em
-1985 e 1994, 3 de 1997 em diante). Rebaixado: o marcado na tabela ou na lista de participantes. Autores dos gols: só os
-das caixas de jogo da Wikipédia de 2005 a 2007, nos jogos em que os gols dos dois lados estão todos lá (nomes como o
-artigo os escreve, muitos em caracteres chineses); artilheiro só quando ao menos 95% dos gols têm autor.
+1985 e 1994, 3 de 1997 em diante). Rebaixado: o marcado na tabela ou na lista de participantes, conferido contra a
+temporada seguinte; quem perdeu a repescagem entra por prova (`explicacoes.REBAIXAMENTO`: 2017 Ming Chuan, 2018 Royal
+Blues, 2021 Taipei Elite). Autores dos gols: os das caixas de jogo da Wikipédia de 2005 a 2007, nos jogos em que os
+gols dos dois lados estão todos lá (nomes como o artigo os escreve, muitos em caracteres chineses), e, de 2020 em diante,
+os das súmulas do transfermarkt, com os cartões (`fontes.sumulas_tm`; casadas pelo par e pelo placar; as súmulas de 2017
+a 2019 vêm sem os lances); artilheiro só quando ao menos 95% dos gols têm autor e uma segunda fonte confere (D-75;
+`explicacoes.ARTILHEIRO_CONFERE`). De 2017 em diante, o calendário do transfermarkt confere os placares e o mando
+(`fontes.transfermarkt`).
 
 **Regras comuns da Ásia (recado da revisão de 30/12/2026):** o jogo abandonado e completado depois (2020, Tainan City x
 Ming Chuan University) é um jogo só, com a data do início e "suspenso em 14/06/2020 e completado em 29/07/2020" (D-259).

@@ -8,10 +8,13 @@ temporada é a da lista de campeões ("1983", "2000/01", "2015/16", "2017" para 
 - participantes(tp): os quatro primeiros e os outros participantes (1983, 1986 a 1993, 1995, 1996);
 - ogol(tp): jogos do calendário do ogol (a edição pelas datas dos jogos, edicao_ogol; só os com placar);
 - wiki_tabela(tp), wiki_resultados(tp), wiki_caixas(tp): a tabela, a matriz de resultados e as caixas de jogo do artigo
-  da temporada na Wikipédia (wiki.py).
+  da temporada na Wikipédia (wiki.py);
+- transfermarkt(tp): jogos do calendário do transfermarkt (TFPL, de 2017 em diante; baixar_transfermarkt.py), com a
+  rodada e a data, só para conferir (pendências de 30/12/2026).
 """
 from __future__ import annotations
 
+import html
 import json
 import re
 import sys
@@ -26,6 +29,90 @@ from clubes_tpe import clube  # noqa: E402
 from explicacoes import OGOL_CORRIGE  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "tpe-1"
+# a temporada -> o saison_id do transfermarkt (TFPL): o ano antes do fim da temporada ("2017" é o 2016, a 2016/17)
+TRANSFERMARKT = {"2017": 2016, "2018": 2017, "2019": 2018, "2020": 2019, "2021": 2020, "2022": 2021, "2023": 2022,
+                 "2024": 2023, "2025/26": 2025}
+
+
+def transfermarkt(tp: str) -> list[dict]:
+    """Jogos do calendário do transfermarkt ("gesamtspielplan"): a rodada ("N.Matchday"), a data, os dois clubes e o
+    placar ("1:3"); sem a hora. Os jogos sem placar ficam de fora."""
+    arq = DADOS / "transfermarkt" / f"{TRANSFERMARKT.get(tp, 0)}.html"
+    if not arq.exists():
+        return []
+    s = arq.read_text(encoding="utf-8", errors="replace")
+    saida, rodada, data = [], None, None
+    for m in re.finditer(r'content-box-headline">\s*(\d+)\.Matchday|datum/(\d{4}-\d{2}-\d{2})"|<tr>(.*?)</tr>', s, re.S):
+        if m.group(1):
+            rodada = int(m.group(1))
+            continue
+        if m.group(2):
+            data = m.group(2)
+            continue
+        linha = m.group(3)
+        res = re.search(r'spielbericht/(\d+)">\s*(\d+):(\d+)\s*</a>', linha)
+        if not res:
+            continue
+        times = [html.unescape(t) for t in re.findall(r'<a title="([^"]+)" href="/[^"]+/spielplan/verein/\d+', linha)]
+        times = [t for k, t in enumerate(times) if k == 0 or t != times[k - 1]]
+        if len(times) != 2:
+            raise SystemExit(f"transfermarkt {tp}: linha sem os dois clubes ({times})")
+        saida.append(_novo(_c(times[0], tp), _c(times[1], tp), int(res.group(2)), int(res.group(3)), data, "transfermarkt",
+                           f"transfermarkt:{res.group(1)}", rodada=rodada))
+    return saida
+
+
+# a súmula do transfermarkt ("spielbericht"): os gols ("sb-tore") e os cartões ("sb-karten"), de 2020 em diante (as
+# súmulas de 2017 a 2019 vêm sem os lances). O minuto vem num sprite: "background-position: -Xpx -Ypx" é o minuto
+# 10 * (Y / 36) + X / 36 + 1; o acréscimo, quando há, é o texto do sprite ("+3"). (O mesmo leitor do phi-1.)
+def _minuto(bloco: str) -> tuple[int | None, int | None]:
+    m = re.search(r'sb-sprite-uhr-klein" style="background-position:\s*-?(\d+)px\s+-?(\d+)px;">\s*([^<]*?)\s*<', bloco)
+    if not m:
+        return None, None
+    mi = 10 * (int(m.group(2)) // 36) + int(m.group(1)) // 36 + 1
+    ac = re.search(r"\+\s*(\d+)", html.unescape(m.group(3)))
+    return mi, int(ac.group(1)) if ac else None
+
+
+def sumula_tm(pagina: str) -> dict:
+    """{"placar": "6:1", "gols": [{"lado": "m"|"v" (quem ganhou o gol), "jogador", "minuto", "acrescimo", "tipo"}],
+    "cartoes": [{"lado", "jogador", "minuto", "acrescimo", "cor"}]} de uma súmula do transfermarkt. O lado do gol sai
+    do placar parcial ("1:0", "1:1"), que vale também para o gol contra."""
+    saida = {"placar": None, "gols": [], "cartoes": []}
+    pl = re.search(r'sb-endstand">\s*(\d+:\d+)', pagina)
+    saida["placar"] = pl.group(1) if pl else None
+    secoes = {k: re.search(rf'id="sb-{k}">(.*?)</ul>', pagina, re.S) for k in ("tore", "karten")}
+    antes = (0, 0)
+    for li in re.findall(r'<li class="sb-aktion-(?:heim|gast)">(.*?)</li>', secoes["tore"].group(1) if secoes["tore"] else "", re.S):
+        parcial = re.search(r'sb-aktion-spielstand"><b>(\d+):(\d+)</b>', li)
+        jog = re.search(r'sb-aktion-aktion">\s*<a title="([^"]+)"', li)
+        if not parcial or not jog:
+            raise ValueError("gol sem placar parcial ou sem o autor")
+        agora = (int(parcial.group(1)), int(parcial.group(2)))
+        lado = "m" if agora[0] == antes[0] + 1 and agora[1] == antes[1] else "v" if agora == (antes[0], antes[1] + 1) else None
+        if lado is None:
+            raise ValueError(f"placar parcial fora de ordem: {antes} -> {agora}")
+        antes = agora
+        texto = re.sub(r"<[^>]+>", " ", li.split('sb-aktion-aktion">', 1)[1])
+        tipo = "contra" if re.search(r"(?i)own[- ]goal", texto) else "penalti" if re.search(r"(?i)penalty", texto) else "normal"
+        mi, ac = _minuto(li)
+        saida["gols"].append({"lado": lado, "jogador": html.unescape(jog.group(1)), "minuto": mi, "acrescimo": ac,
+                              "tipo": tipo})
+    for cls, li in re.findall(r'<li class="sb-aktion-(heim|gast)">(.*?)</li>', secoes["karten"].group(1) if secoes["karten"] else "", re.S):
+        jog = re.search(r'sb-aktion-aktion">\s*<a title="([^"]+)"', li)
+        cor = re.search(r'sb-sprite sb-(gelbrot|gelb|rot)\b', li)
+        if not jog or not cor:
+            continue
+        mi, ac = _minuto(li)
+        saida["cartoes"].append({"lado": "m" if cls == "heim" else "v", "jogador": html.unescape(jog.group(1)), "minuto": mi,
+                                 "acrescimo": ac, "cor": "amarelo" if cor.group(1) == "gelb" else "vermelho"})
+    return saida
+
+
+def sumulas_tm(tp: str) -> dict[str, dict]:
+    """As súmulas do transfermarkt da temporada (baixar_transfermarkt.py): {id do jogo no transfermarkt: sumula_tm}."""
+    arq = DADOS / "transfermarkt" / f"sumulas_{TRANSFERMARKT.get(tp, 0)}.json"
+    return json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else {}
 
 
 def _c(nome: str, tp: str) -> str:
