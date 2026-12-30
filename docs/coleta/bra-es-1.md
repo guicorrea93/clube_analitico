@@ -417,7 +417,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1977
 
-- tabela publicada x jogos — Segunda fase / Grupo dos perdedores: Industrial-ES tabela [8, 4, 4, 0, 8, 3] jogos [8, 4, 4, 0, 10, 3] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Repescagem / -: Industrial-ES tabela [8, 4, 4, 0, 8, 3] jogos [8, 4, 4, 0, 10, 3] — há jogo do clube sem conferência no ogol
 - Fase final: Desportiva-ES +1 ponto(s) (tabela da página: 5 pontos com 2 V e 0 E; punição ou bônus)
 
 ### 1978

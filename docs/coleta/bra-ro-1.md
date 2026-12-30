@@ -83,7 +83,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2002 | RSSSF | 6 | 44 (0) | 128 | 0 | 2 / 0 | CFA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 9 | 38 (2) | 137 | 88 | 2 / 0 | União Cacoalense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF | 8 | 38 (0) | 137 | 0 | 2 / 1 | União Cacoalense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2005 | RSSSF | 7 | 47 (0) | 169 | 163 | 0 / 1 | Vilhena | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF | 7 | 48 (0) | 171 | 171 | 0 / 1 | Vilhena | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF | 7 | 48 (0) | 177 | 21 | 0 / 1 | Ulbra-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 7 | 48 (48) | 155 | 0 | 1 / 1 | Ulbra-RO | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 8 | 62 (62) | 164 | 0 | 2 / 0 | Ulbra-RO | RSSSF (classificação geral publicada) |
@@ -439,8 +439,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2005
 
-- tabela publicada x jogos — Primeira fase / -: Ji-Paraná tabela [12, 7, 3, 2, 33, 9] jogos [11, 7, 2, 2, 32, 9] — a tabela conta 12 jogos e as fontes trazem 11
-- tabela publicada x jogos — Primeira fase / -: Pimentense tabela [12, 2, 2, 8, 9, 23] jogos [10, 2, 1, 7, 8, 22] — a tabela conta 12 jogos e as fontes trazem 10
+- tabela publicada x jogos — Primeira fase / -: Ji-Paraná tabela [12, 7, 3, 2, 33, 9] jogos [12, 7, 3, 2, 33, 10] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Primeira fase / -: Pimentense tabela [12, 2, 2, 8, 9, 23] jogos [11, 2, 2, 7, 9, 23] — a tabela conta 12 jogos e as fontes trazem 11
 - tabela publicada x jogos — Primeira fase / -: Cruzeiro-RO tabela [12, 2, 1, 9, 6, 45] jogos [11, 1, 1, 9, 6, 45] — a tabela conta 12 jogos e as fontes trazem 11
 
 ### 2006

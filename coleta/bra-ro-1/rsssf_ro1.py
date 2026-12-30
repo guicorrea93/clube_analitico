@@ -405,6 +405,10 @@ _POR_PAGINA: list[tuple[str, list]] = [
     # n@ Área: "Gênus 0x3 CFA", 20/04/2003; a tabela da página dá 8 jogos ao CFA, e o Ji-Paraná não é do grupo): BRRO1-004
     ("ro2003.htm", [(r"(?m)^Genus Rondoniense[ \t]+0-3[ \t]+Ji-Paraná[ \t]*$", "[Apr 20]\nGenus Rondoniense  0-3  CFA",
                      "o jogo solto do Grupo A é Genus 0-3 CFA, 20/04 (Bola n@ Área e a tabela da página)")]),
+    # 2005: "[Thiago, Keid (2), Andrade (2), Saulo)": o colchete dos autores fecha com ")", e o Pimentense 1-1 Ji-Paraná de
+    # 04/06, logo abaixo, entrava nos autores (RC5-507)
+    ("ro2005.htm", [(r"\[Thiago, Keid \(2\), Andrade \(2\), Saulo\)", "[Thiago, Keid (2), Andrade (2), Saulo]",
+                     "colchete dos autores fechado com parêntese")]),
 ]
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)

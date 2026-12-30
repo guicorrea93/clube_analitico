@@ -104,13 +104,15 @@ def _lado(texto: str) -> list[dict] | None:
         gols += novos
     for g in gols:
         if g["jogador"] and "�" in g["jogador"]:
+            g["jogador"] = _NOMES_AUTORES.get(g["jogador"], g["jogador"])
             g["jogador"] = _ACENTOS_AUTORES_RE.sub(lambda m: _ACENTOS_AUTORES.get(m[0], m[0]), g["jogador"])
     return gols
 
 
 # as letras acentuadas que a página perdeu nos nomes dos autores (o caractere de substituição gravado nela; "?" aqui), só
-# os de uma leitura só (RJ 2003-2004, GO 2001, BA 2003-2004; RC5-429, como o BRAC1-012 e o RC5-364). Ficam como estão os
-# de duas: N?lson (Nélson ou Nílson), Al?, Ed?lson, Ariv?lton, Or?quio, T?o, Cac?, N?bio, Cl?sio
+# os de uma leitura só (RJ 2003-2004, GO 2001, BA 2003-2004; RC5-429, como o BRAC1-012 e o RC5-364); os de duas leituras
+# pelo Futebol Nacional dos mesmos jogos (Téo, Cacá, Núbio, Nélson Bertolazzi, Clésio do GO 2001; Alê, Edílson, Éverton
+# Oréquio do RJ 2003; Arivélton do BA 2004; o N?lson pelo nome inteiro, que sozinho é Nélson ou Nílson)
 _ACENTOS_AUTORES = {k.replace("?", "�"): v for k, v in (
     ("Adem?lson", "Ademílson"), ("Andr?", "André"), ("Ant?nio", "Antônio"), ("Aur?lio", "Aurélio"), ("Cad?o", "Cadão"),
     ("C?sar", "César"), ("Fabr?cio", "Fabrício"), ("Fl?vio", "Flávio"), ("F?bio", "Fábio"), ("Josaf?", "Josafá"),
@@ -124,7 +126,10 @@ _ACENTOS_AUTORES = {k.replace("?", "�"): v for k, v in (
     ("S?lvio", "Sílvio"), ("T?lio", "Túlio"), ("?der", "Éder"), ("?gor", "Ígor"), ("?merson", "Émerson"),
     ("Ben?cio", "Benício"), ("Bra?na", "Braúna"), ("Faf?", "Fafá"), ("Jos?", "José"), ("Jo?ozinho", "Joãozinho"),
     ("J?nio", "Júnio"), ("Kl?ber", "Kléber"), ("Nic?cio", "Nicácio"), ("N?dson", "Nádson"),
+    ("T?o", "Téo"), ("Cac?", "Cacá"), ("N?bio", "Núbio"), ("Cl?sio", "Clésio"), ("Al?", "Alê"), ("Ed?lson", "Edílson"),
+    ("Or?quio", "Oréquio"), ("Ariv?lton", "Arivélton"),
 )}
+_NOMES_AUTORES = {k.replace("?", "�"): v for k, v in (("N?lson Bertolazzi", "Nélson Bertolazzi"),)}
 _ACENTOS_AUTORES_RE = re.compile(r"[\w�]*�[\w�]*")
 
 

@@ -601,6 +601,9 @@ _POR_PAGINA: list[tuple[str, list]] = [
 for _t in TEMPORADAS:
     _POR_PAGINA.append((pagina_rsssf(_t), [(r"(?m)^[ \t]*Final Table\b[^\n]*$", "Table:",
                                            "\"Final Table (First Stage)\" é o título da tabela, não uma fase nova")]))
+# 1977: o "Losers Group" da Segunda fase (os 6 piores da 1ª fase; devolve 1 clube à fase final) é um nível abaixo do grupo
+# dos vencedores, como a Repescagem (D-294): os eliminados do grupo dos vencedores ficam do 5º ao 9º (RC5-491)
+_POR_PAGINA.append(("es1977.htm", [(r"(?m)^Losers Group[ \t]*$", "Repescagem", "o grupo dos perdedores é a repescagem")]))
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)
 

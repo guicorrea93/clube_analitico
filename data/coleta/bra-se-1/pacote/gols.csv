@@ -583,68 +583,183 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0024,Boca Júnior-SE,Jackson,90,,normal,RSSSF
 2006-0024,Guarany-SE,André Veiga,10,,normal,RSSSF
 2006-0024,Guarany-SE,Nilson,84,,normal,RSSSF
-2006-0026,Confiança,Edvan,28,,normal,RSSSF
-2006-0026,Confiança,Lima,77,,normal,RSSSF
-2006-0026,Amadense,Ramón,42,,normal,RSSSF
-2006-0027,Sergipe,Harley,41,,normal,RSSSF
-2006-0027,Sergipe,Chicão,62,,normal,RSSSF
-2006-0027,Sergipe,Alex Paulista,93,,normal,RSSSF
-2006-0028,Olímpico-SE,Hamilcar,58,,normal,RSSSF
-2006-0029,Riachuelo-SE,Kebinho,47,,normal,RSSSF
-2006-0029,Pirambu,Marcel,31,,normal,RSSSF
-2006-0029,Pirambu,Gil,59,,normal,RSSSF
-2006-0030,Itabaiana,Marcos Neves,6,,normal,RSSSF
-2006-0030,Itabaiana,Tinho,84,,normal,RSSSF
-2006-0030,Itabaiana,Cley,85,,normal,RSSSF
-2006-0031,Guarany-SE,Kiko,78,,normal,RSSSF
-2006-0031,Itabaiana,Hailton,45,,normal,RSSSF
-2006-0031,Itabaiana,Hailton,69,,normal,RSSSF
-2006-0033,Itabaiana,Hailton,5,,normal,RSSSF
-2006-0033,Itabaiana,Marcos Neves,30,,normal,RSSSF
-2006-0033,Itabaiana,Marcos Neves,48,,normal,RSSSF
-2006-0033,Riachuelo-SE,Esquerdinha,26,,normal,RSSSF
-2006-0033,Riachuelo-SE,Nailton,69,,normal,RSSSF
-2006-0034,Pirambu,Marcel,29,,normal,RSSSF
-2006-0034,Pirambu,Adeoçica,48,,normal,RSSSF
-2006-0034,Pirambu,Marcel,62,,normal,RSSSF
-2006-0034,Olímpico-SE,Hamilcar,52,,normal,RSSSF
-2006-0034,Olímpico-SE,Rogério,65,,normal,RSSSF
-2006-0036,Guarany-SE,Marcelo Soares,88,,normal,RSSSF
-2006-0036,Amadense,Ercílio,87,,normal,RSSSF
-2006-0038,Confiança,Nenem,45,,normal,RSSSF
-2006-0038,Confiança,Lima,83,,normal,RSSSF
-2006-0039,Sergipe,Alex Paulista,60,,normal,RSSSF
-2006-0039,Guarany-SE,André,23,,normal,RSSSF
-2006-0040,Olímpico-SE,Bimba,32,,normal,RSSSF
-2006-0040,Olímpico-SE,Bimba,35,,normal,RSSSF
-2006-0040,Olímpico-SE,Bimba,60,,normal,RSSSF
-2006-0040,Olímpico-SE,Guto,68,,normal,RSSSF
-2006-0040,Olímpico-SE,Guto,80,,normal,RSSSF
-2006-0041,Pirambu,Saci,7,,normal,RSSSF
-2006-0041,Pirambu,Luciano,14,,normal,RSSSF
-2006-0041,Pirambu,Luciano,21,,normal,RSSSF
-2006-0041,Pirambu,Luciano,26,,normal,RSSSF
-2006-0041,Pirambu,Luciano,53,,normal,RSSSF
-2006-0041,Pirambu,Marcos Bala,37,,normal,RSSSF
-2006-0041,Pirambu,Marcos Bala,50,,normal,RSSSF
-2006-0041,Riachuelo-SE,Didi,81,,normal,RSSSF
-2006-0044,Lagartense,Eduardo,42,,normal,RSSSF
-2006-0046,Confiança,Marcelinho,13,,normal,RSSSF
-2006-0047,Boca Júnior-SE,Glaucio,42,,normal,RSSSF
-2006-0047,Boca Júnior-SE,Claudio,84,,normal,RSSSF
-2006-0047,Itabaiana,Clai,90,,normal,RSSSF
-2006-0048,Guarany-SE,Cleber,13,,normal,RSSSF
-2006-0048,Guarany-SE,André,67,,normal,RSSSF
-2006-0048,Guarany-SE,André,81,,normal,RSSSF
-2006-0048,Lagartense,Givanildo,36,,normal,RSSSF
-2006-0049,Amadense,Boguito,90,,normal,RSSSF
-2006-0049,Riachuelo-SE,Kebinho,17,,normal,RSSSF
-2006-0050,Sergipe,Marcelo Se,20,,normal,RSSSF
-2006-0050,Sergipe,Alex Paulista,28,,normal,RSSSF
-2006-0050,Sergipe,Alex Paulista,44,,normal,RSSSF
-2006-0050,Sergipe,Alex Paulista,52,,normal,RSSSF
-2006-0050,Olímpico-SE,Bimba,50,,normal,RSSSF
-2006-0050,Olímpico-SE,Guto,69,,normal,RSSSF
+2006-0026,Lagartense,Jorge Cruz,69,,normal,RSSSF
+2006-0027,Itabaiana,Tinho,29,,normal,RSSSF
+2006-0027,Itabaiana,Tinho,39,,normal,RSSSF
+2006-0027,Itabaiana,Hailton,75,,normal,RSSSF
+2006-0028,Olímpico-SE,Adalberto,28,,normal,RSSSF
+2006-0028,Olímpico-SE,Bimba,34,,normal,RSSSF
+2006-0028,Pirambu,Ednaldo,22,,normal,RSSSF
+2006-0028,Pirambu,Luciano,24,,normal,RSSSF
+2006-0028,Pirambu,Marcel,79,,normal,RSSSF
+2006-0028,Pirambu,Fabian,86,,normal,RSSSF
+2006-0029,Sergipe,Almir,48,,normal,RSSSF
+2006-0029,Sergipe,Alex,86,,normal,RSSSF
+2006-0029,Boca Júnior-SE,Jackson,63,,normal,RSSSF
+2006-0030,Amadense,Aldsson,65,,normal,RSSSF
+2006-0031,Confiança,Edvan,28,,normal,RSSSF
+2006-0031,Confiança,Lima,77,,normal,RSSSF
+2006-0031,Amadense,Ramón,42,,normal,RSSSF
+2006-0032,Sergipe,Harley,41,,normal,RSSSF
+2006-0032,Sergipe,Chicão,62,,normal,RSSSF
+2006-0032,Sergipe,Alex Paulista,93,,normal,RSSSF
+2006-0033,Olímpico-SE,Hamilcar,58,,normal,RSSSF
+2006-0034,Riachuelo-SE,Kebinho,47,,normal,RSSSF
+2006-0034,Pirambu,Marcel,31,,normal,RSSSF
+2006-0034,Pirambu,Gil,59,,normal,RSSSF
+2006-0035,Itabaiana,Marcos Neves,6,,normal,RSSSF
+2006-0035,Itabaiana,Tinho,84,,normal,RSSSF
+2006-0035,Itabaiana,Cley,85,,normal,RSSSF
+2006-0036,Sergipe,Toninho,16,,normal,RSSSF
+2006-0036,Confiança,Kemps,5,,normal,RSSSF
+2006-0037,Amadense,Dagil,5,,normal,RSSSF
+2006-0037,Olímpico-SE,Chacal,1,,normal,RSSSF
+2006-0037,Olímpico-SE,Chacal,75,,normal,RSSSF
+2006-0038,Guarany-SE,Alex,26,,normal,RSSSF
+2006-0038,Guarany-SE,Cleber,47,,normal,RSSSF
+2006-0038,Guarany-SE,Juninho Paraíba,88,,normal,RSSSF
+2006-0039,Lagartense,Nem,10,,normal,RSSSF
+2006-0039,Lagartense,Jorge Alberto,14,,normal,RSSSF
+2006-0039,Lagartense,Jorge Cruz,31,,normal,RSSSF
+2006-0039,Lagartense,Alex,43,,normal,RSSSF
+2006-0039,Lagartense,Robinho,53,,normal,RSSSF
+2006-0039,Lagartense,Adriano,89,,normal,RSSSF
+2006-0040,Pirambu,Marcel,37,,normal,RSSSF
+2006-0040,Pirambu,Romildo,71,,normal,RSSSF
+2006-0041,Confiança,Marcio Carioca,5,,normal,RSSSF
+2006-0041,Confiança,Nenen,75,,normal,RSSSF
+2006-0041,Pirambu,Ednaldo,35,,normal,RSSSF
+2006-0042,Itabaiana,Victor,57,,normal,RSSSF
+2006-0042,Itabaiana,Hailton,77,,normal,RSSSF
+2006-0043,Lagartense,Nem,39,,normal,RSSSF
+2006-0043,Lagartense,Dê,83,,normal,RSSSF
+2006-0043,Guarany-SE,Weuler,22,,normal,RSSSF
+2006-0044,Riachuelo-SE,Esquerdinha,49,,normal,RSSSF
+2006-0044,Riachuelo-SE,Esquerdinha,90,,normal,RSSSF
+2006-0044,Amadense,Valdir,13,,normal,RSSSF
+2006-0044,Amadense,Leão,57,,normal,RSSSF
+2006-0044,Amadense,Sidnei,71,,normal,RSSSF
+2006-0045,Sergipe,Sena,58,,normal,RSSSF
+2006-0046,Olímpico-SE,Hamilcar,32,,normal,RSSSF
+2006-0046,Olímpico-SE,Bimba,83,,normal,RSSSF
+2006-0046,Confiança,Nenen,45,,normal,RSSSF
+2006-0047,Sergipe,Mica,44,,normal,RSSSF
+2006-0048,Amadense,Boguito,42,,normal,RSSSF
+2006-0048,Amadense,Geovani,88,,normal,RSSSF
+2006-0048,Amadense,Valdir,90,,normal,RSSSF
+2006-0049,Guarany-SE,Kiko,78,,normal,RSSSF
+2006-0049,Itabaiana,Hailton,45,,normal,RSSSF
+2006-0049,Itabaiana,Hailton,69,,normal,RSSSF
+2006-0050,Pirambu,Fabian,10,,normal,RSSSF
+2006-0050,Pirambu,Ednaldo,40,,normal,RSSSF
+2006-0050,Pirambu,Biro,83,,normal,RSSSF
+2006-0051,Confiança,Belo,51,,normal,RSSSF
+2006-0051,Confiança,Alisson,79,,normal,RSSSF
+2006-0051,Confiança,Lima,89,,normal,RSSSF
+2006-0052,Pirambu,Marcel,48,,normal,RSSSF
+2006-0052,Pirambu,Saci,79,,normal,RSSSF
+2006-0052,Guarany-SE,André,13,,normal,RSSSF
+2006-0053,Itabaiana,Clay,61,,normal,RSSSF
+2006-0055,Riachuelo-SE,Nailton,30,,normal,RSSSF
+2006-0055,Olímpico-SE,Jeorge,67,,normal,RSSSF
+2006-0055,Olímpico-SE,Adalberto,70,,normal,RSSSF
+2006-0056,Itabaiana,Hailton,51,,normal,RSSSF
+2006-0056,Itabaiana,Victor,82,,normal,RSSSF
+2006-0056,Confiança,Edvan,8,,normal,RSSSF
+2006-0057,Lagartense,Jadson,31,,normal,RSSSF
+2006-0057,Pirambu,Fabian,74,,normal,RSSSF
+2006-0058,Riachuelo-SE,Nailton,20,,normal,RSSSF
+2006-0058,Riachuelo-SE,Zé Roberto,33,,normal,RSSSF
+2006-0059,Guarany-SE,Fernandinho,87,,normal,RSSSF
+2006-0059,Olímpico-SE,Adalberto,60,,normal,RSSSF
+2006-0059,Olímpico-SE,Alessandro,89,,normal,RSSSF
+2006-0060,Sergipe,Alex Paulista,61,,normal,RSSSF
+2006-0061,Confiança,Osmar,47,,normal,RSSSF
+2006-0061,Confiança,Adriano,55,,normal,RSSSF
+2006-0061,Confiança,Marcelinho,85,,normal,RSSSF
+2006-0061,Guarany-SE,Alex,6,,normal,RSSSF
+2006-0062,Amadense,Dagil,5,,normal,RSSSF
+2006-0062,Amadense,Dagil,45,,normal,RSSSF
+2006-0062,Boca Júnior-SE,Alan,60,,normal,RSSSF
+2006-0063,Pirambu,Mazinho,43,,normal,RSSSF
+2006-0063,Pirambu,Fabian,68,,normal,RSSSF
+2006-0063,Pirambu,Adoçica,83,,normal,RSSSF
+2006-0063,Sergipe,Harley,31,,normal,RSSSF
+2006-0064,Olímpico-SE,Bimba,3,,normal,RSSSF
+2006-0064,Olímpico-SE,Bimba,24,,normal,RSSSF
+2006-0064,Itabaiana,Hailton,20,,normal,RSSSF
+2006-0064,Itabaiana,Hailton,26,,normal,RSSSF
+2006-0066,Riachuelo-SE,Nailton,11,,normal,RSSSF
+2006-0066,Confiança,Edvan,15,,normal,RSSSF
+2006-0066,Confiança,Lima,22,,normal,RSSSF
+2006-0067,Lagartense,Preto,27,,normal,RSSSF
+2006-0067,Lagartense,Raulino,47,,normal,RSSSF
+2006-0067,Lagartense,Eduardo,58,,normal,RSSSF
+2006-0067,Lagartense,André Saúde,65,,normal,RSSSF
+2006-0068,Sergipe,Alex Paulista,26,,normal,RSSSF
+2006-0068,Sergipe,Alex Paulista,70,,normal,RSSSF
+2006-0068,Sergipe,Daniel,54,,normal,RSSSF
+2006-0068,Itabaiana,Tinho,51,,normal,RSSSF
+2006-0068,Itabaiana,Clay,82,,normal,RSSSF
+2006-0069,Amadense,Alex,16,,normal,RSSSF
+2006-0069,Amadense,Dagil,55,,normal,RSSSF
+2006-0069,Pirambu,Marcel,10,,normal,RSSSF
+2006-0070,Guarany-SE,André,58,,normal,RSSSF
+2006-0070,Guarany-SE,Carlinhos,78,,normal,RSSSF
+2006-0070,Boca Júnior-SE,Jackosn,17,,normal,RSSSF
+2006-0070,Boca Júnior-SE,Alan,70,,normal,RSSSF
+2006-0072,Itabaiana,Hailton,5,,normal,RSSSF
+2006-0072,Itabaiana,Marcos Neves,30,,normal,RSSSF
+2006-0072,Itabaiana,Marcos Neves,48,,normal,RSSSF
+2006-0072,Riachuelo-SE,Esquerdinha,26,,normal,RSSSF
+2006-0072,Riachuelo-SE,Nailton,69,,normal,RSSSF
+2006-0073,Pirambu,Marcel,29,,normal,RSSSF
+2006-0073,Pirambu,Adeoçica,48,,normal,RSSSF
+2006-0073,Pirambu,Marcel,62,,normal,RSSSF
+2006-0073,Olímpico-SE,Hamilcar,52,,normal,RSSSF
+2006-0073,Olímpico-SE,Rogério,65,,normal,RSSSF
+2006-0075,Guarany-SE,Marcelo Soares,88,,normal,RSSSF
+2006-0075,Amadense,Ercílio,87,,normal,RSSSF
+2006-0077,Confiança,Nenem,45,,normal,RSSSF
+2006-0077,Confiança,Lima,83,,normal,RSSSF
+2006-0078,Sergipe,Alex Paulista,60,,normal,RSSSF
+2006-0078,Guarany-SE,André,23,,normal,RSSSF
+2006-0079,Olímpico-SE,Bimba,32,,normal,RSSSF
+2006-0079,Olímpico-SE,Bimba,35,,normal,RSSSF
+2006-0079,Olímpico-SE,Bimba,60,,normal,RSSSF
+2006-0079,Olímpico-SE,Guto,68,,normal,RSSSF
+2006-0079,Olímpico-SE,Guto,80,,normal,RSSSF
+2006-0080,Pirambu,Saci,7,,normal,RSSSF
+2006-0080,Pirambu,Luciano,14,,normal,RSSSF
+2006-0080,Pirambu,Luciano,21,,normal,RSSSF
+2006-0080,Pirambu,Luciano,26,,normal,RSSSF
+2006-0080,Pirambu,Luciano,53,,normal,RSSSF
+2006-0080,Pirambu,Marcos Bala,37,,normal,RSSSF
+2006-0080,Pirambu,Marcos Bala,50,,normal,RSSSF
+2006-0080,Riachuelo-SE,Didi,81,,normal,RSSSF
+2006-0082,Olímpico-SE,Cebi,8,,normal,RSSSF
+2006-0082,Olímpico-SE,Bimba,36,,normal,RSSSF
+2006-0082,Amadense,Adroaldo,9,,normal,RSSSF
+2006-0083,Riachuelo-SE,Nailton,21,,normal,RSSSF
+2006-0083,Riachuelo-SE,Everaldo,53,,normal,RSSSF
+2006-0083,Riachuelo-SE,Didi,90,,normal,RSSSF
+2006-0084,Lagartense,Eduardo,42,,normal,RSSSF
+2006-0086,Confiança,Marcelinho,13,,normal,RSSSF
+2006-0087,Boca Júnior-SE,Glaucio,42,,normal,RSSSF
+2006-0087,Boca Júnior-SE,Claudio,84,,normal,RSSSF
+2006-0087,Itabaiana,Clai,90,,normal,RSSSF
+2006-0088,Guarany-SE,Cleber,13,,normal,RSSSF
+2006-0088,Guarany-SE,André,67,,normal,RSSSF
+2006-0088,Guarany-SE,André,81,,normal,RSSSF
+2006-0088,Lagartense,Givanildo,36,,normal,RSSSF
+2006-0089,Amadense,Boguito,90,,normal,RSSSF
+2006-0089,Riachuelo-SE,Kebinho,17,,normal,RSSSF
+2006-0090,Sergipe,Marcelo Se,20,,normal,RSSSF
+2006-0090,Sergipe,Alex Paulista,28,,normal,RSSSF
+2006-0090,Sergipe,Alex Paulista,44,,normal,RSSSF
+2006-0090,Sergipe,Alex Paulista,52,,normal,RSSSF
+2006-0090,Olímpico-SE,Bimba,50,,normal,RSSSF
+2006-0090,Olímpico-SE,Guto,69,,normal,RSSSF
 2009-0001,Confiança,Cristiano Alagoano,,,normal,RSSSF
 2009-0001,Confiança,Cristiano Alagoano,,,normal,RSSSF
 2009-0001,Confiança,Ivison,,,normal,RSSSF

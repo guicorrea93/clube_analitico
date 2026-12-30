@@ -101,7 +101,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2003 | RSSSF + ogol | 14 | 213 (213) | 631 | 78 | 2 / 3 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 10 | 122 (122) | 325 | 165 | 0 / 6 | Confiança | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 10 | 90 (90) | 273 | 14 | 0 / 1 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF | 10 | 50 (0) | 139 | 131 | 0 / 1 | Pirambu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF | 10 | 90 (0) | 251 | 246 | 0 / 1 | Pirambu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 10 | 102 (102) | 260 | 0 | 3 / 0 | América-SE | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 10 | 102 (102) | 300 | 0 | 0 / 3 | Confiança | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 10 | 104 (104) | 276 | 270 | 1 / 2 | Confiança | RSSSF (classificação geral publicada) |
@@ -1277,16 +1277,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 2006
 
-- tabela publicada x jogos — Fase única / -: Pirambu tabela [18, 12, 2, 4, 37, 18] jogos [10, 6, 2, 2, 20, 10] — a tabela conta 18 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Confiança tabela [18, 11, 3, 4, 33, 14] jogos [10, 7, 2, 1, 20, 5] — a tabela conta 18 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Sergipe tabela [18, 10, 6, 2, 30, 18] jogos [10, 5, 4, 1, 20, 11] — a tabela conta 18 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Itabaiana tabela [18, 10, 3, 5, 29, 19] jogos [11, 6, 2, 3, 17, 11] — a tabela conta 18 jogos e as fontes trazem 11
-- tabela publicada x jogos — Fase única / -: Lagartense tabela [18, 7, 6, 5, 22, 17] jogos [10, 3, 4, 3, 9, 12] — a tabela conta 18 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Olímpico-SE tabela [18, 8, 2, 8, 28, 30] jogos [10, 4, 1, 5, 16, 15] — a tabela conta 18 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Amadense tabela [18, 6, 4, 8, 21, 24] jogos [10, 1, 4, 5, 9, 16] — a tabela conta 18 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Guarany-SE tabela [18, 3, 5, 10, 21, 30] jogos [10, 2, 4, 4, 12, 15] — a tabela conta 18 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase única / -: Riachuelo-SE tabela [18, 2, 4, 12, 18, 39] jogos [9, 0, 3, 6, 9, 25] — a tabela conta 18 jogos e as fontes trazem 9
-- tabela publicada x jogos — Fase única / -: Boca Júnior-SE tabela [18, 1, 5, 12, 11, 41] jogos [10, 1, 4, 5, 7, 19] — a tabela conta 18 jogos e as fontes trazem 10
+- tabela publicada x jogos — Fase única / -: Pirambu tabela [18, 12, 2, 4, 37, 18] jogos [18, 11, 3, 4, 37, 19] — há jogo do clube sem conferência no ogol
+- tabela publicada x jogos — Fase única / -: Lagartense tabela [18, 7, 6, 5, 22, 17] jogos [18, 7, 7, 4, 23, 17] — há jogo do clube sem conferência no ogol
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Olimpico
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Olímpico
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Pirambu

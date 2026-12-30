@@ -347,6 +347,11 @@ _POR_PAGINA: list[tuple[str, list]] = [
     # punição vai na coluna entre J e V, como nas outras páginas com pontos perdidos (RC5-288)
     ("se2015.htm", [(r"^(5\.Coritiba[ \t]+10)([ \t]+0[ \t]+0[ \t]+10[ \t]+5-35[ \t]+-3)\b", r"\1  -3\2",
                      "punição de 3 pontos do Coritiba na coluna entre J e V")]),
+    # 2006: o placar das rodadas 6 a 14 vem com o travessão do Windows-1252 ("1\x960"), e o colchete dos autores do Olímpico
+    # 2-1 Amadense ("[Cebi 8´, Bimba 36´; Adroaldo 9´;") continua na mesma linha com o Riachuelo 3-0 Guarany da rodada 17:
+    # 40 dos 90 jogos ficavam de fora (RC5-505)
+    ("se2006.htm", [(r"(\d)[ \t]*[\x96\u2013][ \t]*(\d)", r"\1-\2", "placar com o travessão do Windows-1252"),
+                    (r"(Adroaldo 9´;)[ \t]*$", r"\1]", "colchete dos autores sem o \"]\" antes do jogo de baixo")]),
     # 1999: o Sergipe 1-0 Itabaiana Coritiba de 02/05 aparece duas vezes, como final da 2ª fase e como ida da final do 1º
     # estágio, as duas sem data ("May 2nd:", que o leitor não lê): o jogo é um só, na final do estágio (D-265, RC5-450)
     ("se1999.htm", [(r"(?m)^Final:[ \t]*\r?\nMay 2nd:[ \t]*\r?\nSergipe 1-0 Itabaiana Coritiba[ \t]*\r?\n", "Final:\n",

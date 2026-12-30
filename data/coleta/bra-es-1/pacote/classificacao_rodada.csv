@@ -315,6 +315,168 @@ temporada,fase,rodada,clube,posicao,pontos,jogos,vitorias,empates,derrotas,gols_
 1977,Primeira fase,13,Industrial-ES,12,7,13,1,5,7,5,18,meio
 1977,Primeira fase,13,III de Maio,13,6,13,1,4,8,5,22,meio
 1977,Primeira fase,13,CEUNES,14,4,13,1,2,10,5,25,meio
+1977,Segunda fase,1,Vitória-ES,1,2,1,1,0,0,3,0,meio
+1977,Segunda fase,1,Rio Branco-ES,2,2,1,1,0,0,2,1,meio
+1977,Segunda fase,1,Santo Antônio-ES,3,1,1,0,1,0,1,1,meio
+1977,Segunda fase,1,Veneciano,4,1,1,0,1,0,1,1,meio
+1977,Segunda fase,1,Desportiva-ES,5,1,1,0,1,0,0,0,meio
+1977,Segunda fase,1,Guarapari,6,1,1,0,1,0,0,0,meio
+1977,Segunda fase,1,Estrela do Norte,7,0,1,0,0,1,1,2,meio
+1977,Segunda fase,1,São Mateus,8,0,1,0,0,1,0,3,meio
+1977,Segunda fase,2,Vitória-ES,1,3,2,1,1,0,3,0,meio
+1977,Segunda fase,2,Rio Branco-ES,2,3,2,1,1,0,2,1,meio
+1977,Segunda fase,2,Desportiva-ES,3,3,2,1,1,0,1,0,meio
+1977,Segunda fase,2,Veneciano,4,2,2,0,2,0,1,1,meio
+1977,Segunda fase,2,Guarapari,5,2,2,0,2,0,0,0,meio
+1977,Segunda fase,2,Estrela do Norte,6,1,2,0,1,1,2,3,meio
+1977,Segunda fase,2,Santo Antônio-ES,7,1,2,0,1,1,1,2,meio
+1977,Segunda fase,2,São Mateus,8,1,2,0,1,1,1,4,meio
+1977,Segunda fase,3,Desportiva-ES,1,5,3,2,1,0,3,0,meio
+1977,Segunda fase,3,Rio Branco-ES,2,5,3,2,1,0,4,2,meio
+1977,Segunda fase,3,Santo Antônio-ES,3,3,3,1,1,1,5,2,meio
+1977,Segunda fase,3,Vitória-ES,4,3,3,1,1,1,4,2,meio
+1977,Segunda fase,3,Guarapari,5,3,3,0,3,0,1,1,meio
+1977,Segunda fase,3,Estrela do Norte,6,2,3,0,2,1,3,4,meio
+1977,Segunda fase,3,Veneciano,7,2,3,0,2,1,1,3,meio
+1977,Segunda fase,3,São Mateus,8,1,3,0,1,2,1,8,meio
+1977,Segunda fase,4,Rio Branco-ES,1,7,4,3,1,0,6,2,meio
+1977,Segunda fase,4,Desportiva-ES,2,6,4,2,2,0,3,0,meio
+1977,Segunda fase,4,Guarapari,3,5,4,1,3,0,2,1,meio
+1977,Segunda fase,4,Vitória-ES,4,4,4,1,2,1,4,2,meio
+1977,Segunda fase,4,Estrela do Norte,5,4,4,1,2,1,5,4,meio
+1977,Segunda fase,4,Santo Antônio-ES,6,3,4,1,1,2,5,4,meio
+1977,Segunda fase,4,Veneciano,7,2,4,0,2,2,1,4,meio
+1977,Segunda fase,4,São Mateus,8,1,4,0,1,3,1,10,meio
+1977,Segunda fase,5,Desportiva-ES,1,8,5,3,2,0,6,1,meio
+1977,Segunda fase,5,Rio Branco-ES,2,8,5,3,2,0,7,3,meio
+1977,Segunda fase,5,Estrela do Norte,3,6,5,2,2,1,6,4,meio
+1977,Segunda fase,5,Santo Antônio-ES,4,5,5,2,1,2,10,5,meio
+1977,Segunda fase,5,Guarapari,5,5,5,1,3,1,3,6,meio
+1977,Segunda fase,5,Vitória-ES,6,4,5,1,2,2,4,3,meio
+1977,Segunda fase,5,Veneciano,7,3,5,0,3,2,2,5,meio
+1977,Segunda fase,5,São Mateus,8,1,5,0,1,4,2,13,meio
+1977,Segunda fase,6,Desportiva-ES,1,10,6,4,2,0,9,2,meio
+1977,Segunda fase,6,Rio Branco-ES,2,10,6,4,2,0,9,4,meio
+1977,Segunda fase,6,Guarapari,3,7,6,2,3,1,4,6,meio
+1977,Segunda fase,6,Estrela do Norte,4,6,6,2,2,2,7,7,meio
+1977,Segunda fase,6,Santo Antônio-ES,5,5,6,2,1,3,11,7,meio
+1977,Segunda fase,6,Vitória-ES,6,4,6,1,2,3,4,4,meio
+1977,Segunda fase,6,Veneciano,7,4,6,0,4,2,3,6,meio
+1977,Segunda fase,6,São Mateus,8,2,6,0,2,4,3,14,meio
+1977,Segunda fase,7,Desportiva-ES,1,12,7,5,2,0,10,2,meio
+1977,Segunda fase,7,Rio Branco-ES,2,10,7,4,2,1,9,5,meio
+1977,Segunda fase,7,Santo Antônio-ES,3,7,7,3,1,3,12,7,meio
+1977,Segunda fase,7,Estrela do Norte,4,7,7,2,3,2,8,8,meio
+1977,Segunda fase,7,Guarapari,5,7,7,2,3,2,4,7,meio
+1977,Segunda fase,7,Veneciano,6,5,7,0,5,2,4,7,meio
+1977,Segunda fase,7,Vitória-ES,7,4,7,1,2,4,4,5,meio
+1977,Segunda fase,7,São Mateus,8,4,7,1,2,4,4,14,meio
+1977,Segunda fase,8,Desportiva-ES,1,14,8,6,2,0,12,2,meio
+1977,Segunda fase,8,Rio Branco-ES,2,11,8,4,3,1,9,5,meio
+1977,Segunda fase,8,Estrela do Norte,3,9,8,3,3,2,9,8,meio
+1977,Segunda fase,8,Guarapari,4,8,8,2,4,2,4,7,meio
+1977,Segunda fase,8,Santo Antônio-ES,5,7,8,3,1,4,12,9,meio
+1977,Segunda fase,8,Vitória-ES,6,6,8,2,2,4,5,5,meio
+1977,Segunda fase,8,Veneciano,7,5,8,0,5,3,4,8,meio
+1977,Segunda fase,8,São Mateus,8,4,8,1,2,5,4,15,meio
+1977,Segunda fase,9,Desportiva-ES,1,16,9,7,2,0,15,3,meio
+1977,Segunda fase,9,Estrela do Norte,2,11,9,4,3,2,12,9,meio
+1977,Segunda fase,9,Rio Branco-ES,3,11,9,4,3,2,10,8,meio
+1977,Segunda fase,9,Santo Antônio-ES,4,9,9,4,1,4,13,9,meio
+1977,Segunda fase,9,Guarapari,5,8,9,2,4,3,5,10,meio
+1977,Segunda fase,9,Vitória-ES,6,7,9,2,3,4,5,5,meio
+1977,Segunda fase,9,São Mateus,7,5,9,1,3,5,4,15,meio
+1977,Segunda fase,9,Veneciano,8,5,9,0,5,4,4,9,meio
+1977,Segunda fase,10,Desportiva-ES,1,17,10,7,3,0,15,3,meio
+1977,Segunda fase,10,Estrela do Norte,2,13,10,5,3,2,14,9,meio
+1977,Segunda fase,10,Rio Branco-ES,3,13,10,5,3,2,12,8,meio
+1977,Segunda fase,10,Guarapari,4,10,10,3,4,3,6,10,meio
+1977,Segunda fase,10,Santo Antônio-ES,5,9,10,4,1,5,13,11,meio
+1977,Segunda fase,10,Vitória-ES,6,8,10,2,4,4,5,5,meio
+1977,Segunda fase,10,São Mateus,7,5,10,1,3,6,4,17,meio
+1977,Segunda fase,10,Veneciano,8,5,10,0,5,5,4,10,meio
+1977,Segunda fase,11,Desportiva-ES,1,18,11,7,4,0,16,4,meio
+1977,Segunda fase,11,Rio Branco-ES,2,14,11,5,4,2,13,9,meio
+1977,Segunda fase,11,Estrela do Norte,3,13,11,5,3,3,14,10,meio
+1977,Segunda fase,11,Guarapari,4,11,11,3,5,3,6,10,meio
+1977,Segunda fase,11,Santo Antônio-ES,5,10,11,4,2,5,13,11,meio
+1977,Segunda fase,11,Vitória-ES,6,10,11,3,4,4,6,5,meio
+1977,Segunda fase,11,São Mateus,7,6,11,1,4,6,5,18,meio
+1977,Segunda fase,11,Veneciano,8,6,11,0,6,5,5,11,meio
+1977,Segunda fase,12,Desportiva-ES,1,20,12,8,4,0,17,4,meio
+1977,Segunda fase,12,Estrela do Norte,2,14,12,5,4,3,14,10,meio
+1977,Segunda fase,12,Rio Branco-ES,3,14,12,5,4,3,13,10,meio
+1977,Segunda fase,12,Vitória-ES,4,12,12,4,4,4,7,5,meio
+1977,Segunda fase,12,Guarapari,5,12,12,3,6,3,6,10,meio
+1977,Segunda fase,12,Santo Antônio-ES,6,10,12,4,2,6,14,14,meio
+1977,Segunda fase,12,São Mateus,7,8,12,2,4,6,8,19,meio
+1977,Segunda fase,12,Veneciano,8,6,12,0,6,6,5,12,meio
+1977,Segunda fase,13,Desportiva-ES,1,22,13,9,4,0,18,4,meio
+1977,Segunda fase,13,Estrela do Norte,2,14,13,5,4,4,14,11,meio
+1977,Segunda fase,13,Rio Branco-ES,3,14,13,5,4,4,13,12,meio
+1977,Segunda fase,13,Guarapari,4,14,13,4,6,3,7,10,meio
+1977,Segunda fase,13,Santo Antônio-ES,5,12,13,5,2,6,16,14,meio
+1977,Segunda fase,13,Vitória-ES,6,12,13,4,4,5,7,6,meio
+1977,Segunda fase,13,São Mateus,7,10,13,3,4,6,9,19,meio
+1977,Segunda fase,13,Veneciano,8,6,13,0,6,7,5,13,meio
+1977,Segunda fase,14,Desportiva-ES,1,22,14,9,4,1,18,5,meio
+1977,Segunda fase,14,Estrela do Norte,2,16,14,6,4,4,16,11,meio
+1977,Segunda fase,14,Rio Branco-ES,3,16,14,6,4,4,14,12,meio
+1977,Segunda fase,14,Guarapari,4,16,14,5,6,3,10,10,meio
+1977,Segunda fase,14,Santo Antônio-ES,5,13,14,5,3,6,19,17,meio
+1977,Segunda fase,14,Vitória-ES,6,13,14,4,5,5,10,9,meio
+1977,Segunda fase,14,São Mateus,7,10,14,3,4,7,9,22,meio
+1977,Segunda fase,14,Veneciano,8,6,14,0,6,8,5,15,meio
+1977,Repescagem,1,III de Maio,1,2,1,1,0,0,2,0,meio
+1977,Repescagem,1,Industrial-ES,2,2,1,1,0,0,1,0,meio
+1977,Repescagem,1,Caxias-ES,3,0,0,0,0,0,0,0,meio
+1977,Repescagem,1,Santos de Barra de São Francisco,4,0,1,0,0,1,0,1,meio
+1977,Repescagem,1,Leão de São Marcos,5,0,1,0,0,1,0,2,meio
+1977,Repescagem,2,Industrial-ES,1,3,2,1,1,0,2,1,meio
+1977,Repescagem,2,III de Maio,2,2,1,1,0,0,2,0,meio
+1977,Repescagem,2,Santos de Barra de São Francisco,3,2,2,1,0,1,2,1,meio
+1977,Repescagem,2,Leão de São Marcos,4,1,2,0,1,1,1,3,meio
+1977,Repescagem,2,Caxias-ES,5,0,1,0,0,1,0,2,meio
+1977,Repescagem,3,Industrial-ES,1,5,3,2,1,0,6,1,meio
+1977,Repescagem,3,Santos de Barra de São Francisco,2,2,2,1,0,1,2,1,meio
+1977,Repescagem,3,Caxias-ES,3,2,2,1,0,1,2,3,meio
+1977,Repescagem,3,III de Maio,4,2,2,1,0,1,2,4,meio
+1977,Repescagem,3,Leão de São Marcos,5,1,3,0,1,2,2,5,meio
+1977,Repescagem,4,Industrial-ES,1,5,3,2,1,0,6,1,meio
+1977,Repescagem,4,Santos de Barra de São Francisco,2,3,3,1,1,1,2,1,meio
+1977,Repescagem,4,Caxias-ES,3,3,3,1,1,1,3,4,meio
+1977,Repescagem,4,III de Maio,4,3,3,1,1,1,3,5,meio
+1977,Repescagem,4,Leão de São Marcos,5,2,4,0,2,2,2,5,meio
+1977,Repescagem,5,Industrial-ES,1,6,4,2,2,0,7,2,meio
+1977,Repescagem,5,Santos de Barra de São Francisco,2,5,4,2,1,1,3,1,meio
+1977,Repescagem,5,Caxias-ES,3,4,4,1,2,1,4,5,meio
+1977,Repescagem,5,III de Maio,4,3,4,1,1,2,3,6,meio
+1977,Repescagem,5,Leão de São Marcos,5,2,4,0,2,2,2,5,meio
+1977,Repescagem,6,Industrial-ES,1,8,5,3,2,0,8,2,meio
+1977,Repescagem,6,Santos de Barra de São Francisco,2,5,4,2,1,1,3,1,meio
+1977,Repescagem,6,Caxias-ES,3,5,5,1,3,1,4,5,meio
+1977,Repescagem,6,III de Maio,4,3,5,1,1,3,3,7,meio
+1977,Repescagem,6,Leão de São Marcos,5,3,5,0,3,2,2,5,meio
+1977,Repescagem,7,Industrial-ES,1,8,5,3,2,0,8,2,meio
+1977,Repescagem,7,Santos de Barra de São Francisco,2,6,5,2,2,1,3,1,meio
+1977,Repescagem,7,III de Maio,3,5,6,2,1,3,5,7,meio
+1977,Repescagem,7,Caxias-ES,4,5,6,1,3,2,4,7,meio
+1977,Repescagem,7,Leão de São Marcos,5,4,6,0,4,2,2,5,meio
+1977,Repescagem,8,Industrial-ES,1,10,6,4,2,0,10,3,meio
+1977,Repescagem,8,Santos de Barra de São Francisco,2,8,6,3,2,1,5,2,meio
+1977,Repescagem,8,III de Maio,3,5,7,2,1,4,6,9,meio
+1977,Repescagem,8,Caxias-ES,4,5,7,1,3,3,5,9,meio
+1977,Repescagem,8,Leão de São Marcos,5,4,6,0,4,2,2,5,meio
+1977,Repescagem,9,Industrial-ES,1,11,7,4,3,0,10,3,meio
+1977,Repescagem,9,Santos de Barra de São Francisco,2,10,7,4,2,1,8,3,meio
+1977,Repescagem,9,III de Maio,3,5,7,2,1,4,6,9,meio
+1977,Repescagem,9,Caxias-ES,4,5,8,1,3,4,6,12,meio
+1977,Repescagem,9,Leão de São Marcos,5,5,7,0,5,2,2,5,meio
+1977,Repescagem,10,Industrial-ES,1,12,8,4,4,0,10,3,meio
+1977,Repescagem,10,Santos de Barra de São Francisco,2,11,8,4,3,1,8,3,meio
+1977,Repescagem,10,Leão de São Marcos,3,7,8,1,5,2,3,5,meio
+1977,Repescagem,10,III de Maio,4,5,8,2,1,5,6,10,meio
+1977,Repescagem,10,Caxias-ES,5,5,8,1,3,4,6,12,meio
 1977,Fase final,1,Desportiva-ES,1,2,1,1,0,0,1,0,meio
 1977,Fase final,1,Estrela do Norte,2,1,1,0,1,0,0,0,meio
 1977,Fase final,1,Rio Branco-ES,3,1,1,0,1,0,0,0,meio

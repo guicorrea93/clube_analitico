@@ -4392,3 +4392,28 @@ Criciúma: contam só as quartas, D-295) e MA 2022 Moto Club 3º (sem isento: a 
 
 **partida_id que mudam de jogo (contra 8e11eb4a8):** PE 2014, 2015, 2017, 2018 e 2019 (24: a disputa do 3º lugar com fase
 própria). Teste de carga: OK nas 27.
+
+## Parecer da revisão de 30/12 (2º, Brasil): parte 2, os médios de jogos, o RC5-429 e a D-294 — 30/12/2026
+
+Nenhum campeão ou vice muda nesta parte.
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-429 | feito | os 20 nomes pelo Futebol Nacional dos mesmos jogos (o "sem prova" saiu): GO 2001 Téo, Cacá, Núbio, Nélson Bertolazzi, Clésio; RJ 2003 Alê, Edílson, Éverton Oréquio; BA 2004 Arivélton (`gols._ACENTOS_AUTORES` e, para o "N?lson", o nome inteiro) |
+| D-294, RC5-491 (ES 1977) | feito | o "Losers Group" é a Repescagem (um nível abaixo, fora do alcance): 5º a 9º os eliminados do grupo dos vencedores (Vitória, Guarapari, Santo Antônio, São Mateus, Veneciano), depois os do grupo dos perdedores que não subiram (Leão de São Marcos, Santos de Barra, Caxias, III de Maio) e o Universitário (CEUNES). Dentro de cada bloco a ordem é a da campanha (D-02 A, D-295: sem isento); a página dá a ordem das tabelas dos grupos (Guarapari, Santo Antônio, Vitória...; Santos, Leão, III de Maio, Caxias). **Pergunta:** vale a ordem da tabela de cada grupo? |
+| RC5-505 (SE 2006) | feito | o placar com o travessão do Windows-1252 ("1\x960") e o colchete dos autores sem "]" (que engolia o Riachuelo 3-0 Guarany): 90 jogos, como a página; Sergipe 3º, Riachuelo e Boca Júnior rebaixados. A tabela da página dá ainda 38 pontos ao Pirambu (o pacote, 36) e 27 ao Lagartense (28) |
+| RC5-506 (CE 1928) | feito | "--- ? --- Fortaleza 6-0 Fluminense": a data desconhecida na linha do jogo; o jogo entra, sem data |
+| RC5-507 (RO 2005) | feito | o colchete dos autores do Cruzeiro 0-6 União fechado com ")": entra o Pimentense 1-1 Ji-Paraná de 04/06 |
+| RC5-482 (SE 1954), RC5-483 (SE 1989), RC5-490 (BA 1949, MG 1989, RS 1989, SE 1947) | não feito | a tabela final dessas páginas se parte na leitura (os pontos na frente, colunas de bônus, linhas que não fecham): o conserto é página a página |
+
+### Fechados por falta de prova (D-266)
+
+A regra (D-266): a pendência sem como ser analisada, depois de procurar fontes novas, fecha "sem prova": o pacote fica, o motivo
+e as fontes tentadas ficam escritos aqui, e reabre com fonte nova.
+
+| id | situação | motivo e fontes tentadas |
+|---|---|---|
+| (nenhum aberto) | | o RC5-429, fechado assim na parte 3 do parecer de 30/12, reabriu com o Futebol Nacional e está feito acima |
+
+**partida_id que mudam de jogo (contra b77996571):** ES 1977 (76: a Repescagem na ordem das fases), RO 2005 (6; 1 novo), SE 2006
+(25; 40 novos), CE 1928 (1 novo). Teste de carga: OK nas 27.
