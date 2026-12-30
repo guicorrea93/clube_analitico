@@ -253,6 +253,38 @@ def _csv(arquivo: str, cab: list[str], linhas: list[list]) -> None:
             w.writerow(["" if x is None else x for x in l])
 
 
+# Revisão de 30/12/2026 (parecer, parte 3, item 4): a nota da página em inglês sobre pênaltis e prorrogação ("4-2 pen", "aet",
+# "a.e.t.", "penalties") entrava crua na observação. Traduzida no padrão das outras ligas (per-2 nota_pt, RC5-398; uru-3):
+# "pênaltis 4-2" (os gols do mandante primeiro, como a página) e "com prorrogação"; o resto do texto fica como a página
+# escreve. Sem os pênaltis nas colunas, os da nota vão para elas
+_NOTA_PT = [
+    (r"\(?\b(\d{1,2})-(\d{1,2}) on penalty shootout\)?", r"pênaltis \1-\2"),
+    (r"\baet, (\d{1,2})-(\d{1,2}) pen\b", r"com prorrogação; pênaltis \1-\2"),
+    (r"\b(\d{1,2})-(\d{1,2}) pen \(no extra time(?: played)?\)", r"pênaltis \1-\2 (sem prorrogação)"),
+    (r"^(\S.*?) win (\d{1,2})-(\d{1,2}) on pen\b\.?", r"pênaltis \2-\3, vitória do \1"),
+    (r"\b(\d{1,2})-(\d{1,2}) (?:on )?(?:pen|pens|penalties)\b\.?", r"pênaltis \1-\2"),
+    (r"^(\S.*?) on pen\b\.?$", r"vitória do \1 nos pênaltis"),
+    (r"\s*\(a\.e\.t\.\)", r"; com prorrogação"),
+    (r"\ba\.e\.t\.|\baet\b", r"com prorrogação"),
+    (r"(pênaltis \d{1,2}-\d{1,2})\]\s*\[", r"\1; "),   # ("2-3 pen]   [Monumental “U” Stadium, Lima", per-1 2020)
+    (r"(pênaltis \d{1,2}-\d{1,2}) (?=[A-Z])", r"\1; "),
+    (r"^(.+?) to Copa Libertadores$", r"\1 classificado para a Copa Libertadores"),
+]
+
+
+def nota_pt(x) -> None:
+    """Traduz a nota da página do jogo x (pênaltis e prorrogação) e põe nas colunas os pênaltis que só a nota traz."""
+    if not x or not x.nota:
+        return
+    n = x.nota
+    for a, b in _NOTA_PT:
+        n = re.sub(a, b, n)
+    pens = re.findall(r"pênaltis (\d{1,2})-(\d{1,2})", n)
+    if x.pen_m is None and x.pen_v is None and len(pens) == 1:
+        x.pen_m, x.pen_v = int(pens[0][0]), int(pens[0][1])
+    x.nota = n
+
+
 def gravar(eds: list[dict]) -> None:
     (PACOTE).mkdir(parents=True, exist_ok=True)
     (PACOTE / "competicao.json").write_text(json.dumps({
@@ -345,6 +377,7 @@ def gravar(eds: list[dict]) -> None:
             if j["esp"] == "n/p" and gm is not None:   # não disputado (2025: a ESPN traz um placar, a RSSSF diz que não houve)
                 obs.append(f"não disputado; a ESPN registra {gm}-{gv}")
                 gm = gv = None
+            nota_pt(x)   # (pênaltis e prorrogação em português: revisão de 30/12/2026)
             if x and x.nota:
                 obs.append(x.nota)
             if j["grupo"] == "Interzonal":

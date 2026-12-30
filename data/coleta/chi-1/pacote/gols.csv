@@ -2846,6 +2846,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-clausura-0047,Rangers de Talca,Mario Nuñez,61,,normal,RSSSF
 2003-clausura-0047,Rangers de Talca,Ismael Fuentes,66,,normal,RSSSF
 2003-clausura-0047,Rangers de Talca,Miguel Romero,79,,normal,RSSSF
+2003-clausura-0048,Colo Colo,Miguel Aceval,6,,normal,RSSSF
+2003-clausura-0048,Universidad de Chile,Cristián Thompson,4,,normal,RSSSF
 2003-clausura-0049,Universidad Católica,Esteban Valencia,83,,penalti,RSSSF
 2003-clausura-0049,Unión San Felipe,Francis Ferrero,26,,normal,RSSSF
 2003-clausura-0049,Unión San Felipe,Juan Luis Lobos,64,,normal,RSSSF
@@ -3124,7 +3126,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-clausura-0126,Universidad Católica,Arturo Sanhueza,5,,contra,RSSSF
 2003-clausura-0126,Universidad Católica,Arturo Norambuena,16,,normal,RSSSF
 2003-clausura-0126,Universidad Católica,Arturo Norambuena,47,,normal,RSSSF
-2003-clausura-0126,Universidad Católica,in 85' due to Daniel Pérez,57,,normal,RSSSF
+2003-clausura-0126,Universidad Católica,Daniel Pérez,57,,normal,RSSSF
 2003-clausura-0126,Santiago Wanderers,Jorge Ormeño,12,,normal,RSSSF
 2003-clausura-0128,Unión Española,Gustavo Biscayzacú,13,,normal,RSSSF
 2003-clausura-0128,Unión Española,José Luis Sierra,17,,normal,RSSSF
@@ -3148,7 +3150,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-clausura-0132,Rangers de Talca,Mario Núñez,88,,normal,RSSSF
 2003-clausura-0133,Santiago Wanderers,Jorge Ormeño,34,,normal,RSSSF
 2003-clausura-0133,Santiago Wanderers,Gustavo Bentos,63,,normal,RSSSF
-2003-clausura-0133,Universidad Católica,Mauricio Segovia 56] Viña del Mar,,,normal,RSSSF
+2003-clausura-0133,Universidad Católica,Mauricio Segovia,56,,normal,RSSSF
 2003-clausura-0134,Cobreloa,José Luis Díaz,22,,normal,RSSSF
 2003-clausura-0134,Cobreloa,Mauricio Dinamarca,56,,normal,RSSSF
 2003-clausura-0134,Cobreloa,Patricio Galaz,68,,normal,RSSSF
@@ -4811,6 +4813,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-apertura-0172,Everton de Viña del Mar,Julio César Laffatigue,85,,normal,RSSSF
 2005-apertura-0173,Huachipato,Luis Chavarría,5,,normal,RSSSF
 2005-apertura-0173,Huachipato,Rodrigo Millar,9,,normal,RSSSF
+2005-apertura-0174,Palestino,Leonardo Monje,41,,normal,RSSSF
+2005-apertura-0174,Palestino,Lucas Nanía,72,,normal,RSSSF
+2005-apertura-0174,Unión Española,Sebastián Miranda,25,,normal,RSSSF
+2005-apertura-0174,Unión Española,José Luis Jerez,67,,normal,RSSSF
+2005-apertura-0174,Unión Española,José Luis Jerez,84,,normal,RSSSF
 2005-apertura-0175,Deportes Melipilla,Rodrigo Barrera,15,,penalti,RSSSF
 2005-apertura-0175,Cobresal,Diego Ruiz,29,,normal,RSSSF
 2005-apertura-0175,Cobresal,Néstor Contreras,81,,normal,RSSSF

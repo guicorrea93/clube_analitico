@@ -52,6 +52,10 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("2022", "wiki-es_2022:1043"): {"gm": 0, "gv": 3, "motivo": _SW.format(2022, "0-3 (a página: 3-0)")},
     ("2014/15", "wiki-es_2014-15:2908"): {"descartar": True, "motivo": "a seção \"Partido decisivo\" repete o jogo da última "
                                           "rodada (Deportes Puerto Montt 4-0 San Antonio Unido, já na rodada 32)"},
+    # RC5-407 (30/12/2026; plano de coleta e D-229): "Juv. Puente Alto  awd Graneros Unido [awarded to J. Puente Alto]"
+    # (chile08, Tercera A): com vencedor e sem placar oficial é "wo" (o "awd" sem gols é a derrota para os dois)
+    ("2008", "chile08:2918"): {"esp": "wo_m", "motivo": "vitória dada ao Juventud Puente Alto (\"awarded to J. Puente Alto\", "
+                                                        "chile08); com vencedor é \"wo\" (RC5-407)"},
 }
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 _G = "a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos)"

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 8556 (8556 com placar); **gols:** 20156; **gols com autor:** 614 (3%); **cartões:** 0.
 - **Clubes:** 91; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 40 edições; **tabelas publicadas guardadas para conferência:** 1057 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** Categoría Primera B, 2ª divisão colombiana, de 1991 (a primeira temporada) a 2025: uma edição por título da lista de campeões da RSSSF. 1995/96 e 1996/97 no calendário europeu, com o Torneo Adecuación de 1997 à parte; 2021 e 2025 com dois torneios (I e II). Em 2002 a Primera B foi jogada junto com o Torneo Nacional de Reservas: os times reservas dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos completos de 1995/96, 2000, 2001 e 2003 a 2025; parciais nos outros anos; 1993 e 1994 só com a ordem final.
 
 ## 2. Edições, fontes e regras
@@ -344,8 +344,8 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Colômbia)";
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/col-2.md`):
 
-- RC5-414 (media) B rebaixamento (regressão) — 2002; 2001: Wikipédia es Primera B 2002 (data/coleta/col-2/wikipedia/es_2002.txt): o 'Descendidos = Real Cartagena' da ficha é o Real Cartagena da 1ª que caiu para a B (RSSSF col02:1280 'Relegated: Real Cartagena', na parte da 1ª di
-- RC5-415 (baixa) C datas (coluna Día) — 2011: es_2011.txt (linha 1437 da página): '|rowspan=1|jue||rowspan=1|19:30||Patriotas|| 0 - 1 ||Fortaleza': quinta-feira, 22/09/2011 (o título da rodada dá só 21/09). As outras 314 datas lidas da coluna Día batem com o dia da 
+- RC5-455 (alta) B pódio: 3º trocado por pontos por jogo sem grupos desiguais (D-263) — 2009; 2017: Wikipédia es, 'Tabla de reclasificación' (soma do ano): 2009 '2. Itagüí Ditaires 85 (50 PJ), 3. Deportivo Rionegro 84 (48)' (data/coleta/col-2/wikipedia/es_2009.txt:1260-1290); 2017 '2. Cúcuta Deportivo 40 PJ 66, Dif 19 
+- RC5-457 (media) B ordem fora do pódio contra a tabla de reclasificación (D-247 larga) — 2007; 2008; 2012; 2022; 2023; 2024: Wikipédia es 'Tabla de reclasificación': 2007 Patriotas, Valledupar, Depor Jamundí (= Atlético FC) nessa ordem; 2008 Depor Jamundí, Academia, Juventud Soacha; 2012 Cortuluá, Universitario, Deportivo Pereira: é a ordem de
 
 ## 10. Arquivos e comandos
 

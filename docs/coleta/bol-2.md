@@ -45,10 +45,10 @@ Gerado por `python coleta/bol-2/importar.py`. Pacote em `data/coleta/bol-2/pacot
 | 2017 | 20 | 121 (121) | 484 | 0 | 2 / 1 | Royal Pari | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2018 | 21 | 143 (143) | 514 | 0 | 3 / 1 | Always Ready | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2019 | 21 | 140 (140) | 530 | 0 | 3 / 1 | Palmaflor | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2020 | 29 | 43 (43) | 139 | 0 | 9 / 0 | Real Tomayapo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2020 | 29 | 44 (44) | 143 | 0 | 9 / 0 | Real Tomayapo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2021 | 35 | 46 (46) | 150 | 0 | 9 / 0 | Universitario de Vinto | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2022 | 34 | 31 (31) | 95 | 0 | 17 / 0 | Vaca Díez | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2023 | 40 | 223 (223) | 715 | 0 | 16 / 1 | Gualberto Villarroel | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2023 | 40 | 225 (225) | 722 | 0 | 16 / 1 | Gualberto Villarroel | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2024 | 65 | 58 (58) | 193 | 0 | 22 / 0 | ABB | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2025 | 24 | 32 (32) | 98 | 0 | 6 / 0 | Real Potosí | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2026 | 69 | 408 (408) | 1514 | 0 | 33 / 1 | Integración del Norte San Juan | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -149,7 +149,7 @@ Gerado por `python coleta/bol-2/importar.py`. Pacote em `data/coleta/bol-2/pacot
 
 - corrigido — Ciclón x Guabirá (2009-12-03): nota da vitória dada ao Guabirá em português (BOL2-022)
 - artilheiro: a lista da Wikipédia es dá Gonzalo Acosta (16); a 2ª fonte dá Wellington Martins (11) na contagem dos gols com autor: sem artilheiro (D-75)
-- decidido fora de campo — 31 de Octubre Fraternidad Tigres (2009-10-13): awarded 0-3, originally 3-3;
+- decidido fora de campo — 31 de Octubre Fraternidad Tigres (2009-10-13): awarded 0-3, originally 3-3; 31 de Octubre used ineligible player
 - W.O./pontos para o visitante — Ciclón Guabirá (2009-12-03)
 
 ### 2010

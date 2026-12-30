@@ -2397,7 +2397,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0374,Gimnasia de Jujuy,Balvorín,,,normal,RSSSF
 2000-01-0374,Gimnasia de Jujuy,Sartori,,,normal,RSSSF
 2000-01-0375,Almirante Brown de Arrecifes,Osella,,,normal,RSSSF
-2000-01-0376,San Martín de Tucumán,Acosta] Score allowed to stand,,,normal,RSSSF
+2000-01-0376,San Martín de Tucumán,Acosta,,,normal,RSSSF
 2000-01-0377,Cipolletti,Urbano,,,penalti,RSSSF
 2000-01-0377,Cipolletti,Urbano,,,normal,RSSSF
 2000-01-0377,Godoy Cruz,Dillon,,,normal,RSSSF
@@ -2429,6 +2429,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-01-0385,Almirante Brown de Arrecifes,Guerra,,,normal,RSSSF
 2000-01-0387,San Martín de San Juan,Buena,,,normal,RSSSF
 2000-01-0387,Gimnasia de Jujuy,Czornomaz,,,normal,RSSSF
+2000-01-0388,Racing de Córdoba,Gaboardi,,,normal,RSSSF
+2000-01-0388,Racing de Córdoba,Bértola,,,normal,RSSSF
+2000-01-0388,Atlético Tucumán,Kalujerovich,,,normal,RSSSF
 2000-01-0389,Godoy Cruz,Dillon,,,penalti,RSSSF
 2000-01-0389,San Martín de Mendoza,Arrieta,,,normal,RSSSF
 2000-01-0390,Olimpo,Martínez,,,normal,RSSSF
@@ -6367,7 +6370,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0056,Unión,Marcos Bolzán,,,normal,RSSSF
 2005-06-0057,Godoy Cruz,Enzo Pérez,,,normal,RSSSF
 2005-06-0057,Godoy Cruz,Enzo Pérez,,,normal,RSSSF
-2005-06-0057,Godoy Cruz,Silvio Duarte] stood,,,normal,RSSSF
+2005-06-0057,Godoy Cruz,Silvio Duarte,,,normal,RSSSF
 2005-06-0058,Nueva Chicago,Lucas Simón,,,normal,RSSSF
 2005-06-0058,Almagro,Alberto Yaqué,,,normal,RSSSF
 2005-06-0058,Almagro,Julio Serrano,,,penalti,RSSSF
@@ -6495,7 +6498,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0118,Chacarita Juniors,Facundo Gareca,,,normal,RSSSF
 2005-06-0119,San Martín de San Juan,Martín Ortiz,,,normal,RSSSF
 2005-06-0119,San Martín de San Juan,Gastón Tossi,,,normal,RSSSF
-2005-06-0119,San Martín de San Juan,Maximiliano Kondratiuk] stood,,,normal,RSSSF
+2005-06-0119,San Martín de San Juan,Maximiliano Kondratiuk,,,normal,RSSSF
 2005-06-0120,Atlético Rafaela,Gonzalo del Bono,,,normal,RSSSF
 2005-06-0120,Atlético Rafaela,Leandro Evangelisti,,,contra,RSSSF
 2005-06-0120,Unión,Daniel Bazán Vera,,,normal,RSSSF
@@ -6512,7 +6515,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0124,Belgrano,César Manzanelli,,,normal,RSSSF
 2005-06-0124,Huracán,Guillermo Paaz,,,normal,RSSSF
 2005-06-0125,Ben Hur,Claudio Bustos,,,normal,RSSSF
-2005-06-0125,Ben Hur,Emiliano Romay] stood,,,normal,RSSSF
+2005-06-0125,Ben Hur,Emiliano Romay,,,normal,RSSSF
 2005-06-0126,Juventud Antoniana,Cristian Alfaro,,,normal,RSSSF
 2005-06-0126,Juventud Antoniana,Cristian Alfaro,,,normal,RSSSF
 2005-06-0127,Ferro Carril Oeste,Matías Díaz,,,normal,RSSSF
@@ -6759,11 +6762,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0230,Ferro Carril Oeste,Carabajal,,,normal,RSSSF
 2005-06-0231,Godoy Cruz,Torresi,,,normal,RSSSF
 2005-06-0231,Godoy Cruz,Torresi,,,normal,RSSSF
-2005-06-0231,Godoy Cruz,Ceballos ] stood,,,contra,RSSSF
+2005-06-0231,Godoy Cruz,Ceballos,,,contra,RSSSF
 2005-06-0232,Chacarita Juniors,Parra,,,normal,RSSSF
 2005-06-0232,Chacarita Juniors,Tonelotto,,,normal,RSSSF
 2005-06-0232,Chacarita Juniors,Colmán,,,normal,RSSSF
-2005-06-0232,El Porvenir,Rivas] stood,,,normal,RSSSF
+2005-06-0232,El Porvenir,Rivas,,,normal,RSSSF
 2005-06-0233,Talleres,Cabrera,,,normal,RSSSF
 2005-06-0233,Talleres,Sartori,,,contra,RSSSF
 2005-06-0233,Huracán,Alvarez,,,normal,RSSSF
@@ -6964,7 +6967,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-06-0315,Defensa y Justicia,Ferrer,,,normal,RSSSF
 2005-06-0317,Unión,Reynoso,,,contra,RSSSF
 2005-06-0317,Atlético Rafaela,Juárez,,,penalti,RSSSF
-2005-06-0318,Tigre,Giménez ] stood,,,penalti,RSSSF
+2005-06-0318,Tigre,Giménez,,,penalti,RSSSF
 2005-06-0319,Comisión de Actividades Infantiles,Asencio,,,normal,RSSSF
 2005-06-0319,Nueva Chicago,Simón,,,normal,RSSSF
 2005-06-0319,Nueva Chicago,Carranza,,,normal,RSSSF

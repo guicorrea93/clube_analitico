@@ -145,8 +145,28 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
         log.append(f"campeão da lista da RSSSF não reconhecido: {camp_txt}")
     final = classificacao(e, p, calc, nivel, campeao, clubes)
     log += p.pop("log_punicoes", [])   # parecer de 23/12/2026, item 2 (ajustes_sul)
+    log += p.pop("log_ordem", [])   # D-263 e D-74: a Tabla de reclasificación (ordem_da_pagina)
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
             "final": final, "fases": fases}
+
+
+def ordem_da_pagina(e: Edicao, p: dict, clubes: list[str], calc: dict) -> dict | None:
+    """D-263, item 4, e D-74 (Guilherme, 29/12/2026; RC5-455, RC5-457): a "Tabla de reclasificación" da Wikipédia em
+    espanhol (a soma de todos os jogos do ano, com quadrangulares e finais, sem a promoção) é a classificação que a página
+    publica: dentro da fase alcançada, vale a ordem dela (ordem_final.chave, fases.ordem_pagina). Só quando a tabela tem
+    todos os clubes da edição e os jogos de cada um batem com os do pacote (a de 1991 a 1994 e a de 2002 são de uma parte
+    do ano: ficam de fora sozinhas); o motivo vai para o log da edição."""
+    import wiki_tabelas
+    chave_wiki = e.wiki or e.temporada   # 2006-2009: a página baixada (data/coleta/col-2/wikipedia), sem jogos dela
+    if not (wiki_tabelas.wj.PASTA / f"es_{chave_wiki}.txt").exists():
+        return None
+    ordem, prova = ordem_final.ordem_publicada(wiki_tabelas.tabelas(chave_wiki, so=r"(?i)reclasificaci"),
+                                               lambda n: clube(n, e.ano_inicio), clubes,
+                                               {c: x[0] for c, x in calc.items()})
+    p.setdefault("log_ordem", []).append(
+        f"D-263/D-74: ordem dentro da fase alcançada pela Tabla de reclasificación ({prova})" if ordem else
+        f"D-263/D-74: Tabla de reclasificación não usada ({prova})")
+    return ordem
 
 
 # RC5-137 (26/12/2026): os desempates fora da campanha, com a ordem entre os empatados decidida por eles; a cópia local
@@ -205,6 +225,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+        fases.ordem_pagina = ordem_da_pagina(e, p, clubes, calc)   # D-263 e D-74 (RC5-455, RC5-457)
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
         ordena_desempates(linhas, p["jogos"], nivel, lambda r: r["pts"], pv, fases)   # RC5-137
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):

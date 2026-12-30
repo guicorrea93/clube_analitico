@@ -5078,7 +5078,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0069,1997,Clausura,,1,1997-07-26,,Liverpool de Montevideo,Huracán Buceo,1,1,,,,,,,RSSSF,rsssf:uru97:160,,
 1997-0070,1997,Clausura,,1,1997-07-26,,Rentistas,Montevideo Wanderers,2,1,,,,,,,RSSSF,rsssf:uru97:161,,
 1997-0071,1997,Clausura,,1,1997-07-26,,Cerro,Racing de Montevideo,5,1,,,,,,,RSSSF,rsssf:uru97:162,,
-1997-0072,1997,Clausura,,1,1997-07-26,,Peñarol,Rampla Juniors,2,0,,,awd,,,,RSSSF,rsssf:uru97:163,,decidido fora de campo; abandoned at 0-0 in 48'; awarded 2-0 to Rampla
+1997-0072,1997,Clausura,,1,1997-07-26,,Peñarol,Rampla Juniors,0,2,,,awd,,,,RSSSF,rsssf:uru97:163,,"decidido fora de campo; abandoned at 0-0 in 48'; awarded 2-0 to Rampla; jogo dado ao Rampla Juniors por 2-0 (a página: ""awarded 2-0 to Rampla"")"
 1997-0073,1997,Clausura,,2,1997-08-02,,Rampla Juniors,Nacional,2,2,,,,,,,RSSSF,rsssf:uru97:166,,
 1997-0074,1997,Clausura,,2,1997-08-02,,River Plate de Montevideo,Peñarol,0,3,,,,,,,RSSSF,rsssf:uru97:167,,
 1997-0075,1997,Clausura,,2,1997-08-02,,Rentistas,Danubio,3,2,,,,,,,RSSSF,rsssf:uru97:168,,
@@ -6673,7 +6673,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0090,2004,Clasificatorio,,10,2004-05-16,,Deportivo Colonia,Rocha FC,2,2,,,,,,,RSSSF,rsssf:uru04:293,,
 2004-0091,2004,Clasificatorio,,11,2004-05-19,,Plaza Colonia,Nacional,0,0,,,,,,,RSSSF,rsssf:uru04:298,,
 2004-0092,2004,Clasificatorio,,11,2004-05-19,,Rocha FC,Fénix,2,2,,,,,,,RSSSF,rsssf:uru04:299,,
-2004-0093,2004,Clasificatorio,,11,2004-05-19,,Danubio,Cerro,,,,,abd,,,,RSSSF,rsssf:uru04:302,Walter Guglielmone 5]                 linesman was hit by stone,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 22' after
+2004-0093,2004,Clasificatorio,,11,2004-05-19,,Danubio,Cerro,,,,,abd,,,,RSSSF,rsssf:uru04:302,Walter Guglielmone 5,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 22' after linesman was hit by stone
 2004-0094,2004,Clasificatorio,,11,2004-05-19,,Defensor Sporting,Tacuarembó,2,4,,,,,,,RSSSF,rsssf:uru04:304,,
 2004-0095,2004,Clasificatorio,,11,2004-05-19,,Montevideo Wanderers,Cerrito,2,1,,,,,,,RSSSF,rsssf:uru04:307,,
 2004-0096,2004,Clasificatorio,,11,2004-05-19,,Bella Vista,Central Español,0,1,,,,,,,RSSSF,rsssf:uru04:309,,
@@ -6977,7 +6977,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0142,2005,Primeira fase,,16,2005-06-26,,Rocha FC,Plaza Colonia,6,1,,,,,,,RSSSF,rsssf:uru05:419,,
 2005-0143,2005,Primeira fase,,16,2005-06-26,,Cerro,Rentistas,0,1,,,,,,,RSSSF,rsssf:uru05:422,,
 2005-0144,2005,Primeira fase,,16,2005-06-26,,Rampla Juniors,Danubio,1,1,,,,,,,RSSSF,rsssf:uru05:424,,
-2005-0145,2005,Primeira fase,,17,2005-07-02,,Peñarol,Miramar Misiones,1,3,,,awd,,,,RSSSF,rsssf:uru05:429,Fabián Césaro 60; Pablo Granoche 37]            in 75' due to crowd trouble,decidido fora de campo; awarded 1-3; abandoned at 1-1
+2005-0145,2005,Primeira fase,,17,2005-07-02,,Peñarol,Miramar Misiones,1,3,,,awd,,,,RSSSF,rsssf:uru05:429,Fabián Césaro 60; Pablo Granoche 37,decidido fora de campo; awarded 1-3; abandoned at 1-1 in 75' due to crowd trouble
 2005-0146,2005,Primeira fase,,17,2005-07-02,,Montevideo Wanderers,Danubio,2,0,,,,,,,RSSSF,rsssf:uru05:431,,
 2005-0147,2005,Primeira fase,,17,2005-07-02,,Paysandú FC,Rentistas,3,1,,,,,,,RSSSF,rsssf:uru05:433,,
 2005-0148,2005,Primeira fase,,17,2005-07-03,,Nacional,Rocha FC,3,2,,,,,,,RSSSF,rsssf:uru05:437,,
@@ -7014,7 +7014,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0024,2005/06,Apertura,,3,2005-09-11,04:00,Cerro,Rampla Juniors,2,1,,,,"Estadio ""Luis Tróccoli""",Montevideo,,RSSSF,rsssf:uru06:104 ogol:10140442 espn:189869,,
 2005-06-0025,2005/06,Apertura,,3,2005-09-11,04:00,Rentistas,Rocha FC,1,0,,,,Complejo de C.A. Rentistas,Montevideo,,RSSSF,rsssf:uru06:106 ogol:10140437 espn:189870,,
 2005-06-0026,2005/06,Apertura,,3,2005-09-11,04:00,Montevideo Wanderers,Plaza Colonia,3,2,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru06:108 ogol:10140438 espn:189867,,
-2005-06-0027,2005/06,Apertura,,3,2005-09-11,04:00,Peñarol,Miramar Misiones,0,2,,,awd,Centenario,Montevideo,,RSSSF,rsssf:uru06:111 ogol:10140433 espn:189865,"Walter Guglielmone 20pen, Gabriel Cedrés 26;         due to fighting between Adrián Speranza 80",decidido fora de campo; awarded 0-2; abandoned at 2-1 in 82'
+2005-06-0027,2005/06,Apertura,,3,2005-09-11,04:00,Peñarol,Miramar Misiones,0,2,,,awd,Centenario,Montevideo,,RSSSF,rsssf:uru06:111 ogol:10140433 espn:189865,"Walter Guglielmone 20pen, Gabriel Cedrés 26; Adrián Speranza 80",decidido fora de campo; awarded 0-2; abandoned at 2-1 in 82' due to fighting between police and Peñarol fans
 2005-06-0028,2005/06,Apertura,,4,2005-09-17,04:00,Paysandú FC,Rentistas,0,1,,,,"Estadio ""Parque Artigas""",Paysandú,,RSSSF,rsssf:uru06:117 ogol:10140443 espn:189877,,
 2005-06-0029,2005/06,Apertura,,4,2005-09-17,04:00,Cerrito,River Plate de Montevideo,0,0,,,,"Estadio ""Obdulio Jacinto Varela""",Montevideo,,RSSSF,rsssf:uru06:119 ogol:10140446 espn:189874,,
 2005-06-0030,2005/06,Apertura,,4,2005-09-17,04:00,Deportivo Colonia,Miramar Misiones,3,2,,,,Estadio Miguel Campomar,Juan Lacaze,,RSSSF,rsssf:uru06:120 ogol:10140440 espn:189875,,
@@ -7096,7 +7096,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0106,2005/06,Apertura,,12,2005-11-06,16:30,Paysandú FC,Rocha FC,2,3,,,,"Estadio ""Parque Artigas""",Paysandú,,RSSSF,rsssf:uru06:314 ogol:10140521 espn:189950,,
 2005-06-0107,2005/06,Apertura,,12,2005-11-06,16:30,River Plate de Montevideo,Fénix,4,2,,,,Antonio Vespucio Liberti,Ipira,,RSSSF,rsssf:uru06:317 ogol:10140527 espn:189951,,
 2005-06-0108,2005/06,Apertura,,12,2005-11-06,16:30,Miramar Misiones,Cerro,1,0,,,,"Parque ""Luis Méndez Piana""",Montevideo,,RSSSF,rsssf:uru06:320 ogol:10140520 espn:189944,,
-2005-06-0109,2005/06,Apertura,,13,2005-11-19,17:00,River Plate de Montevideo,Danubio,0,3,,,,Antonio Vespucio Liberti,Ipira,,RSSSF,rsssf:uru06:325 ogol:10140523 espn:189960,,"abandoned at 0-3 in 34', River"
+2005-06-0109,2005/06,Apertura,,13,2005-11-19,17:00,River Plate de Montevideo,Danubio,0,3,,,,Antonio Vespucio Liberti,Ipira,,RSSSF,rsssf:uru06:325 ogol:10140523 espn:189960,,"abandoned at 0-3 in 34', River Plate walked off; result stood"
 2005-06-0110,2005/06,Apertura,,13,2005-11-19,16:30,Cerrito,Deportivo Colonia,1,1,,,,"Estadio ""Obdulio Jacinto Varela""",Montevideo,,RSSSF,rsssf:uru06:328 ogol:10140524 espn:189955,,
 2005-06-0111,2005/06,Apertura,,13,2005-11-19,16:30,Rampla Juniors,Rentistas,2,0,,,,"Estadio ""Olímpico""",Montevideo,,RSSSF,rsssf:uru06:330 ogol:10140526 espn:189959,,
 2005-06-0112,2005/06,Apertura,,13,2005-11-19,16:30,Rocha FC,Montevideo Wanderers,3,1,,,,"Estadio ""Dr. Mario Sobrero""",Rocha,,RSSSF,rsssf:uru06:332 ogol:10140529 espn:189956,,
@@ -7127,12 +7127,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0137,2005/06,Apertura,,16,2005-12-07,17:00,Defensor Sporting,Cerro,4,3,,,,Nuevo Estadio Luis Franzini,Montevideo,,RSSSF,rsssf:uru06:398 ogol:10140559 espn:189980,,
 2005-06-0138,2005/06,Apertura,,16,2005-12-07,17:00,Deportivo Colonia,Liverpool de Montevideo,0,0,,,,Estadio Miguel Campomar,Juan Lacaze,,RSSSF,rsssf:uru06:402 ogol:10140553 espn:189979,,
 2005-06-0139,2005/06,Apertura,,16,2005-12-07,17:00,Cerrito,Paysandú FC,3,1,,,,"Estadio ""Obdulio Jacinto Varela""",Montevideo,,RSSSF,rsssf:uru06:403 ogol:10140564 espn:189986,,
-2005-06-0140,2005/06,Apertura,,16,2005-12-07,17:00,Tacuarembó,Danubio,2,3,,,,"Estadio ""Ing. Raúl Goyenola""",Tacuarembó,,RSSSF,rsssf:uru06:405 ogol:10140552 espn:189981,,"abandoned at 2-3 in 86', Tacuarembó"
+2005-06-0140,2005/06,Apertura,,16,2005-12-07,17:00,Tacuarembó,Danubio,2,3,,,,"Estadio ""Ing. Raúl Goyenola""",Tacuarembó,,RSSSF,rsssf:uru06:405 ogol:10140552 espn:189981,,"abandoned at 2-3 in 86', Tacuarembó walked off; score stood"
 2005-06-0141,2005/06,Apertura,,16,2005-12-07,17:00,River Plate de Montevideo,Plaza Colonia,1,2,,,,Antonio Vespucio Liberti,Ipira,,RSSSF,rsssf:uru06:408 ogol:10140554 espn:189984,,
 2005-06-0142,2005/06,Apertura,,16,2005-12-07,17:00,Rentistas,Fénix,3,2,,,,Complejo de C.A. Rentistas,Montevideo,,RSSSF,rsssf:uru06:410 ogol:10140550 espn:189987,,
 2005-06-0143,2005/06,Apertura,,16,2005-12-07,17:00,Rocha FC,Rampla Juniors,2,1,,,,"Estadio ""Dr. Mario Sobrero""",Rocha,,RSSSF,rsssf:uru06:413 ogol:10140557 espn:189985,,
 2005-06-0144,2005/06,Apertura,,16,2005-12-07,17:00,Montevideo Wanderers,Peñarol,1,1,,,,Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru06:415 ogol:10140558 espn:189983,,
-2005-06-0145,2005/06,Apertura,,17,2005-12-10,,Danubio,Nacional,,,,,abd,,,,RSSSF,rsssf:uru06:420,"Ignacio González 8, Diego Martiñones 32;                       hit by rocket","abandonado ou suspenso; não vale na tabela; abandoned at 2-3 in 44', ballboy was"
+2005-06-0145,2005/06,Apertura,,17,2005-12-10,,Danubio,Nacional,,,,,abd,,,,RSSSF,rsssf:uru06:420,"Ignacio González 8, Diego Martiñones 32; Luis Suárez 9, Diego Jaume 11, Gonzalo Castro 39pen","abandonado ou suspenso; não vale na tabela; abandoned at 2-3 in 44', ballboy was hit by rocket"
 2005-06-0146,2005/06,Apertura,,17,2005-12-10,17:00,Paysandú FC,Deportivo Colonia,1,5,,,,"Estadio ""Parque Artigas""",Paysandú,,RSSSF,rsssf:uru06:423 ogol:10140568 espn:189991,,
 2005-06-0147,2005/06,Apertura,,17,2005-12-10,17:00,Cerro,Rentistas,2,2,,,,"Estadio ""Luis Troccoli""",Montevideo,,RSSSF,rsssf:uru06:426 ogol:10140566 espn:189995,,
 2005-06-0148,2005/06,Apertura,,17,2005-12-10,17:00,Fénix,Rampla Juniors,1,3,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru06:429 ogol:10140562 espn:189994,,
@@ -7163,7 +7163,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0173,2005/06,Clausura,,3,2006-03-04,17:00,Central Español,Tacuarembó,0,0,,,,Parque Palermo,Montevideo,,RSSSF,rsssf:uru06:615 ogol:10140591 espn:195201,,
 2005-06-0174,2005/06,Clausura,,3,2006-03-05,17:00,Liverpool de Montevideo,Defensor Sporting,2,5,,,,"Estadio ""Belvedere""",Montevideo,,RSSSF,rsssf:uru06:617 ogol:10140595 espn:195195,,
 2005-06-0175,2005/06,Clausura,,3,2006-03-05,17:00,Cerrito,Danubio,1,1,,,,Parque Federico Omar Saroldi,Montevideo,,RSSSF,rsssf:uru06:620 ogol:10140594 espn:195196,,
-2005-06-0176,2005/06,Clausura,,3,2006-03-05,17:00,Deportivo Colonia,River Plate de Montevideo,0,2,,,awd,Miguel Campomar,Juan Lacaze,,RSSSF,rsssf:uru06:622 ogol:10140592 espn:195197,"Marcelo Simo 15, Enrique Colzada 23, 29;     fielded too many (4) foreigners","decidido fora de campo; awarded 0-2; originally 3-2, Colonia"
+2005-06-0176,2005/06,Clausura,,3,2006-03-05,17:00,Deportivo Colonia,River Plate de Montevideo,0,2,,,awd,Miguel Campomar,Juan Lacaze,,RSSSF,rsssf:uru06:622 ogol:10140592 espn:195197,"Marcelo Simo 15, Enrique Colzada 23, 29; Leandro Ezquerra 1, Richard Porta 54","decidido fora de campo; awarded 0-2; originally 3-2, Colonia fielded too many (4) foreigners"
 2005-06-0177,2005/06,Clausura,,3,2006-03-05,10:10,Rampla Juniors,Cerro,0,5,,,,"Estadio ""Olímpico""",Montevideo,,RSSSF,rsssf:uru06:625 ogol:10140590 espn:195198,,
 2005-06-0178,2005/06,Clausura,,3,2006-03-05,17:00,Miramar Misiones,Peñarol,2,1,,,,Centenario,Montevideo,,RSSSF,rsssf:uru06:628 ogol:10140597 espn:195202,,
 2005-06-0179,2005/06,Clausura,,4,2006-03-11,16:00,River Plate de Montevideo,Cerrito,0,1,,,,Parque Federico Omar Saroldi,Montevideo,,RSSSF,rsssf:uru06:634 ogol:10140589 espn:195207,,
@@ -7531,7 +7531,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0003,2007/08,Apertura,,1,2007-08-19,10:10,River Plate de Montevideo,Liverpool de Montevideo,3,2,,,,Parque Federico Omar Saroldi,Montevideo,,RSSSF,rsssf:uru08:42 ogol:464081 espn:227061,,
 2007-08-0004,2007/08,Apertura,,1,2007-08-19,15:30,Juventud de Las Piedras,Danubio,0,1,,,,Eduardo Martínez Monegal,Canelones,,RSSSF,rsssf:uru08:44 ogol:464083 espn:227062,,
 2007-08-0005,2007/08,Apertura,,1,2007-08-19,15:30,Bella Vista,Cerro,0,3,,,,José Nasazzi,Montevideo,,RSSSF,rsssf:uru08:46 ogol:464082 espn:227063,,
-2007-08-0006,2007/08,Apertura,,1,2007-08-19,,Miramar Misiones,Progreso,,,,,abd,,,,RSSSF,rsssf:uru08:48,Marcelo Mansilla 47]             trouble,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 83' due to crowd
+2007-08-0006,2007/08,Apertura,,1,2007-08-19,,Miramar Misiones,Progreso,,,,,abd,,,,RSSSF,rsssf:uru08:48,Marcelo Mansilla 47,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 83' due to crowd trouble
 2007-08-0007,2007/08,Apertura,,1,2007-08-19,16:00,Fénix,Nacional,1,1,,,,Centenario,Montevideo,,RSSSF,rsssf:uru08:50 ogol:464084 espn:227065,,
 2007-08-0008,2007/08,Apertura,,1,2007-08-29,20:15,Central Español,Peñarol,0,4,,,,Centenario,Montevideo,,RSSSF,rsssf:uru08:53 ogol:464085 espn:227066,,
 2007-08-0009,2007/08,Apertura,,1,2007-09-05,15:30,Miramar Misiones,Progreso,1,0,,,,Parque Luis Méndez Piana,Montevideo,,RSSSF,rsssf:uru08:56 ogol:464086 espn:227064,,remaining 7'; jogo repetido (o primeiro foi suspenso)
@@ -7583,7 +7583,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0055,2007/08,Apertura,,7,2007-09-30,16:00,Bella Vista,Liverpool de Montevideo,3,5,,,,José Nasazzi,Montevideo,,RSSSF,rsssf:uru08:175 ogol:464131 espn:227112,,
 2007-08-0056,2007/08,Apertura,,7,2007-09-30,10:10,Miramar Misiones,Rampla Juniors,0,2,,,,Parque Luis Méndez Piana,Montevideo,,RSSSF,rsssf:uru08:179 ogol:464130 espn:227113,,
 2007-08-0057,2007/08,Apertura,,7,2007-09-30,16:00,River Plate de Montevideo,Progreso,6,0,,,,Parque Federico Omar Saroldi,Montevideo,,RSSSF,rsssf:uru08:181 ogol:464132 espn:227114,,
-2007-08-0058,2007/08,Apertura,,8,2007-10-06,16:00,Danubio,Peñarol,3,1,,,,Jardines del Hipódromo,Montevideo,,RSSSF,rsssf:uru08:187 ogol:464136 espn:227115,,abandoned at 3-1 in 62' due to crowd
+2007-08-0058,2007/08,Apertura,,8,2007-10-06,16:00,Danubio,Peñarol,3,1,,,,Jardines del Hipódromo,Montevideo,,RSSSF,rsssf:uru08:187 ogol:464136 espn:227115,,abandoned at 3-1 in 62' due to crowd trouble; result stood
 2007-08-0059,2007/08,Apertura,,8,2007-10-06,16:00,Bella Vista,Montevideo Wanderers,1,2,,,,José Nasazzi,Montevideo,,RSSSF,rsssf:uru08:189 ogol:464135 espn:227120,,
 2007-08-0060,2007/08,Apertura,,8,2007-10-07,15:00,Juventud de Las Piedras,Central Español,3,1,,,,Eduardo Martínez Monegal,Canelones,,RSSSF,rsssf:uru08:192 ogol:464139 espn:227116,,
 2007-08-0061,2007/08,Apertura,,8,2007-10-07,15:00,Rampla Juniors,Nacional,1,0,,,,Olímpico,Montevideo,,RSSSF,rsssf:uru08:195 ogol:464141 espn:227117,,
@@ -7692,7 +7692,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0164,2007/08,Clausura,,6,2008-03-23,10:10,Fénix,Rampla Juniors,2,0,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru08:527 ogol:336955 espn:237323,,
 2007-08-0165,2007/08,Clausura,,6,2008-03-23,10:10,River Plate de Montevideo,Tacuarembó,5,0,,,,Parque Federico Omar Saroldi,Montevideo,,RSSSF,rsssf:uru08:529 ogol:336956 espn:237324,,
 2007-08-0166,2007/08,Clausura,,6,2008-03-23,16:00,Juventud de Las Piedras,Nacional,1,2,,,,Centenario,Montevideo,,RSSSF,rsssf:uru08:532 ogol:336954 espn:237322,,
-2007-08-0167,2007/08,Clausura,,6,2008-03-23,16:00,Defensor Sporting,Liverpool de Montevideo,3,5,,,awd,Luis Franzini,Montevideo,,RSSSF,rsssf:uru08:534 ogol:336959 espn:237327,"Jorge Cazulo 53,                 Defensor fielded ineligible Sebastián Fernández 67, 94;      player Rubbo",decidido fora de campo; awarded 3-5; originally 3-2;
+2007-08-0167,2007/08,Clausura,,6,2008-03-23,16:00,Defensor Sporting,Liverpool de Montevideo,3,5,,,awd,Luis Franzini,Montevideo,,RSSSF,rsssf:uru08:534 ogol:336959 espn:237327,"Jorge Cazulo 53, Sebastián Fernández 67, 94; Eduardo Aranda 28, Paulo Pezzolano 92, Carlos Macchi (3 awarded goals as captain of Liverpool)",decidido fora de campo; awarded 3-5; originally 3-2; Defensor fielded ineligible player Rubbo
 2007-08-0168,2007/08,Clausura,,6,2008-03-23,16:00,Bella Vista,Progreso,1,3,,,,José Nasazzi,Montevideo,,RSSSF,rsssf:uru08:539 ogol:336958 espn:237326,,
 2007-08-0169,2007/08,Clausura,,6,2008-03-23,16:00,Central Español,Danubio,2,0,,,,Parque Palermo,Montevideo,,RSSSF,rsssf:uru08:542 ogol:336953 espn:237321,,
 2007-08-0170,2007/08,Clausura,,7,2008-03-29,16:00,Nacional,Central Español,1,0,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru08:547 ogol:336960 espn:237328,,
@@ -7785,7 +7785,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0013,2008/09,Apertura,,2,2008-08-31,15:30,River Plate de Montevideo,Rampla Juniors,2,1,,,,Parque Federico Omar Saroldi,Montevideo,,RSSSF,rsssf:uru09:66 ogol:584018 espn:253379,,
 2008-09-0014,2008/09,Apertura,,2,2008-08-31,10:10,Danubio,Montevideo Wanderers,2,1,,,,Jardines del Hipódromo,Montevideo,,RSSSF,rsssf:uru09:68 ogol:584019 espn:253380,,
 2008-09-0015,2008/09,Apertura,,2,2008-08-31,15:30,Liverpool de Montevideo,Juventud de Las Piedras,1,0,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru09:70 ogol:584021 espn:253382,,
-2008-09-0016,2008/09,Apertura,,2,2008-12-03,19:10,Nacional,Villa Española,2,0,,,,Centenario,Montevideo,,RSSSF,rsssf:uru09:73 espn:264128,,award 0-2 of revoked (Nacional
+2008-09-0016,2008/09,Apertura,,2,2008-12-03,19:10,Nacional,Villa Española,2,0,,,,Centenario,Montevideo,,RSSSF,rsssf:uru09:73 espn:264128,,award 0-2 of revoked (Nacional showed late)
 2008-09-0017,2008/09,Apertura,,3,2008-09-13,15:30,Juventud de Las Piedras,Cerro,1,1,,,,Eduardo Martínez Monegal,Canelones,,RSSSF,rsssf:uru09:78 ogol:584022 espn:253383,,
 2008-09-0018,2008/09,Apertura,,3,2008-09-13,15:30,Tacuarembó,Nacional,0,2,,,,Ing. Raúl Goyenola,Tacuarembó,,RSSSF,rsssf:uru09:80 ogol:584023 espn:253384,,
 2008-09-0019,2008/09,Apertura,,3,2008-09-13,15:30,Cerro Largo,River Plate de Montevideo,0,2,,,,Arq. Antonio Eleuterio Ubilla,Melo,,RSSSF,rsssf:uru09:82 ogol:584027 espn:253388,,
@@ -7902,9 +7902,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-0130,2008/09,Clausura,,2,2009-02-28,17:00,Tacuarembó,Cerro,0,5,,,,Ing. Raúl Goyenola,Tacuarembó,,RSSSF,rsssf:uru09:425 ogol:733618 espn:263555,,
 2008-09-0131,2008/09,Clausura,,2,2009-02-28,17:00,Montevideo Wanderers,Danubio,4,2,,,,Dietmar Hopp Stadion,Sinsheim,,RSSSF,rsssf:uru09:428 ogol:733617 espn:263554,,
 2008-09-0132,2008/09,Clausura,,2,2009-02-28,17:00,Juventud de Las Piedras,Liverpool de Montevideo,3,1,,,,Charrúa,Montevideo,,RSSSF,rsssf:uru09:431 ogol:733619 espn:263556,,
-2008-09-0133,2008/09,Clausura,,2,2009-03-01,,Racing de Montevideo,Peñarol,,,,,abd,,,,RSSSF,rsssf:uru09:435,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 46' due
-2008-09-0134,2008/09,Clausura,,2,2009-03-01,17:00,Defensor Sporting,Bella Vista,3,0,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru09:436 ogol:733621 espn:263550,,to unplayable pitch]
-2008-09-0135,2008/09,Clausura,,2,2009-03-01,10:15,Rampla Juniors,River Plate de Montevideo,0,2,,,awd,Olímpico,Montevideo,,RSSSF,rsssf:uru09:438 ogol:733620 espn:263553,"Juan Silva Cerón 11,                    Rampla used ineligible Gastón Puerari 32; Sergio Souza 55","decidido fora de campo; awarded 0-2; originally 2-1,"
+2008-09-0133,2008/09,Clausura,,2,2009-03-01,,Racing de Montevideo,Peñarol,,,,,abd,,,,RSSSF,rsssf:uru09:435,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 46' due to unplayable pitch
+2008-09-0134,2008/09,Clausura,,2,2009-03-01,17:00,Defensor Sporting,Bella Vista,3,0,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru09:436 ogol:733621 espn:263550,,
+2008-09-0135,2008/09,Clausura,,2,2009-03-01,10:15,Rampla Juniors,River Plate de Montevideo,0,2,,,awd,Olímpico,Montevideo,,RSSSF,rsssf:uru09:438 ogol:733620 espn:263553,"Juan Silva Cerón 11, Gastón Puerari 32; Sergio Souza 55","decidido fora de campo; awarded 0-2; originally 2-1, Rampla used ineligible trainer Gustavo Cisneros"
 2008-09-0136,2008/09,Clausura,,2,2009-03-11,20:10,Racing de Montevideo,Peñarol,0,0,,,,Centenario,Montevideo,,RSSSF,rsssf:uru09:442 ogol:733622 espn:263551,,remaining 44'; jogo repetido (o primeiro foi suspenso)
 2008-09-0137,2008/09,Clausura,,3,2009-03-07,17:00,Peñarol,Rampla Juniors,4,1,,,,Centenario,Montevideo,,RSSSF,rsssf:uru09:447 ogol:733627 espn:263562,,
 2008-09-0138,2008/09,Clausura,,3,2009-03-07,17:00,Cerro,Juventud de Las Piedras,2,1,,,,Luis Troccoli,Montevideo,,RSSSF,rsssf:uru09:450 ogol:733623 espn:263557,,
@@ -8188,7 +8188,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0183,2009/10,Clausura,,8,2010-03-14,18:00,Central Español,Peñarol,0,2,,,,Centenario,Montevideo,,RSSSF,rsssf:uru2010:599 ogol:1145584 espn:285740,,
 2009-10-0184,2009/10,Clausura,,8,2010-03-24,16:15,River Plate de Montevideo,Cerro,0,1,,,,Parque Federico Omar Saroldi,Montevideo,,RSSSF,rsssf:uru2010:602 ogol:1145591 espn:285747,,
 2009-10-0185,2009/10,Clausura,,9,2010-03-20,15:00,Defensor Sporting,Tacuarembó,2,3,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2010:607 ogol:1145597 espn:285753,,
-2009-10-0186,2009/10,Clausura,,9,2010-03-20,,Cerrito,Fénix,1,2,,,,,,,RSSSF,rsssf:uru2010:610 ogol:1145598,Alberto Acosta 66pen;                   to crowd trouble; result stood,abandoned at 1-2 in 90' due
+2009-10-0186,2009/10,Clausura,,9,2010-03-20,,Cerrito,Fénix,1,2,,,,,,,RSSSF,rsssf:uru2010:610 ogol:1145598,,abandoned at 1-2 in 90' due to crowd trouble; result stood
 2009-10-0187,2009/10,Clausura,,9,2010-03-20,18:00,Rampla Juniors,Peñarol,1,2,,,,Centenario,Montevideo,,RSSSF,rsssf:uru2010:613 ogol:1145592 espn:285748,,
 2009-10-0188,2009/10,Clausura,,9,2010-03-21,10:15,Liverpool de Montevideo,River Plate de Montevideo,1,1,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2010:616 ogol:1145599 espn:285755,,
 2009-10-0189,2009/10,Clausura,,9,2010-03-21,16:00,Atenas de San Carlos,Danubio,0,2,,,,Estadio de Atenas,San Carlos,,RSSSF,rsssf:uru2010:618 ogol:1145596 espn:285752,,
@@ -8555,7 +8555,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0066,2011/12,Apertura,,9,2011-10-08,17:00,Peñarol,Fénix,2,1,,,,Centenario,Montevideo,,RSSSF,rsssf:uru2012:211 ogol:2167628 espn:329963,,
 2011-12-0067,2011/12,Apertura,,9,2011-10-09,11:00,River Plate de Montevideo,Cerro Largo,2,1,,,,Parque Federico Omar Saroldi,Montevideo,,RSSSF,rsssf:uru2012:214 ogol:2167629 espn:329966,,
 2011-12-0068,2011/12,Apertura,,9,2011-10-09,16:30,Montevideo Wanderers,Liverpool de Montevideo,0,1,,,,Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2012:216 ogol:2167631 espn:329969,,
-2011-12-0069,2011/12,Apertura,,9,2011-10-09,16:30,Danubio,Racing de Montevideo,,,,,wo,Jardines del Hipódromo,Montevideo,,RSSSF,rsssf:uru2012:218 ogol:2167632 espn:329970,Mathías Guzmán 31; Aníbal Hernández 39]                       ineligible player,pontos para o Danubio (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Danubio; Racing used
+2011-12-0069,2011/12,Apertura,,9,2011-10-09,16:30,Danubio,Racing de Montevideo,,,,,wo,Jardines del Hipódromo,Montevideo,,RSSSF,rsssf:uru2012:218 ogol:2167632 espn:329970,Mathías Guzmán 31; Aníbal Hernández 39,pontos para o Danubio (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Danubio; Racing used ineligible player
 2011-12-0070,2011/12,Apertura,,9,2011-10-09,16:30,Rampla Juniors,Cerrito,1,3,,,,Olímpico,Montevideo,,RSSSF,rsssf:uru2012:220 ogol:2167630 espn:329967,,
 2011-12-0071,2011/12,Apertura,,9,2011-10-09,17:00,Nacional,Rentistas,3,0,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2012:222 ogol:2167633 espn:329965,,
 2011-12-0072,2011/12,Apertura,,9,2011-10-09,19:15,Defensor Sporting,Cerro,2,3,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2012:224 ogol:2167634 espn:329968,,
@@ -9107,7 +9107,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0134,2013/14,Clausura,,2,2014-02-09,18:00,Miramar Misiones,Racing de Montevideo,0,2,,,,Parque Luis Méndez Piana,Montevideo,,RSSSF,rsssf:uru2014:437 ogol:3347311 espn:387578,,
 2013-14-0135,2013/14,Clausura,,2,2014-02-09,18:00,Cerro Largo,River Plate de Montevideo,2,2,,,,Arq. Antonio Eleuterio Ubilla,Melo,,RSSSF,rsssf:uru2014:439 ogol:3347307 espn:387573,,
 2013-14-0136,2013/14,Clausura,,2,2014-02-09,20:30,Nacional,Rentistas,2,0,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2014:441 ogol:3347306 espn:387579,,
-2013-14-0137,2013/14,Clausura,,3,2014-02-15,,River Plate de Montevideo,Cerro,,,,,abd,,,,RSSSF,rsssf:uru2014:446,Diego Rodríguez Da Luz 18]              crowd trouble,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 39' due to
+2013-14-0137,2013/14,Clausura,,3,2014-02-15,,River Plate de Montevideo,Cerro,,,,,abd,,,,RSSSF,rsssf:uru2014:446,Diego Rodríguez Da Luz 18,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 39' due to crowd trouble
 2013-14-0138,2013/14,Clausura,,3,2014-02-15,17:30,Montevideo Wanderers,Cerro Largo,4,0,,,,Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2014:448 ogol:3347317 espn:387566,,
 2013-14-0139,2013/14,Clausura,,3,2014-02-15,17:30,Danubio,Liverpool de Montevideo,2,1,,,,Jardines del Hipódromo,Montevideo,,RSSSF,rsssf:uru2014:450 ogol:3347318 espn:387569,,
 2013-14-0140,2013/14,Clausura,,3,2014-02-16,10:30,Racing de Montevideo,Fénix,0,3,,,,Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2014:453 ogol:3347313 espn:387567,,
@@ -9340,7 +9340,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-15-0121,2014/15,Clausura,,1,2015-02-14,17:30,Sud América,Rampla Juniors,1,1,,,,Casto Martínez Laguarda,San José de Mayo,,RSSSF,rsssf:uru2015:401 ogol:4379870 espn:415005,,
 2014-15-0122,2014/15,Clausura,,1,2015-02-14,17:30,El Tanque Sisley,Montevideo Wanderers,1,0,,,,Campeones Olímpicos,Florida,,RSSSF,rsssf:uru2015:403 ogol:4379871 espn:415003,,
 2014-15-0123,2014/15,Clausura,,1,2015-02-14,17:30,River Plate de Montevideo,Atenas de San Carlos,2,5,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2015:405 ogol:4379872 espn:415002,,
-2014-15-0124,2014/15,Clausura,,1,2015-02-14,17:30,Cerro,Peñarol,0,3,,,awd,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2015:408 ogol:4379873 espn:415004,"Jonathan Sandoval 60, Marcelo Danubio Zalayeta 71, Luis Aguiar 79pen]             trouble",decidido fora de campo; awarded 0-3; abandoned at 0-3 in 83' due to crowd
+2014-15-0124,2014/15,Clausura,,1,2015-02-14,17:30,Cerro,Peñarol,0,3,,,awd,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2015:408 ogol:4379873 espn:415004,"Jonathan Sandoval 60, Marcelo Danubio Zalayeta 71, Luis Aguiar 79pen",decidido fora de campo; awarded 0-3; abandoned at 0-3 in 83' due to crowd trouble
 2014-15-0125,2014/15,Clausura,,1,2015-02-15,17:30,Tacuarembó,Rentistas,0,1,,,,Ingeniero Raúl Goyenola,Tacuarembó,,RSSSF,rsssf:uru2015:411 ogol:4379876 espn:415001,,
 2014-15-0126,2014/15,Clausura,,1,2015-02-15,17:30,Juventud de Las Piedras,Fénix,1,1,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2015:413 ogol:4379875 espn:415000,,
 2014-15-0127,2014/15,Clausura,,1,2015-02-15,17:30,Racing de Montevideo,Danubio,0,1,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2015:415 ogol:4379874 espn:414999,,
@@ -9443,7 +9443,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-15-0224,2014/15,Clausura,,13,2015-05-24,15:00,Montevideo Wanderers,Tacuarembó,4,1,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2015:673 ogol:4379970 espn:414909,,
 2014-15-0225,2014/15,Clausura,,14,2015-05-30,15:00,Juventud de Las Piedras,Nacional,0,0,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2015:679 ogol:4379979 espn:414898,,
 2014-15-0226,2014/15,Clausura,,14,2015-05-30,17:30,Defensor Sporting,Montevideo Wanderers,2,0,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2015:680 ogol:4379977 espn:414897,,
-2014-15-0227,2014/15,Clausura,,14,2015-05-31,15:00,El Tanque Sisley,Danubio,1,0,,,,Campeones Olímpicos,Florida,,RSSSF,rsssf:uru2015:683 ogol:4379975 espn:414895,Yéfferson Moreira 30og]                 with expired contract; goal records are not affected,points awarded to Danubio as El Tanque used player
+2014-15-0227,2014/15,Clausura,,14,2015-05-31,15:00,El Tanque Sisley,Danubio,,,,,wo,Campeones Olímpicos,Florida,,RSSSF,rsssf:uru2015:683 ogol:4379975 espn:414895,Yéfferson Moreira 30og,pontos para o Danubio (decisão fora de campo); placar em campo 1-0; points awarded to Danubio as El Tanque used player with expired contract; goal records are not affected
 2014-15-0228,2014/15,Clausura,,14,2015-05-31,15:00,Tacuarembó,Rampla Juniors,4,2,,,,Ingeniero Raúl Goyenola,Tacuarembó,,RSSSF,rsssf:uru2015:685 ogol:4379978 espn:414900,,
 2014-15-0229,2014/15,Clausura,,14,2015-05-31,15:00,Sud América,Atenas de San Carlos,1,1,,,,Casto Martínez Laguarda,San José de Mayo,,RSSSF,rsssf:uru2015:688 ogol:4379976 espn:414894,,
 2014-15-0230,2014/15,Clausura,,14,2015-05-31,15:00,Cerro,Rentistas,2,0,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2015:690 ogol:4379980 espn:414901,,
@@ -9770,7 +9770,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0069,2016,Fase única,,9,2016-10-23,16:00,Montevideo Wanderers,Sud América,2,1,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2016a:214 ogol:5061855 espn:466083,,
 2016-0070,2016,Fase única,,9,2016-10-23,16:00,Danubio,River Plate de Montevideo,2,1,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2016a:216 ogol:5061859 espn:466076,,
 2016-0071,2016,Fase única,,9,2016-10-23,16:00,Plaza Colonia,Defensor Sporting,0,1,,,,Alberto Suppici,Colonia del Sacramento,,RSSSF,rsssf:uru2016a:218 ogol:5061858 espn:466079,,
-2016-0072,2016,Fase única,,9,2016-10-23,19:15,Rampla Juniors,Peñarol,1,0,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2016a:220 ogol:5061861 espn:466081,,abandoned at 1-0 at half-time for security reasons;
+2016-0072,2016,Fase única,,9,2016-10-23,19:15,Rampla Juniors,Peñarol,1,0,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2016a:220 ogol:5061861 espn:466081,,abandoned at 1-0 at half-time for security reasons; result stood
 2016-0073,2016,Fase única,,10,2016-10-29,16:00,Rampla Juniors,Defensor Sporting,0,1,,,,Estadio José Nasazzi,,,RSSSF,rsssf:uru2016a:225 ogol:5061866 espn:466070,,
 2016-0074,2016,Fase única,,10,2016-10-29,16:00,Fénix,Liverpool de Montevideo,1,0,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2016a:227 ogol:5061870 espn:466071,,
 2016-0075,2016,Fase única,,10,2016-10-29,16:00,Boston River,Danubio,1,2,,,,Juan Antonio Lavalleja,Flores,,RSSSF,rsssf:uru2016a:229 ogol:5061868 espn:466069,,
@@ -9946,7 +9946,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0125,2017,Intermedio,B,1,2017-05-28,19:00,Nacional,River Plate de Montevideo,2,1,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2017:409 ogol:5377320 espn:479220,,
 2017-0126,2017,Intermedio,B,1,2017-05-28,15:30,Juventud de Las Piedras,Montevideo Wanderers,0,1,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2017:411 ogol:5377321 espn:479225,,
 2017-0127,2017,Intermedio,B,1,2017-05-28,15:30,Cerro,Racing de Montevideo,0,2,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2017:413 ogol:5377319 espn:479226,,
-2017-0128,2017,Intermedio,B,1,2017-05-28,15:30,Sud América,Danubio,,,,,wo,Parque Palermo,Montevideo,,RSSSF,rsssf:uru2017:415 ogol:5377322 espn:479222,Agustín González Pereira 57;            Sud América entered the dressing room at half-time; Abdiel Arroyo 50,pontos para o Danubio (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Danubio as suspended coach of
+2017-0128,2017,Intermedio,B,1,2017-05-28,15:30,Sud América,Danubio,,,,,wo,Parque Palermo,Montevideo,,RSSSF,rsssf:uru2017:415 ogol:5377322 espn:479222,Agustín González Pereira 57; Abdiel Arroyo 50,pontos para o Danubio (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Danubio as suspended coach of Sud América entered the dressing room at half-time; goals stood
 2017-0129,2017,Intermedio,A,2,2017-06-03,15:00,Fénix,Liverpool de Montevideo,1,1,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2017:422 ogol:5377296 espn:479215,,
 2017-0130,2017,Intermedio,A,2,2017-06-04,15:00,El Tanque Sisley,Plaza Colonia,0,0,,,,Obdulio Varela,Montevideo,,RSSSF,rsssf:uru2017:425 ogol:5377298 espn:479218,,
 2017-0131,2017,Intermedio,A,2,2017-06-04,15:00,Rampla Juniors,Defensor Sporting,1,2,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2017:426 ogol:5377297 espn:479213,,
@@ -10660,7 +10660,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0243,2019,Clausura,,9,2019-11-02,16:00,Juventud de Las Piedras,Racing de Montevideo,0,0,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2019:807 ogol:7075064 espn:557575,,
 2019-0244,2019,Clausura,,9,2019-11-02,16:00,Rampla Juniors,Boston River,0,1,,,,Estadio Olímpico (Montevideo),Montevideo,,RSSSF,rsssf:uru2019:808 ogol:7075069 espn:557569,,
 2019-0245,2019,Clausura,,9,2019-11-02,19:00,Peñarol,Plaza Colonia,2,1,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2019:810 ogol:7075067 espn:557574,,
-2019-0246,2019,Clausura,,9,2019-11-03,16:00,Progreso,Cerro,,,,,wo,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2019:813 ogol:7075068 espn:557570,Emanuel Gularte 15;                     fielded an ineligible player; goals stood,pontos para o Progreso (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Progreso because Cerro
+2019-0246,2019,Clausura,,9,2019-11-03,16:00,Progreso,Cerro,,,,,wo,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2019:813 ogol:7075068 espn:557570,Emanuel Gularte 15; José Luis Tancredi 29,pontos para o Progreso (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Progreso because Cerro fielded an ineligible player; goals stood
 2019-0247,2019,Clausura,,9,2019-11-03,16:00,Fénix,River Plate de Montevideo,1,0,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2019:816 ogol:7075063 espn:557568,,
 2019-0248,2019,Clausura,,9,2019-11-03,16:00,Liverpool de Montevideo,Montevideo Wanderers,2,2,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2019:818 ogol:7075065 espn:557573,,
 2019-0249,2019,Clausura,,9,2019-11-03,19:00,Nacional,Cerro Largo,0,1,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2019:821 ogol:7075066 espn:557571,,
@@ -10896,7 +10896,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0180,2020,Clausura,,1,2021-01-16,10:00,Danubio,Cerro Largo,0,3,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2020:671 ogol:7878623 espn:592543,,
 2020-0181,2020,Clausura,,1,2021-01-16,17:00,Cerro,Peñarol,1,1,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2020:673 ogol:7878624 espn:592544,,
 2020-0182,2020,Clausura,,1,2021-01-17,10:00,Progreso,Montevideo City Torque,0,0,,,,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2020:676 ogol:7878625 espn:592545,,
-2020-0183,2020,Clausura,,1,2021-01-17,17:00,Fénix,River Plate de Montevideo,,,,,wo,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2020:677 ogol:7878626 espn:592546,Luciano Nequecaur 33;                   an ineligible player; goals stood,pontos para o River Plate de Montevideo (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to River Plate; Fénix fielded
+2020-0183,2020,Clausura,,1,2021-01-17,17:00,Fénix,River Plate de Montevideo,,,,,wo,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2020:677 ogol:7878626 espn:592546,Luciano Nequecaur 33; Douglas Matías Arezo Martínez 36,pontos para o River Plate de Montevideo (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to River Plate; Fénix fielded an ineligible player; goals stood
 2020-0184,2020,Clausura,,1,2021-01-17,19:30,Nacional,Rentistas,1,1,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2020:680 ogol:7878627 espn:592547,,
 2020-0185,2020,Clausura,,1,2021-01-17,21:45,Defensor Sporting,Montevideo Wanderers,1,1,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2020:682 ogol:7878628 espn:592548,,
 2020-0186,2020,Clausura,,1,2021-01-18,17:00,Plaza Colonia,Liverpool de Montevideo,0,0,,,,Parque Prandi,Colonia,,RSSSF,rsssf:uru2020:685 ogol:7878629 espn:592549,,
@@ -10995,7 +10995,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0279,2020,Clausura,,13,2021-03-20,16:00,River Plate de Montevideo,Montevideo City Torque,1,1,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2020:968 ogol:7878726 espn:592646,,
 2020-0280,2020,Clausura,,13,2021-03-20,19:00,Peñarol,Plaza Colonia,1,3,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2020:970 ogol:7878725 espn:592644,,
 2020-0281,2020,Clausura,,13,2021-03-21,16:00,Fénix,Cerro Largo,1,0,,,,Estadio Antonio Ubilla,Melo,,RSSSF,rsssf:uru2020:974 ogol:7878723 espn:592640,,
-2020-0282,2020,Clausura,,13,2021-03-21,18:15,Montevideo Wanderers,Progreso,,,,,wo,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2020:976 ogol:7728570 espn:592642,Maximiliano Pérez Tambasco 35;          an ineligible player; goals stood,pontos para o Montevideo Wanderers (decisão fora de campo); placar em campo 1-3; awarded 1-3 win to Wanderers; Progreso fielded
+2020-0282,2020,Clausura,,13,2021-03-21,18:15,Montevideo Wanderers,Progreso,,,,,wo,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2020:976 ogol:7728570 espn:592642,"Maximiliano Pérez Tambasco 35; Fabricio Fernández Pertusso 1, Rodrigo Viega Alves 53, Esteban González Maciel 61pen",pontos para o Montevideo Wanderers (decisão fora de campo); placar em campo 1-3; awarded 1-3 win to Wanderers; Progreso fielded an ineligible player; goals stood
 2020-0283,2020,Clausura,,13,2021-03-21,21:15,Nacional,Liverpool de Montevideo,0,4,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2020:979 ogol:7878719 espn:592643,,
 2020-0284,2020,Clausura,,14,2021-03-23,16:00,Danubio,Deportivo Maldonado,2,2,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2020:985 ogol:7878733 espn:592648,,
 2020-0285,2020,Clausura,,14,2021-03-24,16:00,Liverpool de Montevideo,Montevideo City Torque,4,1,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2020:989 ogol:7878727 espn:592654,,
@@ -11138,7 +11138,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0120,2021,Apertura,,15,2021-08-22,17:30,Cerro Largo,Villa Española,3,1,,,,Estadio Antonio Ubilla,Melo,,RSSSF,rsssf:uru2021:385 ogol:7996844 espn:602250,,
 2021-0121,2021,Clausura,,1,2021-09-11,13:15,Sud América,Montevideo City Torque,1,2,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2021:430 ogol:8170598 espn:619015,,
 2021-0122,2021,Clausura,,1,2021-09-11,15:30,River Plate de Montevideo,Cerrito,1,0,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2021:432 ogol:8170599 espn:619014,,
-2021-0123,2021,Clausura,,1,2021-09-11,18:30,Cerro Largo,Nacional,,,,,wo,Ingeniero Raúl Goyenola,Tacuarembó,,RSSSF,rsssf:uru2021:434 ogol:8170600 espn:619013,Leandro Otormín Fumero 24;              (with goal records unchanged) due to the supposed Mario Risso Caffiro 18,"pontos para o Nacional (decisão fora de campo); placar em campo 1-1; originally 1-1, but awarded a win to Nacional"
+2021-0123,2021,Clausura,,1,2021-09-11,18:30,Cerro Largo,Nacional,,,,,wo,Ingeniero Raúl Goyenola,Tacuarembó,,RSSSF,rsssf:uru2021:434 ogol:8170600 espn:619013,Leandro Otormín Fumero 24; Mario Risso Caffiro 18,"pontos para o Nacional (decisão fora de campo); placar em campo 1-1; originally 1-1, but awarded a win to Nacional (with goal records unchanged) due to the supposed presence of a suspended trainer of Cerro Largo"
 2021-0124,2021,Clausura,,1,2021-09-12,10:15,Fénix,Rentistas,3,1,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2021:438 ogol:8170601 espn:619012,,
 2021-0125,2021,Clausura,,1,2021-09-12,12:30,Boston River,Montevideo Wanderers,1,3,,,,Estadio Municipal Parque Artigas,Las Piedras,,RSSSF,rsssf:uru2021:440 ogol:8170602 espn:619011,,
 2021-0126,2021,Clausura,,1,2021-09-12,15:30,Plaza Colonia,Peñarol,1,2,,,,Parque Prandi,Colonia,,RSSSF,rsssf:uru2021:443 ogol:8170604 espn:619009,,
@@ -11421,8 +11421,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0162,2022,Intermedio,B,6,2022-07-19,15:00,Liverpool de Montevideo,Albion de Montevideo,0,0,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2022:555 ogol:8697888 espn:636677,,
 2022-0163,2022,Intermedio,B,6,2022-07-19,19:00,Deportivo Maldonado,Montevideo City Torque,1,1,,,,Campus de Maldonado (Domingo Burgueño Miguel),Maldonado,,RSSSF,rsssf:uru2022:556 ogol:8697889 espn:636670,,
 2022-0164,2022,Intermedio,B,6,2022-07-20,12:00,Fénix,Montevideo Wanderers,1,0,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2022:559 ogol:8697891 espn:636673,,
-2022-0165,2022,Intermedio,B,6,2022-07-20,,Peñarol,Rentistas,,,,,abd,,,,RSSSF,rsssf:uru2022:561,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due
-2022-0166,2022,Intermedio,B,6,2022-07-20,16:00,Boston River,Cerro Largo,2,0,,,,Juan Antonio Lavalleja,Flores,,RSSSF,rsssf:uru2022:562 ogol:8697917 espn:636672,,to power cut]
+2022-0165,2022,Intermedio,B,6,2022-07-20,,Peñarol,Rentistas,,,,,abd,,,,RSSSF,rsssf:uru2022:561,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 at half-time due to power cut
+2022-0166,2022,Intermedio,B,6,2022-07-20,16:00,Boston River,Cerro Largo,2,0,,,,Juan Antonio Lavalleja,Flores,,RSSSF,rsssf:uru2022:562 ogol:8697917 espn:636672,,
 2022-0167,2022,Intermedio,B,6,2022-07-21,12:30,Danubio,Plaza Colonia,2,0,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2022:565 ogol:8697918 espn:636671,,
 2022-0168,2022,Intermedio,B,6,2022-07-21,15:00,River Plate de Montevideo,Defensor Sporting,1,1,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2022:567 ogol:8697919 espn:636674,,
 2022-0169,2022,Intermedio,B,6,2022-07-21,19:30,Nacional,Cerrito,5,0,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2022:569 ogol:8697916 espn:636676,,
@@ -11535,7 +11535,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0276,2022,Clausura,,13,2022-10-11,16:00,Fénix,Deportivo Maldonado,0,1,,,,Parque Capurro,Montevideo,,RSSSF,rsssf:uru2022:919 ogol:8836021 espn:651080,,
 2022-0277,2022,Clausura,,13,2022-10-11,18:30,Cerro Largo,Rentistas,2,1,,,,Estadio Antonio Ubilla,Melo,,RSSSF,rsssf:uru2022:921 ogol:8836020 espn:651076,,
 2022-0278,2022,Clausura,,13,2022-10-12,12:15,Plaza Colonia,Montevideo City Torque,0,2,,,,Parque Prandi,Colonia,,RSSSF,rsssf:uru2022:924 ogol:8836017 espn:651082,,
-2022-0279,2022,Clausura,,13,2022-10-12,19:00,Boston River,Peñarol,,,,,wo,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2022:926 ogol:8836018 espn:651077,"Cristian Olivera Ibarra 30,             87' due to crowd trouble; goal records unchanged",pontos para o Boston River (decisão fora de campo); placar em campo 2-1; win awarded to Boston River; abandoned at 2-1 in
+2022-0279,2022,Clausura,,13,2022-10-12,19:00,Boston River,Peñarol,,,,,wo,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2022:926 ogol:8836018 espn:651077,"Cristian Olivera Ibarra 30, Germán Agustín Rodríguez Rosano 82pen; Nicolás Rossi Marachlian 46",pontos para o Boston River (decisão fora de campo); placar em campo 2-1; win awarded to Boston River; abandoned at 2-1 in 87' due to crowd trouble; goal records unchanged
 2022-0280,2022,Clausura,,13,2022-10-12,21:30,Defensor Sporting,Danubio,1,1,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2022:929 ogol:8836022 espn:651079,,
 2022-0281,2022,Clausura,,13,2022-10-13,15:00,River Plate de Montevideo,Liverpool de Montevideo,0,1,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2022:932 ogol:8836019 espn:651083,,
 2022-0282,2022,Clausura,,13,2022-10-13,19:00,Albion de Montevideo,Nacional,0,1,,,,Estadio Centenario,Montevideo,,RSSSF,rsssf:uru2022:934 ogol:8836023 espn:651078,,
@@ -11587,7 +11587,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0028,2023,Apertura,,4,2023-02-26,09:45,Danubio,Plaza Colonia,5,0,,,,Jardines Del Hipódromo,Montevideo,,RSSSF,rsssf:uru2023:125 ogol:9265961 espn:665166,,
 2023-0029,2023,Apertura,,4,2023-02-26,17:00,Deportivo Maldonado,Boston River,3,2,,,,Campus de Maldonado (Domingo Burgueño Miguel),Maldonado,,RSSSF,rsssf:uru2023:127 ogol:9265960 espn:665173,,
 2023-0030,2023,Apertura,,4,2023-02-26,20:00,Nacional,Racing de Montevideo,3,1,,,,Gran Parque Central,Montevideo,,RSSSF,rsssf:uru2023:130 ogol:9265964 espn:665169,,
-2023-0031,2023,Apertura,,4,2023-02-27,18:30,La Luz,Montevideo City Torque,,,,,wo,Estadio del Parque Liebig's,Fray Bentos,,RSSSF,rsssf:uru2023:133 ogol:9265962 espn:665171,Aníbal Hernández De los Santos 52pen;   ineligible player; goal records unchanged,pontos para o Montevideo City Torque (decisão fora de campo); placar em campo 1-1; awarded win to Torque as La Luz fielded
+2023-0031,2023,Apertura,,4,2023-02-27,18:30,La Luz,Montevideo City Torque,,,,,wo,Estadio del Parque Liebig's,Fray Bentos,,RSSSF,rsssf:uru2023:133 ogol:9265962 espn:665171,Aníbal Hernández De los Santos 52pen; Tiago Asael Palacios 76,pontos para o Montevideo City Torque (decisão fora de campo); placar em campo 1-1; awarded win to Torque as La Luz fielded ineligible player; goal records unchanged
 2023-0032,2023,Apertura,,4,2023-02-27,,Montevideo Wanderers,Liverpool de Montevideo,1,1,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2023:136 ogol:9265963 espn:665170,,
 2023-0033,2023,Apertura,,5,2023-03-03,20:00,Racing de Montevideo,Danubio,1,1,,,,Parque Palermo,Montevideo,,RSSSF,rsssf:uru2023:141 ogol:9265967 espn:665181,,
 2023-0034,2023,Apertura,,5,2023-03-04,09:45,Montevideo City Torque,Defensor Sporting,0,3,,,,Parque Alfredo Víctor Viera,Montevideo,,RSSSF,rsssf:uru2023:144 ogol:9265970 espn:665176,,
@@ -11872,7 +11872,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0012,2024,Apertura,,2,2024-02-24,20:00,Peñarol,Miramar Misiones,2,0,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2024:81 ogol:9954689 espn:698310,,
 2024-0013,2024,Apertura,,2,2024-02-25,10:00,Cerro Largo,Fénix,0,0,,,,Estadio Antonio Ubilla,Melo,,RSSSF,rsssf:uru2024:84 ogol:9954688 espn:698305,,
 2024-0014,2024,Apertura,,2,2024-02-25,17:00,Liverpool de Montevideo,Nacional,1,1,,,,Estadio Belvedere,Montevideo,,RSSSF,rsssf:uru2024:85 ogol:9954693 espn:698308,,
-2024-0015,2024,Apertura,,2,2024-02-25,19:30,Defensor Sporting,Cerro,5,0,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2024:87 ogol:9954691 espn:698306,"Raúl Octavio Rivero Falero 19, 46,      referee by Cerro; result stood",abandoned at 5-0 in 80' due to attack on assistant
+2024-0015,2024,Apertura,,2,2024-02-25,19:30,Defensor Sporting,Cerro,5,0,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2024:87 ogol:9954691 espn:698306,,abandoned at 5-0 in 80' due to attack on assistant referee by Cerro; result stood
 2024-0016,2024,Apertura,,2,2024-03-27,16:00,Progreso,Rampla Juniors,4,2,,,,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2024:91 ogol:9954690 espn:698311,,
 2024-0017,2024,Apertura,,3,2024-03-01,17:00,Cerro,Progreso,2,3,,,,Estadio Luis Tróccoli,Montevideo,,RSSSF,rsssf:uru2024:97 ogol:9954701 espn:698312,,
 2024-0018,2024,Apertura,,3,2024-03-01,19:30,Miramar Misiones,Cerro Largo,1,2,,,,Parque Palermo,Montevideo,,RSSSF,rsssf:uru2024:100 ogol:9954703 espn:698316,,
@@ -12257,7 +12257,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2025-0100,2025,Apertura,,13,2025-04-27,10:45,Montevideo City Torque,Defensor Sporting,0,1,,,,Parque Saroldi,Montevideo,,RSSSF,rsssf:uru2025:325 ogol:10763680 espn:731677,,
 2025-0101,2025,Apertura,,13,2025-04-27,13:00,Boston River,Miramar Misiones,2,0,,,,Campeones Olímpicos,Florida,,RSSSF,rsssf:uru2025:327 ogol:10763684 espn:731678,,
 2025-0102,2025,Apertura,,13,2025-04-27,15:15,Progreso,Liverpool de Montevideo,0,2,,,,Parque Abraham Paladino,Montevideo,,RSSSF,rsssf:uru2025:329 ogol:10763682 espn:731681,,
-2025-0103,2025,Apertura,,13,2025-04-27,18:15,Peñarol,Cerro,3,1,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2025:331 ogol:10763686 espn:731679,,"abandoned at 3-1 in 63' due to crowd trouble; Lucas Hernández Perdomo 10,             result stood, Cerro 1 point deducted"
+2025-0103,2025,Apertura,,13,2025-04-27,18:15,Peñarol,Cerro,3,1,,,,Estadio Campeón del Siglo,Montevideo,,RSSSF,rsssf:uru2025:331 ogol:10763686 espn:731679,,"abandoned at 3-1 in 63' due to crowd trouble; result stood, Cerro 1 point deducted"
 2025-0104,2025,Apertura,,13,2025-04-28,15:00,Racing de Montevideo,Cerro Largo,1,1,,,,Parque Osvaldo Roberto,Montevideo,,RSSSF,rsssf:uru2025:335 ogol:10763685 espn:731682,,
 2025-0105,2025,Apertura,,14,2025-05-02,19:00,Boston River,Montevideo Wanderers,1,0,,,,Campeones Olímpicos,Florida,,RSSSF,rsssf:uru2025:340 ogol:10763688 espn:731688,,
 2025-0106,2025,Apertura,,14,2025-05-02,21:30,Defensor Sporting,Peñarol,0,1,,,,Luis Franzini,Montevideo,,RSSSF,rsssf:uru2025:342 ogol:10763694 espn:731687,,

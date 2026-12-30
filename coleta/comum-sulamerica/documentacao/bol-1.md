@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 94, de 1950 a 2025; 22 sem jogos.
-- **Jogos:** 8563 (8554 com placar); **gols:** 26427; **gols com autor:** 21218 (80%); **cartões:** 5255.
+- **Jogos:** 8563 (8554 com placar); **gols:** 26427; **gols com autor:** 21229 (80%); **cartões:** 5255.
 - **Clubes:** 77; **artilheiros:** 81 edições com artilheiro (91 linhas, com empates).
 - **Classificação final:** 94 edições; **tabelas publicadas guardadas para conferência:** 1626 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 1ª divisão boliviana de 1950 a 2025, uma edição por título: liga de La Paz (1950-1953), Torneo Integrado (1954-1957), Certamen Mixto (1957/58), campeonato nacional (1958-1976, Copa Simón Bolívar a partir de 1960; sem campeonato em 1962) e liga profissional (1977 em diante; Apertura, Clausura e Adecuación dão título de 2003 a 2019 e em 2022). Jogos de 1950, 1953, 1971, 1977 e 1990 em diante (incompletos em 1990-1994); nos outros anos, campeão, vice e a tabela final da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -70,7 +70,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1980s | 10 | 27 | 100% | 0% | 0% | 100% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 1396 | 91% | 0% | 22% | 1% | 0% | 0% | 21% | 0.0 |
 | 2000s | 17 | 2389 | 100% | 41% | 99% | 41% | 39% | 0% | 99% | 0.7 |
-| 2010s | 20 | 2730 | 100% | 92% | 99% | 92% | 84% | 0% | 98% | 1.1 |
+| 2010s | 20 | 2730 | 100% | 92% | 99% | 92% | 84% | 0% | 99% | 1.1 |
 | 2020s | 7 | 1586 | 100% | 100% | 98% | 90% | 90% | 0% | 99% | 0.2 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na América do Sul: nenhuma fonte em lote tem.
@@ -554,10 +554,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Vice de 1961, 1963, 1964 e 1968: RSSSF e Wikipédia em inglês divergem; ficou o da RSSSF (decisão do agente, explicada no relatório). Conferir numa terceira fonte.
 - BOL1-013 (23/12/2026): as tabelas publicadas confirmam os placares do pacote; nada trocado, explicado no relatório.
 - Nomes que dependem do ano, a conferir: 'Universitario' sozinho de 1971 a 1994 = Universitario de Potosí; 'Litoral' de 1992 (a tabela da RSSSF diz [Oruro]) = Litoral de La Paz.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/bol-1.md`):
-
-- RC5-406 (baixa) A vice em edição sem campeão (D-31) — 2022 Clausura: D-31: edição sem campeão não tem vice nem pódio | SUGESTÃO: situacao vazia no Always Ready em 2022 Clausura; fonte: docs/revisao/decisoes-guilherme.md (D-31) ; mexer em: coleta/bol-1/importar.py (situacao da classificaçã
 
 ## 10. Arquivos e comandos
 

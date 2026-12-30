@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 109, de 1912 a 2025; 18 sem jogos.
-- **Jogos:** 17370 (17322 com placar); **gols:** 47557; **gols com autor:** 23581 (50%); **cartões:** 21067.
+- **Jogos:** 17370 (17323 com placar); **gols:** 47559; **gols com autor:** 23589 (50%); **cartões:** 21067.
 - **Clubes:** 166; **artilheiros:** 97 edições com artilheiro (101 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2579 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 1ª divisão peruana de 1912 a 2025, um campeão por ano (sem campeonato em 1922-1925 e 1936). 1912-1921: Liga Peruana de Football, só com campeão e vice. Sem jogos em 1970-1974, 1976, 1977 e 1979 (só a tabela final); jogos incompletos em 1926, 1982, 1984, 1986, 1988-1991 e 2003.
 
 ## 2. Edições, fontes e regras
@@ -108,9 +108,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1973: 18 clubes
 - 1974: 22 clubes
 - 1975: 18 clubes
-- 1976 a 1979: 16 clubes
-- 1980: 17 clubes
-- 1981 a 1982: 16 clubes
+- 1976 a 1982: 16 clubes
 - 1983: 17 clubes
 - 1984: 16 clubes
 - 1985: 30 clubes
@@ -119,12 +117,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1988: 37 clubes
 - 1989: 16 clubes
 - 1990: 18 clubes
-- 1991: 15 clubes
+- 1991: 13 clubes
 - 1992 a 1996: 16 clubes
 - 1997: 14 clubes
-- 1998: 12 clubes
-- 1999: 13 clubes
-- 2000 a 2003: 12 clubes
+- 1998 a 2003: 12 clubes
 - 2004: 14 clubes
 - 2005: 13 clubes
 - 2006 a 2007: 12 clubes
@@ -185,7 +181,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1988: 4 grupos + desempate + pontos corridos + 4 grupos + pontos corridos + mata-mata
 - 1989: 2 grupos + 3 grupos + mata-mata + pontos corridos + mata-mata
 - 1990: pontos corridos + mata-mata + pontos corridos + mata-mata
-- 1991: mata-mata + pontos corridos + mata-mata + 2 grupos
+- 1991: mata-mata + pontos corridos + mata-mata + 2 grupos + desempate
 - 1992 a 1993: pontos corridos
 - 1994: 2 grupos + mata-mata + 2 grupos
 - 1995 a 1997: pontos corridos
@@ -239,7 +235,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1988: Regional (grupos, 4 grupos); Desempate do rebaixamento (mata_mata, jogo_unico); Fase final do Regional (liga); Primeira fase (grupos, 4 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
 - 1989: Regional (grupos, 2 grupos); Primeira fase (grupos, 3 grupos); Quartas de final do Plácido Galindo (mata_mata, ida_volta); Semifinal do Plácido Galindo (mata_mata, ida_volta); Final do Plácido Galindo (mata_mata, ida_volta); Fase final (liga); Final (mata_mata, jogo_unico)
 - 1990: Regional (liga); Octogonal do Regional (mata_mata, ida_volta); Octogonal do Regional II (mata_mata, ida_volta); Regional II (liga); Final do Regional II (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 1991: Quartas de final do Regional (mata_mata, ida_volta); Regional (liga); Quartas de final do Regional II (mata_mata, ida_volta); Regional II (grupos, 2 grupos)
+- 1991: Quartas de final do Regional (mata_mata, ida_volta); Regional (liga); Quartas de final do Regional II (mata_mata, ida_volta); Regional II (grupos, 2 grupos); Desempate do rebaixamento (mata_mata, jogo_unico)
 - 1994: Apertura (grupos, 2 grupos); Final do Apertura (mata_mata, jogo_unico); Primeira fase (grupos, 2 grupos)
 - 1995: Primeira fase (liga); Fase final (liga)
 - 1997: Apertura (liga); Clausura (liga)
@@ -549,15 +545,18 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **peru2025 · 1058:** «35 -  9 - 20 - 16» → «35 -  9 - 10 - 16»: Comerciantes Unidos com 20 empates na tabela acumulada (9+20+16 não dá 35 jogos); são 10, como na soma do Apertura e do Clausura
 - **peru75 · 406:** «Union Huaraz» → «Unión Huaral»: "Union Huaraz" não está na tabela de 1975; é o Unión Huaral, o único clube da tabela sem esse jogo contra o Juan Aurich
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 61)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 72)
 
 - **1986 · peru86:72:** [fase = Fase preliminar do Regional, data = 1986-10-22] RC5-396: rodada preliminar da Liguilla Regional ("Preliminary Round [Oct 22, 24]"), não o repechaje para o Descentralizado; data de 22/10/1986 pela Wikipédia em espanhol (RC5-397)
 - **1986 · peru86:73:** [fase = Fase preliminar do Regional, data = 1986-10-24, nota = jogo repetido: o 1º, em 22/10/1986, terminou 0-1 (gol do Coronel Bolognesi) e foi anulado pela Comissão de Justiça da ADFP, porque o Coronel Bolognesi, com o voo atrasado, jogou sob protesto (nota 4 da página; Wikipédia em espanhol); o replay foi em 24/10/1986] RC5-396 e RC5-397: rodada preliminar da Liguilla Regional; é o replay, de 24/10/1986 (o "24" do "[Oct 22, 24]" da página; Wikipédia em espanhol), não de 22/10
 - **1986 · peru86:74:** [fase = Fase preliminar do Regional, data = 1986-10-22] RC5-396: rodada preliminar da Liguilla Regional ("Preliminary Round [Oct 22, 24]"), não o repechaje para o Descentralizado; data de 22/10/1986 pela Wikipédia em espanhol (RC5-397)
-- **1986 · peru86:78:** [fase = Quartas de final do Regional] RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
+- **1986 · peru86:78:** [fase = Quartas de final do Regional, data = 1986-10-25, nota = pênaltis 4-2; a página dá 26/10/1986 ("Quarterfinals [Oct 26]", a data da rodada); dia da Wikipédia em espanhol (25/10/1986, 15h30)] RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado; D-245: dia da Wikipédia em espanhol (25/10), com a nota
 - **1986 · peru86:79:** [fase = Quartas de final do Regional] RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
-- **1986 · peru86:80:** [fase = Quartas de final do Regional] RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
-- **1986 · peru86:81:** [fase = Quartas de final do Regional] RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
+- **1986 · peru86:80:** [fase = Quartas de final do Regional, nota = pênaltis 4-3] RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
+- **1986 · peru86:81:** [fase = Quartas de final do Regional, nota = pênaltis 3-0] RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
+- **1986 · peru86:85:** [nota = pênaltis 4-3] nota da página em inglês ("[4-3 pen]") traduzida
+- **1986 · peru86:86:** [nota = pênaltis 4-3] nota da página em inglês ("[4-3 pen]") traduzida
+- **1986 · peru86:90:** [nota = pênaltis 3-1] nota da página em inglês ("[4-3 pen]") traduzida
 - **1968 · peru68:34:** [descartado] RC5-133 (parecer de 23/12/2026, parte 2b): o resumo no topo da página (tabela final e desempates) repete os dois desempates, que estão de novo depois da rodada 26 (linhas 359 e 362, já em 1969: "[Jan 15]" depois do "1969:" da página); a cópia do topo saía em 15/01/1968, antes do 1º jogo da temporada, e o jogo contava duas vezes: fica a de baixo, em 15/01/1969
 - **1968 · peru68:37:** [descartado] RC5-133 (parecer de 23/12/2026, parte 2b): o resumo no topo da página (tabela final e desempates) repete os dois desempates, que estão de novo depois da rodada 26 (linhas 359 e 362, já em 1969: "[Jan 15]" depois do "1969:" da página); a cópia do topo saía em 15/01/1968, antes do 1º jogo da temporada, e o jogo contava duas vezes: fica a de baixo, em 15/01/1969
 - **1975 · peru75:494:** [descartado] exemplo da nota (2) das reclamações ("NB: ... for example: Universitario 1-3 Atlético Grau"): repete o jogo da rodada 1 (linha 43), que já está; contava duas vezes (Universitario e Atlético Grau com 35 jogos; a tabela da 1ª fase dá 34)
@@ -612,6 +611,14 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **2003 · peru03:699:** [anulado] rodadas 16 e 17 do Clausura, jogadas com sub-20 e amadores durante a greve dos profissionais; o campeonato foi encerrado no fim de novembro e as tabelas publicadas não contam esses jogos
 - **2021 · peru2021:79:** [anulado] jogo anulado pela FPF: o FC Carlos Stein foi rebaixado por decisão do CAS (nota da página)
 - **2025 · peru2025:978:** [decidido fora de campo, placar oficial 0-3] Ayacucho 1-0 Comerciantes Unidos em campo; as tabelas publicadas (Clausura e acumulada) contam 0-3, vitória dada ao Comerciantes Unidos (a página não traz a nota)
+- **1934 · peru34:63:** [wo_m] "Sportivo Tarapacá FFCC were declared winners" (peru34): com vencedor é "wo" (RC5-407)
+- **1934 · peru34:87:** [wo_m] "Sport Boys  awd  Circolo Sportivo Italiano" (peru34, rodada 7), com a nota da página: "Circolo Sportivo Italiano disbanded after 3 matches. Hence, their 5 remaining matches were awarded to their opponents": W.O. do Sport Boys (RC5-407; com ele o Sport Boys fecha com a tabela, 8 J 19 pts, e o Tarapacá fica em 5º, como a página)
+- **1975 · peru75:173:** [wo_m] "Deportivo Junín  w/o  Unión Tumán (1)", nota (1): "Unión Tumán didn't show, points awarded to Deportivo Junín" (peru75): W.O. do Deportivo Junín (RC5-407)
+- **1987 · peru87:317:** [wo_m] "Hungaritos Agustinos  awd  Atletico Torino [2-0 walkover]" (peru87): W.O. do Hungaritos Agustinos (RC5-407)
+- **1991 · peru91:306:** [vale o placar de campo, gm = 1, gv = 1, pen = (4, 2), data = 1991-11-30, hora = 15:30, estadio = Estadio Nacional de Lima, cidade = Lima, publico = 1253, gols_wiki = [('Unión Minas', 'José Sihuas', 45, 'normal'), ('FBC Aurora', 'Jorge Tapia', 32, 'normal')], fase = Desempate do rebaixamento, grupo = , rodada = None, nota = jogo pela última vaga no Descentralizado de 1992 ("Play-off Revalidación"); placar, pênaltis, data, hora, estádio, público, árbitro (Leo Ramirez) e gols da Wikipédia em espanhol; a RSSSF (peru91:306) dá "awd" (vitória dada ao Unión Minas, sem placar); vale a Wikipédia em espanhol por decisão do Guilherme de 30/12/2026] decisão do Guilherme (30/12/2026): vale a Wikipédia em espanhol, jogo disputado, 1-1 e Unión Minas nos pênaltis (4-2); a RSSSF dá "awd"
+- **1997 · peru97:114:** [data = 1997-05-14, nota = data incerta (a página: 14/05?)] D-246: dia marcado como incerto na página ("[May 14?]"), com a nota (RC5-466)
+- **1997 · peru97:96:** [data = None, nota = sem data: a página dá 30/04/1997 a este jogo e a Alianza Lima x Unión Minas (rodada 9), os dois do Unión Minas; um dos dois dias está errado e nenhuma outra fonte dá o dia (a Wikipédia em espanhol só dá as datas das rodadas)] RC5-466: o Unión Minas com dois jogos em 30/04/1997 na página
+- **1997 · peru97:113:** [data = None, nota = sem data: a página dá 30/04/1997 a este jogo e a Unión Minas x Sporting Cristal (rodada 7), os dois do Unión Minas; um dos dois dias está errado e nenhuma outra fonte dá o dia (a Wikipédia em espanhol só dá as datas das rodadas)] RC5-466: o Unión Minas com dois jogos em 30/04/1997 na página
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 46)
 
@@ -731,9 +738,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/per-1.md`):
 
-- RC5-395 (media) C jogos / B classificação (regressão) — 1984: peru84:384-386: 'Playoffs' do Torneo Regional: 'U.T.C. - Dep. Municipal 2-2, 1-1 (Pen: 5-3)' e 'Bolognesi - Atlético Chalaco 1-1, 2-1': ida e volta numa linha, com vírgula; não é semifinal do Descentralizado. A tabela do
-- RC5-396 (media) B classificação (ordem das fases) — 1986: peru86:65-90: 'Liguilla Regional (in Lima)': Preliminary Round [Oct 22, 24], Quarterfinals [Oct 26], Semifinals [Oct 29], Final [Nov 2]; peru86:284 'Liguilla [in Lima]' (Sport Boys 2º do grupo C, 'To Liguilla') | SUGESTÃ
-- RC5-397 (baixa) C datas — 1986: peru86:70-74: 'Preliminary Round [Oct 22, 24]' para 3 jogos, um deles repetido ('Match replayed; originally 0-1'): o repetido não pode ser do mesmo dia do original | SUGESTÃO: sem data com 'data entre 22/10/1986 e 24/10/
+- RC5-466 (baixa) C datas (RC5-413) e clube com 2 jogos no dia — 1997: RSSSF peru97: 'Minas 0-0 Cristal [Apr 30]' (Round 7) e 'Alianza 0-0 Minas [Apr 30]' (Round 9): a página dá o mesmo dia aos dois, um deles está errado; 'Pesquero 0-0 Cristal [May 14?]': D-246 (dia com '?' fica, com nota) 
+- RC5-476 (media) A pódio (3º) sem os pontos de bônus da tabela da página (pergunta) — 1931; 1933: RSSSF peru31 e peru33 ('Final Table' com PT + bonus = PTS; 'Bonus points are the quarter part of the points of Reserve League teams'): 1931 3. Alianza Frigorífico 25 + 6.75 = 31.75, 5. Atlético Chalaco 25 + 3 = 28.00; 19
 
 ## 10. Arquivos e comandos
 

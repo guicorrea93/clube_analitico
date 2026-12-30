@@ -150,9 +150,15 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     fases = {j["fase"] for j in jogos}
     # campanha de cada clube (resultado oficial; W.O. vale vitória) e fase mais longe
     clubes = sorted({x for j in jogos for x in (j["m"], j["v"]) if x})
+    # RC5-469: sem os clubes que só jogam os desempates (uru-1 1997: o Progreso, da 2ª divisão, só no desempate do
+    # rebaixamento), como na col-2
+    clubes = sorted({x for j in jogos if not ordem_final.eh_desempate(j["fase"]) for x in (j["m"], j["v"]) if x}) or clubes
     if e.sem_jogos:   # edição sem jogos: os clubes são os da tabela final
         clubes = sorted({r["clube"] for tb in p["tabelas"] for r in tb["linhas"] if r["clube"]})
-    calc = soma(jogos, set(clubes))
+    # RC5-469 (30/12/2026; o RC5-137 das outras ligas e o RC5-405 da par-1): os jogos das fases "Desempate ..." ficam fora
+    # dos números da campanha (plano de coleta, "Desempate fora da tabela"); a ordem entre os empatados continua decidida
+    # por eles (ordem_final.ordena_desempates). Antes, 12 linhas os somavam (1933: Nacional e Peñarol 30 J, 27 sem eles)
+    calc = soma([j for j in jogos if not ordem_final.eh_desempate(j["fase"])], set(clubes))
     nivel: dict[str, int] = defaultdict(int)
     for j in jogos:
         for x in (j["m"], j["v"]):
@@ -232,6 +238,9 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "pts": r["pts"], "ajuste": r["pts"] - pts_calc,
                            "obs": obs, "fonte": f"RSSSF ({pub['fonte']})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
+        # RC5-469: entre os empatados na tabela publicada, a ordem do desempate
+        if not e.sem_jogos:
+            ordem_final.ordena_desempates(linhas, p["jogos"], nivel, lambda r: r["pts"], pv)
     else:
         notas = ordem_final.notas_rebaixamento(p)   # "Relegated" das tabelas da página
         for c in clubes:
@@ -241,6 +250,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
+        ordem_final.ordena_desempates(linhas, p["jogos"], nivel, lambda r: r["pts"], pv, fases)   # RC5-469
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
         linhas.remove(c)
@@ -371,6 +381,8 @@ def gravar(eds: list[dict]) -> None:
                 gm = gv = None
             if x and x.nota:
                 obs.append(x.nota)
+            if j.get("obs"):   # observação escrita à mão (explicacoes.CORRIGE, chave "obs"; RC5-407, 1997)
+                obs.append(j["obs"])
             if j["grupo"] == "Interzonal":
                 obs.append("jogo interzonal")
             texto_autores = x.gols_texto if x else ""

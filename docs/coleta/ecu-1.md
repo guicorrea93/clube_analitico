@@ -395,8 +395,8 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 ### 2015
 
 - ESPN: 266 jogos casados
-- decidido fora de campo — LDU de Loja El Nacional (2015-07-04): awarded 0-3; match not played as
-- decidido fora de campo — Deportivo Quito Guayaquil City (2015-11-22): awarded 0-3; Dep. Quito suspended
+- decidido fora de campo — LDU de Loja El Nacional (2015-07-04): awarded 0-3; match not played as LDU failed to pay fees
+- decidido fora de campo — Deportivo Quito Guayaquil City (2015-11-22): awarded 0-3; Dep. Quito suspended for failing to pay match fees
 
 ### 2016
 
@@ -414,15 +414,15 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 ### 2019
 
 - ESPN: 254 jogos casados
-- decidido fora de campo — Emelec América de Quito (2019-04-28): awarded 3-0; originally 0-0, América fielded
-- decidido fora de campo — América de Quito Deportivo Cuenca (2019-07-29): awarded 3-0; Cuenca were suspended
+- decidido fora de campo — Emelec América de Quito (2019-04-28): awarded 3-0; originally 0-0, América fielded suspended player
+- decidido fora de campo — América de Quito Deportivo Cuenca (2019-07-29): awarded 3-0; Cuenca were suspended because of unpaid debts
 - decidido fora de campo — América de Quito Fuerza Amarilla (2019-10-20): awarded 3-0
 
 ### 2020
 
 - ESPN: 242 jogos casados
-- decidido fora de campo — Deportivo Cuenca Olmedo (2020-10-02): awarded 0-3; Cuenca suspended
-- decidido fora de campo — El Nacional Guayaquil City (2020-11-29): awarded 0-3, Nacional suspended
+- decidido fora de campo — Deportivo Cuenca Olmedo (2020-10-02): awarded 0-3; Cuenca suspended for financial reasons
+- decidido fora de campo — El Nacional Guayaquil City (2020-11-29): awarded 0-3, Nacional suspended for failure to pay debts
 
 ### 2021
 
@@ -433,7 +433,7 @@ Gerado por `python coleta/ecu-1/importar.py`. Pacote em `data/coleta/ecu-1/pacot
 ### 2022
 
 - ESPN: 242 jogos casados
-- decidido fora de campo — Guayaquil City Deportivo Cuenca (2022-02-20): awarded 3-0; abandoned at 2-0
+- decidido fora de campo — Guayaquil City Deportivo Cuenca (2022-02-20): awarded 3-0; abandoned at 2-0 in 25' when Cuenca had only 6 players left (having started the match with 7)
 
 ### 2023
 

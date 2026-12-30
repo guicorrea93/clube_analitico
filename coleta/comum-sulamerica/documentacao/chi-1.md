@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 109, de 1933 a 2025; 0 sem jogos.
-- **Jogos:** 22586 (22565 com placar); **gols:** 69175; **gols com autor:** 21336 (31%); **cartões:** 26756.
+- **Jogos:** 22586 (22565 com placar); **gols:** 69175; **gols com autor:** 21343 (31%); **cartões:** 26756.
 - **Clubes:** 53; **artilheiros:** 91 edições com artilheiro (111 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2047 linhas.
-- **No banco:** sim; **último commit do pacote:** 8c115538f.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 1ª divisão chilena de 1933 a 2025: uma edição por torneio que deu título de campeão (Apertura e Clausura em 1997, 2002-2009, 2011, 2012 e 2013/14-2016/17; Transición em 2013 e 2017; "2020" é a temporada 2020/21). Sem a Copa Chile, as liguillas e os jogos de promoção.
 
 ## 2. Edições, fontes e regras

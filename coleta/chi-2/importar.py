@@ -54,6 +54,16 @@ def nivel_fase(f: str) -> int:
     return NIVEL_FASE.get(f, 0)
 
 
+def nivel_alcancado(f: str) -> float:
+    """A fase alcançada na classificação (D-02): como o nivel_fase, mas a final de um torneio do ano ("Apertura: Final")
+    fica acima da semifinal do torneio (5) e abaixo da final do título (6) (RC5-463, 30/12/2026: em 2015/16 o Iberia e o
+    La Serena, que perderam as finais do Clausura e do Apertura, ficavam abaixo do Cobreloa e do Rangers, que perderam as
+    semifinais). O nivel_fase continua o mesmo para a ordem das fases (e os ids dos jogos)."""
+    if ": " in f and NIVEL_FASE.get(f.split(": ", 1)[1], 0) >= 6:
+        return 5.5
+    return nivel_fase(f)
+
+
 WIKI: dict[str, str] = {}
 TOPS: dict[str, list] = {}
 TOPS_ES: dict[str, tuple[list[str], int]] = {}
@@ -299,11 +309,11 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     nivel: dict[str, int] = defaultdict(int)
     for j in jogos:
         for x in (j["m"], j["v"]):
-            nivel[x] = max(nivel[x], nivel_fase(j["fase"]))
+            nivel[x] = max(nivel[x], nivel_alcancado(j["fase"]))
     # CHI2-003: a fase só com a tabela (as liguillas do acesso de 1984-1990) também conta como fase alcançada
     for tb in p.get("so_tabela", []):
         for r in tb["linhas"]:
-            nivel[r["clube"]] = max(nivel[r["clube"]], nivel_fase(tb["t"].fase))
+            nivel[r["clube"]] = max(nivel[r["clube"]], nivel_alcancado(tb["t"].fase))
     # campeão pela lista da RSSSF (colchamp.html)
     camp_txt = e.campeao_rsssf or cps.get(e.temporada, "")
     campeao = clube(camp_txt, e.ano_inicio) if camp_txt else None
@@ -530,7 +540,9 @@ def gravar(eds: list[dict]) -> None:
                 else:
                     obs.append(f"W.O.: vitória do {venc} (a tabela conta a vitória sem gols)")
                 gm = gv = None
-            if x and x.gm_of is not None and (x.gm, x.gv) != (x.gm_of, x.gv_of):
+            # (30/12/2026: no W.O. com o placar de campo a observação já diz "pontos para o X (decisão fora de campo);
+            # placar em campo"; o "decidido fora de campo" de baixo era repetição, 2009-0002)
+            if x and x.gm_of is not None and (x.gm, x.gv) != (x.gm_of, x.gv_of) and not (obs and obs[0].startswith("pontos para o ")):
                 obs.append(f"placar em campo {x.gm}-{x.gv}" if x.gm is not None else "decidido fora de campo")
             if x and getattr(x, "ambos_perdem", False):   # "both awarded 0-3" (PER2-012, PER3-003, 24/12/2026)
                 obs.append("derrota dada aos dois clubes, sem vencedor")

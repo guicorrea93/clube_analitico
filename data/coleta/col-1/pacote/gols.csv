@@ -80,6 +80,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0425,Deportivo Cali,Bonilla,,,normal,RSSSF
 1998-0425,Deportivo Cali,Castillo,,,normal,RSSSF
 1999-0354,Atlético Nacional,Wilmer Ortegón,48,,normal,RSSSF
+1999-0379,América de Cali,Jairo Castillo,34,,normal,RSSSF
+1999-0379,Atlético Nacional,Oswaldo McKenzie,87,,normal,RSSSF
 2000-0002,Junior de Barranquilla,Palacios,5,,normal,RSSSF
 2000-0002,Junior de Barranquilla,Mosquera,9,,normal,RSSSF
 2000-0002,Junior de Barranquilla,Arriaga,48,,normal,RSSSF
@@ -3817,6 +3819,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-finalizacion-0155,Deportivo Cali,Carlos Castillo,43,,normal,RSSSF
 2003-finalizacion-0155,Deportivo Cali,Jorge Díaz,47,,penalti,RSSSF
 2003-finalizacion-0155,Deportivo Cali,Alvaro Domínguez,69,,normal,RSSSF
+2003-finalizacion-0156,Junior de Barranquilla,Emerson Acuña,61,,normal,RSSSF
 2003-finalizacion-0157,Independiente Santa Fe,Lucas Jaramillo,18,,normal,RSSSF
 2003-finalizacion-0157,Independiente Santa Fe,Jader Rojas,24,,normal,RSSSF
 2003-finalizacion-0157,Independiente Santa Fe,Iván López,65,,normal,RSSSF

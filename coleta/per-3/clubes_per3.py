@@ -185,7 +185,7 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"comercial aguas verdes", "Comercial Aguas Verdes", 0, _T),
     (r"construccion civil", "Construcción Civil (José Leonardo Ortiz)", 0, 2019),
     (r"construccion civil", "Ucayali FC", 2020, _T),
-    (r"cooperativa bolognesi", "Cooperativa Bolognesi", 0, _T), (r"corazon de leon( a r)?", "Corazón de León", 0, _T),
+    (r"cooperativa bolognesi", "Cooperativa Bolognesi", 0, _T), (r"corazon de leon( a ?r)?", "Corazón de León", 0, _T),
     (r"corazon micaelino", "Corazón Micaelino", 0, _T), (r"(deportivo )?credicoop", "Deportivo Credicoop", 0, 2013),
     (r"credicoop san cristobal", "Credicoop San Cristóbal", 0, _T), (r"credicoop san roman", "Credicoop San Román", 0, _T),
     (r"cultural geminis", "Cultural Géminis", 0, _T), (r"(cultural )?rosario", "Cultural Rosario", 2022, 2022),
@@ -283,6 +283,9 @@ REGRAS_3: list[tuple[str, str, int, int]] = [
     (r"dep(ortivo)? municipal jazan", "Deportivo Municipal Jazán", 0, _T),
     (r"deportivo municipal de huamanga", "Deportivo Municipal de Huamanga", 0, _T),
     (r"juan aurich pastor", "Juan Aurich Pastor", 0, _T), (r"bellavista fc", "Bellavista FC (Peru)", 0, _T),
+    # a Tabla Acumulada da Liga 3 2025 (D-263 e D-74, RC5-463): "UCV II", "Universitario II" (o "II" é o time reserva),
+    # "Deportivo Municipal (P)" (o de Pangoa)
+    (r"ucv", "César Vallejo", 2025, _T), (r"deportivo municipal p", "Deportivo Municipal Pangoa", 2025, _T),
 ]
 CLUBES = ChainMap(CLUBES_3, clubes_per2.CLUBES)
 assert all(e in CLUBES for _, e, _, _ in REGRAS_3), [e for _, e, _, _ in REGRAS_3 if e not in CLUBES]
@@ -296,7 +299,7 @@ def clube(nome: str, ano: int, cidade: str | None = None) -> str | None:
     limpo = limpo.strip("|").split("|")[-1].strip()
     limpo = re.sub(r"\s*\((?:C|[*#\s]+)\)|[*#]+$", "", limpo).strip()
     limpo = re.sub(r"[\"“”]B[\"“”]", '"B"', limpo)   # aspas trocadas ('Sporting Cristal "B”', 2026)
-    if m := _RESERVA.match(limpo):
+    if (m := _RESERVA.match(limpo)) or (ano >= 2025 and (m := re.match(r"^(.*\S)\s+II$", limpo))):   # "UCV II" (2025)
         x = clube(m.group(1), ano)
         if x is None:
             return None

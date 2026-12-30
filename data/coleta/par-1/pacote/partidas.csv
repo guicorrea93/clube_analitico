@@ -12,7 +12,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1960-0011,1960,Fase única,,3,1960-04-17,,Nacional de Asunción,Cerro Porteño,5,1,,,,,,,RSSSF,rsssf:para60:66,,
 1960-0012,1960,Fase única,,3,1960-04-17,,General Caballero,Sportivo Luqueño,0,2,,,,Estadio de la Liga Paraguaya de Fútbol,,,RSSSF,rsssf:para60:67,,at LPF
 1960-0013,1960,Fase única,,3,1960-04-17,,Guaraní de Asunción,Olimpia,0,5,,,,,,,RSSSF,rsssf:para60:68,,
-1960-0014,1960,Fase única,,3,1960-04-17,,Atlético Tembetary,Libertad,,,,,wo,,,,RSSSF,rsssf:para60:69,,pontos para o Libertad (decisão fora de campo); placar em campo 2-2; awarded as a win to Libertad as Tembetary
+1960-0014,1960,Fase única,,3,1960-04-17,,Atlético Tembetary,Libertad,,,,,wo,,,,RSSSF,rsssf:para60:69,,pontos para o Libertad (decisão fora de campo); placar em campo 2-2; awarded as a win to Libertad as Tembetary used ineligible player (Aguayo)
 1960-0015,1960,Fase única,,3,1960-06-04,,River Plate de Asunción,Sol de América,2,2,,,,Estadio de la Liga Paraguaya de Fútbol,,,RSSSF,rsssf:para60:71,,at LPF
 1960-0016,1960,Fase única,,4,1960-04-23,,Sol de América,Nacional de Asunción,2,1,,,,,,,RSSSF,rsssf:para60:75,,
 1960-0017,1960,Fase única,,4,1960-04-23,,Guaraní de Asunción,Atlético Tembetary,1,4,,,,,,,RSSSF,rsssf:para60:76,,
@@ -1644,8 +1644,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0133,1999,Liguilla do Clausura,B,2,1999-10-24,,Cerro Porteño,Cerro Corá,2,2,,,,,,,RSSSF,rsssf:para99:346,,
 1999-0134,1999,Liguilla do Clausura,B,2,1999-10-24,,Sportivo San Lorenzo,Guaraní de Asunción,3,2,,,,,,,RSSSF,rsssf:para99:347,,
 1999-0135,1999,Liguilla do Clausura,B,3,1999-10-31,,Cerro Porteño,Guaraní de Asunción,1,0,,,,,,,RSSSF,rsssf:para99:350,,
-1999-0136,1999,Liguilla do Clausura,B,3,1999-10-31,,Cerro Corá,Sportivo San Lorenzo,2,1,,,,,,,RSSSF,rsssf:para99:351,,appeal by San Lorenzo on claim of ineligible
-1999-0137,1999,Liguilla do Clausura,B,3,1999-10-31,,Olimpia,12 de Octubre,1,0,,,,,,,RSSSF,rsssf:para99:352,,player Cerro Cora; apparently rejected]
+1999-0136,1999,Liguilla do Clausura,B,3,1999-10-31,,Cerro Corá,Sportivo San Lorenzo,2,1,,,,,,,RSSSF,rsssf:para99:351,,appeal by San Lorenzo on claim of ineligible player Cerro Cora; apparently rejected
+1999-0137,1999,Liguilla do Clausura,B,3,1999-10-31,,Olimpia,12 de Octubre,1,0,,,,,,,RSSSF,rsssf:para99:352,,
 1999-0138,1999,Liguilla do Clausura,B,3,1999-10-31,,Sportivo Luqueño,Atlético Colegiales,1,2,,,,,,,RSSSF,rsssf:para99:353,,
 1999-0139,1999,Semifinal do Clausura,,,1999-11-07,,Cerro Porteño,Sportivo Luqueño,1,1,4,3,,,,,RSSSF,rsssf:para99:372,,4-3 pen
 1999-0140,1999,Semifinal do Clausura,,,1999-11-07,,Olimpia,Cerro Corá,0,1,,,,,,,RSSSF,rsssf:para99:373,,
@@ -2084,7 +2084,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0010,2003,Apertura,,2,2003-02-23,,Cerro Porteño,Olimpia,1,1,,,,,,,RSSSF,rsssf:para03:54,,
 2003-0011,2003,Apertura,,3,2003-02-28,,Olimpia,Sportivo Luqueño,2,0,,,,,,,RSSSF,rsssf:para03:59,,
 2003-0012,2003,Apertura,,3,2003-02-28,,Sol de América,12 de Octubre,1,1,,,,,,,RSSSF,rsssf:para03:61,,
-2003-0013,2003,Apertura,,3,2003-03-01,,Sportivo San Lorenzo,Cerro Porteño,,,,,abd,,,,RSSSF,rsssf:para03:64,"Erwin Ávalos 22, Dante López 32, Santiago Salcedo 49]               failure",abandonado ou suspenso; não vale na tabela; abandoned at 0-3 in 70' due to light
+2003-0013,2003,Apertura,,3,2003-03-01,,Sportivo San Lorenzo,Cerro Porteño,,,,,abd,,,,RSSSF,rsssf:para03:64,"Erwin Ávalos 22, Dante López 32, Santiago Salcedo 49",abandonado ou suspenso; não vale na tabela; abandoned at 0-3 in 70' due to light failure
 2003-0014,2003,Apertura,,3,2003-03-02,,Sport Colombia,Tacuary,1,2,,,,,,,RSSSF,rsssf:para03:67,,
 2003-0015,2003,Apertura,,3,2003-03-02,,Libertad,Guaraní de Asunción,2,1,,,,,,,RSSSF,rsssf:para03:69,,
 2003-0016,2003,Apertura,,3,2003-04-03,,Sportivo San Lorenzo,Cerro Porteño,0,4,,,,,,,RSSSF,rsssf:para03:72,,remaining 20'; jogo repetido (o primeiro foi suspenso)
@@ -2470,7 +2470,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0063,2005,Apertura,,13,2005-05-15,,Guaraní de Asunción,3 de Febrero,1,0,,,,,,,RSSSF,rsssf:para05:217,,
 2005-0064,2005,Apertura,,13,2005-05-15,,Olimpia,Libertad,1,1,,,,,,,RSSSF,rsssf:para05:219,,
 2005-0065,2005,Apertura,,13,2005-06-07,,12 de Octubre,Cerro Porteño,1,1,,,,,,,RSSSF,rsssf:para05:222,,
-2005-0066,2005,Apertura,,14,2005-05-21,,General Caballero,Olimpia,,,,,abd,,,,RSSSF,rsssf:para05:227,Gabriel Ruiz Díaz 8]                         due to light failure,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 32'
+2005-0066,2005,Apertura,,14,2005-05-21,,General Caballero,Olimpia,,,,,abd,,,,RSSSF,rsssf:para05:227,Gabriel Ruiz Díaz 8,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 32' due to light failure
 2005-0067,2005,Apertura,,14,2005-05-22,,3 de Febrero,12 de Octubre,1,1,,,,,,,RSSSF,rsssf:para05:230,,
 2005-0068,2005,Apertura,,14,2005-05-22,,Tacuary,Guaraní de Asunción,1,1,,,,,,,RSSSF,rsssf:para05:232,,
 2005-0069,2005,Apertura,,14,2005-05-22,,Cerro Porteño,Nacional de Asunción,1,0,,,,,,,RSSSF,rsssf:para05:234,,
@@ -2886,7 +2886,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0076,2007,Apertura,,13,2007-05-13,15:00,12 de Octubre,Guaraní de Asunción,2,1,,,,Estadio Juan Canuto Pettengil,Itauguá,,RSSSF,rsssf:para07:254 espn:213968,,
 2007-0077,2007,Apertura,,13,2007-05-13,15:10,Cerro Porteño,Sportivo Trinidense,1,0,,,,Estadio General Pablo Rojas,Asunción,,RSSSF,rsssf:para07:256 espn:213967,,
 2007-0078,2007,Apertura,,13,2007-05-13,17:10,Olimpia,Libertad,0,1,,,,Estadio Manuel Ferreira,Asunción,,RSSSF,rsssf:para07:258 espn:213971,,
-2007-0079,2007,Apertura,,14,2007-05-18,,2 de Mayo,Sol de América,,,,,abd,,,,RSSSF,rsssf:para07:263,Pedrinho 47pen; José Ortigoza 4]             due to fog,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 68'
+2007-0079,2007,Apertura,,14,2007-05-18,,2 de Mayo,Sol de América,,,,,abd,,,,RSSSF,rsssf:para07:263,Pedrinho 47pen; José Ortigoza 4,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 68' due to fog
 2007-0080,2007,Apertura,,14,2007-05-19,10:00,2 de Mayo,Sol de América,1,2,,,,Estadio Río Parapití,Caballero,,RSSSF,rsssf:para07:266 espn:213976,,remaining 22'; jogo repetido (o primeiro foi suspenso)
 2007-0081,2007,Apertura,,14,2007-05-19,15:10,Sportivo Trinidense,12 de Octubre,1,0,,,,Estadio Martín Torres,Asunción,,RSSSF,rsssf:para07:268 espn:213978,,
 2007-0082,2007,Apertura,,14,2007-05-19,19:00,3 de Febrero,Olimpia,0,1,,,,Estadio Antonio Oddone Sarubbi,Ciudad del Este,,RSSSF,rsssf:para07:270 espn:213975,,
@@ -3290,7 +3290,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-clausura-0081,2008 Clausura,Fase única,,14,2008-10-25,18:00,Nacional de Asunción,12 de Octubre,1,0,,,,Estadio Defensores del Chaco,Asunción,,RSSSF,rsssf:para08:533 espn:246453,,
 2008-clausura-0082,2008 Clausura,Fase única,,14,2008-10-25,16:00,Sol de América,2 de Mayo,2,2,,,,Estadio Feliciano Cáceres,Luque,,RSSSF,rsssf:para08:535 espn:246454,,
 2008-clausura-0083,2008 Clausura,Fase única,,14,2008-10-25,17:00,Cerro Porteño,Sportivo Luqueño,2,2,,,,Estadio General Pablo Rojas,Asunción,,RSSSF,rsssf:para08:538 espn:246458,,
-2008-clausura-0084,2008 Clausura,Fase única,,14,2008-10-25,,Guaraní de Asunción,Libertad,,,,,abd,,,,RSSSF,rsssf:para08:541,Jonathan Fabbro 29pen;                      due to electrical storm,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 at half-time
+2008-clausura-0084,2008 Clausura,Fase única,,14,2008-10-25,,Guaraní de Asunción,Libertad,,,,,abd,,,,RSSSF,rsssf:para08:541,Jonathan Fabbro 29pen; Osvaldo David Martinez 31,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 at half-time due to electrical storm
 2008-clausura-0085,2008 Clausura,Fase única,,14,2008-10-26,17:00,Guaraní de Asunción,Libertad,1,2,,,,Estadio Rogelio Livieres,Asunción,,RSSSF,rsssf:para08:545 espn:246457,,second half; jogo repetido (o primeiro foi suspenso)
 2008-clausura-0086,2008 Clausura,Fase única,,15,2008-10-28,18:00,Olimpia,3 de Febrero,2,0,,,,Estadio Manuel Ferreira,Asunción,,RSSSF,rsssf:para08:551 espn:246462,,
 2008-clausura-0087,2008 Clausura,Fase única,,15,2008-10-29,16:00,Tacuary,Guaraní de Asunción,1,1,,,,Estadio Roberto Béttega,Asunción,,RSSSF,rsssf:para08:554 espn:246461,,
@@ -3378,7 +3378,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-apertura-0036,2009 Apertura,Fase única,,6,2009-03-22,17:30,Cerro Porteño,Rubio Ñu,0,1,,,,Estadio Felipe Giménez,Presidente Franco,,RSSSF,rsssf:para09:141 espn:259575,,
 2009-apertura-0037,2009 Apertura,Fase única,,8,2009-04-03,18:00,Nacional de Asunción,Guaraní de Asunción,2,0,,,,Estadio Arsenio Erico,Asunción,,RSSSF,rsssf:para09:148 espn:259583,,
 2009-apertura-0038,2009 Apertura,Fase única,,8,2009-04-03,19:00,Libertad,Sol de América,4,0,,,,Estadio Dr. Nicolás Leoz,Asunción,,RSSSF,rsssf:para09:150 espn:259585,,
-2009-apertura-0039,2009 Apertura,Fase única,,8,2009-04-04,,Tacuary,Cerro Porteño,,,,,abd,,,,RSSSF,rsssf:para09:154,Carlos Wilson Villagra 30]                  half-time due to darkness,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 at
+2009-apertura-0039,2009 Apertura,Fase única,,8,2009-04-04,,Tacuary,Cerro Porteño,,,,,abd,,,,RSSSF,rsssf:para09:154,Carlos Wilson Villagra 30,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 at half-time due to darkness
 2009-apertura-0040,2009 Apertura,Fase única,,8,2009-04-05,15:00,Tacuary,Cerro Porteño,0,1,,,,Estadio Roberto Béttega,Asunción,,RSSSF,rsssf:para09:157 espn:259587,,second half; jogo repetido (o primeiro foi suspenso)
 2009-apertura-0041,2009 Apertura,Fase única,,8,2009-04-05,18:00,3 de Febrero,Rubio Ñu,1,3,,,,Estadio Río Parapití,Caballero,,RSSSF,rsssf:para09:159 espn:259586,,
 2009-apertura-0042,2009 Apertura,Fase única,,8,2009-04-05,16:00,Sportivo Luqueño,Olimpia,1,1,,,,Estadio Feliciano Cáceres,Luque,,RSSSF,rsssf:para09:162 espn:259582,,
@@ -3437,7 +3437,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-apertura-0095,2009 Apertura,Fase única,,16,2009-05-24,14:30,3 de Febrero,Guaraní de Asunción,2,1,,,,Estadio Antonio Oddone Sarubbi,Ciudad del Este,,RSSSF,rsssf:para09:323 espn:259633,,
 2009-apertura-0096,2009 Apertura,Fase única,,16,2009-05-24,17:30,Libertad,Sportivo Luqueño,4,1,,,,Estadio Dr. Nicolás Leoz,Asunción,,RSSSF,rsssf:para09:326 espn:259634,,
 2009-apertura-0097,2009 Apertura,Fase única,,16,2009-05-24,15:30,12 de Octubre,Nacional de Asunción,1,1,,,,Estadio Juan Canuto Pettengil,Itauguá,,RSSSF,rsssf:para09:329 espn:259635,,
-2009-apertura-0098,2009 Apertura,Fase única,,17,2009-05-29,,2 de Mayo,3 de Febrero,,,,,abd,,,,RSSSF,rsssf:para09:334,Hébert Carmelo Martínez 8]                  due to fog,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 32'
+2009-apertura-0098,2009 Apertura,Fase única,,17,2009-05-29,,2 de Mayo,3 de Febrero,,,,,abd,,,,RSSSF,rsssf:para09:334,Hébert Carmelo Martínez 8,abandonado ou suspenso; não vale na tabela; abandoned at 0-1 in 32' due to fog
 2009-apertura-0099,2009 Apertura,Fase única,,17,2009-05-30,10:00,2 de Mayo,3 de Febrero,0,2,,,,Estadio Río Parapití,Caballero,,RSSSF,rsssf:para09:337 espn:259639,,remaining 58'; jogo repetido (o primeiro foi suspenso)
 2009-apertura-0100,2009 Apertura,Fase única,,17,2009-05-30,16:00,Guaraní de Asunción,Libertad,4,0,,,,Estadio Rogelio Livieres,Asunción,,RSSSF,rsssf:para09:339 espn:259638,,
 2009-apertura-0101,2009 Apertura,Fase única,,17,2009-05-30,18:00,Rubio Ñu,Cerro Porteño,0,1,,,,Estadio Don Eduardo Acosta Caballero,Asunción,,RSSSF,rsssf:para09:342 espn:259641,,
@@ -4084,14 +4084,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-clausura-0080,2011 Clausura,Fase única,,14,2011-10-29,16:00,Nacional de Asunción,Sol de América,0,1,,,,Estadio Arsenio Erico,Asunción,,RSSSF,rsssf:para2011:670 espn:331583,,
 2011-clausura-0081,2011 Clausura,Fase única,,14,2011-10-30,18:30,Guaraní de Asunción,3 de Febrero,0,0,,,,Estadio Rogelio Livieres,Asunción,,RSSSF,rsssf:para2011:673 espn:331586,,
 2011-clausura-0082,2011 Clausura,Fase única,,14,2011-10-30,18:30,Olimpia,Libertad,0,2,,,,Estadio Manuel Ferreira,Asunción,,RSSSF,rsssf:para2011:674 espn:331585,,
-2011-clausura-0083,2011 Clausura,Fase única,,14,2011-10-30,16:30,Sportivo Luqueño,Rubio Ñu,0,2,,,,Estadio Feliciano Cáceres,Luque,,RSSSF,rsssf:para2011:676 espn:331581,,abandoned at 0-2 in 59' due to crowd trouble;
+2011-clausura-0083,2011 Clausura,Fase única,,14,2011-10-30,16:30,Sportivo Luqueño,Rubio Ñu,0,2,,,,Estadio Feliciano Cáceres,Luque,,RSSSF,rsssf:para2011:676 espn:331581,,abandoned at 0-2 in 59' due to crowd trouble; result stood
 2011-clausura-0084,2011 Clausura,Fase única,,14,2011-10-30,18:00,Tacuary,General Caballero,4,0,,,,Estadio Roberto Béttega,Asunción,,RSSSF,rsssf:para2011:678 espn:331584,,
 2011-clausura-0085,2011 Clausura,Fase única,,15,2011-11-05,19:00,Cerro Porteño,Nacional de Asunción,1,3,,,,Estadio General Pablo Rojas,Asunción,,RSSSF,rsssf:para2011:684 espn:331591,,
 2011-clausura-0086,2011 Clausura,Fase única,,15,2011-11-05,16:45,General Caballero,Olimpia,1,2,,,,Estadio Feliciano Cáceres,Luque,,RSSSF,rsssf:para2011:686 espn:331589,,
 2011-clausura-0087,2011 Clausura,Fase única,,15,2011-11-06,18:45,Libertad,Guaraní de Asunción,3,2,,,,Estadio Dr. Nicolás Leoz,Asunción,,RSSSF,rsssf:para2011:689 espn:331588,,
 2011-clausura-0088,2011 Clausura,Fase única,,15,2011-11-06,16:30,Rubio Ñu,3 de Febrero,2,1,,,,Estadio Don Eduardo Acosta Caballero,Asunción,,RSSSF,rsssf:para2011:692 espn:331587,,
 2011-clausura-0089,2011 Clausura,Fase única,,15,2011-11-06,16:30,Sol de América,Tacuary,1,1,,,,Estadio Luis Alfonso Giagni,Asunción,,RSSSF,rsssf:para2011:694 espn:331590,,
-2011-clausura-0090,2011 Clausura,Fase única,,15,2011-11-06,16:30,Sportivo Luqueño,Independiente de Campo Grande,0,3,,,,Estadio Feliciano Cáceres,Luque,,RSSSF,rsssf:para2011:696 espn:331592,,abandoned at 0-3 in 86' due to crowd trouble;
+2011-clausura-0090,2011 Clausura,Fase única,,15,2011-11-06,16:30,Sportivo Luqueño,Independiente de Campo Grande,0,3,,,,Estadio Feliciano Cáceres,Luque,,RSSSF,rsssf:para2011:696 espn:331592,,abandoned at 0-3 in 86' due to crowd trouble; result stood
 2011-clausura-0091,2011 Clausura,Fase única,,16,2011-11-16,19:00,Guaraní de Asunción,General Caballero,1,2,,,,Estadio Rogelio Livieres,Asunción,,RSSSF,rsssf:para2011:701 espn:331597,,
 2011-clausura-0092,2011 Clausura,Fase única,,16,2011-11-16,16:45,Independiente de Campo Grande,Rubio Ñu,3,1,,,,Estadio Ricardo Gregor,Asunción,,RSSSF,rsssf:para2011:703 espn:331593,,
 2011-clausura-0093,2011 Clausura,Fase única,,16,2011-11-16,18:30,Nacional de Asunción,Sportivo Luqueño,2,1,,,,Estadio Defensores del Chaco,Asunción,,RSSSF,rsssf:para2011:705 espn:331594,,
@@ -5727,7 +5727,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-apertura-0005,2018 Apertura,Fase única,,1,2018-02-04,20:20,Nacional de Asunción,Cerro Porteño,2,1,,,,Estadio Defensores del Chaco,Asunción,5543,RSSSF,rsssf:para2018:54 espn:501223,,
 2018-apertura-0006,2018 Apertura,Fase única,,1,2018-02-05,19:00,Independiente de Campo Grande,Olimpia,1,2,,,,Estadio Defensores del Chaco,Asunción,3029,RSSSF,rsssf:para2018:57 espn:501226,,
 2018-apertura-0007,2018 Apertura,Fase única,,2,2018-02-09,18:00,Deportivo Capiatá,Sportivo Luqueño,4,1,,,,Estadio Erico Galeano Segovia (Capiatá),Capiata,848,RSSSF,rsssf:para2018:62 espn:501221,,
-2018-apertura-0008,2018 Apertura,Fase única,,2,2018-02-09,20:20,Independiente de Campo Grande,Nacional de Asunción,0,3,,,awd,Estadio Ricardo Gregor,Asunción,395,RSSSF,rsssf:para2018:65 espn:501220,"Alejandro Nicolas Martinez 6pen, 61,        fielded ineligible player","decidido fora de campo; awarded 0-3, originally 4-0; Independiente"
+2018-apertura-0008,2018 Apertura,Fase única,,2,2018-02-09,20:20,Independiente de Campo Grande,Nacional de Asunción,0,3,,,awd,Estadio Ricardo Gregor,Asunción,395,RSSSF,rsssf:para2018:65 espn:501220,"Alejandro Nicolas Martinez 6pen, 61, Carlos Sebastian Ferreira 37, 68","decidido fora de campo; awarded 0-3, originally 4-0; Independiente fielded ineligible player"
 2018-apertura-0009,2018 Apertura,Fase única,,2,2018-02-10,18:00,Sol de América,Deportivo Santaní,3,2,,,,Estadio Luis Alfonso Giagni,Asunción,187,RSSSF,rsssf:para2018:69 espn:501217,,
 2018-apertura-0010,2018 Apertura,Fase única,,2,2018-02-10,20:20,Libertad,Guaraní de Asunción,2,0,,,,Estadio La Huerta,Asunción,1077,RSSSF,rsssf:para2018:72 espn:501219,,
 2018-apertura-0011,2018 Apertura,Fase única,,2,2018-02-11,18:00,3 de Febrero,Cerro Porteño,1,1,,,,Estadio Antonio Aranda,Ciudad del Este,17782,RSSSF,rsssf:para2018:75 espn:501216,,
@@ -6098,7 +6098,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-apertura-0112,2019 Apertura,Fase única,,19,2019-05-01,17:00,Deportivo Capiatá,Olimpia,2,2,,,,Estadio Erico Galeano Segovia (Capiatá),Capiata,12214,RSSSF,rsssf:para2019:399 espn:530376,,
 2019-apertura-0113,2019 Apertura,Fase única,,19,2019-05-01,17:00,Cerro Porteño,Sportivo San Lorenzo,1,1,,,,Estadio La Nueva Olla,Asunción,8462,RSSSF,rsssf:para2019:402 espn:530379,,
 2019-apertura-0114,2019 Apertura,Fase única,,19,2019-05-02,19:00,Libertad,Nacional de Asunción,1,2,,,,Estadio La Huerta,Asunción,124,RSSSF,rsssf:para2019:405 espn:530375,,
-2019-apertura-0115,2019 Apertura,Fase única,,20,2019-05-05,19:10,Sportivo San Lorenzo,Libertad,3,0,,,awd,Estadio Gunther Vogel,San Lorenzo,416,RSSSF,rsssf:para2019:410 espn:530372,"Christian David Paredes 34, Sebastian Mauricio Fernandez 80,                       foreigners","decidido fora de campo; awarded 3-0; originally 3-4, Libertad fielded five"
+2019-apertura-0115,2019 Apertura,Fase única,,20,2019-05-05,19:10,Sportivo San Lorenzo,Libertad,3,0,,,awd,Estadio Gunther Vogel,San Lorenzo,416,RSSSF,rsssf:para2019:410 espn:530372,"Christian David Paredes 34, Sebastian Mauricio Fernandez 80, Luis Enrique Caceres 93; Adrian Emmanuel Martinez 39, Oscar Rene Cardozo 45+2, 58, 70","decidido fora de campo; awarded 3-0; originally 3-4, Libertad fielded five foreigners"
 2019-apertura-0116,2019 Apertura,Fase única,,20,2019-05-06,17:30,Nacional de Asunción,Deportivo Capiatá,2,1,,,,Estadio Arsenio Erico,Asunción,210,RSSSF,rsssf:para2019:414 espn:530369,,
 2019-apertura-0117,2019 Apertura,Fase única,,20,2019-05-06,19:30,River Plate de Asunción,Guaraní de Asunción,0,1,,,,Estadio River Plate (Asunción),Asunción,200,RSSSF,rsssf:para2019:416 espn:530371,,
 2019-apertura-0118,2019 Apertura,Fase única,,20,2019-05-07,17:00,Deportivo Santaní,Sol de América,2,3,,,,Estadio Juan José Vázquez,,133,RSSSF,rsssf:para2019:419 espn:530373,,
@@ -6269,7 +6269,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-apertura-0019,2020 Apertura,Fase única,,4,2020-02-07,18:00,Guaireña,Sol de América,2,0,,,,Estadio Parque del Guairá,Villarrica,5127,RSSSF,rsssf:para2020:95 espn:561135,,
 2020-apertura-0020,2020 Apertura,Fase única,,4,2020-02-07,20:15,Libertad,River Plate de Asunción,2,1,,,,Estadio La Huerta,Asunción,4200,RSSSF,rsssf:para2020:97 espn:561134,,
 2020-apertura-0021,2020 Apertura,Fase única,,4,2020-02-08,18:00,Sportivo San Lorenzo,Nacional de Asunción,1,1,,,,Estadio Gunther Vogel,San Lorenzo,764,RSSSF,rsssf:para2020:100 espn:561132,,
-2020-apertura-0022,2020 Apertura,Fase única,,4,2020-02-08,20:15,Guaraní de Asunción,Olimpia,0,3,,,awd,Estadio Rogelio Livieres,Asunción,2024,RSSSF,rsssf:para2020:102 espn:561133,"Rafael Bobadilla 17, 59pen,                 six foreign players during injury time","decidido fora de campo; awarded 0-3, originally 4-2; Guaraní fielded"
+2020-apertura-0022,2020 Apertura,Fase única,,4,2020-02-08,20:15,Guaraní de Asunción,Olimpia,0,3,,,awd,Estadio Rogelio Livieres,Asunción,2024,RSSSF,rsssf:para2020:102 espn:561133,"Rafael Bobadilla 17, 59pen, Fernando Fabian Fernandez 89, 95; Alejandro Daniel Silva 51pen, Roque Luis Santa Cruz 87","decidido fora de campo; awarded 0-3, originally 4-2; Guaraní fielded six foreign players during injury time"
 2020-apertura-0023,2020 Apertura,Fase única,,4,2020-02-09,19:00,12 de Octubre,Cerro Porteño,1,4,,,,Estadio Luis Alberto Salinas Tanasio,Itagua,3881,RSSSF,rsssf:para2020:106 espn:561131,,
 2020-apertura-0024,2020 Apertura,Fase única,,4,2020-02-10,18:30,General Díaz,Sportivo Luqueño,1,3,,,,Estadio General Adrián Jara,Luque,511,RSSSF,rsssf:para2020:110 espn:561136,,
 2020-apertura-0025,2020 Apertura,Fase única,,5,2020-02-14,20:00,Sportivo Luqueño,Libertad,1,2,,,,Estadio Luis Alberto Salinas Tanasio,Itagua,319,RSSSF,rsssf:para2020:115 espn:561129,,
@@ -7180,7 +7180,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-apertura-0015,2024 Apertura,Fase única,,3,2024-01-28,18:30,General Caballero JLM,Sportivo Ameliano,1,1,,,,Estadio Leandro Ovelar,Doctor Juan León Mallorquín,,RSSSF,rsssf:para2024:82 espn:695674,,
 2024-apertura-0016,2024 Apertura,Fase única,,3,2024-01-28,20:50,Guaraní de Asunción,Tacuary,3,0,,,,Estadio Rogelio Livieres,Asunción,,RSSSF,rsssf:para2024:84 espn:695675,,
 2024-apertura-0017,2024 Apertura,Fase única,,3,2024-01-29,18:30,Sportivo Trinidense,Libertad,1,2,,,,Estadio Luis Alfonso Giagni,Asunción,578,RSSSF,rsssf:para2024:87 espn:695677,,
-2024-apertura-0018,2024 Apertura,Fase única,,3,2024-01-29,20:50,Cerro Porteño,2 de Mayo,0,3,,,awd,Estadio Defensores del Chaco,Asunción,,RSSSF,rsssf:para2024:89 espn:695676,,decidido fora de campo; awarded 0-3; abandoned at 0-0
+2024-apertura-0018,2024 Apertura,Fase única,,3,2024-01-29,20:50,Cerro Porteño,2 de Mayo,0,3,,,awd,Estadio Defensores del Chaco,Asunción,,RSSSF,rsssf:para2024:89 espn:695676,,decidido fora de campo; awarded 0-3; abandoned at 0-0 at 55' due to crowd trouble
 2024-apertura-0019,2024 Apertura,Fase única,,4,2024-02-02,18:15,Nacional de Asunción,Guaraní de Asunción,1,4,,,,Estadio Arsenio Erico,Asunción,,RSSSF,rsssf:para2024:93 espn:695680,,
 2024-apertura-0020,2024 Apertura,Fase única,,4,2024-02-02,20:45,Sol de América,Sportivo Trinidense,2,3,,,,Estadio Luis Alfonso Giagni,Asunción,,RSSSF,rsssf:para2024:96 espn:695679,,
 2024-apertura-0021,2024 Apertura,Fase única,,4,2024-02-03,19:00,Tacuary,Sportivo Luqueño,1,1,,,,Estadio Luis Alfonso Giagni,Asunción,,RSSSF,rsssf:para2024:100 espn:695683,,
@@ -7790,7 +7790,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2026-apertura-0097,2026 Apertura,Fase única,,17,2026-04-17,,Sportivo Trinidense,Sportivo San Lorenzo,2,1,,,,,,,RSSSF,rsssf:para2026:323,,
 2026-apertura-0098,2026 Apertura,Fase única,,17,2026-04-18,,Guaraní de Asunción,Sportivo Luqueño,2,1,,,,,,,RSSSF,rsssf:para2026:326,,
 2026-apertura-0099,2026 Apertura,Fase única,,17,2026-04-18,,Deportivo Recoleta,2 de Mayo,5,0,,,,,,,RSSSF,rsssf:para2026:328,,
-2026-apertura-0100,2026 Apertura,Fase única,,17,2026-04-19,,Olimpia,Cerro Porteño,3,0,,,awd,,,,RSSSF,rsssf:para2026:332,,decidido fora de campo; awarded 3-0; abandoned at 0-0 in 30' due
+2026-apertura-0100,2026 Apertura,Fase única,,17,2026-04-19,,Olimpia,Cerro Porteño,3,0,,,awd,,,,RSSSF,rsssf:para2026:332,,decidido fora de campo; awarded 3-0; abandoned at 0-0 in 30' due to crowd trouble
 2026-apertura-0101,2026 Apertura,Fase única,,17,2026-04-20,,Sportivo Ameliano,Nacional de Asunción,1,1,,,,,,,RSSSF,rsssf:para2026:334,,
 2026-apertura-0102,2026 Apertura,Fase única,,17,2026-04-21,,Rubio Ñu,Libertad,3,0,,,,,,,RSSSF,rsssf:para2026:337,,
 2026-apertura-0103,2026 Apertura,Fase única,,18,2026-04-24,,Nacional de Asunción,Deportivo Recoleta,2,1,,,,,,,RSSSF,rsssf:para2026:342,,

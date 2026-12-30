@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 7824 (7807 com placar); **gols:** 20900; **gols com autor:** 15853 (76%); **cartões:** 14271.
 - **Clubes:** 49; **artilheiros:** 110 edições com artilheiro (140 linhas, com empates).
 - **Classificação final:** 134 edições; **tabelas publicadas guardadas para conferência:** 1517 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 1ª divisão paraguaia de 1906 a 2025: um campeão por ano até 2007 e uma edição por torneio (Apertura e Clausura) de 2008 em diante. Jogos de 1960-1967, 1981 e 1996 em diante; nos outros anos, só o campeão, o vice e a tabela parcial quando há (nenhuma fonte pública tem os jogos).
 
 ## 2. Edições, fontes e regras
@@ -546,10 +546,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Correções da revisão feitas em 23/11 (ids em docs/coleta/pedidos-sulamerica.md): campeão e vice da lista sempre em 1º e 2º (vice da es nos anos de vice duplo, D-22 a), tabelas parciais inteiras, 1982-1995 sem tabela de uma fase só, pré-temporada de 1962-1966 e copas de 2000, 2004 e 2005 fora, clubes (D-25 c e d), ESPN (gol sem lado, jogador '2', estádio sem patrocinador) e o Apertura 2026 (D-01).
 - Abertos fechados em 24/11: PY-008 (1996-2007: fases do Apertura e do Clausura com o nome do torneio, 'Final do Apertura'; 1981: 1º turno, triangular de desempate e final do ano), PY-012 (rebaixados pelas notas das páginas da RSSSF, explicacoes.REBAIXADOS: 55 marcas novas), PY-018 (artilheiros de 2011 em diante pela Wikipédia em espanhol, goleadores_es.py), PY-019 (números da paratops mantidos, divergências explicadas) e PY-031 (textos da ficha).
 - Rebaixados sem fonte: 2008 (a página não traz a tabela de promedios) e os anos antes de 1981.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/par-1.md`):
-
-- RC5-405 (media) B classificação (desempates somados, RC5-137) — 1961; 1963; 1965; 1967; 1981; 1997; 1998; 1999; 2002; 2003; 2006; 2015 Clausura: Plano de coleta ('Desempate fora da tabela') e RC5-137: corrigido na par-2 e nas 5 ligas do RC5-137, mas não na par-1 (conta em revisao/RC6/SA10/soma_desempate.py) | SUGESTÃO: soma() sem as fases 'Desempate' (a ordem con
 
 ## 10. Arquivos e comandos
 

@@ -352,7 +352,7 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 
 ### 1960
 
-- W.O./pontos para o visitante — Atlético Tembetary 2-2 Libertad (1960-04-17): awarded as a win to Libertad as Tembetary
+- W.O./pontos para o visitante — Atlético Tembetary 2-2 Libertad (1960-04-17): awarded as a win to Libertad as Tembetary used ineligible player (Aguayo)
 - abandonado/suspenso, sem valer — Libertad Olimpia (1960-10-30): abandoned at 0-2 in 43'
 
 ### 1961
@@ -587,7 +587,7 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 ### 2003
 
 - artilheiro pela lista da RSSSF (paratops); Erwin Ávalos (Cerro Porteño) com 17 gols; a Wikipédia em espanhol dá 16. Sem 3ª fonte: fica a RSSSF (PY-019)
-- abandonado/suspenso, sem valer — Sportivo San Lorenzo Cerro Porteño (2003-03-01): abandoned at 0-3 in 70' due to light
+- abandonado/suspenso, sem valer — Sportivo San Lorenzo Cerro Porteño (2003-03-01): abandoned at 0-3 in 70' due to light failure
 
 ### 2004
 
@@ -597,7 +597,7 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 
 - ESPN: 84 jogos casados
 - corrigido — General Caballero x Libertad (2005-11-26): General Caballero 2-1 em campo; pontos para o Libertad (jogador suspenso); a tabela conta os gols de campo (PY-029)
-- abandonado/suspenso, sem valer — General Caballero Olimpia (2005-05-21): abandoned at 1-0 in 32'
+- abandonado/suspenso, sem valer — General Caballero Olimpia (2005-05-21): abandoned at 1-0 in 32' due to light failure
 - W.O./pontos para o visitante — General Caballero Libertad (2005-11-26): awarded to Libertad; originally 2-1, Gral. Caballero used suspended player
 
 ### 2006
@@ -607,7 +607,7 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 ### 2007
 
 - ESPN: 265 jogos casados
-- abandonado/suspenso, sem valer — 2 de Mayo Sol de América (2007-05-18): abandoned at 1-1 in 68'
+- abandonado/suspenso, sem valer — 2 de Mayo Sol de América (2007-05-18): abandoned at 1-1 in 68' due to fog
 
 ### 2008 Apertura
 
@@ -616,13 +616,13 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 ### 2008 Clausura
 
 - ESPN: 130 jogos casados
-- abandonado/suspenso, sem valer — Guaraní de Asunción Libertad (2008-10-25): abandoned at 1-1 at half-time
+- abandonado/suspenso, sem valer — Guaraní de Asunción Libertad (2008-10-25): abandoned at 1-1 at half-time due to electrical storm
 
 ### 2009 Apertura
 
 - ESPN: 132 jogos casados
-- abandonado/suspenso, sem valer — Tacuary Cerro Porteño (2009-04-04): abandoned at 0-1 at
-- abandonado/suspenso, sem valer — 2 de Mayo 3 de Febrero (2009-05-29): abandoned at 0-1 in 32'
+- abandonado/suspenso, sem valer — Tacuary Cerro Porteño (2009-04-04): abandoned at 0-1 at half-time due to darkness
+- abandonado/suspenso, sem valer — 2 de Mayo 3 de Febrero (2009-05-29): abandoned at 0-1 in 32' due to fog
 
 ### 2009 Clausura
 
@@ -696,7 +696,7 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 ### 2018 Apertura
 
 - ESPN: 132 jogos casados
-- decidido fora de campo — Independiente de Campo Grande Nacional de Asunción (2018-02-09): awarded 0-3, originally 4-0; Independiente
+- decidido fora de campo — Independiente de Campo Grande Nacional de Asunción (2018-02-09): awarded 0-3, originally 4-0; Independiente fielded ineligible player
 
 ### 2018 Clausura
 
@@ -705,7 +705,7 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 ### 2019 Apertura
 
 - ESPN: 132 jogos casados
-- decidido fora de campo — Sportivo San Lorenzo Libertad (2019-05-05): awarded 3-0; originally 3-4, Libertad fielded five
+- decidido fora de campo — Sportivo San Lorenzo Libertad (2019-05-05): awarded 3-0; originally 3-4, Libertad fielded five foreigners
 
 ### 2019 Clausura
 
@@ -714,7 +714,7 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 ### 2020 Apertura
 
 - ESPN: 132 jogos casados
-- decidido fora de campo — Guaraní de Asunción Olimpia (2020-02-08): awarded 0-3, originally 4-2; Guaraní fielded
+- decidido fora de campo — Guaraní de Asunción Olimpia (2020-02-08): awarded 0-3, originally 4-2; Guaraní fielded six foreign players during injury time
 
 ### 2020 Clausura
 
@@ -749,7 +749,7 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 ### 2024 Apertura
 
 - ESPN: 132 jogos casados
-- decidido fora de campo — Cerro Porteño 2 de Mayo (2024-01-29): awarded 0-3; abandoned at 0-0
+- decidido fora de campo — Cerro Porteño 2 de Mayo (2024-01-29): awarded 0-3; abandoned at 0-0 at 55' due to crowd trouble
 
 ### 2024 Clausura
 
@@ -765,5 +765,5 @@ Gerado por `python coleta/par-1/importar.py`. Pacote em `data/coleta/par-1/pacot
 
 ### 2026 Apertura
 
-- decidido fora de campo — Olimpia Cerro Porteño (2026-04-19): awarded 3-0; abandoned at 0-0 in 30' due
+- decidido fora de campo — Olimpia Cerro Porteño (2026-04-19): awarded 3-0; abandoned at 0-0 in 30' due to crowd trouble
 

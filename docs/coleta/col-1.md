@@ -67,13 +67,13 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 | 1995/96 | 16 | 456 (456) | 1216 | 0 | 9 / 4 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1996/97 | 16 | 380 (380) | 948 | 0 | 4 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1998 | 16 | 426 (426) | 1159 | 80 | 0 / 0 | Deportivo Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 1999 | 16 | 380 (380) | 997 | 1 | 5 / 2 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1999 | 16 | 380 (380) | 997 | 3 | 5 / 2 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2000 | 16 | 364 (364) | 972 | 972 | 4 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2001 | 16 | 378 (378) | 927 | 927 | 5 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2002 Apertura | 18 | 224 (224) | 504 | 502 | 3 / 0 | América de Cali | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2002 Finalización | 18 | 224 (224) | 525 | 521 | 3 / 0 | Independiente Medellín | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003 Apertura | 18 | 188 (188) | 449 | 449 | 2 / 1 | Once Caldas | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2003 Finalización | 18 | 188 (188) | 447 | 425 | 3 / 0 | Deportes Tolima | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2003 Finalización | 18 | 188 (188) | 447 | 426 | 3 / 0 | Deportes Tolima | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2004 Apertura | 18 | 188 (188) | 465 | 465 | 3 / 0 | Independiente Medellín | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2004 Finalización | 18 | 188 (188) | 447 | 442 | 3 / 0 | Junior de Barranquilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2005 Apertura | 18 | 188 (188) | 456 | 454 | 3 / 0 | Atlético Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -878,6 +878,8 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 - tabela publicada x jogos — col99:750: Deportivo Pasto tabela [50, 14, 16, 20, 72, 76] jogos [50, 14, 16, 20, 72, 77] — mesmo número de jogos; a diferença não cabe num jogo só com outro clube da tabela: mais de um placar diferente nos jogos do clube ou erro da tabela (a página não diz qual)
 - corrigido — Independiente Medellín x Atlético Nacional (1999-12-08): final do Clausura (Medellín x Nacional), não a do ano (CO-014)
 - corrigido — Atlético Nacional x Independiente Medellín (1999-12-12): final do Clausura (Medellín x Nacional), não a do ano (CO-014)
+- corrigido — América de Cali x Atlético Nacional (1999-12-16): final, ida: autores do colchete da página (col99:706), estádio e público do colchete "Stadium: Pascual Guerrero, Cali - 31.395 persons" (col99:707), que o leitor juntava aos autores com o "lines-ups:" (RC5-459)
+- corrigido — Atlético Nacional x América de Cali (1999-12-19): final, volta (0-0): sem autores; estádio e público do colchete "Stadium: Atanasio Girardot, Medellín - 41.568 persons" (col99:722), que o leitor punha nos autores com o árbitro e o "lines-ups:"; pênaltis 4-2 do "Nacional won 4-2 on penalties" (col99:739) (RC5-459)
 - linha lida como jogo e descartada (clube não reconhecido): col99:736 «América: Oviedo x (failed), Pérez 2-0 (failed), Moreno 3-1»
 - linha lida como jogo e descartada (clube não reconhecido): col99:739 «Nacional won x on penalties»
 
@@ -905,7 +907,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 
 ### 2003 Finalización
 
-- sem ocorrências
+- corrigido — Junior de Barranquilla x Cortuluá (2003-11-02): nota da página (col03:950-951) grudada nos autores ("Emerson Acuña 61 After this match one galery..."): autores do colchete deles, a nota na observação, em português
 
 ### 2004 Apertura
 
@@ -1024,7 +1026,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 ### 2015 Finalización
 
 - ESPN: 214 jogos casados
-- decidido fora de campo — Deportivo Cali Jaguares de Córdoba (2015-07-12): awarded 0-3, originally 0-1; Cali fielded
+- decidido fora de campo — Deportivo Cali Jaguares de Córdoba (2015-07-12): awarded 0-3, originally 0-1; Cali fielded suspended player
 
 ### 2016 Apertura
 
@@ -1060,12 +1062,12 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 ### 2019 Finalización
 
 - ESPN: 223 jogos casados
-- decidido fora de campo — Águilas Doradas Deportes Tolima (2019-07-26): awarded 3-0; originally 0-2, Tolima
+- decidido fora de campo — Águilas Doradas Deportes Tolima (2019-07-26): awarded 3-0; originally 0-2, Tolima fielded ineligible player
 
 ### 2020 Apertura
 
 - ESPN: 214 jogos casados
-- decidido fora de campo — Once Caldas Deportivo Pereira (2020-10-06): awarded 0-3, originally 2-2; Caldas
+- decidido fora de campo — Once Caldas Deportivo Pereira (2020-10-06): awarded 0-3, originally 2-2; Caldas fielded suspended player
 - decidido fora de campo — Cúcuta Deportivo América de Cali (2020-11-12): awarded 0-3, Cúcuta entered liquidation
 - decidido fora de campo — Atlético Nacional Cúcuta Deportivo (2020-11-15): awarded 3-0, Cúcuta entered liquidation
 
@@ -1091,7 +1093,7 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 ### 2023 Apertura
 
 - ESPN: 226 jogos casados
-- decidido fora de campo — Once Caldas Alianza FC (2023-04-18): awarded 0-3; originally 1-2; Caldas
+- decidido fora de campo — Once Caldas Alianza FC (2023-04-18): awarded 0-3; originally 1-2; Caldas supporters had invaded the pitch
 
 ### 2023 Finalización
 
@@ -1100,13 +1102,13 @@ Gerado por `python coleta/col-1/importar.py`. Pacote em `data/coleta/col-1/pacot
 ### 2024 Apertura
 
 - ESPN: 216 jogos casados
-- decidido fora de campo — Patriotas Boyacá Deportivo Pereira (2024-03-10): awarded 0-3; abandoned at 0-2 in 64' due
+- decidido fora de campo — Patriotas Boyacá Deportivo Pereira (2024-03-10): awarded 0-3; abandoned at 0-2 in 64' due to pitch invasion
 
 ### 2024 Finalización
 
 - ESPN: 216 jogos casados
 - decidido fora de campo — Deportivo Cali Deportivo Pasto (2024-09-02): awarded 0-3, originally 0-2
-- decidido fora de campo — Atlético Nacional Junior de Barranquilla (2024-09-26): awarded 0-3; abandoned at 2-0 in 56' due
+- decidido fora de campo — Atlético Nacional Junior de Barranquilla (2024-09-26): awarded 0-3; abandoned at 2-0 in 56' due to crowd trouble
 
 ### 2025 Apertura
 

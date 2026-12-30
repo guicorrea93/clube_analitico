@@ -170,6 +170,7 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
         log.append(f"campeão da lista da RSSSF não reconhecido: {camp_txt}")
     final = classificacao(e, p, calc, nivel, campeao, clubes)
     log += p.pop("log_punicoes", [])   # parecer de 23/12/2026, item 2 (ajustes_sul)
+    log += p.pop("log_ordem", [])   # D-263 e D-74: a Tabla Acumulada (ordem_da_pagina)
     return {"e": e, "p": p, "difs": difs, "log": log, "clubes": clubes, "campeao": campeao, "camp_txt": camp_txt,
             "final": final, "fases": fases}
 
@@ -222,6 +223,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "fonte": "calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)"})
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
+        fases.ordem_pagina = ordem_da_pagina(e, p, clubes)   # D-263 e D-74 (RC5-462, RC5-463)
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
@@ -236,6 +238,28 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     return linhas
+
+
+def ordem_da_pagina(e: Edicao, p: dict, clubes: list[str]) -> dict | None:
+    """D-263, item 4, e D-74 (Guilherme, 29/12/2026; RC5-462, RC5-463): a "Tabla Acumulada" da Wikipédia em espanhol
+    (Liga 3 2025 e 2026: a 1ª fase e as liguillas somadas, a tabela que dá a localía no mata-mata; módulo Football table,
+    orden_equipo) é a classificação que a página publica: dentro da fase alcançada, vale a ordem dela (ordem_final.chave,
+    fases.ordem_pagina). Só quando a tabela tem todos os clubes da edição e os jogos de cada um batem com os jogos das fases
+    de liga do pacote (sem o mata-mata); o motivo vai para o log da edição."""
+    chave_wiki = e.wiki or e.chave_wiki   # 2025: a página só da ficha (chave_wiki)
+    if not chave_wiki:
+        return None
+    import wiki_tabelas
+    tbs = wiki_tabelas.tabelas(chave_wiki, so=r"(?i)tabla acumulada")
+    if not tbs:
+        return None
+    liga = soma([j for j in p["jogos"] if not eh_mata(j["fase"])], set(clubes))
+    ordem, prova = ordem_final.ordem_publicada(tbs, lambda n: clube(n, e.ano_inicio), clubes,
+                                               {c: x[0] for c, x in liga.items()})
+    p.setdefault("log_ordem", []).append(
+        f"D-263/D-74: ordem dentro da fase alcançada pela Tabla Acumulada ({prova})" if ordem else
+        f"D-263/D-74: Tabla Acumulada não usada ({prova})")
+    return ordem
 
 
 VICES: dict[str, str] = {}

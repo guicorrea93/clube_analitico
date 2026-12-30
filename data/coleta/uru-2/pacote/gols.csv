@@ -643,6 +643,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0062,Deportivo Maldonado,Jorge Cazulo 23 pen,66,,normal,RSSSF
 2009-10-0062,Deportivo Maldonado,Agustín Márquez,77,,normal,RSSSF
 2009-10-0063,Boston River,Antonio Gerónimo Suárez,22,,normal,RSSSF
+2009-10-0064,Bella Vista,José Luis Tancredi,20,,normal,RSSSF
+2009-10-0064,Bella Vista,Federico Rodríguez,31,,normal,RSSSF
+2009-10-0064,Bella Vista,Federico Rodríguez,74,,normal,RSSSF
+2009-10-0064,Bella Vista,Pablo Cepellini,42,,normal,RSSSF
+2009-10-0064,Rentistas,Biagio Monzillo,39,,normal,RSSSF
+2009-10-0064,Rentistas,Bruno García,60,,normal,RSSSF
 2009-10-0065,Juventud de Las Piedras,Matías Britos,69,,normal,RSSSF
 2009-10-0066,El Tanque Sisley,Mauricio Santiago,52,,contra,RSSSF
 2009-10-0067,Sud América,Gonzalo Curbelo Blanchet,38,,normal,RSSSF
@@ -1527,6 +1533,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-12-0143,Juventud de Las Piedras,Mauro Rodríguez,55,,normal,RSSSF
 2011-12-0144,Deportivo Maldonado,Gonzalo Amarilla,6,,normal,RSSSF
 2011-12-0144,Tacuarembó,Nicolás Gard,67,,normal,RSSSF
+2011-12-0145,Miramar Misiones,Adolfo Barán,9,,normal,RSSSF
+2011-12-0145,Miramar Misiones,Ignacio Lemmo,30,,penalti,RSSSF
+2011-12-0145,Miramar Misiones,Federico Fernández,51,,normal,RSSSF
+2011-12-0145,Miramar Misiones,Federico Ramos,76,,normal,RSSSF
+2011-12-0145,Miramar Misiones,Agustín Trinidad,82,,normal,RSSSF
 2011-12-0146,Rocha FC,Luis Magureguy,79,,normal,RSSSF
 2011-12-0146,Juventud de Las Piedras,Brian De Barros,57,,normal,RSSSF
 2011-12-0146,Juventud de Las Piedras,Mauro Aldave,78,,normal,RSSSF

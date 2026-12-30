@@ -970,7 +970,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0090,2009,Fase única,,18,2009-08-08,,Pilcomayo,Cristóbal Colón de Ñemby,,,,,abd,,,,RSSSF,rsssf:para09:1427,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 45'
 2009-0091,2009,Fase única,,18,2009-08-12,,Pilcomayo,Cristóbal Colón de Ñemby,0,0,,,,,,,RSSSF,rsssf:para09:1429,,remaining 45'; jogo repetido (o primeiro foi suspenso)
 2009-0092,2009,Fase única,,18,2009-08-12,,1° de Marzo (FDM),Cerro Corá,2,3,,,,,,,RSSSF,rsssf:para09:1430,,
-2009-0093,2009,Fase única,,18,2009-08-12,,3 de Noviembre,Atlántida,1,0,,,,,,,RSSSF,rsssf:para09:1431,,"abandoned at 1-0 in 88',"
+2009-0093,2009,Fase única,,18,2009-08-12,,3 de Noviembre,Atlántida,1,0,,,,,,,RSSSF,rsssf:para09:1431,,"abandoned at 1-0 in 88', result stood"
 2009-0094,2009,Fase única,,19,2009-08-15,,Sportivo San Lorenzo,3 de Noviembre,3,1,,,,,,,RSSSF,rsssf:para09:1436,,
 2009-0095,2009,Fase única,,19,2009-08-16,,Atlántida,Resistencia,0,3,,,,,,,RSSSF,rsssf:para09:1438,,
 2009-0096,2009,Fase única,,19,2009-08-16,,29 de Setiembre,1° de Marzo (FDM),1,4,,,,Estádio do Sportivo San Lorenzo,,,RSSSF,rsssf:para09:1439,,at San Lorenzo
@@ -1017,7 +1017,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0024,2010,Fase única,,5,2010-05-09,,1° de Marzo (FDM),Martín Ledesma,2,1,,,,,,,RSSSF,rsssf:para2010:1328,,
 2010-0025,2010,Fase única,,5,2010-05-09,,Silvio Pettirossi,3 de Noviembre,1,0,,,,,,,RSSSF,rsssf:para2010:1329,,
 2010-0026,2010,Fase única,,6,2010-05-15,,River Plate de Asunción,Silvio Pettirossi,4,2,,,,,,,RSSSF,rsssf:para2010:1333,,
-2010-0027,2010,Fase única,,6,2010-05-16,,Cristóbal Colón de Ñemby,Resistencia,,,,,abd,,,,RSSSF,rsssf:para2010:1335,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 10' due
+2010-0027,2010,Fase única,,6,2010-05-16,,Cristóbal Colón de Ñemby,Resistencia,,,,,abd,,,,RSSSF,rsssf:para2010:1335,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 10' due to rain
 2010-0028,2010,Fase única,,6,2010-05-19,,Pilcomayo,Presidente Hayes,0,0,,,,Estádio do 1° de Marzo (FDM),,,RSSSF,rsssf:para2010:1337,,at 1º de Marzo
 2010-0029,2010,Fase única,,6,2010-05-19,,3 de Noviembre,1° de Marzo (FDM),1,0,,,,,,,RSSSF,rsssf:para2010:1338,,
 2010-0030,2010,Fase única,,6,2010-05-19,,Martín Ledesma,29 de Setiembre,1,1,,,,,,,RSSSF,rsssf:para2010:1339,,

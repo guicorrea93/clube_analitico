@@ -449,8 +449,9 @@ def gravar(eds: list[dict]) -> None:
                 obs.append(j["obs"])
             if j["grupo"] == "Interzonal":
                 obs.append("jogo interzonal")
-            texto_autores = x.gols_texto if x else ""
-            publico = autores.publico(texto_autores) if texto_autores else None
+            # RC5-459: autores à mão (explicacoes.CORRIGE, chave "gols_texto"), quando o leitor juntou outros colchetes
+            texto_autores = j["gols_texto"] if "gols_texto" in j else (x.gols_texto if x else "")
+            publico = j.get("publico") or (autores.publico(texto_autores) if texto_autores else None)
             sep = None
             if x and gm is not None and esp == "" and autores.eh_autores(texto_autores):
                 sep = autores.separar(texto_autores, gm, gv)
@@ -469,8 +470,8 @@ def gravar(eds: list[dict]) -> None:
                     obs.append(ex["obs"])
             local = x.local if x else None
             loc_clube = clube(local, e.ano_inicio) if local else None
-            estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
-            cidade = (ex or {}).get("cidade")
+            estadio = j.get("estadio") or (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
+            cidade = j.get("cidade") or (ex or {}).get("cidade")
             rodada, data, hora = (x.rodada if x else None), (x.data if x else ex.get("data")), None
             base = ("wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else "rsssf"
             fonte_id = ((f"wikipedia:{x.texto[5:]}" if base == "wikipedia" else f"rsssf:{x.texto}") if x else ex["fonte_id"])
@@ -514,7 +515,8 @@ def gravar(eds: list[dict]) -> None:
             data, obs = suspenso(x, data, gm, esp, obs)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
-                                  x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,
+                                  j.get("pm", x.pen_m if x else None), j.get("pv", x.pen_v if x else None), esp, estadio,
+                                  cidade, publico,
                                   {"wikipedia": "Wikipédia (es)"}.get(base, "RSSSF"), fonte_id,
                                   "" if sep or not texto_autores or not autores.eh_autores(texto_autores) else texto_autores,
                                   "; ".join(o for o in obs if o)])

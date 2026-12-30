@@ -239,7 +239,7 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 
 ### 2002
 
-- decidido fora de campo — Deportes La Serena (reservas) CTI (Chile) (2002-07-21): awarded 0-2 due to
+- decidido fora de campo — Deportes La Serena (reservas) CTI (Chile) (2002-07-21): awarded 0-2 due to irregularities
 
 ### 2003
 
@@ -269,18 +269,18 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 - não jogado — Trasandino Deportes Barnechea (s/d)
 - não jogado — Ñublense Curicó Unido (s/d)
 - decidido fora de campo — Municipal Nogales Luis Musrri (2004-08-22): awarded 1-0, Luis Musrri dns
-- decidido fora de campo — Santa Fe (Recoleta) Deportes Iquique (2004-08-22): awarded 0-1, Santa Fe had
+- decidido fora de campo — Santa Fe (Recoleta) Deportes Iquique (2004-08-22): awarded 0-1, Santa Fe had no stadium available
 - não jogado — Deportes Quilicura Luis Matte Larraín (2004-09-18)
 - decidido fora de campo — Lautaro de Buin Colchagua (2004-09-04): awarded 1-0
 - decidido fora de campo — Rengo Unido Colchagua (2004-09-18): awarded 1-0
 
 ### 2005
 
-- decidido fora de campo — Concón Nacional Unión Quilpué (2005-07-31): awarded 0-1, Con Con
-- decidido fora de campo — Trasandino Concón Nacional (2005-08-07): awarded 1-0, Con Con
-- decidido fora de campo — Concón Nacional Deportes Brasil (Putaendo) (2005-08-13): awarded 0-1, Con Con
+- decidido fora de campo — Concón Nacional Unión Quilpué (2005-07-31): awarded 0-1, Con Con withdrew
+- decidido fora de campo — Trasandino Concón Nacional (2005-08-07): awarded 1-0, Con Con withdrew
+- decidido fora de campo — Concón Nacional Deportes Brasil (Putaendo) (2005-08-13): awarded 0-1, Con Con withdrew
 - não jogado — Santa Fe (Recoleta) Luis Musrri (2005-09-07): in Malloco
-- decidido fora de campo — Concón Nacional Municipal Limache (2005-09-07): awarded 0-1, Con Con
+- decidido fora de campo — Concón Nacional Municipal Limache (2005-09-07): awarded 0-1, Con Con withdrew
 - abandonado/suspenso, sem valer — Iberia Curicó Unido (2005-11-20): abandoned at 2-1 in 71'
 
 ### 2006
@@ -313,13 +313,12 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 - Deportes Valdivia, Iberia e o grupo 2 (Juventud Puente Alto, Municipal Ñuñoa, Peñalolén, Graneros Unido): a tabela não bate com os jogos da própria página por 1 ou 2 gols ou um resultado (sem nota; sem outra fonte com os jogos); a tabela do grupo 2 tem um ou dois jogos que a página não dá.
 - tabela publicada x jogos — chile08:2349: Deportes Valdivia tabela [26, 15, 5, 6, 54, 41] jogos [26, 15, 5, 6, 53, 40] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — chile08:2349: Iberia tabela [26, 13, 4, 9, 44, 34] jogos [26, 13, 4, 9, 43, 33] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — chile08:2367: Juventud Puente Alto tabela [21, 12, 3, 6, 36, 23] jogos [20, 11, 3, 6, 36, 23] — a diferença vem de Juventud Puente Alto x Graneros Unido (2008-08-24), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — chile08:2367: Municipal Ñuñoa tabela [21, 9, 4, 8, 27, 34] jogos [21, 8, 4, 9, 26, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — chile08:2367: Peñalolén tabela [21, 8, 0, 13, 25, 35] jogos [21, 9, 0, 12, 26, 34] — a diferença vem de Graneros Unido x Peñalolén (2008-08-31), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — chile08:2367: Graneros Unido tabela [21, 5, 2, 14, 31, 50] jogos [20, 5, 2, 13, 31, 50] — a diferença vem de Juventud Puente Alto x Graneros Unido (2008-08-24), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — chile08:2367: Peñalolén tabela [21, 8, 0, 13, 25, 35] jogos [21, 9, 0, 12, 26, 34] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- corrigido — Juventud Puente Alto x Graneros Unido (2008-08-24): vitória dada ao Juventud Puente Alto ("awarded to J. Puente Alto", chile08); com vencedor é "wo" (RC5-407)
 - rebaixados: Deportes Quilicura, Deportes Santa Cruz, Ferroviarios, General Velásquez, Juventud Puente Alto, Luis Matte Larraín, Provincial Talagante, Pudahuel Barrancas, Universidad Iberoamericana (fontes: Wikipédia)
 - decidido fora de campo — Deportivo Ormazábal Unión Bellavista (2008-04-26): awarded 0-1, originally 1-0
-- decidido fora de campo — Juventud Puente Alto Graneros Unido (2008-08-24): awarded to J. Puente Alto
+- W.O./pontos para o mandante — Juventud Puente Alto Graneros Unido (2008-08-24): awarded to J. Puente Alto
 - W.O./pontos para o visitante — Graneros Unido Peñalolén (2008-08-31): awarded to Peñalolén
 - decidido fora de campo — Universidad Iberoamericana Municipal Ñuñoa (2008-11-15): awarded 1-0, Ñuñoa dns
 - decidido fora de campo — Deportivo Ormazábal Municipal Alto Hospicio (2008-11-29): awarded 1-0

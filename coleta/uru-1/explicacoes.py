@@ -72,6 +72,12 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("1947", "uru47:179"): {"fase": "Desempate do 2º lugar", "motivo": "jogo do triangular pelo 2º lugar (não jogado)"},
     ("1994", "uru94:314"): {"descartar": True, "motivo": "linha com os dois primeiros jogos da final (\"1-1 1-1\"): vira dois jogos "
                                                        "escritos à mão (EXTRAS)"},
+    # RC5-407 (parecer de 30/12/2026): "awarded 2-0 to Rampla" é o placar do vencedor primeiro: o jogo foi dado ao Rampla
+    # (Peñarol 0-2); o leitor comum o punha na ordem mandante-visitante (Peñarol 2-0)
+    ("1997", "uru97:163"): {"gm": 0, "gv": 2,
+                            "obs": "jogo dado ao Rampla Juniors por 2-0 (a página: \"awarded 2-0 to Rampla\")",
+                            "motivo": "Peñarol x Rampla abandonado com 0-0 aos 48' e dado ao Rampla (\"awarded 2-0 to "
+                                      "Rampla\"): Peñarol 0-2 Rampla (RC5-407)"},
 }
 
 TABELAS_FORA: dict[tuple[str, str], str] = {

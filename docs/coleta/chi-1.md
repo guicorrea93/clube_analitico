@@ -87,10 +87,10 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 | 2002 Apertura | 16 | 147 (147) | 480 | 474 | 4 / 0 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2002 Clausura | 16 | 146 (146) | 407 | 398 | 4 / 0 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003 Apertura | 16 | 147 (147) | 489 | 485 | 4 / 0 | Cobreloa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2003 Clausura | 16 | 147 (147) | 509 | 493 | 4 / 0 | Cobreloa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2003 Clausura | 16 | 147 (147) | 509 | 495 | 4 / 0 | Cobreloa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2004 Apertura | 18 | 182 (182) | 606 | 596 | 4 / 0 | Universidad de Chile | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2004 Clausura | 18 | 180 (180) | 563 | 553 | 3 / 1 | Cobreloa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2005 Apertura | 20 | 207 (207) | 591 | 580 | 4 / 0 | Unión Española | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2005 Apertura | 20 | 207 (207) | 591 | 585 | 4 / 0 | Unión Española | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2005 Clausura | 20 | 205 (205) | 558 | 555 | 4 / 0 | Universidad Católica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006 Apertura | 19 | 188 (188) | 571 | 570 | 4 / 0 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006 Clausura | 19 | 186 (186) | 548 | 548 | 4 / 0 | Colo Colo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -808,7 +808,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 ### 2002 Apertura
 
-- abandonado/suspenso, sem valer — Rangers de Talca Colo Colo (2002-06-19): abandoned at 1-0 in 45'
+- abandonado/suspenso, sem valer — Rangers de Talca Colo Colo (2002-06-19): abandoned at 1-0 in 45' due to fog
 
 ### 2002 Clausura
 
@@ -859,7 +859,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 ### 2008 Apertura
 
 - ESPN: 205 jogos casados
-- decidido fora de campo — Deportes Concepción Santiago Morning (2008-02-02): awarded 0-3; originally 2-1,
+- decidido fora de campo — Deportes Concepción Santiago Morning (2008-02-02): awarded 0-3; originally 2-1, Concepción used ineligible player and have 6 points deducted
 
 ### 2008 Clausura
 
@@ -875,8 +875,8 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 - ESPN: 167 jogos casados
 - abandonado/suspenso, sem valer — Everton de Viña del Mar O'Higgins (2009-08-14): abandoned at 0-0 at half-time
-- decidido fora de campo — Universidad de Concepción Curicó Unido (2009-10-04): in Yumbel; awarded 3-0;
-- decidido fora de campo — Cobreloa Rangers de Talca (2009-11-08): awarded 3-0; originally 1-0;
+- decidido fora de campo — Universidad de Concepción Curicó Unido (2009-10-04): in Yumbel; awarded 3-0; originally 3-1, Curicó used ineligible player
+- decidido fora de campo — Cobreloa Rangers de Talca (2009-11-08): awarded 3-0; originally 1-0; Rangers used ineligible player
 
 ### 2010
 
@@ -889,7 +889,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 - ESPN: 167 jogos casados
 - corrigido — Ñublense x Santiago Wanderers (2011-01-29): Ñublense 2-0 Wanderers: a decisão do tribunal foi revogada ("award revoked") (CH-015)
-- decidido fora de campo — Colo Colo Cobresal (2011-01-30): awarded 0-3, originally 2-2, Colo Rodrigo Jara 45+3og, Esteban Paredes 86;    Colo have 1 point deducted for using
+- decidido fora de campo — Colo Colo Cobresal (2011-01-30): awarded 0-3, originally 2-2, Colo Colo have 1 point deducted for using ineligible player; closed doors
 
 ### 2011 Clausura
 
@@ -916,7 +916,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 ### 2013/14 Apertura
 
 - ESPN: 153 jogos casados
-- decidido fora de campo — Santiago Wanderers O'Higgins (2013-08-24): awarded 0-3, originally 2-2; Wanderers
+- decidido fora de campo — Santiago Wanderers O'Higgins (2013-08-24): awarded 0-3, originally 2-2; Wanderers fielded six foreigners
 
 ### 2013/14 Clausura
 
@@ -963,7 +963,7 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 - campeonato encerrado na 24ª rodada pelos protestos de outubro de 2019; a ANFP declarou campeão o líder
 - ogol: 194 jogos casados (edição 131219 do ogol, 240 jogos)
 - ESPN: 194 jogos casados
-- abandonado/suspenso, sem valer — Deportes Iquique Colo Colo (2019-11-22): abandoned at 0-0 in 67' due to
+- abandonado/suspenso, sem valer — Deportes Iquique Colo Colo (2019-11-22): abandoned at 0-0 in 67' due to crowd trouble
 
 ### 2020
 
@@ -981,20 +981,20 @@ Gerado por `python coleta/chi-1/importar.py`. Pacote em `data/coleta/chi-1/pacot
 
 - ogol: 240 jogos casados (edição 161941 do ogol, 240 jogos)
 - ESPN: 240 jogos casados
-- decidido fora de campo — Deportes Antofagasta Palestino (2022-10-15): awarded 0-3; Antofagasta had no stadium
+- decidido fora de campo — Deportes Antofagasta Palestino (2022-10-15): awarded 0-3; Antofagasta had no stadium available due to debts to city
 
 ### 2023
 
 - ogol: 240 jogos casados (edição 170869 do ogol, 240 jogos)
 - ESPN: 240 jogos casados
-- decidido fora de campo — Coquimbo Unido Cobresal (2023-03-13): awarded 0-3, originally 2-1;
-- abandonado/suspenso, sem valer — Universidad de Chile Universidad Católica (2023-04-30): abandoned at 0-0 in 31' due to crowd
+- decidido fora de campo — Coquimbo Unido Cobresal (2023-03-13): awarded 0-3, originally 2-1; Coquimbo fielded ineligible player
+- abandonado/suspenso, sem valer — Universidad de Chile Universidad Católica (2023-04-30): abandoned at 0-0 in 31' due to crowd trouble
 
 ### 2024
 
 - ogol: 240 jogos casados (edição 182422 do ogol, 240 jogos)
 - ESPN: 240 jogos casados
-- abandonado/suspenso, sem valer — Unión La Calera Cobresal (2024-11-10): abandoned at 3-0 in 89' due to
+- abandonado/suspenso, sem valer — Unión La Calera Cobresal (2024-11-10): abandoned at 3-0 in 89' due to crowd trouble
 
 ### 2025
 

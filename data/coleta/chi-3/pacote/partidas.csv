@@ -1676,7 +1676,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0140,2002,Primeira fase,A,20,2002-07-14,,Cristo Salva CV,Academia Santa Inés,1,1,,,,,,,RSSSF,rsssf:chile02:2414,,
 2002-0141,2002,Primeira fase,A,21,2002-07-20,,Deportes Barnechea,Municipal Nogales,3,2,,,,,,,RSSSF,rsssf:chile02:2418,,
 2002-0142,2002,Primeira fase,A,21,2002-07-20,,Academia Santa Inés,Municipal Limache,1,2,,,,,,,RSSSF,rsssf:chile02:2419,,
-2002-0143,2002,Primeira fase,A,21,2002-07-21,,Deportes La Serena (reservas),CTI (Chile),0,2,,,awd,,,,RSSSF,rsssf:chile02:2421,,decidido fora de campo; awarded 0-2 due to
+2002-0143,2002,Primeira fase,A,21,2002-07-21,,Deportes La Serena (reservas),CTI (Chile),0,2,,,awd,,,,RSSSF,rsssf:chile02:2421,,decidido fora de campo; awarded 0-2 due to irregularities
 2002-0144,2002,Primeira fase,A,21,2002-08-15,,San Luis de Quillota,Hosanna de La Pintana,1,1,,,,,,,RSSSF,rsssf:chile02:2423,,
 2002-0145,2002,Primeira fase,A,21,2002-08-15,,San Antonio Unido,Deportes Copiapó,1,1,,,,,,,RSSSF,rsssf:chile02:2424,,
 2002-0146,2002,Primeira fase,A,21,2002-08-15,,Universidad Católica (reservas),Concón Nacional,0,0,,,,,,,RSSSF,rsssf:chile02:2425,,
@@ -2360,8 +2360,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0408,2003,Clausura,,20,2003-10-05,,Huachipato (reservas),Ñublense,0,0,,,,,,,RSSSF,rsssf:chile03:3074,,
 2003-0409,2003,Clausura,,20,2003-10-05,,Constitución Unido,Los Cóndores (Colbún),2,0,,,awd,,,,RSSSF,rsssf:chile03:3075,,decidido fora de campo; awarded 2-0
 2003-0410,2003,Clausura,,20,2003-10-05,,Deportes Linares,Colchagua,4,0,,,,,,,RSSSF,rsssf:chile03:3076,,
-2003-0411,2003,Clausura,,21,2003-10-11,,Curicó Unido,Deportes Santa Cruz,2,2,,,,,,,RSSSF,rsssf:chile03:3080,,"in Molina, suspended"
-2003-0412,2003,Clausura,,21,2003-10-11,,Deportes Laja,Huachipato (reservas),1,3,,,,,,,RSSSF,rsssf:chile03:3081,,"in 77', score stood]"
+2003-0411,2003,Clausura,,21,2003-10-11,,Curicó Unido,Deportes Santa Cruz,2,2,,,,,,,RSSSF,rsssf:chile03:3080,,"in Molina, suspended in 77', score stood"
+2003-0412,2003,Clausura,,21,2003-10-11,,Deportes Laja,Huachipato (reservas),1,3,,,,,,,RSSSF,rsssf:chile03:3081,,
 2003-0413,2003,Clausura,,21,2003-10-12,,Ñublense,Malleco Unido,6,3,,,,,,,RSSSF,rsssf:chile03:3083,,
 2003-0414,2003,Clausura,,21,2003-10-12,,Iberia,Deportes Linares,2,0,,,,,,,RSSSF,rsssf:chile03:3084,,
 2003-0415,2003,Clausura,,21,2003-10-12,,Colchagua,Constitución Unido,0,5,,,,,,,RSSSF,rsssf:chile03:3085,,
@@ -2655,8 +2655,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0235,2004,Primeira fase,B,12,2004-08-18,,Municipal Ñuñoa,Luis Matte Larraín,1,2,,,,,,,RSSSF,rsssf:chile04:2980,,
 2004-0236,2004,Primeira fase,B,12,2004-08-19,,Juventud Puente Alto,Hosanna de La Pintana,1,2,,,,,,,RSSSF,rsssf:chile04:2982,,
 2004-0237,2004,Primeira fase,B,13,2004-08-21,,Hosanna de La Pintana,Luis Matte Larraín,1,0,,,,,,,RSSSF,rsssf:chile04:2986,,
-2004-0238,2004,Primeira fase,B,13,2004-08-22,,Santa Fe (Recoleta),Deportes Iquique,0,1,,,awd,,,,RSSSF,rsssf:chile04:2988,,"decidido fora de campo; awarded 0-1, Santa Fe had"
-2004-0239,2004,Primeira fase,B,13,2004-08-22,,Universidad Católica (reservas),Deportes Barnechea,0,2,,,,,,,RSSSF,rsssf:chile04:2989,,no stadium available]
+2004-0238,2004,Primeira fase,B,13,2004-08-22,,Santa Fe (Recoleta),Deportes Iquique,0,1,,,awd,,,,RSSSF,rsssf:chile04:2988,,"decidido fora de campo; awarded 0-1, Santa Fe had no stadium available"
+2004-0239,2004,Primeira fase,B,13,2004-08-22,,Universidad Católica (reservas),Deportes Barnechea,0,2,,,,,,,RSSSF,rsssf:chile04:2989,,
 2004-0240,2004,Primeira fase,B,13,2004-08-22,,Municipal Ñuñoa,Deportes Quilicura,0,2,,,,,,,RSSSF,rsssf:chile04:2990,,
 2004-0241,2004,Primeira fase,B,13,2004-08-22,,Juventud Puente Alto,Ferroviarios,0,1,,,,,,,RSSSF,rsssf:chile04:2991,,
 2004-0242,2004,Primeira fase,B,14,2004-08-29,,Deportes Quilicura,Hosanna de La Pintana,1,0,,,,,,,RSSSF,rsssf:chile04:2994,,
@@ -3023,8 +3023,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0146,2005,Primeira fase,SUR,6,2005-07-30,,Luis Musrri,Municipal Ñuñoa,1,3,,,,,,,RSSSF,rsssf:chile05:2736,,
 2005-0147,2005,Primeira fase,SUR,6,2005-07-30,,Instituto Nacional (Chile),Deportes Barnechea,1,1,,,,,,,RSSSF,rsssf:chile05:2737,,
 2005-0148,2005,Primeira fase,SUR,6,2005-07-30,,Universidad Católica (reservas),Ferroviarios,2,0,,,,,,,RSSSF,rsssf:chile05:2738,,
-2005-0149,2005,Primeira fase,NORTE,6,2005-07-31,,Concón Nacional,Unión Quilpué,0,1,,,awd,,,,RSSSF,rsssf:chile05:2740,,"decidido fora de campo; awarded 0-1, Con Con"
-2005-0150,2005,Primeira fase,NORTE,6,2005-07-31,,Trasandino,Municipal Limache,4,0,,,,,,,RSSSF,rsssf:chile05:2741,,withdrew]
+2005-0149,2005,Primeira fase,NORTE,6,2005-07-31,,Concón Nacional,Unión Quilpué,0,1,,,awd,,,,RSSSF,rsssf:chile05:2740,,"decidido fora de campo; awarded 0-1, Con Con withdrew"
+2005-0150,2005,Primeira fase,NORTE,6,2005-07-31,,Trasandino,Municipal Limache,4,0,,,,,,,RSSSF,rsssf:chile05:2741,,
 2005-0151,2005,Primeira fase,SUR,6,2005-07-31,,Universidad de Chile (reservas),Santa Fe (Recoleta),6,1,,,,,,,RSSSF,rsssf:chile05:2742,,
 2005-0152,2005,Primeira fase,SUR,6,2005-07-31,,Luis Matte Larraín,Deportes Quilicura,2,1,,,,,,,RSSSF,rsssf:chile05:2743,,
 2005-0153,2005,Primeira fase,SUR,6,2005-07-31,,General Velásquez,Curicó Unido,2,1,,,,,,,RSSSF,rsssf:chile05:2744,,
@@ -3038,13 +3038,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0161,2005,Primeira fase,SUR,7,2005-08-06,,Hosanna de La Pintana,Deportes Quilicura,2,1,,,,,,,RSSSF,rsssf:chile05:2762,,
 2005-0162,2005,Primeira fase,SUR,7,2005-08-07,,Deportes Valdivia,Deportes Linares,1,1,,,,,,,RSSSF,rsssf:chile05:2764,,
 2005-0163,2005,Primeira fase,SUR,7,2005-08-07,,Santa Fe (Recoleta),San Antonio Unido,0,1,,,,,,,RSSSF,rsssf:chile05:2765,,
-2005-0164,2005,Primeira fase,NORTE,7,2005-08-07,,Trasandino,Concón Nacional,1,0,,,awd,,,,RSSSF,rsssf:chile05:2766,,"decidido fora de campo; awarded 1-0, Con Con"
-2005-0165,2005,Primeira fase,SUR,7,2005-08-07,,Colchagua,Deportes Santa Cruz,2,0,,,,,,,RSSSF,rsssf:chile05:2767,,withdrew]
+2005-0164,2005,Primeira fase,NORTE,7,2005-08-07,,Trasandino,Concón Nacional,1,0,,,awd,,,,RSSSF,rsssf:chile05:2766,,"decidido fora de campo; awarded 1-0, Con Con withdrew"
+2005-0165,2005,Primeira fase,SUR,7,2005-08-07,,Colchagua,Deportes Santa Cruz,2,0,,,,,,,RSSSF,rsssf:chile05:2767,,
 2005-0166,2005,Primeira fase,SUR,7,2005-08-11,,Deportivo Arellano,Luis Matte Larraín,3,2,,,,,,,RSSSF,rsssf:chile05:2769,,
 2005-0167,2005,Primeira fase,SUR,7,2005-08-24,,Constitución Unido,Iberia,0,6,,,,,,,RSSSF,rsssf:chile05:2771,,
 2005-0168,2005,Primeira fase,SUR,7,2005-08-24,,Rengo Unido,General Velásquez,1,3,,,,,,,RSSSF,rsssf:chile05:2772,,
-2005-0169,2005,Primeira fase,NORTE,8,2005-08-13,,Concón Nacional,Deportes Brasil (Putaendo),0,1,,,awd,,,,RSSSF,rsssf:chile05:2782,,"decidido fora de campo; awarded 0-1, Con Con"
-2005-0170,2005,Primeira fase,NORTE,8,2005-08-13,,Unión Quilpué,Municipal Limache,1,3,,,,,,,RSSSF,rsssf:chile05:2783,,withdrew]
+2005-0169,2005,Primeira fase,NORTE,8,2005-08-13,,Concón Nacional,Deportes Brasil (Putaendo),0,1,,,awd,,,,RSSSF,rsssf:chile05:2782,,"decidido fora de campo; awarded 0-1, Con Con withdrew"
+2005-0170,2005,Primeira fase,NORTE,8,2005-08-13,,Unión Quilpué,Municipal Limache,1,3,,,,,,,RSSSF,rsssf:chile05:2783,,
 2005-0171,2005,Primeira fase,SUR,8,2005-08-13,,Deportes Iquique,Instituto Nacional (Chile),1,2,,,,,,,RSSSF,rsssf:chile05:2784,,
 2005-0172,2005,Primeira fase,SUR,8,2005-08-13,,San Antonio Unido,Municipal Ñuñoa,1,2,,,,,,,RSSSF,rsssf:chile05:2785,,
 2005-0173,2005,Primeira fase,SUR,8,2005-08-13,,Universidad de Chile (reservas),Luis Musrri,0,2,,,,,,,RSSSF,rsssf:chile05:2786,,
@@ -3076,7 +3076,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0199,2005,Primeira fase,SUR,10,2005-09-07,,Curicó Unido,Deportes Santa Cruz,1,1,,,,,,,RSSSF,rsssf:chile05:2835,,
 2005-0200,2005,Primeira fase,SUR,10,2005-09-07,,Santa Fe (Recoleta),Luis Musrri,,,,,n/p,,Malloco,,RSSSF,rsssf:chile05:2836,,
 2005-0201,2005,Primeira fase,NORTE,10,2005-09-07,,Deportes Brasil (Putaendo),Trasandino,1,0,,,,,,,RSSSF,rsssf:chile05:2837,,
-2005-0202,2005,Primeira fase,NORTE,10,2005-09-07,,Concón Nacional,Municipal Limache,0,1,,,awd,,,,RSSSF,rsssf:chile05:2838,,"decidido fora de campo; awarded 0-1, Con Con"
+2005-0202,2005,Primeira fase,NORTE,10,2005-09-07,,Concón Nacional,Municipal Limache,0,1,,,awd,,,,RSSSF,rsssf:chile05:2838,,"decidido fora de campo; awarded 0-1, Con Con withdrew"
 2005-0203,2005,Primeira fase,SUR,10,2005-09-08,,Ferroviarios,Deportes Iquique,0,4,,,,,,,RSSSF,rsssf:chile05:2840,,
 2005-0204,2005,Primeira fase,SUR,10,2005-09-08,,General Velásquez,Colchagua,0,0,,,,,,,RSSSF,rsssf:chile05:2841,,
 2005-0205,2005,Apertura: Segunda fase,,,2005-05-21,,Deportes Linares,Malleco Unido,4,1,,,,,,,RSSSF,rsssf:chile05:2515,,
@@ -4747,7 +4747,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0375,2008,Primeira fase,3,20,2008-08-20,,Deportes Quilicura,Provincial Talagante,0,3,,,,,,,RSSSF,rsssf:chile08:2913,,
 2008-0376,2008,Primeira fase,2,20,2008-08-23,,Peñalolén,Universidad Iberoamericana,0,3,,,,,,,RSSSF,rsssf:chile08:2915,,
 2008-0377,2008,Primeira fase,2,20,2008-08-23,,Ferroviarios,Municipal Ñuñoa,2,0,,,,,,,RSSSF,rsssf:chile08:2916,,
-2008-0378,2008,Primeira fase,2,20,2008-08-24,,Juventud Puente Alto,Graneros Unido,,,,,awd,,,,RSSSF,rsssf:chile08:2918,,awarded to J. Puente Alto
+2008-0378,2008,Primeira fase,2,20,2008-08-24,,Juventud Puente Alto,Graneros Unido,,,,,wo,,,,RSSSF,rsssf:chile08:2918,,W.O.: vitória do Juventud Puente Alto (a tabela conta a vitória sem gols); awarded to J. Puente Alto
 2008-0379,2008,Primeira fase,2,20,2008-08-24,,Deportes Barnechea,Luis Matte Larraín,1,2,,,,,,,RSSSF,rsssf:chile08:2919,,
 2008-0380,2008,Primeira fase,1,20,2008-08-30,,Deportes Valdivia,Deportes Santa Cruz,4,0,,,,,,,RSSSF,rsssf:chile08:2921,,
 2008-0381,2008,Primeira fase,1,21,2008-07-26,,Provincial Temuco,Deportes Ovalle,0,1,,,,,Vilcún,,RSSSF,rsssf:chile08:2925,,

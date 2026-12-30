@@ -55,7 +55,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1982,1,Fase de grupos,grupos,3,pontos_corridos,
 1982,2,Segunda fase,mata_mata,,ida_volta,
 1982,3,Fase final (quadrangular),liga,,pontos_corridos,
-1983,1,Fase de grupos,liga,,pontos_corridos,
+1983,1,Fase de grupos,grupos,2,pontos_corridos,
 1983,2,Segunda fase,grupos,2,pontos_corridos,
 1983,3,Fase final (quadrangular),liga,,pontos_corridos,
 1984,1,Semifinal,mata_mata,,ida_volta,

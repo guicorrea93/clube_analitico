@@ -57,6 +57,11 @@ def _inicio(pagina: str) -> int:
 EDICOES = [
     EdicaoCopa("2022", 2022, 2022, "Copa AUF Uruguay 2022", [("uru2022", _inicio("uru2022"), None)], regioes=REGIOES,
                fim_regiao=r"^Final Four$",
+               # RC5-407 (parecer de 30/12/2026): "Universit. Salto awd Sud América [awarded to Universitario Salto; ...]":
+               # com o nome abreviado na linha, o vencedor da nota não casava e o jogo ficava "awd" sem gols (derrota para
+               # os dois); com o nome inteiro (mesma largura, a nota não sai da coluna) vira o W.O. do Universitario
+               trocas=[(r"^Universit\. Salto   (awd Sud América\s+\[awarded to Universitario Salto;)",
+                        r"Universitario Salto \1")],
                obs="76 clubes em quatro regiões (Norte, Centro-Litoral, Este, Sur-Metropolitano); os quatro campeões "
                    "regionais jogam o Final Four (semifinais em ida e volta, final em jogo único)"),
     EdicaoCopa("2023", 2023, 2024, "Copa AUF Uruguay 2023", [("uru2023", _inicio("uru2023"), None)],

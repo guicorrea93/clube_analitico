@@ -134,6 +134,45 @@ CORRIGE: dict[tuple[str, str], dict] = {
                                    "historiadeboca dá 18/10) (QU-005)",
                             "motivo": "Ferro Carril Oeste 0-0 Boca Juniors: começou em 16/10/1954 e foi completado em 18/10/1954 "
                                       "(QU-005)"},
+    # RC5-407 (parecer de 30/12/2026): "awd" sem gols com vencedor é "wo" (wo_m/wo_v aqui; o importar.py grava "wo"). 1929:
+    # "X lost points" sem a lista "Both teams lost points": a tabela da página dá a vitória ao outro (com os gols do campo)
+    ("1929", "arg29:156"): {"esp": "wo_v", "gm": 0, "gv": 0,
+                            "motivo": "abandonado com 0-0 aos 75', o Estudiantes perdeu os pontos: a tabela da página dá a "
+                                      "vitória ao El Porvenir (17 J, 7 V, 19-26; sem o jogo, 16 J, 6 V) (RC5-407)"},
+    ("1929", "arg29:265"): {"esp": "wo_v", "gm": 1, "gv": 0,
+                            "motivo": "abandonado com 1-0 aos 54', o Tigre perdeu os pontos: a tabela da página dá a vitória ao "
+                                      "Lanús (17 J, 8 V, 31-17) e a derrota ao Tigre (5-5-7, 28-23), com os gols do campo "
+                                      "(RC5-407)"},
+    ("1929", "arg29:360"): {"esp": "wo_v", "gm": 1, "gv": 1,
+                            "motivo": "abandonado com 1-1 aos 70', o Defensores de Belgrano perdeu os pontos: a tabela da página "
+                                      "dá a vitória ao Barracas Central (16 J, 7 V, 16-30) e a derrota ao Defensores (4-4-8, "
+                                      "12-18), com os gols do campo (RC5-407)"},
+    # RC5-407 (30/12/2026): a página escreve o jogo em duas linhas (o placar de campo com "awd" e, noutra data, a decisão
+    # "[awarded]"); eram dois jogos no pacote. Fica um, na data em que foi jogado, com o resultado que valeu
+    ("1968 Metropolitano", "arg68:204"): {
+        "esp": "wo_v", "gm": 2, "gv": 0,
+        "obs": "o Newell's escalou um jogador irregular; os pontos foram dados ao Lanús em 19/07/1968 (a página repete o "
+               "jogo nessa data, \"lp-wp [awarded]\")",
+        "motivo": "Newell's 2-0 Lanús em campo, jogador irregular: pontos para o Lanús; a tabela conta a vitória do Lanús "
+                  "com os gols do campo (Newell's 26-22, Lanús 20-23) (RC5-407)"},
+    ("1968 Metropolitano", "arg68:208"): {"descartar": True, "motivo": "a decisão (\"lp-wp [awarded]\", 19/07) do Newell's x "
+                                                                     "Lanús de 16/06, que fica na linha do jogo (RC5-407)"},
+    ("1976 Metropolitano", "arg76:55"): {
+        "esp": "awd", "gm": 1, "gv": 0, "gols_texto": "",
+        "obs": "resultado dado em 26/02/1976 (a página repete o jogo nessa data, \"1-0 [awarded]\"); em campo, 0-1, gol de "
+               "Galletti",
+        "motivo": "Atlanta 0-1 Estudiantes em campo; o resultado que valeu é 1-0 para o Atlanta (a linha \"[awarded]\" de "
+                  "26/02, que a tabela conta) (RC5-407)"},
+    ("1976 Metropolitano", "arg76:62"): {"descartar": True, "motivo": "a decisão (\"1-0 [awarded]\", 26/02) do Atlanta x "
+                                                                    "Estudiantes de 18/02, que fica na linha do jogo (RC5-407)"},
+    ("1976 Metropolitano", "arg76:679"): {
+        "esp": "awd", "gm": 2, "gv": 0, "gols_texto": "",
+        "obs": "resultado dado em 04/03/1976 (a página repete o jogo nessa data, \"2-0 [awarded]\"); em campo, 2-2, gols de "
+               "M. Gutiérrez e Hita (Ferro) e Roselli e Durso (Vélez)",
+        "motivo": "Ferro 2-2 Vélez em campo; o resultado que valeu é 2-0 para o Ferro (a linha \"[awarded]\" de 04/03, que "
+                  "a tabela conta) (RC5-407)"},
+    ("1976 Metropolitano", "arg76:682"): {"descartar": True, "motivo": "a decisão (\"2-0 [awarded]\", 04/03) do Ferro x Vélez "
+                                                                     "de 15/02, que fica na linha do jogo (RC5-407)"},
 }
 
 # QU-005 (23/12/2026): os dois jogos que ficam com a data da RSSSF foram começados num dia e completados em outro; o

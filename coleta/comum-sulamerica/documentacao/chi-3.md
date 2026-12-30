@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 7564 (7555 com placar); **gols:** 23517; **gols com autor:** 6 (0%); **cartões:** 0.
 - **Clubes:** 175; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 1529 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 3º nível chileno de cada época, de 1981 a 2026: a Tercera División (1981-2011; Tercera A de 2009 em diante) e a Segunda División Profesional (2012 em diante; Liga de Segunda em 2026). Uma edição por título (lista da RSSSF até 2011; historial da Wikipédia em espanhol de 2012 em diante); 1985 com Apertura e Clausura e os torneios de Transición de 2013 e 2017 à parte. Times B dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos de 1981-1982, 1997 e 1999-2026 (1983-1996 quase só as tabelas; 2012 e 2026 só as tabelas e a promoção).
 
 ## 2. Edições, fontes e regras
@@ -353,11 +353,12 @@ Registradas em `coleta/chi-3/explicacoes.py`; cada uma também aparece no relat�
 - **chile00 · 1770:** «Ferroviarios» → «Ferroviarios V»: grupo Sul de 2000: é o Ferroviarios de Victoria
 - **chile00 · 1776:** «Ferroviarios» → «Ferroviarios V»: grupo Sul de 2000: é o Ferroviarios de Victoria
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 3)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 4)
 
 - **2021 · wiki-es_2021:1649:** [gm = 3, gv = 3] o Soccerway (int.soccerway.com, Segunda División 2021) dá 3-3 (a página: 1-1), e com ele as tabelas da própria página fecham: duas fontes contra o placar da página (CHI3-009, revisão de 23/12/2026)
 - **2022 · wiki-es_2022:1043:** [gm = 0, gv = 3] o Soccerway (int.soccerway.com, Segunda División 2022) dá 0-3 (a página: 3-0), e com ele as tabelas da própria página fecham: duas fontes contra o placar da página (CHI3-009, revisão de 23/12/2026)
 - **2014/15 · wiki-es_2014-15:2908:** [descartado] a seção "Partido decisivo" repete o jogo da última rodada (Deportes Puerto Montt 4-0 San Antonio Unido, já na rodada 32)
+- **2008 · chile08:2918:** [wo_m] vitória dada ao Juventud Puente Alto ("awarded to J. Puente Alto", chile08); com vencedor é "wo" (RC5-407)
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 4)
 

@@ -6246,9 +6246,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1967-nacional-0116,Independiente,Artime,55,,normal,RSSSF
 1967-nacional-0116,Independiente,Artime,68,,normal,RSSSF
 1967-nacional-0116,Independiente,Savoy,88,,normal,RSSSF
-1968-metropolitano-0246,San Lorenzo,Veglio,67,,normal,RSSSF
-1968-metropolitano-0246,San Lorenzo,Fischer,100,,normal,RSSSF
-1968-metropolitano-0246,Estudiantes,Verón,47,,normal,RSSSF
+1968-metropolitano-0245,San Lorenzo,Veglio,67,,normal,RSSSF
+1968-metropolitano-0245,San Lorenzo,Fischer,100,,normal,RSSSF
+1968-metropolitano-0245,Estudiantes,Verón,47,,normal,RSSSF
 1968-nacional-0123,Racing Club,Maschio,23,,normal,RSSSF
 1968-nacional-0123,Racing Club,Martinoli,88,,normal,RSSSF
 1968-nacional-0123,Vélez Sarsfield,Moreyra,3,,normal,RSSSF
@@ -7950,970 +7950,970 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1976-metropolitano-0010,All Boys,Mecca,,,normal,RSSSF
 1976-metropolitano-0010,Huracán,Candedo,,,normal,RSSSF
 1976-metropolitano-0010,Huracán,Brindisi,,,normal,RSSSF
-1976-metropolitano-0012,Huracán,A.Sánchez,,,normal,RSSSF
-1976-metropolitano-0012,Huracán,A.Sánchez,,,normal,RSSSF
-1976-metropolitano-0012,Boca Juniors,Alves,,,normal,RSSSF
-1976-metropolitano-0013,Rosario Central,Aimar,,,normal,RSSSF
-1976-metropolitano-0013,Rosario Central,Peña,,,normal,RSSSF
-1976-metropolitano-0013,Rosario Central,Lamberti,,,normal,RSSSF
-1976-metropolitano-0013,Rosario Central,Rosetti,,,normal,RSSSF
-1976-metropolitano-0014,Estudiantes,Galletti,,,normal,RSSSF
-1976-metropolitano-0014,Estudiantes,Cabezas,,,normal,RSSSF
-1976-metropolitano-0014,Independiente,Astegiano,,,normal,RSSSF
-1976-metropolitano-0014,Independiente,Bertoni,,,normal,RSSSF
-1976-metropolitano-0015,Colón,Aricó,,,normal,RSSSF
-1976-metropolitano-0016,Ferro Carril Oeste,O.Gutiérrez,,,normal,RSSSF
-1976-metropolitano-0017,Banfield,M.González,,,normal,RSSSF
-1976-metropolitano-0017,Banfield,Pitarch,,,normal,RSSSF
-1976-metropolitano-0017,San Telmo,Coronel,,,normal,RSSSF
-1976-metropolitano-0017,San Telmo,Coronel,,,normal,RSSSF
-1976-metropolitano-0018,Atlanta,Ponce,,,normal,RSSSF
-1976-metropolitano-0018,Ferro Carril Oeste,Rocchia,,,normal,RSSSF
-1976-metropolitano-0018,Ferro Carril Oeste,O.Gutiérrez,,,normal,RSSSF
-1976-metropolitano-0019,Independiente,Bertoni,,,normal,RSSSF
-1976-metropolitano-0019,Independiente,Astegiano,,,normal,RSSSF
-1976-metropolitano-0019,Independiente,Astegiano,,,normal,RSSSF
-1976-metropolitano-0019,Colón,Villaruel,,,normal,RSSSF
-1976-metropolitano-0019,Colón,Borgna,,,normal,RSSSF
-1976-metropolitano-0020,All Boys,Zezinho,,,normal,RSSSF
-1976-metropolitano-0020,All Boys,Pintos,,,normal,RSSSF
-1976-metropolitano-0020,Estudiantes,Del Curto,,,normal,RSSSF
-1976-metropolitano-0020,Estudiantes,Carranza,,,normal,RSSSF
-1976-metropolitano-0021,Boca Juniors,H.Sánchez,,,normal,RSSSF
-1976-metropolitano-0022,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0022,Huracán,A.Sánchez,,,normal,RSSSF
-1976-metropolitano-0022,Huracán,Leone,,,normal,RSSSF
-1976-metropolitano-0024,Colón,J.C.López,,,normal,RSSSF
-1976-metropolitano-0027,Boca Juniors,Benítez,,,normal,RSSSF
-1976-metropolitano-0028,Atlanta,Casares,,,normal,RSSSF
-1976-metropolitano-0028,Atlanta,Cibeyra,,,normal,RSSSF
-1976-metropolitano-0029,Independiente,Bertoni,,,normal,RSSSF
-1976-metropolitano-0029,Independiente,Rojas,,,normal,RSSSF
-1976-metropolitano-0029,Independiente,Rojas,,,normal,RSSSF
-1976-metropolitano-0030,All Boys,Pintos,,,normal,RSSSF
-1976-metropolitano-0031,Huracán,Leone,,,normal,RSSSF
+1976-metropolitano-0011,Huracán,A.Sánchez,,,normal,RSSSF
+1976-metropolitano-0011,Huracán,A.Sánchez,,,normal,RSSSF
+1976-metropolitano-0011,Boca Juniors,Alves,,,normal,RSSSF
+1976-metropolitano-0012,Rosario Central,Aimar,,,normal,RSSSF
+1976-metropolitano-0012,Rosario Central,Peña,,,normal,RSSSF
+1976-metropolitano-0012,Rosario Central,Lamberti,,,normal,RSSSF
+1976-metropolitano-0012,Rosario Central,Rosetti,,,normal,RSSSF
+1976-metropolitano-0013,Estudiantes,Galletti,,,normal,RSSSF
+1976-metropolitano-0013,Estudiantes,Cabezas,,,normal,RSSSF
+1976-metropolitano-0013,Independiente,Astegiano,,,normal,RSSSF
+1976-metropolitano-0013,Independiente,Bertoni,,,normal,RSSSF
+1976-metropolitano-0014,Colón,Aricó,,,normal,RSSSF
+1976-metropolitano-0015,Ferro Carril Oeste,O.Gutiérrez,,,normal,RSSSF
+1976-metropolitano-0016,Banfield,M.González,,,normal,RSSSF
+1976-metropolitano-0016,Banfield,Pitarch,,,normal,RSSSF
+1976-metropolitano-0016,San Telmo,Coronel,,,normal,RSSSF
+1976-metropolitano-0016,San Telmo,Coronel,,,normal,RSSSF
+1976-metropolitano-0017,Atlanta,Ponce,,,normal,RSSSF
+1976-metropolitano-0017,Ferro Carril Oeste,Rocchia,,,normal,RSSSF
+1976-metropolitano-0017,Ferro Carril Oeste,O.Gutiérrez,,,normal,RSSSF
+1976-metropolitano-0018,Independiente,Bertoni,,,normal,RSSSF
+1976-metropolitano-0018,Independiente,Astegiano,,,normal,RSSSF
+1976-metropolitano-0018,Independiente,Astegiano,,,normal,RSSSF
+1976-metropolitano-0018,Colón,Villaruel,,,normal,RSSSF
+1976-metropolitano-0018,Colón,Borgna,,,normal,RSSSF
+1976-metropolitano-0019,All Boys,Zezinho,,,normal,RSSSF
+1976-metropolitano-0019,All Boys,Pintos,,,normal,RSSSF
+1976-metropolitano-0019,Estudiantes,Del Curto,,,normal,RSSSF
+1976-metropolitano-0019,Estudiantes,Carranza,,,normal,RSSSF
+1976-metropolitano-0020,Boca Juniors,H.Sánchez,,,normal,RSSSF
+1976-metropolitano-0021,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0021,Huracán,A.Sánchez,,,normal,RSSSF
+1976-metropolitano-0021,Huracán,Leone,,,normal,RSSSF
+1976-metropolitano-0023,Colón,J.C.López,,,normal,RSSSF
+1976-metropolitano-0026,Boca Juniors,Benítez,,,normal,RSSSF
+1976-metropolitano-0027,Atlanta,Casares,,,normal,RSSSF
+1976-metropolitano-0027,Atlanta,Cibeyra,,,normal,RSSSF
+1976-metropolitano-0028,Independiente,Bertoni,,,normal,RSSSF
+1976-metropolitano-0028,Independiente,Rojas,,,normal,RSSSF
+1976-metropolitano-0028,Independiente,Rojas,,,normal,RSSSF
+1976-metropolitano-0029,All Boys,Pintos,,,normal,RSSSF
+1976-metropolitano-0030,Huracán,Leone,,,normal,RSSSF
+1976-metropolitano-0030,Estudiantes,Pachamé,,,normal,RSSSF
 1976-metropolitano-0031,Estudiantes,Pachamé,,,normal,RSSSF
-1976-metropolitano-0032,Estudiantes,Pachamé,,,normal,RSSSF
-1976-metropolitano-0033,Huracán,A.Sánchez,,,normal,RSSSF
-1976-metropolitano-0035,San Telmo,Coronel,,,normal,RSSSF
-1976-metropolitano-0035,San Telmo,Espósito,,,normal,RSSSF
-1976-metropolitano-0036,Banfield,Cerqueiro,,,normal,RSSSF
-1976-metropolitano-0036,Banfield,M.González,,,normal,RSSSF
-1976-metropolitano-0036,Banfield,M.González,,,normal,RSSSF
-1976-metropolitano-0036,Independiente,Pavoni,,,normal,RSSSF
-1976-metropolitano-0036,Independiente,Outes,,,normal,RSSSF
-1976-metropolitano-0036,Independiente,Soria,,,normal,RSSSF
-1976-metropolitano-0037,Independiente,Palomba,,,normal,RSSSF
-1976-metropolitano-0037,Independiente,Bertoni,,,normal,RSSSF
-1976-metropolitano-0037,Atlanta,Ramos,,,normal,RSSSF
-1976-metropolitano-0038,All Boys,Zilli,,,normal,RSSSF
-1976-metropolitano-0038,All Boys,Valdivia,,,normal,RSSSF
-1976-metropolitano-0038,Banfield,M.González,,,normal,RSSSF
-1976-metropolitano-0038,Banfield,M.González,,,normal,RSSSF
-1976-metropolitano-0039,Boca Juniors,Taverna,,,normal,RSSSF
-1976-metropolitano-0039,Boca Juniors,García Cambón,,,normal,RSSSF
-1976-metropolitano-0039,San Telmo,Coronel,,,normal,RSSSF
-1976-metropolitano-0040,Huracán,Rico,,,normal,RSSSF
-1976-metropolitano-0040,Huracán,Rico,,,normal,RSSSF
-1976-metropolitano-0040,Huracán,Leone,,,normal,RSSSF
-1976-metropolitano-0040,Huracán,Brindisi,,,normal,RSSSF
-1976-metropolitano-0040,Huracán,Brindisi,,,normal,RSSSF
-1976-metropolitano-0040,Ferro Carril Oeste,Vidal,,,normal,RSSSF
-1976-metropolitano-0041,Rosario Central,Burgos,,,normal,RSSSF
-1976-metropolitano-0041,Colón,Aimar,,,contra,RSSSF
-1976-metropolitano-0041,Colón,J.C.López,,,normal,RSSSF
-1976-metropolitano-0041,Colón,Saldaño,,,normal,RSSSF
+1976-metropolitano-0032,Huracán,A.Sánchez,,,normal,RSSSF
+1976-metropolitano-0034,San Telmo,Coronel,,,normal,RSSSF
+1976-metropolitano-0034,San Telmo,Espósito,,,normal,RSSSF
+1976-metropolitano-0035,Banfield,Cerqueiro,,,normal,RSSSF
+1976-metropolitano-0035,Banfield,M.González,,,normal,RSSSF
+1976-metropolitano-0035,Banfield,M.González,,,normal,RSSSF
+1976-metropolitano-0035,Independiente,Pavoni,,,normal,RSSSF
+1976-metropolitano-0035,Independiente,Outes,,,normal,RSSSF
+1976-metropolitano-0035,Independiente,Soria,,,normal,RSSSF
+1976-metropolitano-0036,Independiente,Palomba,,,normal,RSSSF
+1976-metropolitano-0036,Independiente,Bertoni,,,normal,RSSSF
+1976-metropolitano-0036,Atlanta,Ramos,,,normal,RSSSF
+1976-metropolitano-0037,All Boys,Zilli,,,normal,RSSSF
+1976-metropolitano-0037,All Boys,Valdivia,,,normal,RSSSF
+1976-metropolitano-0037,Banfield,M.González,,,normal,RSSSF
+1976-metropolitano-0037,Banfield,M.González,,,normal,RSSSF
+1976-metropolitano-0038,Boca Juniors,Taverna,,,normal,RSSSF
+1976-metropolitano-0038,Boca Juniors,García Cambón,,,normal,RSSSF
+1976-metropolitano-0038,San Telmo,Coronel,,,normal,RSSSF
+1976-metropolitano-0039,Huracán,Rico,,,normal,RSSSF
+1976-metropolitano-0039,Huracán,Rico,,,normal,RSSSF
+1976-metropolitano-0039,Huracán,Leone,,,normal,RSSSF
+1976-metropolitano-0039,Huracán,Brindisi,,,normal,RSSSF
+1976-metropolitano-0039,Huracán,Brindisi,,,normal,RSSSF
+1976-metropolitano-0039,Ferro Carril Oeste,Vidal,,,normal,RSSSF
+1976-metropolitano-0040,Rosario Central,Burgos,,,normal,RSSSF
+1976-metropolitano-0040,Colón,Aimar,,,contra,RSSSF
+1976-metropolitano-0040,Colón,J.C.López,,,normal,RSSSF
+1976-metropolitano-0040,Colón,Saldaño,,,normal,RSSSF
+1976-metropolitano-0040,Colón,Aricó,,,normal,RSSSF
 1976-metropolitano-0041,Colón,Aricó,,,normal,RSSSF
-1976-metropolitano-0042,Colón,Aricó,,,normal,RSSSF
-1976-metropolitano-0042,Colón,Aricó,,,normal,RSSSF
-1976-metropolitano-0042,Colón,Saldaño,,,normal,RSSSF
-1976-metropolitano-0042,Colón,J.C.López,,,normal,RSSSF
-1976-metropolitano-0042,Estudiantes,Santecchia,,,normal,RSSSF
-1976-metropolitano-0042,Estudiantes,Santecchia,,,normal,RSSSF
-1976-metropolitano-0042,Estudiantes,Nápoli,,,normal,RSSSF
-1976-metropolitano-0043,Ferro Carril Oeste,R.Domínguez,,,normal,RSSSF
-1976-metropolitano-0043,Ferro Carril Oeste,Eiras,,,normal,RSSSF
-1976-metropolitano-0043,Rosario Central,Potente,,,normal,RSSSF
-1976-metropolitano-0043,Rosario Central,Mancinelli,,,normal,RSSSF
-1976-metropolitano-0044,Huracán,Brindisi,,,normal,RSSSF
-1976-metropolitano-0045,Banfield,P.Gómez,,,normal,RSSSF
-1976-metropolitano-0045,Banfield,Pitarch,,,normal,RSSSF
-1976-metropolitano-0045,Banfield,M.González,,,normal,RSSSF
-1976-metropolitano-0045,Boca Juniors,García Cambón,,,normal,RSSSF
-1976-metropolitano-0045,Boca Juniors,Taverna,,,normal,RSSSF
-1976-metropolitano-0045,Boca Juniors,Taverna,,,normal,RSSSF
-1976-metropolitano-0046,Atlanta,Carballo,,,normal,RSSSF
-1976-metropolitano-0046,Atlanta,Carrió,,,normal,RSSSF
-1976-metropolitano-0046,All Boys,Valdivia,,,normal,RSSSF
-1976-metropolitano-0046,All Boys,Del Valle,,,normal,RSSSF
-1976-metropolitano-0047,Huracán,Fanesi,,,normal,RSSSF
-1976-metropolitano-0047,Banfield,M.González,,,normal,RSSSF
-1976-metropolitano-0049,Boca Juniors,Veglio,,,normal,RSSSF
-1976-metropolitano-0049,Boca Juniors,Veglio,,,normal,RSSSF
-1976-metropolitano-0049,Boca Juniors,Felman,,,normal,RSSSF
-1976-metropolitano-0050,Rosario Central,Agonil,,,normal,RSSSF
-1976-metropolitano-0050,Rosario Central,Vidal,,,normal,RSSSF
-1976-metropolitano-0050,Rosario Central,Vidal,,,normal,RSSSF
-1976-metropolitano-0050,San Telmo,Cloquel,,,normal,RSSSF
-1976-metropolitano-0051,Estudiantes,C.López,,,normal,RSSSF
-1976-metropolitano-0052,Ferro Carril Oeste,R.Domínguez,,,normal,RSSSF
-1976-metropolitano-0052,Ferro Carril Oeste,R.Domínguez,,,normal,RSSSF
-1976-metropolitano-0052,Ferro Carril Oeste,M.Gutiérrez,,,normal,RSSSF
-1976-metropolitano-0052,Ferro Carril Oeste,M.Gutiérrez,,,normal,RSSSF
-1976-metropolitano-0052,Ferro Carril Oeste,M.Gutiérrez,,,normal,RSSSF
-1976-metropolitano-0052,Ferro Carril Oeste,C.Arregui,,,normal,RSSSF
-1976-metropolitano-0052,Colón,E.Fernández,,,normal,RSSSF
-1976-metropolitano-0052,Colón,E.Alvarez,,,normal,RSSSF
-1976-metropolitano-0052,Colón,E.Alvarez,,,normal,RSSSF
-1976-metropolitano-0053,San Telmo,Cloquel,,,normal,RSSSF
-1976-metropolitano-0053,San Telmo,Cloquel,,,normal,RSSSF
-1976-metropolitano-0053,Estudiantes,Milano,,,normal,RSSSF
-1976-metropolitano-0053,Estudiantes,Reguera,,,normal,RSSSF
-1976-metropolitano-0054,Banfield,Pitarch,,,normal,RSSSF
-1976-metropolitano-0054,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0054,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0054,Rosario Central,Vidal,,,normal,RSSSF
-1976-metropolitano-0055,Huracán,A.Sánchez,,,normal,RSSSF
-1976-metropolitano-0055,Huracán,Leone,,,normal,RSSSF
-1976-metropolitano-0056,Independiente,Bertoni,,,normal,RSSSF
+1976-metropolitano-0041,Colón,Aricó,,,normal,RSSSF
+1976-metropolitano-0041,Colón,Saldaño,,,normal,RSSSF
+1976-metropolitano-0041,Colón,J.C.López,,,normal,RSSSF
+1976-metropolitano-0041,Estudiantes,Santecchia,,,normal,RSSSF
+1976-metropolitano-0041,Estudiantes,Santecchia,,,normal,RSSSF
+1976-metropolitano-0041,Estudiantes,Nápoli,,,normal,RSSSF
+1976-metropolitano-0042,Ferro Carril Oeste,R.Domínguez,,,normal,RSSSF
+1976-metropolitano-0042,Ferro Carril Oeste,Eiras,,,normal,RSSSF
+1976-metropolitano-0042,Rosario Central,Potente,,,normal,RSSSF
+1976-metropolitano-0042,Rosario Central,Mancinelli,,,normal,RSSSF
+1976-metropolitano-0043,Huracán,Brindisi,,,normal,RSSSF
+1976-metropolitano-0044,Banfield,P.Gómez,,,normal,RSSSF
+1976-metropolitano-0044,Banfield,Pitarch,,,normal,RSSSF
+1976-metropolitano-0044,Banfield,M.González,,,normal,RSSSF
+1976-metropolitano-0044,Boca Juniors,García Cambón,,,normal,RSSSF
+1976-metropolitano-0044,Boca Juniors,Taverna,,,normal,RSSSF
+1976-metropolitano-0044,Boca Juniors,Taverna,,,normal,RSSSF
+1976-metropolitano-0045,Atlanta,Carballo,,,normal,RSSSF
+1976-metropolitano-0045,Atlanta,Carrió,,,normal,RSSSF
+1976-metropolitano-0045,All Boys,Valdivia,,,normal,RSSSF
+1976-metropolitano-0045,All Boys,Del Valle,,,normal,RSSSF
+1976-metropolitano-0046,Huracán,Fanesi,,,normal,RSSSF
+1976-metropolitano-0046,Banfield,M.González,,,normal,RSSSF
+1976-metropolitano-0048,Boca Juniors,Veglio,,,normal,RSSSF
+1976-metropolitano-0048,Boca Juniors,Veglio,,,normal,RSSSF
+1976-metropolitano-0048,Boca Juniors,Felman,,,normal,RSSSF
+1976-metropolitano-0049,Rosario Central,Agonil,,,normal,RSSSF
+1976-metropolitano-0049,Rosario Central,Vidal,,,normal,RSSSF
+1976-metropolitano-0049,Rosario Central,Vidal,,,normal,RSSSF
+1976-metropolitano-0049,San Telmo,Cloquel,,,normal,RSSSF
+1976-metropolitano-0050,Estudiantes,C.López,,,normal,RSSSF
+1976-metropolitano-0051,Ferro Carril Oeste,R.Domínguez,,,normal,RSSSF
+1976-metropolitano-0051,Ferro Carril Oeste,R.Domínguez,,,normal,RSSSF
+1976-metropolitano-0051,Ferro Carril Oeste,M.Gutiérrez,,,normal,RSSSF
+1976-metropolitano-0051,Ferro Carril Oeste,M.Gutiérrez,,,normal,RSSSF
+1976-metropolitano-0051,Ferro Carril Oeste,M.Gutiérrez,,,normal,RSSSF
+1976-metropolitano-0051,Ferro Carril Oeste,C.Arregui,,,normal,RSSSF
+1976-metropolitano-0051,Colón,E.Fernández,,,normal,RSSSF
+1976-metropolitano-0051,Colón,E.Alvarez,,,normal,RSSSF
+1976-metropolitano-0051,Colón,E.Alvarez,,,normal,RSSSF
+1976-metropolitano-0052,San Telmo,Cloquel,,,normal,RSSSF
+1976-metropolitano-0052,San Telmo,Cloquel,,,normal,RSSSF
+1976-metropolitano-0052,Estudiantes,Milano,,,normal,RSSSF
+1976-metropolitano-0052,Estudiantes,Reguera,,,normal,RSSSF
+1976-metropolitano-0053,Banfield,Pitarch,,,normal,RSSSF
+1976-metropolitano-0053,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0053,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0053,Rosario Central,Vidal,,,normal,RSSSF
+1976-metropolitano-0054,Huracán,A.Sánchez,,,normal,RSSSF
+1976-metropolitano-0054,Huracán,Leone,,,normal,RSSSF
+1976-metropolitano-0055,Independiente,Bertoni,,,normal,RSSSF
+1976-metropolitano-0055,Boca Juniors,Taverna,,,normal,RSSSF
+1976-metropolitano-0056,All Boys,Rairnondo,,,normal,RSSSF
 1976-metropolitano-0056,Boca Juniors,Taverna,,,normal,RSSSF
-1976-metropolitano-0057,All Boys,Rairnondo,,,normal,RSSSF
-1976-metropolitano-0057,Boca Juniors,Taverna,,,normal,RSSSF
-1976-metropolitano-0057,Boca Juniors,H.Sánchez,,,normal,RSSSF
-1976-metropolitano-0058,Independiente,Bertoni,,,normal,RSSSF
-1976-metropolitano-0058,Independiente,Rojas,,,normal,RSSSF
-1976-metropolitano-0058,Huracán,Larrosa,,,normal,RSSSF
-1976-metropolitano-0058,Huracán,Leone,,,normal,RSSSF
-1976-metropolitano-0059,Atlanta,E.García,,,normal,RSSSF
-1976-metropolitano-0059,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0060,Banfield,Cáceres,,,normal,RSSSF
-1976-metropolitano-0060,Banfield,M.González,,,normal,RSSSF
-1976-metropolitano-0060,Estudiantes,Santecchia,,,normal,RSSSF
-1976-metropolitano-0060,Estudiantes,Santecchia,,,normal,RSSSF
-1976-metropolitano-0060,Estudiantes,Cabezas,,,normal,RSSSF
-1976-metropolitano-0061,San Telmo,Espósito,,,normal,RSSSF
-1976-metropolitano-0061,San Telmo,Coronel,,,normal,RSSSF
+1976-metropolitano-0056,Boca Juniors,H.Sánchez,,,normal,RSSSF
+1976-metropolitano-0057,Independiente,Bertoni,,,normal,RSSSF
+1976-metropolitano-0057,Independiente,Rojas,,,normal,RSSSF
+1976-metropolitano-0057,Huracán,Larrosa,,,normal,RSSSF
+1976-metropolitano-0057,Huracán,Leone,,,normal,RSSSF
+1976-metropolitano-0058,Atlanta,E.García,,,normal,RSSSF
+1976-metropolitano-0058,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0059,Banfield,Cáceres,,,normal,RSSSF
+1976-metropolitano-0059,Banfield,M.González,,,normal,RSSSF
+1976-metropolitano-0059,Estudiantes,Santecchia,,,normal,RSSSF
+1976-metropolitano-0059,Estudiantes,Santecchia,,,normal,RSSSF
+1976-metropolitano-0059,Estudiantes,Cabezas,,,normal,RSSSF
+1976-metropolitano-0060,San Telmo,Espósito,,,normal,RSSSF
+1976-metropolitano-0060,San Telmo,Coronel,,,normal,RSSSF
+1976-metropolitano-0060,San Telmo,Cloquel,,,normal,RSSSF
+1976-metropolitano-0060,Colón,Aricó,,,normal,RSSSF
+1976-metropolitano-0061,Ferro Carril Oeste,M.Gutiérrez,,,normal,RSSSF
 1976-metropolitano-0061,San Telmo,Cloquel,,,normal,RSSSF
-1976-metropolitano-0061,Colón,Aricó,,,normal,RSSSF
-1976-metropolitano-0062,Ferro Carril Oeste,M.Gutiérrez,,,normal,RSSSF
-1976-metropolitano-0062,San Telmo,Cloquel,,,normal,RSSSF
-1976-metropolitano-0063,Colón,Zimmerman,,,normal,RSSSF
-1976-metropolitano-0063,Colón,Villaruel,,,normal,RSSSF
-1976-metropolitano-0063,Colón,E.Alvarez,,,normal,RSSSF
-1976-metropolitano-0064,Estudiantes,Reguera,,,normal,RSSSF
-1976-metropolitano-0064,Estudiantes,Cabezas,,,normal,RSSSF
-1976-metropolitano-0064,Estudiantes,P.Hernández,,,normal,RSSSF
-1976-metropolitano-0064,Estudiantes,P.Hernández,,,normal,RSSSF
-1976-metropolitano-0064,Estudiantes,Santecchia,,,normal,RSSSF
-1976-metropolitano-0066,Huracán,Houseman,,,normal,RSSSF
-1976-metropolitano-0066,Huracán,Houseman,,,normal,RSSSF
-1976-metropolitano-0066,Huracán,Houseman,,,normal,RSSSF
-1976-metropolitano-0066,Huracán,Leone,,,normal,RSSSF
-1976-metropolitano-0066,Huracán,Leone,,,normal,RSSSF
-1976-metropolitano-0069,Estudiantes,Cabezas,,,normal,RSSSF
-1976-metropolitano-0070,Colón,E.Alvarez,,,normal,RSSSF
-1976-metropolitano-0070,Colón,Roldán,,,normal,RSSSF
-1976-metropolitano-0071,Banfield,Pitarch,,,normal,RSSSF
-1976-metropolitano-0072,Estudiantes,Brown,,,normal,RSSSF
-1976-metropolitano-0072,All Boys,Del Valle,,,normal,RSSSF
-1976-metropolitano-0073,San Telmo,Cloquel,,,normal,RSSSF
-1976-metropolitano-0073,Banfield,Pitarch,,,normal,RSSSF
-1976-metropolitano-0074,Ferro Carril Oeste,C.Gutiérrez,,,normal,RSSSF
-1976-metropolitano-0075,Colón,Aricó,,,normal,RSSSF
-1976-metropolitano-0075,Colón,Aricó,,,normal,RSSSF
-1976-metropolitano-0075,Independiente,Rojas,,,normal,RSSSF
-1976-metropolitano-0075,Independiente,Astegiano,,,normal,RSSSF
-1976-metropolitano-0076,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0076,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0076,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0076,Rosario Central,Zavagno,,,normal,RSSSF
+1976-metropolitano-0062,Colón,Zimmerman,,,normal,RSSSF
+1976-metropolitano-0062,Colón,Villaruel,,,normal,RSSSF
+1976-metropolitano-0062,Colón,E.Alvarez,,,normal,RSSSF
+1976-metropolitano-0063,Estudiantes,Reguera,,,normal,RSSSF
+1976-metropolitano-0063,Estudiantes,Cabezas,,,normal,RSSSF
+1976-metropolitano-0063,Estudiantes,P.Hernández,,,normal,RSSSF
+1976-metropolitano-0063,Estudiantes,P.Hernández,,,normal,RSSSF
+1976-metropolitano-0063,Estudiantes,Santecchia,,,normal,RSSSF
+1976-metropolitano-0065,Huracán,Houseman,,,normal,RSSSF
+1976-metropolitano-0065,Huracán,Houseman,,,normal,RSSSF
+1976-metropolitano-0065,Huracán,Houseman,,,normal,RSSSF
+1976-metropolitano-0065,Huracán,Leone,,,normal,RSSSF
+1976-metropolitano-0065,Huracán,Leone,,,normal,RSSSF
+1976-metropolitano-0068,Estudiantes,Cabezas,,,normal,RSSSF
+1976-metropolitano-0069,Colón,E.Alvarez,,,normal,RSSSF
+1976-metropolitano-0069,Colón,Roldán,,,normal,RSSSF
+1976-metropolitano-0070,Banfield,Pitarch,,,normal,RSSSF
+1976-metropolitano-0071,Estudiantes,Brown,,,normal,RSSSF
+1976-metropolitano-0071,All Boys,Del Valle,,,normal,RSSSF
+1976-metropolitano-0072,San Telmo,Cloquel,,,normal,RSSSF
+1976-metropolitano-0072,Banfield,Pitarch,,,normal,RSSSF
+1976-metropolitano-0073,Ferro Carril Oeste,C.Gutiérrez,,,normal,RSSSF
+1976-metropolitano-0074,Colón,Aricó,,,normal,RSSSF
+1976-metropolitano-0074,Colón,Aricó,,,normal,RSSSF
+1976-metropolitano-0074,Independiente,Rojas,,,normal,RSSSF
+1976-metropolitano-0074,Independiente,Astegiano,,,normal,RSSSF
+1976-metropolitano-0075,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0075,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0075,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0075,Rosario Central,Zavagno,,,normal,RSSSF
+1976-metropolitano-0075,Rosario Central,Lamberti,,,normal,RSSSF
+1976-metropolitano-0075,Boca Juniors,Taverna,,,normal,RSSSF
+1976-metropolitano-0076,Huracán,Brindisi,,,normal,RSSSF
 1976-metropolitano-0076,Rosario Central,Lamberti,,,normal,RSSSF
-1976-metropolitano-0076,Boca Juniors,Taverna,,,normal,RSSSF
-1976-metropolitano-0077,Huracán,Brindisi,,,normal,RSSSF
-1976-metropolitano-0077,Rosario Central,Lamberti,,,normal,RSSSF
-1976-metropolitano-0078,Boca Juniors,Veglio,,,normal,RSSSF
-1976-metropolitano-0078,Boca Juniors,Mastrángelo,,,normal,RSSSF
-1976-metropolitano-0078,Boca Juniors,Benítez,,,normal,RSSSF
-1976-metropolitano-0079,All Boys,R.Rodríguez,,,normal,RSSSF
-1976-metropolitano-0079,Colón,Borgna,,,normal,RSSSF
-1976-metropolitano-0080,Independiente,Bertoni,,,normal,RSSSF
-1976-metropolitano-0080,Ferro Carril Oeste,C.Arregui,,,normal,RSSSF
-1976-metropolitano-0082,Independiente,Bertoni,,,normal,RSSSF
-1976-metropolitano-0083,Banfield,M.González,,,normal,RSSSF
-1976-metropolitano-0083,Banfield,M.González,,,normal,RSSSF
-1976-metropolitano-0083,Banfield,Cerqueiro,,,normal,RSSSF
-1976-metropolitano-0083,Banfield,Cerqueiro,,,normal,RSSSF
-1976-metropolitano-0083,Banfield,P.Gómez,,,normal,RSSSF
-1976-metropolitano-0083,Atlanta,Avallay,,,normal,RSSSF
-1976-metropolitano-0083,Atlanta,Ramos,,,normal,RSSSF
-1976-metropolitano-0084,Ferro Carril Oeste,C.Arregui,,,normal,RSSSF
-1976-metropolitano-0084,All Boys,Valdivia,,,normal,RSSSF
-1976-metropolitano-0085,Colón,Villaruel,,,normal,RSSSF
-1976-metropolitano-0087,Estudiantes,Pagnanini,,,normal,RSSSF
-1976-metropolitano-0088,Huracán,Di Plácido,,,contra,RSSSF
-1976-metropolitano-0088,Huracán,A.Sánchez,,,normal,RSSSF
-1976-metropolitano-0088,Huracán,A.Sánchez,,,normal,RSSSF
-1976-metropolitano-0088,Huracán,Leone,,,normal,RSSSF
-1976-metropolitano-0088,Colón,Iman,,,normal,RSSSF
-1976-metropolitano-0088,Colón,Leroyer,,,normal,RSSSF
-1976-metropolitano-0089,Boca Juniors,Benítez,,,normal,RSSSF
-1976-metropolitano-0089,Boca Juniors,Mastrángelo,,,normal,RSSSF
-1976-metropolitano-0089,Boca Juniors,Taverna,,,normal,RSSSF
-1976-metropolitano-0089,Ferro Carril Oeste,O.Gutiérrez,,,normal,RSSSF
-1976-metropolitano-0089,Ferro Carril Oeste,Ovide,,,contra,RSSSF
-1976-metropolitano-0090,All Boys,Bongiovanni,,,normal,RSSSF
-1976-metropolitano-0090,All Boys,Del Valle,,,normal,RSSSF
-1976-metropolitano-0090,San Telmo,Coronel,,,normal,RSSSF
-1976-metropolitano-0091,Independiente,Bertoni,,,normal,RSSSF
-1976-metropolitano-0092,Atlanta,Carballo,,,normal,RSSSF
-1976-metropolitano-0092,Atlanta,Avallay,,,normal,RSSSF
-1976-metropolitano-0092,Independiente,Arroyo,,,normal,RSSSF
-1976-metropolitano-0093,Banfield,M.González,,,normal,RSSSF
-1976-metropolitano-0094,San Telmo,Camejo,,,normal,RSSSF
-1976-metropolitano-0094,San Telmo,Coronel,,,normal,RSSSF
-1976-metropolitano-0094,San Telmo,Pisapia,,,normal,RSSSF
-1976-metropolitano-0094,Boca Juniors,Veglio,,,normal,RSSSF
-1976-metropolitano-0095,Ferro Carril Oeste,C.Arregui,,,normal,RSSSF
-1976-metropolitano-0095,Huracán,Leone,,,normal,RSSSF
-1976-metropolitano-0095,Huracán,Leone,,,normal,RSSSF
-1976-metropolitano-0096,Colón,J.C.López,,,normal,RSSSF
-1976-metropolitano-0096,Colón,Aricó,,,normal,RSSSF
-1976-metropolitano-0096,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0097,Estudiantes,Frassoldati,,,normal,RSSSF
-1976-metropolitano-0097,Estudiantes,Pagnanini,,,normal,RSSSF
-1976-metropolitano-0098,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0098,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0098,Rosario Central,Cáceres,,,normal,RSSSF
-1976-metropolitano-0098,Rosario Central,Zavagno,,,normal,RSSSF
-1976-metropolitano-0098,Rosario Central,Andreuchi,,,normal,RSSSF
-1976-metropolitano-0099,Huracán,Rico,,,normal,RSSSF
-1976-metropolitano-0099,Huracán,A.Sánchez,,,normal,RSSSF
-1976-metropolitano-0099,San Telmo,Camejo,,,normal,RSSSF
-1976-metropolitano-0100,Boca Juniors,Felman,,,normal,RSSSF
-1976-metropolitano-0100,Boca Juniors,Felman,,,normal,RSSSF
-1976-metropolitano-0100,Boca Juniors,Felman,,,normal,RSSSF
-1976-metropolitano-0100,Boca Juniors,Mastrángelo,,,normal,RSSSF
-1976-metropolitano-0100,Boca Juniors,Mastrángelo,,,normal,RSSSF
-1976-metropolitano-0101,All Boys,Pintos,,,normal,RSSSF
-1976-metropolitano-0101,Atlanta,Avallay,,,normal,RSSSF
-1976-metropolitano-0101,Atlanta,Contreras,,,normal,RSSSF
-1976-metropolitano-0102,Independiente,Pavoni,,,normal,RSSSF
-1976-metropolitano-0102,Independiente,Astegiano,,,normal,RSSSF
-1976-metropolitano-0102,Independiente,Arroyo,,,normal,RSSSF
-1976-metropolitano-0103,Atlanta,Ramos,,,normal,RSSSF
-1976-metropolitano-0103,Atlanta,Carballo,,,normal,RSSSF
-1976-metropolitano-0103,Boca Juniors,Pernía,,,normal,RSSSF
-1976-metropolitano-0104,Banfield,Schroh,,,normal,RSSSF
-1976-metropolitano-0104,Banfield,Cerqueiro,,,normal,RSSSF
-1976-metropolitano-0104,Banfield,Cerqueiro,,,normal,RSSSF
-1976-metropolitano-0104,Huracán,Cano,,,normal,RSSSF
-1976-metropolitano-0104,Huracán,Larrosa,,,normal,RSSSF
-1976-metropolitano-0104,Huracán,Cristaldo,,,normal,RSSSF
-1976-metropolitano-0105,San Telmo,Ferreyra,,,normal,RSSSF
-1976-metropolitano-0105,San Telmo,Pisapia,,,normal,RSSSF
-1976-metropolitano-0105,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0105,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0106,Ferro Carril Oeste,M.Gutiérrez,,,normal,RSSSF
-1976-metropolitano-0106,Ferro Carril Oeste,C.Arregui,,,normal,RSSSF
-1976-metropolitano-0106,Estudiantes,P.Hernández,,,normal,RSSSF
-1976-metropolitano-0106,Estudiantes,Benito,,,normal,RSSSF
-1976-metropolitano-0108,Estudiantes,Benito,,,normal,RSSSF
-1976-metropolitano-0109,Rosario Central,Potente,,,normal,RSSSF
-1976-metropolitano-0109,Banfield,Ferlich,,,normal,RSSSF
-1976-metropolitano-0110,Huracán,A.Sánchez,,,normal,RSSSF
-1976-metropolitano-0110,Huracán,Larrosa,,,normal,RSSSF
-1976-metropolitano-0110,Huracán,Sanabria,,,normal,RSSSF
-1976-metropolitano-0110,Atlanta,Contreras,,,normal,RSSSF
-1976-metropolitano-0112,Chacarita Juniors,Astudillo,,,normal,RSSSF
-1976-metropolitano-0112,Chacarita Juniors,Ischia,,,normal,RSSSF
-1976-metropolitano-0112,Chacarita Juniors,Grimoldi,,,normal,RSSSF
-1976-metropolitano-0112,Newell's Old Boys,Robles,,,normal,RSSSF
-1976-metropolitano-0112,Newell's Old Boys,Rocha,,,normal,RSSSF
-1976-metropolitano-0112,Newell's Old Boys,Palacios,,,normal,RSSSF
-1976-metropolitano-0113,Argentinos Juniors,Roma,,,normal,RSSSF
-1976-metropolitano-0113,Argentinos Juniors,Irigoyen,,,normal,RSSSF
-1976-metropolitano-0113,River Plate,Mas,,,normal,RSSSF
-1976-metropolitano-0113,River Plate,Mas,,,normal,RSSSF
-1976-metropolitano-0113,River Plate,Mas,,,normal,RSSSF
-1976-metropolitano-0113,River Plate,Passarella,,,normal,RSSSF
-1976-metropolitano-0113,River Plate,Passarella,,,normal,RSSSF
-1976-metropolitano-0114,Racing Club,Gottardi,,,normal,RSSSF
-1976-metropolitano-0114,Racing Club,Glaria,,,normal,RSSSF
-1976-metropolitano-0114,Racing Club,Glaria,,,normal,RSSSF
-1976-metropolitano-0114,San Lorenzo,Olguín,,,normal,RSSSF
-1976-metropolitano-0114,San Lorenzo,Olguín,,,normal,RSSSF
-1976-metropolitano-0114,San Lorenzo,Premici,,,normal,RSSSF
-1976-metropolitano-0114,San Lorenzo,Premici,,,normal,RSSSF
-1976-metropolitano-0115,Temperley,García Sangenis,,,normal,RSSSF
-1976-metropolitano-0115,Temperley,Sotelo,,,normal,RSSSF
-1976-metropolitano-0115,Gimnasia La Plata,Beltrán,,,normal,RSSSF
-1976-metropolitano-0115,Gimnasia La Plata,Beltrán,,,normal,RSSSF
-1976-metropolitano-0115,Gimnasia La Plata,Peracca,,,normal,RSSSF
+1976-metropolitano-0077,Boca Juniors,Veglio,,,normal,RSSSF
+1976-metropolitano-0077,Boca Juniors,Mastrángelo,,,normal,RSSSF
+1976-metropolitano-0077,Boca Juniors,Benítez,,,normal,RSSSF
+1976-metropolitano-0078,All Boys,R.Rodríguez,,,normal,RSSSF
+1976-metropolitano-0078,Colón,Borgna,,,normal,RSSSF
+1976-metropolitano-0079,Independiente,Bertoni,,,normal,RSSSF
+1976-metropolitano-0079,Ferro Carril Oeste,C.Arregui,,,normal,RSSSF
+1976-metropolitano-0081,Independiente,Bertoni,,,normal,RSSSF
+1976-metropolitano-0082,Banfield,M.González,,,normal,RSSSF
+1976-metropolitano-0082,Banfield,M.González,,,normal,RSSSF
+1976-metropolitano-0082,Banfield,Cerqueiro,,,normal,RSSSF
+1976-metropolitano-0082,Banfield,Cerqueiro,,,normal,RSSSF
+1976-metropolitano-0082,Banfield,P.Gómez,,,normal,RSSSF
+1976-metropolitano-0082,Atlanta,Avallay,,,normal,RSSSF
+1976-metropolitano-0082,Atlanta,Ramos,,,normal,RSSSF
+1976-metropolitano-0083,Ferro Carril Oeste,C.Arregui,,,normal,RSSSF
+1976-metropolitano-0083,All Boys,Valdivia,,,normal,RSSSF
+1976-metropolitano-0084,Colón,Villaruel,,,normal,RSSSF
+1976-metropolitano-0086,Estudiantes,Pagnanini,,,normal,RSSSF
+1976-metropolitano-0087,Huracán,Di Plácido,,,contra,RSSSF
+1976-metropolitano-0087,Huracán,A.Sánchez,,,normal,RSSSF
+1976-metropolitano-0087,Huracán,A.Sánchez,,,normal,RSSSF
+1976-metropolitano-0087,Huracán,Leone,,,normal,RSSSF
+1976-metropolitano-0087,Colón,Iman,,,normal,RSSSF
+1976-metropolitano-0087,Colón,Leroyer,,,normal,RSSSF
+1976-metropolitano-0088,Boca Juniors,Benítez,,,normal,RSSSF
+1976-metropolitano-0088,Boca Juniors,Mastrángelo,,,normal,RSSSF
+1976-metropolitano-0088,Boca Juniors,Taverna,,,normal,RSSSF
+1976-metropolitano-0088,Ferro Carril Oeste,O.Gutiérrez,,,normal,RSSSF
+1976-metropolitano-0088,Ferro Carril Oeste,Ovide,,,contra,RSSSF
+1976-metropolitano-0089,All Boys,Bongiovanni,,,normal,RSSSF
+1976-metropolitano-0089,All Boys,Del Valle,,,normal,RSSSF
+1976-metropolitano-0089,San Telmo,Coronel,,,normal,RSSSF
+1976-metropolitano-0090,Independiente,Bertoni,,,normal,RSSSF
+1976-metropolitano-0091,Atlanta,Carballo,,,normal,RSSSF
+1976-metropolitano-0091,Atlanta,Avallay,,,normal,RSSSF
+1976-metropolitano-0091,Independiente,Arroyo,,,normal,RSSSF
+1976-metropolitano-0092,Banfield,M.González,,,normal,RSSSF
+1976-metropolitano-0093,San Telmo,Camejo,,,normal,RSSSF
+1976-metropolitano-0093,San Telmo,Coronel,,,normal,RSSSF
+1976-metropolitano-0093,San Telmo,Pisapia,,,normal,RSSSF
+1976-metropolitano-0093,Boca Juniors,Veglio,,,normal,RSSSF
+1976-metropolitano-0094,Ferro Carril Oeste,C.Arregui,,,normal,RSSSF
+1976-metropolitano-0094,Huracán,Leone,,,normal,RSSSF
+1976-metropolitano-0094,Huracán,Leone,,,normal,RSSSF
+1976-metropolitano-0095,Colón,J.C.López,,,normal,RSSSF
+1976-metropolitano-0095,Colón,Aricó,,,normal,RSSSF
+1976-metropolitano-0095,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0096,Estudiantes,Frassoldati,,,normal,RSSSF
+1976-metropolitano-0096,Estudiantes,Pagnanini,,,normal,RSSSF
+1976-metropolitano-0097,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0097,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0097,Rosario Central,Cáceres,,,normal,RSSSF
+1976-metropolitano-0097,Rosario Central,Zavagno,,,normal,RSSSF
+1976-metropolitano-0097,Rosario Central,Andreuchi,,,normal,RSSSF
+1976-metropolitano-0098,Huracán,Rico,,,normal,RSSSF
+1976-metropolitano-0098,Huracán,A.Sánchez,,,normal,RSSSF
+1976-metropolitano-0098,San Telmo,Camejo,,,normal,RSSSF
+1976-metropolitano-0099,Boca Juniors,Felman,,,normal,RSSSF
+1976-metropolitano-0099,Boca Juniors,Felman,,,normal,RSSSF
+1976-metropolitano-0099,Boca Juniors,Felman,,,normal,RSSSF
+1976-metropolitano-0099,Boca Juniors,Mastrángelo,,,normal,RSSSF
+1976-metropolitano-0099,Boca Juniors,Mastrángelo,,,normal,RSSSF
+1976-metropolitano-0100,All Boys,Pintos,,,normal,RSSSF
+1976-metropolitano-0100,Atlanta,Avallay,,,normal,RSSSF
+1976-metropolitano-0100,Atlanta,Contreras,,,normal,RSSSF
+1976-metropolitano-0101,Independiente,Pavoni,,,normal,RSSSF
+1976-metropolitano-0101,Independiente,Astegiano,,,normal,RSSSF
+1976-metropolitano-0101,Independiente,Arroyo,,,normal,RSSSF
+1976-metropolitano-0102,Atlanta,Ramos,,,normal,RSSSF
+1976-metropolitano-0102,Atlanta,Carballo,,,normal,RSSSF
+1976-metropolitano-0102,Boca Juniors,Pernía,,,normal,RSSSF
+1976-metropolitano-0103,Banfield,Schroh,,,normal,RSSSF
+1976-metropolitano-0103,Banfield,Cerqueiro,,,normal,RSSSF
+1976-metropolitano-0103,Banfield,Cerqueiro,,,normal,RSSSF
+1976-metropolitano-0103,Huracán,Cano,,,normal,RSSSF
+1976-metropolitano-0103,Huracán,Larrosa,,,normal,RSSSF
+1976-metropolitano-0103,Huracán,Cristaldo,,,normal,RSSSF
+1976-metropolitano-0104,San Telmo,Ferreyra,,,normal,RSSSF
+1976-metropolitano-0104,San Telmo,Pisapia,,,normal,RSSSF
+1976-metropolitano-0104,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0104,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0105,Ferro Carril Oeste,M.Gutiérrez,,,normal,RSSSF
+1976-metropolitano-0105,Ferro Carril Oeste,C.Arregui,,,normal,RSSSF
+1976-metropolitano-0105,Estudiantes,P.Hernández,,,normal,RSSSF
+1976-metropolitano-0105,Estudiantes,Benito,,,normal,RSSSF
+1976-metropolitano-0107,Estudiantes,Benito,,,normal,RSSSF
+1976-metropolitano-0108,Rosario Central,Potente,,,normal,RSSSF
+1976-metropolitano-0108,Banfield,Ferlich,,,normal,RSSSF
+1976-metropolitano-0109,Huracán,A.Sánchez,,,normal,RSSSF
+1976-metropolitano-0109,Huracán,Larrosa,,,normal,RSSSF
+1976-metropolitano-0109,Huracán,Sanabria,,,normal,RSSSF
+1976-metropolitano-0109,Atlanta,Contreras,,,normal,RSSSF
+1976-metropolitano-0111,Chacarita Juniors,Astudillo,,,normal,RSSSF
+1976-metropolitano-0111,Chacarita Juniors,Ischia,,,normal,RSSSF
+1976-metropolitano-0111,Chacarita Juniors,Grimoldi,,,normal,RSSSF
+1976-metropolitano-0111,Newell's Old Boys,Robles,,,normal,RSSSF
+1976-metropolitano-0111,Newell's Old Boys,Rocha,,,normal,RSSSF
+1976-metropolitano-0111,Newell's Old Boys,Palacios,,,normal,RSSSF
+1976-metropolitano-0112,Argentinos Juniors,Roma,,,normal,RSSSF
+1976-metropolitano-0112,Argentinos Juniors,Irigoyen,,,normal,RSSSF
+1976-metropolitano-0112,River Plate,Mas,,,normal,RSSSF
+1976-metropolitano-0112,River Plate,Mas,,,normal,RSSSF
+1976-metropolitano-0112,River Plate,Mas,,,normal,RSSSF
+1976-metropolitano-0112,River Plate,Passarella,,,normal,RSSSF
+1976-metropolitano-0112,River Plate,Passarella,,,normal,RSSSF
+1976-metropolitano-0113,Racing Club,Gottardi,,,normal,RSSSF
+1976-metropolitano-0113,Racing Club,Glaria,,,normal,RSSSF
+1976-metropolitano-0113,Racing Club,Glaria,,,normal,RSSSF
+1976-metropolitano-0113,San Lorenzo,Olguín,,,normal,RSSSF
+1976-metropolitano-0113,San Lorenzo,Olguín,,,normal,RSSSF
+1976-metropolitano-0113,San Lorenzo,Premici,,,normal,RSSSF
+1976-metropolitano-0113,San Lorenzo,Premici,,,normal,RSSSF
+1976-metropolitano-0114,Temperley,García Sangenis,,,normal,RSSSF
+1976-metropolitano-0114,Temperley,Sotelo,,,normal,RSSSF
+1976-metropolitano-0114,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0114,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0114,Gimnasia La Plata,Peracca,,,normal,RSSSF
+1976-metropolitano-0115,Quilmes,O.Gómez,,,normal,RSSSF
+1976-metropolitano-0115,Unión,H.Moreno,,,normal,RSSSF
+1976-metropolitano-0116,Vélez Sarsfield,Finarolli,,,normal,RSSSF
+1976-metropolitano-0116,Quilmes,O.González,,,normal,RSSSF
 1976-metropolitano-0116,Quilmes,O.Gómez,,,normal,RSSSF
-1976-metropolitano-0116,Unión,H.Moreno,,,normal,RSSSF
-1976-metropolitano-0117,Vélez Sarsfield,Finarolli,,,normal,RSSSF
-1976-metropolitano-0117,Quilmes,O.González,,,normal,RSSSF
-1976-metropolitano-0117,Quilmes,O.Gómez,,,normal,RSSSF
-1976-metropolitano-0117,Quilmes,Ponce,,,normal,RSSSF
-1976-metropolitano-0118,Unión,R.Moreno,,,normal,RSSSF
-1976-metropolitano-0118,Unión,R.Moreno,,,normal,RSSSF
-1976-metropolitano-0119,Gimnasia La Plata,Di Meola,,,normal,RSSSF
-1976-metropolitano-0120,Newell's Old Boys,Zanabria,,,normal,RSSSF
-1976-metropolitano-0120,Newell's Old Boys,Palacios,,,normal,RSSSF
-1976-metropolitano-0120,Newell's Old Boys,Palacios,,,normal,RSSSF
-1976-metropolitano-0120,Racing Club,Gottardi,,,normal,RSSSF
-1976-metropolitano-0120,Racing Club,Balbuena,,,normal,RSSSF
-1976-metropolitano-0120,Racing Club,Fortunato,,,normal,RSSSF
-1976-metropolitano-0120,Racing Club,Glaria,,,normal,RSSSF
-1976-metropolitano-0121,San Lorenzo,Villarreal,,,normal,RSSSF
-1976-metropolitano-0121,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
-1976-metropolitano-0122,River Plate,Luque,,,normal,RSSSF
-1976-metropolitano-0122,River Plate,Luque,,,normal,RSSSF
-1976-metropolitano-0122,River Plate,Luque,,,normal,RSSSF
-1976-metropolitano-0122,River Plate,Luque,,,normal,RSSSF
-1976-metropolitano-0122,River Plate,Luque,,,normal,RSSSF
-1976-metropolitano-0122,San Lorenzo,Olguín,,,normal,RSSSF
-1976-metropolitano-0123,Newell's Old Boys,Montes,,,normal,RSSSF
-1976-metropolitano-0124,Racing Club,Balbuena,,,normal,RSSSF
-1976-metropolitano-0124,Racing Club,Gottardi,,,normal,RSSSF
-1976-metropolitano-0124,Gimnasia La Plata,Tutino,,,normal,RSSSF
-1976-metropolitano-0124,Gimnasia La Plata,Correa,,,contra,RSSSF
-1976-metropolitano-0125,Chacarita Juniors,Delgado,,,normal,RSSSF
-1976-metropolitano-0125,Chacarita Juniors,Ischia,,,normal,RSSSF
-1976-metropolitano-0125,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0125,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0126,Temperley,Raschia,,,normal,RSSSF
-1976-metropolitano-0126,Vélez Sarsfield,O.García,,,normal,RSSSF
-1976-metropolitano-0126,Vélez Sarsfield,Durso,,,normal,RSSSF
-1976-metropolitano-0128,Vélez Sarsfield,Santillán,,,normal,RSSSF
-1976-metropolitano-0128,Vélez Sarsfield,Santillán,,,normal,RSSSF
-1976-metropolitano-0128,Chacarita Juniors,Salinas,,,normal,RSSSF
-1976-metropolitano-0129,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0130,Gimnasia La Plata,Fornari,,,normal,RSSSF
-1976-metropolitano-0130,Gimnasia La Plata,Fornari,,,normal,RSSSF
-1976-metropolitano-0131,Newell's Old Boys,Ribeca,,,normal,RSSSF
-1976-metropolitano-0131,River Plate,Crespo,,,normal,RSSSF
-1976-metropolitano-0131,River Plate,Artico,,,normal,RSSSF
-1976-metropolitano-0132,Racing Club,Gottardi,,,normal,RSSSF
-1976-metropolitano-0132,Racing Club,Gottardi,,,normal,RSSSF
-1976-metropolitano-0132,Vélez Sarsfield,Espósito,,,normal,RSSSF
-1976-metropolitano-0132,Vélez Sarsfield,Santillán,,,normal,RSSSF
-1976-metropolitano-0133,San Lorenzo,Rizzi,,,normal,RSSSF
-1976-metropolitano-0133,Newell's Old Boys,Palacios,,,normal,RSSSF
-1976-metropolitano-0134,River Plate,Crespo,,,normal,RSSSF
-1976-metropolitano-0134,River Plate,Bruno,,,normal,RSSSF
-1976-metropolitano-0134,Gimnasia La Plata,Di Meola,,,normal,RSSSF
-1976-metropolitano-0134,Gimnasia La Plata,Di Bastiano,,,normal,RSSSF
-1976-metropolitano-0134,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0116,Quilmes,Ponce,,,normal,RSSSF
+1976-metropolitano-0117,Unión,R.Moreno,,,normal,RSSSF
+1976-metropolitano-0117,Unión,R.Moreno,,,normal,RSSSF
+1976-metropolitano-0118,Gimnasia La Plata,Di Meola,,,normal,RSSSF
+1976-metropolitano-0119,Newell's Old Boys,Zanabria,,,normal,RSSSF
+1976-metropolitano-0119,Newell's Old Boys,Palacios,,,normal,RSSSF
+1976-metropolitano-0119,Newell's Old Boys,Palacios,,,normal,RSSSF
+1976-metropolitano-0119,Racing Club,Gottardi,,,normal,RSSSF
+1976-metropolitano-0119,Racing Club,Balbuena,,,normal,RSSSF
+1976-metropolitano-0119,Racing Club,Fortunato,,,normal,RSSSF
+1976-metropolitano-0119,Racing Club,Glaria,,,normal,RSSSF
+1976-metropolitano-0120,San Lorenzo,Villarreal,,,normal,RSSSF
+1976-metropolitano-0120,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
+1976-metropolitano-0121,River Plate,Luque,,,normal,RSSSF
+1976-metropolitano-0121,River Plate,Luque,,,normal,RSSSF
+1976-metropolitano-0121,River Plate,Luque,,,normal,RSSSF
+1976-metropolitano-0121,River Plate,Luque,,,normal,RSSSF
+1976-metropolitano-0121,River Plate,Luque,,,normal,RSSSF
+1976-metropolitano-0121,San Lorenzo,Olguín,,,normal,RSSSF
+1976-metropolitano-0122,Newell's Old Boys,Montes,,,normal,RSSSF
+1976-metropolitano-0123,Racing Club,Balbuena,,,normal,RSSSF
+1976-metropolitano-0123,Racing Club,Gottardi,,,normal,RSSSF
+1976-metropolitano-0123,Gimnasia La Plata,Tutino,,,normal,RSSSF
+1976-metropolitano-0123,Gimnasia La Plata,Correa,,,contra,RSSSF
+1976-metropolitano-0124,Chacarita Juniors,Delgado,,,normal,RSSSF
+1976-metropolitano-0124,Chacarita Juniors,Ischia,,,normal,RSSSF
+1976-metropolitano-0124,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0124,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0125,Temperley,Raschia,,,normal,RSSSF
+1976-metropolitano-0125,Vélez Sarsfield,O.García,,,normal,RSSSF
+1976-metropolitano-0125,Vélez Sarsfield,Durso,,,normal,RSSSF
+1976-metropolitano-0127,Vélez Sarsfield,Santillán,,,normal,RSSSF
+1976-metropolitano-0127,Vélez Sarsfield,Santillán,,,normal,RSSSF
+1976-metropolitano-0127,Chacarita Juniors,Salinas,,,normal,RSSSF
+1976-metropolitano-0128,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0129,Gimnasia La Plata,Fornari,,,normal,RSSSF
+1976-metropolitano-0129,Gimnasia La Plata,Fornari,,,normal,RSSSF
+1976-metropolitano-0130,Newell's Old Boys,Ribeca,,,normal,RSSSF
+1976-metropolitano-0130,River Plate,Crespo,,,normal,RSSSF
+1976-metropolitano-0130,River Plate,Artico,,,normal,RSSSF
+1976-metropolitano-0131,Racing Club,Gottardi,,,normal,RSSSF
+1976-metropolitano-0131,Racing Club,Gottardi,,,normal,RSSSF
+1976-metropolitano-0131,Vélez Sarsfield,Espósito,,,normal,RSSSF
+1976-metropolitano-0131,Vélez Sarsfield,Santillán,,,normal,RSSSF
+1976-metropolitano-0132,San Lorenzo,Rizzi,,,normal,RSSSF
+1976-metropolitano-0132,Newell's Old Boys,Palacios,,,normal,RSSSF
+1976-metropolitano-0133,River Plate,Crespo,,,normal,RSSSF
+1976-metropolitano-0133,River Plate,Bruno,,,normal,RSSSF
+1976-metropolitano-0133,Gimnasia La Plata,Di Meola,,,normal,RSSSF
+1976-metropolitano-0133,Gimnasia La Plata,Di Bastiano,,,normal,RSSSF
+1976-metropolitano-0133,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0135,Chacarita Juniors,Bordón,,,normal,RSSSF
+1976-metropolitano-0135,Quilmes,Ponce,,,normal,RSSSF
+1976-metropolitano-0136,Temperley,Biondi,,,normal,RSSSF
+1976-metropolitano-0136,Temperley,Biondi,,,normal,RSSSF
+1976-metropolitano-0136,Temperley,García Sangenis,,,normal,RSSSF
+1976-metropolitano-0136,Temperley,Noguera,,,normal,RSSSF
 1976-metropolitano-0136,Chacarita Juniors,Bordón,,,normal,RSSSF
-1976-metropolitano-0136,Quilmes,Ponce,,,normal,RSSSF
-1976-metropolitano-0137,Temperley,Biondi,,,normal,RSSSF
-1976-metropolitano-0137,Temperley,Biondi,,,normal,RSSSF
-1976-metropolitano-0137,Temperley,García Sangenis,,,normal,RSSSF
-1976-metropolitano-0137,Temperley,Noguera,,,normal,RSSSF
-1976-metropolitano-0137,Chacarita Juniors,Bordón,,,normal,RSSSF
-1976-metropolitano-0138,Quilmes,Milozzi,,,normal,RSSSF
-1976-metropolitano-0138,Quilmes,Mainonis,,,normal,RSSSF
-1976-metropolitano-0138,Quilmes,O.González,,,normal,RSSSF
-1976-metropolitano-0138,Racing Club,Fortunato,,,normal,RSSSF
-1976-metropolitano-0138,Racing Club,Fortunato,,,normal,RSSSF
-1976-metropolitano-0139,Vélez Sarsfield,Dominé,,,normal,RSSSF
-1976-metropolitano-0139,Vélez Sarsfield,Santillán,,,normal,RSSSF
-1976-metropolitano-0140,Unión,Moreno,,,normal,RSSSF
-1976-metropolitano-0140,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0141,Gimnasia La Plata,Navarro,,,contra,RSSSF
-1976-metropolitano-0141,Gimnasia La Plata,Echauri,,,normal,RSSSF
-1976-metropolitano-0141,San Lorenzo,Premici,,,normal,RSSSF
-1976-metropolitano-0142,Newell's Old Boys,Zanabria,,,normal,RSSSF
-1976-metropolitano-0143,San Lorenzo,Premici,,,normal,RSSSF
-1976-metropolitano-0143,San Lorenzo,Iglesias,,,normal,RSSSF
-1976-metropolitano-0143,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0144,River Plate,Reinaldi,,,normal,RSSSF
-1976-metropolitano-0144,River Plate,Reinaldi,,,normal,RSSSF
-1976-metropolitano-0144,River Plate,Reinaldi,,,normal,RSSSF
-1976-metropolitano-0145,Argentinos Juniors,Giordano,,,normal,RSSSF
-1976-metropolitano-0145,Quilmes,Mainonis,,,normal,RSSSF
-1976-metropolitano-0145,Quilmes,Mainonis,,,normal,RSSSF
-1976-metropolitano-0146,Racing Club,Correa,,,normal,RSSSF
+1976-metropolitano-0137,Quilmes,Milozzi,,,normal,RSSSF
+1976-metropolitano-0137,Quilmes,Mainonis,,,normal,RSSSF
+1976-metropolitano-0137,Quilmes,O.González,,,normal,RSSSF
+1976-metropolitano-0137,Racing Club,Fortunato,,,normal,RSSSF
+1976-metropolitano-0137,Racing Club,Fortunato,,,normal,RSSSF
+1976-metropolitano-0138,Vélez Sarsfield,Dominé,,,normal,RSSSF
+1976-metropolitano-0138,Vélez Sarsfield,Santillán,,,normal,RSSSF
+1976-metropolitano-0139,Unión,Moreno,,,normal,RSSSF
+1976-metropolitano-0139,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0140,Gimnasia La Plata,Navarro,,,contra,RSSSF
+1976-metropolitano-0140,Gimnasia La Plata,Echauri,,,normal,RSSSF
+1976-metropolitano-0140,San Lorenzo,Premici,,,normal,RSSSF
+1976-metropolitano-0141,Newell's Old Boys,Zanabria,,,normal,RSSSF
+1976-metropolitano-0142,San Lorenzo,Premici,,,normal,RSSSF
+1976-metropolitano-0142,San Lorenzo,Iglesias,,,normal,RSSSF
+1976-metropolitano-0142,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0143,River Plate,Reinaldi,,,normal,RSSSF
+1976-metropolitano-0143,River Plate,Reinaldi,,,normal,RSSSF
+1976-metropolitano-0143,River Plate,Reinaldi,,,normal,RSSSF
+1976-metropolitano-0144,Argentinos Juniors,Giordano,,,normal,RSSSF
+1976-metropolitano-0144,Quilmes,Mainonis,,,normal,RSSSF
+1976-metropolitano-0144,Quilmes,Mainonis,,,normal,RSSSF
+1976-metropolitano-0145,Racing Club,Correa,,,normal,RSSSF
+1976-metropolitano-0145,Racing Club,Gottardi,,,normal,RSSSF
+1976-metropolitano-0146,Racing Club,Fortunato,,,normal,RSSSF
+1976-metropolitano-0146,Racing Club,Fortunato,,,normal,RSSSF
 1976-metropolitano-0146,Racing Club,Gottardi,,,normal,RSSSF
-1976-metropolitano-0147,Racing Club,Fortunato,,,normal,RSSSF
-1976-metropolitano-0147,Racing Club,Fortunato,,,normal,RSSSF
-1976-metropolitano-0147,Racing Club,Gottardi,,,normal,RSSSF
-1976-metropolitano-0148,Temperley,Bello Meza,,,normal,RSSSF
-1976-metropolitano-0148,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
-1976-metropolitano-0148,Argentinos Juniors,Ovelar,,,normal,RSSSF
-1976-metropolitano-0149,Quilmes,Pena,,,contra,RSSSF
-1976-metropolitano-0149,Quilmes,O.Gómez,,,normal,RSSSF
-1976-metropolitano-0149,Quilmes,Milozzi,,,normal,RSSSF
-1976-metropolitano-0149,River Plate,J.J.López,,,normal,RSSSF
-1976-metropolitano-0150,San Lorenzo,Rizzi,,,normal,RSSSF
-1976-metropolitano-0150,San Lorenzo,Iglesias,,,normal,RSSSF
-1976-metropolitano-0151,Unión,Trossero,,,normal,RSSSF
-1976-metropolitano-0151,Unión,Moreno,,,normal,RSSSF
-1976-metropolitano-0151,Unión,Bianchini,,,normal,RSSSF
-1976-metropolitano-0152,River Plate,Merlo,,,normal,RSSSF
-1976-metropolitano-0152,River Plate,P.González,,,normal,RSSSF
-1976-metropolitano-0153,Gimnasia La Plata,Peracca,,,normal,RSSSF
-1976-metropolitano-0154,Newell's Old Boys,Palacios,,,normal,RSSSF
-1976-metropolitano-0155,San Lorenzo,Premici,,,normal,RSSSF
-1976-metropolitano-0156,Argentinos Juniors,Fren,,,normal,RSSSF
-1976-metropolitano-0156,Chacarita Juniors,Bordón,,,normal,RSSSF
-1976-metropolitano-0156,Chacarita Juniors,Bordón,,,normal,RSSSF
-1976-metropolitano-0157,Racing Club,Fortunato,,,normal,RSSSF
-1976-metropolitano-0157,Racing Club,Fortunato,,,normal,RSSSF
-1976-metropolitano-0157,Racing Club,Glaria,,,normal,RSSSF
-1976-metropolitano-0157,Racing Club,Glaria,,,normal,RSSSF
-1976-metropolitano-0157,Racing Club,Correa,,,normal,RSSSF
-1976-metropolitano-0157,Racing Club,Gottardi,,,normal,RSSSF
-1976-metropolitano-0157,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
-1976-metropolitano-0157,Argentinos Juniors,Carrizo,,,normal,RSSSF
-1976-metropolitano-0157,Argentinos Juniors,Hallar,,,normal,RSSSF
-1976-metropolitano-0158,Chacarita Juniors,Bordón,,,normal,RSSSF
-1976-metropolitano-0158,Chacarita Juniors,C.Rodríguez,,,normal,RSSSF
-1976-metropolitano-0158,River Plate,Alonso,,,normal,RSSSF
-1976-metropolitano-0159,San Lorenzo,Premici,,,normal,RSSSF
-1976-metropolitano-0159,San Lorenzo,Iglesias,,,normal,RSSSF
-1976-metropolitano-0160,Quilmes,Mainonis,,,normal,RSSSF
-1976-metropolitano-0160,Quilmes,Milozzi,,,normal,RSSSF
-1976-metropolitano-0160,Newell's Old Boys,Robles,,,normal,RSSSF
-1976-metropolitano-0160,Newell's Old Boys,Palacios,,,normal,RSSSF
-1976-metropolitano-0160,Newell's Old Boys,Milozzi,,,contra,RSSSF
-1976-metropolitano-0160,Newell's Old Boys,Picerni,,,normal,RSSSF
-1976-metropolitano-0161,Gimnasia La Plata,Peracca,,,normal,RSSSF
-1976-metropolitano-0161,Gimnasia La Plata,Beltrán,,,normal,RSSSF
-1976-metropolitano-0162,San Lorenzo,Rizzi,,,normal,RSSSF
-1976-metropolitano-0162,San Lorenzo,Rizzi,,,normal,RSSSF
-1976-metropolitano-0163,Vélez Sarsfield,Durso,,,normal,RSSSF
-1976-metropolitano-0164,Gimnasia La Plata,Fornari,,,normal,RSSSF
-1976-metropolitano-0164,Gimnasia La Plata,Peracca,,,normal,RSSSF
-1976-metropolitano-0164,Quilmes,Rando,,,normal,RSSSF
-1976-metropolitano-0164,Quilmes,O.González,,,normal,RSSSF
-1976-metropolitano-0165,Newell's Old Boys,Salas,,,normal,RSSSF
-1976-metropolitano-0165,Temperley,Pavoni,,,contra,RSSSF
-1976-metropolitano-0166,River Plate,Passarella,,,normal,RSSSF
-1976-metropolitano-0166,River Plate,Passarella,,,normal,RSSSF
-1976-metropolitano-0166,River Plate,Passarella,,,normal,RSSSF
-1976-metropolitano-0167,River Plate,Luque,,,normal,RSSSF
-1976-metropolitano-0168,San Lorenzo,Iglesias,,,normal,RSSSF
-1976-metropolitano-0169,Newell's Old Boys,Palacios,,,normal,RSSSF
-1976-metropolitano-0169,Newell's Old Boys,Zanabria,,,normal,RSSSF
-1976-metropolitano-0169,Newell's Old Boys,Costas,,,normal,RSSSF
-1976-metropolitano-0169,Chacarita Juniors,Adorno,,,normal,RSSSF
-1976-metropolitano-0170,Gimnasia La Plata,Peracca,,,normal,RSSSF
-1976-metropolitano-0170,Temperley,Mústico,,,normal,RSSSF
-1976-metropolitano-0171,Unión,Trossero,,,normal,RSSSF
-1976-metropolitano-0171,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0171,Unión,Garello,,,normal,RSSSF
-1976-metropolitano-0171,Quilmes,O.González,,,normal,RSSSF
-1976-metropolitano-0173,Quilmes,Kaliszuk,,,normal,RSSSF
-1976-metropolitano-0173,Quilmes,Kaliszuk,,,normal,RSSSF
-1976-metropolitano-0173,Vélez Sarsfield,Finarolli,,,normal,RSSSF
-1976-metropolitano-0174,Temperley,Valencia,,,normal,RSSSF
-1976-metropolitano-0175,Chacarita Juniors,Salinas,,,normal,RSSSF
-1976-metropolitano-0175,Chacarita Juniors,Marangoni,,,normal,RSSSF
-1976-metropolitano-0175,Chacarita Juniors,Marangoni,,,normal,RSSSF
-1976-metropolitano-0175,Chacarita Juniors,Orellana,,,normal,RSSSF
-1976-metropolitano-0175,Gimnasia La Plata,Beltrán,,,normal,RSSSF
-1976-metropolitano-0175,Gimnasia La Plata,Beltrán,,,normal,RSSSF
-1976-metropolitano-0175,Gimnasia La Plata,Forgués,,,normal,RSSSF
-1976-metropolitano-0176,Argentinos Juniors,Ruiz,,,contra,RSSSF
-1976-metropolitano-0176,Argentinos Juniors,Irigoyen,,,normal,RSSSF
-1976-metropolitano-0176,San Lorenzo,Premici,,,normal,RSSSF
-1976-metropolitano-0176,San Lorenzo,Gauna,,,normal,RSSSF
+1976-metropolitano-0147,Temperley,Bello Meza,,,normal,RSSSF
+1976-metropolitano-0147,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
+1976-metropolitano-0147,Argentinos Juniors,Ovelar,,,normal,RSSSF
+1976-metropolitano-0148,Quilmes,Pena,,,contra,RSSSF
+1976-metropolitano-0148,Quilmes,O.Gómez,,,normal,RSSSF
+1976-metropolitano-0148,Quilmes,Milozzi,,,normal,RSSSF
+1976-metropolitano-0148,River Plate,J.J.López,,,normal,RSSSF
+1976-metropolitano-0149,San Lorenzo,Rizzi,,,normal,RSSSF
+1976-metropolitano-0149,San Lorenzo,Iglesias,,,normal,RSSSF
+1976-metropolitano-0150,Unión,Trossero,,,normal,RSSSF
+1976-metropolitano-0150,Unión,Moreno,,,normal,RSSSF
+1976-metropolitano-0150,Unión,Bianchini,,,normal,RSSSF
+1976-metropolitano-0151,River Plate,Merlo,,,normal,RSSSF
+1976-metropolitano-0151,River Plate,P.González,,,normal,RSSSF
+1976-metropolitano-0152,Gimnasia La Plata,Peracca,,,normal,RSSSF
+1976-metropolitano-0153,Newell's Old Boys,Palacios,,,normal,RSSSF
+1976-metropolitano-0154,San Lorenzo,Premici,,,normal,RSSSF
+1976-metropolitano-0155,Argentinos Juniors,Fren,,,normal,RSSSF
+1976-metropolitano-0155,Chacarita Juniors,Bordón,,,normal,RSSSF
+1976-metropolitano-0155,Chacarita Juniors,Bordón,,,normal,RSSSF
+1976-metropolitano-0156,Racing Club,Fortunato,,,normal,RSSSF
+1976-metropolitano-0156,Racing Club,Fortunato,,,normal,RSSSF
+1976-metropolitano-0156,Racing Club,Glaria,,,normal,RSSSF
+1976-metropolitano-0156,Racing Club,Glaria,,,normal,RSSSF
+1976-metropolitano-0156,Racing Club,Correa,,,normal,RSSSF
+1976-metropolitano-0156,Racing Club,Gottardi,,,normal,RSSSF
+1976-metropolitano-0156,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
+1976-metropolitano-0156,Argentinos Juniors,Carrizo,,,normal,RSSSF
+1976-metropolitano-0156,Argentinos Juniors,Hallar,,,normal,RSSSF
+1976-metropolitano-0157,Chacarita Juniors,Bordón,,,normal,RSSSF
+1976-metropolitano-0157,Chacarita Juniors,C.Rodríguez,,,normal,RSSSF
+1976-metropolitano-0157,River Plate,Alonso,,,normal,RSSSF
+1976-metropolitano-0158,San Lorenzo,Premici,,,normal,RSSSF
+1976-metropolitano-0158,San Lorenzo,Iglesias,,,normal,RSSSF
+1976-metropolitano-0159,Quilmes,Mainonis,,,normal,RSSSF
+1976-metropolitano-0159,Quilmes,Milozzi,,,normal,RSSSF
+1976-metropolitano-0159,Newell's Old Boys,Robles,,,normal,RSSSF
+1976-metropolitano-0159,Newell's Old Boys,Palacios,,,normal,RSSSF
+1976-metropolitano-0159,Newell's Old Boys,Milozzi,,,contra,RSSSF
+1976-metropolitano-0159,Newell's Old Boys,Picerni,,,normal,RSSSF
+1976-metropolitano-0160,Gimnasia La Plata,Peracca,,,normal,RSSSF
+1976-metropolitano-0160,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0161,San Lorenzo,Rizzi,,,normal,RSSSF
+1976-metropolitano-0161,San Lorenzo,Rizzi,,,normal,RSSSF
+1976-metropolitano-0162,Vélez Sarsfield,Durso,,,normal,RSSSF
+1976-metropolitano-0163,Gimnasia La Plata,Fornari,,,normal,RSSSF
+1976-metropolitano-0163,Gimnasia La Plata,Peracca,,,normal,RSSSF
+1976-metropolitano-0163,Quilmes,Rando,,,normal,RSSSF
+1976-metropolitano-0163,Quilmes,O.González,,,normal,RSSSF
+1976-metropolitano-0164,Newell's Old Boys,Salas,,,normal,RSSSF
+1976-metropolitano-0164,Temperley,Pavoni,,,contra,RSSSF
+1976-metropolitano-0165,River Plate,Passarella,,,normal,RSSSF
+1976-metropolitano-0165,River Plate,Passarella,,,normal,RSSSF
+1976-metropolitano-0165,River Plate,Passarella,,,normal,RSSSF
+1976-metropolitano-0166,River Plate,Luque,,,normal,RSSSF
+1976-metropolitano-0167,San Lorenzo,Iglesias,,,normal,RSSSF
+1976-metropolitano-0168,Newell's Old Boys,Palacios,,,normal,RSSSF
+1976-metropolitano-0168,Newell's Old Boys,Zanabria,,,normal,RSSSF
+1976-metropolitano-0168,Newell's Old Boys,Costas,,,normal,RSSSF
+1976-metropolitano-0168,Chacarita Juniors,Adorno,,,normal,RSSSF
+1976-metropolitano-0169,Gimnasia La Plata,Peracca,,,normal,RSSSF
+1976-metropolitano-0169,Temperley,Mústico,,,normal,RSSSF
+1976-metropolitano-0170,Unión,Trossero,,,normal,RSSSF
+1976-metropolitano-0170,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0170,Unión,Garello,,,normal,RSSSF
+1976-metropolitano-0170,Quilmes,O.González,,,normal,RSSSF
+1976-metropolitano-0172,Quilmes,Kaliszuk,,,normal,RSSSF
+1976-metropolitano-0172,Quilmes,Kaliszuk,,,normal,RSSSF
+1976-metropolitano-0172,Vélez Sarsfield,Finarolli,,,normal,RSSSF
+1976-metropolitano-0173,Temperley,Valencia,,,normal,RSSSF
+1976-metropolitano-0174,Chacarita Juniors,Salinas,,,normal,RSSSF
+1976-metropolitano-0174,Chacarita Juniors,Marangoni,,,normal,RSSSF
+1976-metropolitano-0174,Chacarita Juniors,Marangoni,,,normal,RSSSF
+1976-metropolitano-0174,Chacarita Juniors,Orellana,,,normal,RSSSF
+1976-metropolitano-0174,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0174,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0174,Gimnasia La Plata,Forgués,,,normal,RSSSF
+1976-metropolitano-0175,Argentinos Juniors,Ruiz,,,contra,RSSSF
+1976-metropolitano-0175,Argentinos Juniors,Irigoyen,,,normal,RSSSF
+1976-metropolitano-0175,San Lorenzo,Premici,,,normal,RSSSF
+1976-metropolitano-0175,San Lorenzo,Gauna,,,normal,RSSSF
+1976-metropolitano-0175,San Lorenzo,Scotta,,,normal,RSSSF
+1976-metropolitano-0175,San Lorenzo,Scotta,,,normal,RSSSF
 1976-metropolitano-0176,San Lorenzo,Scotta,,,normal,RSSSF
-1976-metropolitano-0176,San Lorenzo,Scotta,,,normal,RSSSF
-1976-metropolitano-0177,San Lorenzo,Scotta,,,normal,RSSSF
-1976-metropolitano-0177,San Lorenzo,Rizzi,,,normal,RSSSF
-1976-metropolitano-0177,River Plate,Luque,,,normal,RSSSF
-1976-metropolitano-0178,Newell's Old Boys,Picerni,,,normal,RSSSF
-1976-metropolitano-0178,Newell's Old Boys,Salas,,,normal,RSSSF
-1976-metropolitano-0178,Argentinos Juniors,Hallar,,,normal,RSSSF
-1976-metropolitano-0179,Gimnasia La Plata,Fornari,,,normal,RSSSF
-1976-metropolitano-0179,Gimnasia La Plata,Fornari,,,normal,RSSSF
-1976-metropolitano-0179,Gimnasia La Plata,Echauri,,,normal,RSSSF
-1976-metropolitano-0179,Gimnasia La Plata,Tutino,,,normal,RSSSF
-1976-metropolitano-0180,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0180,Unión,Garello,,,normal,RSSSF
-1976-metropolitano-0180,Unión,Moreno,,,normal,RSSSF
-1976-metropolitano-0180,Unión,Moreno,,,normal,RSSSF
-1976-metropolitano-0181,Vélez Sarsfield,Larraquy,,,normal,RSSSF
-1976-metropolitano-0181,Vélez Sarsfield,Roselli,,,normal,RSSSF
-1976-metropolitano-0182,Temperley,Valencia,,,normal,RSSSF
-1976-metropolitano-0182,Temperley,Valencia,,,normal,RSSSF
-1976-metropolitano-0182,Quilmes,Manceda,,,normal,RSSSF
-1976-metropolitano-0182,Quilmes,Kaliszuk,,,normal,RSSSF
-1976-metropolitano-0183,Chacarita Juniors,Crosato,,,normal,RSSSF
-1976-metropolitano-0183,Chacarita Juniors,Bordón,,,normal,RSSSF
-1976-metropolitano-0183,Chacarita Juniors,C.Rodríguez,,,normal,RSSSF
-1976-metropolitano-0183,Vélez Sarsfield,Larraquy,,,normal,RSSSF
-1976-metropolitano-0183,Vélez Sarsfield,O.García,,,normal,RSSSF
-1976-metropolitano-0184,Racing Club,Squeo,,,normal,RSSSF
-1976-metropolitano-0184,Racing Club,Correa,,,normal,RSSSF
-1976-metropolitano-0185,Argentinos Juniors,Hallar,,,normal,RSSSF
-1976-metropolitano-0185,Argentinos Juniors,Irigoyen,,,normal,RSSSF
-1976-metropolitano-0185,Gimnasia La Plata,Forgués,,,normal,RSSSF
-1976-metropolitano-0185,Gimnasia La Plata,Beltrán,,,normal,RSSSF
-1976-metropolitano-0186,River Plate,Mas,,,normal,RSSSF
-1976-metropolitano-0186,River Plate,P.González,,,normal,RSSSF
-1976-metropolitano-0186,River Plate,Passarella,,,normal,RSSSF
-1976-metropolitano-0187,San Lorenzo,Sanz,,,normal,RSSSF
-1976-metropolitano-0188,Gimnasia La Plata,Forgués,,,normal,RSSSF
-1976-metropolitano-0188,Gimnasia La Plata,Di Meola,,,normal,RSSSF
-1976-metropolitano-0188,River Plate,Mas,,,normal,RSSSF
-1976-metropolitano-0189,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0189,Unión,Trossero,,,normal,RSSSF
-1976-metropolitano-0189,Unión,Trossero,,,normal,RSSSF
-1976-metropolitano-0189,Argentinos Juniors,Giordano,,,normal,RSSSF
-1976-metropolitano-0190,Vélez Sarsfield,O.García,,,normal,RSSSF
-1976-metropolitano-0190,Racing Club,Correa,,,normal,RSSSF
-1976-metropolitano-0191,Quilmes,Milozzi,,,normal,RSSSF
-1976-metropolitano-0191,Quilmes,Manceda,,,normal,RSSSF
-1976-metropolitano-0192,Chacarita Juniors,Orellana,,,normal,RSSSF
-1976-metropolitano-0192,Chacarita Juniors,Ferrero,,,normal,RSSSF
-1976-metropolitano-0192,Chacarita Juniors,Ferrero,,,normal,RSSSF
-1976-metropolitano-0192,Chacarita Juniors,Bordón,,,normal,RSSSF
-1976-metropolitano-0192,Chacarita Juniors,C.Rodríguez,,,normal,RSSSF
-1976-metropolitano-0192,Temperley,Romero,,,normal,RSSSF
-1976-metropolitano-0192,Temperley,Romero,,,normal,RSSSF
-1976-metropolitano-0192,Temperley,O.Sánchez,,,normal,RSSSF
-1976-metropolitano-0193,Racing Club,N.Scotta,,,normal,RSSSF
-1976-metropolitano-0193,Racing Club,N.Scotta,,,normal,RSSSF
-1976-metropolitano-0194,Argentinos Juniors,Irigoyen,,,normal,RSSSF
-1976-metropolitano-0194,Vélez Sarsfield,Finarolli,,,normal,RSSSF
-1976-metropolitano-0194,Vélez Sarsfield,Santillán,,,normal,RSSSF
-1976-metropolitano-0194,Vélez Sarsfield,Santillán,,,normal,RSSSF
-1976-metropolitano-0194,Vélez Sarsfield,Roselli,,,normal,RSSSF
-1976-metropolitano-0194,Vélez Sarsfield,Malaquin,,,normal,RSSSF
-1976-metropolitano-0194,Vélez Sarsfield,O.García,,,normal,RSSSF
-1976-metropolitano-0195,River Plate,Mas,,,normal,RSSSF
-1976-metropolitano-0195,River Plate,A.Merlo,,,contra,RSSSF
-1976-metropolitano-0195,Unión,Trossero,,,normal,RSSSF
-1976-metropolitano-0195,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0196,San Lorenzo,Rizzi,,,normal,RSSSF
-1976-metropolitano-0196,Gimnasia La Plata,Forgués,,,normal,RSSSF
-1976-metropolitano-0197,Gimnasia La Plata,O.Pérez,,,normal,RSSSF
-1976-metropolitano-0197,Newell's Old Boys,Palacios,,,normal,RSSSF
-1976-metropolitano-0198,Unión,Moreno,,,normal,RSSSF
-1976-metropolitano-0199,Vélez Sarsfield,Santillán,,,normal,RSSSF
-1976-metropolitano-0199,River Plate,Reinaldi,,,normal,RSSSF
-1976-metropolitano-0199,River Plate,Luque,,,normal,RSSSF
-1976-metropolitano-0200,Quilmes,O.González,,,normal,RSSSF
-1976-metropolitano-0201,Racing Club,Glaria,,,normal,RSSSF
-1976-metropolitano-0202,Racing Club,Gottardi,,,normal,RSSSF
-1976-metropolitano-0203,Argentinos Juniors,Giordano,,,normal,RSSSF
-1976-metropolitano-0203,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
-1976-metropolitano-0203,Argentinos Juniors,J.López,,,normal,RSSSF
-1976-metropolitano-0203,Temperley,Romero,,,normal,RSSSF
-1976-metropolitano-0204,River Plate,Passarella,,,normal,RSSSF
-1976-metropolitano-0204,River Plate,Passarella,,,normal,RSSSF
-1976-metropolitano-0204,River Plate,Reinaldi,,,normal,RSSSF
-1976-metropolitano-0204,River Plate,Reinaldi,,,normal,RSSSF
-1976-metropolitano-0205,Vélez Sarsfield,Asad,,,normal,RSSSF
-1976-metropolitano-0206,Newell's Old Boys,Gallego,,,normal,RSSSF
-1976-metropolitano-0206,Newell's Old Boys,Rocha,,,normal,RSSSF
-1976-metropolitano-0207,Unión,Garello,,,normal,RSSSF
-1976-metropolitano-0207,Unión,Garello,,,normal,RSSSF
-1976-metropolitano-0207,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0207,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0207,Gimnasia La Plata,Beltrán,,,normal,RSSSF
-1976-metropolitano-0208,Vélez Sarsfield,Larraquy,,,normal,RSSSF
-1976-metropolitano-0209,Quilmes,Ponce,,,normal,RSSSF
-1976-metropolitano-0209,Quilmes,Kaliszuk,,,normal,RSSSF
-1976-metropolitano-0209,San Lorenzo,Rizzi,,,normal,RSSSF
-1976-metropolitano-0209,San Lorenzo,Lupo,,,contra,RSSSF
-1976-metropolitano-0210,Temperley,Valencia,,,normal,RSSSF
-1976-metropolitano-0210,River Plate,Passarella,,,normal,RSSSF
-1976-metropolitano-0211,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
-1976-metropolitano-0211,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
-1976-metropolitano-0212,Argentinos Juniors,Irigoyen,,,normal,RSSSF
-1976-metropolitano-0212,Racing Club,H.González,,,normal,RSSSF
-1976-metropolitano-0213,River Plate,Passarella,,,normal,RSSSF
-1976-metropolitano-0213,Chacarita Juniors,Orellana,,,normal,RSSSF
-1976-metropolitano-0213,Chacarita Juniors,Benítez,,,normal,RSSSF
-1976-metropolitano-0213,Chacarita Juniors,Ferrero,,,normal,RSSSF
-1976-metropolitano-0214,Temperley,Biondi,,,normal,RSSSF
-1976-metropolitano-0215,Newell's Old Boys,Salas,,,normal,RSSSF
-1976-metropolitano-0215,Newell's Old Boys,Salas,,,normal,RSSSF
-1976-metropolitano-0215,Newell's Old Boys,Rocha,,,normal,RSSSF
-1976-metropolitano-0215,Newell's Old Boys,Palacios,,,normal,RSSSF
-1976-metropolitano-0215,Newell's Old Boys,Palacios,,,normal,RSSSF
-1976-metropolitano-0215,Quilmes,Mainonis,,,normal,RSSSF
-1976-metropolitano-0216,Gimnasia La Plata,Beltrán,,,normal,RSSSF
-1976-metropolitano-0216,Vélez Sarsfield,Santillán,,,normal,RSSSF
-1976-metropolitano-0217,Vélez Sarsfield,Raschia,,,contra,RSSSF
-1976-metropolitano-0218,Quilmes,O.González,,,normal,RSSSF
-1976-metropolitano-0219,Temperley,Valencia,,,normal,RSSSF
-1976-metropolitano-0219,Newell's Old Boys,Palacios,,,normal,RSSSF
-1976-metropolitano-0220,Chacarita Juniors,Salinas,,,normal,RSSSF
-1976-metropolitano-0220,San Lorenzo,Rizzi,,,normal,RSSSF
-1976-metropolitano-0221,Racing Club,Correa,,,normal,RSSSF
-1976-metropolitano-0221,River Plate,Luque,,,normal,RSSSF
-1976-metropolitano-0221,River Plate,Passarella,,,normal,RSSSF
-1976-metropolitano-0225,Quilmes,Milozzi,,,normal,RSSSF
-1976-metropolitano-0225,Quilmes,Milozzi,,,normal,RSSSF
-1976-metropolitano-0225,Quilmes,Mainonis,,,normal,RSSSF
-1976-metropolitano-0225,Quilmes,Apariente,,,normal,RSSSF
-1976-metropolitano-0225,San Telmo,Coronel,,,normal,RSSSF
-1976-metropolitano-0226,Huracán,Larrosa,,,normal,RSSSF
-1976-metropolitano-0226,Huracán,Ardiles,,,normal,RSSSF
-1976-metropolitano-0226,Huracán,Candedo,,,normal,RSSSF
-1976-metropolitano-0226,San Lorenzo,Scotta,,,normal,RSSSF
-1976-metropolitano-0227,Banfield,Cerqueiro,,,normal,RSSSF
-1976-metropolitano-0228,Newell's Old Boys,Palacios,,,normal,RSSSF
-1976-metropolitano-0228,Rosario Central,Peña,,,normal,RSSSF
-1976-metropolitano-0229,Atlanta,Ramos,,,normal,RSSSF
-1976-metropolitano-0230,Gimnasia La Plata,Fornari,,,normal,RSSSF
-1976-metropolitano-0230,Estudiantes,Milano,,,normal,RSSSF
-1976-metropolitano-0231,Independiente,Astegiano,,,normal,RSSSF
-1976-metropolitano-0231,Independiente,Astegiano,,,normal,RSSSF
-1976-metropolitano-0231,Independiente,Astegiano,,,normal,RSSSF
-1976-metropolitano-0231,Independiente,Trossero,,,normal,RSSSF
-1976-metropolitano-0231,Racing Club,Fortunato,,,normal,RSSSF
-1976-metropolitano-0231,Racing Club,Gottardi,,,normal,RSSSF
-1976-metropolitano-0232,Colón,Saldaño,,,normal,RSSSF
-1976-metropolitano-0232,Colón,E.Alvarez,,,normal,RSSSF
-1976-metropolitano-0232,Colón,Aricó,,,normal,RSSSF
-1976-metropolitano-0232,Unión,Raschia,,,normal,RSSSF
-1976-metropolitano-0233,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
-1976-metropolitano-0233,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
-1976-metropolitano-0234,Vélez Sarsfield,Larraquy,,,normal,RSSSF
-1976-metropolitano-0234,Vélez Sarsfield,Durso,,,normal,RSSSF
-1976-metropolitano-0234,Vélez Sarsfield,Quinteros,,,normal,RSSSF
-1976-metropolitano-0234,Vélez Sarsfield,Finarolli,,,normal,RSSSF
-1976-metropolitano-0235,River Plate,Perfumo,,,normal,RSSSF
-1976-metropolitano-0236,San Telmo,Pisapia,,,normal,RSSSF
-1976-metropolitano-0236,San Telmo,Pisapia,,,normal,RSSSF
-1976-metropolitano-0236,Quilmes,Milozzi,,,normal,RSSSF
-1976-metropolitano-0236,Quilmes,Minutti,,,contra,RSSSF
-1976-metropolitano-0236,Quilmes,Ponce,,,normal,RSSSF
-1976-metropolitano-0237,San Lorenzo,Rizzi,,,normal,RSSSF
-1976-metropolitano-0237,Huracán,Houseman,,,normal,RSSSF
-1976-metropolitano-0237,Huracán,Larrosa,,,normal,RSSSF
-1976-metropolitano-0237,Huracán,A.Sánchez,,,normal,RSSSF
-1976-metropolitano-0238,Temperley,M.González,,,normal,RSSSF
-1976-metropolitano-0238,Banfield,Valencia,,,normal,RSSSF
-1976-metropolitano-0239,Rosario Central,Romero,,,normal,RSSSF
-1976-metropolitano-0239,Newell's Old Boys,Robles,,,normal,RSSSF
-1976-metropolitano-0240,Chacarita Juniors,Marangoni,,,normal,RSSSF
-1976-metropolitano-0240,Chacarita Juniors,Ramos,,,contra,RSSSF
-1976-metropolitano-0240,Chacarita Juniors,Salinas,,,normal,RSSSF
-1976-metropolitano-0241,Estudiantes,Cabezas,,,normal,RSSSF
-1976-metropolitano-0241,Estudiantes,Cabezas,,,normal,RSSSF
-1976-metropolitano-0241,Gimnasia La Plata,Di Meola,,,normal,RSSSF
-1976-metropolitano-0242,Racing Club,Correa,,,normal,RSSSF
-1976-metropolitano-0242,Independiente,Astegiano,,,normal,RSSSF
-1976-metropolitano-0242,Independiente,Bertoni,,,normal,RSSSF
-1976-metropolitano-0242,Independiente,Pavoni,,,normal,RSSSF
-1976-metropolitano-0243,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0243,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0243,Unión,Moreno,,,normal,RSSSF
-1976-metropolitano-0243,Unión,Moreno,,,normal,RSSSF
-1976-metropolitano-0243,Colón,Saldaño,,,normal,RSSSF
-1976-metropolitano-0243,Colón,Aricó,,,normal,RSSSF
-1976-metropolitano-0244,Argentinos Juniors,Carrizo,,,normal,RSSSF
-1976-metropolitano-0244,Argentinos Juniors,J.López,,,normal,RSSSF
-1976-metropolitano-0245,Argentinos Juniors,Hallar,,,normal,RSSSF
-1976-metropolitano-0245,Banfield,Brizzola,,,normal,RSSSF
-1976-metropolitano-0246,Atlanta,Candau,,,normal,RSSSF
-1976-metropolitano-0246,Atlanta,Candau,,,normal,RSSSF
-1976-metropolitano-0246,Ferro Carril Oeste,R.Domínguez,,,normal,RSSSF
-1976-metropolitano-0246,Ferro Carril Oeste,Vidal,,,normal,RSSSF
-1976-metropolitano-0247,Racing Club,N.Scotta,,,normal,RSSSF
-1976-metropolitano-0247,Racing Club,Correa,,,normal,RSSSF
-1976-metropolitano-0247,San Telmo,Camejo,,,normal,RSSSF
-1976-metropolitano-0248,Temperley,García Sangenis,,,normal,RSSSF
-1976-metropolitano-0249,Vélez Sarsfield,Santillán,,,normal,RSSSF
-1976-metropolitano-0249,Vélez Sarsfield,Dominé,,,normal,RSSSF
-1976-metropolitano-0249,Chacarita Juniors,Adorno,,,normal,RSSSF
-1976-metropolitano-0249,Chacarita Juniors,Astudillo,,,normal,RSSSF
-1976-metropolitano-0250,All Boys,Del Valle,,,normal,RSSSF
-1976-metropolitano-0250,Vélez Sarsfield,Larraquy,,,normal,RSSSF
-1976-metropolitano-0250,Vélez Sarsfield,Santillán,,,normal,RSSSF
-1976-metropolitano-0250,Vélez Sarsfield,Espósito,,,normal,RSSSF
-1976-metropolitano-0251,Chacarita Juniors,Ferrero,,,normal,RSSSF
-1976-metropolitano-0253,San Telmo,Patti,,,normal,RSSSF
-1976-metropolitano-0253,Atlanta,Contreras,,,normal,RSSSF
+1976-metropolitano-0176,San Lorenzo,Rizzi,,,normal,RSSSF
+1976-metropolitano-0176,River Plate,Luque,,,normal,RSSSF
+1976-metropolitano-0177,Newell's Old Boys,Picerni,,,normal,RSSSF
+1976-metropolitano-0177,Newell's Old Boys,Salas,,,normal,RSSSF
+1976-metropolitano-0177,Argentinos Juniors,Hallar,,,normal,RSSSF
+1976-metropolitano-0178,Gimnasia La Plata,Fornari,,,normal,RSSSF
+1976-metropolitano-0178,Gimnasia La Plata,Fornari,,,normal,RSSSF
+1976-metropolitano-0178,Gimnasia La Plata,Echauri,,,normal,RSSSF
+1976-metropolitano-0178,Gimnasia La Plata,Tutino,,,normal,RSSSF
+1976-metropolitano-0179,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0179,Unión,Garello,,,normal,RSSSF
+1976-metropolitano-0179,Unión,Moreno,,,normal,RSSSF
+1976-metropolitano-0179,Unión,Moreno,,,normal,RSSSF
+1976-metropolitano-0180,Vélez Sarsfield,Larraquy,,,normal,RSSSF
+1976-metropolitano-0180,Vélez Sarsfield,Roselli,,,normal,RSSSF
+1976-metropolitano-0181,Temperley,Valencia,,,normal,RSSSF
+1976-metropolitano-0181,Temperley,Valencia,,,normal,RSSSF
+1976-metropolitano-0181,Quilmes,Manceda,,,normal,RSSSF
+1976-metropolitano-0181,Quilmes,Kaliszuk,,,normal,RSSSF
+1976-metropolitano-0182,Chacarita Juniors,Crosato,,,normal,RSSSF
+1976-metropolitano-0182,Chacarita Juniors,Bordón,,,normal,RSSSF
+1976-metropolitano-0182,Chacarita Juniors,C.Rodríguez,,,normal,RSSSF
+1976-metropolitano-0182,Vélez Sarsfield,Larraquy,,,normal,RSSSF
+1976-metropolitano-0182,Vélez Sarsfield,O.García,,,normal,RSSSF
+1976-metropolitano-0183,Racing Club,Squeo,,,normal,RSSSF
+1976-metropolitano-0183,Racing Club,Correa,,,normal,RSSSF
+1976-metropolitano-0184,Argentinos Juniors,Hallar,,,normal,RSSSF
+1976-metropolitano-0184,Argentinos Juniors,Irigoyen,,,normal,RSSSF
+1976-metropolitano-0184,Gimnasia La Plata,Forgués,,,normal,RSSSF
+1976-metropolitano-0184,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0185,River Plate,Mas,,,normal,RSSSF
+1976-metropolitano-0185,River Plate,P.González,,,normal,RSSSF
+1976-metropolitano-0185,River Plate,Passarella,,,normal,RSSSF
+1976-metropolitano-0186,San Lorenzo,Sanz,,,normal,RSSSF
+1976-metropolitano-0187,Gimnasia La Plata,Forgués,,,normal,RSSSF
+1976-metropolitano-0187,Gimnasia La Plata,Di Meola,,,normal,RSSSF
+1976-metropolitano-0187,River Plate,Mas,,,normal,RSSSF
+1976-metropolitano-0188,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0188,Unión,Trossero,,,normal,RSSSF
+1976-metropolitano-0188,Unión,Trossero,,,normal,RSSSF
+1976-metropolitano-0188,Argentinos Juniors,Giordano,,,normal,RSSSF
+1976-metropolitano-0189,Vélez Sarsfield,O.García,,,normal,RSSSF
+1976-metropolitano-0189,Racing Club,Correa,,,normal,RSSSF
+1976-metropolitano-0190,Quilmes,Milozzi,,,normal,RSSSF
+1976-metropolitano-0190,Quilmes,Manceda,,,normal,RSSSF
+1976-metropolitano-0191,Chacarita Juniors,Orellana,,,normal,RSSSF
+1976-metropolitano-0191,Chacarita Juniors,Ferrero,,,normal,RSSSF
+1976-metropolitano-0191,Chacarita Juniors,Ferrero,,,normal,RSSSF
+1976-metropolitano-0191,Chacarita Juniors,Bordón,,,normal,RSSSF
+1976-metropolitano-0191,Chacarita Juniors,C.Rodríguez,,,normal,RSSSF
+1976-metropolitano-0191,Temperley,Romero,,,normal,RSSSF
+1976-metropolitano-0191,Temperley,Romero,,,normal,RSSSF
+1976-metropolitano-0191,Temperley,O.Sánchez,,,normal,RSSSF
+1976-metropolitano-0192,Racing Club,N.Scotta,,,normal,RSSSF
+1976-metropolitano-0192,Racing Club,N.Scotta,,,normal,RSSSF
+1976-metropolitano-0193,Argentinos Juniors,Irigoyen,,,normal,RSSSF
+1976-metropolitano-0193,Vélez Sarsfield,Finarolli,,,normal,RSSSF
+1976-metropolitano-0193,Vélez Sarsfield,Santillán,,,normal,RSSSF
+1976-metropolitano-0193,Vélez Sarsfield,Santillán,,,normal,RSSSF
+1976-metropolitano-0193,Vélez Sarsfield,Roselli,,,normal,RSSSF
+1976-metropolitano-0193,Vélez Sarsfield,Malaquin,,,normal,RSSSF
+1976-metropolitano-0193,Vélez Sarsfield,O.García,,,normal,RSSSF
+1976-metropolitano-0194,River Plate,Mas,,,normal,RSSSF
+1976-metropolitano-0194,River Plate,A.Merlo,,,contra,RSSSF
+1976-metropolitano-0194,Unión,Trossero,,,normal,RSSSF
+1976-metropolitano-0194,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0195,San Lorenzo,Rizzi,,,normal,RSSSF
+1976-metropolitano-0195,Gimnasia La Plata,Forgués,,,normal,RSSSF
+1976-metropolitano-0196,Gimnasia La Plata,O.Pérez,,,normal,RSSSF
+1976-metropolitano-0196,Newell's Old Boys,Palacios,,,normal,RSSSF
+1976-metropolitano-0197,Unión,Moreno,,,normal,RSSSF
+1976-metropolitano-0198,Vélez Sarsfield,Santillán,,,normal,RSSSF
+1976-metropolitano-0198,River Plate,Reinaldi,,,normal,RSSSF
+1976-metropolitano-0198,River Plate,Luque,,,normal,RSSSF
+1976-metropolitano-0199,Quilmes,O.González,,,normal,RSSSF
+1976-metropolitano-0200,Racing Club,Glaria,,,normal,RSSSF
+1976-metropolitano-0201,Racing Club,Gottardi,,,normal,RSSSF
+1976-metropolitano-0202,Argentinos Juniors,Giordano,,,normal,RSSSF
+1976-metropolitano-0202,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
+1976-metropolitano-0202,Argentinos Juniors,J.López,,,normal,RSSSF
+1976-metropolitano-0202,Temperley,Romero,,,normal,RSSSF
+1976-metropolitano-0203,River Plate,Passarella,,,normal,RSSSF
+1976-metropolitano-0203,River Plate,Passarella,,,normal,RSSSF
+1976-metropolitano-0203,River Plate,Reinaldi,,,normal,RSSSF
+1976-metropolitano-0203,River Plate,Reinaldi,,,normal,RSSSF
+1976-metropolitano-0204,Vélez Sarsfield,Asad,,,normal,RSSSF
+1976-metropolitano-0205,Newell's Old Boys,Gallego,,,normal,RSSSF
+1976-metropolitano-0205,Newell's Old Boys,Rocha,,,normal,RSSSF
+1976-metropolitano-0206,Unión,Garello,,,normal,RSSSF
+1976-metropolitano-0206,Unión,Garello,,,normal,RSSSF
+1976-metropolitano-0206,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0206,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0206,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0207,Vélez Sarsfield,Larraquy,,,normal,RSSSF
+1976-metropolitano-0208,Quilmes,Ponce,,,normal,RSSSF
+1976-metropolitano-0208,Quilmes,Kaliszuk,,,normal,RSSSF
+1976-metropolitano-0208,San Lorenzo,Rizzi,,,normal,RSSSF
+1976-metropolitano-0208,San Lorenzo,Lupo,,,contra,RSSSF
+1976-metropolitano-0209,Temperley,Valencia,,,normal,RSSSF
+1976-metropolitano-0209,River Plate,Passarella,,,normal,RSSSF
+1976-metropolitano-0210,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
+1976-metropolitano-0210,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
+1976-metropolitano-0211,Argentinos Juniors,Irigoyen,,,normal,RSSSF
+1976-metropolitano-0211,Racing Club,H.González,,,normal,RSSSF
+1976-metropolitano-0212,River Plate,Passarella,,,normal,RSSSF
+1976-metropolitano-0212,Chacarita Juniors,Orellana,,,normal,RSSSF
+1976-metropolitano-0212,Chacarita Juniors,Benítez,,,normal,RSSSF
+1976-metropolitano-0212,Chacarita Juniors,Ferrero,,,normal,RSSSF
+1976-metropolitano-0213,Temperley,Biondi,,,normal,RSSSF
+1976-metropolitano-0214,Newell's Old Boys,Salas,,,normal,RSSSF
+1976-metropolitano-0214,Newell's Old Boys,Salas,,,normal,RSSSF
+1976-metropolitano-0214,Newell's Old Boys,Rocha,,,normal,RSSSF
+1976-metropolitano-0214,Newell's Old Boys,Palacios,,,normal,RSSSF
+1976-metropolitano-0214,Newell's Old Boys,Palacios,,,normal,RSSSF
+1976-metropolitano-0214,Quilmes,Mainonis,,,normal,RSSSF
+1976-metropolitano-0215,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0215,Vélez Sarsfield,Santillán,,,normal,RSSSF
+1976-metropolitano-0216,Vélez Sarsfield,Raschia,,,contra,RSSSF
+1976-metropolitano-0217,Quilmes,O.González,,,normal,RSSSF
+1976-metropolitano-0218,Temperley,Valencia,,,normal,RSSSF
+1976-metropolitano-0218,Newell's Old Boys,Palacios,,,normal,RSSSF
+1976-metropolitano-0219,Chacarita Juniors,Salinas,,,normal,RSSSF
+1976-metropolitano-0219,San Lorenzo,Rizzi,,,normal,RSSSF
+1976-metropolitano-0220,Racing Club,Correa,,,normal,RSSSF
+1976-metropolitano-0220,River Plate,Luque,,,normal,RSSSF
+1976-metropolitano-0220,River Plate,Passarella,,,normal,RSSSF
+1976-metropolitano-0223,Quilmes,Milozzi,,,normal,RSSSF
+1976-metropolitano-0223,Quilmes,Milozzi,,,normal,RSSSF
+1976-metropolitano-0223,Quilmes,Mainonis,,,normal,RSSSF
+1976-metropolitano-0223,Quilmes,Apariente,,,normal,RSSSF
+1976-metropolitano-0223,San Telmo,Coronel,,,normal,RSSSF
+1976-metropolitano-0224,Huracán,Larrosa,,,normal,RSSSF
+1976-metropolitano-0224,Huracán,Ardiles,,,normal,RSSSF
+1976-metropolitano-0224,Huracán,Candedo,,,normal,RSSSF
+1976-metropolitano-0224,San Lorenzo,Scotta,,,normal,RSSSF
+1976-metropolitano-0225,Banfield,Cerqueiro,,,normal,RSSSF
+1976-metropolitano-0226,Newell's Old Boys,Palacios,,,normal,RSSSF
+1976-metropolitano-0226,Rosario Central,Peña,,,normal,RSSSF
+1976-metropolitano-0227,Atlanta,Ramos,,,normal,RSSSF
+1976-metropolitano-0228,Gimnasia La Plata,Fornari,,,normal,RSSSF
+1976-metropolitano-0228,Estudiantes,Milano,,,normal,RSSSF
+1976-metropolitano-0229,Independiente,Astegiano,,,normal,RSSSF
+1976-metropolitano-0229,Independiente,Astegiano,,,normal,RSSSF
+1976-metropolitano-0229,Independiente,Astegiano,,,normal,RSSSF
+1976-metropolitano-0229,Independiente,Trossero,,,normal,RSSSF
+1976-metropolitano-0229,Racing Club,Fortunato,,,normal,RSSSF
+1976-metropolitano-0229,Racing Club,Gottardi,,,normal,RSSSF
+1976-metropolitano-0230,Colón,Saldaño,,,normal,RSSSF
+1976-metropolitano-0230,Colón,E.Alvarez,,,normal,RSSSF
+1976-metropolitano-0230,Colón,Aricó,,,normal,RSSSF
+1976-metropolitano-0230,Unión,Raschia,,,normal,RSSSF
+1976-metropolitano-0231,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
+1976-metropolitano-0231,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
+1976-metropolitano-0232,Vélez Sarsfield,Larraquy,,,normal,RSSSF
+1976-metropolitano-0232,Vélez Sarsfield,Durso,,,normal,RSSSF
+1976-metropolitano-0232,Vélez Sarsfield,Quinteros,,,normal,RSSSF
+1976-metropolitano-0232,Vélez Sarsfield,Finarolli,,,normal,RSSSF
+1976-metropolitano-0233,River Plate,Perfumo,,,normal,RSSSF
+1976-metropolitano-0234,San Telmo,Pisapia,,,normal,RSSSF
+1976-metropolitano-0234,San Telmo,Pisapia,,,normal,RSSSF
+1976-metropolitano-0234,Quilmes,Milozzi,,,normal,RSSSF
+1976-metropolitano-0234,Quilmes,Minutti,,,contra,RSSSF
+1976-metropolitano-0234,Quilmes,Ponce,,,normal,RSSSF
+1976-metropolitano-0235,San Lorenzo,Rizzi,,,normal,RSSSF
+1976-metropolitano-0235,Huracán,Houseman,,,normal,RSSSF
+1976-metropolitano-0235,Huracán,Larrosa,,,normal,RSSSF
+1976-metropolitano-0235,Huracán,A.Sánchez,,,normal,RSSSF
+1976-metropolitano-0236,Temperley,M.González,,,normal,RSSSF
+1976-metropolitano-0236,Banfield,Valencia,,,normal,RSSSF
+1976-metropolitano-0237,Rosario Central,Romero,,,normal,RSSSF
+1976-metropolitano-0237,Newell's Old Boys,Robles,,,normal,RSSSF
+1976-metropolitano-0238,Chacarita Juniors,Marangoni,,,normal,RSSSF
+1976-metropolitano-0238,Chacarita Juniors,Ramos,,,contra,RSSSF
+1976-metropolitano-0238,Chacarita Juniors,Salinas,,,normal,RSSSF
+1976-metropolitano-0239,Estudiantes,Cabezas,,,normal,RSSSF
+1976-metropolitano-0239,Estudiantes,Cabezas,,,normal,RSSSF
+1976-metropolitano-0239,Gimnasia La Plata,Di Meola,,,normal,RSSSF
+1976-metropolitano-0240,Racing Club,Correa,,,normal,RSSSF
+1976-metropolitano-0240,Independiente,Astegiano,,,normal,RSSSF
+1976-metropolitano-0240,Independiente,Bertoni,,,normal,RSSSF
+1976-metropolitano-0240,Independiente,Pavoni,,,normal,RSSSF
+1976-metropolitano-0241,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0241,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0241,Unión,Moreno,,,normal,RSSSF
+1976-metropolitano-0241,Unión,Moreno,,,normal,RSSSF
+1976-metropolitano-0241,Colón,Saldaño,,,normal,RSSSF
+1976-metropolitano-0241,Colón,Aricó,,,normal,RSSSF
+1976-metropolitano-0242,Argentinos Juniors,Carrizo,,,normal,RSSSF
+1976-metropolitano-0242,Argentinos Juniors,J.López,,,normal,RSSSF
+1976-metropolitano-0243,Argentinos Juniors,Hallar,,,normal,RSSSF
+1976-metropolitano-0243,Banfield,Brizzola,,,normal,RSSSF
+1976-metropolitano-0244,Atlanta,Candau,,,normal,RSSSF
+1976-metropolitano-0244,Atlanta,Candau,,,normal,RSSSF
+1976-metropolitano-0244,Ferro Carril Oeste,R.Domínguez,,,normal,RSSSF
+1976-metropolitano-0244,Ferro Carril Oeste,Vidal,,,normal,RSSSF
+1976-metropolitano-0245,Racing Club,N.Scotta,,,normal,RSSSF
+1976-metropolitano-0245,Racing Club,Correa,,,normal,RSSSF
+1976-metropolitano-0245,San Telmo,Camejo,,,normal,RSSSF
+1976-metropolitano-0246,Temperley,García Sangenis,,,normal,RSSSF
+1976-metropolitano-0247,Vélez Sarsfield,Santillán,,,normal,RSSSF
+1976-metropolitano-0247,Vélez Sarsfield,Dominé,,,normal,RSSSF
+1976-metropolitano-0247,Chacarita Juniors,Adorno,,,normal,RSSSF
+1976-metropolitano-0247,Chacarita Juniors,Astudillo,,,normal,RSSSF
+1976-metropolitano-0248,All Boys,Del Valle,,,normal,RSSSF
+1976-metropolitano-0248,Vélez Sarsfield,Larraquy,,,normal,RSSSF
+1976-metropolitano-0248,Vélez Sarsfield,Santillán,,,normal,RSSSF
+1976-metropolitano-0248,Vélez Sarsfield,Espósito,,,normal,RSSSF
+1976-metropolitano-0249,Chacarita Juniors,Ferrero,,,normal,RSSSF
+1976-metropolitano-0251,San Telmo,Patti,,,normal,RSSSF
+1976-metropolitano-0251,Atlanta,Contreras,,,normal,RSSSF
+1976-metropolitano-0251,Atlanta,Candau,,,normal,RSSSF
+1976-metropolitano-0252,Temperley,Valencia,,,normal,RSSSF
+1976-metropolitano-0252,Temperley,Valencia,,,normal,RSSSF
+1976-metropolitano-0252,Temperley,Donaires,,,normal,RSSSF
+1976-metropolitano-0252,Temperley,Donaires,,,normal,RSSSF
+1976-metropolitano-0253,All Boys,Valdivia,,,normal,RSSSF
+1976-metropolitano-0253,All Boys,Valdivia,,,normal,RSSSF
+1976-metropolitano-0253,Atlanta,Carballo,,,normal,RSSSF
 1976-metropolitano-0253,Atlanta,Candau,,,normal,RSSSF
-1976-metropolitano-0254,Temperley,Valencia,,,normal,RSSSF
-1976-metropolitano-0254,Temperley,Valencia,,,normal,RSSSF
-1976-metropolitano-0254,Temperley,Donaires,,,normal,RSSSF
-1976-metropolitano-0254,Temperley,Donaires,,,normal,RSSSF
-1976-metropolitano-0255,All Boys,Valdivia,,,normal,RSSSF
-1976-metropolitano-0255,All Boys,Valdivia,,,normal,RSSSF
-1976-metropolitano-0255,Atlanta,Carballo,,,normal,RSSSF
-1976-metropolitano-0255,Atlanta,Candau,,,normal,RSSSF
-1976-metropolitano-0256,Chacarita Juniors,C.Rodríguez,,,normal,RSSSF
-1976-metropolitano-0256,Chacarita Juniors,Astudillo,,,normal,RSSSF
-1976-metropolitano-0256,Chacarita Juniors,Bordón,,,normal,RSSSF
-1976-metropolitano-0256,Banfield,Cerqueiro,,,normal,RSSSF
-1976-metropolitano-0256,Banfield,Ferlich,,,normal,RSSSF
-1976-metropolitano-0257,San Telmo,Coronel,,,normal,RSSSF
-1976-metropolitano-0257,San Telmo,Cloquel,,,normal,RSSSF
-1976-metropolitano-0257,Ferro Carril Oeste,Eiras,,,normal,RSSSF
-1976-metropolitano-0258,Temperley,Sotelo,,,normal,RSSSF
-1976-metropolitano-0260,Temperley,Merlo,,,normal,RSSSF
-1976-metropolitano-0261,Ferro Carril Oeste,C.Arregui,,,normal,RSSSF
-1976-metropolitano-0261,Argentinos Juniors,Ovelar,,,normal,RSSSF
-1976-metropolitano-0262,Atlanta,Ramos,,,normal,RSSSF
-1976-metropolitano-0262,Atlanta,Soria,,,normal,RSSSF
-1976-metropolitano-0263,Banfield,Brizzola,,,normal,RSSSF
-1976-metropolitano-0263,Banfield,Cerqueiro,,,normal,RSSSF
-1976-metropolitano-0263,Banfield,Cerqueiro,,,normal,RSSSF
-1976-metropolitano-0263,Banfield,Ferlich,,,normal,RSSSF
-1976-metropolitano-0263,Banfield,Pitarch,,,normal,RSSSF
-1976-metropolitano-0263,Banfield,M.González,,,normal,RSSSF
+1976-metropolitano-0254,Chacarita Juniors,C.Rodríguez,,,normal,RSSSF
+1976-metropolitano-0254,Chacarita Juniors,Astudillo,,,normal,RSSSF
+1976-metropolitano-0254,Chacarita Juniors,Bordón,,,normal,RSSSF
+1976-metropolitano-0254,Banfield,Cerqueiro,,,normal,RSSSF
+1976-metropolitano-0254,Banfield,Ferlich,,,normal,RSSSF
+1976-metropolitano-0255,San Telmo,Coronel,,,normal,RSSSF
+1976-metropolitano-0255,San Telmo,Cloquel,,,normal,RSSSF
+1976-metropolitano-0255,Ferro Carril Oeste,Eiras,,,normal,RSSSF
+1976-metropolitano-0256,Temperley,Sotelo,,,normal,RSSSF
+1976-metropolitano-0258,Temperley,Merlo,,,normal,RSSSF
+1976-metropolitano-0259,Ferro Carril Oeste,C.Arregui,,,normal,RSSSF
+1976-metropolitano-0259,Argentinos Juniors,Ovelar,,,normal,RSSSF
+1976-metropolitano-0260,Atlanta,Ramos,,,normal,RSSSF
+1976-metropolitano-0260,Atlanta,Soria,,,normal,RSSSF
+1976-metropolitano-0261,Banfield,Brizzola,,,normal,RSSSF
+1976-metropolitano-0261,Banfield,Cerqueiro,,,normal,RSSSF
+1976-metropolitano-0261,Banfield,Cerqueiro,,,normal,RSSSF
+1976-metropolitano-0261,Banfield,Ferlich,,,normal,RSSSF
+1976-metropolitano-0261,Banfield,Pitarch,,,normal,RSSSF
+1976-metropolitano-0261,Banfield,M.González,,,normal,RSSSF
+1976-metropolitano-0261,San Telmo,Pisapia,,,normal,RSSSF
+1976-metropolitano-0261,San Telmo,Pisapia,,,normal,RSSSF
+1976-metropolitano-0261,San Telmo,Rilo,,,normal,RSSSF
+1976-metropolitano-0262,Racing Club,Gottardi,,,normal,RSSSF
+1976-metropolitano-0262,Racing Club,R.Díaz,,,normal,RSSSF
+1976-metropolitano-0262,All Boys,Del Valle,,,normal,RSSSF
+1976-metropolitano-0263,Argentinos Juniors,Ovelar,,,normal,RSSSF
 1976-metropolitano-0263,San Telmo,Pisapia,,,normal,RSSSF
-1976-metropolitano-0263,San Telmo,Pisapia,,,normal,RSSSF
-1976-metropolitano-0263,San Telmo,Rilo,,,normal,RSSSF
-1976-metropolitano-0264,Racing Club,Gottardi,,,normal,RSSSF
-1976-metropolitano-0264,Racing Club,R.Díaz,,,normal,RSSSF
-1976-metropolitano-0264,All Boys,Del Valle,,,normal,RSSSF
-1976-metropolitano-0265,Argentinos Juniors,Ovelar,,,normal,RSSSF
-1976-metropolitano-0265,San Telmo,Pisapia,,,normal,RSSSF
-1976-metropolitano-0266,Atlanta,Ramos,,,normal,RSSSF
-1976-metropolitano-0266,Atlanta,Ramos,,,normal,RSSSF
-1976-metropolitano-0266,Temperley,Biondi,,,normal,RSSSF
-1976-metropolitano-0267,Banfield,Cerqueiro,,,normal,RSSSF
-1976-metropolitano-0267,All Boys,Valdivia,,,normal,RSSSF
-1976-metropolitano-0267,All Boys,Del Valle,,,normal,RSSSF
-1976-metropolitano-0268,Ferro Carril Oeste,Vidal,,,normal,RSSSF
-1976-metropolitano-0268,Ferro Carril Oeste,H.Arregui,,,normal,RSSSF
-1976-metropolitano-0268,Ferro Carril Oeste,O.Gutiérrez,,,normal,RSSSF
-1976-metropolitano-0269,Vélez Sarsfield,Iervasi,,,normal,RSSSF
-1976-metropolitano-0269,Vélez Sarsfield,Dominé,,,normal,RSSSF
-1976-metropolitano-0269,Vélez Sarsfield,Castro,,,normal,RSSSF
-1976-metropolitano-0269,Racing Club,Correa,,,normal,RSSSF
-1976-metropolitano-0270,Ferro Carril Oeste,Torres,,,normal,RSSSF
-1976-metropolitano-0271,Chacarita Juniors,Bordón,,,normal,RSSSF
-1976-metropolitano-0272,Racing Club,N.Scotta,,,normal,RSSSF
-1976-metropolitano-0272,Argentinos Juniors,Hallar,,,normal,RSSSF
-1976-metropolitano-0273,Temperley,Valencia,,,normal,RSSSF
-1976-metropolitano-0273,Banfield,Cerqueiro,,,normal,RSSSF
-1976-metropolitano-0275,Argentinos Juniors,Giacobetti,,,normal,RSSSF
-1976-metropolitano-0275,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
-1976-metropolitano-0275,Chacarita Juniors,Delgado,,,normal,RSSSF
-1976-metropolitano-0275,Chacarita Juniors,Delgado,,,normal,RSSSF
-1976-metropolitano-0276,Atlanta,Oviedo,,,normal,RSSSF
-1976-metropolitano-0276,Racing Club,N.Scotta,,,normal,RSSSF
-1976-metropolitano-0278,Ferro Carril Oeste,Vidal,,,normal,RSSSF
-1976-metropolitano-0278,Temperley,Valencia,,,normal,RSSSF
-1976-metropolitano-0278,Temperley,Merlo,,,normal,RSSSF
-1976-metropolitano-0278,Temperley,Merlo,,,normal,RSSSF
-1976-metropolitano-0279,San Telmo,Del Valle,,,contra,RSSSF
-1976-metropolitano-0279,All Boys,Del Valle,,,normal,RSSSF
-1976-metropolitano-0279,All Boys,Del Valle,,,normal,RSSSF
-1976-metropolitano-0279,All Boys,Bongiovanni,,,normal,RSSSF
-1976-metropolitano-0280,All Boys,Insaurralde,,,normal,RSSSF
-1976-metropolitano-0280,Chacarita Juniors,Ferrero,,,normal,RSSSF
-1976-metropolitano-0281,Atlanta,Ramos,,,normal,RSSSF
-1976-metropolitano-0281,Atlanta,Ramos,,,normal,RSSSF
-1976-metropolitano-0281,Atlanta,Contreras,,,normal,RSSSF
-1976-metropolitano-0281,Argentinos Juniors,Milani,,,normal,RSSSF
-1976-metropolitano-0281,Argentinos Juniors,Irigoyen,,,normal,RSSSF
-1976-metropolitano-0281,Argentinos Juniors,Fren,,,normal,RSSSF
-1976-metropolitano-0282,Racing Club,Balbuena,,,normal,RSSSF
-1976-metropolitano-0282,Racing Club,Squeo,,,normal,RSSSF
-1976-metropolitano-0282,Banfield,Sacconi,,,normal,RSSSF
-1976-metropolitano-0282,Banfield,Corvo,,,normal,RSSSF
-1976-metropolitano-0283,Temperley,Biondi,,,normal,RSSSF
-1976-metropolitano-0283,San Telmo,Coronel,,,normal,RSSSF
-1976-metropolitano-0284,Vélez Sarsfield,Larraquy,,,normal,RSSSF
-1976-metropolitano-0284,Vélez Sarsfield,Larraquy,,,normal,RSSSF
-1976-metropolitano-0284,Vélez Sarsfield,Espósito,,,normal,RSSSF
-1976-metropolitano-0284,Ferro Carril Oeste,Vidal,,,normal,RSSSF
-1976-metropolitano-0284,Ferro Carril Oeste,H.Arregui,,,normal,RSSSF
-1976-metropolitano-0284,Ferro Carril Oeste,O.Gutiérrez,,,normal,RSSSF
-1976-metropolitano-0285,All Boys,Bongiovanni,,,normal,RSSSF
-1976-metropolitano-0285,All Boys,Dragonetti,,,normal,RSSSF
-1976-metropolitano-0285,Argentinos Juniors,Ovelar,,,normal,RSSSF
-1976-metropolitano-0285,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
-1976-metropolitano-0286,Banfield,Orte,,,normal,RSSSF
-1976-metropolitano-0286,Banfield,Corvo,,,normal,RSSSF
-1976-metropolitano-0286,Banfield,Sacconi,,,normal,RSSSF
-1976-metropolitano-0287,Chacarita Juniors,Ferrero,,,normal,RSSSF
-1976-metropolitano-0287,Temperley,Merlo,,,normal,RSSSF
-1976-metropolitano-0287,Temperley,Valencia,,,normal,RSSSF
-1976-metropolitano-0288,Ferro Carril Oeste,H.Arregui,,,normal,RSSSF
-1976-metropolitano-0289,San Telmo,Espósito,,,normal,RSSSF
-1976-metropolitano-0289,San Telmo,Coronel,,,normal,RSSSF
-1976-metropolitano-0290,Newell's Old Boys,Rebottaro,,,normal,RSSSF
-1976-metropolitano-0290,Newell's Old Boys,Giusti,,,normal,RSSSF
-1976-metropolitano-0290,Unión,Trossero,,,normal,RSSSF
-1976-metropolitano-0290,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0291,Huracán,Brindisi,,,normal,RSSSF
-1976-metropolitano-0291,Huracán,Brindisi,,,normal,RSSSF
-1976-metropolitano-0291,Huracán,Ardiles,,,normal,RSSSF
-1976-metropolitano-0291,Gimnasia La Plata,Di Meola,,,normal,RSSSF
-1976-metropolitano-0292,Independiente,Rojas,,,normal,RSSSF
-1976-metropolitano-0292,Boca Juniors,Mastrángelo,,,normal,RSSSF
-1976-metropolitano-0292,Boca Juniors,Felman,,,normal,RSSSF
-1976-metropolitano-0293,Quilmes,Salinas,,,normal,RSSSF
-1976-metropolitano-0293,River Plate,Comelles,,,normal,RSSSF
-1976-metropolitano-0294,San Lorenzo,H.Scotta,,,normal,RSSSF
-1976-metropolitano-0294,San Lorenzo,H.Scotta,,,normal,RSSSF
-1976-metropolitano-0294,Estudiantes,Cabezas,,,normal,RSSSF
-1976-metropolitano-0294,Estudiantes,Reguera,,,normal,RSSSF
-1976-metropolitano-0295,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0295,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0295,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0296,Gimnasia La Plata,Beltrán,,,normal,RSSSF
-1976-metropolitano-0296,Gimnasia La Plata,Beltrán,,,normal,RSSSF
-1976-metropolitano-0296,Gimnasia La Plata,Beltrán,,,normal,RSSSF
-1976-metropolitano-0296,Gimnasia La Plata,Forgués,,,normal,RSSSF
-1976-metropolitano-0296,Independiente,Bertoni,,,normal,RSSSF
-1976-metropolitano-0296,Independiente,Astegiano,,,normal,RSSSF
-1976-metropolitano-0296,Independiente,Astegiano,,,normal,RSSSF
-1976-metropolitano-0297,Boca Juniors,García Cambón,,,normal,RSSSF
-1976-metropolitano-0298,Colón,Borgna,,,normal,RSSSF
-1976-metropolitano-0298,Unión,Trossero,,,normal,RSSSF
-1976-metropolitano-0299,Estudiantes,P.Hernández,,,normal,RSSSF
-1976-metropolitano-0299,Huracán,Frassoldati,,,contra,RSSSF
-1976-metropolitano-0300,River Plate,Reinaldi,,,normal,RSSSF
+1976-metropolitano-0264,Atlanta,Ramos,,,normal,RSSSF
+1976-metropolitano-0264,Atlanta,Ramos,,,normal,RSSSF
+1976-metropolitano-0264,Temperley,Biondi,,,normal,RSSSF
+1976-metropolitano-0265,Banfield,Cerqueiro,,,normal,RSSSF
+1976-metropolitano-0265,All Boys,Valdivia,,,normal,RSSSF
+1976-metropolitano-0265,All Boys,Del Valle,,,normal,RSSSF
+1976-metropolitano-0266,Ferro Carril Oeste,Vidal,,,normal,RSSSF
+1976-metropolitano-0266,Ferro Carril Oeste,H.Arregui,,,normal,RSSSF
+1976-metropolitano-0266,Ferro Carril Oeste,O.Gutiérrez,,,normal,RSSSF
+1976-metropolitano-0267,Vélez Sarsfield,Iervasi,,,normal,RSSSF
+1976-metropolitano-0267,Vélez Sarsfield,Dominé,,,normal,RSSSF
+1976-metropolitano-0267,Vélez Sarsfield,Castro,,,normal,RSSSF
+1976-metropolitano-0267,Racing Club,Correa,,,normal,RSSSF
+1976-metropolitano-0268,Ferro Carril Oeste,Torres,,,normal,RSSSF
+1976-metropolitano-0269,Chacarita Juniors,Bordón,,,normal,RSSSF
+1976-metropolitano-0270,Racing Club,N.Scotta,,,normal,RSSSF
+1976-metropolitano-0270,Argentinos Juniors,Hallar,,,normal,RSSSF
+1976-metropolitano-0271,Temperley,Valencia,,,normal,RSSSF
+1976-metropolitano-0271,Banfield,Cerqueiro,,,normal,RSSSF
+1976-metropolitano-0273,Argentinos Juniors,Giacobetti,,,normal,RSSSF
+1976-metropolitano-0273,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
+1976-metropolitano-0273,Chacarita Juniors,Delgado,,,normal,RSSSF
+1976-metropolitano-0273,Chacarita Juniors,Delgado,,,normal,RSSSF
+1976-metropolitano-0274,Atlanta,Oviedo,,,normal,RSSSF
+1976-metropolitano-0274,Racing Club,N.Scotta,,,normal,RSSSF
+1976-metropolitano-0276,Ferro Carril Oeste,Vidal,,,normal,RSSSF
+1976-metropolitano-0276,Temperley,Valencia,,,normal,RSSSF
+1976-metropolitano-0276,Temperley,Merlo,,,normal,RSSSF
+1976-metropolitano-0276,Temperley,Merlo,,,normal,RSSSF
+1976-metropolitano-0277,San Telmo,Del Valle,,,contra,RSSSF
+1976-metropolitano-0277,All Boys,Del Valle,,,normal,RSSSF
+1976-metropolitano-0277,All Boys,Del Valle,,,normal,RSSSF
+1976-metropolitano-0277,All Boys,Bongiovanni,,,normal,RSSSF
+1976-metropolitano-0278,All Boys,Insaurralde,,,normal,RSSSF
+1976-metropolitano-0278,Chacarita Juniors,Ferrero,,,normal,RSSSF
+1976-metropolitano-0279,Atlanta,Ramos,,,normal,RSSSF
+1976-metropolitano-0279,Atlanta,Ramos,,,normal,RSSSF
+1976-metropolitano-0279,Atlanta,Contreras,,,normal,RSSSF
+1976-metropolitano-0279,Argentinos Juniors,Milani,,,normal,RSSSF
+1976-metropolitano-0279,Argentinos Juniors,Irigoyen,,,normal,RSSSF
+1976-metropolitano-0279,Argentinos Juniors,Fren,,,normal,RSSSF
+1976-metropolitano-0280,Racing Club,Balbuena,,,normal,RSSSF
+1976-metropolitano-0280,Racing Club,Squeo,,,normal,RSSSF
+1976-metropolitano-0280,Banfield,Sacconi,,,normal,RSSSF
+1976-metropolitano-0280,Banfield,Corvo,,,normal,RSSSF
+1976-metropolitano-0281,Temperley,Biondi,,,normal,RSSSF
+1976-metropolitano-0281,San Telmo,Coronel,,,normal,RSSSF
+1976-metropolitano-0282,Vélez Sarsfield,Larraquy,,,normal,RSSSF
+1976-metropolitano-0282,Vélez Sarsfield,Larraquy,,,normal,RSSSF
+1976-metropolitano-0282,Vélez Sarsfield,Espósito,,,normal,RSSSF
+1976-metropolitano-0282,Ferro Carril Oeste,Vidal,,,normal,RSSSF
+1976-metropolitano-0282,Ferro Carril Oeste,H.Arregui,,,normal,RSSSF
+1976-metropolitano-0282,Ferro Carril Oeste,O.Gutiérrez,,,normal,RSSSF
+1976-metropolitano-0283,All Boys,Bongiovanni,,,normal,RSSSF
+1976-metropolitano-0283,All Boys,Dragonetti,,,normal,RSSSF
+1976-metropolitano-0283,Argentinos Juniors,Ovelar,,,normal,RSSSF
+1976-metropolitano-0283,Argentinos Juniors,C.Alvarez,,,normal,RSSSF
+1976-metropolitano-0284,Banfield,Orte,,,normal,RSSSF
+1976-metropolitano-0284,Banfield,Corvo,,,normal,RSSSF
+1976-metropolitano-0284,Banfield,Sacconi,,,normal,RSSSF
+1976-metropolitano-0285,Chacarita Juniors,Ferrero,,,normal,RSSSF
+1976-metropolitano-0285,Temperley,Merlo,,,normal,RSSSF
+1976-metropolitano-0285,Temperley,Valencia,,,normal,RSSSF
+1976-metropolitano-0286,Ferro Carril Oeste,H.Arregui,,,normal,RSSSF
+1976-metropolitano-0287,San Telmo,Espósito,,,normal,RSSSF
+1976-metropolitano-0287,San Telmo,Coronel,,,normal,RSSSF
+1976-metropolitano-0288,Newell's Old Boys,Rebottaro,,,normal,RSSSF
+1976-metropolitano-0288,Newell's Old Boys,Giusti,,,normal,RSSSF
+1976-metropolitano-0288,Unión,Trossero,,,normal,RSSSF
+1976-metropolitano-0288,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0289,Huracán,Brindisi,,,normal,RSSSF
+1976-metropolitano-0289,Huracán,Brindisi,,,normal,RSSSF
+1976-metropolitano-0289,Huracán,Ardiles,,,normal,RSSSF
+1976-metropolitano-0289,Gimnasia La Plata,Di Meola,,,normal,RSSSF
+1976-metropolitano-0290,Independiente,Rojas,,,normal,RSSSF
+1976-metropolitano-0290,Boca Juniors,Mastrángelo,,,normal,RSSSF
+1976-metropolitano-0290,Boca Juniors,Felman,,,normal,RSSSF
+1976-metropolitano-0291,Quilmes,Salinas,,,normal,RSSSF
+1976-metropolitano-0291,River Plate,Comelles,,,normal,RSSSF
+1976-metropolitano-0292,San Lorenzo,H.Scotta,,,normal,RSSSF
+1976-metropolitano-0292,San Lorenzo,H.Scotta,,,normal,RSSSF
+1976-metropolitano-0292,Estudiantes,Cabezas,,,normal,RSSSF
+1976-metropolitano-0292,Estudiantes,Reguera,,,normal,RSSSF
+1976-metropolitano-0293,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0293,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0293,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0294,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0294,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0294,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0294,Gimnasia La Plata,Forgués,,,normal,RSSSF
+1976-metropolitano-0294,Independiente,Bertoni,,,normal,RSSSF
+1976-metropolitano-0294,Independiente,Astegiano,,,normal,RSSSF
+1976-metropolitano-0294,Independiente,Astegiano,,,normal,RSSSF
+1976-metropolitano-0295,Boca Juniors,García Cambón,,,normal,RSSSF
+1976-metropolitano-0296,Colón,Borgna,,,normal,RSSSF
+1976-metropolitano-0296,Unión,Trossero,,,normal,RSSSF
+1976-metropolitano-0297,Estudiantes,P.Hernández,,,normal,RSSSF
+1976-metropolitano-0297,Huracán,Frassoldati,,,contra,RSSSF
+1976-metropolitano-0298,River Plate,Reinaldi,,,normal,RSSSF
+1976-metropolitano-0298,River Plate,Passarella,,,normal,RSSSF
+1976-metropolitano-0298,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0298,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0299,San Lorenzo,H.Scotta,,,normal,RSSSF
+1976-metropolitano-0299,Quilmes,Kaliszuk,,,normal,RSSSF
 1976-metropolitano-0300,River Plate,Passarella,,,normal,RSSSF
-1976-metropolitano-0300,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0300,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0301,San Lorenzo,H.Scotta,,,normal,RSSSF
-1976-metropolitano-0301,Quilmes,Kaliszuk,,,normal,RSSSF
-1976-metropolitano-0302,River Plate,Passarella,,,normal,RSSSF
-1976-metropolitano-0302,River Plate,Passarella,,,normal,RSSSF
-1976-metropolitano-0302,River Plate,Luque,,,normal,RSSSF
-1976-metropolitano-0302,Colón,Mántaras,,,normal,RSSSF
-1976-metropolitano-0302,Colón,Zimmerman,,,normal,RSSSF
-1976-metropolitano-0303,Boca Juniors,García Cambón,,,normal,RSSSF
-1976-metropolitano-0303,Estudiantes,C.López,,,normal,RSSSF
-1976-metropolitano-0304,Newell's Old Boys,Gallego,,,normal,RSSSF
-1976-metropolitano-0305,Quilmes,Mainonis,,,normal,RSSSF
-1976-metropolitano-0305,Quilmes,Mainonis,,,normal,RSSSF
-1976-metropolitano-0305,Quilmes,Mainonis,,,normal,RSSSF
-1976-metropolitano-0305,Quilmes,Galván,,,contra,RSSSF
-1976-metropolitano-0305,Independiente,Bertoni,,,normal,RSSSF
-1976-metropolitano-0305,Independiente,Bertoni,,,normal,RSSSF
-1976-metropolitano-0306,Rosario Central,Vidal,,,normal,RSSSF
-1976-metropolitano-0306,Rosario Central,Killer,,,normal,RSSSF
-1976-metropolitano-0306,Rosario Central,R.Pérez,,,normal,RSSSF
-1976-metropolitano-0306,Huracán,Brindisi,,,normal,RSSSF
-1976-metropolitano-0307,Unión,Mazzoni,,,normal,RSSSF
+1976-metropolitano-0300,River Plate,Passarella,,,normal,RSSSF
+1976-metropolitano-0300,River Plate,Luque,,,normal,RSSSF
+1976-metropolitano-0300,Colón,Mántaras,,,normal,RSSSF
+1976-metropolitano-0300,Colón,Zimmerman,,,normal,RSSSF
+1976-metropolitano-0301,Boca Juniors,García Cambón,,,normal,RSSSF
+1976-metropolitano-0301,Estudiantes,C.López,,,normal,RSSSF
+1976-metropolitano-0302,Newell's Old Boys,Gallego,,,normal,RSSSF
+1976-metropolitano-0303,Quilmes,Mainonis,,,normal,RSSSF
+1976-metropolitano-0303,Quilmes,Mainonis,,,normal,RSSSF
+1976-metropolitano-0303,Quilmes,Mainonis,,,normal,RSSSF
+1976-metropolitano-0303,Quilmes,Galván,,,contra,RSSSF
+1976-metropolitano-0303,Independiente,Bertoni,,,normal,RSSSF
+1976-metropolitano-0303,Independiente,Bertoni,,,normal,RSSSF
+1976-metropolitano-0304,Rosario Central,Vidal,,,normal,RSSSF
+1976-metropolitano-0304,Rosario Central,Killer,,,normal,RSSSF
+1976-metropolitano-0304,Rosario Central,R.Pérez,,,normal,RSSSF
+1976-metropolitano-0304,Huracán,Brindisi,,,normal,RSSSF
+1976-metropolitano-0305,Unión,Mazzoni,,,normal,RSSSF
+1976-metropolitano-0305,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0305,Gimnasia La Plata,Di Meola,,,normal,RSSSF
+1976-metropolitano-0305,Gimnasia La Plata,Forgués,,,normal,RSSSF
+1976-metropolitano-0306,Estudiantes,Cabezas,,,normal,RSSSF
+1976-metropolitano-0306,Estudiantes,C.López,,,normal,RSSSF
+1976-metropolitano-0306,Estudiantes,P.Hernández,,,normal,RSSSF
+1976-metropolitano-0306,Quilmes,Apariente,,,normal,RSSSF
 1976-metropolitano-0307,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0307,Gimnasia La Plata,Di Meola,,,normal,RSSSF
-1976-metropolitano-0307,Gimnasia La Plata,Forgués,,,normal,RSSSF
-1976-metropolitano-0308,Estudiantes,Cabezas,,,normal,RSSSF
-1976-metropolitano-0308,Estudiantes,C.López,,,normal,RSSSF
-1976-metropolitano-0308,Estudiantes,P.Hernández,,,normal,RSSSF
-1976-metropolitano-0308,Quilmes,Apariente,,,normal,RSSSF
-1976-metropolitano-0309,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0310,Colón,Benítez,,,contra,RSSSF
-1976-metropolitano-0310,Boca Juniors,Benítez,,,normal,RSSSF
-1976-metropolitano-0310,Boca Juniors,Mastrángelo,,,normal,RSSSF
-1976-metropolitano-0311,Newell's Old Boys,Salas,,,normal,RSSSF
-1976-metropolitano-0312,Huracán,Ríos,,,normal,RSSSF
-1976-metropolitano-0313,San Lorenzo,Rizzi,,,normal,RSSSF
-1976-metropolitano-0313,Rosario Central,Andreuchi,,,normal,RSSSF
-1976-metropolitano-0314,Colón,Funes,,,normal,RSSSF
-1976-metropolitano-0315,Gimnasia La Plata,O.Pérez,,,normal,RSSSF
-1976-metropolitano-0315,Gimnasia La Plata,Nicolau,,,normal,RSSSF
-1976-metropolitano-0315,Boca Juniors,Veglio,,,normal,RSSSF
-1976-metropolitano-0315,Boca Juniors,Veglio,,,normal,RSSSF
-1976-metropolitano-0315,Boca Juniors,Felman,,,normal,RSSSF
-1976-metropolitano-0316,Estudiantes,P.Hernández,,,normal,RSSSF
-1976-metropolitano-0316,River Plate,Mas,,,normal,RSSSF
-1976-metropolitano-0316,River Plate,Mas,,,normal,RSSSF
-1976-metropolitano-0317,Huracán,Brindisi,,,normal,RSSSF
-1976-metropolitano-0317,Huracán,Brindisi,,,normal,RSSSF
-1976-metropolitano-0317,Huracán,Brindisi,,,normal,RSSSF
-1976-metropolitano-0317,Huracán,A.Sánchez,,,normal,RSSSF
-1976-metropolitano-0317,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0317,Unión,Bottaniz,,,normal,RSSSF
-1976-metropolitano-0318,Independiente,Britez,,,normal,RSSSF
-1976-metropolitano-0318,Independiente,Britez,,,normal,RSSSF
-1976-metropolitano-0318,Independiente,Rojas,,,normal,RSSSF
-1976-metropolitano-0318,Independiente,Arroyo,,,normal,RSSSF
-1976-metropolitano-0318,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0319,Quilmes,Filardo,,,normal,RSSSF
-1976-metropolitano-0319,Newell's Old Boys,Palacios,,,normal,RSSSF
-1976-metropolitano-0320,Colón,Olivares,,,normal,RSSSF
-1976-metropolitano-0320,Colón,Aricó,,,normal,RSSSF
-1976-metropolitano-0320,Newell's Old Boys,Palacios,,,normal,RSSSF
-1976-metropolitano-0320,Newell's Old Boys,Palacios,,,normal,RSSSF
-1976-metropolitano-0320,Newell's Old Boys,Giusti,,,normal,RSSSF
-1976-metropolitano-0321,Estudiantes,P.Hernández,,,normal,RSSSF
-1976-metropolitano-0321,Estudiantes,Pagnanini,,,normal,RSSSF
-1976-metropolitano-0321,Unión,Ortega,,,normal,RSSSF
-1976-metropolitano-0322,Quilmes,Milozzi,,,normal,RSSSF
-1976-metropolitano-0322,Quilmes,Milozzi,,,normal,RSSSF
-1976-metropolitano-0323,River Plate,Russo,,,normal,RSSSF
-1976-metropolitano-0324,Rosario Central,Andreuchi,,,normal,RSSSF
-1976-metropolitano-0324,Boca Juniors,Felman,,,normal,RSSSF
-1976-metropolitano-0324,Boca Juniors,Felman,,,normal,RSSSF
-1976-metropolitano-0325,Huracán,Houseman,,,normal,RSSSF
-1976-metropolitano-0325,Huracán,Brindisi,,,normal,RSSSF
-1976-metropolitano-0325,Huracán,Brindisi,,,normal,RSSSF
-1976-metropolitano-0325,Huracán,Leone,,,normal,RSSSF
-1976-metropolitano-0325,San Lorenzo,H.Scotta,,,normal,RSSSF
-1976-metropolitano-0325,San Lorenzo,Sanz,,,normal,RSSSF
-1976-metropolitano-0326,Colón,Leroyer,,,normal,RSSSF
-1976-metropolitano-0326,Huracán,Houseman,,,normal,RSSSF
-1976-metropolitano-0326,Huracán,Houseman,,,normal,RSSSF
-1976-metropolitano-0327,Estudiantes,Del Curto,,,normal,RSSSF
-1976-metropolitano-0328,Newell's Old Boys,Costas,,,normal,RSSSF
-1976-metropolitano-0329,River Plate,Urquiza,,,normal,RSSSF
-1976-metropolitano-0329,Gimnasia La Plata,Beltrán,,,normal,RSSSF
-1976-metropolitano-0330,Boca Juniors,Mastrángelo,,,normal,RSSSF
+1976-metropolitano-0308,Colón,Benítez,,,contra,RSSSF
+1976-metropolitano-0308,Boca Juniors,Benítez,,,normal,RSSSF
+1976-metropolitano-0308,Boca Juniors,Mastrángelo,,,normal,RSSSF
+1976-metropolitano-0309,Newell's Old Boys,Salas,,,normal,RSSSF
+1976-metropolitano-0310,Huracán,Ríos,,,normal,RSSSF
+1976-metropolitano-0311,San Lorenzo,Rizzi,,,normal,RSSSF
+1976-metropolitano-0311,Rosario Central,Andreuchi,,,normal,RSSSF
+1976-metropolitano-0312,Colón,Funes,,,normal,RSSSF
+1976-metropolitano-0313,Gimnasia La Plata,O.Pérez,,,normal,RSSSF
+1976-metropolitano-0313,Gimnasia La Plata,Nicolau,,,normal,RSSSF
+1976-metropolitano-0313,Boca Juniors,Veglio,,,normal,RSSSF
+1976-metropolitano-0313,Boca Juniors,Veglio,,,normal,RSSSF
+1976-metropolitano-0313,Boca Juniors,Felman,,,normal,RSSSF
+1976-metropolitano-0314,Estudiantes,P.Hernández,,,normal,RSSSF
+1976-metropolitano-0314,River Plate,Mas,,,normal,RSSSF
+1976-metropolitano-0314,River Plate,Mas,,,normal,RSSSF
+1976-metropolitano-0315,Huracán,Brindisi,,,normal,RSSSF
+1976-metropolitano-0315,Huracán,Brindisi,,,normal,RSSSF
+1976-metropolitano-0315,Huracán,Brindisi,,,normal,RSSSF
+1976-metropolitano-0315,Huracán,A.Sánchez,,,normal,RSSSF
+1976-metropolitano-0315,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0315,Unión,Bottaniz,,,normal,RSSSF
+1976-metropolitano-0316,Independiente,Britez,,,normal,RSSSF
+1976-metropolitano-0316,Independiente,Britez,,,normal,RSSSF
+1976-metropolitano-0316,Independiente,Rojas,,,normal,RSSSF
+1976-metropolitano-0316,Independiente,Arroyo,,,normal,RSSSF
+1976-metropolitano-0316,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0317,Quilmes,Filardo,,,normal,RSSSF
+1976-metropolitano-0317,Newell's Old Boys,Palacios,,,normal,RSSSF
+1976-metropolitano-0318,Colón,Olivares,,,normal,RSSSF
+1976-metropolitano-0318,Colón,Aricó,,,normal,RSSSF
+1976-metropolitano-0318,Newell's Old Boys,Palacios,,,normal,RSSSF
+1976-metropolitano-0318,Newell's Old Boys,Palacios,,,normal,RSSSF
+1976-metropolitano-0318,Newell's Old Boys,Giusti,,,normal,RSSSF
+1976-metropolitano-0319,Estudiantes,P.Hernández,,,normal,RSSSF
+1976-metropolitano-0319,Estudiantes,Pagnanini,,,normal,RSSSF
+1976-metropolitano-0319,Unión,Ortega,,,normal,RSSSF
+1976-metropolitano-0320,Quilmes,Milozzi,,,normal,RSSSF
+1976-metropolitano-0320,Quilmes,Milozzi,,,normal,RSSSF
+1976-metropolitano-0321,River Plate,Russo,,,normal,RSSSF
+1976-metropolitano-0322,Rosario Central,Andreuchi,,,normal,RSSSF
+1976-metropolitano-0322,Boca Juniors,Felman,,,normal,RSSSF
+1976-metropolitano-0322,Boca Juniors,Felman,,,normal,RSSSF
+1976-metropolitano-0323,Huracán,Houseman,,,normal,RSSSF
+1976-metropolitano-0323,Huracán,Brindisi,,,normal,RSSSF
+1976-metropolitano-0323,Huracán,Brindisi,,,normal,RSSSF
+1976-metropolitano-0323,Huracán,Leone,,,normal,RSSSF
+1976-metropolitano-0323,San Lorenzo,H.Scotta,,,normal,RSSSF
+1976-metropolitano-0323,San Lorenzo,Sanz,,,normal,RSSSF
+1976-metropolitano-0324,Colón,Leroyer,,,normal,RSSSF
+1976-metropolitano-0324,Huracán,Houseman,,,normal,RSSSF
+1976-metropolitano-0324,Huracán,Houseman,,,normal,RSSSF
+1976-metropolitano-0325,Estudiantes,Del Curto,,,normal,RSSSF
+1976-metropolitano-0326,Newell's Old Boys,Costas,,,normal,RSSSF
+1976-metropolitano-0327,River Plate,Urquiza,,,normal,RSSSF
+1976-metropolitano-0327,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0328,Boca Juniors,Mastrángelo,,,normal,RSSSF
+1976-metropolitano-0328,Boca Juniors,Felman,,,normal,RSSSF
+1976-metropolitano-0329,Unión,Trossero,,,normal,RSSSF
 1976-metropolitano-0330,Boca Juniors,Felman,,,normal,RSSSF
-1976-metropolitano-0331,Unión,Trossero,,,normal,RSSSF
-1976-metropolitano-0332,Boca Juniors,Felman,,,normal,RSSSF
-1976-metropolitano-0332,River Plate,Coudannes,,,normal,RSSSF
-1976-metropolitano-0333,Gimnasia La Plata,Beltrán,,,normal,RSSSF
-1976-metropolitano-0333,Gimnasia La Plata,Beltrán,,,normal,RSSSF
-1976-metropolitano-0333,Colón,E.Alvarez,,,normal,RSSSF
-1976-metropolitano-0333,Colón,Leroyer,,,normal,RSSSF
-1976-metropolitano-0334,Independiente,Astegiano,,,normal,RSSSF
-1976-metropolitano-0334,Independiente,Astegiano,,,normal,RSSSF
-1976-metropolitano-0334,Independiente,Astegiano,,,normal,RSSSF
-1976-metropolitano-0334,Independiente,Del Curto,,,contra,RSSSF
-1976-metropolitano-0334,Independiente,Arroyo,,,normal,RSSSF
-1976-metropolitano-0334,Estudiantes,Cabezas,,,normal,RSSSF
-1976-metropolitano-0335,Rosario Central,Kempes,,,normal,RSSSF
-1976-metropolitano-0335,Rosario Central,Lamberti,,,normal,RSSSF
-1976-metropolitano-0335,Quilmes,Kaliszuk,,,normal,RSSSF
-1976-metropolitano-0335,Quilmes,Filardo,,,normal,RSSSF
-1976-metropolitano-0336,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0336,Unión,Marchetti,,,normal,RSSSF
-1976-metropolitano-0336,Unión,R.Fernández,,,normal,RSSSF
-1976-metropolitano-0337,Huracán,Brindisi,,,normal,RSSSF
-1976-metropolitano-0337,Huracán,Brindisi,,,normal,RSSSF
-1976-metropolitano-0338,Boca Juniors,Benítez,,,normal,RSSSF
-1976-metropolitano-0339,Estudiantes,P.Hernández,,,normal,RSSSF
-1976-metropolitano-0339,Estudiantes,Santecchia,,,normal,RSSSF
-1976-metropolitano-0340,Quilmes,Mainonis,,,normal,RSSSF
-1976-metropolitano-0340,Quilmes,Mainonis,,,normal,RSSSF
-1976-metropolitano-0340,Quilmes,Milozzi,,,normal,RSSSF
-1976-metropolitano-0340,Quilmes,Kaliszuk,,,normal,RSSSF
-1976-metropolitano-0340,Colón,E.Alvarez,,,normal,RSSSF
-1976-metropolitano-0340,Colón,E.Alvarez,,,normal,RSSSF
-1976-metropolitano-0340,Colón,Fertonani,,,normal,RSSSF
-1976-metropolitano-0340,Colón,Villarruel,,,normal,RSSSF
-1976-metropolitano-0343,Unión,Casaccio,,,normal,RSSSF
-1976-metropolitano-0344,Rosario Central,D.Killer,,,normal,RSSSF
-1976-metropolitano-0344,Gimnasia La Plata,Forgués,,,normal,RSSSF
-1976-metropolitano-0345,Boca Juniors,Benítez,,,normal,RSSSF
-1976-metropolitano-0345,Boca Juniors,Veglio,,,normal,RSSSF
-1976-metropolitano-0347,Independiente,Astegiano,,,normal,RSSSF
-1976-metropolitano-0347,Independiente,Arroyo,,,normal,RSSSF
-1976-metropolitano-0348,Newell's Old Boys,Gallego,,,normal,RSSSF
-1976-metropolitano-0348,Newell's Old Boys,Zanabria,,,normal,RSSSF
-1976-metropolitano-0348,River Plate,Lazbal,,,normal,RSSSF
-1976-metropolitano-0348,River Plate,Lazbal,,,normal,RSSSF
-1976-metropolitano-0349,Huracán,Sanabria,,,normal,RSSSF
-1976-metropolitano-0349,Huracán,Ardiles,,,normal,RSSSF
-1976-metropolitano-0349,Quilmes,Milozzi,,,normal,RSSSF
-1976-metropolitano-0350,Unión,Trossero,,,normal,RSSSF
-1976-metropolitano-0350,Unión,Casaccio,,,normal,RSSSF
-1976-metropolitano-0351,Boca Juniors,Mouzo,,,normal,RSSSF
-1976-metropolitano-0351,Quilmes,Apariente,,,normal,RSSSF
-1976-metropolitano-0352,Colón,Saldaño,,,normal,RSSSF
-1976-metropolitano-0353,San Lorenzo,Iglesias,,,normal,RSSSF
-1976-metropolitano-0355,Estudiantes,Cabezas,,,normal,RSSSF
-1976-metropolitano-0355,Estudiantes,C.López,,,normal,RSSSF
+1976-metropolitano-0330,River Plate,Coudannes,,,normal,RSSSF
+1976-metropolitano-0331,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0331,Gimnasia La Plata,Beltrán,,,normal,RSSSF
+1976-metropolitano-0331,Colón,E.Alvarez,,,normal,RSSSF
+1976-metropolitano-0331,Colón,Leroyer,,,normal,RSSSF
+1976-metropolitano-0332,Independiente,Astegiano,,,normal,RSSSF
+1976-metropolitano-0332,Independiente,Astegiano,,,normal,RSSSF
+1976-metropolitano-0332,Independiente,Astegiano,,,normal,RSSSF
+1976-metropolitano-0332,Independiente,Del Curto,,,contra,RSSSF
+1976-metropolitano-0332,Independiente,Arroyo,,,normal,RSSSF
+1976-metropolitano-0332,Estudiantes,Cabezas,,,normal,RSSSF
+1976-metropolitano-0333,Rosario Central,Kempes,,,normal,RSSSF
+1976-metropolitano-0333,Rosario Central,Lamberti,,,normal,RSSSF
+1976-metropolitano-0333,Quilmes,Kaliszuk,,,normal,RSSSF
+1976-metropolitano-0333,Quilmes,Filardo,,,normal,RSSSF
+1976-metropolitano-0334,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0334,Unión,Marchetti,,,normal,RSSSF
+1976-metropolitano-0334,Unión,R.Fernández,,,normal,RSSSF
+1976-metropolitano-0335,Huracán,Brindisi,,,normal,RSSSF
+1976-metropolitano-0335,Huracán,Brindisi,,,normal,RSSSF
+1976-metropolitano-0336,Boca Juniors,Benítez,,,normal,RSSSF
+1976-metropolitano-0337,Estudiantes,P.Hernández,,,normal,RSSSF
+1976-metropolitano-0337,Estudiantes,Santecchia,,,normal,RSSSF
+1976-metropolitano-0338,Quilmes,Mainonis,,,normal,RSSSF
+1976-metropolitano-0338,Quilmes,Mainonis,,,normal,RSSSF
+1976-metropolitano-0338,Quilmes,Milozzi,,,normal,RSSSF
+1976-metropolitano-0338,Quilmes,Kaliszuk,,,normal,RSSSF
+1976-metropolitano-0338,Colón,E.Alvarez,,,normal,RSSSF
+1976-metropolitano-0338,Colón,E.Alvarez,,,normal,RSSSF
+1976-metropolitano-0338,Colón,Fertonani,,,normal,RSSSF
+1976-metropolitano-0338,Colón,Villarruel,,,normal,RSSSF
+1976-metropolitano-0341,Unión,Casaccio,,,normal,RSSSF
+1976-metropolitano-0342,Rosario Central,D.Killer,,,normal,RSSSF
+1976-metropolitano-0342,Gimnasia La Plata,Forgués,,,normal,RSSSF
+1976-metropolitano-0343,Boca Juniors,Benítez,,,normal,RSSSF
+1976-metropolitano-0343,Boca Juniors,Veglio,,,normal,RSSSF
+1976-metropolitano-0345,Independiente,Astegiano,,,normal,RSSSF
+1976-metropolitano-0345,Independiente,Arroyo,,,normal,RSSSF
+1976-metropolitano-0346,Newell's Old Boys,Gallego,,,normal,RSSSF
+1976-metropolitano-0346,Newell's Old Boys,Zanabria,,,normal,RSSSF
+1976-metropolitano-0346,River Plate,Lazbal,,,normal,RSSSF
+1976-metropolitano-0346,River Plate,Lazbal,,,normal,RSSSF
+1976-metropolitano-0347,Huracán,Sanabria,,,normal,RSSSF
+1976-metropolitano-0347,Huracán,Ardiles,,,normal,RSSSF
+1976-metropolitano-0347,Quilmes,Milozzi,,,normal,RSSSF
+1976-metropolitano-0348,Unión,Trossero,,,normal,RSSSF
+1976-metropolitano-0348,Unión,Casaccio,,,normal,RSSSF
+1976-metropolitano-0349,Boca Juniors,Mouzo,,,normal,RSSSF
+1976-metropolitano-0349,Quilmes,Apariente,,,normal,RSSSF
+1976-metropolitano-0350,Colón,Saldaño,,,normal,RSSSF
+1976-metropolitano-0351,San Lorenzo,Iglesias,,,normal,RSSSF
+1976-metropolitano-0353,Estudiantes,Cabezas,,,normal,RSSSF
+1976-metropolitano-0353,Estudiantes,C.López,,,normal,RSSSF
 1976-nacional-0001,Boca Juniors,Oviedo,,,normal,RSSSF
 1976-nacional-0002,Gimnasia La Plata,Nicolau,,,normal,RSSSF
 1976-nacional-0003,Atlético Tucumán,Villa,,,normal,RSSSF

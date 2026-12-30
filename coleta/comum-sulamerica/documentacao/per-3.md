@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 1474 (1471 com placar); **gols:** 4401; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 258; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 20 edições; **tabelas publicadas guardadas para conferência:** 130 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 3º nível peruano de 2006 a 2026: a Copa Perú (2006-2024; 2020 sem torneio), torneio amador nacional cujo campeão sobe à 1ª divisão e o vice à 2ª, e a Liga 3 (2025 em diante). Da Copa Perú, só o mata-mata da Etapa Nacional (repescagem ou dezesseis avos até a final ou a fase final); as etapas distrital, provincial, departamental e regional e a primeira fase nacional ficam de fora. A Liga 3 inteira. Times B dos clubes da 1ª entram como clube à parte ("<clube> (reservas)").
 
 ## 2. Edições, fontes e regras
@@ -295,6 +295,7 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Peru)"; conf
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/per-3.md`):
 
 - PER3-011 (baixa) C placares — 2006; 2007; 2014: Wikipédia es 'Copa Perú 2006/2007/2014' (não usada pela coleta nesses anos): 3-1, 2-1, 0-1, 2-0 e 0-0; o classificado de cada série é o mesmo nas duas fontes | SUGESTÃO: procurar 3ª fonte (dechalaca.com, imprensa regiona
+- RC5-462 (alta) B pódio contra a tabela da página (Tabla Acumulada) — 2026: Wikipédia es (Liga 3 2026), seção 'Tabla Acumulada' (orden_equipo, atualizada em 21/11/2026): Sporting Cristal B 7º (24 J, 41 pts), Valle Sagrado 11º (22 J, 39 pts); a tabela decide a localía das semifinais e da final. D
 
 ## 10. Arquivos e comandos
 

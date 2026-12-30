@@ -26423,7 +26423,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0001,1999/00,Primeira fase,,1,1999-08-14,,Argentino de Rosario,El Porvenir,1,0,,,,,,,RSSSF,rsssf:arg2-00:15,,
 1999-00-0002,1999/00,Primeira fase,,1,1999-08-14,,Tigre,Nueva Chicago,0,0,,,,,,,RSSSF,rsssf:arg2-00:17,,
 1999-00-0003,1999/00,Primeira fase,,1,1999-08-14,,San Miguel (Argentina),Deportivo Morón,1,0,,,,,,,RSSSF,rsssf:arg2-00:18,,
-1999-00-0004,1999/00,Primeira fase,,1,1999-08-14,,Deportivo Español,Huracán,1,0,,,awd,,,,RSSSF,rsssf:arg2-00:20,"Ramírez - R. Graieb, Casas (2),    Héctor González; originally 1-5",decidido fora de campo; awarded 1-0 because of ineligible player
+1999-00-0004,1999/00,Primeira fase,,1,1999-08-14,,Deportivo Español,Huracán,1,0,,,awd,,,,RSSSF,rsssf:arg2-00:20,"Ramírez - R. Graieb, Casas (2), Godoy, D. Graieb",decidido fora de campo; awarded 1-0 because of ineligible player Héctor González; originally 1-5
 1999-00-0005,1999/00,Primeira fase,,1,1999-08-14,,Almagro,Los Andes,1,2,,,,,,,RSSSF,rsssf:arg2-00:23,,
 1999-00-0006,1999/00,Primeira fase,,1,1999-08-14,,Arsenal de Sarandí,Central Córdoba de Rosario,0,0,,,,,,,RSSSF,rsssf:arg2-00:25,,
 1999-00-0007,1999/00,Primeira fase,,1,1999-08-14,,Temperley,Defensa y Justicia,0,2,,,,,,,RSSSF,rsssf:arg2-00:26,,
@@ -26825,8 +26825,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0403,1999/00,Primeira fase,,12,1999-11-20,,Gimnasia de Concepción del Uruguay,Independiente Rivadavia,1,0,,,,,,,RSSSF,rsssf:arg2-00:924,,
 1999-00-0404,1999/00,Primeira fase,,13,1999-11-27,,Aldosivi,Juventud Antoniana,1,1,,,,,,,RSSSF,rsssf:arg2-00:928,,
 1999-00-0405,1999/00,Primeira fase,,13,1999-11-27,,San Martín de Tucumán,Almirante Brown de Arrecifes,1,0,,,,,,,RSSSF,rsssf:arg2-00:930,,
-1999-00-0406,1999/00,Primeira fase,,13,1999-11-27,,Cipolletti,Godoy Cruz,0,1,,,,,,,RSSSF,rsssf:arg2-00:932,,awd; abd at 0-0 in 14' because of incidents
-1999-00-0407,1999/00,Primeira fase,,13,1999-11-27,,Atlético Rafaela,Villa Mitre,0,1,,,,,,,RSSSF,rsssf:arg2-00:933,,(Godoy Cruz player hit by object)]
+1999-00-0406,1999/00,Primeira fase,,13,1999-11-27,,Cipolletti,Godoy Cruz,0,1,,,,,,,RSSSF,rsssf:arg2-00:932,,awd; abd at 0-0 in 14' because of incidents (Godoy Cruz player hit by object)
+1999-00-0407,1999/00,Primeira fase,,13,1999-11-27,,Atlético Rafaela,Villa Mitre,0,1,,,,,,,RSSSF,rsssf:arg2-00:933,,
 1999-00-0408,1999/00,Primeira fase,,13,1999-11-27,,San Martín de San Juan,San Martín de Mendoza,2,1,,,,,,,RSSSF,rsssf:arg2-00:935,,
 1999-00-0409,1999/00,Primeira fase,,13,1999-11-27,,Olimpo,Gimnasia de Concepción del Uruguay,1,3,,,,,,,RSSSF,rsssf:arg2-00:937,"González, Grelak, Bernal - Galarza",
 1999-00-0410,1999/00,Primeira fase,,13,1999-11-27,,Independiente Rivadavia,Racing de Córdoba,1,1,,,,,,,RSSSF,rsssf:arg2-00:939,,
@@ -27304,7 +27304,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0305,2000/01,Primeira fase,,19,2000-12-03,,Villa Mitre,Gimnasia de Jujuy,,,,,abd,,,,RSSSF,rsssf:arg2-01:866,Larroque (pen),abandonado ou suspenso; não vale na tabela; Abandoned 1-0 at 77' because of incidents
 2000-01-0306,2000/01,Primeira fase,,19,2000-12-03,,San Martín de Mendoza,Atlético Tucumán,0,1,,,,,,,RSSSF,rsssf:arg2-01:868,,
 2000-01-0307,2000/01,Primeira fase,,19,2000-12-03,,Almirante Brown de Arrecifes,Racing de Córdoba,0,0,,,,,,,RSSSF,rsssf:arg2-01:870,,
-2000-01-0308,2000/01,Primeira fase,,19,2000-12-03,,General Paz Juniors,Gimnasia de Concepción del Uruguay,0,4,,,awd,,,,RSSSF,rsssf:arg2-01:871,,"decidido fora de campo; Abandoned 2-4 at 85' because of incidents; Britos, Ríos - Britos (o.g), Leguizamón, Grelak (pen), Vendakis]    Awarded 0-4"
+2000-01-0308,2000/01,Primeira fase,,19,2000-12-03,,General Paz Juniors,Gimnasia de Concepción del Uruguay,0,4,,,awd,,,,RSSSF,rsssf:arg2-01:871,"Britos, Ríos - Britos (o.g), Leguizamón, Grelak (pen), Vendakis",decidido fora de campo; Abandoned 2-4 at 85' because of incidents; Awarded 0-4
 2000-01-0309,2000/01,Primeira fase,,19,2000-12-03,,San Martín de Tucumán,San Martín de San Juan,0,1,,,,,,,RSSSF,rsssf:arg2-01:873,,
 2000-01-0310,2000/01,Primeira fase,,19,2001-03-06,,Villa Mitre,Gimnasia de Jujuy,1,0,,,,,,,RSSSF,rsssf:arg2-01:876,,Remaining 13 minutes; jogo repetido (o primeiro foi suspenso)
 2000-01-0311,2000/01,Primeira fase,,20,2000-12-07,,Instituto,Villa Mitre,7,0,,,,,,,RSSSF,rsssf:arg2-01:882,,
@@ -27372,7 +27372,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0373,2000/01,Primeira fase,,27,2001-03-04,,Atlético Rafaela,Instituto,3,5,,,,,,,RSSSF,rsssf:arg2-01:1045,,
 2000-01-0374,2000/01,Primeira fase,,27,2001-03-04,,Olimpo,Gimnasia de Jujuy,1,2,,,,,,,RSSSF,rsssf:arg2-01:1047,,
 2000-01-0375,2000/01,Primeira fase,,28,2001-03-08,,Almirante Brown de Arrecifes,General Paz Juniors,1,0,,,,,,,RSSSF,rsssf:arg2-01:1053,,
-2000-01-0376,2000/01,Primeira fase,,28,2001-03-09,,San Martín de Mendoza,San Martín de Tucumán,0,1,,,,,,,RSSSF,rsssf:arg2-01:1056,,Abandoned at 90' because of incidents
+2000-01-0376,2000/01,Primeira fase,,28,2001-03-09,,San Martín de Mendoza,San Martín de Tucumán,0,1,,,,,,,RSSSF,rsssf:arg2-01:1056,,Abandoned at 90' because of incidents Score allowed to stand
 2000-01-0377,2000/01,Primeira fase,,28,2001-03-09,,Cipolletti,Godoy Cruz,2,4,,,,,,,RSSSF,rsssf:arg2-01:1058,,
 2000-01-0378,2000/01,Primeira fase,,28,2001-03-10,,Villa Mitre,Atlético Rafaela,2,1,,,,,,,RSSSF,rsssf:arg2-01:1061,,
 2000-01-0379,2000/01,Primeira fase,,28,2001-03-11,,Instituto,Olimpo,2,0,,,,,,,RSSSF,rsssf:arg2-01:1064,,
@@ -27384,7 +27384,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-0385,2000/01,Primeira fase,,29,2001-03-16,,San Martín de Tucumán,Almirante Brown de Arrecifes,0,2,,,,,,,RSSSF,rsssf:arg2-01:1081,,
 2000-01-0386,2000/01,Primeira fase,,29,2001-03-16,,Juventud Antoniana,Instituto,0,0,,,,,,,RSSSF,rsssf:arg2-01:1083,,
 2000-01-0387,2000/01,Primeira fase,,29,2001-03-16,,San Martín de San Juan,Gimnasia de Jujuy,1,1,,,,,,,RSSSF,rsssf:arg2-01:1084,,
-2000-01-0388,2000/01,Primeira fase,,29,2001-03-16,,Racing de Córdoba,Atlético Tucumán,2,1,,,,,,,RSSSF,rsssf:arg2-01:1086,"Gaboardi, Bértola - Kalujerovich]         had only 6 players on playground",Abandoned at 45' because Atl. Tucumán
+2000-01-0388,2000/01,Primeira fase,,29,2001-03-16,,Racing de Córdoba,Atlético Tucumán,2,1,,,,,,,RSSSF,rsssf:arg2-01:1086,,Abandoned at 45' because Atl. Tucumán had only 6 players on playground
 2000-01-0389,2000/01,Primeira fase,,29,2001-03-17,,Godoy Cruz,San Martín de Mendoza,1,1,,,,,,,RSSSF,rsssf:arg2-01:1089,,
 2000-01-0390,2000/01,Primeira fase,,29,2001-03-17,,Olimpo,Villa Mitre,1,0,,,,,,,RSSSF,rsssf:arg2-01:1091,,
 2000-01-0391,2000/01,Primeira fase,,31,2001-03-23,,Atlético Rafaela,Almirante Brown de Arrecifes,1,0,,,,,,,RSSSF,rsssf:arg2-01:1097,,
@@ -29168,7 +29168,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0054,2005/06,Apertura,,6,2005-09-10,,Huracán,Defensa y Justicia,3,1,,,,,,,RSSSF,rsssf:arg2-06:181,,
 2005-06-0055,2005/06,Apertura,,6,2005-09-10,,Chacarita Juniors,Ferro Carril Oeste,0,0,,,,,,,RSSSF,rsssf:arg2-06:183,,
 2005-06-0056,2005/06,Apertura,,6,2005-09-10,,Comisión de Actividades Infantiles,Unión,0,1,,,,,,,RSSSF,rsssf:arg2-06:184,,
-2005-06-0057,2005/06,Apertura,,6,2005-09-11,,San Martín de Mendoza,Godoy Cruz,0,3,,,,,,,RSSSF,rsssf:arg2-06:187,,"abandoned at 0-3 in 79', result"
+2005-06-0057,2005/06,Apertura,,6,2005-09-11,,San Martín de Mendoza,Godoy Cruz,0,3,,,,,,,RSSSF,rsssf:arg2-06:187,,"abandoned at 0-3 in 79', result stood"
 2005-06-0058,2005/06,Apertura,,6,2005-09-11,,Nueva Chicago,Almagro,1,2,,,,,,,RSSSF,rsssf:arg2-06:189,,
 2005-06-0059,2005/06,Apertura,,6,2005-09-11,,San Martín de San Juan,Ben Hur,0,0,,,,,,,RSSSF,rsssf:arg2-06:191,,
 2005-06-0060,2005/06,Apertura,,6,2005-09-12,,Tigre,Belgrano,1,1,,,,,,,RSSSF,rsssf:arg2-06:193,,
@@ -29230,13 +29230,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0116,2005/06,Apertura,,12,2005-10-21,,Huracán,Ben Hur,2,1,,,,,,,RSSSF,rsssf:arg2-06:336,,
 2005-06-0117,2005/06,Apertura,,12,2005-10-21,,Aldosivi,Belgrano,2,0,,,,,,,RSSSF,rsssf:arg2-06:338,,
 2005-06-0118,2005/06,Apertura,,12,2005-10-21,,Chacarita Juniors,Tigre,3,0,,,,,,,RSSSF,rsssf:arg2-06:340,,
-2005-06-0119,2005/06,Apertura,,12,2005-10-21,,San Martín de Mendoza,San Martín de San Juan,0,3,,,,,,,RSSSF,rsssf:arg2-06:342,,"abandoned at 0-3 in 28', result"
+2005-06-0119,2005/06,Apertura,,12,2005-10-21,,San Martín de Mendoza,San Martín de San Juan,0,3,,,,,,,RSSSF,rsssf:arg2-06:342,,"abandoned at 0-3 in 28', result stood"
 2005-06-0120,2005/06,Apertura,,12,2005-10-22,,Atlético Rafaela,Unión,2,2,,,,,,,RSSSF,rsssf:arg2-06:345,,
 2005-06-0121,2005/06,Apertura,,13,2005-10-27,,Godoy Cruz,Defensa y Justicia,0,0,,,,,,,RSSSF,rsssf:arg2-06:350,,
 2005-06-0122,2005/06,Apertura,,13,2005-10-28,,Unión,Talleres,2,1,,,,,,,RSSSF,rsssf:arg2-06:352,,
 2005-06-0123,2005/06,Apertura,,13,2005-10-29,,Comisión de Actividades Infantiles,San Martín de Mendoza,4,1,,,,,,,RSSSF,rsssf:arg2-06:355,,
 2005-06-0124,2005/06,Apertura,,13,2005-10-29,,Belgrano,Huracán,2,1,,,,,,,RSSSF,rsssf:arg2-06:357,,
-2005-06-0125,2005/06,Apertura,,13,2005-10-29,,Ben Hur,Atlético Rafaela,2,0,,,,,,,RSSSF,rsssf:arg2-06:359,,"abandoned at 2-0 in 45', result"
+2005-06-0125,2005/06,Apertura,,13,2005-10-29,,Ben Hur,Atlético Rafaela,2,0,,,,,,,RSSSF,rsssf:arg2-06:359,,"abandoned at 2-0 in 45', result stood"
 2005-06-0126,2005/06,Apertura,,13,2005-10-30,,Juventud Antoniana,Nueva Chicago,2,0,,,,,,,RSSSF,rsssf:arg2-06:362,,
 2005-06-0127,2005/06,Apertura,,13,2005-10-30,,Ferro Carril Oeste,Huracán de Tres Arroyos,3,0,,,,,,,RSSSF,rsssf:arg2-06:364,,
 2005-06-0128,2005/06,Apertura,,13,2005-10-31,,San Martín de San Juan,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg2-06:367,,
@@ -29342,8 +29342,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0228,2005/06,Clausura,,3,2006-02-04,,Belgrano,Unión,3,0,,,,,,,RSSSF,rsssf:arg2-06:671,,
 2005-06-0229,2005/06,Clausura,,3,2006-02-04,,Aldosivi,Talleres,0,0,,,,,,,RSSSF,rsssf:arg2-06:673,,
 2005-06-0230,2005/06,Clausura,,3,2006-02-05,,Comisión de Actividades Infantiles,Ferro Carril Oeste,0,3,,,,,,,RSSSF,rsssf:arg2-06:675,,
-2005-06-0231,2005/06,Clausura,,3,2006-02-05,,San Martín de San Juan,Godoy Cruz,0,3,,,,,,,RSSSF,rsssf:arg2-06:677,,abandoned at 0-3 in 79'; result
-2005-06-0232,2005/06,Clausura,,3,2006-02-06,,Chacarita Juniors,El Porvenir,3,1,,,,,,,RSSSF,rsssf:arg2-06:680,,abandoned at 3-1 in 79'; result
+2005-06-0231,2005/06,Clausura,,3,2006-02-05,,San Martín de San Juan,Godoy Cruz,0,3,,,,,,,RSSSF,rsssf:arg2-06:677,,abandoned at 0-3 in 79'; result stood
+2005-06-0232,2005/06,Clausura,,3,2006-02-06,,Chacarita Juniors,El Porvenir,3,1,,,,,,,RSSSF,rsssf:arg2-06:680,,abandoned at 3-1 in 79'; result stood
 2005-06-0233,2005/06,Clausura,,4,2006-02-09,,Talleres,Huracán,2,1,,,,,,,RSSSF,rsssf:arg2-06:685,,
 2005-06-0234,2005/06,Clausura,,4,2006-02-09,,Ben Hur,Belgrano,1,3,,,,,,,RSSSF,rsssf:arg2-06:687,,
 2005-06-0235,2005/06,Clausura,,4,2006-02-10,,Unión,Tigre,0,1,,,,,,,RSSSF,rsssf:arg2-06:690,,
@@ -29429,7 +29429,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0315,2005/06,Clausura,,12,2006-04-01,,Ferro Carril Oeste,Defensa y Justicia,2,1,,,,,,,RSSSF,rsssf:arg2-06:895,,
 2005-06-0316,2005/06,Clausura,,12,2006-04-01,,Godoy Cruz,El Porvenir,1,2,,,,,,,RSSSF,rsssf:arg2-06:897,"Villar, Grgona, Vismara",
 2005-06-0317,2005/06,Clausura,,12,2006-04-01,,Unión,Atlético Rafaela,1,1,,,,,,,RSSSF,rsssf:arg2-06:899,,
-2005-06-0318,2005/06,Clausura,,12,2006-04-01,,Tigre,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg2-06:901,,"abandoned at 1-0 in 87', result"
+2005-06-0318,2005/06,Clausura,,12,2006-04-01,,Tigre,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg2-06:901,,"abandoned at 1-0 in 87', result stood"
 2005-06-0319,2005/06,Clausura,,12,2006-04-01,,Comisión de Actividades Infantiles,Nueva Chicago,1,2,,,,,,,RSSSF,rsssf:arg2-06:903,,
 2005-06-0320,2005/06,Clausura,,12,2006-04-02,,Juventud Antoniana,Huracán de Tres Arroyos,2,0,,,,,,,RSSSF,rsssf:arg2-06:906,,
 2005-06-0321,2005/06,Clausura,,12,2006-04-02,,San Martín de San Juan,San Martín de Mendoza,1,0,,,,,,,RSSSF,rsssf:arg2-06:908,,
@@ -29708,7 +29708,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0200,2006/07,Desempate da promoção (contra a 1ª divisão),,,2007-06-20,,Huracán,Godoy Cruz,2,0,,,,,,,RSSSF,rsssf:arg2-07:991,,
 2006-07-0201,2006/07,Desempate da promoção (contra a 1ª divisão),,,2007-06-21,,Tigre,Nueva Chicago,1,0,,,,,,,RSSSF,rsssf:arg2-07:993,,
 2006-07-0202,2006/07,Desempate da promoção (contra a 1ª divisão),,,2007-06-24,,Godoy Cruz,Huracán,2,3,,,,,,,RSSSF,rsssf:arg2-07:997,,
-2006-07-0203,2006/07,Desempate da promoção (contra a 1ª divisão),,,2007-06-25,,Nueva Chicago,Tigre,1,2,,,,,,,RSSSF,rsssf:arg2-07:999,,"abandoned at 1-2 in 94',"
+2006-07-0203,2006/07,Desempate da promoção (contra a 1ª divisão),,,2007-06-25,,Nueva Chicago,Tigre,1,2,,,,,,,RSSSF,rsssf:arg2-07:999,,"abandoned at 1-2 in 94', result stood"
 2006-07-0204,2006/07,Desempate do rebaixamento,,,2007-06-05,,Ben Hur,Instituto,0,0,3,4,,,,,RSSSF,rsssf:arg2-07:1035,,3-4 pen
 2006-07-0205,2006/07,Clausura,,1,2007-01-26,,Atlético Rafaela,Tiro Federal,1,0,,,,,,,RSSSF,rsssf:arg2-07:585,,
 2006-07-0206,2006/07,Clausura,,1,2007-01-26,,Unión,Ben Hur,2,0,,,,,,,RSSSF,rsssf:arg2-07:586,,
@@ -29813,8 +29813,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0305,2006/07,Clausura,,10,2007-04-11,,Atlético Rafaela,Unión,1,1,,,,,,,RSSSF,rsssf:arg2-07:751,,
 2006-07-0306,2006/07,Clausura,,11,2007-04-05,,Chacarita Juniors,Aldosivi,3,1,,,,Estádio do Almagro,,,RSSSF,rsssf:arg2-07:755,,at Almagro
 2006-07-0307,2006/07,Clausura,,11,2007-04-06,,Unión,Huracán,3,3,,,,,,,RSSSF,rsssf:arg2-07:757,,
-2006-07-0308,2006/07,Clausura,,11,2007-04-07,,Talleres,Atlético Rafaela,0,1,,,,,,,RSSSF,rsssf:arg2-07:759,,abandoned at 0-1 in 89';
-2006-07-0309,2006/07,Clausura,,11,2007-04-07,,Platense,Tigre,0,0,,,,,,,RSSSF,rsssf:arg2-07:760,,result stood]
+2006-07-0308,2006/07,Clausura,,11,2007-04-07,,Talleres,Atlético Rafaela,0,1,,,,,,,RSSSF,rsssf:arg2-07:759,,abandoned at 0-1 in 89'; result stood
+2006-07-0309,2006/07,Clausura,,11,2007-04-07,,Platense,Tigre,0,0,,,,,,,RSSSF,rsssf:arg2-07:760,,
 2006-07-0310,2006/07,Clausura,,11,2007-04-07,,Defensa y Justicia,Instituto,0,1,,,,,,,RSSSF,rsssf:arg2-07:761,,
 2006-07-0311,2006/07,Clausura,,11,2007-04-07,,Ben Hur,Tiro Federal,1,1,,,,,,,RSSSF,rsssf:arg2-07:762,,
 2006-07-0312,2006/07,Clausura,,11,2007-04-08,,Huracán de Tres Arroyos,San Martín de San Juan,0,0,,,,,,,RSSSF,rsssf:arg2-07:764,,

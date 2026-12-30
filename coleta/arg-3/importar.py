@@ -619,7 +619,9 @@ def gravar(eds: list[dict]) -> None:
             # QU-005 (29/12/2026, parte 4) e D-259 (regra comum desde 29/12/2026, rsssf_sul.suspenso): jogo suspenso e
             # completado em outro dia: a data em que começou, com a nota em português no lugar do texto da página
             # (RC5-421); sem o "jogo adiado: data da ESPN" quando o jogo começou na data da página
-            data, obs = suspenso(x, data, gm, esp, obs)
+            # RC5-421 (30/12/2026): a nota entrou sem o local (local_da_nota): é ela que troca pela nota em português (antes
+            # o texto em inglês ficava antes do "suspenso em", em 9 jogos de 2014 a 2022)
+            data, obs = suspenso(x, data, gm, esp, obs, cru=nota_pg or None)
             L["partidas"].append([pid, e.temporada, nome_fase(j["fase"], fases), j["grupo"] if j["grupo"] != "Interzonal" else "",
                                   rodada, data, hora, j["m"], j["v"], gm, gv,
                                   x.pen_m if x else None, x.pen_v if x else None, esp, estadio, cidade, publico,

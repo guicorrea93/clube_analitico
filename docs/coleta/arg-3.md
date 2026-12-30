@@ -627,6 +627,7 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 
 - tabela publicada x jogos — arg3-95:32: Excursionistas tabela [17, 3, 4, 10, 15, 29] jogos [17, 3, 4, 10, 14, 26] — a outra tabela publicada (arg3-95) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg3-95:648: Excursionistas tabela [34, 9, 9, 16, 28, 47] jogos [34, 9, 9, 16, 27, 44] — a outra tabela publicada (arg3-95) fecha com os jogos: o erro é desta tabela
+- corrigido — Argentino de Rosario x Defensores Unidos (1995-02-08): "Argentino (Rosario) deducted 2 points" em português (RC5-421)
 - rebaixados: Excursionistas, Ituzaingó (fontes: RSSSF)
 
 ### 1995/96
@@ -682,11 +683,12 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 - tabela publicada x jogos — arg3-00:392: Sarmiento tabela [34, 12, 11, 11, 47, 42] jogos [34, 12, 11, 11, 46, 41] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg3-00:392: Berazategui tabela [34, 11, 13, 10, 35, 41] jogos [34, 11, 13, 10, 34, 40] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg3-00:392: Defensores de Cambaceres tabela [34, 11, 10, 13, 50, 53] jogos [34, 11, 11, 12, 50, 53] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg3-00:392: Deportivo Armenio tabela [34, 8, 11, 15, 29, 38] jogos [33, 7, 12, 14, 28, 37] — a diferença vem de Leandro N. Alem x Deportivo Armenio (2000-06-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg3-00:392: Leandro N. Alem tabela [34, 5, 8, 21, 34, 65] jogos [33, 5, 8, 20, 34, 64] — a diferença vem de Leandro N. Alem x Deportivo Armenio (2000-06-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg3-00:392: Deportivo Armenio tabela [34, 8, 11, 15, 29, 38] jogos [34, 8, 12, 14, 28, 37] — a diferença vem de Leandro N. Alem x Deportivo Armenio (2000-06-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg3-00:392: Leandro N. Alem tabela [34, 5, 8, 21, 34, 65] jogos [34, 5, 8, 21, 34, 64] — a diferença vem de Leandro N. Alem x Deportivo Armenio (2000-06-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg3-00:392: General Lamadrid tabela [34, 2, 9, 23, 26, 69] jogos [34, 2, 9, 23, 28, 71] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- corrigido — Leandro N. Alem x Deportivo Armenio (2000-06-03): "L.N. Alem awd Deportivo Armenio": a AFA deu a vitória ao Deportivo Armenio, sem placar (RC5-407)
 - rebaixados: General Lamadrid, Leandro N. Alem (fontes: Wikipédia)
-- decidido fora de campo — Leandro N. Alem Deportivo Armenio (2000-06-03): AFA decided that L.N. Alem lose the match
+- W.O./pontos para o visitante — Leandro N. Alem Deportivo Armenio (2000-06-03)
 
 ### 2000/01
 
@@ -794,7 +796,7 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 
 - rebaixados: El Porvenir (fontes: Wikipédia)
 - abandonado/suspenso, sem valer — Atlanta Deportivo Español (2006-09-05): at Ferro Carril Oeste, abandoned at
-- decidido fora de campo — Estudiantes de Buenos Aires San Telmo (2006-10-29): awarded 3-0; abandoned at 3-1
+- decidido fora de campo — Estudiantes de Buenos Aires San Telmo (2006-10-29): awarded 3-0; abandoned at 3-1 in 86'
 - abandonado/suspenso, sem valer — Defensores de Belgrano Deportivo Español (2007-03-16): abandoned at 1-1 in 62'
 - abandonado/suspenso, sem valer — Deportivo Morón Comunicaciones (Argentina) (2007-03-27): abandoned at 0-0 in 59'
 - abandonado/suspenso, sem valer — Almirante Brown Estudiantes de Buenos Aires (2007-06-02): suspended at 13'
@@ -820,7 +822,7 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 - corrigido — Flandria x Almirante Brown (None): sem data: a página põe este jogo da rodada 34 (26/03/2010) em 28/04/2010, véspera da rodada 40, com os mesmos clubes (provável 28/03; erro da página) (ARG3-020)
 - corrigido — Brown de Adrogué x Colegiales (None): sem data: a página põe este jogo da rodada 34 (26/03/2010) em 28/04/2010, véspera da rodada 40, com os mesmos clubes (provável 28/03; erro da página) (ARG3-020)
 - rebaixados: Central Córdoba de Rosario (fontes: Wikipédia)
-- abandonado/suspenso, sem valer — Sarmiento Defensores de Belgrano (2009-11-24): abandoned at 2-2 in 61'
+- abandonado/suspenso, sem valer — Sarmiento Defensores de Belgrano (2009-11-24): abandoned at 2-2 in 61' due to rain
 
 ### 2010/11
 

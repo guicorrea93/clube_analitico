@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 4529 (4522 com placar); **gols:** 12355; **gols com autor:** 2487 (20%); **cartões:** 0.
 - **Clubes:** 164; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 37 edições; **tabelas publicadas guardadas para conferência:** 480 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 2ª divisão peruana de 1912 a 2026, com o torneio de cada época: as ligas de Lima (Segunda División 1912-1925, División Intermedia 1926-1934, Primera División B 1936-1940, Segunda División 1943-1972), a Segunda División de 1983-1987 e a Intermedia de 1984 e 1985, a Segunda Profesional (1988-2018) e a Liga2 (2019 em diante), aberta aos clubes de fora de Lima a partir de 2006. Uma edição por título da lista da RSSSF; os anos com dois campeões (1949, 1986, 1987) em duas edições. A Copa Perú fica de fora. Jogos de 1998 a 2026; antes, o campeão (e o vice até 1934), com as tabelas de 1983 e 1993-1997.
 
 ## 2. Edições, fontes e regras
@@ -567,10 +567,6 @@ divisões. Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(P
 - Divergências de campeão com a Wikipédia em espanhol (1929, 1936, 1940; campeões em 1937, 1938, 1941, 1942 e 1973, sem torneio na RSSSF): ficam a RSSSF; terceira fonte pedida.
 - Artilheiros só onde a ficha da Wikipédia traz (4 edições); as listas da RSSSF não entraram.
 - A Copa Perú fica de fora (competição à parte; pode entrar depois como per-copa ou como 2º nível da época).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/per-2.md`):
-
-- RC5-398 (baixa) C observação (texto cru) — 1999; 2022: peru99:1306-1307 'América Cochahuayco - Deportivo Pesquero 2-2 [aet, 3-4 pen]' | SUGESTÃO: 'com prorrogação' como no PERTI-002/URUSC-001; limpar o ']['; fonte: https://www.rsssf.org/tablesp/peru99.html ; mexer em: coleta
 
 ## 10. Arquivos e comandos
 

@@ -252,7 +252,48 @@ def _ler_edicao_rc5_400(copa: Copa, ed: EdicaoCopa):
     return jogos[:k] + [ida, volta] + jogos[k + 1:], tabelas
 
 
-_copa_rsssf.ler_edicao = _ler_edicao_rc5_400   # (o copa_rsssf.importar chama o ler_edicao do módulo)
+# RC5-459 (revisão de 30/12/2026): na ida e volta numa linha com a ida 0-0 ("Aragua FC  0-0 1-1 Centro Ítalo FC", venez08:1052)
+# a página só traz um colchete de autores, o da volta (a ida não teve gol), e o leitor comum o punha na ida. Os autores
+# passam para a volta (2007-0036/0037, 2007-0050/0051, 2008-0017/0024, 2008-0035/0042 e 2008-0037/0044): era um contorno
+# daqui, agora no código comum (copa_rsssf._autores_da_perna, parte 3 do parecer de 30/12/2026). E o jogo único Centro
+# Ítalo FC 0-0 Estrella Roja FC [4-1pen] (venez08:1025) levava como autores o título do bloco de baixo ("[two legs - 1
+# Division Teams v/s 1 Division Teams]"): sai.
+_CABECALHO_RC5_459 = {("2007", "venez08:1025"): "two legs - 1 Division Teams v/s 1 Division Teams"}
+# RC5-460 (revisão de 30/12/2026): Copa Venezuela 2012, Round 1 [Aug 29-Sep 12] (venez2013:597): a D-257 dá a ida no dia 29/08
+# e a volta no dia 12/09; a tabela da 1ª fase da Wikipédia em espanhol (coluna "Fecha", es_2012.txt; o leitor das datas da
+# Wikipédia não lê essa tabela) dá outro dia em 4 jogos. Pela D-245 fica o dia da fonte independente, com a nota do
+# intervalo. (texto da linha, volta?) -> dia da Wikipédia
+_DATAS_RC5_460 = {("venez2013:599", False): "2012-08-30",   # Estrella Roja 3-1 Deportivo Anzoátegui ("30-ago y 12-sep")
+                  ("venez2013:600", True): "2012-09-11",    # Real Esppor 1-1 Deportivo Metropolitano ("29-ago y 11-sep")
+                  ("venez2013:604", True): "2012-09-05",    # Caracas FC 5-2 Atlético Miranda ("29-ago y 5-sep")
+                  ("venez2013:608", False): "2012-08-30"}   # Guaraní 1-0 Portuguesa FC ("30-ago y 12-sep")
+
+
+def _ler_edicao_rc5_459(copa: Copa, ed: EdicaoCopa):
+    jogos, tabelas = _ler_edicao_rc5_400(copa, ed)
+    if copa.slug != SLUG:
+        return jogos, tabelas
+    for x in jogos:
+        if (cab := _CABECALHO_RC5_459.get((ed.temporada, x.texto))):
+            assert x.gols_texto == cab, f"RC5-459: a linha {x.texto} mudou"
+            x.gols_texto = ""
+    if ed.temporada == "2012":
+        achados = 0
+        for x in jogos:
+            dia = _DATAS_RC5_460.get((x.texto, bool(getattr(x, "volta", False))))
+            if not dia:
+                continue
+            assert x.data is None and x.data_entre == ("2012-08-29", "2012-09-12"), f"RC5-460: a linha {x.texto} mudou"
+            x.data_ordem = getattr(x, "data_ordem", None) or _copa_rsssf._d(x) or "9999"   # a ordem (e os ids) não mudam
+            x.data = dia
+            x.obs_corrige = rsssf_sul.nota_intervalo(x.data_entre).replace(
+                "(a página dá só o intervalo)", "(a página dá só o intervalo; dia da Wikipédia em espanhol)")
+            achados += 1
+        assert achados == len(_DATAS_RC5_460), f"RC5-460: {achados} de {len(_DATAS_RC5_460)} jogos achados"
+    return jogos, tabelas
+
+
+_copa_rsssf.ler_edicao = _ler_edicao_rc5_459   # (o copa_rsssf.importar chama o ler_edicao do módulo)
 
 COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linhas=linhas, clube=clube, clubes=CLUBES,
             autores=autores, campeoes_wiki=CAMPEOES_WIKI, fonte_pagina="https://www.rsssf.org/tablesv/{pagina}.html",

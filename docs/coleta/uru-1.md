@@ -112,7 +112,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 | 1994 | 13 | 159 (159) | 384 | 0 | 3 / 3 | Peñarol | RSSSF (uru94) |
 | 1995 | 13 | 161 (161) | 412 | 35 | 3 / 1 | Peñarol | RSSSF (uruhist) |
 | 1996 | 12 | 134 (134) | 310 | 0 | 3 / 2 | Peñarol | RSSSF (uruhist) |
-| 1997 | 13 | 137 (137) | 371 | 0 | 1 / 3 | Peñarol | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1997 | 12 | 137 (137) | 371 | 0 | 3 / 1 | Peñarol | RSSSF (uru97) |
 | 1998 | 12 | 132 (132) | 331 | 0 | 1 / 2 | Nacional | RSSSF (uru98) |
 | 1999 | 15 | 214 (214) | 617 | 601 | 3 / 0 | Peñarol | RSSSF (uru99) |
 | 2000 | 18 | 293 (292) | 926 | 907 | 1 / 2 | Nacional | RSSSF (uru00) |
@@ -125,12 +125,12 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 | 2006/07 | 16 | 245 (245) | 691 | 689 | 3 / 0 | Danubio | RSSSF (uru07) |
 | 2007/08 | 16 | 244 (243) | 726 | 718 | 3 / 0 | Defensor Sporting | RSSSF (uru08) |
 | 2008/09 | 16 | 233 (233) | 639 | 637 | 3 / 0 | Nacional | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2009/10 | 16 | 243 (243) | 711 | 705 | 3 / 0 | Peñarol | RSSSF (uru2010) |
+| 2009/10 | 16 | 243 (243) | 711 | 708 | 3 / 0 | Peñarol | RSSSF (uru2010) |
 | 2010/11 | 16 | 241 (241) | 668 | 663 | 3 / 0 | Nacional | RSSSF (uru2011) |
 | 2011/12 | 16 | 243 (242) | 665 | 665 | 3 / 0 | Nacional | RSSSF (uru2012) |
 | 2012/13 | 16 | 241 (241) | 633 | 633 | 3 / 0 | Peñarol | RSSSF (uru2013) |
 | 2013/14 | 16 | 246 (246) | 700 | 688 | 3 / 0 | Danubio | RSSSF (uru2014) |
-| 2014/15 | 16 | 241 (241) | 690 | 681 | 3 / 0 | Nacional | RSSSF (uru2015) |
+| 2014/15 | 16 | 241 (241) | 689 | 681 | 1 / 2 | Nacional | RSSSF (uru2015) |
 | 2015/16 | 16 | 241 (241) | 637 | 633 | 3 / 0 | Peñarol | RSSSF (uru2016) |
 | 2016 | 16 | 120 (120) | 289 | 286 | 1 / 0 | Nacional | RSSSF (uru2016a) |
 | 2017 | 16 | 304 (304) | 797 | 791 | 5 / 0 | Peñarol | RSSSF (uru2017) |
@@ -140,8 +140,8 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 | 2021 | 16 | 241 (241) | 608 | 605 | 3 / 0 | Peñarol | RSSSF (uru2021) |
 | 2022 | 16 | 300 (299) | 647 | 637 | 5 / 0 | Nacional | RSSSF (uru2022) |
 | 2023 | 16 | 301 (300) | 684 | 668 | 5 / 0 | Liverpool de Montevideo | RSSSF (uru2023) |
-| 2024 | 16 | 297 (297) | 723 | 718 | 5 / 0 | Peñarol | RSSSF (uru2024) |
-| 2025 | 16 | 300 (300) | 700 | 691 | 5 / 0 | Nacional | RSSSF (uru2025) |
+| 2024 | 16 | 297 (297) | 723 | 723 | 5 / 0 | Peñarol | RSSSF (uru2024) |
+| 2025 | 16 | 300 (300) | 700 | 695 | 5 / 0 | Nacional | RSSSF (uru2025) |
 
 ## Conferência e correções, edição a edição
 
@@ -629,13 +629,9 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 ### 1997
 
-- tabela publicada x jogos — uru97:144: Peñarol tabela [11, 7, 2, 2, 29, 15] jogos [11, 8, 2, 1, 31, 13] — a outra tabela publicada (uru97) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — uru97:144: Rampla Juniors tabela [11, 2, 3, 6, 12, 14] jogos [11, 1, 3, 7, 10, 16] — a outra tabela publicada (uru97) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — uru97:264: Peñarol tabela [22, 13, 5, 4, 51, 26] jogos [22, 14, 5, 3, 53, 24] — a outra tabela publicada (uru97) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — uru97:264: Rampla Juniors tabela [22, 6, 5, 11, 24, 32] jogos [22, 5, 5, 12, 22, 34] — a outra tabela publicada (uru97) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — uruhist:2490: Peñarol tabela [22, 13, 5, 4, 51, 24] jogos [22, 14, 5, 3, 53, 24] — a outra tabela publicada (uru97) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — uruhist:2490: Rampla Juniors tabela [22, 6, 5, 11, 22, 32] jogos [22, 5, 5, 12, 22, 34] — a outra tabela publicada (uru97) fecha com os jogos: o erro é desta tabela
-- 3º pela lista oficial: River Plate de Montevideo (a tabela o punha em 4º)
+- tabela publicada x jogos — uruhist:2490: Peñarol tabela [22, 13, 5, 4, 51, 24] jogos [22, 13, 5, 4, 51, 26] — a outra tabela publicada (uru97) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — uruhist:2490: Rampla Juniors tabela [22, 6, 5, 11, 22, 32] jogos [22, 6, 5, 11, 24, 32] — a outra tabela publicada (uru97) fecha com os jogos: o erro é desta tabela
+- corrigido — Peñarol x Rampla Juniors (1997-07-26): Peñarol x Rampla abandonado com 0-0 aos 48' e dado ao Rampla ("awarded 2-0 to Rampla"): Peñarol 0-2 Rampla (RC5-407)
 - decidido fora de campo — Peñarol Rampla Juniors (1997-07-26): abandoned at 0-0 in 48'; awarded 2-0 to Rampla
 
 ### 1998
@@ -675,12 +671,12 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 ### 2004
 
 - tabela publicada x jogos — uru04:849: Defensor Sporting tabela [27, 13, 10, 4, 43, 29] jogos [27, 13, 10, 4, 40, 26] — a outra tabela publicada (uru04) fecha com os jogos: o erro é desta tabela
-- abandonado/suspenso, sem valer — Danubio Cerro (2004-05-19): abandoned at 1-0 in 22' after
+- abandonado/suspenso, sem valer — Danubio Cerro (2004-05-19): abandoned at 1-0 in 22' after linesman was hit by stone
 
 ### 2005
 
 - torneio de transição para o calendário europeu; o Defensor não jogou a final e o título ficou com o Nacional
-- decidido fora de campo — Peñarol Miramar Misiones (2005-07-02): awarded 1-3; abandoned at 1-1
+- decidido fora de campo — Peñarol Miramar Misiones (2005-07-02): awarded 1-3; abandoned at 1-1 in 75' due to crowd trouble
 - não jogado — Defensor Sporting Nacional (2005-07-10)
 - não jogado — Nacional Defensor Sporting (2005-07-12)
 
@@ -689,9 +685,9 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 - ogol: 289 jogos casados (edição 37188 do ogol, 308 jogos)
 - ESPN: 288 jogos casados
 - tabela uru06:494 fora da conferência: "Annual Table 2005": soma o Torneo Especial 2005 e o Apertura 2005/06 (ano civil, para rebaixamento e vagas), não é tabela desta edição
-- decidido fora de campo — Peñarol Miramar Misiones (2005-09-11): awarded 0-2; abandoned at 2-1 in 82'
-- abandonado/suspenso, sem valer — Danubio Nacional (2005-12-10): abandoned at 2-3 in 44', ballboy was
-- decidido fora de campo — Deportivo Colonia River Plate de Montevideo (2006-03-05): awarded 0-2; originally 3-2, Colonia
+- decidido fora de campo — Peñarol Miramar Misiones (2005-09-11): awarded 0-2; abandoned at 2-1 in 82' due to fighting between police and Peñarol fans
+- abandonado/suspenso, sem valer — Danubio Nacional (2005-12-10): abandoned at 2-3 in 44', ballboy was hit by rocket
+- decidido fora de campo — Deportivo Colonia River Plate de Montevideo (2006-03-05): awarded 0-2; originally 3-2, Colonia fielded too many (4) foreigners
 - abandonado/suspenso, sem valer — Rocha FC Miramar Misiones (2006-06-10): abandoned at 1-2 in 49'
 
 ### 2006/07
@@ -717,8 +713,8 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 - ESPN: 240 jogos casados
 - vice pela lista oficial: Peñarol (a tabela o punha em 4º)
 - placar diferente no ogol — Tacuarembó x Miramar Misiones (2007-09-09): RSSSF 1-0, ogol 0-0; fica o da RSSSF
-- abandonado/suspenso, sem valer — Miramar Misiones Progreso (2007-08-19): abandoned at 1-0 in 83' due to crowd
-- decidido fora de campo — Defensor Sporting Liverpool de Montevideo (2008-03-23): awarded 3-5; originally 3-2;
+- abandonado/suspenso, sem valer — Miramar Misiones Progreso (2007-08-19): abandoned at 1-0 in 83' due to crowd trouble
+- decidido fora de campo — Defensor Sporting Liverpool de Montevideo (2008-03-23): awarded 3-5; originally 3-2; Defensor fielded ineligible player Rubbo
 
 ### 2008/09
 
@@ -746,8 +742,8 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 - data diferente no ogol — Liverpool de Montevideo x Montevideo Wanderers: RSSSF 2008-11-09, ogol 2008-11-02; fica a da RSSSF
 - data diferente no ogol — Nacional x Rampla Juniors: RSSSF 2008-11-08, ogol 2008-11-02; fica a da RSSSF
 - data diferente no ogol — Central Español x Tacuarembó: RSSSF 2008-11-08, ogol 2008-11-02; fica a da RSSSF
-- abandonado/suspenso, sem valer — Racing de Montevideo Peñarol (2009-03-01): abandoned at 0-0 in 46' due
-- decidido fora de campo — Rampla Juniors River Plate de Montevideo (2009-03-01): awarded 0-2; originally 2-1,
+- abandonado/suspenso, sem valer — Racing de Montevideo Peñarol (2009-03-01): abandoned at 0-0 in 46' due to unplayable pitch
+- decidido fora de campo — Rampla Juniors River Plate de Montevideo (2009-03-01): awarded 0-2; originally 2-1, Rampla used ineligible trainer Gustavo Cisneros
 - não jogado — Defensor Sporting Nacional (2009-07-18)
 
 ### 2009/10
@@ -765,7 +761,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 - ogol: 237 jogos casados (edição 25175 do ogol, 241 jogos)
 - ESPN: 239 jogos casados
 - data diferente no ogol — Fénix x Racing de Montevideo: RSSSF 2012-05-24, ogol 2012-05-16; fica a da RSSSF
-- W.O./pontos para o mandante — Danubio 1-1 Racing de Montevideo (2011-10-09): awarded 1-1 win to Danubio; Racing used
+- W.O./pontos para o mandante — Danubio 1-1 Racing de Montevideo (2011-10-09): awarded 1-1 win to Danubio; Racing used ineligible player
 - abandonado/suspenso, sem valer — Montevideo Wanderers Defensor Sporting (2011-10-15): abandoned at 0-2 in 62'
 - abandonado/suspenso, sem valer — Fénix Racing de Montevideo (2012-04-07): abandoned at 1-3 in 72' due to incidents
 
@@ -783,7 +779,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 - data diferente no ogol — Montevideo Wanderers x Liverpool de Montevideo: RSSSF 2013-08-24, ogol 2013-08-18; fica a da RSSSF
 - data diferente no ogol — Racing de Montevideo x Miramar Misiones: RSSSF 2013-08-24, ogol 2013-08-18; fica a da RSSSF
 - data diferente no ogol — Sud América x Fénix: RSSSF 2013-08-24, ogol 2013-08-18; fica a da RSSSF
-- abandonado/suspenso, sem valer — River Plate de Montevideo Cerro (2014-02-15): abandoned at 1-0 in 39' due to
+- abandonado/suspenso, sem valer — River Plate de Montevideo Cerro (2014-02-15): abandoned at 1-0 in 39' due to crowd trouble
 - abandonado/suspenso, sem valer — Juventud de Las Piedras Fénix (2014-03-30): abandoned at 1-1 in 33' due to bad weather
 - abandonado/suspenso, sem valer — Rentistas River Plate de Montevideo (2014-03-30): abandoned at 0-0 in 37' due to bad weather
 
@@ -791,7 +787,12 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 
 - ogol: 240 jogos casados (edição 70900 do ogol, 241 jogos)
 - ESPN: 240 jogos casados
-- decidido fora de campo — Cerro Peñarol (2015-02-14): awarded 0-3; abandoned at 0-3 in 83' due to crowd
+- tabela publicada x jogos — uru2015:378: Danubio tabela [15, 8, 2, 5, 17, 12] jogos [15, 9, 2, 4, 17, 12] — a outra tabela publicada (uru2015) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — uru2015:378: El Tanque Sisley tabela [15, 4, 4, 7, 17, 25] jogos [15, 3, 4, 8, 17, 25] — a outra tabela publicada (uru2015) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — uru2015:745: Danubio tabela [30, 13, 7, 10, 34, 32] jogos [30, 14, 7, 9, 34, 32] — a outra tabela publicada (uru2015) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — uru2015:745: El Tanque Sisley tabela [30, 10, 9, 11, 35, 43] jogos [30, 9, 9, 12, 35, 43] — a outra tabela publicada (uru2015) fecha com os jogos: o erro é desta tabela
+- decidido fora de campo — Cerro Peñarol (2015-02-14): awarded 0-3; abandoned at 0-3 in 83' due to crowd trouble
+- W.O./pontos para o visitante — El Tanque Sisley 1-0 Danubio (2015-05-31): points awarded to Danubio as El Tanque used player with expired contract; goal records are not affected
 
 ### 2015/16
 
@@ -810,7 +811,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 - artilheiro pela AUF: Maureen Franco 25; a es dá Cristian Palacios 29 (QU-008)
 - ogol: 297 jogos casados (edição 103310 do ogol, 298 jogos)
 - ESPN: 301 jogos casados
-- W.O./pontos para o visitante — Sud América 1-1 Danubio (2017-05-28): awarded 1-1 win to Danubio as suspended coach of
+- W.O./pontos para o visitante — Sud América 1-1 Danubio (2017-05-28): awarded 1-1 win to Danubio as suspended coach of Sud América entered the dressing room at half-time; goals stood
 - abandonado/suspenso, sem valer — El Tanque Sisley Liverpool de Montevideo (2017-09-10): abandoned at 0-3 in 65' due to bad weather
 - abandonado/suspenso, sem valer — Racing de Montevideo Boston River (2017-09-12): abandoned at 1-1 in 87' due to stone throwing
 
@@ -858,7 +859,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 - ogol: 297 jogos casados (edição 131573 do ogol, 298 jogos)
 - ESPN: 297 jogos casados
 - corrigido — Nacional x Liverpool de Montevideo (2020-02-01): Supercopa 2020 (01/02/2020) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
-- W.O./pontos para o mandante — Progreso 1-1 Cerro (2019-11-03): awarded 1-1 win to Progreso because Cerro
+- W.O./pontos para o mandante — Progreso 1-1 Cerro (2019-11-03): awarded 1-1 win to Progreso because Cerro fielded an ineligible player; goals stood
 
 ### 2020
 
@@ -867,15 +868,15 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 - ESPN: 300 jogos casados
 - corrigido — Nacional x Montevideo Wanderers (2021-05-02): Supercopa 2021 (02/05/2021) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
 - abandonado/suspenso, sem valer — Rentistas River Plate de Montevideo (2020-08-26): abandoned at 0-0 in 20' due to bad weather
-- W.O./pontos para o visitante — Fénix 1-1 River Plate de Montevideo (2021-01-17): awarded 1-1 win to River Plate; Fénix fielded
-- W.O./pontos para o mandante — Montevideo Wanderers 1-3 Progreso (2021-03-21): awarded 1-3 win to Wanderers; Progreso fielded
+- W.O./pontos para o visitante — Fénix 1-1 River Plate de Montevideo (2021-01-17): awarded 1-1 win to River Plate; Fénix fielded an ineligible player; goals stood
+- W.O./pontos para o mandante — Montevideo Wanderers 1-3 Progreso (2021-03-21): awarded 1-3 win to Wanderers; Progreso fielded an ineligible player; goals stood
 
 ### 2021
 
 - ogol: 241 jogos casados (edição 155076 do ogol, 241 jogos)
 - ESPN: 241 jogos casados
 - corrigido — Peñarol x Plaza Colonia (2022-01-30): Supercopa 2022 (30/01/2022) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
-- W.O./pontos para o visitante — Cerro Largo 1-1 Nacional (2021-09-11): originally 1-1, but awarded a win to Nacional
+- W.O./pontos para o visitante — Cerro Largo 1-1 Nacional (2021-09-11): originally 1-1, but awarded a win to Nacional (with goal records unchanged) due to the supposed presence of a suspended trainer of Cerro Largo
 
 ### 2022
 
@@ -884,8 +885,8 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 - corrigido — Nacional x Liverpool de Montevideo (2023-01-29): Supercopa 2023 (29/01/2023) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
 - abandonado/suspenso, sem valer — Nacional Liverpool de Montevideo (2022-02-20): abandoned at 0-0 in 32' due to unplayable pitch
 - W.O./pontos para o visitante — Cerrito 2-1 Rentistas (2022-03-11): win awarded to Rentistas; goal records unchanged
-- abandonado/suspenso, sem valer — Peñarol Rentistas (2022-07-20): abandoned at 0-0 at half-time due
-- W.O./pontos para o mandante — Boston River 2-1 Peñarol (2022-10-12): win awarded to Boston River; abandoned at 2-1 in
+- abandonado/suspenso, sem valer — Peñarol Rentistas (2022-07-20): abandoned at 0-0 at half-time due to power cut
+- W.O./pontos para o mandante — Boston River 2-1 Peñarol (2022-10-12): win awarded to Boston River; abandoned at 2-1 in 87' due to crowd trouble; goal records unchanged
 
 ### 2023
 
@@ -893,7 +894,7 @@ Gerado por `python coleta/uru-1/importar.py`. Pacote em `data/coleta/uru-1/pacot
 - ogol: 299 jogos casados (edição 171854 do ogol, 300 jogos)
 - ESPN: 299 jogos casados
 - corrigido — Liverpool de Montevideo x Defensor Sporting (2024-01-31): Supercopa 2024 (31/01/2024) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
-- W.O./pontos para o visitante — La Luz 1-1 Montevideo City Torque (2023-02-27): awarded win to Torque as La Luz fielded
+- W.O./pontos para o visitante — La Luz 1-1 Montevideo City Torque (2023-02-27): awarded win to Torque as La Luz fielded ineligible player; goal records unchanged
 - abandonado/suspenso, sem valer — Racing de Montevideo Plaza Colonia (2023-04-30): abandoned at 1-0 in 31'
 
 ### 2024

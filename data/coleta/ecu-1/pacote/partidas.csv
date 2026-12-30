@@ -7405,7 +7405,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0069,1998,Apertura,,12,1998-05-09,,Aucas,Técnico Universitario,3,0,,,,,,,RSSSF,rsssf:ecua98:126,,
 1998-0070,1998,Apertura,,12,1998-05-09,,Olmedo,El Nacional,0,0,4,3,,,,,RSSSF,rsssf:ecua98:127,,4-3 pen
 1998-0071,1998,Apertura,,12,1998-05-09,,Panamá,LDU de Quito,0,1,,,,,,,RSSSF,rsssf:ecua98:128,,
-1998-0072,1998,Apertura,,12,1998-05-09,,Delfín,Barcelona de Guayaquil,1,2,,,,,,,RSSSF,rsssf:ecua98:129,,abandoned due to pitch invasion at 1-2 in 81';
+1998-0072,1998,Apertura,,12,1998-05-09,,Delfín,Barcelona de Guayaquil,1,2,,,,,,,RSSSF,rsssf:ecua98:129,,suspenso em 09/05/1998 (aos 81') e completado em 16/05/1998
 1998-0073,1998,Apertura,,13,,,LDU de Quito,El Nacional,1,0,,,,,,,RSSSF,rsssf:ecua98:132,,data entre 15/05/1998 e 17/05/1998 (a página dá só o intervalo)
 1998-0074,1998,Apertura,,13,,,Deportivo Cuenca,Deportivo Quito,0,0,4,5,,,,,RSSSF,rsssf:ecua98:133,,4-5 pen; data entre 15/05/1998 e 17/05/1998 (a página dá só o intervalo)
 1998-0075,1998,Apertura,,13,,,Espoli,Barcelona de Guayaquil,2,1,,,,,,,RSSSF,rsssf:ecua98:134,,data entre 15/05/1998 e 17/05/1998 (a página dá só o intervalo)
@@ -11459,7 +11459,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0121,2015,Primeira fase,,21,2015-07-03,19:30,Guayaquil City,Barcelona de Guayaquil,2,1,,,,Modelo Alberto Spencer Herrera,,,RSSSF,rsssf:ecua2015:261 espn:413753,,
 2015-0122,2015,Primeira fase,,21,2015-07-04,12:00,Universidad Católica de Quito,Deportivo Cuenca,1,1,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2015:263 espn:413754,,
 2015-0123,2015,Primeira fase,,21,2015-07-04,18:30,LDU de Quito,Aucas,1,0,,,,Rodrigo Paz Delgado,Quito,,RSSSF,rsssf:ecua2015:264 espn:413752,,
-2015-0124,2015,Primeira fase,,21,2015-07-04,13:00,LDU de Loja,El Nacional,0,3,,,awd,Estadio Reina del Cisne,Loja,,RSSSF,rsssf:ecua2015:265 espn:413755,,decidido fora de campo; awarded 0-3; match not played as
+2015-0124,2015,Primeira fase,,21,2015-07-04,13:00,LDU de Loja,El Nacional,0,3,,,awd,Estadio Reina del Cisne,Loja,,RSSSF,rsssf:ecua2015:265 espn:413755,,decidido fora de campo; awarded 0-3; match not played as LDU failed to pay fees
 2015-0125,2015,Primeira fase,,21,2015-07-05,11:30,Deportivo Quito,Independiente del Valle,3,2,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2015:267 espn:413757,,
 2015-0126,2015,Primeira fase,,21,2015-07-05,11:30,Mushuc Runa,Emelec,1,3,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2015:268 espn:413756,,
 2015-0127,2015,Primeira fase,,22,2015-07-10,20:00,Deportivo Cuenca,Mushuc Runa,0,2,,,,Banco del Austro Alejandro Serrano Aguil,Cuenca,,RSSSF,rsssf:ecua2015:272 espn:413749,,
@@ -11574,8 +11574,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2015-0236,2015,Segunda fase,,18,2015-11-21,19:00,Universidad Católica de Quito,Independiente del Valle,2,1,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2015:505 espn:427738,,
 2015-0237,2015,Segunda fase,,18,2015-11-22,11:30,LDU de Quito,Aucas,0,2,,,,Rodrigo Paz Delgado,Quito,,RSSSF,rsssf:ecua2015:507 espn:427735,,
 2015-0238,2015,Segunda fase,,18,2015-11-22,11:30,Mushuc Runa,Emelec,2,2,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2015:508 espn:427737,,
-2015-0239,2015,Segunda fase,,18,2015-11-22,11:30,Deportivo Quito,Guayaquil City,0,3,,,awd,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2015:509 espn:427740,,decidido fora de campo; awarded 0-3; Dep. Quito suspended
-2015-0240,2015,Segunda fase,,18,2015-11-22,16:30,Barcelona de Guayaquil,El Nacional,3,0,,,,Estadio Banco Pichincha,Quito,,RSSSF,rsssf:ecua2015:510 espn:427736,,for failing to pay match fees]
+2015-0239,2015,Segunda fase,,18,2015-11-22,11:30,Deportivo Quito,Guayaquil City,0,3,,,awd,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2015:509 espn:427740,,decidido fora de campo; awarded 0-3; Dep. Quito suspended for failing to pay match fees
+2015-0240,2015,Segunda fase,,18,2015-11-22,16:30,Barcelona de Guayaquil,El Nacional,3,0,,,,Estadio Banco Pichincha,Quito,,RSSSF,rsssf:ecua2015:510 espn:427736,,
 2015-0241,2015,Segunda fase,,19,2015-11-27,19:00,Universidad Católica de Quito,Mushuc Runa,1,1,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2015:514 espn:427734,,
 2015-0242,2015,Segunda fase,,19,2015-11-28,17:00,Independiente del Valle,Barcelona de Guayaquil,3,3,,,,Estadio Rumiñahui,Sangolqui,,RSSSF,rsssf:ecua2015:516 espn:427730,,
 2015-0243,2015,Segunda fase,,19,2015-11-28,19:00,Guayaquil City,Aucas,1,0,,,,Estadio Christian Benítez Betancourt,Quito,,RSSSF,rsssf:ecua2015:517 espn:427729,,
@@ -12484,7 +12484,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0084,2019,Primeira fase,,11,2019-04-27,18:30,Aucas,Barcelona de Guayaquil,3,4,,,,Estadio Cooprogreso Gonzalo Pozo Ripalda,Quito,,RSSSF,rsssf:ecua2019:194 espn:532495,,
 2019-0085,2019,Primeira fase,,11,2019-04-28,14:00,Mushuc Runa,LDU de Quito,0,4,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2019:196 espn:532497,,
 2019-0086,2019,Primeira fase,,11,2019-04-28,16:15,Guayaquil City,Técnico Universitario,3,1,,,,Estadio Christian Benítez Betancourt,Quito,,RSSSF,rsssf:ecua2019:197 espn:532500,,
-2019-0087,2019,Primeira fase,,11,2019-04-28,18:30,Emelec,América de Quito,3,0,,,awd,Estadio George Capwell Banco del Austro,Quito,,RSSSF,rsssf:ecua2019:198 espn:532494,,"decidido fora de campo; awarded 3-0; originally 0-0, América fielded"
+2019-0087,2019,Primeira fase,,11,2019-04-28,18:30,Emelec,América de Quito,3,0,,,awd,Estadio George Capwell Banco del Austro,Quito,,RSSSF,rsssf:ecua2019:198 espn:532494,,"decidido fora de campo; awarded 3-0; originally 0-0, América fielded suspended player"
 2019-0088,2019,Primeira fase,,11,2019-04-29,19:15,Delfín,Macará,1,1,,,,Estadio Jocay,Manta,,RSSSF,rsssf:ecua2019:200 espn:532498,,
 2019-0089,2019,Primeira fase,,12,2019-05-03,19:15,Macará,Aucas,3,0,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2019:204 espn:532486,,
 2019-0090,2019,Primeira fase,,12,2019-05-04,15:00,Olmedo,Emelec,3,1,,,,Estadio Fernando Guerrero Guerrero,Riobamba,,RSSSF,rsssf:ecua2019:206 espn:532490,,
@@ -12549,7 +12549,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0149,2019,Primeira fase,,19,2019-07-28,14:00,Fuerza Amarilla,Universidad Católica de Quito,1,2,,,,9 de Mayo,Machala,,RSSSF,rsssf:ecua2019:330 espn:532437,,
 2019-0150,2019,Primeira fase,,19,2019-07-28,16:15,Barcelona de Guayaquil,Independiente del Valle,4,1,,,,Estadio Banco Pichincha,Quito,,RSSSF,rsssf:ecua2019:331 espn:532433,,
 2019-0151,2019,Primeira fase,,19,2019-07-28,18:30,Macará,Olmedo,1,1,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2019:332 espn:532436,,
-2019-0152,2019,Primeira fase,,19,2019-07-29,19:15,América de Quito,Deportivo Cuenca,3,0,,,awd,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2019:334 espn:532431,,decidido fora de campo; awarded 3-0; Cuenca were suspended
+2019-0152,2019,Primeira fase,,19,2019-07-29,19:15,América de Quito,Deportivo Cuenca,3,0,,,awd,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2019:334 espn:532431,,decidido fora de campo; awarded 3-0; Cuenca were suspended because of unpaid debts
 2019-0153,2019,Primeira fase,,20,2019-08-02,20:00,Deportivo Cuenca,El Nacional,2,2,,,,Banco del Austro Alejandro Serrano Aguil,Cuenca,,RSSSF,rsssf:ecua2019:338 espn:532425,,
 2019-0154,2019,Primeira fase,,20,2019-08-03,11:00,América de Quito,Independiente del Valle,1,1,,,,"Estadio Olímpico Guillermo ""Zambo"" Albornoz",Cambaye,,RSSSF,rsssf:ecua2019:340 espn:532427,,
 2019-0155,2019,Primeira fase,,20,2019-08-03,13:15,Mushuc Runa,Aucas,1,2,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2019:341 espn:532422,,
@@ -12764,8 +12764,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0110,2020,Primeira fase,,14,2020-09-27,15:30,Delfín,Universidad Católica de Quito,0,0,,,,Estadio Jocay,Manta,,RSSSF,rsssf:ecua2020:226 espn:562360,,
 2020-0111,2020,Primeira fase,,14,2020-09-27,18:00,Emelec,Deportivo Cuenca,2,0,,,,Estadio George Capwell Banco del Austro,Quito,,RSSSF,rsssf:ecua2020:227 espn:562352,,
 2020-0112,2020,Primeira fase,,14,2020-09-28,18:15,LDU de Portoviejo,Macará,2,2,,,,Estadio Reales Tamarindos,Portoviejo,,RSSSF,rsssf:ecua2020:229 espn:568596,,
-2020-0113,2020,Primeira fase,,15,2020-10-02,16:30,Deportivo Cuenca,Olmedo,0,3,,,awd,Banco del Austro Alejandro Serrano Aguil,Cuenca,,RSSSF,rsssf:ecua2020:233 espn:562359,,decidido fora de campo; awarded 0-3; Cuenca suspended
-2020-0114,2020,Primeira fase,,15,2020-10-02,19:00,Aucas,LDU de Portoviejo,4,1,,,,Estadio Cooprogreso Gonzalo Pozo Ripalda,Quito,,RSSSF,rsssf:ecua2020:234 espn:568585,,for financial reasons]
+2020-0113,2020,Primeira fase,,15,2020-10-02,16:30,Deportivo Cuenca,Olmedo,0,3,,,awd,Banco del Austro Alejandro Serrano Aguil,Cuenca,,RSSSF,rsssf:ecua2020:233 espn:562359,,decidido fora de campo; awarded 0-3; Cuenca suspended for financial reasons
+2020-0114,2020,Primeira fase,,15,2020-10-02,19:00,Aucas,LDU de Portoviejo,4,1,,,,Estadio Cooprogreso Gonzalo Pozo Ripalda,Quito,,RSSSF,rsssf:ecua2020:234 espn:568585,,
 2020-0115,2020,Primeira fase,,15,2020-10-03,15:30,Orense,Independiente del Valle,1,3,,,,9 de Mayo,Machala,,RSSSF,rsssf:ecua2020:236 espn:568586,,
 2020-0116,2020,Primeira fase,,15,2020-10-03,15:30,LDU de Quito,Mushuc Runa,2,0,,,,Rodrigo Paz Delgado,Quito,,RSSSF,rsssf:ecua2020:237 espn:562400,,
 2020-0117,2020,Primeira fase,,15,2020-10-03,18:30,Barcelona de Guayaquil,El Nacional,0,0,,,,Estadio Banco Pichincha,Quito,,RSSSF,rsssf:ecua2020:238 espn:562392,,
@@ -12848,8 +12848,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0194,2020,Segunda fase,,10,2020-11-27,19:00,Mushuc Runa,Emelec,2,3,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2020:406 espn:562289,,
 2020-0195,2020,Segunda fase,,10,2020-11-28,15:30,Técnico Universitario,Deportivo Cuenca,1,1,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2020:408 espn:562288,,
 2020-0196,2020,Segunda fase,,10,2020-11-28,18:00,Delfín,Independiente del Valle,1,0,,,,Estadio Jocay,Manta,,RSSSF,rsssf:ecua2020:409 espn:568559,,
-2020-0197,2020,Segunda fase,,10,2020-11-29,20:30,El Nacional,Guayaquil City,0,3,,,awd,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2020:411 espn:562290,,"decidido fora de campo; awarded 0-3, Nacional suspended"
-2020-0198,2020,Segunda fase,,10,2020-11-29,13:00,Aucas,Orense,4,1,,,,Estadio Cooprogreso Gonzalo Pozo Ripalda,Quito,,RSSSF,rsssf:ecua2020:412 espn:568561,,for failure to pay debts]
+2020-0197,2020,Segunda fase,,10,2020-11-29,20:30,El Nacional,Guayaquil City,0,3,,,awd,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2020:411 espn:562290,,"decidido fora de campo; awarded 0-3, Nacional suspended for failure to pay debts"
+2020-0198,2020,Segunda fase,,10,2020-11-29,13:00,Aucas,Orense,4,1,,,,Estadio Cooprogreso Gonzalo Pozo Ripalda,Quito,,RSSSF,rsssf:ecua2020:412 espn:568561,,
 2020-0199,2020,Segunda fase,,10,2020-11-29,15:30,LDU de Portoviejo,Universidad Católica de Quito,2,1,,,,Estadio Reales Tamarindos,Portoviejo,,RSSSF,rsssf:ecua2020:413 espn:568562,,
 2020-0200,2020,Segunda fase,,10,2020-11-29,18:00,Barcelona de Guayaquil,Macará,3,0,,,,Estadio Banco Pichincha,Quito,,RSSSF,rsssf:ecua2020:414 espn:568560,,
 2020-0201,2020,Segunda fase,,11,2020-12-04,16:30,Olmedo,Técnico Universitario,0,0,,,,Estadio Fernando Guerrero Guerrero,Riobamba,,RSSSF,rsssf:ecua2020:418 espn:562287,,
@@ -13141,9 +13141,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0003,2022,Primeira fase,,1,2022-02-19,17:30,LDU de Quito,Gualaceo,1,0,,,,Rodrigo Paz Delgado,Quito,,RSSSF,rsssf:ecua2022:49 espn:629148,,
 2022-0004,2022,Primeira fase,,1,2022-02-19,20:00,Delfín,Barcelona de Guayaquil,0,1,,,,Estadio Jocay,Manta,,RSSSF,rsssf:ecua2022:50 espn:629146,,
 2022-0005,2022,Primeira fase,,1,2022-02-20,14:00,Orense,Aucas,1,1,,,,9 de Mayo,Machala,,RSSSF,rsssf:ecua2022:52 espn:629145,,
-2022-0006,2022,Primeira fase,,1,2022-02-20,16:30,Guayaquil City,Deportivo Cuenca,3,0,,,awd,Estadio Christian Benítez Betancourt,Quito,,RSSSF,rsssf:ecua2022:53 espn:629147,,decidido fora de campo; awarded 3-0; abandoned at 2-0
-2022-0007,2022,Primeira fase,,1,2022-02-20,19:00,Cumbayá,Independiente del Valle,0,1,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2022:54 espn:629149,,in 25' when Cuenca had only 6
-2022-0008,2022,Primeira fase,,1,2022-02-21,19:00,Técnico Universitario,9 de Octubre,2,1,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2022:56 espn:629151,,the match with 7)]
+2022-0006,2022,Primeira fase,,1,2022-02-20,16:30,Guayaquil City,Deportivo Cuenca,3,0,,,awd,Estadio Christian Benítez Betancourt,Quito,,RSSSF,rsssf:ecua2022:53 espn:629147,,decidido fora de campo; awarded 3-0; abandoned at 2-0 in 25' when Cuenca had only 6 players left (having started the match with 7)
+2022-0007,2022,Primeira fase,,1,2022-02-20,19:00,Cumbayá,Independiente del Valle,0,1,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2022:54 espn:629149,,
+2022-0008,2022,Primeira fase,,1,2022-02-21,19:00,Técnico Universitario,9 de Octubre,2,1,,,,Estadio Universidad Indoamérica Bellavista,Ambato,,RSSSF,rsssf:ecua2022:56 espn:629151,,
 2022-0009,2022,Primeira fase,,2,2022-02-25,19:00,Deportivo Cuenca,LDU de Quito,2,0,,,,Banco del Austro Alejandro Serrano Aguil,Cuenca,,RSSSF,rsssf:ecua2022:60 espn:629141,,
 2022-0010,2022,Primeira fase,,2,2022-02-26,15:00,Aucas,Delfín,3,0,,,,Estadio Cooprogreso Gonzalo Pozo Ripalda,Quito,,RSSSF,rsssf:ecua2022:62 espn:629138,,
 2022-0011,2022,Primeira fase,,2,2022-02-26,17:30,Universidad Católica de Quito,Guayaquil City,1,1,,,,Estadio Olímpico Atahualpa,Quito,,RSSSF,rsssf:ecua2022:63 espn:629140,,

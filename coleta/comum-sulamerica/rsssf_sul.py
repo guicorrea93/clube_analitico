@@ -553,6 +553,57 @@ def _continuacao(linhas: list[str], i: int) -> list[str]:
     return []
 
 
+_ABRE_NOTA = re.compile(r"\s(?:\d{1,2}\s*[-x]\s*\d{1,2}|awd|w/o|o/w|n/p)\s", re.I)
+
+
+def _colchete_aberto(l: str) -> int | None:
+    """Coluna (com as tabulações expandidas) do "[" que fica aberto no fim da linha, ou None."""
+    e = l.expandtabs(8)
+    prof, col = 0, None
+    for n, ch in enumerate(e):
+        if ch == "[":
+            if prof == 0:
+                col = n
+            prof += 1
+        elif ch == "]" and prof:
+            prof -= 1
+    return col if prof else None
+
+
+def nota_em_coluna(linhas: list[str]) -> list[str]:
+    """RC5-465 (30/12/2026): a nota que a página quebra em várias linhas na coluna da direita, ao lado dos jogos (ou dos
+    autores) de baixo ("Rangers 0-1 A. Italiano [abandoned at 0-0 in 50'; finished" / "Dep. Concepcion 1-0 Dep. Temuco
+    Aug 20 at neutral venue behind" / "Coquimbo 2-1 Palestino   closed doors]", chile98; o mesmo no chile01, chile03,
+    bol07, peru08, peru2017) volta inteira para o jogo que abriu o "[", e as linhas de baixo ficam só com o jogo ou os
+    autores. O pedaço da direita é o texto que começa perto da coluna do "[" (até 3 antes), depois de 2 espaços ou mais, e
+    não abre outro colchete; sem ele, ou com linha vazia, a nota fica como está. Antes, cada pedaço ia como nota do jogo
+    da sua linha (cerca de 20 jogos) e o suspenso ficava sem a nota da D-259. Cada linha continua no seu lugar (os números
+    de linha não mudam). Como o nota_em_coluna do leitor comum do Brasil (coleta/comum/rsssf.py)."""
+    saida = list(linhas)
+    aberta, col, n_cont = None, 0, 0   # linha de jogo com a nota aberta, coluna do "[", linhas juntadas
+    for i, l in enumerate(saida):
+        if aberta is not None:
+            e = l.expandtabs(8).rstrip()
+            m = None
+            for mm in re.finditer(r"(?:^|\s{2,})(?=\S)", e):
+                ini = mm.end()
+                if ini >= max(col - 3, 1):
+                    m = ini
+                    break
+            dir_ = e[m:] if m is not None else ""
+            if e.strip() and dir_ and not dir_.startswith("[") and not _ABRE_NOTA.search(" " + dir_ + " ") and n_cont < 4:
+                saida[aberta] = saida[aberta].rstrip() + " " + dir_
+                saida[i] = e[:m].rstrip()
+                n_cont += 1
+                if _colchete_aberto(saida[aberta]) is None:
+                    aberta = None
+                continue
+            aberta = None
+        if _ABRE_NOTA.search(l) and l.strip() and not l.strip().startswith("[") and (c := _colchete_aberto(l)) is not None:
+            aberta, col, n_cont = i, c, 0
+    return saida
+
+
 def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list[tuple[str, str]] | None = None,
         ignorar: list[str] | None = None, por_mes: bool = True, data_por_fase: bool = False,
         sem_data_intervalo: bool = False) -> tuple[list[Jogo], list[Tabela]]:
@@ -568,6 +619,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     e o importador tira a data na saída quando nenhuma outra fonte deu uma (ver o importar.py de cada liga)."""
     so_tabelas = ano_fim is None and fases is None or _chamada_so_tabelas()
     ano_fim = ano_fim or ano_ini
+    linhas = nota_em_coluna(linhas)   # RC5-465: a nota da coluna da direita volta para o jogo que a abriu
     jogos: list[Jogo] = []
     tabelas: list[Tabela] = []
     linhas_tab: set[int] = set()            # linhas lidas como linha de tabela
@@ -1042,6 +1094,11 @@ def sem_suspensao(nota: str) -> str:
     da continuação sai, a partir da palavra (fica o que vem antes: "at Atlanta Suspended in 43'" -> "at Atlanta")."""
     partes = []
     for p in re.split(r"\s*(?:;|\]\s*\[)\s*", nota or ""):
+        # (a punição escrita junto, "..., remaining 5m on Aug 3 at Juan Pasquale, Riestra 20 points deducted in next
+        # season", arg-3 2016/17; RC5-421, 30/12/2026): fica, em português
+        if (md := re.search(r",\s*([A-Z][\w .'-]+?)\s+(\d+)\s+points?\s+deducted\s+in\s+(?:the\s+)?next\s+season", p)):
+            partes.append(f"{md.group(1)} com {md.group(2)} pontos a menos na temporada seguinte")
+            p = p[:md.start()]
         if (m := _FALA_SUSPENSAO.search(p)):
             p = p[:m.start()]
         p = p.strip(" ,.;:()[]")
@@ -1189,7 +1246,10 @@ def oficial(j: Jogo) -> None:
         return
     # "JVC FC awd Paladín 'S' [awarded to Paladín 'S']", "[awarded to Pasto, originally 1-1]": vitória dada sem placar
     # (ECU3-011, 24/12/2026); o "originally 1-1" é o placar de campo, não o dado (antes virava o placar oficial)
-    m = re.search(r"awarded to\s+([^,;\]\d][^,;\]]*?)\s*(?:[,;]|$)", j.nota, re.I)
+    # (RC5-465, 30/12/2026: com a nota inteira, o motivo vem junto, "awarded to Santa Cruz because Franklin Añez ...": o
+    # nome para antes de "because", "as", "since"...)
+    m = re.search(r"awarded to\s+([^,;\]\d][^,;\]]*?)\s*(?:[,;(]|\s(?:because|as|since|due|after|for|when|but|who)\b|$)",
+                  j.nota, re.I)
     # (não vale "a penalty awarded to X", "penalty kick was awarded to", "titles were awarded to", "remaining matches were
     # awarded to", "second leg was awarded to": não é o resultado deste jogo)
     if m and re.search(r"(penalt|kick|title|remaining|subsequent|leg)\w*\s+(?:\w+\s+){0,2}$", j.nota[:m.start()], re.I):

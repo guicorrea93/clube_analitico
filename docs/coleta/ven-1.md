@@ -494,8 +494,8 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 
 ### 1993/94
 
-- W.O./pontos para o visitante — CS Marítimo Atlético Zamora (s/d): awarded to Zamora, suspended due to
-- W.O./pontos para o mandante — Mineros de Guayana Llaneros de Guanare (s/d): awarded to Mineros, suspended due to
+- W.O./pontos para o visitante — CS Marítimo Atlético Zamora (s/d): awarded to Zamora, suspended due to absence police
+- W.O./pontos para o mandante — Mineros de Guayana Llaneros de Guanare (s/d): awarded to Mineros, suspended due to coach accident
 
 ### 1994/95
 
@@ -585,7 +585,7 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 ### 2005/06
 
 - ESPN: 172 jogos casados
-- abandonado/suspenso, sem valer — Carabobo FC Aragua FC (2005-12-18): abandoned at 2-0 in 64'
+- abandonado/suspenso, sem valer — Carabobo FC Aragua FC (2005-12-18): abandoned at 2-0 in 64' due to insufficient light
 
 ### 2006/07
 
@@ -596,7 +596,7 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 - ESPN: 308 jogos casados
 - tabela publicada x jogos — venez08:902: Monagas SC tabela [34, 11, 6, 17, 45, 52] jogos [34, 11, 6, 17, 46, 52] — a outra tabela publicada (venez08) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — venez08:902: Estudiantes de Mérida tabela [34, 9, 11, 14, 39, 53] jogos [34, 9, 11, 14, 39, 54] — a outra tabela publicada (venez08) fecha com os jogos: o erro é desta tabela
-- decidido fora de campo — Monagas SC Caracas FC (2007-11-10): awarded 0-3; originally 1-0,
+- decidido fora de campo — Monagas SC Caracas FC (2007-11-10): awarded 0-3; originally 1-0, Monagas used ineligible player
 
 ### 2008/09
 
@@ -656,32 +656,32 @@ Gerado por `python coleta/ven-1/importar.py`. Pacote em `data/coleta/ven-1/pacot
 ### 2016
 
 - ESPN: 410 jogos casados
-- decidido fora de campo — Deportivo Italia Portuguesa FC (2016-05-04): awarded 0-3; not played due to
+- decidido fora de campo — Deportivo Italia Portuguesa FC (2016-05-04): awarded 0-3; not played due to insufficient policemen present
 
 ### 2017
 
 - ESPN: 336 jogos casados
-- decidido fora de campo — Atlético Venezuela Mineros de Guayana (2017-04-23): awarded 3-0; originally 2-1,
-- decidido fora de campo — Mineros de Guayana Portuguesa FC (2017-04-26): awarded 0-3; originally 1-0,
-- decidido fora de campo — Zulia FC Deportivo Táchira (2017-05-19): awarded 0-3; originally 2-0,
+- decidido fora de campo — Atlético Venezuela Mineros de Guayana (2017-04-23): awarded 3-0; originally 2-1, Mineros fielded ineligible player
+- decidido fora de campo — Mineros de Guayana Portuguesa FC (2017-04-26): awarded 0-3; originally 1-0, Mineros fielded ineligible player
+- decidido fora de campo — Zulia FC Deportivo Táchira (2017-05-19): awarded 0-3; originally 2-0, Zulia fielded 4 foreign players
 
 ### 2018
 
 - ESPN: 336 jogos casados
-- abandonado/suspenso, sem valer — Atlético Venezuela Trujillanos (2018-10-17): abandoned at 1-0 at half-time
+- abandonado/suspenso, sem valer — Atlético Venezuela Trujillanos (2018-10-17): abandoned at 1-0 at half-time due to heavy rain
 
 ### 2019
 
 - ESPN: 391 jogos casados
-- decidido fora de campo — Trujillanos Mineros de Guayana (2019-03-20): awarded 0-3; not played because
-- decidido fora de campo — Caracas FC Deportivo Lara (2019-07-28): awarded 0-3; abandoned at 1-1
-- decidido fora de campo — Portuguesa FC Academia Puerto Cabello (2019-09-28): awarded 0-3, originally 0-0; Portuguesa
+- decidido fora de campo — Trujillanos Mineros de Guayana (2019-03-20): awarded 0-3; not played because of absence police
+- decidido fora de campo — Caracas FC Deportivo Lara (2019-07-28): awarded 0-3; abandoned at 1-1 due to crowd trouble
+- decidido fora de campo — Portuguesa FC Academia Puerto Cabello (2019-09-28): awarded 0-3, originally 0-0; Portuguesa fielded ineligible player
 
 ### 2020
 
 - três fases (RC5-030, 11/12/2026): o Torneo Apertura, anulado pela pandemia em maio (os 54 jogos ficam, como na RSSSF, que dá a tabela do abandono; contam na campanha do ano), a fase de grupos do recomeço (Grupo A em Carabobo, Grupo B em Barinas), o jogo do 3º lugar e a final (La Guaira 2-0 Táchira). Na revisão de 03/12 os grupos e a final tinham virado "Apertura" e "Final do Apertura" (o título do torneio não fechava).
 - ESPN: 183 jogos casados
-- abandonado/suspenso, sem valer — Aragua FC Caracas FC (2020-12-07): abandoned at 0-0 in 74' due
+- abandonado/suspenso, sem valer — Aragua FC Caracas FC (2020-12-07): abandoned at 0-0 in 74' due to power cut
 
 ### 2021
 

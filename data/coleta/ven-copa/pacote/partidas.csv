@@ -512,7 +512,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0018,2007,Segunda fase,,,2007-09-09,,Atlético PDVSA Gas,Deportivo Anzoátegui,0,5,,,,,,,RSSSF,rsssf:venez08:1018,,
 2007-0019,2007,Segunda fase,,,2007-09-09,,Yaracuyanos,Aragua FC,1,2,,,,,,,RSSSF,rsssf:venez08:1021,,com prorrogação (0-0 no tempo normal)
 2007-0020,2007,Segunda fase,,,2007-09-09,,Unión Atlético Trujillo,Trujillanos,0,3,,,,,,,RSSSF,rsssf:venez08:1023,,
-2007-0021,2007,Segunda fase,,,2007-09-09,,SD Centro Ítalo,Estrella Roja,0,0,4,1,,,,,RSSSF,rsssf:venez08:1025,two legs - 1 Division Teams v/s 1 Division Teams,
+2007-0021,2007,Segunda fase,,,2007-09-09,,SD Centro Ítalo,Estrella Roja,0,0,4,1,,,,,RSSSF,rsssf:venez08:1025,,
 2007-0022,2007,Segunda fase,,,2007-09-09,,Llaneros de Guanare,Zamora FC,1,2,,,,,,,RSSSF,rsssf:venez08:1028,,
 2007-0023,2007,Segunda fase,,,2007-09-09,,Atlético El Vigía,Estudiantes de Mérida,3,0,,,,,,,RSSSF,rsssf:venez08:1031,,
 2007-0024,2007,Segunda fase,,,2007-09-12,,Zamora FC,Llaneros de Guanare,1,2,4,2,,,,,RSSSF,rsssf:venez08:1028,,1st leg in Barinas
@@ -527,7 +527,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0033,2007,Terceira fase,,,2007-09-26,,Caracas FC,Carabobo FC,2,0,,,,,,,RSSSF,rsssf:venez08:1046,,
 2007-0034,2007,Terceira fase,,,2007-09-19,,Unión Atlético Maracaibo,Atlético Turén,2,1,,,,,,,RSSSF,rsssf:venez08:1049,,
 2007-0035,2007,Terceira fase,,,2007-09-26,,Atlético Turén,Unión Atlético Maracaibo,0,1,,,,,,,RSSSF,rsssf:venez08:1049,,
-2007-0036,2007,Terceira fase,,,2007-09-19,,Aragua FC,SD Centro Ítalo,0,0,,,,,,,RSSSF,rsssf:venez08:1052,Ricardo Ettari 42; José Rondón 76,
+2007-0036,2007,Terceira fase,,,2007-09-19,,Aragua FC,SD Centro Ítalo,0,0,,,,,,,RSSSF,rsssf:venez08:1052,,
 2007-0037,2007,Terceira fase,,,2007-09-26,,SD Centro Ítalo,Aragua FC,1,1,,,,,,,RSSSF,rsssf:venez08:1052,,
 2007-0038,2007,Terceira fase,,,2007-09-19,,Trujillanos,Zamora FC,1,3,,,,,,,RSSSF,rsssf:venez08:1054,,
 2007-0039,2007,Terceira fase,,,2007-09-26,,Zamora FC,Trujillanos,4,0,,,,,,,RSSSF,rsssf:venez08:1054,,
@@ -541,7 +541,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0047,2007,Quartas de final,,,2007-10-14,,Caracas FC,Aragua FC,0,1,,,,,,,RSSSF,rsssf:venez08:1068,,
 2007-0048,2007,Quartas de final,,,2007-10-14,,Unión Atlético Maracaibo,Guaros de Lara,0,1,4,2,,,,,RSSSF,rsssf:venez08:1071,,
 2007-0049,2007,Quartas de final,,,2007-10-14,,Atlético El Vigía,Zamora FC,4,0,,,,,,,RSSSF,rsssf:venez08:1074,,
-2007-0050,2007,Semifinal,,,2007-10-31,,Aragua FC,Deportivo Anzoátegui,0,0,,,,,,,RSSSF,rsssf:venez08:1080,"Luis Lobo 28, Grendy Perozo 57; Sergio Viancha 41, Ender Márquez 82",
+2007-0050,2007,Semifinal,,,2007-10-31,,Aragua FC,Deportivo Anzoátegui,0,0,,,,,,,RSSSF,rsssf:venez08:1080,,
 2007-0051,2007,Semifinal,,,2007-11-18,,Deportivo Anzoátegui,Aragua FC,2,2,,,,,,,RSSSF,rsssf:venez08:1080,,1st leg in Caracas
 2007-0052,2007,Semifinal,,,2008-03-05,,Atlético El Vigía,Unión Atlético Maracaibo,1,1,,,,,,,RSSSF,rsssf:venez08:1083,,
 2007-0053,2007,Semifinal,,,2008-03-19,,Unión Atlético Maracaibo,Atlético El Vigía,2,0,,,,,,,RSSSF,rsssf:venez08:1083,,1st leg in Mérida
@@ -563,7 +563,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0014,2008,Primeira fase,,,2008-08-27,,Academia Emeritense,Trujillanos,0,2,,,,,,,RSSSF,rsssf:venez09:1031,,
 2008-0015,2008,Primeira fase,,,2008-08-27,,Santa Bárbara FC,Unión Atlético Trujillo,1,2,,,,,,,RSSSF,rsssf:venez09:1033,,
 2008-0016,2008,Segunda fase,,,2008-09-04,,Estrella Roja,Carabobo FC,1,4,,,,,,,RSSSF,rsssf:venez09:1044,,
-2008-0017,2008,Segunda fase,,,2008-09-04,,Portuguesa FC,Guaros de Lara,0,0,,,,,,,RSSSF,rsssf:venez09:1047,"Aquiles Ocanto 39; Stuart León 48, Marcel Rivero 51",
+2008-0017,2008,Segunda fase,,,2008-09-04,,Portuguesa FC,Guaros de Lara,0,0,,,,,,,RSSSF,rsssf:venez09:1047,,
 2008-0018,2008,Segunda fase,,,2008-09-05,,UNEFA FC,Minervén,4,2,,,,,,,RSSSF,rsssf:venez09:1050,,
 2008-0019,2008,Segunda fase,,,2008-09-06,,Real Esppor,Monagas SC,1,0,,,,,,,RSSSF,rsssf:venez09:1054,,
 2008-0020,2008,Segunda fase,,,2008-09-06,,UCV Aragua,Deportivo Italia,0,1,,,,,,,RSSSF,rsssf:venez09:1056,,
@@ -581,9 +581,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0032,2008,Segunda fase,,,2008-09-07,,Atlético Varyná,Zamora FC,2,1,,,,,,,RSSSF,rsssf:venez09:1078,,
 2008-0033,2008,Segunda fase,,,2008-09-07,,Trujillanos,Estudiantes de Mérida,1,2,,,,,,,RSSSF,rsssf:venez09:1080,,
 2008-0034,2008,Terceira fase,,,2008-09-17,,UNEFA FC,Carabobo FC,0,1,,,,,,,RSSSF,rsssf:venez09:1085,,
-2008-0035,2008,Terceira fase,,,2008-09-17,,Atlético El Vigía,Llaneros de Guanare,0,0,,,,,,,RSSSF,rsssf:venez09:1088,"Alejandro González 30, César Sarmineto 77; Andrés Buendía 11, Andrés Buelvas 65",
+2008-0035,2008,Terceira fase,,,2008-09-17,,Atlético El Vigía,Llaneros de Guanare,0,0,,,,,,,RSSSF,rsssf:venez09:1088,,
 2008-0036,2008,Terceira fase,,,2008-09-17,,Deportivo Anzoátegui,Caracas FC,2,1,,,,,,,RSSSF,rsssf:venez09:1090,,
-2008-0037,2008,Terceira fase,,,2008-09-17,,Portuguesa FC,Unión Atlético San Antonio,0,0,,,,,,,RSSSF,rsssf:venez09:1093,"Lewdin Barrientos 35, Robinson Salgado 81; Faruk Yaruro 36og",
+2008-0037,2008,Terceira fase,,,2008-09-17,,Portuguesa FC,Unión Atlético San Antonio,0,0,,,,,,,RSSSF,rsssf:venez09:1093,,
 2008-0038,2008,Terceira fase,,,2008-09-17,,Baralt FC,Atlético Varyná,1,1,,,,,,,RSSSF,rsssf:venez09:1095,,
 2008-0039,2008,Terceira fase,,,2008-09-17,,Policía de Lara,Estudiantes de Mérida,0,1,,,,,,,RSSSF,rsssf:venez09:1098,,
 2008-0040,2008,Terceira fase,,,2008-09-17,,Minasoro,Deportivo Italia,1,0,,,,,,,RSSSF,rsssf:venez09:1102,,
@@ -793,10 +793,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0058,2011,Final,,,,,Mineros de Guayana,Trujillanos,0,1,,,,,,,RSSSF,rsssf:venez2012:123,,
 2012-0001,2012,Primeira fase,,,2012-08-29,,Arroceros de Calabozo,Atlético Venezuela,1,3,,,,,,,RSSSF,rsssf:venez2013:598,,
 2012-0002,2012,Primeira fase,,,2012-09-12,,Atlético Venezuela,Arroceros de Calabozo,6,0,,,,,,,RSSSF,rsssf:venez2013:598,,
-2012-0003,2012,Primeira fase,,,2012-08-29,,Estrella Roja,Deportivo Anzoátegui,3,1,,,,,,,RSSSF,rsssf:venez2013:599,,
+2012-0003,2012,Primeira fase,,,2012-08-30,,Estrella Roja,Deportivo Anzoátegui,3,1,,,,,,,RSSSF,rsssf:venez2013:599,,data entre 29/08/2012 e 12/09/2012 (a página dá só o intervalo; dia da Wikipédia em espanhol)
 2012-0004,2012,Primeira fase,,,2012-09-12,,Deportivo Anzoátegui,Estrella Roja,2,0,,,,,,,RSSSF,rsssf:venez2013:599,,
 2012-0005,2012,Primeira fase,,,2012-08-29,,Deportivo Metropolitano,Real Esppor,0,1,,,,,,,RSSSF,rsssf:venez2013:600,,
-2012-0006,2012,Primeira fase,,,2012-09-12,,Real Esppor,Deportivo Metropolitano,1,1,,,,,,,RSSSF,rsssf:venez2013:600,,
+2012-0006,2012,Primeira fase,,,2012-09-11,,Real Esppor,Deportivo Metropolitano,1,1,,,,,,,RSSSF,rsssf:venez2013:600,,data entre 29/08/2012 e 12/09/2012 (a página dá só o intervalo; dia da Wikipédia em espanhol)
 2012-0007,2012,Primeira fase,,,2012-08-29,,Angostura FC,Monagas SC,2,0,,,,,,,RSSSF,rsssf:venez2013:601,,
 2012-0008,2012,Primeira fase,,,2012-09-12,,Monagas SC,Angostura FC,1,0,,,,,,,RSSSF,rsssf:venez2013:601,,
 2012-0009,2012,Primeira fase,,,2012-08-29,,Universidad Central,Aragua FC,1,0,,,,,,,RSSSF,rsssf:venez2013:602,,
@@ -804,14 +804,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-0011,2012,Primeira fase,,,2012-08-29,,Tucanes de Amazonas,Deportivo Italia,1,0,,,,,,,RSSSF,rsssf:venez2013:603,,
 2012-0012,2012,Primeira fase,,,2012-09-12,,Deportivo Italia,Tucanes de Amazonas,1,0,4,3,,,,,RSSSF,rsssf:venez2013:603,,
 2012-0013,2012,Primeira fase,,,2012-08-29,,Atlético Miranda,Caracas FC,4,2,,,,,,,RSSSF,rsssf:venez2013:604,,
-2012-0014,2012,Primeira fase,,,2012-09-12,,Caracas FC,Atlético Miranda,5,2,,,,,,,RSSSF,rsssf:venez2013:604,,
+2012-0014,2012,Primeira fase,,,2012-09-05,,Caracas FC,Atlético Miranda,5,2,,,,,,,RSSSF,rsssf:venez2013:604,,data entre 29/08/2012 e 12/09/2012 (a página dá só o intervalo; dia da Wikipédia em espanhol)
 2012-0015,2012,Primeira fase,,,2012-08-29,,Llaneros de Guanare,Zamora FC,0,2,,,,,,,RSSSF,rsssf:venez2013:605,,
 2012-0016,2012,Primeira fase,,,2012-09-12,,Zamora FC,Llaneros de Guanare,1,0,,,,,,,RSSSF,rsssf:venez2013:605,,
 2012-0017,2012,Primeira fase,,,2012-08-29,,Deportivo San Antonio,Deportivo Táchira,0,0,,,,,,,RSSSF,rsssf:venez2013:606,,
 2012-0018,2012,Primeira fase,,,2012-09-12,,Deportivo Táchira,Deportivo San Antonio,3,1,,,,,,,RSSSF,rsssf:venez2013:606,,
 2012-0019,2012,Primeira fase,,,2012-08-29,,Lotería del Táchira,Atlético El Vigía,0,0,,,,,,,RSSSF,rsssf:venez2013:607,,
 2012-0020,2012,Primeira fase,,,2012-09-12,,Atlético El Vigía,Lotería del Táchira,5,1,,,,,,,RSSSF,rsssf:venez2013:607,,
-2012-0021,2012,Primeira fase,,,2012-08-29,,SC Guaraní (Venezuela),Portuguesa FC,1,0,,,,,,,RSSSF,rsssf:venez2013:608,,
+2012-0021,2012,Primeira fase,,,2012-08-30,,SC Guaraní (Venezuela),Portuguesa FC,1,0,,,,,,,RSSSF,rsssf:venez2013:608,,data entre 29/08/2012 e 12/09/2012 (a página dá só o intervalo; dia da Wikipédia em espanhol)
 2012-0022,2012,Primeira fase,,,2012-09-12,,Portuguesa FC,SC Guaraní (Venezuela),1,0,2,4,,,,,RSSSF,rsssf:venez2013:608,,
 2012-0023,2012,Primeira fase,,,2012-08-29,,Trujillanos,Zulia FC,2,2,,,,,,,RSSSF,rsssf:venez2013:609,,
 2012-0024,2012,Primeira fase,,,2012-09-12,,Zulia FC,Trujillanos,0,1,,,,,,,RSSSF,rsssf:venez2013:609,,

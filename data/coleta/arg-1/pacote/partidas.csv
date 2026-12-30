@@ -7288,7 +7288,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1929-0051,1929,Primeira fase,ODD,6,1929-09-15,,Lanús,Racing Club,4,0,,,,,,,RSSSF,rsssf:arg29:153,,
 1929-0052,1929,Primeira fase,ODD,6,1929-09-15,,Platense,Huracán,0,3,,,,,,,RSSSF,rsssf:arg29:154,,
 1929-0053,1929,Primeira fase,ODD,6,1929-09-15,,San Fernando,Tigre,1,1,,,,,,,RSSSF,rsssf:arg29:155,,"abandoned in 43', not defined"
-1929-0054,1929,Primeira fase,ODD,6,1929-09-15,,Estudiantes,El Porvenir,,,,,awd,,,,RSSSF,rsssf:arg29:156,,"abandoned at 0-0 in 75', Estudiantes LP lost points"
+1929-0054,1929,Primeira fase,ODD,6,1929-09-15,,Estudiantes,El Porvenir,,,,,wo,,,,RSSSF,rsssf:arg29:156,,"pontos para o El Porvenir (decisão fora de campo); placar em campo 0-0; abandoned at 0-0 in 75', Estudiantes LP lost points"
 1929-0055,1929,Primeira fase,ODD,7,1929-09-22,,Almagro,El Porvenir,0,0,,,,,,,RSSSF,rsssf:arg29:160,,
 1929-0056,1929,Primeira fase,ODD,7,1929-09-22,,Argentino del Sud,Estudiantes de Buenos Aires,0,0,,,,,,,RSSSF,rsssf:arg29:161,,
 1929-0057,1929,Primeira fase,ODD,7,1929-09-22,,Atlanta,Talleres de Remedios de Escalada,1,1,,,,,,,RSSSF,rsssf:arg29:162,,
@@ -7369,7 +7369,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1929-0132,1929,Primeira fase,ODD,15,1929-12-29,,Gimnasia La Plata,Banfield,1,0,,,,,,,RSSSF,rsssf:arg29:262,,
 1929-0133,1929,Primeira fase,ODD,15,1929-12-29,,Racing Club,Estudiantes,,,,,wo,,,,RSSSF,rsssf:arg29:263,,W.O.: vitória do Racing Club (a tabela conta a vitória sem gols); Estudiantes forfeited
 1929-0134,1929,Primeira fase,ODD,15,1929-12-29,,Talleres de Remedios de Escalada,San Fernando,,,,,wo,,,,RSSSF,rsssf:arg29:264,,W.O.: vitória do Talleres de Remedios de Escalada (a tabela conta a vitória sem gols); San Fernando withdrew
-1929-0135,1929,Primeira fase,ODD,15,1929-12-29,,Tigre,Lanús,,,,,awd,,,,RSSSF,rsssf:arg29:265,,abandoned at 1-0 in 54'; Tigre lost points
+1929-0135,1929,Primeira fase,ODD,15,1929-12-29,,Tigre,Lanús,,,,,wo,,,,RSSSF,rsssf:arg29:265,,pontos para o Lanús (decisão fora de campo); placar em campo 1-0; abandoned at 1-0 in 54'; Tigre lost points
 1929-0136,1929,Primeira fase,ODD,16,1929-12-22,,El Porvenir,Huracán,,,,,wo,,,,RSSSF,rsssf:arg29:269,,W.O.: vitória do El Porvenir (a tabela conta a vitória sem gols); Huracán withdrew
 1929-0137,1929,Primeira fase,ODD,16,1929-12-22,,River Plate,Platense,,,,,wo,,,,RSSSF,rsssf:arg29:270,,W.O.: vitória do River Plate (a tabela conta a vitória sem gols); Platense withdrew
 1929-0138,1929,Primeira fase,ODD,16,1929-12-29,,Atlanta,Banfield,,,,,wo,,,,RSSSF,rsssf:arg29:273,,W.O.: vitória do Banfield (a tabela conta a vitória sem gols); Atlanta withdrew
@@ -7408,7 +7408,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1929-0171,1929,Primeira fase,EVEN,3,1929-08-25,,Sportivo Barracas,Excursionistas,2,2,,,,,,,RSSSF,rsssf:arg29:357,,
 1929-0172,1929,Primeira fase,EVEN,3,1929-08-25,,Sportivo Buenos Aires,Argentino de Quilmes,1,1,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg29:358,,at Boca Juniors
 1929-0173,1929,Primeira fase,EVEN,3,1929-08-25,,Vélez Sarsfield,Sportivo Palermo,1,2,,,,,,,RSSSF,rsssf:arg29:359,,
-1929-0174,1929,Primeira fase,EVEN,3,1929-08-25,,Defensores de Belgrano,Barracas Central,,,,,awd,,,,RSSSF,rsssf:arg29:360,,abandoned at 1-1 in 70'; Defensores de Belgrano lost points
+1929-0174,1929,Primeira fase,EVEN,3,1929-08-25,,Defensores de Belgrano,Barracas Central,,,,,wo,,,,RSSSF,rsssf:arg29:360,,pontos para o Barracas Central (decisão fora de campo); placar em campo 1-1; abandoned at 1-1 in 70'; Defensores de Belgrano lost points
 1929-0175,1929,Primeira fase,EVEN,3,1930-01-26,,Chacarita Juniors,Estudiantil Porteño,2,2,,,,,,,RSSSF,rsssf:arg29:362,,
 1929-0176,1929,Primeira fase,EVEN,4,1929-09-01,,Argentino de Quilmes,Quilmes,1,0,,,,,,,RSSSF,rsssf:arg29:365,,
 1929-0177,1929,Primeira fase,EVEN,4,1929-09-01,,Argentinos Juniors,Ferro Carril Oeste,3,1,,,,,,,RSSSF,rsssf:arg29:366,,
@@ -19001,175 +19001,174 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1968-metropolitano-0075,1968 Metropolitano,Primeira fase,A,15,1968-06-10,,Boca Juniors,Atlanta,0,0,,,,,,,RSSSF,rsssf:arg68:198,,
 1968-metropolitano-0076,1968 Metropolitano,Primeira fase,A,16,1968-06-16,,Atlanta,Estudiantes,2,0,,,,,,,RSSSF,rsssf:arg68:202,,
 1968-metropolitano-0077,1968 Metropolitano,Primeira fase,A,16,1968-06-16,,Colón,Ferro Carril Oeste,2,0,,,,,,,RSSSF,rsssf:arg68:203,,
-1968-metropolitano-0078,1968 Metropolitano,Primeira fase,A,16,1968-06-16,,Newell's Old Boys,Lanús,,,,,awd,,,,RSSSF,rsssf:arg68:204,,"originally 2-0, Newell's fielded 1 ineligible player"
+1968-metropolitano-0078,1968 Metropolitano,Primeira fase,A,16,1968-06-16,,Newell's Old Boys,Lanús,,,,,wo,,,,RSSSF,rsssf:arg68:204,,"pontos para o Lanús (decisão fora de campo); placar em campo 2-0; originally 2-0, Newell's fielded 1 ineligible player; o Newell's escalou um jogador irregular; os pontos foram dados ao Lanús em 19/07/1968 (a página repete o jogo nessa data, ""lp-wp [awarded]"")"
 1968-metropolitano-0079,1968 Metropolitano,Primeira fase,A,16,1968-06-16,,Platense,Boca Juniors,0,0,,,,,,,RSSSF,rsssf:arg68:205,,
 1968-metropolitano-0080,1968 Metropolitano,Primeira fase,A,16,1968-06-16,,San Lorenzo,Racing Club,3,0,,,,,,,RSSSF,rsssf:arg68:206,,
-1968-metropolitano-0081,1968 Metropolitano,Primeira fase,A,16,1968-07-19,,Newell's Old Boys,Lanús,,,,,wo,,,,RSSSF,rsssf:arg68:208,,W.O.: vitória do Lanús (a tabela conta a vitória sem gols); awarded
-1968-metropolitano-0082,1968 Metropolitano,Primeira fase,A,17,1968-06-21,,Estudiantes,Platense,6,1,,,,,,,RSSSF,rsssf:arg68:212,,
-1968-metropolitano-0083,1968 Metropolitano,Primeira fase,A,17,1968-06-23,,Banfield,Newell's Old Boys,0,0,,,,,,,RSSSF,rsssf:arg68:214,,
-1968-metropolitano-0084,1968 Metropolitano,Primeira fase,A,17,1968-06-23,,Ferro Carril Oeste,San Lorenzo,0,3,,,,,,,RSSSF,rsssf:arg68:215,,
-1968-metropolitano-0085,1968 Metropolitano,Primeira fase,A,17,1968-06-23,,Lanús,Colón,1,0,,,,,,,RSSSF,rsssf:arg68:216,,
-1968-metropolitano-0086,1968 Metropolitano,Primeira fase,A,17,1968-06-23,,Racing Club,Atlanta,1,1,,,,,,,RSSSF,rsssf:arg68:217,,
-1968-metropolitano-0087,1968 Metropolitano,Primeira fase,A,18,1968-06-30,,Boca Juniors,Estudiantes,1,0,,,,,,,RSSSF,rsssf:arg68:221,,
-1968-metropolitano-0088,1968 Metropolitano,Primeira fase,A,18,1968-06-30,,Colón,Banfield,1,1,,,,,,,RSSSF,rsssf:arg68:222,,
-1968-metropolitano-0089,1968 Metropolitano,Primeira fase,A,18,1968-06-30,,Platense,Racing Club,0,0,,,,,,,RSSSF,rsssf:arg68:223,,
-1968-metropolitano-0090,1968 Metropolitano,Primeira fase,A,18,1968-06-30,,San Lorenzo,Lanús,1,0,,,,,,,RSSSF,rsssf:arg68:224,,
-1968-metropolitano-0091,1968 Metropolitano,Primeira fase,A,18,1968-07-09,,Atlanta,Ferro Carril Oeste,1,1,,,,,,,RSSSF,rsssf:arg68:226,,
-1968-metropolitano-0092,1968 Metropolitano,Primeira fase,A,19,1968-07-05,,Lanús,Atlanta,1,0,,,,Estádio do Banfield,,,RSSSF,rsssf:arg68:230,,at Banfield
-1968-metropolitano-0093,1968 Metropolitano,Primeira fase,A,19,1968-07-07,,Banfield,San Lorenzo,1,2,,,,,,,RSSSF,rsssf:arg68:232,,
-1968-metropolitano-0094,1968 Metropolitano,Primeira fase,A,19,1968-07-07,,Ferro Carril Oeste,Platense,2,0,,,,,,,RSSSF,rsssf:arg68:233,,
-1968-metropolitano-0095,1968 Metropolitano,Primeira fase,A,19,1968-07-07,,Newell's Old Boys,Colón,0,1,,,,,,,RSSSF,rsssf:arg68:234,,
-1968-metropolitano-0096,1968 Metropolitano,Primeira fase,A,19,1968-07-07,,Racing Club,Boca Juniors,1,1,,,,,,,RSSSF,rsssf:arg68:235,,
-1968-metropolitano-0097,1968 Metropolitano,Primeira fase,A,20,1968-07-14,,Atlanta,Banfield,3,0,,,,,,,RSSSF,rsssf:arg68:239,,
-1968-metropolitano-0098,1968 Metropolitano,Primeira fase,A,20,1968-07-14,,Boca Juniors,Ferro Carril Oeste,0,0,,,,,,,RSSSF,rsssf:arg68:240,,
-1968-metropolitano-0099,1968 Metropolitano,Primeira fase,A,20,1968-07-14,,Estudiantes,Racing Club,1,1,,,,,,,RSSSF,rsssf:arg68:241,,
-1968-metropolitano-0100,1968 Metropolitano,Primeira fase,A,20,1968-07-14,,Platense,Lanús,4,1,,,,,,,RSSSF,rsssf:arg68:242,,
-1968-metropolitano-0101,1968 Metropolitano,Primeira fase,A,20,1968-07-15,,San Lorenzo,Newell's Old Boys,0,0,,,,,,,RSSSF,rsssf:arg68:244,,
-1968-metropolitano-0102,1968 Metropolitano,Primeira fase,A,21,1968-07-21,,Banfield,Platense,0,0,,,,,,,RSSSF,rsssf:arg68:247,,
-1968-metropolitano-0103,1968 Metropolitano,Primeira fase,A,21,1968-07-21,,Colón,San Lorenzo,1,1,,,,,,,RSSSF,rsssf:arg68:248,,
-1968-metropolitano-0104,1968 Metropolitano,Primeira fase,A,21,1968-07-21,,Ferro Carril Oeste,Estudiantes,1,2,,,,,,,RSSSF,rsssf:arg68:249,,
-1968-metropolitano-0105,1968 Metropolitano,Primeira fase,A,21,1968-07-21,,Lanús,Boca Juniors,1,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg68:250,,at Huracán (BUE)
-1968-metropolitano-0106,1968 Metropolitano,Primeira fase,A,21,1968-07-21,,Newell's Old Boys,Atlanta,1,0,,,,,,,RSSSF,rsssf:arg68:251,,
-1968-metropolitano-0107,1968 Metropolitano,Primeira fase,A,22,1968-07-28,,Atlanta,Colón,0,1,,,,,,,RSSSF,rsssf:arg68:254,,
-1968-metropolitano-0108,1968 Metropolitano,Primeira fase,A,22,1968-07-28,,Boca Juniors,Banfield,0,3,,,,,,,RSSSF,rsssf:arg68:255,,
-1968-metropolitano-0109,1968 Metropolitano,Primeira fase,A,22,1968-07-28,,Estudiantes,Lanús,4,2,,,,,,,RSSSF,rsssf:arg68:256,,
-1968-metropolitano-0110,1968 Metropolitano,Primeira fase,A,22,1968-07-28,,Platense,Newell's Old Boys,1,3,,,,,,,RSSSF,rsssf:arg68:257,,
-1968-metropolitano-0111,1968 Metropolitano,Primeira fase,A,22,1968-07-28,,Racing Club,Ferro Carril Oeste,7,2,,,,,,,RSSSF,rsssf:arg68:258,,
-1968-metropolitano-0112,1968 Metropolitano,Primeira fase,B,1,1968-03-03,,Huracán,Chacarita Juniors,0,2,,,,,,,RSSSF,rsssf:arg68:263,,
-1968-metropolitano-0113,1968 Metropolitano,Primeira fase,B,1,1968-03-03,,Los Andes,Gimnasia La Plata,2,0,,,,,,,RSSSF,rsssf:arg68:264,,
-1968-metropolitano-0114,1968 Metropolitano,Primeira fase,B,1,1968-03-03,,Quilmes,Independiente,1,0,,,,,,,RSSSF,rsssf:arg68:265,,
-1968-metropolitano-0115,1968 Metropolitano,Primeira fase,B,1,1968-03-03,,Rosario Central,River Plate,0,1,,,,,,,RSSSF,rsssf:arg68:266,,
-1968-metropolitano-0116,1968 Metropolitano,Primeira fase,B,1,1968-03-03,,Tigre,Argentinos Juniors,2,3,,,,,,,RSSSF,rsssf:arg68:267,,
-1968-metropolitano-0117,1968 Metropolitano,Primeira fase,B,2,1968-03-08,,Gimnasia La Plata,Rosario Central,0,1,,,,,,,RSSSF,rsssf:arg68:271,,
-1968-metropolitano-0118,1968 Metropolitano,Primeira fase,B,2,1968-03-10,,Argentinos Juniors,Huracán,0,0,,,,,,,RSSSF,rsssf:arg68:273,,
-1968-metropolitano-0119,1968 Metropolitano,Primeira fase,B,2,1968-03-10,,Independiente,Los Andes,3,0,,,,,,,RSSSF,rsssf:arg68:274,,
-1968-metropolitano-0120,1968 Metropolitano,Primeira fase,B,2,1968-03-10,,Vélez Sarsfield,Quilmes,4,2,,,,,,,RSSSF,rsssf:arg68:275,,
-1968-metropolitano-0121,1968 Metropolitano,Primeira fase,B,2,1968-03-11,,River Plate,Tigre,1,1,,,,,,,RSSSF,rsssf:arg68:277,,
-1968-metropolitano-0122,1968 Metropolitano,Primeira fase,B,3,1968-03-17,,Chacarita Juniors,Argentinos Juniors,2,0,,,,,,,RSSSF,rsssf:arg68:280,,
-1968-metropolitano-0123,1968 Metropolitano,Primeira fase,B,3,1968-03-17,,Huracán,River Plate,1,0,,,,,,,RSSSF,rsssf:arg68:281,,
-1968-metropolitano-0124,1968 Metropolitano,Primeira fase,B,3,1968-03-17,,Los Andes,Vélez Sarsfield,1,3,,,,,,,RSSSF,rsssf:arg68:282,,
-1968-metropolitano-0125,1968 Metropolitano,Primeira fase,B,3,1968-03-17,,Rosario Central,Independiente,0,0,,,,,,,RSSSF,rsssf:arg68:283,,
-1968-metropolitano-0126,1968 Metropolitano,Primeira fase,B,3,1968-03-17,,Tigre,Gimnasia La Plata,1,1,,,,,,,RSSSF,rsssf:arg68:284,,
-1968-metropolitano-0127,1968 Metropolitano,Primeira fase,B,4,1968-03-22,,River Plate,Chacarita Juniors,5,0,,,,,,,RSSSF,rsssf:arg68:288,,
-1968-metropolitano-0128,1968 Metropolitano,Primeira fase,B,4,1968-03-24,,Independiente,Tigre,1,0,,,,,,,RSSSF,rsssf:arg68:290,,
-1968-metropolitano-0129,1968 Metropolitano,Primeira fase,B,4,1968-03-24,,Quilmes,Los Andes,0,1,,,,,,,RSSSF,rsssf:arg68:291,,
-1968-metropolitano-0130,1968 Metropolitano,Primeira fase,B,4,1968-03-24,,Vélez Sarsfield,Rosario Central,1,0,,,,,,,RSSSF,rsssf:arg68:292,,
-1968-metropolitano-0131,1968 Metropolitano,Primeira fase,B,4,1968-03-25,,Gimnasia La Plata,Huracán,1,2,,,,,,,RSSSF,rsssf:arg68:294,,
-1968-metropolitano-0132,1968 Metropolitano,Primeira fase,B,5,1968-03-31,,Argentinos Juniors,River Plate,2,0,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:297,,at Atlanta
-1968-metropolitano-0133,1968 Metropolitano,Primeira fase,B,5,1968-03-31,,Chacarita Juniors,Gimnasia La Plata,2,0,,,,,,,RSSSF,rsssf:arg68:298,,
-1968-metropolitano-0134,1968 Metropolitano,Primeira fase,B,5,1968-03-31,,Huracán,Independiente,2,1,,,,,,,RSSSF,rsssf:arg68:299,,
-1968-metropolitano-0135,1968 Metropolitano,Primeira fase,B,5,1968-03-31,,Rosario Central,Quilmes,1,0,,,,,,,RSSSF,rsssf:arg68:300,,
-1968-metropolitano-0136,1968 Metropolitano,Primeira fase,B,5,1968-03-31,,Tigre,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg68:301,,
-1968-metropolitano-0137,1968 Metropolitano,Primeira fase,B,6,1968-04-07,,Gimnasia La Plata,Argentinos Juniors,1,0,,,,,,,RSSSF,rsssf:arg68:305,,
-1968-metropolitano-0138,1968 Metropolitano,Primeira fase,B,6,1968-04-07,,Independiente,Chacarita Juniors,3,0,,,,,,,RSSSF,rsssf:arg68:306,,
-1968-metropolitano-0139,1968 Metropolitano,Primeira fase,B,6,1968-04-07,,Quilmes,Tigre,1,0,,,,,,,RSSSF,rsssf:arg68:307,,
-1968-metropolitano-0140,1968 Metropolitano,Primeira fase,B,6,1968-04-07,,Vélez Sarsfield,Huracán,2,1,,,,,,,RSSSF,rsssf:arg68:308,,
-1968-metropolitano-0141,1968 Metropolitano,Primeira fase,B,6,1968-04-08,,Los Andes,Rosario Central,0,0,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg68:310,,at San Lorenzo de Almagro
-1968-metropolitano-0142,1968 Metropolitano,Primeira fase,B,7,1968-04-14,,Argentinos Juniors,Independiente,2,0,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:313,,at Atlanta
-1968-metropolitano-0143,1968 Metropolitano,Primeira fase,B,7,1968-04-14,,Chacarita Juniors,Vélez Sarsfield,1,2,,,,,,,RSSSF,rsssf:arg68:314,,
-1968-metropolitano-0144,1968 Metropolitano,Primeira fase,B,7,1968-04-14,,Huracán,Quilmes,1,0,,,,,,,RSSSF,rsssf:arg68:315,,
-1968-metropolitano-0145,1968 Metropolitano,Primeira fase,B,7,1968-04-14,,River Plate,Gimnasia La Plata,1,0,,,,,,,RSSSF,rsssf:arg68:316,,
-1968-metropolitano-0146,1968 Metropolitano,Primeira fase,B,7,1968-04-14,,Tigre,Los Andes,2,3,,,,,,,RSSSF,rsssf:arg68:317,,
-1968-metropolitano-0147,1968 Metropolitano,Primeira fase,B,8,1968-04-19,,Los Andes,Huracán,1,1,,,,Estádio do Banfield,,,RSSSF,rsssf:arg68:321,,at Banfield
-1968-metropolitano-0148,1968 Metropolitano,Primeira fase,B,8,1968-04-21,,Independiente,River Plate,1,2,,,,,,,RSSSF,rsssf:arg68:323,,
-1968-metropolitano-0149,1968 Metropolitano,Primeira fase,B,8,1968-04-21,,Quilmes,Chacarita Juniors,2,1,,,,,,,RSSSF,rsssf:arg68:324,,
-1968-metropolitano-0150,1968 Metropolitano,Primeira fase,B,8,1968-04-21,,Rosario Central,Tigre,2,0,,,,,,,RSSSF,rsssf:arg68:325,,
-1968-metropolitano-0151,1968 Metropolitano,Primeira fase,B,8,1968-04-21,,Vélez Sarsfield,Argentinos Juniors,2,0,,,,,,,RSSSF,rsssf:arg68:326,,
-1968-metropolitano-0152,1968 Metropolitano,Primeira fase,B,9,1968-04-28,,Argentinos Juniors,Quilmes,2,0,,,,,,,RSSSF,rsssf:arg68:330,,
-1968-metropolitano-0153,1968 Metropolitano,Primeira fase,B,9,1968-04-28,,Gimnasia La Plata,Independiente,0,5,,,,,,,RSSSF,rsssf:arg68:331,,
-1968-metropolitano-0154,1968 Metropolitano,Primeira fase,B,9,1968-04-28,,Huracán,Rosario Central,1,0,,,,,,,RSSSF,rsssf:arg68:332,,
-1968-metropolitano-0155,1968 Metropolitano,Primeira fase,B,9,1968-04-28,,River Plate,Vélez Sarsfield,2,1,,,,,,,RSSSF,rsssf:arg68:333,,
-1968-metropolitano-0156,1968 Metropolitano,Primeira fase,B,9,1968-04-29,,Chacarita Juniors,Los Andes,3,1,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:335,,at Atlanta
-1968-metropolitano-0157,1968 Metropolitano,Primeira fase,B,10,1968-05-05,,Los Andes,Argentinos Juniors,1,1,,,,,,,RSSSF,rsssf:arg68:338,,
-1968-metropolitano-0158,1968 Metropolitano,Primeira fase,B,10,1968-05-05,,Quilmes,River Plate,1,2,,,,,,,RSSSF,rsssf:arg68:339,,
-1968-metropolitano-0159,1968 Metropolitano,Primeira fase,B,10,1968-05-05,,Rosario Central,Chacarita Juniors,3,1,,,,,,,RSSSF,rsssf:arg68:340,,
-1968-metropolitano-0160,1968 Metropolitano,Primeira fase,B,10,1968-05-05,,Tigre,Huracán,1,0,,,,,,,RSSSF,rsssf:arg68:341,,
-1968-metropolitano-0161,1968 Metropolitano,Primeira fase,B,10,1968-05-05,,Vélez Sarsfield,Gimnasia La Plata,2,0,,,,,,,RSSSF,rsssf:arg68:342,,
-1968-metropolitano-0162,1968 Metropolitano,Primeira fase,B,11,1968-05-10,,River Plate,Los Andes,1,3,,,,,,,RSSSF,rsssf:arg68:346,,
-1968-metropolitano-0163,1968 Metropolitano,Primeira fase,B,11,1968-05-12,,Argentinos Juniors,Rosario Central,1,3,,,,,,,RSSSF,rsssf:arg68:348,,
-1968-metropolitano-0164,1968 Metropolitano,Primeira fase,B,11,1968-05-12,,Chacarita Juniors,Tigre,2,0,,,,,,,RSSSF,rsssf:arg68:349,,
-1968-metropolitano-0165,1968 Metropolitano,Primeira fase,B,11,1968-05-12,,Gimnasia La Plata,Quilmes,1,1,,,,,,,RSSSF,rsssf:arg68:350,,
-1968-metropolitano-0166,1968 Metropolitano,Primeira fase,B,11,1968-05-13,,Independiente,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg68:352,,
-1968-metropolitano-0167,1968 Metropolitano,Primeira fase,B,12,1968-05-19,,Argentinos Juniors,Tigre,3,0,,,,,,,RSSSF,rsssf:arg68:355,,
-1968-metropolitano-0168,1968 Metropolitano,Primeira fase,B,12,1968-05-19,,Chacarita Juniors,Huracán,0,1,,,,,,,RSSSF,rsssf:arg68:356,,
-1968-metropolitano-0169,1968 Metropolitano,Primeira fase,B,12,1968-05-19,,Gimnasia La Plata,Los Andes,2,1,,,,,,,RSSSF,rsssf:arg68:357,,
-1968-metropolitano-0170,1968 Metropolitano,Primeira fase,B,12,1968-05-19,,Independiente,Quilmes,2,1,,,,,,,RSSSF,rsssf:arg68:358,,
-1968-metropolitano-0171,1968 Metropolitano,Primeira fase,B,12,1968-05-19,,River Plate,Rosario Central,0,0,,,,,,,RSSSF,rsssf:arg68:359,,
-1968-metropolitano-0172,1968 Metropolitano,Primeira fase,B,13,1968-05-24,,Quilmes,Vélez Sarsfield,2,2,,,,,,,RSSSF,rsssf:arg68:363,,
-1968-metropolitano-0173,1968 Metropolitano,Primeira fase,B,13,1968-05-26,,Los Andes,Independiente,1,1,,,,,,,RSSSF,rsssf:arg68:365,,
-1968-metropolitano-0174,1968 Metropolitano,Primeira fase,B,13,1968-05-26,,Rosario Central,Gimnasia La Plata,4,1,,,,,,,RSSSF,rsssf:arg68:366,,
-1968-metropolitano-0175,1968 Metropolitano,Primeira fase,B,13,1968-05-26,,Tigre,River Plate,0,3,,,,,,,RSSSF,rsssf:arg68:367,,
-1968-metropolitano-0176,1968 Metropolitano,Primeira fase,B,13,1968-05-27,,Huracán,Argentinos Juniors,1,1,,,,,,,RSSSF,rsssf:arg68:369,,
-1968-metropolitano-0177,1968 Metropolitano,Primeira fase,B,14,1968-05-31,,Argentinos Juniors,Chacarita Juniors,0,1,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:373,,at Atlanta
-1968-metropolitano-0178,1968 Metropolitano,Primeira fase,B,14,1968-06-02,,Gimnasia La Plata,Tigre,5,1,,,,,,,RSSSF,rsssf:arg68:375,,
-1968-metropolitano-0179,1968 Metropolitano,Primeira fase,B,14,1968-06-02,,River Plate,Huracán,1,0,,,,,,,RSSSF,rsssf:arg68:376,,
-1968-metropolitano-0180,1968 Metropolitano,Primeira fase,B,14,1968-06-02,,Vélez Sarsfield,Los Andes,3,0,,,,,,,RSSSF,rsssf:arg68:377,,
-1968-metropolitano-0181,1968 Metropolitano,Primeira fase,B,14,1968-06-03,,Independiente,Rosario Central,4,1,,,,,,,RSSSF,rsssf:arg68:379,,
-1968-metropolitano-0182,1968 Metropolitano,Primeira fase,B,15,1968-06-09,,Chacarita Juniors,River Plate,0,3,,,,,,,RSSSF,rsssf:arg68:382,,
-1968-metropolitano-0183,1968 Metropolitano,Primeira fase,B,15,1968-06-09,,Huracán,Gimnasia La Plata,8,0,,,,,,,RSSSF,rsssf:arg68:383,,
-1968-metropolitano-0184,1968 Metropolitano,Primeira fase,B,15,1968-06-09,,Los Andes,Quilmes,3,1,,,,,,,RSSSF,rsssf:arg68:384,,
-1968-metropolitano-0185,1968 Metropolitano,Primeira fase,B,15,1968-06-09,,Rosario Central,Vélez Sarsfield,2,1,,,,,,,RSSSF,rsssf:arg68:385,,
-1968-metropolitano-0186,1968 Metropolitano,Primeira fase,B,15,1968-06-09,,Tigre,Independiente,1,2,,,,,,,RSSSF,rsssf:arg68:386,,
-1968-metropolitano-0187,1968 Metropolitano,Primeira fase,B,16,1968-06-14,,Vélez Sarsfield,Tigre,0,0,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:390,,at Atlanta
-1968-metropolitano-0188,1968 Metropolitano,Primeira fase,B,16,1968-06-16,,Gimnasia La Plata,Chacarita Juniors,1,4,,,,,,,RSSSF,rsssf:arg68:392,,
-1968-metropolitano-0189,1968 Metropolitano,Primeira fase,B,16,1968-06-16,,Independiente,Huracán,3,2,,,,,,,RSSSF,rsssf:arg68:393,,
-1968-metropolitano-0190,1968 Metropolitano,Primeira fase,B,16,1968-06-16,,Quilmes,Rosario Central,3,2,,,,,,,RSSSF,rsssf:arg68:394,,
-1968-metropolitano-0191,1968 Metropolitano,Primeira fase,B,16,1968-06-17,,River Plate,Argentinos Juniors,1,0,,,,,,,RSSSF,rsssf:arg68:396,,
-1968-metropolitano-0192,1968 Metropolitano,Primeira fase,B,17,1968-06-23,,Argentinos Juniors,Gimnasia La Plata,1,1,,,,,,,RSSSF,rsssf:arg68:400,,
-1968-metropolitano-0193,1968 Metropolitano,Primeira fase,B,17,1968-06-23,,Chacarita Juniors,Independiente,0,0,,,,,,,RSSSF,rsssf:arg68:401,,
-1968-metropolitano-0194,1968 Metropolitano,Primeira fase,B,17,1968-06-23,,Huracán,Vélez Sarsfield,0,0,,,,,,,RSSSF,rsssf:arg68:402,,
-1968-metropolitano-0195,1968 Metropolitano,Primeira fase,B,17,1968-06-23,,Rosario Central,Los Andes,1,0,,,,,,,RSSSF,rsssf:arg68:403,,
-1968-metropolitano-0196,1968 Metropolitano,Primeira fase,B,17,1968-07-03,,Tigre,Quilmes,0,2,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:405,,at Atlanta
-1968-metropolitano-0197,1968 Metropolitano,Primeira fase,B,18,1968-06-28,,Independiente,Argentinos Juniors,4,0,,,,,,,RSSSF,rsssf:arg68:409,,
-1968-metropolitano-0198,1968 Metropolitano,Primeira fase,B,18,1968-06-30,,Gimnasia La Plata,River Plate,0,1,,,,,,,RSSSF,rsssf:arg68:411,,
-1968-metropolitano-0199,1968 Metropolitano,Primeira fase,B,18,1968-06-30,,Los Andes,Tigre,4,0,,,,,,,RSSSF,rsssf:arg68:412,,
-1968-metropolitano-0200,1968 Metropolitano,Primeira fase,B,18,1968-06-30,,Quilmes,Huracán,0,2,,,,,,,RSSSF,rsssf:arg68:413,,
-1968-metropolitano-0201,1968 Metropolitano,Primeira fase,B,18,1968-06-30,,Vélez Sarsfield,Chacarita Juniors,3,1,,,,,,,RSSSF,rsssf:arg68:414,,
-1968-metropolitano-0202,1968 Metropolitano,Primeira fase,B,19,1968-07-07,,Argentinos Juniors,Vélez Sarsfield,2,4,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:418,,at Atlanta
-1968-metropolitano-0203,1968 Metropolitano,Primeira fase,B,19,1968-07-07,,Huracán,Los Andes,1,0,,,,,,,RSSSF,rsssf:arg68:419,,
-1968-metropolitano-0204,1968 Metropolitano,Primeira fase,B,19,1968-07-07,,River Plate,Independiente,1,0,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg68:420,,at San Lorenzo de Almagro
-1968-metropolitano-0205,1968 Metropolitano,Primeira fase,B,19,1968-07-07,,Tigre,Rosario Central,0,4,,,,,,,RSSSF,rsssf:arg68:421,,
-1968-metropolitano-0206,1968 Metropolitano,Primeira fase,B,19,1968-07-08,,Chacarita Juniors,Quilmes,1,2,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:423,,at Atlanta
-1968-metropolitano-0207,1968 Metropolitano,Primeira fase,B,20,1968-07-12,,Independiente,Gimnasia La Plata,1,0,,,,,,,RSSSF,rsssf:arg68:427,,
-1968-metropolitano-0208,1968 Metropolitano,Primeira fase,B,20,1968-07-14,,Los Andes,Chacarita Juniors,1,1,,,,,,,RSSSF,rsssf:arg68:429,,
-1968-metropolitano-0209,1968 Metropolitano,Primeira fase,B,20,1968-07-14,,Quilmes,Argentinos Juniors,2,2,,,,,,,RSSSF,rsssf:arg68:430,,
-1968-metropolitano-0210,1968 Metropolitano,Primeira fase,B,20,1968-07-14,,Rosario Central,Huracán,3,1,,,,,,,RSSSF,rsssf:arg68:431,,
-1968-metropolitano-0211,1968 Metropolitano,Primeira fase,B,20,1968-07-14,,Vélez Sarsfield,River Plate,1,1,,,,,,,RSSSF,rsssf:arg68:432,,
-1968-metropolitano-0212,1968 Metropolitano,Primeira fase,B,21,1968-07-19,,Huracán,Tigre,2,0,,,,,,,RSSSF,rsssf:arg68:436,,
-1968-metropolitano-0213,1968 Metropolitano,Primeira fase,B,21,1968-07-21,,Argentinos Juniors,Los Andes,1,3,,,,,,,RSSSF,rsssf:arg68:438,,
-1968-metropolitano-0214,1968 Metropolitano,Primeira fase,B,21,1968-07-21,,Chacarita Juniors,Rosario Central,0,0,,,,,,,RSSSF,rsssf:arg68:439,,
-1968-metropolitano-0215,1968 Metropolitano,Primeira fase,B,21,1968-07-21,,River Plate,Quilmes,3,3,,,,,,,RSSSF,rsssf:arg68:440,,
-1968-metropolitano-0216,1968 Metropolitano,Primeira fase,B,21,1968-07-22,,Gimnasia La Plata,Vélez Sarsfield,0,3,,,,,,,RSSSF,rsssf:arg68:442,,
-1968-metropolitano-0217,1968 Metropolitano,Primeira fase,B,22,1968-07-28,,Los Andes,River Plate,1,1,,,,,,,RSSSF,rsssf:arg68:445,,
-1968-metropolitano-0218,1968 Metropolitano,Primeira fase,B,22,1968-07-28,,Quilmes,Gimnasia La Plata,2,2,,,,,,,RSSSF,rsssf:arg68:446,,
-1968-metropolitano-0219,1968 Metropolitano,Primeira fase,B,22,1968-07-28,,Rosario Central,Argentinos Juniors,0,0,,,,,,,RSSSF,rsssf:arg68:447,,
-1968-metropolitano-0220,1968 Metropolitano,Primeira fase,B,22,1968-07-28,,Tigre,Chacarita Juniors,1,3,,,,,,,RSSSF,rsssf:arg68:448,,
-1968-metropolitano-0221,1968 Metropolitano,Primeira fase,B,22,1968-07-28,,Vélez Sarsfield,Independiente,1,0,,,,,,,RSSSF,rsssf:arg68:449,,
-1968-metropolitano-0222,1968 Metropolitano,Primeira fase,,1,1968-03-03,,Vélez Sarsfield,Ferro Carril Oeste,2,2,,,,,,,RSSSF,rsssf:arg68:454,,jogo interzonal
-1968-metropolitano-0223,1968 Metropolitano,Primeira fase,,2,1968-03-10,,Atlanta,Chacarita Juniors,0,1,,,,,,,RSSSF,rsssf:arg68:457,,jogo interzonal
-1968-metropolitano-0224,1968 Metropolitano,Primeira fase,,3,1968-03-15,,Quilmes,Lanús,1,1,,,,,,,RSSSF,rsssf:arg68:460,,jogo interzonal
-1968-metropolitano-0225,1968 Metropolitano,Primeira fase,,4,1968-03-24,,Platense,Argentinos Juniors,1,1,,,,,,,RSSSF,rsssf:arg68:463,,jogo interzonal
-1968-metropolitano-0226,1968 Metropolitano,Primeira fase,,5,1968-03-31,,Los Andes,Banfield,2,1,,,,,,,RSSSF,rsssf:arg68:466,,jogo interzonal
-1968-metropolitano-0227,1968 Metropolitano,Primeira fase,,6,1968-04-07,,Boca Juniors,River Plate,1,1,,,,,,,RSSSF,rsssf:arg68:469,,jogo interzonal
-1968-metropolitano-0228,1968 Metropolitano,Primeira fase,,7,1968-04-13,,Rosario Central,Newell's Old Boys,1,1,,,,,,,RSSSF,rsssf:arg68:472,,jogo interzonal
-1968-metropolitano-0229,1968 Metropolitano,Primeira fase,,8,1968-05-30,,Estudiantes,Gimnasia La Plata,3,3,,,,,,,RSSSF,rsssf:arg68:475,,jogo interzonal
-1968-metropolitano-0230,1968 Metropolitano,Primeira fase,,9,1968-04-28,,Tigre,Colón,1,0,,,,,,,RSSSF,rsssf:arg68:478,,jogo interzonal
-1968-metropolitano-0231,1968 Metropolitano,Primeira fase,,10,1968-05-05,,Racing Club,Independiente,1,0,,,,,,,RSSSF,rsssf:arg68:481,,jogo interzonal
-1968-metropolitano-0232,1968 Metropolitano,Primeira fase,,11,1968-05-12,,Huracán,San Lorenzo,0,0,,,,,,,RSSSF,rsssf:arg68:484,,jogo interzonal
-1968-metropolitano-0233,1968 Metropolitano,Primeira fase,,12,1968-05-19,,Ferro Carril Oeste,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg68:487,,jogo interzonal
-1968-metropolitano-0234,1968 Metropolitano,Primeira fase,,13,1968-05-26,,Chacarita Juniors,Atlanta,2,1,,,,,,,RSSSF,rsssf:arg68:490,,jogo interzonal
-1968-metropolitano-0235,1968 Metropolitano,Primeira fase,,14,1968-06-02,,Lanús,Quilmes,1,0,,,,,,,RSSSF,rsssf:arg68:493,,jogo interzonal
-1968-metropolitano-0236,1968 Metropolitano,Primeira fase,,15,1968-06-09,,Argentinos Juniors,Platense,1,0,,,,,,,RSSSF,rsssf:arg68:496,,jogo interzonal
-1968-metropolitano-0237,1968 Metropolitano,Primeira fase,,16,1968-06-16,,Banfield,Los Andes,1,1,,,,,,,RSSSF,rsssf:arg68:499,,jogo interzonal
-1968-metropolitano-0238,1968 Metropolitano,Primeira fase,,17,1968-06-23,,River Plate,Boca Juniors,0,0,,,,,,,RSSSF,rsssf:arg68:502,,jogo interzonal
-1968-metropolitano-0239,1968 Metropolitano,Primeira fase,,18,1968-06-30,,Newell's Old Boys,Rosario Central,1,1,,,,,,,RSSSF,rsssf:arg68:505,,jogo interzonal
-1968-metropolitano-0240,1968 Metropolitano,Primeira fase,,19,1968-07-07,,Gimnasia La Plata,Estudiantes,1,6,,,,,,,RSSSF,rsssf:arg68:508,,jogo interzonal
-1968-metropolitano-0241,1968 Metropolitano,Primeira fase,,20,1968-07-14,,Colón,Tigre,4,0,,,,,,,RSSSF,rsssf:arg68:511,,jogo interzonal
-1968-metropolitano-0242,1968 Metropolitano,Primeira fase,,21,1968-07-21,,Independiente,Racing Club,2,2,,,,,,,RSSSF,rsssf:arg68:514,,jogo interzonal
-1968-metropolitano-0243,1968 Metropolitano,Primeira fase,,22,1968-07-27,,San Lorenzo,Huracán,2,2,,,,,,,RSSSF,rsssf:arg68:517,,jogo interzonal
-1968-metropolitano-0244,1968 Metropolitano,Semifinal,,,1968-07-31,,San Lorenzo,River Plate,3,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg68:522,,at Racing Club
-1968-metropolitano-0245,1968 Metropolitano,Semifinal,,,1968-08-01,,Vélez Sarsfield,Estudiantes,0,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg68:524,,at Racing Club
-1968-metropolitano-0246,1968 Metropolitano,Final,,,1968-08-04,,San Lorenzo,Estudiantes,2,1,,,,Estádio do River Plate,,,RSSSF,rsssf:arg68:528,,"at River Plate, aet"
+1968-metropolitano-0081,1968 Metropolitano,Primeira fase,A,17,1968-06-21,,Estudiantes,Platense,6,1,,,,,,,RSSSF,rsssf:arg68:212,,
+1968-metropolitano-0082,1968 Metropolitano,Primeira fase,A,17,1968-06-23,,Banfield,Newell's Old Boys,0,0,,,,,,,RSSSF,rsssf:arg68:214,,
+1968-metropolitano-0083,1968 Metropolitano,Primeira fase,A,17,1968-06-23,,Ferro Carril Oeste,San Lorenzo,0,3,,,,,,,RSSSF,rsssf:arg68:215,,
+1968-metropolitano-0084,1968 Metropolitano,Primeira fase,A,17,1968-06-23,,Lanús,Colón,1,0,,,,,,,RSSSF,rsssf:arg68:216,,
+1968-metropolitano-0085,1968 Metropolitano,Primeira fase,A,17,1968-06-23,,Racing Club,Atlanta,1,1,,,,,,,RSSSF,rsssf:arg68:217,,
+1968-metropolitano-0086,1968 Metropolitano,Primeira fase,A,18,1968-06-30,,Boca Juniors,Estudiantes,1,0,,,,,,,RSSSF,rsssf:arg68:221,,
+1968-metropolitano-0087,1968 Metropolitano,Primeira fase,A,18,1968-06-30,,Colón,Banfield,1,1,,,,,,,RSSSF,rsssf:arg68:222,,
+1968-metropolitano-0088,1968 Metropolitano,Primeira fase,A,18,1968-06-30,,Platense,Racing Club,0,0,,,,,,,RSSSF,rsssf:arg68:223,,
+1968-metropolitano-0089,1968 Metropolitano,Primeira fase,A,18,1968-06-30,,San Lorenzo,Lanús,1,0,,,,,,,RSSSF,rsssf:arg68:224,,
+1968-metropolitano-0090,1968 Metropolitano,Primeira fase,A,18,1968-07-09,,Atlanta,Ferro Carril Oeste,1,1,,,,,,,RSSSF,rsssf:arg68:226,,
+1968-metropolitano-0091,1968 Metropolitano,Primeira fase,A,19,1968-07-05,,Lanús,Atlanta,1,0,,,,Estádio do Banfield,,,RSSSF,rsssf:arg68:230,,at Banfield
+1968-metropolitano-0092,1968 Metropolitano,Primeira fase,A,19,1968-07-07,,Banfield,San Lorenzo,1,2,,,,,,,RSSSF,rsssf:arg68:232,,
+1968-metropolitano-0093,1968 Metropolitano,Primeira fase,A,19,1968-07-07,,Ferro Carril Oeste,Platense,2,0,,,,,,,RSSSF,rsssf:arg68:233,,
+1968-metropolitano-0094,1968 Metropolitano,Primeira fase,A,19,1968-07-07,,Newell's Old Boys,Colón,0,1,,,,,,,RSSSF,rsssf:arg68:234,,
+1968-metropolitano-0095,1968 Metropolitano,Primeira fase,A,19,1968-07-07,,Racing Club,Boca Juniors,1,1,,,,,,,RSSSF,rsssf:arg68:235,,
+1968-metropolitano-0096,1968 Metropolitano,Primeira fase,A,20,1968-07-14,,Atlanta,Banfield,3,0,,,,,,,RSSSF,rsssf:arg68:239,,
+1968-metropolitano-0097,1968 Metropolitano,Primeira fase,A,20,1968-07-14,,Boca Juniors,Ferro Carril Oeste,0,0,,,,,,,RSSSF,rsssf:arg68:240,,
+1968-metropolitano-0098,1968 Metropolitano,Primeira fase,A,20,1968-07-14,,Estudiantes,Racing Club,1,1,,,,,,,RSSSF,rsssf:arg68:241,,
+1968-metropolitano-0099,1968 Metropolitano,Primeira fase,A,20,1968-07-14,,Platense,Lanús,4,1,,,,,,,RSSSF,rsssf:arg68:242,,
+1968-metropolitano-0100,1968 Metropolitano,Primeira fase,A,20,1968-07-15,,San Lorenzo,Newell's Old Boys,0,0,,,,,,,RSSSF,rsssf:arg68:244,,
+1968-metropolitano-0101,1968 Metropolitano,Primeira fase,A,21,1968-07-21,,Banfield,Platense,0,0,,,,,,,RSSSF,rsssf:arg68:247,,
+1968-metropolitano-0102,1968 Metropolitano,Primeira fase,A,21,1968-07-21,,Colón,San Lorenzo,1,1,,,,,,,RSSSF,rsssf:arg68:248,,
+1968-metropolitano-0103,1968 Metropolitano,Primeira fase,A,21,1968-07-21,,Ferro Carril Oeste,Estudiantes,1,2,,,,,,,RSSSF,rsssf:arg68:249,,
+1968-metropolitano-0104,1968 Metropolitano,Primeira fase,A,21,1968-07-21,,Lanús,Boca Juniors,1,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg68:250,,at Huracán (BUE)
+1968-metropolitano-0105,1968 Metropolitano,Primeira fase,A,21,1968-07-21,,Newell's Old Boys,Atlanta,1,0,,,,,,,RSSSF,rsssf:arg68:251,,
+1968-metropolitano-0106,1968 Metropolitano,Primeira fase,A,22,1968-07-28,,Atlanta,Colón,0,1,,,,,,,RSSSF,rsssf:arg68:254,,
+1968-metropolitano-0107,1968 Metropolitano,Primeira fase,A,22,1968-07-28,,Boca Juniors,Banfield,0,3,,,,,,,RSSSF,rsssf:arg68:255,,
+1968-metropolitano-0108,1968 Metropolitano,Primeira fase,A,22,1968-07-28,,Estudiantes,Lanús,4,2,,,,,,,RSSSF,rsssf:arg68:256,,
+1968-metropolitano-0109,1968 Metropolitano,Primeira fase,A,22,1968-07-28,,Platense,Newell's Old Boys,1,3,,,,,,,RSSSF,rsssf:arg68:257,,
+1968-metropolitano-0110,1968 Metropolitano,Primeira fase,A,22,1968-07-28,,Racing Club,Ferro Carril Oeste,7,2,,,,,,,RSSSF,rsssf:arg68:258,,
+1968-metropolitano-0111,1968 Metropolitano,Primeira fase,B,1,1968-03-03,,Huracán,Chacarita Juniors,0,2,,,,,,,RSSSF,rsssf:arg68:263,,
+1968-metropolitano-0112,1968 Metropolitano,Primeira fase,B,1,1968-03-03,,Los Andes,Gimnasia La Plata,2,0,,,,,,,RSSSF,rsssf:arg68:264,,
+1968-metropolitano-0113,1968 Metropolitano,Primeira fase,B,1,1968-03-03,,Quilmes,Independiente,1,0,,,,,,,RSSSF,rsssf:arg68:265,,
+1968-metropolitano-0114,1968 Metropolitano,Primeira fase,B,1,1968-03-03,,Rosario Central,River Plate,0,1,,,,,,,RSSSF,rsssf:arg68:266,,
+1968-metropolitano-0115,1968 Metropolitano,Primeira fase,B,1,1968-03-03,,Tigre,Argentinos Juniors,2,3,,,,,,,RSSSF,rsssf:arg68:267,,
+1968-metropolitano-0116,1968 Metropolitano,Primeira fase,B,2,1968-03-08,,Gimnasia La Plata,Rosario Central,0,1,,,,,,,RSSSF,rsssf:arg68:271,,
+1968-metropolitano-0117,1968 Metropolitano,Primeira fase,B,2,1968-03-10,,Argentinos Juniors,Huracán,0,0,,,,,,,RSSSF,rsssf:arg68:273,,
+1968-metropolitano-0118,1968 Metropolitano,Primeira fase,B,2,1968-03-10,,Independiente,Los Andes,3,0,,,,,,,RSSSF,rsssf:arg68:274,,
+1968-metropolitano-0119,1968 Metropolitano,Primeira fase,B,2,1968-03-10,,Vélez Sarsfield,Quilmes,4,2,,,,,,,RSSSF,rsssf:arg68:275,,
+1968-metropolitano-0120,1968 Metropolitano,Primeira fase,B,2,1968-03-11,,River Plate,Tigre,1,1,,,,,,,RSSSF,rsssf:arg68:277,,
+1968-metropolitano-0121,1968 Metropolitano,Primeira fase,B,3,1968-03-17,,Chacarita Juniors,Argentinos Juniors,2,0,,,,,,,RSSSF,rsssf:arg68:280,,
+1968-metropolitano-0122,1968 Metropolitano,Primeira fase,B,3,1968-03-17,,Huracán,River Plate,1,0,,,,,,,RSSSF,rsssf:arg68:281,,
+1968-metropolitano-0123,1968 Metropolitano,Primeira fase,B,3,1968-03-17,,Los Andes,Vélez Sarsfield,1,3,,,,,,,RSSSF,rsssf:arg68:282,,
+1968-metropolitano-0124,1968 Metropolitano,Primeira fase,B,3,1968-03-17,,Rosario Central,Independiente,0,0,,,,,,,RSSSF,rsssf:arg68:283,,
+1968-metropolitano-0125,1968 Metropolitano,Primeira fase,B,3,1968-03-17,,Tigre,Gimnasia La Plata,1,1,,,,,,,RSSSF,rsssf:arg68:284,,
+1968-metropolitano-0126,1968 Metropolitano,Primeira fase,B,4,1968-03-22,,River Plate,Chacarita Juniors,5,0,,,,,,,RSSSF,rsssf:arg68:288,,
+1968-metropolitano-0127,1968 Metropolitano,Primeira fase,B,4,1968-03-24,,Independiente,Tigre,1,0,,,,,,,RSSSF,rsssf:arg68:290,,
+1968-metropolitano-0128,1968 Metropolitano,Primeira fase,B,4,1968-03-24,,Quilmes,Los Andes,0,1,,,,,,,RSSSF,rsssf:arg68:291,,
+1968-metropolitano-0129,1968 Metropolitano,Primeira fase,B,4,1968-03-24,,Vélez Sarsfield,Rosario Central,1,0,,,,,,,RSSSF,rsssf:arg68:292,,
+1968-metropolitano-0130,1968 Metropolitano,Primeira fase,B,4,1968-03-25,,Gimnasia La Plata,Huracán,1,2,,,,,,,RSSSF,rsssf:arg68:294,,
+1968-metropolitano-0131,1968 Metropolitano,Primeira fase,B,5,1968-03-31,,Argentinos Juniors,River Plate,2,0,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:297,,at Atlanta
+1968-metropolitano-0132,1968 Metropolitano,Primeira fase,B,5,1968-03-31,,Chacarita Juniors,Gimnasia La Plata,2,0,,,,,,,RSSSF,rsssf:arg68:298,,
+1968-metropolitano-0133,1968 Metropolitano,Primeira fase,B,5,1968-03-31,,Huracán,Independiente,2,1,,,,,,,RSSSF,rsssf:arg68:299,,
+1968-metropolitano-0134,1968 Metropolitano,Primeira fase,B,5,1968-03-31,,Rosario Central,Quilmes,1,0,,,,,,,RSSSF,rsssf:arg68:300,,
+1968-metropolitano-0135,1968 Metropolitano,Primeira fase,B,5,1968-03-31,,Tigre,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg68:301,,
+1968-metropolitano-0136,1968 Metropolitano,Primeira fase,B,6,1968-04-07,,Gimnasia La Plata,Argentinos Juniors,1,0,,,,,,,RSSSF,rsssf:arg68:305,,
+1968-metropolitano-0137,1968 Metropolitano,Primeira fase,B,6,1968-04-07,,Independiente,Chacarita Juniors,3,0,,,,,,,RSSSF,rsssf:arg68:306,,
+1968-metropolitano-0138,1968 Metropolitano,Primeira fase,B,6,1968-04-07,,Quilmes,Tigre,1,0,,,,,,,RSSSF,rsssf:arg68:307,,
+1968-metropolitano-0139,1968 Metropolitano,Primeira fase,B,6,1968-04-07,,Vélez Sarsfield,Huracán,2,1,,,,,,,RSSSF,rsssf:arg68:308,,
+1968-metropolitano-0140,1968 Metropolitano,Primeira fase,B,6,1968-04-08,,Los Andes,Rosario Central,0,0,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg68:310,,at San Lorenzo de Almagro
+1968-metropolitano-0141,1968 Metropolitano,Primeira fase,B,7,1968-04-14,,Argentinos Juniors,Independiente,2,0,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:313,,at Atlanta
+1968-metropolitano-0142,1968 Metropolitano,Primeira fase,B,7,1968-04-14,,Chacarita Juniors,Vélez Sarsfield,1,2,,,,,,,RSSSF,rsssf:arg68:314,,
+1968-metropolitano-0143,1968 Metropolitano,Primeira fase,B,7,1968-04-14,,Huracán,Quilmes,1,0,,,,,,,RSSSF,rsssf:arg68:315,,
+1968-metropolitano-0144,1968 Metropolitano,Primeira fase,B,7,1968-04-14,,River Plate,Gimnasia La Plata,1,0,,,,,,,RSSSF,rsssf:arg68:316,,
+1968-metropolitano-0145,1968 Metropolitano,Primeira fase,B,7,1968-04-14,,Tigre,Los Andes,2,3,,,,,,,RSSSF,rsssf:arg68:317,,
+1968-metropolitano-0146,1968 Metropolitano,Primeira fase,B,8,1968-04-19,,Los Andes,Huracán,1,1,,,,Estádio do Banfield,,,RSSSF,rsssf:arg68:321,,at Banfield
+1968-metropolitano-0147,1968 Metropolitano,Primeira fase,B,8,1968-04-21,,Independiente,River Plate,1,2,,,,,,,RSSSF,rsssf:arg68:323,,
+1968-metropolitano-0148,1968 Metropolitano,Primeira fase,B,8,1968-04-21,,Quilmes,Chacarita Juniors,2,1,,,,,,,RSSSF,rsssf:arg68:324,,
+1968-metropolitano-0149,1968 Metropolitano,Primeira fase,B,8,1968-04-21,,Rosario Central,Tigre,2,0,,,,,,,RSSSF,rsssf:arg68:325,,
+1968-metropolitano-0150,1968 Metropolitano,Primeira fase,B,8,1968-04-21,,Vélez Sarsfield,Argentinos Juniors,2,0,,,,,,,RSSSF,rsssf:arg68:326,,
+1968-metropolitano-0151,1968 Metropolitano,Primeira fase,B,9,1968-04-28,,Argentinos Juniors,Quilmes,2,0,,,,,,,RSSSF,rsssf:arg68:330,,
+1968-metropolitano-0152,1968 Metropolitano,Primeira fase,B,9,1968-04-28,,Gimnasia La Plata,Independiente,0,5,,,,,,,RSSSF,rsssf:arg68:331,,
+1968-metropolitano-0153,1968 Metropolitano,Primeira fase,B,9,1968-04-28,,Huracán,Rosario Central,1,0,,,,,,,RSSSF,rsssf:arg68:332,,
+1968-metropolitano-0154,1968 Metropolitano,Primeira fase,B,9,1968-04-28,,River Plate,Vélez Sarsfield,2,1,,,,,,,RSSSF,rsssf:arg68:333,,
+1968-metropolitano-0155,1968 Metropolitano,Primeira fase,B,9,1968-04-29,,Chacarita Juniors,Los Andes,3,1,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:335,,at Atlanta
+1968-metropolitano-0156,1968 Metropolitano,Primeira fase,B,10,1968-05-05,,Los Andes,Argentinos Juniors,1,1,,,,,,,RSSSF,rsssf:arg68:338,,
+1968-metropolitano-0157,1968 Metropolitano,Primeira fase,B,10,1968-05-05,,Quilmes,River Plate,1,2,,,,,,,RSSSF,rsssf:arg68:339,,
+1968-metropolitano-0158,1968 Metropolitano,Primeira fase,B,10,1968-05-05,,Rosario Central,Chacarita Juniors,3,1,,,,,,,RSSSF,rsssf:arg68:340,,
+1968-metropolitano-0159,1968 Metropolitano,Primeira fase,B,10,1968-05-05,,Tigre,Huracán,1,0,,,,,,,RSSSF,rsssf:arg68:341,,
+1968-metropolitano-0160,1968 Metropolitano,Primeira fase,B,10,1968-05-05,,Vélez Sarsfield,Gimnasia La Plata,2,0,,,,,,,RSSSF,rsssf:arg68:342,,
+1968-metropolitano-0161,1968 Metropolitano,Primeira fase,B,11,1968-05-10,,River Plate,Los Andes,1,3,,,,,,,RSSSF,rsssf:arg68:346,,
+1968-metropolitano-0162,1968 Metropolitano,Primeira fase,B,11,1968-05-12,,Argentinos Juniors,Rosario Central,1,3,,,,,,,RSSSF,rsssf:arg68:348,,
+1968-metropolitano-0163,1968 Metropolitano,Primeira fase,B,11,1968-05-12,,Chacarita Juniors,Tigre,2,0,,,,,,,RSSSF,rsssf:arg68:349,,
+1968-metropolitano-0164,1968 Metropolitano,Primeira fase,B,11,1968-05-12,,Gimnasia La Plata,Quilmes,1,1,,,,,,,RSSSF,rsssf:arg68:350,,
+1968-metropolitano-0165,1968 Metropolitano,Primeira fase,B,11,1968-05-13,,Independiente,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg68:352,,
+1968-metropolitano-0166,1968 Metropolitano,Primeira fase,B,12,1968-05-19,,Argentinos Juniors,Tigre,3,0,,,,,,,RSSSF,rsssf:arg68:355,,
+1968-metropolitano-0167,1968 Metropolitano,Primeira fase,B,12,1968-05-19,,Chacarita Juniors,Huracán,0,1,,,,,,,RSSSF,rsssf:arg68:356,,
+1968-metropolitano-0168,1968 Metropolitano,Primeira fase,B,12,1968-05-19,,Gimnasia La Plata,Los Andes,2,1,,,,,,,RSSSF,rsssf:arg68:357,,
+1968-metropolitano-0169,1968 Metropolitano,Primeira fase,B,12,1968-05-19,,Independiente,Quilmes,2,1,,,,,,,RSSSF,rsssf:arg68:358,,
+1968-metropolitano-0170,1968 Metropolitano,Primeira fase,B,12,1968-05-19,,River Plate,Rosario Central,0,0,,,,,,,RSSSF,rsssf:arg68:359,,
+1968-metropolitano-0171,1968 Metropolitano,Primeira fase,B,13,1968-05-24,,Quilmes,Vélez Sarsfield,2,2,,,,,,,RSSSF,rsssf:arg68:363,,
+1968-metropolitano-0172,1968 Metropolitano,Primeira fase,B,13,1968-05-26,,Los Andes,Independiente,1,1,,,,,,,RSSSF,rsssf:arg68:365,,
+1968-metropolitano-0173,1968 Metropolitano,Primeira fase,B,13,1968-05-26,,Rosario Central,Gimnasia La Plata,4,1,,,,,,,RSSSF,rsssf:arg68:366,,
+1968-metropolitano-0174,1968 Metropolitano,Primeira fase,B,13,1968-05-26,,Tigre,River Plate,0,3,,,,,,,RSSSF,rsssf:arg68:367,,
+1968-metropolitano-0175,1968 Metropolitano,Primeira fase,B,13,1968-05-27,,Huracán,Argentinos Juniors,1,1,,,,,,,RSSSF,rsssf:arg68:369,,
+1968-metropolitano-0176,1968 Metropolitano,Primeira fase,B,14,1968-05-31,,Argentinos Juniors,Chacarita Juniors,0,1,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:373,,at Atlanta
+1968-metropolitano-0177,1968 Metropolitano,Primeira fase,B,14,1968-06-02,,Gimnasia La Plata,Tigre,5,1,,,,,,,RSSSF,rsssf:arg68:375,,
+1968-metropolitano-0178,1968 Metropolitano,Primeira fase,B,14,1968-06-02,,River Plate,Huracán,1,0,,,,,,,RSSSF,rsssf:arg68:376,,
+1968-metropolitano-0179,1968 Metropolitano,Primeira fase,B,14,1968-06-02,,Vélez Sarsfield,Los Andes,3,0,,,,,,,RSSSF,rsssf:arg68:377,,
+1968-metropolitano-0180,1968 Metropolitano,Primeira fase,B,14,1968-06-03,,Independiente,Rosario Central,4,1,,,,,,,RSSSF,rsssf:arg68:379,,
+1968-metropolitano-0181,1968 Metropolitano,Primeira fase,B,15,1968-06-09,,Chacarita Juniors,River Plate,0,3,,,,,,,RSSSF,rsssf:arg68:382,,
+1968-metropolitano-0182,1968 Metropolitano,Primeira fase,B,15,1968-06-09,,Huracán,Gimnasia La Plata,8,0,,,,,,,RSSSF,rsssf:arg68:383,,
+1968-metropolitano-0183,1968 Metropolitano,Primeira fase,B,15,1968-06-09,,Los Andes,Quilmes,3,1,,,,,,,RSSSF,rsssf:arg68:384,,
+1968-metropolitano-0184,1968 Metropolitano,Primeira fase,B,15,1968-06-09,,Rosario Central,Vélez Sarsfield,2,1,,,,,,,RSSSF,rsssf:arg68:385,,
+1968-metropolitano-0185,1968 Metropolitano,Primeira fase,B,15,1968-06-09,,Tigre,Independiente,1,2,,,,,,,RSSSF,rsssf:arg68:386,,
+1968-metropolitano-0186,1968 Metropolitano,Primeira fase,B,16,1968-06-14,,Vélez Sarsfield,Tigre,0,0,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:390,,at Atlanta
+1968-metropolitano-0187,1968 Metropolitano,Primeira fase,B,16,1968-06-16,,Gimnasia La Plata,Chacarita Juniors,1,4,,,,,,,RSSSF,rsssf:arg68:392,,
+1968-metropolitano-0188,1968 Metropolitano,Primeira fase,B,16,1968-06-16,,Independiente,Huracán,3,2,,,,,,,RSSSF,rsssf:arg68:393,,
+1968-metropolitano-0189,1968 Metropolitano,Primeira fase,B,16,1968-06-16,,Quilmes,Rosario Central,3,2,,,,,,,RSSSF,rsssf:arg68:394,,
+1968-metropolitano-0190,1968 Metropolitano,Primeira fase,B,16,1968-06-17,,River Plate,Argentinos Juniors,1,0,,,,,,,RSSSF,rsssf:arg68:396,,
+1968-metropolitano-0191,1968 Metropolitano,Primeira fase,B,17,1968-06-23,,Argentinos Juniors,Gimnasia La Plata,1,1,,,,,,,RSSSF,rsssf:arg68:400,,
+1968-metropolitano-0192,1968 Metropolitano,Primeira fase,B,17,1968-06-23,,Chacarita Juniors,Independiente,0,0,,,,,,,RSSSF,rsssf:arg68:401,,
+1968-metropolitano-0193,1968 Metropolitano,Primeira fase,B,17,1968-06-23,,Huracán,Vélez Sarsfield,0,0,,,,,,,RSSSF,rsssf:arg68:402,,
+1968-metropolitano-0194,1968 Metropolitano,Primeira fase,B,17,1968-06-23,,Rosario Central,Los Andes,1,0,,,,,,,RSSSF,rsssf:arg68:403,,
+1968-metropolitano-0195,1968 Metropolitano,Primeira fase,B,17,1968-07-03,,Tigre,Quilmes,0,2,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:405,,at Atlanta
+1968-metropolitano-0196,1968 Metropolitano,Primeira fase,B,18,1968-06-28,,Independiente,Argentinos Juniors,4,0,,,,,,,RSSSF,rsssf:arg68:409,,
+1968-metropolitano-0197,1968 Metropolitano,Primeira fase,B,18,1968-06-30,,Gimnasia La Plata,River Plate,0,1,,,,,,,RSSSF,rsssf:arg68:411,,
+1968-metropolitano-0198,1968 Metropolitano,Primeira fase,B,18,1968-06-30,,Los Andes,Tigre,4,0,,,,,,,RSSSF,rsssf:arg68:412,,
+1968-metropolitano-0199,1968 Metropolitano,Primeira fase,B,18,1968-06-30,,Quilmes,Huracán,0,2,,,,,,,RSSSF,rsssf:arg68:413,,
+1968-metropolitano-0200,1968 Metropolitano,Primeira fase,B,18,1968-06-30,,Vélez Sarsfield,Chacarita Juniors,3,1,,,,,,,RSSSF,rsssf:arg68:414,,
+1968-metropolitano-0201,1968 Metropolitano,Primeira fase,B,19,1968-07-07,,Argentinos Juniors,Vélez Sarsfield,2,4,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:418,,at Atlanta
+1968-metropolitano-0202,1968 Metropolitano,Primeira fase,B,19,1968-07-07,,Huracán,Los Andes,1,0,,,,,,,RSSSF,rsssf:arg68:419,,
+1968-metropolitano-0203,1968 Metropolitano,Primeira fase,B,19,1968-07-07,,River Plate,Independiente,1,0,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg68:420,,at San Lorenzo de Almagro
+1968-metropolitano-0204,1968 Metropolitano,Primeira fase,B,19,1968-07-07,,Tigre,Rosario Central,0,4,,,,,,,RSSSF,rsssf:arg68:421,,
+1968-metropolitano-0205,1968 Metropolitano,Primeira fase,B,19,1968-07-08,,Chacarita Juniors,Quilmes,1,2,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg68:423,,at Atlanta
+1968-metropolitano-0206,1968 Metropolitano,Primeira fase,B,20,1968-07-12,,Independiente,Gimnasia La Plata,1,0,,,,,,,RSSSF,rsssf:arg68:427,,
+1968-metropolitano-0207,1968 Metropolitano,Primeira fase,B,20,1968-07-14,,Los Andes,Chacarita Juniors,1,1,,,,,,,RSSSF,rsssf:arg68:429,,
+1968-metropolitano-0208,1968 Metropolitano,Primeira fase,B,20,1968-07-14,,Quilmes,Argentinos Juniors,2,2,,,,,,,RSSSF,rsssf:arg68:430,,
+1968-metropolitano-0209,1968 Metropolitano,Primeira fase,B,20,1968-07-14,,Rosario Central,Huracán,3,1,,,,,,,RSSSF,rsssf:arg68:431,,
+1968-metropolitano-0210,1968 Metropolitano,Primeira fase,B,20,1968-07-14,,Vélez Sarsfield,River Plate,1,1,,,,,,,RSSSF,rsssf:arg68:432,,
+1968-metropolitano-0211,1968 Metropolitano,Primeira fase,B,21,1968-07-19,,Huracán,Tigre,2,0,,,,,,,RSSSF,rsssf:arg68:436,,
+1968-metropolitano-0212,1968 Metropolitano,Primeira fase,B,21,1968-07-21,,Argentinos Juniors,Los Andes,1,3,,,,,,,RSSSF,rsssf:arg68:438,,
+1968-metropolitano-0213,1968 Metropolitano,Primeira fase,B,21,1968-07-21,,Chacarita Juniors,Rosario Central,0,0,,,,,,,RSSSF,rsssf:arg68:439,,
+1968-metropolitano-0214,1968 Metropolitano,Primeira fase,B,21,1968-07-21,,River Plate,Quilmes,3,3,,,,,,,RSSSF,rsssf:arg68:440,,
+1968-metropolitano-0215,1968 Metropolitano,Primeira fase,B,21,1968-07-22,,Gimnasia La Plata,Vélez Sarsfield,0,3,,,,,,,RSSSF,rsssf:arg68:442,,
+1968-metropolitano-0216,1968 Metropolitano,Primeira fase,B,22,1968-07-28,,Los Andes,River Plate,1,1,,,,,,,RSSSF,rsssf:arg68:445,,
+1968-metropolitano-0217,1968 Metropolitano,Primeira fase,B,22,1968-07-28,,Quilmes,Gimnasia La Plata,2,2,,,,,,,RSSSF,rsssf:arg68:446,,
+1968-metropolitano-0218,1968 Metropolitano,Primeira fase,B,22,1968-07-28,,Rosario Central,Argentinos Juniors,0,0,,,,,,,RSSSF,rsssf:arg68:447,,
+1968-metropolitano-0219,1968 Metropolitano,Primeira fase,B,22,1968-07-28,,Tigre,Chacarita Juniors,1,3,,,,,,,RSSSF,rsssf:arg68:448,,
+1968-metropolitano-0220,1968 Metropolitano,Primeira fase,B,22,1968-07-28,,Vélez Sarsfield,Independiente,1,0,,,,,,,RSSSF,rsssf:arg68:449,,
+1968-metropolitano-0221,1968 Metropolitano,Primeira fase,,1,1968-03-03,,Vélez Sarsfield,Ferro Carril Oeste,2,2,,,,,,,RSSSF,rsssf:arg68:454,,jogo interzonal
+1968-metropolitano-0222,1968 Metropolitano,Primeira fase,,2,1968-03-10,,Atlanta,Chacarita Juniors,0,1,,,,,,,RSSSF,rsssf:arg68:457,,jogo interzonal
+1968-metropolitano-0223,1968 Metropolitano,Primeira fase,,3,1968-03-15,,Quilmes,Lanús,1,1,,,,,,,RSSSF,rsssf:arg68:460,,jogo interzonal
+1968-metropolitano-0224,1968 Metropolitano,Primeira fase,,4,1968-03-24,,Platense,Argentinos Juniors,1,1,,,,,,,RSSSF,rsssf:arg68:463,,jogo interzonal
+1968-metropolitano-0225,1968 Metropolitano,Primeira fase,,5,1968-03-31,,Los Andes,Banfield,2,1,,,,,,,RSSSF,rsssf:arg68:466,,jogo interzonal
+1968-metropolitano-0226,1968 Metropolitano,Primeira fase,,6,1968-04-07,,Boca Juniors,River Plate,1,1,,,,,,,RSSSF,rsssf:arg68:469,,jogo interzonal
+1968-metropolitano-0227,1968 Metropolitano,Primeira fase,,7,1968-04-13,,Rosario Central,Newell's Old Boys,1,1,,,,,,,RSSSF,rsssf:arg68:472,,jogo interzonal
+1968-metropolitano-0228,1968 Metropolitano,Primeira fase,,8,1968-05-30,,Estudiantes,Gimnasia La Plata,3,3,,,,,,,RSSSF,rsssf:arg68:475,,jogo interzonal
+1968-metropolitano-0229,1968 Metropolitano,Primeira fase,,9,1968-04-28,,Tigre,Colón,1,0,,,,,,,RSSSF,rsssf:arg68:478,,jogo interzonal
+1968-metropolitano-0230,1968 Metropolitano,Primeira fase,,10,1968-05-05,,Racing Club,Independiente,1,0,,,,,,,RSSSF,rsssf:arg68:481,,jogo interzonal
+1968-metropolitano-0231,1968 Metropolitano,Primeira fase,,11,1968-05-12,,Huracán,San Lorenzo,0,0,,,,,,,RSSSF,rsssf:arg68:484,,jogo interzonal
+1968-metropolitano-0232,1968 Metropolitano,Primeira fase,,12,1968-05-19,,Ferro Carril Oeste,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg68:487,,jogo interzonal
+1968-metropolitano-0233,1968 Metropolitano,Primeira fase,,13,1968-05-26,,Chacarita Juniors,Atlanta,2,1,,,,,,,RSSSF,rsssf:arg68:490,,jogo interzonal
+1968-metropolitano-0234,1968 Metropolitano,Primeira fase,,14,1968-06-02,,Lanús,Quilmes,1,0,,,,,,,RSSSF,rsssf:arg68:493,,jogo interzonal
+1968-metropolitano-0235,1968 Metropolitano,Primeira fase,,15,1968-06-09,,Argentinos Juniors,Platense,1,0,,,,,,,RSSSF,rsssf:arg68:496,,jogo interzonal
+1968-metropolitano-0236,1968 Metropolitano,Primeira fase,,16,1968-06-16,,Banfield,Los Andes,1,1,,,,,,,RSSSF,rsssf:arg68:499,,jogo interzonal
+1968-metropolitano-0237,1968 Metropolitano,Primeira fase,,17,1968-06-23,,River Plate,Boca Juniors,0,0,,,,,,,RSSSF,rsssf:arg68:502,,jogo interzonal
+1968-metropolitano-0238,1968 Metropolitano,Primeira fase,,18,1968-06-30,,Newell's Old Boys,Rosario Central,1,1,,,,,,,RSSSF,rsssf:arg68:505,,jogo interzonal
+1968-metropolitano-0239,1968 Metropolitano,Primeira fase,,19,1968-07-07,,Gimnasia La Plata,Estudiantes,1,6,,,,,,,RSSSF,rsssf:arg68:508,,jogo interzonal
+1968-metropolitano-0240,1968 Metropolitano,Primeira fase,,20,1968-07-14,,Colón,Tigre,4,0,,,,,,,RSSSF,rsssf:arg68:511,,jogo interzonal
+1968-metropolitano-0241,1968 Metropolitano,Primeira fase,,21,1968-07-21,,Independiente,Racing Club,2,2,,,,,,,RSSSF,rsssf:arg68:514,,jogo interzonal
+1968-metropolitano-0242,1968 Metropolitano,Primeira fase,,22,1968-07-27,,San Lorenzo,Huracán,2,2,,,,,,,RSSSF,rsssf:arg68:517,,jogo interzonal
+1968-metropolitano-0243,1968 Metropolitano,Semifinal,,,1968-07-31,,San Lorenzo,River Plate,3,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg68:522,,at Racing Club
+1968-metropolitano-0244,1968 Metropolitano,Semifinal,,,1968-08-01,,Vélez Sarsfield,Estudiantes,0,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg68:524,,at Racing Club
+1968-metropolitano-0245,1968 Metropolitano,Final,,,1968-08-04,,San Lorenzo,Estudiantes,2,1,,,,Estádio do River Plate,,,RSSSF,rsssf:arg68:528,,"at River Plate, aet"
 1968-nacional-0001,1968 Nacional,Fase única,,1,1968-09-06,,Estudiantes,Independiente Rivadavia,1,0,,,,,,,RSSSF,rsssf:arg68:820,,
 1968-nacional-0002,1968 Nacional,Fase única,,1,1968-09-08,,Belgrano,Lanús,0,0,,,,,,,RSSSF,rsssf:arg68:822,,
 1968-nacional-0003,1968 Nacional,Fase única,,1,1968-09-08,,Los Andes,Huracán de Ingeniero White,5,0,,,,,,,RSSSF,rsssf:arg68:823,,
@@ -22009,7 +22008,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1974-nacional-0204,1974 Nacional,Primeira fase,C,15,1974-11-03,,Racing Club,Deportivo Mandiyú,2,0,,,,,,,RSSSF,rsssf:arg74:818,,
 1974-nacional-0205,1974 Nacional,Primeira fase,C,15,1974-11-03,,San Lorenzo,Atlético Regina,4,0,,,,,,,RSSSF,rsssf:arg74:819,,
 1974-nacional-0206,1974 Nacional,Primeira fase,C,15,1974-11-03,,San Martín de Tucumán,Chacarita Juniors,1,0,,,,Estádio do Central Córdoba de Santiago del Estero,,,RSSSF,rsssf:arg74:820,,at Central Córdoba (SdE)
-1974-nacional-0207,1974 Nacional,Primeira fase,C,16,1974-11-10,,Aldosivi,San Martín de Tucumán,1,1,,,,General San Martín,,,RSSSF,rsssf:arg74:823,,at General San Martín
+1974-nacional-0207,1974 Nacional,Primeira fase,C,16,1974-11-10,,Aldosivi,San Martín de Tucumán,1,1,,,,General San Martín (Tandil),,,RSSSF,rsssf:arg74:823,,at General San Martín (Tandil)
 1974-nacional-0208,1974 Nacional,Primeira fase,C,16,1974-11-10,,Chacarita Juniors,Godoy Cruz,2,0,,,,,,,RSSSF,rsssf:arg74:825,,
 1974-nacional-0209,1974 Nacional,Primeira fase,C,16,1974-11-10,,Deportivo Mandiyú,San Lorenzo,2,2,,,,Lipton,,,RSSSF,rsssf:arg74:826,,at Lipton
 1974-nacional-0210,1974 Nacional,Primeira fase,C,16,1974-11-10,,Ferro Carril Oeste,Racing Club,2,1,,,,,,,RSSSF,rsssf:arg74:827,,
@@ -22017,7 +22016,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1974-nacional-0212,1974 Nacional,Primeira fase,C,17,1974-11-18,,Godoy Cruz,Aldosivi,2,1,,,,,,,RSSSF,rsssf:arg74:831,,
 1974-nacional-0213,1974 Nacional,Primeira fase,C,17,1974-11-18,,Racing Club,Chacarita Juniors,4,3,,,,,,,RSSSF,rsssf:arg74:832,,
 1974-nacional-0214,1974 Nacional,Primeira fase,C,17,1974-11-18,,San Lorenzo,Ferro Carril Oeste,1,1,,,,,,,RSSSF,rsssf:arg74:833,,
-1974-nacional-0215,1974 Nacional,Primeira fase,C,18,1974-11-24,,Aldosivi,Racing Club,3,1,,,,General San Martín,,,RSSSF,rsssf:arg74:836,,at General San Martín
+1974-nacional-0215,1974 Nacional,Primeira fase,C,18,1974-11-24,,Aldosivi,Racing Club,3,1,,,,General San Martín (Tandil),,,RSSSF,rsssf:arg74:836,,at General San Martín (Tandil)
 1974-nacional-0216,1974 Nacional,Primeira fase,C,18,1974-11-24,,Chacarita Juniors,San Lorenzo,1,3,,,,,,,RSSSF,rsssf:arg74:838,,
 1974-nacional-0217,1974 Nacional,Primeira fase,C,18,1974-11-24,,Ferro Carril Oeste,Atlético Regina,2,0,,,,,,,RSSSF,rsssf:arg74:839,,
 1974-nacional-0218,1974 Nacional,Primeira fase,C,18,1974-11-24,,San Martín de Tucumán,Godoy Cruz,1,1,,,,,,,RSSSF,rsssf:arg74:840,,
@@ -22829,354 +22828,352 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1976-metropolitano-0005,1976 Metropolitano,Primeira fase,A,1,1976-02-15,,Colón,San Telmo,0,1,,,,,,,RSSSF,rsssf:arg76:46,,
 1976-metropolitano-0006,1976 Metropolitano,Primeira fase,A,2,1976-02-18,,San Telmo,Ferro Carril Oeste,3,5,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:51,,at Huracán (Buenos Aires)
 1976-metropolitano-0007,1976 Metropolitano,Primeira fase,A,2,1976-02-18,,Banfield,Colón,1,1,,,,,,,RSSSF,rsssf:arg76:53,,
-1976-metropolitano-0008,1976 Metropolitano,Primeira fase,A,2,1976-02-18,,Atlanta,Estudiantes,,,,,awd,,,,RSSSF,rsssf:arg76:55,Galletti,originally 0-1
+1976-metropolitano-0008,1976 Metropolitano,Primeira fase,A,2,1976-02-18,,Atlanta,Estudiantes,1,0,,,awd,,,,RSSSF,rsssf:arg76:55,,"originally 0-1; resultado dado em 26/02/1976 (a página repete o jogo nessa data, ""1-0 [awarded]""); em campo, 0-1, gol de Galletti"
 1976-metropolitano-0009,1976 Metropolitano,Primeira fase,A,2,1976-02-18,,Independiente,Rosario Central,4,2,,,,,,,RSSSF,rsssf:arg76:57,,
 1976-metropolitano-0010,1976 Metropolitano,Primeira fase,A,2,1976-02-18,,All Boys,Huracán,1,2,,,,,,,RSSSF,rsssf:arg76:59,,
-1976-metropolitano-0011,1976 Metropolitano,Primeira fase,A,2,1976-02-26,,Atlanta,Estudiantes,1,0,,,,,,,RSSSF,rsssf:arg76:62,,awarded
-1976-metropolitano-0012,1976 Metropolitano,Primeira fase,A,3,1976-02-22,,Huracán,Boca Juniors,2,1,,,,,,,RSSSF,rsssf:arg76:66,,
-1976-metropolitano-0013,1976 Metropolitano,Primeira fase,A,3,1976-02-22,,Rosario Central,All Boys,4,0,,,,,,,RSSSF,rsssf:arg76:68,,
-1976-metropolitano-0014,1976 Metropolitano,Primeira fase,A,3,1976-02-22,,Estudiantes,Independiente,2,2,,,,,,,RSSSF,rsssf:arg76:70,,
-1976-metropolitano-0015,1976 Metropolitano,Primeira fase,A,3,1976-02-22,,Colón,Atlanta,1,0,,,,,,,RSSSF,rsssf:arg76:72,,
-1976-metropolitano-0016,1976 Metropolitano,Primeira fase,A,3,1976-02-22,,Ferro Carril Oeste,Banfield,1,0,,,,,,,RSSSF,rsssf:arg76:74,,
-1976-metropolitano-0017,1976 Metropolitano,Primeira fase,A,4,1976-03-01,,Banfield,San Telmo,2,2,,,,,,,RSSSF,rsssf:arg76:79,,
-1976-metropolitano-0018,1976 Metropolitano,Primeira fase,A,4,1976-03-01,,Atlanta,Ferro Carril Oeste,1,2,,,,,,,RSSSF,rsssf:arg76:81,,
-1976-metropolitano-0019,1976 Metropolitano,Primeira fase,A,4,1976-03-01,,Independiente,Colón,3,2,,,,,,,RSSSF,rsssf:arg76:83,,
-1976-metropolitano-0020,1976 Metropolitano,Primeira fase,A,4,1976-03-01,,All Boys,Estudiantes,2,2,,,,,,,RSSSF,rsssf:arg76:85,,
-1976-metropolitano-0021,1976 Metropolitano,Primeira fase,A,4,1976-03-01,,Boca Juniors,Rosario Central,1,0,,,,,,,RSSSF,rsssf:arg76:87,,
-1976-metropolitano-0022,1976 Metropolitano,Primeira fase,A,5,1976-03-07,,Rosario Central,Huracán,1,2,,,,,,,RSSSF,rsssf:arg76:92,,
-1976-metropolitano-0023,1976 Metropolitano,Primeira fase,A,5,1976-03-07,,Estudiantes,Boca Juniors,0,0,,,,,,,RSSSF,rsssf:arg76:94,,
-1976-metropolitano-0024,1976 Metropolitano,Primeira fase,A,5,1976-03-07,,Colón,All Boys,1,0,,,,,,,RSSSF,rsssf:arg76:95,,
-1976-metropolitano-0025,1976 Metropolitano,Primeira fase,A,5,1976-03-07,,Ferro Carril Oeste,Independiente,0,0,,,,,,,RSSSF,rsssf:arg76:97,,
-1976-metropolitano-0026,1976 Metropolitano,Primeira fase,A,5,1976-03-07,,San Telmo,Atlanta,0,0,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:98,,at Huracán (Buenos Aires)
-1976-metropolitano-0027,1976 Metropolitano,Primeira fase,A,6,1976-03-12,,Boca Juniors,Colón,1,0,,,,,,,RSSSF,rsssf:arg76:102,,
-1976-metropolitano-0028,1976 Metropolitano,Primeira fase,A,6,1976-03-14,,Atlanta,Banfield,2,0,,,,,,,RSSSF,rsssf:arg76:105,,
-1976-metropolitano-0029,1976 Metropolitano,Primeira fase,A,6,1976-03-14,,Independiente,San Telmo,3,0,,,,,,,RSSSF,rsssf:arg76:107,,
-1976-metropolitano-0030,1976 Metropolitano,Primeira fase,A,6,1976-03-14,,All Boys,Ferro Carril Oeste,1,0,,,,,,,RSSSF,rsssf:arg76:109,,
-1976-metropolitano-0031,1976 Metropolitano,Primeira fase,A,6,1976-03-14,,Huracán,Estudiantes,1,1,,,,,,,RSSSF,rsssf:arg76:111,,
-1976-metropolitano-0032,1976 Metropolitano,Primeira fase,A,7,1976-03-17,,Estudiantes,Rosario Central,1,0,,,,,,,RSSSF,rsssf:arg76:116,,
-1976-metropolitano-0033,1976 Metropolitano,Primeira fase,A,7,1976-03-17,,Colón,Huracán,0,1,,,,,,,RSSSF,rsssf:arg76:118,,
-1976-metropolitano-0034,1976 Metropolitano,Primeira fase,A,7,1976-03-17,,Ferro Carril Oeste,Boca Juniors,0,0,,,,,,,RSSSF,rsssf:arg76:120,,
-1976-metropolitano-0035,1976 Metropolitano,Primeira fase,A,7,1976-03-17,,San Telmo,All Boys,2,0,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:121,,at Huracán (Buenos Aires)
-1976-metropolitano-0036,1976 Metropolitano,Primeira fase,A,7,1976-03-17,,Banfield,Independiente,3,3,,,,,,,RSSSF,rsssf:arg76:123,,
-1976-metropolitano-0037,1976 Metropolitano,Primeira fase,A,8,1976-03-19,,Independiente,Atlanta,2,1,,,,,,,RSSSF,rsssf:arg76:128,,
-1976-metropolitano-0038,1976 Metropolitano,Primeira fase,A,8,1976-03-21,,All Boys,Banfield,2,2,,,,,,,RSSSF,rsssf:arg76:131,,
-1976-metropolitano-0039,1976 Metropolitano,Primeira fase,A,8,1976-03-21,,Boca Juniors,San Telmo,2,1,,,,,,,RSSSF,rsssf:arg76:133,,
-1976-metropolitano-0040,1976 Metropolitano,Primeira fase,A,8,1976-03-21,,Huracán,Ferro Carril Oeste,5,1,,,,,,,RSSSF,rsssf:arg76:135,,
-1976-metropolitano-0041,1976 Metropolitano,Primeira fase,A,8,1976-03-21,,Rosario Central,Colón,1,4,,,,Junín,,,RSSSF,rsssf:arg76:137,,at Junín
-1976-metropolitano-0042,1976 Metropolitano,Primeira fase,A,9,1976-03-28,,Colón,Estudiantes,4,3,,,,,,,RSSSF,rsssf:arg76:142,,
-1976-metropolitano-0043,1976 Metropolitano,Primeira fase,A,9,1976-03-28,,Ferro Carril Oeste,Rosario Central,2,2,,,,,,,RSSSF,rsssf:arg76:144,,
-1976-metropolitano-0044,1976 Metropolitano,Primeira fase,A,9,1976-03-28,,San Telmo,Huracán,0,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:146,,at Huracán (Buenos Aires)
-1976-metropolitano-0045,1976 Metropolitano,Primeira fase,A,9,1976-03-28,,Banfield,Boca Juniors,3,3,,,,,,,RSSSF,rsssf:arg76:148,,
-1976-metropolitano-0046,1976 Metropolitano,Primeira fase,A,9,1976-03-28,,Atlanta,All Boys,2,2,,,,,,,RSSSF,rsssf:arg76:150,,
-1976-metropolitano-0047,1976 Metropolitano,Primeira fase,A,10,1976-04-02,,Huracán,Banfield,1,1,,,,,,,RSSSF,rsssf:arg76:155,,
-1976-metropolitano-0048,1976 Metropolitano,Primeira fase,A,10,1976-04-04,,All Boys,Independiente,0,0,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:158,,at Ferro Carril Oeste (Buenos Aires)
-1976-metropolitano-0049,1976 Metropolitano,Primeira fase,A,10,1976-04-04,,Boca Juniors,Atlanta,3,0,,,,,,,RSSSF,rsssf:arg76:159,,
-1976-metropolitano-0050,1976 Metropolitano,Primeira fase,A,10,1976-04-04,,Rosario Central,San Telmo,3,1,,,,Estádio do Villa Dálmine,,,RSSSF,rsssf:arg76:161,,at Villa Dálmine
-1976-metropolitano-0051,1976 Metropolitano,Primeira fase,A,10,1976-04-04,,Estudiantes,Ferro Carril Oeste,1,0,,,,,,,RSSSF,rsssf:arg76:163,,
-1976-metropolitano-0052,1976 Metropolitano,Primeira fase,A,11,1976-04-11,,Ferro Carril Oeste,Colón,6,3,,,,,,,RSSSF,rsssf:arg76:168,,
-1976-metropolitano-0053,1976 Metropolitano,Primeira fase,A,11,1976-04-11,,San Telmo,Estudiantes,2,2,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:171,,at Huracán (Buenos Aires)
-1976-metropolitano-0054,1976 Metropolitano,Primeira fase,A,11,1976-04-11,,Banfield,Rosario Central,1,3,,,,,,,RSSSF,rsssf:arg76:173,,
-1976-metropolitano-0055,1976 Metropolitano,Primeira fase,A,11,1976-04-11,,Atlanta,Huracán,0,2,,,,,,,RSSSF,rsssf:arg76:175,,
-1976-metropolitano-0056,1976 Metropolitano,Primeira fase,A,11,1976-04-11,,Independiente,Boca Juniors,1,1,,,,,,,RSSSF,rsssf:arg76:177,,
-1976-metropolitano-0057,1976 Metropolitano,Primeira fase,A,12,1976-04-14,,All Boys,Boca Juniors,1,2,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:182,,at Vélez Sarsfield
-1976-metropolitano-0058,1976 Metropolitano,Primeira fase,A,12,1976-04-15,,Independiente,Huracán,2,2,,,,,,,RSSSF,rsssf:arg76:185,,
-1976-metropolitano-0059,1976 Metropolitano,Primeira fase,A,12,1976-04-15,,Atlanta,Rosario Central,1,1,,,,,,,RSSSF,rsssf:arg76:187,,
-1976-metropolitano-0060,1976 Metropolitano,Primeira fase,A,12,1976-04-15,,Banfield,Estudiantes,2,3,,,,,,,RSSSF,rsssf:arg76:189,,
-1976-metropolitano-0061,1976 Metropolitano,Primeira fase,A,12,1976-04-15,,San Telmo,Colón,3,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:191,,at Huracán (Buenos Aires)
-1976-metropolitano-0062,1976 Metropolitano,Primeira fase,A,13,1976-04-18,,Ferro Carril Oeste,San Telmo,1,1,,,,,,,RSSSF,rsssf:arg76:196,,
-1976-metropolitano-0063,1976 Metropolitano,Primeira fase,A,13,1976-04-18,,Colón,Banfield,3,0,,,,,,,RSSSF,rsssf:arg76:198,,
-1976-metropolitano-0064,1976 Metropolitano,Primeira fase,A,13,1976-04-18,,Estudiantes,Atlanta,5,0,,,,,,,RSSSF,rsssf:arg76:200,,
-1976-metropolitano-0065,1976 Metropolitano,Primeira fase,A,13,1976-04-18,,Rosario Central,Independiente,0,0,,,,,,,RSSSF,rsssf:arg76:202,,
-1976-metropolitano-0066,1976 Metropolitano,Primeira fase,A,13,1976-04-18,,Huracán,All Boys,5,0,,,,,,,RSSSF,rsssf:arg76:203,,
-1976-metropolitano-0067,1976 Metropolitano,Primeira fase,A,14,1976-04-25,,Boca Juniors,Huracán,0,0,,,,,,,RSSSF,rsssf:arg76:208,,
-1976-metropolitano-0068,1976 Metropolitano,Primeira fase,A,14,1976-04-25,,All Boys,Rosario Central,0,0,,,,,,,RSSSF,rsssf:arg76:209,,
-1976-metropolitano-0069,1976 Metropolitano,Primeira fase,A,14,1976-04-25,,Independiente,Estudiantes,0,1,,,,,,,RSSSF,rsssf:arg76:210,,
-1976-metropolitano-0070,1976 Metropolitano,Primeira fase,A,14,1976-04-25,,Atlanta,Colón,0,2,,,,,,,RSSSF,rsssf:arg76:212,,
-1976-metropolitano-0071,1976 Metropolitano,Primeira fase,A,14,1976-04-25,,Banfield,Ferro Carril Oeste,1,0,,,,,,,RSSSF,rsssf:arg76:214,,
-1976-metropolitano-0072,1976 Metropolitano,Primeira fase,A,15,1976-04-30,,Estudiantes,All Boys,1,1,,,,,,,RSSSF,rsssf:arg76:219,,
-1976-metropolitano-0073,1976 Metropolitano,Primeira fase,A,15,1976-05-02,,San Telmo,Banfield,1,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:222,,at Huracán (Buenos Aires)
-1976-metropolitano-0074,1976 Metropolitano,Primeira fase,A,15,1976-05-02,,Ferro Carril Oeste,Atlanta,1,0,,,,,,,RSSSF,rsssf:arg76:224,,
-1976-metropolitano-0075,1976 Metropolitano,Primeira fase,A,15,1976-05-02,,Colón,Independiente,2,2,,,,,,,RSSSF,rsssf:arg76:226,,
-1976-metropolitano-0076,1976 Metropolitano,Primeira fase,A,15,1976-05-02,,Rosario Central,Boca Juniors,5,1,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg76:228,,at Newell's Old Boys
-1976-metropolitano-0077,1976 Metropolitano,Primeira fase,A,16,1976-05-07,,Huracán,Rosario Central,1,1,,,,,,,RSSSF,rsssf:arg76:233,,
-1976-metropolitano-0078,1976 Metropolitano,Primeira fase,A,16,1976-05-09,,Boca Juniors,Estudiantes,3,0,,,,,,,RSSSF,rsssf:arg76:236,,
-1976-metropolitano-0079,1976 Metropolitano,Primeira fase,A,16,1976-05-09,,All Boys,Colón,1,1,,,,,,,RSSSF,rsssf:arg76:238,,
-1976-metropolitano-0080,1976 Metropolitano,Primeira fase,A,16,1976-05-09,,Independiente,Ferro Carril Oeste,1,1,,,,,,,RSSSF,rsssf:arg76:240,,
-1976-metropolitano-0081,1976 Metropolitano,Primeira fase,A,16,1976-05-09,,Atlanta,San Telmo,0,0,,,,,,,RSSSF,rsssf:arg76:242,,
-1976-metropolitano-0082,1976 Metropolitano,Primeira fase,A,17,1976-05-15,,San Telmo,Independiente,0,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:246,,at Huracán (Buenos Aires)
-1976-metropolitano-0083,1976 Metropolitano,Primeira fase,A,17,1976-05-16,,Banfield,Atlanta,5,2,,,,,,,RSSSF,rsssf:arg76:249,,
-1976-metropolitano-0084,1976 Metropolitano,Primeira fase,A,17,1976-05-16,,Ferro Carril Oeste,All Boys,1,1,,,,,,,RSSSF,rsssf:arg76:251,,
-1976-metropolitano-0085,1976 Metropolitano,Primeira fase,A,17,1976-05-16,,Colón,Boca Juniors,1,0,,,,,,,RSSSF,rsssf:arg76:253,,
-1976-metropolitano-0086,1976 Metropolitano,Primeira fase,A,17,1976-05-16,,Estudiantes,Huracán,0,0,,,,,,,RSSSF,rsssf:arg76:255,,
-1976-metropolitano-0087,1976 Metropolitano,Primeira fase,A,18,1976-05-23,,Rosario Central,Estudiantes,0,1,,,,,,,RSSSF,rsssf:arg76:259,,
-1976-metropolitano-0088,1976 Metropolitano,Primeira fase,A,18,1976-05-23,,Huracán,Colón,4,2,,,,,,,RSSSF,rsssf:arg76:261,,
-1976-metropolitano-0089,1976 Metropolitano,Primeira fase,A,18,1976-05-23,,Boca Juniors,Ferro Carril Oeste,3,2,,,,,,,RSSSF,rsssf:arg76:263,,
-1976-metropolitano-0090,1976 Metropolitano,Primeira fase,A,18,1976-05-23,,All Boys,San Telmo,2,1,,,,,,,RSSSF,rsssf:arg76:265,,
-1976-metropolitano-0091,1976 Metropolitano,Primeira fase,A,18,1976-05-23,,Independiente,Banfield,1,0,,,,,,,RSSSF,rsssf:arg76:267,,
-1976-metropolitano-0092,1976 Metropolitano,Primeira fase,A,19,1976-05-25,,Atlanta,Independiente,2,1,,,,,,,RSSSF,rsssf:arg76:272,,
-1976-metropolitano-0093,1976 Metropolitano,Primeira fase,A,19,1976-05-25,,Banfield,All Boys,1,0,,,,,,,RSSSF,rsssf:arg76:274,,
-1976-metropolitano-0094,1976 Metropolitano,Primeira fase,A,19,1976-05-25,,San Telmo,Boca Juniors,3,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:276,,at Huracán (Buenos Aires)
-1976-metropolitano-0095,1976 Metropolitano,Primeira fase,A,19,1976-05-25,,Ferro Carril Oeste,Huracán,1,2,,,,,,,RSSSF,rsssf:arg76:278,,
-1976-metropolitano-0096,1976 Metropolitano,Primeira fase,A,19,1976-05-25,,Colón,Rosario Central,2,1,,,,,,,RSSSF,rsssf:arg76:280,,
-1976-metropolitano-0097,1976 Metropolitano,Primeira fase,A,20,1976-05-28,,Estudiantes,Colón,2,0,,,,,,,RSSSF,rsssf:arg76:285,,
-1976-metropolitano-0098,1976 Metropolitano,Primeira fase,A,20,1976-05-30,,Rosario Central,Ferro Carril Oeste,5,0,,,,,,,RSSSF,rsssf:arg76:288,,
-1976-metropolitano-0099,1976 Metropolitano,Primeira fase,A,20,1976-05-30,,Huracán,San Telmo,2,1,,,,,,,RSSSF,rsssf:arg76:290,,
-1976-metropolitano-0100,1976 Metropolitano,Primeira fase,A,20,1976-05-30,,Boca Juniors,Banfield,5,0,,,,,,,RSSSF,rsssf:arg76:292,,
-1976-metropolitano-0101,1976 Metropolitano,Primeira fase,A,20,1976-05-30,,All Boys,Atlanta,1,2,,,,,,,RSSSF,rsssf:arg76:294,,
-1976-metropolitano-0102,1976 Metropolitano,Primeira fase,A,21,1976-06-02,,Independiente,All Boys,3,0,,,,,,,RSSSF,rsssf:arg76:299,,
-1976-metropolitano-0103,1976 Metropolitano,Primeira fase,A,21,1976-06-02,,Atlanta,Boca Juniors,2,1,,,,,,,RSSSF,rsssf:arg76:301,,
-1976-metropolitano-0104,1976 Metropolitano,Primeira fase,A,21,1976-06-02,,Banfield,Huracán,3,3,,,,,,,RSSSF,rsssf:arg76:303,,
-1976-metropolitano-0105,1976 Metropolitano,Primeira fase,A,21,1976-06-02,,San Telmo,Rosario Central,2,2,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:305,,at Huracán (Buenos Aires)
-1976-metropolitano-0106,1976 Metropolitano,Primeira fase,A,21,1976-06-02,,Ferro Carril Oeste,Estudiantes,2,2,,,,,,,RSSSF,rsssf:arg76:307,,
-1976-metropolitano-0107,1976 Metropolitano,Primeira fase,A,22,1976-06-06,,Colón,Ferro Carril Oeste,0,0,,,,,,,RSSSF,rsssf:arg76:312,,
-1976-metropolitano-0108,1976 Metropolitano,Primeira fase,A,22,1976-06-06,,Estudiantes,San Telmo,1,0,,,,,,,RSSSF,rsssf:arg76:313,,
-1976-metropolitano-0109,1976 Metropolitano,Primeira fase,A,22,1976-06-06,,Rosario Central,Banfield,1,1,,,,,,,RSSSF,rsssf:arg76:315,,
-1976-metropolitano-0110,1976 Metropolitano,Primeira fase,A,22,1976-06-06,,Huracán,Atlanta,3,1,,,,,,,RSSSF,rsssf:arg76:317,,
-1976-metropolitano-0111,1976 Metropolitano,Primeira fase,A,22,1976-06-06,,Boca Juniors,Independiente,0,0,,,,,,,RSSSF,rsssf:arg76:319,,
-1976-metropolitano-0112,1976 Metropolitano,Primeira fase,B,1,1976-02-13,,Chacarita Juniors,Newell's Old Boys,3,3,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:363,,at Vélez Sarsfield
-1976-metropolitano-0113,1976 Metropolitano,Primeira fase,B,1,1976-02-15,,Argentinos Juniors,River Plate,2,5,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:366,,at Vélez Sarsfield
-1976-metropolitano-0114,1976 Metropolitano,Primeira fase,B,1,1976-02-15,,Racing Club,San Lorenzo,3,4,,,,,,,RSSSF,rsssf:arg76:368,,
-1976-metropolitano-0115,1976 Metropolitano,Primeira fase,B,1,1976-02-15,,Temperley,Gimnasia La Plata,2,3,,,,,,,RSSSF,rsssf:arg76:370,,
-1976-metropolitano-0116,1976 Metropolitano,Primeira fase,B,1,1976-02-15,,Quilmes,Unión,1,1,,,,,,,RSSSF,rsssf:arg76:372,,
-1976-metropolitano-0117,1976 Metropolitano,Primeira fase,B,2,1976-02-18,,Vélez Sarsfield,Quilmes,1,3,,,,,,,RSSSF,rsssf:arg76:377,,
-1976-metropolitano-0118,1976 Metropolitano,Primeira fase,B,2,1976-02-18,,Unión,Temperley,2,0,,,,,,,RSSSF,rsssf:arg76:379,,
-1976-metropolitano-0119,1976 Metropolitano,Primeira fase,B,2,1976-02-18,,Gimnasia La Plata,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg76:381,,
-1976-metropolitano-0120,1976 Metropolitano,Primeira fase,B,2,1976-02-18,,Newell's Old Boys,Racing Club,3,4,,,,,,,RSSSF,rsssf:arg76:383,,
-1976-metropolitano-0121,1976 Metropolitano,Primeira fase,B,2,1976-02-18,,San Lorenzo,Argentinos Juniors,1,1,,,,,,,RSSSF,rsssf:arg76:385,,
-1976-metropolitano-0122,1976 Metropolitano,Primeira fase,B,3,1976-02-22,,River Plate,San Lorenzo,5,1,,,,,,,RSSSF,rsssf:arg76:390,,
-1976-metropolitano-0123,1976 Metropolitano,Primeira fase,B,3,1976-02-22,,Argentinos Juniors,Newell's Old Boys,0,1,,,,,,,RSSSF,rsssf:arg76:392,,
-1976-metropolitano-0124,1976 Metropolitano,Primeira fase,B,3,1976-02-22,,Racing Club,Gimnasia La Plata,2,2,,,,,,,RSSSF,rsssf:arg76:394,,
-1976-metropolitano-0125,1976 Metropolitano,Primeira fase,B,3,1976-02-22,,Chacarita Juniors,Unión,2,2,,,,,,,RSSSF,rsssf:arg76:396,,
-1976-metropolitano-0126,1976 Metropolitano,Primeira fase,B,3,1976-02-22,,Temperley,Vélez Sarsfield,1,2,,,,,,,RSSSF,rsssf:arg76:398,,
-1976-metropolitano-0127,1976 Metropolitano,Primeira fase,B,4,1976-03-01,,Quilmes,Temperley,0,0,,,,,,,RSSSF,rsssf:arg76:403,,
-1976-metropolitano-0128,1976 Metropolitano,Primeira fase,B,4,1976-03-01,,Vélez Sarsfield,Chacarita Juniors,2,1,,,,,,,RSSSF,rsssf:arg76:404,,
-1976-metropolitano-0129,1976 Metropolitano,Primeira fase,B,4,1976-03-01,,Unión,Racing Club,1,0,,,,,,,RSSSF,rsssf:arg76:406,,
-1976-metropolitano-0130,1976 Metropolitano,Primeira fase,B,4,1976-03-01,,Gimnasia La Plata,Argentinos Juniors,2,0,,,,,,,RSSSF,rsssf:arg76:408,,
-1976-metropolitano-0131,1976 Metropolitano,Primeira fase,B,4,1976-03-01,,Newell's Old Boys,River Plate,1,2,,,,,,,RSSSF,rsssf:arg76:410,,
-1976-metropolitano-0132,1976 Metropolitano,Primeira fase,B,5,1976-03-05,,Racing Club,Vélez Sarsfield,2,2,,,,,,,RSSSF,rsssf:arg76:415,,
-1976-metropolitano-0133,1976 Metropolitano,Primeira fase,B,5,1976-03-07,,San Lorenzo,Newell's Old Boys,1,1,,,,,,,RSSSF,rsssf:arg76:418,,
-1976-metropolitano-0134,1976 Metropolitano,Primeira fase,B,5,1976-03-07,,River Plate,Gimnasia La Plata,2,3,,,,,,,RSSSF,rsssf:arg76:420,,
-1976-metropolitano-0135,1976 Metropolitano,Primeira fase,B,5,1976-03-07,,Argentinos Juniors,Unión,0,0,,,,,,,RSSSF,rsssf:arg76:422,,
-1976-metropolitano-0136,1976 Metropolitano,Primeira fase,B,5,1976-03-07,,Chacarita Juniors,Quilmes,1,1,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg76:423,,at Atlanta
-1976-metropolitano-0137,1976 Metropolitano,Primeira fase,B,6,1976-03-14,,Temperley,Chacarita Juniors,4,1,,,,,,,RSSSF,rsssf:arg76:428,,
-1976-metropolitano-0138,1976 Metropolitano,Primeira fase,B,6,1976-03-14,,Quilmes,Racing Club,3,2,,,,,,,RSSSF,rsssf:arg76:430,,
-1976-metropolitano-0139,1976 Metropolitano,Primeira fase,B,6,1976-03-14,,Vélez Sarsfield,Argentinos Juniors,2,0,,,,,,,RSSSF,rsssf:arg76:432,,
-1976-metropolitano-0140,1976 Metropolitano,Primeira fase,B,6,1976-03-14,,Unión,River Plate,2,0,,,,,,,RSSSF,rsssf:arg76:434,,
-1976-metropolitano-0141,1976 Metropolitano,Primeira fase,B,6,1976-03-14,,Gimnasia La Plata,San Lorenzo,2,1,,,,,,,RSSSF,rsssf:arg76:436,,
-1976-metropolitano-0142,1976 Metropolitano,Primeira fase,B,7,1976-03-17,,Newell's Old Boys,Gimnasia La Plata,1,0,,,,,,,RSSSF,rsssf:arg76:441,,
-1976-metropolitano-0143,1976 Metropolitano,Primeira fase,B,7,1976-03-17,,San Lorenzo,Unión,2,1,,,,,,,RSSSF,rsssf:arg76:443,,
-1976-metropolitano-0144,1976 Metropolitano,Primeira fase,B,7,1976-03-17,,River Plate,Vélez Sarsfield,3,0,,,,,,,RSSSF,rsssf:arg76:445,,
-1976-metropolitano-0145,1976 Metropolitano,Primeira fase,B,7,1976-03-17,,Argentinos Juniors,Quilmes,1,2,,,,,,,RSSSF,rsssf:arg76:447,,
-1976-metropolitano-0146,1976 Metropolitano,Primeira fase,B,7,1976-03-17,,Racing Club,Temperley,2,0,,,,,,,RSSSF,rsssf:arg76:449,,
-1976-metropolitano-0147,1976 Metropolitano,Primeira fase,B,8,1976-03-21,,Chacarita Juniors,Racing Club,0,3,,,,,,,RSSSF,rsssf:arg76:454,,
-1976-metropolitano-0148,1976 Metropolitano,Primeira fase,B,8,1976-03-21,,Temperley,Argentinos Juniors,1,2,,,,,,,RSSSF,rsssf:arg76:456,,
-1976-metropolitano-0149,1976 Metropolitano,Primeira fase,B,8,1976-03-21,,Quilmes,River Plate,3,1,,,,,,,RSSSF,rsssf:arg76:458,,
-1976-metropolitano-0150,1976 Metropolitano,Primeira fase,B,8,1976-03-21,,Vélez Sarsfield,San Lorenzo,0,2,,,,,,,RSSSF,rsssf:arg76:460,,
-1976-metropolitano-0151,1976 Metropolitano,Primeira fase,B,8,1976-03-21,,Unión,Newell's Old Boys,3,0,,,,,,,RSSSF,rsssf:arg76:462,,
-1976-metropolitano-0152,1976 Metropolitano,Primeira fase,B,9,1976-03-26,,River Plate,Temperley,2,0,,,,,,,RSSSF,rsssf:arg76:467,,
-1976-metropolitano-0153,1976 Metropolitano,Primeira fase,B,9,1976-03-28,,Gimnasia La Plata,Unión,1,0,,,,,,,RSSSF,rsssf:arg76:470,,
-1976-metropolitano-0154,1976 Metropolitano,Primeira fase,B,9,1976-03-28,,Newell's Old Boys,Vélez Sarsfield,1,0,,,,,,,RSSSF,rsssf:arg76:472,,
-1976-metropolitano-0155,1976 Metropolitano,Primeira fase,B,9,1976-03-28,,San Lorenzo,Quilmes,1,0,,,,,,,RSSSF,rsssf:arg76:474,,
-1976-metropolitano-0156,1976 Metropolitano,Primeira fase,B,9,1976-03-28,,Argentinos Juniors,Chacarita Juniors,1,2,,,,,,,RSSSF,rsssf:arg76:476,,
-1976-metropolitano-0157,1976 Metropolitano,Primeira fase,B,10,1976-04-04,,Racing Club,Argentinos Juniors,6,3,,,,,,,RSSSF,rsssf:arg76:481,,
-1976-metropolitano-0158,1976 Metropolitano,Primeira fase,B,10,1976-04-04,,Chacarita Juniors,River Plate,2,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:484,,at Huracán (Buenos Aires)
-1976-metropolitano-0159,1976 Metropolitano,Primeira fase,B,10,1976-04-04,,Temperley,San Lorenzo,0,2,,,,,,,RSSSF,rsssf:arg76:486,,
-1976-metropolitano-0160,1976 Metropolitano,Primeira fase,B,10,1976-04-04,,Quilmes,Newell's Old Boys,2,4,,,,,,,RSSSF,rsssf:arg76:488,,
-1976-metropolitano-0161,1976 Metropolitano,Primeira fase,B,10,1976-04-04,,Vélez Sarsfield,Gimnasia La Plata,0,2,,,,,,,RSSSF,rsssf:arg76:490,,
-1976-metropolitano-0162,1976 Metropolitano,Primeira fase,B,11,1976-04-09,,San Lorenzo,Chacarita Juniors,2,0,,,,,,,RSSSF,rsssf:arg76:495,,
-1976-metropolitano-0163,1976 Metropolitano,Primeira fase,B,11,1976-04-11,,Unión,Vélez Sarsfield,0,1,,,,,,,RSSSF,rsssf:arg76:498,,
-1976-metropolitano-0164,1976 Metropolitano,Primeira fase,B,11,1976-04-11,,Gimnasia La Plata,Quilmes,2,2,,,,,,,RSSSF,rsssf:arg76:500,,
-1976-metropolitano-0165,1976 Metropolitano,Primeira fase,B,11,1976-04-11,,Newell's Old Boys,Temperley,1,1,,,,,,,RSSSF,rsssf:arg76:502,,
-1976-metropolitano-0166,1976 Metropolitano,Primeira fase,B,11,1976-04-11,,River Plate,Racing Club,3,0,,,,,,,RSSSF,rsssf:arg76:504,,
-1976-metropolitano-0167,1976 Metropolitano,Primeira fase,B,12,1976-04-15,,River Plate,Argentinos Juniors,1,0,,,,,,,RSSSF,rsssf:arg76:509,,
-1976-metropolitano-0168,1976 Metropolitano,Primeira fase,B,12,1976-04-15,,San Lorenzo,Racing Club,1,0,,,,,,,RSSSF,rsssf:arg76:511,,
-1976-metropolitano-0169,1976 Metropolitano,Primeira fase,B,12,1976-04-15,,Newell's Old Boys,Chacarita Juniors,3,1,,,,,,,RSSSF,rsssf:arg76:513,,
-1976-metropolitano-0170,1976 Metropolitano,Primeira fase,B,12,1976-04-15,,Gimnasia La Plata,Temperley,1,1,,,,,,,RSSSF,rsssf:arg76:515,,
-1976-metropolitano-0171,1976 Metropolitano,Primeira fase,B,12,1976-04-15,,Unión,Quilmes,3,1,,,,,,,RSSSF,rsssf:arg76:517,,
-1976-metropolitano-0172,1976 Metropolitano,Primeira fase,B,13,1976-04-17,,Racing Club,Newell's Old Boys,0,0,,,,,,,RSSSF,rsssf:arg76:522,,
-1976-metropolitano-0173,1976 Metropolitano,Primeira fase,B,13,1976-04-18,,Quilmes,Vélez Sarsfield,2,1,,,,,,,RSSSF,rsssf:arg76:524,,
-1976-metropolitano-0174,1976 Metropolitano,Primeira fase,B,13,1976-04-18,,Temperley,Unión,1,0,,,,,,,RSSSF,rsssf:arg76:526,,
-1976-metropolitano-0175,1976 Metropolitano,Primeira fase,B,13,1976-04-18,,Chacarita Juniors,Gimnasia La Plata,4,3,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg76:528,,at Atlanta
-1976-metropolitano-0176,1976 Metropolitano,Primeira fase,B,13,1976-04-18,,Argentinos Juniors,San Lorenzo,2,4,,,,,,,RSSSF,rsssf:arg76:530,,
-1976-metropolitano-0177,1976 Metropolitano,Primeira fase,B,14,1976-04-25,,San Lorenzo,River Plate,2,1,,,,,,,RSSSF,rsssf:arg76:535,,
-1976-metropolitano-0178,1976 Metropolitano,Primeira fase,B,14,1976-04-25,,Newell's Old Boys,Argentinos Juniors,2,1,,,,,,,RSSSF,rsssf:arg76:537,,
-1976-metropolitano-0179,1976 Metropolitano,Primeira fase,B,14,1976-04-25,,Gimnasia La Plata,Racing Club,4,0,,,,,,,RSSSF,rsssf:arg76:539,,
-1976-metropolitano-0180,1976 Metropolitano,Primeira fase,B,14,1976-04-25,,Unión,Chacarita Juniors,4,0,,,,,,,RSSSF,rsssf:arg76:541,,
-1976-metropolitano-0181,1976 Metropolitano,Primeira fase,B,14,1976-04-25,,Vélez Sarsfield,Temperley,2,0,,,,,,,RSSSF,rsssf:arg76:543,,
-1976-metropolitano-0182,1976 Metropolitano,Primeira fase,B,15,1976-05-02,,Temperley,Quilmes,2,2,,,,,,,RSSSF,rsssf:arg76:548,,
-1976-metropolitano-0183,1976 Metropolitano,Primeira fase,B,15,1976-05-02,,Chacarita Juniors,Vélez Sarsfield,3,2,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg76:550,,at Atlanta
-1976-metropolitano-0184,1976 Metropolitano,Primeira fase,B,15,1976-05-02,,Racing Club,Unión,2,0,,,,,,,RSSSF,rsssf:arg76:552,,
-1976-metropolitano-0185,1976 Metropolitano,Primeira fase,B,15,1976-05-02,,Argentinos Juniors,Gimnasia La Plata,2,2,,,,,,,RSSSF,rsssf:arg76:554,,
-1976-metropolitano-0186,1976 Metropolitano,Primeira fase,B,15,1976-05-02,,River Plate,Newell's Old Boys,3,0,,,,,,,RSSSF,rsssf:arg76:556,,
-1976-metropolitano-0187,1976 Metropolitano,Primeira fase,B,16,1976-05-09,,Newell's Old Boys,San Lorenzo,0,1,,,,,,,RSSSF,rsssf:arg76:561,,
-1976-metropolitano-0188,1976 Metropolitano,Primeira fase,B,16,1976-05-09,,Gimnasia La Plata,River Plate,2,1,,,,,,,RSSSF,rsssf:arg76:563,,
-1976-metropolitano-0189,1976 Metropolitano,Primeira fase,B,16,1976-05-09,,Unión,Argentinos Juniors,3,1,,,,,,,RSSSF,rsssf:arg76:565,,
-1976-metropolitano-0190,1976 Metropolitano,Primeira fase,B,16,1976-05-09,,Vélez Sarsfield,Racing Club,1,1,,,,,,,RSSSF,rsssf:arg76:567,,
-1976-metropolitano-0191,1976 Metropolitano,Primeira fase,B,16,1976-05-09,,Quilmes,Chacarita Juniors,2,0,,,,,,,RSSSF,rsssf:arg76:569,,
-1976-metropolitano-0192,1976 Metropolitano,Primeira fase,B,17,1976-05-16,,Chacarita Juniors,Temperley,5,3,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:574,,at All Boys
-1976-metropolitano-0193,1976 Metropolitano,Primeira fase,B,17,1976-05-16,,Racing Club,Quilmes,2,0,,,,,,,RSSSF,rsssf:arg76:577,,
-1976-metropolitano-0194,1976 Metropolitano,Primeira fase,B,17,1976-05-16,,Argentinos Juniors,Vélez Sarsfield,1,6,,,,,,,RSSSF,rsssf:arg76:579,,
-1976-metropolitano-0195,1976 Metropolitano,Primeira fase,B,17,1976-05-16,,River Plate,Unión,2,2,,,,,,,RSSSF,rsssf:arg76:581,,
-1976-metropolitano-0196,1976 Metropolitano,Primeira fase,B,17,1976-05-16,,San Lorenzo,Gimnasia La Plata,1,1,,,,,,,RSSSF,rsssf:arg76:583,,
-1976-metropolitano-0197,1976 Metropolitano,Primeira fase,B,18,1976-05-23,,Gimnasia La Plata,Newell's Old Boys,1,1,,,,,,,RSSSF,rsssf:arg76:588,,
-1976-metropolitano-0198,1976 Metropolitano,Primeira fase,B,18,1976-05-23,,Unión,San Lorenzo,1,0,,,,,,,RSSSF,rsssf:arg76:590,,
-1976-metropolitano-0199,1976 Metropolitano,Primeira fase,B,18,1976-05-23,,Vélez Sarsfield,River Plate,1,2,,,,,,,RSSSF,rsssf:arg76:592,,
-1976-metropolitano-0200,1976 Metropolitano,Primeira fase,B,18,1976-05-23,,Quilmes,Argentinos Juniors,1,0,,,,,,,RSSSF,rsssf:arg76:594,,
-1976-metropolitano-0201,1976 Metropolitano,Primeira fase,B,18,1976-05-23,,Temperley,Racing Club,0,1,,,,Estádio do Lanús,,,RSSSF,rsssf:arg76:596,,at Lanús
-1976-metropolitano-0202,1976 Metropolitano,Primeira fase,B,19,1976-05-25,,Racing Club,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg76:601,,
-1976-metropolitano-0203,1976 Metropolitano,Primeira fase,B,19,1976-05-25,,Argentinos Juniors,Temperley,3,1,,,,,,,RSSSF,rsssf:arg76:603,,
-1976-metropolitano-0204,1976 Metropolitano,Primeira fase,B,19,1976-05-25,,River Plate,Quilmes,4,0,,,,,,,RSSSF,rsssf:arg76:605,,
-1976-metropolitano-0205,1976 Metropolitano,Primeira fase,B,19,1976-05-25,,San Lorenzo,Vélez Sarsfield,0,1,,,,,,,RSSSF,rsssf:arg76:607,,
-1976-metropolitano-0206,1976 Metropolitano,Primeira fase,B,19,1976-05-25,,Newell's Old Boys,Unión,2,0,,,,,,,RSSSF,rsssf:arg76:609,,
-1976-metropolitano-0207,1976 Metropolitano,Primeira fase,B,20,1976-05-30,,Unión,Gimnasia La Plata,4,1,,,,,,,RSSSF,rsssf:arg76:614,,
-1976-metropolitano-0208,1976 Metropolitano,Primeira fase,B,20,1976-05-30,,Vélez Sarsfield,Newell's Old Boys,1,0,,,,,,,RSSSF,rsssf:arg76:616,,
-1976-metropolitano-0209,1976 Metropolitano,Primeira fase,B,20,1976-05-30,,Quilmes,San Lorenzo,2,2,,,,,,,RSSSF,rsssf:arg76:618,,
-1976-metropolitano-0210,1976 Metropolitano,Primeira fase,B,20,1976-05-30,,Temperley,River Plate,1,1,,,,Estádio do Lanús,,,RSSSF,rsssf:arg76:620,,at Lanús
-1976-metropolitano-0211,1976 Metropolitano,Primeira fase,B,20,1976-05-30,,Chacarita Juniors,Argentinos Juniors,0,2,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg76:622,,at Atlanta
-1976-metropolitano-0212,1976 Metropolitano,Primeira fase,B,21,1976-06-02,,Argentinos Juniors,Racing Club,1,1,,,,,,,RSSSF,rsssf:arg76:627,,
-1976-metropolitano-0213,1976 Metropolitano,Primeira fase,B,21,1976-06-02,,River Plate,Chacarita Juniors,1,3,,,,,,,RSSSF,rsssf:arg76:629,,
-1976-metropolitano-0214,1976 Metropolitano,Primeira fase,B,21,1976-06-02,,San Lorenzo,Temperley,0,1,,,,,,,RSSSF,rsssf:arg76:631,,
-1976-metropolitano-0215,1976 Metropolitano,Primeira fase,B,21,1976-06-02,,Newell's Old Boys,Quilmes,5,1,,,,,,,RSSSF,rsssf:arg76:633,,
-1976-metropolitano-0216,1976 Metropolitano,Primeira fase,B,21,1976-06-02,,Gimnasia La Plata,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg76:635,,
-1976-metropolitano-0217,1976 Metropolitano,Primeira fase,B,22,1976-06-04,,Vélez Sarsfield,Unión,1,0,,,,,,,RSSSF,rsssf:arg76:640,,
-1976-metropolitano-0218,1976 Metropolitano,Primeira fase,B,22,1976-06-06,,Quilmes,Gimnasia La Plata,1,0,,,,,,,RSSSF,rsssf:arg76:643,,
-1976-metropolitano-0219,1976 Metropolitano,Primeira fase,B,22,1976-06-06,,Temperley,Newell's Old Boys,1,1,,,,Estádio do Lanús,,,RSSSF,rsssf:arg76:645,,at Lanús
-1976-metropolitano-0220,1976 Metropolitano,Primeira fase,B,22,1976-06-06,,Chacarita Juniors,San Lorenzo,1,1,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg76:647,,at Atlanta
-1976-metropolitano-0221,1976 Metropolitano,Primeira fase,B,22,1976-06-06,,Racing Club,River Plate,1,2,,,,,,,RSSSF,rsssf:arg76:649,,
-1976-metropolitano-0222,1976 Metropolitano,Primeira fase,,1,1976-02-15,,Ferro Carril Oeste,Vélez Sarsfield,,,,,awd,,,,RSSSF,rsssf:arg76:679,"M.Gutiérrez, Hita]                     [Roselli, Durso",originally 2-2; jogo interzonal
-1976-metropolitano-0223,1976 Metropolitano,Primeira fase,,1,1976-03-04,,Ferro Carril Oeste,Vélez Sarsfield,2,0,,,,,,,RSSSF,rsssf:arg76:682,,awarded; jogo interzonal
-1976-metropolitano-0224,1976 Metropolitano,Primeira fase,,2,1976-02-18,,River Plate,Boca Juniors,0,0,,,,,,,RSSSF,rsssf:arg76:686,,jogo interzonal
-1976-metropolitano-0225,1976 Metropolitano,Primeira fase,,3,1976-02-20,,Quilmes,San Telmo,4,1,,,,,,,RSSSF,rsssf:arg76:690,,jogo interzonal
-1976-metropolitano-0226,1976 Metropolitano,Primeira fase,,4,1976-03-01,,Huracán,San Lorenzo,3,1,,,,,,,RSSSF,rsssf:arg76:695,,jogo interzonal
-1976-metropolitano-0227,1976 Metropolitano,Primeira fase,,5,1976-03-07,,Banfield,Temperley,1,0,,,,,,,RSSSF,rsssf:arg76:700,,jogo interzonal
-1976-metropolitano-0228,1976 Metropolitano,Primeira fase,,6,1976-03-14,,Newell's Old Boys,Rosario Central,1,1,,,,,,,RSSSF,rsssf:arg76:705,,jogo interzonal
-1976-metropolitano-0229,1976 Metropolitano,Primeira fase,,7,1976-03-17,,Atlanta,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg76:710,,jogo interzonal
-1976-metropolitano-0230,1976 Metropolitano,Primeira fase,,8,1976-03-21,,Gimnasia La Plata,Estudiantes,1,1,,,,,,,RSSSF,rsssf:arg76:715,,jogo interzonal
-1976-metropolitano-0231,1976 Metropolitano,Primeira fase,,9,1976-03-28,,Independiente,Racing Club,4,2,,,,,,,RSSSF,rsssf:arg76:720,,jogo interzonal
-1976-metropolitano-0232,1976 Metropolitano,Primeira fase,,10,1976-04-04,,Colón,Unión,3,1,,,,,,,RSSSF,rsssf:arg76:725,,jogo interzonal
-1976-metropolitano-0233,1976 Metropolitano,Primeira fase,,11,1976-04-11,,Argentinos Juniors,All Boys,2,0,,,,,,,RSSSF,rsssf:arg76:730,,jogo interzonal
-1976-metropolitano-0234,1976 Metropolitano,Primeira fase,,12,1976-04-15,,Vélez Sarsfield,Ferro Carril Oeste,4,0,,,,,,,RSSSF,rsssf:arg76:735,,jogo interzonal
-1976-metropolitano-0235,1976 Metropolitano,Primeira fase,,13,1976-04-18,,Boca Juniors,River Plate,0,1,,,,,,,RSSSF,rsssf:arg76:740,,jogo interzonal
-1976-metropolitano-0236,1976 Metropolitano,Primeira fase,,14,1976-04-25,,San Telmo,Quilmes,2,3,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:745,,at Huracán (Buenos Aires); jogo interzonal
-1976-metropolitano-0237,1976 Metropolitano,Primeira fase,,15,1976-05-02,,San Lorenzo,Huracán,1,3,,,,,,,RSSSF,rsssf:arg76:750,,jogo interzonal
-1976-metropolitano-0238,1976 Metropolitano,Primeira fase,,16,1976-05-09,,Temperley,Banfield,1,1,,,,,,,RSSSF,rsssf:arg76:755,,jogo interzonal
-1976-metropolitano-0239,1976 Metropolitano,Primeira fase,,17,1976-05-16,,Rosario Central,Newell's Old Boys,1,1,,,,,,,RSSSF,rsssf:arg76:760,,jogo interzonal
-1976-metropolitano-0240,1976 Metropolitano,Primeira fase,,18,1976-05-23,,Chacarita Juniors,Atlanta,3,0,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:765,,at Argentinos Juniors; jogo interzonal
-1976-metropolitano-0241,1976 Metropolitano,Primeira fase,,19,1976-05-25,,Estudiantes,Gimnasia La Plata,2,1,,,,,,,RSSSF,rsssf:arg76:770,,jogo interzonal
-1976-metropolitano-0242,1976 Metropolitano,Primeira fase,,20,1976-05-30,,Racing Club,Independiente,1,3,,,,,,,RSSSF,rsssf:arg76:775,,jogo interzonal
-1976-metropolitano-0243,1976 Metropolitano,Primeira fase,,21,1976-06-02,,Unión,Colón,4,2,,,,,,,RSSSF,rsssf:arg76:780,,jogo interzonal
-1976-metropolitano-0244,1976 Metropolitano,Primeira fase,,22,1976-06-06,,All Boys,Argentinos Juniors,0,2,,,,,,,RSSSF,rsssf:arg76:785,,jogo interzonal
-1976-metropolitano-0245,1976 Metropolitano,Grupo do rebaixamento,,1,1976-06-13,,Argentinos Juniors,Banfield,1,1,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:1044,,at All Boys
-1976-metropolitano-0246,1976 Metropolitano,Grupo do rebaixamento,,1,1976-06-13,,Atlanta,Ferro Carril Oeste,2,2,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1046,,at Argentinos Juniors
-1976-metropolitano-0247,1976 Metropolitano,Grupo do rebaixamento,,1,1976-06-13,,Racing Club,San Telmo,2,1,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:1048,,at Vélez Sarsfield
-1976-metropolitano-0248,1976 Metropolitano,Grupo do rebaixamento,,1,1976-06-13,,Temperley,All Boys,1,0,,,,Estádio do Banfield,,,RSSSF,rsssf:arg76:1050,,at Banfield
-1976-metropolitano-0249,1976 Metropolitano,Grupo do rebaixamento,,1,1976-06-13,,Vélez Sarsfield,Chacarita Juniors,2,2,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1052,,at Ferro Carril Oeste (Buenos Aires)
-1976-metropolitano-0250,1976 Metropolitano,Grupo do rebaixamento,,2,1976-06-20,,All Boys,Vélez Sarsfield,1,3,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1057,,at Argentinos Juniors
-1976-metropolitano-0251,1976 Metropolitano,Grupo do rebaixamento,,2,1976-06-20,,Chacarita Juniors,Racing Club,1,0,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:1059,,at Vélez Sarsfield
-1976-metropolitano-0252,1976 Metropolitano,Grupo do rebaixamento,,2,1976-06-20,,Ferro Carril Oeste,Banfield,0,0,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:1061,,at All Boys
-1976-metropolitano-0253,1976 Metropolitano,Grupo do rebaixamento,,2,1976-06-20,,San Telmo,Atlanta,1,2,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1062,,at Ferro Carril Oeste (Buenos Aires)
-1976-metropolitano-0254,1976 Metropolitano,Grupo do rebaixamento,,2,1976-06-20,,Temperley,Argentinos Juniors,4,0,,,,Estádio do Banfield,,,RSSSF,rsssf:arg76:1064,,at Banfield
-1976-metropolitano-0255,1976 Metropolitano,Grupo do rebaixamento,,3,1976-06-27,,All Boys,Atlanta,2,2,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:1069,,at Vélez Sarsfield
-1976-metropolitano-0256,1976 Metropolitano,Grupo do rebaixamento,,3,1976-06-27,,Chacarita Juniors,Banfield,3,2,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:1071,,at All Boys
-1976-metropolitano-0257,1976 Metropolitano,Grupo do rebaixamento,,3,1976-06-27,,San Telmo,Ferro Carril Oeste,2,1,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1073,,at Argentinos Juniors
-1976-metropolitano-0258,1976 Metropolitano,Grupo do rebaixamento,,3,1976-06-27,,Temperley,Racing Club,1,0,,,,Estádio do Banfield,,,RSSSF,rsssf:arg76:1075,,at Banfield
-1976-metropolitano-0259,1976 Metropolitano,Grupo do rebaixamento,,3,1976-06-27,,Vélez Sarsfield,Argentinos Juniors,0,0,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1077,,at Ferro Carril Oeste (Buenos Aires)
-1976-metropolitano-0260,1976 Metropolitano,Grupo do rebaixamento,,4,1976-07-02,,Temperley,Vélez Sarsfield,1,0,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1081,,at Racing Club
-1976-metropolitano-0261,1976 Metropolitano,Grupo do rebaixamento,,4,1976-07-04,,Ferro Carril Oeste,Argentinos Juniors,1,1,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:1084,,at Vélez Sarsfield
-1976-metropolitano-0262,1976 Metropolitano,Grupo do rebaixamento,,4,1976-07-04,,Atlanta,Chacarita Juniors,2,0,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1086,,at Argentinos Juniors
-1976-metropolitano-0263,1976 Metropolitano,Grupo do rebaixamento,,4,1976-07-04,,Banfield,San Telmo,6,3,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1088,,at Racing Club
-1976-metropolitano-0264,1976 Metropolitano,Grupo do rebaixamento,,4,1976-07-04,,Racing Club,All Boys,2,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1091,,at Ferro Carril Oeste (Buenos Aires)
-1976-metropolitano-0265,1976 Metropolitano,Grupo do rebaixamento,,5,1976-07-11,,Argentinos Juniors,San Telmo,1,1,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:1096,,at All Boys
-1976-metropolitano-0266,1976 Metropolitano,Grupo do rebaixamento,,5,1976-07-11,,Atlanta,Temperley,2,1,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:1098,,at Vélez Sarsfield
-1976-metropolitano-0267,1976 Metropolitano,Grupo do rebaixamento,,5,1976-07-11,,Banfield,All Boys,1,2,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1100,,at Racing Club
-1976-metropolitano-0268,1976 Metropolitano,Grupo do rebaixamento,,5,1976-07-11,,Ferro Carril Oeste,Chacarita Juniors,3,0,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1102,,at Argentinos Juniors
-1976-metropolitano-0269,1976 Metropolitano,Grupo do rebaixamento,,5,1976-07-11,,Vélez Sarsfield,Racing Club,3,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1104,,at Ferro Carril Oeste (Buenos Aires)
-1976-metropolitano-0270,1976 Metropolitano,Grupo do rebaixamento,,6,1976-07-18,,All Boys,Ferro Carril Oeste,0,1,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:1109,,at Vélez Sarsfield
-1976-metropolitano-0271,1976 Metropolitano,Grupo do rebaixamento,,6,1976-07-18,,Chacarita Juniors,San Telmo,1,0,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1111,,at Ferro Carril Oeste (Buenos Aires)
-1976-metropolitano-0272,1976 Metropolitano,Grupo do rebaixamento,,6,1976-07-18,,Racing Club,Argentinos Juniors,1,1,,,,Estádio do Banfield,,,RSSSF,rsssf:arg76:1113,,at Banfield
-1976-metropolitano-0273,1976 Metropolitano,Grupo do rebaixamento,,6,1976-07-18,,Temperley,Banfield,1,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1115,,at Racing Club
-1976-metropolitano-0274,1976 Metropolitano,Grupo do rebaixamento,,6,1976-07-18,,Vélez Sarsfield,Atlanta,0,0,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1117,,at Argentinos Juniors
-1976-metropolitano-0275,1976 Metropolitano,Grupo do rebaixamento,,7,1976-07-25,,Argentinos Juniors,Chacarita Juniors,2,2,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:1121,,at All Boys
-1976-metropolitano-0276,1976 Metropolitano,Grupo do rebaixamento,,7,1976-07-25,,Atlanta,Racing Club,1,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1123,,at Ferro Carril Oeste (Buenos Aires)
-1976-metropolitano-0277,1976 Metropolitano,Grupo do rebaixamento,,7,1976-07-25,,Banfield,Vélez Sarsfield,0,0,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1125,,at Racing Club
-1976-metropolitano-0278,1976 Metropolitano,Grupo do rebaixamento,,7,1976-07-25,,Ferro Carril Oeste,Temperley,1,3,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1126,,at Argentinos Juniors
-1976-metropolitano-0279,1976 Metropolitano,Grupo do rebaixamento,,7,1976-07-25,,San Telmo,All Boys,1,3,,,,Estádio do Banfield,,,RSSSF,rsssf:arg76:1128,,at Banfield
-1976-metropolitano-0280,1976 Metropolitano,Grupo do rebaixamento,,8,1976-08-03,,All Boys,Chacarita Juniors,1,1,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1133,,at Argentinos Juniors
-1976-metropolitano-0281,1976 Metropolitano,Grupo do rebaixamento,,8,1976-08-03,,Atlanta,Argentinos Juniors,3,3,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:1135,,at All Boys
-1976-metropolitano-0282,1976 Metropolitano,Grupo do rebaixamento,,8,1976-08-03,,Racing Club,Banfield,2,2,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1137,,at Ferro Carril Oeste (Buenos Aires)
-1976-metropolitano-0283,1976 Metropolitano,Grupo do rebaixamento,,8,1976-08-03,,Temperley,San Telmo,1,1,,,,Estádio do Banfield,,,RSSSF,rsssf:arg76:1139,,at Banfield
-1976-metropolitano-0284,1976 Metropolitano,Grupo do rebaixamento,,8,1976-08-03,,Vélez Sarsfield,Ferro Carril Oeste,3,3,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1141,,at Racing Club
-1976-metropolitano-0285,1976 Metropolitano,Grupo do rebaixamento,,9,1976-08-08,,All Boys,Argentinos Juniors,2,2,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1146,,at Ferro Carril Oeste (Buenos Aires)
-1976-metropolitano-0286,1976 Metropolitano,Grupo do rebaixamento,,9,1976-08-08,,Banfield,Atlanta,3,0,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1148,,at Racing Club
-1976-metropolitano-0287,1976 Metropolitano,Grupo do rebaixamento,,9,1976-08-08,,Chacarita Juniors,Temperley,1,2,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:1150,,at All Boys
-1976-metropolitano-0288,1976 Metropolitano,Grupo do rebaixamento,,9,1976-08-08,,Ferro Carril Oeste,Racing Club,1,0,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1152,,at Argentinos Juniors
-1976-metropolitano-0289,1976 Metropolitano,Grupo do rebaixamento,,9,1976-08-08,,San Telmo,Vélez Sarsfield,2,0,,,,Estádio do Banfield,,,RSSSF,rsssf:arg76:1154,,at Banfield
-1976-metropolitano-0290,1976 Metropolitano,Fase final,,1,1976-06-12,,Newell's Old Boys,Unión,2,2,,,,Estádio do Rosario Central,,,RSSSF,rsssf:arg76:815,,at Rosario Central
-1976-metropolitano-0291,1976 Metropolitano,Fase final,,1,1976-06-13,,Huracán,Gimnasia La Plata,3,1,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg76:818,,at San Lorenzo de Almagro
-1976-metropolitano-0292,1976 Metropolitano,Fase final,,1,1976-06-13,,Independiente,Boca Juniors,1,2,,,,Estádio do River Plate,,,RSSSF,rsssf:arg76:820,,at River Plate
-1976-metropolitano-0293,1976 Metropolitano,Fase final,,1,1976-06-13,,Quilmes,River Plate,1,1,,,,Estádio do Independiente,,,RSSSF,rsssf:arg76:822,,at Independiente (Avellaneda)
-1976-metropolitano-0294,1976 Metropolitano,Fase final,,1,1976-06-13,,San Lorenzo,Estudiantes,2,2,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:824,,at Boca Juniors
-1976-metropolitano-0295,1976 Metropolitano,Fase final,,1,1976-06-13,,Rosario Central,Colón,3,0,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg76:826,,at Newell's Old Boys
-1976-metropolitano-0296,1976 Metropolitano,Fase final,,2,1976-06-19,,Gimnasia La Plata,Independiente,4,3,,,,Estádio do Estudiantes,,,RSSSF,rsssf:arg76:831,,at Estudiantes de La Plata
-1976-metropolitano-0297,1976 Metropolitano,Fase final,,2,1976-06-20,,Boca Juniors,Newell's Old Boys,1,0,,,,Estádio do Independiente,,,RSSSF,rsssf:arg76:834,,at Independiente (Avellaneda)
-1976-metropolitano-0298,1976 Metropolitano,Fase final,,2,1976-06-20,,Colón,Unión,1,1,,,,,,,RSSSF,rsssf:arg76:836,,
-1976-metropolitano-0299,1976 Metropolitano,Fase final,,2,1976-06-20,,Estudiantes,Huracán,1,1,,,,Estádio do Gimnasia La Plata,,,RSSSF,rsssf:arg76:838,,at Gimnasia y Esgrima La Plata
-1976-metropolitano-0300,1976 Metropolitano,Fase final,,2,1976-06-20,,River Plate,Rosario Central,2,2,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:840,,at Boca Juniors
-1976-metropolitano-0301,1976 Metropolitano,Fase final,,2,1976-06-20,,San Lorenzo,Quilmes,1,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:842,,at Huracán (Buenos Aires)
-1976-metropolitano-0302,1976 Metropolitano,Fase final,,3,1976-06-26,,River Plate,Colón,3,2,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg76:847,,at San Lorenzo de Almagro
-1976-metropolitano-0303,1976 Metropolitano,Fase final,,3,1976-06-27,,Boca Juniors,Estudiantes,1,1,,,,Estádio do River Plate,,,RSSSF,rsssf:arg76:850,,at River Plate
-1976-metropolitano-0304,1976 Metropolitano,Fase final,,3,1976-06-27,,Newell's Old Boys,San Lorenzo,1,0,,,,Estádio do Rosario Central,,,RSSSF,rsssf:arg76:852,,at Rosario Central
-1976-metropolitano-0305,1976 Metropolitano,Fase final,,3,1976-06-27,,Quilmes,Independiente,4,2,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:854,,at Huracán (Buenos Aires)
-1976-metropolitano-0306,1976 Metropolitano,Fase final,,3,1976-06-27,,Rosario Central,Huracán,3,1,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg76:856,,at Newell's Old Boys
-1976-metropolitano-0307,1976 Metropolitano,Fase final,,3,1976-06-27,,Unión,Gimnasia La Plata,2,2,,,,Estádio do Colón,,,RSSSF,rsssf:arg76:858,,at Colón (Santa Fe)
-1976-metropolitano-0308,1976 Metropolitano,Fase final,,4,1976-07-03,,Estudiantes,Quilmes,3,1,,,,Estádio do Gimnasia La Plata,,,RSSSF,rsssf:arg76:863,,at Gimnasia y Esgrima La Plata
-1976-metropolitano-0309,1976 Metropolitano,Fase final,,4,1976-07-03,,Unión,River Plate,1,0,,,,Estádio do Colón,,,RSSSF,rsssf:arg76:865,,at Colón (Santa Fe)
-1976-metropolitano-0310,1976 Metropolitano,Fase final,,4,1976-07-04,,Colón,Boca Juniors,1,2,,,,Estádio do Unión,,,RSSSF,rsssf:arg76:868,,at Unión (Santa Fe)
-1976-metropolitano-0311,1976 Metropolitano,Fase final,,4,1976-07-04,,Gimnasia La Plata,Newell's Old Boys,0,1,,,,Estádio do Estudiantes,,,RSSSF,rsssf:arg76:870,,at Estudiantes de La Plata
-1976-metropolitano-0312,1976 Metropolitano,Fase final,,4,1976-07-04,,Independiente,Huracán,0,1,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:872,,at Boca Juniors
-1976-metropolitano-0313,1976 Metropolitano,Fase final,,4,1976-07-04,,San Lorenzo,Rosario Central,1,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:874,,at Huracán (Buenos Aires)
-1976-metropolitano-0314,1976 Metropolitano,Fase final,,5,1976-07-09,,San Lorenzo,Colón,0,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:879,,at Huracán (Buenos Aires)
-1976-metropolitano-0315,1976 Metropolitano,Fase final,,5,1976-07-10,,Gimnasia La Plata,Boca Juniors,2,3,,,,Estádio do Estudiantes,,,RSSSF,rsssf:arg76:882,,at Estudiantes de La Plata
-1976-metropolitano-0316,1976 Metropolitano,Fase final,,5,1976-07-11,,Estudiantes,River Plate,1,2,,,,Estádio do Gimnasia La Plata,,,RSSSF,rsssf:arg76:885,,at Gimnasia y Esgrima La Plata
-1976-metropolitano-0317,1976 Metropolitano,Fase final,,5,1976-07-11,,Huracán,Unión,4,2,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg76:887,,at San Lorenzo de Almagro
-1976-metropolitano-0318,1976 Metropolitano,Fase final,,5,1976-07-11,,Independiente,Rosario Central,4,1,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:889,,at Boca Juniors
-1976-metropolitano-0319,1976 Metropolitano,Fase final,,5,1976-07-11,,Quilmes,Newell's Old Boys,1,1,,,,Estádio do Independiente,,,RSSSF,rsssf:arg76:891,,at Independiente (Avellaneda)
-1976-metropolitano-0320,1976 Metropolitano,Fase final,,6,1976-07-14,,Colón,Newell's Old Boys,2,3,,,,Estádio do Unión,,,RSSSF,rsssf:arg76:896,,at Unión (Santa Fe)
-1976-metropolitano-0321,1976 Metropolitano,Fase final,,6,1976-07-14,,Estudiantes,Unión,2,1,,,,Estádio do Gimnasia La Plata,,,RSSSF,rsssf:arg76:898,,at Gimnasia y Esgrima La Plata
-1976-metropolitano-0322,1976 Metropolitano,Fase final,,6,1976-07-14,,Quilmes,Gimnasia La Plata,2,0,,,,Estádio do Independiente,,,RSSSF,rsssf:arg76:900,,at Independiente (Avellaneda)
-1976-metropolitano-0323,1976 Metropolitano,Fase final,,6,1976-07-14,,River Plate,Independiente,1,0,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:902,,at Huracán (Buenos Aires)
-1976-metropolitano-0324,1976 Metropolitano,Fase final,,6,1976-07-14,,Rosario Central,Boca Juniors,1,2,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg76:904,,at Newell's Old Boys
-1976-metropolitano-0325,1976 Metropolitano,Fase final,,6,1976-07-14,,Huracán,San Lorenzo,4,2,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:906,,at Boca Juniors
-1976-metropolitano-0326,1976 Metropolitano,Fase final,,7,1976-07-17,,Colón,Huracán,1,2,,,,Estádio do Unión,,,RSSSF,rsssf:arg76:911,,at Unión (Santa Fe)
-1976-metropolitano-0327,1976 Metropolitano,Fase final,,7,1976-07-18,,Estudiantes,Rosario Central,1,0,,,,Estádio do Gimnasia La Plata,,,RSSSF,rsssf:arg76:914,,at Gimnasia y Esgrima La Plata
-1976-metropolitano-0328,1976 Metropolitano,Fase final,,7,1976-07-18,,Newell's Old Boys,Independiente,1,0,,,,Estádio do Rosario Central,,,RSSSF,rsssf:arg76:916,,at Rosario Central
-1976-metropolitano-0329,1976 Metropolitano,Fase final,,7,1976-07-18,,River Plate,Gimnasia La Plata,1,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:918,,at Huracán (Buenos Aires)
-1976-metropolitano-0330,1976 Metropolitano,Fase final,,7,1976-07-18,,San Lorenzo,Boca Juniors,0,2,,,,Estádio do River Plate,,,RSSSF,rsssf:arg76:920,,at River Plate
-1976-metropolitano-0331,1976 Metropolitano,Fase final,,7,1976-07-18,,Unión,Quilmes,1,0,,,,Estádio do Colón,,,RSSSF,rsssf:arg76:922,,at Colón (Santa Fe)
-1976-metropolitano-0332,1976 Metropolitano,Fase final,,8,1976-07-25,,Boca Juniors,River Plate,1,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:927,,at Huracán (Buenos Aires)
-1976-metropolitano-0333,1976 Metropolitano,Fase final,,8,1976-07-25,,Gimnasia La Plata,Colón,2,2,,,,Estádio do Estudiantes,,,RSSSF,rsssf:arg76:929,,at Estudiantes de La Plata
-1976-metropolitano-0334,1976 Metropolitano,Fase final,,8,1976-07-25,,Independiente,Estudiantes,5,1,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:931,,at Boca Juniors
-1976-metropolitano-0335,1976 Metropolitano,Fase final,,8,1976-07-25,,Rosario Central,Quilmes,2,2,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg76:933,,at Newell's Old Boys
-1976-metropolitano-0336,1976 Metropolitano,Fase final,,8,1976-07-25,,Unión,San Lorenzo,3,0,,,,Estádio do Colón,,,RSSSF,rsssf:arg76:935,,at Colón (Santa Fe)
-1976-metropolitano-0337,1976 Metropolitano,Fase final,,8,1976-07-26,,Huracán,Newell's Old Boys,2,0,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg76:938,,at San Lorenzo de Almagro
-1976-metropolitano-0338,1976 Metropolitano,Fase final,,9,1976-08-01,,Boca Juniors,Huracán,1,0,,,,Estádio do River Plate,,,RSSSF,rsssf:arg76:943,,at River Plate
-1976-metropolitano-0339,1976 Metropolitano,Fase final,,9,1976-08-01,,Estudiantes,Gimnasia La Plata,2,0,,,,,,,RSSSF,rsssf:arg76:945,,
-1976-metropolitano-0340,1976 Metropolitano,Fase final,,9,1976-08-01,,Quilmes,Colón,4,4,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:947,,at Boca Juniors
-1976-metropolitano-0341,1976 Metropolitano,Fase final,,9,1976-08-01,,River Plate,San Lorenzo,0,0,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:949,,at Huracán (Buenos Aires)
-1976-metropolitano-0342,1976 Metropolitano,Fase final,,9,1976-08-01,,Rosario Central,Newell's Old Boys,0,0,,,,,,,RSSSF,rsssf:arg76:950,,
-1976-metropolitano-0343,1976 Metropolitano,Fase final,,9,1976-08-02,,Independiente,Unión,0,1,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg76:952,,at San Lorenzo de Almagro
-1976-metropolitano-0344,1976 Metropolitano,Fase final,,10,1976-08-03,,Rosario Central,Gimnasia La Plata,1,1,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg76:957,,at Newell's Old Boys
-1976-metropolitano-0345,1976 Metropolitano,Fase final,,10,1976-08-04,,Boca Juniors,Unión,2,0,,,,Estádio do River Plate,,,RSSSF,rsssf:arg76:960,,at River Plate
-1976-metropolitano-0346,1976 Metropolitano,Fase final,,10,1976-08-04,,Colón,Estudiantes,0,0,,,,Estádio do Unión,,,RSSSF,rsssf:arg76:962,,at Unión (Santa Fe)
-1976-metropolitano-0347,1976 Metropolitano,Fase final,,10,1976-08-04,,Independiente,San Lorenzo,2,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:963,,at Boca Juniors
-1976-metropolitano-0348,1976 Metropolitano,Fase final,,10,1976-08-04,,Newell's Old Boys,River Plate,2,2,,,,Estádio do Rosario Central,,,RSSSF,rsssf:arg76:965,,at Rosario Central
-1976-metropolitano-0349,1976 Metropolitano,Fase final,,10,1976-08-06,,Huracán,Quilmes,2,1,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg76:968,,at San Lorenzo de Almagro
-1976-metropolitano-0350,1976 Metropolitano,Fase final,,11,1976-08-07,,Unión,Rosario Central,2,0,,,,Estádio do Colón,,,RSSSF,rsssf:arg76:988,,at Colón (Santa Fe)
-1976-metropolitano-0351,1976 Metropolitano,Fase final,,11,1976-08-08,,Boca Juniors,Quilmes,1,1,,,,Estádio do River Plate,,,RSSSF,rsssf:arg76:991,,at River Plate
-1976-metropolitano-0352,1976 Metropolitano,Fase final,,11,1976-08-08,,Colón,Independiente,1,0,,,,Estádio do Unión,,,RSSSF,rsssf:arg76:993,,at Unión (Santa Fe)
-1976-metropolitano-0353,1976 Metropolitano,Fase final,,11,1976-08-08,,Gimnasia La Plata,San Lorenzo,0,1,,,,Estádio do Estudiantes,,,RSSSF,rsssf:arg76:995,,at Estudiantes de La Plata
-1976-metropolitano-0354,1976 Metropolitano,Fase final,,11,1976-08-08,,River Plate,Huracán,0,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:997,,at Boca Juniors
-1976-metropolitano-0355,1976 Metropolitano,Fase final,,11,1976-08-08,,Newell's Old Boys,Estudiantes,0,2,,,,Estádio do Rosario Central,,,RSSSF,rsssf:arg76:998,,at Rosario Central
+1976-metropolitano-0011,1976 Metropolitano,Primeira fase,A,3,1976-02-22,,Huracán,Boca Juniors,2,1,,,,,,,RSSSF,rsssf:arg76:66,,
+1976-metropolitano-0012,1976 Metropolitano,Primeira fase,A,3,1976-02-22,,Rosario Central,All Boys,4,0,,,,,,,RSSSF,rsssf:arg76:68,,
+1976-metropolitano-0013,1976 Metropolitano,Primeira fase,A,3,1976-02-22,,Estudiantes,Independiente,2,2,,,,,,,RSSSF,rsssf:arg76:70,,
+1976-metropolitano-0014,1976 Metropolitano,Primeira fase,A,3,1976-02-22,,Colón,Atlanta,1,0,,,,,,,RSSSF,rsssf:arg76:72,,
+1976-metropolitano-0015,1976 Metropolitano,Primeira fase,A,3,1976-02-22,,Ferro Carril Oeste,Banfield,1,0,,,,,,,RSSSF,rsssf:arg76:74,,
+1976-metropolitano-0016,1976 Metropolitano,Primeira fase,A,4,1976-03-01,,Banfield,San Telmo,2,2,,,,,,,RSSSF,rsssf:arg76:79,,
+1976-metropolitano-0017,1976 Metropolitano,Primeira fase,A,4,1976-03-01,,Atlanta,Ferro Carril Oeste,1,2,,,,,,,RSSSF,rsssf:arg76:81,,
+1976-metropolitano-0018,1976 Metropolitano,Primeira fase,A,4,1976-03-01,,Independiente,Colón,3,2,,,,,,,RSSSF,rsssf:arg76:83,,
+1976-metropolitano-0019,1976 Metropolitano,Primeira fase,A,4,1976-03-01,,All Boys,Estudiantes,2,2,,,,,,,RSSSF,rsssf:arg76:85,,
+1976-metropolitano-0020,1976 Metropolitano,Primeira fase,A,4,1976-03-01,,Boca Juniors,Rosario Central,1,0,,,,,,,RSSSF,rsssf:arg76:87,,
+1976-metropolitano-0021,1976 Metropolitano,Primeira fase,A,5,1976-03-07,,Rosario Central,Huracán,1,2,,,,,,,RSSSF,rsssf:arg76:92,,
+1976-metropolitano-0022,1976 Metropolitano,Primeira fase,A,5,1976-03-07,,Estudiantes,Boca Juniors,0,0,,,,,,,RSSSF,rsssf:arg76:94,,
+1976-metropolitano-0023,1976 Metropolitano,Primeira fase,A,5,1976-03-07,,Colón,All Boys,1,0,,,,,,,RSSSF,rsssf:arg76:95,,
+1976-metropolitano-0024,1976 Metropolitano,Primeira fase,A,5,1976-03-07,,Ferro Carril Oeste,Independiente,0,0,,,,,,,RSSSF,rsssf:arg76:97,,
+1976-metropolitano-0025,1976 Metropolitano,Primeira fase,A,5,1976-03-07,,San Telmo,Atlanta,0,0,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:98,,at Huracán (Buenos Aires)
+1976-metropolitano-0026,1976 Metropolitano,Primeira fase,A,6,1976-03-12,,Boca Juniors,Colón,1,0,,,,,,,RSSSF,rsssf:arg76:102,,
+1976-metropolitano-0027,1976 Metropolitano,Primeira fase,A,6,1976-03-14,,Atlanta,Banfield,2,0,,,,,,,RSSSF,rsssf:arg76:105,,
+1976-metropolitano-0028,1976 Metropolitano,Primeira fase,A,6,1976-03-14,,Independiente,San Telmo,3,0,,,,,,,RSSSF,rsssf:arg76:107,,
+1976-metropolitano-0029,1976 Metropolitano,Primeira fase,A,6,1976-03-14,,All Boys,Ferro Carril Oeste,1,0,,,,,,,RSSSF,rsssf:arg76:109,,
+1976-metropolitano-0030,1976 Metropolitano,Primeira fase,A,6,1976-03-14,,Huracán,Estudiantes,1,1,,,,,,,RSSSF,rsssf:arg76:111,,
+1976-metropolitano-0031,1976 Metropolitano,Primeira fase,A,7,1976-03-17,,Estudiantes,Rosario Central,1,0,,,,,,,RSSSF,rsssf:arg76:116,,
+1976-metropolitano-0032,1976 Metropolitano,Primeira fase,A,7,1976-03-17,,Colón,Huracán,0,1,,,,,,,RSSSF,rsssf:arg76:118,,
+1976-metropolitano-0033,1976 Metropolitano,Primeira fase,A,7,1976-03-17,,Ferro Carril Oeste,Boca Juniors,0,0,,,,,,,RSSSF,rsssf:arg76:120,,
+1976-metropolitano-0034,1976 Metropolitano,Primeira fase,A,7,1976-03-17,,San Telmo,All Boys,2,0,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:121,,at Huracán (Buenos Aires)
+1976-metropolitano-0035,1976 Metropolitano,Primeira fase,A,7,1976-03-17,,Banfield,Independiente,3,3,,,,,,,RSSSF,rsssf:arg76:123,,
+1976-metropolitano-0036,1976 Metropolitano,Primeira fase,A,8,1976-03-19,,Independiente,Atlanta,2,1,,,,,,,RSSSF,rsssf:arg76:128,,
+1976-metropolitano-0037,1976 Metropolitano,Primeira fase,A,8,1976-03-21,,All Boys,Banfield,2,2,,,,,,,RSSSF,rsssf:arg76:131,,
+1976-metropolitano-0038,1976 Metropolitano,Primeira fase,A,8,1976-03-21,,Boca Juniors,San Telmo,2,1,,,,,,,RSSSF,rsssf:arg76:133,,
+1976-metropolitano-0039,1976 Metropolitano,Primeira fase,A,8,1976-03-21,,Huracán,Ferro Carril Oeste,5,1,,,,,,,RSSSF,rsssf:arg76:135,,
+1976-metropolitano-0040,1976 Metropolitano,Primeira fase,A,8,1976-03-21,,Rosario Central,Colón,1,4,,,,Junín,,,RSSSF,rsssf:arg76:137,,at Junín
+1976-metropolitano-0041,1976 Metropolitano,Primeira fase,A,9,1976-03-28,,Colón,Estudiantes,4,3,,,,,,,RSSSF,rsssf:arg76:142,,
+1976-metropolitano-0042,1976 Metropolitano,Primeira fase,A,9,1976-03-28,,Ferro Carril Oeste,Rosario Central,2,2,,,,,,,RSSSF,rsssf:arg76:144,,
+1976-metropolitano-0043,1976 Metropolitano,Primeira fase,A,9,1976-03-28,,San Telmo,Huracán,0,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:146,,at Huracán (Buenos Aires)
+1976-metropolitano-0044,1976 Metropolitano,Primeira fase,A,9,1976-03-28,,Banfield,Boca Juniors,3,3,,,,,,,RSSSF,rsssf:arg76:148,,
+1976-metropolitano-0045,1976 Metropolitano,Primeira fase,A,9,1976-03-28,,Atlanta,All Boys,2,2,,,,,,,RSSSF,rsssf:arg76:150,,
+1976-metropolitano-0046,1976 Metropolitano,Primeira fase,A,10,1976-04-02,,Huracán,Banfield,1,1,,,,,,,RSSSF,rsssf:arg76:155,,
+1976-metropolitano-0047,1976 Metropolitano,Primeira fase,A,10,1976-04-04,,All Boys,Independiente,0,0,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:158,,at Ferro Carril Oeste (Buenos Aires)
+1976-metropolitano-0048,1976 Metropolitano,Primeira fase,A,10,1976-04-04,,Boca Juniors,Atlanta,3,0,,,,,,,RSSSF,rsssf:arg76:159,,
+1976-metropolitano-0049,1976 Metropolitano,Primeira fase,A,10,1976-04-04,,Rosario Central,San Telmo,3,1,,,,Estádio do Villa Dálmine,,,RSSSF,rsssf:arg76:161,,at Villa Dálmine
+1976-metropolitano-0050,1976 Metropolitano,Primeira fase,A,10,1976-04-04,,Estudiantes,Ferro Carril Oeste,1,0,,,,,,,RSSSF,rsssf:arg76:163,,
+1976-metropolitano-0051,1976 Metropolitano,Primeira fase,A,11,1976-04-11,,Ferro Carril Oeste,Colón,6,3,,,,,,,RSSSF,rsssf:arg76:168,,
+1976-metropolitano-0052,1976 Metropolitano,Primeira fase,A,11,1976-04-11,,San Telmo,Estudiantes,2,2,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:171,,at Huracán (Buenos Aires)
+1976-metropolitano-0053,1976 Metropolitano,Primeira fase,A,11,1976-04-11,,Banfield,Rosario Central,1,3,,,,,,,RSSSF,rsssf:arg76:173,,
+1976-metropolitano-0054,1976 Metropolitano,Primeira fase,A,11,1976-04-11,,Atlanta,Huracán,0,2,,,,,,,RSSSF,rsssf:arg76:175,,
+1976-metropolitano-0055,1976 Metropolitano,Primeira fase,A,11,1976-04-11,,Independiente,Boca Juniors,1,1,,,,,,,RSSSF,rsssf:arg76:177,,
+1976-metropolitano-0056,1976 Metropolitano,Primeira fase,A,12,1976-04-14,,All Boys,Boca Juniors,1,2,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:182,,at Vélez Sarsfield
+1976-metropolitano-0057,1976 Metropolitano,Primeira fase,A,12,1976-04-15,,Independiente,Huracán,2,2,,,,,,,RSSSF,rsssf:arg76:185,,
+1976-metropolitano-0058,1976 Metropolitano,Primeira fase,A,12,1976-04-15,,Atlanta,Rosario Central,1,1,,,,,,,RSSSF,rsssf:arg76:187,,
+1976-metropolitano-0059,1976 Metropolitano,Primeira fase,A,12,1976-04-15,,Banfield,Estudiantes,2,3,,,,,,,RSSSF,rsssf:arg76:189,,
+1976-metropolitano-0060,1976 Metropolitano,Primeira fase,A,12,1976-04-15,,San Telmo,Colón,3,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:191,,at Huracán (Buenos Aires)
+1976-metropolitano-0061,1976 Metropolitano,Primeira fase,A,13,1976-04-18,,Ferro Carril Oeste,San Telmo,1,1,,,,,,,RSSSF,rsssf:arg76:196,,
+1976-metropolitano-0062,1976 Metropolitano,Primeira fase,A,13,1976-04-18,,Colón,Banfield,3,0,,,,,,,RSSSF,rsssf:arg76:198,,
+1976-metropolitano-0063,1976 Metropolitano,Primeira fase,A,13,1976-04-18,,Estudiantes,Atlanta,5,0,,,,,,,RSSSF,rsssf:arg76:200,,
+1976-metropolitano-0064,1976 Metropolitano,Primeira fase,A,13,1976-04-18,,Rosario Central,Independiente,0,0,,,,,,,RSSSF,rsssf:arg76:202,,
+1976-metropolitano-0065,1976 Metropolitano,Primeira fase,A,13,1976-04-18,,Huracán,All Boys,5,0,,,,,,,RSSSF,rsssf:arg76:203,,
+1976-metropolitano-0066,1976 Metropolitano,Primeira fase,A,14,1976-04-25,,Boca Juniors,Huracán,0,0,,,,,,,RSSSF,rsssf:arg76:208,,
+1976-metropolitano-0067,1976 Metropolitano,Primeira fase,A,14,1976-04-25,,All Boys,Rosario Central,0,0,,,,,,,RSSSF,rsssf:arg76:209,,
+1976-metropolitano-0068,1976 Metropolitano,Primeira fase,A,14,1976-04-25,,Independiente,Estudiantes,0,1,,,,,,,RSSSF,rsssf:arg76:210,,
+1976-metropolitano-0069,1976 Metropolitano,Primeira fase,A,14,1976-04-25,,Atlanta,Colón,0,2,,,,,,,RSSSF,rsssf:arg76:212,,
+1976-metropolitano-0070,1976 Metropolitano,Primeira fase,A,14,1976-04-25,,Banfield,Ferro Carril Oeste,1,0,,,,,,,RSSSF,rsssf:arg76:214,,
+1976-metropolitano-0071,1976 Metropolitano,Primeira fase,A,15,1976-04-30,,Estudiantes,All Boys,1,1,,,,,,,RSSSF,rsssf:arg76:219,,
+1976-metropolitano-0072,1976 Metropolitano,Primeira fase,A,15,1976-05-02,,San Telmo,Banfield,1,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:222,,at Huracán (Buenos Aires)
+1976-metropolitano-0073,1976 Metropolitano,Primeira fase,A,15,1976-05-02,,Ferro Carril Oeste,Atlanta,1,0,,,,,,,RSSSF,rsssf:arg76:224,,
+1976-metropolitano-0074,1976 Metropolitano,Primeira fase,A,15,1976-05-02,,Colón,Independiente,2,2,,,,,,,RSSSF,rsssf:arg76:226,,
+1976-metropolitano-0075,1976 Metropolitano,Primeira fase,A,15,1976-05-02,,Rosario Central,Boca Juniors,5,1,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg76:228,,at Newell's Old Boys
+1976-metropolitano-0076,1976 Metropolitano,Primeira fase,A,16,1976-05-07,,Huracán,Rosario Central,1,1,,,,,,,RSSSF,rsssf:arg76:233,,
+1976-metropolitano-0077,1976 Metropolitano,Primeira fase,A,16,1976-05-09,,Boca Juniors,Estudiantes,3,0,,,,,,,RSSSF,rsssf:arg76:236,,
+1976-metropolitano-0078,1976 Metropolitano,Primeira fase,A,16,1976-05-09,,All Boys,Colón,1,1,,,,,,,RSSSF,rsssf:arg76:238,,
+1976-metropolitano-0079,1976 Metropolitano,Primeira fase,A,16,1976-05-09,,Independiente,Ferro Carril Oeste,1,1,,,,,,,RSSSF,rsssf:arg76:240,,
+1976-metropolitano-0080,1976 Metropolitano,Primeira fase,A,16,1976-05-09,,Atlanta,San Telmo,0,0,,,,,,,RSSSF,rsssf:arg76:242,,
+1976-metropolitano-0081,1976 Metropolitano,Primeira fase,A,17,1976-05-15,,San Telmo,Independiente,0,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:246,,at Huracán (Buenos Aires)
+1976-metropolitano-0082,1976 Metropolitano,Primeira fase,A,17,1976-05-16,,Banfield,Atlanta,5,2,,,,,,,RSSSF,rsssf:arg76:249,,
+1976-metropolitano-0083,1976 Metropolitano,Primeira fase,A,17,1976-05-16,,Ferro Carril Oeste,All Boys,1,1,,,,,,,RSSSF,rsssf:arg76:251,,
+1976-metropolitano-0084,1976 Metropolitano,Primeira fase,A,17,1976-05-16,,Colón,Boca Juniors,1,0,,,,,,,RSSSF,rsssf:arg76:253,,
+1976-metropolitano-0085,1976 Metropolitano,Primeira fase,A,17,1976-05-16,,Estudiantes,Huracán,0,0,,,,,,,RSSSF,rsssf:arg76:255,,
+1976-metropolitano-0086,1976 Metropolitano,Primeira fase,A,18,1976-05-23,,Rosario Central,Estudiantes,0,1,,,,,,,RSSSF,rsssf:arg76:259,,
+1976-metropolitano-0087,1976 Metropolitano,Primeira fase,A,18,1976-05-23,,Huracán,Colón,4,2,,,,,,,RSSSF,rsssf:arg76:261,,
+1976-metropolitano-0088,1976 Metropolitano,Primeira fase,A,18,1976-05-23,,Boca Juniors,Ferro Carril Oeste,3,2,,,,,,,RSSSF,rsssf:arg76:263,,
+1976-metropolitano-0089,1976 Metropolitano,Primeira fase,A,18,1976-05-23,,All Boys,San Telmo,2,1,,,,,,,RSSSF,rsssf:arg76:265,,
+1976-metropolitano-0090,1976 Metropolitano,Primeira fase,A,18,1976-05-23,,Independiente,Banfield,1,0,,,,,,,RSSSF,rsssf:arg76:267,,
+1976-metropolitano-0091,1976 Metropolitano,Primeira fase,A,19,1976-05-25,,Atlanta,Independiente,2,1,,,,,,,RSSSF,rsssf:arg76:272,,
+1976-metropolitano-0092,1976 Metropolitano,Primeira fase,A,19,1976-05-25,,Banfield,All Boys,1,0,,,,,,,RSSSF,rsssf:arg76:274,,
+1976-metropolitano-0093,1976 Metropolitano,Primeira fase,A,19,1976-05-25,,San Telmo,Boca Juniors,3,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:276,,at Huracán (Buenos Aires)
+1976-metropolitano-0094,1976 Metropolitano,Primeira fase,A,19,1976-05-25,,Ferro Carril Oeste,Huracán,1,2,,,,,,,RSSSF,rsssf:arg76:278,,
+1976-metropolitano-0095,1976 Metropolitano,Primeira fase,A,19,1976-05-25,,Colón,Rosario Central,2,1,,,,,,,RSSSF,rsssf:arg76:280,,
+1976-metropolitano-0096,1976 Metropolitano,Primeira fase,A,20,1976-05-28,,Estudiantes,Colón,2,0,,,,,,,RSSSF,rsssf:arg76:285,,
+1976-metropolitano-0097,1976 Metropolitano,Primeira fase,A,20,1976-05-30,,Rosario Central,Ferro Carril Oeste,5,0,,,,,,,RSSSF,rsssf:arg76:288,,
+1976-metropolitano-0098,1976 Metropolitano,Primeira fase,A,20,1976-05-30,,Huracán,San Telmo,2,1,,,,,,,RSSSF,rsssf:arg76:290,,
+1976-metropolitano-0099,1976 Metropolitano,Primeira fase,A,20,1976-05-30,,Boca Juniors,Banfield,5,0,,,,,,,RSSSF,rsssf:arg76:292,,
+1976-metropolitano-0100,1976 Metropolitano,Primeira fase,A,20,1976-05-30,,All Boys,Atlanta,1,2,,,,,,,RSSSF,rsssf:arg76:294,,
+1976-metropolitano-0101,1976 Metropolitano,Primeira fase,A,21,1976-06-02,,Independiente,All Boys,3,0,,,,,,,RSSSF,rsssf:arg76:299,,
+1976-metropolitano-0102,1976 Metropolitano,Primeira fase,A,21,1976-06-02,,Atlanta,Boca Juniors,2,1,,,,,,,RSSSF,rsssf:arg76:301,,
+1976-metropolitano-0103,1976 Metropolitano,Primeira fase,A,21,1976-06-02,,Banfield,Huracán,3,3,,,,,,,RSSSF,rsssf:arg76:303,,
+1976-metropolitano-0104,1976 Metropolitano,Primeira fase,A,21,1976-06-02,,San Telmo,Rosario Central,2,2,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:305,,at Huracán (Buenos Aires)
+1976-metropolitano-0105,1976 Metropolitano,Primeira fase,A,21,1976-06-02,,Ferro Carril Oeste,Estudiantes,2,2,,,,,,,RSSSF,rsssf:arg76:307,,
+1976-metropolitano-0106,1976 Metropolitano,Primeira fase,A,22,1976-06-06,,Colón,Ferro Carril Oeste,0,0,,,,,,,RSSSF,rsssf:arg76:312,,
+1976-metropolitano-0107,1976 Metropolitano,Primeira fase,A,22,1976-06-06,,Estudiantes,San Telmo,1,0,,,,,,,RSSSF,rsssf:arg76:313,,
+1976-metropolitano-0108,1976 Metropolitano,Primeira fase,A,22,1976-06-06,,Rosario Central,Banfield,1,1,,,,,,,RSSSF,rsssf:arg76:315,,
+1976-metropolitano-0109,1976 Metropolitano,Primeira fase,A,22,1976-06-06,,Huracán,Atlanta,3,1,,,,,,,RSSSF,rsssf:arg76:317,,
+1976-metropolitano-0110,1976 Metropolitano,Primeira fase,A,22,1976-06-06,,Boca Juniors,Independiente,0,0,,,,,,,RSSSF,rsssf:arg76:319,,
+1976-metropolitano-0111,1976 Metropolitano,Primeira fase,B,1,1976-02-13,,Chacarita Juniors,Newell's Old Boys,3,3,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:363,,at Vélez Sarsfield
+1976-metropolitano-0112,1976 Metropolitano,Primeira fase,B,1,1976-02-15,,Argentinos Juniors,River Plate,2,5,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:366,,at Vélez Sarsfield
+1976-metropolitano-0113,1976 Metropolitano,Primeira fase,B,1,1976-02-15,,Racing Club,San Lorenzo,3,4,,,,,,,RSSSF,rsssf:arg76:368,,
+1976-metropolitano-0114,1976 Metropolitano,Primeira fase,B,1,1976-02-15,,Temperley,Gimnasia La Plata,2,3,,,,,,,RSSSF,rsssf:arg76:370,,
+1976-metropolitano-0115,1976 Metropolitano,Primeira fase,B,1,1976-02-15,,Quilmes,Unión,1,1,,,,,,,RSSSF,rsssf:arg76:372,,
+1976-metropolitano-0116,1976 Metropolitano,Primeira fase,B,2,1976-02-18,,Vélez Sarsfield,Quilmes,1,3,,,,,,,RSSSF,rsssf:arg76:377,,
+1976-metropolitano-0117,1976 Metropolitano,Primeira fase,B,2,1976-02-18,,Unión,Temperley,2,0,,,,,,,RSSSF,rsssf:arg76:379,,
+1976-metropolitano-0118,1976 Metropolitano,Primeira fase,B,2,1976-02-18,,Gimnasia La Plata,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg76:381,,
+1976-metropolitano-0119,1976 Metropolitano,Primeira fase,B,2,1976-02-18,,Newell's Old Boys,Racing Club,3,4,,,,,,,RSSSF,rsssf:arg76:383,,
+1976-metropolitano-0120,1976 Metropolitano,Primeira fase,B,2,1976-02-18,,San Lorenzo,Argentinos Juniors,1,1,,,,,,,RSSSF,rsssf:arg76:385,,
+1976-metropolitano-0121,1976 Metropolitano,Primeira fase,B,3,1976-02-22,,River Plate,San Lorenzo,5,1,,,,,,,RSSSF,rsssf:arg76:390,,
+1976-metropolitano-0122,1976 Metropolitano,Primeira fase,B,3,1976-02-22,,Argentinos Juniors,Newell's Old Boys,0,1,,,,,,,RSSSF,rsssf:arg76:392,,
+1976-metropolitano-0123,1976 Metropolitano,Primeira fase,B,3,1976-02-22,,Racing Club,Gimnasia La Plata,2,2,,,,,,,RSSSF,rsssf:arg76:394,,
+1976-metropolitano-0124,1976 Metropolitano,Primeira fase,B,3,1976-02-22,,Chacarita Juniors,Unión,2,2,,,,,,,RSSSF,rsssf:arg76:396,,
+1976-metropolitano-0125,1976 Metropolitano,Primeira fase,B,3,1976-02-22,,Temperley,Vélez Sarsfield,1,2,,,,,,,RSSSF,rsssf:arg76:398,,
+1976-metropolitano-0126,1976 Metropolitano,Primeira fase,B,4,1976-03-01,,Quilmes,Temperley,0,0,,,,,,,RSSSF,rsssf:arg76:403,,
+1976-metropolitano-0127,1976 Metropolitano,Primeira fase,B,4,1976-03-01,,Vélez Sarsfield,Chacarita Juniors,2,1,,,,,,,RSSSF,rsssf:arg76:404,,
+1976-metropolitano-0128,1976 Metropolitano,Primeira fase,B,4,1976-03-01,,Unión,Racing Club,1,0,,,,,,,RSSSF,rsssf:arg76:406,,
+1976-metropolitano-0129,1976 Metropolitano,Primeira fase,B,4,1976-03-01,,Gimnasia La Plata,Argentinos Juniors,2,0,,,,,,,RSSSF,rsssf:arg76:408,,
+1976-metropolitano-0130,1976 Metropolitano,Primeira fase,B,4,1976-03-01,,Newell's Old Boys,River Plate,1,2,,,,,,,RSSSF,rsssf:arg76:410,,
+1976-metropolitano-0131,1976 Metropolitano,Primeira fase,B,5,1976-03-05,,Racing Club,Vélez Sarsfield,2,2,,,,,,,RSSSF,rsssf:arg76:415,,
+1976-metropolitano-0132,1976 Metropolitano,Primeira fase,B,5,1976-03-07,,San Lorenzo,Newell's Old Boys,1,1,,,,,,,RSSSF,rsssf:arg76:418,,
+1976-metropolitano-0133,1976 Metropolitano,Primeira fase,B,5,1976-03-07,,River Plate,Gimnasia La Plata,2,3,,,,,,,RSSSF,rsssf:arg76:420,,
+1976-metropolitano-0134,1976 Metropolitano,Primeira fase,B,5,1976-03-07,,Argentinos Juniors,Unión,0,0,,,,,,,RSSSF,rsssf:arg76:422,,
+1976-metropolitano-0135,1976 Metropolitano,Primeira fase,B,5,1976-03-07,,Chacarita Juniors,Quilmes,1,1,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg76:423,,at Atlanta
+1976-metropolitano-0136,1976 Metropolitano,Primeira fase,B,6,1976-03-14,,Temperley,Chacarita Juniors,4,1,,,,,,,RSSSF,rsssf:arg76:428,,
+1976-metropolitano-0137,1976 Metropolitano,Primeira fase,B,6,1976-03-14,,Quilmes,Racing Club,3,2,,,,,,,RSSSF,rsssf:arg76:430,,
+1976-metropolitano-0138,1976 Metropolitano,Primeira fase,B,6,1976-03-14,,Vélez Sarsfield,Argentinos Juniors,2,0,,,,,,,RSSSF,rsssf:arg76:432,,
+1976-metropolitano-0139,1976 Metropolitano,Primeira fase,B,6,1976-03-14,,Unión,River Plate,2,0,,,,,,,RSSSF,rsssf:arg76:434,,
+1976-metropolitano-0140,1976 Metropolitano,Primeira fase,B,6,1976-03-14,,Gimnasia La Plata,San Lorenzo,2,1,,,,,,,RSSSF,rsssf:arg76:436,,
+1976-metropolitano-0141,1976 Metropolitano,Primeira fase,B,7,1976-03-17,,Newell's Old Boys,Gimnasia La Plata,1,0,,,,,,,RSSSF,rsssf:arg76:441,,
+1976-metropolitano-0142,1976 Metropolitano,Primeira fase,B,7,1976-03-17,,San Lorenzo,Unión,2,1,,,,,,,RSSSF,rsssf:arg76:443,,
+1976-metropolitano-0143,1976 Metropolitano,Primeira fase,B,7,1976-03-17,,River Plate,Vélez Sarsfield,3,0,,,,,,,RSSSF,rsssf:arg76:445,,
+1976-metropolitano-0144,1976 Metropolitano,Primeira fase,B,7,1976-03-17,,Argentinos Juniors,Quilmes,1,2,,,,,,,RSSSF,rsssf:arg76:447,,
+1976-metropolitano-0145,1976 Metropolitano,Primeira fase,B,7,1976-03-17,,Racing Club,Temperley,2,0,,,,,,,RSSSF,rsssf:arg76:449,,
+1976-metropolitano-0146,1976 Metropolitano,Primeira fase,B,8,1976-03-21,,Chacarita Juniors,Racing Club,0,3,,,,,,,RSSSF,rsssf:arg76:454,,
+1976-metropolitano-0147,1976 Metropolitano,Primeira fase,B,8,1976-03-21,,Temperley,Argentinos Juniors,1,2,,,,,,,RSSSF,rsssf:arg76:456,,
+1976-metropolitano-0148,1976 Metropolitano,Primeira fase,B,8,1976-03-21,,Quilmes,River Plate,3,1,,,,,,,RSSSF,rsssf:arg76:458,,
+1976-metropolitano-0149,1976 Metropolitano,Primeira fase,B,8,1976-03-21,,Vélez Sarsfield,San Lorenzo,0,2,,,,,,,RSSSF,rsssf:arg76:460,,
+1976-metropolitano-0150,1976 Metropolitano,Primeira fase,B,8,1976-03-21,,Unión,Newell's Old Boys,3,0,,,,,,,RSSSF,rsssf:arg76:462,,
+1976-metropolitano-0151,1976 Metropolitano,Primeira fase,B,9,1976-03-26,,River Plate,Temperley,2,0,,,,,,,RSSSF,rsssf:arg76:467,,
+1976-metropolitano-0152,1976 Metropolitano,Primeira fase,B,9,1976-03-28,,Gimnasia La Plata,Unión,1,0,,,,,,,RSSSF,rsssf:arg76:470,,
+1976-metropolitano-0153,1976 Metropolitano,Primeira fase,B,9,1976-03-28,,Newell's Old Boys,Vélez Sarsfield,1,0,,,,,,,RSSSF,rsssf:arg76:472,,
+1976-metropolitano-0154,1976 Metropolitano,Primeira fase,B,9,1976-03-28,,San Lorenzo,Quilmes,1,0,,,,,,,RSSSF,rsssf:arg76:474,,
+1976-metropolitano-0155,1976 Metropolitano,Primeira fase,B,9,1976-03-28,,Argentinos Juniors,Chacarita Juniors,1,2,,,,,,,RSSSF,rsssf:arg76:476,,
+1976-metropolitano-0156,1976 Metropolitano,Primeira fase,B,10,1976-04-04,,Racing Club,Argentinos Juniors,6,3,,,,,,,RSSSF,rsssf:arg76:481,,
+1976-metropolitano-0157,1976 Metropolitano,Primeira fase,B,10,1976-04-04,,Chacarita Juniors,River Plate,2,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:484,,at Huracán (Buenos Aires)
+1976-metropolitano-0158,1976 Metropolitano,Primeira fase,B,10,1976-04-04,,Temperley,San Lorenzo,0,2,,,,,,,RSSSF,rsssf:arg76:486,,
+1976-metropolitano-0159,1976 Metropolitano,Primeira fase,B,10,1976-04-04,,Quilmes,Newell's Old Boys,2,4,,,,,,,RSSSF,rsssf:arg76:488,,
+1976-metropolitano-0160,1976 Metropolitano,Primeira fase,B,10,1976-04-04,,Vélez Sarsfield,Gimnasia La Plata,0,2,,,,,,,RSSSF,rsssf:arg76:490,,
+1976-metropolitano-0161,1976 Metropolitano,Primeira fase,B,11,1976-04-09,,San Lorenzo,Chacarita Juniors,2,0,,,,,,,RSSSF,rsssf:arg76:495,,
+1976-metropolitano-0162,1976 Metropolitano,Primeira fase,B,11,1976-04-11,,Unión,Vélez Sarsfield,0,1,,,,,,,RSSSF,rsssf:arg76:498,,
+1976-metropolitano-0163,1976 Metropolitano,Primeira fase,B,11,1976-04-11,,Gimnasia La Plata,Quilmes,2,2,,,,,,,RSSSF,rsssf:arg76:500,,
+1976-metropolitano-0164,1976 Metropolitano,Primeira fase,B,11,1976-04-11,,Newell's Old Boys,Temperley,1,1,,,,,,,RSSSF,rsssf:arg76:502,,
+1976-metropolitano-0165,1976 Metropolitano,Primeira fase,B,11,1976-04-11,,River Plate,Racing Club,3,0,,,,,,,RSSSF,rsssf:arg76:504,,
+1976-metropolitano-0166,1976 Metropolitano,Primeira fase,B,12,1976-04-15,,River Plate,Argentinos Juniors,1,0,,,,,,,RSSSF,rsssf:arg76:509,,
+1976-metropolitano-0167,1976 Metropolitano,Primeira fase,B,12,1976-04-15,,San Lorenzo,Racing Club,1,0,,,,,,,RSSSF,rsssf:arg76:511,,
+1976-metropolitano-0168,1976 Metropolitano,Primeira fase,B,12,1976-04-15,,Newell's Old Boys,Chacarita Juniors,3,1,,,,,,,RSSSF,rsssf:arg76:513,,
+1976-metropolitano-0169,1976 Metropolitano,Primeira fase,B,12,1976-04-15,,Gimnasia La Plata,Temperley,1,1,,,,,,,RSSSF,rsssf:arg76:515,,
+1976-metropolitano-0170,1976 Metropolitano,Primeira fase,B,12,1976-04-15,,Unión,Quilmes,3,1,,,,,,,RSSSF,rsssf:arg76:517,,
+1976-metropolitano-0171,1976 Metropolitano,Primeira fase,B,13,1976-04-17,,Racing Club,Newell's Old Boys,0,0,,,,,,,RSSSF,rsssf:arg76:522,,
+1976-metropolitano-0172,1976 Metropolitano,Primeira fase,B,13,1976-04-18,,Quilmes,Vélez Sarsfield,2,1,,,,,,,RSSSF,rsssf:arg76:524,,
+1976-metropolitano-0173,1976 Metropolitano,Primeira fase,B,13,1976-04-18,,Temperley,Unión,1,0,,,,,,,RSSSF,rsssf:arg76:526,,
+1976-metropolitano-0174,1976 Metropolitano,Primeira fase,B,13,1976-04-18,,Chacarita Juniors,Gimnasia La Plata,4,3,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg76:528,,at Atlanta
+1976-metropolitano-0175,1976 Metropolitano,Primeira fase,B,13,1976-04-18,,Argentinos Juniors,San Lorenzo,2,4,,,,,,,RSSSF,rsssf:arg76:530,,
+1976-metropolitano-0176,1976 Metropolitano,Primeira fase,B,14,1976-04-25,,San Lorenzo,River Plate,2,1,,,,,,,RSSSF,rsssf:arg76:535,,
+1976-metropolitano-0177,1976 Metropolitano,Primeira fase,B,14,1976-04-25,,Newell's Old Boys,Argentinos Juniors,2,1,,,,,,,RSSSF,rsssf:arg76:537,,
+1976-metropolitano-0178,1976 Metropolitano,Primeira fase,B,14,1976-04-25,,Gimnasia La Plata,Racing Club,4,0,,,,,,,RSSSF,rsssf:arg76:539,,
+1976-metropolitano-0179,1976 Metropolitano,Primeira fase,B,14,1976-04-25,,Unión,Chacarita Juniors,4,0,,,,,,,RSSSF,rsssf:arg76:541,,
+1976-metropolitano-0180,1976 Metropolitano,Primeira fase,B,14,1976-04-25,,Vélez Sarsfield,Temperley,2,0,,,,,,,RSSSF,rsssf:arg76:543,,
+1976-metropolitano-0181,1976 Metropolitano,Primeira fase,B,15,1976-05-02,,Temperley,Quilmes,2,2,,,,,,,RSSSF,rsssf:arg76:548,,
+1976-metropolitano-0182,1976 Metropolitano,Primeira fase,B,15,1976-05-02,,Chacarita Juniors,Vélez Sarsfield,3,2,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg76:550,,at Atlanta
+1976-metropolitano-0183,1976 Metropolitano,Primeira fase,B,15,1976-05-02,,Racing Club,Unión,2,0,,,,,,,RSSSF,rsssf:arg76:552,,
+1976-metropolitano-0184,1976 Metropolitano,Primeira fase,B,15,1976-05-02,,Argentinos Juniors,Gimnasia La Plata,2,2,,,,,,,RSSSF,rsssf:arg76:554,,
+1976-metropolitano-0185,1976 Metropolitano,Primeira fase,B,15,1976-05-02,,River Plate,Newell's Old Boys,3,0,,,,,,,RSSSF,rsssf:arg76:556,,
+1976-metropolitano-0186,1976 Metropolitano,Primeira fase,B,16,1976-05-09,,Newell's Old Boys,San Lorenzo,0,1,,,,,,,RSSSF,rsssf:arg76:561,,
+1976-metropolitano-0187,1976 Metropolitano,Primeira fase,B,16,1976-05-09,,Gimnasia La Plata,River Plate,2,1,,,,,,,RSSSF,rsssf:arg76:563,,
+1976-metropolitano-0188,1976 Metropolitano,Primeira fase,B,16,1976-05-09,,Unión,Argentinos Juniors,3,1,,,,,,,RSSSF,rsssf:arg76:565,,
+1976-metropolitano-0189,1976 Metropolitano,Primeira fase,B,16,1976-05-09,,Vélez Sarsfield,Racing Club,1,1,,,,,,,RSSSF,rsssf:arg76:567,,
+1976-metropolitano-0190,1976 Metropolitano,Primeira fase,B,16,1976-05-09,,Quilmes,Chacarita Juniors,2,0,,,,,,,RSSSF,rsssf:arg76:569,,
+1976-metropolitano-0191,1976 Metropolitano,Primeira fase,B,17,1976-05-16,,Chacarita Juniors,Temperley,5,3,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:574,,at All Boys
+1976-metropolitano-0192,1976 Metropolitano,Primeira fase,B,17,1976-05-16,,Racing Club,Quilmes,2,0,,,,,,,RSSSF,rsssf:arg76:577,,
+1976-metropolitano-0193,1976 Metropolitano,Primeira fase,B,17,1976-05-16,,Argentinos Juniors,Vélez Sarsfield,1,6,,,,,,,RSSSF,rsssf:arg76:579,,
+1976-metropolitano-0194,1976 Metropolitano,Primeira fase,B,17,1976-05-16,,River Plate,Unión,2,2,,,,,,,RSSSF,rsssf:arg76:581,,
+1976-metropolitano-0195,1976 Metropolitano,Primeira fase,B,17,1976-05-16,,San Lorenzo,Gimnasia La Plata,1,1,,,,,,,RSSSF,rsssf:arg76:583,,
+1976-metropolitano-0196,1976 Metropolitano,Primeira fase,B,18,1976-05-23,,Gimnasia La Plata,Newell's Old Boys,1,1,,,,,,,RSSSF,rsssf:arg76:588,,
+1976-metropolitano-0197,1976 Metropolitano,Primeira fase,B,18,1976-05-23,,Unión,San Lorenzo,1,0,,,,,,,RSSSF,rsssf:arg76:590,,
+1976-metropolitano-0198,1976 Metropolitano,Primeira fase,B,18,1976-05-23,,Vélez Sarsfield,River Plate,1,2,,,,,,,RSSSF,rsssf:arg76:592,,
+1976-metropolitano-0199,1976 Metropolitano,Primeira fase,B,18,1976-05-23,,Quilmes,Argentinos Juniors,1,0,,,,,,,RSSSF,rsssf:arg76:594,,
+1976-metropolitano-0200,1976 Metropolitano,Primeira fase,B,18,1976-05-23,,Temperley,Racing Club,0,1,,,,Estádio do Lanús,,,RSSSF,rsssf:arg76:596,,at Lanús
+1976-metropolitano-0201,1976 Metropolitano,Primeira fase,B,19,1976-05-25,,Racing Club,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg76:601,,
+1976-metropolitano-0202,1976 Metropolitano,Primeira fase,B,19,1976-05-25,,Argentinos Juniors,Temperley,3,1,,,,,,,RSSSF,rsssf:arg76:603,,
+1976-metropolitano-0203,1976 Metropolitano,Primeira fase,B,19,1976-05-25,,River Plate,Quilmes,4,0,,,,,,,RSSSF,rsssf:arg76:605,,
+1976-metropolitano-0204,1976 Metropolitano,Primeira fase,B,19,1976-05-25,,San Lorenzo,Vélez Sarsfield,0,1,,,,,,,RSSSF,rsssf:arg76:607,,
+1976-metropolitano-0205,1976 Metropolitano,Primeira fase,B,19,1976-05-25,,Newell's Old Boys,Unión,2,0,,,,,,,RSSSF,rsssf:arg76:609,,
+1976-metropolitano-0206,1976 Metropolitano,Primeira fase,B,20,1976-05-30,,Unión,Gimnasia La Plata,4,1,,,,,,,RSSSF,rsssf:arg76:614,,
+1976-metropolitano-0207,1976 Metropolitano,Primeira fase,B,20,1976-05-30,,Vélez Sarsfield,Newell's Old Boys,1,0,,,,,,,RSSSF,rsssf:arg76:616,,
+1976-metropolitano-0208,1976 Metropolitano,Primeira fase,B,20,1976-05-30,,Quilmes,San Lorenzo,2,2,,,,,,,RSSSF,rsssf:arg76:618,,
+1976-metropolitano-0209,1976 Metropolitano,Primeira fase,B,20,1976-05-30,,Temperley,River Plate,1,1,,,,Estádio do Lanús,,,RSSSF,rsssf:arg76:620,,at Lanús
+1976-metropolitano-0210,1976 Metropolitano,Primeira fase,B,20,1976-05-30,,Chacarita Juniors,Argentinos Juniors,0,2,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg76:622,,at Atlanta
+1976-metropolitano-0211,1976 Metropolitano,Primeira fase,B,21,1976-06-02,,Argentinos Juniors,Racing Club,1,1,,,,,,,RSSSF,rsssf:arg76:627,,
+1976-metropolitano-0212,1976 Metropolitano,Primeira fase,B,21,1976-06-02,,River Plate,Chacarita Juniors,1,3,,,,,,,RSSSF,rsssf:arg76:629,,
+1976-metropolitano-0213,1976 Metropolitano,Primeira fase,B,21,1976-06-02,,San Lorenzo,Temperley,0,1,,,,,,,RSSSF,rsssf:arg76:631,,
+1976-metropolitano-0214,1976 Metropolitano,Primeira fase,B,21,1976-06-02,,Newell's Old Boys,Quilmes,5,1,,,,,,,RSSSF,rsssf:arg76:633,,
+1976-metropolitano-0215,1976 Metropolitano,Primeira fase,B,21,1976-06-02,,Gimnasia La Plata,Vélez Sarsfield,1,1,,,,,,,RSSSF,rsssf:arg76:635,,
+1976-metropolitano-0216,1976 Metropolitano,Primeira fase,B,22,1976-06-04,,Vélez Sarsfield,Unión,1,0,,,,,,,RSSSF,rsssf:arg76:640,,
+1976-metropolitano-0217,1976 Metropolitano,Primeira fase,B,22,1976-06-06,,Quilmes,Gimnasia La Plata,1,0,,,,,,,RSSSF,rsssf:arg76:643,,
+1976-metropolitano-0218,1976 Metropolitano,Primeira fase,B,22,1976-06-06,,Temperley,Newell's Old Boys,1,1,,,,Estádio do Lanús,,,RSSSF,rsssf:arg76:645,,at Lanús
+1976-metropolitano-0219,1976 Metropolitano,Primeira fase,B,22,1976-06-06,,Chacarita Juniors,San Lorenzo,1,1,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg76:647,,at Atlanta
+1976-metropolitano-0220,1976 Metropolitano,Primeira fase,B,22,1976-06-06,,Racing Club,River Plate,1,2,,,,,,,RSSSF,rsssf:arg76:649,,
+1976-metropolitano-0221,1976 Metropolitano,Primeira fase,,1,1976-02-15,,Ferro Carril Oeste,Vélez Sarsfield,2,0,,,awd,,,,RSSSF,rsssf:arg76:679,,"originally 2-2; resultado dado em 04/03/1976 (a página repete o jogo nessa data, ""2-0 [awarded]""); em campo, 2-2, gols de M. Gutiérrez e Hita (Ferro) e Roselli e Durso (Vélez); jogo interzonal"
+1976-metropolitano-0222,1976 Metropolitano,Primeira fase,,2,1976-02-18,,River Plate,Boca Juniors,0,0,,,,,,,RSSSF,rsssf:arg76:686,,jogo interzonal
+1976-metropolitano-0223,1976 Metropolitano,Primeira fase,,3,1976-02-20,,Quilmes,San Telmo,4,1,,,,,,,RSSSF,rsssf:arg76:690,,jogo interzonal
+1976-metropolitano-0224,1976 Metropolitano,Primeira fase,,4,1976-03-01,,Huracán,San Lorenzo,3,1,,,,,,,RSSSF,rsssf:arg76:695,,jogo interzonal
+1976-metropolitano-0225,1976 Metropolitano,Primeira fase,,5,1976-03-07,,Banfield,Temperley,1,0,,,,,,,RSSSF,rsssf:arg76:700,,jogo interzonal
+1976-metropolitano-0226,1976 Metropolitano,Primeira fase,,6,1976-03-14,,Newell's Old Boys,Rosario Central,1,1,,,,,,,RSSSF,rsssf:arg76:705,,jogo interzonal
+1976-metropolitano-0227,1976 Metropolitano,Primeira fase,,7,1976-03-17,,Atlanta,Chacarita Juniors,1,0,,,,,,,RSSSF,rsssf:arg76:710,,jogo interzonal
+1976-metropolitano-0228,1976 Metropolitano,Primeira fase,,8,1976-03-21,,Gimnasia La Plata,Estudiantes,1,1,,,,,,,RSSSF,rsssf:arg76:715,,jogo interzonal
+1976-metropolitano-0229,1976 Metropolitano,Primeira fase,,9,1976-03-28,,Independiente,Racing Club,4,2,,,,,,,RSSSF,rsssf:arg76:720,,jogo interzonal
+1976-metropolitano-0230,1976 Metropolitano,Primeira fase,,10,1976-04-04,,Colón,Unión,3,1,,,,,,,RSSSF,rsssf:arg76:725,,jogo interzonal
+1976-metropolitano-0231,1976 Metropolitano,Primeira fase,,11,1976-04-11,,Argentinos Juniors,All Boys,2,0,,,,,,,RSSSF,rsssf:arg76:730,,jogo interzonal
+1976-metropolitano-0232,1976 Metropolitano,Primeira fase,,12,1976-04-15,,Vélez Sarsfield,Ferro Carril Oeste,4,0,,,,,,,RSSSF,rsssf:arg76:735,,jogo interzonal
+1976-metropolitano-0233,1976 Metropolitano,Primeira fase,,13,1976-04-18,,Boca Juniors,River Plate,0,1,,,,,,,RSSSF,rsssf:arg76:740,,jogo interzonal
+1976-metropolitano-0234,1976 Metropolitano,Primeira fase,,14,1976-04-25,,San Telmo,Quilmes,2,3,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:745,,at Huracán (Buenos Aires); jogo interzonal
+1976-metropolitano-0235,1976 Metropolitano,Primeira fase,,15,1976-05-02,,San Lorenzo,Huracán,1,3,,,,,,,RSSSF,rsssf:arg76:750,,jogo interzonal
+1976-metropolitano-0236,1976 Metropolitano,Primeira fase,,16,1976-05-09,,Temperley,Banfield,1,1,,,,,,,RSSSF,rsssf:arg76:755,,jogo interzonal
+1976-metropolitano-0237,1976 Metropolitano,Primeira fase,,17,1976-05-16,,Rosario Central,Newell's Old Boys,1,1,,,,,,,RSSSF,rsssf:arg76:760,,jogo interzonal
+1976-metropolitano-0238,1976 Metropolitano,Primeira fase,,18,1976-05-23,,Chacarita Juniors,Atlanta,3,0,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:765,,at Argentinos Juniors; jogo interzonal
+1976-metropolitano-0239,1976 Metropolitano,Primeira fase,,19,1976-05-25,,Estudiantes,Gimnasia La Plata,2,1,,,,,,,RSSSF,rsssf:arg76:770,,jogo interzonal
+1976-metropolitano-0240,1976 Metropolitano,Primeira fase,,20,1976-05-30,,Racing Club,Independiente,1,3,,,,,,,RSSSF,rsssf:arg76:775,,jogo interzonal
+1976-metropolitano-0241,1976 Metropolitano,Primeira fase,,21,1976-06-02,,Unión,Colón,4,2,,,,,,,RSSSF,rsssf:arg76:780,,jogo interzonal
+1976-metropolitano-0242,1976 Metropolitano,Primeira fase,,22,1976-06-06,,All Boys,Argentinos Juniors,0,2,,,,,,,RSSSF,rsssf:arg76:785,,jogo interzonal
+1976-metropolitano-0243,1976 Metropolitano,Grupo do rebaixamento,,1,1976-06-13,,Argentinos Juniors,Banfield,1,1,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:1044,,at All Boys
+1976-metropolitano-0244,1976 Metropolitano,Grupo do rebaixamento,,1,1976-06-13,,Atlanta,Ferro Carril Oeste,2,2,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1046,,at Argentinos Juniors
+1976-metropolitano-0245,1976 Metropolitano,Grupo do rebaixamento,,1,1976-06-13,,Racing Club,San Telmo,2,1,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:1048,,at Vélez Sarsfield
+1976-metropolitano-0246,1976 Metropolitano,Grupo do rebaixamento,,1,1976-06-13,,Temperley,All Boys,1,0,,,,Estádio do Banfield,,,RSSSF,rsssf:arg76:1050,,at Banfield
+1976-metropolitano-0247,1976 Metropolitano,Grupo do rebaixamento,,1,1976-06-13,,Vélez Sarsfield,Chacarita Juniors,2,2,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1052,,at Ferro Carril Oeste (Buenos Aires)
+1976-metropolitano-0248,1976 Metropolitano,Grupo do rebaixamento,,2,1976-06-20,,All Boys,Vélez Sarsfield,1,3,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1057,,at Argentinos Juniors
+1976-metropolitano-0249,1976 Metropolitano,Grupo do rebaixamento,,2,1976-06-20,,Chacarita Juniors,Racing Club,1,0,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:1059,,at Vélez Sarsfield
+1976-metropolitano-0250,1976 Metropolitano,Grupo do rebaixamento,,2,1976-06-20,,Ferro Carril Oeste,Banfield,0,0,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:1061,,at All Boys
+1976-metropolitano-0251,1976 Metropolitano,Grupo do rebaixamento,,2,1976-06-20,,San Telmo,Atlanta,1,2,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1062,,at Ferro Carril Oeste (Buenos Aires)
+1976-metropolitano-0252,1976 Metropolitano,Grupo do rebaixamento,,2,1976-06-20,,Temperley,Argentinos Juniors,4,0,,,,Estádio do Banfield,,,RSSSF,rsssf:arg76:1064,,at Banfield
+1976-metropolitano-0253,1976 Metropolitano,Grupo do rebaixamento,,3,1976-06-27,,All Boys,Atlanta,2,2,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:1069,,at Vélez Sarsfield
+1976-metropolitano-0254,1976 Metropolitano,Grupo do rebaixamento,,3,1976-06-27,,Chacarita Juniors,Banfield,3,2,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:1071,,at All Boys
+1976-metropolitano-0255,1976 Metropolitano,Grupo do rebaixamento,,3,1976-06-27,,San Telmo,Ferro Carril Oeste,2,1,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1073,,at Argentinos Juniors
+1976-metropolitano-0256,1976 Metropolitano,Grupo do rebaixamento,,3,1976-06-27,,Temperley,Racing Club,1,0,,,,Estádio do Banfield,,,RSSSF,rsssf:arg76:1075,,at Banfield
+1976-metropolitano-0257,1976 Metropolitano,Grupo do rebaixamento,,3,1976-06-27,,Vélez Sarsfield,Argentinos Juniors,0,0,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1077,,at Ferro Carril Oeste (Buenos Aires)
+1976-metropolitano-0258,1976 Metropolitano,Grupo do rebaixamento,,4,1976-07-02,,Temperley,Vélez Sarsfield,1,0,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1081,,at Racing Club
+1976-metropolitano-0259,1976 Metropolitano,Grupo do rebaixamento,,4,1976-07-04,,Ferro Carril Oeste,Argentinos Juniors,1,1,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:1084,,at Vélez Sarsfield
+1976-metropolitano-0260,1976 Metropolitano,Grupo do rebaixamento,,4,1976-07-04,,Atlanta,Chacarita Juniors,2,0,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1086,,at Argentinos Juniors
+1976-metropolitano-0261,1976 Metropolitano,Grupo do rebaixamento,,4,1976-07-04,,Banfield,San Telmo,6,3,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1088,,at Racing Club
+1976-metropolitano-0262,1976 Metropolitano,Grupo do rebaixamento,,4,1976-07-04,,Racing Club,All Boys,2,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1091,,at Ferro Carril Oeste (Buenos Aires)
+1976-metropolitano-0263,1976 Metropolitano,Grupo do rebaixamento,,5,1976-07-11,,Argentinos Juniors,San Telmo,1,1,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:1096,,at All Boys
+1976-metropolitano-0264,1976 Metropolitano,Grupo do rebaixamento,,5,1976-07-11,,Atlanta,Temperley,2,1,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:1098,,at Vélez Sarsfield
+1976-metropolitano-0265,1976 Metropolitano,Grupo do rebaixamento,,5,1976-07-11,,Banfield,All Boys,1,2,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1100,,at Racing Club
+1976-metropolitano-0266,1976 Metropolitano,Grupo do rebaixamento,,5,1976-07-11,,Ferro Carril Oeste,Chacarita Juniors,3,0,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1102,,at Argentinos Juniors
+1976-metropolitano-0267,1976 Metropolitano,Grupo do rebaixamento,,5,1976-07-11,,Vélez Sarsfield,Racing Club,3,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1104,,at Ferro Carril Oeste (Buenos Aires)
+1976-metropolitano-0268,1976 Metropolitano,Grupo do rebaixamento,,6,1976-07-18,,All Boys,Ferro Carril Oeste,0,1,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg76:1109,,at Vélez Sarsfield
+1976-metropolitano-0269,1976 Metropolitano,Grupo do rebaixamento,,6,1976-07-18,,Chacarita Juniors,San Telmo,1,0,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1111,,at Ferro Carril Oeste (Buenos Aires)
+1976-metropolitano-0270,1976 Metropolitano,Grupo do rebaixamento,,6,1976-07-18,,Racing Club,Argentinos Juniors,1,1,,,,Estádio do Banfield,,,RSSSF,rsssf:arg76:1113,,at Banfield
+1976-metropolitano-0271,1976 Metropolitano,Grupo do rebaixamento,,6,1976-07-18,,Temperley,Banfield,1,1,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1115,,at Racing Club
+1976-metropolitano-0272,1976 Metropolitano,Grupo do rebaixamento,,6,1976-07-18,,Vélez Sarsfield,Atlanta,0,0,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1117,,at Argentinos Juniors
+1976-metropolitano-0273,1976 Metropolitano,Grupo do rebaixamento,,7,1976-07-25,,Argentinos Juniors,Chacarita Juniors,2,2,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:1121,,at All Boys
+1976-metropolitano-0274,1976 Metropolitano,Grupo do rebaixamento,,7,1976-07-25,,Atlanta,Racing Club,1,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1123,,at Ferro Carril Oeste (Buenos Aires)
+1976-metropolitano-0275,1976 Metropolitano,Grupo do rebaixamento,,7,1976-07-25,,Banfield,Vélez Sarsfield,0,0,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1125,,at Racing Club
+1976-metropolitano-0276,1976 Metropolitano,Grupo do rebaixamento,,7,1976-07-25,,Ferro Carril Oeste,Temperley,1,3,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1126,,at Argentinos Juniors
+1976-metropolitano-0277,1976 Metropolitano,Grupo do rebaixamento,,7,1976-07-25,,San Telmo,All Boys,1,3,,,,Estádio do Banfield,,,RSSSF,rsssf:arg76:1128,,at Banfield
+1976-metropolitano-0278,1976 Metropolitano,Grupo do rebaixamento,,8,1976-08-03,,All Boys,Chacarita Juniors,1,1,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1133,,at Argentinos Juniors
+1976-metropolitano-0279,1976 Metropolitano,Grupo do rebaixamento,,8,1976-08-03,,Atlanta,Argentinos Juniors,3,3,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:1135,,at All Boys
+1976-metropolitano-0280,1976 Metropolitano,Grupo do rebaixamento,,8,1976-08-03,,Racing Club,Banfield,2,2,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1137,,at Ferro Carril Oeste (Buenos Aires)
+1976-metropolitano-0281,1976 Metropolitano,Grupo do rebaixamento,,8,1976-08-03,,Temperley,San Telmo,1,1,,,,Estádio do Banfield,,,RSSSF,rsssf:arg76:1139,,at Banfield
+1976-metropolitano-0282,1976 Metropolitano,Grupo do rebaixamento,,8,1976-08-03,,Vélez Sarsfield,Ferro Carril Oeste,3,3,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1141,,at Racing Club
+1976-metropolitano-0283,1976 Metropolitano,Grupo do rebaixamento,,9,1976-08-08,,All Boys,Argentinos Juniors,2,2,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg76:1146,,at Ferro Carril Oeste (Buenos Aires)
+1976-metropolitano-0284,1976 Metropolitano,Grupo do rebaixamento,,9,1976-08-08,,Banfield,Atlanta,3,0,,,,Estádio do Racing Club,,,RSSSF,rsssf:arg76:1148,,at Racing Club
+1976-metropolitano-0285,1976 Metropolitano,Grupo do rebaixamento,,9,1976-08-08,,Chacarita Juniors,Temperley,1,2,,,,Estádio do All Boys,,,RSSSF,rsssf:arg76:1150,,at All Boys
+1976-metropolitano-0286,1976 Metropolitano,Grupo do rebaixamento,,9,1976-08-08,,Ferro Carril Oeste,Racing Club,1,0,,,,Estádio do Argentinos Juniors,,,RSSSF,rsssf:arg76:1152,,at Argentinos Juniors
+1976-metropolitano-0287,1976 Metropolitano,Grupo do rebaixamento,,9,1976-08-08,,San Telmo,Vélez Sarsfield,2,0,,,,Estádio do Banfield,,,RSSSF,rsssf:arg76:1154,,at Banfield
+1976-metropolitano-0288,1976 Metropolitano,Fase final,,1,1976-06-12,,Newell's Old Boys,Unión,2,2,,,,Estádio do Rosario Central,,,RSSSF,rsssf:arg76:815,,at Rosario Central
+1976-metropolitano-0289,1976 Metropolitano,Fase final,,1,1976-06-13,,Huracán,Gimnasia La Plata,3,1,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg76:818,,at San Lorenzo de Almagro
+1976-metropolitano-0290,1976 Metropolitano,Fase final,,1,1976-06-13,,Independiente,Boca Juniors,1,2,,,,Estádio do River Plate,,,RSSSF,rsssf:arg76:820,,at River Plate
+1976-metropolitano-0291,1976 Metropolitano,Fase final,,1,1976-06-13,,Quilmes,River Plate,1,1,,,,Estádio do Independiente,,,RSSSF,rsssf:arg76:822,,at Independiente (Avellaneda)
+1976-metropolitano-0292,1976 Metropolitano,Fase final,,1,1976-06-13,,San Lorenzo,Estudiantes,2,2,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:824,,at Boca Juniors
+1976-metropolitano-0293,1976 Metropolitano,Fase final,,1,1976-06-13,,Rosario Central,Colón,3,0,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg76:826,,at Newell's Old Boys
+1976-metropolitano-0294,1976 Metropolitano,Fase final,,2,1976-06-19,,Gimnasia La Plata,Independiente,4,3,,,,Estádio do Estudiantes,,,RSSSF,rsssf:arg76:831,,at Estudiantes de La Plata
+1976-metropolitano-0295,1976 Metropolitano,Fase final,,2,1976-06-20,,Boca Juniors,Newell's Old Boys,1,0,,,,Estádio do Independiente,,,RSSSF,rsssf:arg76:834,,at Independiente (Avellaneda)
+1976-metropolitano-0296,1976 Metropolitano,Fase final,,2,1976-06-20,,Colón,Unión,1,1,,,,,,,RSSSF,rsssf:arg76:836,,
+1976-metropolitano-0297,1976 Metropolitano,Fase final,,2,1976-06-20,,Estudiantes,Huracán,1,1,,,,Estádio do Gimnasia La Plata,,,RSSSF,rsssf:arg76:838,,at Gimnasia y Esgrima La Plata
+1976-metropolitano-0298,1976 Metropolitano,Fase final,,2,1976-06-20,,River Plate,Rosario Central,2,2,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:840,,at Boca Juniors
+1976-metropolitano-0299,1976 Metropolitano,Fase final,,2,1976-06-20,,San Lorenzo,Quilmes,1,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:842,,at Huracán (Buenos Aires)
+1976-metropolitano-0300,1976 Metropolitano,Fase final,,3,1976-06-26,,River Plate,Colón,3,2,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg76:847,,at San Lorenzo de Almagro
+1976-metropolitano-0301,1976 Metropolitano,Fase final,,3,1976-06-27,,Boca Juniors,Estudiantes,1,1,,,,Estádio do River Plate,,,RSSSF,rsssf:arg76:850,,at River Plate
+1976-metropolitano-0302,1976 Metropolitano,Fase final,,3,1976-06-27,,Newell's Old Boys,San Lorenzo,1,0,,,,Estádio do Rosario Central,,,RSSSF,rsssf:arg76:852,,at Rosario Central
+1976-metropolitano-0303,1976 Metropolitano,Fase final,,3,1976-06-27,,Quilmes,Independiente,4,2,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:854,,at Huracán (Buenos Aires)
+1976-metropolitano-0304,1976 Metropolitano,Fase final,,3,1976-06-27,,Rosario Central,Huracán,3,1,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg76:856,,at Newell's Old Boys
+1976-metropolitano-0305,1976 Metropolitano,Fase final,,3,1976-06-27,,Unión,Gimnasia La Plata,2,2,,,,Estádio do Colón,,,RSSSF,rsssf:arg76:858,,at Colón (Santa Fe)
+1976-metropolitano-0306,1976 Metropolitano,Fase final,,4,1976-07-03,,Estudiantes,Quilmes,3,1,,,,Estádio do Gimnasia La Plata,,,RSSSF,rsssf:arg76:863,,at Gimnasia y Esgrima La Plata
+1976-metropolitano-0307,1976 Metropolitano,Fase final,,4,1976-07-03,,Unión,River Plate,1,0,,,,Estádio do Colón,,,RSSSF,rsssf:arg76:865,,at Colón (Santa Fe)
+1976-metropolitano-0308,1976 Metropolitano,Fase final,,4,1976-07-04,,Colón,Boca Juniors,1,2,,,,Estádio do Unión,,,RSSSF,rsssf:arg76:868,,at Unión (Santa Fe)
+1976-metropolitano-0309,1976 Metropolitano,Fase final,,4,1976-07-04,,Gimnasia La Plata,Newell's Old Boys,0,1,,,,Estádio do Estudiantes,,,RSSSF,rsssf:arg76:870,,at Estudiantes de La Plata
+1976-metropolitano-0310,1976 Metropolitano,Fase final,,4,1976-07-04,,Independiente,Huracán,0,1,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:872,,at Boca Juniors
+1976-metropolitano-0311,1976 Metropolitano,Fase final,,4,1976-07-04,,San Lorenzo,Rosario Central,1,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:874,,at Huracán (Buenos Aires)
+1976-metropolitano-0312,1976 Metropolitano,Fase final,,5,1976-07-09,,San Lorenzo,Colón,0,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:879,,at Huracán (Buenos Aires)
+1976-metropolitano-0313,1976 Metropolitano,Fase final,,5,1976-07-10,,Gimnasia La Plata,Boca Juniors,2,3,,,,Estádio do Estudiantes,,,RSSSF,rsssf:arg76:882,,at Estudiantes de La Plata
+1976-metropolitano-0314,1976 Metropolitano,Fase final,,5,1976-07-11,,Estudiantes,River Plate,1,2,,,,Estádio do Gimnasia La Plata,,,RSSSF,rsssf:arg76:885,,at Gimnasia y Esgrima La Plata
+1976-metropolitano-0315,1976 Metropolitano,Fase final,,5,1976-07-11,,Huracán,Unión,4,2,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg76:887,,at San Lorenzo de Almagro
+1976-metropolitano-0316,1976 Metropolitano,Fase final,,5,1976-07-11,,Independiente,Rosario Central,4,1,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:889,,at Boca Juniors
+1976-metropolitano-0317,1976 Metropolitano,Fase final,,5,1976-07-11,,Quilmes,Newell's Old Boys,1,1,,,,Estádio do Independiente,,,RSSSF,rsssf:arg76:891,,at Independiente (Avellaneda)
+1976-metropolitano-0318,1976 Metropolitano,Fase final,,6,1976-07-14,,Colón,Newell's Old Boys,2,3,,,,Estádio do Unión,,,RSSSF,rsssf:arg76:896,,at Unión (Santa Fe)
+1976-metropolitano-0319,1976 Metropolitano,Fase final,,6,1976-07-14,,Estudiantes,Unión,2,1,,,,Estádio do Gimnasia La Plata,,,RSSSF,rsssf:arg76:898,,at Gimnasia y Esgrima La Plata
+1976-metropolitano-0320,1976 Metropolitano,Fase final,,6,1976-07-14,,Quilmes,Gimnasia La Plata,2,0,,,,Estádio do Independiente,,,RSSSF,rsssf:arg76:900,,at Independiente (Avellaneda)
+1976-metropolitano-0321,1976 Metropolitano,Fase final,,6,1976-07-14,,River Plate,Independiente,1,0,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:902,,at Huracán (Buenos Aires)
+1976-metropolitano-0322,1976 Metropolitano,Fase final,,6,1976-07-14,,Rosario Central,Boca Juniors,1,2,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg76:904,,at Newell's Old Boys
+1976-metropolitano-0323,1976 Metropolitano,Fase final,,6,1976-07-14,,Huracán,San Lorenzo,4,2,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:906,,at Boca Juniors
+1976-metropolitano-0324,1976 Metropolitano,Fase final,,7,1976-07-17,,Colón,Huracán,1,2,,,,Estádio do Unión,,,RSSSF,rsssf:arg76:911,,at Unión (Santa Fe)
+1976-metropolitano-0325,1976 Metropolitano,Fase final,,7,1976-07-18,,Estudiantes,Rosario Central,1,0,,,,Estádio do Gimnasia La Plata,,,RSSSF,rsssf:arg76:914,,at Gimnasia y Esgrima La Plata
+1976-metropolitano-0326,1976 Metropolitano,Fase final,,7,1976-07-18,,Newell's Old Boys,Independiente,1,0,,,,Estádio do Rosario Central,,,RSSSF,rsssf:arg76:916,,at Rosario Central
+1976-metropolitano-0327,1976 Metropolitano,Fase final,,7,1976-07-18,,River Plate,Gimnasia La Plata,1,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:918,,at Huracán (Buenos Aires)
+1976-metropolitano-0328,1976 Metropolitano,Fase final,,7,1976-07-18,,San Lorenzo,Boca Juniors,0,2,,,,Estádio do River Plate,,,RSSSF,rsssf:arg76:920,,at River Plate
+1976-metropolitano-0329,1976 Metropolitano,Fase final,,7,1976-07-18,,Unión,Quilmes,1,0,,,,Estádio do Colón,,,RSSSF,rsssf:arg76:922,,at Colón (Santa Fe)
+1976-metropolitano-0330,1976 Metropolitano,Fase final,,8,1976-07-25,,Boca Juniors,River Plate,1,1,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:927,,at Huracán (Buenos Aires)
+1976-metropolitano-0331,1976 Metropolitano,Fase final,,8,1976-07-25,,Gimnasia La Plata,Colón,2,2,,,,Estádio do Estudiantes,,,RSSSF,rsssf:arg76:929,,at Estudiantes de La Plata
+1976-metropolitano-0332,1976 Metropolitano,Fase final,,8,1976-07-25,,Independiente,Estudiantes,5,1,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:931,,at Boca Juniors
+1976-metropolitano-0333,1976 Metropolitano,Fase final,,8,1976-07-25,,Rosario Central,Quilmes,2,2,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg76:933,,at Newell's Old Boys
+1976-metropolitano-0334,1976 Metropolitano,Fase final,,8,1976-07-25,,Unión,San Lorenzo,3,0,,,,Estádio do Colón,,,RSSSF,rsssf:arg76:935,,at Colón (Santa Fe)
+1976-metropolitano-0335,1976 Metropolitano,Fase final,,8,1976-07-26,,Huracán,Newell's Old Boys,2,0,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg76:938,,at San Lorenzo de Almagro
+1976-metropolitano-0336,1976 Metropolitano,Fase final,,9,1976-08-01,,Boca Juniors,Huracán,1,0,,,,Estádio do River Plate,,,RSSSF,rsssf:arg76:943,,at River Plate
+1976-metropolitano-0337,1976 Metropolitano,Fase final,,9,1976-08-01,,Estudiantes,Gimnasia La Plata,2,0,,,,,,,RSSSF,rsssf:arg76:945,,
+1976-metropolitano-0338,1976 Metropolitano,Fase final,,9,1976-08-01,,Quilmes,Colón,4,4,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:947,,at Boca Juniors
+1976-metropolitano-0339,1976 Metropolitano,Fase final,,9,1976-08-01,,River Plate,San Lorenzo,0,0,,,,Estádio do Huracán,,,RSSSF,rsssf:arg76:949,,at Huracán (Buenos Aires)
+1976-metropolitano-0340,1976 Metropolitano,Fase final,,9,1976-08-01,,Rosario Central,Newell's Old Boys,0,0,,,,,,,RSSSF,rsssf:arg76:950,,
+1976-metropolitano-0341,1976 Metropolitano,Fase final,,9,1976-08-02,,Independiente,Unión,0,1,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg76:952,,at San Lorenzo de Almagro
+1976-metropolitano-0342,1976 Metropolitano,Fase final,,10,1976-08-03,,Rosario Central,Gimnasia La Plata,1,1,,,,Estádio do Newell's Old Boys,,,RSSSF,rsssf:arg76:957,,at Newell's Old Boys
+1976-metropolitano-0343,1976 Metropolitano,Fase final,,10,1976-08-04,,Boca Juniors,Unión,2,0,,,,Estádio do River Plate,,,RSSSF,rsssf:arg76:960,,at River Plate
+1976-metropolitano-0344,1976 Metropolitano,Fase final,,10,1976-08-04,,Colón,Estudiantes,0,0,,,,Estádio do Unión,,,RSSSF,rsssf:arg76:962,,at Unión (Santa Fe)
+1976-metropolitano-0345,1976 Metropolitano,Fase final,,10,1976-08-04,,Independiente,San Lorenzo,2,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:963,,at Boca Juniors
+1976-metropolitano-0346,1976 Metropolitano,Fase final,,10,1976-08-04,,Newell's Old Boys,River Plate,2,2,,,,Estádio do Rosario Central,,,RSSSF,rsssf:arg76:965,,at Rosario Central
+1976-metropolitano-0347,1976 Metropolitano,Fase final,,10,1976-08-06,,Huracán,Quilmes,2,1,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg76:968,,at San Lorenzo de Almagro
+1976-metropolitano-0348,1976 Metropolitano,Fase final,,11,1976-08-07,,Unión,Rosario Central,2,0,,,,Estádio do Colón,,,RSSSF,rsssf:arg76:988,,at Colón (Santa Fe)
+1976-metropolitano-0349,1976 Metropolitano,Fase final,,11,1976-08-08,,Boca Juniors,Quilmes,1,1,,,,Estádio do River Plate,,,RSSSF,rsssf:arg76:991,,at River Plate
+1976-metropolitano-0350,1976 Metropolitano,Fase final,,11,1976-08-08,,Colón,Independiente,1,0,,,,Estádio do Unión,,,RSSSF,rsssf:arg76:993,,at Unión (Santa Fe)
+1976-metropolitano-0351,1976 Metropolitano,Fase final,,11,1976-08-08,,Gimnasia La Plata,San Lorenzo,0,1,,,,Estádio do Estudiantes,,,RSSSF,rsssf:arg76:995,,at Estudiantes de La Plata
+1976-metropolitano-0352,1976 Metropolitano,Fase final,,11,1976-08-08,,River Plate,Huracán,0,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg76:997,,at Boca Juniors
+1976-metropolitano-0353,1976 Metropolitano,Fase final,,11,1976-08-08,,Newell's Old Boys,Estudiantes,0,2,,,,Estádio do Rosario Central,,,RSSSF,rsssf:arg76:998,,at Rosario Central
 1976-nacional-0001,1976 Nacional,Primeira fase,A,1,1976-09-12,,Boca Juniors,Temperley,1,0,,,,,,,RSSSF,rsssf:arg76:1209,,
 1976-nacional-0002,1976 Nacional,Primeira fase,A,1,1976-09-12,,Independiente,Gimnasia La Plata,0,1,,,,,,,RSSSF,rsssf:arg76:1211,,
 1976-nacional-0003,1976 Nacional,Primeira fase,A,1,1976-09-12,,Atlético Tucumán,Gimnasia de Jujuy,2,2,,,,,,,RSSSF,rsssf:arg76:1213,,
@@ -34047,7 +34044,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-01-clausura-0044,2000/01 Clausura,Fase única,,5,2001-03-04,17:00,Colón,Estudiantes,1,1,,,,,,,RSSSF,rsssf:arg01:698 ogol:722551 espn:9643,,
 2000-01-clausura-0045,2000/01 Clausura,Fase única,,5,2001-03-04,17:00,Belgrano,Chacarita Juniors,1,2,,,,,,,RSSSF,rsssf:arg01:700 ogol:722546 espn:9642,,
 2000-01-clausura-0046,2000/01 Clausura,Fase única,,5,2001-03-04,17:00,Lanús,Talleres,2,1,,,,,,,RSSSF,rsssf:arg01:702 ogol:722543 espn:9645,,
-2000-01-clausura-0047,2000/01 Clausura,Fase única,,5,2001-03-04,17:00,Huracán,Los Andes,2,0,,,awd,,,,RSSSF,rsssf:arg01:704 ogol:722544 espn:9644,,"decidido fora de campo; Abandoned 2-1 at 76' because of incidents Moner, Gabrich - Pieters]        Awarded 2-0"
+2000-01-clausura-0047,2000/01 Clausura,Fase única,,5,2001-03-04,17:00,Huracán,Los Andes,2,0,,,awd,,,,RSSSF,rsssf:arg01:704 ogol:722544 espn:9644,"Moner, Gabrich - Pieters",decidido fora de campo; Abandoned 2-1 at 76' because of incidents Awarded 2-0
 2000-01-clausura-0048,2000/01 Clausura,Fase única,,5,2001-03-04,17:00,Almagro,San Lorenzo,0,1,,,,,,,RSSSF,rsssf:arg01:706 ogol:722545 espn:9641,,
 2000-01-clausura-0049,2000/01 Clausura,Fase única,,5,2001-03-04,18:10,River Plate,Independiente,3,1,,,,,,,RSSSF,rsssf:arg01:708 ogol:722549 espn:9647,,
 2000-01-clausura-0050,2000/01 Clausura,Fase única,,5,2001-03-05,21:10,Newell's Old Boys,Argentinos Juniors,2,1,,,,,,,RSSSF,rsssf:arg01:711 ogol:722542 espn:9660,,
@@ -35528,8 +35525,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-apertura-0189,2004/05 Apertura,Fase única,,19,2004-12-12,17:10,Vélez Sarsfield,Arsenal de Sarandí,1,1,,,,,,,RSSSF,rsssf:arg05:498 ogol:98173 espn:169696,,
 2004-05-apertura-0190,2004/05 Apertura,Fase única,,19,2004-12-12,,Huracán de Tres Arroyos,River Plate,0,0,,,,,,,RSSSF,rsssf:arg05:500,,
 2004-05-clausura-0001,2004/05 Clausura,Fase única,,1,2005-02-11,19:00,Olimpo,San Lorenzo,3,0,,,,,,,RSSSF,rsssf:arg05:563 ogol:180335 espn:175821,,
-2004-05-clausura-0002,2004/05 Clausura,Fase única,,1,2005-02-11,,Banfield,Instituto,,,,,abd,,,,RSSSF,rsssf:arg05:565 ogol:180336,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 78'
-2004-05-clausura-0003,2004/05 Clausura,Fase única,,1,2005-02-11,21:10,Argentinos Juniors,Racing Club,1,0,,,,,,,RSSSF,rsssf:arg05:566 ogol:180337 espn:175823,,due to light failure]
+2004-05-clausura-0002,2004/05 Clausura,Fase única,,1,2005-02-11,,Banfield,Instituto,,,,,abd,,,,RSSSF,rsssf:arg05:565 ogol:180336,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 78' due to light failure
+2004-05-clausura-0003,2004/05 Clausura,Fase única,,1,2005-02-11,21:10,Argentinos Juniors,Racing Club,1,0,,,,,,,RSSSF,rsssf:arg05:566 ogol:180337 espn:175823,,
 2004-05-clausura-0004,2004/05 Clausura,Fase única,,1,2005-02-12,21:10,Vélez Sarsfield,Newell's Old Boys,0,0,,,,,,,RSSSF,rsssf:arg05:569 ogol:180339 espn:175825,,
 2004-05-clausura-0005,2004/05 Clausura,Fase única,,1,2005-02-12,18:20,Gimnasia La Plata,Almagro,2,1,,,,,,,RSSSF,rsssf:arg05:570 ogol:180338 espn:175824,,
 2004-05-clausura-0006,2004/05 Clausura,Fase única,,1,2005-02-13,19:30,Colón,River Plate,2,3,,,,,,,RSSSF,rsssf:arg05:573 ogol:180344 espn:175830,,
@@ -35960,7 +35957,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-clausura-0050,2005/06 Clausura,Fase única,,5,2006-02-19,17:10,Boca Juniors,San Lorenzo,1,2,,,,Alberto J. Armando,Ipira,,RSSSF,rsssf:arg06:716 ogol:216144 espn:193991,,
 2005-06-clausura-0051,2005/06 Clausura,Fase única,,6,2006-02-24,21:10,Newell's Old Boys,Colón,0,0,,,,Newell´s Old Boys,Rosario,,RSSSF,rsssf:arg06:721 ogol:216153 espn:194000,,
 2005-06-clausura-0052,2005/06 Clausura,Fase única,,6,2006-02-25,18:20,Quilmes,Estudiantes,1,0,,,,Dr. José Luis Meiszner,Quilmes,,RSSSF,rsssf:arg06:723 ogol:216146 espn:193993,,
-2005-06-clausura-0053,2005/06 Clausura,Fase única,,6,2006-02-25,16:10,Racing Club,Independiente,0,2,,,,Presidente Perón,Avellaneda,,RSSSF,rsssf:arg06:725 ogol:216147 espn:193994,,abandoned at 0-2 in 90+1;
+2005-06-clausura-0053,2005/06 Clausura,Fase única,,6,2006-02-25,16:10,Racing Club,Independiente,0,2,,,,Presidente Perón,Avellaneda,,RSSSF,rsssf:arg06:725 ogol:216147 espn:193994,,abandoned at 0-2 in 90+1; score stood
 2005-06-clausura-0054,2005/06 Clausura,Fase única,,6,2006-02-25,20:00,Gimnasia La Plata,Olimpo,3,1,,,,Ciudad de La Plata,La Plata,,RSSSF,rsssf:arg06:727 ogol:216148 espn:193995,,
 2005-06-clausura-0055,2005/06 Clausura,Fase única,,6,2006-02-25,21:30,Banfield,Gimnasia de Jujuy,2,1,,,,Florencio Sola,Banfield,,RSSSF,rsssf:arg06:729 espn:193996,,
 2005-06-clausura-0056,2005/06 Clausura,Fase única,,6,2006-02-25,21:10,River Plate,Arsenal de Sarandí,3,1,,,,José Amalfitani,Ipira,,RSSSF,rsssf:arg06:731 ogol:216154 espn:194001,,
@@ -36000,7 +35997,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-clausura-0090,2005/06 Clausura,Fase única,,9,2006-03-12,15:00,Estudiantes,Newell's Old Boys,2,1,,,,Dr. José Luis Meiszner,Quilmes,,RSSSF,rsssf:arg06:814 ogol:216181 espn:194028,,at Quilmes
 2005-06-clausura-0091,2005/06 Clausura,Fase única,,10,2006-03-17,19:10,Argentinos Juniors,San Lorenzo,0,1,,,,Diego Armando Maradona,Ipira,,RSSSF,rsssf:arg06:819 ogol:216194 espn:194041,,
 2005-06-clausura-0092,2005/06 Clausura,Fase única,,10,2006-03-17,21:10,Banfield,Estudiantes,1,0,,,,Florencio Sola,Banfield,,RSSSF,rsssf:arg06:821 ogol:216186 espn:194033,,
-2005-06-clausura-0093,2005/06 Clausura,Fase única,,10,2006-03-18,18:20,Colón,Vélez Sarsfield,0,3,,,awd,Brigadier General Estanislao López,Santa Fé,,RSSSF,rsssf:arg06:824 ogol:216185 espn:194032,,"decidido fora de campo; abandoned at 1-3 in 90'; Germán Denis; Lucas Castromán (2), Rolando Zárate]      awarded 0-3"
+2005-06-clausura-0093,2005/06 Clausura,Fase única,,10,2006-03-18,18:20,Colón,Vélez Sarsfield,0,3,,,awd,Brigadier General Estanislao López,Santa Fé,,RSSSF,rsssf:arg06:824 ogol:216185 espn:194032,"Germán Denis; Lucas Castromán (2), Rolando Zárate",decidido fora de campo; abandoned at 1-3 in 90'; awarded 0-3
 2005-06-clausura-0094,2005/06 Clausura,Fase única,,10,2006-03-18,21:10,Newell's Old Boys,Independiente,2,0,,,,Newell´s Old Boys,Rosario,,RSSSF,rsssf:arg06:826 ogol:216187 espn:194034,,
 2005-06-clausura-0095,2005/06 Clausura,Fase única,,10,2006-03-19,18:30,River Plate,Olimpo,3,0,,,,Antonio Vespucio Liberti,Ipira,,RSSSF,rsssf:arg06:829 ogol:216188 espn:194035,,
 2005-06-clausura-0096,2005/06 Clausura,Fase única,,10,2006-03-19,18:00,Arsenal de Sarandí,Gimnasia de Jujuy,2,5,,,,Julio H. Grondona,Sarandí,,RSSSF,rsssf:arg06:831 espn:194036,,
@@ -36018,7 +36015,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-clausura-0108,2005/06 Clausura,Fase única,,11,2006-03-26,16:00,Olimpo,Newell's Old Boys,0,2,,,,Roberto Natalio Carminatti,Bahía Blanca,,RSSSF,rsssf:arg06:858 ogol:216201 espn:194048,,
 2005-06-clausura-0109,2005/06 Clausura,Fase única,,11,2006-03-26,,Independiente,Banfield,,,,,abd,,,,RSSSF,rsssf:arg06:860 ogol:216202,"Sergio Agüero (pen); José Sand, Marcos Galarza",abandonado ou suspenso; não vale na tabela; abandoned at 1-2 in 80'
 2005-06-clausura-0110,2005/06 Clausura,Fase única,,11,2006-03-26,14:00,Estudiantes,Colón,1,2,,,,Dr. José Luis Meiszner,Quilmes,,RSSSF,rsssf:arg06:862 ogol:216203 espn:194050,,
-2005-06-clausura-0111,2005/06 Clausura,Fase única,,11,2006-05-10,16:22,Independiente,Banfield,1,2,,,,Independiente,Avellaneda,,RSSSF,rsssf:arg06:865 espn:194049,,"remaining 10+3', behind; jogo repetido (o primeiro foi suspenso)"
+2005-06-clausura-0111,2005/06 Clausura,Fase única,,11,2006-05-10,16:22,Independiente,Banfield,1,2,,,,Independiente,Avellaneda,,RSSSF,rsssf:arg06:865 espn:194049,,"remaining 10+3', behind closed doors; jogo repetido (o primeiro foi suspenso)"
 2005-06-clausura-0112,2005/06 Clausura,Fase única,,12,2006-03-28,16:30,Gimnasia La Plata,Argentinos Juniors,4,3,,,,Ciudad de La Plata,La Plata,,RSSSF,rsssf:arg06:870 ogol:216205 espn:194052,,
 2005-06-clausura-0113,2005/06 Clausura,Fase única,,12,2006-03-28,19:10,Vélez Sarsfield,Gimnasia de Jujuy,0,0,,,,José Amalfitani,Ipira,,RSSSF,rsssf:arg06:873 espn:194056,,
 2005-06-clausura-0114,2005/06 Clausura,Fase única,,12,2006-03-28,20:00,Quilmes,Instituto,3,1,,,,Dr. José Luis Meiszner,Quilmes,,RSSSF,rsssf:arg06:874 ogol:216213 espn:194060,,
@@ -36250,8 +36247,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-apertura-0149,2006/07 Apertura,Fase única,,15,2006-11-12,16:30,Colón,Lanús,1,3,,,,Brigadier General Estanislao López,Santa Fé,,RSSSF,rsssf:arg07:412 ogol:227284 espn:204404,,
 2006-07-apertura-0150,2006/07 Apertura,Fase única,,15,2006-11-12,18:30,Boca Juniors,Quilmes,3,1,,,,Alberto J. Armando,Ipira,,RSSSF,rsssf:arg07:414 ogol:227283 espn:204406,,
 2006-07-apertura-0151,2006/07 Apertura,Fase única,,15,2006-11-12,17:00,Godoy Cruz,Nueva Chicago,4,0,,,,Mundialista,Mendoza,,RSSSF,rsssf:arg07:416 ogol:227287 espn:204403,,
-2006-07-apertura-0152,2006/07 Apertura,Fase única,,15,2006-11-12,17:00,Independiente,Racing Club,2,0,,,,Independiente,Avellaneda,,RSSSF,rsssf:arg07:418 ogol:227288 espn:204409,,abandoned at 2-0 in 64'
-2006-07-apertura-0153,2006/07 Apertura,Fase única,,15,2006-11-12,19:30,San Lorenzo,Newell's Old Boys,2,1,,,,Pedro Bidegain,Ipira,,RSSSF,rsssf:arg07:420 ogol:227290 espn:204410,,result stood]
+2006-07-apertura-0152,2006/07 Apertura,Fase única,,15,2006-11-12,17:00,Independiente,Racing Club,2,0,,,,Independiente,Avellaneda,,RSSSF,rsssf:arg07:418 ogol:227288 espn:204409,,abandoned at 2-0 in 64' due to crowd trouble; result stood
+2006-07-apertura-0153,2006/07 Apertura,Fase única,,15,2006-11-12,19:30,San Lorenzo,Newell's Old Boys,2,1,,,,Pedro Bidegain,Ipira,,RSSSF,rsssf:arg07:420 ogol:227290 espn:204410,,
 2006-07-apertura-0154,2006/07 Apertura,Fase única,,16,2006-11-17,21:10,Argentinos Juniors,Independiente,2,0,,,,Diego Armando Maradona,Ipira,,RSSSF,rsssf:arg07:425 ogol:227291 espn:204420,,
 2006-07-apertura-0155,2006/07 Apertura,Fase única,,16,2006-11-18,16:30,Arsenal de Sarandí,Rosario Central,1,0,,,,Julio H. Grondona,Sarandí,,RSSSF,rsssf:arg07:428 ogol:227292 espn:204421,,
 2006-07-apertura-0156,2006/07 Apertura,Fase única,,16,2006-11-18,18:20,Vélez Sarsfield,Godoy Cruz,2,0,,,,José Amalfitani,Ipira,,RSSSF,rsssf:arg07:430 ogol:227300 espn:204415,,
@@ -36559,8 +36556,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-apertura-0072,2007/08 Apertura,Fase única,,8,2007-09-11,17:10,Rosario Central,Gimnasia de Jujuy,1,1,,,,Gigante de Arroyito,Rosario,25000,RSSSF,rsssf:arg08:227 espn:223314,,
 2007-08-apertura-0073,2007/08 Apertura,Fase única,,8,2007-09-11,19:20,Argentinos Juniors,Banfield,2,0,,,,Diego Armando Maradona,Ciudad Autónoma de Buenos Aires,8000,RSSSF,rsssf:arg08:229 ogol:266847 espn:223315,,
 2007-08-apertura-0074,2007/08 Apertura,Fase única,,8,2007-09-11,21:30,Independiente,Huracán,3,0,,,,Presidente Perón,Avellaneda,32000,RSSSF,rsssf:arg08:231 ogol:266840 espn:223308,,at Racing
-2007-08-apertura-0075,2007/08 Apertura,Fase única,,8,2007-09-12,,Gimnasia La Plata,Colón,,,,,abd,,,,RSSSF,rsssf:arg08:234,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 23'
-2007-08-apertura-0076,2007/08 Apertura,Fase única,,8,2007-09-12,17:10,Vélez Sarsfield,Estudiantes,1,0,,,,José Amalfitani,Ciudad Autónoma de Buenos Aires,13000,RSSSF,rsssf:arg08:235 ogol:266841 espn:223309,,due to rain]
+2007-08-apertura-0075,2007/08 Apertura,Fase única,,8,2007-09-12,,Gimnasia La Plata,Colón,,,,,abd,,,,RSSSF,rsssf:arg08:234,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 23' due to rain
+2007-08-apertura-0076,2007/08 Apertura,Fase única,,8,2007-09-12,17:10,Vélez Sarsfield,Estudiantes,1,0,,,,José Amalfitani,Ciudad Autónoma de Buenos Aires,13000,RSSSF,rsssf:arg08:235 ogol:266841 espn:223309,,
 2007-08-apertura-0077,2007/08 Apertura,Fase única,,8,2007-09-12,15:00,Arsenal de Sarandí,River Plate,2,1,,,,Julio H. Grondona,Sarandí,5000,RSSSF,rsssf:arg08:237 ogol:266842 espn:223310,,
 2007-08-apertura-0078,2007/08 Apertura,Fase única,,8,2007-09-12,15:00,San Martín de San Juan,Racing Club,0,2,,,,27 de Septiembre,San Juan,10000,RSSSF,rsssf:arg08:239 ogol:266843 espn:223311,,
 2007-08-apertura-0079,2007/08 Apertura,Fase única,,8,2007-09-12,19:30,Lanús,San Lorenzo,4,3,,,,Ciudad de Lanús,Lanús,13000,RSSSF,rsssf:arg08:241 ogol:266844 espn:223312,,
@@ -36741,7 +36738,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-clausura-0063,2007/08 Clausura,Fase única,,7,2008-03-21,21:15,Tigre,Gimnasia de Jujuy,2,0,,,,Coliseo de Victoria,Victoria,10000,RSSSF,rsssf:arg08:764 espn:235495,,
 2007-08-clausura-0064,2007/08 Clausura,Fase única,,7,2008-03-22,16:10,Rosario Central,Banfield,2,1,,,,Gigante de Arroyito,Rosario,,RSSSF,rsssf:arg08:767 ogol:313199 espn:235494,,
 2007-08-clausura-0065,2007/08 Clausura,Fase única,,7,2008-03-22,18:20,Argentinos Juniors,Olimpo,1,0,,,,Diego Armando Maradona,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg08:769 ogol:313198 espn:235493,,
-2007-08-clausura-0066,2007/08 Clausura,Fase única,,7,2008-03-22,21:10,Racing Club,Estudiantes,0,2,,,awd,Presidente Perón,Avellaneda,,RSSSF,rsssf:arg08:771 ogol:313194 espn:235489,"Claudio Fileppi 41; Diego Galván 58,              in 77' due to crowd trouble",decidido fora de campo; awarded 0-2; abandoned at 1-2
+2007-08-clausura-0066,2007/08 Clausura,Fase única,,7,2008-03-22,21:10,Racing Club,Estudiantes,0,2,,,awd,Presidente Perón,Avellaneda,,RSSSF,rsssf:arg08:771 ogol:313194 espn:235489,"Claudio Fileppi 41; Diego Galván 58, Leandro Lázzaro 61",decidido fora de campo; awarded 0-2; abandoned at 1-2 in 77' due to crowd trouble
 2007-08-clausura-0067,2007/08 Clausura,Fase única,,7,2008-03-23,14:00,Vélez Sarsfield,River Plate,0,2,,,,José Amalfitani,Ciudad Autónoma de Buenos Aires,28000,RSSSF,rsssf:arg08:775 ogol:313203 espn:235498,,
 2007-08-clausura-0068,2007/08 Clausura,Fase única,,7,2008-03-23,16:10,Boca Juniors,Colón,2,1,,,,Alberto J. Armando,Ciudad Autónoma de Buenos Aires,40000,RSSSF,rsssf:arg08:777 ogol:313197 espn:235492,,
 2007-08-clausura-0069,2007/08 Clausura,Fase única,,7,2008-03-23,18:30,San Martín de San Juan,Independiente,2,0,,,,27 de Septiembre,San Juan,14000,RSSSF,rsssf:arg08:779 ogol:313195 espn:235490,,
@@ -37031,7 +37028,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-apertura-0162,2008/09 Apertura,Fase única,,17,2008-11-28,18:00,Independiente,Banfield,0,1,,,,Presidente Perón,Avellaneda,,RSSSF,rsssf:arg09:462 ogol:468241 espn:246102,,at Racing Club
 2008-09-apertura-0163,2008/09 Apertura,Fase única,,17,2008-11-29,20:30,Gimnasia de Jujuy,San Martín de Tucumán,1,0,,,,23 de Agosto,Jujuy,,RSSSF,rsssf:arg09:465 espn:246098,,
 2008-09-apertura-0164,2008/09 Apertura,Fase única,,17,2008-11-29,20:30,Lanús,Arsenal de Sarandí,2,1,,,,Ciudad de Lanús,Lanús,,RSSSF,rsssf:arg09:467 ogol:468239 espn:246100,,
-2008-09-apertura-0165,2008/09 Apertura,Fase única,,17,2008-11-29,,Huracán,San Lorenzo,,,,,abd,,,,RSSSF,rsssf:arg09:469,Paolo Goltz 10]                                     due to rain,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 16'
+2008-09-apertura-0165,2008/09 Apertura,Fase única,,17,2008-11-29,,Huracán,San Lorenzo,,,,,abd,,,,RSSSF,rsssf:arg09:469,Paolo Goltz 10,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 16' due to rain
 2008-09-apertura-0166,2008/09 Apertura,Fase única,,17,2008-11-30,16:20,Tigre,River Plate,3,1,,,,Coliseo de Victoria,Victoria,,RSSSF,rsssf:arg09:472 ogol:468233 espn:246094,,
 2008-09-apertura-0167,2008/09 Apertura,Fase única,,17,2008-11-30,18:40,Boca Juniors,Racing Club,2,1,,,,Alberto J. Armando,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg09:474 ogol:468236 espn:246097,,
 2008-09-apertura-0168,2008/09 Apertura,Fase única,,17,2008-11-30,18:40,Newell's Old Boys,Vélez Sarsfield,1,0,,,,Marcelo Bielsa,Rosario,,RSSSF,rsssf:arg09:476 ogol:468238 espn:246099,,
@@ -37101,7 +37098,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-clausura-0038,2008/09 Clausura,Fase única,,4,2009-03-01,16:10,San Lorenzo,River Plate,5,1,,,,Nuevo Gasómetro,Buenos Aires,,RSSSF,rsssf:arg09:713 ogol:689961 espn:261157,,
 2008-09-clausura-0039,2008/09 Clausura,Fase única,,4,2009-03-01,18:30,Gimnasia de Jujuy,Lanús,0,2,,,,23 de Agosto,Jujuy,,RSSSF,rsssf:arg09:716 espn:261160,,
 2008-09-clausura-0040,2008/09 Clausura,Fase única,,4,2009-03-01,18:30,Boca Juniors,Huracán,3,1,,,,Alberto J. Armando,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg09:718 ogol:689965 espn:261161,,
-2008-09-clausura-0041,2008/09 Clausura,Fase única,,5,2009-03-05,,Godoy Cruz,San Martín de Tucumán,,,,,abd,,,,RSSSF,rsssf:arg09:723,Roberto Jiménez; Gustavo Ibáñez]                  due to crowd trouble,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 61'
+2008-09-clausura-0041,2008/09 Clausura,Fase única,,5,2009-03-05,,Godoy Cruz,San Martín de Tucumán,,,,,abd,,,,RSSSF,rsssf:arg09:723,Roberto Jiménez; Gustavo Ibáñez,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 in 61' due to crowd trouble
 2008-09-clausura-0042,2008/09 Clausura,Fase única,,5,2009-03-06,20:15,Lanús,Newell's Old Boys,2,1,,,,Ciudad de Lanús,Lanús,,RSSSF,rsssf:arg09:726 ogol:689973 espn:261169,,
 2008-09-clausura-0043,2008/09 Clausura,Fase única,,5,2009-03-06,18:00,Estudiantes,Vélez Sarsfield,0,1,,,,Ciudad de La Plata,La Plata,,RSSSF,rsssf:arg09:728 ogol:689977 espn:261173,,
 2008-09-clausura-0044,2008/09 Clausura,Fase única,,5,2009-03-07,20:30,Tigre,Racing Club,4,1,,,,Coliseo de Victoria,Victoria,,RSSSF,rsssf:arg09:731 ogol:689969 espn:261165,,
@@ -37482,7 +37479,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-clausura-0038,2009/10 Clausura,Fase única,,4,2010-02-14,18:10,Boca Juniors,Atlético Tucumán,0,0,,,,Alberto J. Armando,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2010:449 ogol:1145204 espn:286531,,
 2009-10-clausura-0039,2009/10 Clausura,Fase única,,4,2010-02-14,16:00,Independiente,Estudiantes,3,2,,,,Libertadores de América,Avellaneda,,RSSSF,rsssf:arg2010:450 ogol:1145208 espn:286533,,
 2009-10-clausura-0040,2009/10 Clausura,Fase única,,4,2010-02-14,16:00,San Lorenzo,Vélez Sarsfield,0,0,,,,Nuevo Gasómetro,Buenos Aires,,RSSSF,rsssf:arg2010:451 ogol:1145210 espn:286534,,
-2009-10-clausura-0041,2009/10 Clausura,Fase única,,4,2010-02-15,,Argentinos Juniors,Newell's Old Boys,,,,,abd,,,,RSSSF,rsssf:arg2010:453,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 66'
+2009-10-clausura-0041,2009/10 Clausura,Fase única,,4,2010-02-15,,Argentinos Juniors,Newell's Old Boys,,,,,abd,,,,RSSSF,rsssf:arg2010:453,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 66' due to rain
 2009-10-clausura-0042,2009/10 Clausura,Fase única,,4,2010-03-17,19:00,Argentinos Juniors,Newell's Old Boys,1,1,,,,Diego Armando Maradona,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2010:455 ogol:1170547 espn:286530,,remaining 24'; jogo repetido (o primeiro foi suspenso)
 2009-10-clausura-0043,2009/10 Clausura,Fase única,,5,2010-02-19,20:30,Vélez Sarsfield,Independiente,3,0,,,,José Amalfitani,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2010:459 ogol:1145219 espn:286535,,
 2009-10-clausura-0044,2009/10 Clausura,Fase única,,5,2010-02-19,18:00,Chacarita Juniors,Colón,1,2,,,,Diego Armando Maradona,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2010:460 ogol:1145213 espn:286541,,at Argentinos Jrs.
@@ -37543,7 +37540,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-clausura-0099,2009/10 Clausura,Fase única,,10,2010-03-21,21:15,Godoy Cruz,Banfield,2,0,,,,Mundialista Mendoza,Mendoza,,RSSSF,rsssf:arg2010:543 ogol:1145260 espn:286609,,
 2009-10-clausura-0100,2009/10 Clausura,Fase única,,10,2010-03-21,19:10,Gimnasia La Plata,Arsenal de Sarandí,0,2,,,,Juan Carmelo Zerillo (El Bosque),La Plata,,RSSSF,rsssf:arg2010:544 ogol:1145259 espn:287786,,
 2009-10-clausura-0101,2009/10 Clausura,Fase única,,10,2010-03-21,17:25,Independiente,Rosario Central,2,0,,,,Libertadores de América,Avellaneda,,RSSSF,rsssf:arg2010:545 ogol:1145262 espn:286610,,
-2009-10-clausura-0102,2009/10 Clausura,Fase única,,10,2010-03-21,,Boca Juniors,River Plate,,,,,abd,,,,RSSSF,rsssf:arg2010:546,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 10'
+2009-10-clausura-0102,2009/10 Clausura,Fase única,,10,2010-03-21,,Boca Juniors,River Plate,,,,,abd,,,,RSSSF,rsssf:arg2010:546,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 10' due to rain
 2009-10-clausura-0103,2009/10 Clausura,Fase única,,10,2010-03-25,15:45,Boca Juniors,River Plate,2,0,,,,Alberto J. Armando,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2010:548 ogol:1145258 espn:286607,,remaining 80'; jogo repetido (o primeiro foi suspenso)
 2009-10-clausura-0104,2009/10 Clausura,Fase única,,11,2010-03-26,21:10,Rosario Central,Huracán,0,2,,,,Gigante de Arroyito,Rosario,,RSSSF,rsssf:arg2010:552 ogol:1145271 espn:287715,,
 2009-10-clausura-0105,2009/10 Clausura,Fase única,,11,2010-03-26,19:00,Estudiantes,Godoy Cruz,2,1,,,,Dr. José Luis Meiszner,Quilmes,,RSSSF,rsssf:arg2010:553 ogol:1145269 espn:287721,,at Quilmes
@@ -37555,8 +37552,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-clausura-0111,2009/10 Clausura,Fase única,,11,2010-03-28,19:10,Vélez Sarsfield,Atlético Tucumán,1,0,,,,José Amalfitani,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2010:561 ogol:1145273 espn:287720,,
 2009-10-clausura-0112,2009/10 Clausura,Fase única,,11,2010-03-28,21:15,Arsenal de Sarandí,San Lorenzo,1,0,,,,Julio H. Grondona,Sarandí,,RSSSF,rsssf:arg2010:562 ogol:1145265 espn:287723,,
 2009-10-clausura-0113,2009/10 Clausura,Fase única,,11,2010-03-29,20:00,River Plate,Argentinos Juniors,0,1,,,,Antonio Vespucio Liberti,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2010:564 ogol:1145270 espn:287717,,
-2009-10-clausura-0114,2009/10 Clausura,Fase única,,12,2010-04-02,,Atlético Tucumán,Racing Club,,,,,abd,,,,RSSSF,rsssf:arg2010:568,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 22'
-2009-10-clausura-0115,2009/10 Clausura,Fase única,,12,2010-04-02,19:00,Huracán,Colón,0,0,,,,Tomás A. Ducó,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2010:569 ogol:1145279 espn:287730,,due to rain]
+2009-10-clausura-0114,2009/10 Clausura,Fase única,,12,2010-04-02,,Atlético Tucumán,Racing Club,,,,,abd,,,,RSSSF,rsssf:arg2010:568,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 22' due to rain
+2009-10-clausura-0115,2009/10 Clausura,Fase única,,12,2010-04-02,19:00,Huracán,Colón,0,0,,,,Tomás A. Ducó,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2010:569 ogol:1145279 espn:287730,,
 2009-10-clausura-0116,2009/10 Clausura,Fase única,,12,2010-04-03,19:10,Newell's Old Boys,Tigre,0,2,,,,Marcelo Bielsa,Rosario,,RSSSF,rsssf:arg2010:571 ogol:1170555 espn:287725,,
 2009-10-clausura-0117,2009/10 Clausura,Fase única,,12,2010-04-03,15:00,Argentinos Juniors,Chacarita Juniors,2,1,,,,Diego Armando Maradona,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2010:572 ogol:1145274 espn:287727,,
 2009-10-clausura-0118,2009/10 Clausura,Fase única,,12,2010-04-03,21:15,Independiente,Arsenal de Sarandí,1,0,,,,Libertadores de América,Avellaneda,,RSSSF,rsssf:arg2010:573 ogol:1145280 espn:287731,,
@@ -38778,8 +38775,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2012-13-final-0187,2012/13 Final,Fase única,,19,2013-06-23,17:30,Arsenal de Sarandí,All Boys,4,0,,,,Julio H. Grondona,Sarandí,,RSSSF,rsssf:arg2013:743 ogol:2506591 espn:361219,,
 2012-13-final-0188,2012/13 Final,Fase única,,19,2013-06-23,21:30,Godoy Cruz,Boca Juniors,1,1,,,,Mundialista Mendoza,Mendoza,,RSSSF,rsssf:arg2013:744 ogol:2506590 espn:361218,,at Malvinas Argentinas
 2012-13-final-0189,2012/13 Final,Fase única,,19,2013-06-23,15:15,Newell's Old Boys,Argentinos Juniors,0,1,,,,Marcelo Bielsa,Rosario,,RSSSF,rsssf:arg2013:745 ogol:2506584 espn:361212,,
-2012-13-final-0190,2012/13 Final,Fase única,,19,2013-06-23,15:15,River Plate,San Martín de San Juan,3,1,,,,Antonio Vespucio Liberti,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2013:746 ogol:2506587 espn:361215,,abandoned at 3-1 in 90+1m; result
-2012-13-final-0191,2012/13 Final,Fase única,,19,2013-06-23,18:00,San Lorenzo,Lanús,2,2,,,,Nuevo Gasómetro,Buenos Aires,,RSSSF,rsssf:arg2013:747 ogol:2506586 espn:361214,,allowed to stand on Jun 28]
+2012-13-final-0190,2012/13 Final,Fase única,,19,2013-06-23,15:15,River Plate,San Martín de San Juan,3,1,,,,Antonio Vespucio Liberti,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2013:746 ogol:2506587 espn:361215,,abandoned at 3-1 in 90+1m; result allowed to stand on Jun 28
+2012-13-final-0191,2012/13 Final,Fase única,,19,2013-06-23,18:00,San Lorenzo,Lanús,2,2,,,,Nuevo Gasómetro,Buenos Aires,,RSSSF,rsssf:arg2013:747 ogol:2506586 espn:361214,,
 2012-13-final-0192,2012/13 Final,Fase única,,19,2013-06-23,15:15,Vélez Sarsfield,Atlético Rafaela,2,1,,,,José Amalfitani,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2013:748 ogol:2506593 espn:361221,,
 2012-13-campeonato-0001,2012/13 Campeonato,Fase única,,,2013-06-29,,Vélez Sarsfield,Newell's Old Boys,1,0,,,,Malvinas Argentinas,,,RSSSF,rsssf:arg2013:785 ogol:2836597,,at Malvinas Argentinas
 2013-14-inicial-0001,2013/14 Inicial,Fase única,,1,2013-08-02,20:15,Arsenal de Sarandí,Estudiantes,1,1,,,,Julio H. Grondona,Sarandí,,RSSSF,rsssf:arg2014:73 ogol:2871644 espn:373225,,

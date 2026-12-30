@@ -1798,10 +1798,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0039,2010,Fase única,,8,2010-07-25,,Hijos de Acosvinchos,Atlético Torino,4,1,,,,,,,RSSSF,rsssf:peru2010:1165,,
 2010-0040,2010,Fase única,,8,2010-07-25,,Atlético Minero,Deportivo Coopsol,2,2,,,,,,,RSSSF,rsssf:peru2010:1166,,
 2010-0041,2010,Fase única,,9,2010-08-07,,América Cochahuayco,Atlético Minero,4,1,,,,,,,RSSSF,rsssf:peru2010:1170,,
-2010-0042,2010,Fase única,,9,2010-08-07,,Deportivo Coopsol,Universidad San Marcos,3,0,,,awd,,,,RSSSF,rsssf:peru2010:1171,Aug 8]                                        in 74' due to attack on,decidido fora de campo; awarded 3-0; abandoned at 1-1
-2010-0043,2010,Fase única,,9,2010-08-07,,Cobresol,Coronel Bolognesi,1,0,,,,,,,RSSSF,rsssf:peru2010:1173,,referee by player San Marcos
-2010-0044,2010,Fase única,,9,2010-08-07,,Atlético Torino,Tecnológico Suiza Campo Verde,4,0,,,,,,,RSSSF,rsssf:peru2010:1174,,
-2010-0045,2010,Fase única,,9,2010-08-07,,Sport Áncash,Hijos de Acosvinchos,3,0,,,,,,,RSSSF,rsssf:peru2010:1175,,
+2010-0042,2010,Fase única,,9,2010-08-07,,Deportivo Coopsol,Universidad San Marcos,3,0,,,awd,,,,RSSSF,rsssf:peru2010:1171,,decidido fora de campo; awarded 3-0; abandoned at 1-1 in 74' due to attack on referee by player San Marcos
+2010-0043,2010,Fase única,,9,2010-08-08,,Cobresol,Coronel Bolognesi,1,0,,,,,,,RSSSF,rsssf:peru2010:1173,,
+2010-0044,2010,Fase única,,9,2010-08-08,,Atlético Torino,Tecnológico Suiza Campo Verde,4,0,,,,,,,RSSSF,rsssf:peru2010:1174,,
+2010-0045,2010,Fase única,,9,2010-08-08,,Sport Áncash,Hijos de Acosvinchos,3,0,,,,,,,RSSSF,rsssf:peru2010:1175,,
 2010-0046,2010,Fase única,,10,2010-08-14,,Hijos de Acosvinchos,Tecnológico Suiza Campo Verde,6,0,,,,,,,RSSSF,rsssf:peru2010:1179,,
 2010-0047,2010,Fase única,,10,2010-08-14,,América Cochahuayco,Universidad San Marcos,0,1,,,,,,,RSSSF,rsssf:peru2010:1180,,
 2010-0048,2010,Fase única,,10,2010-08-15,,Deportivo Coopsol,Coronel Bolognesi,1,0,,,,,,,RSSSF,rsssf:peru2010:1182,,
@@ -1901,7 +1901,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0052,2011,Primeira fase,,11,,,Atlético Torino,Deportivo Coopsol,0,3,,,awd,,,,RSSSF,rsssf:peru2011:794,,"decidido fora de campo; awarded 0-3, as Torino were suspended for financial reasons"
 2011-0053,2011,Primeira fase,,11,,,Atlético Minero,José Gálvez,1,1,,,,,,,RSSSF,rsssf:peru2011:795,,
 2011-0054,2011,Primeira fase,,11,,,Sport Áncash,Hijos de Acosvinchos,1,0,,,,,,,RSSSF,rsssf:peru2011:796,,
-2011-0055,2011,Primeira fase,,11,,,Alianza Unicachi,Universitario de América,0,3,,,awd,,,,RSSSF,rsssf:peru2011:797,,"decidido fora de campo; awarded 0-3, as Unicachi did not meet deliver airplane tickets"
+2011-0055,2011,Primeira fase,,11,,,Alianza Unicachi,Universitario de América,0,3,,,awd,,,,RSSSF,rsssf:peru2011:797,,"decidido fora de campo; awarded 0-3, as Unicachi did not meet deliver airplane tickets to the visiting team"
 2011-0056,2011,Primeira fase,,12,,,Universitario de América,Sport Áncash,0,1,,,,,,,RSSSF,rsssf:peru2011:800,,
 2011-0057,2011,Primeira fase,,12,,,Atlético Minero,Deportivo Coopsol,2,0,,,,,,,RSSSF,rsssf:peru2011:801,,
 2011-0058,2011,Primeira fase,,12,,,Hijos de Acosvinchos,Atlético Torino,3,0,,,awd,,,,RSSSF,rsssf:peru2011:802,,"decidido fora de campo; awarded 3-0, as Torino were suspended for financial reasons"
@@ -1911,7 +1911,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0062,2011,Primeira fase,,13,,,Atlético Torino,Universitario de América,1,0,,,,,,,RSSSF,rsssf:peru2011:808,,
 2011-0063,2011,Primeira fase,,13,,,Deportivo Coopsol,Hijos de Acosvinchos,2,1,,,,,,,RSSSF,rsssf:peru2011:809,,
 2011-0064,2011,Primeira fase,,13,,,Universidad San Marcos,Atlético Minero,2,2,,,,,,,RSSSF,rsssf:peru2011:810,,
-2011-0065,2011,Primeira fase,,13,,,Alianza Unicachi,José Gálvez,0,3,,,awd,,,,RSSSF,rsssf:peru2011:811,,"decidido fora de campo; awarded 0-3, as Unicachi did not meet deliver airplane tickets"
+2011-0065,2011,Primeira fase,,13,,,Alianza Unicachi,José Gálvez,0,3,,,awd,,,,RSSSF,rsssf:peru2011:811,,"decidido fora de campo; awarded 0-3, as Unicachi did not meet deliver airplane tickets to the visiting team"
 2011-0066,2011,Primeira fase,,14,,,José Gálvez,Sport Áncash,1,0,,,,,,,RSSSF,rsssf:peru2011:814,,
 2011-0067,2011,Primeira fase,,14,,,Universitario de América,Hijos de Acosvinchos,1,1,,,,,,,RSSSF,rsssf:peru2011:815,,
 2011-0068,2011,Primeira fase,,14,,,Coronel Bolognesi,Atlético Torino,2,1,,,,,,,RSSSF,rsssf:peru2011:816,,
@@ -3206,7 +3206,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0130,2018,Primeira fase,,19,2018-08-12,,Unión Huaral,Los Chankas,1,0,,,,,,,RSSSF,rsssf:peru2018:1510,,
 2018-0131,2018,Primeira fase,,19,2018-08-12,,Deportivo Hualgayoc,Deportivo Coopsol,1,0,,,,,,,RSSSF,rsssf:peru2018:1511,,
 2018-0132,2018,Primeira fase,,19,2018-08-12,,Juan Aurich,Los Caimanes,1,1,,,,,,,RSSSF,rsssf:peru2018:1512,,
-2018-0133,2018,Primeira fase,,19,2018-08-12,,Alfredo Salinas,Carlos Mannucci,0,3,,,awd,,,,RSSSF,rsssf:peru2018:1513,,decidido fora de campo; awarded 0-3; abandoned at 2-1
+2018-0133,2018,Primeira fase,,19,2018-08-12,,Alfredo Salinas,Carlos Mannucci,0,3,,,awd,,,,RSSSF,rsssf:peru2018:1513,,decidido fora de campo; awarded 0-3; abandoned at 2-1 at half-time
 2018-0134,2018,Primeira fase,,20,2018-08-18,,Deportivo Coopsol,Alfredo Salinas,5,0,,,,,,,RSSSF,rsssf:peru2018:1518,,
 2018-0135,2018,Primeira fase,,20,2018-08-18,,Cienciano,Unión Huaral,2,1,,,,,,,RSSSF,rsssf:peru2018:1519,,
 2018-0136,2018,Primeira fase,,20,2018-08-19,,Carlos Mannucci,Alianza Atlético,2,1,,,,,,,RSSSF,rsssf:peru2018:1521,,

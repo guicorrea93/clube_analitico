@@ -100,8 +100,8 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 | 2015/16 Clausura | 12 | 132 (132) | 379 | 377 | 1 / 0 | Jorge Wilstermann | RSSSF (bol2016) |
 | 2016/17 Apertura | 12 | 133 (133) | 374 | 368 | 1 / 0 | The Strongest | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2016/17 Adecuación | 12 | 132 (132) | 453 | 449 | 1 / 0 | Bolívar | RSSSF (bol2017) |
-| 2016/17 Clausura | 12 | 132 (132) | 347 | 324 | 1 / 0 | Bolívar | RSSSF (bol2017) |
-| 2018 Apertura | 14 | 115 (115) | 368 | 348 | 2 / 0 | Jorge Wilstermann | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2016/17 Clausura | 12 | 132 (132) | 347 | 328 | 1 / 0 | Bolívar | RSSSF (bol2017) |
+| 2018 Apertura | 14 | 115 (115) | 368 | 355 | 2 / 0 | Jorge Wilstermann | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2018 Clausura | 14 | 182 (182) | 589 | 578 | 1 / 0 | San José | RSSSF (bol2018) |
 | 2019 Apertura | 14 | 182 (182) | 608 | 591 | 1 / 0 | Bolívar | RSSSF (bol2019) |
 | 2019 Clausura | 14 | 182 (181) | 600 | 595 | 1 / 0 | Jorge Wilstermann | RSSSF (bol2019) |
@@ -369,9 +369,9 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 - tabela publicada x jogos — bol99:19: Destroyers tabela [22, 5, 4, 13, 33, 56] jogos [22, 5, 4, 13, 28, 53] — a outra tabela publicada (bol99) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — bol99:832: Real Santa Cruz tabela [34, 14, 5, 15, 47, 62] jogos [34, 14, 5, 15, 44, 57] — a outra tabela publicada (bol99) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — bol99:832: Destroyers tabela [34, 6, 6, 22, 46, 93] jogos [34, 6, 6, 22, 41, 90] — a outra tabela publicada (bol99) fecha com os jogos: o erro é desta tabela
-- W.O./pontos para o mandante — Real Santa Cruz Destroyers (1999-04-14): finished 3-5; points awarded to Santa Cruz
-- W.O./pontos para o mandante — Real Santa Cruz 0-0 Bolívar (1999-08-08): awarded to Santa Cruz (originally 0-0)
-- W.O./pontos para o mandante — Guabirá 1-1 The Strongest (1999-08-15): awarded to Gaubira (originally 1-1)
+- W.O./pontos para o mandante — Real Santa Cruz Destroyers (1999-04-14): finished 3-5; points awarded to Santa Cruz because Franklin Añez (banned from playing this season) played as Miguel Alejandro Añez
+- W.O./pontos para o mandante — Real Santa Cruz 0-0 Bolívar (1999-08-08): awarded to Santa Cruz (originally 0-0) as Bolivar's Augusto Andaveris had already played for Always Raedy in the La Paz league
+- W.O./pontos para o mandante — Guabirá 1-1 The Strongest (1999-08-15): awarded to Gaubira (originally 1-1) as Strongest registered Alvaro Peña too late; played in Montero
 
 ### 2000
 
@@ -433,8 +433,8 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 - tabela publicada x jogos — bol07:20: San José tabela [22, 8, 4, 10, 36, 35] jogos [22, 8, 3, 11, 36, 35] — a diferença vem de San José x The Strongest (2007-05-16), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - linha lida como jogo e descartada (clube não reconhecido): bol07:35 «Bolívar awarded 3 points and Oriente 0 for Oriente's x win in»
 - linha lida como jogo e descartada (clube não reconhecido): bol07:469 «Bolívar awarded 3 points and Oriente 0 for Oriente's x win in»
-- W.O./pontos para o visitante — San José 2-2 The Strongest (2007-05-16): points awarded to The
-- W.O./pontos para o visitante — Oriente Petrolero 3-0 Bolívar (2007-06-13): points awarded to Bolívar; Martin Adrian Palavicini 24, 65, 72]                Oriente used suspended
+- W.O./pontos para o visitante — San José 2-2 The Strongest (2007-05-16): points awarded to The Strongest; San José did not meet squad criteria
+- W.O./pontos para o visitante — Oriente Petrolero 3-0 Bolívar (2007-06-13): points awarded to Bolívar; Oriente used suspended players
 
 ### 2007 Clausura
 
@@ -483,7 +483,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 - placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): Nacional Potosí 1-0 The Strongest (29/01/2012; ESPN 2-0); San José 1-0 Real Potosí (05/02/2012; ESPN 2-0); San José 3-0 Real Mamoré (08/03/2012; ESPN 3-1); San José 2-2 Oriente Petrolero (18/03/2012; ESPN 0-0); Oriente Petrolero 4-0 La Paz FC (11/04/2012; ESPN 3-0); La Paz FC 1-3 The Strongest (15/04/2012; ESPN 1-4); Universitario de Sucre 3-0 Bolívar (10/05/2012; ESPN 1-0); Guabirá 0-2 Universitario de Sucre (13/05/2012; ESPN 0-1). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; a Wikipédia em espanhol (Primera División de Bolivia 2011-12) também dá o placar da RSSSF
 - ESPN: 131 jogos casados
-- decidido fora de campo — Universitario de Sucre Bolívar (2012-05-10): awarded 3-0; abandoned at 1-0 in 7' as Bolívar had shown
+- decidido fora de campo — Universitario de Sucre Bolívar (2012-05-10): awarded 3-0; abandoned at 1-0 in 7' as Bolívar had shown up with only seven (youth) players of which one left the pitch injured, leaving Bolívar with only 6 players
 
 ### 2012/13 Apertura
 
@@ -512,7 +512,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 
 - placar da RSSSF x ESPN (BOL1-013, conferido 23/12/2026): The Strongest 1-0 San José (13/02/2015; ESPN 0-1); Jorge Wilstermann 2-0 Real Potosí (04/04/2015; ESPN 0-0); Bolívar 3-0 Universitario de Sucre (11/04/2015; ESPN 2-0). Fica a RSSSF: a tabela publicada da fase fecha para os dois clubes com o placar da RSSSF e não fecha com o da ESPN; Wikipédia em espanhol não consultada (a tabela basta)
 - ESPN: 132 jogos casados
-- decidido fora de campo — Bolívar Universitario de Sucre (2015-04-11): awarded 3-0; abandoned at 2-0 when Universitario
+- decidido fora de campo — Bolívar Universitario de Sucre (2015-04-11): awarded 3-0; abandoned at 2-0 when Universitario were down to 6 players
 
 ### 2015/16 Apertura
 
@@ -552,7 +552,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 ### 2019 Clausura
 
 - ESPN: 181 jogos casados
-- decidido fora de campo — Bolívar Aurora (2019-12-15): awarded 5-0; abandoned at 5-0 at start second
+- decidido fora de campo — Bolívar Aurora (2019-12-15): awarded 5-0; abandoned at 5-0 at start second half for which only 6 Aurora players showed
 - não jogado — Real Potosí Sport Boys Warnes (2019-12-28): Sport Boys dns
 
 ### 2020
@@ -562,7 +562,7 @@ Gerado por `python coleta/bol-1/importar.py`. Pacote em `data/coleta/bol-1/pacot
 ### 2021
 
 - ESPN: 239 jogos casados
-- decidido fora de campo — The Strongest Royal Pari (2021-05-08): awarded 3-0; abandoned at 3-0 after 11'
+- decidido fora de campo — The Strongest Royal Pari (2021-05-08): awarded 3-0; abandoned at 3-0 after 11' when Royal Pari had only 6 players left
 - decidido fora de campo — San José Jorge Wilstermann (2021-12-11): awarded 0-3, San José suspended
 
 ### 2022 Apertura

@@ -397,10 +397,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0074,2003/04,Apertura,,15,2003-11-26,,Nueva Cádiz,Universidad Central,1,1,,,,,,,RSSSF,rsssf:venez04:778,,
 2003-04-0075,2003/04,Apertura,,15,2003-11-26,,Aragua FC,Deportivo Anzoátegui,2,2,,,,,,,RSSSF,rsssf:venez04:780,,
 2003-04-0076,2003/04,Apertura,,15,2003-11-26,,UPEL Andina,Atlético Zamora,2,0,,,,,,,RSSSF,rsssf:venez04:783,,
-2003-04-0077,2003/04,Apertura,,15,2003-11-26,,UD Marítimo,UD Aragua de Maturín,2,0,,,awd,,,,RSSSF,rsssf:venez04:785,,"decidido fora de campo; awarded 2-0, forfeit"
+2003-04-0077,2003/04,Apertura,,15,2003-11-26,,UD Marítimo,UD Aragua de Maturín,2,0,,,awd,,,,RSSSF,rsssf:venez04:785,,"decidido fora de campo; awarded 2-0, forfeit Aragua Maturín"
 2003-04-0078,2003/04,Apertura,,16,2003-11-29,,Deportivo Anzoátegui,Nueva Cádiz,9,2,,,,,,,RSSSF,rsssf:venez04:790,,
 2003-04-0079,2003/04,Apertura,,16,2003-11-29,,UD Marítimo,Aragua FC,2,1,,,,,,,RSSSF,rsssf:venez04:794,,
-2003-04-0080,2003/04,Apertura,,16,2003-11-29,,Universidad Central,UD Aragua de Maturín,2,0,,,awd,,,,RSSSF,rsssf:venez04:796,,"decidido fora de campo; awarded 2-0, forfeit"
+2003-04-0080,2003/04,Apertura,,16,2003-11-29,,Universidad Central,UD Aragua de Maturín,2,0,,,awd,,,,RSSSF,rsssf:venez04:796,,"decidido fora de campo; awarded 2-0, forfeit Aragua Maturín"
 2003-04-0081,2003/04,Apertura,,16,2003-11-30,,Unión Lara,UPEL Andina,0,0,,,,,,,RSSSF,rsssf:venez04:798,,
 2003-04-0082,2003/04,Apertura,,16,2003-11-30,,Atlético Zamora,Atlético El Piñal,2,0,,,,,,,RSSSF,rsssf:venez04:799,,
 2003-04-0083,2003/04,Apertura: Final,,,2003-12-06,,UD Marítimo,Unión Lara,2,1,,,,,,,RSSSF,rsssf:venez04:829,,
@@ -1179,8 +1179,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0053,2007/08,Apertura,,9,2007-10-07,,Caracas FC (reservas),SD Centro Ítalo,4,2,,,,,,,RSSSF,rsssf:venez08:1273,,
 2007-08-0054,2007/08,Apertura,,9,2007-11-17,,Atlético PDVSA Gas,Universidad Central,3,1,,,,,,,RSSSF,rsssf:venez08:1277,,
 2007-08-0055,2007/08,Apertura,,10,2007-10-20,,Policía de Lara,Zulia FC,1,0,,,,,,,RSSSF,rsssf:venez08:1281,,
-2007-08-0056,2007/08,Apertura,,10,2007-10-21,,América FC (Venezuela),Atlético PDVSA Gas,0,3,,,awd,,,,RSSSF,rsssf:venez08:1284,,"decidido fora de campo; in San Tomé; awarded 0-3,"
-2007-08-0057,2007/08,Apertura,,10,2007-10-21,,Atlético Turén,Unión Atlético Trujillo,1,1,,,,,,,RSSSF,rsssf:venez08:1285,,América dns]
+2007-08-0056,2007/08,Apertura,,10,2007-10-21,,América FC (Venezuela),Atlético PDVSA Gas,0,3,,,awd,,,,RSSSF,rsssf:venez08:1284,,"decidido fora de campo; in San Tomé; awarded 0-3, América dns"
+2007-08-0057,2007/08,Apertura,,10,2007-10-21,,Atlético Turén,Unión Atlético Trujillo,1,1,,,,,,,RSSSF,rsssf:venez08:1285,,
 2007-08-0058,2007/08,Apertura,,10,2007-10-21,,SD Centro Ítalo,Minervén,1,0,,,,,,,RSSSF,rsssf:venez08:1287,,
 2007-08-0059,2007/08,Apertura,,10,2007-10-24,,Universidad Central,Caracas FC (reservas),2,1,,,,,,,RSSSF,rsssf:venez08:1290,,
 2007-08-0060,2007/08,Apertura,,10,2007-11-18,,Baralt FC,UCLA FC,3,0,,,,,,,RSSSF,rsssf:venez08:1292,,
@@ -1225,8 +1225,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0099,2007/08,Clausura,,1,2008-01-19,,Atlético PDVSA Gas,Universidad Central,1,2,,,,,,,RSSSF,rsssf:venez08:1463,,in Barcelona
 2007-08-0100,2007/08,Clausura,,1,2008-01-19,,Zulia FC,Baralt FC,0,1,,,,,,,RSSSF,rsssf:venez08:1465,,
 2007-08-0101,2007/08,Clausura,,1,2008-01-19,,UCLA FC,Atlético Turén,2,0,,,,,,,RSSSF,rsssf:venez08:1467,,
-2007-08-0102,2007/08,Clausura,,1,2008-01-20,,Minervén,América FC (Venezuela),3,0,,,awd,,,,RSSSF,rsssf:venez08:1470,,"decidido fora de campo; awarded 3-0, America dns;"
-2007-08-0103,2007/08,Clausura,,1,2008-01-20,,Caracas FC (reservas),SD Centro Ítalo,,,,,n/p,,,,RSSSF,rsssf:venez08:1471,"Bento Pires 2, 58, Jeancarlos Brito 38","jogo anulado (0-3); annulled, América withdrew]"
+2007-08-0102,2007/08,Clausura,,1,2008-01-20,,Minervén,América FC (Venezuela),3,0,,,awd,,,,RSSSF,rsssf:venez08:1470,,"decidido fora de campo; awarded 3-0, America dns; annulled, América withdrew"
+2007-08-0103,2007/08,Clausura,,1,2008-01-20,,Caracas FC (reservas),SD Centro Ítalo,0,3,,,,,,,RSSSF,rsssf:venez08:1471,,
 2007-08-0104,2007/08,Clausura,,2,2008-01-26,,Policía de Lara,Zulia FC,2,2,,,,,,,RSSSF,rsssf:venez08:1476,,
 2007-08-0105,2007/08,Clausura,,2,2008-01-27,,Atlético Turén,Unión Atlético Trujillo,1,0,,,,,,,RSSSF,rsssf:venez08:1480,,
 2007-08-0106,2007/08,Clausura,,2,2008-01-27,,América FC (Venezuela),Atlético PDVSA Gas,,,,,n/p,,,,RSSSF,rsssf:venez08:1482,,
@@ -1622,8 +1622,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0089,2009/10,Apertura,,12,2009-11-06,,Universidad Central,Portuguesa FC,2,1,,,,,,,RSSSF,rsssf:venez2010:949,,
 2009-10-0090,2009/10,Apertura,,12,2009-11-06,,Atlético Venezuela,Hermandad Gallega,4,0,,,,,,,RSSSF,rsssf:venez2010:950,,
 2009-10-0091,2009/10,Apertura,,12,2009-11-07,,Deportivo Barinas,Unión Atlético San Antonio,0,0,,,,,,,RSSSF,rsssf:venez2010:952,,
-2009-10-0092,2009/10,Apertura,,12,2009-11-07,,Deportivo San Antonio,Unión Atlético Piar,3,0,,,awd,,,,RSSSF,rsssf:venez2010:953,,"decidido fora de campo; awarded 3-0, Piar showed"
-2009-10-0093,2009/10,Apertura,,12,2009-11-07,,Tucanes de Amazonas,Caroní FC,0,0,,,,,,,RSSSF,rsssf:venez2010:954,,45 minuted late]
+2009-10-0092,2009/10,Apertura,,12,2009-11-07,,Deportivo San Antonio,Unión Atlético Piar,3,0,,,awd,,,,RSSSF,rsssf:venez2010:953,,"decidido fora de campo; awarded 3-0, Piar showed 45 minuted late"
+2009-10-0093,2009/10,Apertura,,12,2009-11-07,,Tucanes de Amazonas,Caroní FC,0,0,,,,,,,RSSSF,rsssf:venez2010:954,,
 2009-10-0094,2009/10,Apertura,,12,2009-11-08,,Angostura FC,Atlético Nacional (Venezuela),0,0,,,,,,,RSSSF,rsssf:venez2010:956,,
 2009-10-0095,2009/10,Apertura,,12,2009-11-08,,Fundación Cesarger,Unión Atlético Maracaibo,2,1,,,,,,,RSSSF,rsssf:venez2010:957,,
 2009-10-0096,2009/10,Apertura,,12,,,Estrella Roja,Caracas FC (reservas),1,2,,,,,,,RSSSF,rsssf:venez2010:959,,

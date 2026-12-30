@@ -118,9 +118,9 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 | 2006/07 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Fénix | - |
 | 2007/08 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Racing de Montevideo | - |
 | 2008/09 | 0 | 0 (0) | 0 | 0 | 0 / 0 | Fénix | - |
-| 2009/10 | 12 | 140 (140) | 394 | 366 | 3 / 0 | El Tanque Sisley | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2009/10 | 12 | 140 (140) | 394 | 372 | 3 / 0 | El Tanque Sisley | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2010/11 | 12 | 138 (138) | 356 | 345 | 1 / 0 | Rentistas | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2011/12 | 13 | 170 (170) | 423 | 403 | 0 / 1 | Central Español | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2011/12 | 13 | 170 (170) | 428 | 408 | 1 / 0 | Central Español | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2012/13 | 14 | 200 (200) | 493 | 493 | 1 / 1 | Sud América | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2013/14 | 14 | 196 (196) | 485 | 485 | 1 / 0 | Tacuarembó | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2014/15 | 15 | 216 (216) | 615 | 615 | 1 / 0 | Liverpool de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -562,7 +562,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 
 - linha lida como jogo e descartada (clube não reconhecido): uru98:1037 «2-2 Milton Cortés x Elbio Pappa, 3-3 Aldo Giménez, 4-3 José Batlle Perdomo»
 - linha lida como jogo e descartada (clube não reconhecido): uru98:1038 «4-4 Julio Aldao x Fernando Kanapkis, 5-5 Marcos Affonso, 6-5 Raphael Aguerre»
-- decidido fora de campo — Frontera Rivera Progreso (1998-03-15): awarded 1-3, originally 1-1 (ineligible
+- decidido fora de campo — Frontera Rivera Progreso (1998-03-15): awarded 1-3, originally 1-1 (ineligible players)
 
 ### 1999
 
@@ -614,15 +614,12 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 
 ### 2010/11
 
-- W.O./pontos para o mandante — Durazno FC 0-4 Boston River (2010-10-30): awarded win to Durazno due
+- W.O./pontos para o mandante — Durazno FC 0-4 Boston River (2010-10-30): awarded win to Durazno due to ineligible player Boston
 
 ### 2011/12
 
 - Progreso x Miramar Misiones: a página traz 23 jogos de cada um e a tabela 24 (falta um jogo entre os dois na página; pela tabela, vitória do Miramar por 5-0).
-- tabela publicada x jogos — uru2012:789: Progreso tabela [24, 12, 6, 6, 36, 31] jogos [23, 12, 6, 5, 36, 26] — a diferença vem de Miramar Misiones x Progreso (2012-05-19), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — uru2012:789: Miramar Misiones tabela [24, 10, 4, 10, 38, 31] jogos [23, 9, 4, 10, 33, 31] — a diferença vem de Miramar Misiones x Progreso (2012-05-19), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - W.O./pontos para o visitante — Villa Teresa 1-1 Rocha FC (2011-12-03): awarded 1-1 win to Rocha
-- abandonado/suspenso, sem valer — Miramar Misiones 5-0 Progreso (2012-05-19): abandoned at 5-0 in 85' due to crowd trouble;
 
 ### 2012/13
 
@@ -631,7 +628,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 
 ### 2013/14
 
-- W.O./pontos para o mandante — Rampla Juniors 1-1 Plaza Colonia (2013-11-02): awarded 1-1 win to Rampla Juniors
+- W.O./pontos para o mandante — Rampla Juniors 1-1 Plaza Colonia (2013-11-02): awarded 1-1 win to Rampla Juniors because of ineligible player Plaza; goal records do not change
 
 ### 2014/15
 
@@ -657,7 +654,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 - rebaixados: RSSSF x Wikipédia: Huracán de Paso de la Arena só na RSSSF (RSSSF (uru2017, linha 1681)); marcado (não joga a edição seguinte)
 - rebaixado nas fontes (ficha da Wikipédia (es_2017)), mas joga a edição seguinte desta liga: Villa Española, não marcado
 - rebaixados: Canadian, Huracán de Paso de la Arena (fontes: RSSSF)
-- W.O./pontos para o visitante — Canadian 1-1 Cerro Largo (2017-05-27): awarded 1-1 win to Cerro Largo as suspended coach
+- W.O./pontos para o visitante — Canadian 1-1 Cerro Largo (2017-05-27): awarded 1-1 win to Cerro Largo as suspended coach of Canadian gave instructions from the stands; goals stood
 
 ### 2018
 
@@ -667,7 +664,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 - rebaixados: Miramar Misiones, Oriental de La Paz (fontes: RSSSF)
 - W.O./pontos para o visitante — Oriental de La Paz 3-3 Tacuarembó (2018-07-28): awarded 3-3 win to Tacuarembó; goals stood
 - abandonado/suspenso, sem valer — Albion de Montevideo Tacuarembó (2018-08-24): abandoned at 0-0 in 35' due to unplayable pitch
-- abandonado/suspenso, sem valer — Cerro Largo Tacuarembó (2018-09-29): abandoned at 0-0 in 39' due to lightning
+- abandonado/suspenso, sem valer — Cerro Largo Tacuarembó (2018-09-29): abandoned at 0-0 in 39' due to lightning and waterlogged pitch
 
 ### 2019
 
@@ -691,7 +688,7 @@ Gerado por `python coleta/uru-2/importar.py`. Pacote em `data/coleta/uru-2/pacot
 ### 2023
 
 - rebaixados: Bella Vista, Potencia (fontes: RSSSF)
-- abandonado/suspenso, sem valer — Rampla Juniors Progreso (2023-03-26): abandoned at 1-1 at half-time due to
+- abandonado/suspenso, sem valer — Rampla Juniors Progreso (2023-03-26): abandoned at 1-1 at half-time due to crowd trouble
 
 ### 2024
 

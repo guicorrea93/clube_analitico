@@ -134,6 +134,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1991,2,Regional,liga,,pontos_corridos,
 1991,3,Quartas de final do Regional II,mata_mata,,ida_volta,
 1991,4,Regional II,grupos,2,pontos_corridos,
+1991,5,Desempate do rebaixamento,mata_mata,,jogo_unico,
 1992,1,Fase única,liga,,pontos_corridos,
 1993,1,Fase única,liga,,pontos_corridos,
 1994,1,Apertura,grupos,2,pontos_corridos,

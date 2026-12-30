@@ -101,7 +101,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 | 1997 | 10 | 57 (57) | 154 | 0 | 1 / 1 | El Tanque Sisley | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1998 | 8 | 45 (45) | 154 | 140 | 2 / 0 | Cerrito | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1999 | 11 | 70 (70) | 208 | 200 | 2 / 0 | Villa Teresa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2000 | 11 | 61 (61) | 198 | 194 | 1 / 1 | Colón de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2000 | 11 | 61 (61) | 196 | 194 | 1 / 1 | Colón de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2001 | 9 | 40 (40) | 119 | 103 | 1 / 0 | La Luz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2002 | 8 | 41 (41) | 122 | 113 | 2 / 0 | Uruguay Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003 | 7 | 39 (39) | 124 | 120 | 1 / 0 | La Luz | RSSSF (uru3-03) |
@@ -109,9 +109,9 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 | 2005 | 8 | 40 (40) | 133 | 45 | 2 / 0 | Platense de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006 | 7 | 45 (45) | 145 | 130 | 2 / 0 | Boston River | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2007 | 7 | 39 (39) | 119 | 114 | 2 / 0 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2008/09 | 12 | 133 (133) | 442 | 401 | 2 / 0 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2008/09 | 12 | 133 (133) | 442 | 418 | 2 / 0 | Oriental de La Paz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2009/10 | 13 | 146 (146) | 403 | 361 | 1 / 1 | Huracán de Paso de la Arena | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2010/11 | 13 | 144 (144) | 522 | 504 | 1 / 1 | Villa Teresa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2010/11 | 13 | 144 (144) | 522 | 507 | 1 / 1 | Villa Teresa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2011/12 | 14 | 0 (0) | 0 | 0 | 0 / 0 | Montevideo City Torque | RSSSF (uru2012) |
 | 2012/13 | 4 | 12 (12) | 31 | 0 | 1 / 0 | Canadian | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2013/14 | 11 | 69 (69) | 273 | 267 | 2 / 1 | Villa Española | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -477,8 +477,8 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 - corrigido — Alto Perú x Parque del Plata (1998-08-09): nota [*] da página (linhas 1116-1117): 1-1 em campo, 1-3 dado ao Parque del Plata
 - corrigido — Villa Teresa x Huracán de Paso de la Arena (1998-08-09): jogo normal, 1-0 (uru98:1114); a nota [*] é do Alto Perú x Parque del Plata (linha 1107)
 - decidido fora de campo — Alto Perú Parque del Plata (1998-08-09): *
-- decidido fora de campo — Cerrito Parque del Plata (1998-09-27): awarded 2-0 to Cerrito since Parque
-- decidido fora de campo — Villa Teresa Parque del Plata (1998-10-11): awarded 2-0 to Villa Teresa since Parque
+- decidido fora de campo — Cerrito Parque del Plata (1998-09-27): awarded 2-0 to Cerrito since Parque did not pay participation fee in time
+- decidido fora de campo — Villa Teresa Parque del Plata (1998-10-11): awarded 2-0 to Villa Teresa since Parque did not pay participation fee in time
 
 ### 1999
 
@@ -486,16 +486,16 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 - corrigido — Villa Teresa x Uruguay Montevideo (1999-12-11): autores da linha 290; a linha 291 é a dos cartões vermelhos
 - corrigido — Villa Teresa x Uruguay Montevideo (1999-12-19): autor da linha 295; as linhas 296-305 são escalações
 - artilheiro fora (D-75): RSSSF Martín Cardozo 12 (contagem dos gols com autor (RSSSF)); Wikipédia em espanhol Raúl Gervasio Traverso
-- decidido fora de campo — Villa Teresa Platense de Montevideo (1999-09-26): awarded 2-0, Platense did not play due to
-- decidido fora de campo — Albion de Montevideo Platense de Montevideo (1999-10-03): awarded 2-0, Platense did not play due to
-- decidido fora de campo — Boston River Platense de Montevideo (1999-10-10): awarded 2-0, Platense did not play due to
-- decidido fora de campo — La Luz Platense de Montevideo (1999-10-17): awarded 2-0, Platense did not play due to
+- decidido fora de campo — Villa Teresa Platense de Montevideo (1999-09-26): awarded 2-0, Platense did not play due to not having paid a US$ 2,000 debt for incidents in past rounds
+- decidido fora de campo — Albion de Montevideo Platense de Montevideo (1999-10-03): awarded 2-0, Platense did not play due to not having paid a US$ 2,000 debt for incidents in past rounds
+- decidido fora de campo — Boston River Platense de Montevideo (1999-10-10): awarded 2-0, Platense did not play due to not having paid a US$ 2,000 debt for incidents in past rounds
+- decidido fora de campo — La Luz Platense de Montevideo (1999-10-17): awarded 2-0, Platense did not play due to not having paid a US$ 2,000 debt for incidents in past rounds
 
 ### 2000
 
-- tabela publicada x jogos — uru3-00:20: Colón de Montevideo tabela [10, 6, 3, 1, 17, 10] jogos [10, 5, 3, 2, 17, 10] — a diferença vem de Colón de Montevideo x Platense de Montevideo (2000-09-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — uru3-00:20: Platense de Montevideo tabela [10, 4, 3, 3, 18, 7] jogos [10, 5, 3, 2, 18, 7] — a diferença vem de Colón de Montevideo x Platense de Montevideo (2000-09-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- decidido fora de campo — Colón de Montevideo Platense de Montevideo (2000-09-02): finished 0-2; points awarded to Colon (goals 0-2)
+- tabela publicada x jogos — uru3-00:20: Colón de Montevideo tabela [10, 6, 3, 1, 17, 10] jogos [10, 6, 3, 1, 17, 8] — a diferença vem de Colón de Montevideo x Platense de Montevideo (2000-09-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — uru3-00:20: Platense de Montevideo tabela [10, 4, 3, 3, 18, 7] jogos [10, 4, 3, 3, 16, 7] — a diferença vem de Colón de Montevideo x Platense de Montevideo (2000-09-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- W.O./pontos para o mandante — Colón de Montevideo Platense de Montevideo (2000-09-02): finished 0-2; points awarded to Colon (goals 0-2) as Carlos López (Platense) not eligible
 
 ### 2001
 
@@ -528,7 +528,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 - não jogado — Huracán de Paso de la Arena Villa Española (2006-09-24)
 - não jogado — Huracán Buceo Villa Española (2006-10-08)
 - não jogado — Boston River Mar de Fondo (2006-11-01): not played due to irrelevance
-- decidido fora de campo — Parque del Plata Oriental de La Paz (2006-11-01): awarded 0-2, Parque del
+- decidido fora de campo — Parque del Plata Oriental de La Paz (2006-11-01): awarded 0-2, Parque del Plata dns
 - não jogado — Albion de Montevideo Parque del Plata (2006-12-10): not played due to irrelevance
 - não jogado — Alto Perú Huracán de Paso de la Arena (2006-12-13): not played due to irrelevance
 - não jogado — Oriental de La Paz Parque del Plata (2006-12-13): not played due to irrelevance
@@ -539,17 +539,17 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 2008/09
 
-- decidido fora de campo — Basáñez Coraceros Polo Club (2009-05-03): awarded 0-2; Basáñez suspended
-- decidido fora de campo — Huracán de Paso de la Arena Basáñez (2009-05-17): awarded 2-0; Basáñez suspended
-- decidido fora de campo — Basáñez Montevideo City Torque (2009-05-21): awarded 0-2; Basáñez suspended
-- decidido fora de campo — Villa Teresa Basáñez (2009-05-31): awarded 2-0; Basáñez suspended
-- decidido fora de campo — Basáñez Parque del Plata (2009-06-07): awarded 0-2; Basáñez suspended
-- decidido fora de campo — Uruguay Montevideo Basáñez (2009-06-14): awarded 2-0; Basáñez suspended
-- decidido fora de campo — Oriental de La Paz Platense de Montevideo (2009-06-14): awarded 3-1; originally 1-1,
-- decidido fora de campo — Platense de Montevideo Basáñez (2009-07-05): awarded 2-0; Basáñez suspended
-- decidido fora de campo — Basáñez Alto Perú (2009-07-11): awarded 0-2; Basáñez suspended
-- decidido fora de campo — Basáñez Oriental de La Paz (2009-07-19): awarded 0-2; Basáñez suspended
-- decidido fora de campo — Basáñez Mar de Fondo (2009-07-26): awarded 0-2; Basáñez suspended
+- decidido fora de campo — Basáñez Coraceros Polo Club (2009-05-03): awarded 0-2; Basáñez suspended for failing to pay debts
+- decidido fora de campo — Huracán de Paso de la Arena Basáñez (2009-05-17): awarded 2-0; Basáñez suspended for failing to pay debts
+- decidido fora de campo — Basáñez Montevideo City Torque (2009-05-21): awarded 0-2; Basáñez suspended for failing to pay debts
+- decidido fora de campo — Villa Teresa Basáñez (2009-05-31): awarded 2-0; Basáñez suspended for failing to pay debts
+- decidido fora de campo — Basáñez Parque del Plata (2009-06-07): awarded 0-2; Basáñez suspended for failing to pay debts
+- decidido fora de campo — Uruguay Montevideo Basáñez (2009-06-14): awarded 2-0; Basáñez suspended for failing to pay debts
+- decidido fora de campo — Oriental de La Paz Platense de Montevideo (2009-06-14): awarded 3-1; originally 1-1, Platense fielded ineligible players
+- decidido fora de campo — Platense de Montevideo Basáñez (2009-07-05): awarded 2-0; Basáñez suspended for failing to pay debts
+- decidido fora de campo — Basáñez Alto Perú (2009-07-11): awarded 0-2; Basáñez suspended for failing to pay debts
+- decidido fora de campo — Basáñez Oriental de La Paz (2009-07-19): awarded 0-2; Basáñez suspended for failing to pay debts
+- decidido fora de campo — Basáñez Mar de Fondo (2009-07-26): awarded 0-2; Basáñez suspended for failing to pay debts
 - não jogado — Villa Teresa Platense de Montevideo (2009-07-26)
 
 ### 2009/10
@@ -574,14 +574,14 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 - decidido fora de campo — Alto Perú Mar de Fondo (2009-12-30): awarded 3-0, Mar de Fondo dns
 - decidido fora de campo — Platense de Montevideo Coraceros Polo Club (2009-12-30): awarded 3-0, Coraceros dns
 - não jogado — Basáñez Uruguay Montevideo (2009-12-30)
-- decidido fora de campo — Platense de Montevideo Uruguay Montevideo (2010-04-11): awarded 4-7; originally 4-4; Santiago Pereyra 1, Gustavo Toranza 3,  Platense used suspended players
+- decidido fora de campo — Platense de Montevideo Uruguay Montevideo (2010-04-11): awarded 4-7; originally 4-4; Platense used suspended players (Fabio Silvera)
 - decidido fora de campo — Terremoto Villa Teresa (2010-07-24): awarded 0-3, Terremoto dns
 
 ### 2010/11
 
 - tabela publicada x jogos — uru2011:1288: Alto Perú tabela [12, 3, 3, 6, 19, 24] jogos [11, 2, 3, 6, 17, 24] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — uru2011:1288: Albion de Montevideo tabela [12, 1, 1, 10, 6, 37] jogos [11, 1, 1, 9, 6, 35] — faltam 1 jogo(s) do clube na página
-- artilheiro fora (D-75): RSSSF Diego Vitabar 21 (contagem dos gols com autor (RSSSF)); Wikipédia em espanhol Jorge Luis Rivero
+- artilheiro fora (D-75): RSSSF Diego Vitabar 21, Sebastián Donnángelo 21 (contagem dos gols com autor (RSSSF)); Wikipédia em espanhol Jorge Luis Rivero
 - decidido fora de campo — Parque del Plata Mar de Fondo (2010-12-19): awarded 2-0, match not played
 
 ### 2011/12
@@ -610,7 +610,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 ### 2015/16
 
 - artilheiro fora (D-75): RSSSF Sebastián Donnángelo 12 (contagem dos gols com autor (RSSSF)); Wikipédia em espanhol William Perera, Sebastián Donnángelo
-- W.O./pontos para o visitante — Alto Perú 2-2 Potencia (2015-11-07): awarded 2-2 win to Potencia due to ineligibly
+- W.O./pontos para o visitante — Alto Perú 2-2 Potencia (2015-11-07): awarded 2-2 win to Potencia due to ineligibly player Alto Perú; goals stood
 - decidido fora de campo — Cerrito Mar de Fondo (2015-12-20): awarded 3-0, Mar de Fondo dns
 
 ### 2017
@@ -620,7 +620,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 2018
 
-- decidido fora de campo — Los Halcones Huracán Buceo (2018-05-13): awarded 3-0; Huracán Buceo suspended for
+- decidido fora de campo — Los Halcones Huracán Buceo (2018-05-13): awarded 3-0; Huracán Buceo suspended for failure to pay fees
 - abandonado/suspenso, sem valer — La Luz Colón de Montevideo (2018-09-22): abandoned at 2-1 in 89'
 - abandonado/suspenso, sem valer — Uruguay Montevideo Huracán de Paso de la Arena (2018-10-21): abandoned at 0-1 in 73' for security reasons
 
@@ -652,16 +652,16 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 2023
 
-- abandonado/suspenso, sem valer — Cooper Villa Española (2023-07-01): abandoned at 0-0 in 68' due to insufficient
+- abandonado/suspenso, sem valer — Cooper Villa Española (2023-07-01): abandoned at 0-0 in 68' due to insufficient security
 
 ### 2024
 
-- W.O./pontos para o mandante — Alto Perú 0-2 Deportivo Italiano de Montevideo (2024-06-23): awarded win to Alto Perú (goal records unchanged)
+- W.O./pontos para o mandante — Alto Perú 0-2 Deportivo Italiano de Montevideo (2024-06-23): awarded win to Alto Perú (goal records unchanged) due to ineligible player Italiano
 - W.O./pontos para o mandante — Central Español 1-2 Artigas de Montevideo (2024-11-10): awarded win to Central Español (goal records unchanged)
 
 ### 2025
 
-- W.O./pontos para o mandante — Sud América 0-0 Alto Perú (2025-06-08): awarded 0-0 win to Sud América; originally 0-0,
+- W.O./pontos para o mandante — Sud América 0-0 Alto Perú (2025-06-08): awarded 0-0 win to Sud América; originally 0-0, Alto Perú fielded ineligible player
 - decidido fora de campo — Deportivo Colonia Alto Perú (2025-07-27): awarded 3-0; Alto Perú showed with 2 players
 
 ### 2026
@@ -672,8 +672,8 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 - corrigido — Deportivo Italiano de Montevideo x Huracán Buceo (2026-10-19): 1-1 em campo, vitória dada ao Huracán Buceo (uru2026, linhas 2833 a 2835): autores sem a nota da coluna da direita
 - corrigido — Mar de Fondo x Los Halcones (2026-11-19): Mar de Fondo 9-1 Los Halcones: falta a vírgula entre '84' e 'Franco' na página (uru2026, linhas 2929 e 2930); 9 gols do Mar de Fondo e 1 do Los Halcones
 - artilheiro fora (D-75): RSSSF Nahuel Marzochi Silva 18 (contagem dos gols com autor (RSSSF)); Wikipédia em espanhol Nicolás Royón
-- W.O./pontos para o mandante — Alto Perú 0-0 Cooper (2026-05-02): awarded 0-0 win to Alto Perú; Cooper
-- W.O./pontos para o visitante — Bella Vista 3-0 Los Halcones (2026-05-02): awarded win to Halcones (goal records unchanged) Elián Osvaldo Peralta Villamayor 8,     because Bella Vista used suspended technical director
+- W.O./pontos para o mandante — Alto Perú 0-0 Cooper (2026-05-02): awarded 0-0 win to Alto Perú; Cooper failed to pay fees
+- W.O./pontos para o visitante — Bella Vista 3-0 Los Halcones (2026-05-02): awarded win to Halcones (goal records unchanged) because Bella Vista used suspended technical director
 - W.O./pontos para o visitante — Cooper 0-0 Deportivo Italiano de Montevideo (2026-05-10): awarded 0-0 win to Italiano
 - W.O./pontos para o mandante — Deutscher FK 0-0 Cooper (2026-05-17): awarded 0-0 win to Deutscher FK
 - W.O./pontos para o mandante — Bella Vista 0-0 Cooper (2026-05-24): awarded 0-0 win to Bella Vista
@@ -684,7 +684,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 - W.O./pontos para o visitante — Cooper 0-0 Frontera Rivera (2026-06-21): awarded 0-0 win to Frontera Rivera
 - W.O./pontos para o mandante — Los Halcones 0-0 Cooper (2026-06-28): awarded 0-0 win to Halcones
 - decidido fora de campo — Artigas de Montevideo Rampla Juniors (2026-10-21): awarded 3-0, Rampla dns
-- W.O./pontos para o visitante — Deportivo Italiano de Montevideo 1-1 Huracán Buceo (2026-10-19): awarded win to Huracán Buceo  (goal records unchanged);
+- W.O./pontos para o visitante — Deportivo Italiano de Montevideo 1-1 Huracán Buceo (2026-10-19): awarded win to Huracán Buceo  (goal records unchanged); Italiano used ineligible player
 - decidido fora de campo — Deportivo Italiano de Montevideo Sud América (2026-11-14): awarded 3-0, Sud América forfeited
 - decidido fora de campo — Deutscher FK Sud América (s/d): awarded 3-0, Sud América forfeited
 - decidido fora de campo — Deportivo Colonia Salus (s/d): awarded 3-0, Salus forfeited

@@ -8528,8 +8528,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0080,2001,Segunda fase,,4,2001-05-05,,Deportes Ovalle,Deportes Iquique,2,1,,,,,,,RSSSF,rsssf:chile01:908,,
 2001-0081,2001,Segunda fase,,5,2001-05-12,,Cobresal,Deportes Melipilla,3,0,,,,,,,RSSSF,rsssf:chile01:911,,
 2001-0082,2001,Segunda fase,,5,2001-05-12,,Magallanes,Deportes Ovalle,1,0,,,,,,,RSSSF,rsssf:chile01:912,,
-2001-0083,2001,Segunda fase,,5,2001-05-12,,Deportes Linares,Fernández Vial,1,1,,,,,,,RSSSF,rsssf:chile01:913,,abandoned at 1-1 in 75' due to
-2001-0084,2001,Segunda fase,,5,2001-05-12,,Universidad de Concepción,Deportes Antofagasta,2,1,,,,,,,RSSSF,rsssf:chile01:914,,crowd trouble; finished May 15]
+2001-0083,2001,Segunda fase,,5,2001-05-12,,Deportes Linares,Fernández Vial,1,1,,,,,,,RSSSF,rsssf:chile01:913,,suspenso em 12/05/2001 (aos 75') e completado em 15/05/2001
+2001-0084,2001,Segunda fase,,5,2001-05-12,,Universidad de Concepción,Deportes Antofagasta,2,1,,,,,,,RSSSF,rsssf:chile01:914,,
 2001-0085,2001,Segunda fase,,5,2001-05-12,,Provincial Osorno,Everton de Viña del Mar,1,2,,,,,,,RSSSF,rsssf:chile01:915,,
 2001-0086,2001,Segunda fase,,5,2001-05-12,,Deportes Iquique,Deportes Temuco,0,2,,,,,,,RSSSF,rsssf:chile01:916,,
 2001-0087,2001,Segunda fase,,5,2001-05-12,,Deportes La Serena,San Marcos de Arica,3,2,,,,,,,RSSSF,rsssf:chile01:917,,
@@ -8872,7 +8872,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0136,2002,Grupo do rebaixamento,,6,2002-10-20,,Lota Schwager,San Marcos de Arica,2,3,,,,,,,RSSSF,rsssf:chile02:2084,,
 2002-0137,2002,Grupo do rebaixamento,,7,2002-10-26,,Deportes La Serena,Deportes Ovalle,2,2,,,,,,,RSSSF,rsssf:chile02:2089,,
 2002-0138,2002,Grupo do rebaixamento,,7,2002-10-26,,Fernández Vial,Deportes Iquique,2,2,,,,,,,RSSSF,rsssf:chile02:2091,,
-2002-0139,2002,Grupo do rebaixamento,,7,2002-10-26,,San Marcos de Arica,Magallanes,1,2,,,,,,,RSSSF,rsssf:chile02:2093,,jogo repetido (o primeiro foi suspenso)
+2002-0139,2002,Grupo do rebaixamento,,7,2002-10-26,,San Marcos de Arica,Magallanes,1,2,,,,,,,RSSSF,rsssf:chile02:2093,,
 2002-0140,2002,Grupo do rebaixamento,,7,2002-10-27,,Provincial Osorno,Lota Schwager,4,2,,,,,,,RSSSF,rsssf:chile02:2096,,
 2002-0141,2002,Grupo do rebaixamento,,8,2002-10-30,,San Marcos de Arica,Deportes Ovalle,2,0,,,,,,,RSSSF,rsssf:chile02:2100,,
 2002-0142,2002,Grupo do rebaixamento,,8,2002-10-30,,Deportes Iquique,Lota Schwager,1,3,,,,,,,RSSSF,rsssf:chile02:2102,,
@@ -8967,7 +8967,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0231,2002,Segunda fase,B,2,2002-06-02,,Lota Schwager,Deportes Antofagasta,2,1,,,,,,,RSSSF,rsssf:chile02:1682,,
 2002-0232,2002,Segunda fase,B,2,2002-06-02,,Fernández Vial,Provincial Osorno,1,1,,,,,,,RSSSF,rsssf:chile02:1684,,
 2002-0233,2002,Segunda fase,B,2,2002-07-11,,Magallanes,Deportes Iquique,2,2,,,,,,,RSSSF,rsssf:chile02:1687,,
-2002-0234,2002,Segunda fase,B,3,2002-06-08,,San Marcos de Arica,Magallanes,,,,,abd,,,,RSSSF,rsssf:chile02:1692,González 10; Alegría 37]                            score allowed to stand,abandonado ou suspenso com 1-1; não vale na tabela; abandoned at 1-1 in 85';
+2002-0234,2002,Segunda fase,B,3,2002-06-08,,San Marcos de Arica,Magallanes,1,1,,,,,,,RSSSF,rsssf:chile02:1692,,abandoned at 1-1 in 85'; score allowed to stand
 2002-0235,2002,Segunda fase,B,3,2002-06-09,,Deportes Antofagasta,O'Higgins,0,0,,,,,,,RSSSF,rsssf:chile02:1695,,
 2002-0236,2002,Segunda fase,B,3,2002-06-09,,Deportes Iquique,Fernández Vial,1,0,,,,,,,RSSSF,rsssf:chile02:1696,,
 2002-0237,2002,Segunda fase,B,3,2002-06-09,,Provincial Osorno,Lota Schwager,3,0,,,,,,,RSSSF,rsssf:chile02:1698,,
@@ -9634,7 +9634,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0024,2005,Primeira fase,D,4,2005-03-20,,Provincial Osorno,Fernández Vial,2,0,,,,,,,RSSSF,rsssf:chile05:1511,,
 2005-0025,2005,Primeira fase,C,5,2005-03-27,,San Luis de Quillota,Unión La Calera,1,1,,,,,,,RSSSF,rsssf:chile05:1518,,
 2005-0026,2005,Primeira fase,C,5,2005-03-27,,Santiago Morning,Magallanes,2,1,,,,,,,RSSSF,rsssf:chile05:1520,,
-2005-0027,2005,Primeira fase,D,5,2005-03-27,,Ñublense,Naval de Talcahuano,,,,,abd,,,,RSSSF,rsssf:chile05:1522,"Mauricio Villanueva 45+1, Néstor Zanatta 67pen;   remaining 15' on Mar 30",abandonado ou suspenso com 2-3; não vale na tabela; abandoned at 2-3 in 75';
+2005-0027,2005,Primeira fase,D,5,2005-03-27,,Ñublense,Naval de Talcahuano,,,,,abd,,,,RSSSF,rsssf:chile05:1522,"Mauricio Villanueva 45+1, Néstor Zanatta 67pen; Patricio Morales 48, Alex Hidalgo 62pen, Miguel Gómez 70",abandonado ou suspenso com 2-3; não vale na tabela; abandoned at 2-3 in 75'; remaining 15' on Mar 30
 2005-0028,2005,Primeira fase,D,5,2005-03-27,,Fernández Vial,Lota Schwager,1,3,,,,,,,RSSSF,rsssf:chile05:1525,,
 2005-0029,2005,Primeira fase,C,6,2005-04-02,,Magallanes,O'Higgins,1,2,,,,,,,RSSSF,rsssf:chile05:1534,,
 2005-0030,2005,Primeira fase,,6,2005-04-03,,Deportes Ovalle,Deportes Copiapó,3,0,,,,,,,RSSSF,rsssf:chile05:1537,,
@@ -9791,12 +9791,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0181,2005,Segunda fase,,19,2005-09-11,,San Luis de Quillota,Naval de Talcahuano,3,0,,,,,,,RSSSF,rsssf:chile05:2023,,in Limache
 2005-0182,2005,Segunda fase,,19,2005-09-11,,Fernández Vial,O'Higgins,0,1,,,,,,,RSSSF,rsssf:chile05:2025,,
 2005-0183,2005,Segunda fase,,19,2005-09-11,,Deportes Antofagasta,Lota Schwager,3,0,,,,,,,RSSSF,rsssf:chile05:2027,,
-2005-0184,2005,Segunda fase,,19,2005-09-11,,Santiago Morning,Deportes Copiapó,2,1,,,,,,,RSSSF,rsssf:chile05:2029,,in stadium Universidad
+2005-0184,2005,Segunda fase,,19,2005-09-11,,Santiago Morning,Deportes Copiapó,2,1,,,,,,,RSSSF,rsssf:chile05:2029,,in stadium Universidad de Santiago
 2005-0185,2005,Segunda fase,,19,2005-09-11,,Ñublense,Provincial Osorno,1,3,,,,,,,RSSSF,rsssf:chile05:2032,,
 2005-0186,2005,Segunda fase,,20,2005-09-15,,Deportes Copiapó,Deportes Antofagasta,1,1,,,,,,,RSSSF,rsssf:chile05:2037,,
 2005-0187,2005,Segunda fase,,20,2005-09-16,,Unión La Calera,Ñublense,1,2,,,,,,,RSSSF,rsssf:chile05:2040,,
 2005-0188,2005,Segunda fase,,20,2005-09-17,,O'Higgins,San Marcos de Arica,2,1,,,,,,,RSSSF,rsssf:chile05:2043,,
-2005-0189,2005,Segunda fase,,20,2005-09-17,,Naval de Talcahuano,Magallanes,0,4,,,,,,,RSSSF,rsssf:chile05:2045,,Naval played with
+2005-0189,2005,Segunda fase,,20,2005-09-17,,Naval de Talcahuano,Magallanes,0,4,,,,,,,RSSSF,rsssf:chile05:2045,,Naval played with youth team
 2005-0190,2005,Segunda fase,,20,2005-09-17,,Deportes Ovalle,San Luis de Quillota,1,1,,,,,,,RSSSF,rsssf:chile05:2048,,
 2005-0191,2005,Segunda fase,,20,2005-09-17,,Provincial Osorno,Santiago Morning,2,1,,,,,,,RSSSF,rsssf:chile05:2050,,
 2005-0192,2005,Segunda fase,,20,2005-09-18,,Lota Schwager,Fernández Vial,1,0,,,,,,,RSSSF,rsssf:chile05:2053,,
@@ -10547,7 +10547,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0269,2008,Desempate da promoção (contra a 1ª divisão),,,2008-11-16,,Universidad de Concepción,Coquimbo Unido,3,1,,,,,,,RSSSF,rsssf:chile08:2315,,
 2008-0270,2008,Desempate da promoção (contra a 1ª divisão),,,2008-11-16,,Unión Española,Deportes Puerto Montt,3,3,,,,,,,RSSSF,rsssf:chile08:2318,,
 2009-0001,2009,Apertura,,1,2009-02-07,,San Marcos de Arica,Deportes Antofagasta,0,1,,,,,,,RSSSF,rsssf:chile09:1517,,
-2009-0002,2009,Apertura,,1,2009-02-07,,San Luis de Quillota,Deportes Copiapó,,,,,awd,,,,RSSSF,rsssf:chile09:1519,"Mario Pierani 55, 75]                        0-3, originally 2-0",in Limache; awarded
+2009-0002,2009,Apertura,,1,2009-02-07,,San Luis de Quillota,Deportes Copiapó,,,,,wo,,,,RSSSF,rsssf:chile09:1519,"Mario Pierani 55, 75","pontos para o Deportes Copiapó (decisão fora de campo); placar em campo 2-0; in Limache; awarded 0-3, originally 2-0"
 2009-0003,2009,Apertura,,1,2009-02-07,,Coquimbo Unido,Unión La Calera,1,0,,,,,,,RSSSF,rsssf:chile09:1521,,
 2009-0004,2009,Apertura,,1,2009-02-07,,Deportes Puerto Montt,Deportes Concepción,1,3,,,,,,,RSSSF,rsssf:chile09:1523,,
 2009-0005,2009,Apertura,,1,2009-02-08,,Lota Schwager,Unión San Felipe,0,1,,,,,,,RSSSF,rsssf:chile09:1527,,
@@ -10862,7 +10862,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0042,2010,Primeira fase,B,7,2010-04-29,,Rangers de Talca,Deportes Puerto Montt,1,2,,,,,,,RSSSF,rsssf:chile2010:1590,,"in Linares, closed doors"
 2010-0043,2010,Primeira fase,B,8,2010-03-27,,Deportes Concepción,Deportes Puerto Montt,1,1,,,,,,,RSSSF,rsssf:chile2010:1596,,in Coronel
 2010-0044,2010,Primeira fase,A,8,2010-03-27,,Deportes Iquique,San Marcos de Arica,3,1,,,,,,,RSSSF,rsssf:chile2010:1598,,
-2010-0045,2010,Primeira fase,B,8,2010-03-28,,Rangers de Talca,Unión Temuco,,,,,abd,,,,RSSSF,rsssf:chile2010:1602,"Iván Alvarez 5; Jaime Riveros 22, 39,       result stood",abandonado ou suspenso com 1-3; não vale na tabela; abandoned at 1-3 in 79';
+2010-0045,2010,Primeira fase,B,8,2010-03-28,,Rangers de Talca,Unión Temuco,1,3,,,,,,,RSSSF,rsssf:chile2010:1602,,abandoned at 1-3 in 79'; result stood
 2010-0046,2010,Primeira fase,B,8,2010-03-28,,Lota Schwager,Naval de Talcahuano,2,3,,,,,,,RSSSF,rsssf:chile2010:1605,,
 2010-0047,2010,Primeira fase,A,8,2010-03-28,,Unión La Calera,Curicó Unido,2,1,,,,,,,RSSSF,rsssf:chile2010:1608,,
 2010-0048,2010,Primeira fase,A,8,2010-03-28,,Deportes Antofagasta,Coquimbo Unido,4,1,,,,,,,RSSSF,rsssf:chile2010:1610,,
@@ -10946,7 +10946,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0126,2010,Primeira fase,A,21,2010-07-25,,Unión La Calera,Deportes Iquique,1,0,,,,,,,RSSSF,rsssf:chile2010:1847,,
 2010-0127,2010,Primeira fase,B,22,2010-08-01,,Deportes Concepción,Deportes Puerto Montt,1,3,,,,,,,RSSSF,rsssf:chile2010:1852,,
 2010-0128,2010,Primeira fase,A,22,2010-08-01,,Deportes Iquique,San Marcos de Arica,2,3,,,,,,,RSSSF,rsssf:chile2010:1855,,
-2010-0129,2010,Primeira fase,B,22,2010-08-01,,Rangers de Talca,Unión Temuco,1,0,,,,,,,RSSSF,rsssf:chile2010:1858,,in Linares; jogo repetido (o primeiro foi suspenso)
+2010-0129,2010,Primeira fase,B,22,2010-08-01,,Rangers de Talca,Unión Temuco,1,0,,,,,,,RSSSF,rsssf:chile2010:1858,,in Linares
 2010-0130,2010,Primeira fase,B,22,2010-08-01,,Lota Schwager,Naval de Talcahuano,1,0,,,,,,,RSSSF,rsssf:chile2010:1860,,
 2010-0131,2010,Primeira fase,A,22,2010-08-01,,Unión La Calera,Curicó Unido,1,1,,,,,,,RSSSF,rsssf:chile2010:1862,,
 2010-0132,2010,Primeira fase,A,22,2010-08-01,,Deportes Antofagasta,Coquimbo Unido,2,2,,,,,,,RSSSF,rsssf:chile2010:1864,,

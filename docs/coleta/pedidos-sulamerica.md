@@ -3242,3 +3242,146 @@ recomendação):
 7. **Onde a revisão deve olhar primeiro:** a D-247 (os 12 terceiros que mudaram); os 152 "wo"; a D-257 na ven-copa (2007 e
    2017); a per-1 1986 (Sport Boys 4º e a ordem das fases); as notas da D-259.
 8. **Próximo:** esperar a reconferência. Nenhuma liga nova; nada de campeonato novo sem o Guilherme.
+
+## Perguntas ao Guilherme do parecer de 30/12 (placar) — 30/12/2026
+
+1. **per-1 1991-0030 (Unión Minas x FBC Aurora, desempate do rebaixamento):** a RSSSF dá "awd" (peru91:306); a
+   Wikipédia es dá o jogo disputado (1-1 em 30/11/1991 no Estadio Nacional, pênaltis 4-2 para o Unión Minas, público,
+   árbitro e autores; es_1991:1704-1749). **Resposta (30/12): vale a Wikipédia**, com a nota da RSSSF na observação.
+
+## Recado — parecer de 30/12: a ordem restrita (D-263), os 5 altos, médios e baixos — 30/12/2026
+
+1. **O que foi feito (todos os ids do parecer de 30/12):**
+   - **D-263 no `ordem_final` (código comum):**
+     - pontos por jogo (`por_jogo`) só quando a edição tem fase de grupos completos de tamanhos diferentes, todos os
+       clubes do nível jogaram essa fase e nenhum deixou de jogar uma fase de liga ou de grupos que outro jogou; fora disso,
+       os números crus;
+     - a disputa do 3º lugar decide o 3º (`fases.terceiro`);
+     - a tabela da página vale dentro da fase alcançada (D-74; `ordem_publicada`, só com todos os clubes e os jogos
+       batendo): col-2 Tabla de reclasificación (2006, 2007, 2009, 2011, 2013 a 2018, 2020, 2021-II, 2022 e 2024; não
+       serve em 2008, 2012, 2019 e 2023, clube diferente, nem em 2021-I, 2025 e 2026, tabela de dois torneios); per-3
+       Tabla Acumulada (2025, wiki-es_2025:4596; 2026, wiki-es_2026:4296).
+   - **Altos:**
+     - RC5-454 (ven-1 2020: o 3º é o Deportivo Lara, pela disputa do 3º lugar);
+     - RC5-455 (col-2 2009 Águilas Doradas 3º, wiki-es_2009:1263; 2017 Cúcuta 3º, wiki-es_2017:3438);
+     - RC5-456 (ven-3 2011/12 Policía de Lara 3º; a ordem volta à do c91955e24);
+     - RC5-461 (bol-2 2024 Universitario de Sucre 3º, pelos pontos crus);
+     - RC5-462 (per-3 2026: toda a ordem pela Tabla Acumulada da página, Sporting Cristal (reservas) 3º, Pariacoto 19º;
+       per-3 2025 volta a bater com a Tabla Acumulada).
+   - **Médios:**
+     - RC5-457 (col-2 2007, 2008, 2012, 2022 a 2024; pela reclasificación onde ela serve, senão números crus);
+     - RC5-463 (per-3 2010 e 2015 a 2018, chi-2 2019, bol-2 2020, 2022 e 2024: números crus; chi-2 2015/16: quem perdeu a
+       final do Apertura e do Clausura acima de quem perdeu a semifinal, a final do torneio vale nível 5,5);
+     - RC5-470 (arg-1: a mesma chave; 1976 Nacional segue Huracán 3º, agora pelo motivo certo);
+     - RC5-464 (bol-2 2020: entra a ida Fancesa 3-1 Real Tomayapo de 25/11, bol2020:644 e 653, na página da bol-1; a
+       junção RSSSF + Wikipédia apagava o jogo com os mesmos clubes e placar da semifinal; agora só é o mesmo jogo com a
+       mesma data. A Fancesa fica 3ª pelos pontos crus, 25 x 23. Pela mesma causa a bol-2 2023 ganha 2 jogos: Univ. de
+       Beni 2-1 24 de Septiembre, bol2023:1421, e 24 de Septiembre 1-3 Torre Fuerte, bol2023:1457). Com isso o RC5-408
+       fecha;
+     - RC5-407 (o resto: chi-2 2009-0002, o Copiapó com 30 pontos como a página; chi-3 2008-0378; chi-copa 2010-0008, 0009,
+       0010, 2016-0003 e 2019-20-0073 por regra nova no `copa_rsssf`, "A o/w B" passa o B e "X forfeited" dá a vitória ao
+       outro, com a uru-copa 2023-0038 junto; per-1 1934-0016, o Tarapacá 5º como a página, e 1934-0028, o Circolo
+       desistiu; 1975-0095; 1987-0171).
+   - **Baixos:**
+     - RC5-458 (ecu-3 2003, 2007, 2022 e 2023: números crus);
+     - RC5-459 (causa no `copa_rsssf._autores_da_perna`: os autores vão para a volta quando a ida é 0-0 ou quando só a
+       volta fecha a conta; ven-copa 2007-0036, 0050, 2008-0017, 0035, 0037 com os autores na volta, +16 gols; o cabeçalho
+       do 2007-0021 saiu; col-1 1999-0379 e 0380, a final, com autores, estádio, público e os pênaltis 4-2);
+     - RC5-460 (ven-copa 2012: 2012-0003, 0006, 0014 e 0021 com o dia da Wikipédia es, es_2012:110-236, e a nota, D-245);
+     - RC5-465 (`rsssf_sul.nota_em_coluna`: a nota da coluna da direita volta ao jogo que abriu o colchete; chi-1 1998-0097
+       a 0099, chi-2 2001-0083/0084 e os dois suspensos com a nota da D-259; efeitos conferidos na página: "result stood"
+       em chi-2 2002-0234, 2010-0045 e uru-2 2011-12-0145; ven-2 2007-08-0103 volta a valer; W.O. em uru-3 2000-0040 e
+       uru-1 2014-15-0227; datas "[Aug 8]" em per-2 2010-0043 a 0045, arg-3 2006-07-0162/0163 e ven-1 2017-0146);
+     - RC5-466 (per-1 1997-0063 em 14/05/1997 com a nota "data incerta (a página: 14/05?)", D-246, peru97:114; os dois
+       jogos do Unión Minas em 30/04, 1997-0049 e 0062, que a própria página põe no mesmo dia, peru97:96 e 113, ficam sem
+       data com a nota);
+     - RC5-467 (chi-copa 1979 a 1983: o grupo das tabelas casa com os jogos; 1983 com Norte e Sul; o mesmo em 1998 e 2000);
+     - RC5-468 (chi-copa: Viña del Mar, Valparaíso, Cauquenes, Constitución, Concón, La Unión, Monte Águila, Colina,
+       Santiago, Santa Bárbara, Río Bueno; a chi-1 também, Valparaíso 109 jogos, Viña del Mar 161, Yumbel 8);
+     - RC5-469 (arg-1 e uru-1 tiram os desempates da campanha pelo `ordena_desempates`; o clube que só jogou desempate sai
+       da tabela, uru-1 1997 Progreso; o `ordena_desempates` ignora desempate não terminado; a uru-1 1997 passa a valer pela
+       tabela anual da página). **A per-1 foi junto** (1938, 1980, 1991, 1999, 2006 e 2008, item 3);
+     - RC5-421 (arg-3: as 9 notas só com o "suspenso em ..."; a punição do Riestra em português).
+   - **Achados novos, feitos (ajuste):**
+     - arg-1 1968 Metropolitano e 1976 Metropolitano: a página escreve 3 jogos duas vezes (o placar de campo com "awd" e,
+       semanas depois, "[awarded]"; arg68:201 e 205, arg76:50/57 e 670/673); fica uma linha por jogo. 1968: Newell's x
+       Lanús vira W.O. do Lanús e a tabela da página fecha; 1976: Atlanta 1-0 Estudiantes e Ferro 2-0 Vélez como "awd" com
+       o placar de campo na nota;
+     - arg-1 1929: 0054, 0135 e 0174 viram W.O. (a tabela da página só fecha assim, arg29:17-70);
+     - arg-3 1999-00-0297 W.O. do Deportivo Armenio (arg3-00:373-374); arg-3 1994-95-0184 nota em português;
+     - uru-1 1997-0072 Peñarol 0-2 Rampla, jogo dado ao Rampla (uru97:161); uru-copa 2022-0030 W.O. do Universitario Salto;
+     - per-1 1991-0030 pela Wikipédia (pergunta acima); per-1 1986: notas de pênaltis em português e 1986-0010 em 25/10
+       (Wikipédia es, es_1986:957, D-245);
+     - chi-copa: o `_autores_inteiros` não via linha com siglas ("UE-FV 5-0") como jogo: 66 jogos perdem os autores
+       copiados do jogo de baixo (65 jogos 0-0 de 1990 a 1996 e o 1994-0065); só o 1992-0063 segue 0-0 com autores, erro
+       da página;
+     - chi-1 2005-apertura-0174 estádio "San Carlos de Apoquindo"; chi-2 2009-0002 observação sem repetição;
+     - col-1 2003-finalizacion-0156: o gol do Emerson Acuña em gols.csv e a nota da arquibancada em português;
+     - notas de pênaltis e prorrogação em português: per-1 38, bol-2 62, ven-1 26.
+2. **Não é erro:** ven-1 1984-0110: a página dá "match awarded 0-1 loss to both clubs" (venez84:144-146, tabela 163-164);
+   sem vencedor, "awd" está certo.
+3. **Os terceiros que mudaram (contra o 95cd0159), com o motivo:**
+   - ven-1 2020 Caracas FC → Deportivo Lara (RC5-454, disputa do 3º lugar);
+   - col-2 2009 Leones FC → Águilas Doradas e 2017 Deportes Quindío → Cúcuta Deportivo (RC5-455, reclasificación);
+   - ven-3 2011/12 Caracas FC (reservas) → Policía de Lara (RC5-456);
+   - bol-2 2024 Alianza Beni → Universitario de Sucre (RC5-461);
+   - per-3 2026 Valle Sagrado FC → Sporting Cristal (reservas) (RC5-462, Tabla Acumulada);
+   - bol-2 2020 segue Fancesa, agora pelos pontos crus com a ida que faltava (RC5-464);
+   - ficam como a revisão deu por certos: bol-2 2008 Fancesa, bol-3 2015 Arauco Prado, chi-2 2024 Limache, chi-2 2025
+     Concepción, arg-1 1976 Nacional Huracán.
+4. **Posições abaixo do pódio que mudaram (contra o 95cd0159; edição: número de clubes que mudaram de lugar, motivo):**
+   - arg-1: 1927 (4), 1932 Asociación (5), 1986/87 (2): RC5-469; 1976 Nacional (4): RC5-469 e D-263;
+   - bol-2: 2020 (2) e 2022 (5): D-263; 2023 (9): D-263 (grupos incompletos) e os 2 jogos que voltaram; 2024 (5): D-263;
+     2026 (32): D-263 (os eliminados na 1ª fase não jogaram as mesmas fases);
+   - chi-2: 2015/16 (4) e 2019 (2): RC5-463; chi-3: 2004 (12), 2006 (13), 2007 (11): D-263 (grupo incompleto ou fases
+     diferentes; ex.: o Cobreloa reservas, só no Clausura, 16 J, 29º → 36º); 2008 (2): RC5-407;
+   - col-2: 2006 (2), 2007 (6), 2009 (5), 2017 (2), 2022 (4), 2024 (2): D-74 (reclasificación); 2008 (3), 2012 (3), 2023
+     (3): D-263, números crus (a reclasificación não serve);
+   - ecu-3: 2003 (3), 2007 (2), 2022 (14), 2023 (6): D-263 (RC5-458);
+   - per-1: 1934 (4): RC5-407 e a Final Table (peru34:18); 1987 (3): RC5-407; 1938 (2), 1980 (1), 1999 (1), 2006 (2), 2008
+     (2): desempates fora da campanha (quem perdeu o desempate abaixo; Unión Gonzales Prada 1980 e América Cochahuayco
+     1999 saem, só jogaram o desempate); 1991 fica como no 95cd0159 (Unión Minas e FBC Aurora fora: só jogaram o
+     desempate);
+   - per-3: 2010 (3), 2015 (4), 2016 (6), 2017 (6), 2018 (8): D-263; 2025 (11): D-74, volta à Tabla Acumulada;
+     2026 (13): D-74;
+   - uru-1: 1961 (4) e 1997 (4): RC5-469; uru-2 2011/12 (3): RC5-465 (o 5-0 vale); uru-3 2000 (3): RC5-465 (W.O. do Colón);
+   - ven-1 2020 (2): RC5-454; ven-2 2026 (4): D-263 (os grupos de 9 e 8 da fase regular contam como completos pela tabela
+     oficial: pontos por jogo nas posições 10 a 14; 5 a 8 como no 95cd0159); ven-3 2007/08 (2): D-263; 2011/12 (29):
+     RC5-456.
+   - O detalhe clube a clube da parte da ordem está no relatório do agente (posição antes → depois).
+5. **partida_id que mudaram de jogo (contra o 95cd0159):**
+   - arg-1: 508 trocaram e 3 sumiram, todos pelos jogos escritos duas vezes: 1968 Metropolitano, os ids 0081 a 0245 têm
+     os jogos dos antigos 0082 a 0246, e o 0246 sumiu; 1976 Metropolitano, os ids 0011 a 0220 têm os antigos 0012 a 0221,
+     o 0221 é o antigo 0222, os ids 0222 a 0353 têm os antigos 0224 a 0355, e o 0354 e o 0355 sumiram. Casar pelos clubes
+     e pela data;
+   - bol-2: 64 trocaram (2020-0009 a 0043, deslocados uma posição; 2023-0195 a 0223) e 3 novos (2020-0044, 2023-0224 e
+     0225);
+   - as outras 26 que mudaram: 0 trocados, 0 sumidos, 0 novos.
+6. **Commit:** o deste recado (`Parecer de 30/12, América do Sul: ordem restrita D-263, altos, médios e baixos`).
+   **Teste de carga:** os 28 pacotes que mudaram passam nos dois testes; a arg-1 segue com as 2 travas aceitas (1937 e 1939).
+7. **Competições que mudaram (28):** arg-1, arg-2, arg-3, bol-1, bol-2, chi-1, chi-2, chi-3, chi-copa, col-1, col-2,
+   ecu-1, ecu-2, ecu-3, par-1, par-2, par-3, per-1, per-2, per-3, uru-1, uru-2, uru-3, uru-copa, ven-1, ven-2, ven-3,
+   ven-copa. **ven-2 e uru-3, que podiam subir pelo 95cd0159, mudaram de novo** (RC5-465 e D-263) e esperam a
+   reconferência.
+8. **Para a revisão confirmar:**
+   - o desempate: a D-263 diz "vitórias, depois saldo" (o critério do Brasil); aqui ficou o oficial das ligas (saldo,
+     depois gols pró);
+   - edições que voltaram à ordem crua pela regra restrita: chi-3 2004, 2006 e 2007, bol-2 2023, parte da bol-2 2026,
+     parte da ecu-3 2007 e ven-3 2007/08;
+   - ven-2 2026: os grupos de 9 e 8 contam como completos (pontos por jogo nas posições 10 a 14);
+   - per-1 1991: o FBC Aurora sai da tabela (só jogou o desempate) e com ele a marca de rebaixado que a Wikipédia es dá;
+     voltar como exceção é decisão do Guilherme;
+   - per-1 1997: os dois jogos do Unión Minas que a página põe em 30/04 ficam sem data, com a nota;
+   - o conserto a mais da chi-copa (`_autores_inteiros`, 66 jogos);
+   - ven-2 2007-08-0102 (Minervén awd América; a nota diz "annulled, América withdrew"): fica "awd" ou vira "n/p"?
+   - o `copa_rsssf` grava "wo_m"/"wo_v" quando o vencedor vem de "awarded to X" (uru-copa 3, ven-copa 11, col-copa 1);
+     o painel entende esses códigos;
+   - o `rsssf_sul.oficial` lê "awarded X-Y to Z" na ordem mandante-visitante (só o uru-1 1997-0072 tem esse texto,
+     corrigido local);
+   - a chi-copa guarda as duas cópias das tabelas que a RSSSF repete (agora com o mesmo grupo);
+   - para o agente 2: a bra-copa-do-brasil tem 95 jogos 0-0 com texto de autores (não é do meu código; pode ser o mesmo
+     caso do RC5-459).
+9. **Abertos antigos com o motivo da revisão:** CH-028, CHI2-013, CHI2-022, PER3-011, VEN2-012, VEN2-018, VEN2-020,
+   BOL2-003, BOL2-010, BOL2-021, BOL3-006, PAR2-020, PAR3-006, CO-016 (agente 1), CO-020, CO-022, EC-017, ECU2-006 e
+   ARG2-012. O RC5-408 fecha com o RC5-464.
+10. **Próximo:** esperar a reconferência. Nenhuma liga nova; nada de campeonato novo sem o Guilherme.

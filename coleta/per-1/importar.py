@@ -29,6 +29,7 @@ from edicoes import EDICOES, PACOTE, RELATORIO, SLUG, Edicao  # noqa: E402
 from explicacoes import CORRIGE, EXPLICACOES, EXTRAS  # noqa: E402
 from ler_rsssf import campeoes  # noqa: E402
 from rsssf_sul import chave, nota_intervalo, suspenso  # noqa: E402
+import ordem_final  # noqa: E402
 
 # ordem das fases (quanto maior, mais longe o clube chegou); os torneios do ano (Apertura, Intermedio, Clausura) e as finais
 # de cada um ficam no nível 0: decidem vaga nas finais do campeonato, não o título
@@ -87,9 +88,15 @@ def montar(e: Edicao, cps: dict[str, str]) -> dict:
     fases = {j["fase"] for j in jogos}
     # campanha de cada clube (resultado oficial; W.O. vale vitória) e fase mais longe
     clubes = sorted({x for j in jogos for x in (j["m"], j["v"]) if x})
+    # RC5-469 (30/12/2026; como na arg-1 e na uru-1): sem os clubes que só jogam os desempates (1991: o Unión Minas e o FBC
+    # Aurora, só no "Relagation Playoff"; 1980: o Unión Gonzales Prada, da 2ª divisão, só no desempate do rebaixamento)
+    clubes = sorted({x for j in jogos if not ordem_final.eh_desempate(j["fase"]) for x in (j["m"], j["v"]) if x}) or clubes
     if e.sem_jogos:   # edição sem jogos: os clubes são os da tabela final
         clubes = sorted({r["clube"] for tb in p["tabelas"] for r in tb["linhas"] if r["clube"]})
-    calc = soma(jogos, set(clubes))
+    # RC5-469 (30/12/2026; o RC5-137 das outras ligas): os jogos das fases "Desempate ..." ficam fora dos números da campanha
+    # (plano de coleta, "Desempate fora da tabela"); a ordem entre os empatados continua decidida por eles
+    # (ordem_final.ordena_desempates, em classificacao)
+    calc = soma([j for j in jogos if not ordem_final.eh_desempate(j["fase"])], set(clubes))
     nivel: dict[str, int] = defaultdict(int)
     for j in jogos:
         for x in (j["m"], j["v"]):
@@ -143,7 +150,11 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     # eliminados) não estão na tabela do Descentralizado, que continua a classificação; eles vêm depois, calculados
     so_rep = {c for c in clubes if all(j["fase"] == "Repechaje do Regional" for j in p["jogos"] if c in (j["m"], j["v"]))} \
         if e.temporada in TABELA_SEM_REPECHAJE else set()
-    cands = [tb for tb in ts if {r["clube"] for r in tb["linhas"]} == set(clubes) - so_rep
+    # RC5-469 (30/12/2026): a tabela candidata continua tendo de trazer também quem só jogou o desempate (que agora fica fora
+    # da classificação): sem isso, a tabela de uma fase só passava a valer pela edição toda (1980: a 1ª fase, 30 J, sem a
+    # liguilla, ao sair o Unión Gonzales Prada; 1999: o Apertura, 22 J, ao sair o América Cochahuayco)
+    com_desempate = set(clubes) | {x for j in p["jogos"] for x in (j["m"], j["v"]) if x and not e.sem_jogos}
+    cands = [tb for tb in ts if {r["clube"] for r in tb["linhas"]} == com_desempate - so_rep
              and (e.temporada not in D02_TABELA_DA_FASE or all(r["j"] == calc.get(r["clube"], [0])[0] for r in tb["linhas"]))]
     pub = max(cands, key=lambda tb: sum(r["j"] or 0 for r in tb["linhas"]), default=None)
     if e.sem_jogos:   # sem jogos: a tabela final da RSSSF é a classificação
@@ -168,6 +179,9 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "pts": pts, "ajuste": ajuste, "obs": r.get("obs", ""), "nota_ajuste": nota,
                            "fonte": f"RSSSF ({pub['fonte']}{', tabela parcial' if parcial else ''})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
+        # RC5-469 (30/12/2026): entre os empatados na tabela publicada, a ordem do desempate
+        if not parcial:
+            ordem_final.ordena_desempates(linhas, p["jogos"], nivel, lambda r: r["pts"], pv)
     elif e.sem_jogos and 1912 <= e.ano_inicio <= 1921:   # Liga Peruana (D-06 A, PE-019): a ordem e os participantes da página
         from ler_rsssf import ranking_liga
         for pos, nome, nums in ranking_liga(e.ano_inicio):
@@ -190,7 +204,6 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         aj: dict[str, int] = {}
         if e.temporada in D02_TABELA_DA_FASE:   # a punição ou o bônus da tabela da fase regular continua (CH-015)
             sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
-            import ordem_final
             aj = ordem_final.ajustes_publicados(p, clubes, pv)
         for c in clubes:
             x = calc.get(c, [0] * 6)
@@ -198,25 +211,37 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "pts": pontos(x[1], x[2], x[3]) + aj.get(c, 0), "ajuste": aj.get(c, 0), "obs": "",
                            "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
         linhas.sort(key=lambda r: (-nivel[r["clube"]], -r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
+        if e.temporada in ORDEM_DA_PAGINA:   # D-263, item 4, e D-74: dentro da fase alcançada, a ordem da tabela da página
+            por_id = {f"{tb['fonte']}:{tb['t'].linha}": tb for tb in p["tabelas"] if "t" in tb}
+            tb_ = por_id.get(ORDEM_DA_PAGINA[e.temporada])
+            if tb_:
+                pos_ = {r["clube"]: k for k, r in enumerate(tb_["linhas"])}
+                linhas.sort(key=lambda r: (-nivel[r["clube"]], pos_.get(r["clube"], 999)))
         if e.temporada in D02_FASE_FINAL:   # na fase alcançada, a ordem da tabela publicada da fase final (D-02)
             sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
-            import ordem_final
             fases_o = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
             linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases_o, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
         # parte 3b do parecer de 23/12/2026: quem jogou o "Grupo do rebaixamento" fica, entre eles, na ordem da tabela
         # publicada do grupo e abaixo de quem não o jogou (D-02; ordem_final.ordem_rebaixamento, comum). Só muda onde a
         # fonte tem a tabela do grupo e a classificação é calculada: 1930 e 1980 (RSSSF), 1982 (Wikipédia em espanhol,
         # "Liguilla por la permanencia": Sport Boys 2º, Atlético Chalaco 3º). Quem só jogou o desempate do rebaixamento
-        # (1980: o Unión Gonzales Prada, da 2ª divisão, contra o Coronel Bolognesi) continua no fim
+        # (1980: o Unión Gonzales Prada, da 2ª divisão, contra o Coronel Bolognesi) ficava no fim; desde o RC5-469
+        # (30/12/2026) fica fora da classificação (montar)
         sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
-        import ordem_final
         if any("t" in tb and tb["t"].fase == "Grupo do rebaixamento" for tb in p["tabelas"]):
             ordem_final.ordem_rebaixamento(p, linhas, nivel, NIVEL_FASE, eh_mata, pv)
             so_desempate = {c for c in clubes
                             if all(ordem_final.eh_desempate(j["fase"]) for j in p["jogos"] if c in (j["m"], j["v"]))}
             linhas.sort(key=lambda r: r["clube"] in so_desempate)   # (ordenação estável: o resto fica como está)
+        # RC5-469 (30/12/2026): fora da campanha, os desempates decidem a ordem entre os empatados
+        ordem_final.ordena_desempates(linhas, p["jogos"], nivel, lambda r: r["pts"], pv,
+                                      ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv))
     if pub and not e.sem_jogos:   # clubes com jogos que a tabela usada não tem vêm depois, calculados
-        for c in sorted(set(clubes) - {r["clube"] for r in linhas}, key=lambda c: -(calc.get(c, [0] * 6)[1])):
+        # (vitórias, depois pontos, saldo, gols pró e o nome: só as vitórias deixava o empate na ordem do set, que muda de
+        # uma execução para outra; 1984: Deportivo Municipal e Atlético Chalaco, 0 vitórias)
+        _x = lambda c: calc.get(c, [0] * 6)
+        for c in sorted(set(clubes) - {r["clube"] for r in linhas},
+                        key=lambda c: (-_x(c)[1], -pontos(_x(c)[1], _x(c)[2], _x(c)[3]), -(_x(c)[4] - _x(c)[5]), -_x(c)[4], c)):
             x = calc.get(c, [0] * 6)
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5],
                            "pts": pontos(x[1], x[2], x[3]), "ajuste": 0, "obs": "", "fonte": "calculada (fora da tabela usada)"})
@@ -256,6 +281,12 @@ TABELAS_CLASS = {
     "2012": ["peru2012:734", "peru2012:751"], "2020": ["peru2020:919"], "2021": ["peru2021:783"],
 }
 POR_PONTOS = {"2009", "2012"}
+# D-263, item 4, e D-74 (30/12/2026; RC5-407): a tabela da página dá a ordem dentro da fase alcançada quando os pontos dela
+# têm o bônus que os jogos não dão. 1934: a "Final Table" (peru34:18) soma os pontos de bônus da liga de reservas (o Sucre
+# 3º com 19 + 3,75, o Sport Boys 4º com 19 + 3); com o W.O. do Sport Boys sobre o Circolo (RC5-407) os dois ficam com 19
+# e, pelo saldo, o Sport Boys subia a 3º. A tabela não fecha com os jogos (o Circolo, que desistiu, tem 0 ponto nos W.O.;
+# o Sporting Tabaco 13-14 na página, 11-12 nos jogos), por isso os números continuam os dos jogos
+ORDEM_DA_PAGINA = {"1934": "peru34:18"}
 TABELA_SEM_REPECHAJE = {"1984"}   # RC5-395: a tabela do Descentralizado sem os eliminados no repechaje do Regional
 # PE-018 (plano da revisão de 03/12): pontos da tabela acumulada da Wikipédia em espanhol, no lugar dos da RSSSF (Alianza Lima
 # 77, Ayacucho 27 e César Vallejo 61, sem origem conhecida para os ajustes): (temporada, clube) -> (pontos, motivo do ajuste)
@@ -304,6 +335,38 @@ def _csv(arquivo: str, cab: list[str], linhas: list[list]) -> None:
         w.writerow(cab)
         for l in linhas:
             w.writerow(["" if x is None else x for x in l])
+
+
+# Revisão de 30/12/2026 (parecer, parte 3, item 4): a nota da página em inglês sobre pênaltis e prorrogação ("4-2 pen", "aet",
+# "a.e.t.", "penalties") entrava crua na observação. Traduzida no padrão das outras ligas (per-2 nota_pt, RC5-398; uru-3):
+# "pênaltis 4-2" (os gols do mandante primeiro, como a página) e "com prorrogação"; o resto do texto fica como a página
+# escreve. Sem os pênaltis nas colunas, os da nota vão para elas
+_NOTA_PT = [
+    (r"\(?\b(\d{1,2})-(\d{1,2}) on penalty shootout\)?", r"pênaltis \1-\2"),
+    (r"\baet, (\d{1,2})-(\d{1,2}) pen\b", r"com prorrogação; pênaltis \1-\2"),
+    (r"\b(\d{1,2})-(\d{1,2}) pen \(no extra time(?: played)?\)", r"pênaltis \1-\2 (sem prorrogação)"),
+    (r"^(\S.*?) win (\d{1,2})-(\d{1,2}) on pen\b\.?", r"pênaltis \2-\3, vitória do \1"),
+    (r"\b(\d{1,2})-(\d{1,2}) (?:on )?(?:pen|pens|penalties)\b\.?", r"pênaltis \1-\2"),
+    (r"^(\S.*?) on pen\b\.?$", r"vitória do \1 nos pênaltis"),
+    (r"\s*\(a\.e\.t\.\)", r"; com prorrogação"),
+    (r"\ba\.e\.t\.|\baet\b", r"com prorrogação"),
+    (r"(pênaltis \d{1,2}-\d{1,2})\]\s*\[", r"\1; "),   # ("2-3 pen]   [Monumental “U” Stadium, Lima", per-1 2020)
+    (r"(pênaltis \d{1,2}-\d{1,2}) (?=[A-Z])", r"\1; "),
+    (r"^(.+?) to Copa Libertadores$", r"\1 classificado para a Copa Libertadores"),
+]
+
+
+def nota_pt(x) -> None:
+    """Traduz a nota da página do jogo x (pênaltis e prorrogação) e põe nas colunas os pênaltis que só a nota traz."""
+    if not x or not x.nota:
+        return
+    n = x.nota
+    for a, b in _NOTA_PT:
+        n = re.sub(a, b, n)
+    pens = re.findall(r"pênaltis (\d{1,2})-(\d{1,2})", n)
+    if x.pen_m is None and x.pen_v is None and len(pens) == 1:
+        x.pen_m, x.pen_v = int(pens[0][0]), int(pens[0][1])
+    x.nota = n
 
 
 def gravar(eds: list[dict]) -> None:
@@ -398,6 +461,7 @@ def gravar(eds: list[dict]) -> None:
             if j["esp"] == "anulado":
                 obs.append(f"jogo anulado{f' ({x.gm}-{x.gv})' if x and x.gm is not None else ''}")
                 gm = gv = None
+            nota_pt(x)   # (pênaltis e prorrogação em português: revisão de 30/12/2026)
             if x and x.nota:
                 obs.append(x.nota)
             if j["grupo"] == "Interzonal":
@@ -414,6 +478,11 @@ def gravar(eds: list[dict]) -> None:
                     for g in gs:
                         L["gols"].append([pid, lado, g["jogador"], g["minuto"], g["acrescimo"], g["tipo"], "RSSSF"])
                         autor_ed += 1
+            # gols de outra fonte escritos à mão (explicacoes.CORRIGE, "gols_wiki": 1991, o "Play-off Revalidación" pela
+            # Wikipédia em espanhol, decisão do Guilherme de 30/12/2026)
+            for lado, jog, mi, tp in j.get("gols_wiki", []):
+                L["gols"].append([pid, lado, jog, mi, None, tp, "Wikipédia (es)"])
+                autor_ed += 1
             if ex:
                 for lado, jog, mi, tp in ex.get("gols", []):
                     L["gols"].append([pid, lado, jog, mi, None, tp, "RSSSF"])
@@ -422,9 +491,10 @@ def gravar(eds: list[dict]) -> None:
                     obs.append(ex["obs"])
             local = x.local if x else None
             loc_clube = clube(local, e.ano_inicio) if local else None
-            estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
-            cidade = (ex or {}).get("cidade")
-            rodada, data, hora = (x.rodada if x else ex.get("rodada")), (x.data if x else ex.get("data")), None
+            estadio = (ex or {}).get("estadio") or j.get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
+            cidade = (ex or {}).get("cidade") or j.get("cidade")
+            rodada, data, hora = (x.rodada if x else ex.get("rodada")), (x.data if x else ex.get("data")), j.get("hora")
+            publico = publico or j.get("publico")   # (explicacoes.CORRIGE: 1991, pela Wikipédia em espanhol)
             base = (("wikipedia" if x.texto.startswith("wiki") else "rsssf") if x else
                     ("wikipedia" if ex["fonte_id"].startswith("wikipedia:") else "rsssf"))
             fonte_id = ((f"wikipedia:{x.texto[5:]}" if base == "wikipedia" else f"rsssf:{x.texto}") if x else ex["fonte_id"])

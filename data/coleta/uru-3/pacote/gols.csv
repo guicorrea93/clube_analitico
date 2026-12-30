@@ -1090,7 +1090,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0017,Parque del Plata,Martín Álvarez,31,,normal,RSSSF
 2006-0018,Mar de Fondo,Sergio Bartora,29,,contra,RSSSF
 2006-0019,Parque del Plata,Gabriel Peralta,46,,normal,RSSSF
-2006-0019,Albion de Montevideo,Alexander Tabeira 90] result stood,,,normal,RSSSF
+2006-0019,Albion de Montevideo,Alexander Tabeira,90,,normal,RSSSF
 2006-0020,Alto Perú,Julio Siano,45,,normal,RSSSF
 2006-0021,Huracán de Paso de la Arena,Fernando Núñez,18,,normal,RSSSF
 2006-0021,Alto Perú,Carlos Fernández,48,,normal,RSSSF
@@ -1316,6 +1316,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0012,Platense de Montevideo,Fabio Silvera,40,,normal,RSSSF
 2008-09-0012,Platense de Montevideo,Nicolás Álvarez,59,,normal,RSSSF
 2008-09-0012,Platense de Montevideo,Martín Álvarez,70,,normal,RSSSF
+2008-09-0013,Platense de Montevideo,Leonardo Areosa,9,,normal,RSSSF
+2008-09-0013,Platense de Montevideo,Leonardo Areosa,42,,normal,RSSSF
 2008-09-0014,Basáñez,Enzo Zelpo,85,,normal,RSSSF
 2008-09-0014,Huracán de Paso de la Arena,Pablo García,17,,normal,RSSSF
 2008-09-0015,Coraceros Polo Club,Gerardo Brandón,32,,penalti,RSSSF
@@ -1357,6 +1359,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0026,Huracán de Paso de la Arena,Juan Stelkman,18,,normal,RSSSF
 2008-09-0028,Basáñez,Joseph Bremmer,77,,normal,RSSSF
 2008-09-0028,Villa Teresa,Fabián Rocha,90,,normal,RSSSF
+2008-09-0029,Parque del Plata,Martín Alvarez,39,,normal,RSSSF
+2008-09-0029,Parque del Plata,Diego Ghione,60,,normal,RSSSF
 2008-09-0030,Albion de Montevideo,Tetsuro Matsuoka,32,,normal,RSSSF
 2008-09-0030,Albion de Montevideo,Leandro Ifrán,43,,normal,RSSSF
 2008-09-0030,Montevideo City Torque,Washington Irigoyen,49,,normal,RSSSF
@@ -1455,6 +1459,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0059,Huracán de Paso de la Arena,Luis Stelmak,33,,normal,RSSSF
 2008-09-0059,Huracán de Paso de la Arena,Raúl Leguizamón,40,,normal,RSSSF
 2008-09-0059,Huracán de Paso de la Arena,Pablo García,46,,normal,RSSSF
+2008-09-0060,Uruguay Montevideo,Sebastián Fernández,8,,normal,RSSSF
+2008-09-0060,Uruguay Montevideo,Sebastián Fernández,26,,normal,RSSSF
+2008-09-0060,Uruguay Montevideo,Sebastián Fernández,29,,normal,RSSSF
+2008-09-0060,Uruguay Montevideo,Sebastián Fernández,57,,normal,RSSSF
+2008-09-0060,Uruguay Montevideo,Martín Tejeda,37,,normal,RSSSF
+2008-09-0060,Uruguay Montevideo,Javier López,46,,contra,RSSSF
+2008-09-0060,Uruguay Montevideo,Horacio Melo,50,,normal,RSSSF
+2008-09-0060,Uruguay Montevideo,Pablo Castro,66,,normal,RSSSF
 2008-09-0061,Basáñez,Juan De Cuadro,9,,normal,RSSSF
 2008-09-0061,Basáñez,Adrián Aguilar,90,,normal,RSSSF
 2008-09-0062,Alto Perú,Alexis Bravo,23,,normal,RSSSF
@@ -1597,6 +1609,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-09-0104,Coraceros Polo Club,Martín Mederos,22,,normal,RSSSF
 2008-09-0104,Coraceros Polo Club,Kevin Borrat,62,,normal,RSSSF
 2008-09-0104,Coraceros Polo Club,Luis Viera,85,,normal,RSSSF
+2008-09-0105,Huracán de Paso de la Arena,Pablo Frisone,5,,normal,RSSSF
+2008-09-0105,Huracán de Paso de la Arena,Oscar Núñez,74,,normal,RSSSF
+2008-09-0105,Huracán de Paso de la Arena,Pablo García,82,,normal,RSSSF
+2008-09-0105,Villa Teresa,Fabricio Cardozo,27,,normal,RSSSF
+2008-09-0105,Villa Teresa,Fabricio Cardozo,30,,normal,RSSSF
 2008-09-0107,Albion de Montevideo,Guillermo Costa,39,,normal,RSSSF
 2008-09-0107,Mar de Fondo,Martín Echeveste,31,,normal,RSSSF
 2008-09-0107,Mar de Fondo,Claudio Bentos,47,,normal,RSSSF
@@ -2550,6 +2567,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-11-0141,Montevideo City Torque,Julio Flor,39,,normal,RSSSF
 2010-11-0141,Montevideo City Torque,Julio Flor,43,,normal,RSSSF
 2010-11-0141,Montevideo City Torque,Carlos Sebastián Iglesias,86,,normal,RSSSF
+2010-11-0142,Colón de Montevideo,Sebastián Donnángelo,19,,normal,RSSSF
+2010-11-0142,Colón de Montevideo,Sebastián Donnángelo,50,,normal,RSSSF
+2010-11-0142,Colón de Montevideo,Fabián Dorado,31,,normal,RSSSF
 2013-14-0001,Villa Española,Franco Nuñez,54,,normal,RSSSF
 2013-14-0001,Villa Española,Tabaré Da Cunha,85,,normal,RSSSF
 2013-14-0003,Uruguay Montevideo,Gastón Soustuyo,44,,penalti,RSSSF
@@ -4142,7 +4162,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2019-0049,Huracán de Paso de la Arena,Pablo Silva Porley,81,,normal,RSSSF
 2019-0049,Colón de Montevideo,Facundo Barceló Maciel,40,,normal,RSSSF
 2019-0050,La Luz,Joaquín Perdomo Quinteros,83,,normal,RSSSF
-2019-0050,Mar de Fondo,Fabricio González Pardo 17] result stood,,,normal,RSSSF
+2019-0050,Mar de Fondo,Fabricio González Pardo,17,,normal,RSSSF
 2019-0051,Huracán Buceo,Michael Mendoza,43,,normal,RSSSF
 2019-0051,Huracán Buceo,Augusto Puerto Volpi,88,,normal,RSSSF
 2019-0052,Platense de Montevideo,Christian Armada,1,,normal,RSSSF

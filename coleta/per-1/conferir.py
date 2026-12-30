@@ -88,11 +88,15 @@ def preparar(e: Edicao) -> dict:
     for jg in jogos:
         c = CORRIGE.get((e.temporada, jg["j"].texto))
         if c:
-            jg.update({k: v for k, v in c.items() if k not in ("motivo", "gm_of", "gv_of", "data", "nota")})
+            jg.update({k: v for k, v in c.items() if k not in ("motivo", "gm_of", "gv_of", "data", "nota", "rodada", "pen")})
+            if "rodada" in c:   # rodada herdada do título de cima (1991, o "Relagation Playoff": revisão de 30/12/2026)
+                jg["j"].rodada = c["rodada"]
             if "data" in c:   # data de outra fonte (RC5-397: o replay de 1986, pela Wikipédia em espanhol)
                 jg["j"].data = c["data"]
             if "nota" in c:   # observação no lugar da nota da página, em português (RC5-397)
                 jg["j"].nota = c["nota"]
+            if "pen" in c:   # pênaltis de outra fonte (1991, o "Play-off Revalidación" pela Wikipédia em espanhol)
+                jg["j"].pen_m, jg["j"].pen_v = c["pen"]
             if c.get("inverte"):   # mando trocado na página (1996, parte 3b): troca os lados, o placar e os nomes
                 jg["m"], jg["v"], jg["gm"], jg["gv"] = jg["v"], jg["m"], jg["gv"], jg["gm"]
                 x_ = jg["j"]

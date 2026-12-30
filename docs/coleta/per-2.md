@@ -511,7 +511,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 
 - rebaixados: Tecnológico Suiza Campo Verde (fontes: RSSSF)
 - decidido fora de campo — Deportivo Coopsol Tecnológico Suiza Campo Verde (2010-07-17): awarded 3-0, Campo Verde dns
-- decidido fora de campo — Deportivo Coopsol Universidad San Marcos (2010-08-07): awarded 3-0; abandoned at 1-1
+- decidido fora de campo — Deportivo Coopsol Universidad San Marcos (2010-08-07): awarded 3-0; abandoned at 1-1 in 74' due to attack on referee by player San Marcos
 
 ### 2011
 
@@ -526,10 +526,10 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 - decidido fora de campo — Atlético Torino Alianza Unicachi (s/d): awarded 0-3, as Torino were suspended for financial reasons
 - decidido fora de campo — Atlético Torino Sport Áncash (s/d): awarded 0-3, as Torino were suspended for financial reasons
 - decidido fora de campo — Atlético Torino Deportivo Coopsol (s/d): awarded 0-3, as Torino were suspended for financial reasons
-- decidido fora de campo — Alianza Unicachi Universitario de América (s/d): awarded 0-3, as Unicachi did not meet deliver airplane tickets
+- decidido fora de campo — Alianza Unicachi Universitario de América (s/d): awarded 0-3, as Unicachi did not meet deliver airplane tickets to the visiting team
 - decidido fora de campo — Hijos de Acosvinchos Atlético Torino (s/d): awarded 3-0, as Torino were suspended for financial reasons
 - decidido fora de campo — Coronel Bolognesi Alianza Unicachi (s/d): awarded 0-3, as Bolognesi were suspended for financial reasons
-- decidido fora de campo — Alianza Unicachi José Gálvez (s/d): awarded 0-3, as Unicachi did not meet deliver airplane tickets
+- decidido fora de campo — Alianza Unicachi José Gálvez (s/d): awarded 0-3, as Unicachi did not meet deliver airplane tickets to the visiting team
 - decidido fora de campo — Coronel Bolognesi José Gálvez (s/d): awarded 0-3, as Bolognesi were suspended for financial reasons
 - decidido fora de campo — Coronel Bolognesi Universidad San Marcos (s/d): awarded 3-0, as San Marcos don’t played for players strike
 - decidido fora de campo — Alianza Unicachi Sport Áncash (s/d): awarded 3-0, as Ancash were suspended for financial reasons
@@ -665,7 +665,7 @@ Gerado por `python coleta/per-2/importar.py`. Pacote em `data/coleta/per-2/pacot
 - rebaixados: Alfredo Salinas, Deportivo Hualgayoc, Willy Serrato (fontes: Wikipédia; Wikipédia e RSSSF)
 - decidido fora de campo — Los Caimanes Carlos Mannucci (2018-06-10): awarded 0-3, originally 2-1
 - decidido fora de campo — Alfredo Salinas César Vallejo (2018-06-17): awarded 0-3; originally 2-1
-- decidido fora de campo — Alfredo Salinas Carlos Mannucci (2018-08-12): awarded 0-3; abandoned at 2-1
+- decidido fora de campo — Alfredo Salinas Carlos Mannucci (2018-08-12): awarded 0-3; abandoned at 2-1 at half-time
 - decidido fora de campo — Deportivo Coopsol Sport Loreto (2018-08-29): awarded 3-0, Sport Loreto forfeited
 - decidido fora de campo — Los Caimanes Willy Serrato (2018-09-09): awarded 3-0, Serrato Pacasmayo forfeited
 - decidido fora de campo — Alfredo Salinas Unión Huaral (2018-09-30): awarded 0-3, Res-101-CJ-FPF-2018

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 4025 (4018 com placar); **gols:** 11607; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 61; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 357 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 3º nível paraguaio da região de Assunção (a Primera B Metropolitana), 1939 a 2026, com o nome de cada época: Tercera División (1939-1951), Segunda de Ascenso (1952-1996), Primera de Ascenso (1997-2007) e Primera División B (2008 em diante). Uma edição por título da lista da RSSSF (2026 pela Wikipédia). O torneio do interior (Copa de Campeones da UFI, Primera B Nacional) não entra. Jogos de 2000 a 2026 (2000, 2002-2004 e 2012-2013 parciais; 2001, 2011 e 2014 sem jogos; 2020 cancelado) e o fim de 1964; os outros anos com o campeão e o vice.
 
 ## 2. Edições, fontes e regras
@@ -434,7 +434,6 @@ pacotes e o banco.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/par-3.md`):
 
-- PAR3-002 (media) C W.O. contra a regra da própria coleta — 2006: As duas tabelas (RSSSF para06 linha 1130 e Wikipédia es 'Primera de Ascenso 2006') contam o 1-0 de campo: Resistencia 26 9-7-10 40-45 34 pts, Pilcomayo 26 7-8-11 35-39 29 pts. A regra escrita da coleta ('protestos ganhos
 - PAR3-006 (baixa) B edições sem classificação que a fonte permite — 1964; 2011; 2014: Wikipédia es 'Primera División B 2011' e '2014': a tabela final dá a ordem e os pontos de todos os clubes, e a ficha, os 'descendidos' (2011 Silvio Pettirossi; 2014 Atlántida e Presidente Hayes); RSSSF para64: a tabela d
 
 ## 10. Arquivos e comandos

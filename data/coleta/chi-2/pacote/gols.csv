@@ -691,6 +691,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0233,Magallanes,Bentos,97,,normal,RSSSF
 2002-0233,Deportes Iquique,Ardiman,66,,normal,RSSSF
 2002-0233,Deportes Iquique,Cubillos,78,,normal,RSSSF
+2002-0234,San Marcos de Arica,González,10,,normal,RSSSF
+2002-0234,Magallanes,Alegría,37,,normal,RSSSF
 2002-0236,Deportes Iquique,Daza,89,,normal,RSSSF
 2002-0237,Provincial Osorno,Prambs,24,,normal,RSSSF
 2002-0237,Provincial Osorno,Prambs,70,,normal,RSSSF
@@ -2981,7 +2983,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0183,Deportes Antofagasta,Víctor Oyarzún,77,,normal,RSSSF
 2005-0184,Santiago Morning,Moises Avila,46,,normal,RSSSF
 2005-0184,Santiago Morning,Esteban Paredes,87,,penalti,RSSSF
-2005-0184,Deportes Copiapó,de Santiago,,,normal,RSSSF
+2005-0184,Deportes Copiapó,Jonathan Vásquez,64,,normal,RSSSF
 2005-0185,Ñublense,Patricio Avila,10,,normal,RSSSF
 2005-0185,Provincial Osorno,Alejandro Naif,1,,normal,RSSSF
 2005-0185,Provincial Osorno,Alejandro Naif,82,,normal,RSSSF
@@ -2997,7 +2999,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0189,Magallanes,Alberto Bruna,51,,normal,RSSSF
 2005-0189,Magallanes,Rodrigo Pereira,61,,normal,RSSSF
 2005-0189,Magallanes,Luis Medina,70,,normal,RSSSF
-2005-0189,Magallanes,youth team,,,normal,RSSSF
+2005-0189,Magallanes,Jacob Avila,85,,normal,RSSSF
 2005-0190,Deportes Ovalle,Carlos Pérez,89,,penalti,RSSSF
 2005-0190,San Luis de Quillota,Guillermo Corominas,10,,normal,RSSSF
 2005-0191,Provincial Osorno,Jorge Guzmán,20,,normal,RSSSF
@@ -5659,6 +5661,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0044,Deportes Iquique,Fernando Martel,56,,normal,RSSSF
 2010-0044,Deportes Iquique,Luís Fuentes,60,,normal,RSSSF
 2010-0044,San Marcos de Arica,Joel Estay,44,,normal,RSSSF
+2010-0045,Rangers de Talca,Iván Alvarez,5,,normal,RSSSF
+2010-0045,Unión Temuco,Jaime Riveros,22,,normal,RSSSF
+2010-0045,Unión Temuco,Jaime Riveros,39,,normal,RSSSF
+2010-0045,Unión Temuco,Eduardo Navea,53,,normal,RSSSF
 2010-0046,Lota Schwager,Rodrigo Rain,34,,normal,RSSSF
 2010-0046,Lota Schwager,Juan Viveros,45,,normal,RSSSF
 2010-0046,Naval de Talcahuano,José Acevedo,69,,penalti,RSSSF

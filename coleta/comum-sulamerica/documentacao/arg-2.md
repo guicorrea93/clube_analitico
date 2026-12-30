@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 143, de 1899 a 2026; 28 sem jogos.
-- **Jogos:** 39168 (38809 com placar); **gols:** 108990; **gols com autor:** 25666 (24%); **cartões:** 45734.
+- **Jogos:** 39168 (38809 com placar); **gols:** 108990; **gols com autor:** 25669 (24%); **cartões:** 45734.
 - **Clubes:** 207; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 115 edições; **tabelas publicadas guardadas para conferência:** 2950 linhas.
-- **No banco:** sim; **último commit do pacote:** c91955e24.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 2ª divisão argentina de 1899 a 2026 (2026 pela Wikipédia em espanhol, D-30), com o nome de cada época: Segunda División (1899-1910), Intermedia (1911-1926), Primera División B (1927-1932), Segunda División (1933-1948), Primera B (1949-1985), Nacional B (1986/87-1995/96), Primera B Nacional (1996/97-2018/19) e Primera Nacional (2019/20 em diante). Uma edição por título (lista de campeões da RSSSF): ligas rivais em 1912-1914, 1919-1926 e 1934; dois campeonatos em 1976; duas zonas em 2014. Times reservas campeões ou participantes entram como clube à parte ("<clube> (reservas)"). A AFA conta a história da Primera Nacional desde 1986/87; a Primera B antiga seguiu como Primera B Metropolitana (hoje a 3ª divisão).
 
 ## 2. Edições, fontes e regras
@@ -817,9 +817,9 @@ Identidades decididas (com o motivo):
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-2.md`):
 
 - ARG2-012 (media) C placares e datas (amostra) — 1938, 1945, 1955, 1965, 1970, 1975, 1985, 1990/91, 2005/06, 2015, 2023: Wikipédia es (temporadas) x RSSSF (base do pacote); a es cita a RSSSF em parte, então não decide sozinha. | SUGESTÃO: conferir as 30 linhas numa 3ª fonte (jornais El Gráfico/Clarín, BDFA) antes de mexer; lista em revisao
-- RC5-417 (alta) A rebaixados (regressão) — 1994/95: RSSSF arg2-95 linhas 851 e 888: 'Deportivo Italiano ... [Relegated; worst average]' e na Relegation Table '20. Deportivo Italiano ... 0,921 [Relegated]'; em 1995/96 ele só entra no Reducido (arg2-96 linhas 1060 e 1067, 2
-- RC5-418 (media) B ordem (regressão do 3º) — 1963: RSSSF arg2-63, 'Tie-break round to decide the promotion', Table: 1 Ferro 6, 2 Sarmiento (Junín) 2 (3-7), 3 Unión (Santa Fe) 2 (6-5), 4 San Telmo 2 (5-7); a tabela da fase regular lista os 4 sem posição | SUGESTÃO: ordem 
 - RC5-421 (baixa) C observação em inglês — vários (arg-1, arg-2, arg-3): as páginas da RSSSF | SUGESTÃO: quando a nota em português existe, tirar o texto em inglês (ou traduzir: 'suspenso aos 42 min'); fonte: as páginas; mexer em: coleta/comum-sulamerica/rsssf_sul.py (nota dos jogos suspensos
+- RC5-474 (alta) A pódio (3º) / B classificação: jogo anulado contado como W.O. — 1932: RSSSF arg2-32 (data/coleta/arg-2/rsssf/arg2-32.html): '25 de Mayo wp-lp Sportsman [annulled]' e a nota 'Sportsman lost affiliation and forfeited 25 matches'; a Table da página: 3. Acassuso 24 15-4-5 46:25 34; 4. 25 de Ma
+- RC5-477 (baixa) B classificação (ordem abaixo do pódio contra a página) — 1971: RSSSF arg2-71 (Table, l.25): '7. Almirante Brown 28 8 11 9 32 35 27 / 8. Deportivo Morón 28 9 9 10 26 27 27' (D-263: a tabela da página quando houver) | SUGESTÃO: a ordem da página; mexer em: coleta/arg-2 (ordem da class
 
 ## 10. Arquivos e comandos
 

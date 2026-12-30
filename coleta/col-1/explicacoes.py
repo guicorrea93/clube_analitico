@@ -78,6 +78,30 @@ CORRIGE: dict[tuple[str, str], dict] = {
                                               "fecha com o 0-0 (Magdalena 5-2, Cali 5-4) (CO-015)"},
     ("1999", "col99:675"): {"fase": "Final do Finalización", "motivo": "final do Clausura (Medellín x Nacional), não a do ano (CO-014)"},
     ("1999", "col99:678"): {"fase": "Final do Finalización", "motivo": "final do Clausura (Medellín x Nacional), não a do ano (CO-014)"},
+    # RC5-459 (revisão de 30/12/2026): a final de 1999 (col99:702-739) traz embaixo de cada jogo os colchetes de estádio e
+    # público, árbitro e escalações, e o leitor juntava tudo aos autores ("34' Jairo Castillo; 87' Oswaldo McKenzie Stadium:
+    # Pascual Guerrero, ..." e, no 0-0, "Stadium: Atanasio Girardot, ... lines-ups:"). Pela página: os autores só do
+    # colchete deles, o estádio e o público do colchete "Stadium" e, na volta, os pênaltis de "Nacional won 4-2 on penalties"
+    ("1999", "col99:705"): {"gols_texto": "34' Jairo Castillo; 87' Oswaldo McKenzie", "estadio": "Pascual Guerrero",
+                            "cidade": "Cali", "publico": 31395,
+                            "motivo": "final, ida: autores do colchete da página (col99:706), estádio e público do colchete "
+                                      "\"Stadium: Pascual Guerrero, Cali - 31.395 persons\" (col99:707), que o leitor juntava "
+                                      "aos autores com o \"lines-ups:\" (RC5-459)"},
+    ("1999", "col99:721"): {"gols_texto": "", "estadio": "Atanasio Girardot", "cidade": "Medellín", "publico": 41568,
+                            "pm": 4, "pv": 2,
+                            "motivo": "final, volta (0-0): sem autores; estádio e público do colchete \"Stadium: Atanasio "
+                                      "Girardot, Medellín - 41.568 persons\" (col99:722), que o leitor punha nos autores com o "
+                                      "árbitro e o \"lines-ups:\"; pênaltis 4-2 do \"Nacional won 4-2 on penalties\" (col99:739) "
+                                      "(RC5-459)"},
+    # revisão de 30/12/2026 (parte 3): Junior 1-0 Tuluá, 18ª rodada do Finalización de 2003 (col03:948-951): a nota da página
+    # embaixo do colchete dos autores ("[After this match one galery of the stadium fall down with two persons dead and other
+    # 35 injured]") ia grudada nos autores e o gol ficava sem autor. Os autores só do colchete deles; a nota em português
+    ("2003 Finalización", "col03:950"): {"gols_texto": "Emerson Acuña 61",
+                                         "obs": "depois do jogo, uma arquibancada do estádio desabou: dois mortos e 35 "
+                                                "feridos (nota da página)",
+                                         "motivo": "nota da página (col03:950-951) grudada nos autores (\"Emerson Acuña 61 "
+                                                   "After this match one galery...\"): autores do colchete deles, a nota na "
+                                                   "observação, em português"},
     ("2008 Apertura", "col08:328"): {"descartar": True, "motivo": "jogo suspenso e completado depois: fica a linha do jogo completo (CO-021)"},
     ("2013 Finalización", "col2013:795"): {"descartar": True, "motivo": "jogo suspenso pela chuva e completado depois (CO-021)"},
     # CO-015 (29/12/2026, parte 4): semifinal de ida do Finalización de 2018 (21/11/2018, Atanasio Girardot); a RSSSF

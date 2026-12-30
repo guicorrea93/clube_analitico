@@ -183,6 +183,18 @@ _CORRIGE_86: dict[tuple[str, str], dict] = {
                                       "\"24\" do \"[Oct 22, 24]\" da página; Wikipédia em espanhol), não de 22/10"},
     ("1986", "peru86:74"): {"fase": "Fase preliminar do Regional", "data": "1986-10-22", "motivo": _PRELIM_86},
     **{("1986", f"peru86:{n}"): {"fase": "Quartas de final do Regional", "motivo": _QUARTAS_86} for n in (78, 79, 80, 81)},
+    # revisão de 30/12/2026 (agente 4): a nota da página em inglês ("[4-2 pen]") traduzida nas quartas, semifinais e final do
+    # Regional, como nas outras ligas ("pênaltis 4-2"; a página e a Wikipédia em espanhol não dão prorrogação). D-245: a
+    # página dá 26/10 à rodada ("Quarterfinals [Oct 26]"); a Wikipédia em espanhol (es_1986.txt, linhas 955-1010, com a hora
+    # e os cobradores) dá 25/10/1986, 15h30, a Alianza Lima x Hungaritos Agustinos e 26/10 aos outros três: fica o dia dela
+    ("1986", "peru86:78"): {"fase": "Quartas de final do Regional", "data": "1986-10-25",
+                            "nota": "pênaltis 4-2; a página dá 26/10/1986 (\"Quarterfinals [Oct 26]\", a data da rodada); dia "
+                                    "da Wikipédia em espanhol (25/10/1986, 15h30)",
+                            "motivo": _QUARTAS_86 + "; D-245: dia da Wikipédia em espanhol (25/10), com a nota"},
+    **{("1986", f"peru86:{n}"): {"fase": "Quartas de final do Regional", "nota": f"pênaltis {p}", "motivo": _QUARTAS_86}
+       for n, p in ((80, "4-3"), (81, "3-0"))},
+    **{("1986", f"peru86:{n}"): {"nota": f"pênaltis {p}", "motivo": "nota da página em inglês (\"[4-3 pen]\") traduzida"}
+       for n, p in ((85, "4-3"), (86, "4-3"), (90, "3-1"))},
 }
 CORRIGE: dict[tuple[str, str], dict] = {
     **_CORRIGE_86,
@@ -246,6 +258,51 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("2025", "peru2025:978"): {"esp": "awd", "gm_of": 0, "gv_of": 3,
                                "motivo": "Ayacucho 1-0 Comerciantes Unidos em campo; as tabelas publicadas (Clausura e acumulada) "
                                          "contam 0-3, vitória dada ao Comerciantes Unidos (a página não traz a nota)"},
+    # RC5-407 (30/12/2026; plano de coleta e D-229): "awd" sem placar com vencedor é "wo" (o "awd" sem gols é a derrota para
+    # os dois: o Tarapacá ficava em 6º em 1934, a página dá 5º)
+    ("1934", "peru34:63"): {"esp": "wo_m", "motivo": "\"Sportivo Tarapacá FFCC were declared winners\" (peru34): com vencedor "
+                                                     "é \"wo\" (RC5-407)"},
+    ("1934", "peru34:87"): {"esp": "wo_m", "motivo": "\"Sport Boys  awd  Circolo Sportivo Italiano\" (peru34, rodada 7), com a "
+                                                     "nota da página: \"Circolo Sportivo Italiano disbanded after 3 matches. "
+                                                     "Hence, their 5 remaining matches were awarded to their opponents\": W.O. do "
+                                                     "Sport Boys (RC5-407; com ele o Sport Boys fecha com a tabela, 8 J 19 pts, e "
+                                                     "o Tarapacá fica em 5º, como a página)"},
+    ("1975", "peru75:173"): {"esp": "wo_m", "motivo": "\"Deportivo Junín  w/o  Unión Tumán (1)\", nota (1): \"Unión Tumán didn't "
+                                                      "show, points awarded to Deportivo Junín\" (peru75): W.O. do Deportivo "
+                                                      "Junín (RC5-407)"},
+    ("1987", "peru87:317"): {"esp": "wo_m", "motivo": "\"Hungaritos Agustinos  awd  Atletico Torino [2-0 walkover]\" (peru87): "
+                                                      "W.O. do Hungaritos Agustinos (RC5-407)"},
+    # revisão de 30/12/2026 (agente 4): "Union Minas  awd  FBC Aurora" (peru91:306, "Relagation Playoff (in Lima)"), sem
+    # placar, e o Unión Minas segue ("Union Minas [To Decentralizado 1992]", linha 308). DECISÃO DO GUILHERME (30/12/2026):
+    # vale a Wikipédia em espanhol ("Play-off Revalidación", es_1991.txt, linhas 1704-1720 e 1749): o jogo foi disputado,
+    # 1-1 em 30/11/1991, 15h30, no Estádio Nacional (Lima), público 1.253, árbitro Leo Ramirez, gols de José Sihuas (45') e
+    # Jorge Tapia (32'), e o Unión Minas venceu nos pênaltis por 4-2. Antes ficava a base (a RSSSF, "awd"), como "wo".
+    # O título "Relagation Playoff" (assim, com a letra trocada) não casava com a fase "Desempate do rebaixamento" e o jogo
+    # herdava a fase, o grupo e a rodada de cima ("Regional II", "Oriente", rodada 3)
+    ("1991", "peru91:306"): {"esp": "", "gm": 1, "gv": 1, "pen": (4, 2), "data": "1991-11-30", "hora": "15:30",
+                             "estadio": "Estadio Nacional de Lima", "cidade": "Lima", "publico": 1253,
+                             "gols_wiki": [("Unión Minas", "José Sihuas", 45, "normal"), ("FBC Aurora", "Jorge Tapia", 32, "normal")],
+                             "fase": "Desempate do rebaixamento", "grupo": "", "rodada": None,
+                             "nota": "jogo pela última vaga no Descentralizado de 1992 (\"Play-off Revalidación\"); placar, "
+                                     "pênaltis, data, hora, estádio, público, árbitro (Leo Ramirez) e gols da Wikipédia em "
+                                     "espanhol; a RSSSF (peru91:306) dá \"awd\" (vitória dada ao Unión Minas, sem placar); vale "
+                                     "a Wikipédia em espanhol por decisão do Guilherme de 30/12/2026",
+                             "motivo": "decisão do Guilherme (30/12/2026): vale a Wikipédia em espanhol, jogo disputado, 1-1 e "
+                                       "Unión Minas nos pênaltis (4-2); a RSSSF dá \"awd\""},
+    # RC5-466 (revisão de 30/12/2026): 1997, rodada 9, "Pesquero  0-0 Cristal  [May 14?]" (peru97:114) ficava na data da
+    # rodada (26/04) sem nota: pela D-246 fica o dia com "?" (14/05: nenhum dos dois joga outro jogo perto) e a nota
+    ("1997", "peru97:114"): {"data": "1997-05-14", "nota": "data incerta (a página: 14/05?)",
+                             "motivo": "D-246: dia marcado como incerto na página (\"[May 14?]\"), com a nota (RC5-466)"},
+    # RC5-466: a página dá 30/04 a dois jogos do Unión Minas ("Minas  0-0 Cristal  [Apr 30]", rodada 7, peru97:96, e
+    # "Alianza  0-0 Minas  [Apr 30]", rodada 9, peru97:113); a Wikipédia em espanhol (es_1997.txt, linhas 533 e 573) só dá
+    # as datas das rodadas (12-13/04 e 26-27/04). Um dos dois dias está errado e não há fonte para saber qual: os dois
+    # ficam sem data, com a nota (como a D-246 faz com o dia que cria clube com 2 jogos no mesmo dia)
+    **{("1997", f"peru97:{n}"): {"data": None,
+                                 "nota": f"sem data: a página dá 30/04/1997 a este jogo e a {outro}, os dois do Unión Minas; "
+                                         "um dos dois dias está errado e nenhuma outra fonte dá o dia (a Wikipédia em espanhol "
+                                         "só dá as datas das rodadas)",
+                                 "motivo": "RC5-466: o Unión Minas com dois jogos em 30/04/1997 na página"}
+       for n, outro in ((96, "Alianza Lima x Unión Minas (rodada 9)"), (113, "Unión Minas x Sporting Cristal (rodada 7)"))},
 }
 TABELAS_FORA: dict[tuple[str, str], str] = {}
 EXPLICACOES: dict[str, list[str]] = {

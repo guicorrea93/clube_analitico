@@ -92,6 +92,8 @@ def preparar(e: Edicao) -> dict:
                 jg["j"].data = c["data"]
             if "nota" in c:   # nota da página trocada (ARG3-011: a nota "jogo repetido" errada)
                 jg["j"].nota = c["nota"]
+            if "gols_texto" in c:   # texto lido como autores que não é de autores (RC5-407, 1999/00)
+                jg["j"].gols_texto = c["gols_texto"]
             if "obs" in c:    # observação do jogo no pacote (o motivo vai só para o relatório)
                 jg["obs_corrige"] = c["obs"]
             log.append(f"corrigido — {jg['m']} x {jg['v']} ({jg['j'].data}): {c['motivo']}")

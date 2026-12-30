@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 13581 (13528 com placar); **gols:** 34190; **gols com autor:** 6815 (20%); **cartões:** 6748.
 - **Clubes:** 108; **artilheiros:** 69 edições com artilheiro (74 linhas, com empates).
 - **Classificação final:** 106 edições; **tabelas publicadas guardadas para conferência:** 1734 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 1ª divisão venezuelana de 1921 (temporada 1920/21) a 2025, uma edição por título, como na lista de campeões da RSSSF: era amadora (1921-1956; jogos só em parte), profissional em ano fechado (1957-1986), calendário europeu (1986/87 a 2014/15; Apertura e Clausura são fases), Torneo de Adecuación 2015 e Liga FUTVE (2016 em diante). Jogos completos de 1957 em diante, salvo 1993/94 e 1994/95 (fases só com tabelas); sem jogos em 1922, 1924, 1931, 1938, 1939, 1949 e 1950.
 
 ## 2. Edições, fontes e regras
@@ -539,6 +539,10 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Vice de 1966 e 1975: RSSSF e Wikipédia em inglês divergem; ficou o da RSSSF.
 - Artilheiros de 1974 e depois de 2007/08 só pela Wikipédia em inglês (a lista da RSSSF não tem).
 - VEN1-007 (23/12/2026): Luifer Hernández, artilheiro de 2023, com 17 gols (lista oficial da Liga FUTVE; era 18); os outros anos ficam.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ven-1.md`):
+
+- RC5-454 (alta) B pódio: 3º trocado contra a disputa do 3º lugar (D-247 larga) — 2020: RSSSF venez2020: 'Third Place Match [Dec 15, Barinas] Caracas FC 0-1 CD Lara' (data/coleta/ven-1/rsssf/venez2020.html:501-504): o 3º é o vencedor da disputa do 3º lugar (D-02, fase alcançada); a D-263 limita a D-247 aos 
 
 ## 10. Arquivos e comandos
 

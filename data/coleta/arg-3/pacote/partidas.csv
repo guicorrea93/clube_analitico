@@ -2417,7 +2417,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1994-95-0181,1994/95,Clausura,,2,1994-12-17,,Argentino de Quilmes,Sportivo Dock Sud,1,2,,,,,,,RSSSF,rsssf:arg3-95:386,,
 1994-95-0182,1994/95,Clausura,,2,1994-12-17,,Almagro,Atlanta,1,2,,,,,,,RSSSF,rsssf:arg3-95:387,,
 1994-95-0183,1994/95,Clausura,,2,1994-12-17,,Ituzaingó,Colegiales,2,0,,,,,,,RSSSF,rsssf:arg3-95:388,,
-1994-95-0184,1994/95,Clausura,,2,1994-12-17,,Argentino de Rosario,Defensores Unidos,2,0,,,,,,,RSSSF,rsssf:arg3-95:390,,Argentino (Rosario) deducted 2 points; suspenso em 17/12/1994 (aos 62') e completado em 08/02/1995
+1994-95-0184,1994/95,Clausura,,2,1994-12-17,,Argentino de Rosario,Defensores Unidos,2,0,,,,,,,RSSSF,rsssf:arg3-95:390,,Argentino de Rosario com 2 pontos a menos; suspenso em 17/12/1994 (aos 62') e completado em 08/02/1995
 1994-95-0185,1994/95,Clausura,,3,1995-02-11,,Colegiales,Excursionistas,0,1,,,,,,,RSSSF,rsssf:arg3-95:395,,
 1994-95-0186,1994/95,Clausura,,3,1995-02-11,,Atlanta,Ituzaingó,0,1,,,,,,,RSSSF,rsssf:arg3-95:396,,
 1994-95-0187,1994/95,Clausura,,3,1995-02-11,,Sportivo Dock Sud,Almagro,1,0,,,,,,,RSSSF,rsssf:arg3-95:397,,
@@ -4167,7 +4167,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-00-0294,1999/00,Fase única,,33,2000-06-03,,Talleres de Remedios de Escalada,Atlanta,0,1,,,,,,,RSSSF,rsssf:arg3-00:372,,
 1999-00-0295,1999/00,Fase única,,33,2000-06-03,,San Telmo,Colegiales,0,1,,,,,,,RSSSF,rsssf:arg3-00:373,,
 1999-00-0296,1999/00,Fase única,,33,2000-06-03,,Sarmiento,Flandria,1,1,,,,,,,RSSSF,rsssf:arg3-00:374,,
-1999-00-0297,1999/00,Fase única,,33,2000-06-03,,Leandro N. Alem,Deportivo Armenio,,,,,awd,,,,RSSSF,rsssf:arg3-00:375,Deportivo Armenio won the match]    because did not pay the police security,AFA decided that L.N. Alem lose the match
+1999-00-0297,1999/00,Fase única,,33,2000-06-03,,Leandro N. Alem,Deportivo Armenio,,,,,wo,,,,RSSSF,rsssf:arg3-00:375,,"W.O.: vitória do Deportivo Armenio (a tabela conta a vitória sem gols); a AFA deu a derrota ao Leandro N. Alem, que não pagou a segurança policial (a página: ""Deportivo Armenio won the match"")"
 1999-00-0298,1999/00,Fase única,,34,2000-06-10,,Colegiales,Sarmiento,2,1,,,,,,,RSSSF,rsssf:arg3-00:379,,
 1999-00-0299,1999/00,Fase única,,34,2000-06-10,,Atlanta,San Telmo,1,0,,,,,,,RSSSF,rsssf:arg3-00:380,,
 1999-00-0300,1999/00,Fase única,,34,2000-06-10,,Deportivo Italiano,Talleres de Remedios de Escalada,3,0,,,,,,,RSSSF,rsssf:arg3-00:381,,
@@ -6273,7 +6273,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0294,2005/06,Fase única,,5,2006-04-01,,Estudiantes de Buenos Aires,Comunicaciones (Argentina),2,1,,,,,,,RSSSF,rsssf:arg3-06:668,,
 2005-06-0295,2005/06,Fase única,,5,2006-04-01,,Brown de Adrogué,Deportivo Italiano,1,2,,,,,,,RSSSF,rsssf:arg3-06:669,,
 2005-06-0296,2005/06,Fase única,,5,2006-04-01,,Sarmiento,Deportivo Laferrere,1,0,,,,,,,RSSSF,rsssf:arg3-06:670,,
-2005-06-0297,2005/06,Fase única,,5,2006-04-02,,Platense,All Boys,2,0,,,,,,,RSSSF,rsssf:arg3-06:672,,"abandoned at 2-0 in 88', result"
+2005-06-0297,2005/06,Fase única,,5,2006-04-02,,Platense,All Boys,2,0,,,,,,,RSSSF,rsssf:arg3-06:672,,"abandoned at 2-0 in 88', result stood"
 2005-06-0298,2005/06,Fase única,,5,2006-04-04,,San Telmo,Deportivo Morón,0,3,,,,Estádio do El Porvenir,,,RSSSF,rsssf:arg3-06:674,,at El Porvenir
 2005-06-0299,2005/06,Fase única,,6,2006-04-08,,Tristán Suárez,Los Andes,0,1,,,,,,,RSSSF,rsssf:arg3-06:678,,
 2005-06-0300,2005/06,Fase única,,6,2006-04-08,,Flandria,Deportivo Armenio,2,1,,,,,,,RSSSF,rsssf:arg3-06:679,,
@@ -6310,8 +6310,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0331,2005/06,Fase única,,8,2006-04-25,,Sarmiento,Central Córdoba de Rosario,1,0,,,,,,,RSSSF,rsssf:arg3-06:726,,
 2005-06-0332,2005/06,Fase única,,9,2006-04-28,,Talleres de Remedios de Escalada,Estudiantes de Buenos Aires,0,1,,,,,,,RSSSF,rsssf:arg3-06:730,,
 2005-06-0333,2005/06,Fase única,,9,2006-04-29,,Defensores de Belgrano,Atlanta,2,0,,,,,,,RSSSF,rsssf:arg3-06:732,,
-2005-06-0334,2005/06,Fase única,,9,2006-04-29,,Deportivo Laferrere,Los Andes,0,1,,,,,,,RSSSF,rsssf:arg3-06:733,,abandoned at 0-1 in 60'; result
-2005-06-0335,2005/06,Fase única,,9,2006-04-29,,Deportivo Morón,Deportivo Armenio,2,0,,,,,,,RSSSF,rsssf:arg3-06:734,,stood]
+2005-06-0334,2005/06,Fase única,,9,2006-04-29,,Deportivo Laferrere,Los Andes,0,1,,,,,,,RSSSF,rsssf:arg3-06:733,,abandoned at 0-1 in 60'; result stood
+2005-06-0335,2005/06,Fase única,,9,2006-04-29,,Deportivo Morón,Deportivo Armenio,2,0,,,,,,,RSSSF,rsssf:arg3-06:734,,
 2005-06-0336,2005/06,Fase única,,9,2006-04-29,,Tristán Suárez,Deportivo Español,2,1,,,,,,,RSSSF,rsssf:arg3-06:735,,
 2005-06-0337,2005/06,Fase única,,9,2006-04-29,,Flandria,Platense,1,3,,,,,,,RSSSF,rsssf:arg3-06:736,,
 2005-06-0338,2005/06,Fase única,,9,2006-04-29,,Central Córdoba de Rosario,Almirante Brown,5,0,,,,Real Arroyo Seco,,,RSSSF,rsssf:arg3-06:737,,at Real Arroyo Seco
@@ -6521,9 +6521,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0158,2006/07,Apertura,,15,2006-10-28,,Brown de Adrogué,Sarmiento,2,0,,,,,,,RSSSF,rsssf:arg3-07:283,,
 2006-07-0159,2006/07,Apertura,,15,2006-10-28,,Central Córdoba de Rosario,Deportivo Merlo,1,1,,,,,,,RSSSF,rsssf:arg3-07:284,,
 2006-07-0160,2006/07,Apertura,,15,2006-10-28,,Deportivo Italiano,Comunicaciones (Argentina),0,0,,,,,,,RSSSF,rsssf:arg3-07:285,,
-2006-07-0161,2006/07,Apertura,,15,2006-10-29,,Estudiantes de Buenos Aires,San Telmo,3,0,,,awd,,,,RSSSF,rsssf:arg3-07:287,Oct 30]                                   in 86',decidido fora de campo; awarded 3-0; abandoned at 3-1
-2006-07-0162,2006/07,Apertura,,15,2006-10-29,,Deportivo Español,Tristán Suárez,1,0,,,,Estádio do All Boys,,,RSSSF,rsssf:arg3-07:289,,at All Boys
-2006-07-0163,2006/07,Apertura,,15,2006-10-29,,Los Andes,Defensores de Belgrano,3,3,,,,,,,RSSSF,rsssf:arg3-07:290,,
+2006-07-0161,2006/07,Apertura,,15,2006-10-29,,Estudiantes de Buenos Aires,San Telmo,3,0,,,awd,,,,RSSSF,rsssf:arg3-07:287,,decidido fora de campo; awarded 3-0; abandoned at 3-1 in 86'
+2006-07-0162,2006/07,Apertura,,15,2006-10-30,,Deportivo Español,Tristán Suárez,1,0,,,,Estádio do All Boys,,,RSSSF,rsssf:arg3-07:289,,at All Boys
+2006-07-0163,2006/07,Apertura,,15,2006-10-30,,Los Andes,Defensores de Belgrano,3,3,,,,,,,RSSSF,rsssf:arg3-07:290,,
 2006-07-0164,2006/07,Apertura,,15,2006-10-31,,Deportivo Morón,Deportivo Armenio,1,1,,,,,,,RSSSF,rsssf:arg3-07:292,,
 2006-07-0165,2006/07,Apertura,,15,2006-11-14,,Defensores de Cambaceres,Atlanta,0,0,,,,,,,RSSSF,rsssf:arg3-07:294,,
 2006-07-0166,2006/07,Apertura,,15,2006-11-29,,Talleres de Remedios de Escalada,Temperley,1,2,,,,Estádio do Lanús,,,RSSSF,rsssf:arg3-07:296,,at Lanús
@@ -6587,8 +6587,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0224,2006/07,Apertura,,21,2006-12-09,,Defensores de Cambaceres,Defensores de Belgrano,2,2,,,,,,,RSSSF,rsssf:arg3-07:387,,
 2006-07-0225,2006/07,Apertura,,21,2006-12-09,,Brown de Adrogué,Temperley,1,1,,,,,,,RSSSF,rsssf:arg3-07:388,,
 2006-07-0226,2006/07,Apertura,,21,2006-12-09,,El Porvenir,Talleres de Remedios de Escalada,1,2,,,,,,,RSSSF,rsssf:arg3-07:389,,
-2006-07-0227,2006/07,Apertura,,21,2006-12-09,,Estudiantes de Buenos Aires,Almirante Brown,2,0,,,,,,,RSSSF,rsssf:arg3-07:390,,"abandoned at 2-0 in 83',"
-2006-07-0228,2006/07,Apertura,,21,2006-12-09,,Deportivo Morón,Deportivo Español,0,1,,,,,,,RSSSF,rsssf:arg3-07:391,,result stood]
+2006-07-0227,2006/07,Apertura,,21,2006-12-09,,Estudiantes de Buenos Aires,Almirante Brown,2,0,,,,,,,RSSSF,rsssf:arg3-07:390,,"abandoned at 2-0 in 83', result stood"
+2006-07-0228,2006/07,Apertura,,21,2006-12-09,,Deportivo Morón,Deportivo Español,0,1,,,,,,,RSSSF,rsssf:arg3-07:391,,
 2006-07-0229,2006/07,Apertura,,21,2006-12-09,,Atlanta,Deportivo Armenio,0,2,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg3-07:392,,at Ferro Carril Oeste
 2006-07-0230,2006/07,Apertura,,21,2006-12-09,,Comunicaciones (Argentina),Deportivo Merlo,0,1,,,,,,,RSSSF,rsssf:arg3-07:393,,
 2006-07-0231,2006/07,Apertura,,21,2006-12-09,,Central Córdoba de Rosario,All Boys,2,0,,,,,,,RSSSF,rsssf:arg3-07:394,,
@@ -7871,7 +7871,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0166,2009/10,Fase única,,17,2009-11-21,,Central Córdoba de Rosario,Brown de Adrogué,1,0,,,,,,,RSSSF,rsssf:arg3-2010:299,,
 2009-10-0167,2009/10,Fase única,,17,2009-11-22,,Temperley,Colegiales,1,2,,,,,,,RSSSF,rsssf:arg3-2010:301,,
 2009-10-0168,2009/10,Fase única,,17,2009-11-22,,Estudiantes de Buenos Aires,Almirante Brown,1,1,,,,,,,RSSSF,rsssf:arg3-2010:302,,
-2009-10-0169,2009/10,Fase única,,17,2009-11-24,,Sarmiento,Defensores de Belgrano,,,,,abd,,,,RSSSF,rsssf:arg3-2010:304,,abandonado ou suspenso; não vale na tabela; abandoned at 2-2 in 61'
+2009-10-0169,2009/10,Fase única,,17,2009-11-24,,Sarmiento,Defensores de Belgrano,,,,,abd,,,,RSSSF,rsssf:arg3-2010:304,,abandonado ou suspenso; não vale na tabela; abandoned at 2-2 in 61' due to rain
 2009-10-0170,2009/10,Fase única,,17,2009-12-08,,Villa San Carlos,San Telmo,1,0,,,,Estádio do Estudiantes de Buenos Aires,,,RSSSF,rsssf:arg3-2010:306,,at Estudiantes
 2009-10-0171,2009/10,Fase única,,17,2010-03-30,,Sarmiento,Defensores de Belgrano,3,3,,,,,,,RSSSF,rsssf:arg3-2010:308,,"remaining 29'; o resto do jogo suspenso, jogado depois"
 2009-10-0172,2009/10,Fase única,,18,2009-11-27,,Almirante Brown,Temperley,0,0,,,,,,,RSSSF,rsssf:arg3-2010:313,,
@@ -10049,7 +10049,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-grupo-b-0052,2014 Grupo B,Fase única,B,11,2014-09-20,,Deportivo Italiano,Deportivo Morón,0,2,,,,República de Italia,,,RSSSF,rsssf:arg2015:2283,,
 2014-grupo-b-0053,2014 Grupo B,Fase única,B,11,2014-09-20,,UAI Urquiza,Deportivo Armenio,1,1,,,,Monumental de Villa Lynch,,,RSSSF,rsssf:arg2015:2284,,
 2014-grupo-b-0054,2014 Grupo B,Fase única,B,11,2014-09-21,,Sportivo Acassuso,Barracas Central,3,1,,,,Ciudad de Vicente López,,,RSSSF,rsssf:arg2015:2286,,
-2014-grupo-b-0055,2014 Grupo B,Fase única,B,11,2014-09-22,,Almagro,Los Andes,0,1,,,,Tres de Febrero,,,RSSSF,rsssf:arg2015:2288,,"abd at 0-1 in 40m, remaining 50m on Oct 15; suspenso em 22/09/2014 (aos 40') e completado em 15/10/2014"
+2014-grupo-b-0055,2014 Grupo B,Fase única,B,11,2014-09-22,,Almagro,Los Andes,0,1,,,,Tres de Febrero,,,RSSSF,rsssf:arg2015:2288,,suspenso em 22/09/2014 (aos 40') e completado em 15/10/2014
 2014-grupo-b-0056,2014 Grupo B,Fase única,B,12,2014-09-26,,Deportivo Italiano,Deportivo Armenio,0,2,,,,República de Italia,,,RSSSF,rsssf:arg2015:2293,,
 2014-grupo-b-0057,2014 Grupo B,Fase única,B,12,2014-09-27,,Sportivo Acassuso,Comunicaciones (Argentina),2,0,,,,Ciudad de Vicente López,,,RSSSF,rsssf:arg2015:2295,,
 2014-grupo-b-0058,2014 Grupo B,Fase única,B,12,2014-09-28,,Villa San Carlos,Los Andes,1,2,,,,Genacio Sálice,,,RSSSF,rsssf:arg2015:2297,,
@@ -10658,7 +10658,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0075,2016,Fase única,,8,2016-03-26,,UAI Urquiza,Barracas Central,0,1,,,,Monumental de Villa Lynch,Villa Lynch,,RSSSF,rsssf:arg2016:1631,,
 2016-0076,2016,Fase única,,8,2016-03-26,,Deportivo Español,San Telmo,1,0,,,,España,Parque Avellaneda,,RSSSF,rsssf:arg2016:1632,,
 2016-0077,2016,Fase única,,8,2016-03-27,,Deportivo Armenio,Deportivo Riestra,0,1,,,,Armenia,Ingeniero Maschwitz,,RSSSF,rsssf:arg2016:1634,,
-2016-0078,2016,Fase única,,8,2016-03-27,,Talleres de Remedios de Escalada,Defensores de Belgrano,2,1,,,,Talleres,Remedios de Escalada,,RSSSF,rsssf:arg2016:1635,,"abandoned at 0-0 in 25m, remaining 65m on Apr 27; suspenso em 27/03/2016 (aos 25') e completado em 27/04/2016"
+2016-0078,2016,Fase única,,8,2016-03-27,,Talleres de Remedios de Escalada,Defensores de Belgrano,2,1,,,,Talleres,Remedios de Escalada,,RSSSF,rsssf:arg2016:1635,,suspenso em 27/03/2016 (aos 25') e completado em 27/04/2016
 2016-0079,2016,Fase única,,8,2016-03-27,,Flandria,Estudiantes de Buenos Aires,1,0,,,,Carlos V,Jáuregui José María,,RSSSF,rsssf:arg2016:1636,,
 2016-0080,2016,Fase única,,8,2016-03-27,,Tristán Suárez,Colegiales,2,2,,,,20 de Octubre,Tristán Suárez,,RSSSF,rsssf:arg2016:1637,,
 2016-0081,2016,Fase única,,9,2016-04-01,,Estudiantes de Buenos Aires,Comunicaciones (Argentina),1,1,,,,Ciudad de Caseros,Caseros,,RSSSF,rsssf:arg2016:1640,,
@@ -10667,7 +10667,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0084,2016,Fase única,,9,2016-04-02,,Colegiales,Talleres de Remedios de Escalada,3,0,,,,Libertarios Unidos,Florida Oeste,,RSSSF,rsssf:arg2016:1644,,
 2016-0085,2016,Fase única,,9,2016-04-04,,Defensores de Belgrano,Platense,3,1,,,,Juan Pasquale,Núñez,,RSSSF,rsssf:arg2016:1646,,
 2016-0086,2016,Fase única,,9,2016-04-04,,Villa San Carlos,Atlanta,3,3,,,,Genacio Sálice,Berisso,,RSSSF,rsssf:arg2016:1647,,
-2016-0087,2016,Fase única,,9,2016-04-04,,Fénix (Argentina),Deportivo Español,0,1,,,,"Claudio ""Chiqui"" Tapia",Barracas,,RSSSF,rsssf:arg2016:1648,,"abandoned at 0-0 in 45m, remaining 45m on Apr 27; suspenso em 04/04/2016 (aos 45') e completado em 27/04/2016"
+2016-0087,2016,Fase única,,9,2016-04-04,,Fénix (Argentina),Deportivo Español,0,1,,,,"Claudio ""Chiqui"" Tapia",Barracas,,RSSSF,rsssf:arg2016:1648,,suspenso em 04/04/2016 (aos 45') e completado em 27/04/2016
 2016-0088,2016,Fase única,,9,2016-04-05,,Sportivo Acassuso,Tristán Suárez,3,1,,,,República de Italia,Ciudad Evita,,RSSSF,rsssf:arg2016:1650,,
 2016-0089,2016,Fase única,,9,2016-04-05,,Deportivo Morón,Flandria,0,0,,,,Nuevo Francisco Urbano,Morón,,RSSSF,rsssf:arg2016:1651,,
 2016-0090,2016,Fase única,,9,2016-05-19,,San Telmo,Deportivo Armenio,1,2,,,,Dr. Osvaldo Francisco Baletto,Dock Sud,,RSSSF,rsssf:arg2016:1653,,
@@ -11122,7 +11122,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-17-0349,2016/17,Reducido: semifinal,,,2017-07-15,,Comunicaciones (Argentina),Estudiantes de Buenos Aires,2,1,,,,Alfredo Ramos,Agronomía,,RSSSF,rsssf:arg2017:2836,,"abandoned at 2-1 in 89m, score stood on Jul 18"
 2016-17-0350,2016/17,Reducido: semifinal,,,2017-07-15,,Deportivo Riestra,Deportivo Español,0,1,,,,Guillermo Laza,Villa Soldati,,RSSSF,rsssf:arg2017:2837,,
 2016-17-0351,2016/17,Reducido: final,,,2017-07-23,,Comunicaciones (Argentina),Deportivo Riestra,1,0,,,,España,Parque Avellaneda,,RSSSF,rsssf:arg2017:2841,,
-2016-17-0352,2016/17,Reducido: final,,,2017-07-30,,Deportivo Riestra,Comunicaciones (Argentina),2,0,,,,Guillermo Laza,Villa Soldati,,RSSSF,rsssf:arg2017:2844,,"abandoned at 2-0 in 90m (90+5), remaining 5m on Aug 3 at Juan Pasquale, Riestra 20 points deducted in next season; suspenso em 30/07/2017 (aos 90') e completado em 03/08/2017"
+2016-17-0352,2016/17,Reducido: final,,,2017-07-30,,Deportivo Riestra,Comunicaciones (Argentina),2,0,,,,Guillermo Laza,Villa Soldati,,RSSSF,rsssf:arg2017:2844,,Riestra com 20 pontos a menos na temporada seguinte; suspenso em 30/07/2017 (aos 90') e completado em 03/08/2017
 2017-18-0001,2017/18,Primeira fase,,1,2017-09-02,,Barracas Central,Sportivo Acassuso,2,0,,,,"Claudio ""Chiqui"" Tapia",Barracas,,RSSSF,rsssf:arg2018:1631,,
 2017-18-0002,2017/18,Primeira fase,,1,2017-09-02,,Platense,Defensores de Belgrano,2,0,,,,Ciudad de Vicente López,Florida,,RSSSF,rsssf:arg2018:1632,,
 2017-18-0003,2017/18,Primeira fase,,1,2017-09-02,,Talleres de Remedios de Escalada,Sacachispas (Argentina),0,1,,,,Talleres,Remedios de Escalada,,RSSSF,rsssf:arg2018:1633,,
@@ -11136,7 +11136,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-18-0011,2017/18,Primeira fase,,2,2017-09-08,,Fénix (Argentina),Barracas Central,2,3,,,,Malvinas Argentinas,Los Polvorines,,RSSSF,rsssf:arg2018:1647,,
 2017-18-0012,2017/18,Primeira fase,,2,2017-09-08,,Villa San Carlos,Estudiantes de Buenos Aires,1,3,,,,Genacio Sálice,Berisso,,RSSSF,rsssf:arg2018:1648,,
 2017-18-0013,2017/18,Primeira fase,,2,2017-09-08,,UAI Urquiza,Tristán Suárez,0,4,,,,Monumental de Villa Lynch,Villa Lynch,,RSSSF,rsssf:arg2018:1649,,
-2017-18-0014,2017/18,Primeira fase,,2,2017-09-09,,Atlanta,Platense,2,1,,,,León Kolbowski,Villa Crespo,,RSSSF,rsssf:arg2018:1651,,"abandoned at 1-1 in 70m, remaining 20m on Oct 24; suspenso em 09/09/2017 (aos 70') e completado em 24/10/2017"
+2017-18-0014,2017/18,Primeira fase,,2,2017-09-09,,Atlanta,Platense,2,1,,,,León Kolbowski,Villa Crespo,,RSSSF,rsssf:arg2018:1651,,suspenso em 09/09/2017 (aos 70') e completado em 24/10/2017
 2017-18-0015,2017/18,Primeira fase,,2,2017-09-09,,Colegiales,Deportivo Español,1,3,,,,Club Atlético Colegiales,Florida Oeste,,RSSSF,rsssf:arg2018:1652,,
 2017-18-0016,2017/18,Primeira fase,,2,2017-09-09,,San Telmo,Almirante Brown,0,1,,,,Dr. Osvaldo Francisco Baletto,Dock Sud,,RSSSF,rsssf:arg2018:1653,,
 2017-18-0017,2017/18,Primeira fase,,2,2017-09-09,,Sacachispas (Argentina),Defensores de Belgrano,0,3,,,,Beto Larrosa,Villa Soldati,,RSSSF,rsssf:arg2018:1654,,
@@ -11575,7 +11575,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0133,2018/19,Fase única,,14,2018-11-03,,Deportivo Español,Sacachispas (Argentina),1,0,,,,España,Parque Avellaneda,,RSSSF,rsssf:arg2019:2128,,
 2018-19-0134,2018/19,Fase única,,14,2018-11-04,,Estudiantes de Buenos Aires,San Miguel (Argentina),0,0,,,,Ciudad de Caseros,Caseros,,RSSSF,rsssf:arg2019:2130,,
 2018-19-0135,2018/19,Fase única,,14,2018-11-04,,Comunicaciones (Argentina),Colegiales,2,1,,,,Alfredo Ramos,Agronomía,,RSSSF,rsssf:arg2019:2131,,
-2018-19-0136,2018/19,Fase única,,14,2018-11-06,,Sportivo Acassuso,All Boys,1,0,,,,República de Italia,Ciudad Evita,,RSSSF,rsssf:arg2019:2133,,"abandoned at 1-0 in 45m HT, remaining 45 on Nov 28; suspenso em 06/11/2018 (aos 45') e completado em 28/11/2018"
+2018-19-0136,2018/19,Fase única,,14,2018-11-06,,Sportivo Acassuso,All Boys,1,0,,,,República de Italia,Ciudad Evita,,RSSSF,rsssf:arg2019:2133,,suspenso em 06/11/2018 (aos 45') e completado em 28/11/2018
 2018-19-0137,2018/19,Fase única,,14,2018-11-06,,Talleres de Remedios de Escalada,Justo José de Urquiza,1,1,,,,Talleres,Remedios de Escalada,,RSSSF,rsssf:arg2019:2134,,
 2018-19-0138,2018/19,Fase única,,14,2018-11-06,,UAI Urquiza,Barracas Central,0,2,,,,Monumental de Villa Lynch,Villa Lynch,,RSSSF,rsssf:arg2019:2135,,
 2018-19-0139,2018/19,Fase única,,14,2018-11-06,,Tristán Suárez,Defensores Unidos,2,1,,,,20 de Octubre,Tristán Suárez,,RSSSF,rsssf:arg2019:2136,,
@@ -11635,7 +11635,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-19-0193,2018/19,Fase única,,20,2019-01-25,,Fénix (Argentina),San Telmo,1,0,,,,José Manuel Moreno,Parque San Martín,,RSSSF,rsssf:arg2019:2246,,
 2018-19-0194,2018/19,Fase única,,20,2019-01-25,,Comunicaciones (Argentina),Deportivo Riestra,0,0,,,,Alfredo Ramos,Agronomía,,RSSSF,rsssf:arg2019:2247,,
 2018-19-0195,2018/19,Fase única,,20,2019-01-25,,Sacachispas (Argentina),Barracas Central,1,3,,,,Beto Larrosa,Villa Soldati,,RSSSF,rsssf:arg2019:2248,,
-2018-19-0196,2018/19,Fase única,,20,2019-01-26,,Talleres de Remedios de Escalada,Deportivo Español,1,1,,,,Talleres,Remedios de Escalada,,RSSSF,rsssf:arg2019:2250,,"abandoned at 0-0 in 12m, remaining 78m on Feb 26; suspenso em 26/01/2019 (aos 12') e completado em 26/02/2019"
+2018-19-0196,2018/19,Fase única,,20,2019-01-26,,Talleres de Remedios de Escalada,Deportivo Español,1,1,,,,Talleres,Remedios de Escalada,,RSSSF,rsssf:arg2019:2250,,suspenso em 26/01/2019 (aos 12') e completado em 26/02/2019
 2018-19-0197,2018/19,Fase única,,20,2019-01-26,,Tristán Suárez,Atlanta,2,2,,,,20 de Octubre,Tristán Suárez,,RSSSF,rsssf:arg2019:2251,,
 2018-19-0198,2018/19,Fase única,,20,2019-01-27,,Colegiales,Sportivo Acassuso,2,0,,,,Club Atlético Colegiales,Florida Oeste,,RSSSF,rsssf:arg2019:2253,,
 2018-19-0199,2018/19,Fase única,,20,2019-01-27,,Defensores Unidos,UAI Urquiza,1,1,,,,Gigante de Villa Fox,Zárate,,RSSSF,rsssf:arg2019:2254,,
@@ -11979,7 +11979,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-20-0151,2019/20,Apertura,,17,2019-12-08,,San Miguel (Argentina),Justo José de Urquiza,1,0,,,,Malvinas Argentinas,Los Polvorines,,RSSSF,rsssf:arg2020:2649,,
 2019-20-0152,2019/20,Apertura,,17,2019-12-08,,Comunicaciones (Argentina),Los Andes,1,0,,,,Alfredo Ramos,Agronomía,,RSSSF,rsssf:arg2020:2650,,
 2019-20-0153,2019/20,Apertura,,17,2019-12-09,,Talleres de Remedios de Escalada,Sacachispas (Argentina),0,0,,,,Talleres,Remedios de Escalada,,RSSSF,rsssf:arg2020:2652,,
-2019-20-0154,2019/20,Clausura,,1,2020-01-25,,Sportivo Acassuso,Flandria,1,1,,,,Armenia,Ingeniero Maschwitz,,RSSSF,rsssf:arg2020:2680,,"abandones a 0-1 in 75m, remaining time on Feb 25; suspenso em 25/01/2020 (aos 75') e completado em 25/02/2020"
+2019-20-0154,2019/20,Clausura,,1,2020-01-25,,Sportivo Acassuso,Flandria,1,1,,,,Armenia,Ingeniero Maschwitz,,RSSSF,rsssf:arg2020:2680,,suspenso em 25/01/2020 (aos 75') e completado em 25/02/2020
 2019-20-0155,2019/20,Clausura,,1,2020-01-25,,Argentino de Quilmes,San Telmo,1,1,,,,Argentino de Quilmes,Quilmes,,RSSSF,rsssf:arg2020:2681,,
 2019-20-0156,2019/20,Clausura,,1,2020-01-25,,San Miguel (Argentina),Colegiales,0,0,,,,Malvinas Argentinas,Los Polvorines,,RSSSF,rsssf:arg2020:2682,,
 2019-20-0157,2019/20,Clausura,,1,2020-01-25,,Villa San Carlos,Los Andes,0,1,,,,Genacio Sálice,Berisso,,RSSSF,rsssf:arg2020:2683,,
@@ -12393,7 +12393,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0005,2022,Apertura,,1,2022-02-12,,Deportivo Merlo,Sportivo Acassuso,1,0,,,,José Manuel Moreno,Parque San Martín,,RSSSF,rsssf:arg2022:2273,,
 2022-0006,2022,Apertura,,1,2022-02-12,,Deportivo Armenio,Ituzaingó,1,0,,,,Armenia,Ingeniero Maschwitz,,RSSSF,rsssf:arg2022:2274,,
 2022-0007,2022,Apertura,,1,2022-02-13,,Defensores Unidos,Justo José de Urquiza,1,1,,,,"Mario ""El León"" Losinno",Zárate,,RSSSF,rsssf:arg2022:2276,,
-2022-0008,2022,Apertura,,1,2022-02-13,,Talleres de Remedios de Escalada,Argentino de Quilmes,2,2,,,,Pablo Comelli,Remedios de Escalada,,RSSSF,rsssf:arg2022:2277,,"abandoned at 1-2 in 45m HT, remaining time on 14 Feb; suspenso em 13/02/2022 (aos 45') e completado em 14/02/2022"
+2022-0008,2022,Apertura,,1,2022-02-13,,Talleres de Remedios de Escalada,Argentino de Quilmes,2,2,,,,Pablo Comelli,Remedios de Escalada,,RSSSF,rsssf:arg2022:2277,,suspenso em 13/02/2022 (aos 45') e completado em 14/02/2022
 2022-0009,2022,Apertura,,2,2022-02-18,,Sportivo Acassuso,Colegiales,2,1,,,,Armenia,Ingeniero Maschwitz,,RSSSF,rsssf:arg2022:2280,,
 2022-0010,2022,Apertura,,2,2022-02-19,,Justo José de Urquiza,Talleres de Remedios de Escalada,1,3,,,,Ramón Roque Martín,El Libertador,,RSSSF,rsssf:arg2022:2282,,
 2022-0011,2022,Apertura,,2,2022-02-19,,Argentino de Quilmes,Deportivo Merlo,0,0,,,,Argentino de Quilmes,Quilmes,,RSSSF,rsssf:arg2022:2283,,

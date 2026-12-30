@@ -130,7 +130,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 | 1997/98 | 32 | 718 (718) | 2002 | 0 | 6 / 0 | Talleres | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1998/99 | 33 | 570 (570) | 1493 | 4 | 0 / 2 | Instituto | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1999/00 | 34 | 577 (577) | 1484 | 1460 | 1 / 1 | Huracán | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2000/01 | 30 | 460 (460) | 1143 | 1110 | 1 / 2 | Banfield | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2000/01 | 30 | 460 (460) | 1143 | 1113 | 1 / 2 | Banfield | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2001/02 | 25 | 486 (486) | 1323 | 1293 | 2 / 3 | Olimpo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2002/03 | 20 | 386 (386) | 960 | 948 | 0 / 3 | Atlético Rafaela | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003/04 | 20 | 389 (390) | 972 | 935 | 0 / 3 | Instituto | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -1347,7 +1347,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-00:1243: Godoy Cruz tabela [30, 11, 7, 12, 42, 37] jogos [30, 12, 7, 11, 42, 36] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-00:1243: Gimnasia y Tiro tabela [30, 11, 7, 12, 41, 42] jogos [30, 11, 7, 12, 41, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-00:1243: San Martín de Tucumán tabela [30, 6, 10, 14, 25, 46] jogos [30, 6, 10, 14, 24, 46] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- decidido fora de campo — Deportivo Español Huracán (1999-08-14): awarded 1-0 because of ineligible player
+- decidido fora de campo — Deportivo Español Huracán (1999-08-14): awarded 1-0 because of ineligible player Héctor González; originally 1-5
 - abandonado/suspenso, sem valer — Quilmes Nueva Chicago (1999-11-06): abandoned because of incidents
 
 ### 2000/01
@@ -1356,7 +1356,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-01:1208: San Martín de Tucumán tabela [32, 9, 5, 18, 35, 42] jogos [32, 9, 5, 18, 36, 42] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - abandonado/suspenso, sem valer — Platense All Boys (2001-03-11): Abandoned before beginning because of incidents
 - abandonado/suspenso, sem valer — Villa Mitre Gimnasia de Jujuy (2000-12-03): Abandoned 1-0 at 77' because of incidents
-- decidido fora de campo — General Paz Juniors Gimnasia de Concepción del Uruguay (2000-12-03): Abandoned 2-4 at 85' because of incidents; Britos, Ríos - Britos (o.g), Leguizamón, Grelak (pen), Vendakis]    Awarded 0-4
+- decidido fora de campo — General Paz Juniors Gimnasia de Concepción del Uruguay (2000-12-03): Abandoned 2-4 at 85' because of incidents; Awarded 0-4
 - abandonado/suspenso, sem valer — San Martín de Mendoza Platense (2001-04-29): Abandoned 1-0 at 45' - Referee has injured and Platense left the playground
 
 ### 2001/02

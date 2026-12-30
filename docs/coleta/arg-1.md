@@ -108,7 +108,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 | 1966 | 20 | 380 (380) | 888 | 0 | 2 / 0 | Racing Club | RSSSF (arg66) |
 | 1967 Metropolitano | 22 | 245 (245) | 606 | 3 | 5 / 0 | Estudiantes | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1967 Nacional | 16 | 120 (120) | 342 | 4 | 1 / 0 | Independiente | RSSSF (arg67) |
-| 1968 Metropolitano | 22 | 246 (246) | 585 | 3 | 4 / 1 | San Lorenzo | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1968 Metropolitano | 22 | 245 (245) | 585 | 3 | 5 / 0 | San Lorenzo | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1968 Nacional | 16 | 123 (123) | 364 | 6 | 2 / 0 | Vélez Sarsfield | RSSSF (arg68) |
 | 1969 Metropolitano | 22 | 247 (247) | 636 | 5 | 5 / 0 | Chacarita Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1969 Nacional | 18 | 155 (155) | 467 | 4 | 2 / 0 | Boca Juniors | RSSSF (arg69) |
@@ -124,7 +124,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 | 1974 Nacional | 36 | 354 (354) | 1052 | 5 | 5 / 0 | San Lorenzo | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1975 Metropolitano | 20 | 380 (380) | 1168 | 1 | 1 / 0 | River Plate | RSSSF (arg75) |
 | 1975 Nacional | 32 | 285 (285) | 917 | 3 | 5 / 0 | River Plate | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1976 Metropolitano | 22 | 355 (355) | 999 | 996 | 4 / 0 | Boca Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1976 Metropolitano | 22 | 353 (353) | 999 | 996 | 4 / 0 | Boca Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1976 Nacional | 34 | 300 (300) | 818 | 817 | 4 / 0 | Boca Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1977 Metropolitano | 23 | 513 (507) | 1349 | 1297 | 1 / 0 | River Plate | RSSSF (arg77) |
 | 1977 Nacional | 32 | 230 (230) | 674 | 674 | 4 / 0 | Independiente | calculada (fase alcançada, pontos, saldo, gols pró) |
@@ -937,21 +937,19 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 - classificação com os números das tabelas dos grupos (com os pontos dados por W.O.: Tigre x Lanús, Defensores x Barracas Central, Quilmes x Sportivo Barracas) mais os desempates, o 3º lugar e a final (AR-020)
 - Muitos clubes com 2 jogos em 22/12/1929 e 29/12/1929: são os W.O. das desistências ("[Dec 22]" antes de cada um, na página); fica a data da fonte (AR-023).
-- tabela publicada x jogos — arg29:16: Lanús tabela [17, 8, 8, 1, 31, 17] jogos [16, 7, 8, 1, 31, 16] — a diferença vem de Tigre x Lanús (1929-12-29), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg29:16: San Fernando tabela [17, 6, 5, 6, 31, 20] jogos [16, 6, 5, 5, 31, 20] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — arg29:16: El Porvenir tabela [17, 7, 3, 7, 19, 26] jogos [16, 6, 3, 7, 19, 26] — a diferença vem de Estudiantes x El Porvenir (1929-09-15), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg29:16: Estudiantes tabela [17, 7, 2, 8, 32, 20] jogos [15, 7, 2, 6, 32, 20] — a diferença vem de Estudiantes x El Porvenir (1929-09-15), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg29:16: Tigre tabela [17, 5, 5, 7, 28, 23] jogos [16, 5, 5, 6, 27, 23] — a diferença vem de Tigre x Lanús (1929-12-29), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg29:16: Estudiantes tabela [17, 7, 2, 8, 32, 20] jogos [16, 7, 2, 7, 32, 20] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — arg29:16: Banfield tabela [17, 5, 4, 8, 18, 23] jogos [16, 5, 4, 7, 18, 23] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — arg29:16: San Isidro tabela [17, 3, 3, 11, 14, 36] jogos [16, 3, 3, 10, 14, 36] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — arg29:43: Barracas Central tabela [16, 7, 1, 8, 16, 30] jogos [15, 6, 1, 8, 15, 29] — a diferença vem de Defensores de Belgrano x Barracas Central (1929-08-25), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg29:43: Defensores de Belgrano tabela [16, 4, 4, 8, 12, 18] jogos [15, 4, 4, 7, 11, 17] — a diferença vem de Excursionistas x Defensores de Belgrano (1929-12-29), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg29:43: Excursionistas tabela [16, 5, 2, 9, 20, 33] jogos [15, 5, 2, 8, 20, 33] — a diferença vem de Excursionistas x Defensores de Belgrano (1929-12-29), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — arg29:43: Excursionistas tabela [16, 5, 2, 9, 20, 33] jogos [15, 5, 2, 8, 20, 33] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — arg29:43: Ferro Carril Oeste tabela [16, 2, 6, 8, 23, 25] jogos [15, 2, 6, 7, 23, 25] — faltam 1 jogo(s) do clube na página
+- corrigido — Estudiantes x El Porvenir (1929-09-15): abandonado com 0-0 aos 75', o Estudiantes perdeu os pontos: a tabela da página dá a vitória ao El Porvenir (17 J, 7 V, 19-26; sem o jogo, 16 J, 6 V) (RC5-407)
+- corrigido — Tigre x Lanús (1929-12-29): abandonado com 1-0 aos 54', o Tigre perdeu os pontos: a tabela da página dá a vitória ao Lanús (17 J, 8 V, 31-17) e a derrota ao Tigre (5-5-7, 28-23), com os gols do campo (RC5-407)
+- corrigido — Defensores de Belgrano x Barracas Central (1929-08-25): abandonado com 1-1 aos 70', o Defensores de Belgrano perdeu os pontos: a tabela da página dá a vitória ao Barracas Central (16 J, 7 V, 16-30) e a derrota ao Defensores (4-4-8, 12-18), com os gols do campo (RC5-407)
 - 3º pela lista oficial: River Plate (a tabela o punha em 4º)
 - W.O./pontos para o visitante — Huracán Racing Club (1929-12-22): Huracán withdrew
 - W.O./pontos para o visitante — Platense Almagro (1929-12-22): Platense withdrew
-- decidido fora de campo — Estudiantes El Porvenir (1929-09-15): abandoned at 0-0 in 75', Estudiantes LP lost points
+- W.O./pontos para o visitante — Estudiantes El Porvenir (1929-09-15): abandoned at 0-0 in 75', Estudiantes LP lost points
 - W.O./pontos para o visitante — Estudiantes Gimnasia La Plata (1929-12-29): Estudiantes LP withdrew
 - W.O./pontos para o mandante — Banfield Huracán (1929-12-22): Huracán withdrew
 - W.O./pontos para o mandante — Estudiantes de Buenos Aires Huracán (1929-12-22): Huracán withdrew
@@ -964,7 +962,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - W.O./pontos para o mandante — El Porvenir Atlanta (1929-12-29): Atlanta forfeited
 - W.O./pontos para o mandante — Racing Club Estudiantes (1929-12-29): Estudiantes forfeited
 - W.O./pontos para o mandante — Talleres de Remedios de Escalada San Fernando (1929-12-29): San Fernando withdrew
-- decidido fora de campo — Tigre Lanús (1929-12-29): abandoned at 1-0 in 54'; Tigre lost points
+- W.O./pontos para o visitante — Tigre Lanús (1929-12-29): abandoned at 1-0 in 54'; Tigre lost points
 - W.O./pontos para o mandante — El Porvenir Huracán (1929-12-22): Huracán withdrew
 - W.O./pontos para o mandante — River Plate Platense (1929-12-22): Platense withdrew
 - W.O./pontos para o visitante — Atlanta Banfield (1929-12-29): Atlanta withdrew
@@ -977,7 +975,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - W.O./pontos para o mandante — Sportivo Palermo Sportivo Buenos Aires (1929-12-22): Sportivo Buenos Aires withdrew
 - W.O./pontos para o visitante — Excursionistas Defensores de Belgrano (1929-12-29): Excursionistas withdrew
 - W.O./pontos para o mandante — Chacarita Juniors Argentino de Lomas (1930-01-19): Argentino de Banfield forfeited
-- decidido fora de campo — Defensores de Belgrano Barracas Central (1929-08-25): abandoned at 1-1 in 70'; Defensores de Belgrano lost points
+- W.O./pontos para o visitante — Defensores de Belgrano Barracas Central (1929-08-25): abandoned at 1-1 in 70'; Defensores de Belgrano lost points
 - W.O./pontos para o visitante — Sportivo Barracas Chacarita Juniors (1930-01-03): Sportivo Barracas was suspended
 - W.O./pontos para o visitante — Sportivo Palermo Quilmes (1929-12-01): Sportivo Palermo forfeited
 - W.O./pontos para o mandante — Barracas Central Argentino de Quilmes (1929-12-22): Argentino de Quilmes forfeited
@@ -1508,10 +1506,9 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 ### 1968 Metropolitano
 
-- tabela publicada x jogos — arg68:17: Lanús tabela [22, 9, 6, 7, 20, 23] jogos [22, 9, 6, 7, 20, 21] — a diferença vem de Newell's Old Boys x Lanús (1968-06-16), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arg68:17: Newell's Old Boys tabela [22, 6, 8, 8, 26, 22] jogos [22, 6, 8, 8, 24, 22] — a diferença vem de Newell's Old Boys x Lanús (1968-06-16), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- decidido fora de campo — Newell's Old Boys Lanús (1968-06-16): originally 2-0, Newell's fielded 1 ineligible player
-- W.O./pontos para o visitante — Newell's Old Boys Lanús (1968-07-19): awarded
+- corrigido — Newell's Old Boys x Lanús (1968-06-16): Newell's 2-0 Lanús em campo, jogador irregular: pontos para o Lanús; a tabela conta a vitória do Lanús com os gols do campo (Newell's 26-22, Lanús 20-23) (RC5-407)
+- corrigido — Newell's Old Boys x Lanús (1968-07-19): a decisão ("lp-wp [awarded]", 19/07) do Newell's x Lanús de 16/06, que fica na linha do jogo (RC5-407)
+- W.O./pontos para o visitante — Newell's Old Boys Lanús (1968-06-16): originally 2-0, Newell's fielded 1 ineligible player
 
 ### 1968 Nacional
 
@@ -1595,6 +1592,10 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 ### 1976 Metropolitano
 
+- corrigido — Atlanta x Estudiantes (1976-02-18): Atlanta 0-1 Estudiantes em campo; o resultado que valeu é 1-0 para o Atlanta (a linha "[awarded]" de 26/02, que a tabela conta) (RC5-407)
+- corrigido — Atlanta x Estudiantes (1976-02-26): a decisão ("1-0 [awarded]", 26/02) do Atlanta x Estudiantes de 18/02, que fica na linha do jogo (RC5-407)
+- corrigido — Ferro Carril Oeste x Vélez Sarsfield (1976-02-15): Ferro 2-2 Vélez em campo; o resultado que valeu é 2-0 para o Ferro (a linha "[awarded]" de 04/03, que a tabela conta) (RC5-407)
+- corrigido — Ferro Carril Oeste x Vélez Sarsfield (1976-03-04): a decisão ("2-0 [awarded]", 04/03) do Ferro x Vélez de 15/02, que fica na linha do jogo (RC5-407)
 - decidido fora de campo — Atlanta Estudiantes (1976-02-18): originally 0-1
 - decidido fora de campo — Ferro Carril Oeste Vélez Sarsfield (1976-02-15): originally 2-2
 
@@ -1984,7 +1985,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 - ogol: 190 jogos casados (edição 5441 do ogol, 190 jogos)
 - ESPN: 82 jogos casados
-- decidido fora de campo — Huracán Los Andes (2001-03-04): Abandoned 2-1 at 76' because of incidents Moner, Gabrich - Pieters]        Awarded 2-0
+- decidido fora de campo — Huracán Los Andes (2001-03-04): Abandoned 2-1 at 76' because of incidents Awarded 2-0
 
 ### 2001/02 Apertura
 
@@ -2076,7 +2077,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - tabela publicada x jogos — arg05:537: Boca Juniors tabela [19, 6, 4, 9, 26, 30] jogos [19, 7, 4, 8, 27, 29] — a diferença vem de Almagro x Boca Juniors (2005-07-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg05:537: Almagro tabela [19, 3, 4, 12, 22, 44] jogos [19, 3, 4, 12, 24, 45] — a diferença vem de Almagro x Boca Juniors (2005-07-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - linha lida como jogo e descartada (clube não reconhecido): arg05:1044 «Boca and x loss to Almagro]»
-- abandonado/suspenso, sem valer — Banfield Instituto (2005-02-11): abandoned at 0-0 in 78'
+- abandonado/suspenso, sem valer — Banfield Instituto (2005-02-11): abandoned at 0-0 in 78' due to light failure
 - decidido fora de campo — Almagro Boca Juniors (2005-07-03): abandoned at 3-2 due to pitch Lucas Sparapani 2, Fabio Nieto 58, 60;            invasion; awarded 2-3 loss to
 
 ### 2005/06 Apertura
@@ -2088,7 +2089,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 - ogol: 171 jogos casados (edição 1232 do ogol, 190 jogos)
 - ESPN: 190 jogos casados
-- decidido fora de campo — Colón Vélez Sarsfield (2006-03-18): abandoned at 1-3 in 90'; Germán Denis; Lucas Castromán (2), Rolando Zárate]      awarded 0-3
+- decidido fora de campo — Colón Vélez Sarsfield (2006-03-18): abandoned at 1-3 in 90'; awarded 0-3
 - abandonado/suspenso, sem valer — Independiente Banfield (2006-03-26): abandoned at 1-2 in 80'
 - decidido fora de campo — Vélez Sarsfield Boca Juniors (2006-04-23): awarded 0-3; abandoned
 - decidido fora de campo — Quilmes River Plate (2006-05-14): awarded 0-3; abandoned
@@ -2113,27 +2114,27 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 - ogol: 170 jogos casados (edição 1589 do ogol, 190 jogos)
 - ESPN: 189 jogos casados
-- abandonado/suspenso, sem valer — Gimnasia La Plata Colón (2007-09-12): abandoned at 0-0 in 23'
+- abandonado/suspenso, sem valer — Gimnasia La Plata Colón (2007-09-12): abandoned at 0-0 in 23' due to rain
 
 ### 2007/08 Clausura
 
 - ogol: 171 jogos casados (edição 1820 do ogol, 194 jogos)
 - ESPN: 190 jogos casados
 - abandonado/suspenso, sem valer — River Plate San Martín de San Juan (2008-03-02): abandoned at 3-2
-- decidido fora de campo — Racing Club Estudiantes (2008-03-22): awarded 0-2; abandoned at 1-2
+- decidido fora de campo — Racing Club Estudiantes (2008-03-22): awarded 0-2; abandoned at 1-2 in 77' due to crowd trouble
 
 ### 2008/09 Apertura
 
 - ogol: 170 jogos casados (edição 2304 do ogol, 193 jogos)
 - ESPN: 193 jogos casados
 - vice pela lista oficial: Tigre (a tabela o punha em 3º)
-- abandonado/suspenso, sem valer — Huracán San Lorenzo (2008-11-29): abandoned at 1-0 in 16'
+- abandonado/suspenso, sem valer — Huracán San Lorenzo (2008-11-29): abandoned at 1-0 in 16' due to rain
 
 ### 2008/09 Clausura
 
 - ogol: 171 jogos casados (edição 4924 do ogol, 190 jogos)
 - ESPN: 190 jogos casados
-- abandonado/suspenso, sem valer — Godoy Cruz San Martín de Tucumán (2009-03-05): abandoned at 1-1 in 61'
+- abandonado/suspenso, sem valer — Godoy Cruz San Martín de Tucumán (2009-03-05): abandoned at 1-1 in 61' due to crowd trouble
 
 ### 2009/10 Apertura
 
@@ -2145,9 +2146,9 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - ogol: 189 jogos casados (edição 12955 do ogol, 190 jogos)
 - ESPN: 190 jogos casados
 - abandonado/suspenso, sem valer — Banfield Argentinos Juniors (2010-02-03): abandoned at 0-0
-- abandonado/suspenso, sem valer — Argentinos Juniors Newell's Old Boys (2010-02-15): abandoned at 0-0 in 66'
-- abandonado/suspenso, sem valer — Boca Juniors River Plate (2010-03-21): abandoned at 0-0 in 10'
-- abandonado/suspenso, sem valer — Atlético Tucumán Racing Club (2010-04-02): abandoned at 0-0 in 22'
+- abandonado/suspenso, sem valer — Argentinos Juniors Newell's Old Boys (2010-02-15): abandoned at 0-0 in 66' due to rain
+- abandonado/suspenso, sem valer — Boca Juniors River Plate (2010-03-21): abandoned at 0-0 in 10' due to rain
+- abandonado/suspenso, sem valer — Atlético Tucumán Racing Club (2010-04-02): abandoned at 0-0 in 22' due to rain
 
 ### 2010/11 Apertura
 

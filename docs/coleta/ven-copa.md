@@ -55,8 +55,8 @@ Gerado por coleta/comum-sulamerica/copa_rsssf.py (configuração em coleta/ven-c
 | 1993 | 0 | Fase de grupos, Fase final (pontos corridos) | Caracas FC | Minervén | Caracas | 0 de 0 |
 | 1994 | 62 | Fase de grupos | Caracas FC | Trujillanos | Caracas | 0 de 155 |
 | 1995 | 146 | Fase de grupos, Final | Universidad de Los Andes | Caracas FC | Universidad de Los Andes | 0 de 422 |
-| 2007 | 55 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Final | Aragua FC | Unión Atlético Maracaibo | Aragua | 107 de 150 |
-| 2008 | 63 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Final | Deportivo Anzoátegui | Estudiantes de Mérida | Deportivo Anzoátegui | 110 de 147 |
+| 2007 | 55 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Final | Aragua FC | Unión Atlético Maracaibo | Aragua | 113 de 150 |
+| 2008 | 63 | Primeira fase, Segunda fase, Terceira fase, Quartas de final, Semifinal, Final | Deportivo Anzoátegui | Estudiantes de Mérida | Deportivo Anzoátegui | 120 de 147 |
 | 2009 | 61 | Primeira fase, Segunda fase, Oitavas de final, Quartas de final, Semifinal, Final | Caracas FC | Trujillanos | Caracas | 0 de 164 |
 | 2010 | 62 | Primeira fase, Segunda fase, Oitavas de final, Quartas de final, Semifinal, Final | Trujillanos | Zamora FC | Trujillanos | 0 de 152 |
 | 2011 | 58 | Primeira fase, Oitavas de final, Quartas de final, Semifinal, Final | Mineros de Guayana | Trujillanos | Mineros de Guayana | 0 de 156 |

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 4884 (4868 com placar); **gols:** 12149; **gols com autor:** 1530 (13%); **cartões:** 0.
 - **Clubes:** 78; **artilheiros:** 8 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 30 edições; **tabelas publicadas guardadas para conferência:** 678 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 2ª divisão paraguaia de 1910 a 2026, com o torneio de cada época: Segunda División (1910-1917 e 1951-1963), División Intermedia (1918-1950), Primera División de Ascenso (1964-1996, a Primera B da RSSSF) e a División Intermedia de hoje (1997 em diante). Uma edição por título da lista da RSSSF. Jogos de 2000 a 2026 (2017 parcial; 2020 cancelado) e só as fases finais de 1994, 1998 e 1999; os outros anos com o campeão e o vice (e a tabela de 1981).
 
 ## 2. Edições, fontes e regras
@@ -547,7 +547,6 @@ o banco.
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/par-2.md`):
 
 - PAR2-020 (baixa) C placares e datas a conferir (uma fonte só) — 2012; 2013; 2014; 2015; 2025: Soccerway: 3-0, 1-1, 5-1, 2-0; 0-2; 2-1, 2-1; 3-0, 2-1, 2-0; transfermarkt 2025-06-25. As tabelas da Wikipédia batem com o placar do pacote nesses jogos (salvo os casos de 1 gol de 2012 já explicados). | SUGESTÃO: manter
-- RC5-404 (media) C datas (D-228) — 2011: A página dá a rodada como '(19 y 20 de marzo)', mas cada jogo tem a coluna 'Día' ('Sab'/'Dom', com rowspan): o dia de cada jogo está na própria página (data/coleta/par-2/wikipedia/es_2011-anexo.txt l.11-30); a coleta fez
 
 ## 10. Arquivos e comandos
 

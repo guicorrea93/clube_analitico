@@ -72,41 +72,43 @@ SOBRAS_DO_JOGO_DE_CIMA = {   # observação inteira que é o fim da nota do jogo
     "security]", "Alto Perú fielded ineligible player]", "continued due to irrelevance;",
 }
 TRADUZ_OBS: list[tuple[str, str]] = [
-    # notas cortadas (completadas pela página)
-    (r"awarded (\d+)-(\d+) to (.+?) since Parque$",   # uru98, linhas 1206-1207 e 1211-1212
+    # notas cortadas (completadas pela página). RC5-465 (30/12/2026): o leitor comum (rsssf_sul.nota_em_coluna) agora
+    # junta a nota da coluna da direita ao jogo que a abriu: o fim que vem junto ("... for failing to pay debts]") é
+    # engolido pela troca, que já tem o texto inteiro
+    (r"awarded (\d+)-(\d+) to (.+?) since Parque(?:\s.*)?$",   # uru98, linhas 1206-1207 e 1211-1212
      r"placar dado \1-\2 ao \3: o Parque del Plata não pagou a taxa de inscrição a tempo"),
-    (r"awarded (\d+)-(\d+), Platense did not play due to$",   # uru3-99, linhas 140-142 (e 145, 160, 189)
+    (r"awarded (\d+)-(\d+), Platense did not play due to(?:\s.*)?$",   # uru3-99, linhas 140-142 (e 145, 160, 189)
      r"placar dado \1-\2: o Platense não jogou por não ter pago uma dívida de 2.000 dólares por incidentes em rodadas anteriores"),
-    (r"finished 0-2; points awarded to Colon \(goals 0-2\)",   # uru3-00, linhas 140-141
+    (r"finished 0-2; points awarded to Colon \(goals 0-2\)(?: as .*)?",   # uru3-00, linhas 140-141
      "terminou 0-2; pontos para o Colón (gols 0-2), porque Carlos López (Platense) não tinha condição de jogo"),
-    (r"awarded 4-0; abandoned at half-time at$",   # uru3-01, linhas 161-163
+    (r"awarded 4-0; abandoned at half-time at(?:\s.*)?$",   # uru3-01, linhas 161-163
      "placar dado 4-0; abandonado no intervalo, com 4-0, por tumulto da torcida do Platense"),
     (r"on Oct 6 abandoned at 0-0 in 22' due to storm", "em 6/10, abandonado com 0-0 aos 22 min por causa de temporal"),
-    (r"awarded (\d+)-(\d+), Parque del$", r"placar dado \1-\2 (o Parque del Plata não compareceu)"),   # uru3-06, 104-105
-    (r"abandoned at 0-2 in 82' due$",   # uru3-09, linhas 130-132
+    (r"awarded (\d+)-(\d+), Parque del(?:\s.*)?$", r"placar dado \1-\2 (o Parque del Plata não compareceu)"),   # uru3-06, 104-105
+    (r"abandoned at 0-2 in 82' due(?:\s.*)?$",   # uru3-09, linhas 130-132
      "abandonado com 0-2 aos 82 min por lesão de um jogador do Parque del Plata; o resultado ficou"),
-    (r"abandoned at 0-8 in 70'; Mar de$",   # uru3-09, linhas 210-211
+    (r"abandoned at 0-8 in 70'; Mar de(?:\s.*)?$",   # uru3-09, linhas 210-211
      "abandonado com 0-8 aos 70 min: o Mar de Fondo saiu de campo; o resultado ficou"),
-    (r"awarded (\d+)-(\d+); Basáñez suspended$",   # uru3-09, linhas 294-295 (e as 9 seguintes)
+    (r"awarded (\d+)-(\d+); Basáñez suspended(?:\s.*)?$",   # uru3-09, linhas 294-295 (e as 9 seguintes)
      r"placar dado \1-\2: o Basáñez estava suspenso por dívidas"),
-    (r"abandoned at 3-2 in 82'; result$", "abandonado com 3-2 aos 82 min; o resultado ficou"),   # uru3-09, 377-378
-    (r"awarded 3-1; originally 1-1,$",   # uru3-09, linhas 380-381
+    (r"abandoned at 3-2 in 82'; result(?:\s.*)?$", "abandonado com 3-2 aos 82 min; o resultado ficou"),   # uru3-09, 377-378
+    (r"awarded 3-1; originally 1-1,(?:\s.*)?$",   # uru3-09, linhas 380-381
      "placar dado 3-1 (em campo 1-1): o Platense escalou jogadores irregulares"),
-    (r"awarded 4-7; originally 4-4; .*Platense used suspended players$",   # uru2010, linhas 1716-1718
+    (r"awarded 4-7; originally 4-4; .*Platense used suspended players(?:\s.*)?$",   # uru2010, linhas 1716-1718
      "placar dado 4-7 (em campo 4-4): o Platense escalou jogador suspenso (Fabio Silvera)"),
-    (r"abandoned at 3-0 in 63'$",   # uru2010 (2010/11), linhas 1788-1790
+    (r"abandoned at 3-0 in 63'(?:\s.*)?$",   # uru2010 (2010/11), linhas 1788-1790
      "abandonado com 3-0 aos 63 min por agressão ao árbitro; o resultado ficou"),
-    (r"awarded 2-2 win to Potencia due to ineligibly$",   # uru2016, linhas 1473-1474
+    (r"awarded 2-2 win to Potencia due to ineligibly(?:\s.*)?$",   # uru2016, linhas 1473-1474
      "o Alto Perú escalou jogador irregular; os gols do jogo ficam"),
-    (r"awarded 3-0; Huracán Buceo suspended for$",   # uru2018, linhas 1621-1622
+    (r"awarded 3-0; Huracán Buceo suspended for(?:\s.*)?$",   # uru2018, linhas 1621-1622
      "placar dado 3-0: o Huracán Buceo estava suspenso por não pagar as taxas"),
-    (r"abandoned at 1-1 in 90\+3' due to incidents;$",   # uru2019, linhas 1676-1677
+    (r"abandoned at 1-1 in 90\+3' due to incidents;(?:\s.*)?$",   # uru2019, linhas 1676-1677
      "abandonado com 1-1 aos 90+3 min por incidentes; o resultado ficou"),
-    (r"abandoned at 0-0 in 68' due to insufficient$",   # uru2023, linhas 2092-2093
+    (r"abandoned at 0-0 in 68' due to insufficient(?:\s.*)?$",   # uru2023, linhas 2092-2093
      "abandonado com 0-0 aos 68 min por falta de segurança"),
-    (r"awarded 0-0 win to Sud América; originally 0-0,$",   # uru2025, linhas 1943-1944
+    (r"awarded 0-0 win to Sud América; originally 0-0,(?:\s.*)?$",   # uru2025, linhas 1943-1944
      "o Alto Perú escalou jogador irregular"),
-    (r"awarded 0-0 win to Alto Perú; Cooper$", "o Cooper não pagou as taxas"),   # uru2026, linhas 2012-2013
+    (r"awarded 0-0 win to Alto Perú; Cooper(?:\s.*)?$", "o Cooper não pagou as taxas"),   # uru2026, linhas 2012-2013
     # o que se repete
     (r"\baet, (\d+)-(\d+) pen\b", r"com prorrogação; pênaltis \1-\2"),
     (r"\b(\d+)-(\d+) pen \(no extra time(?: played)?\)", r"pênaltis \1-\2 (sem prorrogação)"),

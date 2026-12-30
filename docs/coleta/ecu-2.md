@@ -318,7 +318,7 @@ Gerado por `python coleta/ecu-2/importar.py`. Pacote em `data/coleta/ecu-2/pacot
 - tabela publicada x jogos — ecua02:495: Deportivo Saquisilí tabela [36, 13, 9, 14, 52, 56] jogos [35, 13, 9, 13, 52, 53] — faltam 1 jogo(s) do clube na página
 - tabela publicada x jogos — ecua02:495: UD Juvenil tabela [36, 9, 11, 16, 41, 53] jogos [36, 9, 10, 17, 40, 53] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - rebaixados: LDU de Portoviejo (fontes: RSSSF)
-- decidido fora de campo — Esmeraldas Petrolero UD Juvenil (2002-09-21): awarded 0-2 as Esmeraldas are
+- decidido fora de campo — Esmeraldas Petrolero UD Juvenil (2002-09-21): awarded 0-2 as Esmeraldas are suspended due to debts to other Ecuadorian clubs
 
 ### 2003
 

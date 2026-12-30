@@ -161,9 +161,15 @@ def montar(e: Edicao, cps: dict[str, list[str]]) -> dict:
     fases = {j["fase"] for j in jogos}
     # campanha de cada clube (resultado oficial; W.O. vale vitória) e fase mais longe
     clubes = sorted({x for j in jogos for x in (j["m"], j["v"]) if x})
+    # RC5-469: sem os clubes que só jogam os desempates (uru-1 1997: o Progreso, da 2ª divisão, só no desempate do
+    # rebaixamento), como na col-2
+    clubes = sorted({x for j in jogos if not ordem_final.eh_desempate(j["fase"]) for x in (j["m"], j["v"]) if x}) or clubes
     if e.soma_de:   # tabela anual sem jogos próprios: os clubes são os da tabela
         clubes = sorted({r["clube"] for tb in p["tabelas"] for r in tb["linhas"] if r["clube"]})
-    calc = soma(jogos, set(clubes))
+    # RC5-469 (30/12/2026; o RC5-137 das outras ligas e o RC5-405 da par-1): os jogos das fases "Desempate ..." ficam fora
+    # dos números da campanha (plano de coleta, "Desempate fora da tabela"); a ordem entre os empatados continua decidida
+    # por eles (ordem_final.ordena_desempates). Antes, 22 linhas os somavam (1929: Boca e San Lorenzo 20 J, 17 sem eles)
+    calc = soma([j for j in jogos if not ordem_final.eh_desempate(j["fase"])], set(clubes))
     nivel: dict[str, int] = defaultdict(int)
     for j in jogos:
         for x in (j["m"], j["v"]):
@@ -286,6 +292,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                            "pts": r["pts"], "ajuste": r["pts"] - pts_calc if e.temporada != "1988/89" else 0,
                            "obs": r.get("obs", ""), "fonte": f"RSSSF ({pub['fonte']})"})
         # a ordem publicada vale; empates sem número herdam a posição de cima
+        # RC5-469: entre os empatados na tabela publicada, a ordem do desempate
+        ordem_final.ordena_desempates(linhas, p["jogos"], nivel, lambda r: r["pts"], pv)
         for c in sorted(set(clubes) - {r["clube"] for r in linhas} if e.temporada in FORA_DA_TABELA else ()):
             x = calc.get(c, [0] * 6)
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5], "pts": x[1] * pv + x[2],
@@ -299,7 +307,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
                     for r in tb["linhas"]:
                         if r["clube"] and (r["clube"] not in da_tabela or (r["j"] or 0) > (da_tabela[r["clube"]]["j"] or 0)):
                             da_tabela[r["clube"]] = r
-            outros = soma([j for j in p["jogos"] if j["fase"] != fase_tb], set(clubes))
+            outros = soma([j for j in p["jogos"] if j["fase"] != fase_tb and not ordem_final.eh_desempate(j["fase"])],
+                          set(clubes))   # RC5-469: sem os desempates (1929: Boca e San Lorenzo)
         for c in clubes:
             x = calc.get(c, [0] * 6)
             pts, fonte = x[1] * pv + x[2], "calculada (fase alcançada, pontos, saldo, gols pró)"
@@ -314,6 +323,7 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         # na fase alcançada vale a ordem da fase final de liga (a tabela dela); antes, os pontos da campanha toda
         fases_o = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, lambda f: f in MATA, pv)
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases_o, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
+        ordem_final.ordena_desempates(linhas, p["jogos"], nivel, lambda r: r["pts"], pv, fases_o)   # RC5-469
         # parte 3b do parecer de 23/12/2026 (ordem_final.ordem_rebaixamento, comum desde a parte 3a): quem jogou o grupo do
         # rebaixamento fica abaixo de quem não o jogou e, entre eles, na ordem da tabela publicada do grupo (antes, pelos
         # pontos da campanha: o San Telmo, rebaixado, acima do All Boys em 1976; o Platense, do grupo, acima do Huracán e do

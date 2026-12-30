@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 48, de 1944 a 2026; 21 sem jogos.
-- **Jogos:** 4295 (4280 com placar); **gols:** 11724; **gols com autor:** 2669 (23%); **cartões:** 0.
+- **Jogos:** 4295 (4281 com placar); **gols:** 11727; **gols com autor:** 2672 (23%); **cartões:** 0.
 - **Clubes:** 147; **artilheiros:** 7 edições com artilheiro (7 linhas, com empates).
 - **Classificação final:** 30 edições; **tabelas publicadas guardadas para conferência:** 682 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 2ª divisão venezuelana (Segunda División, hoje Liga FUTVE 2) de 1944 a 2026: a Segunda División amadora de 1944 e o título de 1962 (só o campeão), e a profissional desde 1979, uma edição por título da lista da RSSSF (1983, 1995/96 e 1999/00 sem torneio); 2025 e 2026 pela Wikipédia em espanhol. Times reservas dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos de 2000/01 em diante (2010/11 sem o Clausura; 2015, 2016, 2018, 2019, 2024 e 2025 só com as fases finais); antes, o campeão e o vice, com as tabelas de 1991/92 a 1993/94.
 
 ## 2. Edições, fontes e regras
@@ -404,12 +404,9 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Venezuela)";
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ven-2.md`):
 
-- VEN2-002 (alta) B classificação + C jogos (fase regular de 2026 incompleta) — 2026: Tabelas oficiais da fase regular (Liga FUTVE): Occidental Lara 32 21-7-4 56-24 70, Barquisimeto 32 16-8-8 56, Yaracuyanos 55, Ureña 48, Zamora B 46, El Vigía 44, Puerto Cabello B 34, Atl. Barinas 32, Real Frontera 15; Ce
-- VEN2-004 (alta) B rebaixados — 2005/06; 2008/09 a 2018: Wikipédia es (ficha 'Descendidos' e tabelas 'Descendidos a la Tercera División' da temporada seguinte; revisao/VEN2/descensos_wiki.txt) e a ausência na temporada seguinte do próprio pacote (revisao/VEN2/acesso_queda.txt)
 - VEN2-012 (media) C placares — 2020: Soccerway: 1-1, 2-0 e 2-1; a tabela do grupo A da própria es_2020 fecha com o Soccerway (Academia Rey 3-3-4 7-8, Angostura 1-5-4 6-9, UCV 10-4, Llaneros 14-8) e não com o pacote (3-2-5 5-8; 2-4-4 6-8; 9-4; 14-6); a mesma
 - VEN2-018 (baixa) B ordem das fases — 2001/02; 2005/06; 2007/08; 2010/11; 2017; 2023: Pelas datas: Apertura (ago-dez) antes do Clausura (jan-mai) e a final do Apertura (dez) antes do Clausura (revisao/VEN2/varredura_saida.txt, 'fase fora de ordem') | SUGESTÃO: ordenar as fases pela data do 1º jogo (Apertu
 - VEN2-020 (baixa) C mando — 2021: Soccerway: 20/10 AIFI 2-1 Real Frontera ('1/8-finals'), 28/08 Yaracuy 2-1 Llaneros, 16/10 Llaneros 1-2 Yaracuy: o mesmo resultado com o mando trocado; a Wikipédia (base do pacote) dá o outro mando; sem 3ª fonte | SUGESTÃ
-- RC5-403 (baixa) B tabelas publicadas com J diferente de V+E+D (família do VEN2-017) — 2011/12; 2014/15; 2016: Erros de digitação da Wikipédia: os pontos fecham com Mineros B 3-7-18, Atlético Venezuela 12-6-0 e El Vigía com 14 j | SUGESTÃO: corrigir pelo que fecha (pontos e saldo), com nota, como no VEN2-017; fonte: https://es.wi
 
 ## 10. Arquivos e comandos
 

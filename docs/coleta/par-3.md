@@ -399,7 +399,7 @@ Gerado por `python coleta/par-3/importar.py`. Pacote em `data/coleta/par-3/pacot
 - Silvio Pettirossi: as duas tabelas dão 23-16 de gols e os jogos somam 24-17 (um gol a mais de cada lado em algum jogo, sem nota).
 - tabela publicada x jogos — para2010:1273: Silvio Pettirossi tabela [18, 6, 9, 3, 23, 16] jogos [18, 6, 9, 3, 24, 17] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - rebaixados: Pilcomayo (fontes: Wikipédia e RSSSF)
-- abandonado/suspenso, sem valer — Cristóbal Colón de Ñemby Resistencia (2010-05-16): abandoned at 0-0 in 10' due
+- abandonado/suspenso, sem valer — Cristóbal Colón de Ñemby Resistencia (2010-05-16): abandoned at 0-0 in 10' due to rain
 
 ### 2011
 

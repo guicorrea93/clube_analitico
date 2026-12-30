@@ -8307,6 +8307,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2009-10-0185,Tacuarembó,Renzo Pozzi,59,,normal,ESPN
 2009-10-0185,Tacuarembó,Luis Machado,65,,normal,ESPN
 2009-10-0185,Tacuarembó,Vinicius,90,,normal,ESPN
+2009-10-0186,Cerrito,Alberto Acosta,66,,penalti,RSSSF
+2009-10-0186,Fénix,Gerardo Varela,32,,normal,RSSSF
+2009-10-0186,Fénix,Santiago Fosgt,88,,normal,RSSSF
 2009-10-0187,Peñarol,Néstor Moiraghi,45,,contra,ESPN
 2009-10-0187,Peñarol,Gastón Ramírez,59,,normal,ESPN
 2009-10-0187,Rampla Juniors,Alfredo Guevara,66,,normal,ESPN
@@ -12593,7 +12596,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2016-0070,Danubio,Juan Manuel Olivera,58,,normal,RSSSF
 2016-0070,River Plate de Montevideo,Alexander Rosso,21,,normal,RSSSF
 2016-0071,Defensor Sporting,Maximiliano Gómez,33,,penalti,RSSSF
-2016-0072,Rampla Juniors,Kevin Gissi 39] result stood,,,normal,RSSSF
+2016-0072,Rampla Juniors,Kevin Gissi,39,,normal,RSSSF
 2016-0073,Defensor Sporting,Facundo Castro,90,2,normal,RSSSF
 2016-0074,Fénix,Matías Mirabaje,17,,normal,RSSSF
 2016-0075,Boston River,Pablo Ceppelini,29,,normal,RSSSF
@@ -17710,6 +17713,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2024-0012,Peñarol,Leonel Exequiel Sequeira,29,,normal,RSSSF
 2024-0014,Liverpool de Montevideo,Luciano Rodríguez Rosales,45,1,normal,RSSSF
 2024-0014,Nacional,Osinachi Christian Ebere,64,,normal,RSSSF
+2024-0015,Defensor Sporting,Raúl Octavio Rivero Falero,19,,normal,RSSSF
+2024-0015,Defensor Sporting,Raúl Octavio Rivero Falero,46,,normal,RSSSF
+2024-0015,Defensor Sporting,Guillermo De Los Santos Viana,51,,normal,RSSSF
+2024-0015,Defensor Sporting,Ánderson Duarte Da Silva,56,,normal,RSSSF
+2024-0015,Defensor Sporting,Agustín Soria Silvera,74,,normal,RSSSF
 2024-0016,Progreso,Franco López Taborda,21,,normal,RSSSF
 2024-0016,Progreso,Franco López Taborda,54,,normal,RSSSF
 2024-0016,Progreso,Andrés Madruga Del Puerto,27,,contra,RSSSF
@@ -18620,6 +18628,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2025-0101,Boston River,Gustavo Viera Moreira,88,,normal,RSSSF
 2025-0102,Liverpool de Montevideo,Abel Hernández Platero,16,,normal,RSSSF
 2025-0102,Liverpool de Montevideo,Renzo Machado Pertusso,90,6,penalti,RSSSF
+2025-0103,Peñarol,Lucas Hernández Perdomo,10,,normal,RSSSF
+2025-0103,Peñarol,Maximiliano Silvera Cabo,38,,normal,RSSSF
+2025-0103,Peñarol,Miguel David Terans Pérez,56,,penalti,RSSSF
+2025-0103,Cerro,Álex Sebastián Camacho,58,,normal,RSSSF
 2025-0104,Racing de Montevideo,Mateo Valentín Cáceres,77,,normal,RSSSF
 2025-0104,Cerro Largo,Leandro Otormín Fumero,71,,penalti,RSSSF
 2025-0105,Boston River,Agustín Albarracín Basil,26,,normal,RSSSF

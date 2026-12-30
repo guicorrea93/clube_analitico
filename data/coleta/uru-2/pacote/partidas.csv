@@ -2877,8 +2877,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-0101,1997,Primeira fase,,17,1997-09-27,,Bella Vista,Basáñez,1,0,,,,,,,RSSSF,rsssf:uru97:562,,
 1997-0102,1997,Primeira fase,,17,1997-09-27,,Villa Española,Frontera Rivera,1,3,,,,,,,RSSSF,rsssf:uru97:563,,
 1997-0103,1997,Primeira fase,,18,1997-10-04,,Miramar Misiones,Basáñez,3,2,,,,,,,RSSSF,rsssf:uru97:567,,
-1997-0104,1997,Primeira fase,,18,1997-10-04,,Progreso,Villa Española,2,0,,,,,,,RSSSF,rsssf:uru97:568,,suspended at 76' due to electric storm;
-1997-0105,1997,Primeira fase,,18,1997-10-04,,Colón de Montevideo,Deportivo Maldonado,0,1,,,,,,,RSSSF,rsssf:uru97:569,,completed Oct 6]
+1997-0104,1997,Primeira fase,,18,1997-10-04,,Progreso,Villa Española,2,0,,,,,,,RSSSF,rsssf:uru97:568,,suspenso em 04/10/1997 (aos 76') e completado em 06/10/1997
+1997-0105,1997,Primeira fase,,18,1997-10-04,,Colón de Montevideo,Deportivo Maldonado,0,1,,,,,,,RSSSF,rsssf:uru97:569,,
 1997-0106,1997,Primeira fase,,18,1997-10-04,,Sud América,Central Español,1,2,,,,,,,RSSSF,rsssf:uru97:570,,
 1997-0107,1997,Primeira fase,,18,1997-10-04,,Bella Vista,Fénix,1,0,,,,,,,RSSSF,rsssf:uru97:571,,
 1997-0108,1997,Primeira fase,,18,1997-10-04,,Frontera Rivera,Juventud de Las Piedras,0,3,,,,,,,RSSSF,rsssf:uru97:572,,
@@ -2936,7 +2936,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0002,1998,Apertura,,1,1998-03-14,,Basáñez,El Tanque Sisley,0,0,,,,,,,RSSSF,rsssf:uru98:427,,
 1998-0003,1998,Apertura,,1,1998-03-14,,Juventud de Las Piedras,Salus,2,0,,,,,,,RSSSF,rsssf:uru98:428,,
 1998-0004,1998,Apertura,,1,1998-03-14,,Colón de Montevideo,Central Español,1,2,,,,,,,RSSSF,rsssf:uru98:430,,
-1998-0005,1998,Apertura,,1,1998-03-15,,Frontera Rivera,Progreso,1,3,,,awd,,,,RSSSF,rsssf:uru98:433,Martín Martínez 80; Ricardo Dos Santos 59]         players),"decidido fora de campo; awarded 1-3, originally 1-1 (ineligible"
+1998-0005,1998,Apertura,,1,1998-03-15,,Frontera Rivera,Progreso,1,3,,,awd,,,,RSSSF,rsssf:uru98:433,Martín Martínez 80; Ricardo Dos Santos 59,"decidido fora de campo; awarded 1-3, originally 1-1 (ineligible players)"
 1998-0006,1998,Apertura,,1,1998-03-15,,Sud América,Miramar Misiones,2,1,,,,,,,RSSSF,rsssf:uru98:435,,
 1998-0007,1998,Apertura,,1,1998-04-22,,Racing de Montevideo,Cerro,0,1,,,,,,,RSSSF,rsssf:uru98:438,,
 1998-0008,1998,Apertura,,2,1998-04-04,,Salus,Fénix,2,2,,,,,,,RSSSF,rsssf:uru98:443,,
@@ -3186,7 +3186,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-0061,2009/10,Apertura,,11,2009-12-05,,Durazno FC,Miramar Misiones,1,5,,,,,,,RSSSF,rsssf:uru2010:1056,,
 2009-10-0062,2009/10,Apertura,,11,2009-12-05,,Deportivo Maldonado,Plaza Colonia,4,0,,,,,,,RSSSF,rsssf:uru2010:1059,,
 2009-10-0063,2009/10,Apertura,,11,2009-12-05,,Progreso,Boston River,0,1,,,,,,,RSSSF,rsssf:uru2010:1061,,
-2009-10-0064,2009/10,Apertura,,11,2009-12-05,,Bella Vista,Rentistas,4,2,,,,,,,RSSSF,rsssf:uru2010:1063,"José Luis Tancredi 20,                  after 4th player of Rentistas Federico Rodríguez 31, 74,              was sent off; result stood","abandoned at 4-2 in 75',"
+2009-10-0064,2009/10,Apertura,,11,2009-12-05,,Bella Vista,Rentistas,4,2,,,,,,,RSSSF,rsssf:uru2010:1063,,"abandoned at 4-2 in 75', after 4th player of Rentistas was sent off; result stood"
 2009-10-0065,2009/10,Apertura,,11,2009-12-05,,Juventud de Las Piedras,Rocha FC,1,0,,,,,,,RSSSF,rsssf:uru2010:1067,,
 2009-10-0066,2009/10,Apertura,,11,2009-12-05,,Sud América,El Tanque Sisley,0,1,,,,,,,RSSSF,rsssf:uru2010:1069,,
 2009-10-0067,2009/10,Clausura,,1,2010-02-20,,Sud América,Boston River,1,1,,,,,,,RSSSF,rsssf:uru2010:1108,,
@@ -3282,7 +3282,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-11-0017,2010/11,Primeira fase,,3,2010-10-23,,Plaza Colonia,Huracán de Paso de la Arena,3,1,,,,,,,RSSSF,rsssf:uru2011:925,,
 2010-11-0018,2010/11,Primeira fase,,3,2010-10-24,,Atenas de San Carlos,Sud América,3,1,,,,,,,RSSSF,rsssf:uru2011:929,,
 2010-11-0019,2010/11,Primeira fase,,4,2010-10-30,,Sud América,Rocha FC,0,2,,,,,,,RSSSF,rsssf:uru2011:934,,
-2010-11-0020,2010/11,Primeira fase,,4,2010-10-30,,Durazno FC,Boston River,,,,,wo,,,,RSSSF,rsssf:uru2011:936,"Nello Matías Sosa 26,                   to ineligible player Boston",pontos para o Durazno FC (decisão fora de campo); placar em campo 0-4; awarded win to Durazno due
+2010-11-0020,2010/11,Primeira fase,,4,2010-10-30,,Durazno FC,Boston River,,,,,wo,,,,RSSSF,rsssf:uru2011:936,"Nello Matías Sosa 26, Kiyotaka Miyoshi 36, Jorge Giovanni Zarfino 38, Willians Peralta 77",pontos para o Durazno FC (decisão fora de campo); placar em campo 0-4; awarded win to Durazno due to ineligible player Boston
 2010-11-0021,2010/11,Primeira fase,,4,2010-10-30,,Rentistas,Huracán de Paso de la Arena,0,2,,,,,,,RSSSF,rsssf:uru2011:939,,
 2010-11-0022,2010/11,Primeira fase,,4,2010-10-30,,Plaza Colonia,Cerro Largo,1,1,,,,,,,RSSSF,rsssf:uru2011:941,,
 2010-11-0023,2010/11,Primeira fase,,4,2010-10-30,,Atenas de San Carlos,Juventud de Las Piedras,1,0,,,,,,,RSSSF,rsssf:uru2011:943,,
@@ -3545,7 +3545,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0142,2011/12,Primeira fase,,24,2012-05-12,,Progreso,Rocha FC,3,0,,,,,,,RSSSF,rsssf:uru2012:1182,"Sebastián Gaitán 39, Néstor Fabián Canobbio 89, 90+",
 2011-12-0143,2011/12,Primeira fase,,24,2012-05-12,,Atenas de San Carlos,Juventud de Las Piedras,3,1,,,,,,,RSSSF,rsssf:uru2012:1184,,
 2011-12-0144,2011/12,Primeira fase,,24,2012-05-12,,Deportivo Maldonado,Tacuarembó,1,1,,,,,,,RSSSF,rsssf:uru2012:1186,,
-2011-12-0145,2011/12,Primeira fase,,25,2012-05-19,,Miramar Misiones,Progreso,,,,,abd,,,,RSSSF,rsssf:uru2012:1191,"Adolfo Barán 9, Ignacio Lemmo 30pen,                                    result stood",abandonado ou suspenso com 5-0; não vale na tabela; abandoned at 5-0 in 85' due to crowd trouble;
+2011-12-0145,2011/12,Primeira fase,,25,2012-05-19,,Miramar Misiones,Progreso,5,0,,,,,,,RSSSF,rsssf:uru2012:1191,,abandoned at 5-0 in 85' due to crowd trouble; result stood
 2011-12-0146,2011/12,Primeira fase,,25,2012-05-19,,Rocha FC,Juventud de Las Piedras,1,2,,,,,,,RSSSF,rsssf:uru2012:1194,,
 2011-12-0147,2011/12,Primeira fase,,25,2012-05-19,,Huracán de Paso de la Arena,Boston River,1,1,,,,,,,RSSSF,rsssf:uru2012:1196,,
 2011-12-0148,2011/12,Primeira fase,,25,2012-05-19,,Villa Teresa,Atenas de San Carlos,0,1,,,,,,,RSSSF,rsssf:uru2012:1198,,
@@ -3565,7 +3565,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0162,2011/12,Quartas de final,,,2012-06-09,,Tacuarembó,Sud América,2,1,,,,,,,RSSSF,rsssf:uru2012:1276,,
 2011-12-0163,2011/12,Quartas de final,,,2012-06-09,,Progreso,Plaza Colonia,1,0,,,,,,,RSSSF,rsssf:uru2012:1278,,
 2011-12-0164,2011/12,Quartas de final,,,2012-06-09,,Huracán de Paso de la Arena,Atenas de San Carlos,1,0,,,,,,,RSSSF,rsssf:uru2012:1280,,
-2011-12-0165,2011/12,Semifinal,,,2012-06-16,,Miramar Misiones,Progreso,0,1,,,,,,,RSSSF,rsssf:uru2012:1286,,jogo repetido (o primeiro foi suspenso)
+2011-12-0165,2011/12,Semifinal,,,2012-06-16,,Miramar Misiones,Progreso,0,1,,,,,,,RSSSF,rsssf:uru2012:1286,,
 2011-12-0166,2011/12,Semifinal,,,2012-06-16,,Huracán de Paso de la Arena,Tacuarembó,2,2,,,,,,,RSSSF,rsssf:uru2012:1288,,
 2011-12-0167,2011/12,Semifinal,,,2012-06-19,,Progreso,Miramar Misiones,0,0,,,,,,,RSSSF,rsssf:uru2012:1292,,
 2011-12-0168,2011/12,Semifinal,,,2012-06-19,,Tacuarembó,Huracán de Paso de la Arena,1,1,4,5,,,,,RSSSF,rsssf:uru2012:1293,,"aet, 4-5 pen"
@@ -3797,7 +3797,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-14-0024,2013/14,Primeira fase,,4,2013-11-02,,Progreso,Montevideo City Torque,0,0,,,,,,,RSSSF,rsssf:uru2014:920,,
 2013-14-0025,2013/14,Primeira fase,,4,2013-11-02,,Boston River,Atenas de San Carlos,2,3,,,,,,,RSSSF,rsssf:uru2014:921,,
 2013-14-0026,2013/14,Primeira fase,,4,2013-11-02,,Central Español,Canadian,1,0,,,,,,,RSSSF,rsssf:uru2014:924,,
-2013-14-0027,2013/14,Primeira fase,,4,2013-11-02,,Rampla Juniors,Plaza Colonia,,,,,wo,,,,RSSSF,rsssf:uru2014:926,Andrés Márquez 5;                       because of ineligible player Plaza; Rubéns Martín Colombo 38,pontos para o Rampla Juniors (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Rampla Juniors
+2013-14-0027,2013/14,Primeira fase,,4,2013-11-02,,Rampla Juniors,Plaza Colonia,,,,,wo,,,,RSSSF,rsssf:uru2014:926,Andrés Márquez 5; Rubéns Martín Colombo 38,pontos para o Rampla Juniors (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Rampla Juniors because of ineligible player Plaza; goal records do not change
 2013-14-0028,2013/14,Primeira fase,,4,2013-11-02,,Rocha FC,Cerrito,3,1,,,,,,,RSSSF,rsssf:uru2014:929,,
 2013-14-0029,2013/14,Primeira fase,,5,2013-11-09,,Montevideo City Torque,Boston River,0,1,,,,,,,RSSSF,rsssf:uru2014:934,,
 2013-14-0030,2013/14,Primeira fase,,5,2013-11-09,,Central Español,Rocha FC,0,3,,,,,,,RSSSF,rsssf:uru2014:936,,
@@ -4459,7 +4459,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0039,2017,Primeira fase,,6,2017-05-27,,Deportivo Maldonado,Central Español,1,1,,,,,,,RSSSF,rsssf:uru2017:1200,,
 2017-0040,2017,Primeira fase,,6,2017-05-27,,Oriental de La Paz,Atenas de San Carlos,0,3,,,,,,,RSSSF,rsssf:uru2017:1202,,
 2017-0041,2017,Primeira fase,,6,2017-05-27,,Cerrito,Tacuarembó,1,0,,,,,,,RSSSF,rsssf:uru2017:1204,,
-2017-0042,2017,Primeira fase,,6,2017-05-27,,Canadian,Cerro Largo,,,,,wo,,,,RSSSF,rsssf:uru2017:1206,Karl Heinz Reimann 80;                  of Canadian gave instructions from the stands; Matías Tellechea 50,pontos para o Cerro Largo (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Cerro Largo as suspended coach
+2017-0042,2017,Primeira fase,,6,2017-05-27,,Canadian,Cerro Largo,,,,,wo,,,,RSSSF,rsssf:uru2017:1206,Karl Heinz Reimann 80; Matías Tellechea 50,pontos para o Cerro Largo (decisão fora de campo); placar em campo 1-1; awarded 1-1 win to Cerro Largo as suspended coach of Canadian gave instructions from the stands; goals stood
 2017-0043,2017,Primeira fase,,7,2017-05-31,,Huracán de Paso de la Arena,Villa Teresa,0,1,,,,,,,RSSSF,rsssf:uru2017:1213,,
 2017-0044,2017,Primeira fase,,7,2017-05-31,,Central Español,Miramar Misiones,2,0,,,,,,,RSSSF,rsssf:uru2017:1215,,
 2017-0045,2017,Primeira fase,,7,2017-05-31,,Progreso,Oriental de La Paz,1,1,,,,,,,RSSSF,rsssf:uru2017:1217,,
@@ -4797,7 +4797,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0153,2018,Fase única,,22,2018-09-22,,Central Español,Cerro Largo,0,0,,,,,,,RSSSF,rsssf:uru2018:1466,,
 2018-0154,2018,Fase única,,22,2018-09-22,,Cerrito,Tacuarembó,1,0,,,,,,,RSSSF,rsssf:uru2018:1467,,
 2018-0155,2018,Fase única,,22,2018-09-23,,Villa Española,Oriental de La Paz,2,1,,,,,,,RSSSF,rsssf:uru2018:1470,,
-2018-0156,2018,Fase única,,23,2018-09-29,,Cerro Largo,Tacuarembó,,,,,abd,,,,RSSSF,rsssf:uru2018:1475,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 39' due to lightning
+2018-0156,2018,Fase única,,23,2018-09-29,,Cerro Largo,Tacuarembó,,,,,abd,,,,RSSSF,rsssf:uru2018:1475,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 39' due to lightning and waterlogged pitch
 2018-0157,2018,Fase única,,23,2018-10-06,,Cerro Largo,Tacuarembó,3,1,,,,,,,RSSSF,rsssf:uru2018:1477,,remaining 51'; jogo repetido (o primeiro foi suspenso)
 2018-0158,2018,Fase única,,23,2018-10-06,,Rentistas,Juventud de Las Piedras,0,3,,,,,,,RSSSF,rsssf:uru2018:1480,,
 2018-0159,2018,Fase única,,23,2018-10-06,,Oriental de La Paz,Albion de Montevideo,1,1,,,,,,,RSSSF,rsssf:uru2018:1482,,
@@ -5433,7 +5433,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0020,2023,Competencia,B,4,2023-03-25,,Miramar Misiones,Tacuarembó,4,2,,,,,,,RSSSF,rsssf:uru2023:1216,,
 2023-0021,2023,Competencia,B,4,2023-03-25,,Bella Vista,Juventud de Las Piedras,0,2,,,,,,,RSSSF,rsssf:uru2023:1219,,
 2023-0022,2023,Competencia,B,4,2023-03-25,,Sud América,Atenas de San Carlos,0,2,,,,,,,RSSSF,rsssf:uru2023:1221,,
-2023-0023,2023,Competencia,B,4,2023-03-26,,Rampla Juniors,Progreso,,,,,abd,,,,RSSSF,rsssf:uru2023:1224,Lautaro Fermín Centurión 27; Mario García Fernández 33]        crowd trouble,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 at half-time due to
+2023-0023,2023,Competencia,B,4,2023-03-26,,Rampla Juniors,Progreso,,,,,abd,,,,RSSSF,rsssf:uru2023:1224,Lautaro Fermín Centurión 27; Mario García Fernández 33,abandonado ou suspenso; não vale na tabela; abandoned at 1-1 at half-time due to crowd trouble
 2023-0024,2023,Competencia,B,4,2023-03-26,,Oriental de La Paz,Uruguay Montevideo,1,2,,,,,,,RSSSF,rsssf:uru2023:1226,,
 2023-0025,2023,Competencia,B,4,2023-04-16,,Rampla Juniors,Progreso,2,2,,,,,,,RSSSF,rsssf:uru2023:1230,,second half; jogo repetido (o primeiro foi suspenso)
 2023-0026,2023,Competencia,B,5,2023-04-01,,Juventud de Las Piedras,Potencia,2,0,,,,,,,RSSSF,rsssf:uru2023:1237,,

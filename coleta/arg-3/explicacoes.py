@@ -126,6 +126,17 @@ CORRIGE: dict[tuple[str, str], dict] = {
                                        "fecham com 0-0 (Defensores de Belgrano 57-40, Deportivo Morón 32-32)",
                                 "motivo": "0-1 na página; o 0-0 é o único placar que fecha as tabelas da RSSSF e da es "
                                           "(ARG3-025)"},
+    # RC5-407 (parecer de 30/12/2026): "awd" sem gols com vencedor é "wo"; a 2ª linha da nota ("[Deportivo Armenio won
+    # the match]") era lida como autores dos gols
+    ("1999/00", "arg3-00:375"): {"esp": "wo_v", "nota": "", "gols_texto": "",
+                                 "obs": "a AFA deu a derrota ao Leandro N. Alem, que não pagou a segurança policial (a página: "
+                                        "\"Deportivo Armenio won the match\")",
+                                 "motivo": "\"L.N. Alem awd Deportivo Armenio\": a AFA deu a vitória ao Deportivo Armenio, sem "
+                                           "placar (RC5-407)"},
+    # RC5-421 (parecer de 30/12/2026): a punição em português, como as outras notas ("com N pontos a menos"); o trecho
+    # da suspensão fica, para o rsssf_sul.suspenso trocar pela nota "suspenso em ... e completado em ..."
+    ("1994/95", "arg3-95:390"): {"nota": "Suspended in 62'; continued Feb 8][Argentino de Rosario com 2 pontos a menos",
+                                 "motivo": "\"Argentino (Rosario) deducted 2 points\" em português (RC5-421)"},
 }
 # ARG3-020 (29/12/2026, parte 4): a nota na observação de cada jogo que fica sem data pelas datas impossíveis da página
 # (CONSERTA_TEXTO acima; antes o motivo estava só no relatório)

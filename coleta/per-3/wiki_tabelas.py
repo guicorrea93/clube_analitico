@@ -35,9 +35,25 @@ def _int(x: str) -> int | None:
     return int(m.group(0)) if m else None
 
 
-def tabelas(chave: str) -> list[Tabela]:
+def tabelas(chave: str, so: str | None = None) -> list[Tabela]:
+    """so: só as tabelas das seções que casam com a expressão (e aí as de fora do _FORA também valem): a "Tabla de
+    reclasificación" (col-2) e a "Tabla Acumulada" (per-3), a classificação que a página dá (D-263 e D-74; RC5-455,
+    RC5-462)."""
+    quer = (lambda sec: bool(re.search(so, sec))) if so else (lambda sec: not re.search(_FORA, sec))
     arq = wj.PASTA / f"es_{chave}.txt"
     ls = arq.read_text(encoding="utf-8").splitlines()
+    if so:   # só as seções pedidas (as outras linhas em branco, para a linha da tabela continuar a mesma): uma tabela aberta
+        # antes (sem o "|}") não engole a seção
+        dentro, nivel_sec = False, 0
+        for k, l in enumerate(ls):
+            if m_ := re.match(r"^(=+)\s*(.*?)\s*=+\s*(<!--.*)?$", l.strip()):
+                if dentro and len(m_.group(1)) <= nivel_sec:
+                    dentro = False
+                if not dentro and re.search(so, m_.group(2)):
+                    dentro, nivel_sec = True, len(m_.group(1))
+                    continue
+            if not dentro:
+                ls[k] = ""
     ano = int(chave[:4])
     pv = 3 if ano >= 1995 else 2
     saida: list[Tabela] = []
@@ -65,7 +81,7 @@ def tabelas(chave: str) -> list[Tabela]:
             for k, v in re.findall(r"\|\s*([\w]+)\s*=\s*((?:\[\[[^\]]*\]\]|\{\{[^}]*\}\}|[^|\n])*)", texto):
                 campos[k.strip()] = v.strip()
             ordem = [x.strip() for x in campos.get("orden_equipo", "").split(",") if x.strip()]
-            if ordem and not re.search(_FORA, secao):
+            if ordem and quer(secao):
                 fase, grupo = _fase(tit)
                 t = Tabela(linha=ini, secao=secao, fase=fase, grupo=grupo)
                 for pos, sg in enumerate(ordem, 1):
@@ -93,7 +109,7 @@ def tabelas(chave: str) -> list[Tabela]:
                     prof += 1
                 elif ls[i].strip().startswith("|}"):
                     prof -= 1
-            if not re.search(_FORA, secao) and wj.fase_de(tit) != wj.FORA_ESCOPO:
+            if quer(secao) and (so or wj.fase_de(tit) != wj.FORA_ESCOPO):
                 # ven-2: tabela de layout com a classificação e a matriz de confrontos lado a lado ("{| width=100%"): cada
                 # tabela de dentro é lida sozinha (juntas, as linhas da matriz entravam na classificação)
                 for ini_f, corpo_f in _folhas(corpo, ini):

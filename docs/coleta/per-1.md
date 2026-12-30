@@ -83,7 +83,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 | 1977 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Alianza Lima | RSSSF (peruhist:1297+peruhist:1278) |
 | 1978 | 16 | 364 (364) | 980 | 0 | 2 / 2 | Alianza Lima | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1979 | 16 | 0 (0) | 0 | 0 | 0 / 0 | Sporting Cristal | RSSSF (peruhist:1404+peruhist:1415+peruhist:1385) |
-| 1980 | 17 | 266 (266) | 661 | 655 | 3 / 0 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1980 | 16 | 266 (266) | 661 | 655 | 3 / 0 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1981 | 16 | 307 (307) | 718 | 707 | 4 / 1 | Melgar | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1982 | 16 | 215 (215) | 445 | 0 | 4 / 3 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1983 | 17 | 287 (287) | 657 | 0 | 2 / 0 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
@@ -94,7 +94,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 | 1988 | 37 | 423 (423) | 981 | 0 | 7 / 2 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1989 | 16 | 168 (168) | 357 | 0 | 3 / 3 | Unión Huaral | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1990 | 18 | 85 (85) | 228 | 0 | 2 / 2 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1991 | 15 | 30 (30) | 83 | 0 | 0 / 4 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1991 | 13 | 30 (30) | 85 | 2 | 0 / 4 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1992 | 16 | 240 (240) | 641 | 0 | 0 / 1 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1993 | 16 | 240 (240) | 684 | 0 | 0 / 1 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1994 | 16 | 297 (297) | 836 | 0 | 2 / 1 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
@@ -102,12 +102,12 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 | 1996 | 16 | 240 (240) | 636 | 0 | 0 / 1 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1997 | 14 | 182 (182) | 502 | 0 | 3 / 0 | Alianza Lima | RSSSF (peru97) |
 | 1998 | 12 | 267 (267) | 684 | 664 | 4 / 0 | Universitario | RSSSF (peru98:718+peru98:722) |
-| 1999 | 13 | 268 (268) | 781 | 771 | 1 / 2 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1999 | 12 | 268 (268) | 781 | 771 | 1 / 2 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2000 | 12 | 266 (265) | 769 | 718 | 2 / 2 | Universitario | RSSSF (peru00:784+peru00:795) |
 | 2001 | 12 | 268 (268) | 791 | 782 | 2 / 0 | Alianza Lima | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2002 | 12 | 266 (266) | 762 | 753 | 3 / 0 | Sporting Cristal | RSSSF (peru02) |
 | 2003 | 12 | 234 (234) | 599 | 592 | 3 / 0 | Alianza Lima | RSSSF (peru03) |
-| 2004 | 14 | 366 (365) | 995 | 975 | 2 / 0 | Alianza Lima | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 2004 | 14 | 366 (365) | 995 | 981 | 2 / 0 | Alianza Lima | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2005 | 13 | 313 (313) | 797 | 778 | 2 / 0 | Sporting Cristal | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 2006 | 12 | 268 (268) | 647 | 645 | 3 / 0 | Alianza Lima | RSSSF (peru06) |
 | 2007 | 12 | 264 (264) | 653 | 647 | 3 / 0 | Universidad San Martín | RSSSF (peru07) |
@@ -264,16 +264,15 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 ### 1934
 
 - tabela publicada x jogos — peru34:18: Universitario tabela [8, 6, 1, 1, 14, 8] jogos [8, 6, 1, 1, 11, 5] — a diferença vem de Sporting Tabaco x Universitario (1934-09-30), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru34:18: Sport Boys tabela [8, 4, 3, 1, 17, 8] jogos [7, 3, 3, 1, 17, 8] — a diferença vem de Sport Boys x Circolo Sportivo Italiano (1934-10-28), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru34:18: Sportivo Tarapacá Ferrocarril tabela [8, 3, 3, 2, 11, 7] jogos [7, 2, 3, 2, 11, 7] — a diferença vem de Sportivo Tarapacá Ferrocarril x Circolo Sportivo Italiano (1934-10-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru34:18: Sporting Tabaco tabela [8, 3, 2, 3, 13, 14] jogos [8, 3, 2, 3, 11, 12] — a diferença vem de Sporting Tabaco x Universitario (1934-09-30), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru34:18: Ciclista Lima tabela [8, 1, 1, 6, 6, 20] jogos [8, 1, 1, 6, 5, 19] — a diferença vem de Universitario x Ciclista Lima (1934-11-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru34:18: Circolo Sportivo Italiano tabela [8, 0, 1, 7, 5, 7] jogos [6, 0, 1, 5, 5, 7] — a diferença vem de Sportivo Tarapacá Ferrocarril x Circolo Sportivo Italiano (1934-10-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- corrigido — Sportivo Tarapacá Ferrocarril x Circolo Sportivo Italiano (1934-10-07): "Sportivo Tarapacá FFCC were declared winners" (peru34): com vencedor é "wo" (RC5-407)
+- corrigido — Sport Boys x Circolo Sportivo Italiano (1934-10-28): "Sport Boys  awd  Circolo Sportivo Italiano" (peru34, rodada 7), com a nota da página: "Circolo Sportivo Italiano disbanded after 3 matches. Hence, their 5 remaining matches were awarded to their opponents": W.O. do Sport Boys (RC5-407; com ele o Sport Boys fecha com a tabela, 8 J 19 pts, e o Tarapacá fica em 5º, como a página)
 - W.O./pontos para o visitante — Sporting Tabaco Universitario (1934-09-30): The match finished 2-2, but Universitario were declared winners
-- decidido fora de campo — Sportivo Tarapacá Ferrocarril Circolo Sportivo Italiano (1934-10-07): Sportivo Tarapacá FFCC were declared winners
+- W.O./pontos para o mandante — Sportivo Tarapacá Ferrocarril Circolo Sportivo Italiano (1934-10-07): Sportivo Tarapacá FFCC were declared winners
 - W.O./pontos para o mandante — Universitario Circolo Sportivo Italiano (1934-10-14): Universitario were declared winners
 - W.O./pontos para o mandante — Alianza Lima Circolo Sportivo Italiano (1934-10-21): Alianza Lima were declared winners
-- decidido fora de campo — Sport Boys Circolo Sportivo Italiano (1934-10-28)
+- W.O./pontos para o mandante — Sport Boys Circolo Sportivo Italiano (1934-10-28)
 - W.O./pontos para o mandante — Universitario Ciclista Lima (1934-11-04): The match finished 1-1, but Universitario were declared winners
 - W.O./pontos para o mandante — Unión Carbone Circolo Sportivo Italiano (1934-11-18): Unión Carbone were declared winners
 
@@ -477,18 +476,19 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - tabela publicada x jogos — peru75:14: Universitario tabela [34, 16, 10, 8, 43, 38] jogos [34, 15, 10, 9, 43, 38] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru75:14: Melgar tabela [34, 12, 14, 8, 48, 39] jogos [34, 12, 15, 7, 48, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru75:14: Juan Aurich tabela [34, 12, 13, 9, 36, 26] jogos [34, 11, 13, 10, 36, 26] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — peru75:14: Deportivo Junín tabela [34, 15, 7, 12, 57, 52] jogos [33, 15, 7, 11, 57, 52] — a diferença vem de Deportivo Junín x Unión Tumán (1975-10-12), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — peru75:14: Deportivo Junín tabela [34, 15, 7, 12, 57, 52] jogos [34, 16, 7, 11, 57, 52] — a diferença vem de Deportivo Junín x Unión Tumán (1975-10-12), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru75:14: Sport Boys tabela [34, 9, 14, 11, 20, 24] jogos [34, 8, 14, 12, 20, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru75:14: Deportivo Municipal tabela [34, 9, 13, 12, 41, 45] jogos [34, 8, 14, 12, 41, 45] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — peru75:14: Unión Tumán tabela [34, 9, 10, 15, 41, 41] jogos [33, 11, 10, 12, 41, 41] — a diferença vem de Deportivo Junín x Unión Tumán (1975-10-12), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — peru75:14: Unión Tumán tabela [34, 9, 10, 15, 41, 41] jogos [34, 11, 10, 13, 41, 41] — a diferença vem de Deportivo Junín x Unión Tumán (1975-10-12), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru75:14: León de Huánuco tabela [34, 6, 15, 13, 30, 55] jogos [34, 5, 15, 14, 30, 55] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru75:14: Atlético Grau tabela [34, 8, 6, 20, 31, 58] jogos [34, 8, 8, 18, 31, 58] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru75:522: Universitario tabela [39, 20, 11, 8, 51, 41] jogos [39, 19, 11, 9, 51, 41] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru75:522: Melgar tabela [39, 14, 14, 11, 55, 47] jogos [39, 14, 15, 10, 55, 47] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru75:522: Juan Aurich tabela [39, 14, 13, 12, 41, 35] jogos [39, 13, 13, 13, 41, 35] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — peru75:522: Deportivo Junín tabela [39, 15, 7, 17, 60, 62] jogos [38, 15, 7, 16, 60, 62] — faltam 1 jogo(s) do clube na página
+- tabela publicada x jogos — peru75:522: Deportivo Junín tabela [39, 15, 7, 17, 60, 62] jogos [39, 16, 7, 16, 60, 62] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- corrigido — Deportivo Junín x Unión Tumán (1975-10-12): "Deportivo Junín  w/o  Unión Tumán (1)", nota (1): "Unión Tumán didn't show, points awarded to Deportivo Junín" (peru75): W.O. do Deportivo Junín (RC5-407)
 - corrigido — Universitario x Atlético Grau (None): exemplo da nota (2) das reclamações ("NB: ... for example: Universitario 1-3 Atlético Grau"): repete o jogo da rodada 1 (linha 43), que já está; contava duas vezes (Universitario e Atlético Grau com 35 jogos; a tabela da 1ª fase dá 34)
-- decidido fora de campo — Deportivo Junín Unión Tumán (1975-10-12): (1)
+- W.O./pontos para o mandante — Deportivo Junín Unión Tumán (1975-10-12): (1)
 
 ### 1976
 
@@ -633,26 +633,30 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - corrigido — Hungaritos Agustinos x ADT (1986-10-22): RC5-396: rodada preliminar da Liguilla Regional ("Preliminary Round [Oct 22, 24]"), não o repechaje para o Descentralizado; data de 22/10/1986 pela Wikipédia em espanhol (RC5-397)
 - corrigido — Deportivo San Agustín x Coronel Bolognesi (1986-10-24): RC5-396 e RC5-397: rodada preliminar da Liguilla Regional; é o replay, de 24/10/1986 (o "24" do "[Oct 22, 24]" da página; Wikipédia em espanhol), não de 22/10
 - corrigido — Deportivo Municipal x Cienciano (1986-10-22): RC5-396: rodada preliminar da Liguilla Regional ("Preliminary Round [Oct 22, 24]"), não o repechaje para o Descentralizado; data de 22/10/1986 pela Wikipédia em espanhol (RC5-397)
-- corrigido — Alianza Lima x Hungaritos Agustinos (1986-10-26): RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
+- corrigido — Alianza Lima x Hungaritos Agustinos (1986-10-25): RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado; D-245: dia da Wikipédia em espanhol (25/10), com a nota
 - corrigido — Deportivo San Agustín x Deportivo Pucallpa (1986-10-26): RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
 - corrigido — Deportivo Municipal x Melgar (1986-10-26): RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
 - corrigido — UTC x Sporting Cristal (1986-10-26): RC5-396: quartas de final da Liguilla Regional ("Quarterfinals [Oct 26]"), torneio do Regional, como a semifinal e a final logo abaixo; não são fase do Descentralizado
+- corrigido — Deportivo San Agustín x Deportivo Municipal (1986-10-29): nota da página em inglês ("[4-3 pen]") traduzida
+- corrigido — Alianza Lima x UTC (1986-10-29): nota da página em inglês ("[4-3 pen]") traduzida
+- corrigido — Deportivo San Agustín x Alianza Lima (1986-11-02): nota da página em inglês ("[4-3 pen]") traduzida
 - não jogado — Hungaritos Agustinos Defensor ANDA (1986-12-21)
 
 ### 1987
 
 - tabela publicada x jogos — peru87:17: Universitario tabela [22, 13, 6, 3, 37, 22] jogos [23, 13, 7, 3, 38, 23] — a outra tabela publicada (peru87) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru87:17: Deportivo San Agustín tabela [22, 11, 6, 5, 33, 27] jogos [23, 11, 7, 5, 34, 28] — a outra tabela publicada (peru87) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — peru87:246: Hungaritos Agustinos tabela [15, 6, 4, 5, 29, 30] jogos [14, 5, 4, 5, 27, 30] — a diferença vem de Hungaritos Agustinos x Atlético Torino (1987-07-26), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — peru87:246: Atlético Torino tabela [15, 4, 5, 6, 18, 23] jogos [14, 4, 5, 5, 18, 21] — a diferença vem de Hungaritos Agustinos x Atlético Torino (1987-07-26), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — peru87:246: Hungaritos Agustinos tabela [15, 6, 4, 5, 29, 30] jogos [15, 6, 4, 5, 27, 30] — a diferença vem de Hungaritos Agustinos x Atlético Torino (1987-07-26), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — peru87:246: Atlético Torino tabela [15, 4, 5, 6, 18, 23] jogos [15, 4, 5, 6, 18, 21] — a diferença vem de Hungaritos Agustinos x Atlético Torino (1987-07-26), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru87:562: Alianza Lima tabela [30, 17, 9, 4, 40, 16] jogos [31, 18, 9, 4, 42, 16] — a outra tabela publicada (peru87) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru87:562: Coronel Bolognesi tabela [30, 12, 12, 6, 37, 26] jogos [31, 12, 12, 7, 37, 27] — a outra tabela publicada (peru87) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru87:562: Deportivo Municipal tabela [30, 12, 7, 11, 38, 38] jogos [31, 12, 7, 12, 39, 40] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — peru87:562: Deportivo Pucallpa tabela [30, 8, 6, 16, 24, 48] jogos [30, 8, 6, 16, 24, 49] — a outra tabela publicada (peru87) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru87:562: Hungaritos Agustinos tabela [30, 7, 7, 16, 37, 50] jogos [31, 8, 7, 16, 38, 50] — sobram 1 jogo(s) do clube na página
 - corrigido — Universitario x Unión Huaral (1987-08-26): "First place playoff" da Zona Metropolitana (Universitario e Unión Huaral empatados)
+- corrigido — Hungaritos Agustinos x Atlético Torino (1987-07-26): "Hungaritos Agustinos  awd  Atletico Torino [2-0 walkover]" (peru87): W.O. do Hungaritos Agustinos (RC5-407)
 - corrigido — Universitario x Unión Huaral (1987-09-16): "Regional Championship playoff": Universitario e Unión Huaral empatados em 7 pontos na liguilla final do Regional
-- decidido fora de campo — Hungaritos Agustinos Atlético Torino (1987-07-26): 2-0 walkover
+- W.O./pontos para o mandante — Hungaritos Agustinos Atlético Torino (1987-07-26): 2-0 walkover
 
 ### 1988
 
@@ -748,7 +752,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - corrigido — Sporting Cristal x None (1991-11-24): confronto de ida e volta numa linha só: entra como dois jogos (EXTRAS)
 - corrigido — León de Huánuco x None (1991-11-24): confronto de ida e volta numa linha só: entra como dois jogos (EXTRAS)
 - corrigido — Defensor Lima x None (1991-11-24): confronto de ida e volta numa linha só: entra como dois jogos (EXTRAS)
-- decidido fora de campo — Unión Minas FBC Aurora (s/d)
+- corrigido — Unión Minas x FBC Aurora (1991-11-30): decisão do Guilherme (30/12/2026): vale a Wikipédia em espanhol, jogo disputado, 1-1 e Unión Minas nos pênaltis (4-2); a RSSSF dá "awd"
 
 ### 1992
 
@@ -762,7 +766,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - tabela publicada x jogos — peru92:16: Deportivo San Agustín tabela [30, 7, 12, 11, 34, 45] jogos [30, 7, 12, 11, 33, 44] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru92:16: Carlos Mannucci tabela [30, 6, 13, 11, 26, 31] jogos [30, 7, 13, 10, 26, 31] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru92:16: Hijos de Yurimaguas tabela [30, 2, 7, 21, 30, 56] jogos [30, 2, 7, 21, 31, 57] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- decidido fora de campo — Deportivo Municipal Defensor Lima (1992-08-15): awarded 0-2;
+- decidido fora de campo — Deportivo Municipal Defensor Lima (1992-08-15): awarded 0-2; originally 2-0
 
 ### 1993
 
@@ -791,10 +795,13 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - tabela publicada x jogos — peru96:14: Unión Minas tabela [30, 9, 10, 11, 35, 42] jogos [30, 8, 10, 12, 34, 43] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - corrigido — Melgar x Cienciano (None): não é jogo repetido: é o returno (rodada 18 = rodada 3 + 15) com o mando trocado na página (as outras 7 partidas da rodada 18 invertem o mando da rodada 3; esta fica "Cienciano 1-1 Melgar" de novo); a matriz da Wikipédia em espanhol dá os dois jogos, match_CIE_MEL=1–1 e match_MEL_CIE=1–1: Melgar 1-1 Cienciano
 - corrigido — La Loretana x Sporting Cristal (None): não é jogo repetido: é o returno (rodada 25 = rodada 10 + 15) com o mando trocado na página (as outras 7 partidas da rodada 25 invertem o mando da rodada 10); a matriz da Wikipédia em espanhol dá os dois jogos, match_CRI_LOR=2–0 e match_LOR_CRI=0–2: La Loretana 0-2 Sporting Cristal
-- decidido fora de campo — Universitario Sporting Cristal (s/d): finished 1-1 but awarded 0-2 (after
+- decidido fora de campo — Universitario Sporting Cristal (s/d): finished 1-1 but awarded 0-2 (after earlier decision not to give either team points because of brawl at end of match was overruled
 
 ### 1997
 
+- corrigido — Unión Minas x Sporting Cristal (None): RC5-466: o Unión Minas com dois jogos em 30/04/1997 na página
+- corrigido — Alianza Lima x Unión Minas (None): RC5-466: o Unión Minas com dois jogos em 30/04/1997 na página
+- corrigido — Deportivo Pesquero x Sporting Cristal (1997-05-14): D-246: dia marcado como incerto na página ("[May 14?]"), com a nota (RC5-466)
 - corrigido — None x None (1997-11-08): nota ("Teams 2-7 qualify for Liguilla Pre-Libertadores"), não é jogo
 
 ### 1998
@@ -822,7 +829,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - tabela publicada x jogos — peru00:411: Juan Aurich tabela [22, 4, 5, 13, 22, 50] jogos [22, 4, 5, 13, 22, 51] — a outra tabela publicada (peru00) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru00:784: Sporting Cristal tabela [44, 22, 12, 10, 88, 55] jogos [44, 22, 12, 10, 88, 56] — a outra tabela publicada (peru00) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — peru00:784: Unión Minas tabela [44, 19, 7, 18, 61, 60] jogos [44, 19, 7, 18, 63, 60] — a outra tabela publicada (peru00) fecha com os jogos: o erro é desta tabela
-- abandonado/suspenso, sem valer — Universitario Unión Minas (2000-04-02): abd in 18´ at 1-0 after fan got killed
+- abandonado/suspenso, sem valer — Universitario Unión Minas (2000-04-02): abd in 18´ at 1-0 after fan got killed through rocket thrown by other fan
 - decidido fora de campo — Sport Boys Unión Minas (2000-10-10): awarded 2-0; abandoned at 1-1 in 44' after protests against decision to retake (missed)
 
 ### 2001
@@ -865,7 +872,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - abandonado/suspenso, sem valer — Alianza Atlético Cienciano (2004-08-14): abandoned at 1-3 at 46'
 - decidido fora de campo — Cienciano Estudiantes de Medicina (2004-11-21): awarded 2-0, Grau dns
 - decidido fora de campo — Estudiantes de Medicina Alianza Lima (2004-12-15): awarded 0-2, Grau withdrew
-- decidido fora de campo — Deportivo Wanka Universidad San Martín (2004-12-17): awarded 0-2, originally 1-0;
+- decidido fora de campo — Deportivo Wanka Universidad San Martín (2004-12-17): awarded 0-2, originally 1-0; Wanka failed to settle debts to players
 - decidido fora de campo — Unión Huaral Estudiantes de Medicina (2004-12-19): awarded 2-0, Grau withdrew
 - decidido fora de campo — Deportivo Wanka Estudiantes de Medicina (2004-12-22): awarded 2-0, Grau withdrew
 - decidido fora de campo — Estudiantes de Medicina Melgar (2004-12-26): awarded 0-2, Grau withdrew
@@ -877,7 +884,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 ### 2006
 
 - ESPN: 264 jogos casados
-- decidido fora de campo — Unión Huaral Universidad San Martín (2006-08-26): awarded 0-2; Huaral
+- decidido fora de campo — Unión Huaral Universidad San Martín (2006-08-26): awarded 0-2; Huaral suspended for not paying referee fees
 
 ### 2007
 
@@ -887,7 +894,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 ### 2008
 
 - ESPN: 364 jogos casados
-- decidido fora de campo — Atlético Minero Sport Áncash (2008-04-13): awarded 3-0; originally 1-1
+- decidido fora de campo — Atlético Minero Sport Áncash (2008-04-13): awarded 3-0; originally 1-1 but Áncash paid dues with bouncing check
 
 ### 2009
 
@@ -923,7 +930,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - ESPN: 354 jogos casados
 - tabela publicada x jogos — peru2013:32: Cusco FC tabela [30, 17, 7, 6, 41, 20] jogos [30, 17, 7, 6, 41, 17] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru2013:721: Cusco FC tabela [44, 22, 12, 10, 63, 39] jogos [44, 22, 12, 10, 63, 36] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- decidido fora de campo — Cusco FC Sporting Cristal (2013-07-24): awarded 3-0; Sporting Cristal did not show
+- decidido fora de campo — Cusco FC Sporting Cristal (2013-07-24): awarded 3-0; Sporting Cristal did not show up to play, to mourn the death of Yair Clavijo, reserve player died July 21
 - abandonado/suspenso, sem valer — Melgar Sporting Cristal (2013-10-06): abandoned at 0-0 in 65'
 
 ### 2014
@@ -938,8 +945,8 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 
 - ESPN: 358 jogos casados
 - abandonado/suspenso, sem valer — Alianza Lima Universitario (2016-04-01): abandoned at 1-1 in 49' due to crowd trouble
-- decidido fora de campo — Melgar 2-1 Deportivo Municipal (2016-09-11): awarded 3-0; Dep. Municipal used 5 foreign players,
-- decidido fora de campo — Alianza Lima 1-1 Universitario (2016-09-17): awarded 3-0; Universitario used Juan Pino (the player was
+- decidido fora de campo — Melgar 2-1 Deportivo Municipal (2016-09-11): awarded 3-0; Dep. Municipal used 5 foreign players, res.089-CJ-ADFP-2016
+- decidido fora de campo — Alianza Lima 1-1 Universitario (2016-09-17): awarded 3-0; Universitario used Juan Pino (the player was wrongly enrolled), res.108-CJ/ADFP-2016
 - decidido fora de campo — Universitario Alianza Lima (2016-11-03): awarded 0-3, Alianza Lima won, res.129-CJ/ADFP-2016
 - decidido fora de campo — Cusco FC César Vallejo (2016-11-20): awarded 0-3, originally 2-0
 
@@ -948,7 +955,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - ESPN: 354 jogos casados
 - corrigido — Melgar x UTC (2017-05-21): final do Torneo de Verano (maio), não a do campeonato (PE-013)
 - corrigido — UTC x Melgar (2017-05-31): final do Torneo de Verano (maio), não a do campeonato (PE-013)
-- decidido fora de campo — Sport Huancayo Cusco FC (2017-04-23): awarded 0-3; originally 1-0, Huancayo
+- decidido fora de campo — Sport Huancayo Cusco FC (2017-04-23): awarded 0-3; originally 1-0, Huancayo fielded 4 foreigners while only 3 are allowed
 
 ### 2018
 
@@ -957,7 +964,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 - corrigido — Sporting Cristal x Sport Huancayo (2018-05-12): final do Torneo de Verano (abril), não a do campeonato (PE-013)
 - decidido fora de campo — UTC Sporting Cristal (2018-02-02): Awarded 0-3, CJ/FPF
 - decidido fora de campo — Ayacucho Comerciantes Unidos (2018-05-18): awarded 3-0
-- decidido fora de campo — Comerciantes Unidos Ayacucho (2018-09-01): awarded 0-3; abandoned at 0-2 at half-time
+- decidido fora de campo — Comerciantes Unidos Ayacucho (2018-09-01): awarded 0-3; abandoned at 0-2 at half-time due to attack  on referee
 - abandonado/suspenso, sem valer — Alianza Lima Sporting Cristal (2018-09-16): abandoned at 1-2 in 65' due to crowd trouble
 
 ### 2019

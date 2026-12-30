@@ -45,7 +45,17 @@ def linhas(pagina: str) -> tuple[str, ...]:
     ls = ler_rsssf.linhas(pagina)
     if pagina in _TAB_POLLA:
         ls = _tabelas_polla(pagina, ls)
+    if pagina in _GRUPO_COLUNAS:
+        ls = tuple(_CAB_GRUPO.sub(r"\1", l) for l in ls)
     return _junta_suspensos(ls) if re.fullmatch(r"chile9[0-6]", pagina) else ls
+
+
+# RC5-467 (30/12/2026): nas tabelas de 1979-1982 o título do grupo vem na mesma linha das colunas ("Group 1   P  W +1  D
+# -1  L  GF GA  PT", chile80:24); o leitor comum não toma essa linha como título, e as tabelas ficavam com o grupo de antes
+# ('' na 1ª cópia, o último grupo das rodadas na 2ª). Aqui a linha fica só com o título ("Group 1"): as colunas já vão
+# reescritas em "J V E D GP-GC PT" (_tabelas_polla), e o grupo da tabela casa com o dos jogos e com a página
+_GRUPO_COLUNAS = {"chile79", "chile80", "chile81", "chile82"}
+_CAB_GRUPO = re.compile(r"^(Group \d)\s{2,}P\s+W\s.*$")
 
 
 # RC5-388 (29/12/2026): as tabelas da Copa Chile de 1974 e de 1979-1982 têm colunas a mais entre o J e os gols:
@@ -247,8 +257,11 @@ EDICOES += [
        obs="Campeonato de Apertura (Copa Polla-Gol), só da 1ª divisão; quadrangular final, campeão pela tabela"),
     # CHICOPA-001 (D-52, 04/12/2026): a Copa Chile de 1983 é a Copa Polla Gol (Campeonato de Apertura), como na lista da
     # RSSSF e nas Wikipédias; a Copa República (jan-mar/1984, final UC 1-0 Naval) é outro torneio e fica de fora
+    # RC5-467 (30/12/2026): a 1ª fase de 1983 tem dois grupos, "Northern Group" e "Southern Group" (chile83:20 e 32, e
+    # nas rodadas), que o leitor comum não toma como título de grupo: jogos e tabelas ficavam sem grupo
     ed("1983", 1983, 1983, [_secao("chile83", r"^First Division\.$", r"^Copa República")],
        [(r"^First Phase", GRU), (r"^Second Phase", P2), (r"^Third Phase", FFIN)] + KO, campeao_tabela=True,
+       regioes=[(r"^Northern Group$", "Norte"), (r"^Southern Group$", "Sul")], fim_regiao=r"^Second Phase",
        obs="Campeonato de Apertura (Copa Polla-Gol), só da 1ª divisão; liguilla final, campeão pela tabela"),
     ed("1984", 1984, 1984, [_secao("chilecup84", r"^POLLA GOL", r"^Segunda División")], [(r"^Group 1", GRU)] + KO,
        trocas=HIFEN, obs="Copa Polla Gol; a RSSSF só traz a tabela dos grupos (jogos e pontos) e o mata-mata"),
@@ -290,13 +303,18 @@ EDICOES += [
     ed("1996", 1996, 1996, [_secao("chile96", r"^Chile Cup 1996", r"^Chile Second Division")],
        [(r"^FIRST DIVISION", GRU), (r"^\* Qualified for next round with the winners for First", QUA)] + KO, trocas=SIGLA,
        obs="as quartas de final vêm sem título na página (depois das tabelas da 2ª divisão)"),
+    # RC5-467 (30/12/2026): em 1998 a rodada 6 vem sem o título "Group 1" (chile98:552-554) e os dois jogos do grupo 1
+    # ficavam no grupo 4; em 2000 as rodadas não têm título de grupo e os 48 jogos ficavam no grupo 4: o grupo de cada
+    # clube sai das tabelas da página (chile98:458-487, chile00:16-38), como em 1991-1995
     ed("1998", 1998, 1998, [_secao("chile98", r"^NB: Primera B teams refused", r"^Chile Second Level")],
-       [(r"^Primera A:", GRU)] + KO, obs="sem os clubes da Primera B, que se recusaram a jogar"),
+       [(r"^Primera A:", GRU)] + KO, obs="sem os clubes da Primera B, que se recusaram a jogar",
+       grupos_clubes={GRU: _grupos("chile98", r"^NB: Primera B teams refused", r"^Round 1", 1998)}),
     # parte 3b (25/12/2026): na fase de grupos a RSSSF põe público e árbitro no colchete do jogo ("[10000, Aros]"): a nota
     # diz o que é cada um (o importador comum das copas não grava o público da RSSSF na coluna; fica na observação)
     ed("2000", 2000, 2000, [_secao("chile00", r"^COPA CARRANZA", r"^TORNEO NACIONAL")], [(r"^Tables:", GRU)] + KO,
        trocas=[(r"\[(\d{3,6}),\s*([A-ZÁÉÍÓÚÑ][^\]\d;]*?)\s*\]", r"[público \1; árbitro \2]")],
-       obs="Copa Carranza; os vencedores dos grupos jogam o mata-mata do \"Torneo de Apertura\""),
+       obs="Copa Carranza; os vencedores dos grupos jogam o mata-mata do \"Torneo de Apertura\"",
+       grupos_clubes={GRU: _grupos("chile00", r"^COPA CARRANZA", r"^Round 1", 2000)}),
     ed("2008/09", 2008, 2009, [_secao("chilecup08", r"^\"Copa Chile 2008", r"^20\d\d$")],
        [(r"^Preliminary Round", PRE), (r"^First Phase", P1), (r"^Second Phase", P2), (r"^Third Phase", P3)] + KO),
     ed("2009", 2009, 2009, [_moderna("chile09", "Copa Chile 2009")],
@@ -397,7 +415,14 @@ for _ed in EDICOES:
 
 # RC5-393 (29/12/2026; o CH-024 da chi-1): a ESPN põe o nome do estádio (ou do clube) no campo da cidade: "Estadio La
 # Portada" é o estádio de La Serena; "Trasandino" (Estadio Regional de Los Andes) é o clube de Los Andes
-_CIDADE_ESPN = {"Estadio La Portada": "La Serena", "Trasandino": "Los Andes"}
+_CIDADE_ESPN = {"Estadio La Portada": "La Serena", "Trasandino": "Los Andes",
+                # RC5-468 (30/12/2026): grafias da ESPN sem acento, com o país ou com letra a menos; fica a grafia com
+                # acento, a da chi-supercopa e da maioria dos jogos (e a da própria ESPN em outros jogos: "Valparaíso",
+                # "Río Bueno", "Santa Bárbara")
+                "Vina del Mar": "Viña del Mar", "Valparaiso": "Valparaíso", "Colina, Santiago, Chile": "Colina",
+                "Santiago de Chile": "Santiago", "Cauquene": "Cauquenes", "Constitucion": "Constitución", "Concon": "Concón",
+                "La Union": "La Unión", "Rio Bueno": "Río Bueno", "Santa Barbara": "Santa Bárbara",
+                "Monte Aguila": "Monte Águila"}
 
 
 def _espn_cidades(jogos_espn):
@@ -411,6 +436,9 @@ COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linh
             fases_pontos=[GRU, GR2, FFIN, PTS],
             # D5b: data, hora, estádio, cidade e público da ESPN (chi.copa_chi); Chile UTC-3 no verão (set-mar), UTC-4 no inverno
             espn=_espn_cidades(espn_arquivos(SLUG, "chi.copa_chi")), espn_corrige=True,
+            # RC5-468 (30/12/2026): as mesmas cidades sem acento na nota da RSSSF de 2010 ("[in Santa Barbara]",
+            # "[in Rio Bueno]", chile2010:1047, 1061 e 1214): com o acento, como no resto da copa
+            trocas=[(r"\[in Santa Barbara\]", "[in Santa Bárbara]"), (r"\[in Rio Bueno\]", "[in Río Bueno]")],
             fuso=lambda utc: utc - timedelta(hours=3 if utc.month in (9, 10, 11, 12, 1, 2, 3) else 4),
             # cobranças de pênaltis da final de 2010 ("1-0 Miguel Ayala;   1-1 Hamilton Ricard;")
             ignorar=[r"^\d{1,2}-\d{1,2}\s+\D+[;,]\s+\d{1,2}-\d{1,2}\s+\D+"])

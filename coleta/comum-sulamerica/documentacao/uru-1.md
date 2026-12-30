@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 126, de 1900 a 2025; 45 sem jogos.
-- **Jogos:** 12456 (12359 com placar); **gols:** 35118; **gols com autor:** 19085 (54%); **cartões:** 9481.
+- **Jogos:** 12456 (12358 com placar); **gols:** 35117; **gols com autor:** 19097 (54%); **cartões:** 9481.
 - **Clubes:** 84; **artilheiros:** 117 edições com artilheiro (132 linhas, com empates).
 - **Classificação final:** 126 edições; **tabelas publicadas guardadas para conferência:** 2761 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 1ª divisão uruguaia de 1900 a 2025: uma edição por título (AUF e FUF em 1923 e 1924; Torneo del Consejo Provisorio em 1926; temporadas no calendário europeu de 2005/06 a 2015/16). Apertura, Intermedio e Clausura são fases da edição. Jogos de 1900, 1901, 1905, 1908, 1916, 1932-1974 e 1994 em diante; nos outros anos, só a tabela final e o campeão (nenhuma fonte pública tem os jogos).
 
 ## 2. Edições, fontes e regras
@@ -51,8 +51,8 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 59.
-- **Edições com alguma tabela divergente** (22; motivo no relatório, na edição): 1900, 1901, 1905, 1908, 1916, 1932, 1933, 1934, 1951, 1960, 1961, 1962, 1965, 1967, 1994, 1995, 1996, 1997, 1998, 2000, 2002, 2004.
+- **Edições em que todas as tabelas fecham com os jogos:** 58.
+- **Edições com alguma tabela divergente** (23; motivo no relatório, na edição): 1900, 1901, 1905, 1908, 1916, 1932, 1933, 1934, 1951, 1960, 1961, 1962, 1965, 1967, 1994, 1995, 1996, 1997, 1998, 2000, 2002, 2004, 2014/15.
 - **Edições sem tabela para conferir** (45): 1902, 1903, 1906, 1907, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1917, 1918, 1919, 1920, 1921, 1922, 1923 AUF, 1923 FUF, 1924 AUF, 1924 FUF, 1926, 1927, 1928, 1929, 1931, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 2000 (293 de 292), 2004 (252 de 251), 2007/08 (244 de 243), 2011/12 (243 de 242), 2020 (302 de 301), 2022 (300 de 299), 2023 (301 de 300).
@@ -117,9 +117,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1983 a 1989: 13 clubes
 - 1990 a 1991: 14 clubes
 - 1992 a 1995: 13 clubes
-- 1996: 12 clubes
-- 1997: 13 clubes
-- 1998: 12 clubes
+- 1996 a 1998: 12 clubes
 - 1999: 15 clubes
 - 2000 a 2005: 18 clubes
 - 2005/06: 20 clubes
@@ -249,8 +247,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 105 edições
-- calculada: 21 edições
+- RSSSF: 106 edições
+- calculada: 20 edições
 
 **Observações das edições:**
 
@@ -450,7 +448,7 @@ Registradas em `coleta/uru-1/explicacoes.py`; cada uma também aparece no relat�
 - **uru56 · 127:** «5-1 Liverpool» → «3-1 Liverpool»: o 2º Peñarol x Liverpool aparece como 5-1, igual ao 1º; a Wikipédia em espanhol (Campeonato Uruguayo 1956) traz 3-1, que fecha com a tabela publicada para os dois clubes
 - **uru40 · 119:** «3-9 Peñarol» → «3-0 Peñarol»: "3-9" não fecha com a tabela; com 3-0 (vitória do Wanderers) as linhas dos dois clubes fecham com ela
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 15)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 16)
 
 - **1994 · uru94:317:** [data = 1994-11-20] 3º jogo da final (decisivo): data pela Wikipédia em espanhol; a página da RSSSF não dá data (UY-014)
 - **2018 · uru2018:1010:** [descartado] Supercopa 2019 (03/02/2019) entre o campeão e o vencedor da tabela anual: outra competição, não a final do campeonato (UY-013)
@@ -467,6 +465,7 @@ Registradas em `coleta/uru-1/explicacoes.py`; cada uma também aparece no relat�
 - **1947 · uru47:175:** [fase = Desempate do 2º lugar] jogo do triangular pelo 2º lugar
 - **1947 · uru47:179:** [fase = Desempate do 2º lugar] jogo do triangular pelo 2º lugar (não jogado)
 - **1994 · uru94:314:** [descartado] linha com os dois primeiros jogos da final ("1-1 1-1"): vira dois jogos escritos à mão (EXTRAS)
+- **1997 · uru97:163:** [gm = 0, gv = 2, obs = jogo dado ao Rampla Juniors por 2-0 (a página: "awarded 2-0 to Rampla")] Peñarol x Rampla abandonado com 0-0 aos 48' e dado ao Rampla ("awarded 2-0 to Rampla"): Peñarol 0-2 Rampla (RC5-407)
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 2)
 

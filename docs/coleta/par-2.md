@@ -516,7 +516,7 @@ Gerado por `python coleta/par-2/importar.py`. Pacote em `data/coleta/par-2/pacot
 ### 2005
 
 - rebaixados: Pettirossi de Encarnación, River Plate de Asunción (fontes: Wikipédia e RSSSF)
-- abandonado/suspenso, sem valer — 2 de Mayo Sol de América (2005-06-17): abandoned at 1-0 in 52' due to
+- abandonado/suspenso, sem valer — 2 de Mayo Sol de América (2005-06-17): abandoned at 1-0 in 52' due to heavy rain
 
 ### 2006
 

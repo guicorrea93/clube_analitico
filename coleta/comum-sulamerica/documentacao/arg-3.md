@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 14341 (14320 com placar); **gols:** 31884; **gols com autor:** 146 (0%); **cartões:** 0.
 - **Clubes:** 120; **artilheiros:** 3 edições com artilheiro (3 linhas, com empates).
 - **Classificação final:** 43 edições; **tabelas publicadas guardadas para conferência:** 1471 linhas.
-- **No banco:** sim; **último commit do pacote:** c91955e24.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 3º nível argentino de 1900 a 2026, com o nome de cada época: Tercera División (1900-1910), Segunda División (1911-1926), División Intermedia (1927-1932), Tercera División (1933-1949), Primera División Amateur (1950-1961), Segunda División (1962-1973), Primera División C (1974-1985) e Primera B Metropolitana (1986/87 em diante, os clubes diretamente filiados à AFA). Uma edição por título (lista de campeões da RSSSF): ligas rivais em 1912-1914 e 1919-1926; dois grupos em 2014, sem campeão; 2019/20 cancelado, sem campeão, e o Torneo Transición 2020 à parte. Jogos de 1986/87 em diante; antes, só o campeão. O 3º nível do interior (Torneo del Interior, Argentino A, Federal A) fica de fora.
 
 ## 2. Edições, fontes e regras
@@ -630,7 +630,7 @@ Registradas em `coleta/arg-3/explicacoes.py`; cada uma também aparece no relat�
 - **arg2018 · 2177:** «[Jun 5, Tue]» → «[May 5, Sat]»: quartas do Reducido em 5 de maio (Wikipédia es 2017-18; a página dá junho, depois das semifinais de 10 e 15/05)
 - **arg2018 · 2180:** «[Jun 6, Wed]» → «[May 6, Sun]»: quartas do Reducido em 6 de maio (Wikipédia es 2017-18; a página dá junho)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 45)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 47)
 
 - **2017/18 · arg2018:1786:** [decidido fora de campo] abandonado no intervalo com 0-0; o tribunal deu 0-1 contra o Español e 0-0 para o Sacachispas (nota da página, como na arg-2 em 2016/17)
 - **1998/99 · arg3-99:111:** [vale o placar de campo, gm = 3, gv = 1, obs = abandonado aos 89' com 3-1; o placar valeu ("score allowed to stand")] abandonado aos 89' com 3-1, "score allowed to stand": vale o 3-1 (as tabelas contam: Tristán Suárez 34 J 51-33) (ARG3-011)
@@ -644,6 +644,8 @@ Registradas em `coleta/arg-3/explicacoes.py`; cada uma também aparece no relat�
 - **1998/99 · arg3-99:70:** [obs = suspenso aos 67', com 2-2, pela chuva, num dia da rodada 5 (a página dá só o intervalo de 26/09 a 29/09/1998) e completado em 29/09/1998 (os 23' que faltavam) (QU-005, ARG3-020)] o resto do jogo (23') foi em 29/09/1998, a data ao lado do placar na página; o jogo começou na rodada 5, que a página dá como intervalo: sem data (D-228, QU-005, ARG3-020)
 - **1997/98 · arg3-98:159:** [gm = 3, gv = 0, obs = placar trocado: a página da RSSSF dá 0-0; as tabelas da RSSSF e da Wikipédia es só fecham com 3-0 (Deportivo Armenio 52-39, San Telmo 31-45)] 0-0 na página; o 3-0 é o único placar que fecha as tabelas da RSSSF e da es (ARG3-025)
 - **2000/01 · arg3-01:18:** [gm = 0, gv = 0, obs = placar trocado: a página da RSSSF dá 0-1; as tabelas da RSSSF e da Wikipédia es só fecham com 0-0 (Defensores de Belgrano 57-40, Deportivo Morón 32-32)] 0-1 na página; o 0-0 é o único placar que fecha as tabelas da RSSSF e da es (ARG3-025)
+- **1999/00 · arg3-00:375:** [wo_v, nota = , gols_texto = , obs = a AFA deu a derrota ao Leandro N. Alem, que não pagou a segurança policial (a página: "Deportivo Armenio won the match")] "L.N. Alem awd Deportivo Armenio": a AFA deu a vitória ao Deportivo Armenio, sem placar (RC5-407)
+- **1994/95 · arg3-95:390:** [nota = Suspended in 62'; continued Feb 8][Argentino de Rosario com 2 pontos a menos] "Argentino (Rosario) deducted 2 points" em português (RC5-421)
 - **1987/88 · arg3-88:319:** [obs = sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)] sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)
 - **1987/88 · arg3-88:320:** [obs = sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)] sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)
 - **1987/88 · arg3-88:321:** [obs = sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)] sem data: a página põe a rodada 21 em 12/12/1987, o dia da rodada 20, com os mesmos clubes (erro da página) (ARG3-020)

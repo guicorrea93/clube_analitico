@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 119, de 1903 a 2025; 67 sem jogos.
-- **Jogos:** 6108 (6064 com placar); **gols:** 15608; **gols com autor:** 7607 (49%); **cartões:** 0.
+- **Jogos:** 6108 (6065 com placar); **gols:** 15613; **gols com autor:** 7618 (49%); **cartões:** 0.
 - **Clubes:** 69; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 57 edições; **tabelas publicadas guardadas para conferência:** 798 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 2ª divisão uruguaia de 1903 a 2025, com o torneio de cada época: Segunda División (1903-1914, com times reservas), Divisional Intermedia (1915-1931 e 1936-1941), Primera División da Liga Uruguaya de Football Amateur (1932-1934) e Primera "B" / Segunda División Profesional (1942 em diante). Antes de 1942 só o campeão; de 1942 em diante, jogos de 1942-1956, 1960, 1965, 1969, 1970, 1983-1998, 2005, 2006 e 2009/10-2025; os outros anos com o campeão (e a tabela, quando há).
 
 ## 2. Edições, fontes e regras
@@ -46,8 +46,8 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 39.
-- **Edições com alguma tabela divergente** (13; motivo no relatório, na edição): 1943, 1945, 1960, 1970, 1984, 1986, 1992, 1995, 2011/12, 2012/13, 2015/16, 2017, 2018.
+- **Edições em que todas as tabelas fecham com os jogos:** 40.
+- **Edições com alguma tabela divergente** (12; motivo no relatório, na edição): 1943, 1945, 1960, 1970, 1984, 1986, 1992, 1995, 2012/13, 2015/16, 2017, 2018.
 - **Edições sem tabela para conferir** (67): 1903, 1905, 1906, 1907, 1908, 1909, 1910, 1911, 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1927, 1928, 1929, 1931, 1932 Liga Amateur, 1933 Liga Amateur, 1934 Liga Amateur, 1936, 1937, 1938, 1939, 1940, 1941, 1957, 1958, 1959, 1961, 1962, 1963, 1964, 1966, 1967, 1968, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2006/07, 2007/08, 2008/09.
 - **Edições com menos jogos que o esperado:** 1945 (55 de 56).
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 2018 (184 de 182), 2019 (139 de 138).
@@ -68,7 +68,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 78 | 0% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 656 | 0% | 0% | 99% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 1240 | 24% | 0% | 99% | 0% | 0% | 0% | 16% | 0.0 |
-| 2000s | 11 | 140 | 100% | 0% | 94% | 0% | 0% | 0% | 93% | 0.0 |
+| 2000s | 11 | 140 | 100% | 0% | 94% | 0% | 0% | 0% | 94% | 0.0 |
 | 2010s | 10 | 1702 | 100% | 0% | 95% | 0% | 0% | 0% | 99% | 0.0 |
 | 2020s | 6 | 1142 | 100% | 0% | 96% | 0% | 0% | 0% | 100% | 0.0 |
 

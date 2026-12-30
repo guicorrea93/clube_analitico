@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 111, de 1913 a 2026; 82 sem jogos.
-- **Jogos:** 2854 (2805 com placar); **gols:** 8150; **gols com autor:** 7300 (90%); **cartões:** 0.
+- **Jogos:** 2854 (2804 com placar); **gols:** 8148; **gols com autor:** 7320 (90%); **cartões:** 0.
 - **Clubes:** 73; **artilheiros:** 11 edições com artilheiro (11 linhas, com empates).
 - **Classificação final:** 31 edições; **tabelas publicadas guardadas para conferência:** 693 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 3º nível uruguaio de 1913 a 2026, com o torneio de cada época: División Extra (1913-1941), Divisional Intermedia (1942-1971) e Segunda División Amateur e sucessoras (1972 em diante: Primera C, Liga Metropolitana Amateur, Segunda Divisional B Amateur, Primera Divisional Amateur, Tercera Divisional). Uma edição por título das listas da RSSSF. Jogos de 1996 em diante; antes, só o campeão (1994 com as tabelas). Os torneios do interior (OFI) ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -63,7 +63,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1980s | 10 | 0 | — | — | — | — | — | — | — | — |
 | 1990s | 10 | 204 | 84% | 0% | 96% | 0% | 0% | 0% | 56% | 0.0 |
-| 2000s | 10 | 629 | 99% | 0% | 98% | 0% | 0% | 0% | 88% | 0.0 |
+| 2000s | 10 | 629 | 99% | 0% | 98% | 0% | 0% | 0% | 89% | 0.0 |
 | 2010s | 9 | 870 | 100% | 0% | 99% | 0% | 0% | 0% | 89% | 0.0 |
 | 2020s | 7 | 1151 | 100% | 0% | 97% | 0% | 0% | 0% | 98% | 0.0 |
 
@@ -530,12 +530,6 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Uruguai)"; c
 - Identidade a conferir: "Italiano" de 1990 em diante ficou como o Deportivo Italiano (o Sportivo Italiano, campeão de 1985, é outro); "Huracán" de 1954 em diante, o de Paso de la Arena.
 - 2026: falta a última rodada do Torneo Final e o Segundo Ascenso (D-30).
 - Fora do escopo: os torneios do interior (OFI) e a Divisional D (4º nível).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/uru-3.md`):
-
-- URU3-005 (alta) B classificação — 2026: RSSSF uru2026 'Torneo Final' (turno único dos 18): 1 Bella Vista 37 'Promoted', 2 Deportivo Colonia 34 (17 J), 3 Bella Italia 32 (16 J), 4 Salto 30...; o 'Segundo Ascenso' (Deutscher, campeão do Torneo Inicial, x o 2º do
-- RC5-416 (media) C jogos — 2026: RSSSF uru2026 (Last updated 22/12/2026): Torneo Final completo, 1 Bella Vista 40, 2 Sportivo Bella Italia 35 [Segundo Ascenso], 3 CD Colonia 34, 4 Salto 33...; Segundo Ascenso [Dec 13] Bella Italia 2-0 Deutscher FK (Lemo
-- RC5-420 (baixa) C observação em inglês — 2004; 2018; 2024; 2025; vários: RSSSF (texto do colchete) | SUGESTÃO: traduzir como nas copas ('com prorrogação', 'nos pênaltis', 'não jogado por não ter importância') e tirar o resto em inglês; fonte: as páginas; mexer em: coleta/uru-3/ler_rsssf.py (o
 
 ## 10. Arquivos e comandos
 

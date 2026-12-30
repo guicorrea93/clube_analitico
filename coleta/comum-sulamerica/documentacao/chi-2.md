@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 92, de 1935 a 2026; 20 sem jogos.
-- **Jogos:** 14339 (14325 com placar); **gols:** 39877; **gols com autor:** 6416 (16%); **cartões:** 0.
+- **Jogos:** 14339 (14327 com placar); **gols:** 39883; **gols com autor:** 6422 (16%); **cartões:** 0.
 - **Clubes:** 83; **artilheiros:** 9 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 76 edições; **tabelas publicadas guardadas para conferência:** 1743 linhas.
-- **No banco:** sim; **último commit do pacote:** 9b13dd49c.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 2ª divisão chilena de 1935 a 2026, com o torneio de cada época: Serie B (1935-1941, a divisão de baixo da liga profissional), División de Ascenso (1943-1948), División de Honor Amateur (1949-1951), Segunda División (1952-1995), Primera B (1996-2024) e Liga de Ascenso (2025 em diante). Uma edição por título da lista de campeões (RSSSF até 2020, Wikipédia em espanhol de 2021 em diante); 1997 com Apertura e Clausura e os torneios de Transición de 2013 e 2017 à parte. Jogos de 1952 a 1983 e de 1996 a 2026 (2012 e 2013/14 só as fases finais); de 1984 a 1995, as tabelas e as liguillas; antes de 1952, só o campeão e o vice.
 
 ## 2. Edições, fontes e regras
@@ -52,8 +52,8 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 40.
-- **Edições com alguma tabela divergente** (33; motivo no relatório, na edição): 1952, 1957, 1958, 1960, 1961, 1967, 1968, 1970, 1973, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1989, 1996, 1997 Apertura, 1997 Clausura, 2002, 2003, 2004, 2005, 2008, 2009, 2010, 2016/17, 2021, 2023, 2024.
+- **Edições em que todas as tabelas fecham com os jogos:** 41.
+- **Edições com alguma tabela divergente** (32; motivo no relatório, na edição): 1952, 1957, 1958, 1960, 1961, 1967, 1968, 1970, 1973, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1989, 1996, 1997 Apertura, 1997 Clausura, 2003, 2004, 2005, 2008, 2009, 2010, 2016/17, 2021, 2023, 2024.
 - **Edições sem tabela para conferir** (19): 1935, 1936, 1937, 1938, 1940, 1941, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1992, 1993, 1994, 1995.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
@@ -525,7 +525,7 @@ Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relat�
 - **chile09 · 2192:** «Pablo López   [38]» → «Pablo López 38]»: colchete a mais antes do minuto
 - **chile2010 · 1658:** «Marcelo Corrales 1 (40")]» → «Marcelo Corrales]»: "1 (40\")": minuto ilegível (1 ou 40), fica sem minuto
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 8)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 9)
 
 - **2021 · wiki-es_2021:1769:** [wo_v, gm = 2, gv = 1] 0-3 do Tribunal de Disciplina da ANFP ("San Marcos de Arica fue sancionado con un marcador de 0-3 frente a Barnechea", Wikipédia em espanhol (Primera B de Chile 2021, seção "Sanciones")); em campo 2-1 (transfermarkt)
 - **2023 · wiki-es_2023:2678:** [wo_v, gm = 0, gv = 0] 0-3 do Tribunal de Disciplina da ANFP (05/10/2023: o La Serena escalou Henry Sanhueza, suspenso); em campo 0-0 (nota da Wikipédia em espanhol, Primera B de Chile 2023)
@@ -535,6 +535,7 @@ Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relat�
 - **2024 · wiki-es_2024:2896:** [wo_v, gm = None, gv = None, obs = não disputado (falta de garantias de segurança): o Tribunal deu a vitória à Universidad de Concepción ("Santiago Wanderers es perdedor de este partido por el marcador de 0 - 3")] não disputado; 0-3 do tribunal contra o Santiago Wanderers (nota da Wikipédia em espanhol, Primera B de Chile 2024): W.O. sem gols (D-59)
 - **2024 · wiki-es_2024:2217:** [gm = 1, gv = 0] 1-0 pela tabela da RSSSF (chile2024:793), pela tabela da própria Wikipédia (Deportes La Serena 42-15, Santiago Morning 35-35) e pelo transfermarkt; a linha do jogo na Wikipédia dá 2-1
 - **2002 · chile02:1659:** [fase = Desempate do 6º lugar, grupo = , rodada = None] "Sixth Place Playoff" (chile02:1658), desempate entre os empatados em 6º do grupo A: fora da tabela do grupo (que fecha com os 14 jogos de cada um)
+- **2009 · chile09:1519:** [wo_v, gm = 2, gv = 0] vitória dada ao Deportes Copiapó ("awarded 0-3, originally 2-0", chile09); com vencedor é "wo" (RC5-407)
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 1)
 
@@ -672,11 +673,6 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Chile)"; con
 
 - CHI2-013 (media) B classificação (D-02) — 1989; 1990; 1991: RSSSF chile89-91: tabelas da fase regular (2 zonas de 12) e das liguillas, com os pontos da 1ª fase levados ('points regular phase carried over') | SUGESTÃO: números = tabela da fase regular + liguilla (D-02: a campanha 
 - CHI2-022 (baixa) E clubes (cadastro) — -: RSSSF chile83 (Tercera): 'Iván Mayo (Villa Alemana) - Promoted'; PN4-016 ('Metropolitana de Santiago' em todos); es 1970-1972: 'Bádminton de Curicó' (mesmo artigo do Badminton), RSSSF chile68 'Iberia-Puente Alto (Puente 
-- CHI2-025 (baixa) C datas e pênaltis — 2014/15; 2017 Transición: es 2014-15 remete ao 'Anexo: ... Resultados' com as datas; es 2017 Transición: '0 - 1 {{small|(4:5 [[Tiros desde el punto penal|p.]])}}' | SUGESTÃO: datas do anexo da es; pênaltis 4-5; mexer em: coleta/chi-2/wikipedia_jo
-- RC5-389 (media) B ordem dos finalistas da liguilla (D-02) — 2024; 2025: Jogos do próprio pacote (2024-0251/0252, 2025-0251/0252) e RSSSF chile2024 e chile2025 (liguilla de promoção) | SUGESTÃO: na mesma fase alcançada, o vencedor do mata-mata acima do perdedor (2024: Limache 3º, Rangers 4º; 
-- RC5-390 (baixa) B bônus de pontos (como o CHI2-011) — 1986; 1987: RSSSF chilecup86 (zona Norte: O'Higgins [+2], Coquimbo [+1], Wanderers [+1]; Sul: Malleco [+1]) e chile87 (La Serena [+2], Coquimbo [+1], O'Higgins [+1], Temuco [+2]) | SUGESTÃO: ajuste = bônus da tabela, como em 1979-19
-- RC5-391 (baixa) D observação das edições antigas — 1935-1941; 1947: CHI2-020 (os vices vêm das Wikipédias es e en; 1947 'com a fonte única na observação') | SUGESTÃO: observação 'vice pelas Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão)' em 1935-1941 e 'vice só pela RSSSF' 
-- RC5-392 (baixa) C grupos da primeira fase — 1976: RSSSF chile76: First Stage em 'Northern Group' e 'Southern Group' (8 clubes, 21 jogos cada) | SUGESTÃO: grupo Norte/Sul nos jogos e tipo 'grupos' (2) na fase; fonte: https://www.rsssf.org/tablesc/chile76.html ; mexer em:
 
 ## 10. Arquivos e comandos
 

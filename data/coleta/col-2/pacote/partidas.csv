@@ -1001,7 +1001,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0026,2001,Primeira fase,,4,2001-04-08,,El Cóndor,Chía FC,2,1,,,,,,,RSSSF,rsssf:col01:1215,,
 2001-0027,2001,Primeira fase,,4,2001-04-08,,Pumas de Casanare,Boyacá Chicó,1,1,,,,,,,RSSSF,rsssf:col01:1217,,
 2001-0028,2001,Primeira fase,,4,2001-04-08,,Leones FC,Girardot FC,0,3,,,,,,,RSSSF,rsssf:col01:1219,,
-2001-0029,2001,Primeira fase,,4,2001-04-08,,Atlético Bello,Deportivo Antioquia,2,0,,,awd,,,,RSSSF,rsssf:col01:1221,R.Romaña]                         to follow rules on fielding youth players,"decidido fora de campo; awarded 2-0; originally 0-1, Itagüí failed"
+2001-0029,2001,Primeira fase,,4,2001-04-08,,Atlético Bello,Deportivo Antioquia,2,0,,,awd,,,,RSSSF,rsssf:col01:1221,R.Romaña,"decidido fora de campo; awarded 2-0; originally 0-1, Itagüí failed to follow rules on fielding youth players"
 2001-0030,2001,Primeira fase,,4,2001-04-08,,Deportes Quindío,Deportivo El Cerrito,0,0,,,,,,,RSSSF,rsssf:col01:1223,,
 2001-0031,2001,Primeira fase,,4,2001-04-08,,Expreso Palmira,Escuela Carlos Sarmiento Lora,2,2,,,,,,,RSSSF,rsssf:col01:1224,,
 2001-0032,2001,Primeira fase,,4,2001-04-08,,Unión Magdalena,Alianza FC,1,1,,,,,,,RSSSF,rsssf:col01:1226,,
@@ -1059,7 +1059,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0084,2001,Segunda fase,,11,2001-05-27,,Girardot FC,Expreso Palmira,4,2,,,,,,,RSSSF,rsssf:col01:1331,,
 2001-0085,2001,Segunda fase,,11,2001-05-27,,Escuela Carlos Sarmiento Lora,Deportivo Antioquia,3,3,,,,,,,RSSSF,rsssf:col01:1332,,
 2001-0086,2001,Segunda fase,,11,2001-05-27,,Deportivo El Cerrito,Deportes Quindío,0,4,,,,,,,RSSSF,rsssf:col01:1333,,
-2001-0087,2001,Segunda fase,,11,2001-05-27,,Unión Magdalena,Cúcuta Deportivo,2,0,,,awd,,,,RSSSF,rsssf:col01:1334,,abandoned after the expulsion of 5 players of
+2001-0087,2001,Segunda fase,,11,2001-05-27,,Unión Magdalena,Cúcuta Deportivo,2,0,,,awd,,,,RSSSF,rsssf:col01:1334,,decidido fora de campo; abandoned after the expulsion of 5 players of Magdalena in 40' at 2-0; apparently awarded 2-0
 2001-0088,2001,Segunda fase,,11,2001-05-28,,Leones FC,Atlético Bello,1,1,,,,,,,RSSSF,rsssf:col01:1337,,
 2001-0089,2001,Segunda fase,,12,2001-06-02,,Chía FC,Unión Magdalena,3,1,,,,,,,RSSSF,rsssf:col01:1340,,
 2001-0090,2001,Segunda fase,,12,2001-06-02,,Boyacá Chicó,Cúcuta Deportivo,1,0,,,,,,,RSSSF,rsssf:col01:1341,,
@@ -1138,7 +1138,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0163,2001,Quadrangulares semifinais,A,1,2001-08-05,,Leones FC,Deportes Quindío,1,1,,,,,,,RSSSF,rsssf:col01:1487,,
 2001-0164,2001,Quadrangulares semifinais,B,1,2001-08-05,,Cúcuta Deportivo,Expreso Palmira,2,0,,,,,,,RSSSF,rsssf:col01:1488,,
 2001-0165,2001,Quadrangulares semifinais,A,2,2001-08-12,,Girardot FC,Leones FC,0,1,,,,,,,RSSSF,rsssf:col01:1491,,
-2001-0166,2001,Quadrangulares semifinais,B,2,2001-08-12,,Unión Magdalena,Cúcuta Deportivo,2,0,,,,,,,RSSSF,rsssf:col01:1492,,jogo repetido (o primeiro foi suspenso)
+2001-0166,2001,Quadrangulares semifinais,B,2,2001-08-12,,Unión Magdalena,Cúcuta Deportivo,2,0,,,,,,,RSSSF,rsssf:col01:1492,,
 2001-0167,2001,Quadrangulares semifinais,A,2,2001-08-12,,Deportes Quindío,Atlético Bello,2,1,,,,,,,RSSSF,rsssf:col01:1493,,
 2001-0168,2001,Quadrangulares semifinais,B,2,2001-08-12,,Expreso Palmira,Boyacá Chicó,2,3,,,,,,,RSSSF,rsssf:col01:1494,,
 2001-0169,2001,Quadrangulares semifinais,A,3,2001-08-18,,Atlético Bello,Leones FC,1,1,,,,,,,RSSSF,rsssf:col01:1498,,
@@ -1548,9 +1548,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0010,2005,Primeira fase,,2,2005-03-19,,Academia FC,Cortuluá,1,1,,,,,,,RSSSF,rsssf:col05:1206,,
 2005-0011,2005,Primeira fase,,2,2005-03-19,,Girardot FC,Cúcuta Deportivo,0,1,,,,,,,RSSSF,rsssf:col05:1207,,
 2005-0012,2005,Primeira fase,,2,2005-03-19,,Internacional de Bogotá,Patriotas Boyacá,0,0,,,,,,,RSSSF,rsssf:col05:1208,,
-2005-0013,2005,Primeira fase,,2,2005-03-19,,Deportivo Antioquia,Valledupar FC,0,3,,,awd,,,,RSSSF,rsssf:col05:1209,,"decidido fora de campo; awarded 0-3, originally 0-0;"
+2005-0013,2005,Primeira fase,,2,2005-03-19,,Deportivo Antioquia,Valledupar FC,0,3,,,awd,,,,RSSSF,rsssf:col05:1209,,"decidido fora de campo; awarded 0-3, originally 0-0; Florida used ineligible player"
 2005-0014,2005,Primeira fase,,2,2005-03-20,,Bajo Cauca FC,Bogotá FC,2,1,,,,,,,RSSSF,rsssf:col05:1211,,
-2005-0015,2005,Primeira fase,,2,2005-03-20,,Expreso Rojo,Leones FC,3,0,,,awd,,,,RSSSF,rsssf:col05:1212,,"decidido fora de campo; awarded 3-0, originally 0-2;"
+2005-0015,2005,Primeira fase,,2,2005-03-20,,Expreso Rojo,Leones FC,3,0,,,awd,,,,RSSSF,rsssf:col05:1212,,"decidido fora de campo; awarded 3-0, originally 0-2; Rionegro used ineligible player"
 2005-0016,2005,Primeira fase,,2,2005-03-23,,Centauros Villavicencio,Atlético Bello,1,0,,,,,,,RSSSF,rsssf:col05:1214,,
 2005-0017,2005,Primeira fase,,2,2005-04-13,,Barranquilla FC,Pumas de Casanare,1,2,,,,,,,RSSSF,rsssf:col05:1216,,
 2005-0018,2005,Primeira fase,,2,2005-05-11,,Atlético FC de Cali,Alianza FC,1,1,,,,,,,RSSSF,rsssf:col05:1218,,
@@ -1566,8 +1566,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0028,2005,Primeira fase,,4,2005-04-02,,Atlético Bello,Girardot FC,3,1,,,,,,,RSSSF,rsssf:col05:1237,,
 2005-0029,2005,Primeira fase,,4,2005-04-02,,Barranquilla FC,Valledupar FC,1,1,,,,,,,RSSSF,rsssf:col05:1238,,
 2005-0030,2005,Primeira fase,,4,2005-04-02,,Academia FC,Patriotas Boyacá,1,1,,,,,,,RSSSF,rsssf:col05:1239,,
-2005-0031,2005,Primeira fase,,4,2005-04-02,,Internacional de Bogotá,Centauros Villavicencio,0,3,,,awd,,,,RSSSF,rsssf:col05:1240,,"decidido fora de campo; awarded 0-3, originally 1-0; La"
-2005-0032,2005,Primeira fase,,4,2005-04-02,,Deportivo Antioquia,Cortuluá,2,4,,,,,,,RSSSF,rsssf:col05:1241,,Equidad used ineligible player]
+2005-0031,2005,Primeira fase,,4,2005-04-02,,Internacional de Bogotá,Centauros Villavicencio,0,3,,,awd,,,,RSSSF,rsssf:col05:1240,,"decidido fora de campo; awarded 0-3, originally 1-0; La Equidad used ineligible player"
+2005-0032,2005,Primeira fase,,4,2005-04-02,,Deportivo Antioquia,Cortuluá,2,4,,,,,,,RSSSF,rsssf:col05:1241,,
 2005-0033,2005,Primeira fase,,4,2005-04-03,,Bajo Cauca FC,Alianza FC,1,1,,,,,,,RSSSF,rsssf:col05:1243,,
 2005-0034,2005,Primeira fase,,4,2005-04-03,,Expreso Rojo,Cúcuta Deportivo,1,0,,,,,,,RSSSF,rsssf:col05:1244,,
 2005-0035,2005,Primeira fase,,4,2005-04-03,,Atlético FC de Cali,Leones FC,0,1,,,,,,,RSSSF,rsssf:col05:1245,,
@@ -1580,7 +1580,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0042,2005,Primeira fase,,5,2005-04-10,,Cúcuta Deportivo,Academia FC,3,0,,,,,,,RSSSF,rsssf:col05:1257,,
 2005-0043,2005,Primeira fase,,5,2005-04-10,,Alianza FC,Barranquilla FC,0,0,,,,,,,RSSSF,rsssf:col05:1258,,
 2005-0044,2005,Primeira fase,,5,2005-04-10,,Valledupar FC,Pumas de Casanare,0,0,,,,,,,RSSSF,rsssf:col05:1259,,
-2005-0045,2005,Primeira fase,,5,2005-04-10,,Centauros Villavicencio,Expreso Rojo,0,3,,,awd,,,,RSSSF,rsssf:col05:1260,,"decidido fora de campo; awarded 0-3, originally 2-1;"
+2005-0045,2005,Primeira fase,,5,2005-04-10,,Centauros Villavicencio,Expreso Rojo,0,3,,,awd,,,,RSSSF,rsssf:col05:1260,,"decidido fora de campo; awarded 0-3, originally 2-1; Centauros used ineligible player"
 2005-0046,2005,Primeira fase,,6,2005-04-01,,Bogotá FC,Valledupar FC,3,0,,,,,,,RSSSF,rsssf:col05:1264,,
 2005-0047,2005,Primeira fase,,6,2005-04-01,,Deportivo Antioquia,Patriotas Boyacá,1,0,,,,,,,RSSSF,rsssf:col05:1265,,
 2005-0048,2005,Primeira fase,,6,2005-04-01,,Atlético Bello,Internacional de Bogotá,0,0,,,,,,,RSSSF,rsssf:col05:1266,,
@@ -2221,8 +2221,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0351,2006,Desempate da promoção (contra a 1ª divisão),,,2006-11-22,,Valledupar FC,Atlético Huila,0,1,,,,,,,RSSSF,rsssf:col06:1544,,
 2006-0352,2006,Desempate da promoção (contra a 1ª divisão),,,2006-11-29,,Atlético Huila,Valledupar FC,2,0,,,,,,,RSSSF,rsssf:col06:1547,,
 2007-0001,2007,Torneo I,B,1,2007-02-10,,Atlético Bello,Barranquilla FC,1,2,,,,,,,RSSSF,rsssf:col07:1019,,
-2007-0002,2007,Torneo I,B,1,2007-02-10,,Expreso Rojo,Centauros Villavicencio,0,3,,,awd,,,,RSSSF,rsssf:col07:1020,,"decidido fora de campo; awarded 0-3,"
-2007-0003,2007,Torneo I,B,1,2007-02-10,,Envigado,Bogotá FC,1,0,,,,,,,RSSSF,rsssf:col07:1021,,originally 1-0]
+2007-0002,2007,Torneo I,B,1,2007-02-10,,Expreso Rojo,Centauros Villavicencio,0,3,,,awd,,,,RSSSF,rsssf:col07:1020,,"decidido fora de campo; awarded 0-3, originally 1-0"
+2007-0003,2007,Torneo I,B,1,2007-02-10,,Envigado,Bogotá FC,1,0,,,,,,,RSSSF,rsssf:col07:1021,,
 2007-0004,2007,Torneo I,B,1,2007-02-11,,Unión Magdalena,Alianza FC,3,1,,,,,,,RSSSF,rsssf:col07:1023,,
 2007-0005,2007,Torneo I,B,1,2007-02-11,,Bajo Cauca FC,Córdoba FC,1,2,,,,,,,RSSSF,rsssf:col07:1024,,
 2007-0006,2007,Torneo I,B,1,2007-02-11,,Atlético FC de Cali,Cortuluá,1,0,,,,,,,RSSSF,rsssf:col07:1025,,

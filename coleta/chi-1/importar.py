@@ -40,6 +40,14 @@ NIVEL_FASE = {"": 0, "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0,
 WIKI: dict[str, str] = {}
 TOPS: dict[str, list] = {}
 TOPS_FONTE: dict[str, str] = {}   # temporada -> fonte, quando não é a chiletops (CH-018)
+# RC5-468 (30/12/2026): a ESPN escreve a mesma cidade de dois jeitos ("Valparaiso" e "Valparaíso", "Vina del Mar" e "Viña
+# del Mar") e às vezes com o país ("Yumbel, Chile"): fica a grafia com acento, a da maioria dos jogos da ESPN no Chile
+_CIDADE_ESPN = {"Valparaiso": "Valparaíso", "Vina del Mar": "Viña del Mar", "Yumbel, Chile": "Yumbel"}
+# 2005-apertura-0174 (revisão de 30/12/2026): "[at San Carlos de Apoquindo (stadium Univ. Católica)]" (chile05:509-510):
+# o estádio fica só com o nome; o que o parêntese diz vai para a observação, em português.
+# (temporada, "página:linha") -> (nota da página, estádio, observação)
+_LOCAL_NOTA = {("2005 Apertura", "chile05:510"): ("at San Carlos de Apoquindo (stadium Univ. Católica)", "San Carlos de Apoquindo",
+                                                  "no San Carlos de Apoquindo, estádio da Universidad Católica")}
 # CH-018 (D-17 d): sem a lista da RSSSF, a ficha da Wikipédia em espanhol da temporada (data/coleta/chi-1/wikipedia/);
 # 1968: a chiletops dá Carlos Reinoso 21, mas a es, o campeonatochileno.cl (Zárate 32, um a mais que Osvaldo Castro) e o
 # national-football-teams (32 em 35 jogos) dão Eladio Zárate: a 3ª fonte decide
@@ -459,7 +467,8 @@ def gravar(eds: list[dict]) -> None:
                 obs.append(f"jogo anulado{f' ({x.gm}-{x.gv})' if x and x.gm is not None else ''}")
                 gm = gv = None
             if x and x.nota:
-                obs.append(x.nota)
+                ln = _LOCAL_NOTA.get((e.temporada, x.texto))
+                obs.append(ln[2] if ln and x.nota == ln[0] else x.nota)
             if x and CORRIGE.get((e.temporada, x.texto), {}).get("obs"):   # CH-007, CH-013: placar corrigido, com a prova
                 obs.append(CORRIGE[(e.temporada, x.texto)]["obs"])
             if j["grupo"] == "Interzonal":
@@ -483,6 +492,8 @@ def gravar(eds: list[dict]) -> None:
                 if ex.get("obs"):
                     obs.append(ex["obs"])
             local = x.local if x else None
+            if x and (e.temporada, x.texto) in _LOCAL_NOTA:   # 2005-apertura-0174: só o nome do estádio
+                local = _LOCAL_NOTA[(e.temporada, x.texto)][1]
             loc_clube = clube(local, e.ano_inicio) if local else None
             estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
             cidade = (ex or {}).get("cidade")
@@ -516,6 +527,7 @@ def gravar(eds: list[dict]) -> None:
                 estadio = ge.get("estadio") or estadio
                 cidade = ge.get("cidade") or cidade
                 cidade = "La Serena" if cidade == "Estadio La Portada" else cidade   # CH-024: a ESPN põe o estádio no lugar da cidade
+                cidade = _CIDADE_ESPN.get(cidade, cidade)   # RC5-468: a mesma cidade escrita de dois jeitos pela ESPN
                 publico = publico or (ge.get("publico") or None)
                 gl, ct = outras_fontes.lances_espn(ge)
                 if gm is not None and esp == "" and sum(1 for g in gl if g["lado"] == "home") == gm and                         sum(1 for g in gl if g["lado"] == "away") == gv and all(g["jogador"] for g in gl):

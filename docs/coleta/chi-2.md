@@ -82,7 +82,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 | 1999 | 15 | 308 (308) | 840 | 0 | 4 / 0 | Unión Española | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2000 | 16 | 288 (288) | 794 | 0 | 5 / 0 | Unión San Felipe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2001 | 16 | 288 (288) | 772 | 0 | 5 / 0 | Deportes Temuco | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2002 | 16 | 338 (338) | 1006 | 973 | 5 / 1 | Deportes Puerto Montt | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2002 | 16 | 338 (338) | 1008 | 975 | 6 / 0 | Deportes Puerto Montt | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003 | 16 | 288 (288) | 850 | 844 | 3 / 2 | Everton de Viña del Mar | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2004 | 15 | 248 (248) | 704 | 699 | 3 / 3 | Deportes Melipilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2005 | 14 | 238 (238) | 613 | 606 | 3 / 2 | Santiago Morning | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -90,7 +90,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 | 2007 | 11 | 226 (226) | 503 | 494 | 2 / 0 | Provincial Osorno | RSSSF (chile07) |
 | 2008 | 12 | 270 (270) | 699 | 696 | 1 / 2 | Curicó Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2009 | 14 | 272 (272) | 706 | 703 | 3 / 4 | Unión San Felipe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2010 | 14 | 227 (227) | 569 | 562 | 1 / 2 | Deportes Iquique | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2010 | 14 | 227 (227) | 573 | 566 | 2 / 1 | Deportes Iquique | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2011 | 14 | 135 (135) | 358 | 321 | 5 / 0 | Deportes Antofagasta | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2012 | 14 | 2 (2) | 6 | 0 | 5 / 0 | San Marcos de Arica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2013 Transición | 14 | 90 (90) | 219 | 0 | 2 / 0 | Universidad de Concepción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -538,12 +538,9 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - CHI2-023: autores com erro de digitação da página ("78-pen", "39pe") corrigidos no texto (CONSERTA_TEXTO).
 - O "Sixth Place Playoff" do grupo A (Deportes Melipilla 2-1 Deportes La Serena, 15/09, em Viña del Mar, com juvenis; chile02:1658) é desempate do 6º lugar: sai da tabela do grupo e da campanha.
-- tabela publicada x jogos — chile02:1825: Magallanes tabela [14, 2, 4, 8, 16, 26] jogos [13, 2, 3, 8, 15, 25] — a outra tabela publicada (chile02) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — chile02:1825: San Marcos de Arica tabela [14, 2, 4, 8, 19, 30] jogos [13, 2, 3, 8, 18, 29] — a outra tabela publicada (chile02) fecha com os jogos: o erro é desta tabela
 - corrigido — Deportes Melipilla x Deportes La Serena (2002-09-15): "Sixth Place Playoff" (chile02:1658), desempate entre os empatados em 6º do grupo A: fora da tabela do grupo (que fecha com os 14 jogos de cada um)
 - rebaixados: Deportes Iquique (fontes: Wikipédia e RSSSF)
 - abandonado/suspenso, sem valer — San Marcos de Arica Lota Schwager (2002-05-25): abandoned at 0-0 in 44'
-- abandonado/suspenso, sem valer — San Marcos de Arica 1-1 Magallanes (2002-06-08): abandoned at 1-1 in 85';
 
 ### 2003
 
@@ -590,7 +587,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 - rebaixados: RSSSF x Wikipédia: San Marcos de Arica só na Wikipédia (ficha da Wikipédia (es_2005)); marcado (não joga a edição seguinte)
 - rebaixados das fontes não reconhecidos como clube desta edição: Melipilla (RSSSF chile05:2224; Deportes Melipilla, fora da edição)
 - rebaixados: Deportes Ovalle, Naval de Talcahuano, San Marcos de Arica (fontes: Wikipédia)
-- abandonado/suspenso, sem valer — Ñublense 2-3 Naval de Talcahuano (2005-03-27): abandoned at 2-3 in 75';
+- abandonado/suspenso, sem valer — Ñublense 2-3 Naval de Talcahuano (2005-03-27): abandoned at 2-3 in 75'; remaining 15' on Mar 30
 
 ### 2006
 
@@ -615,28 +612,26 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 - Apertura e Clausura com a etapa regional (zonas Norte e Sul) e a nacional: a tabela de cada torneio inteiro é conferida com as duas etapas. as linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - CHI2-023: autores com erro de digitação da página (colchete, parêntese ou "pe" a mais) corrigidos no texto (CONSERTA_TEXTO); "result stood" vai para a nota do jogo.
-- tabela publicada x jogos — chile09:1495: San Luis de Quillota tabela [19, 8, 7, 4, 25, 12] jogos [18, 8, 7, 3, 25, 9] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — chile09:1495: Deportes Copiapó tabela [19, 4, 5, 10, 12, 24] jogos [18, 3, 5, 10, 9, 24] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — chile09:1645: San Luis de Quillota tabela [6, 2, 2, 2, 4, 6] jogos [5, 2, 2, 1, 4, 3] — a outra tabela publicada (chile09) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — chile09:1645: Deportes Copiapó tabela [6, 1, 1, 4, 4, 8] jogos [5, 0, 1, 4, 1, 8] — a outra tabela publicada (chile09) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — chile09:1495: San Luis de Quillota tabela [19, 8, 7, 4, 25, 12] jogos [19, 8, 7, 4, 27, 9] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — chile09:1495: Deportes Copiapó tabela [19, 4, 5, 10, 12, 24] jogos [19, 4, 5, 10, 9, 26] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — chile09:1645: San Luis de Quillota tabela [6, 2, 2, 2, 4, 6] jogos [6, 2, 2, 2, 6, 3] — a outra tabela publicada (chile09) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — chile09:1645: Deportes Copiapó tabela [6, 1, 1, 4, 4, 8] jogos [6, 1, 1, 4, 1, 10] — a outra tabela publicada (chile09) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile09:1944: San Luis de Quillota tabela [19, 11, 6, 2, 24, 12] jogos [21, 11, 7, 3, 26, 15] — sobram 2 jogo(s) do clube na página
 - tabela publicada x jogos — chile09:1944: Santiago Wanderers tabela [19, 10, 8, 1, 29, 12] jogos [21, 11, 9, 1, 32, 14] — sobram 2 jogo(s) do clube na página
 - tabela publicada x jogos — chile09:2376: Santiago Wanderers tabela [38, 19, 14, 5, 62, 31] jogos [40, 20, 15, 5, 65, 33] — sobram 2 jogo(s) do clube na página
-- tabela publicada x jogos — chile09:2376: San Luis de Quillota tabela [38, 19, 13, 6, 49, 24] jogos [39, 19, 14, 6, 51, 24] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — chile09:2376: Deportes Copiapó tabela [38, 7, 9, 22, 27, 54] jogos [37, 6, 9, 22, 24, 54] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — chile09:2376: San Luis de Quillota tabela [38, 19, 13, 6, 49, 24] jogos [40, 19, 14, 7, 53, 24] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — chile09:2376: Deportes Copiapó tabela [38, 7, 9, 22, 27, 54] jogos [38, 7, 9, 22, 24, 56] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- corrigido — San Luis de Quillota x Deportes Copiapó (2009-02-07): vitória dada ao Deportes Copiapó ("awarded 0-3, originally 2-0", chile09); com vencedor é "wo" (RC5-407)
 - rebaixados: Deportes Melipilla (fontes: Wikipédia e RSSSF)
-- decidido fora de campo — San Luis de Quillota Deportes Copiapó (2009-02-07): in Limache; awarded
+- W.O./pontos para o visitante — San Luis de Quillota Deportes Copiapó (2009-02-07): in Limache; awarded 0-3, originally 2-0
 
 ### 2010
 
 - As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - CHI2-023: autores com erro de digitação da página (colchete, parêntese ou "pe" a mais) corrigidos no texto (CONSERTA_TEXTO); "result stood" vai para a nota do jogo.
-- tabela publicada x jogos — chile2010:1449: Unión Temuco tabela [24, 12, 5, 7, 35, 27] jogos [23, 11, 5, 7, 32, 26] — a diferença vem de Rangers de Talca x Unión Temuco (2010-03-28), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — chile2010:1449: Rangers de Talca tabela [24, 8, 4, 12, 26, 33] jogos [23, 8, 4, 11, 25, 30] — a diferença vem de Rangers de Talca x Unión Temuco (2010-03-28), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — chile2010:2007: Curicó Unido tabela [14, 6, 4, 4, 19, 12] jogos [15, 6, 5, 4, 19, 12] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — chile2010:2007: Unión Temuco tabela [14, 6, 2, 6, 19, 22] jogos [15, 6, 3, 6, 19, 22] — sobram 1 jogo(s) do clube na página
 - rebaixados: Provincial Osorno (fontes: Wikipédia e RSSSF)
-- abandonado/suspenso, sem valer — Rangers de Talca 1-3 Unión Temuco (2010-03-28): abandoned at 1-3 in 79';
 
 ### 2011
 

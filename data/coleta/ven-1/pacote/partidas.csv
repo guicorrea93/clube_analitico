@@ -1596,7 +1596,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1973-0142,1973,Primeira fase,,,1973-12-16,,Estudiantes de Mérida,Anzoátegui FC (1967),1,0,,,awd,,,,RSSSF,rsssf:venez73:175,,"W.O. (""Forfeit"" na RSSSF): placar dado 1-0"
 1973-0143,1973,Primeira fase,,,1973-12-16,,Portuguesa FC,Deportivo Italia,1,0,,,,,,,RSSSF,rsssf:venez73:176,,
 1973-0144,1973,Primeira fase,,,1973-12-16,,Unión Deportiva Canarias,Deportivo Portugués,3,2,,,,,,,RSSSF,rsssf:venez73:177,,
-1973-0145,1973,Desempate do 2º lugar,,,1973-12-20,,Valencia FC,Estudiantes de Mérida,0,0,4,2,,,,,RSSSF,rsssf:venez73:192,,4-2 on penalties
+1973-0145,1973,Desempate do 2º lugar,,,1973-12-20,,Valencia FC,Estudiantes de Mérida,0,0,4,2,,,,,RSSSF,rsssf:venez73:192,,pênaltis 4-2
 1974-0001,1974,Primeira fase,,,1974-03-30,,Anzoátegui FC (1967),Estudiantes de Mérida,2,2,,,,,,,RSSSF,rsssf:venez74:27,,
 1974-0002,1974,Primeira fase,,,1974-03-31,,Deportivo Galicia,Valencia FC,2,2,,,,,,,RSSSF,rsssf:venez74:28,,
 1974-0003,1974,Primeira fase,,,1974-03-31,,Portuguesa FC,Tiquire-Canarias,2,1,,,,,,,RSSSF,rsssf:venez74:29,,
@@ -5053,7 +5053,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1992-93-0238,1992/93,Primeira fase,,,1993-05-30,,Minervén,Atlético Zamora,3,0,,,,,,,RSSSF,rsssf:venez93:301,,
 1992-93-0239,1992/93,Primeira fase,,,1993-05-30,,Universidad de Los Andes,Deportivo Táchira,0,2,,,,,,,RSSSF,rsssf:venez93:302,,
 1992-93-0240,1992/93,Final,,,1993-06-06,,Minervén,CS Marítimo,1,0,,,,,,,RSSSF,rsssf:venez93:326,,
-1992-93-0241,1992/93,Final,,,1993-06-13,,CS Marítimo,Minervén,1,0,7,6,,,,,RSSSF,rsssf:venez93:327,,7-6 pen
+1992-93-0241,1992/93,Final,,,1993-06-13,,CS Marítimo,Minervén,1,0,7,6,,,,,RSSSF,rsssf:venez93:327,,pênaltis 7-6
 1993-94-0001,1993/94,Fase única,,1,,,Anzoátegui FC (1967),Estudiantes de Mérida,1,2,,,,,,,RSSSF,rsssf:venez94:79,,
 1993-94-0002,1993/94,Fase única,,1,,,Atlético Zamora,Maracaibo FC,2,1,,,,,,,RSSSF,rsssf:venez94:80,,
 1993-94-0003,1993/94,Fase única,,1,,,El Vigía FC,Llaneros de Guanare,2,2,,,,,,,RSSSF,rsssf:venez94:81,,
@@ -5240,8 +5240,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1993-94-0184,1993/94,Fase única,,25,,,Caracas FC,Monagas SC,0,0,,,,,,,RSSSF,rsssf:venez94:323,,
 1993-94-0185,1993/94,Fase única,,25,,,El Vigía FC,Deportivo Italia,2,1,,,,,,,RSSSF,rsssf:venez94:324,,
 1993-94-0186,1993/94,Fase única,,25,,,Llaneros de Guanare,Valencia FC,1,0,,,,,,,RSSSF,rsssf:venez94:325,,
-1993-94-0187,1993/94,Fase única,,25,,,CS Marítimo,Atlético Zamora,,,,,wo,,,,RSSSF,rsssf:venez94:326,,"W.O.: vitória do Atlético Zamora (a tabela conta a vitória sem gols); awarded to Zamora, suspended due to"
-1993-94-0188,1993/94,Fase única,,25,,,Mineros de Guayana,Anzoátegui FC (1967),1,0,,,,,,,RSSSF,rsssf:venez94:327,,absence police]
+1993-94-0187,1993/94,Fase única,,25,,,CS Marítimo,Atlético Zamora,,,,,wo,,,,RSSSF,rsssf:venez94:326,,"W.O.: vitória do Atlético Zamora (a tabela conta a vitória sem gols); awarded to Zamora, suspended due to absence police"
+1993-94-0188,1993/94,Fase única,,25,,,Mineros de Guayana,Anzoátegui FC (1967),1,0,,,,,,,RSSSF,rsssf:venez94:327,,
 1993-94-0189,1993/94,Fase única,,25,,,Minervén,Maracaibo FC,8,0,,,,,,,RSSSF,rsssf:venez94:328,,
 1993-94-0190,1993/94,Fase única,,25,,,Trujillanos,Estudiantes de Mérida,1,0,,,,,,,RSSSF,rsssf:venez94:329,,
 1993-94-0191,1993/94,Fase única,,25,,,Universidad de Los Andes,Deportivo Táchira,1,1,,,,,,,RSSSF,rsssf:venez94:330,,
@@ -5281,7 +5281,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1993-94-0225,1993/94,Fase única,,30,,,Deportivo Italia,Monagas SC,1,2,,,,,,,RSSSF,rsssf:venez94:374,,
 1993-94-0226,1993/94,Fase única,,30,,,El Vigía FC,Deportivo Táchira,2,2,,,,,,,RSSSF,rsssf:venez94:375,,
 1993-94-0227,1993/94,Fase única,,30,,,CS Marítimo,Estudiantes de Mérida,2,3,,,,,,,RSSSF,rsssf:venez94:376,,
-1993-94-0228,1993/94,Fase única,,30,,,Mineros de Guayana,Llaneros de Guanare,,,,,wo,,,,RSSSF,rsssf:venez94:377,,"W.O.: vitória do Mineros de Guayana (a tabela conta a vitória sem gols); awarded to Mineros, suspended due to"
+1993-94-0228,1993/94,Fase única,,30,,,Mineros de Guayana,Llaneros de Guanare,,,,,wo,,,,RSSSF,rsssf:venez94:377,,"W.O.: vitória do Mineros de Guayana (a tabela conta a vitória sem gols); awarded to Mineros, suspended due to coach accident"
 1993-94-0229,1993/94,Fase única,,30,,,Trujillanos,Maracaibo FC,2,0,,,,,,,RSSSF,rsssf:venez94:379,,
 1993-94-0230,1993/94,Fase única,,30,,,Universidad de Los Andes,Caracas FC,2,1,,,,,,,RSSSF,rsssf:venez94:380,,
 1993-94-0231,1993/94,Fase única,,30,,,Valencia FC,Anzoátegui FC (1967),1,2,,,,,,,RSSSF,rsssf:venez94:381,,
@@ -5301,21 +5301,21 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1994-95-0014,1994/95,Apertura,F,2,,,Trujillanos,Universidad de Los Andes,4,2,,,,,,,RSSSF,rsssf:venez95:72,,
 1994-95-0015,1994/95,Apertura,F,2,,,Minervén,Mineros de Guayana,2,0,,,,,,,RSSSF,rsssf:venez95:73,,
 1994-95-0016,1994/95,Apertura,F,2,,,Monagas SC,Industriales del Caroní,1,0,,,,,,,RSSSF,rsssf:venez95:74,,
-1994-95-0017,1994/95,Apertura,F,2,,,Estudiantes de Mérida,El Vigía FC,0,0,1,3,,,,,RSSSF,rsssf:venez95:75,,1-3 pen
+1994-95-0017,1994/95,Apertura,F,2,,,Estudiantes de Mérida,El Vigía FC,0,0,1,3,,,,,RSSSF,rsssf:venez95:75,,pênaltis 1-3
 1994-95-0018,1994/95,Apertura,F,2,,,Atlético Zulia,Deportivo Táchira,1,2,,,,,,,RSSSF,rsssf:venez95:76,,
-1994-95-0019,1994/95,Apertura,F,2,,,CS Marítimo,Deportivo Italia,3,3,3,4,,,,,RSSSF,rsssf:venez95:77,,3-4 pen
+1994-95-0019,1994/95,Apertura,F,2,,,CS Marítimo,Deportivo Italia,3,3,3,4,,,,,RSSSF,rsssf:venez95:77,,pênaltis 3-4
 1994-95-0020,1994/95,Apertura,F,2,,,Valencia FC,Deportivo Tuy,1,3,,,,,,,RSSSF,rsssf:venez95:78,,
-1994-95-0021,1994/95,Apertura,F,2,,,Saman de Aragua,Llaneros de Guanare,0,0,5,6,,,,,RSSSF,rsssf:venez95:79,,5-6 pen
-1994-95-0022,1994/95,Apertura,F,2,,,Atlético Zamora,Unión Deportiva Lara,1,1,3,4,,,,,RSSSF,rsssf:venez95:80,,3-4 pen
-1994-95-0023,1994/95,Apertura,F,3,,,Caracas FC,Marinos de Sucre,2,2,3,4,,,,,RSSSF,rsssf:venez95:83,,3-4 pen
+1994-95-0021,1994/95,Apertura,F,2,,,Saman de Aragua,Llaneros de Guanare,0,0,5,6,,,,,RSSSF,rsssf:venez95:79,,pênaltis 5-6
+1994-95-0022,1994/95,Apertura,F,2,,,Atlético Zamora,Unión Deportiva Lara,1,1,3,4,,,,,RSSSF,rsssf:venez95:80,,pênaltis 3-4
+1994-95-0023,1994/95,Apertura,F,3,,,Caracas FC,Marinos de Sucre,2,2,3,4,,,,,RSSSF,rsssf:venez95:83,,pênaltis 3-4
 1994-95-0024,1994/95,Apertura,F,3,,,Maracaibo FC,Universidad de Los Andes,1,0,,,,,,,RSSSF,rsssf:venez95:84,,
 1994-95-0025,1994/95,Apertura,F,3,,,San Cristóbal FC,Trujillanos,2,1,,,,,,,RSSSF,rsssf:venez95:85,,
 1994-95-0026,1994/95,Apertura,F,3,,,Mineros de Guayana,Industriales del Caroní,4,1,,,,,,,RSSSF,rsssf:venez95:86,,
-1994-95-0027,1994/95,Apertura,F,3,,,El Vigía FC,Deportivo Táchira,1,1,3,4,,,,,RSSSF,rsssf:venez95:88,,3-4 pen
+1994-95-0027,1994/95,Apertura,F,3,,,El Vigía FC,Deportivo Táchira,1,1,3,4,,,,,RSSSF,rsssf:venez95:88,,pênaltis 3-4
 1994-95-0028,1994/95,Apertura,F,3,,,Estudiantes de Mérida,Atlético Zulia,1,2,,,,,,,RSSSF,rsssf:venez95:89,,
-1994-95-0029,1994/95,Apertura,F,3,,,CS Marítimo,Valencia FC,0,0,4,2,,,,,RSSSF,rsssf:venez95:90,,4-2 pen
+1994-95-0029,1994/95,Apertura,F,3,,,CS Marítimo,Valencia FC,0,0,4,2,,,,,RSSSF,rsssf:venez95:90,,pênaltis 4-2
 1994-95-0030,1994/95,Apertura,F,3,,,Deportivo Tuy,Deportivo Italia,1,2,,,,,,,RSSSF,rsssf:venez95:91,,
-1994-95-0031,1994/95,Apertura,F,3,,,Unión Deportiva Lara,Llaneros de Guanare,1,1,4,3,,,,,RSSSF,rsssf:venez95:92,,4-3 pen
+1994-95-0031,1994/95,Apertura,F,3,,,Unión Deportiva Lara,Llaneros de Guanare,1,1,4,3,,,,,RSSSF,rsssf:venez95:92,,pênaltis 4-3
 1994-95-0032,1994/95,Apertura,F,3,,,Atlético Zamora,Saman de Aragua,3,0,,,,,,,RSSSF,rsssf:venez95:93,,
 1994-95-0033,1994/95,Apertura,F,4,,,Caracas FC,Anzoátegui FC (1967),1,0,,,,,,,RSSSF,rsssf:venez95:96,,
 1994-95-0034,1994/95,Apertura,F,4,,,San Cristóbal FC,Universidad de Los Andes,3,1,,,,,,,RSSSF,rsssf:venez95:97,,
@@ -5325,15 +5325,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1994-95-0038,1994/95,Apertura,F,4,,,Estudiantes de Mérida,Deportivo Táchira,0,3,,,,,,,RSSSF,rsssf:venez95:101,,
 1994-95-0039,1994/95,Apertura,F,4,,,Atlético Zulia,El Vigía FC,1,0,,,,,,,RSSSF,rsssf:venez95:102,,
 1994-95-0040,1994/95,Apertura,F,4,,,CS Marítimo,Deportivo Tuy,3,0,,,,,,,RSSSF,rsssf:venez95:103,,
-1994-95-0041,1994/95,Apertura,F,4,,,Valencia FC,Deportivo Italia,1,1,3,4,,,,,RSSSF,rsssf:venez95:104,,3-4 pen
+1994-95-0041,1994/95,Apertura,F,4,,,Valencia FC,Deportivo Italia,1,1,3,4,,,,,RSSSF,rsssf:venez95:104,,pênaltis 3-4
 1994-95-0042,1994/95,Apertura,F,4,,,Saman de Aragua,Unión Deportiva Lara,0,2,,,,,,,RSSSF,rsssf:venez95:105,,
 1994-95-0043,1994/95,Apertura,F,4,,,Atlético Zamora,Llaneros de Guanare,2,1,,,,,,,RSSSF,rsssf:venez95:106,,
-1994-95-0044,1994/95,Apertura,F,5,,,Anzoátegui FC (1967),Marinos de Sucre,1,1,,,,,,,RSSSF,rsssf:venez95:109,,Marinos on pen
+1994-95-0044,1994/95,Apertura,F,5,,,Anzoátegui FC (1967),Marinos de Sucre,1,1,,,,,,,RSSSF,rsssf:venez95:109,,vitória do Marinos nos pênaltis
 1994-95-0045,1994/95,Apertura,F,5,,,Maracaibo FC,San Cristóbal FC,,,,,wo,,,,RSSSF,rsssf:venez95:110,,W.O.: vitória do Maracaibo FC (a tabela conta a vitória sem gols); 1-0 or 2-1
 1994-95-0046,1994/95,Apertura,F,5,,,Universidad de Los Andes,Trujillanos,,,,,wo,,,,RSSSF,rsssf:venez95:111,,W.O.: vitória do Trujillanos (a tabela conta a vitória sem gols); 1-7 or 2-8
 1994-95-0047,1994/95,Apertura,F,5,,,Mineros de Guayana,Minervén,,,,,wo,,,,RSSSF,rsssf:venez95:112,,W.O.: vitória do Minervén (a tabela conta a vitória sem gols); 2-4 or 3-5
 1994-95-0048,1994/95,Apertura,F,5,,,Industriales del Caroní,Monagas SC,,,,,wo,,,,RSSSF,rsssf:venez95:113,,W.O.: vitória do Monagas SC (a tabela conta a vitória sem gols); 0-1 or 1-2
-1994-95-0049,1994/95,Apertura,F,5,,,El Vigía FC,Estudiantes de Mérida,1,1,,,,,,,RSSSF,rsssf:venez95:114,,Estudiantes on pen
+1994-95-0049,1994/95,Apertura,F,5,,,El Vigía FC,Estudiantes de Mérida,1,1,,,,,,,RSSSF,rsssf:venez95:114,,vitória do Estudiantes nos pênaltis
 1994-95-0050,1994/95,Apertura,F,5,,,Deportivo Táchira,Atlético Zulia,3,0,,,,,,,RSSSF,rsssf:venez95:115,,
 1994-95-0051,1994/95,Apertura,F,5,,,Deportivo Italia,CS Marítimo,,,,,wo,,,,RSSSF,rsssf:venez95:116,,W.O.: vitória do CS Marítimo (a tabela conta a vitória sem gols); 1-3 or 0-2
 1994-95-0052,1994/95,Apertura,F,5,,,Llaneros de Guanare,Saman de Aragua,7,0,,,,,,,RSSSF,rsssf:venez95:118,,
@@ -5345,7 +5345,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1994-95-0058,1994/95,Apertura,F,6,,,Atlético Zulia,Estudiantes de Mérida,0,1,,,,,,,RSSSF,rsssf:venez95:128,,
 1994-95-0059,1994/95,Apertura,F,6,,,Valencia FC,CS Marítimo,,,,,wo,,,,RSSSF,rsssf:venez95:129,,W.O.: vitória do CS Marítimo (a tabela conta a vitória sem gols); 0-1 or 1-2
 1994-95-0060,1994/95,Apertura,F,6,,,Deportivo Italia,Deportivo Tuy,,,,,wo,,,,RSSSF,rsssf:venez95:130,,W.O.: vitória do Deportivo Italia (a tabela conta a vitória sem gols); 2-0 or 3-1
-1994-95-0061,1994/95,Apertura,F,6,,,Llaneros de Guanare,Unión Deportiva Lara,1,1,,,,,,,RSSSF,rsssf:venez95:131,,Llaneros on pen
+1994-95-0061,1994/95,Apertura,F,6,,,Llaneros de Guanare,Unión Deportiva Lara,1,1,,,,,,,RSSSF,rsssf:venez95:131,,vitória do Llaneros nos pênaltis
 1994-95-0062,1994/95,Apertura,F,6,,,Saman de Aragua,Atlético Zamora,0,1,,,,,,,RSSSF,rsssf:venez95:132,,
 1994-95-0063,1994/95,Segunda fase,A,1,,,Anzoátegui FC (1967),Caracas FC,1,2,,,,,,,RSSSF,rsssf:venez95:261,,
 1994-95-0064,1994/95,Segunda fase,A,1,,,Deportivo Italia,San Cristóbal FC,1,1,,,,,,,RSSSF,rsssf:venez95:262,,
@@ -5858,7 +5858,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1996-97-0131,1996/97,Apertura,,22,,,Estudiantes de Mérida,Nacional Táchira,1,0,,,,,,,RSSSF,rsssf:venez97:208,,
 1996-97-0132,1996/97,Apertura,,22,,,Mineros de Guayana,Valencia FC,1,0,,,,,,,RSSSF,rsssf:venez97:209,,
 1996-97-0133,1996/97,Final do Apertura,,,1996-12-22,,Minervén,Atlético Zulia,1,0,,,,,,,RSSSF,rsssf:venez97:230,,
-1996-97-0134,1996/97,Final do Apertura,,,1996-12-29,,Atlético Zulia,Minervén,1,0,4,2,,,,,RSSSF,rsssf:venez97:233,,Zulia win 4-2 on pen
+1996-97-0134,1996/97,Final do Apertura,,,1996-12-29,,Atlético Zulia,Minervén,1,0,4,2,,,,,RSSSF,rsssf:venez97:233,,"pênaltis 4-2, vitória do Zulia"
 1996-97-0135,1996/97,Clausura,,1,1997-01-18,,Deportivo Chacao,Trujillanos,2,1,,,,,,,RSSSF,rsssf:venez97:256,,
 1996-97-0136,1996/97,Clausura,,1,1997-01-18,,Estudiantes de Mérida,Caracas FC,1,2,,,,,,,RSSSF,rsssf:venez97:257,,
 1996-97-0137,1996/97,Clausura,,1,1997-01-18,,Llaneros de Guanare,Minervén,2,2,,,,,,,RSSSF,rsssf:venez97:258,,
@@ -7101,7 +7101,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-02-0179,2001/02,Clausura,,18,2002-05-12,,Nacional Táchira,Portuguesa FC,2,0,,,,,,,RSSSF,rsssf:venez02:323,,
 2001-02-0180,2001/02,Clausura,,18,2002-05-12,,Deportivo Italia,Monagas SC,0,0,,,,,,,RSSSF,rsssf:venez02:324,,
 2001-02-0181,2001/02,Final,,,2002-05-19,,Nacional Táchira,Estudiantes de Mérida,3,3,,,,,,,RSSSF,rsssf:venez02:345,,
-2001-02-0182,2001/02,Final,,,2002-05-26,,Estudiantes de Mérida,Nacional Táchira,0,0,3,5,,,,,RSSSF,rsssf:venez02:348,,3-5 pen
+2001-02-0182,2001/02,Final,,,2002-05-26,,Estudiantes de Mérida,Nacional Táchira,0,0,3,5,,,,,RSSSF,rsssf:venez02:348,,pênaltis 3-5
 2002-03-0001,2002/03,Apertura,,1,2002-08-04,,Caracas FC,Mineros de Guayana,4,1,,,,,,,RSSSF,rsssf:venez03:30,,
 2002-03-0002,2002/03,Apertura,,1,2002-08-04,,Deportivo Táchira,Estudiantes de Mérida,1,1,,,,,,,RSSSF,rsssf:venez03:32,,
 2002-03-0003,2002/03,Apertura,,1,2002-08-04,,Trujillanos,Carabobo FC,2,1,,,,,,,RSSSF,rsssf:venez03:34,,
@@ -7730,7 +7730,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-0084,2005/06,Apertura,,17,2005-12-11,15:30,Caracas FC,Estudiantes de Mérida,2,1,,,,Olímpico de la U. Central de Venezuela,Caracas,,RSSSF,rsssf:venez06:265 espn:192895,,
 2005-06-0085,2005/06,Apertura,,17,2005-12-11,17:00,Deportivo ItalMaracaibo,Carabobo FC,2,2,,,,José Pachencho Romero,Maracaibo,,RSSSF,rsssf:venez06:267 espn:192893,,
 2005-06-0086,2005/06,Apertura,,18,2005-12-17,18:00,Deportivo Táchira,Monagas SC,1,1,,,,Olímpico de la U. Central de Venezuela,Caracas,,RSSSF,rsssf:venez06:272 espn:192898,,in Caracas
-2005-06-0087,2005/06,Apertura,,18,2005-12-18,,Carabobo FC,Aragua FC,,,,,abd,,,,RSSSF,rsssf:venez06:275,"Alex Salazar 41, Jean González 51]                  due to insufficient light",abandonado ou suspenso; não vale na tabela; abandoned at 2-0 in 64'
+2005-06-0087,2005/06,Apertura,,18,2005-12-18,,Carabobo FC,Aragua FC,,,,,abd,,,,RSSSF,rsssf:venez06:275,"Alex Salazar 41, Jean González 51",abandonado ou suspenso; não vale na tabela; abandoned at 2-0 in 64' due to insufficient light
 2005-06-0088,2005/06,Apertura,,18,2005-12-18,16:00,Estudiantes de Mérida,Deportivo ItalMaracaibo,1,3,,,,Guillermo Soto Rosa,Mérida,,RSSSF,rsssf:venez06:277 espn:192900,,
 2005-06-0089,2005/06,Apertura,,18,2005-12-18,,Caracas FC,Mineros de Guayana,0,1,,,,,,,RSSSF,rsssf:venez06:279,,
 2005-06-0090,2005/06,Apertura,,18,2005-12-18,18:00,Unión Atlético Maracaibo,Trujillanos,4,0,,,,José Pachencho Romero,Maracaibo,,RSSSF,rsssf:venez06:281 espn:192908,,
@@ -8123,7 +8123,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-0112,2007/08,Apertura,,13,2007-11-10,16:00,Deportivo Italia,Mineros de Guayana,2,3,,,,Olímpico UCV,Caracas,,RSSSF,rsssf:venez08:317 espn:224080,,
 2007-08-0113,2007/08,Apertura,,13,2007-11-10,16:00,Estrella Roja,Deportivo Anzoátegui,1,3,,,,Brigido Iriarte,Caracas,,RSSSF,rsssf:venez08:319 espn:224083,,
 2007-08-0114,2007/08,Apertura,,13,2007-11-10,16:00,Guaros de Lara,Unión Lara,2,1,,,,Metropolitano de Barquisimeto,,,RSSSF,rsssf:venez08:321 espn:224077,,
-2007-08-0115,2007/08,Apertura,,13,2007-11-10,18:00,Monagas SC,Caracas FC,0,3,,,awd,Alexander Botinni,Maturín,,RSSSF,rsssf:venez08:323 espn:224081,Armando Maita 56]                                 Monagas used ineligible player,"decidido fora de campo; awarded 0-3; originally 1-0,"
+2007-08-0115,2007/08,Apertura,,13,2007-11-10,18:00,Monagas SC,Caracas FC,0,3,,,awd,Alexander Botinni,Maturín,,RSSSF,rsssf:venez08:323 espn:224081,Armando Maita 56,"decidido fora de campo; awarded 0-3; originally 1-0, Monagas used ineligible player"
 2007-08-0116,2007/08,Apertura,,13,2007-11-10,16:00,Trujillanos,Unión Atlético Maracaibo,1,1,,,,Luis Loreto Lira,Valera,,RSSSF,rsssf:venez08:325 espn:224076,,
 2007-08-0117,2007/08,Apertura,,13,2007-11-10,16:00,Portuguesa FC,Llaneros de Guanare,1,0,,,,General José Antonio Paez,Acarígua,,RSSSF,rsssf:venez08:327 espn:224082,,
 2007-08-0118,2007/08,Apertura,,14,2007-11-24,19:00,Deportivo Anzoátegui,Portuguesa FC,0,0,,,,General J.A. Anzoátegui,Puerto La Cruz,,RSSSF,rsssf:venez08:332 espn:224091,,
@@ -10862,8 +10862,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0185,2016,Apertura,,19,2016-05-04,17:00,Mineros de Guayana,Aragua FC,1,2,,,,CTE Cachamay,Ciudad Guayana,,RSSSF,rsssf:venez2016:711 espn:440017,,
 2016-0186,2016,Apertura,,19,2016-05-04,17:00,Carabobo FC,Monagas SC,4,0,,,,Estadio Misael Delgado,Valencia,,RSSSF,rsssf:venez2016:712 espn:440021,,
 2016-0187,2016,Apertura,,19,2016-05-04,17:00,Deportivo Anzoátegui,Ureña SC,0,0,,,,Estadio José Antonio Anzoátegui,Puerto La Cruz,,RSSSF,rsssf:venez2016:713 espn:440024,,
-2016-0188,2016,Apertura,,19,2016-05-04,17:00,Deportivo Italia,Portuguesa FC,0,3,,,awd,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2016:714 espn:440022,,decidido fora de campo; awarded 0-3; not played due to
-2016-0189,2016,Apertura,,19,2016-05-04,17:00,Estudiantes de Mérida,Trujillanos,0,1,,,,Estadio Metropolitano Mérida,Mérida,,RSSSF,rsssf:venez2016:715 espn:440023,,insufficient policemen present]
+2016-0188,2016,Apertura,,19,2016-05-04,17:00,Deportivo Italia,Portuguesa FC,0,3,,,awd,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2016:714 espn:440022,,decidido fora de campo; awarded 0-3; not played due to insufficient policemen present
+2016-0189,2016,Apertura,,19,2016-05-04,17:00,Estudiantes de Mérida,Trujillanos,0,1,,,,Estadio Metropolitano Mérida,Mérida,,RSSSF,rsssf:venez2016:715 espn:440023,,
 2016-0190,2016,Apertura,,19,2016-05-07,17:00,Deportivo Táchira,Deportivo La Guaira,2,1,,,,Estadio Pueblo Nuevo,San Cristóbal,,RSSSF,rsssf:venez2016:717 espn:440020,,
 2016-0191,2016,Quartas de final do Apertura,,,2016-05-11,14:45,Aragua FC,Deportivo Táchira,1,0,,,,Giuseppe Antonelli (Maracay),Maracay,,RSSSF,rsssf:venez2016:749 espn:448558,,
 2016-0192,2016,Quartas de final do Apertura,,,2016-05-11,17:00,Mineros de Guayana,Deportivo Anzoátegui,0,1,,,,CTE Cachamay,Ciudad Guayana,,RSSSF,rsssf:venez2016:750 espn:448557,,
@@ -11082,7 +11082,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0405,2016,Semifinal do Clausura,,,2016-11-23,19:00,Caracas FC,Zulia FC,1,2,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2016:1137 espn:468200,,
 2016-0406,2016,Semifinal do Clausura,,,2016-11-23,15:00,Atlético Venezuela,Deportivo Táchira,2,0,,,,Estadio Brígido Iriarte,Caracas,,RSSSF,rsssf:venez2016:1138 espn:468199,,
 2016-0407,2016,Final do Clausura,,,2016-11-27,15:00,Zulia FC,Deportivo Táchira,2,0,,,,Estadio José Pachencho Romero,Maracaibo,,RSSSF,rsssf:venez2016:1143 espn:468622,,
-2016-0408,2016,Final do Clausura,,,2016-11-30,19:00,Deportivo Táchira,Zulia FC,2,0,6,7,,Estadio Pueblo Nuevo,San Cristóbal,,RSSSF,rsssf:venez2016:1146 espn:468621,,"aet, 6-7 pen"
+2016-0408,2016,Final do Clausura,,,2016-11-30,19:00,Deportivo Táchira,Zulia FC,2,0,6,7,,Estadio Pueblo Nuevo,San Cristóbal,,RSSSF,rsssf:venez2016:1146 espn:468621,,com prorrogação; pênaltis 6-7
 2016-0409,2016,Final,,,2016-12-04,19:00,Zamora FC,Zulia FC,2,1,,,,Estadio Agustín Tovar,Barinas,,RSSSF,rsssf:venez2016:1154 espn:468878,,
 2016-0410,2016,Final,,,2016-12-11,15:00,Zulia FC,Zamora FC,1,2,,,,Estadio José Pachencho Romero,Maracaibo,,RSSSF,rsssf:venez2016:1157 espn:468877,,
 2017-0001,2017,Apertura,,1,2017-01-28,15:00,Zulia FC,Estudiantes de Mérida,1,2,,,,Estadio José Pachencho Romero,Maracaibo,,RSSSF,rsssf:venez2017:54 espn:472530,,
@@ -11188,8 +11188,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0101,2017,Apertura,,12,2017-04-22,15:00,Deportivo JBL Zulia,Monagas SC,2,1,,,,Estadio José Pachencho Romero,Maracaibo,,RSSSF,rsssf:venez2017:219 espn:472432,,
 2017-0102,2017,Apertura,,12,2017-04-22,16:00,Trujillanos,Zulia FC,3,0,,,,Estadio José Alberto Pérez,Valera,,RSSSF,rsssf:venez2017:220 espn:472434,,
 2017-0103,2017,Apertura,,12,2017-04-22,19:00,Carabobo FC,Aragua FC,3,0,,,,Estadio Misael Delgado,Valencia,,RSSSF,rsssf:venez2017:221 espn:472426,,
-2017-0104,2017,Apertura,,12,2017-04-23,11:00,Atlético Venezuela,Mineros de Guayana,3,0,,,awd,Estadio Brígido Iriarte,Caracas,,RSSSF,rsssf:venez2017:223 espn:472431,,"decidido fora de campo; awarded 3-0; originally 2-1,"
-2017-0105,2017,Apertura,,12,2017-04-23,15:00,Atlético Socopó,Deportivo Anzoátegui,1,1,,,,Estadio Rogelio Matos,,,RSSSF,rsssf:venez2017:224 espn:472428,,Mineros fielded ineligible player]
+2017-0104,2017,Apertura,,12,2017-04-23,11:00,Atlético Venezuela,Mineros de Guayana,3,0,,,awd,Estadio Brígido Iriarte,Caracas,,RSSSF,rsssf:venez2017:223 espn:472431,,"decidido fora de campo; awarded 3-0; originally 2-1, Mineros fielded ineligible player"
+2017-0105,2017,Apertura,,12,2017-04-23,15:00,Atlético Socopó,Deportivo Anzoátegui,1,1,,,,Estadio Rogelio Matos,,,RSSSF,rsssf:venez2017:224 espn:472428,,
 2017-0106,2017,Apertura,,12,2017-04-23,15:30,Portuguesa FC,Estudiantes de Mérida,0,0,,,,Estadio José Antonio Páez,Acarigua,,RSSSF,rsssf:venez2017:225 espn:472429,,
 2017-0107,2017,Apertura,,12,2017-04-23,17:00,Deportivo La Guaira,Metropolitanos,4,0,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2017:226 espn:472430,,
 2017-0108,2017,Apertura,,12,2017-04-23,17:00,Deportivo Táchira,Caracas FC,2,0,,,,Estadio Pueblo Nuevo,San Cristóbal,,RSSSF,rsssf:venez2017:227 espn:472427,,
@@ -11198,7 +11198,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0111,2017,Apertura,,13,2017-04-26,16:00,Aragua FC,Atlético Socopó,1,1,,,,Olimpico Hermanos Ghersi Páez,Maracay,,RSSSF,rsssf:venez2017:234 espn:472418,,
 2017-0112,2017,Apertura,,13,2017-04-26,19:00,Deportivo Anzoátegui,Deportivo Táchira,1,1,,,,Estadio José Antonio Anzoátegui,Puerto La Cruz,,RSSSF,rsssf:venez2017:235 espn:472423,,
 2017-0113,2017,Apertura,,13,2017-04-26,19:00,Estudiantes de Mérida,Carabobo FC,2,3,,,,Estadio Metropolitano Mérida,Mérida,,RSSSF,rsssf:venez2017:236 espn:472419,,
-2017-0114,2017,Apertura,,13,2017-04-26,19:00,Mineros de Guayana,Portuguesa FC,0,3,,,awd,CTE Cachamay,Ciudad Guayana,,RSSSF,rsssf:venez2017:237 espn:472424,,"decidido fora de campo; awarded 0-3; originally 1-0,"
+2017-0114,2017,Apertura,,13,2017-04-26,19:00,Mineros de Guayana,Portuguesa FC,0,3,,,awd,CTE Cachamay,Ciudad Guayana,,RSSSF,rsssf:venez2017:237 espn:472424,,"decidido fora de campo; awarded 0-3; originally 1-0, Mineros fielded ineligible player"
 2017-0115,2017,Apertura,,13,2017-04-27,17:00,Caracas FC,Atlético Venezuela,3,1,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2017:239 espn:472417,,
 2017-0116,2017,Apertura,,13,2017-05-10,18:30,Zulia FC,Deportivo La Guaira,1,3,,,,Estadio José Pachencho Romero,Maracaibo,,RSSSF,rsssf:venez2017:241 espn:472421,,
 2017-0117,2017,Apertura,,13,2017-05-11,19:00,Monagas SC,Deportivo Lara,2,0,,,,Estadio Monumental de Maturín,Maturin,,RSSSF,rsssf:venez2017:243 espn:472422,,
@@ -11229,8 +11229,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0142,2017,Apertura,,16,2017-05-14,17:00,Carabobo FC,Zamora FC,0,0,,,,Estadio Misael Delgado,Valencia,,RSSSF,rsssf:venez2017:282 espn:472547,,
 2017-0143,2017,Apertura,,16,2017-05-14,18:00,Deportivo La Guaira,Portuguesa FC,1,1,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2017:283 espn:472546,,
 2017-0144,2017,Apertura,,16,2017-05-17,19:00,Deportivo Lara,Caracas FC,1,3,,,,Metropolitano de Fútbol de Lara,Barquisimeto,,RSSSF,rsssf:venez2017:285 espn:472541,,
-2017-0145,2017,Apertura,,17,2017-05-19,16:00,Zulia FC,Deportivo Táchira,0,3,,,awd,Estadio José Pachencho Romero,Maracaibo,,RSSSF,rsssf:venez2017:289 espn:472539,May 20]                                               Zulia fielded 4 foreign players,"decidido fora de campo; awarded 0-3; originally 2-0,"
-2017-0146,2017,Apertura,,17,2017-05-19,19:00,Zamora FC,Monagas SC,2,1,,,,Estadio Agustín Tovar,Barinas,,RSSSF,rsssf:venez2017:291 espn:472550,,
+2017-0145,2017,Apertura,,17,2017-05-19,16:00,Zulia FC,Deportivo Táchira,0,3,,,awd,Estadio José Pachencho Romero,Maracaibo,,RSSSF,rsssf:venez2017:289 espn:472539,,"decidido fora de campo; awarded 0-3; originally 2-0, Zulia fielded 4 foreign players"
+2017-0146,2017,Apertura,,17,2017-05-20,19:00,Zamora FC,Monagas SC,2,1,,,,Estadio Agustín Tovar,Barinas,,RSSSF,rsssf:venez2017:291 espn:472550,,
 2017-0147,2017,Apertura,,17,2017-05-21,11:00,Estudiantes de Mérida,Atlético Venezuela,1,1,,,,Estadio Metropolitano Mérida,Mérida,,RSSSF,rsssf:venez2017:293 espn:472549,,
 2017-0148,2017,Apertura,,17,2017-05-21,15:45,Portuguesa FC,Atlético Socopó,1,0,,,,Estadio José Antonio Páez,Acarigua,,RSSSF,rsssf:venez2017:294 espn:472534,,
 2017-0149,2017,Apertura,,17,2017-05-21,16:00,Metropolitanos,Carabobo FC,0,5,,,,Estadio Brígido Iriarte,Caracas,,RSSSF,rsssf:venez2017:295 espn:472535,,
@@ -11248,7 +11248,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0161,2017,Quartas de final do Apertura,,,2017-06-12,15:30,Deportivo Anzoátegui,Caracas FC,0,0,,,,Estadio José Antonio Anzoátegui,Puerto La Cruz,,RSSSF,rsssf:venez2017:344 espn:479351,,
 2017-0162,2017,Semifinal do Apertura,,,2017-06-17,17:30,Deportivo La Guaira,Caracas FC,1,2,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2017:349 espn:480524,,
 2017-0163,2017,Semifinal do Apertura,,,2017-06-17,20:00,Monagas SC,Carabobo FC,0,0,,,,Estadio Monumental de Maturín,Maturin,,RSSSF,rsssf:venez2017:350 espn:480525,,
-2017-0164,2017,Semifinal do Apertura,,,2017-06-21,17:00,Caracas FC,Deportivo La Guaira,1,2,4,3,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2017:353 espn:480522,,"aet, 4-3 pen"
+2017-0164,2017,Semifinal do Apertura,,,2017-06-21,17:00,Caracas FC,Deportivo La Guaira,1,2,4,3,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2017:353 espn:480522,,com prorrogação; pênaltis 4-3
 2017-0165,2017,Semifinal do Apertura,,,2017-06-21,19:30,Carabobo FC,Monagas SC,1,1,,,,Estadio Misael Delgado,Valencia,,RSSSF,rsssf:venez2017:354 espn:480523,,
 2017-0166,2017,Final do Apertura,,,2017-06-25,19:00,Monagas SC,Caracas FC,1,0,,,,Estadio Monumental de Maturín,Maturin,,RSSSF,rsssf:venez2017:359 espn:486240,,
 2017-0167,2017,Final do Apertura,,,2017-07-02,17:00,Caracas FC,Monagas SC,2,1,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2017:362 espn:486239,,
@@ -11418,7 +11418,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0331,2017,Semifinal do Clausura,,,2017-11-25,17:00,Mineros de Guayana,Carabobo FC,1,0,,,,,,,RSSSF,rsssf:venez2017:668 espn:498597,,
 2017-0332,2017,Semifinal do Clausura,,,2017-11-26,15:00,Deportivo Lara,Monagas SC,3,0,,,,,,,RSSSF,rsssf:venez2017:670 espn:498598,,
 2017-0333,2017,Final do Clausura,,,2017-12-03,17:00,Mineros de Guayana,Deportivo Lara,1,0,,,,,,,RSSSF,rsssf:venez2017:675 espn:499148,,
-2017-0334,2017,Final do Clausura,,,2017-12-09,15:00,Deportivo Lara,Mineros de Guayana,1,0,4,3,,,,,RSSSF,rsssf:venez2017:678 espn:499147,,"aet, 4-3 pen"
+2017-0334,2017,Final do Clausura,,,2017-12-09,15:00,Deportivo Lara,Mineros de Guayana,1,0,4,3,,,,,RSSSF,rsssf:venez2017:678 espn:499147,,com prorrogação; pênaltis 4-3
 2017-0335,2017,Final,,,2017-12-13,19:00,Monagas SC,Deportivo Lara,0,1,,,,Estadio Monumental de Maturín,Maturin,,RSSSF,rsssf:venez2017:687 espn:499994,,
 2017-0336,2017,Final,,,2017-12-17,15:00,Deportivo Lara,Monagas SC,0,2,,,,Metropolitano de Fútbol de Lara,Barquisimeto,,RSSSF,rsssf:venez2017:690 espn:499993,,
 2018-0001,2018,Apertura,,1,2018-01-27,15:00,Deportivo Lara,Atlético Venezuela,3,2,,,,Metropolitano de Fútbol de Lara,Barquisimeto,,RSSSF,rsssf:venez2018:54 espn:505298,,
@@ -11715,8 +11715,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2018-0292,2018,Clausura,,14,2018-10-07,17:00,Mineros de Guayana,Monagas SC,1,2,,,,CTE Cachamay,Ciudad Guayana,,RSSSF,rsssf:venez2018:585 espn:519164,,
 2018-0293,2018,Clausura,,14,2018-10-08,17:00,Caracas FC,Deportivo Táchira,1,1,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2018:587 espn:519162,,
 2018-0294,2018,Clausura,,15,2018-10-17,11:00,Deportivo La Guaira,Academia Puerto Cabello,3,2,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2018:591 espn:519149,,
-2018-0295,2018,Clausura,,15,2018-10-17,,Atlético Venezuela,Trujillanos,,,,,abd,,,,RSSSF,rsssf:venez2018:592,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half-time
-2018-0296,2018,Clausura,,15,2018-10-17,15:30,Estudiantes de Caracas SC,Portuguesa FC,1,0,,,,Cocodrilos Sports Park,Caracas,,RSSSF,rsssf:venez2018:593 espn:519156,,due to heavy rain]
+2018-0295,2018,Clausura,,15,2018-10-17,,Atlético Venezuela,Trujillanos,,,,,abd,,,,RSSSF,rsssf:venez2018:592,,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 at half-time due to heavy rain
+2018-0296,2018,Clausura,,15,2018-10-17,15:30,Estudiantes de Caracas SC,Portuguesa FC,1,0,,,,Cocodrilos Sports Park,Caracas,,RSSSF,rsssf:venez2018:593 espn:519156,,
 2018-0297,2018,Clausura,,15,2018-10-17,16:00,Deportivo Lara,Mineros de Guayana,0,0,,,,Metropolitano de Fútbol de Lara,Barquisimeto,,RSSSF,rsssf:venez2018:594 espn:519155,,
 2018-0298,2018,Clausura,,15,2018-10-17,16:00,Zulia FC,Caracas FC,2,3,,,,Estadio José Pachencho Romero,Maracaibo,,RSSSF,rsssf:venez2018:595 espn:519151,,
 2018-0299,2018,Clausura,,15,2018-10-17,17:00,Deportivo Táchira,Aragua FC,3,1,,,,Estadio Pueblo Nuevo,San Cristóbal,,RSSSF,rsssf:venez2018:596 espn:519150,,
@@ -11835,8 +11835,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0075,2019,Apertura,,9,2019-03-20,19:00,Deportivo Lara,Portuguesa FC,1,1,,,,Metropolitano de Fútbol de Lara,Barquisimeto,,RSSSF,rsssf:venez2019:170 espn:534756,,
 2019-0076,2019,Apertura,,9,2019-03-20,16:30,Academia Puerto Cabello,Deportivo Anzoátegui,1,3,,,,Complejo Deportivo Socialista,Carabobo,,RSSSF,rsssf:venez2019:171 espn:534753,,
 2019-0077,2019,Apertura,,9,2019-03-20,16:00,Zamora FC,Carabobo FC,1,0,,,,Estadio Agustín Tovar,Barinas,,RSSSF,rsssf:venez2019:172 espn:534752,,
-2019-0078,2019,Apertura,,9,2019-03-20,16:00,Trujillanos,Mineros de Guayana,0,3,,,awd,Estadio José Alberto Pérez,Valera,,RSSSF,rsssf:venez2019:173 espn:534760,,decidido fora de campo; awarded 0-3; not played because
-2019-0079,2019,Apertura,,9,2019-03-20,19:00,Deportivo Táchira,Estudiantes de Caracas SC,3,2,,,,Estadio Pueblo Nuevo,San Cristóbal,,RSSSF,rsssf:venez2019:174 espn:534758,,of absence police]
+2019-0078,2019,Apertura,,9,2019-03-20,16:00,Trujillanos,Mineros de Guayana,0,3,,,awd,Estadio José Alberto Pérez,Valera,,RSSSF,rsssf:venez2019:173 espn:534760,,decidido fora de campo; awarded 0-3; not played because of absence police
+2019-0079,2019,Apertura,,9,2019-03-20,19:00,Deportivo Táchira,Estudiantes de Caracas SC,3,2,,,,Estadio Pueblo Nuevo,San Cristóbal,,RSSSF,rsssf:venez2019:174 espn:534758,,
 2019-0080,2019,Apertura,,9,2019-05-01,16:00,Zulia FC,Monagas SC,0,0,,,,Estadio José Pachencho Romero,Maracaibo,,RSSSF,rsssf:venez2019:176 espn:534754,,
 2019-0081,2019,Apertura,,10,2019-03-23,15:30,Deportivo Anzoátegui,Trujillanos,1,3,,,,Estadio José Antonio Anzoátegui,Puerto La Cruz,,RSSSF,rsssf:venez2019:180 espn:534749,,
 2019-0082,2019,Apertura,,10,2019-03-23,16:00,LALA FC,Deportivo Lara,2,3,,,,CTE Cachamay,Ciudad Guayana,,RSSSF,rsssf:venez2019:181 espn:534751,,
@@ -11958,10 +11958,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0198,2019,Quartas de final do Apertura,,,2019-06-03,17:00,Caracas FC,Zulia FC,1,2,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2019:388 espn:540323,,
 2019-0199,2019,Semifinal do Apertura,,,2019-06-09,16:30,Zulia FC,Mineros de Guayana,0,0,,,,Estadio José Pachencho Romero,Maracaibo,,RSSSF,rsssf:venez2019:393 espn:540686,,
 2019-0200,2019,Semifinal do Apertura,,,2019-06-09,19:00,Estudiantes de Mérida,Carabobo FC,0,1,,,,Estadio Metropolitano Mérida,Mérida,,RSSSF,rsssf:venez2019:394 espn:540685,,
-2019-0201,2019,Semifinal do Apertura,,,2019-06-16,19:30,Mineros de Guayana,Zulia FC,0,0,4,3,,CTE Cachamay,Ciudad Guayana,,RSSSF,rsssf:venez2019:397 espn:540684,,"aet, 4-3 pen"
+2019-0201,2019,Semifinal do Apertura,,,2019-06-16,19:30,Mineros de Guayana,Zulia FC,0,0,4,3,,CTE Cachamay,Ciudad Guayana,,RSSSF,rsssf:venez2019:397 espn:540684,,com prorrogação; pênaltis 4-3
 2019-0202,2019,Semifinal do Apertura,,,2019-06-16,17:00,Carabobo FC,Estudiantes de Mérida,1,2,,,,Metropolitano de Fútbol de Lara,Barquisimeto,,RSSSF,rsssf:venez2019:398 espn:540683,,
 2019-0203,2019,Final do Apertura,,,2019-06-23,17:00,Estudiantes de Mérida,Mineros de Guayana,0,0,,,,Estadio Metropolitano Mérida,Mérida,,RSSSF,rsssf:venez2019:403 espn:543340,,
-2019-0204,2019,Final do Apertura,,,2019-06-30,17:00,Mineros de Guayana,Estudiantes de Mérida,0,0,0,2,,CTE Cachamay,Ciudad Guayana,,RSSSF,rsssf:venez2019:406 espn:543339,,"aet, 0-2 pen"
+2019-0204,2019,Final do Apertura,,,2019-06-30,17:00,Mineros de Guayana,Estudiantes de Mérida,0,0,0,2,,CTE Cachamay,Ciudad Guayana,,RSSSF,rsssf:venez2019:406 espn:543339,,com prorrogação; pênaltis 0-2
 2019-0205,2019,Clausura,,1,2019-07-26,16:00,Zulia FC,Zamora FC,1,0,,,,Estadio José Pachencho Romero,Maracaibo,,RSSSF,rsssf:venez2019:446 espn:553163,,
 2019-0206,2019,Clausura,,1,2019-07-27,16:00,Estudiantes de Caracas SC,Metropolitanos,0,2,,,,Olimpico Hermanos Ghersi Páez,Maracay,,RSSSF,rsssf:venez2019:448 espn:553155,,
 2019-0207,2019,Clausura,,1,2019-07-27,17:00,Monagas SC,Deportivo La Guaira,2,2,,,,Estadio Monumental de Maturín,Maturin,,RSSSF,rsssf:venez2019:449 espn:553158,,
@@ -11970,7 +11970,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0210,2019,Clausura,,1,2019-07-28,16:00,Estudiantes de Mérida,Llaneros de Guanare,3,0,,,,Estadio Metropolitano Mérida,Mérida,,RSSSF,rsssf:venez2019:453 espn:553161,,
 2019-0211,2019,Clausura,,1,2019-07-28,16:00,Mineros de Guayana,LALA FC,1,0,,,,CTE Cachamay,Ciudad Guayana,,RSSSF,rsssf:venez2019:454 espn:553160,,
 2019-0212,2019,Clausura,,1,2019-07-28,16:00,Trujillanos,Deportivo Táchira,3,1,,,,Estadio José Alberto Pérez,Valera,,RSSSF,rsssf:venez2019:455 espn:553159,,
-2019-0213,2019,Clausura,,1,2019-07-28,17:00,Caracas FC,Deportivo Lara,0,3,,,awd,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2019:456 espn:553154,,decidido fora de campo; awarded 0-3; abandoned at 1-1
+2019-0213,2019,Clausura,,1,2019-07-28,17:00,Caracas FC,Deportivo Lara,0,3,,,awd,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2019:456 espn:553154,,decidido fora de campo; awarded 0-3; abandoned at 1-1 due to crowd trouble
 2019-0214,2019,Clausura,,2,2019-08-03,16:00,Carabobo FC,Estudiantes de Caracas SC,1,3,,,,Estadio Rafael Calles Pinto,Guanare,,RSSSF,rsssf:venez2019:461 espn:553148,,
 2019-0215,2019,Clausura,,2,2019-08-03,16:00,Metropolitanos,Academia Puerto Cabello,2,3,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2019:462 espn:553144,,
 2019-0216,2019,Clausura,,2,2019-08-03,16:00,Portuguesa FC,Atlético Venezuela,0,0,,,,Estadio José Antonio Páez,Acarigua,,RSSSF,rsssf:venez2019:463 espn:553145,,
@@ -12072,8 +12072,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0312,2019,Clausura,,12,2019-09-27,10:00,Metropolitanos,Monagas SC,2,1,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2019:617 espn:553052,,
 2019-0313,2019,Clausura,,13,2019-09-28,16:00,Carabobo FC,Trujillanos,2,3,,,,Estadio Rafael Calles Pinto,Guanare,,RSSSF,rsssf:venez2019:622 espn:553041,,
 2019-0314,2019,Clausura,,13,2019-09-28,16:00,Estudiantes de Caracas SC,Zulia FC,2,5,,,,Olimpico Hermanos Ghersi Páez,Maracay,,RSSSF,rsssf:venez2019:623 espn:553043,,
-2019-0315,2019,Clausura,,13,2019-09-28,16:00,Portuguesa FC,Academia Puerto Cabello,0,3,,,awd,Estadio José Antonio Páez,Acarigua,,RSSSF,rsssf:venez2019:624 espn:553034,,"decidido fora de campo; awarded 0-3, originally 0-0; Portuguesa"
-2019-0316,2019,Clausura,,13,2019-09-28,17:00,LALA FC,Aragua FC,0,1,,,,CTE Cachamay,Ciudad Guayana,,RSSSF,rsssf:venez2019:625 espn:553035,,fielded ineligible player]
+2019-0315,2019,Clausura,,13,2019-09-28,16:00,Portuguesa FC,Academia Puerto Cabello,0,3,,,awd,Estadio José Antonio Páez,Acarigua,,RSSSF,rsssf:venez2019:624 espn:553034,,"decidido fora de campo; awarded 0-3, originally 0-0; Portuguesa fielded ineligible player"
+2019-0316,2019,Clausura,,13,2019-09-28,17:00,LALA FC,Aragua FC,0,1,,,,CTE Cachamay,Ciudad Guayana,,RSSSF,rsssf:venez2019:625 espn:553035,,
 2019-0317,2019,Clausura,,13,2019-09-29,11:00,Deportivo La Guaira,Deportivo Táchira,0,1,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2019:627 espn:553037,,
 2019-0318,2019,Clausura,,13,2019-09-29,16:00,Atlético Venezuela,Caracas FC,0,2,,,,Olimpico Hermanos Ghersi Páez,Maracay,,RSSSF,rsssf:venez2019:628 espn:553036,,
 2019-0319,2019,Clausura,,13,2019-09-29,16:00,Deportivo Lara,Metropolitanos,1,0,,,,Metropolitano de Fútbol de Lara,Barquisimeto,,RSSSF,rsssf:venez2019:629 espn:553039,,
@@ -12148,7 +12148,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2019-0388,2019,Final do Clausura,,,2019-12-01,19:00,Caracas FC,Deportivo Táchira,1,1,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2019:785 espn:560286,,
 2019-0389,2019,Final do Clausura,,,2019-12-08,19:00,Deportivo Táchira,Caracas FC,2,2,,,,Estadio Pueblo Nuevo,San Cristóbal,,RSSSF,rsssf:venez2019:788 espn:560285,,
 2019-0390,2019,Final,,,2019-12-11,15:30,Estudiantes de Mérida,Caracas FC,1,1,,,,Estadio Guillermo Soto Rosa,Mérida,,RSSSF,rsssf:venez2019:828 espn:560791,,
-2019-0391,2019,Final,,,2019-12-15,19:00,Caracas FC,Estudiantes de Mérida,1,1,4,3,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2019:831 espn:560790,,"aet, 4-3 pen"
+2019-0391,2019,Final,,,2019-12-15,19:00,Caracas FC,Estudiantes de Mérida,1,1,4,3,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2019:831 espn:560790,,com prorrogação; pênaltis 4-3
 2020-0001,2020,Apertura,,1,2020-01-30,17:00,Portuguesa FC,Mineros de Guayana,1,0,,,,Estadio José Antonio Páez,Acarigua,,RSSSF,rsssf:venez2020:53 espn:566981,,
 2020-0002,2020,Apertura,,1,2020-01-31,11:00,Metropolitanos,Aragua FC,1,3,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2020:55 espn:567644,,
 2020-0003,2020,Apertura,,1,2020-01-31,19:00,Deportivo Lara,Zulia FC,2,1,,,,Estadio Farid Richa,Barquisimeto,,RSSSF,rsssf:venez2020:56 espn:567643,,
@@ -12316,7 +12316,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2020-0165,2020,Primeira fase,A,16,2020-12-05,18:00,Deportivo La Guaira,Yaracuyanos,2,1,,,,Estadio Misael Delgado,Valencia,,RSSSF,rsssf:venez2020:443 espn:586908,,
 2020-0166,2020,Primeira fase,A,16,2020-12-05,20:00,Deportivo Lara,Estudiantes de Mérida,1,2,,,,Complejo Deportivo Socialista,Carabobo,,RSSSF,rsssf:venez2020:444 espn:586909,,
 2020-0167,2020,Primeira fase,B,13,2020-12-07,20:00,Zamora FC,Metropolitanos,1,1,,,,Estadio Agustín Tovar,Barinas,,RSSSF,rsssf:venez2020:449 espn:586912,,
-2020-0168,2020,Primeira fase,B,13,2020-12-07,,Aragua FC,Caracas FC,,,,,abd,,,,RSSSF,rsssf:venez2020:450,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 74' due
+2020-0168,2020,Primeira fase,B,13,2020-12-07,,Aragua FC,Caracas FC,,,,,abd,,,,RSSSF,rsssf:venez2020:450,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 74' due to power cut
 2020-0169,2020,Primeira fase,B,13,2020-12-08,09:00,Aragua FC,Caracas FC,0,0,,,,Estadio Agustín Tovar,Barinas,,RSSSF,rsssf:venez2020:452 espn:586911,,remaining 16'; jogo repetido (o primeiro foi suspenso)
 2020-0170,2020,Primeira fase,B,13,2020-12-08,17:00,Monagas SC,GV Maracay,0,2,,,,Estadio Monumental de Maturín,Maturin,,RSSSF,rsssf:venez2020:453 espn:586913,,
 2020-0171,2020,Primeira fase,B,13,2020-12-08,20:00,Deportivo Táchira,Portuguesa FC,3,0,,,,Estadio Pueblo Nuevo,San Cristóbal,,RSSSF,rsssf:venez2020:454 espn:586914,,
@@ -12636,7 +12636,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2021-0300,2021,Fase final,,10,2021-12-05,15:00,Caracas FC,Deportivo Lara,2,2,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2021:916 espn:621092,,
 2021-0301,2021,Fase final,,10,2021-12-05,17:30,Deportivo Táchira,Estudiantes de Mérida,2,0,,,,Estadio Pueblo Nuevo,San Cristóbal,,RSSSF,rsssf:venez2021:917 espn:621093,,
 2021-0302,2021,Fase final,,10,2021-12-05,19:50,Deportivo La Guaira,Monagas SC,2,0,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2021:918 espn:621094,,
-2021-0303,2021,Final,,,2021-12-11,,Caracas FC,Deportivo Táchira,0,0,2,4,,,,,RSSSF,rsssf:venez2021:933,,"aet, 2-4 pen"
+2021-0303,2021,Final,,,2021-12-11,,Caracas FC,Deportivo Táchira,0,0,2,4,,,,,RSSSF,rsssf:venez2021:933,,com prorrogação; pênaltis 2-4
 2022-0001,2022,Primeira fase,,1,2022-02-24,17:00,Deportivo La Guaira,Metropolitanos,1,0,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2022:46 espn:632050,,
 2022-0002,2022,Primeira fase,,1,2022-02-24,19:15,Academia Puerto Cabello,Portuguesa FC,1,1,,,,Complejo Deportivo Socialista,Carabobo,,RSSSF,rsssf:venez2022:47 espn:632052,,
 2022-0003,2022,Primeira fase,,1,2022-02-25,17:00,Universidad Central,Carabobo FC,0,0,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2022:49 espn:632047,,
@@ -12889,7 +12889,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0250,2022,Fase final,,5,2022-10-19,18:00,Monagas SC,Zamora FC,1,1,,,,Estadio Monumental de Maturín,Maturin,,RSSSF,rsssf:venez2022:530 espn:655242,,
 2022-0251,2022,Fase final,,6,2022-10-22,18:00,Metropolitanos,Monagas SC,0,2,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2022:533 espn:655598,,
 2022-0252,2022,Fase final,,6,2022-10-22,18:00,Zamora FC,Carabobo FC,1,4,,,,Estadio Agustín Tovar,Barinas,,RSSSF,rsssf:venez2022:534 espn:655597,,
-2022-0253,2022,Final,,,2022-10-30,18:30,Metropolitanos,Monagas SC,1,1,4,3,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2022:547 espn:655985,,"aet, 4-3 pen"
+2022-0253,2022,Final,,,2022-10-30,18:30,Metropolitanos,Monagas SC,1,1,4,3,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2022:547 espn:655985,,com prorrogação; pênaltis 4-3
 2023-0001,2023,Primeira fase,,1,2023-02-03,17:00,Caracas FC,Carabobo FC,0,0,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2023:49 espn:664635,,
 2023-0002,2023,Primeira fase,,1,2023-02-03,19:30,Zamora FC,Hermanos Colmenárez,2,0,,,,Estadio Agustín Tovar,Barinas,,RSSSF,rsssf:venez2023:50 espn:664636,,
 2023-0003,2023,Primeira fase,,1,2023-02-04,17:00,Angostura FC,Mineros de Guayana,2,0,,,,Estadio Ricardo Tulio Maya,Ciudad Bolívar,,RSSSF,rsssf:venez2023:52 espn:664637,,
@@ -13112,7 +13112,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0220,2023,Fase final,,5,2023-11-08,18:45,Portuguesa FC,Deportivo Táchira,1,1,,,,Estadio José Antonio Páez,Acarigua,,RSSSF,rsssf:venez2023:512 espn:689130,,
 2023-0221,2023,Fase final,,6,2023-11-12,17:00,Academia Puerto Cabello,Portuguesa FC,1,1,,,,Complejo Deportivo Socialista,Carabobo,,RSSSF,rsssf:venez2023:515 espn:689131,,
 2023-0222,2023,Fase final,,6,2023-11-12,17:00,Deportivo Táchira,Caracas FC,1,1,,,,Estadio Pueblo Nuevo,San Cristóbal,,RSSSF,rsssf:venez2023:516 espn:689132,,
-2023-0223,2023,Final,,,2023-11-25,17:00,Deportivo Táchira,Caracas FC,1,1,4,1,,Estadio Pueblo Nuevo,San Cristóbal,,RSSSF,rsssf:venez2023:529 espn:690169,,"aet, 4-1 pen"
+2023-0223,2023,Final,,,2023-11-25,17:00,Deportivo Táchira,Caracas FC,1,1,4,1,,Estadio Pueblo Nuevo,San Cristóbal,,RSSSF,rsssf:venez2023:529 espn:690169,,com prorrogação; pênaltis 4-1
 2024-0001,2024,Apertura,,1,2024-02-02,16:00,Caracas FC,Deportivo La Guaira,2,0,,,,Estadio Olímpico de la UCV,Caracas,,RSSSF,rsssf:venez2024:52 espn:694712,,
 2024-0002,2024,Apertura,,1,2024-02-02,19:00,Academia Puerto Cabello,Carabobo FC,2,2,,,,Complejo Deportivo Socialista,Carabobo,,RSSSF,rsssf:venez2024:53 espn:694710,,
 2024-0003,2024,Apertura,,1,2024-02-03,15:00,Deportivo Rayo Zuliano,Portuguesa FC,3,1,,,,Estadio José Encarnación Romero,Maracaibo,,RSSSF,rsssf:venez2024:55 espn:694706,,
@@ -13346,7 +13346,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2024-0231,2024,Liguillas do Clausura,B,6,2024-11-17,17:00,Monagas SC,Deportivo La Guaira,0,2,,,,Estadio Monumental de Maturín,Maturin,,RSSSF,rsssf:venez2024:580 espn:722631,,
 2024-0232,2024,Final do Clausura,,,2024-11-24,19:00,Deportivo Táchira,Carabobo FC,4,1,,,,Estadio Pueblo Nuevo,San Cristóbal,,RSSSF,rsssf:venez2024:601 espn:723616,,
 2024-0233,2024,Final,,,2024-12-01,,Deportivo Táchira,Carabobo FC,1,1,,,,,,,RSSSF,rsssf:venez2024:634,,
-2024-0234,2024,Final,,,2024-12-08,,Carabobo FC,Deportivo Táchira,0,0,2,4,,,,,RSSSF,rsssf:venez2024:637,,2-4 pen (no extra time)
+2024-0234,2024,Final,,,2024-12-08,,Carabobo FC,Deportivo Táchira,0,0,2,4,,,,,RSSSF,rsssf:venez2024:637,,pênaltis 2-4 (sem prorrogação)
 2025-0001,2025,Apertura,,,2025-01-24,18:00,Metropolitanos,Academia Puerto Cabello,2,1,,,,Estadio Olímpico de la UCV,Caracas,,ESPN,espn:730221 espn:730221,,
 2025-0002,2025,Apertura,,,2025-01-24,20:30,Monagas SC,Deportivo La Guaira,1,1,,,,Estadio Monumental de Maturín,Maturin,,ESPN,espn:730220 espn:730220,,
 2025-0003,2025,Apertura,,,2025-01-25,17:00,Estudiantes de Mérida,Carabobo FC,0,2,,,,Estadio Metropolitano Mérida,Mérida,,ESPN,espn:730223 espn:730223,,

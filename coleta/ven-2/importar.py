@@ -271,6 +271,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
         nf = {**NIVEL_FASE, **NIVEL_EDICAO.get(e.temporada, {})}
         fases = ordem_final.ordem_fases(p, p["jogos"], nf, eh_mata, pv)
+        if e.temporada in FASE_PELA_TABELA:   # D-263: os grupos da fase regular são os da tabela oficial (completos)
+            ordem_final.grupos_pela_tabela(fases, p["jogos"], FASE_PELA_TABELA[e.temporada])
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
         # item 3 da parte 3b: os clubes do grupo do rebaixamento na ordem dele (tabela publicada), no fim (comum desde a parte
         # 3a: ordem_final.ordem_rebaixamento); só quando todas as tabelas publicadas do grupo fecham com os jogos (2017: a do

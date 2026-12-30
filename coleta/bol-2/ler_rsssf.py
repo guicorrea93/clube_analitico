@@ -327,8 +327,14 @@ def ler(e: Edicao) -> tuple[list[rsssf_sul.Jogo], list[rsssf_sul.Tabela]]:
             cw, cr = Counter(x.fase for x in wj), Counter(x.fase for x in jogos)
             fw = {f for f in cw if cw[f] >= cr.get(f, 0)}
             wj = [x for x in wj if x.fase in fw]
-            ja = {par(x) for x in wj}
-            jogos = [x for x in jogos if x.fase not in fw and par(x) not in ja] + wj
+            # RC5-464 (30/12/2026): com as duas datas, o mesmo jogo é o de data igual; 2020: a ida da Segunda Fase
+            # "Fancesa 3-1 Real Tomayapo" de 25/11 (bol2020:653) saía por ter os mesmos clubes e o mesmo placar da ida da
+            # semifinal da Wikipédia (16/12)
+            ja = {(par(x), x.data) for x in wj}
+            ja_sem_data = {par(x) for x in wj}
+            jogos = [x for x in jogos if x.fase not in fw and
+                     ((par(x), x.data) not in ja if x.data and all(y.data for y in wj if par(y) == par(x))
+                      else par(x) not in ja_sem_data)] + wj
             tabelas += wt
         elif e.trechos:   # as fases de wiki_fases vêm só da Wikipédia (as da página saem)
             wf = e.wiki_fases or set()

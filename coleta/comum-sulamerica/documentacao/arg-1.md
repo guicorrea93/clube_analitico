@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 197, de 1891 a 2026 Apertura; 1 sem jogos.
-- **Jogos:** 43698 (43004 com placar); **gols:** 121807; **gols com autor:** 37013 (30%); **cartões:** 41343.
+- **Jogos:** 43695 (43004 com placar); **gols:** 121807; **gols com autor:** 37013 (30%); **cartões:** 41343.
 - **Clubes:** 173; **artilheiros:** 191 edições com artilheiro (230 linhas, com empates).
 - **Classificação final:** 197 edições; **tabelas publicadas guardadas para conferência:** 4437 linhas.
-- **No banco:** sim; **último commit do pacote:** c91955e24.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 1ª divisão argentina de 1891 a 2025: uma edição por torneio que deu título de campeão (ligas rivais de 1912-1914, 1919-1926 e 1931-1934; Copa de Honor, Campeonato e Copa de Oro em 1936; Metropolitano e Nacional de 1967 a 1985; Apertura e Clausura de 1991/92 a 2013/14 e em 2025). Sem as copas da liga (2019-2024), a Copa Campeonato 2013/14, os torneios de reclassificação e as liguillas, que não davam o título.
 
 ## 2. Edições, fontes e regras
@@ -46,8 +46,8 @@ Cada edição diz onde estão os jogos: [(página da RSSSF, linha inicial, linha
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 146.
-- **Edições com alguma tabela divergente** (48; motivo no relatório, na edição): 1908, 1909, 1910, 1912 Federación, 1913 Asociación, 1915, 1919 Amateurs, 1921 Amateurs, 1922 Asociación, 1922 Amateurs, 1923 Amateurs, 1924 Asociación, 1924 Amateurs, 1925 Asociación, 1926 Asociación, 1926 Amateurs, 1927, 1928, 1929, 1930, 1931 Liga, 1932 Asociación, 1934 Liga, 1934 Asociación, 1965, 1968 Metropolitano, 1970 Nacional, 1971 Nacional, 1972 Nacional, 1974 Metropolitano, 1982 Nacional, 1984 Metropolitano, 1984 Nacional, 1986/87, 1988/89, 1989/90, 1990/91, 1992/93 Clausura, 1995/96 Clausura, 1996/97 Apertura, 1996/97 Clausura, 1998/99 Apertura, 1998/99 Clausura, 1999/00 Apertura, 2000/01 Apertura, 2001/02 Apertura, 2004/05 Clausura, 2016.
+- **Edições em que todas as tabelas fecham com os jogos:** 147.
+- **Edições com alguma tabela divergente** (47; motivo no relatório, na edição): 1908, 1909, 1910, 1912 Federación, 1913 Asociación, 1915, 1919 Amateurs, 1921 Amateurs, 1922 Asociación, 1922 Amateurs, 1923 Amateurs, 1924 Asociación, 1924 Amateurs, 1925 Asociación, 1926 Asociación, 1926 Amateurs, 1927, 1928, 1929, 1930, 1931 Liga, 1932 Asociación, 1934 Liga, 1934 Asociación, 1965, 1970 Nacional, 1971 Nacional, 1972 Nacional, 1974 Metropolitano, 1982 Nacional, 1984 Metropolitano, 1984 Nacional, 1986/87, 1988/89, 1989/90, 1990/91, 1992/93 Clausura, 1995/96 Clausura, 1996/97 Apertura, 1996/97 Clausura, 1998/99 Apertura, 1998/99 Clausura, 1999/00 Apertura, 2000/01 Apertura, 2001/02 Apertura, 2004/05 Clausura, 2016.
 - **Edições sem tabela para conferir** (3): 1895, 1923 Asociación, 1936 Copa de Oro.
 - **Edições com menos jogos que o esperado:** 1906 (51 de 52), 1913 Asociación (138 de 139), 2016 (242 de 483).
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): 1893 (23 de 20), 1905 (43 de 42), 1907 (111 de 110), 1912 Asociación (31 de 29), 1915 (302 de 301), 1917 (211 de 210), 1918 (191 de 190), 1922 Amateurs (427 de 420), 1924 Amateurs (282 de 276), 1925 Asociación (237 de 235), 1925 Amateurs (301 de 300), 1927 (564 de 563), 1928 (631 de 630), 1930 (633 de 630), 1931 Liga (311 de 306), 1932 Liga (311 de 307), 1932 Asociación (276 de 275), 1933 Liga (307 de 306), 1939 (309 de 308), 1941 (241 de 240), 1955 (243 de 240), 1965 (306 de 305), 1977 Metropolitano (513 de 507), 1986/87 (382 de 381), 1995/96 Clausura (191 de 190), 1999/00 Clausura (191 de 190), 2000/01 Apertura (194 de 190), 2001/02 Apertura (191 de 190), 2001/02 Clausura (191 de 190), 2002/03 Apertura (192 de 190), 2002/03 Clausura (191 de 190), 2003/04 Apertura (191 de 190), 2004/05 Clausura (191 de 190), 2005/06 Clausura (191 de 190), 2006/07 Apertura (194 de 191), 2006/07 Clausura (192 de 190), 2007/08 Apertura (191 de 190), 2007/08 Clausura (191 de 190), 2008/09 Apertura (194 de 193), 2008/09 Clausura (191 de 190), 2009/10 Clausura (194 de 190), 2010/11 Clausura (192 de 190), 2012/13 Inicial (191 de 190), 2012/13 Final (192 de 190).
@@ -65,8 +65,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1930s | 16 | 4186 | 100% | 0% | 86% | 10% | 0% | 7% | 19% | 0.0 |
 | 1940s | 10 | 2539 | 100% | 0% | 100% | 7% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 2510 | 100% | 0% | 100% | 7% | 0% | 0% | 0% | 0.0 |
-| 1960s | 13 | 2934 | 100% | 0% | 100% | 8% | 0% | 0% | 9% | 0.0 |
-| 1970s | 20 | 5593 | 100% | 0% | 99% | 15% | 0% | 0% | 34% | 0.0 |
+| 1960s | 13 | 2933 | 100% | 0% | 100% | 8% | 0% | 0% | 9% | 0.0 |
+| 1970s | 20 | 5591 | 100% | 0% | 99% | 15% | 0% | 0% | 34% | 0.0 |
 | 1980s | 16 | 4715 | 100% | 0% | 99% | 25% | 0% | 0% | 0% | 0.0 |
 | 1990s | 19 | 3804 | 100% | 0% | 100% | 17% | 0% | 0% | 32% | 0.0 |
 | 2000s | 20 | 3829 | 100% | 79% | 100% | 50% | 50% | 12% | 99% | 2.8 |
@@ -786,7 +786,7 @@ Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relat�
 - **arg91 · 32:** «19   7   4   9    4  2  4   3  2  4» → «19   7   4   8    4  2  4   3  2  4»: Talleres com 7+4+9 = 20 jogos em 19; as colunas de casa (4-2-4) e fora (3-2-4) dão 8 derrotas
 - **arg91 · 511:** «19   7   4   9    4  2  4   3  2  4» → «19   7   4   8    4  2  4   3  2  4»: a mesma tabela repetida na página (Talleres: 8 derrotas)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 16)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 25)
 
 - **1923 Asociación · arg23:820:** [fase = Desempate do título] desempate Boca x Huracán de 1924, sem título na página (AR-025)
 - **1923 Asociación · arg23:824:** [fase = Desempate do título] desempate Boca x Huracán de 1924, sem título na página (AR-025)
@@ -804,6 +804,15 @@ Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relat�
 - **1989/90 · arg90:482:** [data = 1990-03-25] Deportivo Mandiyú 2-2 Boca Juniors foi em 25/03/1990, adiado da 27ª rodada (18/03), como dizem o historiadeboca e a lista de jogos do Boca da RSSSF (bocajuniors-res.html, de jornais: 21/03 Unión, 25/03 Mandiyú, nenhum jogo em 18/03); a página do ano (e o ogol, o footballdatabase e o worldfootball, que a seguem) põe 18/03 (QU-005)
 - **1945 · arg45:216:** [obs = suspenso em 09/09/1945 (aos 50', com 0-1, por falta de garantias) e completado em 03/10/1945, com dois tempos de 20 minutos (Colussi, Guris e Kurhy, "Fútbol Argentino: Crónicas y Estadísticas"; o historiadeboca dá 03/10) (QU-005)] Gimnasia La Plata 1-1 Boca Juniors: começou em 09/09/1945 e foi completado em 03/10/1945 (QU-005)
 - **1954 · arg54:320:** [obs = suspenso em 16/10/1954 (aos 35', pela chuva) e completado em 18/10/1954, com dois tempos de 28 e 27 minutos (Colussi, Guris e Kurhy, "Fútbol Argentino: Crónicas y Estadísticas"; o historiadeboca dá 18/10) (QU-005)] Ferro Carril Oeste 0-0 Boca Juniors: começou em 16/10/1954 e foi completado em 18/10/1954 (QU-005)
+- **1929 · arg29:156:** [wo_v, gm = 0, gv = 0] abandonado com 0-0 aos 75', o Estudiantes perdeu os pontos: a tabela da página dá a vitória ao El Porvenir (17 J, 7 V, 19-26; sem o jogo, 16 J, 6 V) (RC5-407)
+- **1929 · arg29:265:** [wo_v, gm = 1, gv = 0] abandonado com 1-0 aos 54', o Tigre perdeu os pontos: a tabela da página dá a vitória ao Lanús (17 J, 8 V, 31-17) e a derrota ao Tigre (5-5-7, 28-23), com os gols do campo (RC5-407)
+- **1929 · arg29:360:** [wo_v, gm = 1, gv = 1] abandonado com 1-1 aos 70', o Defensores de Belgrano perdeu os pontos: a tabela da página dá a vitória ao Barracas Central (16 J, 7 V, 16-30) e a derrota ao Defensores (4-4-8, 12-18), com os gols do campo (RC5-407)
+- **1968 Metropolitano · arg68:204:** [wo_v, gm = 2, gv = 0, obs = o Newell's escalou um jogador irregular; os pontos foram dados ao Lanús em 19/07/1968 (a página repete o jogo nessa data, "lp-wp [awarded]")] Newell's 2-0 Lanús em campo, jogador irregular: pontos para o Lanús; a tabela conta a vitória do Lanús com os gols do campo (Newell's 26-22, Lanús 20-23) (RC5-407)
+- **1968 Metropolitano · arg68:208:** [descartado] a decisão ("lp-wp [awarded]", 19/07) do Newell's x Lanús de 16/06, que fica na linha do jogo (RC5-407)
+- **1976 Metropolitano · arg76:55:** [decidido fora de campo, gm = 1, gv = 0, gols_texto = , obs = resultado dado em 26/02/1976 (a página repete o jogo nessa data, "1-0 [awarded]"); em campo, 0-1, gol de Galletti] Atlanta 0-1 Estudiantes em campo; o resultado que valeu é 1-0 para o Atlanta (a linha "[awarded]" de 26/02, que a tabela conta) (RC5-407)
+- **1976 Metropolitano · arg76:62:** [descartado] a decisão ("1-0 [awarded]", 26/02) do Atlanta x Estudiantes de 18/02, que fica na linha do jogo (RC5-407)
+- **1976 Metropolitano · arg76:679:** [decidido fora de campo, gm = 2, gv = 0, gols_texto = , obs = resultado dado em 04/03/1976 (a página repete o jogo nessa data, "2-0 [awarded]"); em campo, 2-2, gols de M. Gutiérrez e Hita (Ferro) e Roselli e Durso (Vélez)] Ferro 2-2 Vélez em campo; o resultado que valeu é 2-0 para o Ferro (a linha "[awarded]" de 04/03, que a tabela conta) (RC5-407)
+- **1976 Metropolitano · arg76:682:** [descartado] a decisão ("2-0 [awarded]", 04/03) do Ferro x Vélez de 15/02, que fica na linha do jogo (RC5-407)
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 5)
 
@@ -866,6 +875,11 @@ coluna, como "Estudiantes de La Plata Atlanta, Buenos Aires") não atrapalha: a 
 - Abertos fechados em 24/11: AR-020 (1929 pelas tabelas dos grupos, com os W.O.; Nacional de 1908 no fim; 1965 explicado), AR-021 (rebaixados pela Wikipédia em espanhol, rebaixados_es.py: 128 marcas novas) e QU-003 (25 jogos adiados casados com a ESPN pela data dela).
 - QU-005 (23/12/2026, 3ª fonte): 1977 (Boca x Vélez, 19/08) e 1989/90 (Mandiyú x Boca, 25/03) trocadas pela lista de jogos do Boca da RSSSF (Walter Duer); 1945 e 1954 ficam com a data da RSSSF (jogos suspensos e completados depois, pelo Crónicas y Estadísticas; o historiadeboca dá a data em que terminaram). Travas do teste comum, de antes: 1937 River x Boca em 11/02/1939 e 1939 River x Huracán em 09/11/1941 (desempates; ano a conferir). Para a revisão: em 1912 Asociación os jogos de Alumni, Estudiantes, Gimnasia de Buenos Aires e Porteño (que saíram da liga) contam no pacote, mas não na tabela.
 - Decisão do Guilherme pedida pela revisão e já respondida: 1891 só Saint Andrew's (D-07 b; o pacote já era assim).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-1.md`):
+
+- RC5-469 (baixa) B classificação (desempates somados, RC5-137 não herdado) — 1891; 1915; 1923 Asociación; 1925 Asociación; 1927; 1929; 1932 Asociación; 1976 Nacional; 1979 Metropolitano; 1986/87 (arg-1); 1933; 1960; 1961; 1997; 2002 (uru-1): Plano de coleta ('Desempate fora da tabela') e RC5-137/RC5-405: corrigido na par-1, na par-2 e nas 5 ligas do RC5-137, não na arg-1 nem na uru-1 (conta em revisao/RC6/SA15/soma_desempate.py) | SUGESTÃO: campanha sem as f
+- RC5-470 (media) B ordem (D-247 mais larga que a D-263) — 1976 Nacional: D-263: pontos por jogo só entre os eliminados na mesma fase vindos de grupos de tamanhos diferentes; Huracán (zona C) e Talleres (zona D) vêm de grupos de 9 e a diferença de jogos é o Desempate do grupo do Talleres (3-1 
 
 ## 10. Arquivos e comandos
 

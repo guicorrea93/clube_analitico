@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 101, de 1948 a 2025 Finalización; 6 sem jogos.
-- **Jogos:** 23801 (23789 com placar); **gols:** 63517; **gols com autor:** 22909 (36%); **cartões:** 40533.
+- **Jogos:** 23801 (23789 com placar); **gols:** 63517; **gols com autor:** 22912 (36%); **cartões:** 40533.
 - **Clubes:** 42; **artilheiros:** 100 edições com artilheiro (123 linhas, com empates).
 - **Classificação final:** 101 edições; **tabelas publicadas guardadas para conferência:** 2422 linhas.
-- **No banco:** sim; **último commit do pacote:** c91955e24.
+- **No banco:** sim; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 1ª divisão colombiana de 1948 a 2025: um campeão por ano até 2001 (1989 sem campeão; 1995/96 e 1996/97 no calendário europeu) e uma edição por torneio (Apertura e Finalización) de 2002 em diante. Jogos de 1948-1986, 1988-1990 e 1995/96 em diante; 1987 e 1991-1995 só com a tabela final e o campeão.
 
 ## 2. Edições, fontes e regras
@@ -430,7 +430,7 @@ Registradas em `coleta/col-1/explicacoes.py`; cada uma também aparece no relat�
 - **col96 · 555:** «ATLTICO BUCARAMANGA» → «ATLETICO BUCARAMANGA»: erro de digitação da página ("ATLTICO"): o jogo Atlético Bucaramanga 0-0 Envigado de 24/03/1996 sumia (RC5-410)
 - **col96 · 469:** «21/02/96 (first 2 matches 7/03/96)» → «21/02/96»: título da rodada com texto depois da data: a data da rodada é 21/02/1996; os 2 primeiros jogos foram em 07/03/1996 (RC5-411)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 106)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 109)
 
 - **1957 · wiki-es_1957:1090:** [anulado, fase = Octogonal (cancelado)] octogonal cancelado depois de 3 rodadas ("Octogonal (Cancelado)") (CO-013)
 - **1957 · wiki-es_1957:1094:** [anulado, fase = Octogonal (cancelado)] octogonal cancelado depois de 3 rodadas ("Octogonal (Cancelado)") (CO-013)
@@ -524,6 +524,9 @@ Registradas em `coleta/col-1/explicacoes.py`; cada uma também aparece no relat�
 - **1979 · wiki-es_1979:2777:** [gm = 0, gv = 0] quadrangular semifinal B, 2ª rodada (07/11): a Wikipédia em espanhol dá Cali 1-1 Magdalena; a RSSSF (col79:67) dá 0-0, e a tabela do grupo na RSSSF (col79:103) só fecha com o 0-0 (Magdalena 5-2, Cali 5-4) (CO-015)
 - **1999 · col99:675:** [fase = Final do Finalización] final do Clausura (Medellín x Nacional), não a do ano (CO-014)
 - **1999 · col99:678:** [fase = Final do Finalización] final do Clausura (Medellín x Nacional), não a do ano (CO-014)
+- **1999 · col99:705:** [gols_texto = 34' Jairo Castillo; 87' Oswaldo McKenzie, estadio = Pascual Guerrero, cidade = Cali, publico = 31395] final, ida: autores do colchete da página (col99:706), estádio e público do colchete "Stadium: Pascual Guerrero, Cali - 31.395 persons" (col99:707), que o leitor juntava aos autores com o "lines-ups:" (RC5-459)
+- **1999 · col99:721:** [gols_texto = , estadio = Atanasio Girardot, cidade = Medellín, publico = 41568, pm = 4, pv = 2] final, volta (0-0): sem autores; estádio e público do colchete "Stadium: Atanasio Girardot, Medellín - 41.568 persons" (col99:722), que o leitor punha nos autores com o árbitro e o "lines-ups:"; pênaltis 4-2 do "Nacional won 4-2 on penalties" (col99:739) (RC5-459)
+- **2003 Finalización · col03:950:** [gols_texto = Emerson Acuña 61, obs = depois do jogo, uma arquibancada do estádio desabou: dois mortos e 35 feridos (nota da página)] nota da página (col03:950-951) grudada nos autores ("Emerson Acuña 61 After this match one galery..."): autores do colchete deles, a nota na observação, em português
 - **2008 Apertura · col08:328:** [descartado] jogo suspenso e completado depois: fica a linha do jogo completo (CO-021)
 - **2013 Finalización · col2013:795:** [descartado] jogo suspenso pela chuva e completado depois (CO-021)
 - **2018 Finalización · col2018:784:** [gm = 2, gv = 2, obs = placar 2-2 pela ESPN e pelo El Comercio (a RSSSF dá 2-1) (CO-015)] semifinal de ida (21/11/2018): a RSSSF (col2018:784) dá 2-1; a ESPN e o El Comercio dão 2-2 (Pérez 8' e Carrascal 90' pên.; Angulo e Caicedo); o Medellín passa do mesmo jeito (agregado 4-2) (CO-015)
@@ -636,9 +639,6 @@ regra. REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, �
 - CO-016 (media) B ajustes de pontos — 1983 a 1999 (fases finais) e 1995: RSSSF 'Bonus Table' em col83-col88, col93, col94; '[BP: 1.5]' em col98; 'Top-4 of Apertura and Finalizacion obtain bonus points' em col90-col92; col95 '11.Deportivo Tulua ... [2 pts deducted]' | SUGESTÃO: bônus em ajuste
 - CO-020 (baixa) C cobertura de datas — 1952-1963, 1968-1988: Wikipédia es: 'Fecha 1 — 1 de marzo de 1964', 'Fecha 1 septiembre 14' (1957), 'Fecha 1 (Marzo 5)' (1989); contagem por ano em revisao/CO/saida_cobertura_datas.txt | SUGESTÃO: ler a data do título da rodada nos formatos '
 - CO-022 (baixa) Seção 3 documentação — 38 edições com tabela divergente: achados de jogos e placares acima | SUGESTÃO: cada divergência com explicação ou correção em explicacoes.py; esperados() só com tabelas da mesma fase; mexer em: coleta/col-1/importar.py esperados() e diagnostico(), colet
-- RC5-410 (media) C jogos que faltam (linha não lida) — 1995/96: A página tem o jogo, com o nome escrito errado: col96:553 'ATLTICO BUCARAMANGA - ENVIGADO F.C. 0-0' (24/03/96); a linha some calada, apesar de o importador dever parar em linha não lida (recado da parte 1) | SUGESTÃO: At
-- RC5-411 (media) C datas (cabeçalho com texto) — 1995/96: col96: '21/02/96 (first 2 matches 7/03/96)' e 'Played ahead (7/03/96)' / '[Deportivo Pereira - America played 7/03/96]': o cabeçalho com texto não é lido e a rodada herda a data anterior | SUGESTÃO: Huila x Cali e Millon
-- RC5-412 (baixa) C fases (nome) — 1995/96: col96: 'CUADRANGULAR FINAL (Fourth Stage)' e, à parte, 'CALIFICACION CONMEBOL (Fourth Stage)' com tabela própria (Santa Fe 14, Envigado 11, Tuluá 6, Medellín 1). A ordem final saiu certa, mas o painel vai mostrar 8 clube
 
 ## 10. Arquivos e comandos
 

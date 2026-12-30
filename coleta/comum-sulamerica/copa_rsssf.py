@@ -217,7 +217,12 @@ def _casar_espn(copa: Copa, ed: EdicaoCopa, jogos: list[dict], sem_nome_espn: Co
     return n
 
 
-def _wo(x: rsssf_sul.Jogo) -> tuple[int, int, str] | None:
+def _sem_acento(t: str) -> str:
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", t) if unicodedata.category(c) != "Mn")
+
+
+def _wo(x: rsssf_sul.Jogo) -> tuple[int | None, int | None, str] | None:
     """W.O. "[awarded 3-0, Peñarol forfeited]": (gols do mandante, do visitante, observação). O placar dado é o que o leitor
     comum achou (gm_of: "awarded 3-0", "awd [0-3]", "not played, awarded": ARGCL-002, 24/12/2026) ou o da nota."""
     if x.especial not in ("awd", "wo"):
@@ -229,7 +234,23 @@ def _wo(x: rsssf_sul.Jogo) -> tuple[int, int, str] | None:
     elif m:
         gm, gv = int(m.group(1)), int(m.group(2))
     else:
-        return None
+        # RC5-407 (30/12/2026; plano de coleta e D-229): sem placar dado, mas com vencedor ("A  o/w  B": B passou, o A não
+        # jogou; "[A forfeited]"), é "wo" sem gols, não "awd" (que sem gols é a derrota para os dois). Copa Chile 2010
+        # (3 jogos), 2016 e 2019/20. A observação leva {m} e {v} (os nomes do pacote), que quem chama preenche
+        perdeu = None
+        if quem:
+            q = _sem_acento(quem.group(1).strip().lower())
+            for lado, nome in (("m", x.mandante), ("v", x.visitante)):
+                n = _sem_acento((nome or "").lower())
+                if n and (q.startswith(n[:6]) or n.startswith(q[:6])):
+                    perdeu = lado
+        elif getattr(x, "o_w", False):
+            perdeu = "m"
+        if perdeu is None:
+            return None
+        venc, perd = ("{v}", "{m}") if perdeu == "m" else ("{m}", "{v}")
+        return None, None, f"W.O.: vitória do {venc} (o {perd} não jogou" + (
+            f"; nota da fonte: {x.nota})" if x.nota else "; a página dá \"o/w\")")
     if quem:
         obs = f"W.O.: {quem.group(1).strip()} não compareceu"
     elif re.search(r"not played", x.nota, re.I):
@@ -343,7 +364,9 @@ def _autores_inteiros(ls: list[str], linha: int) -> str:
     "   Oscar Cruz 87]"): o leitor comum só pega a 1ª linha. Junta até o "]" e devolve o texto, ou "" se não há bloco."""
     k = linha + 1
     while k < len(ls) and k <= linha + 2 and not ls[k].strip().startswith("["):
-        if ls[k].strip() and rsssf_sul._jogo(ls[k]):
+        # (RC5-459, parte 3 do parecer de 30/12/2026: a linha de jogo também com a sigla que só as trocas da edição resolvem,
+        # "UE-FV   5-0 [Santa Laura ...]" da Copa Chile 1990: sem isso, o 0-0 de cima levava os autores do jogo de baixo)
+        if ls[k].strip() and (rsssf_sul._jogo(ls[k]) or re.match(r"^\S.*?\s\d{1,2}-\d{1,2}(?:\*|\s|$)", ls[k])):
             return ""
         k += 1
     if k >= len(ls) or not ls[k].strip().startswith("["):
@@ -382,10 +405,32 @@ def _ida_e_volta(x: rsssf_sul.Jogo) -> list[rsssf_sul.Jogo]:
                            data_intervalo=bool(x.data_volta) or x.data_intervalo,
                            data_entre=None if x.data_volta else x.data_entre)
     x.visitante, x.pen_m, x.pen_v, x.nota = b, None, None, ""
-    volta.volta = True   # a linha é a da ida: os autores (se houver) não são da volta
+    volta.volta = True   # a linha é a da ida: os autores ficam na ida (o _autores_da_perna os passa à volta quando são dela)
     if getattr(x, "d257", None):   # D-257: a ida no 1º dia do intervalo do título, a volta no último (só na gravação)
         x.d257_data, volta.d257_data = x.d257
     return [x, volta]
+
+
+def _autores_da_perna(copa: Copa, j: list[rsssf_sul.Jogo]) -> None:
+    """RC5-459 (revisão de 30/12/2026; era o contorno local _ler_edicao_rc5_459 da ven-copa): na ida e volta numa linha a
+    página traz um colchete só de autores, e o _ida_e_volta o deixava sempre na ida. Os autores vão para o jogo cujo placar
+    eles fecham: com a ida 0-0 e gol na volta, são da volta ("Aragua FC  0-0 1-1 Centro Ítalo FC", venez08:1052); e, em
+    geral, quando a conta dos gols não fecha com a ida e fecha com a volta (o texto da volta segue o mando da volta: o
+    mandante da volta primeiro, como na página). Fechando com as duas, ou com nenhuma, ficam na ida, como antes."""
+    for ida, volta in zip(j, j[1:]):
+        if not (getattr(volta, "volta", False) and not getattr(ida, "volta", False) and ida.linha == volta.linha and
+                ida.gols_texto and not volta.gols_texto and not ida.especial and not volta.especial and
+                None not in (ida.gm, ida.gv, volta.gm, volta.gv) and volta.gm + volta.gv > 0):
+            continue
+        t = ida.gols_texto
+        if not copa.autores.eh_autores(t):
+            continue
+        # (a conta dos gols tem de fechar com a volta também na ida 0-0: o "[May ?]" da Copa Chile 2024, chile2024:526, é a
+        # data, não autor, e fica onde estava)
+        da_volta = (((ida.gm, ida.gv) == (0, 0) or copa.autores.separar(t, ida.gm, ida.gv) is None) and
+                    copa.autores.separar(t, volta.gm, volta.gv) is not None)
+        if da_volta:
+            volta.gols_texto, ida.gols_texto = t, ""
 
 
 _DIAS_IDA_VOLTA = 14   # D-257: até duas semanas entre o 1º e o último dia do intervalo ("Quarterfinals [Sep 27-Oct 11]")
@@ -446,6 +491,7 @@ def ler_edicao(copa: Copa, ed: EdicaoCopa) -> tuple[list[rsssf_sul.Jogo], list[r
         ls = list(copa.linhas(pagina))
         fim = len(ls) if fim is None else fim
         # "Cúcuta  o/w Tolima  [awarded 0-3]" (Copa Colombia 2020): o leitor comum só conhece "w/o"; vira "awd"
+        ow = {ini + k for k, l in enumerate(ls[ini:fim]) if re.search(r"(?<=\S)\s+o/w\s+(?=\S)", l)}   # RC5-407 (_wo)
         trecho = [re.sub(r"(?<=\S)\s+o/w\s+(?=\S)", "  awd ", l) for l in ls[ini:fim]]
         # ida e volta numa linha com dois espaços antes do visitante ("El Vigía   4-0 2-2  Deportivo JBL", Copa Venezuela
         # 2019): um espaço só, como o _ida_e_volta espera (antes a linha não era lida)
@@ -468,10 +514,13 @@ def ler_edicao(copa: Copa, ed: EdicaoCopa) -> tuple[list[rsssf_sul.Jogo], list[r
         j = [y for x in j for y in _ida_e_volta(x)]
         for x in j:
             x.texto = f"{pagina}:{x.linha}"
+            if x.linha in ow:
+                x.o_w = True
             if por_linha.get(x.linha):
                 x.grupo = por_linha[x.linha]
             if not getattr(x, "volta", False):
                 x.gols_texto = _autores_inteiros(ls, x.linha) or x.gols_texto
+        _autores_da_perna(copa, j)   # RC5-459
         for x in t:
             x.fonte = pagina
             if por_linha.get(x.linha):
@@ -545,6 +594,8 @@ def importar(copa: Copa, relatorio: Path) -> None:
             nomes_fonte[m][f"{pre}:{x.mandante}"].append(ed.ano_inicio)
             nomes_fonte[v][f"{pre}:{x.visitante}"].append(ed.ano_inicio)
             wo = _wo(x)
+            if wo and wo[0] is None:   # W.O. sem placar (RC5-407): os nomes do pacote na observação
+                wo = (None, None, wo[2].replace("{m}", m).replace("{v}", v))
             gm, gv = (wo[0], wo[1]) if wo else (x.gm, x.gv)
             pm_, pv_ = x.pen_m, x.pen_v
             if pm_ is None and (mp := re.search(r"(\d{1,2})\s*-\s*(\d{1,2})\s*pen", x.nota or "")):   # "closed doors, 4-5pen"

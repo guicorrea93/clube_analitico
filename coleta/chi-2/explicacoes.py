@@ -83,6 +83,12 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("2002", "chile02:1659"): {"fase": "Desempate do 6º lugar", "grupo": "", "rodada": None,
                                "motivo": "\"Sixth Place Playoff\" (chile02:1658), desempate entre os empatados em 6º do grupo A: "
                                          "fora da tabela do grupo (que fecha com os 14 jogos de cada um)"},
+    # RC5-407 (30/12/2026; plano de coleta e D-229): "San Luis  awd  Dep. Copiapó S.A. [in Limache; awarded 0-3, originally
+    # 2-0]" (chile09:1507-1508): com vencedor é "wo" (o "awd" sem gols é a derrota para os dois: o Copiapó ficava com 27
+    # pontos, a página dá 30); o 2-0 de campo vai para a observação
+    ("2009", "chile09:1519"): {"gm": 2, "gv": 0, "esp": "wo_v",
+                               "motivo": "vitória dada ao Deportes Copiapó (\"awarded 0-3, originally 2-0\", chile09); com "
+                                         "vencedor é \"wo\" (RC5-407)"},
 }
 # CHI2-018 (parte 3b, 25/12/2026; D-75): artilheiro só onde a lista "Goleadores por torneo" da Wikipédia em espanhol (artigo
 # "Liga de Ascenso de Chile", es_principal.txt) e a página da temporada da RSSSF dão o mesmo jogador com os mesmos gols. Nas

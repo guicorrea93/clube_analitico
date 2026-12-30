@@ -146,6 +146,7 @@ Gerado por `python coleta/per-3/importar.py`. Pacote em `data/coleta/per-3/pacot
 
 - Liga 3 inteira. O Rauker FC desistiu: a tabela publicada lhe dá 16 derrotas por 0-3, mas a página só lista 2 desses jogos; os outros 14 entram como W.O. 3-0 para cada adversário, sem data e com o mando presumido (um jogo em casa de cada clube), pela nota da tabela do grupo C (PER3-006, parecer de 23/12/2026).
 - O desempate pela vaga na Liga 2 ("Requalification": o vice Estudiantil CNI contra o ANBA Perú, da Copa Perú) é a fase "Desempate do acesso": não conta na tabela, e o ANBA Perú fica fora da classificação.
+- D-263/D-74: ordem dentro da fase alcançada pela Tabla Acumulada (wiki-es_2025:4596 (jogos diferentes: Ecosem Pasco 15 x 16))
 - rebaixados: RSSSF x Wikipédia: Deportivo Municipal só na Wikipédia (ficha da Wikipédia (es_2025)); marcado (não joga a edição seguinte)
 - rebaixado nas fontes (nota da tabela publicada ("Relegated")), mas joga a edição seguinte desta liga: Juventud Santo Domingo, não marcado
 - rebaixados: Deportivo Municipal, Diablos Rojos, Rauker FC, Sport Bolognesi (fontes: Wikipédia; Wikipédia e RSSSF)
@@ -169,9 +170,9 @@ Gerado por `python coleta/per-3/importar.py`. Pacote em `data/coleta/per-3/pacot
 - tabela publicada x jogos — wiki-es_2026:3724: Amigos Siempre Amigos tabela [6, 5, 0, 1, 14, 2] jogos [6, 5, 0, 1, 14, 6] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — wiki-es_2026:3724: Deportivo Ucrania tabela [6, 1, 1, 4, 11, 17] jogos [6, 1, 1, 4, 11, 18] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - corrigido — José María Arguedas x ANBA Perú (None): jogo da 7ª rodada não jogado (dado 0-3 depois da exclusão do José María Arguedas): a página o põe sob "[Oct 10]", a data da 16ª rodada; fica sem data
-- rebaixados: RSSSF x Wikipédia: Corazón de León só na RSSSF (RSSSF (peru2026, linha 1817)); marcado (não joga a edição seguinte; sem edição seguinte para conferir)
+- D-263/D-74: ordem dentro da fase alcançada pela Tabla Acumulada (wiki-es_2026:4296 (jogos diferentes: Corazón de León 14 x 16; José María Arguedas 14 x 16))
 - rebaixados: RSSSF x Wikipédia: José María Arguedas só na RSSSF (RSSSF (peru2026, linha 1818)); marcado (não joga a edição seguinte; sem edição seguinte para conferir)
-- rebaixados das fontes não reconhecidos como clube desta edição: Corazón de León - AR; Def. José María Arg.
+- rebaixados das fontes não reconhecidos como clube desta edição: Def. José María Arg.
 - rebaixados: ADT (reservas), Amazon Callao, Carlos Stein, Corazón de León, Deportivo Coopsol, José María Arguedas, Juventus FC (Huamachuco), Ucayali FC (fontes: RSSSF; Wikipédia e RSSSF)
 - decidido fora de campo — Carlos Stein Juventud Cautivo (2026-05-31): awarded 0-3
 - decidido fora de campo — UD Ascensión Nuevo San Cristóbal (2026-05-31): awarded 0-3

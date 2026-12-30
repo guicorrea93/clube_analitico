@@ -517,7 +517,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0105,2003,Primeira fase,,18,2003-09-07,,Cerro Porteño PF,General Caballero,2,1,,,,,,,RSSSF,rsssf:para03:897,,
 2003-0106,2003,Primeira fase,,18,2003-09-07,,Nacional de Asunción,Atlético Colegiales,3,0,,,,,,,RSSSF,rsssf:para03:899,,
 2003-0107,2003,Primeira fase,,18,2003-09-07,,3 de Febrero,Sportivo Trinidense,2,1,,,,,,,RSSSF,rsssf:para03:901,,
-2003-0108,2003,Primeira fase,,18,2003-09-07,,Deportivo Recoleta,Sportivo Iteño,2,2,,,,,,,RSSSF,rsssf:para03:903,,abandoned on Sep 7 and
+2003-0108,2003,Primeira fase,,18,2003-09-07,,Deportivo Recoleta,Sportivo Iteño,2,2,,,,,,,RSSSF,rsssf:para03:903,,suspenso em 07/09/2003 e completado em 08/09/2003
 2003-0109,2003,Primeira fase,,19,2003-09-13,,Atlético Colegiales,River Plate de Asunción,1,1,,,,,,,RSSSF,rsssf:para03:909,,
 2003-0110,2003,Primeira fase,,19,2003-09-13,,General Caballero,Cerro Corá,2,1,,,,,,,RSSSF,rsssf:para03:911,,
 2003-0111,2003,Primeira fase,,19,2003-09-14,,Sportivo Trinidense,Nacional de Asunción,2,5,,,,,,,RSSSF,rsssf:para03:914,,
@@ -703,7 +703,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-0059,2005,Primeira fase,,12,2005-06-12,,Cerro Porteño PF,2 de Mayo,0,1,,,,,,,RSSSF,rsssf:para05:850,,
 2005-0060,2005,Primeira fase,,12,2005-06-22,,Universal de Encarnación,Silvio Pettirossi,5,1,,,,,,,RSSSF,rsssf:para05:853,,
 2005-0061,2005,Primeira fase,,13,2005-06-17,,Sport Colombia,Silvio Pettirossi,3,2,,,,,,,RSSSF,rsssf:para05:859,,
-2005-0062,2005,Primeira fase,,13,2005-06-17,,2 de Mayo,Sol de América,,,,,abd,,,,RSSSF,rsssf:para05:862,Celso Valdez]                                 heavy rain,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 52' due to
+2005-0062,2005,Primeira fase,,13,2005-06-17,,2 de Mayo,Sol de América,,,,,abd,,,,RSSSF,rsssf:para05:862,Celso Valdez,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 52' due to heavy rain
 2005-0063,2005,Primeira fase,,13,2005-06-18,,2 de Mayo,Sol de América,1,0,,,,,,,RSSSF,rsssf:para05:865,,remaining 38'; jogo repetido (o primeiro foi suspenso)
 2005-0064,2005,Primeira fase,,13,2005-06-18,,River Plate de Asunción,Sportivo Iteño,1,2,,,,,,,RSSSF,rsssf:para05:866,,
 2005-0065,2005,Primeira fase,,13,2005-06-18,,Fernando de la Mora,Universal de Encarnación,3,1,,,,,,,RSSSF,rsssf:para05:868,,

@@ -46,7 +46,7 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 | 2004/05 | 11 | 224 (224) | 638 | 569 | 2 / 0 | Aragua FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2005/06 | 16 | 205 (205) | 559 | 555 | 3 / 0 | Portuguesa FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006/07 | 16 | 219 (219) | 620 | 620 | 3 / 0 | Atlético El Vigía | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2007/08 | 12 | 181 (181) | 569 | 531 | 1 / 5 | Zulia FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2007/08 | 12 | 181 (181) | 572 | 534 | 1 / 5 | Zulia FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2008/09 | 16 | 226 (226) | 635 | 0 | 2 / 0 | Unión Atlético Trujillo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2009/10 | 17 | 257 (256) | 773 | 0 | 2 / 0 | Atlético Venezuela | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2010/11 | 20 | 317 (317) | 933 | 0 | 2 / 0 | Llaneros de Guanare | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -193,8 +193,8 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 - abandonado/suspenso, sem valer — Universidad Central Unión Lara (2003-10-11): abandoned at 1-1 in 45'
 - decidido fora de campo — Portuguesa FC UD Aragua de Maturín (2003-11-23): awarded 2-0, Aragua Maturín dns
 - decidido fora de campo — Atlético Zamora Deportivo Anzoátegui (2003-12-03): awarded 0-2, Zamora bankrupt
-- decidido fora de campo — UD Marítimo UD Aragua de Maturín (2003-11-26): awarded 2-0, forfeit
-- decidido fora de campo — Universidad Central UD Aragua de Maturín (2003-11-29): awarded 2-0, forfeit
+- decidido fora de campo — UD Marítimo UD Aragua de Maturín (2003-11-26): awarded 2-0, forfeit Aragua Maturín
+- decidido fora de campo — Universidad Central UD Aragua de Maturín (2003-11-29): awarded 2-0, forfeit Aragua Maturín
 
 ### 2004/05
 
@@ -225,24 +225,19 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 - tabela publicada x jogos — venez08:1106: Unión Atlético Trujillo tabela [16, 4, 5, 7, 23, 25] jogos [16, 3, 5, 8, 21, 28] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — venez08:1116: Minervén tabela [16, 3, 7, 6, 25, 24] jogos [16, 4, 7, 5, 28, 22] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — venez08:1448: Minervén tabela [14, 8, 4, 2, 37, 15] jogos [15, 9, 4, 2, 40, 15] — sobram 1 jogo(s) do clube na página
-- tabela publicada x jogos — venez08:1448: Caracas FC (reservas) tabela [14, 7, 3, 4, 26, 24] jogos [13, 7, 3, 3, 26, 21] — a diferença vem de Caracas FC (reservas) x SD Centro Ítalo (2008-01-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — venez08:1448: SD Centro Ítalo tabela [14, 6, 4, 4, 25, 19] jogos [13, 5, 4, 4, 22, 19] — a diferença vem de Caracas FC (reservas) x SD Centro Ítalo (2008-01-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — venez08:1743: Policía de Lara tabela [31, 20, 5, 6, 53, 40] jogos [31, 19, 6, 6, 51, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — venez08:1743: Unión Atlético Trujillo tabela [31, 9, 7, 15, 44, 49] jogos [31, 8, 7, 16, 42, 52] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — venez08:1743: UCLA FC tabela [31, 6, 9, 16, 32, 57] jogos [31, 7, 8, 16, 34, 58] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — venez08:1752: Caracas FC (reservas) tabela [30, 13, 8, 9, 51, 44] jogos [29, 13, 8, 8, 51, 41] — a diferença vem de Caracas FC (reservas) x América FC (Venezuela) (2007-11-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — venez08:1752: SD Centro Ítalo tabela [30, 12, 9, 9, 64, 48] jogos [29, 11, 9, 9, 61, 48] — a diferença vem de Caracas FC (reservas) x SD Centro Ítalo (2008-01-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — venez08:1752: Minervén tabela [30, 11, 11, 8, 62, 39] jogos [31, 13, 11, 7, 68, 37] — a diferença vem de Minervén x América FC (Venezuela) (2008-01-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — venez08:1752: América FC (Venezuela) tabela [16, 0, 1, 15, 8, 55] jogos [17, 0, 1, 16, 8, 58] — a diferença vem de Caracas FC (reservas) x América FC (Venezuela) (2007-11-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — venez08:1752: América FC (Venezuela) tabela [16, 0, 1, 15, 8, 55] jogos [17, 0, 1, 16, 8, 58] — a diferença vem de Minervén x América FC (Venezuela) (2008-01-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - rebaixados: RSSSF x Wikipédia: América FC (Venezuela) só na RSSSF (nota da tabela publicada ("Relegated")); marcado (não joga a edição seguinte)
 - rebaixados das fontes não reconhecidos como clube desta edição: América
 - rebaixados: América FC (Venezuela), Atlético Turén (fontes: RSSSF; Wikipédia e RSSSF)
 - artilheiro da ficha da Wikipédia (Phillipe Estévez, 18 gols) fora do pacote: sem 2ª fonte (D-75, VEN2-016)
-- decidido fora de campo — América FC (Venezuela) Atlético PDVSA Gas (2007-10-21): in San Tomé; awarded 0-3,
+- decidido fora de campo — América FC (Venezuela) Atlético PDVSA Gas (2007-10-21): in San Tomé; awarded 0-3, América dns
 - abandonado/suspenso, sem valer — Atlético PDVSA Gas Zulia FC (2007-10-27): abandoned at 0-0 in 26'
 - decidido fora de campo — Caracas FC (reservas) América FC (Venezuela) (2007-11-03): awarded 3-0, America dns
-- decidido fora de campo — Minervén América FC (Venezuela) (2008-01-20): awarded 3-0, America dns;
-- anulado — Caracas FC (reservas) 0-3 SD Centro Ítalo (2008-01-20): annulled, América withdrew]
+- decidido fora de campo — Minervén América FC (Venezuela) (2008-01-20): awarded 3-0, America dns; annulled, América withdrew
 - não jogado — América FC (Venezuela) Atlético PDVSA Gas (2008-01-27)
 - não jogado — América FC (Venezuela) UCLA FC (2008-02-09)
 - decidido fora de campo — SD Centro Ítalo Atlético Turén (2008-04-05): awarded 3-0, Turén dns
@@ -257,7 +252,7 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 - rebaixado nas fontes (ficha da Wikipédia (es_2009-10)), mas joga a edição seguinte desta liga: Unión Atlético San Antonio, não marcado
 - rebaixados: Atlético Nacional (Venezuela), Hermandad Gallega (fontes: Wikipédia)
 - decidido fora de campo — Unión Atlético San Antonio Caroní FC (2009-09-26): awarded 0-3, originally 1-0
-- decidido fora de campo — Deportivo San Antonio Unión Atlético Piar (2009-11-07): awarded 3-0, Piar showed
+- decidido fora de campo — Deportivo San Antonio Unión Atlético Piar (2009-11-07): awarded 3-0, Piar showed 45 minuted late
 - decidido fora de campo — Deportivo San Antonio Unión Atlético Maracaibo (2009-11-21): awarded 3-0
 - não jogado — Unión Atlético San Antonio Universidad Central (2009-12-12)
 - decidido fora de campo — Estrella Roja Atlético Venezuela (2010-01-23): awarded 0-3, originally 2-1

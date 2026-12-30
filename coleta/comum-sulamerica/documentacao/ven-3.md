@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 2927 (2921 com placar); **gols:** 8841; **gols com autor:** 166 (2%); **cartões:** 0.
 - **Clubes:** 242; **artilheiros:** 1 edições com artilheiro (1 linhas, com empates).
 - **Classificação final:** 13 edições; **tabelas publicadas guardadas para conferência:** 807 linhas.
-- **No banco:** ainda não; **último commit do pacote:** e9465198d.
+- **No banco:** ainda não; **último commit do pacote:** 95cd0159e.
 - **Observação da competição:** 3º nível venezuelano de cada época, de 1999/00 a 2026: o Torneo Aspirantes (1999/00 a 2005/06), a Segunda División B (2006/07 a 2011/12) e a Tercera División (2012/13 em diante; 2020 a 2022 sem torneio). Uma edição por título da lista da RSSSF (2026 pela Wikipédia). 2004/05 e 2012/13 a 2015 sem campeão único (sobe o 1º de cada grupo). Times reservas dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos de 2004/05 em diante (a Tercera de 2012/13 a 2018 com só parte dos jogos dos grupos; 2019, 2023 e 2024 só a fase final); antes, o campeão e o vice.
 
 ## 2. Edições, fontes e regras
@@ -293,8 +293,7 @@ pacotes e o banco.
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ven-3.md`):
 
-- RC5-401 (media) B pódio: o 3º de 2010/11 trocou sem id nem decisão — 2010/11: RSSSF venez2011: fase final do Apertura (Anzoátegui B 4, Arroceros 3, CD Lara B 1; 'Dvo Anzoátegui B champions and promoted') e Wikipédia es 2010-11, fase final do Clausura (Guaraní, Anzoátegui B, Táchira B); nenhuma fon
-- RC5-402 (baixa) B rebaixados que faltam em 2017 (e 2016 a conferir) — 2016; 2017: Wikipédia es 'Tercera División de Venezuela 2018', 'Descendidos a los Torneos Estadales': '[[Escuela Profesor Mejías]]' (o padrão 'ef profesor mejias?' de clubes_ven3.py não casa com 'Escuela'); 'Tercera División de Vene
+- RC5-456 (alta) B pódio e ordem: pontos por jogo entre campanhas de tamanhos diferentes (D-263) — 2011/12: Wikipédia es Segunda División B 2011-12 (data/coleta/ven-3/wikipedia/es_2011-12.txt:28-30 e 695-710): o Torneo Permanencia reúne 10 classificados do Apertura e os clubes da Segunda A; não há tabela final do ano; a D-263 
 
 ## 10. Arquivos e comandos
 
