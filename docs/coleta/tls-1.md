@@ -39,7 +39,7 @@ Identidade pela regra D-29 a, pelas notas da RSSSF e pelos artigos dos clubes: B
 
 **Regras:** placar oficial; o jogo dado de 2023 (Benfica Laulara x Karketu Dili, 0-5, W.O.) com o placar dado, e os 3
 pontos a menos do Benfica Laulara no `ajuste_pontos`; o jogo abandonado e completado noutro dia (2019 e 2026) é um jogo
-só, com o placar final e a data do dia em que acabou; os clubes que desistiram antes de jogar (Boavista em 2021,
+só, com o placar final, a data do início e "suspenso em ... e completado em ..." (D-259); os clubes que desistiram antes de jogar (Boavista em 2021,
 Lalenok United em 2023) ficam fora da classificação. Correções com prova em `coleta/tls-1/explicacoes.py` (só o texto da
 página: uma nota partida em duas linhas e uma data com o mês trocado, "[Jan 21]" por "[Jun 21]"); 2025: o mando de um
 jogo pelo ogol e pela matriz da Wikipédia, que concordam contra a RSSSF (`importar.mando_ogol_wiki`, a regra do
@@ -108,7 +108,7 @@ Wikipédia; os placares da RSSSF contra os do ogol (todos iguais) e contra a mat
 - Jogos: RSSSF.
 - turno e returno com 8 clubes (abril a setembro de 2019); o Boavista x Lalenok United de 11/08 foi abandonado aos 68' (1-1) e os 22' que faltavam foram jogados em 14/08 (2-1, o placar final); em 15/08/2020 a LFA passou a se chamar Liga Futebol Timor-Leste (LFTL).
 - a matriz da Wikipédia dá Ponta Leste 3-1 Karketu Dili; a RSSSF e o ogol dão 1-2 (10/08), e a tabela da Wikipédia é igual à da RSSSF: o erro é da matriz.
-- 19 jogo(s) com a data do ogol diferente da RSSSF em mais de 1 dia: o ogol põe em geral os jogos da rodada no dia do primeiro jogo dela, e a RSSSF dá o dia de cada jogo (fica a da RSSSF).
+- 18 jogo(s) com a data do ogol diferente da RSSSF em mais de 1 dia: o ogol põe em geral os jogos da rodada no dia do primeiro jogo dela, e a RSSSF dá o dia de cada jogo (fica a da RSSSF).
 - ogol: 56 iguais, 0 diferentes.
 - Wikipédia: 55 iguais, 1 diferentes.
 - tabela da Wikipédia: 8 iguais, 0 diferentes.

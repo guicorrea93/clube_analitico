@@ -56,7 +56,7 @@ Identidade pela regra D-29 a, pelas notas da RSSSF e pelos artigos dos clubes: B
 
 **Regras:** placar oficial; o jogo dado de 2023 (Benfica Laulara x Karketu Dili, 0-5, W.O.) com o placar dado, e os 3
 pontos a menos do Benfica Laulara no `ajuste_pontos`; o jogo abandonado e completado noutro dia (2019 e 2026) é um jogo
-só, com o placar final e a data do dia em que acabou; os clubes que desistiram antes de jogar (Boavista em 2021,
+só, com o placar final, a data do início e "suspenso em ... e completado em ..." (D-259); os clubes que desistiram antes de jogar (Boavista em 2021,
 Lalenok United em 2023) ficam fora da classificação. Correções com prova em `coleta/tls-1/explicacoes.py` (só o texto da
 página: uma nota partida em duas linhas e uma data com o mês trocado, "[Jan 21]" por "[Jun 21]"); 2025: o mando de um
 jogo pelo ogol e pela matriz da Wikipédia, que concordam contra a RSSSF (`importar.mando_ogol_wiki`, a regra do

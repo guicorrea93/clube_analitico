@@ -3,7 +3,8 @@
 
 - rsssf_jogos(tp, p): os jogos do trecho da Primeira Divisaun na página da RSSSF (ler_rsssf.py; a Faze Apuramentu,
   a Segunda Divisaun e as copas ficam fora). O abandonado fica de fora e o resto do jogo, jogado noutro dia
-  ("[remaining 22']", 2019; "[second half]", 2026), entra com o placar final e a nota (explicacoes.COMPLETADO);
+  ("[remaining 22']", 2019; "[second half]", 2026), entra com o placar final, a data do início e as notas "suspenso em ...
+  e completado em ..." (D-259) e explicacoes.COMPLETADO;
 - rsssf_tabelas(tp, p): as tabelas do trecho, em blocos (a última é a final);
 - ogol(tp): jogos do calendário do ogol, com placar (o rótulo do seletor é a temporada);
 - wiki_tabela(tp), wiki_tabelas(tp), wiki_resultados(tp): a tabela e a matriz de resultados da 1ª divisão no artigo da
@@ -63,6 +64,14 @@ def rsssf_jogos(tp: str, p: dict | None = None) -> list[dict]:
             nota = COMPLETADO.get((tp, m, v))
             if nota is None:
                 raise SystemExit(f"jogo completado sem nota em explicacoes.COMPLETADO: {tp} {m} x {v}")
+            # D-259 (regra comum, 30/12/2026): um jogo só, com o placar final e a data do início (a do abandono); a do
+            # fim fica só por dentro (data_ordem: a ordem dos jogos e os ids não mudam)
+            ini = [a["data"] for a in p["abandonados"] if (_c(a["mandante"], tp), _c(a["visitante"], tp)) == (m, v)
+                   and a["data"] and j["data"] and a["data"] < j["data"]]
+            assert len(ini) == 1, (tp, m, v, ini)
+            x["data_ordem"], x["data"] = j["data"], ini[0]
+            x["obs"].append(f"suspenso em {ini[0][8:]}/{ini[0][5:7]}/{ini[0][:4]} e completado em "
+                            f"{j['data'][8:]}/{j['data'][5:7]}/{j['data'][:4]}")
             x["obs"].append(nota)
         saida.append(x)
     return saida
