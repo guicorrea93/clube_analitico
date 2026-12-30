@@ -95,11 +95,11 @@ decisoes_ de cada revisor). Os recados às coletas ficam em `docs/coleta/pedidos
 - Na 4ª rodada, subagentes que abrem sub-revisores próprios podem entregar antes de os filhos terminarem: confira com
   `ListAgents` antes de disparar outra cópia (aconteceu com o RC4).
 
-## 4. Números do `achados.csv` (29/12/2026)
+## 4. Números do `achados.csv` (30/12/2026)
 
-- 3381 achados: 403 abertos (30 altos, 143 médios, 230 baixos), 2491 corrigidos, 487 `nao-e-erro`.
+- 3383 achados: 402 abertos (30 altos, 143 médios, 229 baixos), 2494 corrigidos, 487 `nao-e-erro`.
 - Abertos por quem corrige: banco e painel 72, Brasil 77, CONCACAF 6, África 20, Europa 141,
-  América do Sul 58, Oceania 7, Ásia 22.
+  América do Sul 58, Oceania 6, Ásia 22.
 - "Corrigido" quer dizer certo no pacote; se a nota termina em "banco/site: falta recarga", o banco e o site ainda não têm.
 
 Números de 03/12 (4ª rodada):
@@ -166,7 +166,7 @@ Números de 03/12 (4ª rodada):
    conserta RC5-269 primeiro).
    29/12: Ásia (2º parecer) e Brasil (6121ddd97 e lotes 1-4) reconferidos (seção 25); 9 da Ásia e 27 do Brasil liberadas;
    chn-1, RN e RO esperam. 6691e064 e e01a5777 do agente 1 conferidos (seção 26); Oceania 16520fc9 reconferida (seção 27; 15 recarregam).
-   América do Sul reconferida (seção 28; 30 sobem, 15 recarregam). a46affd3 do agente 1 conferido (seção 29); Oceania 7d95b2cf (seção 30). f38e8ff4, 18a5b1ea e 5dc177ad do agente 1 (seção 31). Brasil partes A, B, C reconferidas (seção 32; a ordem nova piorou: D-263). Falta: Brasil a8310fbb2 (RN, RO), Europa ex-URSS 4e9213e58, África
+   América do Sul reconferida (seção 28; 30 sobem, 15 recarregam). a46affd3 do agente 1 conferido (seção 29); Oceania 7d95b2cf (seção 30). f38e8ff4, 18a5b1ea e 5dc177ad do agente 1 (seção 31). Brasil partes A, B, C reconferidas (seção 32; a ordem nova piorou: D-263). 30/12: Oceania 7eba611b (seção 33). Em curso: T14 (43d7be47). Falta: Brasil a8310fbb2 (RN, RO), Europa ex-URSS 4e9213e58, África
    b07617608, CONCACAF 430c1fe4, 
    Decisões até D-265, todas respondidas (D-228 e D-245: intervalo de datas; D-246: dia com "?"; D-247: D-02 por pontos por jogo).
    Primeira revisão: roteiro `revisao/rodada4/briefing-revisao-v4.md` (modelo `civ-1.md`); juntar com

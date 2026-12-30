@@ -616,3 +616,14 @@ Oceania 7, CONCACAF 6.
 `achados.csv` em 29/12 (8): 3381 achados, 403 abertos (30 altos, 143 médios, 230 baixos), 2491 corrigidos, 487
 `nao-e-erro`. Abertos por dono: Europa 141, Brasil 77, banco e painel 72, América do Sul 58, Ásia 22, África 20,
 Oceania 7, CONCACAF 6.
+
+## 33. Oceania: 2º parecer de 29/12 (7eba611b), reconferência de 30/12/2026
+
+- **OC13:** 7 ids: 3 corrigidos (RC5-423: 810 jogos da nzl-2 conferidos linha a linha; RC5-424; RC5-425), 4 abertos sem fonte;
+  D-261 certa nos 6 casos; nenhuma regressão (só a sam-1 2017, 57 -> 55 jogos, pela D-261). Novos RC5-451 e 452 (baixos). As 10
+  recarregam pelo 7eba611be. A troca "data aproximada" -> texto da D-246 é só aplicação (135 de 136; a nzl-1 1996-97-0092 fica fora).
+- Recados: 30/12 à Oceania e ao agente 1. (O 7eba611be subiu ao GitHub junto com o push do fd9f1c794 da revisão, por erro do
+  comando de push; o commit é todo da coleta Oceania e estava completo.)
+
+`achados.csv` em 30/12: 3383 achados, 402 abertos (30 altos, 143 médios, 229 baixos), 2494 corrigidos, 487 `nao-e-erro`.
+Abertos por dono: Europa 141, Brasil 77, banco e painel 72, América do Sul 58, Ásia 22, África 20, Oceania 6, CONCACAF 6.

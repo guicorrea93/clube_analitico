@@ -1,0 +1,104 @@
+===== nzl-1 (base 7d95b2cfd) =====
+  partidas 7849 -> 7849; saíram []; entraram []
+  2005-06-0089 Canterbury United x Team Wellington [Final preliminar]: data: '' -> '2006-04-15' | observacao: 'winner goes to the Final; data entre 15 e 16/04 (a página dá só o intervalo)' -> 'winner goes to the Final; data entre 15 e 16/04 (a página dá só o intervalo; dia da Wikipédia); corrigido: a Wikipédia en ("2005–06 New Zealand Football Championship", Round 3) dá "April-15th"'
+  linhas mudadas 1; colunas {'data': 1, 'observacao': 1}; trocados []; perderam data: []
+  gols 2894 -> 2894
+===== nzl-2 (base 7d95b2cfd) =====
+  partidas 20670 -> 20670; saíram []; entraram []
+  linhas mudadas 810; colunas {'rodada': 810, 'data': 783, 'fonte': 810, 'fonte_id': 810, 'observacao': 810}; trocados []; perderam data: []
+  gols 51 -> 51
+===== fij-1 (base 7d95b2cfd) =====
+  partidas 2175 -> 2175; saíram []; entraram []
+  2006-0035 Rewa x Labasa [Fase única]: observacao: 'data entre 8 e 10/09 (a página dá só o intervalo)' -> 'data entre 8 e 10/09 (a página dá só o intervalo); data incerta (a página: "Sep 8-10?")'
+  linhas mudadas 1; colunas {'observacao': 1}; trocados []; perderam data: []
+  gols 326 -> 326
+===== tah-1 (base 7d95b2cfd) =====
+  partidas 2647 -> 2647; saíram []; entraram []
+  2002-03-0049 AS Vénus x AS Dragon [Playoff do título]: observacao: 'data entre 8 e 9/03 (a página dá só o intervalo)' -> 'data entre 8 e 9/03 (a página dá só o intervalo); data incerta (a página: "Mar 8,9?")'
+  2002-03-0050 AS Manu-Ura x AS Pirae [Playoff do título]: observacao: 'data entre 8 e 9/03 (a página dá só o intervalo)' -> 'data entre 8 e 9/03 (a página dá só o intervalo); data incerta (a página: "Mar 8,9?")'
+  2002-03-0057 AS Vénus x AS Pirae [Playoff do título]: observacao: 'data entre 11 e 12/04 (a página dá só o intervalo)' -> 'data entre 11 e 12/04 (a página dá só o intervalo); data incerta (a página: "Apr 11,12?")'
+  2002-03-0058 AS PTT x AS Dragon [Playoff do título]: observacao: 'data entre 11 e 12/04 (a página dá só o intervalo)' -> 'data entre 11 e 12/04 (a página dá só o intervalo); data incerta (a página: "Apr 11,12?")'
+  2002-03-0059 AS Pirae x AS Manu-Ura [Playoff do título]: observacao: 'data entre 18 e 19/04 (a página dá só o intervalo)' -> 'data entre 18 e 19/04 (a página dá só o intervalo); data incerta (a página: "Apr 18,19?")'
+  2002-03-0060 AS Dragon x AS Vénus [Playoff do título]: observacao: 'data entre 18 e 19/04 (a página dá só o intervalo)' -> 'data entre 18 e 19/04 (a página dá só o intervalo); data incerta (a página: "Apr 18,19?")'
+  2002-03-0069 AS Tefana x AS Fei Pi [Grupo do rebaixamento]: observacao: 'data entre 8 e 9/03 (a página dá só o intervalo)' -> 'data entre 8 e 9/03 (a página dá só o intervalo); data incerta (a página: "Mar 8,9?")'
+  2002-03-0070 Central Sport x AS Jeunes Tahitiens [Grupo do rebaixamento]: observacao: 'data entre 8 e 9/03 (a página dá só o intervalo)' -> 'data entre 8 e 9/03 (a página dá só o intervalo); data incerta (a página: "Mar 8,9?")'
+  2002-03-0077 AS Arue x AS Fei Pi [Grupo do rebaixamento]: observacao: 'data entre 11 e 12/04 (a página dá só o intervalo)' -> 'data entre 11 e 12/04 (a página dá só o intervalo); data incerta (a página: "Apr 11,12?")'
+  2002-03-0078 AS Tefana x Central Sport [Grupo do rebaixamento]: observacao: 'data entre 11 e 12/04 (a página dá só o intervalo)' -> 'data entre 11 e 12/04 (a página dá só o intervalo); data incerta (a página: "Apr 11,12?")'
+  2002-03-0079 Central Sport x AS Jeunes Tahitiens [Grupo do rebaixamento]: observacao: 'data entre 18 e 19/04 (a página dá só o intervalo)' -> 'data entre 18 e 19/04 (a página dá só o intervalo); data incerta (a página: "Apr 18,19?")'
+  2002-03-0080 AS Fei Pi x AS Tefana [Grupo do rebaixamento]: observacao: 'data entre 18 e 19/04 (a página dá só o intervalo)' -> 'data entre 18 e 19/04 (a página dá só o intervalo); data incerta (a página: "Apr 18,19?")'
+  2004-05-0007 AS Pirae x AS Manu-Ura [Fase regular]: observacao: 'data entre 29 e 30/01 (a página dá só o intervalo)' -> 'data entre 29 e 30/01 (a página dá só o intervalo); data incerta (a página: "Jan 29,30?")'
+  2004-05-0008 AS Tamarii Faa'a x AS Vairao [Fase regular]: observacao: 'data entre 29 e 30/01 (a página dá só o intervalo)' -> 'data entre 29 e 30/01 (a página dá só o intervalo); data incerta (a página: "Jan 29,30?")'
+  2006-07-0005 AS Tamarii Temanava x AS Pirae [Fase regular]: observacao: 'data entre 7 e 9/09 (a página dá só o intervalo)' -> 'data entre 7 e 9/09 (a página dá só o intervalo); data incerta (a página: "Sep 7-9?")'
+  2006-07-0006 AS Taravao AC x AS Manu-Ura [Fase regular]: observacao: 'data entre 7 e 9/09 (a página dá só o intervalo)' -> 'data entre 7 e 9/09 (a página dá só o intervalo); data incerta (a página: "Sep 7-9?")'
+  2006-07-0007 AS Tefana x AS Tamarii Faa'a [Fase regular]: observacao: 'data entre 7 e 9/09 (a página dá só o intervalo)' -> 'data entre 7 e 9/09 (a página dá só o intervalo); data incerta (a página: "Sep 7-9?")'
+  2006-07-0008 AS Vairao x AS Dragon [Fase regular]: observacao: 'data entre 7 e 9/09 (a página dá só o intervalo)' -> 'data entre 7 e 9/09 (a página dá só o intervalo); data incerta (a página: "Sep 7-9?")'
+  2007-08-0030 AS Manu-Ura x AS Taravao AC [Fase regular]: data: '2007-11-28' -> '2007-11-16' | gols_texto: '' -> 'Billy Mataitai (3), Auguste Washetine; Teva Zaveroni (pen)' | observacao: "remaining 19'; jogo repetido (o primeiro foi suspenso)" -> "suspenso em 16/11/2007 (aos 71', com 4-1) e completado em 28/11/2007; abandoned at 4-1 in 71' due to referee walking off following insults by fan"
+  DATA MUDOU 2007-08-0030: 2007-11-28 -> 2007-11-16
+  2009-10-0068 AS Tamarii Faa'a x AS Vénus [Fase regular]: data: '2010-02-10' -> '2010-02-02' | observacao: "remaining 22'; jogo repetido (o primeiro foi suspenso)" -> "suspenso em 02/02/2010 (aos 68', com 4-0) e completado em 10/02/2010; abandoned at 4-0 in 68' due to electricity cut"
+  DATA MUDOU 2009-10-0068: 2010-02-10 -> 2010-02-02
+  2014-15-0060 Central Sport x AS Dragon [Playoff do título]: data: '' -> '2015-01-23' | observacao: 'remaining 33\'; data desconhecida (RSSSF: "date?"); jogo repetido (o primeiro foi suspenso)' -> "suspenso em 23/01/2015 (aos 57', com 4-0) e completado em data desconhecida; abandoned at 4-0 on 57' due to heavy rain"
+  linhas mudadas 21; colunas {'observacao': 21, 'data': 3, 'gols_texto': 1}; trocados []; perderam data: []
+  gols 4996 -> 4996
+    - ('2003-04-0010', 'AS Pirae', 'M.Nui Teata', '', '', 'normal', 'RSSSF')
+    + ('2003-04-0010', 'AS Pirae', 'Maire Nui Teata', '', '', 'normal', 'RSSSF')
+===== ncl-2 (base 7d95b2cfd) =====
+  partidas 1287 -> 1287; saíram []; entraram []
+  2008-09-0016 ACB Poya x FC Koh [Promotion d'Honneur]: observacao: 'vitória do ACB Poya sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [possibly awarded]; data entre 24/01 e 21/02 (a página dá só o intervalo)' -> 'vitória do ACB Poya sem placar conhecido (a RSSSF diz só quem venceu); RSSSF: [possibly awarded]; data entre 24/01 e 21/02 (a página dá só o intervalo); data incerta (a página: "between Jan 24 and Feb 21?")'
+  linhas mudadas 1; colunas {'observacao': 1}; trocados []; perderam data: []
+  gols 0 -> 0
+===== ncl-copa (base 7d95b2cfd) =====
+  partidas 549 -> 549; saíram []; entraram []
+  2003-0001 AS Auteuil x AO Népoui [Dezesseis-avos de final]: observacao: 'data entre 19 e 21/04 (a página dá só o intervalo)' -> 'data entre 19 e 21/04 (a página dá só o intervalo); data incerta (a página: "Apr 19-21?")'
+  2003-0002 AS Mont-Dore x CS Nékoué [Dezesseis-avos de final]: observacao: 'data entre 19 e 21/04 (a página dá só o intervalo)' -> 'data entre 19 e 21/04 (a página dá só o intervalo); data incerta (a página: "Apr 19-21?")'
+  2003-0003 FC Koh x AS Poum [Dezesseis-avos de final]: observacao: 'data entre 19 e 21/04 (a página dá só o intervalo)' -> 'data entre 19 e 21/04 (a página dá só o intervalo); data incerta (a página: "Apr 19-21?")'
+  2003-0004 AS Témala-Ouélisse x PV Sarraméa [Dezesseis-avos de final]: observacao: 'data entre 19 e 21/04 (a página dá só o intervalo)' -> 'data entre 19 e 21/04 (a página dá só o intervalo); data incerta (a página: "Apr 19-21?")'
+  2003-0005 JS Baco x ASLN Kouaoua [Dezesseis-avos de final]: observacao: 'data entre 19 e 21/04 (a página dá só o intervalo)' -> 'data entre 19 e 21/04 (a página dá só o intervalo); data incerta (a página: "Apr 19-21?")'
+  2003-0006 US Païta 2000 x Entente Gélima [Dezesseis-avos de final]: observacao: 'data entre 19 e 21/04 (a página dá só o intervalo)' -> 'data entre 19 e 21/04 (a página dá só o intervalo); data incerta (a página: "Apr 19-21?")'
+  2003-0007 Gaïtcha FC x US Gélima [Dezesseis-avos de final]: observacao: 'depois da prorrogação; data entre 19 e 21/04 (a página dá só o intervalo)' -> 'depois da prorrogação; data entre 19 e 21/04 (a página dá só o intervalo); data incerta (a página: "Apr 19-21?")'
+  2003-0008 USC Nouméa x RC Poindimié [Dezesseis-avos de final]: observacao: 'data entre 19 e 21/04 (a página dá só o intervalo)' -> 'data entre 19 e 21/04 (a página dá só o intervalo); data incerta (a página: "Apr 19-21?")'
+  2003-0009 JS Ouvéa x JS Tiéta [Dezesseis-avos de final]: observacao: 'data entre 19 e 21/04 (a página dá só o intervalo)' -> 'data entre 19 e 21/04 (a página dá só o intervalo); data incerta (a página: "Apr 19-21?")'
+  2003-0010 AS Magenta x Thio Sport [Dezesseis-avos de final]: observacao: 'depois da prorrogação; data entre 19 e 21/04 (a página dá só o intervalo)' -> 'depois da prorrogação; data entre 19 e 21/04 (a página dá só o intervalo); data incerta (a página: "Apr 19-21?")'
+  2003-0011 JS Maré x AS Mouli [Dezesseis-avos de final]: observacao: 'data entre 19 e 21/04 (a página dá só o intervalo)' -> 'data entre 19 e 21/04 (a página dá só o intervalo); data incerta (a página: "Apr 19-21?")'
+  2003-0012 CA Saint-Louis x ACB Poya [Dezesseis-avos de final]: observacao: 'depois da prorrogação; data entre 19 e 21/04 (a página dá só o intervalo)' -> 'depois da prorrogação; data entre 19 e 21/04 (a página dá só o intervalo); data incerta (a página: "Apr 19-21?")'
+  2003-0013 Olympique Nouméa x Voh Sport [Dezesseis-avos de final]: observacao: 'data entre 19 e 21/04 (a página dá só o intervalo)' -> 'data entre 19 e 21/04 (a página dá só o intervalo); data incerta (a página: "Apr 19-21?")'
+  linhas mudadas 13; colunas {'observacao': 13}; trocados []; perderam data: []
+  gols 0 -> 0
+===== van-2 (base 7d95b2cfd) =====
+  partidas 1067 -> 1067; saíram []; entraram []
+  2017-18-0021 Siaraga Port Vila x Tupuji Imere [Fase única]: observacao: 'data entre 2 e 3/03 (a página dá só o intervalo)' -> 'data entre 2 e 3/03 (a página dá só o intervalo); data incerta (a página: "Mar 2,3?")'
+  2017-18-0022 Ifira Black Bird x Tafea [Fase única]: observacao: 'data entre 2 e 3/03 (a página dá só o intervalo)' -> 'data entre 2 e 3/03 (a página dá só o intervalo); data incerta (a página: "Mar 2,3?")'
+  2017-18-0023 Mauwia x Amicale [Fase única]: observacao: 'data entre 2 e 3/03 (a página dá só o intervalo)' -> 'data entre 2 e 3/03 (a página dá só o intervalo); data incerta (a página: "Mar 2,3?")'
+  linhas mudadas 3; colunas {'observacao': 3}; trocados []; perderam data: []
+  gols 107 -> 107
+===== fij-copa (base 16520fc98) =====
+  partidas 518 -> 518; saíram []; entraram []
+  2020-0013 Rewa x Nadi [Semifinal]: data: '2020-12-05' -> '2020-11-28' | observacao: 'começou em 28/11 e foi interrompido no intervalo, com 0-1, pelo gramado impraticável; o 2º tempo foi jogado em 05/12' -> 'suspenso em 28/11/2020 (no intervalo, com 0-1, pelo gramado impraticável) e completado em 05/12/2020'
+  DATA MUDOU 2020-0013: 2020-12-05 -> 2020-11-28
+  linhas mudadas 1; colunas {'data': 1, 'observacao': 1}; trocados []; perderam data: []
+  gols 0 -> 0
+===== cok-1 (base 16520fc98) =====
+  partidas 817 -> 817; saíram []; entraram []
+  2009-0010 Nikao Sokattak x Titikaveka [Fase única]: observacao: 'data do ogol (a RSSSF dá só o intervalo, entre 4 e 7/11)' -> 'data entre 4 e 7/11 (a página dá só o intervalo; dia do ogol)'
+  2009-0011 Matavera x Takuvaine [Fase única]: observacao: 'data do ogol (a RSSSF dá só o intervalo, entre 4 e 7/11)' -> 'data entre 4 e 7/11 (a página dá só o intervalo; dia do ogol)'
+  2009-0012 Tupapa Maraerenga x Avatiu [Fase única]: observacao: 'data do ogol (a RSSSF dá só o intervalo, entre 4 e 7/11)' -> 'data entre 4 e 7/11 (a página dá só o intervalo; dia do ogol)'
+  2018-0040 Puaikura x Matavera [Fase única]: observacao: 'data do ogol (a RSSSF dá só o intervalo, entre 16 e 17/11)' -> 'data entre 16 e 17/11 (a página dá só o intervalo; dia do ogol)'
+  2018-0041 Tupapa Maraerenga x Titikaveka [Fase única]: observacao: 'data do ogol (a RSSSF dá só o intervalo, entre 16 e 17/11)' -> 'data entre 16 e 17/11 (a página dá só o intervalo; dia do ogol)'
+  2018-0042 Avatiu x Nikao Sokattak [Fase única]: observacao: 'data do ogol (a RSSSF dá só o intervalo, entre 16 e 17/11)' -> 'data entre 16 e 17/11 (a página dá só o intervalo; dia do ogol)'
+  linhas mudadas 6; colunas {'observacao': 6}; trocados []; perderam data: []
+  gols 0 -> 0
+===== sam-1 (base 16520fc98) =====
+  partidas 1451 -> 1449; saíram ['2017-0056', '2017-0057']; entraram []
+  JOGOS POR TEMPORADA MUDOU: [('2017', 57, 55)]
+  JOGO TROCADO 2017-0054: Moaula United - Vaitele-Uta -> Moaula United 1-5 Vaitele-Uta
+  2017-0054 Moaula United x Vaitele-Uta [Fase única]: gols_mandante: '' -> '1' | gols_visitante: '' -> '5' | resultado_especial: 'abd' -> '' | fonte_id: 'rsssf:samoa2017:131' -> 'rsssf:samoa2017:134' | observacao: 'abandonado com 1-5; não vale na tabela; corrigido: abandonado com 1-5, faltando 20 minutos' -> 'suspenso em 25/11/2017 (faltando 20 minutos, com 1-5) e completado em 27/11/2017; abandoned at 1-5 with 20 minutes left'
+  JOGO TROCADO 2017-0055: Lupe ole Soaga - Kiwi -> Lupe ole Soaga 2-0 Kiwi
+  2017-0055 Lupe ole Soaga x Kiwi [Fase única]: gols_mandante: '' -> '2' | gols_visitante: '' -> '0' | resultado_especial: 'abd' -> '' | fonte_id: 'rsssf:samoa2017:132' -> 'rsssf:samoa2017:135' | observacao: 'abandonado com 0-0; não vale na tabela; corrigido: abandonado com 0-0 no intervalo' -> 'suspenso em 25/11/2017 (no intervalo, com 0-0) e completado em 27/11/2017; Shield Match; abandoned at 0-0 at half-time; Lupe ole Soaga retain Shield'
+  linhas mudadas 2; colunas {'gols_mandante': 2, 'gols_visitante': 2, 'resultado_especial': 2, 'fonte_id': 2, 'observacao': 2}; trocados ['2017-0054', '2017-0055']; perderam data: []
+  gols 23 -> 23
+  [conferencia] - {'temporada': '2017', 'jogos': '57', 'jogos_esperados': '57', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '299', 'gols_com_autor': '0', 'observacao': 'campeão Lupe ole Soaga (RSSSF: Lupe ole Soaga; Wikipédia: Lupe ole Soaga); a RSSSF só tem parte dos jogos (faltam as rodadas 4 e 8)'}
+  [conferencia] + {'temporada': '2017', 'jogos': '55', 'jogos_esperados': '55', 'tabelas_conferidas': '0', 'tabelas_divergentes': '0', 'gols': '299', 'gols_com_autor': '0', 'observacao': 'campeão Lupe ole Soaga (RSSSF: Lupe ole Soaga; Wikipédia: Lupe ole Soaga); a RSSSF só tem parte dos jogos (faltam as rodadas 4 e 8)'}
+===== fij-2 (base fcad2ea49) =====
+  partidas 526 -> 526; saíram []; entraram []
+  2010-0009 Nalawa x Rakiraki [Primeira fase]: observacao: 'data entre 15 e 16/05 (a página dá só o intervalo)' -> 'data entre 15 e 16/05 (a página dá só o intervalo); data incerta (a página: "May 15,16?")'
+  linhas mudadas 1; colunas {'observacao': 1}; trocados []; perderam data: []
+  gols 17 -> 17
