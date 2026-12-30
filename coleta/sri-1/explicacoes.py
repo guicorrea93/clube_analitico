@@ -8,7 +8,11 @@
   mandante, visitante, placar da RSSSF "g-g") -> {"gm", "gv", "data", "mandante", "visitante" (os que mudam), "motivo"}.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos ou as outras fontes que ficam (explicadas), por temporada.
 - MANUAL: as tabelas finais parciais, digitadas da página (a RSSSF só dá parte dos números).
-- ARTILHEIRO: o artilheiro publicado (o "Topscorer" da RSSSF).
+- ARTILHEIRO: o artilheiro publicado (o "Topscorer" da RSSSF), só com duas fontes que se conferem (D-75).
+- REBAIXADO: a marca de rebaixado que a leitura da linha da tabela ("Relegated") não dá ou dá a mais, com a prova:
+  (temporada, clube) -> (rebaixado?, nota da classificação). Conferido em todas as edições em 30/12/2026 contra a
+  temporada seguinte (RSSSF): 1985 a 1998/99 sem nenhuma nota de rebaixamento nas páginas; 2002, 2006/07 ("Relegations
+  not effective"), 2013 e 2014/15 ("eventually no clubs were relegated") sem rebaixado; os outros pela linha da tabela.
 """
 from __future__ import annotations
 
@@ -38,7 +42,14 @@ REPETIDOS: dict = {
              "0-0 Java Lane\"): o jogo do mesmo par com o mesmo placar fica uma vez só, o de antes; os outros jogos da lista "
              "entram, sem a data"),
 }
-JOGO_CORRIGE: dict = {}
+JOGO_CORRIGE: dict = {
+    ("2011/12", "Navy Sea Hawks FC", "Don Bosco SC (Negombo)", "1-0"): {
+        "gm": 3, "gv": 0, "awd": True, "campo": (1, 0),
+        "motivo": "o jogo de 14/01/2012 em Welisara foi abandonado aos 35' com 1-0 para o Navy (os jogadores do Don Bosco "
+                  "saíram de campo depois de um cartão vermelho) e a vitória foi dada ao Navy (Sunday Times de 15/01/2012, "
+                  "\"Army, Blue Star victorious, Navy awarded win\": \"the match official awarded the win to the hosts\"); o "
+                  "ogol dá o 1-0 de campo; o placar dado 3-0 é o que fecha a tabela da RSSSF (Navy 31-12, Don Bosco 27-20)"},
+}
 TABELA_RSSSF: dict = {
     "1988": "a RSSSF anota na tabela do grupo B \"total GD +4; presumably error at CTB\" (os gols pró passam os contra em 4); "
             "ficam os números da RSSSF",
@@ -55,11 +66,12 @@ TABELA_RSSSF: dict = {
                "Park: 1-2; Jupiters 2-5 Ratnam e Saunders 1-2 Police: o vencedor trocado), e a tabela da RSSSF e a da "
                "Wikipédia confirmam a RSSSF; o ogol grava a data um dia antes em 112 jogos (e a data da rodada programada em "
                "outros 17); fica a da RSSSF",
-    "2011/12": "os 132 jogos do ogol não fecham a tabela da RSSSF (igual à da Wikipédia) em 4 clubes: Navy 29-12 (RSSSF 31-12), "
-               "Don Bosco 27-18 (27-20), Air Force 6-10-6 e 22-24 (7-10-5 e 24-20) e New Young's 4-8-10 e 26-40 (3-8-11 e "
-               "22-42); as diferenças batem com um New Young's x Air Force de 16/10/2011 que o ogol dá 4-1 e teria sido 0-3 (um "
-               "jogo dado?) e com um jogo Navy x Don Bosco com 2 gols a mais do Navy, mas nenhuma fonte diz qual; ficam os "
-               "jogos do ogol e a tabela da RSSSF na classificação",
+    "2011/12": "os 132 jogos do ogol não fecham a tabela da RSSSF (igual à da Wikipédia) em 2 clubes: Air Force 6-10-6 e "
+               "22-24 (RSSSF 7-10-5 e 24-20) e New Young's 4-8-10 e 26-40 (3-8-11 e 22-42); a diferença bate com um New "
+               "Young's x Air Force de 16/10/2011 que o ogol dá 4-1 e teria sido 0-3 (um jogo dado?), mas nenhuma fonte diz "
+               "(o Sunday Times de 16 e 23/10/2011 não tem o jogo); ficam os jogos do ogol e a tabela da RSSSF na "
+               "classificação; o Navy x Don Bosco de 14/01/2012 (o ogol dá 1-0) foi dado ao Navy (Sunday Times de "
+               "15/01/2012) e entra com o 3-0, que fecha a tabela dos dois",
     "2013": "a tabela da Wikipédia (\"2013–14 Sri Lanka Football Premier League\") é diferente da RSSSF em 12 dos 20 clubes "
             "(Colombo 11-4-3, Army 11-4-3, Don Bosco 10-3-5...); a da RSSSF fecha com os 184 jogos dela, e fica; a lista de "
             "campeões da Wikipédia dá o Ratnam como vice, mas a final foi Renown 0-1 Air Force (22/12/2013, RSSSF): o vice é o "
@@ -135,12 +147,48 @@ ARTILHEIRO: dict = {
     "2014/15": [{"jogador": "Mohamed Izzadeen", "clube": "Defenders FC", "gols": 26,
                  "fonte": "RSSSF (srilanka2014: \"26 M. Issadeen (Army)\"; a Wikipédia: Mohamed Izzadeen, Army SC, 26)"}],
     "2015": [{"jogador": "M.C.M. Rifnaz", "clube": "Renown SC (Colombo)", "gols": 9,
-              "fonte": "Wikipédia (\"Top scorers\" do artigo da liga, com a fonte do Sunday Times de 06/12/2015)"}],
-    "2016/17": [{"jogador": "Job Michael", "clube": "Renown SC (Colombo)", "gols": 11,
-                 "fonte": "Wikipédia (\"Top scorers\" do artigo da liga; o artigo da temporada dá \"Job Michael and M.N.M. "
-                          "Izzadeen\")"}],
-    "2017/18": [{"jogador": "Job Michael", "clube": "Renown SC (Colombo)", "gols": 19,
-                 "fonte": "Wikipédia (\"Top scorers\" do artigo da liga)"}],
+              "fonte": "Wikipédia (\"Top scorers\" do artigo da liga) e Sunday Times de 06/12/2015 (\"Colombo FC wins Dialog "
+                       "Champions League\": \"The award for the highest goal scorer went to M.C.M. Rifnaz of Renown. He scored "
+                       "nine goals in the competition\")"}],
+    # 2016/17: os dois artilheiros empatados; o número só pelo Sunday Times (a lista do artigo da liga da Wikipédia dá 11
+    # ao Job Michael, sem o Izzadeen); M.N.M. Izzadeen = Mohamed Izzadeen (Mohamed Naufer Mohamed Izzadeen, do Army de 2008
+    # a 2017, pelo artigo dele na Wikipédia), o artilheiro de 2014/15
+    "2016/17": [{"jogador": "Job Michael", "clube": "Renown SC (Colombo)", "gols": 18,
+                 "fonte": "Sunday Times de 05/03/2017 (\"Colombo FC for the second successive time\": \"Renown SC's Job Michael "
+                          "and Sri Lanka Army's M.N.M. Izzadeen were adjudged the Highest Goal scorers having scored 18 goals "
+                          "each\") e o artigo da temporada da Wikipédia (\"Job Michael and M.N.M. Izzadeen\", sem o número; a "
+                          "lista do artigo da liga dá 11 ao Job Michael)"},
+                {"jogador": "Mohamed Izzadeen", "clube": "Defenders FC", "gols": 18,
+                 "fonte": "Sunday Times de 05/03/2017 (\"Sri Lanka Army's M.N.M. Izzadeen\", 18 gols, empatado com o Job "
+                          "Michael) e o artigo da temporada da Wikipédia (\"Job Michael and M.N.M. Izzadeen\", sem o número); "
+                          "M.N.M. Izzadeen é o Mohamed Izzadeen do Army (o artigo dele na Wikipédia)"}],
     "2021": [{"jogador": "Shenal Sandesh", "clube": "Blue Star SC", "gols": 10,
               "fonte": "RSSSF (srilanka2022: \"10 Shenal Sandesh (Blue Star SC)\"; a Wikipédia: Senal Sandesh Pingho, 10)"}],
+}
+# (temporada, clube) -> (rebaixado?, nota). A linha da tabela da RSSSF diz "Relegated" (ou "Segment B") nas outras.
+_RED_2000 = ("não ficou na 1ª divisão de 2001/02, reduzida de 22 para 16 clubes (os 14 primeiros, o Victory e o Premil): "
+             "está na 2ª divisão de 2001/02 na página seguinte da RSSSF (srilanka02, \"Second Level 2001/02, Division One\"")
+_REF_2019 = ("rebaixado pela reforma da liga: \"due to a league reform (a 10-team Super League will be the top level "
+             "competition in 2020), eventually only the top-8, Air Force (as Blue Eagles) and New Young's remained at the top "
+             "level\" (RSSSF srilanka2019); jogou o Champions League de 2022, que \"served as second level competition\" "
+             "(srilanka2022)")
+REBAIXADO: dict = {
+    **{("2000/01", c): (True, _RED_2000 + g + ")") for c, g in (
+        ("Sri Lanka Police SC", ", grupo A: \"Police SC\"; \"Division One Champions: Police SC\", e voltou pelo playoff"),
+        ("Maligawatte Youth SC", ", grupo B"), ("New Young's FC", ", grupo B: \"New Youngs SC Wennappuwa\""),
+        ("Red Diamonds SC", ", grupo A: \"Red Diamond SC Kandy\""), ("Pelicans SC", ", grupo B: \"Pelicans SC Kurunegela\""),
+        ("Hyline SC", ", grupo A: \"Hyline SC Kandy\""), ("Youngsters SC", ", grupo B"),
+        ("York SC (Kandy)", ": \"Kandy York SC\" no grupo A e \"York SC\" no grupo B; os dois York na 2ª divisão"))},
+    ("2003", "Matara City SC"): (False, "a RSSSF dá \"Relegated\" (14º, 21 pontos), mas o Matara jogou a 1ª divisão de "
+                                        "2004/05 (srilanka05: \"13.Matara SC\" no \"Kit Premier League\" de 16 clubes), e a "
+                                        "página não diz por que ficou: fica sem a marca de rebaixado"),
+    ("2011/12", "Civil Security SC"): (True, "rebaixado (\"Relegated\", como Nandimithra SC); jogou a 2ª divisão de 2012/13 e "
+                                              "voltou para a 1ª divisão ampliada de 2013 (RSSSF srilanka2013: \"2 clubs promoted "
+                                              "in 2012/13 (both had been relegated in 2011/12)\", \"second level 2012/13 "
+                                              "runners-up\")"),
+    ("2011/12", "Java Lane SC"): (True, "rebaixado (\"Relegated\"); jogou a 2ª divisão de 2012/13 e voltou para a 1ª divisão "
+                                         "ampliada de 2013 (RSSSF srilanka2013: \"2 clubs promoted in 2012/13 (both had been "
+                                         "relegated in 2011/12)\", \"second level 2012/13 winners\")"),
+    **{("2018/19", c): (True, _REF_2019) for c in ("Matara City SC", "Solid SC", "Java Lane SC", "Pelicans SC",
+                                                     "Saunders SC")},
 }

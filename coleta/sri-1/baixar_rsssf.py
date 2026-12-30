@@ -1,7 +1,8 @@
 """Baixa as páginas da RSSSF da liga do Sri Lanka para data/coleta/sri-1/rsssf/: a lista de campeões
 (srilankachamp.html) e as páginas das temporadas que ela liga (pasta tabless/ da RSSSF). A temporada de cada página
 sai do título dela (índice rsssf/paginas.json: {arquivo: título}). Baixa também a lista de datas de fundação dos clubes
-(srilankafound.html, EXTRA), para a identidade (clubes_sri.py).
+(srilankafound.html, EXTRA), para a identidade (clubes_sri.py), e a página de 1997 (srilanka97.html, EXTRA), que a
+lista não liga.
 
 Uso: python coleta/sri-1/baixar_rsssf.py
 """
@@ -20,7 +21,8 @@ from baixar import pegar  # noqa: E402
 RAIZ = AQUI.parent.parent
 PASTA = RAIZ / "data" / "coleta" / "sri-1" / "rsssf"
 BASE = "https://www.rsssf.org/tabless/"
-EXTRA = ["srilankafound.html"]
+# srilanka97.html: a página de 1997, que a lista de campeões não liga (achada em 30/12/2026)
+EXTRA = ["srilankafound.html", "srilanka97.html"]
 
 
 def texto(b: bytes) -> str:

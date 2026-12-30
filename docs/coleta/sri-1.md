@@ -100,7 +100,7 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 | 2008 | 12 | 63 | 63 | 181 | 10 | RSSSF | Defenders FC | Ratnam SC |
 | 2009 | 12 | 63 | 63 | 219 | 5 | RSSSF | Renown SC (Colombo) | Blue Eagles SC (Colombo) |
 | 2010/11 | 12 | 132 | 132 | 382 | 0 | RSSSF | Don Bosco SC (Negombo) | Defenders FC |
-| 2011/12 | 12 | 132 | 132 | 299 | 0 | ogol | Ratnam SC | Defenders FC |
+| 2011/12 | 12 | 132 | 132 | 301 | 0 | ogol | Ratnam SC | Defenders FC |
 | 2013 | 20 | 184 | 184 | 526 | 17 | RSSSF | Blue Eagles SC (Colombo) | Renown SC (Colombo) |
 | 2014/15 | 21 | 203 | 203 | 594 | 0 | RSSSF | Solid SC | Colombo FC |
 | 2015 | 21 | 128 | 128 | 392 | 0 | RSSSF | Colombo FC | Renown SC (Colombo) |
@@ -191,7 +191,7 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 
 - Formato: pontos corridos (sem a tabela: só o campeão).
 - Jogos: nenhuma.
-- só o campeão (lista de campeões da RSSSF; a Wikipédia também); a lista tem também a 1997/98 (Ratnams).
+- só o campeão (lista de campeões da RSSSF; a Wikipédia também); a lista tem também a 1997/98 (Ratnams); a página da RSSSF de 1997 (srilanka97, que a lista não liga) dá o topo da tabela (Saunders 46, Ratnams 45, Renown 42 e Police 42, com um jogo a fazer), as semifinais, a final de 01/03 ("Saunders SC bt Renown SC") e os rebaixados ("Relegated: Super Beach SC, Sunny Mount SC, Colpetty United SC, Pelicans SC"): ainda não entram na edição (dariam o vice, e a página só foi achada em 30/12/2026).
 
 ### 1997/98
 
@@ -220,7 +220,7 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 
 - Formato: pontos corridos, 22 clubes, turno único (jogos incompletos).
 - Jogos: RSSSF.
-- 22 clubes em turno único; a RSSSF dá a tabela final ("Source for final table: AFC Media Guide") e uns 50 jogos, a maioria sem a data certa.
+- 22 clubes em turno único; a RSSSF dá a tabela final ("Source for final table: AFC Media Guide") e uns 50 jogos, a maioria sem a data certa; a liga de 2001/02 ficou com 16 clubes (os 14 primeiros e os dois promovidos, Victory e Premil): os 8 últimos estão na 2ª divisão de 2001/02 da RSSSF e ficam rebaixados.
 - jogo fora dos jogos (abandonado): Saunders SC "abd" Ratnam SC (2001-01-27) [abd at 1-0 in 65' after Ratnams players attacked the referee].
 - Diferenças: 44 jogos para 231 esperados.
 
@@ -265,7 +265,7 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 
 - Formato: pontos corridos, 15 clubes, turno e returno (jogos incompletos) (tabela final parcial).
 - Jogos: RSSSF.
-- o "Dialog Premier League" 2003 (a página da RSSSF se chama "2003/04"; a lista, "2003"), 15 clubes em turno e returno (o Pettah United desistiu antes do início, por falta de dinheiro), de junho a dezembro de 2003; a RSSSF lista as 28 rodadas, mas 69 jogos sem o placar ("-") e 2 só com o empate ("drw"); alguns placares são deduzidos por ela ("[inferred]"), e entram com a nota; a tabela final só com a linha do campeão completa; do 10º ao 13º lugar a RSSSF não dá a ordem (Java Lane, Old Bens, Renown e Victory, nessa ordem na classificação); Matara e Hyline rebaixados.
+- o "Dialog Premier League" 2003 (a página da RSSSF se chama "2003/04"; a lista, "2003"), 15 clubes em turno e returno (o Pettah United desistiu antes do início, por falta de dinheiro), de junho a dezembro de 2003; a RSSSF lista as 28 rodadas, mas 69 jogos sem o placar ("-") e 2 só com o empate ("drw"); alguns placares são deduzidos por ela ("[inferred]"), e entram com a nota; a tabela final só com a linha do campeão completa; do 10º ao 13º lugar a RSSSF não dá a ordem (Java Lane, Old Bens, Renown e Victory, nessa ordem na classificação); a RSSSF dá Matara e Hyline "Relegated", mas o Matara jogou a 1ª divisão de 2004/05 e fica sem a marca; o Hyline rebaixado.
 - jogo fora dos jogos (empate sem o placar): Blue Eagles SC (Colombo) "drw" Blue Star SC (Nov 1,2).
 - jogo fora dos jogos (empate sem o placar): Ratnam SC "drw" Saunders SC (later; last match).
 - 69 jogo(s) da lista da RSSSF sem o placar ("-": não jogados ou com o resultado não conhecido) ficam fora dos jogos.
@@ -359,9 +359,10 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - Formato: pontos corridos, 12 clubes, turno e returno.
 - Jogos: ogol.
 - 12 clubes em turno e returno; a RSSSF só dá a tabela final, e os 132 jogos vêm do ogol (edição "2012"; o Champions of Champions de março de 2012, na mesma edição do ogol, fica de fora); os 4 primeiros foram ao Champions of Champions.
-- os 132 jogos do ogol não fecham a tabela da RSSSF (igual à da Wikipédia) em 4 clubes: Navy 29-12 (RSSSF 31-12), Don Bosco 27-18 (27-20), Air Force 6-10-6 e 22-24 (7-10-5 e 24-20) e New Young's 4-8-10 e 26-40 (3-8-11 e 22-42); as diferenças batem com um New Young's x Air Force de 16/10/2011 que o ogol dá 4-1 e teria sido 0-3 (um jogo dado?) e com um jogo Navy x Don Bosco com 2 gols a mais do Navy, mas nenhuma fonte diz qual; ficam os jogos do ogol e a tabela da RSSSF na classificação.
+- os 132 jogos do ogol não fecham a tabela da RSSSF (igual à da Wikipédia) em 2 clubes: Air Force 6-10-6 e 22-24 (RSSSF 7-10-5 e 24-20) e New Young's 4-8-10 e 26-40 (3-8-11 e 22-42); a diferença bate com um New Young's x Air Force de 16/10/2011 que o ogol dá 4-1 e teria sido 0-3 (um jogo dado?), mas nenhuma fonte diz (o Sunday Times de 16 e 23/10/2011 não tem o jogo); ficam os jogos do ogol e a tabela da RSSSF na classificação; o Navy x Don Bosco de 14/01/2012 (o ogol dá 1-0) foi dado ao Navy (Sunday Times de 15/01/2012) e entra com o 3-0, que fecha a tabela dos dois.
+- Navy Sea Hawks FC x Don Bosco SC (Negombo): corrigido: o jogo de 14/01/2012 em Welisara foi abandonado aos 35' com 1-0 para o Navy (os jogadores do Don Bosco saíram de campo depois de um cartão vermelho) e a vitória foi dada ao Navy (Sunday Times de 15/01/2012, "Army, Blue Star victorious, Navy awarded win": "the match official awarded the win to the hosts"); o ogol dá o 1-0 de campo; o placar dado 3-0 é o que fecha a tabela da RSSSF (Navy 31-12, Don Bosco 27-20).
 - Wikipédia: 12 linhas da tabela iguais às da RSSSF.
-- Diferenças: tabela, Navy Sea Hawks FC: RSSSF {'jogos': 22, 'vitorias': 12, 'empates': 5, 'derrotas': 5, 'gols_pro': 31, 'gols_contra': 12}, jogos {'jogos': 22, 'vitorias': 12, 'empates': 5, 'derrotas': 5, 'gols_pro': 29, 'gols_contra': 12}; tabela, Don Bosco SC (Negombo): RSSSF {'jogos': 22, 'vitorias': 10, 'empates': 7, 'derrotas': 5, 'gols_pro': 27, 'gols_contra': 20}, jogos {'jogos': 22, 'vitorias': 10, 'empates': 7, 'derrotas': 5, 'gols_pro': 27, 'gols_contra': 18}; tabela, Blue Eagles SC (Colombo): RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 10, 'derrotas': 5, 'gols_pro': 24, 'gols_contra': 20}, jogos {'jogos': 22, 'vitorias': 6, 'empates': 10, 'derrotas': 6, 'gols_pro': 22, 'gols_contra': 24}; tabela, New Young's FC: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 8, 'derrotas': 11, 'gols_pro': 22, 'gols_contra': 42}, jogos {'jogos': 22, 'vitorias': 4, 'empates': 8, 'derrotas': 10, 'gols_pro': 26, 'gols_contra': 40}.
+- Diferenças: tabela, Blue Eagles SC (Colombo): RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 10, 'derrotas': 5, 'gols_pro': 24, 'gols_contra': 20}, jogos {'jogos': 22, 'vitorias': 6, 'empates': 10, 'derrotas': 6, 'gols_pro': 22, 'gols_contra': 24}; tabela, New Young's FC: RSSSF {'jogos': 22, 'vitorias': 3, 'empates': 8, 'derrotas': 11, 'gols_pro': 22, 'gols_contra': 42}, jogos {'jogos': 22, 'vitorias': 4, 'empates': 8, 'derrotas': 10, 'gols_pro': 26, 'gols_contra': 40}.
 
 ### 2013
 
@@ -420,24 +421,23 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - Wikipédia: 25 linhas da tabela iguais às da RSSSF.
 - Matriz da Wikipédia: 88 jogos iguais, 2 com outro placar, 2 com o mando trocado, 0 sem o jogo na RSSSF.
 - Diferenças: tabela RSSSF x Wikipédia, Super 8, Defenders FC: (7, 4, 1, 2, 25, 12) x (7, 4, 1, 2, 25, 9); matriz da Wikipédia: Saunders SC 3-2 Super Sun SC; RSSSF 0-3; matriz da Wikipédia: Super Sun SC 0-0 Sri Lanka Police SC; RSSSF 0-1; matriz da Wikipédia: Renown SC (Colombo) 0-2 Blue Star SC com o mando trocado (RSSSF Blue Star SC 2-0 Renown SC (Colombo)); matriz da Wikipédia: New Young's FC 0-0 Colombo FC com o mando trocado (RSSSF Colombo FC 0-0 New Young's FC).
-- Artilheiro: Job Michael (Renown SC (Colombo)), 11.
+- Artilheiro: Job Michael (Renown SC (Colombo)), 18; Mohamed Izzadeen (Defenders FC), 18.
 
 ### 2017/18
 
 - Formato: pontos corridos, 18 clubes, turno único.
 - Jogos: RSSSF.
-- 18 clubes em turno único.
+- 18 clubes em turno único; artilheiro fora: só a lista do artigo da liga na Wikipédia dá o Job Michael (Renown), 19 gols, sem uma segunda fonte (D-75; procurado no Sunday Times, no Daily FT e no ThePapare).
 - a tabela da Wikipédia dá ao Solid 26-18 (RSSSF 26-28) e ao Upcountry Lions 32-51 (RSSSF 36-51); a da RSSSF fecha com os 153 jogos; o ogol tem os 144 jogos jogados com os mesmos placares (os 9 dados ficam de fora da conta), mas grava a data da rodada programada (96 datas diferentes) e o ano 2017 nos 9 jogos de janeiro de 2018; fica a data da RSSSF.
 - ogol: 153 jogos; 144 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 96 datas diferentes.
 - Wikipédia: 16 linhas da tabela iguais às da RSSSF.
 - Diferenças: tabela RSSSF x Wikipédia, Solid SC: (17, 6, 5, 6, 26, 28) x (17, 6, 5, 6, 26, 18); tabela RSSSF x Wikipédia, Upcountry Lions SC: (17, 6, 2, 9, 36, 51) x (17, 6, 2, 9, 32, 51).
-- Artilheiro: Job Michael (Renown SC (Colombo)), 19.
 
 ### 2018/19
 
 - Formato: pontos corridos, 17 clubes, turno único.
 - Jogos: RSSSF.
-- 17 clubes em turno único (o Super Sun foi excluído e os jogos dele anulados); a Army e a Navy com os nomes novos (Defenders FC e Navy Sea Hawks); a reforma da liga deixou na 1ª divisão só os 8 primeiros, o Air Force (como Blue Eagles) e o New Young's.
+- 17 clubes em turno único (o Super Sun foi excluído e os jogos dele anulados); a Army e a Navy com os nomes novos (Defenders FC e Navy Sea Hawks); a reforma da liga deixou na 1ª divisão só os 8 primeiros, o Air Force (como Blue Eagles) e o New Young's: os outros cinco (Matara City, Solid, Java Lane, Pelicans e Saunders) ficam rebaixados, além do Crystal Palace e do Negombo Youth, que caíram na tabela.
 - o ogol tem os 136 jogos com os mesmos placares, mas grava a data da rodada programada (97 datas diferentes, até 50 dias); fica a data da RSSSF.
 - jogo fora dos jogos (abandonado): Crystal Palace SC (Gampola) "abd" Navy Sea Hawks FC (2018-11-18) [abandoned at 0-2 at half-time].
 - jogo fora dos jogos (abandonado): Blue Star SC "abd" Colombo FC (2018-12-02) [abandoned at 1-1 in 75' due to crowd trouble].

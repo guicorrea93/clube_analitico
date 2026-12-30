@@ -36,7 +36,8 @@ import ler_rsssf  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista, wiki_lista  # noqa: E402
 from clubes_sri import CLUBES, clube  # noqa: E402
-from explicacoes import ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, JOGO_FORA, MANUAL, REPETIDOS, TABELA_RSSSF  # noqa: E402
+from explicacoes import (ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, JOGO_FORA, MANUAL, REBAIXADO, REPETIDOS,  # noqa: E402
+                         TABELA_RSSSF)
 from ler_rsssf import ARQUIVO, anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -70,11 +71,16 @@ TEXTO_TEMPORADA = {
             "end of season)\": o Police com 16 jogos, 12-2-2 e 38 pontos, \"qualified for semifinals\"; Saunders e Jupiter "
             "sem os números), 18 jogos de agosto (\"Known results [Aug 1996]\") e a nota \"[Saunders won the title]\"; as "
             "semifinais e a final não são conhecidas; na classificação, só o campeão",
-    "1997": "só o campeão (lista de campeões da RSSSF; a Wikipédia também); a lista tem também a 1997/98 (Ratnams)",
+    "1997": "só o campeão (lista de campeões da RSSSF; a Wikipédia também); a lista tem também a 1997/98 (Ratnams); a "
+            "página da RSSSF de 1997 (srilanka97, que a lista não liga) dá o topo da tabela (Saunders 46, Ratnams 45, Renown "
+            "42 e Police 42, com um jogo a fazer), as semifinais, a final de 01/03 (\"Saunders SC bt Renown SC\") e os "
+            "rebaixados (\"Relegated: Super Beach SC, Sunny Mount SC, Colpetty United SC, Pelicans SC\"): ainda não "
+            "entram na edição (dariam o vice, e a página só foi achada em 30/12/2026)",
     "1999/00": "a RSSSF (página \"1999/2000\", \"Premier League\") só dá o campeão e o 3º (\"Champions: Ratnams; Second: "
                "unknown; Third: Jupiter\")",
     "2000/01": "22 clubes em turno único; a RSSSF dá a tabela final (\"Source for final table: AFC Media Guide\") e uns 50 "
-               "jogos, a maioria sem a data certa",
+               "jogos, a maioria sem a data certa; a liga de 2001/02 ficou com 16 clubes (os 14 primeiros e os dois "
+               "promovidos, Victory e Premil): os 8 últimos estão na 2ª divisão de 2001/02 da RSSSF e ficam rebaixados",
     "2001/02": "a liga ficou com 14 clubes em turno único depois da exclusão do Wanathamulla Youth e da desistência do "
                "Premil; a RSSSF dá só parte da tabela final (os números completos só do Saunders) e uns 40 jogos; o "
                "Cooray e o Ratnam foram ao playoff do rebaixamento (o Ratnam ficou)",
@@ -88,7 +94,8 @@ TEXTO_TEMPORADA = {
             "RSSSF lista as 28 rodadas, mas 69 jogos sem o placar (\"-\") e 2 só com o empate (\"drw\"); alguns placares são "
             "deduzidos por ela (\"[inferred]\"), e entram com a nota; a tabela "
             "final só com a linha do campeão completa; do 10º ao 13º lugar a RSSSF não dá a ordem (Java Lane, Old Bens, "
-            "Renown e Victory, nessa ordem na classificação); Matara e Hyline rebaixados",
+            "Renown e Victory, nessa ordem na classificação); a RSSSF dá Matara e Hyline \"Relegated\", mas o Matara jogou "
+            "a 1ª divisão de 2004/05 e fica sem a marca; o Hyline rebaixado",
     "2004/05": "o \"Kit Premier League\" 2004/05, 16 clubes em turno e returno (240 jogos); os 6 últimos foram para o "
                "Segment B de 2005/06",
     "2005/06": "só o Segment A (os 10 primeiros de 2004/05, turno e returno); o Segment B era a 2ª divisão; os 3 primeiros "
@@ -103,10 +110,12 @@ TEXTO_TEMPORADA = {
                "ao Champions of Champions",
     "2014/15": "21 clubes em turno único (o Ratnam desistiu antes do início, \"withdrew for financial reasons\"); alguns "
                "jogos não foram jogados (\"-\"); ninguém caiu (\"eventually no clubs were relegated\")",
-    "2017/18": "18 clubes em turno único",
+    "2017/18": "18 clubes em turno único; artilheiro fora: só a lista do artigo da liga na Wikipédia dá o Job Michael "
+               "(Renown), 19 gols, sem uma segunda fonte (D-75; procurado no Sunday Times, no Daily FT e no ThePapare)",
     "2018/19": "17 clubes em turno único (o Super Sun foi excluído e os jogos dele anulados); a Army e a Navy com os nomes "
                "novos (Defenders FC e Navy Sea Hawks); a reforma da liga deixou na 1ª divisão só os 8 primeiros, o Air "
-               "Force (como Blue Eagles) e o New Young's",
+               "Force (como Blue Eagles) e o New Young's: os outros cinco (Matara City, Solid, Java Lane, Pelicans e Saunders) "
+               "ficam rebaixados, além do Crystal Palace e do Negombo Youth, que caíram na tabela",
     "2021": "a Super League de 2021 (a lista de campeões da RSSSF diz \"2021/22\"; rótulo \"2021\", o ano civil, decisão do "
             "Guilherme de 23/12/2026), a primeira edição da liga profissional: 10 clubes em turno único (pela covid), de "
             "abril de 2021 a janeiro de 2022 (as rodadas 8 e 9)",
@@ -390,7 +399,8 @@ def corrigir(r: dict, liga: list[dict]) -> None:
     for j in liga:
         c = JOGO_CORRIGE.get((r["tp"], j["mandante"], j["visitante"], f"{j['gm']}-{j['gv']}"))
         if c:
-            muda = {k: v for k, v in c.items() if k in ("gm", "gv", "data", "mandante", "visitante", "pm", "pv")}
+            muda = {k: v for k, v in c.items() if k in ("gm", "gv", "data", "mandante", "visitante", "pm", "pv", "awd",
+                                                        "campo")}
             j.update(muda)
             j["obs"].append(("corrigido: " if muda else "") + c["motivo"])
             r["obs"].append(f"{j['mandante']} x {j['visitante']}: " + ("corrigido: " if muda else "") + c["motivo"])
@@ -525,12 +535,15 @@ def classificacao(tp: str, of: dict, tab: list, r: dict, fid: str) -> tuple[list
         caiu = (re.search(r"(?i)relegat|segment b", x.get("obs") or "")
                 and not re.search(r"(?i)playoff", x.get("obs") or "")) \
             or x.get("nota") == "rebaixado" or "caiu" in x.get("nota", "")
+        reb = REBAIXADO.get((tp, x["clube"]))   # a marca com a prova (explicacoes.REBAIXADO)
+        if reb:
+            caiu = reb[0]
         sit = "campeao" if x["clube"] == camp else "rebaixado" if caiu else ""
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"],
                     "derrotas": x["d"], "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"],
                     "ajuste_pontos": ajuste, "situacao": sit,
                     "fonte": "RSSSF" + (" (só parte dos números)" if tp in MANUAL else ""),
-                    "observacao": "" if x.get("nota") == "rebaixado" else x.get("nota", "")})
+                    "observacao": reb[1] if reb else "" if x.get("nota") == "rebaixado" else x.get("nota", "")})
     assert clf[0]["clube"] == camp, (tp, clf[0]["clube"], camp)
     return clf, pub
 
