@@ -110,8 +110,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2000/01,6,Sur,18,5,7,6,17,21,22,,,RSSSF (com o campeão da lista em cima),
 2000/01,7,Al-Suwaiq,18,6,4,8,20,25,22,,,RSSSF (com o campeão da lista em cima),
 2000/01,8,Oman Club,18,4,5,9,25,28,17,,,RSSSF (com o campeão da lista em cima),
-2000/01,9,Muscat,18,2,7,9,10,30,13,,,RSSSF (com o campeão da lista em cima),
-2000/01,10,Bosher,18,1,2,15,10,42,5,,,RSSSF (com o campeão da lista em cima),
+2000/01,9,Muscat,18,2,7,9,10,30,13,,rebaixado,RSSSF (com o campeão da lista em cima),"RSSSF (oman01): ""Relegated: Rowi and Boshar"" depois da tabela (o Rowi, hoje Muscat), com a linha de corte abaixo do 8º"
+2000/01,10,Bosher,18,1,2,15,10,42,5,,rebaixado,RSSSF (com o campeão da lista em cima),"RSSSF (oman01): ""Relegated: Rowi and Boshar"" depois da tabela, com a linha de corte abaixo do 8º"
 2001/02,1,Al-Oruba de Sur,18,12,2,4,,,38,,campeao,RSSSF (com o campeão da lista em cima),
 2001/02,2,Sur,18,10,7,1,,,37,,,RSSSF (com o campeão da lista em cima),
 2001/02,3,Al-Seeb,18,,,,,,30,,,RSSSF (com o campeão da lista em cima),
@@ -187,7 +187,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007/08,7,Al-Nahda de Buraimi,22,7,7,8,20,20,28,,,RSSSF (com o campeão da lista em cima),
 2007/08,8,Muscat,22,7,6,9,18,27,27,,,RSSSF (com o campeão da lista em cima),
 2007/08,9,Al-Tali'aa,22,7,5,10,23,26,26,,,RSSSF (com o campeão da lista em cima),
-2007/08,10,Al-Wahda de Sur,22,6,7,9,25,34,25,,,RSSSF (com o campeão da lista em cima),"foi à repescagem contra a 1ª divisão (""Relegation Playoff"")"
+2007/08,10,Al-Wahda de Sur,22,6,7,9,25,34,25,,rebaixado,RSSSF (com o campeão da lista em cima),"perdeu a repescagem contra o Sohar (2ª divisão; RSSSF oman08: ""NB: Al-Wahda lost promotion/relegation playoff against Sohar""); a repescagem fica fora da tabela"
 2007/08,11,Oman Club,22,5,6,11,27,39,21,,rebaixado,RSSSF (com o campeão da lista em cima),
 2007/08,12,Bahla,22,3,4,15,23,45,13,,rebaixado,RSSSF (com o campeão da lista em cima),
 2008/09,1,Al-Nahda de Buraimi,22,13,6,3,32,15,45,,campeao,RSSSF (com o campeão da lista em cima),
@@ -223,7 +223,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010/11,7,Salalah,22,7,6,9,25,29,27,,,RSSSF (com o campeão da lista em cima),
 2010/11,8,Ahli Sidab,22,7,5,10,14,23,26,,,RSSSF (com o campeão da lista em cima),
 2010/11,9,Al-Tali'aa,22,6,8,8,27,27,26,,,RSSSF (com o campeão da lista em cima),
-2010/11,10,Muscat,22,6,8,8,23,30,26,,,RSSSF (com o campeão da lista em cima),"foi à repescagem contra a 1ª divisão (""Relegation Playoff"")"
+2010/11,10,Muscat,22,6,8,8,23,30,26,,rebaixado,RSSSF (com o campeão da lista em cima),"perdeu a repescagem contra o Fanja (2ª divisão; RSSSF oman2011: ""Fanja 0-1 Muscat / Muscat 1-2 Fanja [aet] NB: Muscat relegated""); a repescagem fica fora da tabela"
 2010/11,11,Saham,22,7,5,10,18,27,26,,rebaixado,RSSSF (com o campeão da lista em cima),
 2010/11,12,Al-Nasr de Salalah,22,4,7,11,17,33,19,,rebaixado,RSSSF (com o campeão da lista em cima),
 2011/12,1,Fanja,22,12,7,3,31,19,43,,campeao,RSSSF (com o campeão da lista em cima),
@@ -235,8 +235,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2011/12,7,Al-Suwaiq,22,7,7,8,30,22,28,,,RSSSF (com o campeão da lista em cima),
 2011/12,8,Sur,22,7,7,8,20,23,28,,,RSSSF (com o campeão da lista em cima),
 2011/12,9,Al-Nahda de Buraimi,22,8,3,11,27,33,27,,,RSSSF (com o campeão da lista em cima),
-2011/12,10,Salalah,22,6,7,9,22,35,25,,,RSSSF (com o campeão da lista em cima),"foi à repescagem contra a 1ª divisão (""Relegation Playoff"")"
-2011/12,11,Al-Musannah,22,6,4,12,35,39,22,,rebaixado,RSSSF (com o campeão da lista em cima),
+2011/12,10,Salalah,22,6,7,9,22,35,25,,,RSSSF (com o campeão da lista em cima),"perdeu a repescagem contra o Al-Seeb (RSSSF oman2012: ""Salalah 2-3 Seeb NB: Salalah relegated""), mas ficou pela ampliação da liga a 14 clubes (""Salalah and Al-Masnaa regained their place at the top level""); jogou a 1ª divisão de 2012/13"
+2011/12,11,Al-Musannah,22,6,4,12,35,39,22,,,RSSSF (com o campeão da lista em cima),"terminou na zona de rebaixamento e ficou pela ampliação da liga a 14 clubes (RSSSF oman2012: ""afterwards it was decided to extend the top level to 14 clubs; due to this, Salalah and Al-Masnaa regained their place at the top level""); jogou a 1ª divisão de 2012/13"
 2011/12,12,Ahli Sidab,22,3,4,15,24,40,13,,rebaixado,RSSSF (com o campeão da lista em cima),
 2012/13,1,Al-Suwaiq,26,13,11,2,33,21,50,,campeao,RSSSF (com o campeão da lista em cima),
 2012/13,2,Fanja,26,15,5,6,33,24,50,,,RSSSF (com o campeão da lista em cima),
@@ -249,7 +249,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012/13,9,Al-Musannah,26,8,7,11,26,32,31,,,RSSSF (com o campeão da lista em cima),
 2012/13,10,Sur,26,7,9,10,26,30,30,,,RSSSF (com o campeão da lista em cima),
 2012/13,11,Al-Seeb,26,8,5,13,22,33,29,,,RSSSF (com o campeão da lista em cima),
-2012/13,12,Al-Tali'aa,26,8,3,15,26,38,27,,,RSSSF (com o campeão da lista em cima),"foi à repescagem contra a 1ª divisão (""Relegation Playoff"")"
+2012/13,12,Al-Tali'aa,26,8,3,15,26,38,27,,rebaixado,RSSSF (com o campeão da lista em cima),"perdeu a repescagem contra o Sohar (2ª divisão; RSSSF oman2013: ""Sohar 0-0 Talee'a / Talee'a 1-1 Sohar NB: Sohar promoted on away goal""); a repescagem fica fora da tabela"
 2012/13,13,Oman Club,26,7,3,16,25,38,24,,rebaixado,RSSSF (com o campeão da lista em cima),
 2012/13,14,Salalah,26,3,6,17,23,50,15,,rebaixado,RSSSF (com o campeão da lista em cima),
 2013/14,1,Al-Nahda de Buraimi,26,18,3,5,57,23,57,,campeao,RSSSF (com o campeão da lista em cima),
@@ -291,7 +291,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2015/16,9,Al-Shabab de Barka,26,8,7,11,29,40,31,,,RSSSF (com o campeão da lista em cima),
 2015/16,10,Al-Khaburah,26,6,12,8,27,26,30,,,RSSSF (com o campeão da lista em cima),
 2015/16,11,Muscat,26,7,9,10,30,33,30,,,RSSSF (com o campeão da lista em cima),
-2015/16,12,Al-Musannah,26,8,5,13,21,31,29,,,RSSSF (com o campeão da lista em cima),"foi à repescagem contra a 1ª divisão (""Relegation Playoff"")"
+2015/16,12,Al-Musannah,26,8,5,13,21,31,29,,rebaixado,RSSSF (com o campeão da lista em cima),"perdeu a repescagem contra o Ja'lan (2ª divisão; RSSSF oman2016: ""Jalan 2-1 Masnaah NB: Jalan promoted, Masnaah relegated""); a repescagem fica fora da tabela"
 2015/16,13,Sur,26,3,12,11,23,34,21,,rebaixado,RSSSF (com o campeão da lista em cima),
 2015/16,14,Salalah,26,3,5,18,19,45,14,,rebaixado,RSSSF (com o campeão da lista em cima),
 2016/17,1,Dhofar,26,15,6,5,44,27,51,,campeao,RSSSF (com o campeão da lista em cima),
@@ -305,7 +305,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2016/17,9,Saham,26,9,7,10,39,45,34,,,RSSSF (com o campeão da lista em cima),
 2016/17,10,Muscat,26,7,10,9,36,36,31,,,RSSSF (com o campeão da lista em cima),
 2016/17,11,Oman Club,26,8,7,11,32,36,31,,,RSSSF (com o campeão da lista em cima),
-2016/17,12,Al-Khaburah,26,7,9,10,28,35,30,,,RSSSF (com o campeão da lista em cima),"foi à repescagem contra a 1ª divisão (""Relegation Playoff"")"
+2016/17,12,Al-Khaburah,26,7,9,10,28,35,30,,rebaixado,RSSSF (com o campeão da lista em cima),"perdeu a repescagem contra o Mirbat (2ª divisão; RSSSF oman2017: ""Khabourah 1-1 Mirbat NB: Mirbat promoted, Al-Khabourah relegated""); a repescagem fica fora da tabela"
 2016/17,13,Ja'lan,26,3,11,12,27,44,20,,rebaixado,RSSSF (com o campeão da lista em cima),
 2016/17,14,Al-Rustaq,26,3,8,15,32,51,17,,rebaixado,RSSSF (com o campeão da lista em cima),
 2017/18,1,Al-Suwaiq,26,20,3,3,50,25,63,,campeao,RSSSF (com o campeão da lista em cima),

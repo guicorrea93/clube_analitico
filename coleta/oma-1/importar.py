@@ -14,6 +14,10 @@
   vários dias da RSSSF (1996/97 e 1999/00, 15 jogos): sem data, com o intervalo na observação (D-228, d228). Os desempates (1994/95, 2011/12 e 2012/13 do título; 1998/99 do 2º lugar) são
   fases próprias.
 - Classificação: a tabela final da RSSSF, com o campeão em cima.
+- 2º parecer da revisão (30/12/2026; docs/revisao/oma-1.md): os rebaixados que a linha da tabela não marca ("Relegated:
+  ..." e "NB: X relegated" depois da tabela e da repescagem; explicacoes.REBAIXADOS) e o que ficou pela ampliação da liga
+  (NAO_REBAIXADO); o artilheiro só com os jogos da edição completos (antes a regra dos 95% contava só os jogos do pacote:
+  1994/95 saía do desempate); as grafias do mesmo jogador na página (explicacoes.GRAFIAS).
 - Regras comuns (30/12/2026): a ordem de 1985/86 (parte2.py, D-263: os eliminados na primeira fase pelos pontos, não pela
   posição no grupo; a ordem não muda, só a observação); D-246, D-258 e D-259: nenhum caso (o "abd" de 2014/15 foi jogado
   de novo, "[replay]").
@@ -41,7 +45,8 @@ import outras_fontes  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_oma import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, AWD_SEM_GOLS, EXTRAS, JOGO_CORRIGE, MATRIZ_CORRIGE, SEM_AJUSTE, TABELA_RSSSF  # noqa: E402
+from explicacoes import (AWD, AWD_SEM_GOLS, EXTRAS, GRAFIAS, JOGO_CORRIGE, MATRIZ_CORRIGE, NAO_REBAIXADO,  # noqa: E402
+                         OBS_LINHA, REBAIXADOS, SEM_AJUSTE, TABELA_RSSSF)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -634,7 +639,7 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             ajuste = x["pontos"] - (pv * x["v"] + x["e"])
             r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela ({r['fonte_tabela']}; punição ou bônus)")
         nota = x.get("obs_bruta") or x.get("obs") or ""
-        caiu = re.search(r"(?i)relegat|demot", nota) and not re.search(r"(?i)playoff", nota)
+        caiu = re.search(r"(?i)relegat|demot", nota) and not re.search(r"(?i)play-?off", nota)
         if tp in ORDEM:
             obs_linha[x["clube"]] = "a RSSSF só tem a ordem final, sem os números"
         elif re.search(r"(?i)withdrew", nota):
@@ -643,7 +648,17 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             obs_linha[x["clube"]] = "excluído depois da temporada (RSSSF: \"Excluded\")"
         elif re.search(r"(?i)relegation playoff", nota):
             obs_linha[x["clube"]] = "foi à repescagem contra a 1ª divisão (\"Relegation Playoff\")"
-        sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu or (re.search(r"(?i)excluded", nota)) else ""
+        caiu = caiu or re.search(r"(?i)excluded", nota)
+        # a prova que a linha da tabela não dá (explicacoes.REBAIXADOS, NAO_REBAIXADO e OBS_LINHA; 30/12/2026)
+        if (tp, x["clube"]) in REBAIXADOS:
+            caiu = True
+            obs_linha[x["clube"]] = REBAIXADOS[(tp, x["clube"])]
+        if (tp, x["clube"]) in NAO_REBAIXADO:
+            caiu = False
+            obs_linha[x["clube"]] = NAO_REBAIXADO[(tp, x["clube"])]
+        if (tp, x["clube"]) in OBS_LINHA:
+            obs_linha[x["clube"]] = OBS_LINHA[(tp, x["clube"])]
+        sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
                     "situacao": sit, "fonte": r["fonte_tabela"] + (" (com o campeão da lista em cima)" if camp else ""),
@@ -756,7 +771,8 @@ def main() -> None:
                          "observacao": "; ".join(obs)})
             usados |= {j["mandante"], j["visitante"]}
             gols_ed += (j["gm"] or 0) + (j["gv"] or 0)
-            for g in j["gols"]:
+            for g in j["gols"]:   # a grafia do mesmo jogador na página (explicacoes.GRAFIAS; OMA1-004)
+                g["jogador"] = GRAFIAS.get((tp, g["clube"], g["jogador"]), g["jogador"])
                 go_l.append(dict(g, partida_id=pid))
                 autores_ed += 1
         for c in r["clf"]:
@@ -766,7 +782,10 @@ def main() -> None:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf" if p["fonte"].startswith("RSSSF") else "wikipedia"].add((p["nome_fonte"], ini))
-        if gols_ed and autores_ed >= 0.95 * gols_ed:
+        # artilheiro: só com os jogos da liga completos (OMA1-003, 30/12/2026: a regra dos 95% olhava só os jogos do
+        # pacote, e 1994/95 saía do desempate do título, o único jogo da edição)
+        completa = bool(r["esperados"]) and r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga")) >= r["esperados"]
+        if gols_ed and autores_ed >= 0.95 * gols_ed and completa:
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:

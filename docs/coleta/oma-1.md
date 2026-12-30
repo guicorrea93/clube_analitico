@@ -218,7 +218,6 @@ transfermarkt e o Soccerway (os mesmos pares e placares em todos).
 - Formato: pontos corridos (só os 2 primeiros, com os jogos e os pontos), com desempate do título.
 - Jogos: RSSSF.
 - a RSSSF só tem os dois primeiros (Sur e Al-Seeb, 58 pontos em 26 jogos) e o desempate do título (Sur 2-1 Al-Seeb, a data do ogol).
-- Artilheiro: Mohamed Khamis (Sur), 1; Yousef Saleh (Sur), 1; Hammoud Khalfan (Al-Seeb), 1.
 
 ### 1995/96
 

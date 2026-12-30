@@ -6,7 +6,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0002,Dhofar,Toufiq Balagha,49,,penalti,RSSSF
 199899-0002,Dhofar,Saif Sultan,66,,normal,RSSSF
 199899-0004,Sohar,Jassem Ibrahim,39,,normal,RSSSF
-199899-0004,Sohar,Dawood Soleyman,85,,normal,RSSSF
+199899-0004,Sohar,Dawood Suleyman,85,,normal,RSSSF
 199899-0004,Fanja,Adel Khalifa,5,,normal,RSSSF
 199899-0005,Al-Nasr de Salalah,Youssouf Saleh,2,,normal,RSSSF
 199899-0005,Sur,Hassan Homtaheel,14,,normal,RSSSF
@@ -64,7 +64,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0035,Al-Ittihad de Salalah,Sharafeddine Ramadan,52,,normal,RSSSF
 199899-0035,Sohar,Shoaib Mohamed,68,,normal,RSSSF
 199899-0035,Sohar,Dawood Suleyman,69,,normal,RSSSF
-199899-0036,Al-Seeb,Younes al-Fahdi,19,,normal,RSSSF
+199899-0036,Al-Seeb,Younes Al-Fahidi,19,,normal,RSSSF
 199899-0036,Al-Seeb,Imad Suleyman,32,,normal,RSSSF
 199899-0036,Al-Seeb,Imad Suleyman,74,,normal,RSSSF
 199899-0036,Al-Seeb,Abdulmonhem Srour,69,,normal,RSSSF
@@ -88,12 +88,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0045,Fanja,Omar al-Alamein,90,,normal,RSSSF
 199899-0046,Sur,Mahfouz Sultan,34,,normal,RSSSF
 199899-0046,Al-Oruba de Sur,Mohamed Rashed,38,,normal,RSSSF
-199899-0047,Sohar,Dawood Sleyman,40,,normal,RSSSF
+199899-0047,Sohar,Dawood Suleyman,40,,normal,RSSSF
 199899-0047,Dhofar,Hilal Hamid,66,,normal,RSSSF
 199899-0047,Dhofar,Hilal Hamid,86,,normal,RSSSF
 199899-0048,Al-Nasr de Salalah,Badr al-Hamran,12,,normal,RSSSF
 199899-0048,Al-Nasr de Salalah,Akram Habrish,86,,normal,RSSSF
-199899-0048,Al-Ittihad de Salalah,Majdi Sha'ban,3,,normal,RSSSF
+199899-0048,Al-Ittihad de Salalah,Majdi Sha'aban,3,,normal,RSSSF
 199899-0048,Al-Ittihad de Salalah,Ahmed Bakhit,56,,normal,RSSSF
 199899-0051,Oman Club,Anwar Saleh,57,,normal,RSSSF
 199899-0051,Oman Club,Anwar Saleh,88,,normal,RSSSF
@@ -121,7 +121,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0006,Muscat,Jaber El-Mas,35,,normal,RSSSF
 199900-0006,Muscat,Jaber El-Mas,51,,normal,RSSSF
 199900-0007,Al-Suwaiq,Khaled Jassem,22,,normal,RSSSF
-199900-0007,Al-Suwaiq,Abdulrsazzaq Khairi,80,,normal,RSSSF
+199900-0007,Al-Suwaiq,Abdulrazzaq Khairi,80,,normal,RSSSF
 199900-0008,Al-Nasr de Salalah,Mohamed Saeed,25,,normal,RSSSF
 199900-0008,Al-Oruba de Sur,Hussein Youssouf,59,,normal,RSSSF
 199900-0008,Al-Oruba de Sur,Mohamed Zayed,70,,normal,RSSSF
@@ -166,12 +166,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0029,Bosher,Samir Massoud,80,,normal,RSSSF
 199900-0029,Bosher,Samir Massoud,89,,penalti,RSSSF
 199900-0030,Muscat,Suleyman Al-Murr,16,,normal,RSSSF
-199900-0031,Al-Oruba de Sur,Ya'aqoub Juma'a,65,,normal,RSSSF
+199900-0031,Al-Oruba de Sur,Yaakoub Juma'a,65,,normal,RSSSF
 199900-0032,Sohar,Jassem Ibrahim,41,,normal,RSSSF
 199900-0032,Al-Suwaiq,Seif Al-Habsi,7,,normal,RSSSF
 199900-0032,Al-Suwaiq,Seif Al-Habsi,17,,normal,RSSSF
 199900-0032,Al-Suwaiq,Yasser Abdullah,55,,normal,RSSSF
-199900-0033,Al-Nasr de Salalah,Hassan Mostaheel,35,,penalti,RSSSF
+199900-0033,Al-Nasr de Salalah,Hassan Mostahil,35,,penalti,RSSSF
 199900-0034,Bosher,Hamad Al-Ma'ashari,12,,normal,RSSSF
 199900-0034,Bosher,Samir Massoud,44,,normal,RSSSF
 199900-0034,Sur,Mohamed Khamis,90,,normal,RSSSF
@@ -188,7 +188,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0037,Al-Seeb,Abdulfattah Srour,77,,normal,RSSSF
 199900-0038,Dhofar,Hani Al-Zabet,52,,normal,RSSSF
 199900-0038,Dhofar,Hani Al-Zabet,67,,normal,RSSSF
-199900-0039,Muscat,JJaber Al-Mas,20,,normal,RSSSF
+199900-0039,Muscat,Jaber El-Mas,20,,normal,RSSSF
 199900-0039,Muscat,Abdulrahman Khamis,78,,normal,RSSSF
 199900-0039,Muscat,Abdulrahman Khamis,87,,normal,RSSSF
 199900-0040,Al-Nasr de Salalah,Hashem Saleh,22,,normal,RSSSF
@@ -210,10 +210,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0045,Sur,Mohamed Mubarak,60,,normal,RSSSF
 199900-0045,Sur,Matar Khalifa,64,,normal,RSSSF
 199900-0045,Sur,Bakari Juma'a,74,,normal,RSSSF
-199900-0045,Muscat,Zafer Dahi,80,,normal,RSSSF
+199900-0045,Muscat,Zafer Al-Dahi,80,,normal,RSSSF
 199900-0046,Fanja,Mohsen Seif,14,,normal,RSSSF
 199900-0046,Fanja,Yasser Mohamed,65,,normal,RSSSF
-199900-0046,Fanja,Hamdan Hmoud,78,,normal,RSSSF
+199900-0046,Fanja,Hamdan Hmood,78,,normal,RSSSF
 199900-0046,Al-Seeb,Hmoud Khalfan,55,,penalti,RSSSF
 199900-0047,Sur,Mahfouz Sultan,57,,normal,RSSSF
 199900-0048,Al-Oruba de Sur,Nasser Zayed,39,,normal,RSSSF
@@ -239,7 +239,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0055,Al-Oruba de Sur,Salem Abdullah,25,,normal,RSSSF
 199900-0055,Al-Oruba de Sur,Juma'a Yaaqoub,85,,normal,RSSSF
 199900-0055,Al-Oruba de Sur,Omar Diouf,78,,penalti,RSSSF
-199900-0055,Al-Seeb,Moussa N'gay,45,,normal,RSSSF
+199900-0055,Al-Seeb,Moussa N'Gay,45,,normal,RSSSF
 199900-0055,Al-Seeb,Hmoud Khalfan,89,,normal,RSSSF
 199900-0056,Al-Nasr de Salalah,Abdulghani Abou-Amira,76,,normal,RSSSF
 199900-0057,Sur,Mohamed Mubarak,54,,normal,RSSSF
@@ -258,7 +258,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0063,Al-Seeb,Abdulmonhem Srour,68,,normal,RSSSF
 199900-0063,Al-Nasr de Salalah,Adel Matar,53,,normal,RSSSF
 199900-0064,Muscat,Abdulrahmen Al-Harassi,38,,normal,RSSSF
-199900-0065,Al-Nasr de Salalah,Aabdulghani Bouamira,40,,normal,RSSSF
+199900-0065,Al-Nasr de Salalah,Abdulghani Abou-Amira,40,,normal,RSSSF
 199900-0065,Al-Nasr de Salalah,Mohamed Ashour,49,,normal,RSSSF
 199900-0065,Al-Nasr de Salalah,Haytham Tabouk,55,,normal,RSSSF
 199900-0065,Sohar,Qassem Ali,55,,normal,RSSSF
@@ -268,8 +268,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0066,Al-Oruba de Sur,Diop,57,,normal,RSSSF
 199900-0067,Al-Seeb,Moussa N'Gay,7,,normal,RSSSF
 199900-0067,Al-Seeb,Moussa N'Gay,48,,normal,RSSSF
-199900-0067,Al-Seeb,Hmood Khlfan,37,,normal,RSSSF
-199900-0067,Al-Seeb,Hmood Khlfan,90,,penalti,RSSSF
+199900-0067,Al-Seeb,Hmoud Khalfan,37,,normal,RSSSF
+199900-0067,Al-Seeb,Hmoud Khalfan,90,,penalti,RSSSF
 199900-0067,Sohar,Dawood Salem,3,,penalti,RSSSF
 199900-0067,Sohar,Dawood Salem,66,,penalti,RSSSF
 199900-0068,Fanja,Salem Saeed,18,,normal,RSSSF
@@ -391,7 +391,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0044,Al-Nasr de Salalah,Hussain A. Muqaibel,38,,normal,RSSSF
 200102-0048,Ahli Sidab,Faysal Khamis,19,,normal,RSSSF
 200102-0048,Ahli Sidab,Saeed Khamis,65,,normal,RSSSF
-200102-0048,Dhofar,Ahmed Farroq,13,,normal,RSSSF
+200102-0048,Dhofar,Ahmed Farooq,13,,normal,RSSSF
 200102-0048,Dhofar,Salah Abdullatif,63,,penalti,RSSSF
 200102-0049,Oman Club,Muneer Ayel,55,,normal,RSSSF
 200102-0050,Al-Oruba de Sur,Hussain Ali,3,,normal,RSSSF
@@ -419,8 +419,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0054,Al-Khaburah,Khaled Hadeeb,89,,normal,RSSSF
 200304-0021,Al-Khaburah,Imad Ali,57,,normal,RSSSF
 200304-0021,Al-Khaburah,Khaled Salem,2,,normal,RSSSF
-200304-0021,Al-Nasr de Salalah,Majdi Shabaa,31,,normal,RSSSF
-200304-0021,Al-Nasr de Salalah,Majdi Shabaa,35,,normal,RSSSF
+200304-0021,Al-Nasr de Salalah,Majdi Shaban,31,,normal,RSSSF
+200304-0021,Al-Nasr de Salalah,Majdi Shaban,35,,normal,RSSSF
 200304-0021,Al-Nasr de Salalah,Walid Sayed,1,,normal,RSSSF
 200304-0024,Al-Suwaiq,Mohammed Amer,46,,normal,RSSSF
 200304-0024,Muscat,Peter John,75,,normal,RSSSF
@@ -515,7 +515,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0023,Sur,Jebrail Augustine,6,,normal,RSSSF
 200405-0024,Dhofar,Amin Rajab,11,,normal,RSSSF
 200405-0024,Dhofar,Seif Sultan,90,,normal,RSSSF
-200405-0025,Al-Nasr de Salalah,Majdi Shaabane,12,,normal,RSSSF
+200405-0025,Al-Nasr de Salalah,Majdi Shaaban,12,,normal,RSSSF
 200405-0025,Al-Nasr de Salalah,Ahmed Ghanem,66,,normal,RSSSF
 200405-0025,Al-Khaburah,Doaij Khalfan Al-Qatiti,77,,normal,RSSSF
 200405-0026,Bahla,Ismail Khamis,13,,penalti,RSSSF
@@ -628,7 +628,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0059,Al-Tali'aa,Abdulaziz Hadid,70,,normal,RSSSF
 200405-0059,Al-Tali'aa,Abdulkhaleq Fayez,89,,normal,RSSSF
 200405-0060,Al-Ittihad de Salalah,Samir Saeed,18,,normal,RSSSF
-200405-0060,Al-Ittihad de Salalah,Mahfouz Ramez,46,,normal,RSSSF
+200405-0060,Al-Ittihad de Salalah,Mahfouz Rames,46,,normal,RSSSF
 200405-0060,Al-Ittihad de Salalah,Zaker Eid,81,,normal,RSSSF
 200405-0060,Al-Khaburah,Ismail Al-Ajami,62,,normal,RSSSF
 200405-0060,Al-Khaburah,Doaij Khalifa,77,,normal,RSSSF
