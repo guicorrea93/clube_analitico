@@ -779,7 +779,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2015-0108,Hantharwady United,Ousmanou,10,,normal,Wikipédia
 2015-0108,Hantharwady United,Aung Myo Thu Ra,45,,normal,Wikipédia
 2015-0108,Manaw Myay,Aung Myint Tun,25,,normal,Wikipédia
-2015-0109,Zeyar Shwe Myay,Naing oo Lwin,58,,normal,Wikipédia
+2015-0109,Zeyar Shwe Myay,Naing Oo Lwin,58,,normal,Wikipédia
 2015-0109,Magwe,Soe Min Naing,59,,penalti,Wikipédia
 2015-0110,Nay Pyi Taw,Akoufoe,25,,normal,Wikipédia
 2015-0110,Zwekapin United,Sai Min Tun,13,,normal,Wikipédia
@@ -1350,7 +1350,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0063,Chin United,Bi Bi,68,,normal,Wikipédia
 2017-0063,Yangon United,Kyaw Ko Ko,12,,normal,Wikipédia
 2017-0063,Yangon United,Kyaw Ko Ko,60,,normal,Wikipédia
-2017-0063,Yangon United,EMeka,20,,normal,Wikipédia
+2017-0063,Yangon United,Emeka,20,,normal,Wikipédia
 2017-0064,Magwe,Cho Tun,85,,normal,Wikipédia
 2017-0064,Chinland,Mark,45,1,normal,Wikipédia
 2017-0064,Chinland,Uzochukwu,62,,normal,Wikipédia
@@ -1362,7 +1362,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0068,Shan United,Yan Naing Oo,32,,normal,Wikipédia
 2017-0068,Shan United,Zin Min Tun,35,,normal,Wikipédia
 2017-0070,Chin United,Suan Lam Mang,49,,normal,Wikipédia
-2017-0070,Chin United,N'gnan,56,,penalti,Wikipédia
+2017-0070,Chin United,N'Gnan,56,,penalti,Wikipédia
 2017-0070,Chin United,Bi Bi,70,,normal,Wikipédia
 2017-0070,Nay Pyi Taw,Takumu,78,,penalti,Wikipédia
 2017-0071,Hantharwady United,Nyi Nyi Aung (2),14,,normal,Wikipédia
@@ -1493,7 +1493,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2017-0121,Chinland,Emmanuel,34,,normal,Wikipédia
 2017-0121,Chinland,Emmanuel,70,,normal,Wikipédia
 2017-0122,Ayeyawady United,Arkar Naing,51,,normal,Wikipédia
-2017-0122,Ayeyawady United,THiha Zaw,69,,normal,Wikipédia
+2017-0122,Ayeyawady United,Thiha Zaw,69,,normal,Wikipédia
 2017-0122,Zwekapin United,Kyaw Htoo,35,,normal,Wikipédia
 2017-0123,Hantharwady United,Marcio Gomez,58,,normal,Wikipédia
 2017-0123,Hantharwady United,Maung Maung Lwin,76,,normal,Wikipédia
@@ -1630,7 +1630,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0046,Ayeyawady United,Patrick Edubat,59,,normal,Wikipédia
 2018-0046,Ayeyawady United,Yan Pai Soe,45,,normal,Wikipédia
 2018-0046,Ayeyawady United,Aye Ko Ko Maung,67,,normal,Wikipédia
-2018-0046,Myawady,Wai yan Oo,54,,normal,Wikipédia
+2018-0046,Myawady,Wai Yan Oo,54,,normal,Wikipédia
 2018-0047,Myawady,Thet Wai Moe,9,,normal,Wikipédia
 2018-0047,Sagaing United,Friday,15,,normal,Wikipédia
 2018-0047,Sagaing United,Thiha Zaw,61,,normal,Wikipédia
@@ -1904,93 +1904,93 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2018-0132,Yangon United,Kyaw Zin Oo,44,,normal,Wikipédia
 2018-0132,Yangon United,Kyaw Zin Oo,61,,normal,Wikipédia
 2018-0132,Yangon United,Soe Min Naing,77,,normal,Wikipédia
-2019-0001,Yangon United,*Sylla Sekou,11,,normal,Wikipédia
-2019-0001,Yangon United,*Sylla Sekou,32,,normal,Wikipédia
+2019-0001,Yangon United,Sylla Sekou,11,,normal,Wikipédia
+2019-0001,Yangon United,Sylla Sekou,32,,normal,Wikipédia
 2019-0001,Yangon United,Kyi Lin,21,,normal,Wikipédia
-2019-0001,Hantharwady United,*Mark Sekyi,90,,normal,Wikipédia
-2019-0002,Sagaing United,*Kyaw Swar Min,28,,normal,Wikipédia
+2019-0001,Hantharwady United,Mark Sekyi,90,,normal,Wikipédia
+2019-0002,Sagaing United,Kyaw Swar Min,28,,normal,Wikipédia
 2019-0002,Sagaing United,Myo Min Phyo,57,,normal,Wikipédia
-2019-0002,Shan United,*Maycon,21,,normal,Wikipédia
-2019-0002,Shan United,*Maycon,80,,penalti,Wikipédia
-2019-0003,Dagon Star United,*Soe Myat Thu,4,,normal,Wikipédia
-2019-0003,Dagon Star United,*Soe Myat Thu,45,1,normal,Wikipédia
+2019-0002,Shan United,Maycon,21,,normal,Wikipédia
+2019-0002,Shan United,Maycon,80,,penalti,Wikipédia
+2019-0003,Dagon Star United,Soe Myat Thu,4,,normal,Wikipédia
+2019-0003,Dagon Star United,Soe Myat Thu,45,1,normal,Wikipédia
 2019-0003,Dagon Star United,Myo Min Zaw,65,,normal,Wikipédia
-2019-0003,Zwekapin United,*Ken,9,,normal,Wikipédia
-2019-0004,Southern Myanmar,*Win Min Htut,59,,normal,Wikipédia
+2019-0003,Zwekapin United,Ken,9,,normal,Wikipédia
+2019-0004,Southern Myanmar,Win Min Htut,59,,normal,Wikipédia
 2019-0004,Southern Myanmar,Htoo Htoo Aung,90,4,normal,Wikipédia
-2019-0005,Yadanarbon,*Myat Kaung Khant,90,1,normal,Wikipédia
-2019-0005,Ayeyawady United,*Zaw Lin,60,,normal,Wikipédia
-2019-0006,Rakhine United,*Samuel,5,,normal,Wikipédia
+2019-0005,Yadanarbon,Myat Kaung Khant,90,1,normal,Wikipédia
+2019-0005,Ayeyawady United,Zaw Lin,60,,normal,Wikipédia
+2019-0006,Rakhine United,Samuel,5,,normal,Wikipédia
 2019-0006,Rakhine United,Kelvin,76,,normal,Wikipédia
-2019-0006,Magwe,*Soe Myat Thu,8,,normal,Wikipédia
+2019-0006,Magwe,Soe Myat Thu,8,,normal,Wikipédia
 2019-0006,Magwe,Zin Min Tun,56,,normal,Wikipédia
-2019-0007,Rakhine United,*Samuel,31,,normal,Wikipédia
+2019-0007,Rakhine United,Samuel,31,,normal,Wikipédia
 2019-0007,Rakhine United,Chan Oo,71,,normal,Wikipédia
 2019-0007,Rakhine United,Ti Nyein Minn,90,,normal,Wikipédia
-2019-0008,Yadanarbon,*Win Naing Tun,13,,normal,Wikipédia
-2019-0008,Yadanarbon,*Win Naing Tun,90,3,normal,Wikipédia
-2019-0008,Shan United,*Maycon,10,,normal,Wikipédia
+2019-0008,Yadanarbon,Win Naing Tun,13,,normal,Wikipédia
+2019-0008,Yadanarbon,Win Naing Tun,90,3,normal,Wikipédia
+2019-0008,Shan United,Maycon,10,,normal,Wikipédia
 2019-0008,Shan United,Htet Phyo Wai,54,,normal,Wikipédia
-2019-0009,Zwekapin United,*Thein Tan,23,,normal,Wikipédia
+2019-0009,Zwekapin United,Thein Tan,23,,normal,Wikipédia
 2019-0009,Zwekapin United,Patrick,29,,normal,Wikipédia
 2019-0009,Zwekapin United,Andersen West,59,,normal,Wikipédia
-2019-0009,Southern Myanmar,*Htoo Htoo Aung,10,,normal,Wikipédia
+2019-0009,Southern Myanmar,Htoo Htoo Aung,10,,normal,Wikipédia
 2019-0009,Southern Myanmar,Kaung Sithu,59,,normal,Wikipédia
-2019-0010,Ayeyawady United,*Yan Pai Soe,20,,normal,Wikipédia
-2019-0010,Ayeyawady United,*Yan Pai Soe,88,,normal,Wikipédia
-2019-0011,Hantharwady United,*Lar Din Maw Yar,54,,normal,Wikipédia
-2019-0012,Yangon United,*Sylla Sekou,21,,normal,Wikipédia
-2019-0012,Yangon United,*Sylla Sekou,44,,normal,Wikipédia
+2019-0010,Ayeyawady United,Yan Pai Soe,20,,normal,Wikipédia
+2019-0010,Ayeyawady United,Yan Pai Soe,88,,normal,Wikipédia
+2019-0011,Hantharwady United,Lar Din Maw Yar,54,,normal,Wikipédia
+2019-0012,Yangon United,Sylla Sekou,21,,normal,Wikipédia
+2019-0012,Yangon United,Sylla Sekou,44,,normal,Wikipédia
 2019-0012,Yangon United,Maung Maung Lwin,22,,normal,Wikipédia
 2019-0012,Yangon United,Kyi Lin,39,,normal,Wikipédia
-2019-0012,Chinland,*Zaw Lin,59,,penalti,Wikipédia
-2019-0013,Dagon Star United,*Zama Salif,74,,normal,Wikipédia
+2019-0012,Chinland,Zaw Lin,59,,penalti,Wikipédia
+2019-0013,Dagon Star United,Zama Salif,74,,normal,Wikipédia
 2019-0013,Dagon Star United,Soe Myat Thu,90,2,normal,Wikipédia
-2019-0013,Shan United,*Gustavo,4,,normal,Wikipédia
+2019-0013,Shan United,Gustavo,4,,normal,Wikipédia
 2019-0013,Shan United,Maycon,49,,normal,Wikipédia
 2019-0013,Shan United,Zin Min Tun,55,,normal,Wikipédia
 2019-0013,Shan United,Suan Lam Mang,60,,normal,Wikipédia
 2019-0013,Shan United,Dway Ko Ko Chit,90,,normal,Wikipédia
-2019-0014,Rakhine United,*Zaw Zaw Naing,59,,normal,Wikipédia
-2019-0014,Zwekapin United,*Patrick,3,,penalti,Wikipédia
-2019-0015,Sagaing United,*Toe Sat Naing,16,,normal,Wikipédia
+2019-0014,Rakhine United,Zaw Zaw Naing,59,,normal,Wikipédia
+2019-0014,Zwekapin United,Patrick,3,,penalti,Wikipédia
+2019-0015,Sagaing United,Toe Sat Naing,16,,normal,Wikipédia
 2019-0015,Sagaing United,Friday,40,,normal,Wikipédia
 2019-0015,Sagaing United,Donald Bissa,49,,normal,Wikipédia
 2019-0015,Sagaing United,Donald Bissa,62,,normal,Wikipédia
 2019-0015,Sagaing United,Donald Bissa,82,,normal,Wikipédia
 2019-0015,Sagaing United,Kyaw Swar Min,56,,normal,Wikipédia
-2019-0016,Chinland,*Emmanuel,4,,normal,Wikipédia
-2019-0016,Ayeyawady United,*Success,15,,normal,Wikipédia
-2019-0017,Hantharwady United,*Frederic Pooda,75,,normal,Wikipédia
-2019-0018,Yadanarbon,*Win Naing Soe,16,,normal,Wikipédia
+2019-0016,Chinland,Emmanuel,4,,normal,Wikipédia
+2019-0016,Ayeyawady United,Success,15,,normal,Wikipédia
+2019-0017,Hantharwady United,Frederic Pooda,75,,normal,Wikipédia
+2019-0018,Yadanarbon,Win Naing Soe,16,,normal,Wikipédia
 2019-0018,Yadanarbon,Hlaing Bo Bo,48,,normal,Wikipédia
 2019-0018,Yadanarbon,Win Naing Tun,58,,normal,Wikipédia
-2019-0018,Yangon United,*Miller,30,,normal,Wikipédia
+2019-0018,Yangon United,Miller,30,,normal,Wikipédia
 2019-0018,Yangon United,Kaung Htet Soe,71,,normal,Wikipédia
 2019-0019,Zwekapin United,Ken Matsumoto,55,,normal,Wikipédia
-2019-0019,Yangon United,*Miller,4,,normal,Wikipédia
-2019-0020,Sagaing United,*Donald Bissa,1,,normal,Wikipédia
+2019-0019,Yangon United,Miller,4,,normal,Wikipédia
+2019-0020,Sagaing United,Donald Bissa,1,,normal,Wikipédia
 2019-0020,Sagaing United,Kyaw Swar Min,21,,normal,Wikipédia
 2019-0020,Sagaing United,Friday,75,,normal,Wikipédia
-2019-0021,Yadanarbon,*Win Naing Tun,67,,normal,Wikipédia
-2019-0022,Dagon Star United,*Aung Khine Tun,24,,normal,Wikipédia
-2019-0022,Ayeyawady United,*Nan Hteik Zaw,16,,normal,Wikipédia
+2019-0021,Yadanarbon,Win Naing Tun,67,,normal,Wikipédia
+2019-0022,Dagon Star United,Aung Khine Tun,24,,normal,Wikipédia
+2019-0022,Ayeyawady United,Nan Hteik Zaw,16,,normal,Wikipédia
 2019-0022,Ayeyawady United,Lwin Moe Aung,54,,normal,Wikipédia
-2019-0023,Hantharwady United,*Micheal,36,,normal,Wikipédia
-2019-0023,Shan United,*Yan Naing Oo,21,,normal,Wikipédia
-2019-0024,Rakhine United,*Aung Thant Zaw,6,,normal,Wikipédia
-2019-0025,Ayeyawady United,*Keith Martu Nah,83,,normal,Wikipédia
-2019-0025,Southern Myanmar,*Phyo Paing Soe,56,,normal,Wikipédia
-2019-0026,Magwe,*Naing Naing Kyaw,65,,normal,Wikipédia
+2019-0023,Hantharwady United,Micheal,36,,normal,Wikipédia
+2019-0023,Shan United,Yan Naing Oo,21,,normal,Wikipédia
+2019-0024,Rakhine United,Aung Thant Zaw,6,,normal,Wikipédia
+2019-0025,Ayeyawady United,Keith Martu Nah,83,,normal,Wikipédia
+2019-0025,Southern Myanmar,Phyo Paing Soe,56,,normal,Wikipédia
+2019-0026,Magwe,Naing Naing Kyaw,65,,normal,Wikipédia
 2019-0026,Magwe,Soe Lwin Lwin,90,1,normal,Wikipédia
-2019-0027,Shan United,*Maycon,43,,normal,Wikipédia
+2019-0027,Shan United,Maycon,43,,normal,Wikipédia
 2019-0027,Shan United,Zin Min Tun,51,,normal,Wikipédia
 2019-0027,Shan United,Suan Lam Mang,57,,normal,Wikipédia
-2019-0028,Yangon United,*Maung Maung Lwin,66,,normal,Wikipédia
-2019-0029,Hantharwady United,*Mark Sekyi,9,,normal,Wikipédia
+2019-0028,Yangon United,Maung Maung Lwin,66,,normal,Wikipédia
+2019-0029,Hantharwady United,Mark Sekyi,9,,normal,Wikipédia
 2019-0029,Hantharwady United,Htet Lin Lin,57,,normal,Wikipédia
-2019-0030,Sagaing United,*Friday,30,,normal,Wikipédia
-2019-0030,Zwekapin United,*Ken Matsumoto,18,,normal,Wikipédia
+2019-0030,Sagaing United,Friday,30,,normal,Wikipédia
+2019-0030,Zwekapin United,Ken Matsumoto,18,,normal,Wikipédia
 2019-0031,Hantharwady United,Aung Myo Thura,43,,normal,Wikipédia
 2019-0032,Yadanarbon,Win Naing Soe,36,,normal,Wikipédia
 2019-0033,Ayeyawady United,Zaw Win,45,1,penalti,Wikipédia
@@ -2686,7 +2686,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0043,Sagaing United,Soe Min Naing,7,,normal,Wikipédia
 2022-0043,Sagaing United,Kyaw Swar Min,21,,normal,Wikipédia
 2022-0044,Yangon United,Kyaw Phyo Wai,8,,normal,Wikipédia
-2022-0044,Yangon United,Valci Júnior,14,,normal,Wikipédia
+2022-0044,Yangon United,Valci Junior,14,,normal,Wikipédia
 2022-0045,Yadanarbon,Thet Naing,4,,normal,Wikipédia
 2022-0045,Yadanarbon,Thet Naing,31,,normal,Wikipédia
 2022-0045,Yadanarbon,Ye Yint Aung,44,,normal,Wikipédia
@@ -2728,9 +2728,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0059,Yangon United,Win Naing Tun,53,,normal,Wikipédia
 2022-0059,Yangon United,Win Naing Tun,89,,normal,Wikipédia
 2022-0059,Yangon United,Win Naing Tun,90,1,normal,Wikipédia
-2022-0059,Yangon United,Valci Júnior,44,,normal,Wikipédia
-2022-0059,Yangon United,Valci Júnior,45,1,normal,Wikipédia
-2022-0059,Yangon United,Valci Júnior,55,,normal,Wikipédia
+2022-0059,Yangon United,Valci Junior,44,,normal,Wikipédia
+2022-0059,Yangon United,Valci Junior,45,1,normal,Wikipédia
+2022-0059,Yangon United,Valci Junior,55,,normal,Wikipédia
 2022-0059,Yangon United,Yan Naing Oo,26,,normal,Wikipédia
 2022-0059,Yangon United,Hein Zayar Lin,72,,normal,Wikipédia
 2022-0060,Ayeyawady United,Kaung Myat Thu,14,,normal,Wikipédia
@@ -3480,7 +3480,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202425-0082,Shan United,Myat Kaung Khant,83,,normal,Wikipédia
 202425-0083,Yangon United,Okkar Naing,45,5,normal,Wikipédia
 202425-0083,Yangon United,Saw Htoo Pwe Moo,48,,normal,Wikipédia
-202425-0083,Yangon United,Wai Lin AUng,81,,normal,Wikipédia
+202425-0083,Yangon United,Wai Lin Aung,81,,normal,Wikipédia
 202425-0083,Thitsar Arman,Naing Win Tun,7,,normal,Wikipédia
 202425-0083,Thitsar Arman,Saw Myo Zaw,61,,normal,Wikipédia
 202425-0084,Dagon Star United,Suam Lam Mang,21,,penalti,Wikipédia
@@ -3557,8 +3557,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202425-0107,Sagaing United,Edubat Patrick,16,,normal,Wikipédia
 202425-0107,Sagaing United,Edubat Patrick,58,,normal,Wikipédia
 202425-0108,Thitsar Arman,Saw Myo Zaw,62,,penalti,Wikipédia
-202425-0109,Myawady,Naing ZIn Htet,28,,normal,Wikipédia
-202425-0109,Myawady,Naing ZIn Htet,90,1,normal,Wikipédia
+202425-0109,Myawady,Naing Zin Htet,28,,normal,Wikipédia
+202425-0109,Myawady,Naing Zin Htet,90,1,normal,Wikipédia
 202425-0109,Myawady,Soe Thet Maung,76,,normal,Wikipédia
 202425-0109,Myawady,Yan Naing Oo,90,5,normal,Wikipédia
 202425-0109,Dagon Port,Myo Sett Paing,38,,normal,Wikipédia
@@ -3604,8 +3604,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202425-0125,Yangon United,Yan Kyaw Htwe,86,,normal,Wikipédia
 202425-0125,Yangon United,Zaw Win Thein,90,3,normal,Wikipédia
 202425-0126,Ayeyawady United,Nan Hteik Zaw,50,,normal,Wikipédia
-202425-0126,Rakhine United,Thet Tun AUng,18,,normal,Wikipédia
-202425-0126,Rakhine United,Thet Tun AUng,90,2,penalti,Wikipédia
+202425-0126,Rakhine United,Thet Tun Aung,18,,normal,Wikipédia
+202425-0126,Rakhine United,Thet Tun Aung,90,2,penalti,Wikipédia
 202425-0127,Yangon United,Yan Naing Oo,9,,normal,Wikipédia
 202425-0127,Yangon United,Yan Naing Oo,43,,normal,Wikipédia
 202425-0127,ISPE,Saw Sae Ka Paw,56,,normal,Wikipédia
@@ -3916,7 +3916,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202526-0086,Dagon Star United,Suan Lam Mang,20,,normal,Wikipédia
 202526-0086,Dagon Star United,Suan Lam Mang,58,,normal,Wikipédia
 202526-0087,Dagon Port,Michel,81,,penalti,Wikipédia
-202526-0087,Hantharwady United,Than Toe AUng,29,,normal,Wikipédia
+202526-0087,Hantharwady United,Than Toe Aung,29,,normal,Wikipédia
 202526-0087,Hantharwady United,Maung Maung Soe,39,,normal,Wikipédia
 202526-0087,Hantharwady United,Maung Maung Soe,77,,normal,Wikipédia
 202526-0087,Hantharwady United,Kaung Khant Kyaw,65,,normal,Wikipédia

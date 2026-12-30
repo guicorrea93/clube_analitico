@@ -213,7 +213,8 @@ def _gols(v: str) -> list[tuple] | None:
         linha = re.sub(r"\[\[[^|\]]*\|(pen\.?|p\.?|o\.g\.?)\]\]", r"\1", linha, flags=re.I)
         if not re.search(r"\{\{\s*(goal|og|pengoal)\s*\|", linha, flags=re.I):
             continue
-        nome = _limpo(re.sub(r"\{\{[^}]*\}\}", "", linha)).strip(" ,;")
+        # (o "*" da lista que abre o campo, "*[[Sylla Sekou]] {{goal|11}}", fica fora do nome)
+        nome = _limpo(re.sub(r"\{\{[^}]*\}\}", "", linha)).strip(" ,;").lstrip("* ").strip(" ,;")
         # o tipo fora do modelo: "{{goal|49}} ([[Penalty kick ...|pen.]])" (2019/20)
         fora = re.search(r"\(\s*(pen|p|o\.?\s?g)\.?\s*\)", nome, flags=re.I)
         tipo_fora = ("contra" if fora.group(1).lower().startswith("o") else "penalti") if fora else None

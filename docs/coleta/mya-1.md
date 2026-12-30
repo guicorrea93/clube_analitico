@@ -284,7 +284,6 @@ da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol, os da m
 - Wikipédia: 132 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 131 placares iguais, 0 diferentes.
 - Diferenças: 2018-03-04 Zwekapin United 3-2 Sagaing United (ogol 1-0); 2018-07-01 Sagaing United 0-1 Zwekapin United (ogol 2-3); tabela RSSSF x Wikipédia, Zwekapin United: 22 11-4-7 30-21 x 22 12-4-6 30-21; tabela RSSSF x Wikipédia, Yadanarbon: 22 9-7-6 47-30 x 22 9-7-6 37-30; tabela RSSSF x Wikipédia, Ayeyawady United: 22 8-5-9 38-45 x 22 8-6-8 38-45; tabela RSSSF x Wikipédia, Rakhine United: 22 8-4-10 34-36 x 22 8-4-10 34-30; tabela RSSSF x Wikipédia, Myawady: 22 0-2-20 12-68 x 22 0-2-20 12-66.
-- Artilheiro: Joseph Mpande (Hantharwady United), 17.
 
 ### 2019
 
@@ -296,7 +295,6 @@ da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol, os da m
 - Wikipédia: 129 placares iguais, 3 diferentes.
 - caixas da Wikipédia: 129 placares iguais, 3 diferentes.
 - Diferenças: 2019-05-12 Southern Myanmar 1-1 Hantharwady United (Wikipédia 0-0); 2019-05-12 Zwekapin United 1-2 Magwe (Wikipédia 1-1); 2019-08-17 Dagon Star United 5-3 Sagaing United (Wikipédia 5-2); 2019-05-12 Southern Myanmar 1-1 Hantharwady United (caixa da Wikipédia 0-0); 2019-05-12 Zwekapin United 1-2 Magwe (caixa da Wikipédia 1-1); 2019-08-17 Dagon Star United 5-3 Sagaing United (caixa da Wikipédia 5-2).
-- Artilheiro: Win Naing Soe (Yadanarbon), 13.
 
 ### 2020
 
@@ -309,7 +307,6 @@ da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol, os da m
 - Wikipédia: 88 placares iguais, 2 diferentes.
 - caixas da Wikipédia: 90 placares iguais, 0 diferentes.
 - Diferenças: 2020-03-08 Hantharwady United 5-0 ISPE (Wikipédia 4-0); 2020-09-19 Rakhine United 1-2 Ayeyawady United (Wikipédia 1-3).
-- Artilheiro: Success (Ayeyawady United), 14.
 
 ### 2022
 

@@ -342,7 +342,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0073,2010,Liga,,15,2010-09-04,,Zwekapin United,Manaw Myay,2,3,,,,,,,RSSSF,myan2010a,,
 2010-0074,2010,Liga,,15,2010-09-05,,Hantharwady United,Magwe,3,2,,,,,,,RSSSF,myan2010a,,
 2010-0075,2010,Liga,,15,2010-09-05,,Zeyar Shwe Myay,Southern Myanmar,2,2,,,,,,,RSSSF,myan2010a,,
-2010-0076,2010,Liga,,16,2010-09-11,,Shan United,Zeyar Shwe Myay,0,1,,,,,,,RSSSF,myan2010a,,
+2010-0076,2010,Liga,,16,2010-09-11,,Shan United,Zeyar Shwe Myay,0,1,,,,,,,RSSSF,myan2010a,,"o Soccerway (M-League 2010) dá o mando trocado (Zeyar Shwe Myay 1-0 Shan United), o que desfaria o par com o Shan United em casa nos dois jogos; fica o mando da RSSSF e do ogol (nos outros 11 pares repetidos de 2010 o Soccerway dá o mesmo mando da lista)"
 2010-0077,2010,Liga,,16,2010-09-11,,Zwekapin United,Yadanarbon,1,7,,,,,,,RSSSF,myan2010a,,
 2010-0078,2010,Liga,,16,2010-09-11,,Yangon United,Hantharwady United,3,1,,,,,,,RSSSF,myan2010a,,
 2010-0079,2010,Liga,,16,2010-09-12,,Southern Myanmar,Ayeyawady United,0,2,,,,,,,RSSSF,myan2010a,,
@@ -1206,7 +1206,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2016-0117,2016,Liga,,20,2016-08-06,,Rakhine United,Chin United,1,1,,,,"Aung San Stadium, Yangon",,,RSSSF,myan2016,,
 2016-0118,2016,Liga,,20,2016-08-07,,Hantharwady United,Zwekapin United,0,0,,,,"Taungoo Stadium, Bago",,,RSSSF,myan2016,,
 2016-0119,2016,Liga,,20,2016-08-07,,City Yangon,Shan United,0,3,,,,"Aung San Stadium, Yangon",,,RSSSF,myan2016,,
-2016-0120,2016,Liga,,21,2016-08-13,,Ayeyawady United,Zeyar Shwe Myay,3,1,,,,,,,RSSSF,myan2016,,
+2016-0120,2016,Liga,,21,2016-08-13,,Ayeyawady United,Zeyar Shwe Myay,3,1,,,,,,,RSSSF,myan2016,,"placar 3-1 da RSSSF, que fecha a tabela, e do Soccerway (M-League 2016, 21ª rodada, ""Ayeyawady 3-1 Zeyar Shwe Myay""); o ogol e a Wikipédia en dão 2-1"
 2016-0121,2016,Liga,,21,2016-08-13,,Yadanarbon,Hantharwady United,3,1,,,,"Bahtoo Stadium, Mandalay",,,RSSSF,myan2016,,
 2016-0122,2016,Liga,,21,2016-08-13,,Zwekapin United,Yangon United,2,3,,,,"Thuwunna Stadium, Yangon",,,RSSSF,myan2016,,
 2016-0123,2016,Liga,,21,2016-08-14,,Chin United,Southern Myanmar,0,0,,,,"Thuwunna Stadium, Yangon",,,RSSSF,myan2016,,

@@ -23,8 +23,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002/03,10,Ministry of Construction,13,3,3,7,13,19,12,,,RSSSF (com o campeão da lista em cima),
 2002/03,11,Ministry of Agriculture and Irrigation,13,3,2,8,23,37,11,,,RSSSF (com o campeão da lista em cima),
 2002/03,12,Ministry of Forestry,13,3,2,8,20,34,11,,,RSSSF (com o campeão da lista em cima),
-2002/03,13,Tatmadaw,13,3,1,9,12,36,10,,rebaixado,RSSSF (com o campeão da lista em cima),
-2002/03,14,Ministry of Electric Power,13,1,0,12,11,42,3,,rebaixado,RSSSF (com o campeão da lista em cima),
+2002/03,13,Tatmadaw,13,3,1,9,12,36,10,,,RSSSF (com o campeão da lista em cima),"a tabela da RSSSF dá ""Relegated"", mas o clube está na Premier League de 2003/04, que passou de 14 para 16 clubes (com o Malikha e o Mining, os 2 primeiros da First Division)"
+2002/03,14,Ministry of Electric Power,13,1,0,12,11,42,3,,,RSSSF (com o campeão da lista em cima),"a tabela da RSSSF dá ""Relegated"", mas o clube está na Premier League de 2003/04, que passou de 14 para 16 clubes (com o Malikha e o Mining, os 2 primeiros da First Division)"
 2003/04,1,Finance and Revenue,15,13,1,1,58,10,40,,campeao,RSSSF (com o campeão da lista em cima),
 2003/04,2,Ministry of Energy,15,11,3,1,34,12,36,,,RSSSF (com o campeão da lista em cima),
 2003/04,3,Ministry of Commerce (Mianmar),15,10,4,1,37,10,34,,,RSSSF (com o campeão da lista em cima),
@@ -149,8 +149,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012,10,Rakhine United,26,7,7,12,40,48,28,,,RSSSF (com o campeão da lista em cima),
 2012,11,Southern Myanmar,26,6,3,17,24,49,21,,,RSSSF (com o campeão da lista em cima),
 2012,12,Zwekapin United,26,5,3,18,16,51,18,,,RSSSF (com o campeão da lista em cima),
-2012,13,Mawyawadi,26,1,5,20,8,74,8,,,RSSSF (com o campeão da lista em cima),
-2012,14,Chin United,26,1,3,22,17,78,6,,,RSSSF (com o campeão da lista em cima),
+2012,13,Mawyawadi,26,1,5,20,8,74,8,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: abaixo da linha de corte da tabela da RSSSF (""-----"" depois do 12º), e o clube está na MNL-2 de 2013 (RSSSF myan2013: ""MNL-2 New Holland League 2013"")"
+2012,14,Chin United,26,1,3,22,17,78,6,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: abaixo da linha de corte da tabela da RSSSF (""-----"" depois do 12º), e o clube está na MNL-2 de 2013 (RSSSF myan2013: ""MNL-2 New Holland League 2013"")"
 2013,1,Yangon United,22,15,4,3,42,20,49,,campeao,RSSSF (com o campeão da lista em cima),
 2013,2,Nay Pyi Taw,22,12,6,4,34,21,42,,,RSSSF (com o campeão da lista em cima),
 2013,3,Zeyar Shwe Myay,22,11,8,3,30,20,41,,,RSSSF (com o campeão da lista em cima),
