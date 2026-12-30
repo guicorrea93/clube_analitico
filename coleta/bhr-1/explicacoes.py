@@ -87,3 +87,49 @@ KOOORA_JOGOS: dict = {
                    "estádio, 10ª rodada (o 1º jogo do par, Manama Club 1-1 Al-Hidd, foi na 1ª)"},
     ],
 }
+
+# 2º parecer da revisão de 30/12/2026 (BHR1-001 a BHR1-004). O leitor só marca a linha com "Relegated"; a repescagem
+# ("Relegation Playoff") e as notas depois da tabela ficam aqui, cada uma com a prova (a página da RSSSF e a temporada
+# seguinte do pacote; a Wikipédia en quando tem o campo "relegated")
+# rebaixado que a linha da tabela não marca: temporada -> {clube: prova}
+REBAIXADO: dict = {
+    "2003/04": {"Al-Hidd": "abaixo da linha cheia da tabela da RSSSF (bah04: \"10.Al-Sahel 18 2 4 12 16-45 10\", a "
+                           "única linha abaixo do \"-----\"; o 9º, Al-Najma, foi à repescagem e ficou: \"Al-Najma remain at "
+                           "1st level\"); fora de 2004/05"},
+    "2004/05": {"Manama Club": "perdeu a repescagem (RSSSF bah05: \"NB: Manama lost playoff against Malikiya\"); fora de "
+                               "2005/06"},
+    "2006/07": {"Malkiya": "perdeu a repescagem (RSSSF bah07: \"Relegation Playoff [May 21] Malikiya 1-2 Manama [aet]\" e "
+                           "\"Malikiya relegated along with Setra\"; Wikipédia en: \"relegated = Sitra, Al-Malkiya\"); fora "
+                           "de 2007/08"},
+    "2008/09": {"Al-Hidd": "perdeu a repescagem (RSSSF bah09: \"Relegation Playoff [May 27] Hala 1-0 Hadd\" e \"NB: Hadd "
+                           "relegated\"); fora de 2009/10"},
+    "2023/24": {"Al-Hidd": "3º do grupo de acesso e rebaixamento (RSSSF bah2024: \"Promotion/Relegation Playoff ... 3.Al-Hadd "
+                           "3 1 0 2 4- 6 3 Relegated\"; Wikipédia en: \"relegated = Busaiteen, Al-Hala, Al-Hidd\"); fora de "
+                           "2024/25"},
+}
+# rebaixado pela tabela e readmitido (sem a marca, com a nota): temporada -> {clube: prova}
+READMITIDO: dict = {
+    "1998/99": {"Al-Najma de Manama": "rebaixamento anulado, a liga cresceu para 12 (RSSSF bah99: \"10.Al-Hilal ... "
+                                      "Relegated\" e \"Later the relegation of Al-Hilal was revoked and Qalali were also "
+                                      "admitted into the first division, extending it to 12 teams\"); joga 1999/00"},
+    "2005/06": {"Bahrain Club": "rebaixamento anulado, a liga cresceu para 12 (RSSSF bah06: \"NB: eventually Bahrain's "
+                                "relegation was annulled and the top level extended to 12 clubs\"); joga 2006/07"},
+}
+# nota na linha da classificação: temporada -> {clube: nota}
+NOTA_LINHA: dict = {
+    "2000/01": {"Qalali": "fora de 2001/02: fundiu-se com o Al-Hidd no Al-Sahel (RSSSF bah02: \"Al-Sahel are an "
+                          "amalgamation of Qalali and Hadd\")"},
+    "2009/10": {"Al-Shabab de Manama": "desistiu de 2010/11 (RSSSF bah2011: \"9.Al-Shabab withdrew, results annulled\")",
+                "Malkiya": "ficou na repescagem (RSSSF bah2010: \"NB: Malikiya remain at 1st level, Setra at 2nd\"), mas desistiu "
+                           "de 2010/11 (RSSSF bah2011: \"10.Malikiya withdrew, results annulled\")"},
+}
+# o mando do Soccerway nos jogos da RSSSF em que o par tem o mesmo mandante nos dois jogos (BHR1-004; cópia da página em
+# data/cache/sw-bhr-1/<temporada>.html): (temporada, data, mandante, visitante na RSSSF) -> motivo
+_SW = "o Soccerway dá o {} em casa no mesmo dia e com o mesmo resultado; a RSSSF (e o ogol) põem o {} em casa nos dois jogos do par"
+MANDO_SW: dict = {
+    ("2014/15", "2015-02-07", "Busaiteen", "Al-Hala"): _SW.format("Al-Hala", "Busaiteen"),
+    ("2015/16", "2016-04-23", "Manama Club", "Al-Ahli de Manama"): _SW.format("Al-Ahli de Manama", "Manama Club"),
+    ("2015/16", "2015-10-27", "Al-Riffa", "East Riffa"): _SW.format("East Riffa", "Al-Riffa"),
+    ("2022/23", "2023-04-27", "Al-Ahli de Manama", "Al-Shabab de Manama"): _SW.format("Al-Shabab de Manama", "Al-Ahli de Manama"),
+    ("2022/23", "2023-04-19", "Bahrain Club", "Al-Muharraq"): _SW.format("Al-Muharraq", "Bahrain Club"),
+}

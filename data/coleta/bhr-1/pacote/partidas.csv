@@ -1674,7 +1674,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201415-0046,2014/15,Liga,,10,2015-02-06,,Al-Shabab de Manama,Al-Hidd,0,1,,,,,,,RSSSF,bah2015,,
 201415-0047,2014/15,Liga,,10,2015-02-06,,Bahrain Club,Al-Riffa,0,1,,,,,,,RSSSF,bah2015,,
 201415-0048,2014/15,Liga,,10,2015-02-07,,Malkiya,Al-Muharraq,1,1,,,,,,,RSSSF,bah2015,,
-201415-0049,2014/15,Liga,,10,2015-02-07,,Busaiteen,Al-Hala,0,0,,,,,,,RSSSF,bah2015,,
+201415-0049,2014/15,Liga,,10,2015-02-07,,Al-Hala,Busaiteen,0,0,,,,,,,RSSSF,bah2015,,mando do Soccerway (o Soccerway dá o Al-Hala em casa no mesmo dia e com o mesmo resultado; a RSSSF (e o ogol) põem o Busaiteen em casa nos dois jogos do par)
 201415-0050,2014/15,Liga,,10,2015-02-08,,East Riffa,Manama Club,2,1,,,,,,,RSSSF,bah2015,,
 201415-0051,2014/15,Liga,,11,2015-02-12,,Malkiya,Manama Club,2,5,,,,,,,RSSSF,bah2015,,
 201415-0052,2014/15,Liga,,11,2015-02-12,,Al-Hala,Al-Hidd,2,0,,,,,,,RSSSF,bah2015,,
@@ -1719,7 +1719,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201516-0001,2015/16,Liga,,1,2015-10-26,,Manama Club,Al-Ahli de Manama,0,3,,,,,,,RSSSF,bah2016,,
 201516-0002,2015/16,Liga,,1,2015-10-26,,Al-Hidd,Al-Hala,0,0,,,,,,,RSSSF,bah2016,,
 201516-0003,2015/16,Liga,,1,2015-10-26,,Busaiteen,Sitra,2,1,,,,,,,RSSSF,bah2016,,
-201516-0004,2015/16,Liga,,1,2015-10-27,,Al-Riffa,East Riffa,1,0,,,,,,,RSSSF,bah2016,,
+201516-0004,2015/16,Liga,,1,2015-10-27,,East Riffa,Al-Riffa,0,1,,,,,,,RSSSF,bah2016,,mando do Soccerway (o Soccerway dá o East Riffa em casa no mesmo dia e com o mesmo resultado; a RSSSF (e o ogol) põem o Al-Riffa em casa nos dois jogos do par)
 201516-0005,2015/16,Liga,,1,2015-10-27,,Al-Muharraq,Malkiya,4,0,,,,,,,RSSSF,bah2016,,
 201516-0006,2015/16,Liga,,2,2015-10-30,,Al-Hala,Busaiteen,0,0,,,,,,,RSSSF,bah2016,,
 201516-0007,2015/16,Liga,,2,2015-10-30,,Sitra,Al-Ahli de Manama,2,0,,,,,,,RSSSF,bah2016,,
@@ -1793,7 +1793,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201516-0075,2015/16,Liga,,16,2016-04-22,,Malkiya,Busaiteen,1,0,,,,,,,RSSSF,bah2016,,
 201516-0076,2015/16,Liga,,16,2016-04-22,,Al-Muharraq,Al-Hala,3,0,,,,,,,RSSSF,bah2016,,
 201516-0077,2015/16,Liga,,16,2016-04-23,,Al-Riffa,East Riffa,0,2,,,,,,,RSSSF,bah2016,,
-201516-0078,2015/16,Liga,,16,2016-04-23,,Manama Club,Al-Ahli de Manama,0,0,,,,,,,RSSSF,bah2016,,
+201516-0078,2015/16,Liga,,16,2016-04-23,,Al-Ahli de Manama,Manama Club,0,0,,,,,,,RSSSF,bah2016,,mando do Soccerway (o Soccerway dá o Al-Ahli de Manama em casa no mesmo dia e com o mesmo resultado; a RSSSF (e o ogol) põem o Manama Club em casa nos dois jogos do par)
 201516-0079,2015/16,Liga,,12,2016-05-02,,Busaiteen,Al-Riffa,1,0,,,,,,,RSSSF,bah2016,,
 201516-0080,2015/16,Liga,,12,2016-05-02,,Manama Club,Al-Muharraq,2,0,,,,,,,RSSSF,bah2016,,
 201516-0081,2015/16,Liga,,17,2016-05-06,,Al-Hidd,Busaiteen,5,0,,,,,,,RSSSF,bah2016,,
@@ -2458,13 +2458,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202223-0110,2022/23,Liga,,19,2023-04-15,,Budaiya,Al-Hidd,0,1,,,,,,,RSSSF,bah2023,,
 202223-0111,2022/23,Liga,,19,2023-04-16,,Al-Hala,Sitra,2,3,,,,,,,RSSSF,bah2023,,
 202223-0112,2022/23,Liga,,19,2023-04-16,,Al-Khaldiya,Al-Riffa,3,2,,,,,,,RSSSF,bah2023,,
-202223-0113,2022/23,Liga,,17,2023-04-19,,Bahrain Club,Al-Muharraq,0,0,,,,,,,RSSSF,bah2023,,
+202223-0113,2022/23,Liga,,17,2023-04-19,,Al-Muharraq,Bahrain Club,0,0,,,,,,,RSSSF,bah2023,,mando do Soccerway (o Soccerway dá o Al-Muharraq em casa no mesmo dia e com o mesmo resultado; a RSSSF (e o ogol) põem o Bahrain Club em casa nos dois jogos do par)
 202223-0114,2022/23,Liga,,17,2023-04-19,,Manama Club,Budaiya,4,1,,,,,,,RSSSF,bah2023,,
 202223-0115,2022/23,Liga,,20,2023-04-25,,Al-Muharraq,Manama Club,1,1,,,,,,,RSSSF,bah2023,,
 202223-0116,2022/23,Liga,,20,2023-04-25,,Sitra,Budaiya,3,1,,,,,,,RSSSF,bah2023,,
 202223-0117,2022/23,Liga,,20,2023-04-26,,Al-Hala,Al-Khaldiya,1,2,,,,,,,RSSSF,bah2023,,
 202223-0118,2022/23,Liga,,20,2023-04-26,,East Riffa,Al-Riffa,0,1,,,,,,,RSSSF,bah2023,,
-202223-0119,2022/23,Liga,,20,2023-04-27,,Al-Ahli de Manama,Al-Shabab de Manama,0,0,,,,,,,RSSSF,bah2023,,
+202223-0119,2022/23,Liga,,20,2023-04-27,,Al-Shabab de Manama,Al-Ahli de Manama,0,0,,,,,,,RSSSF,bah2023,,mando do Soccerway (o Soccerway dá o Al-Shabab de Manama em casa no mesmo dia e com o mesmo resultado; a RSSSF (e o ogol) põem o Al-Ahli de Manama em casa nos dois jogos do par)
 202223-0120,2022/23,Liga,,20,2023-04-27,,Bahrain Club,Al-Hidd,1,4,,,,,,,RSSSF,bah2023,,
 202223-0121,2022/23,Liga,,21,2023-05-03,,Budaiya,Al-Khaldiya,0,6,,,,,,,RSSSF,bah2023,,mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)
 202223-0122,2022/23,Liga,,21,2023-05-03,,Al-Hidd,Al-Shabab de Manama,2,2,,,,,,,RSSSF,bah2023,,

@@ -12,7 +12,12 @@
   na RSSSF, os do ogol (2025/26, conferidos com a matriz de resultados da Wikipédia), os da matriz da Wikipédia (2011/12,
   com a data e 2 jogos do Soccerway e 2 jogos do kooora) ou os do Soccerway (2010/11; soccerway.py, pendências de fonte
   de 26/12/2026).
-- Classificação: a tabela final da RSSSF, com o campeão em cima.
+- Classificação: a tabela final da RSSSF, com o campeão em cima. Rebaixado: a marca "Relegated" da linha e os de
+  explicacoes.REBAIXADO (o perdedor da repescagem e o abaixo da linha cheia, com a prova); sem a marca os readmitidos de
+  explicacoes.READMITIDO (rebaixamento anulado); notas de saída em explicacoes.NOTA_LINHA (2º parecer da revisão,
+  30/12/2026). Conferido com a temporada seguinte do pacote.
+- Mando: explicacoes.MANDO_SW, o do Soccerway nos 5 jogos da RSSSF cujo par tinha o mesmo mandante nos dois jogos
+  (BHR1-004).
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
 
@@ -35,8 +40,8 @@ import parte2  # noqa: E402
 import soccerway as SW  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_bhr import CLUBES, clube  # noqa: E402
-from explicacoes import (AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, KOOORA_JOGOS, SW_FORA, SW_PLACAR,  # noqa: E402
-                         TABELA_RSSSF, VICE)
+from explicacoes import (AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, KOOORA_JOGOS, MANDO_SW, NOTA_LINHA,  # noqa: E402
+                         READMITIDO, REBAIXADO, SW_FORA, SW_PLACAR, TABELA_RSSSF, VICE)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -292,6 +297,11 @@ def edicao(of: dict) -> dict:
         r["formato"] = formato(tp, r)
         return r
     rj = F.rsssf_jogos(tp) if tp not in SEM_JOGOS_RSSSF else []
+    for j in rj:   # o mando do Soccerway (explicacoes.MANDO_SW, BHR1-004)
+        motivo = MANDO_SW.get((tp, j["data"], j["mandante"], j["visitante"]))
+        if motivo:
+            j.update(mandante=j["visitante"], visitante=j["mandante"], gm=j["gv"], gv=j["gm"])
+            j["obs"].append(f"mando do Soccerway ({motivo})")
     extra = [j for j in rj if j["fase"] != "Liga"]
     rj = [j for j in rj if j["fase"] == "Liga"]
     og = F.ogol(tp)
@@ -678,6 +688,14 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             obs_linha[x["clube"]] = "participante (a RSSSF só tem a lista dos clubes)"
         elif x.get("pos") is None and r["fonte_tabela"] == "RSSSF":   # "-.": excluído no meio da temporada
             obs_linha[x["clube"]] = "excluído no meio da temporada (RSSSF: sem posição)"
+        if x["clube"] in REBAIXADO.get(tp, {}):
+            caiu = True
+            obs_linha[x["clube"]] = "rebaixado: " + REBAIXADO[tp][x["clube"]]
+        if x["clube"] in READMITIDO.get(tp, {}):
+            caiu = False
+            obs_linha[x["clube"]] = READMITIDO[tp][x["clube"]]
+        if x["clube"] in NOTA_LINHA.get(tp, {}):
+            obs_linha[x["clube"]] = "; ".join(o for o in (obs_linha.get(x["clube"]), NOTA_LINHA[tp][x["clube"]]) if o)
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if caiu else ""
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
@@ -814,7 +832,8 @@ def main() -> None:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "wikipedia"].add((p["nome_fonte"], ini))
-        if gols_ed and autores_ed >= 0.95 * gols_ed:
+        n_liga_ed = sum(1 for j in jogos if j["fase"] == "Liga")
+        if gols_ed and autores_ed >= 0.95 * gols_ed and r["esperados"] and n_liga_ed >= r["esperados"]:   # temporada completa
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:
