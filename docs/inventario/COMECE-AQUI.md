@@ -313,9 +313,9 @@ revisões (workflow com uma frente por região; decisões em `abertas-decisoes.m
 das dúvidas abertas"); onde a fonte não apareceu, valeu a recomendação anterior, com a nota "sem fonte ..., decidido em
 30/12/2026" na observação.
 
-**Próximo passo:** nenhum. Se o Guilherme quiser, conferir as decisões que tomei sozinho (escopo da CAF: Zanzibar dentro;
-Reunião, Mayotte e Somalilândia fora; as ligas do apartheid; a IFA Shield e a Rovers Cup na Índia; a Copa Salta, que é do
-governo da província).
+**Próximo passo:** nenhum. As decisões que tomei sozinho (escopo da CAF: Zanzibar dentro; Reunião, Mayotte e
+Somalilândia fora; as ligas do apartheid; a IFA Shield e a Rovers Cup na Índia; a Copa Salta, que é do governo da
+província) foram aprovadas pelo Guilherme em 30/12/2026 ("pode manter suas decisões").
 
 **Etapa 6 (CAF) FECHADA em 30/12/2026.** Os 54 países, Zanzibar e as continentais, em 3 blocos com revisão: 912
 competições e 5 partes (página `inventario-caf.html`, 2,5 MB).
