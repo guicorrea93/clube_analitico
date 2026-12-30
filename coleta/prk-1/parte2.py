@@ -8,8 +8,8 @@ importar.edicao):
 - 2011: o quadrangular final dos 4 primeiros, em novembro (RSSSF nkor2011 e Wikipédia, a mesma tabela, sem os jogos).
 - 2012: o 12º Festival Esportivo do Povo, em outubro (só a Wikipédia): Primeira fase em dois grupos (tabelas e jogos
   dos resultados conhecidos, sem as datas), semifinais, 3º lugar e final (com os autores dos gols). Classificação: os
-  quatro do mata-mata e depois os outros pela posição no grupo (e pelos pontos entre os de mesma posição), com os
-  números das tabelas dos grupos (os jogos do mata-mata não entram nos números, como no kuw-1).
+  quatro do mata-mata e depois os outros pelos pontos, o saldo e os gols pró por jogo (grupos de 8 e de 9; D-263 e
+  D-247, 30/12/2026: a posição no grupo não vem antes dos pontos), com os números das tabelas dos grupos (os jogos do mata-mata não entram nos números, como no kuw-1).
 """
 from __future__ import annotations
 
@@ -136,11 +136,16 @@ def edicao(of: dict, imp) -> dict:
                    "gc": x["gols_contra"]} for c, x in calc.items()}
         topo = [(of["campeao"], "campeão"), (of["vice"], "vice"), (of["terceiro"], "3º lugar"),
                 ("Maebong", "4º lugar")]
-        fonte = ("Wikipédia (os resultados conhecidos da primeira fase; a ordem pelo mata-mata e pela posição na tabela "
-                 "do grupo)")
+        fonte = ("Wikipédia (os resultados conhecidos da primeira fase; a ordem pelo mata-mata e, entre os eliminados na "
+                 "primeira fase, pelos pontos por jogo)")
         clf = [_linha(k, c, num[c], sit="campeao" if k == 1 else "", fonte=fonte, obs=o) for k, (c, o) in enumerate(topo, 1)]
+        # D-263/D-247 (30/12/2026): os eliminados na primeira fase pelos pontos, o saldo e os gols pró por jogo (os grupos
+        # têm 8 e 9 clubes), sem a posição no grupo antes dos pontos (a opção C, recusada); a posição só no empate
+        tam = {len(tab) for tab in tabs.values()}
+        pj = (lambda v, c: v / num[c]["jogos"] if num[c]["jogos"] else v) if len(tam) > 1 else (lambda v, c: v)
         resto = sorted((x for x in grupo_de if x not in {c for c, _ in topo}),
-                       key=lambda c: (grupo_de[c][1]["pos"], -(3 * num[c]["v"] + num[c]["e"]), -(num[c]["gp"] - num[c]["gc"])))
+                       key=lambda c: (-pj(3 * num[c]["v"] + num[c]["e"], c), -pj(num[c]["gp"] - num[c]["gc"], c),
+                                      -pj(num[c]["gp"], c), grupo_de[c][1]["pos"]))
         for c in resto:
             g, x = grupo_de[c]
             clf.append(_linha(len(clf) + 1, c, num[c], fonte=fonte, obs=f"primeira fase, {x['pos']}º no grupo {g}"))

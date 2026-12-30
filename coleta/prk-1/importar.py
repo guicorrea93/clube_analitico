@@ -19,6 +19,8 @@
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
   contra a matriz da Wikipédia (2017/18) e as caixas de jogo (2013); o campeão da lista contra o da Wikipédia e o do
   ogol (o ogol não tem jogos desta liga: todas as edições são "só o campeão").
+- Bloco de regras comuns (30/12/2026): D-228 no formato comum ("data entre ... (a página dá só o intervalo)", 2017/18
+  e 2018/19); D-246 (o dia com "?" fica, 2018/19); a ordem de 2012 pelos pontos por jogo (D-263, D-247; parte2.py).
 
 Uso: python coleta/prk-1/importar.py
 """

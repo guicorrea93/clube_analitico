@@ -115,7 +115,7 @@ NOTAS: dict = {
             "campeão e o Hwaebul vice, pela Wikipédia e pelo ogol (a lista da RSSSF não a tem)",
     "2017/18": "primeira DPRK Premier League, em ida e volta, de dezembro de 2017 a outubro de 2018. Jogos: os da RSSSF "
                "(as datas da página são os dois dias do fim de semana, \"[Dec 2,3]\", ou um intervalo, \"[Sep 1-16]\": "
-               "ficam na observação); o mando dos jogos que a lista da RSSSF dá com o mesmo clube em casa nos dois "
+               "o jogo fica sem a data, com \"data entre ...\" na observação);o mando dos jogos que a lista da RSSSF dá com o mesmo clube em casa nos dois "
                "turnos, e os jogos que ela não tem, pela matriz de resultados da Wikipédia (completa, sem as datas)",
     "2018/19": "152 dos 156 jogos (\"remaining matches apparently not played due to irrelevance\"); a RSSSF diz que o "
                "Kigwancha \"reportedly finished runners-up although published results suggest they cannot have "

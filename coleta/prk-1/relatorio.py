@@ -63,8 +63,9 @@ campeão de 1989 (mesmo nome em coreano, 자동차, e mesma cidade, Chongjin; co
 (também militares) ficam separados do April 25.
 
 **Regras:** placar da RSSSF; jogos sem placar ("-", "bt", "probably won") ficam de fora, contados na observação da
-edição. Data: só quando a página dá um dia; os dois dias do fim de semana ("[Dec 2,3]"), os intervalos ("[Sep 1-16]")
-e as datas com "?" ficam na observação do jogo. Em 2017/18 o mando dos jogos que a lista da RSSSF dá com o mesmo clube
+edição. Data: só quando a página dá um dia; os dois dias do fim de semana ("[Dec 2,3]") e os intervalos ("[Sep 1-16]")
+ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação (D-228); o dia com "?" ("[Mar 20?]") fica,
+com "data incerta (a página: 20/03?)" (D-246; sem data se põe um clube com 2 jogos no mesmo dia). Em 2017/18 o mando dos jogos que a lista da RSSSF dá com o mesmo clube
 em casa nos dois turnos e os 10 jogos que ela não tem saem da matriz de resultados da Wikipédia. Autores dos gols: as
 caixas de jogo da Wikipédia (2012 e 2013), só quando estão todos (os incompletos ficam em `gols_texto`). Classificação:
 a tabela da RSSSF, com o pódio da lista de campeões em cima; nas edições só com o pódio, o pódio sem números (menos o

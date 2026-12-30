@@ -56,6 +56,18 @@ def rsssf_jogos(tp: str) -> list[dict]:
         x["nota"] = nota
         x["linha"] = j["linha"]
         saida.append(x)
+    # D-246 (30/12/2026): o dia com "?" que põe um clube com 2 jogos no mesmo dia fica sem a data, com a nota
+    dias: dict = {}
+    for x in saida:
+        if x["data"]:
+            for c in (x["mandante"], x["visitante"]):
+                dias.setdefault((x["data"], c), []).append(x)
+    for x in saida:
+        if x["data"] and any(o.startswith("data incerta") for o in x["obs"]):
+            dobra = [c for c in (x["mandante"], x["visitante"]) if len(dias[(x["data"], c)]) > 1]
+            if dobra:
+                x["obs"].append(f"sem a data: o dia da página põe o {dobra[0]} com 2 jogos no mesmo dia")
+                x["data"] = None
     return saida
 
 

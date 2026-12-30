@@ -46,8 +46,9 @@ campeão de 1989 (mesmo nome em coreano, 자동차, e mesma cidade, Chongjin; co
 (também militares) ficam separados do April 25.
 
 **Regras:** placar da RSSSF; jogos sem placar ("-", "bt", "probably won") ficam de fora, contados na observação da
-edição. Data: só quando a página dá um dia; os dois dias do fim de semana ("[Dec 2,3]"), os intervalos ("[Sep 1-16]")
-e as datas com "?" ficam na observação do jogo. Em 2017/18 o mando dos jogos que a lista da RSSSF dá com o mesmo clube
+edição. Data: só quando a página dá um dia; os dois dias do fim de semana ("[Dec 2,3]") e os intervalos ("[Sep 1-16]")
+ficam sem data, com "data entre ... (a página dá só o intervalo)" na observação (D-228); o dia com "?" ("[Mar 20?]") fica,
+com "data incerta (a página: 20/03?)" (D-246; sem data se põe um clube com 2 jogos no mesmo dia). Em 2017/18 o mando dos jogos que a lista da RSSSF dá com o mesmo clube
 em casa nos dois turnos e os 10 jogos que ela não tem saem da matriz de resultados da Wikipédia. Autores dos gols: as
 caixas de jogo da Wikipédia (2012 e 2013), só quando estão todos (os incompletos ficam em `gols_texto`). Classificação:
 a tabela da RSSSF, com o pódio da lista de campeões em cima; nas edições só com o pódio, o pódio sem números (menos o
@@ -336,7 +337,7 @@ contra a matriz da Wikipédia (2017/18) e as caixas de jogo (2013); o campeão d
 
 - Formato: pontos corridos, 13 clubes.
 - Jogos: RSSSF e Wikipédia (matriz de resultados).
-- primeira DPRK Premier League, em ida e volta, de dezembro de 2017 a outubro de 2018. Jogos: os da RSSSF (as datas da página são os dois dias do fim de semana, "[Dec 2,3]", ou um intervalo, "[Sep 1-16]": ficam na observação); o mando dos jogos que a lista da RSSSF dá com o mesmo clube em casa nos dois turnos, e os jogos que ela não tem, pela matriz de resultados da Wikipédia (completa, sem as datas).
+- primeira DPRK Premier League, em ida e volta, de dezembro de 2017 a outubro de 2018. Jogos: os da RSSSF (as datas da página são os dois dias do fim de semana, "[Dec 2,3]", ou um intervalo, "[Sep 1-16]": o jogo fica sem a data, com "data entre ..." na observação);o mando dos jogos que a lista da RSSSF dá com o mesmo clube em casa nos dois turnos, e os jogos que ela não tem, pela matriz de resultados da Wikipédia (completa, sem as datas).
 - Ryomyong 3-0 Wolmido: a RSSSF põe o jogo na "Round 25 [Jul 15 - apparently reported erroneously]"; o Ryomyong x Wolmido em casa é o 2-0 de setembro/outubro (a matriz de resultados da Wikipédia também dá 2-0; o Wolmido x Ryomyong foi o 1-2 da 12ª rodada): fica de fora.
 - 15 jogo(s) com o mando pela matriz de resultados da Wikipédia; 10 jogo(s) que a RSSSF não tem, pela matriz (sem a data).
 - 9 jogo(s) da página sem placar ("-": adiados, não jogados ou jogados depois com a data nova) não entram.

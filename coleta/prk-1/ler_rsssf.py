@@ -15,10 +15,10 @@ Hwaebul Cup, Republic Championship...). Só o trecho da liga é lido (TRECHO: co
   "pontos", "obs"} (o que a página não dá fica None);
 - anos(tp): (ano de início, ano de fim) da temporada ("2017/18" -> (2017, 2018); "2013" -> (2013, 2013)).
 
-As datas: "[Dec 2]" é um dia; "[Dec 2,3]", "[Jun 30, Jul 1]" e "[Jun 26,30]" são dois dias (o jogo fica sem a data, com
-os dois dias na observação); "[Mar 11-15]", "[Sep 1-16]" e "[Sep 18-Oct 7]" são intervalos (idem); "[Mar 20?]" e
-"[May 26?]" são datas duvidosas (sem a data, com a data provável na observação); "[tba]", "[date?]", "[dates?]",
-"[Oct ?]" e "[not played]", sem data. O ano: de 2017/18 em diante a temporada vai de dezembro a outubro (dezembro no
+As datas: "[Dec 2]" é um dia; "[Dec 2,3]", "[Jun 30, Jul 1]" e "[Jun 26,30]" são dois dias e "[Mar 11-15]", "[Sep 1-16]"
+e "[Sep 18-Oct 7]" são intervalos (D-228: o jogo fica sem a data, com "data entre ... (a página dá só o intervalo)");
+"[Mar 20?]" e "[May 26?]" são datas duvidosas (D-246: o dia fica, com "data incerta (a página: 20/03?)"); "[tba]",
+"[date?]", "[dates?]", "[Oct ?]" e "[not played]", sem data. O ano: de 2017/18 em diante a temporada vai de dezembro a outubro (dezembro no
 ano de início, o resto no de fim).
 
 Uso: python coleta/prk-1/ler_rsssf.py <temporada>
@@ -108,8 +108,18 @@ def _br(d: date) -> str:
     return f"{d.day}/{d.month:02d}/{d.year}"
 
 
+def _entre(a: date, b: date) -> str:
+    """A nota da D-228 (25/12/2026), no formato comum: "data entre 2 e 3/12 (a página dá só o intervalo)"; "30/06 e
+    01/07" quando o mês muda."""
+    dias = f"{a.day} e {b.day}/{b.month:02d}" if a.month == b.month else f"{a.day:02d}/{a.month:02d} e {b.day:02d}/{b.month:02d}"
+    return f"data entre {dias} (a página dá só o intervalo)"
+
+
 def _cabecalho(tp: str, s: str) -> tuple[str | None, str]:
-    """A data do colchete: (data ISO, observação)."""
+    """A data do colchete: (data ISO, observação). D-246 (30/12/2026): o dia com "?" ("[Mar 20?]") fica, com "data
+    incerta (a página: 20/03?)" (fontes.rsssf_jogos tira a data se ela põe um clube com 2 jogos no mesmo dia). D-228
+    (25/12/2026): os dois dias da rodada ("[Dec 2,3]", "[Jun 26,30]") e o intervalo ("[Sep 1-16]", "[Mar 16-18?]") ficam
+    sem a data, com "data entre ... (a página dá só o intervalo)"."""
     s = s.strip().strip("[]").strip()
     sl = s.lower()
     m = re.fullmatch(r"([a-z]{3})\s+(\d{1,2})", sl)
@@ -117,17 +127,18 @@ def _cabecalho(tp: str, s: str) -> tuple[str | None, str]:
         return _dia(tp, MESES[m.group(1)], int(m.group(2))).isoformat(), ""
     m = re.fullmatch(r"([a-z]{3})\s+(\d{1,2})\?", sl)
     if m and m.group(1) in MESES:
-        return None, f"data provável {_br(_dia(tp, MESES[m.group(1)], int(m.group(2))))} (RSSSF: \"[{s}]\")"
+        d = _dia(tp, MESES[m.group(1)], int(m.group(2)))
+        return d.isoformat(), f"data incerta (a página: {d.day:02d}/{d.month:02d}?)"
     m = re.fullmatch(r"([a-z]{3})\s+(\d{1,2})\s*,\s*(?:([a-z]{3})\s+)?(\d{1,2})", sl)
     if m and m.group(1) in MESES:
         a = _dia(tp, MESES[m.group(1)], int(m.group(2)))
         b = _dia(tp, MESES[m.group(3) or m.group(1)], int(m.group(4)))
-        return None, f"jogado em {_br(a)} ou {_br(b)} (a RSSSF dá os dois dias da rodada, \"[{s}]\")"
-    m = re.fullmatch(r"([a-z]{3})\s+(\d{1,2})\s*-\s*(?:([a-z]{3})\s+)?(\d{1,2})\??", sl)
+        return None, _entre(a, b)
+    m = re.fullmatch(r"([a-z]{3})\s+(\d{1,2})\s*-\s*(?:([a-z]{3})\s+)?(\d{1,2})(\??)", sl)
     if m and m.group(1) in MESES:
         a = _dia(tp, MESES[m.group(1)], int(m.group(2)))
         b = _dia(tp, MESES[m.group(3) or m.group(1)], int(m.group(4)))
-        return None, f"jogado entre {_br(a)} e {_br(b)} (a RSSSF dá só o intervalo, \"[{s}]\")"
+        return None, _entre(a, b) + (f"; data incerta (a página: \"[{s}]\")" if m.group(5) else "")
     return None, f"sem data (RSSSF: \"[{s}]\")"
 
 
