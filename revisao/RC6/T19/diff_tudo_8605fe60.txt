@@ -1,0 +1,6 @@
+nzl-1	ESC +0 -0 ~0 (antes 48, depois 48; clubes 106)	resto:{'ARTCOB/*': 10, 'CJV/*/*': 530, 'CUR/clubes/uma_vez': 1, 'CUR/edicoes/estreantes/ano': 1, 'CUR/edicoes/estreantes/g': 1, 'CUR/edicoes/estreantes/j': 1, 'CUR/edicoes/estreantes/n': 1, 'CUR/edicoes/formatos/*/*': 1, 'CUR/edicoes/por_ed': 1, 'CUR/jogos/confrontos/*/va': 1, 'CUR/jogos/freguesia/min': 1, 'CUR/jogos/mando/*': 3, 'CUR/jogos/n': 1, 'CUR/jogos/placar/*/*': 33, 'ED': 1, 'EDP': 1, 'EDS': 1, 'PART/*': 30, 'PART/*/*/*': 50, 'TX/cartoes': 1, 'TX/gl-info': 1, 'TX/jv-info': 1, 'TX/pt-info': 1, 'VIT/': 1}
+nzl-2	ESC +0 -0 ~0 (antes 35, depois 35; clubes 16)	resto:{'EDS/*/mv/*/*': 44}
+nzl-copa	ESC +0 -0 ~0 (antes 46, depois 46; clubes 659)	resto:{'CUR/campeoes/uf/*/*': 2, 'EDS/*/mv/*/*': 96}
+
+caminhos (nº de competições): {'ARTCOB/*': 1, 'CJV/*/*': 1, 'CUR/clubes/uma_vez': 1, 'CUR/edicoes/estreantes/ano': 1, 'CUR/edicoes/estreantes/g': 1, 'CUR/edicoes/estreantes/j': 1, 'CUR/edicoes/estreantes/n': 1, 'CUR/edicoes/formatos/*/*': 1, 'CUR/edicoes/por_ed': 1, 'CUR/jogos/confrontos/*/va': 1, 'CUR/jogos/freguesia/min': 1, 'CUR/jogos/mando/*': 1, 'CUR/jogos/n': 1, 'CUR/jogos/placar/*/*': 1, 'ED': 1, 'EDP': 1, 'EDS': 1, 'PART/*': 1, 'PART/*/*/*': 1, 'TX/cartoes': 1, 'TX/gl-info': 1, 'TX/jv-info': 1, 'TX/pt-info': 1, 'VIT/': 1, 'EDS/*/mv/*/*': 2, 'CUR/campeoes/uf/*/*': 1}
+ESC: +0 -0 ~0 em 0 competições

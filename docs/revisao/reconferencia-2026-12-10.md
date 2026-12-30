@@ -782,3 +782,18 @@ Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-br
 
 `achados.csv` em 30/12 (14): 3815 achados: 467 abertos (50 altos, 159 médios, 258 baixos), 2820 corrigidos, 526 `nao-e-erro`, 2 `sem-prova`.
 Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-brasil 68, coleta-sulamerica 34, coleta-africa 20, inventario 12, coleta-concacaf 6.
+
+## 46. Agente 1 970b66785 e 8605fe60c (T19) e inventário 75a286c18 (IU1), 30/12/2026
+
+- **T19:** América do Sul pelo d7c683376 (27 recargas e a ven-3 nova) e nzl-1 pelo 11475f125: site = GitHub (211; VERSAO
+  835ad97e82); banco = pacote e painel = banco nas 29; nenhum campeão nem vice mudou; os 4 terceiros certos; nenhum jogo certo
+  sumiu; Brasil, chn-1, ncl-2 e Europa nova intactos; 114 telas, 0 erro. Novo: RC5-564 (ven-3 x ven-copa: 4 clubes com dois
+  cadastros; coleta América do Sul). Roteiro: `revisao/RC6/brutos/brief-t19-30-12.md`; notas por id em revisao/RC6/T19/reconf_T19_notas.csv.
+- **IU1 (3ª reconferência do inventário):** os 10 ids corrigidos (RC5-554 a 563), nenhuma regressão; novos RC5-565 (médio: mais
+  copas de outra época para a camada 8) e RC5-566 a 569 (baixos). **Parecer: o inventário está pronto para ser a base da coleta
+  nas 6 confederações e no MUNDO** (7 abertos, nenhum alto; falta o Guilherme pôr a D-279 no plano, INVR-012). Roteiro:
+  `revisao/RC6/brutos/brief-inv-reconf3-30-12.md`.
+- Recados: 30/12 ao inventário (4º), ao agente 1 (13º) e à América do Sul (4º, RC5-564).
+
+`achados.csv` em 30/12 (16): 3821 achados: 463 abertos (49 altos, 158 médios, 256 baixos), 2830 corrigidos, 526 `nao-e-erro`, 2 `sem-prova`.
+Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-brasil 68, coleta-sulamerica 35, coleta-africa 20, inventario 7, coleta-concacaf 6.
