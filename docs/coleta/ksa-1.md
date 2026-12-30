@@ -373,7 +373,7 @@ a edição) e os anos de playoff sem a final na RSSSF (1994/95, 1995/96).
 
 - Formato: pontos corridos, 12 clubes; playoff do título entre os 4 primeiros.
 - Jogos: RSSSF.
-- Artilheiro: Obaid al-Dossari (Al-Wehda de Meca), 20 (RSSSF (sau1999, artilheiros)).
+- Artilheiro: Obaid Al-Dossari (Al-Wehda de Meca), 20 (RSSSF (sau1999, artilheiros)).
 
 ### 1999/00
 

@@ -56,7 +56,32 @@ def motivo_pt(s: str) -> str:
 
 
 def nome_jogador(s: str) -> str:
-    return re.sub(r"\s+", " ", s).strip(" .,'")
+    """O nome do autor: espaços e pontas limpos; o "al-" minúsculo vira "Al-" (RC5-343: a RSSSF de 1998/99 escreve todos
+    os nomes com "al-", as outras temporadas com "Al-": "Sami al-Jaber" x "Sami Al-Jaber")."""
+    return re.sub(r"(?<![A-Za-z])al-", "Al-", re.sub(r"\s+", " ", s).strip(" .,'"))
+
+
+def _chave_nome(s: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"['\"()]", "", s)).strip().lower()
+
+
+def unificar_nomes(jogos: list[dict], geral: Counter) -> None:
+    """RC5-343: no mesmo clube e na mesma temporada, os nomes do autor que só diferem por apóstrofo, aspas, parênteses ou
+    maiúscula ("Saeed Al-Wadaani" 5 x "Saeed Al-Wada'ani" 2; 'Marcelo Tavarez "Camacho"' x "Marcelo Tavarez Camacho")
+    viram a grafia mais usada no clube na temporada (no empate, a mais usada no clube em todas as
+    temporadas; depois, a que aparece primeiro)."""
+    por = defaultdict(Counter)
+    for j in jogos:
+        for g in j["gols"]:
+            por[(g["clube"], _chave_nome(g["jogador"]))][g["jogador"]] += 1
+    troca = {}
+    for (cl, _), c in por.items():
+        if len(c) > 1:
+            fica = max(c, key=lambda n_: (c[n_], geral[(cl, n_)]))   # max fica com o 1º no empate
+            troca |= {(cl, n_): fica for n_ in c}
+    for j in jogos:
+        for g in j["gols"]:
+            g["jogador"] = troca.get((g["clube"], g["jogador"]), g["jogador"])
 
 
 # ----------------------------------------------------------------------------------------------------- autores
@@ -499,6 +524,7 @@ def main() -> None:
     oficiais = [o for o in lista() if not so or o["fim"] in so]
     finais, usadas = F.copa_do_rei(), set()
     res = [edicao(o, finais, usadas) for o in oficiais]
+    geral = Counter((g["clube"], g["jogador"]) for r in res for j in r["jogos"] for g in j["gols"])   # unificar_nomes
     ed_l, fa_l, pa_l, go_l, ca_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -516,6 +542,7 @@ def main() -> None:
                                      "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores = 0
         jogos = sorted(r["jogos"], key=lambda j: (ORDEM_FASE[j["fase"]], j["data"] or "", j.get("rodada") or 0))
+        unificar_nomes(jogos, geral)   # RC5-343
         for n, j in enumerate(jogos, 1):
             pid = f"{fim}-{n:04d}"
             obs = list(j["obs"])
@@ -560,7 +587,7 @@ def main() -> None:
                 r["art"] = [(p, c.most_common(1)[0][0], topo) for (p, _), c in por.items() if sum(c.values()) == topo]
                 art_fonte = f"soma dos gols com autor ({autores} de {gols_ed})"
         for jog, cl, g in r["art"]:
-            ar_l.append({"temporada": tp, "jogador": jog, "clube": cl, "gols": g, "fonte": art_fonte})
+            ar_l.append({"temporada": tp, "jogador": nome_jogador(jog), "clube": cl, "gols": g, "fonte": art_fonte})
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados"] or "") if r["jogos"] else "",
                      "tabelas_conferidas": 1 if r["pub"] and r["jogos"] and r["fonte_jogos"] and fim != 1976 else 0,
                      "tabelas_divergentes": 1 if any(d.startswith("tabela") for d in r["difs"]) else 0, "gols": gols_ed,
