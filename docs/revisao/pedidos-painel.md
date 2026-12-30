@@ -1413,3 +1413,22 @@ bra-copa-do-brasil. Todas "-> OK".
 - Nada do painel usa o `partida_id` do pacote.
 - **Teste:** testar_telas com 760 telas, 0 erro (todas as abas das 20 que mudaram e duas telas de cada uma das outras
   190).
+
+## Agente 1 (30/12/2026): RC5-493 e a fij-copa pelo eb678bc0b (9º recado da revisão de 30/12)
+
+- **RC5-493:**
+  - `clube_nome` passa a ter o pacote na chave: `PRIMARY KEY (nome_chave, fonte, clube_id, pacote)` em
+    `futebol/esquema.sql`.
+  - Banco anterior: a carga refaz a tabela na primeira recarga e copia todas as linhas.
+  - Cada pacote grava a sua linha do nome da fonte. A recarga de um pacote apaga só as dele, e o nome fica enquanto
+    algum outro pacote o usa.
+  - Recarregada a bra-to-1 pelo f0a64d701 (o pacote nesse commit é o de d372daa31; o main tem um mais novo,
+    627db01fc, que não entrou). O clube 2112 Paraíso volta a ter "Paraíso" (ogol 2008-2018) e "Intercap" (rsssf
+    2010-2012).
+  - No banco, clube_nome passa de 37.335 para 37.371 linhas.
+  - Quem lê a tabela (o gerador e os clubes_*.py da coleta Brasil) monta listas e dicionários: linha repetida de outro
+    pacote não muda nada.
+- **fij-copa pelo eb678bc0b:** "-> OK". As 3 notas novas de 2004 ficam no banco: o painel não mostra a observação de
+  jogo com data.
+- **O painel não mudou** (as duas competições saíram iguais, a mesma VERSAO cdbad99664): nada a publicar.
+- **Teste:** testar_telas com 454 telas, 0 erro (todas as abas das 2 e duas telas de cada uma das outras 208).

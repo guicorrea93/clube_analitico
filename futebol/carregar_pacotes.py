@@ -102,6 +102,17 @@ def carregar(b: sqlite3.Connection, slug: str) -> None:
             b.execute(f"ALTER TABLE edicao ADD COLUMN {col} INTEGER")
     if "pacote" not in {c[1] for c in b.execute("PRAGMA table_info(clube_nome)")}:   # banco anterior a 04/12 (RC4-020)
         b.execute("ALTER TABLE clube_nome ADD COLUMN pacote TEXT")
+    # cada pacote tem a sua linha do nome da fonte: o mesmo nome em dois pacotes (Paraíso na Série C e na bra-to-1) não
+    # some quando um deles recarrega (RC5-493). Banco anterior a 30/12: a chave não tinha o pacote; refaz a tabela
+    pk = [r[1] for r in sorted(b.execute("PRAGMA table_info(clube_nome)"), key=lambda r: r[5]) if r[5]]
+    if "pacote" not in pk:
+        b.executescript("""
+            ALTER TABLE clube_nome RENAME TO clube_nome_velho;
+            CREATE TABLE clube_nome (clube_id INTEGER NOT NULL REFERENCES clube(clube_id), nome TEXT NOT NULL, nome_chave TEXT NOT NULL,
+                                     fonte TEXT NOT NULL, ano_inicio INTEGER, ano_fim INTEGER, pacote TEXT,
+                                     PRIMARY KEY (nome_chave, fonte, clube_id, pacote));
+            INSERT INTO clube_nome SELECT clube_id, nome, nome_chave, fonte, ano_inicio, ano_fim, pacote FROM clube_nome_velho;
+            DROP TABLE clube_nome_velho;""")
     for tab, col in INDICES:
         b.execute(f"CREATE INDEX IF NOT EXISTS idx_{tab}_{col} ON {tab}({col})")
     velho = b.execute("SELECT competicao_id FROM competicao WHERE slug = ?", (slug,)).fetchone()
