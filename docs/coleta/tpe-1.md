@@ -54,6 +54,12 @@ campeão em cima; nas temporadas em fases, a regra de cada uma (`parte2.py`). Po
 das caixas de jogo da Wikipédia de 2005 a 2007, nos jogos em que os gols dos dois lados estão todos lá (nomes como o
 artigo os escreve, muitos em caracteres chineses); artilheiro só quando ao menos 95% dos gols têm autor.
 
+**Regras comuns da Ásia (recado da revisão de 30/12/2026):** o jogo abandonado e completado depois (2020, Tainan City x
+Ming Chuan University) é um jogo só, com a data do início e "suspenso em 14/06/2020 e completado em 29/07/2020" (D-259).
+Sem intervalo de datas (D-228) nem dia com "?" (D-246) na liga. A ordem das temporadas em fases (a tabela somada da
+página em 2014 e 2015/16; a fase final e a primeira fase em 2010; final, 3º lugar e fase regular em 2017) já segue a
+fase alcançada: não mudou.
+
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (em todas as temporadas com jogos, sem diferença); a
 tabela da RSSSF contra a da Wikipédia; o top-4 da lista contra a tabela; os placares da RSSSF contra os do ogol, os da
 matriz de resultados da Wikipédia e os das caixas de jogo.
