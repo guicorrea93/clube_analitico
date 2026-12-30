@@ -9,8 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 29/12/2026 (parte C: código e cadastro comuns, RC5-380, BRAMG1-009 e BRC-001; seção 6, "Parte C").
-Antes: 29/12/2026 (parte B: o parecer de 29/12 e o resto do recado de 26/12; seção 6, "Parte B"). Antes:
+Última atualização: 30/12/2026 (parecer de 29/12, 2º: parte 1, D-263 e os altos; seção 6, "Parte 1 do 2º parecer").
+Antes: 29/12/2026 (parte C: código e cadastro comuns, RC5-380, BRAMG1-009 e BRC-001; seção 6, "Parte C"). Antes: 29/12/2026 (parte B: o parecer de 29/12 e o resto do recado de 26/12; seção 6, "Parte B"). Antes:
 29/12/2026 (parte A do resto do recado de 26/12: datas, D-245, D-246; e RC5-360 e 367 do parecer de 29/12;
 seção 6, "Datas do recado de 26/12"). Antes: 29/12/2026 (recado da revisão de 26/12, 2º, D-254: RC5-269, 270, 273 e 241; seção 6, "Consertos que estão no
 ar"). Antes: 26/12/2026 (médios e baixos da revisão de 23/12, lote 4: AC, ES, TO e AP, com as D-179, D-190, D-191,
@@ -1385,6 +1385,16 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
 - **Vice e D-247 (decisão do Guilherme, 29/12):** a D-247 não vale para o vice (`chave_vice` fica). MT 1942: os 7 jogos
   do 3º Distrito entraram ("3° Distrito" -> "Terceiro Distrito" na correção da página, `_ordinal` devolve "3º");
   vice Dom Bosco pela tabela da página (ok do Guilherme).
+
+**Parte 1 do 2º parecer de 29/12 (30/12): D-263 e os altos**
+- **Ordem (D-263):** volta a ordem de antes da parte C; pontos por jogo só no caso da D-247 (mesmo alcance, mesma fase de
+  liga, grupos com nome e de tamanhos diferentes; grupo de liga = o clube enfrentou dois ou mais nele). Conferência dos
+  terceiros contra o site: 8 mudanças, todas explicadas (pedidos.md).
+- **Vices:** PR 1926 Athletico-PR (D-264; 7 jogos da página voltaram, 13-1 anulado fora), SE 1999 Lagartense (D-265; o
+  jogo repetido de 02/05 saiu).
+- **BA 2022:** `REBAIXADOS_FONTES` (pacote.py): o Vitória da Conquista também cai (Wikipédia pt e Futebol Nacional).
+- **Falta:** os médios (RC5-014 CE, 427, 432, 433, 435, 437 a 441, 365, 279, BRAC1-007, BRPI1-018, 371) e os baixos
+  (RC5-428 a 431, 434, 436, 442 a 444, BRSE1-013).
 
 ## 7. Decisões do Guilherme já tomadas
 

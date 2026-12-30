@@ -21,7 +21,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 |---|---|---|---|---|---|---|---|---|
 | 1918 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1919 | RSSSF | 5 | 20 (0) | 68 | 0 | 1 / 0 | Luso Brasileiro-MA | RSSSF (classificação geral publicada) |
-| 1920 | RSSSF | 6 | 15 (0) | 71 | 0 | 0 / 0 | Football Athletic Club | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1920 | RSSSF | 6 | 15 (0) | 71 | 0 | 0 / 0 | Football Athletic Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1921 | RSSSF | 3 | 6 (0) | 16 | 1 | 1 / 0 | Fênix-MA | RSSSF (classificação geral publicada) |
 | 1922 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1923 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -32,9 +32,9 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1928 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1930 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1932 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1933 | RSSSF | 9 | 8 (0) | 59 | 0 | 0 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1934 | RSSSF | 8 | 7 (0) | 45 | 0 | 0 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1935 | RSSSF | 9 | 22 (0) | 107 | 10 | 0 / 0 | Tupan | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1933 | RSSSF | 9 | 8 (0) | 59 | 0 | 0 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1934 | RSSSF | 8 | 7 (0) | 45 | 0 | 0 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1935 | RSSSF | 9 | 22 (0) | 107 | 10 | 0 / 0 | Tupan | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1937 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1938 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1940 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -44,8 +44,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1944 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1945 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1946 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1947 | RSSSF | 5 | 30 (0) | 111 | 0 | 0 / 0 | Moto Club | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1948 | RSSSF | 4 | 12 (0) | 51 | 0 | 0 / 1 | Moto Club | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1947 | RSSSF | 5 | 30 (0) | 111 | 0 | 0 / 0 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1948 | RSSSF | 4 | 12 (0) | 51 | 0 | 0 / 1 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1949 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1950 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1951 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -64,66 +64,66 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1964 | RSSSF | 5 | 20 (0) | 60 | 0 | 1 / 0 | Sampaio Corrêa | RSSSF (classificação geral publicada) |
 | 1965 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1966 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1967 | RSSSF | 6 | 32 (0) | 89 | 11 | 0 / 0 | Moto Club | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1967 | RSSSF | 6 | 32 (0) | 89 | 11 | 0 / 0 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1968 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1969 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1970 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1971 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1972 | RSSSF | 6 | 35 (0) | 82 | 0 | 4 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1973 | RSSSF | 6 | 35 (0) | 82 | 0 | 4 / 0 | Ferroviário-MA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1974 | RSSSF | 6 | 38 (0) | 75 | 0 | 2 / 1 | Moto Club | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1975 | RSSSF | 7 | 45 (0) | 89 | 3 | 2 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1972 | RSSSF | 6 | 35 (0) | 82 | 0 | 4 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 6 | 35 (0) | 82 | 0 | 4 / 0 | Ferroviário-MA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF | 6 | 38 (0) | 75 | 0 | 2 / 1 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1975 | RSSSF | 7 | 45 (0) | 89 | 3 | 2 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1976 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1977 | RSSSF | 8 | 96 (0) | 176 | 0 | 10 / 1 | Moto Club | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1978 | RSSSF | 8 | 76 (0) | 138 | 0 | 3 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1979 | RSSSF | 6 | 37 (0) | 108 | 0 | 4 / 2 | Maranhão | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1977 | RSSSF | 8 | 96 (0) | 176 | 0 | 10 / 1 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1978 | RSSSF | 8 | 76 (0) | 138 | 0 | 3 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF | 6 | 37 (0) | 108 | 0 | 4 / 2 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1980 | RSSSF | 10 | 89 (0) | 210 | 4 | 10 / 0 | Sampaio Corrêa | RSSSF (classificação geral publicada) |
 | 1981 | RSSSF | 9 | 117 (0) | 257 | 0 | 5 / 2 | Moto Club | RSSSF (classificação geral publicada) |
-| 1982 | RSSSF | 10 | 101 (0) | 305 | 0 | 9 / 1 | Moto Club | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1983 | RSSSF | 10 | 102 (0) | 287 | 2 | 7 / 3 | Moto Club | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1984 | RSSSF | 10 | 86 (0) | 219 | 0 | 3 / 4 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1985 | RSSSF | 10 | 81 (0) | 203 | 0 | 8 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1986 | RSSSF | 10 | 74 (0) | 129 | 0 | 3 / 3 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1987 | RSSSF | 10 | 63 (0) | 158 | 0 | 3 / 4 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1988 | RSSSF | 10 | 77 (0) | 159 | 0 | 4 / 3 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1989 | RSSSF | 10 | 126 (0) | 331 | 2 | 2 / 5 | Moto Club | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1990 | RSSSF | 12 | 128 (0) | 293 | 0 | 2 / 4 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1991 | RSSSF | 11 | 92 (0) | 231 | 0 | 6 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1992 | RSSSF | 10 | 118 (0) | 303 | 0 | 7 / 4 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1993 | RSSSF | 13 | 167 (0) | 390 | 143 | 4 / 9 | Maranhão | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1994 | RSSSF | 13 | 73 (0) | 186 | 113 | 3 / 4 | Maranhão | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1995 | RSSSF | 8 | 98 (0) | 231 | 0 | 3 / 2 | Maranhão | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1996 | RSSSF | 9 | 114 (0) | 310 | 0 | 2 / 3 | Bacabal | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1997 | RSSSF | 6 | 19 (0) | 42 | 0 | 3 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1998 | RSSSF | 10 | 116 (0) | 337 | 0 | 1 / 3 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1999 | RSSSF | 12 | 146 (0) | 400 | 0 | 7 / 8 | Maranhão | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2000 | RSSSF + ogol | 12 | 163 (163) | 483 | 0 | 0 / 7 | Moto Club | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2001 | RSSSF + ogol | 12 | 142 (142) | 430 | 9 | 2 / 4 | Moto Club | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2002 | RSSSF + ogol | 12 | 135 (103) | 411 | 206 | 1 / 6 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2003 | RSSSF + ogol | 12 | 117 (104) | 340 | 264 | 5 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2004 | RSSSF + ogol | 10 | 102 (102) | 237 | 225 | 2 / 3 | Moto Club | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2005 | RSSSF + ogol | 8 | 70 (70) | 193 | 141 | 3 / 1 | Imperatriz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1982 | RSSSF | 10 | 101 (0) | 305 | 0 | 9 / 1 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 10 | 102 (0) | 287 | 2 | 7 / 3 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF | 10 | 86 (0) | 219 | 0 | 3 / 4 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 10 | 81 (0) | 203 | 0 | 8 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF | 10 | 74 (0) | 129 | 0 | 3 / 3 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF | 10 | 63 (0) | 158 | 0 | 3 / 4 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 10 | 77 (0) | 159 | 0 | 4 / 3 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF | 10 | 126 (0) | 331 | 2 | 2 / 5 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF | 12 | 128 (0) | 293 | 0 | 2 / 4 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF | 11 | 92 (0) | 231 | 0 | 6 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF | 10 | 118 (0) | 303 | 0 | 7 / 4 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1993 | RSSSF | 13 | 167 (0) | 390 | 143 | 4 / 9 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF | 13 | 73 (0) | 186 | 113 | 3 / 4 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF | 8 | 98 (0) | 231 | 0 | 3 / 2 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF | 9 | 114 (0) | 310 | 0 | 2 / 3 | Bacabal | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 6 | 19 (0) | 42 | 0 | 3 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF | 10 | 116 (0) | 337 | 0 | 1 / 3 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF | 12 | 146 (0) | 400 | 0 | 7 / 8 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 12 | 163 (163) | 483 | 0 | 0 / 7 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 12 | 142 (142) | 430 | 9 | 2 / 4 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 12 | 135 (103) | 411 | 206 | 1 / 6 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 12 | 117 (104) | 340 | 264 | 5 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 10 | 102 (102) | 237 | 225 | 2 / 3 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 8 | 70 (70) | 193 | 141 | 3 / 1 | Imperatriz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 10 | 105 (105) | 294 | 78 | 3 / 0 | Moto Club | RSSSF (classificação geral publicada) |
-| 2007 | RSSSF + ogol | 10 | 104 (104) | 290 | 228 | 3 / 0 | Maranhão | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2007 | RSSSF + ogol | 10 | 104 (104) | 290 | 228 | 3 / 0 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 10 | 104 (104) | 264 | 257 | 2 / 2 | Moto Club | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 10 | 66 (66) | 173 | 173 | 0 / 7 | JV Lideral | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2010 | RSSSF + ogol | 9 | 72 (72) | 203 | 171 | 0 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2011 | ogol | 10 | 73 (73) | 253 | 0 | 0 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2012 | RSSSF + ogol | 10 | 104 (104) | 298 | 13 | 2 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2013 | RSSSF + ogol | 9 | 86 (86) | 253 | 82 | 3 / 1 | Maranhão | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2014 | RSSSF + ogol | 10 | 57 (57) | 153 | 153 | 2 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2015 | RSSSF + ogol | 9 | 42 (42) | 117 | 117 | 0 / 1 | Imperatriz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2016 | RSSSF + ogol | 8 | 52 (52) | 157 | 41 | 2 / 0 | Moto Club | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2017 | RSSSF + ogol | 8 | 49 (49) | 128 | 124 | 6 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2018 | RSSSF + ogol | 8 | 34 (34) | 87 | 26 | 1 / 0 | Moto Club | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2019 | RSSSF + ogol | 8 | 34 (34) | 86 | 80 | 4 / 0 | Imperatriz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2020 | RSSSF + ogol | 8 | 38 (38) | 112 | 104 | 6 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2021 | RSSSF + ogol | 8 | 38 (38) | 85 | 85 | 1 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2022 | RSSSF + ogol | 8 | 36 (36) | 94 | 94 | 5 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2023 | RSSSF + ogol | 8 | 36 (36) | 110 | 93 | 0 / 0 | Maranhão | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2024 | RSSSF + ogol | 8 | 62 (62) | 154 | 148 | 3 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2025 | ogol | 8 | 62 (62) | 130 | 0 | 0 / 0 | Maranhão | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2026 | RSSSF + ogol | 8 | 36 (36) | 71 | 63 | 5 / 0 | IAPE | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2009 | RSSSF + ogol | 10 | 66 (66) | 173 | 173 | 0 / 7 | JV Lideral | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF + ogol | 9 | 72 (72) | 203 | 171 | 0 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | ogol | 10 | 73 (73) | 253 | 0 | 0 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 10 | 104 (104) | 298 | 13 | 2 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 9 | 86 (86) | 253 | 82 | 3 / 1 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 10 | 57 (57) | 153 | 153 | 2 / 2 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2015 | RSSSF + ogol | 9 | 42 (42) | 117 | 117 | 0 / 1 | Imperatriz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 8 | 52 (52) | 157 | 41 | 2 / 0 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 8 | 49 (49) | 128 | 124 | 6 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 8 | 34 (34) | 87 | 26 | 1 / 0 | Moto Club | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2019 | RSSSF + ogol | 8 | 34 (34) | 86 | 80 | 4 / 0 | Imperatriz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 8 | 38 (38) | 112 | 104 | 6 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 8 | 38 (38) | 85 | 85 | 1 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 8 | 36 (36) | 94 | 94 | 5 / 0 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 8 | 36 (36) | 110 | 93 | 0 / 0 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 8 | 62 (62) | 154 | 148 | 3 / 1 | Sampaio Corrêa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2025 | ogol | 8 | 62 (62) | 130 | 0 | 0 / 0 | Maranhão | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 8 | 36 (36) | 71 | 63 | 5 / 0 | IAPE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 

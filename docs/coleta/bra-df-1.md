@@ -19,8 +19,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1959 | RSSSF | 12 | 23 (0) | 106 | 1 | 0 / 0 | Grêmio Brasiliense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1960 | RSSSF | 8 | 28 (0) | 137 | 0 | 3 / 0 | Defelê-DF | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1959 | RSSSF | 12 | 23 (0) | 106 | 1 | 0 / 0 | Grêmio Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1960 | RSSSF | 8 | 28 (0) | 137 | 0 | 3 / 0 | Defelê-DF | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1961 | RSSSF | 8 | 51 (0) | 170 | 0 | 3 / 0 | Defelê-DF | RSSSF (classificação geral publicada) |
 | 1962 | RSSSF | 10 | 66 (0) | 195 | 0 | 4 / 0 | Defelê-DF | RSSSF (classificação geral publicada) |
 | 1963 | RSSSF | 9 | 72 (0) | 228 | 19 | 1 / 0 | Cruzeiro do Sul-DF | RSSSF (classificação geral publicada) |
@@ -33,63 +33,63 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1967 | RSSSF | 6 | 30 (0) | 92 | 0 | 1 / 0 | Rabello-DF | RSSSF (classificação geral publicada) |
 | 1968 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1969 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1970 | RSSSF | 10 | 63 (0) | 171 | 167 | 0 / 1 | Grêmio Brasiliense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1970 | RSSSF | 10 | 63 (0) | 171 | 167 | 0 / 1 | Grêmio Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1971 | RSSSF | 5 | 20 (0) | 49 | 49 | 1 / 0 | Colombo | RSSSF (classificação geral publicada) |
-| 1972 | RSSSF | 7 | 44 (0) | 117 | 115 | 0 / 0 | Serviço Gráfico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1973 | RSSSF | 10 | 84 (0) | 230 | 230 | 0 / 1 | CEUB | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1972 | RSSSF | 7 | 44 (0) | 117 | 115 | 0 / 0 | Serviço Gráfico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 10 | 84 (0) | 230 | 230 | 0 / 1 | CEUB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF | 7 | 31 (0) | 87 | 87 | 0 / 1 | Taguatinga | RSSSF (classificação final publicada: a federação reverteu os pontos do CEUB (débito) e dos jogos do Unidos de Sobradinho (desistiu antes do 2º turno) e deu aos adversários os do Luziânia (abandonou); os jogos ficam com o placar de campo (BRDF1-002)) |
-| 1975 | RSSSF | 8 | 58 (0) | 175 | 168 | 0 / 1 | Sobradinho | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1976 | RSSSF | 8 | 67 (0) | 173 | 173 | 1 / 0 | Brasília | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1975 | RSSSF | 8 | 58 (0) | 175 | 168 | 0 / 1 | Sobradinho | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 8 | 67 (0) | 173 | 173 | 1 / 0 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 | RSSSF | 6 | 36 (0) | 92 | 92 | 1 / 0 | Brasília | RSSSF (classificação geral publicada) |
-| 1978 | RSSSF | 7 | 48 (0) | 106 | 106 | 3 / 0 | Brasília | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1979 | RSSSF | 6 | 47 (0) | 113 | 112 | 3 / 0 | Gama | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1978 | RSSSF | 7 | 48 (0) | 106 | 106 | 3 / 0 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF | 6 | 47 (0) | 113 | 112 | 3 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1980 | RSSSF | 9 | 109 (0) | 275 | 275 | 1 / 0 | Brasília | RSSSF (classificação geral publicada) |
-| 1981 | RSSSF | 6 | 59 (0) | 105 | 104 | 0 / 1 | Taguatinga | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1981 | RSSSF | 6 | 59 (0) | 105 | 104 | 0 / 1 | Taguatinga | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF | 7 | 83 (0) | 147 | 0 | 7 / 0 | Brasília | RSSSF (classificação geral publicada) |
 | 1983 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1984 | RSSSF | 8 | 123 (0) | 258 | 0 | 9 / 0 | Brasília | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1984 | RSSSF | 8 | 123 (0) | 258 | 0 | 9 / 0 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1986 | RSSSF | 8 | 69 (0) | 162 | 0 | 0 / 2 | Sobradinho | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1987 | RSSSF | 8 | 92 (0) | 173 | 0 | 2 / 3 | Brasília | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1988 | RSSSF | 8 | 115 (0) | 215 | 0 | 0 / 2 | Tiradentes-DF | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1989 | RSSSF | 8 | 102 (0) | 202 | 0 | 2 / 6 | Taguatinga | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1986 | RSSSF | 8 | 69 (0) | 162 | 0 | 0 / 2 | Sobradinho | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF | 8 | 92 (0) | 173 | 0 | 2 / 3 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 8 | 115 (0) | 215 | 0 | 0 / 2 | Tiradentes-DF | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF | 8 | 102 (0) | 202 | 0 | 2 / 6 | Taguatinga | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1991 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1994 | RSSSF | 10 | 94 (0) | 205 | 0 | 3 / 0 | Gama | RSSSF (classificação geral publicada) |
-| 1995 | RSSSF | 10 | 108 (0) | 225 | 0 | 2 / 1 | Gama | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1996 | RSSSF | 14 | 134 (0) | 352 | 0 | 3 / 1 | Guará | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1997 | RSSSF | 10 | 96 (0) | 273 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1998 | RSSSF | 10 | 102 (0) | 243 | 0 | 0 / 4 | Gama | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1999 | RSSSF | 10 | 96 (0) | 260 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2000 | RSSSF | 10 | 96 (0) | 233 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2001 | RSSSF + ogol | 10 | 96 (96) | 238 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2002 | RSSSF + ogol | 11 | 102 (102) | 279 | 0 | 2 / 0 | Candango EC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2003 | RSSSF + ogol | 12 | 72 (72) | 263 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2004 | RSSSF + ogol | 12 | 72 (72) | 228 | 0 | 1 / 3 | Brasiliense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2005 | RSSSF + ogol | 12 | 72 (72) | 243 | 0 | 2 / 1 | Brasiliense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2006 | RSSSF + ogol | 10 | 52 (52) | 154 | 0 | 2 / 1 | Brasiliense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1995 | RSSSF | 10 | 108 (0) | 225 | 0 | 2 / 1 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF | 14 | 134 (0) | 352 | 0 | 3 / 1 | Guará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 10 | 96 (0) | 273 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF | 10 | 102 (0) | 243 | 0 | 0 / 4 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF | 10 | 96 (0) | 260 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 10 | 96 (0) | 233 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 10 | 96 (96) | 238 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 11 | 102 (102) | 279 | 0 | 2 / 0 | Candango EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 12 | 72 (72) | 263 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 12 | 72 (72) | 228 | 0 | 1 / 3 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 12 | 72 (72) | 243 | 0 | 2 / 1 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 10 | 52 (52) | 154 | 0 | 2 / 1 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 8 | 56 (56) | 169 | 0 | 1 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 8 | 56 (56) | 165 | 0 | 1 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 8 | 70 (70) | 191 | 0 | 3 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 8 | 70 (70) | 188 | 0 | 4 / 0 | Ceilândia | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 8 | 70 (70) | 188 | 0 | 1 / 2 | Brasiliense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2012 | RSSSF + ogol | 12 | 80 (74) | 267 | 2 | 2 / 3 | Ceilândia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2013 | RSSSF + ogol | 12 | 76 (76) | 194 | 107 | 0 / 0 | Brasiliense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2014 | RSSSF + ogol | 12 | 80 (80) | 174 | 174 | 1 / 0 | Luziânia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2015 | RSSSF + ogol | 11 | 69 (69) | 143 | 143 | 4 / 1 | Gama | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2016 | RSSSF + ogol | 12 | 80 (80) | 158 | 156 | 0 / 0 | Luziânia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2017 | RSSSF + ogol | 12 | 80 (80) | 208 | 208 | 8 / 0 | Brasiliense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2018 | RSSSF + ogol | 12 | 80 (80) | 195 | 194 | 8 / 0 | Sobradinho | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2019 | RSSSF + ogol | 12 | 80 (80) | 188 | 185 | 8 / 0 | Gama | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2020 | RSSSF + ogol | 12 | 80 (80) | 261 | 261 | 8 / 0 | Gama | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2011 | RSSSF + ogol | 8 | 70 (70) | 188 | 0 | 1 / 2 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 12 | 80 (74) | 267 | 2 | 2 / 3 | Ceilândia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 12 | 76 (76) | 194 | 107 | 0 / 0 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 12 | 80 (80) | 174 | 174 | 1 / 0 | Luziânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2015 | RSSSF + ogol | 11 | 69 (69) | 143 | 143 | 4 / 1 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 12 | 80 (80) | 158 | 156 | 0 / 0 | Luziânia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 12 | 80 (80) | 208 | 208 | 8 / 0 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 12 | 80 (80) | 195 | 194 | 8 / 0 | Sobradinho | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2019 | RSSSF + ogol | 12 | 80 (80) | 188 | 185 | 8 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 12 | 80 (80) | 261 | 261 | 8 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 12 | 61 (61) | 176 | 176 | 6 / 0 | Brasiliense | RSSSF (classificação geral publicada) |
-| 2022 | RSSSF + ogol | 10 | 59 (59) | 178 | 178 | 0 / 0 | Brasiliense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2022 | RSSSF + ogol | 10 | 59 (59) | 178 | 178 | 0 / 0 | Brasiliense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 10 | 51 (51) | 135 | 135 | 2 / 0 | Real Brasília | RSSSF (classificação geral publicada) |
 | 2024 | RSSSF + ogol | 10 | 51 (51) | 141 | 141 | 2 / 0 | Ceilândia | RSSSF (classificação geral publicada) |
-| 2025 | ogol | 10 | 50 (50) | 109 | 0 | 0 / 0 | Gama | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2026 | RSSSF + ogol | 10 | 50 (50) | 128 | 128 | 3 / 0 | Gama | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2025 | ogol | 10 | 50 (50) | 109 | 0 | 0 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 10 | 50 (50) | 128 | 128 | 3 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 

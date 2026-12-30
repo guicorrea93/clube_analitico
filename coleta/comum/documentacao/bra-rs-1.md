@@ -220,7 +220,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 68 no total; quem mais teve: Avenida (6), Novo Hamburgo (4), Brasil de Pelotas (4), Esportivo-RS (4), Glória (3), Riograndense (2), Gaúcho (2), Ypiranga-RS (2).
+**Rebaixamentos:** 68 no total; quem mais teve: Avenida (6), Novo Hamburgo (4), Brasil de Pelotas (4), Esportivo-RS (4), Glória (3), Riograndense (2), Gaúcho (2), São Paulo-RS (2).
 
 **Punições em pontos:**
 
@@ -241,8 +241,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1989: Inter de Santa Maria -5
 - 1990: Grêmio 1
 - 1993: Lajeadense -5
-- 1996: Passo Fundo 1
 - 1996: Brasil de Pelotas 1
+- 1996: Passo Fundo 1
 - 1997: Guarani V. Aires 1
 - 1997: 15 de Novembro 1
 - 1997: Caxias 1

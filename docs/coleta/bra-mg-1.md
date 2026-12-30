@@ -27,119 +27,119 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1915 | RSSSF + ogol | 5 | 16 (16) | 43 | 31 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1915 | RSSSF + ogol | 5 | 16 (16) | 43 | 31 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1916 | RSSSF + ogol | 6 | 20 (20) | 55 | 40 | 1 / 0 | América-MG | RSSSF (classificação geral publicada) |
 | 1917 | RSSSF + ogol | 5 | 20 (20) | 36 | 17 | 1 / 0 | América-MG | RSSSF (classificação geral publicada) |
-| 1918 | RSSSF + ogol | 5 | 17 (17) | 50 | 39 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1919 | RSSSF + ogol | 4 | 12 (11) | 39 | 8 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1920 | RSSSF + ogol | 6 | 32 (32) | 141 | 81 | 1 / 0 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1921 | RSSSF + ogol | 12 | 48 (42) | 180 | 97 | 1 / 0 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1922 | RSSSF + ogol | 7 | 43 (43) | 129 | 62 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1923 | RSSSF + ogol | 7 | 19 (21) | 70 | 24 | 0 / 2 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1918 | RSSSF + ogol | 5 | 17 (17) | 50 | 39 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1919 | RSSSF + ogol | 4 | 12 (11) | 39 | 8 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1920 | RSSSF + ogol | 6 | 32 (32) | 141 | 81 | 1 / 0 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1921 | RSSSF + ogol | 12 | 48 (42) | 180 | 97 | 1 / 0 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1922 | RSSSF + ogol | 7 | 43 (43) | 129 | 62 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1923 | RSSSF + ogol | 7 | 19 (21) | 70 | 24 | 0 / 2 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1924 | RSSSF + ogol | 5 | 7 (4) | 22 | 0 | 1 / 0 | América-MG | RSSSF (classificação geral publicada) |
-| 1925 | RSSSF | 6 | 4 (0) | 13 | 6 | 0 / 0 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1926 | RSSSF + ogol | 6 | 31 (36) | 155 | 0 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1927 | RSSSF + ogol | 11 | 58 (59) | 296 | 178 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1928 | RSSSF + ogol | 9 | 72 (72) | 423 | 349 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1929 | RSSSF + ogol | 10 | 63 (57) | 364 | 315 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1930 | RSSSF + ogol | 7 | 42 (52) | 243 | 219 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1931 | RSSSF + ogol | 5 | 22 (55) | 124 | 110 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1932 LMDT | RSSSF + ogol | 8 | 56 (56) | 249 | 220 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1932 AMEG | RSSSF + ogol | 6 | 30 (30) | 126 | 0 | 0 / 1 | Villa Nova-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1933 | RSSSF + ogol | 9 | 72 (68) | 291 | 261 | 0 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1934 | RSSSF + ogol | 8 | 43 (43) | 174 | 147 | 1 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1925 | RSSSF | 6 | 4 (0) | 13 | 6 | 0 / 0 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1926 | RSSSF + ogol | 6 | 31 (36) | 155 | 0 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1927 | RSSSF + ogol | 11 | 58 (59) | 296 | 178 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1928 | RSSSF + ogol | 9 | 72 (72) | 423 | 349 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1929 | RSSSF + ogol | 10 | 63 (57) | 364 | 315 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1930 | RSSSF + ogol | 7 | 42 (52) | 243 | 219 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1931 | RSSSF + ogol | 5 | 22 (55) | 124 | 110 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1932 LMDT | RSSSF + ogol | 8 | 56 (56) | 249 | 220 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1932 AMEG | RSSSF + ogol | 6 | 30 (30) | 126 | 0 | 0 / 1 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1933 | RSSSF + ogol | 9 | 72 (68) | 291 | 261 | 0 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1934 | RSSSF + ogol | 8 | 43 (43) | 174 | 147 | 1 / 0 | Villa Nova-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1935 | RSSSF + ogol | 6 | 30 (30) | 141 | 129 | 1 / 0 | Villa Nova-MG | RSSSF (classificação geral publicada) |
-| 1936 | RSSSF + ogol | 3 | 9 (36) | 57 | 57 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1937 | RSSSF + ogol | 6 | 33 (32) | 96 | 92 | 0 / 1 | Siderúrgica | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1938 | RSSSF + ogol | 6 | 45 (45) | 142 | 132 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1939 | RSSSF + ogol | 6 | 44 (45) | 129 | 114 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1940 | RSSSF + ogol | 5 | 23 (30) | 82 | 77 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1941 | RSSSF + ogol | 7 | 52 (52) | 217 | 214 | 1 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1936 | RSSSF + ogol | 3 | 9 (36) | 57 | 57 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1937 | RSSSF + ogol | 6 | 33 (32) | 96 | 92 | 0 / 1 | Siderúrgica | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1938 | RSSSF + ogol | 6 | 45 (45) | 142 | 132 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1939 | RSSSF + ogol | 6 | 44 (45) | 129 | 114 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1940 | RSSSF + ogol | 5 | 23 (30) | 82 | 77 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1941 | RSSSF + ogol | 7 | 52 (52) | 217 | 214 | 1 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1942 | RSSSF + ogol | 6 | 30 (36) | 105 | 89 | 1 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1943 | RSSSF + ogol | 6 | 30 (30) | 105 | 97 | 1 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
-| 1944 | RSSSF + ogol | 6 | 45 (45) | 156 | 150 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1945 | RSSSF + ogol | 7 | 63 (63) | 238 | 230 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1946 | RSSSF + ogol | 7 | 63 (63) | 216 | 214 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1947 | RSSSF + ogol | 7 | 42 (42) | 174 | 158 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1948 | RSSSF + ogol | 7 | 63 (63) | 221 | 207 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1949 | RSSSF + ogol | 7 | 63 (63) | 228 | 209 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1944 | RSSSF + ogol | 6 | 45 (45) | 156 | 150 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1945 | RSSSF + ogol | 7 | 63 (63) | 238 | 230 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1946 | RSSSF + ogol | 7 | 63 (63) | 216 | 214 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1947 | RSSSF + ogol | 7 | 42 (42) | 174 | 158 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1948 | RSSSF + ogol | 7 | 63 (63) | 221 | 207 | 0 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1949 | RSSSF + ogol | 7 | 63 (63) | 228 | 209 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1950 | RSSSF + ogol | 7 | 42 (42) | 182 | 179 | 1 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 1951 | RSSSF + ogol | 8 | 59 (59) | 203 | 203 | 3 / 0 | Villa Nova-MG | RSSSF (classificação geral publicada) |
-| 1952 | RSSSF + ogol | 9 | 74 (73) | 268 | 268 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1953 | RSSSF + ogol | 10 | 93 (93) | 328 | 314 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1954 | RSSSF + ogol | 9 | 98 (97) | 310 | 293 | 3 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1955 | RSSSF + ogol | 9 | 92 (92) | 308 | 286 | 3 / 3 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1956 | RSSSF + ogol | 10 | 96 (96) | 322 | 320 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1957 | RSSSF + ogol | 10 | 96 (96) | 312 | 253 | 1 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1958 | RSSSF + ogol | 16 | 182 (182) | 629 | 603 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1959 | RSSSF + ogol | 17 | 194 (194) | 636 | 625 | 4 / 0 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1960 | RSSSF + ogol | 16 | 240 (240) | 771 | 757 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1961 | RSSSF + ogol | 14 | 185 (185) | 552 | 550 | 0 / 2 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1962 | RSSSF + ogol | 12 | 135 (135) | 373 | 365 | 1 / 0 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1963 | RSSSF + ogol | 12 | 132 (132) | 315 | 299 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1952 | RSSSF + ogol | 9 | 74 (73) | 268 | 268 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF + ogol | 10 | 93 (93) | 328 | 314 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1954 | RSSSF + ogol | 9 | 98 (97) | 310 | 293 | 3 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1955 | RSSSF + ogol | 9 | 92 (92) | 308 | 286 | 3 / 3 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1956 | RSSSF + ogol | 10 | 96 (96) | 322 | 320 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1957 | RSSSF + ogol | 10 | 96 (96) | 312 | 253 | 1 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1958 | RSSSF + ogol | 16 | 182 (182) | 629 | 603 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1959 | RSSSF + ogol | 17 | 194 (194) | 636 | 625 | 4 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1960 | RSSSF + ogol | 16 | 240 (240) | 771 | 757 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1961 | RSSSF + ogol | 14 | 185 (185) | 552 | 550 | 0 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1962 | RSSSF + ogol | 12 | 135 (135) | 373 | 365 | 1 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1963 | RSSSF + ogol | 12 | 132 (132) | 315 | 299 | 0 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1964 | RSSSF + ogol | 12 | 132 (132) | 352 | 343 | 1 / 0 | Siderúrgica | RSSSF (classificação geral publicada) |
-| 1965 | RSSSF + ogol | 12 | 132 (132) | 441 | 419 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1966 | RSSSF + ogol | 12 | 132 (132) | 383 | 380 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1967 | RSSSF + ogol | 12 | 134 (134) | 385 | 385 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1965 | RSSSF + ogol | 12 | 132 (132) | 441 | 419 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1966 | RSSSF + ogol | 12 | 132 (132) | 383 | 380 | 0 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1967 | RSSSF + ogol | 12 | 134 (134) | 385 | 385 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1968 | RSSSF + ogol | 12 | 132 (132) | 347 | 328 | 1 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 1969 | RSSSF + ogol | 16 | 240 (240) | 636 | 610 | 1 / 2 | Cruzeiro | RSSSF (classificação geral publicada) |
-| 1970 | RSSSF + ogol | 28 | 300 (300) | 771 | 694 | 2 / 4 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1971 | RSSSF + ogol | 21 | 177 (177) | 388 | 347 | 4 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1972 | RSSSF + ogol | 20 | 157 (157) | 348 | 306 | 5 / 4 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1973 | RSSSF + ogol | 16 | 125 (125) | 270 | 205 | 6 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1974 | RSSSF + ogol | 14 | 126 (126) | 299 | 286 | 3 / 2 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1975 | RSSSF + ogol | 16 | 106 (106) | 249 | 228 | 1 / 4 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1976 | RSSSF + ogol | 23 | 189 (251) | 468 | 445 | 5 / 7 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1977 | RSSSF + ogol | 12 | 135 (135) | 275 | 266 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1978 | RSSSF + ogol | 12 | 144 (144) | 301 | 299 | 1 / 2 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1979 | RSSSF + ogol | 16 | 273 (273) | 651 | 644 | 0 / 5 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1980 | RSSSF + ogol | 21 | 119 (119) | 289 | 273 | 4 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1981 | RSSSF + ogol | 12 | 162 (162) | 343 | 312 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1982 | RSSSF + ogol | 12 | 200 (201) | 393 | 366 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1983 | RSSSF + ogol | 12 | 191 (191) | 418 | 412 | 1 / 5 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1984 | RSSSF + ogol | 14 | 194 (194) | 375 | 373 | 3 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1985 | RSSSF + ogol | 14 | 210 (207) | 371 | 236 | 1 / 4 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1986 | RSSSF + ogol | 16 | 240 (240) | 500 | 264 | 0 / 4 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1987 | RSSSF + ogol | 16 | 248 (248) | 429 | 421 | 0 / 4 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1988 | RSSSF + ogol | 16 | 240 (240) | 522 | 2 | 1 / 2 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1989 | RSSSF + ogol | 17 | 192 (188) | 409 | 0 | 5 / 2 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1990 | RSSSF + ogol | 18 | 307 (307) | 686 | 1 | 2 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1970 | RSSSF + ogol | 28 | 300 (300) | 771 | 694 | 2 / 4 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1971 | RSSSF + ogol | 21 | 177 (177) | 388 | 347 | 4 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1972 | RSSSF + ogol | 20 | 157 (157) | 348 | 306 | 5 / 4 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF + ogol | 16 | 125 (125) | 270 | 205 | 6 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF + ogol | 14 | 126 (126) | 299 | 286 | 3 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1975 | RSSSF + ogol | 16 | 106 (106) | 249 | 228 | 1 / 4 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF + ogol | 23 | 189 (251) | 468 | 445 | 5 / 7 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1977 | RSSSF + ogol | 12 | 135 (135) | 275 | 266 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1978 | RSSSF + ogol | 12 | 144 (144) | 301 | 299 | 1 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF + ogol | 16 | 273 (273) | 651 | 644 | 0 / 5 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF + ogol | 21 | 119 (119) | 289 | 273 | 4 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1981 | RSSSF + ogol | 12 | 162 (162) | 343 | 312 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1982 | RSSSF + ogol | 12 | 200 (201) | 393 | 366 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF + ogol | 12 | 191 (191) | 418 | 412 | 1 / 5 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF + ogol | 14 | 194 (194) | 375 | 373 | 3 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF + ogol | 14 | 210 (207) | 371 | 236 | 1 / 4 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF + ogol | 16 | 240 (240) | 500 | 264 | 0 / 4 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF + ogol | 16 | 248 (248) | 429 | 421 | 0 / 4 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF + ogol | 16 | 240 (240) | 522 | 2 | 1 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF + ogol | 17 | 192 (188) | 409 | 0 | 5 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF + ogol | 18 | 307 (307) | 686 | 1 | 2 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1991 | RSSSF + ogol | 24 | 288 (288) | 553 | 0 | 8 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
-| 1992 | RSSSF + ogol | 24 | 209 (209) | 456 | 194 | 6 / 0 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1993 | RSSSF + ogol | 23 | 185 (185) | 406 | 153 | 6 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1992 | RSSSF + ogol | 24 | 209 (209) | 456 | 194 | 6 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1993 | RSSSF + ogol | 23 | 185 (185) | 406 | 153 | 6 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF + ogol | 12 | 132 (132) | 334 | 0 | 1 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF + ogol | 12 | 132 (132) | 302 | 4 | 4 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
-| 1996 | RSSSF + ogol | 13 | 186 (186) | 445 | 1 | 3 / 2 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1997 | RSSSF + ogol | 12 | 146 (146) | 375 | 0 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1998 | RSSSF + ogol | 12 | 110 (110) | 282 | 5 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1999 | RSSSF + ogol | 12 | 127 (127) | 312 | 312 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2000 | RSSSF + ogol | 12 | 114 (114) | 327 | 327 | 1 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2001 | RSSSF + ogol | 12 | 92 (92) | 243 | 232 | 2 / 1 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1996 | RSSSF + ogol | 13 | 186 (186) | 445 | 1 | 3 / 2 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 12 | 146 (146) | 375 | 0 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF + ogol | 12 | 110 (110) | 282 | 5 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF + ogol | 12 | 127 (127) | 312 | 312 | 2 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 12 | 114 (114) | 327 | 327 | 1 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 12 | 92 (92) | 243 | 232 | 2 / 1 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 8 | 56 (56) | 155 | 149 | 2 / 0 | Caldense | RSSSF (classificação geral publicada) |
 | 2003 | RSSSF + ogol | 13 | 78 (78) | 252 | 250 | 0 / 1 | Cruzeiro | RSSSF (classificação geral publicada) |
-| 2004 | RSSSF + ogol | 14 | 97 (97) | 293 | 275 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2005 | RSSSF + ogol | 12 | 72 (72) | 208 | 208 | 1 / 0 | Ipatinga | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2006 | RSSSF + ogol | 12 | 72 (72) | 218 | 214 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2004 | RSSSF + ogol | 14 | 97 (97) | 293 | 275 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 12 | 72 (72) | 208 | 208 | 1 / 0 | Ipatinga | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 12 | 72 (72) | 218 | 214 | 1 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 72 (72) | 201 | 201 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 12 | 72 (72) | 208 | 208 | 2 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 12 | 80 (80) | 220 | 220 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2009 | RSSSF + ogol | 12 | 80 (80) | 220 | 220 | 1 / 1 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 12 | 80 (80) | 248 | 248 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 12 | 72 (72) | 246 | 211 | 2 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 12 | 72 (72) | 195 | 190 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
-| 2013 | RSSSF + ogol | 12 | 72 (72) | 209 | 197 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2013 | RSSSF + ogol | 12 | 72 (72) | 209 | 197 | 2 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2014 | RSSSF + ogol | 12 | 72 (72) | 168 | 165 | 2 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 2015 | RSSSF + ogol | 12 | 72 (72) | 156 | 156 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
-| 2016 | RSSSF + ogol | 12 | 72 (72) | 173 | 168 | 1 / 2 | América-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2016 | RSSSF + ogol | 12 | 72 (72) | 173 | 168 | 1 / 2 | América-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2017 | RSSSF + ogol | 12 | 72 (72) | 160 | 155 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
 | 2018 | RSSSF + ogol | 12 | 76 (76) | 164 | 157 | 0 / 2 | Cruzeiro | RSSSF (classificação geral publicada) |
 | 2019 | RSSSF + ogol | 12 | 76 (76) | 194 | 192 | 2 / 0 | Cruzeiro | RSSSF (classificação geral publicada) |
-| 2020 | RSSSF + ogol | 12 | 72 (75) | 163 | 163 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2020 | RSSSF + ogol | 12 | 72 (75) | 163 | 163 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 12 | 72 (75) | 152 | 152 | 2 / 0 | Atlético-MG | RSSSF (classificação geral publicada) |
-| 2022 | RSSSF + ogol | 12 | 73 (78) | 159 | 152 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2023 | RSSSF + ogol | 12 | 59 (66) | 145 | 145 | 1 / 3 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2024 | RSSSF + ogol | 12 | 60 (66) | 168 | 157 | 3 / 1 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2025 | RSSSF + ogol | 12 | 54 (60) | 118 | 115 | 4 / 0 | Atlético-MG | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2026 | RSSSF + ogol | 12 | 53 (59) | 126 | 126 | 5 / 0 | Cruzeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2022 | RSSSF + ogol | 12 | 73 (78) | 159 | 152 | 0 / 2 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 12 | 59 (66) | 145 | 145 | 1 / 3 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 12 | 60 (66) | 168 | 157 | 3 / 1 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2025 | RSSSF + ogol | 12 | 54 (60) | 118 | 115 | 4 / 0 | Atlético-MG | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 12 | 53 (59) | 126 | 126 | 5 / 0 | Cruzeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 

@@ -199,6 +199,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1982: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia
 - 1991: jogos do Futebol Nacional (D-60): a página da RSSSF só tem um jogo (Bahia 1x1 Vitória)
 - 1999: título dividido entre Bahia e Vitória (D-07)
+- 2022: rebaixados: UNIRB (último) e Vitória da Conquista (penúltimo), pelo regulamento (Wikipédia pt, Campeonato Baiano de 2022, e Futebol Nacional); a página diz só "o lanterna é rebaixado" (RC5-445)
 
 ## 6. Campeões, acessos, rebaixados e punições
 
@@ -226,7 +227,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 28 no total; quem mais teve: Itabuna-BA (3), Fluminense-BA (2), Catuense (2), Jacobina (2), Itapagipe (1), Guarany-BA (1), SMTC (1), Eunápolis (1).
+**Rebaixamentos:** 29 no total; quem mais teve: Itabuna-BA (3), Fluminense-BA (2), Catuense (2), Jacobina (2), Itapagipe (1), Guarany-BA (1), SMTC (1), Eunápolis (1).
 
 **Punições em pontos:**
 

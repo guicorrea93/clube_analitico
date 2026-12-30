@@ -32,8 +32,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1951 | RSSSF | 5 | 14 (0) | 79 | 0 | 1 / 0 | Ferroviário-RO | RSSSF (classificação geral publicada) |
 | 1952 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1953 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1954 | RSSSF | 5 | 17 (0) | 78 | 0 | 0 / 1 | Moto Clube-RO | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1955 | RSSSF | 6 | 17 (0) | 73 | 7 | 2 / 0 | Ferroviário-RO | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1954 | RSSSF | 5 | 17 (0) | 78 | 0 | 0 / 1 | Moto Clube-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1955 | RSSSF | 6 | 17 (0) | 73 | 7 | 2 / 0 | Ferroviário-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1956 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1957 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1958 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -51,60 +51,60 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1970 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1971 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1972 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1973 | RSSSF | 2 | 1 (0) | 0 | 0 | 0 / 0 | São Domingos-RO | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1973 | RSSSF | 2 | 1 (0) | 0 | 0 | 0 / 0 | São Domingos-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1975 | RSSSF | 9 | 65 (0) | 169 | 0 | 2 / 3 | Moto Clube-RO | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1976 | RSSSF | 9 | 56 (0) | 157 | 0 | 4 / 2 | Moto Clube-RO | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1975 | RSSSF | 9 | 65 (0) | 169 | 0 | 2 / 3 | Moto Clube-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 9 | 56 (0) | 157 | 0 | 4 / 2 | Moto Clube-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1977 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1978 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1979 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1980 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1981 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1982 | RSSSF | 8 | 15 (0) | 41 | 5 | 0 / 0 | Flamengo-RO | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1983 | RSSSF | 8 | 14 (0) | 34 | 0 | 0 / 0 | Flamengo-RO | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1984 | RSSSF | 15 | 28 (0) | 62 | 26 | 0 / 0 | Ypiranga-RO | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1985 | RSSSF | 9 | 64 (0) | 125 | 88 | 0 / 3 | Flamengo-RO | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1982 | RSSSF | 8 | 15 (0) | 41 | 5 | 0 / 0 | Flamengo-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 8 | 14 (0) | 34 | 0 | 0 / 0 | Flamengo-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF | 15 | 28 (0) | 62 | 26 | 0 / 0 | Ypiranga-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 9 | 64 (0) | 125 | 88 | 0 / 3 | Flamengo-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 7 | 46 (0) | 113 | 107 | 4 / 0 | Ferroviário-RO | RSSSF (classificação geral publicada) |
-| 1987 | RSSSF | 5 | 9 (0) | 25 | 9 | 0 / 0 | Ferroviário-RO | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1987 | RSSSF | 5 | 9 (0) | 25 | 9 | 0 / 0 | Ferroviário-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1991 | RSSSF + ogol | 9 | 74 (74) | 147 | 0 | 1 / 2 | Ji-Paraná | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1992 | RSSSF | 11 | 112 (0) | 282 | 0 | 6 / 0 | Ji-Paraná | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1993 | RSSSF | 11 | 107 (0) | 249 | 0 | 10 / 0 | SE Ariquemes | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1991 | RSSSF + ogol | 9 | 74 (74) | 147 | 0 | 1 / 2 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF | 11 | 112 (0) | 282 | 0 | 6 / 0 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1993 | RSSSF | 11 | 107 (0) | 249 | 0 | 10 / 0 | SE Ariquemes | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 7 | 54 (0) | 104 | 0 | 5 / 0 | SE Ariquemes | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF | 7 | 54 (0) | 133 | 0 | 3 / 0 | Ji-Paraná | RSSSF (classificação geral publicada) |
 | 1996 | RSSSF | 5 | 20 (0) | 43 | 0 | 3 / 0 | Ji-Paraná | RSSSF (classificação geral publicada) |
-| 1997 | RSSSF | 6 | 18 (0) | 49 | 0 | 2 / 0 | Ji-Paraná | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1998 | RSSSF | 4 | 13 (0) | 44 | 0 | 2 / 0 | Ji-Paraná | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1999 | RSSSF | 9 | 38 (0) | 107 | 0 | 1 / 1 | Ji-Paraná | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2000 | RSSSF | 11 | 56 (0) | 206 | 0 | 2 / 0 | Guajará | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2001 | RSSSF | 8 | 38 (0) | 108 | 0 | 2 / 1 | Ji-Paraná | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2002 | RSSSF | 6 | 44 (0) | 128 | 0 | 2 / 0 | CFA | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2003 | RSSSF + ogol | 9 | 38 (2) | 137 | 88 | 2 / 0 | União Cacoalense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2004 | RSSSF | 8 | 38 (0) | 137 | 0 | 2 / 1 | União Cacoalense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2005 | RSSSF | 7 | 47 (0) | 169 | 163 | 0 / 1 | Vilhena | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2006 | RSSSF | 7 | 48 (0) | 177 | 21 | 0 / 1 | Ulbra-RO | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2007 | RSSSF + ogol | 7 | 48 (48) | 155 | 0 | 1 / 1 | Ulbra-RO | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1997 | RSSSF | 6 | 18 (0) | 49 | 0 | 2 / 0 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF | 4 | 13 (0) | 44 | 0 | 2 / 0 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF | 9 | 38 (0) | 107 | 0 | 1 / 1 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 11 | 56 (0) | 206 | 0 | 2 / 0 | Guajará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF | 8 | 38 (0) | 108 | 0 | 2 / 1 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF | 6 | 44 (0) | 128 | 0 | 2 / 0 | CFA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 9 | 38 (2) | 137 | 88 | 2 / 0 | União Cacoalense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF | 8 | 38 (0) | 137 | 0 | 2 / 1 | União Cacoalense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF | 7 | 47 (0) | 169 | 163 | 0 / 1 | Vilhena | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF | 7 | 48 (0) | 177 | 21 | 0 / 1 | Ulbra-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 7 | 48 (48) | 155 | 0 | 1 / 1 | Ulbra-RO | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 8 | 62 (62) | 164 | 0 | 2 / 0 | Ulbra-RO | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 8 | 62 (62) | 255 | 0 | 2 / 0 | Vilhena | RSSSF (classificação geral publicada) |
-| 2010 | RSSSF + ogol | 8 | 62 (62) | 224 | 147 | 0 / 2 | Vilhena | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2010 | RSSSF + ogol | 8 | 62 (62) | 224 | 147 | 0 / 2 | Vilhena | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2011 | RSSSF + ogol | 6 | 36 (36) | 93 | 0 | 2 / 0 | Espigão | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 8 | 62 (62) | 196 | 0 | 0 / 2 | Ji-Paraná | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2012 | RSSSF + ogol | 8 | 62 (62) | 196 | 0 | 0 / 2 | Ji-Paraná | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2013 | RSSSF + ogol | 7 | 48 (48) | 139 | 0 | 2 / 0 | Vilhena | RSSSF (classificação geral publicada) |
-| 2014 | RSSSF + ogol | 7 | 48 (48) | 137 | 137 | 1 / 0 | Vilhena | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2015 | RSSSF + ogol | 5 | 26 (26) | 66 | 66 | 5 / 0 | Genus | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2016 | RSSSF + ogol | 8 | 60 (59) | 168 | 145 | 3 / 1 | Rondoniense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2017 | RSSSF + ogol | 8 | 62 (62) | 156 | 131 | 5 / 0 | Real Ariquemes | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2018 | RSSSF + ogol | 8 | 63 (62) | 163 | 161 | 4 / 1 | Real Ariquemes | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2019 | RSSSF + ogol | 10 | 46 (46) | 127 | 125 | 5 / 0 | Vilhenense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2020 | RSSSF + ogol | 11 | 52 (56) | 86 | 78 | 3 / 2 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2021 | RSSSF + ogol | 8 | 30 (30) | 64 | 64 | 1 / 2 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2022 | RSSSF + ogol | 6 | 23 (23) | 66 | 62 | 5 / 0 | Real Ariquemes | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2023 | RSSSF + ogol | 8 | 36 (36) | 68 | 68 | 0 / 0 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2024 | RSSSF + ogol | 6 | 36 (36) | 81 | 81 | 4 / 0 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2025 | RSSSF + ogol | 7 | 48 (48) | 112 | 108 | 0 / 0 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2026 | RSSSF + ogol | 7 | 48 (48) | 114 | 110 | 4 / 0 | Guaporé | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2014 | RSSSF + ogol | 7 | 48 (48) | 137 | 137 | 1 / 0 | Vilhena | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2015 | RSSSF + ogol | 5 | 26 (26) | 66 | 66 | 5 / 0 | Genus | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 8 | 60 (59) | 168 | 145 | 3 / 1 | Rondoniense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 8 | 62 (62) | 156 | 131 | 5 / 0 | Real Ariquemes | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 8 | 63 (62) | 163 | 161 | 4 / 1 | Real Ariquemes | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2019 | RSSSF + ogol | 10 | 46 (46) | 127 | 125 | 5 / 0 | Vilhenense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 11 | 52 (56) | 86 | 78 | 3 / 2 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 8 | 30 (30) | 64 | 64 | 1 / 2 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 6 | 23 (23) | 66 | 62 | 5 / 0 | Real Ariquemes | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 8 | 36 (36) | 68 | 68 | 0 / 0 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 6 | 36 (36) | 81 | 81 | 4 / 0 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2025 | RSSSF + ogol | 7 | 48 (48) | 112 | 108 | 0 / 0 | Gazin Porto Velho EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 7 | 48 (48) | 114 | 110 | 4 / 0 | Guaporé | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 

@@ -19,118 +19,118 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1915 | RSSSF + ogol | 6 | 18 (18) | 35 | 0 | 2 / 0 | Flamengo Recife | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1916 | RSSSF + ogol | 9 | 34 (34) | 152 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1917 | RSSSF + ogol | 9 | 30 (30) | 150 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1915 | RSSSF + ogol | 6 | 18 (18) | 35 | 0 | 2 / 0 | Flamengo Recife | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1916 | RSSSF + ogol | 9 | 34 (34) | 152 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1917 | RSSSF + ogol | 9 | 30 (30) | 150 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1918 | RSSSF + ogol | 6 | 30 (30) | 141 | 0 | 1 / 0 | América-PE | RSSSF (classificação geral publicada) |
 | 1919 | RSSSF + ogol | 8 | 28 (28) | 131 | 0 | 1 / 0 | América-PE | RSSSF (classificação geral publicada) |
-| 1920 | RSSSF | 8 | 51 (0) | 160 | 0 | 1 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1921 | RSSSF | 8 | 50 (0) | 155 | 0 | 1 / 1 | América-PE | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1920 | RSSSF | 8 | 51 (0) | 160 | 0 | 1 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1921 | RSSSF | 8 | 50 (0) | 155 | 0 | 1 / 1 | América-PE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1922 | RSSSF | 8 | 28 (0) | 72 | 0 | 1 / 0 | América-PE | RSSSF (classificação geral publicada) |
-| 1923 | RSSSF | 8 | 56 (0) | 218 | 0 | 0 / 1 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1924 | RSSSF | 8 | 41 (0) | 173 | 0 | 0 / 1 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1925 | RSSSF | 6 | 30 (0) | 120 | 0 | 0 / 1 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1926 | RSSSF | 8 | 38 (0) | 117 | 0 | 0 / 1 | Torre | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1923 | RSSSF | 8 | 56 (0) | 218 | 0 | 0 / 1 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1924 | RSSSF | 8 | 41 (0) | 173 | 0 | 0 / 1 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1925 | RSSSF | 6 | 30 (0) | 120 | 0 | 0 / 1 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1926 | RSSSF | 8 | 38 (0) | 117 | 0 | 0 / 1 | Torre | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1927 | RSSSF | 7 | 42 (0) | 131 | 0 | 1 / 0 | América-PE | RSSSF (classificação geral publicada) |
 | 1928 | RSSSF | 7 | 42 (0) | 162 | 0 | 1 / 0 | Sport | RSSSF (classificação geral publicada) |
-| 1929 | RSSSF | 8 | 49 (0) | 155 | 0 | 0 / 1 | Torre | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1929 | RSSSF | 8 | 49 (0) | 155 | 0 | 0 / 1 | Torre | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1930 | RSSSF | 8 | 36 (0) | 139 | 0 | 1 / 0 | Torre | RSSSF (classificação geral publicada) |
 | 1931 | RSSSF | 11 | 55 (0) | 314 | 0 | 1 / 0 | Santa Cruz | RSSSF (classificação geral publicada) |
-| 1932 | RSSSF | 11 | 52 (0) | 296 | 0 | 2 / 0 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1933 | RSSSF | 14 | 87 (0) | 433 | 0 | 2 / 0 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1934 | RSSSF | 8 | 57 (0) | 257 | 0 | 1 / 0 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1935 | RSSSF | 8 | 56 (0) | 359 | 0 | 1 / 0 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1932 | RSSSF | 11 | 52 (0) | 296 | 0 | 2 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1933 | RSSSF | 14 | 87 (0) | 433 | 0 | 2 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1934 | RSSSF | 8 | 57 (0) | 257 | 0 | 1 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1935 | RSSSF | 8 | 56 (0) | 359 | 0 | 1 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1936 | RSSSF | 9 | 56 (0) | 349 | 0 | 1 / 0 | Tramways-PE | RSSSF (classificação geral publicada) |
-| 1937 | RSSSF | 9 | 67 (0) | 375 | 0 | 0 / 1 | Tramways-PE | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1938 | RSSSF | 8 | 59 (0) | 336 | 0 | 3 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1939 | RSSSF | 5 | 40 (0) | 204 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1940 | RSSSF | 8 | 76 (0) | 331 | 0 | 2 / 1 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1941 | RSSSF | 7 | 35 (0) | 194 | 0 | 1 / 2 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1942 | RSSSF | 5 | 47 (0) | 186 | 0 | 6 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1943 | RSSSF | 6 | 22 (0) | 110 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1944 | RSSSF | 7 | 67 (0) | 311 | 0 | 2 / 1 | América-PE | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1945 | RSSSF | 7 | 52 (0) | 266 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1946 | RSSSF | 6 | 27 (0) | 125 | 0 | 1 / 1 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1947 | RSSSF | 7 | 67 (0) | 316 | 0 | 3 / 0 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1948 | RSSSF | 5 | 33 (0) | 132 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1949 | RSSSF | 8 | 41 (0) | 183 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1950 | RSSSF | 5 | 43 (0) | 152 | 0 | 1 / 1 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1951 | RSSSF | 5 | 43 (0) | 144 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1952 | RSSSF | 7 | 72 (0) | 210 | 0 | 1 / 1 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1953 | RSSSF | 7 | 48 (0) | 193 | 0 | 1 / 2 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1954 | RSSSF | 7 | 54 (0) | 170 | 0 | 2 / 2 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1955 | RSSSF | 8 | 67 (0) | 237 | 0 | 1 / 1 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1956 | RSSSF | 8 | 67 (0) | 220 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1957 | RSSSF | 8 | 74 (0) | 288 | 0 | 5 / 0 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1958 | RSSSF | 9 | 102 (0) | 393 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1959 | RSSSF | 6 | 63 (0) | 228 | 0 | 2 / 0 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1960 | RSSSF | 6 | 61 (0) | 279 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1961 | RSSSF | 7 | 65 (0) | 204 | 0 | 1 / 1 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1962 | RSSSF | 6 | 62 (0) | 193 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1963 | RSSSF | 8 | 89 (0) | 260 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1964 | RSSSF | 8 | 86 (0) | 311 | 0 | 1 / 1 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1965 | RSSSF | 7 | 75 (0) | 257 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1966 | RSSSF | 8 | 89 (0) | 301 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1967 | RSSSF | 8 | 53 (0) | 140 | 0 | 3 / 0 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1968 | RSSSF | 8 | 63 (0) | 191 | 0 | 2 / 1 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1969 | RSSSF | 8 | 90 (0) | 281 | 0 | 2 / 0 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1970 | RSSSF | 8 | 89 (0) | 228 | 0 | 2 / 0 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1971 | RSSSF | 6 | 48 (0) | 127 | 0 | 1 / 3 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1972 | RSSSF | 8 | 86 (0) | 228 | 0 | 1 / 2 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1937 | RSSSF | 9 | 67 (0) | 375 | 0 | 0 / 1 | Tramways-PE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1938 | RSSSF | 8 | 59 (0) | 336 | 0 | 3 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1939 | RSSSF | 5 | 40 (0) | 204 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1940 | RSSSF | 8 | 76 (0) | 331 | 0 | 2 / 1 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1941 | RSSSF | 7 | 35 (0) | 194 | 0 | 1 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1942 | RSSSF | 5 | 47 (0) | 186 | 0 | 6 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1943 | RSSSF | 6 | 22 (0) | 110 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1944 | RSSSF | 7 | 67 (0) | 311 | 0 | 2 / 1 | América-PE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1945 | RSSSF | 7 | 52 (0) | 266 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1946 | RSSSF | 6 | 27 (0) | 125 | 0 | 1 / 1 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1947 | RSSSF | 7 | 67 (0) | 316 | 0 | 3 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1948 | RSSSF | 5 | 33 (0) | 132 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1949 | RSSSF | 8 | 41 (0) | 183 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1950 | RSSSF | 5 | 43 (0) | 152 | 0 | 1 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1951 | RSSSF | 5 | 43 (0) | 144 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1952 | RSSSF | 7 | 72 (0) | 210 | 0 | 1 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1953 | RSSSF | 7 | 48 (0) | 193 | 0 | 1 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1954 | RSSSF | 7 | 54 (0) | 170 | 0 | 2 / 2 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1955 | RSSSF | 8 | 67 (0) | 237 | 0 | 1 / 1 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1956 | RSSSF | 8 | 67 (0) | 220 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1957 | RSSSF | 8 | 74 (0) | 288 | 0 | 5 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1958 | RSSSF | 9 | 102 (0) | 393 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1959 | RSSSF | 6 | 63 (0) | 228 | 0 | 2 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1960 | RSSSF | 6 | 61 (0) | 279 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1961 | RSSSF | 7 | 65 (0) | 204 | 0 | 1 / 1 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1962 | RSSSF | 6 | 62 (0) | 193 | 0 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1963 | RSSSF | 8 | 89 (0) | 260 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1964 | RSSSF | 8 | 86 (0) | 311 | 0 | 1 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1965 | RSSSF | 7 | 75 (0) | 257 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1966 | RSSSF | 8 | 89 (0) | 301 | 0 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1967 | RSSSF | 8 | 53 (0) | 140 | 0 | 3 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1968 | RSSSF | 8 | 63 (0) | 191 | 0 | 2 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1969 | RSSSF | 8 | 90 (0) | 281 | 0 | 2 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1970 | RSSSF | 8 | 89 (0) | 228 | 0 | 2 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1971 | RSSSF | 6 | 48 (0) | 127 | 0 | 1 / 3 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1972 | RSSSF | 8 | 86 (0) | 228 | 0 | 1 / 2 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1973 | RSSSF | 8 | 120 (0) | 339 | 0 | 4 / 0 | Santa Cruz | RSSSF (classificação geral publicada) |
-| 1974 | RSSSF | 9 | 104 (0) | 301 | 0 | 0 / 0 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1975 | RSSSF | 8 | 107 (0) | 307 | 0 | 1 / 3 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1976 | RSSSF + ogol | 8 | 109 (109) | 304 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1977 | RSSSF | 6 | 96 (0) | 220 | 0 | 2 / 1 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1978 | RSSSF | 8 | 89 (0) | 283 | 0 | 5 / 1 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1979 | RSSSF | 9 | 126 (0) | 374 | 0 | 5 / 5 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1980 | RSSSF | 10 | 146 (0) | 374 | 0 | 1 / 9 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1981 | RSSSF | 10 | 160 (0) | 430 | 0 | 6 / 1 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1982 | RSSSF | 12 | 177 (0) | 499 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1974 | RSSSF | 9 | 104 (0) | 301 | 0 | 0 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1975 | RSSSF | 8 | 107 (0) | 307 | 0 | 1 / 3 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF + ogol | 8 | 109 (109) | 304 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1977 | RSSSF | 6 | 96 (0) | 220 | 0 | 2 / 1 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1978 | RSSSF | 8 | 89 (0) | 283 | 0 | 5 / 1 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF | 9 | 126 (0) | 374 | 0 | 5 / 5 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF | 10 | 146 (0) | 374 | 0 | 1 / 9 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1981 | RSSSF | 10 | 160 (0) | 430 | 0 | 6 / 1 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1982 | RSSSF | 12 | 177 (0) | 499 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1983 | RSSSF | 11 | 166 (0) | 473 | 0 | 5 / 13 | Santa Cruz | RSSSF (classificação geral publicada) |
-| 1984 | RSSSF | 11 | 155 (0) | 414 | 0 | 0 / 0 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1985 | RSSSF | 11 | 158 (0) | 414 | 0 | 8 / 4 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1986 | RSSSF | 11 | 114 (0) | 325 | 0 | 9 / 2 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1987 | RSSSF | 11 | 160 (0) | 375 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1988 | RSSSF | 10 | 101 (0) | 268 | 0 | 4 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1989 | RSSSF | 12 | 143 (0) | 370 | 0 | 4 / 1 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1990 | RSSSF | 12 | 139 (0) | 357 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1991 | RSSSF + ogol | 13 | 91 (2) | 286 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1992 | RSSSF | 9 | 101 (0) | 255 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1993 | RSSSF | 9 | 93 (0) | 273 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1994 | RSSSF | 16 | 177 (0) | 512 | 0 | 3 / 6 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1995 | RSSSF | 10 | 184 (0) | 571 | 0 | 4 / 0 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1996 | RSSSF | 9 | 124 (0) | 322 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1997 | RSSSF | 12 | 112 (0) | 295 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1998 | RSSSF | 12 | 137 (0) | 408 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1999 | RSSSF + ogol | 10 | 133 (133) | 343 | 0 | 3 / 2 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2000 | RSSSF + ogol | 10 | 121 (121) | 363 | 0 | 5 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2001 | RSSSF + ogol | 10 | 135 (124) | 377 | 0 | 3 / 0 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2002 | RSSSF + ogol | 10 | 92 (92) | 254 | 0 | 3 / 0 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2003 | RSSSF + ogol | 10 | 111 (111) | 363 | 10 | 2 / 2 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2004 | RSSSF + ogol | 10 | 92 (92) | 268 | 255 | 3 / 1 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1984 | RSSSF | 11 | 155 (0) | 414 | 0 | 0 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 11 | 158 (0) | 414 | 0 | 8 / 4 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF | 11 | 114 (0) | 325 | 0 | 9 / 2 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF | 11 | 160 (0) | 375 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 10 | 101 (0) | 268 | 0 | 4 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF | 12 | 143 (0) | 370 | 0 | 4 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF | 12 | 139 (0) | 357 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF + ogol | 13 | 91 (2) | 286 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF | 9 | 101 (0) | 255 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1993 | RSSSF | 9 | 93 (0) | 273 | 0 | 0 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF | 16 | 177 (0) | 512 | 0 | 3 / 6 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF | 10 | 184 (0) | 571 | 0 | 4 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF | 9 | 124 (0) | 322 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 12 | 112 (0) | 295 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF | 12 | 137 (0) | 408 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF + ogol | 10 | 133 (133) | 343 | 0 | 3 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 10 | 121 (121) | 363 | 0 | 5 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 10 | 135 (124) | 377 | 0 | 3 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 10 | 92 (92) | 254 | 0 | 3 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 10 | 111 (111) | 363 | 10 | 2 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 10 | 92 (92) | 268 | 255 | 3 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 10 | 90 (90) | 277 | 0 | 3 / 0 | Santa Cruz | RSSSF (classificação geral publicada) |
-| 2006 | RSSSF + ogol | 10 | 92 (92) | 255 | 0 | 3 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2006 | RSSSF + ogol | 10 | 92 (92) | 255 | 0 | 3 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 10 | 90 (90) | 266 | 0 | 3 / 0 | Sport | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 12 | 132 (102) | 384 | 0 | 2 / 3 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2008 | RSSSF + ogol | 12 | 132 (102) | 384 | 0 | 2 / 3 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 12 | 132 (132) | 373 | 0 | 3 / 0 | Sport | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 12 | 144 (144) | 409 | 284 | 3 / 0 | Sport | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 12 | 144 (144) | 378 | 0 | 2 / 0 | Santa Cruz | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 12 | 138 (138) | 357 | 0 | 1 / 1 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2013 | RSSSF + ogol | 12 | 138 (138) | 380 | 242 | 2 / 6 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2014 | RSSSF + ogol | 12 | 140 (110) | 311 | 309 | 3 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2015 | RSSSF + ogol | 12 | 124 (124) | 292 | 292 | 5 / 0 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2016 | RSSSF + ogol | 12 | 92 (92) | 187 | 0 | 1 / 3 | Santa Cruz | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2017 | RSSSF + ogol | 12 | 95 (95) | 220 | 210 | 9 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2018 | RSSSF + ogol | 11 | 64 (64) | 145 | 140 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2019 | RSSSF + ogol | 10 | 54 (54) | 153 | 146 | 2 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2020 | RSSSF + ogol | 10 | 57 (57) | 134 | 125 | 3 / 0 | Salgueiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2021 | RSSSF + ogol | 10 | 57 (57) | 142 | 0 | 1 / 3 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2022 | RSSSF + ogol | 10 | 57 (57) | 167 | 0 | 1 / 1 | Náutico | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2023 | RSSSF + ogol | 13 | 84 (84) | 198 | 40 | 2 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2024 | RSSSF + ogol | 10 | 53 (53) | 134 | 0 | 1 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2025 | RSSSF + ogol | 10 | 53 (53) | 125 | 117 | 1 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2026 | RSSSF + ogol | 8 | 38 (38) | 111 | 99 | 6 / 0 | Sport | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2012 | RSSSF + ogol | 12 | 138 (138) | 357 | 0 | 1 / 1 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 12 | 138 (138) | 380 | 242 | 2 / 6 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 12 | 140 (110) | 311 | 309 | 3 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2015 | RSSSF + ogol | 12 | 124 (124) | 292 | 292 | 5 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 12 | 92 (92) | 187 | 0 | 1 / 3 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 12 | 95 (95) | 220 | 210 | 9 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 11 | 64 (64) | 145 | 140 | 2 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2019 | RSSSF + ogol | 10 | 54 (54) | 153 | 146 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 10 | 57 (57) | 134 | 125 | 3 / 0 | Salgueiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 10 | 57 (57) | 142 | 0 | 1 / 3 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 10 | 57 (57) | 167 | 0 | 1 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 13 | 84 (84) | 198 | 40 | 2 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 10 | 53 (53) | 134 | 0 | 1 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2025 | RSSSF + ogol | 10 | 53 (53) | 125 | 117 | 1 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 8 | 38 (38) | 111 | 99 | 6 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 
@@ -1965,8 +1965,9 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 - 4 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
 - mando invertido no ogol — RSSSF Petrolina 1-1 Vitória das Tabocas, ogol Vitória das Tabocas 1-1 Petrolina (2020-08-01); fica a RSSSF
 - "os dois 
-últimos são rebaixad" na página, mas Vitória das Tabocas joga a edição seguinte: não marcado
-- rebaixados pela regra escrita na página (os últimos da classificação final): Decisão
+últimos são rebaixad" na página, mas Retrô FC joga a edição seguinte: não marcado
+- "os dois 
+últimos são rebaixad" na página, mas Central joga a edição seguinte: não marcado
 
 ### 2021
 

@@ -215,6 +215,18 @@ for _arq in ("pr1961.htm", "pr1962.htm"):
 # linha e o leitor perdia o jogo (o Operário ficava com 35 dos 36 jogos da tabela da página)
 rsssf.CORRECOES["pr1961.htm"].insert(0, (r"(Coritiba[ \t]+1-1 Operario)[ \t]+Prorrogacao: 0-0[ \t]*$", r"\1  [aet 0-0]",
                                          "prorrogação colada no 4º jogo da final da Zona Sul"))
+# 1926 (D-264, RC5-449): faltavam 7 jogos da página: o "0Palestra Itália 2-1 Atlético" de 09/05 (zero colado ao nome) e os
+# 6 W.O. escritos "w-o" (o da esquerda venceu: Campo Alegre, Paraná e Savóia desistiram; a tabela da página os dá assim);
+# as datas "[Out" / "31]" vinham em duas linhas; o Coritiba 13-1 Paraná de 07/11 foi anulado (o Paraná desistiu) e sai
+rsssf.CORRECOES.setdefault("pr1926.htm", []).extend([
+    (r"(?m)^0(?=Palestra)", "", "zero colado ao nome (\"0Palestra Itália 2-1 Atlético\", 09/05)"),
+    (r"\[Out\s*\n\s*31\]", "[Oct 31]", "data \"[Out\" / \"31]\" em duas linhas"),
+    (r"\[Nov\s*\n\s*07\]", "[Nov 7]", "data \"[Nov\" / \"07]\" em duas linhas"),
+    (r"(?m)^[ \t]*Coritiba[ \t]+13-1[ \t]+Paraná[ \t]*\n[ \t]*annulled \*[ \t]*\n", "",
+     "Coritiba 13-1 Paraná anulado (o Paraná desistiu; a tabela da página não o conta)"),
+    (r"(?m)^([^\n\[]*?\S)[ \t]+w-o[ \t]+(\S[^\n]*?)[ \t]*$", r"\1  W-0  \2",
+     "W.O. \"w-o\": o da esquerda venceu (a tabela da página)"),
+])
 
 MESES_PT ="jan fev mar abr mai jun jul ago set out nov dez".split()
 

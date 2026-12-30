@@ -4219,3 +4219,27 @@ e PR 1926 (Coritiba, "vice incerto", espera a 3ª fonte) ficam como estão.
 **Mudam:** bra-mt-1 (só 1942). Teste de carga: OK (1 clube novo).
 
 **Agente 1:** recarregar bra-mt-1 (junto com as outras, depois da reconferência); o vice de 1942 muda.
+
+## Parecer da revisão de 29/12 (2º, Brasil): parte 1, D-263 e os altos — 30/12/2026
+
+Reconferência das partes A, B e C (revisão fd9f1c794): a ordem da parte C mudava 131 terceiros. Esta parte refaz a ordem
+pela D-263 e trata os 5 altos. Vices mudam só pelas decisões D-264 e D-265.
+
+| id | situação | como está no pacote |
+|---|---|---|
+| D-263 (RC5-446 em parte) | feito | nos 26 `classificacao()`: volta a ordem de antes da parte C (fase alcançada, pontos da última fase, pontos da fase de nível, pontos, vitórias, saldo, gols pró) e os pontos por jogo só no caso da D-247: todos os que pararam no mesmo alcance jogaram a mesma fase de liga, em grupos com nome e de tamanhos diferentes, e o grupo só conta como liga quando o clube enfrentou dois ou mais nele (a chave do interior é mata-mata). Contra o site (6121ddd97; RN e RO contra dfd9b513): de 131 terceiros mudados para 8, todos explicados: DF 2009 (só o nome, Real Brasília, D-187), MT 1942 (os jogos do 3º Distrito), PE 1917 (D-247: Série A com 5 clubes e Série B com 4; Casa Forte 5 J 6 p à frente do Torre 8 J 8 p), PR 1926 (D-264), RN 1943 (RC5-286), RO 2003 (RC5-367), SE 1997 (os bônus do RC5-365), SE 1999 (D-265). MS 2000 e 2008 e RO 2020 seguem pela D-247 |
+| RC5-445 (BA 2022) | feito | UNIRB 10º e rebaixado (a ordem voltou) e o Vitória da Conquista também rebaixado, pela Wikipédia pt e pelo Futebol Nacional (`REBAIXADOS_FONTES` no pacote do BA, com a nota) |
+| RC5-447 (AM 2019) | feito | Rio Negro-AM 7º e rebaixado (a ordem voltou) |
+| RC5-448 | feito | SE 1943, 1949, 1950, 1951 e 1956 (as chaves do interior não contam como grupo de liga), SC 1968 (Metropol 3º), BA 1966 (Ypiranga 3º), CE 1992 (Quixadá 7º, Guarany 8º), RR 2024 (Monte Roraima 3º): como o site |
+| RC5-449, D-264 (PR 1926) | feito | os 7 jogos que faltavam (o "0Palestra Itália 2-1 Atlético" de 09/05 e os 6 W.O. "w-o", vitória do da esquerda), as datas "[Out" / "31]" em duas linhas e o Coritiba 13-1 Paraná anulado fora: 31 jogos, 128 gols, a tabela fecha com a da página. **Vice: Coritiba → Athletico-PR** (D-264), com a nota |
+| RC5-450, D-265 (SE 1999) | feito | o Sergipe 1-0 Itabaiana Coritiba de 02/05 saiu repetido (final da 2ª fase e ida da final do 1º estágio): fica um, em 01/05 (data do Futebol Nacional); o da 2ª fase ganha a data da página (29/06). **Vice: Coritiba-SE → Lagartense** (D-265, `VICE_PELA_WIKI`) |
+
+Rebaixados que mudam contra o site: BA 2022 (+Vitória da Conquista), AL 2025 (Igaci, BRC-001), RN 2026 (+Potyguar
+Seridoense: a página "Potyguar(CN) e Globo foram rebaixados"), SC 2016 (+Guarani-SC, RC5-281); DF e MG só os nomes.
+
+**partida_id que mudam de jogo (contra fa589a5a9/bcd2cd73c):** PR 1926 (22 ids; 6 novos), SE 1999 (6 ids; sai o 1999-0081).
+
+**Mudam:** os 26 estaduais da ordem (a fonte da linha volta a "calculada (fase alcançada, pontos da última fase, pontos,
+vitórias, saldo, gols pró)"). Teste de carga: OK nas 27.
+
+**Agente 1:** ainda não recarregar (esperam os médios e os baixos e a reconferência); SP e TO já liberados pela revisão.

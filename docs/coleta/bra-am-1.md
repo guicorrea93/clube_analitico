@@ -19,8 +19,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1914 | ogol | 5 | 20 (20) | 92 | 0 | 0 / 0 | Manáos Athletic | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1915 | RSSSF + ogol | 6 | 19 (12) | 60 | 14 | 0 / 1 | Manáos Athletic | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1914 | ogol | 5 | 20 (20) | 92 | 0 | 0 / 0 | Manáos Athletic | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1915 | RSSSF + ogol | 6 | 19 (12) | 60 | 14 | 0 / 1 | Manáos Athletic | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1916 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1917 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1918 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -60,75 +60,75 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1955 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1956 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1957 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1958 | RSSSF | 13 | 38 (0) | 151 | 0 | 5 / 0 | Santos-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1958 | RSSSF | 13 | 38 (0) | 151 | 0 | 5 / 0 | Santos-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1959 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1960 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1961 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1962 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1963 | RSSSF + ogol | 8 | 91 (91) | 320 | 0 | 1 / 3 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1964 | RSSSF + ogol | 7 | 54 (54) | 171 | 0 | 3 / 0 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1965 | RSSSF + ogol | 6 | 48 (48) | 156 | 0 | 4 / 0 | Rio Negro-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1963 | RSSSF + ogol | 8 | 91 (91) | 320 | 0 | 1 / 3 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1964 | RSSSF + ogol | 7 | 54 (54) | 171 | 0 | 3 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1965 | RSSSF + ogol | 6 | 48 (48) | 156 | 0 | 4 / 0 | Rio Negro-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1966 | RSSSF + ogol | 6 | 30 (30) | 89 | 0 | 1 / 0 | São Raimundo | RSSSF (classificação geral publicada) |
-| 1967 | RSSSF + ogol | 7 | 44 (44) | 108 | 0 | 2 / 0 | Olímpico-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1967 | RSSSF + ogol | 7 | 44 (44) | 108 | 0 | 2 / 0 | Olímpico-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1968 | RSSSF + ogol | 7 | 42 (42) | 98 | 0 | 1 / 0 | Nacional-AM | RSSSF (classificação geral publicada) |
-| 1969 | RSSSF + ogol | 8 | 57 (56) | 124 | 0 | 2 / 0 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1969 | RSSSF + ogol | 8 | 57 (56) | 124 | 0 | 2 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1970 | RSSSF + ogol | 8 | 56 (56) | 148 | 0 | 1 / 0 | Fast-AM | RSSSF (classificação geral publicada) |
-| 1971 | RSSSF + ogol | 8 | 46 (46) | 105 | 0 | 2 / 0 | Fast-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1972 | RSSSF + ogol | 8 | 44 (44) | 105 | 0 | 2 / 0 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1973 | RSSSF + ogol | 8 | 45 (45) | 97 | 0 | 2 / 0 | Rodoviária | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1974 | RSSSF + ogol | 6 | 30 (30) | 82 | 0 | 2 / 0 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1975 | RSSSF + ogol | 6 | 48 (48) | 131 | 0 | 2 / 1 | Rio Negro-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1976 | RSSSF + ogol | 7 | 93 (96) | 229 | 0 | 1 / 6 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1977 | RSSSF + ogol | 6 | 51 (51) | 155 | 0 | 5 / 0 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1978 | RSSSF + ogol | 6 | 48 (48) | 124 | 0 | 1 / 2 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1979 | RSSSF + ogol | 7 | 76 (76) | 209 | 0 | 1 / 6 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1980 | RSSSF + ogol | 9 | 103 (103) | 255 | 0 | 2 / 8 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1981 | RSSSF + ogol | 7 | 46 (46) | 118 | 0 | 1 / 3 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1982 | RSSSF + ogol | 7 | 54 (54) | 124 | 0 | 1 / 3 | Rio Negro-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1983 | RSSSF + ogol | 8 | 72 (72) | 169 | 0 | 1 / 3 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1984 | RSSSF + ogol | 8 | 69 (69) | 182 | 0 | 2 / 2 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1985 | RSSSF + ogol | 8 | 68 (68) | 179 | 0 | 2 / 4 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1986 | RSSSF + ogol | 8 | 82 (82) | 209 | 0 | 2 / 4 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1987 | RSSSF + ogol | 9 | 80 (80) | 202 | 0 | 3 / 5 | Rio Negro-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1988 | RSSSF + ogol | 9 | 52 (52) | 90 | 0 | 2 / 1 | Rio Negro-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1989 | RSSSF + ogol | 9 | 80 (80) | 147 | 0 | 1 / 0 | Rio Negro-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1990 | RSSSF + ogol | 7 | 38 (38) | 62 | 0 | 2 / 0 | Rio Negro-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1991 | RSSSF + ogol | 6 | 30 (31) | 69 | 0 | 1 / 1 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1992 | RSSSF + ogol | 6 | 51 (51) | 113 | 0 | 4 / 0 | Sul América | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1993 | RSSSF + ogol | 7 | 42 (42) | 95 | 0 | 2 / 0 | Sul América | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1994 | RSSSF + ogol | 4 | 14 (14) | 48 | 0 | 2 / 0 | América-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1995 | RSSSF + ogol | 6 | 32 (32) | 57 | 0 | 3 / 0 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1996 | RSSSF + ogol | 9 | 84 (84) | 195 | 0 | 5 / 0 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1997 | RSSSF + ogol | 7 | 46 (46) | 137 | 0 | 3 / 0 | São Raimundo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1998 | RSSSF + ogol | 8 | 52 (52) | 191 | 0 | 2 / 0 | São Raimundo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1999 | RSSSF + ogol | 7 | 42 (42) | 145 | 0 | 2 / 1 | São Raimundo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2000 | RSSSF + ogol | 8 | 56 (56) | 162 | 0 | 9 / 0 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2001 | RSSSF + ogol | 9 | 60 (60) | 198 | 176 | 3 / 0 | Rio Negro-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2002 | RSSSF + ogol | 9 | 61 (61) | 212 | 0 | 2 / 1 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2003 | RSSSF + ogol | 6 | 32 (32) | 143 | 0 | 3 / 1 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2004 | RSSSF + ogol | 10 | 92 (92) | 350 | 255 | 2 / 1 | São Raimundo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2005 | RSSSF + ogol | 8 | 43 (43) | 166 | 157 | 3 / 0 | Grêmio Coariense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2006 | RSSSF + ogol | 10 | 68 (68) | 243 | 0 | 1 / 3 | São Raimundo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2007 | RSSSF + ogol | 8 | 45 (45) | 192 | 0 | 3 / 1 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1971 | RSSSF + ogol | 8 | 46 (46) | 105 | 0 | 2 / 0 | Fast-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1972 | RSSSF + ogol | 8 | 44 (44) | 105 | 0 | 2 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF + ogol | 8 | 45 (45) | 97 | 0 | 2 / 0 | Rodoviária | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF + ogol | 6 | 30 (30) | 82 | 0 | 2 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1975 | RSSSF + ogol | 6 | 48 (48) | 131 | 0 | 2 / 1 | Rio Negro-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF + ogol | 7 | 93 (96) | 229 | 0 | 1 / 6 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1977 | RSSSF + ogol | 6 | 51 (51) | 155 | 0 | 5 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1978 | RSSSF + ogol | 6 | 48 (48) | 124 | 0 | 1 / 2 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF + ogol | 7 | 76 (76) | 209 | 0 | 1 / 6 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF + ogol | 9 | 103 (103) | 255 | 0 | 2 / 8 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1981 | RSSSF + ogol | 7 | 46 (46) | 118 | 0 | 1 / 3 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1982 | RSSSF + ogol | 7 | 54 (54) | 124 | 0 | 1 / 3 | Rio Negro-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF + ogol | 8 | 72 (72) | 169 | 0 | 1 / 3 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF + ogol | 8 | 69 (69) | 182 | 0 | 2 / 2 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF + ogol | 8 | 68 (68) | 179 | 0 | 2 / 4 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF + ogol | 8 | 82 (82) | 209 | 0 | 2 / 4 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF + ogol | 9 | 80 (80) | 202 | 0 | 3 / 5 | Rio Negro-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF + ogol | 9 | 52 (52) | 90 | 0 | 2 / 1 | Rio Negro-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF + ogol | 9 | 80 (80) | 147 | 0 | 1 / 0 | Rio Negro-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF + ogol | 7 | 38 (38) | 62 | 0 | 2 / 0 | Rio Negro-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF + ogol | 6 | 30 (31) | 69 | 0 | 1 / 1 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF + ogol | 6 | 51 (51) | 113 | 0 | 4 / 0 | Sul América | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1993 | RSSSF + ogol | 7 | 42 (42) | 95 | 0 | 2 / 0 | Sul América | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF + ogol | 4 | 14 (14) | 48 | 0 | 2 / 0 | América-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF + ogol | 6 | 32 (32) | 57 | 0 | 3 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF + ogol | 9 | 84 (84) | 195 | 0 | 5 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 7 | 46 (46) | 137 | 0 | 3 / 0 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF + ogol | 8 | 52 (52) | 191 | 0 | 2 / 0 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF + ogol | 7 | 42 (42) | 145 | 0 | 2 / 1 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF + ogol | 8 | 56 (56) | 162 | 0 | 9 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 9 | 60 (60) | 198 | 176 | 3 / 0 | Rio Negro-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 9 | 61 (61) | 212 | 0 | 2 / 1 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 6 | 32 (32) | 143 | 0 | 3 / 1 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 10 | 92 (92) | 350 | 255 | 2 / 1 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 8 | 43 (43) | 166 | 157 | 3 / 0 | Grêmio Coariense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 10 | 68 (68) | 243 | 0 | 1 / 3 | São Raimundo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 8 | 45 (45) | 192 | 0 | 3 / 1 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 10 | 70 (70) | 249 | 0 | 4 / 0 | Holanda-AM | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 10 | 70 (70) | 201 | 183 | 4 / 0 | América-AM | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 70 (70) | 230 | 168 | 4 / 0 | Penarol-AM | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 9 | 80 (80) | 244 | 223 | 3 / 0 | Penarol-AM | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 10 | 104 (104) | 294 | 164 | 1 / 1 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2013 | RSSSF + ogol | 10 | 59 (59) | 174 | 119 | 4 / 0 | Princesa | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2014 | RSSSF + ogol | 10 | 59 (59) | 169 | 169 | 4 / 0 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2015 | RSSSF + ogol | 10 | 96 (96) | 330 | 330 | 3 / 0 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2016 | RSSSF + ogol | 7 | 45 (45) | 122 | 122 | 1 / 0 | Fast-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2017 | RSSSF + ogol | 8 | 63 (63) | 182 | 182 | 4 / 0 | Manaus FC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2018 | RSSSF + ogol | 8 | 39 (39) | 95 | 0 | 0 / 0 | Manaus FC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2019 | RSSSF + ogol | 8 | 64 (64) | 149 | 147 | 3 / 0 | Manaus FC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2020 | RSSSF + ogol | 8 | 44 (13) | 114 | 113 | 2 / 1 | Penarol-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2021 | RSSSF + ogol | 9 | 50 (50) | 167 | 123 | 1 / 0 | Manaus FC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2022 | RSSSF + ogol | 12 | 80 (80) | 227 | 11 | 2 / 0 | Manaus FC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2023 | RSSSF + ogol | 9 | 50 (50) | 107 | 73 | 1 / 0 | Amazonas | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2024 | RSSSF + ogol | 10 | 60 (60) | 159 | 0 | 4 / 0 | Manaus FC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2025 | ogol | 8 | 39 (39) | 95 | 0 | 0 / 0 | Amazonas | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2026 | RSSSF + ogol | 8 | 39 (39) | 80 | 80 | 4 / 0 | Nacional-AM | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2012 | RSSSF + ogol | 10 | 104 (104) | 294 | 164 | 1 / 1 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 10 | 59 (59) | 174 | 119 | 4 / 0 | Princesa | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 10 | 59 (59) | 169 | 169 | 4 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2015 | RSSSF + ogol | 10 | 96 (96) | 330 | 330 | 3 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 7 | 45 (45) | 122 | 122 | 1 / 0 | Fast-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 8 | 63 (63) | 182 | 182 | 4 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 8 | 39 (39) | 95 | 0 | 0 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2019 | RSSSF + ogol | 8 | 64 (64) | 149 | 147 | 3 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 8 | 44 (13) | 114 | 113 | 2 / 1 | Penarol-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 9 | 50 (50) | 167 | 123 | 1 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 12 | 80 (80) | 227 | 11 | 2 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 9 | 50 (50) | 107 | 73 | 1 / 0 | Amazonas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 10 | 60 (60) | 159 | 0 | 4 / 0 | Manaus FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2025 | ogol | 8 | 39 (39) | 95 | 0 | 0 / 0 | Amazonas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 8 | 39 (39) | 80 | 80 | 4 / 0 | Nacional-AM | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 
@@ -895,8 +895,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2019
 
 - 6 tabelas da página com um jogo por clube (retrato parcial de mata-mata) ficam fora da conferência
-- "Os 2 últimos colocdos serão rebaixad" na página, mas Iranduba joga a edição seguinte: não marcado
-- rebaixados pela regra escrita na página (os últimos da classificação final): Sul América
+- rebaixados pela regra escrita na página (os últimos da classificação final): Rio Negro-AM, Sul América
 
 ### 2020
 

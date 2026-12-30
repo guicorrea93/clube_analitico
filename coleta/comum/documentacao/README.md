@@ -14,7 +14,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Carioca | 129 (1906–2026) | 14087 | 3419 | 0 | 84 | 202 / 104 | sim (129 edições, 14088 jogos) | 3 | [bra-rj-1](bra-rj-1.md) |
 | Campeonato Mineiro | 113 (1915–2026) | 11516 | 24335 | 0 | 96 | 165 / 121 | sim (113 edições, 11516 jogos) | 4 | [bra-mg-1](bra-mg-1.md) |
 | Campeonato Gaúcho | 107 (1918–2026) | 12887 | 4187 | 0 | 119 | 184 / 127 | sim (107 edições, 12887 jogos) | 5 | [bra-rs-1](bra-rs-1.md) |
-| Campeonato Paranaense | 113 (1915–2026) | 14564 | 2496 | 0 | 144 | 193 / 192 | sim (113 edições, 14560 jogos) | 7 | [bra-pr-1](bra-pr-1.md) |
+| Campeonato Paranaense | 113 (1915–2026) | 14570 | 2496 | 0 | 144 | 194 / 191 | sim (113 edições, 14560 jogos) | 7 | [bra-pr-1](bra-pr-1.md) |
 | Campeonato Cearense | 112 (1915–2026) | 8603 | 2939 | 0 | 57 | 171 / 86 | sim (112 edições, 8603 jogos) | 6 | [bra-ce-1](bra-ce-1.md) |
 | Campeonato Goiano | 83 (1944–2026) | 8759 | 2965 | 0 | 63 | 143 / 88 | sim (83 edições, 8759 jogos) | 5 | [bra-go-1](bra-go-1.md) |
 | Campeonato Catarinense | 102 (1924–2026) | 10376 | 4191 | 0 | 125 | 102 / 70 | sim (102 edições, 10376 jogos) | 6 | [bra-sc-1](bra-sc-1.md) |
@@ -27,7 +27,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Potiguar | 107 (1919–2026) | 5737 | 2492 | 0 | 51 | 227 / 108 | sim (107 edições, 5739 jogos) | 5 | [bra-rn-1](bra-rn-1.md) |
 | Campeonato Paraibano | 104 (1919–2026) | 7844 | 2630 | 0 | 76 | 222 / 114 | sim (104 edições, 7844 jogos) | 5 | [bra-pb-1](bra-pb-1.md) |
 | Campeonato Maranhense | 105 (1918–2026) | 4601 | 3264 | 0 | 69 | 190 / 112 | sim (105 edições, 4602 jogos) | 5 | [bra-ma-1](bra-ma-1.md) |
-| Campeonato Sergipano | 103 (1918–2026) | 7188 | 3051 | 0 | 55 | 151 / 117 | sim (103 edições, 7188 jogos) | 4 | [bra-se-1](bra-se-1.md) |
+| Campeonato Sergipano | 103 (1918–2026) | 7187 | 3051 | 0 | 55 | 151 / 117 | sim (103 edições, 7188 jogos) | 4 | [bra-se-1](bra-se-1.md) |
 | Campeonato Sul-Mato-Grossense | 48 (1979–2026) | 3520 | 2434 | 0 | 66 | 151 / 25 | sim (48 edições, 3520 jogos) | 4 | [bra-ms-1](bra-ms-1.md) |
 | Campeonato Brasiliense | 71 (1959–2026) | 4103 | 3886 | 0 | 74 | 125 / 35 | sim (71 edições, 4103 jogos) | 4 | [bra-df-1](bra-df-1.md) |
 | Campeonato Roraimense | 73 (1946–2026) | 1011 | 1803 | 0 | 15 | 78 / 10 | sim (73 edições, 1011 jogos) | 5 | [bra-rr-1](bra-rr-1.md) |

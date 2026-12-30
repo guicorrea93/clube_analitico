@@ -34,7 +34,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1950 | RSSSF | 6 | 30 (0) | 159 | 0 | 1 / 0 | Paulistano-MT | RSSSF (classificação geral publicada) |
 | 1951 | RSSSF | 4 | 18 (0) | 95 | 0 | 1 / 0 | Mixto | RSSSF (classificação geral publicada) |
 | 1952 | RSSSF | 5 | 20 (0) | 70 | 0 | 1 / 0 | Mixto | RSSSF (classificação geral publicada) |
-| 1953 | RSSSF | 5 | 20 (0) | 80 | 0 | 0 / 1 | Mixto | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1953 | RSSSF | 5 | 20 (0) | 80 | 0 | 0 / 1 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1954 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1955 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1956 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -55,59 +55,59 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1971 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1972 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1973 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1974 | RSSSF | 7 | 45 (0) | 109 | 0 | 2 / 0 | Operário-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1974 | RSSSF | 7 | 45 (0) | 109 | 0 | 2 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1976 | RSSSF | 10 | 16 (0) | 39 | 0 | 0 / 1 | Operário-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1977 | RSSSF | 9 | 102 (0) | 263 | 0 | 1 / 1 | Operário-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1978 | RSSSF | 9 | 102 (0) | 273 | 0 | 2 / 0 | Operário-MS | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1979 | RSSSF | 7 | 59 (0) | 131 | 128 | 5 / 1 | Mixto | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1980 | RSSSF | 7 | 73 (0) | 186 | 3 | 6 / 1 | Mixto | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1976 | RSSSF | 10 | 16 (0) | 39 | 0 | 0 / 1 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1977 | RSSSF | 9 | 102 (0) | 263 | 0 | 1 / 1 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1978 | RSSSF | 9 | 102 (0) | 273 | 0 | 2 / 0 | Operário-MS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF | 7 | 59 (0) | 131 | 128 | 5 / 1 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF | 7 | 73 (0) | 186 | 3 | 6 / 1 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1982 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1983 | RSSSF | 7 | 54 (0) | 109 | 0 | 2 / 0 | CEOV Operário | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1984 | RSSSF | 7 | 59 (0) | 123 | 0 | 5 / 0 | Mixto | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1983 | RSSSF | 7 | 54 (0) | 109 | 0 | 2 / 0 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF | 7 | 59 (0) | 123 | 0 | 5 / 0 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF | 7 | 86 (0) | 184 | 0 | 3 / 0 | CEOV Operário | RSSSF (classificação geral publicada) |
 | 1986 | RSSSF | 7 | 71 (0) | 166 | 0 | 5 / 0 | CEOV Operário | RSSSF (classificação geral publicada) |
 | 1987 | RSSSF | 8 | 68 (0) | 140 | 0 | 5 / 0 | CEOV Operário | RSSSF (classificação geral publicada) |
-| 1988 | RSSSF | 9 | 69 (0) | 113 | 0 | 0 / 2 | Mixto | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1988 | RSSSF | 9 | 69 (0) | 113 | 0 | 0 / 2 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1990 | RSSSF | 12 | 116 (0) | 260 | 0 | 3 / 4 | Sinop | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1991 | RSSSF | 12 | 138 (0) | 294 | 0 | 4 / 2 | Dom Bosco-MT | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1990 | RSSSF | 12 | 116 (0) | 260 | 0 | 3 / 4 | Sinop | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF | 12 | 138 (0) | 294 | 0 | 4 / 2 | Dom Bosco-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1994 | RSSSF | 14 | 124 (0) | 268 | 0 | 1 / 4 | CEOV Operário | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1995 | RSSSF | 10 | 99 (0) | 241 | 0 | 2 / 0 | CEOV Operário | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1996 | RSSSF | 9 | 67 (0) | 159 | 0 | 2 / 3 | Mixto | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1997 | RSSSF | 8 | 62 (0) | 164 | 0 | 2 / 0 | EC Operário-MT | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1998 | RSSSF | 6 | 36 (0) | 99 | 0 | 1 / 2 | Sinop | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1999 | RSSSF | 12 | 112 (0) | 277 | 0 | 0 / 0 | Sinop | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2000 | RSSSF | 9 | 99 (0) | 295 | 0 | 0 / 4 | Juventude-MT | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2001 | RSSSF | 10 | 83 (0) | 232 | 0 | 0 / 2 | Juventude-MT | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2002 | RSSSF + ogol | 12 | 54 (8) | 161 | 0 | 0 / 2 | EC Operário-MT | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1994 | RSSSF | 14 | 124 (0) | 268 | 0 | 1 / 4 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF | 10 | 99 (0) | 241 | 0 | 2 / 0 | CEOV Operário | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF | 9 | 67 (0) | 159 | 0 | 2 / 3 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 8 | 62 (0) | 164 | 0 | 2 / 0 | EC Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF | 6 | 36 (0) | 99 | 0 | 1 / 2 | Sinop | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF | 12 | 112 (0) | 277 | 0 | 0 / 0 | Sinop | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 9 | 99 (0) | 295 | 0 | 0 / 4 | Juventude-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF | 10 | 83 (0) | 232 | 0 | 0 / 2 | Juventude-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 12 | 54 (8) | 161 | 0 | 0 / 2 | EC Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 12 | 72 (72) | 229 | 0 | 2 / 1 | Cuiabá | RSSSF (classificação geral publicada) |
-| 2004 | RSSSF + ogol | 15 | 142 (140) | 430 | 380 | 0 / 7 | Cuiabá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2005 | RSSSF + ogol | 14 | 115 (115) | 377 | 238 | 2 / 4 | Vila Aurora | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2006 | RSSSF + ogol | 12 | 116 (115) | 323 | 0 | 3 / 3 | Operário-MT | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2004 | RSSSF + ogol | 15 | 142 (140) | 430 | 380 | 0 / 7 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 14 | 115 (115) | 377 | 238 | 2 / 4 | Vila Aurora | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 12 | 116 (115) | 323 | 0 | 3 / 3 | Operário-MT | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 112 (112) | 321 | 0 | 4 / 4 | Cacerense | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 20 | 150 (150) | 467 | 0 | 9 / 1 | Mixto | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 16 | 135 (135) | 386 | 0 | 2 / 3 | Luverdense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2009 | RSSSF + ogol | 16 | 135 (135) | 386 | 0 | 2 / 3 | Luverdense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 15 | 112 (112) | 364 | 0 | 3 / 0 | União-MT | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 12 | 74 (74) | 207 | 0 | 2 / 0 | Cuiabá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2012 | RSSSF + ogol | 10 | 96 (96) | 236 | 0 | 1 / 1 | Luverdense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2013 | RSSSF + ogol | 9 | 78 (78) | 176 | 29 | 0 / 2 | Cuiabá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2014 | RSSSF + ogol | 9 | 46 (46) | 89 | 89 | 8 / 0 | Cuiabá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2015 | RSSSF + ogol | 10 | 64 (64) | 153 | 153 | 5 / 0 | Cuiabá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2016 | RSSSF + ogol | 11 | 78 (78) | 206 | 204 | 5 / 0 | Luverdense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2017 | RSSSF + ogol | 10 | 46 (46) | 133 | 133 | 5 / 0 | Cuiabá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2018 | RSSSF + ogol | 10 | 59 (59) | 154 | 154 | 7 / 1 | Cuiabá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2019 | RSSSF + ogol | 10 | 59 (59) | 140 | 118 | 7 / 1 | Cuiabá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2020 | RSSSF + ogol | 10 | 61 (61) | 148 | 148 | 9 / 0 | Nova Mutum | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2021 | RSSSF + ogol | 10 | 60 (60) | 154 | 139 | 1 / 0 | Cuiabá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2022 | RSSSF + ogol | 10 | 55 (55) | 137 | 127 | 6 / 0 | Cuiabá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2023 | RSSSF + ogol | 10 | 55 (55) | 133 | 125 | 2 / 0 | Cuiabá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2024 | ogol | 10 | 57 (57) | 140 | 0 | 0 / 0 | Cuiabá | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2025 | ogol | 9 | 48 (48) | 112 | 0 | 0 / 0 | Primavera AC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2026 | RSSSF + ogol | 10 | 53 (53) | 100 | 93 | 4 / 0 | Mixto | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2011 | RSSSF + ogol | 12 | 74 (74) | 207 | 0 | 2 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 10 | 96 (96) | 236 | 0 | 1 / 1 | Luverdense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 9 | 78 (78) | 176 | 29 | 0 / 2 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 9 | 46 (46) | 89 | 89 | 8 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2015 | RSSSF + ogol | 10 | 64 (64) | 153 | 153 | 5 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 11 | 78 (78) | 206 | 204 | 5 / 0 | Luverdense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 10 | 46 (46) | 133 | 133 | 5 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 10 | 59 (59) | 154 | 154 | 7 / 1 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2019 | RSSSF + ogol | 10 | 59 (59) | 140 | 118 | 7 / 1 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 10 | 61 (61) | 148 | 148 | 9 / 0 | Nova Mutum | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 10 | 60 (60) | 154 | 139 | 1 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 10 | 55 (55) | 137 | 127 | 6 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 10 | 55 (55) | 133 | 125 | 2 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | ogol | 10 | 57 (57) | 140 | 0 | 0 / 0 | Cuiabá | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2025 | ogol | 9 | 48 (48) | 112 | 0 | 0 / 0 | Primavera AC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 10 | 53 (53) | 100 | 93 | 4 / 0 | Mixto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 

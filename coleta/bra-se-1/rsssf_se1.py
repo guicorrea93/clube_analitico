@@ -347,6 +347,10 @@ _POR_PAGINA: list[tuple[str, list]] = [
     # punição vai na coluna entre J e V, como nas outras páginas com pontos perdidos (RC5-288)
     ("se2015.htm", [(r"^(5\.Coritiba[ \t]+10)([ \t]+0[ \t]+0[ \t]+10[ \t]+5-35[ \t]+-3)\b", r"\1  -3\2",
                      "punição de 3 pontos do Coritiba na coluna entre J e V")]),
+    # 1999: o Sergipe 1-0 Itabaiana Coritiba de 02/05 aparece duas vezes, como final da 2ª fase e como ida da final do 1º
+    # estágio, as duas sem data ("May 2nd:", que o leitor não lê): o jogo é um só, na final do estágio (D-265, RC5-450)
+    ("se1999.htm", [(r"(?m)^Final:[ \t]*\r?\nMay 2nd:[ \t]*\r?\nSergipe 1-0 Itabaiana Coritiba[ \t]*\r?\n", "Final:\n",
+                     "o mesmo jogo da ida da final do 1º estágio")]),
 ]
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)

@@ -18,34 +18,34 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1908 | RSSSF | 5 | 5 (0) | 17 | 0 | 2 / 0 | União Sportiva | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1908 | RSSSF | 5 | 5 (0) | 17 | 0 | 2 / 0 | União Sportiva | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1910 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1913 | RSSSF | 7 | 20 (0) | 73 | 0 | 2 / 0 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1914 | RSSSF | 8 | 25 (0) | 148 | 17 | 0 / 1 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1913 | RSSSF | 7 | 20 (0) | 73 | 0 | 2 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1914 | RSSSF | 8 | 25 (0) | 148 | 17 | 0 / 1 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1915 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1916 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1917 | RSSSF | 7 | 29 (0) | 179 | 0 | 1 / 1 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1917 | RSSSF | 7 | 29 (0) | 179 | 0 | 1 / 1 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1918 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1919 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1920 | RSSSF | 7 | 9 (0) | 40 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1921 | RSSSF | 7 | 9 (0) | 49 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1922 | RSSSF | 6 | 9 (0) | 54 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1923 | RSSSF | 6 | 19 (0) | 80 | 0 | 1 / 2 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1924 | RSSSF | 4 | 5 (0) | 9 | 4 | 1 / 0 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1920 | RSSSF | 7 | 9 (0) | 40 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1921 | RSSSF | 7 | 9 (0) | 49 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1922 | RSSSF | 6 | 9 (0) | 54 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1923 | RSSSF | 6 | 19 (0) | 80 | 0 | 1 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1924 | RSSSF | 4 | 5 (0) | 9 | 4 | 1 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1925 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1926 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1927 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1928 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1929 | RSSSF | 5 | 7 (0) | 32 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1929 | RSSSF | 5 | 7 (0) | 32 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1930 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1931 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1932 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1933 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1934 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1936 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1937 | RSSSF | 5 | 8 (0) | 50 | 0 | 0 / 0 | Tuna Luso | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1938 | RSSSF | 8 | 13 (0) | 75 | 0 | 0 / 0 | Tuna Luso | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1939 | RSSSF | 8 | 10 (0) | 51 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1937 | RSSSF | 5 | 8 (0) | 50 | 0 | 0 / 0 | Tuna Luso | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1938 | RSSSF | 8 | 13 (0) | 75 | 0 | 0 / 0 | Tuna Luso | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1939 | RSSSF | 8 | 10 (0) | 51 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1940 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1941 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1942 | RSSSF | 4 | 12 (0) | 56 | 0 | 1 / 0 | Paysandu | RSSSF (classificação geral publicada) |
@@ -61,7 +61,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1953 | RSSSF | 5 | 23 (0) | 108 | 0 | 3 / 0 | Remo | RSSSF (classificação geral publicada) |
 | 1954 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1955 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1956 | RSSSF | 6 | 16 (0) | 61 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1956 | RSSSF | 6 | 16 (0) | 61 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1957 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1958 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1959 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -73,65 +73,65 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1965 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1966 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1967 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1968 | RSSSF | 6 | 30 (0) | 118 | 0 | 2 / 0 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1969 | RSSSF | 7 | 50 (0) | 162 | 0 | 2 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1970 | RSSSF | 8 | 42 (0) | 122 | 0 | 0 / 2 | Tuna Luso | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1968 | RSSSF | 6 | 30 (0) | 118 | 0 | 2 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1969 | RSSSF | 7 | 50 (0) | 162 | 0 | 2 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1970 | RSSSF | 8 | 42 (0) | 122 | 0 | 0 / 2 | Tuna Luso | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1971 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1972 | RSSSF | 7 | 57 (0) | 113 | 0 | 3 / 2 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1973 | RSSSF | 8 | 44 (0) | 120 | 0 | 1 / 1 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1974 | RSSSF | 9 | 45 (0) | 103 | 0 | 4 / 5 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1972 | RSSSF | 7 | 57 (0) | 113 | 0 | 3 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1973 | RSSSF | 8 | 44 (0) | 120 | 0 | 1 / 1 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF | 9 | 45 (0) | 103 | 0 | 4 / 5 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1975 | RSSSF | 8 | 56 (0) | 173 | 0 | 4 / 2 | Remo | RSSSF (classificação geral publicada) |
 | 1976 | RSSSF | 12 | 64 (0) | 179 | 1 | 7 / 0 | Paysandu | RSSSF (classificação geral publicada) |
-| 1977 | RSSSF | 14 | 89 (0) | 211 | 0 | 11 / 4 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1977 | RSSSF | 14 | 89 (0) | 211 | 0 | 11 / 4 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1978 | RSSSF | 7 | 46 (0) | 142 | 0 | 1 / 2 | Remo | RSSSF (classificação geral publicada) |
-| 1979 | RSSSF | 6 | 65 (0) | 220 | 3 | 3 / 4 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1979 | RSSSF | 6 | 65 (0) | 220 | 3 | 3 / 4 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1980 | RSSSF | 7 | 71 (0) | 183 | 2 | 5 / 0 | Paysandu | RSSSF (classificação geral publicada) |
-| 1981 | RSSSF | 7 | 69 (0) | 176 | 0 | 3 / 3 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1982 | RSSSF | 7 | 83 (0) | 205 | 0 | 3 / 3 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1983 | RSSSF | 8 | 87 (0) | 221 | 0 | 4 / 1 | Tuna Luso | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1984 | RSSSF | 8 | 78 (0) | 195 | 0 | 2 / 2 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1981 | RSSSF | 7 | 69 (0) | 176 | 0 | 3 / 3 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1982 | RSSSF | 7 | 83 (0) | 205 | 0 | 3 / 3 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 8 | 87 (0) | 221 | 0 | 4 / 1 | Tuna Luso | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF | 8 | 78 (0) | 195 | 0 | 2 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF | 8 | 71 (0) | 203 | 0 | 5 / 0 | Paysandu | RSSSF (classificação geral publicada) |
-| 1986 | RSSSF | 7 | 49 (0) | 104 | 0 | 1 / 2 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1986 | RSSSF | 7 | 49 (0) | 104 | 0 | 1 / 2 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF | 10 | 119 (0) | 322 | 0 | 5 / 0 | Paysandu | RSSSF (classificação geral publicada) |
-| 1988 | RSSSF | 9 | 89 (0) | 203 | 0 | 1 / 4 | Tuna Luso | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1989 | RSSSF | 11 | 114 (0) | 306 | 0 | 0 / 3 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1988 | RSSSF | 9 | 89 (0) | 203 | 0 | 1 / 4 | Tuna Luso | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF | 11 | 114 (0) | 306 | 0 | 0 / 3 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 | RSSSF | 10 | 78 (0) | 196 | 0 | 4 / 0 | Remo | RSSSF (classificação geral publicada) |
-| 1991 | RSSSF | 9 | 84 (0) | 210 | 0 | 2 / 3 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1992 | RSSSF | 10 | 36 (0) | 81 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1993 | RSSSF | 11 | 72 (0) | 196 | 0 | 6 / 5 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1994 | RSSSF | 8 | 28 (0) | 62 | 0 | 0 / 0 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1995 | RSSSF | 8 | 55 (0) | 151 | 0 | 2 / 0 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1996 | RSSSF | 9 | 84 (0) | 250 | 0 | 1 / 4 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1997 | RSSSF | 9 | 92 (0) | 239 | 0 | 1 / 4 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1998 | RSSSF | 10 | 67 (0) | 160 | 0 | 3 / 6 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1991 | RSSSF | 9 | 84 (0) | 210 | 0 | 2 / 3 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF | 10 | 36 (0) | 81 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1993 | RSSSF | 11 | 72 (0) | 196 | 0 | 6 / 5 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF | 8 | 28 (0) | 62 | 0 | 0 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF | 8 | 55 (0) | 151 | 0 | 2 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF | 9 | 84 (0) | 250 | 0 | 1 / 4 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 9 | 92 (0) | 239 | 0 | 1 / 4 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF | 10 | 67 (0) | 160 | 0 | 3 / 6 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 12 | 99 (0) | 265 | 227 | 4 / 4 | Remo | RSSSF (classificação geral publicada) |
-| 2000 | RSSSF | 12 | 98 (0) | 249 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2001 | RSSSF + ogol | 14 | 120 (120) | 363 | 0 | 1 / 2 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2002 | RSSSF + ogol | 14 | 107 (107) | 289 | 0 | 2 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2003 | RSSSF + ogol | 14 | 81 (81) | 259 | 204 | 3 / 1 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2004 | RSSSF + ogol | 14 | 101 (102) | 303 | 267 | 4 / 0 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2005 | RSSSF + ogol | 14 | 103 (103) | 297 | 191 | 4 / 3 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2006 | RSSSF + ogol | 14 | 105 (104) | 319 | 208 | 1 / 4 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2000 | RSSSF | 12 | 98 (0) | 249 | 0 | 0 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF + ogol | 14 | 120 (120) | 363 | 0 | 1 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 14 | 107 (107) | 289 | 0 | 2 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF + ogol | 14 | 81 (81) | 259 | 204 | 3 / 1 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 14 | 101 (102) | 303 | 267 | 4 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF + ogol | 14 | 103 (103) | 297 | 191 | 4 / 3 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 14 | 105 (104) | 319 | 208 | 1 / 4 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 14 | 143 (143) | 368 | 172 | 4 / 0 | Remo | RSSSF (classificação geral publicada) |
-| 2008 | RSSSF + ogol | 13 | 134 (134) | 418 | 0 | 2 / 2 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2009 | RSSSF + ogol | 14 | 111 (111) | 356 | 190 | 3 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2010 | RSSSF | 14 | 111 (0) | 342 | 296 | 4 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2011 | RSSSF + ogol | 14 | 98 (98) | 325 | 63 | 4 / 0 | Independente Tucuruí | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2008 | RSSSF + ogol | 13 | 134 (134) | 418 | 0 | 2 / 2 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 14 | 111 (111) | 356 | 190 | 3 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2010 | RSSSF | 14 | 111 (0) | 342 | 296 | 4 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 14 | 98 (98) | 325 | 63 | 4 / 0 | Independente Tucuruí | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 14 | 98 (98) | 269 | 0 | 4 / 0 | Cametá | RSSSF (classificação geral publicada) |
-| 2013 | RSSSF + ogol | 12 | 85 (85) | 260 | 28 | 2 / 2 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2014 | RSSSF + ogol | 14 | 98 (98) | 273 | 273 | 3 / 0 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2015 | RSSSF + ogol | 16 | 75 (75) | 193 | 193 | 8 / 0 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2016 | RSSSF + ogol | 10 | 52 (52) | 134 | 72 | 0 / 2 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2017 | RSSSF + ogol | 10 | 58 (58) | 140 | 140 | 6 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2018 | RSSSF + ogol | 10 | 58 (58) | 146 | 140 | 5 / 1 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2019 | RSSSF + ogol | 10 | 57 (57) | 128 | 128 | 5 / 0 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2020 | RSSSF + ogol | 10 | 56 (56) | 153 | 153 | 4 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2021 | RSSSF + ogol | 12 | 63 (63) | 161 | 109 | 4 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2022 | RSSSF + ogol | 12 | 64 (64) | 155 | 151 | 11 / 0 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2023 | RSSSF + ogol | 12 | 64 (64) | 171 | 165 | 11 / 0 | Águia | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2024 | RSSSF + ogol | 12 | 62 (62) | 134 | 131 | 10 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2025 | ogol | 12 | 56 (56) | 138 | 0 | 0 / 0 | Remo | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2026 | RSSSF + ogol | 12 | 44 (44) | 94 | 64 | 3 / 0 | Paysandu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2013 | RSSSF + ogol | 12 | 85 (85) | 260 | 28 | 2 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2014 | RSSSF + ogol | 14 | 98 (98) | 273 | 273 | 3 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2015 | RSSSF + ogol | 16 | 75 (75) | 193 | 193 | 8 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2016 | RSSSF + ogol | 10 | 52 (52) | 134 | 72 | 0 / 2 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 10 | 58 (58) | 140 | 140 | 6 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 10 | 58 (58) | 146 | 140 | 5 / 1 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2019 | RSSSF + ogol | 10 | 57 (57) | 128 | 128 | 5 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 10 | 56 (56) | 153 | 153 | 4 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 12 | 63 (63) | 161 | 109 | 4 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 12 | 64 (64) | 155 | 151 | 11 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2023 | RSSSF + ogol | 12 | 64 (64) | 171 | 165 | 11 / 0 | Águia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 12 | 62 (62) | 134 | 131 | 10 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2025 | ogol | 12 | 56 (56) | 138 | 0 | 0 / 0 | Remo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 12 | 44 (44) | 94 | 64 | 3 / 0 | Paysandu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 

@@ -25,116 +25,116 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 | Ano | Fontes | Clubes | Jogos (ogol) | Gols | Gols c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|---|
-| 1917 | RSSSF | 3 | 6 (0) | 27 | 15 | 0 / 0 | América-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1917 | RSSSF | 3 | 6 (0) | 27 | 15 | 0 / 0 | América-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1918 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1919 | RSSSF | 6 | 6 (0) | 19 | 1 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1919 | RSSSF | 6 | 6 (0) | 19 | 1 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1920 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1921 | RSSSF | 6 | 17 (0) | 91 | 4 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1921 | RSSSF | 6 | 17 (0) | 91 | 4 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1922 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1923 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1924 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1925 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1926 | RSSSF | 7 | 19 (0) | 90 | 3 | 0 / 0 | Floriano | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1927 | RSSSF | 5 | 5 (0) | 17 | 0 | 0 / 0 | América-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1926 | RSSSF | 7 | 19 (0) | 90 | 3 | 0 / 0 | Floriano | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1927 | RSSSF | 5 | 5 (0) | 17 | 0 | 0 / 0 | América-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1928 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1929 | RSSSF | 7 | 6 (0) | 22 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1929 | RSSSF | 7 | 6 (0) | 22 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1930 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1931 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1932 | RSSSF | 6 | 30 (0) | 108 | 27 | 1 / 0 | Vitória-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1932 | RSSSF | 6 | 30 (0) | 108 | 27 | 1 / 0 | Vitória-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1933 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1934 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1935 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1936 | RSSSF | 4 | 3 (0) | 17 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1936 | RSSSF | 4 | 3 (0) | 17 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1937 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1938 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1939 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1940 | RSSSF | 8 | 14 (0) | 58 | 0 | 0 / 0 | Americano-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1940 | RSSSF | 8 | 14 (0) | 58 | 0 | 0 / 0 | Americano-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1941 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1942 | RSSSF | 9 | 13 (0) | 65 | 0 | 0 / 1 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1942 | RSSSF | 9 | 13 (0) | 65 | 0 | 0 / 1 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1943 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1944 | RSSSF | 7 | 12 (0) | 42 | 0 | 0 / 0 | Caxias-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1945 | RSSSF | 7 | 12 (0) | 34 | 0 | 0 / 1 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1944 | RSSSF | 7 | 12 (0) | 42 | 0 | 0 / 0 | Caxias-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1945 | RSSSF | 7 | 12 (0) | 34 | 0 | 0 / 1 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1946 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1947 | RSSSF | 6 | 30 (0) | 115 | 0 | 1 / 0 | Rio Branco-ES | RSSSF (classificação geral publicada) |
-| 1948 | RSSSF | 2 | 3 (0) | 21 | 0 | 0 / 0 | Cachoeiro | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1948 | RSSSF | 2 | 3 (0) | 21 | 0 | 0 / 0 | Cachoeiro | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1949 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1950 | RSSSF | 2 | 3 (0) | 16 | 0 | 0 / 0 | Vitória-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1951 | RSSSF | 5 | 8 (0) | 28 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1950 | RSSSF | 2 | 3 (0) | 16 | 0 | 0 / 0 | Vitória-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1951 | RSSSF | 5 | 8 (0) | 28 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1952 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1953 | RSSSF | 7 | 14 (0) | 58 | 0 | 0 / 0 | Santo Antônio-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1954 | RSSSF | 6 | 10 (0) | 27 | 0 | 0 / 0 | Santo Antônio-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1955 | RSSSF | 6 | 12 (0) | 37 | 0 | 0 / 0 | Santo Antônio-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1956 | RSSSF | 5 | 4 (0) | 9 | 0 | 0 / 0 | Vitória-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1957 | RSSSF | 7 | 10 (0) | 30 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1958 | RSSSF | 8 | 15 (0) | 45 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1959 | RSSSF | 9 | 8 (0) | 19 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1960 | RSSSF | 2 | 3 (0) | 10 | 0 | 0 / 2 | Santo Antônio-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1953 | RSSSF | 7 | 14 (0) | 58 | 0 | 0 / 0 | Santo Antônio-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1954 | RSSSF | 6 | 10 (0) | 27 | 0 | 0 / 0 | Santo Antônio-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1955 | RSSSF | 6 | 12 (0) | 37 | 0 | 0 / 0 | Santo Antônio-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1956 | RSSSF | 5 | 4 (0) | 9 | 0 | 0 / 0 | Vitória-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1957 | RSSSF | 7 | 10 (0) | 30 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1958 | RSSSF | 8 | 15 (0) | 45 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1959 | RSSSF | 9 | 8 (0) | 19 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1960 | RSSSF | 2 | 3 (0) | 10 | 0 | 0 / 2 | Santo Antônio-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1961 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1962 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1963 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1964 | RSSSF | 9 | 22 (0) | 76 | 0 | 0 / 0 | Desportiva-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1964 | RSSSF | 9 | 22 (0) | 76 | 0 | 0 / 0 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1965 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1966 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1967 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1968 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
-| 1969 | RSSSF | 5 | 3 (0) | 15 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1970 | RSSSF | 8 | 56 (0) | 127 | 0 | 1 / 1 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1971 | RSSSF | 4 | 3 (0) | 3 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1969 | RSSSF | 5 | 3 (0) | 15 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1970 | RSSSF | 8 | 56 (0) | 127 | 0 | 1 / 1 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1971 | RSSSF | 4 | 3 (0) | 3 | 0 | 0 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1972 | RSSSF | 5 | 23 (0) | 36 | 0 | 3 / 0 | Desportiva-ES | RSSSF (classificação geral publicada) |
-| 1973 | RSSSF | 8 | 59 (0) | 124 | 0 | 2 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1973 | RSSSF | 8 | 59 (0) | 124 | 0 | 2 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1974 | RSSSF | 6 | 36 (0) | 69 | 69 | 3 / 0 | Desportiva-ES | RSSSF (classificação geral publicada) |
-| 1975 | RSSSF | 5 | 32 (0) | 76 | 1 | 3 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1976 | RSSSF | 10 | 68 (0) | 165 | 0 | 5 / 0 | Vitória-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1977 | RSSSF | 14 | 174 (0) | 314 | 0 | 3 / 1 | Desportiva-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1978 | RSSSF | 10 | 103 (0) | 178 | 0 | 3 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1979 | RSSSF | 11 | 122 (0) | 218 | 0 | 2 / 1 | Desportiva-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1980 | RSSSF | 16 | 188 (0) | 435 | 205 | 4 / 1 | Desportiva-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1981 | RSSSF | 8 | 119 (0) | 202 | 0 | 1 / 3 | Desportiva-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1982 | RSSSF | 8 | 99 (0) | 143 | 0 | 4 / 4 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1983 | RSSSF | 8 | 110 (0) | 195 | 0 | 1 / 1 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1984 | RSSSF | 8 | 98 (0) | 174 | 0 | 6 / 1 | Desportiva-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1985 | RSSSF | 8 | 72 (0) | 131 | 0 | 0 / 5 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1975 | RSSSF | 5 | 32 (0) | 76 | 1 | 3 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 10 | 68 (0) | 165 | 0 | 5 / 0 | Vitória-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1977 | RSSSF | 14 | 174 (0) | 314 | 0 | 3 / 1 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1978 | RSSSF | 10 | 103 (0) | 178 | 0 | 3 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1979 | RSSSF | 11 | 122 (0) | 218 | 0 | 2 / 1 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1980 | RSSSF | 16 | 188 (0) | 435 | 205 | 4 / 1 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1981 | RSSSF | 8 | 119 (0) | 202 | 0 | 1 / 3 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1982 | RSSSF | 8 | 99 (0) | 143 | 0 | 4 / 4 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF | 8 | 110 (0) | 195 | 0 | 1 / 1 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1984 | RSSSF | 8 | 98 (0) | 174 | 0 | 6 / 1 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF | 8 | 72 (0) | 131 | 0 | 0 / 5 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1986 | RSSSF | 8 | 69 (0) | 135 | 0 | 5 / 0 | Desportiva-ES | RSSSF (classificação geral publicada) |
-| 1987 | RSSSF | 8 | 92 (0) | 164 | 0 | 5 / 1 | Guarapari | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1988 | RSSSF | 10 | 52 (0) | 113 | 0 | 1 / 2 | Ibiraçu | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1989 | RSSSF | 10 | 99 (0) | 203 | 0 | 0 / 0 | Desportiva-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1990 | RSSSF | 10 | 88 (0) | 192 | 2 | 0 / 0 | Colatina | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1991 | RSSSF | 18 | 150 (0) | 326 | 0 | 2 / 0 | Muniz Freire | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1992 | RSSSF | 20 | 182 (0) | 374 | 0 | 0 / 0 | Desportiva-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1993 | RSSSF | 16 | 122 (0) | 242 | 0 | 0 / 0 | Linhares EC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1987 | RSSSF | 8 | 92 (0) | 164 | 0 | 5 / 1 | Guarapari | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1988 | RSSSF | 10 | 52 (0) | 113 | 0 | 1 / 2 | Ibiraçu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1989 | RSSSF | 10 | 99 (0) | 203 | 0 | 0 / 0 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1990 | RSSSF | 10 | 88 (0) | 192 | 2 | 0 / 0 | Colatina | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1991 | RSSSF | 18 | 150 (0) | 326 | 0 | 2 / 0 | Muniz Freire | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1992 | RSSSF | 20 | 182 (0) | 374 | 0 | 0 / 0 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1993 | RSSSF | 16 | 122 (0) | 242 | 0 | 0 / 0 | Linhares EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF | 16 | 240 (0) | 584 | 0 | 1 / 0 | Desportiva-ES | RSSSF (classificação geral publicada) |
-| 1995 | RSSSF | 18 | 210 (0) | 473 | 0 | 4 / 0 | Linhares EC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1996 | RSSSF | 12 | 110 (0) | 272 | 0 | 4 / 5 | Desportiva-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1997 | RSSSF | 12 | 138 (0) | 338 | 0 | 0 / 3 | Linhares EC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1998 | RSSSF | 11 | 122 (0) | 267 | 0 | 3 / 0 | Linhares EC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 1999 | RSSSF | 12 | 144 (0) | 325 | 0 | 4 / 0 | Serra | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2000 | RSSSF | 12 | 148 (0) | 400 | 0 | 3 / 2 | Desportiva-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2001 | RSSSF | 10 | 102 (0) | 283 | 70 | 1 / 7 | Alegrense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2002 | RSSSF | 10 | 96 (0) | 247 | 227 | 0 / 1 | Alegrense | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2003 | RSSSF | 10 | 102 (0) | 283 | 279 | 2 / 2 | Serra | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2004 | RSSSF | 9 | 72 (0) | 223 | 184 | 1 / 2 | Serra | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2005 | RSSSF | 9 | 78 (0) | 268 | 252 | 3 / 0 | Serra | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2006 | RSSSF + ogol | 10 | 51 (51) | 160 | 148 | 4 / 1 | Vitória-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2007 | RSSSF + ogol | 10 | 51 (51) | 132 | 128 | 2 / 3 | Linhares FC | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2008 | RSSSF + ogol | 10 | 96 (96) | 291 | 0 | 2 / 0 | Serra | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2009 | RSSSF + ogol | 10 | 96 (96) | 283 | 0 | 0 / 2 | São Mateus | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1995 | RSSSF | 18 | 210 (0) | 473 | 0 | 4 / 0 | Linhares EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF | 12 | 110 (0) | 272 | 0 | 4 / 5 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 12 | 138 (0) | 338 | 0 | 0 / 3 | Linhares EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF | 11 | 122 (0) | 267 | 0 | 3 / 0 | Linhares EC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF | 12 | 144 (0) | 325 | 0 | 4 / 0 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2000 | RSSSF | 12 | 148 (0) | 400 | 0 | 3 / 2 | Desportiva-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2001 | RSSSF | 10 | 102 (0) | 283 | 70 | 1 / 7 | Alegrense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF | 10 | 96 (0) | 247 | 227 | 0 / 1 | Alegrense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF | 10 | 102 (0) | 283 | 279 | 2 / 2 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF | 9 | 72 (0) | 223 | 184 | 1 / 2 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF | 9 | 78 (0) | 268 | 252 | 3 / 0 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 10 | 51 (51) | 160 | 148 | 4 / 1 | Vitória-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 10 | 51 (51) | 132 | 128 | 2 / 3 | Linhares FC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2008 | RSSSF + ogol | 10 | 96 (96) | 291 | 0 | 2 / 0 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 10 | 96 (96) | 283 | 0 | 0 / 2 | São Mateus | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF + ogol | 10 | 96 (96) | 308 | 308 | 2 / 0 | Rio Branco-ES | RSSSF (classificação geral publicada) |
-| 2011 | RSSSF + ogol | 8 | 62 (62) | 176 | 176 | 1 / 1 | São Mateus | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2011 | RSSSF + ogol | 8 | 62 (62) | 176 | 176 | 1 / 1 | São Mateus | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2012 | RSSSF + ogol | 10 | 96 (96) | 269 | 269 | 2 / 0 | Aracruz | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 10 | 96 (96) | 284 | 279 | 2 / 0 | Desportiva-ES | RSSSF (classificação geral publicada) |
-| 2014 | RSSSF + ogol | 9 | 78 (78) | 210 | 175 | 0 / 1 | Estrela do Norte | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2014 | RSSSF + ogol | 9 | 78 (78) | 210 | 175 | 0 / 1 | Estrela do Norte | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 10 | 84 (84) | 197 | 2 | 5 / 0 | Rio Branco-ES | RSSSF (classificação geral publicada) |
 | 2016 | RSSSF + ogol | 10 | 82 (84) | 167 | 156 | 3 / 2 | Desportiva-ES | RSSSF (classificação geral publicada) |
-| 2017 | RSSSF + ogol | 10 | 51 (51) | 116 | 116 | 3 / 1 | At. Itapemirim | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2018 | RSSSF + ogol | 10 | 51 (51) | 139 | 103 | 0 / 1 | Serra | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2019 | RSSSF + ogol | 10 | 58 (59) | 161 | 144 | 1 / 0 | Vitória-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2020 | RSSSF + ogol | 10 | 59 (59) | 167 | 0 | 1 / 0 | Rio Branco de Venda Nova | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2021 | RSSSF + ogol | 10 | 59 (58) | 152 | 0 | 1 / 0 | Real Noroeste | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2022 | RSSSF + ogol | 10 | 59 (59) | 157 | 0 | 1 / 0 | Real Noroeste | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2017 | RSSSF + ogol | 10 | 51 (51) | 116 | 116 | 3 / 1 | At. Itapemirim | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 10 | 51 (51) | 139 | 103 | 0 / 1 | Serra | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2019 | RSSSF + ogol | 10 | 58 (59) | 161 | 144 | 1 / 0 | Vitória-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 10 | 59 (59) | 167 | 0 | 1 / 0 | Rio Branco de Venda Nova | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2021 | RSSSF + ogol | 10 | 59 (58) | 152 | 0 | 1 / 0 | Real Noroeste | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 10 | 59 (59) | 157 | 0 | 1 / 0 | Real Noroeste | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2023 | RSSSF + ogol | 10 | 59 (59) | 165 | 0 | 2 / 0 | Real Noroeste | RSSSF (classificação geral publicada) |
-| 2024 | RSSSF + ogol | 10 | 59 (59) | 139 | 0 | 1 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2025 | RSSSF + ogol | 10 | 59 (59) | 131 | 0 | 1 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2026 | RSSSF + ogol | 10 | 59 (59) | 126 | 0 | 1 / 0 | Porto Vitória | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2024 | RSSSF + ogol | 10 | 59 (59) | 139 | 0 | 1 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2025 | RSSSF + ogol | 10 | 59 (59) | 131 | 0 | 1 / 0 | Rio Branco-ES | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 10 | 59 (59) | 126 | 0 | 1 / 0 | Porto Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 

@@ -104,6 +104,12 @@ def gravar(edicoes: dict, log: list[str], rs_c: dict, wk_c: dict) -> None:
     from edicoes import ano_de as _ano_de, pagina_rsssf as _pagina
     _txt = lambda t: rsssf.texto(_ano_de(t), _pagina(t)) if rsssf_ba1.tem_pagina(t) else ""
     rebaixamento.calcular(edicoes, _txt, rebaixados_rsssf, nome, log)
+    for t, (clube, motivo) in REBAIXADOS_FONTES.items():   # rebaixado que a página não dá e duas fontes de fora dão
+        e = edicoes.get(t) or edicoes.get(int(t))
+        cid = next((c for p in (e or {}).get("partidas", []) for c in (p.mandante, p.visitante) if nome(c) == clube), None)
+        assert cid, f"{t}: {clube} não está na edição"
+        e["_rebaixados"] = set(e.get("_rebaixados") or rebaixados_rsssf(e)) | {cid}
+        OBS_EDICAO.setdefault(str(t), []).append(motivo)
     for ano, e in edicoes.items():
         ps = e["partidas"]
         pref = "fn" if str(ano) in edicoes_fn.FUTEBOL_NACIONAL else "rsssf"   # D-60: nomes do Futebol Nacional
@@ -339,6 +345,14 @@ def formato(desenho: list[str]) -> str:
     if all(d == "mata-mata" for d in saida):
         return "mata-mata"
     return " + ".join(saida)
+
+
+# rebaixado que a página não dá e duas fontes de fora dão: temporada -> (clube, nota da edição)
+REBAIXADOS_FONTES: dict[str, tuple[str, str]] = {
+    "2022": ("Vitória da Conquista", "rebaixados: UNIRB (último) e Vitória da Conquista (penúltimo), pelo regulamento "
+                                     "(Wikipédia pt, Campeonato Baiano de 2022, e Futebol Nacional); a página diz só \"o "
+                                     "lanterna é rebaixado\" (RC5-445)"),
+}
 
 
 def rebaixados_rsssf(e: dict) -> set[str]:

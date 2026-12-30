@@ -231,7 +231,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 47 no total; quem mais teve: Marcílio Dias (4), Brusque (3), Juventus Jaraguá (3), Camboriú (3), Figueirense (2), Internacional-SC (2), Imbituba (2), Joinville (2).
+**Rebaixamentos:** 46 no total; quem mais teve: Brusque (3), Marcílio Dias (3), Juventus Jaraguá (3), Camboriú (3), Figueirense (2), Internacional-SC (2), Imbituba (2), Joinville (2).
 
 **Punições em pontos:**
 
@@ -248,8 +248,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2001: Criciúma 1
 - 2001: Tubarão FC 1
 - 2007: Próspera -12
-- 2008: Guarani-SC -1
 - 2008: Juventus Jaraguá -3
+- 2008: Guarani-SC -1
 - 2009: Avaí 1
 - 2009: Criciúma 1
 - 2011: Imbituba -4

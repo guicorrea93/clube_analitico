@@ -30,34 +30,34 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 1996 | RSSSF | 7 | 56 (0) | 128 | 0 | 3 / 0 | Gurupi | RSSSF (classificação geral publicada) |
 | 1997 | RSSSF | 9 | 46 (0) | 108 | 0 | 4 / 0 | Gurupi | RSSSF (classificação geral publicada) |
 | 1998 | RSSSF | 9 | 44 (0) | 106 | 0 | 3 / 0 | Alvorada-TO | RSSSF (classificação geral publicada) |
-| 1999 | RSSSF | 6 | 36 (0) | 90 | 0 | 0 / 2 | Interporto | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 1999 | RSSSF | 6 | 36 (0) | 90 | 0 | 0 / 2 | Interporto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 6 | 37 (0) | 92 | 0 | 2 / 0 | Palmas | RSSSF (classificação geral publicada) |
-| 2001 | RSSSF | 9 | 44 (0) | 124 | 0 | 1 / 1 | Palmas | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2002 | RSSSF | 10 | 102 (0) | 351 | 0 | 1 / 0 | Tocantinópolis | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2003 | RSSSF | 10 | 52 (0) | 182 | 0 | 3 / 0 | Palmas | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2004 | RSSSF | 10 | 59 (0) | 175 | 157 | 2 / 0 | Palmas | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2005 | RSSSF | 10 | 104 (0) | 338 | 235 | 1 / 1 | Colinas | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2006 | RSSSF | 11 | 75 (0) | 226 | 0 | 0 / 3 | Araguaína | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2001 | RSSSF | 9 | 44 (0) | 124 | 0 | 1 / 1 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF | 10 | 102 (0) | 351 | 0 | 1 / 0 | Tocantinópolis | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2003 | RSSSF | 10 | 52 (0) | 182 | 0 | 3 / 0 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF | 10 | 59 (0) | 175 | 157 | 2 / 0 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2005 | RSSSF | 10 | 104 (0) | 338 | 235 | 1 / 1 | Colinas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF | 11 | 75 (0) | 226 | 0 | 0 / 3 | Araguaína | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF | 12 | 82 (0) | 223 | 0 | 4 / 0 | Palmas | RSSSF (classificação geral publicada) |
 | 2008 | RSSSF + ogol | 13 | 102 (102) | 261 | 0 | 5 / 0 | Tocantins-TO | RSSSF (classificação geral publicada) |
-| 2009 | RSSSF + ogol | 10 | 102 (102) | 253 | 138 | 0 / 0 | Araguaína | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2009 | RSSSF + ogol | 10 | 102 (102) | 253 | 138 | 0 / 0 | Araguaína | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2010 | RSSSF | 8 | 42 (0) | 131 | 5 | 3 / 0 | Gurupi | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 8 | 42 (42) | 124 | 4 | 3 / 0 | Gurupi | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 8 | 60 (60) | 210 | 0 | 3 / 0 | Gurupi | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 8 | 62 (62) | 160 | 90 | 4 / 0 | Interporto | RSSSF (classificação geral publicada) |
-| 2014 | RSSSF + ogol | 8 | 62 (62) | 180 | 174 | 1 / 0 | Interporto | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2014 | RSSSF + ogol | 8 | 62 (62) | 180 | 174 | 1 / 0 | Interporto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 8 | 62 (62) | 172 | 0 | 2 / 0 | Tocantinópolis | RSSSF (classificação geral publicada) |
-| 2016 | RSSSF + ogol | 8 | 62 (62) | 154 | 154 | 3 / 0 | Gurupi | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2017 | RSSSF + ogol | 8 | 30 (30) | 74 | 66 | 4 / 0 | Interporto | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2018 | RSSSF + ogol | 7 | 48 (48) | 97 | 97 | 2 / 1 | Palmas | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2019 | RSSSF + ogol | 9 | 44 (44) | 123 | 113 | 6 / 0 | Palmas | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2020 | RSSSF + ogol | 8 | 34 (34) | 91 | 87 | 2 / 0 | Palmas | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2016 | RSSSF + ogol | 8 | 62 (62) | 154 | 154 | 3 / 0 | Gurupi | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2017 | RSSSF + ogol | 8 | 30 (30) | 74 | 66 | 4 / 0 | Interporto | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2018 | RSSSF + ogol | 7 | 48 (48) | 97 | 97 | 2 / 1 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2019 | RSSSF + ogol | 9 | 44 (44) | 123 | 113 | 6 / 0 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2020 | RSSSF + ogol | 8 | 34 (34) | 91 | 87 | 2 / 0 | Palmas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 8 | 34 (34) | 99 | 71 | 2 / 0 | Tocantinópolis | RSSSF (classificação geral publicada) |
 | 2022 | RSSSF + ogol | 10 | 51 (51) | 140 | 140 | 2 / 0 | Tocantinópolis | RSSSF (classificação geral publicada) |
-| 2023 | RSSSF + ogol | 8 | 34 (34) | 58 | 47 | 0 / 2 | Tocantinópolis | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2024 | RSSSF + ogol | 8 | 34 (34) | 77 | 77 | 0 / 0 | União Atlético | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2025 | RSSSF + ogol | 8 | 34 (34) | 86 | 83 | 0 / 0 | Araguaína | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
-| 2026 | RSSSF + ogol | 8 | 34 (34) | 80 | 80 | 4 / 0 | Tocantinópolis | calculada (fase alcançada, pontos da fase final, pontos por jogo, saldo e gols pró por jogo) |
+| 2023 | RSSSF + ogol | 8 | 34 (34) | 58 | 47 | 0 / 2 | Tocantinópolis | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2024 | RSSSF + ogol | 8 | 34 (34) | 77 | 77 | 0 / 0 | União Atlético | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2025 | RSSSF + ogol | 8 | 34 (34) | 86 | 83 | 0 / 0 | Araguaína | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2026 | RSSSF + ogol | 8 | 34 (34) | 80 | 80 | 4 / 0 | Tocantinópolis | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 
 ## Conferência e correções, ano a ano
 
