@@ -139,6 +139,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 12 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - a RSSSF só tem parte dos jogos ("Known results"); os resultados sem placar ("bt.", "lt.") ficam de fora.
+- 5 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
 
 ### 2000
 
@@ -169,6 +170,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 10 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - o Safarbek Karimov Gozimalik (o Khuja Karim Gozimalik) desistiu depois da 22ª rodada, e os jogos seguintes dele foram dados aos adversários; o FK Uroteppa (o Istaravshan) foi excluído depois da 31ª rodada, por faltar a dois jogos; o Aviator (o Parvoz) mudou de Chkalovsk para Bobojon Ghafurov no começo da temporada (RSSSF); a RSSSF tem os jogos por rodada, sem as datas, e 4 resultados sem placar, que ficam de fora (16ª rodada: Aviator "drw" Vahsh; 32ª: Regar-TadAZ "bt." Hujand, CSKA "bt." Aviator, Danghara "lt." Vahsh); na 36ª, Uroteppa x Safarbek Karimov foi dado como derrota aos dois ("Awarded 0-3 against both"), sem placar.
+- 5 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 5 sem data.
 
 ### 2005
 
@@ -181,18 +183,24 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 12 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - a RSSSF só tem parte dos jogos.
+- 3 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 3 sem data.
+- 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
 
 ### 2007
 
 - Formato: pontos corridos, 11 clubes.
 - Jogos: RSSSF.
 - o Hosilot Danghara desistiu antes do campeonato (RSSSF: "withdrew before start of championship"); 11 clubes, cada um com uma rodada de folga.
+- 44 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 44 sem data.
+- 20 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
 
 ### 2008
 
 - Formato: pontos corridos, 11 clubes.
 - Jogos: RSSSF.
 - o Hima Dushanbe desistiu antes da temporada; o CSKA Pamir e o Saroykamar desistiram em novembro, e os jogos restantes deles foram dados 0-3 contra eles (RSSSF).
+- 3 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 3 sem data.
+- 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
 
 ### 2009
 
@@ -205,6 +213,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 9 clubes.
 - Jogos: RSSSF.
+- 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
 
 ### 2011
 

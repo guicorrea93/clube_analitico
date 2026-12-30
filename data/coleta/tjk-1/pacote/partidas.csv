@@ -122,11 +122,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1999-0056,1999,Liga,,5,1999-04-06,,Ravshan Kulob,Panjsher Balkh,3,0,,,,,,,RSSSF,taji99,,
 1999-0057,1999,Liga,,5,1999-04-06,,Bofanda Dushanbe,FK Khujand,1,2,,,,,,,RSSSF,taji99,,
 1999-0058,1999,Liga,,5,1999-04-06,,Saddam Sarband,Regar-TadAZ,1,1,,,,,,,RSSSF,taji99,,
-1999-0059,1999,Liga,,6,1999-04-13,,Ravshan Kulob,Khuja Karim Gozimalik,4,2,,,,,,,RSSSF,taji99,,
-1999-0060,1999,Liga,,6,1999-04-13,,FK Khujand,Varzob Dushanbe,0,1,,,,,,,RSSSF,taji99,,
-1999-0061,1999,Liga,,6,1999-04-13,,Lokomotiv Dushanbe,Saddam Sarband,1,2,,,,,,,RSSSF,taji99,,
-1999-0062,1999,Liga,,6,1999-04-13,,Regar-TadAZ,Vakhsh Bokhtar,11,1,,,,,,,RSSSF,taji99,,
-1999-0063,1999,Liga,,6,1999-04-13,,Hulbuk Vose,Panjsher Balkh,1,0,,,,,,,RSSSF,taji99,,
+1999-0059,1999,Liga,,6,1999-04-13,,Ravshan Kulob,Khuja Karim Gozimalik,4,2,,,,,,,RSSSF,taji99,,data incerta (a página: 13/04?)
+1999-0060,1999,Liga,,6,1999-04-13,,FK Khujand,Varzob Dushanbe,0,1,,,,,,,RSSSF,taji99,,data incerta (a página: 13/04?)
+1999-0061,1999,Liga,,6,1999-04-13,,Lokomotiv Dushanbe,Saddam Sarband,1,2,,,,,,,RSSSF,taji99,,data incerta (a página: 13/04?)
+1999-0062,1999,Liga,,6,1999-04-13,,Regar-TadAZ,Vakhsh Bokhtar,11,1,,,,,,,RSSSF,taji99,,data incerta (a página: 13/04?)
+1999-0063,1999,Liga,,6,1999-04-13,,Hulbuk Vose,Panjsher Balkh,1,0,,,,,,,RSSSF,taji99,,data incerta (a página: 13/04?)
 1999-0064,1999,Liga,,5,1999-04-16,,Istaravshan,Varzob Dushanbe,0,2,,,,,,,RSSSF,taji99,,
 1999-0065,1999,Liga,,7,1999-04-18,,Khuja Karim Gozimalik,Panjsher Balkh,5,1,,,,,,,RSSSF,taji99,,
 1999-0066,1999,Liga,,7,1999-04-18,,Lokomotiv Dushanbe,Regar-TadAZ,0,5,,,,,,,RSSSF,taji99,,
@@ -428,11 +428,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0169,2004,Liga,,35,,,Varzob Dushanbe,FK Danghara,5,1,,,,,,,RSSSF,taji04,,
 2004-0170,2004,Liga,,35,,,Parvoz Bobojon Ghafurov,Khuja Karim Gozimalik,3,0,,,awd,,,,RSSSF,taji04,,decidido fora de campo: placar dado (RSSSF: [Awarded])
 2004-0171,2004,Liga,,35,,,Istaravshan,Vakhsh Bokhtar,0,3,,,awd,,,,RSSSF,taji04,,decidido fora de campo: placar dado (RSSSF: [Awarded])
-2004-0172,2004,Liga,,36,2004-11-27,,Varzob Dushanbe,Regar-TadAZ,1,3,,,,,,,RSSSF,taji04,,
-2004-0173,2004,Liga,,36,2004-11-27,,Parvoz Bobojon Ghafurov,Ravshan Kulob,3,1,,,,,,,RSSSF,taji04,,
-2004-0174,2004,Liga,,36,2004-11-27,,CSKA Dushanbe,FK Danghara,2,2,,,,,,,RSSSF,taji04,,
-2004-0175,2004,Liga,,36,2004-11-27,,FK Khujand,Vakhsh Bokhtar,1,3,,,,,,,RSSSF,taji04,,
-2004-0176,2004,Liga,,36,2004-11-27,,Istaravshan,Khuja Karim Gozimalik,,,,,awd,,,,RSSSF,taji04,,"derrota dada aos dois, sem placar (RSSSF: ""Awarded 0-3 against both"")"
+2004-0172,2004,Liga,,36,,,Varzob Dushanbe,Regar-TadAZ,1,3,,,,,,,RSSSF,taji04,,data entre 27 e 28/11 (a página dá só o intervalo)
+2004-0173,2004,Liga,,36,,,Parvoz Bobojon Ghafurov,Ravshan Kulob,3,1,,,,,,,RSSSF,taji04,,data entre 27 e 28/11 (a página dá só o intervalo)
+2004-0174,2004,Liga,,36,,,CSKA Dushanbe,FK Danghara,2,2,,,,,,,RSSSF,taji04,,data entre 27 e 28/11 (a página dá só o intervalo)
+2004-0175,2004,Liga,,36,,,FK Khujand,Vakhsh Bokhtar,1,3,,,,,,,RSSSF,taji04,,data entre 27 e 28/11 (a página dá só o intervalo)
+2004-0176,2004,Liga,,36,,,Istaravshan,Khuja Karim Gozimalik,,,,,awd,,,,RSSSF,taji04,,"data entre 27 e 28/11 (a página dá só o intervalo); derrota dada aos dois, sem placar (RSSSF: ""Awarded 0-3 against both"")"
 2005-0001,2005,Liga,,11,,,Hima Dushanbe,Vakhsh Bokhtar,3,4,,,,,,,RSSSF,taji05,"? - ?, Nazir Rizomov 90+5",
 2005-0002,2005,Liga,,11,,,Regar-TadAZ,CSKA Dushanbe,1,0,,,,,,,RSSSF,taji05,,
 2005-0003,2005,Liga,,11,,,Ravshan Kulob,FK Danghara,3,1,,,,,,,RSSSF,taji05,,
@@ -546,10 +546,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0021,2006,Liga,,,,,Hima Dushanbe,CSKA Dushanbe,2,0,,,,,,,RSSSF,taji06,,
 2006-0022,2006,Liga,,,,,Parvoz Bobojon Ghafurov,Oriyono Dushanbe,2,1,,,,,,,RSSSF,taji06,,
 2006-0023,2006,Liga,,,,,Olimi Karimzod Mastchoh,Saroykamar Panj,2,0,,,,,,,RSSSF,taji06,,
-2006-0024,2006,Liga,,,2006-12-02,,Regar-TadAZ,Oriyono Dushanbe,5,1,,,,,,,RSSSF,taji06,,
-2006-0025,2006,Liga,,,2006-12-02,,Vakhsh Bokhtar,TojikTelecom Qurghonteppa,3,0,,,,,,,RSSSF,taji06,,
-2006-0026,2006,Liga,,,2006-12-02,,Parvoz Bobojon Ghafurov,FK Khujand,2,0,,,,,,,RSSSF,taji06,,
-2006-0027,2006,Liga,,,2006-12-10,,Regar-TadAZ,TojikTelecom Qurghonteppa,7,5,,,,,,,RSSSF,taji06,,nota da RSSSF: [Dec ?]
+2006-0024,2006,Liga,,,,,Regar-TadAZ,Oriyono Dushanbe,5,1,,,,,,,RSSSF,taji06,,data entre 2 e 3/12 (a página dá só o intervalo)
+2006-0025,2006,Liga,,,,,Vakhsh Bokhtar,TojikTelecom Qurghonteppa,3,0,,,,,,,RSSSF,taji06,,data entre 2 e 3/12 (a página dá só o intervalo)
+2006-0026,2006,Liga,,,,,Parvoz Bobojon Ghafurov,FK Khujand,2,0,,,,,,,RSSSF,taji06,,data entre 2 e 3/12 (a página dá só o intervalo)
+2006-0027,2006,Liga,,,2006-12-10,,Regar-TadAZ,TojikTelecom Qurghonteppa,7,5,,,,,,,RSSSF,taji06,,nota da RSSSF: [Dec ?]; data incerta (a página: 10/12?)
 2007-0001,2007,Liga,,1,2007-03-24,,Barkchi Hisor,TojikTelecom Qurghonteppa,3,2,,,,,,500,RSSSF,taji07,,
 2007-0002,2007,Liga,,1,2007-03-24,,Hima Dushanbe,Saroykamar Panj,1,1,,,,,,600,RSSSF,taji07,,
 2007-0003,2007,Liga,,1,2007-03-24,,Guardia Dushanbe,Parvoz Bobojon Ghafurov,0,3,,,,,,200,RSSSF,taji07,,
@@ -590,70 +590,70 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-0038,2007,Liga,,8,2007-05-12,,Vakhsh Bokhtar,TojikTelecom Qurghonteppa,0,0,,,,,,,RSSSF,taji07,,
 2007-0039,2007,Liga,,8,2007-05-12,,Parvoz Bobojon Ghafurov,FK Khujand,1,0,,,,,,5000,RSSSF,taji07,,
 2007-0040,2007,Liga,,8,2007-05-29,,Barkchi Hisor,Hima Dushanbe,0,1,,,,,,700,RSSSF,taji07,,
-2007-0041,2007,Liga,,9,2007-06-02,,Hima Dushanbe,Parvoz Bobojon Ghafurov,2,0,,,,,,,RSSSF,taji07,,
-2007-0042,2007,Liga,,9,2007-06-02,,Saroykamar Panj,Dinamo Dushanbe,4,1,,,,,,,RSSSF,taji07,,
-2007-0043,2007,Liga,,9,2007-06-02,,CSKA Pamir Dushanbe,Barkchi Hisor,2,1,,,,,,,RSSSF,taji07,,
-2007-0044,2007,Liga,,9,2007-06-02,,FK Khujand,Vakhsh Bokhtar,1,0,,,,,,,RSSSF,taji07,,
-2007-0045,2007,Liga,,9,2007-06-02,,TojikTelecom Qurghonteppa,Guardia Dushanbe,2,2,,,,,,,RSSSF,taji07,,
-2007-0046,2007,Liga,,10,2007-06-09,,Regar-TadAZ,Saroykamar Panj,5,0,,,,,,,RSSSF,taji07,,
-2007-0047,2007,Liga,,10,2007-06-09,,Parvoz Bobojon Ghafurov,Vakhsh Bokhtar,1,0,,,,,,,RSSSF,taji07,,
-2007-0048,2007,Liga,,10,2007-06-09,,Hima Dushanbe,CSKA Pamir Dushanbe,3,2,,,,,,,RSSSF,taji07,,
-2007-0049,2007,Liga,,10,2007-06-09,,Guardia Dushanbe,FK Khujand,0,1,,,,,,,RSSSF,taji07,,
-2007-0050,2007,Liga,,10,2007-06-09,,Dinamo Dushanbe,TojikTelecom Qurghonteppa,1,2,,,,,,,RSSSF,taji07,,
-2007-0051,2007,Liga,,11,2007-06-16,,TojikTelecom Qurghonteppa,Regar-TadAZ,0,1,,,,,,,RSSSF,taji07,,
-2007-0052,2007,Liga,,11,2007-06-16,,CSKA Pamir Dushanbe,Parvoz Bobojon Ghafurov,0,4,,,,,,,RSSSF,taji07,,
-2007-0053,2007,Liga,,11,2007-06-16,,Vakhsh Bokhtar,Guardia Dushanbe,1,0,,,,,,,RSSSF,taji07,,
-2007-0054,2007,Liga,,11,2007-06-16,,FK Khujand,Dinamo Dushanbe,2,0,,,,,,,RSSSF,taji07,,
-2007-0055,2007,Liga,,11,2007-06-16,,Saroykamar Panj,Barkchi Hisor,2,5,,,,,,,RSSSF,taji07,,
-2007-0056,2007,Liga,,12,2007-09-01,,Regar-TadAZ,TojikTelecom Qurghonteppa,3,0,,,,,,,RSSSF,taji07,,
-2007-0057,2007,Liga,,12,2007-09-01,,Parvoz Bobojon Ghafurov,CSKA Pamir Dushanbe,5,0,,,,,,,RSSSF,taji07,,
-2007-0058,2007,Liga,,12,2007-09-01,,Guardia Dushanbe,Vakhsh Bokhtar,0,1,,,,,,,RSSSF,taji07,,
-2007-0059,2007,Liga,,12,2007-09-01,,Barkchi Hisor,Saroykamar Panj,2,2,,,,,,,RSSSF,taji07,,
-2007-0060,2007,Liga,,,2007-09-05,,Hima Dushanbe,Barkchi Hisor,5,1,,,,,,,RSSSF,taji07,,"nota da RSSSF: [inferred, also reported 2-1]"
-2007-0061,2007,Liga,,13,2007-09-08,,Saroykamar Panj,Regar-TadAZ,1,8,,,,,,,RSSSF,taji07,,
-2007-0062,2007,Liga,,13,2007-09-08,,Vakhsh Bokhtar,Parvoz Bobojon Ghafurov,0,4,,,,,,,RSSSF,taji07,,
-2007-0063,2007,Liga,,13,2007-09-08,,CSKA Pamir Dushanbe,Hima Dushanbe,4,5,,,,,,,RSSSF,taji07,,
-2007-0064,2007,Liga,,13,2007-09-08,,FK Khujand,Guardia Dushanbe,3,1,,,,,,,RSSSF,taji07,,
-2007-0065,2007,Liga,,13,2007-09-08,,TojikTelecom Qurghonteppa,Dinamo Dushanbe,5,2,,,,,,,RSSSF,taji07,,
-2007-0066,2007,Liga,,14,2007-09-15,,Dinamo Dushanbe,Saroykamar Panj,9,2,,,,,,,RSSSF,taji07,,"nota da RSSSF: [6-2, 7-2, 8-2,10-2,11-2?]"
-2007-0067,2007,Liga,,14,2007-09-15,,Barkchi Hisor,CSKA Pamir Dushanbe,2,2,,,,,,,RSSSF,taji07,,
-2007-0068,2007,Liga,,14,2007-09-15,,Vakhsh Bokhtar,FK Khujand,4,0,,,,,,,RSSSF,taji07,,"nota da RSSSF: [1-0, 2-0, 3-0, 5-0, 6-0?]"
-2007-0069,2007,Liga,,14,2007-09-15,,Guardia Dushanbe,TojikTelecom Qurghonteppa,0,5,,,,,,,RSSSF,taji07,,
-2007-0070,2007,Liga,,14,2007-09-22,,TojikTelecom Qurghonteppa,Vakhsh Bokhtar,2,2,,,,,,,RSSSF,taji07,,
-2007-0071,2007,Liga,,14,2007-09-22,,Dinamo Dushanbe,CSKA Pamir Dushanbe,0,2,,,,,,,RSSSF,taji07,,
-2007-0072,2007,Liga,,14,2007-09-29,,Parvoz Bobojon Ghafurov,Barkchi Hisor,1,0,,,,,,,RSSSF,taji07,,
-2007-0073,2007,Liga,,14,2007-09-29,,FK Khujand,TojikTelecom Qurghonteppa,2,0,,,,,,,RSSSF,taji07,,
-2007-0074,2007,Liga,,14,2007-09-29,,Vakhsh Bokhtar,Saroykamar Panj,3,0,,,,,,,RSSSF,taji07,,"nota da RSSSF: [6-0,5-0,4-0, 2-0, 1-0?]"
-2007-0075,2007,Liga,,12,2007-10-06,,Dinamo Dushanbe,FK Khujand,5,1,,,,,,,RSSSF,taji07,,"nota da RSSSF: [8-1, 7-1, 6-1, 4-1, 3-1?]"
-2007-0076,2007,Liga,,14,2007-10-06,,TojikTelecom Qurghonteppa,Saroykamar Panj,6,1,,,,,,,RSSSF,taji07,,
-2007-0077,2007,Liga,,14,2007-10-10,,TojikTelecom Qurghonteppa,Parvoz Bobojon Ghafurov,3,2,,,,,,,RSSSF,taji07,,
-2007-0078,2007,Liga,,14,2007-10-10,,CSKA Pamir Dushanbe,Guardia Dushanbe,3,1,,,,,,,RSSSF,taji07,,
-2007-0079,2007,Liga,,14,2007-10-10,,Saroykamar Panj,FK Khujand,0,2,,,,,,,RSSSF,taji07,,
-2007-0080,2007,Liga,,14,2007-10-13,,Guardia Dushanbe,Hima Dushanbe,0,4,,,,,,,RSSSF,taji07,,
-2007-0081,2007,Liga,,14,2007-10-13,,Vakhsh Bokhtar,CSKA Pamir Dushanbe,2,0,,,,,,,RSSSF,taji07,,
-2007-0082,2007,Liga,,14,2007-10-13,,Regar-TadAZ,Dinamo Dushanbe,2,1,,,,,,,RSSSF,taji07,,
-2007-0083,2007,Liga,,14,2007-10-13,,Barkchi Hisor,FK Khujand,2,1,,,,,,,RSSSF,taji07,,
-2007-0084,2007,Liga,,14,2007-10-17,,Parvoz Bobojon Ghafurov,Hima Dushanbe,1,0,,,,,,,RSSSF,taji07,,
-2007-0085,2007,Liga,,14,2007-10-20,,CSKA Pamir Dushanbe,FK Khujand,4,1,,,,,,,RSSSF,taji07,,
-2007-0086,2007,Liga,,14,2007-10-20,,Hima Dushanbe,Dinamo Dushanbe,2,2,,,,,,,RSSSF,taji07,,
-2007-0087,2007,Liga,,14,2007-10-20,,Saroykamar Panj,Parvoz Bobojon Ghafurov,0,2,,,,,,,RSSSF,taji07,,
-2007-0088,2007,Liga,,14,2007-10-20,,Guardia Dushanbe,Regar-TadAZ,0,3,,,,,,,RSSSF,taji07,,
-2007-0089,2007,Liga,,14,2007-11-07,,CSKA Pamir Dushanbe,Saroykamar Panj,3,0,,,awd,,,,RSSSF,taji07,,decidido fora de campo: placar dado (RSSSF: awarded 3-0)
-2007-0090,2007,Liga,,14,2007-11-10,,Vakhsh Bokhtar,Barkchi Hisor,1,0,,,,,,,RSSSF,taji07,,
-2007-0091,2007,Liga,,14,2007-11-10,,Saroykamar Panj,Guardia Dushanbe,2,2,,,,,,,RSSSF,taji07,,
-2007-0092,2007,Liga,,14,2007-11-21,,Barkchi Hisor,Regar-TadAZ,0,3,,,,,,,RSSSF,taji07,,
-2007-0093,2007,Liga,,14,2007-11-21,,FK Khujand,Parvoz Bobojon Ghafurov,1,3,,,,,,,RSSSF,taji07,,
-2007-0094,2007,Liga,,14,2007-11-21,,Guardia Dushanbe,Dinamo Dushanbe,1,1,,,,,,,RSSSF,taji07,,
-2007-0095,2007,Liga,,14,2007-11-21,,TojikTelecom Qurghonteppa,CSKA Pamir Dushanbe,3,0,,,awd,,,,RSSSF,taji07,,decidido fora de campo: placar dado (RSSSF: awarded 3-0)
-2007-0096,2007,Liga,,14,2007-11-21,,Hima Dushanbe,Vakhsh Bokhtar,0,0,,,,,,,RSSSF,taji07,,
-2007-0097,2007,Liga,,14,2007-11-24,,Parvoz Bobojon Ghafurov,Guardia Dushanbe,6,1,,,,,,,RSSSF,taji07,,
-2007-0098,2007,Liga,,14,2007-11-24,,CSKA Pamir Dushanbe,Regar-TadAZ,0,1,,,,,,,RSSSF,taji07,,
-2007-0099,2007,Liga,,14,2007-11-24,,Dinamo Dushanbe,Barkchi Hisor,4,0,,,,,,,RSSSF,taji07,,
-2007-0100,2007,Liga,,14,2007-11-24,,Hima Dushanbe,TojikTelecom Qurghonteppa,0,0,,,,,,,RSSSF,taji07,,
-2007-0101,2007,Liga,,14,2007-11-28,,Barkchi Hisor,Guardia Dushanbe,1,0,,,,,,,RSSSF,taji07,,
-2007-0102,2007,Liga,,14,2007-11-28,,Parvoz Bobojon Ghafurov,Dinamo Dushanbe,6,0,,,,,,,RSSSF,taji07,,
-2007-0103,2007,Liga,,14,2007-11-28,,FK Khujand,Hima Dushanbe,0,0,,,,,,,RSSSF,taji07,,
-2007-0104,2007,Liga,,14,2007-11-28,,Regar-TadAZ,Vakhsh Bokhtar,2,1,,,,,,,RSSSF,taji07,,
+2007-0041,2007,Liga,,9,,,Hima Dushanbe,Parvoz Bobojon Ghafurov,2,0,,,,,,,RSSSF,taji07,,data entre 2 e 3/06 (a página dá só o intervalo)
+2007-0042,2007,Liga,,9,,,Saroykamar Panj,Dinamo Dushanbe,4,1,,,,,,,RSSSF,taji07,,data entre 2 e 3/06 (a página dá só o intervalo)
+2007-0043,2007,Liga,,9,,,CSKA Pamir Dushanbe,Barkchi Hisor,2,1,,,,,,,RSSSF,taji07,,data entre 2 e 3/06 (a página dá só o intervalo)
+2007-0044,2007,Liga,,9,,,FK Khujand,Vakhsh Bokhtar,1,0,,,,,,,RSSSF,taji07,,data entre 2 e 3/06 (a página dá só o intervalo)
+2007-0045,2007,Liga,,9,,,TojikTelecom Qurghonteppa,Guardia Dushanbe,2,2,,,,,,,RSSSF,taji07,,data entre 2 e 3/06 (a página dá só o intervalo)
+2007-0046,2007,Liga,,10,,,Regar-TadAZ,Saroykamar Panj,5,0,,,,,,,RSSSF,taji07,,data entre 9 e 10/06 (a página dá só o intervalo)
+2007-0047,2007,Liga,,10,,,Parvoz Bobojon Ghafurov,Vakhsh Bokhtar,1,0,,,,,,,RSSSF,taji07,,data entre 9 e 10/06 (a página dá só o intervalo)
+2007-0048,2007,Liga,,10,,,Hima Dushanbe,CSKA Pamir Dushanbe,3,2,,,,,,,RSSSF,taji07,,data entre 9 e 10/06 (a página dá só o intervalo)
+2007-0049,2007,Liga,,10,,,Guardia Dushanbe,FK Khujand,0,1,,,,,,,RSSSF,taji07,,data entre 9 e 10/06 (a página dá só o intervalo)
+2007-0050,2007,Liga,,10,,,Dinamo Dushanbe,TojikTelecom Qurghonteppa,1,2,,,,,,,RSSSF,taji07,,data entre 9 e 10/06 (a página dá só o intervalo)
+2007-0051,2007,Liga,,11,,,TojikTelecom Qurghonteppa,Regar-TadAZ,0,1,,,,,,,RSSSF,taji07,,data entre 16 e 17/06 (a página dá só o intervalo)
+2007-0052,2007,Liga,,11,,,CSKA Pamir Dushanbe,Parvoz Bobojon Ghafurov,0,4,,,,,,,RSSSF,taji07,,data entre 16 e 17/06 (a página dá só o intervalo)
+2007-0053,2007,Liga,,11,,,Vakhsh Bokhtar,Guardia Dushanbe,1,0,,,,,,,RSSSF,taji07,,data entre 16 e 17/06 (a página dá só o intervalo)
+2007-0054,2007,Liga,,11,,,FK Khujand,Dinamo Dushanbe,2,0,,,,,,,RSSSF,taji07,,data entre 16 e 17/06 (a página dá só o intervalo)
+2007-0055,2007,Liga,,11,,,Saroykamar Panj,Barkchi Hisor,2,5,,,,,,,RSSSF,taji07,,data entre 16 e 17/06 (a página dá só o intervalo)
+2007-0056,2007,Liga,,12,,,Regar-TadAZ,TojikTelecom Qurghonteppa,3,0,,,,,,,RSSSF,taji07,,data entre 1 e 2/09 (a página dá só o intervalo)
+2007-0057,2007,Liga,,12,,,Parvoz Bobojon Ghafurov,CSKA Pamir Dushanbe,5,0,,,,,,,RSSSF,taji07,,data entre 1 e 2/09 (a página dá só o intervalo)
+2007-0058,2007,Liga,,12,,,Guardia Dushanbe,Vakhsh Bokhtar,0,1,,,,,,,RSSSF,taji07,,data entre 1 e 2/09 (a página dá só o intervalo)
+2007-0059,2007,Liga,,12,,,Barkchi Hisor,Saroykamar Panj,2,2,,,,,,,RSSSF,taji07,,data entre 1 e 2/09 (a página dá só o intervalo)
+2007-0060,2007,Liga,,,2007-09-05,,Hima Dushanbe,Barkchi Hisor,5,1,,,,,,,RSSSF,taji07,,"nota da RSSSF: [inferred, also reported 2-1]; data incerta (a página: 05/09?)"
+2007-0061,2007,Liga,,13,,,Saroykamar Panj,Regar-TadAZ,1,8,,,,,,,RSSSF,taji07,,data entre 8 e 9/09 (a página dá só o intervalo)
+2007-0062,2007,Liga,,13,,,Vakhsh Bokhtar,Parvoz Bobojon Ghafurov,0,4,,,,,,,RSSSF,taji07,,data entre 8 e 9/09 (a página dá só o intervalo)
+2007-0063,2007,Liga,,13,,,CSKA Pamir Dushanbe,Hima Dushanbe,4,5,,,,,,,RSSSF,taji07,,data entre 8 e 9/09 (a página dá só o intervalo)
+2007-0064,2007,Liga,,13,,,FK Khujand,Guardia Dushanbe,3,1,,,,,,,RSSSF,taji07,,data entre 8 e 9/09 (a página dá só o intervalo)
+2007-0065,2007,Liga,,13,,,TojikTelecom Qurghonteppa,Dinamo Dushanbe,5,2,,,,,,,RSSSF,taji07,,data entre 8 e 9/09 (a página dá só o intervalo)
+2007-0066,2007,Liga,,14,,,Dinamo Dushanbe,Saroykamar Panj,9,2,,,,,,,RSSSF,taji07,,"nota da RSSSF: [6-2, 7-2, 8-2,10-2,11-2?]; data entre 15 e 16/09 (a página dá só o intervalo)"
+2007-0067,2007,Liga,,14,,,Barkchi Hisor,CSKA Pamir Dushanbe,2,2,,,,,,,RSSSF,taji07,,data entre 15 e 16/09 (a página dá só o intervalo)
+2007-0068,2007,Liga,,14,,,Vakhsh Bokhtar,FK Khujand,4,0,,,,,,,RSSSF,taji07,,"nota da RSSSF: [1-0, 2-0, 3-0, 5-0, 6-0?]; data entre 15 e 16/09 (a página dá só o intervalo)"
+2007-0069,2007,Liga,,14,,,Guardia Dushanbe,TojikTelecom Qurghonteppa,0,5,,,,,,,RSSSF,taji07,,data entre 15 e 16/09 (a página dá só o intervalo)
+2007-0070,2007,Liga,,14,2007-09-22,,TojikTelecom Qurghonteppa,Vakhsh Bokhtar,2,2,,,,,,,RSSSF,taji07,,data incerta (a página: 22/09?)
+2007-0071,2007,Liga,,14,2007-09-22,,Dinamo Dushanbe,CSKA Pamir Dushanbe,0,2,,,,,,,RSSSF,taji07,,data incerta (a página: 22/09?)
+2007-0072,2007,Liga,,14,2007-09-29,,Parvoz Bobojon Ghafurov,Barkchi Hisor,1,0,,,,,,,RSSSF,taji07,,data incerta (a página: 29/09?)
+2007-0073,2007,Liga,,14,2007-09-29,,FK Khujand,TojikTelecom Qurghonteppa,2,0,,,,,,,RSSSF,taji07,,data incerta (a página: 29/09?)
+2007-0074,2007,Liga,,14,,,Vakhsh Bokhtar,Saroykamar Panj,3,0,,,,,,,RSSSF,taji07,,"nota da RSSSF: [6-0,5-0,4-0, 2-0, 1-0?]; data entre 29 e 30/09 (a página dá só o intervalo)"
+2007-0075,2007,Liga,,12,2007-10-06,,Dinamo Dushanbe,FK Khujand,5,1,,,,,,,RSSSF,taji07,,"nota da RSSSF: [8-1, 7-1, 6-1, 4-1, 3-1?]; data incerta (a página: 06/10?)"
+2007-0076,2007,Liga,,14,2007-10-06,,TojikTelecom Qurghonteppa,Saroykamar Panj,6,1,,,,,,,RSSSF,taji07,,data incerta (a página: 06/10?)
+2007-0077,2007,Liga,,14,2007-10-10,,TojikTelecom Qurghonteppa,Parvoz Bobojon Ghafurov,3,2,,,,,,,RSSSF,taji07,,data incerta (a página: 10/10?)
+2007-0078,2007,Liga,,14,2007-10-10,,CSKA Pamir Dushanbe,Guardia Dushanbe,3,1,,,,,,,RSSSF,taji07,,data incerta (a página: 10/10?)
+2007-0079,2007,Liga,,14,2007-10-10,,Saroykamar Panj,FK Khujand,0,2,,,,,,,RSSSF,taji07,,data incerta (a página: 10/10?)
+2007-0080,2007,Liga,,14,2007-10-13,,Guardia Dushanbe,Hima Dushanbe,0,4,,,,,,,RSSSF,taji07,,data incerta (a página: 13/10?)
+2007-0081,2007,Liga,,14,2007-10-13,,Vakhsh Bokhtar,CSKA Pamir Dushanbe,2,0,,,,,,,RSSSF,taji07,,data incerta (a página: 13/10?)
+2007-0082,2007,Liga,,14,2007-10-13,,Regar-TadAZ,Dinamo Dushanbe,2,1,,,,,,,RSSSF,taji07,,data incerta (a página: 13/10?)
+2007-0083,2007,Liga,,14,2007-10-13,,Barkchi Hisor,FK Khujand,2,1,,,,,,,RSSSF,taji07,,data incerta (a página: 13/10?)
+2007-0084,2007,Liga,,14,2007-10-17,,Parvoz Bobojon Ghafurov,Hima Dushanbe,1,0,,,,,,,RSSSF,taji07,,data incerta (a página: 17/10?)
+2007-0085,2007,Liga,,14,2007-10-20,,CSKA Pamir Dushanbe,FK Khujand,4,1,,,,,,,RSSSF,taji07,,data incerta (a página: 20/10?)
+2007-0086,2007,Liga,,14,2007-10-20,,Hima Dushanbe,Dinamo Dushanbe,2,2,,,,,,,RSSSF,taji07,,data incerta (a página: 20/10?)
+2007-0087,2007,Liga,,14,2007-10-20,,Saroykamar Panj,Parvoz Bobojon Ghafurov,0,2,,,,,,,RSSSF,taji07,,data incerta (a página: 20/10?)
+2007-0088,2007,Liga,,14,2007-10-20,,Guardia Dushanbe,Regar-TadAZ,0,3,,,,,,,RSSSF,taji07,,data incerta (a página: 20/10?)
+2007-0089,2007,Liga,,14,2007-11-07,,CSKA Pamir Dushanbe,Saroykamar Panj,3,0,,,awd,,,,RSSSF,taji07,,data incerta (a página: 07/11?); decidido fora de campo: placar dado (RSSSF: awarded 3-0)
+2007-0090,2007,Liga,,14,,,Vakhsh Bokhtar,Barkchi Hisor,1,0,,,,,,,RSSSF,taji07,,data entre 10 e 11/11 (a página dá só o intervalo)
+2007-0091,2007,Liga,,14,,,Saroykamar Panj,Guardia Dushanbe,2,2,,,,,,,RSSSF,taji07,,data entre 10 e 11/11 (a página dá só o intervalo)
+2007-0092,2007,Liga,,14,,,Barkchi Hisor,Regar-TadAZ,0,3,,,,,,,RSSSF,taji07,,data entre 21 e 22/11 (a página dá só o intervalo)
+2007-0093,2007,Liga,,14,,,FK Khujand,Parvoz Bobojon Ghafurov,1,3,,,,,,,RSSSF,taji07,,data entre 21 e 22/11 (a página dá só o intervalo)
+2007-0094,2007,Liga,,14,,,Guardia Dushanbe,Dinamo Dushanbe,1,1,,,,,,,RSSSF,taji07,,data entre 21 e 22/11 (a página dá só o intervalo)
+2007-0095,2007,Liga,,14,,,TojikTelecom Qurghonteppa,CSKA Pamir Dushanbe,3,0,,,awd,,,,RSSSF,taji07,,data entre 21 e 22/11 (a página dá só o intervalo); decidido fora de campo: placar dado (RSSSF: awarded 3-0)
+2007-0096,2007,Liga,,14,,,Hima Dushanbe,Vakhsh Bokhtar,0,0,,,,,,,RSSSF,taji07,,data entre 21 e 22/11 (a página dá só o intervalo)
+2007-0097,2007,Liga,,14,,,Parvoz Bobojon Ghafurov,Guardia Dushanbe,6,1,,,,,,,RSSSF,taji07,,data entre 24 e 25/11 (a página dá só o intervalo)
+2007-0098,2007,Liga,,14,,,CSKA Pamir Dushanbe,Regar-TadAZ,0,1,,,,,,,RSSSF,taji07,,data entre 24 e 25/11 (a página dá só o intervalo)
+2007-0099,2007,Liga,,14,,,Dinamo Dushanbe,Barkchi Hisor,4,0,,,,,,,RSSSF,taji07,,data entre 24 e 25/11 (a página dá só o intervalo)
+2007-0100,2007,Liga,,14,,,Hima Dushanbe,TojikTelecom Qurghonteppa,0,0,,,,,,,RSSSF,taji07,,data entre 24 e 25/11 (a página dá só o intervalo)
+2007-0101,2007,Liga,,14,,,Barkchi Hisor,Guardia Dushanbe,1,0,,,,,,,RSSSF,taji07,,data entre 28 e 29/11 (a página dá só o intervalo)
+2007-0102,2007,Liga,,14,,,Parvoz Bobojon Ghafurov,Dinamo Dushanbe,6,0,,,,,,,RSSSF,taji07,,data entre 28 e 29/11 (a página dá só o intervalo)
+2007-0103,2007,Liga,,14,,,FK Khujand,Hima Dushanbe,0,0,,,,,,,RSSSF,taji07,,data entre 28 e 29/11 (a página dá só o intervalo)
+2007-0104,2007,Liga,,14,,,Regar-TadAZ,Vakhsh Bokhtar,2,1,,,,,,,RSSSF,taji07,,data entre 28 e 29/11 (a página dá só o intervalo)
 2007-0105,2007,Liga,,14,2007-12-02,,Regar-TadAZ,Hima Dushanbe,5,2,,,,,,,RSSSF,taji07,,
 2007-0106,2007,Liga,,14,2007-12-06,,Parvoz Bobojon Ghafurov,Regar-TadAZ,3,1,,,,,,,RSSSF,taji07,,
 2007-0107,2007,Liga,,14,2007-12-09,,FK Khujand,Regar-TadAZ,2,2,,,,,,,RSSSF,taji07,,
@@ -779,9 +779,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0117,2008,Liga,,,2008-09-17,,CSKA Pamir Dushanbe,Guardia Dushanbe,1,1,,,,,,,RSSSF,taji08,,
 2008-0118,2008,Liga,,,2008-09-18,,Saroykamar Panj,FK Khujand,1,5,,,,,,,RSSSF,taji08,,
 2008-0119,2008,Liga,,,2008-09-18,,TojikTelecom Qurghonteppa,Dinamo Dushanbe,2,1,,,,,,,RSSSF,taji08,,
-2008-0120,2008,Liga,,,2008-09-20,,Guardia Dushanbe,FK Khujand,1,2,,,,,,,RSSSF,taji08,,
-2008-0121,2008,Liga,,,2008-09-20,,Vakhsh Bokhtar,Dinamo Dushanbe,1,0,,,,,,,RSSSF,taji08,,
-2008-0122,2008,Liga,,,2008-09-20,,CSKA Pamir Dushanbe,Saroykamar Panj,2,0,,,,,,,RSSSF,taji08,,
+2008-0120,2008,Liga,,,,,Guardia Dushanbe,FK Khujand,1,2,,,,,,,RSSSF,taji08,,data entre 20 e 21/09 (a página dá só o intervalo)
+2008-0121,2008,Liga,,,,,Vakhsh Bokhtar,Dinamo Dushanbe,1,0,,,,,,,RSSSF,taji08,,data entre 20 e 21/09 (a página dá só o intervalo)
+2008-0122,2008,Liga,,,,,CSKA Pamir Dushanbe,Saroykamar Panj,2,0,,,,,,,RSSSF,taji08,,data entre 20 e 21/09 (a página dá só o intervalo)
 2008-0123,2008,Liga,,,2008-09-24,,Dinamo Dushanbe,CSKA Pamir Dushanbe,1,1,,,,,,,RSSSF,taji08,,
 2008-0124,2008,Liga,,,2008-09-27,,Dinamo Dushanbe,Guardia Dushanbe,1,0,,,,,,,RSSSF,taji08,,
 2008-0125,2008,Liga,,,2008-09-27,,CSKA Pamir Dushanbe,TojikTelecom Qurghonteppa,1,2,,,,,,,RSSSF,taji08,,
@@ -852,7 +852,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0190,2008,Liga,,,2008-12-03,,Saroykamar Panj,Ravshan Kulob,0,3,,,awd,,,,RSSSF,taji08,,decidido fora de campo: placar dado (RSSSF: awarded 0-3)
 2008-0191,2008,Liga,,,2008-12-03,,Ravshan Kulob,Barkchi Hisor,0,2,,,,,,,RSSSF,taji08,,
 2008-0192,2008,Liga,,,2008-12-04,,Regar-TadAZ,FK Khujand,3,1,,,,,,,RSSSF,taji08,,
-2008-0193,2008,Liga,,,2008-12-05,,Dinamo Dushanbe,Ravshan Kulob,2,0,,,,,,,RSSSF,taji08,,
+2008-0193,2008,Liga,,,2008-12-05,,Dinamo Dushanbe,Ravshan Kulob,2,0,,,,,,,RSSSF,taji08,,data incerta (a página: 05/12?)
 2008-0194,2008,Liga,,,2008-12-06,,Guardia Dushanbe,Regar-TadAZ,0,2,,,,,,,RSSSF,taji08,,
 2008-0195,2008,Liga,,,2008-12-06,,Parvoz Bobojon Ghafurov,Vakhsh Bokhtar,3,0,,,awd,,,,RSSSF,taji08,,decidido fora de campo: placar dado (RSSSF: awarded 3-0)
 2008-0196,2008,Liga,,,2008-12-07,,FK Khujand,TojikTelecom Qurghonteppa,3,2,,,,,,,RSSSF,taji08,,
@@ -1009,7 +1009,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2010-0037,2010,Liga,,10,2010-06-05,,Parvoz Bobojon Ghafurov,Khayr Vahdat,1,2,,,,,,,RSSSF,taji2010,,
 2010-0038,2010,Liga,,10,2010-06-06,,FK Khujand,Vakhsh Bokhtar,2,2,,,,,,,RSSSF,taji2010,,
 2010-0039,2010,Liga,,10,2010-06-06,,Istiqlol,CSKA Pamir Dushanbe,0,0,,,,,,,RSSSF,taji2010,,
-2010-0040,2010,Liga,,8,2010-06-09,,Istiqlol,Ravshan Kulob,5,0,,,,,,,RSSSF,taji2010,,
+2010-0040,2010,Liga,,8,2010-06-09,,Istiqlol,Ravshan Kulob,5,0,,,,,,,RSSSF,taji2010,,data incerta (a página: 09/06?)
 2010-0041,2010,Liga,,11,2010-06-12,,Khayr Vahdat,Barkchi Hisor,3,0,,,,,,,RSSSF,taji2010,,
 2010-0042,2010,Liga,,11,2010-06-12,,Regar-TadAZ,FK Khujand,2,0,,,,,,,RSSSF,taji2010,,
 2010-0043,2010,Liga,,11,2010-06-13,,Ravshan Kulob,Istiqlol,2,2,,,,,,,RSSSF,taji2010,,

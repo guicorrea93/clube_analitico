@@ -76,7 +76,8 @@
 "temporada": "1999",
 "difs": [],
 "obs": [
-"a RSSSF só tem parte dos jogos (\"Known results\"); os resultados sem placar (\"bt.\", \"lt.\") ficam de fora"
+"a RSSSF só tem parte dos jogos (\"Known results\"); os resultados sem placar (\"bt.\", \"lt.\") ficam de fora",
+"5 jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -126,7 +127,8 @@
 "temporada": "2004",
 "difs": [],
 "obs": [
-"o Safarbek Karimov Gozimalik (o Khuja Karim Gozimalik) desistiu depois da 22ª rodada, e os jogos seguintes dele foram dados aos adversários; o FK Uroteppa (o Istaravshan) foi excluído depois da 31ª rodada, por faltar a dois jogos; o Aviator (o Parvoz) mudou de Chkalovsk para Bobojon Ghafurov no começo da temporada (RSSSF); a RSSSF tem os jogos por rodada, sem as datas, e 4 resultados sem placar, que ficam de fora (16ª rodada: Aviator \"drw\" Vahsh; 32ª: Regar-TadAZ \"bt.\" Hujand, CSKA \"bt.\" Aviator, Danghara \"lt.\" Vahsh); na 36ª, Uroteppa x Safarbek Karimov foi dado como derrota aos dois (\"Awarded 0-3 against both\"), sem placar"
+"o Safarbek Karimov Gozimalik (o Khuja Karim Gozimalik) desistiu depois da 22ª rodada, e os jogos seguintes dele foram dados aos adversários; o FK Uroteppa (o Istaravshan) foi excluído depois da 31ª rodada, por faltar a dois jogos; o Aviator (o Parvoz) mudou de Chkalovsk para Bobojon Ghafurov no começo da temporada (RSSSF); a RSSSF tem os jogos por rodada, sem as datas, e 4 resultados sem placar, que ficam de fora (16ª rodada: Aviator \"drw\" Vahsh; 32ª: Regar-TadAZ \"bt.\" Hujand, CSKA \"bt.\" Aviator, Danghara \"lt.\" Vahsh); na 36ª, Uroteppa x Safarbek Karimov foi dado como derrota aos dois (\"Awarded 0-3 against both\"), sem placar",
+"5 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 5 sem data"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -146,7 +148,9 @@
 "temporada": "2006",
 "difs": [],
 "obs": [
-"a RSSSF só tem parte dos jogos"
+"a RSSSF só tem parte dos jogos",
+"3 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 3 sem data",
+"1 jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -156,7 +160,9 @@
 "temporada": "2007",
 "difs": [],
 "obs": [
-"o Hosilot Danghara desistiu antes do campeonato (RSSSF: \"withdrew before start of championship\"); 11 clubes, cada um com uma rodada de folga"
+"o Hosilot Danghara desistiu antes do campeonato (RSSSF: \"withdrew before start of championship\"); 11 clubes, cada um com uma rodada de folga",
+"44 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 44 sem data",
+"20 jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -166,7 +172,9 @@
 "temporada": "2008",
 "difs": [],
 "obs": [
-"o Hima Dushanbe desistiu antes da temporada; o CSKA Pamir e o Saroykamar desistiram em novembro, e os jogos restantes deles foram dados 0-3 contra eles (RSSSF)"
+"o Hima Dushanbe desistiu antes da temporada; o CSKA Pamir e o Saroykamar desistiram em novembro, e os jogos restantes deles foram dados 0-3 contra eles (RSSSF)",
+"3 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 3 sem data",
+"1 jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -190,7 +198,9 @@
 {
 "temporada": "2010",
 "difs": [],
-"obs": [],
+"obs": [
+"1 jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota"
+],
 "conf": {},
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 9 clubes"
