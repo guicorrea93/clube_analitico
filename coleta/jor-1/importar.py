@@ -15,6 +15,8 @@
   rodadas 14 e 15 (a RSSSF repete o 20/01) e um mando.
 - D-228 (25/12/2026): o jogo com intervalo de datas na RSSSF ("Round 1 [Apr 20-22]", 1998 e 1999) fica sem data, com
   "data entre ..." na observação; o 1º dia só ordena os jogos (os ids não mudam).
+- D-246 (30/12/2026): o dia marcado com "?" na RSSSF fica, com "data incerta (a página: DD/MM?)"
+  (explicacoes.DATA_INCERTA: 1999, rodada 13).
 - Classificação: a tabela final da RSSSF (a da Wikipédia quando a RSSSF não tem a tabela inteira: 1996/97), com o campeão
   em cima.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
@@ -38,7 +40,7 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_jor import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, AWD_SEM_GOLS, DATA_SOCCERWAY, JOGO_CORRIGE, REBAIXADO, TABELA_RSSSF  # noqa: E402
+from explicacoes import AWD, AWD_SEM_GOLS, DATA_INCERTA, DATA_SOCCERWAY, JOGO_CORRIGE, REBAIXADO, TABELA_RSSSF  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -163,6 +165,9 @@ def edicao(of: dict) -> dict:
     pv = pontos_vitoria(tab) or PONTOS_VITORIA.get(tp)
     r["pv"] = pv
     rj = F.rsssf_jogos(tp)
+    for j in rj:   # D-246: o dia com "?" na página fica, com a nota (explicacoes.DATA_INCERTA)
+        if (tp, j["data"], j["mandante"], j["visitante"]) in DATA_INCERTA:
+            j["obs"].append(f"data incerta (a página: {j['data'][8:]}/{j['data'][5:7]}?)")
     n_entre = sum(1 for j in rj if j.get("entre"))
     if n_entre:
         r["obs"].append(f"{n_entre} jogos sem data: a rodada da RSSSF dá só o intervalo de dias (\"Round 1 [Apr 20-22]\"; "

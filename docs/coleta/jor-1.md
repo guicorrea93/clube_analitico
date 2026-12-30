@@ -424,7 +424,7 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Formato: primeira fase, grupo do título.
 - Jogos: RSSSF.
 - fase preliminar em turno único (10 clubes), depois o grupo do título (os 4 primeiros) e o do rebaixamento (os 4 últimos; a RSSSF não tem os resultados: "relegated: Al-Jazeera and Al-Yarmouk").
-- classificação: cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Artilheiro: Awadh Ragheb (Al-Wehdat), 6; Hassan Abdulfattah (Al-Wehdat), 6; Thaer Ibrahim (Kfarsoum), 6.
 
 ### 2004/05

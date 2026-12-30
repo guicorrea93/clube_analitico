@@ -13,6 +13,8 @@
   "temporada/assunto" para uma segunda nota).
 - DATA_SOCCERWAY: rodadas da RSSSF com a data errada que ficam com a data do Soccerway; REBAIXADO: rebaixado que a
   tabela não marca (pendências de fonte, 25/12/2026).
+- DATA_INCERTA: os jogos com o dia marcado com "?" na página da RSSSF (D-246, 30/12/2026): fica o dia, com "data incerta
+  (a página: DD/MM?)"; chave (temporada, data, mandante, visitante).
 """
 from __future__ import annotations
 
@@ -25,6 +27,9 @@ OGOL_CORRIGE: dict = {}
 AWD: dict = {}
 JOGO_CORRIGE: dict = {}
 AWD_SEM_GOLS: set = set()
+# D-246: 1999, rodada 13 ("[Nov 4?]" em cima do jogo); o Al-Jazeera joga de novo no dia 5 e o Al-Tura também (rodada
+# 14), sem 2 jogos no mesmo dia; sem outra fonte com o jogo (o ogol não tem 1999)
+DATA_INCERTA = {("1999", "1999-11-04", "Al-Jazeera de Amman", "Al-Tura")}
 # rodadas da RSSSF com a data repetida de outra (fica sem a data): temporada -> {rodada: motivo}
 SEM_DATA_RODADA: dict = {}
 # rodadas da RSSSF com a data errada que ficam com a data do Soccerway (o mesmo mando e o mesmo placar; pendências de
