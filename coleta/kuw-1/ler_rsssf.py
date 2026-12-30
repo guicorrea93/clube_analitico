@@ -16,6 +16,9 @@ O ano da data sem ano sai da janela da temporada (datas_rsssf.ano_na_temporada: 
 janeiro a junho no segundo, julho e agosto conforme a página já tenha passado por janeiro a junho); 2002/03 foi jogada
 toda em 2003 (ANO_FIXO: começou em janeiro, parou em março pela guerra do Iraque e voltou em outubro).
 
+O dia marcado como incerto no cabeçalho ("Round 5 [May 15?]", 1999/00) vai em "incerto" (D-246, 26/12/2026: o dia
+fica, com a nota "data incerta (a página: 15/05?)"; o importar.py põe a nota).
+
 Uso como biblioteca: pagina(temporada) -> {"tabelas": [...], "jogos": [...], "cruzadas": [...]}; para ver:
 python coleta/kuw-1/ler_rsssf.py <temporada>   (ex.: 1999/00)
 """
@@ -41,6 +44,8 @@ JOGO = re.compile(rf"^\s*({NOME})\s+(\d+)\s*-\s*(\d+)\s+({NOME})(?:\s{{2,}}|\s*\
 # ida e volta na mesma linha ("Al-Jahra           1-0 2-1 Al-Arabi", copa de 1994; a volta com o mando invertido)
 JOGO_2 = re.compile(rf"^\s*({NOME})\s+(\d+)\s*-\s*(\d+)\s+(\d+)\s*-\s*(\d+)\s+({NOME})(?:\s{{2,}}|\s*\[|\s*$)(.*)$")
 AWD = re.compile(rf"^\s*({NOME})\s+(?:awd|w/o)\s+({NOME})\s*(\[.*)$")
+# o jogo suspenso ("Kuwait       abd Qadisiya     [abandoned at 1-2 in 80']"): só a data, para o completado depois (D-259)
+ABD = re.compile(rf"^\s*({NOME})\s+abd\s+({NOME})\s*(\[.*)?$")
 NOME_T = rf"(?:{L}|')(?:{L}|['.,&()/ -]|(?<=[\w -])\d)*?(?:{L}|[.)']|(?<=[\w -])\d)"
 # "-." para o time que saiu no meio da temporada (1980/81: o Al-Tadamon e o Solaybeekhat): sem posição
 TABELA = re.compile(rf"^\s*(\d+|-)\.\s*({NOME_T})#?\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*-\s*(\d+)\s+(-?\d+)\s*(.*)$")
@@ -51,6 +56,8 @@ FORA_DA_LIGA = re.compile(r"(?i)\bc[uú]ps?\b|super ?c[uú]p|\blevel\b|second di
                           r"division 2|promotion|relegation playoff|club competitions|awards|friendl|topscorer|top scorers|"
                           r"\bemir\b|crown prince|federation")
 AUTORES_SOLTOS = re.compile(r"^[A-Z][A-Za-z'. -]+(?:\s*\(o\.?g\.?\))?\s+\d{1,3}\b[\w\s,;.()'+-]*$")
+# D-246: o dia com "?" no colchete ("[May 15?]")
+INCERTO = re.compile(rf"\[\s*{MES_RX}(?![a-z])\.?\s+\d{{1,2}}\s*\?", re.I)
 SEM_DATA = re.compile(r"^\[\s*(\?|date\s*\?|date unknown)\s*\]", flags=re.I)
 NAO_TITULO = re.compile(r"\s(bye|bt\.?|lt\.?|drw|w/o|o/w|ppd|abd|awd|n/p|unk|\?\?\?)(\s|$)")
 
@@ -201,9 +208,10 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
     """Tabelas e jogos da página. Com trecho (as linhas de uma fase; parte2.py), lê só elas, sem o corte das outras
     competições."""
     linhas = texto(tp).split("\n") if trecho is None else trecho
-    tabelas, jogos = [], []
+    tabelas, jogos, abandonados = [], [], []
     secao, data, fora, viu_liga, bloco = "", None, False, False, ""
     entre_ = None   # o 1º e o último dia quando o cabeçalho da rodada dá um intervalo (D-228)
+    incerto_ = None   # o dia do cabeçalho marcado com "?" (D-246)
     virou = False   # a página já passou por uma data de janeiro a junho
     i = 0
 
@@ -239,6 +247,10 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                             "obs": t.group(10).strip(), "fora": fora, "_linha": i})
             viu_liga = viu_liga or not fora
             continue
+        ab = ABD.match(linha)
+        if ab:
+            abandonados.append({"mandante": ab.group(1).strip(), "visitante": ab.group(2).strip(), "data": data,
+                                "obs": (ab.group(3) or "").strip(" []"), "fora": fora})
         a = AWD.match(linha)
         if a:
             txt = a.group(3)
@@ -296,13 +308,15 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                 campo, gm, gv = (gm, gv), int(dado.group(1)), int(dado.group(2))
             jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": d, "mandante": j.group(1).strip(),
                           "visitante": j.group(4).strip(), "obs": obs, "linha": s, "autores": "" if awd else aut,
-                          "gm": gm, "gv": gv, "awd": awd, "campo": campo, "entre": e_})
+                          "gm": gm, "gv": gv, "awd": awd, "campo": campo, "entre": e_,
+                          "incerto": None if d_linha else incerto_})
             viu_liga = viu_liga or not fora
             continue
         d = ler_data(s)
         if d:
             data = d
             entre_ = _intervalo(s, tp, virou)
+            incerto_ = d if INCERTO.search(s) else None
             cab = re.sub(r"\[[^\]]*\]", "", s).strip()
             if cab and not cab.startswith("["):
                 secao = cab
@@ -314,7 +328,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                     fora = True
             continue
         if SEM_DATA.match(s):
-            data = entre_ = None
+            data = entre_ = incerto_ = None
             continue
         if s.startswith("["):
             continue
@@ -325,12 +339,12 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
             secao = s
             if re.match(r"(?i)^(round|roiund|roudn|rodun|week|matchday|semi|quarter|final\b|first leg|second leg|playoff|"
                         r"third place|championship)", s):
-                data = entre_ = None
+                data = entre_ = incerto_ = None
             if not re.match(r"(?i)^(round|week|first legs?|second legs?|final table|tables?|halfway|table at|table:)", s):
                 bloco = s
             if FORA_DA_LIGA.search(s) and viu_liga and trecho is None:
                 fora = True
-    return {"tabelas": tabelas, "jogos": jogos, "cruzadas": []}
+    return {"tabelas": tabelas, "jogos": jogos, "cruzadas": [], "abandonados": abandonados}
 
 
 if __name__ == "__main__":

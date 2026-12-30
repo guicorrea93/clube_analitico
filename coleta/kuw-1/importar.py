@@ -15,6 +15,9 @@
 - Pendências de fonte (26/12/2026): D-228 (d228: o jogo da rodada de vários dias da RSSSF fica sem data, com o intervalo
   na observação; 1998/99 e 1999/00); o Soccerway como segunda fonte do mando (mando_repetido; soccerway.py); os autores
   dos gols de 2002/03 e 2003/04 pelo calendário arquivado do goalzz (autores_goalzz; kooora.py).
+- Regras comuns (30/12/2026): D-246 (d228: o dia com "?" da RSSSF fica, com "data incerta (a página: 15/05?)"; 1999/00);
+  D-259 (fontes.rsssf_jogos: o jogo suspenso e completado depois, "abd" e "[remaining 10']", é um jogo só, com a data do
+  início no pacote e a nota; 2008/09 e 2018/19); a ordem da classificação nas temporadas em fases (parte2.py, D-263).
 
 Uso: python coleta/kuw-1/importar.py [temporada ...]   (ex.: 1983/84 2010/11)
 """
@@ -570,6 +573,21 @@ def d228(r: dict) -> None:
     if n:
         r["obs"].append(f"{n} jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação "
                         "(a página não dá o dia do jogo; D-228)")
+    # D-246 (26/12/2026): o dia marcado com "?" na página ("Round 5 [May 15?]", 1999/00) fica, com a nota; sem data se o
+    # clube jogaria duas vezes no mesmo dia (nenhuma outra fonte tem 1999/00)
+    dia = Counter((c, j["data"]) for j in r["jogos"] if j["data"] and not j.get("entre") for c in (j["mandante"], j["visitante"]))
+    n = 0
+    for j in r["jogos"]:
+        if j.get("incerto") and j["fonte"] == "RSSSF" and not j.get("entre") and j["data"] == j["incerto"]:
+            d = j["data"]
+            if any(dia[(c, d)] > 1 for c in (j["mandante"], j["visitante"])):
+                j["entre"] = (d, d)   # sem data no pacote (o dia fica por dentro, para a ordem)
+                j["obs"].append(f"sem data: o dia incerto da página ({d[8:]}/{d[5:7]}?) daria dois jogos no mesmo dia")
+            else:
+                j["obs"].append(f"data incerta (a página: {d[8:]}/{d[5:7]}?)")
+            n += 1
+    if n:
+        r["obs"].append(f"{n} jogo(s) com o dia marcado como incerto na RSSSF (\"?\"): fica o dia, com a nota (D-246)")
 
 
 def mando_repetido(jogos: list[dict], og: list[dict], wr: dict, r: dict) -> None:
@@ -796,7 +814,7 @@ def main() -> None:
                     obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                                + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
-                         "data": None if j.get("entre") else j["data"],
+                         "data": j.get("data_pacote") or (None if j.get("entre") else j["data"]),
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
                          "resultado_especial": esp, "estadio": None, "cidade": "", "publico": j.get("publico"),

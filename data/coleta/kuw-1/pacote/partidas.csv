@@ -944,10 +944,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0105,1999/00,Segunda fase,Grupo do rebaixamento,4,2000-05-11,,Al-Yarmouk de Mishref,Al-Shabab de Ahmadi,2,4,,,,,,,RSSSF,kuw00,,
 199900-0106,1999/00,Segunda fase,Grupo do rebaixamento,4,2000-05-12,,Al-Arabi de Kuwait City,Al-Sulaibikhat,7,0,,,,,,,RSSSF,kuw00,,
 199900-0107,1999/00,Segunda fase,Grupo do rebaixamento,4,2000-05-12,,Al-Sahel de Abu Halifa,Al-Nasr de Jleeb Al-Shuyoukh,2,2,,,,,,,RSSSF,kuw00,,
-199900-0108,1999/00,Segunda fase,Grupo do rebaixamento,5,2000-05-15,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Shabab de Ahmadi,2,0,,,,,,,RSSSF,kuw00,,
-199900-0109,1999/00,Segunda fase,Grupo do rebaixamento,5,2000-05-15,,Khaitan,Al-Arabi de Kuwait City,1,1,,,,,,,RSSSF,kuw00,,
-199900-0110,1999/00,Segunda fase,Grupo do rebaixamento,5,2000-05-15,,Al-Sulaibikhat,Al-Sahel de Abu Halifa,1,3,,,,,,,RSSSF,kuw00,,
-199900-0111,1999/00,Segunda fase,Grupo do rebaixamento,5,2000-05-15,,Al-Yarmouk de Mishref,Al-Fahaheel,2,1,,,,,,,RSSSF,kuw00,,
+199900-0108,1999/00,Segunda fase,Grupo do rebaixamento,5,2000-05-15,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Shabab de Ahmadi,2,0,,,,,,,RSSSF,kuw00,,data incerta (a página: 15/05?)
+199900-0109,1999/00,Segunda fase,Grupo do rebaixamento,5,2000-05-15,,Khaitan,Al-Arabi de Kuwait City,1,1,,,,,,,RSSSF,kuw00,,data incerta (a página: 15/05?)
+199900-0110,1999/00,Segunda fase,Grupo do rebaixamento,5,2000-05-15,,Al-Sulaibikhat,Al-Sahel de Abu Halifa,1,3,,,,,,,RSSSF,kuw00,,data incerta (a página: 15/05?)
+199900-0111,1999/00,Segunda fase,Grupo do rebaixamento,5,2000-05-15,,Al-Yarmouk de Mishref,Al-Fahaheel,2,1,,,,,,,RSSSF,kuw00,,data incerta (a página: 15/05?)
 199900-0112,1999/00,Segunda fase,Grupo do rebaixamento,6,2000-05-18,,Al-Arabi de Kuwait City,Al-Fahaheel,4,0,,,,,,,RSSSF,kuw00,,
 199900-0113,1999/00,Segunda fase,Grupo do rebaixamento,6,2000-05-18,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Yarmouk de Mishref,2,1,,,,,,,RSSSF,kuw00,,
 199900-0114,1999/00,Segunda fase,Grupo do rebaixamento,6,2000-05-19,,Khaitan,Al-Sahel de Abu Halifa,3,2,,,,,,,RSSSF,kuw00,,
@@ -1726,7 +1726,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200809-0025,2008/09,Liga,,7,2008-11-23,,Kazma,Al-Nasr de Jleeb Al-Shuyoukh,1,1,,,,,,,RSSSF,kuw09,,
 200809-0026,2008/09,Liga,,7,2008-11-23,,Al-Shabab de Ahmadi,Al-Salmiya,1,3,,,,,,,RSSSF,kuw09,,
 200809-0027,2008/09,Liga,,7,2008-11-24,,Al-Tadamon de Farwaniya,Al-Arabi de Kuwait City,0,2,,,,,,,RSSSF,kuw09,,
-200809-0028,2008/09,Liga,,7,2008-11-27,,Al-Kuwait,Al-Qadsia de Kuwait City,1,2,,,,,,,RSSSF,kuw09,,"jogo abandonado e completado em outro dia (RSSSF: ""remaining 10'""); o placar é o final"
+200809-0028,2008/09,Liga,,7,2008-11-24,,Al-Kuwait,Al-Qadsia de Kuwait City,1,2,,,,,,,RSSSF,kuw09,,"suspenso em 24/11/2008 e completado em 27/11/2008 (RSSSF: ""abandoned at 1-2 in 80'"", ""remaining 10'""); o placar é o final"
 200809-0029,2008/09,Liga,,8,2008-11-28,,Al-Tadamon de Farwaniya,Al-Salmiya,1,2,,,,,,,RSSSF,kuw09,,
 200809-0030,2008/09,Liga,,8,2008-11-29,,Kazma,Al-Arabi de Kuwait City,0,1,,,,,,,RSSSF,kuw09,,
 200809-0031,2008/09,Liga,,8,2008-12-01,,Al-Nasr de Jleeb Al-Shuyoukh,Al-Kuwait,2,1,,,,,,,RSSSF,kuw09,,
@@ -2977,7 +2977,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201819-0042,2018/19,Liga,,9,2018-11-08,,Al-Tadamon de Farwaniya,Al-Jahra,0,0,,,,,,,RSSSF,kuw2019,,
 201819-0043,2018/19,Liga,,9,2018-11-08,,Al-Nasr de Jleeb Al-Shuyoukh,Kazma,1,3,,,,,,,RSSSF,kuw2019,,
 201819-0044,2018/19,Liga,,9,2018-11-09,,Al-Salmiya,Al-Kuwait,1,1,,,,,,,RSSSF,kuw2019,,
-201819-0045,2018/19,Liga,,9,2018-11-24,,Al-Shabab de Ahmadi,Al-Qadsia de Kuwait City,1,3,,,,,,,RSSSF,kuw2019,,"jogo abandonado e completado em outro dia (RSSSF: ""remaining 50'""); o placar é o final"
+201819-0045,2018/19,Liga,,9,2018-11-09,,Al-Shabab de Ahmadi,Al-Qadsia de Kuwait City,1,3,,,,,,,RSSSF,kuw2019,,"suspenso em 09/11/2018 e completado em 24/11/2018 (RSSSF: ""abandoned at 0-1 in 40'"", ""remaining 50'""); o placar é o final"
 201819-0046,2018/19,Liga,,10,2018-11-27,,Al-Fahaheel,Al-Nasr de Jleeb Al-Shuyoukh,1,1,,,,,,,RSSSF,kuw2019,,
 201819-0047,2018/19,Liga,,10,2018-11-27,,Kazma,Al-Jahra,2,1,,,,,,,RSSSF,kuw2019,,
 201819-0048,2018/19,Liga,,10,2018-11-28,,Al-Kuwait,Al-Tadamon de Farwaniya,5,1,,,,,,,RSSSF,kuw2019,,

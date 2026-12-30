@@ -103,7 +103,7 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
         saida.append(_novo(m, v, j["gm"], j["gv"], j["data"], "RSSSF", fid, publico=publico,
                            rodada=int(rod.group(1)) if rod else None, autores=autores, obs_fonte=j["obs"],
                            secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False), campo=j.get("campo"),
-                           ambos=j.get("ambos", False), entre=j.get("entre"),
+                           ambos=j.get("ambos", False), entre=j.get("entre"), incerto=j.get("incerto"),
                            perna=j.get("perna"), fase="Desempate do título" if desempate else "Liga",
                            pm=int(pen.group(1)) if pen else None, pv=int(pen.group(2)) if pen else None,
                            prorrogacao=bool(pen) or bool(re.search(r"(?i)\baet\b", j["obs"]))))
@@ -112,8 +112,18 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
             saida[-1]["obs"].append(f"a RSSSF põe em dúvida o placar (\"[{duvida.group(1)}?]\"); fica o da lista, que "
                                     "fecha a tabela dela")
         if re.search(r"(?i)remaining \d+'", j["obs"]):   # o resto do jogo abandonado, jogado depois
-            saida[-1]["obs"].append(f"jogo abandonado e completado em outro dia (RSSSF: \"{j['obs'].strip(' []')}\"); o "
-                                    "placar é o final")
+            # D-259 (29/12/2026): um jogo só, com o placar final, a data do início (a do "abd" da página; a do fim fica
+            # por dentro, para a ordem e os ids) e a nota
+            ab = next((x for x in reversed(p.get("abandonados", [])) if (x["mandante"], x["visitante"]) ==
+                       (j["mandante"], j["visitante"]) and x["data"] and j["data"] and x["data"] < j["data"]), None)
+            if ab:
+                br = lambda d: f"{d[8:]}/{d[5:7]}/{d[:4]}"
+                saida[-1]["data_pacote"] = ab["data"]
+                saida[-1]["obs"].append(f"suspenso em {br(ab['data'])} e completado em {br(j['data'])} (RSSSF: "
+                                        f"\"{ab['obs']}\", \"{j['obs'].strip(' []')}\"); o placar é o final")
+            else:
+                saida[-1]["obs"].append(f"jogo abandonado e completado em outro dia (RSSSF: \"{j['obs'].strip(' []')}\"); o "
+                                        "placar é o final")
         if re.search(r"(?i)result stood", j["obs"]):
             saida[-1]["obs"].append("abandonado, com o resultado mantido (RSSSF: \"result apparently stood\")")
     for j in saida:   # a rodada com a data repetida de outra (explicacoes.SEM_DATA_RODADA): sem a data
