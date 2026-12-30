@@ -22,7 +22,7 @@ camadas, a marca, de que fase em diante a lista vale e quem coleta as continenta
   - `INTERNACIONAL`: a classe de cada internacional, continental (D-300), de zona ou menor (D-275);
   - `MARCAS`: as linhas que a coleta pula (D-273);
   - `ORDEM_MUNDO` e `PASSO_MUNDO`: a ordem e os passos do MUNDO (D-276, D-297);
-  - `COPA_EPOCA`: as copas principais de outra época (D-298);
+  - `COPA_EPOCA`: as copas principais de outra época (D-298, RC5-560: 38 copas);
   - `CAMADA_A_MAO`: a camada dada à mão (a ANFA National League do Nepal na 10, D-302).
 - **Dentro de cada camada de liga:** o nível, depois o ranking do país, depois o escopo e a competição mais longa. Nas
   outras camadas, o ranking do país vem primeiro.
@@ -38,15 +38,15 @@ Em cada célula: o total da camada e, entre parênteses, quantas já temos / qua
 | 2 | continentais oficiais extintas | 8 (0/0) | 9 (0/0) | 2 (0/0) | 1 (0/0) | 3 (0/0) | 2 (0/0) | 3 (0/0) |
 | 3 | 1ª divisão nacional | 0 (0/0) | 10 (10/0) | 59 (58/0) | 15 (12/1) | 40 (39/0) | 46 (46/0) | 55 (54/0) |
 | 4 | copa nacional principal | 0 (0/0) | 8 (8/0) | 59 (0/0) | 10 (10/0) | 38 (0/0) | 44 (0/0) | 54 (0/0) |
-| 5 | 2ª divisão nacional | 0 (0/0) | 9 (9/0) | 61 (0/1) | 13 (4/8) | 33 (0/1) | 56 (0/1) | 63 (0/2) |
+| 5 | 2ª divisão nacional | 0 (0/0) | 10 (10/0) | 61 (0/1) | 13 (4/8) | 33 (0/1) | 56 (0/1) | 63 (0/2) |
 | 6 | internacionais de zona | 6 (0/0) | 4 (0/0) | 12 (0/0) | 0 (0/0) | 7 (0/0) | 4 (0/0) | 15 (0/0) |
 | 7 | 1ªs divisões de outra época | 0 (0/0) | 17 (0/0) | 271 (0/4) | 45 (0/16) | 52 (2/1) | 44 (1/0) | 119 (0/5) |
-| 8 | 2ªs divisões e copas principais de outra época | 0 (0/0) | 3 (0/0) | 51 (0/4) | 9 (3/2) | 25 (0/0) | 32 (0/0) | 22 (0/2) |
-| 9 | 3ª a 5ª divisão, ligas regionais e estaduais ativas | 0 (0/0) | 604 (39/452) | 373 (0/17) | 38 (1/29) | 112 (0/8) | 99 (0/8) | 342 (0/27) |
+| 8 | 2ªs divisões e copas principais de outra época | 0 (0/0) | 5 (0/0) | 54 (0/4) | 9 (3/2) | 34 (0/0) | 35 (0/0) | 31 (0/2) |
+| 9 | 3ª a 5ª divisão, ligas regionais e estaduais ativas | 0 (0/0) | 603 (38/452) | 373 (0/17) | 38 (1/29) | 112 (0/8) | 99 (0/8) | 342 (0/27) |
 | 10 | outros torneios nacionais ativos (supercopa, copa da liga, outras copas) e internacionais menores | 0 (0/0) | 15 (12/0) | 65 (0/0) | 9 (0/0) | 26 (0/0) | 58 (0/1) | 43 (0/0) |
 | 11 | copas regionais e estaduais ativas | 0 (0/0) | 36 (0/0) | 194 (0/3) | 7 (0/0) | 4 (0/0) | 16 (0/0) | 26 (0/0) |
 | 12 | ligas ativas do 6º nível para baixo (níveis históricos) | 0 (0/0) | 0 (0/0) | 73 (0/32) | 0 (0/0) | 0 (0/0) | 5 (0/3) | 1 (0/1) |
-| 13 | históricas de alcance amplo (nacionais e regionais extintas) | 0 (0/0) | 103 (8/0) | 280 (0/19) | 28 (0/2) | 126 (0/0) | 108 (0/0) | 120 (0/1) |
+| 13 | históricas de alcance amplo (nacionais e regionais extintas) | 0 (0/0) | 101 (8/0) | 277 (0/19) | 28 (0/2) | 117 (0/0) | 105 (0/0) | 111 (0/1) |
 | 14 | históricas estaduais e locais | 0 (0/0) | 86 (0/0) | 105 (0/1) | 14 (0/1) | 28 (0/0) | 23 (0/0) | 28 (0/0) |
 | 15 | seleções regionais | 0 (0/0) | 9 (0/0) | 14 (0/0) | 17 (1/2) | 12 (0/0) | 12 (0/0) | 21 (0/0) |
 | 16 | times reservas | 0 (0/0) | 10 (0/0) | 24 (0/0) | 2 (0/0) | 2 (0/0) | 7 (0/0) | 0 (0/0) |

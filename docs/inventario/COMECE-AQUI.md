@@ -310,6 +310,25 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
+**3ª reconferência do inventário (30/12/2026, feita):** a revisão conferiu o cdedbc9c2 (37 dos 39 corrigidos, nenhuma
+regressão de linha) e abriu 10 achados novos (1 alto). Feitos os 10:
+- **RC5-554 (alto):** La Paz: a parte do bol-1 passa a (1950-1957), com o Torneo Integrado de 1954-1957, e a linha da lista
+  começa em 1958.
+- **RC5-559:** a Série B volta à camada 5 (a exceção do Brasil vale só para os estaduais).
+- **RC5-560:** mais 26 copas na COPA_EPOCA (38 no total). As copas das repúblicas soviéticas e a SASF Cup ficam na camada
+  13, com o motivo no guia.
+- **RC5-555:** a observação do Maekel (2006) avisa que ela não é a 2006/07 do eri-1.
+- **RC5-556:** Copa Perú (1967-2005) com divisão 3.
+- **RC5-557:** Dhaka (1915-1946), porque em 1947 não houve edição.
+- **RC5-558:** a frase no guia, seção 3; as 8 partes com fim atual passaram a "(desde AAAA)".
+- **RC5-561:** no guia (2.1), a correspondência entre os números de camada das decisões e os de hoje.
+- **RC5-562:** uma definição só de "intermitente".
+- **RC5-563:** a camada 6 e a camada 5 dos países que não existem mais.
+- **Também:** conserto das 2 linhas da Liga Mayor de Lima (um ";" a mais no texto, do round anterior) e o resto "2021 é
+  lacuna de pacote" em duas relações da Nova Zelândia.
+- **Ficam abertos:** INVU1-014 e INVR-012 (os motivos estão na entrada abaixo).
+Total sem mudança: 4.786 competições e 420 partes.
+
 **2ª reconferência do inventário (30/12/2026, feita):** a revisão reabriu 39 achados (6 altos) e o Guilherme decidiu D-297 a
 D-305 (`docs/revisao/decisoes-guilherme.md`). Bloco novo no fim de `futebol/relacoes_inventario.py` ("2ª reconferência":
 REVISAO2_PARTES, PASSO_MUNDO, COPA_EPOCA, CAMADA_A_MAO, a classe "continental" em INTERNACIONAL); o `montar_inventario.py`

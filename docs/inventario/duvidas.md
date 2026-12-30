@@ -3194,3 +3194,11 @@ A revisão reabriu 39 achados (6 altos) e o Guilherme decidiu D-297 a D-305 (`do
   1928-1931 em linha própria (RC5-525); Northern League (1965-1969) nova na camada 7 (RC5-538); Legends Cup de Névis nova
   (INVC-023); Euro Cup desde 1969 (RC5-524); UFI no 4º nível (RC5-527); nota de 2027 nas 237 ligas locais argentinas
   (RC5-533); Cabo Verde (1952-1973) (RC5-536); Palau até 2018 (RC5-541); Lesoto sem copa na camada 4 (RC5-553).
+
+## 3ª reconferência do inventário (30/12/2026)
+
+A revisão conferiu o cdedbc9c2 e abriu 10 achados, todos feitos (ids no COMECE-AQUI, seção 7). La Paz: 1950-1957 no bol-1
+(RC5-554). A Série B volta à camada 5 (RC5-559). COPA_EPOCA com 38 copas (RC5-560); as copas das RSS e a SASF Cup ficam na
+13, porque não eram a copa principal do país (os clubes de cima jogavam a Copa da URSS; a SASF era federação paralela). As
+8 partes com fim atual passaram a "(desde AAAA)" (RC5-558). Ficam INVU1-014 e INVR-012.
+

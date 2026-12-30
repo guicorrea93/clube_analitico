@@ -292,10 +292,10 @@ def camada(x: dict, copa: dict, inter: dict) -> int:
     if x["tipo"] == "liga" and x["divisao"] == "1" and x["escopo"] == "nacional" and (viva or x["pais"] in ("NIU", "PLW")):
         return 3   # Niue e Palau na cauda da camada das 1ªs divisões, mesmo extintas (D-282)
     # 2º nível nacional (RC5-546): a liga nacional ou regional de divisão 2 e, nas subdivisões, só a que é o topo da
-    # subdivisão (as ligas paralelas que formam o 2º nível: NPL da Austrália, regionais do Mali, Bósnia); fora o Brasil,
-    # cujos estaduais seguem a divisão do estado
-    if x["tipo"] == "liga" and x["divisao"] == "2" and x["pais"] != "BRA" and (
-            x["escopo"] in ("nacional", "regional") or TOPO_VIVO.get((x["pais"], x["escopo"], x["uf"])) == 2):
+    # subdivisão (as ligas paralelas que formam o 2º nível: NPL da Austrália, regionais do Mali, Bósnia); os estaduais do
+    # Brasil ficam fora, porque seguem a divisão do estado (a Série B fica na 5: RC5-559)
+    if x["tipo"] == "liga" and x["divisao"] == "2" and (x["escopo"] in ("nacional", "regional") or (
+            x["pais"] != "BRA" and TOPO_VIVO.get((x["pais"], x["escopo"], x["uf"])) == 2)):
         if viva:
             return 5
         if x["escopo"] in ("nacional", "regional"):

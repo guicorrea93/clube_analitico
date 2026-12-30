@@ -27,7 +27,7 @@ de propósito, as partes (que não se coletam à parte), as linhas partidas e co
   lista, porque vão com o pai.
 - **Linha partida (D-271):** quando parte dos anos já está num pacote, a linha da lista tem só os anos que faltam. Os
   anos já coletados viraram uma parte com os anos no nome. Exemplos: `Central League (1970-2020)`, parte do nzl-2;
-  `Championnat de Lifou (2022-2026)`, parte do ncl-2. Colete só os anos da linha da lista.
+  `Championnat de Lifou (desde 2022)`, parte do ncl-2. Colete só os anos da linha da lista.
 - Cada linha traz o `id` do inventário e uma `fonte` para começar. A observação diz os outros nomes, o organizador e os
   níveis de cada época (`docs/inventario/competicoes.csv` e a página `inventario-ofc.html`).
 

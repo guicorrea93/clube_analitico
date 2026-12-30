@@ -1205,17 +1205,17 @@ REVISAO_PARTES = {
      "Grupo Central League do pacote nzl-2 (ligas regionais da Nova Zelândia, 2º nível, cujo slug está na linha "
      "Northern League): 1970-1999 e 2005-2020 (1978-1979 só a tabela). O título é da Central League, não da "
      "Northern; os anos que faltam (1968-1969) ficam na linha Central League.", True),
-    ("", "Central League (2022-2026)", "New Zealand National League",
+    ("", "Central League (desde 2022)", "New Zealand National League",
      "Fase regional da National League desde 2022: grupo Central League da fase regional do pacote nzl-1 (3 vagas "
-     "na fase de campeonato). O título é regional, mas os jogos já estão no nzl-1. 2021 é lacuna de pacote.", True),
+     "na fase de campeonato). O título é regional, mas os jogos já estão no nzl-1. 2021 entra no nzl-1 como edição só com a fase regional (D-304).", True),
     ("", "Southern League (1970-2019)", "Northern League",
      "Grupos Southern League, Southern League Norte e Sul e a decisão no pacote nzl-2 (2º nível, slug na linha "
      "Northern League) de 1970 a 1999 (jogos desde 1980), e a 2ª fase Southern League de 2018-2019. O título é da "
      "Southern League; 1968-1969 ficam na linha Southern League.", True),
-    ("", "Southern League (2022-2026)", "New Zealand National League",
+    ("", "Southern League (desde 2022)", "New Zealand National League",
      "Fase regional da National League desde 2022: grupo Southern League da fase regional do pacote nzl-1 (2 vagas"
-     " na fase de campeonato). O título é regional, mas os jogos já estão no nzl-1. 2021 é lacuna de pacote.", True),
-    ("", "NRFL Championship (2021-2026)", "Northern League",
+     " na fase de campeonato). O título é regional, mas os jogos já estão no nzl-1. 2021 entra no nzl-1 como edição só com a fase regional (D-304).", True),
+    ("", "NRFL Championship (desde 2021)", "Northern League",
      "Grupo NRFL Championship do pacote nzl-2 (2º nível, slug na linha Northern League) de 2021 a 2026. 1965-2020 "
      "ficam na linha NRFL Championship.", True),
     ("", "Central League 2", "Northern League",
@@ -1224,7 +1224,7 @@ REVISAO_PARTES = {
      "Grupo Mainland Premier League (1998-2021, com jogos) e Canterbury Premier League (2023-2025, só a tabela) do"
      " pacote nzl-2 (2º nível, slug na linha Northern League). 2022, 2026 e os jogos de 2023-2025 são ajuste do "
      "nzl-2.", True, ""),
-    ("NSN", "Nelson Bays Premiership League (2023-2025)", "Northern League",
+    ("NSN", "Nelson Bays Premiership League (desde 2023)", "Northern League",
      "Grupo Nelson Premiership do pacote nzl-2 (2º nível, slug na linha Northern League): tabela final e campeão "
      "de 2023 a 2025, sem jogos. Os jogos e 2026 em diante são ajuste do nzl-2; os anos até 2022 ficam na linha "
      "Nelson Bays Premiership League.", True, ""),
@@ -1250,17 +1250,17 @@ REVISAO_PARTES = {
      "da Grande Terre de 2002 a 2011), como a Division d'Honneur de Grande Terre. O pacote ncl-1 não tem esses "
      "jogos: ajuste do ncl-1, ou fora, a revisão decide. SUBSTITUI a entrada atual de PARTES (que liga esta linha "
      "à Promotion d'Honneur).", False, ""),
-    ("ILE", "Championnat des Îles (2012-2026)", "Promotion d'Honneur",
+    ("ILE", "Championnat des Îles (desde 2012)", "Promotion d'Honneur",
      "Grupo das ilhas (Lifou, Maré, Ouvéa) no 2º nível desde 2012; o vencedor vai ao acesso à Super Ligue. O "
      "pacote ncl-2 o tem como grupo: jogos em 2014, 2016-2018, 2020, 2022 e 2026, e só o promovido ou o campeão em"
      " 2013, 2015, 2019 e 2023. 2012 e os anos sem jogos são ajuste do ncl-2.", True, ""),
-    ("LIF", "Championnat de Lifou (2022-2026)", "Promotion d'Honneur",
+    ("LIF", "Championnat de Lifou (desde 2022)", "Promotion d'Honneur",
      "Grupo PH Lifou da Promotion d'Honneur no pacote ncl-2 desde 2022 (jogos em 2022 e 2026). 2023-2025 são "
      "ajuste do ncl-2; os anos até 2021 ficam na linha Championnat de Lifou.", True, ""),
-    ("MAR", "Championnat de Maré (2022-2026)", "Promotion d'Honneur",
+    ("MAR", "Championnat de Maré (desde 2022)", "Promotion d'Honneur",
      "Grupo PH Maré da Promotion d'Honneur no pacote ncl-2 desde 2022 (jogos em 2026; em 2022 só os nomes dos "
      "clubes). 2023-2025 são ajuste do ncl-2; os anos até 2021 ficam na linha Championnat de Maré.", True, ""),
-    ("OUV", "Championnat d'Ouvéa (2022-2026)", "Promotion d'Honneur",
+    ("OUV", "Championnat d'Ouvéa (desde 2022)", "Promotion d'Honneur",
      "Grupo PH Ouvéa da Promotion d'Honneur no pacote ncl-2 desde 2022 (jogos em 2026 e a tabela de 2022). "
      "2023-2025 são ajuste do ncl-2; os anos até 2021 ficam na linha Championnat d'Ouvéa.", True, ""),
     ],
@@ -2505,9 +2505,10 @@ MARCAS.setdefault("NEP", {})[("", "ANFA National League")] = "aguarda decisão"
 # 2ª reconferência do inventário (30/12/2026): partes novas e trocadas (D-301, D-303, RC5-525, RC5-526, RC5-529 a RC5-531)
 REVISAO2_PARTES = {
     "BOL": [
-    ("L", "Primera A de la Asociación de Fútbol de La Paz (1950-1953)", "División Profesional del Fútbol Boliviano",
-     "Torneo Profesional da AFLP de 1950 a 1953, o campeonato boliviano da época. No pacote bol-1, já são as edições "
-     "(Campeonato de La Paz 1950 a 1953). Os anos de 1914 a 1949 e de 1954 em diante são linhas próprias.", True, ""),
+    ("L", "Primera A de la Asociación de Fútbol de La Paz (1950-1957)", "División Profesional del Fútbol Boliviano",
+     "Torneo Profesional da AFLP de 1950 a 1953 e Torneo Integrado de 1954 a 1957, o campeonato boliviano da época. No "
+     "pacote bol-1, já são as edições (Campeonato de La Paz 1950 a 1953, Torneo Integrado 1954 a 1957). Os anos de 1914 a "
+     "1949 e de 1958 em diante são linhas próprias.", True, ""),
     ],
     "DEN": [
     ("", "Provinsmesterskabsturneringen", "Landsfodboldturneringen",
@@ -2599,3 +2600,19 @@ COPA_EPOCA = {
 
 # camada dada à mão (pais -> (uf, nome) -> camada); D-302: a ANFA National League com os outros torneios nacionais ativos
 CAMADA_A_MAO = {"NEP": {("", "ANFA National League"): 10}}
+
+# RC5-560 (3º recado da revisão, 30/12/2026): mais copas principais de outra época, as que a observação dá como antecessora
+# (ou sucessora) sem unificação da copa da camada 4. As copas das repúblicas soviéticas ficam na camada 13: os clubes de cima
+# jogavam a Copa da URSS. A SASF Cup (federação paralela da África do Sul) também fica na 13.
+for _pais, _uf_nome in [
+    ("BER", "B.A.A. Cup"), ("BER", "Medal Competition"), ("BER", "B.F.A. Cup"),
+    ("MAR", "Coupe du Maroc"), ("MAR", "Coupe du Sultan"), ("ALG", "Coupe d'Algérie (1957-1962)"),
+    ("COD", "Coupe de l'ARSC"), ("MLI", "Coupe du Soudan Français"), ("GUI", "Coupe Vadier"),
+    ("NIG", "Coupe du Gouvernement du Niger"), ("GNB", "Taça da Guiné"), ("HAI", "Coupe Borno"),
+    ("SLV", "Torneo de Copa de El Salvador"), ("SLV", "Copa El Salvador"), ("ARU", "Koningin Wilhelmina Wisselbeker"),
+    ("ARU", "Koningin Juliana Beker"), ("PAR", "Copa República (1964-1966)"), ("PAR", "Torneo República"),
+    ("DEN", "Danmarkspokalturneringen"), ("SUI", "Och-Cup"), ("POR", "Campeonato de Portugal (1922-1938)"),
+    ("AUS", "Australia Cup (1962-1968)"), ("AUS", "NSL Cup"), ("JAM", "All-Island Knockout Championship"),
+    ("UGA", "UFA Cup"), ("PHI", "PFF National Men's Club Championship"),
+]:
+    COPA_EPOCA.setdefault(_pais, []).append(("", _uf_nome))
