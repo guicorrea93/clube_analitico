@@ -13,6 +13,8 @@ coleta/vie-1/importar.py.
   fica sem data, com "data entre ... (a página dá só o intervalo)" na observação; em 2010, o dia do Soccerway
   (soccerway.py) quando ele tem o mesmo mando e placar e o dia cai no intervalo (d228()). O 1º dia fica por dentro, para
   a ordem dos jogos: os ids não mudam.
+- D-246 (d246(), 30/12/2026): o dia com "?" da RSSSF ("Round 22 [Nov 15?]"; 2006, 2008, 2022) fica, com "data incerta
+  (a página: 15/11?)"; com o mesmo jogo no ogol ou no Soccerway em outro dia, fica o dia deles (2022: o ogol).
 - Classificação: a tabela final da RSSSF, com o campeão em cima.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
@@ -465,6 +467,7 @@ def edicao(of: dict) -> dict:
             if txt and not j["gols"]:
                 j["gols_texto"] = txt
     d228(tp, liga, r)
+    d246(tp, liga, r)
     # conferência da tabela (com os jogos todos)
     n_liga = sum(1 for j in liga if j["fase"] == "Liga")
     if tab0 and pv and esperados and n_liga >= esperados:
@@ -523,6 +526,46 @@ def d228(tp: str, jogos: list[dict], r: dict) -> None:
     if sem or exato:
         r["obs"].append(f"{sem + exato} jogo(s) de rodada com intervalo de datas na RSSSF (D-228): {sem} sem data, com o "
                         "intervalo na observação" + (f", e {exato} com o dia do Soccerway, dentro do intervalo" if exato else ""))
+
+
+def d246(tp: str, jogos: list[dict], r: dict) -> None:
+    """D-246 (26/12/2026): o dia marcado com "?" na página da RSSSF ("Round 22 [Nov 15?]", 2006, 2008 e 2022) fica, com a
+    nota "data incerta (a página: 15/11?)"; quando o ogol ou o Soccerway dão o jogo (mesmo par, mando e placar) em outro
+    dia, fica o dia deles, com a nota; sem data se o dia daria dois jogos no mesmo dia a um clube. O dia da página fica por
+    dentro (ordem e ids)."""
+    outros = [dict(x, fonte_o="ogol") for x in F.ogol(tp)] + \
+        [dict(x, mandante=clube(x["mandante"], tp), visitante=clube(x["visitante"], tp), fonte_o="Soccerway") for x in SW.jogos(tp)]
+    dia = Counter()
+    for j in jogos:
+        d = j["data_pacote"] if "data_pacote" in j else j["data"]
+        if d:
+            dia.update((c, d) for c in (j["mandante"], j["visitante"]))
+    n = 0
+    for j in jogos:
+        if not j.get("incerto") or j["fonte"] != "RSSSF" or j.get("entre") or j["data"] != j["incerto"]:
+            continue
+        d = j["data"]
+        cand = [x for x in outros if x["data"] and (x["mandante"], x["visitante"], x["gm"], x["gv"]) ==
+                (j["mandante"], j["visitante"], j["gm"], j["gv"])]
+        cand = [x for x in cand if abs((date.fromisoformat(x["data"]) - date.fromisoformat(d)).days) <= 15]
+        if len({x["data"] for x in cand}) == 1 and cand[0]["data"] != d:
+            novo = cand[0]["data"]
+            if not any(dia[(c, novo)] for c in (j["mandante"], j["visitante"])):
+                for c in (j["mandante"], j["visitante"]):
+                    dia[(c, d)] -= 1
+                    dia[(c, novo)] += 1
+                j["data_pacote"] = novo
+                j["obs"].append(f"data incerta na página ({_dm(d)}?): fica o dia do {cand[0]['fonte_o']}, {_dm(novo)}")
+                n += 1
+                continue
+        if any(dia[(c, d)] > 1 for c in (j["mandante"], j["visitante"])):
+            j["data_pacote"] = None
+            j["obs"].append(f"sem data: o dia incerto da página ({_dm(d)}?) daria dois jogos no mesmo dia")
+        else:
+            j["obs"].append(f"data incerta (a página: {_dm(d)}?)")
+        n += 1
+    if n:
+        r["obs"].append(f"{n} jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota")
 
 
 def autores(j: dict) -> tuple[list[dict], str]:

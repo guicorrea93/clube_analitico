@@ -1225,9 +1225,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0075,2006,Liga,,14,2006-07-08,,Nebitçi,Merw,1,0,,,,,,,RSSSF,turkm06,,
 2006-0076,2006,Liga,,14,2006-07-08,,Köpetdag,Nisa,2,1,,,,,,,RSSSF,turkm06,,
 2006-0077,2006,Liga,,14,2006-07-08,,FK Aşgabat,Şagadam,0,1,,,,,,,RSSSF,turkm06,,
-2006-0078,2006,Liga,,,2006-12-02,,Turan Daşoguz,HTTU,1,4,,,,,,,RSSSF,turkm06,,
-2006-0079,2006,Liga,,21,2006-12-02,,Nisa,Köpetdag,2,2,,,,,,,RSSSF,turkm06,,
-2006-0080,2006,Liga,,21,2006-12-02,,Merw,Nebitçi,0,3,,,awd,,,,RSSSF,turkm06,,decidido fora de campo: placar dado (RSSSF: awarded 0-3; Merw dns)
+2006-0078,2006,Liga,,,2006-12-02,,Turan Daşoguz,HTTU,1,4,,,,,,,RSSSF,turkm06,,data incerta (a página: 02/12?)
+2006-0079,2006,Liga,,21,2006-12-02,,Nisa,Köpetdag,2,2,,,,,,,RSSSF,turkm06,,data incerta (a página: 02/12?)
+2006-0080,2006,Liga,,21,2006-12-02,,Merw,Nebitçi,0,3,,,awd,,,,RSSSF,turkm06,,data incerta (a página: 02/12?); decidido fora de campo: placar dado (RSSSF: awarded 0-3; Merw dns)
 2007-0001,2007,Liga,,1,2007-04-07,,HTTU,Talyp Sporty,2,3,,,,,,,RSSSF,turkm07,,
 2007-0002,2007,Liga,,1,2007-04-07,,Nebitçi,Merw,0,0,,,,,,,RSSSF,turkm07,,
 2007-0003,2007,Liga,,1,2007-04-08,,FK Aşgabat,Turan Daşoguz,2,0,,,,,,,RSSSF,turkm07,,
@@ -1369,7 +1369,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0027,2008,Liga,,11,,,Gara Altyn,Nebitçi,2,1,,,,,,,RSSSF,turkm08,,data entre 29 e 30/08 (a página dá só o intervalo)
 2008-0028,2008,Liga,,11,,,Lebap,FK Aşgabat,0,3,,,,,,,RSSSF,turkm08,,data entre 29 e 30/08 (a página dá só o intervalo)
 2008-0029,2008,Liga,,11,,,Altyn Asyr,HTTU,0,2,,,,,,,RSSSF,turkm08,,data entre 29 e 30/08 (a página dá só o intervalo)
-2008-0030,2008,Liga,,,2008-09-02,,HTTU,Turan Daşoguz,10,0,,,,,,,RSSSF,turkm08,,
+2008-0030,2008,Liga,,,2008-09-02,,HTTU,Turan Daşoguz,10,0,,,,,,,RSSSF,turkm08,,data incerta (a página: 02/09?)
 2008-0031,2008,Liga,,12,,,Lebap,HTTU,0,3,,,awd,,,,RSSSF,turkm08,,data entre 5 e 6/09 (a página dá só o intervalo); decidido fora de campo: placar dado (RSSSF: awarded 0-3)
 2008-0032,2008,Liga,,12,,,Nebitçi,Altyn Asyr,2,1,,,,,,,RSSSF,turkm08,,data entre 5 e 6/09 (a página dá só o intervalo)
 2008-0033,2008,Liga,,12,,,Ahal,FK Aşgabat,0,6,,,,,,,RSSSF,turkm08,,data entre 5 e 6/09 (a página dá só o intervalo)
@@ -1418,13 +1418,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0076,2008,Liga,,21,2008-11-08,,Gara Altyn,HTTU,0,2,,,,,,,RSSSF,turkm08,,
 2008-0077,2008,Liga,,21,2008-11-08,,Turan Daşoguz,Talyp Sporty,1,0,,,,,,,RSSSF,turkm08,,
 2008-0078,2008,Liga,,21,2008-11-08,,Merw,Şagadam,2,0,,,,,,,RSSSF,turkm08,,
-2008-0079,2008,Liga,,16,2008-11-12,,HTTU,Talyp Sporty,2,0,,,,,,,RSSSF,turkm08,,
-2008-0080,2008,Liga,,16,2008-11-12,,FK Aşgabat,Şagadam,1,1,,,,,,,RSSSF,turkm08,,
-2008-0081,2008,Liga,,22,2008-11-15,,Ahal,Merw,1,3,,,,,,,RSSSF,turkm08,,
-2008-0082,2008,Liga,,22,2008-11-15,,Şagadam,Turan Daşoguz,1,0,,,,,,,RSSSF,turkm08,,
-2008-0083,2008,Liga,,22,2008-11-15,,Nebitçi,Gara Altyn,4,2,,,,,,,RSSSF,turkm08,,
-2008-0084,2008,Liga,,22,2008-11-15,,FK Aşgabat,Lebap,2,0,,,,,,,RSSSF,turkm08,,
-2008-0085,2008,Liga,,22,2008-11-15,,HTTU,Altyn Asyr,2,0,,,,,,,RSSSF,turkm08,,
+2008-0079,2008,Liga,,16,2008-11-12,,HTTU,Talyp Sporty,2,0,,,,,,,RSSSF,turkm08,,data incerta (a página: 12/11?)
+2008-0080,2008,Liga,,16,2008-11-12,,FK Aşgabat,Şagadam,1,1,,,,,,,RSSSF,turkm08,,data incerta (a página: 12/11?)
+2008-0081,2008,Liga,,22,2008-11-15,,Ahal,Merw,1,3,,,,,,,RSSSF,turkm08,,data incerta (a página: 15/11?)
+2008-0082,2008,Liga,,22,2008-11-15,,Şagadam,Turan Daşoguz,1,0,,,,,,,RSSSF,turkm08,,data incerta (a página: 15/11?)
+2008-0083,2008,Liga,,22,2008-11-15,,Nebitçi,Gara Altyn,4,2,,,,,,,RSSSF,turkm08,,data incerta (a página: 15/11?)
+2008-0084,2008,Liga,,22,2008-11-15,,FK Aşgabat,Lebap,2,0,,,,,,,RSSSF,turkm08,,data incerta (a página: 15/11?)
+2008-0085,2008,Liga,,22,2008-11-15,,HTTU,Altyn Asyr,2,0,,,,,,,RSSSF,turkm08,,data incerta (a página: 15/11?)
 2009-0001,2009,Liga,,1,2009-04-25,,HTTU,Lebap,3,1,,,,,,,RSSSF,turkm09,,
 2009-0002,2009,Liga,,1,2009-04-25,,Nebitçi,Altyn Asyr,1,0,,,,,,,RSSSF,turkm09,,
 2009-0003,2009,Liga,,1,2009-04-25,,Merw,Turan Daşoguz,2,0,,,,,,,RSSSF,turkm09,,
@@ -3266,7 +3266,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2022-0097,2022,Liga,,25,2022-12-06,,Merw,Nebitçi,2,2,,,,,,,RSSSF,turkm2022,,
 2022-0098,2022,Liga,,25,2022-12-07,,Şagadam,Ahal,2,4,,,,,,,RSSSF,turkm2022,,
 2022-0099,2022,Liga,,25,2022-12-07,,Köpetdag,Altyn Asyr,2,1,,,,,,,RSSSF,turkm2022,,
-2022-0100,2022,Liga,,23,2022-12-09,,Ahal,Altyn Asyr,3,0,,,,,,,RSSSF,turkm2022,,
+2022-0100,2022,Liga,,23,2022-11-30,,Ahal,Altyn Asyr,3,0,,,,,,,RSSSF,turkm2022,,"data incerta na página (09/12?): fica o dia do ogol, 30/11"
 2022-0101,2022,Liga,,26,2022-12-14,,Energetik Mary,Şagadam,0,3,,,,,,,RSSSF,turkm2022,,
 2022-0102,2022,Liga,,26,2022-12-14,,Ahal,Köpetdag,1,1,,,,,,,RSSSF,turkm2022,,
 2022-0103,2022,Liga,,26,2022-12-14,,Altyn Asyr,Merw,1,0,,,,,,,RSSSF,turkm2022,,

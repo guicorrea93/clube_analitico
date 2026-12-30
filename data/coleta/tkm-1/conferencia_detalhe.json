@@ -140,7 +140,9 @@
 {
 "temporada": "2006",
 "difs": [],
-"obs": [],
+"obs": [
+"3 jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota"
+],
 "conf": {},
 "fonte_jogos": "RSSSF",
 "formato": "pontos corridos, 8 clubes (jogos incompletos)"
@@ -162,7 +164,8 @@
 "obs": [
 "o Köpetdag desistiu antes do campeonato, por problemas financeiros; o Bagtyýarlyk (o Lebap, com o nome de julho em diante) desistiu no meio da temporada, e os jogos restantes dele foram dados 0-3 (RSSSF)",
 "a tabela da Wikipédia tem outros gols no FK Aşgabat (48-4) e no Şagadam (20-19); fica a da RSSSF",
-"36 jogo(s) de rodada com intervalo de datas na RSSSF (D-228): 36 sem data, com o intervalo na observação"
+"36 jogo(s) de rodada com intervalo de datas na RSSSF (D-228): 36 sem data, com o intervalo na observação",
+"8 jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -420,7 +423,8 @@
 "temporada": "2022",
 "difs": [],
 "obs": [
-"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares"
+"jogos pela RSSSF (fecha a tabela final); o ogol confere os placares",
+"1 jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota"
 ],
 "conf": {
 "ogol": [

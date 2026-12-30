@@ -181,6 +181,7 @@ como muda o vice, não entrou (espera a decisão do Guilherme).
 
 - Formato: pontos corridos, 8 clubes (jogos incompletos).
 - Jogos: RSSSF.
+- 3 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
 
 ### 2007
 
@@ -194,6 +195,7 @@ como muda o vice, não entrou (espera a decisão do Guilherme).
 - o Köpetdag desistiu antes do campeonato, por problemas financeiros; o Bagtyýarlyk (o Lebap, com o nome de julho em diante) desistiu no meio da temporada, e os jogos restantes dele foram dados 0-3 (RSSSF).
 - a tabela da Wikipédia tem outros gols no FK Aşgabat (48-4) e no Şagadam (20-19); fica a da RSSSF.
 - 36 jogo(s) de rodada com intervalo de datas na RSSSF (D-228): 36 sem data, com o intervalo na observação.
+- 8 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
 - Diferenças: tabela RSSSF x Wikipédia, FK Aşgabat: 20 16-4-0 49-5 x 20 16-4-0 48-4; tabela RSSSF x Wikipédia, Şagadam: 20 7-6-7 21-20 x 20 7-6-7 20-19.
 
 ### 2009
@@ -320,6 +322,7 @@ como muda o vice, não entrou (espera a decisão do Guilherme).
 - Formato: pontos corridos, 8 clubes.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
 - ogol: 111 placares iguais, 0 diferentes.
 
 ### 2023
