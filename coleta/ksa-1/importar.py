@@ -7,7 +7,8 @@
   2004/05); o playoff do título sempre da RSSSF. Autores dos gols: RSSSF (até 2005/06), transfermarkt (rodadas, 2006/07 a
   2021/22, só quando somam o placar: autores_tm) e ESPN (2022/23 em diante, com cartões, estádio, público e hora).
 - Classificação final: o campeão e o vice oficiais em cima; os outros pela ordem da tabela da RSSSF (nos anos de dois
-  grupos, por pontos e saldo). Os números são os da tabela da RSSSF (só a fase de liga); quando a RSSSF dá só jogos e
+  grupos, por pontos e saldo); nos anos de playoff, a fase alcançada nele vem antes (D-02/D-263, bloco de 30/12/2026:
+  a disputa do 3º lugar decide o 3º e o 4º; na escadinha, o eliminado na 2ª fase acima do da 1ª). Os números são os da tabela da RSSSF (só a fase de liga); quando a RSSSF dá só jogos e
   pontos, ou só a ordem, o resto fica vazio.
 - Datas (D-228, 25/12/2026): jogo da RSSSF em rodada de vários dias ("[Oct 20,21]", 1997/98 e 1999/00) fica sem data,
   com "data entre ... (a página dá só o intervalo)" na observação, ou com o dia do ogol quando ele tem o mesmo par e
@@ -30,7 +31,7 @@ from pathlib import Path
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
-from explicacoes import EXTRAS  # noqa: E402
+from explicacoes import DATA_INCERTA, EXTRAS  # noqa: E402
 from campeoes_wiki import lista  # noqa: E402
 from clubes_ksa import CLUBES, clube  # noqa: E402
 from edicoes import GRUPOS, nome_oficial  # noqa: E402
@@ -393,6 +394,10 @@ def edicao(of: dict, finais_copa: list[dict], usadas: set) -> dict:
                     r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (ogol {x['gm']}-{x['gv']})")
         r["conf"]["ogol"] = (ok, len(liga) - ok)
     d228(jogos, liga_o, r)
+    for j in liga:   # D-246: o dia com "?" na RSSSF; o jogo vem do ogol, que dá o dia (explicacoes.DATA_INCERTA)
+        d = DATA_INCERTA.get((fim, j["mandante"], j["visitante"]))
+        if d and j["fonte"] == "ogol" and j["data"]:
+            j["obs"].append(f"data incerta (a página: {d[8:]}/{d[5:7]}?; dia do ogol, {j['data'][8:]}/{j['data'][5:7]}/{j['data'][:4]})")
     # tabela calculada x tabela da RSSSF
     if liga and pv and fim != 1976:
         calc = tabela(liga, pv)
@@ -414,6 +419,8 @@ def edicao(of: dict, finais_copa: list[dict], usadas: set) -> dict:
         ordem = base
     if camp:
         ordem = sorted(ordem, key=lambda x: (x["clube"] != camp, x["clube"] != vice))
+    ordem_liga = [x["clube"] for x in ordem]   # a tabela publicada fica na ordem de antes (campeão e vice em cima)
+    ordem, nota_po = ordem_playoff(ordem, playoff, camp, vice)
     for i, x in enumerate(ordem, 1):
         ajuste = ""
         if pv and x.get("v") is not None and x["pontos"] != pv * x["v"] + x["e"]:
@@ -424,10 +431,12 @@ def edicao(of: dict, finais_copa: list[dict], usadas: set) -> dict:
                          "derrotas": x["d"], "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"],
                          "ajuste_pontos": ajuste, "situacao": sit, "fonte": "RSSSF (tabela da fase de liga)" +
                          ("; campeão e vice da lista oficial em cima" if camp else ""),
-                         "observacao": (f"grupo {grupos[x['clube']]}" if x["clube"] in grupos else "")})
+                         "observacao": "; ".join(o for o in ((f"grupo {grupos[x['clube']]}" if x["clube"] in grupos else ""),
+                                                             nota_po.get(x["clube"], "")) if o)})
         r["pub"].append({"fase": "Liga", "grupo": grupos.get(x["clube"], ""), "posicao": x["pos"], "nome_fonte": x["nome"],
                          "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                          "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "fonte": f"RSSSF (sau{fim})"})
+    r["pub"].sort(key=lambda x: ordem_liga.index(x["clube"]))
     if camp and camp not in clubes_tab:
         r["difs"].append(f"campeão {camp} não está na tabela da RSSSF")
     # fases
@@ -455,6 +464,41 @@ def edicao(of: dict, finais_copa: list[dict], usadas: set) -> dict:
     r["jogos"] = jogos
     r["formato"] = formato(fim, len(clubes_tab), bool(playoff), r["fonte_jogos"])
     return r
+
+
+def ordem_playoff(ordem: list[dict], playoff: list[dict], camp: str | None, vice: str | None) -> tuple[list[dict], dict]:
+    """Regra comum da ordem (D-02, D-263, D-268; bloco de 30/12/2026): abaixo do campeão e do vice, primeiro a fase
+    alcançada no playoff do título (a disputa do 3º lugar decide o 3º e o 4º; quem perdeu na 2ª fase da escadinha fica
+    acima de quem perdeu na 1ª); entre os eliminados na mesma fase e os que não foram ao playoff, a ordem da fase de liga
+    (a última fase de liga que todos jogaram: pontos, e a ordem da tabela da RSSSF no empate). O campeão e o vice não
+    mudam (D-262). Devolve a ordem e a nota de cada clube que mudou de lugar."""
+    if not playoff:
+        return ordem, {}
+    em = lambda f: {c for j in playoff if j["fase"] == f for c in (j["mandante"], j["visitante"])}  # noqa: E731
+    final, seg, pri, semi = em("Final"), em("Segunda fase"), em("Primeira fase"), em("Semifinal")
+    nivel, nota = {}, {}
+    terceiro = [j for j in playoff if j["fase"] == "Disputa do 3º lugar"]
+    if terceiro:
+        j = terceiro[-1]
+        v = j["mandante"] if (j["gm"], j["pm"] or 0) > (j["gv"], j["pv"] or 0) else j["visitante"]
+        p = j["visitante"] if v == j["mandante"] else j["mandante"]
+        nivel[v], nivel[p] = 4, 3
+        nota[v] = f"3º pela disputa do 3º lugar (venceu o {p}; D-02)"
+        nota[p] = f"4º pela disputa do 3º lugar (perdeu para o {v}; D-02)"
+    for c in semi - final - set(nivel):
+        nivel[c] = 2
+        nota[c] = "eliminado na semifinal do playoff (fase alcançada, D-02; entre os eliminados, os pontos da liga)"
+    for c in seg - final:
+        nivel[c] = 2
+        nota[c] = "eliminado na 2ª fase do playoff, acima do eliminado na 1ª (fase alcançada, D-02)"
+    for c in pri - seg - final:
+        nivel[c] = 1
+        nota[c] = "eliminado na 1ª fase do playoff (fase alcançada, D-02)"
+    topo = [x for x in ordem if x["clube"] in (camp, vice)]
+    resto = [x for x in ordem if x["clube"] not in (camp, vice)]
+    nova = topo + sorted(resto, key=lambda x: -nivel.get(x["clube"], 0))   # sort estável: a ordem da liga no empate
+    antes = {x["clube"]: i for i, x in enumerate(ordem)}
+    return nova, {x["clube"]: nota[x["clube"]] for i, x in enumerate(nova) if x["clube"] in nota and antes[x["clube"]] != i}
 
 
 def tabs_1986(tabs: list[list[dict]]) -> list[dict]:

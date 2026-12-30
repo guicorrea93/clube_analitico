@@ -211,3 +211,10 @@ EXTRAS = {
          "fonte_id": "wikipedia-ar:1995–96", "obs": "a RSSSF não tem o jogo; " + _WIKI_AR.format("1995–96")},
     ],
 }
+
+# D-246 (bloco de regras comuns, 30/12/2026): dia marcado "?" na página da RSSSF ("[Dec 11?]") em jogo que vem do ogol
+# (fonte independente que dá o dia): fica o dia do ogol, com a nota. Chave (ano em que a temporada termina, mandante,
+# visitante) -> dia da página com "?"
+DATA_INCERTA = {
+    (2002, "Al-Ittihad", "Al-Hilal"): "2001-12-11",   # sau02, Round 9 "[Dec 11?]"; o ogol dá 22/11/2001
+}

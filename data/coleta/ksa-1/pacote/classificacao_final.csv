@@ -101,9 +101,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1980/81,10,Al-Riyadh,18,2,1,15,10,47,5,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1981/82,1,Al-Ittihad,18,,,,,,29,,campeao,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,grupo B
 1981/82,2,Al-Shabab,18,,,,,,28,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,grupo A
-1981/82,3,Al-Nassr,18,,,,,,27,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,grupo A
-1981/82,4,Al-Ettifaq,18,,,,,,26,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,grupo A
-1981/82,5,Al-Hilal,18,,,,,,24,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,grupo B
+1981/82,3,Al-Hilal,18,,,,,,24,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,grupo B; 3º pela disputa do 3º lugar (venceu o Al-Nassr; D-02)
+1981/82,4,Al-Nassr,18,,,,,,27,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,grupo A; 4º pela disputa do 3º lugar (perdeu para o Al-Hilal; D-02)
+1981/82,5,Al-Ettifaq,18,,,,,,26,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,grupo A
 1981/82,6,Al-Nahda de Dammam,18,,,,,,24,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,grupo B
 1981/82,7,Ohod,18,,,,,,22,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,grupo A
 1981/82,8,Al-Ahli de Jeddah,18,,,,,,21,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,grupo B
@@ -261,8 +261,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1993/94,12,Al-Tai,22,0,5,17,12,41,5,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1994/95,1,Al-Nassr,22,11,7,4,35,19,40,,campeao,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1994/95,2,Al-Hilal,22,12,7,3,40,17,43,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-1994/95,3,Al-Ettifaq,22,12,5,5,46,25,41,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-1994/95,4,Al-Riyadh,22,11,8,3,36,21,41,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
+1994/95,3,Al-Riyadh,22,11,8,3,36,21,41,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,3º pela disputa do 3º lugar (venceu o Al-Ettifaq; D-02)
+1994/95,4,Al-Ettifaq,22,12,5,5,46,25,41,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,4º pela disputa do 3º lugar (perdeu para o Al-Riyadh; D-02)
 1994/95,5,Al-Shabab,22,10,4,8,36,33,34,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1994/95,6,Al-Ahli de Jeddah,22,7,10,5,32,31,31,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1994/95,7,Al-Ittihad,22,8,6,8,32,20,30,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
@@ -297,8 +297,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996/97,12,Al-Qadsiah de Khobar,22,5,4,13,26,44,19,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1997/98,1,Al-Hilal,22,14,3,5,40,24,45,,campeao,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1997/98,2,Al-Shabab,22,10,9,3,46,29,39,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-1997/98,3,Al-Najma de Unaizah,22,13,2,7,34,28,41,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-1997/98,4,Al-Ahli de Jeddah,22,12,2,8,38,30,38,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
+1997/98,3,Al-Ahli de Jeddah,22,12,2,8,38,30,38,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,3º pela disputa do 3º lugar (venceu o Al-Najma de Unaizah; D-02)
+1997/98,4,Al-Najma de Unaizah,22,13,2,7,34,28,41,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,4º pela disputa do 3º lugar (perdeu para o Al-Ahli de Jeddah; D-02)
 1997/98,5,Al-Nassr,22,11,4,7,34,27,37,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1997/98,6,Al-Ettifaq,22,8,7,7,28,33,31,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 1997/98,7,Al-Ittihad,22,7,7,8,28,32,28,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
@@ -357,8 +357,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001/02,12,Al-Ansar de Medina,22,3,6,13,27,56,15,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2002/03,1,Al-Ittihad,22,15,4,3,53,24,49,,campeao,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2002/03,2,Al-Ahli de Jeddah,22,15,2,5,54,23,47,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-2002/03,3,Al-Nassr,22,12,6,4,49,26,42,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-2002/03,4,Al-Qadsiah de Khobar,22,13,3,6,37,27,42,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
+2002/03,3,Al-Qadsiah de Khobar,22,13,3,6,37,27,42,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"eliminado na 2ª fase do playoff, acima do eliminado na 1ª (fase alcançada, D-02)"
+2002/03,4,Al-Nassr,22,12,6,4,49,26,42,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"eliminado na 1ª fase do playoff (fase alcançada, D-02)"
 2002/03,5,Al-Hilal,22,11,8,3,28,18,41,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2002/03,6,Al-Shabab,22,11,5,6,36,22,38,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2002/03,7,Al-Tai,22,6,6,10,21,33,24,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
@@ -369,8 +369,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002/03,12,Al-Najma de Unaizah,22,0,5,17,18,53,5,,rebaixado,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2003/04,1,Al-Shabab,22,12,6,4,50,26,42,,campeao,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2003/04,2,Al-Ittihad,22,17,5,0,57,15,56,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-2003/04,3,Al-Hilal,22,12,4,6,40,18,40,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
-2003/04,4,Al-Ahli de Jeddah,22,10,8,4,31,21,38,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
+2003/04,3,Al-Ahli de Jeddah,22,10,8,4,31,21,38,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"eliminado na 2ª fase do playoff, acima do eliminado na 1ª (fase alcançada, D-02)"
+2003/04,4,Al-Hilal,22,12,4,6,40,18,40,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,"eliminado na 1ª fase do playoff (fase alcançada, D-02)"
 2003/04,5,Al-Ettifaq,22,10,5,7,34,25,35,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2003/04,6,Al-Nassr,22,10,4,8,34,33,34,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
 2003/04,7,Al-Qadsiah de Khobar,22,7,5,10,25,31,26,,,RSSSF (tabela da fase de liga); campeão e vice da lista oficial em cima,
