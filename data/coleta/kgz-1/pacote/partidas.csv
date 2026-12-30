@@ -2643,12 +2643,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0004,2013,Primeira fase,,,2013-05-07,,Alay Osh,Abdysh-Ata Kant,2,1,,,,,,,RSSSF,kyrg2013,,
 2013-0005,2013,Primeira fase,,,2013-05-07,,Neftchi Kochkor-Ata,Ala-Too (2012),1,2,,,,,,,RSSSF,kyrg2013,,
 2013-0006,2013,Primeira fase,,,2013-05-07,,Alga (2010),KG United,7,0,,,,,,,RSSSF,kyrg2013,,
-2013-0007,2013,Primeira fase,,,2013-05-18,,Alga (2010),FC-95,4,0,,,,,,,RSSSF,kyrg2013,,
+2013-0007,2013,Primeira fase,,,2013-05-18,,FC-95,Alga (2010),0,4,,,,,,,RSSSF,kyrg2013,,"mando do ogol (FC 95 0-4 FC Alga, 18/05/2013): a lista da RSSSF dá Alga (2010) 4-0 FC-95 e o mesmo mando no outro jogo do par"
 2013-0008,2013,Primeira fase,,,2013-05-18,,Abdysh-Ata Kant,Ala-Too (2012),3,0,,,awd,,,,RSSSF,kyrg2013,,"decidido fora de campo: placar dado (RSSSF: awarded 3-0, originally 1-0)"
 2013-0009,2013,Primeira fase,,,2013-05-19,,Dordoi Bishkek,Neftchi Kochkor-Ata,3,1,,,,,,,RSSSF,kyrg2013,,
 2013-0010,2013,Primeira fase,,,2013-05-19,,KG United,Alay Osh,0,4,,,,,,,RSSSF,kyrg2013,,
 2013-0011,2013,Primeira fase,,,2013-05-22,,Alga (2010),Alay Osh,0,0,,,,,,,RSSSF,kyrg2013,,
-2013-0012,2013,Primeira fase,,,2013-05-22,,Dordoi Bishkek,Ala-Too (2012),1,1,,,,,,,RSSSF,kyrg2013,,
+2013-0012,2013,Primeira fase,,,2013-05-22,,Ala-Too (2012),Dordoi Bishkek,1,1,,,,,,,RSSSF,kyrg2013,,"mando do ogol (FK Plaza 1-1 Dordoi Bishkek, 22/05/2013): a lista da RSSSF dá Dordoi Bishkek 1-1 Ala-Too (2012) e o mesmo mando no outro jogo do par"
 2013-0013,2013,Primeira fase,,,2013-05-22,,Abdysh-Ata Kant,FC-95,1,0,,,,,,,RSSSF,kyrg2013,,
 2013-0014,2013,Primeira fase,,,2013-05-22,,KG United,Neftchi Kochkor-Ata,0,3,,,,,,,RSSSF,kyrg2013,,
 2013-0015,2013,Primeira fase,,,2013-05-25,,Dordoi Bishkek,Alay Osh,2,0,,,,,,,RSSSF,kyrg2013,,
@@ -2659,8 +2659,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2013-0020,2013,Primeira fase,,,2013-06-04,,Ala-Too (2012),Alga (2010),1,1,,,,,,,RSSSF,kyrg2013,,
 2013-0021,2013,Primeira fase,,,2013-06-04,,KG United,FC-95,2,1,,,,,,,RSSSF,kyrg2013,,
 2013-0022,2013,Primeira fase,,,2013-06-06,,Neftchi Kochkor-Ata,Alay Osh,1,2,,,,,,,RSSSF,kyrg2013,,
-2013-0023,2013,Primeira fase,,,2013-06-07,,Ala-Too (2012),FC-95,2,1,,,,,,,RSSSF,kyrg2013,,
-2013-0024,2013,Primeira fase,,,2013-06-11,,Abdysh-Ata Kant,KG United,12,0,,,,,,,RSSSF,kyrg2013,,
+2013-0023,2013,Primeira fase,,,2013-06-07,,FC-95,Ala-Too (2012),1,2,,,,,,,RSSSF,kyrg2013,,"mando do ogol (FC 95 1-2 FK Plaza, 07/06/2013): a lista da RSSSF dá Ala-Too (2012) 2-1 FC-95 e o mesmo mando no outro jogo do par"
+2013-0024,2013,Primeira fase,,,2013-06-11,,KG United,Abdysh-Ata Kant,0,12,,,,,,,RSSSF,kyrg2013,,"mando do ogol (FC 96 0-12 Abdish-Ata Kant, 11/06/2013): a lista da RSSSF dá Abdysh-Ata Kant 12-0 KG United e o mesmo mando no outro jogo do par"
 2013-0025,2013,Primeira fase,,,2013-06-14,,Alay Osh,FC-95,5,1,,,,,,,RSSSF,kyrg2013,,
 2013-0026,2013,Primeira fase,,,2013-06-14,,Neftchi Kochkor-Ata,Alga (2010),1,2,,,,,,,RSSSF,kyrg2013,,
 2013-0027,2013,Primeira fase,,,2013-06-17,,Alay Osh,Alga (2010),1,0,,,,,,,RSSSF,kyrg2013,,

@@ -52,7 +52,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1995,8,Dinamo-Manas-SKIF Bishkek,28,7,6,15,19,37,27,,,RSSSF (as fases somadas; a ordem pela fase alcançada),segunda fase
 1995,9,Dinamo-UVD Osh,14,8,3,3,31,14,27,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona b"
 1995,10,Zhashtyk-Ak-Altyn Kara-Suu,14,7,1,6,21,19,22,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona b"
-1995,11,Ak-Maral Tokmak,14,3,7,4,17,18,16,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona a"
+1995,11,Ak-Maral Tokmak,14,3,7,4,17,18,16,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona a; rebaixado: 5º da Zona A, jogou a repescagem (""Promotion/relegation play-off"", zona norte) e ficou em 6º; só o Rotor, o Dinamo e o KVT Khimik ficaram (RSSSF kyrg95: ""Promoted for 1996 First Division: Rotor, Dinamo and KVT Khimik""); não está na liga de 1996"
 1995,12,Neftchi Kochkor-Ata,14,4,3,7,12,23,15,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona b"
 1995,13,Rotor Bishkek,14,4,1,9,15,27,13,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona a"
 1995,14,FC Jalal-Abad,14,3,1,10,17,39,10,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona b"
@@ -111,7 +111,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999,9,Shakhtyor Kyzyl-Kiya,22,9,2,11,34,29,29,,,RSSSF (com o campeão da lista em cima),
 1999,10,Energetik Kara-Kul,22,3,1,18,12,61,10,,,RSSSF (com o campeão da lista em cima),
 1999,11,Dinamo Ala-Buka,22,2,3,17,15,58,9,,rebaixado,RSSSF (com o campeão da lista em cima),
-1999,12,FC Jalal-Abad,22,2,3,17,9,62,9,,rebaixado,RSSSF (com o campeão da lista em cima),
+1999,12,FC Jalal-Abad,22,2,3,17,9,62,9,,,RSSSF (com o campeão da lista em cima),"a RSSSF (kyrg99) dá o Dinamo Jalal-Abad ""Expelled and Relegated"", mas o clube está na liga de 2000 (o Dinamo KPK Jalal-Abad, 9º; a Wikipédia usa o mesmo código, DJA, e não dá rebaixado em 1999): readmitido"
 2000,1,Alga Bishkek,22,21,1,0,98,8,64,,campeao,RSSSF (com o campeão da lista em cima),"o Alga de hoje, o Alga (2010), se diz o mesmo clube do Alga Bishkek (fundado em 1947; Wikipédias en e ru), mas o clube foi dissolvido em 2006 e recriado em 2010 (""История футбольных клубов"": ""расформирован"", ""воссоздан""; Wikipédia ru: ""прекратил существование"", ""был возрождён""): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026)"
 2000,2,Dinamo Bishkek,22,16,4,2,65,16,52,,,RSSSF (com o campeão da lista em cima),
 2000,3,Polyot Bishkek,22,16,0,6,53,23,48,,,RSSSF (com o campeão da lista em cima),
@@ -215,7 +215,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009,6,Sher Bishkek,16,6,4,6,21,20,22,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase regular
 2009,7,FC Jalal-Abad,16,3,0,13,15,40,9,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase regular
 2009,8,Dordoi-Plaza,16,2,2,12,13,59,8,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase regular
-2009,9,Ata-Spor,16,1,2,13,12,61,5,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase regular
+2009,9,Ata-Spor,16,1,2,13,12,61,5,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"fase regular; rebaixado: o último (Wikipédia, artigo da temporada: ""relegated = Ata Spor"", ""R"" no 9º; a RSSSF kyrg09 não marca; não está na liga de 2010)"
 2010,1,Neftchi Kochkor-Ata,20,12,7,1,36,14,43,,campeao,RSSSF (com o campeão da lista em cima),
 2010,2,Dordoi Bishkek,20,13,3,4,49,18,42,,,RSSSF (com o campeão da lista em cima),
 2010,3,Abdysh-Ata Kant,20,11,6,3,63,21,39,,,RSSSF (com o campeão da lista em cima),

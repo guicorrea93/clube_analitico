@@ -32,6 +32,7 @@ import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_kgz import CLUBES, clube  # noqa: E402
 from explicacoes import ARTILHEIRO, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF, VICE, notas_clube  # noqa: E402
+from explicacoes import MANDO_OGOL, NAO_REBAIXADO, REBAIXADO  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -700,6 +701,22 @@ def regras_datas(tp: str, r: dict) -> None:
         r["obs"].append(f"{n246} jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota")
 
 
+def rebaixamento(cf_l: list[dict]) -> None:
+    """Revisão de 30/12/2026: os rebaixados que a página prova e os readmitidos (explicacoes.REBAIXADO e NAO_REBAIXADO)."""
+    achou = set()
+    for c in cf_l:
+        t, cl = c["temporada"], c["clube"]
+        for tab, sit in ((REBAIXADO, "rebaixado"), (NAO_REBAIXADO, "")):
+            nota = tab.get(t, {}).get(cl)
+            if nota and c["situacao"] != "campeao":
+                c["situacao"] = sit
+                c["observacao"] = "; ".join(x for x in (c.get("observacao") or "", nota) if x)
+                achou.add((t, cl))
+    falta = [(t, cl) for tab in (REBAIXADO, NAO_REBAIXADO) for t, d in tab.items() for cl in d if (t, cl) not in achou]
+    if falta:
+        raise SystemExit(f"rebaixamento: clube fora da classificação: {falta}")
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     PACOTE.mkdir(parents=True, exist_ok=True)
@@ -844,6 +861,7 @@ def main() -> None:
                           "publico", "fonte", "fonte_id", "gols_texto", "observacao"], pa_l)
     escrever("gols", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], go_l)
     escrever("cartoes", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
+    rebaixamento(cf_l)
     escrever("classificacao_final", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro",
                                      "gols_contra", "pontos", "ajuste_pontos", "situacao", "fonte", "observacao"], cf_l)
     escrever("classificacao_rodada", ["temporada", "rodada", "clube", "posicao", "pontos", "jogos", "vitorias", "empates",

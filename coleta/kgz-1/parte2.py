@@ -128,6 +128,14 @@ def edicao(of: dict, I) -> dict:
             else:
                 j.update(fase=f["fase"], grupo=g)
             r["jogos"].append(j)
+    for j in r["jogos"]:   # o mando do ogol onde a lista da RSSSF repete o mando do par (explicacoes.MANDO_OGOL, 30/12/2026)
+        prova = I.MANDO_OGOL.get((tp, j["data"], j["mandante"], j["visitante"]))
+        if prova:
+            j["obs"].append(f"mando do ogol ({prova}): a lista da RSSSF dá {j['mandante']} {j['gm']}-{j['gv']} "
+                            f"{j['visitante']} e o mesmo mando no outro jogo do par")
+            r["obs"].append(f"{j['visitante']} x {j['mandante']} ({j['data']}): mando do ogol (a RSSSF repete o mando do "
+                            "outro jogo do par)")
+            j.update(mandante=j["visitante"], visitante=j["mandante"], gm=j["gv"], gv=j["gm"])
     pv = next((I.pontos_vitoria(t) for _, _, t in tabs if I.pontos_vitoria(t)), None)
     r["pv"] = pv
     primeira = {}   # clube -> a linha da fase de antes (para a fase acumulada)

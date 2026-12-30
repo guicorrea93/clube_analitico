@@ -14,6 +14,10 @@
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
   "temporada/assunto" para uma segunda nota).
 - NOTA_CLUBE, OBS_LINHA: notas de todas as linhas de um clube e de uma linha da classificação (notas_clube junta as duas).
+- REBAIXADO e NAO_REBAIXADO (revisão do rebaixamento, 30/12/2026): temporada -> {clube: nota com a prova}; o
+  importar.py (rebaixamento) marca ou desmarca o "rebaixado" da classificação final.
+- MANDO_OGOL (pendências de fonte, 30/12/2026): (temporada, data, mandante, visitante na RSSSF) -> o jogo no ogol; o
+  mando do ogol onde a lista da RSSSF repete o mando do par (parte2.py, 2013).
 """
 from __future__ import annotations
 
@@ -137,3 +141,34 @@ OBS_LINHA = {
 def notas_clube(tp: str, c: str) -> list[str]:
     """As notas de uma linha da classificação: a da linha (OBS_LINHA) e a do clube (NOTA_CLUBE)."""
     return [n for n in (OBS_LINHA.get((tp, c)), NOTA_CLUBE.get(c)) if n]
+
+# Revisão do rebaixamento (30/12/2026): o importar.py só marcava quem tinha "Relegated" na linha da tabela; ficavam de
+# fora quem perdeu a repescagem e o rebaixado que só a Wikipédia dá. Fica rebaixado só quem a página prova, conferido
+# contra a 1ª divisão do ano seguinte. Ficam como estão: 1993 ("No teams promoted"), 1997 ("No relegation this
+# season"), 2004 ("Promotion/relegation is based on the financial criteria"), os que desistiram (a maioria dos que
+# somem de um ano para outro), o FC-95 de 2013 e o Manas de 2014 (só a Wikipédia dá "relegated"; em 2013 o último, o
+# FC-96/Manas, ficou, e o Manas de 2014 está na liga de 2015) e o Kyrgyzaltyn de 2022 (a Wikipédia dá o Kara-Balta
+# rebaixado, mas o Kyrgyzaltyn está na liga de 2023).
+REBAIXADO: dict = {
+    "1995": {"Ak-Maral Tokmak": "rebaixado: 5º da Zona A, jogou a repescagem (\"Promotion/relegation play-off\", zona "
+                                "norte) e ficou em 6º; só o Rotor, o Dinamo e o KVT Khimik ficaram (RSSSF kyrg95: "
+                                "\"Promoted for 1996 First Division: Rotor, Dinamo and KVT Khimik\"); não está na liga de "
+                                "1996"},
+    "2009": {"Ata-Spor": "rebaixado: o último (Wikipédia, artigo da temporada: \"relegated = Ata Spor\", \"R\" no 9º; a "
+                         "RSSSF kyrg09 não marca; não está na liga de 2010)"},
+}
+NAO_REBAIXADO: dict = {
+    "1999": {"FC Jalal-Abad": "a RSSSF (kyrg99) dá o Dinamo Jalal-Abad \"Expelled and Relegated\", mas o clube está na "
+                              "liga de 2000 (o Dinamo KPK Jalal-Abad, 9º; a Wikipédia usa o mesmo código, DJA, e não dá "
+                              "rebaixado em 1999): readmitido"},
+}
+
+# Pendências de fonte (30/12/2026): o mando dos pares de 2013 (primeira fase, parte2.py) em que a lista da RSSSF põe o
+# mesmo clube em casa nos dois jogos; o calendário do ogol de 2013 (edição 58418) dá o 1º jogo com o mando virado e o 2º
+# como a RSSSF. Chave (temporada, data, mandante e visitante na RSSSF) -> o jogo no ogol
+MANDO_OGOL: dict = {
+    ("2013", "2013-05-18", "Alga (2010)", "FC-95"): "FC 95 0-4 FC Alga, 18/05/2013",
+    ("2013", "2013-05-22", "Dordoi Bishkek", "Ala-Too (2012)"): "FK Plaza 1-1 Dordoi Bishkek, 22/05/2013",
+    ("2013", "2013-06-07", "Ala-Too (2012)", "FC-95"): "FC 95 1-2 FK Plaza, 07/06/2013",
+    ("2013", "2013-06-11", "Abdysh-Ata Kant", "KG United"): "FC 96 0-12 Abdish-Ata Kant, 11/06/2013",
+}
