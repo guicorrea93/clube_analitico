@@ -306,6 +306,12 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
+**Ordem de importância (30/12/2026, pedido do Guilherme):** `ordem-de-importancia.csv` (gerado pelo
+`montar_inventario.py`, a cada geração das páginas) põe as competições em 11 camadas, nas fases do plano de coleta, e numera
+cada uma dentro da confederação (`pos_conf`) e do país (`pos_pais`), com a coluna `coleta` (temos ou falta). O critério e
+os totais estão em `ordem-de-importancia.md`. O primeiro recado aos agentes de coleta é o da Oceania
+(`recado-coleta-oceania.md`): lotes de 5, pela ordem, cada lote revisado até fechar antes do próximo.
+
 **INVENTÁRIO COMPLETO em 30/12/2026, sem nenhuma dúvida aberta:** as seis confederações e o mundo, com 4.779 competições
 e 357 partes (Mundo 16, CONMEBOL 932, UEFA 1.647, OFC 206, CONCACAF 508, AFC 558, CAF 912). Uma página por confederação
 (`inventario-*.html`) e o índice `inventario.html`. A rodada final resolveu as dúvidas que tinham ficado abertas em todas as

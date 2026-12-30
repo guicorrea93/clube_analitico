@@ -227,6 +227,71 @@ def ordem(x: dict):
             int(x["divisao"]) if x["divisao"].isdigit() else 99, -anos(x), x["nome"])
 
 
+# ordem de importância (pedido do Guilherme de 30/12/2026), nas fases do plano único de coleta
+# (docs/coleta/plano-de-coleta.md, 1): 1ª divisão, copa nacional, 2ª divisão e o resto; as continentais ativas na frente e o
+# histórico depois do que está vivo. Dentro de cada camada, o nível (divisão) e depois o ranking dos países (a ordem de
+# PAISES): todos os 3ºs níveis antes dos 4ºs.
+CAMADAS = {1: "continentais e internacionais ativas", 2: "1ª divisão nacional", 3: "copa nacional principal",
+           4: "2ª divisão nacional", 5: "3ª divisão e abaixo, ligas regionais e estaduais ativas",
+           6: "outros torneios nacionais ativos (supercopa, copa da liga, outras copas)", 7: "copas regionais e estaduais ativas",
+           8: "históricas de alcance amplo (continentais, nacionais e regionais extintas)",
+           9: "históricas estaduais e locais", 10: "seleções regionais", 11: "times reservas"}
+EXTINTOS = ("YUG", "URS", "TCH", "GDR", "SAA", "ANT")
+
+
+def camada(x: dict, copa_principal: set) -> int:
+    viva = x["fim"] == "atual" or x["pais"] in EXTINTOS
+    if x["tipo"] == "reservas" or any(p in x["nome"] for p in ("Aspirantes", "Segundos Quadros")):
+        return 11
+    if x["tipo"] == "selecoes":
+        return 10
+    if x["escopo"] in ("global", "intercontinental", "continental", "internacional"):
+        return 1 if x["fim"] == "atual" else 8
+    if viva and x["escopo"] == "nacional" and x["tipo"] == "liga" and x["divisao"] in ("1", "2"):
+        return 2 if x["divisao"] == "1" else 4
+    if x["id"] in copa_principal:
+        return 3
+    if x["fim"] == "atual":
+        if x["tipo"] == "liga":
+            return 5
+        return 6 if x["escopo"] == "nacional" else 7
+    return 8 if x["escopo"] in ("nacional", "regional") else 9
+
+
+def escrever_ordem(linhas: list) -> Counter:
+    """docs/inventario/ordem-de-importancia.csv: as competições (sem as partes, que vão com o pai) na ordem de importância,
+    por confederação e, dentro dela, por país."""
+    inteiras = [x for x in linhas if not x["parte_de"]]
+    copa_principal = set()
+    por_pais = defaultdict(list)
+    for x in inteiras:
+        if x["escopo"] == "nacional" and x["tipo"] == "copa" and (x["fim"] == "atual" or x["pais"] in EXTINTOS):
+            por_pais[x["pais"]].append(x)
+    for pais, xs in por_pais.items():   # a do slug <pais>-copa; sem ela, a mais antiga
+        copa_principal.add(next((x for x in xs if x["slug"] == f"{pais.lower()}-copa"),
+                                max(xs, key=lambda x: (anos(x), -len(x["nome"]))))["id"])
+    for x in inteiras:
+        x["camada"] = camada(x, copa_principal)
+    rank = {p: i for i, p in enumerate(PAISES)}
+    chave_ = lambda x: (x["camada"], int(x["divisao"]) if x["divisao"].isdigit() else 99, rank.get(x["pais"], 999),
+                        ESCOPOS.index(x["escopo"]) if x["escopo"] in ESCOPOS else 9, -anos(x), x["nome"])
+    confs = sorted({x["conf"] for x in inteiras}, key=lambda c: min(rank.get(x["pais"], 999) for x in inteiras if x["conf"] == c))
+    campos = ["conf", "pos_conf", "camada", "nome_camada", "pais", "pos_pais", "escopo", "uf", "nome", "divisao", "tipo",
+              "inicio", "fim", "situacao", "coleta", "slug", "id", "fonte"]
+    n = Counter()
+    with open(PASTA / "ordem-de-importancia.csv", "w", encoding="utf-8", newline="") as s:
+        w = csv.DictWriter(s, fieldnames=campos, delimiter=";", lineterminator="\n", extrasaction="ignore")
+        w.writeheader()
+        for c in confs:
+            no_pais = Counter()
+            for i, x in enumerate(sorted((x for x in inteiras if x["conf"] == c), key=chave_), 1):
+                no_pais[x["pais"]] += 1
+                w.writerow({**x, "pos_conf": i, "nome_camada": CAMADAS[x["camada"]], "pos_pais": no_pais[x["pais"]],
+                            "coleta": "temos" if x["sit"] != "falta" else "falta"})
+                n[(c, x["camada"], x["sit"] != "falta")] += 1
+    return n
+
+
 def main() -> None:
     linhas = list(csv.DictReader(open(PASTA / "competicoes.csv", encoding="utf-8"), delimiter=";"))
     por_id = {x["id"]: x for x in linhas}
@@ -499,6 +564,9 @@ Uma página por confederação; em cada uma, a escolha de país, as visões por 
         (PASTA / arquivo(c)).write_text(montar(por_conf[c], c, confs), encoding="utf-8")
         tamanhos[c] = (PASTA / arquivo(c)).stat().st_size / 1e6
     (PASTA / "inventario.html").write_text(indice(linhas, confs, por_conf), encoding="utf-8")
+    ordem_n = escrever_ordem(linhas)
+    print("docs/inventario/ordem-de-importancia.csv:", sum(ordem_n.values()), "competições,",
+          sum(v for (c, k, t), v in ordem_n.items() if t), "já coletadas")
     niveis_tot = Counter(x["p"] for x in linhas)
     print(f"docs/inventario/inventario.html (índice) e {len(confs)} páginas: {len(inteiras)} competições + "
           f"{len(linhas) - len(inteiras)} partes ({dict(total)}); prioridades {dict(sorted(niveis_tot.items()))}")
