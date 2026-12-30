@@ -1,0 +1,159 @@
+2005/06 sw 90 pacote 90 {'igual': 84, 'placar diferente': 1, 'data diferente': 5} {'BAHRAIN: Premier League': 90}
+  placar: 200506-0082 2006-03-30 Sitra pacote 0-2  | sw 2006-03-30 1-2 Al-Najma de Manama
+  data: 200506-0045 pacote 2005-12-23 sw 2005-10-23 Al-Muharraq 1-3 Al-Riffa
+  data: 200506-0044 pacote 2005-12-23 sw 2005-10-23 Al-Ahli de Manama 5-0 Bahrain Club
+  data: 200506-0043 pacote 2005-12-22 sw 2005-10-22 Al-Shabab de Manama 2-1 Al-Najma de Manama
+  data: 200506-0042 pacote 2005-12-22 sw 2005-10-22 Busaiteen 1-4 East Riffa
+  data: 200506-0041 pacote 2005-12-21 sw 2005-10-21 Sitra 1-2 Malkiya
+2006/07 sw 103 pacote 132 {'placar diferente': 1, 'igual': 100, 'mando invertido e placar diferente': 1, 'sem jogo no pacote': 1} {'BAHRAIN: Premier League - Play Out': 1, 'BAHRAIN: Premier League': 102}
+  placar: 200607-0113 2007-04-09 Malkiya pacote 2-2  | sw 2007-05-21 1-2 Manama Club
+  mando: sw 2007-04-09 Malkiya 2-2 Manama Club | pacote 200607-0062 2007-02-14 Manama Club 1-3 Malkiya
+  sem jogo no pacote: 2007-02-14 Manama Club 1-3 Malkiya [BAHRAIN: Premier League Round 11]
+2007/08 sw 104 pacote 132 {'igual': 95, 'mando invertido (placar igual)': 7, 'data diferente': 2} {'BAHRAIN: Premier League': 104}
+  mando: sw 2008-05-27 Busaiteen 0-2 Al-Hidd | pacote 200708-0131 2008-05-27 Al-Hidd 2-0 Busaiteen
+  mando: sw 2008-05-27 Al-Muharraq 1-0 Al-Shabab de Manama | pacote 200708-0130 2008-05-27 Al-Shabab de Manama 0-1 Al-Muharraq
+  mando: sw 2008-05-26 Manama Club 1-2 Al-Najma de Manama | pacote 200708-0129 2008-05-26 Al-Najma de Manama 2-1 Manama Club
+  mando: sw 2008-05-26 Al-Ahli de Manama 3-4 Al-Riffa | pacote 200708-0128 2008-05-26 Al-Riffa 4-3 Al-Ahli de Manama
+  mando: sw 2008-05-25 Bahrain Club 2-2 Al-Ittihad de Manama | pacote 200708-0126 2008-05-25 Al-Ittihad de Manama 2-2 Bahrain Club
+  mando: sw 2008-05-22 Al-Ahli de Manama 1-0 East Riffa | pacote 200708-0123 2008-05-22 East Riffa 0-1 Al-Ahli de Manama
+  mando: sw 2008-04-20 Al-Najma de Manama 2-2 Al-Riffa | pacote 200708-0095 2008-04-20 Al-Riffa 2-2 Al-Najma de Manama
+  data: 200708-0083 pacote 2008-04-06 sw 2008-04-07 Al-Hala 1-4 Al-Muharraq
+  data: 200708-0082 pacote 2008-04-06 sw 2008-04-07 Bahrain Club 1-1 Al-Najma de Manama
+2008/09 sw 104 pacote 171 {'igual': 102, 'mando invertido (placar igual)': 2} {'BAHRAIN: Premier League': 104}
+  mando: sw 2009-05-14 Al-Riffa 3-0 Isa Town | pacote 200809-0168 2009-05-14 Isa Town 0-3 Al-Riffa
+  mando: sw 2009-05-10 East Riffa 3-2 Busaiteen | pacote 200809-0164 2009-05-10 Busaiteen 2-3 East Riffa
+2009/10 sw 91 pacote 90 {'sem jogo no pacote': 1, 'igual': 88, 'mando invertido (placar igual)': 2} {'BAHRAIN: Premier League - Play Out': 1, 'BAHRAIN: Premier League': 90}
+  sem jogo no pacote: 2010-05-29 Sitra 1-3 Malkiya [BAHRAIN: Premier League - Play Out Final]
+  mando: sw 2010-02-03 Al-Riffa 2-1 Malkiya | pacote 200910-0052 2010-02-03 Malkiya 1-2 Al-Riffa
+  mando: sw 2010-02-02 Al-Ahli de Manama 2-1 Al-Shabab de Manama | pacote 200910-0051 2010-02-02 Al-Shabab de Manama 1-2 Al-Ahli de Manama
+2010/11 sw 67 pacote 55 {'igual': 50, 'mando invertido e placar diferente': 3, 'placar diferente': 2, 'sem jogo no pacote': 12} {'BAHRAIN: Premier League': 67}
+  mando: sw 2011-05-24 Al-Hala 1-0 Al-Najma de Manama | pacote 201011-0013 2011-02-02 Al-Najma de Manama 1-1 Al-Hala
+  placar: 201011-0018 2011-02-13 Al-Hala pacote 1-1  | sw 2011-02-18 0-3 Al-Hidd
+  sem jogo no pacote: 2011-02-13 Al-Hala 1-1 Al-Hidd [BAHRAIN: Premier League Round 6]
+  sem jogo no pacote: 2011-02-10 Al-Ahli de Manama 1-2 Al-Riffa [BAHRAIN: Premier League Round 6]
+  mando: sw 2011-02-06 Al-Hala 2-2 Al-Riffa | pacote 201011-0010 2011-01-28 Al-Riffa 2-0 Al-Hala
+  sem jogo no pacote: 2011-02-02 Al-Najma de Manama 1-1 Al-Hala [BAHRAIN: Premier League Round 5]
+  placar: 201011-0006 2010-10-24 Al-Ahli de Manama pacote 1-1  | sw 2011-01-31 3-0 Al-Hala
+  sem jogo no pacote: 2011-01-28 Al-Riffa 2-0 Al-Hala [BAHRAIN: Premier League Round 1]
+  sem jogo no pacote: 2010-10-31 Al-Hala 1-1 Al-Ahli de Manama [BAHRAIN: Premier League Round 4]
+  sem jogo no pacote: 2010-10-29 Al-Hala 0-2 Al-Ahli de Manama [BAHRAIN: Premier League Round 4]
+  sem jogo no pacote: 2010-10-25 Al-Najma de Manama 0-0 Al-Ahli de Manama [BAHRAIN: Premier League Round 3]
+  mando: sw 2010-10-24 Al-Muharraq 5-1 Al-Hala | pacote 201011-0003 2010-10-19 Al-Hala 1-1 Al-Muharraq
+  sem jogo no pacote: 2010-10-24 Al-Ahli de Manama 1-1 Al-Hala [BAHRAIN: Premier League Round 3]
+  sem jogo no pacote: 2010-10-19 Al-Hala 1-1 Al-Muharraq [BAHRAIN: Premier League Round 2]
+  sem jogo no pacote: 2010-10-19 Al-Ahli de Manama 1-1 Al-Ahli de Manama [BAHRAIN: Premier League Round 2]
+  sem jogo no pacote: 2010-10-16 Al-Hala 0-2 Busaiteen [BAHRAIN: Premier League Round 1]
+  sem jogo no pacote: 2010-10-15 Al-Muharraq 0-3 Al-Ahli de Manama [BAHRAIN: Premier League Round 1]
+2011/12 sw 90 pacote 90 {'sem jogo no pacote': 2, 'igual': 84, 'placar diferente': 1, 'mando invertido (placar igual)': 2, 'mando invertido e placar diferente': 1} {'BAHRAIN: Premier League - Relegation': 2, 'BAHRAIN: Premier League': 88}
+  sem jogo no pacote: 2012-06-04 Malkiya 4-1 Al-Ahli de Manama [BAHRAIN: Premier League - Relegation Final]
+  sem jogo no pacote: 2012-05-31 Al-Ahli de Manama 2-0 Malkiya [BAHRAIN: Premier League - Relegation Final]
+  placar: 201112-0037 2011-12-03 Al-Najma de Manama pacote 1-0  | sw 2012-02-13 0-0 Bahrain Club
+  mando: sw 2012-02-13 Al-Riffa 2-1 Al-Muharraq | pacote 201112-0029 2012-02-13 Al-Muharraq 1-2 Al-Riffa
+  mando: sw 2012-02-13 Busaiteen 0-0 East Riffa | pacote 201112-0076 2012-02-13 East Riffa 0-0 Busaiteen
+  mando: sw 2011-12-03 Al-Najma de Manama 1-0 Bahrain Club | pacote 201112-0046  Bahrain Club 2-0 Al-Najma de Manama
+2012/13 sw 92 pacote 90 {'sem jogo no pacote': 2, 'igual': 86, 'mando invertido (placar igual)': 2, 'data diferente': 1, 'placar diferente': 1} {'BAHRAIN: Premier League - Relegation': 2, 'BAHRAIN: Premier League': 90}
+  sem jogo no pacote: 2013-06-07 East Riffa 1-1 Malkiya [BAHRAIN: Premier League - Relegation Final]
+  sem jogo no pacote: 2013-06-03 Malkiya 1-0 East Riffa [BAHRAIN: Premier League - Relegation Final]
+  mando: sw 2013-02-16 Al-Muharraq 5-1 Al-Shabab de Manama | pacote 201213-0049 2013-02-16 Al-Shabab de Manama 1-5 Al-Muharraq
+  mando: sw 2013-02-15 Malkiya 1-3 Al-Riffa | pacote 201213-0047 2013-02-15 Al-Riffa 3-1 Malkiya
+  data: 201213-0012 pacote 2012-10-18 sw 2012-10-30 Bahrain Club 1-6 Manama Club
+  placar: 201213-0019 2012-10-24 Al-Riffa pacote 3-0  | sw 2012-10-24 3-1 Bahrain Club
+2013/14 sw 90 pacote 90 {'igual': 90} {'BAHRAIN: Premier League': 90}
+2014/15 sw 90 pacote 90 {'igual': 89, 'mando invertido (placar igual)': 1} {'BAHRAIN: Premier League': 90}
+  mando: sw 2015-02-07 Al-Hala 0-0 Busaiteen | pacote 201415-0049 2015-02-07 Busaiteen 0-0 Al-Hala
+2015/16 sw 90 pacote 90 {'igual': 87, 'mando invertido (placar igual)': 2, 'data diferente': 1} {'BAHRAIN: Premier League': 90}
+  mando: sw 2016-04-23 Al-Ahli de Manama 0-0 Manama Club | pacote 201516-0078 2016-04-23 Manama Club 0-0 Al-Ahli de Manama
+  data: 201516-0067 pacote 2016-04-10 sw 2016-04-09 Malkiya 0-0 Al-Ahli de Manama
+  mando: sw 2015-10-27 East Riffa 0-1 Al-Riffa | pacote 201516-0004 2015-10-27 Al-Riffa 1-0 East Riffa
+2016/17 sw 90 pacote 90 {'igual': 82, 'mando invertido (placar igual)': 8} {'BAHRAIN: Premier League': 90}
+  mando: sw 2016-10-01 Al-Ahli de Manama 1-2 Al-Muharraq | pacote 201617-0019 2016-10-01 Al-Muharraq 2-1 Al-Ahli de Manama
+  mando: sw 2016-10-01 East Riffa 0-1 Al-Najma de Manama | pacote 201617-0017 2016-10-01 Al-Najma de Manama 1-0 East Riffa
+  mando: sw 2016-10-01 Manama Club 2-0 Bahrain Club | pacote 201617-0018 2016-10-01 Bahrain Club 0-2 Manama Club
+  mando: sw 2016-09-09 Al-Najma de Manama 0-0 Al-Riffa | pacote 201617-0005 2016-09-09 Al-Riffa 0-0 Al-Najma de Manama
+  mando: sw 2016-09-09 Al-Hala 2-2 East Riffa | pacote 201617-0004 2016-09-09 East Riffa 2-2 Al-Hala
+  mando: sw 2016-09-09 Bahrain Club 0-0 Al-Ahli de Manama | pacote 201617-0003 2016-09-09 Al-Ahli de Manama 0-0 Bahrain Club
+  mando: sw 2016-09-08 Al-Muharraq 1-1 Manama Club | pacote 201617-0002 2016-09-08 Manama Club 1-1 Al-Muharraq
+  mando: sw 2016-09-08 Malkiya 1-1 Al-Hidd | pacote 201617-0001 2016-09-08 Al-Hidd 1-1 Malkiya
+2017/18 sw 92 pacote 90 {'sem jogo no pacote': 2, 'igual': 88, 'mando invertido (placar igual)': 2} {'BAHRAIN: Premier League - Relegation': 2, 'BAHRAIN: Premier League': 90}
+  sem jogo no pacote: 2018-05-13 Busaiteen 0-2 East Riffa [BAHRAIN: Premier League - Relegation Final]
+  sem jogo no pacote: 2018-05-09 East Riffa 1-2 Busaiteen [BAHRAIN: Premier League - Relegation Final]
+  mando: sw 2018-01-19 Manama Club 1-1 East Riffa | pacote 201718-0052 2018-01-19 East Riffa 1-1 Manama Club
+  mando: sw 2017-09-21 East Riffa 0-1 Al-Najma de Manama | pacote 201718-0015 2017-09-21 Al-Najma de Manama 1-0 East Riffa
+2018/19 sw 92 pacote 90 {'sem jogo no pacote': 2, 'igual': 89, 'data diferente': 1} {'BAHRAIN: Premier League - Relegation': 2, 'BAHRAIN: Premier League': 90}
+  sem jogo no pacote: 2019-05-07 Sitra 1-1 Al-Hala [BAHRAIN: Premier League - Relegation Final]
+  sem jogo no pacote: 2019-05-02 Al-Hala 3-1 Sitra [BAHRAIN: Premier League - Relegation Final]
+  data: 201819-0063 pacote 2019-03-02 sw 2019-03-03 Al-Shabab de Manama 0-2 Al-Muharraq
+2019/20 sw 92 pacote 90 {'sem jogo no pacote': 2, 'igual': 90} {'BAHRAIN: Premier League - Relegation': 2, 'BAHRAIN: Premier League': 90}
+  sem jogo no pacote: 2020-10-26 Bahrain Club 1-0 Busaiteen [BAHRAIN: Premier League - Relegation Final]
+  sem jogo no pacote: 2020-10-22 Busaiteen 4-1 Bahrain Club [BAHRAIN: Premier League - Relegation Final]
+2020/21 sw 92 pacote 90 {'sem jogo no pacote': 2, 'igual': 68, 'mando invertido (placar igual)': 22} {'BAHRAIN: Premier League - Relegation': 2, 'BAHRAIN: Premier League': 90}
+  sem jogo no pacote: 2021-05-26 Al-Ittifaq de Maqaba 0-2 Al-Najma de Manama [BAHRAIN: Premier League - Relegation Final]
+  sem jogo no pacote: 2021-05-22 Al-Najma de Manama 1-0 Al-Ittifaq de Maqaba [BAHRAIN: Premier League - Relegation Final]
+  mando: sw 2021-05-08 Al-Hidd 3-2 Busaiteen | pacote 202021-0089 2021-05-08 Busaiteen 2-3 Al-Hidd
+  mando: sw 2021-05-08 Al-Riffa 2-1 Malkiya | pacote 202021-0088 2021-05-08 Malkiya 1-2 Al-Riffa
+  mando: sw 2021-05-07 Al-Muharraq 3-1 Manama Club | pacote 202021-0086 2021-05-07 Manama Club 1-3 Al-Muharraq
+  mando: sw 2021-05-01 Al-Ahli de Manama 2-2 Al-Riffa | pacote 202021-0085 2021-05-01 Al-Riffa 2-2 Al-Ahli de Manama
+  mando: sw 2021-05-01 Al-Muharraq 1-1 Malkiya | pacote 202021-0084 2021-05-01 Malkiya 1-1 Al-Muharraq
+  mando: sw 2021-04-30 Budaiya 1-1 Busaiteen | pacote 202021-0082 2021-04-30 Busaiteen 1-1 Budaiya
+  mando: sw 2021-04-30 Al-Hidd 4-1 Al-Najma de Manama | pacote 202021-0081 2021-04-30 Al-Najma de Manama 1-4 Al-Hidd
+  mando: sw 2021-04-23 Manama Club 0-0 Budaiya | pacote 202021-0076 2021-04-23 Budaiya 0-0 Manama Club
+  mando: sw 2021-04-17 East Riffa 2-0 Al-Ahli de Manama | pacote 202021-0074 2021-04-17 Al-Ahli de Manama 0-2 East Riffa
+  mando: sw 2021-04-16 Budaiya 1-1 Al-Najma de Manama | pacote 202021-0072 2021-04-16 Al-Najma de Manama 1-1 Budaiya
+  mando: sw 2021-04-16 Busaiteen 1-1 Al-Riffa | pacote 202021-0071 2021-04-16 Al-Riffa 1-1 Busaiteen
+  mando: sw 2021-04-16 Manama Club 1-0 Malkiya | pacote 202021-0073 2021-04-16 Malkiya 0-1 Manama Club
+  mando: sw 2021-04-10 Busaiteen 1-1 Al-Muharraq | pacote 202021-0070 2021-04-10 Al-Muharraq 1-1 Busaiteen
+  mando: sw 2021-04-09 Al-Najma de Manama 0-2 Al-Riffa | pacote 202021-0067 2021-04-09 Al-Riffa 2-0 Al-Najma de Manama
+  mando: sw 2021-04-09 Malkiya 0-0 Budaiya | pacote 202021-0066 2021-04-09 Budaiya 0-0 Malkiya
+  mando: sw 2021-04-04 Manama Club 1-0 Al-Hidd | pacote 202021-0065 2021-04-04 Al-Hidd 0-1 Manama Club
+  mando: sw 2021-04-03 Al-Najma de Manama 2-2 Al-Muharraq | pacote 202021-0063 2021-04-03 Al-Muharraq 2-2 Al-Najma de Manama
+  mando: sw 2021-04-03 Malkiya 0-0 Al-Ahli de Manama | pacote 202021-0062 2021-04-03 Al-Ahli de Manama 0-0 Malkiya
+  mando: sw 2021-04-03 Budaiya 0-2 Al-Riffa | pacote 202021-0061 2021-04-03 Al-Riffa 2-0 Budaiya
+  mando: sw 2021-02-20 Al-Hidd 3-0 Budaiya | pacote 202021-0049 2021-02-20 Budaiya 0-3 Al-Hidd
+  mando: sw 2021-02-19 Al-Ahli de Manama 1-0 Busaiteen | pacote 202021-0046 2021-02-19 Busaiteen 0-1 Al-Ahli de Manama
+  mando: sw 2021-02-19 Al-Riffa 2-1 Manama Club | pacote 202021-0047 2021-02-19 Manama Club 1-2 Al-Riffa
+2021/22 sw 96 pacote 90 {'placar diferente': 2, 'sem jogo no pacote': 6, 'igual': 81, 'mando invertido (placar igual)': 7} {'BAHRAIN: Premier League - Relegation': 6, 'BAHRAIN: Premier League': 90}
+  placar: 202122-0078 2022-04-15 Budaiya pacote 3-2  | sw 2022-05-16 1-2 Al-Hidd
+  sem jogo no pacote: 2022-05-16 Sitra 1-0 Malkiya [BAHRAIN: Premier League - Relegation Round 3]
+  sem jogo no pacote: 2022-05-10 Malkiya 1-3 Al-Hidd [BAHRAIN: Premier League - Relegation Round 2]
+  sem jogo no pacote: 2022-05-10 Sitra 1-1 Budaiya [BAHRAIN: Premier League - Relegation Round 2]
+  sem jogo no pacote: 2022-05-06 Budaiya 3-2 Malkiya [BAHRAIN: Premier League - Relegation Round 1]
+  sem jogo no pacote: 2022-05-06 Al-Hidd 1-1 Sitra [BAHRAIN: Premier League - Relegation Round 1]
+  mando: sw 2022-04-21 Al-Ahli de Manama 1-1 Al-Hala | pacote 202122-0081 2022-04-21 Al-Hala 1-1 Al-Ahli de Manama
+  mando: sw 2022-04-21 Budaiya 3-2 Al-Muharraq | pacote 202122-0082 2022-04-21 Al-Muharraq 2-3 Budaiya
+  placar: 202122-0020 2021-11-01 Al-Hidd pacote 1-0  | sw 2022-04-15 2-3 Budaiya
+  mando: sw 2022-04-15 Al-Riffa 2-2 East Riffa | pacote 202122-0077 2022-04-15 East Riffa 2-2 Al-Riffa
+  mando: sw 2022-03-14 Al-Muharraq 1-0 Al-Ahli de Manama | pacote 202122-0068 2022-03-14 Al-Ahli de Manama 0-1 Al-Muharraq
+  mando: sw 2022-02-25 Budaiya 2-0 East Riffa | pacote 202122-0062 2022-02-25 East Riffa 0-2 Budaiya
+  mando: sw 2022-02-14 East Riffa 3-1 Al-Najma de Manama | pacote 202122-0054 2022-02-14 Al-Najma de Manama 1-3 East Riffa
+  mando: sw 2022-01-21 East Riffa 2-0 Al-Hidd | pacote 202122-0048 2022-01-21 Al-Hidd 0-2 East Riffa
+  sem jogo no pacote: 2021-11-01 Al-Hidd 1-0 Budaiya [BAHRAIN: Premier League Round 5]
+2022/23 sw 105 pacote 132 {'sem jogo no pacote': 6, 'placar diferente': 1, 'igual': 93, 'mando invertido e placar diferente': 1, 'data diferente': 2, 'mando invertido (placar igual)': 2} {'BAHRAIN: Premier League - Relegation': 6, 'BAHRAIN: Premier League': 99}
+  sem jogo no pacote: 2023-05-30 Al-Hala 1-0 Al-Ittifaq de Maqaba [BAHRAIN: Premier League - Relegation ]
+  sem jogo no pacote: 2023-05-30 East Riffa 1-1 A'Ali [BAHRAIN: Premier League - Relegation ]
+  sem jogo no pacote: 2023-05-26 A'Ali 1-1 Al-Hala [BAHRAIN: Premier League - Relegation ]
+  sem jogo no pacote: 2023-05-26 Al-Ittifaq de Maqaba 0-2 East Riffa [BAHRAIN: Premier League - Relegation ]
+  sem jogo no pacote: 2023-05-22 A'Ali 2-3 Al-Ittifaq de Maqaba [BAHRAIN: Premier League - Relegation ]
+  placar: 202223-0131 2023-05-18 East Riffa pacote 3-1  | sw 2023-05-22 1-1 Al-Hala
+  mando: sw 2023-05-18 East Riffa 3-1 Al-Hala | pacote 202223-0050 2022-12-26 Al-Hala 0-0 East Riffa
+  data: 202223-0121 pacote 2023-05-03 sw 2023-05-04 Budaiya 0-6 Al-Khaldiya
+  data: 202223-0125 pacote 2023-05-04 sw 2023-05-03 Al-Riffa 4-1 Al-Hala
+  mando: sw 2023-04-27 Al-Shabab de Manama 0-0 Al-Ahli de Manama | pacote 202223-0119 2023-04-27 Al-Ahli de Manama 0-0 Al-Shabab de Manama
+  mando: sw 2023-04-19 Al-Muharraq 0-0 Bahrain Club | pacote 202223-0113 2023-04-19 Bahrain Club 0-0 Al-Muharraq
+  sem jogo no pacote: 2022-12-26 Al-Hala 0-0 East Riffa [BAHRAIN: Premier League Round 9]
+2023/24 sw 105 pacote 132 {'sem jogo no pacote': 5, 'mando invertido e placar diferente': 2, 'igual': 98} {'BAHRAIN: Premier League - Relegation': 6, 'BAHRAIN: Premier League': 99}
+  sem jogo no pacote: 2024-05-31 Al-Hidd 1-3 Malkiya [BAHRAIN: Premier League - Relegation Round 3]
+  sem jogo no pacote: 2024-05-31 Al-Ittihad de Manama 0-2 East Riffa [BAHRAIN: Premier League - Relegation Round 3]
+  mando: sw 2024-05-27 East Riffa 2-1 Al-Hidd | pacote 202324-0091 2024-04-15 Al-Hidd 1-1 East Riffa
+  sem jogo no pacote: 2024-05-27 Malkiya 3-1 Al-Ittihad de Manama [BAHRAIN: Premier League - Relegation Round 2]
+  sem jogo no pacote: 2024-05-23 Al-Hidd 2-1 Al-Ittihad de Manama [BAHRAIN: Premier League - Relegation Round 1]
+  sem jogo no pacote: 2024-05-23 East Riffa 2-2 Malkiya [BAHRAIN: Premier League - Relegation Round 1]
+  mando: sw 2024-04-15 Al-Hidd 1-1 East Riffa | pacote 202324-0026 2023-10-29 East Riffa 1-3 Al-Hidd
+2024/25 sw 104 pacote 132 {'sem jogo no pacote': 5, 'mando invertido e placar diferente': 2, 'igual': 97} {'BAHRAIN: Premier League - Relegation': 6, 'BAHRAIN: Premier League': 98}
+  sem jogo no pacote: 2025-06-09 Al-Hala 1-2 A'Ali [BAHRAIN: Premier League - Relegation Round 3]
+  sem jogo no pacote: 2025-06-09 Bahrain Club 2-1 Isa Town [BAHRAIN: Premier League - Relegation Round 3]
+  mando: sw 2025-06-04 A'Ali 0-1 Bahrain Club | pacote 202425-0098 2025-05-01 Bahrain Club 1-1 A'Ali
+  sem jogo no pacote: 2025-06-04 Isa Town 1-4 Al-Hala [BAHRAIN: Premier League - Relegation Round 2]
+  sem jogo no pacote: 2025-05-31 A'Ali 0-0 Isa Town [BAHRAIN: Premier League - Relegation Round 1]
+  sem jogo no pacote: 2025-05-31 Bahrain Club 1-1 Al-Hala [BAHRAIN: Premier League - Relegation Round 1]
+  mando: sw 2025-05-01 Bahrain Club 1-1 A'Ali | pacote 202425-0029 2024-12-07 A'Ali 0-2 Bahrain Club
+TOTAL {'igual': 1741, 'placar diferente': 9, 'data diferente': 12, 'mando invertido e placar diferente': 10, 'sem jogo no pacote': 48, 'mando invertido (placar igual)': 59}

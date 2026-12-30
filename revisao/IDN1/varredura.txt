@@ -1,0 +1,130 @@
+idn-1	1982/83	fase sem jogos	Liga
+idn-1	1982/83	na classificação sem jogar	Angkasa, Arseto, Bintang Timur, Indonesia Muda, Jayakarta, Makassar Utama, Mataram Putra, Mercu Buana, Mitra Kukar, Pardedetex, Sari Bumi Raya, Tunas Inti, UMS 80, Warna Agung, Yanita Utama
+idn-1	1983/84	fase sem jogos	Primeira fase
+idn-1	1983/84	fase sem jogos	Segunda fase
+idn-1	1983/84	na classificação sem jogar	Angkasa, Arseto, Bima Kencana, Cahaya Kita, Caprina, Indonesia Muda, Makassar Utama, Mataram Putra, Mitra Kukar, Pardedetex, Sari Bumi Raya, Semen Padang, Tempo Utama, Warna Agung
+idn-1	1984	fase sem jogos	Liga
+idn-1	1984	na classificação sem jogar	Arseto, Bali Yudha, Indonesia Muda, Makassar Utama, Mataram Putra, Mercu Buana, Mitra Kukar, Semen Padang, Tunas Inti, UMS 80, Warna Agung, Yanita Utama
+idn-1	1985	fase sem jogos	Liga
+idn-1	1985	na classificação sem jogar	Arseto, Krama Yudha Tiga Berlian, Makassar Utama, Mataram Putra, Mitra Kukar, Semen Padang, Tunas Inti, Warna Agung
+idn-1	1986/87	fase sem jogos	Liga
+idn-1	1986/87	na classificação sem jogar	Arseto, Krama Yudha Tiga Berlian, Makassar Utama, Mataram Putra, Mitra Kukar, Pelita Jaya, Semen Padang, Tunas Inti, Warna Agung
+idn-1	1986/87	V+E+D != jogos	Mitra Kukar 16 = 6+7+4
+idn-1	1986/87	V+E+D != jogos	Tunas Inti 16 = 1+4+12
+idn-1	1987/88	fase sem jogos	Liga
+idn-1	1987/88	na classificação sem jogar	Arema, Arseto, Bandung Raya, Krama Yudha Tiga Berlian, Lampung Putra, Makassar Utama, Mataram Putra, Medan Jaya, Mitra Kukar, Palu Putra, Pelita Jaya, Pusri, Semen Padang, Warna Agung
+idn-1	1988/89	fase sem jogos	Liga
+idn-1	1988/89	na classificação sem jogar	Arema, Arseto, BPD Jateng, Bandung Raya, Barito Putera, Bontang, Gresik United, Krama Yudha Tiga Berlian, Lampung Putra, Makassar Utama, Mataram Putra, Medan Jaya, Mitra Kukar, Palu Putra, Pelita Jaya, Pusri, Semen Padang, Warna Agung
+idn-1	1990	fase sem jogos	Liga
+idn-1	1990	na classificação sem jogar	Arema, Arseto, BPD Jateng, Bandung Raya, Barito Putera, Bontang, Gresik United, Krama Yudha Tiga Berlian, Lampung Putra, Makassar Utama, Mataram Putra, Medan Jaya, Mitra Kukar, Palu Putra, Pelita Jaya, Pusri, Semen Padang, Warna Agung
+idn-1	1990/92	mesmo mando repetido na fase	Liga: BPD Jateng x Mataram Putra (2x)
+idn-1	1990/92	mesmo mando repetido na fase	Liga: Gajah Mungkur Muria Tama x Arseto (2x)
+idn-1	1990/92	mesmo mando repetido na fase	Liga: Bontang x Gresik United (2x)
+idn-1	1990/92	mesmo mando repetido na fase	Liga: Bentoel Galatama x Gresik United (2x)
+idn-1	1990/92	mesmo mando repetido na fase	Liga: Deltras x Mitra Kukar (2x)
+idn-1	1990/92	clube 2 jogos no mesmo dia	Barito Putera em 1991-02-24 (2)
+idn-1	1992/93	fase sem jogos	Liga
+idn-1	1992/93	na classificação sem jogar	Aceh Putra, Arema, Arseto, Assyabaab, BPD Jateng, Bandung Raya, Barito Putera, Bontang, Deltras, Gresik United, Mataram Putra, Medan Jaya, Mitra Kukar, Pelita Jaya, Putra Samarinda, Semen Padang, Warna Agung
+idn-1	1993/94	fase sem jogos	Primeira fase
+idn-1	1993/94	na classificação sem jogar	Aceh Putra, Arema, Arseto, Assyabaab, BPD Jateng, Bandung Raya, Barito Putera, Gresik United, Mataram Putra, Mitra Kukar, Putra Samarinda, Semen Padang, Warna Agung
+idn-1	1993/94	pontos != V*pv+E+ajuste	Pelita Jaya: 19*2+10+ = 48, pontos 50
+idn-1	1993/94	pontos != V*pv+E+ajuste	Deltras: 12*2+13+ = 37, pontos 38
+idn-1	1993/94	pontos fora de ordem	3º Bontang 38 < 4º Medan Jaya 48
+idn-1	1993/94	pontos fora de ordem	6º Assyabaab 32 < 7º Arseto 36
+idn-1	1993/94	pontos fora de ordem	8º Mitra Kukar 27 < 9º Mataram Putra 32
+idn-1	1993/94	pontos fora de ordem	10º Barito Putera 27 < 11º BPD Jateng 28
+idn-1	1994/95	mesmo mando repetido na fase	Primeira fase: Persib Bandung x Bandung Raya (2x)
+idn-1	1994/95	pontos fora de ordem	4º Barito Putera 61 < 5º Bandung Raya 71
+idn-1	1994/95	pontos fora de ordem	6º Assyabaab 61 < 7º Pelita Jaya 78
+idn-1	1994/95	pontos fora de ordem	16º Persita Tangerang 45 < 17º Persebaya Surabaya 46
+idn-1	1994/95	pontos fora de ordem	18º PSMS Medan 41 < 19º PSM Makassar 43
+idn-1	1994/95	pontos fora de ordem	24º Persiku Kudus 37 < 25º PSIS Semarang 39
+idn-1	1995/96	fase sem jogos	Primeira fase
+idn-1	1995/96	na classificação sem jogar	Arema, Arseto, Assyabaab, BPD Jateng, Barito Putera, Gresik United, Medan Jaya, PSDS Deli Serdang, PSIS Semarang, PSMS Medan, Persebaya Surabaya, Persegres Gresik, Persema Malang, Persiba Balikpapan, Persija Jakarta, Persijatim, Persiraja Banda Aceh, Persma Manado, Semen Padang
+idn-1	1995/96	pontos fora de ordem	3º Persipura Jayapura 55 < 4º Mitra Kukar 61
+idn-1	1995/96	pontos fora de ordem	6º Persikab Bandung 49 < 7º Pelita Jaya 58
+idn-1	1995/96	pontos fora de ordem	8º Persib Bandung 53 < 9º Bontang 55
+idn-1	1995/96	pontos fora de ordem	12º Mataram Putra 45 < 13º Persebaya Surabaya 47
+idn-1	1995/96	pontos fora de ordem	14º Persiraja Banda Aceh 43 < 15º Gresik United 45
+idn-1	1995/96	pontos fora de ordem	16º PSDS Deli Serdang 34 < 17º Assyabaab 40
+idn-1	1995/96	pontos fora de ordem	18º Semen Padang 32 < 19º PSIS Semarang 37
+idn-1	1995/96	pontos fora de ordem	20º Medan Jaya 32 < 21º Persma Manado 37
+idn-1	1995/96	pontos fora de ordem	22º PSMS Medan 28 < 23º Arema 35
+idn-1	1995/96	pontos fora de ordem	24º Persijatim 27 < 25º Persema Malang 31
+idn-1	1995/96	pontos fora de ordem	26º Arseto 24 < 27º Persiba Balikpapan 29
+idn-1	1995/96	pontos fora de ordem	28º Persija Jakarta 23 < 29º Barito Putera 29
+idn-1	1996/97	fase sem jogos	Primeira fase
+idn-1	1996/97	na classificação sem jogar	Arseto, Assyabaab, Bontang, Gresik United, Mataram Putra, Medan Jaya, PSB Bogor, PSBL Bandar Lampung, PSDS Deli Serdang, PSIS Semarang, PSMS Medan, PSP Padang, Persedikab Kediri, Persema Malang, Persiba Balikpapan, Persija Jakarta, Persijatim, Persikab Bandung, Persita Tangerang, Putra Samarinda, Semen Padang
+idn-1	1996/97	pontos fora de ordem	2º Bandung Raya 42 < 3º PSM Makassar 52
+idn-1	1996/97	pontos fora de ordem	4º Mitra Kukar 38 < 5º Pelita Jaya 39
+idn-1	1996/97	pontos fora de ordem	8º Persiraja Banda Aceh 35 < 9º Persma Manado 38
+idn-1	1996/97	pontos fora de ordem	10º Barito Putera 30 < 11º Persipura Jayapura 35
+idn-1	1996/97	pontos fora de ordem	11º Persipura Jayapura 35 < 12º Deltras 38
+idn-1	1996/97	pontos fora de ordem	15º PSP Padang 29 < 16º Gresik United 32
+idn-1	1996/97	pontos fora de ordem	18º PSIS Semarang 26 < 19º Bontang 30
+idn-1	1996/97	pontos fora de ordem	25º PSDS Deli Serdang 22 < 26º Medan Jaya 25
+idn-1	1997/98	fase sem jogos	Primeira fase
+idn-1	1997/98	na classificação sem jogar	Arema, Arseto, Barito Putera, Bontang, Deltras, Gresik United, Medan Jaya, Mitra Kukar, PSB Bogor, PSBL Bandar Lampung, PSDS Deli Serdang, PSIM Yogyakarta, PSIS Semarang, PSM Makassar, PSMS Medan, PSP Padang, Pelita Jaya, Persebaya Surabaya, Persema Malang, Persib Bandung, Persiba Balikpapan, Persija Jakarta, Persikab Bandung, Persikabo Bogor, Persikota Tangerang, Persipura Jayapura, Persiraja Banda Aceh, Persita Tangerang, Persma Manado, Putra Samarinda, Semen Padang
+idn-1	1997/98	pontos fora de ordem	6º Persma Manado 24 < 7º Persikota Tangerang 27
+idn-1	1997/98	pontos fora de ordem	9º Deltras 23 < 10º Persita Tangerang 24
+idn-1	1997/98	pontos fora de ordem	18º Arema 18 < 19º PSB Bogor 19
+idn-1	1997/98	pontos fora de ordem	21º Persikabo Bogor 17 < 22º Bontang 18
+idn-1	1998/99	clube 2 jogos no mesmo dia	PSM Makassar em 1998-11-29 (2)
+idn-1	1998/99	pontos fora de ordem	4º Persija Jakarta 23 < 5º Semen Padang 24
+idn-1	1998/99	pontos fora de ordem	5º Semen Padang 24 < 6º Pelita Jaya 25
+idn-1	1998/99	pontos fora de ordem	7º Bontang 21 < 8º Persikota Tangerang 22
+idn-1	1998/99	pontos fora de ordem	10º Gresik United 14 < 11º PSDS Deli Serdang 16
+idn-1	1998/99	pontos fora de ordem	15º Barito Putera 10 < 16º Putra Samarinda 12
+idn-1	1998/99	pontos fora de ordem	20º PSBL Bandar Lampung 7 < 21º Persipura Jayapura 12
+idn-1	1998/99	pontos fora de ordem	25º Persita Tangerang 7 < 26º Persiba Balikpapan 12
+idn-1	1999/00	pontos fora de ordem	2º Bontang 49 < 3º Persija Jakarta 55
+idn-1	1999/00	pontos fora de ordem	4º Persikota Tangerang 50 < 5º Arema 51
+idn-1	1999/00	pontos fora de ordem	10º Persipura Jayapura 40 < 11º Semen Padang 44
+idn-1	1999/00	pontos fora de ordem	12º Persebaya Surabaya 35 < 13º Persiraja Banda Aceh 38
+idn-1	1999/00	pontos fora de ordem	18º PSBL Bandar Lampung 30 < 19º Gresik United 31
+idn-1	2001	pontos fora de ordem	2º PSM Makassar 60 < 3º PSMS Medan 61
+idn-1	2001	pontos fora de ordem	5º Persita Tangerang 46 < 6º Persib Bandung 50
+idn-1	2001	pontos fora de ordem	7º Barito Putera 43 < 8º Arema 46
+idn-1	2001	pontos fora de ordem	10º Bontang 38 < 11º PSPS Pekanbaru 40
+idn-1	2001	pontos fora de ordem	12º Gresik United 34 < 13º Semen Padang 36
+idn-1	2001	pontos fora de ordem	14º Persema Malang 33 < 15º Persijatim 34
+idn-1	2001	pontos fora de ordem	18º Deltras 27 < 19º PSDS Deli Serdang 29
+idn-1	2001	pontos fora de ordem	20º PSS Sleman 27 < 21º Persikab Bandung 29
+idn-1	2001	pontos fora de ordem	26º Persma Manado 20 < 27º Persikabo Bogor 21
+idn-1	2002	pontos fora de ordem	3º PSM Makassar 40 < 4º Semen Padang 50
+idn-1	2002	pontos fora de ordem	5º Persipura Jayapura 37 < 6º Persija Jakarta 40
+idn-1	2002	pontos fora de ordem	6º Persija Jakarta 40 < 7º Arema 41
+idn-1	2002	pontos fora de ordem	10º Deltras 32 < 11º Persikota Tangerang 34
+idn-1	2002	pontos fora de ordem	12º Bontang 30 < 13º Pelita Jaya 33
+idn-1	2002	pontos fora de ordem	14º PSS Sleman 30 < 15º Persib Bandung 32
+idn-1	2005	pontos fora de ordem	5º Persik Kediri 46 < 6º PSM Makassar 47
+idn-1	2005	pontos fora de ordem	14º PSS Sleman 34 < 15º Persela Lamongan 35
+idn-1	2005	pontos fora de ordem	16º Persita Tangerang 32 < 17º Persmin Minahasa 34
+idn-1	2005	pontos fora de ordem	18º Sriwijaya 32 < 19º Persegi 34
+idn-1	2006	pontos fora de ordem	2º PSIS Semarang 50 < 3º Persmin Minahasa 53
+idn-1	2006	pontos fora de ordem	4º Persekabpas Pasuruan 49 < 5º Arema 50
+idn-1	2006	pontos fora de ordem	12º Sriwijaya 34 < 13º Persema Malang 36
+idn-1	2006	pontos fora de ordem	14º Persikota Tangerang 34 < 15º Persipura Jayapura 35
+idn-1	2006	pontos fora de ordem	16º Persitara Jakarta Utara 34 < 17º Persiter Ternate 35
+idn-1	2006	pontos fora de ordem	18º Persijap Jepara 33 < 19º Bontang 35
+idn-1	2006	pontos fora de ordem	20º Persita Tangerang 32 < 21º Persibom Bolaang Mongondow 33
+idn-1	2006	pontos fora de ordem	22º Semen Padang 30 < 23º Deltras 32
+idn-1	2006	pontos fora de ordem	26º PSS Sleman 23 < 27º PSIM Yogyakarta 26
+idn-1	2007	pontos fora de ordem	2º PSMS Medan 62 < 3º Persipura Jayapura 71
+idn-1	2007	pontos fora de ordem	6º Persik Kediri 60 < 7º Persiwa Wamena 61
+idn-1	2007	pontos fora de ordem	10º Persib Bandung 54 < 11º Persiter Ternate 57
+idn-1	2007	pontos fora de ordem	12º Persela Lamongan 54 < 13º Persiba Balikpapan 55
+idn-1	2007	pontos fora de ordem	20º Persibom Bolaang Mongondow 46 < 21º Persikabo Bogor 48
+idn-1	2007	pontos fora de ordem	22º Persis Solo 43 < 23º PSS Sleman 46
+idn-1	2007	pontos fora de ordem	24º Persma Manado 41 < 25º Persema Malang 45
+idn-1	2007	pontos fora de ordem	26º Bontang 39 < 27º PSDS Deli Serdang 44
+idn-1	2007	pontos fora de ordem	30º Persikota Tangerang 30 < 31º Persekabpas Pasuruan 32
+idn-1	2007	pontos fora de ordem	32º Semen Padang 27 < 33º Perseman Manokwari 32
+idn-1	2007	pontos fora de ordem	34º Persiraja Banda Aceh 26 < 35º Persegi 29
+idn-1	2014	pontos fora de ordem	3º Pelita Jaya 43 < 4º Arema 57
+idn-1	2014	pontos fora de ordem	6º Mitra Kukar 42 < 7º Bhayangkara 48
+idn-1	2014	pontos fora de ordem	8º Persela Lamongan 29 < 9º Persija Jakarta 34
+idn-1	2014	pontos fora de ordem	12º Sriwijaya 23 < 13º PSM Makassar 25
+idn-1	2014	pontos fora de ordem	14º Barito Putera 22 < 15º Badak Lampung 23
+idn-1	2014	pontos fora de ordem	16º Persik Kediri 21 < 17º Persiram Raja Ampat 23
+idn-1	2023/24	pontos fora de ordem	2º Madura United 55 < 3º Borneo Samarinda 70

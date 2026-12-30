@@ -203,6 +203,26 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-268 (regra comum da ordem, 30/12):** clube isento de uma fase não perde por não tê-la jogado: entre os que chegaram à mesma fase, a ordem é pelos pontos da última fase de liga que todos jogaram (A), não pela campanha toda. Casos: AM 2002, MG 1999 e 2000, PA 2003, RN 2013, RS 1978, 2000, 2001 e 2002, SE 2002 (RC5-487).
 - **D-269 (Brasil, SC 2015, 30/12):** o Guarani de Palhoça é o 2º rebaixado de 2015 (caiu no campo, Wikipédia), com a nota de que ficou na 1ª divisão em 2016 pela desistência do Hermann Aichinger (A) (RC5-430).
 - **D-270 (Brasil, TO 2003, 30/12):** vale a classificação final da página (D-263 item 4), não a fase alcançada da BRTO1-004 (A).
+- **D-271 (inventário, regra geral, 30/12):** Linha "falta" com anos que já estão num pacote: partir a linha. Os anos já coletados viram parte (parte_de + slug do pacote + os anos na relação); a linha fica só com os anos que faltam. Um pacote pode servir várias linhas (ex.: nzl-2 com 8 ligas regionais), todas "temos" nos anos dele. Ids: INVU1-D1, INVS-D3, INVF-D1, INVA-D1, INVC-D3 (parte), INVO-D1.
+- **D-272 (inventário, nível, 30/12):** divisao = nível nacional também nas ~490 ligas estaduais e locais fora do Brasil (ARG, UFI/PAR, PER, ECU, BOL), como na UEFA e na CAF (decisão de 23/12); a ordem é gerada de novo. Id: INVS-D1.
+- **D-273 (inventário, marca, 30/12):** Coluna nova "marca" no ordem-de-importancia.csv: conjunto / sem fonte / em andamento / aguarda decisão; o agente de coleta pula a linha marcada e segue o lote (ex.: as 237 ligas locais argentinas e as 195 da UFI, KIFF Pro League, Regionalliga Nord 2026-27). Ids: INVR-D4, INVA-D4, INVS-D2.
+- **D-274 (inventário, copa da camada 3, 30/12):** A copa nacional da camada 3 é escolhida à mão por país: a copa nacional da federação, aberta à 1ª divisão (na dúvida, a que dá vaga continental), mesmo extinta; Peru e Bolívia sem copa (plano de 24/11); copa sem edição terminada não entra; as outras copas vão para a camada 6. Ids: INVR-D3, INVA-D2, INVC-D1, INVF-D2.
+- **D-275 (inventário, continentais, 30/12):** As continentais oficiais extintas vão para a camada 1, logo depois das ativas; as internacionais de zona (CECAFA, Golfo, Mitropa, Copa Latina, Aldao...) logo depois da 2ª divisão; as supercopas de dois países e torneios menores (Qatar-UAE, Liivimaa, Marianas) saem da camada 1 para a 6. Ids: INVR-D1, INVA-D3, INVU2-D2.
+- **D-276 (inventário, MUNDO, 30/12):** O MUNDO por importância (Mundial de Clubes, Intercontinental 1960-2004, Intercontinental da FIFA, Copa Rio...); um agente próprio "continentais e mundo" coleta o MUNDO e as camadas 1 de todas as confederações, quando o Guilherme mandar começar. Id: INVR-D2.
+- **D-277 (inventário, níveis, 30/12):** As 2ªs divisões feitas de ligas paralelas (Gales, Bósnia, Tchecoslováquia 1977-93, Botswana) vão para a camada 4; as 1ªs divisões de outra época (103) e o campeonato de Liechtenstein 1934-37 (como o Sarre) logo depois da camada 4. Ids: INVU2-D1, INVU2-D3, INVR-D3 (parte).
+- **D-278 (inventário, situação e pré-temporada, 30/12):** "intermitente" com fim num ano passa a "extinto" (280 linhas; não muda a ordem); a copa oficial da liga ou da federação, com clubes por direito, fica mesmo jogada na pré-temporada (a Euro Cup de Malta volta); regra no guia. Ids: INVU2-D4, INVU2-D5.
+- **D-279 (plano de coleta, 30/12):** Depois das fases 1 a 3 do plano, cada agente de coleta segue a ordem do inventário da sua confederação (o Brasil segue a seção 1.2 do plano); escrever no plano. Id: INVR-D5.
+- **D-280 (CONCACAF, glp-1 e mtq-1, 30/12):** A liga conjunta das Antilhas de 1996/97 (83 jogos) fica só na mtq-1; na glp-1 a edição fica só com o campeão da ilha. Id: INVC-D2.
+- **D-281 (inventário, ligas antigas de topo, 30/12):** Ligas que foram o topo do país antes do título nacional e hoje são só parte (Bahamas New Providence League 1954-1990; Ilhas Virgens Americanas St. Croix e St. Thomas) e o campeonato colonial de Cabo Verde (1952/53 a 1973/74) ganham linha própria na camada das 1ªs divisões de outra época. Ids: INVC-D3, INVF-D3.
+- **D-282 (inventário, OFC, 30/12):** As divisões de baixo da liga de Port Vila ficam como exceção (dão acesso ao van-2), escrita no guia e aplicada também a Honiara e Luganville; entram as 1ªs divisões de Niue (1985-2025) e Palau (2004-2016) na cauda da camada 2; Micronésia só com fonte. Ids: INVO-D2, INVO-D3.
+- **D-283 (inventário, Áustria, 30/12):** Regionalliga: duas linhas: a Mitte "extinto" de 1959 a 2025; a Nord e a Süd com a marca "em andamento". Id: INVU1-D2.
+- **D-284 (inventário, Argentina, 30/12):** O Trofeo de Campeones de la Superliga de 2019 vira parte do arg-trofeo-campeones ("temos"), sem mexer no pacote. Id: INVS-D4.
+- **D-285 (Ásia, tkm-1, 30/12):** 1997/98 vice Dagdan (time B do Köpetdag), pela tabela final de 28 rodadas do Sport-Express; só o 2º e o 3º trocam; nota "time B do Köpetdag"; Büzmeýin rebaixado. Id: TKM1-D1.
+- **D-286 (Ásia, sgp-1, 30/12):** 1987 vice Tampines Rovers (perdedor da final); 1988 vice Balestier Khalsa (Tampines rebaixado) e 1990 vice Jurong, pela tabela do GIFFA, com nota da fonte. Ids: SGP1-D1, SGP1-D2.
+- **D-287 (Ásia, vie-1, 30/12):** 1997 e os grupos de 1987: vale a tabela final impressa no PDF da VFF quando ela fecha por dentro (D-74); em 1998 fica a de hoje. Id: VIE1-D1.
+- **D-288 (Ásia, jor-1, 30/12):** Shabab Al-Ordon (desde 2002) e Al-Qadisiya (1980-2001) são um clube só, com o nome de hoje (D-29 a). Id: JOR1-D1.
+- **D-289 (Ásia, kuw-1, 30/12):** 1983/84 a 1993/94 fica a RSSSF (3 pontos por vitória; vice de 1992/93 Al-Salmiya) com a nota da divergência com a Wikipédia ar, até uma 3ª fonte. Id: KUW1-D1.
+- **D-290 (Ásia, idn-1, 30/12):** 2007: os 18 clubes que ficaram fora da ISL nova contam como rebaixados, com nota; 2004: sem a marca de rebaixado, com a nota da anulação pela PSSI (30/01/2005). Ids: IDN1-D1, IDN1-D2.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -4055,6 +4075,33 @@ achados RC5 do BR20 (BA 2022 e AM 2019 rebaixados; PR 1926 e SE 1999).
 | D-268 | regra comum da ordem | O clube isento da 1ª fase fica atrás de quem jogou a preliminar (campanha toda)? | A: não; vale a última fase de liga comum (**respondida 30/12**) |
 | D-269 | bra-sc-1 | 2015: o 2º rebaixado é o Guarani de Palhoça? | A: sim, com nota da permanência em 2016 (**respondida 30/12**) |
 | D-270 | bra-to-1 | 2003: 6º e 7º pela fase alcançada (BRTO1-004) ou pela página (D-263)? | A: pela página (**respondida 30/12**) |
+
+## Decisões novas (30/12/2026, inventário de competições e 1ª revisão da Ásia, lote 1)
+
+Todas respondidas em 30/12 pela recomendação. Provas: revisao/RC6/brutos/decisoes_INV*.md e decisoes_<PREFIXO>.md da Ásia.
+
+| D | Assunto | Resposta |
+|---|---|---|
+| D-271 | inventário, regra geral | Linha "falta" com anos que já estão num pacote: partir a linha. Os anos já coletados viram parte (parte_de + slug do pacote + os anos na relação); a linha fica ... |
+| D-272 | inventário, nível | divisao = nível nacional também nas ~490 ligas estaduais e locais fora do Brasil (ARG, UFI/PAR, PER, ECU, BOL), como na UEFA e na CAF (decisão de 23/12); a orde... |
+| D-273 | inventário, marca | Coluna nova "marca" no ordem-de-importancia.csv: conjunto / sem fonte / em andamento / aguarda decisão; o agente de coleta pula a linha marcada e segue o lote (... |
+| D-274 | inventário, copa da camada 3 | A copa nacional da camada 3 é escolhida à mão por país: a copa nacional da federação, aberta à 1ª divisão (na dúvida, a que dá vaga continental), mesmo extinta;... |
+| D-275 | inventário, continentais | As continentais oficiais extintas vão para a camada 1, logo depois das ativas; as internacionais de zona (CECAFA, Golfo, Mitropa, Copa Latina, Aldao...) logo de... |
+| D-276 | inventário, MUNDO | O MUNDO por importância (Mundial de Clubes, Intercontinental 1960-2004, Intercontinental da FIFA, Copa Rio...); um agente próprio "continentais e mundo" coleta ... |
+| D-277 | inventário, níveis | As 2ªs divisões feitas de ligas paralelas (Gales, Bósnia, Tchecoslováquia 1977-93, Botswana) vão para a camada 4; as 1ªs divisões de outra época (103) e o campe... |
+| D-278 | inventário, situação e pré-temporada | "intermitente" com fim num ano passa a "extinto" (280 linhas; não muda a ordem); a copa oficial da liga ou da federação, com clubes por direito, fica mesmo joga... |
+| D-279 | plano de coleta | Depois das fases 1 a 3 do plano, cada agente de coleta segue a ordem do inventário da sua confederação (o Brasil segue a seção 1.2 do plano); escrever no plano... |
+| D-280 | CONCACAF, glp-1 e mtq-1 | A liga conjunta das Antilhas de 1996/97 (83 jogos) fica só na mtq-1; na glp-1 a edição fica só com o campeão da ilha... |
+| D-281 | inventário, ligas antigas de topo | Ligas que foram o topo do país antes do título nacional e hoje são só parte (Bahamas New Providence League 1954-1990; Ilhas Virgens Americanas St. Croix e St. T... |
+| D-282 | inventário, OFC | As divisões de baixo da liga de Port Vila ficam como exceção (dão acesso ao van-2), escrita no guia e aplicada também a Honiara e Luganville; entram as 1ªs divi... |
+| D-283 | inventário, Áustria | Regionalliga: duas linhas: a Mitte "extinto" de 1959 a 2025; a Nord e a Süd com a marca "em andamento"... |
+| D-284 | inventário, Argentina | O Trofeo de Campeones de la Superliga de 2019 vira parte do arg-trofeo-campeones ("temos"), sem mexer no pacote... |
+| D-285 | Ásia, tkm-1 | 1997/98 vice Dagdan (time B do Köpetdag), pela tabela final de 28 rodadas do Sport-Express; só o 2º e o 3º trocam; nota "time B do Köpetdag"; Büzmeýin rebaixado... |
+| D-286 | Ásia, sgp-1 | 1987 vice Tampines Rovers (perdedor da final); 1988 vice Balestier Khalsa (Tampines rebaixado) e 1990 vice Jurong, pela tabela do GIFFA, com nota da fonte... |
+| D-287 | Ásia, vie-1 | 1997 e os grupos de 1987: vale a tabela final impressa no PDF da VFF quando ela fecha por dentro (D-74); em 1998 fica a de hoje... |
+| D-288 | Ásia, jor-1 | Shabab Al-Ordon (desde 2002) e Al-Qadisiya (1980-2001) são um clube só, com o nome de hoje (D-29 a)... |
+| D-289 | Ásia, kuw-1 | 1983/84 a 1993/94 fica a RSSSF (3 pontos por vitória; vice de 1992/93 Al-Salmiya) com a nota da divergência com a Wikipédia ar, até uma 3ª fonte... |
+| D-290 | Ásia, idn-1 | 2007: os 18 clubes que ficaram fora da ISL nova contam como rebaixados, com nota; 2004: sem a marca de rebaixado, com a nota da anulação pela PSSI (30/01/2005)... |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

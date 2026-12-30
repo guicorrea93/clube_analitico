@@ -689,3 +689,19 @@ Abertos por dono: Europa 141, Brasil 77, banco e painel 72, América do Sul 39, 
 
 `achados.csv` em 30/12 (7): 3423 achados, 372 abertos (28 altos, 129 médios, 215 baixos), 2561 corrigidos, 488 `nao-e-erro`, 2 `sem-prova`.
 Abertos por dono: europa 141, banco-painel 72, brasil 68, sulamerica 43, asia 22, africa 20, concacaf 6.
+
+## 40. Inventário de competições (revisão a fundo) e 1ª revisão da Ásia, lote 1 (30/12/2026)
+
+- **Inventário (INVU1, INVU2, INVS, INVF, INVA, INVC, INVO, INVR):** 211 achados, 193 abertos (68 altos), quem_corrige
+  "inventario". O que mais pesa: ~60 linhas "falta" com anos que já estão num pacote (duplicaria jogos), 13 pacotes sem slug na
+  linha, a ordem (continentais extintas na camada 8, MUNDO, ~490 estaduais e locais com divisao 1, a copa da camada 3). Parecer:
+  como lista serve; como base e ordem da coleta, ainda não. Roteiro: `revisao/RC6/brutos/brief-inv-30-12.md`.
+- **Ásia, 1ª revisão do lote 1 (posições 12 a 21):** irq, jor, vie, sgp, idn, cam, oma, kuw, bhr, tkm: 92 abertos (21 altos,
+  quase todos de rebaixamento: a repescagem e as notas "NB: relegated"/"no relegation" não são lidas no importar.py comum).
+  Relatórios `docs/revisao/<slug>.md`. Roteiro: `revisao/RC6/brutos/brief-as-1a-30-12.md`.
+- **Agente 1 (T16):** ca38f178 certo no ar; novo RC5-493 (baixo).
+- **Decisões:** D-271 a D-284 (inventário), D-285 a D-290 (Ásia), todas pela recomendação.
+- Recados: 30/12 ao inventário, à Ásia (2º), ao agente 1 (9º) e à CONCACAF (D-280).
+
+`achados.csv` em 30/12 (8): 3745 achados, 658 abertos (117 altos, 233 médios, 308 baixos), 2561 corrigidos, 524 `nao-e-erro`, 2 `sem-prova`.
+Abertos por dono: inventario 193, coleta-europa 141, coleta-asia 114, banco-painel 73, coleta-brasil 68, coleta-sulamerica 43, coleta-africa 20, coleta-concacaf 6.

@@ -1,0 +1,32 @@
+jogos do transfermarkt que não estão no pacote: 12
+   ('Naft Maysan', 'Newroz', 2, 1, '2025-09-20')
+   ('Al-Naft', 'Al-Talaba', 3, 0, '2025-09-25')
+   ('Al-Mosul', 'Diyala', 0, 3, '2025-10-05')
+   ('Amanat Baghdad', 'Erbil', 3, 0, '2026-01-31')
+   ('Al-Najaf', 'Al-Qasim', 3, 0, '2026-02-05')
+   ('Erbil', 'Diyala', 2, 0, '2026-03-22')
+   ('Amanat Baghdad', 'Zakho', 3, 0, '2026-04-03')
+   ('Al-Kahrabaa', 'Naft Maysan', 1, 3, '2026-04-17')
+   ('Al-Kahrabaa', 'Al-Najaf', 3, 0, '2026-05-02')
+   ('Erbil', 'Al-Kahrabaa', 2, 2, '2026-05-05')
+   ('Al-Mosul', 'Al-Qasim', 3, 0, '2026-06-01')
+   ('Al-Kahrabaa', 'Al-Karma', 0, 3, '2026-06-02')
+tabela: pacote 7 de 20
+pacote + os do transfermarkt: 13 de 20
+   ainda diferente Al-Shorta [38, 25, 7, 6, 71, 29] [38, 25, 7, 6, 70, 30]
+   ainda diferente Erbil [38, 23, 10, 5, 59, 32] [40, 24, 11, 5, 63, 34]
+   ainda diferente Newroz [38, 16, 6, 16, 48, 47] [39, 16, 6, 17, 49, 49]
+   ainda diferente Al-Naft [38, 11, 15, 12, 33, 34] [38, 11, 14, 13, 32, 34]
+   ainda diferente Diyala [38, 13, 9, 16, 39, 46] [39, 13, 9, 17, 39, 48]
+   ainda diferente Naft Maysan [38, 11, 9, 18, 46, 58] [39, 12, 10, 17, 50, 58]
+   ainda diferente Al-Kahrabaa [38, 12, 5, 21, 47, 56] [39, 12, 6, 21, 49, 58]
+== só os 9 "DA" do ogol, com o placar do transfermarkt: 9 jogos; 17 de 20
+   ainda diferente Al-Shorta [38, 25, 7, 6, 71, 29] [38, 25, 7, 6, 70, 30]
+   ainda diferente Al-Naft [38, 11, 15, 12, 33, 34] [38, 11, 14, 13, 32, 34]
+   ainda diferente Naft Maysan [38, 11, 9, 18, 46, 58] [38, 11, 10, 17, 48, 57]
+== mando e placar do pacote x transfermarkt (mesmo par e mesma data, ou o par em até 3 dias)
+  MANDO: pacote 2025-09-20 Newroz 1-2 Naft Maysan | transfermarkt 2025-09-20 Naft Maysan 2-1 Newroz
+  PLACAR: pacote 2025-12-23 Al-Kahrabaa 3-0 Al-Qasim | transfermarkt 2025-12-23 2-0  obs=placar da Wikipédia (3-0; o ogol dá 2-0): a tabela da RSSSF fecha com ele
+  PLACAR: pacote 2026-03-21 Al-Shorta 1-0 Al-Naft | transfermarkt 2026-03-21 1-1  obs=placar da Wikipédia (1-0; o ogol dá 1-1): a tabela da RSSSF fecha com ele
+  PLACAR: pacote 2026-04-26 Naft Maysan 2-2 Al-Shorta | transfermarkt 2026-04-26 0-3  obs=
+== os 9 "DA" + Al-Shorta 1-1 Al-Naft (ogol e transfermarkt) + Naft Maysan 0-3 Al-Shorta (Wikipédia e transfermarkt): 20 de 20

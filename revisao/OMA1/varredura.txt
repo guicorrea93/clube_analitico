@@ -1,0 +1,54 @@
+oma-1	1975/76	jogou e não está na classificação	Fanja, Muscat
+oma-1	1983/84	fase sem jogos	Liga
+oma-1	1983/84	na classificação sem jogar	Ahli Sidab, Al-Adjaia, Al-Masam, Al-Nasr de Salalah, Al-Tali'aa, Dhofar, Fanja, Muscat, Oman Club, Sidab, Sur
+oma-1	1985/86	fase sem jogos	Primeira fase
+oma-1	1985/86	fase sem jogos	Grupo do título
+oma-1	1985/86	na classificação sem jogar	Ahli Sidab, Al-Ittihad de Salalah, Al-Nasr de Salalah, Al-Oruba de Sur, Dhofar, Fanja, Oman Club, Salalah, Sidab, Sur
+oma-1	1987/88	fase sem jogos	Liga
+oma-1	1987/88	na classificação sem jogar	Ahli Sidab, Al-Ittihad de Salalah, Al-Musannah, Al-Nasr de Salalah, Al-Oruba de Sur, Al-Seeb, Dhofar, Fanja, Muscat, Muttrah, Oman Club, Salalah
+oma-1	1991/92	fase sem jogos	Liga
+oma-1	1991/92	na classificação sem jogar	Ahli Sidab, Al-Bustan, Al-Ittihad de Salalah, Al-Nasr de Salalah, Al-Oruba de Sur, Al-Seeb, Al-Shorta de Muscat, Dhofar, Fanja, Mirbat, Salalah, Sidab
+oma-1	1994/95	fase sem jogos	Liga
+oma-1	1995/96	fase sem jogos	Liga
+oma-1	1995/96	na classificação sem jogar	Ahli Sidab, Al-Bustan, Al-Ittihad de Salalah, Al-Khaburah, Al-Nasr de Salalah, Al-Oruba de Sur, Al-Seeb, Al-Suwaiq, Buraimi, Dhofar, Mirbat, Muscat, Oman Club, Sur
+oma-1	1997/98	fase sem jogos	Liga
+oma-1	1997/98	na classificação sem jogar	Al-Ittihad de Salalah, Al-Nasr de Salalah, Al-Oruba de Sur, Al-Seeb, Buraimi, Dhofar, Oman Club, Quriyat, Sohar, Sur
+oma-1	1997/98	V+E+D != jogos	Al-Oruba de Sur 16 = 9+6+3
+oma-1	1997/98	pontos != V*pv+E+ajuste	Al-Oruba de Sur: 9*3+6+ = 33, pontos 27
+oma-1	1998/99	mesmo mando repetido na fase	Liga: Al-Nasr de Salalah x Oman Club (2x)
+oma-1	1998/99	mesmo mando repetido na fase	Liga: Dhofar x Al-Ittihad de Salalah (2x)
+oma-1	1998/99	mesmo mando repetido na fase	Liga: Al-Suwaiq x Al-Seeb (2x)
+oma-1	1999/00	mesmo mando repetido na fase	Liga: Fanja x Al-Seeb (2x)
+oma-1	1999/00	mesmo mando repetido na fase	Liga: Al-Oruba de Sur x Muscat (2x)
+oma-1	1999/00	mesmo mando repetido na fase	Liga: Sohar x Al-Suwaiq (2x)
+oma-1	1999/00	mesmo mando repetido na fase	Liga: Al-Nasr de Salalah x Fanja (2x)
+oma-1	1999/00	mesmo mando repetido na fase	Liga: Sur x Muscat (2x)
+oma-1	2000/01	mesmo mando repetido na fase	Liga: Al-Oruba de Sur x Muscat (2x)
+oma-1	2000/01	mesmo mando repetido na fase	Liga: Al-Suwaiq x Oman Club (2x)
+oma-1	2000/01	mesmo mando repetido na fase	Liga: Dhofar x Al-Nasr de Salalah (2x)
+oma-1	2001/02	mesmo mando repetido na fase	Liga: Sur x Sidab (2x)
+oma-1	2001/02	mesmo mando repetido na fase	Liga: Al-Nasr de Salalah x Oman Club (2x)
+oma-1	2001/02	jogou e não está na classificação	Ahli Sidab, Al-Khaburah, Al-Nasr de Salalah, Al-Suwaiq, Dhofar, Oman Club, Sidab
+oma-1	2001/02	num_clubes x classificação	10 x 3
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Muscat x Oman Club (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Oman Club x Nizwa (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Ahli Sidab x Oman Club (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Al-Salam de Sohar x Sidab (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Al-Khaburah x Muscat (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Saham x Ahli Sidab (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Oman Club x Al-Seeb (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Muscat x Nizwa (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Sur x Al-Oruba de Sur (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Saham x Al-Seeb (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Al-Suwaiq x Nizwa (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Muscat x Ahli Sidab (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Al-Seeb x Al-Khaburah (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Sur x Sidab (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Ahli Sidab x Al-Suwaiq (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Saham x Al-Suwaiq (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Muscat x Al-Nasr de Salalah (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Dhofar x Sidab (2x)
+oma-1	2002/03	mesmo mando repetido na fase	Liga: Al-Suwaiq x Al-Salam de Sohar (2x)
+oma-1	2006/07	mesmo mando repetido na fase	Liga: Al-Nahda de Buraimi x Al-Salam de Sohar (2x)
+oma-1	2006/07	mesmo mando repetido na fase	Liga: Dhofar x Sur (2x)
+oma-1	2007/08	mesmo mando repetido na fase	Liga: Oman Club x Dhofar (2x)
