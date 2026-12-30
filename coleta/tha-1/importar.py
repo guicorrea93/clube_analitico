@@ -21,6 +21,8 @@
 - D-228 (25/12/2026): jogo com intervalo de datas na página da RSSSF fica sem data, com "data entre ... (a página dá
   só o intervalo)" na observação (o 1º dia fica só por dentro, para a ordem e os ids); 1996/97, o bloco "23/25- 1-97".
   Com o dia exato de outra fonte, fica o dia: o replay de 2003/04 ("[Mar 7-11?]") pelo Soccerway (JOGO_CORRIGE).
+- D-259 (d259(), 30/12/2026): o jogo suspenso e completado depois ("abd" e "[remaining 51']" na RSSSF; 2022/23, Police
+  Tero x Port) é um jogo só, com o placar final, a data do início e a nota (o dia do fim fica por dentro: ids).
 
 Uso: python coleta/tha-1/importar.py [temporada ...]   (ex.: 1996/97 2016)
 """
@@ -351,11 +353,34 @@ def edicao(of: dict) -> dict:
             if w and (w["jogos"], w["v"], w["e"], w["d"], w["gp"], w["gc"]) != (x["jogos"], x["v"], x["e"], x["d"], x["gp"], x["gc"]):
                 r["difs"].append(f"tabela RSSSF x Wikipédia, {c}: {x['jogos']} {x['v']}-{x['e']}-{x['d']} {x['gp']}-{x['gc']} x "
                                  f"{w['jogos']} {w['v']}-{w['e']}-{w['d']} {w['gp']}-{w['gc']}")
+    d259(rj, liga, r)
     r["clf"], r["pub"] = classificacao(tp, of, tab, liga, pv, r)
     r["jogos"] = liga
     r["fases"] = fases(liga, bool(tab or liga))
     r["formato"] = formato(tp, r)
     return r
+
+
+def d259(rj: list[dict], liga: list[dict], r: dict) -> None:
+    """D-259 (29/12/2026): o jogo suspenso e completado depois (a RSSSF: "Police Tero abd Port [abandoned at 1-0 in
+    39' ...]" e, noutro dia, "Police Tero 2-2 Port [remaining 51']"; 2022/23) é um jogo só, com o placar final, a data do
+    início e a nota; o dia do fim fica por dentro (ordem e ids). A hora da fonte é a do fim: fica sem hora."""
+    br = lambda d: f"{d[8:]}/{d[5:7]}/{d[:4]}"
+    for x in rj:
+        if not x.get("suspenso"):
+            continue
+        ini, nota = x["suspenso"]
+        alvo = [j for j in liga if (j["mandante"], j["visitante"], j["gm"], j["gv"]) == (x["mandante"], x["visitante"], x["gm"], x["gv"])
+                and j["data"] and _dias(j["data"], x["data"]) <= 1]
+        if len(alvo) != 1:
+            r["difs"].append(f"D-259: {x['mandante']} x {x['visitante']} ({x['data']}) sem o jogo da lista")
+            continue
+        j = alvo[0]
+        j["data_pacote"] = ini
+        j["obs"].append(f"suspenso em {br(ini)} e completado em {br(j['data'])} (RSSSF: \"{nota}\", \"{x['obs_fonte'].strip(' []')}\"); "
+                        "o placar é o final" + (f"; a hora da fonte ({j['hora']}) é a do fim: fica sem hora" if j.get("hora") else ""))
+        j["hora"] = None
+        r["obs"].append(f"{j['mandante']} x {j['visitante']}: suspenso em {br(ini)} e completado em {br(j['data'])} (D-259)")
 
 
 def saison_tm(tp: str) -> int:
@@ -610,7 +635,7 @@ def main() -> None:
                 obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                            + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
-                         "data": None if j.get("entre") else j["data"],
+                         "data": j.get("data_pacote") or (None if j.get("entre") else j["data"]),
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
                          "resultado_especial": esp, "estadio": j.get("estadio"), "cidade": "", "publico": j.get("publico"),

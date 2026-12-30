@@ -45,6 +45,9 @@ TABELA_SALDO = re.compile(rf"^\s*(\d+)\s+({NOME_T})\s+(\d+)\s+(\d+)\s+(\d+)\s+(\
 TABELA_SEM_GOLS = re.compile(rf"^\s*(\d+)\.\s*({NOME_T})\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s{{5,}}(\d+)\s*(\D.*)?$")
 # 1994/95: linha sem vitórias, empates e derrotas (" 8.Zob Ahan            22            31-34  24  Relegated")
 TABELA_SEM_VED = re.compile(rf"^\s*(\d+)\.\s*({NOME_T})\s+(\d+)\s{{5,}}(\d+)\s*-\s*(\d+)\s+(\d+)\s*(.*)$")
+# o jogo suspenso ("Police Tero         abd Port                [abandoned at 1-0 in 39' due to"): só a data e o par, para
+# o resto jogado depois ("Police Tero 2-2 Port [remaining 51']"; D-259, fontes.rsssf_jogos)
+ABD = re.compile(r"^\s*([A-Za-z'][\w'.,&()/ -]*?[\w.)'])\s+abd\s+([A-Za-z'][\w'.,&()/ -]*?[\w.)'])(?:\s{2,}|\s*$|\s*(?=\[))(\[[^\]]*\]?)?")
 WO = re.compile(r"^\s*([A-Za-z'][\w'.,&()/ -]*?[\w.)'])\s+w/o\s+([A-Za-z'][\w'.,&()/ -]*?[\w.)'])(?:\s{2,}|\s*$)(.*)$")
 FORA_DA_LIGA = re.compile(r"(?i)\bcups?\b|division [12]\b|second division|thai league 2|provincial league|"
                           r"promotion/relegation|relegation playoff|promotion playoff|olympic|youth|reserve|friendl|"
@@ -193,7 +196,7 @@ def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
 def pagina(fim: str) -> dict:
     _SETEMBRO[0] = False
     linhas = texto(fim).split("\n")
-    tabelas, jogos = [], []
+    tabelas, jogos, abandonados = [], [], []
     secao, data, fora, viu_liga = "", None, False, False
     entre_ = None   # os dois dias quando a data do bloco é um intervalo (D-228)
     etapa = ""   # a etapa dos anos de mata-mata ("Region A (Kerman)", "Final Group Stage", "Group Stage")
@@ -236,6 +239,11 @@ def pagina(fim: str) -> dict:
                             "gc": int(t.group(8)), "pontos": int(t.group(9)), "obs": t.group(10).strip(), "fora": fora})
             viu_liga = viu_liga or not fora
             continue
+        ab = ABD.match(linha)
+        if ab and not fora:
+            abandonados.append({"data": data, "mandante": ab.group(1).strip(), "visitante": ab.group(2).strip(),
+                                # a nota partida na linha de baixo ("... in 39' due to" / "heavy rain]"): só o começo
+                                "obs": re.sub(r"\s+due(?: to)?\s*$", "", (ab.group(3) or "").strip(" []"))})
         a = AWD.match(linha)
         if a:   # "Urooba  awd Nasr  [awarded 0-3, originally 2-1; Urooba fielded ineligible player]" (pode seguir na linha de baixo)
             txt = a.group(3)
@@ -316,7 +324,7 @@ def pagina(fim: str) -> dict:
             elif re.match(r"(?i)^(round|playoff|semi|final|championship|regular|group|league|table|thai premier|"
                           r"thai league 1|thai league t1)", s):
                 fora = fora and not re.match(r"(?i)^(thai premier league|thai league 1|thai league t1|regular)", s)
-    return {"tabelas": tabelas, "jogos": jogos}
+    return {"tabelas": tabelas, "jogos": jogos, "abandonados": abandonados}
 
 
 if __name__ == "__main__":

@@ -67,7 +67,8 @@ def _novo(m, v, gm, gv, data, fonte, fonte_id, **extra) -> dict:
 
 def rsssf_jogos(tp: str) -> list[dict]:
     saida = []
-    for j in ler_rsssf.pagina(tp)["jogos"]:
+    pg = ler_rsssf.pagina(tp)
+    for j in pg["jogos"]:
         if j["fora"] or re.search(r"(?i)annulled", j["obs"]):
             continue
         if re.search(r"(?i)abandoned", j["obs"]) and not j.get("awd"):   # "abandoned after 65 mins." (1996/97): sem resultado
@@ -84,6 +85,11 @@ def rsssf_jogos(tp: str) -> list[dict]:
                            rodada=int(rod.group(1)) if rod and fase == "Liga" else None, autores=autores,
                            obs_fonte=j["obs"], fase=fase, secao=j["secao"], bloco=j["bloco"], awd=j.get("awd", False),
                            wo=j.get("wo", False), campo=j.get("campo"), entre=j.get("entre")))
+        if re.search(r"(?i)remaining \d+'", j["obs"]):   # D-259: o resto do jogo suspenso, jogado depois
+            ab = next((x for x in reversed(pg.get("abandonados", [])) if (x["mandante"], x["visitante"]) ==
+                       (j["mandante"], j["visitante"]) and x["data"] and j["data"] and x["data"] < j["data"]), None)
+            if ab:
+                saida[-1]["suspenso"] = (ab["data"], ab["obs"])
     return saida
 
 

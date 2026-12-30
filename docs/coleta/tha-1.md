@@ -384,6 +384,7 @@ transfermarkt só mostra os vermelhos nas páginas de rodada; os amarelos ficam 
 - Jogos: ogol.
 - autores dos gols de 240 jogos e público de 240 pelo transfermarkt (páginas de rodada, saison_id 2022).
 - estádio de 240 jogos e público de 240 pelo site oficial da Thai League (vale sobre o do transfermarkt, diferente em 1); a hora do pacote é a do site em 240 de 240.
+- Police Tero x Port: suspenso em 04/09/2022 e completado em 28/09/2022 (D-259).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - transfermarkt: 240 placares iguais, 0 diferentes.
 - site oficial: 240 placares iguais, 0 diferentes.
