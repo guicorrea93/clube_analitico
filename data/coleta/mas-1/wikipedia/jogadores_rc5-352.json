@@ -1,0 +1,415 @@
+{
+ "o_que_e": "RC5-352 (revisão de 29/12/2026): os nomes dos 27 pares 'um nome dentro do outro' (mesmo clube e temporada) consultados em 30/12/2026 na API das Wikipédias ms e en (action=query&redirects=1): o artigo a que cada nome leva (alvo, depois do redirecionamento) e o pageid (null = sem artigo). Mesmo pageid = o mesmo jogador (coleta/mas-1/extras.py, MESMO_JOGADOR).",
+ "ms": {
+  "Afiq Azmi": {
+   "alvo": "Afiq Azmi",
+   "pageid": null
+  },
+  "Aiman Wong": {
+   "alvo": "Aiman Wong",
+   "pageid": null
+  },
+  "Aiman Wong Abdullah": {
+   "alvo": "Aiman Wong Abdullah",
+   "pageid": null
+  },
+  "Akmal Ahmad Tabarani": {
+   "alvo": "Akmal Ahmad Tabarani",
+   "pageid": null
+  },
+  "Akmal Rizal Ahmad Rakhli": {
+   "alvo": "Akmal Rizal Ahmad Rakhli",
+   "pageid": 86095
+  },
+  "Akmal Rizal Rakhli": {
+   "alvo": "Akmal Rizal Rakhli",
+   "pageid": null
+  },
+  "Akmal Tabarani": {
+   "alvo": "Akmal Tabarani",
+   "pageid": null
+  },
+  "Amirul Hadi Zainal": {
+   "alvo": "Amirul Hadi Zainal",
+   "pageid": 116071
+  },
+  "Amri Yahyah": {
+   "alvo": "Mohd Amri Yahyah",
+   "pageid": 138281
+  },
+  "Ashaari Shamsuddin": {
+   "alvo": "Ashari Samsudin",
+   "pageid": 113728
+  },
+  "Badhri Radzi": {
+   "alvo": "Mohd Badhri Mohd Radzi",
+   "pageid": 301466
+  },
+  "Farderin Kadir": {
+   "alvo": "Farderin Kadir",
+   "pageid": 124887
+  },
+  "Fazrul Hazli": {
+   "alvo": "Fazrul Hazli",
+   "pageid": null
+  },
+  "Fazrul Hazli Kadri": {
+   "alvo": "Fazrul Hazli Kadri",
+   "pageid": 800496
+  },
+  "Fernando Manuel": {
+   "alvo": "Fernando Manuel",
+   "pageid": null
+  },
+  "Fernando Manuel Co": {
+   "alvo": "Fernando Manuel Co",
+   "pageid": null
+  },
+  "Forkey Doe": {
+   "alvo": "Forkey Doe",
+   "pageid": null
+  },
+  "Francis Doe": {
+   "alvo": "Francis Forkey Doe",
+   "pageid": 706421
+  },
+  "Francis Doe Forkey": {
+   "alvo": "Francis Doe Forkey",
+   "pageid": null
+  },
+  "Francis Forkey Doe": {
+   "alvo": "Francis Forkey Doe",
+   "pageid": 706421
+  },
+  "Hadin Azman": {
+   "alvo": "Muhammad Hadin Azman",
+   "pageid": 818331
+  },
+  "Jose Barreto": {
+   "alvo": "Jose Barreto",
+   "pageid": null
+  },
+  "Jose Marcio Barreto": {
+   "alvo": "Jose Marcio Barreto",
+   "pageid": null
+  },
+  "Kaironnisam Hussain": {
+   "alvo": "Kaironnisam Hussain",
+   "pageid": null
+  },
+  "Kaironnisam Sahabuddin Hussain": {
+   "alvo": "Kaironnisam Sahabuddin Hussain",
+   "pageid": null
+  },
+  "Md Nurul Azwan Roya": {
+   "alvo": "Md Nurul Azwan Roya",
+   "pageid": null
+  },
+  "Mohd Amirul Hadi Zainal": {
+   "alvo": "Amirul Hadi Zainal",
+   "pageid": 116071
+  },
+  "Mohd Amri Yahyah": {
+   "alvo": "Mohd Amri Yahyah",
+   "pageid": 138281
+  },
+  "Mohd Ashaari Shamsuddin": {
+   "alvo": "Ashari Samsudin",
+   "pageid": 113728
+  },
+  "Mohd Badhri Mohd Radzi": {
+   "alvo": "Mohd Badhri Mohd Radzi",
+   "pageid": 301466
+  },
+  "Mohd Farderin Kadir": {
+   "alvo": "Mohd Farderin Kadir",
+   "pageid": null
+  },
+  "Mohd Fazrul Hazli Mohd Kadri": {
+   "alvo": "Mohd Fazrul Hazli Mohd Kadri",
+   "pageid": null
+  },
+  "Mohd Nazrin Nawi": {
+   "alvo": "Mohd Nazrin Nawi",
+   "pageid": null
+  },
+  "Mohd Raimi Mohd Nor": {
+   "alvo": "Mohd Raimi Mohd Nor",
+   "pageid": 769960
+  },
+  "Mohd Riduwan M'aon": {
+   "alvo": "Mohd Riduwan M'aon",
+   "pageid": null
+  },
+  "Mohd Safiq Rahim": {
+   "alvo": "Safiq Rahim",
+   "pageid": 138220
+  },
+  "Muhammad Afiq Azmi": {
+   "alvo": "Muhammad Afiq Azmi",
+   "pageid": null
+  },
+  "Muhammad Hadin Azman": {
+   "alvo": "Muhammad Hadin Azman",
+   "pageid": 818331
+  },
+  "Muhammad Safawi Rasid": {
+   "alvo": "Muhammad Safawi Rasid",
+   "pageid": null
+  },
+  "Nazrin Nawi": {
+   "alvo": "Nazrin Nawi",
+   "pageid": 707168
+  },
+  "Nurul Azwan Roya": {
+   "alvo": "Nurul Azwan Roya",
+   "pageid": null
+  },
+  "Raimi Mohd Nor": {
+   "alvo": "Raimi Mohd Nor",
+   "pageid": null
+  },
+  "Riduwan M'aon": {
+   "alvo": "Riduwan M'aon",
+   "pageid": null
+  },
+  "Rodrigo Anderson": {
+   "alvo": "Rodrigo Anderson",
+   "pageid": null
+  },
+  "Rodrigo Anderson Silva": {
+   "alvo": "Rodrigo Anderson Silva",
+   "pageid": null
+  },
+  "Safawi Rasid": {
+   "alvo": "Safawi Rasid",
+   "pageid": 837496
+  },
+  "Safiq Rahim": {
+   "alvo": "Safiq Rahim",
+   "pageid": 138220
+  },
+  "Shukor Adan": {
+   "alvo": "Shukor Adan",
+   "pageid": 116070
+  },
+  "Shukor Adan Shukor Adan": {
+   "alvo": "Shukor Adan Shukor Adan",
+   "pageid": null
+  },
+  "Wan Zack Haikal": {
+   "alvo": "Wan Zack Haikal Wan Noor",
+   "pageid": 290831
+  },
+  "Wan Zack Haikal Wan Noor": {
+   "alvo": "Wan Zack Haikal Wan Noor",
+   "pageid": 290831
+  }
+ },
+ "en": {
+  "Afiq Azmi": {
+   "alvo": "Mohd Afiq Azmi",
+   "pageid": 36717806
+  },
+  "Aiman Wong": {
+   "alvo": "Aiman Wong",
+   "pageid": null
+  },
+  "Aiman Wong Abdullah": {
+   "alvo": "Aiman Wong Abdullah",
+   "pageid": null
+  },
+  "Akmal Ahmad Tabarani": {
+   "alvo": "Akmal Ahmad Tabarani",
+   "pageid": null
+  },
+  "Akmal Rizal Ahmad Rakhli": {
+   "alvo": "Akmal Rizal",
+   "pageid": 9030107
+  },
+  "Akmal Rizal Rakhli": {
+   "alvo": "Akmal Rizal Rakhli",
+   "pageid": null
+  },
+  "Akmal Tabarani": {
+   "alvo": "Akmal Tabarani",
+   "pageid": null
+  },
+  "Amirul Hadi Zainal": {
+   "alvo": "Amirul Hadi",
+   "pageid": 17069469
+  },
+  "Amri Yahyah": {
+   "alvo": "Mohd Amri Yahyah",
+   "pageid": 16872817
+  },
+  "Ashaari Shamsuddin": {
+   "alvo": "Ashari Samsudin",
+   "pageid": 44141813
+  },
+  "Badhri Radzi": {
+   "alvo": "Mohd Badhri Mohd Radzi",
+   "pageid": 22888483
+  },
+  "Farderin Kadir": {
+   "alvo": "Farderin Kadir",
+   "pageid": 19815740
+  },
+  "Fazrul Hazli": {
+   "alvo": "Fazrul Hazli",
+   "pageid": 32149881
+  },
+  "Fazrul Hazli Kadri": {
+   "alvo": "Fazrul Hazli",
+   "pageid": 32149881
+  },
+  "Fernando Manuel": {
+   "alvo": "Fernando Manuel",
+   "pageid": null
+  },
+  "Fernando Manuel Co": {
+   "alvo": "Nando Có",
+   "pageid": 55637181
+  },
+  "Forkey Doe": {
+   "alvo": "Forkey Doe",
+   "pageid": null
+  },
+  "Francis Doe": {
+   "alvo": "Francis Doe",
+   "pageid": 10484740
+  },
+  "Francis Doe Forkey": {
+   "alvo": "Francis Doe",
+   "pageid": 10484740
+  },
+  "Francis Forkey Doe": {
+   "alvo": "Francis Doe",
+   "pageid": 10484740
+  },
+  "Hadin Azman": {
+   "alvo": "Hadin Azman",
+   "pageid": 38352115
+  },
+  "Jose Barreto": {
+   "alvo": "Jose Barreto",
+   "pageid": null
+  },
+  "Jose Marcio Barreto": {
+   "alvo": "Jose Marcio Barreto",
+   "pageid": null
+  },
+  "Kaironnisam Hussain": {
+   "alvo": "Kaironnisam Hussain",
+   "pageid": null
+  },
+  "Kaironnisam Sahabuddin Hussain": {
+   "alvo": "Kaironnisam Sahabuddin Hussain",
+   "pageid": null
+  },
+  "Md Nurul Azwan Roya": {
+   "alvo": "Md Nurul Azwan Roya",
+   "pageid": null
+  },
+  "Mohd Amirul Hadi Zainal": {
+   "alvo": "Amirul Hadi",
+   "pageid": 17069469
+  },
+  "Mohd Amri Yahyah": {
+   "alvo": "Mohd Amri Yahyah",
+   "pageid": 16872817
+  },
+  "Mohd Ashaari Shamsuddin": {
+   "alvo": "Ashari Samsudin",
+   "pageid": 44141813
+  },
+  "Mohd Badhri Mohd Radzi": {
+   "alvo": "Mohd Badhri Mohd Radzi",
+   "pageid": 22888483
+  },
+  "Mohd Farderin Kadir": {
+   "alvo": "Farderin Kadir",
+   "pageid": 19815740
+  },
+  "Mohd Fazrul Hazli Mohd Kadri": {
+   "alvo": "Fazrul Hazli",
+   "pageid": 32149881
+  },
+  "Mohd Nazrin Nawi": {
+   "alvo": "Mohd Nazrin Nawi",
+   "pageid": null
+  },
+  "Mohd Raimi Mohd Nor": {
+   "alvo": "Raimi Nor",
+   "pageid": 34363836
+  },
+  "Mohd Riduwan M'aon": {
+   "alvo": "Mohd Riduwan M'aon",
+   "pageid": null
+  },
+  "Mohd Safiq Rahim": {
+   "alvo": "Safiq Rahim",
+   "pageid": 21651348
+  },
+  "Muhammad Afiq Azmi": {
+   "alvo": "Muhammad Afiq Azmi",
+   "pageid": null
+  },
+  "Muhammad Hadin Azman": {
+   "alvo": "Muhammad Hadin Azman",
+   "pageid": null
+  },
+  "Muhammad Safawi Rasid": {
+   "alvo": "Safawi Rasid",
+   "pageid": 51494487
+  },
+  "Nazrin Nawi": {
+   "alvo": "Nazrin Nawi",
+   "pageid": 39792211
+  },
+  "Nurul Azwan Roya": {
+   "alvo": "Mohd Nurul Azwan Roya",
+   "pageid": 38733734
+  },
+  "Raimi Mohd Nor": {
+   "alvo": "Raimi Nor",
+   "pageid": 34363836
+  },
+  "Riduwan M'aon": {
+   "alvo": "Riduwan M'aon",
+   "pageid": null
+  },
+  "Rodrigo Anderson": {
+   "alvo": "Rodrigo Anderson",
+   "pageid": null
+  },
+  "Rodrigo Anderson Silva": {
+   "alvo": "Rodrigo Anderson Silva",
+   "pageid": null
+  },
+  "Safawi Rasid": {
+   "alvo": "Safawi Rasid",
+   "pageid": 51494487
+  },
+  "Safiq Rahim": {
+   "alvo": "Safiq Rahim",
+   "pageid": 21651348
+  },
+  "Shukor Adan": {
+   "alvo": "Shukor Adan",
+   "pageid": 17069186
+  },
+  "Shukor Adan Shukor Adan": {
+   "alvo": "Shukor Adan Shukor Adan",
+   "pageid": null
+  },
+  "Wan Zack Haikal": {
+   "alvo": "Wan Zack Haikal",
+   "pageid": 38800071
+  },
+  "Wan Zack Haikal Wan Noor": {
+   "alvo": "Wan Zack Haikal",
+   "pageid": 38800071
+  }
+ }
+}

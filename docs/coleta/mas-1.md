@@ -304,7 +304,7 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 - UPB-MyTeam x Kuala Muda Naza: placar da RSSSF (o ogol dá 1-2).
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - autores dos gols de 162 jogos e público de 6 pelas caixas de jogo da Wikipédia ms (Liga Super Malaysia 2009; 172 placares iguais, 4 diferentes) (pendência de fonte de 25/12/2026: só nos jogos com os gols somando o placar).
-- autores: 5 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (os gols não mudam).
+- autores: 10 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (5 com o nome da lista de artilheiros ou do artigo da Wikipédia que prova que é o mesmo jogador) (os gols não mudam).
 - RSSSF: 182 placares iguais, 0 diferentes.
 - Wikipédia: 181 placares iguais, 1 diferentes.
 - Wikipédia ms: 172 placares iguais, 4 diferentes.
@@ -339,7 +339,7 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 - Jogos: Wikipédia.
 - jogos de 2012 pelas fontes novas (as matrizes de resultados da Wikipédia en e ms, as caixas de jogo da ms (data, hora e placar) e o calendário do transfermarkt (saison 2011)): os 182 refazem a tabela da RSSSF dos 14 clubes (critério da D-98; pendência de fonte de 25/12/2026); 7 placar(es) com uma fonte contra; 179 datas com duas fontes iguais, 3 com uma, 0 sem data; 18 data(s) com uma fonte contra.
 - autores dos gols de 171 jogos e público de 69 pelas caixas de jogo da Wikipédia ms (Liga Super Malaysia 2012; 182 placares iguais, 0 diferentes) (pendência de fonte de 25/12/2026: só nos jogos com os gols somando o placar).
-- autores: 3 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (os gols não mudam).
+- autores: 8 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (5 com o nome da lista de artilheiros ou do artigo da Wikipédia que prova que é o mesmo jogador) (os gols não mudam).
 - Wikipédia: 182 placares iguais, 0 diferentes.
 - Wikipédia ms: 182 placares iguais, 0 diferentes.
 
@@ -372,7 +372,7 @@ amarelos) e sem estádio (as caixas da ms escrevem o mesmo estádio de vários j
 - Jogos: ogol.
 - 2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - autores dos gols de 11 jogos e público de 0 pelo transfermarkt (páginas de rodada, saison_id 2015; 132 placares iguais, 0 diferentes); em 112 os gols da página não somam o placar; autores dos gols de 111 jogos e público de 122 pelas caixas de jogo da Wikipédia ms (Liga Super Malaysia 2016; 131 placares iguais, 0 diferentes) (pendência de fonte de 25/12/2026: só nos jogos com os gols somando o placar).
-- autores: 10 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (os gols não mudam).
+- autores: 19 jogador(es) com 2 ou 3 grafias no mesmo clube ficam com uma só, a mais usada na temporada (10 com o nome da lista de artilheiros ou do artigo da Wikipédia que prova que é o mesmo jogador) (os gols não mudam).
 - RSSSF: 131 placares iguais, 0 diferentes.
 - Wikipédia: 131 placares iguais, 0 diferentes.
 - transfermarkt: 132 placares iguais, 0 diferentes.

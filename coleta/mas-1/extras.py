@@ -189,6 +189,41 @@ def _gols(j: dict, gs: list[list], fonte: str) -> list[dict] | None:
 MESMO_JOGADOR = {
     ("2016", "T-Team", "Patrick Cruz"): "Patrick dos Santos Cruz",
 }
+# parecer da revisão de 29/12/2026 (RC5-352): os pares em que um nome está dentro do outro (prenome Mohd/Muhammad ou
+# sobrenome a mais), no mesmo clube e temporada, juntos só com prova. Provas: (a) os dois nomes levam ao mesmo artigo
+# (mesmo pageid) da Wikipédia ms ou en (API com redirects, consultada em 30/12/2026: data/coleta/mas-1/wikipedia/
+# jogadores_rc5-352.json); (b) a lista de artilheiros da Wikipédia ms ou en da temporada dá ao jogador os gols que só
+# fecham somando os dois nomes; (c) a caixa de jogo da ms dá os dois nomes no mesmo gol ("[[Mohd Riduwan M'aon|Riduwan
+# M'aon]]"). Fica o nome da lista de artilheiros ou, sem ela, o do artigo. Os 8 pares sem prova ficam como estão:
+# 2002 Selangor Aiman Wong / Aiman Wong Abdullah, 2003 Kelantan Akmal Tabarani / Akmal Ahmad Tabarani, 2004 Kedah
+# Akmal Rizal Rakhli / Akmal Rizal Ahmad Rakhli, 2004 Penang Jose Barreto / Jose Marcio Barreto, 2004 Perlis
+# Kaironnisam Hussain / Kaironnisam Sahabuddin Hussain, 2004 Sarawak Rodrigo Anderson / Rodrigo Anderson Silva e
+# Fernando Manuel / Fernando Manuel Co (2+6 = 8; a RSSSF dá 9 a Fernando Manuel Co e a en, 6), 2009 Johor Darul Ta'zim
+# Nurul Azwan Roya / Md Nurul Azwan Roya (4+5 = 9; a lista da ms e da en dá 8 a Mohd Nurul Azwan Roya).
+MESMO_JOGADOR.update({
+    # 2009: lista "Senarai penjaring" da ms (= en) e/ou o mesmo artigo
+    ("2009", "Negeri Sembilan", "Shukor Adan Shukor Adan"): "Shukor Adan",   # lista: Muhammad Shukor Adan 5 = 3+2
+    ("2009", "Selangor", "Amri Yahyah"): "Mohd Amri Yahyah",                 # mesmo artigo (ms 138281, en 16872817)
+    ("2009", "Terengganu", "Ashaari Shamsuddin"): "Mohd Ashaari Shamsuddin",  # lista: 17 = 16+1; ms 113728, en 44141813
+    ("2009", "UPB-MyTeam", "Nazrin Nawi"): "Mohd Nazrin Nawi",               # lista: 2 = 1+1
+    ("2009", "UPB-MyTeam", "Fazrul Hazli Kadri"): "Fazrul Hazli",            # lista: 4 = 1+3; en 32149881
+    # 2012
+    ("2012", "Felda United", "Raimi Mohd Nor"): "Mohd Raimi Mohd Nor",       # mesmo artigo (en 34363836)
+    ("2012", "Felda United", "Mohd Farderin Kadir"): "Farderin Kadir",       # mesmo artigo (en 19815740)
+    ("2012", "Johor Darul Ta'zim", "Riduwan M'aon"): "Mohd Riduwan M'aon",   # ms: os dois no gol de 19/06 (31')
+    ("2012", "Kuala Lumpur City", "Muhammad Afiq Azmi"): "Afiq Azmi",        # ms: os dois no gol de 12/05 (29')
+    ("2012", "Terengganu", "Francis Doe"): "Francis Doe Forkey",             # lista da en: 14 = 8+6; en 10484740
+    # 2016: lista "Penjaring Terbanyak" da ms e da en e/ou o mesmo artigo
+    ("2016", "Felda United", "Forkey Doe"): "Francis Forkey Doe",            # lista: 15 = 14+1
+    ("2016", "Felda United", "Muhammad Hadin Azman"): "Hadin Azman",         # mesmo artigo (ms 818331)
+    ("2016", "Johor Darul Ta'zim", "Safiq Rahim"): "Mohd Safiq Rahim",       # mesmo artigo (ms 138220, en 21651348)
+    ("2016", "Johor Darul Ta'zim", "Amirul Hadi Zainal"): "Mohd Amirul Hadi Zainal",   # ms 116071, en 17069469
+    ("2016", "Johor Darul Ta'zim", "Amri Yahyah"): "Mohd Amri Yahyah",       # ms 138281, en 16872817
+    ("2016", "Kelantan", "Wan Zack Haikal Wan Noor"): "Wan Zack Haikal",     # lista da ms: 5 = 4+1; ms 290831
+    ("2016", "Kelantan", "Mohd Badhri Mohd Radzi"): "Badhri Radzi",          # mesmo artigo (ms 301466, en 22888483)
+    ("2016", "Perak", "Mohd Fazrul Hazli Mohd Kadri"): "Fazrul Hazli Kadri",  # lista da en: 7 = 5+2; en 32149881
+    ("2016", "T-Team", "Muhammad Safawi Rasid"): "Safawi Rasid",             # mesmo artigo (en 51494487)
+})
 
 
 def _chave(nome: str) -> str:
@@ -205,12 +240,13 @@ def grafias(tp: str, liga: list[dict], r: dict) -> None:
     o mesmo jogador vem escrito de 2 ou 3 jeitos no mesmo clube e temporada ("Jorge Pereyra Díaz" e "Jorge Pereyra
     Diaz", "Juan Martín Lucero" e "Juan Martin Lucero", 2016): fica um nome só, o mais usado na temporada (no empate, o
     com acento, depois o mais longo). Os gols não mudam."""
-    grupos, juntos = defaultdict(Counter), set()
+    grupos, juntos, provados = defaultdict(Counter), set(), set()
     for j in liga:
         for g in j["gols"]:
             if (tp, g["clube"], g["jogador"]) in MESMO_JOGADOR:
                 g["jogador"] = MESMO_JOGADOR[(tp, g["clube"], g["jogador"])]
                 juntos.add((g["clube"], g["jogador"]))
+                provados.add((g["clube"], g["jogador"]))
             grupos[(g["clube"], _chave(g["jogador"]))][g["jogador"]] += 1
     troca = {}
     for (c, _), cont in grupos.items():
@@ -222,8 +258,11 @@ def grafias(tp: str, liga: list[dict], r: dict) -> None:
             g["jogador"] = troca.get((g["clube"], g["jogador"]), g["jogador"])
     juntos |= {(c, f) for (c, _), f in troca.items()}
     if juntos:
+        # RC5-352: os juntos pela prova (MESMO_JOGADOR) ficam com o nome da prova, não com o mais usado
         r["obs"].append(f"autores: {len(juntos)} jogador(es) com 2 ou 3 grafias no mesmo clube ficam com "
-                        "uma só, a mais usada na temporada (os gols não mudam)")
+                        "uma só, a mais usada na temporada" +
+                        (f" ({len(provados)} com o nome da lista de artilheiros ou do artigo da Wikipédia que prova que "
+                         "é o mesmo jogador)" if provados else "") + " (os gols não mudam)")
 
 
 def autores(tp: str, liga: list[dict], r: dict) -> None:
