@@ -208,8 +208,8 @@ REGRAS: list[tuple[str, str]] = [
     (rf"^ravshan (zafarobod|zaf){CID}$", "Ravshan Zafarobod"),
     (rf"^(ravshan|ravsan|rabshan|ansol|olymp ansol|olimp ansol)( kol)?{CID}$", "Ravshan Kulob"),
     (rf"^(khujand|khudjand|khodjent|khojent|hojent|mekhnat hojent|hujand|xujand|xucand){CID}$", "FK Khujand"),
-    (rf"^(ska pamir|ska pomir|cska pomir|cska pamir|sska pomir|sska pamir|kmva pomir|kmva|csk pomir|cska pomir){CID}$",
-     "CSKA Pamir Dushanbe"),
+    (rf"^(ska pamir|ska pomir|cska pomir|cska pamir|sska pomir|sska pamir|kmva pomir|kmva|csk pomir|cska pomir|"
+     rf"zska){CID}$", "CSKA Pamir Dushanbe"),   # "ZSKA Dushanbe": o transfermarkt
     (rf"^cska{CID}$", "CSKA Dushanbe"),
     (rf"^(ska panjsher|ska pyanjsher|ska panjshir|panjsher|pyanjsher|pyanjshar|pandzhsher|panjshir){CID}$", "Panjsher Balkh"),
     (rf"^(khosilot|hosilot|parkhar|farkhor|ska hatlon){CID}$", "Hosilot Farkhor"),
@@ -285,7 +285,8 @@ def _pela_temporada(k: str, tp: str | None) -> str | None:
         return "Pakhtakor Kabadian" if tp == "1997" else None
     if k in ("lokomotiv", "lokomotiv dushanbe", "lokomotive dushanbe"):
         return "Lokomotiv-Pamir" if tp >= "2008" else "Lokomotiv Dushanbe"
-    if k in ("dusanbe", "dushanbe"):   # 2021: o Dushanbe-83 sem o "83"
+    # 2021: o Dushanbe-83 sem o "83" (e "FС Dushanbe", com o С cirílico, no transfermarkt)
+    if k in ("dusanbe", "dushanbe", "f dushanbe"):
         return "Dushanbe-83"
     return None
 

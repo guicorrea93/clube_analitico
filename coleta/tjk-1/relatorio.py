@@ -34,7 +34,8 @@ Pervaya Liga / Ligai Yakum) e a repescagem.
 **Fontes:** RSSSF (`data/coleta/tjk-1/rsssf/`, pasta `tablest/`: uma página por temporada; de 1992 a 1996 só a tabela;
 de 1997 a 2003 e em 2006 a tabela e parte dos jogos; 2004 e 2005 com os jogos todos, 2004 sem as datas; de 2007 em diante
 os jogos com a data, menos 2011, só com a tabela; autores em parte de 2000, 2004, 2005, 2007 e 2008 e quase todos em
-2022, 2025 e 2026); ogol (competição "liga-tajiquistao", jogos de 2011 em diante; `data/coleta/tjk-1/ogol/` e
+2022, 2025 e 2026); transfermarkt (súmulas de 2020, 2021, 2023 e 2024, com os gols e os cartões;
+`data/coleta/tjk-1/transfermarkt/`); ogol (competição "liga-tajiquistao", jogos de 2011 em diante; `data/coleta/tjk-1/ogol/` e
 `data/cache/ogol-tjk-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela e, em 2009, 2012 e de 2014 em
 diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/tjk-1/wikipedia/`).
 
@@ -57,15 +58,19 @@ Dushanbe (1999, 2000) ≠ Lokomotiv-Pamir (2020); Dushanbe-83 ≠ Eskhata Khujan
 placar e conta derrota para os dois. Jogos: a RSSSF quando tem todos (fecha a tabela final); o ogol em 2011, a temporada
 em que a RSSSF só tem a tabela. Correções com prova em `coleta/tjk-1/explicacoes.py`. Classificação: a tabela final da
 RSSSF, com o campeão em cima; em 2022 e 2023, os grupos do título e do rebaixamento (com os pontos das duas fases). Pontos
-por vitória tirados da tabela (2 até 1994, 3 desde 1995). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com
-autor quando ao menos 95% dos gols têm autor e a temporada tem todos os jogos.
+por vitória tirados da tabela (2 até 1994, 3 desde 1995). Rebaixado: o marcado na tabela, conferido contra a temporada
+seguinte e corrigido por prova (`explicacoes.REBAIXAMENTO`: 1995 Shukhrat e 1999 Lokomotiv e Vakhsh sem a marca; 2009
+Guardia e 2025 Hulbuk com ela). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor e a temporada
+tem todos os jogos, só quando a lista da RSSSF ou a da Wikipédia confere (D-75). Autores dos gols e cartões de 2020,
+2021, 2023 e 2024 pelas súmulas do transfermarkt (`fontes.sumulas_tm`; as de 2017 a 2019 vêm sem os lances), casadas
+pelo par e pelo placar.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 **Edições sem jogos:** {sem_jogos}.
 
-**Resumo:** {n_j} jogos, {n_g} gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** {n_j} jogos, {n_g} gols com autor; cartões só de 2020, 2021, 2023 e 2024 (transfermarkt).
 """
 
 

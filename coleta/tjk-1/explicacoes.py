@@ -55,7 +55,13 @@ AWD_SEM_GOLS: set = set()
 # rodadas da RSSSF com a data repetida de outra (fica sem a data): temporada -> {rodada: motivo}
 SEM_DATA_RODADA: dict = {}
 # o artilheiro pela lista da página (a soma dos gols com autor fica abaixo): temporada -> (jogador, clube, gols, fonte)
-ARTILHEIRO: dict = {}
+ARTILHEIRO: dict = {
+    # 2020: a soma das súmulas do transfermarkt (263 de 278 gols) fica abaixo dos 95%, mas as três fontes dão o mesmo
+    "2020": ("Ilkhomdzhon Barotov", "Istaravshan (2017)", 18,
+             "lista \"Topscorers\" da RSSSF (\"18 Ilhom Barotov (Istaravşan)\") e Wikipédia (\"top_goalscorer = Ilhomjon "
+             "Barotov (18 goals)\"), que se conferem; a soma dos gols das súmulas do transfermarkt (87 de 90 jogos) também "
+             "dá 18"),
+}
 # o vice trocado por outra fonte: temporada -> (vice, motivo)
 VICE: dict = {}
 TABELA_RSSSF: dict = {
@@ -108,6 +114,54 @@ CIDADE_EPOCA = {
                                                   "«Сайхун» (Худжанд). 1993-1995 — «Сайхун» (Чкаловск)\"; o mesmo clube, "
                                                   "decisão do Guilherme de 24/12/2026")],
 }
+# a conferência do rebaixamento (parecer da revisão de 30/12/2026): o leitor só via "relegat" na linha da tabela; aqui,
+# por prova, quem entra ou sai da marca, conferido contra a temporada seguinte: (temporada, clube) -> (rebaixado, nota)
+REBAIXAMENTO = {
+    ("1995", "Shukhrat"): (False, "sem a marca de rebaixado: a RSSSF põe \"[relegated?]\" (com interrogação) e o clube "
+                                  "acima da linha de corte, que fica entre o 14º e o 15º; a Wikipédia marca só o Saykhun "
+                                  "(\"status_SC=R\"); o Shukhrat não está em 1996, mas nenhuma fonte prova a queda"),
+    ("1999", "Lokomotiv Dushanbe"): (False, "sem a marca de rebaixado: a RSSSF de 1999 dá \"Relegated\", mas o clube "
+                                            "jogou a 1ª divisão de 2000 (RSSSF e Wikipédia de 2000, 10º): o rebaixamento "
+                                            "não valeu"),
+    ("1999", "Vakhsh Bokhtar"): (False, "sem a marca de rebaixado: a RSSSF de 1999 dá \"Relegated\" ao Nuri Vakhsh, mas o "
+                                        "clube jogou a 1ª divisão de 2000 (RSSSF e Wikipédia de 2000: Vakhsh Qorghonteppa, "
+                                        "7º): o rebaixamento não valeu"),
+    ("2006", "Dinamo Dushanbe"): (True, "rebaixado pela RSSSF (\"Relegated\") e pela Wikipédia (\"status_DD=R\"); em 2007 o "
+                                        "Dinamo fica na 1ª divisão pela fusão com o Oriyono (RSSSF 2007: \"Oriyono Dushanbe "
+                                        "were renamed Dinamo Dushanbe\"; a Wikipédia \"Dynamo Dushanbe\": \"merged with "
+                                        "Oriyono Dushanbe, keeping their name\")"),
+    ("2009", "Guardia Dushanbe"): (True, "rebaixado: a Wikipédia de 2009 (\"relegated = Guardia Dushanbe\", "
+                                         "\"status_GVA=R\") e a RSSSF de 2010, que põe o Guardia na Liga Avval (a 2ª "
+                                         "divisão, 13º)"),
+    ("2025", "Hulbuk (2005)"): (True, "rebaixado: perdeu a repescagem (\"Promotion/Relegation Playoff\") para o Sardor "
+                                      "Tursunzoda (2-2 e 0-2 na prorrogação; RSSSF: \"Sardor (Tursunzoda) promoted, Hulbuk "
+                                      "(Vose) relegated\"); em 2026 está na 2ª divisão"),
+}
+
+
+# D-75: a segunda fonte que confere o artilheiro da soma dos gols com autor (a RSSSF, jogo a jogo): temporada -> texto
+ARTILHEIRO_CONFERE = {
+    "2022": "confere com a Wikipédia (\"top_goalscorer = Manuchekhr Dzhalilov (16 goals)\" e a tabela \"Top scorers\"); "
+            "a lista \"Top scorers\" da RSSSF, com 12, vem antes do grupo do título e do rebaixamento (só a fase regular)",
+    "2025": "confere com a lista \"Top scorers\" da RSSSF (\"Paul Seun Komolafe (Xujand/Istiqlol) 12\") e a Wikipédia "
+            "(\"top_goalscorer = Paul Komolafe (12)\")",
+    "2026": "confere com a lista \"Top scorers\" da RSSSF (\"Muhammadjon Rahimov (Istiqlol) 12\") e a Wikipédia "
+            "(\"top_goalscorer = Mukhammadzhon Rakhimov (12)\")",
+    # 2023 e 2024: os gols com autor são os das súmulas do transfermarkt (pendência de 30/12/2026)
+    "2023": "os gols com autor são os das súmulas do transfermarkt; confere com a Wikipédia (\"top_goalscorer = Alisher "
+            "Dzhalilov (13 goals)\")",
+    "2024": "os gols com autor são os das súmulas do transfermarkt; confere com a Wikipédia (\"top_goalscorer = "
+            "Manuchekhr Dzhalilov (17)\")",
+}
+# (2021 fica sem artilheiro: a soma das súmulas do transfermarkt dá Manuchekhr Dzhalilov com 19 e a Wikipédia, 18; D-75)
+
+
+def rebaixamento(tp: str, c: str, caiu: bool) -> tuple[bool, list[str]]:
+    """A marca de rebaixado da linha, com a correção por prova (REBAIXAMENTO) e a nota dela."""
+    if (tp, c) in REBAIXAMENTO:
+        v, nota = REBAIXAMENTO[(tp, c)]
+        return v, [nota]
+    return bool(caiu), []
 
 
 def notas_clube(tp: str, c: str) -> list[str]:

@@ -1,0 +1,7882 @@
+{
+"3542017": {
+"placar": "4:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Maksim Grek",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Artem Serdyuk",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Dilshod Bozorov",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Parviz Baki-Akhunov",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Anushervon Navruzov",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Nozim Babajanov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Izzatullo Ruziev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Daler Imomnazarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3542016": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Makhmadali Sadykov",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Alidzhon Karomatullozoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Munir Davlatbekov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shokhrukh Sangov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Azimdzhon Karaev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Makhmadali Sadykov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Makhmud Pirov",
+"minuto": 72,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3542018": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Akobir Turaev",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Jean Gatten",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Mukhammad Naskov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jean Gatten",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Parviz Aliev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Abdusamad Samadov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Bokhirdzon Sanginboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3542019": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Abbos Ikramov",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Nodirbek Ibragimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Bunyod Shodiev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Saydamiri Saydakhmad",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khurshid Olimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Karomatullo Saidov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shakhzod Shamsiddinov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Safarali Karimov",
+"minuto": 71,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3548282": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Zoir Dzhuraboev",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sukhrob Rakhmonov",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Khurshed-Timur Dzhuraev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mukhammad Salomzoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3548284": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Nuriddin Khamrokulov",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Artem Serdyuk",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Dilshod Bozorov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ekhson Boboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Umedzhon Sharipov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Quaye Godson",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ravshan Azizov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3548285": {
+"placar": "1:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Shakhzod Abdurakhimov",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Akobir Turaev",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Akobir Turaev",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Shervoni Mabatshoev",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Bilol Sulaymonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alidzhon Karomatullozoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Iddris Aminu",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Parviz Aliev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Bekhruz Khayriev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abdusamad Samadov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3548286": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Benjamin Asamoah",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kholmurod Nazarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Zokirdzhon Abdulkhayrov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Arash Akbari",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Junior Onana",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Dorobdzhon Ergashev",
+"minuto": 57,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3548287": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Azizbek Sultonov",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Bakhtiyor Kalandarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Saidmukhtor Azimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Saidkhodzha Mukhammad Sharifi",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mukhammadzhon Rakhmonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jakhongir Safarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alisher Kholmurodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3548283": {
+"placar": "5:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Izzatullo Ruziev",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Rustam Soirov",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Zoir Dzhuraboev",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Vakhdat Khanonov",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Ion Arabadji",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Daniel Tagoe",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3548289": {
+"placar": "3:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Mukhsindzhon Abdugaffarov",
+"minuto": 121,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdukhalil Boronov",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdukhalil Boronov",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdukhalil Boronov",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Joseph Feumba",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mukhammad Salomzoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Arash Akbari",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3548290": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Firdavs Chakalov",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Khodzhiboy Ziyoev",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Alidzhon Karomatullozoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Maksim Grek",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Daler Yodgorov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Dilshod Bozorov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Komron Mirzonazhod",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Nozim Babajanov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3548291": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Luc Mendjana",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Faromurz Saidov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alisher Ergashev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khudoydod Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Amir Memari",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3548292": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Abdusamad Samadov",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Amirdzhoni Farrukhzod",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Khasan Rustamov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abdurakhmon Nozimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Rustamdzhon Saburov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Benjamin Asamoah",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kakhramon Khomidov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3548288": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Ryota Noma",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Bakhtiyor Abdurakhmonov",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": []
+},
+"3557941": {
+"placar": "3:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Luc Mendjana",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sukhrob Asoev",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Sukhrob Dzhalilov",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Fatkhullo Fatkhulloev",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Shodibek Gafforov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Farkhod Kosimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Izzatullo Ruziev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Daler Imomnazarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Komroni Mirzokhon",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ion Arabadji",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3557942": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Faridun Dekhkonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Arash Akbari",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Saidmukhtor Azimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Joseph Feumba",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3557943": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Daler Shomurodov",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Artem Serdyuk",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Rustam Rizoev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Zokirdzhon Abdulkhayrov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Bakhtiyor Choriev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Benjamin Asamoah",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3557944": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Akobir Turaev",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Azizbek Sultonov",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mukhsindzhon Abdugaffarov",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Mukhammadzhon Rakhmonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Shakhzod Abdurakhimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mukhsindzhon Abdugaffarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3557940": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Zoir Dzhuraboev",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Rustam Soirov",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": []
+},
+"3559550": {
+"placar": "4:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Dilshod Bozorov",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Daler Yodgorov",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Nozim Babajanov",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Tokhir Malodustov",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Saidkhodzha Mukhammad Sharifi",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ismoil Alimardonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Azizbek Sultonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3559551": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Sunatullo Ismoilov",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Komroni Mirzokhon",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Fatkhullo Fatkhulloev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Komroni Mirzokhon",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Felix Tetteh",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mukhammad Naskov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ravshan Azizov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3559553": {
+"placar": "2:3",
+"gols": [
+{
+"lado": "m",
+"jogador": "Akobir Turaev",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jakhongir Safarov",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mubindzhon Muminov",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Otabek Karimov",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Firuz Rakhmatov",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Jakhongir Safarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Faridun Dekhkonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mumindzhon Gadoyboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Dilshodzhon Karimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mubindzhon Muminov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Bakhtiyor Kalandarov",
+"minuto": 90,
+"acrescimo": 3,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Kurbonali Boboev",
+"minuto": 90,
+"acrescimo": 3,
+"cor": "vermelho"
+},
+{
+"lado": "m",
+"jogador": "Dilshodzhon Karimov",
+"minuto": 90,
+"acrescimo": 3,
+"cor": "vermelho"
+},
+{
+"lado": "m",
+"jogador": "Mubindzhon Muminov",
+"minuto": 90,
+"acrescimo": 3,
+"cor": "vermelho"
+}
+]
+},
+"3559554": {
+"placar": "4:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Alisher Ergashev",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Mukhammad Rizomov",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Avaz Kamchinov",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Izzatullo Ruziev",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Amir Memari",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Izzatullo Ruziev",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Khasan Rustamov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Amirdzhoni Farrukhzod",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Zokirdzhon Abdulkhayrov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Daniel Tagoe",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Daler Imomnazarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alisher Ergashev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Luc Mendjana",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3559552": {
+"placar": "0:4",
+"gols": [
+{
+"lado": "v",
+"jogador": "Alisher Dzhalilov",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alisher Dzhalilov",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Manuchekhr Safarov",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Manuchekhr Safarov",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Jasur Kurbonov",
+"minuto": 30,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3560064": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Nuriddin Khamrokulov",
+"minuto": 17,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Tokhirdzhon Tagoyzoda",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Kingsley Osei Effah",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Quaye Godson",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Saidsho Bozorov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jean Gatten",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khushvakht Mirov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Nodirbek Ibragimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Benjamin Asamoah",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kholmurod Nazarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Saydamiri Saydakhmad",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3560065": {
+"placar": "2:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Artem Serdyuk",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Artem Serdyuk",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Bakhtiyor Abdurakhmonov",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Artem Serdyuk",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Daler Yodgorov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khodzhiboy Ziyoev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Parviz Bokiev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ekhson Boboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Saidmukhtor Azimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3560066": {
+"placar": "2:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Luc Mendjana",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Rasul Payzov",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Luc Mendjana",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sukhrob Rakhmonov",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Sharafdzhon Solekhov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alisher Kholmurodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ya Saturnin-Hermann",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Izzatullo Ruziev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Luc Mendjana",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alisher Kholmurodov",
+"minuto": 90,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3560068": {
+"placar": "1:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Shakhzod Abdurakhimov",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Makhmadali Sadykov",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Bokhirdzon Sanginboev",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Abdusamad Samadov",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Amirdzhon Rakhimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Shakhzod Abdurakhimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Joseph Feumba",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3560067": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Fatkhullo Fatkhulloev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Andriy Mishchenko",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khurshed-Timur Dzhuraev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3567706": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Tokhirdzhon Tagoyzoda",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Nuriddin Khamrokulov",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Nuriddin Khamrokulov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mukhammad Naskov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khushvakht Mirov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mukhammadzhon Rakhmonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Sunatullo Ismoilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mukhammad Salomzoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3567708": {
+"placar": "0:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Salam Ashurmamadov",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Rustam Soirov",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Khurshed-Timur Dzhuraev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Dilshod Dadoboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Vakhdat Khanonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Rustamdzhon Saburov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3567709": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 45,
+"acrescimo": 4,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Amir Memari",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Izzatullo Ruziev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Oraz Gayurov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Saidmukhtor Azimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Daniel Tagoe",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3567705": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Ekhson Boboev",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Alisher Barotov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khodzhiboy Ziyoev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Dorobdzhon Ergashev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Samandar Ochilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Arash Akbari",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Nozim Babajanov",
+"minuto": 88,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Abdukhalil Boronov",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "vermelho"
+}
+]
+},
+"3567707": {
+"placar": "3:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Kingsley Osei Effah",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Shervoni Mabatshoev",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Daler Shomurodov",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Saydamiri Saydakhmad",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Komron Mirzonazhod",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Elchibek Rashidbekov",
+"minuto": 89,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Saydamiri Saydakhmad",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shodibek Gafforov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khasan Rustamov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3567711": {
+"placar": "3:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Shervoni Mabatshoev",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Saidkhodzha Mukhammad Sharifi",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Sharafdzhon Solekhov",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Saidkhodzha Mukhammad Sharifi",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Shervoni Mabatshoev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Elchibek Rashidbekov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Iddris Aminu",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mukhammad Salomzoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3567712": {
+"placar": "2:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Abdukhalil Boronov",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdukhalil Boronov",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Oraz Gayurov",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Dorobdzhon Ergashev",
+"minuto": 83,
+"acrescimo": null,
+"tipo": "contra"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Farkhod Kosimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Junior Onana",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3567713": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Khudoydod Uzokov",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Tokhirdzhon Tagoyzoda",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Otabek Karimov",
+"minuto": 90,
+"acrescimo": 8,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Khudoydod Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jean Gatten",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khurshid Olimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Jakhongir Safarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ravshan Azizov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Abbos Ikramov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3567714": {
+"placar": "3:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Dilshod Bozorov",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Rustamdzhon Saburov",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Akobir Turaev",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Akobir Turaev",
+"minuto": 66,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Artem Serdyuk",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Parviz Bokiev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mubindzhon Muminov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shakhzod Abdurakhimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khodzhiboy Ziyoev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Amirdzhon Khomidov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3567710": {
+"placar": "3:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Islom Zoirov",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Rustam Soirov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Saydamiri Saydakhmad",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3567715": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Farkhod Kosimov",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Bokhirdzon Sanginboev",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Parviz Aliev",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Bakhtovar Zokirov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Luc Mendjana",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abdusamad Samadov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mukhammad Rizomov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3567718": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Abdukhalil Boronov",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Khudoydod Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Shokhrukh Sangov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abdukhalil Boronov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Arthur Bougnone",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mukhammad Naskov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Makhmud Pirov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3567719": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Komron Mirzonazhod",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Sayedi Kovussho",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khurshid Olimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "m",
+"jogador": "Shervoni Mabatshoev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Firuz Rakhmatov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3567716": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Kingsley Osei Effah",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Kingsley Osei Effah",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Abdurakhmon Nozimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Benjamin Asamoah",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Sukhrob Rakhmonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3567717": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Andriy Mishchenko",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Rustam Soirov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3585521": {
+"placar": "3:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Daniel Tagoe",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Farkhod Kosimov",
+"minuto": 29,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Bokhirdzon Sanginboev",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Parviz Aliev",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Abdusamad Samadov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shakhzod Abdurakhimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Daniel Tagoe",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Anushervon Navruzov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3585522": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Sunatullo Ismoilov",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Nuriddin Khamrokulov",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Makhmadali Sadykov",
+"minuto": 90,
+"acrescimo": 3,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Tokhirdzhon Tagoyzoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ravshan Azizov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3585523": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Shodibek Gafforov",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Alidzhon Karomatullozoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Felix Tetteh",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Komron Ibrokhimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3585524": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Avaz Kamchinov",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Amirdzhon Safarov",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Khasan Rustamov",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Rustam Rizoev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alizhon Alizhonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alizhon Alizhonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Shodidzhon Murodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Azizbek Sultonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3585525": {
+"placar": "4:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Rustam Soirov",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mukhammadjon Rakhimov",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Oleksiy Larin",
+"minuto": 46,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ryota Noma",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Bakhtiyor Choriev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Dilshod Bozorov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abdulmumin Zabirov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ekhson Boboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mukhammadjon Rakhimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3585865": {
+"placar": "2:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Sharafdzhon Solekhov",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Fatkhullo Fatkhulloev",
+"minuto": 32,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Komron Mirzonazhod",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Amirdzhon Safarov",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Akhtam Kholboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Idan Ocran",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mukhammadzhon Rakhmonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3585866": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Kurbonali Boboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khurshid Olimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Sorbon Avgonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Saidmukhtor Azimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3585867": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Ryota Noma",
+"minuto": 121,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Khasan Rustamov",
+"minuto": 121,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Kingsley Osei Effah",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Daler Shomurodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Vakhdat Khanonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Avaz Kamchinov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3585868": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Ion Arabadji",
+"minuto": 23,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Arash Akbari",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Eradzh Radzhabov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Izzatullo Ruziev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khuvaydoi Gulmurod",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Fakhriddin Safarzoda",
+"minuto": 60,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3585869": {
+"placar": "5:1",
+"gols": [],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Artem Serdyuk",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ekhson Boboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Bokhirdzon Sanginboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abdurakhmon Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Narzullo Radzhabov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3598828": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Kurbonali Boboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3598829": {
+"placar": "3:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Alisher Kholmurodov",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "v",
+"jogador": "Nuriddin Khamrokulov",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Saidkhodzha Mukhammad Sharifi",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Sukhrob Rakhmonov",
+"minuto": 68,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Sharafdzhon Solekhov",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Amirdzhon Safarov",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Saidsho Bozorov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Saidkhodzha Mukhammad Sharifi",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Sharafdzhon Solekhov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alizhon Alizhonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Shakhrom Ismoilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Rasul Payzov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3598830": {
+"placar": "0:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Artem Serdyuk",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Dilshod Bozorov",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Alisher Barotov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khodzhiboy Ziyoev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khuvaydoi Gulmurod",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Parviz Bokiev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Arash Akbari",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khuvaydoi Gulmurod",
+"minuto": 52,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3598831": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Navruz Rustamov",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Elchibek Rashidbekov",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Shodibek Gafforov",
+"minuto": 90,
+"acrescimo": 5,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Shodibek Gafforov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alidzhon Karomatullozoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Iddris Aminu",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kingsley Osei Effah",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Abdurakhmon Nozimov",
+"minuto": 61,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3598832": {
+"placar": "5:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Rustam Soirov",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mubindzhon Muminov",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Rustam Soirov",
+"minuto": 47,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Rustam Soirov",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Alisher Dzhalilov",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Abdusamad Samadov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Dilshod Dadoboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Dilshod Dadoboev",
+"minuto": 56,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3610860": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Anvar Murodov",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Firdavs Alinazarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kingsley Osei Effah",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Amirdzhoni Farrukhzod",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Daler Shomurodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khudoydod Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Rustam Rizoev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610861": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Abdulmumin Zabirov",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Daler Barotov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Parviz Bokiev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Bakhtiyor Kalandarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Otabek Karimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Bakhtiyor Abdurakhmonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Firdavs Chakalov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khuseyn Nurmatov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610859": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Komroni Mirzokhon",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Idan Ocran",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Iddris Aminu",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ryota Noma",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610862": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Amirdzhon Safarov",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Izzatullo Ruziev",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Amir Memari",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Izzatullo Ruziev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Luc Mendjana",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alizhon Alizhonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Anushervon Navruzov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610863": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Mubindzhon Muminov",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Abdurakhmon Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Dorobdzhon Ergashev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Arash Akbari",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Arthur Bougnone",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Dilshodzhon Karimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Shokhrukh Sangov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610865": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Jafar Ismoilov",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jafar Ismoilov",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mukhammadali Azizboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Akhrorbek Uktamov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Dilshodzhon Karimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610866": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Elchibek Rashidbekov",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jean Gatten",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Komron Mirzonazhod",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Jean Gatten",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khushvakht Mirov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Parviz Baki-Akhunov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alidzhon Karomatullozoda",
+"minuto": 85,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "m",
+"jogador": "Komroni Mirzokhon",
+"minuto": 90,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Jean Gatten",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Nuriddin Khamrokulov",
+"minuto": 90,
+"acrescimo": 1,
+"cor": "vermelho"
+}
+]
+},
+"3610868": {
+"placar": "1:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Artem Serdyuk",
+"minuto": 20,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Samandar Ochilov",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mukhammad Salomzoda",
+"minuto": 57,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Dilshod Bozorov",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Abdulmumin Zabirov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Parviz Aliev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Naimdzhon Ibragimzoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kholmurod Nazarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alisher Barotov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Azizbek Sultonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Azam Murodov",
+"minuto": 45,
+"acrescimo": 2,
+"cor": "vermelho"
+}
+]
+},
+"3610869": {
+"placar": "1:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Safarali Karimov",
+"minuto": 22,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jamshed Murodov",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Obed Owusu",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khasan Rustamov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Saidkhodzha Mukhammad Sharifi",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Nerrick Tettey",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shodidzhon Murodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Oraz Gayurov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610867": {
+"placar": "4:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Shervoni Mabatshoev",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Anvar Murodov",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Islom Zoirov",
+"minuto": 55,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Alisher Dzhalilov",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Anvar Murodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Islom Zoirov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Arthur Bougnone",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610870": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Abdulmumin Zabirov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Safarali Karimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mukhriddin Akhmedov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Saydamiri Saydakhmad",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Shodidzhon Murodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Nozim Babajanov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Daler Shomurodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610871": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Abdukhalil Boronov",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jakhongir Safarov",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Jakhongir Safarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khuseyn Nurmatov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Jasur Kurbonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610873": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Faromurz Saidov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shavkati Khotam",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Komron Ibrokhimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Makhmud Pirov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610874": {
+"placar": "3:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Azizbek Sultonov",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Jakhongir Ergashev",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mubindzhon Muminov",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Akhror Inoyatov",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Bokhirdzon Sanginboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Rustamdzhon Saburov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Asadbek Islomov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kholmurod Nazarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Abdurakhmon Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Bilol Sulaymonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610872": {
+"placar": "0:6",
+"gols": [
+{
+"lado": "v",
+"jogador": "Akhtam Nazarov",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 28,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Vakhdat Khanonov",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Shervoni Mabatshoev",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Rustam Soirov",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Rustam Soirov",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Akhtam Nazarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610875": {
+"placar": "3:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Sharafdzhon Solekhov",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Fatkhullo Fatkhulloev",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Olim Karimov",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "v",
+"jogador": "Daler Yodgorov",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Komron Mirzonazhod",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Sukhrob Dzhalilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Komron Tursunov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Artem Serdyuk",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Idan Ocran",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Samandar Ochilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610876": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Komron Ismoilov",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Komron Ismoilov",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Alisher Kholmurodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Izzatullo Ruziev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ismoil Alimardonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610878": {
+"placar": "0:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Oybek Abdugafforov",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Arthur Bougnone",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Sobirdzhon Kholmatov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Akhtam Kholboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Azizbek Sultonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Dorobdzhon Ergashev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abbos Andalibov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Arthur Bougnone",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Lucas Kevin N'Dy",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Asadbek Islomov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khuvaydoi Gulmurod",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610879": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Benjamin Asamoah",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abdurakhmon Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Obed Owusu",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Sokhib Khakimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610877": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Vakhdat Khanonov",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Alisher Dzhalilov",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Alisher Dzhalilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jakhongir Safarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Zoir Dzhuraboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Saidmukhtor Azimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610886": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Dilshod Bozorov",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Karomatullo Saidov",
+"minuto": 40,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Umardzhon Sharipov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Nuriddin Khamrokulov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mukhammad Naskov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ravshan Azizov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Samandar Ochilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khudoydod Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khudoydod Uzokov",
+"minuto": 75,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3610887": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Navruz Rustamov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Lucas Kevin N'Dy",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610885": {
+"placar": "0:5",
+"gols": [
+{
+"lado": "v",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Manuchekhr Safarov",
+"minuto": 24,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alisher Dzhalilov",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Vakhdat Khanonov",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khurshed Abdulloev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Petar Patev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Sukhrob Asoev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610888": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Fatkhullo Fatkhulloev",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mukhsindzhon Abdugaffarov",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Akobir Turaev",
+"minuto": 90,
+"acrescimo": 6,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Sukhrob Dzhalilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Elchibek Rashidbekov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Abdusamad Samadov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Sayedi Kovussho",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Akhror Inoyatov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610889": {
+"placar": "2:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Amirdzhon Safarov",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Nasimdzon Makhmadiev",
+"minuto": 63,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Akhrorbek Uktamov",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 78,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Khuseyn Nurmatov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Amirdzhon Safarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mukhiddin Odilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Bunyod Shodiev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Akhtam Kholboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Bakhtiyor Choriev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Sobirdzhon Kholmatov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610880": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Saidsho Bozorov",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Ravshan Azizov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Akhror Inoyatov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mubindzhon Muminov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mukhammad Naskov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abdurakhmon Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610881": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Parvizdzhon Khomidov",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Komron Tursunov",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Khurshed Abdulloev",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Firdavs Abdusalimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alisher Barotov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Naimdzhon Ibragimzoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Parvizdzhon Khomidov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Caleb Ofori-Manu",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Ekhson Boboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Nerrick Tettey",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610883": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Safarali Karimov",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Avaz Kamchinov",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Bakhtiyor Kalandarov",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Benjamin Asamoah",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Avaz Kamchinov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Faridun Dekhkonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Safarali Karimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Bakhtiyor Choriev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610884": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Sharafdzhon Solekhov",
+"minuto": 31,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Jasur Kurbonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Oybek Abdugafforov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3610882": {
+"placar": "7:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Alisher Dzhalilov",
+"minuto": 25,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Amirbek Dzhuraboev",
+"minuto": 34,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Shervoni Mabatshoev",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Sobirdzhon Kholmatov",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Alisher Dzhalilov",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 72,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Salam Ashurmamadov",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Rustam Soirov",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Petar Patev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Nasimdzon Makhmadiev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Amirbek Dzhuraboev",
+"minuto": 87,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3661810": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Shakhzod Mamurdzhonov",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Jakhongir Safarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Jafar Ismoilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Anvar Murodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Khuvaydoi Gulmurod",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Joseph Feumba",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Lucas Kevin N'Dy",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shakhzod Mamurdzhonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abdukhalil Boronov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3661811": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Fatkhullo Fatkhulloev",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Sayedi Kovussho",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jakhongir Ergashev",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Fatkhullo Fatkhulloev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Idan Ocran",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Rahat Japarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Sukhrob Dzhalilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Dilshodzhon Karimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Abdurakhmon Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Komron Ibrokhimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Rustamdzhon Saburov",
+"minuto": 90,
+"acrescimo": 8,
+"cor": "vermelho"
+}
+]
+},
+"3661807": {
+"placar": "5:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Daler Yodgorov",
+"minuto": 18,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Komron Tursunov",
+"minuto": 53,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Dilshod Bozorov",
+"minuto": 61,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Dilshod Bozorov",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Artem Serdyuk",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Firdavs Abdusalimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Nerrick Tettey",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Izzatullo Ruziev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Daler Yodgorov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Caleb Ofori-Manu",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3661809": {
+"placar": "3:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Nuriddin Khamrokulov",
+"minuto": 45,
+"acrescimo": 1,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jean Gatten",
+"minuto": 48,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Khudoydod Uzokov",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Bunyod Shodiev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Firdavs Alinazarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kholmurod Nazarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3661808": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Shervoni Mabatshoev",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Vakhdat Khanonov",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Alisher Dzhalilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Andriy Mishchenko",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Petar Patev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Manuchekhr Safarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mukhriddin Akhmedov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Benjamin Asamoah",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Saydamiri Saydakhmad",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shervoni Mabatshoev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Obed Owusu",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Saydamiri Saydakhmad",
+"minuto": 79,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3669682": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Dilshod Bozorov",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Firdavs Abdusalimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khuvaydoi Gulmurod",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khuvaydoi Gulmurod",
+"minuto": 41,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3669684": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Obed Owusu",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Luc Mendjana",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Firuz Bobiev",
+"minuto": 81,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Iddris Aminu",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Safarali Karimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Iddris Aminu",
+"minuto": 64,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "m",
+"jogador": "Safarali Karimov",
+"minuto": 87,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3669683": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Khudoydod Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Parviz Baki-Akhunov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jean Gatten",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Tony Bikatal",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Oleksiy Larin",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3669685": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Alinur Niyozbekov",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Khurshed Abdulloev",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Mubindzhon Muminov",
+"minuto": 71,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Narzullo Radzhabov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Parvizdzhon Khomidov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3669686": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Bunyod Shodiev",
+"minuto": 3,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Azizbek Sultonov",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Jakhongir Safarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Faridun Dekhkonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kholmurod Nazarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alisher Shukurov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Manuchekhr Akhmedov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Azam Murodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3669687": {
+"placar": "4:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Nodirbek Ibragimov",
+"minuto": 2,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Nozim Babajanov",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Komron Tursunov",
+"minuto": 19,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Nasimdzon Makhmadiev",
+"minuto": 27,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Daler Yodgorov",
+"minuto": 39,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Nasimdzon Makhmadiev",
+"minuto": 90,
+"acrescimo": 1,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Khodzhiboy Ziyoev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Amirdzhon Safarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mukhiddin Odilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mukhammad Gulaev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Olim Karimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Asadbek Islomov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3669688": {
+"placar": "4:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Fatkhullo Fatkhulloev",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Fatkhullo Fatkhulloev",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Fatkhullo Fatkhulloev",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Fatkhullo Fatkhulloev",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Komron Ibrokhimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Izzatullo Ruziev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3669689": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Obed Owusu",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Nuriddin Khamrokulov",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Parviz Baki-Akhunov",
+"minuto": 90,
+"acrescimo": 4,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Kingsley Osei Effah",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Saidsho Bozorov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Amirdzhoni Farrukhzod",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3669690": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Oleksiy Larin",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Amirbek Dzhuraboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Manuchekhr Akhmedov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3669691": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Lucas Kevin N'Dy",
+"minuto": 54,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Dilshodzhon Karimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Akhror Inoyatov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Abdurakhmon Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Azimdzhon Karaev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3669692": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Daler Shomurodov",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Khasan Rustamov",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Izzatullo Ruziev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Caleb Ofori-Manu",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Navruz Rustamov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Parvizdzhon Khomidov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3669693": {
+"placar": "5:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Nasimdzon Makhmadiev",
+"minuto": 9,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Azizbek Sultonov",
+"minuto": 44,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Nasimdzon Makhmadiev",
+"minuto": 58,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Mukhiddin Odilov",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Azizbek Sultonov",
+"minuto": 87,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Abdurakhmon Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Shakhzod Abdurakhimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Bilol Sulaymonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3669694": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Saidmukhtor Azimov",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Ravshan Azizov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Parviz Baki-Akhunov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Saidmukhtor Azimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mukhammadali Azizboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mukhammad Naskov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Bakhtiyor Kalandarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Tony Bikatal",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mukhammad Naskov",
+"minuto": 76,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Bakhtiyor Kalandarov",
+"minuto": 79,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3669695": {
+"placar": "1:3",
+"gols": [
+{
+"lado": "m",
+"jogador": "Abdukhalil Boronov",
+"minuto": 37,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Komroni Mirzokhon",
+"minuto": 42,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Firuz Bobiev",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Luc Mendjana",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Sukhrob Dzhalilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alidzhon Karomatullozoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Anvar Murodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shokhrukh Sangov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Rahat Japarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Lucas Kevin N'Dy",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3669696": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Firdavs Abdusalimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Dilshod Bozorov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Amirbek Dzhuraboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Rustam Soirov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Olim Karimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Alisher Dzhalilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3669697": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 14,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Navruz Rustamov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Avaz Kamchinov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Jafar Ismoilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Firdavs Ikromov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shakhzod Mamurdzhonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shakhzod Mamurdzhonov",
+"minuto": 90,
+"acrescimo": 3,
+"cor": "vermelho"
+}
+]
+},
+"3669698": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Artem Serdyuk",
+"minuto": 52,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Alisher Barotov",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Parviz Baki-Akhunov",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Dilshod Bozorov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Artem Serdyuk",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Tony Bikatal",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3669699": {
+"placar": "0:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Dorobdzhon Ergashev",
+"minuto": 90,
+"acrescimo": 2,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Khurshed Abdulloev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Oybek Abdugafforov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Lucas Kevin N'Dy",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Jamshed Murodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Anvar Murodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3669700": {
+"placar": "0:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Petar Patev",
+"minuto": 8,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 33,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Rustam Soirov",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Akhror Inoyatov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shakhzod Abdurakhimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Shervoni Mabatshoev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Abdusamad Samadov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Akhror Inoyatov",
+"minuto": 54,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3669701": {
+"placar": "2:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Elchibek Rashidbekov",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Iddris Aminu",
+"minuto": 80,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Bilol Sulaymonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Azizbek Sultonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Idan Ocran",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Kholmurod Nazarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3691777": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Sorbon Avgonov",
+"minuto": 7,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jakhongir Ergashev",
+"minuto": 35,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Parviz Baki-Akhunov",
+"minuto": 85,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Ravshan Azizov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Sorbon Avgonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Jean Gatten",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Dilshodzhon Karimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Rustamdzhon Saburov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Firdavs Ikrombekov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khudoydod Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abdusamad Samadov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3691778": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "m",
+"jogador": "Shakhzod Mamurdzhonov",
+"minuto": 45,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Komron Tursunov",
+"minuto": 45,
+"acrescimo": 2,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Olim Karimov",
+"minuto": 62,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Faridun Dekhkonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Asadbek Ziyozoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3691779": {
+"placar": "3:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Ryota Noma",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Andriy Mishchenko",
+"minuto": 15,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Shervoni Mabatshoev",
+"minuto": 21,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Sharafdzhon Solekhov",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Komron Mirzonazhod",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Luc Mendjana",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Petar Patev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Komroni Mirzokhon",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Andriy Mishchenko",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3691780": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Saidkhodzha Mukhammad Sharifi",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Anvar Murodov",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Kingsley Osei Effah",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Saidkhodzha Mukhammad Sharifi",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Navruz Rustamov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3691781": {
+"placar": "3:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Azizbek Sultonov",
+"minuto": 16,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Azizbek Sultonov",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Jamshed Murodov",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Amirdzhon Safarov",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Noti Bries",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mekhrobdzhon Azimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Nasimdzon Makhmadiev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Alisher Kholmurodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3699854": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Abdukhalil Boronov",
+"minuto": 70,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Bunyod Shodiev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Dorobdzhon Ergashev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Nodirbek Ibragimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Anvar Murodov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3699855": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 36,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Jakhongir Ergashev",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 88,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Jafar Ismoilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Dilovar Boykuziev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mubindzhon Muminov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3699856": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Alidzhon Karomatullozoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Elchibek Rashidbekov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Sayedi Kovussho",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Sunatullo Ismoilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jean Gatten",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Komroni Mirzokhon",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Saidsho Bozorov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3699857": {
+"placar": "3:1",
+"gols": [
+{
+"lado": "v",
+"jogador": "Amin Aliakmedov",
+"minuto": 121,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Daler Yodgorov",
+"minuto": 30,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Dilshod Bozorov",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Parviz Aliev",
+"minuto": 65,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Olim Karimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Firdavs Ikromov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3699858": {
+"placar": "0:8",
+"gols": [
+{
+"lado": "v",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alisher Dzhalilov",
+"minuto": 6,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Rustam Soirov",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Rustam Soirov",
+"minuto": 49,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 56,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 77,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 79,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Rustam Soirov",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Rustam Soirov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khurshed Abdulloev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3699859": {
+"placar": "0:0",
+"gols": [],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Fatkhullo Fatkhulloev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Komron Mirzonazhod",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Bakhtiyor Kalandarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Ilkhomdzhon Barotov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Jafar Ismoilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Idan Ocran",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Jakhongir Safarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3699860": {
+"placar": "2:3",
+"gols": [
+{
+"lado": "v",
+"jogador": "Azizbek Sultonov",
+"minuto": 10,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Azizbek Sultonov",
+"minuto": 60,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Avaz Kamchinov",
+"minuto": 64,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Daler Shomurodov",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "v",
+"jogador": "Amirdzhon Safarov",
+"minuto": 86,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Benjamin Asamoah",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Abdurakhmon Nozimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3699861": {
+"placar": "5:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Alisher Dzhalilov",
+"minuto": 13,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Shervoni Mabatshoev",
+"minuto": 26,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 51,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "penalti"
+},
+{
+"lado": "m",
+"jogador": "Rustam Soirov",
+"minuto": 82,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Amirbek Dzhuraboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Joseph Feumba",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abbos Andalibov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abdukhalil Boronov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3699862": {
+"placar": "3:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Nuriddin Khamrokulov",
+"minuto": 59,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Nuriddin Khamrokulov",
+"minuto": 67,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Parviz Baki-Akhunov",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Nerrick Tettey",
+"minuto": 84,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Sunatullo Ismoilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khushvakht Mirov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Caleb Ofori-Manu",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Parviz Baki-Akhunov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Parvizdzhon Khomidov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "vermelho"
+},
+{
+"lado": "v",
+"jogador": "Akbar Sharipov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3699863": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Dilshodzhon Karimov",
+"minuto": 38,
+"acrescimo": null,
+"tipo": "contra"
+},
+{
+"lado": "m",
+"jogador": "Artem Serdyuk",
+"minuto": 69,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Ibrokhim Eshonkhonov",
+"minuto": 75,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Artem Serdyuk",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Khodzhiboy Ziyoev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Jakhongir Ergashev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Dilshod Dadoboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abdurakhmon Uzokov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Firdavs Abdusalimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Bokhirdzon Sanginboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3704197": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Akhror Inoyatov",
+"minuto": 50,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Obed Owusu",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Navruz Rustamov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Mubindzhon Muminov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Abdurakhmon Nozimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Shakhzod Abdurakhimov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3704198": {
+"placar": "1:0",
+"gols": [
+{
+"lado": "m",
+"jogador": "Luc Mendjana",
+"minuto": 11,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Rahat Japarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Iddris Aminu",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Sayedi Kovussho",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Luc Mendjana",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Komroni Mirzokhon",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Naimdzhon Ibragimzoda",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3704199": {
+"placar": "0:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Shakhzod Mamurdzhonov",
+"minuto": 76,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Manuchekhr Akhmedov",
+"minuto": 90,
+"acrescimo": null,
+"tipo": "penalti"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Bakhtiyor Kalandarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Rasul Payzov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Mukhammadali Azizboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Abdukholik Sadulloev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "vermelho"
+}
+]
+},
+"3704200": {
+"placar": "2:1",
+"gols": [
+{
+"lado": "m",
+"jogador": "Anvar Murodov",
+"minuto": 4,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Izatullo Bakhriddinov",
+"minuto": 73,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Anvar Murodov",
+"minuto": 74,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "m",
+"jogador": "Abbos Andalibov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Junior Onana",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Tony Bikatal",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Lucas Kevin N'Dy",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+},
+"3704201": {
+"placar": "1:2",
+"gols": [
+{
+"lado": "v",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 12,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "v",
+"jogador": "Alisher Dzhalilov",
+"minuto": 41,
+"acrescimo": null,
+"tipo": "normal"
+},
+{
+"lado": "m",
+"jogador": "Amirdzhon Safarov",
+"minuto": 43,
+"acrescimo": null,
+"tipo": "normal"
+}
+],
+"cartoes": [
+{
+"lado": "v",
+"jogador": "Manuchekhr Dzhalilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Iskandar Dzhalilov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Amirbek Dzhuraboev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Shervoni Mabatshoev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Kholmurod Nazarov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Bunyod Shodiev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Nasimdzon Makhmadiev",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "v",
+"jogador": "Shakhrom Sulaymonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+},
+{
+"lado": "m",
+"jogador": "Azizbek Sultonov",
+"minuto": 121,
+"acrescimo": null,
+"cor": "amarelo"
+}
+]
+}
+}

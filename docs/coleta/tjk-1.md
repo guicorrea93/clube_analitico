@@ -17,7 +17,8 @@ Pervaya Liga / Ligai Yakum) e a repescagem.
 **Fontes:** RSSSF (`data/coleta/tjk-1/rsssf/`, pasta `tablest/`: uma página por temporada; de 1992 a 1996 só a tabela;
 de 1997 a 2003 e em 2006 a tabela e parte dos jogos; 2004 e 2005 com os jogos todos, 2004 sem as datas; de 2007 em diante
 os jogos com a data, menos 2011, só com a tabela; autores em parte de 2000, 2004, 2005, 2007 e 2008 e quase todos em
-2022, 2025 e 2026); ogol (competição "liga-tajiquistao", jogos de 2011 em diante; `data/coleta/tjk-1/ogol/` e
+2022, 2025 e 2026); transfermarkt (súmulas de 2020, 2021, 2023 e 2024, com os gols e os cartões;
+`data/coleta/tjk-1/transfermarkt/`); ogol (competição "liga-tajiquistao", jogos de 2011 em diante; `data/coleta/tjk-1/ogol/` e
 `data/cache/ogol-tjk-1/`); Wikipédia em inglês (artigos das temporadas, com a tabela e, em 2009, 2012 e de 2014 em
 diante, a matriz de resultados; os artigos dos clubes, em `data/coleta/tjk-1/wikipedia/`).
 
@@ -40,15 +41,19 @@ Dushanbe (1999, 2000) ≠ Lokomotiv-Pamir (2020); Dushanbe-83 ≠ Eskhata Khujan
 placar e conta derrota para os dois. Jogos: a RSSSF quando tem todos (fecha a tabela final); o ogol em 2011, a temporada
 em que a RSSSF só tem a tabela. Correções com prova em `coleta/tjk-1/explicacoes.py`. Classificação: a tabela final da
 RSSSF, com o campeão em cima; em 2022 e 2023, os grupos do título e do rebaixamento (com os pontos das duas fases). Pontos
-por vitória tirados da tabela (2 até 1994, 3 desde 1995). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com
-autor quando ao menos 95% dos gols têm autor e a temporada tem todos os jogos.
+por vitória tirados da tabela (2 até 1994, 3 desde 1995). Rebaixado: o marcado na tabela, conferido contra a temporada
+seguinte e corrigido por prova (`explicacoes.REBAIXAMENTO`: 1995 Shukhrat e 1999 Lokomotiv e Vakhsh sem a marca; 2009
+Guardia e 2025 Hulbuk com ela). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor e a temporada
+tem todos os jogos, só quando a lista da RSSSF ou a da Wikipédia confere (D-75). Autores dos gols e cartões de 2020,
+2021, 2023 e 2024 pelas súmulas do transfermarkt (`fontes.sumulas_tm`; as de 2017 a 2019 vêm sem os lances), casadas
+pelo par e pelo placar.
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
 **Edições sem jogos:** 5 (1992, 1993, 1994, 1995, 1996).
 
-**Resumo:** 2944 jogos, 1415 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 2944 jogos, 2641 gols com autor; cartões só de 2020, 2021, 2023 e 2024 (transfermarkt).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -80,11 +85,11 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 | 2017 | 8 | 84 | 227 | 0 | RSSSF | Istiqlol | FK Khujand |
 | 2018 | 8 | 84 | 219 | 0 | RSSSF | Istiqlol | FK Khujand |
 | 2019 | 8 | 84 | 251 | 0 | RSSSF | Istiqlol | FK Khujand |
-| 2020 | 10 | 90 | 278 | 0 | RSSSF | Istiqlol | FK Khujand |
-| 2021 | 10 | 135 | 368 | 0 | RSSSF | Istiqlol | FK Khujand |
+| 2020 | 10 | 90 | 278 | 263 | RSSSF | Istiqlol | FK Khujand |
+| 2021 | 10 | 135 | 368 | 362 | RSSSF | Istiqlol | FK Khujand |
 | 2022 | 10 | 110 | 274 | 270 | RSSSF | Istiqlol | Ravshan Kulob |
-| 2023 | 10 | 110 | 268 | 0 | RSSSF | Istiqlol | Ravshan Kulob |
-| 2024 | 12 | 132 | 339 | 0 | RSSSF | Istiqlol | FK Khujand |
+| 2023 | 10 | 110 | 268 | 262 | RSSSF | Istiqlol | Ravshan Kulob |
+| 2024 | 12 | 132 | 339 | 339 | RSSSF | Istiqlol | FK Khujand |
 | 2025 | 12 | 132 | 338 | 324 | RSSSF | Istiqlol | Vakhsh Bokhtar |
 | 2026 | 12 | 132 | 329 | 329 | RSSSF | Istiqlol | Regar-TadAZ |
 
@@ -303,9 +308,11 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - o ogol tem 7 placares diferentes da RSSSF, quase todos trocados entre os jogos do mesmo par (Istiqlol 7-0 Dushanbe-83 em 8/4 e Dushanbe-83 1-2 Istiqlol em 4/10 no ogol estão nas datas trocadas); fica a RSSSF, que fecha a tabela e bate com a matriz da Wikipédia nos 90 jogos.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- autores dos gols e cartões das súmulas do transfermarkt em 87 de 90 jogos (263 gols, 321 cartões); 3 jogo(s) sem súmula que feche com o placar.
 - ogol: 83 placares iguais, 7 diferentes.
 - Wikipédia: 90 placares iguais, 0 diferentes.
 - Diferenças: 2020-04-08 Istiqlol 7-0 Dushanbe-83 (ogol 1-2); 2020-04-19 Istiqlol 2-2 Vakhsh Bokhtar (ogol 1-2); 2020-08-16 CSKA Pamir Dushanbe 1-5 Kuktosh Rudaki (ogol 2-1); 2020-09-20 Vakhsh Bokhtar 1-1 Istiqlol (ogol 2-2); 2020-09-30 Vakhsh Bokhtar 0-0 Lokomotiv-Pamir (ogol 1-1); 2020-09-30 Kuktosh Rudaki 1-1 Istiqlol (ogol 0-0); 2020-10-04 Dushanbe-83 1-2 Istiqlol (ogol 0-7).
+- Artilheiro: Ilkhomdzhon Barotov (Istaravshan (2017)), 18.
 
 ### 2021
 
@@ -313,6 +320,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - temporada em três turnos (27 rodadas).
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- autores dos gols e cartões das súmulas do transfermarkt em 134 de 135 jogos (362 gols, 626 cartões); 1 jogo(s) sem súmula que feche com o placar.
 - ogol: 135 placares iguais, 0 diferentes.
 
 ### 2022
@@ -330,7 +338,9 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: fase regular em turno e returno (10 clubes), fase final em dois grupos (título, 5 clubes; rebaixamento, 5) em turno único, com os pontos da fase regular.
 - Jogos: RSSSF.
 - classificação: o grupo do título (1º ao 5º) e o do rebaixamento (6º ao 10º), pelas tabelas finais da RSSSF, que somam os jogos da fase regular e os do grupo.
+- autores dos gols e cartões das súmulas do transfermarkt em 107 de 110 jogos (262 gols, 439 cartões); 3 jogo(s) sem súmula que feche com o placar.
 - ogol: 110 placares iguais, 0 diferentes.
+- Artilheiro: Alisher Dzhalilov (Istiqlol), 13.
 
 ### 2024
 
@@ -340,9 +350,11 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - a tabela da Wikipédia dá ao Istiqlol 59-11 (a RSSSF, 62-11) e ao Eskhata 34-31 (a RSSSF, 34-34), e a matriz dá CSKA Pamir 5-0 Hosilot Farkhor (a RSSSF e o ogol, 1-1); fica a RSSSF, que fecha a tabela.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - 1 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando).
+- autores dos gols e cartões das súmulas do transfermarkt em 132 de 132 jogos (339 gols, 553 cartões).
 - ogol: 132 placares iguais, 0 diferentes.
 - Wikipédia: 131 placares iguais, 1 diferentes.
 - Diferenças: 2024-10-21 CSKA Pamir Dushanbe 1-1 Hosilot Farkhor (Wikipédia 5-0); tabela RSSSF x Wikipédia, Istiqlol: 22 19-2-1 62-11 x 22 19-2-1 59-11; tabela RSSSF x Wikipédia, Eskhata Khujand: 22 10-5-7 34-34 x 22 10-5-7 34-31.
+- Artilheiro: Manuchekhr Dzhalilov (Istiqlol), 17.
 
 ### 2025
 

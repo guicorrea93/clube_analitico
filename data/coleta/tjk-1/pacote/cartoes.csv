@@ -1,1 +1,1940 @@
 partida_id,clube,jogador,minuto,acrescimo,cor,fonte
+2020-0001,Lokomotiv-Pamir,Rakhmatsho Rakhmatzoda,121,,amarelo,transfermarkt
+2020-0001,Fayzkand Hulbuk,Sayedi Kovussho,121,,amarelo,transfermarkt
+2020-0001,Fayzkand Hulbuk,Jamshed Murodov,121,,amarelo,transfermarkt
+2020-0001,Fayzkand Hulbuk,Navruz Rustamov,32,,amarelo,transfermarkt
+2020-0001,Fayzkand Hulbuk,Dilshodzhon Baratov,43,,amarelo,transfermarkt
+2020-0001,Lokomotiv-Pamir,Ozodbek Pandzhiev,61,,amarelo,transfermarkt
+2020-0002,Vakhsh Bokhtar,Karomatullo Saidov,121,,amarelo,transfermarkt
+2020-0002,Istaravshan (2017),Faridun Dekhkonov,121,,amarelo,transfermarkt
+2020-0002,Istaravshan (2017),Dieudonnee Siebatcheu,121,,amarelo,transfermarkt
+2020-0002,Istaravshan (2017),Bakhtiyor Abdurakhmonov,121,,amarelo,transfermarkt
+2020-0002,Vakhsh Bokhtar,Ravshan Azizov,121,,amarelo,transfermarkt
+2020-0002,Vakhsh Bokhtar,Ravshan Azizov,62,,vermelho,transfermarkt
+2020-0002,Istaravshan (2017),Bakhtiyor Abdurakhmonov,90,3,vermelho,transfermarkt
+2020-0003,Regar-TadAZ,Yokubdzhon Akhmedov,121,,amarelo,transfermarkt
+2020-0003,Regar-TadAZ,Dilovarsho Ganiev,121,,amarelo,transfermarkt
+2020-0003,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,121,,amarelo,transfermarkt
+2020-0003,Kuktosh Rudaki,Otabek Karimov,121,,amarelo,transfermarkt
+2020-0003,Kuktosh Rudaki,Abbos Ikramov,121,,amarelo,transfermarkt
+2020-0004,FK Khujand,Khurshed Beknazarov,121,,amarelo,transfermarkt
+2020-0004,FK Khujand,Andrey Sidorov,121,,amarelo,transfermarkt
+2020-0004,FK Khujand,Manuchekhr Safarov,121,,amarelo,transfermarkt
+2020-0004,FK Khujand,Abdulmumin Zabirov,121,,amarelo,transfermarkt
+2020-0004,CSKA Pamir Dushanbe,Firuz Bobiev,19,,amarelo,transfermarkt
+2020-0004,CSKA Pamir Dushanbe,Shervoni Mabatshoev,29,,amarelo,transfermarkt
+2020-0004,CSKA Pamir Dushanbe,Firuz Bobiev,68,,vermelho,transfermarkt
+2020-0005,Istiqlol,Viktor Svezhov,121,,amarelo,transfermarkt
+2020-0005,Istiqlol,Khurshed-Timur Dzhuraev,121,,amarelo,transfermarkt
+2020-0005,Dushanbe-83,Jones Agbley,121,,amarelo,transfermarkt
+2020-0005,Istiqlol,Ekhson Pandzhshanbe,43,,vermelho,transfermarkt
+2020-0005,Dushanbe-83,Alisher Ergashev,43,,vermelho,transfermarkt
+2020-0006,Regar-TadAZ,Nozim Babajanov,121,,amarelo,transfermarkt
+2020-0006,Regar-TadAZ,Khodzhiakbar Uzokov,121,,amarelo,transfermarkt
+2020-0006,Fayzkand Hulbuk,Daler Tukhtasunov,121,,amarelo,transfermarkt
+2020-0006,Fayzkand Hulbuk,Ibrokhim Ismoilov,121,,amarelo,transfermarkt
+2020-0006,Fayzkand Hulbuk,Jasur Kurbonov,121,,amarelo,transfermarkt
+2020-0006,Fayzkand Hulbuk,Khuvaydoi Gulmurod,121,,amarelo,transfermarkt
+2020-0006,Fayzkand Hulbuk,Samandar Sharipov,121,,amarelo,transfermarkt
+2020-0007,Istaravshan (2017),Azizdzhon Shamsiev,121,,amarelo,transfermarkt
+2020-0007,Istaravshan (2017),Abdukakhkhor Kodirov,121,,amarelo,transfermarkt
+2020-0007,Istaravshan (2017),Nasim Rasulov,121,,vermelho,transfermarkt
+2020-0007,Kuktosh Rudaki,Mukhiddin Odilov,121,,amarelo,transfermarkt
+2020-0007,Kuktosh Rudaki,Bunyod Shodiev,121,,amarelo,transfermarkt
+2020-0007,Kuktosh Rudaki,Prince Arthur,121,,amarelo,transfermarkt
+2020-0008,Lokomotiv-Pamir,Emomali Akhmadkhon,121,,amarelo,transfermarkt
+2020-0008,Dushanbe-83,Jones Agbley,121,,amarelo,transfermarkt
+2020-0009,FK Khujand,Fatkhullo Fatkhulloev,121,,amarelo,transfermarkt
+2020-0009,FK Khujand,Andrey Sidorov,121,,amarelo,transfermarkt
+2020-0009,Vakhsh Bokhtar,Khuseyn Nurmatov,121,,amarelo,transfermarkt
+2020-0009,Vakhsh Bokhtar,Umardzhon Sharipov,121,,amarelo,transfermarkt
+2020-0009,Vakhsh Bokhtar,Parviz Baki-Akhunov,121,,amarelo,transfermarkt
+2020-0009,FK Khujand,Manuchekhr Akhmedov,121,,amarelo,transfermarkt
+2020-0009,Vakhsh Bokhtar,Mukhammad Naskov,121,,amarelo,transfermarkt
+2020-0010,CSKA Pamir Dushanbe,Nodirbek Ibragimov,121,,amarelo,transfermarkt
+2020-0010,Istiqlol,Tabrez Islomov,121,,amarelo,transfermarkt
+2020-0010,CSKA Pamir Dushanbe,Shodibek Gafforov,121,,amarelo,transfermarkt
+2020-0010,Istiqlol,Iskandar Dzhalilov,121,,amarelo,transfermarkt
+2020-0010,Istiqlol,Sheriddin Boboev,121,,amarelo,transfermarkt
+2020-0011,Dushanbe-83,Farkhod Kosimov,121,,amarelo,transfermarkt
+2020-0011,Dushanbe-83,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2020-0011,Dushanbe-83,Daler Rizoev,121,,amarelo,transfermarkt
+2020-0011,Fayzkand Hulbuk,Jasur Kurbonov,121,,amarelo,transfermarkt
+2020-0011,Fayzkand Hulbuk,Makhmadali Sadykov,121,,amarelo,transfermarkt
+2020-0011,Fayzkand Hulbuk,Sayedi Kovussho,121,,amarelo,transfermarkt
+2020-0011,Fayzkand Hulbuk,Navruz Rustamov,47,,amarelo,transfermarkt
+2020-0013,CSKA Pamir Dushanbe,Shamsiddin Kosimov,121,,amarelo,transfermarkt
+2020-0013,CSKA Pamir Dushanbe,Dmytro Bondar,121,,amarelo,transfermarkt
+2020-0013,CSKA Pamir Dushanbe,Sukhrob Dzhalilov,121,,amarelo,transfermarkt
+2020-0013,Lokomotiv-Pamir,Isroil Kholov,121,,amarelo,transfermarkt
+2020-0013,CSKA Pamir Dushanbe,Artem Gaydash,121,,amarelo,transfermarkt
+2020-0013,Lokomotiv-Pamir,Emomali Akhmadkhon,121,,amarelo,transfermarkt
+2020-0014,Vakhsh Bokhtar,Ekhson Boboev,30,,amarelo,transfermarkt
+2020-0014,Istiqlol,Viktor Svezhov,53,,amarelo,transfermarkt
+2020-0014,Istiqlol,Khurshed-Timur Dzhuraev,67,,amarelo,transfermarkt
+2020-0014,Istiqlol,Rustam Soirov,68,,amarelo,transfermarkt
+2020-0014,Vakhsh Bokhtar,Umardzhon Sharipov,72,,amarelo,transfermarkt
+2020-0014,Vakhsh Bokhtar,Mukhammad Naskov,72,,amarelo,transfermarkt
+2020-0014,Vakhsh Bokhtar,Karomatullo Saidov,79,,amarelo,transfermarkt
+2020-0015,FK Khujand,Andrey Sidorov,121,,amarelo,transfermarkt
+2020-0015,FK Khujand,Sanzhar Rikhsiboev,121,,amarelo,transfermarkt
+2020-0015,Kuktosh Rudaki,Daler Yodgorov,121,,amarelo,transfermarkt
+2020-0015,Kuktosh Rudaki,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2020-0015,Kuktosh Rudaki,Mukhiddin Odilov,121,,amarelo,transfermarkt
+2020-0015,FK Khujand,Khurshed Beknazarov,121,,amarelo,transfermarkt
+2020-0015,FK Khujand,Firdavs Chakalov,121,,amarelo,transfermarkt
+2020-0015,Kuktosh Rudaki,Munir Davlatbekov,121,,amarelo,transfermarkt
+2020-0016,Fayzkand Hulbuk,Jasur Kurbonov,121,,amarelo,transfermarkt
+2020-0016,Istaravshan (2017),Kakhramon Khomidov,121,,amarelo,transfermarkt
+2020-0016,Fayzkand Hulbuk,Navruz Rustamov,121,,amarelo,transfermarkt
+2020-0016,Istaravshan (2017),Khuseyn Azizov,83,,vermelho,transfermarkt
+2020-0016,Istaravshan (2017),Khodzhiboy Ziyoev,90,,amarelo,transfermarkt
+2020-0016,Istaravshan (2017),Khodzhiboy Ziyoev,90,,vermelho,transfermarkt
+2020-0018,Vakhsh Bokhtar,Mukhammad Naskov,121,,amarelo,transfermarkt
+2020-0018,Vakhsh Bokhtar,Ekhson Boboev,121,,amarelo,transfermarkt
+2020-0018,Vakhsh Bokhtar,Sorbon Avgonov,121,,amarelo,transfermarkt
+2020-0018,Vakhsh Bokhtar,Naimdzhon Ibragimzoda,121,,amarelo,transfermarkt
+2020-0018,Lokomotiv-Pamir,Shakhrom Sulaymonov,121,,amarelo,transfermarkt
+2020-0018,Lokomotiv-Pamir,Ozodbek Pandzhiev,121,,amarelo,transfermarkt
+2020-0018,Lokomotiv-Pamir,Makhmud Pirov,121,,amarelo,transfermarkt
+2020-0018,Lokomotiv-Pamir,Makhmud Pirov,67,,vermelho,transfermarkt
+2020-0019,CSKA Pamir Dushanbe,Shodibek Gafforov,121,,amarelo,transfermarkt
+2020-0019,CSKA Pamir Dushanbe,Shervoni Mabatshoev,121,,amarelo,transfermarkt
+2020-0019,CSKA Pamir Dushanbe,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2020-0019,Dushanbe-83,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2020-0019,Dushanbe-83,Daler Imomnazarov,121,,amarelo,transfermarkt
+2020-0019,Dushanbe-83,Iddris Aminu,121,,amarelo,transfermarkt
+2020-0019,Dushanbe-83,Dilshod Rasulov,121,,amarelo,transfermarkt
+2020-0019,CSKA Pamir Dushanbe,Shamsiddin Kosimov,121,,amarelo,transfermarkt
+2020-0019,Dushanbe-83,Jones Agbley,121,,amarelo,transfermarkt
+2020-0019,CSKA Pamir Dushanbe,Komroni Mirzokhon,44,,vermelho,transfermarkt
+2020-0019,Dushanbe-83,Ismoil Alimardonov,44,,vermelho,transfermarkt
+2020-0020,FK Khujand,Fatkhullo Fatkhulloev,121,,amarelo,transfermarkt
+2020-0020,FK Khujand,Bakhtiyor Choriev,121,,amarelo,transfermarkt
+2020-0020,FK Khujand,Komron Mirzonazhod,121,,amarelo,transfermarkt
+2020-0020,Regar-TadAZ,Oyatullo Safarov,121,,amarelo,transfermarkt
+2020-0020,Regar-TadAZ,Dorobdzhon Ergashev,121,,amarelo,transfermarkt
+2020-0020,FK Khujand,Abdulmumin Zabirov,121,,amarelo,transfermarkt
+2020-0020,Regar-TadAZ,Nozim Babajanov,121,,amarelo,transfermarkt
+2020-0021,Fayzkand Hulbuk,Makhmadali Sadykov,121,,amarelo,transfermarkt
+2020-0021,Fayzkand Hulbuk,Samandar Sharipov,121,,amarelo,transfermarkt
+2020-0021,CSKA Pamir Dushanbe,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2020-0021,Fayzkand Hulbuk,Jamshed Murodov,121,,amarelo,transfermarkt
+2020-0022,Regar-TadAZ,Sherzod Makhamadiev,121,,amarelo,transfermarkt
+2020-0022,Istiqlol,Alisher Dzhalilov,121,,amarelo,transfermarkt
+2020-0023,FK Khujand,Bakhtiyor Choriev,121,,amarelo,transfermarkt
+2020-0023,FK Khujand,Abdulmumin Zabirov,121,,amarelo,transfermarkt
+2020-0023,Istaravshan (2017),Ilkhomdzhon Barotov,121,,amarelo,transfermarkt
+2020-0023,Istaravshan (2017),Dilovar Boykuziev,121,,amarelo,transfermarkt
+2020-0023,Istaravshan (2017),Bakhtovar Zokirov,121,,amarelo,transfermarkt
+2020-0023,FK Khujand,Komron Mirzonazhod,121,,amarelo,transfermarkt
+2020-0023,Istaravshan (2017),Azizdzhon Shamsiev,121,,amarelo,transfermarkt
+2020-0024,Vakhsh Bokhtar,Khuseyn Nurmatov,121,,amarelo,transfermarkt
+2020-0024,Vakhsh Bokhtar,Karomatullo Saidov,121,,amarelo,transfermarkt
+2020-0024,Vakhsh Bokhtar,Khudoydod Uzokov,121,,amarelo,transfermarkt
+2020-0024,Dushanbe-83,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2020-0024,Vakhsh Bokhtar,Naimdzhon Ibragimzoda,121,,amarelo,transfermarkt
+2020-0024,Dushanbe-83,Dilshod Rasulov,121,,amarelo,transfermarkt
+2020-0025,Lokomotiv-Pamir,Isroil Kholov,121,,amarelo,transfermarkt
+2020-0026,FK Khujand,Sirozh Khamroev,121,,amarelo,transfermarkt
+2020-0026,Fayzkand Hulbuk,Sayedi Kovussho,121,,amarelo,transfermarkt
+2020-0026,FK Khujand,Dilshod Bozorov,121,,amarelo,transfermarkt
+2020-0026,Fayzkand Hulbuk,Fakhriddin Safarzoda,121,,amarelo,transfermarkt
+2020-0027,Istaravshan (2017),Bakhtiyor Abdurakhmonov,121,,amarelo,transfermarkt
+2020-0027,Istaravshan (2017),Kakhramon Khomidov,121,,amarelo,transfermarkt
+2020-0027,Istaravshan (2017),Ilkhomdzhon Barotov,121,,amarelo,transfermarkt
+2020-0027,Istiqlol,Mukhammadjon Rakhimov,121,,amarelo,transfermarkt
+2020-0027,Istiqlol,Marko Milic,121,,amarelo,transfermarkt
+2020-0028,Lokomotiv-Pamir,Emomali Akhmadkhon,121,,amarelo,transfermarkt
+2020-0028,Regar-TadAZ,Oyatullo Safarov,121,,amarelo,transfermarkt
+2020-0028,Lokomotiv-Pamir,Shukhrat Elmurodov,121,,amarelo,transfermarkt
+2020-0029,Kuktosh Rudaki,Sultonsho Mirzoev,121,,amarelo,transfermarkt
+2020-0029,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,121,,amarelo,transfermarkt
+2020-0029,Kuktosh Rudaki,Daler Yodgorov,121,,amarelo,transfermarkt
+2020-0030,CSKA Pamir Dushanbe,Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2020-0030,CSKA Pamir Dushanbe,Shamsiddin Kosimov,121,,amarelo,transfermarkt
+2020-0030,Vakhsh Bokhtar,Karomatullo Saidov,121,,amarelo,transfermarkt
+2020-0030,Vakhsh Bokhtar,Mukhammad Naskov,121,,vermelho,transfermarkt
+2020-0030,CSKA Pamir Dushanbe,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2020-0030,Vakhsh Bokhtar,Ravshan Azizov,121,,amarelo,transfermarkt
+2020-0031,Vakhsh Bokhtar,Sunatullo Ismoilov,121,,amarelo,transfermarkt
+2020-0031,Fayzkand Hulbuk,Fakhriddin Safarzoda,121,,amarelo,transfermarkt
+2020-0032,CSKA Pamir Dushanbe,Dmytro Bondar,121,,amarelo,transfermarkt
+2020-0032,CSKA Pamir Dushanbe,Sukhrob Dzhalilov,121,,amarelo,transfermarkt
+2020-0032,Kuktosh Rudaki,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2020-0032,CSKA Pamir Dushanbe,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2020-0032,Kuktosh Rudaki,Munir Davlatbekov,121,,amarelo,transfermarkt
+2020-0033,Istaravshan (2017),Ilkhomdzhon Barotov,121,,amarelo,transfermarkt
+2020-0033,Istaravshan (2017),Nasim Rasulov,121,,amarelo,transfermarkt
+2020-0033,Istaravshan (2017),Khodzhiboy Ziyoev,121,,amarelo,transfermarkt
+2020-0033,Lokomotiv-Pamir,Dzhonibek Sharipov,121,,amarelo,transfermarkt
+2020-0034,Regar-TadAZ,Arash Akbari,121,,amarelo,transfermarkt
+2020-0034,Dushanbe-83,Jones Agbley,121,,amarelo,transfermarkt
+2020-0034,Regar-TadAZ,Oyatullo Safarov,121,,amarelo,transfermarkt
+2020-0034,Dushanbe-83,Daler Imomnazarov,121,,amarelo,transfermarkt
+2020-0035,FK Khujand,Firdavs Chakalov,121,,amarelo,transfermarkt
+2020-0035,FK Khujand,Bakhtiyor Choriev,121,,amarelo,transfermarkt
+2020-0035,Istiqlol,Marko Milic,121,,amarelo,transfermarkt
+2020-0035,Istiqlol,Alisher Dzhalilov,121,,amarelo,transfermarkt
+2020-0035,FK Khujand,Komron Mirzonazhod,121,,amarelo,transfermarkt
+2020-0035,Istiqlol,Viktor Svezhov,121,,amarelo,transfermarkt
+2020-0035,FK Khujand,Manuchekhr Safarov,87,,vermelho,transfermarkt
+2020-0037,FK Khujand,Dilshod Bozorov,121,,amarelo,transfermarkt
+2020-0037,FK Khujand,Alisher Barotov,121,,amarelo,transfermarkt
+2020-0037,Lokomotiv-Pamir,Shokhrukh Sangov,121,,amarelo,transfermarkt
+2020-0038,Dushanbe-83,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2020-0038,Dushanbe-83,Dilshod Rasulov,121,,amarelo,transfermarkt
+2020-0038,Dushanbe-83,Khurshed Abdulloev,121,,amarelo,transfermarkt
+2020-0039,CSKA Pamir Dushanbe,Artem Gaydash,121,,amarelo,transfermarkt
+2020-0039,Regar-TadAZ,Rasul Payzov,121,,amarelo,transfermarkt
+2020-0039,Regar-TadAZ,Akbar Bobomurodov,121,,amarelo,transfermarkt
+2020-0039,Regar-TadAZ,Parviz Bakhtiyorzoda,121,,amarelo,transfermarkt
+2020-0040,Vakhsh Bokhtar,Karomatullo Saidov,121,,amarelo,transfermarkt
+2020-0040,Vakhsh Bokhtar,Parviz Baki-Akhunov,121,,amarelo,transfermarkt
+2020-0040,Kuktosh Rudaki,Sultonsho Mirzoev,121,,amarelo,transfermarkt
+2020-0040,Kuktosh Rudaki,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2020-0040,Vakhsh Bokhtar,Naimdzhon Ibragimzoda,121,,amarelo,transfermarkt
+2020-0040,Kuktosh Rudaki,Abbos Ikramov,121,,amarelo,transfermarkt
+2020-0041,Kuktosh Rudaki,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2020-0041,Kuktosh Rudaki,Akhtam Kholboev,121,,amarelo,transfermarkt
+2020-0041,Fayzkand Hulbuk,Anvar Murodov,121,,amarelo,transfermarkt
+2020-0041,Fayzkand Hulbuk,Samandar Sharipov,121,,amarelo,transfermarkt
+2020-0041,Kuktosh Rudaki,Khikmatullo Rasulov,121,,amarelo,transfermarkt
+2020-0041,Fayzkand Hulbuk,Dilshodzhon Baratov,121,,amarelo,transfermarkt
+2020-0042,Regar-TadAZ,Khodzhiakbar Uzokov,121,,amarelo,transfermarkt
+2020-0042,Vakhsh Bokhtar,Naimdzhon Ibragimzoda,121,,amarelo,transfermarkt
+2020-0043,CSKA Pamir Dushanbe,Komroni Mirzokhon,121,,amarelo,transfermarkt
+2020-0043,CSKA Pamir Dushanbe,Sukhrob Dzhalilov,121,,amarelo,transfermarkt
+2020-0043,Istaravshan (2017),Azizdzhon Shamsiev,121,,amarelo,transfermarkt
+2020-0043,Istaravshan (2017),Bakhtovar Zokirov,121,,amarelo,transfermarkt
+2020-0043,Istaravshan (2017),Bakhtovar Zokirov,121,,amarelo,transfermarkt
+2020-0043,CSKA Pamir Dushanbe,Shervoni Mabatshoev,121,,amarelo,transfermarkt
+2020-0043,Istaravshan (2017),Zufardzhon Akbaraliev,121,,amarelo,transfermarkt
+2020-0044,Dushanbe-83,Parvizdzhon Khomidov,121,,amarelo,transfermarkt
+2020-0044,Dushanbe-83,Farkhod Kosimov,121,,amarelo,transfermarkt
+2020-0044,FK Khujand,Alisher Barotov,121,,amarelo,transfermarkt
+2020-0044,Dushanbe-83,Iddris Aminu,121,,amarelo,transfermarkt
+2020-0045,Istiqlol,Tabrez Islomov,121,,amarelo,transfermarkt
+2020-0045,Istiqlol,Ekhson Pandzhshanbe,121,,amarelo,transfermarkt
+2020-0045,Lokomotiv-Pamir,Emomali Akhmadkhon,121,,amarelo,transfermarkt
+2020-0051,FK Khujand,Jakhongir Ergashev,121,,amarelo,transfermarkt
+2020-0051,Lokomotiv-Pamir,Shakhrom Sulaymonov,121,,amarelo,transfermarkt
+2020-0051,Lokomotiv-Pamir,Shokhrukh Kirgizboev,121,,amarelo,transfermarkt
+2020-0051,Lokomotiv-Pamir,Emomali Akhmadkhon,121,,amarelo,transfermarkt
+2020-0051,FK Khujand,Naimdzhon Ibragimzoda,121,,amarelo,transfermarkt
+2020-0051,Lokomotiv-Pamir,Shukhrat Elmurodov,121,,amarelo,transfermarkt
+2020-0052,CSKA Pamir Dushanbe,Shervoni Mabatshoev,121,,amarelo,transfermarkt
+2020-0052,CSKA Pamir Dushanbe,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2020-0052,CSKA Pamir Dushanbe,Islom Usmonov,121,,amarelo,transfermarkt
+2020-0052,Regar-TadAZ,Parviz Bakhtiyorzoda,121,,amarelo,transfermarkt
+2020-0052,Regar-TadAZ,Arash Akbari,121,,amarelo,transfermarkt
+2020-0052,CSKA Pamir Dushanbe,Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2020-0052,Regar-TadAZ,Dilovarsho Ganiev,121,,amarelo,transfermarkt
+2020-0053,Istiqlol,Rustam Soirov,121,,amarelo,transfermarkt
+2020-0053,Fayzkand Hulbuk,Makhmadali Sadykov,121,,amarelo,transfermarkt
+2020-0053,Fayzkand Hulbuk,Khuvaydoi Gulmurod,121,,amarelo,transfermarkt
+2020-0053,Istiqlol,Vakhdat Khanonov,121,,amarelo,transfermarkt
+2020-0053,Fayzkand Hulbuk,Vaysiddin Safarov,121,,amarelo,transfermarkt
+2020-0054,Istaravshan (2017),Salam Ashurmamadov,121,,amarelo,transfermarkt
+2020-0054,Istaravshan (2017),Bakhtiyor Abdurakhmonov,121,,amarelo,transfermarkt
+2020-0054,Istaravshan (2017),Abdukakhkhor Kodirov,121,,amarelo,transfermarkt
+2020-0054,Dushanbe-83,Azimdzhon Karaev,121,,amarelo,transfermarkt
+2020-0054,Dushanbe-83,Luc Mendjana,121,,amarelo,transfermarkt
+2020-0054,Istaravshan (2017),Otabek Karimov,121,,amarelo,transfermarkt
+2020-0054,Dushanbe-83,Alisher Ergashev,121,,amarelo,transfermarkt
+2020-0055,Vakhsh Bokhtar,Umardzhon Sharipov,121,,amarelo,transfermarkt
+2020-0055,Vakhsh Bokhtar,Tony Bikatal,121,,amarelo,transfermarkt
+2020-0055,Kuktosh Rudaki,Saidkhodzha Mukhammad Sharifi,121,,amarelo,transfermarkt
+2020-0055,Kuktosh Rudaki,Kurbonali Boboev,121,,amarelo,transfermarkt
+2020-0055,Kuktosh Rudaki,Bunyod Shodiev,121,,amarelo,transfermarkt
+2020-0055,Vakhsh Bokhtar,Khudoydod Uzokov,121,,amarelo,transfermarkt
+2020-0055,Kuktosh Rudaki,Akhtam Kholboev,121,,amarelo,transfermarkt
+2020-0056,Istiqlol,Amirbek Dzhuraboev,121,,amarelo,transfermarkt
+2020-0056,Istiqlol,Vakhdat Khanonov,121,,amarelo,transfermarkt
+2020-0056,Istiqlol,Mukhammadjon Rakhimov,121,,amarelo,transfermarkt
+2020-0056,Istiqlol,Manuchekhr Dzhalilov,121,,amarelo,transfermarkt
+2020-0057,Kuktosh Rudaki,Saidkhodzha Mukhammad Sharifi,121,,amarelo,transfermarkt
+2020-0057,CSKA Pamir Dushanbe,Komroni Mirzokhon,121,,amarelo,transfermarkt
+2020-0057,Kuktosh Rudaki,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2020-0058,Regar-TadAZ,Dzhamoliddin Zardiev,121,,amarelo,transfermarkt
+2020-0058,Regar-TadAZ,Nozim Babajanov,121,,amarelo,transfermarkt
+2020-0058,Regar-TadAZ,Dorobdzhon Ergashev,121,,amarelo,transfermarkt
+2020-0058,Regar-TadAZ,Azizbek Khaitov,121,,amarelo,transfermarkt
+2020-0058,Dushanbe-83,Alisher Ergashev,121,,amarelo,transfermarkt
+2020-0058,Regar-TadAZ,Oyatullo Safarov,121,,amarelo,transfermarkt
+2020-0058,Dushanbe-83,Farkhod Kosimov,121,,amarelo,transfermarkt
+2020-0059,Vakhsh Bokhtar,Khuseyn Nurmatov,121,,amarelo,transfermarkt
+2020-0059,Vakhsh Bokhtar,Mukhammad Naskov,121,,amarelo,transfermarkt
+2020-0059,Vakhsh Bokhtar,Ravshan Azizov,121,,amarelo,transfermarkt
+2020-0059,Vakhsh Bokhtar,Tony Bikatal,121,,amarelo,transfermarkt
+2020-0059,Fayzkand Hulbuk,Sayedi Kovussho,121,,amarelo,transfermarkt
+2020-0059,Vakhsh Bokhtar,Parviz Baki-Akhunov,121,,amarelo,transfermarkt
+2020-0059,Fayzkand Hulbuk,Khodzhiakbar Uzokov,121,,amarelo,transfermarkt
+2020-0061,Dushanbe-83,Daler Imomnazarov,121,,amarelo,transfermarkt
+2020-0061,Dushanbe-83,Alisher Ergashev,121,,amarelo,transfermarkt
+2020-0062,Regar-TadAZ,Fatkhullo Boboev,121,,amarelo,transfermarkt
+2020-0062,Lokomotiv-Pamir,Siyovush Asrorov,121,,amarelo,transfermarkt
+2020-0062,Lokomotiv-Pamir,Shukhrat Elmurodov,121,,amarelo,transfermarkt
+2020-0062,Lokomotiv-Pamir,Islom Zoirov,121,,amarelo,transfermarkt
+2020-0062,Regar-TadAZ,Firuz Karaev,121,,amarelo,transfermarkt
+2020-0062,Lokomotiv-Pamir,Isroil Kholov,121,,amarelo,transfermarkt
+2020-0063,FK Khujand,Abdulmumin Zabirov,121,,amarelo,transfermarkt
+2020-0063,Fayzkand Hulbuk,Jasur Kurbonov,121,,amarelo,transfermarkt
+2020-0064,Istiqlol,Akhtam Nazarov,121,,amarelo,transfermarkt
+2020-0064,Istiqlol,Tabrez Islomov,121,,amarelo,transfermarkt
+2020-0064,Istiqlol,Vakhdat Khanonov,121,,amarelo,transfermarkt
+2020-0064,Istaravshan (2017),Bakhtiyor Abdurakhmonov,121,,amarelo,transfermarkt
+2020-0064,Istaravshan (2017),Kakhramon Khomidov,121,,amarelo,transfermarkt
+2020-0064,Istaravshan (2017),Abdukakhkhor Kodirov,121,,amarelo,transfermarkt
+2020-0064,Istaravshan (2017),Abdurakhmon Kurbonov,121,,amarelo,transfermarkt
+2020-0064,Istaravshan (2017),Abdurakhmon Kurbonov,121,,amarelo,transfermarkt
+2020-0064,Istiqlol,Manuchekhr Dzhalilov,121,,amarelo,transfermarkt
+2020-0064,Istaravshan (2017),Otabek Karimov,121,,amarelo,transfermarkt
+2020-0065,CSKA Pamir Dushanbe,Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2020-0065,Vakhsh Bokhtar,Ravshan Azizov,121,,amarelo,transfermarkt
+2020-0065,Vakhsh Bokhtar,Alassa Mfouapon,121,,amarelo,transfermarkt
+2020-0065,CSKA Pamir Dushanbe,Sukhrob Dzhalilov,121,,amarelo,transfermarkt
+2020-0065,Vakhsh Bokhtar,Sorbon Avgonov,121,,amarelo,transfermarkt
+2020-0066,Vakhsh Bokhtar,Khudoydod Uzokov,121,,amarelo,transfermarkt
+2020-0066,Dushanbe-83,Daler Imomnazarov,121,,amarelo,transfermarkt
+2020-0066,Dushanbe-83,Jones Agbley,121,,amarelo,transfermarkt
+2020-0066,Vakhsh Bokhtar,Jean Gatten,121,,vermelho,transfermarkt
+2020-0066,Dushanbe-83,Elchibek Rashidbekov,121,,amarelo,transfermarkt
+2020-0067,CSKA Pamir Dushanbe,Shervoni Mabatshoev,121,,amarelo,transfermarkt
+2020-0067,Fayzkand Hulbuk,Anvar Murodov,121,,amarelo,transfermarkt
+2020-0067,Fayzkand Hulbuk,Khuvaydoi Gulmurod,121,,amarelo,transfermarkt
+2020-0067,CSKA Pamir Dushanbe,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2020-0067,Fayzkand Hulbuk,Makhmadali Sadykov,121,,amarelo,transfermarkt
+2020-0071,Fayzkand Hulbuk,Fakhriddin Safarzoda,121,,amarelo,transfermarkt
+2020-0071,Fayzkand Hulbuk,Makhmadali Sadykov,121,,amarelo,transfermarkt
+2020-0072,Regar-TadAZ,Dorobdzhon Ergashev,121,,vermelho,transfermarkt
+2020-0072,Regar-TadAZ,Arash Akbari,121,,amarelo,transfermarkt
+2020-0072,Istaravshan (2017),Abdukakhkhor Kodirov,121,,amarelo,transfermarkt
+2020-0073,Lokomotiv-Pamir,Ozodbek Pandzhiev,121,,vermelho,transfermarkt
+2020-0073,Lokomotiv-Pamir,Islom Zoirov,121,,amarelo,transfermarkt
+2020-0073,Lokomotiv-Pamir,Emomali Akhmadkhon,121,,amarelo,transfermarkt
+2020-0082,Vakhsh Bokhtar,Umardzhon Sharipov,121,,amarelo,transfermarkt
+2020-0082,Vakhsh Bokhtar,Firdavs Alinazarov,121,,amarelo,transfermarkt
+2020-0082,Vakhsh Bokhtar,Sorbon Avgonov,121,,amarelo,transfermarkt
+2020-0082,Lokomotiv-Pamir,Shakhrom Sulaymonov,121,,amarelo,transfermarkt
+2020-0084,FK Khujand,Firdavs Chakalov,121,,amarelo,transfermarkt
+2020-0084,FK Khujand,Jakhongir Ergashev,121,,amarelo,transfermarkt
+2020-0084,Regar-TadAZ,Firuz Karaev,121,,amarelo,transfermarkt
+2021-0001,CSKA Pamir Dushanbe,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2021-0001,CSKA Pamir Dushanbe,Munir Davlatbekov,121,,amarelo,transfermarkt
+2021-0001,Fayzkand Hulbuk,Shokhrukh Sangov,121,,amarelo,transfermarkt
+2021-0001,Fayzkand Hulbuk,Azimdzhon Karaev,121,,amarelo,transfermarkt
+2021-0001,Fayzkand Hulbuk,Makhmadali Sadykov,121,,amarelo,transfermarkt
+2021-0001,Fayzkand Hulbuk,Makhmud Pirov,72,,vermelho,transfermarkt
+2021-0002,FK Khujand,Nozim Babajanov,121,,amarelo,transfermarkt
+2021-0002,Dushanbe-83,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2021-0002,Dushanbe-83,Daler Imomnazarov,121,,amarelo,transfermarkt
+2021-0003,Vakhsh Bokhtar,Mukhammad Naskov,121,,amarelo,transfermarkt
+2021-0003,Vakhsh Bokhtar,Jean Gatten,121,,amarelo,transfermarkt
+2021-0003,Eskhata Khujand,Parviz Aliev,121,,amarelo,transfermarkt
+2021-0003,Eskhata Khujand,Abdusamad Samadov,121,,amarelo,transfermarkt
+2021-0003,Eskhata Khujand,Bokhirdzon Sanginboev,121,,amarelo,transfermarkt
+2021-0004,Ravshan Kulob,Nodirbek Ibragimov,121,,amarelo,transfermarkt
+2021-0004,Ravshan Kulob,Bunyod Shodiev,121,,amarelo,transfermarkt
+2021-0004,Ravshan Kulob,Saydamiri Saydakhmad,121,,amarelo,transfermarkt
+2021-0004,Istaravshan (2017),Khurshid Olimov,121,,amarelo,transfermarkt
+2021-0004,Ravshan Kulob,Karomatullo Saidov,121,,amarelo,transfermarkt
+2021-0004,Istaravshan (2017),Shakhzod Shamsiddinov,121,,amarelo,transfermarkt
+2021-0004,Ravshan Kulob,Safarali Karimov,71,,vermelho,transfermarkt
+2021-0005,FK Khujand,Dilshod Bozorov,121,,amarelo,transfermarkt
+2021-0005,FK Khujand,Ekhson Boboev,121,,amarelo,transfermarkt
+2021-0005,Vakhsh Bokhtar,Umedzhon Sharipov,121,,amarelo,transfermarkt
+2021-0005,Vakhsh Bokhtar,Quaye Godson,121,,amarelo,transfermarkt
+2021-0005,Vakhsh Bokhtar,Ravshan Azizov,121,,amarelo,transfermarkt
+2021-0006,CSKA Pamir Dushanbe,Bilol Sulaymonov,121,,amarelo,transfermarkt
+2021-0006,CSKA Pamir Dushanbe,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2021-0006,CSKA Pamir Dushanbe,Iddris Aminu,121,,amarelo,transfermarkt
+2021-0006,Eskhata Khujand,Parviz Aliev,121,,amarelo,transfermarkt
+2021-0006,CSKA Pamir Dushanbe,Bekhruz Khayriev,121,,amarelo,transfermarkt
+2021-0006,Eskhata Khujand,Abdusamad Samadov,121,,amarelo,transfermarkt
+2021-0007,Ravshan Kulob,Benjamin Asamoah,121,,amarelo,transfermarkt
+2021-0007,Ravshan Kulob,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2021-0007,Ravshan Kulob,Zokirdzhon Abdulkhayrov,121,,amarelo,transfermarkt
+2021-0007,Fayzkand Hulbuk,Arash Akbari,121,,amarelo,transfermarkt
+2021-0007,Fayzkand Hulbuk,Junior Onana,121,,amarelo,transfermarkt
+2021-0007,Fayzkand Hulbuk,Dorobdzhon Ergashev,57,,vermelho,transfermarkt
+2021-0008,Istaravshan (2017),Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2021-0008,Istaravshan (2017),Saidmukhtor Azimov,121,,amarelo,transfermarkt
+2021-0008,Istaravshan (2017),Ilkhomdzhon Barotov,121,,amarelo,transfermarkt
+2021-0008,Kuktosh Rudaki,Saidkhodzha Mukhammad Sharifi,121,,amarelo,transfermarkt
+2021-0008,Kuktosh Rudaki,Mukhammadzhon Rakhmonov,121,,amarelo,transfermarkt
+2021-0008,Istaravshan (2017),Jakhongir Safarov,121,,amarelo,transfermarkt
+2021-0008,Kuktosh Rudaki,Alisher Kholmurodov,121,,amarelo,transfermarkt
+2021-0009,Fayzkand Hulbuk,Joseph Feumba,121,,amarelo,transfermarkt
+2021-0009,Kuktosh Rudaki,Mukhammad Salomzoda,121,,amarelo,transfermarkt
+2021-0009,Fayzkand Hulbuk,Arash Akbari,121,,amarelo,transfermarkt
+2021-0010,Dushanbe-83,Faromurz Saidov,121,,amarelo,transfermarkt
+2021-0010,Dushanbe-83,Alisher Ergashev,121,,amarelo,transfermarkt
+2021-0010,Vakhsh Bokhtar,Khudoydod Uzokov,121,,amarelo,transfermarkt
+2021-0010,Dushanbe-83,Amir Memari,121,,amarelo,transfermarkt
+2021-0011,CSKA Pamir Dushanbe,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2021-0011,FK Khujand,Maksim Grek,121,,amarelo,transfermarkt
+2021-0011,FK Khujand,Daler Yodgorov,121,,amarelo,transfermarkt
+2021-0011,FK Khujand,Dilshod Bozorov,121,,amarelo,transfermarkt
+2021-0011,CSKA Pamir Dushanbe,Komron Mirzonazhod,121,,amarelo,transfermarkt
+2021-0011,FK Khujand,Nozim Babajanov,121,,amarelo,transfermarkt
+2021-0012,Ravshan Kulob,Khasan Rustamov,121,,amarelo,transfermarkt
+2021-0012,Ravshan Kulob,Abdurakhmon Nozimov,121,,amarelo,transfermarkt
+2021-0012,Eskhata Khujand,Rustamdzhon Saburov,121,,amarelo,transfermarkt
+2021-0012,Ravshan Kulob,Benjamin Asamoah,121,,amarelo,transfermarkt
+2021-0012,Eskhata Khujand,Kakhramon Khomidov,121,,amarelo,transfermarkt
+2021-0013,CSKA Pamir Dushanbe,Shodibek Gafforov,121,,amarelo,transfermarkt
+2021-0013,Dushanbe-83,Farkhod Kosimov,121,,amarelo,transfermarkt
+2021-0013,Dushanbe-83,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2021-0013,Dushanbe-83,Daler Imomnazarov,121,,amarelo,transfermarkt
+2021-0013,CSKA Pamir Dushanbe,Komroni Mirzokhon,121,,amarelo,transfermarkt
+2021-0013,Dushanbe-83,Ion Arabadji,121,,amarelo,transfermarkt
+2021-0014,Istaravshan (2017),Ilkhomdzhon Barotov,121,,amarelo,transfermarkt
+2021-0014,Istaravshan (2017),Faridun Dekhkonov,121,,amarelo,transfermarkt
+2021-0014,Fayzkand Hulbuk,Arash Akbari,121,,amarelo,transfermarkt
+2021-0014,Istaravshan (2017),Saidmukhtor Azimov,121,,amarelo,transfermarkt
+2021-0014,Fayzkand Hulbuk,Joseph Feumba,121,,amarelo,transfermarkt
+2021-0015,Kuktosh Rudaki,Mukhammadzhon Rakhmonov,121,,amarelo,transfermarkt
+2021-0015,Eskhata Khujand,Shakhzod Abdurakhimov,121,,amarelo,transfermarkt
+2021-0015,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,121,,amarelo,transfermarkt
+2021-0016,FK Khujand,Artem Serdyuk,121,,amarelo,transfermarkt
+2021-0016,Ravshan Kulob,Rustam Rizoev,121,,amarelo,transfermarkt
+2021-0016,Ravshan Kulob,Zokirdzhon Abdulkhayrov,121,,amarelo,transfermarkt
+2021-0016,FK Khujand,Bakhtiyor Choriev,121,,amarelo,transfermarkt
+2021-0016,Ravshan Kulob,Benjamin Asamoah,121,,amarelo,transfermarkt
+2021-0017,Kuktosh Rudaki,Saidkhodzha Mukhammad Sharifi,121,,amarelo,transfermarkt
+2021-0017,Kuktosh Rudaki,Ismoil Alimardonov,121,,amarelo,transfermarkt
+2021-0017,Kuktosh Rudaki,Azizbek Sultonov,121,,amarelo,transfermarkt
+2021-0018,CSKA Pamir Dushanbe,Fatkhullo Fatkhulloev,121,,amarelo,transfermarkt
+2021-0018,CSKA Pamir Dushanbe,Komroni Mirzokhon,121,,amarelo,transfermarkt
+2021-0018,CSKA Pamir Dushanbe,Felix Tetteh,121,,amarelo,transfermarkt
+2021-0018,Vakhsh Bokhtar,Mukhammad Naskov,121,,amarelo,transfermarkt
+2021-0018,Vakhsh Bokhtar,Ravshan Azizov,121,,amarelo,transfermarkt
+2021-0019,Istaravshan (2017),Jakhongir Safarov,121,,amarelo,transfermarkt
+2021-0019,Istaravshan (2017),Faridun Dekhkonov,121,,amarelo,transfermarkt
+2021-0019,Eskhata Khujand,Mumindzhon Gadoyboev,121,,amarelo,transfermarkt
+2021-0019,Eskhata Khujand,Dilshodzhon Karimov,121,,amarelo,transfermarkt
+2021-0019,Eskhata Khujand,Mubindzhon Muminov,121,,amarelo,transfermarkt
+2021-0019,Istaravshan (2017),Bakhtiyor Kalandarov,90,3,vermelho,transfermarkt
+2021-0019,Istaravshan (2017),Kurbonali Boboev,90,3,vermelho,transfermarkt
+2021-0019,Eskhata Khujand,Dilshodzhon Karimov,90,3,vermelho,transfermarkt
+2021-0019,Eskhata Khujand,Mubindzhon Muminov,90,3,vermelho,transfermarkt
+2021-0020,Ravshan Kulob,Khasan Rustamov,121,,amarelo,transfermarkt
+2021-0020,Ravshan Kulob,Amirdzhoni Farrukhzod,121,,amarelo,transfermarkt
+2021-0020,Ravshan Kulob,Zokirdzhon Abdulkhayrov,121,,amarelo,transfermarkt
+2021-0020,Dushanbe-83,Daniel Tagoe,121,,amarelo,transfermarkt
+2021-0020,Dushanbe-83,Daler Imomnazarov,121,,amarelo,transfermarkt
+2021-0020,Dushanbe-83,Alisher Ergashev,121,,amarelo,transfermarkt
+2021-0020,Dushanbe-83,Luc Mendjana,121,,amarelo,transfermarkt
+2021-0021,Vakhsh Bokhtar,Quaye Godson,121,,amarelo,transfermarkt
+2021-0021,Vakhsh Bokhtar,Saidsho Bozorov,121,,amarelo,transfermarkt
+2021-0021,Vakhsh Bokhtar,Jean Gatten,121,,amarelo,transfermarkt
+2021-0021,Vakhsh Bokhtar,Khushvakht Mirov,121,,amarelo,transfermarkt
+2021-0021,Ravshan Kulob,Nodirbek Ibragimov,121,,amarelo,transfermarkt
+2021-0021,Ravshan Kulob,Benjamin Asamoah,121,,amarelo,transfermarkt
+2021-0021,Ravshan Kulob,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2021-0021,Ravshan Kulob,Saydamiri Saydakhmad,121,,amarelo,transfermarkt
+2021-0022,FK Khujand,Daler Yodgorov,121,,amarelo,transfermarkt
+2021-0022,FK Khujand,Khodzhiboy Ziyoev,121,,amarelo,transfermarkt
+2021-0022,FK Khujand,Parviz Bokiev,121,,amarelo,transfermarkt
+2021-0022,FK Khujand,Ekhson Boboev,121,,amarelo,transfermarkt
+2021-0022,Istaravshan (2017),Saidmukhtor Azimov,121,,amarelo,transfermarkt
+2021-0023,Kuktosh Rudaki,Sharafdzhon Solekhov,121,,amarelo,transfermarkt
+2021-0023,Kuktosh Rudaki,Alisher Kholmurodov,121,,amarelo,transfermarkt
+2021-0023,Kuktosh Rudaki,Ya Saturnin-Hermann,121,,amarelo,transfermarkt
+2021-0023,Dushanbe-83,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2021-0023,Dushanbe-83,Luc Mendjana,121,,amarelo,transfermarkt
+2021-0023,Kuktosh Rudaki,Alisher Kholmurodov,90,,vermelho,transfermarkt
+2021-0024,Eskhata Khujand,Amirdzhon Rakhimov,121,,amarelo,transfermarkt
+2021-0024,Eskhata Khujand,Shakhzod Abdurakhimov,121,,amarelo,transfermarkt
+2021-0024,Fayzkand Hulbuk,Joseph Feumba,121,,amarelo,transfermarkt
+2021-0025,CSKA Pamir Dushanbe,Fatkhullo Fatkhulloev,121,,amarelo,transfermarkt
+2021-0025,Istiqlol,Manuchekhr Dzhalilov,121,,amarelo,transfermarkt
+2021-0025,Istiqlol,Andriy Mishchenko,121,,amarelo,transfermarkt
+2021-0025,Istiqlol,Khurshed-Timur Dzhuraev,121,,amarelo,transfermarkt
+2021-0026,Istiqlol,Khurshed-Timur Dzhuraev,121,,amarelo,transfermarkt
+2021-0026,Kuktosh Rudaki,Mukhammad Salomzoda,121,,amarelo,transfermarkt
+2021-0027,Vakhsh Bokhtar,Nuriddin Khamrokulov,121,,amarelo,transfermarkt
+2021-0027,Vakhsh Bokhtar,Mukhammad Naskov,121,,amarelo,transfermarkt
+2021-0027,Vakhsh Bokhtar,Khushvakht Mirov,121,,amarelo,transfermarkt
+2021-0027,Kuktosh Rudaki,Mukhammadzhon Rakhmonov,121,,amarelo,transfermarkt
+2021-0027,Vakhsh Bokhtar,Sunatullo Ismoilov,121,,amarelo,transfermarkt
+2021-0027,Kuktosh Rudaki,Mukhammad Salomzoda,121,,amarelo,transfermarkt
+2021-0028,Istiqlol,Khurshed-Timur Dzhuraev,121,,amarelo,transfermarkt
+2021-0028,Eskhata Khujand,Dilshod Dadoboev,121,,amarelo,transfermarkt
+2021-0028,Istiqlol,Vakhdat Khanonov,121,,amarelo,transfermarkt
+2021-0028,Eskhata Khujand,Rustamdzhon Saburov,121,,amarelo,transfermarkt
+2021-0029,Dushanbe-83,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2021-0029,Dushanbe-83,Oraz Gayurov,121,,amarelo,transfermarkt
+2021-0029,Istaravshan (2017),Saidmukhtor Azimov,121,,amarelo,transfermarkt
+2021-0029,Dushanbe-83,Daniel Tagoe,121,,amarelo,transfermarkt
+2021-0030,CSKA Pamir Dushanbe,Shervoni Mabatshoev,121,,amarelo,transfermarkt
+2021-0030,CSKA Pamir Dushanbe,Elchibek Rashidbekov,121,,amarelo,transfermarkt
+2021-0030,CSKA Pamir Dushanbe,Iddris Aminu,121,,amarelo,transfermarkt
+2021-0030,Kuktosh Rudaki,Mukhammad Salomzoda,121,,amarelo,transfermarkt
+2021-0031,Dushanbe-83,Farkhod Kosimov,121,,amarelo,transfermarkt
+2021-0031,Fayzkand Hulbuk,Junior Onana,121,,amarelo,transfermarkt
+2021-0032,Vakhsh Bokhtar,Khudoydod Uzokov,121,,amarelo,transfermarkt
+2021-0032,Vakhsh Bokhtar,Jean Gatten,121,,amarelo,transfermarkt
+2021-0032,Istaravshan (2017),Khurshid Olimov,121,,amarelo,transfermarkt
+2021-0032,Istaravshan (2017),Jakhongir Safarov,121,,amarelo,transfermarkt
+2021-0032,Vakhsh Bokhtar,Ravshan Azizov,121,,amarelo,transfermarkt
+2021-0032,Istaravshan (2017),Abbos Ikramov,121,,amarelo,transfermarkt
+2021-0033,Eskhata Khujand,Bakhtovar Zokirov,121,,amarelo,transfermarkt
+2021-0033,Dushanbe-83,Luc Mendjana,121,,amarelo,transfermarkt
+2021-0033,Eskhata Khujand,Abdusamad Samadov,121,,amarelo,transfermarkt
+2021-0033,Dushanbe-83,Mukhammad Rizomov,121,,amarelo,transfermarkt
+2021-0034,Vakhsh Bokhtar,Khudoydod Uzokov,121,,amarelo,transfermarkt
+2021-0034,Fayzkand Hulbuk,Shokhrukh Sangov,121,,amarelo,transfermarkt
+2021-0034,Fayzkand Hulbuk,Abdukhalil Boronov,121,,amarelo,transfermarkt
+2021-0034,Fayzkand Hulbuk,Arthur Bougnone,121,,amarelo,transfermarkt
+2021-0034,Vakhsh Bokhtar,Mukhammad Naskov,121,,amarelo,transfermarkt
+2021-0034,Fayzkand Hulbuk,Makhmud Pirov,121,,amarelo,transfermarkt
+2021-0035,CSKA Pamir Dushanbe,Komron Mirzonazhod,121,,amarelo,transfermarkt
+2021-0035,CSKA Pamir Dushanbe,Sayedi Kovussho,121,,amarelo,transfermarkt
+2021-0035,Istaravshan (2017),Khurshid Olimov,121,,vermelho,transfermarkt
+2021-0035,CSKA Pamir Dushanbe,Shervoni Mabatshoev,121,,amarelo,transfermarkt
+2021-0035,Istaravshan (2017),Firuz Rakhmatov,121,,amarelo,transfermarkt
+2021-0036,Ravshan Kulob,Saydamiri Saydakhmad,121,,amarelo,transfermarkt
+2021-0036,CSKA Pamir Dushanbe,Shodibek Gafforov,121,,amarelo,transfermarkt
+2021-0036,Ravshan Kulob,Khasan Rustamov,121,,amarelo,transfermarkt
+2021-0037,FK Khujand,Alisher Barotov,121,,amarelo,transfermarkt
+2021-0037,FK Khujand,Khodzhiboy Ziyoev,121,,amarelo,transfermarkt
+2021-0037,Fayzkand Hulbuk,Dorobdzhon Ergashev,121,,amarelo,transfermarkt
+2021-0037,FK Khujand,Samandar Ochilov,121,,amarelo,transfermarkt
+2021-0037,Fayzkand Hulbuk,Arash Akbari,121,,amarelo,transfermarkt
+2021-0037,FK Khujand,Nozim Babajanov,88,,vermelho,transfermarkt
+2021-0037,Fayzkand Hulbuk,Abdukhalil Boronov,90,1,vermelho,transfermarkt
+2021-0038,FK Khujand,Parviz Bokiev,121,,amarelo,transfermarkt
+2021-0038,Eskhata Khujand,Mubindzhon Muminov,121,,amarelo,transfermarkt
+2021-0038,Eskhata Khujand,Shakhzod Abdurakhimov,121,,amarelo,transfermarkt
+2021-0038,FK Khujand,Khodzhiboy Ziyoev,121,,amarelo,transfermarkt
+2021-0038,Eskhata Khujand,Amirdzhon Khomidov,121,,amarelo,transfermarkt
+2021-0039,Ravshan Kulob,Abdurakhmon Nozimov,121,,amarelo,transfermarkt
+2021-0039,Ravshan Kulob,Benjamin Asamoah,121,,amarelo,transfermarkt
+2021-0039,Kuktosh Rudaki,Sukhrob Rakhmonov,121,,amarelo,transfermarkt
+2021-0040,Vakhsh Bokhtar,Tokhirdzhon Tagoyzoda,121,,amarelo,transfermarkt
+2021-0040,Vakhsh Bokhtar,Ravshan Azizov,121,,amarelo,transfermarkt
+2021-0041,Eskhata Khujand,Abdusamad Samadov,121,,amarelo,transfermarkt
+2021-0041,Eskhata Khujand,Shakhzod Abdurakhimov,121,,amarelo,transfermarkt
+2021-0041,Dushanbe-83,Daniel Tagoe,121,,amarelo,transfermarkt
+2021-0041,Dushanbe-83,Anushervon Navruzov,121,,amarelo,transfermarkt
+2021-0042,CSKA Pamir Dushanbe,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2021-0042,CSKA Pamir Dushanbe,Felix Tetteh,121,,amarelo,transfermarkt
+2021-0042,CSKA Pamir Dushanbe,Komron Ibrokhimov,121,,amarelo,transfermarkt
+2021-0043,Ravshan Kulob,Rustam Rizoev,121,,amarelo,transfermarkt
+2021-0043,Kuktosh Rudaki,Alizhon Alizhonov,121,,amarelo,transfermarkt
+2021-0043,Kuktosh Rudaki,Alizhon Alizhonov,121,,vermelho,transfermarkt
+2021-0043,Ravshan Kulob,Shodidzhon Murodov,121,,amarelo,transfermarkt
+2021-0043,Kuktosh Rudaki,Azizbek Sultonov,121,,amarelo,transfermarkt
+2021-0044,FK Khujand,Bakhtiyor Choriev,121,,amarelo,transfermarkt
+2021-0044,FK Khujand,Dilshod Bozorov,121,,amarelo,transfermarkt
+2021-0044,FK Khujand,Abdulmumin Zabirov,121,,amarelo,transfermarkt
+2021-0044,FK Khujand,Ekhson Boboev,121,,amarelo,transfermarkt
+2021-0044,Istiqlol,Mukhammadjon Rakhimov,121,,amarelo,transfermarkt
+2021-0045,Kuktosh Rudaki,Akhtam Kholboev,121,,amarelo,transfermarkt
+2021-0045,CSKA Pamir Dushanbe,Idan Ocran,121,,amarelo,transfermarkt
+2021-0045,Kuktosh Rudaki,Mukhammadzhon Rakhmonov,121,,amarelo,transfermarkt
+2021-0046,Istaravshan (2017),Kurbonali Boboev,121,,amarelo,transfermarkt
+2021-0046,Istaravshan (2017),Khurshid Olimov,121,,amarelo,transfermarkt
+2021-0046,Vakhsh Bokhtar,Sorbon Avgonov,121,,amarelo,transfermarkt
+2021-0046,Istaravshan (2017),Saidmukhtor Azimov,121,,amarelo,transfermarkt
+2021-0048,Dushanbe-83,Eradzh Radzhabov,121,,amarelo,transfermarkt
+2021-0048,Dushanbe-83,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2021-0048,Fayzkand Hulbuk,Khuvaydoi Gulmurod,121,,amarelo,transfermarkt
+2021-0048,Fayzkand Hulbuk,Fakhriddin Safarzoda,60,,vermelho,transfermarkt
+2021-0049,Ravshan Kulob,Kingsley Osei Effah,121,,amarelo,transfermarkt
+2021-0049,Ravshan Kulob,Daler Shomurodov,121,,amarelo,transfermarkt
+2021-0049,Istiqlol,Vakhdat Khanonov,121,,amarelo,transfermarkt
+2021-0049,Ravshan Kulob,Avaz Kamchinov,121,,amarelo,transfermarkt
+2021-0050,Dushanbe-83,Ion Arabadji,121,,amarelo,transfermarkt
+2021-0050,Dushanbe-83,Daniel Tagoe,121,,amarelo,transfermarkt
+2021-0051,Istaravshan (2017),Kurbonali Boboev,121,,amarelo,transfermarkt
+2021-0052,Vakhsh Bokhtar,Saidsho Bozorov,121,,amarelo,transfermarkt
+2021-0052,Kuktosh Rudaki,Saidkhodzha Mukhammad Sharifi,121,,amarelo,transfermarkt
+2021-0052,Kuktosh Rudaki,Sharafdzhon Solekhov,121,,amarelo,transfermarkt
+2021-0052,Kuktosh Rudaki,Alizhon Alizhonov,121,,amarelo,transfermarkt
+2021-0052,Vakhsh Bokhtar,Shakhrom Ismoilov,121,,amarelo,transfermarkt
+2021-0052,Kuktosh Rudaki,Rasul Payzov,121,,amarelo,transfermarkt
+2021-0053,FK Khujand,Alisher Barotov,121,,amarelo,transfermarkt
+2021-0053,FK Khujand,Khodzhiboy Ziyoev,121,,amarelo,transfermarkt
+2021-0053,Fayzkand Hulbuk,Khuvaydoi Gulmurod,121,,amarelo,transfermarkt
+2021-0053,FK Khujand,Parviz Bokiev,121,,amarelo,transfermarkt
+2021-0053,Fayzkand Hulbuk,Arash Akbari,121,,amarelo,transfermarkt
+2021-0053,Fayzkand Hulbuk,Khuvaydoi Gulmurod,52,,vermelho,transfermarkt
+2021-0054,CSKA Pamir Dushanbe,Shodibek Gafforov,121,,amarelo,transfermarkt
+2021-0054,CSKA Pamir Dushanbe,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2021-0054,CSKA Pamir Dushanbe,Iddris Aminu,121,,amarelo,transfermarkt
+2021-0054,Ravshan Kulob,Kingsley Osei Effah,121,,amarelo,transfermarkt
+2021-0054,Ravshan Kulob,Abdurakhmon Nozimov,61,,vermelho,transfermarkt
+2021-0055,Eskhata Khujand,Abdusamad Samadov,121,,amarelo,transfermarkt
+2021-0055,Istiqlol,Manuchekhr Dzhalilov,121,,amarelo,transfermarkt
+2021-0055,Eskhata Khujand,Dilshod Dadoboev,121,,amarelo,transfermarkt
+2021-0055,Eskhata Khujand,Dilshod Dadoboev,56,,vermelho,transfermarkt
+2021-0057,FK Khujand,Daler Barotov,121,,amarelo,transfermarkt
+2021-0057,FK Khujand,Parviz Bokiev,121,,amarelo,transfermarkt
+2021-0057,Istaravshan (2017),Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2021-0057,Istaravshan (2017),Otabek Karimov,121,,amarelo,transfermarkt
+2021-0057,Istaravshan (2017),Bakhtiyor Abdurakhmonov,121,,amarelo,transfermarkt
+2021-0057,FK Khujand,Firdavs Chakalov,121,,amarelo,transfermarkt
+2021-0057,Istaravshan (2017),Khuseyn Nurmatov,121,,amarelo,transfermarkt
+2021-0058,Vakhsh Bokhtar,Firdavs Alinazarov,121,,amarelo,transfermarkt
+2021-0058,Ravshan Kulob,Kingsley Osei Effah,121,,amarelo,transfermarkt
+2021-0058,Ravshan Kulob,Amirdzhoni Farrukhzod,121,,amarelo,transfermarkt
+2021-0058,Ravshan Kulob,Daler Shomurodov,121,,amarelo,transfermarkt
+2021-0058,Vakhsh Bokhtar,Khudoydod Uzokov,121,,amarelo,transfermarkt
+2021-0058,Ravshan Kulob,Rustam Rizoev,121,,amarelo,transfermarkt
+2021-0059,Dushanbe-83,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2021-0059,Dushanbe-83,Luc Mendjana,121,,amarelo,transfermarkt
+2021-0059,Kuktosh Rudaki,Alizhon Alizhonov,121,,amarelo,transfermarkt
+2021-0059,Dushanbe-83,Anushervon Navruzov,121,,amarelo,transfermarkt
+2021-0060,Eskhata Khujand,Abdurakhmon Uzokov,121,,amarelo,transfermarkt
+2021-0060,Fayzkand Hulbuk,Dorobdzhon Ergashev,121,,amarelo,transfermarkt
+2021-0060,Fayzkand Hulbuk,Arash Akbari,121,,amarelo,transfermarkt
+2021-0060,Fayzkand Hulbuk,Arthur Bougnone,121,,amarelo,transfermarkt
+2021-0060,Eskhata Khujand,Dilshodzhon Karimov,121,,amarelo,transfermarkt
+2021-0060,Fayzkand Hulbuk,Shokhrukh Sangov,121,,amarelo,transfermarkt
+2021-0061,CSKA Pamir Dushanbe,Komroni Mirzokhon,121,,amarelo,transfermarkt
+2021-0061,CSKA Pamir Dushanbe,Idan Ocran,121,,amarelo,transfermarkt
+2021-0061,CSKA Pamir Dushanbe,Iddris Aminu,121,,amarelo,transfermarkt
+2021-0061,Istiqlol,Ryota Noma,121,,amarelo,transfermarkt
+2021-0063,Istaravshan (2017),Ilkhomdzhon Barotov,121,,amarelo,transfermarkt
+2021-0063,Istaravshan (2017),Mukhammadali Azizboev,121,,amarelo,transfermarkt
+2021-0063,Istaravshan (2017),Akhrorbek Uktamov,121,,amarelo,transfermarkt
+2021-0063,Eskhata Khujand,Dilshodzhon Karimov,121,,amarelo,transfermarkt
+2021-0064,Vakhsh Bokhtar,Jean Gatten,121,,amarelo,transfermarkt
+2021-0064,Vakhsh Bokhtar,Khushvakht Mirov,121,,amarelo,transfermarkt
+2021-0064,Vakhsh Bokhtar,Parviz Baki-Akhunov,121,,amarelo,transfermarkt
+2021-0064,CSKA Pamir Dushanbe,Alidzhon Karomatullozoda,85,,vermelho,transfermarkt
+2021-0064,CSKA Pamir Dushanbe,Komroni Mirzokhon,90,,vermelho,transfermarkt
+2021-0064,Vakhsh Bokhtar,Jean Gatten,90,1,vermelho,transfermarkt
+2021-0064,Vakhsh Bokhtar,Nuriddin Khamrokulov,90,1,vermelho,transfermarkt
+2021-0065,FK Khujand,Abdulmumin Zabirov,121,,amarelo,transfermarkt
+2021-0065,FK Khujand,Parviz Aliev,121,,amarelo,transfermarkt
+2021-0065,FK Khujand,Naimdzhon Ibragimzoda,121,,amarelo,transfermarkt
+2021-0065,Kuktosh Rudaki,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2021-0065,FK Khujand,Alisher Barotov,121,,amarelo,transfermarkt
+2021-0065,Kuktosh Rudaki,Azizbek Sultonov,121,,amarelo,transfermarkt
+2021-0065,Kuktosh Rudaki,Azam Murodov,45,2,vermelho,transfermarkt
+2021-0066,Ravshan Kulob,Obed Owusu,121,,amarelo,transfermarkt
+2021-0066,Ravshan Kulob,Khasan Rustamov,121,,amarelo,transfermarkt
+2021-0066,Ravshan Kulob,Saidkhodzha Mukhammad Sharifi,121,,amarelo,transfermarkt
+2021-0066,Dushanbe-83,Nerrick Tettey,121,,amarelo,transfermarkt
+2021-0066,Ravshan Kulob,Shodidzhon Murodov,121,,amarelo,transfermarkt
+2021-0066,Dushanbe-83,Oraz Gayurov,121,,amarelo,transfermarkt
+2021-0067,Fayzkand Hulbuk,Anvar Murodov,121,,amarelo,transfermarkt
+2021-0067,Istiqlol,Islom Zoirov,121,,amarelo,transfermarkt
+2021-0067,Fayzkand Hulbuk,Arthur Bougnone,121,,amarelo,transfermarkt
+2021-0068,FK Khujand,Abdulmumin Zabirov,121,,amarelo,transfermarkt
+2021-0068,Ravshan Kulob,Safarali Karimov,121,,amarelo,transfermarkt
+2021-0068,Ravshan Kulob,Mukhriddin Akhmedov,121,,amarelo,transfermarkt
+2021-0068,Ravshan Kulob,Saydamiri Saydakhmad,121,,amarelo,transfermarkt
+2021-0068,Ravshan Kulob,Shodidzhon Murodov,121,,amarelo,transfermarkt
+2021-0068,FK Khujand,Nozim Babajanov,121,,amarelo,transfermarkt
+2021-0068,Ravshan Kulob,Daler Shomurodov,121,,amarelo,transfermarkt
+2021-0069,Istaravshan (2017),Jakhongir Safarov,121,,amarelo,transfermarkt
+2021-0069,Istaravshan (2017),Ilkhomdzhon Barotov,121,,amarelo,transfermarkt
+2021-0069,Istaravshan (2017),Khuseyn Nurmatov,121,,amarelo,transfermarkt
+2021-0069,Fayzkand Hulbuk,Jasur Kurbonov,121,,amarelo,transfermarkt
+2021-0070,Dushanbe-83,Faromurz Saidov,121,,amarelo,transfermarkt
+2021-0070,Dushanbe-83,Shavkati Khotam,121,,amarelo,transfermarkt
+2021-0070,CSKA Pamir Dushanbe,Komron Ibrokhimov,121,,amarelo,transfermarkt
+2021-0070,Dushanbe-83,Makhmud Pirov,121,,amarelo,transfermarkt
+2021-0071,Eskhata Khujand,Bokhirdzon Sanginboev,121,,amarelo,transfermarkt
+2021-0071,Eskhata Khujand,Rustamdzhon Saburov,121,,amarelo,transfermarkt
+2021-0071,Kuktosh Rudaki,Asadbek Islomov,121,,amarelo,transfermarkt
+2021-0071,Kuktosh Rudaki,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2021-0071,Eskhata Khujand,Abdurakhmon Uzokov,121,,amarelo,transfermarkt
+2021-0071,Kuktosh Rudaki,Bilol Sulaymonov,121,,amarelo,transfermarkt
+2021-0072,Istiqlol,Akhtam Nazarov,121,,amarelo,transfermarkt
+2021-0073,Fayzkand Hulbuk,Jasur Kurbonov,30,,vermelho,transfermarkt
+2021-0074,CSKA Pamir Dushanbe,Komron Mirzonazhod,121,,amarelo,transfermarkt
+2021-0074,CSKA Pamir Dushanbe,Sukhrob Dzhalilov,121,,amarelo,transfermarkt
+2021-0074,FK Khujand,Komron Tursunov,121,,amarelo,transfermarkt
+2021-0074,FK Khujand,Artem Serdyuk,121,,amarelo,transfermarkt
+2021-0074,CSKA Pamir Dushanbe,Idan Ocran,121,,amarelo,transfermarkt
+2021-0074,FK Khujand,Samandar Ochilov,121,,amarelo,transfermarkt
+2021-0075,Dushanbe-83,Alisher Kholmurodov,121,,amarelo,transfermarkt
+2021-0075,Dushanbe-83,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2021-0075,Dushanbe-83,Ismoil Alimardonov,121,,amarelo,transfermarkt
+2021-0076,Kuktosh Rudaki,Sobirdzhon Kholmatov,121,,amarelo,transfermarkt
+2021-0076,Kuktosh Rudaki,Akhtam Kholboev,121,,amarelo,transfermarkt
+2021-0076,Kuktosh Rudaki,Azizbek Sultonov,121,,amarelo,transfermarkt
+2021-0076,Fayzkand Hulbuk,Dorobdzhon Ergashev,121,,amarelo,transfermarkt
+2021-0076,Fayzkand Hulbuk,Abbos Andalibov,121,,amarelo,transfermarkt
+2021-0076,Fayzkand Hulbuk,Arthur Bougnone,121,,amarelo,transfermarkt
+2021-0076,Fayzkand Hulbuk,Lucas Kevin N'Dy,121,,amarelo,transfermarkt
+2021-0076,Kuktosh Rudaki,Asadbek Islomov,121,,amarelo,transfermarkt
+2021-0076,Fayzkand Hulbuk,Khuvaydoi Gulmurod,121,,amarelo,transfermarkt
+2021-0077,Ravshan Kulob,Benjamin Asamoah,121,,amarelo,transfermarkt
+2021-0077,Eskhata Khujand,Abdurakhmon Uzokov,121,,amarelo,transfermarkt
+2021-0077,Ravshan Kulob,Obed Owusu,121,,amarelo,transfermarkt
+2021-0077,Eskhata Khujand,Sokhib Khakimov,121,,amarelo,transfermarkt
+2021-0078,Istiqlol,Alisher Dzhalilov,121,,amarelo,transfermarkt
+2021-0078,Istaravshan (2017),Jakhongir Safarov,121,,amarelo,transfermarkt
+2021-0078,Istaravshan (2017),Ilkhomdzhon Barotov,121,,amarelo,transfermarkt
+2021-0078,Istiqlol,Zoir Dzhuraboev,121,,amarelo,transfermarkt
+2021-0078,Istaravshan (2017),Saidmukhtor Azimov,121,,amarelo,transfermarkt
+2021-0079,Vakhsh Bokhtar,Umardzhon Sharipov,121,,amarelo,transfermarkt
+2021-0079,Vakhsh Bokhtar,Nuriddin Khamrokulov,121,,amarelo,transfermarkt
+2021-0079,Vakhsh Bokhtar,Mukhammad Naskov,121,,amarelo,transfermarkt
+2021-0079,Vakhsh Bokhtar,Ravshan Azizov,121,,amarelo,transfermarkt
+2021-0079,FK Khujand,Samandar Ochilov,121,,amarelo,transfermarkt
+2021-0079,Vakhsh Bokhtar,Khudoydod Uzokov,121,,amarelo,transfermarkt
+2021-0079,Vakhsh Bokhtar,Khudoydod Uzokov,75,,vermelho,transfermarkt
+2021-0080,Ravshan Kulob,Navruz Rustamov,121,,amarelo,transfermarkt
+2021-0080,Fayzkand Hulbuk,Lucas Kevin N'Dy,121,,amarelo,transfermarkt
+2021-0081,Istiqlol,Manuchekhr Dzhalilov,121,,amarelo,transfermarkt
+2021-0081,Dushanbe-83,Khurshed Abdulloev,121,,amarelo,transfermarkt
+2021-0081,Istiqlol,Petar Patev,121,,amarelo,transfermarkt
+2021-0081,Dushanbe-83,Sukhrob Asoev,121,,amarelo,transfermarkt
+2021-0082,CSKA Pamir Dushanbe,Sukhrob Dzhalilov,121,,amarelo,transfermarkt
+2021-0082,CSKA Pamir Dushanbe,Elchibek Rashidbekov,121,,amarelo,transfermarkt
+2021-0082,Eskhata Khujand,Abdusamad Samadov,121,,amarelo,transfermarkt
+2021-0082,CSKA Pamir Dushanbe,Sayedi Kovussho,121,,amarelo,transfermarkt
+2021-0082,Eskhata Khujand,Akhror Inoyatov,121,,amarelo,transfermarkt
+2021-0083,Istaravshan (2017),Khuseyn Nurmatov,121,,amarelo,transfermarkt
+2021-0083,Kuktosh Rudaki,Amirdzhon Safarov,121,,amarelo,transfermarkt
+2021-0083,Kuktosh Rudaki,Mukhiddin Odilov,121,,amarelo,transfermarkt
+2021-0083,Kuktosh Rudaki,Bunyod Shodiev,121,,amarelo,transfermarkt
+2021-0083,Kuktosh Rudaki,Akhtam Kholboev,121,,amarelo,transfermarkt
+2021-0083,Istaravshan (2017),Bakhtiyor Choriev,121,,amarelo,transfermarkt
+2021-0083,Kuktosh Rudaki,Sobirdzhon Kholmatov,121,,amarelo,transfermarkt
+2021-0084,Vakhsh Bokhtar,Ravshan Azizov,121,,amarelo,transfermarkt
+2021-0084,Eskhata Khujand,Akhror Inoyatov,121,,amarelo,transfermarkt
+2021-0084,Eskhata Khujand,Mubindzhon Muminov,121,,amarelo,transfermarkt
+2021-0084,Vakhsh Bokhtar,Mukhammad Naskov,121,,amarelo,transfermarkt
+2021-0084,Eskhata Khujand,Abdurakhmon Uzokov,121,,amarelo,transfermarkt
+2021-0085,FK Khujand,Firdavs Abdusalimov,121,,amarelo,transfermarkt
+2021-0085,FK Khujand,Alisher Barotov,121,,amarelo,transfermarkt
+2021-0085,FK Khujand,Naimdzhon Ibragimzoda,121,,amarelo,transfermarkt
+2021-0085,Dushanbe-83,Parvizdzhon Khomidov,121,,amarelo,transfermarkt
+2021-0085,Dushanbe-83,Caleb Ofori-Manu,121,,amarelo,transfermarkt
+2021-0085,FK Khujand,Ekhson Boboev,121,,amarelo,transfermarkt
+2021-0085,Dushanbe-83,Nerrick Tettey,121,,amarelo,transfermarkt
+2021-0086,Ravshan Kulob,Benjamin Asamoah,121,,amarelo,transfermarkt
+2021-0086,Ravshan Kulob,Avaz Kamchinov,121,,amarelo,transfermarkt
+2021-0086,Istaravshan (2017),Faridun Dekhkonov,121,,amarelo,transfermarkt
+2021-0086,Ravshan Kulob,Safarali Karimov,121,,amarelo,transfermarkt
+2021-0086,Istaravshan (2017),Bakhtiyor Choriev,121,,amarelo,transfermarkt
+2021-0087,Fayzkand Hulbuk,Jasur Kurbonov,121,,amarelo,transfermarkt
+2021-0087,Fayzkand Hulbuk,Oybek Abdugafforov,121,,amarelo,transfermarkt
+2021-0088,Istiqlol,Petar Patev,121,,amarelo,transfermarkt
+2021-0088,Kuktosh Rudaki,Nasimdzon Makhmadiev,121,,amarelo,transfermarkt
+2021-0088,Istiqlol,Amirbek Dzhuraboev,87,,vermelho,transfermarkt
+2021-0089,Istiqlol,Rustam Soirov,121,,amarelo,transfermarkt
+2021-0089,Istiqlol,Manuchekhr Dzhalilov,121,,amarelo,transfermarkt
+2021-0089,Ravshan Kulob,Saydamiri Saydakhmad,121,,amarelo,transfermarkt
+2021-0090,CSKA Pamir Dushanbe,Fatkhullo Fatkhulloev,121,,amarelo,transfermarkt
+2021-0090,CSKA Pamir Dushanbe,Idan Ocran,121,,amarelo,transfermarkt
+2021-0090,CSKA Pamir Dushanbe,Rahat Japarov,121,,amarelo,transfermarkt
+2021-0090,CSKA Pamir Dushanbe,Sukhrob Dzhalilov,121,,amarelo,transfermarkt
+2021-0090,Eskhata Khujand,Dilshodzhon Karimov,121,,amarelo,transfermarkt
+2021-0090,Eskhata Khujand,Abdurakhmon Uzokov,121,,amarelo,transfermarkt
+2021-0090,CSKA Pamir Dushanbe,Komron Ibrokhimov,121,,amarelo,transfermarkt
+2021-0090,Eskhata Khujand,Rustamdzhon Saburov,90,8,vermelho,transfermarkt
+2021-0091,Istaravshan (2017),Jakhongir Safarov,121,,amarelo,transfermarkt
+2021-0091,Istaravshan (2017),Jafar Ismoilov,121,,amarelo,transfermarkt
+2021-0091,Fayzkand Hulbuk,Anvar Murodov,121,,amarelo,transfermarkt
+2021-0091,Fayzkand Hulbuk,Khuvaydoi Gulmurod,121,,amarelo,transfermarkt
+2021-0091,Fayzkand Hulbuk,Joseph Feumba,121,,amarelo,transfermarkt
+2021-0091,Fayzkand Hulbuk,Lucas Kevin N'Dy,121,,amarelo,transfermarkt
+2021-0091,Istaravshan (2017),Shakhzod Mamurdzhonov,121,,amarelo,transfermarkt
+2021-0091,Fayzkand Hulbuk,Abdukhalil Boronov,121,,amarelo,transfermarkt
+2021-0092,FK Khujand,Firdavs Abdusalimov,121,,amarelo,transfermarkt
+2021-0092,Dushanbe-83,Nerrick Tettey,121,,amarelo,transfermarkt
+2021-0092,Dushanbe-83,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2021-0092,FK Khujand,Daler Yodgorov,121,,amarelo,transfermarkt
+2021-0092,Dushanbe-83,Caleb Ofori-Manu,121,,amarelo,transfermarkt
+2021-0093,Kuktosh Rudaki,Bunyod Shodiev,121,,amarelo,transfermarkt
+2021-0093,Vakhsh Bokhtar,Firdavs Alinazarov,121,,amarelo,transfermarkt
+2021-0093,Kuktosh Rudaki,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2021-0094,Istiqlol,Alisher Dzhalilov,121,,amarelo,transfermarkt
+2021-0094,Istiqlol,Andriy Mishchenko,121,,amarelo,transfermarkt
+2021-0094,Istiqlol,Petar Patev,121,,amarelo,transfermarkt
+2021-0094,Istiqlol,Manuchekhr Safarov,121,,amarelo,transfermarkt
+2021-0094,Ravshan Kulob,Mukhriddin Akhmedov,121,,amarelo,transfermarkt
+2021-0094,Ravshan Kulob,Benjamin Asamoah,121,,amarelo,transfermarkt
+2021-0094,Ravshan Kulob,Saydamiri Saydakhmad,121,,amarelo,transfermarkt
+2021-0094,Istiqlol,Shervoni Mabatshoev,121,,amarelo,transfermarkt
+2021-0094,Ravshan Kulob,Obed Owusu,121,,amarelo,transfermarkt
+2021-0094,Ravshan Kulob,Saydamiri Saydakhmad,79,,vermelho,transfermarkt
+2021-0095,FK Khujand,Firdavs Abdusalimov,121,,amarelo,transfermarkt
+2021-0095,Fayzkand Hulbuk,Khuvaydoi Gulmurod,121,,amarelo,transfermarkt
+2021-0095,Fayzkand Hulbuk,Khuvaydoi Gulmurod,41,,vermelho,transfermarkt
+2021-0096,Vakhsh Bokhtar,Khudoydod Uzokov,121,,amarelo,transfermarkt
+2021-0096,Vakhsh Bokhtar,Parviz Baki-Akhunov,121,,amarelo,transfermarkt
+2021-0096,Vakhsh Bokhtar,Jean Gatten,121,,amarelo,transfermarkt
+2021-0096,Istiqlol,Manuchekhr Dzhalilov,121,,amarelo,transfermarkt
+2021-0096,Vakhsh Bokhtar,Tony Bikatal,121,,amarelo,transfermarkt
+2021-0096,Istiqlol,Oleksiy Larin,121,,amarelo,transfermarkt
+2021-0097,Eskhata Khujand,Narzullo Radzhabov,121,,amarelo,transfermarkt
+2021-0097,Dushanbe-83,Parvizdzhon Khomidov,121,,amarelo,transfermarkt
+2021-0098,CSKA Pamir Dushanbe,Iddris Aminu,121,,amarelo,transfermarkt
+2021-0098,Ravshan Kulob,Safarali Karimov,121,,amarelo,transfermarkt
+2021-0098,CSKA Pamir Dushanbe,Iddris Aminu,64,,vermelho,transfermarkt
+2021-0098,Ravshan Kulob,Safarali Karimov,87,,vermelho,transfermarkt
+2021-0099,Istaravshan (2017),Jakhongir Safarov,121,,amarelo,transfermarkt
+2021-0099,Istaravshan (2017),Faridun Dekhkonov,121,,amarelo,transfermarkt
+2021-0099,Kuktosh Rudaki,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2021-0099,Kuktosh Rudaki,Alisher Shukurov,121,,amarelo,transfermarkt
+2021-0099,Istaravshan (2017),Manuchekhr Akhmedov,121,,amarelo,transfermarkt
+2021-0099,Kuktosh Rudaki,Azam Murodov,121,,amarelo,transfermarkt
+2021-0100,CSKA Pamir Dushanbe,Komron Ibrokhimov,121,,amarelo,transfermarkt
+2021-0100,Dushanbe-83,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2021-0101,FK Khujand,Khodzhiboy Ziyoev,121,,amarelo,transfermarkt
+2021-0101,Kuktosh Rudaki,Amirdzhon Safarov,121,,amarelo,transfermarkt
+2021-0101,Kuktosh Rudaki,Mukhiddin Odilov,121,,amarelo,transfermarkt
+2021-0101,Kuktosh Rudaki,Mukhammad Gulaev,121,,amarelo,transfermarkt
+2021-0101,FK Khujand,Olim Karimov,121,,amarelo,transfermarkt
+2021-0101,Kuktosh Rudaki,Asadbek Islomov,121,,amarelo,transfermarkt
+2021-0102,Eskhata Khujand,Dilshodzhon Karimov,121,,amarelo,transfermarkt
+2021-0102,Eskhata Khujand,Akhror Inoyatov,121,,amarelo,transfermarkt
+2021-0102,Eskhata Khujand,Abdurakhmon Uzokov,121,,amarelo,transfermarkt
+2021-0102,Fayzkand Hulbuk,Azimdzhon Karaev,121,,amarelo,transfermarkt
+2021-0103,Istaravshan (2017),Ilkhomdzhon Barotov,121,,amarelo,transfermarkt
+2021-0103,Istiqlol,Amirbek Dzhuraboev,121,,amarelo,transfermarkt
+2021-0103,Istaravshan (2017),Manuchekhr Akhmedov,121,,amarelo,transfermarkt
+2021-0104,Ravshan Kulob,Kingsley Osei Effah,121,,amarelo,transfermarkt
+2021-0104,Vakhsh Bokhtar,Saidsho Bozorov,121,,amarelo,transfermarkt
+2021-0104,Ravshan Kulob,Amirdzhoni Farrukhzod,121,,amarelo,transfermarkt
+2021-0105,Dushanbe-83,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2021-0105,Dushanbe-83,Caleb Ofori-Manu,121,,amarelo,transfermarkt
+2021-0105,Ravshan Kulob,Navruz Rustamov,121,,amarelo,transfermarkt
+2021-0105,Dushanbe-83,Parvizdzhon Khomidov,121,,amarelo,transfermarkt
+2021-0106,Eskhata Khujand,Abdurakhmon Uzokov,121,,amarelo,transfermarkt
+2021-0106,Eskhata Khujand,Shakhzod Abdurakhimov,121,,amarelo,transfermarkt
+2021-0106,Kuktosh Rudaki,Bilol Sulaymonov,121,,amarelo,transfermarkt
+2021-0107,Vakhsh Bokhtar,Ravshan Azizov,121,,amarelo,transfermarkt
+2021-0107,Vakhsh Bokhtar,Parviz Baki-Akhunov,121,,amarelo,transfermarkt
+2021-0107,Istaravshan (2017),Saidmukhtor Azimov,121,,amarelo,transfermarkt
+2021-0107,Istaravshan (2017),Mukhammadali Azizboev,121,,amarelo,transfermarkt
+2021-0107,Vakhsh Bokhtar,Mukhammad Naskov,121,,amarelo,transfermarkt
+2021-0107,Istaravshan (2017),Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2021-0107,Vakhsh Bokhtar,Tony Bikatal,121,,amarelo,transfermarkt
+2021-0107,Vakhsh Bokhtar,Mukhammad Naskov,76,,vermelho,transfermarkt
+2021-0107,Istaravshan (2017),Bakhtiyor Kalandarov,79,,vermelho,transfermarkt
+2021-0108,CSKA Pamir Dushanbe,Sukhrob Dzhalilov,121,,amarelo,transfermarkt
+2021-0108,CSKA Pamir Dushanbe,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2021-0108,Fayzkand Hulbuk,Anvar Murodov,121,,amarelo,transfermarkt
+2021-0108,Fayzkand Hulbuk,Shokhrukh Sangov,121,,amarelo,transfermarkt
+2021-0108,CSKA Pamir Dushanbe,Rahat Japarov,121,,amarelo,transfermarkt
+2021-0108,Fayzkand Hulbuk,Lucas Kevin N'Dy,121,,amarelo,transfermarkt
+2021-0109,FK Khujand,Firdavs Abdusalimov,121,,amarelo,transfermarkt
+2021-0109,FK Khujand,Dilshod Bozorov,121,,amarelo,transfermarkt
+2021-0109,Istiqlol,Manuchekhr Dzhalilov,121,,amarelo,transfermarkt
+2021-0109,Istiqlol,Amirbek Dzhuraboev,121,,amarelo,transfermarkt
+2021-0109,Istiqlol,Rustam Soirov,121,,amarelo,transfermarkt
+2021-0109,FK Khujand,Olim Karimov,121,,amarelo,transfermarkt
+2021-0109,Istiqlol,Alisher Dzhalilov,121,,amarelo,transfermarkt
+2021-0110,Vakhsh Bokhtar,Ravshan Azizov,121,,amarelo,transfermarkt
+2021-0110,Vakhsh Bokhtar,Sorbon Avgonov,121,,amarelo,transfermarkt
+2021-0110,Vakhsh Bokhtar,Jean Gatten,121,,amarelo,transfermarkt
+2021-0110,Eskhata Khujand,Dilshodzhon Karimov,121,,amarelo,transfermarkt
+2021-0110,Eskhata Khujand,Rustamdzhon Saburov,121,,amarelo,transfermarkt
+2021-0110,Eskhata Khujand,Firdavs Ikrombekov,121,,amarelo,transfermarkt
+2021-0110,Vakhsh Bokhtar,Khudoydod Uzokov,121,,amarelo,transfermarkt
+2021-0110,Eskhata Khujand,Abdusamad Samadov,121,,amarelo,transfermarkt
+2021-0111,Istaravshan (2017),Faridun Dekhkonov,121,,amarelo,transfermarkt
+2021-0111,Istaravshan (2017),Asadbek Ziyozoda,121,,amarelo,transfermarkt
+2021-0111,Istaravshan (2017),Ilkhomdzhon Barotov,121,,amarelo,transfermarkt
+2021-0112,CSKA Pamir Dushanbe,Komron Mirzonazhod,121,,amarelo,transfermarkt
+2021-0112,CSKA Pamir Dushanbe,Luc Mendjana,121,,amarelo,transfermarkt
+2021-0112,Istiqlol,Petar Patev,121,,amarelo,transfermarkt
+2021-0112,CSKA Pamir Dushanbe,Komroni Mirzokhon,121,,amarelo,transfermarkt
+2021-0112,Istiqlol,Andriy Mishchenko,121,,amarelo,transfermarkt
+2021-0113,Ravshan Kulob,Saidkhodzha Mukhammad Sharifi,121,,amarelo,transfermarkt
+2021-0113,Ravshan Kulob,Navruz Rustamov,121,,amarelo,transfermarkt
+2021-0114,Kuktosh Rudaki,Noti Bries,121,,amarelo,transfermarkt
+2021-0114,Dushanbe-83,Mekhrobdzhon Azimov,121,,amarelo,transfermarkt
+2021-0114,Kuktosh Rudaki,Nasimdzon Makhmadiev,121,,amarelo,transfermarkt
+2021-0114,Dushanbe-83,Alisher Kholmurodov,121,,amarelo,transfermarkt
+2021-0115,Ravshan Kulob,Navruz Rustamov,121,,amarelo,transfermarkt
+2021-0115,Ravshan Kulob,Avaz Kamchinov,121,,amarelo,transfermarkt
+2021-0115,Istaravshan (2017),Jafar Ismoilov,121,,amarelo,transfermarkt
+2021-0115,Ravshan Kulob,Firdavs Ikromov,121,,amarelo,transfermarkt
+2021-0115,Istaravshan (2017),Shakhzod Mamurdzhonov,121,,amarelo,transfermarkt
+2021-0115,Istaravshan (2017),Shakhzod Mamurdzhonov,90,3,vermelho,transfermarkt
+2021-0116,FK Khujand,Dilshod Bozorov,121,,amarelo,transfermarkt
+2021-0116,FK Khujand,Artem Serdyuk,121,,amarelo,transfermarkt
+2021-0116,Vakhsh Bokhtar,Tony Bikatal,121,,amarelo,transfermarkt
+2021-0117,Dushanbe-83,Khurshed Abdulloev,121,,amarelo,transfermarkt
+2021-0117,Fayzkand Hulbuk,Oybek Abdugafforov,121,,amarelo,transfermarkt
+2021-0117,Fayzkand Hulbuk,Lucas Kevin N'Dy,121,,amarelo,transfermarkt
+2021-0117,Dushanbe-83,Jamshed Murodov,121,,amarelo,transfermarkt
+2021-0117,Fayzkand Hulbuk,Anvar Murodov,121,,amarelo,transfermarkt
+2021-0118,Eskhata Khujand,Akhror Inoyatov,121,,amarelo,transfermarkt
+2021-0118,Eskhata Khujand,Shakhzod Abdurakhimov,121,,amarelo,transfermarkt
+2021-0118,Istiqlol,Shervoni Mabatshoev,121,,amarelo,transfermarkt
+2021-0118,Eskhata Khujand,Abdusamad Samadov,121,,amarelo,transfermarkt
+2021-0118,Eskhata Khujand,Akhror Inoyatov,54,,vermelho,transfermarkt
+2021-0119,Kuktosh Rudaki,Bilol Sulaymonov,121,,amarelo,transfermarkt
+2021-0119,Kuktosh Rudaki,Azizbek Sultonov,121,,amarelo,transfermarkt
+2021-0119,CSKA Pamir Dushanbe,Idan Ocran,121,,amarelo,transfermarkt
+2021-0119,Kuktosh Rudaki,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2021-0120,Kuktosh Rudaki,Bunyod Shodiev,121,,amarelo,transfermarkt
+2021-0120,Fayzkand Hulbuk,Dorobdzhon Ergashev,121,,amarelo,transfermarkt
+2021-0120,Kuktosh Rudaki,Nodirbek Ibragimov,121,,amarelo,transfermarkt
+2021-0120,Fayzkand Hulbuk,Anvar Murodov,121,,amarelo,transfermarkt
+2021-0121,Istaravshan (2017),Jafar Ismoilov,121,,amarelo,transfermarkt
+2021-0121,Istaravshan (2017),Dilovar Boykuziev,121,,amarelo,transfermarkt
+2021-0121,Eskhata Khujand,Mubindzhon Muminov,121,,amarelo,transfermarkt
+2021-0122,CSKA Pamir Dushanbe,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2021-0122,CSKA Pamir Dushanbe,Elchibek Rashidbekov,121,,amarelo,transfermarkt
+2021-0122,CSKA Pamir Dushanbe,Sayedi Kovussho,121,,amarelo,transfermarkt
+2021-0122,Vakhsh Bokhtar,Sunatullo Ismoilov,121,,amarelo,transfermarkt
+2021-0122,Vakhsh Bokhtar,Jean Gatten,121,,amarelo,transfermarkt
+2021-0122,CSKA Pamir Dushanbe,Komroni Mirzokhon,121,,amarelo,transfermarkt
+2021-0122,Vakhsh Bokhtar,Saidsho Bozorov,121,,amarelo,transfermarkt
+2021-0123,Istiqlol,Rustam Soirov,121,,amarelo,transfermarkt
+2021-0123,Dushanbe-83,Khurshed Abdulloev,121,,amarelo,transfermarkt
+2021-0124,FK Khujand,Olim Karimov,121,,amarelo,transfermarkt
+2021-0124,Ravshan Kulob,Firdavs Ikromov,121,,amarelo,transfermarkt
+2021-0125,CSKA Pamir Dushanbe,Fatkhullo Fatkhulloev,121,,amarelo,transfermarkt
+2021-0125,CSKA Pamir Dushanbe,Komron Mirzonazhod,121,,amarelo,transfermarkt
+2021-0125,Istaravshan (2017),Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2021-0125,Istaravshan (2017),Ilkhomdzhon Barotov,121,,amarelo,transfermarkt
+2021-0125,Istaravshan (2017),Jafar Ismoilov,121,,amarelo,transfermarkt
+2021-0125,CSKA Pamir Dushanbe,Idan Ocran,121,,amarelo,transfermarkt
+2021-0125,Istaravshan (2017),Jakhongir Safarov,121,,amarelo,transfermarkt
+2021-0126,Istiqlol,Amirbek Dzhuraboev,121,,amarelo,transfermarkt
+2021-0126,Fayzkand Hulbuk,Joseph Feumba,121,,amarelo,transfermarkt
+2021-0126,Fayzkand Hulbuk,Abbos Andalibov,121,,amarelo,transfermarkt
+2021-0126,Fayzkand Hulbuk,Abdukhalil Boronov,121,,amarelo,transfermarkt
+2021-0127,Vakhsh Bokhtar,Sunatullo Ismoilov,121,,amarelo,transfermarkt
+2021-0127,Vakhsh Bokhtar,Khushvakht Mirov,121,,amarelo,transfermarkt
+2021-0127,Dushanbe-83,Caleb Ofori-Manu,121,,amarelo,transfermarkt
+2021-0127,Vakhsh Bokhtar,Parviz Baki-Akhunov,121,,amarelo,transfermarkt
+2021-0127,Dushanbe-83,Parvizdzhon Khomidov,121,,vermelho,transfermarkt
+2021-0127,Dushanbe-83,Akbar Sharipov,121,,amarelo,transfermarkt
+2021-0128,FK Khujand,Artem Serdyuk,121,,amarelo,transfermarkt
+2021-0128,FK Khujand,Khodzhiboy Ziyoev,121,,amarelo,transfermarkt
+2021-0128,Eskhata Khujand,Jakhongir Ergashev,121,,amarelo,transfermarkt
+2021-0128,Eskhata Khujand,Dilshod Dadoboev,121,,amarelo,transfermarkt
+2021-0128,Eskhata Khujand,Abdurakhmon Uzokov,121,,amarelo,transfermarkt
+2021-0128,FK Khujand,Firdavs Abdusalimov,121,,amarelo,transfermarkt
+2021-0128,Eskhata Khujand,Bokhirdzon Sanginboev,121,,amarelo,transfermarkt
+2021-0129,Ravshan Kulob,Benjamin Asamoah,121,,amarelo,transfermarkt
+2021-0129,Ravshan Kulob,Abdurakhmon Nozimov,121,,amarelo,transfermarkt
+2021-0130,Istiqlol,Andriy Mishchenko,121,,amarelo,transfermarkt
+2021-0130,Istiqlol,Rustam Soirov,121,,amarelo,transfermarkt
+2021-0131,Ravshan Kulob,Obed Owusu,121,,amarelo,transfermarkt
+2021-0131,Ravshan Kulob,Navruz Rustamov,121,,amarelo,transfermarkt
+2021-0131,Eskhata Khujand,Mubindzhon Muminov,121,,amarelo,transfermarkt
+2021-0131,Ravshan Kulob,Abdurakhmon Nozimov,121,,amarelo,transfermarkt
+2021-0131,Eskhata Khujand,Shakhzod Abdurakhimov,121,,amarelo,transfermarkt
+2021-0132,CSKA Pamir Dushanbe,Rahat Japarov,121,,amarelo,transfermarkt
+2021-0132,CSKA Pamir Dushanbe,Iddris Aminu,121,,amarelo,transfermarkt
+2021-0132,CSKA Pamir Dushanbe,Sayedi Kovussho,121,,amarelo,transfermarkt
+2021-0132,CSKA Pamir Dushanbe,Luc Mendjana,121,,amarelo,transfermarkt
+2021-0132,CSKA Pamir Dushanbe,Komroni Mirzokhon,121,,amarelo,transfermarkt
+2021-0132,FK Khujand,Naimdzhon Ibragimzoda,121,,amarelo,transfermarkt
+2021-0133,Istaravshan (2017),Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2021-0133,Istaravshan (2017),Rasul Payzov,121,,amarelo,transfermarkt
+2021-0133,Istaravshan (2017),Mukhammadali Azizboev,121,,amarelo,transfermarkt
+2021-0133,Dushanbe-83,Abdukholik Sadulloev,121,,vermelho,transfermarkt
+2021-0134,Fayzkand Hulbuk,Abbos Andalibov,121,,amarelo,transfermarkt
+2021-0134,Fayzkand Hulbuk,Junior Onana,121,,amarelo,transfermarkt
+2021-0134,Vakhsh Bokhtar,Tony Bikatal,121,,amarelo,transfermarkt
+2021-0134,Fayzkand Hulbuk,Lucas Kevin N'Dy,121,,amarelo,transfermarkt
+2021-0135,Istiqlol,Manuchekhr Dzhalilov,121,,amarelo,transfermarkt
+2021-0135,Istiqlol,Iskandar Dzhalilov,121,,amarelo,transfermarkt
+2021-0135,Istiqlol,Amirbek Dzhuraboev,121,,amarelo,transfermarkt
+2021-0135,Istiqlol,Shervoni Mabatshoev,121,,amarelo,transfermarkt
+2021-0135,Kuktosh Rudaki,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2021-0135,Kuktosh Rudaki,Bunyod Shodiev,121,,amarelo,transfermarkt
+2021-0135,Kuktosh Rudaki,Nasimdzon Makhmadiev,121,,amarelo,transfermarkt
+2021-0135,Istiqlol,Shakhrom Sulaymonov,121,,amarelo,transfermarkt
+2021-0135,Kuktosh Rudaki,Azizbek Sultonov,121,,amarelo,transfermarkt
+2023-0001,Regar-TadAZ,Shokhrukh Sangov,121,,amarelo,transfermarkt
+2023-0001,Regar-TadAZ,Abdukhalil Boronov,121,,amarelo,transfermarkt
+2023-0001,Vakhsh Bokhtar,Saidsho Bozorov,121,,amarelo,transfermarkt
+2023-0001,Vakhsh Bokhtar,Khudoydod Uzokov,121,,amarelo,transfermarkt
+2023-0001,Vakhsh Bokhtar,Torsu Christian Dodzi,121,,amarelo,transfermarkt
+2023-0002,Ravshan Kulob,Saidkhodzha Mukhammad Sharifi,121,,amarelo,transfermarkt
+2023-0002,Kuktosh Rudaki,Sulaymon Sobirov,121,,amarelo,transfermarkt
+2023-0003,CSKA Pamir Dushanbe,Bakhtiyor Choriev,121,,amarelo,transfermarkt
+2023-0003,Eskhata Khujand,Oybek Abdugafforov,121,,amarelo,transfermarkt
+2023-0004,Fayzkand Hulbuk,Zufardzhon Akbaraliev,121,,amarelo,transfermarkt
+2023-0004,Fayzkand Hulbuk,Mustafo Milikshoev,121,,amarelo,transfermarkt
+2023-0004,Hosilot Farkhor,Mukhammadali Azizboev,121,,amarelo,transfermarkt
+2023-0004,Hosilot Farkhor,Daler Cholov,121,,amarelo,transfermarkt
+2023-0004,Fayzkand Hulbuk,Ibrokhim Ismoilov,121,,amarelo,transfermarkt
+2023-0004,Fayzkand Hulbuk,Shavkati Khotam,121,,amarelo,transfermarkt
+2023-0004,Hosilot Farkhor,Navruz Rustamov,63,,vermelho,transfermarkt
+2023-0004,Hosilot Farkhor,Daler Cholov,63,,vermelho,transfermarkt
+2023-0004,Fayzkand Hulbuk,Mukhsindzhon Abdugaffarov,63,,vermelho,transfermarkt
+2023-0004,Fayzkand Hulbuk,Makhmudzhon Shafiev,63,,amarelo,transfermarkt
+2023-0004,Fayzkand Hulbuk,Makhmudzhon Shafiev,66,,vermelho,transfermarkt
+2023-0005,FK Khujand,Firdavs Abdusalimov,121,,amarelo,transfermarkt
+2023-0005,Istiqlol,Alisher Dzhalilov,121,,amarelo,transfermarkt
+2023-0005,Istiqlol,Siyovush Asrorov,121,,amarelo,transfermarkt
+2023-0006,Hosilot Farkhor,Alisher Safarov,121,,amarelo,transfermarkt
+2023-0006,Hosilot Farkhor,Timur Mamatmurodov,121,,amarelo,transfermarkt
+2023-0007,Vakhsh Bokhtar,Khushvakht Mirov,121,,amarelo,transfermarkt
+2023-0007,Eskhata Khujand,Dilshodzhon Karimov,121,,amarelo,transfermarkt
+2023-0008,CSKA Pamir Dushanbe,Komron Ibrokhimov,121,,amarelo,transfermarkt
+2023-0008,CSKA Pamir Dushanbe,Jean Gatten,121,,amarelo,transfermarkt
+2023-0008,Ravshan Kulob,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2023-0008,Ravshan Kulob,Fatkhullo Olimzoda,121,,amarelo,transfermarkt
+2023-0008,Ravshan Kulob,Idan Ocran,20,,amarelo,transfermarkt
+2023-0009,FK Khujand,Lionel Adams,121,,amarelo,transfermarkt
+2023-0009,FK Khujand,Shokhrukh Kirgizboev,121,,amarelo,transfermarkt
+2023-0009,FK Khujand,Abdulmumin Zabirov,121,,amarelo,transfermarkt
+2023-0009,FK Khujand,Azizbek Khaitov,121,,amarelo,transfermarkt
+2023-0009,Regar-TadAZ,Shukhrat Elmurodov,121,,amarelo,transfermarkt
+2023-0009,Regar-TadAZ,Sherzod Makhamadiev,121,,amarelo,transfermarkt
+2023-0010,Istiqlol,Ekhson Pandzhshanbe,121,,amarelo,transfermarkt
+2023-0010,Istiqlol,Cédric Gogoua,121,,vermelho,transfermarkt
+2023-0010,Istiqlol,Shervoni Mabatshoev,121,,amarelo,transfermarkt
+2023-0010,Fayzkand Hulbuk,Bilol Sulaymonov,121,,amarelo,transfermarkt
+2023-0011,CSKA Pamir Dushanbe,Komron Ibrokhimov,121,,amarelo,transfermarkt
+2023-0011,CSKA Pamir Dushanbe,Bakhtiyor Azimov,121,,amarelo,transfermarkt
+2023-0011,Hosilot Farkhor,Mukhammadali Azizboev,121,,amarelo,transfermarkt
+2023-0012,Fayzkand Hulbuk,Ibrokhim Ismoilov,121,,amarelo,transfermarkt
+2023-0012,Fayzkand Hulbuk,Zufardzhon Akbaraliev,121,,amarelo,transfermarkt
+2023-0012,Kuktosh Rudaki,Sulaymon Sobirov,37,,vermelho,transfermarkt
+2023-0013,Istiqlol,Manuchekhr Dzhalilov,121,,amarelo,transfermarkt
+2023-0013,Istiqlol,Daler Imomnazarov,121,,amarelo,transfermarkt
+2023-0013,Istiqlol,Khaydar Sattorov,121,,amarelo,transfermarkt
+2023-0013,Regar-TadAZ,Shukhrat Elmurodov,121,,amarelo,transfermarkt
+2023-0013,Regar-TadAZ,Quaye Godson,121,,amarelo,transfermarkt
+2023-0013,Regar-TadAZ,Faridun Davlatov,121,,amarelo,transfermarkt
+2023-0013,Istiqlol,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2023-0014,FK Khujand,Jakhongir Ergashev,121,,amarelo,transfermarkt
+2023-0014,FK Khujand,Daler Yodgorov,121,,amarelo,transfermarkt
+2023-0014,FK Khujand,Shokhrukh Kirgizboev,121,,amarelo,transfermarkt
+2023-0014,Eskhata Khujand,Vladislav Shevchenko,121,,amarelo,transfermarkt
+2023-0014,Eskhata Khujand,Olim Karimov,121,,amarelo,transfermarkt
+2023-0014,Eskhata Khujand,Sanzhar Rikhsiboev,121,,amarelo,transfermarkt
+2023-0014,Eskhata Khujand,Mubindzhon Muminov,121,,amarelo,transfermarkt
+2023-0015,Vakhsh Bokhtar,Alisher Barotov,121,,amarelo,transfermarkt
+2023-0015,Vakhsh Bokhtar,Sunatullo Azizov,121,,amarelo,transfermarkt
+2023-0015,Vakhsh Bokhtar,Sorbon Avgonov,121,,amarelo,transfermarkt
+2023-0015,Ravshan Kulob,Abdulfattokh Khudoydodzoda,61,,vermelho,transfermarkt
+2023-0016,CSKA Pamir Dushanbe,Komron Ibrokhimov,121,,amarelo,transfermarkt
+2023-0016,Fayzkand Hulbuk,Khuvaydoi Gulmurod,121,,amarelo,transfermarkt
+2023-0016,CSKA Pamir Dushanbe,Abdullo Sharipov,74,,vermelho,transfermarkt
+2023-0017,Regar-TadAZ,Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2023-0017,Regar-TadAZ,Nuriddin Khamrokulov,121,,amarelo,transfermarkt
+2023-0017,Eskhata Khujand,Vladislav Shevchenko,121,,amarelo,transfermarkt
+2023-0017,Eskhata Khujand,Khuseyn Nurmatov,121,,amarelo,transfermarkt
+2023-0017,Eskhata Khujand,Abdurakhmon Uzokov,121,,amarelo,transfermarkt
+2023-0017,Eskhata Khujand,Bakhtiyor Zaripov,78,,vermelho,transfermarkt
+2023-0018,Vakhsh Bokhtar,Shakhrom Ismoilov,121,,amarelo,transfermarkt
+2023-0018,Vakhsh Bokhtar,Rustam Kuchkorov,121,,amarelo,transfermarkt
+2023-0018,Vakhsh Bokhtar,Saidsho Bozorov,121,,amarelo,transfermarkt
+2023-0018,Vakhsh Bokhtar,Khudoydod Uzokov,121,,amarelo,transfermarkt
+2023-0018,Vakhsh Bokhtar,Kofi Dwomoh,121,,amarelo,transfermarkt
+2023-0018,Hosilot Farkhor,Benjamin Asamoah,121,,amarelo,transfermarkt
+2023-0019,FK Khujand,Daler Yodgorov,121,,amarelo,transfermarkt
+2023-0019,FK Khujand,Firdavs Abdusalimov,121,,amarelo,transfermarkt
+2023-0019,FK Khujand,Tony Bikatal,121,,amarelo,transfermarkt
+2023-0019,Ravshan Kulob,Fatkhullo Olimzoda,121,,amarelo,transfermarkt
+2023-0020,Istiqlol,Manuchekhr Dzhalilov,121,,amarelo,transfermarkt
+2023-0020,Kuktosh Rudaki,Sorbon Giyosov,121,,amarelo,transfermarkt
+2023-0020,Kuktosh Rudaki,Sobirdzhon Kholmatov,121,,amarelo,transfermarkt
+2023-0020,Kuktosh Rudaki,Sulaymon Sobirov,121,,amarelo,transfermarkt
+2023-0021,Vakhsh Bokhtar,Saidsho Bozorov,121,,amarelo,transfermarkt
+2023-0021,Vakhsh Bokhtar,Sorbon Avgonov,121,,amarelo,transfermarkt
+2023-0021,Vakhsh Bokhtar,Kofi Dwomoh,121,,amarelo,transfermarkt
+2023-0021,Vakhsh Bokhtar,Bonnah Derrick,121,,amarelo,transfermarkt
+2023-0021,Kuktosh Rudaki,Sorbon Giyosov,121,,amarelo,transfermarkt
+2023-0021,Kuktosh Rudaki,Mukhiddin Odilov,121,,amarelo,transfermarkt
+2023-0023,Ravshan Kulob,Mukhammad Naskov,121,,amarelo,transfermarkt
+2023-0023,Ravshan Kulob,Fatkhullo Olimzoda,121,,vermelho,transfermarkt
+2023-0023,Ravshan Kulob,Akpa Chris Emmanuel Kacou,121,,amarelo,transfermarkt
+2023-0023,Eskhata Khujand,Dilshodzhon Karimov,121,,amarelo,transfermarkt
+2023-0023,Eskhata Khujand,Roman Khibaba,121,,amarelo,transfermarkt
+2023-0023,Eskhata Khujand,Khuseyn Nurmatov,121,,amarelo,transfermarkt
+2023-0023,Eskhata Khujand,Sanzhar Rikhsiboev,121,,vermelho,transfermarkt
+2023-0023,Eskhata Khujand,Rustamdzhon Saburov,121,,amarelo,transfermarkt
+2023-0024,Fayzkand Hulbuk,Prosper Gbeku,121,,amarelo,transfermarkt
+2023-0024,Fayzkand Hulbuk,Mukhsindzhon Abdugaffarov,121,,amarelo,transfermarkt
+2023-0024,Fayzkand Hulbuk,Bilol Sulaymonov,121,,amarelo,transfermarkt
+2023-0024,Fayzkand Hulbuk,Anushervon Navruzov,121,,amarelo,transfermarkt
+2023-0024,Fayzkand Hulbuk,Khuvaydoi Gulmurod,121,,amarelo,transfermarkt
+2023-0024,Fayzkand Hulbuk,Khamza Akhtamov,121,,amarelo,transfermarkt
+2023-0025,CSKA Pamir Dushanbe,Bakhtiyor Choriev,121,,amarelo,transfermarkt
+2023-0025,CSKA Pamir Dushanbe,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2023-0025,CSKA Pamir Dushanbe,Sukhrobkhudzha Yusupov,121,,amarelo,transfermarkt
+2023-0025,CSKA Pamir Dushanbe,Asadbek Dzhurabekzoda,121,,amarelo,transfermarkt
+2023-0025,Istiqlol,Cédric Gogoua,121,,amarelo,transfermarkt
+2023-0026,Eskhata Khujand,Olim Karimov,121,,amarelo,transfermarkt
+2023-0026,Eskhata Khujand,Rustamdzhon Saburov,121,,amarelo,transfermarkt
+2023-0026,Eskhata Khujand,Abdurakhmon Uzokov,121,,amarelo,transfermarkt
+2023-0026,Hosilot Farkhor,Daler Shomurodov,121,,amarelo,transfermarkt
+2023-0026,Eskhata Khujand,Bakhtiyor Zaripov,90,1,vermelho,transfermarkt
+2023-0027,FK Khujand,Lionel Adams,121,,amarelo,transfermarkt
+2023-0027,FK Khujand,Daler Yodgorov,121,,amarelo,transfermarkt
+2023-0027,FK Khujand,Khodzhiboy Ziyoev,121,,amarelo,transfermarkt
+2023-0027,Kuktosh Rudaki,Mukhiddin Odilov,121,,amarelo,transfermarkt
+2023-0027,Kuktosh Rudaki,Akhtam Kholboev,121,,amarelo,transfermarkt
+2023-0027,Kuktosh Rudaki,Azizbek Sultonov,121,,amarelo,transfermarkt
+2023-0027,Kuktosh Rudaki,Anani Kwasi,121,,amarelo,transfermarkt
+2023-0028,Ravshan Kulob,Amirdzhoni Farrukhzod,121,,amarelo,transfermarkt
+2023-0028,Istiqlol,Tabrez Islomov,121,,amarelo,transfermarkt
+2023-0028,Ravshan Kulob,Amirdzhon Safarov,121,,amarelo,transfermarkt
+2023-0029,Regar-TadAZ,Prince Arthur,121,,amarelo,transfermarkt
+2023-0029,Regar-TadAZ,Abdukhalil Boronov,121,,amarelo,transfermarkt
+2023-0029,Regar-TadAZ,Amin Ergashev,121,,amarelo,transfermarkt
+2023-0029,Fayzkand Hulbuk,Khuvaydoi Gulmurod,121,,amarelo,transfermarkt
+2023-0029,Fayzkand Hulbuk,Khamza Akhtamov,121,,amarelo,transfermarkt
+2023-0029,Regar-TadAZ,Shokhrukh Sangov,121,,amarelo,transfermarkt
+2023-0029,Fayzkand Hulbuk,Arthur Bougnone,121,,amarelo,transfermarkt
+2023-0030,CSKA Pamir Dushanbe,Komroni Mirzokhon,121,,amarelo,transfermarkt
+2023-0030,CSKA Pamir Dushanbe,Khurshed-Timur Dzhuraev,121,,amarelo,transfermarkt
+2023-0030,CSKA Pamir Dushanbe,Dzhonibek Sharipov,121,,amarelo,transfermarkt
+2023-0030,CSKA Pamir Dushanbe,Gurez Aslonov,121,,amarelo,transfermarkt
+2023-0030,Vakhsh Bokhtar,Sorbon Avgonov,121,,amarelo,transfermarkt
+2023-0030,Vakhsh Bokhtar,Ruzimukhammad Abdurakhmonov,121,,amarelo,transfermarkt
+2023-0030,Vakhsh Bokhtar,Khushvakht Mirov,121,,amarelo,transfermarkt
+2023-0030,Vakhsh Bokhtar,Bonnah Derrick,121,,amarelo,transfermarkt
+2023-0031,CSKA Pamir Dushanbe,Bakhtiyor Choriev,121,,amarelo,transfermarkt
+2023-0031,CSKA Pamir Dushanbe,Komron Mirzonazhod,121,,amarelo,transfermarkt
+2023-0031,CSKA Pamir Dushanbe,Bakhtiyor Azimov,121,,amarelo,transfermarkt
+2023-0031,CSKA Pamir Dushanbe,Gerard Bakinde,121,,amarelo,transfermarkt
+2023-0031,FK Khujand,Tony Bikatal,28,,vermelho,transfermarkt
+2023-0032,Regar-TadAZ,Akbar Bobomurodov,121,,amarelo,transfermarkt
+2023-0033,Eskhata Khujand,Dilshodzhon Karimov,121,,amarelo,transfermarkt
+2023-0033,Eskhata Khujand,Sokhib Khakimov,121,,amarelo,transfermarkt
+2023-0033,Eskhata Khujand,Abdurakhmon Uzokov,121,,amarelo,transfermarkt
+2023-0033,Fayzkand Hulbuk,Joseph Feumba,64,,vermelho,transfermarkt
+2023-0034,Vakhsh Bokhtar,Rustam Kuchkorov,121,,amarelo,transfermarkt
+2023-0034,Vakhsh Bokhtar,Saidsho Bozorov,121,,amarelo,transfermarkt
+2023-0035,Ravshan Kulob,Fatkhullo Olimzoda,121,,amarelo,transfermarkt
+2023-0035,Ravshan Kulob,Samuel Ofori,121,,amarelo,transfermarkt
+2023-0035,Hosilot Farkhor,Rustam Rizoev,121,,amarelo,transfermarkt
+2023-0035,Hosilot Farkhor,Saidmukhtor Azimov,121,,amarelo,transfermarkt
+2023-0035,Hosilot Farkhor,Rakhmatsho Rakhmatzoda,121,,amarelo,transfermarkt
+2023-0036,Eskhata Khujand,Firuz Kholmatov,121,,amarelo,transfermarkt
+2023-0036,Eskhata Khujand,Roman Khibaba,121,,amarelo,transfermarkt
+2023-0036,Kuktosh Rudaki,Azizbek Sultonov,121,,amarelo,transfermarkt
+2023-0036,Kuktosh Rudaki,Farrukh Karimov,121,,amarelo,transfermarkt
+2023-0037,CSKA Pamir Dushanbe,Jean Gatten,121,,amarelo,transfermarkt
+2023-0037,Regar-TadAZ,Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2023-0038,Istiqlol,Cédric Gogoua,121,,amarelo,transfermarkt
+2023-0038,Istiqlol,Ekhson Pandzhshanbe,121,,amarelo,transfermarkt
+2023-0038,Istiqlol,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2023-0038,Hosilot Farkhor,Safarali Karimov,121,,amarelo,transfermarkt
+2023-0038,Hosilot Farkhor,Daler Cholov,121,,amarelo,transfermarkt
+2023-0039,Ravshan Kulob,Saidkhodzha Mukhammad Sharifi,121,,amarelo,transfermarkt
+2023-0039,Ravshan Kulob,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2023-0039,Ravshan Kulob,Abbos Andalibov,121,,amarelo,transfermarkt
+2023-0039,Fayzkand Hulbuk,Khamza Akhtamov,121,,amarelo,transfermarkt
+2023-0040,Vakhsh Bokhtar,Rustam Kuchkorov,121,,amarelo,transfermarkt
+2023-0040,Vakhsh Bokhtar,Firdavs Alinazarov,121,,amarelo,transfermarkt
+2023-0040,Vakhsh Bokhtar,Sunatullo Azizov,121,,amarelo,transfermarkt
+2023-0040,Vakhsh Bokhtar,Torsu Christian Dodzi,121,,amarelo,transfermarkt
+2023-0041,Eskhata Khujand,Roman Khibaba,121,,amarelo,transfermarkt
+2023-0041,Eskhata Khujand,Bokhirdzon Sanginboev,121,,amarelo,transfermarkt
+2023-0041,Eskhata Khujand,Mubindzhon Muminov,121,,amarelo,transfermarkt
+2023-0041,Kuktosh Rudaki,Abraham Odonkor,121,,amarelo,transfermarkt
+2023-0041,Kuktosh Rudaki,Akhtam Kholboev,121,,amarelo,transfermarkt
+2023-0041,Kuktosh Rudaki,Alisher Shukurov,121,,amarelo,transfermarkt
+2023-0041,Kuktosh Rudaki,Sunday Song,121,,amarelo,transfermarkt
+2023-0042,CSKA Pamir Dushanbe,Komron Ibrokhimov,121,,amarelo,transfermarkt
+2023-0042,CSKA Pamir Dushanbe,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2023-0042,CSKA Pamir Dushanbe,Bezhan Nishonboyzoda,121,,amarelo,transfermarkt
+2023-0042,Regar-TadAZ,Sherzod Makhamadiev,121,,amarelo,transfermarkt
+2023-0042,Regar-TadAZ,Prince Arthur,121,,amarelo,transfermarkt
+2023-0042,Regar-TadAZ,Bakhtiyor Kalandarov,90,4,vermelho,transfermarkt
+2023-0043,Ravshan Kulob,Idan Ocran,121,,amarelo,transfermarkt
+2023-0043,Ravshan Kulob,Fatkhullo Olimzoda,121,,amarelo,transfermarkt
+2023-0043,Ravshan Kulob,Emmanuel Maaboah,121,,amarelo,transfermarkt
+2023-0043,Fayzkand Hulbuk,Anushervon Navruzov,121,,amarelo,transfermarkt
+2023-0043,Fayzkand Hulbuk,Zufardzhon Akbaraliev,121,,amarelo,transfermarkt
+2023-0043,Fayzkand Hulbuk,Arthur Bougnone,121,,amarelo,transfermarkt
+2023-0043,Fayzkand Hulbuk,Khamza Akhtamov,121,,amarelo,transfermarkt
+2023-0044,FK Khujand,Khushnud Bozorov,121,,amarelo,transfermarkt
+2023-0044,FK Khujand,Dzhunaboy Karimov,121,,amarelo,transfermarkt
+2023-0044,Vakhsh Bokhtar,Alisher Barotov,121,,amarelo,transfermarkt
+2023-0044,Vakhsh Bokhtar,Khudoydod Uzokov,121,,amarelo,transfermarkt
+2023-0044,Vakhsh Bokhtar,Kofi Dwomoh,121,,amarelo,transfermarkt
+2023-0044,Vakhsh Bokhtar,Enoch Aryeetey,121,,amarelo,transfermarkt
+2023-0045,Istiqlol,Cédric Gogoua,121,,amarelo,transfermarkt
+2023-0045,Istiqlol,Iddris Aminu,121,,amarelo,transfermarkt
+2023-0046,Regar-TadAZ,Rasul Payzov,121,,amarelo,transfermarkt
+2023-0046,Kuktosh Rudaki,Abraham Odonkor,121,,amarelo,transfermarkt
+2023-0046,Kuktosh Rudaki,Azizbek Sultonov,121,,amarelo,transfermarkt
+2023-0046,Kuktosh Rudaki,Mukhammad Gulaev,121,,amarelo,transfermarkt
+2023-0046,Kuktosh Rudaki,Alisher Shukurov,121,,amarelo,transfermarkt
+2023-0047,Eskhata Khujand,Olim Karimov,121,,amarelo,transfermarkt
+2023-0047,Fayzkand Hulbuk,Prosper Gbeku,121,,amarelo,transfermarkt
+2023-0047,Fayzkand Hulbuk,Abdukholik Alimov,121,,amarelo,transfermarkt
+2023-0048,Vakhsh Bokhtar,Alisher Barotov,121,,amarelo,transfermarkt
+2023-0048,Vakhsh Bokhtar,Rustam Kuchkorov,121,,amarelo,transfermarkt
+2023-0048,Vakhsh Bokhtar,Torsu Christian Dodzi,121,,amarelo,transfermarkt
+2023-0048,Istiqlol,Amadoni Kamolov,121,,amarelo,transfermarkt
+2023-0049,CSKA Pamir Dushanbe,Komroni Mirzokhon,121,,amarelo,transfermarkt
+2023-0049,FK Khujand,Nozim Babajanov,121,,amarelo,transfermarkt
+2023-0050,Ravshan Kulob,Mukhammad Naskov,121,,amarelo,transfermarkt
+2023-0050,Ravshan Kulob,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2023-0050,Hosilot Farkhor,Mukhammadali Azizboev,121,,amarelo,transfermarkt
+2023-0050,Hosilot Farkhor,Abdurakhmon Nozimov,121,,amarelo,transfermarkt
+2023-0051,Eskhata Khujand,Oybek Abdugafforov,121,,amarelo,transfermarkt
+2023-0051,Eskhata Khujand,Sanzhar Rikhsiboev,121,,amarelo,transfermarkt
+2023-0051,Eskhata Khujand,Rustamdzhon Saburov,121,,amarelo,transfermarkt
+2023-0051,Eskhata Khujand,Mubindzhon Muminov,121,,amarelo,transfermarkt
+2023-0051,Hosilot Farkhor,Navruz Rustamov,121,,amarelo,transfermarkt
+2023-0051,Hosilot Farkhor,Benjamin Asamoah,121,,amarelo,transfermarkt
+2023-0051,Hosilot Farkhor,Abdurakhmon Nozimov,121,,amarelo,transfermarkt
+2023-0051,Hosilot Farkhor,Shodidzhon Murodov,121,,vermelho,transfermarkt
+2023-0052,Regar-TadAZ,Prince Arthur,121,,amarelo,transfermarkt
+2023-0052,Fayzkand Hulbuk,Zufardzhon Akbaraliev,121,,amarelo,transfermarkt
+2023-0052,Fayzkand Hulbuk,Shavkati Khotam,121,,amarelo,transfermarkt
+2023-0052,Fayzkand Hulbuk,Abdukholik Alimov,121,,amarelo,transfermarkt
+2023-0053,FK Khujand,Firdavs Abdusalimov,121,,amarelo,transfermarkt
+2023-0053,FK Khujand,Khushnud Bozorov,121,,amarelo,transfermarkt
+2023-0053,FK Khujand,Parviz Bokiev,121,,amarelo,transfermarkt
+2023-0053,Kuktosh Rudaki,Sobirdzhon Kholmatov,121,,amarelo,transfermarkt
+2023-0053,Kuktosh Rudaki,Alisher Shukurov,121,,amarelo,transfermarkt
+2023-0054,CSKA Pamir Dushanbe,Vaysiddin Safarov,121,,amarelo,transfermarkt
+2023-0054,CSKA Pamir Dushanbe,Jean Gatten,121,,amarelo,transfermarkt
+2023-0054,CSKA Pamir Dushanbe,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2023-0054,Vakhsh Bokhtar,Bonnah Derrick,64,,amarelo,transfermarkt
+2023-0055,Istiqlol,Alisher Dzhalilov,121,,amarelo,transfermarkt
+2023-0055,Istiqlol,Siyovush Asrorov,121,,amarelo,transfermarkt
+2023-0055,Istiqlol,Cédric Gogoua,121,,amarelo,transfermarkt
+2023-0055,Istiqlol,Shervoni Mabatshoev,121,,amarelo,transfermarkt
+2023-0055,Ravshan Kulob,Saidkhodzha Mukhammad Sharifi,121,,amarelo,transfermarkt
+2023-0055,Ravshan Kulob,Mukhammad Naskov,121,,amarelo,transfermarkt
+2023-0055,Ravshan Kulob,Emmanuel Maaboah,62,,vermelho,transfermarkt
+2023-0056,FK Khujand,Jakhongir Ergashev,121,,amarelo,transfermarkt
+2023-0056,FK Khujand,Nozim Babajanov,121,,amarelo,transfermarkt
+2023-0056,Fayzkand Hulbuk,Joseph Feumba,121,,amarelo,transfermarkt
+2023-0057,Ravshan Kulob,Fatkhullo Olimzoda,121,,amarelo,transfermarkt
+2023-0057,Eskhata Khujand,Vladislav Shevchenko,121,,amarelo,transfermarkt
+2023-0057,Eskhata Khujand,Khuseyn Nurmatov,121,,amarelo,transfermarkt
+2023-0057,Eskhata Khujand,Olim Karimov,121,,amarelo,transfermarkt
+2023-0057,Eskhata Khujand,Bakhtiyor Zaripov,121,,amarelo,transfermarkt
+2023-0057,Ravshan Kulob,Saidkhodzha Mukhammad Sharifi,90,4,vermelho,transfermarkt
+2023-0058,Vakhsh Bokhtar,Alisher Barotov,121,,amarelo,transfermarkt
+2023-0058,Vakhsh Bokhtar,Sunatullo Ismoilov,121,,amarelo,transfermarkt
+2023-0058,Kuktosh Rudaki,Sulaymon Sobirov,121,,amarelo,transfermarkt
+2023-0059,Hosilot Farkhor,Daler Cholov,121,,amarelo,transfermarkt
+2023-0060,Regar-TadAZ,Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2023-0060,Ravshan Kulob,Idan Ocran,121,,amarelo,transfermarkt
+2023-0060,Ravshan Kulob,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2023-0060,Ravshan Kulob,Shakhriyori Inoyatullo,121,,amarelo,transfermarkt
+2023-0060,Ravshan Kulob,Emmanuel Maaboah,121,,amarelo,transfermarkt
+2023-0061,Kuktosh Rudaki,Alisher Shukurov,121,,amarelo,transfermarkt
+2023-0062,FK Khujand,Khodzhiboy Ziyoev,121,,amarelo,transfermarkt
+2023-0062,FK Khujand,Parviz Bokiev,121,,amarelo,transfermarkt
+2023-0062,Hosilot Farkhor,Mukhammadali Azizboev,121,,amarelo,transfermarkt
+2023-0063,Vakhsh Bokhtar,Saidsho Bozorov,121,,amarelo,transfermarkt
+2023-0063,Vakhsh Bokhtar,Sorbon Avgonov,121,,amarelo,transfermarkt
+2023-0064,Eskhata Khujand,Sokhib Khakimov,121,,amarelo,transfermarkt
+2023-0064,Eskhata Khujand,Firuz Kholmatov,121,,amarelo,transfermarkt
+2023-0064,Istiqlol,Romish Nasrullozoda,121,,amarelo,transfermarkt
+2023-0064,Istiqlol,Ekhson Pandzhshanbe,121,,amarelo,transfermarkt
+2023-0064,Istiqlol,Joseph Okoro,121,,amarelo,transfermarkt
+2023-0064,Eskhata Khujand,Oybek Abdugafforov,121,,amarelo,transfermarkt
+2023-0065,Regar-TadAZ,Amin Ergashev,121,,vermelho,transfermarkt
+2023-0065,Ravshan Kulob,Idan Ocran,121,,amarelo,transfermarkt
+2023-0065,Ravshan Kulob,Mukhammad Naskov,121,,amarelo,transfermarkt
+2023-0065,Ravshan Kulob,Abdulfattokh Khudoydodzoda,121,,amarelo,transfermarkt
+2023-0065,Ravshan Kulob,Emmanuel Maaboah,121,,amarelo,transfermarkt
+2023-0066,CSKA Pamir Dushanbe,Komroni Mirzokhon,121,,amarelo,transfermarkt
+2023-0066,Kuktosh Rudaki,Sunday Song,121,,amarelo,transfermarkt
+2023-0067,FK Khujand,Dilshod Dadoboev,121,,amarelo,transfermarkt
+2023-0067,Hosilot Farkhor,Abdurakhmon Nozimov,121,,amarelo,transfermarkt
+2023-0067,Hosilot Farkhor,Daler Cholov,121,,amarelo,transfermarkt
+2023-0067,Hosilot Farkhor,Nekruz Salimzoda,121,,amarelo,transfermarkt
+2023-0068,Fayzkand Hulbuk,Zufardzhon Akbaraliev,121,,amarelo,transfermarkt
+2023-0068,Fayzkand Hulbuk,Mustafo Milikshoev,121,,amarelo,transfermarkt
+2023-0069,Eskhata Khujand,Roman Khibaba,121,,amarelo,transfermarkt
+2023-0071,Vakhsh Bokhtar,Saidsho Bozorov,121,,amarelo,transfermarkt
+2023-0071,Vakhsh Bokhtar,Sorbon Avgonov,121,,amarelo,transfermarkt
+2023-0071,Vakhsh Bokhtar,Kofi Dwomoh,121,,amarelo,transfermarkt
+2023-0071,Vakhsh Bokhtar,Bonnah Derrick,121,,amarelo,transfermarkt
+2023-0071,Hosilot Farkhor,Rasul Payzov,121,,amarelo,transfermarkt
+2023-0071,Vakhsh Bokhtar,Umardzhon Sharipov,79,,vermelho,transfermarkt
+2023-0072,Istiqlol,Dzenis Beganovic,121,,amarelo,transfermarkt
+2023-0072,Istiqlol,Senin Sebai,121,,amarelo,transfermarkt
+2023-0072,Kuktosh Rudaki,Akhtam Kholboev,121,,amarelo,transfermarkt
+2023-0072,Kuktosh Rudaki,Farrukh Karimov,121,,amarelo,transfermarkt
+2023-0073,FK Khujand,Firdavs Abdusalimov,121,,amarelo,transfermarkt
+2023-0073,Ravshan Kulob,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2023-0073,Ravshan Kulob,Abdulfattokh Khudoydodzoda,90,4,vermelho,transfermarkt
+2023-0074,Regar-TadAZ,Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2023-0074,Regar-TadAZ,Anvar Murodov,121,,amarelo,transfermarkt
+2023-0074,Regar-TadAZ,Shukhrat Elmurodov,121,,amarelo,transfermarkt
+2023-0074,Regar-TadAZ,Alisher Kholmurodov,121,,amarelo,transfermarkt
+2023-0074,Eskhata Khujand,Olim Karimov,19,,vermelho,transfermarkt
+2023-0075,Vakhsh Bokhtar,Sunatullo Ismoilov,121,,amarelo,transfermarkt
+2023-0075,Vakhsh Bokhtar,Sorbon Avgonov,121,,amarelo,transfermarkt
+2023-0075,Vakhsh Bokhtar,Akhlidin Khabibulloev,121,,amarelo,transfermarkt
+2023-0075,Vakhsh Bokhtar,Bonnah Derrick,121,,amarelo,transfermarkt
+2023-0075,Vakhsh Bokhtar,Enoch Aryeetey,121,,amarelo,transfermarkt
+2023-0075,Ravshan Kulob,Mukhammad Naskov,121,,amarelo,transfermarkt
+2023-0075,Ravshan Kulob,Rakhmatsho Rakhmatzoda,121,,amarelo,transfermarkt
+2023-0075,Ravshan Kulob,Emmanuel Maaboah,121,,amarelo,transfermarkt
+2023-0077,Regar-TadAZ,Anvar Murodov,121,,amarelo,transfermarkt
+2023-0077,Istiqlol,Cédric Gogoua,121,,amarelo,transfermarkt
+2023-0077,Istiqlol,Joseph Okoro,121,,amarelo,transfermarkt
+2023-0077,Istiqlol,Sodikdzhon Kurbonov,121,,amarelo,transfermarkt
+2023-0078,FK Khujand,Dilshod Bozorov,121,,amarelo,transfermarkt
+2023-0078,FK Khujand,Khodzhiboy Ziyoev,121,,amarelo,transfermarkt
+2023-0078,Eskhata Khujand,Sayedi Kovussho,121,,amarelo,transfermarkt
+2023-0078,Eskhata Khujand,Bakhtiyor Zaripov,121,,amarelo,transfermarkt
+2023-0078,FK Khujand,Parviz Bokiev,86,,vermelho,transfermarkt
+2023-0078,Eskhata Khujand,Oybek Abdugafforov,90,4,amarelo,transfermarkt
+2023-0079,Kuktosh Rudaki,Shakhzod Davlatov,121,,amarelo,transfermarkt
+2023-0079,Kuktosh Rudaki,Alisher Shukurov,121,,amarelo,transfermarkt
+2023-0079,Fayzkand Hulbuk,Francois Enyegue,121,,amarelo,transfermarkt
+2023-0079,Fayzkand Hulbuk,Khamza Akhtamov,121,,amarelo,transfermarkt
+2023-0080,Vakhsh Bokhtar,Ruzimukhammad Abdurakhmonov,121,,amarelo,transfermarkt
+2023-0080,Vakhsh Bokhtar,Kofi Dwomoh,121,,amarelo,transfermarkt
+2023-0080,Eskhata Khujand,Sokhib Khakimov,121,,amarelo,transfermarkt
+2023-0080,Eskhata Khujand,Sayedi Kovussho,121,,amarelo,transfermarkt
+2023-0081,Hosilot Farkhor,Rasul Payzov,121,,amarelo,transfermarkt
+2023-0081,Kuktosh Rudaki,Sorbon Giyosov,121,,amarelo,transfermarkt
+2023-0081,Kuktosh Rudaki,Shakhzod Davlatov,121,,amarelo,transfermarkt
+2023-0081,Kuktosh Rudaki,Sulaymon Sobirov,121,,amarelo,transfermarkt
+2023-0082,Istiqlol,Romish Nasrullozoda,121,,amarelo,transfermarkt
+2023-0082,Fayzkand Hulbuk,Makhmud Pirov,121,,amarelo,transfermarkt
+2023-0082,Fayzkand Hulbuk,Francois Enyegue,121,,amarelo,transfermarkt
+2023-0082,Fayzkand Hulbuk,Arsene Bilé Obama,121,,amarelo,transfermarkt
+2023-0083,CSKA Pamir Dushanbe,Abbos Andalibov,121,,amarelo,transfermarkt
+2023-0083,Ravshan Kulob,Tokhir Malodustov,121,,amarelo,transfermarkt
+2023-0084,FK Khujand,Jakhongir Ergashev,121,,amarelo,transfermarkt
+2023-0084,Regar-TadAZ,Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2023-0084,Regar-TadAZ,Asilbek Temirov,121,,amarelo,transfermarkt
+2023-0085,Istiqlol,Cédric Gogoua,121,,amarelo,transfermarkt
+2023-0085,Istiqlol,Ivan Novoselec,121,,amarelo,transfermarkt
+2023-0085,Istiqlol,Amadoni Kamolov,121,,amarelo,transfermarkt
+2023-0085,Istiqlol,Sodikdzhon Kurbonov,121,,amarelo,transfermarkt
+2023-0085,FK Khujand,Khodzhiboy Ziyoev,26,,vermelho,transfermarkt
+2023-0085,Istiqlol,Joseph Okoro,60,,amarelo,transfermarkt
+2023-0086,Ravshan Kulob,Mukhammad Naskov,121,,amarelo,transfermarkt
+2023-0086,Ravshan Kulob,Masrur Kiyomidinov,121,,amarelo,transfermarkt
+2023-0086,Kuktosh Rudaki,Sobirdzhon Kholmatov,121,,amarelo,transfermarkt
+2023-0086,Kuktosh Rudaki,Alisher Shukurov,121,,amarelo,transfermarkt
+2023-0087,Regar-TadAZ,Anvar Murodov,121,,amarelo,transfermarkt
+2023-0087,Regar-TadAZ,Alisher Kholmurodov,121,,amarelo,transfermarkt
+2023-0087,Vakhsh Bokhtar,Sorbon Avgonov,121,,amarelo,transfermarkt
+2023-0087,Vakhsh Bokhtar,Ruzimukhammad Abdurakhmonov,121,,amarelo,transfermarkt
+2023-0087,Vakhsh Bokhtar,Khushvakht Mirov,121,,amarelo,transfermarkt
+2023-0088,CSKA Pamir Dushanbe,Vaysiddin Safarov,121,,amarelo,transfermarkt
+2023-0088,CSKA Pamir Dushanbe,Bakhtiyor Azimov,121,,amarelo,transfermarkt
+2023-0088,CSKA Pamir Dushanbe,Izzatullo Ruziev,121,,amarelo,transfermarkt
+2023-0088,Eskhata Khujand,Daler Imomnazarov,121,,amarelo,transfermarkt
+2023-0088,Eskhata Khujand,Bakhtiyor Zaripov,121,,amarelo,transfermarkt
+2023-0090,Istiqlol,Alisher Dzhalilov,121,,amarelo,transfermarkt
+2023-0090,Istiqlol,Senin Sebai,121,,amarelo,transfermarkt
+2023-0090,Istiqlol,Ekhson Pandzhshanbe,121,,amarelo,transfermarkt
+2023-0090,CSKA Pamir Dushanbe,Ngangue Ntengue Dorian,121,,amarelo,transfermarkt
+2023-0091,Regar-TadAZ,Anvar Murodov,121,,amarelo,transfermarkt
+2023-0091,Hosilot Farkhor,Willy Kapawa,121,,amarelo,transfermarkt
+2023-0091,Regar-TadAZ,Nuriddin Khamrokulov,73,,vermelho,transfermarkt
+2023-0092,Vakhsh Bokhtar,Akhlidin Khabibulloev,121,,amarelo,transfermarkt
+2023-0092,Vakhsh Bokhtar,Torsu Christian Dodzi,121,,amarelo,transfermarkt
+2023-0094,FK Khujand,Fakhriddin Akhtamov,38,,amarelo,transfermarkt
+2023-0094,FK Khujand,Azizbek Khaitov,90,5,vermelho,transfermarkt
+2023-0096,CSKA Pamir Dushanbe,Bakhtiyor Azimov,10,,amarelo,transfermarkt
+2023-0096,CSKA Pamir Dushanbe,Isroil Kholov,27,,vermelho,transfermarkt
+2023-0096,CSKA Pamir Dushanbe,Ngangue Ntengue Dorian,62,,amarelo,transfermarkt
+2023-0097,CSKA Pamir Dushanbe,Bakhtiyor Azimov,45,3,amarelo,transfermarkt
+2023-0097,Hosilot Farkhor,Willy Kapawa,62,,amarelo,transfermarkt
+2023-0097,Hosilot Farkhor,Saidmukhtor Azimov,77,,amarelo,transfermarkt
+2023-0097,Hosilot Farkhor,Benjamin Asamoah,90,,amarelo,transfermarkt
+2023-0097,CSKA Pamir Dushanbe,Jean Gatten,90,14,amarelo,transfermarkt
+2023-0098,Vakhsh Bokhtar,Firdavs Alinazarov,21,,amarelo,transfermarkt
+2023-0098,FK Khujand,Azizbek Khaitov,40,,amarelo,transfermarkt
+2023-0098,FK Khujand,Javokhirbek Rasulov,56,,amarelo,transfermarkt
+2023-0098,FK Khujand,Azizbek Khaitov,72,,vermelho,transfermarkt
+2023-0098,Vakhsh Bokhtar,Bonnah Derrick,78,,amarelo,transfermarkt
+2023-0098,Vakhsh Bokhtar,Safialohi Nazarzoda,88,,amarelo,transfermarkt
+2023-0099,Hosilot Farkhor,Saidmukhtor Azimov,62,,amarelo,transfermarkt
+2023-0099,Hosilot Farkhor,Mukhammadali Azizboev,86,,vermelho,transfermarkt
+2023-0100,Regar-TadAZ,Shukhrat Elmurodov,121,,amarelo,transfermarkt
+2023-0100,Regar-TadAZ,Firuz Karaev,19,,amarelo,transfermarkt
+2023-0100,FK Khujand,Firdavs Abdusalimov,21,,amarelo,transfermarkt
+2023-0100,Regar-TadAZ,Faridun Davlatov,24,,amarelo,transfermarkt
+2023-0100,Regar-TadAZ,Daler Azizov,90,4,amarelo,transfermarkt
+2023-0100,Regar-TadAZ,Daler Azizov,90,9,vermelho,transfermarkt
+2023-0101,Eskhata Khujand,Bakhtiyor Zaripov,121,,amarelo,transfermarkt
+2023-0101,Kuktosh Rudaki,Mukhiddin Odilov,121,,amarelo,transfermarkt
+2023-0101,Kuktosh Rudaki,Akhtam Kholboev,121,,amarelo,transfermarkt
+2023-0102,Ravshan Kulob,Shakhriyori Inoyatullo,121,,amarelo,transfermarkt
+2023-0102,Ravshan Kulob,Emmanuel Maaboah,121,,amarelo,transfermarkt
+2023-0102,Fayzkand Hulbuk,Arsene Bilé Obama,121,,amarelo,transfermarkt
+2023-0103,Kuktosh Rudaki,Sunday Song,31,,amarelo,transfermarkt
+2023-0103,Fayzkand Hulbuk,Zufardzhon Akbaraliev,34,,amarelo,transfermarkt
+2023-0104,Fayzkand Hulbuk,Arsene Bilé Obama,9,,amarelo,transfermarkt
+2023-0104,Fayzkand Hulbuk,Junior Onana,40,,amarelo,transfermarkt
+2023-0104,Fayzkand Hulbuk,Anushervon Navruzov,48,,amarelo,transfermarkt
+2023-0104,Eskhata Khujand,Fatkhullo Fatkhulloev,70,,amarelo,transfermarkt
+2023-0104,Eskhata Khujand,Oybek Abdugafforov,74,,amarelo,transfermarkt
+2023-0106,Ravshan Kulob,Amirdzhon Safarov,8,,amarelo,transfermarkt
+2023-0106,Kuktosh Rudaki,Alisher Shukurov,47,,amarelo,transfermarkt
+2023-0106,Ravshan Kulob,Masrur Kiyomidinov,55,,amarelo,transfermarkt
+2023-0106,Ravshan Kulob,Shakhriyori Inoyatullo,90,5,amarelo,transfermarkt
+2023-0107,Ravshan Kulob,Samuel Ofori,18,,amarelo,transfermarkt
+2023-0107,Ravshan Kulob,Emmanuel Maaboah,27,,amarelo,transfermarkt
+2023-0107,Istiqlol,Alidzhon Karomatullozoda,69,,amarelo,transfermarkt
+2023-0107,Istiqlol,Romish Nasrullozoda,90,,amarelo,transfermarkt
+2023-0107,Istiqlol,Shervoni Mabatshoev,90,3,amarelo,transfermarkt
+2023-0108,Istiqlol,Romish Nasrullozoda,10,,amarelo,transfermarkt
+2023-0108,Istiqlol,Dzenis Beganovic,71,,amarelo,transfermarkt
+2023-0109,Fayzkand Hulbuk,Avaz Kamchinov,45,,amarelo,transfermarkt
+2023-0109,Fayzkand Hulbuk,Joseph Feumba,50,,amarelo,transfermarkt
+2023-0110,Ravshan Kulob,Bakhtovari Khursed,10,,amarelo,transfermarkt
+2023-0110,Ravshan Kulob,Kurbonali Boboev,25,,amarelo,transfermarkt
+2023-0110,Ravshan Kulob,Emmanuel Maaboah,49,,amarelo,transfermarkt
+2023-0110,Ravshan Kulob,Yevgen Grytsenko,64,,amarelo,transfermarkt
+2023-0110,Eskhata Khujand,Khuseyn Nurmatov,64,,amarelo,transfermarkt
+2024-0001,Barkchi Hisor,Rustam Kamolov,22,,amarelo,transfermarkt
+2024-0001,Ravshan Kulob,Jamshed Murodov,75,,amarelo,transfermarkt
+2024-0001,Ravshan Kulob,Bakhtovari Khursed,90,8,amarelo,transfermarkt
+2024-0001,Barkchi Hisor,Sheravgan Saidov,90,10,amarelo,transfermarkt
+2024-0002,Eskhata Khujand,Dilshodzhon Karimov,4,,amarelo,transfermarkt
+2024-0002,FK Khujand,Jasur Kurbonov,14,,amarelo,transfermarkt
+2024-0002,FK Khujand,Firdavs Abdusalimov,23,,amarelo,transfermarkt
+2024-0002,Eskhata Khujand,Amirdzhon Safarov,23,,amarelo,transfermarkt
+2024-0002,Eskhata Khujand,Oybek Abdugafforov,26,,amarelo,transfermarkt
+2024-0002,FK Khujand,Firdavs Abdusalimov,52,,vermelho,transfermarkt
+2024-0002,Eskhata Khujand,Oybek Abdugafforov,52,,vermelho,transfermarkt
+2024-0004,CSKA Pamir Dushanbe,Bakhtiyor Azimov,121,,amarelo,transfermarkt
+2024-0004,CSKA Pamir Dushanbe,Saidmakhmud Gulomov,121,,amarelo,transfermarkt
+2024-0004,Panjsher Balkh,Ravshan Azizov,121,,amarelo,transfermarkt
+2024-0004,Panjsher Balkh,Ngangue Ntengue Dorian,121,,amarelo,transfermarkt
+2024-0004,Panjsher Balkh,Ismoil Safarzoda,121,,amarelo,transfermarkt
+2024-0005,Istiqlol,Alisher Dzhalilov,121,,amarelo,transfermarkt
+2024-0005,Istiqlol,Blessing Eleke,121,,amarelo,transfermarkt
+2024-0005,Istaravshan (2017),Javokhirbek Rasulov,121,,amarelo,transfermarkt
+2024-0006,Hosilot Farkhor,Francois Enyegue,121,,amarelo,transfermarkt
+2024-0006,Hosilot Farkhor,Arsene Bilé Obama,121,,amarelo,transfermarkt
+2024-0006,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,121,,amarelo,transfermarkt
+2024-0006,Hosilot Farkhor,Khuseyn Nurmatov,75,,vermelho,transfermarkt
+2024-0006,Kuktosh Rudaki,Sobirdzhon Kholmatov,75,,vermelho,transfermarkt
+2024-0007,Regar-TadAZ,Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2024-0007,Regar-TadAZ,Joseph Feumba,121,,amarelo,transfermarkt
+2024-0007,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,121,,amarelo,transfermarkt
+2024-0007,Kuktosh Rudaki,Quaye Godson,121,,amarelo,transfermarkt
+2024-0007,Kuktosh Rudaki,Alex Gyamfi,121,,amarelo,transfermarkt
+2024-0007,Regar-TadAZ,Asilbek Temirov,121,,amarelo,transfermarkt
+2024-0007,Kuktosh Rudaki,Muslim Kurbonov,121,,amarelo,transfermarkt
+2024-0008,FK Khujand,Jasur Kurbonov,121,,amarelo,transfermarkt
+2024-0008,FK Khujand,Shukhratdzhon Shonazarov,121,,amarelo,transfermarkt
+2024-0009,CSKA Pamir Dushanbe,Mukhiddin Odilov,121,,amarelo,transfermarkt
+2024-0009,CSKA Pamir Dushanbe,Shakhboz Khabibov,121,,amarelo,transfermarkt
+2024-0009,Eskhata Khujand,Siyovush Asrorov,121,,amarelo,transfermarkt
+2024-0009,Eskhata Khujand,Shakhriyori Inoyatullo,121,,amarelo,transfermarkt
+2024-0010,Vakhsh Bokhtar,Sunatullo Ismoilov,121,,amarelo,transfermarkt
+2024-0010,Vakhsh Bokhtar,Khudoydod Uzokov,121,,vermelho,transfermarkt
+2024-0011,Ravshan Kulob,Nozim Babajanov,121,,amarelo,transfermarkt
+2024-0011,Ravshan Kulob,Mukhammadjon Rakhimov,121,,amarelo,transfermarkt
+2024-0011,Ravshan Kulob,Bakhtovari Khursed,121,,amarelo,transfermarkt
+2024-0011,Panjsher Balkh,Ravshan Azizov,121,,amarelo,transfermarkt
+2024-0011,Panjsher Balkh,Makhmudzhon Shafiev,121,,amarelo,transfermarkt
+2024-0011,Panjsher Balkh,Makhmud Gayurov,121,,amarelo,transfermarkt
+2024-0012,Barkchi Hisor,Rustam Kamolov,121,,amarelo,transfermarkt
+2024-0012,Barkchi Hisor,Sheravgan Saidov,121,,amarelo,transfermarkt
+2024-0012,Barkchi Hisor,Masrur Gafurov,121,,amarelo,transfermarkt
+2024-0012,Istaravshan (2017),Daler Barotov,121,,amarelo,transfermarkt
+2024-0013,Eskhata Khujand,Firdavs Chakalov,121,,amarelo,transfermarkt
+2024-0013,Eskhata Khujand,Daler Imomnazarov,121,,amarelo,transfermarkt
+2024-0013,Eskhata Khujand,Rustamdzhon Saburov,121,,amarelo,transfermarkt
+2024-0013,Hosilot Farkhor,Abdukhalil Boronov,121,,amarelo,transfermarkt
+2024-0014,Istaravshan (2017),Azamat Isroilov,121,,amarelo,transfermarkt
+2024-0014,Istaravshan (2017),Mukhammadali Azizboev,121,,amarelo,transfermarkt
+2024-0014,Panjsher Balkh,Ravshan Azizov,121,,amarelo,transfermarkt
+2024-0014,Panjsher Balkh,Ngangue Ntengue Dorian,121,,amarelo,transfermarkt
+2024-0014,Panjsher Balkh,Ismoil Safarzoda,121,,amarelo,transfermarkt
+2024-0015,Barkchi Hisor,Shakhobiddin Makhmudzoda,121,,amarelo,transfermarkt
+2024-0015,Barkchi Hisor,Shakhbon Naimov,121,,amarelo,transfermarkt
+2024-0015,Vakhsh Bokhtar,Saidsho Bozorov,121,,amarelo,transfermarkt
+2024-0015,Vakhsh Bokhtar,Ruzimukhammad Abdurakhmonov,121,,amarelo,transfermarkt
+2024-0015,Vakhsh Bokhtar,Mukhammad Mirbabaev,121,,amarelo,transfermarkt
+2024-0016,CSKA Pamir Dushanbe,Bakhodir Abduvaliev,121,,amarelo,transfermarkt
+2024-0016,Ravshan Kulob,Mukhammadjon Rakhimov,121,,amarelo,transfermarkt
+2024-0016,Ravshan Kulob,Mukhammad Naskov,121,,amarelo,transfermarkt
+2024-0016,Ravshan Kulob,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2024-0016,Ravshan Kulob,Azizbek Sultonov,121,,amarelo,transfermarkt
+2024-0016,Ravshan Kulob,Evgheni Oancea,90,7,vermelho,transfermarkt
+2024-0017,Istiqlol,Alisher Dzhalilov,121,,amarelo,transfermarkt
+2024-0017,Istiqlol,Ekhson Pandzhshanbe,121,,amarelo,transfermarkt
+2024-0017,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,121,,amarelo,transfermarkt
+2024-0018,FK Khujand,Alisher Barotov,121,,amarelo,transfermarkt
+2024-0018,FK Khujand,Tony Bikatal,121,,amarelo,transfermarkt
+2024-0018,Regar-TadAZ,Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2024-0018,Regar-TadAZ,Asilbek Temirov,121,,amarelo,transfermarkt
+2024-0018,Regar-TadAZ,Yokubdzhon Akhmedov,121,,amarelo,transfermarkt
+2024-0018,Regar-TadAZ,Kwadwo Frimpong,121,,amarelo,transfermarkt
+2024-0019,Istaravshan (2017),Javokhirbek Rasulov,121,,amarelo,transfermarkt
+2024-0019,Istaravshan (2017),Khodzhiboy Ziyoev,121,,amarelo,transfermarkt
+2024-0019,Istaravshan (2017),Nasim Rasulov,121,,amarelo,transfermarkt
+2024-0019,Istaravshan (2017),Asadbek Ziyozoda,121,,amarelo,transfermarkt
+2024-0020,Barkchi Hisor,Abubakr Sulaymonov,121,,amarelo,transfermarkt
+2024-0020,Barkchi Hisor,Barakatullo Nigmatullozoda,121,,amarelo,transfermarkt
+2024-0020,Barkchi Hisor,Masrur Gafurov,121,,amarelo,transfermarkt
+2024-0020,Kuktosh Rudaki,Mukhammad Salomzoda,121,,amarelo,transfermarkt
+2024-0020,Kuktosh Rudaki,Atkhamdzhon Abdulloev,121,,amarelo,transfermarkt
+2024-0020,Kuktosh Rudaki,Ural Choriev,121,,amarelo,transfermarkt
+2024-0020,Kuktosh Rudaki,Abbos Andalibov,121,,amarelo,transfermarkt
+2024-0020,Kuktosh Rudaki,Abdulfattokh Khudoydodzoda,121,,amarelo,transfermarkt
+2024-0020,Kuktosh Rudaki,Kamal Mohammed,121,,amarelo,transfermarkt
+2024-0020,Kuktosh Rudaki,Mukhammad Salomzoda,71,,vermelho,transfermarkt
+2024-0021,Hosilot Farkhor,Daler Yodgorov,121,,amarelo,transfermarkt
+2024-0021,Hosilot Farkhor,Sheriddin Boboev,121,,amarelo,transfermarkt
+2024-0021,Regar-TadAZ,Ibrokhim Ismoilov,121,,amarelo,transfermarkt
+2024-0022,Ravshan Kulob,Nozim Babajanov,121,,amarelo,transfermarkt
+2024-0022,Ravshan Kulob,Mukhammadjon Rakhimov,121,,amarelo,transfermarkt
+2024-0022,Ravshan Kulob,Mukhammad Naskov,121,,amarelo,transfermarkt
+2024-0022,Ravshan Kulob,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2024-0022,Eskhata Khujand,Dmitri Stajila,121,,amarelo,transfermarkt
+2024-0022,Eskhata Khujand,Jakhongir Ergashev,121,,amarelo,transfermarkt
+2024-0022,Eskhata Khujand,Sayedi Kovussho,121,,amarelo,transfermarkt
+2024-0022,Eskhata Khujand,Rustamdzhon Saburov,121,,amarelo,transfermarkt
+2024-0022,Eskhata Khujand,Firdavs Chakalov,54,,vermelho,transfermarkt
+2024-0023,Vakhsh Bokhtar,Sergiy Yavorskyi,121,,amarelo,transfermarkt
+2024-0023,Vakhsh Bokhtar,Mukhtor Ortikov,121,,amarelo,transfermarkt
+2024-0023,Vakhsh Bokhtar,Saidsho Bozorov,121,,amarelo,transfermarkt
+2024-0023,Vakhsh Bokhtar,Sunatullo Azizov,121,,amarelo,transfermarkt
+2024-0023,Panjsher Balkh,Ngangue Ntengue Dorian,121,,amarelo,transfermarkt
+2024-0023,Panjsher Balkh,Davlatbek Saydaminov,121,,amarelo,transfermarkt
+2024-0024,FK Khujand,Tony Bikatal,121,,amarelo,transfermarkt
+2024-0024,Istiqlol,Akhtam Nazarov,121,,amarelo,transfermarkt
+2024-0024,Istiqlol,Rustam Yatimov,121,,amarelo,transfermarkt
+2024-0024,Istiqlol,Ekhson Pandzhshanbe,121,,amarelo,transfermarkt
+2024-0024,Istiqlol,Rustam Soirov,121,,amarelo,transfermarkt
+2024-0025,Regar-TadAZ,Shukhrat Elmurodov,121,,amarelo,transfermarkt
+2024-0025,Eskhata Khujand,Siyovush Asrorov,121,,amarelo,transfermarkt
+2024-0025,Eskhata Khujand,Khodzhi Abdumanon,121,,amarelo,transfermarkt
+2024-0028,Ravshan Kulob,Mukhammadjon Rakhimov,121,,amarelo,transfermarkt
+2024-0029,FK Khujand,Azizbek Daliev,121,,amarelo,transfermarkt
+2024-0029,FK Khujand,Fakhriddin Akhtamov,121,,amarelo,transfermarkt
+2024-0029,Barkchi Hisor,Sheravgan Saidov,121,,amarelo,transfermarkt
+2024-0029,Barkchi Hisor,Shakhbon Naimov,121,,amarelo,transfermarkt
+2024-0029,FK Khujand,Ekhson Boboev,121,,amarelo,transfermarkt
+2024-0030,CSKA Pamir Dushanbe,Komroni Mirzokhon,121,,amarelo,transfermarkt
+2024-0031,FK Khujand,Islom Toshpulatov,121,,amarelo,transfermarkt
+2024-0031,Panjsher Balkh,Kurbonboy Sheraliev,121,,amarelo,transfermarkt
+2024-0031,Panjsher Balkh,Ravshan Azizov,121,,amarelo,transfermarkt
+2024-0031,Panjsher Balkh,Makhmadrasul Odinaev,121,,amarelo,transfermarkt
+2024-0031,Panjsher Balkh,Davlatbek Saydaminov,121,,amarelo,transfermarkt
+2024-0033,Istaravshan (2017),Daler Barotov,121,,amarelo,transfermarkt
+2024-0033,Istaravshan (2017),Mirzokhid Mirzamakhmudov,121,,amarelo,transfermarkt
+2024-0033,Istaravshan (2017),Dieudonnee Siebatcheu,121,,amarelo,transfermarkt
+2024-0033,Istaravshan (2017),Farkhod Amiri,121,,amarelo,transfermarkt
+2024-0033,Eskhata Khujand,Oybek Abdugafforov,121,,amarelo,transfermarkt
+2024-0033,Eskhata Khujand,Saidkhodzha Mukhammad Sharifi,121,,amarelo,transfermarkt
+2024-0033,Eskhata Khujand,Mubindzhon Muminov,121,,amarelo,transfermarkt
+2024-0034,CSKA Pamir Dushanbe,Abdullo Sharipov,121,,amarelo,transfermarkt
+2024-0034,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,121,,amarelo,transfermarkt
+2024-0034,Kuktosh Rudaki,Abbos Andalibov,121,,amarelo,transfermarkt
+2024-0034,Kuktosh Rudaki,Ravshan Sodirov,22,,amarelo,transfermarkt
+2024-0035,Regar-TadAZ,Sherzod Makhamadiev,121,,amarelo,transfermarkt
+2024-0035,Regar-TadAZ,Joseph Feumba,121,,vermelho,transfermarkt
+2024-0035,Istiqlol,Alisher Dzhalilov,121,,amarelo,transfermarkt
+2024-0035,Istiqlol,Blessing Eleke,121,,amarelo,transfermarkt
+2024-0035,Istiqlol,Tabrez Islomov,121,,amarelo,transfermarkt
+2024-0035,Istiqlol,Rustam Yatimov,121,,amarelo,transfermarkt
+2024-0035,Istiqlol,Rustam Soirov,121,,vermelho,transfermarkt
+2024-0036,Vakhsh Bokhtar,Sergiy Yavorskyi,121,,amarelo,transfermarkt
+2024-0036,Vakhsh Bokhtar,Sunatullo Ismoilov,121,,amarelo,transfermarkt
+2024-0036,Vakhsh Bokhtar,Khudoydod Uzokov,121,,amarelo,transfermarkt
+2024-0036,Vakhsh Bokhtar,Salokhiddin Irgashev,121,,amarelo,transfermarkt
+2024-0036,Vakhsh Bokhtar,Bekmurod Khaytov,121,,amarelo,transfermarkt
+2024-0036,Ravshan Kulob,Sorbon Giyosov,121,,amarelo,transfermarkt
+2024-0036,Ravshan Kulob,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2024-0036,Ravshan Kulob,Rakhmatsho Rakhmatzoda,121,,amarelo,transfermarkt
+2024-0037,Hosilot Farkhor,Junior Prince Sime,121,,amarelo,transfermarkt
+2024-0037,Panjsher Balkh,Makhmudzhon Shafiev,121,,amarelo,transfermarkt
+2024-0038,CSKA Pamir Dushanbe,Komron Ibrokhimov,121,,amarelo,transfermarkt
+2024-0038,FK Khujand,Jasur Kurbonov,121,,amarelo,transfermarkt
+2024-0039,Vakhsh Bokhtar,Sergiy Yavorskyi,121,,amarelo,transfermarkt
+2024-0039,Vakhsh Bokhtar,Mukhtor Ortikov,121,,amarelo,transfermarkt
+2024-0039,Istaravshan (2017),Jakhongir Akhmadov,121,,amarelo,transfermarkt
+2024-0039,Istaravshan (2017),Khodzhiboy Ziyoev,121,,amarelo,transfermarkt
+2024-0039,Istaravshan (2017),Mirzokhid Mirzamakhmudov,121,,amarelo,transfermarkt
+2024-0040,Barkchi Hisor,Abubakr Sulaymonov,121,,amarelo,transfermarkt
+2024-0040,Barkchi Hisor,Yunus Ismatulloev,121,,amarelo,transfermarkt
+2024-0040,Regar-TadAZ,Shukhrat Elmurodov,121,,amarelo,transfermarkt
+2024-0040,Regar-TadAZ,Khurshed-Timur Dzhuraev,74,,vermelho,transfermarkt
+2024-0041,Ravshan Kulob,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2024-0041,Kuktosh Rudaki,Abbos Andalibov,121,,amarelo,transfermarkt
+2024-0042,Istiqlol,Rustam Yatimov,121,,amarelo,transfermarkt
+2024-0042,Istiqlol,Murilo Souza,121,,amarelo,transfermarkt
+2024-0042,Istiqlol,Sodikdzhon Kurbonov,121,,amarelo,transfermarkt
+2024-0042,Eskhata Khujand,Amirdzhon Safarov,121,,amarelo,transfermarkt
+2024-0042,Eskhata Khujand,Abdurakhmon Uzokov,9,,vermelho,transfermarkt
+2024-0043,Eskhata Khujand,Rustamdzhon Saburov,80,,amarelo,transfermarkt
+2024-0043,Vakhsh Bokhtar,Mykyta Peterman,90,3,amarelo,transfermarkt
+2024-0043,Vakhsh Bokhtar,Sardor Kobuljanov,90,5,amarelo,transfermarkt
+2024-0044,FK Khujand,Artem Serdyuk,121,,amarelo,transfermarkt
+2024-0044,FK Khujand,Deni Daliev,121,,amarelo,transfermarkt
+2024-0044,FK Khujand,Sergey Tskanyan,121,,amarelo,transfermarkt
+2024-0044,FK Khujand,Ekhson Boboev,121,,amarelo,transfermarkt
+2024-0044,FK Khujand,Fakhriddin Akhtamov,121,,amarelo,transfermarkt
+2024-0044,Ravshan Kulob,Khurshed Abdulloev,121,,amarelo,transfermarkt
+2024-0044,Ravshan Kulob,Azizbek Khaitov,121,,amarelo,transfermarkt
+2024-0044,Ravshan Kulob,Shodidzhon Murodov,121,,amarelo,transfermarkt
+2024-0044,Ravshan Kulob,Samuel Ofori,121,,amarelo,transfermarkt
+2024-0044,FK Khujand,Firdavs Abdusalimov,9,,vermelho,transfermarkt
+2024-0044,Ravshan Kulob,Saidkhoni Amrokhon,39,,vermelho,transfermarkt
+2024-0045,Istaravshan (2017),Javokhirbek Rasulov,121,,amarelo,transfermarkt
+2024-0046,CSKA Pamir Dushanbe,Dzhonibek Sharipov,121,,amarelo,transfermarkt
+2024-0046,Hosilot Farkhor,Khuseyn Nurmatov,121,,amarelo,transfermarkt
+2024-0046,Hosilot Farkhor,Arsene Bilé Obama,121,,amarelo,transfermarkt
+2024-0046,Hosilot Farkhor,Junior Prince Sime,121,,amarelo,transfermarkt
+2024-0047,Regar-TadAZ,Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2024-0047,Regar-TadAZ,Shukhrat Elmurodov,121,,amarelo,transfermarkt
+2024-0047,Panjsher Balkh,Christopher Bonney,121,,amarelo,transfermarkt
+2024-0047,Panjsher Balkh,Makhmudzhon Shafiev,121,,amarelo,transfermarkt
+2024-0047,Panjsher Balkh,Makhmadrasul Odinaev,121,,amarelo,transfermarkt
+2024-0049,FK Khujand,Sergey Tskanyan,121,,amarelo,transfermarkt
+2024-0049,FK Khujand,Parviz Bokiev,121,,amarelo,transfermarkt
+2024-0049,Istaravshan (2017),Jakhongir Akhmadov,121,,amarelo,transfermarkt
+2024-0049,Istaravshan (2017),Ilkhomdzhon Barotov,121,,amarelo,transfermarkt
+2024-0049,Istaravshan (2017),Javokhirbek Rasulov,44,,vermelho,transfermarkt
+2024-0050,CSKA Pamir Dushanbe,Jean Gatten,121,,amarelo,transfermarkt
+2024-0050,Regar-TadAZ,Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2024-0050,Regar-TadAZ,Sherzod Makhamadiev,121,,amarelo,transfermarkt
+2024-0050,Regar-TadAZ,Kwadwo Frimpong,121,,amarelo,transfermarkt
+2024-0050,CSKA Pamir Dushanbe,Jean Gatten,86,,vermelho,transfermarkt
+2024-0051,Hosilot Farkhor,Shakhrom Sulaymonov,121,,amarelo,transfermarkt
+2024-0051,Hosilot Farkhor,Arsene Bilé Obama,121,,amarelo,transfermarkt
+2024-0052,Vakhsh Bokhtar,Khushvakht Mirov,121,,amarelo,transfermarkt
+2024-0052,Vakhsh Bokhtar,Emmanuel Mwanengo,121,,amarelo,transfermarkt
+2024-0052,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,121,,amarelo,transfermarkt
+2024-0052,Kuktosh Rudaki,Alex Gyamfi,121,,amarelo,transfermarkt
+2024-0053,FK Khujand,Deni Daliev,121,,amarelo,transfermarkt
+2024-0053,FK Khujand,Ekhson Boboev,121,,amarelo,transfermarkt
+2024-0053,FK Khujand,Tony Bikatal,121,,amarelo,transfermarkt
+2024-0053,FK Khujand,Shukhratdzhon Shonazarov,121,,amarelo,transfermarkt
+2024-0053,Vakhsh Bokhtar,Khushvakht Mirov,121,,amarelo,transfermarkt
+2024-0054,Istaravshan (2017),Ilkhomdzhon Barotov,121,,amarelo,transfermarkt
+2024-0054,Istaravshan (2017),Mukhammadali Azizboev,121,,amarelo,transfermarkt
+2024-0054,Hosilot Farkhor,Junior Prince Sime,121,,amarelo,transfermarkt
+2024-0055,Barkchi Hisor,Jovidon Khushvakhtov,121,,amarelo,transfermarkt
+2024-0055,Panjsher Balkh,Kurbonboy Sheraliev,121,,amarelo,transfermarkt
+2024-0055,Panjsher Balkh,Makhmadrasul Odinaev,121,,amarelo,transfermarkt
+2024-0055,Panjsher Balkh,Makhmud Gayurov,121,,amarelo,transfermarkt
+2024-0055,Panjsher Balkh,Davlatbek Saydaminov,121,,amarelo,transfermarkt
+2024-0055,Panjsher Balkh,Makhmud Gayurov,70,,vermelho,transfermarkt
+2024-0056,Eskhata Khujand,Azizbek Muratov,121,,amarelo,transfermarkt
+2024-0056,Eskhata Khujand,Khodzhi Abdumanon,121,,amarelo,transfermarkt
+2024-0057,Regar-TadAZ,Johnson Owusu,121,,amarelo,transfermarkt
+2024-0057,Regar-TadAZ,Asilbek Temirov,121,,amarelo,transfermarkt
+2024-0057,Regar-TadAZ,Sherzod Makhamadiev,121,,amarelo,transfermarkt
+2024-0057,Regar-TadAZ,Dilovarsho Ganiev,121,,amarelo,transfermarkt
+2024-0057,Regar-TadAZ,Joseph Feumba,121,,amarelo,transfermarkt
+2024-0057,Ravshan Kulob,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2024-0057,Ravshan Kulob,Azizbek Khaitov,121,,amarelo,transfermarkt
+2024-0058,CSKA Pamir Dushanbe,Komroni Mirzokhon,121,,amarelo,transfermarkt
+2024-0058,CSKA Pamir Dushanbe,Komron Ibrokhimov,121,,amarelo,transfermarkt
+2024-0058,CSKA Pamir Dushanbe,Shakhboz Khabibov,121,,amarelo,transfermarkt
+2024-0058,CSKA Pamir Dushanbe,Anani Kwasi,121,,amarelo,transfermarkt
+2024-0058,Istiqlol,Alisher Dzhalilov,121,,amarelo,transfermarkt
+2024-0058,Istiqlol,Ivan Novoselec,121,,amarelo,transfermarkt
+2024-0058,Istiqlol,Keita Suzuki,121,,amarelo,transfermarkt
+2024-0060,FK Khujand,Sergey Tskanyan,121,,amarelo,transfermarkt
+2024-0060,FK Khujand,Parviz Bokiev,121,,amarelo,transfermarkt
+2024-0060,FK Khujand,Jasur Kurbonov,121,,amarelo,transfermarkt
+2024-0060,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,121,,amarelo,transfermarkt
+2024-0060,Kuktosh Rudaki,Akhtam Kholboev,121,,amarelo,transfermarkt
+2024-0060,Kuktosh Rudaki,Abdulfattokh Khudoydodzoda,121,,amarelo,transfermarkt
+2024-0062,Vakhsh Bokhtar,Sergiy Yavorskyi,121,,amarelo,transfermarkt
+2024-0062,Vakhsh Bokhtar,Sardor Kobuljanov,121,,amarelo,transfermarkt
+2024-0062,Vakhsh Bokhtar,Sunatullo Azizov,121,,amarelo,transfermarkt
+2024-0062,Vakhsh Bokhtar,Emmanuel Mwanengo,121,,amarelo,transfermarkt
+2024-0062,Hosilot Farkhor,Romish Nasrullozoda,121,,amarelo,transfermarkt
+2024-0062,Hosilot Farkhor,Shakhrom Sulaymonov,121,,amarelo,transfermarkt
+2024-0062,Hosilot Farkhor,Saidmukhtor Azimov,121,,amarelo,transfermarkt
+2024-0062,Hosilot Farkhor,Romish Nasrullozoda,51,,vermelho,transfermarkt
+2024-0063,CSKA Pamir Dushanbe,Dzhonibek Sharipov,121,,amarelo,transfermarkt
+2024-0063,CSKA Pamir Dushanbe,Bakhtiyor Azimov,121,,amarelo,transfermarkt
+2024-0063,CSKA Pamir Dushanbe,Mukhiddin Odilov,121,,amarelo,transfermarkt
+2024-0063,CSKA Pamir Dushanbe,Abdullo Sharipov,121,,amarelo,transfermarkt
+2024-0063,CSKA Pamir Dushanbe,Sheroz Sharipov,121,,amarelo,transfermarkt
+2024-0063,Barkchi Hisor,Mekhrubon Gafforzoda,121,,amarelo,transfermarkt
+2024-0063,Barkchi Hisor,Mikdod Rozikov,121,,amarelo,transfermarkt
+2024-0063,Barkchi Hisor,Barakatullo Nigmatullozoda,121,,amarelo,transfermarkt
+2024-0063,Barkchi Hisor,Masrur Gafurov,121,,amarelo,transfermarkt
+2024-0063,CSKA Pamir Dushanbe,Dzhonibek Sharipov,90,1,vermelho,transfermarkt
+2024-0064,Regar-TadAZ,Sharafdzhon Solekhov,121,,amarelo,transfermarkt
+2024-0064,Regar-TadAZ,Asilbek Temirov,121,,amarelo,transfermarkt
+2024-0064,Regar-TadAZ,Elchibek Rashidbekov,121,,amarelo,transfermarkt
+2024-0064,Regar-TadAZ,Elchibek Rashidbekov,121,,amarelo,transfermarkt
+2024-0064,Regar-TadAZ,Kwadwo Frimpong,121,,amarelo,transfermarkt
+2024-0065,Istiqlol,Tabrez Islomov,121,,amarelo,transfermarkt
+2024-0065,Istiqlol,Ekhson Pandzhshanbe,121,,amarelo,transfermarkt
+2024-0065,Istiqlol,Mukhriddin Khasanov,121,,amarelo,transfermarkt
+2024-0065,Istiqlol,Amadoni Kamolov,121,,amarelo,transfermarkt
+2024-0065,Istiqlol,Sodikdzhon Kurbonov,121,,amarelo,transfermarkt
+2024-0065,Ravshan Kulob,Nozim Babajanov,121,,amarelo,transfermarkt
+2024-0065,Ravshan Kulob,Mukhammadjon Rakhimov,90,,vermelho,transfermarkt
+2024-0065,Istiqlol,Amirbek Dzhuraboev,90,6,vermelho,transfermarkt
+2024-0066,Istiqlol,Sodikdzhon Kurbonov,121,,amarelo,transfermarkt
+2024-0066,Panjsher Balkh,Makhmadrasul Odinaev,121,,amarelo,transfermarkt
+2024-0067,Regar-TadAZ,Bakhtiyor Kalandarov,121,,amarelo,transfermarkt
+2024-0067,Regar-TadAZ,Shukhrat Elmurodov,121,,amarelo,transfermarkt
+2024-0067,Regar-TadAZ,Osuman Kassim,121,,amarelo,transfermarkt
+2024-0067,Vakhsh Bokhtar,Sunatullo Ismoilov,121,,amarelo,transfermarkt
+2024-0067,Vakhsh Bokhtar,Saidsho Bozorov,121,,amarelo,transfermarkt
+2024-0067,Vakhsh Bokhtar,Khaydar Sattorov,121,,amarelo,transfermarkt
+2024-0067,Regar-TadAZ,Osuman Kassim,90,2,vermelho,transfermarkt
+2024-0068,Barkchi Hisor,Mekhrubon Gafforzoda,121,,amarelo,transfermarkt
+2024-0068,Barkchi Hisor,Mekhrubon Khamidov,121,,amarelo,transfermarkt
+2024-0068,Barkchi Hisor,Bakhtovar Gayurov,121,,amarelo,transfermarkt
+2024-0068,Ravshan Kulob,Kholmurod Nazarov,121,,amarelo,transfermarkt
+2024-0068,Ravshan Kulob,Azizbek Sultonov,121,,amarelo,transfermarkt
+2024-0068,Ravshan Kulob,Shodidzhon Murodov,121,,amarelo,transfermarkt
+2024-0069,FK Khujand,Tony Bikatal,121,,amarelo,transfermarkt
+2024-0069,Eskhata Khujand,Siyovush Asrorov,121,,amarelo,transfermarkt
+2024-0069,Eskhata Khujand,Daler Imomnazarov,121,,amarelo,transfermarkt
+2024-0069,Eskhata Khujand,Ibrokhim Eshonkhonov,121,,amarelo,transfermarkt
+2024-0069,Eskhata Khujand,Rustamdzhon Saburov,121,,amarelo,transfermarkt
+2024-0069,FK Khujand,Tony Bikatal,81,,vermelho,transfermarkt
+2024-0070,Hosilot Farkhor,Saidmukhtor Azimov,121,,amarelo,transfermarkt
+2024-0070,Hosilot Farkhor,Junior Prince Sime,121,,amarelo,transfermarkt
+2024-0070,Kuktosh Rudaki,Quaye Godson,121,,amarelo,transfermarkt
+2024-0070,Kuktosh Rudaki,Mansur Sharifdzhoni,121,,amarelo,transfermarkt
+2024-0070,Kuktosh Rudaki,Sam Azimzadeh Tabrizi,121,,amarelo,transfermarkt
+2024-0071,CSKA Pamir Dushanbe,Komron Ibrokhimov,121,,amarelo,transfermarkt
+2024-0071,CSKA Pamir Dushanbe,Sheroz Sharipov,121,,amarelo,transfermarkt
+2024-0071,Panjsher Balkh,Kurbonboy Sheraliev,121,,amarelo,transfermarkt
+2024-0071,Panjsher Balkh,Nuriddin Karmishev,121,,amarelo,transfermarkt
+2024-0072,Barkchi Hisor,Patrick Arthur,121,,amarelo,transfermarkt
+2024-0072,Barkchi Hisor,Bilol Boboev,121,,amarelo,transfermarkt
+2024-0072,Barkchi Hisor,Masrur Gafurov,121,,amarelo,transfermarkt
+2024-0073,Kuktosh Rudaki,Akhtam Kholboev,121,,amarelo,transfermarkt
+2024-0073,Regar-TadAZ,Osuman Kassim,121,,amarelo,transfermarkt
+2024-0073,Kuktosh Rudaki,Mohamed Tangara,121,,amarelo,transfermarkt
+2024-0074,Vakhsh Bokhtar,Mukhammad Naskov,121,,amarelo,transfermarkt
+2024-0074,Istiqlol,Matthew Millar,121,,amarelo,transfermarkt
+2024-0074,Istiqlol,Ekhson Pandzhshanbe,121,,amarelo,transfermarkt
+2024-0074,Istiqlol,Rustam Soirov,121,,amarelo,transfermarkt
+2024-0075,FK Khujand,Artem Serdyuk,121,,amarelo,transfermarkt
+2024-0075,Hosilot Farkhor,Islom Zoirov,121,,amarelo,transfermarkt
+2024-0075,Hosilot Farkhor,Abdurakhmon Nozimov,121,,amarelo,transfermarkt
+2024-0076,CSKA Pamir Dushanbe,Jean Gatten,121,,amarelo,transfermarkt
+2024-0076,Eskhata Khujand,Faridun Sharipov,121,,amarelo,transfermarkt
+2024-0077,Ravshan Kulob,David Mawutor,121,,amarelo,transfermarkt
+2024-0077,Panjsher Balkh,Wilfried Tchamako,121,,amarelo,transfermarkt
+2024-0077,Panjsher Balkh,Mukhtor Ortikov,121,,amarelo,transfermarkt
+2024-0077,Panjsher Balkh,Makhmadrasul Odinaev,121,,amarelo,transfermarkt
+2024-0078,Istiqlol,Dimitar Mitkov,121,,amarelo,transfermarkt
+2024-0078,Istaravshan (2017),Mumin Meliev,121,,amarelo,transfermarkt
+2024-0078,Istaravshan (2017),Asadbek Ziyozoda,121,,amarelo,transfermarkt
+2024-0078,Istaravshan (2017),Farkhod Amiri,121,,amarelo,transfermarkt
+2024-0079,FK Khujand,Nozim Babajanov,121,,amarelo,transfermarkt
+2024-0079,FK Khujand,Artem Serdyuk,121,,amarelo,transfermarkt
+2024-0079,Regar-TadAZ,Sharafdzhon Solekhov,121,,amarelo,transfermarkt
+2024-0079,Regar-TadAZ,Bortey Acquaye,121,,amarelo,transfermarkt
+2024-0079,Regar-TadAZ,Osuman Kassim,121,,amarelo,transfermarkt
+2024-0079,Regar-TadAZ,Kwadwo Frimpong,121,,amarelo,transfermarkt
+2024-0080,Eskhata Khujand,Siyovush Asrorov,121,,amarelo,transfermarkt
+2024-0080,Eskhata Khujand,Saidkhodzha Mukhammad Sharifi,121,,amarelo,transfermarkt
+2024-0080,Eskhata Khujand,Abdurakhmon Uzokov,121,,amarelo,transfermarkt
+2024-0080,Hosilot Farkhor,Alidzhon Karomatullozoda,121,,amarelo,transfermarkt
+2024-0081,Barkchi Hisor,Rustam Kamolov,121,,amarelo,transfermarkt
+2024-0081,Barkchi Hisor,Mekhrubon Khamidov,121,,amarelo,transfermarkt
+2024-0081,Barkchi Hisor,Barakatullo Nigmatullozoda,121,,amarelo,transfermarkt
+2024-0081,Vakhsh Bokhtar,Mukhammad Naskov,121,,amarelo,transfermarkt
+2024-0081,Vakhsh Bokhtar,Sobirdzhon Kholmatov,121,,amarelo,transfermarkt
+2024-0081,Vakhsh Bokhtar,Benjamin Amponsah,121,,amarelo,transfermarkt
+2024-0082,Istiqlol,Keita Suzuki,121,,amarelo,transfermarkt
+2024-0082,Kuktosh Rudaki,Khasanboy Kakhkhorov,121,,amarelo,transfermarkt
+2024-0082,Kuktosh Rudaki,Mohamed Tangara,121,,amarelo,transfermarkt
+2024-0083,Istaravshan (2017),Jakhongir Akhmadov,121,,amarelo,transfermarkt
+2024-0083,Panjsher Balkh,Ruzimukhammad Abdurakhmonov,83,,vermelho,transfermarkt
+2024-0084,CSKA Pamir Dushanbe,Islom Isakzhanov,121,,amarelo,transfermarkt
+2024-0084,CSKA Pamir Dushanbe,Bakhtiyor Azimov,121,,amarelo,transfermarkt
+2024-0084,CSKA Pamir Dushanbe,Anani Kwasi,121,,amarelo,transfermarkt
+2024-0084,Ravshan Kulob,Yevgen Grytsenko,121,,amarelo,transfermarkt
+2024-0084,Ravshan Kulob,Dzhamshed Maksumov,121,,amarelo,transfermarkt
+2024-0084,Ravshan Kulob,Azizbek Khaitov,121,,amarelo,transfermarkt
+2024-0084,Ravshan Kulob,Bakhtiyor Zaripov,121,,amarelo,transfermarkt
+2024-0084,Ravshan Kulob,Kholmurod Nazarov,82,,vermelho,transfermarkt
+2024-0085,Barkchi Hisor,Yunus Ismatulloev,9,,amarelo,transfermarkt
+2024-0085,Barkchi Hisor,Yunus Ismatulloev,9,,amarelo,transfermarkt
+2024-0085,Kuktosh Rudaki,Mohamed Tangara,25,,amarelo,transfermarkt
+2024-0085,Barkchi Hisor,Yunus Ismatulloev,39,,vermelho,transfermarkt
+2024-0085,Kuktosh Rudaki,Ehson Chalaev,45,2,amarelo,transfermarkt
+2024-0085,Kuktosh Rudaki,Khasanboy Kakhkhorov,49,,amarelo,transfermarkt
+2024-0085,Kuktosh Rudaki,Mukhammad Salomzoda,55,,amarelo,transfermarkt
+2024-0085,Kuktosh Rudaki,Alex Gyamfi,57,,amarelo,transfermarkt
+2024-0085,Barkchi Hisor,Barakatullo Nigmatullozoda,83,,amarelo,transfermarkt
+2024-0085,Kuktosh Rudaki,Navruz Boboev,89,,amarelo,transfermarkt
+2024-0085,Kuktosh Rudaki,Shokhimardon Khasanov,90,3,amarelo,transfermarkt
+2024-0085,Kuktosh Rudaki,Makhmadullo Vodiev,90,3,amarelo,transfermarkt
+2024-0086,Eskhata Khujand,Fatkhullo Fatkhulloev,87,,amarelo,transfermarkt
+2024-0087,Hosilot Farkhor,Izzatullo Ruziev,15,,amarelo,transfermarkt
+2024-0087,Regar-TadAZ,Sherzod Makhamadiev,51,,amarelo,transfermarkt
+2024-0087,Regar-TadAZ,Osuman Kassim,55,,amarelo,transfermarkt
+2024-0087,Hosilot Farkhor,Umardzhon Sharipov,55,,amarelo,transfermarkt
+2024-0087,Hosilot Farkhor,Romish Nasrullozoda,74,,vermelho,transfermarkt
+2024-0088,Istiqlol,Ekhson Pandzhshanbe,39,,amarelo,transfermarkt
+2024-0088,FK Khujand,Dilshod Dadoboev,70,,amarelo,transfermarkt
+2024-0088,FK Khujand,Artem Serdyuk,90,5,amarelo,transfermarkt
+2024-0089,Istaravshan (2017),Dilshod Bozorov,13,,amarelo,transfermarkt
+2024-0090,Panjsher Balkh,Nuriddin Karmishev,17,,amarelo,transfermarkt
+2024-0090,Vakhsh Bokhtar,Alisher Shukurov,21,,amarelo,transfermarkt
+2024-0090,Panjsher Balkh,Makhmud Gayurov,27,,amarelo,transfermarkt
+2024-0090,Vakhsh Bokhtar,Khudoydod Uzokov,51,,amarelo,transfermarkt
+2024-0090,Vakhsh Bokhtar,Bekmurod Khaytov,70,,amarelo,transfermarkt
+2024-0091,Eskhata Khujand,Sokhib Khakimov,27,,amarelo,transfermarkt
+2024-0091,Eskhata Khujand,Abdusamad Samadov,85,,amarelo,transfermarkt
+2024-0091,Eskhata Khujand,Mubindzhon Muminov,87,,amarelo,transfermarkt
+2024-0092,Kuktosh Rudaki,Alex Gyamfi,5,,amarelo,transfermarkt
+2024-0092,Panjsher Balkh,Kurbonboy Sheraliev,35,,amarelo,transfermarkt
+2024-0092,Kuktosh Rudaki,Mukhammad Salomzoda,42,,amarelo,transfermarkt
+2024-0092,Kuktosh Rudaki,Mohamed Tangara,42,,amarelo,transfermarkt
+2024-0092,Panjsher Balkh,Davlatbek Saydaminov,42,,amarelo,transfermarkt
+2024-0092,Panjsher Balkh,Makhmud Gayurov,53,,amarelo,transfermarkt
+2024-0092,Kuktosh Rudaki,Makhmadullo Vodiev,55,,amarelo,transfermarkt
+2024-0092,Kuktosh Rudaki,Aryeetey Roger,62,,amarelo,transfermarkt
+2024-0092,Kuktosh Rudaki,Jakhongir Alamov,76,,amarelo,transfermarkt
+2024-0092,Panjsher Balkh,Christopher Bonney,81,,amarelo,transfermarkt
+2024-0092,Panjsher Balkh,Ravshan Azizov,90,2,amarelo,transfermarkt
+2024-0093,Vakhsh Bokhtar,Alisher Shukurov,49,,amarelo,transfermarkt
+2024-0093,CSKA Pamir Dushanbe,Gerard Bakinde,54,,amarelo,transfermarkt
+2024-0093,Vakhsh Bokhtar,Alisher Shukurov,66,,vermelho,transfermarkt
+2024-0093,CSKA Pamir Dushanbe,Gerard Bakinde,71,,vermelho,transfermarkt
+2024-0093,CSKA Pamir Dushanbe,Komroni Mirzokhon,90,1,vermelho,transfermarkt
+2024-0093,Vakhsh Bokhtar,Sergiy Yavorskyi,90,4,amarelo,transfermarkt
+2024-0094,CSKA Pamir Dushanbe,Azimzhon Yunuszoda,65,,amarelo,transfermarkt
+2024-0095,Istaravshan (2017),Daler Shomurodov,6,,amarelo,transfermarkt
+2024-0095,Istaravshan (2017),Nikola Jovanovic,19,,amarelo,transfermarkt
+2024-0095,Eskhata Khujand,Rustamdzhon Saburov,90,3,amarelo,transfermarkt
+2024-0096,Barkchi Hisor,Kamariddin Gafforzoda,48,,amarelo,transfermarkt
+2024-0096,Hosilot Farkhor,Alidzhon Karomatullozoda,57,,amarelo,transfermarkt
+2024-0096,Barkchi Hisor,Patrick Arthur,67,,amarelo,transfermarkt
+2024-0096,Hosilot Farkhor,Daler Yodgorov,73,,amarelo,transfermarkt
+2024-0096,Barkchi Hisor,Abubakr Sulaymonov,90,10,amarelo,transfermarkt
+2024-0097,Vakhsh Bokhtar,Sergiy Yavorskyi,29,,amarelo,transfermarkt
+2024-0098,FK Khujand,Firdavs Abdusalimov,64,,amarelo,transfermarkt
+2024-0098,FK Khujand,Nozim Babajanov,65,,amarelo,transfermarkt
+2024-0098,Panjsher Balkh,Makhmadrasul Odinaev,84,,amarelo,transfermarkt
+2024-0098,FK Khujand,Dejan Tumbas,90,2,amarelo,transfermarkt
+2024-0099,Panjsher Balkh,Mukhtor Ortikov,14,,amarelo,transfermarkt
+2024-0099,Hosilot Farkhor,Willy Kapawa,58,,amarelo,transfermarkt
+2024-0099,Hosilot Farkhor,Izzatullo Ruziev,85,,amarelo,transfermarkt
+2024-0100,CSKA Pamir Dushanbe,Mukhammadikbol Davlatov,25,,amarelo,transfermarkt
+2024-0100,FK Khujand,Sergey Tskanyan,35,,amarelo,transfermarkt
+2024-0100,CSKA Pamir Dushanbe,Abdukhalil Boronov,66,,amarelo,transfermarkt
+2024-0100,FK Khujand,Shukhratdzhon Shonazarov,75,,amarelo,transfermarkt
+2024-0101,Ravshan Kulob,Andriy Markovych,59,,amarelo,transfermarkt
+2024-0102,Eskhata Khujand,Fatkhullo Fatkhulloev,67,,amarelo,transfermarkt
+2024-0103,CSKA Pamir Dushanbe,Gerard Bakinde,41,,amarelo,transfermarkt
+2024-0103,Hosilot Farkhor,Izzatullo Ruziev,54,,amarelo,transfermarkt
+2024-0103,CSKA Pamir Dushanbe,Vaysiddin Safarov,86,,amarelo,transfermarkt
+2024-0104,Istaravshan (2017),Nikola Jovanovic,19,,amarelo,transfermarkt
+2024-0104,Kuktosh Rudaki,Aryeetey Roger,34,,amarelo,transfermarkt
+2024-0104,Istaravshan (2017),Ilkhomdzhon Barotov,54,,amarelo,transfermarkt
+2024-0105,CSKA Pamir Dushanbe,Vaysiddin Safarov,71,,amarelo,transfermarkt
+2024-0105,CSKA Pamir Dushanbe,Mukhiddin Odilov,71,,amarelo,transfermarkt
+2024-0105,Regar-TadAZ,Faridun Davlatov,90,8,amarelo,transfermarkt
+2024-0106,Istaravshan (2017),Mumin Meliev,47,,amarelo,transfermarkt
+2024-0106,FK Khujand,Davronzhon Ergashev,58,,vermelho,transfermarkt
+2024-0106,Istaravshan (2017),Ilkhomdzhon Barotov,58,,vermelho,transfermarkt
+2024-0106,FK Khujand,Dejan Tumbas,58,,amarelo,transfermarkt
+2024-0106,Istaravshan (2017),Nikola Jovanovic,63,,amarelo,transfermarkt
+2024-0106,Istaravshan (2017),Daler Barotov,63,,amarelo,transfermarkt
+2024-0106,Istaravshan (2017),Dilshod Bozorov,66,,amarelo,transfermarkt
+2024-0107,Kuktosh Rudaki,Jakhongir Alamov,26,,amarelo,transfermarkt
+2024-0107,Vakhsh Bokhtar,Emmanuel Mwanengo,73,,amarelo,transfermarkt
+2024-0108,Istiqlol,Alisher Dzhalilov,29,,amarelo,transfermarkt
+2024-0108,Panjsher Balkh,Kurbonboy Sheraliev,45,1,amarelo,transfermarkt
+2024-0109,Eskhata Khujand,Firdavs Chakalov,10,,amarelo,transfermarkt
+2024-0109,Eskhata Khujand,Dilshodzhon Karimov,71,,amarelo,transfermarkt
+2024-0109,Barkchi Hisor,Quaye Godson,83,,amarelo,transfermarkt
+2024-0109,Barkchi Hisor,Yunus Ismatulloev,89,,amarelo,transfermarkt
+2024-0109,Barkchi Hisor,Étienne Landry Onana,90,7,amarelo,transfermarkt
+2024-0109,Eskhata Khujand,Siyovush Asrorov,90,7,amarelo,transfermarkt
+2024-0109,Eskhata Khujand,Saidkhodzha Mukhammad Sharifi,90,7,amarelo,transfermarkt
+2024-0110,Hosilot Farkhor,Izzatullo Ruziev,24,,amarelo,transfermarkt
+2024-0110,Hosilot Farkhor,Islom Zoirov,37,,amarelo,transfermarkt
+2024-0110,Ravshan Kulob,Sorbon Giyosov,63,,amarelo,transfermarkt
+2024-0110,Ravshan Kulob,David Mawutor,70,,amarelo,transfermarkt
+2024-0110,Hosilot Farkhor,Willy Kapawa,87,,amarelo,transfermarkt
+2024-0110,Ravshan Kulob,Bakhtiyor Zaripov,90,3,amarelo,transfermarkt
+2024-0111,CSKA Pamir Dushanbe,Komroni Mirzokhon,40,,amarelo,transfermarkt
+2024-0111,CSKA Pamir Dushanbe,Jean Gatten,43,,amarelo,transfermarkt
+2024-0111,Istiqlol,Ekhson Pandzhshanbe,55,,amarelo,transfermarkt
+2024-0111,Istiqlol,Sodikdzhon Kurbonov,77,,amarelo,transfermarkt
+2024-0111,CSKA Pamir Dushanbe,Abdullo Sharipov,90,1,amarelo,transfermarkt
+2024-0111,Istiqlol,Tabrez Islomov,90,1,amarelo,transfermarkt
+2024-0112,FK Khujand,Alisher Barotov,38,,amarelo,transfermarkt
+2024-0112,Vakhsh Bokhtar,Nuriddin Khamrokulov,60,,amarelo,transfermarkt
+2024-0112,Vakhsh Bokhtar,Alisher Shukurov,67,,amarelo,transfermarkt
+2024-0113,Hosilot Farkhor,Islom Zoirov,10,,amarelo,transfermarkt
+2024-0113,Istaravshan (2017),Farkhod Amiri,11,,amarelo,transfermarkt
+2024-0113,Istaravshan (2017),Daler Shomurodov,90,,amarelo,transfermarkt
+2024-0114,Barkchi Hisor,Mekhrubon Gafforzoda,121,,amarelo,transfermarkt
+2024-0114,Barkchi Hisor,Barakatullo Nigmatullozoda,121,,amarelo,transfermarkt
+2024-0114,Panjsher Balkh,Mukhtor Ortikov,45,2,amarelo,transfermarkt
+2024-0114,Barkchi Hisor,Masrur Gafurov,62,,amarelo,transfermarkt
+2024-0114,Panjsher Balkh,Firdavs Alinazarov,81,,amarelo,transfermarkt
+2024-0114,Barkchi Hisor,Boateng Frimpong,82,,vermelho,transfermarkt
+2024-0114,Panjsher Balkh,Ravshan Azizov,82,,amarelo,transfermarkt
+2024-0115,Kuktosh Rudaki,Shokhimardon Khasanov,21,,amarelo,transfermarkt
+2024-0115,Kuktosh Rudaki,Alex Gyamfi,51,,amarelo,transfermarkt
+2024-0115,Eskhata Khujand,Sokhib Khakimov,72,,amarelo,transfermarkt
+2024-0115,Eskhata Khujand,Saidkhodzha Mukhammad Sharifi,78,,amarelo,transfermarkt
+2024-0115,Kuktosh Rudaki,Mukhammad Salomzoda,80,,amarelo,transfermarkt
+2024-0115,Eskhata Khujand,Rustamdzhon Saburov,86,,amarelo,transfermarkt
+2024-0115,Kuktosh Rudaki,Ravshan Sodirov,86,,amarelo,transfermarkt
+2024-0116,Barkchi Hisor,Quaye Godson,24,,amarelo,transfermarkt
+2024-0116,FK Khujand,Nozim Babajanov,32,,amarelo,transfermarkt
+2024-0117,Istaravshan (2017),Alisher Kholmurodov,17,,amarelo,transfermarkt
+2024-0117,Vakhsh Bokhtar,Sergiy Yavorskyi,62,,amarelo,transfermarkt
+2024-0118,Eskhata Khujand,Firdavs Chakalov,18,,amarelo,transfermarkt
+2024-0118,Eskhata Khujand,Sokhib Khakimov,50,,amarelo,transfermarkt
+2024-0118,Panjsher Balkh,Sadriddin Eshankulov,76,,amarelo,transfermarkt
+2024-0118,Eskhata Khujand,Mubindzhon Muminov,87,,amarelo,transfermarkt
+2024-0119,Barkchi Hisor,Shakhriyori Inoyatullo,3,,amarelo,transfermarkt
+2024-0119,Barkchi Hisor,Étienne Landry Onana,59,,amarelo,transfermarkt
+2024-0119,Barkchi Hisor,Kamal Mohammed,61,,amarelo,transfermarkt
+2024-0119,CSKA Pamir Dushanbe,Vaysiddin Safarov,75,,amarelo,transfermarkt
+2024-0120,Regar-TadAZ,Yokubdzhon Akhmedov,6,,amarelo,transfermarkt
+2024-0120,Regar-TadAZ,Sharafdzhon Solekhov,45,,amarelo,transfermarkt
+2024-0120,Istaravshan (2017),Mirzokhid Mirzamakhmudov,74,,amarelo,transfermarkt
+2024-0120,Istaravshan (2017),Jamshid Khasanov,84,,amarelo,transfermarkt
+2024-0120,Istaravshan (2017),Azamat Isroilov,90,6,amarelo,transfermarkt
+2024-0122,Kuktosh Rudaki,Makhmadullo Vodiev,73,,amarelo,transfermarkt
+2024-0123,Hosilot Farkhor,Arsene Bilé Obama,121,,amarelo,transfermarkt
+2024-0124,Istaravshan (2017),Jakhongir Akhmadov,23,,amarelo,transfermarkt
+2024-0124,Istaravshan (2017),Daler Barotov,39,,amarelo,transfermarkt
+2024-0124,Ravshan Kulob,Azizbek Sultonov,81,,amarelo,transfermarkt
+2024-0124,Ravshan Kulob,Kojo Matic,90,5,amarelo,transfermarkt
+2024-0124,Istaravshan (2017),Jamshid Khasanov,90,5,amarelo,transfermarkt
+2024-0124,Istaravshan (2017),Mumin Meliev,90,5,amarelo,transfermarkt
+2024-0125,Regar-TadAZ,Shukhrat Elmurodov,121,,amarelo,transfermarkt
+2024-0125,Istiqlol,Oleksiy Larin,121,,amarelo,transfermarkt
+2024-0125,Istiqlol,Murilo Souza,121,,amarelo,transfermarkt
+2024-0125,Istiqlol,Amadoni Kamolov,121,,amarelo,transfermarkt
+2024-0125,Regar-TadAZ,Yokubdzhon Akhmedov,121,,amarelo,transfermarkt
+2024-0125,Istiqlol,Darko Ilieski,121,,amarelo,transfermarkt
+2024-0126,Ravshan Kulob,Mukhammadjon Rakhimov,15,,amarelo,transfermarkt
+2024-0126,FK Khujand,Artem Serdyuk,22,,amarelo,transfermarkt
+2024-0126,Ravshan Kulob,Kholmurod Nazarov,26,,amarelo,transfermarkt
+2024-0126,FK Khujand,Firuz Karaev,33,,amarelo,transfermarkt
+2024-0126,Ravshan Kulob,Kojo Matic,78,,amarelo,transfermarkt
+2024-0127,Istiqlol,Rustam Soirov,70,,amarelo,transfermarkt
+2024-0127,Eskhata Khujand,Fatkhullo Fatkhulloev,87,,amarelo,transfermarkt
+2024-0128,Barkchi Hisor,Patrick Arthur,12,,amarelo,transfermarkt
+2024-0129,Regar-TadAZ,Joseph Feumba,37,,amarelo,transfermarkt
+2024-0129,Panjsher Balkh,Kurbonboy Sheraliev,57,,amarelo,transfermarkt
+2024-0129,Regar-TadAZ,Kwadwo Frimpong,69,,amarelo,transfermarkt
+2024-0130,Istiqlol,Rustam Soirov,14,,amarelo,transfermarkt
+2024-0130,Istiqlol,Mustafo Khasanbekov,22,,amarelo,transfermarkt
+2024-0130,Istiqlol,Mekhron Madaminov,48,,amarelo,transfermarkt
+2024-0131,Regar-TadAZ,Bakhtiyor Kalandarov,32,,amarelo,transfermarkt
+2024-0131,Regar-TadAZ,Joseph Feumba,38,,amarelo,transfermarkt
+2024-0131,Ravshan Kulob,Kholmurod Nazarov,45,4,amarelo,transfermarkt
+2024-0131,Ravshan Kulob,Andriy Markovych,66,,amarelo,transfermarkt
+2024-0131,Regar-TadAZ,Kwadwo Frimpong,70,,amarelo,transfermarkt
+2024-0131,Ravshan Kulob,Yevgen Grytsenko,70,,amarelo,transfermarkt
+2024-0131,Regar-TadAZ,Shukhrat Elmurodov,80,,vermelho,transfermarkt
+2024-0131,Ravshan Kulob,Amirdzhon Safarov,80,,vermelho,transfermarkt
+2024-0131,Regar-TadAZ,Kwadwo Frimpong,90,,vermelho,transfermarkt
+2024-0132,Istiqlol,Shervoni Mabatshoev,13,,amarelo,transfermarkt
+2024-0132,Ravshan Kulob,Kojo Matic,45,2,amarelo,transfermarkt
+2024-0132,Istiqlol,Ruslan Khayloev,83,,amarelo,transfermarkt
+2024-0132,Ravshan Kulob,Mukhammadjon Rakhimov,90,4,amarelo,transfermarkt
+2024-0132,Istiqlol,Mekhron Madaminov,90,5,amarelo,transfermarkt

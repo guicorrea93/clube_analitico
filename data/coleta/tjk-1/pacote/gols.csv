@@ -491,6 +491,631 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2008-0013,CSKA Pamir Dushanbe,Jalilov,65,,normal,RSSSF
 2008-0013,CSKA Pamir Dushanbe,Jalilov,73,,normal,RSSSF
 2008-0013,Ravshan Kulob,Mirahmedov,87,,normal,RSSSF
+2020-0001,Fayzkand Hulbuk,Navruz Rustamov,49,,normal,transfermarkt
+2020-0001,Lokomotiv-Pamir,Shakhrom Sulaymonov,55,,normal,transfermarkt
+2020-0001,Lokomotiv-Pamir,Azizbek Khasanov,71,,normal,transfermarkt
+2020-0001,Fayzkand Hulbuk,Azizdzhon Zaripov,72,,normal,transfermarkt
+2020-0002,Istaravshan (2017),Ilkhomdzhon Barotov,10,,normal,transfermarkt
+2020-0002,Vakhsh Bokhtar,Parviz Baki-Akhunov,53,,normal,transfermarkt
+2020-0002,Vakhsh Bokhtar,Ekhson Boboev,90,4,penalti,transfermarkt
+2020-0004,FK Khujand,Andrey Sidorov,45,,normal,transfermarkt
+2020-0004,FK Khujand,Khurshed Beknazarov,63,,normal,transfermarkt
+2020-0004,CSKA Pamir Dushanbe,Shodibek Gafforov,76,,normal,transfermarkt
+2020-0004,FK Khujand,Manuchekhr Akhmedov,90,,penalti,transfermarkt
+2020-0005,Istiqlol,Vahyt Orazsahedov,25,,normal,transfermarkt
+2020-0005,Istiqlol,Manuchekhr Dzhalilov,31,,normal,transfermarkt
+2020-0005,Istiqlol,Alisher Dzhalilov,46,,normal,transfermarkt
+2020-0005,Istiqlol,Manuchekhr Dzhalilov,59,,normal,transfermarkt
+2020-0005,Istiqlol,Manuchekhr Dzhalilov,64,,normal,transfermarkt
+2020-0005,Istiqlol,Sheriddin Boboev,80,,normal,transfermarkt
+2020-0005,Istiqlol,Sheriddin Boboev,90,,normal,transfermarkt
+2020-0006,Fayzkand Hulbuk,Sayedi Kovussho,6,,penalti,transfermarkt
+2020-0006,Regar-TadAZ,Khodzhiakbar Uzokov,45,,normal,transfermarkt
+2020-0006,Regar-TadAZ,Sardor Eminov,77,,normal,transfermarkt
+2020-0006,Fayzkand Hulbuk,Daler Tukhtasunov,79,,normal,transfermarkt
+2020-0006,Fayzkand Hulbuk,Vaysiddin Safarov,85,,normal,transfermarkt
+2020-0007,Kuktosh Rudaki,Sobirdzhon Kholmatov,79,,normal,transfermarkt
+2020-0007,Kuktosh Rudaki,Azizbek Sultonov,83,,normal,transfermarkt
+2020-0007,Kuktosh Rudaki,Daler Yodgorov,90,,normal,transfermarkt
+2020-0008,Lokomotiv-Pamir,Izzatullo Ruziev,75,,contra,transfermarkt
+2020-0009,Vakhsh Bokhtar,Khudoydod Uzokov,21,,normal,transfermarkt
+2020-0009,Vakhsh Bokhtar,Sorbon Avgonov,36,,normal,transfermarkt
+2020-0009,FK Khujand,Sanzhar Rikhsiboev,48,,normal,transfermarkt
+2020-0009,Vakhsh Bokhtar,Parviz Baki-Akhunov,72,,normal,transfermarkt
+2020-0009,FK Khujand,Dilshod Bozorov,90,,normal,transfermarkt
+2020-0010,Istiqlol,Alisher Dzhalilov,19,,normal,transfermarkt
+2020-0010,Istiqlol,Sheriddin Boboev,86,,normal,transfermarkt
+2020-0012,Regar-TadAZ,Sherzod Makhamadiev,1,,normal,transfermarkt
+2020-0012,Istaravshan (2017),Ilkhomdzhon Barotov,37,,normal,transfermarkt
+2020-0012,Regar-TadAZ,Sherzod Makhamadiev,51,,normal,transfermarkt
+2020-0012,Regar-TadAZ,Dilovarsho Ganiev,59,,normal,transfermarkt
+2020-0012,Regar-TadAZ,Dilovarsho Ganiev,61,,normal,transfermarkt
+2020-0013,CSKA Pamir Dushanbe,Shodibek Gafforov,6,,normal,transfermarkt
+2020-0013,CSKA Pamir Dushanbe,Dilshod Vasiev,30,,normal,transfermarkt
+2020-0013,Lokomotiv-Pamir,Islom Zoirov,50,,normal,transfermarkt
+2020-0013,CSKA Pamir Dushanbe,Nodirbek Ibragimov,79,,normal,transfermarkt
+2020-0014,Vakhsh Bokhtar,Parviz Baki-Akhunov,9,,normal,transfermarkt
+2020-0014,Istiqlol,Manuchekhr Dzhalilov,32,,normal,transfermarkt
+2020-0014,Vakhsh Bokhtar,Umardzhon Sharipov,44,,normal,transfermarkt
+2020-0014,Istiqlol,Manuchekhr Dzhalilov,90,5,penalti,transfermarkt
+2020-0015,Kuktosh Rudaki,Khikmatullo Rasulov,41,,normal,transfermarkt
+2020-0015,FK Khujand,Fatkhullo Fatkhulloev,52,,normal,transfermarkt
+2020-0016,Istaravshan (2017),Abdukakhkhor Kodirov,45,,normal,transfermarkt
+2020-0016,Fayzkand Hulbuk,Jasur Kurbonov,61,,normal,transfermarkt
+2020-0016,Fayzkand Hulbuk,Anvar Murodov,67,,normal,transfermarkt
+2020-0018,Vakhsh Bokhtar,Khudoydod Uzokov,31,,normal,transfermarkt
+2020-0018,Vakhsh Bokhtar,Khudoydod Uzokov,39,,normal,transfermarkt
+2020-0018,Lokomotiv-Pamir,Azizbek Khasanov,58,,normal,transfermarkt
+2020-0018,Vakhsh Bokhtar,Khudoydod Uzokov,67,,normal,transfermarkt
+2020-0018,Lokomotiv-Pamir,Shakhrom Sulaymonov,83,,normal,transfermarkt
+2020-0019,Dushanbe-83,Khurshed Abdulloev,8,,normal,transfermarkt
+2020-0019,Dushanbe-83,Khurshed Abdulloev,84,,normal,transfermarkt
+2020-0019,CSKA Pamir Dushanbe,Firuz Bobiev,88,,normal,transfermarkt
+2020-0020,Regar-TadAZ,Dilovarsho Ganiev,22,,normal,transfermarkt
+2020-0020,FK Khujand,Sanzhar Rikhsiboev,24,,normal,transfermarkt
+2020-0020,FK Khujand,Dilshod Bozorov,42,,normal,transfermarkt
+2020-0021,CSKA Pamir Dushanbe,Shodibek Gafforov,57,,normal,transfermarkt
+2020-0021,Fayzkand Hulbuk,Fakhriddin Safarzoda,72,,normal,transfermarkt
+2020-0022,Istiqlol,Ekhson Pandzhshanbe,28,,normal,transfermarkt
+2020-0022,Istiqlol,Sheriddin Boboev,36,,normal,transfermarkt
+2020-0022,Regar-TadAZ,Oyatullo Safarov,60,,normal,transfermarkt
+2020-0022,Istiqlol,Alisher Dzhalilov,61,,normal,transfermarkt
+2020-0022,Istiqlol,Vahyt Orazsahedov,76,,normal,transfermarkt
+2020-0022,Istiqlol,Mukhammadjon Rakhimov,78,,normal,transfermarkt
+2020-0022,Istiqlol,Rustam Soirov,87,,normal,transfermarkt
+2020-0023,Istaravshan (2017),Ilkhomdzhon Barotov,10,,normal,transfermarkt
+2020-0023,FK Khujand,Amirdzhon Safarov,62,,normal,transfermarkt
+2020-0023,FK Khujand,Oybek Abdugafforov,90,2,penalti,transfermarkt
+2020-0024,Vakhsh Bokhtar,Umardzhon Sharipov,70,,normal,transfermarkt
+2020-0025,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,35,,normal,transfermarkt
+2020-0026,FK Khujand,Dilshod Bozorov,6,,normal,transfermarkt
+2020-0026,FK Khujand,Dilshod Bozorov,63,,normal,transfermarkt
+2020-0026,FK Khujand,Amirdzhon Safarov,90,3,normal,transfermarkt
+2020-0027,Istiqlol,Sheriddin Boboev,14,,normal,transfermarkt
+2020-0027,Istiqlol,Oleksiy Larin,16,,normal,transfermarkt
+2020-0027,Istiqlol,Alisher Dzhalilov,50,,normal,transfermarkt
+2020-0027,Istiqlol,Rustam Soirov,77,,normal,transfermarkt
+2020-0027,Istiqlol,Vahyt Orazsahedov,78,,normal,transfermarkt
+2020-0027,Istiqlol,Manuchekhr Dzhalilov,85,,normal,transfermarkt
+2020-0027,Istiqlol,Ekhson Pandzhshanbe,88,,normal,transfermarkt
+2020-0027,Istiqlol,Alisher Dzhalilov,90,,normal,transfermarkt
+2020-0028,Regar-TadAZ,Yokubdzhon Akhmedov,2,,normal,transfermarkt
+2020-0028,Regar-TadAZ,Dorobdzhon Ergashev,6,,normal,transfermarkt
+2020-0028,Lokomotiv-Pamir,Khakimdzhon Khasanov,77,,normal,transfermarkt
+2020-0029,Kuktosh Rudaki,Daler Yodgorov,38,,normal,transfermarkt
+2020-0029,Dushanbe-83,Elchibek Rashidbekov,71,,normal,transfermarkt
+2020-0029,Dushanbe-83,Iddris Aminu,89,,normal,transfermarkt
+2020-0030,Vakhsh Bokhtar,Parviz Baki-Akhunov,11,,normal,transfermarkt
+2020-0030,CSKA Pamir Dushanbe,Shodibek Gafforov,19,,normal,transfermarkt
+2020-0030,CSKA Pamir Dushanbe,Bakhtiyor Kalandarov,34,,normal,transfermarkt
+2020-0031,Fayzkand Hulbuk,Dilshodzhon Baratov,59,,normal,transfermarkt
+2020-0031,Vakhsh Bokhtar,Parviz Baki-Akhunov,69,,normal,transfermarkt
+2020-0033,Istaravshan (2017),Ilkhomdzhon Barotov,53,,normal,transfermarkt
+2020-0033,Istaravshan (2017),Ilkhomdzhon Barotov,90,1,normal,transfermarkt
+2020-0034,Dushanbe-83,Jones Agbley,45,1,normal,transfermarkt
+2020-0034,Dushanbe-83,Iddris Aminu,70,,normal,transfermarkt
+2020-0034,Regar-TadAZ,Izzatullo Ruziev,88,,contra,transfermarkt
+2020-0035,FK Khujand,Sanzhar Rikhsiboev,3,,normal,transfermarkt
+2020-0035,Istiqlol,Manuchekhr Dzhalilov,16,,normal,transfermarkt
+2020-0035,Istiqlol,Alisher Dzhalilov,76,,normal,transfermarkt
+2020-0035,Istiqlol,Vahyt Orazsahedov,90,2,normal,transfermarkt
+2020-0037,FK Khujand,Dilshod Bozorov,4,,normal,transfermarkt
+2020-0037,FK Khujand,Firdavs Chakalov,63,,normal,transfermarkt
+2020-0038,Istaravshan (2017),Ilkhomdzhon Barotov,17,,penalti,transfermarkt
+2020-0038,Dushanbe-83,Elchibek Rashidbekov,21,,normal,transfermarkt
+2020-0038,Istaravshan (2017),Kakhramon Khomidov,23,,normal,transfermarkt
+2020-0038,Dushanbe-83,Khurshed Abdulloev,39,,normal,transfermarkt
+2020-0038,Dushanbe-83,Elchibek Rashidbekov,60,,normal,transfermarkt
+2020-0038,Istaravshan (2017),Ilkhomdzhon Barotov,83,,normal,transfermarkt
+2020-0039,CSKA Pamir Dushanbe,Dilshod Vasiev,27,,normal,transfermarkt
+2020-0039,CSKA Pamir Dushanbe,Shervoni Mabatshoev,45,1,penalti,transfermarkt
+2020-0039,Regar-TadAZ,Nozim Babajanov,79,,normal,transfermarkt
+2020-0039,CSKA Pamir Dushanbe,Shervoni Mabatshoev,90,,normal,transfermarkt
+2020-0040,Vakhsh Bokhtar,Khudoydod Uzokov,25,,normal,transfermarkt
+2020-0040,Vakhsh Bokhtar,Sunatullo Ismoilov,86,,normal,transfermarkt
+2020-0040,Kuktosh Rudaki,Azizbek Sultonov,89,,normal,transfermarkt
+2020-0041,Fayzkand Hulbuk,Navruz Rustamov,23,,penalti,transfermarkt
+2020-0041,Kuktosh Rudaki,Bunyod Shodiev,45,1,normal,transfermarkt
+2020-0041,Kuktosh Rudaki,Abbos Ikramov,87,,normal,transfermarkt
+2020-0041,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,90,7,penalti,transfermarkt
+2020-0042,Vakhsh Bokhtar,Ekhson Boboev,83,,normal,transfermarkt
+2020-0042,Regar-TadAZ,Nozim Babajanov,87,,normal,transfermarkt
+2020-0043,CSKA Pamir Dushanbe,Shervoni Mabatshoev,4,,normal,transfermarkt
+2020-0043,CSKA Pamir Dushanbe,Shervoni Mabatshoev,12,,normal,transfermarkt
+2020-0043,Istaravshan (2017),Ilkhomdzhon Barotov,70,,penalti,transfermarkt
+2020-0044,FK Khujand,Firdavs Chakalov,90,1,normal,transfermarkt
+2020-0045,Istiqlol,Rustam Soirov,44,,normal,transfermarkt
+2020-0047,Dushanbe-83,Jones Agbley,11,,normal,transfermarkt
+2020-0047,FK Khujand,Fatkhullo Fatkhulloev,21,,normal,transfermarkt
+2020-0047,FK Khujand,Tokhir Malodustov,76,,normal,transfermarkt
+2020-0048,Istiqlol,Alisher Dzhalilov,8,,normal,transfermarkt
+2020-0048,Istiqlol,Ekhson Pandzhshanbe,26,,normal,transfermarkt
+2020-0048,Istiqlol,Alisher Dzhalilov,45,1,normal,transfermarkt
+2020-0049,Vakhsh Bokhtar,Umardzhon Sharipov,1,,normal,transfermarkt
+2020-0049,Regar-TadAZ,Nozim Babajanov,15,,normal,transfermarkt
+2020-0049,Vakhsh Bokhtar,Parviz Baki-Akhunov,51,,normal,transfermarkt
+2020-0049,Regar-TadAZ,Quaye Godson,59,,contra,transfermarkt
+2020-0049,Vakhsh Bokhtar,Umardzhon Sharipov,79,,normal,transfermarkt
+2020-0049,Vakhsh Bokhtar,Jean Gatten,90,2,normal,transfermarkt
+2020-0050,CSKA Pamir Dushanbe,Shodibek Gafforov,13,,normal,transfermarkt
+2020-0050,Istaravshan (2017),Saiddoston Fozilov,44,,normal,transfermarkt
+2020-0052,CSKA Pamir Dushanbe,Nodirbek Ibragimov,6,,normal,transfermarkt
+2020-0052,CSKA Pamir Dushanbe,Nodirbek Ibragimov,69,,normal,transfermarkt
+2020-0052,Regar-TadAZ,Nozim Babajanov,77,,normal,transfermarkt
+2020-0052,CSKA Pamir Dushanbe,Bilol Sulaymonov,84,,normal,transfermarkt
+2020-0052,CSKA Pamir Dushanbe,Shamsiddin Kosimov,87,,normal,transfermarkt
+2020-0052,CSKA Pamir Dushanbe,Shodibek Gafforov,90,2,normal,transfermarkt
+2020-0053,Istiqlol,Mukhammadjon Rakhimov,24,,normal,transfermarkt
+2020-0053,Istiqlol,Alisher Dzhalilov,52,,normal,transfermarkt
+2020-0053,Istiqlol,Manuchekhr Dzhalilov,69,,normal,transfermarkt
+2020-0054,Istaravshan (2017),Salam Ashurmamadov,7,,normal,transfermarkt
+2020-0054,Istaravshan (2017),Ilkhomdzhon Barotov,76,,penalti,transfermarkt
+2020-0055,Vakhsh Bokhtar,Kurbonali Boboev,20,,contra,transfermarkt
+2020-0055,Kuktosh Rudaki,Saidkhodzha Mukhammad Sharifi,48,,penalti,transfermarkt
+2020-0055,Kuktosh Rudaki,Daler Yodgorov,76,,normal,transfermarkt
+2020-0056,Istiqlol,Manuchekhr Dzhalilov,31,,normal,transfermarkt
+2020-0056,Istiqlol,Mukhammadjon Rakhimov,48,,normal,transfermarkt
+2020-0056,Istiqlol,Alisher Dzhalilov,59,,normal,transfermarkt
+2020-0056,Istiqlol,Tabrez Islomov,78,,normal,transfermarkt
+2020-0057,CSKA Pamir Dushanbe,Firuz Bobiev,18,,penalti,transfermarkt
+2020-0057,Kuktosh Rudaki,Prince Arthur,21,,normal,transfermarkt
+2020-0057,Kuktosh Rudaki,Dieudonnee Siebatcheu,24,,normal,transfermarkt
+2020-0057,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,38,,normal,transfermarkt
+2020-0057,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,45,2,normal,transfermarkt
+2020-0057,Kuktosh Rudaki,Sobirdzhon Kholmatov,84,,normal,transfermarkt
+2020-0058,Dushanbe-83,Elchibek Rashidbekov,18,,penalti,transfermarkt
+2020-0058,Dushanbe-83,Jones Agbley,22,,normal,transfermarkt
+2020-0058,Dushanbe-83,Collins Aduhene,55,,normal,transfermarkt
+2020-0059,Fayzkand Hulbuk,Sharafdzhon Solekhov,50,,penalti,transfermarkt
+2020-0059,Vakhsh Bokhtar,Tony Bikatal,54,,normal,transfermarkt
+2020-0059,Fayzkand Hulbuk,Anvar Murodov,90,3,normal,transfermarkt
+2020-0061,Kuktosh Rudaki,Elchibek Rashidbekov,14,,normal,transfermarkt
+2020-0061,Dushanbe-83,Kholmurod Nazarov,44,,normal,transfermarkt
+2020-0061,Kuktosh Rudaki,Dieudonnee Siebatcheu,61,,normal,transfermarkt
+2020-0061,Dushanbe-83,Azam Murodov,69,,normal,transfermarkt
+2020-0063,FK Khujand,Dilshod Bozorov,34,,normal,transfermarkt
+2020-0063,FK Khujand,Alisher Barotov,47,,normal,transfermarkt
+2020-0064,Istaravshan (2017),Salam Ashurmamadov,23,,normal,transfermarkt
+2020-0064,Istiqlol,Ekhson Pandzhshanbe,59,,penalti,transfermarkt
+2020-0064,Istiqlol,Rustam Soirov,89,,normal,transfermarkt
+2020-0066,Vakhsh Bokhtar,Karomatullo Saidov,64,,penalti,transfermarkt
+2020-0066,Dushanbe-83,Jones Agbley,77,,normal,transfermarkt
+2020-0067,Fayzkand Hulbuk,Anvar Murodov,11,,normal,transfermarkt
+2020-0067,CSKA Pamir Dushanbe,Artem Gaydash,67,,normal,transfermarkt
+2020-0068,FK Khujand,Dilshod Bozorov,10,,normal,transfermarkt
+2020-0068,Istaravshan (2017),Salam Ashurmamadov,23,,normal,transfermarkt
+2020-0068,FK Khujand,Fatkhullo Fatkhulloev,54,,normal,transfermarkt
+2020-0069,Istiqlol,Sheriddin Boboev,5,,normal,transfermarkt
+2020-0069,Istiqlol,Mukhammadjon Rakhimov,9,,normal,transfermarkt
+2020-0069,Istiqlol,Sheriddin Boboev,17,,normal,transfermarkt
+2020-0069,Istiqlol,Sheriddin Boboev,34,,normal,transfermarkt
+2020-0069,Regar-TadAZ,Sherzod Makhamadiev,48,,normal,transfermarkt
+2020-0069,Istiqlol,Alisher Dzhalilov,61,,normal,transfermarkt
+2020-0069,Istiqlol,Sheriddin Boboev,68,,normal,transfermarkt
+2020-0070,Kuktosh Rudaki,Mukhiddin Odilov,33,,normal,transfermarkt
+2020-0070,Lokomotiv-Pamir,Dzhonibek Sharipov,37,,normal,transfermarkt
+2020-0070,Lokomotiv-Pamir,Islom Zoirov,64,,normal,transfermarkt
+2020-0071,Dushanbe-83,Luc Mendjana,15,,normal,transfermarkt
+2020-0071,Fayzkand Hulbuk,Sharafdzhon Solekhov,72,,normal,transfermarkt
+2020-0072,Istaravshan (2017),Ilkhomdzhon Barotov,22,,normal,transfermarkt
+2020-0072,Istaravshan (2017),Ilkhomdzhon Barotov,65,,normal,transfermarkt
+2020-0072,Istaravshan (2017),Ilkhomdzhon Barotov,71,,normal,transfermarkt
+2020-0072,Istaravshan (2017),Abdurakhmon Kurbonov,87,,normal,transfermarkt
+2020-0073,CSKA Pamir Dushanbe,Shervoni Mabatshoev,31,,normal,transfermarkt
+2020-0073,Lokomotiv-Pamir,Azizbek Khasanov,56,,normal,transfermarkt
+2020-0073,Lokomotiv-Pamir,Ozodbek Pandzhiev,60,,normal,transfermarkt
+2020-0073,CSKA Pamir Dushanbe,Shodibek Gafforov,69,,normal,transfermarkt
+2020-0073,Lokomotiv-Pamir,Manuchekhr Safarov,86,,normal,transfermarkt
+2020-0074,FK Khujand,Tokhir Malodustov,37,,normal,transfermarkt
+2020-0074,Kuktosh Rudaki,Dieudonnee Siebatcheu,49,,normal,transfermarkt
+2020-0074,Kuktosh Rudaki,Saidkhodzha Mukhammad Sharifi,56,,normal,transfermarkt
+2020-0075,Istiqlol,Rustam Soirov,45,3,normal,transfermarkt
+2020-0075,Vakhsh Bokhtar,Karomatullo Saidov,47,,penalti,transfermarkt
+2020-0076,Istaravshan (2017),Otabek Karimov,4,,normal,transfermarkt
+2020-0076,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,20,,normal,transfermarkt
+2020-0076,Kuktosh Rudaki,Dieudonnee Siebatcheu,41,,normal,transfermarkt
+2020-0076,Istaravshan (2017),Azizdzhon Shamsiev,90,2,normal,transfermarkt
+2020-0077,Regar-TadAZ,Dorobdzhon Ergashev,90,3,normal,transfermarkt
+2020-0078,CSKA Pamir Dushanbe,Shervoni Mabatshoev,40,,normal,transfermarkt
+2020-0079,Dushanbe-83,Isroil Kholov,19,,contra,transfermarkt
+2020-0080,FK Khujand,Dilshod Bozorov,1,,normal,transfermarkt
+2020-0080,FK Khujand,Fatkhullo Fatkhulloev,12,,normal,transfermarkt
+2020-0080,FK Khujand,Jakhongir Ergashev,32,,normal,transfermarkt
+2020-0080,Vakhsh Bokhtar,Umardzhon Sharipov,64,,normal,transfermarkt
+2020-0080,Vakhsh Bokhtar,Parviz Baki-Akhunov,90,2,normal,transfermarkt
+2020-0081,Istaravshan (2017),Ilkhomdzhon Barotov,11,,penalti,transfermarkt
+2020-0081,Istaravshan (2017),Ilkhomdzhon Barotov,51,,normal,transfermarkt
+2020-0081,Istaravshan (2017),Ilkhomdzhon Barotov,68,,normal,transfermarkt
+2020-0081,Fayzkand Hulbuk,Abbos Ikramov,86,,normal,transfermarkt
+2020-0081,Istaravshan (2017),Ilkhomdzhon Barotov,90,2,normal,transfermarkt
+2020-0081,Istaravshan (2017),Ilkhomdzhon Barotov,90,4,normal,transfermarkt
+2020-0081,Fayzkand Hulbuk,Sharafdzhon Solekhov,90,5,normal,transfermarkt
+2020-0083,CSKA Pamir Dushanbe,Munir Davlatbekov,1,,normal,transfermarkt
+2020-0083,CSKA Pamir Dushanbe,Firuz Bobiev,40,,penalti,transfermarkt
+2020-0083,Dushanbe-83,Elchibek Rashidbekov,62,,penalti,transfermarkt
+2020-0083,CSKA Pamir Dushanbe,Shervoni Mabatshoev,85,,normal,transfermarkt
+2020-0084,FK Khujand,Fatkhullo Fatkhulloev,64,,normal,transfermarkt
+2020-0084,FK Khujand,Parviz Aliev,77,,normal,transfermarkt
+2020-0084,Regar-TadAZ,Dorobdzhon Ergashev,78,,normal,transfermarkt
+2020-0085,Istiqlol,Alisher Dzhalilov,16,,penalti,transfermarkt
+2020-0085,Kuktosh Rudaki,Daler Yodgorov,70,,normal,transfermarkt
+2020-0086,Fayzkand Hulbuk,Khodzhiakbar Uzokov,90,4,normal,transfermarkt
+2020-0087,FK Khujand,Jakhongir Ergashev,67,,normal,transfermarkt
+2020-0087,CSKA Pamir Dushanbe,Alisher Barotov,74,,contra,transfermarkt
+2020-0087,CSKA Pamir Dushanbe,Shervoni Mabatshoev,80,,normal,transfermarkt
+2020-0088,Regar-TadAZ,Arash Akbari,17,,normal,transfermarkt
+2020-0088,Kuktosh Rudaki,Dieudonnee Siebatcheu,26,,normal,transfermarkt
+2020-0088,Kuktosh Rudaki,Azizbek Sultonov,58,,normal,transfermarkt
+2020-0088,Kuktosh Rudaki,Yokubdzhon Akhmedov,69,,contra,transfermarkt
+2020-0088,Kuktosh Rudaki,Dieudonnee Siebatcheu,89,,normal,transfermarkt
+2020-0088,Regar-TadAZ,Fatkhullo Boboev,90,3,penalti,transfermarkt
+2020-0089,Dushanbe-83,Jones Agbley,38,,normal,transfermarkt
+2020-0089,Istiqlol,Manuchekhr Dzhalilov,74,,normal,transfermarkt
+2020-0089,Istiqlol,Manuchekhr Dzhalilov,84,,normal,transfermarkt
+2020-0090,Istaravshan (2017),Ilkhomdzhon Barotov,60,,penalti,transfermarkt
+2020-0090,Vakhsh Bokhtar,Tony Bikatal,64,,normal,transfermarkt
+2021-0001,Fayzkand Hulbuk,Makhmadali Sadykov,15,,normal,transfermarkt
+2021-0002,FK Khujand,Maksim Grek,38,,normal,transfermarkt
+2021-0002,FK Khujand,Artem Serdyuk,42,,normal,transfermarkt
+2021-0002,FK Khujand,Dilshod Bozorov,56,,normal,transfermarkt
+2021-0002,FK Khujand,Parviz Baki-Akhunov,68,,normal,transfermarkt
+2021-0002,Dushanbe-83,Anushervon Navruzov,84,,normal,transfermarkt
+2021-0003,Eskhata Khujand,Akobir Turaev,45,2,penalti,transfermarkt
+2021-0003,Vakhsh Bokhtar,Jean Gatten,51,,penalti,transfermarkt
+2021-0004,Istaravshan (2017),Abbos Ikramov,28,,normal,transfermarkt
+2021-0005,Vakhsh Bokhtar,Nuriddin Khamrokulov,13,,normal,transfermarkt
+2021-0005,FK Khujand,Artem Serdyuk,77,,normal,transfermarkt
+2021-0006,Eskhata Khujand,Shakhzod Abdurakhimov,3,,normal,transfermarkt
+2021-0006,Eskhata Khujand,Akobir Turaev,25,,normal,transfermarkt
+2021-0006,Eskhata Khujand,Akobir Turaev,58,,penalti,transfermarkt
+2021-0006,CSKA Pamir Dushanbe,Shervoni Mabatshoev,90,3,penalti,transfermarkt
+2021-0008,Kuktosh Rudaki,Azizbek Sultonov,33,,normal,transfermarkt
+2021-0009,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,121,,normal,transfermarkt
+2021-0009,Fayzkand Hulbuk,Abdukhalil Boronov,15,,normal,transfermarkt
+2021-0009,Fayzkand Hulbuk,Abdukhalil Boronov,26,,normal,transfermarkt
+2021-0009,Fayzkand Hulbuk,Abdukhalil Boronov,33,,normal,transfermarkt
+2021-0010,Dushanbe-83,Luc Mendjana,11,,normal,transfermarkt
+2021-0011,FK Khujand,Firdavs Chakalov,27,,normal,transfermarkt
+2021-0011,FK Khujand,Khodzhiboy Ziyoev,71,,normal,transfermarkt
+2021-0012,Eskhata Khujand,Abdusamad Samadov,60,,normal,transfermarkt
+2021-0012,Ravshan Kulob,Amirdzhoni Farrukhzod,77,,normal,transfermarkt
+2021-0013,Dushanbe-83,Luc Mendjana,24,,normal,transfermarkt
+2021-0013,CSKA Pamir Dushanbe,Sukhrob Asoev,38,,contra,transfermarkt
+2021-0013,CSKA Pamir Dushanbe,Sukhrob Dzhalilov,49,,normal,transfermarkt
+2021-0013,CSKA Pamir Dushanbe,Fatkhullo Fatkhulloev,59,,normal,transfermarkt
+2021-0015,Eskhata Khujand,Akobir Turaev,38,,normal,transfermarkt
+2021-0015,Kuktosh Rudaki,Azizbek Sultonov,65,,normal,transfermarkt
+2021-0015,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,76,,normal,transfermarkt
+2021-0016,Ravshan Kulob,Daler Shomurodov,52,,penalti,transfermarkt
+2021-0017,FK Khujand,Dilshod Bozorov,41,,normal,transfermarkt
+2021-0017,FK Khujand,Daler Yodgorov,68,,normal,transfermarkt
+2021-0017,FK Khujand,Nozim Babajanov,90,2,normal,transfermarkt
+2021-0017,FK Khujand,Tokhir Malodustov,90,3,normal,transfermarkt
+2021-0018,Vakhsh Bokhtar,Sunatullo Ismoilov,67,,normal,transfermarkt
+2021-0018,CSKA Pamir Dushanbe,Komroni Mirzokhon,74,,normal,transfermarkt
+2021-0019,Eskhata Khujand,Akobir Turaev,23,,normal,transfermarkt
+2021-0019,Istaravshan (2017),Jakhongir Safarov,36,,normal,transfermarkt
+2021-0019,Eskhata Khujand,Mubindzhon Muminov,59,,normal,transfermarkt
+2021-0019,Istaravshan (2017),Otabek Karimov,76,,normal,transfermarkt
+2021-0019,Istaravshan (2017),Firuz Rakhmatov,90,1,normal,transfermarkt
+2021-0020,Ravshan Kulob,Alisher Ergashev,13,,penalti,transfermarkt
+2021-0020,Dushanbe-83,Mukhammad Rizomov,29,,normal,transfermarkt
+2021-0020,Ravshan Kulob,Avaz Kamchinov,51,,normal,transfermarkt
+2021-0020,Dushanbe-83,Izzatullo Ruziev,66,,normal,transfermarkt
+2021-0020,Dushanbe-83,Amir Memari,75,,normal,transfermarkt
+2021-0020,Dushanbe-83,Izzatullo Ruziev,87,,penalti,transfermarkt
+2021-0021,Vakhsh Bokhtar,Nuriddin Khamrokulov,17,,normal,transfermarkt
+2021-0021,Vakhsh Bokhtar,Tokhirdzhon Tagoyzoda,79,,normal,transfermarkt
+2021-0021,Ravshan Kulob,Kingsley Osei Effah,90,3,normal,transfermarkt
+2021-0022,FK Khujand,Artem Serdyuk,31,,normal,transfermarkt
+2021-0022,FK Khujand,Artem Serdyuk,45,,normal,transfermarkt
+2021-0022,Istaravshan (2017),Ilkhomdzhon Barotov,47,,normal,transfermarkt
+2021-0022,Istaravshan (2017),Bakhtiyor Abdurakhmonov,78,,normal,transfermarkt
+2021-0022,FK Khujand,Artem Serdyuk,83,,normal,transfermarkt
+2021-0023,Dushanbe-83,Luc Mendjana,28,,normal,transfermarkt
+2021-0023,Kuktosh Rudaki,Rasul Payzov,33,,normal,transfermarkt
+2021-0023,Dushanbe-83,Luc Mendjana,69,,normal,transfermarkt
+2021-0023,Kuktosh Rudaki,Sukhrob Rakhmonov,83,,normal,transfermarkt
+2021-0024,Eskhata Khujand,Shakhzod Abdurakhimov,43,,normal,transfermarkt
+2021-0024,Fayzkand Hulbuk,Makhmadali Sadykov,48,,normal,transfermarkt
+2021-0024,Eskhata Khujand,Bokhirdzon Sanginboev,51,,normal,transfermarkt
+2021-0024,Eskhata Khujand,Abdusamad Samadov,68,,normal,transfermarkt
+2021-0025,Istiqlol,Manuchekhr Dzhalilov,14,,normal,transfermarkt
+2021-0026,Istiqlol,Zoir Dzhuraboev,60,,normal,transfermarkt
+2021-0026,Kuktosh Rudaki,Sukhrob Rakhmonov,63,,normal,transfermarkt
+2021-0027,Vakhsh Bokhtar,Tokhirdzhon Tagoyzoda,3,,normal,transfermarkt
+2021-0027,Vakhsh Bokhtar,Nuriddin Khamrokulov,81,,normal,transfermarkt
+2021-0028,Istiqlol,Salam Ashurmamadov,55,,normal,transfermarkt
+2021-0028,Istiqlol,Rustam Soirov,90,2,normal,transfermarkt
+2021-0029,Istaravshan (2017),Ilkhomdzhon Barotov,45,4,penalti,transfermarkt
+2021-0029,Dushanbe-83,Amir Memari,62,,normal,transfermarkt
+2021-0030,CSKA Pamir Dushanbe,Shervoni Mabatshoev,21,,penalti,transfermarkt
+2021-0030,Kuktosh Rudaki,Saidkhodzha Mukhammad Sharifi,47,,normal,transfermarkt
+2021-0030,Kuktosh Rudaki,Sharafdzhon Solekhov,58,,normal,transfermarkt
+2021-0030,Kuktosh Rudaki,Saidkhodzha Mukhammad Sharifi,71,,normal,transfermarkt
+2021-0031,Fayzkand Hulbuk,Abdukhalil Boronov,53,,normal,transfermarkt
+2021-0031,Fayzkand Hulbuk,Abdukhalil Boronov,63,,normal,transfermarkt
+2021-0031,Dushanbe-83,Oraz Gayurov,71,,normal,transfermarkt
+2021-0031,Dushanbe-83,Dorobdzhon Ergashev,83,,contra,transfermarkt
+2021-0032,Vakhsh Bokhtar,Khudoydod Uzokov,20,,normal,transfermarkt
+2021-0032,Vakhsh Bokhtar,Tokhirdzhon Tagoyzoda,84,,normal,transfermarkt
+2021-0032,Istaravshan (2017),Otabek Karimov,90,8,penalti,transfermarkt
+2021-0033,Dushanbe-83,Farkhod Kosimov,42,,normal,transfermarkt
+2021-0033,Eskhata Khujand,Bokhirdzon Sanginboev,54,,normal,transfermarkt
+2021-0033,Eskhata Khujand,Parviz Aliev,62,,normal,transfermarkt
+2021-0034,Fayzkand Hulbuk,Abdukhalil Boronov,41,,normal,transfermarkt
+2021-0036,Ravshan Kulob,Kingsley Osei Effah,18,,normal,transfermarkt
+2021-0036,CSKA Pamir Dushanbe,Shervoni Mabatshoev,26,,penalti,transfermarkt
+2021-0036,Ravshan Kulob,Daler Shomurodov,36,,penalti,transfermarkt
+2021-0036,Ravshan Kulob,Saydamiri Saydakhmad,40,,normal,transfermarkt
+2021-0036,CSKA Pamir Dushanbe,Komron Mirzonazhod,55,,normal,transfermarkt
+2021-0036,CSKA Pamir Dushanbe,Elchibek Rashidbekov,89,,normal,transfermarkt
+2021-0037,FK Khujand,Ekhson Boboev,90,1,normal,transfermarkt
+2021-0038,FK Khujand,Dilshod Bozorov,8,,normal,transfermarkt
+2021-0038,Eskhata Khujand,Rustamdzhon Saburov,44,,normal,transfermarkt
+2021-0038,Eskhata Khujand,Akobir Turaev,45,2,normal,transfermarkt
+2021-0038,Eskhata Khujand,Akobir Turaev,66,,penalti,transfermarkt
+2021-0038,FK Khujand,Artem Serdyuk,76,,penalti,transfermarkt
+2021-0039,Ravshan Kulob,Kingsley Osei Effah,11,,normal,transfermarkt
+2021-0039,Ravshan Kulob,Kingsley Osei Effah,53,,normal,transfermarkt
+2021-0040,Vakhsh Bokhtar,Sunatullo Ismoilov,8,,normal,transfermarkt
+2021-0040,Vakhsh Bokhtar,Nuriddin Khamrokulov,35,,normal,transfermarkt
+2021-0040,Fayzkand Hulbuk,Makhmadali Sadykov,90,3,penalti,transfermarkt
+2021-0041,Dushanbe-83,Daniel Tagoe,21,,normal,transfermarkt
+2021-0041,Eskhata Khujand,Farkhod Kosimov,29,,contra,transfermarkt
+2021-0041,Eskhata Khujand,Bokhirdzon Sanginboev,48,,normal,transfermarkt
+2021-0041,Eskhata Khujand,Parviz Aliev,90,4,normal,transfermarkt
+2021-0042,Istaravshan (2017),Ilkhomdzhon Barotov,48,,normal,transfermarkt
+2021-0042,Istaravshan (2017),Ilkhomdzhon Barotov,85,,normal,transfermarkt
+2021-0042,CSKA Pamir Dushanbe,Shodibek Gafforov,86,,normal,transfermarkt
+2021-0043,Ravshan Kulob,Avaz Kamchinov,43,,normal,transfermarkt
+2021-0043,Kuktosh Rudaki,Amirdzhon Safarov,59,,normal,transfermarkt
+2021-0043,Ravshan Kulob,Khasan Rustamov,61,,normal,transfermarkt
+2021-0044,Istiqlol,Rustam Soirov,3,,normal,transfermarkt
+2021-0044,Istiqlol,Mukhammadjon Rakhimov,33,,normal,transfermarkt
+2021-0044,FK Khujand,Oleksiy Larin,46,,contra,transfermarkt
+2021-0044,Istiqlol,Manuchekhr Dzhalilov,55,,normal,transfermarkt
+2021-0044,Istiqlol,Ryota Noma,69,,normal,transfermarkt
+2021-0045,Kuktosh Rudaki,Sharafdzhon Solekhov,26,,normal,transfermarkt
+2021-0045,CSKA Pamir Dushanbe,Fatkhullo Fatkhulloev,32,,normal,transfermarkt
+2021-0045,CSKA Pamir Dushanbe,Komron Mirzonazhod,43,,normal,transfermarkt
+2021-0045,Kuktosh Rudaki,Amirdzhon Safarov,52,,normal,transfermarkt
+2021-0048,Dushanbe-83,Ion Arabadji,23,,normal,transfermarkt
+2021-0048,Fayzkand Hulbuk,Arash Akbari,71,,normal,transfermarkt
+2021-0049,Istiqlol,Ryota Noma,121,,normal,transfermarkt
+2021-0049,Ravshan Kulob,Khasan Rustamov,121,,normal,transfermarkt
+2021-0050,Istiqlol,Izzatullo Ruziev,4,,contra,transfermarkt
+2021-0050,Istiqlol,Rustam Soirov,15,,normal,transfermarkt
+2021-0050,Istiqlol,Manuchekhr Dzhalilov,47,,normal,transfermarkt
+2021-0050,Istiqlol,Zoir Dzhuraboev,55,,normal,transfermarkt
+2021-0050,Istiqlol,Vakhdat Khanonov,85,,normal,transfermarkt
+2021-0051,Istaravshan (2017),Ilkhomdzhon Barotov,48,,penalti,transfermarkt
+2021-0051,Istaravshan (2017),Ilkhomdzhon Barotov,75,,normal,transfermarkt
+2021-0052,Vakhsh Bokhtar,Alisher Kholmurodov,19,,contra,transfermarkt
+2021-0052,Vakhsh Bokhtar,Nuriddin Khamrokulov,53,,normal,transfermarkt
+2021-0052,Kuktosh Rudaki,Saidkhodzha Mukhammad Sharifi,58,,normal,transfermarkt
+2021-0052,Vakhsh Bokhtar,Sukhrob Rakhmonov,68,,contra,transfermarkt
+2021-0052,Kuktosh Rudaki,Sharafdzhon Solekhov,90,1,normal,transfermarkt
+2021-0052,Kuktosh Rudaki,Amirdzhon Safarov,90,4,normal,transfermarkt
+2021-0053,FK Khujand,Artem Serdyuk,42,,normal,transfermarkt
+2021-0053,FK Khujand,Dilshod Bozorov,49,,normal,transfermarkt
+2021-0054,Ravshan Kulob,Navruz Rustamov,44,,normal,transfermarkt
+2021-0054,CSKA Pamir Dushanbe,Elchibek Rashidbekov,58,,normal,transfermarkt
+2021-0054,CSKA Pamir Dushanbe,Shodibek Gafforov,90,5,normal,transfermarkt
+2021-0055,Istiqlol,Rustam Soirov,4,,normal,transfermarkt
+2021-0055,Eskhata Khujand,Mubindzhon Muminov,11,,normal,transfermarkt
+2021-0055,Istiqlol,Rustam Soirov,47,,normal,transfermarkt
+2021-0055,Istiqlol,Manuchekhr Dzhalilov,55,,penalti,transfermarkt
+2021-0055,Istiqlol,Rustam Soirov,63,,normal,transfermarkt
+2021-0055,Istiqlol,Alisher Dzhalilov,64,,normal,transfermarkt
+2021-0056,Istiqlol,Ryota Noma,36,,normal,transfermarkt
+2021-0056,Istaravshan (2017),Ilkhomdzhon Barotov,45,1,normal,transfermarkt
+2021-0056,Istaravshan (2017),Bakhtiyor Abdurakhmonov,81,,normal,transfermarkt
+2021-0057,FK Khujand,Abdulmumin Zabirov,67,,penalti,transfermarkt
+2021-0058,Ravshan Kulob,Anvar Murodov,7,,normal,transfermarkt
+2021-0059,Kuktosh Rudaki,Amirdzhon Safarov,16,,normal,transfermarkt
+2021-0059,Dushanbe-83,Izzatullo Ruziev,20,,penalti,transfermarkt
+2021-0059,Dushanbe-83,Amir Memari,81,,normal,transfermarkt
+2021-0060,Eskhata Khujand,Mubindzhon Muminov,67,,normal,transfermarkt
+2021-0062,Istiqlol,Zoir Dzhuraboev,22,,normal,transfermarkt
+2021-0062,Istiqlol,Rustam Soirov,79,,penalti,transfermarkt
+2021-0063,Istaravshan (2017),Jafar Ismoilov,31,,normal,transfermarkt
+2021-0063,Istaravshan (2017),Jafar Ismoilov,48,,normal,transfermarkt
+2021-0064,CSKA Pamir Dushanbe,Elchibek Rashidbekov,4,,normal,transfermarkt
+2021-0064,Vakhsh Bokhtar,Jean Gatten,9,,normal,transfermarkt
+2021-0064,CSKA Pamir Dushanbe,Komron Mirzonazhod,90,4,normal,transfermarkt
+2021-0065,FK Khujand,Artem Serdyuk,20,,normal,transfermarkt
+2021-0065,FK Khujand,Samandar Ochilov,42,,normal,transfermarkt
+2021-0065,Kuktosh Rudaki,Mukhammad Salomzoda,57,,normal,transfermarkt
+2021-0065,FK Khujand,Dilshod Bozorov,90,4,normal,transfermarkt
+2021-0066,Ravshan Kulob,Safarali Karimov,22,,normal,transfermarkt
+2021-0066,Dushanbe-83,Jamshed Murodov,87,,normal,transfermarkt
+2021-0067,Istiqlol,Shervoni Mabatshoev,34,,normal,transfermarkt
+2021-0067,Istiqlol,Anvar Murodov,44,,contra,transfermarkt
+2021-0067,Istiqlol,Islom Zoirov,55,,normal,transfermarkt
+2021-0067,Istiqlol,Alisher Dzhalilov,60,,normal,transfermarkt
+2021-0069,Istaravshan (2017),Ilkhomdzhon Barotov,2,,normal,transfermarkt
+2021-0069,Fayzkand Hulbuk,Abdukhalil Boronov,45,2,normal,transfermarkt
+2021-0069,Istaravshan (2017),Jakhongir Safarov,48,,normal,transfermarkt
+2021-0071,Kuktosh Rudaki,Azizbek Sultonov,7,,penalti,transfermarkt
+2021-0071,Eskhata Khujand,Jakhongir Ergashev,48,,normal,transfermarkt
+2021-0071,Eskhata Khujand,Mubindzhon Muminov,64,,normal,transfermarkt
+2021-0071,Eskhata Khujand,Akhror Inoyatov,90,,normal,transfermarkt
+2021-0072,Istiqlol,Akhtam Nazarov,13,,normal,transfermarkt
+2021-0072,Istiqlol,Manuchekhr Dzhalilov,28,,normal,transfermarkt
+2021-0072,Istiqlol,Vakhdat Khanonov,43,,normal,transfermarkt
+2021-0072,Istiqlol,Shervoni Mabatshoev,75,,normal,transfermarkt
+2021-0072,Istiqlol,Rustam Soirov,82,,normal,transfermarkt
+2021-0072,Istiqlol,Rustam Soirov,88,,normal,transfermarkt
+2021-0073,Istiqlol,Alisher Dzhalilov,44,,normal,transfermarkt
+2021-0073,Istiqlol,Alisher Dzhalilov,52,,normal,transfermarkt
+2021-0073,Istiqlol,Manuchekhr Safarov,58,,normal,transfermarkt
+2021-0073,Istiqlol,Manuchekhr Safarov,59,,normal,transfermarkt
+2021-0074,CSKA Pamir Dushanbe,Sharafdzhon Solekhov,18,,penalti,transfermarkt
+2021-0074,CSKA Pamir Dushanbe,Fatkhullo Fatkhulloev,39,,normal,transfermarkt
+2021-0074,CSKA Pamir Dushanbe,Olim Karimov,56,,contra,transfermarkt
+2021-0074,FK Khujand,Daler Yodgorov,61,,penalti,transfermarkt
+2021-0075,Vakhsh Bokhtar,Komron Ismoilov,6,,normal,transfermarkt
+2021-0075,Vakhsh Bokhtar,Komron Ismoilov,45,,normal,transfermarkt
+2021-0076,Fayzkand Hulbuk,Oybek Abdugafforov,7,,normal,transfermarkt
+2021-0076,Fayzkand Hulbuk,Arthur Bougnone,70,,normal,transfermarkt
+2021-0078,Istiqlol,Vakhdat Khanonov,48,,normal,transfermarkt
+2021-0078,Istiqlol,Alisher Dzhalilov,90,1,normal,transfermarkt
+2021-0079,FK Khujand,Dilshod Bozorov,10,,normal,transfermarkt
+2021-0079,FK Khujand,Karomatullo Saidov,40,,normal,transfermarkt
+2021-0081,Istiqlol,Manuchekhr Dzhalilov,9,,normal,transfermarkt
+2021-0081,Istiqlol,Manuchekhr Safarov,24,,normal,transfermarkt
+2021-0081,Istiqlol,Alisher Dzhalilov,43,,normal,transfermarkt
+2021-0081,Istiqlol,Manuchekhr Dzhalilov,78,,normal,transfermarkt
+2021-0081,Istiqlol,Vakhdat Khanonov,87,,normal,transfermarkt
+2021-0082,CSKA Pamir Dushanbe,Fatkhullo Fatkhulloev,62,,normal,transfermarkt
+2021-0082,CSKA Pamir Dushanbe,Mukhsindzhon Abdugaffarov,77,,normal,transfermarkt
+2021-0082,Eskhata Khujand,Akobir Turaev,90,6,normal,transfermarkt
+2021-0083,Kuktosh Rudaki,Amirdzhon Safarov,6,,penalti,transfermarkt
+2021-0083,Kuktosh Rudaki,Nasimdzon Makhmadiev,63,,normal,transfermarkt
+2021-0083,Istaravshan (2017),Akhrorbek Uktamov,67,,normal,transfermarkt
+2021-0083,Istaravshan (2017),Ilkhomdzhon Barotov,78,,normal,transfermarkt
+2021-0084,Vakhsh Bokhtar,Saidsho Bozorov,77,,normal,transfermarkt
+2021-0085,Dushanbe-83,Parvizdzhon Khomidov,25,,normal,transfermarkt
+2021-0085,FK Khujand,Komron Tursunov,81,,penalti,transfermarkt
+2021-0085,Dushanbe-83,Khurshed Abdulloev,82,,normal,transfermarkt
+2021-0086,Ravshan Kulob,Safarali Karimov,79,,normal,transfermarkt
+2021-0086,Ravshan Kulob,Avaz Kamchinov,88,,normal,transfermarkt
+2021-0086,Istaravshan (2017),Bakhtiyor Kalandarov,90,1,normal,transfermarkt
+2021-0087,CSKA Pamir Dushanbe,Sharafdzhon Solekhov,31,,penalti,transfermarkt
+2021-0088,Istiqlol,Alisher Dzhalilov,25,,normal,transfermarkt
+2021-0088,Istiqlol,Amirbek Dzhuraboev,34,,normal,transfermarkt
+2021-0088,Istiqlol,Shervoni Mabatshoev,42,,normal,transfermarkt
+2021-0088,Kuktosh Rudaki,Sobirdzhon Kholmatov,58,,normal,transfermarkt
+2021-0088,Istiqlol,Alisher Dzhalilov,70,,normal,transfermarkt
+2021-0088,Istiqlol,Manuchekhr Dzhalilov,72,,normal,transfermarkt
+2021-0088,Istiqlol,Salam Ashurmamadov,76,,normal,transfermarkt
+2021-0088,Istiqlol,Rustam Soirov,82,,normal,transfermarkt
+2021-0089,Istiqlol,Manuchekhr Dzhalilov,13,,normal,transfermarkt
+2021-0089,Istiqlol,Manuchekhr Dzhalilov,50,,normal,transfermarkt
+2021-0089,Istiqlol,Islom Zoirov,80,,normal,transfermarkt
+2021-0090,CSKA Pamir Dushanbe,Fatkhullo Fatkhulloev,11,,normal,transfermarkt
+2021-0090,CSKA Pamir Dushanbe,Sayedi Kovussho,86,,normal,transfermarkt
+2021-0090,Eskhata Khujand,Jakhongir Ergashev,90,1,normal,transfermarkt
+2021-0091,Istaravshan (2017),Shakhzod Mamurdzhonov,51,,normal,transfermarkt
+2021-0092,FK Khujand,Daler Yodgorov,18,,normal,transfermarkt
+2021-0092,FK Khujand,Komron Tursunov,53,,normal,transfermarkt
+2021-0092,FK Khujand,Dilshod Bozorov,61,,normal,transfermarkt
+2021-0092,FK Khujand,Dilshod Bozorov,64,,normal,transfermarkt
+2021-0092,FK Khujand,Artem Serdyuk,86,,normal,transfermarkt
+2021-0093,Vakhsh Bokhtar,Nuriddin Khamrokulov,45,1,normal,transfermarkt
+2021-0093,Vakhsh Bokhtar,Jean Gatten,48,,normal,transfermarkt
+2021-0093,Vakhsh Bokhtar,Khudoydod Uzokov,90,,normal,transfermarkt
+2021-0094,Istiqlol,Shervoni Mabatshoev,80,,penalti,transfermarkt
+2021-0094,Istiqlol,Vakhdat Khanonov,90,4,normal,transfermarkt
+2021-0095,FK Khujand,Dilshod Bozorov,59,,normal,transfermarkt
+2021-0096,Istiqlol,Manuchekhr Dzhalilov,79,,normal,transfermarkt
+2021-0097,Eskhata Khujand,Alinur Niyozbekov,50,,normal,transfermarkt
+2021-0097,Dushanbe-83,Khurshed Abdulloev,54,,normal,transfermarkt
+2021-0097,Eskhata Khujand,Mubindzhon Muminov,71,,normal,transfermarkt
+2021-0098,Ravshan Kulob,Obed Owusu,33,,normal,transfermarkt
+2021-0098,CSKA Pamir Dushanbe,Luc Mendjana,37,,normal,transfermarkt
+2021-0098,CSKA Pamir Dushanbe,Firuz Bobiev,81,,normal,transfermarkt
+2021-0099,Kuktosh Rudaki,Bunyod Shodiev,3,,normal,transfermarkt
+2021-0099,Kuktosh Rudaki,Azizbek Sultonov,21,,normal,transfermarkt
+2021-0099,Istaravshan (2017),Ilkhomdzhon Barotov,73,,normal,transfermarkt
+2021-0100,CSKA Pamir Dushanbe,Fatkhullo Fatkhulloev,6,,normal,transfermarkt
+2021-0100,CSKA Pamir Dushanbe,Fatkhullo Fatkhulloev,38,,normal,transfermarkt
+2021-0100,CSKA Pamir Dushanbe,Fatkhullo Fatkhulloev,80,,normal,transfermarkt
+2021-0100,CSKA Pamir Dushanbe,Fatkhullo Fatkhulloev,82,,normal,transfermarkt
+2021-0101,FK Khujand,Nodirbek Ibragimov,2,,contra,transfermarkt
+2021-0101,FK Khujand,Nozim Babajanov,11,,normal,transfermarkt
+2021-0101,FK Khujand,Komron Tursunov,19,,normal,transfermarkt
+2021-0101,Kuktosh Rudaki,Nasimdzon Makhmadiev,27,,normal,transfermarkt
+2021-0101,FK Khujand,Daler Yodgorov,39,,normal,transfermarkt
+2021-0101,Kuktosh Rudaki,Nasimdzon Makhmadiev,90,1,normal,transfermarkt
+2021-0102,Fayzkand Hulbuk,Lucas Kevin N'Dy,54,,normal,transfermarkt
+2021-0103,Istiqlol,Oleksiy Larin,49,,normal,transfermarkt
+2021-0104,Ravshan Kulob,Obed Owusu,10,,normal,transfermarkt
+2021-0104,Vakhsh Bokhtar,Nuriddin Khamrokulov,65,,normal,transfermarkt
+2021-0104,Vakhsh Bokhtar,Parviz Baki-Akhunov,90,4,normal,transfermarkt
+2021-0105,Ravshan Kulob,Daler Shomurodov,59,,penalti,transfermarkt
+2021-0105,Ravshan Kulob,Khasan Rustamov,62,,normal,transfermarkt
+2021-0106,Kuktosh Rudaki,Nasimdzon Makhmadiev,9,,normal,transfermarkt
+2021-0106,Kuktosh Rudaki,Azizbek Sultonov,44,,penalti,transfermarkt
+2021-0106,Kuktosh Rudaki,Nasimdzon Makhmadiev,58,,normal,transfermarkt
+2021-0106,Kuktosh Rudaki,Mukhiddin Odilov,75,,normal,transfermarkt
+2021-0106,Kuktosh Rudaki,Azizbek Sultonov,87,,normal,transfermarkt
+2021-0107,Istaravshan (2017),Saidmukhtor Azimov,62,,penalti,transfermarkt
+2021-0108,Fayzkand Hulbuk,Abdukhalil Boronov,37,,normal,transfermarkt
+2021-0108,CSKA Pamir Dushanbe,Komroni Mirzokhon,42,,normal,transfermarkt
+2021-0108,CSKA Pamir Dushanbe,Firuz Bobiev,43,,normal,transfermarkt
+2021-0108,CSKA Pamir Dushanbe,Luc Mendjana,88,,normal,transfermarkt
+2021-0110,Vakhsh Bokhtar,Sorbon Avgonov,7,,normal,transfermarkt
+2021-0110,Eskhata Khujand,Jakhongir Ergashev,35,,normal,transfermarkt
+2021-0110,Vakhsh Bokhtar,Parviz Baki-Akhunov,85,,normal,transfermarkt
+2021-0111,Istaravshan (2017),Shakhzod Mamurdzhonov,45,,normal,transfermarkt
+2021-0111,FK Khujand,Komron Tursunov,45,2,penalti,transfermarkt
+2021-0111,FK Khujand,Olim Karimov,62,,normal,transfermarkt
+2021-0112,Istiqlol,Ryota Noma,6,,normal,transfermarkt
+2021-0112,Istiqlol,Andriy Mishchenko,15,,normal,transfermarkt
+2021-0112,Istiqlol,Shervoni Mabatshoev,21,,penalti,transfermarkt
+2021-0112,CSKA Pamir Dushanbe,Sharafdzhon Solekhov,70,,normal,transfermarkt
+2021-0113,Ravshan Kulob,Saidkhodzha Mukhammad Sharifi,26,,normal,transfermarkt
+2021-0113,Fayzkand Hulbuk,Anvar Murodov,43,,normal,transfermarkt
+2021-0113,Ravshan Kulob,Kingsley Osei Effah,88,,normal,transfermarkt
+2021-0114,Kuktosh Rudaki,Azizbek Sultonov,16,,normal,transfermarkt
+2021-0114,Kuktosh Rudaki,Azizbek Sultonov,26,,normal,transfermarkt
+2021-0114,Dushanbe-83,Jamshed Murodov,75,,normal,transfermarkt
+2021-0114,Kuktosh Rudaki,Amirdzhon Safarov,82,,normal,transfermarkt
+2021-0115,Istaravshan (2017),Ilkhomdzhon Barotov,14,,normal,transfermarkt
+2021-0116,FK Khujand,Artem Serdyuk,52,,normal,transfermarkt
+2021-0116,FK Khujand,Alisher Barotov,76,,normal,transfermarkt
+2021-0116,Vakhsh Bokhtar,Parviz Baki-Akhunov,80,,penalti,transfermarkt
+2021-0117,Fayzkand Hulbuk,Dorobdzhon Ergashev,90,2,normal,transfermarkt
+2021-0118,Istiqlol,Petar Patev,8,,normal,transfermarkt
+2021-0118,Istiqlol,Manuchekhr Dzhalilov,33,,normal,transfermarkt
+2021-0118,Istiqlol,Rustam Soirov,65,,normal,transfermarkt
+2021-0119,CSKA Pamir Dushanbe,Elchibek Rashidbekov,12,,normal,transfermarkt
+2021-0119,CSKA Pamir Dushanbe,Iddris Aminu,80,,normal,transfermarkt
+2021-0120,Fayzkand Hulbuk,Abdukhalil Boronov,70,,normal,transfermarkt
+2021-0121,Istaravshan (2017),Ilkhomdzhon Barotov,36,,normal,transfermarkt
+2021-0121,Eskhata Khujand,Jakhongir Ergashev,75,,normal,transfermarkt
+2021-0121,Istaravshan (2017),Ilkhomdzhon Barotov,88,,normal,transfermarkt
+2021-0123,Istiqlol,Manuchekhr Dzhalilov,4,,normal,transfermarkt
+2021-0123,Istiqlol,Alisher Dzhalilov,6,,normal,transfermarkt
+2021-0123,Istiqlol,Rustam Soirov,38,,normal,transfermarkt
+2021-0123,Istiqlol,Rustam Soirov,49,,normal,transfermarkt
+2021-0123,Istiqlol,Manuchekhr Dzhalilov,56,,normal,transfermarkt
+2021-0123,Istiqlol,Manuchekhr Dzhalilov,77,,normal,transfermarkt
+2021-0123,Istiqlol,Manuchekhr Dzhalilov,79,,normal,transfermarkt
+2021-0123,Istiqlol,Rustam Soirov,84,,normal,transfermarkt
+2021-0124,Ravshan Kulob,Amin Aliakmedov,121,,normal,transfermarkt
+2021-0124,FK Khujand,Daler Yodgorov,30,,normal,transfermarkt
+2021-0124,FK Khujand,Dilshod Bozorov,60,,normal,transfermarkt
+2021-0124,FK Khujand,Parviz Aliev,65,,normal,transfermarkt
+2021-0126,Istiqlol,Alisher Dzhalilov,13,,normal,transfermarkt
+2021-0126,Istiqlol,Shervoni Mabatshoev,26,,normal,transfermarkt
+2021-0126,Istiqlol,Manuchekhr Dzhalilov,51,,normal,transfermarkt
+2021-0126,Istiqlol,Manuchekhr Dzhalilov,74,,penalti,transfermarkt
+2021-0126,Istiqlol,Rustam Soirov,82,,normal,transfermarkt
+2021-0127,Vakhsh Bokhtar,Nuriddin Khamrokulov,59,,normal,transfermarkt
+2021-0127,Vakhsh Bokhtar,Nuriddin Khamrokulov,67,,normal,transfermarkt
+2021-0127,Vakhsh Bokhtar,Parviz Baki-Akhunov,74,,normal,transfermarkt
+2021-0127,Dushanbe-83,Nerrick Tettey,84,,normal,transfermarkt
+2021-0128,FK Khujand,Dilshodzhon Karimov,38,,contra,transfermarkt
+2021-0128,FK Khujand,Artem Serdyuk,69,,normal,transfermarkt
+2021-0128,Eskhata Khujand,Ibrokhim Eshonkhonov,75,,normal,transfermarkt
+2021-0129,Kuktosh Rudaki,Azizbek Sultonov,10,,normal,transfermarkt
+2021-0129,Kuktosh Rudaki,Azizbek Sultonov,60,,penalti,transfermarkt
+2021-0129,Ravshan Kulob,Avaz Kamchinov,64,,normal,transfermarkt
+2021-0129,Ravshan Kulob,Daler Shomurodov,75,,penalti,transfermarkt
+2021-0129,Kuktosh Rudaki,Amirdzhon Safarov,86,,normal,transfermarkt
+2021-0131,Eskhata Khujand,Akhror Inoyatov,50,,normal,transfermarkt
+2021-0132,CSKA Pamir Dushanbe,Luc Mendjana,11,,normal,transfermarkt
+2021-0133,Istaravshan (2017),Shakhzod Mamurdzhonov,76,,normal,transfermarkt
+2021-0133,Istaravshan (2017),Manuchekhr Akhmedov,90,,penalti,transfermarkt
+2021-0134,Fayzkand Hulbuk,Anvar Murodov,4,,normal,transfermarkt
+2021-0134,Vakhsh Bokhtar,Izatullo Bakhriddinov,73,,normal,transfermarkt
+2021-0134,Fayzkand Hulbuk,Anvar Murodov,74,,normal,transfermarkt
+2021-0135,Istiqlol,Manuchekhr Dzhalilov,12,,normal,transfermarkt
+2021-0135,Istiqlol,Alisher Dzhalilov,41,,normal,transfermarkt
+2021-0135,Kuktosh Rudaki,Amirdzhon Safarov,43,,normal,transfermarkt
 2022-0001,Istaravshan (2017),Mbeke Siebatcheu,35,,penalti,RSSSF
 2022-0001,Istaravshan (2017),Mbeke Siebatcheu,69,,normal,RSSSF
 2022-0001,Istaravshan (2017),Otabek Zokirov,57,,normal,RSSSF
@@ -761,6 +1386,607 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0109,Istiqlol,Tabrez Islomov,78,,normal,RSSSF
 2022-0110,FK Khujand,Tohir Malodöstov,6,,normal,RSSSF
 2022-0110,FK Khujand,Tohir Malodöstov,16,,normal,RSSSF
+2023-0001,Regar-TadAZ,Abdukhalil Boronov,50,,normal,transfermarkt
+2023-0001,Regar-TadAZ,Sherzod Makhamadiev,70,,normal,transfermarkt
+2023-0001,Regar-TadAZ,Nuriddin Khamrokulov,90,4,normal,transfermarkt
+2023-0002,Ravshan Kulob,Mukhammad Naskov,49,,normal,transfermarkt
+2023-0002,Kuktosh Rudaki,Alisher Shukurov,57,,normal,transfermarkt
+2023-0002,Ravshan Kulob,Tokhir Malodustov,90,5,normal,transfermarkt
+2023-0002,Ravshan Kulob,Tokhir Malodustov,90,8,normal,transfermarkt
+2023-0003,CSKA Pamir Dushanbe,Bakhtiyor Choriev,22,,normal,transfermarkt
+2023-0003,CSKA Pamir Dushanbe,Khurshed Abdulloev,25,,normal,transfermarkt
+2023-0003,Eskhata Khujand,Bakhtiyor Zaripov,66,,normal,transfermarkt
+2023-0003,Eskhata Khujand,Bakhtiyor Zaripov,85,,normal,transfermarkt
+2023-0003,Eskhata Khujand,Bakhtiyor Zaripov,90,,normal,transfermarkt
+2023-0004,Fayzkand Hulbuk,Shavkati Khotam,13,,normal,transfermarkt
+2023-0004,Hosilot Farkhor,Saidmukhtor Azimov,83,,penalti,transfermarkt
+2023-0004,Fayzkand Hulbuk,Mustafo Milikshoev,86,,normal,transfermarkt
+2023-0004,Hosilot Farkhor,Musisi Farouk,90,3,normal,transfermarkt
+2023-0005,Istiqlol,Romish Nasrullozoda,16,,normal,transfermarkt
+2023-0005,Istiqlol,Alisher Dzhalilov,32,,normal,transfermarkt
+2023-0005,Istiqlol,Alisher Dzhalilov,44,,normal,transfermarkt
+2023-0005,Istiqlol,Manuchekhr Dzhalilov,74,,normal,transfermarkt
+2023-0006,Hosilot Farkhor,Mukhammadali Azizboev,19,,normal,transfermarkt
+2023-0006,Hosilot Farkhor,Musisi Farouk,38,,normal,transfermarkt
+2023-0006,Hosilot Farkhor,Shodidzhon Murodov,73,,normal,transfermarkt
+2023-0007,Eskhata Khujand,Bokhirdzon Sanginboev,48,,normal,transfermarkt
+2023-0007,Eskhata Khujand,Mubindzhon Muminov,89,,normal,transfermarkt
+2023-0009,FK Khujand,Jakhongir Ergashev,45,,normal,transfermarkt
+2023-0009,Regar-TadAZ,Sherzod Makhamadiev,80,,normal,transfermarkt
+2023-0009,FK Khujand,Darko Bjedov,84,,normal,transfermarkt
+2023-0009,Regar-TadAZ,Shukhrat Elmurodov,88,,normal,transfermarkt
+2023-0010,Fayzkand Hulbuk,Bilol Sulaymonov,4,,normal,transfermarkt
+2023-0010,Istiqlol,Manuchekhr Dzhalilov,9,,normal,transfermarkt
+2023-0010,Istiqlol,Manuchekhr Dzhalilov,37,,penalti,transfermarkt
+2023-0012,Fayzkand Hulbuk,Shavkati Khotam,44,,normal,transfermarkt
+2023-0012,Fayzkand Hulbuk,Shavkati Khotam,49,,normal,transfermarkt
+2023-0012,Kuktosh Rudaki,Alisher Shukurov,79,,normal,transfermarkt
+2023-0013,Regar-TadAZ,Faridun Davlatov,6,,normal,transfermarkt
+2023-0013,Istiqlol,Manuchekhr Dzhalilov,11,,normal,transfermarkt
+2023-0014,FK Khujand,Beom-geun Bae,26,,normal,transfermarkt
+2023-0015,Vakhsh Bokhtar,Umardzhon Sharipov,75,,normal,transfermarkt
+2023-0016,CSKA Pamir Dushanbe,Khurshed-Timur Dzhuraev,38,,penalti,transfermarkt
+2023-0016,Fayzkand Hulbuk,Anushervon Navruzov,90,3,normal,transfermarkt
+2023-0017,Eskhata Khujand,Sanzhar Rikhsiboev,58,,normal,transfermarkt
+2023-0018,Vakhsh Bokhtar,Rustam Kuchkorov,68,,normal,transfermarkt
+2023-0020,Istiqlol,Alisher Dzhalilov,23,,normal,transfermarkt
+2023-0020,Istiqlol,Manuchekhr Dzhalilov,89,,normal,transfermarkt
+2023-0021,Kuktosh Rudaki,Azizbek Sultonov,14,,normal,transfermarkt
+2023-0021,Vakhsh Bokhtar,Umardzhon Sharipov,44,,normal,transfermarkt
+2023-0021,Kuktosh Rudaki,Anani Kwasi,71,,normal,transfermarkt
+2023-0021,Kuktosh Rudaki,Alisher Shukurov,85,,normal,transfermarkt
+2023-0021,Kuktosh Rudaki,Safialohi Nazarzoda,90,,contra,transfermarkt
+2023-0023,Eskhata Khujand,Joseph Akomadi,87,,normal,transfermarkt
+2023-0023,Ravshan Kulob,Sanzhar Rikhsiboev,90,4,penalti,transfermarkt
+2023-0024,FK Khujand,Darko Bjedov,35,,normal,transfermarkt
+2023-0024,Fayzkand Hulbuk,Shavkati Khotam,45,,normal,transfermarkt
+2023-0024,Fayzkand Hulbuk,Mukhsindzhon Abdugaffarov,45,4,normal,transfermarkt
+2023-0024,FK Khujand,Darko Bjedov,90,5,normal,transfermarkt
+2023-0026,Hosilot Farkhor,Shodidzhon Murodov,49,,normal,transfermarkt
+2023-0027,FK Khujand,Lionel Adams,19,,normal,transfermarkt
+2023-0027,Kuktosh Rudaki,Mukhiddin Odilov,70,,normal,transfermarkt
+2023-0028,Ravshan Kulob,Kholmurod Nazarov,62,,normal,transfermarkt
+2023-0029,Fayzkand Hulbuk,Zufardzhon Akbaraliev,6,,normal,transfermarkt
+2023-0029,Fayzkand Hulbuk,Shavkati Khotam,17,,normal,transfermarkt
+2023-0029,Fayzkand Hulbuk,Khodzhiakbar Uzokov,30,,normal,transfermarkt
+2023-0029,Regar-TadAZ,Abdukhalil Boronov,32,,normal,transfermarkt
+2023-0029,Fayzkand Hulbuk,Anushervon Navruzov,82,,normal,transfermarkt
+2023-0029,Fayzkand Hulbuk,Shavkati Khotam,90,2,normal,transfermarkt
+2023-0030,Vakhsh Bokhtar,Umardzhon Sharipov,25,,normal,transfermarkt
+2023-0030,Vakhsh Bokhtar,Sunatullo Azizov,90,1,normal,transfermarkt
+2023-0031,CSKA Pamir Dushanbe,Jean Gatten,67,,normal,transfermarkt
+2023-0031,CSKA Pamir Dushanbe,Asadbek Dzhurabekzoda,90,3,normal,transfermarkt
+2023-0032,Regar-TadAZ,Abdukhalil Boronov,23,,normal,transfermarkt
+2023-0032,Kuktosh Rudaki,Sunday Song,64,,penalti,transfermarkt
+2023-0032,Kuktosh Rudaki,Mukhiddin Odilov,65,,normal,transfermarkt
+2023-0033,Eskhata Khujand,Dilshodzhon Karimov,23,,normal,transfermarkt
+2023-0034,Istiqlol,Ekhson Pandzhshanbe,1,,normal,transfermarkt
+2023-0034,Istiqlol,Ekhson Pandzhshanbe,14,,normal,transfermarkt
+2023-0034,Istiqlol,Sodikdzhon Kurbonov,35,,normal,transfermarkt
+2023-0034,Istiqlol,Ekhson Pandzhshanbe,68,,normal,transfermarkt
+2023-0034,Istiqlol,Manuchekhr Dzhalilov,70,,normal,transfermarkt
+2023-0035,Ravshan Kulob,Saidkhodzha Mukhammad Sharifi,18,,normal,transfermarkt
+2023-0035,Hosilot Farkhor,Saidmukhtor Azimov,90,4,normal,transfermarkt
+2023-0036,Eskhata Khujand,Rustamdzhon Saburov,9,,normal,transfermarkt
+2023-0038,Istiqlol,Shervoni Mabatshoev,20,,penalti,transfermarkt
+2023-0040,Vakhsh Bokhtar,Enoch Aryeetey,21,,normal,transfermarkt
+2023-0040,Vakhsh Bokhtar,Alisher Barotov,82,,penalti,transfermarkt
+2023-0041,Kuktosh Rudaki,Azizbek Sultonov,26,,normal,transfermarkt
+2023-0041,Eskhata Khujand,Dilshodzhon Karimov,32,,normal,transfermarkt
+2023-0041,Kuktosh Rudaki,Azizbek Sultonov,52,,normal,transfermarkt
+2023-0041,Eskhata Khujand,Mubindzhon Muminov,56,,normal,transfermarkt
+2023-0041,Kuktosh Rudaki,Azizbek Sultonov,67,,normal,transfermarkt
+2023-0041,Kuktosh Rudaki,Sunday Song,90,4,normal,transfermarkt
+2023-0042,CSKA Pamir Dushanbe,Jean Gatten,62,,normal,transfermarkt
+2023-0043,Ravshan Kulob,Joseph Akomadi,6,,normal,transfermarkt
+2023-0043,Ravshan Kulob,Abdulfattokh Khudoydodzoda,47,,normal,transfermarkt
+2023-0043,Ravshan Kulob,Amirdzhoni Farrukhzod,88,,penalti,transfermarkt
+2023-0043,Ravshan Kulob,Amirdzhon Safarov,90,4,normal,transfermarkt
+2023-0044,FK Khujand,Lionel Adams,27,,normal,transfermarkt
+2023-0045,Istiqlol,Manuchekhr Dzhalilov,20,,normal,transfermarkt
+2023-0045,Istiqlol,Ekhson Pandzhshanbe,45,1,normal,transfermarkt
+2023-0045,Istiqlol,Shervoni Mabatshoev,70,,normal,transfermarkt
+2023-0045,Istiqlol,Alisher Dzhalilov,77,,normal,transfermarkt
+2023-0045,Istiqlol,Manuchekhr Dzhalilov,90,1,normal,transfermarkt
+2023-0046,Kuktosh Rudaki,Kamal Mohammed,23,,normal,transfermarkt
+2023-0046,Regar-TadAZ,Sorbon Giyosov,42,,normal,transfermarkt
+2023-0046,Kuktosh Rudaki,Sunday Song,52,,normal,transfermarkt
+2023-0046,Regar-TadAZ,Shukhrat Elmurodov,69,,normal,transfermarkt
+2023-0046,Kuktosh Rudaki,Azizbek Sultonov,76,,normal,transfermarkt
+2023-0046,Kuktosh Rudaki,Alisher Shukurov,85,,normal,transfermarkt
+2023-0047,Eskhata Khujand,Bakhtiyor Zaripov,4,,normal,transfermarkt
+2023-0047,Fayzkand Hulbuk,Mustafo Milikshoev,36,,normal,transfermarkt
+2023-0047,Fayzkand Hulbuk,Avaz Kamchinov,53,,normal,transfermarkt
+2023-0048,Istiqlol,Shervoni Mabatshoev,16,,normal,transfermarkt
+2023-0048,Vakhsh Bokhtar,Rustam Kuchkorov,40,,normal,transfermarkt
+2023-0048,Istiqlol,Alisher Dzhalilov,48,,normal,transfermarkt
+2023-0048,Istiqlol,Manuchekhr Dzhalilov,51,,normal,transfermarkt
+2023-0049,CSKA Pamir Dushanbe,Khurshed Abdulloev,1,,normal,transfermarkt
+2023-0049,CSKA Pamir Dushanbe,Abdullo Sharipov,90,5,normal,transfermarkt
+2023-0050,Ravshan Kulob,Shakhriyori Inoyatullo,31,,normal,transfermarkt
+2023-0050,Ravshan Kulob,Abdulfattokh Khudoydodzoda,45,2,normal,transfermarkt
+2023-0051,Hosilot Farkhor,Shodidzhon Murodov,13,,normal,transfermarkt
+2023-0051,Eskhata Khujand,Sanzhar Rikhsiboev,23,,penalti,transfermarkt
+2023-0051,Eskhata Khujand,Bakhtiyor Zaripov,39,,normal,transfermarkt
+2023-0053,FK Khujand,Darko Bjedov,21,,normal,transfermarkt
+2023-0053,Kuktosh Rudaki,Mukhiddin Odilov,43,,normal,transfermarkt
+2023-0053,Kuktosh Rudaki,Kamal Mohammed,57,,normal,transfermarkt
+2023-0054,CSKA Pamir Dushanbe,Jean Gatten,7,,normal,transfermarkt
+2023-0054,CSKA Pamir Dushanbe,Jean Gatten,67,,normal,transfermarkt
+2023-0054,CSKA Pamir Dushanbe,Asadbek Dzhurabekzoda,90,4,normal,transfermarkt
+2023-0055,Ravshan Kulob,Amirdzhon Safarov,59,,normal,transfermarkt
+2023-0055,Ravshan Kulob,Fatkhullo Olimzoda,61,,normal,transfermarkt
+2023-0055,Istiqlol,Shervoni Mabatshoev,64,,normal,transfermarkt
+2023-0056,Fayzkand Hulbuk,Abdukholik Alimov,45,2,normal,transfermarkt
+2023-0056,FK Khujand,Jakhongir Ergashev,73,,normal,transfermarkt
+2023-0057,Eskhata Khujand,Roman Khibaba,40,,normal,transfermarkt
+2023-0057,Eskhata Khujand,Dilshodzhon Karimov,62,,normal,transfermarkt
+2023-0057,Eskhata Khujand,Olim Karimov,68,,normal,transfermarkt
+2023-0058,Kuktosh Rudaki,Azizbek Sultonov,17,,normal,transfermarkt
+2023-0058,Kuktosh Rudaki,Sunday Song,45,2,normal,transfermarkt
+2023-0058,Kuktosh Rudaki,Mukhiddin Odilov,61,,normal,transfermarkt
+2023-0059,Hosilot Farkhor,Yokubdzhon Akhmedov,90,,contra,transfermarkt
+2023-0060,Regar-TadAZ,Firuz Karaev,90,4,normal,transfermarkt
+2023-0060,Ravshan Kulob,Firuz Karaev,90,6,contra,transfermarkt
+2023-0061,Kuktosh Rudaki,Alisher Shukurov,90,5,penalti,transfermarkt
+2023-0062,FK Khujand,Parviz Bokiev,65,,normal,transfermarkt
+2023-0063,Fayzkand Hulbuk,Arsene Bilé Obama,14,,normal,transfermarkt
+2023-0063,Fayzkand Hulbuk,Mukhsindzhon Abdugaffarov,81,,normal,transfermarkt
+2023-0063,Fayzkand Hulbuk,Shavkati Khotam,85,,normal,transfermarkt
+2023-0064,Istiqlol,Alisher Dzhalilov,45,,normal,transfermarkt
+2023-0064,Istiqlol,Amadoni Kamolov,54,,normal,transfermarkt
+2023-0064,Istiqlol,Ekhson Pandzhshanbe,57,,normal,transfermarkt
+2023-0064,Istiqlol,Shakhrom Sulaymonov,80,,normal,transfermarkt
+2023-0064,Istiqlol,Pakhlavon Bakhrizoda,90,2,normal,transfermarkt
+2023-0065,Regar-TadAZ,Nuriddin Khamrokulov,51,,normal,transfermarkt
+2023-0065,Ravshan Kulob,Samuel Ofori,90,,normal,transfermarkt
+2023-0065,Ravshan Kulob,Emmanuel Mwanengo,90,2,normal,transfermarkt
+2023-0065,Ravshan Kulob,Joseph Akomadi,90,7,normal,transfermarkt
+2023-0066,Kuktosh Rudaki,Azizbek Sultonov,75,,normal,transfermarkt
+2023-0067,Hosilot Farkhor,Abdudzhabor Abdualimzoda,5,,normal,transfermarkt
+2023-0067,FK Khujand,Nozim Babajanov,63,,normal,transfermarkt
+2023-0067,FK Khujand,Khodzhiboy Ziyoev,90,4,normal,transfermarkt
+2023-0068,Fayzkand Hulbuk,Arsene Bilé Obama,70,,normal,transfermarkt
+2023-0068,Fayzkand Hulbuk,Anushervon Navruzov,72,,normal,transfermarkt
+2023-0069,Istiqlol,Roman Khibaba,28,,contra,transfermarkt
+2023-0069,Istiqlol,Alisher Dzhalilov,75,,normal,transfermarkt
+2023-0069,Istiqlol,Ekhson Pandzhshanbe,90,2,penalti,transfermarkt
+2023-0071,Hosilot Farkhor,Saidmukhtor Azimov,45,,penalti,transfermarkt
+2023-0072,Kuktosh Rudaki,Kamal Mohammed,28,,normal,transfermarkt
+2023-0072,Istiqlol,Senin Sebai,48,,normal,transfermarkt
+2023-0073,FK Khujand,Ekhson Boboev,13,,normal,transfermarkt
+2023-0073,Ravshan Kulob,Amirdzhon Safarov,66,,normal,transfermarkt
+2023-0074,Regar-TadAZ,Dilovarsho Ganiev,88,,normal,transfermarkt
+2023-0075,Vakhsh Bokhtar,Akpa Chris Emmanuel Kacou,32,,normal,transfermarkt
+2023-0075,Vakhsh Bokhtar,Tokhirdzhon Tagoyzoda,45,3,normal,transfermarkt
+2023-0075,Ravshan Kulob,Joseph Akomadi,82,,normal,transfermarkt
+2023-0077,Istiqlol,Senin Sebai,28,,normal,transfermarkt
+2023-0077,Istiqlol,Ekhson Pandzhshanbe,74,,normal,transfermarkt
+2023-0077,Istiqlol,Alidzhoni Ayni,79,,normal,transfermarkt
+2023-0077,Istiqlol,Amadoni Kamolov,84,,normal,transfermarkt
+2023-0077,Istiqlol,Alisher Dzhalilov,90,1,normal,transfermarkt
+2023-0078,FK Khujand,Ramazan Naniev,23,,normal,transfermarkt
+2023-0078,FK Khujand,Dilshod Bozorov,29,,normal,transfermarkt
+2023-0078,FK Khujand,Jakhongir Ergashev,66,,normal,transfermarkt
+2023-0078,Eskhata Khujand,Khodzhi Abdumanon,81,,normal,transfermarkt
+2023-0078,FK Khujand,Parviz Aliev,83,,normal,transfermarkt
+2023-0078,Eskhata Khujand,Bakhtiyor Zaripov,88,,normal,transfermarkt
+2023-0078,Eskhata Khujand,Roman Khibaba,90,,normal,transfermarkt
+2023-0079,Kuktosh Rudaki,Anani Kwasi,45,2,normal,transfermarkt
+2023-0079,Kuktosh Rudaki,Sunday Song,50,,normal,transfermarkt
+2023-0079,Kuktosh Rudaki,Mukhiddin Odilov,56,,normal,transfermarkt
+2023-0079,Kuktosh Rudaki,Anani Kwasi,85,,normal,transfermarkt
+2023-0080,Eskhata Khujand,Ibrokhim Eshonkhonov,17,,normal,transfermarkt
+2023-0081,Kuktosh Rudaki,Azizbek Sultonov,18,,normal,transfermarkt
+2023-0081,Hosilot Farkhor,Franck Michael Nonga,33,,normal,transfermarkt
+2023-0081,Hosilot Farkhor,Sulaymon Sobirov,56,,normal,transfermarkt
+2023-0081,Hosilot Farkhor,Abdukhalil Boronov,83,,normal,transfermarkt
+2023-0082,Istiqlol,Amadoni Kamolov,42,,normal,transfermarkt
+2023-0082,Istiqlol,Sodikdzhon Kurbonov,45,,normal,transfermarkt
+2023-0082,Fayzkand Hulbuk,Francois Enyegue,58,,normal,transfermarkt
+2023-0083,Ravshan Kulob,Kholmurod Nazarov,72,,normal,transfermarkt
+2023-0084,Regar-TadAZ,Firuz Karaev,26,,normal,transfermarkt
+2023-0084,FK Khujand,Azizbek Khaitov,41,,normal,transfermarkt
+2023-0085,Istiqlol,Alisher Dzhalilov,29,,normal,transfermarkt
+2023-0085,Istiqlol,Ekhson Pandzhshanbe,90,4,normal,transfermarkt
+2023-0086,Ravshan Kulob,Tokhir Malodustov,73,,normal,transfermarkt
+2023-0086,Ravshan Kulob,Saidkhodzha Mukhammad Sharifi,78,,normal,transfermarkt
+2023-0087,Vakhsh Bokhtar,Akpa Chris Emmanuel Kacou,53,,normal,transfermarkt
+2023-0087,Regar-TadAZ,Anvar Murodov,56,,normal,transfermarkt
+2023-0088,Eskhata Khujand,Daler Imomnazarov,3,,normal,transfermarkt
+2023-0088,Eskhata Khujand,Bakhtiyor Zaripov,12,,normal,transfermarkt
+2023-0088,CSKA Pamir Dushanbe,Vaysiddin Safarov,23,,normal,transfermarkt
+2023-0088,CSKA Pamir Dushanbe,Vaysiddin Safarov,26,,normal,transfermarkt
+2023-0088,CSKA Pamir Dushanbe,Gerard Bakinde,59,,normal,transfermarkt
+2023-0088,Eskhata Khujand,Mubindzhon Muminov,84,,normal,transfermarkt
+2023-0091,Regar-TadAZ,Firuz Karaev,77,,penalti,transfermarkt
+2023-0092,CSKA Pamir Dushanbe,Izzatullo Ruziev,86,,penalti,transfermarkt
+2023-0095,Regar-TadAZ,Anvar Murodov,21,,normal,transfermarkt
+2023-0099,Vakhsh Bokhtar,Rustam Kuchkorov,6,,normal,transfermarkt
+2023-0099,Hosilot Farkhor,Abdukhalil Boronov,36,,normal,transfermarkt
+2023-0099,Hosilot Farkhor,Saidmukhtor Azimov,61,,normal,transfermarkt
+2023-0099,Hosilot Farkhor,Mukhammadali Azizboev,66,,normal,transfermarkt
+2023-0100,FK Khujand,Jakhongir Ergashev,54,,normal,transfermarkt
+2023-0100,Regar-TadAZ,Bakhtiyor Kalandarov,74,,normal,transfermarkt
+2023-0101,Eskhata Khujand,Bakhtiyor Zaripov,75,,normal,transfermarkt
+2023-0101,Eskhata Khujand,Siyovush Asrorov,90,1,normal,transfermarkt
+2023-0101,Eskhata Khujand,Olim Karimov,90,2,normal,transfermarkt
+2023-0102,Ravshan Kulob,Amirdzhon Safarov,14,,normal,transfermarkt
+2023-0102,Fayzkand Hulbuk,Arthur Bougnone,19,,normal,transfermarkt
+2023-0102,Ravshan Kulob,Saidkhodzha Mukhammad Sharifi,38,,normal,transfermarkt
+2023-0102,Fayzkand Hulbuk,Francois Enyegue,45,3,normal,transfermarkt
+2023-0102,Ravshan Kulob,Amirdzhon Safarov,50,,normal,transfermarkt
+2023-0102,Ravshan Kulob,Saidkhodzha Mukhammad Sharifi,80,,normal,transfermarkt
+2023-0103,Kuktosh Rudaki,Sunday Song,3,,normal,transfermarkt
+2023-0103,Kuktosh Rudaki,Sunday Song,22,,normal,transfermarkt
+2023-0103,Kuktosh Rudaki,Azizbek Sultonov,26,,normal,transfermarkt
+2023-0103,Fayzkand Hulbuk,Jamshed Murodov,60,,normal,transfermarkt
+2023-0103,Fayzkand Hulbuk,Mukhsindzhon Abdugaffarov,61,,normal,transfermarkt
+2023-0103,Kuktosh Rudaki,Sunday Song,74,,normal,transfermarkt
+2023-0103,Kuktosh Rudaki,Azizbek Sultonov,84,,normal,transfermarkt
+2023-0103,Kuktosh Rudaki,Sunday Song,90,1,normal,transfermarkt
+2023-0105,Istiqlol,Alisher Dzhalilov,40,,normal,transfermarkt
+2023-0105,Istiqlol,Alisher Dzhalilov,70,,normal,transfermarkt
+2023-0105,Istiqlol,Shervoni Mabatshoev,76,,normal,transfermarkt
+2023-0105,Istiqlol,Amadoni Kamolov,84,,normal,transfermarkt
+2023-0105,Kuktosh Rudaki,Mukhiddin Odilov,90,1,normal,transfermarkt
+2023-0106,Kuktosh Rudaki,Alisher Shukurov,30,,normal,transfermarkt
+2023-0106,Kuktosh Rudaki,Kamal Mohammed,42,,normal,transfermarkt
+2023-0106,Ravshan Kulob,Masrur Kiyomidinov,57,,normal,transfermarkt
+2023-0106,Ravshan Kulob,Emmanuel Mwanengo,64,,normal,transfermarkt
+2023-0107,Istiqlol,Senin Sebai,17,,normal,transfermarkt
+2023-0107,Istiqlol,Shervoni Mabatshoev,28,,normal,transfermarkt
+2023-0108,Istiqlol,Alisher Dzhalilov,35,,penalti,transfermarkt
+2023-0108,Eskhata Khujand,Oybek Abdugafforov,40,,normal,transfermarkt
+2023-0108,Eskhata Khujand,Bakhtiyor Zaripov,50,,normal,transfermarkt
+2023-0108,Istiqlol,Oybek Abdugafforov,63,,contra,transfermarkt
+2023-0108,Istiqlol,Salokhiddin Irgashev,86,,normal,transfermarkt
+2023-0108,Istiqlol,Senin Sebai,90,3,normal,transfermarkt
+2023-0109,Istiqlol,Senin Sebai,8,,normal,transfermarkt
+2023-0109,Istiqlol,Senin Sebai,11,,normal,transfermarkt
+2023-0109,Istiqlol,Alisher Dzhalilov,19,,normal,transfermarkt
+2023-0109,Istiqlol,Ivan Novoselec,40,,penalti,transfermarkt
+2023-0109,Fayzkand Hulbuk,Jamshed Murodov,76,,normal,transfermarkt
+2023-0110,Eskhata Khujand,Sanzhar Rikhsiboev,47,,normal,transfermarkt
+2024-0001,Ravshan Kulob,Bakhtiyor Zaripov,14,,normal,transfermarkt
+2024-0001,Barkchi Hisor,Abubakr Sulaymonov,47,,normal,transfermarkt
+2024-0001,Ravshan Kulob,Nozim Babajanov,63,,normal,transfermarkt
+2024-0001,Barkchi Hisor,Sheravgan Saidov,78,,normal,transfermarkt
+2024-0001,Ravshan Kulob,Azizbek Sultonov,89,,normal,transfermarkt
+2024-0001,Barkchi Hisor,Sherzod Radzhabov,90,2,normal,transfermarkt
+2024-0002,FK Khujand,Jasur Kurbonov,33,,normal,transfermarkt
+2024-0002,Eskhata Khujand,Jakhongir Ergashev,62,,normal,transfermarkt
+2024-0002,FK Khujand,Artem Serdyuk,80,,normal,transfermarkt
+2024-0003,Regar-TadAZ,Sherzod Makhamadiev,50,,normal,transfermarkt
+2024-0003,Regar-TadAZ,Kwadwo Frimpong,61,,normal,transfermarkt
+2024-0004,CSKA Pamir Dushanbe,Sheroz Sharipov,14,,normal,transfermarkt
+2024-0004,CSKA Pamir Dushanbe,Abdullo Sharipov,44,,normal,transfermarkt
+2024-0004,CSKA Pamir Dushanbe,Shakhboz Khabibov,75,,normal,transfermarkt
+2024-0004,Panjsher Balkh,Davlatbek Saydaminov,89,,normal,transfermarkt
+2024-0005,Istiqlol,Alisher Dzhalilov,12,,normal,transfermarkt
+2024-0005,Istaravshan (2017),Dieudonnee Siebatcheu,35,,normal,transfermarkt
+2024-0005,Istiqlol,Ekhson Pandzhshanbe,64,,normal,transfermarkt
+2024-0005,Istiqlol,Manuchekhr Dzhalilov,90,1,penalti,transfermarkt
+2024-0006,Hosilot Farkhor,Abdukhalil Boronov,56,,normal,transfermarkt
+2024-0006,Hosilot Farkhor,Saidmukhtor Azimov,69,,normal,transfermarkt
+2024-0008,Hosilot Farkhor,Nuriddin Khamrokulov,21,,normal,transfermarkt
+2024-0008,Hosilot Farkhor,Sheriddin Boboev,45,3,normal,transfermarkt
+2024-0008,Hosilot Farkhor,Umardzhon Sharipov,61,,normal,transfermarkt
+2024-0008,FK Khujand,Artem Serdyuk,80,,normal,transfermarkt
+2024-0009,CSKA Pamir Dushanbe,Abdullo Sharipov,55,,normal,transfermarkt
+2024-0009,CSKA Pamir Dushanbe,Mukhiddin Odilov,63,,normal,transfermarkt
+2024-0009,CSKA Pamir Dushanbe,Komroni Mirzokhon,90,,normal,transfermarkt
+2024-0010,Istiqlol,Alisher Dzhalilov,23,,penalti,transfermarkt
+2024-0010,Istiqlol,Shervoni Mabatshoev,44,,normal,transfermarkt
+2024-0010,Istiqlol,Shervoni Mabatshoev,47,,normal,transfermarkt
+2024-0011,Ravshan Kulob,Nozim Babajanov,63,,penalti,transfermarkt
+2024-0011,Ravshan Kulob,Bakhtiyor Zaripov,90,1,normal,transfermarkt
+2024-0012,Istaravshan (2017),Jamshid Khasanov,28,,normal,transfermarkt
+2024-0012,Barkchi Hisor,Bilol Boboev,35,,normal,transfermarkt
+2024-0013,Eskhata Khujand,Oybek Abdugafforov,47,,normal,transfermarkt
+2024-0013,Hosilot Farkhor,Nuriddin Khamrokulov,49,,normal,transfermarkt
+2024-0013,Eskhata Khujand,Amirdzhon Safarov,52,,normal,transfermarkt
+2024-0014,Istaravshan (2017),Jamshid Khasanov,24,,penalti,transfermarkt
+2024-0014,Istaravshan (2017),Otabek Karimov,45,3,normal,transfermarkt
+2024-0014,Istaravshan (2017),Christopher Bonney,59,,contra,transfermarkt
+2024-0014,Panjsher Balkh,Davlatbek Saydaminov,85,,normal,transfermarkt
+2024-0015,Barkchi Hisor,Sheravgan Saidov,59,,normal,transfermarkt
+2024-0017,Istiqlol,Alisher Dzhalilov,1,,normal,transfermarkt
+2024-0017,Istiqlol,Blessing Eleke,44,,normal,transfermarkt
+2024-0017,Istiqlol,Dzenis Beganovic,57,,normal,transfermarkt
+2024-0017,Istiqlol,Blessing Eleke,72,,normal,transfermarkt
+2024-0017,Istiqlol,Ivan Novoselec,85,,normal,transfermarkt
+2024-0017,Istiqlol,Blessing Eleke,90,3,normal,transfermarkt
+2024-0019,CSKA Pamir Dushanbe,Komron Ibrokhimov,90,4,normal,transfermarkt
+2024-0020,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,31,,normal,transfermarkt
+2024-0020,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,45,2,normal,transfermarkt
+2024-0020,Barkchi Hisor,Shakhbon Naimov,60,,normal,transfermarkt
+2024-0021,Regar-TadAZ,Sherzod Makhamadiev,42,,normal,transfermarkt
+2024-0022,Ravshan Kulob,Bakhtiyor Zaripov,47,,normal,transfermarkt
+2024-0022,Eskhata Khujand,Jakhongir Ergashev,71,,normal,transfermarkt
+2024-0023,Vakhsh Bokhtar,Khudoydod Uzokov,90,5,normal,transfermarkt
+2024-0024,Istiqlol,Ekhson Pandzhshanbe,29,,penalti,transfermarkt
+2024-0025,Regar-TadAZ,Kwadwo Frimpong,9,,normal,transfermarkt
+2024-0025,Regar-TadAZ,Sharafdzhon Solekhov,68,,penalti,transfermarkt
+2024-0026,Istiqlol,Blessing Eleke,4,,normal,transfermarkt
+2024-0026,Hosilot Farkhor,Sheriddin Boboev,59,,normal,transfermarkt
+2024-0026,Istiqlol,Amadoni Kamolov,64,,normal,transfermarkt
+2024-0026,Istiqlol,Blessing Eleke,68,,normal,transfermarkt
+2024-0027,Panjsher Balkh,Franck Michael Nonga,24,,normal,transfermarkt
+2024-0027,Panjsher Balkh,Franck Michael Nonga,68,,normal,transfermarkt
+2024-0027,Kuktosh Rudaki,Mukhsindzhon Abdugaffarov,90,8,penalti,transfermarkt
+2024-0028,Ravshan Kulob,Samuel Ofori,47,,normal,transfermarkt
+2024-0029,FK Khujand,Artem Serdyuk,69,,normal,transfermarkt
+2024-0030,CSKA Pamir Dushanbe,Komroni Mirzokhon,45,1,normal,transfermarkt
+2024-0031,FK Khujand,Sergey Tskanyan,21,,penalti,transfermarkt
+2024-0031,FK Khujand,Artem Serdyuk,57,,normal,transfermarkt
+2024-0031,Panjsher Balkh,Makhmudzhon Shafiev,68,,normal,transfermarkt
+2024-0031,FK Khujand,Artem Serdyuk,72,,normal,transfermarkt
+2024-0032,Hosilot Farkhor,Sheriddin Boboev,15,,normal,transfermarkt
+2024-0032,Hosilot Farkhor,Sheriddin Boboev,43,,normal,transfermarkt
+2024-0032,Hosilot Farkhor,Arsene Bilé Obama,67,,normal,transfermarkt
+2024-0033,Istaravshan (2017),Dieudonnee Siebatcheu,36,,normal,transfermarkt
+2024-0033,Istaravshan (2017),Dieudonnee Siebatcheu,47,,normal,transfermarkt
+2024-0033,Eskhata Khujand,Mubindzhon Muminov,58,,normal,transfermarkt
+2024-0033,Eskhata Khujand,Amirdzhon Safarov,90,,normal,transfermarkt
+2024-0034,CSKA Pamir Dushanbe,Abbos Andalibov,18,,contra,transfermarkt
+2024-0034,CSKA Pamir Dushanbe,Anani Kwasi,70,,normal,transfermarkt
+2024-0034,CSKA Pamir Dushanbe,Rustam Davlatov,90,5,normal,transfermarkt
+2024-0035,Istiqlol,Alisher Dzhalilov,31,,normal,transfermarkt
+2024-0035,Regar-TadAZ,Sharafdzhon Solekhov,59,,normal,transfermarkt
+2024-0035,Istiqlol,Manuchekhr Dzhalilov,68,,normal,transfermarkt
+2024-0036,Vakhsh Bokhtar,Emmanuel Mwanengo,45,,normal,transfermarkt
+2024-0036,Vakhsh Bokhtar,Emmanuel Mwanengo,55,,normal,transfermarkt
+2024-0036,Vakhsh Bokhtar,Khayriddin Turakhonov,90,7,normal,transfermarkt
+2024-0039,Istaravshan (2017),Mirzokhid Mirzamakhmudov,7,,normal,transfermarkt
+2024-0039,Istaravshan (2017),Ilkhomdzhon Barotov,14,,normal,transfermarkt
+2024-0039,Vakhsh Bokhtar,Bekmurod Khaytov,21,,normal,transfermarkt
+2024-0040,Regar-TadAZ,Sharafdzhon Solekhov,48,,normal,transfermarkt
+2024-0040,Regar-TadAZ,Kwadwo Frimpong,63,,normal,transfermarkt
+2024-0040,Barkchi Hisor,Shakhzod Ashurov,90,5,normal,transfermarkt
+2024-0041,Ravshan Kulob,Nozim Babajanov,16,,normal,transfermarkt
+2024-0041,Ravshan Kulob,Azizbek Sultonov,32,,normal,transfermarkt
+2024-0041,Ravshan Kulob,Mukhammadjon Rakhimov,44,,penalti,transfermarkt
+2024-0042,Istiqlol,Keita Suzuki,38,,normal,transfermarkt
+2024-0042,Istiqlol,Murilo Souza,41,,normal,transfermarkt
+2024-0042,Istiqlol,Blessing Eleke,42,,normal,transfermarkt
+2024-0042,Istiqlol,Shervoni Mabatshoev,78,,normal,transfermarkt
+2024-0042,Istiqlol,Manuchekhr Dzhalilov,82,,normal,transfermarkt
+2024-0042,Istiqlol,Ivan Novoselec,90,3,normal,transfermarkt
+2024-0042,Eskhata Khujand,Siyovush Asrorov,90,6,penalti,transfermarkt
+2024-0043,Eskhata Khujand,Fatkhullo Fatkhulloev,45,,penalti,transfermarkt
+2024-0044,Ravshan Kulob,Yuriy Batyushyn,71,,normal,transfermarkt
+2024-0044,FK Khujand,Islom Toshpulatov,90,7,penalti,transfermarkt
+2024-0045,Istaravshan (2017),Jamshid Khasanov,75,,normal,transfermarkt
+2024-0046,CSKA Pamir Dushanbe,Khuseyn Nurmatov,41,,contra,transfermarkt
+2024-0046,Hosilot Farkhor,Abdukhalil Boronov,75,,normal,transfermarkt
+2024-0047,Regar-TadAZ,Osuman Kassim,23,,normal,transfermarkt
+2024-0048,Eskhata Khujand,Jakhongir Ergashev,65,,normal,transfermarkt
+2024-0049,Istaravshan (2017),Ilkhomdzhon Barotov,60,,normal,transfermarkt
+2024-0049,FK Khujand,Shukhratdzhon Shonazarov,90,7,normal,transfermarkt
+2024-0050,CSKA Pamir Dushanbe,Vaysiddin Safarov,21,,normal,transfermarkt
+2024-0050,CSKA Pamir Dushanbe,Jean Gatten,35,,normal,transfermarkt
+2024-0050,CSKA Pamir Dushanbe,Mukhiddin Odilov,58,,normal,transfermarkt
+2024-0050,Regar-TadAZ,Faridun Davlatov,64,,normal,transfermarkt
+2024-0052,Vakhsh Bokhtar,Sunatullo Azizov,13,,normal,transfermarkt
+2024-0052,Kuktosh Rudaki,Muslim Kurbonov,34,,normal,transfermarkt
+2024-0052,Vakhsh Bokhtar,Khudoydod Uzokov,45,1,normal,transfermarkt
+2024-0052,Vakhsh Bokhtar,Khayriddin Turakhonov,78,,normal,transfermarkt
+2024-0053,FK Khujand,Islom Toshpulatov,11,,normal,transfermarkt
+2024-0053,FK Khujand,Fakhriddin Akhtamov,51,,normal,transfermarkt
+2024-0054,Hosilot Farkhor,Abdukhalil Boronov,19,,normal,transfermarkt
+2024-0054,Istaravshan (2017),Azamat Isroilov,25,,normal,transfermarkt
+2024-0054,Hosilot Farkhor,Sheriddin Boboev,38,,normal,transfermarkt
+2024-0054,Hosilot Farkhor,Nuriddin Khamrokulov,80,,normal,transfermarkt
+2024-0055,Panjsher Balkh,Davlatbek Saydaminov,26,,normal,transfermarkt
+2024-0055,Barkchi Hisor,Rustam Kamolov,29,,normal,transfermarkt
+2024-0055,Panjsher Balkh,Christopher Bonney,86,,normal,transfermarkt
+2024-0055,Panjsher Balkh,Ramazon Chilaev,90,8,normal,transfermarkt
+2024-0056,Eskhata Khujand,Fatkhullo Fatkhulloev,32,,penalti,transfermarkt
+2024-0056,Eskhata Khujand,Jakhongir Ergashev,45,1,normal,transfermarkt
+2024-0056,Eskhata Khujand,Jakhongir Ergashev,60,,normal,transfermarkt
+2024-0056,Eskhata Khujand,Jakhongir Ergashev,62,,normal,transfermarkt
+2024-0056,Eskhata Khujand,Shavkati Khotam,75,,normal,transfermarkt
+2024-0056,Eskhata Khujand,Amirdzhon Safarov,77,,normal,transfermarkt
+2024-0056,Eskhata Khujand,Shavkati Khotam,90,,normal,transfermarkt
+2024-0057,Ravshan Kulob,Bakhtiyor Zaripov,13,,normal,transfermarkt
+2024-0058,Istiqlol,Manuchekhr Dzhalilov,71,,normal,transfermarkt
+2024-0058,Istiqlol,Manuchekhr Dzhalilov,79,,normal,transfermarkt
+2024-0059,Istiqlol,Amadoni Kamolov,18,,normal,transfermarkt
+2024-0059,Istiqlol,Ekhson Pandzhshanbe,21,,normal,transfermarkt
+2024-0059,Barkchi Hisor,Bilol Boboev,22,,normal,transfermarkt
+2024-0059,Istiqlol,Manuchekhr Dzhalilov,40,,normal,transfermarkt
+2024-0059,Istiqlol,Rustam Soirov,45,,normal,transfermarkt
+2024-0059,Istiqlol,Ivan Novoselec,51,,normal,transfermarkt
+2024-0059,Istiqlol,Manuchekhr Dzhalilov,59,,normal,transfermarkt
+2024-0059,Istiqlol,Alisher Dzhalilov,65,,normal,transfermarkt
+2024-0059,Istiqlol,Manuchekhr Dzhalilov,66,,normal,transfermarkt
+2024-0059,Istiqlol,Manuchekhr Dzhalilov,87,,normal,transfermarkt
+2024-0060,FK Khujand,Islom Toshpulatov,32,,normal,transfermarkt
+2024-0060,FK Khujand,Sergey Tskanyan,60,,normal,transfermarkt
+2024-0060,FK Khujand,Deni Daliev,87,,normal,transfermarkt
+2024-0061,Eskhata Khujand,Saidkhodzha Mukhammad Sharifi,59,,normal,transfermarkt
+2024-0061,Eskhata Khujand,Siyovush Asrorov,90,2,normal,transfermarkt
+2024-0062,Vakhsh Bokhtar,Salokhiddin Irgashev,15,,normal,transfermarkt
+2024-0062,Vakhsh Bokhtar,Khudoydod Uzokov,25,,normal,transfermarkt
+2024-0062,Vakhsh Bokhtar,Emmanuel Mwanengo,45,4,normal,transfermarkt
+2024-0062,Hosilot Farkhor,Abdurakhmon Nozimov,49,,normal,transfermarkt
+2024-0062,Vakhsh Bokhtar,Sergiy Yavorskyi,70,,normal,transfermarkt
+2024-0062,Hosilot Farkhor,Tokhirdzhon Tagoyzoda,86,,normal,transfermarkt
+2024-0063,CSKA Pamir Dushanbe,Isroil Kholov,4,,normal,transfermarkt
+2024-0063,Barkchi Hisor,Bilol Boboev,14,,normal,transfermarkt
+2024-0063,Barkchi Hisor,Masrur Gafurov,30,,normal,transfermarkt
+2024-0063,CSKA Pamir Dushanbe,Vaysiddin Safarov,65,,normal,transfermarkt
+2024-0063,CSKA Pamir Dushanbe,Mukhiddin Odilov,79,,penalti,transfermarkt
+2024-0064,Regar-TadAZ,Kwadwo Frimpong,73,,normal,transfermarkt
+2024-0065,Istiqlol,Amadoni Kamolov,48,,normal,transfermarkt
+2024-0066,Istiqlol,Manuchekhr Dzhalilov,16,,penalti,transfermarkt
+2024-0066,Istiqlol,Christopher Bonney,31,,contra,transfermarkt
+2024-0066,Istiqlol,Amadoni Kamolov,37,,normal,transfermarkt
+2024-0067,Vakhsh Bokhtar,Salokhiddin Irgashev,59,,normal,transfermarkt
+2024-0068,Ravshan Kulob,Kholmurod Nazarov,5,,normal,transfermarkt
+2024-0068,Ravshan Kulob,Nozim Babajanov,36,,normal,transfermarkt
+2024-0068,Barkchi Hisor,Mekhrubon Khamidov,54,,normal,transfermarkt
+2024-0069,FK Khujand,Islom Toshpulatov,43,,normal,transfermarkt
+2024-0069,FK Khujand,Artem Serdyuk,50,,normal,transfermarkt
+2024-0072,Barkchi Hisor,Masrur Gafurov,90,2,penalti,transfermarkt
+2024-0073,Regar-TadAZ,Bortey Acquaye,7,,normal,transfermarkt
+2024-0073,Regar-TadAZ,Sharafdzhon Solekhov,21,,normal,transfermarkt
+2024-0073,Regar-TadAZ,Saidmukhtor Azimov,65,,normal,transfermarkt
+2024-0074,Istiqlol,Matthew Millar,30,,normal,transfermarkt
+2024-0075,FK Khujand,Dejan Tumbas,81,,normal,transfermarkt
+2024-0077,Panjsher Balkh,Mukhtor Ortikov,3,,normal,transfermarkt
+2024-0077,Ravshan Kulob,Azizbek Khaitov,47,,normal,transfermarkt
+2024-0078,Istiqlol,Francesco Margiotta,14,,normal,transfermarkt
+2024-0078,Istiqlol,Shervoni Mabatshoev,71,,normal,transfermarkt
+2024-0079,Regar-TadAZ,Sharafdzhon Solekhov,14,,penalti,transfermarkt
+2024-0079,FK Khujand,Fakhriddin Akhtamov,18,,normal,transfermarkt
+2024-0079,Regar-TadAZ,Bortey Acquaye,27,,normal,transfermarkt
+2024-0080,Eskhata Khujand,Daler Imomnazarov,45,1,normal,transfermarkt
+2024-0080,Hosilot Farkhor,Romish Nasrullozoda,50,,normal,transfermarkt
+2024-0080,Eskhata Khujand,Siyovush Asrorov,69,,penalti,transfermarkt
+2024-0080,Eskhata Khujand,Daler Imomnazarov,90,4,normal,transfermarkt
+2024-0081,Barkchi Hisor,Shakhbon Naimov,90,4,normal,transfermarkt
+2024-0082,Istiqlol,Dimitar Mitkov,54,,normal,transfermarkt
+2024-0082,Istiqlol,Darko Ilieski,75,,normal,transfermarkt
+2024-0084,Ravshan Kulob,Bakhtiyor Zaripov,27,,penalti,transfermarkt
+2024-0085,Barkchi Hisor,Patrick Arthur,3,,normal,transfermarkt
+2024-0086,Ravshan Kulob,Azizbek Sultonov,19,,normal,transfermarkt
+2024-0086,Eskhata Khujand,Saidkhodzha Mukhammad Sharifi,21,,normal,transfermarkt
+2024-0086,Ravshan Kulob,Azizbek Sultonov,45,3,normal,transfermarkt
+2024-0086,Ravshan Kulob,Dzhamshed Maksumov,59,,normal,transfermarkt
+2024-0086,Ravshan Kulob,Mukhammadjon Rakhimov,65,,normal,transfermarkt
+2024-0088,FK Khujand,Davronzhon Ergashev,77,,normal,transfermarkt
+2024-0089,CSKA Pamir Dushanbe,Abdukhalil Boronov,57,,normal,transfermarkt
+2024-0089,CSKA Pamir Dushanbe,Abdullo Sharipov,60,,normal,transfermarkt
+2024-0089,CSKA Pamir Dushanbe,Islom Isakzhanov,66,,penalti,transfermarkt
+2024-0089,Istaravshan (2017),Farkhod Amiri,75,,normal,transfermarkt
+2024-0089,CSKA Pamir Dushanbe,Oriyonmekhr Kholikzoda,81,,normal,transfermarkt
+2024-0090,Vakhsh Bokhtar,Khudoydod Uzokov,32,,normal,transfermarkt
+2024-0090,Vakhsh Bokhtar,Sunatullo Ismoilov,69,,normal,transfermarkt
+2024-0090,Vakhsh Bokhtar,Christopher Bonney,79,,contra,transfermarkt
+2024-0090,Vakhsh Bokhtar,Sunatullo Azizov,90,3,normal,transfermarkt
+2024-0091,Eskhata Khujand,Mumindzhon Gadoyboev,86,,normal,transfermarkt
+2024-0092,Kuktosh Rudaki,Jakhongir Alamov,15,,normal,transfermarkt
+2024-0092,Panjsher Balkh,Davlatbek Saydaminov,31,,normal,transfermarkt
+2024-0092,Kuktosh Rudaki,Khasanboy Kakhkhorov,59,,normal,transfermarkt
+2024-0092,Panjsher Balkh,Mukhtor Ortikov,64,,normal,transfermarkt
+2024-0092,Panjsher Balkh,Wilfried Tchamako,67,,normal,transfermarkt
+2024-0092,Panjsher Balkh,Davlatbek Saydaminov,73,,normal,transfermarkt
+2024-0093,Vakhsh Bokhtar,Nuriddin Khamrokulov,5,,normal,transfermarkt
+2024-0093,CSKA Pamir Dushanbe,Komron Ibrokhimov,20,,normal,transfermarkt
+2024-0093,Vakhsh Bokhtar,Sunatullo Ismoilov,87,,normal,transfermarkt
+2024-0094,CSKA Pamir Dushanbe,Dzhonibek Sharipov,9,,normal,transfermarkt
+2024-0094,CSKA Pamir Dushanbe,Abdukhalil Boronov,13,,normal,transfermarkt
+2024-0094,CSKA Pamir Dushanbe,Abdukhalil Boronov,21,,normal,transfermarkt
+2024-0094,CSKA Pamir Dushanbe,Rustam Davlatov,80,,normal,transfermarkt
+2024-0094,CSKA Pamir Dushanbe,Saydali Ibragimov,86,,normal,transfermarkt
+2024-0095,Eskhata Khujand,Fatkhullo Fatkhulloev,10,,normal,transfermarkt
+2024-0096,Hosilot Farkhor,Junior Prince Sime,28,,normal,transfermarkt
+2024-0096,Barkchi Hisor,Masrur Gafurov,90,9,penalti,transfermarkt
+2024-0098,FK Khujand,Dejan Tumbas,78,,normal,transfermarkt
+2024-0099,Hosilot Farkhor,Tokhirdzhon Tagoyzoda,15,,normal,transfermarkt
+2024-0099,Hosilot Farkhor,Junior Prince Sime,32,,normal,transfermarkt
+2024-0099,Panjsher Balkh,Firdavs Alinazarov,40,,normal,transfermarkt
+2024-0099,Hosilot Farkhor,Sheriddin Boboev,62,,normal,transfermarkt
+2024-0099,Hosilot Farkhor,Sheriddin Boboev,81,,normal,transfermarkt
+2024-0100,FK Khujand,Sergey Tskanyan,32,,normal,transfermarkt
+2024-0100,FK Khujand,Dejan Tumbas,45,3,normal,transfermarkt
+2024-0100,FK Khujand,Sergey Tskanyan,45,5,normal,transfermarkt
+2024-0100,FK Khujand,Nozim Babajanov,64,,normal,transfermarkt
+2024-0100,CSKA Pamir Dushanbe,Rustam Davlatov,84,,normal,transfermarkt
+2024-0100,FK Khujand,Nozim Babajanov,90,6,normal,transfermarkt
+2024-0101,Ravshan Kulob,David Mawutor,4,,normal,transfermarkt
+2024-0101,Ravshan Kulob,Azizbek Sultonov,40,,normal,transfermarkt
+2024-0101,Ravshan Kulob,Salam Ashurmamadov,56,,normal,transfermarkt
+2024-0101,Ravshan Kulob,Shodidzhon Murodov,61,,normal,transfermarkt
+2024-0101,Ravshan Kulob,Mukhammadjon Rakhimov,90,2,normal,transfermarkt
+2024-0102,Vakhsh Bokhtar,Nuriddin Khamrokulov,13,,normal,transfermarkt
+2024-0102,Eskhata Khujand,Shavkati Khotam,45,,normal,transfermarkt
+2024-0102,Eskhata Khujand,Siyovush Asrorov,56,,normal,transfermarkt
+2024-0102,Vakhsh Bokhtar,Sunatullo Ismoilov,58,,normal,transfermarkt
+2024-0103,CSKA Pamir Dushanbe,Mukhiddin Odilov,3,,normal,transfermarkt
+2024-0103,Hosilot Farkhor,Shakhrom Sulaymonov,32,,normal,transfermarkt
+2024-0104,Istaravshan (2017),Mumin Meliev,31,,normal,transfermarkt
+2024-0104,Istaravshan (2017),Khodzhiboy Ziyoev,45,2,normal,transfermarkt
+2024-0105,CSKA Pamir Dushanbe,Abdukhalil Boronov,11,,penalti,transfermarkt
+2024-0105,CSKA Pamir Dushanbe,Abdukhalil Boronov,38,,normal,transfermarkt
+2024-0105,Regar-TadAZ,Sheroz Sharipov,85,,contra,transfermarkt
+2024-0105,CSKA Pamir Dushanbe,Anani Kwasi,90,8,normal,transfermarkt
+2024-0105,Regar-TadAZ,Johnson Owusu,90,8,normal,transfermarkt
+2024-0106,FK Khujand,Dejan Tumbas,17,,normal,transfermarkt
+2024-0106,Istaravshan (2017),Mumin Meliev,47,,normal,transfermarkt
+2024-0106,FK Khujand,Bokhirdzon Sanginboev,53,,normal,transfermarkt
+2024-0106,FK Khujand,Nozim Babajanov,64,,normal,transfermarkt
+2024-0107,Vakhsh Bokhtar,Mukhammadyusuf Abdukodirovich,52,,contra,transfermarkt
+2024-0108,Istiqlol,Ekhson Pandzhshanbe,47,,normal,transfermarkt
+2024-0108,Istiqlol,Shervoni Mabatshoev,62,,normal,transfermarkt
+2024-0108,Istiqlol,Amirbek Dzhuraboev,80,,normal,transfermarkt
+2024-0108,Istiqlol,Alisher Dzhalilov,90,3,normal,transfermarkt
+2024-0109,Eskhata Khujand,Jakhongir Ergashev,45,,normal,transfermarkt
+2024-0109,Barkchi Hisor,Mikdod Rozikov,55,,normal,transfermarkt
+2024-0109,Barkchi Hisor,Sherzod Radzhabov,59,,normal,transfermarkt
+2024-0109,Eskhata Khujand,Jakhongir Ergashev,90,7,normal,transfermarkt
+2024-0110,Ravshan Kulob,Kholmurod Nazarov,44,,normal,transfermarkt
+2024-0111,CSKA Pamir Dushanbe,Anani Kwasi,82,,normal,transfermarkt
+2024-0111,Istiqlol,Manuchekhr Dzhalilov,90,,normal,transfermarkt
+2024-0111,Istiqlol,Manuchekhr Dzhalilov,90,7,penalti,transfermarkt
+2024-0112,Vakhsh Bokhtar,Nuriddin Khamrokulov,50,,normal,transfermarkt
+2024-0114,Barkchi Hisor,Azizbek Daliev,51,,normal,transfermarkt
+2024-0114,Barkchi Hisor,Sherzod Radzhabov,70,,normal,transfermarkt
+2024-0115,Eskhata Khujand,Sanzhar Rikhsiboev,38,,normal,transfermarkt
+2024-0115,Eskhata Khujand,Jakhongir Ergashev,45,1,normal,transfermarkt
+2024-0115,Kuktosh Rudaki,Khasanboy Kakhkhorov,65,,penalti,transfermarkt
+2024-0115,Kuktosh Rudaki,Abubakr Ismoilov,71,,normal,transfermarkt
+2024-0115,Eskhata Khujand,Jakhongir Ergashev,88,,normal,transfermarkt
+2024-0116,FK Khujand,Nozim Babajanov,26,,penalti,transfermarkt
+2024-0116,FK Khujand,Artem Serdyuk,57,,normal,transfermarkt
+2024-0117,Vakhsh Bokhtar,Sunatullo Ismoilov,24,,normal,transfermarkt
+2024-0118,Eskhata Khujand,Sanzhar Rikhsiboev,8,,normal,transfermarkt
+2024-0118,Panjsher Balkh,Makhmadrasul Odinaev,31,,normal,transfermarkt
+2024-0118,Eskhata Khujand,Firdavs Chakalov,43,,normal,transfermarkt
+2024-0118,Eskhata Khujand,Mubindzhon Muminov,83,,normal,transfermarkt
+2024-0119,CSKA Pamir Dushanbe,Anani Kwasi,90,,normal,transfermarkt
+2024-0119,CSKA Pamir Dushanbe,Dzhonibek Sharipov,90,5,normal,transfermarkt
+2024-0120,Regar-TadAZ,Kwadwo Frimpong,53,,normal,transfermarkt
+2024-0120,Regar-TadAZ,Shukhrat Elmurodov,65,,normal,transfermarkt
+2024-0121,Hosilot Farkhor,Islom Zoirov,44,,normal,transfermarkt
+2024-0121,Vakhsh Bokhtar,Sunatullo Ismoilov,88,,normal,transfermarkt
+2024-0121,Vakhsh Bokhtar,Alisher Shukurov,90,2,normal,transfermarkt
+2024-0122,FK Khujand,Artem Serdyuk,3,,normal,transfermarkt
+2024-0122,FK Khujand,Artem Serdyuk,5,,normal,transfermarkt
+2024-0122,FK Khujand,Sergey Tskanyan,50,,normal,transfermarkt
+2024-0122,FK Khujand,Dejan Tumbas,60,,normal,transfermarkt
+2024-0122,FK Khujand,Dejan Tumbas,80,,normal,transfermarkt
+2024-0122,FK Khujand,Dejan Tumbas,90,2,normal,transfermarkt
+2024-0123,Istiqlol,Manuchekhr Dzhalilov,14,,penalti,transfermarkt
+2024-0123,Hosilot Farkhor,Tokhirdzhon Tagoyzoda,27,,normal,transfermarkt
+2024-0123,Istiqlol,Francesco Margiotta,29,,normal,transfermarkt
+2024-0123,Hosilot Farkhor,Tokhirdzhon Tagoyzoda,45,,normal,transfermarkt
+2024-0123,Hosilot Farkhor,Sheriddin Boboev,69,,penalti,transfermarkt
+2024-0123,Istiqlol,Francesco Margiotta,75,,normal,transfermarkt
+2024-0124,Ravshan Kulob,Kojo Matic,18,,normal,transfermarkt
+2024-0124,Ravshan Kulob,Kholmurod Nazarov,39,,normal,transfermarkt
+2024-0124,Istaravshan (2017),Mumin Meliev,47,,normal,transfermarkt
+2024-0124,Ravshan Kulob,Andriy Markovych,90,2,normal,transfermarkt
+2024-0126,Ravshan Kulob,Kholmurod Nazarov,23,,normal,transfermarkt
+2024-0126,Ravshan Kulob,Amirdzhon Safarov,31,,penalti,transfermarkt
+2024-0126,FK Khujand,Dejan Tumbas,40,,penalti,transfermarkt
+2024-0126,Ravshan Kulob,Mukhammadjon Rakhimov,58,,normal,transfermarkt
+2024-0126,FK Khujand,Artem Serdyuk,85,,penalti,transfermarkt
+2024-0127,Istiqlol,Ekhson Pandzhshanbe,15,,normal,transfermarkt
+2024-0127,Istiqlol,Manuchekhr Dzhalilov,78,,normal,transfermarkt
+2024-0127,Istiqlol,Rustam Soirov,85,,normal,transfermarkt
+2024-0129,Panjsher Balkh,Ramazon Eshmatov,87,,normal,transfermarkt
+2024-0130,Istiqlol,Manuchekhr Dzhalilov,11,,normal,transfermarkt
+2024-0130,Istiqlol,Manuchekhr Dzhalilov,33,,normal,transfermarkt
+2024-0130,Istiqlol,Dimitar Mitkov,41,,normal,transfermarkt
+2024-0130,Istiqlol,Rustam Soirov,47,,normal,transfermarkt
+2024-0130,Barkchi Hisor,Étienne Landry Onana,55,,normal,transfermarkt
+2024-0130,Istiqlol,Manuchekhr Dzhalilov,61,,normal,transfermarkt
+2024-0131,Ravshan Kulob,Mukhammadjon Rakhimov,65,,normal,transfermarkt
+2024-0131,Regar-TadAZ,Kwadwo Frimpong,78,,normal,transfermarkt
+2024-0132,Istiqlol,Darko Ilieski,90,3,normal,transfermarkt
 2025-0001,CSKA Pamir Dushanbe,Anani Kwasi,57,,normal,RSSSF
 2025-0001,CSKA Pamir Dushanbe,Shahboz Habibov,68,,normal,RSSSF
 2025-0001,Hosilot Farkhor,Azizbek Sultonov,90,2,normal,RSSSF
