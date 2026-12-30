@@ -21,6 +21,10 @@
   ogol (o ogol não tem jogos desta liga: todas as edições são "só o campeão").
 - Bloco de regras comuns (30/12/2026): D-228 no formato comum ("data entre ... (a página dá só o intervalo)", 2017/18
   e 2018/19); D-246 (o dia com "?" fica, 2018/19); a ordem de 2012 pelos pontos por jogo (D-263, D-247; parte2.py).
+- Pendências de fonte e rebaixamento (30/12/2026): os dois jogos de 2014 que a KCNA prova serem da liga (JOGOS_KCNA),
+  os números do campeão de 2015 pela KCNA (NUMEROS_CAMPEAO) e o rebaixado de 2018/19 (REBAIXADO; a RSSSF não marca
+  rebaixados nas tabelas com os clubes todos, e a de 2013, com só a Wikipédia, fica sem a marca); artilheiros só com
+  duas fontes (D-75: fica o de 2021/22; ARTILHEIRO_FORA).
 
 Uso: python coleta/prk-1/importar.py
 """
@@ -39,7 +43,7 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista, wiki_lista  # noqa: E402
 from clubes_prk import CLUBES  # noqa: E402
-from explicacoes import ARTILHEIRO, JOGO_FORA, NOTAS, PODIO_PAGINA, TABELA_RSSSF  # noqa: E402
+from explicacoes import ARTILHEIRO, ARTILHEIRO_FORA, JOGO_FORA, JOGOS_KCNA, NOTAS, NUMEROS_CAMPEAO, PODIO_PAGINA, REBAIXADO, TABELA_RSSSF  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -321,6 +325,26 @@ def edicao(of: dict) -> dict:
             r["formato"] = FORMATO.get(tp, "formato não conhecido (só o campeão)")
             if tp not in FORMATO:
                 r["formato"] = "formato não conhecido (só o campeão)"
+    if tp in JOGOS_KCNA:   # jogos soltos da RSSSF que a KCNA prova serem da liga
+        txt = F.ler_rsssf.texto(F.ler_rsssf.ARQUIVO[tp])
+        fid = F.ler_rsssf.ARQUIVO[tp][:-5]
+        for m, v, gm, gv, data, linha, nota in JOGOS_KCNA[tp]:
+            if linha not in txt:
+                raise SystemExit(f"{tp}: a página da RSSSF mudou (não achei {linha!r})")
+            r["jogos"].append(F._novo(m, v, gm, gv, data, "RSSSF", fid, obs=[nota], nomes=(m, v)))
+        if not r["fases"]:
+            r["fases"] = [("Liga", "liga", "pontos_corridos", "")]
+        r["fonte_jogos"] = "RSSSF e KCNA"
+        r["esperados"] = 66
+    if tp in NUMEROS_CAMPEAO and r["clf"] and r["clf"][0]["clube"] == of["campeao"]:
+        jg, v, e, d, nota = NUMEROS_CAMPEAO[tp]
+        r["clf"][0].update(jogos=jg, vitorias=v, empates=e, derrotas=d, observacao=nota)
+    for c in r["clf"]:
+        if (tp, c["clube"]) in REBAIXADO:
+            c["situacao"] = "rebaixado"
+            c["observacao"] = "; ".join(x for x in (c["observacao"], REBAIXADO[(tp, c["clube"])]) if x)
+    if tp in ARTILHEIRO_FORA:
+        r["obs"].append(ARTILHEIRO_FORA[tp])
     if tp in TABELA_RSSSF:
         r["obs"].append(TABELA_RSSSF[tp])
     if of.get("sem_campeao"):
@@ -409,9 +433,8 @@ def main() -> None:
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf" if p["fonte"].startswith("RSSSF") else "wikipedia"].add((p["nome_fonte"], ini))
         if tp in ARTILHEIRO:
-            jog, cl, n = ARTILHEIRO[tp]
-            ar_l.append({"temporada": tp, "jogador": jog, "clube": cl, "gols": n,
-                         "fonte": "Wikipédia (artigo da liga, \"Top goalscorers\")" + ("" if n else "; sem o número de gols")})
+            jog, cl, n, fonte_art = ARTILHEIRO[tp]
+            ar_l.append({"temporada": tp, "jogador": jog, "clube": cl, "gols": n, "fonte": fonte_art})
             usados.add(cl)
         n_liga = sum(1 for j in r["jogos"] if j["fase"] == "Liga")
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]

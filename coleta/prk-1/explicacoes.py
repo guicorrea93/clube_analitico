@@ -9,6 +9,15 @@
   gm, gv) -> motivo.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada.
 - NOTAS: o que a edição tem de especial (vai na observação da edição e no relatório).
+- JOGOS_KCNA: jogos que a RSSSF dá soltos e que um boletim da KCNA prova serem da liga (pendências de fonte, 30/12/2026):
+  temporada -> lista de (mandante, visitante, gm, gv, data, linha da página da RSSSF, nota).
+- NUMEROS_CAMPEAO: os números do campeão que só a KCNA dá: temporada -> (jogos, v, e, d, nota).
+- REBAIXADO: quem caiu, com a prova (conferência do rebaixamento, 30/12/2026): (temporada, clube) -> nota.
+
+Fonte nova das pendências de fonte (30/12/2026): o blog "Chollima Football Fans" (calciocorea.altervista.org), que
+reproduz os boletins da KCNA de 2010 a meados de 2016 (as páginas "Results of Premier Soccer Matches in DPRK" de
+outubro de 2013, "Premier League Football Matches under Way in DPRK" de 17/10/2014, "Premier League Football
+Matches Come to End" de 03/11/2014 e "Concluso il Campionato" de 30/10/2015). O blog não tem nada depois de 2016.
 """
 from __future__ import annotations
 
@@ -33,14 +42,22 @@ FORA_DA_LISTA: set = set()
 # ("3.Amnokgang") e o artigo do Amnokgang na Wikipédia (bronze em 2022/23) dão o contrário
 PODIO_PAGINA = {"2021/22", "2022/23", "2023/24"}
 
-# artilheiros da liga pelo artigo da liga na Wikipédia em inglês ("Top goalscorers"; a RSSSF não tem): temporada ->
-# (jogador, clube, gols ou None). O 2023/24 ("Pak Kwang-chon, + 9", só a primeira fase) fica de fora
+# artilheiros: só onde duas fontes se conferem (D-75; conferência de 30/12/2026): temporada -> (jogador, clube, gols ou
+# None, fonte). O 2021/22 é o da Wikipédia (artigo da liga, "Top goalscorers") e o do SPN (spnews.co.kr, 29/10/2022:
+# "최고득점자상은 압록강팀의 최주성선수"). Os outros da Wikipédia ficam de fora (ARTILHEIRO_FORA), sem segunda fonte
 ARTILHEIRO: dict = {
-    "2017/18": ("An Il-bom", "April 25", 19),
-    "2018/19": ("Rim Chol-min", "April 25", 21),
-    "2021/22": ("Choe Ju-song", "Amnokgang", None),
-    "2022/23": ("Pak Kwang-chon", "Ryomyong", 22),
-    "2024/25": ("Pak Kwang-chon", "Ryomyong", None),
+    "2021/22": ("Choe Ju-song", "Amnokgang", None,
+                "Wikipédia (artigo da liga, \"Top goalscorers\") e SPN (spnews.co.kr, 29/10/2022, prêmio de artilheiro); "
+                "sem o número de gols"),
+}
+ARTILHEIRO_FORA: dict = {
+    "2017/18": "o artilheiro da Wikipédia (An Il-bom, April 25, 19 gols) fica de fora: fonte única (D-75)",
+    "2018/19": "o artilheiro da Wikipédia (Rim Chol-min, April 25, 21 gols) fica de fora: fonte única (D-75)",
+    "2022/23": "o artilheiro da Wikipédia (Pak Kwang-chon, Ryomyong, 22 gols) fica de fora: fonte única (D-75)",
+    "2023/24": "o artilheiro fica de fora: a Wikipédia dá o Pak Kwang-chon com \"+ 9\" e a RSSSF o Kwon Hyok Jun "
+               "(Amnokgang) e o Pak Kwang Chon (Ryomyong) com 5 gols cada, sem dizer de qual fase (D-75)",
+    "2024/25": "o artilheiro da Wikipédia (Pak Kwang-chon, Ryomyong, sem o número; fonte KCNA que não se abre) fica de "
+               "fora: fonte única (D-75)",
 }
 
 JOGO_FORA: dict = {
@@ -99,14 +116,25 @@ NOTAS: dict = {
             "do Amnokgang sobre o Myohyangsan e do Hwaebul sobre o Kigwancha). A classificação é a tabela dos jogos "
             "conhecidos, com os três primeiros da \"Top Final Table\" em cima (o April 25 terminou com 9 jogos, 5 "
             "vitórias, 3 empates, 1 derrota e 18 pontos). A tabela da Wikipédia conta os vencedores prováveis e não "
-            "serve para conferir",
+            "serve para conferir. Os boletins da KCNA de outubro de 2013 (reproduzidos no blog Chollima Football Fans, "
+            "calciocorea.altervista.org) dão 31 dos 38 jogos, com os mesmos placares e as mesmas datas da RSSSF (o "
+            "Pyongyang City x Myohyangsan é 2-0, como na RSSSF), e o mesmo fim (April 25 com 5 vitórias, 3 empates e "
+            "1 derrota em 9 jogos; Mangyongbong 2º, Hwaebul 3º); não têm os dias 4, 10, 11 e 14, então não dão os 7 "
+            "que faltam",
     "2014": "a RSSSF só tem os três primeiros (o Hwaebul com 11 jogos, 7 vitórias, 3 empates, 1 derrota e 24 pontos, "
             "sem os gols) e 16 resultados soltos (\"Championship\"), sem as datas; 4 deles são os mesmos (com o mesmo "
             "placar) dos do Pochonbo Torch Prize da mesma página, e não há como saber quais são da liga: ficam de fora "
             "(a tabela da Wikipédia é a soma desses 16). Decisão do Guilherme (23/12/2026): o campeão é o Hwaebul, da "
-            "liga (o ogol põe na edição \"2013/14\" o mesmo campeão)",
+            "liga (o ogol põe na edição \"2013/14\" o mesmo campeão). Dois desses resultados são da liga pelo boletim "
+            "da KCNA de 17/10/2014 (\"Premier league football matches for the DPRK Championships, started on September "
+            "20 ... The match between Sonbong Team and April 25 Team ended 2:1 on September 26 and the match between "
+            "Kigwancha Team and Amnokgang Team 3:2 on September 30\"; blog Chollima Football Fans) e entram; a KCNA "
+            "de 03/11/2014 confirma o Hwaebul campeão com 7 vitórias, 3 empates e 1 derrota e o April 25 2º",
     "2015": "turno único de 12 clubes, de 20 de setembro ao fim de outubro (Wikipédia); só o campeão e o vice são "
-            "conhecidos",
+            "conhecidos. Os números do campeão (11 jogos, 10 vitórias e 1 empate, sem os gols) são do boletim da KCNA "
+            "do fim da liga, reproduzido no blog Chollima Football Fans (\"Concluso il Campionato\", 30/10/2015: \"I "
+            "tornei sono stati vinti ... del 25 Aprile (10 vittorie e 1 pareggio per i maschi ...). Secondi ... "
+            "l'Hwaebul\")",
     "2016": "a liga foi decidida em mata-mata (quartas, semifinais e final); a Wikipédia tem só dois resultados das "
             "quartas (25/10/2016: Kigwancha 2-1 Hwaebul e Amnokgang 3-1 Sobaeksu) e diz que o Kigwancha ganhou do April "
             "25 na final, sem o placar: os jogos ficam de fora",
@@ -130,4 +158,30 @@ NOTAS: dict = {
     "2023/24": "a RSSSF só tem os quatro primeiros e três jogos da 1ª rodada (ficam de fora)",
     "2024/25": "só os três primeiros (Wikipédia); a RSSSF tem 2 jogos e a tabela de abril, sem o campeão",
     "2025/26": "só o campeão (Wikipédia e ogol); os 9 resultados soltos da Wikipédia ficam de fora",
+}
+
+JOGOS_KCNA: dict = {
+    "2014": [
+        ("Sonbong", "April 25", 2, 1, "2014-09-26", "Sonbong           2-1 April 25",
+         "RSSSF (\"Championship\", [Sep 26]) e KCNA de 17/10/2014 (\"The match between Sonbong Team and April 25 Team "
+         "ended 2:1 on September 26\"), que prova ser da liga (\"Premier league football matches for the DPRK "
+         "Championships, started on September 20\")"),
+        ("Kigwancha", "Amnokgang", 3, 2, "2014-09-30", "Kigwancha         3-2 Amnokgang",
+         "RSSSF (\"Championship\", [Sep 30]) e KCNA de 17/10/2014 (\"the match between Kigwancha Team and Amnokgang "
+         "Team 3:2 on September 30\"), que prova ser da liga"),
+    ],
+}
+
+NUMEROS_CAMPEAO: dict = {
+    "2015": (11, 10, 1, 0, "números do boletim da KCNA de 30/10/2015 (blog Chollima Football Fans, \"Concluso il "
+                           "Campionato\"), sem os gols e os pontos"),
+}
+
+REBAIXADO: dict = {
+    ("2018/19", "Kalmaegi"):
+        "rebaixado pela Wikipédia (artigo da temporada: \"despite Kyŏnggong'ŏpsong finishing bottom of the table, they "
+        "remained in the top flight, while the second-to-last Kalmaegi were relegated for unknown reasons\"; e o de "
+        "2019/20: \"Kalmaegi were relegated from the previous season\"); a RSSSF de 2019/20 confirma que o Kalmaegi "
+        "não joga (\"Kalmaegi do not enter this season; the reasons for this are not known\"), e o Kyonggongopsong, "
+        "último, joga",
 }

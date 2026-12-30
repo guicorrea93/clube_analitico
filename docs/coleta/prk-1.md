@@ -59,9 +59,9 @@ artigo da liga na Wikipédia (de 2017/18 em diante; sem o número de gols em 202
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 contra a matriz da Wikipédia (2017/18) e as caixas de jogo (2013); o campeão da lista contra o da Wikipédia e o do ogol.
 
-**Edições sem jogos:** 35 (1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2008, 2009, 2010, 2011, 2014, 2015, 2016, 2017, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26).
+**Edições sem jogos:** 34 (1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2008, 2009, 2010, 2011, 2015, 2016, 2017, 2021/22, 2022/23, 2023/24, 2024/25, 2025/26).
 
-**Resumo:** 417 jogos, 18 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 419 jogos, 18 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -94,7 +94,7 @@ contra a matriz da Wikipédia (2017/18) e as caixas de jogo (2013); o campeão d
 | 2011 | 4 | 0 | 0 | 0 | nenhuma | April 25 | Sobaeksu |
 | 2012 | 17 | 33 | 96 | 14 | Wikipédia | April 25 | Sonbong |
 | 2013 | 10 | 38 | 97 | 4 | RSSSF | April 25 | Mangyongbong |
-| 2014 |  | 0 | 0 | 0 | nenhuma | Hwaebul | April 25 |
+| 2014 |  | 2 | 8 | 0 | RSSSF e KCNA | Hwaebul | April 25 |
 | 2015 |  | 0 | 0 | 0 | nenhuma | April 25 | Hwaebul |
 | 2016 |  | 0 | 0 | 0 | nenhuma | Kigwancha | April 25 |
 | 2017 |  | 0 | 0 | 0 | nenhuma | April 25 | Hwaebul |
@@ -297,7 +297,7 @@ contra a matriz da Wikipédia (2017/18) e as caixas de jogo (2013); o campeão d
 
 - Formato: turno único, 10 clubes (jogos incompletos: 38 de 45; a tabela é a dos jogos conhecidos).
 - Jogos: RSSSF.
-- turno único de 10 clubes, de 2 a 27 de outubro, no Estádio Kim Il Sung: a RSSSF tem 38 dos 45 jogos ("38 of 45 results available"). Os 7 que faltam ficam de fora: Mangyongbong x Kigwancha, Wolmido x Kyonggongopsong e Mangyongbong x Rimyongsu sem resultado conhecido, e quatro com o vencedor provável ("Hwaebul probably won" contra o April 25, "April 25 probably won" contra o Pyongyang City; a Wikipédia também dá a vitória do Amnokgang sobre o Myohyangsan e do Hwaebul sobre o Kigwancha). A classificação é a tabela dos jogos conhecidos, com os três primeiros da "Top Final Table" em cima (o April 25 terminou com 9 jogos, 5 vitórias, 3 empates, 1 derrota e 18 pontos). A tabela da Wikipédia conta os vencedores prováveis e não serve para conferir.
+- turno único de 10 clubes, de 2 a 27 de outubro, no Estádio Kim Il Sung: a RSSSF tem 38 dos 45 jogos ("38 of 45 results available"). Os 7 que faltam ficam de fora: Mangyongbong x Kigwancha, Wolmido x Kyonggongopsong e Mangyongbong x Rimyongsu sem resultado conhecido, e quatro com o vencedor provável ("Hwaebul probably won" contra o April 25, "April 25 probably won" contra o Pyongyang City; a Wikipédia também dá a vitória do Amnokgang sobre o Myohyangsan e do Hwaebul sobre o Kigwancha). A classificação é a tabela dos jogos conhecidos, com os três primeiros da "Top Final Table" em cima (o April 25 terminou com 9 jogos, 5 vitórias, 3 empates, 1 derrota e 18 pontos). A tabela da Wikipédia conta os vencedores prováveis e não serve para conferir. Os boletins da KCNA de outubro de 2013 (reproduzidos no blog Chollima Football Fans, calciocorea.altervista.org) dão 31 dos 38 jogos, com os mesmos placares e as mesmas datas da RSSSF (o Pyongyang City x Myohyangsan é 2-0, como na RSSSF), e o mesmo fim (April 25 com 5 vitórias, 3 empates e 1 derrota em 9 jogos; Mangyongbong 2º, Hwaebul 3º); não têm os dias 4, 10, 11 e 14, então não dão os 7 que faltam.
 - o Pyongyang City x Myohyangsan da 9ª rodada é 2-0 na RSSSF e 2-1 na Wikipédia; fica o da RSSSF, que fecha a tabela dela (Myohyangsan com 5 gols pró nos 8 jogos conhecidos).
 - caixas de jogo da Wikipédia: 37 iguais, 1 diferentes.
 - tabela da RSSSF: 10 iguais, 0 diferentes.
@@ -307,15 +307,15 @@ contra a matriz da Wikipédia (2017/18) e as caixas de jogo (2013); o campeão d
 ### 2014
 
 - Formato: turno único, 12 clubes (só os três primeiros; os números só do campeão).
-- Jogos: nenhuma.
-- a RSSSF só tem os três primeiros (o Hwaebul com 11 jogos, 7 vitórias, 3 empates, 1 derrota e 24 pontos, sem os gols) e 16 resultados soltos ("Championship"), sem as datas; 4 deles são os mesmos (com o mesmo placar) dos do Pochonbo Torch Prize da mesma página, e não há como saber quais são da liga: ficam de fora (a tabela da Wikipédia é a soma desses 16). Decisão do Guilherme (23/12/2026): o campeão é o Hwaebul, da liga (o ogol põe na edição "2013/14" o mesmo campeão).
+- Jogos: RSSSF e KCNA.
+- a RSSSF só tem os três primeiros (o Hwaebul com 11 jogos, 7 vitórias, 3 empates, 1 derrota e 24 pontos, sem os gols) e 16 resultados soltos ("Championship"), sem as datas; 4 deles são os mesmos (com o mesmo placar) dos do Pochonbo Torch Prize da mesma página, e não há como saber quais são da liga: ficam de fora (a tabela da Wikipédia é a soma desses 16). Decisão do Guilherme (23/12/2026): o campeão é o Hwaebul, da liga (o ogol põe na edição "2013/14" o mesmo campeão). Dois desses resultados são da liga pelo boletim da KCNA de 17/10/2014 ("Premier league football matches for the DPRK Championships, started on September 20 ... The match between Sonbong Team and April 25 Team ended 2:1 on September 26 and the match between Kigwancha Team and Amnokgang Team 3:2 on September 30"; blog Chollima Football Fans) e entram; a KCNA de 03/11/2014 confirma o Hwaebul campeão com 7 vitórias, 3 empates e 1 derrota e o April 25 2º.
 - campeão (Wikipédia, ogol): 2 iguais, 0 diferentes.
 
 ### 2015
 
 - Formato: turno único, 12 clubes (só o campeão e o vice).
 - Jogos: nenhuma.
-- turno único de 12 clubes, de 20 de setembro ao fim de outubro (Wikipédia); só o campeão e o vice são conhecidos.
+- turno único de 12 clubes, de 20 de setembro ao fim de outubro (Wikipédia); só o campeão e o vice são conhecidos. Os números do campeão (11 jogos, 10 vitórias e 1 empate, sem os gols) são do boletim da KCNA do fim da liga, reproduzido no blog Chollima Football Fans ("Concluso il Campionato", 30/10/2015: "I tornei sono stati vinti ... del 25 Aprile (10 vittorie e 1 pareggio per i maschi ...). Secondi ... l'Hwaebul").
 - campeão (Wikipédia, ogol): 2 iguais, 0 diferentes.
 
 ### 2016
@@ -341,13 +341,13 @@ contra a matriz da Wikipédia (2017/18) e as caixas de jogo (2013); o campeão d
 - Ryomyong 3-0 Wolmido: a RSSSF põe o jogo na "Round 25 [Jul 15 - apparently reported erroneously]"; o Ryomyong x Wolmido em casa é o 2-0 de setembro/outubro (a matriz de resultados da Wikipédia também dá 2-0; o Wolmido x Ryomyong foi o 1-2 da 12ª rodada): fica de fora.
 - 15 jogo(s) com o mando pela matriz de resultados da Wikipédia; 10 jogo(s) que a RSSSF não tem, pela matriz (sem a data).
 - 9 jogo(s) da página sem placar ("-": adiados, não jogados ou jogados depois com a data nova) não entram.
+- o artilheiro da Wikipédia (An Il-bom, April 25, 19 gols) fica de fora: fonte única (D-75).
 - a tabela final da RSSSF não fecha (ela mesma avisa "total goal difference -1" e põe "[31-18?]" no Kigwancha); com os jogos que ficam, o Kigwancha tem 1 gol contra a menos (17), o Wolmido 1 gol pró a menos (24) e o Sobaeksu 1 gol contra a menos (27). Os três vêm da tabela, não dos jogos: a matriz de resultados da Wikipédia, completa, dá os mesmos números do Kigwancha e do Wolmido; o Sobaeksu x Ryomyong da 8ª rodada é 0-1 na RSSSF e 0-2 na matriz (fica o da RSSSF; com o 0-2 o Ryomyong passaria a 47 gols pró, um a mais que a tabela).
 - matriz da Wikipédia: 145 iguais, 1 diferentes.
 - tabela da RSSSF: 10 iguais, 3 diferentes.
 - tabela da Wikipédia: 13 iguais, 0 diferentes.
 - campeão (Wikipédia, ogol): 2 iguais, 0 diferentes.
 - Diferenças: Sobaeksu 0-1 Ryomyong (Wikipédia 0-2); tabela, Kigwancha: RSSSF {'jogos': 24, 'vitorias': 13, 'empates': 7, 'derrotas': 4, 'gols_pro': 30, 'gols_contra': 18}, jogos {'jogos': 24, 'vitorias': 13, 'empates': 7, 'derrotas': 4, 'gols_pro': 30, 'gols_contra': 17}; tabela, Sobaeksu: RSSSF {'jogos': 24, 'vitorias': 7, 'empates': 4, 'derrotas': 13, 'gols_pro': 24, 'gols_contra': 28}, jogos {'jogos': 24, 'vitorias': 7, 'empates': 4, 'derrotas': 13, 'gols_pro': 24, 'gols_contra': 27}; tabela, Wolmido: RSSSF {'jogos': 24, 'vitorias': 6, 'empates': 2, 'derrotas': 16, 'gols_pro': 25, 'gols_contra': 46}, jogos {'jogos': 24, 'vitorias': 6, 'empates': 2, 'derrotas': 16, 'gols_pro': 24, 'gols_contra': 46}.
-- Artilheiro: An Il-bom (April 25), 19.
 
 ### 2018/19
 
@@ -355,10 +355,10 @@ contra a matriz da Wikipédia (2017/18) e as caixas de jogo (2013); o campeão d
 - Jogos: RSSSF.
 - 152 dos 156 jogos ("remaining matches apparently not played due to irrelevance"); a RSSSF diz que o Kigwancha "reportedly finished runners-up although published results suggest they cannot have finished higher than fourth": fica a ordem da tabela (Ryomyong vice, como a lista de campeões).
 - 4 jogo(s) da página sem placar ("-": adiados, não jogados ou jogados depois com a data nova) não entram.
+- o artilheiro da Wikipédia (Rim Chol-min, April 25, 21 gols) fica de fora: fonte única (D-75).
 - tabela da RSSSF: 13 iguais, 0 diferentes.
 - tabela da Wikipédia: 13 iguais, 0 diferentes.
 - campeão (Wikipédia, ogol): 2 iguais, 0 diferentes.
-- Artilheiro: Rim Chol-min (April 25), 21.
 
 ### 2019/20
 
@@ -386,14 +386,15 @@ contra a matriz da Wikipédia (2017/18) e as caixas de jogo (2013); o campeão d
 - Jogos: nenhuma.
 - a RSSSF só tem os três primeiros e dois jogos da 1ª rodada (ficam de fora); a liga passou a ter três fases ("stages"), sem o detalhe conhecido.
 - pódio pela página da temporada (nkor2023): a lista de campeões da RSSSF dá Ryomyong 2º e Kigwancha 3º.
+- o artilheiro da Wikipédia (Pak Kwang-chon, Ryomyong, 22 gols) fica de fora: fonte única (D-75).
 - campeão (Wikipédia, ogol): 2 iguais, 0 diferentes.
-- Artilheiro: Pak Kwang-chon (Ryomyong), 22.
 
 ### 2023/24
 
 - Formato: três fases, 12 clubes (só os quatro primeiros).
 - Jogos: nenhuma.
 - a RSSSF só tem os quatro primeiros e três jogos da 1ª rodada (ficam de fora).
+- o artilheiro fica de fora: a Wikipédia dá o Pak Kwang-chon com "+ 9" e a RSSSF o Kwon Hyok Jun (Amnokgang) e o Pak Kwang Chon (Ryomyong) com 5 gols cada, sem dizer de qual fase (D-75).
 - campeão (Wikipédia, ogol): 2 iguais, 0 diferentes.
 
 ### 2024/25
@@ -401,9 +402,9 @@ contra a matriz da Wikipédia (2017/18) e as caixas de jogo (2013); o campeão d
 - Formato: três fases (só os três primeiros).
 - Jogos: nenhuma.
 - só os três primeiros (Wikipédia); a RSSSF tem 2 jogos e a tabela de abril, sem o campeão.
+- o artilheiro da Wikipédia (Pak Kwang-chon, Ryomyong, sem o número; fonte KCNA que não se abre) fica de fora: fonte única (D-75).
 - campeão: Wikipédia (artigo da temporada: "The April 25 team won the men's premier football league, followed by the Sobaeksu team and the Ryomyong team", fonte KCNA de novembro de 2025) e ogol (edição "2025"); a lista da RSSSF deixa a temporada em branco.
 - campeão (Wikipédia, ogol): 2 iguais, 0 diferentes.
-- Artilheiro: Pak Kwang-chon (Ryomyong).
 
 ### 2025/26
 
