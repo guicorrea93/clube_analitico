@@ -89,7 +89,7 @@ class Jogo:
     publico: int | None = None   # quando a página traz ("att: 18.865", 2005)
 
 
-_CLASSIFICACAO_FINAL = re.compile(r"(?i)final\s+(?:standings|table|placings|classification)|classifica[çc][ãa]o\s+"
+_CLASSIFICACAO_FINAL = re.compile(r"(?i)final\s+(?:division\s+)?(?:standings|table|placings|classification)|classifica[çc][ãa]o\s+"
                                   r"(?:final|geral)|overall\s+(?:table|standings|classification)")
 
 
@@ -714,10 +714,12 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             data2 = f"{ano_data + (1 if mes2 < mes - 4 else 0):04d}-{mes2:02d}-{int(dia2):02d}"
         return True
 
+    linha_de_cima = ""   # a última linha com texto antes desta ("Overall Table", sozinha antes da tabela: CE 1994 e 2004)
     for n, bruta in enumerate(linhas):
         s = bruta.strip()
         if not s:
             continue
+        linha_de_cima, acima = s, linha_de_cima
         if intervalo:
             intervalo_da_linha[n] = intervalo
         if incerta:
@@ -796,6 +798,8 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
         if lt:   # linha de tabela começa com a posição ("1." / "12-"): vale antes de jogo
             if tab is None:
                 tab = Tabela(fase, grupo, "Table", linha=n)
+                # (a linha de cima "Overall Table" / "Final standings" não vira título de fase: marca a tabela; RC5-490)
+                tab.classificacao_final = tab.classificacao_final or bool(_CLASSIFICACAO_FINAL.search(acima))
                 tabelas.append(tab)
             tab.linhas.append(lt)
             ultimo = None

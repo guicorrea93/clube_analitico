@@ -43,7 +43,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1940 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1941 | RSSSF | 7 | 42 (0) | 236 | 7 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1943 | RSSSF | 6 | 30 (0) | 114 | 0 | 2 / 1 | Santa Cruz Esporte e Cultura | RSSSF (classificação geral publicada) |
-| 1944 | RSSSF | 5 | 19 (0) | 110 | 0 | 1 / 2 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1944 | RSSSF | 5 | 19 (0) | 110 | 0 | 1 / 2 | ABC | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1945 | RSSSF | 5 | 19 (0) | 105 | 82 | 0 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1946 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1947 | RSSSF | 7 | 45 (0) | 175 | 0 | 0 / 3 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -69,11 +69,11 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1967 | RSSSF | 6 | 33 (0) | 89 | 0 | 2 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1968 | RSSSF | 6 | 30 (0) | 83 | 0 | 3 / 0 | Alecrim | RSSSF (classificação geral publicada) |
 | 1969 | RSSSF | 7 | 59 (0) | 184 | 0 | 2 / 1 | América-RN | RSSSF (classificação geral publicada) |
-| 1970 | RSSSF | 7 | 55 (0) | 190 | 0 | 2 / 1 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1970 | RSSSF | 7 | 55 (0) | 190 | 0 | 2 / 1 | ABC | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1971 | RSSSF | 8 | 57 (0) | 158 | 0 | 3 / 1 | ABC | RSSSF (classificação geral publicada) |
 | 1972 | RSSSF | 7 | 44 (0) | 113 | 0 | 2 / 1 | ABC | RSSSF (classificação geral publicada) |
 | 1973 | RSSSF | 7 | 33 (0) | 99 | 0 | 2 / 2 | ABC | RSSSF (classificação geral publicada) |
-| 1974 | RSSSF | 8 | 55 (0) | 140 | 0 | 7 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1974 | RSSSF | 8 | 55 (0) | 140 | 0 | 7 / 1 | América-RN | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1975 | RSSSF | 8 | 49 (0) | 148 | 0 | 8 / 0 | América-RN | RSSSF (classificação geral publicada) |
 | 1976 | RSSSF | 10 | 81 (0) | 209 | 0 | 7 / 2 | ABC | RSSSF (classificação geral publicada) |
 | 1977 | RSSSF | 11 | 84 (0) | 217 | 0 | 2 / 1 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -103,12 +103,12 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2001 | RSSSF + ogol | 10 | 95 (95) | 279 | 0 | 0 / 2 | Coríntians-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 10 | 94 (94) | 271 | 0 | 2 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 48 (48) | 150 | 0 | 2 / 2 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 14 | 98 (98) | 304 | 291 | 2 / 1 | Potiguar | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 14 | 98 (98) | 304 | 291 | 2 / 1 | Potiguar | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2005 | RSSSF + ogol | 12 | 74 (74) | 235 | 219 | 3 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 12 | 80 (77) | 215 | 202 | 1 / 0 | Baraúnas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 80 (80) | 219 | 214 | 1 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 12 | 81 (81) | 231 | 0 | 2 / 2 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2009 | RSSSF + ogol | 11 | 89 (89) | 255 | 211 | 3 / 0 | ASSU | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2009 | RSSSF + ogol | 11 | 89 (89) | 255 | 211 | 3 / 0 | ASSU | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2010 | RSSSF + ogol | 10 | 94 (94) | 276 | 0 | 3 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 10 | 94 (94) | 232 | 0 | 3 / 0 | ABC | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 10 | 100 (100) | 239 | 2 | 2 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1056,6 +1056,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 ### 2018
 
 - jogos do ogol: a página da RSSSF tem 46 dos 56 jogos
+- 1 datas corrigidas (datas_corrigidas.csv; ex.: Santa Cruz de Natal x América-RN 2018-03-18 -> 2018-02-09, Futebol Nacional (resumo do Potiguar 2018); o ogol dá 18/03, o dia do América 1-2 Santa Cruz da 2ª fase (RC5-436))
 
 ### 2019
 

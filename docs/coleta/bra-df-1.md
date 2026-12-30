@@ -39,7 +39,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1973 | RSSSF | 10 | 84 (0) | 230 | 230 | 0 / 1 | CEUB | RSSSF (classificação geral publicada) |
 | 1974 | RSSSF | 7 | 31 (0) | 87 | 87 | 0 / 1 | Taguatinga | RSSSF (classificação final publicada: a federação reverteu os pontos do CEUB (débito) e dos jogos do Unidos de Sobradinho (desistiu antes do 2º turno) e deu aos adversários os do Luziânia (abandonou); os jogos ficam com o placar de campo (BRDF1-002)) |
 | 1975 | RSSSF | 8 | 58 (0) | 175 | 168 | 0 / 1 | Sobradinho | RSSSF (classificação geral publicada) |
-| 1976 | RSSSF | 8 | 67 (0) | 173 | 173 | 1 / 0 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1976 | RSSSF | 8 | 67 (0) | 173 | 173 | 1 / 0 | Brasília | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1977 | RSSSF | 6 | 36 (0) | 92 | 92 | 1 / 0 | Brasília | RSSSF (classificação geral publicada) |
 | 1978 | RSSSF | 7 | 48 (0) | 106 | 106 | 3 / 0 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1979 | RSSSF | 6 | 47 (0) | 113 | 112 | 3 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -50,7 +50,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1984 | RSSSF | 8 | 123 (0) | 258 | 0 | 9 / 0 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1986 | RSSSF | 8 | 69 (0) | 162 | 0 | 0 / 2 | Sobradinho | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1987 | RSSSF | 8 | 92 (0) | 173 | 0 | 2 / 3 | Brasília | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1987 | RSSSF | 8 | 92 (0) | 173 | 0 | 2 / 3 | Brasília | RSSSF (classificação geral publicada) |
 | 1988 | RSSSF | 8 | 115 (0) | 215 | 0 | 0 / 2 | Tiradentes-DF | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 | RSSSF | 8 | 102 (0) | 202 | 0 | 2 / 6 | Taguatinga | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -58,7 +58,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1992 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1993 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1994 | RSSSF | 10 | 94 (0) | 205 | 0 | 3 / 0 | Gama | RSSSF (classificação geral publicada) |
-| 1995 | RSSSF | 10 | 108 (0) | 225 | 0 | 2 / 1 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1995 | RSSSF | 10 | 108 (0) | 225 | 0 | 2 / 1 | Gama | RSSSF (classificação geral publicada) |
 | 1996 | RSSSF | 14 | 134 (0) | 352 | 0 | 3 / 1 | Guará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 10 | 96 (0) | 273 | 0 | 1 / 0 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 10 | 102 (0) | 243 | 0 | 0 / 4 | Gama | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

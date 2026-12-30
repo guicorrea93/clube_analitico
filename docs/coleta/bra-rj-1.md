@@ -54,7 +54,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 1932 | RSSSF + ogol | 12 | 133 (132) | 568 | 0 | 0 / 1 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1933 AMEA | RSSSF + ogol | 13 | 97 (90) | 442 | 0 | 0 / 1 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1933 LCF | RSSSF + ogol | 6 | 30 (30) | 113 | 0 | 0 / 1 | Bangu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1934 AMEA | RSSSF + ogol | 10 | 39 (41) | 179 | 0 | 0 / 2 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1934 AMEA | RSSSF + ogol | 10 | 39 (41) | 179 | 0 | 0 / 2 | Botafogo | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1934 LCF | ogol | 7 | 42 (42) | 169 | 0 | 0 / 0 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1935 FMD | RSSSF + ogol | 9 | 91 (84) | 405 | 0 | 0 / 1 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1935 LCF | RSSSF + ogol | 6 | 45 (45) | 219 | 0 | 0 / 1 | América-RJ | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -108,9 +108,9 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 1980 | Futebol Nacional + ogol | 18 | 159 (138) | 347 | 16 | 0 / 0 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1981 | RSSSF + ogol | 12 | 201 (200) | 490 | 0 | 2 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1982 | RSSSF + ogol | 12 | 136 (136) | 360 | 0 | 3 / 0 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1983 | RSSSF + ogol | 12 | 137 (136) | 294 | 0 | 2 / 2 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1983 | RSSSF + ogol | 12 | 137 (136) | 294 | 0 | 2 / 2 | Fluminense | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1984 | RSSSF + ogol | 12 | 135 (135) | 275 | 0 | 2 / 0 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1985 | RSSSF + ogol | 12 | 136 (136) | 275 | 0 | 2 / 2 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1985 | RSSSF + ogol | 12 | 136 (136) | 275 | 0 | 2 / 2 | Fluminense | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1986 | RSSSF + ogol | 12 | 135 (135) | 274 | 0 | 1 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1987 | RSSSF + ogol | 14 | 191 (191) | 368 | 0 | 3 / 2 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1988 | RSSSF + ogol | 12 | 140 (140) | 297 | 0 | 2 / 1 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -121,23 +121,23 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 1993 | RSSSF + ogol | 24 | 266 (135) | 557 | 1 | 3 / 1 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1994 | RSSSF + ogol | 12 | 79 (79) | 179 | 0 | 3 / 0 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1995 | RSSSF + ogol | 17 | 170 (169) | 447 | 5 | 6 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1996 | RSSSF + ogol | 12 | 132 (132) | 344 | 0 | 2 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1996 | RSSSF + ogol | 12 | 132 (132) | 344 | 0 | 2 / 0 | Flamengo | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1997 | RSSSF + ogol | 12 | 112 (112) | 288 | 1 | 2 / 2 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1998 | RSSSF + ogol | 12 | 85 (56) | 219 | 0 | 0 / 3 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1998 | RSSSF + ogol | 12 | 85 (56) | 219 | 0 | 0 / 3 | Vasco | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1999 | RSSSF + ogol | 13 | 112 (92) | 290 | 3 | 2 / 2 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 14 | 153 (113) | 454 | 3 | 4 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 16 | 131 (101) | 397 | 0 | 4 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 12 | 148 (146) | 468 | 0 | 4 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 12 | 148 (146) | 468 | 0 | 4 / 1 | Fluminense | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2003 | RSSSF + ogol | 12 | 72 (72) | 193 | 166 | 0 / 2 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 12 | 74 (74) | 206 | 41 | 5 / 1 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 12 | 75 (74) | 219 | 19 | 4 / 1 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 12 | 74 (74) | 248 | 0 | 3 / 2 | Botafogo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 12 | 76 (76) | 266 | 0 | 4 / 2 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 12 | 74 (74) | 248 | 0 | 3 / 2 | Botafogo | RSSSF (classificação geral publicada) |
+| 2007 | RSSSF + ogol | 12 | 76 (76) | 266 | 0 | 4 / 2 | Flamengo | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2008 | RSSSF + ogol | 16 | 128 (128) | 421 | 0 | 5 / 0 | Flamengo | RSSSF (classificação geral publicada) |
 | 2009 | RSSSF + ogol | 16 | 128 (128) | 393 | 0 | 4 / 1 | Flamengo | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 16 | 132 (132) | 403 | 399 | 1 / 5 | Botafogo | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 16 | 126 (132) | 367 | 358 | 2 / 3 | Flamengo | RSSSF (classificação geral publicada) |
-| 2012 | RSSSF + ogol | 16 | 128 (134) | 369 | 361 | 3 / 3 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2012 | RSSSF + ogol | 16 | 128 (134) | 369 | 361 | 3 / 3 | Fluminense | RSSSF (classificação geral publicada) |
 | 2013 | RSSSF + ogol | 16 | 126 (126) | 323 | 0 | 4 / 1 | Botafogo | RSSSF (classificação geral publicada) |
 | 2014 | RSSSF + ogol | 16 | 126 (126) | 340 | 340 | 2 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 16 | 128 (128) | 324 | 318 | 4 / 0 | Vasco | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -147,7 +147,7 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 | 2019 | RSSSF + ogol | 16 | 103 (103) | 231 | 214 | 6 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2020 | RSSSF + ogol | 16 | 107 (107) | 253 | 198 | 0 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2021 | RSSSF + ogol | 17 | 108 (108) | 283 | 0 | 3 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2022 | RSSSF + ogol | 12 | 78 (78) | 189 | 0 | 2 / 2 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2022 | RSSSF + ogol | 12 | 78 (78) | 189 | 0 | 2 / 2 | Fluminense | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2023 | RSSSF + ogol | 12 | 78 (78) | 198 | 197 | 7 / 0 | Fluminense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2024 | RSSSF + ogol | 12 | 78 (78) | 200 | 0 | 1 / 1 | Flamengo | RSSSF (classificação geral publicada) |
 | 2025 | ogol | 12 | 78 (78) | 170 | 0 | 0 / 0 | Flamengo | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

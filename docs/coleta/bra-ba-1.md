@@ -79,8 +79,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1963 | RSSSF | 9 | 37 (0) | 83 | 5 | 0 / 0 | Fluminense-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1964 | RSSSF | 9 | 67 (0) | 196 | 0 | 0 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1965 | RSSSF | 9 | 67 (0) | 177 | 0 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1966 | RSSSF | 11 | 76 (0) | 231 | 0 | 3 / 0 | Leônico-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1967 | RSSSF | 14 | 187 (0) | 445 | 0 | 2 / 2 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1966 | RSSSF | 11 | 76 (0) | 231 | 0 | 3 / 0 | Leônico-BA | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1967 | RSSSF | 14 | 187 (0) | 445 | 0 | 2 / 2 | Bahia | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1968 | RSSSF | 14 | 138 (0) | 315 | 0 | 4 / 2 | Galícia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1969 | RSSSF | 16 | 202 (0) | 533 | 45 | 0 / 0 | Fluminense-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1970 | RSSSF | 16 | 129 (0) | 305 | 30 | 0 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -119,14 +119,14 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2003 | RSSSF + ogol | 13 | 58 (58) | 163 | 61 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2004 | RSSSF + ogol | 13 | 58 (58) | 153 | 52 | 2 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 13 | 68 (68) | 186 | 0 | 2 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2006 | RSSSF + ogol | 12 | 162 (162) | 515 | 0 | 1 / 5 | Colo Colo-BA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2006 | RSSSF + ogol | 12 | 162 (162) | 515 | 0 | 1 / 5 | Colo Colo-BA | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2007 | RSSSF + ogol | 12 | 144 (144) | 460 | 0 | 1 / 2 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2008 | RSSSF + ogol | 12 | 144 (144) | 428 | 0 | 3 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 12 | 138 (138) | 392 | 284 | 1 / 0 | Vitória | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 12 | 114 (114) | 319 | 282 | 4 / 1 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2011 | RSSSF + ogol | 12 | 114 (114) | 316 | 7 | 6 / 0 | Bahia de Feira | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2011 | RSSSF + ogol | 12 | 114 (114) | 316 | 7 | 6 / 0 | Bahia de Feira | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2012 | RSSSF + ogol | 12 | 140 (140) | 405 | 313 | 1 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 12 | 76 (76) | 188 | 119 | 4 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 12 | 76 (76) | 188 | 119 | 4 / 0 | Vitória | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2014 | RSSSF + ogol | 12 | 76 (76) | 231 | 231 | 3 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 12 | 56 (56) | 126 | 126 | 6 / 0 | Bahia | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 12 | 56 (56) | 136 | 95 | 1 / 0 | Vitória | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

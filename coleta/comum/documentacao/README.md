@@ -15,7 +15,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Mineiro | 113 (1915–2026) | 11516 | 24335 | 0 | 96 | 165 / 121 | sim (113 edições, 11516 jogos) | 4 | [bra-mg-1](bra-mg-1.md) |
 | Campeonato Gaúcho | 107 (1918–2026) | 12887 | 4187 | 0 | 119 | 184 / 127 | sim (107 edições, 12887 jogos) | 5 | [bra-rs-1](bra-rs-1.md) |
 | Campeonato Paranaense | 113 (1915–2026) | 14570 | 2496 | 0 | 144 | 194 / 191 | sim (113 edições, 14570 jogos) | 7 | [bra-pr-1](bra-pr-1.md) |
-| Campeonato Cearense | 112 (1915–2026) | 8603 | 2939 | 0 | 57 | 171 / 86 | sim (112 edições, 8603 jogos) | 6 | [bra-ce-1](bra-ce-1.md) |
+| Campeonato Cearense | 112 (1915–2026) | 8603 | 2939 | 0 | 57 | 171 / 85 | sim (112 edições, 8603 jogos) | 6 | [bra-ce-1](bra-ce-1.md) |
 | Campeonato Goiano | 83 (1944–2026) | 8759 | 2965 | 0 | 63 | 143 / 88 | sim (83 edições, 8759 jogos) | 5 | [bra-go-1](bra-go-1.md) |
 | Campeonato Catarinense | 102 (1924–2026) | 10376 | 4194 | 0 | 125 | 102 / 70 | sim (102 edições, 10376 jogos) | 6 | [bra-sc-1](bra-sc-1.md) |
 | Campeonato Baiano | 122 (1905–2026) | 8638 | 3170 | 0 | 82 | 233 / 92 | sim (122 edições, 8635 jogos) | 6 | [bra-ba-1](bra-ba-1.md) |

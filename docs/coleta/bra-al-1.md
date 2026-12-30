@@ -83,8 +83,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1983 | RSSSF | 9 | 127 (0) | 331 | 0 | 3 / 4 | CRB | RSSSF (classificação geral publicada) |
 | 1984 | RSSSF | 8 | 33 (0) | 66 | 0 | 1 / 1 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1985 | RSSSF | 8 | 15 (0) | 27 | 0 | 0 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1986 | RSSSF | 8 | 74 (0) | 153 | 0 | 4 / 4 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1987 | RSSSF | 10 | 148 (0) | 317 | 0 | 3 / 3 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1986 | RSSSF | 8 | 74 (0) | 153 | 0 | 4 / 4 | CRB | RSSSF (classificação final publicada, do 3º para baixo) |
+| 1987 | RSSSF | 10 | 148 (0) | 317 | 0 | 3 / 3 | CRB | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1988 | RSSSF | 10 | 206 (0) | 433 | 0 | 0 / 5 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1989 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1990 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
@@ -94,17 +94,17 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1994 |  | 0 | 0 (0) | 0 | 0 | 0 / 0 | ? | - |
 | 1995 | RSSSF + ogol | 10 | 202 (202) | 543 | 0 | 5 / 0 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF + ogol | 12 | 146 (146) | 376 | 0 | 5 / 5 | CSA | RSSSF (classificação geral publicada) |
-| 1997 | RSSSF + ogol | 10 | 118 (117) | 340 | 0 | 2 / 8 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF + ogol | 10 | 118 (117) | 340 | 0 | 2 / 8 | CSA | RSSSF (classificação final publicada, do 3º para baixo) |
 | 1998 | RSSSF + ogol | 12 | 146 (146) | 467 | 0 | 3 / 0 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF + ogol | 12 | 140 (139) | 344 | 0 | 1 / 1 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF + ogol | 9 | 87 (87) | 221 | 0 | 2 / 0 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 8 | 72 (71) | 173 | 0 | 1 / 1 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 8 | 99 (95) | 267 | 0 | 1 / 2 | CRB | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 8 | 62 (62) | 177 | 177 | 1 / 1 | ASA | RSSSF (classificação geral publicada) |
-| 2004 | RSSSF + ogol | 8 | 74 (72) | 221 | 24 | 1 / 2 | Corinthians-AL | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 8 | 74 (72) | 221 | 24 | 1 / 2 | Corinthians-AL | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2005 | RSSSF + ogol | 9 | 128 (128) | 388 | 272 | 0 / 0 | ASA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 10 | 162 (162) | 444 | 403 | 0 / 1 | Coruripe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2007 | RSSSF + ogol | 10 | 120 (120) | 342 | 336 | 2 / 1 | Coruripe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2007 | RSSSF + ogol | 10 | 120 (120) | 342 | 336 | 2 / 1 | Coruripe | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2008 | RSSSF + ogol | 9 | 85 (79) | 272 | 250 | 2 / 4 | CSA | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2009 | RSSSF + ogol | 10 | 102 (102) | 295 | 224 | 5 / 0 | ASA | RSSSF (classificação geral publicada) |
 | 2010 | RSSSF + ogol | 10 | 98 (98) | 303 | 0 | 2 / 0 | Murici | RSSSF (classificação geral publicada) |

@@ -103,11 +103,11 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 1996 | RSSSF | 9 | 124 (0) | 322 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 12 | 112 (0) | 295 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 12 | 137 (0) | 408 | 0 | 0 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1999 | RSSSF + ogol | 10 | 133 (133) | 343 | 0 | 3 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1999 | RSSSF + ogol | 10 | 133 (133) | 343 | 0 | 3 / 2 | Sport | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2000 | RSSSF + ogol | 10 | 121 (121) | 363 | 0 | 5 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2001 | RSSSF + ogol | 10 | 135 (124) | 377 | 0 | 3 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2002 | RSSSF + ogol | 10 | 92 (92) | 254 | 0 | 3 / 0 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2003 | RSSSF + ogol | 10 | 111 (111) | 363 | 10 | 2 / 2 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2002 | RSSSF + ogol | 10 | 92 (92) | 254 | 0 | 3 / 0 | Náutico | RSSSF (classificação final publicada, do 3º para baixo) |
+| 2003 | RSSSF + ogol | 10 | 111 (111) | 363 | 10 | 2 / 2 | Sport | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2004 | RSSSF + ogol | 10 | 92 (92) | 268 | 255 | 3 / 1 | Náutico | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 10 | 90 (90) | 277 | 0 | 3 / 0 | Santa Cruz | RSSSF (classificação geral publicada) |
 | 2006 | RSSSF + ogol | 10 | 92 (92) | 255 | 0 | 3 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -117,7 +117,7 @@ nome (cadastro comum `data/coleta/comum/clubes_ogol.json`).
 | 2010 | RSSSF + ogol | 12 | 144 (144) | 409 | 284 | 3 / 0 | Sport | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 12 | 144 (144) | 378 | 0 | 2 / 0 | Santa Cruz | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 12 | 138 (138) | 357 | 0 | 1 / 1 | Santa Cruz | RSSSF (classificação geral publicada) |
-| 2013 | RSSSF + ogol | 12 | 138 (138) | 380 | 242 | 2 / 6 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 12 | 138 (138) | 380 | 242 | 2 / 6 | Santa Cruz | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2014 | RSSSF + ogol | 12 | 140 (110) | 311 | 309 | 3 / 0 | Sport | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 12 | 124 (124) | 292 | 292 | 5 / 0 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 12 | 92 (92) | 187 | 0 | 1 / 3 | Santa Cruz | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |

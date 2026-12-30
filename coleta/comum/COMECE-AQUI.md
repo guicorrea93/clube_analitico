@@ -9,8 +9,8 @@ Para o agente de coleta Brasil (agente 2) que for continuar este trabalho. Leia 
 
 Este arquivo diz o que já foi feito, como foi feito e de onde continuar.
 
-Última atualização: 30/12/2026 (parecer de 30/12: parte 1, D-268 a D-270 e os médios da recarga; seção 6,
-"Parecer de 30/12, parte 1"). Antes: 30/12/2026 (parte 3 do 2º parecer de 29/12, os baixos). Antes: 30/12/2026 (parte 2, os médios). Antes: 30/12/2026 (parte 1, D-263 e os altos). Antes: 29/12/2026 (parte C: código e cadastro comuns, RC5-380, BRAMG1-009 e BRC-001; seção 6, "Parte C"). Antes: 29/12/2026 (parte B: o parecer de 29/12 e o resto do recado de 26/12; seção 6, "Parte B"). Antes:
+Última atualização: 30/12/2026 (parecer de 30/12: parte 2, a classificação final da página; seção 6, "Parecer de
+30/12, parte 2"). Antes: 30/12/2026 (parecer de 30/12, parte 1). Antes: 30/12/2026 (parte 3 do 2º parecer de 29/12, os baixos). Antes: 30/12/2026 (parte 2, os médios). Antes: 30/12/2026 (parte 1, D-263 e os altos). Antes: 29/12/2026 (parte C: código e cadastro comuns, RC5-380, BRAMG1-009 e BRC-001; seção 6, "Parte C"). Antes: 29/12/2026 (parte B: o parecer de 29/12 e o resto do recado de 26/12; seção 6, "Parte B"). Antes:
 29/12/2026 (parte A do resto do recado de 26/12: datas, D-245, D-246; e RC5-360 e 367 do parecer de 29/12;
 seção 6, "Datas do recado de 26/12"). Antes: 29/12/2026 (recado da revisão de 26/12, 2º, D-254: RC5-269, 270, 273 e 241; seção 6, "Consertos que estão no
 ar"). Antes: 26/12/2026 (médios e baixos da revisão de 23/12, lote 4: AC, ES, TO e AP, com as D-179, D-190, D-191,
@@ -1420,6 +1420,13 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
 - **Rebaixados por decisão:** `REBAIXADOS_DECISAO` no pacote do SC (2015, D-269). TO 2003: tabela da página (D-270).
 - **Falta:** RC5-490 (a tabela final da página: campeão e vice no topo, a ordem da página do 3º para baixo), RC5-482 a
   484, 479, 436 (o FN tem o RN 2018) e os baixos (RC5-478, 481, 485, 486, 491, 492, 429, 432).
+
+**Parecer de 30/12, parte 2 (30/12)**
+- **Classificação final da página (RC5-490):** vale do 3º para baixo (campeão, co-campeões e vice em cima) com metade dos
+  clubes ou mais; `rsssf.Tabela.classificacao_final` também pela linha de cima ("Overall Table" sozinha).
+- **Rebaixados da página:** `REBAIXADOS_PAGINA` no pacote do MS (2003).
+- **Não feitos:** BA 1949, MG 1989, RS 1989, SE 1947, 1954 e 1989 (a tabela da página se parte na leitura).
+- **Falta (parte 3):** os baixos (RC5-478, 481, 485, 486, 491, 492, 429, 432).
 
 ## 7. Decisões do Guilherme já tomadas
 

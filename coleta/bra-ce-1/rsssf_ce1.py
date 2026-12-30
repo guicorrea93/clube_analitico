@@ -265,6 +265,10 @@ _POR_PAGINA: list[tuple[str, list]] = [
                      "pênaltis numa linha depois do jogo"),
                     (r"^([ \t]*Itapipoca 3-1 América-R)[ \t]*\n[ \t]*\* nos penaltis, Amé-R 5-3[ \t]*$", r"\1  [América-R 5-3 on pen]",
                      "pênaltis numa linha depois do jogo")]),
+    # 1994: a "Overall Table" dá ao Icasa 29 jogos com 9 V, 10 E e 11 D (são 30; os 28 pontos fecham com 30): o leitor recusava a
+    # linha e a tabela se partia em duas, sem o Icasa (RC5-490: a página dá Guarany 3º e Fortaleza 4º)
+    ("ce1994.htm", [(r"(?m)^([ \t]*7\.Icasa[ \t]+)29([ \t]+9[ \t]+10[ \t]+11[ \t]+23-31[ \t]+28)", r"\g<1>30\2",
+                     "jogos do Icasa na tabela geral (29 com 30 jogos)")]),
 ]
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)

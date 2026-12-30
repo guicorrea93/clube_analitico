@@ -4320,3 +4320,25 @@ D-268. Novos nesta parte: PE 1997 (Santa Cruz 3º, 33 pontos na última fase de 
 **partida_id que mudam de jogo (contra f0a64d701):** SC 2022 (2: as semifinais). Teste de carga: OK nas 27.
 
 **Agente 1:** am, ba, ma, mg, pa, rn, rs, sc e se ainda esperam a reconferência desta parte.
+
+## Parecer da revisão de 30/12 (Brasil): parte 2, a classificação final da página e os médios — 30/12/2026
+
+Nenhum campeão ou vice muda nesta parte.
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-490 (D-263 item 4, D-74) | feito | a classificação final que a página publica vale do 3º para baixo também quando o 2º dela não é o vice do pacote ou quando faltam clubes nela (com metade dos clubes ou mais): campeão, co-campeões e vice em cima, os que ela não traz depois, na ordem calculada (fonte "RSSSF (classificação final publicada, do 3º para baixo)"). O leitor comum marca também a tabela que vem logo depois de uma linha "Overall Table" / "Final standings" sozinha, e "Final division standings". Vale em 127 edições. Da lista da revisão: CE 1994 Guarany 3º, RO 1975 Cruzeiro 3º, PI 1961 Comercial 3º, GO 1959, MA 1986, MG 1952, PA 2008, AL 2007, AM 2006 e RJ 2012 como a página; CE 2004 Limoeiro 3º |
+| RC5-490 (BA 1949, MG 1989, RS 1989, SE 1947, SE 1954) | não feito | a tabela final da página se parte na leitura (os pontos na frente, colunas a mais, linhas que não fecham): fica a ordem calculada; é a leitura de cada página, para a próxima parte |
+| RC5-014 (CE 1994) | feito | a "Overall Table" dá ao Icasa 29 jogos com 9 V, 10 E e 11 D (são 30): corrigido na página, a tabela não se parte mais; Guarany 3º, Fortaleza 4º |
+| BRPI1-018 (PI 1961), RC5-439 (RO 1975) | feito | pela "Final Standings" da página: Comercial 3º; Cruzeiro 3º |
+| RC5-484 (MS 2003) | feito | a classificação final da página (Mundo Novo 9º) e os 4 rebaixados dela, com o Paranaibense (`REBAIXADOS_PAGINA` no pacote do MS, com a nota) |
+| RC5-479 (PB 1996) | feito | o W.O. Conceição x Guarabira de 05/05 ("FA awarded a WO victory to Conceição") conta: Conceição 6º, 24 jogos, 40 pontos, como a página |
+| RC5-482 (SE 1953) | feito | pela "Final division standings" da página: Sergipe 3º, Confiança 4º (o ADM, 4 jogos, sai do 4º) |
+| RC5-482 (SE 1954), RC5-483 (SE 1989) | não feito | a tabela final da página sai vazia (1954) ou partida (1989: colunas de bônus) na leitura; o SE 1989 também precisa separar as finais do 2º turno |
+| RC5-436 (RN 2018) | feito | o Santa Cruz 3-0 América da 1ª fase em 09/02/2018, pelo Futebol Nacional (`datas_corrigidas.csv`; o ogol dava 18/03, o dia do 1-2 da 2ª fase) |
+
+**Terceiros que mudam por esta parte (a tabela final da página):** AC 1996 Independência -> Vasco da Gama-AC; AL 1987 ASA -> CSA; AL 1997 ASA -> Miguelense; AL 2007 CRB -> ASA; AM 1996 Rio Negro-AM -> São Raimundo; AM 2006 Rio Negro-AM -> Nacional-AM; BA 2006 Bahia -> Fluminense-BA; CE 1994 Fortaleza -> Guarany; CE 2004 Atlético Cearense -> Limoeiro; GO 1959 Campineira -> Goiás; GO 1996 Anápolis -> Vila Nova-GO; GO 1997 Jataiense -> Bom Jesus EC; GO 2000 Anápolis -> Goianésia; GO 2004 Goiás -> Jataiense; GO 2007 Vila Nova-GO -> Canedense; MA 1986 Tupan -> Imperatriz; MA 2002 Moto Club -> Maranhão; MG 1952 Villa Nova-MG -> Siderúrgica; MG 1954 América-MG -> Siderúrgica; MG 1987 Tupi -> Uberlândia; MS 1980 EC Aquidauana -> Corumbaense; MS 2009 Itaporã -> Aquidauanense; PA 2008 Castanhal -> Paysandu; PA 2010 Remo -> Cametá; PE 2003 Náutico -> AGA; PI 1961 Auto Esporte-PI -> Comercial-PI; PR 1938 Rio Branco-PR -> Coritiba; PR 1941 Jacarezinho -> Athletico-PR; PR 1992 Paraná -> Coritiba; RJ 1996 Botafogo -> Fluminense; RJ 2002 Bangu -> Vasco; RJ 2006 Americano-RJ -> América-RJ; RJ 2007 Madureira -> Vasco; RJ 2022 Botafogo -> Vasco; RN 1974 Força e Luz-RN -> Potiguar; RO 1975 Ypiranga-RO -> Cruzeiro-RO; RO 1992 Vilhena -> União Cacoalense; RS 1988 Pelotas -> Inter de Santa Maria; RS 1990 Internacional -> Guarany-RS; SC 1973 Figueirense -> Blumenau; SC 1997 Chapecoense -> Joinville; SE 1953 Confiança -> Sergipe; SE 1987 Confiança -> Sergipe; SE 2004 Riachuelo-SE -> Itabaiana.
+
+**partida_id que mudam de jogo (contra 627db01fc):** RN 2018 (8: a data do jogo de 09/02). Teste de carga: OK nas 27.
+
+**Agente 1:** as ligas mudam pela tabela final da página (127 edições); esperam a reconferência desta parte.

@@ -133,6 +133,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1993: edição sem jogos em nenhuma fonte; campeão e vice pelas listas da RSSSF e da Wikipédia; sem jogos: a página da RSSSF só traz a classificação final (Comercial 1º, Operário 2º)
 - 1996: 2ª fase: os jogos do Ubiratan foram cancelados (o clube abandonou o torneio depois do jogo contra o Comercial de 02/06, interrompido por invasão de campo) e ficam de fora
 - 1998: jogos do Futebol Nacional (D-60): a página da RSSSF tem menos de 90% dos jogos dele
+- 2003: rebaixados: Moreninhas, Ivinhema, Maracaju e Paranaibense (a classificação final da página; "Ivinhema and Paranibense forfeited and were relegated"; RC5-484)
 - 2020: jogos do Futebol Nacional (D-60): a página da RSSSF tem menos de 90% dos jogos dele
 - 2023: jogos do Futebol Nacional (D-60): a página da RSSSF tem menos de 90% dos jogos dele
 - 2025: jogos do Futebol Nacional: a RSSSF Brasil não tem a página (o site estava fora do ar em 22/12/2026)
@@ -157,7 +158,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 41 no total; quem mais teve: União-MS (4), Novoperário (3), Maracaju (2), Pantanal (2), Aquidauanense (2), Misto (2), Corumbaense (2), Operário de Dourados (2).
+**Rebaixamentos:** 42 no total; quem mais teve: União-MS (4), Novoperário (3), Maracaju (2), Pantanal (2), Aquidauanense (2), Misto (2), Corumbaense (2), Operário de Dourados (2).
 
 **Punições em pontos:**
 

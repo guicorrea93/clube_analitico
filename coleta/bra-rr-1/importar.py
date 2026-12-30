@@ -1238,6 +1238,17 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
                 (not vice or topo[1:] == [vice] or co):
             ordem = list(linhas) + [c for c in ordem if c not in linhas]
             fonte = "RSSSF (classificação geral publicada)"
+    # a classificação final que a página publica vale do 3º para baixo também quando o 2º dela não é o vice do pacote (o
+    # vice da final) ou quando faltam clubes nela (D-263 item 4 e D-74; RC5-490: CE 1994 "Overall Table", RO 1975, PI 1961);
+    # campeão, co-campeões e vice ficam em cima, e os clubes que ela não traz vão depois, na ordem calculada
+    if fonte.startswith("calculada"):
+        finais = [(tb, linhas) for tb, linhas, _ in tabs
+                  if getattr(tb, "classificacao_final", False) and len(linhas) >= 0.5 * len(camp)]
+        if finais:
+            tb, linhas = finais[-1]
+            topo_c = [c for c in ordem if c == campeao or c in co or c == vice]
+            ordem = topo_c + [c for c in linhas if c not in topo_c] + [c for c in ordem if c not in topo_c and c not in linhas]
+            fonte = "RSSSF (classificação final publicada, do 3º para baixo)"
     # clube com os jogos anulados pela federação depois do campeonato: vai para o fim da classificação (NO_FIM)
     fim = [c for c in ordem if nome(c) in NO_FIM.get(str(ano), {})]
     if fim:

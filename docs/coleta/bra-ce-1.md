@@ -100,7 +100,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1991 | RSSSF | 10 | 211 (0) | 406 | 0 | 7 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1992 | RSSSF | 10 | 112 (0) | 279 | 0 | 11 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1993 | RSSSF | 10 | 132 (0) | 365 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1994 | RSSSF + ogol | 11 | 168 (168) | 405 | 0 | 2 / 6 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1994 | RSSSF + ogol | 11 | 168 (168) | 405 | 0 | 2 / 5 | Ferroviário-CE | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF | 12 | 193 (0) | 496 | 0 | 0 / 0 | Ferroviário-CE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 16 | 189 (0) | 560 | 0 | 0 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1997 | RSSSF | 16 | 266 (0) | 785 | 0 | 0 / 4 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -110,7 +110,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2001 | RSSSF + ogol | 10 | 102 (102) | 317 | 0 | 1 / 2 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 10 | 151 (151) | 490 | 476 | 1 / 5 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 96 (95) | 300 | 7 | 2 / 1 | Fortaleza | RSSSF (classificação geral publicada) |
-| 2004 | RSSSF + ogol | 10 | 102 (102) | 312 | 304 | 2 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 10 | 102 (102) | 312 | 304 | 2 / 1 | Fortaleza | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2005 | RSSSF + ogol | 10 | 102 (102) | 303 | 298 | 3 / 0 | Fortaleza | RSSSF (classificação geral publicada) |
 | 2006 | RSSSF + ogol | 10 | 96 (96) | 313 | 0 | 1 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 10 | 96 (96) | 324 | 0 | 1 / 1 | Fortaleza | RSSSF (classificação geral publicada) |
@@ -119,7 +119,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2010 | RSSSF + ogol | 12 | 142 (142) | 432 | 0 | 0 / 3 | Fortaleza | RSSSF (classificação geral publicada) |
 | 2011 | RSSSF + ogol | 12 | 140 (140) | 456 | 0 | 1 / 3 | Ceará | RSSSF (classificação geral publicada) |
 | 2012 | RSSSF + ogol | 12 | 138 (140) | 407 | 0 | 0 / 1 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2013 | RSSSF + ogol | 11 | 134 (134) | 358 | 151 | 1 / 2 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2013 | RSSSF + ogol | 11 | 134 (134) | 358 | 151 | 1 / 2 | Ceará | RSSSF (classificação final publicada, do 3º para baixo) |
 | 2014 | RSSSF + ogol | 11 | 108 (108) | 319 | 319 | 2 / 0 | Ceará | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2015 | RSSSF + ogol | 10 | 76 (76) | 222 | 222 | 7 / 1 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2016 | RSSSF + ogol | 10 | 76 (76) | 186 | 185 | 5 / 0 | Fortaleza | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -1208,6 +1208,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase final / -: Guarany tabela [34, 15, 12, 7, 48, 28] jogos [34, 14, 13, 7, 47, 28] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Fortaleza tabela [30, 14, 10, 6, 57, 33] jogos [29, 14, 10, 5, 57, 28] — a tabela conta 30 jogos e as fontes trazem 29
 - tabela publicada x jogos — Fase final / -: Itapipoca tabela [33, 12, 13, 8, 45, 34] jogos [34, 13, 12, 9, 46, 39] — a tabela conta 33 jogos e as fontes trazem 34
+- tabela publicada x jogos — Fase final / -: Icasa tabela [30, 9, 10, 11, 23, 31] jogos [30, 8, 11, 11, 22, 31] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Quixadá tabela [29, 9, 8, 12, 30, 31] jogos [29, 8, 9, 12, 29, 31] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Guarani de Juazeiro tabela [20, 5, 4, 11, 16, 24] jogos [20, 5, 9, 6, 16, 19] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Calouros do Ar tabela [29, 4, 5, 20, 12, 74] jogos [29, 3, 6, 20, 11, 74] — há jogo do clube sem conferência no ogol

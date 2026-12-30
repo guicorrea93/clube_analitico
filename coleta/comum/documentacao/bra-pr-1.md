@@ -255,8 +255,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1987: Athletico-PR 1
 - 1990: Coritiba 2
 - 1990: Grêmio Maringá 1
-- 1992: Athletico-PR 1
 - 1992: Coritiba 1
+- 1992: Athletico-PR 1
 - 1992: Pato Branco -5
 - 1993: Paraná 1
 - 1993: Matsubara 1
