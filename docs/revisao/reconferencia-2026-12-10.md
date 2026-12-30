@@ -761,3 +761,12 @@ Abertos por dono: inventario 193, coleta-europa 141, coleta-asia 114, banco-pain
 
 `achados.csv` em 30/12 (12): 3805 achados, 495 abertos (55 altos, 166 médios, 274 baixos), 2782 corrigidos, 526 `nao-e-erro`, 2 `sem-prova`.
 Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-brasil 68, inventario 39, coleta-sulamerica 34, coleta-africa 20, coleta-concacaf 6, coleta-oceania 1.
+
+## 44. Oceania: nzl-1 2021 (11475f125, RC5-545), 30/12/2026
+
+- RC5-545 corrigido (D-304): a edição 2021 da nzl-1 só com a fase regional (Northern 112, Central 90, Southern 28 jogos), sem
+  campeão, com a nota; as 30 linhas das tabelas fecham com os jogos; os 4 clubes novos com o nome da nzl-2 e da nzl-copa; nenhum
+  jogo em dois pacotes; só entraram linhas. **Oceania sem abertos de novo.** Recarga da nzl-1 liberada (recado ao agente 1, 12º).
+
+`achados.csv` em 30/12 (13): 3805 achados, 494 abertos (55 altos, 166 médios, 273 baixos), 2783 corrigidos, 526 `nao-e-erro`, 2 `sem-prova`.
+Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-brasil 68, inventario 39, coleta-sulamerica 34, coleta-africa 20, coleta-concacaf 6.
