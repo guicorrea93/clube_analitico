@@ -1341,3 +1341,36 @@ A checagem nova foi testada com um "NaN" posto de propósito numa tela, e acusou
 - **Teste:** testar_telas com 590 telas, 0 erro:
   - todas as abas das 10, mais as da sam-1 2017;
   - duas telas de cada uma das outras 198.
+
+## Agente 1 (30/12/2026): Oceania pelo e3b124fb2 (4º recado) e América do Sul pelo 95cd0159e (3º recado)
+
+**Oceania, pelo e3b124fb2** (o mesmo commit do main nos 18 pacotes): nzl-1, nzl-2, nzl-copa, asa-1, asa-2, fij-1,
+fij-2, fij-copa, cok-1, tah-1, tah-2, ncl-1, ncl-copa, van-1, van-2, sam-1, sol-1 e png-1.
+- Todas "-> OK".
+- Na nzl-2 e na nzl-copa saíram os cadastros antigos (Papanui Suburbs, North Beach...), juntados no Papanui Redwood e no
+  Parklands United (NZL2-009). A van-1 tem 3 clubes novos e 3 apagados.
+- No painel mudaram nzl-1, nzl-2, nzl-copa e fij-copa. As notas "data incerta" ficam no banco: o painel não mostra a
+  observação de jogo com data.
+- Nenhum campeão, vice ou 3º mudou.
+
+**América do Sul, pelo 95cd0159e** (o mesmo commit do main nos 24 pacotes):
+- **NOVAS na LIBERADAS:** ven-2 e uru-3. **210 competições no site.**
+- **Recarregadas (22):** arg-1, arg-2, arg-3, arg-copa, arg-copa-superliga, uru-1, uru-2, par-1, par-2, par-3,
+  ven-copa, col-1, ecu-1, ecu-3, per-1, per-2, chi-1, chi-3, chi-copa, chi-supercopa, bol-1 e bol-3. Todas "-> OK".
+- **3º que mudaram no ar** (nenhum campeão ou vice):
+  - arg-1 1976 Nacional: Talleres → Huracán;
+  - arg-2: 1931 (Boca Alumni → Progresista) e 1971 (Nueva Chicago → San Telmo);
+  - bol-3 2015: Quebracho → Arauco Prado;
+  - per-1: 1984 (Coronel Bolognesi → CNI) e 1985 (Alianza Lima → Los Espartanos).
+  - O Sport Boys passa de 5º a 4º em 1986.
+  - arg-2 1963 (Unión em 3º) e 1994/95 (Deportivo Italiano rebaixado) **já estavam certos no ar**: não mudaram.
+- arg-copa, arg-copa-superliga e uru-copa saíram iguais no painel.
+- **Esperam:** ven-1, ven-3, col-2, bol-2, per-3 e chi-2. Na ven-1 mudaram só 2 valores do "de onde veio/para onde
+  foi", porque a ven-2 entrou no site.
+- Nada do painel usa o `partida_id` do pacote.
+- Os arquivos regravados só com outra ordem das chaves ficaram de fora do commit.
+
+**Fora:** ncl-2 (D-227), chn-1, Europa nova e o Brasil além de SP e TO.
+
+**Teste:** testar_telas com 879 telas, 0 erro (todas as abas das 25 que mudaram e das 2 novas, e duas telas de cada uma
+das outras 183).
