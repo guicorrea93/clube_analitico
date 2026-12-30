@@ -53,6 +53,13 @@ AWD = {
 DATA_INCERTA = {
     (2001, "2001-01-02", "Al-Ahli de Doha", "Al-Rayyan"),
 }
+# D-259 (bloco de regras comuns, 30/12/2026): jogo suspenso e completado depois, do minuto em que parou, é um jogo só, com
+# o placar final, a data do início e a nota. Chave (fim, data do ogol, mandante, visitante) -> (data do início, minuto em
+# que parou). qat2022, Round 13: "Rayyan abd Wakra [abandoned at 1-0 in 45' after Ousmane Coulibaly (Wakra) suffered heart
+# attack]" em 08/01 e "[Jan 10] Rayyan 3-0 Wakra [remaining 46']"; o ogol dá o 3-0 em 10/01/2022, 17:30 (a hora do recomeço)
+SUSPENSO = {
+    (2022, "2022-01-10", "Al-Rayyan", "Al-Wakrah"): ("2022-01-08", 45),
+}
 JOGO_CORRIGE = {
     (2010, "2009-09-25", "Al-Kharaitiyat", "Al-Sadd"): {
         "mandante": "Al-Sadd", "visitante": "Al-Kharaitiyat",

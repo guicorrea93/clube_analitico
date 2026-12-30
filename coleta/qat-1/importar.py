@@ -12,6 +12,8 @@
   gols do transfermarkt de 2011/12 em diante (autores_tm); artilheiros publicados pela RSSSF e pelo qsl.qa (artilheiro).
 - Datas (D-228, 25/12/2026): jogo da RSSSF em rodada de vários dias ("Round 2 [Nov 25,26]"; 1996/97, 1998/99 e
   1999/00) fica sem data, com "data entre ... (a página dá só o intervalo)" na observação (d228).
+- D-259 (bloco de 30/12/2026): o Al-Rayyan x Al-Wakrah de 2021/22, suspenso em 08/01/2022 e completado em 10/01/2022, é um
+  jogo só, com o placar final e a data do início (explicacoes.SUSPENSO).
 - Classificação: a tabela final da RSSSF, com o campeão e o vice em cima e a ordem do desempate do rebaixamento.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; RSSSF x ogol nos placares.
 
@@ -33,7 +35,7 @@ import fontes as F  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_qat import CLUBES, clube  # noqa: E402
 from explicacoes import (ARTILHEIRO_DIFERENTE, ARTILHEIRO_IGUAL, ARTILHEIRO_PUBLICADO, AWD, DATA_INCERTA,  # noqa: E402
-                         DATA_QSL, JOGO_CORRIGE, NOMES_JOGADOR, OBS_CLASSIFICACAO, SEM_ARTILHEIRO, TABELA_RSSSF)
+                         DATA_QSL, JOGO_CORRIGE, NOMES_JOGADOR, OBS_CLASSIFICACAO, SEM_ARTILHEIRO, SUSPENSO, TABELA_RSSSF)
 HORA_QSL = (2011, 2012)   # temporadas com a hora e o estádio do site da liga em cada jogo (QAT1-011)
 
 RAIZ = AQUI.parent.parent
@@ -261,6 +263,14 @@ def edicao(of: dict) -> dict:
             if not cc or any(cc[k] != v for k, v in pub.items()):
                 r["difs"].append(f"tabela, {c}: RSSSF {pub}, jogos { {k: (cc or {}).get(k) for k in pub} }")
     d228(liga, r)
+    for j in liga:   # D-259: suspenso e completado depois (explicacoes.SUSPENSO); a data do fim fica só por dentro (ids)
+        s_ = SUSPENSO.get((fim, j["data"], j["mandante"], j["visitante"]))
+        if s_:
+            ini, mi = s_
+            hora, j["data_saida"], j["hora"] = j.get("hora"), ini, None
+            j["obs"].append(f"suspenso em {ini[8:]}/{ini[5:7]}/{ini[:4]} (aos {mi}') e completado em "
+                            f"{j['data'][8:]}/{j['data'][5:7]}/{j['data'][:4]}"
+                            + (f"; a hora do ogol ({hora}) é a do recomeço" if hora else ""))
     for j in liga:   # "[later]" (QAT1-007): sem data no pacote; a data de cima fica só por dentro (ordem dos jogos)
         if j["fonte"] == "RSSSF" and j.get("later"):
             j["data_saida"] = None
