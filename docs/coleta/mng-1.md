@@ -56,9 +56,11 @@ Mazaalaynuud; 2022/23, o Ulaanbaatar City; 2025/26, o SP Falcons) ficam fora, ta
 e a matriz da Wikipédia conferem. O mando: o da lista da RSSSF; nos pares com os dois jogos com o mesmo mandante na
 lista (a RSSSF não diz o mando; em 1997 e 2007), o mando sai da matriz da Wikipédia quando ela bate com os placares.
 Correções com prova em `coleta/mng-1/explicacoes.py` (`CONSERTA_TEXTO`, `EXTRAS`, `TABELA_RSSSF`). Classificação: a
-tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, o mata-mata e depois cada fase, pela posição no
-grupo (os números somam as fases de liga e de grupos), ou as tabelas finais dos grupos do título e de baixo (2019 e
-2025/26); nas edições só com o campeão ou o pódio, os clubes sem números. Pontos por vitória tirados da tabela (3 em
+tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, o mata-mata e depois cada fase, da última para a
+primeira, e na mesma fase pelos pontos dela, o saldo e os gols pró (D-263, D-268; a fase de tabela única, pela ordem da
+tabela; os números somam as fases de liga e de grupos), ou as tabelas finais dos grupos do título e de baixo (2019 e
+2025/26); datas: o dia com "?" fica, com "data incerta (a página: 18/08?)" (D-246, 2003); o jogo sob o intervalo da
+rodada fica sem data, com "data entre ... (a página dá só o intervalo)" (D-228, 2010); nas edições só com o campeão ou o pódio, os clubes sem números. Pontos por vitória tirados da tabela (3 em
 todas as temporadas com tabela). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (2003).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (todas fecham, com as explicações de 1997 e 2008); a
@@ -297,7 +299,7 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol e
 - Hurmastyn Ezed x ITR Bank (sem data): mando trocado (a matriz de resultados da Wikipédia dá Hurmastyn Ezed 1-6 ITR Bank; na lista da RSSSF os dois jogos têm o ITR Bank na frente).
 - Erdenet Ninj x Udriin Od (sem data): mando trocado (a matriz de resultados da Wikipédia dá Erdenet Ninj 2-3 Udriin Od; na lista da RSSSF os dois jogos têm o Udriin Od na frente).
 - Hurmastyn Ezed x Udriin Od (sem data): mando trocado (a matriz de resultados da Wikipédia dá Hurmastyn Ezed 0-2 Udriin Od; na lista da RSSSF os dois jogos têm o Udriin Od na frente).
-- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
+- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
 - correção na página da RSSSF: 1º turno, Erchim x Hurmastyn Ezed: a casa do Erchim dá 8:1 e a do Hurmastyn Ezed, 0:8; com 8-0 fecham a tabela do turno (Erchim 29-7, Hurmastyn Ezed 3-22) e a geral (52-15 e 11-37), e a matriz da Wikipédia dá 0-8.
 
 ### 1998
@@ -331,7 +333,7 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol e
 - Formato: primeira fase (5 clubes), semifinais, disputa do 3º lugar, final.
 - Jogos: RSSSF.
 - a fase regular, em três turnos (12 jogos por clube), tem os jogos com os autores dos gols, sem a data e sem dizer o mando (cada par tem dois jogos com o mesmo mandante na lista).
-- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
+- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
 - Artilheiro: Bajarzorig (Khangarid), 24.
 
 ### 2004
@@ -339,21 +341,21 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol e
 - Formato: 6 clubes; fase regular sem os jogos, semifinais, disputa do 3º lugar, final.
 - Jogos: RSSSF.
 - a RSSSF só tem o mata-mata dos 4 primeiros (6 participantes; "Erchim and Mazaalai eliminted in regular stage").
-- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos.
+- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela).
 
 ### 2005
 
 - Formato: 5 clubes; fase regular sem os jogos, semifinais, disputa do 3º lugar, final.
 - Jogos: RSSSF.
 - a RSSSF só tem o mata-mata (5 participantes; "first round matches eliminated Kharaatsai").
-- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos.
+- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela).
 
 ### 2006
 
 - Formato: primeira fase (3 grupos: grupo a, 4, grupo b, 4, grupo c, 4), segunda fase (2 grupos: grupo d, 4, grupo e, 4), disputa do 3º lugar, final.
 - Jogos: RSSSF.
 - jogada em duas fases de grupos de 4 por causa da reforma do único campo de futebol do país; a MFF não conta o título (decisão do Guilherme de 23/12/2026: sem campeão).
-- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
+- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
 
 ### 2007
 
@@ -395,7 +397,7 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol e
 - UB United x Ulaanbaataryn Unaganuud (2007-08-24): mando trocado (a matriz de resultados da Wikipédia dá UB United 0-10 Ulaanbaataryn Unaganuud; na lista da RSSSF os dois jogos têm o Ulaanbaataryn Unaganuud na frente).
 - Kharaatsai x Ulaanbaataryn Mazaalaynuud (2007-08-24): mando trocado (a matriz de resultados da Wikipédia dá Kharaatsai 2-4 Ulaanbaataryn Mazaalaynuud; na lista da RSSSF os dois jogos têm o Ulaanbaataryn Mazaalaynuud na frente).
 - UB United x Khoromkhon (2007-08-24): mando trocado (a matriz de resultados da Wikipédia dá UB United 1-6 Khoromkhon; na lista da RSSSF os dois jogos têm o Khoromkhon na frente).
-- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
+- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
 
 ### 2008
 
@@ -405,13 +407,13 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol e
 - a tabela da RSSSF dá 10 pontos ao Ulaanbaataryn Unaganuud com 4 vitórias, 1 empate e 9 derrotas (seriam 13) e 9 ao Ulaanbaataryn Mazaalaynuud com 1-3-10 (seriam 6); os jogos fecham com as vitórias, os empates e os gols da tabela, e a Wikipédia copia com "-3 points?" e "+3 points?". Os 3 pontos passariam do 3-1 do Ulaanbaataryn Unaganuud sobre o Mazaalaynuud (12ª rodada) se o jogo tivesse sido dado ao Mazaalaynuud, mas nenhuma fonte diz isso: fica o número da RSSSF, sem explicação (não muda o mata-mata: os dois ficaram fora dos 4 primeiros). As notas "[31-25?]" e "[41-51?]" da RSSSF põem em dúvida os gols do Khoromkhon e do Ulaanbaataryn Unaganuud; os jogos dão os números da tabela (32-25 e 40-51).
 - Ulaanbaataryn Unaganuud: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Ulaanbaataryn Mazaalaynuud: +3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
-- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
+- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
 
 ### 2009
 
 - Formato: primeira fase (8 clubes), segunda fase (2 grupos: grupo a, 3, grupo b, 3), semifinais, disputa do 5º lugar, disputa do 3º lugar, final.
 - Jogos: RSSSF.
-- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, 5º e 6º pela disputa do 5º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
+- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, 5º e 6º pela disputa do 5º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
 - correção na página da RSSSF: 1ª fase, 6ª rodada: a RSSSF dá ao Erchim x Khangarid a data de 1/8, mas os dois jogaram nesse dia pela 4ª rodada (Khangarid 2-5 Selenge Press e Erchim 2-5 Khasiin Khulguud) e os outros jogos da 6ª rodada são de 8 a 10/8: a data está errada (talvez 11/8) e o jogo fica sem a data.
 
 ### 2010
@@ -419,14 +421,14 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol e
 - Formato: primeira fase (7 clubes), segunda fase (2 grupos: grupo a, 3, grupo b, 3), semifinais, disputa do 3º lugar, final.
 - Jogos: RSSSF.
 - um jogo da 7ª rodada só com o vencedor ("Ulaanbaatar DS   lt  Erchim"; a tabela: "missing goals rd 7"): fica sem placar, e a tabela conta a vitória do Erchim sem os gols.
-- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
+- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
 
 ### 2011
 
 - Formato: primeira fase (8 clubes), semifinais, disputa do 3º lugar, final.
 - Jogos: RSSSF.
 - o FC Ulaanbaatar, recém-admitido, ganhou a final na prorrogação.
-- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
+- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
 - ogol: 61 placares iguais, 0 diferentes.
 
 ### 2012
@@ -442,7 +444,7 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol e
 
 - Formato: primeira fase (7 clubes), disputa da 4ª vaga, semifinais, disputa do 3º lugar, final.
 - Jogos: RSSSF.
-- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
+- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
 - ogol: 35 placares iguais, 3 diferentes.
 - Diferenças: 2013-08-14 SP Falcons 3-1 Ulaanbaataryn Unaganuud (ogol 1-0); 2013-08-16 Ulaanbaataryn Unaganuud 0-4 Erchim (ogol 3-1); 2013-08-17 Khangarid 3-2 FC Ulaanbaatar (ogol 0-4).
 
@@ -451,7 +453,7 @@ tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol e
 - Formato: primeira fase (7 clubes), semifinais, disputa do 3º lugar, final.
 - Jogos: RSSSF.
 - Erchim x Ulaanbaataryn Unaganuud (2014-08-22): mando trocado (a matriz de resultados da Wikipédia dá Erchim 2-1 Ulaanbaataryn Unaganuud; na lista da RSSSF os dois jogos têm o Ulaanbaataryn Unaganuud na frente).
-- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
+- classificação: 1º e 2º pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
 - ogol: 45 placares iguais, 0 diferentes.
 
 ### 2015

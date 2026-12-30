@@ -113,6 +113,26 @@ def _data(s: str, tp: str, virou: bool) -> str | None:
     return datetime.date(ano, mes, dia).isoformat()
 
 
+_MESES = "jan feb mar apr may jun jul aug sep oct nov dec".split()
+
+
+def entre(intervalo: str, tp: str) -> str:
+    """D-228 (25/12/2026): a nota do jogo sem data sob o intervalo da rodada ("Jul 30-Aug 1" -> "data entre 30/07 e 01/08
+    (a página dá só o intervalo)"; "Jul 16,17" -> "data entre 16 e 17/07 (...)")."""
+    ds = [(_MESES.index(m.group(1).lower()[:3]) + 1 if m.group(1) else None, int(m.group(2)))
+          for m in re.finditer(r"(?:([A-Za-z]{3})[a-z]*\.?\s+)?(\d{1,2})", intervalo)]
+    (m1, d1), (m2, d2) = ds[0], ds[-1]
+    m2 = m2 or m1
+    dias = f"{d1} e {d2}/{m2:02d}" if m1 == m2 else f"{d1:02d}/{m1:02d} e {d2:02d}/{m2:02d}"
+    return f"data entre {dias} (a página dá só o intervalo)"
+
+
+def incerta(s: str) -> str:
+    """D-246 (30/12/2026): o dia com "?" no colchete ("Third Place Match [Aug 18?]" -> "18/08?"); "" sem o "?"."""
+    m = re.search(r"\[\s*([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})\s*\?", s)
+    return f"{int(m.group(2)):02d}/{_MESES.index(m.group(1).lower()) + 1:02d}?" if m and m.group(1).lower() in _MESES else ""
+
+
 def autores(texto_: str, gm: int, gv: int) -> tuple[list, list] | None:
     """"[Enchargal 16]", "[Batbold 26, 79, Batargal 56og; Enchbadrach 52]" -> ([(nome, minuto, tipo)...] do mandante,
     [...] do visitante); None quando não dá para separar os lados. Os lados vêm separados por ";". O gol contra sem nome
@@ -160,6 +180,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
     tabelas, jogos = [], []
     secao, data, fora, viu_liga, bloco = "", None, False, False, ""
     intervalo = ""   # o intervalo dos dias da rodada, sem a data do jogo (2010)
+    inc = ""   # o dia do cabeçalho com "?" ("[Aug 18?]" -> "18/08?"; D-246)
     virou = False   # a página já passou por uma data de janeiro a junho
     i = 0
 
@@ -260,12 +281,14 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                 campo, gm, gv = (gm, gv), int(dado.group(1)), int(dado.group(2))
             jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": d, "mandante": j.group(1).strip(),
                           "visitante": j.group(4).strip(), "obs": obs, "linha": s, "autores": "" if awd else aut,
-                          "gm": gm, "gv": gv, "awd": awd, "campo": campo, "intervalo": "" if proprio else intervalo})
+                          "gm": gm, "gv": gv, "awd": awd, "campo": campo, "intervalo": "" if proprio else intervalo,
+                          "incerta": "" if proprio else inc})
             viu_liga = viu_liga or not fora
             continue
         d = ler_data(s)
         if d:
             data = d
+            inc = incerta(s)
             faixa = FAIXA.search(s)
             intervalo = faixa.group(1) if faixa else ""
             if faixa:
@@ -280,7 +303,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                     fora = True
             continue
         if SEM_DATA.match(s):
-            data, intervalo = None, ""
+            data, intervalo, inc = None, "", ""
             continue
         if s.startswith("["):
             continue
@@ -291,7 +314,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
             secao = s
             if re.match(r"(?i)^(round|week|matchday|semi|quarter|final\b|first leg|second leg|playoff|"
                         r"third place|fourth place|fifth place|championship)", s):
-                data, intervalo = None, ""
+                data, intervalo, inc = None, "", ""
             if not re.match(r"(?i)^(round|week|first legs?|second legs?|final table|tables?|halfway|table at|table:)", s):
                 bloco = s
             if FORA_DA_LIGA.search(s) and viu_liga and trecho is None:

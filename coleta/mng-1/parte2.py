@@ -11,8 +11,9 @@ mecanismo, que veio do coleta/vie-1/parte2.py):
 Cada temporada tem em FASES as suas fases, na ordem: o nome, o tipo ("grupos", "liga" ou "mata_mata") e o trecho da
 página (do título "ini" até o título "fim", sem contar as linhas de índice com "|"). O trecho é lido com
 ler_rsssf.pagina(tp, trecho). Classificação: o mata-mata (final, 3º lugar, semifinais, 5º lugar), depois cada fase, da
-última para a primeira, pela posição e pelos pontos; os números somam as tabelas das fases de liga e de grupos (sem o
-mata-mata).
+última para a primeira (D-02); na mesma fase, pelos pontos dela, o saldo e os gols pró (por jogo só com grupos de tamanhos
+diferentes, D-247), sem a posição no grupo antes dos pontos (D-263, D-268, 30/12/2026; a fase de tabela única fica na
+ordem da tabela); os números somam as tabelas das fases de liga e de grupos (sem o mata-mata).
 
 Uso: chamado pelo importar.py (edicao(of, I) e edicao_acumulada(of, I), com I o módulo do importar).
 """
@@ -210,8 +211,8 @@ def _mata_mata(tp: str, f: dict, p: dict, fid: str) -> list[dict]:
             j["pm"], j["pv"] = int(pen.group(1)), int(pen.group(2))
         if re.search(r"(?i)\basdet\b", txt):
             j["obs"].append("decidido na prorrogação com gol de ouro (RSSSF: \"asdet\", \"golden goal\")")
-        if re.search(r"\?\]", x["secao"]):   # "Third Place Match [Aug 18?]" (2003)
-            j["obs"].append("a RSSSF põe a data em dúvida (\"[Aug 18?]\")")
+        if x.get("incerta") and x["data"]:   # "Third Place Match [Aug 18?]" (2003; D-246, 30/12/2026)
+            j["obs"].append(f"data incerta (a página: {x['incerta']})")
         saida.append(j)
     return saida
 
@@ -361,9 +362,19 @@ def classificacao(tp: str, of: dict, grupos_fase: list, r: dict, I) -> tuple[lis
                             "fonte": f"RSSSF ({L.ARQUIVO[tp][:-5]}: {f['fase']}{', ' + g if g else ''})"})
                 linha_de[x["clube"]].append((f, t, x))
     ordem = list(topo)
+    # os eliminados em cada fase, da última para a primeira (D-02: a fase alcançada primeiro). D-263/D-268 (30/12/2026):
+    # entre os eliminados na mesma fase, os pontos dessa fase (a última fase de liga que todos jogaram), depois o saldo e
+    # os gols pró; por jogo só quando vêm de grupos de tamanhos diferentes (D-247); a posição no grupo não vem antes dos
+    # pontos (a opção C, recusada). A fase de tabela única fica na ordem da tabela da RSSSF (o desempate oficial).
     for f, tabs in reversed(grupos_fase):
         resto = [x for t in tabs.values() for x in t if x["clube"] not in ordem]
-        resto.sort(key=lambda x: (x["pos"] or 99, -(x["pontos"] or 0), -((x["gp"] or 0) - (x["gc"] or 0)), -(x["gp"] or 0)))
+        if len(tabs) == 1:
+            resto.sort(key=lambda x: x["pos"] or 99)
+        else:
+            tam = {len(t) for t in tabs.values() if any(x in resto for x in t)}
+            q = (lambda v, x: v / x["jogos"] if x["jogos"] else v) if len(tam) > 1 else (lambda v, x: v)
+            resto.sort(key=lambda x: (-q(x["pontos"] or 0, x), -q((x["gp"] or 0) - (x["gc"] or 0), x), -q(x["gp"] or 0, x),
+                                      x["pos"] or 99))
         for x in resto:
             ordem.append(x["clube"])
             g = next((g for g, t in tabs.items() if x in t), "")
@@ -400,7 +411,8 @@ def classificacao(tp: str, of: dict, grupos_fase: list, r: dict, I) -> tuple[lis
               ("5º e 6º pela disputa do 5º lugar, " if Q5 in fases_mm else "") + "depois cada fase"
     else:
         txt = "cada fase"
-    r["obs"].append(f"classificação: {txt}, da última para a primeira, pela posição no grupo e pelos pontos" +
+    r["obs"].append(f"classificação: {txt}, da última para a primeira (a fase alcançada), e na mesma fase pelos pontos "
+                    "dela, pelo saldo e pelos gols pró (a fase de tabela única, pela ordem da tabela)" +
                     ("; os números somam as tabelas das fases de liga e de grupos (sem o mata-mata)" if grupos_fase else ""))
     return clf, pub
 

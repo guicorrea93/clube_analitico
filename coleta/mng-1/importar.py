@@ -15,6 +15,8 @@
 - Classificação: a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, o mata-mata e depois cada fase.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
+- Bloco de regras comuns (30/12/2026): a ordem das temporadas em fases sem a posição no grupo antes dos pontos (D-263,
+  D-268; parte2.classificacao); D-246 (o dia com "?", 2003); D-228 no formato comum (2010).
 
 Uso: python coleta/mng-1/importar.py [temporada ...]   (ex.: 2007 2019)
 """

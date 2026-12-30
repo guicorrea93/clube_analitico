@@ -112,8 +112,10 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
         if re.search(r"(?i)remaining \d+'", j["obs"]):   # o resto do jogo abandonado, jogado depois
             saida[-1]["obs"].append(f"jogo abandonado e completado em outro dia (RSSSF: \"{j['obs'].strip(' []')}\"); o "
                                     "placar é o final")
-        if j.get("intervalo") and not j["data"]:   # 2010: só o intervalo dos dias da rodada
-            saida[-1]["obs"].append(f"sem a data do jogo: a RSSSF dá só os dias da rodada ([{j['intervalo']}])")
+        if j.get("intervalo") and not j["data"]:   # 2010: só o intervalo dos dias da rodada (D-228)
+            saida[-1]["obs"].append(ler_rsssf.entre(j["intervalo"], tp))
+        if j.get("incerta") and j["data"]:   # D-246 (30/12/2026): o dia com "?" no colchete fica, com a nota
+            saida[-1]["obs"].append(f"data incerta (a página: {j['incerta']})")
         if re.search(r"(?i)result stood", j["obs"]):
             saida[-1]["obs"].append("abandonado, com o resultado mantido (RSSSF: \"result apparently stood\")")
     for j in saida:   # a rodada com a data repetida de outra (explicacoes.SEM_DATA_RODADA): sem a data

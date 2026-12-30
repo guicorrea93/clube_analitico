@@ -81,7 +81,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0030,2003,Primeira fase,,,,,Khangarid,Udriin Od,8,2,,,,,,,RSSSF,mong03,,
 2003-0031,2003,Semifinais,,,,,Mon-Uran,Erchim,3,2,,,,,,,RSSSF,mong03,,
 2003-0032,2003,Semifinais,,,,,Khangarid,Udriin Od,4,0,,,,,,,RSSSF,mong03,,
-2003-0033,2003,Disputa do 3º lugar,,,2003-08-18,,Erchim,Udriin Od,8,1,,,,,,,RSSSF,mong03,,
+2003-0033,2003,Disputa do 3º lugar,,,2003-08-18,,Erchim,Udriin Od,8,1,,,,,,,RSSSF,mong03,,data incerta (a página: 18/08?)
 2003-0034,2003,Final,,,2003-08-18,,Khangarid,Mon-Uran,2,1,,,,,,,RSSSF,mong03,,
 2004-0001,2004,Semifinais,,,2004-08-08,,Khangarid,UB United,4,2,,,,,,,RSSSF,mong04,,
 2004-0002,2004,Semifinais,,,2004-08-08,,Khoromkhon,Udriin Od,3,0,,,,,,,RSSSF,mong04,,
@@ -300,9 +300,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-0037,2009,Disputa do 5º lugar,,,2009-08-28,,Khoromkhon,Khangarid,3,5,,,,,,,RSSSF,mong09,,
 2009-0038,2009,Disputa do 3º lugar,,,2009-08-29,,Khasiin Khulguud,SP Falcons,3,1,,,,,,,RSSSF,mong09,,com prorrogação
 2009-0039,2009,Final,,,2009-08-29,,Ulaanbaataryn Unaganuud,Erchim,2,0,,,,,,,RSSSF,mong09,,
-2010-0001,2010,Primeira fase,,1,,,SP Falcons,Ulaanbaataryn Unaganuud,3,2,,,,,,,RSSSF,mong2010,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Jul 30-Aug 1])
-2010-0002,2010,Primeira fase,,1,,,Erchim,Khasiin Khulguud,2,1,,,,,,,RSSSF,mong2010,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Jul 30-Aug 1])
-2010-0003,2010,Primeira fase,,1,,,Khoromkhon,Khangarid,0,2,,,,,,,RSSSF,mong2010,,sem a data do jogo: a RSSSF dá só os dias da rodada ([Jul 30-Aug 1])
+2010-0001,2010,Primeira fase,,1,,,SP Falcons,Ulaanbaataryn Unaganuud,3,2,,,,,,,RSSSF,mong2010,,data entre 30/07 e 01/08 (a página dá só o intervalo)
+2010-0002,2010,Primeira fase,,1,,,Erchim,Khasiin Khulguud,2,1,,,,,,,RSSSF,mong2010,,data entre 30/07 e 01/08 (a página dá só o intervalo)
+2010-0003,2010,Primeira fase,,1,,,Khoromkhon,Khangarid,0,2,,,,,,,RSSSF,mong2010,,data entre 30/07 e 01/08 (a página dá só o intervalo)
 2010-0004,2010,Primeira fase,,2,2010-08-03,,Ulaanbaataryn Unaganuud,Ulaanbaataryn Mazaalaynuud,1,0,,,,,,,RSSSF,mong2010,,
 2010-0005,2010,Primeira fase,,2,2010-08-04,,Khasiin Khulguud,SP Falcons,4,5,,,,,,,RSSSF,mong2010,,
 2010-0006,2010,Primeira fase,,2,2010-08-05,,Khangarid,Erchim,1,1,,,,,,,RSSSF,mong2010,,

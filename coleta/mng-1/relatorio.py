@@ -73,9 +73,11 @@ Mazaalaynuud; 2022/23, o Ulaanbaatar City; 2025/26, o SP Falcons) ficam fora, ta
 e a matriz da Wikipédia conferem. O mando: o da lista da RSSSF; nos pares com os dois jogos com o mesmo mandante na
 lista (a RSSSF não diz o mando; em 1997 e 2007), o mando sai da matriz da Wikipédia quando ela bate com os placares.
 Correções com prova em `coleta/mng-1/explicacoes.py` (`CONSERTA_TEXTO`, `EXTRAS`, `TABELA_RSSSF`). Classificação: a
-tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, o mata-mata e depois cada fase, pela posição no
-grupo (os números somam as fases de liga e de grupos), ou as tabelas finais dos grupos do título e de baixo (2019 e
-2025/26); nas edições só com o campeão ou o pódio, os clubes sem números. Pontos por vitória tirados da tabela (3 em
+tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, o mata-mata e depois cada fase, da última para a
+primeira, e na mesma fase pelos pontos dela, o saldo e os gols pró (D-263, D-268; a fase de tabela única, pela ordem da
+tabela; os números somam as fases de liga e de grupos), ou as tabelas finais dos grupos do título e de baixo (2019 e
+2025/26); datas: o dia com "?" fica, com "data incerta (a página: 18/08?)" (D-246, 2003); o jogo sob o intervalo da
+rodada fica sem data, com "data entre ... (a página dá só o intervalo)" (D-228, 2010); nas edições só com o campeão ou o pódio, os clubes sem números. Pontos por vitória tirados da tabela (3 em
 todas as temporadas com tabela). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor (2003).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (todas fecham, com as explicações de 1997 e 2008); a
