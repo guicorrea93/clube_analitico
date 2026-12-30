@@ -30,7 +30,10 @@ Decisões:
   dois ("FC Nelson", "FC Nelson B", "Nelson Suburbs B", "Nelson Suburbs C"), como na nzl-copa (corrigida em 23/12/2026);
   pela D-165 (23/12/2026) ele continua o Nelson United (fusão de 2011), com o nome da nzl-1; o New Plymouth Old Boys é o
   New Plymouth Rangers (D-160); Naenae Old Boys = Naenae, Gisborne City Marist = Gisborne City, Rangers AFC Blenheim =
-  Blenheim Rangers, os nomes da nzl-copa (NZL2-009);
+  Blenheim Rangers, os nomes da nzl-copa (NZL2-009); "Papanui Working Mens Club" (1979) = Papanui Redwood e "Parklands"
+  (1996) = Parklands United, pelas páginas de clube do Ultimate NZ Soccer (DBSouthern/id70: "FORMED 1974 as Papanui
+  Suburbs Working Men's Club..."; id71: "FORMED 1967 as North Beach United. Changed name to North Beach Parklands in 1984.
+  Changed name to Parklands United in 1996"), com o nome de hoje, como na nzl-copa (D-03; 30/12/2026);
 - "Manawatu" da Central Federation League de 2004 = Manawatu AFC (o clube da liga nacional de 2000-2003, "Manawatu
   AFC (n)" na RSSSF), não a franquia YoungHeart Manawatu (liga de franquias de 2004/05);
 - "Tauranga City United" (2000-2017) = Tauranga City, pela regra da nzl-1 (corrigido em 23/12/2026: antes 2000 ficava à
@@ -74,7 +77,10 @@ ERROS = {"manukau city": "Manukau City", "gtants braes": "Grants Braes",
 FIXOS = {"glenfield rov": "Glenfield Rovers", "havelock north": "Havelock North Wanderers",
          "universities": "University of Canterbury", "univ mt wellington": "Mount Wellington",
          "southland spirit": "Southland United", "fc nelson": "Nelson United", "fc nelson karenni": "FC Nelson Karenni",
-         "rangers afc blenheim": "Blenheim Rangers"}   # D-165: o FC Nelson continua o Nelson United; NZL2-009
+         "rangers afc blenheim": "Blenheim Rangers",
+         # os 2 "prováveis" do NZL2-009, provados pelas páginas de clube do Ultimate NZ Soccer (DBSouthern/id70 e id71;
+         # 30/12/2026): o nome de hoje, como na nzl-copa (D-03)
+         "papanui working mens club": "Papanui Redwood", "parklands": "Parklands United"}   # D-165: o FC Nelson continua o Nelson United; NZL2-009
 FIXOS_ANO = {("manawatu", 2004): "Manawatu AFC"}   # o clube da liga nacional de 2000-2003, não a franquia de 2004/05
 EXTRA_CLUBES.update({"FC Nelson Karenni": ("Nelson", "Nelson"), "Blenheim Rangers": ("Blenheim", "Marlborough"), "Tahuna": ("Nelson", "Nelson"),
                      "Richmond": ("Richmond", "Nelson"), "Golden Bay": ("Takaka", "Nelson")})

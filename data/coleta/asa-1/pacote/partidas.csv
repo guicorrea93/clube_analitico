@@ -316,10 +316,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0012,2014,Fase única,,6,2014-09-13,,PanSa,Vaiala Tongan,2,5,,,,,,,RSSSF,rsssf:amsamoa2014:55|ogol:4305645,,
 2014-0013,2014,Fase única,,7,2014-09-20,,PanSa,FC SKBC,1,8,,,,,,,RSSSF,rsssf:amsamoa2014:59,,
 2014-0014,2014,Fase única,,7,2014-09-20,,Vaiala Tongan,Lion Heart,2,3,,,,,,,RSSSF,rsssf:amsamoa2014:60,,
-2014-0015,2014,Fase única,,8,2014-10-11,,Utulei Youth,Vaiala Tongan,3,2,,,,,,,RSSSF,rsssf:amsamoa2014:64|ogol:4305648,,data aproximada (RSSSF)
-2014-0016,2014,Fase única,,8,2014-10-11,,PanSa,Lion Heart,2,6,,,,,,,RSSSF,rsssf:amsamoa2014:65|ogol:4305649,,data aproximada (RSSSF)
-2014-0017,2014,Fase única,,9,2014-10-18,,FC SKBC,Lion Heart,2,3,,,,,,,RSSSF,rsssf:amsamoa2014:69,,data aproximada (RSSSF)
-2014-0018,2014,Fase única,,9,2014-10-18,,PanSa,Utulei Youth,0,1,,,,,,,RSSSF,rsssf:amsamoa2014:70|ogol:4305651,,data aproximada (RSSSF)
+2014-0015,2014,Fase única,,8,2014-10-11,,Utulei Youth,Vaiala Tongan,3,2,,,,,,,RSSSF,rsssf:amsamoa2014:64|ogol:4305648,,data incerta (a página: 11/10?)
+2014-0016,2014,Fase única,,8,2014-10-11,,PanSa,Lion Heart,2,6,,,,,,,RSSSF,rsssf:amsamoa2014:65|ogol:4305649,,data incerta (a página: 11/10?)
+2014-0017,2014,Fase única,,9,2014-10-18,,FC SKBC,Lion Heart,2,3,,,,,,,RSSSF,rsssf:amsamoa2014:69,,data incerta (a página: 18/10?)
+2014-0018,2014,Fase única,,9,2014-10-18,,PanSa,Utulei Youth,0,1,,,,,,,RSSSF,rsssf:amsamoa2014:70|ogol:4305651,,data incerta (a página: 18/10?)
 2014-0019,2014,Fase única,,10,2014-10-25,,Lion Heart,Utulei Youth,1,2,,,,,,,RSSSF,rsssf:amsamoa2014:74|ogol:4305652,,
 2014-0020,2014,Fase única,,10,2014-10-25,,Vaiala Tongan,FC SKBC,0,3,,,,,,,RSSSF,rsssf:amsamoa2014:75,,possibly awarded
 2015-0001,2015,Fase única,,1,2015-09-19,,Vaiala Tongan,Lion Heart,2,5,,,,,,,RSSSF,rsssf:amsamoa2015:21,,
@@ -822,9 +822,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0048,2023,Fase regular,,10,2023-10-07,,Royal Puma,Vaiala Tongan,7,0,,,,,,,RSSSF,rsssf:amsamoa2023:112|ogol:9959900,,
 2023-0049,2023,Fase regular,,10,2023-10-07,,Pago Youth,Black Roses,10,1,,,,,,,RSSSF,rsssf:amsamoa2023:113|ogol:9959901,,
 2023-0050,2023,Fase regular,,10,2023-10-07,,Utulei Youth,Lion Heart,2,0,,,,,,,RSSSF,rsssf:amsamoa2023:114|ogol:9959902,,
-2023-0051,2023,Fase regular,,11,2023-10-09,,Black Roses,Royal Puma,0,20,,,,,,,RSSSF,rsssf:amsamoa2023:118|ogol:9959903,,data aproximada (RSSSF)
-2023-0052,2023,Fase regular,,11,2023-10-09,,Lion Heart,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2023:119,,jogo não disputado: placar dado pela federação; awarded 3-0; data aproximada (RSSSF)
-2023-0053,2023,Fase regular,,11,2023-10-09,,Vaiala Tongan,Utulei Youth,3,1,,,,,,,RSSSF,rsssf:amsamoa2023:120|ogol:9959905,,data aproximada (RSSSF)
+2023-0051,2023,Fase regular,,11,2023-10-09,,Black Roses,Royal Puma,0,20,,,,,,,RSSSF,rsssf:amsamoa2023:118|ogol:9959903,,data incerta (a página: 09/10?)
+2023-0052,2023,Fase regular,,11,2023-10-09,,Lion Heart,Tafuna Jets,3,0,,,awd,,,,RSSSF,rsssf:amsamoa2023:119,,jogo não disputado: placar dado pela federação; awarded 3-0; data incerta (a página: 09/10?)
+2023-0053,2023,Fase regular,,11,2023-10-09,,Vaiala Tongan,Utulei Youth,3,1,,,,,,,RSSSF,rsssf:amsamoa2023:120|ogol:9959905,,data incerta (a página: 09/10?)
 2023-0054,2023,Fase regular,,11,2023-10-10,,Green Bay,Taputimu Youth,1,7,,,,,,,RSSSF,rsssf:amsamoa2023:121|ogol:9959906,,"corrigido: data da plataforma de resultados da federação (Comet); a RSSSF dá ""Oct 9?"""
 2023-0055,2023,Fase regular,,11,2023-10-10,,Ilaoa & To'omata,Pago Youth,3,1,,,,,,,RSSSF,rsssf:amsamoa2023:122|ogol:9959907,,"corrigido: data da plataforma de resultados da federação (Comet); a RSSSF dá ""Oct 9?"""
 2023-0056,2023,Grupo do título,,12,2023-10-14,,Vaiala Tongan,Ilaoa & To'omata,1,6,,,,,,,RSSSF,rsssf:amsamoa2023:155|ogol:9959958,,

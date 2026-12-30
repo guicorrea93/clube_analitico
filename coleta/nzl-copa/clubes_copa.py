@@ -230,6 +230,12 @@ _NOMES_CHAVE = {chave(n): n for n in CLUBES}
 # 1965 em diante (partes 2 e 3): grafias do Ultimate NZ Soccer e da Wikipédia
 REGRAS_ANO: list[tuple[str, str, int, int]] = [   # (regex sobre a chave, nome, ano inicial, ano final); antes das de cima
     (r"^northern (well|wellington)$", "Northern (Wellington)", 1923, 2100),
+    # um clube só, com o nome de hoje (D-03; NZL2-009, 30/12/2026): ultimatenzsoccer.com/DBSouthern/id70.htm "Papanui-Redwood
+    # FORMED 1974 as Papanui Suburbs Working Men's Club. Changed name to Papanui Suburbs in 1983. Changed name to
+    # Papanui-Redwood in 1985" (e a história do clube, sporty.co.nz/papanuiredwoodafc); id71.htm "Parklands United FORMED
+    # 1967 as North Beach United. Changed name to North Beach Parklands in 1984. Changed name to Parklands United in 1996"
+    (r"^papanui( suburbs)?( working mens club)?$|^papanui redwood$", "Papanui Redwood", 1974, 2100),
+    (r"^north beach( united| parklands)?$|^parklands( united)?$|^parlands united$", "Parklands United", 1967, 2100),
     (r"^shamrock (hb|hawke ?s bay)$", "Shamrock (Hawke's Bay)", 1923, 2100),
     (r"^shamrock (chch|christchurch)$", "Shamrock (Christchurch)", 1923, 2100),
     (r"^christchurch city$", "Christchurch City AFC", 1923, 1999),

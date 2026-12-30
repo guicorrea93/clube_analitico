@@ -364,7 +364,7 @@ def _combina(b) -> None:
         # sem a data da Wikipédia, vale a da RSSSF (revisão de 24/12/2026, NZLC-014: 2015 ficava toda sem data), com a nota
         # da data aproximada quando houver
         b.data = data_rsssf.data
-        nd = re.findall(r"data aproximada \(RSSSF[^)]*\)", data_rsssf.nota or "")
+        nd = re.findall(rsssf_oce.NOTA_INCERTA, data_rsssf.nota or "")   # D-246
         # a RSSSF dá o dia que a Wikipédia não dá (ela só o intervalo): sai a nota do intervalo da Wikipédia (RC5-224)
         b.nota = re.sub(r"(?:; )?data entre [^()]*\(a página dá só o intervalo\)(?:; data incerta \(a página: \"[^\"]*\"\))?", "", b.nota or "").strip("; ")
         b.nota = "; ".join(x for x in [b.nota, "data da RSSSF"] + nd if x)

@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 ## 1. O que temos
 
 - **Edições:** 56, de 1970 a 2026; 0 sem jogos.
-- **Jogos:** 7849 (7847 com placar); **gols:** 27683; **gols com autor:** 2894 (10%); **cartões:** 0.
+- **Jogos:** 7849 (7847 com placar); **gols:** 27683; **gols com autor:** 2898 (10%); **cartões:** 0.
 - **Clubes:** 102; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
 - **Classificação final:** 56 edições; **tabelas publicadas guardadas para conferência:** 835 linhas.
-- **No banco:** sim; **último commit do pacote:** 7d95b2cfd.
+- **No banco:** sim; **último commit do pacote:** 7eba611be.
 - **Observação da competição:** 1ª divisão da Nova Zelândia de 1970 a 2026, uma edição por título, como na lista de campeões nacionais da RSSSF: National Soccer League (1970-1992, pontos corridos), Superclub (1993-1995: ligas regionais, fase nacional e mata-mata), Summer Soccer League (1996-1997/98), North e South Island League com final (1999), National League (2000-2003), NZFC/Premiership (2004/05 a 2020/21, liga e mata-mata) e National League (2022-2026: ligas regionais, fase nacional e final). Desde 1993 o campeão é o da final; 2004 e 2021 não tiveram campeão. Sem jogos só a fase nacional de 1994.
 
 ## 2. Edições, fontes e regras
@@ -422,7 +422,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nzl-1.md`):
 
 - NZL1-004 (baixa) C finais (data e prorrogação) — 1993, 1994, 1996, 1996/97, 1997/98, 2001, 2003; 1993, 2012/13, 2015/16, 2024: RSSSF nz93/nz94/nz97/nz01/nz03 só dão o estádio; Wikipédia fr (palmarès) marca "a.p." em 1993, 2012/13 e 2015/16; RSSSF nz2024 e Wikipédia en 2024 "[aet]" | SUGESTÃO: observação "após prorrogação" nessas 4 finais; datas 
-- RC5-424 (baixa) C datas (dia de fonte independente dentro do intervalo, D-245) — 2005/06: RSSSF nz06 l.312 '[Apr 15 or 16]'; a Wikipédia en '2005–06 New Zealand Football Championship' (cópia da coleta data/coleta/nzl-1/wikipedia/2005-06.wiki l.228) dá "'''Game 5''': April-15th: Canterbury United '''2-1''' Tea
 
 ## 10. Arquivos e comandos
 

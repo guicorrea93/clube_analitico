@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 - **Edições:** 98, de 1923 a 2026; 0 sem jogos.
 - **Jogos:** 8360 (8294 com placar); **gols:** 36706; **gols com autor:** 4934 (13%); **cartões:** 0.
-- **Clubes:** 662; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 659; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 98 edições; **tabelas publicadas guardadas para conferência:** 0 linhas.
-- **No banco:** sim; **último commit do pacote:** 16520fc98.
+- **No banco:** sim; **último commit do pacote:** 7d95b2cfd.
 - **Observação da competição:** Copa nacional da Nova Zelândia, de 1923 a 2026 (sem 1937, 1941-1944 e 2020; a de 2021 teve a final em março de 2022). De 1923 a 1964, os jogos que a Wikipédia traz (eliminatórias regionais incompletas; das quartas, ou das finais das ilhas, em diante quase completos); de 1965 a 2026, todas as fases (Ultimate NZ Soccer, conferido com a RSSSF e a Wikipédia). 1952 com dois campeões (taça dividida, D-162).
 
 ## 2. Edições, fontes e regras
@@ -129,7 +129,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1997: 135 clubes
 - 1998: 130 clubes
 - 1999: 132 clubes
-- 2000: 127 clubes
+- 2000: 128 clubes
 - 2001 a 2002: 136 clubes
 - 2003: 131 clubes
 - 2004: 133 clubes
@@ -534,8 +534,10 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/nzl-copa/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 67)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 69)
 
+- **unzs:1999:41:5:** ({'visitante': 'West Harbour'}, 'o adversário é o West Harbour, não o Otahuhu United (que caiu antes, 5-3 para o West Harbour): NZ Herald (Terry Maddaford, "Soccer: Chatham Cup cakewalk for champions Central", maio de 1999): "Suburbs should go at least another round after being drawn against non-league West Harbour"')
+- **unzs:2000:32:1:** ({'mandante': 'Marist Palmerston North'}, 'o mandante é o Palmerston North Marist, como na RSSSF (nz00: "Palm Nth Marist 0-2 Wairarapa United"); o Ultimate NZ Soccer escreve Palmerston North End, que caiu na fase anterior')
 - **wikipedia:1925:491:** ({'especial': 'wo_v'}, '"RSA won by default": W.O. a favor do Palmerston North RSA')
 - **wikipedia:1925:571:** ({'especial': 'wo_v'}, '"RSA won by default": W.O. a favor do Palmerston North RSA')
 - **wikipedia:1928:384:** ({'especial': 'wo_v'}, '"Thistle withdrawn by N.Z.F.A", "Ponsonby win by default": W.O. a favor do Ponsonby (o Auckland Thistle foi tirado da copa pela federação)')
@@ -705,7 +707,6 @@ Uso: clube(nome, ano, alvo=None) -> nome de exibição (ou None). alvo = artigo 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nzl-copa.md`):
 
 - NZLC-005 (media) C jogos (vencedor que não bate com a fase seguinte) — 1979; 1987; 1989; 2000; 1964; 1972; 1999: RSSSF nz79: "Porirua City 1-13 Victoria University"; RSSSF nz87: "Massey University bt Red Sox" (o UNZS dá 1-2) | SUGESTÃO: 1979-0012 mandante "Porirua City" (clube à parte); 1987-0056 vitória do Massey sem placar conhec
-- RC5-386 (baixa) C datas (intervalo escrito por extenso, sem a nota da D-228) — nzl-copa 2002; fij-1 2006: RSSSF nz02 l.528-530 ('Round 3' / '-------' / 'Played May 17 to May 19.') e fiji06 l.275 ('[date unknown, between Sep 18 and Oct 4]'): a página dá o intervalo; D-228 | SUGESTÃO: a nota 'data entre 17 e 19/05 (a página dá
 
 ## 10. Arquivos e comandos
 

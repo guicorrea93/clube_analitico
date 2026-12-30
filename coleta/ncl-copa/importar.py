@@ -139,7 +139,7 @@ def resolver(j: L.Jogo) -> None:
         elif j.pen_m is not None and j.pen_m != j.pen_v:
             j.vencedor = j.mandante if j.pen_m > j.pen_v else j.visitante
     if j.data_aprox:
-        j.obs.append("data aproximada (RSSSF)")
+        j.obs.append(rsssf_oce.nota_incerta(j.data))   # D-246
     if j.aet:
         j.obs.insert(0, "depois da prorrogação")
 

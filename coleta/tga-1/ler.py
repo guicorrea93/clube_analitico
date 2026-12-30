@@ -237,8 +237,8 @@ def ler(e: Edicao) -> tuple[list[J], list[T]]:
                 if re.search(r"\[[A-Z][a-z]{2} \d{1,2}\?\]", mr.group(2)):
                     aprox.add(rod)
         for j in lidos:
-            if j.rodada in aprox and "data aproximada" not in j.nota:
-                j.nota = "; ".join(x for x in (j.nota, "data aproximada (RSSSF)") if x)
+            if j.rodada in aprox and "data incerta" not in j.nota:   # D-246
+                j.nota = "; ".join(x for x in (j.nota, rsssf_oce.nota_incerta(j.data)) if x)
         vistos = set()
         for tb in tabs:
             chave_tb = tuple((r["nome"], r["j"], r["gp"], r["gc"]) for r in tb.linhas)

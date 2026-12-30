@@ -283,7 +283,7 @@ Mapua Rangers,,,NZL,rsssf:Mapua Rangers:2022|unzs:Mapua Rangers:2021-2024|wikipe
 Marist Gisborne,,,NZL,unzs:Marist Gisborne:2000-2001
 Marist Invercargill,,,NZL,rsssf:Invercargill Marist:1985-1987|rsssf:Marist:1976-1986|unzs:Marist Invercargill:1976-1992
 Marist Napier,,,NZL,unzs:Marist Napier:2004-2023
-Marist Palmerston North,,,NZL,rsssf:Marist (Palmerston North):2015|rsssf:Marist Palmerston North:2010-2011|rsssf:Palmerston North Marist:1997-2023|unzs:Marist Palm. North:2004|unzs:Marist Palmerston North:1990-2026|wikipedia:Palmerston North Marist:1994-2026
+Marist Palmerston North,,,NZL,rsssf:Marist (Palmerston North):2015|rsssf:Marist Palmerston North:2010-2011|rsssf:Palmerston North Marist:1997-2023|unzs:Marist Palm. North:2004|unzs:Marist Palmerston North:1990-2026|unzs:Palmerston North End:2000|wikipedia:Palmerston North Marist:1994-2026
 Marist Whangarei,,,NZL,rsssf:Marist:1980|unzs:Marist Whangarei:1980-2004
 Marlborough Sounds,,,NZL,unzs:Marlborough Sounds:1993-1994
 Marlborough United,,,NZL,rsssf:Marlborough:2000|rsssf:Marlborough United:2001-2003|rsssf:Marlborough Utd:1999|unzs:Marlborough United:1999-2003|wikipedia:Marlborough United:2001|wikipedia:Marlborough United (Blenheim):2001
@@ -355,8 +355,6 @@ Ngongotaha Lakes,,,NZL,rsssf:Ngongotaha:2023|unzs:Ngongotaha Lakes:2023|wikipedi
 Nixon Park,,,NZL,rsssf:Nixon Park:2013-2014|unzs:Nixon Park:2013-2014|wikipedia:Nixon Park:2013-2014
 Nomads United,Canterbury,Christchurch,NZL,rsssf:Nomads:1965-2008|rsssf:Nomads United:1961-2023|rsssf:Nomads Utd:1984-1987|unzs:Nomads United:1965-2026|wikipedia:Nomads:1925-1964|wikipedia:Nomads 'A':1933|wikipedia:Nomads (Christchurch):1964|wikipedia:Nomads United:1984-2026|wikipedia:Nomads United (Christchurch):1982-2008
 Nomads United B,Canterbury,Christchurch,NZL,wikipedia:Nomads 'B':1933
-North Beach Parklands,,,NZL,rsssf:North Beach:1985|rsssf:North Beach-Parklands:1984|unzs:North Beach Parklands:1984-1995
-North Beach United,,,NZL,rsssf:North Beach United:1982-1983|unzs:North Beach United:1982-1983
 North Canterbury United,,,NZL,rsssf:North Canterbury United:2004-2006|rsssf:North Canterbury Utd:2003-2007|rsssf:Nth Canterbury Utd:2005|unzs:North Canterbury United:2003-2008
 North End United,,,NZL,rsssf:North End:1976-1985|rsssf:North End United:1974-1989|rsssf:North End Utd:1984-1987|rsssf:Northern United:1982|unzs:North End United:1973-1990|wikipedia:North End United:1973-1989|wikipedia:North End United (Dunedin):1973-1990
 North Force,,,NZL,rsssf:North Force FC:2008|unzs:North Force:2008|wikipedia:North Force (Whangarei):2008
@@ -389,7 +387,7 @@ Oratia United,Auckland,Auckland,NZL,rsssf:Oratia:1982-1999|rsssf:Oratia United:1
 Oratia Wanderers,,,NZL,rsssf:Oratia Wanderers:2000-2003|unzs:Oratia Wanderers:2000-2003
 Otago University,,,NZL,rsssf:Otago University:1987-2024|rsssf:Otago University AFC:2023|rsssf:University:1965-1969|unzs:Otago University:1965-2026|wikipedia:Otago University:1965-2026|wikipedia:Otago University AFC:2015-2026
 Otahuhu Rangers,,,NZL,rsssf:Otahuhu Rangers:1965-1967|unzs:Otahuhu Rangers:1965-1967
-Otahuhu United,,,NZL,rsssf:Otahuhu:1999|rsssf:Otahuhu United:1983-2021|rsssf:Otahuhu Utd:1985-1998|unzs:Otahuhu U:1984|unzs:Otahuhu United:1983-2026|wikipedia:Otahuhu United:1983-2026
+Otahuhu United,,,NZL,rsssf:Otahuhu United:1983-2021|rsssf:Otahuhu Utd:1985-1998|unzs:Otahuhu U:1984|unzs:Otahuhu United:1983-2026|wikipedia:Otahuhu United:1983-2026
 Otaki,,,NZL,rsssf:Otaki:2002|unzs:Otaki:1991-2002
 Otaki Purutaitama,,,NZL,rsssf:Otaki Purutaitama:2019|unzs:Otaki Purutaitama:2019|wikipedia:Otaki Purutaitama:2019
 Otangarei United,Northland,Whangarei,NZL,rsssf:Otangarei United:1965-1966|unzs:Otangarei United:1965-1966|wikipedia:Otangarei United:1961|wikipedia:Otangarei United (Whangarei):1965-1966
@@ -413,12 +411,11 @@ Palmerston North United,,,NZL,rsssf:Palmerston North United:2025|unzs:Palmerston
 Papakura,,,NZL,rsssf:Papakura:2002-2006|rsssf:Papakura City:2001|unzs:Papakura:2001-2006|wikipedia:Papakura:2002-2006
 Papakura City,,,NZL,rsssf:Papakura:1971-1976|rsssf:Papakura City:1975-2023|rsssf:Papakura Cty:2021|unzs:Papakura City:1968-2026|wikipedia:Papakura City:1971-2026|wikipedia:Papakura City FC:2015
 Papamoa,,,NZL,rsssf:Papamoa:2014-2019|rsssf:Papamoa FC:2022|rsssf:Papamoa Premiers:2021|unzs:Papamoa:1999-2026|wikipedia:Papamoa:2014-2026|wikipedia:Papamoa FC:2026
-Papanui Redwood,,,NZL,rsssf:Papanui Redwood:2002|unzs:Papanui Redwood:2002
-Papanui Suburbs,,,NZL,rsssf:Papanui:1977-1985|rsssf:Papanui Suburbs:1976|rsssf:Papanui-Redwood:1986|unzs:Papanui Suburbs:1976-1986|wikipedia:Papanui Suburbs:1976-1979
+Papanui Redwood,,,NZL,rsssf:Papanui:1977-1985|rsssf:Papanui Redwood:2002|rsssf:Papanui Suburbs:1976|rsssf:Papanui-Redwood:1986|unzs:Papanui Redwood:2002|unzs:Papanui Suburbs:1976-1986|wikipedia:Papanui Suburbs:1976-1979
 Papatoetoe,Auckland,Auckland,NZL,rsssf:Papatoetoe:1965-2021|rsssf:Papatoetoe AFC:2008-2023|unzs:Papatoetoe:1965-2026|wikipedia:Papatoetoe:1963-2026|wikipedia:Papatoetoe (soccer):1967|wikipedia:Papatoetoe AFC:2022
 Papatoetoe United,,,NZL,rsssf:Papatoetoe United:2013-2018|rsssf:Papatoetoe Utd:2015|unzs:Papatoetoe United:2013-2018|wikipedia:Papatoetoe United:2013-2018
 Paraparaumu United,,,NZL,rsssf:Paraparaumu:2000|rsssf:Paraparaumu United:1999|rsssf:Paraparaumu Utd:1999|unzs:Paraparaumu United:1991-2000|wikipedia:Paraparaumu United:1992-1999
-Parklands United,,,NZL,rsssf:Parklands United:2014-2023|rsssf:Parlands United:2021|unzs:Parklands United:2014-2026|wikipedia:Parklands United:2014-2026
+Parklands United,,,NZL,rsssf:North Beach:1985|rsssf:North Beach United:1982-1983|rsssf:North Beach-Parklands:1984|rsssf:Parklands United:2014-2023|rsssf:Parlands United:2021|unzs:North Beach Parklands:1984-1995|unzs:North Beach United:1982-1983|unzs:Parklands United:2014-2026|wikipedia:Parklands United:2014-2026
 Peringa United,,,NZL,rsssf:Peringa United:2003-2023|unzs:Peringa United:2003-2024|wikipedia:Peringa United:2003-2024|wikipedia:Peringa United (New Plymouth):2003-2005
 Petone,Wellington,Lower Hutt,NZL,rsssf:Petone:1949-2022|rsssf:Petone FC:2023|unzs:Petone:1965-2026|unzs:Petone Wests:2005|wikipedia:Petone:1926-2026|wikipedia:Petone FC:1930-2015|wikipedia:Petone Settlers:1949
 Picton United,,,NZL,rsssf:Picton United:1976|unzs:Picton United:1976
@@ -626,7 +623,7 @@ West Coast Rangers,Auckland,Auckland,NZL,rsssf:West Coast Rangers:2021-2023|unzs
 West End,,,NZL,rsssf:West End:2009-2021|unzs:West End:2009-2024|wikipedia:West End:2014-2024
 West End United,,,NZL,rsssf:West End United:2016|unzs:West End United:2016|wikipedia:West End:2016|wikipedia:West End United:2016
 West Hamilton United,,,NZL,rsssf:West Hamiltoin United:2021|rsssf:West Hamilton:1999-2022|rsssf:West Hamilton United:2000-2023|unzs:West Hamilton United:1999-2026|wikipedia:West Hamilton United:2003-2026
-West Harbour,,,NZL,rsssf:West Harbour:1998-1999|unzs:West Harbour:1991-1999|wikipedia:West Harbour:1995|wikipedia:West Harbour (Auckland):1994-1997
+West Harbour,,,NZL,rsssf:Otahuhu:1999|rsssf:West Harbour:1998-1999|unzs:Otahuhu United:1999|unzs:West Harbour:1991-1999|wikipedia:Otahuhu United:1999|wikipedia:West Harbour:1995|wikipedia:West Harbour (Auckland):1994-1997
 Western (Taranaki),Taranaki,,NZL,rsssf:Western (Taranaki):2009|unzs:Western (Taranaki):2008-2009
 Western AFC,Canterbury,Christchurch,NZL,rsssf:Western:1965-2023|rsssf:Western (Canterbury):2009|rsssf:Western AFC:1961-2021|unzs:Western:1965-2026|unzs:Western (Canterbury):2009|unzs:Western AFC:1952|wikipedia:Western:1926-2025|wikipedia:Western (Christchurch):1962-2007|wikipedia:Western A.F.C.:1956-2010|wikipedia:Western AFC:1974-2026
 Western City,,,NZL,rsssf:Western City:1998-1999|unzs:Western City:1996-1999|wikipedia:Western City (Hamilton):1999

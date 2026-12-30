@@ -4,7 +4,7 @@ Gerado por `python coleta/nzl-2/importar.py`. Pacote em `data/coleta/nzl-2/pacot
 
 ## Resumo
 
-- 57 edições (1970-2026), 20670 jogos, 74060 gols, 241 clubes.
+- 57 edições (1970-2026), 20670 jogos, 74060 gols, 239 clubes.
 - Parte 1 (1970-1992): 23 edições, 6904 jogos, 121 clubes; campeão em 1970, 1971, 1972, 1973, 1974, 1975.
 - Parte 2 (1993-2003): 11 edições, 5123 jogos, 128 clubes; campeão em 2000, 2001, 2002.
 - Parte 3 (2004-2020): 17 edições, 6542 jogos, 89 clubes; campeão em nenhuma.
@@ -187,15 +187,15 @@ Gerado por `python coleta/nzl-2/importar.py`. Pacote em `data/coleta/nzl-2/pacot
 - 1998, Central League: Lower Hutt City 22/14/0/8/51/31/42 x jogos 22/14/0/8/52/31/42; Island Bay United 22/7/3/12/37/53/24 x jogos 22/7/3/12/37/54/24
 - 1999, Central League: Waterside Karori 22/16/3/3/59/26/51 x jogos 22/16/3/3/59/25/51; Paraparaumu United 22/13/3/6/66/27/42 x jogos 22/13/3/6/65/27/42
 - 1999, Southern League Sul: Dunedin Technical B 18/15/2/1/58/15/47 x jogos 18/15/2/1/68/15/47; Caversham B 18/12/2/4/44/16/38 x jogos 18/12/2/4/42/16/38; Mosgiel 18/9/0/9/46/29/27 x jogos 18/9/0/9/47/29/27; Waihopai 18/3/1/14/32/52/10 x jogos 18/2/1/15/29/55/7; Timaru City 18/0/0/18/11/106/0 x jogos 18/1/0/17/14/102/3
-- 2000: 427 jogos das ligas regionais com a data da RSSSF
+- 2000: 431 jogos das ligas regionais com a data da RSSSF
 - 2001: 429 jogos das ligas regionais com a data da RSSSF
 - 2001, Football South Premier League: Roslyn-Wakari 18/4/2/11/18/55/14 x jogos 18/4/2/12/18/55/14
-- 2002: 419 jogos das ligas regionais com a data da RSSSF
+- 2002: 431 jogos das ligas regionais com a data da RSSSF
 - 2002, Capital Premier League: Wellington Marist 18/3/5/10/24/50/11 x jogos 18/3/5/10/24/50/14
 - 2003: 399 jogos das ligas regionais com a data da RSSSF
 - 2003, Football South Premier League: Mosgiel 16/3/2/11/35/53/11 x jogos 16/3/2/11/35/54/11
-- 2004: 452 jogos das ligas regionais com a data da RSSSF
-- 2005: 312 jogos das ligas regionais com a data da RSSSF
+- 2004: 468 jogos das ligas regionais com a data da RSSSF
+- 2005: 314 jogos das ligas regionais com a data da RSSSF
 - 2005, Central League: Gisborne City 18/10/4/4/49/23/34 x jogos 18/10/4/4/53/23/34; Red Sox Manawatu 18/0/2/16/8/64/2 x jogos 18/0/2/16/8/68/2
 - 2008, Mainland Premier League: Nelson Suburbs 21/17/4/0/62/10/55 x jogos 21/16/4/1/59/13/52; Western AFC 21/9/1/11/32/31/28 x jogos 21/8/2/11/30/32/26; Ferrymead Bays 21/5/4/12/30/44/19 x jogos 21/6/5/10/34/39/23
 - 2008, Football South Premier League: Queenstown Rovers 15/6/2/6/25/41/20 x jogos 15/6/2/7/25/41/20; Green Island 15/4/2/8/18/43/14 x jogos 15/4/2/9/18/43/14

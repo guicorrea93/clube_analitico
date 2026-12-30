@@ -31,7 +31,7 @@ import wikipedia_nz  # noqa: E402
 from clubes_nzl import CLUBES, clube  # noqa: E402
 from edicoes import (EDICOES, ELIM, FINAL, LIGA, NACIONAL, PACOTE, PASTA_DADOS, PRELIM, REGIONAL, RELATORIO, SEMI, SLUG,  # noqa: E402
                      UNICA, Edicao)
-from explicacoes import EXPLICACOES, OGOL_NOMES, WIKI_FORA  # noqa: E402
+from explicacoes import AUTORES, EXPLICACOES, OGOL_NOMES, WIKI_FORA  # noqa: E402
 from ler import campeoes  # noqa: E402
 
 FASES_LIGA = (UNICA, LIGA, NACIONAL)
@@ -283,12 +283,15 @@ def gravar(eds: list[dict]) -> None:
             if j.correcao:
                 obs.append(f"corrigido: {j.correcao}")
             sep = autores.gols(j.gols_texto, j.gm, j.gv, j.pagina) if j.gols_texto and not esp else None
+            fonte_gol = "RSSSF"
+            if not sep and not esp and (au := AUTORES.get((j.pagina, j.linha))):   # autores de outra fonte (NZL1-004)
+                sep, fonte_gol = autores.gols(au[0], j.gm, j.gv, j.pagina), au[1]
             if gm is not None:
                 n_gols += gm + gv
             if sep:
                 for lado, clube_gol in ((sep[0], j.mandante), (sep[1], j.visitante)):
                     for jog, mi, ac, tipo in lado:
-                        go_l.append([pid, clube_gol, jog, mi if mi is not None else "", ac or "", tipo, "RSSSF"])
+                        go_l.append([pid, clube_gol, jog, mi if mi is not None else "", ac or "", tipo, fonte_gol])
                 n_autor += gm + gv
             fonte = {"rodadas": "RSSSF", "matriz": "RSSSF", "ogol": "ogol", "wikipedia": "Wikipédia",
                      "soccerassociation": "soccerassociation.com"}[j.origem]
@@ -424,7 +427,8 @@ def relatorio(eds: list[dict]) -> None:
            "soccerassociation.com não tem (nomes trocados pelo ogol em 2026: `explicacoes.OGOL_NOMES`).",
            "- **soccerassociation.com** (`baixar_soccerassociation.py`, 2022-2026): data dos jogos das matrizes da Wikipédia.",
            "- **Ultimate NZ Soccer**: só para conferir 2026 (ligas regionais nas páginas baixadas pela nzl-2, fase nacional em "
-           "`data/coleta/nzl-1/unzs/`, `baixar_unzs.py`).",
+           "`data/coleta/nzl-1/unzs/`, `baixar_unzs.py`) e os autores da final de 1994 (\"National League Grand Finals\", "
+           "NZRepSoccer/id154.htm; `explicacoes.AUTORES`, NZL1-004).",
            "- A ESPN não cobre a Nova Zelândia.", "",
            "## Correções e decisões", ""]
     import explicacoes as ex

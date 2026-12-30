@@ -40,7 +40,8 @@ def _sim(a: str, b: str) -> float:
 # abreviações da RSSSF nas ligas regionais (revisão de 29/12/2026, RC5-423): "Fencibles Utd", "Glenfield Rov", "Otago Uni",
 # "Wanganui Ath", "Nelson Sub B", "Dunedin Tech", "Chch City", "Oly Wellington", "Mt Wellington"
 _EXPANDE = {"utd": "united", "u": "united", "rov": "rovers", "uni": "university", "univ": "university", "ath": "athletic",
-            "sub": "suburbs", "tech": "technical", "t": "technical", "chch": "christchurch", "mt": "mount", "oly": "olympic"}
+            "sub": "suburbs", "tech": "technical", "t": "technical", "chch": "christchurch", "mt": "mount", "oly": "olympic",
+            "nthn": "northern", "nth": "north"}   # "Nthn Hearts" (RC5-451), "Nth Wellington"
 
 
 def _abrev(nome: str, clube: str) -> bool:
@@ -95,11 +96,13 @@ def completar(ano: int, jogos: list[dict], nomes: dict) -> int:
             s = max([_sim(base, cb)] + [_sim(base, x) for x in outros])
             if s > nota:
                 melhor, nota = c, s
-        if nota < 0.9:
-            # a abreviação da RSSSF, só quando um único clube do ano serve (RC5-423)
+        if nota < 1.0:
+            # a abreviação da RSSSF, só quando um único clube do ano serve (RC5-423); ela vale antes da semelhança, que dava
+            # "Western S" ao Western AFC (o "Western" é começo de "Western S"; revisão de 30/12/2026, RC5-451)
             serve = {c for c in grupo_de if c.endswith(" B") == reserva and any(
                 _abrev(base, x) for x in [re.sub(r" [BC]$", "", c)] + [k.split(":", 1)[1] for k in nomes.get(c, {})])}
-            melhor, nota = (serve.pop(), 0.9) if len(serve) == 1 else (None, 0.0)
+            if len(serve) == 1:
+                melhor, nota = serve.pop(), 0.9
         cache[nome] = melhor if nota >= 0.9 else None
         return cache[nome]
 

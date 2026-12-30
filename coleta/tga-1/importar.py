@@ -314,8 +314,8 @@ def gravar(eds: list[dict]) -> None:
             gm, gv, esp, obs = placar_oficial(j)
             if j.nota and not re.fullmatch(r"\s*(at |aet|\d)", j.nota) and (not esp or esp == "awd"):
                 obs.append(j.nota)   # no "awd", a nota da página diz o motivo (revisão de 23/12, RC5-139)
-            elif esp and "data aproximada (RSSSF)" in j.nota:
-                obs.append("data aproximada (RSSSF)")
+            elif esp and (mi := re.search(rsssf_oce.NOTA_INCERTA, j.nota)):   # D-246
+                obs.append(mi.group(0))
             # o intervalo de datas (sem data, D-228) fica na observação também quando a nota da página não entra
             for x in re.findall(r"data entre [^()]*\(a página dá só o intervalo\)(?:; data incerta \(a página: \"[^\"]*\"\))?", j.nota or ""):
                 if not any(x in o for o in obs):

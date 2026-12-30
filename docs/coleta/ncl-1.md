@@ -25,7 +25,7 @@ Gerado por `python coleta/ncl-1/importar.py`. Pacote em `data/coleta/ncl-1/pacot
 - `newcal2011 / 139`: vitória dada ao Hienghène sem gols ("awarded 0-0 win"); em campo, 0-4.
 - `newcal01 / 54`: abandonado na prorrogação por falta de luz ("abd in extra time due to poor light"); o replay de 03/11 vale.
 - `newcal01 / 57`: replay da volta da semifinal, em Koné ("Second Leg Replay [Koné, Nov 3]"); antes ficava com a data do jogo abandonado.
-- `newcal01 / 60`: data aproximada da final ("[Stade Numa-Daly, Nouméa, Nov 18?]"; o leitor não acha a data depois do estádio).
+- `newcal01 / 60`: data incerta da final ("[Stade Numa-Daly, Nouméa, Nov 18?]"; o leitor não acha a data depois do estádio).
 - tabela `newcal09`, linha 68, fora da conferência: tabela do playoff com os resultados de campo (antes da decisão da comissão que deu o jogo ao Lössi).
 
 ## Divergências que ficam (erro ou falta na própria página)

@@ -216,6 +216,15 @@ def _intervalo(s: str) -> tuple[tuple[int, int, None], str] | None:
     return None
 
 
+# o dia marcado como incerto na página ("[May 18?]"): fica o dia, com a nota da D-246 (revisão de 30/12/2026: antes
+# "data aproximada (RSSSF)"); NOTA_INCERTA acha as duas formas (a do dia e a do intervalo, com o texto da página)
+NOTA_INCERTA = r"data incerta \(a página: (?:\d{2}/\d{2}\?|\"[^\"]*\")\)"
+
+
+def nota_incerta(data: str | None) -> str:
+    return f"data incerta (a página: {data[8:10]}/{data[5:7]}?)" if data else "data incerta"
+
+
 def intervalo(s: str) -> tuple[tuple[int, int, None], str] | None:
     """_intervalo(); com o "?" da página ("Mar 2,3?", "between Jan 24 and Feb 21?"), também a nota da D-246: "data entre 2 e
     3/03 (a página dá só o intervalo); data incerta (a página: "Mar 2,3?")" (revisão de 29/12/2026, RC5-425)."""
@@ -485,7 +494,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
     secao, fase, grupo = "", "", ""
     rodada: int | None = None
     data: str | None = None
-    data_obs = ""   # nota dos jogos sem data própria: "data aproximada (RSSSF)" ("[May 18?]") ou a data desconhecida
+    data_obs = ""   # nota dos jogos sem data própria: "data incerta (a página: 18/05?)" ("[May 18?]") ou a data desconhecida
     nota_uma = ""   # texto da linha de data ("[Jun 8, replay]"): só para o primeiro jogo de baixo
     ano = ano_ini
     ultimo_mes: int | None = None
@@ -573,7 +582,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             data = fixa_data(md) if md else None
             if tipo == "intervalo":
                 data = None   # D-228: o intervalo fica sem data (o fixa_data só acompanha o ano)
-            data_obs = "data aproximada (RSSSF)" if tipo == "aprox" else txt if tipo in ("zera", "intervalo") else ""
+            data_obs = nota_incerta(data) if tipo == "aprox" else txt if tipo in ("zera", "intervalo") else ""
             nota_uma = txt if tipo not in ("zera", "intervalo") else ""
             continue
         if ult_jogo is not None and s.startswith("[") and (i - ult_l) <= 2:
@@ -645,7 +654,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
                 continue
             data = fixa_data(md) if md else None
             # "Round 5 [Jun 24?]": data aproximada (revisão de 23/12, FIJ2-010: antes saía como certa)
-            data_obs, nota_uma = ("data aproximada (RSSSF)" if md and re.search(r"\d\s*\?", resto) else ""), ""
+            data_obs, nota_uma = (nota_incerta(data) if md and re.search(r"\d\s*\?", resto) else ""), ""
             # "Round 1: 16 Aug  Atlanta 3-3 Boca" (jogo na mesma linha) não acontece; segue
             continue
         if re.match(r"^played\s", s, re.I) and not _jogo(l) and (mi := intervalo(s.rstrip(". "))):
@@ -656,7 +665,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
         if _linha_de_data(s):
             md = achar_data(s)
             data = fixa_data(md) if md else data
-            data_obs = "data aproximada (RSSSF)" if md and s.rstrip("]): ").endswith("?") else ""
+            data_obs = nota_incerta(data) if md and s.rstrip("]): ").endswith("?") else ""
             nota_uma = ""
             continue
         j = _jogo(l)
@@ -673,7 +682,7 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             nota = j["nota"]
             depois = ""   # com a nota aberta, a nota da data só entra depois do fim dela (RC5-139: "...but Lautoka used; data
             if not j["data"]:   # desconhecida (RSSSF: "Jun") an ineligible player")
-                for x in (nota_uma, data_obs if d or not data_obs.startswith("data aproximada") else ""):
+                for x in (nota_uma, data_obs if d or not data_obs.startswith("data incerta") else ""):
                     if x and j["aberta"]:
                         depois = (depois + "; " if depois else "") + x
                     elif x:
@@ -731,7 +740,10 @@ def _continuados(jogos: list[Jogo]) -> None:
         continuado = re.search(r"continu|resum|complet|finished on|played on", j.nota, re.I)
         for k in jogos[i + 1:i + 400]:
             if k.mandante == j.mandante and k.visitante == j.visitante and k.especial != "duplicado":
-                if re.search(r"\bremaining \d+'|\bsecond half\b", k.nota, re.I) and j.especial in ("", "abd") and j.data:
+                # a 1ª linha é o jogo abandonado ("Manu Ura abd TAC") e a 2ª tem placar (revisão de 30/12/2026, RC5-452:
+                # antes um "abandoned in second half" com placar se juntaria a um jogo anterior do mesmo mando)
+                if re.search(r"\bremaining \d+'|\bsecond half\b", k.nota, re.I) and j.especial == "abd" and j.gm is None \
+                        and k.gm is not None and k.especial in ("", "abd") and j.data:
                     # completado do minuto em que parou ("[Nov 28] Manu Ura 7-1 TAC [remaining 19']"; "second half"): um
                     # jogo só, com o placar final, a data do início e a nota (D-259; D-261 do Guilherme, 29/12/2026)
                     resto = re.sub(r"(?i)\b(remaining \d+'|second half)|data desconhecida \(RSSSF: [^)]*\)", "", k.nota)

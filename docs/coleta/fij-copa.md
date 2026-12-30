@@ -4,7 +4,7 @@ Gerado por `python coleta/fij-copa/importar.py`. Pacote em `data/coleta/fij-copa
 
 ## Resumo
 
-- 35 edições (1991 a 2026; não houve em 2021, pela covid), 518 jogos, 1174 gols.
+- 35 edições (1991 a 2026; não houve em 2021, pela covid), 518 jogos, 1175 gols.
 - Escopo aprovado pelo Guilherme em 16/12/2026 (docstring de `coleta/fij-copa/importar.py`): a FACT, copa nacional de Fiji, entre os distritos da 1ª divisão (os times da `fij-1`). Ficam para a fase 4 o Inter-District Championship (IDC), a Battle of the Giants, a Champions versus Champions (supercopa) e o National Club Championship.
 - 1997: título dividido entre Ba e Labasa (0-0 na final): co-campeões, sem vice.
 
@@ -38,7 +38,7 @@ Gerado por `python coleta/fij-copa/importar.py`. Pacote em `data/coleta/fij-copa
 | 2008 | 23 | 23 | 49 | Navua | Labasa | - | 2/0 | dois grupos de 5, semifinais e final |
 | 2009 | 23 | 23 | 43 | Navua | Lautoka | - | 1/1 | dois grupos de 5, semifinais e final |
 | 2010 | 23 | 23 | 41 | Ba FC | Navua | - | 2/0 | dois grupos de 5, semifinais e final |
-| 2011 | 20 | 23 | 31 | Rewa | Labasa | - | 2/0 | dois grupos de 5, semifinais e final (jogos incompletos: 3 sem resultado na RSSSF) |
+| 2011 | 20 | 23 | 32 | Rewa | Labasa | - | 2/0 | dois grupos de 5, semifinais e final (jogos incompletos: 3 sem resultado na RSSSF) |
 | 2012 | 23 | 23 | 45 | Suva | Ba FC | - | 0/2 | dois grupos de 5, semifinais e final |
 | 2013 | 15 | 16 | 33 | Nadi | Ba FC | Rewa | 2/0 | dois grupos de 4, semifinais, 3º lugar e final (jogos incompletos: 1 sem resultado na RSSSF) |
 | 2014 | 16 | 16 | 40 | Nadi | Suva | Labasa | 2/0 | dois grupos de 4, semifinais, 3º lugar e final |

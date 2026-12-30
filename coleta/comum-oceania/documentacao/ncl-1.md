@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 2473 (2468 com placar); **gols:** 9963; **gols com autor:** 188 (2%); **cartões:** 0.
 - **Clubes:** 63; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 76 edições; **tabelas publicadas guardadas para conferência:** 296 linhas.
-- **No banco:** sim; **último commit do pacote:** fcad2ea49.
+- **No banco:** sim; **último commit do pacote:** 16520fc98.
 - **Observação da competição:** 1ª divisão da Nova Caledônia de 1950 a 2026, uma edição por título, como na lista de campeões da RSSSF: campeonato territorial entre os campeões regionais (até 2001), liga da Grande Terre e playoff nacional com o campeão das ilhas (2002-2011) e Super Ligue (2012 em diante). Sem campeão em 1955 e 2024 (fora). Até 1996 quase só o campeão; jogos desde 1999 (e a final em parte dos anos antes). Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota; a classificação traz os pontos oficiais.
 
 ## 2. Edições, fontes e regras
@@ -424,7 +424,7 @@ Registradas em `coleta/ncl-1/explicacoes.py`; cada uma também aparece no relat�
 - **newcal2011 · 139:** ({'especial': 'wo_m', 'gm': 0, 'gv': 4}, 'vitória dada ao Hienghène sem gols ("awarded 0-0 win"); em campo, 0-4')
 - **newcal01 · 54:** ({'especial': 'anulado'}, 'abandonado na prorrogação por falta de luz ("abd in extra time due to poor light"); o replay de 03/11 vale')
 - **newcal01 · 57:** ({'data': '2001-11-03'}, 'replay da volta da semifinal, em Koné ("Second Leg Replay [Koné, Nov 3]"); antes ficava com a data do jogo abandonado')
-- **newcal01 · 60:** ({'data': '2001-11-18'}, 'data aproximada da final ("[Stade Numa-Daly, Nouméa, Nov 18?]"; o leitor não acha a data depois do estádio)')
+- **newcal01 · 60:** ({'data': '2001-11-18', 'nota': 'data incerta (a página: 18/11?)'}, 'data incerta da final ("[Stade Numa-Daly, Nouméa, Nov 18?]"; o leitor não acha a data depois do estádio)')
 
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 1)
 

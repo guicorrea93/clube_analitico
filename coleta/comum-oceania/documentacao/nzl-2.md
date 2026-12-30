@@ -6,9 +6,9 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 - **Edições:** 57, de 1970 a 2026; 0 sem jogos.
 - **Jogos:** 20670 (20636 com placar); **gols:** 74060; **gols com autor:** 51 (0%); **cartões:** 0.
-- **Clubes:** 241; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
+- **Clubes:** 239; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 9 edições; **tabelas publicadas guardadas para conferência:** 2396 linhas.
-- **No banco:** sim; **último commit do pacote:** 7d95b2cfd.
+- **No banco:** sim; **último commit do pacote:** 7eba611be.
 - **Observação da competição:** 2º nível da Nova Zelândia, que nunca teve 2ª divisão nacional: as ligas regionais em paralelo, que aqui são os grupos de uma edição por ano: abaixo da National Soccer League (1970-1992) e da fase regional da Superclub (1993-1995), a Northern, a Central e a Southern League; ao lado da liga nacional de verão (1996-1998, 2004-2020), as ligas regionais de inverno; abaixo da liga nacional de inverno (1999-2003), as ligas das federações; de 2021 em diante, as ligas logo abaixo das ligas regionais que são a 1ª fase da National League (NRFL Championship, Capital e Central Federation League ou Central League 2, Canterbury, Football South e Nelson). O campeão da edição é o vencedor do playoff de acesso entre os campeões regionais (1970-1975 e 2000-2002); nos outros anos não houve decisão nacional e a edição fica sem campeão, com o campeão de cada liga no 1º lugar do grupo. Jogos e tabelas do Ultimate NZ Soccer; os playoffs e as tabelas de Canterbury e Nelson (2023-2025), da RSSSF.
 
 ## 2. Edições, fontes e regras
@@ -90,7 +90,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1970s | 10 | 1619 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 4173 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 10 | 4159 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
-| 2000s | 10 | 4584 | 52% | 0% | 53% | 0% | 0% | 0% | 0% | 0.0 |
+| 2000s | 10 | 4584 | 53% | 0% | 54% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 10 | 3754 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 | 2020s | 7 | 2381 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0.0 |
 
@@ -419,7 +419,10 @@ Decisões:
   dois ("FC Nelson", "FC Nelson B", "Nelson Suburbs B", "Nelson Suburbs C"), como na nzl-copa (corrigida em 23/12/2026);
   pela D-165 (23/12/2026) ele continua o Nelson United (fusão de 2011), com o nome da nzl-1; o New Plymouth Old Boys é o
   New Plymouth Rangers (D-160); Naenae Old Boys = Naenae, Gisborne City Marist = Gisborne City, Rangers AFC Blenheim =
-  Blenheim Rangers, os nomes da nzl-copa (NZL2-009);
+  Blenheim Rangers, os nomes da nzl-copa (NZL2-009); "Papanui Working Mens Club" (1979) = Papanui Redwood e "Parklands"
+  (1996) = Parklands United, pelas páginas de clube do Ultimate NZ Soccer (DBSouthern/id70: "FORMED 1974 as Papanui
+  Suburbs Working Men's Club..."; id71: "FORMED 1967 as North Beach United. Changed name to North Beach Parklands in 1984.
+  Changed name to Parklands United in 1996"), com o nome de hoje, como na nzl-copa (D-03; 30/12/2026);
 - "Manawatu" da Central Federation League de 2004 = Manawatu AFC (o clube da liga nacional de 2000-2003, "Manawatu
   AFC (n)" na RSSSF), não a franquia YoungHeart Manawatu (liga de franquias de 2004/05);
 - "Tauranga City United" (2000-2017) = Tauranga City, pela regra da nzl-1 (corrigido em 23/12/2026: antes 2000 ficava à
@@ -449,7 +452,7 @@ da RSSSF) ou "honra" (quadro de honra, só para conferir: não entra em nomes_fo
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nzl-2.md`):
 
 - NZL2-009 (media) E identidade (nomes diferentes dos da nzl-copa) — 1970-1974, 1979, 1996, 2004, 2023-2025: Regra comum: clube com outro nome continua o mesmo clube; o painel junta pelo nome, e o mesmo clube aparece com dois nomes (nzl-2 x nzl-copa) | SUGESTÃO: nas 3 certas, o nome da nzl-copa (Naenae, Gisborne City, Blenheim 
-- RC5-423 (baixa) C datas (motivo do achado da coleta; datas que a página tem) — 2000-2005: A página TEM os 3 na seção da liga: nz00 l.781-789 'Round 8 [Apr 25] Hamilton W 3-1 East Coast Bays'; nz00 l.2054-2056 'Round 9 [May 27] Caversham 2-0 Otago Uni'; nz01 l.836-838 'Round 11 [Jun 4] East Coast Bays 1-3 Glen
+- RC5-451 (baixa) C datas (abreviações da RSSSF que o casamento ainda não pega) — 2000; 2004; 2005: A página tem os 17 com data, mesmo mando e placar: nz00 l.2142 'Round 17 [Jul 22] Caversham 8-0 Nthn Hearts' (e l.2152, 2161, 2166); nz04 l.708 'Round 2 [Apr 10] Western S 1-3 Miramar' (e l.715, 730, 747, 757, 765, 784, 
 
 ## 10. Arquivos e comandos
 

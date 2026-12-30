@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 102 (96 com placar); **gols:** 448; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 13; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 4 edições; **tabelas publicadas guardadas para conferência:** 24 linhas.
-- **No banco:** ainda não; **último commit do pacote:** 66d93b53.
+- **No banco:** sim; **último commit do pacote:** c930d3c16.
 - **Observação da competição:** 2ª divisão da Samoa Americana: a Division 2 da FFAS Senior League, a única que o país teve (2012 a 2015; antes e depois, uma liga só). 4 edições, pela RSSSF; 2012 e 2013 completas, com o playoff de acesso de 2013 contra o 7º da Divisão 1; 2014 e 2015 com parte dos jogos.
 
 ## 2. Edições, fontes e regras
@@ -165,11 +165,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None).
 
 - Division 2 da FFAS Senior League, 2012-2015 (4 edições); o playoff de 2013 como fase; o de 2012 sem placar, só na observação (FC SKBC e Taputimu Youth estão na Divisão 1 de 2013).
 - 2014 sem as rodadas 7 a 9 e a tabela final só com os 3 primeiros; 2015 só com as rodadas 1 a 4 e um jogo de 07/11, e a classificação só com os pontos dos 2 primeiros (o Pago Youth com 12 não fecha com os jogos conhecidos).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/asa-2.md`):
-
-- ASA2-003 (baixa) C W.O. (bt/lt) — 2015: RSSSF amsamoa2015 (linha 137): "Black Roses bt Pago Youth [Cup Match; Black Roses win Cup]"; FFAS (archives-765): o Black Roses "wrested the Division 2 FFAS National Cup away from Pago Youth" em 07/11: jogo disputado, pl
-- ASA2-004 (baixa) B excluídos na classificação (regra) — 2015: RSSSF amsamoa2015 (linhas 143-145): "-.Vaitogi United excluded after two forfeits", "-.Tafuna Jets excluded after two forfeits", sem posição. Na sam-2 de 2021 a mesma coleta deixou os excluídos com resultados anulados fo
 
 ## 10. Arquivos e comandos
 

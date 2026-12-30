@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 1995 (1944 com placar); **gols:** 8715; **gols com autor:** 4580 (53%); **cartões:** 0.
 - **Clubes:** 48; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 28 edições; **tabelas publicadas guardadas para conferência:** 403 linhas.
-- **No banco:** sim; **último commit do pacote:** 222315857.
+- **No banco:** sim; **último commit do pacote:** 7d95b2cfd.
 - **Observação da competição:** 2ª divisão da ilha de Tahiti (Polinésia Francesa), abaixo da 1ª divisão, de 1965 a 2025/26, com muitos nomes: Première Division, Division 1, Division d'Excellence, Division 2, Ligue Vini e Ligue 2. Até 2004/05 quase só o campeão; jogos de 2005/06 a 2014/15 (RSSSF) e de 2017/18 a 2025/26 (FTF). Entram os playoffs mistos e as barragens com a 1ª divisão; o campeão é o 1º da 2ª divisão, mesmo quando é um time B sem direito ao acesso. Em 2026/27 a liga acabou: os clubes foram para a 1ª.
 
 ## 2. Edições, fontes e regras
@@ -399,10 +399,6 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 - 2ª divisão de Tahiti, 1965-2025/26 (31 edições), com os playoffs mistos e as barragens como fase final; o campeão é o 1º mesmo sendo time B sem acesso.
 - 2003/04, 2004/05 e 2011/12 sem campeão (D-31); em 2021/22 e 2022/23 a RSSSF anula um jogo que a FTF conta (vale a FTF).
 - A fase 2 de 2013/14 só tem a tabela parcial, e a Super Ligue Vini de 2012/13 parou antes do fim; faltam os autores dos gols da FTF.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tah-2.md`):
-
-- RC5-383 (baixa) G autores (nome que não é nome) — 2016/17: A FTF escreve 'Teiki NE PAS UTILISé', 'NE PAS UTILISé' (= 'não usar': ficha de jogador desativada, não é o nome) nas páginas 3953, 3976, 3990, 3994 | SUGESTÃO: gol com o clube e o minuto e jogador vazio (ou só o 1º nome 
 
 ## 10. Arquivos e comandos
 

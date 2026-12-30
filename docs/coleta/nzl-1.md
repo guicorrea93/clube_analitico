@@ -4,7 +4,7 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 
 ## Resumo
 
-- 56 edições (1970-2026), 7849 jogos, 27683 gols, 2894 com autor.
+- 56 edições (1970-2026), 7849 jogos, 27683 gols, 2898 com autor.
 - Escopo aprovado pelo Guilherme em 23/11/2026: começa em 1970 (1ª liga nacional); desde 1993 o campeão é o da final, com o 1º da fase de liga na observação; 2004 (finais canceladas) e 2021 (só a South Central Series) ficam de fora; as ligas regionais que classificam para a fase nacional (1993-1995, 1999, 2022-2026) entram como 1ª fase; o time reserva do Wellington Phoenix (e o do Auckland FC desde 2025) leva "Reserves" no nome; os playoffs de acesso (2024, 2026) ficam de fora.
 - 2026 (acrescentado em 23/12/2026, por ordem do Guilherme): a RSSSF ainda não tem a página da temporada (nz2026 em 404); entra pela Wikipédia, conferida jogo a jogo com o soccerassociation.com, o ogol e o Ultimate NZ Soccer (`python coleta/nzl-1/conferir.py --fontes 2026`). Quando a nz2026 sair, conferir com ela.
 - Classificação final: a tabela da fase de liga (ou nacional) na ordem oficial, com campeão e vice no topo; os clubes que caíram na fase regional vêm depois, pela posição no grupo, com a campanha da fase regional.
@@ -15,7 +15,7 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 - **Wikipédia em inglês** (`data/coleta/nzl-1/wikipedia/`, `baixar_wikipedia.py`): matriz de resultados das ligas regionais de 2022-2025, tabela de 1992 e segunda fonte do campeão (infobox ou status "C" na tabela). Em 2026, a base: as quatro tabelas, as matrizes das ligas regionais e da fase nacional e a final (artigo "2026 New Zealand National League Grand Final", `2026-final.wiki`).
 - **ogol** (`data/coleta/nzl-1/ogol/` e cache em `data/cache/ogol-nzl-1/`, `baixar_ogol.py`): calendários de 2008/09 a 2026 (as edições anteriores do ogol só têm o campeão). Entram a fase de liga de 2010/11 e 2011/12, as ligas Central e Southern de 2025, a data de jogos da RSSSF sem data e, em 2026, a data e a rodada da fase nacional que o soccerassociation.com não tem (nomes trocados pelo ogol em 2026: `explicacoes.OGOL_NOMES`).
 - **soccerassociation.com** (`baixar_soccerassociation.py`, 2022-2026): data dos jogos das matrizes da Wikipédia.
-- **Ultimate NZ Soccer**: só para conferir 2026 (ligas regionais nas páginas baixadas pela nzl-2, fase nacional em `data/coleta/nzl-1/unzs/`, `baixar_unzs.py`).
+- **Ultimate NZ Soccer**: só para conferir 2026 (ligas regionais nas páginas baixadas pela nzl-2, fase nacional em `data/coleta/nzl-1/unzs/`, `baixar_unzs.py`) e os autores da final de 1994 ("National League Grand Finals", NZRepSoccer/id154.htm; `explicacoes.AUTORES`, NZL1-004).
 - A ESPN não cobre a Nova Zelândia.
 
 ## Correções e decisões
@@ -93,7 +93,7 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 | 1991 | pontos corridos (14 clubes) | 182 | 182 | 547 | 0 | Christchurch United | Miramar Rangers | RSSSF | 2 divergência(s) com a tabela |
 | 1992 | pontos corridos (14 clubes) | 182 | 182 | 574 | 0 | Waitakere City | Waikato United | RSSSF | 7 divergência(s) com a tabela |
 | 1993 | ligas regionais (3 grupos, 30 clubes) + fase nacional (8 clubes) + semifinais + final preliminar + final | 302 | 302 | 1056 | 105 | Napier City Rovers | Waitakere City | RSSSF | 2 divergência(s) com a tabela |
-| 1994 | jogos incompletos: ligas regionais (3 grupos, 30 clubes) + fase nacional (8 clubes) + semifinais + final preliminar + final | 274 | 302 | 957 | 0 | North Shore United | Napier City Rovers | RSSSF | a fase nacional só tem a tabela final na RSSSF (os 28 jogos ficam de fora) |
+| 1994 | jogos incompletos: ligas regionais (3 grupos, 30 clubes) + fase nacional (8 clubes) + semifinais + final preliminar + final | 274 | 302 | 957 | 4 | North Shore United | Napier City Rovers | RSSSF | a fase nacional só tem a tabela final na RSSSF (os 28 jogos ficam de fora) |
 | 1995 | ligas regionais (3 grupos, 31 clubes) + fase nacional (8 clubes) + semifinais + final preliminar + final | 322 | 322 | 1204 | 104 | Waitakere City | Waikato United | RSSSF |  |
 | 1996 | fase de liga (10 clubes) + semifinais + final preliminar + final | 94 | 94 | 367 | 10 | Waitakere City | Miramar Rangers | RSSSF |  |
 | 1996/97 | fase de liga (10 clubes) + semifinais + final preliminar + final | 94 | 94 | 335 | 328 | Waitakere City | Napier City Rovers | RSSSF |  |

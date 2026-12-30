@@ -7,6 +7,17 @@
 from __future__ import annotations
 
 CORRIGE: dict[str, tuple[dict, str] | None] = {
+    # NZLC-005 (busca de 30/12/2026): o adversário do Eastern Suburbs na 2ª eliminatória de Auckland de 1999 é o West
+    # Harbour, que eliminou o Otahuhu United (5-3) antes; as três fontes do pacote copiam "Otahuhu"
+    "unzs:1999:41:5": ({"visitante": "West Harbour"},
+                       "o adversário é o West Harbour, não o Otahuhu United (que caiu antes, 5-3 para o West Harbour): NZ Herald "
+                       "(Terry Maddaford, \"Soccer: Chatham Cup cakewalk for champions Central\", maio de 1999): \"Suburbs "
+                       "should go at least another round after being drawn against non-league West Harbour\""),
+    # o Ultimate NZ Soccer põe o Palmerston North End, que caiu na fase anterior (0-1 Brooklyn Northern, nas duas fontes); a
+    # RSSSF nz00 dá "Palm Nth Marist 0-2 Wairarapa United"
+    "unzs:2000:32:1": ({"mandante": "Marist Palmerston North"},
+                       "o mandante é o Palmerston North Marist, como na RSSSF (nz00: \"Palm Nth Marist 0-2 Wairarapa "
+                       "United\"); o Ultimate NZ Soccer escreve Palmerston North End, que caiu na fase anterior"),
     "wikipedia:1925:491": ({"especial": "wo_v"}, "\"RSA won by default\": W.O. a favor do Palmerston North RSA"),
     "wikipedia:1925:571": ({"especial": "wo_v"}, "\"RSA won by default\": W.O. a favor do Palmerston North RSA"),
     "wikipedia:1928:384": ({"especial": "wo_v"}, "\"Thistle withdrawn by N.Z.F.A\", \"Ponsonby win by default\": W.O. a favor "

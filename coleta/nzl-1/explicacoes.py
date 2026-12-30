@@ -157,3 +157,11 @@ EXPLICACOES: dict[str, str] = {
             "do ogol. Final: Wikipédia (artigo próprio), Ultimate NZ Soccer e lista de campeões da RSSSF dão o mesmo placar e "
             "os mesmos pênaltis (o infobox do artigo da final escreve 2025 na data: vale o 13/12/2026 do football box)",
 }
+
+# autores de jogos em que a RSSSF não os dá, de outra fonte: (página, linha) -> (texto no formato da RSSSF, fonte, de onde).
+# NZL1-004 (busca de 30/12/2026): a final de 1994 pelo Ultimate NZ Soccer (Jeremy Ruane, sem ligação com a RSSSF), "National
+# League Grand Finals": "1994 North Shore United S. Nickson (2), M. Elrick Auckland 3-1 Napier City Rovers "oggie""; o gol
+# do Napier é contra (sem o nome)
+AUTORES: dict[tuple[str, int], tuple[str, str, str]] = {
+    ("nz94", 124): ("og - S Nickson 2, M Elrick", "Ultimate NZ Soccer", "https://www.ultimatenzsoccer.com/NZRepSoccer/id154.htm"),
+}

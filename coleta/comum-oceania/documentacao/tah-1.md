@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 - **Jogos:** 2647 (2639 com placar); **gols:** 11748; **gols com autor:** 4996 (43%); **cartões:** 0.
 - **Clubes:** 34; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 79 edições; **tabelas publicadas guardadas para conferência:** 413 linhas.
-- **No banco:** sim; **último commit do pacote:** 7d95b2cfd.
+- **No banco:** sim; **último commit do pacote:** 7eba611be.
 - **Observação da competição:** 1ª divisão do Taiti (Polinésia Francesa) de 1948 a 2025/26, uma edição por título, como na lista de campeões da RSSSF: Division d'Honneur, Division Fédérale (2003/04) e Ligue 1 (2008/09). A maioria das edições até 1998 tem só o campeão; jogos em 1968 (parte), 1969-1971 e de 1998/99 em diante (parte até 2004/05; 2011/12 só com as tabelas). Pontuação de 4 pontos por vitória, 2 por empate e 1 por derrota na maior parte dos anos recentes; a classificação traz os pontos oficiais.
 
 ## 2. Edições, fontes e regras
@@ -472,6 +472,10 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 - 1956, 1957 e 1961: a Wikipédia dá outro campeão (copia uma versão antiga da RSSSF); vale a RSSSF (decisão do Guilherme, 24/11/2026). Uma fonte da época (Journal de Tahiti) resolveria.
 - 1998/99 a 2004/05 com parte dos jogos; 2010/11 (playoff) e 2011/12 só com as tabelas.
 - Autores dos gols só em poucas temporadas; artilheiros, cartões, estádio e público não coletados.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/tah-1.md`):
+
+- RC5-452 (baixa) D código (continuação do jogo suspenso, D-259) — todas: Varri as 14 linhas com "remaining N'" ou 'second half' nas páginas RSSSF em cache das 31 ligas da Oceania (revisao/RC6/OC13/oc13_continua_saida.txt): 5 são continuações (tahiti08 l.106, tahiti2010 l.229, tahiti2015 l.198
 
 ## 10. Arquivos e comandos
 

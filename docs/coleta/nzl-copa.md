@@ -19,6 +19,8 @@ Gerado por `python coleta/nzl-copa/importar.py`. Pacote em `data/coleta/nzl-copa
 
 ## Correções e decisões
 
+- `unzs:1999:41:5`: o adversário é o West Harbour, não o Otahuhu United (que caiu antes, 5-3 para o West Harbour): NZ Herald (Terry Maddaford, "Soccer: Chatham Cup cakewalk for champions Central", maio de 1999): "Suburbs should go at least another round after being drawn against non-league West Harbour".
+- `unzs:2000:32:1`: o mandante é o Palmerston North Marist, como na RSSSF (nz00: "Palm Nth Marist 0-2 Wairarapa United"); o Ultimate NZ Soccer escreve Palmerston North End, que caiu na fase anterior.
 - `wikipedia:1925:491`: "RSA won by default": W.O. a favor do Palmerston North RSA.
 - `wikipedia:1925:571`: "RSA won by default": W.O. a favor do Palmerston North RSA.
 - `wikipedia:1928:384`: "Thistle withdrawn by N.Z.F.A", "Ponsonby win by default": W.O. a favor do Ponsonby (o Auckland Thistle foi tirado da copa pela federação).
@@ -120,7 +122,7 @@ Partes 2 e 3 (1965-2026): cada jogo do Ultimate NZ Soccer foi casado com o da RS
 - 1992, 3ª fase: Christchurch Rangers 5-2 Halswell United (placar 5-2 da Wikipédia; o Ultimate NZ Soccer dá 5-3)
 - 1998, 3ª fase: Auckland University 7-1 Manurewa (placar 7-1 do Ultimate NZ Soccer e da RSSSF; a Wikipédia dá 7-0)
 - 1999, 2ª fase: Waihopai 5-0 Green Island (placar 5-0 da RSSSF; o Ultimate NZ Soccer dá 5-4)
-- 1999, 3ª fase: Eastern Suburbs 1-1 Otahuhu United (placar 1-1 do Ultimate NZ Soccer e da Wikipédia; a RSSSF dá 3-2)
+- 1999, 3ª fase: Eastern Suburbs 1-1 West Harbour (placar 1-1 do Ultimate NZ Soccer e da Wikipédia; a RSSSF dá 3-2)
 - 1999, semifinal: Dunedin Technical 2-1 Napier City Rovers (placar 2-1 da RSSSF e da Wikipédia; o Ultimate NZ Soccer dá 2-0)
 - 1999, semifinal: Waitakere City 4-0 Takapuna (placar 4-0 da RSSSF e da Wikipédia; o Ultimate NZ Soccer dá 3-1)
 - 2001, 1ª fase: Pukekohe 1-1 Dispensary Bar (placar 1-1 da RSSSF; o Ultimate NZ Soccer dá 3-3)

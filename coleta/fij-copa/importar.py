@@ -50,6 +50,11 @@ CORRIGE: dict[tuple, dict] = {
     (2005, "Nadi", "awd", "Nasinu"): {"gm": 1, "gv": 0, "vencedor": "Nadi",
                                       "obs": "vitória dada ao Nadi: o jogo foi abandonado com 1-0, depois de uma briga e da saída "
                                              "do Nasinu; vale o 1-0 (é o que a tabela da RSSSF conta)"},
+    # a semifinal que a RSSSF dá só "bt": 1-0 pela Fiji Village (archive.fijivillage.com/article.php?id=171102, 13/06/2011:
+    # "Labasa defeated host Lautoka 1-0 a few minutes ago in the second semifinal"; busca de 30/12/2026, FIJC-002)
+    (2011, "Labasa", "bt", "Lautoka"): {"especial": "", "gm": 1, "gv": 0,
+                                        "obs": "1-0 pela Fiji Village (13/06/2011, gol de Maciu Dunadamu); a RSSSF diz só que o "
+                                               "Labasa venceu"},
     (2011, "Navua", "lt", "Labasa"): {"obs": "vitória do Labasa sem placar conhecido (a tabela da RSSSF conta a vitória sem gols)"},
     (2020, "Rewa", "abd", "Nadi"): {"fora": True},   # o mesmo jogo, terminado em 05/12 (a linha de baixo)
     # completado do intervalo, não rejogado: a data do início e a nota (D-259; D-261 do Guilherme, 29/12/2026)
@@ -138,7 +143,7 @@ def resolver(j: L.Jogo) -> bool:
         if "vencedor" in c:
             j.vencedor = L.clube(c["vencedor"], j.ano)
         if c.get("obs"):
-            j.obs = [c["obs"]] if j.especial in ("emp", "awd") or j.res == "lt" else j.obs + [c["obs"]]
+            j.obs = [c["obs"]] if j.especial in ("emp", "awd") or j.res in ("lt", "bt") else j.obs + [c["obs"]]
     elif resto:
         assert resto in TRADUZ, (j.ano, j.nome_m, j.nome_v, resto)
         if TRADUZ[resto]:
@@ -154,7 +159,7 @@ def resolver(j: L.Jogo) -> bool:
         j.data, txt = DATA_CORRIGE[(j.ano, j.data)]
         j.obs.append(txt)
     if j.data_aprox:
-        j.obs.append("data aproximada (RSSSF)")
+        j.obs.append(rsssf_oce.nota_incerta(j.data))   # D-246
     if j.aet and not any("prorrogação" in o for o in j.obs):
         j.obs.insert(0, "depois da prorrogação")
     return True

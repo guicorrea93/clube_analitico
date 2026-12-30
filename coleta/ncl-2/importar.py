@@ -330,7 +330,7 @@ def resultado(j, cm: str, cv: str) -> tuple:
     nota = j.nota or ""
     obs = []
     # notas que o leitor comum acrescenta (data aproximada ou desconhecida): à parte da nota da página
-    extra = re.findall(r"data aproximada \(RSSSF\)|data desconhecida \(RSSSF: [^)]*\)|"
+    extra = re.findall(rsssf_oce.NOTA_INCERTA + r"|data desconhecida \(RSSSF: [^)]*\)|"
                        r"data entre [^()]*\(a página dá só o intervalo\)(?:; data incerta \(a página: \"[^\"]*\"\))?", nota)   # o intervalo: D-228
     for x in extra:
         nota = nota.replace(x, "")

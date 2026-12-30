@@ -2117,3 +2117,96 @@ Ordem do Guilherme (29/12): a D-261 (aplicar a D-259 nos 6 casos) e os 3 novos d
 6. **Ainda não feito:** seguem sem fonte nova NZL1-004, NZL2-009, NZLC-005, FIJC-002.
 7. **Ids corrigidos (para a revisão reconferir):** D-261 (6 jogos), RC5-423, RC5-424, RC5-425.
 8. **Próxima:** a revisão reconfere. A fase 4 só com o aviso do Guilherme.
+
+## Parecer de 30/12 e busca de fontes dos 4 abertos — 30/12/2026
+
+Ordem do Guilherme (30/12): procurar fontes novas para os 4 abertos (NZL1-004, NZL2-009, NZLC-005, FIJC-002) e registrar o
+que servir às outras coletas; e o parecer da revisão de 30/12 (D-246 nos "data aproximada", RC5-451, RC5-452).
+
+1. **O que foi feito (parecer de 30/12):**
+   - **D-246:** os 135 "data aproximada (RSSSF)" (dia com "?" na página) passam a "data incerta (a página: 18/05?)", em 16
+     competições, e a ncl-1 2001-0012 ("Nov 18?") ganha a mesma nota. A nzl-1 1996-97-0092 ("data aproximada (Wikipédia en)")
+     fica como está, como a revisão pediu. Regra no leitor comum (`nota_incerta`, `NOTA_INCERTA`) e nos 9 arquivos que
+     escreviam ou procuravam o texto antigo.
+   - **RC5-451 (nzl-2):** "Nthn" = Northern e "Nth" = North nas abreviações; a abreviação de um único clube vale antes da
+     semelhança (o "Western S" ia para o Western AFC). Ganham data e rodada 34 jogos: Northern Hearts 2000 (4), Western
+     Suburbs 2004-2005 (18) e, do mesmo jeito, Havelock North Wanderers 2002 (11, "Havelock Nth Wand"/"Havelock Nth W") e
+     Western Suburbs 2002 (1, "Western Sub"). Nenhum clube com 2 jogos no mesmo dia.
+   - **RC5-452:** a regra de continuação exige que a 1ª linha seja o jogo abandonado ("abd", sem placar) e que a 2ª tenha
+     placar. Os 5 jogos da D-261 seguem iguais.
+2. **O que foi feito (busca de fontes):**
+   - **NZL2-009: resolvido.** As páginas de clube do Ultimate NZ Soccer provam os dois: DBSouthern/id70 ("Papanui-Redwood
+     FORMED 1974 as Papanui Suburbs Working Men's Club. Changed name to Papanui Suburbs in 1983. Changed name to
+     Papanui-Redwood in 1985"; e a história do próprio clube, sporty.co.nz/papanuiredwoodafc, "established December 1974
+     originally as a section of the Papanui Working Men's Club") e DBSouthern/id71 ("Parklands United FORMED 1967 as North
+     Beach United. Changed name to North Beach Parklands in 1984. Changed name to Parklands United in 1996"). Pela D-03 (um
+     cadastro, o nome de hoje): na nzl-2, "Papanui Working Mens Club" (1979) = Papanui Redwood e "Parklands" (1996) =
+     Parklands United; na nzl-copa, "Papanui Suburbs" (1976-1986) entra no Papanui Redwood e "North Beach United" (1982-83)
+     e "North Beach Parklands" (1984-95) no Parklands United (antes, 3 cadastros). Só os nomes mudam nos jogos.
+   - **NZL1-004: a data segue sem fonte**, mas entram os autores da final de 1994 (Napier City Rovers 1-3 North Shore
+     United: S Nickson 2, M Elrick; gol contra para o Napier) pelo Ultimate NZ Soccer ("National League Grand Finals",
+     NZRepSoccer/id154.htm), que a RSSSF não dá (`explicacoes.AUTORES`, fonte "Ultimate NZ Soccer" no gols.csv). A data
+     está no The Press de setembro/outubro de 1994 (Papers Past), que só abre no navegador. A Wikipédia fr dá "3 octobre"
+     às semifinais, mas é cópia do artigo de 1993: não vale.
+   - **NZLC-005: 2 dos 5 resolvidos.**
+     - 1999-0076: o adversário do Eastern Suburbs é o West Harbour, não o Otahuhu United (que caiu antes, 5-3 para o West
+       Harbour). NZ Herald (Terry Maddaford, "Soccer: Chatham Cup cakewalk for champions Central", maio de 1999): "Suburbs
+       should go at least another round after being drawn against non-league West Harbour". As 3 fontes do pacote copiam
+       "Otahuhu".
+     - 2000-0072: o mandante é o Palmerston North Marist, como na RSSSF (nz00: "Palm Nth Marist 0-2 Wairarapa United"); o
+       Ultimate NZ Soccer escreve Palmerston North End, que caiu na fase anterior.
+     - Seguem abertos 1964, 1972 e 1989, com o que a busca achou: 1964 (os jogos vêm da Wikipédia, que cita o NZ Herald de
+       11 e 25/05/1964 em microfilme; os dois perdedores de 09/05 se enfrentam em 23/05, o que sugere fase errada); 1972 (o
+       Mt Albert-Ponsonby virou "Auckland City" em 1972, RSSSF: "got support from Eden and changed name to Auckland City":
+       o "Mt Albert-Ponsonby" da 1ª fase seria outra equipe do clube); 1989 (só o Ultimate NZ Soccer, que a RSSSF cita; no
+       formato dele o primeiro time é o que vence nos pênaltis, mas quem joga a fase seguinte é o Woodleigh Cosmos). Pedem o
+       The Press de 1964, 1972 e 1989 no Papers Past.
+     - Avisos de mata-mata da nzl-copa: de 44 para 41.
+   - **FIJC-002: a RSSSF está certa.** As semifinais eram de manhã e a final às 15h do mesmo dia, de 2003 a 2012 (torneio
+     de 4 dias): Fiji Village 2008-2012 (ex.: 2012, article.php?id=179773: "This morning Ba defeated Lautoka in the first
+     semi-final 1-0 while Suva defeated Labasa 2-0 in second semi-final ... The Vodafone Fiji Fact final will kickoff at
+     3pm"), fijilive no Internet Archive 2003, 2005 e 2006, o site da Fiji FA em 2004 ("Monday June 14 - Fiji FACT
+     Semifinals ... Final 3pm Ba 2-0 Suva") e a Fiji Times 2003 e 2007. As datas do pacote batem nos 10 anos (2007 já com
+     a correção de abril para maio). 2000 e 2002 sem fonte; o formato é o mesmo desde 1995 (Fiji Times de 18/04/1995).
+     Nada muda nas datas.
+     - Entra o placar da semifinal de 2011 Labasa 1-0 Lautoka (a RSSSF dá só "bt"): Fiji Village, 13/06/2011, "Labasa
+       defeated host Lautoka 1-0 a few minutes ago in the second semifinal" (gol de Maciu Dunadamu).
+     - Para a revisão decidir: em 2004, 3 jogos de grupo com placar diferente no site da Fiji FA (Navua 0-2 Labasa, Lautoka
+       1-1 Rewa, Nadi 2-2 Nasinu) e na RSSSF (2-0, 2-2, 1-1). Fica a RSSSF. Em 2001, a Fiji Times de 29/05/2001 diz que o
+       Nadroga, depois da semifinal de 28/05, estava "just a game away": a final teria sido depois do "May 24-28" da RSSSF
+       (o pacote de 2001 não tem datas).
+   - **TGAC-002 (já fechado):** a página da federação de Tonga no Internet Archive (archives-285, "Marist Men and Toa Girls
+     Claims Cup") confirma o 2-2 depois da prorrogação e os pênaltis para o Marist ("Final score 4-3" é a soma).
+3. **Fontes que servem às outras coletas:**
+- **Papers Past** (paperspast.natlib.govt.nz): o jornal The Press (Christchurch) está online de 1861 a 31/12/1995 desde
+  13/11/2025 (aviso da Christchurch City Libraries); cobre a Nova Zelândia inteira nos resultados de futebol. Os outros
+  jornais param por volta de 1945-1950. O site bloqueia leitura automática (Incapsula): a busca tem de ser feita à mão, no
+  navegador, por exemplo `https://paperspast.natlib.govt.nz/newspapers?query=superclub&title=CHP&start_date=01-09-1994&end_date=31-10-1994`
+  (CHP = The Press; os resultados de domingo saem na segunda). Não contornar o bloqueio.
+- **Ultimate NZ Soccer, banco de clubes** (ultimatenzsoccer.com/Database/, regiões Norte id1221, Centro id1222, Sul id1223 e
+  DBSouthern/): cada clube tem uma página que começa com "FORMED [ano] as X. Changed name to Y in [ano]", mais a liga e a
+  Chatham Cup ano a ano. É a melhor fonte para troca de nome de clube da NZ. As "Classic Matches" (ultimatenzsoccer.com/Classics/)
+  dão a data exata no título. As páginas de temporada e de clube não trazem datas.
+- **NZ Herald** (nzherald.co.nz): matérias de 1999-2001 de Auckland (Terry Maddaford), com a data falsa de "30 June 2000" (data
+  de migração): datar pelo conteúdo. As matérias de sorteio ("drawn against...") mostram quem passou de fase.
+- **Fiji Village** (archive.fijivillage.com): notícias com data e hora, de agosto de 2007 a 2025, por dia
+  (`index.php?year=2011&month=6&day=13`) ou por busca (`index.php?q=Fact&year=2010&month=5`); abre com curl.
+- **Internet Archive (web.archive.org) de fijilive.com/soccer/** (2003-2007, notícias com a data na URL,
+  `/soccer/show/news/AAAA/MM/DD/`) e de **fijifootball.com** (site da Fiji FA, 2000-2005, com a tabela do FACT de 2004). Funciona
+  com `web.archive.org/web/<data>id_/<url>` e calma entre os pedidos (senão 429).
+- **Fiji Times, "Published in The Fiji Times on ..."** (série republicada em 2025): artigos de 1991 a 2007 com a data original;
+  só pela busca da web.
+- **Internet Archive do tongafootball.to** (o site está fora do ar): as notícias da federação de Tonga (ex.: archives-285, final
+  da copa de 2011).
+- **DigitalNZ** (api.digitalnz.org, sem chave): jornais só até ~1945; fotos datadas de museus regionais.
+- **Cuidado:** a Wikipédia em francês copia datas de um ano para o outro nos artigos do campeonato da NZ (1993-1995): não usar
+  sem fonte. Bloquearam a leitura automática: zerozero (403), worldfootball (402), Trove (pede chave), Pressreader (403).
+4. **Ligas que mudaram:** nzl-1, nzl-2, nzl-copa, asa-1, asa-2, fij-1, fij-2, fij-copa, cok-1, tah-1, tah-2, ncl-1, ncl-2,
+   ncl-copa, van-1, van-2, sam-1, sol-1, png-1.
+5. **Testes de carga:** OK nos dois testes nas 19.
+6. **Nada muda campeão, vice ou títulos.** Número de jogos igual em todas. Na nzl-copa 2000, 128 clubes (o Marist Palmerston
+   North entra). Os cadastros juntados (Papanui Redwood, Parklands United) não têm título.
+7. **Ainda não feito:** NZL1-004 (a data de 1994) e NZLC-005 (1964, 1972, 1989) pedem o The Press no Papers Past, que só abre
+   no navegador; FIJC-002 2000 e 2002 sem fonte.
+8. **Ids corrigidos (para a revisão reconferir):** D-246 (135), RC5-451, RC5-452, NZL2-009, NZLC-005 (1999 e 2000),
+   FIJC-002 (confirmado; e a semifinal de 2011), NZL1-004 (os autores da final de 1994).

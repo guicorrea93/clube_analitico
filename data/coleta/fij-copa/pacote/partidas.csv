@@ -81,8 +81,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0017,2002,Fase de grupos,B,,2002-05-26,,Nadroga,Suva,2,1,,,,Lawaqa Park,Sigatoka,,RSSSF,rsssf:fiji02:361,,
 2002-0018,2002,Fase de grupos,B,,2002-05-26,,Ba FC,Labasa,0,1,,,,Lawaqa Park,Sigatoka,,RSSSF,rsssf:fiji02:362,,
 2002-0019,2002,Fase de grupos,B,,2002-05-26,,Lautoka,Suva,2,0,,,,Lawaqa Park,Sigatoka,,RSSSF,rsssf:fiji02:363,,
-2002-0020,2002,Semifinal,,,2002-05-27,,Lautoka,Nadi,2,1,,,,Lawaqa Park,Sigatoka,,RSSSF,rsssf:fiji02:374,,data aproximada (RSSSF)
-2002-0021,2002,Semifinal,,,2002-05-27,,Nasinu,Nadroga,1,0,,,,Lawaqa Park,Sigatoka,,RSSSF,rsssf:fiji02:375,,data aproximada (RSSSF)
+2002-0020,2002,Semifinal,,,2002-05-27,,Lautoka,Nadi,2,1,,,,Lawaqa Park,Sigatoka,,RSSSF,rsssf:fiji02:374,,data incerta (a página: 27/05?)
+2002-0021,2002,Semifinal,,,2002-05-27,,Nasinu,Nadroga,1,0,,,,Lawaqa Park,Sigatoka,,RSSSF,rsssf:fiji02:375,,data incerta (a página: 27/05?)
 2002-0022,2002,Final,,,2002-05-27,,Lautoka,Nasinu,1,1,3,2,,Lawaqa Park,Sigatoka,,RSSSF,rsssf:fiji02:378,,depois da prorrogação
 2003-0001,2003,Fase de grupos,B,,2003-05-30,,Ba FC,Rewa,2,1,,,,Ratu Cakobau Park,Nausori,,RSSSF,rsssf:fiji03:324,,
 2003-0002,2003,Fase de grupos,B,,2003-05-30,,Labasa,Nadi,2,0,,,,Ratu Cakobau Park,Nausori,,RSSSF,rsssf:fiji03:325,,
@@ -286,7 +286,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-0016,2011,Fase de grupos,1,4,2011-06-12,,Labasa,Ba FC,0,0,,,,,,,RSSSF,rsssf:fiji2011:214,,
 2011-0017,2011,Fase de grupos,1,4,2011-06-12,,Rewa,Navua,0,0,,,,,,,RSSSF,rsssf:fiji2011:215,,
 2011-0018,2011,Semifinal,,,2011-06-13,,Rewa,Nadi,1,0,,,,,,,RSSSF,rsssf:fiji2011:234,,
-2011-0019,2011,Semifinal,,,2011-06-13,,Labasa,Lautoka,,,,,vit_m,,,,RSSSF,rsssf:fiji2011:235,,vitória do Labasa sem placar conhecido (a RSSSF diz só quem venceu)
+2011-0019,2011,Semifinal,,,2011-06-13,,Labasa,Lautoka,1,0,,,,,,,RSSSF,rsssf:fiji2011:235,,"1-0 pela Fiji Village (13/06/2011, gol de Maciu Dunadamu); a RSSSF diz só que o Labasa venceu"
 2011-0020,2011,Final,,,2011-06-13,,Rewa,Labasa,1,0,,,,,,,RSSSF,rsssf:fiji2011:238,,
 2012-0001,2012,Fase de grupos,1,1,2012-05-06,,Nadroga,Tavua,1,0,,,,,,,RSSSF,rsssf:fiji2012:164,,
 2012-0002,2012,Fase de grupos,2,1,2012-05-06,,Lautoka,Rewa,1,0,,,,,,,RSSSF,rsssf:fiji2012:165,,

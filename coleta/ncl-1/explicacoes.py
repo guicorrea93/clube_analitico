@@ -22,7 +22,7 @@ CORRIGE: dict[tuple, tuple[dict, str] | None] = {
                        "light\"); o replay de 03/11 vale"),
     ("newcal01", 57): ({"data": "2001-11-03"}, "replay da volta da semifinal, em Koné (\"Second Leg Replay [Koné, Nov 3]\"); "
                        "antes ficava com a data do jogo abandonado"),
-    ("newcal01", 60): ({"data": "2001-11-18"}, "data aproximada da final (\"[Stade Numa-Daly, Nouméa, Nov 18?]\"; o leitor não "
+    ("newcal01", 60): ({"data": "2001-11-18", "nota": "data incerta (a página: 18/11?)"}, "data incerta da final (\"[Stade Numa-Daly, Nouméa, Nov 18?]\"; o leitor não "
                        "acha a data depois do estádio)"),
 }
 

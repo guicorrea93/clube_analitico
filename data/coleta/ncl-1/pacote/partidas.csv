@@ -50,7 +50,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0009,2001,Semifinal,,,2001-10-27,,AS Magenta,AS Mont-Dore,0,1,,,,,,,RSSSF,rsssf:newcal01:53,,
 2001-0010,2001,Semifinal,,,2001-10-27,,JS Baco,ACB Poya,,,,,n/p,,,,RSSSF,rsssf:newcal01:54,,"jogo anulado (1-1) e jogado de novo; corrigido: abandonado na prorrogação por falta de luz (""abd in extra time due to poor light""); o replay de 03/11 vale"
 2001-0011,2001,Semifinal,,,2001-11-03,,JS Baco,ACB Poya,3,2,,,,,,,RSSSF,rsssf:newcal01:57,,"corrigido: replay da volta da semifinal, em Koné (""Second Leg Replay [Koné, Nov 3]""); antes ficava com a data do jogo abandonado"
-2001-0012,2001,Final,,,2001-11-18,,AS Mont-Dore,JS Baco,0,1,,,,,,,RSSSF,rsssf:newcal01:60,,"corrigido: data aproximada da final (""[Stade Numa-Daly, Nouméa, Nov 18?]""; o leitor não acha a data depois do estádio)"
+2001-0012,2001,Final,,,2001-11-18,,AS Mont-Dore,JS Baco,0,1,,,,,,,RSSSF,rsssf:newcal01:60,,"data incerta (a página: 18/11?); corrigido: data incerta da final (""[Stade Numa-Daly, Nouméa, Nov 18?]""; o leitor não acha a data depois do estádio)"
 2002-0001,2002,Fase regional,Grande Terre,1,2002-02-16,,CS Nékoué,AS Auteuil,2,2,,,,,,,RSSSF,rsssf:newcal02:60,,
 2002-0002,2002,Fase regional,Grande Terre,1,2002-02-16,,Thio Sport,ACB Poya,3,3,,,,,,,RSSSF,rsssf:newcal02:61,,
 2002-0003,2002,Fase regional,Grande Terre,1,2002-02-16,,JS Baco,AS Magenta,2,0,,,,,,,RSSSF,rsssf:newcal02:62,,
@@ -279,11 +279,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-04-0073,2003/04,Fase regional,Grande Terre,15,2004-02-14,,JS Baco,USC Nouméa,2,1,,,,,,,RSSSF,rsssf:newcal04:196,,
 2003-04-0074,2003/04,Fase regional,Grande Terre,15,2004-02-14,,AS Auteuil,AS Poum,3,5,,,,,,,RSSSF,rsssf:newcal04:197,,
 2003-04-0075,2003/04,Fase regional,Grande Terre,15,2004-02-14,,AS Magenta,ACB Poya,2,1,,,,,,,RSSSF,rsssf:newcal04:198,,
-2003-04-0076,2003/04,Fase regional,Grande Terre,16,2004-02-19,,Gaïtcha FC,AS Magenta,2,4,,,,,,,RSSSF,rsssf:newcal04:202,,data aproximada (RSSSF)
-2003-04-0077,2003/04,Fase regional,Grande Terre,16,2004-02-21,,Olympique Nouméa,JS Baco,2,4,,,,,,,RSSSF,rsssf:newcal04:204,,data aproximada (RSSSF)
-2003-04-0078,2003/04,Fase regional,Grande Terre,16,2004-02-21,,USC Nouméa,ASLN Kouaoua,1,2,,,,,,,RSSSF,rsssf:newcal04:205,,data aproximada (RSSSF)
-2003-04-0079,2003/04,Fase regional,Grande Terre,16,2004-02-21,,AS Mont-Dore,AS Poum,0,2,,,,,,,RSSSF,rsssf:newcal04:206,,data aproximada (RSSSF)
-2003-04-0080,2003/04,Fase regional,Grande Terre,16,2004-02-21,,ACB Poya,AS Auteuil,2,2,,,,,,,RSSSF,rsssf:newcal04:207,,data aproximada (RSSSF)
+2003-04-0076,2003/04,Fase regional,Grande Terre,16,2004-02-19,,Gaïtcha FC,AS Magenta,2,4,,,,,,,RSSSF,rsssf:newcal04:202,,data incerta (a página: 19/02?)
+2003-04-0077,2003/04,Fase regional,Grande Terre,16,2004-02-21,,Olympique Nouméa,JS Baco,2,4,,,,,,,RSSSF,rsssf:newcal04:204,,data incerta (a página: 21/02?)
+2003-04-0078,2003/04,Fase regional,Grande Terre,16,2004-02-21,,USC Nouméa,ASLN Kouaoua,1,2,,,,,,,RSSSF,rsssf:newcal04:205,,data incerta (a página: 21/02?)
+2003-04-0079,2003/04,Fase regional,Grande Terre,16,2004-02-21,,AS Mont-Dore,AS Poum,0,2,,,,,,,RSSSF,rsssf:newcal04:206,,data incerta (a página: 21/02?)
+2003-04-0080,2003/04,Fase regional,Grande Terre,16,2004-02-21,,ACB Poya,AS Auteuil,2,2,,,,,,,RSSSF,rsssf:newcal04:207,,data incerta (a página: 21/02?)
 2003-04-0081,2003/04,Fase regional,Grande Terre,17,2004-02-24,,AS Auteuil,Gaïtcha FC,6,3,,,,,,,RSSSF,rsssf:newcal04:211,,
 2003-04-0082,2003/04,Fase regional,Grande Terre,17,2004-02-26,,AS Magenta,USC Nouméa,3,2,,,,,,,RSSSF,rsssf:newcal04:213,,
 2003-04-0083,2003/04,Fase regional,Grande Terre,17,2004-02-28,,AS Poum,ACB Poya,3,2,,,,,,,RSSSF,rsssf:newcal04:215,,
@@ -329,11 +329,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0028,2004/05,Fase regional,Grande Terre,6,2004-10-09,,USC Nouméa,ACB Poya,2,0,,,,,,,RSSSF,rsssf:newcal05:121,,
 2004-05-0029,2004/05,Fase regional,Grande Terre,6,2004-10-09,,AS Poum,AS Magenta,4,4,,,,,,,RSSSF,rsssf:newcal05:122,,
 2004-05-0030,2004/05,Fase regional,Grande Terre,6,2004-10-09,,RS Koumac,ASLN Kouaoua,5,2,,,,,,,RSSSF,rsssf:newcal05:123,,
-2004-05-0031,2004/05,Fase regional,Grande Terre,7,2004-10-16,,AS Poum,USC Nouméa,1,0,,,,,,,RSSSF,rsssf:newcal05:127,,data aproximada (RSSSF)
-2004-05-0032,2004/05,Fase regional,Grande Terre,7,2004-10-16,,AS Magenta,ASLN Kouaoua,6,2,,,,,,,RSSSF,rsssf:newcal05:128,,data aproximada (RSSSF)
-2004-05-0033,2004/05,Fase regional,Grande Terre,7,2004-10-16,,JS Baco,ACB Poya,2,2,,,,,,,RSSSF,rsssf:newcal05:129,,data aproximada (RSSSF)
-2004-05-0034,2004/05,Fase regional,Grande Terre,7,2004-10-16,,AS Mont-Dore,AS Auteuil,2,2,,,,,,,RSSSF,rsssf:newcal05:130,,data aproximada (RSSSF)
-2004-05-0035,2004/05,Fase regional,Grande Terre,7,2004-10-16,,CA Saint-Louis,RS Koumac,2,1,,,,,,,RSSSF,rsssf:newcal05:131,,data aproximada (RSSSF)
+2004-05-0031,2004/05,Fase regional,Grande Terre,7,2004-10-16,,AS Poum,USC Nouméa,1,0,,,,,,,RSSSF,rsssf:newcal05:127,,data incerta (a página: 16/10?)
+2004-05-0032,2004/05,Fase regional,Grande Terre,7,2004-10-16,,AS Magenta,ASLN Kouaoua,6,2,,,,,,,RSSSF,rsssf:newcal05:128,,data incerta (a página: 16/10?)
+2004-05-0033,2004/05,Fase regional,Grande Terre,7,2004-10-16,,JS Baco,ACB Poya,2,2,,,,,,,RSSSF,rsssf:newcal05:129,,data incerta (a página: 16/10?)
+2004-05-0034,2004/05,Fase regional,Grande Terre,7,2004-10-16,,AS Mont-Dore,AS Auteuil,2,2,,,,,,,RSSSF,rsssf:newcal05:130,,data incerta (a página: 16/10?)
+2004-05-0035,2004/05,Fase regional,Grande Terre,7,2004-10-16,,CA Saint-Louis,RS Koumac,2,1,,,,,,,RSSSF,rsssf:newcal05:131,,data incerta (a página: 16/10?)
 2004-05-0036,2004/05,Fase regional,Grande Terre,8,2004-10-19,,USC Nouméa,CA Saint-Louis,1,1,,,,,,,RSSSF,rsssf:newcal05:136,,
 2004-05-0037,2004/05,Fase regional,Grande Terre,8,2004-10-21,,Gaïtcha FC,AS Magenta,0,3,,,,,,,RSSSF,rsssf:newcal05:138,,
 2004-05-0038,2004/05,Fase regional,Grande Terre,8,2004-10-23,,ACB Poya,AS Mont-Dore,1,4,,,,,,,RSSSF,rsssf:newcal05:140,,
@@ -387,7 +387,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-05-0086,2004/05,Fase regional,Grande Terre,18,2005-02-19,,ASLN Kouaoua,AS Magenta,0,2,,,,,,,RSSSF,rsssf:newcal05:238,,
 2004-05-0087,2004/05,Fase regional,Grande Terre,18,2005-02-26,,RS Koumac,CA Saint-Louis,1,0,,,,,,,RSSSF,rsssf:newcal05:241,,replay; jogo repetido (o primeiro foi suspenso)
 2004-05-0088,2004/05,Fase regional,Grande Terre,18,2005-03-16,,ACB Poya,JS Baco,1,3,,,,,,,RSSSF,rsssf:newcal05:243,,
-2004-05-0089,2004/05,Fase regional,Grande Terre,19,2005-02-23,,CA Saint-Louis,USC Nouméa,1,2,,,,,,,RSSSF,rsssf:newcal05:248,,data aproximada (RSSSF)
+2004-05-0089,2004/05,Fase regional,Grande Terre,19,2005-02-23,,CA Saint-Louis,USC Nouméa,1,2,,,,,,,RSSSF,rsssf:newcal05:248,,data incerta (a página: 23/02?)
 2004-05-0090,2004/05,Fase regional,Grande Terre,19,2005-02-26,,AS Mont-Dore,ACB Poya,1,1,,,,,,,RSSSF,rsssf:newcal05:250,,
 2004-05-0091,2004/05,Fase regional,Grande Terre,19,2005-02-26,,AS Poum,AS Auteuil,3,3,,,,,,,RSSSF,rsssf:newcal05:251,,
 2004-05-0092,2004/05,Fase regional,Grande Terre,19,2005-02-26,,JS Baco,ASLN Kouaoua,4,0,,,,,,,RSSSF,rsssf:newcal05:252,,

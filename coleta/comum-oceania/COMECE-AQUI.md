@@ -472,7 +472,7 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    lê a página sem a Chatham Cup: 5 jogos das ligas regionais de 2000-2002 tinham a data/rodada de um jogo da copa.
    Regras novas D-258 (dia da semana) e D-259 (suspenso e completado): D-258 sem caso na Oceania; D-259 com 6
    candidatos (seção do pedidos-oceania), esperando ordem (muda o número de jogos). Carga OK nas 11.
-58. **Parecer de 29/12, 2º (D-261, RC5-423 a 425; ordem do Guilherme, 29/12).** No GitHub (HASH58).
+58. **Parecer de 29/12, 2º (D-261, RC5-423 a 425; ordem do Guilherme, 29/12).** No GitHub (7eba611b).
    D-259 no leitor comum (`_continuados` + `_nota_completado`): a 2ª linha com "remaining N'" ou "second half" é a
    continuação do mesmo jogo: um registro, com o placar final, a data do início e "suspenso em dd/mm/aaaa (aos N', com
    X-Y) e completado em dd/mm/aaaa" (tah-1 2007-08-0030, 2009-10-0068, 2014-15-0060; sam-1 2017 de 57 para 55 jogos, sem
@@ -484,6 +484,16 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
    as 8 expressões que procuram a nota do intervalo aceitam essa parte; os 8 ler.py das ligas não apagam mais o "?";
    saiu a troca de texto da van-2 ("[Mar 2,3?]" -> "[Mar 2 or 3]"). `ftf_jogos.GRAFIAS`: "M.Nui Teata" = Maire Nui
    Teata. Carga OK nas 11.
+59. **Parecer de 30/12 e busca de fontes dos 4 abertos (ordem do Guilherme, 30/12).** No GitHub (HASH59).
+   D-246 no leitor comum (`nota_incerta()`, `NOTA_INCERTA`): "data incerta (a página: 18/05?)" no lugar de "data
+   aproximada (RSSSF)" (135 jogos); `asa-1`/`tga-1` ler e importar, fij-2, fij-copa, ncl-copa, ncl-2, nzl-copa
+   (`ler_moderno`), ncl-1 (CORRIGE "nota"). nzl-2 `datas_rsssf`: "nthn"/"nth" e a abreviação única antes da semelhança
+   (RC5-451, +34 jogos). `_continuados` exige "abd" sem placar na 1ª linha e placar na 2ª (RC5-452). NZL2-009: Papanui
+   Redwood e Parklands United (nzl-copa `REGRAS_ANO`, nzl-2 `FIXOS`), pelo banco de clubes do Ultimate NZ Soccer.
+   NZL1-004: autores da final de 1994 (`nzl-1/explicacoes.AUTORES`, fonte Ultimate NZ Soccer). NZLC-005: 1999-0076 West
+   Harbour (NZ Herald) e 2000-0072 Marist Palmerston North (RSSSF). FIJC-002: RSSSF confirmada (Fiji Village, fijilive,
+   Fiji FA); semifinal de 2011 Labasa 1-0 Lautoka (CORRIGE; o "bt" com placar troca a nota). Fontes úteis para todos:
+   seção "Parecer de 30/12 e busca de fontes" do pedidos-oceania, item 3 (Papers Past só no navegador). Carga OK nas 19.
 
 ### Decisões do Guilherme (23/11)
 
