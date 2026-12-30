@@ -13,7 +13,8 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1993/94,2,Desempate do título,mata_mata,,jogo_unico,prorrogação e pênaltis
 1994/95,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 1995/96,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
-1996/97,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1996/97,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
+1996/97,2,Segunda fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 1997/98,1,Primeira fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 1997/98,2,Segunda fase,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"
 1998/99,1,Liga,liga,,pontos_corridos,"pontos, saldo de gols, gols pró"

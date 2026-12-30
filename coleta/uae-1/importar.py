@@ -7,7 +7,8 @@ docs/coleta/uae-1.md.
   incompleta) e do ogol de 2006/07 em diante (a RSSSF completa o jogo que falta no ogol e confere os placares).
 - Fases especiais (FASES): 1997/98 (duas fases, a segunda com pontos de bônus), 2003/04 (grupos, grupo final e playoffs de
   classificação), desempate do título em 1989/90, 1993/94 e 2005/06 (fase "Desempate do título", fora da tabela).
-- Classificação: a tabela da RSSSF, com o campeão e o vice da lista oficial em cima (1997/98: a 2ª fase e depois a 1ª;
+- Classificação: a tabela da RSSSF, com o campeão e o vice da lista oficial em cima (1996/97 e 1997/98: a 2ª fase e depois
+  a 1ª; 1996/97 pelo bloco de regras comuns de 30/12/2026;
   2003/04: o grupo final e os playoffs de classificação). Os números são os da tabela da RSSSF.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; RSSSF x ogol nos placares.
 - Correções com a prova (revisão de 03/12/2026) em explicacoes.py: placar do ogol, jogo decidido fora de campo que a
@@ -52,6 +53,9 @@ DESEMPATE = {1990, 1994, 2006}   # jogo extra do título, fora da tabela
 TEXTO_TEMPORADA = {
     1996: "a \"Super League\" dos 6 primeiros, disputada depois da liga e ganha pelo Al-Nasr, é outro torneio: o campeão "
           "oficial de 1995/96 é o Sharjah, 1º da liga (lista oficial)",
+    1997: "duas fases: a 1ª com 10 clubes; os 6 primeiros foram à 2ª (o Al-Wahda com 3 pontos de bônus, no ajuste_pontos); "
+          "os 4 últimos foram à 2ª fase da 2ª divisão (fora da edição). Ordem (D-02/D-74, bloco de 30/12/2026): a tabela da "
+          "2ª fase e depois os 4 últimos da 1ª",
     1998: "duas fases: a 1ª com 10 clubes; os 8 primeiros foram à 2ª com bônus de 3, 2 e 1 ponto aos três primeiros da 1ª "
           "fase (o bônus está no ajuste_pontos)",
     2004: "fase de grupos (2 grupos de 6), grupo final dos 2 primeiros de cada grupo e playoffs de ida e volta pelo 5º, 7º, "
@@ -96,6 +100,15 @@ def fase_do_jogo(fim: int, j: dict) -> str:
     return "Liga"
 
 
+def segunda_fase_1997() -> list[dict]:
+    """1996/97: a tabela da 2ª fase (6 clubes, 10 jogos; "Second Phase" em uae97). O leitor a marca fora da liga por causa da
+    nota "Bottom-4 enter second phase second division" logo antes; a tabela da 2ª fase da 2ª divisão (18 jogos) fica de fora."""
+    tab = [x for x in F.ler_rsssf.pagina(1997)["tabelas"] if x["fora"] and x["jogos"] == 10][:6]
+    if [x["pos"] for x in tab] != list(range(1, 7)):
+        raise SystemExit("uae97: a tabela da 2ª fase mudou")
+    return [dict(x, clube=F._c(x["nome"]), fora=False, secao="Second Phase") for x in tab]
+
+
 def edicao(of: dict) -> dict:
     fim = of["fim"]
     r = {"of": of, "fim": fim, "jogos": [], "clf": [], "pub": [], "fases": [], "difs": [], "obs": [], "conf": {},
@@ -107,6 +120,8 @@ def edicao(of: dict) -> dict:
         tabs = tabs[:1]
     if fim == 2012:
         tabs = tabs[:1]
+    if fim == 1997:
+        tabs.append(segunda_fase_1997())
     for t in tabs:
         for x in t:
             cor = E.TABELA_RSSSF.get((fim, x["clube"]))
@@ -274,7 +289,7 @@ def edicao(of: dict) -> dict:
     # fases
     fs = list(dict.fromkeys(j["fase"] for j in sorted(jogos, key=lambda j: ORDEM_FASE[j["fase"]])))
     if not fs and base:
-        fs = ["Liga"]
+        fs = ["Primeira fase", "Segunda fase"] if fim == 1997 else ["Liga"]
     for f in fs:
         if f in ("Liga", "Segunda fase", "Grupo final") or (f == "Primeira fase" and fim != 2004):
             r["fases"].append((f, "liga", "pontos_corridos", ""))
@@ -499,7 +514,7 @@ def classificacao(fim: int, of: dict, tabs: list, liga: list, pv: int | None, r:
                  "gols_contra": "", "pontos": "", "ajuste_pontos": "", "situacao": "campeao" if i == 1 else "",
                  "fonte": "lista oficial de campeões (Wikipédia, RSSSF)", "observacao": "vice" if i == 2 else ""}
                 for i, c in enumerate((camp, vice), 1) if c], []
-    if fim == 1998:   # 2ª fase (8) e depois os 2 últimos da 1ª
+    if fim in (1997, 1998):   # 2ª fase (6 em 1996/97, 8 em 1997/98) e depois os últimos da 1ª
         segunda = tabs[1]
         ordem = segunda + [x for x in tabs[0] if x["clube"] not in {y["clube"] for y in segunda}]
     elif fim == 2004:   # grupo final (4) e os playoffs de classificação
@@ -525,7 +540,7 @@ def classificacao(fim: int, of: dict, tabs: list, liga: list, pv: int | None, r:
         ajuste = ""
         if pv and x.get("v") is not None and x["pontos"] != pv * x["v"] + x["e"]:
             ajuste = x["pontos"] - (pv * x["v"] + x["e"])
-            r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela da RSSSF ({'bônus da 1ª fase' if fim == 1998 else 'punição ou bônus'})")
+            r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela da RSSSF ({'bônus da 1ª fase' if fim in (1997, 1998) else 'punição ou bônus'})")
         sit = "campeao" if camp and x["clube"] == camp else "rebaixado" if re.search(r"(?i)relegat", x.get("obs") or "") else ""
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
@@ -541,6 +556,8 @@ def classificacao(fim: int, of: dict, tabs: list, liga: list, pv: int | None, r:
 
 
 def formato(fim: int, n: int, r: dict) -> str:
+    if fim == 1997:
+        return "duas fases de pontos corridos (10 clubes e depois 6, com bônus; sem jogos: só as tabelas)"
     if fim == 1998:
         return "duas fases de pontos corridos (10 clubes e depois 8, com bônus)"
     if fim == 2004:

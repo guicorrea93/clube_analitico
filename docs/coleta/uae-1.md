@@ -233,8 +233,10 @@ tem os vermelhos).
 
 ### 1996/97
 
-- Formato: pontos corridos, 10 clubes (sem jogos: só a tabela final).
+- Formato: duas fases de pontos corridos (10 clubes e depois 6, com bônus; sem jogos: só as tabelas).
 - Jogos: nenhuma.
+- duas fases: a 1ª com 10 clubes; os 6 primeiros foram à 2ª (o Al-Wahda com 3 pontos de bônus, no ajuste_pontos); os 4 últimos foram à 2ª fase da 2ª divisão (fora da edição). Ordem (D-02/D-74, bloco de 30/12/2026): a tabela da 2ª fase e depois os 4 últimos da 1ª.
+- Al-Wahda de Abu Dhabi: +3 ponto(s) na tabela da RSSSF (bônus da 1ª fase).
 
 ### 1997/98
 
