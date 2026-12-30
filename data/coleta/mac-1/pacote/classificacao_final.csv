@@ -45,7 +45,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005,4,Vá Luen,14,6,4,4,23,21,22,,,RSSSF,
 2005,5,Serviços de Alfândega,14,6,3,5,24,23,21,,,RSSSF,
 2005,6,Heng Tai,14,4,2,8,29,40,14,,,RSSSF,
-2005,7,Kuan Tai,14,1,5,8,17,43,8,,rebaixado,RSSSF,
+2005,7,Kuan Tai,14,1,5,8,17,43,8,,,RSSSF,"a RSSSF (macao05) o dá como ""Relegated"", mas ""Kuan Tai later spared relegation due to extension top level to 10 clubs"" (jogou a liga de 2006)"
 2005,8,Kei Lun,14,2,1,11,13,40,7,,rebaixado,RSSSF,
 2006,1,Lam Pak,18,15,3,0,64,8,48,,campeao,RSSSF,
 2006,2,Monte Carlo,18,13,3,2,65,23,42,,,RSSSF,
@@ -73,7 +73,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007/08,4,Vong Chiu,14,7,2,5,27,28,23,,,RSSSF,
 2007/08,5,Vá Luen,14,4,3,7,14,28,15,,,RSSSF,
 2007/08,6,Polícia de Segurança Pública,14,4,1,9,13,23,13,,,RSSSF,
-2007/08,7,MFA Development,14,4,1,9,20,35,13,,rebaixado,RSSSF,
+2007/08,7,MFA Development,14,4,1,9,20,35,13,,,RSSSF,"a RSSSF (macao08) dá o Macao U-21 como ""Relegated"", mas ""Macao U-21 eventually were not relegated as Monte Carlo and Vá Luen were excluded from the league 2009"" (jogou a liga de 2009, como Macao U-23)"
 2007/08,8,Heng Tai,14,0,1,13,7,41,1,,rebaixado,RSSSF,
 2009,1,Lam Pak,14,13,0,1,57,8,39,,campeao,RSSSF,
 2009,2,Ka I,14,12,1,1,41,10,37,,,RSSSF,

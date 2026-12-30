@@ -12,8 +12,11 @@
   "temporada/assunto" para uma segunda nota).
 - VICE: o vice que não sai da tabela: temporada -> (vice, motivo).
 - PUNICAO: os pontos tirados ou dados na tabela, com o motivo: (temporada, clube) -> motivo.
-- ARTILHEIROS: os artilheiros que a página da RSSSF dá (temporada -> [(jogador, clube, gols)]), quando os gols com
-  autor não bastam para a soma.
+- ARTILHEIROS: os artilheiros que a página da RSSSF dá (temporada -> [(jogador, clube, gols)]), só onde a lista da
+  Wikipédia em inglês (Liga de Elite, "Top Goalscorers") confere (D-75); SEM_ARTILHEIRO: os que não conferem, com o
+  motivo. A soma dos gols com autor não dá artilheiro (D-75: uma fonte só).
+- REBAIXADO: a marca de rebaixado que muda em relação à coluna da tabela da RSSSF (só com prova): (temporada, clube) ->
+  (rebaixado?, nota).
 """
 from __future__ import annotations
 
@@ -93,8 +96,19 @@ PUNICAO: dict = {
                                    "no grupo do rebaixamento) e a tabela da Wikipédia não tem ajuste; fica o número da RSSSF, "
                                    "a confirmar (pode ser erro de digitação; a ordem não muda)",
 }
+# conferido em 30/12/2026 com a lista "Top Goalscorers" do artigo Liga de Elite da Wikipédia en (en_liga_de_elite.txt)
 ARTILHEIROS: dict = {
-    "2001/02": [("Beto", "Monte Carlo", 19)],
-    "2005": [("Ka Li Man", "Polícia de Segurança Pública", 20)],
-    "2021": [("Carlos Leonel Gois Fernandes", "Benfica de Macau", 35)],
+    "2001/02": [("Beto", "Monte Carlo", 19)],   # Wikipédia: "2001 | Beto | Monte Carlo | 19"
+    "2021": [("Carlos Leonel Gois Fernandes", "Benfica de Macau", 35)],   # Wikipédia: "2021 | Carlos Leonel | Benfica | 35"
+}
+SEM_ARTILHEIRO: dict = {
+    "2005": "a RSSSF (macao05) dá o Ka Li Man (Polícia) com 20 e a Wikipédia en (Liga de Elite, \"Top Goalscorers\") o "
+            "Cheang Chon Man (Polícia) com 20; nada prova que sejam a mesma pessoa",
+}
+REBAIXADO: dict = {
+    ("2005", "Kuan Tai"): (False, "a RSSSF (macao05) o dá como \"Relegated\", mas \"Kuan Tai later spared relegation due to "
+                                  "extension top level to 10 clubs\" (jogou a liga de 2006)"),
+    ("2007/08", "MFA Development"): (False, "a RSSSF (macao08) dá o Macao U-21 como \"Relegated\", mas \"Macao U-21 "
+                                            "eventually were not relegated as Monte Carlo and Vá Luen were excluded from "
+                                            "the league 2009\" (jogou a liga de 2009, como Macao U-23)"),
 }

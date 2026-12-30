@@ -228,9 +228,9 @@ campeões contra as da Wikipédia em inglês e em português.
 - Formato: pontos corridos, 8 clubes, turno e returno.
 - Jogos: RSSSF.
 - o Kuan Tai, 7º, escapou da queda com o aumento da 1ª divisão para 10 clubes (com a seleção sub-18 de Macau).
+- sem artilheiro (não há duas fontes que se conferem, D-75): a RSSSF (macao05) dá o Ka Li Man (Polícia) com 20 e a Wikipédia en (Liga de Elite, "Top Goalscorers") o Cheang Chon Man (Polícia) com 20; nada prova que sejam a mesma pessoa.
 - a RSSSF dá o mesmo mandante nos dois jogos do par (Vá Luen x Kei Lun; Kuan Tai x Heng Tai); o mandante fica o da lista (sem outra fonte para o mando).
 - tabela da RSSSF (calculada dos jogos): 8 iguais, 0 diferentes.
-- Artilheiro: Ka Li Man (Polícia de Segurança Pública), 20.
 
 ### 2006
 

@@ -45,8 +45,8 @@ import fontes as F  # noqa: E402
 from campeoes import DIVERGENCIA, lista, wiki_en, wiki_pt  # noqa: E402
 from clubes_mac import CLUBES, PAISES  # noqa: E402
 from edicoes import FASES  # noqa: E402
-from explicacoes import (ARTILHEIROS, CONSERTA_TEXTO, DATA_CAIXA, JOGO_CORRIGE, OGOL_CORRIGE, PUNICAO, TABELA_RSSSF,  # noqa: E402
-                         VICE, WO_SEM_GOLS)
+from explicacoes import (ARTILHEIROS, CONSERTA_TEXTO, DATA_CAIXA, JOGO_CORRIGE, OGOL_CORRIGE, PUNICAO, REBAIXADO,  # noqa: E402
+                         SEM_ARTILHEIRO, TABELA_RSSSF, VICE, WO_SEM_GOLS)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -261,6 +261,8 @@ def edicao(of: dict) -> dict:
     if tp in ("2010", "2011", "2015", "2016", "2019", "2024", "2026"):
         r["obs"].append(TABELA_RSSSF["ogol"])
     r["obs"] += [f"correção na página da RSSSF: {motivo}" for (t, _), (_, _, motivo) in CONSERTA_TEXTO.items() if t == tp]
+    if tp in SEM_ARTILHEIRO:   # D-75: sem duas fontes que se conferem
+        r["obs"].append(f"sem artilheiro (não há duas fontes que se conferem, D-75): {SEM_ARTILHEIRO[tp]}")
     if tp not in FASES:
         return edicao_so_campeao(of, r)
     fid = F.ler_rsssf.ARQUIVO[tp][:-5]
@@ -564,6 +566,9 @@ def classificacao(tp: str, of: dict, finais: list[tuple[dict, list[dict]]], pv: 
             obs.append(f.get("grupo", "").lower())
         nota = x.get("obs_bruta") or ""
         caiu = re.search(r"(?i)\brelegated\b", nota)
+        if (tp, x["clube"]) in REBAIXADO:   # conferido com a página e a temporada seguinte (explicacoes.REBAIXADO)
+            caiu, nota_r = REBAIXADO[(tp, x["clube"])]
+            obs.append(nota_r)
         if re.search(r"(?i)withdrew", nota):
             obs.append("desistiu da temporada seguinte (RSSSF: \"Withdrew\")")
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"],
@@ -687,22 +692,10 @@ def main() -> None:
             pu_l.append(dict(p, temporada=tp))
             usados.add(p["clube"])
             nomes_fonte[p["clube"]]["rsssf"].add((p["nome_fonte"], ini))
-        if tp in ARTILHEIROS:
-            for jogador, clube_, n in ARTILHEIROS[tp]:
-                ar_l.append({"temporada": tp, "jogador": jogador, "clube": clube_, "gols": n,
-                             "fonte": "RSSSF (a página do ano)"})
-        elif gols_ed and autores_ed >= 0.95 * gols_ed:
-            por = defaultdict(Counter)
-            for j in jogos:
-                for g in j["gols"]:
-                    if g["tipo"] != "contra":
-                        por[g["jogador"]][g["clube"]] += 1
-            if por:
-                topo = max(sum(c.values()) for c in por.values())
-                for p_, c in por.items():
-                    if sum(c.values()) == topo:
-                        ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+        # D-75: só o artilheiro de duas fontes que se conferem (a soma dos gols com autor não basta)
+        for jogador, clube_, n in ARTILHEIROS.get(tp, []):
+            ar_l.append({"temporada": tp, "jogador": jogador, "clube": clube_, "gols": n,
+                         "fonte": "RSSSF (a página do ano) e Wikipédia en (Liga de Elite, \"Top Goalscorers\")"})
         esp_tot = r["esperados"]
         conferida = bool(r["pub"]) and bool(esp_tot) and r["n_conf"] >= esp_tot
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": esp_tot or "",
