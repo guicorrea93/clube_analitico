@@ -306,8 +306,20 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 6 (CAF), bloco 3: feito em 30/12/2026.** Falta a revisão das dúvidas. Com ela, a África e o inventário ficam
-fechados.
+**INVENTÁRIO COMPLETO em 30/12/2026:** as seis confederações e o mundo, com 4.715 competições e 357 partes (Mundo 16,
+CONMEBOL 929, UEFA 1.587, OFC 206, CONCACAF 508, AFC 557, CAF 912). Uma página por confederação (`inventario-*.html`) e o
+índice `inventario.html`. As dúvidas que ficaram ABERTA em cada revisão estão nas seções "Revisão das dúvidas" de
+`duvidas.md`.
+
+**Próximo passo:** nenhum bloco novo. O que resta, se o Guilherme pedir: rever as ABERTA (uma ou duas por revisão) e as
+decisões que tomei sozinho e marquei para ele conferir (escopo da CAF: Zanzibar dentro, Reunião, Mayotte e Somalilândia
+fora; as ligas do apartheid; a IFA Shield e a Rovers Cup na Índia).
+
+**Etapa 6 (CAF) FECHADA em 30/12/2026.** Os 54 países, Zanzibar e as continentais, em 3 blocos com revisão: 912
+competições e 5 partes (página `inventario-caf.html`, 2,5 MB).
+
+**Etapa 6 (CAF), bloco 3: feito em 30/12/2026.** No GitHub: 688cc0007. A revisão das dúvidas está descrita no fim deste
+bloco.
 - Frentes (workflow `docs/inventario/workflow-caf-bloco3.js`, 7 buscas e 1 conferência), os 27 países das posições 28 a
   54: Cabo Verde, Guiné-Bissau e São Tomé e Príncipe; Burkina Faso, Benin, Gâmbia, Serra Leoa e Libéria; Gabão, Guiné
   Equatorial, República Centro-Africana e Chade; Zimbábue, Namíbia, Malawi e Lesoto; Ruanda, Burundi e Sudão do Sul;
@@ -322,8 +334,11 @@ fechados.
 - Decisões da junção, a conferência e as 133 dúvidas (117 das frentes, 11 da conferência e 5 de formato) em `duvidas.md`,
   "Etapa 6, CAF, bloco 3".
 
-**Próximo passo:** a revisão das dúvidas do bloco 3 da CAF (um revisor e um aplicador por frente). Com ela, o inventário
-fica completo nas seis confederações.
+- **Revisão das dúvidas (30/12, revisor e aplicador por frente):** decisões em `caf-bloco3-decisoes.md`, resumo em
+  `duvidas.md`, "Revisão das dúvidas do bloco 3 da CAF". O bloco 3 ficou com 385 competições, sem partes. Saíram duas
+  repetidas na Guiné Equatorial, as fases de ilha da Taça de São Tomé e copas comemorativas ou de cidade; entraram as 11
+  supertaças regionais de Cabo Verde, a Coupe du Dahomey e outras; o campeonato eritreu de 1953-1991 passou para a
+  Eritreia; as ligas do Sudão do Sul ganharam os nomes das cidades. Nenhuma ABERTA.
 
 **Etapa 6 (CAF), bloco 2: feito em 29/12/2026.** No GitHub: 4bca46ef9 (a revisão: 5eeec9e92). A revisão das dúvidas está descrita no fim deste
 bloco.

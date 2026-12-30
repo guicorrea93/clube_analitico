@@ -994,7 +994,6 @@ ETH;AA;Adis Abeba;cidade
 ETH;AM;Amhara;região
 ETH;OR;Oromia;região
 ETH;TI;Tigré;região
-ETH;ERT;Eritreia (província etíope, 1953-1991);província
 ETH;HAG;Harrarghe, antiga província;província
 ETH;SDM;Sidamo, antiga província;província
 ETH;ARS;Arsi, antiga província;província
@@ -1040,3 +1039,5 @@ MAD;VAK;Vakinankaratra;região
 MAD;VAF;Vatovavy-Fitovinany;região
 SSD;EC;Equatória Central;estado
 SSD;NU;Alto Nilo;estado
+ETH;KAF;Kaffa;província
+ETH;WLG;Wollega;província

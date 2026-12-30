@@ -3068,3 +3068,32 @@ Problemas de formato e casos a decidir (a revisão das dúvidas decide; os já r
 - COM: ficaram fora como comemorativos ou de convite a Coupe du Président de l'Île / Coupe du 3 Août (Anjouan, 2005), a Coupe du Gouverneur d'Anjouan (2014), a Coupe de l'UDA, a Coupe de l'Union des Clubs de Moroni e outros torneios das páginas da RSSSF (https://www.rsssf.org/tablesc/como2014.html)
 - COM: o Tournoi inter-régional (1998 a 2001) e o Tournoi Comores (2000), com clubes de Mayotte e de Madagascar, têm status pouco claro na própria RSSSF e ficaram fora; não é internacional oficial conhecida (https://www.rsssf.org/tablesc/comocuphist.html)
 - COM: a Coupe de la Fédération (2013 a 2015) e a Coupe de l'Unité (2005 a 2007), entre seleções das ilhas, foram juntadas numa linha, como faz a RSSSF; a confirmar (https://www.rsssf.org/tablesc/como2013.html)
+
+### Revisão das dúvidas do bloco 3 da CAF (30/12/2026)
+
+Por frente, um revisor decidiu e um aplicador pôs as decisões no bruto (um workflow só). As decisões, uma por linha e com
+fonte, estão em `caf-bloco3-decisoes.md`, nesta pasta. O inventário foi de 4.702 para 4.715 competições, com 357 partes;
+o bloco 3 da CAF ficou com 385 competições, sem partes, e a CAF inteira com 912 competições e 5 partes.
+- **Saíram:** a Liga de la Región Insular e a Continental da Guiné Equatorial (repetidas: são os grupos da 1ª fase da
+  própria liga nacional); as Taças Regionais de São Tomé e do Príncipe (fases de ilha da Taça Nacional, como as fases
+  provinciais da Taça de Angola); a Coupe Touadéra de Bangui (copa de liga de cidade e comemorativa); o Independence
+  Trophy do Zimbábue (comemorativo); a Asmara City Cup (copa de cidade).
+- **Entraram:** as 11 supertaças regionais de Cabo Verde (das zonas que classificam para o nacional); a Coupe du Dahomey
+  (Benin, 1951-1976, separada da Coupe du Bénin, que passa a começar em 2002); a Sam Nujoma Cup da Namíbia e a FISD
+  Challenge Cup e a Embassy Kings Cup do Malawi; a Nasir League e a Raja League do Sudão do Sul; o antigo 2º nível da
+  Etiópia (1985-2014) e as ligas provinciais de Kaffa e de Wollega (subdivisões ETH KAF e WLG).
+- **Eritreia:** o Eritrean Championship (1953-1991) passou de ETH estadual a ERI nacional, divisão 1 (a subdivisão ETH ERT
+  saiu), separado do Campionato Eritreo (1936-1950); a Maekel League diz os anos que o eri-1 conta, sem parte.
+- **Mantidas:** as ligas de ilha de Cabo Verde, São Tomé e Comores e as regionais de Madagascar sem parte (o título é da
+  ilha ou da região, como os regionais do Mali); a Liga Indígena e a European League da Guiné Equatorial, como as ligas
+  do apartheid, agora estaduais (I); a Deuxième Division de Bangui, como a Dhaka Second Division (2º nível de fato); a
+  Ligue de Bangui sem parte, com os 17 anos que o cta-1 conta; o Championnat de Bujumbura sem parte (só 2001 e 2004 contam);
+  o 2º nível regional de Maurício como nível histórico; a OK Grand Challenge e a OK Woza Bhora separadas; os nomes de
+  patrocinador que são os únicos conhecidos.
+- **Renomeadas:** o Championnat de Bujumbura virou Championnat de la Fédération de Football de Bujumbura (nome da RSSSF); as
+  9 ligas "de estado" do Sudão do Sul viraram as ligas das cidades (Aweil, Kuajok, Wau, Rumbek, Abyei, Torit, Yambio, Bor,
+  Bentiu League), com escopo local.
+- **Datas:** inícios novos nas ligas, nas 2ªs divisões e nas taças de ilha de Cabo Verde, no Campeonato Nacional (1952) e na
+  Taça Nacional santomense (1960, com a era colonial); as ligas regionais de Burkina Faso terminam em 2024 (desde 2025/26
+  são a fase regional da Division 3).
+- **Nenhuma ABERTA.**
