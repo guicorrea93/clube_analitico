@@ -26,6 +26,7 @@ import wiki  # noqa: E402
 from datas_rsssf import MESES  # noqa: E402
 from clubes_nep import clube  # noqa: E402
 from explicacoes import CAMPO, JOGO_FORA  # noqa: E402
+from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "nep-1"
 # temporada -> edição do ogol (pelas datas dos jogos; o rótulo do seletor entre parênteses). As edições de 1986 a
@@ -40,6 +41,11 @@ OGOL_EDICAO = {
 # nas outras temporadas) nos jogos do APF e "Tribhuvan Army" (28415) nos do Tribhuvan Army Club; os 13 jogos do
 # "Nepal Army" casam com os do APF na RSSSF (mesma data e mesmo adversário)
 OGOL_CODIGO = {("2021/22", "66486"): "APF FC"}
+# Hora: o ogol dá a de Brasília (só a 2023 tem hora); vai no fuso do Nepal (hora_local, +8h45). Conferida em 30/12/2026
+# com o comunicado da ANFA no Kathmandu Post de 30/04/2023 ("a-division-league-matches-postponed"): os 4 jogos de 30/04
+# batem depois da conversão (Sankata x Jawalakhel 13:00, Church Boys x Manang 15:30, Sherpa x Tribhuvan Army 16:30 e
+# Machhindra x Satdobato 18:00 NST; o ogol 04:15, 06:45, 07:45 e 09:15). Antes a hora ia como se fosse a local.
+FUSO = "Asia/Kathmandu"
 
 
 def _c(nome: str, tp: str) -> str:
@@ -159,7 +165,7 @@ def ogol(tp: str, clubes: set[str], datas: tuple[str, str] | None) -> list[dict]
             if not ini <= o["data"] <= fim:
                 continue
         saida.append(_novo(m, v, o["gols_mandante"], o["gols_visitante"], o["data"], "ogol", f"ogol:{o['id']}",
-                           hora=o.get("hora"), rodada=o.get("rodada")))
+                           hora=hora_local(o["data"], o.get("hora"), FUSO), rodada=o.get("rodada")))
     return saida
 
 

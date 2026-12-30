@@ -8,7 +8,8 @@
   data, mandante, visitante) -> {"gm", "gv", "data", "mandante", "visitante" (os que mudam), "motivo"}.
 - CAMPO: temporadas em que o jogo dado ("awd") fica com o placar de campo (decisão do Guilherme), com a nota.
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos ou as outras fontes que ficam (explicadas), por temporada.
-- ARTILHEIRO: o artilheiro publicado (a lista "Topscorers" da RSSSF; o quadro de campeões do artigo da liga na Wikipédia).
+- ARTILHEIRO: o artilheiro publicado (a lista "Topscorers" da RSSSF; o quadro de campeões do artigo da liga na Wikipédia),
+  só onde duas fontes se conferem (D-75); SEM_ARTILHEIRO: os anos sem a 2ª fonte, com o motivo.
 """
 from __future__ import annotations
 
@@ -62,10 +63,10 @@ TABELA_RSSSF: dict = {
             "(3-0 e 0-3; a RSSSF e o ogol 0-3, 04/06); a tabela da Wikipédia é a da decisão de 2025 (Jawalakhel 11-7-8, "
             "40-32; Three Star 6-11-9, 17-19); fica a RSSSF",
 }
+# D-75 (artilheiro só com duas fontes que se conferem), conferido em 30/12/2026: ficam os anos em que a RSSSF e a
+# Wikipédia (o quadro de campeões do artigo da liga) batem, ou em que a Wikipédia bate com uma fonte de fora; os que não
+# têm a 2ª fonte saem para SEM_ARTILHEIRO, com o motivo (vai na observação da edição)
 ARTILHEIRO: dict = {
-    "2000": [{"jogador": "Niranjan Rayamajhi", "clube": "Ranipokhari Corner Team", "gols": 23,
-              "fonte": "RSSSF (nepal00: \"Topscorers (incomplete): 23 Niranjan Rayamajhi (Rani Pokhari)\"; a Wikipédia dá "
-                       "Nirajan Rayamajhi com 15)"}],
     "2003": [{"jogador": "Surendra Tamang", "clube": "Three Star Club", "gols": 15,
               "fonte": "RSSSF (nepal03: \"Surendra Tamang (3SC) 15\"; a Wikipédia também)"}],
     "2004": [{"jogador": "Basanta Thapa", "clube": "Manang Marshyangdi Club", "gols": 20,
@@ -76,20 +77,28 @@ ARTILHEIRO: dict = {
                           "dois com 27)"},
                 {"jogador": "Rishi Rai", "clube": "Ranipokhari Corner Team", "gols": 27,
                  "fonte": "RSSSF (nepal05, empatado com o Obagbemiro; a Wikipédia também)"}],
-    "2006/07": [{"jogador": "Anil Gurung", "clube": "", "gols": 31, "fonte": "Wikipédia (lista de campeões do artigo da liga)"}],
-    "2010": [{"jogador": "Santosh Sahukhala", "clube": "", "gols": 19, "fonte": "Wikipédia (lista de campeões do artigo da liga)"}],
-    "2011": [{"jogador": "Ju Manu Rai", "clube": "", "gols": 21, "fonte": "Wikipédia (lista de campeões do artigo da liga)"}],
-    "2012/13": [{"jogador": "Santosh Sahukhala", "clube": "", "gols": 17,
-                 "fonte": "Wikipédia (lista de campeões do artigo da liga)"}],
-    "2013/14": [{"jogador": "Karna Limbu", "clube": "", "gols": 11, "fonte": "Wikipédia (lista de campeões do artigo da liga)"}],
-    "2018/19": [{"jogador": "Afeez Olawale Oladipo", "clube": "", "gols": 7,
-                 "fonte": "Wikipédia (lista de campeões do artigo da liga, empatados)"},
-                {"jogador": "Bharat Khawas", "clube": "", "gols": 7, "fonte": "Wikipédia (idem)"},
-                {"jogador": "Ranjit Dhimal", "clube": "", "gols": 7, "fonte": "Wikipédia (idem)"}],
-    "2019/20": [{"jogador": "Aashish Lama", "clube": "", "gols": 9, "fonte": "Wikipédia (lista de campeões do artigo da liga)"}],
-    "2021/22": [{"jogador": "Jomoul Francois", "clube": "", "gols": 7,
-                 "fonte": "Wikipédia (lista de campeões do artigo da liga: a ANFA deu o prêmio ao Jomoul Francois, empatado "
-                          "com o Messouke Oloumou em 7, por ter marcado em menos tempo)"}],
-    "2023": [{"jogador": "Afeez Olawale Oladipo", "clube": "", "gols": 23,
-              "fonte": "Wikipédia (lista de campeões do artigo da liga)"}],
+    "2013/14": [{"jogador": "Karna Limbu", "clube": "Machhindra FC", "gols": 11,
+                 "fonte": "Wikipédia (lista de campeões do artigo da liga) e goalnepalfootball.blogspot.com (\"Red Bull "
+                          "Division League 2070 BS Summary\", 03/2014: \"Karna Limbu, Machhindra FC, 11\")"}],
+    "2019/20": [{"jogador": "Aashish Lama", "clube": "APF FC", "gols": 9,
+                 "fonte": "Wikipédia (lista de campeões do artigo da liga) e Kathmandu Post (21/12/2021: \"Lama, the "
+                          "highest scorer of the last season with nine goals\")"}],
+    "2021/22": [{"jogador": "Jomoul Francois", "clube": "Friends Club", "gols": 7,
+                 "fonte": "Wikipédia (lista de campeões do artigo da liga) e ANFA (the-anfa.com/news-detail/1472: o prêmio "
+                          "ao Jamoul Anthony Francois, do Friends Club, empatado com o Messouke Oloumou em 7, por ter "
+                          "marcado em menos tempo)"}],
+    "2023": [{"jogador": "Afeez Olawale Oladipo", "clube": "Machhindra FC", "gols": 23,
+              "fonte": "Wikipédia (lista de campeões do artigo da liga) e gorkhalifootball.com (lista dos artilheiros de "
+                       "2079 BS, Web Archive de 28/05/2024: \"Afeez Olawale Oladipo (Machhindra) - 23 goals\"); o Himalayan "
+                       "Times da última rodada diz 26 gols"}],
+}
+SEM_ARTILHEIRO: dict = {
+    "2000": "a RSSSF (nepal00, \"Topscorers (incomplete)\") dá o Niranjan Rayamajhi com 23 e a Wikipédia com 15",
+    "2006/07": "a Wikipédia dá o Anil Gurung com 31 no quadro da liga e com 32 no artigo do jogador; nenhuma outra fonte",
+    "2010": "só a Wikipédia (Santosh Sahukhala, 19, no quadro da liga e no artigo da temporada)",
+    "2011": "a Wikipédia dá o Ju Manu Rai com 21 no quadro da liga e com 20 no artigo da temporada; nenhuma outra fonte",
+    "2012/13": "só a Wikipédia (Santosh Sahukhala, 17); o blog nepali-football (05/2013) o chama só de \"highest Nepali "
+               "scorer\"",
+    "2018/19": "só a Wikipédia (Afeez Olawale Oladipo, Bharat Khawas e Ranjit Dhimal, 7 cada); o national-football-teams "
+               "dá 7 ao Bharat Khawas, mas não a lista",
 }

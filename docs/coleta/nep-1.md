@@ -317,8 +317,8 @@ Wikipédia (2021/22 e 2023).
 
 - Formato: pontos corridos, 12 clubes, turno único.
 - Jogos: RSSSF.
-- a RSSSF dá a data de cada rodada só como intervalo ("Round 1 [May 3-5]"): os jogos ficam sem a data; o artilheiro da RSSSF é de uma lista incompleta.
-- Artilheiro: Niranjan Rayamajhi (Ranipokhari Corner Team), 23.
+- a RSSSF dá a data de cada rodada só como intervalo ("Round 1 [May 3-5]"): os jogos ficam sem a data.
+- sem artilheiro (não há duas fontes que se conferem, D-75): a RSSSF (nepal00, "Topscorers (incomplete)") dá o Niranjan Rayamajhi com 23 e a Wikipédia com 15.
 
 ### 2003
 
@@ -354,7 +354,7 @@ Wikipédia (2021/22 e 2023).
 - 14 clubes de Kathmandu em turno e returno, todos os jogos no Dasharath; depois a liga parou até 2010 (o conflito entre a ANFA e os clubes; 2007/08 e 2008/09 não disputados).
 - jogo sem placar na RSSSF, fora dos jogos: Three Star Club "abd" New Road Team (2006-12-12) [abandoned at 0-0 at half-time] (abandonado e jogado de novo).
 - a lista da RSSSF põe o mesmo clube na frente nos dois jogos de 59 pares: o mandante é só a designação da RSSSF (a liga é jogada no Dasharath, em Kathmandu: "all matches at Dasrath stadium", RSSSF 2004 e 2006/07).
-- Artilheiro: Anil Gurung, 31.
+- sem artilheiro (não há duas fontes que se conferem, D-75): a Wikipédia dá o Anil Gurung com 31 no quadro da liga e com 32 no artigo do jogador; nenhuma outra fonte.
 
 ### 2010
 
@@ -365,16 +365,16 @@ Wikipédia (2021/22 e 2023).
 - Friends Club x New Road Team: corrigido: suspenso em 29/04/2010 e completado em 30/04/2010: o jogo foi interrompido aos 38', com 0-2, pelo mau tempo, e os 52 minutos restantes foram jogados em 30/04 (RSSSF: "[remaining 52']"); o 2-3 é o placar final, e os autores são os da linha de 30/04.
 - a lista da RSSSF põe o mesmo clube na frente nos dois jogos de 27 pares: o mandante é só a designação da RSSSF (a liga é jogada no Dasharath, em Kathmandu: "all matches at Dasrath stadium", RSSSF 2004 e 2006/07).
 - correção na página da RSSSF: Tribhuvan Army 1-2 APF (rodada 20): o segundo ";" dos autores é vírgula; o 1-2 dá um gol ao Army e dois ao APF, e o Ganesh Lawati e o Top Bahadur Bista marcaram pelo APF em outros jogos da página (rodada 3: "Ganesh Lawati 87"; rodada 18: "Top Bahadur Bista 90").
+- sem artilheiro (não há duas fontes que se conferem, D-75): só a Wikipédia (Santosh Sahukhala, 19, no quadro da liga e no artigo da temporada).
 - Wikipédia: 12 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Santosh Sahukhala, 19.
 
 ### 2011
 
 - Formato: pontos corridos, 18 clubes, turno único (só a tabela).
 - Jogos: nenhuma.
 - só a tabela final (RSSSF e Wikipédia, 18 clubes em turno único); Nepal Police e Manang Marshyangdi empataram em 44 pontos, e o título foi pelo saldo (47 x 35); os 8 primeiros foram à National League 2011/12.
+- sem artilheiro (não há duas fontes que se conferem, D-75): a Wikipédia dá o Ju Manu Rai com 21 no quadro da liga e com 20 no artigo da temporada; nenhuma outra fonte.
 - Wikipédia: 18 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Ju Manu Rai, 21.
 
 ### 2012/13
 
@@ -382,8 +382,8 @@ Wikipédia (2021/22 e 2023).
 - Jogos: RSSSF.
 - primeira fase ("Regular Stage") com 16 clubes em turno único e Super League dos 8 primeiros, em turno único, com os números da primeira fase levados; os 3 últimos caíram.
 - a tabela final da Super League da RSSSF não está na ordem dos pontos (Ranipokhari Corner Team (30 pontos) em 7º, Nepal Police Club (32 pontos) em 8º); a classificação segue os pontos, como a Wikipédia.
+- sem artilheiro (não há duas fontes que se conferem, D-75): só a Wikipédia (Santosh Sahukhala, 17); o blog nepali-football (05/2013) o chama só de "highest Nepali scorer".
 - Wikipédia: 24 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Santosh Sahukhala, 17.
 
 ### 2013/14
 
@@ -392,7 +392,7 @@ Wikipédia (2021/22 e 2023).
 - primeira fase ("Regular Stage") com 13 clubes em turno único e Super League dos 6 primeiros, em turno único, com os números da primeira fase levados; os 2 últimos caíram (o Ranipokhari perdeu 3 pontos por não jogar a Ncell Cup).
 - Ranipokhari Corner Team: -3 ponto(s) na tabela da RSSSF.
 - Wikipédia: 19 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Karna Limbu, 11.
+- Artilheiro: Karna Limbu (Machhindra FC), 11.
 
 ### 2018/19
 
@@ -400,9 +400,9 @@ Wikipédia (2021/22 e 2023).
 - Jogos: RSSSF.
 - anunciada com 16 clubes em turno e returno, foi jogada em turno único com os 14 de Kathmandu: os 4 dos distritos (Jhapa XI, Far Western FC, Jagadamba Lumbini FC e Morang FC) foram excluídos sem jogar; ninguém caiu (o último e o 13º perderam 2 e 1 pontos na temporada seguinte).
 - o ogol tem os 91 jogos com os mesmos placares, mas dá aos jogos de cada rodada uma data só (62 datas diferentes: 60 com 1 ou 2 dias de diferença, e os 2 jogos da 1ª rodada jogados em 29 e 30/09 com a data do resto da rodada, 10/10); fica a data da RSSSF.
+- sem artilheiro (não há duas fontes que se conferem, D-75): só a Wikipédia (Afeez Olawale Oladipo, Bharat Khawas e Ranjit Dhimal, 7 cada); o national-football-teams dá 7 ao Bharat Khawas, mas não a lista.
 - ogol: 91 jogos; 91 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 62 datas diferentes.
 - Wikipédia: 14 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Afeez Olawale Oladipo, 7; Bharat Khawas, 7; Ranjit Dhimal, 7.
 
 ### 2019/20
 
@@ -414,7 +414,7 @@ Wikipédia (2021/22 e 2023).
 - New Road Team: -2 ponto(s) na tabela da RSSSF.
 - ogol: 91 jogos; 91 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 66 datas diferentes.
 - Wikipédia: 14 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Aashish Lama, 9.
+- Artilheiro: Aashish Lama (APF FC), 9.
 
 ### 2021/22
 
@@ -424,7 +424,7 @@ Wikipédia (2021/22 e 2023).
 - ogol: 91 jogos; 91 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Wikipédia: 14 linhas da tabela iguais às da RSSSF.
 - Matriz de resultados da Wikipédia: 91 jogos iguais, 0 diferentes, 0 par com as duas casas diferentes.
-- Artilheiro: Jomoul Francois, 7.
+- Artilheiro: Jomoul Francois (Friends Club), 7.
 
 ### 2023
 
@@ -432,8 +432,8 @@ Wikipédia (2021/22 e 2023).
 - Jogos: RSSSF.
 - 14 clubes em turno e returno (2079/80 BS), de 3 de março a 10 de junho de 2023; a tabela é a do campo (11/06/2023), decisão do Guilherme de 23/12/2026: a RSSSF dá também a tabela de 18/06/2025, com o 3-0 dado ao Jawalakhel (o Jawalakhel 40 pontos, o Three Star rebaixado no lugar do APF), que a Wikipédia segue; a decisão foi revogada pelo Tribunal Superior de Patan em 25/02/2026, que mandou julgar de novo; o campeão (Church Boys United) não muda.
 - o ogol dá outro placar em 3 jogos (Nepal Police 0-0 Tribhuvan Army, 21/04: ogol 1-0; Sankata 1-1 New Road Team, 10/06: ogol 0-0; Machhindra 3-1 Manang Marshyangdi, 10/06: ogol 0-1) e o resultado invertido em 3 (Three Star 1-0 Satdobato, 13/03; Friends 2-1 Jawalakhel, 14/03; APF 1-0 Tribhuvan Army, 15/03: o ogol dá a vitória ao outro clube); a matriz de resultados da Wikipédia confirma a RSSSF nos 6, e os placares da RSSSF fecham a tabela; em outros 18 jogos o ogol só põe o outro clube como mandante (todos os jogos no Dasharath; fica o mando da RSSSF); a matriz da Wikipédia dá Khumaltar 3-1 Tribhuvan Army no 1º turno (RSSSF e ogol Tribhuvan Army 2-3 Khumaltar, 15/04) e tem as duas casas de Khumaltar x Sankata do 2º turno diferentes (3-0 e 0-3; a RSSSF e o ogol 0-3, 04/06); a tabela da Wikipédia é a da decisão de 2025 (Jawalakhel 11-7-8, 40-32; Three Star 6-11-9, 17-19); fica a RSSSF.
-- ogol: 182 jogos; 158 placares iguais, 3 diferentes, 21 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 2 datas diferentes.
+- ogol: 182 jogos; 158 placares iguais, 3 diferentes, 21 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Wikipédia: 12 linhas da tabela iguais às da RSSSF.
 - Matriz de resultados da Wikipédia: 180 jogos iguais, 1 diferentes, 1 par com as duas casas diferentes.
 - Diferenças: 2023-03-13 Three Star Club 1-0 Satdobato Youth Club (ogol, com o mando trocado: Satdobato Youth Club 1-0 Three Star Club); 2023-03-14 Friends Club 2-1 Jawalakhel Youth Club (ogol, com o mando trocado: Jawalakhel Youth Club 2-1 Friends Club); 2023-03-15 APF FC 1-0 Tribhuvan Army Club (ogol, com o mando trocado: Tribhuvan Army Club 1-0 APF FC); 2023-04-21 Nepal Police Club 0-0 Tribhuvan Army Club (ogol 1-0); 2023-06-10 Sankata Club 1-1 New Road Team (ogol 0-0); 2023-06-10 Machhindra FC 3-1 Manang Marshyangdi Club (ogol 0-1); tabela RSSSF x Wikipédia, Jawalakhel Youth Club: (26, 10, 7, 9, 39, 33) x (26, 11, 7, 8, 40, 32); tabela RSSSF x Wikipédia, Three Star Club: (26, 7, 11, 8, 18, 18) x (26, 6, 11, 9, 17, 19); matriz da Wikipédia FC Khumaltar 3-1 Tribhuvan Army Club, sem jogo do par com esse placar na RSSSF (jogos: Tribhuvan Army Club 2-3 FC Khumaltar, FC Khumaltar 2-2 Tribhuvan Army Club); matriz da Wikipédia com as duas casas diferentes: FC Khumaltar x Sankata Club: a casa do FC Khumaltar dá 3-0 e a do Sankata Club dá 0-3 (do ponto de vista do FC Khumaltar).
-- Artilheiro: Afeez Olawale Oladipo, 23.
+- Artilheiro: Afeez Olawale Oladipo (Machhindra FC), 23.

@@ -17,9 +17,13 @@
 
 - Regras comuns (30/12/2026): D-228 (2000: a nota padrão "data entre 3 e 5/05 (a página dá só o intervalo)", fontes.entre);
   D-259 (o jogo completado depois do minuto em que parou fica com a data do início e "suspenso em ... e completado em
-  ..."; 2010 por explicacoes.JOGO_CORRIGE, 2023 por fontes.suspensos; a ordem dos ids não muda). A ordem da
+  ..."; 2010 por explicacoes.JOGO_CORRIGE, 2023 por fontes.suspensos; a ordem dos ids não muda; nos 2 de 2023 a hora
+  do ogol, que é a do complemento, sai, com nota, como mas-1 e qat-1). A ordem da
   classificação das edições em fases (parte2.py: a Super League e depois os outros pela tabela da primeira fase, de
   grupo único) já é a da D-263. Sem caso de D-246 e D-258 no trecho da liga.
+- 30/12/2026 (pendências de fonte, antes da 1ª revisão): a hora do ogol (de Brasília) vai no fuso do Nepal
+  (fontes.FUSO, conferida com o comunicado da ANFA de 30/04/2023); artilheiros só com duas fontes (D-75:
+  explicacoes.ARTILHEIRO e SEM_ARTILHEIRO); rebaixados conferidos com a página e a temporada seguinte (nenhum muda).
 
 Uso: python coleta/nep-1/importar.py [temporada ...]   (ex.: 2000 2023)
 """
@@ -40,7 +44,7 @@ import ler_rsssf  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista, wiki_lista  # noqa: E402
 from clubes_nep import CLUBES, clube  # noqa: E402
-from explicacoes import ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, JOGO_FORA, TABELA_RSSSF  # noqa: E402
+from explicacoes import ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, JOGO_FORA, SEM_ARTILHEIRO, TABELA_RSSSF  # noqa: E402
 from ler_rsssf import ARQUIVO, anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -81,8 +85,7 @@ TEXTO_TEMPORADA = {
             "Star e New Road Team empatados em 24 pontos, o Three Star campeão (sem derrota)",
     "1998": "só o campeão (RSSSF, página \"Nepal 1997/98\": \"Martyr's Memorial League (the Kathmandu league championship) "
             "1998: winners: Three Star Club. Qualified for 1998/99 Asian Champions' Cup\")",
-    "2000": "a RSSSF dá a data de cada rodada só como intervalo (\"Round 1 [May 3-5]\"): os jogos ficam sem a data; o "
-            "artilheiro da RSSSF é de uma lista incompleta",
+    "2000": "a RSSSF dá a data de cada rodada só como intervalo (\"Round 1 [May 3-5]\"): os jogos ficam sem a data",
     "2003": "a página da RSSSF se chama \"Nepal 2003/04\" e a Wikipédia diz \"2003–04\", mas a liga (\"Martyr's Memorial San "
             "Miguel League 2003\", 2060 BS) foi de 3 de junho a 12 de agosto de 2003; a lista de campeões dá \"2003\"",
     "2005/06": "15 clubes em turno e returno; o jogo Ranipokhari 8-9 Machhindra (13/02/2006) ficou \"under investigation\" "
@@ -166,6 +169,15 @@ def conferir_ogol(r: dict, liga: list[dict], og: list[dict]) -> None:
             dif += 1
             r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (ogol {x['gm']}-{x['gv']})")
             j["obs"].append(f"o ogol dá {x['gm']}-{x['gv']}")
+        if j.get("suspenso_de"):
+            # D-259: o ogol dá o dia e a hora do complemento (a data do fim, data_ordem): o jogo fica sem a hora
+            if x["data"] != j["data_ordem"]:
+                datas += 1
+                j["obs"].append(f"o ogol dá a data {x['data']}")
+            if x.get("hora"):
+                j["obs"].append(f"sem hora: a do ogol ({x['hora']}, {x['data'][8:]}/{x['data'][5:7]}) é a do complemento "
+                               "(comunicado da ANFA no Kathmandu Post de 30/04/2023)")
+            continue
         if x["data"] != j["data"]:
             datas += 1
             if j["data"]:
@@ -391,6 +403,8 @@ def main() -> None:
     for r in res:
         r["obs"] += [f"correção na página da RSSSF: {motivo}" for (t, _), (_, _, motivo) in CONSERTA_TEXTO.items()
                      if t == r["tp"]]
+        if r["tp"] in SEM_ARTILHEIRO:   # D-75: sem duas fontes que se conferem
+            r["obs"].append(f"sem artilheiro (não há duas fontes que se conferem, D-75): {SEM_ARTILHEIRO[r['tp']]}")
         w = WIKI.get(r["tp"])
         if w and clube(w, r["tp"]) != r["of"]["campeao"]:
             r["difs"].append(f"campeão RSSSF x Wikipédia: {r['of']['campeao']} x {w}")
