@@ -20,6 +20,7 @@ Copiado do coleta/bhr-1/ (que veio do vie-1, do jor-1 e do irq-1): os exemplos d
 from __future__ import annotations
 
 import datetime
+import html
 import json
 import re
 import sys
@@ -394,6 +395,40 @@ def ogol_sem_placar(tp: str) -> list[dict]:
     """Jogos do calendário do ogol sem placar (ADI adiado, DA decisão administrativa, SUSP suspenso, ANU anulado)."""
     return [dict(o, mandante=_c(o["mandante"], tp), visitante=_c(o["visitante"], tp)) for o in _ogol_bruto(tp)
             if FASE_OGOL.match(o.get("fase") or "") and o.get("gols_mandante") is None]
+
+
+# o calendário do transfermarkt (baixar_transfermarkt.py): temporada -> saison_id
+TRANSFERMARKT = {"2010/11": 2010, "2012": 2011}
+
+
+def transfermarkt(tp: str) -> list[dict]:
+    """Jogos do calendário do transfermarkt ("gesamtspielplan" da BGD1): a rodada ("N.Matchday"), a data, os dois clubes
+    e o placar ("1:3"); sem a hora (o transfermarkt põe 12:00 AM em todos) e sem os autores."""
+    if tp not in TRANSFERMARKT:
+        return []
+    arq = DADOS / "transfermarkt" / f"{TRANSFERMARKT[tp]}.html"
+    if not arq.exists():
+        return []
+    s = arq.read_text(encoding="utf-8", errors="replace")
+    saida, rodada, data = [], None, None
+    for m in re.finditer(r'content-box-headline">\s*(\d+)\.Matchday|datum/(\d{4}-\d{2}-\d{2})"|<tr>(.*?)</tr>', s, re.S):
+        if m.group(1):
+            rodada = int(m.group(1))
+            continue
+        if m.group(2):
+            data = m.group(2)
+            continue
+        linha = m.group(3)
+        res = re.search(r'spielbericht/(\d+)">\s*(\d+):(\d+)\s*</a>', linha)
+        if not res:
+            continue
+        times = [html.unescape(t) for t in re.findall(r'<a title="([^"]+)" href="/[^"]+/spielplan/verein/\d+', linha)]
+        times = [t for k, t in enumerate(times) if k == 0 or t != times[k - 1]]
+        if len(times) != 2:
+            raise SystemExit(f"transfermarkt {tp}: linha sem os dois clubes ({times})")
+        saida.append(_novo(_c(times[0], tp), _c(times[1], tp), int(res.group(2)), int(res.group(3)), data, "transfermarkt",
+                           f"transfermarkt:{res.group(1)}", rodada=rodada))
+    return saida
 
 
 def wiki_tabela(tp: str) -> list[dict]:

@@ -492,12 +492,14 @@
 "temporada": "2001",
 "difs": [],
 "obs": [
-"não há página da RSSSF da liga de Dhaka de 2001 (a \"bang01\" é o Campeonato Nacional): a tabela é a da Wikipédia",
-"empate decidido nos pênaltis: 3 pontos pela vitória, 2 pela vitória nos pênaltis e 1 pela derrota nos pênaltis (\"empates\" na tabela = as vitórias e as derrotas nos pênaltis)"
+"a liga de Dhaka de 2001 está no fim da página \"Bangladesh 2001/02\" da RSSSF (bang01), depois do Campeonato Nacional de 2001/02: os jogos e as tabelas são os dela (as tabelas são as mesmas do artigo da Wikipédia, que era a fonte até a pendência de 30/12/2026)",
+"empate decidido nos pênaltis: 3 pontos pela vitória, 2 pela vitória nos pênaltis e 1 pela derrota nos pênaltis (\"empates\" na tabela = as vitórias e as derrotas nos pênaltis)",
+"correção na página da RSSSF: o cabeçalho da data do Abahani 1-0 Mohammedan do grupo do título está sem o colchete de abrir (\"Sep 3]\"): sem a correção, o jogo herdava a data de cima (31/08, a do jogo repetido)",
+"correção na página da RSSSF: o último jogo da repescagem, Farashganj 1-1 Agrani Bank, tem só o mês (\"[Sep ?]\"): fica sem a data (em setembro, depois de 10/09), em vez de herdar a do jogo de cima"
 ],
 "conf": {},
-"fonte_jogos": "nenhuma",
-"formato": "primeira fase em turno único (10 clubes), segunda fase em dois grupos (título e rebaixamento) com os pontos da primeira, e fase final nas duas pontas, de novo com os pontos acumulados (sem jogos: só as tabelas)"
+"fonte_jogos": "RSSSF",
+"formato": "primeira fase em turno único (10 clubes), segunda fase em dois grupos (título e rebaixamento) com os pontos da primeira, e fase final nas duas pontas, de novo com os pontos acumulados"
 },
 {
 "temporada": "2002",
@@ -600,9 +602,13 @@
 "temporada": "2010/11",
 "difs": [],
 "obs": [
-"a RSSSF só tem os jogos do 1º turno (11 rodadas, 66 dos 132 jogos)"
+"a RSSSF só tem os jogos do 1º turno (11 rodadas, 66 dos 132 jogos); o 2º turno vem do ogol, conferido com o calendário do transfermarkt (os 132 jogos com o mesmo placar e a mesma data)"
 ],
 "conf": {
+"transfermarkt": [
+132,
+0
+],
 "RSSSF": [
 66,
 0
@@ -615,11 +621,12 @@
 "temporada": "2012",
 "difs": [],
 "obs": [
-"a RSSSF e a Wikipédia só têm a tabela final"
+"a RSSSF e a Wikipédia só têm a tabela final; os jogos são os do transfermarkt",
+"jogos do calendário do transfermarkt (os 110 fecham a tabela final da RSSSF em todas as linhas), com a data e a rodada, sem a hora e sem os autores"
 ],
 "conf": {},
-"fonte_jogos": "nenhuma",
-"formato": "pontos corridos, 11 clubes (sem jogos: só a tabela final)"
+"fonte_jogos": "transfermarkt",
+"formato": "pontos corridos, 11 clubes"
 },
 {
 "temporada": "2012/13",

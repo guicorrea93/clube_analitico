@@ -65,12 +65,14 @@ SEM_DATA = re.compile(r"^\[\s*(\?|date\s*\?|date unknown)\s*\]", flags=re.I)
 NAO_TITULO = re.compile(r"\s(bye|bt\.?|lt\.?|drw|w/o|o/w|ppd|abd|awd|n/p|\?\?\?)(\s|$)")
 CELULA = re.compile(r"^(xxx|---|n/p|\?-\?|-|\d+-\d+\*?|\d+-\d+\(?\w*\)?)$")
 
-# temporada -> arquivo da RSSSF (as do Campeonato Nacional, bang01, bang03, bang04 e bang05, ficam de fora)
+# temporada -> arquivo da RSSSF (as do Campeonato Nacional, bang03, bang04 e bang05, ficam de fora; a bang01,
+# "Bangladesh 2001/02", traz o Campeonato Nacional de 2001/02 e, no fim, a liga de Dhaka de 2001, que é a "2001")
 ARQUIVO: dict[str, str] = {
     "1948": "bang48.html", "1984": "bang84.html", "1985": "bang85.html", "1986": "bang86.html", "1987": "bangcup87.html",
     "1988/89": "bang89.html", "1989/90": "bang90.html", "1991/92": "bang92.html", "1993": "bang93.html",
     "1994": "bang94.html", "1995": "bang95.html", "1996": "bang96.html", "1997/98": "bang98.html", "1999": "bang99.html",
-    "2000": "bang00.html", "2002": "bang02.html", "2003/04": "bang-reg03.html", "2005": "bang-reg04.html",
+    "2000": "bang00.html", "2001": "bang01.html", "2002": "bang02.html", "2003/04": "bang-reg03.html",
+    "2005": "bang-reg04.html",
     "2007": "bang07.html", "2008/09": "bang09.html", "2009/10": "bang2010.html", "2010/11": "bang2011.html",
     "2012": "bang2012.html", "2012/13": "bang2013.html", "2013/14": "bang2014.html", "2015": "bang2015.html",
     "2016": "bang2016.html", "2017/18": "bang2017.html", "2019": "bang2019.html", "2020": "bang2020.html",

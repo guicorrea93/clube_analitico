@@ -34,8 +34,8 @@ campeões da RSSSF (bangchamp.html), conferida casando a tabela da RSSSF com os 
   - Bangladesh Railway = East Bengal Railway = Pakistan Eastern Railway (P.E. Railway; o artigo "Bangladesh Railway
     S.A."); Border Guard Bangladesh = East Pakistan Rifles (EP Rifles; o artigo "Border Guard Bangladesh S.A.");
   - Adamjee SSC = Adamjee Jute Mills = Adamjee SCC; Fakirerpool YMC = Fakirerpool SC (a RSSSF: "Fakirerpool aka Young
-    Men's Fakirerpool"); Mirpur Chalantika = Chalantika KC; BRTC SC = Road Transport Corporation; Bangladesh WAPDA =
-    EPWAPDA; Muktijoddha Sangsad KC = Muktijoddha SKC; Azampur FC Uttara = AFC Uttara;
+    Men's Fakirerpool"; "YC Fakirerpool" em 2001); Mirpur Chalantika = Chalantika KC; BRTC SC = Road Transport
+    Corporation; Bangladesh WAPDA = EPWAPDA; Muktijoddha Sangsad KC = Muktijoddha SKC; Azampur FC Uttara = AFC Uttara;
 - 1948 (a lista dos participantes da RSSSF): o East Bengal Railway é o Bangladesh Railway; o Mahuttuli Club, o New
   East Bengal, o Tikatuli SC e o Dhaka Electric Supply só aparecem ali (clubes à parte, sem artigo);
 - separados: os três Abahani e os dois Mohammedan (clubes de cidades diferentes, cada um com o seu artigo: o Abahani de
@@ -142,7 +142,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(bangladesh w ?a ?p ?d ?a|epwapda|ep wapda|wapda)$", "Bangladesh WAPDA"),
     (r"^a[rg]+ani bank$", "Agrani Bank SC"),
     (r"^adamjee( ss| sports club| jute mills)?$", "Adamjee SSC"),
-    (r"^(y ?m ?c )?fakirerpool( ymc| yc| young ?mans club| young mens club| youngmans club)?( \(dhaka\))?$", "Fakirerpool YMC"),
+    (r"^(y ?m ?c |yc )?fakirerpool( ymc| yc| young ?mans club| young mens club| youngmans club)?( \(dhaka\))?$", "Fakirerpool YMC"),
     (r"^(mirpur )?chalant\w*$", "Mirpur Chalantika"),
     (r"^eskaton( ss| sabuj sangha)?$", "Eskaton Sabuj Sangha"),
     (r"^bangladesh boys( club)?$", "Bangladesh Boys Club"),

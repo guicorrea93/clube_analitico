@@ -17,6 +17,12 @@
 from __future__ import annotations
 
 CONSERTA_TEXTO: dict = {
+    ("2001", 1): ("Sep 3]\nAbahani         1-0     Mohammedan", "[Sep 3]\nAbahani         1-0     Mohammedan",
+                  "o cabeçalho da data do Abahani 1-0 Mohammedan do grupo do título está sem o colchete de abrir "
+                  "(\"Sep 3]\"): sem a correção, o jogo herdava a data de cima (31/08, a do jogo repetido)"),
+    ("2001", 2): ("[Sep ?]\nFarashganj      1-1     Agrani Bank", "[?]\nFarashganj      1-1     Agrani Bank",
+                  "o último jogo da repescagem, Farashganj 1-1 Agrani Bank, tem só o mês (\"[Sep ?]\"): fica sem a "
+                  "data (em setembro, depois de 10/09), em vez de herdar a do jogo de cima"),
     ("1987", 1): ("  {Samrat Hossain Emily 19, Emeka Ezeugo 55]", "  [Samrat Hossain Emily 19, Emeka Ezeugo 55]",
                   "o colchete dos autores do jogo extra do título abre com \"{\""),
     ("1986", 1): ("19.Dhanmondi Club ", "10.Dhanmondi Club ",
@@ -125,4 +131,40 @@ TABELA_RSSSF: dict = {
     "2017/18/ogol": "os 10 placares do ogol diferentes da RSSSF são de jogos de ida e volta com os placares trocados entre "
                     "os dois turnos (Muktijoddha x Rahmatganj 3-2 em agosto e 2-2 em novembro; o ogol dá 2-2 e 2-3); a "
                     "RSSSF fecha a tabela final",
+}
+
+
+# a conferência do rebaixamento (parecer da revisão de 30/12/2026): o leitor só via "relegated" na linha da tabela; aqui,
+# por prova, quem entra ou sai da marca, conferido contra a temporada seguinte: (temporada, clube) -> (rebaixado, nota)
+REBAIXAMENTO = {
+    ("1999", "Fakirerpool YMC"): (True, "rebaixado: a RSSSF (\"Fakirerpool SC and Mirpur Chalantika SC relegated.\", depois "
+                                        "da repescagem) e a Wikipédia (\"relegated = Fakirerpool, Mirpur Chalantika\"; "
+                                        "\"status_FYMC=R\"); não está em 2000"),
+    ("1999", "Mirpur Chalantika"): (True, "rebaixado: a RSSSF (\"Fakirerpool SC and Mirpur Chalantika SC relegated.\", "
+                                          "depois da repescagem) e a Wikipédia (\"relegated = Fakirerpool, Mirpur "
+                                          "Chalantika\"; \"status_MCS=R\"); não está em 2000"),
+    ("2016", "Feni SC"): (True, "rebaixado: empatou em pontos com o Uttar Baridhara na vaga do rebaixamento, nenhum dos dois "
+                                "foi à repescagem e a BFF rebaixou os dois (RSSSF: \"the BFF have relegated both clubs to the "
+                                "second tier Bangladesh Championship League\"; Wikipédia: \"relegated = Uttar Baridhara Club, "
+                                "Feni SC\"); não está em 2017/18"),
+    ("2016", "Uttar Baridhara"): (True, "rebaixado: empatou em pontos com o Feni na vaga do rebaixamento, nenhum dos dois foi "
+                                        "à repescagem e a BFF rebaixou os dois (RSSSF: \"the BFF have relegated both clubs "
+                                        "to the second tier Bangladesh Championship League\"; Wikipédia: \"relegated = "
+                                        "Uttar Baridhara Club, Feni SC\"); não está em 2017/18"),
+}
+
+
+def rebaixamento(tp: str, c: str, caiu: bool) -> tuple[bool, list[str]]:
+    """A marca de rebaixado da linha, com a correção por prova (REBAIXAMENTO) e a nota dela."""
+    if (tp, c) in REBAIXAMENTO:
+        v, nota = REBAIXAMENTO[(tp, c)]
+        return v, [nota]
+    return bool(caiu), []
+
+
+# D-75: a segunda fonte que confere o artilheiro da soma dos gols com autor (a RSSSF, jogo a jogo): temporada -> texto
+ARTILHEIRO_CONFERE = {
+    "2008/09": "confere com a Wikipédia (\"top_goalscorer = Alamu Bukola Olalekan (18 goals)\")",
+    "2009/10": "confere com a Wikipédia (\"top_goalscorer = Enamul Haque (21 goals)\" e as tabelas \"Top scorers\" e "
+               "\"Goalscorers\")",
 }

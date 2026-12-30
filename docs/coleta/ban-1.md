@@ -12,11 +12,13 @@ Football League). 1972 e 2020 (abandonadas) entram sem campeão. A temporada é 
 tabela). Títulos: Mohammedan de Dhaka 20, Abahani de Dhaka 17, Dhaka Wanderers 7, Bashundhara Kings 6, Team BJMC 5, Victoria SC 3, Dhanmondi SC 3, Muktijoddha Sangsad KC 2, Brothers Union 2, EP Gymkhana 1, BG Press 1, Azad SC 1, Sheikh Russel KC 1.
 
 O que há em cada período: só o campeão em 1949 a 1961, 1967, 1968, 1970 e 1973 a 1983 (1948 com os participantes);
-só a tabela em 1984 a 1996 (1987 com o jogo extra do título; 1991/92 com um resultado solto), 2001 (pela Wikipédia,
-em fases) e 2012; todos os jogos em 1962 a 1966 e 1969 (as fichas da Wikipédia, com os autores, do Pakistan Observer;
+só a tabela em 1984 a 1996 (1987 com o jogo extra do título; 1991/92 com um resultado solto); todos os jogos em 1962 a
+1966 e 1969 (as fichas da Wikipédia, com os autores, do Pakistan Observer;
 1964 a 1966 sem tabela publicada), na liga de Dhaka de 1997/98 a 2005 (1997/98 a 2002 em fases: primeira fase, grupos
 do título e do rebaixamento com os pontos acumulados e, em 2000, fase final nas duas pontas) e na liga nacional de
-2007 a 2025/26 (menos 2012; 2010/11 com o 2º turno pelo ogol; 2020 até a parada).
+2007 a 2025/26 (2012 pelo calendário do transfermarkt, que fecha a tabela da RSSSF; 2010/11 com o 2º turno pelo ogol,
+conferido com o transfermarkt; 2020 até a parada). A liga de Dhaka de 2001 está no fim da página "Bangladesh 2001/02"
+da RSSSF (bang01), com os jogos.
 
 **Fora do pacote:** o Campeonato Nacional (2000 a 2005/06, uma copa em paralelo, que a federação não contava como 1º
 nível), a Federation Cup, a Independence Cup, a Super Cup, a Sher-e-Bangla Cup, as divisões de baixo de Dhaka, a
@@ -42,7 +44,8 @@ Chalantika = Chalantika KC; AFC Uttara = Azampur FC Uttara.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; vitória sem o placar ("bt", o W.O. que a tabela conta
 sem gols) com o vencedor e sem placar; jogo abandonado e repetido: fica o repetido; jogos do clube que desistiu e saiu
-da tabela (1962, 1963) ficam de fora. Jogos: a RSSSF; o ogol confere e completa o 2º turno de 2010/11 (o ogol junta os
+da tabela (1962, 1963) ficam de fora; a derrota dada aos dois (2001) fica sem placar. Jogos: a RSSSF; o ogol confere
+e completa o 2º turno de 2010/11 (conferido com o transfermarkt) (o ogol junta os
 dois Mohammedan num clube só de 2008/09 a 2010/11: qual é qual sai da RSSSF, `fontes._mohammedan`); a Wikipédia nas
 fichas dos anos 60 e na 1ª fase de 1997/98. O mando: o da lista da RSSSF; onde a matriz da Wikipédia tem os dois jogos
 do par, o mando sai dela. Classificação: a tabela final da RSSSF (ou da Wikipédia), com o campeão em cima; nas
@@ -51,7 +54,9 @@ a tabela calculada dos jogos. Pontos por vitória tirados da tabela: 2 até 1983
 1995 em diante; de 2000 a 2002 o empate era decidido nos pênaltis (3, 2 e 1 pontos; o ponto a mais da vitória nos
 pênaltis fica em `ajuste_pontos`). Artilheiro: a soma dos gols com autor quando todos os jogos estão e ao menos 95% dos
 gols têm autor (2008/09 e 2009/10, iguais aos da lista da Wikipédia; as grafias do mesmo jogador juntadas em
-`explicacoes.GRAFIA_AUTOR`).
+`explicacoes.GRAFIA_AUTOR`). Rebaixado: o marcado na tabela, conferido contra a temporada seguinte e corrigido por prova
+(`explicacoes.REBAIXAMENTO`: 1999 Fakirerpool e Mirpur Chalantika, pela nota da RSSSF depois da repescagem; 2016 Feni e
+Uttar Baridhara, rebaixados pela BFF).
 
 **Regras comuns da Ásia (recado da revisão de 30/12/2026):** a rodada só com o intervalo dos dias na página (1999,
 grupo do rebaixamento, 9 jogos) fica sem data, com "data entre 4 e 7/08 (a página dá só o intervalo)" (D-228; nenhuma
@@ -65,9 +70,9 @@ não mudou.
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (ou a da Wikipédia); a tabela da RSSSF contra a da
 Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 
-**Edições sem jogos:** 40 (1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1967, 1968, 1970, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988/89, 1989/90, 1993, 1994, 1995, 1996, 2001, 2012).
+**Edições sem jogos:** 38 (1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1967, 1968, 1970, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988/89, 1989/90, 1993, 1994, 1995, 1996).
 
-**Resumo:** 3232 jogos, 2878 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 3420 jogos, 2878 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -120,7 +125,7 @@ Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matri
 | 1997/98 | 10 | 105 | 200 | 0 | RSSSF e Wikipédia | Muktijoddha Sangsad KC | Mohammedan de Dhaka |
 | 1999 | 10 | 74 | 207 | 0 | RSSSF | Mohammedan de Dhaka | Abahani de Dhaka |
 | 2000 | 10 | 78 | 234 | 0 | RSSSF | Muktijoddha Sangsad KC | Abahani de Dhaka |
-| 2001 | 10 | 0 | 0 | 0 | nenhuma | Abahani de Dhaka | Mohammedan de Dhaka |
+| 2001 | 10 | 78 | 214 | 0 | RSSSF | Abahani de Dhaka | Mohammedan de Dhaka |
 | 2002 | 10 | 65 | 162 | 1 | RSSSF | Mohammedan de Dhaka | Abahani de Dhaka |
 | 2003/04 | 10 | 90 | 219 | 0 | RSSSF | Brothers Union | Sheikh Russel KC |
 | 2005 | 10 | 91 | 280 | 1 | RSSSF | Brothers Union | Mohammedan de Dhaka |
@@ -128,7 +133,7 @@ Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matri
 | 2008/09 | 11 | 110 | 280 | 280 | RSSSF | Abahani de Dhaka | Mohammedan de Dhaka |
 | 2009/10 | 13 | 156 | 391 | 391 | RSSSF | Abahani de Dhaka | Mohammedan de Dhaka |
 | 2010/11 | 12 | 132 | 337 | 0 | ogol | Dhanmondi SC | Muktijoddha Sangsad KC |
-| 2012 | 11 | 0 | 0 | 0 | nenhuma | Abahani de Dhaka | Muktijoddha Sangsad KC |
+| 2012 | 11 | 110 | 295 | 0 | transfermarkt | Abahani de Dhaka | Muktijoddha Sangsad KC |
 | 2012/13 | 9 | 72 | 162 | 0 | RSSSF | Sheikh Russel KC | Dhanmondi SC |
 | 2013/14 | 10 | 135 | 382 | 0 | RSSSF | Dhanmondi SC | Abahani de Dhaka |
 | 2015 | 11 | 110 | 332 | 0 | RSSSF | Dhanmondi SC | Sheikh Russel KC |
@@ -450,10 +455,12 @@ Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matri
 
 ### 2001
 
-- Formato: primeira fase em turno único (10 clubes), segunda fase em dois grupos (título e rebaixamento) com os pontos da primeira, e fase final nas duas pontas, de novo com os pontos acumulados (sem jogos: só as tabelas).
-- Jogos: nenhuma.
-- não há página da RSSSF da liga de Dhaka de 2001 (a "bang01" é o Campeonato Nacional): a tabela é a da Wikipédia.
+- Formato: primeira fase em turno único (10 clubes), segunda fase em dois grupos (título e rebaixamento) com os pontos da primeira, e fase final nas duas pontas, de novo com os pontos acumulados.
+- Jogos: RSSSF.
+- a liga de Dhaka de 2001 está no fim da página "Bangladesh 2001/02" da RSSSF (bang01), depois do Campeonato Nacional de 2001/02: os jogos e as tabelas são os dela (as tabelas são as mesmas do artigo da Wikipédia, que era a fonte até a pendência de 30/12/2026).
 - empate decidido nos pênaltis: 3 pontos pela vitória, 2 pela vitória nos pênaltis e 1 pela derrota nos pênaltis ("empates" na tabela = as vitórias e as derrotas nos pênaltis).
+- correção na página da RSSSF: o cabeçalho da data do Abahani 1-0 Mohammedan do grupo do título está sem o colchete de abrir ("Sep 3]"): sem a correção, o jogo herdava a data de cima (31/08, a do jogo repetido).
+- correção na página da RSSSF: o último jogo da repescagem, Farashganj 1-1 Agrani Bank, tem só o mês ("[Sep ?]"): fica sem a data (em setembro, depois de 10/09), em vez de herdar a do jogo de cima.
 
 ### 2002
 
@@ -510,14 +517,16 @@ Wikipédia; os placares da RSSSF contra os do ogol e os que ficam contra a matri
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: ogol.
-- a RSSSF só tem os jogos do 1º turno (11 rodadas, 66 dos 132 jogos).
+- a RSSSF só tem os jogos do 1º turno (11 rodadas, 66 dos 132 jogos); o 2º turno vem do ogol, conferido com o calendário do transfermarkt (os 132 jogos com o mesmo placar e a mesma data).
+- transfermarkt: 132 placares iguais, 0 diferentes.
 - RSSSF: 66 placares iguais, 0 diferentes.
 
 ### 2012
 
-- Formato: pontos corridos, 11 clubes (sem jogos: só a tabela final).
-- Jogos: nenhuma.
-- a RSSSF e a Wikipédia só têm a tabela final.
+- Formato: pontos corridos, 11 clubes.
+- Jogos: transfermarkt.
+- a RSSSF e a Wikipédia só têm a tabela final; os jogos são os do transfermarkt.
+- jogos do calendário do transfermarkt (os 110 fecham a tabela final da RSSSF em todas as linhas), com a data e a rodada, sem a hora e sem os autores.
 
 ### 2012/13
 

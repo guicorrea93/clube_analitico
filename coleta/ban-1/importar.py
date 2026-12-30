@@ -10,10 +10,11 @@
     (PARTICIPANTES);
   - só a tabela: 1984 a 1986 e 1988/89 (a tabela final em blocos: a primeira fase e os grupos do título e do
     rebaixamento com os pontos acumulados), 1987 (com o jogo extra do título), 1989/90, 1991/92 (com um resultado
-    solto), 1993 a 1996, 2001 (pela Wikipédia) e 2012;
+    solto) e 1993 a 1996;
   - com todos os jogos: 1962 a 1966 e 1969 (as fichas da Wikipédia, com os autores, tiradas do Pakistan Observer), a
-    liga de Dhaka de 1997/98 a 2005 em fases (parte2.py) e a liga nacional de 2007 a 2025/26 (menos 2012; 2010/11 só
-    com o 1º turno; 2020 até o abandono).
+    liga de Dhaka de 1997/98 a 2005 em fases (parte2.py; 2001 pela página "Bangladesh 2001/02" da RSSSF) e a liga
+    nacional de 2007 a 2025/26 (2012 pelo calendário do transfermarkt; 2010/11 com o 2º turno do ogol conferido com o
+    transfermarkt; 2020 até o abandono).
 - Jogos: da RSSSF (as rodadas, com a data); o ogol confere (de 2008/09 em diante) e completa onde a RSSSF não tem; as
   fichas da Wikipédia em 1962 a 1966 e 1969.
 - Classificação: a tabela final da RSSSF (ou a da Wikipédia, onde a RSSSF não tem), com o campeão em cima.
@@ -42,7 +43,7 @@ import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_ban import CLUBES, clube  # noqa: E402
 from explicacoes import (ANULADOS_RSSSF, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, GRAFIA_AUTOR, JOGO_CORRIGE,  # noqa: E402
-                         TABELA_RSSSF, VICE)
+                         TABELA_RSSSF, VICE, ARTILHEIRO_CONFERE, rebaixamento)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -64,8 +65,8 @@ MEIO_TURNO: set = set()
 # os participantes sem números (1948: "Participants (9)" da RSSSF, com o campeão marcado)
 PARTICIPANTES: dict = {"1948": ["Victoria FC", "Dhaka Wanderers Club", "Wari Club", "Mohammedan SC", "Mahuttuli Club",
                                 "East Bengal Railway", "New East Bengal", "Tikatuli SC", "Dhaka Electric Supply"]}
-# a tabela final pela Wikipédia (a RSSSF não tem a página: 1962 a 1966, 1969 e 2001)
-TABELA_WIKI: set = {"1962", "1963", "1964", "1965", "1966", "1969", "2001"}
+# a tabela final pela Wikipédia (a RSSSF não tem a página: 1962 a 1966 e 1969)
+TABELA_WIKI: set = {"1962", "1963", "1964", "1965", "1966", "1969"}
 # páginas da RSSSF sem jogos da liga
 SEM_JOGOS_RSSSF: set = set()
 # a liga de Dhaka em fases só com a tabela final, que soma a primeira fase e os grupos (formato)
@@ -90,10 +91,12 @@ TEXTO_TEMPORADA = {
     "1989/90": "turno único (17 rodadas, 18 clubes), jogado de 26/01 a 19/04/1990 (Wikipédia)",
     "1991/92": "turno único (19 rodadas, 20 clubes); a RSSSF tem a tabela final e só um resultado solto (Abahani 1-1 "
                "Mohammedan, da 18ª rodada)",
-    "2001": "não há página da RSSSF da liga de Dhaka de 2001 (a \"bang01\" é o Campeonato Nacional): a tabela é a da "
-            "Wikipédia",
-    "2010/11": "a RSSSF só tem os jogos do 1º turno (11 rodadas, 66 dos 132 jogos)",
-    "2012": "a RSSSF e a Wikipédia só têm a tabela final",
+    "2001": "a liga de Dhaka de 2001 está no fim da página \"Bangladesh 2001/02\" da RSSSF (bang01), depois do "
+            "Campeonato Nacional de 2001/02: os jogos e as tabelas são os dela (as tabelas são as mesmas do artigo da "
+            "Wikipédia, que era a fonte até a pendência de 30/12/2026)",
+    "2010/11": "a RSSSF só tem os jogos do 1º turno (11 rodadas, 66 dos 132 jogos); o 2º turno vem do ogol, conferido "
+               "com o calendário do transfermarkt (os 132 jogos com o mesmo placar e a mesma data)",
+    "2012": "a RSSSF e a Wikipédia só têm a tabela final; os jogos são os do transfermarkt",
     "2020": "a temporada parou em 15/03/2020 pela covid-19 e foi anulada em 17/05/2020 (\"null and void\"); a tabela e os "
             "36 jogos são os do momento da parada",
 }
@@ -159,7 +162,7 @@ def casar(a: list[dict], b: list[dict]) -> dict[int, dict]:
 
 
 def tabela_da_wiki(tp: str) -> list[dict]:
-    """A tabela da Wikipédia no formato das linhas da RSSSF (1962, 1963, 1969 e 2001: TABELA_WIKI)."""
+    """A tabela da Wikipédia no formato das linhas da RSSSF (1962, 1963 e 1969: TABELA_WIKI)."""
     return [{"pos": x["pos"], "nome": x["nome"], "clube": x["clube"], "jogos": x["jogos"], "v": x["v"], "e": x["e"],
              "d": x["d"], "gp": x["gp"], "gc": x["gc"], "pontos": x["pontos"],
              "obs": "Relegated" if x.get("rebaixado") else "",
@@ -271,6 +274,13 @@ def edicao(of: dict) -> dict:
         r["fonte_jogos"] = "Wikipédia"
         r["obs"].append("jogos das fichas do artigo da temporada na Wikipédia (tiradas do Pakistan Observer e do Morning "
                         "News), com a data e os autores")
+    elif F.transfermarkt(tp):   # 2012: nem a RSSSF, nem o ogol, nem a Wikipédia têm os jogos (pendência de 30/12/2026)
+        liga = F.transfermarkt(tp)
+        for j in liga:
+            j["obs"].append("jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)")
+        r["fonte_jogos"] = "transfermarkt"
+        r["obs"].append("jogos do calendário do transfermarkt (os 110 fecham a tabela final da RSSSF em todas as linhas), "
+                        "com a data e a rodada, sem a hora e sem os autores")
     elif F.wiki_resultados(tp):   # nem a RSSSF nem o ogol têm os jogos
         liga = [F._novo(m, v, gm, gv, None, "Wikipédia", "wikipedia:" + tp, obs=["da matriz de resultados da Wikipédia (sem a data)"])
                 for (m, v), (gm, gv) in F.wiki_resultados(tp).items()]
@@ -452,6 +462,21 @@ def edicao(of: dict) -> dict:
                     dif += 1
                     r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} (ogol {x['gm']}-{x['gv']})")
         r["conf"]["ogol"] = (ok, dif)
+    # o transfermarkt como segunda fonte (2010/11: o 2º turno, que só o ogol tinha)
+    tm = F.transfermarkt(tp) if r["fonte_jogos"] != "transfermarkt" else []
+    if tm and liga:
+        outro = casar(liga, tm)
+        ok = dif = 0
+        for j in liga:
+            x = outro.get(id(j))
+            if x and not j.get("awd"):
+                if (x["gm"], x["gv"]) == (j["gm"], j["gv"]):
+                    ok += 1
+                else:
+                    dif += 1
+                    r["difs"].append(f"{j['data']} {j['mandante']} {j['gm']}-{j['gv']} {j['visitante']} "
+                                     f"(transfermarkt {x['gm']}-{x['gv']})")
+        r["conf"]["transfermarkt"] = (ok, dif)
     if rj and og:
         outro = casar(liga, rj)
         ok = dif = 0
@@ -664,6 +689,7 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela ({r['fonte_tabela']}; punição ou bônus)")
         nota = x.get("obs_bruta") or x.get("obs") or ""
         caiu = re.search(r"(?i)relegat|demot", nota) and not re.search(r"(?i)playoff", nota)
+        caiu, nota_reb = rebaixamento(tp, x["clube"], bool(caiu))
         if tp in PARTICIPANTES:
             obs_linha[x["clube"]] = "participante (a RSSSF só tem a lista dos clubes)"
         elif x.get("pos") is None and r["fonte_tabela"] == "RSSSF":   # "-.": excluído no meio da temporada
@@ -672,7 +698,7 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"], "derrotas": x["d"],
                     "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"], "ajuste_pontos": ajuste,
                     "situacao": sit, "fonte": r["fonte_tabela"] + (" (com o campeão da lista em cima)" if camp else ""),
-                    "observacao": obs_linha.get(x["clube"], "")})
+                    "observacao": "; ".join(n for n in (obs_linha.get(x["clube"], ""), *nota_reb) if n)})
     return clf, pub
 
 
@@ -795,7 +821,9 @@ def main() -> None:
                     obs.append(f"vitória dada ao {j['vencedor']} sem gols (RSSSF: \"{j['obs_fonte']}\"); fica sem placar")
                 if j.get("sem_placar"):
                     obs.append("a RSSSF dá só o vencedor (\"+:-\"), sem placar: fica 3-0, o placar dos jogos dados da época")
-                if not j.get("vencedor"):
+                if j.get("derrota_dupla"):
+                    obs.append(f"derrota dada aos dois, sem placar ({j['fonte']}: \"{j['obs_fonte']}\")")
+                elif not j.get("vencedor"):
                     obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                                + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
@@ -829,7 +857,8 @@ def main() -> None:
                 for p_, c in por.items():
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"
+                                              + (f"; {ARTILHEIRO_CONFERE[tp]}" if tp in ARTILHEIRO_CONFERE else "")})
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",

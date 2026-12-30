@@ -1035,7 +1035,85 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2000-0075,2000,Fase final,Grupo do rebaixamento,,2000-11-26,,Victoria SC,Badda Jagoroni Sangsad,2,1,,,,,,,RSSSF,bang00,,
 2000-0076,2000,Fase final,Grupo do título,,2000-11-26,,Muktijoddha Sangsad KC,Mohammedan de Dhaka,1,0,,,,,,,RSSSF,bang00,,
 2000-0077,2000,Fase final,Grupo do título,,2000-11-28,,Mohammedan de Dhaka,Abahani de Dhaka,2,4,,,,,,,RSSSF,bang00,,
-2000-0078,2000,Fase final,Grupo do título,,2000-11-30,,Abahani de Dhaka,Muktijoddha Sangsad KC,0,0,3,4,,,,,RSSSF,bang00,,com prorrogação; Muktijoddha Sangsad KC venceu nos pênaltis por 4-3
+2000-0078,2000,Fase final,Grupo do título,,2000-11-30,,Abahani de Dhaka,Muktijoddha Sangsad KC,0,0,3,4,,,,,RSSSF,bang00,,Muktijoddha Sangsad KC venceu nos pênaltis por 4-3
+2001-0001,2001,Primeira fase,,1,2001-06-17,,Abahani de Dhaka,Agrani Bank SC,4,2,,,,,,,RSSSF,bang01,,
+2001-0002,2001,Primeira fase,,1,2001-06-17,,Muktijoddha Sangsad KC,Fakirerpool YMC,3,0,,,,,,,RSSSF,bang01,,
+2001-0003,2001,Primeira fase,,1,2001-06-18,,Mohammedan de Dhaka,Brothers Union,4,0,,,,,,,RSSSF,bang01,,
+2001-0004,2001,Primeira fase,,1,2001-06-21,,Rahmatganj MFS,Farashganj SC,2,1,,,,,,,RSSSF,bang01,,
+2001-0005,2001,Primeira fase,,1,2001-06-21,,Arambagh KS,Dhanmondi SC,0,1,,,,,,,RSSSF,bang01,,
+2001-0006,2001,Primeira fase,,2,2001-06-22,,Muktijoddha Sangsad KC,Agrani Bank SC,0,0,4,5,,,,,RSSSF,bang01,,Agrani Bank SC venceu nos pênaltis por 5-4
+2001-0007,2001,Primeira fase,,2,2001-06-23,,Abahani de Dhaka,Brothers Union,1,0,,,,,,,RSSSF,bang01,,
+2001-0008,2001,Primeira fase,,2,2001-06-24,,Mohammedan de Dhaka,Farashganj SC,1,0,,,,,,,RSSSF,bang01,,
+2001-0009,2001,Primeira fase,,2,2001-06-25,,Rahmatganj MFS,Dhanmondi SC,1,1,4,2,,,,,RSSSF,bang01,,Rahmatganj MFS venceu nos pênaltis por 4-2
+2001-0010,2001,Primeira fase,,2,2001-06-25,,Arambagh KS,Fakirerpool YMC,2,0,,,,,,,RSSSF,bang01,,
+2001-0011,2001,Primeira fase,,3,2001-06-27,,Muktijoddha Sangsad KC,Brothers Union,1,2,,,,,,,RSSSF,bang01,,
+2001-0012,2001,Primeira fase,,3,2001-06-28,,Abahani de Dhaka,Farashganj SC,2,0,,,,,,,RSSSF,bang01,,
+2001-0013,2001,Primeira fase,,3,2001-06-29,,Mohammedan de Dhaka,Dhanmondi SC,1,1,2,4,,,,,RSSSF,bang01,,Dhanmondi SC venceu nos pênaltis por 4-2
+2001-0014,2001,Primeira fase,,3,2001-06-30,,Rahmatganj MFS,Arambagh KS,1,4,,,,,,,RSSSF,bang01,,
+2001-0015,2001,Primeira fase,,3,2001-07-01,,Agrani Bank SC,Fakirerpool YMC,1,1,5,6,,,,,RSSSF,bang01,,Fakirerpool YMC venceu nos pênaltis por 6-5
+2001-0016,2001,Primeira fase,,4,2001-07-01,,Muktijoddha Sangsad KC,Farashganj SC,1,1,3,4,,,,,RSSSF,bang01,,Farashganj SC venceu nos pênaltis por 4-3
+2001-0017,2001,Primeira fase,,4,2001-07-02,,Abahani de Dhaka,Dhanmondi SC,2,0,,,,,,,RSSSF,bang01,,
+2001-0018,2001,Primeira fase,,4,2001-07-03,,Mohammedan de Dhaka,Arambagh KS,1,1,4,1,,,,,RSSSF,bang01,,Mohammedan de Dhaka venceu nos pênaltis por 4-1
+2001-0019,2001,Primeira fase,,4,2001-07-04,,Rahmatganj MFS,Fakirerpool YMC,3,1,,,,,,,RSSSF,bang01,,
+2001-0020,2001,Primeira fase,,4,2001-07-04,,Brothers Union,Agrani Bank SC,5,0,,,,,,,RSSSF,bang01,,
+2001-0021,2001,Primeira fase,,5,2001-07-05,,Muktijoddha Sangsad KC,Dhanmondi SC,6,1,,,,,,,RSSSF,bang01,,
+2001-0022,2001,Primeira fase,,5,2001-07-06,,Abahani de Dhaka,Arambagh KS,3,0,,,,,,,RSSSF,bang01,,
+2001-0023,2001,Primeira fase,,5,2001-07-07,,Rahmatganj MFS,Mohammedan de Dhaka,1,0,,,,,,,RSSSF,bang01,,
+2001-0024,2001,Primeira fase,,5,2001-07-08,,Farashganj SC,Agrani Bank SC,4,2,,,,,,,RSSSF,bang01,,
+2001-0025,2001,Primeira fase,,5,2001-07-09,,Brothers Union,Fakirerpool YMC,3,0,,,,,,,RSSSF,bang01,,
+2001-0026,2001,Primeira fase,,6,2001-07-10,,Muktijoddha Sangsad KC,Arambagh KS,1,1,4,3,,,,,RSSSF,bang01,,Muktijoddha Sangsad KC venceu nos pênaltis por 4-3
+2001-0027,2001,Primeira fase,,6,2001-07-11,,Abahani de Dhaka,Rahmatganj MFS,2,0,,,,,,,RSSSF,bang01,,
+2001-0028,2001,Primeira fase,,6,2001-07-12,,Dhanmondi SC,Agrani Bank SC,3,2,,,,,,,RSSSF,bang01,,
+2001-0029,2001,Primeira fase,,6,2001-07-12,,Mohammedan de Dhaka,Fakirerpool YMC,3,0,,,,,,,RSSSF,bang01,,
+2001-0030,2001,Primeira fase,,6,2001-07-13,,Brothers Union,Farashganj SC,1,0,,,,,,,RSSSF,bang01,,
+2001-0031,2001,Primeira fase,,7,2001-07-13,,Muktijoddha Sangsad KC,Rahmatganj MFS,1,1,4,2,,,,,RSSSF,bang01,,Muktijoddha Sangsad KC venceu nos pênaltis por 4-2
+2001-0032,2001,Primeira fase,,7,2001-07-21,,Abahani de Dhaka,Mohammedan de Dhaka,1,1,4,2,,,,,RSSSF,bang01,,Abahani de Dhaka venceu nos pênaltis por 4-2
+2001-0033,2001,Primeira fase,,7,2001-07-22,,Dhanmondi SC,Brothers Union,1,1,3,4,,,,,RSSSF,bang01,,Brothers Union venceu nos pênaltis por 4-3
+2001-0034,2001,Primeira fase,,7,2001-07-22,,Agrani Bank SC,Arambagh KS,0,3,,,,,,,RSSSF,bang01,,
+2001-0035,2001,Primeira fase,,7,2001-07-23,,Farashganj SC,Fakirerpool YMC,2,0,,,,,,,RSSSF,bang01,,
+2001-0036,2001,Primeira fase,,8,2001-07-24,,Muktijoddha Sangsad KC,Mohammedan de Dhaka,0,2,,,,,,,RSSSF,bang01,,
+2001-0037,2001,Primeira fase,,8,2001-07-25,,Abahani de Dhaka,Fakirerpool YMC,4,0,,,,,,,RSSSF,bang01,,
+2001-0038,2001,Primeira fase,,8,2001-07-26,,Rahmatganj MFS,Agrani Bank SC,2,1,,,,,,,RSSSF,bang01,,
+2001-0039,2001,Primeira fase,,8,2001-07-27,,Arambagh KS,Brothers Union,2,1,,,,,,,RSSSF,bang01,,
+2001-0040,2001,Primeira fase,,8,2001-07-28,,Farashganj SC,Dhanmondi SC,1,1,4,3,,,,,RSSSF,bang01,,Farashganj SC venceu nos pênaltis por 4-3
+2001-0041,2001,Primeira fase,,9,2001-07-29,,Mohammedan de Dhaka,Agrani Bank SC,1,0,,,,,,,RSSSF,bang01,,
+2001-0042,2001,Primeira fase,,9,2001-08-02,,Rahmatganj MFS,Brothers Union,1,1,4,3,,,,,RSSSF,bang01,,Rahmatganj MFS venceu nos pênaltis por 4-3
+2001-0043,2001,Primeira fase,,9,2001-08-03,,Dhanmondi SC,Fakirerpool YMC,1,0,,,,,,,RSSSF,bang01,,
+2001-0044,2001,Primeira fase,,9,2001-08-03,,Arambagh KS,Farashganj SC,1,3,,,,,,,RSSSF,bang01,,
+2001-0045,2001,Primeira fase,,9,2001-08-04,,Muktijoddha Sangsad KC,Abahani de Dhaka,2,1,,,,,,,RSSSF,bang01,,
+2001-0046,2001,Segunda fase,Grupo do rebaixamento,10,2001-08-07,,Muktijoddha Sangsad KC,Fakirerpool YMC,5,0,,,,,,,RSSSF,bang01,,
+2001-0047,2001,Segunda fase,Grupo do rebaixamento,10,2001-08-07,,Brothers Union,Agrani Bank SC,6,1,,,,,,,RSSSF,bang01,,
+2001-0048,2001,Segunda fase,Grupo do rebaixamento,10,2001-08-09,,Arambagh KS,Farashganj SC,2,2,4,2,,,,,RSSSF,bang01,,Arambagh KS venceu nos pênaltis por 4-2
+2001-0049,2001,Segunda fase,Grupo do rebaixamento,11,2001-08-10,,Dhanmondi SC,Fakirerpool YMC,3,1,,,,,,,RSSSF,bang01,,
+2001-0050,2001,Segunda fase,Grupo do rebaixamento,11,2001-08-16,,Muktijoddha Sangsad KC,Agrani Bank SC,3,0,,,,,,,RSSSF,bang01,,
+2001-0051,2001,Segunda fase,Grupo do rebaixamento,11,2001-08-17,,Farashganj SC,Brothers Union,0,1,,,,,,,RSSSF,bang01,,
+2001-0052,2001,Segunda fase,Grupo do rebaixamento,12,2001-08-18,,Arambagh KS,Dhanmondi SC,1,1,4,1,,,,,RSSSF,bang01,,Arambagh KS venceu nos pênaltis por 4-1
+2001-0053,2001,Segunda fase,Grupo do rebaixamento,12,2001-08-19,,Agrani Bank SC,Fakirerpool YMC,1,1,5,4,,,,,RSSSF,bang01,,Agrani Bank SC venceu nos pênaltis por 5-4
+2001-0054,2001,Segunda fase,Grupo do rebaixamento,12,2001-08-20,,Muktijoddha Sangsad KC,Farashganj SC,0,0,4,2,,,,,RSSSF,bang01,,Muktijoddha Sangsad KC venceu nos pênaltis por 4-2
+2001-0055,2001,Segunda fase,Grupo do rebaixamento,13,2001-08-21,,Brothers Union,Dhanmondi SC,3,3,4,1,,,,,RSSSF,bang01,,Brothers Union venceu nos pênaltis por 4-1
+2001-0056,2001,Segunda fase,Grupo do rebaixamento,13,2001-08-22,,Arambagh KS,Fakirerpool YMC,3,0,,,,,,,RSSSF,bang01,,
+2001-0057,2001,Segunda fase,Grupo do rebaixamento,13,2001-08-23,,Farashganj SC,Agrani Bank SC,1,1,3,2,,,,,RSSSF,bang01,,Farashganj SC venceu nos pênaltis por 3-2
+2001-0058,2001,Segunda fase,Grupo do rebaixamento,14,2001-08-26,,Arambagh KS,Brothers Union,3,1,,,,,,,RSSSF,bang01,,
+2001-0059,2001,Segunda fase,Grupo do rebaixamento,14,2001-08-27,,Farashganj SC,Fakirerpool YMC,1,1,5,3,,,,,RSSSF,bang01,,Farashganj SC venceu nos pênaltis por 5-3
+2001-0060,2001,Segunda fase,Grupo do rebaixamento,15,2001-08-28,,Dhanmondi SC,Agrani Bank SC,1,1,3,5,,,,,RSSSF,bang01,,Agrani Bank SC venceu nos pênaltis por 5-3
+2001-0061,2001,Segunda fase,Grupo do rebaixamento,14,2001-08-29,,Muktijoddha Sangsad KC,Dhanmondi SC,,,,,awd,,,,RSSSF,bang01,,"derrota dada aos dois, sem placar (RSSSF: ""awarded forfeit loss to both teams"")"
+2001-0062,2001,Segunda fase,Grupo do rebaixamento,15,2001-08-30,,Muktijoddha Sangsad KC,Arambagh KS,2,0,,,,,,,RSSSF,bang01,,
+2001-0063,2001,Segunda fase,Grupo do rebaixamento,15,2001-09-01,,Brothers Union,Fakirerpool YMC,2,0,,,,,,,RSSSF,bang01,,
+2001-0064,2001,Segunda fase,Grupo do rebaixamento,16,2001-09-03,,Dhanmondi SC,Farashganj SC,3,1,,,,,,,RSSSF,bang01,,
+2001-0065,2001,Segunda fase,Grupo do rebaixamento,16,2001-09-05,,Arambagh KS,Agrani Bank SC,5,3,,,,,,,RSSSF,bang01,,
+2001-0066,2001,Segunda fase,Grupo do rebaixamento,16,2001-09-07,,Brothers Union,Muktijoddha Sangsad KC,0,4,,,,,,,RSSSF,bang01,,
+2001-0067,2001,Segunda fase,Grupo do título,,2001-08-08,,Abahani de Dhaka,Rahmatganj MFS,2,1,,,,,,,RSSSF,bang01,,
+2001-0068,2001,Segunda fase,Grupo do título,,2001-08-31,,Mohammedan de Dhaka,Rahmatganj MFS,2,1,,,,,,,RSSSF,bang01,,
+2001-0069,2001,Segunda fase,Grupo do título,,2001-09-03,,Abahani de Dhaka,Mohammedan de Dhaka,1,0,,,,,,,RSSSF,bang01,,
+2001-0070,2001,Segunda fase,Grupo do título,,2001-09-06,,Abahani de Dhaka,Rahmatganj MFS,2,1,,,,,,,RSSSF,bang01,,
+2001-0071,2001,Segunda fase,Grupo do título,,2001-09-09,,Mohammedan de Dhaka,Rahmatganj MFS,4,1,,,,,,,RSSSF,bang01,,
+2001-0072,2001,Segunda fase,Grupo do título,,2001-09-12,,Abahani de Dhaka,Mohammedan de Dhaka,2,0,,,,,,,RSSSF,bang01,,
+2001-0073,2001,Segunda fase,Grupo do título,,2001-09-15,,Abahani de Dhaka,Rahmatganj MFS,2,1,,,,,,,RSSSF,bang01,,
+2001-0074,2001,Segunda fase,Grupo do título,,2001-09-16,,Mohammedan de Dhaka,Rahmatganj MFS,0,0,4,3,,,,,RSSSF,bang01,,Mohammedan de Dhaka venceu nos pênaltis por 4-3
+2001-0075,2001,Segunda fase,Grupo do título,,2001-09-20,,Abahani de Dhaka,Mohammedan de Dhaka,1,0,,,,,,,RSSSF,bang01,,
+2001-0076,2001,Fase final,Grupo do rebaixamento,,,,Farashganj SC,Agrani Bank SC,1,1,,,,,,,RSSSF,bang01,,empate decidido nos pênaltis a favor do Farashganj SC (a RSSSF não dá o placar dos pênaltis)
+2001-0077,2001,Fase final,Grupo do rebaixamento,,2001-09-08,,Farashganj SC,Fakirerpool YMC,0,0,5,3,,,,,RSSSF,bang01,,Farashganj SC venceu nos pênaltis por 5-3
+2001-0078,2001,Fase final,Grupo do rebaixamento,,2001-09-10,,Agrani Bank SC,Fakirerpool YMC,2,1,,,,,,,RSSSF,bang01,,
 2002-0001,2002,Primeira fase,,3,,,Dhanmondi SC,Mohammedan de Dhaka,0,2,,,,,,,RSSSF,bang02,,"placar deduzido pela RSSSF (""inferred"")"
 2002-0002,2002,Primeira fase,,1,2002-07-15,,Abahani de Dhaka,Badda Jagoroni Sangsad,1,1,2,4,,,,,RSSSF,bang02,,Badda Jagoroni Sangsad venceu nos pênaltis por 4-2
 2002-0003,2002,Primeira fase,,1,2002-07-16,,Mohammedan de Dhaka,Victoria SC,4,0,,,,,,,RSSSF,bang02,,
@@ -1095,10 +1173,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0057,2002,Segunda fase,Grupo do título,11,2002-09-10,,Mohammedan de Dhaka,Dhanmondi SC,1,0,,,,,,,RSSSF,bang02,,
 2002-0058,2002,Segunda fase,Grupo do título,11,2002-09-11,,Muktijoddha Sangsad KC,Arambagh KS,1,0,,,,,,,RSSSF,bang02,,
 2002-0059,2002,Segunda fase,Grupo do título,12,2002-09-12,,Abahani de Dhaka,Dhanmondi SC,2,0,,,,,,,RSSSF,bang02,,
-2002-0060,2002,Segunda fase,Grupo do título,12,2002-09-13,,Mohammedan de Dhaka,Muktijoddha Sangsad KC,0,0,4,3,,,,,RSSSF,bang02,,com prorrogação; Mohammedan de Dhaka venceu nos pênaltis por 4-3
+2002-0060,2002,Segunda fase,Grupo do título,12,2002-09-13,,Mohammedan de Dhaka,Muktijoddha Sangsad KC,0,0,4,3,,,,,RSSSF,bang02,,Mohammedan de Dhaka venceu nos pênaltis por 4-3
 2002-0061,2002,Segunda fase,Grupo do título,10,2002-09-15,,Muktijoddha Sangsad KC,Dhanmondi SC,2,1,,,,,,,RSSSF,bang02,,
 2002-0062,2002,Segunda fase,Grupo do título,13,2002-09-16,,Mohammedan de Dhaka,Arambagh KS,3,1,,,,,,,RSSSF,bang02,,
-2002-0063,2002,Segunda fase,Grupo do título,13,2002-09-17,,Abahani de Dhaka,Muktijoddha Sangsad KC,1,1,5,4,,,,,RSSSF,bang02,,com prorrogação; Abahani de Dhaka venceu nos pênaltis por 5-4
+2002-0063,2002,Segunda fase,Grupo do título,13,2002-09-17,,Abahani de Dhaka,Muktijoddha Sangsad KC,1,1,5,4,,,,,RSSSF,bang02,,Abahani de Dhaka venceu nos pênaltis por 5-4
 2002-0064,2002,Segunda fase,Grupo do título,14,2002-09-18,,Dhanmondi SC,Arambagh KS,0,1,,,,,,,RSSSF,bang02,,
 2002-0065,2002,Segunda fase,Grupo do título,14,2002-09-19,,Mohammedan de Dhaka,Abahani de Dhaka,1,0,,,,,,,RSSSF,bang02,,
 200304-0001,2003/04,Liga,,1,2003-12-17,,Mohammedan de Dhaka,Sheikh Russel KC,0,0,,,,,,,RSSSF,bang-reg03,,
@@ -1790,6 +1868,116 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201011-0130,2010/11,Liga,,22,2011-06-24,,Mohammedan de Dhaka,Abahani de Dhaka,0,0,,,,,,,ogol,ogol:11784922,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
 201011-0131,2010/11,Liga,,22,2011-06-25,,Muktijoddha Sangsad KC,Rahmatganj MFS,5,1,,,,,,,ogol,ogol:11784923,,
 201011-0132,2010/11,Liga,,22,2011-06-25,,Arambagh KS,Mohammedan de Chittagong,3,2,,,,,,,ogol,ogol:11784924,,"o ogol chama os dois Mohammedan de ""Mohammedan SC"": qual é qual pela RSSSF (o mesmo jogo ou o do 1º turno com o mando trocado)"
+2012-0001,2012,Liga,,1,2012-02-01,,Dhanmondi SC,Team BJMC,1,3,,,,,,,transfermarkt,transfermarkt:3277009,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0002,2012,Liga,,1,2012-02-02,,Muktijoddha Sangsad KC,Farashganj SC,2,0,,,,,,,transfermarkt,transfermarkt:3277010,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0003,2012,Liga,,1,2012-02-03,,Sheikh Russel KC,Feni SC,1,1,,,,,,,transfermarkt,transfermarkt:3277011,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0004,2012,Liga,,1,2012-02-04,,Abahani de Dhaka,Rahmatganj MFS,3,0,,,,,,,transfermarkt,transfermarkt:3277012,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0005,2012,Liga,,1,2012-02-07,,Brothers Union,Arambagh KS,1,2,,,,,,,transfermarkt,transfermarkt:3277013,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0006,2012,Liga,,2,2012-02-08,,Feni SC,Muktijoddha Sangsad KC,0,2,,,,,,,transfermarkt,transfermarkt:3300223,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0007,2012,Liga,,2,2012-02-08,,Farashganj SC,Dhanmondi SC,0,2,,,,,,,transfermarkt,transfermarkt:3300224,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0008,2012,Liga,,2,2012-02-09,,Rahmatganj MFS,Sheikh Russel KC,1,1,,,,,,,transfermarkt,transfermarkt:3300225,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0009,2012,Liga,,2,2012-02-10,,Arambagh KS,Abahani de Dhaka,1,4,,,,,,,transfermarkt,transfermarkt:3300226,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0010,2012,Liga,,2,2012-02-11,,Mohammedan de Dhaka,Brothers Union,2,1,,,,,,,transfermarkt,transfermarkt:3300227,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0011,2012,Liga,,3,2012-02-14,,Dhanmondi SC,Feni SC,1,1,,,,,,,transfermarkt,transfermarkt:3300218,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0012,2012,Liga,,3,2012-02-15,,Muktijoddha Sangsad KC,Rahmatganj MFS,3,0,,,,,,,transfermarkt,transfermarkt:3300219,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0013,2012,Liga,,3,2012-02-16,,Sheikh Russel KC,Arambagh KS,3,0,,,,,,,transfermarkt,transfermarkt:3300220,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0014,2012,Liga,,3,2012-02-17,,Abahani de Dhaka,Mohammedan de Dhaka,1,1,,,,,,,transfermarkt,transfermarkt:3300221,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0015,2012,Liga,,3,2012-02-18,,Brothers Union,Team BJMC,1,1,,,,,,,transfermarkt,transfermarkt:3300222,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0016,2012,Liga,,4,2012-02-21,,Rahmatganj MFS,Dhanmondi SC,1,0,,,,,,,transfermarkt,transfermarkt:3300203,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0017,2012,Liga,,4,2012-02-22,,Arambagh KS,Muktijoddha Sangsad KC,1,4,,,,,,,transfermarkt,transfermarkt:3300204,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0018,2012,Liga,,4,2012-02-23,,Mohammedan de Dhaka,Sheikh Russel KC,0,3,,,,,,,transfermarkt,transfermarkt:3300205,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0019,2012,Liga,,4,2012-02-24,,Team BJMC,Farashganj SC,1,1,,,,,,,transfermarkt,transfermarkt:3300206,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0020,2012,Liga,,4,2012-02-27,,Brothers Union,Abahani de Dhaka,1,1,,,,,,,transfermarkt,transfermarkt:3300207,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0021,2012,Liga,,5,2012-02-28,,Dhanmondi SC,Arambagh KS,0,3,,,,,,,transfermarkt,transfermarkt:3300198,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0022,2012,Liga,,5,2012-02-29,,Muktijoddha Sangsad KC,Mohammedan de Dhaka,0,0,,,,,,,transfermarkt,transfermarkt:3300199,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0023,2012,Liga,,5,2012-03-02,,Sheikh Russel KC,Brothers Union,0,1,,,,,,,transfermarkt,transfermarkt:3300200,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0024,2012,Liga,,5,2012-03-03,,Feni SC,Farashganj SC,1,2,,,,,,,transfermarkt,transfermarkt:3300201,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0025,2012,Liga,,5,2012-03-03,,Abahani de Dhaka,Team BJMC,1,0,,,,,,,transfermarkt,transfermarkt:3300202,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0026,2012,Liga,,6,2012-03-04,,Mohammedan de Dhaka,Dhanmondi SC,1,2,,,,,,,transfermarkt,transfermarkt:3300193,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0027,2012,Liga,,6,2012-03-08,,Team BJMC,Feni SC,2,0,,,,,,,transfermarkt,transfermarkt:3300194,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0028,2012,Liga,,6,2012-03-08,,Brothers Union,Muktijoddha Sangsad KC,2,1,,,,,,,transfermarkt,transfermarkt:3300195,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0029,2012,Liga,,6,2012-03-09,,Abahani de Dhaka,Sheikh Russel KC,1,0,,,,,,,transfermarkt,transfermarkt:3300196,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0030,2012,Liga,,6,2012-03-10,,Rahmatganj MFS,Farashganj SC,1,1,,,,,,,transfermarkt,transfermarkt:3300197,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0031,2012,Liga,,7,2012-03-13,,Muktijoddha Sangsad KC,Sheikh Russel KC,1,0,,,,,,,transfermarkt,transfermarkt:3300178,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0032,2012,Liga,,7,2012-03-16,,Dhanmondi SC,Abahani de Dhaka,1,2,,,,,,,transfermarkt,transfermarkt:3300179,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0033,2012,Liga,,7,2012-03-17,,Mohammedan de Dhaka,Team BJMC,1,1,,,,,,,transfermarkt,transfermarkt:3300180,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0034,2012,Liga,,7,2012-03-18,,Farashganj SC,Arambagh KS,0,0,,,,,,,transfermarkt,transfermarkt:3300181,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0035,2012,Liga,,7,2012-03-27,,Rahmatganj MFS,Feni SC,0,2,,,,,,,transfermarkt,transfermarkt:3300182,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0036,2012,Liga,,8,2012-03-28,,Sheikh Russel KC,Dhanmondi SC,2,3,,,,,,,transfermarkt,transfermarkt:3300173,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0037,2012,Liga,,8,2012-03-30,,Team BJMC,Muktijoddha Sangsad KC,0,0,,,,,,,transfermarkt,transfermarkt:3300174,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0038,2012,Liga,,8,2012-03-30,,Farashganj SC,Brothers Union,0,0,,,,,,,transfermarkt,transfermarkt:3300175,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0039,2012,Liga,,8,2012-03-31,,Feni SC,Mohammedan de Dhaka,2,1,,,,,,,transfermarkt,transfermarkt:3300176,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0040,2012,Liga,,8,2012-04-02,,Arambagh KS,Rahmatganj MFS,1,1,,,,,,,transfermarkt,transfermarkt:3300177,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0041,2012,Liga,,17,2012-04-02,,Muktijoddha Sangsad KC,Brothers Union,3,0,,,,,,,transfermarkt,transfermarkt:3300118,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0042,2012,Liga,,9,2012-04-03,,Dhanmondi SC,Muktijoddha Sangsad KC,0,2,,,,,,,transfermarkt,transfermarkt:3300168,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0043,2012,Liga,,9,2012-04-04,,Farashganj SC,Abahani de Dhaka,1,3,,,,,,,transfermarkt,transfermarkt:3300169,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0044,2012,Liga,,9,2012-04-05,,Brothers Union,Feni SC,1,1,,,,,,,transfermarkt,transfermarkt:3300170,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0045,2012,Liga,,9,2012-04-06,,Mohammedan de Dhaka,Rahmatganj MFS,4,0,,,,,,,transfermarkt,transfermarkt:3300171,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0046,2012,Liga,,9,2012-04-07,,Arambagh KS,Team BJMC,0,5,,,,,,,transfermarkt,transfermarkt:3300172,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0047,2012,Liga,,10,2012-04-09,,Brothers Union,Dhanmondi SC,2,2,,,,,,,transfermarkt,transfermarkt:3300153,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0048,2012,Liga,,10,2012-04-10,,Sheikh Russel KC,Farashganj SC,3,0,,,,,,,transfermarkt,transfermarkt:3300154,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0049,2012,Liga,,10,2012-04-11,,Abahani de Dhaka,Feni SC,5,0,,,,,,,transfermarkt,transfermarkt:3300155,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0050,2012,Liga,,10,2012-04-12,,Mohammedan de Dhaka,Arambagh KS,3,1,,,,,,,transfermarkt,transfermarkt:3300156,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0051,2012,Liga,,10,2012-04-13,,Rahmatganj MFS,Team BJMC,0,1,,,,,,,transfermarkt,transfermarkt:3300157,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0052,2012,Liga,,11,2012-04-15,,Muktijoddha Sangsad KC,Abahani de Dhaka,1,1,,,,,,,transfermarkt,transfermarkt:3300148,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0053,2012,Liga,,11,2012-04-17,,Team BJMC,Sheikh Russel KC,0,1,,,,,,,transfermarkt,transfermarkt:3300149,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0054,2012,Liga,,11,2012-04-25,,Rahmatganj MFS,Brothers Union,4,0,,,,,,,transfermarkt,transfermarkt:3300150,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0055,2012,Liga,,11,2012-04-26,,Farashganj SC,Mohammedan de Dhaka,0,0,,,,,,,transfermarkt,transfermarkt:3300151,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0056,2012,Liga,,11,2012-04-26,,Arambagh KS,Feni SC,1,1,,,,,,,transfermarkt,transfermarkt:3300152,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0057,2012,Liga,,12,2012-05-10,,Team BJMC,Dhanmondi SC,1,1,,,,,,,transfermarkt,transfermarkt:3300143,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0058,2012,Liga,,12,2012-05-10,,Farashganj SC,Muktijoddha Sangsad KC,1,0,,,,,,,transfermarkt,transfermarkt:3300144,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0059,2012,Liga,,12,2012-05-11,,Feni SC,Sheikh Russel KC,0,1,,,,,,,transfermarkt,transfermarkt:3300145,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0060,2012,Liga,,12,2012-05-11,,Rahmatganj MFS,Abahani de Dhaka,0,4,,,,,,,transfermarkt,transfermarkt:3300146,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0061,2012,Liga,,12,2012-05-12,,Arambagh KS,Brothers Union,3,4,,,,,,,transfermarkt,transfermarkt:3300147,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0062,2012,Liga,,13,2012-05-14,,Farashganj SC,Dhanmondi SC,2,0,,,,,,,transfermarkt,transfermarkt:3300138,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0063,2012,Liga,,13,2012-05-15,,Muktijoddha Sangsad KC,Feni SC,5,0,,,,,,,transfermarkt,transfermarkt:3300139,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0064,2012,Liga,,13,2012-05-16,,Rahmatganj MFS,Sheikh Russel KC,2,3,,,,,,,transfermarkt,transfermarkt:3300140,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0065,2012,Liga,,13,2012-05-17,,Arambagh KS,Abahani de Dhaka,0,2,,,,,,,transfermarkt,transfermarkt:3300141,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0066,2012,Liga,,13,2012-05-18,,Brothers Union,Mohammedan de Dhaka,1,1,,,,,,,transfermarkt,transfermarkt:3300142,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0067,2012,Liga,,14,2012-05-19,,Feni SC,Dhanmondi SC,0,3,,,,,,,transfermarkt,transfermarkt:3300133,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0068,2012,Liga,,14,2012-05-20,,Rahmatganj MFS,Muktijoddha Sangsad KC,0,4,,,,,,,transfermarkt,transfermarkt:3300134,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0069,2012,Liga,,14,2012-05-21,,Arambagh KS,Sheikh Russel KC,0,0,,,,,,,transfermarkt,transfermarkt:3300135,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0070,2012,Liga,,14,2012-05-22,,Mohammedan de Dhaka,Abahani de Dhaka,2,0,,,,,,,transfermarkt,transfermarkt:3300136,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0071,2012,Liga,,14,2012-05-23,,Team BJMC,Brothers Union,3,1,,,,,,,transfermarkt,transfermarkt:3300137,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0072,2012,Liga,,15,2012-05-23,,Dhanmondi SC,Rahmatganj MFS,4,2,,,,,,,transfermarkt,transfermarkt:3300128,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0073,2012,Liga,,15,2012-05-24,,Muktijoddha Sangsad KC,Arambagh KS,4,1,,,,,,,transfermarkt,transfermarkt:3300129,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0074,2012,Liga,,15,2012-05-25,,Sheikh Russel KC,Mohammedan de Dhaka,0,2,,,,,,,transfermarkt,transfermarkt:3300130,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0075,2012,Liga,,15,2012-05-26,,Abahani de Dhaka,Brothers Union,4,2,,,,,,,transfermarkt,transfermarkt:3300131,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0076,2012,Liga,,15,2012-05-27,,Farashganj SC,Team BJMC,1,3,,,,,,,transfermarkt,transfermarkt:3300132,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0077,2012,Liga,,16,2012-05-28,,Arambagh KS,Dhanmondi SC,0,2,,,,,,,transfermarkt,transfermarkt:3300123,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0078,2012,Liga,,16,2012-05-29,,Mohammedan de Dhaka,Muktijoddha Sangsad KC,2,2,,,,,,,transfermarkt,transfermarkt:3300124,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0079,2012,Liga,,16,2012-05-30,,Team BJMC,Abahani de Dhaka,2,3,,,,,,,transfermarkt,transfermarkt:3300125,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0080,2012,Liga,,16,2012-05-30,,Farashganj SC,Feni SC,0,1,,,,,,,transfermarkt,transfermarkt:3300126,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0081,2012,Liga,,16,2012-05-30,,Brothers Union,Sheikh Russel KC,1,4,,,,,,,transfermarkt,transfermarkt:3300127,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0082,2012,Liga,,17,2012-06-01,,Dhanmondi SC,Mohammedan de Dhaka,4,2,,,,,,,transfermarkt,transfermarkt:3300119,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0083,2012,Liga,,17,2012-06-03,,Farashganj SC,Rahmatganj MFS,4,0,,,,,,,transfermarkt,transfermarkt:3300120,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0084,2012,Liga,,17,2012-06-04,,Feni SC,Team BJMC,0,2,,,,,,,transfermarkt,transfermarkt:3300121,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0085,2012,Liga,,17,2012-06-04,,Sheikh Russel KC,Abahani de Dhaka,1,1,,,,,,,transfermarkt,transfermarkt:3300122,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0086,2012,Liga,,18,2012-06-07,,Sheikh Russel KC,Muktijoddha Sangsad KC,0,2,,,,,,,transfermarkt,transfermarkt:3300113,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0087,2012,Liga,,18,2012-06-08,,Abahani de Dhaka,Dhanmondi SC,3,0,,,,,,,transfermarkt,transfermarkt:3300114,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0088,2012,Liga,,18,2012-06-09,,Feni SC,Rahmatganj MFS,3,0,,,,,,,transfermarkt,transfermarkt:3300115,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0089,2012,Liga,,18,2012-06-09,,Team BJMC,Mohammedan de Dhaka,2,2,,,,,,,transfermarkt,transfermarkt:3300116,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0090,2012,Liga,,18,2012-06-09,,Arambagh KS,Farashganj SC,2,0,,,,,,,transfermarkt,transfermarkt:3300117,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0091,2012,Liga,,19,2012-06-12,,Dhanmondi SC,Sheikh Russel KC,0,0,,,,,,,transfermarkt,transfermarkt:3286604,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0092,2012,Liga,,19,2012-06-13,,Brothers Union,Farashganj SC,1,0,,,,,,,transfermarkt,transfermarkt:3286605,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0093,2012,Liga,,19,2012-06-14,,Muktijoddha Sangsad KC,Team BJMC,2,0,,,,,,,transfermarkt,transfermarkt:3286606,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0094,2012,Liga,,19,2012-06-15,,Rahmatganj MFS,Arambagh KS,0,2,,,,,,,transfermarkt,transfermarkt:3286607,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0095,2012,Liga,,19,2012-06-15,,Mohammedan de Dhaka,Feni SC,3,1,,,,,,,transfermarkt,transfermarkt:3286608,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0096,2012,Liga,,20,2012-06-17,,Muktijoddha Sangsad KC,Dhanmondi SC,3,0,,,,,,,transfermarkt,transfermarkt:3285712,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0097,2012,Liga,,20,2012-06-18,,Abahani de Dhaka,Farashganj SC,0,0,,,,,,,transfermarkt,transfermarkt:3285713,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0098,2012,Liga,,20,2012-06-19,,Team BJMC,Arambagh KS,2,1,,,,,,,transfermarkt,transfermarkt:3285715,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0099,2012,Liga,,20,2012-06-19,,Rahmatganj MFS,Mohammedan de Dhaka,0,3,,,,,,,transfermarkt,transfermarkt:3285716,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0100,2012,Liga,,20,2012-06-19,,Feni SC,Brothers Union,1,0,,,,,,,transfermarkt,transfermarkt:3300248,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0101,2012,Liga,,21,2012-06-26,,Feni SC,Abahani de Dhaka,0,1,,,,,,,transfermarkt,transfermarkt:3285702,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0102,2012,Liga,,21,2012-06-26,,Farashganj SC,Sheikh Russel KC,2,4,,,,,,,transfermarkt,transfermarkt:3285703,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0103,2012,Liga,,21,2012-06-26,,Dhanmondi SC,Brothers Union,1,3,,,,,,,transfermarkt,transfermarkt:3285704,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0104,2012,Liga,,21,2012-06-27,,Arambagh KS,Mohammedan de Dhaka,0,1,,,,,,,transfermarkt,transfermarkt:3285706,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0105,2012,Liga,,21,2012-06-27,,Team BJMC,Rahmatganj MFS,1,0,,,,,,,transfermarkt,transfermarkt:3285710,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0106,2012,Liga,,22,2012-06-30,,Brothers Union,Rahmatganj MFS,2,1,,,,,,,transfermarkt,transfermarkt:3285697,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0107,2012,Liga,,22,2012-06-30,,Feni SC,Arambagh KS,0,1,,,,,,,transfermarkt,transfermarkt:3285698,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0108,2012,Liga,,22,2012-06-30,,Mohammedan de Dhaka,Farashganj SC,2,0,,,,,,,transfermarkt,transfermarkt:3285699,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0109,2012,Liga,,22,2012-07-01,,Sheikh Russel KC,Team BJMC,3,2,,,,,,,transfermarkt,transfermarkt:3285700,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
+2012-0110,2012,Liga,,22,2012-07-03,,Abahani de Dhaka,Muktijoddha Sangsad KC,2,2,,,,,,,transfermarkt,transfermarkt:3285701,,"jogo do transfermarkt (a RSSSF, o ogol e a Wikipédia só têm a tabela final)"
 201213-0001,2012/13,Liga,,1,2012-11-13,,Abahani de Dhaka,Feni SC,3,0,,,,,,,RSSSF,bang2013,,
 201213-0002,2012/13,Liga,,1,2012-11-14,,Team BJMC,Dhanmondi SC,2,3,,,,,,,RSSSF,bang2013,,
 201213-0003,2012/13,Liga,,1,2012-11-14,,Mohammedan de Dhaka,Brothers Union,3,0,,,,,,,RSSSF,bang2013,,

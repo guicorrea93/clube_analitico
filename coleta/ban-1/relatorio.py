@@ -30,11 +30,13 @@ Football League). 1972 e 2020 (abandonadas) entram sem campeão. A temporada é 
 tabela). Títulos: {titulos}.
 
 O que há em cada período: só o campeão em 1949 a 1961, 1967, 1968, 1970 e 1973 a 1983 (1948 com os participantes);
-só a tabela em 1984 a 1996 (1987 com o jogo extra do título; 1991/92 com um resultado solto), 2001 (pela Wikipédia,
-em fases) e 2012; todos os jogos em 1962 a 1966 e 1969 (as fichas da Wikipédia, com os autores, do Pakistan Observer;
+só a tabela em 1984 a 1996 (1987 com o jogo extra do título; 1991/92 com um resultado solto); todos os jogos em 1962 a
+1966 e 1969 (as fichas da Wikipédia, com os autores, do Pakistan Observer;
 1964 a 1966 sem tabela publicada), na liga de Dhaka de 1997/98 a 2005 (1997/98 a 2002 em fases: primeira fase, grupos
 do título e do rebaixamento com os pontos acumulados e, em 2000, fase final nas duas pontas) e na liga nacional de
-2007 a 2025/26 (menos 2012; 2010/11 com o 2º turno pelo ogol; 2020 até a parada).
+2007 a 2025/26 (2012 pelo calendário do transfermarkt, que fecha a tabela da RSSSF; 2010/11 com o 2º turno pelo ogol,
+conferido com o transfermarkt; 2020 até a parada). A liga de Dhaka de 2001 está no fim da página "Bangladesh 2001/02"
+da RSSSF (bang01), com os jogos.
 
 **Fora do pacote:** o Campeonato Nacional (2000 a 2005/06, uma copa em paralelo, que a federação não contava como 1º
 nível), a Federation Cup, a Independence Cup, a Super Cup, a Sher-e-Bangla Cup, as divisões de baixo de Dhaka, a
@@ -60,7 +62,8 @@ Chalantika = Chalantika KC; AFC Uttara = Azampur FC Uttara.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; vitória sem o placar ("bt", o W.O. que a tabela conta
 sem gols) com o vencedor e sem placar; jogo abandonado e repetido: fica o repetido; jogos do clube que desistiu e saiu
-da tabela (1962, 1963) ficam de fora. Jogos: a RSSSF; o ogol confere e completa o 2º turno de 2010/11 (o ogol junta os
+da tabela (1962, 1963) ficam de fora; a derrota dada aos dois (2001) fica sem placar. Jogos: a RSSSF; o ogol confere
+e completa o 2º turno de 2010/11 (conferido com o transfermarkt) (o ogol junta os
 dois Mohammedan num clube só de 2008/09 a 2010/11: qual é qual sai da RSSSF, `fontes._mohammedan`); a Wikipédia nas
 fichas dos anos 60 e na 1ª fase de 1997/98. O mando: o da lista da RSSSF; onde a matriz da Wikipédia tem os dois jogos
 do par, o mando sai dela. Classificação: a tabela final da RSSSF (ou da Wikipédia), com o campeão em cima; nas
@@ -69,7 +72,9 @@ a tabela calculada dos jogos. Pontos por vitória tirados da tabela: 2 até 1983
 1995 em diante; de 2000 a 2002 o empate era decidido nos pênaltis (3, 2 e 1 pontos; o ponto a mais da vitória nos
 pênaltis fica em `ajuste_pontos`). Artilheiro: a soma dos gols com autor quando todos os jogos estão e ao menos 95% dos
 gols têm autor (2008/09 e 2009/10, iguais aos da lista da Wikipédia; as grafias do mesmo jogador juntadas em
-`explicacoes.GRAFIA_AUTOR`).
+`explicacoes.GRAFIA_AUTOR`). Rebaixado: o marcado na tabela, conferido contra a temporada seguinte e corrigido por prova
+(`explicacoes.REBAIXAMENTO`: 1999 Fakirerpool e Mirpur Chalantika, pela nota da RSSSF depois da repescagem; 2016 Feni e
+Uttar Baridhara, rebaixados pela BFF).
 
 **Regras comuns da Ásia (recado da revisão de 30/12/2026):** a rodada só com o intervalo dos dias na página (1999,
 grupo do rebaixamento, 9 jogos) fica sem data, com "data entre 4 e 7/08 (a página dá só o intervalo)" (D-228; nenhuma

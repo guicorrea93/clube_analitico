@@ -10,7 +10,8 @@ nos pênaltis (a RSSSF dá "7  1/ 1  0": vitórias, vitórias e derrotas nos pê
 - FASES: cada fase com o trecho da página (do título "ini" até o título "fim"), lido com ler_rsssf.pagina(tp, trecho);
   a tabela da fase é a última do trecho. 1997/98: os jogos da primeira fase vêm da matriz de resultados da Wikipédia (a
   RSSSF só tem os "Known results", com o dia e o mês: as datas vêm dela, casadas pelo par e pelo placar).
-- 2001 (TABELAS_WIKI): não há página da RSSSF; só as tabelas do artigo da Wikipédia (sem os jogos).
+- 2001: a liga de Dhaka no fim da página "Bangladesh 2001/02" da RSSSF (bang01), com os jogos (TABELAS_WIKI, as
+  tabelas do artigo da Wikipédia sem os jogos, ficou vazio).
 - Classificação: cada clube com a linha da última fase em que jogou, na ordem da posição que a RSSSF dá (as tabelas dos
   grupos seguem a numeração: o grupo do rebaixamento começa no 5º ou no 6º).
 - Conferência: a tabela de cada fase contra os jogos do clube em todas as fases até ela (os números são acumulados).
@@ -29,7 +30,7 @@ sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 import ler_rsssf as L  # noqa: E402
 import wiki  # noqa: E402
-from explicacoes import MATRIZ_CORRIGE  # noqa: E402
+from explicacoes import MATRIZ_CORRIGE, rebaixamento  # noqa: E402
 
 _T = "Grupo do título"
 _R = "Grupo do rebaixamento"
@@ -57,15 +58,16 @@ FASES: dict[str, list[dict]] = {
         {"fase": "Segunda fase", "grupo": _T, "ini": "Championship Playoff", "fim": "Relegation Playoff"},
         {"fase": "Segunda fase", "grupo": _R, "ini": "Relegation Playoff", "fim": "Top scorers"},
     ],
-    # 2001: só as tabelas da Wikipédia (seção do artigo -> fase, grupo, a primeira posição do grupo na classificação)
+    # 2001: a liga de Dhaka vem no fim da página "Bangladesh 2001/02" (bang01), depois do Campeonato Nacional; até a
+    # pendência de 30/12/2026 ela ficava só com as tabelas do artigo da Wikipédia (que são as mesmas da RSSSF)
     "2001": [
-        {"fase": "Primeira fase", "grupo": "", "secao": "Regular season", "base": 1},
-        {"fase": "Segunda fase", "grupo": _T, "secao": "Championship playoffs", "base": 1},
-        {"fase": "Segunda fase", "grupo": _R, "secao": "Lower seven", "base": 4},
-        {"fase": "Fase final", "grupo": _R, "secao": "Relegation playoffs", "base": 8},
+        {"fase": "Primeira fase", "grupo": "", "ini": "National Bank Metropolis Senior Division", "fim": "Championship Playoff"},
+        {"fase": "Segunda fase", "grupo": _T, "ini": "Championship Playoff", "fim": "Relegation Playoff"},
+        {"fase": "Segunda fase", "grupo": _R, "ini": "Relegation Playoff", "fim": "Relegation Playoff 2"},
+        {"fase": "Fase final", "grupo": _R, "ini": "Relegation Playoff 2", "fim": "Topscorers"},
     ],
 }
-TABELAS_WIKI = {"2001"}
+TABELAS_WIKI: set = set()
 PENALTIS = {"2000", "2001", "2002"}   # o empate decidido nos pênaltis (3, 2 e 1 pontos)
 ORDEM = {"Primeira fase": 0, "Segunda fase": 1, "Fase final": 2}
 # "  9  7  1/ 1  0  17- 2  24": vitórias, vitórias nos pênaltis / derrotas nos pênaltis, derrotas
@@ -76,6 +78,10 @@ CONHECIDO = re.compile(r"^(?:\s*(\d{1,2})-\s*(\d{1,2})(?:-(\d{2}))?)?\s+(\S.*?)\
 # "Farashganj      drw     Arambagh        [Farashganj on pen]": o empate sem placar (o "bt", a vitória sem placar,
 # "[*14] w/o goals rd 14", o ler_rsssf já lê)
 SEM_PLACAR = re.compile(r"^\s*(\S.*?)\s{2,}(drw)\s+(\S.*?)(?:\s{2,}(\[.*))?\s*$")
+# "Muktijoddha     n/p     Dhanmondi               [awarded forfeit loss to both teams]" (2001): a derrota dada aos dois
+DUPLA = re.compile(r"^\s*(\S.*?)\s{2,}n/p\s+(\S.*?)\s{2,}(\[[^\]]*\bboth\b[^\]]*\])\s*$", re.I)
+CAB_DATA = re.compile(r"^\[\s*([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})\s*\]")
+MESES = {m: k for k, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 
 
 def _trechos(tp: str) -> list[tuple[dict, list[str]]]:
@@ -139,7 +145,9 @@ def _conhecidos(tp: str, trecho: list[str]) -> list[dict]:
 def _jogos(tp: str, f: dict, trecho: list[str], p: dict, fid: str) -> list[dict]:
     js = F.rsssf_jogos(tp, p, todos=True)
     for j in js:
-        j.update(fase=f["fase"], grupo=f["grupo"])
+        # o rsssf_jogos lê o "Championship Playoff" como desempate do título e marca a prorrogação em todo jogo com
+        # pênaltis; nas fases da liga de Dhaka o empate vai direto aos pênaltis: prorrogação só com "aet"
+        j.update(fase=f["fase"], grupo=f["grupo"], prorrogacao=bool(re.search(r"(?i)\baet\b", j["obs_fonte"])))
         pen = re.search(r"(\d+)-(\d+)\s*pen", j["obs_fonte"])
         nome_pen = re.search(r"\[(\w[\w ]*?) on pen\]", j["obs_fonte"])
         if j["gm"] == j["gv"] and pen:
@@ -168,6 +176,21 @@ def _jogos(tp: str, f: dict, trecho: list[str], p: dict, fid: str) -> list[dict]
                           vence_pen=F._c(vp.group(1), tp) if vp else None,
                           obs=["empate sem o placar (RSSSF: \"drw\"" + (f", {vp.group(1)} nos pênaltis" if vp else "")
                                + "; a tabela não conta os gols: \"w/o goals\")"]))
+    # a derrota dada aos dois ("n/p", "[awarded forfeit loss to both teams]"): sem placar, com a data do cabeçalho
+    data, rodada = None, None
+    for linha in trecho:
+        c, rd = CAB_DATA.match(linha.strip()), re.match(r"^Round (\d+)", linha.strip())
+        if rd:
+            rodada = int(rd.group(1))
+        if c and c.group(1).lower() in MESES:
+            data = f"{L.anos(tp)[0]}-{MESES[c.group(1).lower()]:02d}-{int(c.group(2)):02d}"
+        m = DUPLA.match(linha)
+        if not m:
+            continue
+        a, b = F.clube(m.group(1).strip(), tp), F.clube(m.group(2).strip(), tp)
+        if a and b:
+            js.append(F._novo(a, b, None, None, data, "RSSSF", fid, fase=f["fase"], grupo=f["grupo"], rodada=rodada,
+                              awd=True, derrota_dupla=True, obs_fonte=m.group(3).strip("[] ")))
     return js
 
 
@@ -199,6 +222,11 @@ def _calc(jogos: list[dict], pen: bool) -> dict[str, dict]:
             for c in (j["mandante"], j["visitante"]):
                 t[c]["jogos"] += 1
                 t[c]["vitorias" if c == j["vencedor"] else "derrotas"] += 1
+            continue
+        if j["gm"] is None and j.get("derrota_dupla"):   # a derrota dada aos dois (2001)
+            for c in (j["mandante"], j["visitante"]):
+                t[c]["jogos"] += 1
+                t[c]["derrotas"] += 1
             continue
         if j["gm"] is None and j.get("empate"):
             for c in (j["mandante"], j["visitante"]):
@@ -312,7 +340,9 @@ def edicao(of: dict, I) -> dict:
             r["obs"].append(f"{x['clube']}: {resto:+d} ponto(s) na tabela ({r['fonte_tabela']}; punição, bônus ou erro "
                             "da fonte)")
         caiu = bool(re.search(r"(?i)relegated", x.get("obs_bruta") or x.get("obs") or "")) or bool(x.get("rebaixado"))
+        caiu, nota_reb = rebaixamento(tp, x["clube"], caiu)
         nota = f"{f['fase'].lower()}" + (f", {f['grupo'].lower()}" if f["grupo"] else "")
+        nota += "".join(f"; {n}" for n in nota_reb)
         if pw is not None and tp in PENALTIS:
             nota += f"; {pw} vitória(s) e {pl} derrota(s) nos pênaltis (o ajuste: +1 ponto por vitória nos pênaltis)"
         r["clf"].append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"],

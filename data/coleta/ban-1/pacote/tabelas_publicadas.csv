@@ -270,29 +270,29 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2000,Fase final,Grupo do rebaixamento,8,Brothers Union,Brothers Union,16,6,4,6,21,28,23,"RSSSF (bang00: Fase final, Grupo do rebaixamento)"
 2000,Fase final,Grupo do rebaixamento,9,Badda JS,Badda Jagoroni Sangsad,16,5,0,11,22,22,15,"RSSSF (bang00: Fase final, Grupo do rebaixamento)"
 2000,Fase final,Grupo do rebaixamento,10,Victoria SC,Victoria SC,16,1,1,14,20,52,5,"RSSSF (bang00: Fase final, Grupo do rebaixamento)"
-2001,Primeira fase,,1,Dhaka Abahani,Abahani de Dhaka,9,7,1,1,20,5,23,Wikipédia (Primeira fase)
-2001,Primeira fase,,2,Mohammedan,Mohammedan de Dhaka,9,5,3,1,14,4,19,Wikipédia (Primeira fase)
-2001,Primeira fase,,3,Rahmatganj,Rahmatganj MFS,9,4,3,2,12,12,17,Wikipédia (Primeira fase)
-2001,Primeira fase,,4,Muktijoddha,Muktijoddha Sangsad KC,9,3,4,2,15,9,15,Wikipédia (Primeira fase)
-2001,Primeira fase,,5,Brothers Union,Brothers Union,9,4,2,3,14,10,15,Wikipédia (Primeira fase)
-2001,Primeira fase,,6,Arambagh,Arambagh KS,9,4,2,3,14,11,14,Wikipédia (Primeira fase)
-2001,Primeira fase,,7,Dhanmondi Club,Dhanmondi SC,9,3,4,2,10,14,14,Wikipédia (Primeira fase)
-2001,Primeira fase,,8,Farashganj,Farashganj SC,9,3,2,4,12,11,13,Wikipédia (Primeira fase)
-2001,Primeira fase,,9,Agrani Bank,Agrani Bank SC,9,0,2,7,8,23,3,Wikipédia (Primeira fase)
-2001,Primeira fase,,10,Fakirerpool,Fakirerpool YMC,9,0,1,8,2,22,2,Wikipédia (Primeira fase)
-2001,Segunda fase,Grupo do título,1,Dhaka Abahani,Abahani de Dhaka,15,13,1,1,30,8,41,"Wikipédia (Segunda fase, Grupo do título)"
-2001,Segunda fase,Grupo do título,2,Mohammedan,Mohammedan de Dhaka,15,7,4,4,20,10,27,"Wikipédia (Segunda fase, Grupo do título)"
-2001,Segunda fase,Grupo do título,3,Rahmatganj,Rahmatganj MFS,15,4,4,7,17,24,18,"Wikipédia (Segunda fase, Grupo do título)"
-2001,Segunda fase,Grupo do rebaixamento,4,Muktijoddha,Muktijoddha Sangsad KC,15,7,5,3,29,9,29,"Wikipédia (Segunda fase, Grupo do rebaixamento)"
-2001,Segunda fase,Grupo do rebaixamento,5,Arambagh,Arambagh KS,15,7,4,4,28,20,27,"Wikipédia (Segunda fase, Grupo do rebaixamento)"
-2001,Segunda fase,Grupo do rebaixamento,6,Brothers Union,Brothers Union,15,7,3,5,27,21,26,"Wikipédia (Segunda fase, Grupo do rebaixamento)"
-2001,Segunda fase,Grupo do rebaixamento,7,Dhanmondi Club,Dhanmondi SC,15,5,7,3,21,21,23,"Wikipédia (Segunda fase, Grupo do rebaixamento)"
-2001,Segunda fase,Grupo do rebaixamento,8,Farashganj,Farashganj SC,15,3,6,6,17,19,19,"Wikipédia (Segunda fase, Grupo do rebaixamento)"
-2001,Segunda fase,Grupo do rebaixamento,9,Agrani Bank,Agrani Bank SC,15,0,5,10,15,40,8,"Wikipédia (Segunda fase, Grupo do rebaixamento)"
-2001,Segunda fase,Grupo do rebaixamento,10,Fakirerpool,Fakirerpool YMC,15,0,3,12,5,37,4,"Wikipédia (Segunda fase, Grupo do rebaixamento)"
-2001,Fase final,Grupo do rebaixamento,8,Farashganj,Farashganj SC,17,3,8,6,18,20,23,"Wikipédia (Fase final, Grupo do rebaixamento)"
-2001,Fase final,Grupo do rebaixamento,9,Agrani Bank,Agrani Bank SC,17,1,6,10,18,42,12,"Wikipédia (Fase final, Grupo do rebaixamento)"
-2001,Fase final,Grupo do rebaixamento,10,Fakirerpool,Fakirerpool YMC,17,0,4,13,6,39,5,"Wikipédia (Fase final, Grupo do rebaixamento)"
+2001,Primeira fase,,1,Abahani KC,Abahani de Dhaka,9,7,1,1,20,5,23,RSSSF (bang01: Primeira fase)
+2001,Primeira fase,,2,Mohammedan SC,Mohammedan de Dhaka,9,5,3,1,14,4,19,RSSSF (bang01: Primeira fase)
+2001,Primeira fase,,3,Rahmatganj MFS,Rahmatganj MFS,9,4,3,2,12,12,17,RSSSF (bang01: Primeira fase)
+2001,Primeira fase,,4,Muktijoddha Sangsad,Muktijoddha Sangsad KC,9,3,4,2,15,9,15,RSSSF (bang01: Primeira fase)
+2001,Primeira fase,,5,Brothers Union,Brothers Union,9,4,2,3,14,10,15,RSSSF (bang01: Primeira fase)
+2001,Primeira fase,,6,Arambagh,Arambagh KS,9,4,2,3,14,11,14,RSSSF (bang01: Primeira fase)
+2001,Primeira fase,,7,Dhanmondi Club,Dhanmondi SC,9,3,4,2,10,14,14,RSSSF (bang01: Primeira fase)
+2001,Primeira fase,,8,Farashganj,Farashganj SC,9,3,2,4,12,11,13,RSSSF (bang01: Primeira fase)
+2001,Primeira fase,,9,Agrani Bank,Agrani Bank SC,9,0,2,7,8,23,3,RSSSF (bang01: Primeira fase)
+2001,Primeira fase,,10,YC Fakirerpool,Fakirerpool YMC,9,0,1,8,2,22,2,RSSSF (bang01: Primeira fase)
+2001,Segunda fase,Grupo do título,1,Abahani KC,Abahani de Dhaka,15,13,1,1,30,8,41,"RSSSF (bang01: Segunda fase, Grupo do título)"
+2001,Segunda fase,Grupo do título,2,Mohammedan SC,Mohammedan de Dhaka,15,7,4,4,20,10,27,"RSSSF (bang01: Segunda fase, Grupo do título)"
+2001,Segunda fase,Grupo do título,3,Rahmatganj MFS,Rahmatganj MFS,15,4,4,7,17,24,18,"RSSSF (bang01: Segunda fase, Grupo do título)"
+2001,Segunda fase,Grupo do rebaixamento,4,Muktijoddha Sangsad,Muktijoddha Sangsad KC,15,7,5,3,29,9,29,"RSSSF (bang01: Segunda fase, Grupo do rebaixamento)"
+2001,Segunda fase,Grupo do rebaixamento,5,Arambagh,Arambagh KS,15,7,4,4,28,20,27,"RSSSF (bang01: Segunda fase, Grupo do rebaixamento)"
+2001,Segunda fase,Grupo do rebaixamento,6,Brothers Union,Brothers Union,15,7,3,5,27,21,26,"RSSSF (bang01: Segunda fase, Grupo do rebaixamento)"
+2001,Segunda fase,Grupo do rebaixamento,7,Dhanmondi Club,Dhanmondi SC,15,5,7,3,21,21,23,"RSSSF (bang01: Segunda fase, Grupo do rebaixamento)"
+2001,Segunda fase,Grupo do rebaixamento,8,Farashganj,Farashganj SC,15,3,6,6,17,19,19,"RSSSF (bang01: Segunda fase, Grupo do rebaixamento)"
+2001,Segunda fase,Grupo do rebaixamento,9,Agrani Bank,Agrani Bank SC,15,0,5,10,15,40,8,"RSSSF (bang01: Segunda fase, Grupo do rebaixamento)"
+2001,Segunda fase,Grupo do rebaixamento,10,YC Fakirerpool,Fakirerpool YMC,15,0,3,12,5,37,4,"RSSSF (bang01: Segunda fase, Grupo do rebaixamento)"
+2001,Fase final,Grupo do rebaixamento,8,Farashganj,Farashganj SC,17,3,8,6,18,20,23,"RSSSF (bang01: Fase final, Grupo do rebaixamento)"
+2001,Fase final,Grupo do rebaixamento,9,Agrani Bank,Agrani Bank SC,17,1,6,10,18,42,12,"RSSSF (bang01: Fase final, Grupo do rebaixamento)"
+2001,Fase final,Grupo do rebaixamento,10,YC Fakirerpool,Fakirerpool YMC,17,0,4,13,6,39,5,"RSSSF (bang01: Fase final, Grupo do rebaixamento)"
 2002,Primeira fase,,1,Abahani Ltd.,Abahani de Dhaka,9,7,2,0,22,9,23,RSSSF (bang02: Primeira fase)
 2002,Primeira fase,,2,Mohammedan SC,Mohammedan de Dhaka,9,7,1,1,16,4,22,RSSSF (bang02: Primeira fase)
 2002,Primeira fase,,3,Muktijoddha Sangsad,Muktijoddha Sangsad KC,9,5,4,0,14,4,21,RSSSF (bang02: Primeira fase)
