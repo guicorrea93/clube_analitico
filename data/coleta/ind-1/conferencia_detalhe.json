@@ -235,6 +235,8 @@
 "temporada": "2008/09",
 "difs": [],
 "obs": [
+"Mahindra United x Dempo (2009-01-19): corrigido: a RSSSF dá \"19-Jan-08\", mas a temporada começou em 26/09/2008; o worldfootball.net (calendário do Mahindra United na I-League 2008/2009) dá 19/01/2009, Mahindra United 3-1 Dempo",
+"Mumbai FC x Mohammedan de Calcutá (2009-01-20): corrigido: a RSSSF dá \"20-Jan-08\", mas a temporada começou em 26/09/2008 (e os dois clubes subiram para a I-League de 2008/09); o worldfootball.net dá 20/01/2009, Mumbai FC 3-0 Mohammedan",
 "Vasco Sports Club: +9 ponto(s) na tabela (RSSSF; punição)"
 ],
 "conf": {
@@ -835,12 +837,13 @@
 "turno único de 13 rodadas, de fevereiro a maio de 2026, sem playoff (a temporada atrasou: o contrato comercial da liga, o \"Master Rights Agreement\" da FSDL com a AIFF, venceu em dezembro de 2025 e a concorrência de outubro de 2025 não teve propostas); o Hyderabad FC mudou para Nova Délhi como Sporting Club Delhi",
 "1 jogo(s) que o ogol não tem, pela matriz de resultados da Wikipédia (sem a data)",
 "jogos pelo ogol (a RSSSF só tem a tabela final)",
-"Inter Kashi x NorthEast United (2026-05-02): divergência: a matriz de resultados da Wikipédia dá o NorthEast United em casa (3-2); fica o mando do ogol, o único com a data (o Inter Kashi mandava os jogos em Calcutá)",
+"NorthEast United x Inter Kashi (2026-05-02): corrigido: mando trocado no ogol (Inter Kashi 2-3 NorthEast United): o site da ISL (indiansuperleague.com, \"Parthib Gogoi's late strike helps NorthEast United edge Inter Kashi\"), o ESPN e a Outlook India dão NorthEast United 3-2 Inter Kashi em 02/05/2026, no Indira Gandhi Athletic Stadium, em Guwahati, como a matriz de resultados da Wikipédia (30/12/2026)",
+"Odisha FC x Punjab FC (2026-05-16): corrigido: a data do ESPN (Odisha 2-3 Punjab FC, 16/05/2026, no Pandit Jawaharlal Nehru Stadium, em Fatorda) e da Outlook India (13ª rodada); o jogo fica no lugar de antes na ordem dos ids (30/12/2026)",
 "campeão: o 1º da tabela (sem playoff)"
 ],
 "conf": {
 "Wikipédia": [
-89,
+90,
 0
 ]
 },

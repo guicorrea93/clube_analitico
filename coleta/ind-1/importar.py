@@ -38,6 +38,7 @@ from campeoes import NAO_OFICIAL, lista  # noqa: E402
 from clubes_ind import CLUBES  # noqa: E402
 from edicoes import EDICOES, anos  # noqa: E402
 from explicacoes import ARTILHEIRO_RSSSF, ANULADOS, DERROTA_DUPLA, JOGO_CORRIGE, PONTO_DADO, TABELA_RSSSF  # noqa: E402
+from explicacoes import NAO_REBAIXADO, REBAIXADO  # noqa: E402
 
 RAIZ = AQUI.parent.parent
 DADOS = RAIZ / "data" / "coleta" / "ind-1"
@@ -219,7 +220,9 @@ def edicao(e: dict, of: dict) -> dict:
     for j in jogos:
         c = JOGO_CORRIGE.get((tp, j["mandante"], j["visitante"], j["data"]))
         if c:
-            muda = {k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data", "pm", "pv")}
+            muda = {k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data", "data_ordem", "pm", "pv")}
+            if muda.get("mandante") == j["visitante"] and muda.get("visitante") == j["mandante"]:   # o mando trocado
+                j["nome_m"], j["nome_v"] = j["nome_v"], j["nome_m"]
             j.update(muda)
             j["obs"].append(("corrigido: " if muda else "divergência: ") + c["motivo"])
             r["obs"].append(f"{j['mandante']} x {j['visitante']} ({j['data']}): " + ("corrigido: " if muda else "divergência: ")
@@ -450,6 +453,22 @@ def escrever(nome: str, campos: list[str], linhas: list[dict]) -> None:
             w.writerow({k: ("" if l.get(k) is None else l.get(k)) for k in campos})
 
 
+def rebaixamento(cf_l: list[dict]) -> None:
+    """Revisão de 30/12/2026: os rebaixados que a página prova e os readmitidos (explicacoes.REBAIXADO e NAO_REBAIXADO)."""
+    achou = set()
+    for c in cf_l:
+        t, cl = c["temporada"], c["clube"]
+        for tab, sit in ((REBAIXADO, "rebaixado"), (NAO_REBAIXADO, "")):
+            nota = tab.get(t, {}).get(cl)
+            if nota and c["situacao"] != "campeao":
+                c["situacao"] = sit
+                c["observacao"] = "; ".join(x for x in (c.get("observacao") or "", nota) if x)
+                achou.add((t, cl))
+    falta = [(t, cl) for tab in (REBAIXADO, NAO_REBAIXADO) for t, d in tab.items() for cl in d if (t, cl) not in achou]
+    if falta:
+        raise SystemExit(f"rebaixamento: clube fora da classificação: {falta}")
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     PACOTE.mkdir(parents=True, exist_ok=True)
@@ -568,6 +587,7 @@ def main() -> None:
                           "estadio", "cidade", "publico", "fonte", "fonte_id", "gols_texto", "observacao"], pa_l)
     escrever("gols", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "tipo", "fonte"], go_l)
     escrever("cartoes", ["partida_id", "clube", "jogador", "minuto", "acrescimo", "cor", "fonte"], [])
+    rebaixamento(cf_l)
     escrever("classificacao_final", ["temporada", "posicao", "clube", "jogos", "vitorias", "empates", "derrotas", "gols_pro",
                                      "gols_contra", "pontos", "ajuste_pontos", "situacao", "fonte", "observacao"], cf_l)
     escrever("classificacao_rodada", ["temporada", "rodada", "clube", "posicao", "pontos", "jogos", "vitorias", "empates",

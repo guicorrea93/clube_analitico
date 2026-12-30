@@ -55,8 +55,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2000/01,8,Tollygunge Agragami,22,4,12,6,14,18,24,,,RSSSF,
 2000/01,9,JCT,22,4,11,7,17,22,23,,,RSSSF,
 2000/01,10,ITI,22,4,10,8,15,19,22,,,RSSSF,
-2000/01,11,Air India,22,5,6,11,25,32,21,,,RSSSF,
-2000/01,12,State Bank of Travancore,22,4,8,10,24,39,20,,,RSSSF,
+2000/01,11,Air India,22,5,6,11,25,32,21,,rebaixado,RSSSF,"rebaixado (Wikipédia, artigo da temporada: ""Air India and SBT (State Bank Of Travancore) were relegated from the National Football League""; a tabela da RSSSF india01 não marca; não está na NFL de 2001/02)"
+2000/01,12,State Bank of Travancore,22,4,8,10,24,39,20,,rebaixado,RSSSF,"rebaixado (Wikipédia, artigo da temporada: ""Air India and SBT (State Bank Of Travancore) were relegated from the National Football League""; a tabela da RSSSF india01 não marca; não está na NFL de 2001/02)"
 2001/02,1,Mohun Bagan,22,13,5,4,31,19,44,,campeao,RSSSF,
 2001/02,2,Churchill Brothers,22,12,6,4,44,19,42,,,RSSSF,
 2001/02,3,Vasco Sports Club,22,12,4,6,28,20,40,,,RSSSF,
@@ -67,8 +67,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001/02,8,Hindustan Aeronautics,22,8,4,10,18,26,28,,,RSSSF,
 2001/02,9,Tollygunge Agragami,22,6,5,11,26,37,23,,,RSSSF,
 2001/02,10,JCT,22,5,6,11,18,26,21,,,RSSSF,
-2001/02,11,FC Kochin,22,4,5,13,12,32,17,,,RSSSF,
-2001/02,12,Punjab Police,22,3,3,16,11,38,12,,,RSSSF,
+2001/02,11,FC Kochin,22,4,5,13,12,32,17,,rebaixado,RSSSF,"rebaixado (Wikipédia, artigo da temporada: ""Punjab Police and FC Kochin were relegated""; RSSSF india03: ""the teams relegated from the top level 2002 enter, namely FC Kochin and Punjab Police"")"
+2001/02,12,Punjab Police,22,3,3,16,11,38,12,,rebaixado,RSSSF,"rebaixado (Wikipédia, artigo da temporada: ""Punjab Police and FC Kochin were relegated""; RSSSF india03: ""the teams relegated from the top level 2002 enter, namely FC Kochin and Punjab Police"")"
 2002/03,1,East Bengal,22,15,4,3,44,22,49,,campeao,RSSSF,
 2002/03,2,Salgaocar,22,13,5,4,43,17,44,,,RSSSF,
 2002/03,3,Vasco Sports Club,22,12,7,3,40,21,43,,,RSSSF,
@@ -159,8 +159,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009/10,10,Viva Kerala,26,7,9,10,25,36,30,,,RSSSF,
 2009/10,11,Mumbai FC,26,6,11,9,24,26,29,,,RSSSF,
 2009/10,12,Air India,26,7,7,12,28,47,28,,,RSSSF,
-2009/10,13,Sporting Clube de Goa,26,6,9,11,30,40,27,,,RSSSF,
-2009/10,14,Shillong Lajong,26,6,8,12,23,39,26,,,RSSSF,
+2009/10,13,Sporting Clube de Goa,26,6,9,11,30,40,27,,rebaixado,RSSSF,"rebaixado: um dos 2 últimos (Wikipédia, artigo da temporada: ""relegated = Sporting Goa, Shillong Lajong"", ""R"" no 13º e no 14º; a tabela da RSSSF india2010 não marca; não está na I-League de 2010/11)"
+2009/10,14,Shillong Lajong,26,6,8,12,23,39,26,,rebaixado,RSSSF,"rebaixado: um dos 2 últimos (Wikipédia, artigo da temporada: ""relegated = Sporting Goa, Shillong Lajong"", ""R"" no 13º e no 14º; a tabela da RSSSF india2010 não marca; não está na I-League de 2010/11)"
 2010/11,1,Salgaocar,26,18,2,6,58,27,56,,campeao,RSSSF,
 2010/11,2,East Bengal,26,15,6,5,44,21,51,,,RSSSF,
 2010/11,3,Dempo,26,15,5,6,63,34,50,,,RSSSF,

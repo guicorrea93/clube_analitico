@@ -13,6 +13,8 @@
   no lugar da soma dos gols com autor;
 - TABELA_RSSSF: {temporada: texto}: o que não fecha entre as fontes (a tabela da RSSSF, a da Wikipédia, os jogos), com
   a explicação.
+- REBAIXADO e NAO_REBAIXADO (revisão do rebaixamento, 30/12/2026): temporada -> {clube: nota com a prova}; o
+  importar.py (rebaixamento) marca ou desmarca o "rebaixado" da classificação final.
 """
 from __future__ import annotations
 
@@ -32,9 +34,26 @@ JOGO_CORRIGE: dict[tuple, dict] = {
     ("1997/98", "Churchill Brothers", "Mahindra United", "1998-01-08"): {
         "motivo": "a RSSSF e o ogol dão 08/01/1998, o mesmo dia do FC Kochin x Mahindra United (4ª rodada); pela rodada "
                   "(a 9ª, de 25 a 30/01) deve ser 28/01, mas fica a data das duas fontes"},
+    # o ano errado na página (30/12/2026): os 2 jogos adiados da 11ª rodada de 2008/09 com "-08" no lugar de "-09"; a
+    # ordem dos ids fica a de antes (data_ordem)
+    ("2008/09", "Mahindra United", "Dempo", "2008-01-19"): {
+        "data": "2009-01-19", "data_ordem": "2008-01-19",
+        "motivo": "a RSSSF dá \"19-Jan-08\", mas a temporada começou em 26/09/2008; o worldfootball.net (calendário do "
+                  "Mahindra United na I-League 2008/2009) dá 19/01/2009, Mahindra United 3-1 Dempo"},
+    ("2008/09", "Mumbai FC", "Mohammedan de Calcutá", "2008-01-20"): {
+        "data": "2009-01-20", "data_ordem": "2008-01-20",
+        "motivo": "a RSSSF dá \"20-Jan-08\", mas a temporada começou em 26/09/2008 (e os dois clubes subiram para a "
+                  "I-League de 2008/09); o worldfootball.net dá 20/01/2009, Mumbai FC 3-0 Mohammedan"},
     ("2025/26", "Inter Kashi", "NorthEast United", "2026-05-02"): {
-        "motivo": "a matriz de resultados da Wikipédia dá o NorthEast United em casa (3-2); fica o mando do ogol, o único "
-                  "com a data (o Inter Kashi mandava os jogos em Calcutá)"},
+        "mandante": "NorthEast United", "visitante": "Inter Kashi", "gm": 3, "gv": 2,
+        "motivo": "mando trocado no ogol (Inter Kashi 2-3 NorthEast United): o site da ISL (indiansuperleague.com, "
+                  "\"Parthib Gogoi's late strike helps NorthEast United edge Inter Kashi\"), o ESPN e a Outlook India dão "
+                  "NorthEast United 3-2 Inter Kashi em 02/05/2026, no Indira Gandhi Athletic Stadium, em Guwahati, como "
+                  "a matriz de resultados da Wikipédia (30/12/2026)"},
+    ("2025/26", "Odisha FC", "Punjab FC", None): {
+        "data": "2026-05-16", "data_ordem": None,
+        "motivo": "a data do ESPN (Odisha 2-3 Punjab FC, 16/05/2026, no Pandit Jawaharlal Nehru Stadium, em Fatorda) e "
+                  "da Outlook India (13ª rodada); o jogo fica no lugar de antes na ordem dos ids (30/12/2026)"},
 }
 DERROTA_DUPLA: dict[tuple[str, str, str], str] = {
     ("1996/97", "Salgaocar", "Air India"): "abandonado aos 85 minutos com 1-0 para o Salgaocar, quando a torcida invadiu o "
@@ -77,3 +96,25 @@ TABELA_RSSSF: dict[str, str] = {
     "2023/24": "a tabela da Wikipédia dá ao NorthEast United 28-32 em gols; a da RSSSF (30-34) fecha com os jogos, que batem "
                "com a matriz de resultados da Wikipédia",
 }
+
+# Revisão do rebaixamento (30/12/2026): o importar.py só marcava quem tinha "Relegated" na linha da tabela da RSSSF;
+# em 2000/01, 2001/02 e 2009/10 a tabela não marca e os rebaixados vêm de outra página. Fica rebaixado só quem a
+# página prova, conferido contra a 1ª divisão do ano seguinte (nenhum destes está nela). Ficam sem a marca: 1996/97 e
+# 1997/98 (Wikipédia: "relegated = none"; RSSSF india98: "no teams were relegated"), o Aizawl de 2015/16, o Churchill
+# Brothers de 2017/18 e o NEROCA de 2020/21 (rebaixados e readmitidos pela AIFF), o ONGC de 2012/13 (sem licença) e o
+# Mahindra United de 2009/10 (desistiu).
+REBAIXADO: dict = {
+    "2000/01": dict.fromkeys(["Air India", "State Bank of Travancore"],
+                             "rebaixado (Wikipédia, artigo da temporada: \"Air India and SBT (State Bank Of Travancore) "
+                             "were relegated from the National Football League\"; a tabela da RSSSF india01 não marca; "
+                             "não está na NFL de 2001/02)"),
+    "2001/02": dict.fromkeys(["FC Kochin", "Punjab Police"],
+                             "rebaixado (Wikipédia, artigo da temporada: \"Punjab Police and FC Kochin were relegated\"; "
+                             "RSSSF india03: \"the teams relegated from the top level 2002 enter, namely FC Kochin and "
+                             "Punjab Police\")"),
+    "2009/10": dict.fromkeys(["Sporting Clube de Goa", "Shillong Lajong"],
+                             "rebaixado: um dos 2 últimos (Wikipédia, artigo da temporada: \"relegated = Sporting Goa, "
+                             "Shillong Lajong\", \"R\" no 13º e no 14º; a tabela da RSSSF india2010 não marca; não está na "
+                             "I-League de 2010/11)"),
+}
+NAO_REBAIXADO: dict = {}
