@@ -124,7 +124,9 @@ def linhas(pagina: str) -> tuple[str, ...]:
                 cols[len(l) - len(m.group(2))] += 1
         col = cols.most_common(1)[0][0] if cols and cols.most_common(1)[0][1] >= 20 else None
         for k, l in enumerate(ls):
-            if col and len(l) > col and l[col - 1] == " " and l[col] != " " and "[" not in l[:col] \
+            # (RC5-499, 30/12/2026: a nota que já vem entre colchetes, "[Suspended in 89'; not continued]" de arg2012, não leva
+            # outro par: virava "[[...]]" e a observação ficava com os colchetes)
+            if col and len(l) > col and l[col - 1] == " " and l[col] not in " [" and "[" not in l[:col] \
                     and rsssf_sul._jogo(l[:col]) and re.search(r"\d-\d", l[:col]):
                 ls[k] = f"{l[:col].rstrip()}   [{l[col:].strip()}]"
             elif (m := re.match(r"^(.*?\S\s{2,}\d{1,2}-\d{1,2}\s{2,}\S.*?)\s{3,}([^\[\s].*)$", l)) and rsssf_sul._jogo(m.group(1)):

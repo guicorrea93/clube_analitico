@@ -6425,8 +6425,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-0062,2006/07,Apertura,,6,2006-09-02,,Comunicaciones (Argentina),All Boys,2,1,,,,Estádio do Defensores de Belgrano,,,RSSSF,rsssf:arg3-07:135,,at Def. de Belgrano
 2006-07-0063,2006/07,Apertura,,6,2006-09-02,,Deportivo Italiano,Talleres de Remedios de Escalada,1,0,,,,,,,RSSSF,rsssf:arg3-07:136,,
 2006-07-0064,2006/07,Apertura,,6,2006-09-02,,Estudiantes de Buenos Aires,Central Córdoba de Rosario,0,0,,,,,,,RSSSF,rsssf:arg3-07:137,,
-2006-07-0065,2006/07,Apertura,,6,2006-09-05,,Atlanta,Deportivo Español,,,,,abd,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg3-07:139,Sep 27]                                   0-0 in 28',"abandonado ou suspenso; não vale na tabela; at Ferro Carril Oeste, abandoned at"
-2006-07-0066,2006/07,Apertura,,6,2006-09-05,,San Telmo,Temperley,0,2,,,,Estádio do Brown de Adrogué,,,RSSSF,rsssf:arg3-07:141,,at Brown-A
+2006-07-0065,2006/07,Apertura,,6,2006-09-05,,Atlanta,Deportivo Español,,,,,abd,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg3-07:139,,"abandonado ou suspenso; não vale na tabela; at Ferro Carril Oeste, abandoned at 0-0 in 28'"
+2006-07-0066,2006/07,Apertura,,6,2006-09-27,,San Telmo,Temperley,0,2,,,,Estádio do Brown de Adrogué,,,RSSSF,rsssf:arg3-07:141,,at Brown-A
 2006-07-0067,2006/07,Apertura,,6,2006-10-11,,Atlanta,Deportivo Español,1,0,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg3-07:143,,"at Ferro Carril Oeste, remaining 62'; o resto do jogo suspenso, jogado depois"
 2006-07-0068,2006/07,Apertura,,7,2006-09-08,,Temperley,Deportivo Merlo,0,1,,,,,,,RSSSF,rsssf:arg3-07:147,,
 2006-07-0069,2006/07,Apertura,,7,2006-09-09,,Talleres de Remedios de Escalada,Atlanta,3,2,,,,,,,RSSSF,rsssf:arg3-07:149,,
@@ -8879,7 +8879,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0276,2011/12,Fase única,,28,2012-02-27,,Deportivo Armenio,Defensores de Belgrano,2,0,,,,,,,RSSSF,rsssf:arg2012:2368,,
 2011-12-0277,2011/12,Fase única,,28,2012-02-27,,Brown de Adrogué,Almagro,0,0,,,,,,,RSSSF,rsssf:arg2012:2369,,
 2011-12-0278,2011/12,Fase única,,28,2012-02-27,,Los Andes,Nueva Chicago,0,1,,,,,,,RSSSF,rsssf:arg2012:2370,,
-2011-12-0279,2011/12,Fase única,,28,2012-02-27,,San Telmo,Deportivo Italiano,0,1,,,,,,,RSSSF,rsssf:arg2012:2371,,[Suspended in 89'; not continued]
+2011-12-0279,2011/12,Fase única,,28,2012-02-27,,San Telmo,Deportivo Italiano,0,1,,,,,,,RSSSF,rsssf:arg2012:2371,,Suspended in 89'; not continued
 2011-12-0280,2011/12,Fase única,,28,2012-02-28,,Sportivo Acassuso,Colegiales,2,1,,,,,,,RSSSF,rsssf:arg2012:2373,,
 2011-12-0281,2011/12,Fase única,,29,2012-03-03,,Comunicaciones (Argentina),San Telmo,0,0,,,,,,,RSSSF,rsssf:arg2012:2379,,
 2011-12-0282,2011/12,Fase única,,29,2012-03-03,,Almagro,Estudiantes de Buenos Aires,2,4,,,,,,,RSSSF,rsssf:arg2012:2380,,
@@ -8892,7 +8892,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2011-12-0289,2011/12,Fase única,,29,2012-03-06,,Platense,Deportivo Armenio,2,0,,,,,,,RSSSF,rsssf:arg2012:2391,,
 2011-12-0290,2011/12,Fase única,,29,2012-03-03,,Nueva Chicago,Sportivo Acassuso,2,0,,,,,,,RSSSF,rsssf:arg2012:2393,,"suspenso em 03/03/2012 (aos 45', rodada 29) e completado em 14/03/2012 (QU-005)"
 2011-12-0291,2011/12,Fase única,,30,2012-03-09,,Deportivo Italiano,Comunicaciones (Argentina),0,1,,,,,,,RSSSF,rsssf:arg2012:2399,,
-2011-12-0292,2011/12,Fase única,,30,2012-03-10,,General Lamadrid,Sarmiento,,,,,wo,,,,RSSSF,rsssf:arg2012:2401,,pontos para o Sarmiento (decisão fora de campo); placar em campo 1-1; [Sarmiento won points 0-1]
+2011-12-0292,2011/12,Fase única,,30,2012-03-10,,General Lamadrid,Sarmiento,,,,,wo,,,,RSSSF,rsssf:arg2012:2401,,pontos para o Sarmiento (decisão fora de campo); placar em campo 1-1; Sarmiento won points 0-1
 2011-12-0293,2011/12,Fase única,,30,2012-03-10,,Deportivo Armenio,Deportivo Morón,1,1,,,,,,,RSSSF,rsssf:arg2012:2402,,
 2011-12-0294,2011/12,Fase única,,30,2012-03-10,,Barracas Central,Platense,2,1,,,,,,,RSSSF,rsssf:arg2012:2403,,
 2011-12-0295,2011/12,Fase única,,30,2012-03-11,,Brown de Adrogué,Defensores de Belgrano,3,0,,,,,,,RSSSF,rsssf:arg2012:2405,,

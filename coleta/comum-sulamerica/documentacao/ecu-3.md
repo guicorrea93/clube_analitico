@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 3607 (3565 com placar); **gols:** 11153; **gols com autor:** 0 (0%); **cartões:** 0.
 - **Clubes:** 360; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 25 edições; **tabelas publicadas guardadas para conferência:** 712 linhas.
-- **No banco:** sim; **último commit do pacote:** 95cd0159e.
+- **No banco:** sim; **último commit do pacote:** d7c683376.
 - **Observação da competição:** 3º nível equatoriano (Segunda Categoría) nos anos em que ele foi o 3º nível: 1971-1972, 1974-1982 e 1989 a 2026 (nos outros anos a Segunda foi o 2º nível e está na 2ª divisão). Uma edição por título da lista da RSSSF (2025 e 2026 pela Wikipédia). Só a etapa nacional (Zonales, Ascenso Nacional e fases finais), sem os campeonatos provinciais. Jogos de 2002-2026 (2011 só a final); os outros anos com o campeão e o vice.
 
 ## 2. Edições, fontes e regras
@@ -364,10 +364,6 @@ o banco.
 - Segunda fonte do campeão só de 2011 em diante (ficha da Wikipédia; bate em todos os anos). 2025 e 2026: campeão e vice só pela Wikipédia.
 - Identidade a conferir: "Universidad Técnica de Loja" (2004) e "UTP de Loja" juntos como UT Loja; o Águilas de Sangolquí (2007) junto do de Santo Domingo; "Talleres" de 2011-2017 como o de Santo Domingo (2004); Señor Montúfar (2026) separado do Inter de Quito, que a Wikipédia linka.
 - 138 clubes sem cidade (quase todos com a província, pela bandeira da Wikipédia).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/ecu-3.md`):
-
-- RC5-458 (baixa) B ordem: pontos por jogo no mata-mata e em grupos incompletos (D-263) — 2003; 2022; 2023: D-263: pontos por jogo só entre eliminados na mesma fase com grupos de tamanhos diferentes; no mata-mata não há grupo | SUGESTÃO: números crus no mata-mata (ordem de c91955e24); fonte: docs/revisao/decisoes-guilherme.md 
 
 ## 10. Arquivos e comandos
 

@@ -349,7 +349,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1905-0019,1905,Fase única,,,1905-06-11,,Quilmes,Lomas Athletic,8,1,,,,,,,RSSSF,rsssf:arg1905:57,,
 1905-0020,1905,Fase única,,,1905-06-18,,Estudiantes de Buenos Aires,Reformer,4,1,,,,,,,RSSSF,rsssf:arg1905:60,,
 1905-0021,1905,Fase única,,,1905-06-24,,Belgrano Athletic,Estudiantes de Buenos Aires,2,4,,,,,,,RSSSF,rsssf:arg1905:63,Jun 28?,
-1905-0022,1905,Fase única,,,1905-06-24,,Belgrano Athletic,Quilmes,,,,,wo,,,,RSSSF,rsssf:arg1905:66,,W.O.: vitória do Quilmes (a tabela conta a vitória sem gols); awarded lp:wp; jogo repetido (o primeiro foi suspenso)
+1905-0022,1905,Fase única,,,1905-06-24,,Belgrano Athletic,Quilmes,,,,,wo,,,,RSSSF,rsssf:arg1905:66,,W.O.: vitória do Quilmes (a tabela conta a vitória sem gols); awarded lp:wp
 1905-0023,1905,Fase única,,,1905-07-09,,Reformer,Belgrano Athletic,2,8,,,,,,,RSSSF,rsssf:arg1905:69,,
 1905-0024,1905,Fase única,,,1905-07-16,,Lomas Athletic,Estudiantes de Buenos Aires,0,4,,,,,,,RSSSF,rsssf:arg1905:72,,
 1905-0025,1905,Fase única,,,1905-07-30,,Barracas Athletic,Lomas Athletic,,,,,wo,,,,RSSSF,rsssf:arg1905:75,,W.O.: vitória do Lomas Athletic (a tabela conta a vitória sem gols); awarded lp-wp
@@ -948,7 +948,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1912-federacion-0055,1912 Federación,Fase única,,18,1912-12-01,,Argentino de Quilmes,Estudiantes,2,3,,,,,,,RSSSF,rsssf:arg12:295,,
 1912-federacion-0056,1912 Federación,Fase única,,19,1912-12-08,,Independiente,Argentino de Quilmes,5,0,,,,,,,RSSSF,rsssf:arg12:298,,
 1912-federacion-0057,1912 Federación,Desempate do título,,,1912-12-22,,Porteño,Independiente,,,,,abd,Estádio do Gimnasia de Buenos Aires,,,RSSSF,rsssf:arg12:306,P. Rithner / Lloveras,"abandonado ou suspenso; não vale na tabela; at Gimnasia y Esgrima BUE, abandoned at 1:1 in 87"
-1912-federacion-0058,1912 Federación,Desempate do título,,,1912-12-23,,Porteño,Independiente,,,,,wo,,,,RSSSF,rsssf:arg12:309,,W.O.: vitória do Porteño (a tabela conta a vitória sem gols); awarded wp:lp; jogo repetido (o primeiro foi suspenso)
+1912-federacion-0058,1912 Federación,Desempate do título,,,1912-12-23,,Porteño,Independiente,,,,,wo,,,,RSSSF,rsssf:arg12:309,,W.O.: vitória do Porteño (a tabela conta a vitória sem gols); awarded wp:lp
 1913-asociacion-0001,1913 Asociación,Primeira fase,,,1913-04-13,,Belgrano Athletic,Quilmes,3,2,,,,,,,RSSSF,rsssf:arg13:37,,jogo interzonal
 1913-asociacion-0002,1913 Asociación,Primeira fase,B,,1913-04-13,,Estudiantil Porteño,Boca Juniors,2,4,,,,,,,RSSSF,rsssf:arg13:38,,
 1913-asociacion-0003,1913 Asociación,Primeira fase,C,,1913-04-13,,Ferro Carril Oeste,Riachuelo,1,1,,,,,,,RSSSF,rsssf:arg13:39,,
@@ -8258,7 +8258,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1931-liga-0097,1931 Liga,Fase única,,11,1931-08-02,,Racing Club,Estudiantes,,,,,abd,,,14900,RSSSF,rsssf:arg31:254,,abandonado ou suspenso; não vale na tabela; abandoned at 1:1 in 75
 1931-liga-0098,1931 Liga,Fase única,,11,1931-08-02,,River Plate,Tigre,3,0,,,,,,12200,RSSSF,rsssf:arg31:256,,
 1931-liga-0099,1931 Liga,Fase única,,11,1931-08-02,,Vélez Sarsfield,Talleres de Remedios de Escalada,2,1,,,,,,2300,RSSSF,rsssf:arg31:258,,
-1931-liga-0100,1931 Liga,Fase única,,11,1931-11-04,,Racing Club,Estudiantes,,,,,wo,,,,RSSSF,rsssf:arg31:261,,W.O.: vitória do Estudiantes (a tabela conta a vitória sem gols); awarded lp:wp; jogo repetido (o primeiro foi suspenso)
+1931-liga-0100,1931 Liga,Fase única,,11,1931-11-04,,Racing Club,Estudiantes,,,,,wo,,,,RSSSF,rsssf:arg31:261,,W.O.: vitória do Estudiantes (a tabela conta a vitória sem gols); awarded lp:wp
 1931-liga-0101,1931 Liga,Fase única,,12,1931-08-09,,Atlanta,Huracán,0,0,,,,,,2800,RSSSF,rsssf:arg31:264,,
 1931-liga-0102,1931 Liga,Fase única,,12,1931-08-09,,Boca Juniors,Lanús,6,0,,,,,,10100,RSSSF,rsssf:arg31:266,,
 1931-liga-0103,1931 Liga,Fase única,,12,1931-08-09,,Estudiantes,Argentinos Juniors,5,1,,,,,,4800,RSSSF,rsssf:arg31:268,,
@@ -8313,7 +8313,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1931-liga-0152,1931 Liga,Fase única,,17,1931-09-20,,Lanús,Chacarita Juniors,1,2,,,,,,1200,RSSSF,rsssf:arg31:378,,
 1931-liga-0153,1931 Liga,Fase única,,17,1931-09-20,,Platense,Tigre,3,1,,,,,,4800,RSSSF,rsssf:arg31:380,,
 1931-liga-0154,1931 Liga,Fase única,,17,1931-09-20,,Quilmes,Argentinos Juniors,0,1,,,,,,1400,RSSSF,rsssf:arg31:382,,
-1931-liga-0155,1931 Liga,Fase única,,17,1931-10-14,,Boca Juniors,River Plate,,,,,wo,,,,RSSSF,rsssf:arg31:385,,W.O.: vitória do Boca Juniors (a tabela conta a vitória sem gols); awarded wp:lp; jogo repetido (o primeiro foi suspenso)
+1931-liga-0155,1931 Liga,Fase única,,17,1931-10-14,,Boca Juniors,River Plate,,,,,wo,,,,RSSSF,rsssf:arg31:385,,W.O.: vitória do Boca Juniors (a tabela conta a vitória sem gols); awarded wp:lp
 1931-liga-0156,1931 Liga,Fase única,,18,1931-09-26,,Talleres de Remedios de Escalada,Estudiantes,4,4,,,,Estádio do River Plate,,9200,RSSSF,rsssf:arg31:389,,at River Plate
 1931-liga-0157,1931 Liga,Fase única,,18,1931-09-27,,Argentinos Juniors,Ferro Carril Oeste,3,1,,,,,,1900,RSSSF,rsssf:arg31:392,,
 1931-liga-0158,1931 Liga,Fase única,,18,1931-09-27,,Chacarita Juniors,Boca Juniors,3,1,,,,Estádio do San Lorenzo,,18900,RSSSF,rsssf:arg31:394,,at San Lorenzo de Almagro
@@ -8341,7 +8341,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1931-liga-0180,1931 Liga,Fase única,,20,1931-10-11,,Racing Club,Tigre,2,2,,,,,,10700,RSSSF,rsssf:arg31:443,,
 1931-liga-0181,1931 Liga,Fase única,,20,1931-10-11,,River Plate,Talleres de Remedios de Escalada,1,1,,,,,,14100,RSSSF,rsssf:arg31:445,,
 1931-liga-0182,1931 Liga,Fase única,,20,1931-10-11,,Vélez Sarsfield,San Lorenzo,4,3,,,,,,11100,RSSSF,rsssf:arg31:447,,
-1931-liga-0183,1931 Liga,Fase única,,20,1931-11-04,,Lanús,Ferro Carril Oeste,2,3,,,,,,,RSSSF,rsssf:arg31:450,,awarded; jogo repetido (o primeiro foi suspenso)
+1931-liga-0183,1931 Liga,Fase única,,20,1931-11-04,,Lanús,Ferro Carril Oeste,2,3,,,,,,,RSSSF,rsssf:arg31:450,,awarded
 1931-liga-0184,1931 Liga,Fase única,,21,1931-10-18,,Atlanta,Quilmes,0,1,,,,Estádio do Huracán,,400,RSSSF,rsssf:arg31:453,,at Huracán (BUE)
 1931-liga-0185,1931 Liga,Fase única,,21,1931-10-18,,Boca Juniors,Ferro Carril Oeste,3,3,,,,,,8400,RSSSF,rsssf:arg31:455,,
 1931-liga-0186,1931 Liga,Fase única,,21,1931-10-18,,Estudiantes,Gimnasia La Plata,2,3,,,,,,15800,RSSSF,rsssf:arg31:457,,
@@ -8579,8 +8579,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1931-asociacion-0107,1931 Asociación,Fase única,,,1931-11-01,,Estudiantil Porteño,Banfield,4,2,,,,,,,RSSSF,rsssf:arg31a:303,,
 1931-asociacion-0108,1931 Asociación,Fase única,,,1931-11-01,,Nueva Chicago,Sportivo Barracas,1,0,,,,,,,RSSSF,rsssf:arg31a:304,,
 1931-asociacion-0109,1931 Asociación,Fase única,,,1931-11-01,,Sportivo Buenos Aires,Excursionistas,1,3,,,,,,,RSSSF,rsssf:arg31a:305,,
-1931-asociacion-0110,1931 Asociación,Fase única,,,1931-11-04,,Argentino de Quilmes,Estudiantes de Buenos Aires,4,2,,,,,,,RSSSF,rsssf:arg31a:308,,awarded; jogo repetido (o primeiro foi suspenso)
-1931-asociacion-0111,1931 Asociación,Fase única,,,1931-11-04,,Excursionistas,El Porvenir,3,1,,,,,,,RSSSF,rsssf:arg31a:309,,awarded; jogo repetido (o primeiro foi suspenso)
+1931-asociacion-0110,1931 Asociación,Fase única,,,1931-11-04,,Argentino de Quilmes,Estudiantes de Buenos Aires,4,2,,,,,,,RSSSF,rsssf:arg31a:308,,awarded
+1931-asociacion-0111,1931 Asociación,Fase única,,,1931-11-04,,Excursionistas,El Porvenir,3,1,,,,,,,RSSSF,rsssf:arg31a:309,,awarded
 1931-asociacion-0112,1931 Asociación,Fase única,,,1931-11-13,,Colegiales,Argentino de Lomas,,,,,wo,,,,RSSSF,rsssf:arg31a:312,,W.O.: vitória do Colegiales (a tabela conta a vitória sem gols); Argentino de Lomas forfeited
 1931-asociacion-0113,1931 Asociación,Fase única,,,1931-11-22,,Estudiantes de Buenos Aires,Excursionistas,3,4,,,,,,,RSSSF,rsssf:arg31a:315,,
 1931-asociacion-0114,1931 Asociación,Fase única,,,1931-11-22,,Banfield,Sportivo Barracas,4,5,,,,,,,RSSSF,rsssf:arg31a:316,,
@@ -8596,7 +8596,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1931-asociacion-0124,1931 Asociación,Fase única,,,1931-12-16,,Defensores de Belgrano,Sportivo Buenos Aires,,,,,wo,,,,RSSSF,rsssf:arg31a:332,,W.O.: vitória do Sportivo Buenos Aires (a tabela conta a vitória sem gols); Defensores de Belgrano forfeited
 1931-asociacion-0125,1931 Asociación,Fase única,,,1931-12-16,,Sportivo Barracas,Sportivo Palermo,,,,,wo,,,,RSSSF,rsssf:arg31a:333,,W.O.: vitória do Sportivo Palermo (a tabela conta a vitória sem gols); Sportivo Barracas forfeited
 1931-asociacion-0126,1931 Asociación,Fase única,,,1931-12-20,,Estudiantil Porteño,Argentino de Quilmes,,,,,wo,,,,RSSSF,rsssf:arg31a:336,,W.O.: vitória do Estudiantil Porteño (a tabela conta a vitória sem gols); walk over
-1931-asociacion-0127,1931 Asociación,Fase única,,,1931-12-23,,Barracas Central,Sportivo Buenos Aires,1,4,,,,,,,RSSSF,rsssf:arg31a:339,,awarded; jogo repetido (o primeiro foi suspenso)
+1931-asociacion-0127,1931 Asociación,Fase única,,,1931-12-23,,Barracas Central,Sportivo Buenos Aires,1,4,,,,,,,RSSSF,rsssf:arg31a:339,,awarded
 1931-asociacion-0128,1931 Asociación,Desempate do título,,,1931-12-27,,Estudiantil Porteño,Almagro,3,1,,,,Estádio do Sportivo Barracas,,,RSSSF,rsssf:arg31a:363,,at Sportivo Barracas
 1932-liga-0001,1932 Liga,Fase única,,1,1932-03-13,,Argentinos Juniors,Vélez Sarsfield,2,2,,,,,,,RSSSF,rsssf:arg32:38,,
 1932-liga-0002,1932 Liga,Fase única,,1,1932-03-13,,Atlanta,Boca Juniors,2,5,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg32:39,,at San Lorenzo de Almagro
@@ -8715,7 +8715,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1932-liga-0115,1932 Liga,Fase única,,13,1932-06-05,,Talleres de Remedios de Escalada,Atlanta,4,1,,,,,,,RSSSF,rsssf:arg32:177,,
 1932-liga-0116,1932 Liga,Fase única,,13,1932-06-05,,Tigre,Ferro Carril Oeste,3,2,,,,,,,RSSSF,rsssf:arg32:178,,
 1932-liga-0117,1932 Liga,Fase única,,13,1932-06-05,,Vélez Sarsfield,Boca Juniors,,,,,abd,,,,RSSSF,rsssf:arg32:179,,abandonado ou suspenso; não vale na tabela; abandoned at 1:2 in 75
-1932-liga-0118,1932 Liga,Fase única,,13,1932-06-23,,Vélez Sarsfield,Boca Juniors,,,,,wo,,,,RSSSF,rsssf:arg32:181,,W.O.: vitória do Vélez Sarsfield (a tabela conta a vitória sem gols); awarded; jogo repetido (o primeiro foi suspenso)
+1932-liga-0118,1932 Liga,Fase única,,13,1932-06-23,,Vélez Sarsfield,Boca Juniors,,,,,wo,,,,RSSSF,rsssf:arg32:181,,W.O.: vitória do Vélez Sarsfield (a tabela conta a vitória sem gols); awarded
 1932-liga-0119,1932 Liga,Fase única,,13,1932-07-13,,River Plate,Huracán,1,1,,,,,,,RSSSF,rsssf:arg32:183,,15 minutes remaining; jogo repetido (o primeiro foi suspenso)
 1932-liga-0120,1932 Liga,Fase única,,13,1932-07-13,,Gimnasia La Plata,Independiente,2,2,,,,,,,RSSSF,rsssf:arg32:184,,23 minutes remaining; jogo repetido (o primeiro foi suspenso)
 1932-liga-0121,1932 Liga,Fase única,,14,1932-06-12,,Atlanta,River Plate,0,3,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg32:188,,at San Lorenzo de Almagro
@@ -8727,7 +8727,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1932-liga-0127,1932 Liga,Fase única,,14,1932-06-12,,Lanús,Estudiantes,0,4,,,,,,,RSSSF,rsssf:arg32:194,,
 1932-liga-0128,1932 Liga,Fase única,,14,1932-06-12,,Platense,Chacarita Juniors,2,1,,,,,,,RSSSF,rsssf:arg32:195,,
 1932-liga-0129,1932 Liga,Fase única,,14,1932-06-12,,Quilmes,Tigre,4,0,,,,,,,RSSSF,rsssf:arg32:196,,
-1932-liga-0130,1932 Liga,Fase única,,14,1932-06-23,,Huracán,Racing Club,,,,,wo,,,,RSSSF,rsssf:arg32:198,,W.O.: vitória do Racing Club (a tabela conta a vitória sem gols); awarded; jogo repetido (o primeiro foi suspenso)
+1932-liga-0130,1932 Liga,Fase única,,14,1932-06-23,,Huracán,Racing Club,,,,,wo,,,,RSSSF,rsssf:arg32:198,,W.O.: vitória do Racing Club (a tabela conta a vitória sem gols); awarded
 1932-liga-0131,1932 Liga,Fase única,,15,1932-06-19,,Argentinos Juniors,Quilmes,1,1,,,,,,,RSSSF,rsssf:arg32:202,,
 1932-liga-0132,1932 Liga,Fase única,,15,1932-06-19,,Chacarita Juniors,Gimnasia La Plata,1,1,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg32:203,,at Ferro Carril Oeste (Buenos Aires)
 1932-liga-0133,1932 Liga,Fase única,,15,1932-06-19,,Estudiantes,Ferro Carril Oeste,3,1,,,,,,,RSSSF,rsssf:arg32:204,,
@@ -9759,8 +9759,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1934-liga-0075,1934 Liga,Fase única,,11,1934-06-10,,San Lorenzo,Platense,3,0,,,,,,,RSSSF,rsssf:arg34:133,,
 1934-liga-0076,1934 Liga,Fase única,,11,1934-06-10,,Atlanta-Argentinos Juniors,Vélez Sarsfield,2,3,,,,Estádio do Atlanta,,,RSSSF,rsssf:arg34:134,,at Atlanta
 1934-liga-0077,1934 Liga,Fase única,,11,1934-06-10,,Unión Talleres-Lanús,Independiente,1,2,,,,Estádio do Lanús,,,RSSSF,rsssf:arg34:135,Mmm dd,at Lanús
-1934-liga-0078,1934 Liga,Fase única,,11,1934-06-10,,Gimnasia La Plata,Estudiantes,,,,,wo,,,,RSSSF,rsssf:arg34:137,,W.O.: vitória do Gimnasia La Plata (a tabela conta a vitória sem gols); awarded; jogo repetido (o primeiro foi suspenso)
-1934-liga-0079,1934 Liga,Fase única,,11,1934-06-10,,Racing Club,Chacarita Juniors,1,2,,,,,,,RSSSF,rsssf:arg34:138,,awarded; jogo repetido (o primeiro foi suspenso)
+1934-liga-0078,1934 Liga,Fase única,,11,1934-06-10,,Gimnasia La Plata,Estudiantes,,,,,wo,,,,RSSSF,rsssf:arg34:137,,W.O.: vitória do Gimnasia La Plata (a tabela conta a vitória sem gols); awarded
+1934-liga-0079,1934 Liga,Fase única,,11,1934-06-10,,Racing Club,Chacarita Juniors,1,2,,,,,,,RSSSF,rsssf:arg34:138,,awarded
 1934-liga-0080,1934 Liga,Fase única,,12,1934-06-17,,Boca Juniors,River Plate,4,1,,,,,,,RSSSF,rsssf:arg34:141,,
 1934-liga-0081,1934 Liga,Fase única,,12,1934-06-17,,Chacarita Juniors,Ferro Carril Oeste,5,2,,,,,,,RSSSF,rsssf:arg34:142,,
 1934-liga-0082,1934 Liga,Fase única,,12,1934-06-17,,Estudiantes,Unión Talleres-Lanús,2,0,,,,,,,RSSSF,rsssf:arg34:143,,
@@ -11709,7 +11709,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1939-0304,1939,Fase única,,34,1939-12-03,,Platense,Tigre,3,1,,,,,,,RSSSF,rsssf:arg39:457,,
 1939-0305,1939,Fase única,,34,1939-12-03,,Racing Club,Rosario Central,0,2,,,,,,,RSSSF,rsssf:arg39:458,,
 1939-0306,1939,Fase única,,34,1939-12-03,,Vélez Sarsfield,River Plate,0,4,,,,,,,RSSSF,rsssf:arg39:459,,
-1939-0307,1939,Fase única,,34,1939-12-22,,Boca Juniors,Ferro Carril Oeste,,,,,wo,,,,RSSSF,rsssf:arg39:461,,W.O.: vitória do Boca Juniors (a tabela conta a vitória sem gols); awarded; jogo repetido (o primeiro foi suspenso)
+1939-0307,1939,Fase única,,34,1939-12-22,,Boca Juniors,Ferro Carril Oeste,,,,,wo,,,,RSSSF,rsssf:arg39:461,,W.O.: vitória do Boca Juniors (a tabela conta a vitória sem gols); awarded
 1939-0308,1939,Desempate do 1º turno,,,1939-12-10,,Huracán,Independiente,2,1,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg39:243,,at San Lorenzo de Almagro
 1939-0309,1939,Desempate do 2º lugar,,,1941-11-09,,River Plate,Huracán,3,3,,,,,,,RSSSF,rsssf:arg39:464,,"aet, at Chacarita Juniors"
 1940-0001,1940,Fase única,,1,1940-04-07,,River Plate,Independiente,1,2,,,,,,,RSSSF,rsssf:arg40:16,,
@@ -15757,7 +15757,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1955-0199,1955,Fase única,,25,1955-11-13,,Rosario Central,Tigre,2,3,,,,,,,RSSSF,rsssf:arg55:293 ogol:10802112,,
 1955-0200,1955,Fase única,,25,1955-11-13,,San Lorenzo,Racing Club,0,1,,,,,,,RSSSF,rsssf:arg55:294 ogol:10802113,,
 1955-0201,1955,Fase única,,25,1955-11-13,,Vélez Sarsfield,Boca Juniors,1,2,,,,,,,RSSSF,rsssf:arg55:295 ogol:10802114,Mmm dd,
-1955-0202,1955,Fase única,,25,1955-11-13,,Estudiantes,River Plate,1,2,,,,,,,RSSSF,rsssf:arg55:297 ogol:10802108,,awarded; jogo repetido (o primeiro foi suspenso)
+1955-0202,1955,Fase única,,25,1955-11-13,,Estudiantes,River Plate,1,2,,,,,,,RSSSF,rsssf:arg55:297 ogol:10802108,,awarded
 1955-0203,1955,Fase única,,26,1955-11-20,,Boca Juniors,Chacarita Juniors,1,1,,,,,,,RSSSF,rsssf:arg55:300 ogol:10802115,,
 1955-0204,1955,Fase única,,26,1955-11-20,,Ferro Carril Oeste,Lanús,2,1,,,,,,,RSSSF,rsssf:arg55:301 ogol:10802116,,
 1955-0205,1955,Fase única,,26,1955-11-20,,Gimnasia La Plata,Estudiantes,1,1,,,,,,,RSSSF,rsssf:arg55:302 ogol:10802117,,
@@ -15774,7 +15774,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1955-0216,1955,Fase única,,27,1955-11-27,,Rosario Central,Gimnasia La Plata,3,1,,,,,,,RSSSF,rsssf:arg55:316 ogol:10802128,,
 1955-0217,1955,Fase única,,27,1955-11-27,,San Lorenzo,River Plate,,,,,abd,,,,RSSSF,rsssf:arg55:317 ogol:10802129,,abandonado ou suspenso com 0-1; não vale na tabela; abandoned at 0:1 in 45
 1955-0218,1955,Fase única,,27,1955-11-27,,Vélez Sarsfield,Tigre,3,2,,,,,,,RSSSF,rsssf:arg55:318 ogol:10802130,,
-1955-0219,1955,Fase única,,27,1955-12-07,,San Lorenzo,River Plate,0,1,,,,,,,RSSSF,rsssf:arg55:320,,awarded; jogo repetido (o primeiro foi suspenso)
+1955-0219,1955,Fase única,,27,1955-12-07,,San Lorenzo,River Plate,0,1,,,,,,,RSSSF,rsssf:arg55:320,,awarded
 1955-0220,1955,Fase única,,28,1955-12-04,,Ferro Carril Oeste,Platense,2,1,,,,,,,RSSSF,rsssf:arg55:323 ogol:10802131,,
 1955-0221,1955,Fase única,,28,1955-12-04,,Gimnasia La Plata,San Lorenzo,1,1,,,,,,,RSSSF,rsssf:arg55:324 ogol:10802132,,
 1955-0222,1955,Fase única,,28,1955-12-04,,Huracán,Estudiantes,1,2,,,,Estádio do San Lorenzo,,,RSSSF,rsssf:arg55:325 ogol:10802133,,at San Lorenzo de Almagro
@@ -19517,11 +19517,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-metropolitano-0223,1969 Metropolitano,Primeira fase,,3,1969-03-09,,Quilmes,Lanús,1,2,,,,,,,RSSSF,rsssf:arg69:434,,jogo interzonal
 1969-metropolitano-0224,1969 Metropolitano,Primeira fase,,4,1969-03-16,,Banfield,Los Andes,1,0,,,,,,,RSSSF,rsssf:arg69:437,,jogo interzonal
 1969-metropolitano-0225,1969 Metropolitano,Primeira fase,,5,1969-03-23,,Unión,Colón,,,,,abd,,,,RSSSF,rsssf:arg69:441,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 51'; jogo interzonal
-1969-metropolitano-0226,1969 Metropolitano,Primeira fase,,5,1969-04-02,,Unión,Colón,,,,,wo,,,,RSSSF,rsssf:arg69:443,,W.O.: vitória do Unión (a tabela conta a vitória sem gols); awarded wp-lp; jogo repetido (o primeiro foi suspenso); jogo interzonal
+1969-metropolitano-0226,1969 Metropolitano,Primeira fase,,5,1969-04-02,,Unión,Colón,,,,,wo,,,,RSSSF,rsssf:arg69:443,,W.O.: vitória do Unión (a tabela conta a vitória sem gols); awarded wp-lp; jogo interzonal
 1969-metropolitano-0227,1969 Metropolitano,Primeira fase,,6,1969-03-30,,Rosario Central,Newell's Old Boys,2,2,,,,,,,RSSSF,rsssf:arg69:446,,jogo interzonal
 1969-metropolitano-0228,1969 Metropolitano,Primeira fase,,7,1969-04-03,,Deportivo Morón,Vélez Sarsfield,0,1,,,,Estádio do Platense,,,RSSSF,rsssf:arg69:449,,at Platense (VL); jogo interzonal
 1969-metropolitano-0229,1969 Metropolitano,Primeira fase,,8,1969-04-06,,Gimnasia La Plata,Estudiantes,,,,,abd,,,,RSSSF,rsssf:arg69:453,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 52'; jogo interzonal
-1969-metropolitano-0230,1969 Metropolitano,Primeira fase,,8,1969-04-16,,Gimnasia La Plata,Estudiantes,2,0,,,,"Quilmes, remaining 38'",,,RSSSF,rsssf:arg69:455,,"at Quilmes, remaining 38'; jogo repetido (o primeiro foi suspenso); jogo interzonal"
+1969-metropolitano-0230,1969 Metropolitano,Primeira fase,,8,1969-04-16,,Gimnasia La Plata,Estudiantes,2,0,,,,Estádio do Quilmes,,,RSSSF,rsssf:arg69:455,,"at Quilmes, remaining 38'; jogo repetido (o primeiro foi suspenso); jogo interzonal"
 1969-metropolitano-0231,1969 Metropolitano,Primeira fase,,9,1969-04-13,,Racing Club,Independiente,2,2,,,,,,,RSSSF,rsssf:arg69:458,,jogo interzonal
 1969-metropolitano-0232,1969 Metropolitano,Primeira fase,,10,1969-04-20,,San Lorenzo,Huracán,1,2,,,,,,,RSSSF,rsssf:arg69:461,,jogo interzonal
 1969-metropolitano-0233,1969 Metropolitano,Primeira fase,,11,1969-04-27,,Argentinos Juniors,Atlanta,0,0,,,,Estádio do Platense,,,RSSSF,rsssf:arg69:464,,at Platense (VL); jogo interzonal
@@ -19959,7 +19959,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-nacional-0053,1970 Nacional,Primeira fase,,12,1970-11-08,,Racing Club,San Lorenzo,2,2,,,,,,,RSSSF,rsssf:arg70:645,,jogo interzonal
 1970-nacional-0054,1970 Nacional,Primeira fase,,12,1970-11-08,,San Martín de Tucumán,Chacarita Juniors,,,,,abd,,,,RSSSF,rsssf:arg70:646,,abandonado ou suspenso; não vale na tabela; abandonded at 0-1 in 86'; jogo interzonal
 1970-nacional-0055,1970 Nacional,Primeira fase,,12,1970-11-08,,Talleres,Gimnasia de Mendoza,1,2,,,,,,,RSSSF,rsssf:arg70:647,,jogo interzonal
-1970-nacional-0056,1970 Nacional,Primeira fase,,12,1970-11-19,,San Martín de Tucumán,Chacarita Juniors,,,,,wo,,,,RSSSF,rsssf:arg70:649,,W.O.: vitória do Chacarita Juniors (a tabela conta a vitória sem gols); awarded lp-wp; jogo repetido (o primeiro foi suspenso); jogo interzonal
+1970-nacional-0056,1970 Nacional,Primeira fase,,12,1970-11-19,,San Martín de Tucumán,Chacarita Juniors,,,,,wo,,,,RSSSF,rsssf:arg70:649,,W.O.: vitória do Chacarita Juniors (a tabela conta a vitória sem gols); awarded lp-wp; jogo interzonal
 1970-nacional-0057,1970 Nacional,Primeira fase,,13,1970-11-11,,Chacarita Juniors,Gimnasia La Plata,1,0,,,,,,,RSSSF,rsssf:arg70:651,,jogo interzonal
 1970-nacional-0058,1970 Nacional,Primeira fase,,13,1970-11-11,,Gimnasia de Mendoza,San Martín de Tucumán,2,0,,,,,,,RSSSF,rsssf:arg70:652,,jogo interzonal
 1970-nacional-0059,1970 Nacional,Primeira fase,,13,1970-11-11,,Newell's Old Boys,Racing Club,2,2,,,,,,,RSSSF,rsssf:arg70:653,,jogo interzonal
@@ -21064,7 +21064,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1972-nacional-0106,1972 Nacional,Primeira fase,B,5,1972-11-05,,Chacarita Juniors,Boca Juniors,1,2,,,,,,,RSSSF,rsssf:arg72:741,,
 1972-nacional-0107,1972 Nacional,Primeira fase,B,5,1972-11-05,,Ferro Carril Oeste,Racing Club,2,1,,,,,,,RSSSF,rsssf:arg72:742,,
 1972-nacional-0108,1972 Nacional,Primeira fase,B,5,1972-11-05,,Newell's Old Boys,Huracán,,,,,abd,,,,RSSSF,rsssf:arg72:743,,abandonado ou suspenso; não vale na tabela; abandoned at 1-2 in 87'
-1972-nacional-0109,1972 Nacional,Primeira fase,B,5,1972-11-16,,Newell's Old Boys,Huracán,,,,,wo,,,,RSSSF,rsssf:arg72:745,,W.O.: vitória do Huracán (a tabela conta a vitória sem gols); awarded lp-wp; jogo repetido (o primeiro foi suspenso)
+1972-nacional-0109,1972 Nacional,Primeira fase,B,5,1972-11-16,,Newell's Old Boys,Huracán,,,,,wo,,,,RSSSF,rsssf:arg72:745,,W.O.: vitória do Huracán (a tabela conta a vitória sem gols); awarded lp-wp
 1972-nacional-0110,1972 Nacional,Primeira fase,B,6,1972-11-08,,Argentinos Juniors,Banfield,0,1,,,,,,,RSSSF,rsssf:arg72:749,,
 1972-nacional-0111,1972 Nacional,Primeira fase,B,6,1972-11-08,,Boca Juniors,Newell's Old Boys,3,0,,,,,,,RSSSF,rsssf:arg72:750,,
 1972-nacional-0112,1972 Nacional,Primeira fase,B,6,1972-11-08,,Colón,Chacarita Juniors,1,1,,,,,,,RSSSF,rsssf:arg72:751,,
@@ -21801,7 +21801,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1974-metropolitano-0167,1974 Metropolitano,Fase final,,21,1974-05-29,,Huracán,Rosario Central,1,0,,,,Estádio do Boca Juniors,,,RSSSF,rsssf:arg74:346,,at Boca Juniors
 1974-metropolitano-0168,1974 Metropolitano,Fase final,,22,1974-06-02,,Boca Juniors,Huracán,3,1,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg74:350,,at Vélez Sarsfield
 1974-metropolitano-0169,1974 Metropolitano,Fase final,,22,1974-06-02,,Rosario Central,Newell's Old Boys,,,,,abd,,,,RSSSF,rsssf:arg74:351,"Arias 45 pen, Aimar 68 ; Capurro 70, Zanabria 80",abandonado ou suspenso; não vale na tabela; abandoned at 2-2 in 88'
-1974-metropolitano-0170,1974 Metropolitano,Fase final,,22,1974-06-14,,Rosario Central,Newell's Old Boys,2,2,,,awd,,,,RSSSF,rsssf:arg74:354,,decidido fora de campo; awarded 2-2; jogo repetido (o primeiro foi suspenso)
+1974-metropolitano-0170,1974 Metropolitano,Fase final,,22,1974-06-14,,Rosario Central,Newell's Old Boys,2,2,,,awd,,,,RSSSF,rsssf:arg74:354,,decidido fora de campo; awarded 2-2
 1974-nacional-0001,1974 Nacional,Primeira fase,A,1,1974-07-21,,Boca Juniors,Banfield,4,0,,,,,,,RSSSF,rsssf:arg74:491,,
 1974-nacional-0002,1974 Nacional,Primeira fase,A,1,1974-07-21,,Central Norte,All Boys,1,0,,,,Estádio do Gimnasia y Tiro,,,RSSSF,rsssf:arg74:492,,at Gimnasia y Tiro
 1974-nacional-0003,1974 Nacional,Primeira fase,A,1,1974-07-21,,Estudiantes,Belgrano,2,1,,,,,,,RSSSF,rsssf:arg74:493,,
@@ -21855,7 +21855,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1974-nacional-0051,1974 Nacional,Primeira fase,A,13,1974-10-20,,Estudiantes,Rosario Central,1,1,,,,,,,RSSSF,rsssf:arg74:566,,
 1974-nacional-0052,1974 Nacional,Primeira fase,A,13,1974-10-20,,Puerto Comercial,All Boys,4,3,,,,Estádio do Olimpo,,,RSSSF,rsssf:arg74:567,,at Olimpo
 1974-nacional-0053,1974 Nacional,Primeira fase,A,14,1974-10-27,,All Boys,Belgrano,0,2,,,,,,,RSSSF,rsssf:arg74:571,,
-1974-nacional-0054,1974 Nacional,Primeira fase,A,14,1974-10-27,,Central Norte,Boca Juniors,,,,,abd,Estádio do Gimnasia y Tiro,,,RSSSF,rsssf:arg74:572,,"abandonado ou suspenso; não vale na tabela; at Gimnasia y Tiro,"
+1974-nacional-0054,1974 Nacional,Primeira fase,A,14,1974-10-27,,Central Norte,Boca Juniors,,,,,abd,Estádio do Gimnasia y Tiro,,,RSSSF,rsssf:arg74:572,,"abandonado ou suspenso; não vale na tabela; at Gimnasia y Tiro, abandoned at 0-3 in 84'"
 1974-nacional-0055,1974 Nacional,Primeira fase,A,14,1974-10-27,,Rosario Central,Puerto Comercial,7,0,,,,,,,RSSSF,rsssf:arg74:574,,
 1974-nacional-0056,1974 Nacional,Primeira fase,A,14,1974-10-27,,Sportivo Desamparados,Estudiantes,2,2,,,,,,,RSSSF,rsssf:arg74:575,,
 1974-nacional-0057,1974 Nacional,Primeira fase,A,14,1974-11-07,,Central Norte,Boca Juniors,0,3,,,,,,,RSSSF,rsssf:arg74:577,,awarded
@@ -21995,7 +21995,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1974-nacional-0191,1974 Nacional,Primeira fase,C,12,1974-10-06,,Deportivo Mandiyú,Aldosivi,1,1,,,,Lipton,,,RSSSF,rsssf:arg74:796,,at Lipton
 1974-nacional-0192,1974 Nacional,Primeira fase,C,12,1974-10-06,,Ferro Carril Oeste,Chacarita Juniors,6,1,,,,,,,RSSSF,rsssf:arg74:797,,
 1974-nacional-0193,1974 Nacional,Primeira fase,C,12,1974-10-06,,San Lorenzo,Godoy Cruz,3,1,,,,,,,RSSSF,rsssf:arg74:798,,
-1974-nacional-0194,1974 Nacional,Primeira fase,C,13,1974-10-20,,Aldosivi,Ferro Carril Oeste,,,,,abd,"General San Martín,",,,RSSSF,rsssf:arg74:802,,"abandonado ou suspenso; não vale na tabela; at General San Martín,"
+1974-nacional-0194,1974 Nacional,Primeira fase,C,13,1974-10-20,,Aldosivi,Ferro Carril Oeste,,,,,abd,General San Martín,,,RSSSF,rsssf:arg74:802,,"abandonado ou suspenso; não vale na tabela; at General San Martín, abandoned at 0-2 in 74'"
 1974-nacional-0195,1974 Nacional,Primeira fase,C,13,1974-10-20,,Godoy Cruz,Atlético Regina,2,2,,,,,,,RSSSF,rsssf:arg74:804,,
 1974-nacional-0196,1974 Nacional,Primeira fase,C,13,1974-10-20,,Racing Club,San Lorenzo,1,1,,,,,,,RSSSF,rsssf:arg74:805,,
 1974-nacional-0197,1974 Nacional,Primeira fase,C,13,1974-10-20,,San Martín de Tucumán,Deportivo Mandiyú,3,1,,,,Estádio do Central Córdoba de Santiago del Estero,,,RSSSF,rsssf:arg74:806,,at Central Córdoba (SdE)
@@ -23302,7 +23302,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1976-nacional-0126,1976 Nacional,Primeira fase,,11,1976-11-14,,Independiente,Racing Club,1,1,,,,,,,RSSSF,rsssf:arg76:1599,,jogo interzonal
 1976-nacional-0127,1976 Nacional,Primeira fase,,11,1976-11-14,,Atlético Tucumán,San Martín de Tucumán,,,,,abd,,,,RSSSF,rsssf:arg76:1601,Zavagno,abandonado ou suspenso; não vale na tabela; abandoned at 1-0 in 37; jogo interzonal
 1976-nacional-0128,1976 Nacional,Primeira fase,,11,1976-11-14,,Quilmes,San Telmo,2,0,,,,,,,RSSSF,rsssf:arg76:1603,,jogo interzonal
-1976-nacional-0129,1976 Nacional,Primeira fase,,11,1976-11-25,,Atlético Tucumán,San Martín de Tucumán,1,0,,,,,,,RSSSF,rsssf:arg76:1606,,awarded; jogo repetido (o primeiro foi suspenso); jogo interzonal
+1976-nacional-0129,1976 Nacional,Primeira fase,,11,1976-11-25,,Atlético Tucumán,San Martín de Tucumán,1,0,,,,,,,RSSSF,rsssf:arg76:1606,,awarded; jogo interzonal
 1976-nacional-0130,1976 Nacional,Primeira fase,C,1,1976-09-12,,San Martín de Mendoza,Huracán,2,2,,,,,,,RSSSF,rsssf:arg76:1630,,
 1976-nacional-0131,1976 Nacional,Primeira fase,C,1,1976-09-12,,Rosario Central,Unión,2,1,,,,,,,RSSSF,rsssf:arg76:1632,,
 1976-nacional-0132,1976 Nacional,Primeira fase,C,1,1976-09-12,,Vélez Sarsfield,All Boys,1,0,,,,,,,RSSSF,rsssf:arg76:1634,,
@@ -32913,7 +32913,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-clausura-0058,1997/98 Clausura,Fase única,,6,1998-03-15,,Newell's Old Boys,Vélez Sarsfield,0,1,,,,,,,RSSSF,rsssf:arg98:485 ogol:727583,,
 1997-98-clausura-0059,1997/98 Clausura,Fase única,,6,1998-03-15,,Boca Juniors,Estudiantes,0,0,,,,,,,RSSSF,rsssf:arg98:486 ogol:727584,,
 1997-98-clausura-0060,1997/98 Clausura,Fase única,,6,1998-03-16,,Deportivo Español,Rosario Central,1,1,,,,,,,RSSSF,rsssf:arg98:488 ogol:727581,,
-1997-98-clausura-0061,1997/98 Clausura,Fase única,,7,1998-03-20,,Argentinos Juniors,Vélez Sarsfield,0,0,,,,,,,RSSSF,rsssf:arg98:492 ogol:727585,,{at Ferro Carril Oeste]
+1997-98-clausura-0061,1997/98 Clausura,Fase única,,7,1998-03-20,,Argentinos Juniors,Vélez Sarsfield,0,0,,,,Estádio do Ferro Carril Oeste,,,RSSSF,rsssf:arg98:492 ogol:727585,,at Ferro Carril Oeste
 1997-98-clausura-0062,1997/98 Clausura,Fase única,,7,1998-03-21,,Rosario Central,Huracán,2,1,,,,,,,RSSSF,rsssf:arg98:494 ogol:727586,,
 1997-98-clausura-0063,1997/98 Clausura,Fase única,,7,1998-03-22,,San Lorenzo,Newell's Old Boys,2,2,,,,,,,RSSSF,rsssf:arg98:496 ogol:727587,,
 1997-98-clausura-0064,1997/98 Clausura,Fase única,,7,1998-03-22,,Estudiantes,Platense,2,0,,,,,,,RSSSF,rsssf:arg98:497 ogol:727588,,
@@ -33041,7 +33041,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1997-98-clausura-0186,1997/98 Clausura,Fase única,,19,1998-06-07,,Lanús,Colón,5,2,,,,,,,RSSSF,rsssf:arg98:684 ogol:727706,,
 1997-98-clausura-0187,1997/98 Clausura,Fase única,,19,1998-06-07,,Racing Club,Newell's Old Boys,1,1,,,,,,,RSSSF,rsssf:arg98:685 ogol:727707,,
 1997-98-clausura-0188,1997/98 Clausura,Fase única,,19,1998-06-07,,Gimnasia y Tiro,Platense,2,1,,,,,,,RSSSF,rsssf:arg98:686 ogol:727708,,
-1997-98-clausura-0189,1997/98 Clausura,Fase única,,19,1998-06-07,,Huracán,San Lorenzo,2,1,,,,,,,RSSSF,rsssf:arg98:687 ogol:727709,,{at Vélez Sarsfield]
+1997-98-clausura-0189,1997/98 Clausura,Fase única,,19,1998-06-07,,Huracán,San Lorenzo,2,1,,,,Estádio do Vélez Sarsfield,,,RSSSF,rsssf:arg98:687 ogol:727709,,at Vélez Sarsfield
 1997-98-clausura-0190,1997/98 Clausura,Fase única,,19,1998-06-08,,Deportivo Español,Estudiantes,0,1,,,,,,,RSSSF,rsssf:arg98:689 ogol:727714,,
 1998-99-apertura-0001,1998/99 Apertura,Fase única,,1,1998-08-07,,San Lorenzo,Platense,2,2,,,,,,,RSSSF,rsssf:arg99:39 ogol:727125,,
 1998-99-apertura-0002,1998/99 Apertura,Fase única,,1,1998-08-08,,Talleres,Racing Club,2,4,,,,Estadio Córdoba,,,RSSSF,rsssf:arg99:41 ogol:727126,,at Estadio Córdoba
@@ -36063,7 +36063,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-clausura-0156,2005/06 Clausura,Fase única,,16,2006-04-23,18:30,River Plate,Argentinos Juniors,2,2,,,,Antonio Vespucio Liberti,Ipira,,RSSSF,rsssf:arg06:976 ogol:216245 espn:194092,,
 2005-06-clausura-0157,2005/06 Clausura,Fase única,,16,2006-04-23,15:30,Tiro Federal,Gimnasia La Plata,0,2,,,,Newell´s Old Boys,Rosario,,RSSSF,rsssf:arg06:978 ogol:216246 espn:194093,,
 2005-06-clausura-0158,2005/06 Clausura,Fase única,,16,2006-04-23,14:00,Quilmes,Racing Club,0,3,,,,Dr. José Luis Meiszner,Quilmes,,RSSSF,rsssf:arg06:980 ogol:216247 espn:194094,,
-2005-06-clausura-0159,2005/06 Clausura,Fase única,,16,2006-04-23,16:10,Vélez Sarsfield,Boca Juniors,0,3,,,awd,José Amalfitani,Ipira,,RSSSF,rsssf:arg06:982 ogol:216250 espn:194097,"Sebastián Ereros, Mauro Zárate; Martín Palermo,         at 2-3 in 87'",decidido fora de campo; awarded 0-3; abandoned
+2005-06-clausura-0159,2005/06 Clausura,Fase única,,16,2006-04-23,16:10,Vélez Sarsfield,Boca Juniors,0,3,,,awd,José Amalfitani,Ipira,,RSSSF,rsssf:arg06:982 ogol:216250 espn:194097,"Sebastián Ereros, Mauro Zárate; Martín Palermo, Matías Silvestre, Daniel Bilos",decidido fora de campo; awarded 0-3; abandoned at 2-3 in 87'
 2005-06-clausura-0160,2005/06 Clausura,Fase única,,16,2006-04-23,16:00,Arsenal de Sarandí,Rosario Central,1,1,,,,Julio H. Grondona,Sarandí,,RSSSF,rsssf:arg06:985 ogol:216251 espn:194098,,
 2005-06-clausura-0161,2005/06 Clausura,Fase única,,16,2006-04-23,15:30,Banfield,Instituto,2,0,,,,Florencio Sola,Banfield,,RSSSF,rsssf:arg06:987 ogol:216253 espn:194100,,
 2005-06-clausura-0162,2005/06 Clausura,Fase única,,17,2006-04-28,21:10,San Lorenzo,Banfield,1,0,,,,Pedro Bidegain,Ipira,,RSSSF,rsssf:arg06:992 ogol:216262 espn:194109,,
@@ -36094,7 +36094,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2005-06-clausura-0187,2005/06 Clausura,Fase única,,19,2006-05-14,15:30,Rosario Central,Independiente,2,0,,,,Gigante de Arroyito,Rosario,,RSSSF,rsssf:arg06:1056 ogol:216277 espn:194124,,
 2005-06-clausura-0188,2005/06 Clausura,Fase única,,19,2006-05-14,16:14,Boca Juniors,Olimpo,2,0,,,,Alberto J. Armando,Ipira,,RSSSF,rsssf:arg06:1058 ogol:216278 espn:194125,,
 2005-06-clausura-0189,2005/06 Clausura,Fase única,,19,2006-05-14,15:45,Gimnasia de Jujuy,Tiro Federal,2,1,,,,23 de Agosto,Jujuy,,RSSSF,rsssf:arg06:1060 espn:194126,,
-2005-06-clausura-0190,2005/06 Clausura,Fase única,,19,2006-05-14,19:00,Quilmes,River Plate,0,3,,,awd,Dr. José Luis Meiszner,Quilmes,,RSSSF,rsssf:arg06:1062 ogol:216280 espn:194127,"Silvio Carrario; Marcelo Gallardo (2), Danilo Ge]       at 1-3 in 67'",decidido fora de campo; awarded 0-3; abandoned
+2005-06-clausura-0190,2005/06 Clausura,Fase única,,19,2006-05-14,19:00,Quilmes,River Plate,0,3,,,awd,Dr. José Luis Meiszner,Quilmes,,RSSSF,rsssf:arg06:1062 ogol:216280 espn:194127,"Silvio Carrario; Marcelo Gallardo (2), Danilo Ge",decidido fora de campo; awarded 0-3; abandoned at 1-3 in 67'
 2005-06-clausura-0191,2005/06 Clausura,Fase única,,19,2006-05-14,15:30,Argentinos Juniors,Colón,1,0,,,,Diego Armando Maradona,Ipira,,RSSSF,rsssf:arg06:1064 ogol:216283 espn:194130,,
 2006-07-apertura-0001,2006/07 Apertura,Fase única,,1,2006-08-04,21:20,Racing Club,Nueva Chicago,2,0,,,,Presidente Perón,Avellaneda,45000,RSSSF,rsssf:arg07:39 ogol:227150 espn:204263,,
 2006-07-apertura-0002,2006/07 Apertura,Fase única,,1,2006-08-05,18:20,Arsenal de Sarandí,Gimnasia La Plata,3,1,,,,Julio H. Grondona,Sarandí,8000,RSSSF,rsssf:arg07:42 ogol:227142 espn:204264,,
@@ -36303,7 +36303,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-07-clausura-0011,2006/07 Clausura,Fase única,,2,2007-02-16,18:00,Lanús,Banfield,2,1,,,,Ciudad de Lanús,Lanús,17000,RSSSF,rsssf:arg07:608 ogol:244663 espn:214091,,
 2006-07-clausura-0012,2006/07 Clausura,Fase única,,2,2007-02-16,21:10,Belgrano,Independiente,0,0,,,,Olímpico de Córdoba,Córdoba,25000,RSSSF,rsssf:arg07:609 ogol:244659 espn:214093,,
 2006-07-clausura-0013,2006/07 Clausura,Fase única,,2,2007-02-17,20:00,Arsenal de Sarandí,Godoy Cruz,2,1,,,,Julio H. Grondona,Sarandí,2000,RSSSF,rsssf:arg07:611 ogol:244658 espn:214087,,
-2006-07-clausura-0014,2006/07 Clausura,Fase única,,2,2007-02-17,17:00,Newell's Old Boys,River Plate,0,2,,,awd,Newell´s Old Boys,Rosario,40000,RSSSF,rsssf:arg07:612 ogol:244664 espn:214090,,decidido fora de campo; awarded 0-2; abandoned
+2006-07-clausura-0014,2006/07 Clausura,Fase única,,2,2007-02-17,17:00,Newell's Old Boys,River Plate,0,2,,,awd,Newell´s Old Boys,Rosario,40000,RSSSF,rsssf:arg07:612 ogol:244664 espn:214090,,decidido fora de campo; awarded 0-2; abandoned at 1-2 in 88'
 2006-07-clausura-0015,2006/07 Clausura,Fase única,,2,2007-02-17,,Colón,San Lorenzo,1,1,,,,Brigadier General Estanislao López,Santa Fé,25000,RSSSF,rsssf:arg07:613 ogol:244661 espn:214094,,
 2006-07-clausura-0016,2006/07 Clausura,Fase única,,2,2007-02-17,21:10,Gimnasia de Jujuy,Estudiantes,0,0,,,,23 de Agosto,Jujuy,9000,RSSSF,rsssf:arg07:614 espn:214095,,
 2006-07-clausura-0017,2006/07 Clausura,Fase única,,2,2007-02-18,17:00,Argentinos Juniors,Nueva Chicago,3,0,,,,Diego Armando Maradona,Ipira,13000,RSSSF,rsssf:arg07:616 ogol:244657 espn:214088,,
@@ -36710,7 +36710,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2007-08-clausura-0035,2007/08 Clausura,Fase única,,4,2008-03-01,19:20,Independiente,Argentinos Juniors,2,0,,,,Presidente Perón,Avellaneda,18000,RSSSF,rsssf:arg08:690 ogol:313172 espn:235467,,at Racing
 2007-08-clausura-0036,2007/08 Clausura,Fase única,,4,2008-03-01,21:30,San Lorenzo,Estudiantes,3,1,,,,Nuevo Gasómetro,Buenos Aires,20000,RSSSF,rsssf:arg08:692 ogol:313164 espn:235459,,
 2007-08-clausura-0037,2007/08 Clausura,Fase única,,4,2008-03-01,19:20,Gimnasia de Jujuy,Vélez Sarsfield,0,0,,,,23 de Agosto,Jujuy,9000,RSSSF,rsssf:arg08:694 espn:235461,,
-2007-08-clausura-0038,2007/08 Clausura,Fase única,,4,2008-03-02,,River Plate,San Martín de San Juan,,,,,abd,,,,RSSSF,rsssf:arg08:696,"Sebastián Abreu 17, Diego Buonanotte 27,          in 82' due to rain",abandonado ou suspenso; não vale na tabela; abandoned at 3-2
+2007-08-clausura-0038,2007/08 Clausura,Fase única,,4,2008-03-02,,River Plate,San Martín de San Juan,,,,,abd,,,,RSSSF,rsssf:arg08:696,"Sebastián Abreu 17, Diego Buonanotte 27, Cristian Nasuti 57; Sebastián Brusco 26, Martín Bravo 62",abandonado ou suspenso; não vale na tabela; abandoned at 3-2 in 82' due to rain
 2007-08-clausura-0039,2007/08 Clausura,Fase única,,4,2008-03-02,19:30,Gimnasia La Plata,Boca Juniors,0,1,,,,Ciudad de La Plata,La Plata,30000,RSSSF,rsssf:arg08:699 ogol:313173 espn:235468,,
 2007-08-clausura-0040,2007/08 Clausura,Fase única,,4,2008-03-02,17:10,Newell's Old Boys,Racing Club,1,0,,,,Marcelo Bielsa,Rosario,27000,RSSSF,rsssf:arg08:701 ogol:313165 espn:235460,,
 2007-08-clausura-0041,2007/08 Clausura,Fase única,,4,2008-03-19,17:00,River Plate,San Martín de San Juan,3,2,,,,Antonio Vespucio Liberti,Ciudad Autónoma de Buenos Aires,35000,RSSSF,rsssf:arg08:704 ogol:313168 espn:235463,,remaining 8'; jogo repetido (o primeiro foi suspenso)
@@ -37033,7 +37033,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-09-apertura-0167,2008/09 Apertura,Fase única,,17,2008-11-30,18:40,Boca Juniors,Racing Club,2,1,,,,Alberto J. Armando,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg09:474 ogol:468236 espn:246097,,
 2008-09-apertura-0168,2008/09 Apertura,Fase única,,17,2008-11-30,18:40,Newell's Old Boys,Vélez Sarsfield,1,0,,,,Marcelo Bielsa,Rosario,,RSSSF,rsssf:arg09:476 ogol:468238 espn:246099,,
 2008-09-apertura-0169,2008/09 Apertura,Fase única,,17,2008-11-30,16:20,Argentinos Juniors,Rosario Central,0,0,,,,Diego Armando Maradona,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg09:478 ogol:468242 espn:246103,,
-2008-09-apertura-0170,2008/09 Apertura,Fase única,,17,2008-12-02,16:10,Huracán,San Lorenzo,1,4,,,,Alberto J. Armando,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg09:480 espn:246101,,"at Boca Juniors, remaining 74']; jogo repetido (o primeiro foi suspenso)"
+2008-09-apertura-0170,2008/09 Apertura,Fase única,,17,2008-12-02,16:10,Huracán,San Lorenzo,1,4,,,,Alberto J. Armando,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg09:480 espn:246101,,"at Boca Juniors, remaining 74'; jogo repetido (o primeiro foi suspenso)"
 2008-09-apertura-0171,2008/09 Apertura,Fase única,,17,2008-12-10,20:30,Godoy Cruz,Estudiantes,2,1,,,,Mundialista Mendoza,Mendoza,,RSSSF,rsssf:arg09:484 ogol:468234 espn:246095,,
 2008-09-apertura-0172,2008/09 Apertura,Fase única,,18,2008-12-05,20:15,Banfield,Argentinos Juniors,2,2,,,,Florencio Sola,Banfield,,RSSSF,rsssf:arg09:489 ogol:468249 espn:246110,,
 2008-09-apertura-0173,2008/09 Apertura,Fase única,,18,2008-12-05,18:00,Vélez Sarsfield,Lanús,0,2,,,,José Amalfitani,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg09:492 ogol:468252 espn:246113,,
@@ -37452,8 +37452,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2009-10-clausura-0011,2009/10 Clausura,Fase única,,2,2010-02-02,20:15,Colón,Racing Club,2,1,,,,Brigadier Gral. Estanislao López,Santa Fé,,RSSSF,rsssf:arg2010:409 ogol:1145188 espn:286505,,
 2009-10-clausura-0012,2009/10 Clausura,Fase única,,2,2010-02-02,16:00,Rosario Central,Tigre,0,1,,,,Gigante de Arroyito,Rosario,,RSSSF,rsssf:arg2010:410 ogol:1145191 espn:286506,,
 2009-10-clausura-0013,2009/10 Clausura,Fase única,,2,2010-02-02,18:10,Arsenal de Sarandí,Vélez Sarsfield,0,3,,,,Julio H. Grondona,Sarandí,,RSSSF,rsssf:arg2010:411 ogol:1145184 espn:286514,,
-2009-10-clausura-0014,2009/10 Clausura,Fase única,,2,2010-02-03,,Banfield,Argentinos Juniors,,,,,abd,,,,RSSSF,rsssf:arg2010:413,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0
-2009-10-clausura-0015,2009/10 Clausura,Fase única,,2,2010-02-03,20:15,Boca Juniors,Lanús,3,1,,,,Alberto J. Armando,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2010:414 ogol:1145186 espn:286509,,in 7' due to rain]
+2009-10-clausura-0014,2009/10 Clausura,Fase única,,2,2010-02-03,,Banfield,Argentinos Juniors,,,,,abd,,,,RSSSF,rsssf:arg2010:413,,abandonado ou suspenso; não vale na tabela; abandoned at 0-0 in 7' due to rain
+2009-10-clausura-0015,2009/10 Clausura,Fase única,,2,2010-02-03,20:15,Boca Juniors,Lanús,3,1,,,,Alberto J. Armando,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2010:414 ogol:1145186 espn:286509,,
 2009-10-clausura-0016,2009/10 Clausura,Fase única,,2,2010-02-03,18:10,Huracán,Newell's Old Boys,2,1,,,,Tomás A. Ducó,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2010:415 ogol:1170545 espn:286510,,
 2009-10-clausura-0017,2009/10 Clausura,Fase única,,2,2010-02-03,16:00,Gimnasia La Plata,Estudiantes,3,1,,,,Juan Carmelo Zerillo (El Bosque),La Plata,,RSSSF,rsssf:arg2010:416 ogol:1145189 espn:286513,,
 2009-10-clausura-0018,2009/10 Clausura,Fase única,,2,2010-02-04,16:00,Chacarita Juniors,River Plate,2,3,,,,Diego Armando Maradona,Ciudad Autónoma de Buenos Aires,,RSSSF,rsssf:arg2010:418 ogol:1145187 espn:286507,,at Racing Club
@@ -39200,7 +39200,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0039,2014,Fase única,,4,2014-08-28,19:15,Vélez Sarsfield,Lanús,1,0,,,,José Amalfitani,Buenos Aires,,RSSSF,rsssf:arg2015:128 ogol:3584860 espn:399480,,José Amalfitani
 2014-0040,2014,Fase única,,4,2014-08-28,21:30,Quilmes,San Lorenzo,0,3,,,,Estadio Centenario Ciudad de Quilmes,"Quilmes, Buenos Aires",,RSSSF,rsssf:arg2015:129 ogol:3584864 espn:399482,,Centenario Dr. José Luis Meiszner
 2014-0041,2014,Fase única,,5,2014-08-30,15:00,Gimnasia La Plata,Godoy Cruz,2,0,,,,Juan Carmelo Zerillo (El Bosque),La Plata,,RSSSF,rsssf:arg2015:133 ogol:3584869 espn:399467,,Juan Carmelo Zerillo
-2014-0042,2014,Fase única,,5,2014-08-30,20:30,Newell's Old Boys,Estudiantes,1,0,,,,Marcelo Bielsa,Rosario,,RSSSF,rsssf:arg2015:134 ogol:3584866 espn:399466,,{Marcelo A. Bielsa]
+2014-0042,2014,Fase única,,5,2014-08-30,20:30,Newell's Old Boys,Estudiantes,1,0,,,,Marcelo Bielsa,Rosario,,RSSSF,rsssf:arg2015:134 ogol:3584866 espn:399466,,Marcelo A. Bielsa
 2014-0043,2014,Fase única,,5,2014-08-30,17:15,Defensa y Justicia,Rosario Central,1,3,,,,Norberto Tomaghello,Buenos Aires,,RSSSF,rsssf:arg2015:135 ogol:3584868 espn:399472,,Libertador General Don José de San Martín
 2014-0044,2014,Fase única,,5,2014-08-31,21:30,San Lorenzo,River Plate,1,3,,,,Nuevo Gasómetro,Buenos Aires,,RSSSF,rsssf:arg2015:137 ogol:3584870 espn:399471,,Pedro Bidegain
 2014-0045,2014,Fase única,,5,2014-08-31,15:15,Belgrano,Atlético Rafaela,3,0,,,,Mario Alberto Kempes,Córdoba,,RSSSF,rsssf:arg2015:138 ogol:3584867 espn:399464,,Mario Alberto Kempes

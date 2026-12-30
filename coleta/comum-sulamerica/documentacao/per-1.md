@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 17370 (17323 com placar); **gols:** 47559; **gols com autor:** 23589 (50%); **cartões:** 21067.
 - **Clubes:** 166; **artilheiros:** 97 edições com artilheiro (101 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2579 linhas.
-- **No banco:** sim; **último commit do pacote:** 95cd0159e.
+- **No banco:** sim; **último commit do pacote:** d7c683376.
 - **Observação da competição:** 1ª divisão peruana de 1912 a 2025, um campeão por ano (sem campeonato em 1922-1925 e 1936). 1912-1921: Liga Peruana de Football, só com campeão e vice. Sem jogos em 1970-1974, 1976, 1977 e 1979 (só a tabela final); jogos incompletos em 1926, 1982, 1984, 1986, 1988-1991 e 2003.
 
 ## 2. Edições, fontes e regras
@@ -43,7 +43,7 @@ Fontes dos jogos por edição:
 
 **Clubes:** nome pelo qual o clube é conhecido no Brasil (Universitario, Melgar, César Vallejo, Binacional, UTC, CNI, ADT). Homônimos de outros países levam a cidade: Libertad de Trujillo, Internazionale de San Borja. O mesmo clube com outro nome fica com o atual: Federación Universitaria (até 1930) = Universitario; Sport Alianza = Alianza Lima; Sucre FBC = Mariscal Sucre; Inti Gas = Ayacucho; Total Clean = Total Chalaco; Real Garcilaso = Cusco FC; Colegio San Agustín = Deportivo San Agustín; Grau-Estudiantes (2004) = Estudiantes de Medicina. Aurich-Cañaña (fusão de 1994 a 1996) é clube à parte do Juan Aurich.
 
-**Regras:** o placar é o da fonte de base (RSSSF ou Wikipédia). Jogo decidido no tribunal leva o placar dado (`awd`), com o de campo na observação. Autores dos gols só entram quando a soma bate com o placar (senão ficam em `gols_texto`). Com a ESPN, os gols levam o minuto. Pontos: 2 por vitória até 1994 e 3 a partir de 1995; de 1931 a 1942 a vitória valia 3, o empate 2 e a derrota 1 (o `ajuste_pontos` desses anos parte dessa conta; de 1931 a 1934 a tabela soma ainda os pontos de bônus da liga de reservas).
+**Regras:** o placar é o da fonte de base (RSSSF ou Wikipédia). Jogo decidido no tribunal leva o placar dado (`awd`), com o de campo na observação. Autores dos gols só entram quando a soma bate com o placar (senão ficam em `gols_texto`). Com a ESPN, os gols levam o minuto. Pontos: 2 por vitória até 1994 e 3 a partir de 1995; de 1931 a 1942 a vitória valia 3, o empate 2 e a derrota 1 (o `ajuste_pontos` desses anos parte dessa conta; de 1931 a 1934 a tabela soma ainda os pontos de bônus da liga de reservas, um quarto dos pontos do time de reservas: pela D-267, a ordem de 1931 a 1934 é a da tabela oficial, com o bônus, e o bônus, fracionário, vai na observação de cada clube, fora de `pontos` e `ajuste_pontos`, que são inteiros).
 
 ## 3. Conferência
 
@@ -438,6 +438,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
+- 1931: Universitario -1
+- 1931: Ciclista Lima -1
+- 1934: Circolo Sportivo Italiano -5
 - 1970: Sporting Cristal +26
 - 1970: Universitario +24
 - 1970: Defensor Arica +26
@@ -669,10 +672,12 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **1991:** Defensor Lima 2-1 CNI (Quartas de final do Regional II, rsssf:peru91:197) confronto de ida e volta numa linha só ("A - B 3-0 / 2-3"); mando da volta presumido
 - **1999:** Juan Aurich 2-0 Alianza Atlético (Apertura, wikipedia:Campeonato_Descentralizado_1999) jogo que falta na rodada 22 da RSSSF; placar da Wikipédia em espanhol, o único com que a tabela do Apertura da RSSSF fecha; data não publicada (a rodada foi de 16 a 20/06/1999)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 17)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 21)
 
 - **1932:** placar da RSSSF x Wikipédia em espanhol (PE-017): Ciclista Lima 2-2 Sporting Tabaco (es 0-0): fica a RSSSF, com a qual a tabela publicada fecha
+- **1932:** D-267 (30/12/2026): a tabela oficial (peru32) soma o bônus da liga de reservas; a ordem com o bônus é a mesma da tabela sem ele (Ciclista Lima 16,50, Sportivo Unión e Sport Progreso 15,25): nada muda; o bônus vai na observação de cada clube
 - **1933:** placar da RSSSF x Wikipédia em espanhol (PE-017): Sportivo Unión 1-6 Tarapacá (es 1-3): fica a RSSSF, com a qual a tabela publicada fecha para os dois clubes
+- **1933:** RC5-476 e D-267 (Guilherme, 30/12/2026): a ordem é a da tabela oficial (peru33, com o bônus da liga de reservas; D-74): 3º Ciclista Lima (17 + 5,50 = 22,50), 4º Mariscal Sucre (19 + 3,25), 5º Sport Boys (19 + 3). Os números continuam os dos jogos (a página dá 9 J ao Sport Progreso e ao Circolo, 8 no pacote); o bônus vai na observação de cada clube
 - **1941:** placar da RSSSF x Wikipédia em espanhol (PE-017): Telmo Carbajo 0-0 Chalaco (es 1-1): fica a RSSSF, com a qual a tabela publicada fecha
 - **1975:** placar da RSSSF x Wikipédia em espanhol (PE-017): Melgar 1-1 Alianza Lima (07/12/1975): não há divergência de placar. A matriz da primeira fase da Wikipédia em espanhol também dá 1-1 (match_MEL_ALI=1—1); o 0-1 que a revisão comparou é o jogo da Liguilla Final, que a es escreve como Melgar 0-1 Alianza Lima e a RSSSF como Alianza Lima 1-0 Melgar (15/02/1976): mesmo resultado, só o mando muda. A linha do Alianza Lima na tabela publicada (34 19-12-3 62-25) fecha com o 1-1 (conferido 23/12/2026)
 - **1981:** placar da RSSSF x Wikipédia em espanhol (PE-017): Torino 0-2 Melgar (es 1-2): fica a RSSSF, com a qual as tabelas publicadas fecham
@@ -686,6 +691,8 @@ Registradas em `coleta/per-1/explicacoes.py`; cada uma também aparece no relat�
 - **1977:** artilheiros pela lista da RSSSF (perutops), igual à Wikipédia em inglês; a es diverge em alguns anos (1934, 1977, 1980, 1981, 1986-1988): fica a RSSSF até uma 3ª fonte (PE-016)
 - **1929:** a página da Wikipédia traz os jogos duas vezes (lista das rodadas 1-9 e tabela de confrontos); em três confrontos os placares das duas não batem (Universitario x Ciclista Lima, Universitario x Unión Buenos Aires, Hidroaviación x Ciclista Lima) e os dois jogos ficam; falta um jogo do Atlético Chalaco
 - **1931:** a tabela publicada soma pontos de bônus da liga de reservas (um quarto dos pontos dela); a conferência usa só J V E D GP GC
+- **1931:** RC5-476 e D-267 (Guilherme, 30/12/2026): a ordem é a da tabela oficial (peru31, "PT + bonus = PTS"; D-74): 3º Alianza Frigorífico (25 + 6,75 = 31,75), 4º Universitario (21 + 7,50), 5º Atlético Chalaco (25 + 3); abaixo, 7º Unión Buenos Aires, 8º Sportivo Unión, 9º Hidroaviación, 11º Lawn Tennis e 12º Ciclista Lima, como a página. Universitario e Ciclista Lima com -1 ponto (nota 2 da página: "deducted 1 point because of walk-over defeats"). Os números continuam os dos jogos (a tabela não fecha com eles: gols do Chalaco, do Tarapacá, do Unión Buenos Aires e do Sportivo Unión); o bônus, fracionário, vai na observação de cada clube
+- **1934:** RC5-501 (30/12/2026): Circolo Sportivo Italiano com 4 pontos, como a tabela oficial (ajuste -5): "their 5 remaining matches were awarded to their opponents, Circolo gaining 0 pts" (peru34); o 9º lugar não muda. D-267: a ordem já era a da tabela oficial, com o bônus da liga de reservas (ORDEM_DA_PAGINA); o bônus vai na observação de cada clube
 - **1984:** RC5-395: os quatro jogos dos "Playoffs" do Regional (peru84, "U.T.C. - Dep. Municipal 2-2, 1-1 (Pen: 5-3)" e "Bolognesi - Atlético Chalaco 1-1, 2-1", ida e volta numa linha) entram como "Repechaje do Regional", com data, mando, estádio e gols da Wikipédia em espanhol. A classificação continua a tabela final do Descentralizado (CNI 3º, 2º da tabela e da Liguilla); Deportivo Municipal e Atlético Chalaco, eliminados no repechaje, vêm depois (15º e 16º). Numa versão anterior a linha "Bolognesi - Atlético Chalaco" era lida pela metade, como "Semifinal" (Coronel Bolognesi 2-1 Atlético Chalaco), e mexia no 3º lugar
 - **1986:** RC5-396: a preliminar e as quartas da Liguilla Regional são fases do Regional ("Fase preliminar do Regional", "Quartas de final do Regional"), não do Descentralizado; do 3º ao 6º fica a ordem da Liguilla do Descentralizado (peru86: 3. Dep. Municipal, 4. Sport Boys, 5. Sporting Cristal, 6. U.T.C.). RC5-397: a preliminar "[Oct 22, 24]" fica com 22/10 nos dois jogos do dia e 24/10 no replay San Agustín 1-0 Coronel Bolognesi (Wikipédia em espanhol); o 1º jogo, 0-1, anulado, não entra
 
@@ -723,7 +730,7 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 - **Edições sem jogos (18):** 1912-1921, 1970-1974, 1976, 1977 e 1979. Pesquisamos RSSSF, ogol (sem jogos peruanos), Wikipédias em espanhol e inglês (as tabelas de confrontos em inglês desses anos estão incompletas) e ESPN (só de 2005 em diante): nenhuma fonte pública traz os jogos. De 1970 em diante entram com a tabela final de `peruhist.html`.
 - **Edições com jogos incompletos:** 1926 (torneio suspenso; a Wikipédia tem parte dos jogos), 1982, 1984, 1986, 1988-1991 (anos de Torneo Regional + Descentralizado: a RSSSF tem só as tabelas de parte das fases) e 2003 (as rodadas 16 e 17 do Clausura, jogadas com sub-20 durante a greve, foram anuladas). O que falta está na observação da edição.
-- **Fora do pacote:** a Copa Perú, a Segunda División e a Intermedia, as ligas de reservas (que davam pontos de bônus de 1931 a 1934), o Torneo del Inca, a Copa Bicentenario, a Supercopa, as liguillas pré-Libertadores e pré-Sudamericana e os jogos de promoção contra clubes de baixo.
+- **Fora do pacote:** a Copa Perú, a Segunda División e a Intermedia, as ligas de reservas (que davam pontos de bônus de 1931 a 1934; os jogos delas ficam fora, o bônus entra na ordem: D-267), o Torneo del Inca, a Copa Bicentenario, a Supercopa, as liguillas pré-Libertadores e pré-Sudamericana e os jogos de promoção contra clubes de baixo.
 - **Edições sem jogos** (18): 1912, 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1970, 1971, 1972, 1973, 1974, 1976, 1977, 1979.
 - **Décadas com menos da metade dos gols com autor:** 1920s, 1930s, 1940s, 1950s, 1960s, 1970s, 1980s, 1990s.
 - **Décadas sem cartões** (a ESPN só cobre do meio dos anos 2000 em diante): 1920s, 1930s, 1940s, 1950s, 1960s, 1970s, 1980s, 1990s.
@@ -738,8 +745,8 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/per-1.md`):
 
-- RC5-466 (baixa) C datas (RC5-413) e clube com 2 jogos no dia — 1997: RSSSF peru97: 'Minas 0-0 Cristal [Apr 30]' (Round 7) e 'Alianza 0-0 Minas [Apr 30]' (Round 9): a página dá o mesmo dia aos dois, um deles está errado; 'Pesquero 0-0 Cristal [May 14?]': D-246 (dia com '?' fica, com nota) 
 - RC5-476 (media) A pódio (3º) sem os pontos de bônus da tabela da página (pergunta) — 1931; 1933: RSSSF peru31 e peru33 ('Final Table' com PT + bonus = PTS; 'Bonus points are the quarter part of the points of Reserve League teams'): 1931 3. Alianza Frigorífico 25 + 6.75 = 31.75, 5. Atlético Chalaco 25 + 3 = 28.00; 19
+- RC5-501 (baixa) C pontos de quem perdeu por W.O. no sistema 3-2-1 — 1934: RSSSF peru34 (Final Table): 'Circolo Sportivo Italiano 8 - 0 - 1 - 7 ... 4' e 'their 5 remaining matches were awarded to their opponents, Circolo gaining 0 pts' | SUGESTÃO: ajuste_pontos -5 com a nota (o lugar não muda, 
 
 ## 10. Arquivos e comandos
 

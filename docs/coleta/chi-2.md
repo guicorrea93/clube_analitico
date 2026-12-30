@@ -89,7 +89,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 | 2006 | 12 | 204 (204) | 525 | 518 | 3 / 0 | Deportes Melipilla | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2007 | 11 | 226 (226) | 503 | 494 | 2 / 0 | Provincial Osorno | RSSSF (chile07) |
 | 2008 | 12 | 270 (270) | 699 | 696 | 1 / 2 | Curicó Unido | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2009 | 14 | 272 (272) | 706 | 703 | 3 / 4 | Unión San Felipe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2009 | 14 | 272 (272) | 709 | 703 | 5 / 2 | Unión San Felipe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2010 | 14 | 227 (227) | 573 | 566 | 2 / 1 | Deportes Iquique | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2011 | 14 | 135 (135) | 358 | 321 | 5 / 0 | Deportes Antofagasta | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2012 | 14 | 2 (2) | 6 | 0 | 5 / 0 | San Marcos de Arica | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -612,18 +612,13 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 - Apertura e Clausura com a etapa regional (zonas Norte e Sul) e a nacional: a tabela de cada torneio inteiro é conferida com as duas etapas. as linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - CHI2-023: autores com erro de digitação da página (colchete, parêntese ou "pe" a mais) corrigidos no texto (CONSERTA_TEXTO); "result stood" vai para a nota do jogo.
-- tabela publicada x jogos — chile09:1495: San Luis de Quillota tabela [19, 8, 7, 4, 25, 12] jogos [19, 8, 7, 4, 27, 9] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — chile09:1495: Deportes Copiapó tabela [19, 4, 5, 10, 12, 24] jogos [19, 4, 5, 10, 9, 26] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — chile09:1645: San Luis de Quillota tabela [6, 2, 2, 2, 4, 6] jogos [6, 2, 2, 2, 6, 3] — a outra tabela publicada (chile09) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — chile09:1645: Deportes Copiapó tabela [6, 1, 1, 4, 4, 8] jogos [6, 1, 1, 4, 1, 10] — a outra tabela publicada (chile09) fecha com os jogos: o erro é desta tabela
-- tabela publicada x jogos — chile09:1944: San Luis de Quillota tabela [19, 11, 6, 2, 24, 12] jogos [21, 11, 7, 3, 26, 15] — sobram 2 jogo(s) do clube na página
-- tabela publicada x jogos — chile09:1944: Santiago Wanderers tabela [19, 10, 8, 1, 29, 12] jogos [21, 11, 9, 1, 32, 14] — sobram 2 jogo(s) do clube na página
+- tabela publicada x jogos — chile09:1944: San Luis de Quillota tabela [19, 11, 6, 2, 24, 12] jogos [21, 11, 7, 3, 26, 15] — a outra tabela publicada (chile09) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — chile09:1944: Santiago Wanderers tabela [19, 10, 8, 1, 29, 12] jogos [21, 11, 9, 1, 32, 14] — a outra tabela publicada (chile09) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — chile09:2376: Santiago Wanderers tabela [38, 19, 14, 5, 62, 31] jogos [40, 20, 15, 5, 65, 33] — sobram 2 jogo(s) do clube na página
-- tabela publicada x jogos — chile09:2376: San Luis de Quillota tabela [38, 19, 13, 6, 49, 24] jogos [40, 19, 14, 7, 53, 24] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — chile09:2376: Deportes Copiapó tabela [38, 7, 9, 22, 27, 54] jogos [38, 7, 9, 22, 24, 56] — a diferença vem de San Luis de Quillota x Deportes Copiapó (2009-02-07), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- corrigido — San Luis de Quillota x Deportes Copiapó (2009-02-07): vitória dada ao Deportes Copiapó ("awarded 0-3, originally 2-0", chile09); com vencedor é "wo" (RC5-407)
+- tabela publicada x jogos — chile09:2376: San Luis de Quillota tabela [38, 19, 13, 6, 49, 24] jogos [40, 19, 14, 7, 51, 27] — sobram 2 jogo(s) do clube na página
+- corrigido — San Luis de Quillota x Deportes Copiapó (2009-02-07): vitória dada ao Deportes Copiapó, 0-3 ("awarded 0-3, originally 2-0", chile09; a tabela da página conta o 0-3: Copiapó 27-54) (RC5-407, RC5-500)
 - rebaixados: Deportes Melipilla (fontes: Wikipédia e RSSSF)
-- W.O./pontos para o visitante — San Luis de Quillota Deportes Copiapó (2009-02-07): in Limache; awarded 0-3, originally 2-0
+- decidido fora de campo — San Luis de Quillota Deportes Copiapó (2009-02-07): in Limache; awarded 0-3, originally 2-0
 
 ### 2010
 

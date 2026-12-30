@@ -921,7 +921,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0004,2014,Fase preliminar,,,,,Monagas SC,Unión Lara,2,0,,,,,,,RSSSF,rsssf:venez2015:624,,data entre 05/08/2014 e 13/08/2014 (a página dá só o intervalo)
 2014-0005,2014,Fase preliminar,,,,,Policía de Lara,Atlético Socopó,2,2,,,,,,,RSSSF,rsssf:venez2015:625,,data entre 05/08/2014 e 13/08/2014 (a página dá só o intervalo)
 2014-0006,2014,Fase preliminar,,,,,Atlético Socopó,Policía de Lara,1,3,,,,,,,RSSSF,rsssf:venez2015:625,,data entre 05/08/2014 e 13/08/2014 (a página dá só o intervalo)
-2014-0007,2014,Fase preliminar,,,,,Lotería del Táchira,Ureña SC,,,,,awd,,,,RSSSF,rsssf:venez2015:626,,data entre 05/08/2014 e 13/08/2014 (a página dá só o intervalo)
+2014-0007,2014,Fase preliminar,,,,,Lotería del Táchira,Ureña SC,,,,,wo_v,,,,RSSSF,rsssf:venez2015:626,,"W.O.: vitória do Ureña SC (a página dá ""w/o""; o Ureña SC joga a rodada seguinte e o Lotería del Táchira não joga mais); data entre 05/08/2014 e 13/08/2014 (a página dá só o intervalo)"
 2014-0008,2014,Primeira fase,,,,,Margarita FC,Deportivo Anzoátegui,2,1,,,,,,,RSSSF,rsssf:venez2015:630,,data entre 13/08/2014 e 07/09/2014 (a página dá só o intervalo)
 2014-0009,2014,Primeira fase,,,,,Deportivo Anzoátegui,Margarita FC,3,2,,,,,,,RSSSF,rsssf:venez2015:630,,data entre 13/08/2014 e 07/09/2014 (a página dá só o intervalo)
 2014-0010,2014,Primeira fase,,,,,Estudiantes de Caracas SC,Atlético Venezuela,0,2,,,,,,,RSSSF,rsssf:venez2015:631,,data entre 13/08/2014 e 07/09/2014 (a página dá só o intervalo)

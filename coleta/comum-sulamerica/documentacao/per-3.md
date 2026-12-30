@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 1474 (1471 com placar); **gols:** 4401; **gols com autor:** 3 (0%); **cartões:** 0.
 - **Clubes:** 258; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 20 edições; **tabelas publicadas guardadas para conferência:** 130 linhas.
-- **No banco:** sim; **último commit do pacote:** 95cd0159e.
+- **No banco:** sim; **último commit do pacote:** d7c683376.
 - **Observação da competição:** 3º nível peruano de 2006 a 2026: a Copa Perú (2006-2024; 2020 sem torneio), torneio amador nacional cujo campeão sobe à 1ª divisão e o vice à 2ª, e a Liga 3 (2025 em diante). Da Copa Perú, só o mata-mata da Etapa Nacional (repescagem ou dezesseis avos até a final ou a fase final); as etapas distrital, provincial, departamental e regional e a primeira fase nacional ficam de fora. A Liga 3 inteira. Times B dos clubes da 1ª entram como clube à parte ("<clube> (reservas)").
 
 ## 2. Edições, fontes e regras
@@ -92,8 +92,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2021: mata-mata + pontos corridos + mata-mata
 - 2022: mata-mata + pontos corridos
 - 2023 a 2024: mata-mata
-- 2025: 4 grupos + mata-mata + pontos corridos + mata-mata + desempate
-- 2026: 4 grupos + mata-mata + pontos corridos + mata-mata
+- 2025: 4 grupos + mata-mata + 4 grupos + mata-mata + desempate
+- 2026: 4 grupos + mata-mata + 4 grupos + mata-mata
 
 **Fases e grupos de cada edição com mais de uma fase:**
 
@@ -115,8 +115,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2022: Dezesseis avos de final (mata_mata, ida_volta); Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, ida_volta); Fase final (liga)
 - 2023: Dezesseis avos de final (mata_mata, ida_volta); Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
 - 2024: Dezesseis avos de final (mata_mata, ida_volta); Oitavas de final (mata_mata, ida_volta); Quartas de final (mata_mata, jogo_unico); Semifinal (mata_mata, jogo_unico); Final (mata_mata, jogo_unico)
-- 2025: Primeira fase (grupos, 4 grupos); Quartas de final (mata_mata, ida_volta); Liguillas (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate do acesso (mata_mata, ida_volta)
-- 2026: Primeira fase (grupos, 4 grupos); Quartas de final (mata_mata, ida_volta); Liguillas (liga); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
+- 2025: Primeira fase (grupos, 4 grupos); Quartas de final (mata_mata, ida_volta); Liguillas (grupos, 4 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta); Desempate do acesso (mata_mata, ida_volta)
+- 2026: Primeira fase (grupos, 4 grupos); Quartas de final (mata_mata, ida_volta); Liguillas (grupos, 4 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
@@ -219,7 +219,7 @@ Registradas em `coleta/per-3/explicacoes.py`; cada uma também aparece no relat�
 - **2025:** Ecosem Pasco 3-0 Rauker FC (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
 - **2025:** Deportivo Municipal Pangoa 3-0 Rauker FC (, rsssf:peru2025:1657) W.O.: o Rauker FC, desclassificado, perdeu por 0-3 os jogos que faltavam (nota da tabela do grupo C da RSSSF peru2025); jogo não disputado, sem data; mando presumido
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 41)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 43)
 
 - **2006:** Copa Perú: só o mata-mata da Etapa Nacional (opção B); a Etapa Regional e as etapas distrital, provincial e departamental ficam de fora; das oitavas à final.
 - **2006:** ida e volta numa linha só na RSSSF ("Nov 04/12  A - B  1-0 / 0-1"): os dois placares do lado do primeiro clube; a volta na casa do segundo (mando presumido), na segunda data; os pênaltis vão na volta
@@ -260,8 +260,10 @@ Registradas em `coleta/per-3/explicacoes.py`; cada uma também aparece no relat�
 - **2024:** Copa Perú: só o mata-mata da Etapa Nacional (opção B); a primeira fase nacional (a tabela de 50 clubes, sem os jogos na página) e as etapas distrital, provincial e departamental ficam de fora; dos dezesseis avos à final, da Wikipédia em espanhol (a página da RSSSF não tem a Copa Perú).
 - **2025:** Liga 3 inteira. O Rauker FC desistiu: a tabela publicada lhe dá 16 derrotas por 0-3, mas a página só lista 2 desses jogos; os outros 14 entram como W.O. 3-0 para cada adversário, sem data e com o mando presumido (um jogo em casa de cada clube), pela nota da tabela do grupo C (PER3-006, parecer de 23/12/2026).
 - **2025:** O desempate pela vaga na Liga 2 ("Requalification": o vice Estudiantil CNI contra o ANBA Perú, da Copa Perú) é a fase "Desempate do acesso": não conta na tabela, e o ANBA Perú fica fora da classificação.
+- **2025:** RC5-497: os 48 jogos das Liguillas, que vinham todos no grupo "4" (o último título "Group 4" da RSSSF antes das rodadas), ficam nos grupos A a D (as tabelas "Group 1" a "Group 4" da RSSSF, os mesmos clubes dos grupos A a D da Wikipédia em espanhol). Entre os eliminados na mesma fase, a posição no grupo publicada (com a bonificação da 1ª fase) e, na mesma posição, a Tabla Acumulada da Wikipédia em espanhol, no lugar dos pontos do grupo: 7º Unión Santo Domingo e 8º Alianza Lima B (2ºs de grupo, caídos nas quartas; antes ao contrário, pelo saldo do grupo); 9º Valle Sagrado e 10º Juventud Cautivo (3ºs); 15º Nuevo San Cristóbal e 16º Deportivo Lute (4ºs). Pódio e rebaixados iguais
 - **2026:** Liga 3: a primeira fase da RSSSF; a segunda fase (a RSSSF tem 44 dos jogos; a Wikipédia, 47), as quartas, as semifinais e a final da Wikipédia em espanhol (na RSSSF, ainda "?  -  ?"). A "Tradición Copera 2026" que vem depois na página (torneio da LINFA) fica de fora.
 - **2026:** Mudanças de nome durante a temporada (notas da RSSSF): Construcción Civil -> Ucayali FC, Juventud Alfa -> Valle Sagrado FC, Alto Rendimiento JVM -> Corazón de León, FCR San Antonio -> Sporting Company: um clube só, com o nome de 2026. O José María Arguedas (junho) e o Corazón de León (agosto) foram excluídos pela LINFA: os jogos que faltavam saem 0-3 ("awarded").
+- **2026:** RC5-497: os 48 jogos das Liguillas, que vinham sem grupo (a Wikipédia dá o grupo numa coluna da seção "Resultados"), ficam nos grupos A a D das tabelas da página; os 46 jogos da 1ª fase sem grupo também (o Juventud Santo Domingo, fora da tabela do grupo A da RSSSF (16 J e 6-2-6 na linha), e os excluídos Corazón de León e José María Arguedas, na linha "-." do grupo D, pelo grupo dos adversários). Entre os eliminados na mesma fase, a posição no grupo publicada (com a bonificação da 1ª fase: no grupo D o Melgar B é 1º com +2; pelos jogos seria o Ecosem Pasco, pelo saldo) e, na mesma posição, a Tabla Acumulada, no lugar dos pontos do grupo: 5º Melgar B e 6º Amigos Siempre Amigos (1ºs de grupo, caídos nas quartas); 11º Sporting Company e 12º Universitario B (3ºs); 13º Deportivo Ucrania e 14º Juan Aurich, 15º Cultural Volante e 16º UD Ascensión (4ºs). Pódio e rebaixados iguais
 
 ### Identidade dos clubes
 
@@ -295,7 +297,8 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Peru)"; conf
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/per-3.md`):
 
 - PER3-011 (baixa) C placares — 2006; 2007; 2014: Wikipédia es 'Copa Perú 2006/2007/2014' (não usada pela coleta nesses anos): 3-1, 2-1, 0-1, 2-0 e 0-0; o classificado de cada série é o mesmo nas duas fontes | SUGESTÃO: procurar 3ª fonte (dechalaca.com, imprensa regiona
-- RC5-462 (alta) B pódio contra a tabela da página (Tabla Acumulada) — 2026: Wikipédia es (Liga 3 2026), seção 'Tabla Acumulada' (orden_equipo, atualizada em 21/11/2026): Sporting Cristal B 7º (24 J, 41 pts), Valle Sagrado 11º (22 J, 39 pts); a tabela decide a localía das semifinais e da final. D
+- RC5-497 (media) B classificação abaixo do pódio contra a Tabla Acumulada (grupos das Liguillas) — 2025; 2026: Wikipédia es Liga 3 2026, Tabla Acumulada (orden_equipo: MEL, ASA, USD, ALI, PAC, CAU, CRI, ECO, NAC, CPY, VSA, UNI, UCR, AUR, ANB, VOL, UDA...) e os grupos da Fase Final (A: CRI, PAC, USD, VOL; B: ALI, CAU, UNI, AUR; C:
+- RC5-504 (baixa) B ordem: D-292 (a D-268 nas fases em comum só de mata-mata) — 2015; 2016; 2017; 2018: D-292 (Guilherme, 30/12, pergunta SA17-D1): a D-268 vale também quando as fases que todos jogaram são só mata-mata: entre os eliminados na mesma fase, contam só os jogos das fases que todos jogaram (a Repescagem fica for
 
 ## 10. Arquivos e comandos
 

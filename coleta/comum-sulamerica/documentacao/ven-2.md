@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 48, de 1944 a 2026; 21 sem jogos.
-- **Jogos:** 4295 (4281 com placar); **gols:** 11727; **gols com autor:** 2672 (23%); **cartões:** 0.
+- **Jogos:** 4295 (4280 com placar); **gols:** 11724; **gols com autor:** 2672 (23%); **cartões:** 0.
 - **Clubes:** 147; **artilheiros:** 7 edições com artilheiro (7 linhas, com empates).
 - **Classificação final:** 30 edições; **tabelas publicadas guardadas para conferência:** 682 linhas.
-- **No banco:** sim; **último commit do pacote:** 95cd0159e.
+- **No banco:** sim; **último commit do pacote:** d7c683376.
 - **Observação da competição:** 2ª divisão venezuelana (Segunda División, hoje Liga FUTVE 2) de 1944 a 2026: a Segunda División amadora de 1944 e o título de 1962 (só o campeão), e a profissional desde 1979, uma edição por título da lista da RSSSF (1983, 1995/96 e 1999/00 sem torneio); 2025 e 2026 pela Wikipédia em espanhol. Times reservas dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos de 2000/01 em diante (2010/11 sem o Clausura; 2015, 2016, 2018, 2019, 2024 e 2025 só com as fases finais); antes, o campeão e o vice, com as tabelas de 1991/92 a 1993/94.
 
 ## 2. Edições, fontes e regras
@@ -307,7 +307,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/ven-2/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 12)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 13)
 
 - **2020 · wiki-es_2020:440:** [gm = 2, gv = 1] VEN2-012: 2-1 pelo Soccerway (data/coleta/ven-2/soccerway/) e pela tabela do grupo A da página (a lista da Wikipédia dá 2-0)
 - **2020 · wiki-es_2020:468:** [gm = 2, gv = 0] VEN2-012: 2-0 pelo Soccerway (data/coleta/ven-2/soccerway/) e pela tabela do grupo A da página (a lista da Wikipédia dá 1-0)
@@ -321,6 +321,7 @@ Registradas em `coleta/ven-2/explicacoes.py`; cada uma também aparece no relat�
 - **2026 · wiki-es_2026:1977:** [descartado] VEN2-002: Deportivo Lara 4-0 Real Frontera é da 32ª rodada, em 30/09/2026 (Soccerway (data/coleta/ven-2/soccerway/)); a página o põe na 33ª, em 04/10; entra o do Soccerway
 - **2026 · wiki-es_2026:2561:** [data = 2026-11-28] VEN2-006: data pelo Soccerway (data/coleta/ven-2/soccerway/)
 - **2026 · wiki-es_2026:2576:** [data = 2026-12-06, pen_m = 6, pen_v = 5] VEN2-006: data pelo Soccerway (data/coleta/ven-2/soccerway/); pênaltis 6-5 para o Barquisimeto SC pela Liga FUTVE (data/coleta/ven-2/ligafutve/) ("VUELTA: Barquisimeto 1-0 Lara (p. 6-5)") e pela notícia da liga de 06/12/2026 ("sellaron el 6-5 final")
+- **2007/08 · venez08:1470:** [anulado, gm = None, gv = None] RC5-495: "awarded 3-0, America dns; annulled, América withdrew" (RSSSF venez08): jogo anulado, não conta; a tabela do Clausura dá ao Minervén 14 J, 8-4-2, 37-15, 28 pontos, sem ele
 
 ### Tabelas da página que não são da edição (`TABELAS_FORA`, 4)
 
@@ -407,6 +408,7 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Venezuela)";
 - VEN2-012 (media) C placares — 2020: Soccerway: 1-1, 2-0 e 2-1; a tabela do grupo A da própria es_2020 fecha com o Soccerway (Academia Rey 3-3-4 7-8, Angostura 1-5-4 6-9, UCV 10-4, Llaneros 14-8) e não com o pacote (3-2-5 5-8; 2-4-4 6-8; 9-4; 14-6); a mesma
 - VEN2-018 (baixa) B ordem das fases — 2001/02; 2005/06; 2007/08; 2010/11; 2017; 2023: Pelas datas: Apertura (ago-dez) antes do Clausura (jan-mai) e a final do Apertura (dez) antes do Clausura (revisao/VEN2/varredura_saida.txt, 'fase fora de ordem') | SUGESTÃO: ordenar as fases pela data do 1º jogo (Apertu
 - VEN2-020 (baixa) C mando — 2021: Soccerway: 20/10 AIFI 2-1 Real Frontera ('1/8-finals'), 28/08 Yaracuy 2-1 Llaneros, 16/10 Llaneros 1-2 Yaracuy: o mesmo resultado com o mando trocado; a Wikipédia (base do pacote) dá o outro mando; sem 3ª fonte | SUGESTÃ
+- RC5-495 (baixa) C jogo anulado gravado como 'awd' (pergunta do item 8 do recado) — 2007/08: RSSSF venez08:1468-1469 ('[awarded 3-0, America dns; annulled, América withdrew]') e a tabela do Clausura, venez08:1446: 'AC Minervén FC Bolívar 14 8 4 2 37-15 28' e 'América FC withdrew': os 14 jogos do Minervén no paco
 
 ## 10. Arquivos e comandos
 

@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 7564 (7555 com placar); **gols:** 23517; **gols com autor:** 6 (0%); **cartões:** 0.
 - **Clubes:** 175; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 48 edições; **tabelas publicadas guardadas para conferência:** 1529 linhas.
-- **No banco:** sim; **último commit do pacote:** 95cd0159e.
+- **No banco:** sim; **último commit do pacote:** d7c683376.
 - **Observação da competição:** 3º nível chileno de cada época, de 1981 a 2026: a Tercera División (1981-2011; Tercera A de 2009 em diante) e a Segunda División Profesional (2012 em diante; Liga de Segunda em 2026). Uma edição por título (lista da RSSSF até 2011; historial da Wikipédia em espanhol de 2012 em diante); 1985 com Apertura e Clausura e os torneios de Transición de 2013 e 2017 à parte. Times B dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos de 1981-1982, 1997 e 1999-2026 (1983-1996 quase só as tabelas; 2012 e 2026 só as tabelas e a promoção).
 
 ## 2. Edições, fontes e regras
@@ -153,7 +153,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2005: pontos corridos + 2 grupos + pontos corridos + desempate
 - 2006: 8 grupos + 6 grupos + pontos corridos + mata-mata + pontos corridos
 - 2007: 2 grupos + mata-mata
-- 2008: 4 grupos + 2 grupos + pontos corridos
+- 2008: 4 grupos + 6 grupos + pontos corridos
 - 2009 a 2010: 2 grupos + pontos corridos + desempate
 - 2011: 2 grupos
 - 2012 a 2016/17: pontos corridos
@@ -192,7 +192,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2005: Apertura (liga); Primeira fase (grupos, 2 grupos); Apertura: Segunda fase (liga); Segunda fase (liga); Apertura: Fase final (liga); Fase final (liga); Desempate do rebaixamento (mata_mata, ida_volta)
 - 2006: Apertura (grupos, 8 grupos); Clausura (grupos, 6 grupos); Clausura: Terceira fase (liga); Clausura: Segunda fase (liga); Apertura: Quartas de final (mata_mata, jogo_unico); Apertura: Final (mata_mata, ida_volta); Apertura: Semifinal (mata_mata, jogo_unico); Clausura: Fase final (liga)
 - 2007: Primeira fase (grupos, 2 grupos); Terceira fase (grupos, 2 grupos); Segunda fase (grupos, 2 grupos); Semifinal (mata_mata, ida_volta); Final (mata_mata, ida_volta)
-- 2008: Primeira fase (grupos, 4 grupos); Grupo do rebaixamento (grupos, 2 grupos); Segunda fase (liga); Fase final (liga)
+- 2008: Primeira fase (grupos, 4 grupos); Grupo do rebaixamento (grupos, 6 grupos); Segunda fase (liga); Fase final (liga)
 - 2009: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga); Desempate da vaga (mata_mata, jogo_unico); Desempate do rebaixamento (mata_mata, ida_volta)
 - 2010: Primeira fase (grupos, 2 grupos); Grupo do rebaixamento (liga); Fase final (liga); Desempate da vaga (mata_mata, ida_volta); Desempate do rebaixamento (mata_mata, ida_volta); Desempate do acesso e rebaixamento (contra a Tercera B) (mata_mata, ida_volta)
 - 2015/16: Primeira fase (liga); Grupo do rebaixamento (liga); Fase final (liga)
@@ -445,6 +445,10 @@ mundo (plano de coleta): cidade antes; sem cidade, "(Chile)"; conferido com todo
 - Divergências jogos x tabela em 12 edições, quase todas de 1 ou 2 gols na fonte (explicadas no relatório).
 - Identidade a conferir: o Atlético Caupolicán como o Deportes Rengo (nota da RSSSF); "Unión Comercio" (1981-1982) como o Deportes Santa Cruz e "Deportes Los Náuticos" (1991) como o Naval (links da Wikipédia); o Green Cross da Tercera (1990-2010) como o UDE Temuco (RSSSF: "aka Green Cross"), e não o Deportes Temuco da chi-2; os times da 1ª sem o "B" na Tercera como reservas.
 - 11 clubes sem cidade.
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/chi-3.md`):
+
+- RC5-503 (baixa) C ordem que mudou sem id — 2008: Pela D-263 (números crus fora do caso dos grupos desiguais) o Mejillones (49) fica acima | SUGESTÃO: explicar a troca ou voltar à ordem do 95cd0159e; conferir os grupos da 2008 na página; fonte: data/coleta/chi-1/rsssf/c
 
 ## 10. Arquivos e comandos
 

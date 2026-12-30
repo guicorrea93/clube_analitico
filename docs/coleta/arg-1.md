@@ -305,7 +305,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 ### 1905
 
 - abandonado/suspenso, sem valer — Belgrano Athletic Quilmes (1905-05-28): abandoned at 3:0 in 85
-- W.O./pontos para o visitante — Belgrano Athletic Quilmes (1905-06-24): awarded lp:wp; jogo repetido (o primeiro foi suspenso)
+- W.O./pontos para o visitante — Belgrano Athletic Quilmes (1905-06-24): awarded lp:wp
 - W.O./pontos para o visitante — Barracas Athletic Lomas Athletic (1905-07-30): awarded lp-wp
 - W.O./pontos para o visitante — Barracas Athletic Quilmes (1905-08-06): awarded lp-wp
 - W.O./pontos para o mandante — Alumni Barracas Athletic (1905-09-03): awarded wp-lp
@@ -406,7 +406,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - W.O./pontos para o visitante — Sportiva Argentina Porteño (1912-11-01)
 - W.O./pontos para o visitante — Atlanta Gimnasia de Buenos Aires (1912-11-03)
 - abandonado/suspenso, sem valer — Porteño Independiente (1912-12-22): at Gimnasia y Esgrima BUE, abandoned at 1:1 in 87
-- W.O./pontos para o mandante — Porteño Independiente (1912-12-23): awarded wp:lp; jogo repetido (o primeiro foi suspenso)
+- W.O./pontos para o mandante — Porteño Independiente (1912-12-23): awarded wp:lp
 
 ### 1913 Asociación
 
@@ -535,7 +535,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - tabela publicada x jogos — arg19:331: Estudiantil Porteño tabela [13, 4, 3, 6, 19, 21] jogos [11, 3, 3, 5, 13, 18] — a diferença vem de Sportivo Barracas x Estudiantil Porteño (1919-11-11), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg19:331: Tigre tabela [13, 4, 1, 8, 17, 23] jogos [12, 4, 0, 8, 16, 22] — a diferença vem de River Plate x Tigre (1919-10-26), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg19:331: San Isidro tabela [13, 2, 1, 10, 14, 27] jogos [13, 2, 1, 10, 14, 28] — a diferença vem de San Isidro x River Plate (1919-11-16), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- 3º pela lista oficial: River Plate (a tabela o punha em 4º)
+- 3º da lista oficial (River Plate) empatado em pontos com o Atlanta: fica a ordem da tabela da página, pela média de gols (arg19:346 e 531 ("Note: Ties defined by goal-average"); RC5-475)
 - W.O./pontos para o mandante — Vélez Sarsfield Sportivo Barracas (1920-01-03): Sportivo Barracas not showed up
 - anulado — River Plate 1-1 Tigre (1919-10-26): 1:1 annulled, replayed on Dec 7 at River Plate, Tigre as home
 - anulado — River Plate 0-0 Independiente (1919-11-11): abandoned at 0:0 in 54m at River Plate, annulled, replayed on Nov 11 at Independiente
@@ -1027,9 +1027,9 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - tabela publicada x jogos — arg31:19: Platense tabela [34, 13, 3, 18, 52, 52] jogos [33, 13, 3, 17, 52, 52] — a diferença vem de Lanús x Platense (1931-10-25), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg31:19: Lanús tabela [34, 10, 2, 22, 43, 82] jogos [33, 9, 2, 22, 43, 82] — a diferença vem de Lanús x Platense (1931-10-25), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - abandonado/suspenso, sem valer — Racing Club Estudiantes (1931-08-02): abandoned at 1:1 in 75
-- W.O./pontos para o visitante — Racing Club Estudiantes (1931-11-04): awarded lp:wp; jogo repetido (o primeiro foi suspenso)
+- W.O./pontos para o visitante — Racing Club Estudiantes (1931-11-04): awarded lp:wp
 - abandonado/suspenso, sem valer — Boca Juniors River Plate (1931-09-20): abandoned at 1:1 in 26
-- W.O./pontos para o mandante — Boca Juniors River Plate (1931-10-14): awarded wp:lp; jogo repetido (o primeiro foi suspenso)
+- W.O./pontos para o mandante — Boca Juniors River Plate (1931-10-14): awarded wp:lp
 - abandonado/suspenso, sem valer — Lanús Ferro Carril Oeste (1931-10-11): abandoned at 2:3 in 88
 - abandonado/suspenso, sem valer — Lanús Platense (1931-10-25): abandoned at 1:1 in 49
 - não jogado — Lanús Platense (1932-01-07): Platense withdrew; jogo repetido (o primeiro foi suspenso)
@@ -1058,9 +1058,9 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - abandonado/suspenso, sem valer — Gimnasia La Plata Independiente (1932-06-05): abandoned at 1:2 in 67
 - abandonado/suspenso, sem valer — River Plate Huracán (1932-06-05): abandoned at 1:1 in 75
 - abandonado/suspenso, sem valer — Vélez Sarsfield Boca Juniors (1932-06-05): abandoned at 1:2 in 75
-- W.O./pontos para o mandante — Vélez Sarsfield Boca Juniors (1932-06-23): awarded; jogo repetido (o primeiro foi suspenso)
+- W.O./pontos para o mandante — Vélez Sarsfield Boca Juniors (1932-06-23): awarded
 - abandonado/suspenso, sem valer — Huracán Racing Club (1932-06-12): abandoned at 0:1 in 72
-- W.O./pontos para o visitante — Huracán Racing Club (1932-06-23): awarded; jogo repetido (o primeiro foi suspenso)
+- W.O./pontos para o visitante — Huracán Racing Club (1932-06-23): awarded
 - W.O./pontos para o visitante — Huracán Boca Juniors (1932-07-10): abandoned at 0:3 in 51, at San Lorenzo de Almagro
 - W.O./pontos para o mandante — Boca Juniors Atlanta (1932-07-24): abandoned at 2:1 in 70
 - W.O./pontos para o visitante — Lanús Independiente (1932-08-14): abandoned at 0:0 in 82
@@ -1120,7 +1120,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - tabela publicada x jogos — arg34:427: Argentinos Juniors tabela [39, 2, 5, 32, 38, 113] jogos [14, 0, 2, 12, 14, 44] — faltam 25 jogo(s) do clube na página
 - abandonado/suspenso, sem valer — Gimnasia La Plata Estudiantes (1934-06-10): abandoned at 0:1 in 15
 - abandonado/suspenso, sem valer — Racing Club Chacarita Juniors (1934-06-10): abandoned at 1:2 in 83
-- W.O./pontos para o mandante — Gimnasia La Plata Estudiantes (1934-06-10): awarded; jogo repetido (o primeiro foi suspenso)
+- W.O./pontos para o mandante — Gimnasia La Plata Estudiantes (1934-06-10): awarded
 - abandonado/suspenso, sem valer — Chacarita Juniors Racing Club (1934-12-02): abandoned at 2:2 in 53
 
 ### 1934 Asociación
@@ -1167,7 +1167,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 ### 1939
 
 - abandonado/suspenso, sem valer — Boca Juniors Ferro Carril Oeste (1939-12-02): abandoned at 1:0 in 33, at Chacarita Juniors
-- W.O./pontos para o mandante — Boca Juniors Ferro Carril Oeste (1939-12-22): awarded; jogo repetido (o primeiro foi suspenso)
+- W.O./pontos para o mandante — Boca Juniors Ferro Carril Oeste (1939-12-22): awarded
 
 ### 1940
 
@@ -1517,7 +1517,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 ### 1969 Metropolitano
 
 - abandonado/suspenso, sem valer — Unión Colón (1969-03-23): abandoned at 0-0 in 51'
-- W.O./pontos para o mandante — Unión Colón (1969-04-02): awarded wp-lp; jogo repetido (o primeiro foi suspenso)
+- W.O./pontos para o mandante — Unión Colón (1969-04-02): awarded wp-lp
 - abandonado/suspenso, sem valer — Gimnasia La Plata Estudiantes (1969-04-06): abandoned at 0-0 in 52'
 
 ### 1969 Nacional
@@ -1533,7 +1533,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - tabela publicada x jogos — arg70:541: Chacarita Juniors tabela [20, 13, 3, 4, 25, 19] jogos [20, 13, 3, 4, 24, 19] — a outra tabela publicada (arg70) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg70:541: San Martín de Tucumán tabela [20, 5, 4, 11, 19, 37] jogos [20, 5, 4, 11, 19, 36] — a diferença vem de San Martín de Tucumán x Chacarita Juniors (1970-11-08), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - abandonado/suspenso, sem valer — San Martín de Tucumán Chacarita Juniors (1970-11-08): abandonded at 0-1 in 86'
-- W.O./pontos para o visitante — San Martín de Tucumán Chacarita Juniors (1970-11-19): awarded lp-wp; jogo repetido (o primeiro foi suspenso)
+- W.O./pontos para o visitante — San Martín de Tucumán Chacarita Juniors (1970-11-19): awarded lp-wp
 - abandonado/suspenso, sem valer — Banfield Kimberley (1970-12-12): abandoned at 3-0 in 21'
 
 ### 1971 Metropolitano
@@ -1556,7 +1556,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - tabela publicada x jogos — arg72:550: Newell's Old Boys tabela [13, 2, 1, 10, 18, 28] jogos [13, 2, 1, 10, 17, 26] — a diferença vem de Newell's Old Boys x Huracán (1972-11-05), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arghist-pro1970s:227: Independiente tabela [13, 0, 3, 10, 10, 46] jogos [13, 4, 5, 4, 24, 20] — a outra tabela publicada (arg72) fecha com os jogos: o erro é desta tabela
 - abandonado/suspenso, sem valer — Newell's Old Boys Huracán (1972-11-05): abandoned at 1-2 in 87'
-- W.O./pontos para o visitante — Newell's Old Boys Huracán (1972-11-16): awarded lp-wp; jogo repetido (o primeiro foi suspenso)
+- W.O./pontos para o visitante — Newell's Old Boys Huracán (1972-11-16): awarded lp-wp
 - abandonado/suspenso, sem valer — Banfield Chacarita Juniors (1972-11-19): abandoned at 0-2 in 70'
 
 ### 1973 Metropolitano
@@ -1574,12 +1574,12 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - tabela publicada x jogos — arg74:45: Boca Juniors tabela [1, 1, 0, 0, 2, 0] jogos [3, 2, 0, 1, 5, 2] — a outra tabela publicada (arg74) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg74:45: Ferro Carril Oeste tabela [1, 0, 0, 1, 0, 2] jogos [3, 1, 0, 2, 2, 5] — sobram 2 jogo(s) do clube na página
 - abandonado/suspenso, sem valer — Rosario Central Newell's Old Boys (1974-06-02): abandoned at 2-2 in 88'
-- decidido fora de campo — Rosario Central Newell's Old Boys (1974-06-14): awarded 2-2; jogo repetido (o primeiro foi suspenso)
+- decidido fora de campo — Rosario Central Newell's Old Boys (1974-06-14): awarded 2-2
 
 ### 1974 Nacional
 
-- abandonado/suspenso, sem valer — Central Norte Boca Juniors (1974-10-27): at Gimnasia y Tiro,
-- abandonado/suspenso, sem valer — Aldosivi Ferro Carril Oeste (1974-10-20): at General San Martín,
+- abandonado/suspenso, sem valer — Central Norte Boca Juniors (1974-10-27): at Gimnasia y Tiro, abandoned at 0-3 in 84'
+- abandonado/suspenso, sem valer — Aldosivi Ferro Carril Oeste (1974-10-20): at General San Martín, abandoned at 0-2 in 74'
 - decidido fora de campo — Aldosivi Ferro Carril Oeste (1974-10-31): awarded 0-2
 
 ### 1975 Metropolitano
@@ -2091,8 +2091,8 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 - ESPN: 190 jogos casados
 - decidido fora de campo — Colón Vélez Sarsfield (2006-03-18): abandoned at 1-3 in 90'; awarded 0-3
 - abandonado/suspenso, sem valer — Independiente Banfield (2006-03-26): abandoned at 1-2 in 80'
-- decidido fora de campo — Vélez Sarsfield Boca Juniors (2006-04-23): awarded 0-3; abandoned
-- decidido fora de campo — Quilmes River Plate (2006-05-14): awarded 0-3; abandoned
+- decidido fora de campo — Vélez Sarsfield Boca Juniors (2006-04-23): awarded 0-3; abandoned at 2-3 in 87'
+- decidido fora de campo — Quilmes River Plate (2006-05-14): awarded 0-3; abandoned at 1-3 in 67'
 
 ### 2006/07 Apertura
 
@@ -2106,7 +2106,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 - ogol: 171 jogos casados (edição 1424 do ogol, 190 jogos)
 - ESPN: 190 jogos casados
-- decidido fora de campo — Newell's Old Boys River Plate (2007-02-17): awarded 0-2; abandoned
+- decidido fora de campo — Newell's Old Boys River Plate (2007-02-17): awarded 0-2; abandoned at 1-2 in 88'
 - abandonado/suspenso, sem valer — Nueva Chicago Banfield (2007-04-07): abandoned at 2-1 in 29'
 - abandonado/suspenso, sem valer — Lanús Quilmes (2007-04-21): abandoned at 0-0 in 9'
 
@@ -2120,7 +2120,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 - ogol: 171 jogos casados (edição 1820 do ogol, 194 jogos)
 - ESPN: 190 jogos casados
-- abandonado/suspenso, sem valer — River Plate San Martín de San Juan (2008-03-02): abandoned at 3-2
+- abandonado/suspenso, sem valer — River Plate San Martín de San Juan (2008-03-02): abandoned at 3-2 in 82' due to rain
 - decidido fora de campo — Racing Club Estudiantes (2008-03-22): awarded 0-2; abandoned at 1-2 in 77' due to crowd trouble
 
 ### 2008/09 Apertura
@@ -2145,7 +2145,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 - ogol: 189 jogos casados (edição 12955 do ogol, 190 jogos)
 - ESPN: 190 jogos casados
-- abandonado/suspenso, sem valer — Banfield Argentinos Juniors (2010-02-03): abandoned at 0-0
+- abandonado/suspenso, sem valer — Banfield Argentinos Juniors (2010-02-03): abandoned at 0-0 in 7' due to rain
 - abandonado/suspenso, sem valer — Argentinos Juniors Newell's Old Boys (2010-02-15): abandoned at 0-0 in 66' due to rain
 - abandonado/suspenso, sem valer — Boca Juniors River Plate (2010-03-21): abandoned at 0-0 in 10' due to rain
 - abandonado/suspenso, sem valer — Atlético Tucumán Racing Club (2010-04-02): abandoned at 0-0 in 22' due to rain

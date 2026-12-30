@@ -795,7 +795,7 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 ### 2006/07
 
 - rebaixados: El Porvenir (fontes: Wikipédia)
-- abandonado/suspenso, sem valer — Atlanta Deportivo Español (2006-09-05): at Ferro Carril Oeste, abandoned at
+- abandonado/suspenso, sem valer — Atlanta Deportivo Español (2006-09-05): at Ferro Carril Oeste, abandoned at 0-0 in 28'
 - decidido fora de campo — Estudiantes de Buenos Aires San Telmo (2006-10-29): awarded 3-0; abandoned at 3-1 in 86'
 - abandonado/suspenso, sem valer — Defensores de Belgrano Deportivo Español (2007-03-16): abandoned at 1-1 in 62'
 - abandonado/suspenso, sem valer — Deportivo Morón Comunicaciones (Argentina) (2007-03-27): abandoned at 0-0 in 59'
@@ -836,7 +836,7 @@ Gerado por `python coleta/arg-3/importar.py`. Pacote em `data/coleta/arg-3/pacot
 - rebaixados: RSSSF x Wikipédia: General Lamadrid só na RSSSF (nota da tabela publicada ("Relegated")); marcado (não joga a edição seguinte)
 - rebaixados das fontes não reconhecidos como clube desta edição: Chacarita Juniors (RSSSF arg2012:2746; Chacarita Juniors, fora da edição)
 - rebaixados: Deportivo Italiano, General Lamadrid (fontes: RSSSF; Wikipédia)
-- W.O./pontos para o visitante — General Lamadrid 1-1 Sarmiento (2012-03-10): [Sarmiento won points 0-1]
+- W.O./pontos para o visitante — General Lamadrid 1-1 Sarmiento (2012-03-10): Sarmiento won points 0-1
 
 ### 2012/13
 

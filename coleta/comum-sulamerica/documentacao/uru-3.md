@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 2854 (2804 com placar); **gols:** 8148; **gols com autor:** 7320 (90%); **cartões:** 0.
 - **Clubes:** 73; **artilheiros:** 11 edições com artilheiro (11 linhas, com empates).
 - **Classificação final:** 31 edições; **tabelas publicadas guardadas para conferência:** 693 linhas.
-- **No banco:** sim; **último commit do pacote:** 95cd0159e.
+- **No banco:** sim; **último commit do pacote:** d7c683376.
 - **Observação da competição:** 3º nível uruguaio de 1913 a 2026, com o torneio de cada época: División Extra (1913-1941), Divisional Intermedia (1942-1971) e Segunda División Amateur e sucessoras (1972 em diante: Primera C, Liga Metropolitana Amateur, Segunda Divisional B Amateur, Primera Divisional Amateur, Tercera Divisional). Uma edição por título das listas da RSSSF. Jogos de 1996 em diante; antes, só o campeão (1994 com as tabelas). Os torneios do interior (OFI) ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -42,8 +42,8 @@ Fontes dos jogos por edição: trechos [(página da RSSSF, linha inicial, linha 
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 21.
-- **Edições com alguma tabela divergente** (8; motivo no relatório, na edição): 1996, 1997, 2000, 2004, 2009/10, 2010/11, 2013/14, 2014/15.
+- **Edições em que todas as tabelas fecham com os jogos:** 22.
+- **Edições com alguma tabela divergente** (7; motivo no relatório, na edição): 1996, 1997, 2004, 2009/10, 2010/11, 2013/14, 2014/15.
 - **Edições sem tabela para conferir** (82): 1913, 1914, 1915, 1916, 1917, 1918, 1919, 1920, 1921, 1922, 1923, 1924, 1926, 1927, 1928, 1930, 1931, 1932, 1933, 1934, 1935, 1936, 1937, 1938, 1939, 1940, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1952, 1953, 1954, 1955, 1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 2011/12.
 - **Edições com menos jogos que o esperado:** 1996 (32 de 40).
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
@@ -477,13 +477,14 @@ Registradas em `coleta/uru-3/explicacoes.py`; cada uma também aparece no relat�
 - **uru2024 · 2141:** «;: Joaquín» → «; Joaquín»: erro de digitação da página: ';:' entre os autores dos dois clubes
 - **uru2024 · 2423:** «[Dec 30. Paladino» → «[Dec 30, Paladino»: erro de digitação da página: ponto no lugar da vírgula da data
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 11)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 12)
 
 - **2006 · uru3-06:65:** [vale o placar de campo, gm = 0, gv = 2, nota = abandonado aos 50 min com 0-2; os 40 min restantes não foram jogados (sem importância para a classificação) e o resultado ficou (RSSSF uru3-06, linhas 65 a 68)] abandonado aos 50' com 0-2; o resultado ficou (uru3-06:68): um jogo só (URU3-019)
 - **2006 · uru3-06:68:** [descartado] a mesma partida da linha 65 (o 'result stood' de 01/11): sai (URU3-019)
 - **1999 · uru3-99:275:** [autores = ] 0-0; o texto entre colchetes é a escalação, não autores (uru3-99:276)
 - **1999 · uru3-99:289:** [autores = 20': Javier Méndez; 64': Jorge Grive] autores da linha 290; a linha 291 é a dos cartões vermelhos
 - **1999 · uru3-99:294:** [autores = 41': Eduardo Rodríguez] autor da linha 295; as linhas 296-305 são escalações
+- **2000 · uru3-00:140:** [wo_m, gm = 0, gv = 2] pontos para o Colón, gols do campo 0-2 na tabela da página ("points awarded to Colon (goals 0-2)", uru3-00:141; 1ª fase: Colón 17-10, Platense 18-7) (RC5-500)
 - **1998 · uru98:1107:** [decidido fora de campo, gm = 1, gv = 3, nota = 1-1 em campo; jogo dado ao Parque del Plata porque o Alto Perú escalou jogador irregular (RSSSF uru98, linhas 1107 e 1116-1117)] nota [*] da página (linhas 1116-1117): 1-1 em campo, 1-3 dado ao Parque del Plata
 - **1998 · uru98:1114:** [vale o placar de campo, gm = 1, gv = 0, nota = , sem_placar_campo = True] jogo normal, 1-0 (uru98:1114); a nota [*] é do Alto Perú x Parque del Plata (linha 1107)
 - **2006 · uru3-06:92:** [vale o placar de campo, gm = 1, gv = 0, autores = Sergio Bartora 29og, nota = abandonado aos 55 min e não continuado; o resultado valeu (uru3-06:92-95)] abandonado aos 55' com 1-0, não continuado; 'result stood' (uru3-06:92-95): vale 1-0

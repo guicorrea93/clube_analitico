@@ -10,13 +10,13 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 
 **Edições com jogos incompletos:** 1926 (torneio suspenso; a Wikipédia tem parte dos jogos), 1982, 1984, 1986, 1988-1991 (anos de Torneo Regional + Descentralizado: a RSSSF tem só as tabelas de parte das fases) e 2003 (as rodadas 16 e 17 do Clausura, jogadas com sub-20 durante a greve, foram anuladas). O que falta está na observação da edição.
 
-**Fora do pacote:** a Copa Perú, a Segunda División e a Intermedia, as ligas de reservas (que davam pontos de bônus de 1931 a 1934), o Torneo del Inca, a Copa Bicentenario, a Supercopa, as liguillas pré-Libertadores e pré-Sudamericana e os jogos de promoção contra clubes de baixo.
+**Fora do pacote:** a Copa Perú, a Segunda División e a Intermedia, as ligas de reservas (que davam pontos de bônus de 1931 a 1934; os jogos delas ficam fora, o bônus entra na ordem: D-267), o Torneo del Inca, a Copa Bicentenario, a Supercopa, as liguillas pré-Libertadores e pré-Sudamericana e os jogos de promoção contra clubes de baixo.
 
 **Fontes:** RSSSF (uma página por temporada e a lista de tabelas finais `peruhist.html`, em `data/coleta/per-1/rsssf/`: base de jogos de 1930-1942, 1968, 1969, 1975, 1978, 1980, 1981, 1983, 1984 e 1986 em diante, com fases, grupos, rodadas, datas e autores dos gols); Wikipédia em espanhol (jogos de 1926-1929, 1943-1967, 1982 e 1985, quase sempre em tabela de confrontos, sem rodada nem data; em `data/coleta/per-1/wikipedia/`); ESPN (liga `per.1`, 2005 em diante: hora, estádio, público, gols com minuto e cartões); Wikipédia em inglês (lista de campeões, segunda fonte do campeão e vice de 1912-1921). O ogol não tem jogos peruanos.
 
 **Clubes:** nome pelo qual o clube é conhecido no Brasil (Universitario, Melgar, César Vallejo, Binacional, UTC, CNI, ADT). Homônimos de outros países levam a cidade: Libertad de Trujillo, Internazionale de San Borja. O mesmo clube com outro nome fica com o atual: Federación Universitaria (até 1930) = Universitario; Sport Alianza = Alianza Lima; Sucre FBC = Mariscal Sucre; Inti Gas = Ayacucho; Total Clean = Total Chalaco; Real Garcilaso = Cusco FC; Colegio San Agustín = Deportivo San Agustín; Grau-Estudiantes (2004) = Estudiantes de Medicina. Aurich-Cañaña (fusão de 1994 a 1996) é clube à parte do Juan Aurich.
 
-**Regras:** o placar é o da fonte de base (RSSSF ou Wikipédia). Jogo decidido no tribunal leva o placar dado (`awd`), com o de campo na observação. Autores dos gols só entram quando a soma bate com o placar (senão ficam em `gols_texto`). Com a ESPN, os gols levam o minuto. Pontos: 2 por vitória até 1994 e 3 a partir de 1995; de 1931 a 1942 a vitória valia 3, o empate 2 e a derrota 1 (o `ajuste_pontos` desses anos parte dessa conta; de 1931 a 1934 a tabela soma ainda os pontos de bônus da liga de reservas).
+**Regras:** o placar é o da fonte de base (RSSSF ou Wikipédia). Jogo decidido no tribunal leva o placar dado (`awd`), com o de campo na observação. Autores dos gols só entram quando a soma bate com o placar (senão ficam em `gols_texto`). Com a ESPN, os gols levam o minuto. Pontos: 2 por vitória até 1994 e 3 a partir de 1995; de 1931 a 1942 a vitória valia 3, o empate 2 e a derrota 1 (o `ajuste_pontos` desses anos parte dessa conta; de 1931 a 1934 a tabela soma ainda os pontos de bônus da liga de reservas, um quarto dos pontos do time de reservas: pela D-267, a ordem de 1931 a 1934 é a da tabela oficial, com o bônus, e o bônus, fracionário, vai na observação de cada clube, fora de `pontos` e `ajuste_pontos`, que são inteiros).
 
 | Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |
 |---|---|---|---|---|---|---|---|
@@ -35,10 +35,10 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 | 1928 | 19 | 93 (93) | 369 | 0 | 1 / 2 | Alianza Lima | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1929 | 13 | 75 (75) | 259 | 0 | 0 / 1 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1930 | 12 | 24 (24) | 81 | 26 | 5 / 0 | Atlético Chalaco | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1931 | 12 | 66 (66) | 264 | 0 | 0 / 1 | Alianza Lima | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1931 | 12 | 66 (66) | 264 | 0 | 0 / 1 | Alianza Lima | calculada (números dos jogos; ordem da tabela oficial da RSSSF, peru31:18, com o bônus da liga de reservas) |
 | 1932 | 8 | 28 (28) | 116 | 0 | 1 / 0 | Alianza Lima | RSSSF (peru32) |
-| 1933 | 10 | 45 (45) | 191 | 0 | 0 / 1 | Alianza Lima | calculada (fase alcançada, pontos, saldo, gols pró) |
-| 1934 | 9 | 37 (37) | 98 | 0 | 0 / 1 | Universitario | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1933 | 10 | 45 (45) | 191 | 0 | 0 / 1 | Alianza Lima | calculada (números dos jogos; ordem da tabela oficial da RSSSF, peru33:22, com o bônus da liga de reservas) |
+| 1934 | 9 | 37 (37) | 98 | 0 | 0 / 1 | Universitario | calculada (números dos jogos; ordem da tabela oficial da RSSSF, peru34:18, com o bônus da liga de reservas) |
 | 1935 | 5 | 9 (6) | 31 | 12 | 1 / 0 | Sport Boys | RSSSF (peru35) |
 | 1937 | 10 | 45 (45) | 167 | 0 | 1 / 0 | Sport Boys | RSSSF (peru37) |
 | 1938 | 9 | 37 (37) | 133 | 0 | 1 / 0 | Deportivo Municipal | RSSSF (peru38) |
@@ -243,6 +243,7 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 ### 1931
 
 - a tabela publicada soma pontos de bônus da liga de reservas (um quarto dos pontos dela); a conferência usa só J V E D GP GC
+- RC5-476 e D-267 (Guilherme, 30/12/2026): a ordem é a da tabela oficial (peru31, "PT + bonus = PTS"; D-74): 3º Alianza Frigorífico (25 + 6,75 = 31,75), 4º Universitario (21 + 7,50), 5º Atlético Chalaco (25 + 3); abaixo, 7º Unión Buenos Aires, 8º Sportivo Unión, 9º Hidroaviación, 11º Lawn Tennis e 12º Ciclista Lima, como a página. Universitario e Ciclista Lima com -1 ponto (nota 2 da página: "deducted 1 point because of walk-over defeats"). Os números continuam os dos jogos (a tabela não fecha com eles: gols do Chalaco, do Tarapacá, do Unión Buenos Aires e do Sportivo Unión); o bônus, fracionário, vai na observação de cada clube
 - tabela publicada x jogos — peru31:18: Atlético Chalaco tabela [11, 6, 2, 3, 27, 25] jogos [11, 6, 2, 3, 26, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru31:18: Sportivo Tarapacá Ferrocarril tabela [11, 4, 2, 5, 20, 25] jogos [11, 4, 2, 5, 19, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — peru31:18: Unión Buenos Aires tabela [11, 4, 1, 6, 19, 25] jogos [11, 4, 1, 6, 19, 24] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
@@ -253,16 +254,19 @@ Gerado por `python coleta/per-1/importar.py`. Pacote em `data/coleta/per-1/pacot
 ### 1932
 
 - placar da RSSSF x Wikipédia em espanhol (PE-017): Ciclista Lima 2-2 Sporting Tabaco (es 0-0): fica a RSSSF, com a qual a tabela publicada fecha
+- D-267 (30/12/2026): a tabela oficial (peru32) soma o bônus da liga de reservas; a ordem com o bônus é a mesma da tabela sem ele (Ciclista Lima 16,50, Sportivo Unión e Sport Progreso 15,25): nada muda; o bônus vai na observação de cada clube
 
 ### 1933
 
 - placar da RSSSF x Wikipédia em espanhol (PE-017): Sportivo Unión 1-6 Tarapacá (es 1-3): fica a RSSSF, com a qual a tabela publicada fecha para os dois clubes
+- RC5-476 e D-267 (Guilherme, 30/12/2026): a ordem é a da tabela oficial (peru33, com o bônus da liga de reservas; D-74): 3º Ciclista Lima (17 + 5,50 = 22,50), 4º Mariscal Sucre (19 + 3,25), 5º Sport Boys (19 + 3). Os números continuam os dos jogos (a página dá 9 J ao Sport Progreso e ao Circolo, 8 no pacote); o bônus vai na observação de cada clube
 - tabela publicada x jogos — peru33:22: Sport Progreso tabela [9, 3, 1, 5, 13, 21] jogos [8, 3, 1, 4, 12, 20] — a diferença vem de Circolo Sportivo Italiano x Sport Progreso (1933-08-13), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru33:22: Circolo Sportivo Italiano tabela [9, 1, 3, 5, 11, 14] jogos [8, 1, 3, 4, 10, 13] — a diferença vem de Circolo Sportivo Italiano x Sport Progreso (1933-08-13), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - decidido fora de campo — Circolo Sportivo Italiano Sport Progreso (1933-08-13): originally 1-1, considered W.O. per both
 
 ### 1934
 
+- RC5-501 (30/12/2026): Circolo Sportivo Italiano com 4 pontos, como a tabela oficial (ajuste -5): "their 5 remaining matches were awarded to their opponents, Circolo gaining 0 pts" (peru34); o 9º lugar não muda. D-267: a ordem já era a da tabela oficial, com o bônus da liga de reservas (ORDEM_DA_PAGINA); o bônus vai na observação de cada clube
 - tabela publicada x jogos — peru34:18: Universitario tabela [8, 6, 1, 1, 14, 8] jogos [8, 6, 1, 1, 11, 5] — a diferença vem de Sporting Tabaco x Universitario (1934-09-30), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru34:18: Sporting Tabaco tabela [8, 3, 2, 3, 13, 14] jogos [8, 3, 2, 3, 11, 12] — a diferença vem de Sporting Tabaco x Universitario (1934-09-30), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — peru34:18: Ciclista Lima tabela [8, 1, 1, 6, 6, 20] jogos [8, 1, 1, 6, 5, 19] — a diferença vem de Universitario x Ciclista Lima (1934-11-04), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)

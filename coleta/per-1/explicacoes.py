@@ -342,8 +342,25 @@ EXPLICACOES: dict[str, list[str]] = {
              "confrontos os placares das duas não batem (Universitario x Ciclista Lima, Universitario x Unión Buenos Aires, "
              "Hidroaviación x Ciclista Lima) e os dois jogos ficam; falta um jogo do Atlético Chalaco"],
     "1931": ["a tabela publicada soma pontos de bônus da liga de reservas (um quarto dos pontos dela); a conferência usa só "
-             "J V E D GP GC"],
+             "J V E D GP GC",
+             "RC5-476 e D-267 (Guilherme, 30/12/2026): a ordem é a da tabela oficial (peru31, \"PT + bonus = PTS\"; D-74): "
+             "3º Alianza Frigorífico (25 + 6,75 = 31,75), 4º Universitario (21 + 7,50), 5º Atlético Chalaco (25 + 3); "
+             "abaixo, 7º Unión Buenos Aires, 8º Sportivo Unión, 9º Hidroaviación, 11º Lawn Tennis e 12º Ciclista Lima, como "
+             "a página. Universitario e Ciclista Lima com -1 ponto (nota 2 da página: \"deducted 1 point because of walk-over "
+             "defeats\"). Os números continuam os dos jogos (a tabela não fecha com eles: gols do Chalaco, do Tarapacá, do "
+             "Unión Buenos Aires e do Sportivo Unión); o bônus, fracionário, vai na observação de cada clube"],
 }
+EXPLICACOES.setdefault("1932", []).append(
+    "D-267 (30/12/2026): a tabela oficial (peru32) soma o bônus da liga de reservas; a ordem com o bônus é a mesma da tabela "
+    "sem ele (Ciclista Lima 16,50, Sportivo Unión e Sport Progreso 15,25): nada muda; o bônus vai na observação de cada clube")
+EXPLICACOES.setdefault("1933", []).append(
+    "RC5-476 e D-267 (Guilherme, 30/12/2026): a ordem é a da tabela oficial (peru33, com o bônus da liga de reservas; D-74): "
+    "3º Ciclista Lima (17 + 5,50 = 22,50), 4º Mariscal Sucre (19 + 3,25), 5º Sport Boys (19 + 3). Os números continuam os "
+    "dos jogos (a página dá 9 J ao Sport Progreso e ao Circolo, 8 no pacote); o bônus vai na observação de cada clube")
+EXPLICACOES.setdefault("1934", []).append(
+    "RC5-501 (30/12/2026): Circolo Sportivo Italiano com 4 pontos, como a tabela oficial (ajuste -5): \"their 5 remaining "
+    "matches were awarded to their opponents, Circolo gaining 0 pts\" (peru34); o 9º lugar não muda. D-267: a ordem já era a "
+    "da tabela oficial, com o bônus da liga de reservas (ORDEM_DA_PAGINA); o bônus vai na observação de cada clube")
 # RC5-395 e RC5-396 (revisão de 29/12/2026): o que muda na classificação
 EXPLICACOES.setdefault("1984", []).append(
     "RC5-395: os quatro jogos dos \"Playoffs\" do Regional (peru84, \"U.T.C. - Dep. Municipal 2-2, 1-1 (Pen: 5-3)\" e "

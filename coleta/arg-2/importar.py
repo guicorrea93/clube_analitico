@@ -174,6 +174,7 @@ def montar(e: Edicao, cps: dict[str, list[str]]) -> dict:
         log.append(f"campeão da lista da RSSSF não reconhecido: {camp_txt}")
     final = classificacao(e, p, calc, nivel, campeao, clubes)
     log += p.pop("log_punicoes", [])   # parecer de 23/12/2026, item 2 (ajustes_sul)
+    log += p.pop("log_ordem", [])   # RC5-475: a ordem da tabela da página (ordem_da_pagina)
     podio_oficial(e, final, campeao, log)
     # segunda fonte (Wikipédia em inglês): campeão e vice
     wc, wv = WIKI.get(e.temporada), VICES_WIKI.get(e.temporada)
@@ -193,6 +194,37 @@ def montar(e: Edicao, cps: dict[str, list[str]]) -> dict:
 FASE_PELA_TABELA: dict[str, str] = {}
 FORA_DA_TABELA: set[str] = set()
 TABELA_OFICIAL: set[str] = set()
+# RC5-498 (30/12/2026): edições em que a tabela da página da temporada desempata os clubes com os mesmos pontos e jogos
+# pela média de gols (goal average, gols pró / gols contra), em todos os pares em que média e saldo dão ordens diferentes
+# (conferido nas tabelas de todas as páginas arg2-*: nas de 1930, 1935, 1936, 1937, 1947 e 1965 há pares pelo saldo, e
+# elas ficam com o saldo). Na classificação calculada, a chave() desempata pela média (ordem_final, fases.desempate)
+MEDIA_DE_GOLS: dict[str, str] = {
+    "1931": "arg2-31:36 (Boca Alumni 31:17 acima do Progresista 40:22, 28 pts)",
+    "1933": "arg2-33:310 (Estrella Blanca 11:10 acima do Lomas 16:15, 11 pts)",
+    "1939": "arg2-39:74 (Barracas Central 32:28 acima do Sportivo Dock Sud 34:30, 21 pts)",
+    "1940": "arg2-40:30 (Unión 71:64 acima do Talleres 80:73, 34 pts)",
+    "1944": "arg2-44:192 (Estudiantes 70:126 acima do Defensores de Belgrano 50:100, 26 pts)",
+    "1949": "arg2-49:26 (Sportivo Dock Sud 77:76 acima do Talleres 88:87, 44 pts)",
+    "1959": "arg2-59:26 (Unión 63:48 acima do All Boys 69:54, 40 pts)",
+    "1960": "arg2-60:35 (Central Córdoba 49:72 acima do El Porvenir 45:67, 28 pts)",
+    "1964": "arg2-64:25 (Central Córdoba 28:16 acima do Lanús 35:21, 28 pts)",
+}
+# RC5-475 (30/12/2026; D-74 e D-263, item 4): a tabela da página com todos os clubes e os mesmos jogos, vitórias, empates
+# e derrotas dos jogos do pacote, mas com gols diferentes em alguns clubes (1959: Unión 63:48 na página, 63:50 nos jogos):
+# dentro da fase alcançada, a ordem dela (fases.ordem_pagina); os números continuam os dos jogos
+# RC5-477 (30/12/2026; D-74 e D-263): 1971, a Table da página (arg2-71, linha 25) põe o Almirante Brown (27 pts, 32:35) em 7º e
+# o Deportivo Morón (27, 26:27) em 8º, sem dizer o critério (nem saldo nem média de gols dão essa ordem): a ordem da página
+ORDEM_DA_PAGINA: dict[str, str] = {"1959": "arg2-59", "1971": "arg2-71"}
+
+
+def ordem_da_pagina(e: Edicao, p: dict, clubes: list[str], calc: dict) -> dict | None:
+    """A ordem da tabela da página ORDEM_DA_PAGINA (ordem_final.ordem_publicada: todos os clubes, os mesmos jogos)."""
+    pg = ORDEM_DA_PAGINA[e.temporada]
+    ts = [tb["t"] for tb in p["tabelas"] if tb.get("fonte") == pg and "t" in tb and not tb["t"].fase]
+    ordem, prova = ordem_final.ordem_publicada(ts, lambda n: clube(n, e.ano_inicio), clubes, {c: x[0] for c, x in calc.items()})
+    p.setdefault("log_ordem", []).append(f"RC5-475/D-74: ordem dentro da fase alcançada pela tabela da página ({pg}{prova})"
+                                         if ordem else f"RC5-475/D-74: tabela da página não usada ({pg}{prova})")
+    return ordem
 _NOME_LISTA: dict[str, str] = {}
 VICES: dict[str, str] = {}
 VICES_WIKI: dict[str, str] = {}
@@ -352,6 +384,10 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         reg = soma([j for j in p["jogos"] if j["fase"] in ("", "Apertura", "Clausura")], set(clubes))
         pts_reg = {c: x[1] * pv + x[2] for c, x in reg.items()}
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, lambda f: f in MATA, pv)
+        if e.temporada in MEDIA_DE_GOLS:   # RC5-498: o desempate da página é a média de gols
+            fases.desempate = "media"
+        if e.temporada in ORDEM_DA_PAGINA:   # RC5-475 (D-74; D-263, item 4): a ordem da tabela da página
+            fases.ordem_pagina = ordem_da_pagina(e, p, clubes, calc)
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, pts_reg.get(r["clube"], 0) + (r["ajuste"] or 0), r["gp"] - r["gc"], r["gp"],
                                                     j=reg.get(r["clube"], [0])[0]))   # D-247: os jogos dos mesmos pontos   # + a punicao (parecer de 23/12/2026, item 2)
         ordena_desempates(linhas, p["jogos"], nivel, lambda r: pts_reg.get(r["clube"], 0) + (r["ajuste"] or 0), pv, fases,

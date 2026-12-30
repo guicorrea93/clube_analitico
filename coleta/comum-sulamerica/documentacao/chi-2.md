@@ -5,10 +5,10 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 92, de 1935 a 2026; 20 sem jogos.
-- **Jogos:** 14339 (14327 com placar); **gols:** 39883; **gols com autor:** 6422 (16%); **cartões:** 0.
+- **Jogos:** 14339 (14328 com placar); **gols:** 39886; **gols com autor:** 6422 (16%); **cartões:** 0.
 - **Clubes:** 83; **artilheiros:** 9 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 76 edições; **tabelas publicadas guardadas para conferência:** 1743 linhas.
-- **No banco:** sim; **último commit do pacote:** 95cd0159e.
+- **No banco:** sim; **último commit do pacote:** d7c683376.
 - **Observação da competição:** 2ª divisão chilena de 1935 a 2026, com o torneio de cada época: Serie B (1935-1941, a divisão de baixo da liga profissional), División de Ascenso (1943-1948), División de Honor Amateur (1949-1951), Segunda División (1952-1995), Primera B (1996-2024) e Liga de Ascenso (2025 em diante). Uma edição por título da lista de campeões (RSSSF até 2020, Wikipédia em espanhol de 2021 em diante); 1997 com Apertura e Clausura e os torneios de Transición de 2013 e 2017 à parte. Jogos de 1952 a 1983 e de 1996 a 2026 (2012 e 2013/14 só as fases finais); de 1984 a 1995, as tabelas e as liguillas; antes de 1952, só o campeão e o vice.
 
 ## 2. Edições, fontes e regras
@@ -535,7 +535,7 @@ Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relat�
 - **2024 · wiki-es_2024:2896:** [wo_v, gm = None, gv = None, obs = não disputado (falta de garantias de segurança): o Tribunal deu a vitória à Universidad de Concepción ("Santiago Wanderers es perdedor de este partido por el marcador de 0 - 3")] não disputado; 0-3 do tribunal contra o Santiago Wanderers (nota da Wikipédia em espanhol, Primera B de Chile 2024): W.O. sem gols (D-59)
 - **2024 · wiki-es_2024:2217:** [gm = 1, gv = 0] 1-0 pela tabela da RSSSF (chile2024:793), pela tabela da própria Wikipédia (Deportes La Serena 42-15, Santiago Morning 35-35) e pelo transfermarkt; a linha do jogo na Wikipédia dá 2-1
 - **2002 · chile02:1659:** [fase = Desempate do 6º lugar, grupo = , rodada = None] "Sixth Place Playoff" (chile02:1658), desempate entre os empatados em 6º do grupo A: fora da tabela do grupo (que fecha com os 14 jogos de cada um)
-- **2009 · chile09:1519:** [wo_v, gm = 2, gv = 0] vitória dada ao Deportes Copiapó ("awarded 0-3, originally 2-0", chile09); com vencedor é "wo" (RC5-407)
+- **2009 · chile09:1519:** [decidido fora de campo, gm = 0, gv = 3, obs = placar em campo 2-0] vitória dada ao Deportes Copiapó, 0-3 ("awarded 0-3, originally 2-0", chile09; a tabela da página conta o 0-3: Copiapó 27-54) (RC5-407, RC5-500)
 
 ### Jogos acrescentados à mão (a página traz em texto corrido) (`EXTRAS`, 1)
 

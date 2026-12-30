@@ -53,6 +53,13 @@ CORRIGE: dict[tuple[str, str], dict] = {
                                     "motivo": f"VEN2-006: data pelo {_SW}; pênaltis 6-5 para o Barquisimeto SC pela {_LF} "
                                               "(\"VUELTA: Barquisimeto 1-0 Lara (p. 6-5)\") e pela notícia da liga de 06/12/2026 "
                                               "(\"sellaron el 6-5 final\")"},
+    # RC5-495 (30/12/2026): "Minervén FC awd América FC [awarded 3-0, America dns; annulled, América withdrew]": a vitória
+    # dada caiu com a desistência do América FC; a tabela do Clausura da página (AC Minervén FC Bolívar 14 8 4 2 37-15 28;
+    # "América FC withdrew") não conta o jogo: com ele seriam 15 J e 31 pontos
+    ("2007/08", "venez08:1470"): {"esp": "anulado", "gm": None, "gv": None,
+                                  "motivo": "RC5-495: \"awarded 3-0, America dns; annulled, América withdrew\" (RSSSF venez08): "
+                                            "jogo anulado, não conta; a tabela do Clausura dá ao Minervén 14 J, 8-4-2, 37-15, "
+                                            "28 pontos, sem ele"},
 }
 # VEN2-001, VEN2-017: tabelas da Wikipédia que saem (a fase regular está noutra tabela)
 TABELAS_FORA: dict[tuple[str, str], str] = {

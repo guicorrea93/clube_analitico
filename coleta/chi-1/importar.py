@@ -43,6 +43,11 @@ TOPS_FONTE: dict[str, str] = {}   # temporada -> fonte, quando não é a chileto
 # RC5-468 (30/12/2026): a ESPN escreve a mesma cidade de dois jeitos ("Valparaiso" e "Valparaíso", "Vina del Mar" e "Viña
 # del Mar") e às vezes com o país ("Yumbel, Chile"): fica a grafia com acento, a da maioria dos jogos da ESPN no Chile
 _CIDADE_ESPN = {"Valparaiso": "Valparaíso", "Vina del Mar": "Viña del Mar", "Yumbel, Chile": "Yumbel"}
+# RC5-502 (30/12/2026): estádios da ESPN fora do Chile (cadastro errado dela; 2005 Clausura e 2006 Apertura e Clausura, 6
+# jogos): da Alemanha, do Paraguai, da Venezuela e da Argentina. A RSSSF (chile05, chile06) não dá o estádio desses jogos e
+# não há Wikipédia da temporada na coleta: ficam sem estádio e sem cidade, com a nota
+_ESPN_FORA_DO_CHILE = {("Arena AufSchalke", "Gelsenkirchen"), ("Juan Canuto Pettengil", "Itauguá"),
+                       ("Luis Loreto Lira", "Valera"), ("Adolfo López", "Mar del Plata")}
 # 2005-apertura-0174 (revisão de 30/12/2026): "[at San Carlos de Apoquindo (stadium Univ. Católica)]" (chile05:509-510):
 # o estádio fica só com o nome; o que o parêntese diz vai para a observação, em português.
 # (temporada, "página:linha") -> (nota da página, estádio, observação)
@@ -524,8 +529,12 @@ def gravar(eds: list[dict]) -> None:
                 loc = outras_fontes._local(ge)
                 hora = loc.strftime("%H:%M") if loc.strftime("%H:%M") != "21:00" or ge["data_hora"][11:16] != "00:00" else None
                 data = data or loc.date().isoformat()
-                estadio = ge.get("estadio") or estadio
-                cidade = ge.get("cidade") or cidade
+                if (ge.get("estadio"), ge.get("cidade")) in _ESPN_FORA_DO_CHILE:   # RC5-502: a ESPN fora do Chile não vale
+                    obs.append(f"a ESPN dá o estádio {ge['estadio']} ({ge['cidade']}), fora do Chile (cadastro errado dela): "
+                               "fica sem estádio")
+                else:
+                    estadio = ge.get("estadio") or estadio
+                    cidade = ge.get("cidade") or cidade
                 cidade = "La Serena" if cidade == "Estadio La Portada" else cidade   # CH-024: a ESPN põe o estádio no lugar da cidade
                 cidade = _CIDADE_ESPN.get(cidade, cidade)   # RC5-468: a mesma cidade escrita de dois jeitos pela ESPN
                 publico = publico or (ge.get("publico") or None)

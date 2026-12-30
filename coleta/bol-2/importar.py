@@ -38,17 +38,20 @@ from campeoes_wiki import goleador_temporada  # noqa: E402
 
 PROMOCAO = "Desempate da promoção (contra a 1ª divisão)"
 # ordem das fases (quanto maior, mais longe o clube chegou). Os torneios do ano (Apertura e Clausura) ficam no nível 0 e as
-# fases dentro deles valem até 5: só a final do ano (sem prefixo) decide o título. Desempates, o grupo do rebaixamento e a
+# fases dentro deles valem até 6: só a final do ano (sem prefixo) decide o título. Desempates, o grupo do rebaixamento e a
 # promoção contra a 1ª divisão ficam no 0.
-NIVEL_FASE = {"": 0, "Mata-mata departamental": 0, "Quadrangular departamental": 0, "Segunda fase": 1, "Terceira fase": 2, "Desempate do 2º lugar": 0, "Desempate do acesso": 0, PROMOCAO: 0,
-              "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Fase preliminar": 2, "Oitavas de final": 2,
-              "Quartas de final": 3, "Quadrangulares semifinais": 4, "Liguillas": 4, "Fase final": 5, "Quadrangulares finais": 5,
-              "Hexagonal final": 5, "Semifinal": 5, "Final": 6}
+# RC5-494 (30/12/2026): o "Quadrangular departamental" (2026, só os classificados da Primeira fase de cada departamento)
+# ganhou nível próprio (1), acima da Primeira fase (D-02: fase alcançada); antes era 0 e o Deportivo Kivón (eliminado nele)
+# ficava abaixo de quem só jogou a Primeira fase. As fases de cima subiram um nível (a ordem entre elas não muda)
+NIVEL_FASE = {"": 0, "Mata-mata departamental": 0, "Quadrangular departamental": 1, "Segunda fase": 2, "Terceira fase": 3, "Desempate do 2º lugar": 0, "Desempate do acesso": 0, PROMOCAO: 0,
+              "Grupo do rebaixamento": 0, "Desempate do rebaixamento": 0, "Fase preliminar": 3, "Oitavas de final": 3,
+              "Quartas de final": 4, "Quadrangulares semifinais": 5, "Liguillas": 5, "Fase final": 6, "Quadrangulares finais": 6,
+              "Hexagonal final": 6, "Semifinal": 6, "Final": 7}
 
 
 def nivel_fase(f: str) -> int:
     if ": " in f:
-        return min(NIVEL_FASE.get(f.split(": ", 1)[1], 0), 5)
+        return min(NIVEL_FASE.get(f.split(": ", 1)[1], 0), 6)
     return NIVEL_FASE.get(f, 0)
 
 

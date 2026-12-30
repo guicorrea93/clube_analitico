@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 22586 (22565 com placar); **gols:** 69175; **gols com autor:** 21343 (31%); **cartões:** 26756.
 - **Clubes:** 53; **artilheiros:** 91 edições com artilheiro (111 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2047 linhas.
-- **No banco:** sim; **último commit do pacote:** 95cd0159e.
+- **No banco:** sim; **último commit do pacote:** d7c683376.
 - **Observação da competição:** 1ª divisão chilena de 1933 a 2025: uma edição por torneio que deu título de campeão (Apertura e Clausura em 1997, 2002-2009, 2011, 2012 e 2013/14-2016/17; Transición em 2013 e 2017; "2020" é a temporada 2020/21). Sem a Copa Chile, as liguillas e os jogos de promoção.
 
 ## 2. Edições, fontes e regras
@@ -595,6 +595,7 @@ regra. REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, �
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/chi-1.md`):
 
 - CH-028 (baixa) C datas e jogos do ogol incompletos — 1951-1957, 1959, 1964, 1967, 1969-1971, 1977, 1982: data/cache/ogol-chi-1/calendario_1977_37074_p1..p3.html: 50 jogos por página, sem p4 (o baixador para quando o ogol não devolve a página) | SUGESTÃO: baixar de novo as páginas que faltam (devagar) e casar as datas; fonte
+- RC5-502 (baixa) C estádio e cidade da ESPN fora do Chile — 2005 Clausura; 2006 Apertura; 2006 Clausura: RSSSF chile06 (l.303 'Colo Colo 7-2 Rangers', sem estádio de fora); os estádios citados são da Alemanha, do Paraguai, da Venezuela e da Argentina (cadastro errado da ESPN) | SUGESTÃO: não gravar estádio e cidade da ESPN 
 
 ## 10. Arquivos e comandos
 

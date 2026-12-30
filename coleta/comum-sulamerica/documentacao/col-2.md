@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 8556 (8556 com placar); **gols:** 20156; **gols com autor:** 614 (3%); **cartões:** 0.
 - **Clubes:** 91; **artilheiros:** 0 edições com artilheiro (0 linhas, com empates).
 - **Classificação final:** 40 edições; **tabelas publicadas guardadas para conferência:** 1057 linhas.
-- **No banco:** sim; **último commit do pacote:** 95cd0159e.
+- **No banco:** sim; **último commit do pacote:** d7c683376.
 - **Observação da competição:** Categoría Primera B, 2ª divisão colombiana, de 1991 (a primeira temporada) a 2025: uma edição por título da lista de campeões da RSSSF. 1995/96 e 1996/97 no calendário europeu, com o Torneo Adecuación de 1997 à parte; 2021 e 2025 com dois torneios (I e II). Em 2002 a Primera B foi jogada junto com o Torneo Nacional de Reservas: os times reservas dos clubes da 1ª entram como clube à parte ("<clube> (reservas)"). Jogos completos de 1995/96, 2000, 2001 e 2003 a 2025; parciais nos outros anos; 1993 e 1994 só com a ordem final.
 
 ## 2. Edições, fontes e regras
@@ -341,11 +341,6 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Colômbia)";
 - Sem jogos: 1993 e 1994 (só a ordem final da RSSSF). Jogos parciais: 1991, 1992 e 1995 (Wikipédia, com tabelas que não fecham com os próprios resultados), 1995/96 (a RSSSF tem 10 das 13 datas da Copa Concasa I), 1996/97 (jogos "Unk" sem placar; a Concasa II só com tabelas), 1997-1999 (só as fases finais), 2002 e 2004 (rodadas incompletas). Fonte que resolveria: jornais da época (El Tiempo).
 - Identidade dos clubes pelo artigo da Wikipédia em espanhol. A RSSSF diz que o Atlético Buenaventura virou o Unicosta em 1995; a Wikipédia os separa (ficaram separados). Pendência da col-copa: lá Depor FC e Atlético FC de Cali são dois clubes; o artigo é um só (na col-2 estão juntos); corrigir só com o ok do Guilherme.
 - Em 2000 e 2001 a 1ª fase (cuadrangulares regionais) fica sem grupo: a página não marca os grupos.
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/col-2.md`):
-
-- RC5-455 (alta) B pódio: 3º trocado por pontos por jogo sem grupos desiguais (D-263) — 2009; 2017: Wikipédia es, 'Tabla de reclasificación' (soma do ano): 2009 '2. Itagüí Ditaires 85 (50 PJ), 3. Deportivo Rionegro 84 (48)' (data/coleta/col-2/wikipedia/es_2009.txt:1260-1290); 2017 '2. Cúcuta Deportivo 40 PJ 66, Dif 19 
-- RC5-457 (media) B ordem fora do pódio contra a tabla de reclasificación (D-247 larga) — 2007; 2008; 2012; 2022; 2023; 2024: Wikipédia es 'Tabla de reclasificación': 2007 Patriotas, Valledupar, Depor Jamundí (= Atlético FC) nessa ordem; 2008 Depor Jamundí, Academia, Juventud Soacha; 2012 Cortuluá, Universitario, Deportivo Pereira: é a ordem de
 
 ## 10. Arquivos e comandos
 

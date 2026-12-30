@@ -94,7 +94,14 @@ def acerta_grupos(e: Edicao, p: dict) -> None:
     """CO-012 (1999 em diante, depois da conferência): nos quadrangulares semifinais, o grupo de cada jogo sai das tabelas
     publicadas da fase (cada tabela com clubes que as outras não têm é um grupo; sem rótulo, A, B na ordem); a 1ª fase sem
     tabelas de grupo fica sem grupo (é uma tabela só; os jogos herdavam o grupo dos quadrangulares). As outras fases ficam
-    como estão (a Copa Mustang de 1995-1997 tem tabelas parciais que enganariam a regra)."""
+    como estão (a Copa Mustang de 1995-1997 tem tabelas parciais que enganariam a regra).
+    RC5-497 (30/12/2026): também as Liguillas da Liga 3 (2025 e 2026), que vinham sem grupo (2026: a seção "Resultados" da
+    Wikipédia em espanhol, com o grupo numa coluna) ou todas no grupo "4" (2025: o último título "Group 4" da RSSSF antes
+    das rodadas): o grupo de cada jogo sai das tabelas de grupo publicadas (RSSSF 2025 "Group 1" a "Group 4", os mesmos
+    clubes dos grupos A a D da Wikipédia; Wikipédia 2026 "Grupo A" a "Grupo D"), com o nome A a D da Wikipédia. Na 1ª fase,
+    o clube que a tabela da página não traz (RSSSF 2026: a linha "-." dos excluídos Corazón de León e José María Arguedas
+    e o Juventud Santo Domingo, 16 J e 6-2-6, fora da tabela do grupo A) fica no grupo dos adversários que as tabelas
+    trazem, quando é um só e eles são mais da metade dos seus adversários da fase."""
     if e.ano_inicio < 1999:
         return
     tabs: dict[str, list[tuple[str, frozenset]]] = defaultdict(list)
@@ -102,12 +109,26 @@ def acerta_grupos(e: Edicao, p: dict) -> None:
         cs = frozenset(r["clube"] for r in tb["linhas"] if r["clube"])
         if cs and all(cs != x for _, x in tabs[tb["t"].fase]):
             tabs[tb["t"].fase].append((tb["t"].grupo, cs))
-    for fase in {f for f in {j["fase"] for j in p["jogos"]} if f == "" or f.split(": ")[-1] == "Quadrangulares semifinais"}:
+    for fase in {f for f in {j["fase"] for j in p["jogos"]}
+                 if f in ("", "Liguillas") or f.split(": ")[-1] == "Quadrangulares semifinais"}:
         ts = tabs.get(fase, [])
         disjuntas = len(ts) >= 2 and all(not (a & b) for k, (_, a) in enumerate(ts) for _, b in ts[k + 1:])
         nome = {c: (g or "ABCDEFGH"[k]) for k, (g, cs) in enumerate(ts) for c in cs} if disjuntas else {}
         if not nome:   # col-2: sem tabelas de grupo (2021-I, 2021-II), fica o grupo dos títulos da página
             continue
+        if fase == "Liguillas":   # RC5-497: "Group 1" a "Group 4" da RSSSF = grupos A a D da Wikipédia
+            nome = {c: ("ABCDEFGH"[int(g) - 1] if g.isdigit() else g) for c, g in nome.items()}
+        if fase == "":   # RC5-497: o clube fora das tabelas, pelo grupo dos adversários
+            adv: dict[str, set] = defaultdict(set)
+            for j in p["jogos"]:
+                if j["fase"] == fase:
+                    adv[j["m"]].add(j["v"])
+                    adv[j["v"]].add(j["m"])
+            base = dict(nome)   # (pela tabela; os dois excluídos de 2026 jogaram um contra o outro)
+            for c, os_ in sorted(adv.items()):
+                gs = [base[o] for o in os_ if o in base]
+                if c not in base and len(set(gs)) == 1 and 2 * len(gs) > len(os_):
+                    nome[c] = gs[0]
         for j in p["jogos"]:
             if j["fase"] == fase:
                 j["grupo"] = nome[j["m"]] if nome.get(j["m"]) and nome.get(j["m"]) == nome.get(j["v"]) else ""
@@ -224,6 +245,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         # D-02: fase alcançada; na fase final de liga (quadrangulares, hexagonal), a ordem dela; depois a campanha (CO-002)
         fases = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
         fases.ordem_pagina = ordem_da_pagina(e, p, clubes)   # D-263 e D-74 (RC5-462, RC5-463)
+        if fases.ordem_pagina:
+            posicao_no_grupo(p, fases)   # RC5-497
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
     if campeao and linhas and linhas[0]["clube"] != campeao and any(r["clube"] == campeao for r in linhas):
         c = next(r for r in linhas if r["clube"] == campeao)
@@ -238,6 +261,35 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
     return linhas
+
+
+def posicao_no_grupo(p: dict, fases: dict, fase: str = "Liguillas") -> None:
+    """RC5-497 (30/12/2026; D-74 e D-263, item 4): nas Liguillas da Liga 3 (2025 e 2026), entre os eliminados na mesma fase,
+    vale a posição no grupo da tabela publicada (com a bonificação da 1ª fase: "ajustar_puntos" da Wikipédia, "[+2]" da
+    RSSSF) e, entre os da mesma posição, a Tabla Acumulada (fases.ordem_pagina), no lugar dos pontos do grupo: o
+    ordem_fases compara os 1ºs (e os 2ºs...) de grupos diferentes pelos pontos da liguilla, e a ordem saía outra que a da
+    página (2026: Amigos Siempre Amigos acima do Melgar B; 2025: Alianza Lima B acima do Unión Santo Domingo). A posição é a
+    da tabela publicada mesmo quando ela não fecha com os jogos (2026, grupo C: gols do ASA e do Ucrania), porque os jogos
+    sem a bonificação dão outra ordem (2026, grupo D: Ecosem Pasco 1º pelo saldo; a página dá Melgar B, com +2). Só quando
+    as tabelas trazem todos os clubes da fase; senão fica o ordem_fases."""
+    pos: dict[str, int] = {}
+    vistos: list[frozenset] = []
+    for tb in p["tabelas"]:
+        if "t" not in tb or tb["t"].fase != fase:
+            continue
+        cs = frozenset(r["clube"] for r in tb["linhas"] if r["clube"])
+        if cs in vistos:   # a mesma tabela duas vezes na página
+            continue
+        vistos.append(cs)
+        for k, r in enumerate(x for x in tb["linhas"] if x["clube"]):
+            pos.setdefault(r["clube"], k)
+    clubes_f = {x for j in p["jogos"] if j["fase"] == fase for x in (j["m"], j["v"]) if x}
+    if not clubes_f or not clubes_f <= set(pos):
+        return
+    nf = nivel_fase(fase)
+    for c in clubes_f:
+        if c in fases and fases[c][0] == nf:
+            fases[c] = (nf, pos[c])
 
 
 def ordem_da_pagina(e: Edicao, p: dict, clubes: list[str]) -> dict | None:

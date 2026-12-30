@@ -327,7 +327,7 @@ Gerado por `python coleta/chi-3/importar.py`. Pacote em `data/coleta/chi-3/pacot
 
 - O "Playoff Tercera A" do começo (clubes da Tercera B pela vaga que sobrou) e o playoff contra a Tercera B do fim são desempates (fora da campanha).
 - rebaixados: Deportes Valdivia, Peñalolén (fontes: Wikipédia e RSSSF)
-- decidido fora de campo — Colchagua Deportes Temuco (2009-04-18): awarded 0-1, abandoned at
+- decidido fora de campo — Colchagua Deportes Temuco (2009-04-18): awarded 0-1, abandoned at 1-1 in 30'
 
 ### 2010
 

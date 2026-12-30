@@ -85,10 +85,12 @@ CORRIGE: dict[tuple[str, str], dict] = {
                                          "fora da tabela do grupo (que fecha com os 14 jogos de cada um)"},
     # RC5-407 (30/12/2026; plano de coleta e D-229): "San Luis  awd  Dep. Copiapó S.A. [in Limache; awarded 0-3, originally
     # 2-0]" (chile09:1507-1508): com vencedor é "wo" (o "awd" sem gols é a derrota para os dois: o Copiapó ficava com 27
-    # pontos, a página dá 30); o 2-0 de campo vai para a observação
-    ("2009", "chile09:1519"): {"gm": 2, "gv": 0, "esp": "wo_v",
-                               "motivo": "vitória dada ao Deportes Copiapó (\"awarded 0-3, originally 2-0\", chile09); com "
-                                         "vencedor é \"wo\" (RC5-407)"},
+    # pontos, a página dá 30); o 2-0 de campo vai para a observação.
+    # RC5-500 (30/12/2026): a página dá o placar oficial, 0-3, e a tabela dela o conta (Copiapó 27-54 gols, chile09; com o
+    # 2-0 de campo, 24-56): é "awd" 0-3 (plano de coleta: "os gols são o placar oficial"), o 2-0 de campo na observação
+    ("2009", "chile09:1519"): {"gm": 0, "gv": 3, "esp": "awd", "obs": "placar em campo 2-0",
+                               "motivo": "vitória dada ao Deportes Copiapó, 0-3 (\"awarded 0-3, originally 2-0\", chile09; a "
+                                         "tabela da página conta o 0-3: Copiapó 27-54) (RC5-407, RC5-500)"},
 }
 # CHI2-018 (parte 3b, 25/12/2026; D-75): artilheiro só onde a lista "Goleadores por torneo" da Wikipédia em espanhol (artigo
 # "Liga de Ascenso de Chile", es_principal.txt) e a página da temporada da RSSSF dão o mesmo jogador com os mesmos gols. Nas

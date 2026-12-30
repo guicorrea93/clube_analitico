@@ -200,6 +200,29 @@ def acerta_grupos(e: Edicao, p: dict) -> None:
         for j in p["jogos"]:
             if j["fase"] == fase:
                 j["grupo"] = nome[j["m"]] if nome.get(j["m"]) and nome.get(j["m"]) == nome.get(j["v"]) else ""
+    # RC5-503: fases em que o grupo de cada jogo sai das tabelas da página (rótulo da tabela -> rótulo do grupo)
+    for fase, renome in GRUPOS_PELA_TABELA.get(e.temporada, {}).items():
+        ts = tabs.get(fase, [])
+        assert len(ts) >= 2 and all(not (a & b) for k, (_, a) in enumerate(ts) for _, b in ts[k + 1:]), \
+            f"RC5-503: as tabelas de {fase!r} em {e.temporada} mudaram"
+        nome = {c: renome.get(g, g) for g, cs in ts for c in cs}
+        for j in p["jogos"]:
+            if j["fase"] == fase:
+                assert nome.get(j["m"]) and nome.get(j["m"]) == nome.get(j["v"]), \
+                    f"RC5-503: {j['m']} x {j['v']} fora dos grupos de {fase!r} ({e.temporada})"
+                j["grupo"] = nome[j["m"]]
+
+
+# RC5-503 (30/12/2026): 2008, os grupos depois da Second Phase (chile08:3240-3559). Os jogos herdavam o rótulo do título de
+# cima: o "Grupo Nº5 - Repechaje Phase" (os 6 perdedores do centro e do sul na Second Phase; chile08:3240) ficava sem
+# grupo, o "Grupo 5 - Norte" (os 2 do norte, Universidad Arturo Prat x Unión Bellavista; chile08:3335) com "5", e os quatro
+# "Relegation Groups" (chile08:3353-3389; 6, 4, 4 e 6 clubes) todos com "4" (o rótulo da última tabela, que vem antes das
+# rodadas). Agora o grupo de cada jogo é o da tabela da página que tem os dois clubes: "Repechaje" e "Repechaje Norte" (a
+# página chama os dois de "Grupo 5") e 1 a 4. A Primeira fase está certa: Group 1 com 14 clubes (26 rodadas) e Groups 2 a 4
+# com 8 (21 jogos, três turnos), chile08:2348-2399
+GRUPOS_PELA_TABELA: dict[str, dict[str, dict[str, str]]] = {
+    "2008": {"Grupo do rebaixamento": {"": "Repechaje", "5": "Repechaje Norte"}},
+}
 
 
 # CHI3-012 (24/12/2026): fase da Wikipédia que é outra coisa na edição. 2017 Transición: a "Final por el ascenso" (Melipilla,

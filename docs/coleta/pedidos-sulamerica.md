@@ -3385,3 +3385,101 @@ recomendação):
    BOL2-003, BOL2-010, BOL2-021, BOL3-006, PAR2-020, PAR3-006, CO-016 (agente 1), CO-020, CO-022, EC-017, ECU2-006 e
    ARG2-012. O RC5-408 fecha com o RC5-464.
 10. **Próximo:** esperar a reconferência. Nenhuma liga nova; nada de campeonato novo sem o Guilherme.
+
+## Recado — recado da revisão de 30/12 (3º): pódios do item 1, D-267, D-268/D-292 e os achados RC5-494 a 504 — 30/12/2026
+
+1. **O que foi feito:**
+   - **Item 1 (muda pódio):**
+     - RC5-474 (alto, arg-2 1932): o 1932-0033 "25 de Mayo wp-lp Sportsman [annulled]" passa de "wo" a "n/p" (CORRIGE
+       arg2-32:181, como os outros 13 "[annulled]" da página): 3º Sportivo Acassuso (24 J, 34), 4º 25 de Mayo (25 J, 33),
+       como a Table da página (a página dá 52:34 ao 25 de Mayo; o pacote 52:33, diferença que já existia);
+     - RC5-475 (alto): desempate pela média de gols (RC5-498, abaixo): arg-1 1919 Amateurs 3º Atlanta, River 4º (o 3º da
+       lista da Wikipédia no `podio_oficial` não desfaz mais o empate que a página resolve); arg-2 1959 3º Unión, All Boys
+       4º, pela ordem da tabela da página (arg2-59:558; os jogos dão 63:50 ao Unión e a página 63:48, então a média
+       sozinha não resolve);
+     - RC5-476 + D-267 (per-1 1931 e 1933): a ordem segue a tabela oficial da RSSSF, que soma o bônus da liga de reservas
+       (`ORDEM_DA_PAGINA` peru31:18 e peru33:22; o bônus lido do texto da página): 3º Alianza Frigorífico (1931) e
+       Ciclista Lima (1933); 1931 bate inteira com a página, com Universitario -1 e Ciclista Lima -1 (nota 2: "deducted 1
+       point because of walk-over defeats"); 1932 e 1934 já estavam na ordem da página e ganham só a nota. **O bônus não
+       entrou em `ajuste_pontos`:** ele é fracionário (6,75; 5,50...) e o banco guarda pontos e ajuste como inteiro
+       (`carregar_pacotes.num` faz `int()`); ficou na observação de cada clube, com o valor e o total da tabela oficial. É
+       o mesmo caso do CO-016 (agente 1);
+     - RC5-477 (arg-2 1971): 7º Almirante Brown, 8º Deportivo Morón, pela ordem da página (arg2-71:25 e 463).
+   - **Regras comuns:**
+     - D-268 e D-292 (`ordem_final._fases_comuns`): entre os do mesmo nível que não jogaram as mesmas fases, contam só as
+       fases que todos jogaram (a última fase de liga em comum; sem ela, os mata-matas em comum), e só quando as fases que
+       nem todos jogaram ficam abaixo das que contam (Repescagem antes das oitavas). Sem essa trava a regra pegava os
+       playoffs de outro torneio do ano (Apertura e Clausura da ven-1 e da par-1) e mudava 9 terceiros sem prova.
+       RC5-504: per-3 2015 a 2018 (2017: 9º Alfonso Ugarte, 10º Aguas Verdes, 11º Juan Aurich Pastor, 12º Laure Sur, 13º
+       Sport La Vid, 14º Carlos Stein); efeito também na bol-2 2024 (8 posições, eliminados nas oitavas e quartas, uns com
+       o Mata-mata departamental e outros não). ven-3 2011/12 fica como está (D-291);
+     - RC5-498 (desempate configurável, `fases.desempate = "media"`): arg-1 só nas edições em que a página fala em goal
+       average (1919 Asociación, arg19:41 e 236; 1919 Amateurs, arg19:346 e 531; 1950, arg50:45; 1953, arg53:36-38); a
+       arghist diz "1891-1955 Goal Average", mas as tabelas de 1924 Amateurs e 1927 desempatam pelo saldo, então o
+       intervalo não foi aplicado inteiro. arg-2: 1931, 1933, 1939, 1940, 1944, 1949, 1959, 1960 e 1964 (as páginas cuja
+       tabela desempata pela média em todos os pares); 1930, 1935, 1936, 1937, 1947 e 1965 ficam no saldo;
+     - RC5-499 (`rsssf_sul`: "abd" abre nota; continuação com placar fecha o colchete; "{" no lugar de "["; "]]"; "[May ?]"
+       não é autor; arg-3 sem colchete duplo): os 9 jogos do achado conferidos; de graça, ~15 notas cortadas ficaram
+       inteiras, 4 estádios limpos, e 21 jogos dados fora de campo da arg-1 perderam a nota falsa "jogo repetido". Duas
+       datas mudaram porque a linha de data deixou de ser lida como autor: arg-2 2009-10-0361 12/05 (ESPN) → 11/05/2010
+       (RSSSF "[May 11]"); arg-3 2006-07-0066 05/09 → 27/09/2006 ("[Sep 27]");
+     - RC5-500: chi-2 2009-0002 "awd" 0-3, com o 2-0 de campo na observação (o Copiapó fica 27-54, como a página); uru-3
+       2000-0040 W.O. do Colón com o placar de campo 0-2 contado na classificação (o Platense 18 gols pró; o Colón 10
+       contra na 1ª fase, como a página); uru-1 2014-15-0227 já vinha da tabela da página (35-43).
+   - **Achados (baixos):**
+     - RC5-494 (bol-2 2026): o "Quadrangular departamental" vira nível 1 (as fases de cima sobem um nível): quem chegou a
+       ele fica acima dos eliminados na Primeira fase; 20 posições (Deportivo Kivón 41º → 33º; ele foi 4º no Beni com 3
+       pts e saldo -22, por isso fica acima dos outros 4ºs com menos pontos);
+     - RC5-495 (ven-2 2007/08-0102 Minervén x América FC): "n/p", não conta (venez08:1470; a tabela do Clausura
+       venez08:1448 agora fecha); o Minervén segue vice (31 J, 48 pts);
+     - RC5-496 (ven-copa 2014-0007): "wo_v", vitória do Ureña SC (venez2015:626 e 644), local na ven-copa;
+     - RC5-497 (per-3 2025 e 2026): os 48 jogos das Liguillas de cada ano nos grupos A a D (e os 46 jogos de 2026 sem grupo
+       da 1ª fase, pelo grupo dos adversários); a ordem dentro da fase alcançada é a posição publicada no grupo (com o
+       bônus da 1ª fase) e depois a Tabla Acumulada (`posicao_no_grupo`, só na per-3 e só quando há Tabla Acumulada); o 3º
+       não muda (Universitario B 2025, Sporting Cristal B 2026). A tabela do grupo C de 2026 segue sem fechar com os jogos
+       (gols do ASA e do Ucrania);
+     - RC5-501 (per-1 1934): Circolo Sportivo Italiano com 4 pts e `ajuste_pontos` -5, com a nota ("Circolo gaining 0
+       pts"); segue 9º;
+     - RC5-502 (chi-1): 2005-clausura-0178, 2006-apertura-0065, 0071, 0089, 0126 e 2006-clausura-0033 sem estádio nem
+       cidade, com a nota "a ESPN dá o estádio X (cidade), fora do Chile"; a RSSSF não dá estádio (chile05:1189; chile06:240,
+       253, 305, 408, 795);
+     - RC5-503 (chi-3 2008): os grupos do rebaixamento pela tabela da página (Repechaje, Repechaje Norte e os Relegation
+       Groups 1 a 4, chile08:3240-3389). **A ordem não muda e não é erro:** os grupos da 1ª fase têm tamanhos diferentes
+       (14 e 8), é o caso da D-247 pela D-263, e pelos pontos por jogo o Peñalolén (43/27 = 1,593) fica acima do Mejillones
+       (49/31 = 1,581); o 95cd0159e já tinha esta ordem. Só com a 1ª fase (21 J cada) o Mejillones ficaria acima: decisão
+       de regra para a revisão.
+   - **D-291:** nada a fazer (ven-3 2011/12 fica com o Policía de Lara 3º). **D-293:** arg-1 e arg-2 sobem pelo
+     d7c683376; os 3 pódios do item 1 vêm neste commit.
+2. **Os terceiros que mudaram (contra o d7c683376), com o motivo:**
+   - arg-1 1919 Amateurs River Plate → Atlanta (RC5-475, média de gols);
+   - arg-2 1932 25 de Mayo → Sportivo Acassuso (RC5-474, jogo anulado);
+   - arg-2 1959 All Boys → Unión (RC5-475, tabela da página);
+   - per-1 1931 Atlético Chalaco → Alianza Frigorífico e 1933 Mariscal Sucre → Ciclista Lima (RC5-476, D-267).
+3. **Posições abaixo do pódio que mudaram (edição: número de clubes, motivo):**
+   - arg-1 1919 Amateurs (2: RC5-475);
+   - arg-2 1931, 1933, 1940, 1949 (2 cada: RC5-498, média de gols, conferem com a tabela da página); 1959 (7: RC5-475,
+     5º a 10º pela página); 1932 (2: RC5-474); 1971 (2: RC5-477);
+   - bol-2 2024 (8: D-268/D-292); 2026 (20: RC5-494);
+   - per-1 1931 (7) e 1933 (3): D-267;
+   - per-3 2015 (8), 2016 (8), 2017 (7), 2018 (11): D-292 (RC5-504); 2025 (6) e 2026 (8): RC5-497.
+4. **partida_id:** nenhum trocou de jogo, sumiu ou é novo em nenhuma das 53 competições.
+5. **Commit:** o deste recado (`Recado de 30/12 (3º), América do Sul: pódios, D-267, D-268/D-292, RC5-494 a 504`).
+   **Teste de carga:** os 14 pacotes que mudaram passam nos dois testes; a arg-1 segue com as 2 travas aceitas.
+6. **Competições que mudaram (14):** arg-1, arg-2, arg-3, bol-2, chi-1, chi-2, chi-3, chi-copa, per-1, per-3, uru-3, ven-2,
+   ven-3, ven-copa.
+7. **Para a revisão confirmar ou decidir:**
+   - D-267: o bônus fracionário ficou na observação (não em `ajuste_pontos`); gravá-lo pede o carregador aceitar
+     fração (agente 1, como no CO-016);
+   - gols de campo nos jogos dados fora de campo em que a página diz que os gols ficam ("goal records unchanged", "goals
+     stood"): gravar o placar de campo na linha "wo" contraria a D-229 (~25 jogos na uru-1, uru-2 e uru-3, entre eles o
+     uru-1 2014-15-0227); por ora a classificação segue a tabela da página e a linha fica como a D-229 manda;
+   - média de gols na Argentina: estender a arg-1 1891-1955 inteira (arghist), 1956-1966 (a média como 2º critério) e
+     1967-1970 (gols pró)? Não apliquei sem a tabela da temporada como prova;
+   - D-74 na arg-2: usar a ordem da página nas edições em que ela só difere nos gols (ex.: 1960)?
+   - as 2 datas do RC5-499 (arg-2 2009-10-0361 11/05/2010 e arg-3 2006-07-0066 27/09/2006, pela RSSSF);
+   - bol-2 2024: a D-268/D-292 mexeu em 8 posições (fora do caso citado);
+   - chi-3 2008: pontos por jogo da campanha toda (como está) ou só da 1ª fase?
+8. **Abertos antigos com o motivo da revisão:** CH-028, CHI2-013, CHI2-022, PER3-011, VEN2-012, VEN2-018, VEN2-020,
+   BOL2-003, BOL2-010, BOL2-021, BOL3-006, PAR2-020, PAR3-006, CO-016 (agente 1), CO-020, CO-022, EC-017, ECU2-006 e
+   ARG2-012.
+9. **Próximo:** esperar a reconferência. Nenhuma liga nova; nada de campeonato novo sem o Guilherme.

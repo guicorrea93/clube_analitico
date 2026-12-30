@@ -90,6 +90,25 @@ EXPLICACOES: dict[str, list[str]] = {
              "nome de 2026. O José María Arguedas (junho) e o Corazón de León (agosto) foram excluídos pela LINFA: os jogos "
              "que faltavam saem 0-3 (\"awarded\")."],
 }
+# RC5-497 (30/12/2026): os grupos das Liguillas e a ordem abaixo do pódio pela Tabla Acumulada (D-74, D-263 item 4)
+for _t, _txt in (
+        ("2025", "RC5-497: os 48 jogos das Liguillas, que vinham todos no grupo \"4\" (o último título \"Group 4\" da RSSSF "
+                 "antes das rodadas), ficam nos grupos A a D (as tabelas \"Group 1\" a \"Group 4\" da RSSSF, os mesmos clubes "
+                 "dos grupos A a D da Wikipédia em espanhol). Entre os eliminados na mesma fase, a posição no grupo publicada "
+                 "(com a bonificação da 1ª fase) e, na mesma posição, a Tabla Acumulada da Wikipédia em espanhol, no lugar dos "
+                 "pontos do grupo: 7º Unión Santo Domingo e 8º Alianza Lima B (2ºs de grupo, caídos nas quartas; antes ao "
+                 "contrário, pelo saldo do grupo); 9º Valle Sagrado e 10º Juventud Cautivo (3ºs); 15º Nuevo San Cristóbal e "
+                 "16º Deportivo Lute (4ºs). Pódio e rebaixados iguais"),
+        ("2026", "RC5-497: os 48 jogos das Liguillas, que vinham sem grupo (a Wikipédia dá o grupo numa coluna da seção "
+                 "\"Resultados\"), ficam nos grupos A a D das tabelas da página; os 46 jogos da 1ª fase sem grupo também (o "
+                 "Juventud Santo Domingo, fora da tabela do grupo A da RSSSF (16 J e 6-2-6 na linha), e os excluídos Corazón de León e "
+                 "José María Arguedas, na linha \"-.\" do grupo D, pelo grupo dos adversários). Entre os eliminados na mesma "
+                 "fase, a posição no grupo publicada (com a bonificação da 1ª fase: no grupo D o Melgar B é 1º com +2; pelos "
+                 "jogos seria o Ecosem Pasco, pelo saldo) e, na mesma posição, a Tabla Acumulada, no lugar dos pontos do "
+                 "grupo: 5º Melgar B e 6º Amigos Siempre Amigos (1ºs de grupo, caídos nas quartas); 11º Sporting Company e "
+                 "12º Universitario B (3ºs); 13º Deportivo Ucrania e 14º Juan Aurich, 15º Cultural Volante e 16º UD "
+                 "Ascensión (4ºs). Pódio e rebaixados iguais")):
+    EXPLICACOES.setdefault(_t, []).append(_txt)
 # PER3-011 (parte 3b do parecer de 23/12/2026): placares de volta da RSSSF que a Wikipédia em espanhol dá de outro jeito;
 # o classificado é o mesmo nas duas. Sem 3ª fonte (a Wikipédia em inglês e os espelhos copiam a es; a busca em 25/12/2026 não
 # achou súmula nem notícia dos jogos): fica a RSSSF, fonte de base de todos os jogos da edição

@@ -293,7 +293,33 @@ def _ler_edicao_rc5_459(copa: Copa, ed: EdicaoCopa):
     return jogos, tabelas
 
 
-_copa_rsssf.ler_edicao = _ler_edicao_rc5_459   # (o copa_rsssf.importar chama o ler_edicao do módulo)
+# RC5-496 (revisão de 30/12/2026): Copa Venezuela 2014, Preliminary Round: "Lotería del Táchira  w/o  Ureña SC"
+# (venez2015:626, sem placar nem nota). O leitor comum lê "w/o" como "awd" e, sem placar, era a derrota para os dois (D-229).
+# O Ureña SC é quem segue na copa (Round 1, Central & Occidental Group: "Ureña SC  3-2 1-3 Deportivo Táchira",
+# venez2015:644) e o Lotería del Táchira não joga mais: W.O. com vitória do Ureña SC ("wo_v", sem gols). Conserto local: o
+# copa_rsssf não sabe, só pelo "w/o", qual lado venceu
+_WO_RC5_496 = {("2014", "venez2015:626"): ("Lotería del Táchira", "Ureña SC", "wo_v")}
+
+
+def _ler_edicao_rc5_496(copa: Copa, ed: EdicaoCopa):
+    jogos, tabelas = _ler_edicao_rc5_459(copa, ed)
+    if copa.slug != SLUG:
+        return jogos, tabelas
+    for (t_, txt), (a, b, esp) in _WO_RC5_496.items():
+        if t_ != ed.temporada:
+            continue
+        alvo = [x for x in jogos if x.texto == txt]
+        assert len(alvo) == 1 and alvo[0].especial == "awd" and alvo[0].gm is None and alvo[0].gm_of is None and \
+            not alvo[0].nota and (alvo[0].mandante, alvo[0].visitante) == (a, b), f"RC5-496: a linha {txt} mudou"
+        x = alvo[0]
+        x.especial = esp
+        venc, perd = (b, a) if esp == "wo_v" else (a, b)
+        x.obs_corrige = (f"W.O.: vitória do {venc} (a página dá \"w/o\"; o {venc} joga a rodada seguinte e o {perd} não "
+                         "joga mais)")
+    return jogos, tabelas
+
+
+_copa_rsssf.ler_edicao = _ler_edicao_rc5_496   # (o copa_rsssf.importar chama o ler_edicao do módulo)
 
 COPA = Copa(slug=SLUG, competicao=COMPETICAO, edicoes=EDICOES, fases=FASES, linhas=linhas, clube=clube, clubes=CLUBES,
             autores=autores, campeoes_wiki=CAMPEOES_WIKI, fonte_pagina="https://www.rsssf.org/tablesv/{pagina}.html",

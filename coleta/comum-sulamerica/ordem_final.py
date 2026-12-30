@@ -6,7 +6,10 @@
   da RSSSF ou a "Tabla acumulada" da Wikipédia); a tabela de um torneio só (Apertura, Clausura, etapa) não é.
 - Ordem: campeão e vice; depois a fase alcançada; na mesma fase, a ordem da fase de liga mais alta que o clube jogou
   (hexagonal, quadrangular, grupo final; com dois grupos, os 1ºs, depois os 2ºs... e, entre eles, os pontos da fase);
-  quem caiu num mata-mata ou só jogou a fase de liga do ano vai pelos pontos da campanha toda, saldo e gols pró.
+  quem caiu num mata-mata ou só jogou a fase de liga do ano vai pelos pontos da campanha toda, saldo e gols pró. D-268 e
+  D-292 (30/12/2026): entre os da mesma fase alcançada que não jogaram as mesmas fases (isento, repescagem), só as fases
+  que todos jogaram (a última de liga; sem fase de liga em comum, os mata-matas em comum). RC5-498: o desempate depois
+  dos pontos pode ser a média de gols (fases.desempate = "media"), nas edições em que a página o dá.
 
 Uso: tabela_da_edicao(p, clubes, calc) -> tabela publicada ou None; ordem_fases(p, jogos, nivel_fase, mata) ->
 {clube: posição na fase de liga mais alta}; chave(...) -> chave de ordenação.
@@ -28,9 +31,9 @@ def tabela_da_edicao(p: dict, clubes: list[str], calc: dict, pode=lambda tb: Tru
     return max(cands, key=lambda tb: tb["t"].linha if "t" in tb else 0, default=None)
 
 
-def _tabela_jogos(js: list[dict], pv: int) -> dict[str, list[int]]:
-    """Pontos, saldo e gols pró de cada clube nos jogos de uma fase (W.O. vale vitória)."""
-    t: dict[str, list[int]] = defaultdict(lambda: [0, 0, 0])
+def _tabela_jogos(js: list[dict], pv: int, com_j: bool = False) -> dict[str, list[int]]:
+    """Pontos, saldo e gols pró de cada clube nos jogos de uma fase (W.O. vale vitória); com_j: e o número de jogos."""
+    t: dict[str, list[int]] = defaultdict(lambda: [0, 0, 0, 0] if com_j else [0, 0, 0])
     for j in js:
         if j.get("esp") in ("anulado", "n/p", "abd") or not j["m"] or not j["v"]:
             continue
@@ -46,6 +49,8 @@ def _tabela_jogos(js: list[dict], pv: int) -> dict[str, list[int]]:
             t[a][0] += pv if r > 0 else 1 if r == 0 else 0
             t[a][1] += ga - gb
             t[a][2] += ga
+            if com_j:
+                t[a][3] += 1
     return t
 
 
@@ -78,13 +83,21 @@ class Fases(dict):
       (D-263: os pontos por jogo só entre os eliminados na mesma fase vindos de grupos de tamanhos diferentes);
     - terceiro: {vencedor: 0, perdedor: 1} da disputa do 3º lugar (D-263, item 5; RC5-454);
     - ordem_pagina: {clube: posição} da classificação que a página publica para a edição (Tabla Acumulada, Tabla de
-      reclasificación), que a liga põe depois do ordem_fases (D-263 e D-74; RC5-455, RC5-462)."""
+      reclasificación), que a liga põe depois do ordem_fases (D-263 e D-74; RC5-455, RC5-462);
+    - num_fase e ordem_fase: {clube: {fase: [pontos, saldo, gols pró, jogos]}} e {fase: (nível, 1º jogo)}, para a D-268 e a
+      D-292 (a chave() compara só as fases que todos os eliminados juntos jogaram; _fases_comuns);
+    - desempate: o critério oficial depois dos pontos, "saldo" (saldo e gols pró, o de hoje) ou "media" (a média de gols,
+      gols pró / gols contra, depois os gols pró: o "goal average" das edições antigas da Argentina, RC5-498), que a liga
+      põe nas edições em que a página o dá."""
     grupos_desiguais: bool = False
     fases_do_clube: dict = {}
     fases_liga: set = set()
     tam_grupo: dict = {}
     terceiro: dict = {}
     ordem_pagina: dict | None = None
+    num_fase: dict = {}
+    ordem_fase: dict = {}
+    desempate: str = "saldo"
 
 
 def grupos_desiguais(jogos: list[dict]) -> bool:
@@ -188,11 +201,21 @@ def ordem_fases(p: dict, jogos: list[dict], nivel_fase: dict[str, int], mata, pv
                         (any(j.get("grupo") for j in js) or de_pontos_corridos(js))}
     saida.terceiro = terceiro_lugar(jogos)
     saida._ppj = {}
+    saida._d268 = {}
     # fases do mesmo nível (2ª e 3ª fase do ecu-1 1986): vale a jogada por último (ordem dos jogos); antes a ordem saía do
     # set e mudava de uma execução para outra (hash dos textos), e com ela a classificação (achado na correção da RC5-023)
     primeira = {}
     for k, j in enumerate(jogos):
         primeira.setdefault(j["fase"], k)
+    # D-268 e D-292 (Guilherme, 30/12/2026): os números de cada clube em cada fase, para comparar os eliminados juntos só
+    # nas fases que todos jogaram (chave, _fases_comuns)
+    nf_c: dict[str, dict] = defaultdict(dict)
+    for f, js in por_fase.items():
+        if not _fora_da_comparacao(f):
+            for c, x in _tabela_jogos(js, pv, com_j=True).items():
+                nf_c[c][f] = x
+    saida.num_fase = dict(nf_c)
+    saida.ordem_fase = {f: (nivel_fase.get(f, 0), primeira[f]) for f in por_fase}
     for f in sorted(fases, key=lambda f: (nivel_fase.get(f, 0), primeira.get(f, 0))):
         js = [j for j in jogos if j["fase"] == f]
         grupos: dict[str, list[tuple[str, int, int, int]]] = defaultdict(list)   # grupo -> [(clube, pts, saldo, gp)]
@@ -336,6 +359,54 @@ def por_jogo(nivel: dict, fases: dict, n: int) -> bool:
     return r
 
 
+def _fases_comuns(nivel: dict, fases: dict, n: int) -> tuple[frozenset, bool] | None:
+    """D-268 (Guilherme, 30/12/2026): o clube isento de uma fase não perde por não tê-la jogado: entre os que chegaram à
+    mesma fase (o nível n), a ordem é pelos pontos da última fase de liga que todos jogaram, não pela campanha toda (as
+    fases de liga do mesmo nível somam: Apertura e Clausura). D-292 (30/12/2026): quando as fases que todos jogaram são só
+    mata-mata, contam só os jogos delas (a Repescagem fica fora: per-3 2015-2018, RC5-504).
+    Só quando os clubes do nível não jogaram todos as mesmas fases (fora desempates e o grupo do rebaixamento): com as
+    mesmas fases, a campanha toda, como antes (D-02). Devolve (as fases que contam, pontos por jogo?) ou None (a campanha).
+    Os pontos por jogo (D-247/D-263) só se, numa dessas fases, os clubes vêm de grupos de tamanhos diferentes."""
+    cache = getattr(fases, "_d268", None)
+    ch = (id(nivel), n)
+    if cache is not None and ch in cache:
+        return cache[ch]
+    fdc = getattr(fases, "fases_do_clube", {}) or {}
+    cs = [c for c, x in nivel.items() if x == n]
+    r = None
+    if len(cs) >= 2 and all(c in fdc for c in cs) and \
+            len({fdc[c] for c in cs}) > 1 and getattr(fases, "num_fase", None):
+        comuns = frozenset.intersection(*(fdc[c] for c in cs))
+        liga = comuns & (getattr(fases, "fases_liga", set()) or set())
+        of = getattr(fases, "ordem_fase", {}) or {}
+        if liga:
+            topo = max(of.get(f, (0, 0))[0] for f in liga)
+            conta = frozenset(f for f in liga if of.get(f, (0, 0))[0] == topo)
+        else:
+            conta = comuns
+        # isento é quem entrou depois: as fases que nem todos jogaram ficam todas abaixo (nível menor) das que contam (a
+        # Repescagem antes das oitavas, a 1ª fase antes da 2ª). Fases de outro torneio do ano (o mata-mata do Apertura,
+        # a final do Clausura, ven-1 2016) ou acima das que contam não são isenção: a campanha toda, como antes
+        resto = frozenset().union(*(fdc[c] for c in cs)) - comuns
+        if conta and not all(of.get(f, (0, 0))[0] < min(of.get(g, (0, 0))[0] for g in conta) for f in resto):
+            conta = frozenset()
+        if conta:
+            tg = getattr(fases, "tam_grupo", {}) or {}
+            ppj = getattr(fases, "grupos_desiguais", False) and \
+                any(len({tg[c][f] for c in cs if f in tg.get(c, {})}) > 1 for f in conta)
+            r = (conta, ppj)
+    if cache is not None:
+        cache[ch] = r
+    return r
+
+
+def _media(gp: int, sg: int):
+    """Média de gols (gols pró / gols contra; sem gol contra, acima de qualquer média, pelos gols pró)."""
+    from fractions import Fraction
+    gc = gp - sg
+    return Fraction(gp, gc) if gc > 0 else Fraction(10 ** 6 + gp)
+
+
 def chave(c: str, nivel: dict, fases: dict, pts: int, sg: int, gp: int, j: int | None = None) -> tuple:
     """Ordenação pela D-02: fase alcançada; na fase de liga mais alta que o clube jogou (se é a do seu nível), a posição
     nela; depois os pontos da campanha toda, saldo e gols pró (o critério oficial das ligas da América do Sul).
@@ -349,7 +420,11 @@ def chave(c: str, nivel: dict, fases: dict, pts: int, sg: int, gp: int, j: int |
        da fase alcançada, no lugar dos números da campanha, depois da ordem da fase de liga mais alta do nível (D-02; D-74;
        RC5-455, RC5-457, RC5-462): antes dela, a tabla de reclasificación (só pontos) desfazia a ordem dos quadrangulares
        da col-2 (2016, 2018, 2021-II: o 3º mudava);
-    5) o vencedor da disputa do 3º lugar fica acima do perdedor (fases.terceiro; RC5-454).
+    5) o vencedor da disputa do 3º lugar fica acima do perdedor (fases.terceiro; RC5-454);
+    6) D-268 e D-292 (30/12/2026): entre os do mesmo nível que não jogaram todos as mesmas fases (o isento de uma fase, quem
+       veio da repescagem), no lugar da campanha toda, os números só das fases que todos jogaram (_fases_comuns);
+    7) o desempate depois dos pontos: saldo e gols pró, ou a média de gols onde a liga põe fases.desempate = "media"
+       (RC5-498: o goal average das edições antigas da Argentina).
     j: os jogos da campanha (os mesmos dos pontos). Sem j (ou j = 0), os números crus."""
     from fractions import Fraction
     f = fases.get(c)
@@ -357,8 +432,23 @@ def chave(c: str, nivel: dict, fases: dict, pts: int, sg: int, gp: int, j: int |
     t3 = (getattr(fases, "terceiro", {}) or {}).get(c, 2)
     op = getattr(fases, "ordem_pagina", None)
     pg = (op.get(c, 999),) if op else ()
+    media = getattr(fases, "desempate", "saldo") == "media"
+    if (fc := _fases_comuns(nivel, fases, nivel[c])) is not None:   # D-268, D-292
+        conta, ppj = fc
+        x = [0, 0, 0, 0]
+        for fs, y in (getattr(fases, "num_fase", {}) or {}).get(c, {}).items():
+            if fs in conta:
+                x = [a + b for a, b in zip(x, y)]
+        pts, sg, gp, j = x
+        if ppj and j:
+            return (-nivel[c], t3, *na_fase, *pg, -Fraction(pts, j), -Fraction(sg, j), -Fraction(gp, j), c)
+        if media:
+            return (-nivel[c], t3, *na_fase, *pg, -pts, -_media(gp, sg), -gp, c)
+        return (-nivel[c], t3, *na_fase, *pg, -pts, -sg, -gp, c)
     if j and None not in (pts, sg, gp) and por_jogo(nivel, fases, nivel[c]):
         return (-nivel[c], t3, *na_fase, *pg, -Fraction(pts, j), -Fraction(sg, j), -Fraction(gp, j), c)
+    if media and None not in (pts, sg, gp):
+        return (-nivel[c], t3, *na_fase, *pg, -pts, -_media(gp, sg), -gp, c)
     return (-nivel[c], t3, *na_fase, *pg, -pts, -sg, -gp, c)
 
 

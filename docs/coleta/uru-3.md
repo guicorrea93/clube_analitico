@@ -101,7 +101,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 | 1997 | 10 | 57 (57) | 154 | 0 | 1 / 1 | El Tanque Sisley | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1998 | 8 | 45 (45) | 154 | 140 | 2 / 0 | Cerrito | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1999 | 11 | 70 (70) | 208 | 200 | 2 / 0 | Villa Teresa | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2000 | 11 | 61 (61) | 196 | 194 | 1 / 1 | Colón de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2000 | 11 | 61 (61) | 196 | 194 | 2 / 0 | Colón de Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2001 | 9 | 40 (40) | 119 | 103 | 1 / 0 | La Luz | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2002 | 8 | 41 (41) | 122 | 113 | 2 / 0 | Uruguay Montevideo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2003 | 7 | 39 (39) | 124 | 120 | 1 / 0 | La Luz | RSSSF (uru3-03) |
@@ -493,8 +493,7 @@ Gerado por `python coleta/uru-3/importar.py`. Pacote em `data/coleta/uru-3/pacot
 
 ### 2000
 
-- tabela publicada x jogos — uru3-00:20: Colón de Montevideo tabela [10, 6, 3, 1, 17, 10] jogos [10, 6, 3, 1, 17, 8] — a diferença vem de Colón de Montevideo x Platense de Montevideo (2000-09-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — uru3-00:20: Platense de Montevideo tabela [10, 4, 3, 3, 18, 7] jogos [10, 4, 3, 3, 16, 7] — a diferença vem de Colón de Montevideo x Platense de Montevideo (2000-09-02), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- corrigido — Colón de Montevideo x Platense de Montevideo (2000-09-02): pontos para o Colón, gols do campo 0-2 na tabela da página ("points awarded to Colon (goals 0-2)", uru3-00:141; 1ª fase: Colón 17-10, Platense 18-7) (RC5-500)
 - W.O./pontos para o mandante — Colón de Montevideo Platense de Montevideo (2000-09-02): finished 0-2; points awarded to Colon (goals 0-2) as Carlos López (Platense) not eligible
 
 ### 2001

@@ -79,6 +79,12 @@ CORRIGE: dict[tuple[str, str], dict] = {
                  ("m", "Luis Silba", 63, "penalti", "Wikipédia (es)"), ("v", "Brian Orosco", 75, "penalti", "Wikipédia (es)")],
         "motivo": "Deportivo Madryn 3-1 Deportivo Maipú (14/11/2026, reducido): suspenso aos 81' com 3-1; o Tribunal de "
                   "Disciplina da AFA deu o jogo por terminado com esse placar (es); autores pela es (RC5-149)"},
+    # RC5-474 (30/12/2026): "25 de Mayo wp-lp Sportsman [annulled]" (arg2-32, linha 181) é jogo anulado, como os outros
+    # "[annulled]" do Sportsman e do Del Plata da página (que perderam a filiação): fora da soma; com ele a Table da página
+    # fecha (25 de Mayo 25 J 14-5-6 33 pts, 4º; Acassuso 34, 3º)
+    ("1932", "arg2-32:181"): {"esp": "anulado", "motivo": "\"wp-lp [annulled]\": vitória anulada (o Sportsman perdeu a filiação "
+                                                          "e seus jogos foram anulados); a Table da página não conta o jogo "
+                                                          "(25 de Mayo 25 J, 33 pts) (RC5-474)"},
 }
 EXTRAS: dict[str, list[dict]] = {}
 EXPLICACOES: dict[str, list[str]] = {

@@ -46,7 +46,7 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 | 2004/05 | 11 | 224 (224) | 638 | 569 | 2 / 0 | Aragua FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2005/06 | 16 | 205 (205) | 559 | 555 | 3 / 0 | Portuguesa FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2006/07 | 16 | 219 (219) | 620 | 620 | 3 / 0 | Atlético El Vigía | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
-| 2007/08 | 12 | 181 (181) | 572 | 534 | 1 / 5 | Zulia FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 2007/08 | 12 | 181 (181) | 569 | 534 | 2 / 4 | Zulia FC | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2008/09 | 16 | 226 (226) | 635 | 0 | 2 / 0 | Unión Atlético Trujillo | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2009/10 | 17 | 257 (256) | 773 | 0 | 2 / 0 | Atlético Venezuela | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 2010/11 | 20 | 317 (317) | 933 | 0 | 2 / 0 | Llaneros de Guanare | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -224,12 +224,11 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 - tabela publicada x jogos — venez08:1106: UCLA FC tabela [16, 5, 4, 7, 20, 25] jogos [16, 6, 3, 7, 22, 26] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — venez08:1106: Unión Atlético Trujillo tabela [16, 4, 5, 7, 23, 25] jogos [16, 3, 5, 8, 21, 28] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — venez08:1116: Minervén tabela [16, 3, 7, 6, 25, 24] jogos [16, 4, 7, 5, 28, 22] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — venez08:1448: Minervén tabela [14, 8, 4, 2, 37, 15] jogos [15, 9, 4, 2, 40, 15] — sobram 1 jogo(s) do clube na página
 - tabela publicada x jogos — venez08:1743: Policía de Lara tabela [31, 20, 5, 6, 53, 40] jogos [31, 19, 6, 6, 51, 39] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — venez08:1743: Unión Atlético Trujillo tabela [31, 9, 7, 15, 44, 49] jogos [31, 8, 7, 16, 42, 52] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — venez08:1743: UCLA FC tabela [31, 6, 9, 16, 32, 57] jogos [31, 7, 8, 16, 34, 58] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — venez08:1752: Minervén tabela [30, 11, 11, 8, 62, 39] jogos [31, 13, 11, 7, 68, 37] — a diferença vem de Minervén x América FC (Venezuela) (2008-01-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — venez08:1752: América FC (Venezuela) tabela [16, 0, 1, 15, 8, 55] jogos [17, 0, 1, 16, 8, 58] — a diferença vem de Minervén x América FC (Venezuela) (2008-01-20), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- tabela publicada x jogos — venez08:1752: Minervén tabela [30, 11, 11, 8, 62, 39] jogos [30, 12, 11, 7, 65, 37] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- corrigido — Minervén x América FC (Venezuela) (2008-01-20): RC5-495: "awarded 3-0, America dns; annulled, América withdrew" (RSSSF venez08): jogo anulado, não conta; a tabela do Clausura dá ao Minervén 14 J, 8-4-2, 37-15, 28 pontos, sem ele
 - rebaixados: RSSSF x Wikipédia: América FC (Venezuela) só na RSSSF (nota da tabela publicada ("Relegated")); marcado (não joga a edição seguinte)
 - rebaixados das fontes não reconhecidos como clube desta edição: América
 - rebaixados: América FC (Venezuela), Atlético Turén (fontes: RSSSF; Wikipédia e RSSSF)
@@ -237,7 +236,7 @@ Gerado por `python coleta/ven-2/importar.py`. Pacote em `data/coleta/ven-2/pacot
 - decidido fora de campo — América FC (Venezuela) Atlético PDVSA Gas (2007-10-21): in San Tomé; awarded 0-3, América dns
 - abandonado/suspenso, sem valer — Atlético PDVSA Gas Zulia FC (2007-10-27): abandoned at 0-0 in 26'
 - decidido fora de campo — Caracas FC (reservas) América FC (Venezuela) (2007-11-03): awarded 3-0, America dns
-- decidido fora de campo — Minervén América FC (Venezuela) (2008-01-20): awarded 3-0, America dns; annulled, América withdrew
+- anulado — Minervén América FC (Venezuela) (2008-01-20): awarded 3-0, America dns; annulled, América withdrew
 - não jogado — América FC (Venezuela) Atlético PDVSA Gas (2008-01-27)
 - não jogado — América FC (Venezuela) UCLA FC (2008-02-09)
 - decidido fora de campo — SD Centro Ítalo Atlético Turén (2008-04-05): awarded 3-0, Turén dns

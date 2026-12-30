@@ -105,7 +105,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2007,4,Semifinal,mata_mata,,ida_volta,
 2007,5,Final,mata_mata,,ida_volta,
 2008,1,Primeira fase,grupos,4,pontos_corridos,
-2008,2,Grupo do rebaixamento,grupos,2,pontos_corridos,
+2008,2,Grupo do rebaixamento,grupos,6,pontos_corridos,
 2008,3,Segunda fase,liga,,pontos_corridos,
 2008,4,Fase final,liga,,pontos_corridos,
 2009,1,Primeira fase,grupos,2,pontos_corridos,

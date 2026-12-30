@@ -547,6 +547,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 
 - tabela publicada x jogos — arg2-32:31: Sportivo Dock Sud tabela [25, 17, 5, 3, 54, 22] jogos [25, 17, 5, 3, 53, 22] — a diferença vem de Sportivo Dock Sud x 25 de Mayo (1932-12-08), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
 - tabela publicada x jogos — arg2-32:31: 25 de Mayo tabela [25, 14, 5, 6, 52, 34] jogos [25, 14, 5, 6, 52, 33] — a diferença vem de Sportivo Dock Sud x 25 de Mayo (1932-12-08), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
+- corrigido — 25 de Mayo x Sportsman (1932-05-08): "wp-lp [annulled]": vitória anulada (o Sportsman perdeu a filiação e seus jogos foram anulados); a Table da página não conta o jogo (25 de Mayo 25 J, 33 pts) (RC5-474)
 - rebaixados: Albion (Argentina), San Fernando, Unión de Caseros (fontes: RSSSF)
 - anulado — San Telmo 3-2 Sportsman (1932-04-10): annulled
 - anulado — Del Plata 3-1 Gimnasia y Esgrima de Lanús (1932-04-10): annulled
@@ -556,7 +557,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - anulado — Del Plata 1-0 Sportivo Acassuso (1932-04-24): annulled
 - anulado — Del Plata 0-1 25 de Mayo (1932-05-01): annulled
 - anulado — Sportsman 1-1 San Fernando (1932-05-01): annulled
-- W.O./pontos para o mandante — 25 de Mayo Sportsman (1932-05-08): annulled
+- anulado — 25 de Mayo Sportsman (1932-05-08): annulled
 - anulado — Albion (Argentina) 1-2 Del Plata (1932-05-08): annulled
 - anulado — Del Plata 2-3 Gutenberg (1932-05-22): annulled
 - não jogado — General San Martín Sportsman (1932-05-22)
@@ -989,6 +990,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-59:23: Nueva Chicago tabela [34, 14, 7, 13, 71, 65] jogos [34, 14, 7, 13, 70, 63] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-59:23: Talleres de Remedios de Escalada tabela [34, 8, 10, 16, 52, 60] jogos [34, 8, 10, 16, 50, 59] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
 - tabela publicada x jogos — arg2-59:23: Colón tabela [34, 7, 6, 21, 49, 82] jogos [34, 7, 6, 21, 48, 82] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- RC5-475/D-74: ordem dentro da fase alcançada pela tabela da página (arg2-59:558)
 - rebaixados: Colón (fontes: RSSSF)
 
 ### 1960
@@ -1104,6 +1106,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 ### 1971
 
 - tabela publicada x jogos — arg2-71:25: Lanús tabela [28, 17, 7, 4, 66, 31] jogos [28, 17, 7, 4, 66, 34] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- RC5-475/D-74: ordem dentro da fase alcançada pela tabela da página (arg2-71:463)
 - rebaixados: Defensores de Belgrano (fontes: RSSSF)
 
 ### 1972
@@ -1436,7 +1439,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - tabela publicada x jogos — arg2-07:927: Almagro tabela [37, 12, 13, 12, 43, 52] jogos [38, 12, 13, 13, 44, 55] — a outra tabela publicada (arg2-07) fecha com os jogos: o erro é desta tabela
 - tabela publicada x jogos — arg2-07:927: Ferro Carril Oeste tabela [37, 8, 12, 17, 24, 40] jogos [38, 9, 12, 17, 27, 41] — a outra tabela publicada (arg2-07) fecha com os jogos: o erro é desta tabela
 - abandonado/suspenso, sem valer — Olimpo Ferro Carril Oeste (2006-10-14): abandoned at 0-1 in 52'
-- abandonado/suspenso, sem valer — Tiro Federal Huracán (2007-02-05): at Newell's Old Boys, abandoned
+- abandonado/suspenso, sem valer — Tiro Federal Huracán (2007-02-05): at Newell's Old Boys, abandoned at 1-1 in 88'
 
 ### 2007/08
 
@@ -1446,15 +1449,15 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 ### 2008/09
 
 - ESPN: 377 jogos casados
-- decidido fora de campo — Talleres Atlético Tucumán (2009-06-07): awarded 0-4; abandoned at
+- decidido fora de campo — Talleres Atlético Tucumán (2009-06-07): awarded 0-4; abandoned at 1-4 in 76'
 
 ### 2009/10
 
 - ESPN: 379 jogos casados
 - tabela publicada x jogos — arg2-2010:16: Platense tabela [38, 11, 14, 13, 39, 40] jogos [38, 11, 14, 13, 40, 41] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- decidido fora de campo — Independiente Rivadavia Gimnasia de Jujuy (2010-03-10): awarded 0-3; abandoned
+- decidido fora de campo — Independiente Rivadavia Gimnasia de Jujuy (2010-03-10): awarded 0-3; abandoned at 1-3 in 87'
 - abandonado/suspenso, sem valer — Atlético Rafaela Comisión de Actividades Infantiles (2010-05-04): abandoned at 1-1 in 46'
-- decidido fora de campo — San Martín de San Juan Independiente Rivadavia (2010-05-04): awarded 0-3; abandoned
+- decidido fora de campo — San Martín de San Juan Independiente Rivadavia (2010-05-04): awarded 0-3; abandoned at 1-3 in 73'
 
 ### 2010/11
 

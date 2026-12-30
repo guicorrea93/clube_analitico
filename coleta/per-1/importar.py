@@ -210,6 +210,9 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             linhas.append({"clube": c, "j": x[0], "v": x[1], "e": x[2], "d": x[3], "gp": x[4], "gc": x[5],
                            "pts": pontos(x[1], x[2], x[3]) + aj.get(c, 0), "ajuste": aj.get(c, 0), "obs": "",
                            "fonte": "calculada (fase alcançada, pontos, saldo, gols pró)"})
+        for r in linhas:   # RC5-476 e RC5-501: os pontos da tabela oficial que os jogos não dão
+            if (aj_ := AJUSTE_PONTOS.get((e.temporada, r["clube"]))):
+                r.update(pts=r["pts"] + aj_[0], ajuste=r["ajuste"] + aj_[0], nota_ajuste=aj_[1])
         linhas.sort(key=lambda r: (-nivel[r["clube"]], -r["pts"], -(r["gp"] - r["gc"]), -r["gp"], r["clube"]))
         if e.temporada in ORDEM_DA_PAGINA:   # D-263, item 4, e D-74: dentro da fase alcançada, a ordem da tabela da página
             por_id = {f"{tb['fonte']}:{tb['t'].linha}": tb for tb in p["tabelas"] if "t" in tb}
@@ -217,6 +220,10 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             if tb_:
                 pos_ = {r["clube"]: k for k, r in enumerate(tb_["linhas"])}
                 linhas.sort(key=lambda r: (-nivel[r["clube"]], pos_.get(r["clube"], 999)))
+                for r in linhas:
+                    r["fonte"] = (f"calculada (números dos jogos; ordem da tabela oficial da RSSSF, {ORDEM_DA_PAGINA[e.temporada]}, "
+                                  "com o bônus da liga de reservas)" if e.temporada in BONUS_RESERVAS else
+                                  f"calculada (números dos jogos; ordem da tabela da RSSSF, {ORDEM_DA_PAGINA[e.temporada]})")
         if e.temporada in D02_FASE_FINAL:   # na fase alcançada, a ordem da tabela publicada da fase final (D-02)
             sys.path.insert(0, str(AQUI.parent / "comum-sulamerica"))
             fases_o = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, eh_mata, pv)
@@ -270,6 +277,15 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         linhas.insert(1, v)
     for k, r in enumerate(linhas, 1):
         r["pos"] = k
+    if e.temporada in BONUS_RESERVAS:   # D-267: o bônus da liga de reservas na observação (fracionário; ver ORDEM_DA_PAGINA)
+        bonus = bonus_reservas(BONUS_RESERVAS[e.temporada])
+        for r in linhas:
+            if r["clube"] in bonus:
+                b_, t_ = (x.replace(".", ",") for x in bonus[r["clube"]])
+                nota = (f"bônus da liga de reservas +{b_} (um quarto dos pontos do time de reservas): {t_} pontos na tabela "
+                        f"oficial ({BONUS_RESERVAS[e.temporada]}), que dá a ordem (D-267); o bônus não entra em pontos nem em "
+                        "ajuste_pontos (fracionário)")
+                r["nota_ajuste"] = f"{r['nota_ajuste']}; {nota}" if r.get("nota_ajuste") else nota
     return linhas
 
 
@@ -285,8 +301,52 @@ POR_PONTOS = {"2009", "2012"}
 # têm o bônus que os jogos não dão. 1934: a "Final Table" (peru34:18) soma os pontos de bônus da liga de reservas (o Sucre
 # 3º com 19 + 3,75, o Sport Boys 4º com 19 + 3); com o W.O. do Sport Boys sobre o Circolo (RC5-407) os dois ficam com 19
 # e, pelo saldo, o Sport Boys subia a 3º. A tabela não fecha com os jogos (o Circolo, que desistiu, tem 0 ponto nos W.O.;
-# o Sporting Tabaco 13-14 na página, 11-12 nos jogos), por isso os números continuam os dos jogos
-ORDEM_DA_PAGINA = {"1934": "peru34:18"}
+# o Sporting Tabaco 13-14 na página, 11-12 nos jogos), por isso os números continuam os dos jogos.
+# D-267 (Guilherme, 30/12/2026; RC5-476): vale a tabela oficial publicada (D-74) também em 1931 e 1933, com o bônus da liga
+# de reservas: 1931 3º Alianza Frigorífico (25 + 6,75 = 31,75; o Atlético Chalaco, 25 + 3, cai a 5º), 1933 3º Ciclista
+# Lima (17 + 5,50 = 22,50; Sucre 22,25, Sport Boys 22). As duas tabelas não fecham com os jogos (1931: gols do Chalaco e
+# de outros três; 1933: Sport Progreso e Circolo com 9 J, 8 no pacote), por isso também os números continuam os dos jogos.
+# Em 1932 a tabela publicada já é a classificação, e a ordem com o bônus é a mesma; em 1934 a ordem já era a da página.
+# O bônus é fracionário (um quarto dos pontos da liga de reservas: 6,75) e o banco guarda pontos e ajuste_pontos inteiros
+# (carregar_pacotes.num faz int()): ele vai na observação de cada clube (BONUS_RESERVAS), não no ajuste_pontos
+ORDEM_DA_PAGINA = {"1931": "peru31:18", "1933": "peru33:22", "1934": "peru34:18"}
+BONUS_RESERVAS = {"1931": "peru31", "1932": "peru32", "1933": "peru33", "1934": "peru34"}
+# (temporada, clube) -> (ajuste inteiro, motivo): os pontos da tabela oficial que os jogos não dão (3-2-1)
+AJUSTE_PONTOS: dict[tuple[str, str], tuple[int, str]] = {
+    # RC5-476 e D-267: nota 2 da página ("Federación Universitaria and Ciclista Lima were both deducted 1 point because of
+    # walk-over defeats"): na tabela, 21 e 15 (os jogos dão 22 e 16)
+    ("1931", "Universitario"): (-1, "-1 ponto pela derrota por W.O. (nota 2 da peru31: \"deducted 1 point because of "
+                                    "walk-over defeats\"); 21 na tabela oficial"),
+    ("1931", "Ciclista Lima"): (-1, "-1 ponto pela derrota por W.O. (nota 2 da peru31: \"deducted 1 point because of "
+                                    "walk-over defeats\"); 15 na tabela oficial"),
+    # RC5-501: o Circolo desistiu depois de 3 jogos; "their 5 remaining matches were awarded to their opponents, Circolo
+    # gaining 0 pts" (peru34): 4 pontos na tabela (0-1-7), não 9 (as 5 derrotas por W.O. com 1 ponto cada)
+    ("1934", "Circolo Sportivo Italiano"): (-5, "-5 pontos: as 5 derrotas por W.O. depois da desistência valem 0 ponto "
+                                                "(peru34: \"their 5 remaining matches were awarded to their opponents, "
+                                                "Circolo gaining 0 pts\"); 4 na tabela oficial"),
+}
+
+
+def bonus_reservas(pagina: str) -> dict[str, tuple[str, str]]:
+    """D-267: {clube: (bônus, total)} da "Final Table" da 1ª divisão (a primeira da página, colunas "PT - bonus - PTS"),
+    com os números como a página os escreve ("6.75", "31.75"). O ler_rsssf.linhas tira as duas colunas (a tabela é lida
+    como as outras); aqui vem o texto cru."""
+    import rsssf_sul
+    from ler_rsssf import PASTA
+    saida: dict[str, tuple[str, str]] = {}
+    dentro = False
+    for l in rsssf_sul.texto(PASTA / f"{pagina}.html"):
+        l = l.replace("–", "-").replace("—", "-")   # (travessão no cabeçalho: "GA – PT – bonus - PTS")
+        if re.search(r"\bPT\s*-?\s*bonus\b", l):
+            dentro = True
+            continue
+        if dentro and re.match(r"\s*NB:", l):
+            break
+        m = re.match(r"^\s*\d+\.\s+(\S.*?)\s{2,}(?:\d+\s*-\s*){6}\d+\s*(?:-\s*)?(\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)", l) \
+            if dentro else None
+        if m and (c := clube(re.sub(r"\s*\(Callao\)$", "", m.group(1)), int("19" + pagina[-2:]))):
+            saida[c] = (m.group(2), m.group(3))
+    return saida
 TABELA_SEM_REPECHAJE = {"1984"}   # RC5-395: a tabela do Descentralizado sem os eliminados no repechaje do Regional
 # PE-018 (plano da revisão de 03/12): pontos da tabela acumulada da Wikipédia em espanhol, no lugar dos da RSSSF (Alianza Lima
 # 77, Ayacucho 27 e César Vallejo 61, sem origem conhecida para os ajustes): (temporada, clube) -> (pontos, motivo do ajuste)
@@ -714,7 +774,7 @@ def relatorio(eds: list[dict]) -> None:
               "rodadas 16 e 17 do Clausura, jogadas com sub-20 durante a greve, foram anuladas). O que falta está na observação "
               "da edição.", "",
               "**Fora do pacote:** a Copa Perú, a Segunda División e a Intermedia, as ligas de reservas (que davam pontos de "
-              "bônus de 1931 a 1934), o Torneo del Inca, a Copa Bicentenario, a Supercopa, as liguillas pré-Libertadores e "
+              "bônus de 1931 a 1934; os jogos delas ficam fora, o bônus entra na ordem: D-267), o Torneo del Inca, a Copa Bicentenario, a Supercopa, as liguillas pré-Libertadores e "
               "pré-Sudamericana e os jogos de promoção contra clubes de baixo.", "",
               "**Fontes:** RSSSF (uma página por temporada e a lista de tabelas finais `peruhist.html`, em "
               "`data/coleta/per-1/rsssf/`: base de jogos de 1930-1942, 1968, 1969, 1975, 1978, 1980, 1981, 1983, 1984 e 1986 "
@@ -733,7 +793,9 @@ def relatorio(eds: list[dict]) -> None:
               "(`awd`), com o de campo na observação. Autores dos gols só entram quando a soma bate com o placar (senão ficam em "
               "`gols_texto`). Com a ESPN, os gols levam o minuto. Pontos: 2 por vitória até 1994 e 3 a partir de 1995; de 1931 "
               "a 1942 a vitória valia 3, o empate 2 e a derrota 1 (o `ajuste_pontos` desses anos parte dessa conta; de 1931 a "
-              "1934 a tabela soma ainda os pontos de bônus da liga de reservas).", "",
+              "1934 a tabela soma ainda os pontos de bônus da liga de reservas, um quarto dos pontos do time de reservas: pela "
+              "D-267, a ordem de 1931 a 1934 é a da tabela oficial, com o bônus, e o bônus, fracionário, vai na observação de "
+              "cada clube, fora de `pontos` e `ajuste_pontos`, que são inteiros).", "",
               "| Temporada | Clubes | Jogos (esperados) | Gols | c/ autor | Tabelas ok / div. | Campeão | Classificação |",
               "|---|---|---|---|---|---|---|---|"]
     conf = {r[0]: r for r in CONF}

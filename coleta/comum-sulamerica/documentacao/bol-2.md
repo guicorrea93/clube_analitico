@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 2490 (2487 com placar); **gols:** 8604; **gols com autor:** 957 (11%); **cartões:** 0.
 - **Clubes:** 223; **artilheiros:** 9 edições com artilheiro (9 linhas, com empates).
 - **Classificação final:** 29 edições; **tabelas publicadas guardadas para conferência:** 813 linhas.
-- **No banco:** sim; **último commit do pacote:** 95cd0159e.
+- **No banco:** sim; **último commit do pacote:** d7c683376.
 - **Observação da competição:** 2ª divisão boliviana de 1989 a 2026: a Copa Simón Bolívar como torneio de acesso (1989-2010 e de 2016/17 em diante; o campeão sobe à 1ª divisão) e a Nacional B (2011/12 a 2015/16). Antes de 1989 não houve 2º nível nacional. Uma edição por título da lista da RSSSF (2026 pela Wikipédia em espanhol). Jogos da etapa nacional de 1998 em diante (em parte dos anos só as fases finais); 1989-1997 só com o campeão e o vice. As ligas departamentais (Primera A) e a Copa Bolivia ficam de fora.
 
 ## 2. Edições, fontes e regras
@@ -348,9 +348,7 @@ notas da RSSSF ("(Beni)", "[Tarija]"); sem fonte para a cidade, só o departamen
 - BOL2-003 (media) B classificação (punições e bônus) — 2012/13; 2013/14; 2014/15; 2016/17; 2021; 2023; 2024: RSSSF bol2013 l.1041-1051: 'the match Flamengo-Sport Boys finished 1-1 and counted as a draw but Sport Boys were awarded 3 points and Flamengo 0 as Flamengo used too many foreign players; in addition, Flamengo had 2 more
 - BOL2-010 (baixa) C datas diferentes do Soccerway — 2012/13; 2013/14; 2014/15; 2017: Soccerway: Universidad Cruceña 9-0 Yacuiba em 29/11/2013, PSJ 0-2 Universitario de Pando em 18/11/2013, Yacuiba 1-7 PSJ em 13/11/2013; 2012/13 Flamengo 0-0 Oruro Royal 04/04/2013 (pacote 23/03); 2014/15 Universitario de 
 - BOL2-021 (baixa) C fases e grupos — 1998-2000; 2006-2010; 2024: RSSSF bol98 l.768-798, bol09 (Group A com as tabelas 'Grupo A1' e 'Grupo A2'), bol08. Mesmo tipo do PAR2-007 (acerta_grupos). | SUGESTÃO: 1998-2000 como mata_mata ida_volta; 2006-2010 grupo 'A' (e 'B') para os 18 jogos d
-- RC5-408 (media) A pódio (D-247 não aplicada) — 2020: D-247 A (regra comum, 26/12): entre os que pararam na mesma fase, pontos por jogo: Fancesa 22/11 = 2,00 x Vaca Díez 23/12 = 1,92; nenhum código da América do Sul cita a D-247 (grep em coleta/comum-sulamerica) | SUGESTÃO:
-- RC5-461 (alta) B pódio: pontos por jogo sem grupos de tamanhos diferentes (chave larga do ordem_final) — 2024: D-263 (29/12): a D-247 só no caso dela (grupos de tamanhos diferentes); fase alcançada primeiro, desempate oficial, a tabela da página quando houver. A Wikipédia es (Copa Simón Bolívar 2024) só dá 'semifinalistas: Alianz
-- RC5-464 (media) C jogo que falta — 2020: RSSSF bol2020 (Copa Simón Bolívar 2020, 'Segunda Fase, Round 1, First Legs [Nov 25]'): 'Fancesa 3-1 Real Tomayapo'; a volta '[Nov 28] Real Tomayapo 3-1 Fancesa [3-1 pen]'. Os outros 8 confrontos da rodada têm os dois jog
+- RC5-494 (baixa) B ordem: fase alcançada (D-02) no Quadrangular departamental — 2026: fases.csv 2026: Primeira fase (18 grupos) -> Quadrangular departamental (9 grupos, só os classificados de cada departamento) -> Segunda fase; o Kivón passou da Primeira fase e os 5 acima dele não (Wikipédia es Copa Simón
 
 ## 10. Arquivos e comandos
 

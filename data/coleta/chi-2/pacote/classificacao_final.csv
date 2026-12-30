@@ -896,7 +896,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008,12,Fernández Vial,44,10,14,20,49,64,44,0,rebaixado,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 2009,1,Unión San Felipe,38,23,8,7,68,33,77,0,campeao,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 2009,2,Santiago Wanderers,40,20,15,5,65,33,75,0,vice,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-2009,3,San Luis de Quillota,40,19,14,7,53,24,71,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
+2009,3,San Luis de Quillota,40,19,14,7,51,27,71,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 2009,4,San Marcos de Arica,38,13,14,11,46,51,53,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 2009,5,Coquimbo Unido,38,13,12,13,49,51,51,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 2009,6,Provincial Osorno,38,12,13,13,57,59,49,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
@@ -907,7 +907,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009,11,Deportes Melipilla,38,16,10,12,65,58,37,-21,rebaixado,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","pontos tirados (-21): Clausura: Segunda fase: RSSSF chile09, linha 2376: «[-21]»"
 2009,12,Lota Schwager,38,10,10,18,39,56,37,-3,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)","pontos tirados (-3): Clausura: Segunda fase: RSSSF chile09, linha 2376: «[-3]»"
 2009,13,Unión La Calera,38,7,15,16,46,60,36,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
-2009,14,Deportes Copiapó,38,7,9,22,24,56,30,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
+2009,14,Deportes Copiapó,38,7,9,22,27,54,30,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 2010,1,Deportes Iquique,38,18,10,10,52,34,64,0,campeao,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 2010,2,Unión La Calera,38,18,15,5,58,35,69,0,vice,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",
 2010,3,Deportes Antofagasta,38,19,9,10,54,37,66,0,,"calculada (todos os jogos; fase alcançada, ordem da fase final, pontos)",

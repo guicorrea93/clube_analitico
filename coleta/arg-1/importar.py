@@ -241,6 +241,14 @@ def podio_oficial(e: Edicao, final: list[dict], campeao: str | None, log: list[s
             log.append(f"{'vice' if pos == 2 else '3º'} da lista oficial ({txt}) não está na classificação")
             continue
         if final.index(r) != pos - 1 and final.index(r) >= pos - 1:
+            # RC5-475 e RC5-498 (30/12/2026; D-74): o 3º da lista empatado em pontos com o 3º da tabela da página, que a
+            # desempata pela média de gols (1919 Amateurs: "Ties defined by goal-average", 3º Atlanta 29:17, 4º River Plate
+            # 16:11; a lista da Wikipédia dá o River): fica a ordem da página
+            t3 = final[pos - 1]
+            if pos == 3 and e.temporada in MEDIA_DE_GOLS and t3["fonte"].startswith("RSSSF (") and r["pts"] == t3["pts"] and                     ordem_final._media(t3["gp"], t3["gp"] - t3["gc"]) > ordem_final._media(r["gp"], r["gp"] - r["gc"]):
+                log.append(f"3º da lista oficial ({c}) empatado em pontos com o {t3['clube']}: fica a ordem da tabela da página, "
+                           f"pela média de gols ({MEDIA_DE_GOLS[e.temporada]}; RC5-475)")
+                continue
             log.append(f"{'vice' if pos == 2 else '3º'} pela lista oficial: {c} (a tabela o punha em {final.index(r) + 1}º)")
             final.remove(r)
             final.insert(pos - 1, r)
@@ -322,6 +330,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
         # ECU3-001 (24/12/2026; lista revisao/ECU3/fase_final_banco_saida.txt: 1974 e 1975 Nacional, 1976 Metropolitano): D-02,
         # na fase alcançada vale a ordem da fase final de liga (a tabela dela); antes, os pontos da campanha toda
         fases_o = ordem_final.ordem_fases(p, p["jogos"], NIVEL_FASE, lambda f: f in MATA, pv)
+        if e.temporada in MEDIA_DE_GOLS:   # RC5-498: o desempate da página é a média de gols
+            fases_o.desempate = "media"
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases_o, r["pts"], r["gp"] - r["gc"], r["gp"], j=r["j"]))
         ordem_final.ordena_desempates(linhas, p["jogos"], nivel, lambda r: r["pts"], pv, fases_o)   # RC5-469
         # parte 3b do parecer de 23/12/2026 (ordem_final.ordem_rebaixamento, comum desde a parte 3a): quem jogou o grupo do
@@ -347,6 +357,18 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
 
 # a tabela da RSSSF ordena os empatados em pontos de outro jeito (AR-005)
 EMPATE_POR_SALDO = {"2008/09 Apertura", "1965"}   # 1965: Racing 5º à frente do Estudiantes (AR-020)
+# RC5-498 (30/12/2026): edições em que a página da temporada dá a média de gols (goal average, gols pró / gols contra) como
+# desempate depois dos pontos: na classificação calculada, a chave() desempata por ela (ordem_final, fases.desempate); na
+# tabela da página, a ordem dela fica (o 3º da lista oficial não a desfaz entre empatados em pontos: podio_oficial).
+# Só onde a página o diz: a "Tie Breakers" da arghist.html (1891-1955 goal average; 1956-1966 confronto e goal average
+# em 2º; 1967-1970 gols pró) é a regra que a RSSSF usa na tabela histórica, e as tabelas de 1924 (Amateurs) e 1927 das
+# páginas da temporada ordenam empates pelo saldo: não vale para todas as edições do intervalo
+MEDIA_DE_GOLS: dict[str, str] = {
+    "1919 Asociación": "arg19:41 e 236 (\"Goal-average used as tie-breaker\"; \"Goal average is used as tiebreaker\")",
+    "1919 Amateurs": "arg19:346 e 531 (\"Note: Ties defined by goal-average\")",
+    "1950": "arg50:45 (\"It was defined by goal average in the accumulative table\")",
+    "1953": "arg53:36-38 (\"Tie breaks: 1. Goal average. 2. Goals for.\")",
+}
 
 
 # AR-021: rebaixados por temporada pela Wikipédia em espanhol (rebaixados_es.py), na última edição da temporada em que o clube

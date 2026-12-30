@@ -7630,7 +7630,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1998-0022,1998,Primeira fase,,3,1998-04-18,,Santiago Morning,Ñublense,4,0,,,,,,,RSSSF,rsssf:chile98:657,,
 1998-0023,1998,Primeira fase,,3,1998-04-18,,Deportes Ovalle,Regional Atacama,1,1,,,,,,,RSSSF,rsssf:chile98:658,,
 1998-0024,1998,Primeira fase,,3,1998-04-21,,San Marcos de Arica,Fernández Vial,2,0,,,,,,,RSSSF,rsssf:chile98:659,,
-1998-0025,1998,Primeira fase,,4,1998-05-21,,Magallanes,Deportes Melipilla,0,0,,,,,,,RSSSF,rsssf:chile98:662,,originally abandoned due to rain
+1998-0025,1998,Primeira fase,,4,1998-05-21,,Magallanes,Deportes Melipilla,0,0,,,,,,,RSSSF,rsssf:chile98:662,,jogo repetido (o primeiro foi suspenso por chuva)
 1998-0026,1998,Primeira fase,,4,1998-04-28,,Unión Española,Santiago Morning,0,0,,,,,,,RSSSF,rsssf:chile98:663,,
 1998-0027,1998,Primeira fase,,4,1998-04-25,,Fernández Vial,Deportes Ovalle,1,0,,,,,,,RSSSF,rsssf:chile98:664,,
 1998-0028,1998,Primeira fase,,4,1998-04-25,,O'Higgins,Universidad de Concepción,2,1,,,,,,,RSSSF,rsssf:chile98:665,,
@@ -10547,7 +10547,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2008-0269,2008,Desempate da promoção (contra a 1ª divisão),,,2008-11-16,,Universidad de Concepción,Coquimbo Unido,3,1,,,,,,,RSSSF,rsssf:chile08:2315,,
 2008-0270,2008,Desempate da promoção (contra a 1ª divisão),,,2008-11-16,,Unión Española,Deportes Puerto Montt,3,3,,,,,,,RSSSF,rsssf:chile08:2318,,
 2009-0001,2009,Apertura,,1,2009-02-07,,San Marcos de Arica,Deportes Antofagasta,0,1,,,,,,,RSSSF,rsssf:chile09:1517,,
-2009-0002,2009,Apertura,,1,2009-02-07,,San Luis de Quillota,Deportes Copiapó,,,,,wo,,,,RSSSF,rsssf:chile09:1519,"Mario Pierani 55, 75","pontos para o Deportes Copiapó (decisão fora de campo); placar em campo 2-0; in Limache; awarded 0-3, originally 2-0"
+2009-0002,2009,Apertura,,1,2009-02-07,,San Luis de Quillota,Deportes Copiapó,0,3,,,awd,,,,RSSSF,rsssf:chile09:1519,"Mario Pierani 55, 75","decidido fora de campo; in Limache; awarded 0-3, originally 2-0; placar em campo 2-0"
 2009-0003,2009,Apertura,,1,2009-02-07,,Coquimbo Unido,Unión La Calera,1,0,,,,,,,RSSSF,rsssf:chile09:1521,,
 2009-0004,2009,Apertura,,1,2009-02-07,,Deportes Puerto Montt,Deportes Concepción,1,3,,,,,,,RSSSF,rsssf:chile09:1523,,
 2009-0005,2009,Apertura,,1,2009-02-08,,Lota Schwager,Unión San Felipe,0,1,,,,,,,RSSSF,rsssf:chile09:1527,,

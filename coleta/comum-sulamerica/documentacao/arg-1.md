@@ -8,7 +8,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 - **Jogos:** 43695 (43004 com placar); **gols:** 121807; **gols com autor:** 37013 (30%); **cartões:** 41343.
 - **Clubes:** 173; **artilheiros:** 191 edições com artilheiro (230 linhas, com empates).
 - **Classificação final:** 197 edições; **tabelas publicadas guardadas para conferência:** 4437 linhas.
-- **No banco:** sim; **último commit do pacote:** 95cd0159e.
+- **No banco:** sim; **último commit do pacote:** d7c683376.
 - **Observação da competição:** 1ª divisão argentina de 1891 a 2025: uma edição por torneio que deu título de campeão (ligas rivais de 1912-1914, 1919-1926 e 1931-1934; Copa de Honor, Campeonato e Copa de Oro em 1936; Metropolitano e Nacional de 1967 a 1985; Apertura e Clausura de 1991/92 a 2013/14 e em 2025). Sem as copas da liga (2019-2024), a Copa Campeonato 2013/14, os torneios de reclassificação e as liguillas, que não davam o título.
 
 ## 2. Edições, fontes e regras
@@ -875,11 +875,6 @@ coluna, como "Estudiantes de La Plata Atlanta, Buenos Aires") não atrapalha: a 
 - Abertos fechados em 24/11: AR-020 (1929 pelas tabelas dos grupos, com os W.O.; Nacional de 1908 no fim; 1965 explicado), AR-021 (rebaixados pela Wikipédia em espanhol, rebaixados_es.py: 128 marcas novas) e QU-003 (25 jogos adiados casados com a ESPN pela data dela).
 - QU-005 (23/12/2026, 3ª fonte): 1977 (Boca x Vélez, 19/08) e 1989/90 (Mandiyú x Boca, 25/03) trocadas pela lista de jogos do Boca da RSSSF (Walter Duer); 1945 e 1954 ficam com a data da RSSSF (jogos suspensos e completados depois, pelo Crónicas y Estadísticas; o historiadeboca dá a data em que terminaram). Travas do teste comum, de antes: 1937 River x Boca em 11/02/1939 e 1939 River x Huracán em 09/11/1941 (desempates; ano a conferir). Para a revisão: em 1912 Asociación os jogos de Alumni, Estudiantes, Gimnasia de Buenos Aires e Porteño (que saíram da liga) contam no pacote, mas não na tabela.
 - Decisão do Guilherme pedida pela revisão e já respondida: 1891 só Saint Andrew's (D-07 b; o pacote já era assim).
-
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-1.md`):
-
-- RC5-469 (baixa) B classificação (desempates somados, RC5-137 não herdado) — 1891; 1915; 1923 Asociación; 1925 Asociación; 1927; 1929; 1932 Asociación; 1976 Nacional; 1979 Metropolitano; 1986/87 (arg-1); 1933; 1960; 1961; 1997; 2002 (uru-1): Plano de coleta ('Desempate fora da tabela') e RC5-137/RC5-405: corrigido na par-1, na par-2 e nas 5 ligas do RC5-137, não na arg-1 nem na uru-1 (conta em revisao/RC6/SA15/soma_desempate.py) | SUGESTÃO: campanha sem as f
-- RC5-470 (media) B ordem (D-247 mais larga que a D-263) — 1976 Nacional: D-263: pontos por jogo só entre os eliminados na mesma fase vindos de grupos de tamanhos diferentes; Huracán (zona C) e Talleres (zona D) vêm de grupos de 9 e a diferença de jogos é o Desempate do grupo do Talleres (3-1 
 
 ## 10. Arquivos e comandos
 

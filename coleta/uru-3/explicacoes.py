@@ -37,6 +37,12 @@ CORRIGE: dict[tuple[str, str], dict] = {
     # Resposta do Guilherme de 29/12/2026 (1998): a nota "[*] originally 1-1, awarded 1-3 to Parque del Plata due to Alto Perú
     # fielding an ineligible player" (uru98, linhas 1116-1117) é do jogo marcado com [*] (Alto Perú awd Parque del Plata, linha
     # 1107); o leitor a punha no jogo de cima da nota (Villa Teresa 1-0 Huracán, linha 1114), que ficava 1-3 decidido fora de campo
+    # RC5-500 (30/12/2026): "Colon  awd Platense  [finished 0-2; points awarded to Colon (goals 0-2) as Carlos López
+    # (Platense) not eligible]" (uru3-00, linhas 141-142): os pontos para o Colón e os gols do campo na tabela da página (1ª
+    # fase: Colón 17-10, Platense 18-7; sem eles, Platense 16 gols pró e Colón 8 contra): W.O. com o placar de campo 0-2
+    ("2000", "uru3-00:140"): {"esp": "wo_m", "gm": 0, "gv": 2,
+                              "motivo": "pontos para o Colón, gols do campo 0-2 na tabela da página (\"points awarded to "
+                                        "Colon (goals 0-2)\", uru3-00:141; 1ª fase: Colón 17-10, Platense 18-7) (RC5-500)"},
     ("1998", "uru98:1107"): {"esp": "awd", "gm": 1, "gv": 3,
                              "nota": "1-1 em campo; jogo dado ao Parque del Plata porque o Alto Perú escalou jogador irregular "
                                      "(RSSSF uru98, linhas 1107 e 1116-1117)",

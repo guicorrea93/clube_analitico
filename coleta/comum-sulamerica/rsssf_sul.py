@@ -398,9 +398,16 @@ def _limpa_nome(s: str) -> str:
 def _separa_b(b: str) -> tuple[str, str, str | None]:
     """Lado direito do jogo -> (visitante, nota, local). Corta notas entre colchetes, "at X" e colunas extras."""
     nota, local = "", None
+    # RC5-499 (30/12/2026): a nota aberta com "{" no lugar do "[" ("Arg Juniors   0-0 Vélez   {at Ferro Carril Oeste]", arg98;
+    # "{Marcelo A. Bielsa]", arg2015): erro de digitação da página
+    if "[" not in b:
+        b = re.sub(r"\{(?=[^\[\]{}]*\]\s*$)", "[", b)
     m = re.search(r"\[(.*?)\]?\s*$", b)
     if m and "[" in b:
         nota = m.group(1)
+        # o "]" a mais no fim ("[at Boca Juniors, remaining 74']]", arg09; RC5-499)
+        if nota.endswith("]") and nota.count("]") > nota.count("["):
+            nota = nota[:-1].rstrip()
         b = b[:b.index("[")]
     partes = re.split(r"\s{2,}", b.strip())
     b = partes[0]
@@ -414,7 +421,9 @@ def _separa_b(b: str) -> tuple[str, str, str | None]:
         else:
             nota = (nota + " " + extra).strip()
     if nota and (lm := re.match(r"^\s*(?:played )?at\s+(.+?)\s*$", nota, re.I)):
-        local = local or lm.group(1)
+        # (RC5-499: com a nota inteira, "at General San Martín, abandoned at 0-2 in 74'" (arg74): o local para antes do resto)
+        local = local or re.split(r",\s*(?=(?:abandon|suspend|award|remain|original|postpon|replay|stopp|interrupt)\w*)",
+                                  lm.group(1), maxsplit=1, flags=re.I)[0].strip()
     return _limpa_nome(b), nota.strip(), local
 
 
@@ -514,7 +523,11 @@ def _jogo_base(s: str) -> dict | None:
 def _autores(l: str) -> str | None:
     """Linha de autores logo abaixo do jogo: "  [Stagnaro, Soria; Gaslini]" ou "  Stagnaro 10, Soria 30; Gaslini 50"."""
     s = l.strip()
-    if s.startswith("[") and re.search(r"[A-Za-zÀ-ÿ]{2}", s) and not _linha_de_data(s) and not _colchete_de_data(s):
+    # RC5-499 (30/12/2026): a data sem o dia ("[May ?]", chile2024) também não é autor
+    # (só com o "?" no lugar do dia: "[Marini]", "[Martelotti]" são autores)
+    sem_dia = re.fullmatch(r"\[\s*(?:" + "|".join(MESES) + r")[a-z]*\.?\s*\?+\s*\]", s, re.I)
+    if s.startswith("[") and re.search(r"[A-Za-zÀ-ÿ]{2}", s) and not _linha_de_data(s) and not _colchete_de_data(s) and \
+            not sem_dia:
         return s.strip("[] ")
     return None
 
@@ -553,7 +566,9 @@ def _continuacao(linhas: list[str], i: int) -> list[str]:
     return []
 
 
-_ABRE_NOTA = re.compile(r"\s(?:\d{1,2}\s*[-x]\s*\d{1,2}|awd|w/o|o/w|n/p)\s", re.I)
+# RC5-499 (30/12/2026): também "abd" ("Banfield   abd Argentinos Juniors   [abandoned at 0-0" / "Boca Juniors   3-1 Lanús
+# in 7' due to rain]", arg2010; "Sport Victoria   abd ADT de Tarma   [abandoned at 0-0," / "...   ADT qualified]", peru2010)
+_ABRE_NOTA = re.compile(r"\s(?:\d{1,2}\s*[-x]\s*\d{1,2}|awd|abd|w/o|o/w|n/p)\s", re.I)
 
 
 def _colchete_aberto(l: str) -> int | None:
@@ -591,7 +606,10 @@ def nota_em_coluna(linhas: list[str]) -> list[str]:
                     m = ini
                     break
             dir_ = e[m:] if m is not None else ""
-            if e.strip() and dir_ and not dir_.startswith("[") and not _ABRE_NOTA.search(" " + dir_ + " ") and n_cont < 4:
+            # (RC5-499: o pedaço que fecha o colchete pode trazer um placar: "[awarded 0-4; abandoned at" / "1-4 in 76']",
+            # arg2-09; "[awarded 0-1, abandoned at" / "1-1 in 30']", chile09)
+            if e.strip() and dir_ and not dir_.startswith("[") and \
+                    (not _ABRE_NOTA.search(" " + dir_ + " ") or ("]" in dir_ and "[" not in dir_)) and n_cont < 4:
                 saida[aberta] = saida[aberta].rstrip() + " " + dir_
                 saida[i] = e[:m].rstrip()
                 n_cont += 1
@@ -941,8 +959,23 @@ def ler(linhas: list[str], ano_ini: int, ano_fim: int | None = None, fases: list
             perto.nota = (perto.nota + " " + txt.strip("[] ")).strip()
     for j in jogos:
         oficial(j)
+        j.nota = _repetido(j)
     _continuados(jogos)
     return [j for j in jogos if j.especial != "duplicado"], tabelas
+
+
+_MOTIVO_EN = {"rain": "chuva", "fog": "neblina", "bad light": "falta de luz"}
+
+
+def _repetido(j: Jogo) -> str:
+    """RC5-499 (30/12/2026): "originally abandoned (due to rain)" na nota do jogo jogado de novo (o primeiro, suspenso, não
+    está na página: "Magallanes 0-0 Dep. Melipilla [May 21; originally abandoned due to rain]", chile98) vira a nota em
+    português do _continuados: "jogo repetido (o primeiro foi suspenso por chuva)". Só o jogo com placar e sem decisão."""
+    m = re.fullmatch(r"\s*originally abandoned(?: due to (rain|fog|bad light))?\s*", j.nota or "", re.I)
+    if not m or j.especial or j.gm is None:
+        return j.nota
+    motivo = _MOTIVO_EN.get((m.group(1) or "").lower())
+    return f"jogo repetido (o primeiro foi suspenso{' por ' + motivo if motivo else ''})"
 
 
 def _continuados(jogos: list[Jogo]) -> None:
@@ -963,7 +996,10 @@ def _continuados(jogos: list[Jogo]) -> None:
                         k.data_inicio = j.data_inicio or j.data
                 else:            # suspenso e jogado de novo: o primeiro fica como abandonado, sem valer
                     j.especial = "abd"
-                    k.nota = (k.nota + "; jogo repetido (o primeiro foi suspenso)").strip("; ")
+                    # (RC5-499: o de baixo dado fora de campo, "Central Norte 0-3 Boca Juniors [awarded]" (arg74), não foi
+                    # jogado de novo: sem a nota de jogo repetido)
+                    if not (re.search(r"\baward", k.nota or "", re.I) or k.especial in ("awd", "wo_m", "wo_v")):
+                        k.nota = (k.nota + "; jogo repetido (o primeiro foi suspenso)").strip("; ")
                 break
 
 
