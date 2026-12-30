@@ -163,7 +163,7 @@ esses gols têm a fonte de onde vieram ("Wikipédia ko (NNNN년 K리그의 경�
 - Formato: pontos corridos, 5 clubes.
 - Tabela: diferenças com a RSSSF: FC Seoul: 32 jogos, 26-55, 21 pontos não está na RSSSF. A Wikipédia em coreano (1987년 K리그) dá os mesmos números daqui para o FC Seoul (Lucky-Goldstar): 7-7-18, 26-55, 21 pontos; a RSSSF tem 56 gols sofridos e um placar diferente (Pohang 2-1 Lucky-Goldstar em 31/10; o portal e a Wikipédia em coreano dão 2-3).
 - Placar do boletim conferido: 1987-05-04 Pohang Steelers x Ulsan Hyundai: total do boletim 0-3, gols do boletim 2-3 (vale este, como a RSSSF/ogol); 1987-05-09 Ulsan Hyundai x FC Seoul: total do boletim 0-1, gols do boletim 1-1 (vale este, como a RSSSF/ogol); 1987-09-05 Busan IPark x Jeju United: total do boletim 1-2, gols do boletim 2-2 (vale este, como a RSSSF/ogol); 1987-10-10 FC Seoul x Pohang Steelers: total do boletim 1-5, gols do boletim 1-7 (vale este, como a RSSSF/ogol); 1987-10-11 Jeju United x Busan IPark: total do boletim 2-1, gols do boletim 2-2 (vale este, como a RSSSF/ogol).
-- RSSSF: 75 placares iguais; diferentes: 1987-10-31 Pohang Steelers 2-3 FC Seoul (RSSSF 2-1).
+- RSSSF: 76 placares iguais; diferentes: 1987-10-31 Pohang Steelers 2-3 FC Seoul (RSSSF 2-1).
 - Artilheiro (Wikipédia): Choi Sang-kook (Pohang Steelers), 15.
 
 ### 1988

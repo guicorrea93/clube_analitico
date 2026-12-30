@@ -45,7 +45,7 @@ from campeoes_wiki import artilheiros, podio  # noqa: E402
 from clubes_kor import CLUBES, clube  # noqa: E402
 from competicoes import eh_primeira  # noqa: E402
 from edicoes import ANOS, FASES, nome_oficial, pontos  # noqa: E402
-from explicacoes import AWD, FONTE_GOL, GOL_FALTANDO, OBS_CLASSIFICACAO, SORTEIO, TABELA_RSSSF, WO  # noqa: E402
+from explicacoes import AWD, DATA_CORRIGIDA, FONTE_GOL, GOL_FALTANDO, OBS_CLASSIFICACAO, SORTEIO, TABELA_RSSSF, WO  # noqa: E402
 from nomes_kor import NOME_POR_CODIGO, _palavra, nome as nome_jog, romanizar  # noqa: E402
 from nomes_wiki_ko import nome_wiki_ko  # noqa: E402
 
@@ -232,25 +232,28 @@ def edicao(ano: int, nomes_en: dict, ids_por_nome: dict, rs_map: dict, og_map: d
     conf = {"RSSSF": [0, []], "ogol": [0, []]}
     for x, fase in zip(brutos, fs):
         b = x["boletim"]
+        chave = f"{x['ano']}_{x['meet']}_{x['game']}"
+        data_j = DATA_CORRIGIDA[chave][0] if chave in DATA_CORRIGIDA else b["data"]   # RC5-353
         of = ler_oficial.jogo(x["ano"], x["meet"], x["game"]) if ano >= 2013 else None
         ev, tot = x["eventos"], x["total"]
         ext = {}
         for fonte, d in externos.items():
             for dd in (0, -1, 1):
-                k = (x["m"], x["v"], dia(b["data"], dd))
+                k = (x["m"], x["v"], dia(data_j, dd))
                 if k in d:
                     ext[fonte] = d[k]
                     break
         obs = []
         completo = True
         alternativa = None
-        chave = f"{x['ano']}_{x['meet']}_{x['game']}"
+        if chave in DATA_CORRIGIDA:
+            obs.append(DATA_CORRIGIDA[chave][1])
         if chave in WO:
             w = WO[chave]
             venc = clube(x[w["vencedor"]])
             jogos.append({"mandante": clube(x["m"]), "visitante": clube(x["v"]), "gm": w.get("gm_of"), "gv": w.get("gv_of"),
                           "pm": None, "pv": None, "wo": venc, "prorrogacao": False, "fase": fase,
-                          "grupo_split": GRUPO_SPLIT.get(x["fase_oficial"] or ""), "rodada": x["rodada"], "data": b["data"],
+                          "grupo_split": GRUPO_SPLIT.get(x["fase_oficial"] or ""), "rodada": x["rodada"], "data": data_j,
                           "hora": b["hora"], "estadio": estadio(b["estadio"]), "publico": b["publico"] or None, "arbitro": None,
                           "fonte_id": chave, "gols": [], "cartoes": [], "obs": [f"vitória do {venc} por W.O.; {w['motivo']}"],
                           "m_cod": x["m"], "v_cod": x["v"]})
@@ -265,7 +268,7 @@ def edicao(ano: int, nomes_en: dict, ids_por_nome: dict, rs_map: dict, og_map: d
             placar = (of["gm"], of["gv"])
             if ev != placar:
                 completo = False
-                difs_placar.append(f"{b['data']} {clube(x['m'])} x {clube(x['v'])}: soma dos gols do boletim {ev[0]}-{ev[1]}, "
+                difs_placar.append(f"{data_j} {clube(x['m'])} x {clube(x['v'])}: soma dos gols do boletim {ev[0]}-{ev[1]}, "
                                    f"site oficial {placar[0]}-{placar[1]}")
         elif ev == tot:
             placar = ev
@@ -273,20 +276,20 @@ def edicao(ano: int, nomes_en: dict, ids_por_nome: dict, rs_map: dict, og_map: d
             fora = ext.get("RSSSF") or ext.get("ogol")
             if fora == ev:
                 placar = ev
-                difs_placar.append(f"{b['data']} {clube(x['m'])} x {clube(x['v'])}: total do boletim {tot[0]}-{tot[1]}, gols do boletim "
+                difs_placar.append(f"{data_j} {clube(x['m'])} x {clube(x['v'])}: total do boletim {tot[0]}-{tot[1]}, gols do boletim "
                                    f"{ev[0]}-{ev[1]} (vale este, como a RSSSF/ogol)")
             else:
                 placar = tot
                 completo = False
                 alternativa = None if fora else ev
-                difs_placar.append(f"{b['data']} {clube(x['m'])} x {clube(x['v'])}: total do boletim {tot[0]}-{tot[1]}, gols do boletim "
+                difs_placar.append(f"{data_j} {clube(x['m'])} x {clube(x['v'])}: total do boletim {tot[0]}-{tot[1]}, gols do boletim "
                                    f"{ev[0]}-{ev[1]}" + (f", outra fonte {fora[0]}-{fora[1]}" if fora else ", sem outra fonte")
                                    + f" (vale {placar[0]}-{placar[1]})")
         for fonte, sc in ext.items():
             if sc == placar:
                 conf[fonte][0] += 1
             else:
-                conf[fonte][1].append(f"{b['data']} {clube(x['m'])} {placar[0]}-{placar[1]} {clube(x['v'])} ({fonte} {sc[0]}-{sc[1]})")
+                conf[fonte][1].append(f"{data_j} {clube(x['m'])} {placar[0]}-{placar[1]} {clube(x['v'])} ({fonte} {sc[0]}-{sc[1]})")
         prorrog = any(t in (3, 4) for t in b["tempos"])
         pm, pv = b["penaltis"] if b["penaltis"] else (None, None)
         lados = {"m": clube(x["m"]), "v": clube(x["v"])}
@@ -342,7 +345,7 @@ def edicao(ano: int, nomes_en: dict, ids_por_nome: dict, rs_map: dict, og_map: d
         jogos.append({"mandante": lados["m"], "visitante": lados["v"], "gm": placar[0], "gv": placar[1], "pm": pm, "pv": pv,
                       "sorteio": sorteio, "awd": chave in AWD,
                       "prorrogacao": prorrog, "fase": fase, "grupo_split": grupo, "rodada": x["rodada"],
-                      "data": b["data"], "hora": b["hora"], "estadio": estadio(b["estadio"]), "publico": b["publico"],
+                      "data": data_j, "hora": b["hora"], "estadio": estadio(b["estadio"]), "publico": b["publico"],
                       "arbitro": romanizar(b["arbitro"]) if b["arbitro"] else None, "fonte_id": f"{x['ano']}_{x['meet']}_{x['game']}",
                       "gols": gols, "cartoes": cartoes, "obs": obs, "m_cod": x["m"], "v_cod": x["v"], "alternativa": alternativa,
                       "gols_boletim": gols_boletim, "dif_idx": len(difs_placar) - 1, "gdif_idx": len(gols_dif) - 1})

@@ -34,8 +34,8 @@ GOL_FALTANDO = {
 # placar. Onde a RSSSF tem os autores (1991, 1993, 1995, 1996, 1999, 2001, 2002), ela confirma o mesmo jogador; o
 # pênalti vem da RSSSF (a Wikipédia não marca). O minuto é o da Wikipédia (a RSSSF escreve "90" ou "90+").
 _KO = "Wikipédia em coreano, {a}년 K리그의 경기 결과"
-# fonte do gol no gols.csv (RC5-332, 26/12/2026): a de onde o autor veio, não a do portal; o gol de 1990 (acima) fica com a
-# do portal, como antes (a revisão pediu só estes 24)
+# fonte do gol no gols.csv (RC5-332, 26/12/2026): a de onde o autor veio, não a do portal; o gol de 1990 (acima) entrou
+# em 30/12/2026 (RC5-354, abaixo)
 FONTE_GOL: dict[str, str] = {}
 for _chave, _gol, _fonte in (
         ("1984_1_16", ("m", "김용세", 2, 45, 1, "normal"), "Kim Yong-se, 90+1"),
@@ -74,6 +74,16 @@ GOL_FALTANDO["2026_1_153"] = ([("v", "이승모", 1, 45, 8, "normal")],
                               "o 4º gol do FC Seoul (Lee Seung-mo, 45+8) não está no boletim do portal; está na linha do tempo do "
                               "site oficial da K League (1º tempo, minuto 53) e na OSEN (\"전반 추가시간\", acréscimo do 1º tempo)")
 FONTE_GOL["2026_1_153"] = "site oficial da K League"
+# RC5-354 (30/12/2026): o gol de 1990 (acima, fora dos 24) também não está no boletim; vem da RSSSF e da Wikipédia ko
+FONTE_GOL["1990_1_76"] = "RSSSF e Wikipédia ko (1990년 K리그의 경기 결과)"
+
+# data do jogo contra a do portal, com a prova (RC5-353, 30/12/2026): chave -> (data, nota). O id do jogo não muda (a ordem
+# por data continua a mesma: o jogo seguinte do ano é de 26/04).
+DATA_CORRIGIDA = {
+    "1987_1_17": ("1987-04-25", "o portal dá 22/04; 25/04 na RSSSF (skor87.html: \"1987/04/25 POSCO Atoms 1-5 Yukong Elephants "
+                                "[Pohang]\") e na Wikipédia em coreano (1987년 K리그의 경기 결과, 9라운드, 4월 25일); no "
+                                "22/04 o Pohang jogou em Seul (FC Seoul 1-0 Pohang)"),
+}
 
 # linhas da tabela da RSSSF que não fecham com os jogos, e o que a Wikipédia em coreano (tabela do ano) diz
 TABELA_RSSSF = {
