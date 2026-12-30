@@ -2129,7 +2129,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0004,Perseden Denpasar,Komang Adnyana,44,,normal,RSSSF
 2003-0004,Deltras,Budi Sudarsono,26,,normal,RSSSF
 2003-0004,Deltras,Sutaji,47,,normal,RSSSF
-2003-0005,PSM Makassar,Christian Gonzales,56,,normal,RSSSF
+2003-0005,PSM Makassar,Cristian Gonzales,56,,normal,RSSSF
 2003-0007,Pelita Jaya,Allerson de Oliviera,41,,normal,RSSSF
 2003-0007,PSS Sleman,Anton Hermawan,74,,normal,RSSSF
 2003-0010,Semen Padang,Masperi Kasim,53,,normal,RSSSF
@@ -2151,7 +2151,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0021,Persipura Jayapura,Chris Yarangga,72,,normal,RSSSF
 2003-0021,Persipura Jayapura,Chris Yarangga,89,,normal,RSSSF
 2003-0021,Perseden Denpasar,Gbeneme Friday,6,,normal,RSSSF
-2003-0022,PSM Makassar,Christian Gonzales,29,,normal,RSSSF
+2003-0022,PSM Makassar,Cristian Gonzales,29,,normal,RSSSF
 2003-0022,PSM Makassar,Oscar Aravena,44,,normal,RSSSF
 2003-0023,Persita Tangerang,Sam Dee Garmojay,38,,normal,RSSSF
 2003-0023,Persita Tangerang,Sam Dee Garmojay,69,,normal,RSSSF
@@ -2196,7 +2196,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0042,PSIS Semarang,German Osorio,8,,normal,RSSSF
 2003-0042,PSIS Semarang,German Osorio,60,,normal,RSSSF
 2003-0047,Gresik United,Rodrigo Santos,25,,normal,RSSSF
-2003-0047,PSM Makassar,Christian Gonzales,30,,normal,RSSSF
+2003-0047,PSM Makassar,Cristian Gonzales,30,,normal,RSSSF
 2003-0047,PSM Makassar,Ortisan Salosa,34,,normal,RSSSF
 2003-0048,Barito Putera,Pablo Garcia,53,,normal,RSSSF
 2003-0048,Persipura Jayapura,Bako Sadissou,16,,normal,RSSSF
@@ -2244,7 +2244,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0065,Pelita Jaya,Aliyudin,80,,normal,RSSSF
 2003-0066,Perseden Denpasar,Miro Baldo Bento,6,,normal,RSSSF
 2003-0066,Perseden Denpasar,Yeyen Tumena,25,,normal,RSSSF
-2003-0068,PSM Makassar,Christian Gonzales,79,,normal,RSSSF
+2003-0068,PSM Makassar,Cristian Gonzales,79,,normal,RSSSF
 2003-0068,PSIS Semarang,German Osorio,50,,normal,RSSSF
 2003-0069,Persib Bandung,Imral Usman,15,,normal,RSSSF
 2003-0069,Persija Jakarta,Antonio Claudio,33,,penalti,RSSSF
@@ -2357,7 +2357,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0117,PSPS Pekanbaru,Ade Bayo Gbadebo,63,,normal,RSSSF
 2003-0117,PSPS Pekanbaru,Erol FX. Iba,77,,normal,RSSSF
 2003-0117,PSPS Pekanbaru,Kurniawan D. Yulianto,89,,normal,RSSSF
-2003-0117,PSM Makassar,Christian Gonzales,60,,normal,RSSSF
+2003-0117,PSM Makassar,Cristian Gonzales,60,,normal,RSSSF
 2003-0118,PSDS Deli Serdang,Chaerul Sofyan,5,,normal,RSSSF
 2003-0118,PSDS Deli Serdang,Chaerul Sofyan,67,,normal,RSSSF
 2003-0118,PSDS Deli Serdang,Kamdem Jules,69,,normal,RSSSF
@@ -2405,9 +2405,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0137,Persib Bandung,Imral Usman,35,,normal,RSSSF
 2003-0139,PSM Makassar,Oscar Aravena,10,,normal,RSSSF
 2003-0139,PSM Makassar,Oscar Aravena,76,,normal,RSSSF
-2003-0139,PSM Makassar,Christian Gonzales,12,,normal,RSSSF
-2003-0139,PSM Makassar,Christian Gonzales,14,,normal,RSSSF
-2003-0139,PSM Makassar,Christian Gonzales,48,,normal,RSSSF
+2003-0139,PSM Makassar,Cristian Gonzales,12,,normal,RSSSF
+2003-0139,PSM Makassar,Cristian Gonzales,14,,normal,RSSSF
+2003-0139,PSM Makassar,Cristian Gonzales,48,,normal,RSSSF
 2003-0139,PSS Sleman,Marcelo Braga,89,,normal,RSSSF
 2003-0140,Gresik United,Widodo C. Putra,57,,normal,RSSSF
 2003-0140,Gresik United,Danilo Fernando,81,,normal,RSSSF
@@ -2508,8 +2508,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0176,Pelita Jaya,M. Ridwan,43,,normal,RSSSF
 2003-0176,Pelita Jaya,M. Ridwan,60,,normal,RSSSF
 2003-0176,PSM Makassar,Oscar Aravena,86,,normal,RSSSF
-2003-0176,PSM Makassar,Christian Gonzales,22,,normal,RSSSF
-2003-0176,PSM Makassar,Christian Gonzales,59,,normal,RSSSF
+2003-0176,PSM Makassar,Cristian Gonzales,22,,normal,RSSSF
+2003-0176,PSM Makassar,Cristian Gonzales,59,,normal,RSSSF
 2003-0177,PSIS Semarang,Julio Lopez,73,,normal,RSSSF
 2003-0178,PSDS Deli Serdang,Emanuel Enoukpa,30,,normal,RSSSF
 2003-0178,Bontang,Marthen Tao,40,,normal,RSSSF
@@ -2603,7 +2603,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0216,Persib Bandung,Imral Usman,52,,normal,RSSSF
 2003-0216,Semen Padang,Christian Gonzales,36,,normal,RSSSF
 2003-0217,Arema,Rodrigo Araya,11,,normal,RSSSF
-2003-0217,PSM Makassar,Christian Gonzales,59,,normal,RSSSF
+2003-0217,PSM Makassar,Cristian Gonzales,59,,normal,RSSSF
 2003-0218,Perseden Denpasar,Gbeneme Friday,69,,normal,RSSSF
 2003-0218,Perseden Denpasar,Agus Susanto,90,,normal,RSSSF
 2003-0218,Persipura Jayapura,Eduard Ivak Dalam,23,,normal,RSSSF
@@ -2733,8 +2733,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0266,PSIS Semarang,A. Djibreil,25,,normal,RSSSF
 2003-0267,Perseden Denpasar,M. Kamri,40,,normal,RSSSF
 2003-0267,Perseden Denpasar,Ricardo B,52,,normal,RSSSF
-2003-0268,PSM Makassar,Christian Gonzales,27,,normal,RSSSF
-2003-0268,PSM Makassar,Christian Gonzales,84,,normal,RSSSF
+2003-0268,PSM Makassar,Cristian Gonzales,27,,normal,RSSSF
+2003-0268,PSM Makassar,Cristian Gonzales,84,,normal,RSSSF
 2003-0268,Bontang,Sebastian,65,,normal,RSSSF
 2003-0269,Persikota Tangerang,Francis Yonga,76,,normal,RSSSF
 2003-0269,Persikota Tangerang,Gendut Doni,89,,normal,RSSSF
@@ -2748,7 +2748,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0273,PSIS Semarang,Indrianto Nugroho,3,,normal,RSSSF
 2003-0274,Persipura Jayapura,Ebanda Timothy,83,,normal,RSSSF
 2003-0275,PSM Makassar,Syamsul Chaerudin,22,,normal,RSSSF
-2003-0275,PSM Makassar,Christian Gonzales,89,,normal,RSSSF
+2003-0275,PSM Makassar,Cristian Gonzales,89,,normal,RSSSF
 2003-0275,Deltras,Nur Kholik,79,,normal,RSSSF
 2003-0276,Persib Bandung,Alejendro,3,,normal,RSSSF
 2003-0276,Persib Bandung,Rodrigo Sanhueza,36,,normal,RSSSF
@@ -2814,10 +2814,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0308,Bontang,Andi Kopouw,69,,normal,RSSSF
 2003-0308,Persijatim,Rochi Putiray,35,,normal,RSSSF
 2003-0308,Persijatim,Boy Jati Asmara,69,,normal,RSSSF
-2003-0309,PSM Makassar,Christian Gonzalez,17,,normal,RSSSF
-2003-0309,PSM Makassar,Christian Gonzalez,50,,normal,RSSSF
-2003-0309,PSM Makassar,Christian Gonzalez,53,,normal,RSSSF
-2003-0309,PSM Makassar,Christian Gonzalez,84,,normal,RSSSF
+2003-0309,PSM Makassar,Cristian Gonzales,17,,normal,RSSSF
+2003-0309,PSM Makassar,Cristian Gonzales,50,,normal,RSSSF
+2003-0309,PSM Makassar,Cristian Gonzales,53,,normal,RSSSF
+2003-0309,PSM Makassar,Cristian Gonzales,84,,normal,RSSSF
 2003-0309,PSPS Pekanbaru,Edu Juanda,63,,normal,RSSSF
 2003-0310,Persipura Jayapura,Jimmy Suparno,29,,normal,RSSSF
 2003-0310,Persipura Jayapura,Sonny Papara,59,,normal,RSSSF
@@ -2938,7 +2938,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0376,PSM Makassar,Jorge Toledo,14,,normal,RSSSF
 2003-0376,PSM Makassar,Oscar Aravena,22,,normal,RSSSF
 2003-0376,PSM Makassar,Oscar Aravena,74,,normal,RSSSF
-2003-0376,PSM Makassar,Christian Gonzales,30,,normal,RSSSF
+2003-0376,PSM Makassar,Cristian Gonzales,30,,normal,RSSSF
 2003-0376,PSM Makassar,Lilik Suheri,68,,normal,RSSSF
 2003-0376,Persija Jakarta,Bambang Pamungkas,52,,normal,RSSSF
 2003-0376,Persija Jakarta,Bambang Pamungkas,85,,normal,RSSSF
@@ -2970,7 +2970,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0006,Bontang,Zulkifli,60,,normal,RSSSF
 2004-0007,Persijatim,Harri Salisburi,28,,normal,RSSSF
 2004-0008,PSS Sleman,Slamet Riyadi,88,,normal,RSSSF
-2004-0008,PSM Makassar,Christian Gonzales,74,,normal,RSSSF
+2004-0008,PSM Makassar,Cristian Gonzales,74,,normal,RSSSF
 2004-0009,Persija Jakarta,Emanuel de Porras,11,,normal,RSSSF
 2004-0009,Persija Jakarta,Bambang Pamungkas,24,,normal,RSSSF
 2004-0009,Persija Jakarta,Agus Indra Kurniawan,81,,normal,RSSSF
@@ -3008,7 +3008,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0021,PSIS Semarang,Sasi Kirono,22,,normal,RSSSF
 2004-0021,PSIS Semarang,Indrianto Nugroho,88,,normal,RSSSF
 2004-0022,PSM Makassar,Charis Yulianto,43,,normal,RSSSF
-2004-0022,PSM Makassar,Christian Gonzales,83,,normal,RSSSF
+2004-0022,PSM Makassar,Cristian Gonzales,83,,normal,RSSSF
 2004-0022,Persijatim,Maman Abdurahman,71,,normal,RSSSF
 2004-0023,Persipura Jayapura,Fernando Gaston Soler,21,,normal,RSSSF
 2004-0023,Persipura Jayapura,Eduard Ivakdalam,87,,normal,RSSSF
@@ -3657,16 +3657,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0002,Persipura Jayapura,Jack Komboy,69,,normal,RSSSF
 2005-0002,Persipura Jayapura,Korinus Fingkreuw,80,,normal,RSSSF
 2005-0003,Bontang,Camara Fode,37,,normal,RSSSF
-2005-0004,Persik Kediri,Christian Gonzales,78,,penalti,RSSSF
+2005-0004,Persik Kediri,Cristian Gonzales,78,,penalti,RSSSF
 2005-0005,Pelita Jaya,Leonardo Rivero,31,,normal,RSSSF
 2005-0005,Pelita Jaya,Benben Berlian,37,,normal,RSSSF
 2005-0005,Persibom Bolaang Mongondow,Fandi Mochtar,58,,normal,RSSSF
 2005-0007,Persipura Jayapura,Eduard Ivakdalam,44,,penalti,RSSSF
 2005-0008,Persema Malang,Ariel Gutierrez,18,,penalti,RSSSF
 2005-0008,Persema Malang,Bako Sadisso,90,,normal,RSSSF
-2005-0009,Persik Kediri,Christian Gonzales,38,,normal,RSSSF
-2005-0009,Persik Kediri,Christian Gonzales,42,,normal,RSSSF
-2005-0009,Persik Kediri,Christian Gonzales,44,,normal,RSSSF
+2005-0009,Persik Kediri,Cristian Gonzales,38,,normal,RSSSF
+2005-0009,Persik Kediri,Cristian Gonzales,42,,normal,RSSSF
+2005-0009,Persik Kediri,Cristian Gonzales,44,,normal,RSSSF
 2005-0011,Pelita Jaya,Bamidele Bob Manuel,72,,normal,RSSSF
 2005-0011,Pelita Jaya,Benben Berlian,87,,normal,RSSSF
 2005-0012,Gresik United,Heri Purnomo,8,,normal,RSSSF
@@ -3745,7 +3745,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0040,Persiba Balikpapan,Germain Jesus,28,,normal,RSSSF
 2005-0041,Persema Malang,Paolo Vivar,43,,normal,RSSSF
 2005-0041,Persema Malang,Bako Sadissou,87,,normal,RSSSF
-2005-0042,Persik Kediri,Christian Gonzales,25,,normal,RSSSF
+2005-0042,Persik Kediri,Cristian Gonzales,25,,normal,RSSSF
 2005-0042,Persebaya Surabaya,Taufiq,45,,normal,RSSSF
 2005-0043,PSM Makassar,Irsyad Aras,27,,normal,RSSSF
 2005-0043,PSM Makassar,Amiruddin,59,,normal,RSSSF
@@ -3764,7 +3764,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0048,Persema Malang,Fabricio Bastos,80,,normal,RSSSF
 2005-0049,Persijap Jepara,Arlison de Oliveira,3,,normal,RSSSF
 2005-0049,Persijap Jepara,Miro Baldo Bento,56,,normal,RSSSF
-2005-0049,Persik Kediri,Christian Gonzales,57,,normal,RSSSF
+2005-0049,Persik Kediri,Cristian Gonzales,57,,normal,RSSSF
 2005-0050,Bontang,Camara Fode,90,,normal,RSSSF
 2005-0050,Gresik United,Adrian Colombo,63,,normal,RSSSF
 2005-0050,Gresik United,Wahyu Wahab,78,,normal,RSSSF
@@ -3786,8 +3786,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0059,Persema Malang,Paulo Vivar,12,,normal,RSSSF
 2005-0059,Persema Malang,Iswanto,69,,normal,RSSSF
 2005-0059,Persema Malang,Fabricio Bastos Pereira,74,,normal,RSSSF
-2005-0060,Persik Kediri,Christian Gonzales,48,,normal,RSSSF
-2005-0060,Persik Kediri,Christian Gonzales,68,,normal,RSSSF
+2005-0060,Persik Kediri,Cristian Gonzales,48,,normal,RSSSF
+2005-0060,Persik Kediri,Cristian Gonzales,68,,normal,RSSSF
 2005-0060,Persmin Minahasa,Ronny Firmansyah,34,,normal,RSSSF
 2005-0061,Persema Malang,Paulo Vivar,32,,normal,RSSSF
 2005-0064,Pelita Jaya,Bob Bamidele,75,,normal,RSSSF
@@ -3805,8 +3805,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0069,Persmin Minahasa,Stenly Mamuaya,8,,normal,RSSSF
 2005-0069,Persmin Minahasa,Ndolar Blaise,68,,normal,RSSSF
 2005-0069,Persmin Minahasa,Ndolar Blaise,88,,normal,RSSSF
-2005-0070,Persipura Jayapura,Boaz Salossa,51,,normal,RSSSF
-2005-0070,Persipura Jayapura,Boaz Salossa,74,,normal,RSSSF
+2005-0070,Persipura Jayapura,Boaz Solossa,51,,normal,RSSSF
+2005-0070,Persipura Jayapura,Boaz Solossa,74,,normal,RSSSF
 2005-0071,Persibom Bolaang Mongondow,Christian Armendaris,63,,normal,RSSSF
 2005-0072,Persmin Minahasa,Sunday M. Seah,50,,normal,RSSSF
 2005-0073,Bontang,Ricardo Silva,15,,normal,RSSSF
@@ -3824,8 +3824,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0077,Persema Malang,M.Kamri,90,,normal,RSSSF
 2005-0078,Persegi,Wayan Kartadnya,33,,normal,RSSSF
 2005-0078,Persegi,Andry Budianto,82,,normal,RSSSF
-2005-0078,Persik Kediri,Christian Gonzales,54,,normal,RSSSF
-2005-0078,Persik Kediri,Christian Gonzales,58,,normal,RSSSF
+2005-0078,Persik Kediri,Cristian Gonzales,54,,normal,RSSSF
+2005-0078,Persik Kediri,Cristian Gonzales,58,,normal,RSSSF
 2005-0078,Persik Kediri,Kusnul Yuli,65,,normal,RSSSF
 2005-0079,Persiba Balikpapan,Cristiano de Oliveira,2,,normal,RSSSF
 2005-0079,Persiba Balikpapan,Marcelo Braga,24,,normal,RSSSF
@@ -3887,7 +3887,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0103,Gresik United,Adrian Colombo,70,,normal,RSSSF
 2005-0104,Pelita Jaya,Purwanto,81,,normal,RSSSF
 2005-0105,PSM Makassar,Junior Lima,53,,normal,RSSSF
-2005-0107,Persipura Jayapura,Boaz Salossa,29,,normal,RSSSF
+2005-0107,Persipura Jayapura,Boaz Solossa,29,,normal,RSSSF
 2005-0107,Persipura Jayapura,Eduard Ivakdalam,43,,normal,RSSSF
 2005-0107,Persipura Jayapura,Victor Sergio,56,,normal,RSSSF
 2005-0108,Gresik United,Yutthachak Uraphom,32,,normal,RSSSF
@@ -3898,14 +3898,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0109,Persmin Minahasa,Mariano Oscar,40,,normal,RSSSF
 2005-0110,Persela Lamongan,Frederico Jose Freitas de Assis,7,,normal,RSSSF
 2005-0110,Persela Lamongan,Fabiano Rossa Beltrame,41,,normal,RSSSF
-2005-0111,Persipura Jayapura,Boaz Salossa,10,,normal,RSSSF
-2005-0111,Persipura Jayapura,Boaz Salossa,29,,normal,RSSSF
+2005-0111,Persipura Jayapura,Boaz Solossa,10,,normal,RSSSF
+2005-0111,Persipura Jayapura,Boaz Solossa,29,,normal,RSSSF
 2005-0111,Pelita Jaya,Mignioni,57,,normal,RSSSF
 2005-0112,Persebaya Surabaya,Michel Adolfo,18,,normal,RSSSF
 2005-0112,Persebaya Surabaya,Nova Arianto,81,,normal,RSSSF
 2005-0112,Persijap Jepara,Edward Isir,58,,normal,RSSSF
 2005-0113,Persegi,Nehemia Salossa,80,,normal,RSSSF
-2005-0114,Persik Kediri,Christian Gonzales,4,,normal,RSSSF
+2005-0114,Persik Kediri,Cristian Gonzales,4,,normal,RSSSF
 2005-0114,Persik Kediri,Budi Sudarsono,83,,normal,RSSSF
 2005-0115,Persema Malang,Paolo Vivar,49,,penalti,RSSSF
 2005-0115,PSM Makassar,Abanda Herman,37,,normal,RSSSF
@@ -3913,8 +3913,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0116,Gresik United,"Wahyu ""Zidane"" Wahab",64,,normal,RSSSF
 2005-0117,Persiba Balikpapan,Yopie Rayar,10,,normal,RSSSF
 2005-0117,Persiba Balikpapan,Sebastian Emilio Balbi,55,,normal,RSSSF
-2005-0118,Persik Kediri,Christian Gonzales,36,,normal,RSSSF
-2005-0118,Persik Kediri,Christian Gonzales,80,,normal,RSSSF
+2005-0118,Persik Kediri,Cristian Gonzales,36,,normal,RSSSF
+2005-0118,Persik Kediri,Cristian Gonzales,80,,normal,RSSSF
 2005-0118,PSM Makassar,Amiruddin,66,,normal,RSSSF
 2005-0120,Persibom Bolaang Mongondow,Julio Capetra,63,,normal,RSSSF
 2005-0120,Persebaya Surabaya,Michel Adolfo,26,,normal,RSSSF
@@ -3927,10 +3927,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0122,Gresik United,Ridwansyah,79,,normal,RSSSF
 2005-0123,Persela Lamongan,Kleber Santos,80,,normal,RSSSF
 2005-0123,Persegi,Fachrudin,35,,normal,RSSSF
-2005-0124,Persik Kediri,Christian Gonzales,11,,normal,RSSSF
-2005-0124,Persik Kediri,Christian Gonzales,59,,normal,RSSSF
-2005-0124,Persik Kediri,Christian Gonzales,63,,normal,RSSSF
-2005-0124,Persik Kediri,Christian Gonzales,73,,normal,RSSSF
+2005-0124,Persik Kediri,Cristian Gonzales,11,,normal,RSSSF
+2005-0124,Persik Kediri,Cristian Gonzales,59,,normal,RSSSF
+2005-0124,Persik Kediri,Cristian Gonzales,63,,normal,RSSSF
+2005-0124,Persik Kediri,Cristian Gonzales,73,,normal,RSSSF
 2005-0124,Persik Kediri,Aldo Sebastian Jamud,38,,normal,RSSSF
 2005-0125,Persmin Minahasa,Jorge Toledo,31,,normal,RSSSF
 2005-0125,Persmin Minahasa,Ndolar Blaise,59,,normal,RSSSF
@@ -3974,7 +3974,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0146,Gresik United,Jose Carlos da Silva,18,,normal,RSSSF
 2005-0146,Bontang,Mansyur,54,,normal,RSSSF
 2005-0147,Persik Kediri,Cristiano de Oliviera,44,,normal,RSSSF
-2005-0147,Persik Kediri,Christian Gonzales,62,,penalti,RSSSF
+2005-0147,Persik Kediri,Cristian Gonzales,62,,penalti,RSSSF
 2005-0147,Persik Kediri,Aldo Jamud,66,,normal,RSSSF
 2005-0147,Pelita Jaya,Esteban Guillén,88,,normal,RSSSF
 2005-0148,Persema Malang,Raul Reyes,33,,normal,RSSSF
@@ -4029,7 +4029,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0171,Persebaya Surabaya,Danilo Fernando,51,,normal,RSSSF
 2005-0171,PSM Makassar,Osvaldo Moreno,65,,normal,RSSSF
 2005-0173,Persik Kediri,Christiano da Oliveira,67,,normal,RSSSF
-2005-0173,Persik Kediri,Christian Gonzales,73,,normal,RSSSF
+2005-0173,Persik Kediri,Cristian Gonzales,73,,normal,RSSSF
 2005-0174,Persema Malang,Paolo Vivar,11,,normal,RSSSF
 2005-0174,Persema Malang,Paolo Vivar,42,,penalti,RSSSF
 2005-0174,Persema Malang,Raul Reyes,56,,normal,RSSSF
@@ -4043,7 +4043,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0177,Persibom Bolaang Mongondow,Qwutley Alweni,76,,normal,RSSSF
 2005-0178,Persipura Jayapura,Boaz Solossa,44,,normal,RSSSF
 2005-0178,Persipura Jayapura,Eduard Ivakdalam,72,,penalti,RSSSF
-2005-0179,Persik Kediri,Christian Gonzales,40,,penalti,RSSSF
+2005-0179,Persik Kediri,Cristian Gonzales,40,,penalti,RSSSF
 2005-0179,Persik Kediri,Aldo Jamud,52,,normal,RSSSF
 2005-0179,Persik Kediri,Aldo Jamud,67,,normal,RSSSF
 2005-0180,Pelita Jaya,Oliveira,23,,normal,RSSSF
@@ -4475,7 +4475,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0367,PSMS Medan,Christian Carasco,74,,normal,RSSSF
 2005-0368,Persipura Jayapura,Eduard Ivakdalam,36,,normal,RSSSF
 2005-0369,Persik Kediri,Berta Yuwana,14,,normal,RSSSF
-2005-0369,Persik Kediri,Christian Gonzales,60,,normal,RSSSF
+2005-0369,Persik Kediri,Cristian Gonzales,60,,normal,RSSSF
 2005-0370,Persija Jakarta,Agus Indra,76,,normal,RSSSF
 2005-0371,PSM Makassar,Osvaldo Moreno,3,,normal,RSSSF
 2005-0371,PSM Makassar,Junior Lima,32,,normal,RSSSF
@@ -4491,7 +4491,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0376,PSMS Medan,Alcidio Fleitas,21,,normal,RSSSF
 2005-0377,Persija Jakarta,Agus Indra,10,,normal,RSSSF
 2005-0377,Persija Jakarta,Francis Wewengkang,55,,normal,RSSSF
-2005-0377,Persipura Jayapura,Boaz TE Salossa,18,,normal,RSSSF
+2005-0377,Persipura Jayapura,Boaz Solossa,18,,normal,RSSSF
 2005-0377,Persipura Jayapura,Korinus Fingreuw,82,,normal,RSSSF
 2005-0377,Persipura Jayapura,Ian Kabes,90,11,normal,RSSSF
 2006-0001,Persmin Minahasa,Tommy Monggopa,33,,normal,RSSSF
@@ -4504,7 +4504,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0006,Persmin Minahasa,Ghery Nugroho,28,,normal,RSSSF
 2006-0007,Persibom Bolaang Mongondow,Cristian Armendaris,69,,normal,RSSSF
 2006-0009,Persik Kediri,Eby T. Sukore,30,,normal,RSSSF
-2006-0009,Persik Kediri,Christian Gonzales,37,,normal,RSSSF
+2006-0009,Persik Kediri,Cristian Gonzales,37,,normal,RSSSF
 2006-0009,Persik Kediri,Danilo Fernando,64,,normal,RSSSF
 2006-0010,Persiwa Wamena,Khoirul Huda,19,,normal,RSSSF
 2006-0011,PSS Sleman,Muhamad Arif,39,,normal,RSSSF
@@ -4542,7 +4542,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0023,Persela Lamongan,Junior,59,,normal,RSSSF
 2006-0023,Persela Lamongan,Marcio Souza Da Silva,81,,normal,RSSSF
 2006-0024,Persik Kediri,Budi Sudarsono,39,,normal,RSSSF
-2006-0024,Persik Kediri,Christian Gonzalez,84,,normal,RSSSF
+2006-0024,Persik Kediri,Cristian Gonzales,84,,normal,RSSSF
 2006-0025,Persela Lamongan,Marcio Souza Da Silva,17,,normal,RSSSF
 2006-0025,Persela Lamongan,Marcio Souza Da Silva,38,,normal,RSSSF
 2006-0025,Persiba Balikpapan,Sebastian Balbi,72,,normal,RSSSF
@@ -4567,7 +4567,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0033,Persiwa Wamena,Boakai Edy Foday,77,,normal,RSSSF
 2006-0034,Persela Lamongan,Jatmiko,69,,normal,RSSSF
 2006-0035,Persegi,Ricardo Diaz,36,,normal,RSSSF
-2006-0035,Persik Kediri,Christian Gonzales,42,,normal,RSSSF
+2006-0035,Persik Kediri,Cristian Gonzales,42,,normal,RSSSF
 2006-0035,Persik Kediri,Budi Sudarsono,80,,normal,RSSSF
 2006-0036,Bontang,Camara Fode,53,,normal,RSSSF
 2006-0036,Bontang,I Komang Mariawan,78,,normal,RSSSF
@@ -4618,8 +4618,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0056,Deltras,Fabio Marcos,83,,normal,RSSSF
 2006-0056,Deltras,Fabio Marcos,85,,normal,RSSSF
 2006-0057,Persiwa Wamena,Roberto Kwateh,59,,normal,RSSSF
-2006-0058,Persik Kediri,Christian Gonzales,7,,normal,RSSSF
-2006-0058,Persik Kediri,Christian Gonzales,70,,normal,RSSSF
+2006-0058,Persik Kediri,Cristian Gonzales,7,,normal,RSSSF
+2006-0058,Persik Kediri,Cristian Gonzales,70,,normal,RSSSF
 2006-0058,Persik Kediri,Budi Sudarsono,47,,normal,RSSSF
 2006-0058,Persik Kediri,Budi Sudarsono,68,,normal,RSSSF
 2006-0058,Persik Kediri,Budi Sudarsono,88,,normal,RSSSF
@@ -4640,7 +4640,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0064,Persibom Bolaang Mongondow,Christian Armendaris,29,,normal,RSSSF
 2006-0064,Persibom Bolaang Mongondow,Christian Armendaris,75,,normal,RSSSF
 2006-0066,Persipura Jayapura,Cristian Carrasco,51,,normal,RSSSF
-2006-0066,Persipura Jayapura,Boaz T. Solossa,90,,normal,RSSSF
+2006-0066,Persipura Jayapura,Boaz Solossa,90,,normal,RSSSF
 2006-0068,Persiter Ternate,Rahmat Rivai,82,,normal,RSSSF
 2006-0068,PSM Makassar,Alesandro Santos,10,,normal,RSSSF
 2006-0068,PSM Makassar,Alesandro Santos,44,,normal,RSSSF
@@ -4822,8 +4822,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0144,Persela Lamongan,Jatmiko,64,,normal,RSSSF
 2006-0145,Persiter Ternate,Pablo Arevalo,28,,normal,RSSSF
 2006-0146,Persipura Jayapura,Cristian Carrasco,2,,normal,RSSSF
-2006-0146,Persipura Jayapura,Boas T Salossa,19,,normal,RSSSF
-2006-0146,Persipura Jayapura,Boas T Salossa,39,,normal,RSSSF
+2006-0146,Persipura Jayapura,Boaz Solossa,19,,normal,RSSSF
+2006-0146,Persipura Jayapura,Boaz Solossa,39,,normal,RSSSF
 2006-0146,Persmin Minahasa,Daniel Campos,66,,normal,RSSSF
 2006-0146,Persmin Minahasa,Eugene J Gray,82,,normal,RSSSF
 2006-0147,Persiwa Wamena,Boakai Eddie Foday,1,,normal,RSSSF
@@ -4833,7 +4833,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0150,PSM Makassar,Eddy Musriza,1,,normal,RSSSF
 2006-0150,PSM Makassar,Syamsul Bahri Chaeruddin,63,,normal,RSSSF
 2006-0150,PSM Makassar,Francisco Aldo Barreto Miranda,83,,normal,RSSSF
-2006-0150,Persik Kediri,Alfaro Cristian Gonzales,12,,normal,RSSSF
+2006-0150,Persik Kediri,Cristian Gonzales,12,,normal,RSSSF
 2006-0151,Persiter Ternate,Rahmat Rivai,50,,normal,RSSSF
 2006-0151,Persela Lamongan,Amsar Reza,72,,normal,RSSSF
 2006-0155,Deltras,Leandro Braga,16,,normal,RSSSF
@@ -4904,7 +4904,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0178,Persiwa Wamena,Boakai Edi Foday,56,,normal,RSSSF
 2006-0179,Persmin Minahasa,Eugene Gray,8,,normal,RSSSF
 2006-0179,Persmin Minahasa,Miro Baldo Bento,40,,normal,RSSSF
-2006-0179,Persik Kediri,Christian Gonzalez,88,,normal,RSSSF
+2006-0179,Persik Kediri,Cristian Gonzales,88,,normal,RSSSF
 2006-0180,Persibom Bolaang Mongondow,Rahmadani,44,,normal,RSSSF
 2006-0180,Persela Lamongan,Marcio Sousa,39,,normal,RSSSF
 2006-0181,Deltras,Hilton Moreira,19,,normal,RSSSF
@@ -5308,17 +5308,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0373,Arema,Franco Gita,61,,normal,RSSSF
 2006-0373,Arema,Aris Budi Prasetyo,80,,penalti,RSSSF
 2006-0374,Persik Kediri,Harianto,34,,normal,RSSSF
-2006-0374,Persik Kediri,Christian Gonzales,81,,normal,RSSSF
-2006-0374,Persik Kediri,Christian Gonzales,87,,normal,RSSSF
+2006-0374,Persik Kediri,Cristian Gonzales,81,,normal,RSSSF
+2006-0374,Persik Kediri,Cristian Gonzales,87,,normal,RSSSF
 2006-0374,PSIS Semarang,Emmanuel De Porras,50,,normal,RSSSF
 2006-0375,Persik Kediri,Harianto,88,,normal,RSSSF
 2006-0376,PSIS Semarang,Gustavo Hernan Ortiz,63,,penalti,RSSSF
-2006-0377,Persik Kediri,Christian Gonzales,18,,normal,RSSSF
+2006-0377,Persik Kediri,Cristian Gonzales,18,,normal,RSSSF
 2006-0377,Persik Kediri,Khusnul Yuli Kurniawan,25,,normal,RSSSF
 2006-0377,Persik Kediri,Ebi Sukore,75,,normal,RSSSF
 2006-0377,Persmin Minahasa,Jorge Toledo,69,,penalti,RSSSF
 2006-0378,PSIS Semarang,Imral Usman,10,,normal,RSSSF
-2006-0379,Persik Kediri,Christian Gonzales,90,19,normal,RSSSF
+2006-0379,Persik Kediri,Cristian Gonzales,90,19,normal,RSSSF
 2007-0613,Persipura Jayapura,Ernest Jeremiah Chukwuma,2,,normal,RSSSF
 2007-0613,Persipura Jayapura,Ernest Jeremiah Chukwuma,9,,normal,RSSSF
 2007-0613,Persipura Jayapura,Paulo Rumere,28,,normal,RSSSF
@@ -5326,7 +5326,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0614,Persija Jakarta,Aliyudin,27,,normal,RSSSF
 2007-0614,Persija Jakarta,Bambang Pamungkas,62,,normal,RSSSF
 2007-0614,Persik Kediri,Danilo Fernando,15,,normal,RSSSF
-2007-0614,Persik Kediri,Christian Gonzales,81,,normal,RSSSF
+2007-0614,Persik Kediri,Cristian Gonzales,81,,normal,RSSSF
 2007-0615,Persipura Jayapura,Ernest Jeremiah,20,,normal,RSSSF
 2007-0615,Persipura Jayapura,Ernest Jeremiah,85,,normal,RSSSF
 2007-0615,Persipura Jayapura,Alberto Gonzalves,55,,normal,RSSSF
@@ -5384,7 +5384,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0009,Sriwijaya,Korinus Fingkreuw,87,,normal,RSSSF
 200809-0009,Persiwa Wamena,Benoît Jean Guy Lumineau,89,,normal,RSSSF
 200809-0010,Pelita Jaya,Cristiano Lopes Figueiredo,31,,normal,RSSSF
-200809-0011,Persik Kediri,Cristian Gerard Alfaro Gonzales,78,,normal,RSSSF
+200809-0011,Persik Kediri,Cristian Gonzales,78,,normal,RSSSF
 200809-0011,Persik Kediri,Mahyadi Panggabean,86,,normal,RSSSF
 200809-0012,Persijap Jepara,Dony Fernando Siregar,76,,normal,RSSSF
 200809-0012,Arema,Zulkifli Sukur,14,,normal,RSSSF
@@ -5413,9 +5413,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0022,Persiba Balikpapan,Talaohu Abdul Musyafry,28,,penalti,RSSSF
 200809-0022,PSM Makassar,Francisco Aldo Barreto Miranda,87,,normal,RSSSF
 200809-0023,Persipura Jayapura,Ian Louis Kabes,75,,normal,RSSSF
-200809-0024,Persik Kediri,Cristian Gerard Alfaro Gonzales,35,,normal,RSSSF
-200809-0024,Persik Kediri,Cristian Gerard Alfaro Gonzales,45,,normal,RSSSF
-200809-0024,Persik Kediri,Cristian Gerard Alfaro Gonzales,57,,normal,RSSSF
+200809-0024,Persik Kediri,Cristian Gonzales,35,,normal,RSSSF
+200809-0024,Persik Kediri,Cristian Gonzales,45,,normal,RSSSF
+200809-0024,Persik Kediri,Cristian Gonzales,57,,normal,RSSSF
 200809-0024,Persik Kediri,Danilo Fernando Bueno de Almeida,90,1,normal,RSSSF
 200809-0025,Persipura Jayapura,Ernest Jeremiah Chukwuma,25,,normal,RSSSF
 200809-0025,Persipura Jayapura,Ricardo Salampessy,63,,normal,RSSSF
@@ -5464,8 +5464,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0042,Persipura Jayapura,Ernest Jeremiah Chukwuma,60,,normal,RSSSF
 200809-0043,Persitara Jakarta Utara,John Tarkpor Sonkaliey,75,,normal,RSSSF
 200809-0043,Persitara Jakarta Utara,Rachmat M. Rivai,82,,normal,RSSSF
-200809-0043,Persik Kediri,Cristian Gerard Alfaro Gonzales,51,,normal,RSSSF
-200809-0043,Persik Kediri,Cristian Gerard Alfaro Gonzales,70,,normal,RSSSF
+200809-0043,Persik Kediri,Cristian Gonzales,51,,normal,RSSSF
+200809-0043,Persik Kediri,Cristian Gonzales,70,,normal,RSSSF
 200809-0044,Sriwijaya,Keith Jerome Kayamba Gumbs,50,,normal,RSSSF
 200809-0044,Persija Jakarta,Greg Nwokolo,37,,normal,RSSSF
 200809-0044,Persija Jakarta,Greg Nwokolo,90,,normal,RSSSF
@@ -5477,8 +5477,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0048,Persiba Balikpapan,Talaohu Abdul Musyafry,11,,normal,RSSSF
 200809-0048,Persiba Balikpapan,Brima Pepito Sanusie,65,,normal,RSSSF
 200809-0048,PSMS Medan,Asri Akbar,53,,normal,RSSSF
-200809-0049,Persik Kediri,Cristian Gerard Alfaro Gonzales,12,,normal,RSSSF
-200809-0049,Persik Kediri,Cristian Gerard Alfaro Gonzales,83,,penalti,RSSSF
+200809-0049,Persik Kediri,Cristian Gonzales,12,,normal,RSSSF
+200809-0049,Persik Kediri,Cristian Gonzales,83,,penalti,RSSSF
 200809-0049,Persik Kediri,Saktiawan Sinaga,34,,normal,RSSSF
 200809-0050,Bontang,James Salinsa Debbah,20,,normal,RSSSF
 200809-0050,Bontang,Josiah Seton,55,,normal,RSSSF
@@ -5493,8 +5493,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0054,Arema,Emile Bertrand Mbamba,54,,normal,RSSSF
 200809-0055,Persiwa Wamena,Tarik Chaoui,42,,normal,RSSSF
 200809-0056,Persipura Jayapura,Ricardo Salampessy,8,,normal,RSSSF
-200809-0056,Persipura Jayapura,Boaz T. Erwin Salossa,40,,normal,RSSSF
-200809-0056,Persipura Jayapura,Boaz T. Erwin Salossa,80,,normal,RSSSF
+200809-0056,Persipura Jayapura,Boaz Solossa,40,,normal,RSSSF
+200809-0056,Persipura Jayapura,Boaz Solossa,80,,normal,RSSSF
 200809-0057,Persiba Balikpapan,Bruno José Zandonaide,13,,normal,RSSSF
 200809-0057,Sriwijaya,Zah Rahan Krangar,18,,normal,RSSSF
 200809-0057,Sriwijaya,Zah Rahan Krangar,78,,normal,RSSSF
@@ -5534,8 +5534,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0071,Pelita Jaya,Muhammad Ridwan,35,,normal,RSSSF
 200809-0071,Pelita Jaya,Cristiano Lopes Figueiredo,86,,normal,RSSSF
 200809-0072,Persik Kediri,Budi Sudarsono,4,,normal,RSSSF
-200809-0072,Persik Kediri,Cristian Gerard Alfaro Gonzales,40,,normal,RSSSF
-200809-0072,Persik Kediri,Cristian Gerard Alfaro Gonzales,81,,normal,RSSSF
+200809-0072,Persik Kediri,Cristian Gonzales,40,,normal,RSSSF
+200809-0072,Persik Kediri,Cristian Gonzales,81,,normal,RSSSF
 200809-0072,Persiba Balikpapan,Brima Pepito Sanusie,70,,normal,RSSSF
 200809-0073,Sriwijaya,Zah Rahan Krangar,16,,normal,RSSSF
 200809-0073,Sriwijaya,Claude Parfait Ngon A Djam,50,,normal,RSSSF
@@ -5565,8 +5565,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0083,PSMS Medan,"Anderson ""Tegão"" Ribeiro Pereira",90,,normal,RSSSF
 200809-0084,Bontang,Wilfrido Galeano Genes,22,,normal,RSSSF
 200809-0084,Bontang,Domertho Thesia,63,,normal,RSSSF
-200809-0084,Persipura Jayapura,Boaz T. Erwin Salossa,20,,normal,RSSSF
-200809-0084,Persipura Jayapura,Boaz T. Erwin Salossa,57,,normal,RSSSF
+200809-0084,Persipura Jayapura,Boaz Solossa,20,,normal,RSSSF
+200809-0084,Persipura Jayapura,Boaz Solossa,57,,normal,RSSSF
 200809-0084,Persipura Jayapura,Eduard Ivakdalam,56,,normal,RSSSF
 200809-0084,Persipura Jayapura,Ernest Jeremiah Chukwuma,66,,normal,RSSSF
 200809-0086,Deltras,Ireneo Roberto Acosta Collante,41,,normal,RSSSF
@@ -5587,7 +5587,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0091,Persipura Jayapura,Alberto Goncalves da Costa,63,,normal,RSSSF
 200809-0092,Persib Bandung,Lorenzo Guzman Cabanas Ayala,65,,normal,RSSSF
 200809-0093,Persija Jakarta,Bambang Pamungkas,62,,normal,RSSSF
-200809-0093,Persik Kediri,Cristian Gerard Alfaro Gonzales,4,,normal,RSSSF
+200809-0093,Persik Kediri,Cristian Gonzales,4,,normal,RSSSF
 200809-0093,Persik Kediri,Budi Sudarsono,51,,normal,RSSSF
 200809-0093,Persik Kediri,Budi Sudarsono,56,,normal,RSSSF
 200809-0094,PSM Makassar,Julio Gabriel Lopez Venegas,43,,normal,RSSSF
@@ -5629,9 +5629,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0106,Persijap Jepara,Amarildo Luis de Souza,81,,normal,RSSSF
 200809-0106,Persijap Jepara,Evaldo Silva de Assis,39,,normal,RSSSF
 200809-0106,PSM Makassar,Claudio Damian Pronetto,90,,normal,RSSSF
-200809-0107,Persipura Jayapura,Boaz T. Erwin Salossa,4,,normal,RSSSF
-200809-0107,Persipura Jayapura,Boaz T. Erwin Salossa,51,,normal,RSSSF
-200809-0107,Persipura Jayapura,Boaz T. Erwin Salossa,56,,normal,RSSSF
+200809-0107,Persipura Jayapura,Boaz Solossa,4,,normal,RSSSF
+200809-0107,Persipura Jayapura,Boaz Solossa,51,,normal,RSSSF
+200809-0107,Persipura Jayapura,Boaz Solossa,56,,normal,RSSSF
 200809-0107,Persipura Jayapura,Eduard Ivakdalam,6,,normal,RSSSF
 200809-0107,Persipura Jayapura,Alberto Goncalves da Costa,32,,normal,RSSSF
 200809-0107,Persipura Jayapura,Alberto Goncalves da Costa,42,,normal,RSSSF
@@ -5665,8 +5665,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0119,PSMS Medan,"Leonardo ""Zada"" Martins Dinelli",90,2,penalti,RSSSF
 200809-0119,Persita Tangerang,Christian Bekatal,8,,normal,RSSSF
 200809-0119,Persita Tangerang,Lubis Sukur,84,,normal,RSSSF
-200809-0120,Persipura Jayapura,Boaz T. Erwin Salossa,18,,normal,RSSSF
-200809-0120,Persipura Jayapura,Boaz T. Erwin Salossa,56,,normal,RSSSF
+200809-0120,Persipura Jayapura,Boaz Solossa,18,,normal,RSSSF
+200809-0120,Persipura Jayapura,Boaz Solossa,56,,normal,RSSSF
 200809-0120,Persipura Jayapura,Ortizans B.N. Salossa,60,,normal,RSSSF
 200809-0120,Persipura Jayapura,Ernest Jeremiah Chukwuma,76,,normal,RSSSF
 200809-0120,Persipura Jayapura,Ian Louis Kabes,88,,normal,RSSSF
@@ -5707,7 +5707,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0133,PSMS Medan,"Leonardo ""Zada"" Martins Dinelli",38,,normal,RSSSF
 200809-0133,PSMS Medan,"Leonardo ""Zada"" Martins Dinelli",88,,normal,RSSSF
 200809-0135,Persik Kediri,Saktiawan Sinaga,61,,normal,RSSSF
-200809-0135,Persik Kediri,Cristian Gerardo Alfaro Gonzales,79,,normal,RSSSF
+200809-0135,Persik Kediri,Cristian Gonzales,79,,normal,RSSSF
 200809-0135,Sriwijaya,Ambrizal,46,,normal,RSSSF
 200809-0135,Sriwijaya,Zah Rahan Krangar,85,,normal,RSSSF
 200809-0137,Persijap Jepara,Arnaldo Villalba Benitez,33,,normal,RSSSF
@@ -5719,8 +5719,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0141,Arema,Serge Emaleu Ngomgoue,40,,normal,RSSSF
 200809-0141,Arema,Arif Suyono,50,,normal,RSSSF
 200809-0141,Sriwijaya,Keith Jerome Kayamba Gumbs,22,,normal,RSSSF
-200809-0142,Persik Kediri,Cristian Gerardo Alfaro Gonzales,72,,normal,RSSSF
-200809-0142,Persik Kediri,Cristian Gerardo Alfaro Gonzales,88,,normal,RSSSF
+200809-0142,Persik Kediri,Cristian Gonzales,72,,normal,RSSSF
+200809-0142,Persik Kediri,Cristian Gonzales,88,,normal,RSSSF
 200809-0142,PSMS Medan,M. Afan Lubis,38,,normal,RSSSF
 200809-0144,Persija Jakarta,Ismet Sofyan,10,,normal,RSSSF
 200809-0144,Persija Jakarta,Greg Nwokolo,29,,normal,RSSSF
@@ -5796,8 +5796,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0179,Sriwijaya,Claude Parfait Ngon A Djam,21,,normal,RSSSF
 200809-0179,Sriwijaya,Benben Barlian,81,,normal,RSSSF
 200809-0179,Persik Kediri,Ronald Daian Fagundez Olivera,42,,normal,RSSSF
-200809-0180,Persib Bandung,Cristian Gerard Alfaro Gonzales,23,,normal,RSSSF
-200809-0180,Persib Bandung,Cristian Gerard Alfaro Gonzales,31,,normal,RSSSF
+200809-0180,Persib Bandung,Cristian Gonzales,23,,normal,RSSSF
+200809-0180,Persib Bandung,Cristian Gonzales,31,,normal,RSSSF
 200809-0180,Persiba Balikpapan,Cristian Gaston Castano,55,,normal,RSSSF
 200809-0181,Persitara Jakarta Utara,Kabir Prince Bello,1,,normal,RSSSF
 200809-0181,Persitara Jakarta Utara,Kabir Prince Bello,24,,normal,RSSSF
@@ -5810,8 +5810,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0184,Persib Bandung,Hilton Mauro Moreira,76,,normal,RSSSF
 200809-0184,Bontang,Titus Jhon Londouw Bonai,35,,normal,RSSSF
 200809-0185,Persela Lamongan,Jemmy Suparno,25,,normal,RSSSF
-200809-0185,Persipura Jayapura,Boaz T. Erwin Salossa,13,,normal,RSSSF
-200809-0185,Persipura Jayapura,Boaz T. Erwin Salossa,75,,normal,RSSSF
+200809-0185,Persipura Jayapura,Boaz Solossa,13,,normal,RSSSF
+200809-0185,Persipura Jayapura,Boaz Solossa,75,,normal,RSSSF
 200809-0185,Persipura Jayapura,Alberto Goncalves da Costa,40,,normal,RSSSF
 200809-0186,Persitara Jakarta Utara,Rachmat M. Rivai,6,,normal,RSSSF
 200809-0186,Persitara Jakarta Utara,Kabir Prince Bello,76,,normal,RSSSF
@@ -5821,7 +5821,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0188,Persipura Jayapura,Ernest Jeremiah Chukwuma,61,,normal,RSSSF
 200809-0188,Persipura Jayapura,Alberto Goncalves da Costa,36,,normal,RSSSF
 200809-0188,Persipura Jayapura,Alberto Goncalves da Costa,71,,normal,RSSSF
-200809-0188,Persipura Jayapura,Boaz T. Erwin Salossa,80,,normal,RSSSF
+200809-0188,Persipura Jayapura,Boaz Solossa,80,,normal,RSSSF
 200809-0189,PSM Makassar,Claudio Damian Pronetto,18,,normal,RSSSF
 200809-0190,Deltras,Gustavo Roberto Chena,68,,normal,RSSSF
 200809-0190,Deltras,Dede Hugo Kunarko,75,,normal,RSSSF
@@ -5851,7 +5851,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0201,Arema,Fandy Mochtar,54,,penalti,RSSSF
 200809-0202,Persik Kediri,Saktiawan Sinaga,19,,normal,RSSSF
 200809-0202,Persik Kediri,Saktiawan Sinaga,69,,normal,RSSSF
-200809-0202,Persipura Jayapura,Boaz T. Erwin Salossa,63,,normal,RSSSF
+200809-0202,Persipura Jayapura,Boaz Solossa,63,,normal,RSSSF
 200809-0203,PSIS Semarang,Antonio Adriano Teles Junior,6,,normal,RSSSF
 200809-0204,Arema,Fandy Mochtar,52,,normal,RSSSF
 200809-0205,Persipura Jayapura,Ernest Jeremiah Chukwuma,6,,penalti,RSSSF
@@ -5867,7 +5867,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0207,Persiba Balikpapan,Talaohu Abdul Musyafry,80,,normal,RSSSF
 200809-0208,Persipura Jayapura,Alberto Goncalves da Costa,8,,normal,RSSSF
 200809-0208,Persipura Jayapura,Alberto Goncalves da Costa,44,,normal,RSSSF
-200809-0208,Persipura Jayapura,Boaz T. Erwin Salossa,42,,normal,RSSSF
+200809-0208,Persipura Jayapura,Boaz Solossa,42,,normal,RSSSF
 200809-0208,Bontang,James Salinsa Debbah,74,,normal,RSSSF
 200809-0209,Sriwijaya,Claude Parfait Ngon A Djam,75,,normal,RSSSF
 200809-0210,PSMS Medan,"Leonardo ""Zada"" Martins Dinelli",46,,penalti,RSSSF
@@ -5881,8 +5881,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0212,Deltras,Gustavo Roberto Chena,87,,normal,RSSSF
 200809-0214,Persipura Jayapura,Alberto Goncalves da Costa,30,,normal,RSSSF
 200809-0214,Persipura Jayapura,Alberto Goncalves da Costa,42,,normal,RSSSF
-200809-0214,Persipura Jayapura,Boaz T. Erwin Salossa,47,,normal,RSSSF
-200809-0214,Persipura Jayapura,Boaz T. Erwin Salossa,71,,normal,RSSSF
+200809-0214,Persipura Jayapura,Boaz Solossa,47,,normal,RSSSF
+200809-0214,Persipura Jayapura,Boaz Solossa,71,,normal,RSSSF
 200809-0215,Persiwa Wamena,Eddie Foday Boakay,42,,normal,RSSSF
 200809-0215,Persiwa Wamena,Eddie Foday Boakay,46,,normal,RSSSF
 200809-0215,Persiwa Wamena,Eddie Foday Boakay,58,,normal,RSSSF
@@ -5890,7 +5890,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0215,Persiwa Wamena,Redouane Barkoui,44,,normal,RSSSF
 200809-0215,Persiwa Wamena,Redouane Barkoui,66,,normal,RSSSF
 200809-0216,Persipura Jayapura,Ernest Jeremiah Chukwuma,23,,normal,RSSSF
-200809-0217,Persib Bandung,Cristian Gerard Alfaro Gonzales,18,,normal,RSSSF
+200809-0217,Persib Bandung,Cristian Gonzales,18,,normal,RSSSF
 200809-0217,Persib Bandung,Hilton Mauro Moreira,74,,normal,RSSSF
 200809-0217,Persib Bandung,Lorenzo Guzman Cabanas Ayala,90,,normal,RSSSF
 200809-0217,Sriwijaya,Claude Parfait Ngon A Djam,21,,normal,RSSSF
@@ -5910,7 +5910,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0222,Persib Bandung,Hilton Mauro Moreira,19,,normal,RSSSF
 200809-0222,Persib Bandung,Hilton Mauro Moreira,48,,normal,RSSSF
 200809-0222,Persib Bandung,Eka Ramdani,44,,normal,RSSSF
-200809-0222,Persib Bandung,Cristian Gerard Alfaro Gonzales,57,,normal,RSSSF
+200809-0222,Persib Bandung,Cristian Gonzales,57,,normal,RSSSF
 200809-0223,Bontang,James Salinsa Debbah,81,,normal,RSSSF
 200809-0223,Arema,Fortune Udo,37,,normal,RSSSF
 200809-0224,Persiba Balikpapan,Cristian Gaston Castano,77,,penalti,RSSSF
@@ -5937,7 +5937,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0231,Persela Lamongan,Carlos Raul Sciucatti,57,,normal,RSSSF
 200809-0232,Sriwijaya,Keith Jerome Kayamba Gumbs,62,,normal,RSSSF
 200809-0232,Bontang,James Salinsa Debbah,12,,normal,RSSSF
-200809-0233,Persib Bandung,Cristian Gerard Alfaro Gonzales,64,,normal,RSSSF
+200809-0233,Persib Bandung,Cristian Gonzales,64,,normal,RSSSF
 200809-0233,Persib Bandung,Eka Ramdani,78,,normal,RSSSF
 200809-0234,PSMS Medan,Andika Yudhistira Lubis,44,,normal,RSSSF
 200809-0234,PSMS Medan,Oktovianus Maniani,60,,normal,RSSSF
@@ -5970,13 +5970,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0244,Persipura Jayapura,Alberto Goncalves da Costa,2,,normal,RSSSF
 200809-0244,Persipura Jayapura,Alberto Goncalves da Costa,47,,normal,RSSSF
 200809-0244,Persipura Jayapura,Ernest Jeremiah Chukwuma,22,,normal,RSSSF
-200809-0244,Persipura Jayapura,Boaz T. Erwin Salossa,66,,normal,RSSSF
+200809-0244,Persipura Jayapura,Boaz Solossa,66,,normal,RSSSF
 200809-0245,PSM Makassar,Rachmat Latif,8,,normal,RSSSF
 200809-0245,PSM Makassar,Claudio Damian Pronetto,27,,normal,RSSSF
 200809-0246,Persik Kediri,Saktiawan Sinaga,19,,normal,RSSSF
 200809-0246,Persik Kediri,Mahyadi Panggabean,74,,normal,RSSSF
-200809-0248,Persipura Jayapura,Boaz T. Erwin Salossa,9,,normal,RSSSF
-200809-0248,Persipura Jayapura,Boaz T. Erwin Salossa,84,,normal,RSSSF
+200809-0248,Persipura Jayapura,Boaz Solossa,9,,normal,RSSSF
+200809-0248,Persipura Jayapura,Boaz Solossa,84,,normal,RSSSF
 200809-0248,Persipura Jayapura,Alberto Goncalves da Costa,11,,normal,RSSSF
 200809-0248,Persipura Jayapura,Alberto Goncalves da Costa,64,,normal,RSSSF
 200809-0248,Persipura Jayapura,Alberto Goncalves da Costa,88,,normal,RSSSF
@@ -5986,7 +5986,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0249,Persiwa Wamena,Tarik Chaoui,26,,normal,RSSSF
 200809-0249,Persiwa Wamena,Edison Pieter Romaropen,64,,normal,RSSSF
 200809-0250,Persib Bandung,Hilton Mauro Moreira,11,,normal,RSSSF
-200809-0250,Persib Bandung,Cristian Gerardo Alfaro Gonzales,62,,normal,RSSSF
+200809-0250,Persib Bandung,Cristian Gonzales,62,,normal,RSSSF
 200809-0252,Persija Jakarta,Bambang Pamungkas,16,,normal,RSSSF
 200809-0252,Persija Jakarta,Bambang Pamungkas,45,,normal,RSSSF
 200809-0252,Persija Jakarta,Agus Indra Kurniawan,90,,normal,RSSSF
@@ -6001,7 +6001,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0253,PSMS Medan,ESteban Javier Guillen Tejera,2,,normal,RSSSF
 200809-0253,PSMS Medan,"Leonardo ""Zada"" Martins Dinelli",43,,normal,RSSSF
 200809-0254,Persipura Jayapura,Alberto Goncalves da Costa,37,,normal,RSSSF
-200809-0254,Persipura Jayapura,Boaz T. Erwin Salossa,57,,normal,RSSSF
+200809-0254,Persipura Jayapura,Boaz Solossa,57,,normal,RSSSF
 200809-0255,Persiwa Wamena,Edison Pieter Romaropen,75,,normal,RSSSF
 200809-0255,Persiwa Wamena,Redouane Barkoui,89,,normal,RSSSF
 200809-0256,Pelita Jaya,Cristiano Lopes Figueiredo,9,,normal,RSSSF
@@ -6025,17 +6025,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0264,Persib Bandung,Hilton Mauro Moreira,61,,normal,RSSSF
 200809-0265,Arema,Roman Chmelo,65,,normal,RSSSF
 200809-0266,Persija Jakarta,Greg Nwokolo,15,,normal,RSSSF
-200809-0266,Persipura Jayapura,Boaz T. Erwin Salossa,8,,normal,RSSSF
-200809-0266,Persipura Jayapura,Boaz T. Erwin Salossa,73,,normal,RSSSF
+200809-0266,Persipura Jayapura,Boaz Solossa,8,,normal,RSSSF
+200809-0266,Persipura Jayapura,Boaz Solossa,73,,normal,RSSSF
 200809-0266,Persipura Jayapura,Ernest Jeremiah Chukwuma,75,,normal,RSSSF
 200809-0267,Persib Bandung,Hilton Mauro Moreira,5,,normal,RSSSF
-200809-0267,Persib Bandung,Cristian Gerard Alfaro Gonzales,73,,normal,RSSSF
+200809-0267,Persib Bandung,Cristian Gonzales,73,,normal,RSSSF
 200809-0268,Persitara Jakarta Utara,Kabir Prince Bello,19,,normal,RSSSF
 200809-0268,Persitara Jakarta Utara,John Tarkpor Sonkaliey,24,,normal,RSSSF
 200809-0268,Persitara Jakarta Utara,John Tarkpor Sonkaliey,62,,normal,RSSSF
-200809-0268,Persipura Jayapura,Boaz T. Erwin Salossa,26,,normal,RSSSF
-200809-0268,Persipura Jayapura,Boaz T. Erwin Salossa,47,,normal,RSSSF
-200809-0268,Persipura Jayapura,Boaz T. Erwin Salossa,68,,normal,RSSSF
+200809-0268,Persipura Jayapura,Boaz Solossa,26,,normal,RSSSF
+200809-0268,Persipura Jayapura,Boaz Solossa,47,,normal,RSSSF
+200809-0268,Persipura Jayapura,Boaz Solossa,68,,normal,RSSSF
 200809-0269,Deltras,Edesio Sergio de Oliveira Junior,34,,normal,RSSSF
 200809-0269,Deltras,Firdaus Nyong Aman,75,,normal,RSSSF
 200809-0270,PSM Makassar,Julio Gabriel Lopez Venegas,9,,normal,RSSSF
@@ -6075,16 +6075,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0283,Persijap Jepara,Pablo Alejandro Frances,4,,normal,RSSSF
 200809-0283,Persijap Jepara,Evaldo Silva de Assis,61,,normal,RSSSF
 200809-0283,Persib Bandung,Hilton Mauro Moreira,18,,normal,RSSSF
-200809-0283,Persib Bandung,Cristian Gerard Alfaro Gonzales,74,,normal,RSSSF
-200809-0283,Persib Bandung,Cristian Gerard Alfaro Gonzales,90,,normal,RSSSF
+200809-0283,Persib Bandung,Cristian Gonzales,74,,normal,RSSSF
+200809-0283,Persib Bandung,Cristian Gonzales,90,,normal,RSSSF
 200809-0284,Persija Jakarta,Ismed Sofyan,90,,normal,RSSSF
 200809-0285,PSM Makassar,Claudio Damian Pronetto,20,,penalti,RSSSF
 200809-0285,PSM Makassar,Claudio Damian Pronetto,79,,normal,RSSSF
 200809-0286,Persib Bandung,Atep,6,,normal,RSSSF
 200809-0286,Persib Bandung,Gilang Angga Kusumah,32,,normal,RSSSF
-200809-0286,Persib Bandung,Cristian Gerard Alfaro Gonzales,45,,normal,RSSSF
-200809-0286,Persib Bandung,Cristian Gerard Alfaro Gonzales,59,,normal,RSSSF
-200809-0286,Persib Bandung,Cristian Gerard Alfaro Gonzales,62,,penalti,RSSSF
+200809-0286,Persib Bandung,Cristian Gonzales,45,,normal,RSSSF
+200809-0286,Persib Bandung,Cristian Gonzales,59,,normal,RSSSF
+200809-0286,Persib Bandung,Cristian Gonzales,62,,penalti,RSSSF
 200809-0286,Persib Bandung,Rafael Alves Bastos,71,,normal,RSSSF
 200809-0286,Deltras,Dede Hugo Kunarko,29,,normal,RSSSF
 200809-0287,Persija Jakarta,Greg Nwokolo,66,,normal,RSSSF
@@ -6109,7 +6109,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0292,Persitara Jakarta Utara,Rachmat M. Rivai,90,,normal,RSSSF
 200809-0293,Persela Lamongan,Dicky Firasat,16,,normal,RSSSF
 200809-0293,Persela Lamongan,Dicky Firasat,31,,normal,RSSSF
-200809-0294,Persipura Jayapura,Boaz T. Erwin Salossa,75,,normal,RSSSF
+200809-0294,Persipura Jayapura,Boaz Solossa,75,,normal,RSSSF
 200809-0295,Persiwa Wamena,Eddie Foday Boakay,71,,normal,RSSSF
 200809-0296,Persiba Balikpapan,Adrian Dario Trinidad,26,,normal,RSSSF
 200809-0296,Persiba Balikpapan,Talaohu Abdul Musyafry,88,,normal,RSSSF
@@ -6123,8 +6123,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0298,Persiwa Wamena,Erick Weeks Lewis,83,,normal,RSSSF
 200809-0299,Persipura Jayapura,Alberto Goncalves da Costa,23,,normal,RSSSF
 200809-0299,Persipura Jayapura,Ernest Jeremiah Chukwuma,37,,normal,RSSSF
-200809-0299,Persipura Jayapura,Boaz T. Erwin Salossa,65,,normal,RSSSF
-200809-0299,Persipura Jayapura,Boaz T. Erwin Salossa,72,,normal,RSSSF
+200809-0299,Persipura Jayapura,Boaz Solossa,65,,normal,RSSSF
+200809-0299,Persipura Jayapura,Boaz Solossa,72,,normal,RSSSF
 200809-0299,Sriwijaya,Budi Sudarsono,86,,normal,RSSSF
 200809-0300,Bontang,Josiah Seton,16,,normal,RSSSF
 200809-0300,Bontang,Josiah Seton,71,,normal,RSSSF
@@ -6150,7 +6150,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200809-0304,Persitara Jakarta Utara,Rachmat M. Rivai,5,,normal,RSSSF
 200809-0305,Persija Jakarta,Fabio Lopes Alcantara,56,,normal,RSSSF
 200809-0305,Persib Bandung,Airlangga,50,,normal,RSSSF
-200809-0305,Persib Bandung,Cristian Gerard Alfaro Gonzales,89,,penalti,RSSSF
+200809-0305,Persib Bandung,Cristian Gonzales,89,,penalti,RSSSF
 200809-0306,Deltras,Danillo Fernando Bueno de Almeida,8,,normal,RSSSF
 200809-0306,Deltras,Firdaus Nyong Aman,26,,normal,RSSSF
 200809-0306,Deltras,Edesio Sergio de Oliveira Junior,53,,normal,RSSSF
@@ -6181,8 +6181,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0007,Persija Jakarta,Bambang Pamungkas,57,,normal,RSSSF
 200910-0008,Persiwa Wamena,Erick Weeks Lewis,76,,normal,RSSSF
 200910-0008,Persiwa Wamena,Albertho Aaron Mamgbrasar,90,,normal,RSSSF
-200910-0008,Persipura Jayapura,Boaz T. Erwin Salossa,55,,normal,RSSSF
-200910-0008,Persipura Jayapura,Boaz T. Erwin Salossa,83,,normal,RSSSF
+200910-0008,Persipura Jayapura,Boaz Solossa,55,,normal,RSSSF
+200910-0008,Persipura Jayapura,Boaz Solossa,83,,normal,RSSSF
 200910-0009,Persijap Jepara,Isdiantono,69,,normal,RSSSF
 200910-0010,Persela Lamongan,"Leonardo ""Zada"" Martins Dinelli",26,,normal,RSSSF
 200910-0013,PSM Makassar,Cristian Eduardo Carrasco Gonzales,65,,normal,RSSSF
@@ -6316,7 +6316,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0067,Persib Bandung,Nova Arianto,5,,normal,RSSSF
 200910-0067,Persib Bandung,Hilton Mauro Moreira,60,,normal,RSSSF
 200910-0068,Arema,Mohd. Noh Alam Shah Bin Kamarezaman,10,,penalti,RSSSF
-200910-0070,Persib Bandung,Cristian Gerard Alfaro Gonzales,10,,normal,RSSSF
+200910-0070,Persib Bandung,Cristian Gonzales,10,,normal,RSSSF
 200910-0071,Arema,Moch. Fakhrudin,40,,normal,RSSSF
 200910-0071,Arema,Moch. Fakhrudin,65,,normal,RSSSF
 200910-0071,Persipura Jayapura,Ismail Paulo Rumere,72,,normal,RSSSF
@@ -6419,7 +6419,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0118,Persitara Jakarta Utara,Kabir Prince Bello,9,,normal,RSSSF
 200910-0119,Persebaya Surabaya,Taufiq,19,,normal,RSSSF
 200910-0119,Persebaya Surabaya,Andi Oddang,4,,normal,RSSSF
-200910-0120,Persib Bandung,Cristian Gerard Alfaro Gonzales,2,,normal,RSSSF
+200910-0120,Persib Bandung,Cristian Gonzales,2,,normal,RSSSF
 200910-0120,Persib Bandung,Eka Ramdani,16,,normal,RSSSF
 200910-0121,Putra Samarinda,Danillo Fernando Bueno De Almeida,76,,normal,RSSSF
 200910-0122,Persipura Jayapura,Alberto Goncalves Da Costa,70,,normal,RSSSF
@@ -6434,7 +6434,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0125,Persema Malang,Robert Mark Gaspar,89,,penalti,RSSSF
 200910-0126,Putra Samarinda,Ronald Daian Fagundez Olivera,28,,normal,RSSSF
 200910-0126,Putra Samarinda,Zaenal Arif,38,,normal,RSSSF
-200910-0126,Persib Bandung,Cristian Gerard Alfaro Gonzales,24,,normal,RSSSF
+200910-0126,Persib Bandung,Cristian Gonzales,24,,normal,RSSSF
 200910-0127,Bontang,Kenji Adachihara,17,,normal,RSSSF
 200910-0127,Bontang,Coeneles Sergeus Geddy,80,,normal,RSSSF
 200910-0127,Bontang,Ali Khaddafi,90,,normal,RSSSF
@@ -6454,8 +6454,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0133,PSM Makassar,Robert Mark Gaspar,68,,contra,RSSSF
 200910-0134,Sriwijaya,Rachmat M. Rivai,10,,normal,RSSSF
 200910-0134,Persik Kediri,Patricio Eliseo Morales Gaete,39,,penalti,RSSSF
-200910-0135,Persib Bandung,Cristian Gerard Alfaro Gonzales,13,,normal,RSSSF
-200910-0135,Persib Bandung,Cristian Gerard Alfaro Gonzales,56,,normal,RSSSF
+200910-0135,Persib Bandung,Cristian Gonzales,13,,normal,RSSSF
+200910-0135,Persib Bandung,Cristian Gonzales,56,,normal,RSSSF
 200910-0135,Persib Bandung,Nova Arianto,37,,normal,RSSSF
 200910-0135,Persib Bandung,Hilton Mauro Moreira,87,,normal,RSSSF
 200910-0135,Persebaya Surabaya,Taufiq,31,,normal,RSSSF
@@ -6463,7 +6463,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0136,Pelita Jaya,Jajang Mulyana,35,,normal,RSSSF
 200910-0136,Pelita Jaya,Muhammad Ridwan,75,,normal,RSSSF
 200910-0136,Persipura Jayapura,Yustinus Pae,14,,normal,RSSSF
-200910-0136,Persipura Jayapura,Boaz T. Erwin Salossa,61,,normal,RSSSF
+200910-0136,Persipura Jayapura,Boaz Solossa,61,,normal,RSSSF
 200910-0137,Arema,Dendi Santoso,87,,normal,RSSSF
 200910-0137,Persiba Balikpapan,Fery Ariawan,72,,normal,RSSSF
 200910-0137,Persiba Balikpapan,Fery Ariawan,77,,normal,RSSSF
@@ -6480,7 +6480,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0142,Sriwijaya,Keith Jerome Kayamba Gumbs,75,,normal,RSSSF
 200910-0142,Sriwijaya,Rachmat M. Rivai,89,,normal,RSSSF
 200910-0142,Persebaya Surabaya,Korinus Finkreuw,53,,normal,RSSSF
-200910-0143,Persib Bandung,Cristian Gerard Alfaro Gonzales,32,,normal,RSSSF
+200910-0143,Persib Bandung,Cristian Gonzales,32,,normal,RSSSF
 200910-0143,Persib Bandung,Hilton Mauro Moreira,42,,normal,RSSSF
 200910-0143,Persib Bandung,Nova Arianto,53,,normal,RSSSF
 200910-0143,Persib Bandung,Suchao Nutnum,64,,normal,RSSSF
@@ -6495,7 +6495,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0145,Persija Jakarta,Muhammad Ilham,90,,normal,RSSSF
 200910-0146,Persipura Jayapura,Alberto Goncalves Da Costa,10,,normal,RSSSF
 200910-0146,Persipura Jayapura,Alberto Goncalves Da Costa,71,,normal,RSSSF
-200910-0146,Persipura Jayapura,Boaz T. Erwin Salossa,44,,normal,RSSSF
+200910-0146,Persipura Jayapura,Boaz Solossa,44,,normal,RSSSF
 200910-0147,PSPS Pekanbaru,Herman Dzumafo Epandi,25,,normal,RSSSF
 200910-0147,PSPS Pekanbaru,April Hadi,69,,normal,RSSSF
 200910-0148,Persema Malang,Muhamad Kamri,3,,normal,RSSSF
@@ -6513,16 +6513,16 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0154,Persik Kediri,Amarildo Luis De Souza,57,,penalti,RSSSF
 200910-0154,Persib Bandung,Hilton Mauro Moreira,22,,normal,RSSSF
 200910-0154,Persib Bandung,Hilton Mauro Moreira,81,,normal,RSSSF
-200910-0154,Persib Bandung,Cristian Gerard Alfaro Gonzales,54,,normal,RSSSF
+200910-0154,Persib Bandung,Cristian Gonzales,54,,normal,RSSSF
 200910-0155,Persijap Jepara,Noor Hadi,7,,normal,RSSSF
 200910-0155,Persijap Jepara,Pablo Alejandro Frances,41,,normal,RSSSF
 200910-0155,Persijap Jepara,Pablo Alejandro Frances,74,,normal,RSSSF
 200910-0155,Persijap Jepara,Dony Fernando Siregar,44,,normal,RSSSF
 200910-0155,Persiwa Wamena,Edison Pieter Romaropen,67,,normal,RSSSF
 200910-0156,Persela Lamongan,Franco Martin Hita,4,,normal,RSSSF
-200910-0156,Persipura Jayapura,Boaz T. Erwin Salossa,10,,normal,RSSSF
-200910-0156,Persipura Jayapura,Boaz T. Erwin Salossa,17,,normal,RSSSF
-200910-0156,Persipura Jayapura,Boaz T. Erwin Salossa,77,,normal,RSSSF
+200910-0156,Persipura Jayapura,Boaz Solossa,10,,normal,RSSSF
+200910-0156,Persipura Jayapura,Boaz Solossa,17,,normal,RSSSF
+200910-0156,Persipura Jayapura,Boaz Solossa,77,,normal,RSSSF
 200910-0157,Arema,Simon Kujiro,19,,contra,RSSSF
 200910-0157,Arema,Roman Chemelo,74,,normal,RSSSF
 200910-0158,Persiba Balikpapan,Mijo Dadic,89,,normal,RSSSF
@@ -6563,7 +6563,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0172,Persiwa Wamena,Eddie Foday Boakay,30,,normal,RSSSF
 200910-0172,Persiwa Wamena,Eddie Foday Boakay,54,,normal,RSSSF
 200910-0172,Persiwa Wamena,Edison Pieter Romaropen,53,,normal,RSSSF
-200910-0173,Persipura Jayapura,Boaz T. Erwin Salossa,8,,normal,RSSSF
+200910-0173,Persipura Jayapura,Boaz Solossa,8,,normal,RSSSF
 200910-0173,Persipura Jayapura,Alberto Goncalves Da Costa,34,,normal,RSSSF
 200910-0173,Persipura Jayapura,Ricardo Salampessy,59,,normal,RSSSF
 200910-0173,Pelita Jaya,Jajang Mulyana,20,,normal,RSSSF
@@ -6580,10 +6580,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0177,Persija Jakarta,Firman Utina,33,,normal,RSSSF
 200910-0178,Persiwa Wamena,Yesaya Desnam,66,,normal,RSSSF
 200910-0179,Persipura Jayapura,Stevie G.M. Bonsapia,30,,normal,RSSSF
-200910-0179,Persipura Jayapura,Boaz T. Erwin Salossa,42,,normal,RSSSF
+200910-0179,Persipura Jayapura,Boaz Solossa,42,,normal,RSSSF
 200910-0179,Persitara Jakarta Utara,Tantan,65,,normal,RSSSF
 200910-0179,Persitara Jakarta Utara,Tantan,80,,normal,RSSSF
-200910-0180,Persib Bandung,Cristian Gerard Alfaro Gonzales,23,,normal,RSSSF
+200910-0180,Persib Bandung,Cristian Gonzales,23,,normal,RSSSF
 200910-0180,Persib Bandung,Eka Ramdani,45,,normal,RSSSF
 200910-0181,PSM Makassar,Shin Hyun Joon,20,,normal,RSSSF
 200910-0182,Persema Malang,Brima Pepito Sanusie,8,,normal,RSSSF
@@ -6626,7 +6626,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200910-0197,PSPS Pekanbaru,April Hadi,60,,normal,RSSSF
 200910-0197,PSPS Pekanbaru,M. Isnaini,53,,normal,RSSSF
 200910-0197,PSPS Pekanbaru,M. Isnaini,64,,normal,RSSSF
-200910-0198,Persib Bandung,Cristian Gerard Alfaro Gonzales,74,,normal,RSSSF
+200910-0198,Persib Bandung,Cristian Gonzales,74,,normal,RSSSF
 200910-0198,Persib Bandung,Hilton Mauro Moreira,83,,normal,RSSSF
 200910-0198,Bontang,Kenji Adachihara,1,,normal,RSSSF
 200910-0275,Persipura Jayapura,Yustinus Pae,6,,normal,RSSSF
@@ -6635,4 +6635,4 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2014-0247,Persib Bandung,Ferdinand Alfred Sinaga,47,,normal,RSSSF
 2014-0247,Persib Bandung,Muhammad Ridwan,53,,normal,RSSSF
 2014-0247,Persipura Jayapura,Ian Louis Kabes,5,,normal,RSSSF
-2014-0247,Persipura Jayapura,Boaz T. Erwin Salossa,79,,normal,RSSSF
+2014-0247,Persipura Jayapura,Boaz Solossa,79,,normal,RSSSF

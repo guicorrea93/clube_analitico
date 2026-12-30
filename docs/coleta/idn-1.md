@@ -63,7 +63,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 
 **Edições sem jogos:** 9 (1982/83, 1984, 1985, 1986/87, 1987/88, 1988/89, 1990, 1992/93, 1997/98).
 
-**Resumo:** 8908 jogos, 6637 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 8909 jogos, 6637 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -85,9 +85,9 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 | 1996/97 | 33 | 21 | 66 | 4 | RSSSF | Persebaya Surabaya | Bandung Raya |
 | 1997/98 | 31 | 0 | 0 | 0 | RSSSF | — | — |
 | 1998/99 | 28 | 153 | 364 | 3 | RSSSF | PSIS Semarang | Persebaya Surabaya |
-| 1999/00 | 28 | 379 | 909 | 5 | RSSSF | PSM Makassar | Bontang |
+| 1999/00 | 28 | 379 | 902 | 5 | RSSSF | PSM Makassar | Bontang |
 | 2001 | 28 | 366 | 870 | 823 | RSSSF | Persija Jakarta | PSM Makassar |
-| 2002 | 24 | 278 | 721 | 686 | RSSSF | Gresik United | Persita Tangerang |
+| 2002 | 24 | 279 | 725 | 686 | RSSSF | Gresik United | Persita Tangerang |
 | 2003 | 20 | 380 | 993 | 837 | RSSSF | Persik Kediri | PSM Makassar |
 | 2004 | 18 | 306 | 713 | 693 | RSSSF | Persebaya Surabaya | PSM Makassar |
 | 2005 | 28 | 377 | 882 | 846 | RSSSF | Persipura Jayapura | Persija Jakarta |
@@ -268,7 +268,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 
 - Formato: primeira fase (5 grupos), segunda fase (2 grupos), semifinais, final.
 - Jogos: RSSSF.
-- PSB, Arseto, Mitra Surabaya e Bandung Raya desistiram antes do começo; cinco grupos na primeira fase, dois grupos de 5 na segunda, semifinais e final; a repescagem do rebaixamento fica de fora.
+- PSB, Arseto, Mitra Surabaya e Bandung Raya desistiram antes do começo; cinco grupos na primeira fase, dois grupos de 5 na segunda, semifinais e final; a repescagem do rebaixamento fica de fora (o Persita e o Persikabo perderam e caíram; o Persiba caiu direto).
 - grupo A: o PSP x Persiraja foi dado ao PSP por 3-0 ("PSP awd Persiraja [awarded 3-0; Persiraja deducted 3 points]"); a tabela da RSSSF (igual à da Wikipédia) conta os gols do 3-0, mas põe o jogo como empate (PSP 1-5-4 e 8 pontos, Persiraja 1-4-5): fica o placar dado, e a classificação é a da tabela; o PSM joga duas vezes em 29/11/1998 (Persipura 2-1 e Persiba 2-1): uma das datas está errada, sem fonte que diga qual.
 - Persikab Bandung: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - Persiraja Banda Aceh: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
@@ -280,11 +280,11 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 
 - Formato: primeira fase (2 grupos), segunda fase (2 grupos), semifinais, final.
 - Jogos: RSSSF.
-- os jogos da RSSSF não fecham a tabela dela em 10 clubes, sempre por 1 gol (a tabela da Wikipédia é igual à da RSSSF): placares errados na lista, que nenhuma fonte acessível corrige (o ogol não tem os jogos, a Wikipédia não tem a matriz); ficam os jogos e a tabela da RSSSF.
+- os jogos da RSSSF não fechavam a tabela dela em 10 clubes, sempre por 1 gol (a tabela da Wikipédia é igual à da RSSSF): 4 placares corrigidos pelo Arsip Sepakbola Indonesia, que dá os autores (RSSSF_CORRIGE; fecham o Persijatim, o PSPS, o Semen Padang e o Putra Samarinda); ficam 6 clubes com 1 gol de diferença (gols contra do Medan Jaya, gols pró do Persiraja, Pelita Jaya, gols contra do Persipura, Barito Putera, Gresik United), sem fonte que diga o jogo (o ogol não tem os jogos, a Wikipédia não tem a matriz, o Arsip dá o mesmo placar da RSSSF nos outros); ficam os jogos e a tabela da RSSSF.
 - Bontang: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 4 tabela(s) conferida(s), 0 linha(s) diferente(s).
-- Diferenças: tabela, Primeira fase Grupo Oeste, Persijatim: RSSSF {'jogos': 26, 'vitorias': 14, 'empates': 4, 'derrotas': 8, 'gols_pro': 49, 'gols_contra': 27}, jogos {'jogos': 26, 'vitorias': 14, 'empates': 4, 'derrotas': 8, 'gols_pro': 49, 'gols_contra': 28}; tabela, Primeira fase Grupo Oeste, PSPS Pekanbaru: RSSSF {'jogos': 26, 'vitorias': 13, 'empates': 6, 'derrotas': 7, 'gols_pro': 41, 'gols_contra': 36}, jogos {'jogos': 26, 'vitorias': 13, 'empates': 6, 'derrotas': 7, 'gols_pro': 40, 'gols_contra': 36}; tabela, Primeira fase Grupo Oeste, Semen Padang: RSSSF {'jogos': 26, 'vitorias': 11, 'empates': 11, 'derrotas': 4, 'gols_pro': 38, 'gols_contra': 20}, jogos {'jogos': 26, 'vitorias': 11, 'empates': 11, 'derrotas': 4, 'gols_pro': 38, 'gols_contra': 19}; tabela, Primeira fase Grupo Oeste, Persiraja Banda Aceh: RSSSF {'jogos': 26, 'vitorias': 12, 'empates': 2, 'derrotas': 12, 'gols_pro': 31, 'gols_contra': 33}, jogos {'jogos': 26, 'vitorias': 12, 'empates': 2, 'derrotas': 12, 'gols_pro': 32, 'gols_contra': 32}; tabela, Primeira fase Grupo Oeste, Medan Jaya: RSSSF {'jogos': 26, 'vitorias': 4, 'empates': 4, 'derrotas': 18, 'gols_pro': 19, 'gols_contra': 59}, jogos {'jogos': 26, 'vitorias': 4, 'empates': 4, 'derrotas': 18, 'gols_pro': 19, 'gols_contra': 60}; tabela, Primeira fase Grupo Leste, Pelita Jaya: RSSSF {'jogos': 26, 'vitorias': 12, 'empates': 9, 'derrotas': 5, 'gols_pro': 31, 'gols_contra': 18}, jogos {'jogos': 26, 'vitorias': 12, 'empates': 9, 'derrotas': 5, 'gols_pro': 30, 'gols_contra': 17}; tabela, Primeira fase Grupo Leste, Persipura Jayapura: RSSSF {'jogos': 26, 'vitorias': 11, 'empates': 7, 'derrotas': 8, 'gols_pro': 37, 'gols_contra': 24}, jogos {'jogos': 26, 'vitorias': 11, 'empates': 7, 'derrotas': 8, 'gols_pro': 37, 'gols_contra': 26}; tabela, Primeira fase Grupo Leste, Barito Putera: RSSSF {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 22, 'gols_contra': 35}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 22, 'gols_contra': 34}; tabela, Primeira fase Grupo Leste, Gresik United: RSSSF {'jogos': 26, 'vitorias': 8, 'empates': 7, 'derrotas': 11, 'gols_pro': 27, 'gols_contra': 38}, jogos {'jogos': 26, 'vitorias': 8, 'empates': 7, 'derrotas': 11, 'gols_pro': 26, 'gols_contra': 37}; tabela, Primeira fase Grupo Leste, Putra Samarinda: RSSSF {'jogos': 26, 'vitorias': 8, 'empates': 4, 'derrotas': 14, 'gols_pro': 28, 'gols_contra': 42}, jogos {'jogos': 26, 'vitorias': 8, 'empates': 4, 'derrotas': 14, 'gols_pro': 29, 'gols_contra': 42}.
+- Diferenças: tabela, Primeira fase Grupo Oeste, Persiraja Banda Aceh: RSSSF {'jogos': 26, 'vitorias': 12, 'empates': 2, 'derrotas': 12, 'gols_pro': 31, 'gols_contra': 33}, jogos {'jogos': 26, 'vitorias': 12, 'empates': 2, 'derrotas': 12, 'gols_pro': 32, 'gols_contra': 33}; tabela, Primeira fase Grupo Oeste, Medan Jaya: RSSSF {'jogos': 26, 'vitorias': 4, 'empates': 4, 'derrotas': 18, 'gols_pro': 19, 'gols_contra': 59}, jogos {'jogos': 26, 'vitorias': 4, 'empates': 4, 'derrotas': 18, 'gols_pro': 19, 'gols_contra': 60}; tabela, Primeira fase Grupo Leste, Pelita Jaya: RSSSF {'jogos': 26, 'vitorias': 12, 'empates': 9, 'derrotas': 5, 'gols_pro': 31, 'gols_contra': 18}, jogos {'jogos': 26, 'vitorias': 12, 'empates': 9, 'derrotas': 5, 'gols_pro': 30, 'gols_contra': 17}; tabela, Primeira fase Grupo Leste, Persipura Jayapura: RSSSF {'jogos': 26, 'vitorias': 11, 'empates': 7, 'derrotas': 8, 'gols_pro': 37, 'gols_contra': 24}, jogos {'jogos': 26, 'vitorias': 11, 'empates': 7, 'derrotas': 8, 'gols_pro': 37, 'gols_contra': 25}; tabela, Primeira fase Grupo Leste, Barito Putera: RSSSF {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 22, 'gols_contra': 35}, jogos {'jogos': 26, 'vitorias': 9, 'empates': 5, 'derrotas': 12, 'gols_pro': 22, 'gols_contra': 34}; tabela, Primeira fase Grupo Leste, Gresik United: RSSSF {'jogos': 26, 'vitorias': 8, 'empates': 7, 'derrotas': 11, 'gols_pro': 27, 'gols_contra': 38}, jogos {'jogos': 26, 'vitorias': 8, 'empates': 7, 'derrotas': 11, 'gols_pro': 26, 'gols_contra': 37}.
 - Artilheiro: Bambang Pamungkas (Persija Jakarta), 24.
 
 ### 2001
@@ -301,7 +301,6 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 
 - Formato: primeira fase (2 grupos), segunda fase (2 grupos), semifinais, final.
 - Jogos: RSSSF.
-- primeira fase, grupo leste: 131 dos 132 jogos na RSSSF.
 - Persebaya Surabaya: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 4 tabela(s) conferida(s), 0 linha(s) diferente(s).
@@ -317,6 +316,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 
 - Formato: pontos corridos, 18 clubes.
 - Jogos: RSSSF.
+- o PSPS, o Pelita Jaya e o Deltras caíram no campo, mas a PSSI anulou o rebaixamento em 30/01/2005 e ampliou a liga para 28 clubes em 2005: ficam sem a marca de rebaixado (D-290).
 - Wikipédia: 42 placares iguais, 0 diferentes.
 - Artilheiro: Ilham Jayakesuma (Persita Tangerang), 22.
 
@@ -328,7 +328,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Persibom Bolaang Mongondow: -3 ponto(s) nas tabelas da RSSSF (punição ou bônus).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 4 tabela(s) conferida(s), 0 linha(s) diferente(s).
-- Artilheiro: Christian Gonzales (Persik Kediri), 25.
+- Artilheiro: Cristian Gonzales (Persik Kediri), 25.
 
 ### 2006
 
@@ -341,10 +341,10 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 
 - Formato: primeira fase (2 grupos), segunda fase (2 grupos), semifinais, final.
 - Jogos: RSSSF.
-- de fevereiro de 2007 a fevereiro de 2008 (a Wikipédia chama de 2007-08); as semifinais e a final foram adiadas pela morte do ex-presidente Soeharto, e a final foi jogada de portões fechados em Soreang.
+- de fevereiro de 2007 a fevereiro de 2008 (a Wikipédia chama de 2007-08); as semifinais e a final foram adiadas pela morte do ex-presidente Soeharto, e a final foi jogada de portões fechados em Soreang; a temporada de transição para a Indonesia Super League (2008/09): os 9 primeiros de cada grupo iam para ela, e os 18 que ficaram fora (os 16 de baixo e o Persiter e o Persmin, que desistiram ou foram excluídos; entraram o PSIS e o PKT) contam como rebaixados (D-290), porque a Divisi Utama passou a ser a 2ª divisão.
 - classificação: campeão e vice pela final, os semifinalistas, depois cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda; os semifinalistas, pela última fase de liga que os dois jogaram); os números somam as tabelas das fases de grupos (sem o mata-mata).
 - Tabelas dos grupos x Wikipédia: 4 tabela(s) conferida(s), 0 linha(s) diferente(s).
-- Artilheiro: Christian Gonzales (Persik Kediri), 32.
+- Artilheiro: Cristian Gonzales (Persik Kediri), 32.
 
 ### 2008/09
 
@@ -355,7 +355,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - ogol: 289 placares iguais, 17 diferentes.
 - Wikipédia: 306 placares iguais, 0 diferentes.
 - Diferenças: 2009-04-26 Arema 2-2 Persija Jakarta (ogol 0-1); 2009-05-26 Persitara Jakarta Utara 0-3 PSMS Medan (ogol 3-1); 2009-05-30 Persib Bandung 6-1 Deltras (ogol 5-1); 2009-05-30 Persija Jakarta 1-1 PSMS Medan (ogol 0-1); 2009-06-06 Arema 4-1 Persita Tangerang (ogol 3-1); 2009-06-06 Persik Kediri 1-1 Persijap Jepara (ogol 3-1); 2009-06-06 Persija Jakarta 2-4 Persitara Jakarta Utara (ogol 1-1); 2009-06-06 Persela Lamongan 2-0 Persib Bandung (ogol 2-2); 2009-06-06 Persiba Balikpapan 2-0 Pelita Jaya (ogol 3-1); 2009-06-06 Bontang 3-0 PSIS Semarang (ogol 4-0); 2009-06-10 Bontang 5-1 Pelita Jaya (ogol 3-0); 2009-06-10 Persiba Balikpapan 5-0 PSIS Semarang (ogol 2-0); 2009-06-10 Persik Kediri 3-1 Persita Tangerang (ogol 1-1); 2009-06-10 Arema 3-1 Persijap Jepara (ogol 4-1); 2009-06-10 Persela Lamongan 2-1 Persitara Jakarta Utara (ogol 2-4); 2009-06-10 Persija Jakarta 1-2 Persib Bandung (ogol 2-0); 2009-06-10 Deltras 5-3 PSM Makassar (ogol 2-0).
-- Artilheiro: Boaz Salossa (Persipura Jayapura), 28; Cristian Gonzales (Persib Bandung), 28.
+- Artilheiro: Boaz Solossa (Persipura Jayapura), 28; Cristian Gonzales (Persib Bandung), 28.
 
 ### 2009/10
 
@@ -381,6 +381,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 
 - Formato: pontos corridos, 15 clubes.
 - Jogos: Wikipédia + site da liga.
+- o PSM, o Persema e o Persibo saíram da liga antes do começo e foram para a Liga Primer Indonesia (RSSSF indo2011: "three clubs ... withdrew from the league and entered the Liga Primer Indonesia instead"; a Wikipédia id dá os três com 0 jogos); o Bontang perdeu a repescagem para o Persidafon e caiu.
 - a RSSSF só tem a tabela; os jogos são os da matriz da Wikipédia em inglês (195) e os 15 que ela não tem, pelo site da PT Liga Indonesia (o placar igual ao da matriz em indonésio); a data de todos é a do site; os 210 fecham a tabela da RSSSF nos 15 clubes.
 - jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), com a data do site da PT Liga Indonesia (liga-indonesia.co.id, cópia do Internet Archive); 15 jogo(s) que a matriz em inglês não tem, pelo site (o placar confere com a matriz da Wikipédia em indonésio).
 - Wikipédia: 194 placares iguais, 0 diferentes.
@@ -402,6 +403,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Jogos: RSSSF.
 - dualismo: a LPI de 2013, reconhecida pela PSSI, não terminou; vale a ISL (RSSSF).
 - Wikipédia: 302 placares iguais, 0 diferentes.
+- Artilheiro: Boaz Solossa (Persipura Jayapura), 25.
 
 ### 2014
 
@@ -438,6 +440,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - ogol: 305 placares iguais, 0 diferentes.
 - Wikipédia: 303 placares iguais, 0 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Persija Jakarta: 34 17-10-7 46-24 x 34 17-10-7 48-24; tabela RSSSF x Wikipédia, Persib Bandung: 34 9-14-11 39-34 x 34 9-14-11 39-36; tabela RSSSF x Wikipédia, Semen Padang: 34 9-8-17 34-52 x 34 9-8-17 34-51.
+- Artilheiro: Sylvano Comvalius (Bali United), 37.
 
 ### 2018
 
@@ -446,6 +449,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 306 placares iguais, 0 diferentes.
 - Wikipédia: 302 placares iguais, 0 diferentes.
+- Artilheiro: Aleksandar Rakić (Persikabo 1973), 21.
 
 ### 2019
 
@@ -455,6 +459,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - 1 data(s) da RSSSF no lugar das do ogol (jogo adiado que o ogol põe no dia de outro jogo do clube).
 - RSSSF: 305 placares iguais, 0 diferentes.
 - Wikipédia: 302 placares iguais, 0 diferentes.
+- Artilheiro: Marko Šimić (Persija Jakarta), 28.
 
 ### 2020
 
@@ -474,6 +479,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - Persipura Jayapura: -3 ponto(s) na tabela (RSSSF; punição ou bônus).
 - ogol: 305 placares iguais, 0 diferentes.
 - Wikipédia: 299 placares iguais, 0 diferentes.
+- Artilheiro: Ilija Spasojević (Bali United), 23.
 
 ### 2022/23
 
@@ -482,6 +488,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 305 placares iguais, 0 diferentes.
 - Wikipédia: 300 placares iguais, 0 diferentes.
+- Artilheiro: Matheus Pato (Borneo Samarinda), 25.
 
 ### 2023/24
 
@@ -501,6 +508,7 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - PSS Sleman: -3 ponto(s) na tabela (RSSSF; punição ou bônus).
 - ogol: 306 placares iguais, 0 diferentes.
 - Wikipédia: 294 placares iguais, 0 diferentes.
+- Artilheiro: Alex Martins (Dewa United), 26.
 
 ### 2025/26
 
@@ -512,3 +520,4 @@ grupos); os placares da RSSSF contra os do ogol e os que ficam contra a matriz d
 - ogol: 305 placares iguais, 0 diferentes.
 - Wikipédia: 295 placares iguais, 1 diferentes.
 - Diferenças: 2025-12-21 PSM Makassar 0-1 Malut United (Wikipédia 0-2).
+- Artilheiro: David da Silva (Malut United), 23.

@@ -33,6 +33,7 @@ sys.path.insert(0, str(AQUI))
 import fontes as F  # noqa: E402
 import ler_rsssf as L  # noqa: E402
 import wiki as W  # noqa: E402
+from explicacoes import NAO_REBAIXADO, REBAIXADOS, RSSSF_CORRIGE  # noqa: E402
 
 SF, TL, FI = "Semifinais", "Disputa do 3º lugar", "Final"
 F1, F2, F3 = "Primeira fase", "Segunda fase", "Fase final"
@@ -126,8 +127,8 @@ FASES: dict[str, list[dict]] = {
         {"fase": FI, "tipo": "mata_mata", "ini": r"Final$", "fim": r"Liga 2"},
     ],
 }
-# rebaixados que a tabela não marca
-REBAIXADOS: dict = {}
+# os rebaixados que a tabela não marca e os anulados: explicacoes.REBAIXADOS e NAO_REBAIXADO (2º parecer da revisão,
+# 30/12/2026)
 # o título do grupo, na coluna 0: "Wilayah Barat", "Wilaya Timur", "Grup A", "Group K (in Gresik)", "Pool A", "West
 # Division:", "Central Region (Wilayah Pusat)", "Wilayah I (Barat) [...]", "Grup Barat (West)"
 GRUPO = re.compile(r"^(?:(?:Wilayah?|Grup|Group|Pool)\s+(?!stage\b)(\w+)(?:\s*\((\w+)\))?|(West|East|Central)\s+(?:Division|Region))",
@@ -242,7 +243,9 @@ def edicao(of: dict, I) -> dict:
         p = L.pagina(tp, trecho)
         r["ordem_fase"][f["fase"]] = o
         if f["tipo"] == "mata_mata":
-            r["jogos"] += _mata_mata(tp, f, p, fid)
+            ms = _mata_mata(tp, f, p, fid)
+            _corrige(tp, ms)
+            r["jogos"] += ms
             continue
         if f["tipo"] == "participantes":
             parts = _participantes(tp, trecho)
@@ -256,6 +259,7 @@ def edicao(of: dict, I) -> dict:
         tabs = _tabelas(tp, trecho, p, f["tipo"])
         jogos = F.rsssf_jogos(tp, p, todos=True)
         _penaltis_grupo(tp, jogos)
+        _corrige(tp, jogos)
         grupo_de = {x["clube"]: g for g, t in tabs.items() for x in t}
         for j in jogos:
             gs = {grupo_de.get(j["mandante"]), grupo_de.get(j["visitante"])}
@@ -320,6 +324,23 @@ def edicao(of: dict, I) -> dict:
     r["fases"] = fases(tp, grupos_fase, r["jogos"])
     r["formato"] = formato(tp, r, grupos_fase)
     return r
+
+
+def _corrige(tp: str, jogos: list[dict]) -> None:
+    """explicacoes.RSSSF_CORRIGE: o placar, os pênaltis e a data com prova; a ordem e o id seguem a data de antes
+    ("data_ordem"); o jogo que faltava vai para o fim da temporada ("_fim")."""
+    for j in jogos:
+        c = RSSSF_CORRIGE.get((tp, j["mandante"], j["visitante"], j["data"]))
+        if not c:
+            continue
+        if "data" in c:
+            j["data_ordem"], j["data"] = j["data"], c["data"]
+        for k in ("gm", "gv", "pm", "pv", "prorrogacao"):
+            if k in c:
+                j[k] = c[k]
+        if c.get("fim"):
+            j["_fim"] = 1
+        j["obs"].append(("jogo incluído (2º parecer da revisão): " if c.get("fim") else "corrigido: ") + c["motivo"])
 
 
 def _pv(t: list[dict], I, tp: str) -> int | None:
@@ -483,8 +504,11 @@ def classificacao(tp: str, of: dict, grupos_fase: list, r: dict, I) -> tuple[lis
                 ajuste += x["pontos"] - (pv * x["v"] + x["e"])
         if ajuste:
             r["obs"].append(f"{c}: {ajuste:+d} ponto(s) nas tabelas da RSSSF (punição ou bônus)")
-        caiu = c in REBAIXADOS.get(tp, ()) or any(re.search(r"(?i)relegated|demot", x.get("obs_bruta") or x.get("obs") or "")
-                                                  for _, _, x in ls)
+        caiu = (c in REBAIXADOS.get(tp, {}) or any(re.search(r"(?i)relegated|demot", x.get("obs_bruta") or x.get("obs") or "")
+                                                   for _, _, x in ls)) and c not in NAO_REBAIXADO.get(tp, {})
+        nota_reb = REBAIXADOS.get(tp, {}).get(c) or NAO_REBAIXADO.get(tp, {}).get(c)
+        if nota_reb:
+            notas[c] = "; ".join(x for x in (notas.get(c, ""), nota_reb) if x)
         clf.append({"posicao": i, "clube": c, "jogos": soma("jogos"), "vitorias": soma("v"), "empates": soma("e"),
                     "derrotas": soma("d"), "gols_pro": soma("gp"), "gols_contra": soma("gc"), "pontos": soma("pontos"),
                     "ajuste_pontos": ajuste or "", "situacao": "campeao" if camp and c == camp else "rebaixado" if caiu else "",

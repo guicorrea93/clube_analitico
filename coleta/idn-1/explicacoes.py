@@ -10,6 +10,10 @@
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
   "temporada/assunto" para uma segunda nota).
 - ARTILHEIRO_RSSSF: o artilheiro que a página da RSSSF publica, no lugar da soma dos gols com autor.
+- SUSPENSO: D-259, o jogo suspenso e completado depois.
+- 2º parecer da revisão (30/12/2026): REBAIXADOS e NAO_REBAIXADO (os rebaixados que a tabela não marca e os anulados,
+  D-290), RSSSF_CORRIGE (placares, pênaltis e datas da RSSSF corrigidos com prova e o jogo que faltava), NOME_JOGADOR (as
+  grafias do mesmo jogador) e ARTILHEIRO_FONTE_NOVA (os artilheiros da Wikipédia en que o transfermarkt confirma).
 """
 from __future__ import annotations
 
@@ -58,6 +62,13 @@ CONSERTA_TEXTO: dict = {
     ("2001", 2): (" 2.PSM (Makassar,Ujungpandang)    3   3  0  1   4-", " 2.PSM (Makassar,Ujungpandang)    3   2  0  1   4-",
                   "segunda fase, grupo B: a linha do PSM soma 4 jogos (3-0-1 em 3); os jogos dão 2-0-1, como a tabela da "
                   "Wikipédia, e os pontos (6) também"),
+    ("2002", 1): ("PKT            awd Persebaya\n  [Bambang Harsoyo 15]\n  [abandoned at 0-1 in 18' after Persebaya walked off "
+                  "in protest to a second yellow\n   card against Bambang Harsoyo; match awarded 3-1 to PKT]",
+                  "PKT            0-1 Persebaya      [abandoned at 0-1 in 18', Persebaya walked off; awarded 3-1]\n"
+                  "  [Bambang Harsoyo 15]",
+                  "24/01/2002, PKT x Persebaya: o \"awd\" sem o placar na linha e a nota (\"match awarded 3-1 to PKT\") duas "
+                  "linhas abaixo; o jogo não era lido (2º parecer da revisão, IDN1-010; RSSSF_CORRIGE põe o jogo no fim da "
+                  "temporada)"),
     ("1999/00", 1): ("Group B  \n 1.Persikota", "Final Table:\n 1.Persikota",
                      "a tabela do grupo Barat (oeste) do \"Final-8\" vem com o título \"Group B\""),
 }
@@ -89,9 +100,12 @@ TABELA_RSSSF: dict = {
                "points]\"); a tabela da RSSSF (igual à da Wikipédia) conta os gols do 3-0, mas põe o jogo como empate (PSP "
                "1-5-4 e 8 pontos, Persiraja 1-4-5): fica o placar dado, e a classificação é a da tabela; o PSM joga duas "
                "vezes em 29/11/1998 (Persipura 2-1 e Persiba 2-1): uma das datas está errada, sem fonte que diga qual",
-    "1999/00": "os jogos da RSSSF não fecham a tabela dela em 10 clubes, sempre por 1 gol (a tabela da Wikipédia é igual à da "
-               "RSSSF): placares errados na lista, que nenhuma fonte acessível corrige (o ogol não tem os jogos, a Wikipédia "
-               "não tem a matriz); ficam os jogos e a tabela da RSSSF",
+    "1999/00": "os jogos da RSSSF não fechavam a tabela dela em 10 clubes, sempre por 1 gol (a tabela da Wikipédia é igual à "
+               "da RSSSF): 4 placares corrigidos pelo Arsip Sepakbola Indonesia, que dá os autores (RSSSF_CORRIGE; fecham o "
+               "Persijatim, o PSPS, o Semen Padang e o Putra Samarinda); ficam 6 clubes com 1 gol de diferença (gols contra "
+               "do Medan Jaya, gols pró do Persiraja, Pelita Jaya, gols contra do Persipura, Barito Putera, Gresik United), "
+               "sem fonte que diga o jogo (o ogol não tem os jogos, a Wikipédia não tem a matriz, o Arsip dá o mesmo placar "
+               "da RSSSF nos outros); ficam os jogos e a tabela da RSSSF",
     "2008/09": "o ogol dá outros placares em 17 jogos, quase todos das duas últimas rodadas (junho de 2009); a RSSSF e a matriz "
                "da Wikipédia batem nos 306 jogos e fecham a tabela: ficam os da RSSSF",
     "2011/12": "a RSSSF só tem a tabela; os jogos são os da matriz da Wikipédia, com a data do site da PT Liga Indonesia (a "
@@ -112,7 +126,8 @@ TABELA_RSSSF: dict = {
 }
 # o artilheiro publicado pela RSSSF (o de todas as fases, quando a página dá: "Overall Topscorer"), no lugar da soma dos
 # gols com autor, que erra onde a grafia do nome muda ("Christián Gonzales", "Cristian Gonzalez") e onde faltam autores:
-# temporada -> (o título da linha na RSSSF, [(jogador, clube, gols)])
+# temporada -> (o título da linha na RSSSF, [(jogador, clube, gols)]); o nome é o do pacote (NOME_JOGADOR: a RSSSF dá
+# "Christian Gonzales" e "Boaz Salossa")
 ARTILHEIRO_RSSSF: dict = {
     "1982/83": ("Topscorers", [("Dede Sulaiman", "Indonesia Muda", 17)]),
     "1993/94": ("Topscorer", [("Ansyari Lubis", "Pelita Jaya", 19)]),
@@ -125,9 +140,9 @@ ARTILHEIRO_RSSSF: dict = {
     "2002": ("Top Scorer Overall", [("Ilham Jayakesuma", "Persita Tangerang", 26)]),
     "2003": ("Topscorers", [("Oscar Aravena", "PSM Makassar", 31)]),
     "2004": ("Topscorers", [("Ilham Jayakesuma", "Persita Tangerang", 22)]),
-    "2005": ("Topscorers", [("Christian Gonzales", "Persik Kediri", 25)]),
-    "2007": ("Overall topscorers", [("Christian Gonzales", "Persik Kediri", 32)]),
-    "2008/09": ("Topscorers", [("Boaz Salossa", "Persipura Jayapura", 28), ("Cristian Gonzales", "Persib Bandung", 28)]),
+    "2005": ("Topscorers", [("Cristian Gonzales", "Persik Kediri", 25)]),
+    "2007": ("Overall topscorers", [("Cristian Gonzales", "Persik Kediri", 32)]),
+    "2008/09": ("Topscorers", [("Boaz Solossa", "Persipura Jayapura", 28), ("Cristian Gonzales", "Persib Bandung", 28)]),
 }
 # D-259 (29/12/2026; aplicada em 30/12/2026): o jogo suspenso e completado depois, do minuto em que parou ("X abd Y
 # [abandoned at 1-0 in 57']" e, noutro dia, "X 1-1 Y [remaining 33']"), é um jogo só, com o placar final, a data do
@@ -162,4 +177,123 @@ SUSPENSO: dict = {
     ("2009/10", "Persebaya Surabaya", "Persema Malang", "2010-01-21"): ("2010-01-20", "2010-01-21"),
     ("2013", "Persita Tangerang", "Gresik United", "2013-03-18"): ("2013-03-17", "2013-03-18"),
     ("2022/23", "PSS Sleman", "Persija Jakarta", "2023-01-08"): ("2022-12-23", "2023-01-08"),
+}
+# 2º parecer da revisão (30/12/2026, docs/revisao/idn-1.md). Rebaixados que a tabela da RSSSF não marca (a repescagem,
+# a nota depois da tabela, a desistência antes da repescagem, D-290): temporada -> {clube: a nota com a prova}; conferido
+# com a temporada seguinte do pacote (nenhum deles está nela)
+_ISL = ("ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como "
+        "rebaixado (D-290; Wikipédia en 2007-08: \"relegated = 18 teams\"; RSSSF indo07: \"clubs 10-18 remain in Divisi "
+        "Utama (2nd level 2008)\")")
+_ISL_SAIU = ("classificado para a Indonesia Super League nova (2008/09), desistiu ou foi excluído antes dela (RSSSF indo07: "
+             "\"Persiter and Persmin withdrew or were disqualified\"; os lugares foram do PSIS e do PKT) e ficou fora: conta "
+             "como rebaixado (D-290; a Wikipédia en 2007-08 marca \"R\")")
+REBAIXADOS: dict = {
+    "1995/96": {
+        "Persegres Gresik": "rebaixado na repescagem com a Divisi I (Wikipédia en 1995-96: \"relegated = Persegres, BPD "
+                            "Jateng\"; Arsip Sepakbola Indonesia: \"Persegres Gresik (D1) (D)\", degradasi)",
+        "BPD Jateng": "desistiu antes da repescagem do rebaixamento e caiu (Wikipédia en 1995-96: \"BPD Jateng withdrew from "
+                      "the competition before the play-offs began\", \"relegated = Persegres, BPD Jateng\"; Arsip: "
+                      "\"mengundurkan diri\")"},
+    "1998/99": {
+        "Persiba Balikpapan": "rebaixado (RSSSF indo99: \"Relegated: Persiba (Balikpapan)\"; Wikipédia en 1998-99 e Arsip)",
+        "Persita Tangerang": "rebaixado na repescagem (RSSSF indo99: \"Relegated after Playoffs: Persita (Tangerang) and "
+                             "Persikabo (Bogor)\"; perdeu para o Persiraja, 4-1 e 0-3)",
+        "Persikabo Bogor": "rebaixado na repescagem (RSSSF indo99: \"Relegated after Playoffs: Persita (Tangerang) and "
+                           "Persikabo (Bogor)\"; perdeu para o Gelora Dewata, 1-5 e 4-2 dado)"},
+    "2003": {
+        "Perseden Denpasar": "rebaixado na repescagem (RSSSF indo03, \"Promotion/Relegation Playoff [in Solo]\": \"4.Perseden "
+                             "(Denpasar) ... Relegated\"; Arsip: \"Perseden Denpasar (D1) (D)\")"},
+    "2005": {
+        "Pelita Jaya": "rebaixado: perdeu a repescagem dos quatro rebaixados pela vaga do Persebaya (RSSSF indo05, \"Playoff "
+                       "Divisi Satu\": \"2.Pelita Jaya ... Relegated\"; Wikipédia en 2005; o Deltras ficou)",
+        "PSPS Pekanbaru": "rebaixado: perdeu a repescagem dos quatro rebaixados pela vaga do Persebaya (RSSSF indo05: \"3.PSPS "
+                          "(Pekanbaru) ... Relegated\"; Wikipédia en 2005)",
+        "Gresik United": "rebaixado: perdeu a repescagem dos quatro rebaixados pela vaga do Persebaya (RSSSF indo05: \"4.Gresik "
+                         "United ... Relegated\"; Wikipédia en 2005: Petrokimia Putra)"},
+    "2007": {**{c: _ISL for c in ("Persikabo Bogor", "PSS Sleman", "Persema Malang", "PSDS Deli Serdang", "Persikota Tangerang",
+                                  "Semen Padang", "Persiraja Banda Aceh", "PSSB Bireuen", "Persibom Bolaang Mongondow",
+                                  "Persis Solo", "Persma Manado", "Persebaya Surabaya", "PSIM Yogyakarta",
+                                  "Persekabpas Pasuruan", "Perseman Manokwari", "Persegi")},
+             "Persiter Ternate": _ISL_SAIU, "Persmin Minahasa": _ISL_SAIU},
+    "2008/09": {
+        "PSMS Medan": "rebaixado na repescagem (RSSSF indo08: \"Persebaya 1-1 PSMS [6-5 pen] ... NB: Persebaya promoted, PSMS "
+                      "relegated\"; Wikipédia id 2008-09: R)"},
+    "2010/11": {
+        "Bontang": "rebaixado na repescagem (RSSSF indo2011: \"Bontang 2-3 Persidafon ... NB: Persidafon promoted, Bontang "
+                   "relegated\"; Wikipédia id 2010-11: R)"},
+}
+# rebaixamento anulado (D-290): temporada -> {clube: a nota}; a tabela da RSSSF marca "Relegated", mas os três ficaram
+_ANULADO = ("caiu no campo, mas o rebaixamento foi anulado pela PSSI em 30/01/2005, com a liga ampliada para 28 clubes em "
+            "2005 (D-290; RSSSF indo04: \"all three relegated teams will remain at top level following decision (on Jan 30) "
+            "to extend it to 28 clubs\"; Arsip 2004: \"pada 30 Januari 2005, PSSI secara resmi membatalkan kebijakan "
+            "degradasi\")")
+NAO_REBAIXADO: dict = {"2004": {c: _ANULADO for c in ("PSPS Pekanbaru", "Pelita Jaya", "Deltras")}}
+# jogos da RSSSF corrigidos com prova (parte2._corrige): chave (temporada, mandante, visitante, data da RSSSF) -> o que muda
+# ("gm", "gv", "pm", "pv", "prorrogacao", "data") e o motivo; "data" muda só a data publicada (a ordem e o id seguem a
+# data de antes, "data_ordem"); "fim": o jogo que faltava, no fim da temporada (o id novo depois dos outros)
+RSSSF_CORRIGE: dict = {
+    ("1999/00", "Persikota Tangerang", "Bontang", "2000-07-20"): {
+        "gm": 0, "gv": 0, "pm": 3, "pv": 4, "prorrogacao": True,
+        "motivo": "a RSSSF dá \"Persikota 3-4 Pupuk Kaltim\", que são os pênaltis: 0-0 na prorrogação e 3-4 nos pênaltis "
+                  "(Wikipédia en 1999-2000: \"Persikota 0 (3) x Pupuk Kaltim (pen.) 0 (4)\"; Arsip: \"Persikota Tangerang "
+                  "0-0 Pupuk Kaltim (p.w., 3-4 pen.)\", com os cobradores)"},
+    ("1999/00", "Persijatim", "Medan Jaya", "2000-01-16"): {
+        "gm": 7, "gv": 0,
+        "motivo": "a RSSSF dá 7-1; o Arsip dá 7-0, com os 7 autores (Michael Pao 13 e 17, Abdul Manan 53, Rochy Putiray 60 e "
+                  "78...), e com ele fecham os gols contra do Persijatim na tabela da RSSSF (27)"},
+    ("1999/00", "Persipura Jayapura", "Putra Samarinda", "2000-03-29"): {
+        "gm": 2, "gv": 0,
+        "motivo": "a RSSSF dá 2-1; o Arsip dá 2-0, com os autores (Albert Yom 18, Urbanus Kwaub 67), e com ele fecham os gols "
+                  "pró do Putra Samarinda na tabela da RSSSF (28)"},
+    ("1999/00", "Persiraja Banda Aceh", "PSPS Pekanbaru", "2000-05-28"): {
+        "gm": 4, "gv": 1,
+        "motivo": "a RSSSF dá 4-0; o Arsip dá 4-1, com os autores (Oum Luc Junior 6, Ismed Sofyan 19, Ebanda Timothy 74 e 86; "
+                  "Mourmada Marco 73), e com ele fecham os gols pró do PSPS (41) e os gols contra do Persiraja (33) na "
+                  "tabela da RSSSF"},
+    ("1999/00", "Semen Padang", "Medan Jaya", "2000-06-07"): {
+        "gm": 9, "gv": 1,
+        "motivo": "a RSSSF dá 9-0; o Arsip dá 9-1, com os autores (Purwanto 4, Suwarno 2, Elie Aiboy, Agus Rianto, Effendi "
+                  "Ibrahim; Didi Firmansyah 84), e com ele fecham os gols contra do Semen Padang (20) e os gols pró do Medan "
+                  "Jaya (19) na tabela da RSSSF"},
+    ("1999/00", "PSIM Yogyakarta", "PSIS Semarang", "2000-02-05"): {
+        "data": "2000-03-05",
+        "motivo": "a RSSSF dá 05/02/2000, mas o PSIM joga em Bontang (PKT 6-1 PSIM) e o PSIS em Samarinda (Pusam 0-0 PSIS) no "
+                  "dia seguinte; o Arsip dá \"5 Maret 2000 - Stadion Mandala Krida, Yogyakarta\" (o mês errado na RSSSF)"},
+    ("2002", "PSIS Semarang", "Persebaya Surabaya", "2002-01-21"): {
+        "data": "2002-02-21",
+        "motivo": "a RSSSF dá \"[Jan 21]\" no meio da rodada 8 (entre 20/02 e a rodada 9, de 24/02), e o PSIS já tinha jogado "
+                  "em 20/01; o Arsip dá \"21 Februari 2002 - Stadion Jatidiri, Semarang\" (o mês errado na RSSSF)"},
+    ("2002", "Bontang", "Persebaya Surabaya", "2002-01-24"): {
+        "fim": True,
+        "motivo": "jogo que faltava (a linha da RSSSF, \"PKT awd Persebaya\", com a nota nas linhas de baixo, não era lida): o "
+                  "Persebaya saiu de campo aos 18', perdendo por 0-1 (Bambang Harsoyo 15), em protesto contra a expulsão de "
+                  "Bambang Harsoyo; a PSSI deu o jogo ao PKT por 3-1 e tirou 3 pontos do Persebaya (RSSSF indo02; Arsip "
+                  "2002, nota 7); com ele fecham as tabelas do Bontang e do Persebaya"},
+    ("2023/24", "Persik Kediri", "Borneo Samarinda", "2023-07-02"): {
+        "data": "2023-07-03",
+        "motivo": "a RSSSF dá 02/07/2023; o ogol e o transfermarkt dão 03/07/2023"},
+}
+# o mesmo jogador com grafias diferentes nos autores da RSSSF (IDN1-016; a prova: a Wikipédia en, Cristian Gonzáles no PSM
+# em 2003-2004, no Persik em 2005-2008 e no Persib em 2008-2010, e Boaz Solossa no Persipura): (nome na fonte, clube) -> o
+# nome do pacote; ficam de fora o "Christian Gonzales" do Semen Padang (2003) e os do PSMS (2004 e 2005), sem prova
+NOME_JOGADOR: dict = {
+    **{(n, c): "Cristian Gonzales" for n in ("Christian Gonzales", "Christian Gonzalez", "Alfaro Cristian Gonzales",
+                                             "Cristian Gerard Alfaro Gonzales", "Cristian Gerardo Alfaro Gonzales")
+       for c in ("PSM Makassar", "Persik Kediri", "Persib Bandung")},
+    **{(n, "Persipura Jayapura"): "Boaz Solossa" for n in ("Boaz Salossa", "Boaz TE Salossa", "Boaz T. Solossa",
+                                                           "Boas T Salossa", "Boaz T. Erwin Salossa")},
+}
+# artilheiros de fonte nova (IDN1-017; D-75: duas fontes que se conferem): a lista de campeões da Wikipédia en e a lista de
+# artilheiros do transfermarkt (data/cache/tm-idn-1/torschuetzen_<saison_id>.html), onde as duas batem no nome e nos gols:
+# temporada -> (fonte, [(jogador, clube, gols)])
+_TM = "Wikipédia en (List of Indonesian football champions) e transfermarkt (torschuetzenliste IN1L, saison_id {})"
+ARTILHEIRO_FONTE_NOVA: dict = {
+    "2013": (_TM.format(2012), [("Boaz Solossa", "Persipura Jayapura", 25)]),
+    "2017": (_TM.format(2016), [("Sylvano Comvalius", "Bali United", 37)]),
+    "2018": (_TM.format(2017), [("Aleksandar Rakić", "Persikabo 1973", 21)]),
+    "2019": (_TM.format(2018), [("Marko Šimić", "Persija Jakarta", 28)]),
+    "2021/22": (_TM.format(2021), [("Ilija Spasojević", "Bali United", 23)]),
+    "2022/23": (_TM.format(2022), [("Matheus Pato", "Borneo Samarinda", 25)]),
+    "2024/25": (_TM.format(2024), [("Alex Martins", "Dewa United", 26)]),
+    "2025/26": (_TM.format(2025), [("David da Silva", "Malut United", 23)]),
 }

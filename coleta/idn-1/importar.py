@@ -22,6 +22,11 @@
   (explicacoes.SUSPENSO: o jogo suspenso e completado depois é um jogo só, com o placar final, a data do início e
   "suspenso em ... e completado em ..."; 22 jogos de 1979/80 a 2022/23; a ordem e o id pela data de antes); D-246 (o dia
   com "?" no cabeçalho de data): nenhum caso nos trechos da liga; D-258: nenhum caso.
+- 2º parecer da revisão (30/12/2026, docs/revisao/idn-1.md): os rebaixados que a tabela não marca (a repescagem, a nota
+  fora da tabela; explicacoes.REBAIXADOS) e os anulados (2004; NAO_REBAIXADO), com a nota da prova (D-290: 2007, os 18 fora
+  da ISL nova); placares, pênaltis e datas da RSSSF corrigidos com prova e o jogo que faltava em 2002 (RSSSF_CORRIGE; a
+  data corrigida não muda a ordem nem o id, e o jogo novo vai para o fim da temporada); as grafias do mesmo jogador
+  (NOME_JOGADOR) e os artilheiros que a Wikipédia en e o transfermarkt dão iguais (ARTILHEIRO_FONTE_NOVA, D-75).
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
 
@@ -43,7 +48,8 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import NAO_OFICIAL, lista  # noqa: E402
 from clubes_idn import CLUBES, clube  # noqa: E402
-from explicacoes import ARTILHEIRO_RSSSF, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, SUSPENSO, TABELA_RSSSF, VICE  # noqa: E402
+from explicacoes import (ARTILHEIRO_FONTE_NOVA, ARTILHEIRO_RSSSF, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, NAO_REBAIXADO,  # noqa: E402
+                         NOME_JOGADOR, REBAIXADOS, SUSPENSO, TABELA_RSSSF, VICE)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -87,12 +93,21 @@ TEXTO_TEMPORADA = {
                "semifinais e final",
     "1997/98": "o Bandung Raya não jogou (problemas financeiros)",
     "1998/99": "PSB, Arseto, Mitra Surabaya e Bandung Raya desistiram antes do começo; cinco grupos na primeira fase, dois "
-               "grupos de 5 na segunda, semifinais e final; a repescagem do rebaixamento fica de fora",
+               "grupos de 5 na segunda, semifinais e final; a repescagem do rebaixamento fica de fora (o Persita e o Persikabo "
+               "perderam e caíram; o Persiba caiu direto)",
     "2001": "o Putra Samarinda desistiu depois de 22 jogos e os resultados do segundo turno dele foram anulados (fica na "
             "tabela com os 13 jogos do primeiro turno); o Gelora Dewata mudou de Denpasar para Sidoarjo depois de 5 "
             "rodadas (Gelora Delta Putra, depois Deltras); o Persema jogou o segundo turno como Malang United",
     "2007": "de fevereiro de 2007 a fevereiro de 2008 (a Wikipédia chama de 2007-08); as semifinais e a final foram adiadas "
-            "pela morte do ex-presidente Soeharto, e a final foi jogada de portões fechados em Soreang",
+            "pela morte do ex-presidente Soeharto, e a final foi jogada de portões fechados em Soreang; a temporada de "
+            "transição para a Indonesia Super League (2008/09): os 9 primeiros de cada grupo iam para ela, e os 18 que "
+            "ficaram fora (os 16 de baixo e o Persiter e o Persmin, que desistiram ou foram excluídos; entraram o PSIS e o "
+            "PKT) contam como rebaixados (D-290), porque a Divisi Utama passou a ser a 2ª divisão",
+    "2004": "o PSPS, o Pelita Jaya e o Deltras caíram no campo, mas a PSSI anulou o rebaixamento em 30/01/2005 e ampliou a "
+            "liga para 28 clubes em 2005: ficam sem a marca de rebaixado (D-290)",
+    "2010/11": "o PSM, o Persema e o Persibo saíram da liga antes do começo e foram para a Liga Primer Indonesia (RSSSF "
+               "indo2011: \"three clubs ... withdrew from the league and entered the Liga Primer Indonesia instead\"; a "
+               "Wikipédia id dá os três com 0 jogos); o Bontang perdeu a repescagem para o Persidafon e caiu",
     "2011/12": "dualismo de 2011 a 2013: a ISL (esta, a que a RSSSF conta como 1ª divisão, com o Sriwijaya campeão) correu "
                "ao lado da LPI (Liga Prima Indonesia, reconhecida pela PSSI na época), que teve o Semen Padang como campeão e "
                "o Persebaya 1927 como vice; a LPI fica fora do pacote",
@@ -584,6 +599,8 @@ def autores(j: dict) -> tuple[list[dict], str]:
     lados = (j["mandante"], j["visitante"])
     gols = [{"clube": lados[i], "jogador": re.sub(r"\s+", " ", nome).strip(" .,'"), "minuto": mi, "acrescimo": None,
              "tipo": tipo, "fonte": "RSSSF"} for i, lado in enumerate(a) for nome, mi, tipo in lado]
+    for g in gols:   # a grafia do mesmo jogador (explicacoes.NOME_JOGADOR: nome e clube do gol)
+        g["jogador"] = NOME_JOGADOR.get((g["jogador"], g["clube"]), g["jogador"])
     if len(gols) != j["gm"] + j["gv"] or sum(1 for g in gols if g["clube"] == j["mandante"]) != j["gm"]:
         return [], j["autores"].strip("[] ")
     for g in gols:
@@ -614,7 +631,11 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
             ajuste = x["pontos"] - (pv * x["v"] + x["e"])
             r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela ({r['fonte_tabela']}; punição ou bônus)")
         nota = x.get("obs_bruta") or x.get("obs") or ""
-        caiu = re.search(r"(?i)relegat|demot", nota) and not re.search(r"(?i)playoff", nota)
+        caiu = (bool(re.search(r"(?i)relegat|demot", nota) and not re.search(r"(?i)playoff", nota))
+                or x["clube"] in REBAIXADOS.get(tp, {})) and x["clube"] not in NAO_REBAIXADO.get(tp, {})
+        nota_reb = REBAIXADOS.get(tp, {}).get(x["clube"]) or NAO_REBAIXADO.get(tp, {}).get(x["clube"])
+        if nota_reb:   # 2º parecer da revisão (30/12/2026): a repescagem, a nota fora da tabela, D-290
+            obs_linha[x["clube"]] = "; ".join(y for y in (obs_linha.get(x["clube"], ""), nota_reb) if y)
         if tp in PARTICIPANTES:
             obs_linha[x["clube"]] = "participante (a RSSSF só tem a lista dos clubes)"
         elif x.get("pos") is None and r["fonte_tabela"] == "RSSSF":   # "-.": excluído no meio da temporada
@@ -713,8 +734,10 @@ def main() -> None:
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
         # (_ordem: 2010/11 e 2011/12, a ordem da matriz da Wikipédia, para os ids não mudarem com as datas do site)
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("_ordem", 0), j["data"] or "",
-                                                  j.get("rodada") or 0))
+        # (data_ordem e _fim: explicacoes.RSSSF_CORRIGE; a data corrigida não muda a ordem, e o jogo que faltava vai para o
+        # fim da temporada, para os ids não mudarem)
+        jogos = sorted(r["jogos"], key=lambda j: (j.get("_fim", 0), ordem_fase[j["fase"]], j["grupo"], j.get("_ordem", 0),
+                                                  j.get("data_ordem") or j["data"] or "", j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
@@ -766,6 +789,10 @@ def main() -> None:
             for jogador, clube_art, n_art in linhas_art:
                 ar_l.append({"temporada": tp, "jogador": jogador, "clube": clube_art, "gols": n_art,
                              "fonte": f"RSSSF ({F.ler_rsssf.ARQUIVO[tp][:-5]}: {fonte_art})"})
+        elif tp in ARTILHEIRO_FONTE_NOVA:   # D-75: a Wikipédia en e o transfermarkt (2º parecer da revisão, IDN1-017)
+            fonte_art, linhas_art = ARTILHEIRO_FONTE_NOVA[tp]
+            for jogador, clube_art, n_art in linhas_art:
+                ar_l.append({"temporada": tp, "jogador": jogador, "clube": clube_art, "gols": n_art, "fonte": fonte_art})
         elif gols_ed and autores_ed >= 0.95 * gols_ed:
             por = defaultdict(Counter)
             for j in jogos:
@@ -811,7 +838,8 @@ def main() -> None:
         "observacao": "a liga nacional de clubes desde 1979/80: a Galatama (semiprofissional, 1979/80 a 1993/94), a Liga "
                       "Indonesia (1994/95 a 2007), a Indonesia Super League (2008/09 a 2015), o Torabika Soccer "
                       "Championship de 2016 (não oficial) e a Liga 1/Super League (2017 em diante); a Perserikatan amadora "
-                      "(1951-1994) e a LPI rebelde (2011-2013) não entram"},
+                      "(1951-1994), a LPI de 2011 (fora da PSSI) e a IPL de 2011/12 e 2013 (a liga da PSSI no "
+                      "dualismo; vale a ISL, como na RSSSF) não entram"},
         ensure_ascii=False, indent=1), encoding="utf-8")
     escrever("paises", ["codigo", "nome", "confederacao"], [{"codigo": "IDN", "nome": "Indonésia", "confederacao": "AFC"}])
     escrever("clubes", ["clube", "regiao", "cidade", "pais", "nomes_fonte"], cl_l)

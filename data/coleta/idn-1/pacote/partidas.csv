@@ -1380,7 +1380,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0051,1999/00,Primeira fase,Grupo Leste,,2000-02-03,,PSM Makassar,Persema Malang,4,1,,,,,,,RSSSF,indo00,,
 199900-0052,1999/00,Primeira fase,Grupo Leste,,2000-02-03,,Bontang,PSIS Semarang,2,1,,,,,,,RSSSF,indo00,,
 199900-0053,1999/00,Primeira fase,Grupo Leste,,2000-02-03,,Putra Samarinda,Pelita Jaya,1,2,,,,,,,RSSSF,indo00,,
-199900-0054,1999/00,Primeira fase,Grupo Leste,,2000-02-05,,PSIM Yogyakarta,PSIS Semarang,1,0,,,,,,,RSSSF,indo00,,
+199900-0054,1999/00,Primeira fase,Grupo Leste,,2000-03-05,,PSIM Yogyakarta,PSIS Semarang,1,0,,,,,,,RSSSF,indo00,,"corrigido: a RSSSF dá 05/02/2000, mas o PSIM joga em Bontang (PKT 6-1 PSIM) e o PSIS em Samarinda (Pusam 0-0 PSIS) no dia seguinte; o Arsip dá ""5 Maret 2000 - Stadion Mandala Krida, Yogyakarta"" (o mês errado na RSSSF)"
 199900-0055,1999/00,Primeira fase,Grupo Leste,,2000-02-06,,Persma Manado,Persema Malang,3,0,,,,,,,RSSSF,indo00,,
 199900-0056,1999/00,Primeira fase,Grupo Leste,,2000-02-06,,PSM Makassar,Deltras,5,0,,,,,,,RSSSF,indo00,,
 199900-0057,1999/00,Primeira fase,Grupo Leste,,2000-02-06,,Bontang,PSIM Yogyakarta,6,1,,,,,,,RSSSF,indo00,,
@@ -1420,7 +1420,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0091,1999/00,Primeira fase,Grupo Leste,,2000-03-26,,Persebaya Surabaya,Persma Manado,1,0,,,,,,,RSSSF,indo00,,
 199900-0092,1999/00,Primeira fase,Grupo Leste,,2000-03-29,,Deltras,Gresik United,1,1,,,,,,,RSSSF,indo00,,
 199900-0093,1999/00,Primeira fase,Grupo Leste,,2000-03-29,,Persema Malang,Arema,1,2,,,,,,,RSSSF,indo00,,
-199900-0094,1999/00,Primeira fase,Grupo Leste,,2000-03-29,,Persipura Jayapura,Putra Samarinda,2,1,,,,,,,RSSSF,indo00,,
+199900-0094,1999/00,Primeira fase,Grupo Leste,,2000-03-29,,Persipura Jayapura,Putra Samarinda,2,0,,,,,,,RSSSF,indo00,,"corrigido: a RSSSF dá 2-1; o Arsip dá 2-0, com os autores (Albert Yom 18, Urbanus Kwaub 67), e com ele fecham os gols pró do Putra Samarinda na tabela da RSSSF (28)"
 199900-0095,1999/00,Primeira fase,Grupo Leste,,2000-03-29,,Barito Putera,PSIM Yogyakarta,2,0,,,,,,,RSSSF,indo00,,
 199900-0096,1999/00,Primeira fase,Grupo Leste,,2000-04-02,,Barito Putera,Pelita Jaya,1,0,,,,,,,RSSSF,indo00,,
 199900-0097,1999/00,Primeira fase,Grupo Leste,,2000-04-02,,Deltras,Arema,3,1,,,,,,,RSSSF,indo00,,
@@ -1546,7 +1546,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0217,1999/00,Primeira fase,Grupo Oeste,,2000-01-16,,PSBL Bandar Lampung,Semen Padang,1,1,,,,,,,RSSSF,indo00,,
 199900-0218,1999/00,Primeira fase,Grupo Oeste,,2000-01-16,,Persiraja Banda Aceh,Persikota Tangerang,1,0,,,,,,,RSSSF,indo00,,
 199900-0219,1999/00,Primeira fase,Grupo Oeste,,2000-01-16,,Persib Bandung,PSDS Deli Serdang,2,1,,,,,,,RSSSF,indo00,,
-199900-0220,1999/00,Primeira fase,Grupo Oeste,,2000-01-16,,Persijatim,Medan Jaya,7,1,,,,,,,RSSSF,indo00,,
+199900-0220,1999/00,Primeira fase,Grupo Oeste,,2000-01-16,,Persijatim,Medan Jaya,7,0,,,,,,,RSSSF,indo00,,"corrigido: a RSSSF dá 7-1; o Arsip dá 7-0, com os 7 autores (Michael Pao 13 e 17, Abdul Manan 53, Rochy Putiray 60 e 78...), e com ele fecham os gols contra do Persijatim na tabela da RSSSF (27)"
 199900-0221,1999/00,Primeira fase,Grupo Oeste,,2000-01-17,,PSP Padang,Persikab Bandung,1,1,,,,,,,RSSSF,indo00,,
 199900-0222,1999/00,Primeira fase,Grupo Oeste,,2000-01-19,,PSP Padang,Persija Jakarta,0,0,,,,,,,RSSSF,indo00,,
 199900-0223,1999/00,Primeira fase,Grupo Oeste,,2000-01-20,,Persiraja Banda Aceh,Persikab Bandung,2,0,,,,,,,RSSSF,indo00,,
@@ -1674,7 +1674,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0345,1999/00,Primeira fase,Grupo Oeste,,2000-05-28,,Persib Bandung,Persijatim,2,0,,,,,,,RSSSF,indo00,,
 199900-0346,1999/00,Primeira fase,Grupo Oeste,,2000-05-28,,Persikab Bandung,Semen Padang,0,1,,,,,,,RSSSF,indo00,,
 199900-0347,1999/00,Primeira fase,Grupo Oeste,,2000-05-28,,Persikota Tangerang,Medan Jaya,5,0,,,,,,,RSSSF,indo00,,
-199900-0348,1999/00,Primeira fase,Grupo Oeste,,2000-05-28,,Persiraja Banda Aceh,PSPS Pekanbaru,4,0,,,,,,,RSSSF,indo00,,
+199900-0348,1999/00,Primeira fase,Grupo Oeste,,2000-05-28,,Persiraja Banda Aceh,PSPS Pekanbaru,4,1,,,,,,,RSSSF,indo00,,"corrigido: a RSSSF dá 4-0; o Arsip dá 4-1, com os autores (Oum Luc Junior 6, Ismed Sofyan 19, Ebanda Timothy 74 e 86; Mourmada Marco 73), e com ele fecham os gols pró do PSPS (41) e os gols contra do Persiraja (33) na tabela da RSSSF"
 199900-0349,1999/00,Primeira fase,Grupo Oeste,,2000-05-28,,PSDS Deli Serdang,PSP Padang,2,0,,,,,,,RSSSF,indo00,,
 199900-0350,1999/00,Primeira fase,Grupo Oeste,,2000-06-01,,Persikota Tangerang,Semen Padang,2,0,,,,,,,RSSSF,indo00,,
 199900-0351,1999/00,Primeira fase,Grupo Oeste,,2000-06-01,,PSMS Medan,PSPS Pekanbaru,2,1,,,,,,,RSSSF,indo00,,
@@ -1683,7 +1683,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0354,1999/00,Primeira fase,Grupo Oeste,,2000-06-01,,Mataram Putra,Persijatim,1,2,,,,,,,RSSSF,indo00,,
 199900-0355,1999/00,Primeira fase,Grupo Oeste,,2000-06-04,,PSP Padang,Persiraja Banda Aceh,1,0,,,,,,,RSSSF,indo00,,
 199900-0356,1999/00,Primeira fase,Grupo Oeste,,2000-06-04,,Persija Jakarta,Persikab Bandung,2,1,,,,,,,RSSSF,indo00,,
-199900-0357,1999/00,Primeira fase,Grupo Oeste,,2000-06-07,,Semen Padang,Medan Jaya,9,0,,,,,,,RSSSF,indo00,,
+199900-0357,1999/00,Primeira fase,Grupo Oeste,,2000-06-07,,Semen Padang,Medan Jaya,9,1,,,,,,,RSSSF,indo00,,"corrigido: a RSSSF dá 9-0; o Arsip dá 9-1, com os autores (Purwanto 4, Suwarno 2, Elie Aiboy, Agus Rianto, Effendi Ibrahim; Didi Firmansyah 84), e com ele fecham os gols contra do Semen Padang (20) e os gols pró do Medan Jaya (19) na tabela da RSSSF"
 199900-0358,1999/00,Primeira fase,Grupo Oeste,,2000-06-08,,Persib Bandung,Mataram Putra,1,0,,,,,,,RSSSF,indo00,,
 199900-0359,1999/00,Primeira fase,Grupo Oeste,,2000-06-08,,Persikab Bandung,Persikota Tangerang,0,0,,,,,,,RSSSF,indo00,,
 199900-0360,1999/00,Primeira fase,Grupo Oeste,,2000-06-08,,PSMS Medan,Persiraja Banda Aceh,2,0,,,,,,,RSSSF,indo00,,
@@ -1704,7 +1704,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199900-0375,1999/00,Segunda fase,Grupo Oeste,3,2000-07-13,,Arema,Pelita Jaya,0,3,,,,,,,RSSSF,indo00,,
 199900-0376,1999/00,Segunda fase,Grupo Oeste,3,2000-07-13,,Persikota Tangerang,Persija Jakarta,1,1,,,,,,,RSSSF,indo00,,
 199900-0377,1999/00,Semifinais,,,2000-07-20,,Persija Jakarta,PSM Makassar,0,1,,,,,,,RSSSF,indo00,,
-199900-0378,1999/00,Semifinais,,,2000-07-20,,Persikota Tangerang,Bontang,3,4,,,,,,,RSSSF,indo00,,
+199900-0378,1999/00,Semifinais,,,2000-07-20,,Persikota Tangerang,Bontang,0,0,3,4,,,,,RSSSF,indo00,,"corrigido: a RSSSF dá ""Persikota 3-4 Pupuk Kaltim"", que são os pênaltis: 0-0 na prorrogação e 3-4 nos pênaltis (Wikipédia en 1999-2000: ""Persikota 0 (3) x Pupuk Kaltim (pen.) 0 (4)""; Arsip: ""Persikota Tangerang 0-0 Pupuk Kaltim (p.w., 3-4 pen.)"", com os cobradores); com prorrogação; Bontang venceu nos pênaltis por 4-3"
 199900-0379,1999/00,Final,,,2000-07-23,,PSM Makassar,Bontang,3,2,,,,,,,RSSSF,indo00,,
 2001-0001,2001,Primeira fase,Grupo Leste,,2001-01-14,,PSM Makassar,Persipura Jayapura,3,0,,,,,,,RSSSF,indo01,,
 2001-0002,2001,Primeira fase,Grupo Leste,,2001-01-14,,Gresik United,Arema,0,0,,,,,,,RSSSF,indo01,,
@@ -2084,7 +2084,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0010,2002,Primeira fase,Grupo Leste,2,2002-01-17,,Bontang,Deltras,1,2,,,,,,,RSSSF,indo02,,
 2002-0011,2002,Primeira fase,Grupo Leste,2,2002-01-20,,PSS Sleman,Persijatim,4,3,,,,,,,RSSSF,indo02,,
 2002-0012,2002,Primeira fase,Grupo Leste,2,2002-01-20,,PSIS Semarang,Persedikab Kediri,1,1,,,,,,,RSSSF,indo02,Iwan Suryanto 59,
-2002-0013,2002,Primeira fase,Grupo Leste,8,2002-01-21,,PSIS Semarang,Persebaya Surabaya,1,0,,,,,,,RSSSF,indo02,,
+2002-0013,2002,Primeira fase,Grupo Leste,8,2002-02-21,,PSIS Semarang,Persebaya Surabaya,1,0,,,,,,,RSSSF,indo02,,"corrigido: a RSSSF dá ""[Jan 21]"" no meio da rodada 8 (entre 20/02 e a rodada 9, de 24/02), e o PSIS já tinha jogado em 20/01; o Arsip dá ""21 Februari 2002 - Stadion Jatidiri, Semarang"" (o mês errado na RSSSF)"
 2002-0014,2002,Primeira fase,Grupo Leste,3,2002-01-24,,Persema Malang,Gresik United,0,2,,,,,,,RSSSF,indo02,,
 2002-0015,2002,Primeira fase,Grupo Leste,3,2002-01-24,,PSS Sleman,Persedikab Kediri,3,0,,,,,,,RSSSF,indo02,,
 2002-0016,2002,Primeira fase,Grupo Leste,3,2002-01-24,,PSIS Semarang,Persijatim,2,1,,,,,,,RSSSF,indo02,,
@@ -2350,6 +2350,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0276,2002,Semifinais,,,2002-07-03,,Persita Tangerang,PSM Makassar,2,0,,,,,,,RSSSF,indo02,,
 2002-0277,2002,Semifinais,,,2002-07-04,,Semen Padang,Gresik United,1,1,2,3,,,,,RSSSF,indo02,,com prorrogação; Gresik United venceu nos pênaltis por 3-2
 2002-0278,2002,Final,,,2002-07-07,,Persita Tangerang,Gresik United,1,2,,,,,,,RSSSF,indo02,,com prorrogação
+2002-0279,2002,Primeira fase,Grupo Leste,3,2002-01-24,,Bontang,Persebaya Surabaya,3,1,,,awd,,,,RSSSF,indo02,,"jogo incluído (2º parecer da revisão): jogo que faltava (a linha da RSSSF, ""PKT awd Persebaya"", com a nota nas linhas de baixo, não era lida): o Persebaya saiu de campo aos 18', perdendo por 0-1 (Bambang Harsoyo 15), em protesto contra a expulsão de Bambang Harsoyo; a PSSI deu o jogo ao PKT por 3-1 e tirou 3 pontos do Persebaya (RSSSF indo02; Arsip 2002, nota 7); com ele fecham as tabelas do Bontang e do Persebaya; decidido fora de campo: placar dado; 0-1 em campo (RSSSF: [abandoned at 0-1 in 18', Persebaya walked off; awarded 3-1])"
 2003-0001,2003,Liga,,1,2003-01-12,,Gresik United,PSIS Semarang,2,0,,,,,,,RSSSF,indo03,,
 2003-0002,2003,Liga,,1,2003-01-12,,Barito Putera,Persik Kediri,2,2,,,,,,,RSSSF,indo03,,
 2003-0003,2003,Liga,,1,2003-01-12,,Arema,Bontang,0,0,,,,,,,RSSSF,indo03,,
@@ -7986,7 +7987,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202324-0003,2023/24,Primeira fase,,1,2023-07-02,,Dewa United,Arema,1,0,,,,,,,RSSSF,indo2024,,
 202324-0004,2023/24,Primeira fase,,1,2023-07-02,,Persib Bandung,Madura United,1,1,,,,,,,RSSSF,indo2024,,
 202324-0005,2023/24,Primeira fase,,1,2023-07-02,,Barito Putera,Persita Tangerang,2,0,,,,,,,RSSSF,indo2024,,
-202324-0006,2023/24,Primeira fase,,1,2023-07-02,,Persik Kediri,Borneo Samarinda,1,1,,,,,,,RSSSF,indo2024,,
+202324-0006,2023/24,Primeira fase,,1,2023-07-03,,Persik Kediri,Borneo Samarinda,1,1,,,,,,,RSSSF,indo2024,,corrigido: a RSSSF dá 02/07/2023; o ogol e o transfermarkt dão 03/07/2023
 202324-0007,2023/24,Primeira fase,,1,2023-07-03,,RANS Nusantara,Persikabo 1973,2,1,,,,,,,RSSSF,indo2024,,
 202324-0008,2023/24,Primeira fase,,1,2023-07-03,,Persija Jakarta,PSM Makassar,1,1,,,,,,,RSSSF,indo2024,,
 202324-0009,2023/24,Primeira fase,,1,2023-07-03,,PSIS Semarang,Bhayangkara,3,1,,,,,,,RSSSF,indo2024,,

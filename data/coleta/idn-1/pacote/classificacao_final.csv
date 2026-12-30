@@ -260,8 +260,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1995/96,27,Persijatim,28,7,6,15,22,54,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 12º"
 1995/96,28,Arseto,28,5,9,14,17,39,24,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 13º"
 1995/96,29,Persija Jakarta,28,5,8,15,17,39,23,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 14º"
-1995/96,30,BPD Jateng,28,5,7,16,27,53,22,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 15º"
-1995/96,31,Persegres Gresik,30,3,6,21,23,58,15,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 16º"
+1995/96,30,BPD Jateng,28,5,7,16,27,53,22,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 15º; desistiu antes da repescagem do rebaixamento e caiu (Wikipédia en 1995-96: ""BPD Jateng withdrew from the competition before the play-offs began"", ""relegated = Persegres, BPD Jateng""; Arsip: ""mengundurkan diri"")"
+1995/96,31,Persegres Gresik,30,3,6,21,23,58,15,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 16º; rebaixado na repescagem com a Divisi I (Wikipédia en 1995-96: ""relegated = Persegres, BPD Jateng""; Arsip Sepakbola Indonesia: ""Persegres Gresik (D1) (D)"", degradasi)"
 1996/97,1,Persebaya Surabaya,23,16,4,3,76,22,52,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
 1996/97,2,Bandung Raya,23,13,3,7,35,17,42,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
 1996/97,3,PSM Makassar,23,17,1,5,53,23,52,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
@@ -343,16 +343,16 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1998/99,15,Barito Putera,8,3,1,4,8,10,10,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo d, 3º"
 1998/99,16,Putra Samarinda,10,4,0,6,14,15,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo e, 4º"
 1998/99,17,Persipura Jayapura,10,3,3,4,15,16,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo e, 5º"
-1998/99,18,Persiba Balikpapan,10,3,3,4,10,13,12,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo e, 6º"
+1998/99,18,Persiba Balikpapan,10,3,3,4,10,13,12,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo e, 6º; rebaixado (RSSSF indo99: ""Relegated: Persiba (Balikpapan)""; Wikipédia en 1998-99 e Arsip)"
 1998/99,19,Persema Malang,8,2,3,3,10,13,9,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo d, 4º"
 1998/99,20,Medan Jaya,10,3,2,5,6,14,11,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo a, 4º"
 1998/99,21,Persikab Bandung,10,3,4,3,9,12,10,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo centro, 4º"
 1998/99,22,Deltras,8,2,2,4,7,13,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo d, 5º"
 1998/99,23,PSBL Bandar Lampung,8,1,4,3,9,10,7,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo b, 4º"
-1998/99,24,Persita Tangerang,8,1,4,3,9,14,7,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo b, 5º"
+1998/99,24,Persita Tangerang,8,1,4,3,9,14,7,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo b, 5º; rebaixado na repescagem (RSSSF indo99: ""Relegated after Playoffs: Persita (Tangerang) and Persikabo (Bogor)""; perdeu para o Persiraja, 4-1 e 0-3)"
 1998/99,25,PSP Padang,10,1,5,4,10,11,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo a, 5º"
 1998/99,26,PSIM Yogyakarta,10,2,2,6,7,11,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo centro, 5º"
-1998/99,27,Persikabo Bogor,10,1,3,6,8,18,6,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo centro, 6º"
+1998/99,27,Persikabo Bogor,10,1,3,6,8,18,6,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo centro, 6º; rebaixado na repescagem (RSSSF indo99: ""Relegated after Playoffs: Persita (Tangerang) and Persikabo (Bogor)""; perdeu para o Gelora Dewata, 1-5 e 4-2 dado)"
 1998/99,28,Persiraja Banda Aceh,10,1,4,5,8,16,4,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo a, 6º"
 1999/00,1,PSM Makassar,29,19,8,2,49,17,65,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
 1999/00,2,Bontang,29,16,4,9,49,29,49,-3,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
@@ -448,7 +448,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003,12,Deltras,38,14,9,15,49,55,51,,,RSSSF (com o campeão da lista em cima),
 2003,13,PSIS Semarang,38,14,8,16,43,45,50,,,RSSSF (com o campeão da lista em cima),
 2003,14,Pelita Jaya,38,15,5,18,48,56,50,,,RSSSF (com o campeão da lista em cima),
-2003,15,Perseden Denpasar,38,14,6,18,46,56,48,,,RSSSF (com o campeão da lista em cima),
+2003,15,Perseden Denpasar,38,14,6,18,46,56,48,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado na repescagem (RSSSF indo03, ""Promotion/Relegation Playoff [in Solo]"": ""4.Perseden (Denpasar) ... Relegated""; Arsip: ""Perseden Denpasar (D1) (D)"")"
 2003,16,Persib Bandung,38,12,9,17,35,48,45,,,RSSSF (com o campeão da lista em cima),
 2003,17,Arema,38,11,11,16,39,59,44,,rebaixado,RSSSF (com o campeão da lista em cima),
 2003,18,Gresik United,38,11,9,18,52,72,42,,rebaixado,RSSSF (com o campeão da lista em cima),
@@ -469,9 +469,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004,13,Persipura Jayapura,34,11,10,13,39,43,43,,,RSSSF (com o campeão da lista em cima),
 2004,14,Persijatim,34,11,9,14,35,43,42,,,RSSSF (com o campeão da lista em cima),
 2004,15,Semen Padang,34,11,8,15,32,48,41,,,RSSSF (com o campeão da lista em cima),
-2004,16,PSPS Pekanbaru,34,10,10,14,35,41,40,,rebaixado,RSSSF (com o campeão da lista em cima),
-2004,17,Pelita Jaya,34,10,9,15,32,36,39,,rebaixado,RSSSF (com o campeão da lista em cima),
-2004,18,Deltras,34,9,4,21,31,58,31,,rebaixado,RSSSF (com o campeão da lista em cima),
+2004,16,PSPS Pekanbaru,34,10,10,14,35,41,40,,,RSSSF (com o campeão da lista em cima),"caiu no campo, mas o rebaixamento foi anulado pela PSSI em 30/01/2005, com a liga ampliada para 28 clubes em 2005 (D-290; RSSSF indo04: ""all three relegated teams will remain at top level following decision (on Jan 30) to extend it to 28 clubs""; Arsip 2004: ""pada 30 Januari 2005, PSSI secara resmi membatalkan kebijakan degradasi"")"
+2004,17,Pelita Jaya,34,10,9,15,32,36,39,,,RSSSF (com o campeão da lista em cima),"caiu no campo, mas o rebaixamento foi anulado pela PSSI em 30/01/2005, com a liga ampliada para 28 clubes em 2005 (D-290; RSSSF indo04: ""all three relegated teams will remain at top level following decision (on Jan 30) to extend it to 28 clubs""; Arsip 2004: ""pada 30 Januari 2005, PSSI secara resmi membatalkan kebijakan degradasi"")"
+2004,18,Deltras,34,9,4,21,31,58,31,,,RSSSF (com o campeão da lista em cima),"caiu no campo, mas o rebaixamento foi anulado pela PSSI em 30/01/2005, com a liga ampliada para 28 clubes em 2005 (D-290; RSSSF indo04: ""all three relegated teams will remain at top level following decision (on Jan 30) to extend it to 28 clubs""; Arsip 2004: ""pada 30 Januari 2005, PSSI secara resmi membatalkan kebijakan degradasi"")"
 2005,1,Persipura Jayapura,29,17,4,8,34,17,55,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
 2005,2,Persija Jakarta,29,17,5,7,47,22,56,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
 2005,3,PSIS Semarang,29,12,12,5,39,22,48,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),3º lugar
@@ -497,9 +497,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005,23,Persijap Jepara,26,7,9,10,25,29,30,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 12º"
 2005,24,PSDS Deli Serdang,26,8,6,12,32,45,30,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 12º"
 2005,25,Deltras,26,7,8,11,33,43,29,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 13º"
-2005,26,Pelita Jaya,26,8,5,13,28,38,29,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 13º"
-2005,27,Gresik United,26,7,5,14,32,41,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 14º"
-2005,28,PSPS Pekanbaru,26,6,7,13,29,42,25,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 14º"
+2005,26,Pelita Jaya,26,8,5,13,28,38,29,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 13º; rebaixado: perdeu a repescagem dos quatro rebaixados pela vaga do Persebaya (RSSSF indo05, ""Playoff Divisi Satu"": ""2.Pelita Jaya ... Relegated""; Wikipédia en 2005; o Deltras ficou)"
+2005,27,Gresik United,26,7,5,14,32,41,26,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 14º; rebaixado: perdeu a repescagem dos quatro rebaixados pela vaga do Persebaya (RSSSF indo05: ""4.Gresik United ... Relegated""; Wikipédia en 2005: Petrokimia Putra)"
+2005,28,PSPS Pekanbaru,26,6,7,13,29,42,25,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 14º; rebaixado: perdeu a repescagem dos quatro rebaixados pela vaga do Persebaya (RSSSF indo05: ""3.PSPS (Pekanbaru) ... Relegated""; Wikipédia en 2005)"
 2006,1,Persik Kediri,29,16,6,7,57,25,54,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),campeão
 2006,2,PSIS Semarang,29,15,5,9,36,30,50,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),vice
 2006,3,Persekabpas Pasuruan,29,14,7,8,45,31,49,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),semifinalista
@@ -537,33 +537,33 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007,7,Persiwa Wamena,37,18,7,12,59,34,61,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo oeste, 4º"
 2007,8,Deltras,37,17,8,12,47,36,59,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, grupo leste, 4º"
 2007,9,PSM Makassar,34,17,6,11,43,33,57,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 5º"
-2007,10,Persiter Ternate,34,17,6,11,33,28,57,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 6º"
+2007,10,Persiter Ternate,34,17,6,11,33,28,57,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 6º; classificado para a Indonesia Super League nova (2008/09), desistiu ou foi excluído antes dela (RSSSF indo07: ""Persiter and Persmin withdrew or were disqualified""; os lugares foram do PSIS e do PKT) e ficou fora: conta como rebaixado (D-290; a Wikipédia en 2007-08 marca ""R"")"
 2007,11,Persiba Balikpapan,34,16,7,11,48,35,55,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 7º"
 2007,12,Persib Bandung,34,15,9,10,45,29,54,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 5º"
 2007,13,Persela Lamongan,34,15,9,10,41,34,54,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 6º"
-2007,14,Persmin Minahasa,34,14,11,9,43,34,53,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 8º"
+2007,14,Persmin Minahasa,34,14,11,9,43,34,53,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 8º; classificado para a Indonesia Super League nova (2008/09), desistiu ou foi excluído antes dela (RSSSF indo07: ""Persiter and Persmin withdrew or were disqualified""; os lugares foram do PSIS e do PKT) e ficou fora: conta como rebaixado (D-290; a Wikipédia en 2007-08 marca ""R"")"
 2007,15,Persitara Jakarta Utara,34,15,8,11,39,33,53,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 7º"
 2007,16,Pelita Jaya,34,15,7,12,43,30,52,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 8º"
 2007,17,Persijap Jepara,34,15,7,12,38,36,52,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 9º"
 2007,18,Persita Tangerang,34,13,11,10,33,36,50,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 9º"
 2007,19,PSIS Semarang,34,13,10,11,44,34,49,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 10º"
-2007,20,Persikabo Bogor,34,12,12,10,46,38,48,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 11º"
-2007,21,PSS Sleman,34,12,10,12,42,43,46,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 12º"
-2007,22,Persibom Bolaang Mongondow,34,13,7,14,41,47,46,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 10º"
-2007,23,Persema Malang,34,12,9,13,35,46,45,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 13º"
-2007,24,PSDS Deli Serdang,34,12,8,14,39,40,44,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 14º"
-2007,25,Persis Solo,34,12,7,15,43,43,43,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 11º"
-2007,26,Persma Manado,34,10,11,13,32,50,41,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 12º"
+2007,20,Persikabo Bogor,34,12,12,10,46,38,48,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 11º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
+2007,21,PSS Sleman,34,12,10,12,42,43,46,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 12º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
+2007,22,Persibom Bolaang Mongondow,34,13,7,14,41,47,46,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 10º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
+2007,23,Persema Malang,34,12,9,13,35,46,45,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 13º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
+2007,24,PSDS Deli Serdang,34,12,8,14,39,40,44,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 14º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
+2007,25,Persis Solo,34,12,7,15,43,43,43,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 11º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
+2007,26,Persma Manado,34,10,11,13,32,50,41,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 12º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
 2007,27,Bontang,34,10,9,15,33,42,39,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 13º"
-2007,28,Persebaya Surabaya,34,11,6,17,36,50,39,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 14º"
-2007,29,PSIM Yogyakarta,34,8,8,18,30,45,32,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 15º"
-2007,30,Persekabpas Pasuruan,34,8,8,18,34,52,32,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 16º"
-2007,31,Perseman Manokwari,34,8,8,18,28,55,32,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 17º"
-2007,32,Persikota Tangerang,34,6,12,16,26,41,30,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 15º"
-2007,33,Persegi,34,6,11,17,24,46,29,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 18º"
-2007,34,Semen Padang,34,7,6,21,21,44,27,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 16º"
-2007,35,Persiraja Banda Aceh,34,6,8,20,18,59,26,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 17º"
-2007,36,PSSB Bireuen,34,6,6,22,26,60,24,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 18º"
+2007,28,Persebaya Surabaya,34,11,6,17,36,50,39,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 14º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
+2007,29,PSIM Yogyakarta,34,8,8,18,30,45,32,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 15º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
+2007,30,Persekabpas Pasuruan,34,8,8,18,34,52,32,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 16º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
+2007,31,Perseman Manokwari,34,8,8,18,28,55,32,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 17º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
+2007,32,Persikota Tangerang,34,6,12,16,26,41,30,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 15º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
+2007,33,Persegi,34,6,11,17,24,46,29,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo leste, 18º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
+2007,34,Semen Padang,34,7,6,21,21,44,27,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 16º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
+2007,35,Persiraja Banda Aceh,34,6,8,20,18,59,26,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 17º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
+2007,36,PSSB Bireuen,34,6,6,22,26,60,24,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, grupo oeste, 18º; ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como rebaixado (D-290; Wikipédia en 2007-08: ""relegated = 18 teams""; RSSSF indo07: ""clubs 10-18 remain in Divisi Utama (2nd level 2008)"")"
 2008/09,1,Persipura Jayapura,34,25,5,4,81,25,80,,campeao,RSSSF (com o campeão da lista em cima),
 2008/09,2,Persiwa Wamena,34,21,3,10,57,32,66,,,RSSSF (com o campeão da lista em cima),
 2008/09,3,Persib Bandung,34,20,6,8,63,40,66,,,RSSSF (com o campeão da lista em cima),
@@ -578,7 +578,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008/09,12,Persiba Balikpapan,34,13,7,14,40,42,46,,,RSSSF (com o campeão da lista em cima),
 2008/09,13,Bontang,34,9,10,15,43,54,37,,,RSSSF (com o campeão da lista em cima),
 2008/09,14,Persitara Jakarta Utara,34,9,9,16,41,50,36,,,RSSSF (com o campeão da lista em cima),
-2008/09,15,PSMS Medan,34,6,13,15,41,54,31,,,RSSSF (com o campeão da lista em cima),
+2008/09,15,PSMS Medan,34,6,13,15,41,54,31,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado na repescagem (RSSSF indo08: ""Persebaya 1-1 PSMS [6-5 pen] ... NB: Persebaya promoted, PSMS relegated""; Wikipédia id 2008-09: R)"
 2008/09,16,Deltras,34,7,8,19,30,55,29,,rebaixado,RSSSF (com o campeão da lista em cima),
 2008/09,17,Persita Tangerang,34,6,7,21,26,65,25,,rebaixado,RSSSF (com o campeão da lista em cima),
 2008/09,18,PSIS Semarang,34,4,9,21,17,62,21,,rebaixado,RSSSF (com o campeão da lista em cima),
@@ -614,7 +614,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2010/11,12,Pelita Jaya,28,8,5,15,31,36,29,,,RSSSF (com o campeão da lista em cima),
 2010/11,13,Deltras,28,9,2,17,34,52,29,,,RSSSF (com o campeão da lista em cima),
 2010/11,14,Persijap Jepara,28,7,7,14,28,50,28,,,RSSSF (com o campeão da lista em cima),
-2010/11,15,Bontang,28,3,6,19,33,79,15,,,RSSSF (com o campeão da lista em cima),
+2010/11,15,Bontang,28,3,6,19,33,79,15,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado na repescagem (RSSSF indo2011: ""Bontang 2-3 Persidafon ... NB: Persidafon promoted, Bontang relegated""; Wikipédia id 2010-11: R)"
 2011/12,1,Sriwijaya,34,25,4,5,71,31,79,,campeao,RSSSF (com o campeão da lista em cima),
 2011/12,2,Persipura Jayapura,34,20,8,6,65,35,68,,,RSSSF (com o campeão da lista em cima),
 2011/12,3,Persiwa Wamena,34,19,4,11,59,41,61,,,RSSSF (com o campeão da lista em cima),
