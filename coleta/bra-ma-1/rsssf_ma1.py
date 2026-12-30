@@ -343,6 +343,9 @@ _POR_PAGINA: list[tuple[str, list]] = [
                     (r"(?m)^[ \t]*Group[ \t]*\n(?:[ \t]*\n)*[ \t]*([A-H])[ \t]*$", r"Group \1", "grupo quebrado (\"Group\" / \"A\")"),
                     (r"\b(Moto|Sampaio|Boa|Duque|Vitória)[ \t]*\n(?:[ \t]*\n)*[ \t]*(Club|Corrêa|Vontade|de Caxias|do Mar)\b", r"\1 \2",
                      "nome de clube partido em duas linhas (\"Moto\" / \"Club\", \"Sampaio\" / \"Corrêa\")")]),
+    # 1996: a nota do Caxiense x Expressinho continua à direita do título "Round 2" ("Round 2   road to Caxias]"): o título
+    # entrava na nota (RC5-432)
+    ("ma1996.htm", [(r"(?m)^Round 2[ \t]{3,}(road to Caxias\])[ \t]*$", r"\1\nRound 2", "nota à direita do título da rodada")]),
 ]
 for _arq, _lista in _POR_PAGINA:
     rsssf.CORRECOES.setdefault(_arq, []).extend(_lista)

@@ -151,7 +151,9 @@ FASE_ANO: dict[str, dict[str, str]] = {
              # o desempate do 6º lugar (vaga no 3º turno), logo abaixo da tabela geral
              "Tie-breaking": "Segunda fase - Desempate"},
     "1955": {"Tiebreaking playoff": "Primeira fase - Desempate", "THIRD STAGE - all matches in Belo Horizonte": "Terceira fase"},
-    "1956": {"Tie-breaking matches": "Primeira fase - Desempate"},
+    # 1956: os dois "stages" são os dois turnos dos mesmos 10 clubes (o 2º turno não é fase final: o Democrata-SL, 9 V,
+    # ficava à frente do Siderúrgica, 11 V, pelos pontos do 2º turno; RC5-492)
+    "1956": {"FIRST STAGE": "1º Turno", "SECOND STAGE": "2º Turno", "Tie-breaking matches": "Primeira fase - Desempate"},
     "1957": {"Tiebreak playoff": "Segunda fase - Desempate"},
     "1958": {"Qualification Stage Tiebreak": "Fase classificatória - Desempate", "Second stage tiebreak": "Segunda fase - Desempate"},
     "1959": {"\"Sertão\" Zone Tiebreaking Playoff": "Fase classificatória - Desempate",

@@ -4342,3 +4342,29 @@ Nenhum campeão ou vice muda nesta parte.
 **partida_id que mudam de jogo (contra 627db01fc):** RN 2018 (8: a data do jogo de 09/02). Teste de carga: OK nas 27.
 
 **Agente 1:** as ligas mudam pela tabela final da página (127 edições); esperam a reconferência desta parte.
+
+## Parecer da revisão de 30/12 (Brasil): parte 3, os baixos — 30/12/2026
+
+Nenhum campeão ou vice muda nesta parte.
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-478 | feito | PE 2020: as quartas e o Quadrangular de Descenso viraram "Quartas de final" e "Torneio de rebaixamento" (estavam juntos na "Segunda fase"); e, quando todos de um nível jogaram o mesmo torneio de rebaixamento, ele é a última fase de liga comum (D-268): Retrô e Central à frente, Sport 7º, Vitória das Tabocas 8º, Petrolina 9º e Decisão 10º rebaixados. RS 1996 e PR 1965: os rebaixados citados abaixo dos que se salvaram. AL 1996: segue a classificação geral da página (Zumbi 6º com 27 na página; D-74) |
+| RC5-481 | feito | a lista dos partida_id contra o site abaixo conta mandante, visitante ou data (como a revisão): RN 2006 44, PB 1974 79, PB 1996 118, PE 2000 1 (o 2000-0070), SE 1999 6 |
+| RC5-485 (SE 2017) | feito | "Second Phase - Hexagonal" = Segunda fase e "Quadrangular do Rebaixamento" = Torneio de rebaixamento: Frei Paulistano 6º; Dorense, Lagarto, Estanciano e Botafogo como o quadrangular |
+| RC5-486 | feito | leitor comum: o colchete "[missing dates and results]" / "[other dates and results unknown]" é nota da página, não autores (AP 1975-0033, AC 1957-0029) |
+| RC5-491 (ES 1977) | feito | no caso da D-247 o desempate depois dos pontos por jogo é pelo saldo e pelos gols pró por jogo da fase: Santo Antônio 7º e Vitória 8º; III de Maio 11º e Caxias 12º. **Pergunta ao Guilherme:** o "Grupo dos perdedores" do ES 1977 é a mesma fase que o dos vencedores (hoje sim) ou um nível abaixo? |
+| RC5-492 (MG 1956) | feito | os dois "stages" são os turnos (1º e 2º Turno): Siderúrgica 3º, Democrata-SL 4º; título dividido como antes |
+| RC5-432 (MA 1996-0004) | feito | a nota continuava à direita do título "Round 2": correção da página |
+| RC5-429 | sem prova (D-266) | os 20 autores com a letra perdida de duas leituras (GO 2001 16, RJ 2003 3, BA 1): ficam como a página; tentei o ogol e o Futebol Nacional dos mesmos jogos, que não trazem os autores dessas edições; reabre com fonte nova |
+
+Também desta parte: RJ 2018, Bonsucesso rebaixado (a página: "os 2 últimos do Grupo X são rebaixados"; na ordem do Grupo X os
+últimos são Bonsucesso e América, e o América joga 2019).
+
+**partida_id que mudam de jogo contra o site (6121ddd97; SP e TO fa589a5a9; RN e RO dfd9b513), todas as partes desde então:**
+al-1: 1927 2, 2004 2, 2008 2; am-1: 2020 13; ap-1: 1975 6, 2007 1, 2008 1, 2011 2;  novos 1; ba-1: 1953 23, 1960 38, 1997 4, 1999 4;  novos 3; es-1: 2005 3, 2009 23, 2013 12; ma-1: 2008 26;  sumidos 1; mg-1: 1933 1; mt-1: 1942 13;  novos 7; pb-1: 1974 79, 1996 118, 2016 18;  novos 2; pe-1: 2000 1, 2020 8; pr-1: 1926 22, 1935 8, 1963 133, 1980 33, 1996 33;  novos 10; rj-1: 1997 103, 1998 65;  sumidos 1; rn-1: 1943 15, 1970 13, 1972 8, 1988 20, 1990 18, 1993 62, 1994 72, 1997 6, 1999 39, 2003 25, 2006 44, 2008 77, 2011 47, 2012 51, 2018 8;  novos 2;  sumidos 3; ro-1: 2003 10; rs-1: 1979 9, 1995 24; sc-1: 2022 2; se-1: 1999 6, 2017 40;  sumidos 1; serie-c: 1995 10. Total: 1.403 ids (mudança de mandante, visitante ou data; as trocas de nome da D-187 e do BRAMG1-009 não contam).
+
+Teste de carga: OK nas 27.
+
+**Agente 1:** recarregar as ligas depois da reconferência (am, ba, ma, mg, pa, rn, rs, sc e se esperavam a parte 1; todas
+mudam nas partes 2 e 3).

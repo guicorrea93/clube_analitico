@@ -628,7 +628,7 @@ placar. Clube que já está no `futebol.db` ou nos outros pacotes usa o mesmo no
 ### 1956
 
 - título dividido entre Atlético e Cruzeiro: o pacote tem o Atlético em campeao, o Cruzeiro em co_campeao e o vice vazio (D-07, como o Carioca 1907 e o Paulista 1973)
-- tabela publicada x jogos — Segunda fase / -: Siderúrgica tabela [9, 5, 1, 3, 19, 9] jogos [9, 5, 1, 3, 19, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — 2º Turno / -: Siderúrgica tabela [9, 5, 1, 3, 19, 9] jogos [9, 5, 1, 3, 19, 10] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - mando invertido no ogol — RSSSF Atlético-MG 1-0 América-MG, ogol América-MG 0-1 Atlético-MG (1956-08-22); fica a RSSSF
 - mando invertido no ogol — RSSSF Metalusina 1-6 Atlético-MG, ogol Atlético-MG 6-1 Metalusina (1956-11-11); fica a RSSSF
 - mando da RSSSF trocado pelo do ogol (a página escreve as partidas de Atlético-MG x Cruzeiro na Finals sempre na mesma ordem) — ogol Cruzeiro 0-1 Atlético-MG (1957-06-02)

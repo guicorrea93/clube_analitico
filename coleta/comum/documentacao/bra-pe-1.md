@@ -188,7 +188,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2016: 2 grupos + pontos corridos + mata-mata
 - 2017 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Final (64); 1º Turno (53); 2º Turno (52); Primeira fase (36); Segunda fase (29); Fase única (22); 1º Turno - Segunda fase (19); 3º Turno (18); Desempate (17); 2º Turno - Segunda fase (17); Semifinal (15); 1º Turno - Final (13); 2º Turno - Final (11); Terceira fase (10); 3º Turno - Final (8); Fase final (7); Quarta fase (7); 3º Turno - Segunda fase (7); Fase preliminar (5); 1º Turno - Desempate (5); 2º Turno - Segunda fase - Desempate (4); Torneio de rebaixamento (4); Quartas de final (4); 2º Turno - Desempate (3); Repescagem (3); Primeira fase - Final (2); 1º Turno - Segunda fase - Desempate (2); 1º Turno - Segunda fase - Final (2); 4º Turno (1); 5º Turno (1); Quinta fase (1); Sexta fase (1); 3º Turno - Terceira fase (1); 3º Turno - Desempate (1); 3º Turno - Fase final (1); 1º Turno - Semifinal (1); 1º Turno - Segunda fase - Semifinal (1); 2º Turno - Segunda fase - Final (1); Segunda fase - Desempate (1); Terceira fase - Desempate (1).
+**Fases que aparecem** (número de temporadas): Final (64); 1º Turno (53); 2º Turno (52); Primeira fase (36); Segunda fase (28); Fase única (22); 1º Turno - Segunda fase (19); 3º Turno (18); Desempate (17); 2º Turno - Segunda fase (17); Semifinal (15); 1º Turno - Final (13); 2º Turno - Final (11); Terceira fase (10); 3º Turno - Final (8); Fase final (7); Quarta fase (7); 3º Turno - Segunda fase (7); Fase preliminar (5); 1º Turno - Desempate (5); Torneio de rebaixamento (5); Quartas de final (5); 2º Turno - Segunda fase - Desempate (4); 2º Turno - Desempate (3); Repescagem (3); Primeira fase - Final (2); 1º Turno - Segunda fase - Desempate (2); 1º Turno - Segunda fase - Final (2); 4º Turno (1); 5º Turno (1); Quinta fase (1); Sexta fase (1); 3º Turno - Terceira fase (1); 3º Turno - Desempate (1); 3º Turno - Fase final (1); 1º Turno - Semifinal (1); 1º Turno - Segunda fase - Semifinal (1); 2º Turno - Segunda fase - Final (1); Segunda fase - Desempate (1); Terceira fase - Desempate (1).
 
 **Observações das edições:**
 
@@ -215,7 +215,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Acessos:** nenhum marcado no pacote.
 
-**Rebaixamentos:** 34 no total; quem mais teve: Petrolina (4), Central (3), Cabense (2), Belo Jardim (2), Vera Cruz-PE (2), Vitória das Tabocas (2), América-PE (2), Porto-PE (2).
+**Rebaixamentos:** 35 no total; quem mais teve: Petrolina (4), Central (3), Cabense (2), Belo Jardim (2), Vera Cruz-PE (2), Vitória das Tabocas (2), América-PE (2), Porto-PE (2).
 
 **Punições em pontos:**
 
@@ -235,6 +235,10 @@ Registradas nos módulos de `coleta/bra-pe-1/`; cada uma também aparece no rela
 - **1991:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol só tem a final
 - **1992:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol não tem os jogos
 - **1993:** jogos do Futebol Nacional (D-60): a RSSSF Brasil não tem a página e o ogol não tem os jogos
+
+### Fases da página renomeadas (por temporada) (`rsssf_pe1.FASE_ANO`)
+
+- **2020:** Second Phase → Quartas de final; Second Phase - Quadrangular de Descenso → Torneio de rebaixamento
 
 ### Clube do ogol casado à mão com o nome do banco (`clubes_pe1.MANUAL_DB`)
 

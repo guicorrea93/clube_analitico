@@ -1532,7 +1532,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Confiança 3-1 Amadense: RSSSF 2017-03-02, ogol 2017-04-14; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Sergipe 2-0 Frei Paulistano: RSSSF 2017-03-05, ogol 2017-04-06; fica a da RSSSF
 - data diferente entre RSSSF e ogol (mais de 3 dias), sem 3ª fonte que confirme a do ogol — Itabaiana 1-2 Confiança: RSSSF 2017-04-19, ogol 2017-05-06; fica a da RSSSF
-- jogo só no ogol, incluído em Second Phase - Hexagonal: Itabaiana 1-0 Boca Júnior-SE (2017-03-08)
+- jogo só no ogol, incluído em Segunda fase: Itabaiana 1-0 Boca Júnior-SE (2017-03-08)
 - só na RSSSF (não achado no ogol): Itabaiana 1-0 Boca Júnior-SE (2017-02-18)
 - datas_corrigidas.csv: Estanciano x Lagarto achado pelo confronto e o placar (data no pacote 2017-02-22, na linha 2017-03-11) -> 2017-02-22
 - datas_corrigidas.csv: Frei Paulistano x Confiança achado pelo confronto e o placar (data no pacote 2017-02-23, na linha 2017-03-11) -> 2017-02-23

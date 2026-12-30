@@ -155,7 +155,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2020: pontos corridos
 - 2021 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Final (33); Primeira fase (33); 1º Turno (26); 2º Turno (26); Segunda fase (19); Fase final (17); Fase regional (16); 2º Turno - Segunda fase (12); Semifinal (12); 2º Turno - Final (11); 1º Turno - Segunda fase (10); 1º Turno - Final (8); 3º Turno (7); 2º Turno - Fase final (7); Fase única (5); 4º Turno (4); Terceira fase (4); 2º Turno - Desempate (4); 1º Turno - Fase final (4); Quartas de final (4); 1º Turno - Desempate (3); 1º Turno - Semifinal (2); 3º Turno - Segunda fase (2); 4º Turno - Semifinal (2); 4º Turno - Final (2); 3º Turno - Desempate (2); Disputa do 3º lugar (2); Torneio de rebaixamento (2); 4º Turno - Segunda fase (1); 4º Turno - Desempate (1); 2º Turno - Semifinal (1); 3º Turno - Final (1); Desempate do vice (1).
+**Fases que aparecem** (número de temporadas): Final (33); Primeira fase (33); 1º Turno (26); 2º Turno (26); Segunda fase (19); Fase final (17); Fase regional (16); 2º Turno - Segunda fase (12); Semifinal (12); 2º Turno - Final (11); 1º Turno - Segunda fase (10); 1º Turno - Final (8); 3º Turno (7); 2º Turno - Fase final (7); Fase única (5); 4º Turno (4); Terceira fase (4); 2º Turno - Desempate (4); 1º Turno - Fase final (4); Quartas de final (4); 1º Turno - Desempate (3); Torneio de rebaixamento (3); 1º Turno - Semifinal (2); 3º Turno - Segunda fase (2); 4º Turno - Semifinal (2); 4º Turno - Final (2); 3º Turno - Desempate (2); Disputa do 3º lugar (2); 4º Turno - Segunda fase (1); 4º Turno - Desempate (1); 2º Turno - Semifinal (1); 3º Turno - Final (1); Desempate do vice (1).
 
 **Observações das edições:**
 
@@ -296,6 +296,7 @@ Registradas nos módulos de `coleta/bra-se-1/`; cada uma também aparece no rela
 
 ### Fases da página renomeadas (por temporada) (`rsssf_se1.FASE_ANO`)
 
+- **2017:** Second Phase - Hexagonal → Segunda fase; Second Phase - Quadrangular do Rebaixamento → Torneio de rebaixamento
 - **1980:** - Itabaiana: +1bp (won second stage) → Fase final
 - **1984:** First Round → 1º Turno; First Round Playoff → 1º Turno - Final; Second Round → 2º Turno; Second Round Playoff → 2º Turno - Final; Third Round → 3º Turno; Fourth Round → 4º Turno; Second Place Playoff → Desempate do vice; Final Phase → Fase final
 - **2022:** Second Stage - Semifinals → Semifinal; Third Stage - Final → Final

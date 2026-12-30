@@ -1210,10 +1210,14 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
     # isento de uma fase não perde por não tê-la jogado: RS 2000, o Internacional, 30 pontos no octogonal, à frente do 15 de
     # Novembro, 18; RC5-487); os turnos do mesmo alcance somam; sem fase de liga comum, a campanha (D-02 A); D-247 à parte
     fases_clube: dict[str, set] = defaultdict(set)
+    fora_clube: dict[str, set] = defaultdict(set)   # o torneio de rebaixamento de cada clube
     for p in partidas:
         if p.fase in fases_liga and ordem_fase.get(p.fase, 0) > 0:   # sem o torneio de rebaixamento (fora do alcance)
             fases_clube[p.mandante].add(p.fase)
             fases_clube[p.visitante].add(p.fase)
+        elif p.fase in fases_liga:
+            fora_clube[p.mandante].add(p.fase)
+            fora_clube[p.visitante].add(p.fase)
     nivel: dict = defaultdict(list)
     for c in camp:
         nivel[alcance[c]].append(c)
@@ -1225,6 +1229,11 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         # sobe por ter jogado menos, D-263: RO 1975, o Ferroviário)
         todas = set().union(*(fases_clube[c] for c in cs))
         fases_comuns[a] = {f for f in todas if ordem_fase.get(f, 0) == topo_f} if topo_f is not None else set()
+        # ... e, quando todos do nível jogaram o mesmo torneio de rebaixamento (fora do alcance, jogado depois), ele é a
+        # última fase de liga comum: o rebaixado não fica à frente de quem se salvou (PE 2020, RC5-478)
+        rebaix = set.intersection(*(fora_clube[c] for c in cs))
+        if rebaix and len(cs) > 1:
+            fases_comuns[a] = rebaix
     camp_fases: dict = {}
     def pts_fases(c, fs):
         k = frozenset(fs)
@@ -1244,10 +1253,15 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
             fs = fases_comuns[alcance[c]]
             return pts_fases(c, fs) if fs else pts(c)
         return pts_ultima(c) if alcance[c] == max_alcance else 0
+    def desempate_d247(c):   # D-247 A: depois dos pontos por jogo, saldo e gols pró por jogo da fase (ES 1977; RC5-491)
+        if not por_jogo(alcance[c]):
+            return ()
+        xu = campanha(na_ultima[c]).get(c) or [0] * 6
+        return (-(xu[4] - xu[5]) / xu[0], -xu[4] / xu[0]) if xu[0] else (0, 0)
     def chave(c):
         x = camp[c]
-        return (c != campeao, c not in co, c != vice, -alcance[c], -ult(c), -pts_nivel(c), -pts(c), -x[1],
-                -(x[4] - x[5]), -x[4], nome(c))
+        return (c != campeao, c not in co, c != vice, -alcance[c], -ult(c), *desempate_d247(c), -pts_nivel(c), -pts(c),
+                -x[1], -(x[4] - x[5]), -x[4], nome(c))
     ordem = sorted(camp, key=chave)
     # o vice calculado (o 2º da tabela) fica pela ordem sem os pontos por jogo (D-262: o vice vem das fontes)
     def chave_vice(c):

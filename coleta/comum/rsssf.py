@@ -761,6 +761,11 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
                 bruta, ficha = " " + mn["resto"], False
                 s = bruta.strip()
             bruta = re.sub(r"(?<=\s)(\d{1,2}) x (\d{1,2})(?=\s)", r"\1-\2", bruta)
+        # nota da página sobre a edição, não autores ("[missing dates and results]", AP 1975; "[other dates and results
+        # unknown] [demais datas e resultados desconhecidos]", AC 1957; RC5-486)
+        if s.startswith("[") and re.search(r"(?i)dates and results|datas e resultados", s):
+            ultimo = None
+            continue
         if s.startswith("[") and ultimo is not None:   # autores dos gols (podem ocupar mais de uma linha)
             ultimo.gols = (ultimo.gols + " " + s).strip()
             continue

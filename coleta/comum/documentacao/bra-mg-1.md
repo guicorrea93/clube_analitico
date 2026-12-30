@@ -185,7 +185,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2015: pontos corridos
 - 2016 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Primeira fase (61); Final (48); Fase única (47); Segunda fase (29); Semifinal (26); Fase final (18); Fase classificatória (7); Primeira fase - Desempate (6); Torneio de rebaixamento (6); Quartas de final (6); Fase classificatória - Desempate (5); 1º Turno (5); Segunda fase - Desempate (4); 1º Turno - Final (4); 2º Turno (4); 1º Turno - Semifinal (3); 2º Turno - Final (3); Terceira fase (2); Primeira fase - Final (1); 2º Turno - Semifinal (1); Disputa do 3º lugar (1).
+**Fases que aparecem** (número de temporadas): Primeira fase (60); Final (48); Fase única (47); Segunda fase (28); Semifinal (26); Fase final (18); Fase classificatória (7); Primeira fase - Desempate (6); Torneio de rebaixamento (6); 1º Turno (6); Quartas de final (6); 2º Turno (5); Fase classificatória - Desempate (5); Segunda fase - Desempate (4); 1º Turno - Final (4); 1º Turno - Semifinal (3); 2º Turno - Final (3); Terceira fase (2); Primeira fase - Final (1); 2º Turno - Semifinal (1); Disputa do 3º lugar (1).
 
 **Observações das edições:**
 
@@ -287,7 +287,7 @@ Registradas nos módulos de `coleta/bra-mg-1/`; cada uma também aparece no rela
 - **1952:** Tie-breaking for First Stage → Primeira fase - Desempate
 - **1954:** Tiebreak playoff → Primeira fase - Desempate; THIRD STAGE → Terceira fase; Tie-breaking → Segunda fase - Desempate
 - **1955:** Tiebreaking playoff → Primeira fase - Desempate; THIRD STAGE - all matches in Belo Horizonte → Terceira fase
-- **1956:** Tie-breaking matches → Primeira fase - Desempate
+- **1956:** FIRST STAGE → 1º Turno; SECOND STAGE → 2º Turno; Tie-breaking matches → Primeira fase - Desempate
 - **1957:** Tiebreak playoff → Segunda fase - Desempate
 - **1958:** Qualification Stage Tiebreak → Fase classificatória - Desempate; Second stage tiebreak → Segunda fase - Desempate
 - **1959:** "Sertão" Zone Tiebreaking Playoff → Fase classificatória - Desempate; Metallurgic Zone Tiebreaking Playoff → Fase classificatória - Desempate

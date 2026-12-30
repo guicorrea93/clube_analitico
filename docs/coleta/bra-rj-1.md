@@ -2900,9 +2900,8 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 - 54 fases corrigidas (fases_corrigidas.csv, Futebol Nacional (fase do jogo; BRARJ1-004))
 - final sem vencedor nos placares (decidida por campanha ou fora de campo): campeão pela lista oficial, Botafogo
 - "Bottom 2 are relegated" na página, mas América-RJ joga a edição seguinte: não marcado
-- "Bottom 2 are relegated" na página, mas Resende joga a edição seguinte: não marcado
 - "Os 2 últimos são rebaixad" na página, mas América-RJ joga a edição seguinte: não marcado
-- "Os 2 últimos são rebaixad" na página, mas Resende joga a edição seguinte: não marcado
+- rebaixados pela regra escrita na página (os últimos da classificação final): Bonsucesso
 
 ### 2019
 

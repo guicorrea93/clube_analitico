@@ -567,7 +567,11 @@ rsssf.FASE = re.compile(rsssf.FASE.pattern[:-1] + r"|tournament|^league$|tie-?br
 # nome da fase em português, por temporada, quando o nome da página não basta: temporada -> nome na página (sem ":" no
 # fim) -> fase. O importador usa o nome como está.
 # "fase|grupo": a fase e o grupo
-FASE_ANO: dict[str, dict[str, str]] = {}
+FASE_ANO: dict[str, dict[str, str]] = {
+    # 2020: as quartas ("Second Phase") e o "Second Phase - Quadrangular de Descenso" ficavam juntos na "Segunda fase": os
+    # dois das quartas (Retrô e Central) iam para o fim e o rebaixado Petrolina ficava à frente do Vitória (RC5-478)
+    "2020": {"Second Phase": "Quartas de final", "Second Phase - Quadrangular de Descenso": "Torneio de rebaixamento"},
+}
 
 # grafias erradas da página (as páginas dos anos 1960-1990 vêm de texto escaneado): nome na página -> nome certo
 GRAFIAS: dict[str, str] = {
