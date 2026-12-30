@@ -2855,3 +2855,31 @@ Problemas de formato e casos a decidir (a revisão das dúvidas decide; os já r
 - UGA: a SDCA Cup de 2005, da associação dos clubes da Super Division, ficou fora. Falta saber se foi uma copa da liga. Fonte: rsssf.org/tableso/oeg05.html
 - UGA: a Uganda Super Cup não tem edição conhecida depois de 2019 e foi marcada como extinta. A forma de classificação da FUFA Super 8 está por confirmar. Fonte: rsssf.org/tableso/oegcuphist.html
 - UGA: as Masaza Cups de Buganda e de Busoga (seleções de condados de um reino), a Bika by'Abaganda (clãs) e a Kyabazinga Cup ficaram fora por serem de uma subdivisão ou de reino, não seleções regionais do país. Fonte: rsssf.org/tableso/oegcuphist.html
+
+### Revisão das dúvidas do bloco 2 da CAF (29/12/2026)
+
+Por frente, um revisor decidiu e um aplicador pôs as decisões no bruto (um workflow só). As decisões, uma por linha e com
+fonte, estão em `caf-bloco2-decisoes.md`, nesta pasta. O inventário foi de 4.328 para 4.330 competições, com 357 partes;
+o bloco 2 da CAF ficou com 277 competições, sem partes, e a CAF inteira com 527 competições e 5 partes.
+- **Saíram:** a Kenyan Nationwide League (a mesma FKF Division One, que passa a começar em 1984); a FUFA Super 8 de
+  Uganda (pré-temporada); a Ghana Independence Cup de 1958 (comemorativa); a copa regional das Savanes do Togo (2019,
+  edição única; a subdivisão TOG S saiu junto); a Libyan League Cup segue fora (só na Wikipédia, sem fonte).
+- **Entraram:** o Championnat de Brazzaville (1931-1960) e o de Pointe-Noire (1940-1960), locais da era colonial,
+  separados das Divisions 1 Départementales de hoje, que passam a começar em 1961 (o critério de Luanda e Kinshasa: uma
+  linha só quando uma fonte dá uma lista única); a Coupe Vadier (Guiné, 1932-1945) e a Coupe du Gouvernement du Niger
+  (1948); as District Division One e Two Leagues de Uganda (4º e 5º níveis).
+- **Mantidas:** a Bechuanaland Union African Soccer League (1949-1977) ao lado do campeonato oficial de Botsuana, sem
+  parte (o pacote bot-1 a deixa de fora); a Zambian Division Two e a Division One separadas pela reforma de 1981; o
+  Tournoi Inter-Poules dos Camarões como linha própria; as ligas regionais do Togo com divisão 1, mas só de 1960 a 2013
+  (desde 2014 elas são a própria 3ª divisão); os nomes de patrocinador que são os únicos conhecidos (Coca-Cola Cup, ABSA
+  Cup, Castle Premier Challenge, Royals Cup, Aspro Cup).
+- **Renomeadas:** o Championnat du Togo colonial virou Championnat du Togo (1934-1960); a Coupe du Haut Conseil des
+  Collectivités Territoriales do Senegal, Coupe de la Ligue Amateur (voltou em 2026); a Nile Special League Serie B,
+  Serie B (1998).
+- **Escopo e datas:** o Championnat de Dakar e o de Saint-Louis passaram a local, como a Lagos League; a Troisième
+  Division de Nouakchott passou a estadual e extinta (só 2010); o Championnat de Douala usa a uf LT (a DLA saiu); as
+  Region Leagues de Uganda começam em 2009 (antes eram fase da Second Division); a Libyan First Division começa em 1991
+  (a 1ª edição conhecida); a Zambian Division Three desde 1980, com divisão 3.
+- **Bruto de outra etapa:** a Inter-Rhodesia Castle Cup (`caf.csv`) passou a ir de 1961 a 1965, sem 1964 (RSSSF).
+- **Ficou ABERTA (1):** as ligas distritais da Zâmbia, 4º nível desde 2019: sem fonte aberta, ficam sem linha (a linha
+  proposta está na decisão 6 da frente).

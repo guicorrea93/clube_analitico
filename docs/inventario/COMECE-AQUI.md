@@ -306,7 +306,8 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 6 (CAF), bloco 2: feito em 29/12/2026.** Falta a revisão das dúvidas.
+**Etapa 6 (CAF), bloco 2: feito em 29/12/2026.** No GitHub: 4bca46ef9. A revisão das dúvidas está descrita no fim deste
+bloco.
 - Frentes (workflow `docs/inventario/workflow-caf-bloco2.js`, 6 buscas e 1 conferência), as posições 13 a 27 do ranking:
   Líbia e Mauritânia; Congo e Camarões; Zâmbia, Botsuana, Moçambique e Essuatíni; Gana e Togo; Senegal, Guiné e Níger;
   Quênia e Uganda.
@@ -319,8 +320,17 @@ contas e acusa erro de JavaScript e rolagem lateral.
 - Decisões da junção, a conferência e as 100 dúvidas (82 das frentes, 10 da conferência e 8 de formato) em `duvidas.md`,
   "Etapa 6, CAF, bloco 2".
 
-**Próximo passo:** a revisão das dúvidas do bloco 2 da CAF (um revisor e um aplicador por frente); depois, o bloco 3 (28 a
-54, Burkina Faso a Seicheles; recado: o Burundi não repete o Championnat de l'Est, que está em `ang-cod.csv`).
+- **Revisão das dúvidas (29/12, revisor e aplicador por frente):** decisões em `caf-bloco2-decisoes.md`, resumo em
+  `duvidas.md`, "Revisão das dúvidas do bloco 2 da CAF". Total: 4.330 competições e 357 partes; o bloco 2 ficou com 277
+  competições, e a CAF inteira com 527 e 5. Saíram uma repetida no Quênia, uma pré-temporada em Uganda e duas copas
+  comemorativas ou de edição única; as ligas coloniais de Brazzaville e Pointe-Noire ganharam linha própria; as ligas de
+  cidade coloniais do Senegal passaram a local. Ficou 1 ABERTA (as ligas distritais da Zâmbia).
+
+**Próximo passo:** o bloco 3 da CAF, as posições 28 a 54 (Burkina Faso, Cabo Verde, Benin, Gabão, Comores, Gâmbia, Guiné
+Equatorial, Madagascar, Guiné-Bissau, Ruanda, Zimbábue, Namíbia, Malawi, Serra Leoa, Burundi, Libéria, Etiópia, Lesoto,
+República Centro-Africana, Sudão do Sul, Maurício, Chade, Eritreia, São Tomé e Príncipe, Djibuti, Somália e Seicheles).
+Recados: o Burundi não repete o Championnat de l'Est (`ang-cod.csv`); as Castle Cups e os campeonatos coloniais do
+Zimbábue e do Malawi entram no país de hoje (as da Federação de 1961 estão em `caf.csv`).
 
 **Etapa 6 (CAF), bloco 1: feito em 29/12/2026.** No GitHub: 2055ab298 (a revisão: d21ddb940). A revisão das dúvidas está descrita no fim deste
 bloco.

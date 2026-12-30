@@ -825,7 +825,6 @@ CMR;NW;Noroeste;região
 CMR;OU;Oeste;região
 CMR;SU;Sul;região
 CMR;SW;Sudoeste;região
-CMR;DLA;Douala;cidade
 ZAM;01;Província Ocidental;província
 ZAM;02;Província Central;província
 ZAM;03;Província Oriental;província
@@ -885,7 +884,6 @@ GHA;UE;Alto Oriental;região
 GHA;UW;Alto Ocidental;região
 GHA;TV;Volta;região
 GHA;WP;Ocidental;região
-TOG;S;Savanas;região
 SEN;DK;Dakar;região
 SEN;DB;Diourbel;região
 SEN;FK;Fatick;região
