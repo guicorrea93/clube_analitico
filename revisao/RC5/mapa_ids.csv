@@ -503,3 +503,20 @@ RC5-501,SA17-N05,per-1,baixa,coleta-sulamerica
 RC5-502,SA17-N06,chi-1,baixa,coleta-sulamerica
 RC5-503,SA17-N07,chi-3,baixa,coleta-sulamerica
 RC5-504,SA17-D1,per-3,baixa,coleta-sulamerica
+RC5-505,BR26-N01,bra-se-1,media,coleta-brasil
+RC5-506,BR26-N02,bra-ce-1,media,coleta-brasil
+RC5-507,BR26-N03,bra-ro-1,media,coleta-brasil
+RC5-508,BR26-N04,bra-se-1,baixa,coleta-brasil
+RC5-509,BR26-N05,bra-al-1; bra-am-1; bra-ba-1; bra-ce-1; bra-es-1; bra-go-1; bra-mg-1; bra-mt-1; bra-pb-1; bra-pe-1; bra-pi-1; bra-pr-1; bra-rj-1; bra-rn-1; bra-ro-1; bra-sc-1; bra-se-1; bra-to-1,baixa,coleta-brasil
+RC5-510,BR27-N01,bra-ba-1; bra-ce-1,media,coleta-brasil
+RC5-511,BR27-N02,bra-pr-1,media,coleta-brasil
+RC5-512,BR27-N03,bra-mt-1; bra-pe-1,media,coleta-brasil
+RC5-513,BR27-N04,bra-ba-1; bra-ce-1; bra-pa-1; bra-pb-1; bra-pe-1; bra-rs-1,media,coleta-brasil
+RC5-514,BR27-N05,bra-am-1; bra-ap-1; bra-ma-1; bra-pe-1; bra-pi-1; bra-rj-1; bra-rn-1; bra-ro-1; bra-rs-1,media,coleta-brasil
+RC5-515,BR27-N06,bra-sc-1,baixa,coleta-brasil
+RC5-516,BR27-N07,bra-rj-1,baixa,coleta-brasil
+RC5-517,BR28-N01,bra-ac-1; bra-al-1; bra-am-1; bra-go-1; bra-ma-1; bra-mg-1; bra-pe-1; bra-pr-1; bra-rj-1; bra-rs-1; bra-sc-1; bra-se-1; bra-pa-1,alta,coleta-brasil
+RC5-518,BR28-N02,bra-go-1; bra-mg-1; bra-ms-1; bra-rj-1; bra-ro-1; bra-sc-1,alta,coleta-brasil
+RC5-519,BR28-N03,bra-ms-1; bra-ma-1; bra-mg-1,alta,coleta-brasil
+RC5-520,BR28-N04,bra-mg-1,alta,coleta-brasil
+RC5-521,BR28-N05,bra-rs-1,alta,coleta-brasil

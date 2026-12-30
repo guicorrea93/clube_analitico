@@ -1,0 +1,14 @@
+  bra-ac-1 U+FFFD: {'2004': 9, '2005': 1, '2006': 2}
+  bra-ba-1 U+FFFD: {'2004': 1}
+  bra-es-1 U+FFFD: {'2004': 1, '2005': 3, '2006': 5, '2007': 2}
+  bra-go-1 U+FFFD: {'2001': 16}
+bra-ma-1 x site (6121ddd97): 2004 220->225
+  bra-ma-1 U+FFFD: {'2002': 1}
+bra-mg-1 x site (6121ddd97): 1920 78->81; 1933 253->261
+bra-pa-1 x site (6121ddd97): 2003 197->204
+  bra-rj-1 U+FFFD: {'2003': 3}
+bra-rn-1 x site (dfd9b513): 2004 290->291
+  bra-rr-1 U+FFFD: {'2006': 1}
+bra-sc-1 x f0 (f0a64d701): 2022 48->51
+bra-sc-1 x site (6121ddd97): 2003 181->195; 2022 48->51
+  bra-se-1 gols > placar ou clube fora do jogo: 1 [('2011-0034', 'Confiança', 1, 'Socorrense-SE', '1', '0', 'Confiança')]

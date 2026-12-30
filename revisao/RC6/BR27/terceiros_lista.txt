@@ -1,0 +1,49 @@
+BR27 (30/12, 2ª): 3º e rebaixados do 8e11eb4a8 que mudam contra o site (f0a64d701 nas 22 recarregadas; 6121ddd97 em am ba ma
+mg pa rs sc se; dfd9b513 em rn). Fonte: regressao.txt (84 terceiros, 7 edições com rebaixados), conferidos com par.py, ver.py,
+pag.py, terceiro_pagina.txt e pagina_empurrou.txt.
+
+CAMPEÕES: nenhum muda. VICES: só SE 1999 Coritiba-SE -> Lagartense contra o 6121ddd97 (D-265, já autorizado; igual ao f0a64d701).
+
+REBAIXADOS que mudam contra o site:
+- BA 2022 +Vitória da Conquista (RC5-445; já no f0a64d701)
+- MG 1994 Atl. Três Corações -> Atlético Três Corações (só o nome, BRAMG1-009)
+- MS 2003 +Paranaibense (RC5-484; a página: "Ivinhema and Paranibense forfeited and were relegated", 14.Paranaibense Relegated): certo
+- RJ 2018 +Bonsucesso (sem id; a página: "Os 2 últimos são rebaixados" no Grupo X): certo, mas falta o America-RJ (BR27-N08)
+- RN 2026 +Potyguar Seridoense (já no f0a64d701; a página "Potyguar(CN) e Globo foram rebaixados")
+- SC 2015 +Guarani-SC e +Marcílio Dias (D-269, com a nota)
+- SC 2016 +Guarani-SC (RC5-281; já no f0a64d701)
+
+TERCEIROS que mudam contra o site (84):
+A) pela tabela da página (RC5-490 / D-263 item 4 / D-74), conferem com a página:
+   AC 1996 Vasco da Gama-AC; AL 1987 CSA; AL 2007 ASA; AM 2006 Nacional-AM; BA 1948 Vitória; BA 2006 Fluminense-BA; CE 1994
+   Guarany; GO 1959 Goiás; MA 1985 Imperatriz; MA 1986 Imperatriz; MA 2002 Maranhão; MG 1954, 1956 Siderúrgica; MG 1985
+   América-MG; MG 1987 Uberlândia; PA 1981 Tuna Luso; PA 2008 Paysandu; PE 2003 AGA; PI 1961 Comercial-PI; RJ 2012 Flamengo;
+   RN 1943 ABC; RN 1966 América-RN; RN 1970 Alecrim; RN 1972 América-RN; RO 1975 Cruzeiro-RO; SE 1953 Sergipe; SE 1974
+   Itabaiana; SE 2004 Itabaiana (o 2º da página é o vice do pacote).
+B) pela tabela da página, ERRADOS (BR27-N01, alta, regressão): a página dá outro 3º ou o leitor tomou uma tabela de fase:
+   AL 1997 (Miguelense; ASA semifinalista vai a 7º: a "Final Standings" lida é a do Grupo A da 1ª fase); GO 1996 (Vila Nova;
+   a página: 3. Anápolis, que vai a 12º); GO 2004 (Jataiense; a página: 3. Goiás, que vai a 12º, abaixo dos rebaixados); GO
+   2007 (Canedense; a página: 3.Vila Nova, 4.Itumbiara, 5.CRAC, 6.Mineiros, que vão a 9º-12º); MG 1984 (Democrata-GV; a
+   página: 3.América, 4.Villa Nova, que vão a 13º e 14º); MS 1980 (Corumbaense; a página: 3. Aquidanause = EC Aquidauana, que
+   vai a 7º); MS 2009 (Aquidauanense; a página: 3.Itaporã, 4.Águia Negra, que vão a 12º e 13º); RJ 2007 (Vasco; a página:
+   3.Madureira, que vai a 12º); RO 1992 (União Cacoalense; a página dá 3. Grêmio, o vice, e o Vilhena logo acima: Vilhena vai a
+   10º); RS 1988 (Inter de Santa Maria; a página, "Classificação Final do Campeonato": 3º Pelotas, 4º Santa Cruz, que vão a 11º
+   e 12º); RS 1990 (Guarany-RS; a tabela lida é a "Overall Classification for relegation purposes": Internacional, 3º do
+   quadrangular final, vai a 11º); SC 1973 (Blumenau; a página, "General Table": 3. Figueirense, 4. Caxias, que vão a 8º e 9º).
+   A conferir (BR28): AM 1996, GO 1997, GO 2000, MG 1952, MG 1988, PA 2010, PR 1938, PR 1941, PR 1992, PR 1998, RJ 1996,
+   RJ 2002, RJ 2022, RN 1974, SC 1997, SE 1987 (e, fora do 3º, os da lista pagina_empurrou.txt).
+C) calculados, pela ordem da última fase de liga (D-02 A "depois a ordem da última fase de liga"; D-268): voltam ao 3º antigo
+   (6121ddd97) e conferem com os pontos da fase: AC 2000 Andirá-AC (Segunda fase 8 x 7); AC 2004 Independência (10 x 8); AL
+   2016 Coruripe (Semifinal 10 x 8); AP 1976 Macapá; AP 1993 Independente-AP (Fase final 2 x 1); CE 1948 Gentilândia; CE 1977
+   Icasa (Terceira fase 9 x 8); GO 1995 CRAC (Fase final 6 x 5); MT 1979 Dom Bosco-MT (5 x 4); PE 2000 Santo Amaro-PE (11 x 8);
+   PR 1921 Internacional-PR (11 x 8); PR 1981 Matsubara (6 x 5); RJ 1997 Fluminense (11 x 4).
+D) calculados, turnos somados sem os mata-matas dos turnos (D-268 lida para todos; nenhum isento; fora da lista da coleta,
+   salvo PE 1997 e RS 2013): AM 2013 Penarol-AM (Fast, finalista do 1º turno, 4º); AP 2011 Mazagão (Oratório, finalista do 1º
+   turno, 4º); MA 1999 Bacabal (Moto Club, finalista do 1º turno, 4º); PE 1997 Santa Cruz; PI 1980 Piauí (Flamengo-PI,
+   finalista do 1º turno, 4º); PI 2006 Piauí (4 de Julho, semifinalista dos 2 turnos, 3º -> 7º); PI 2015 Caiçara (Parnaíba,
+   finalista do 1º turno, 4º); RJ 2005 Botafogo (Americano, finalista da Taça Guanabara, 4º); RN 2008 Potyguar Seridoense
+   (América-RN, finalista do 2º turno, 4º); RO 2023 União Cacoalense (Real Ariquemes, finalista do 1º turno, 4º); RS 2013
+   Juventude (São Luiz 4º). -> BR27-N06 e decisoes_BR27.md BR27-D2.
+E) PR 1965 Coritiba (site Londrina): ERRADO (BR27-N03, regressão): compara a Zona Sul inteira (2 turnos, 26 J) com só o 2º
+   turno da Zona Norte (16 J).
+F) por id: SC 2022 Concórdia (RC5-489); SE 1997 Sergipe (conferido no BR25); SE 1999 Coritiba-SE (D-265).

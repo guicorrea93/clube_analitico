@@ -723,3 +723,22 @@ Abertos por dono: inventario 193, coleta-europa 141, coleta-asia 114, banco-pain
 
 `achados.csv` em 30/12 (9): 3756 achados, 649 abertos (112 altos, 228 médios, 309 baixos), 2581 corrigidos, 524 `nao-e-erro`, 2 `sem-prova`.
 Abertos por dono: inventario 193, coleta-europa 141, coleta-asia 114, banco-painel 73, coleta-brasil 68, coleta-sulamerica 34, coleta-africa 20, coleta-concacaf 6.
+
+## 42. Agente 1 158884ad e Brasil: parecer de 30/12 (627db01fc, 17483fc10, 8e11eb4a8), 30/12/2026
+
+- **Agente 1 (T17), 158884ad:** RC5-493 corrigido (clube_nome com o pacote na chave; o Paraíso tem de novo os 2 nomes; 0 linha
+  repetida com o mesmo pacote; índices de volta); fij-copa no banco = eb678bc0b (518 jogos, 35 edições); site = GitHub (VERSAO
+  cdbad99664). Observação: o digital() lê o clube_nome por rowid (a tabela refeita só faz regerar).
+- **Brasil (BR26 jogos, BR27 ordem, BR28 tabela da página):** dos 22 ids, 17 corrigidos e 5 abertos (RC5-429: o Futebol Nacional
+  tem os autores, o "sem-prova" não vale; RC5-491 pela D-294; RC5-482 SE 1954; RC5-483; RC5-490 nas 6 de tabela partida).
+  Nenhum jogo entrou, saiu ou mudou de placar; nenhum campeão nem vice mudou. Mas a generalização do RC5-490 estragou o 3º em 29
+  edições certas no site (RC5-517 a 519, altos) e a D-268 aplicada sem isento mudou 11 terceiros (RC5-514). Achados novos:
+  RC5-505 a 521 (5 altos, 9 médios, 3 baixos). AL 1996 não-é-erro (D-74).
+- **Decisões:** D-294 (ES 1977: grupo dos perdedores um nível abaixo), D-295 (a D-268 só quando há isento; a disputa do 3º decide
+  antes), D-296 (a "Final Standings" de soma de pontos da RSSSF não é classificação final).
+- **Nenhuma liga do Brasil é recarregada pelo 8e11eb4a8** (o próximo conserto muda a ordem de novo). Lista de partida_id contra o
+  site de hoje: revisao/RC6/BR26/ids_lista.csv. Roteiro: `revisao/RC6/brutos/brief-br-30-12-b.md`.
+- Recados: 30/12 à coleta Brasil (2º); ao agente 1, o 10º já diz que o Brasil não recarrega.
+
+`achados.csv` em 30/12 (11): 3773 achados, 648 abertos (117 altos, 226 médios, 305 baixos), 2599 corrigidos, 524 `nao-e-erro`, 2 `sem-prova`.
+Abertos por dono: inventario 193, coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-brasil 68, coleta-sulamerica 34, coleta-africa 20, coleta-concacaf 6.

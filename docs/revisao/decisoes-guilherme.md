@@ -226,6 +226,9 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-291 (América do Sul, ven-3, 30/12):** 2011/12: os 15 clubes que vieram da Segunda A e só jogaram o torneio Permanencia não são isentos da Segunda B pela D-268; fica como está (3º Policía de Lara). Ids: SA16-D1.
 - **D-292 (regra comum, D-268 no mata-mata, 30/12):** a D-268 vale também quando as fases que todos jogaram são só mata-mata: entre os eliminados na mesma fase, contam só os jogos das fases que todos jogaram (a Repescagem fica fora). Caso: per-3 2015 a 2018 (mudam as faixas 5-8 e 9-16; pódio e rebaixados não). Ids: SA17-D1.
 - **D-293 (América do Sul, arg-1 e arg-2, 30/12):** recarregar arg-1 e arg-2 pelo d7c683376 mesmo com o RC5-474 e o RC5-475 abertos: o erro já está no ar igual; os 3 pódios vêm no próximo conserto. Ids: RC5-474, RC5-475.
+- **D-294 (Brasil, ES 1977, 30/12):** o "Grupo dos perdedores" (os 6 piores da 1ª fase; devolve 1 clube à fase final) é um nível abaixo do grupo dos vencedores, como a Repescagem da D-292: os eliminados do grupo dos vencedores ficam do 5º ao 9º, depois os do grupo dos perdedores. Ids: BR27-D1, RC5-491.
+- **D-295 (regra comum, alcance da D-268, 30/12):** a D-268 vale só quando os clubes comparados não jogaram as mesmas fases (o isento); aí contam só as fases que todos jogaram (a última de liga; no mata-mata, D-292). Sem isento fica a D-02 A, a campanha toda, e os mata-matas de turno contam. Vale também para o isento eliminado no mata-mata; a disputa do 3º lugar decide o 3º antes de qualquer conta. Ids: BR27-D2, BR27-N03, BR27-N04, BR27-N05.
+- **D-296 (regra comum, tabela de soma de pontos, 30/12):** a "Final Standings"/"Final Table" do modelo de pontos corridos da RSSSF (colunas PTS, M, W, D, L, GP, GA, GD, AVG), que só soma os pontos e põe o campeão em qualquer lugar, não é classificação final (D-74, D-263 item 4): vale a ordem calculada. Casos: BA 2011 e 2013, CE 2013, MA 2013, PA 2010 e 2011, PE 2013. Ids: BR28-D1, BR27-N01, RC5-490.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -4115,6 +4118,16 @@ Respondidas em 30/12 pela recomendação. Provas: revisao/RC6/brutos/decisoes_SA
 | D-291 | América do Sul, ven-3 | 2011/12: os 15 clubes vindos da Segunda A (só o Permanencia) não são isentos pela D-268; fica como está, 3º Policía de Lara |
 | D-292 | regra comum, D-268 | Vale também quando as fases em comum são só mata-mata: contam só os jogos das fases que todos jogaram (sem a Repescagem); per-3 2015-2018 |
 | D-293 | América do Sul, arg-1 e arg-2 | Recarregar pelo d7c683376 mesmo com RC5-474 e 475 abertos (erro já no ar igual) |
+
+## Decisões novas (30/12/2026, Brasil: reconferência do 8e11eb4a8)
+
+Respondidas em 30/12 pela recomendação. Provas: revisao/RC6/brutos/decisoes_BR27.md e decisoes_BR28.md.
+
+| D | Assunto | Resposta |
+|---|---|---|
+| D-294 | Brasil, ES 1977 | O "Grupo dos perdedores" é um nível abaixo (repescagem, como a D-292) |
+| D-295 | regra comum, D-268 | Só quando há isento; sem isento, a campanha toda (D-02 A) com os mata-matas de turno; a disputa do 3º decide antes |
+| D-296 | regra comum, tabela da página | A "Final Standings" de soma de pontos (PTS/AVG) da RSSSF não é classificação final |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 
