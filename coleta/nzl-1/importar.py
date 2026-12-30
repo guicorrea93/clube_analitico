@@ -346,7 +346,8 @@ def gravar(eds: list[dict]) -> None:
         # conferência
         ndif = len({id(t) for t, *_ in d["difs"]})
         wc = d["wiki_campeao"]
-        ob = [f"campeão {d['campeao']} (RSSSF: {d['rsssf_campeao']}; Wikipédia: {wc or 'sem a informação'})"]
+        ob = [f"campeão {d['campeao']} (RSSSF: {d['rsssf_campeao']}; Wikipédia: {wc or 'sem a informação'})" if d["campeao"] else
+              "sem campeão (fase nacional cancelada; RSSSF: \"cancelled\")"]   # 2021 (D-304)
         if wc and wc != d["campeao"]:
             ob.append("ATENÇÃO: campeão diferente na Wikipédia")
         if ndif:

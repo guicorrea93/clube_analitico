@@ -4,11 +4,11 @@ Gerado por `python coleta/comum-oceania/documentar.py` a partir do pacote `data/
 
 ## 1. O que temos
 
-- **Edições:** 56, de 1970 a 2026; 0 sem jogos.
-- **Jogos:** 7849 (7847 com placar); **gols:** 27683; **gols com autor:** 2898 (10%); **cartões:** 0.
-- **Clubes:** 102; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
-- **Classificação final:** 56 edições; **tabelas publicadas guardadas para conferência:** 835 linhas.
-- **No banco:** sim; **último commit do pacote:** 7eba611be.
+- **Edições:** 57, de 1970 a 2026; 0 sem jogos.
+- **Jogos:** 8079 (8077 com placar); **gols:** 28661; **gols com autor:** 2898 (10%); **cartões:** 0.
+- **Clubes:** 106; **artilheiros:** 2 edições com artilheiro (2 linhas, com empates).
+- **Classificação final:** 57 edições; **tabelas publicadas guardadas para conferência:** 865 linhas.
+- **No banco:** sim; **último commit do pacote:** e3b124fb2.
 - **Observação da competição:** 1ª divisão da Nova Zelândia de 1970 a 2026, uma edição por título, como na lista de campeões nacionais da RSSSF: National Soccer League (1970-1992, pontos corridos), Superclub (1993-1995: ligas regionais, fase nacional e mata-mata), Summer Soccer League (1996-1997/98), North e South Island League com final (1999), National League (2000-2003), NZFC/Premiership (2004/05 a 2020/21, liga e mata-mata) e National League (2022-2026: ligas regionais, fase nacional e final). Desde 1993 o campeão é o da final; 2004 e 2021 não tiveram campeão. Sem jogos só a fase nacional de 1994.
 
 ## 2. Edições, fontes e regras
@@ -21,7 +21,8 @@ de 1970 a 2026. Escopo aprovado pelo Guilherme em 23/11/2026 (2026 acrescentado 
 - começa em 1970, com a primeira liga nacional (os campeonatos das províncias, 1892-1969, ficam de fora);
 - campeão = o da lista oficial: 1970-1992 o 1º da liga; desde 1993 o vencedor da final (Grand Final), com o 1º da fase de
   liga na observação; 2019/20 parou pela covid e o Auckland City foi declarado campeão sem final;
-- 2004 (finais canceladas, só ligas regionais) e 2021 (só a "South Central Series", sem título) ficam de fora;
+- 2004 (finais canceladas, só ligas regionais) fica de fora; 2021 (fase nacional cancelada, só a "South Central Series",
+  sem título) entra só com a fase regional e sem campeão (D-304 do Guilherme, 30/12/2026);
 - as ligas regionais que classificam para a fase nacional (1993-1995, 1999 e 2022-2026) entram como 1ª fase da edição,
   um grupo por região; os playoffs de acesso à liga seguinte (2024 na Northern League, 2026) ficam de fora;
 - o time reserva do Wellington Phoenix (e o do Auckland FC, 2025) leva "Reserves" no nome.
@@ -46,7 +47,7 @@ termina antes da Chatham Cup (copa) e dos playoffs de acesso.
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 47.
+- **Edições em que todas as tabelas fecham com os jogos:** 48.
 - **Edições com alguma tabela divergente** (9; motivo no relatório, na edição): 1973, 1982, 1988, 1990, 1991, 1992, 1993, 2024, 2025.
 - **Edições sem tabela para conferir** (0): nenhuma.
 - **Edições com menos jogos que o esperado:** 1994 (274 de 302).
@@ -62,7 +63,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 10 | 1933 | 18% | 0% | 28% | 0% | 0% | 0% | 8% | 0.0 |
 | 2000s | 10 | 846 | 100% | 0% | 96% | 0% | 0% | 0% | 80% | 0.0 |
 | 2010s | 10 | 740 | 100% | 0% | 95% | 0% | 0% | 0% | 0% | 0.0 |
-| 2020s | 6 | 1868 | 100% | 0% | 26% | 0% | 0% | 0% | 0% | 0.0 |
+| 2020s | 7 | 2098 | 89% | 0% | 23% | 0% | 0% | 0% | 0% | 0.0 |
 
 Árbitro e estatísticas (chutes, faltas, escanteios) não são coletados na Oceania: nenhuma fonte em lote tem.
 
@@ -85,6 +86,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2015/16: 8 clubes
 - 2016/17 a 2019/20: 10 clubes
 - 2020/21: 8 clubes
+- 2021: 30 clubes
 - 2022 a 2026: 32 clubes
 
 **Pontos por vitória:**
@@ -105,7 +107,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2001 a 2003: National League <ano>
 - 2004/05 a 2015/16: New Zealand Football Championship <ano>
 - 2016/17 a 2020/21: Premiership <ano>
-- 2022 a 2026: National League <ano>
+- 2021 a 2026: National League <ano>
 
 **Formato** (fases na ordem, do edicoes.csv):
 
@@ -129,6 +131,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2016/17 a 2018/19: fase de liga (10 clubes) + semifinais + final
 - 2019/20: fase de liga (10 clubes)
 - 2020/21: fase de liga (8 clubes) + semifinais + final
+- 2021: ligas regionais (3 grupos, 30 clubes)
 - 2022 a 2024: ligas regionais (3 grupos, 32 clubes) + fase nacional (10 clubes) + final
 - 2025: jogos incompletos: ligas regionais (3 grupos, 32 clubes) + fase nacional (11 clubes) + final
 - 2026: ligas regionais (3 grupos, 32 clubes) + fase nacional (11 clubes) + final
@@ -171,7 +174,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
 - RSSSF: 54 edições
-- Wikipédia: 2 edições
+- Wikipédia: 3 edições
 
 **Observações das edições:**
 
@@ -192,6 +195,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2018/19: 1º da fase de liga: Auckland City
 - 2019/20: temporada interrompida em 18 de março de 2020 pela covid-19; sem mata-mata, o Auckland City (1º da tabela) foi declarado campeão
 - 2020/21: 1º da fase de liga: Auckland City
+- 2021: edição sem campeão: fase nacional cancelada; só a fase regional (Northern League encurtada, 1º Auckland City; Central League, 1º Wellington Olympic; Southern League, 1º Cashmere Technical), pela Wikipédia en; a South Central Series, que substituiu a fase nacional, fica de fora; os jogos ficam sem data (a matriz não dá o dia); 4 casas da matriz da Northern League pelo Ultimate NZ Soccer (explicacoes.CORRIGE)
 - 2024: 1º da fase nacional: Birkenhead United
 - 2025: Central League e Southern League pelo ogol: falta 1 jogo da Central (Petone x Wellington Phoenix Reserves) e, na Southern, Coastal Spirit e Dunedin City Royals têm um jogo a mais e Nelson Suburbs e Wanaka um a menos do que na tabela da RSSSF; 1º da fase nacional: Wellington Olympic
 - 2026: a RSSSF ainda não tem a página da temporada (nz2026, 23/12/2026): jogos e tabelas pela Wikipédia en, conferidos com o soccerassociation.com, o ogol e o Ultimate NZ Soccer; o playoff de acesso à liga de 2027 (Christchurch United, Western Suburbs e Western Springs, 3 jogos em setembro; Western Springs promovido) fica de fora; 1º da fase nacional: Auckland City
@@ -216,6 +220,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - Blockhouse Bay: 1
 - Manurewa: 1
 - Gisborne City: 1
+- Sem campeão: 2021
 
 **Campeão e vice de cada edição:**
 
@@ -272,6 +277,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2018/19 | Eastern Suburbs | Team Wellington |
 | 2019/20 | Auckland City | Team Wellington |
 | 2020/21 | Team Wellington | Auckland City |
+| 2021 | — | — |
 | 2022 | Auckland City | Wellington Olympic |
 | 2023 | Wellington Olympic | Auckland City |
 | 2024 | Auckland City | Birkenhead United |
@@ -314,7 +320,7 @@ Registradas em `coleta/nzl-1/explicacoes.py`; cada uma também aparece no relat�
 
 - **nz89 · 35:** «4-0*2-1» → «3-0 2-1»: Christchurch United x Manurewa: a matriz traz 4-0 com a nota "other sources give Christchurch vs Manurewa as 3-0"; a tabela da página (e a da Wikipédia) conta 3-0 (o asterisco colado também impedia a leitura da matriz)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 30)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 34)
 
 - **nz01 · 322:** None
 - **nz93 · 224:** ({'data': '1993-10-17'}, 'data da final na linha de cima ("Oct 17, McKinlay Park, Auckland")')
@@ -343,6 +349,10 @@ Registradas em `coleta/nzl-1/explicacoes.py`; cada uma também aparece no relat�
 - **wikipedia · 2023 · Wellington Olympic · Western Suburbs:** ({'gm': 8, 'gv': 3, 'nota': ''}, 'a matriz da Wikipédia traz 0-2; o soccerassociation.com dá 8-3, e assim Wellington Olympic e Western Suburbs fecham com a tabela da RSSSF')
 - **wikipedia · 2024 · FC Twenty 11 · Ferrymead Bays:** ({'gm': 1, 'gv': 4, 'nota': ''}, 'a matriz da Wikipédia traz 1-5; o soccerassociation.com dá 1-4, e assim FC Twenty 11 e Ferrymead Bays fecham com a tabela da RSSSF')
 - **ogol · 11141189:** None
+- **wikipedia · 2021 · Auckland United · Birkenhead United:** None
+- **wikipedia · 2021 · Bay Olympic · Northern Rovers:** ({'gm': 3, 'gv': 1, 'nota': ''}, 'a matriz da Wikipédia traz 6-2; o Ultimate NZ Soccer dá 3-1, e assim os dois fecham com a tabela da Wikipédia')
+- **wikipedia · 2021 · Manukau United · Melville United:** ({'gm': 0, 'gv': 1, 'nota': ''}, 'a matriz da Wikipédia traz 3-5 (o placar do outro jogo); o Ultimate NZ Soccer dá 0-1, e assim os dois fecham com a tabela da Wikipédia')
+- **wikipedia · 2021 · Melville United · Manukau United:** ({'gm': 5, 'gv': 3, 'nota': ''}, 'a matriz da Wikipédia traz 0-1 (o placar do outro jogo); o Ultimate NZ Soccer dá 5-3, e assim os dois fecham com a tabela da Wikipédia')
 - **wikipedia · 2026 · Auckland FC Reserves · Birkenhead United:** ({'data': '2026-06-06', 'nota': 'jogado no campo do Birkenhead United (Shepherds Park)'}, 'a Wikipédia (nota da matriz) e o Ultimate NZ Soccer dão o Auckland FC Reserves como mandante, num jogo "played at Birkenhead United\'s home ground of Shepherds Park on 6 June 2026"; o soccerassociation.com e o ogol trazem os dois jogos como Birkenhead United 2-0 Auckland FC Reserves (06/04 e 06/06). Fica o mando da Wikipédia, com a data da nota')
 - **wikipedia · 2026 · Birkenhead United · Auckland FC Reserves:** ({'data': '2026-04-06'}, 'o outro Birkenhead United 2-0 Auckland FC Reserves do soccerassociation.com e do ogol (rodada 4, 06/04; o de 06/06 é o jogo do Auckland FC Reserves como mandante)')
 - **wikipedia · 2026 · Cashmere Technical · Wānaka:** ({'data': '2026-09-12'}, 'jogo adiado da 13ª rodada, depois do fim da Southern League; o soccerassociation.com não tem; a data é a do ogol (12/09) e a do infobox da Southern League na Wikipédia ("12 September")')
@@ -421,7 +431,7 @@ Uso: clube(nome, ano) -> nome de exibição (ou None). ano = ano de início da t
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/nzl-1.md`):
 
-- NZL1-004 (baixa) C finais (data e prorrogação) — 1993, 1994, 1996, 1996/97, 1997/98, 2001, 2003; 1993, 2012/13, 2015/16, 2024: RSSSF nz93/nz94/nz97/nz01/nz03 só dão o estádio; Wikipédia fr (palmarès) marca "a.p." em 1993, 2012/13 e 2015/16; RSSSF nz2024 e Wikipédia en 2024 "[aet]" | SUGESTÃO: observação "após prorrogação" nessas 4 finais; datas 
+- RC5-545 (baixa) C edição que falta (D-304) — 2021: Em 2021 a fase nacional foi cancelada e as ligas regionais foram jogadas (Northern encurtada, campeão Auckland City; Central, Wellington Olympic; Southern, Cashmere Technical). D-304 (Guilherme, 30/12, IR4-D1): entram no
 
 ## 10. Arquivos e comandos
 

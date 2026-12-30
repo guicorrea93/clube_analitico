@@ -79,6 +79,19 @@ CORRIGE: dict[tuple, tuple[dict, str] | None] = {
     # o ogol lista duas vezes Dunedin City Royals 0-4 Coastal Spirit (rodada 10): na data marcada (21/06) e na remarcada (26/07,
     # a do soccerassociation.com); a tabela da RSSSF conta um jogo só
     ("ogol", 11141189): None,
+    # 2021 (D-304, só a fase regional, pela Wikipédia): 4 casas da matriz da Northern League que não fecham com a tabela da
+    # própria Wikipédia; o Ultimate NZ Soccer (Northern_2021, no cache da nzl-2) fecha: Auckland United x Birkenhead United
+    # "DNP" (a Wikipédia põe 5-0), Bay Olympic 3-1 Northern Rovers (6-2) e os dois Manukau United x Melville United trocados
+    ("wikipedia", "2021", "Auckland United", "Birkenhead United"): None,
+    ("wikipedia", "2021", "Bay Olympic", "Northern Rovers"): (
+        {"gm": 3, "gv": 1, "nota": ""}, "a matriz da Wikipédia traz 6-2; o Ultimate NZ Soccer dá 3-1, e assim os dois fecham com "
+                                        "a tabela da Wikipédia"),
+    ("wikipedia", "2021", "Manukau United", "Melville United"): (
+        {"gm": 0, "gv": 1, "nota": ""}, "a matriz da Wikipédia traz 3-5 (o placar do outro jogo); o Ultimate NZ Soccer dá 0-1, e "
+                                        "assim os dois fecham com a tabela da Wikipédia"),
+    ("wikipedia", "2021", "Melville United", "Manukau United"): (
+        {"gm": 5, "gv": 3, "nota": ""}, "a matriz da Wikipédia traz 0-1 (o placar do outro jogo); o Ultimate NZ Soccer dá 5-3, e "
+                                        "assim os dois fecham com a tabela da Wikipédia"),
     # 2026 (pela Wikipédia; conferir.py --fontes): os dois jogos que ficavam sem data
     ("wikipedia", "2026", "Auckland FC Reserves", "Birkenhead United"): (
         {"data": "2026-06-06", "nota": "jogado no campo do Birkenhead United (Shepherds Park)"},

@@ -353,8 +353,9 @@ _REGIAO_WIKI = {"Northern": "Norte", "Central": "Centro", "Southern": "Sul"}
 
 
 def _wiki_regional(e: Edicao) -> list[J]:
-    """Ligas regionais de 2022-2025 pela matriz de resultados da Wikipédia (a RSSSF só tem as tabelas). Sem data nem rodada."""
-    if not any(f == "Fase regional" for _, _, _, f, _ in e.trechos) or e.ano_inicio < 2022:
+    """Ligas regionais de 2021-2026 pela matriz de resultados da Wikipédia (a RSSSF só tem as tabelas; em 2021 nem elas, D-304).
+    Sem data nem rodada."""
+    if not any(f == "Fase regional" for _, _, _, f, _ in e.trechos) or e.ano_inicio < 2021:   # 2021: D-304
         return []
     import json
     import wikipedia_nz

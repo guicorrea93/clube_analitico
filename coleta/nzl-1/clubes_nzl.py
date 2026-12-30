@@ -74,6 +74,11 @@ CLUBES: dict[str, tuple[str, str]] = {
     "FC Western": ("New Plymouth", "Taranaki"),   # 2026 (Lynmouth Park, New Plymouth; Wikipédia en); nome da nzl-copa
     "Ferrymead Bays": ("Christchurch", "Canterbury"),
     "Gisborne City": ("Gisborne", "Gisborne"),
+    # os 4 clubes que só a fase regional de 2021 tem (D-304, 30/12/2026); os nomes da nzl-2 e da nzl-copa
+    "Northern Rovers": ("Auckland", "Auckland"),
+    "Otago University": ("Dunedin", "Otago"),
+    "Wainuiomata": ("Lower Hutt", "Wellington"),
+    "Wairarapa United": ("Masterton", "Wellington"),
     "Green Island": ("Dunedin", "Otago"),
     "Halswell United": ("Christchurch", "Canterbury"),
     "Hamilton AFC": ("Hamilton", "Waikato"),

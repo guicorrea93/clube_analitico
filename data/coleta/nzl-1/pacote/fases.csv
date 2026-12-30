@@ -116,6 +116,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 2020/21,1,Fase de liga,liga,,pontos_corridos,
 2020/21,2,Semifinal,mata_mata,,jogo_unico,"semifinais entre os 4 primeiros da fase anterior (de 1996 a 2003 e em 2004/05: semifinal maior, 1º x 2º, cujo vencedor vai à final, e menor, 3º x 4º)"
 2020/21,3,Final,mata_mata,,jogo_unico,Grand Final: decide o título
+2021,1,Fase regional,grupos,3,pontos_corridos,
 2022,1,Fase regional,grupos,3,pontos_corridos,
 2022,2,Fase nacional,liga,,pontos_corridos,
 2022,3,Final,mata_mata,,jogo_unico,Grand Final: decide o título

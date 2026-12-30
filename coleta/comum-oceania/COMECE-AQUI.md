@@ -504,6 +504,10 @@ construídas no mesmo dia por um multiagente (um subagente por competição). **
 62. **NZL1-004 e NZLC-005 fechados por falta de prova (decisão do Guilherme, 30/12).** Pendência que não tem como ser
    analisada, depois de procurar de verdade, fecha "por falta de prova": o pacote fica como está e o motivo fica escrito
    (pedidos-oceania, seção "Fechados por falta de prova"). Vale para as próximas. A Oceania fica sem abertos.
+63. **nzl-1 2021 só com a fase regional (D-304, RC5-545; 30/12).** No GitHub (HASH63). `edicoes.py`: edição "2021" com
+   `wiki=True` e só os 3 trechos REGIONAL; `ler._wiki_regional` desde 2021. 230 jogos pela Wikipédia en, 4 casas da Northern
+   League pelo Ultimate NZ Soccer (`explicacoes.CORRIGE`, chave ("wikipedia", "2021", ...)); sem campeão, nota "edição sem
+   campeão: fase nacional cancelada"; 4 clubes novos no `clubes_nzl.py`. Carga OK.
 
 ### Decisões do Guilherme (23/11)
 

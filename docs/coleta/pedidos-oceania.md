@@ -2261,3 +2261,30 @@ Vale para as próximas pendências do mesmo tipo.
   pelo Guilherme no navegador em 30/12: em 1964 só os jogos da liga de Auckland de 2 e 16/05, nada da Chatham Cup; as edições
   de 11 e 25/05/1964 bloqueadas pelo site), DigitalNZ, Trove. Nenhuma fonte independente.
 - Se uma fonte nova aparecer, o item reabre.
+
+## RC5-545 (D-304): nzl-1 2021 só com a fase regional — 30/12/2026
+
+Ajuste liberado pela revisão (30/12), decisão do Guilherme D-304.
+
+1. **O que foi feito:** a nzl-1 ganha a edição 2021 ("National League 2021"), só com a fase regional e sem campeão, com a nota
+   "edição sem campeão: fase nacional cancelada" (RSSSF nzchamp: "2021 cancelled (only South Central Series contested)").
+   - A RSSSF não tem as ligas regionais de 2021 (a página nz2021 é a Premiership 2020/21): tabelas e jogos pela Wikipédia en
+     ("2021 New Zealand National League", "Qualifying leagues"), como a edição de 2026.
+   - Northern League (encurtada; 1º Auckland City), 112 jogos; Central League (1º Wellington Olympic), 90; Southern League
+     (turno único; 1º Cashmere Technical), 28. Total 230; as três tabelas fecham com os jogos.
+   - 4 casas da matriz da Northern League que não fechavam com a tabela da própria Wikipédia seguem o Ultimate NZ Soccer
+     (Northern_2021, no cache da nzl-2), que fecha: Auckland United x Birkenhead United não foi jogado ("DNP"; a Wikipédia
+     dava 5-0), Bay Olympic 3-1 Northern Rovers (6-2) e os dois Manukau United x Melville United (0-1 e 5-3; a Wikipédia os
+     dava trocados).
+   - A South Central Series (6 clubes, sem título) fica de fora. Os jogos ficam sem data (a matriz não dá o dia; o ogol não
+     tem 2021 no cache).
+   - Entram no cadastro da nzl-1 4 clubes que só a fase regional de 2021 tem (os nomes da nzl-2 e da nzl-copa): Northern
+     Rovers, Otago University, Wainuiomata, Wairarapa United.
+   - A nzl-2 de 2021 não tem essas três ligas (tem as de baixo): nenhum jogo duplicado.
+2. **D-305:** o Championnat des Îles da Nova Caledônia de 2001 a 2011 fica fora (fase classificatória de ilha): nada a fazer.
+3. **Ligas que mudaram:** nzl-1.
+4. **Testes de carga:** OK nos dois testes (57 edições, 8.079 jogos, nenhum clube novo no banco).
+5. **Nada muda campeão, vice ou títulos** das outras edições. A de 2021 fica sem campeão nem vice.
+6. **Ainda não feito:** nada.
+7. **Ids corrigidos (para a revisão reconferir):** RC5-545 (D-304).
+8. **Próxima:** a revisão confere. Campeonato novo segue parado até o Guilherme liberar.

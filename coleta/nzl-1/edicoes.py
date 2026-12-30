@@ -3,7 +3,8 @@ de 1970 a 2026. Escopo aprovado pelo Guilherme em 23/11/2026 (2026 acrescentado 
 - começa em 1970, com a primeira liga nacional (os campeonatos das províncias, 1892-1969, ficam de fora);
 - campeão = o da lista oficial: 1970-1992 o 1º da liga; desde 1993 o vencedor da final (Grand Final), com o 1º da fase de
   liga na observação; 2019/20 parou pela covid e o Auckland City foi declarado campeão sem final;
-- 2004 (finais canceladas, só ligas regionais) e 2021 (só a "South Central Series", sem título) ficam de fora;
+- 2004 (finais canceladas, só ligas regionais) fica de fora; 2021 (fase nacional cancelada, só a "South Central Series",
+  sem título) entra só com a fase regional e sem campeão (D-304 do Guilherme, 30/12/2026);
 - as ligas regionais que classificam para a fase nacional (1993-1995, 1999 e 2022-2026) entram como 1ª fase da edição,
   um grupo por região; os playoffs de acesso à liga seguinte (2024 na Northern League, 2026) ficam de fora;
 - o time reserva do Wellington Phoenix (e o do Auckland FC, 2025) leva "Reserves" no nome.
@@ -127,6 +128,18 @@ for _a, (_pg, _ini, _semi, _fin, _fim) in _NZFC.items():
     EDICOES.append(Edicao(_t, _a, _a + 1, _nome, _tr, 3, ogol=_a in (2010, 2011),
                           obs="temporada interrompida em 18 de março de 2020 pela covid-19; sem mata-mata, o Auckland City "
                               "(1º da tabela) foi declarado campeão" if _a == 2019 else ""))
+
+# 2021 (D-304 do Guilherme, 30/12/2026; RC5-545): a fase nacional foi cancelada ("2021 cancelled (only South Central
+# Series contested)", RSSSF nzchamp); entra só a fase regional, sem campeão, como nas edições de 2022 a 2026. A RSSSF não
+# tem as ligas regionais de 2021 (nz2021 é a Premiership 2020/21): tabelas e jogos pela Wikipédia en ("2021 New Zealand
+# National League", "Qualifying leagues"). A South Central Series (6 clubes, sem título) fica de fora.
+EDICOES.append(Edicao("2021", 2021, 2021, "National League 2021", [
+    ("wikipedia", 0, 0, REGIONAL, "Norte"), ("wikipedia", 0, 0, REGIONAL, "Centro"), ("wikipedia", 0, 0, REGIONAL, "Sul")], 3,
+    wiki=True,
+    obs="edição sem campeão: fase nacional cancelada; só a fase regional (Northern League encurtada, 1º Auckland City; "
+        "Central League, 1º Wellington Olympic; Southern League, 1º Cashmere Technical), pela Wikipédia en; a South Central "
+        "Series, que substituiu a fase nacional, fica de fora; os jogos ficam sem data (a matriz não dá o dia); 4 casas da "
+        "matriz da Northern League pelo Ultimate NZ Soccer (explicacoes.CORRIGE)"))
 
 # National League: (página, Norte, Centro, Sul, fase nacional, final, fim)
 _NL = {2022: ("nz2022", 26, 45, 68, 87, 203, 208), 2023: ("nz2023", 29, 48, 68, 88, 202, 210),

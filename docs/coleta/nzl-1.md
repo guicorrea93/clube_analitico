@@ -4,7 +4,7 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 
 ## Resumo
 
-- 56 edições (1970-2026), 7849 jogos, 27683 gols, 2898 com autor.
+- 57 edições (1970-2026), 8079 jogos, 28661 gols, 2898 com autor.
 - Escopo aprovado pelo Guilherme em 23/11/2026: começa em 1970 (1ª liga nacional); desde 1993 o campeão é o da final, com o 1º da fase de liga na observação; 2004 (finais canceladas) e 2021 (só a South Central Series) ficam de fora; as ligas regionais que classificam para a fase nacional (1993-1995, 1999, 2022-2026) entram como 1ª fase; o time reserva do Wellington Phoenix (e o do Auckland FC desde 2025) leva "Reserves" no nome; os playoffs de acesso (2024, 2026) ficam de fora.
 - 2026 (acrescentado em 23/12/2026, por ordem do Guilherme): a RSSSF ainda não tem a página da temporada (nz2026 em 404); entra pela Wikipédia, conferida jogo a jogo com o soccerassociation.com, o ogol e o Ultimate NZ Soccer (`python coleta/nzl-1/conferir.py --fontes 2026`). Quando a nz2026 sair, conferir com ela.
 - Classificação final: a tabela da fase de liga (ou nacional) na ordem oficial, com campeão e vice no topo; os clubes que caíram na fase regional vêm depois, pela posição no grupo, com a campanha da fase regional.
@@ -46,6 +46,9 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 - `wikipedia / 2023 / Stop Out / Wellington Olympic`: a matriz da Wikipédia traz 3-3; o soccerassociation.com dá 3-2, e assim Stop Out e Wellington Olympic fecham com a tabela da RSSSF.
 - `wikipedia / 2023 / Wellington Olympic / Western Suburbs`: a matriz da Wikipédia traz 0-2; o soccerassociation.com dá 8-3, e assim Wellington Olympic e Western Suburbs fecham com a tabela da RSSSF.
 - `wikipedia / 2024 / FC Twenty 11 / Ferrymead Bays`: a matriz da Wikipédia traz 1-5; o soccerassociation.com dá 1-4, e assim FC Twenty 11 e Ferrymead Bays fecham com a tabela da RSSSF.
+- `wikipedia / 2021 / Bay Olympic / Northern Rovers`: a matriz da Wikipédia traz 6-2; o Ultimate NZ Soccer dá 3-1, e assim os dois fecham com a tabela da Wikipédia.
+- `wikipedia / 2021 / Manukau United / Melville United`: a matriz da Wikipédia traz 3-5 (o placar do outro jogo); o Ultimate NZ Soccer dá 0-1, e assim os dois fecham com a tabela da Wikipédia.
+- `wikipedia / 2021 / Melville United / Manukau United`: a matriz da Wikipédia traz 0-1 (o placar do outro jogo); o Ultimate NZ Soccer dá 5-3, e assim os dois fecham com a tabela da Wikipédia.
 - `wikipedia / 2026 / Auckland FC Reserves / Birkenhead United`: a Wikipédia (nota da matriz) e o Ultimate NZ Soccer dão o Auckland FC Reserves como mandante, num jogo "played at Birkenhead United's home ground of Shepherds Park on 6 June 2026"; o soccerassociation.com e o ogol trazem os dois jogos como Birkenhead United 2-0 Auckland FC Reserves (06/04 e 06/06). Fica o mando da Wikipédia, com a data da nota.
 - `wikipedia / 2026 / Birkenhead United / Auckland FC Reserves`: o outro Birkenhead United 2-0 Auckland FC Reserves do soccerassociation.com e do ogol (rodada 4, 06/04; o de 06/06 é o jogo do Auckland FC Reserves como mandante).
 - `wikipedia / 2026 / Cashmere Technical / Wānaka`: jogo adiado da 13ª rodada, depois do fim da Southern League; o soccerassociation.com não tem; a data é a do ogol (12/09) e a do infobox da Southern League na Wikipédia ("12 September").
@@ -120,6 +123,7 @@ Gerado por `python coleta/nzl-1/importar.py`. Pacote em `data/coleta/nzl-1/pacot
 | 2018/19 | fase de liga (10 clubes) + semifinais + final | 94 | 94 | 353 | 3 | Eastern Suburbs | Team Wellington | RSSSF |  |
 | 2019/20 | fase de liga (10 clubes) | 80 | 80 | 303 | 0 | Auckland City | Team Wellington | RSSSF |  |
 | 2020/21 | fase de liga (8 clubes) + semifinais + final | 59 | 59 | 208 | 0 | Team Wellington | Auckland City | RSSSF |  |
+| 2021 | ligas regionais (3 grupos, 30 clubes) | 230 | 230 | 978 | 0 | None | None | Wikipédia + soccerassociation.com + ogol (data e rodada) + RSSSF (lista de campeões) |  |
 | 2022 | ligas regionais (3 grupos, 32 clubes) + fase nacional (10 clubes) + final | 358 | 358 | 1435 | 0 | Auckland City | Wellington Olympic | RSSSF + Wikipédia + soccerassociation.com |  |
 | 2023 | ligas regionais (3 grupos, 32 clubes) + fase nacional (10 clubes) + final | 358 | 358 | 1480 | 0 | Wellington Olympic | Auckland City | RSSSF + Wikipédia + soccerassociation.com |  |
 | 2024 | ligas regionais (3 grupos, 32 clubes) + fase nacional (10 clubes) + final | 357 | 357 | 1470 | 0 | Auckland City | Birkenhead United | RSSSF + Wikipédia + soccerassociation.com | 4 divergência(s) com a tabela |
