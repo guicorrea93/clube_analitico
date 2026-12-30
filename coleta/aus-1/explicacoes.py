@@ -147,6 +147,14 @@ DATA_INCERTA = {
     ("2000/01", "2001-03-21", "Adelaide City", "Wollongong Wolves"): "2001-03-25",
     ("2000/01", "2001-04-18", "Eastern Pride", "Wollongong Wolves"): None,
 }
+# D-259 (29/12/2026): jogo suspenso e completado depois, do minuto em que parou: um jogo só, com o placar final e a data
+# do início. 2022/23: o dérbi de Melbourne parou aos 22' (1-0, invasão de campo, 17/12/2022) e foi completado em
+# 05/04/2023 (RSSSF aus2023: "abd ... [remaining 67']"; Wikipédia en: "resumed on 5 April 2023 from the 21st minute").
+# O id segue a ordem pela data do complemento (a de antes). Chave (temporada, data do complemento, mandante,
+# visitante) -> data do início
+SUSPENSOS = {
+    ("2022/23", "2023-04-05", "Melbourne City", "Melbourne Victory"): "2022-12-17",
+}
 # parecer da revisão de 26/12 (RC5-222), 1994/95: a página da rodada do ozfootball só dá os dias da rodada, mas o
 # comentário do jogo diz o dia (D-245: o dia de outra fonte dentro do intervalo fica, com a nota). Chave (temporada,
 # mandante, visitante) -> (dia, o comentário)

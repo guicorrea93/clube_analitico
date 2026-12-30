@@ -10,7 +10,8 @@
   2003/04). A fase final vem da RSSSF (1986, 1989/90 e 1990/91: do ozfootball).
 - Classificação (D-02, revisão de 16/12/2026, AUS1-001): o campeão e o vice; depois a última fase de liga (2002/03: o
   grupo dos 6, pela tabela publicada dele, D-74); depois os eliminados por fase alcançada e, na mesma fase, pelos pontos
-  da campanha toda; depois os outros pelos pontos. Os números somam a fase regular (tabela da RSSSF) e a fase final.
+  da fase regular, que todos jogaram (D-263, D-268; tabela única: a posição dela; conferências: pontos crus, por jogo só
+  se os tamanhos diferem, D-247); depois os outros pela tabela. Os números somam a fase regular (tabela da RSSSF) e a fase final.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol
   nos placares; os placares que ficam contra a matriz de resultados da Wikipédia.
 - Pendências de fonte de 25/12/2026: 1984 entra com os jogos do ozfootball (a página repetia 3 blocos de jogo; sem as
@@ -20,6 +21,8 @@
   no jogo com o mesmo placar; o artilheiro da A-League quando a soma dos gols com autor é a do infobox da Wikipédia en
   (artilheiros_aleague, D-75). D-228 (25/12/2026): o jogo da rodada de vários dias sem o dia em nenhuma fonte fica com a
   data vazia e "data entre X e Y" na observação (ozfootball._jogos_9495, rodadas_oz; o 1º dia fica só por dentro).
+  D-259 (30/12/2026): o dérbi de Melbourne de 2022/23, suspenso e completado depois, é um jogo só, com a data do início
+  e a nota (explicacoes.SUSPENSOS; o id segue a data do complemento).
 
 Uso: python coleta/aus-1/importar.py [temporada ...]   (ex.: 1977 2005/06)
 """
@@ -46,7 +49,7 @@ from clubes_aus import CLUBES, clube  # noqa: E402
 from explicacoes import (AJUSTE_MOTIVO, ARTILHEIROS, AWD, AWD_FONTE, CARTOES_CORRIGE, DATA_OGOL_FICA, FASE_SEM_TITULO,  # noqa: E402
                          JOGO_CORRIGE,
                          NOTA_DATAS, NOTA_MATRIZ, OZ_GOLS_COPIADOS, REBAIXADOS, RSSSF_CORRIGE, SAIDAS, TABELA_RSSSF,
-                         DATA_INCERTA)
+                         DATA_INCERTA, SUSPENSOS)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -1135,13 +1138,23 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
     calc = tabela(liga, pv or 3)
     ordem_gt = {x["clube"]: x["pos"] for x in gt}
     if camp or vice or finais or gt:
+        tam = Counter(x.get("conferencia", "") for x in tab)
+        ppj = len(set(tam.values())) > 1   # conferências de tamanhos diferentes (D-247)
+
         def chave(t):
             x, n = t
             c = x["clube"]
             if not alc.get(c) and tp not in F.CONFERENCIAS:   # fora da fase final: a ordem da tabela publicada
                 return (c != camp, c != vice, ordem_gt.get(c, 99), 0, 0, 0, 0, x["pos"])
-            return (c != camp, c != vice, ordem_gt.get(c, 99), -alc.get(c, 0),
-                    -(n["pontos"] or 0), -((n["gols_pro"] or 0) - (n["gols_contra"] or 0)), -(n["gols_pro"] or 0), x["pos"])
+            # na mesma rodada (D-263, D-268): os pontos da fase regular, que todos jogaram (não a campanha toda); tabela
+            # única: o desempate oficial é a posição dela; conferências: pontos por jogo só se os tamanhos diferem (D-247)
+            pts, jg = x["pontos"] or 0, x["jogos"] or 1
+            sg, gp = (x["gp"] or 0) - (x["gc"] or 0), x["gp"] or 0
+            if tp in F.CONFERENCIAS and ppj:
+                pts, sg, gp = pts / jg, sg / jg, gp / jg
+            if tp not in F.CONFERENCIAS:
+                sg = gp = 0
+            return (c != camp, c != vice, ordem_gt.get(c, 99), -alc.get(c, 0), -pts, -sg, -gp, x["pos"])
         linhas.sort(key=chave)
     clf = []
     for x, n in linhas:
@@ -1310,6 +1323,12 @@ def main() -> None:
                                                                         if j.get("campo") else ""))
             # D-228: o jogo da rodada de vários dias fica sem data (o 1º dia só serviu à ordem e aos casamentos)
             data = "" if any(sem_dia(o) for o in obs) else j["data"]
+            d_susp = SUSPENSOS.get((tp, j["data"], j["mandante"], j["visitante"]))
+            if d_susp:   # D-259: a data do início (o id fica o da ordem pela data do complemento)
+                fim_d = j["data"]
+                data = d_susp
+                obs.append(f"suspenso em {d_susp[8:]}/{d_susp[5:7]}/{d_susp[:4]} e completado em {fim_d[8:]}/{fim_d[5:7]}/{fim_d[:4]}"
+                           f" (hora e público do complemento)")
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": data,
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
