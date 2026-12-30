@@ -930,3 +930,113 @@ UGA;WES;Oeste;região
 UGA;KIT;Kitara;região
 UGA;NEA;Nordeste;região
 UGA;WNL;Nilo Ocidental;região
+CPV;SV;São Vicente;ilha
+CPV;ST;Santiago (ilha inteira);ilha
+CPV;STS;Santiago Sul;região
+CPV;STN;Santiago Norte;região
+CPV;SA;Santo Antão (ilha inteira);ilha
+CPV;SAN;Santo Antão Norte;região
+CPV;PN;Santo Antão Sul (Porto Novo);região
+CPV;FG;Fogo;ilha
+CPV;SL;Sal;ilha
+CPV;BV;Boa Vista;ilha
+CPV;MA;Maio;ilha
+CPV;BR;Brava;ilha
+CPV;SN;São Nicolau;ilha
+STP;S;ilha de São Tomé;ilha
+STP;P;ilha do Príncipe;ilha
+SLE;W;Área Ocidental;área
+GAB;1;Estuaire;província
+EQG;I;Região Insular;região
+EQG;C;Região Continental;região
+CTA;BGF;Bangui;cidade
+CHA;ND;N'Djaména;cidade
+ZIM;BU;Bulawayo;província
+ZIM;HA;Harare;província
+ZIM;MA;Manicaland;província
+ZIM;MC;Mashonaland Central;província
+ZIM;ME;Mashonaland East;província
+ZIM;MW;Mashonaland West;província
+ZIM;MV;Masvingo;província
+ZIM;MN;Matabeleland North;província
+ZIM;MS;Matabeleland South;província
+ZIM;MI;Midlands;província
+NAM;ER;Erongo;região
+NAM;HA;Hardap;região
+NAM;KA;ǁKaras;região
+NAM;KE;Kavango Leste;região
+NAM;KW;Kavango Oeste;região
+NAM;KH;Khomas;região
+NAM;KU;Kunene;região
+NAM;OW;Ohangwena;região
+NAM;OH;Omaheke;região
+NAM;OS;Omusati;região
+NAM;ON;Oshana;região
+NAM;OT;Oshikoto;região
+NAM;OD;Otjozondjupa;região
+NAM;CA;Zambezi;região
+NAM;NOR;Norte do Sudoeste Africano, North League;região
+NAM;FNO;Extremo norte do Sudoeste Africano, Far North FA;região
+MWI;S;Região Sul;região
+MWI;C;Região Central;região
+MWI;N;Região Norte;região
+BDI;BM;Bujumbura;cidade
+SSD;BN;Bahr el Ghazal do Norte;estado
+SSD;WR;Warrap;estado
+SSD;BW;Bahr el Ghazal Ocidental;estado
+SSD;LK;Lagos;estado
+SSD;EE;Equatória Oriental;estado
+SSD;EW;Equatória Ocidental;estado
+SSD;JG;Jonglei;estado
+SSD;UY;Unidade;estado
+SSD;ABY;Área Administrativa de Abyei;área
+ETH;AA;Adis Abeba;cidade
+ETH;AM;Amhara;região
+ETH;OR;Oromia;região
+ETH;TI;Tigré;região
+ETH;ERT;Eritreia (província etíope, 1953-1991);província
+ETH;HAG;Harrarghe, antiga província;província
+ETH;SDM;Sidamo, antiga província;província
+ETH;ARS;Arsi, antiga província;província
+ETH;AMR;Amara, governo da ocupação italiana;governo
+ETH;HAR;Harar, governo da ocupação italiana;governo
+ETH;GSD;Galla e Sidama, governo da ocupação italiana;governo
+ERI;MA;Maekel (Asmara);zona
+ERI;AN;Anseba;zona
+ERI;DU;Debub;zona
+ERI;SK;Mar Vermelho Setentrional;zona
+ERI;DK;Mar Vermelho Meridional;zona
+ERI;GB;Gash-Barka;zona
+COM;G;Grande Comore;ilha
+COM;A;Anjouan;ilha
+COM;M;Mohéli;ilha
+MAD;T;Antananarivo;província
+MAD;D;Antsiranana;província
+MAD;F;Fianarantsoa;província
+MAD;M;Mahajanga;província
+MAD;A;Toamasina;província
+MAD;U;Toliara;província
+MAD;ALM;Alaotra-Mangoro;região
+MAD;AMM;Amoron'i Mania;região
+MAD;ANA;Analamanga;região
+MAD;ANJ;Analanjirofo;região
+MAD;AND;Androy;região
+MAD;ANO;Anosy;região
+MAD;ATA;Atsimo-Andrefana;região
+MAD;ATT;Atsimo-Atsinanana;região
+MAD;ATS;Atsinanana;região
+MAD;BET;Betsiboka;região
+MAD;BOE;Boeny;região
+MAD;BON;Bongolava;região
+MAD;DIA;Diana;região
+MAD;MAT;Haute Matsiatra / Matsiatra Ambony;região
+MAD;IHO;Ihorombe;região
+MAD;ITA;Itasy;região
+MAD;MEL;Melaky;região
+MAD;MEN;Menabe;região
+MAD;SAV;Sava;região
+MAD;SOF;Sofia;região
+MAD;VAK;Vakinankaratra;região
+MAD;VAF;Vatovavy-Fitovinany;região
+SSD;EC;Equatória Central;estado
+SSD;NU;Alto Nilo;estado

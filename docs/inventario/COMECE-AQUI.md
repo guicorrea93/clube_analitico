@@ -306,7 +306,26 @@ contas e acusa erro de JavaScript e rolagem lateral.
 
 ## 7. Onde parou
 
-**Etapa 6 (CAF), bloco 2: feito em 29/12/2026.** No GitHub: 4bca46ef9. A revisão das dúvidas está descrita no fim deste
+**Etapa 6 (CAF), bloco 3: feito em 30/12/2026.** Falta a revisão das dúvidas. Com ela, a África e o inventário ficam
+fechados.
+- Frentes (workflow `docs/inventario/workflow-caf-bloco3.js`, 7 buscas e 1 conferência), os 27 países das posições 28 a
+  54: Cabo Verde, Guiné-Bissau e São Tomé e Príncipe; Burkina Faso, Benin, Gâmbia, Serra Leoa e Libéria; Gabão, Guiné
+  Equatorial, República Centro-Africana e Chade; Zimbábue, Namíbia, Malawi e Lesoto; Ruanda, Burundi e Sudão do Sul;
+  Etiópia, Eritreia, Djibuti e Somália; Comores, Madagascar, Maurício e Seicheles. A Somalilândia fica de fora.
+- 7 arquivos: `lusofonos`, `oeste3`, `central`, `austral2`, `grandes-lagos`, `chifre` e `indico` (373 linhas). Por país
+  (competições): Cabo Verde 34, Guiné-Bissau 7, São Tomé e Príncipe 9, Burkina Faso 8, Benin 8, Gâmbia 8, Serra Leoa 11,
+  Libéria 7, Gabão 9, Guiné Equatorial 12, República Centro-Africana 10, Chade 7, Zimbábue 32, Namíbia 30, Malawi 21,
+  Lesoto 8, Ruanda 6, Burundi 9, Sudão do Sul 18, Etiópia 20, Eritreia 13, Djibuti 6, Somália 7, Comores 16, Madagascar
+  36, Maurício 10, Seicheles 10; nenhuma parte. As 27 ligas principais ganharam o slug do pacote.
+- Total do inventário: 5.059 linhas, com 4.702 competições e 357 partes. A CAF tem os 54 países e Zanzibar, com 899
+  competições e 5 partes; a página dela tem 2,4 MB.
+- Decisões da junção, a conferência e as 133 dúvidas (117 das frentes, 11 da conferência e 5 de formato) em `duvidas.md`,
+  "Etapa 6, CAF, bloco 3".
+
+**Próximo passo:** a revisão das dúvidas do bloco 3 da CAF (um revisor e um aplicador por frente). Com ela, o inventário
+fica completo nas seis confederações.
+
+**Etapa 6 (CAF), bloco 2: feito em 29/12/2026.** No GitHub: 4bca46ef9 (a revisão: 5eeec9e92). A revisão das dúvidas está descrita no fim deste
 bloco.
 - Frentes (workflow `docs/inventario/workflow-caf-bloco2.js`, 6 buscas e 1 conferência), as posições 13 a 27 do ranking:
   Líbia e Mauritânia; Congo e Camarões; Zâmbia, Botsuana, Moçambique e Essuatíni; Gana e Togo; Senegal, Guiné e Níger;
@@ -325,12 +344,6 @@ bloco.
   competições, e a CAF inteira com 527 e 5. Saíram uma repetida no Quênia, uma pré-temporada em Uganda e duas copas
   comemorativas ou de edição única; as ligas coloniais de Brazzaville e Pointe-Noire ganharam linha própria; as ligas de
   cidade coloniais do Senegal passaram a local. Ficou 1 ABERTA (as ligas distritais da Zâmbia).
-
-**Próximo passo:** o bloco 3 da CAF, as posições 28 a 54 (Burkina Faso, Cabo Verde, Benin, Gabão, Comores, Gâmbia, Guiné
-Equatorial, Madagascar, Guiné-Bissau, Ruanda, Zimbábue, Namíbia, Malawi, Serra Leoa, Burundi, Libéria, Etiópia, Lesoto,
-República Centro-Africana, Sudão do Sul, Maurício, Chade, Eritreia, São Tomé e Príncipe, Djibuti, Somália e Seicheles).
-Recados: o Burundi não repete o Championnat de l'Est (`ang-cod.csv`); as Castle Cups e os campeonatos coloniais do
-Zimbábue e do Malawi entram no país de hoje (as da Federação de 1961 estão em `caf.csv`).
 
 **Etapa 6 (CAF), bloco 1: feito em 29/12/2026.** No GitHub: 2055ab298 (a revisão: d21ddb940). A revisão das dúvidas está descrita no fim deste
 bloco.
