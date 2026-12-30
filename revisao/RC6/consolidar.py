@@ -6,7 +6,7 @@ import csv, sys, collections
 S, DATA, GRUPOS = sys.argv[1], sys.argv[2], sys.argv[3:]
 ARQ = "docs/revisao/achados.csv"
 CAB = "id,competicao,item,edicao,clube,o_que_esta_no_painel,o_que_a_fonte_diz,fonte,gravidade,quem_corrige,situacao".split(",")
-DONOS = ("coleta-brasil", "coleta-europa", "coleta-sulamerica", "coleta-concacaf", "coleta-asia", "coleta-oceania", "coleta-africa", "banco-painel")
+DONOS = ("coleta-brasil", "coleta-europa", "coleta-sulamerica", "coleta-concacaf", "coleta-asia", "coleta-oceania", "coleta-africa", "banco-painel", "inventario")
 rs = list(csv.DictReader(open(ARQ, encoding="utf-8")))
 idx = {r["id"]: r for r in rs}
 mud = collections.Counter()

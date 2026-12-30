@@ -1,0 +1,46 @@
+id,situacao_nova,nota
+INVS-001,corrigido,competicoes.csv no e7eb66540: ven-nac-supercopa-de-venezuela slug ven-supercopa; ordem: coleta temos (camada 9)
+INVS-002,corrigido,competicoes.csv no e7eb66540: chi-nac-supercopa-de-chile slug chi-supercopa; coleta temos
+INVS-003,corrigido,competicoes.csv no e7eb66540: chi-nac-copa-de-la-liga-de-chile slug chi-copa-liga; coleta temos
+INVS-004,corrigido,competicoes.csv no e7eb66540: col-nac-superliga-de-colombia slug col-supercopa; coleta temos
+INVS-005,corrigido,competicoes.csv no e7eb66540: ecu-nac-supercopa-ecuador slug ecu-supercopa; coleta temos
+INVS-006,corrigido,competicoes.csv no e7eb66540: uru-nac-supercopa-uruguaya slug uru-supercopa; coleta temos (a Supercopa AUF-OFI segue falta: é outra competição)
+INVS-007,corrigido,competicoes.csv no e7eb66540: per-nac-copa-bicentenario slug per-copa-bicentenario; coleta temos
+INVS-008,corrigido,competicoes.csv no e7eb66540: per-nac-copa-de-la-liga slug per-copa-liga; coleta temos (camada 9)
+INVS-009,corrigido,competicoes.csv no e7eb66540: per-nac-torneo-del-inca slug per-torneo-inca; coleta temos; situacao extinto (D-278)
+INVS-010,corrigido,"competicoes.csv no e7eb66540: par-nac-supercopa-paraguay slug par-supercopa, inicio 2021, observação 'criada em 2019, 1ª edição em 2021'"
+INVS-011,corrigido,"competicoes.csv no e7eb66540: per-nac-supercopa-peruana slug per-supercopa; per-nac-copa-federacion parte_de per-nac-supercopa-peruana, slug per-supercopa, relacao 'II edição'"
+INVS-012,corrigido,"competicoes.csv no e7eb66540: arg-nac-copa-de-la-superliga slug arg-copa-superliga, fim 2020, observação '2020 abandonada'"
+INVS-013,corrigido,"competicoes.csv no e7eb66540: bol-nac-copa-bolivia slug bol-copa-liga, inicio 2023, situacao intermitente, observação '2022 sem edição / sem edição em 2024'"
+INVS-014,corrigido,"D-284: arg-nac-trofeo-de-campeones-de-la-superliga parte_de arg-nac-trofeo-de-campeones-de-la-liga-profesional, slug arg-trofeo-campeones; saiu da ordem"
+INVS-015,corrigido,"D-271: arg-nac-division-intermedia virou parte (1911-1926, parte_de arg-nac-primera-nacional, slug arg-2) e arg-nac-division-intermedia-1927-1932 parte com slug arg-3; nenhuma linha na lista; bate com o arg-2 (Intermedia 1911-1926) e o arg-3 (División Intermedia 1927-1932)"
+INVS-016,corrigido,"D-271: arg-nac-primera-c-metropolitana-1900-1910-e-1933-1985 parte, slug arg-3 (bate com o arg-3: Tercera 1900-1910 e 1933-1949, Amateur 1950-1961, Segunda 1962-1973, Primera C 1974-1985); a linha da lista fica 1911-atual (4º nível 1911-1932 e 1986-), o buraco 1933-1985 só na observação: ver IR2-N05"
+INVS-017,corrigido,"D-271: par-nac-primera-division-c-paraguay-1939-1996 parte, slug par-3 (bate com o par-3: Tercera 1939-1951, Segunda de Ascenso 1952-1996); a linha da lista começa em 1997"
+INVS-018,corrigido,"D-271: chi-nac-tercera-division-a-de-chile-1981-2011 parte, slug chi-3 (bate com o chi-3 1981-2011); a linha da lista começa em 2012 (o chi-3 de 2012 em diante é a Segunda Profesional: sem repetição)"
+INVS-019,corrigido,"competicoes.csv no e7eb66540: chi-nac-serie-b-profesional parte_de chi-nac-primera-b-de-chile, slug chi-2, relacao 'as 6 edições'; observação corrigida"
+INVS-020,corrigido,"competicoes.csv no e7eb66540: chi-nac-division-de-honor-amateur-divha parte_de chi-nac-primera-b-de-chile, slug chi-2, fim 1951, relacao 'Ascenso 1943-1948 e DIVHA 1949-1951' (bate com o chi-2)"
+INVS-021,corrigido,"competicoes.csv no e7eb66540: ven-nac-segunda-division-b-de-venezuela parte_de ven-nac-tercera-division-de-venezuela, slug ven-3 (2006/07 a 2011/12 no ven-3)"
+INVS-022,corrigido,"D-271: ven-nac-torneo-aspirantes-de-venezuela-1999-2005 parte, slug ven-3 (as 7 edições do ven-3); a linha da lista fica 1990-1995 'ajuste do ven-3, não competição nova', mas segue como competição da lista e está na camada 15 'times reservas': ver IR2-N03 e IR2-N04"
+INVS-023,corrigido,"D-271: ven-nac-segunda-division-amateur-de-venezuela-1944 parte, slug ven-2; a linha da lista fica 1939-1943 'ajuste do ven-2' (só 1939 existe): ver IR2-N04"
+INVS-024,corrigido,"D-271: per-nac-division-intermedia-1984-1985 parte, slug per-2 (bate com '1984 Intermedia' e '1985 Intermedia' do per-2); a linha fica 1986-1987 'ajuste do per-2': ver IR2-N04"
+INVS-025,corrigido,"D-271: per-nac-copa-peru-2006-2024 parte, slug per-3 (bate com o per-3 2006-2024; 2025-2026 do per-3 são a Liga 3); a linha da lista fica 1967-atual com o buraco 2006-2024 só na observação: ver IR2-N05"
+INVS-026,corrigido,"competicoes.csv no e7eb66540: ecu-nac-copa-ecuador-1970 parte_de ecu-nac-copa-ecuador, slug ecu-copa, relacao com a ressalva da FEF"
+INVS-027,corrigido,"D-272 aplicada: 523 linhas mudaram a divisao (ARG locais 238 e provinciais 8 -> 5; UFI 195 -> 5; PER departamentais 25 -> 5; ECU provinciais 23 -> 4; BOL Primera A 3, B 4, Ascenso 5, Interprovincial 3); texto x divisao sem conflito nas 526; amostra de 30 contra a pirâmide: ARG 8, PER 6 e BOL 5 batem; ECU 5 dão 4 (a es.wiki põe a fase provincial dentro do 3º nível: escolha aceitável); UFI 6 erradas (4º nível): IR2-N02; ordem refeita"
+INVS-028,corrigido,"competicoes.csv no e7eb66540: as partes listadas ganharam o slug do pai (arg-1, chi-1, bol-1, col-1, col-2, ecu-1, par-1, per-1, uru-1, ven-1); sobram outras com slug vazio que estão no pacote (Apertura/Clausura da Primera B chilena, Primera/Segunda Etapa do Equador): IR2-N06"
+INVS-029,corrigido,"competicoes.csv no e7eb66540: arg-nac-primera-b-metropolitana observação 'no projeto, 1899-1985 estão no arg-2 / o arg-3 é esta linha só de 1986/87 em diante'"
+INVS-030,corrigido,"competicoes.csv no e7eb66540: par-nac-primera-division-b-paraguay observação 'no projeto, 1910-1996 estão no par-2 / o par-3 é esta linha só de 1997 em diante'"
+INVS-031,corrigido,"competicoes.csv no e7eb66540: linha nova par-nac-campeonato-de-campeones-de-la-ufi (nacional, 3, liga, 1998-2007, extinto, RSSSF para3champ); camada 12, falta"
+INVS-032,corrigido,"competicoes.csv no e7eb66540: linha nova bol-nac-torneo-nacional-interprovincial (nacional, 3, 2011-2019, extinto, 'fora do pacote bol-3'); camada 12, falta"
+INVS-033,corrigido,"competicoes.csv no e7eb66540: linha nova bol-nac-torneo-play-off-de-la-liga (copa, 2008-2010, slug bol-torneo-play-off), coleta temos; os 84 pacotes da CONMEBOL têm linha"
+INVS-034,corrigido,"competicoes.csv no e7eb66540: conmebol-int-copa-pre-libertadores saiu; mundo-int-copa-pre-libertadores (pais MUNDO, internacional) na ordem do MUNDO, pos 15"
+INVS-035,corrigido,competicoes.csv no e7eb66540: per-nac-supercopa-movistar saiu; a observação da per-nac-supercopa-peruana registra a saída (amistoso para La República)
+INVS-036,corrigido,"ordem no e7eb66540: arg-nac-torneo-argentino-del-interior marca 'em andamento' (D-273), camada 8"
+INVS-037,corrigido,"ordem no e7eb66540: as 237 ligas locais argentinas e as 195 da UFI com a marca 'conjunto' (D-273); o guia, seção 6, diz que a coleta as pula"
+INVS-038,corrigido,"ordem no e7eb66540: 19 linhas bolivianas com a marca 'sem fonte' (9 Interprovinciales, 5 Primera B, 5 Primera de Ascenso); Interprovinciales com divisao 3"
+INVS-039,aberto,"competicoes.csv no e7eb66540: per-lma-liga-mayor-de-futbol-de-lima divisao 2, observação '2ª divisão de fato 1976-1982 / ajuste do per-2 ou coleta própria, decidir'; ordem: marca 'aguarda decisão' (camada 13); a escolha não foi feita nem perguntada: IR2-D1"
+INVS-040,corrigido,"competicoes.csv no e7eb66540: uru-nac-segunda-division-profesional-de-uruguay observação '1932-1934: Primera da Liga Amateur (no uru-2) / sem 2ª divisão em 1935'; detalhe: diz 'o uru-2 tem a de 1936', mas tem 1936-1941"
+INVS-041,corrigido,competicoes.csv no e7eb66540: col-nac-torneo-nacional-de-reservas observação '2002 jogado com a Primera B: os jogos já estão no col-2' (feito como sugerido; pela D-271 o ano devia virar parte: IR2-N07)
+INVS-042,corrigido,"GUIA-PARA-COLETA.md no e7eb66540, seção 3, slug: 'os estaduais de 1ª e de 2ª divisão levam bra-<uf>-1 e bra-<uf>-2 mesmo sem pacote ... slug reservado: o que vale é a coluna coleta' (a 2ª opção do achado)"
+INVS-043,corrigido,"competicoes.csv no e7eb66540: ven-nac-segunda-division-de-venezuela observação '1962: título de 2ª divisão (só o campeão), no ven-2'"
+INVS-044,corrigido,"competicoes.csv no e7eb66540: per-lma-liga-regional-de-lima-y-callao inicio 1941, observação '1941 e 1942 ... faltam no per-2: ajuste do pacote'"
+INVS-045,corrigido,competicoes.csv no e7eb66540: bol-nac-copa-bolivia e per-nac-copa-de-la-liga com 'copa da liga: o país não tem copa nacional aberta'; as duas agora na camada 9 (D-274: Peru e Bolívia sem copa)

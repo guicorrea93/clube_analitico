@@ -742,3 +742,22 @@ Abertos por dono: inventario 193, coleta-europa 141, coleta-asia 114, banco-pain
 
 `achados.csv` em 30/12 (11): 3773 achados, 648 abertos (117 altos, 226 médios, 305 baixos), 2599 corrigidos, 524 `nao-e-erro`, 2 `sem-prova`.
 Abertos por dono: inventario 193, coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-brasil 68, coleta-sulamerica 34, coleta-africa 20, coleta-concacaf 6.
+
+## 43. Inventário de competições: reconferência do e7eb66540 (30/12/2026)
+
+- **IR1 (UEFA), IR2 (CONMEBOL), IR3 (CAF e AFC), IR4 (CONCACAF, OFC e MUNDO), IR5 (a ordem e o guia):** dos 193 ids, 183
+  corrigidos, 2 `nao-e-erro` (INVF-007, INVR-019), 8 abertos; nenhuma regressão contra fc675a484. Achados novos: RC5-522 a 553
+  (3 altos: RC5-526 La Paz 1950-53 no bol-1, RC5-534 linha partida com a parte no meio, RC5-546 a camada 5 com 2ªs de ilha e
+  estaduais antes das 1ªs). O IR5-N08 (camada 7 com 545 linhas) não virou achado: D-299 manteve. O RC5-545 (nzl-1 2021) é da coleta
+  Oceania.
+- Conferido à mão: a Liga Alef e as ligas de ilha da ncl-2 não sobrepõem a parte (o IR3 tinha listado); Capital Premier, Central
+  Federation, Copa Perú e Primera C sobrepõem (juntados no RC5-534).
+- **Decisões:** D-297 (MUNDO em 4 passos), D-298 (2ªs extintas e copa de outra época logo depois da camada 7), D-299 (camada 7
+  como está), D-300 (copas sub-regionais da CONCACAF continentais), D-301 (linha com buraco: duas linhas), D-302 (Nepal própria,
+  camada 9), D-303 (Liga Mayor de Lima ajuste do per-2), D-304 (nzl-1 2021 sem campeão), D-305 (Championnat des Îles fora).
+- **Parecer:** a Oceania pode começar o 1º lote (se o Guilherme liberar); as outras confederações esperam os 6 altos do inventário
+  e a D-279 no plano (INVR-012, do Guilherme). Roteiro: `revisao/RC6/brutos/brief-inv-reconf-30-12.md`.
+- Recados: 30/12 ao inventário (2º) e à coleta Oceania (D-304). `revisao/RC6/consolidar.py` aceita o dono "inventario".
+
+`achados.csv` em 30/12 (12): 3805 achados, 495 abertos (55 altos, 166 médios, 274 baixos), 2782 corrigidos, 526 `nao-e-erro`, 2 `sem-prova`.
+Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-brasil 68, inventario 39, coleta-sulamerica 34, coleta-africa 20, coleta-concacaf 6, coleta-oceania 1.

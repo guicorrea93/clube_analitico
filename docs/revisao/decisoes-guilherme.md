@@ -229,6 +229,15 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-294 (Brasil, ES 1977, 30/12):** o "Grupo dos perdedores" (os 6 piores da 1ª fase; devolve 1 clube à fase final) é um nível abaixo do grupo dos vencedores, como a Repescagem da D-292: os eliminados do grupo dos vencedores ficam do 5º ao 9º, depois os do grupo dos perdedores. Ids: BR27-D1, RC5-491.
 - **D-295 (regra comum, alcance da D-268, 30/12):** a D-268 vale só quando os clubes comparados não jogaram as mesmas fases (o isento); aí contam só as fases que todos jogaram (a última de liga; no mata-mata, D-292). Sem isento fica a D-02 A, a campanha toda, e os mata-matas de turno contam. Vale também para o isento eliminado no mata-mata; a disputa do 3º lugar decide o 3º antes de qualquer conta. Ids: BR27-D2, BR27-N03, BR27-N04, BR27-N05.
 - **D-296 (regra comum, tabela de soma de pontos, 30/12):** a "Final Standings"/"Final Table" do modelo de pontos corridos da RSSSF (colunas PTS, M, W, D, L, GP, GA, GD, AVG), que só soma os pontos e põe o campeão em qualquer lugar, não é classificação final (D-74, D-263 item 4): vale a ordem calculada. Casos: BA 2011 e 2013, CE 2013, MA 2013, PA 2010 e 2011, PE 2013. Ids: BR28-D1, BR27-N01, RC5-490.
+- **D-297 (inventário, MUNDO, 30/12):** A ordem do agente "continentais e mundo" vai em 4 passos: 1º Mundial de Clubes, Intercontinental 1960-2004 e Intercontinental da FIFA; 2º as camadas 1 das confederações; 3º as outras intercontinentais oficiais (Copa Rio, Interamericana, Afro-Asian, Suruga, Supercopa de Campeones, Iberoamericana, Club Challenge, Octogonal) com as camadas 2; por fim as menores (árabes, Outre-Mer, Pre-Libertadores, Brion) junto da camada 6. O nome da camada do MUNDO deixa de ser "continentais oficiais ativas". Ids: IR5-D1, IR5-N02, IR5-N04.
+- **D-298 (inventário, nível de outra época, 30/12):** As 2ªs divisões nacionais extintas e a copa principal de cada época (lista à mão, como a COPA_PRINCIPAL) sobem para logo depois da camada 7; nas camadas 12 e 13 a copa deixa de ir atrás das ligas. Ids: IR1-D1, IR1-N01, IR5-D2, IR5-N03.
+- **D-299 (inventário, camada 7, 30/12):** Fica como está: as ligas regionais, estaduais e locais de 1ª divisão extintas que foram o topo do país (434, D-281) ficam na camada 7 com as 1ªs nacionais de outra época; Liechtenstein 1934-37 também na 7. Ids: IR5-D3, IR5-N08.
+- **D-300 (inventário, CONCACAF, 30/12):** As copas sub-regionais organizadas pela própria CONCACAF (Copa Centroamericana, Caribbean Cup, Caribbean Club Shield) são continentais oficiais: as ativas na camada 1, a CONCACAF League na 2; as de outras entidades (CECAFA, Golfo, UNAF...) ficam na 6. Ids: IR4-D3, IR4-N02.
+- **D-301 (inventário, linha partida com buraco, 30/12):** Quando a parte já coletada fica no meio, o resto vira duas linhas da lista, cada uma com anos seguidos e o período no nome (Bangui, Dhaka, Maekel, Capital Premier, Central Federation, Copa Perú, Primera C); a parte de um ano só no meio (Lesoto 1999, Laos 2000) fica com uma frase no guia: a observação dá o ano a pular. Ids: IR3-D2, IR3-N01, INVF-002, INVF-003, INVA-008.
+- **D-302 (inventário, Nepal, 30/12):** A ANFA National League é competição própria, sem a marca, na camada 9 (outros torneios nacionais); coletar 2011/12 e 2015 (2026 abandonada). Ids: IR3-D1, INVR-018.
+- **D-303 (inventário, Peru, 30/12):** A Liga Mayor de Fútbol de Lima 1976-1982 entra como ajuste do per-2 (2º nível de cada época), não como competição própria. Ids: IR2-D1, INVS-039.
+- **D-304 (Oceania, nzl-1 2021, 30/12):** As ligas regionais de 2021 (fase nacional cancelada) entram no nzl-1 como edição só com a fase regional e sem campeão, com a nota; ajuste da coleta Oceania. Ids: IR4-D1.
+- **D-305 (Oceania, ncl-1, 30/12):** O Championnat des Îles de 2001 a 2011 fica fora, como fase classificatória de ilha não coletada (como Bahamas e Ilhas Virgens Americanas); a relação passa a dizer "fora, decidido". Ids: IR4-D2.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -4128,6 +4137,22 @@ Respondidas em 30/12 pela recomendação. Provas: revisao/RC6/brutos/decisoes_BR
 | D-294 | Brasil, ES 1977 | O "Grupo dos perdedores" é um nível abaixo (repescagem, como a D-292) |
 | D-295 | regra comum, D-268 | Só quando há isento; sem isento, a campanha toda (D-02 A) com os mata-matas de turno; a disputa do 3º decide antes |
 | D-296 | regra comum, tabela da página | A "Final Standings" de soma de pontos (PTS/AVG) da RSSSF não é classificação final |
+
+## Decisões novas (30/12/2026, reconferência do inventário e7eb66540)
+
+Respondidas em 30/12 pela recomendação. Provas: revisao/RC6/brutos/decisoes_IR1.md a decisoes_IR5.md.
+
+| D | Assunto | Resposta |
+|---|---|---|
+| D-297 | inventário, MUNDO | a ordem do agente "continentais e mundo" vai em 4 passos: 1º Mundial de Clubes, Intercontinental 1960-2004 e Intercontinental da FIFA; 2º as camadas 1... |
+| D-298 | inventário, nível de outra época | as 2ªs divisões nacionais extintas e a copa principal de cada época (lista à mão, como a COPA_PRINCIPAL) sobem para logo depois da camada 7; nas camad... |
+| D-299 | inventário, camada 7 | fica como está: as ligas regionais, estaduais e locais de 1ª divisão extintas que foram o topo do país (434, D-281) ficam na camada 7 com as 1ªs nacio... |
+| D-300 | inventário, CONCACAF | as copas sub-regionais organizadas pela própria CONCACAF (Copa Centroamericana, Caribbean Cup, Caribbean Club Shield) são continentais oficiais: as at... |
+| D-301 | inventário, linha partida com buraco | quando a parte já coletada fica no meio, o resto vira duas linhas da lista, cada uma com anos seguidos e o período no nome (Bangui, Dhaka, Maekel, Cap... |
+| D-302 | inventário, Nepal | a ANFA National League é competição própria, sem a marca, na camada 9 (outros torneios nacionais); coletar 2011/12 e 2015 (2026 abandonada) |
+| D-303 | inventário, Peru | a Liga Mayor de Fútbol de Lima 1976-1982 entra como ajuste do per-2 (2º nível de cada época), não como competição própria |
+| D-304 | Oceania, nzl-1 2021 | as ligas regionais de 2021 (fase nacional cancelada) entram no nzl-1 como edição só com a fase regional e sem campeão, com a nota; ajuste da coleta Oc... |
+| D-305 | Oceania, ncl-1 | o Championnat des Îles de 2001 a 2011 fica fora, como fase classificatória de ilha não coletada (como Bahamas e Ilhas Virgens Americanas); a relação p... |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 
