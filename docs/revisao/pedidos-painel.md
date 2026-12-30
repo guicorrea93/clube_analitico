@@ -1307,3 +1307,21 @@ A checagem nova foi testada com um "NaN" posto de propósito numa tela, e acusou
   - Mudaram também os artilheiros da tah-copa e a cobertura de autores da tah-2.
 - **Fora:** a ncl-2 (D-227).
 - **Teste:** testar_telas com 586 telas, 0 erro (todas as abas das 10 e duas de cada uma das outras 198).
+
+## Agente 1 (30/12/2026): 8º recado da revisão de 29/12 (RC5-426 e Brasil pelo fa589a5a9)
+
+- **Brasil, pelo fa589a5a9:** recarregadas bra-sp-1 e bra-to-1, "-> OK", nenhum clube novo.
+  - Nenhum campeão, vice ou 3º mudou. Mudaram os jogos, os artilheiros e, na bra-to-1, algumas linhas da tabela.
+  - Todo o resto do Brasil espera, como pedido: RN, RO, A2, Séries C e D, Copa do Brasil, MT 1942 e as renomeações de
+    clubes.
+- **RC5-426:** sem pontuação na fonte (EDS.pv vazio), o Duelo conta vitórias.
+  - A barra mostra o número de vitórias, e a dica traz "1 V · 0 E · 0 D".
+  - A nota diz "Vitórias contra os N adversários que os dois enfrentaram (a fonte não dá a pontuação)" e "venceu mais
+    contra".
+  - Com pontuação, nada muda.
+  - No navegador: fij-copa 1991 (Ba FC × Labasa "1 V · 0 E · 0 D"), kir-1 1984, jpn-1 1993 e bra-sp-1 2024 (com
+    pontos).
+- **Fora, sem mudança:** chn-1, as 8 da América do Sul que esperam, ncl-2 e a Europa nova.
+- **Teste:** testar_telas com 789 telas, 0 erro:
+  - 450: todas as abas das 2 recarregadas e duas telas de cada uma das outras;
+  - 339: o Duelo de todas as edições sem pontuação com jogos.

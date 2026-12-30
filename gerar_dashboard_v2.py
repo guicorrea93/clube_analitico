@@ -2664,11 +2664,14 @@ function corridaPosicoes(id, medalhas) {
     dlA.value = ia; dlB.value = ib;
     const res = document.getElementById('dl-resumo'), graf = document.getElementById('dl-grafico');
     if (!e.jogos.length || nomes.length < 2) { res.innerHTML = '<p class="cp-nota">Esta edição não tem jogos registrados, só a tabela final.</p>'; graf.innerHTML = ''; return; }
-    const contra = eu => { const pts = {}, js = {};   // adversário -> pontos e a lista dos jogos
+    // sem pontuação na fonte (pv vazio): o Duelo conta vitórias, e a dica dá V, E e D (RC5-426)
+    const semP = e.pv == null, ved = {};
+    const contra = eu => { const pts = {}, js = {}, vd = ved[eu] = {};   // adversário -> pontos (ou vitórias) e a lista dos jogos
       for (const [g, mi, vi, gm, gv, sg, pen] of e.jogos) {
         if (gm == null || (mi !== eu && vi !== eu)) continue;
         const casa = mi === eu, adv = casa ? vi : mi, meus = casa ? gm : gv, deles = casa ? gv : gm;
-        pts[adv] = (pts[adv] || 0) + (meus > deles ? e.pv : meus === deles ? (e.pe ?? 1) : (e.pd ?? 0));
+        pts[adv] = (pts[adv] || 0) + (semP ? +(meus > deles) : meus > deles ? e.pv : meus === deles ? (e.pe ?? 1) : (e.pd ?? 0));
+        const x = vd[adv] = vd[adv] || [0, 0, 0]; x[meus > deles ? 0 : meus === deles ? 1 : 2]++;
         (js[adv] = js[adv] || []).push(meus + ' × ' + deles + (casa ? ' em casa' : ' fora') + (pen ? ' (pênaltis)' : '') + ' · ' + e.grupos[g]);
       }
       return [pts, js]; };
@@ -2676,21 +2679,23 @@ function corridaPosicoes(id, medalhas) {
     const advs = t.map((_, k) => k).filter(k => k !== ia && k !== ib && (ja[k] || jb[k]));
     const max = Math.max(1, ...advs.map(k => Math.max(pa[k] || 0, pb[k] || 0)), pa[ib] || 0, pb[ia] || 0);
     let cA = corDe(duA), cB = corDe(duB); if (cA === cB) cB = '#8a8f8a';
-    const barra = (lado, quem, adv, pts, js, c) => js
-      ? '<div class="dl-barra ' + lado + '" data-dica="' + esc('<b>' + esc(nE(quem)) + ' × ' + esc(nE(adv)) + '</b><br>' + js.join('<br>') + '<br><b>' + pts + (pts === 1 ? ' ponto' : ' pontos') + '</b>') + '">' +
+    const total = (pts, x) => semP ? x[0] + ' V · ' + x[1] + ' E · ' + x[2] + ' D' : pts + (pts === 1 ? ' ponto' : ' pontos');
+    const barra = (lado, quem, adv, pts, js, c, x) => js
+      ? '<div class="dl-barra ' + lado + '" data-dica="' + esc('<b>' + esc(nE(quem)) + ' × ' + esc(nE(adv)) + '</b><br>' + js.join('<br>') + '<br><b>' + total(pts, x) + '</b>') + '">' +
         '<i style="width:' + (100 * pts / max) + '%;background:' + c + '"></i><b>' + pts + '</b></div>'
       : '<div class="dl-barra ' + lado + ' vazio"><span>não jogaram</span></div>';
     const linha = (k, rotulo) => { const kb = rotulo ? ia : k;   // "Entre eles": o lado de B é contra A
-      return '<div class="dl-linha' + (rotulo ? ' dl-entre' : '') + '">' + barra('a', duA, rotulo ? duB : t[k][0], pa[k] || 0, ja[k], cA) +
+      return '<div class="dl-linha' + (rotulo ? ' dl-entre' : '') + '">' + barra('a', duA, rotulo ? duB : t[k][0], pa[k] || 0, ja[k], cA, (ved[ia] || {})[k]) +
       '<div class="dl-adv">' + (rotulo ? '<b>' + rotulo + '</b>' : '<span class="n">' + (t[k][1] == null ? '—' : t[k][1] + 'º') + '</span>' + escP(t[k][0], true) + '<b>' + esc(nE(t[k][0])) + '</b>') + '</div>' +
-      barra('b', duB, rotulo ? duA : t[k][0], pb[kb] || 0, jb[kb], cB) + '</div>'; };
+      barra('b', duB, rotulo ? duA : t[k][0], pb[kb] || 0, jb[kb], cB, (ved[ib] || {})[kb]) + '</div>'; };
     const comuns = advs.filter(k => ja[k] && jb[k]);
     const tA = comuns.reduce((s, k) => s + (pa[k] || 0), 0), tB = comuns.reduce((s, k) => s + (pb[k] || 0), 0);
     const mA = comuns.filter(k => (pa[k] || 0) > (pb[k] || 0)).length, mB = comuns.filter(k => (pb[k] || 0) > (pa[k] || 0)).length;
     const q = n => n + (n === 1 ? ' adversário' : ' adversários');
     res.innerHTML = '<div class="dl-placar"><span class="dl-q">' + escP(duA, true) + '<b>' + esc(nE(duA)) + '</b></span><b class="dl-num">' + tA + ' × ' + tB + '</b>' +
       '<span class="dl-q">' + escP(duB, true) + '<b>' + esc(nE(duB)) + '</b></span></div>' +
-      '<p class="cp-nota">Pontos contra os ' + q(comuns.length) + ' que os dois enfrentaram. ' + esc(nE(duA)) + ' fez mais pontos contra ' + q(mA) + ', ' +
+      '<p class="cp-nota">' + (semP ? 'Vitórias' : 'Pontos') + ' contra os ' + q(comuns.length) + ' que os dois enfrentaram' + (semP ? ' (a fonte não dá a pontuação)' : '') + '. ' +
+      esc(nE(duA)) + (semP ? ' venceu mais' : ' fez mais pontos') + ' contra ' + q(mA) + ', ' +
       esc(nE(duB)) + ' contra ' + q(mB) + (comuns.length - mA - mB ? ', e empataram em ' + (comuns.length - mA - mB) : '') + '.</p>';
     graf.innerHTML = '<div class="dl-linha dl-cab"><div class="dl-q a">' + esc(nE(duA)) + escP(duA, true) + '</div><div class="dl-adv"></div><div class="dl-q b">' + escP(duB, true) + esc(nE(duB)) + '</div></div>' +
       ((ja[ib] || jb[ia]) ? linha(ib, 'Entre eles') : '') + advs.map(k => linha(k)).join('');
