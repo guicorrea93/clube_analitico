@@ -64,11 +64,14 @@ temporadas com o nome dele, "Najip" e "Najip-Bakes"; a federação, decisão do 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogos anulados de quem desistiu fora da tabela e dos
 jogos (2005/06 o DPMM, 12 jogos e um jogo dado; 2007/08 o Kasuka, 18; 2014 o Majra, 8), na observação da edição;
 resultados sem placar ("bt", "-", "n/p", "abd") fora dos jogos, na observação; jogo abandonado e completado depois
-("[remaining 33']", 2018/19, 2023 e 2024/25) com o placar final; jogo repetido ("[replay]") no lugar do abandonado.
-Jogos: a RSSSF (com a data; a data incerta, como "[Jul 30?]", fica com a nota; o ano pela temporada, em
+("[remaining 33']", 2018/19, 2023 e 2024/25) é um jogo só, com o placar final, a data do início e "suspenso em ... e
+completado em ..." (D-259); jogo repetido ("[replay]") no lugar do abandonado. Jogos: a RSSSF (com a data; o dia com
+"?", como "[Jul 30?]", fica, com "data incerta (a página: 30/07?)" (D-246); o jogo com só o intervalo ("[Jun 21,22]",
+"[Jan 19 or 20]") fica sem data, com "data entre ... (a página dá só o intervalo)" (D-228); o ano pela temporada, em
 `ler_rsssf.JANELA`). O mando: o da lista da RSSSF (a liga joga em poucos estádios, e a lista às vezes põe o mesmo clube
 na frente nos dois jogos do par; a observação da edição diz quais). Classificação: a tabela final da RSSSF (ou a do
-abandono), com o campeão em cima; em 2002 e 2003, a 2ª fase e depois os eliminados na 1ª. Pontos por vitória: 3.
+abandono), com o campeão em cima; em 2002 e 2003, a 2ª fase e depois os eliminados na 1ª, pelos pontos da 1ª fase
+(grupos do mesmo tamanho), saldo e gols pró (D-263). Pontos por vitória: 3.
 Artilheiro: o publicado (RSSSF ou Wikipédia).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições de tabela única; nas de

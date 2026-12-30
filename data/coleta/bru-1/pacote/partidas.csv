@@ -9,15 +9,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0008,2002,Primeira fase,Grupo A,3,2002-07-21,,AH United,Bandaran KB,6,2,,,,,,,RSSSF,brunei02,,
 2002-0009,2002,Primeira fase,Grupo A,3,2002-07-21,,MS PPDB,Pesaka,0,1,,,,,,,RSSSF,brunei02,,
 2002-0010,2002,Primeira fase,Grupo A,3,2002-07-21,,IBM Bukok,Wijaya,2,4,,,,,,,RSSSF,brunei02,,
-2002-0011,2002,Primeira fase,Grupo A,4,2002-07-30,,IBM Bukok,Pesaka,2,1,,,,,,,RSSSF,brunei02,,"data incerta na RSSSF: ""[Jul 30?]"""
+2002-0011,2002,Primeira fase,Grupo A,4,2002-07-30,,IBM Bukok,Pesaka,2,1,,,,,,,RSSSF,brunei02,,data incerta (a página: 30/07?)
 2002-0012,2002,Primeira fase,Grupo A,5,2002-08-04,,IBM Bukok,Mulaut,0,0,,,,,,,RSSSF,brunei02,,
 2002-0013,2002,Primeira fase,Grupo A,5,2002-08-04,,AH United,MS PPDB,7,0,,,,,,,RSSSF,brunei02,,
 2002-0014,2002,Primeira fase,Grupo A,5,2002-08-04,,Wijaya,Kasuka,3,0,,,,,,,RSSSF,brunei02,,
 2002-0015,2002,Primeira fase,Grupo A,5,2002-08-04,,Pesaka,Bandaran KB,3,1,,,,,,,RSSSF,brunei02,,
-2002-0016,2002,Primeira fase,Grupo A,6,2002-08-10,,AH United,Wijaya,2,2,,,,,,,RSSSF,brunei02,,"data incerta na RSSSF: ""[Aug 10?]"""
-2002-0017,2002,Primeira fase,Grupo A,6,2002-08-10,,Mulaut,MS PPDB,2,1,,,,,,,RSSSF,brunei02,,"data incerta na RSSSF: ""[Aug 10?]"""
-2002-0018,2002,Primeira fase,Grupo A,6,2002-08-10,,Kasuka,Pesaka,1,0,,,,,,,RSSSF,brunei02,,"data incerta na RSSSF: ""[Aug 10?]"""
-2002-0019,2002,Primeira fase,Grupo A,6,2002-08-10,,IBM Bukok,Bandaran KB,10,0,,,,,,,RSSSF,brunei02,,"data incerta na RSSSF: ""[Aug 10?]"""
+2002-0016,2002,Primeira fase,Grupo A,6,2002-08-10,,AH United,Wijaya,2,2,,,,,,,RSSSF,brunei02,,data incerta (a página: 10/08?)
+2002-0017,2002,Primeira fase,Grupo A,6,2002-08-10,,Mulaut,MS PPDB,2,1,,,,,,,RSSSF,brunei02,,data incerta (a página: 10/08?)
+2002-0018,2002,Primeira fase,Grupo A,6,2002-08-10,,Kasuka,Pesaka,1,0,,,,,,,RSSSF,brunei02,,data incerta (a página: 10/08?)
+2002-0019,2002,Primeira fase,Grupo A,6,2002-08-10,,IBM Bukok,Bandaran KB,10,0,,,,,,,RSSSF,brunei02,,data incerta (a página: 10/08?)
 2002-0020,2002,Primeira fase,Grupo A,7,2002-08-30,,Kasuka,IBM Bukok,11,1,,,,,,,RSSSF,brunei02,,
 2002-0021,2002,Primeira fase,Grupo B,1,2002-07-07,,Kilanas,Jerudong,0,3,,,,,,,RSSSF,brunei02,,
 2002-0022,2002,Primeira fase,Grupo B,1,2002-07-07,,Kamudi,Mengellela,1,1,,,,,,,RSSSF,brunei02,,
@@ -46,9 +46,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0045,2002,Primeira fase,Grupo B,7,2002-08-23,,Kamudi,Kilanas,2,0,,,,,,,RSSSF,brunei02,,
 2002-0046,2002,Primeira fase,Grupo B,7,2002-08-28,,DPMM,Jerudong,1,0,,,,,,,RSSSF,brunei02,,
 2002-0047,2002,Primeira fase,Grupo B,7,2002-08-28,,Mengellela,Kota Ranger,0,5,,,,,,,RSSSF,brunei02,,
-2002-0048,2002,Segunda fase,,1,2002-09-06,,AH United,Kasuka,5,0,,,,,,,RSSSF,brunei02,,"data incerta na RSSSF: ""[Sep 6?]"""
-2002-0049,2002,Segunda fase,,2,2002-09-13,,Kasuka,Jerudong,3,0,,,,,,,RSSSF,brunei02,,"data incerta na RSSSF: ""[Sep 13?]"""
-2002-0050,2002,Segunda fase,,2,2002-09-13,,Pesaka,MS ABDB,1,3,,,,,,,RSSSF,brunei02,,"data incerta na RSSSF: ""[Sep 13?]"""
+2002-0048,2002,Segunda fase,,1,2002-09-06,,AH United,Kasuka,5,0,,,,,,,RSSSF,brunei02,,data incerta (a página: 06/09?)
+2002-0049,2002,Segunda fase,,2,2002-09-13,,Kasuka,Jerudong,3,0,,,,,,,RSSSF,brunei02,,data incerta (a página: 13/09?)
+2002-0050,2002,Segunda fase,,2,2002-09-13,,Pesaka,MS ABDB,1,3,,,,,,,RSSSF,brunei02,,data incerta (a página: 13/09?)
 2002-0051,2002,Segunda fase,,,2002-10-09,,DPMM,Jerudong,5,2,,,,,,,RSSSF,brunei02,,
 2002-0052,2002,Segunda fase,,,2002-10-14,,DPMM,Pesaka,4,1,,,,,,,RSSSF,brunei02,,
 2002-0053,2002,Segunda fase,,5,2002-10-18,,Kasuka,Kota Ranger,5,0,,,,,,,RSSSF,brunei02,,
@@ -63,12 +63,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2002-0062,2002,Segunda fase,,7,2002-10-25,,DPMM,Kasuka,4,2,,,,,,,RSSSF,brunei02,,
 2002-0063,2002,Segunda fase,,7,2002-10-25,,MS ABDB,AH United,0,0,,,,,,,RSSSF,brunei02,,
 2002-0064,2002,Segunda fase,,7,2002-10-27,,DPMM,MS ABDB,4,3,,,,,,,RSSSF,brunei02,,
-2002-0065,2002,Segunda fase,,7,2002-10-29,,MS ABDB,Kota Ranger,3,2,,,,,,,RSSSF,brunei02,,"data incerta na RSSSF: ""[Oct 29?]"""
+2002-0065,2002,Segunda fase,,7,2002-10-29,,MS ABDB,Kota Ranger,3,2,,,,,,,RSSSF,brunei02,,data incerta (a página: 29/10?)
 2002-0066,2002,Segunda fase,,7,2002-11-01,,DPMM,Kota Ranger,5,1,,,,,,,RSSSF,brunei02,,
 2003-0001,2003,Primeira fase,Grupo A,1,2003-05-16,,Jerudong,Kota Ranger,1,0,,,,,,,RSSSF,brunei03,,
 2003-0002,2003,Primeira fase,Grupo A,1,2003-05-17,,Sabina,Lun Bawang,6,0,,,,,,,RSSSF,brunei03,,
 2003-0003,2003,Primeira fase,Grupo A,1,2003-05-18,,Sengkurong,Mulaut,2,1,,,,,,,RSSSF,brunei03,,"divergência na RSSSF: ""also reported 1-0"""
-2003-0004,2003,Primeira fase,Grupo A,1,2003-05-18,,IBM Bukok,Bandaran KB,1,2,,,,,,,RSSSF,brunei03,,"data incerta na RSSSF: ""[May 18?]"""
+2003-0004,2003,Primeira fase,Grupo A,1,2003-05-18,,IBM Bukok,Bandaran KB,1,2,,,,,,,RSSSF,brunei03,,data incerta (a página: 18/05?)
 2003-0005,2003,Primeira fase,Grupo A,1,2003-05-20,,DPMM,AH United,1,2,,,,,,,RSSSF,brunei03,,
 2003-0006,2003,Primeira fase,Grupo A,2,2003-05-21,,Kota Ranger,Sengkurong,1,1,,,,,,,RSSSF,brunei03,,
 2003-0007,2003,Primeira fase,Grupo A,2,2003-05-24,,AH United,IBM Bukok,4,0,,,,,,,RSSSF,brunei03,,
@@ -93,9 +93,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0026,2003,Primeira fase,Grupo A,6,2003-06-17,,DPMM,Kota Ranger,4,1,,,,,,,RSSSF,brunei03,,
 2003-0027,2003,Primeira fase,Grupo A,6,2003-06-18,,Sabina,Jerudong,1,1,,,,,,,RSSSF,brunei03,,
 2003-0028,2003,Primeira fase,Grupo A,6,2003-06-18,,AH United,Bandaran KB,1,0,,,,,,,RSSSF,brunei03,,
-2003-0029,2003,Primeira fase,Grupo A,,2003-06-21,,Sengkurong,IBM Bukok,6,0,,,,,,,RSSSF,brunei03,,"data incerta na RSSSF: ""[Jun 21,22]"""
-2003-0030,2003,Primeira fase,Grupo A,,2003-06-21,,Kota Ranger,Lun Bawang,5,1,,,,,,,RSSSF,brunei03,,"data incerta na RSSSF: ""[Jun 21,22]"""
-2003-0031,2003,Primeira fase,Grupo A,,2003-06-21,,DPMM,Bandaran KB,3,0,,,,,,,RSSSF,brunei03,,"data incerta na RSSSF: ""[Jun 21,22]"""
+2003-0029,2003,Primeira fase,Grupo A,,,,Sengkurong,IBM Bukok,6,0,,,,,,,RSSSF,brunei03,,data entre 21 e 22/06 (a página dá só o intervalo)
+2003-0030,2003,Primeira fase,Grupo A,,,,Kota Ranger,Lun Bawang,5,1,,,,,,,RSSSF,brunei03,,data entre 21 e 22/06 (a página dá só o intervalo)
+2003-0031,2003,Primeira fase,Grupo A,,,,DPMM,Bandaran KB,3,0,,,,,,,RSSSF,brunei03,,data entre 21 e 22/06 (a página dá só o intervalo)
 2003-0032,2003,Primeira fase,Grupo A,,2003-06-25,,AH United,Mulaut,4,4,,,,,,,RSSSF,brunei03,,
 2003-0033,2003,Primeira fase,Grupo A,,2003-06-25,,Sabina,Sengkurong,1,2,,,,,,,RSSSF,brunei03,,
 2003-0034,2003,Primeira fase,Grupo A,,2003-06-29,,Mulaut,IBM Bukok,4,0,,,,,,,RSSSF,brunei03,,
@@ -110,11 +110,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0043,2003,Primeira fase,Grupo A,,2003-07-18,,AH United,Lun Bawang,4,0,,,,,,,RSSSF,brunei03,,
 2003-0044,2003,Primeira fase,Grupo A,,,,Mulaut,Bandaran KB,0,0,,,,,,,RSSSF,brunei03,,"sem data na RSSSF (""[date unknown]"")"
 2003-0045,2003,Primeira fase,Grupo B,1,2003-05-18,,QAF,Persatuan AKSE,4,0,,,,,,,RSSSF,brunei03,,
-2003-0046,2003,Primeira fase,Grupo B,1,2003-05-18,,Kasuka,Pesaka,3,1,,,,,,,RSSSF,brunei03,,"data incerta na RSSSF: ""[May 18?]"""
-2003-0047,2003,Primeira fase,Grupo B,1,2003-05-18,,Indera,Kilanas,4,0,,,,,,,RSSSF,brunei03,,"data incerta na RSSSF: ""[May 18?]"""
-2003-0048,2003,Primeira fase,Grupo B,1,2003-05-18,,Kamudi,Mengellela,3,4,,,,,,,RSSSF,brunei03,,"data incerta na RSSSF: ""[May 18?]"""
+2003-0046,2003,Primeira fase,Grupo B,1,2003-05-18,,Kasuka,Pesaka,3,1,,,,,,,RSSSF,brunei03,,data incerta (a página: 18/05?)
+2003-0047,2003,Primeira fase,Grupo B,1,2003-05-18,,Indera,Kilanas,4,0,,,,,,,RSSSF,brunei03,,data incerta (a página: 18/05?)
+2003-0048,2003,Primeira fase,Grupo B,1,2003-05-18,,Kamudi,Mengellela,3,4,,,,,,,RSSSF,brunei03,,data incerta (a página: 18/05?)
 2003-0049,2003,Primeira fase,Grupo B,1,2003-05-21,,MS ABDB,Wijaya,1,2,,,,,,,RSSSF,brunei03,,
-2003-0050,2003,Primeira fase,Grupo B,2,2003-05-23,,QAF,MS ABDB,1,0,,,,,,,RSSSF,brunei03,,"data incerta na RSSSF: ""[May 23?]"""
+2003-0050,2003,Primeira fase,Grupo B,2,2003-05-23,,QAF,MS ABDB,1,0,,,,,,,RSSSF,brunei03,,data incerta (a página: 23/05?)
 2003-0051,2003,Primeira fase,Grupo B,2,2003-05-24,,Wijaya,Kilanas,4,1,,,,,,,RSSSF,brunei03,,
 2003-0052,2003,Primeira fase,Grupo B,2,2003-05-24,,Mengellela,Kasuka,0,6,,,,,,,RSSSF,brunei03,,
 2003-0053,2003,Primeira fase,Grupo B,2,2003-05-25,,Indera,Persatuan AKSE,4,2,,,,,,,RSSSF,brunei03,,
@@ -139,17 +139,17 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0072,2003,Primeira fase,Grupo B,6,2003-06-16,,Indera,Mengellela,1,1,,,,,,,RSSSF,brunei03,,
 2003-0073,2003,Primeira fase,Grupo B,6,2003-06-16,,Wijaya,QAF,3,2,,,,,,,RSSSF,brunei03,,
 2003-0074,2003,Primeira fase,Grupo B,6,2003-06-17,,Kasuka,Persatuan AKSE,3,1,,,,,,,RSSSF,brunei03,,
-2003-0075,2003,Primeira fase,Grupo B,5,2003-06-21,,Persatuan AKSE,Mengellela,6,0,,,,,,,RSSSF,brunei03,,"data incerta na RSSSF: ""[Jun 21,22?]"""
-2003-0076,2003,Primeira fase,Grupo B,,2003-06-24,,Kasuka,Kilanas,4,2,,,,,,,RSSSF,brunei03,,"data incerta na RSSSF: ""[Jun 24?]"""
-2003-0077,2003,Primeira fase,Grupo B,,2003-06-24,,Wijaya,Indera,1,0,,,,,,,RSSSF,brunei03,,"data incerta na RSSSF: ""[Jun 24?]"""
+2003-0075,2003,Primeira fase,Grupo B,5,,,Persatuan AKSE,Mengellela,6,0,,,,,,,RSSSF,brunei03,,data entre 21 e 22/06 (a página dá só o intervalo)
+2003-0076,2003,Primeira fase,Grupo B,,2003-06-24,,Kasuka,Kilanas,4,2,,,,,,,RSSSF,brunei03,,data incerta (a página: 24/06?)
+2003-0077,2003,Primeira fase,Grupo B,,2003-06-24,,Wijaya,Indera,1,0,,,,,,,RSSSF,brunei03,,data incerta (a página: 24/06?)
 2003-0078,2003,Primeira fase,Grupo B,,2003-06-29,,QAF,Mengellela,5,0,,,,,,,RSSSF,brunei03,,
 2003-0079,2003,Primeira fase,Grupo B,,2003-06-29,,Kamudi,Persatuan AKSE,3,2,,,,,,,RSSSF,brunei03,,
 2003-0080,2003,Primeira fase,Grupo B,,2003-06-30,,MS ABDB,Kasuka,1,0,,,,,,,RSSSF,brunei03,,
 2003-0081,2003,Primeira fase,Grupo B,,2003-07-04,,MS ABDB,Pesaka,3,0,,,,,,,RSSSF,brunei03,,
 2003-0082,2003,Primeira fase,Grupo B,,2003-07-04,,Wijaya,Mengellela,8,1,,,,,,,RSSSF,brunei03,,
 2003-0083,2003,Primeira fase,Grupo B,,2003-07-05,,Indera,Kamudi,4,0,,,,,,,RSSSF,brunei03,,
-2003-0084,2003,Primeira fase,Grupo B,,2003-07-05,,Persatuan AKSE,Pesaka,3,2,,,,,,,RSSSF,brunei03,,"data incerta na RSSSF: ""[Jul 5,6]"""
-2003-0085,2003,Primeira fase,Grupo B,,2003-07-05,,Kilanas,Mengellela,1,0,,,,,,,RSSSF,brunei03,,"data incerta na RSSSF: ""[Jul 5,6]"""
+2003-0084,2003,Primeira fase,Grupo B,,,,Persatuan AKSE,Pesaka,3,2,,,,,,,RSSSF,brunei03,,data entre 5 e 6/07 (a página dá só o intervalo)
+2003-0085,2003,Primeira fase,Grupo B,,,,Kilanas,Mengellela,1,0,,,,,,,RSSSF,brunei03,,data entre 5 e 6/07 (a página dá só o intervalo)
 2003-0086,2003,Primeira fase,Grupo B,,2003-07-08,,Kasuka,Kamudi,4,1,,,,,,,RSSSF,brunei03,,
 2003-0087,2003,Primeira fase,Grupo B,,2003-07-09,,QAF,Indera,1,5,,,,,,,RSSSF,brunei03,,
 2003-0088,2003,Primeira fase,Grupo B,,2003-07-09,,Persatuan AKSE,MS ABDB,2,5,,,,,,,RSSSF,brunei03,,
@@ -228,8 +228,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0028,2004,Liga,,6,2004-07-09,,DPMM,Jerudong,8,0,,,,,,,RSSSF,brunei04,,
 2004-0029,2004,Liga,,6,2004-07-09,,Indera,MS ABDB,3,3,,,,,,,RSSSF,brunei04,,
 2004-0030,2004,Liga,,6,2004-07-09,,Wijaya,AH United,1,3,,,,,,,RSSSF,brunei04,,
-2004-0031,2004,Liga,,7,2004-07-11,,Kasuka,Wijaya,1,3,,,,,,,RSSSF,brunei04,,"data incerta na RSSSF: ""[Jul 11,12?]"""
-2004-0032,2004,Liga,,7,2004-07-11,,Jerudong,Kota Ranger,2,1,,,,,,,RSSSF,brunei04,,"data incerta na RSSSF: ""[Jul 11,12?]"""
+2004-0031,2004,Liga,,7,,,Kasuka,Wijaya,1,3,,,,,,,RSSSF,brunei04,,data entre 11 e 12/07 (a página dá só o intervalo)
+2004-0032,2004,Liga,,7,,,Jerudong,Kota Ranger,2,1,,,,,,,RSSSF,brunei04,,data entre 11 e 12/07 (a página dá só o intervalo)
 2004-0033,2004,Liga,,7,2004-07-13,,Indera,DPMM,0,6,,,,,,,RSSSF,brunei04,,
 2004-0034,2004,Liga,,7,2004-07-13,,AH United,MS ABDB,1,1,,,,,,,RSSSF,brunei04,,
 2004-0035,2004,Liga,,8,2004-07-18,,DPMM,MS ABDB,5,2,,,,,,,RSSSF,brunei04,,
@@ -259,11 +259,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0059,2004,Liga,,13,2004-09-14,,Kota Ranger,QAF,0,7,,,,,,,RSSSF,brunei04,,
 2004-0060,2004,Liga,,13,2004-09-14,,Kasuka,Sengkurong,1,1,,,,,,,RSSSF,brunei04,,
 2004-0061,2004,Liga,,13,2004-09-15,,Jerudong,DPMM,0,5,,,,,,,RSSSF,brunei04,,
-2004-0062,2004,Liga,,14,2004-09-17,,Sengkurong,AH United,0,4,,,,,,,RSSSF,brunei04,,"data incerta na RSSSF: ""[Sep 17?]"""
-2004-0063,2004,Liga,,14,2004-09-17,,MS ABDB,Wijaya,3,1,,,,,,,RSSSF,brunei04,,"data incerta na RSSSF: ""[Sep 17?]"""
-2004-0064,2004,Liga,,14,2004-09-17,,Indera,Kota Ranger,2,1,,,,,,,RSSSF,brunei04,,"data incerta na RSSSF: ""[Sep 17?]"""
-2004-0065,2004,Liga,,14,2004-09-18,,Kasuka,Jerudong,4,3,,,,,,,RSSSF,brunei04,,"data incerta na RSSSF: ""[Sep 18?]"""
-2004-0066,2004,Liga,,15,2004-09-21,,Kota Ranger,MS ABDB,0,3,,,,,,,RSSSF,brunei04,,"data incerta na RSSSF: ""[Sep 21?]"""
+2004-0062,2004,Liga,,14,2004-09-17,,Sengkurong,AH United,0,4,,,,,,,RSSSF,brunei04,,data incerta (a página: 17/09?)
+2004-0063,2004,Liga,,14,2004-09-17,,MS ABDB,Wijaya,3,1,,,,,,,RSSSF,brunei04,,data incerta (a página: 17/09?)
+2004-0064,2004,Liga,,14,2004-09-17,,Indera,Kota Ranger,2,1,,,,,,,RSSSF,brunei04,,data incerta (a página: 17/09?)
+2004-0065,2004,Liga,,14,2004-09-18,,Kasuka,Jerudong,4,3,,,,,,,RSSSF,brunei04,,data incerta (a página: 18/09?)
+2004-0066,2004,Liga,,15,2004-09-21,,Kota Ranger,MS ABDB,0,3,,,,,,,RSSSF,brunei04,,data incerta (a página: 21/09?)
 2004-0067,2004,Liga,,15,2004-09-24,,DPMM,Sengkurong,3,0,,,,,,,RSSSF,brunei04,,
 2004-0068,2004,Liga,,15,2004-09-24,,Wijaya,Jerudong,2,3,,,,,,,RSSSF,brunei04,,
 2004-0069,2004,Liga,,15,2004-09-24,,Indera,QAF,1,2,,,,,,,RSSSF,brunei04,,
@@ -310,7 +310,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200506-0020,2005/06,Liga,,7,2005-07-01,,MS ABDB,Jerudong,4,0,,,,,,,RSSSF,brunei05,,
 200506-0021,2005/06,Liga,,7,2005-07-01,,QAF,Wijaya,2,2,,,,,,,RSSSF,brunei05,,
 200506-0022,2005/06,Liga,,8,2005-07-05,,QAF,MS ABDB,1,1,,,,,,,RSSSF,brunei05,,
-200506-0023,2005/06,Liga,,8,2005-07-06,,NBT,Indera,3,1,,,,,,,RSSSF,brunei05,,"data incerta na RSSSF: ""[Jul 6,7?; inferred, home/away unclear]"""
+200506-0023,2005/06,Liga,,8,,,NBT,Indera,3,1,,,,,,,RSSSF,brunei05,,"data entre 6 e 7/07 (a página dá só o intervalo); RSSSF: ""inferred, home/away unclear"""
 200506-0024,2005/06,Liga,,8,2005-07-08,,Jerudong,Bandaran KB,4,3,,,,,,,RSSSF,brunei05,,
 200506-0025,2005/06,Liga,,8,2005-07-08,,AH United,Kasuka,3,1,,,,,,,RSSSF,brunei05,,
 200506-0026,2005/06,Liga,,9,2005-07-11,,AH United,QAF,2,3,,,,,,,RSSSF,brunei05,,
@@ -345,7 +345,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200506-0055,2005/06,Liga,,14,2006-01-17,,NBT,Kasuka,2,1,,,,,,,RSSSF,brunei05,,
 200506-0056,2005/06,Liga,,15,2006-01-17,,Indera,Wijaya,0,5,,,,,,,RSSSF,brunei05,,
 200506-0057,2005/06,Liga,,15,2006-01-18,,Jerudong,QAF,0,3,,,,,,,RSSSF,brunei05,,
-200506-0058,2005/06,Liga,,15,2006-01-19,,NBT,Bandaran KB,4,1,,,,,,,RSSSF,brunei05,,"data incerta na RSSSF: ""[Jan 19 or 20]"""
+200506-0058,2005/06,Liga,,15,,,NBT,Bandaran KB,4,1,,,,,,,RSSSF,brunei05,,data entre 19 e 20/01 (a página dá só o intervalo)
 200506-0059,2005/06,Liga,,16,2006-01-22,,NBT,AH United,1,2,,,,,,,RSSSF,brunei05,,
 200506-0060,2005/06,Liga,,16,2006-01-22,,Indera,Kasuka,3,0,,,,,,,RSSSF,brunei05,,
 200506-0061,2005/06,Liga,,16,2006-01-23,,Jerudong,MS ABDB,2,4,,,,,,,RSSSF,brunei05,,
@@ -1040,7 +1040,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201819-0081,2018/19,Liga,,17,2019-03-08,,MS PPDB,Kota Ranger,1,2,,,,,,,RSSSF,brunei2019,,
 201819-0082,2018/19,Liga,,17,2019-03-08,,Setia Perdana,MS ABDB,1,3,,,,,,,RSSSF,brunei2019,,
 201819-0083,2018/19,Liga,,17,2019-03-10,,IKLS-MB5,Kasuka,0,5,,,,,,,RSSSF,brunei2019,,o ogol dá a data 2019-03-08
-201819-0084,2018/19,Liga,,17,2019-03-17,,Lun Bawang,Wijaya,0,4,,,,,,,RSSSF,brunei2019,,"o jogo foi abandonado antes e completado nesta data (os 33' que faltavam; RSSSF: ""[remaining 33']""); o placar é o final; o ogol dá a data 2019-03-08"
+201819-0084,2018/19,Liga,,17,2019-03-10,,Lun Bawang,Wijaya,0,4,,,,,,,RSSSF,brunei2019,,"suspenso em 10/03/2019 e completado em 17/03/2019 (os 33' que faltavam; RSSSF: ""[remaining 33']""); o placar é o final; o ogol dá a data 2019-03-08"
 201819-0085,2018/19,Liga,,17,2019-03-17,,Bakes,Indera,1,5,,,,,,,RSSSF,brunei2019,,o ogol dá a data 2019-03-08
 201819-0086,2018/19,Liga,,18,2019-03-24,,MS PPDB,Lun Bawang,1,0,,,,,,,RSSSF,brunei2019,,
 201819-0087,2018/19,Liga,,18,2019-04-10,,Setia Perdana,Wijaya,1,3,,,,,,,RSSSF,brunei2019,,o ogol dá a data 2019-03-24
@@ -1203,7 +1203,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0091,2023,Liga,,12,2023-07-30,05:00,MS ABDB,Setia Perdana,7,1,,,,,,,RSSSF,brunei2023,,
 2023-0092,2023,Liga,,12,2023-07-30,05:00,Kuala Belait FC,Bakes,2,1,,,,,,,RSSSF,brunei2023,,
 2023-0093,2023,Liga,,12,2023-07-30,05:00,Lun Bawang,Kasuka,0,11,,,,,,,RSSSF,brunei2023,,
-2023-0094,2023,Liga,,9,2023-08-02,09:15,Wijaya,Kasuka,1,8,,,,,,,RSSSF,brunei2023,,"o jogo foi abandonado antes e completado nesta data (os 38' que faltavam; RSSSF: ""[remaining 38']""); o placar é o final"
+2023-0094,2023,Liga,,9,2023-07-02,09:15,Wijaya,Kasuka,1,8,,,,,,,RSSSF,brunei2023,,"suspenso em 02/07/2023 e completado em 02/08/2023 (os 38' que faltavam; RSSSF: ""[remaining 38']""); o placar é o final; o ogol dá a data 2023-08-02"
 2023-0095,2023,Liga,,13,2023-08-04,09:15,Panchor Murai,BSRC,2,1,,,,,,,RSSSF,brunei2023,,
 2023-0096,2023,Liga,,13,2023-08-04,09:15,Kota Ranger,Lun Bawang,4,0,,,,,,,RSSSF,brunei2023,,
 2023-0097,2023,Liga,,13,2023-08-05,09:15,Rimba Star,MS PPDB,1,2,,,,,,,RSSSF,brunei2023,,
@@ -1307,7 +1307,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202425-0067,2024/25,Liga,,10,2025-01-12,04:45,AKSE Bersatu,Wijaya,3,2,,,,,,,RSSSF,brunei2025,,
 202425-0068,2024/25,Liga,,10,2025-01-12,05:00,MS ABDB,Rimba Star,3,0,,,,,,,RSSSF,brunei2025,,
 202425-0069,2024/25,Liga,,10,2025-01-12,05:00,Lun Bawang,Jerudong,0,1,,,,,,,RSSSF,brunei2025,,
-202425-0070,2024/25,Liga,,8,2025-01-14,09:15,Jerudong,Kota Ranger,1,8,,,,,,,RSSSF,brunei2025,,"o jogo foi abandonado antes e completado nesta data (os 25' que faltavam; RSSSF: ""[remaining 25']""); o placar é o final"
+202425-0070,2024/25,Liga,,8,2025-01-07,09:15,Jerudong,Kota Ranger,1,8,,,,,,,RSSSF,brunei2025,,"suspenso em 07/01/2025 e completado em 14/01/2025 (os 25' que faltavam; RSSSF: ""[remaining 25']""); o placar é o final; o ogol dá a data 2025-01-14"
 202425-0071,2024/25,Liga,,11,2025-01-17,09:15,Rimba Star,Kasuka,0,11,,,,,,,RSSSF,brunei2025,,
 202425-0072,2024/25,Liga,,11,2025-01-17,09:15,Kota Ranger,Indera,0,6,,,,,,,RSSSF,brunei2025,,
 202425-0073,2024/25,Liga,,11,2025-01-19,05:00,Lun Bawang,MS ABDB,0,8,,,,,,,RSSSF,brunei2025,,

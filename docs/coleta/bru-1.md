@@ -47,11 +47,14 @@ temporadas com o nome dele, "Najip" e "Najip-Bakes"; a federação, decisão do 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogos anulados de quem desistiu fora da tabela e dos
 jogos (2005/06 o DPMM, 12 jogos e um jogo dado; 2007/08 o Kasuka, 18; 2014 o Majra, 8), na observação da edição;
 resultados sem placar ("bt", "-", "n/p", "abd") fora dos jogos, na observação; jogo abandonado e completado depois
-("[remaining 33']", 2018/19, 2023 e 2024/25) com o placar final; jogo repetido ("[replay]") no lugar do abandonado.
-Jogos: a RSSSF (com a data; a data incerta, como "[Jul 30?]", fica com a nota; o ano pela temporada, em
+("[remaining 33']", 2018/19, 2023 e 2024/25) é um jogo só, com o placar final, a data do início e "suspenso em ... e
+completado em ..." (D-259); jogo repetido ("[replay]") no lugar do abandonado. Jogos: a RSSSF (com a data; o dia com
+"?", como "[Jul 30?]", fica, com "data incerta (a página: 30/07?)" (D-246); o jogo com só o intervalo ("[Jun 21,22]",
+"[Jan 19 or 20]") fica sem data, com "data entre ... (a página dá só o intervalo)" (D-228); o ano pela temporada, em
 `ler_rsssf.JANELA`). O mando: o da lista da RSSSF (a liga joga em poucos estádios, e a lista às vezes põe o mesmo clube
 na frente nos dois jogos do par; a observação da edição diz quais). Classificação: a tabela final da RSSSF (ou a do
-abandono), com o campeão em cima; em 2002 e 2003, a 2ª fase e depois os eliminados na 1ª. Pontos por vitória: 3.
+abandono), com o campeão em cima; em 2002 e 2003, a 2ª fase e depois os eliminados na 1ª, pelos pontos da 1ª fase
+(grupos do mesmo tamanho), saldo e gols pró (D-263). Pontos por vitória: 3.
 Artilheiro: o publicado (RSSSF ou Wikipédia).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições de tabela única; nas de
@@ -136,7 +139,8 @@ lista do artigo "Brunei Super League".
 - as tabelas da RSSSF dos grupos e da 2ª fase são "based on known results" e fecham com os jogos conhecidos, menos o Army x Kasuka da 2ª fase, que a tabela conta sem os gols ("[*] w/o goals Army vs Kasuka"); as tabelas dos grupos da Wikipédia são iguais às da RSSSF; a da 2ª fase (Pelita Brunei) tem os 7 jogos de cada clube, que a RSSSF não tem.
 - sem placar na RSSSF, fora dos jogos (sem resultado, "-"): Kasuka x Bandaran KB (2002-07-14); Pesaka x Mulaut (2002-07-14); MS PPDB x Kasuka (2002-07-30); Mulaut x AH United (2002-07-30); Wijaya x Bandaran KB (2002-07-30); AH United x Pesaka (2002-08-31); MS PPDB x Bandaran KB (2002-08-31); Wijaya x Mulaut (2002-08-31); MS ABDB x Indera (2002-08-28); Jerudong x Pesaka.
 - sem placar na RSSSF, fora dos jogos (venceu, sem o placar, "bt"): MS ABDB x Kasuka [by at least 4 goals].
-- classificação: os clubes da 2ª fase pela tabela dela, depois os eliminados na 1ª fase pela posição no grupo e pelos pontos; os números de cada linha são os da fase que dá a posição.
+- classificação: os clubes da 2ª fase pela tabela dela, depois os eliminados na 1ª fase pelos pontos dela (grupos do mesmo tamanho), saldo e gols pró; os números de cada linha são os da fase que dá a posição.
+- 9 jogo(s) com o dia marcado como incerto na RSSSF ("[Jul 30?]"): fica o dia, com a nota (D-246).
 - Wikipédia: 17 linhas da tabela iguais às da RSSSF.
 - Diferenças: tabela, Segunda fase, MS ABDB: RSSSF (7, 5, 1, 1, 14, 7), jogos (6, 4, 1, 1, 14, 7); tabela, Segunda fase, Kasuka: RSSSF (6, 3, 0, 3, 11, 9), jogos (5, 3, 0, 2, 11, 9); tabela RSSSF x Wikipédia, Segunda fase, MS ABDB: (7, 5, 1, 1, 14, 7) x (7, 5, 1, 1, 22, 7); tabela RSSSF x Wikipédia, Segunda fase, Kasuka: (6, 3, 0, 3, 11, 9) x (7, 3, 0, 4, 13, 20); tabela RSSSF x Wikipédia, Segunda fase, AH United: (4, 2, 1, 1, 12, 3) x (7, 3, 2, 2, 18, 14); tabela RSSSF x Wikipédia, Segunda fase, Wijaya: (3, 1, 1, 1, 4, 6) x (7, 4, 2, 1, 16, 12); tabela RSSSF x Wikipédia, Segunda fase, Pesaka: (4, 1, 0, 3, 4, 8) x (7, 1, 1, 5, 10, 18); tabela RSSSF x Wikipédia, Segunda fase, Jerudong: (4, 0, 0, 4, 2, 11) x (7, 1, 2, 4, 9, 14); tabela RSSSF x Wikipédia, Segunda fase, Kota Ranger: (5, 0, 0, 5, 4, 21) x (7, 0, 1, 6, 7, 25).
 - Artilheiro: Fadlin Galawat (AH United), 18.
@@ -150,7 +154,9 @@ lista do artigo "Brunei Super League".
 - sem placar na RSSSF, fora dos jogos (abandonado, "abd"): Indera x Kamudi (2003-07-02) [abd at 0-1 in 5' due to heavy rain]; Lun Bawang x AH United (2003-07-04) [abandoned due to heavy rain].
 - sem placar na RSSSF, fora dos jogos (sem resultado, "-"): Bandaran KB x Lun Bawang.
 - sem placar na RSSSF, fora dos jogos (venceu, sem o placar, "bt"): Kota Ranger x Jerudong (2003-10-05).
-- classificação: os clubes da 2ª fase pela tabela dela, depois os eliminados na 1ª fase pela posição no grupo e pelos pontos; os números de cada linha são os da fase que dá a posição.
+- classificação: os clubes da 2ª fase pela tabela dela, depois os eliminados na 1ª fase pelos pontos dela (grupos do mesmo tamanho), saldo e gols pró; os números de cada linha são os da fase que dá a posição.
+- 6 jogo(s) com só o intervalo de datas na RSSSF ("[Jun 21,22]"): sem data, com a nota "data entre ..." (D-228).
+- 7 jogo(s) com o dia marcado como incerto na RSSSF ("[Jul 30?]"): fica o dia, com a nota (D-246).
 - Wikipédia: 30 linhas da tabela iguais às da RSSSF.
 - Diferenças: tabela, Segunda fase, Kota Ranger: RSSSF (9, 2, 1, 6, 12, 24), jogos (8, 1, 1, 6, 12, 24); tabela, Segunda fase, Jerudong: RSSSF (9, 1, 1, 7, 10, 35), jogos (8, 1, 1, 6, 10, 35).
 - Artilheiro: Ajayi Oluseye (DPMM), 28.
@@ -162,6 +168,8 @@ lista do artigo "Brunei Super League".
 - a Premier One, com 10 clubes, turno e returno; a RSSSF anota "[56-17?]" nos gols do AH United e "[35-47?]" nos do Kasuka; o Indera foi à repescagem com o IBM Bukok em abril de 2005 e ficou (fora do pacote).
 - a tabela da RSSSF fecha com os jogos e é igual à da Wikipédia; a RSSSF anota "[56-17?]" no AH United e "[35-47?]" no Kasuka (os gols podem ser outros).
 - a lista da RSSSF põe o mesmo clube na frente nos dois jogos de 2 par(es) (Kota Ranger x Sengkurong; DPMM x Kota Ranger): o mando desses jogos não é conhecido (a liga joga em poucos estádios).
+- 2 jogo(s) com só o intervalo de datas na RSSSF ("[Jun 21,22]"): sem data, com a nota "data entre ..." (D-228).
+- 5 jogo(s) com o dia marcado como incerto na RSSSF ("[Jul 30?]"): fica o dia, com a nota (D-246).
 - Wikipédia: 10 linhas da tabela iguais às da RSSSF.
 - Artilheiro: Ajayi Oluseye (DPMM), 30.
 
@@ -175,6 +183,7 @@ lista do artigo "Brunei Super League".
 - 12 jogos anulados na RSSSF, fora da tabela e dos jogos: DPMM 6-0 QAF (2005-05-13); AH United 2-0 DPMM (2005-05-18); NBT 0-5 DPMM (2005-06-01); DPMM 9-1 Kasuka (2005-08-14); MS ABDB 0-3 DPMM (2005-06-24); Bandaran KB 0-9 DPMM (2005-07-01); DPMM 3-0 Wijaya (2005-07-08); Indera 0-6 DPMM (2005-07-11); DPMM 5-0 Jerudong (2005-08-06); QAF 1-2 DPMM (2005-08-19); DPMM 7-0 NBT (2005-09-04); DPMM 1-0 AH United (2005-09-11).
 - a lista da RSSSF põe o mesmo clube na frente nos dois jogos de 3 par(es) (AH United x Jerudong; Wijaya x Kasuka; MS ABDB x Indera): o mando desses jogos não é conhecido (a liga joga em poucos estádios).
 - correção na página da RSSSF: 8ª rodada: a nota do jogo dado e anulado do DPMM com o Wijaya continua na coluna da direita das duas linhas de baixo (Jerudong 4-3 Bandaran e AH United 3-1 Kasuka); juntada à linha dela.
+- 2 jogo(s) com só o intervalo de datas na RSSSF ("[Jun 21,22]"): sem data, com a nota "data entre ..." (D-228).
 - Wikipédia: 9 linhas da tabela iguais às da RSSSF.
 - Diferenças: tabela da Wikipédia com DPMM (sem os números), fora da tabela da RSSSF.
 - Artilheiro: Viban Francis Bayong (QAF), 33.
@@ -276,7 +285,7 @@ lista do artigo "Brunei Super League".
 - Jogos: RSSSF.
 - a Super League de outubro de 2018 a abril de 2019; o Kota Ranger x MS ABDB de 30/04/2019 foi abandonado com 1-0 no intervalo, por causa dos raios, e não foi completado nem remarcado ("match not completed nor refixtured"): os dois ficam com 17 jogos; o Bakes jogou como "Najip-Bakes".
 - o ogol dá os 89 placares da RSSSF e, em 55 jogos, a data do primeiro jogo da rodada (1 ou 2 dias antes); ele tem também um Kota Ranger 0-0 MS ABDB em 24/03/2019, e a Wikipédia conta esse jogo como vitória do Kota Ranger (18 jogos para os dois: MS ABDB 15-1-2, 40-13; Kota Ranger 11-2-5, 50-30); a RSSSF diz que o jogo, de 30/04/2019, foi abandonado com 1-0 no intervalo e não foi completado nem remarcado, e a tabela dela (17 jogos para os dois) fecha com os jogos; fica a RSSSF.
-- sem placar na RSSSF, fora dos jogos (abandonado, "abd"): Lun Bawang x Wijaya (2019-03-10) [abandoned at 0-1 in 57' due to heavy rain]; Kota Ranger x MS ABDB (2019-04-30) [abandoned at 1-0 at half-time due to lightning; match not completed nor refixtured].
+- sem placar na RSSSF, fora dos jogos (abandonado, "abd"): Kota Ranger x MS ABDB (2019-04-30) [abandoned at 1-0 at half-time due to lightning; match not completed nor refixtured].
 - a lista da RSSSF põe o mesmo clube na frente nos dois jogos de 1 par(es) (Lun Bawang x Kota Ranger): o mando desses jogos não é conhecido (a liga joga em poucos estádios).
 - a lista de campeões do artigo "Brunei Super League" da Wikipédia dá Indera em 2º e Wijaya em 3º; a tabela da RSSSF (e a do artigo da temporada) dá Kasuka e Wijaya: fica a tabela.
 - ogol: 90 jogos com placar; 89 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol, 1 só no ogol; 55 datas diferentes.
@@ -309,9 +318,8 @@ lista do artigo "Brunei Super League".
 - Jogos: RSSSF.
 - a federação previa turno e returno com 16 clubes, mas suspendeu a liga em 14/09/2023 por falta de dinheiro ("lack of funds"), depois de 16 rodadas, e na volta, em 4/11, só completou os jogos adiados: vale a tabela de 16 jogos (turno único); a 17ª rodada foi cancelada; o Kasuka foi campeão invicto; o DPMM voltou à liga de Singapura; a RSSSF numera Wijaya "9." e IKLS-MB5 "8." (21 pontos; o saldo do Wijaya, -8, é melhor que o do IKLS-MB5, -11): a classificação fica na ordem das linhas.
 - o ogol dá os 126 placares jogados da RSSSF; a tabela da Wikipédia não conta os gols dos três 0-3 dados de 17/11/2023 (Kasuka 88-7, IKLS-MB5 28-36, Panchor Murai 14-53) e tem outros gols no Kota Ranger (39-10) e no AKSE Bersatu (47-15); a tabela da RSSSF fecha com os jogos dela; fica a RSSSF.
-- sem placar na RSSSF, fora dos jogos (abandonado, "abd"): Wijaya x Kasuka (2023-07-02) [abandoned at 0-5 in 52' due to heavy rain].
 - sem placar na RSSSF, fora dos jogos (sem resultado, "-"): Bakes x Setia Perdana (2023-09-15); Kota Ranger x IKLS-MB5 (2023-09-15); Kasuka x BSRC (2023-09-16); Kuala Belait FC x Indera (2023-09-17); MS PPDB x MS ABDB (2023-09-17); Lun Bawang x Wijaya (2023-09-17); Panchor Murai x Jerudong (2023-09-17); Rimba Star x AKSE Bersatu (2023-09-17).
-- ogol: 128 jogos com placar; 126 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol, 0 só no ogol; 2 datas diferentes.
+- ogol: 128 jogos com placar; 126 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol, 0 só no ogol; 3 datas diferentes.
 - Wikipédia: 11 linhas da tabela iguais às da RSSSF.
 - Diferenças: tabela RSSSF x Wikipédia, Kasuka: (16, 16, 0, 0, 91, 7) x (16, 16, 0, 0, 88, 7); tabela RSSSF x Wikipédia, Kota Ranger: (16, 13, 2, 1, 44, 11) x (16, 13, 2, 1, 39, 10); tabela RSSSF x Wikipédia, AKSE Bersatu: (16, 10, 2, 4, 49, 18) x (16, 10, 2, 4, 47, 15); tabela RSSSF x Wikipédia, IKLS-MB5: (16, 6, 3, 7, 28, 39) x (16, 6, 3, 7, 28, 36); tabela RSSSF x Wikipédia, Panchor Murai: (16, 3, 1, 12, 14, 56) x (16, 3, 1, 12, 14, 53).
 - Artilheiro: Leon Sullivan Taylor (Indera), 31.
@@ -322,8 +330,7 @@ lista do artigo "Brunei Super League".
 - Jogos: RSSSF.
 - a Super League de agosto de 2024 a fevereiro de 2025, em turno único com 14 clubes; o Bakes e o IKLS-MB5 desistiram antes, e o Setia Perdana também ("withdrew or were excluded"); o DPMM II é o segundo time do DPMM, que joga a liga de Singapura.
 - o ogol dá Jerudong 2-3 Kuala Belait FC (20/10/2024; a RSSSF 1-4, que fecha a tabela e a Wikipédia confirma nos gols sofridos do Kuala Belait FC); a tabela da Wikipédia dá um gol a menos ao Kuala Belait FC e ao Wijaya sofrido (o Kuala Belait FC 1-2 Wijaya de 8/12/2024, que a RSSSF e o ogol dão igual); fica a RSSSF.
-- sem placar na RSSSF, fora dos jogos (abandonado, "abd"): Jerudong x Kota Ranger (2025-01-07) [abandoned at 0-5 in 65' due to bad weather].
-- ogol: 91 jogos com placar; 90 placares iguais, 1 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol, 0 só no ogol; 2 datas diferentes.
+- ogol: 91 jogos com placar; 90 placares iguais, 1 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol, 0 só no ogol; 3 datas diferentes.
 - Wikipédia: 12 linhas da tabela iguais às da RSSSF.
 - Diferenças: 2024-10-20 Jerudong 1-4 Kuala Belait FC (ogol 2-3); tabela RSSSF x Wikipédia, Wijaya: (13, 6, 1, 6, 32, 39) x (13, 6, 1, 6, 32, 38); tabela RSSSF x Wikipédia, Kuala Belait FC: (13, 3, 1, 9, 21, 36) x (13, 3, 1, 9, 20, 36).
 - Artilheiro: Willian dos Santos (Kasuka), 35.

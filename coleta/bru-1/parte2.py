@@ -10,8 +10,8 @@
   "4?." AH United). A Wikipédia (artigo
   "2002 Brunei Premier League") tem a tabela final inteira, da Pelita Brunei ("Kedudukan Akhir Proton B-League 2002",
   6/11/2002), com a mesma ordem do topo da RSSSF: é a classificação dos 8 primeiros.
-- Classificação: os 8 da 2ª fase pela tabela da Pelita Brunei (Wikipédia); depois os 5º a 8º dos grupos, pela posição
-  no grupo e pelos pontos (tabelas parciais da RSSSF).
+- Classificação: os 8 da 2ª fase pela tabela da Pelita Brunei (Wikipédia); depois os eliminados na 1ª fase pelos
+  pontos dela (tabelas parciais da RSSSF), saldo e gols pró (D-263).
 
 2003 (a B-League; RSSSF brunei03.html):
 - "Primeira fase": grupos A e B, 10 clubes cada, turno único (de 16/05 a 18/07); o Police Forces desistiu antes; Bandaran
@@ -19,7 +19,12 @@
   seletiva de abril e maio ("B-League Qualifying Tournament") fica fora.
 - "Segunda fase": os 10 classificados, turno único (de 26/07 a 6/10), sem os pontos da 1ª fase; "Kota Ranger bt
   Jerudong" (9ª rodada) sem placar ("[*9] w/o goals rd 9": a tabela conta a vitória sem os gols).
-- Classificação: a tabela da 2ª fase (1º a 10º) e depois os 6º a 10º dos grupos, pela posição no grupo e pelos pontos.
+- Classificação: a tabela da 2ª fase (1º a 10º) e depois os eliminados na 1ª fase pelos pontos dela, saldo e gols pró.
+
+Ordem dos eliminados na 1ª fase (D-263, 30/12/2026; antes: a posição no grupo e depois os pontos, a opção C recusada):
+os pontos da 1ª fase, crus (os dois grupos têm o mesmo tamanho: 8 em 2002, 10 em 2003; D-247 só para grupos de tamanhos
+diferentes), depois o saldo e os gols pró (o critério da liga não é conhecido). Em 2002 as tabelas são as dos resultados
+conhecidos (alguns clubes têm menos jogos): a regra fica a mesma.
 
 Os números de cada linha da classificação são os da fase que dá a posição (a 2ª fase para os classificados, a 1ª para
 os outros), como diz a observação da linha.
@@ -147,12 +152,13 @@ def edicao(of: dict, imp) -> dict:
     passaram = {x["clube"] for x in segunda}
     fora = sorted((dict(x, grupo_=g) for (f, g), t in tabs.items() if f == "Primeira fase" for x in t
                    if x["clube"] not in passaram),
-                  key=lambda x: (x["pos"], -x["pontos"], -(x["gp"] - x["gc"]), -x["gp"]))
+                  key=lambda x: (-x["pontos"], -(x["gp"] - x["gc"]), -x["gp"]))
     for i, x in enumerate(fora, len(segunda) + 1):
         r["clf"].append(_linha_clf(i, x, "", f"RSSSF ({fid}: 1ª fase, {x['grupo_']})",
                                    f"1ª fase, {x['pos']}º no {x['grupo_']}"))
-    r["obs"].append("classificação: os clubes da 2ª fase pela tabela dela, depois os eliminados na 1ª fase pela posição no "
-                    "grupo e pelos pontos; os números de cada linha são os da fase que dá a posição")
+    r["obs"].append("classificação: os clubes da 2ª fase pela tabela dela, depois os eliminados na 1ª fase pelos pontos "
+                    "dela (grupos do mesmo tamanho), saldo e gols pró; os números de cada linha são os da fase que dá a "
+                    "posição")
     r["n"] = len(r["clf"])
     n1 = len(fora) // 2 + len(segunda) // 2
     r["fases"] = [("Primeira fase", "grupos", "pontos_corridos", 2), ("Segunda fase", "liga", "pontos_corridos", "")]

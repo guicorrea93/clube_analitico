@@ -13,6 +13,12 @@
   o DPMM, 2007/08 o Kasuka, 2014 o Majra). O ogol confere (2014, 2017/18, 2018/19, 2020, 2021, 2023, 2024/25 e
   2025/26); a tabela da Wikipédia confere a da RSSSF.
 - Classificação: a tabela final da RSSSF (ou a do abandono), com o campeão em cima.
+- Regras comuns (30/12/2026): D-228 (o jogo com só o intervalo de datas na RSSSF, "[Jun 21,22]", "[Jan 19 or 20]", fica
+  sem data, com "data entre ... (a página dá só o intervalo)"; 2003, 2004 e 2005/06; nenhuma outra fonte tem esses anos);
+  D-246 (o dia com "?", "[Jul 30?]", fica, com "data incerta (a página: 30/07?)"; 2002, 2003 e 2004); D-259 (o jogo
+  completado depois do minuto em que parou, "[remaining 33']", fica com a data do início e "suspenso em ... e completado
+  em ..."; 2018/19, 2023 e 2024/25); D-263 (a ordem dos eliminados na 1ª fase de 2002 e 2003, parte2.py). As datas
+  lidas da página continuam por dentro (a ordem dos ids não muda).
 
 Uso: python coleta/bru-1/importar.py [temporada ...]   (ex.: 2004 2023)
 """
@@ -403,6 +409,7 @@ def main() -> None:
     usados = set()
     for r in res:
         of, tp = r["of"], r["tp"]
+        F.datas_bloco(r)   # D-246 e a contagem da D-228 (antes da edição: a contagem vai na observação)
         ini, fim = anos(tp)
         if of["campeao"]:
             usados.add(of["campeao"])
@@ -420,7 +427,10 @@ def main() -> None:
                          "criterio": "pontos, saldo de gols, gols pró"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j["data"] or "9999", j.get("rodada") or 0))
+        # a ordem dos ids pela data lida da página: o 1º dia do intervalo (D-228), o dia incerto (D-246) e o dia em que o
+        # jogo suspenso foi completado (D-259, data_ordem) ficam só por dentro
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "9999",
+                                                  j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
@@ -428,7 +438,8 @@ def main() -> None:
             if j.get("awd"):
                 esp = "awd"
                 obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else ""))
-            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": j["data"],
+            pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
+                         "data": None if j.get("entre") or j.get("sem_data") else j["data"],
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],
                          "resultado_especial": esp, "estadio": None, "cidade": "", "publico": j.get("publico"),
