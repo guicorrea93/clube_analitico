@@ -16,6 +16,11 @@
   com o transfermarkt; 2005, o Home United x Balestier Khalsa 3-3 (explicacoes.PLACAR_CORRIGE).
 - D-228 (25/12/2026): sem caso. Os cabeçalhos de vários dias das páginas da RSSSF ("[Jun 28,29]", "Quarterfinals
   [Aug 14-20]") são todos de copas, fora do pacote; a liga tem um dia por cabeçalho.
+- Regras comuns (30/12/2026), sem mudança: a ordem (D-263) já segue a regra em 2013 e 2014 (o grupo do título acima do
+  do rebaixamento, cada um pela tabela final da página, D-74); 1996 fica com a soma das duas séries do 3º em diante (as
+  duas séries são como um Apertura e um Clausura que todos jogam, D-32; só pela segunda série, a última que todos
+  jogaram, o 3º passaria de Balestier Khalsa a Tanjong Pagar United: pergunta ao Guilherme); D-246 e D-258: nenhum caso
+  na liga; D-259: nenhum caso (os "abd" da liga são de jogos jogados de novo: 2007, 2008, 2018 e 2021).
 - Jogos: da RSSSF (as rodadas, com a data, de 1996 em diante; fontes.rsssf_jogos); o ogol confere (de 2008 em diante);
   2011 (a RSSSF só tem a tabela): os jogos do ogol, conferidos com a tabela da RSSSF.
 - Classificação: a tabela final da RSSSF (ou a do GIFFA), com o campeão em cima.
