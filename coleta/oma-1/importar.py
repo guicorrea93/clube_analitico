@@ -14,6 +14,9 @@
   vários dias da RSSSF (1996/97 e 1999/00, 15 jogos): sem data, com o intervalo na observação (D-228, d228). Os desempates (1994/95, 2011/12 e 2012/13 do título; 1998/99 do 2º lugar) são
   fases próprias.
 - Classificação: a tabela final da RSSSF, com o campeão em cima.
+- Regras comuns (30/12/2026): a ordem de 1985/86 (parte2.py, D-263: os eliminados na primeira fase pelos pontos, não pela
+  posição no grupo; a ordem não muda, só a observação); D-246, D-258 e D-259: nenhum caso (o "abd" de 2014/15 foi jogado
+  de novo, "[replay]").
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia; em 2001/02, os jogos das rodadas 1 a 11
   contra a tabela da 11ª rodada da RSSSF (PARCIAL); em 2025/26, os jogos contra o transfermarkt e o Soccerway (pares,

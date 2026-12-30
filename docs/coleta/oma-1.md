@@ -170,7 +170,7 @@ transfermarkt e o Soccerway (os mesmos pares e placares em todos).
 - Formato: primeira fase (2 grupos), grupo do título (sem jogos: só as tabelas).
 - Jogos: nenhuma.
 - "Super League": dois grupos de 5 (ida e volta) e o grupo do título com os dois primeiros de cada um (turno único); a RSSSF só tem as tabelas.
-- classificação: o grupo do título, depois a primeira fase, pela posição no grupo e pelos pontos; os números somam as tabelas das duas fases.
+- classificação: o grupo do título, depois a primeira fase; entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela); os números somam as tabelas das duas fases.
 
 ### 1986/87
 

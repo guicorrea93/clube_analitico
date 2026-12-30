@@ -4,8 +4,9 @@ os jogos). Cópia simplificada do coleta/jor-1/parte2.py (o mesmo mecanismo; sem
 
 Cada temporada tem em FASES as suas fases, na ordem: o nome, o tipo ("grupos" ou "liga") e o trecho da página (do título
 "ini" até o título "fim"). O trecho é lido com ler_rsssf.pagina(tp, trecho). Classificação: a última fase pela posição,
-depois as outras, da última para a primeira, pela posição no grupo e pelos pontos; os números somam as tabelas das
-fases.
+depois as outras, da última para a primeira (regra da D-263, de 30/12/2026: entre os eliminados na mesma fase, pelos
+pontos dela, por jogo quando vêm de grupos de tamanhos diferentes, D-247, o saldo e os gols pró; no mesmo grupo, a ordem
+da tabela: _ordem_eliminados, cópia do coleta/vie-1/parte2.py); os números somam as tabelas das fases.
 
 Uso: chamado pelo importar.py (edicao(of, I), com I o módulo do importar).
 """
@@ -86,6 +87,50 @@ def edicao(of: dict, I) -> dict:
     return r
 
 
+def _desistente(x: dict, t: list[dict]) -> bool:
+    """Quem saiu no meio da fase: sem posição na tabela ou com menos de 3/4 dos jogos do que mais jogou no grupo."""
+    mx = max((y["jogos"] or 0) for y in t)
+    return x["pos"] is None or (x["jogos"] is not None and mx > 0 and x["jogos"] < 0.75 * mx)
+
+
+def _chave(x: dict, por_jogo: bool) -> tuple:
+    j = x["jogos"]
+    if not por_jogo:
+        return x["pontos"], x["gp"] - x["gc"], x["gp"]
+    return (x["pontos"] / j, (x["gp"] - x["gc"]) / j, x["gp"] / j) if j else (-1.0, -99.0, -99.0)
+
+
+def _ordem_eliminados(grupos: list[tuple[list[dict], list[dict]]], antiga: bool = False) -> tuple[list[dict], str]:
+    """A ordem dos eliminados na mesma fase (D-02, D-247, D-263, D-268; cópia do coleta/vie-1/parte2.py). grupos: (a
+    tabela inteira do grupo, as linhas dos clubes a ordenar). Pelos pontos da fase (por jogo quando eles vêm de grupos de
+    tamanhos diferentes), depois o saldo e os gols pró (por jogo também); no mesmo grupo, a ordem da tabela (a posição);
+    quem saiu no meio da fase (_desistente) fica abaixo dos que a jogaram toda. Sem os números (só a ordem), ou com
+    antiga: pela posição no grupo, como antes. Devolve as linhas e o critério ("pontos", "pontos por jogo" ou
+    "posição")."""
+    linhas = [x for _, ls in grupos for x in ls]
+    if not linhas:
+        return [], ""
+    if antiga or any(x[k] is None for x in linhas for k in ("pontos", "jogos", "gp", "gc")):
+        return sorted(linhas, key=lambda x: (x["pos"] or 99, -(x["pontos"] or 0), -((x["gp"] or 0) - (x["gc"] or 0)),
+                                             -(x["gp"] or 0))), "posição"
+    por_jogo = len({len(t) for t, ls in grupos if ls}) > 1
+
+    def juntar(filas: list[list[dict]]) -> list[dict]:
+        filas = [list(f) for f in filas if f]
+        saida = []
+        while filas:   # a cabeça de cada grupo; no empate, o grupo de cima
+            k = max(range(len(filas)), key=lambda i: (_chave(filas[i][0], por_jogo), -i))
+            saida.append(filas[k].pop(0))
+            if not filas[k]:
+                filas.pop(k)
+        return saida
+
+    na_ordem = [(t, sorted(ls, key=lambda x: x["pos"] if x["pos"] is not None else 99)) for t, ls in grupos]
+    cheios = juntar([[x for x in ls if not _desistente(x, t)] for t, ls in na_ordem])
+    sairam = juntar([[x for x in ls if _desistente(x, t)] for t, ls in na_ordem])
+    return cheios + sairam, "pontos por jogo" if por_jogo else "pontos"
+
+
 def classificacao(tp: str, of: dict, grupos_fase: list, r: dict, I) -> tuple[list, list]:
     camp = of["campeao"]
     pub, linha_de = [], defaultdict(list)
@@ -99,11 +144,15 @@ def classificacao(tp: str, of: dict, grupos_fase: list, r: dict, I) -> tuple[lis
                 linha_de[x["clube"]].append((f, t, x))
     ordem, notas = [], {}
     for f, tabs in reversed(grupos_fase):
-        resto = [x for t in tabs.values() for x in t if x["clube"] not in ordem]
-        resto.sort(key=lambda x: (x["pos"] or 99, -(x["pontos"] or 0), -((x["gp"] or 0) - (x["gc"] or 0)), -(x["gp"] or 0)))
+        resto, crit_f = _ordem_eliminados([(t, [x for x in t if x["clube"] not in ordem]) for t in tabs.values()])
         for x in resto:
             ordem.append(x["clube"])
-            notas.setdefault(x["clube"], f"{f['fase'].lower()}" + (f", {x['pos']}º no grupo" if x["pos"] and f["tipo"] == "grupos" else ""))
+            nota = f"{f['fase'].lower()}" + (f", {x['pos']}º no grupo" if x["pos"] and f["tipo"] == "grupos" else "")
+            t = next(t for t in tabs.values() if x in t)
+            if crit_f != "posição" and _desistente(x, t):
+                nota += (f"; jogou {x['jogos']} dos {max(y['jogos'] or 0 for y in t)} jogos da fase (saiu no meio): abaixo dos "
+                         "que jogaram a fase toda")
+            notas.setdefault(x["clube"], nota)
     if camp and ordem and ordem[0] != camp:
         r["difs"].append(f"o campeão da lista ({camp}) não é o 1º do grupo do título ({ordem[0]})")
     clf = []
@@ -122,6 +171,7 @@ def classificacao(tp: str, of: dict, grupos_fase: list, r: dict, I) -> tuple[lis
                     "ajuste_pontos": ajuste or "", "situacao": "campeao" if camp and c == camp else "",
                     "fonte": "RSSSF (as fases somadas; a ordem pelo grupo do título e pela fase alcançada)",
                     "observacao": notas.get(c, "")})
-    r["obs"].append("classificação: o grupo do título, depois a primeira fase, pela posição no grupo e pelos pontos; os "
-                    "números somam as tabelas das duas fases")
+    r["obs"].append("classificação: o grupo do título, depois a primeira fase; entre os eliminados na mesma fase, pelos "
+                    "pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo "
+                    "grupo, a ordem da tabela); os números somam as tabelas das duas fases")
     return clf, pub
