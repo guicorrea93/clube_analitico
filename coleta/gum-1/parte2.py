@@ -49,7 +49,8 @@ TEXTO = {
             "playoffs\"); a página da RSSSF se chama \"Guam 2003/04\"; vale o rótulo da lista, 2003",
     "2004": "a seleção sub-18 (Guam U-18) ganhou a Spring (final 5-0 contra o IT&E Pumas) e a Fall (final 4-0 contra o "
             "Guam Shipyard, em 30/01/2005), como a RSSSF e a Wikipédia contam (decisão do Guilherme (1)); Crushers, "
-            "Carpet Masters e GKTV não entraram na Fall (\"presumably relegated\"); Blue Dragons e Big Blue subiram",
+            "Carpet Masters e GKTV não entraram na Fall (\"presumably relegated\": presumido, sem prova, por isso sem a "
+            "marca de rebaixado; os Crushers voltaram na Spring de 2005); Blue Dragons e Big Blue subiram",
     "2005": "o Guam Shipyard ganhou a Spring (final 6-0 contra o Quality Distributors) e a Fall (4-3 na prorrogação "
             "contra os Crushers); na Spring a RSSSF tem só parte dos jogos (\"FSM Recycling played only 3 matches, all "
             "others were forfeits\"); na Fall a seleção sub-19 e a sub-16 jogaram \"hors concours\": os jogos com "
@@ -266,7 +267,7 @@ def edicao(of: dict, I) -> dict:
     if og:
         I.conferir_ogol(r, r["jogos"], og)
         r["nomes_ogol"] = [(x[k], x[c]) for x in og for k, c in (("nome_m", "mandante"), ("nome_v", "visitante"))]
-    r["clf"] = classificacao(tp, of, fases_d, r, fora_hc)
+    r["clf"] = classificacao(tp, of, fases_d, r, fora_hc, I)
     r["n"] = len(r["clf"])
     if tp in ("2000", "2017/18", "2024", "2025"):
         r["vice"] = r["clf"][1]["clube"]
@@ -327,7 +328,7 @@ def formato(tp: str, fases_d: list) -> str:
     return "; ".join(s)
 
 
-def classificacao(tp: str, of: dict, fases_d: list, r: dict, fora_hc: set) -> list[dict]:
+def classificacao(tp: str, of: dict, fases_d: list, r: dict, fora_hc: set, I) -> list[dict]:
     camp = of["campeao"]
     torneios = []
     for f, _ in fases_d:
@@ -451,10 +452,10 @@ def classificacao(tp: str, of: dict, fases_d: list, r: dict, fora_hc: set) -> li
         clf.append({"posicao": i, "clube": c, "jogos": x["jogos"] if x else None, "vitorias": x["v"] if x else None,
                     "empates": x["e"] if x else None, "derrotas": x["d"] if x else None, "gols_pro": x["gp"] if x else None,
                     "gols_contra": x["gc"] if x else None, "pontos": x["pontos"] if x else None, "ajuste_pontos": ajuste,
-                    "situacao": "campeao" if c == camp else "",
+                    "situacao": "campeao" if c == camp else "rebaixado" if c in I.REBAIXADOS.get(tp, {}) else "",
                     "fonte": "RSSSF (o mata-mata e depois a tabela" + (" da fase regular, com os números dela)" if x else
                                                                         "; sem os números)"),
-                    "observacao": nota[c]})
+                    "observacao": "; ".join(x for x in (nota[c], I.REBAIXADOS.get(tp, {}).get(c, "")) if x)})
     txt = ("o vencedor e o vice da final geral, depois " if "Final geral" in torneios else "") + \
         ("a Fall League (o mata-mata, depois a tabela), depois os clubes que só jogaram a Spring League"
          if "Spring League" in torneios or "Fall League" in torneios else

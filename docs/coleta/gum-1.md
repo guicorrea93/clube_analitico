@@ -235,7 +235,7 @@ explicados); a matriz de resultados da Wikipédia de 2016/17.
 
 - Formato: Spring League: fase regular (7 clubes), quartas de final, semifinais, disputa do 3º lugar, final; Fall League: fase regular (6 clubes), disputa do 3º lugar, final.
 - Jogos: RSSSF.
-- a seleção sub-18 (Guam U-18) ganhou a Spring (final 5-0 contra o IT&E Pumas) e a Fall (final 4-0 contra o Guam Shipyard, em 30/01/2005), como a RSSSF e a Wikipédia contam (decisão do Guilherme (1)); Crushers, Carpet Masters e GKTV não entraram na Fall ("presumably relegated"); Blue Dragons e Big Blue subiram.
+- a seleção sub-18 (Guam U-18) ganhou a Spring (final 5-0 contra o IT&E Pumas) e a Fall (final 4-0 contra o Guam Shipyard, em 30/01/2005), como a RSSSF e a Wikipédia contam (decisão do Guilherme (1)); Crushers, Carpet Masters e GKTV não entraram na Fall ("presumably relegated": presumido, sem prova, por isso sem a marca de rebaixado; os Crushers voltaram na Spring de 2005); Blue Dragons e Big Blue subiram.
 - Spring League: fase regular: Guam Korea TV perdeu para Carpet Masters (2004-04-18) (RSSSF, sem placar).
 - Spring League: fase regular: Quality Distributors ganhou de Carpet Masters (2004-04-25) (RSSSF, sem placar).
 - Spring League: fase regular: Guam Korea TV perdeu (ou empatou) para Guam U-18 (2004-04-25) (RSSSF, sem placar).
@@ -313,8 +313,8 @@ explicados); a matriz de resultados da Wikipédia de 2016/17.
 - Formato: pontos corridos, 4 clubes, três turnos.
 - Jogos: RSSSF.
 - só a Spring League, com 4 clubes em três turnos (não houve a Fall: a liga passou a ir do outono à primavera, em 2007/08); a seleção sub-19 jogou como clube ("U19 National Team").
+- sem artilheiro (D-75: só com duas fontes que se conferem): a Wikipédia dá Eric Sotto (sub-19) com 16 gols na Spring de 2007; sem 2ª fonte (a RSSSF não tem a lista).
 - Wikipédia: 4 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Eric Sotto (Guam U-19), 16.
 
 ### 2007/08
 
@@ -364,28 +364,28 @@ explicados); a matriz de resultados da Wikipédia de 2016/17.
 - Formato: pontos corridos, 6 clubes, quatro turnos.
 - Jogos: RSSSF.
 - o ogol dá 0-0 no Strykers 2-4 Quality Distributors de 23/03/2013 (o 0-0 do ogol é o jogo sem o placar lançado; o 2-4 fecha a tabela da RSSSF e a da Wikipédia): fica a RSSSF.
+- sem artilheiro (D-75: só com duas fontes que se conferem): a Wikipédia dá Scott Spindel (Quality Distributors) com 42 gols; sem 2ª fonte (a RSSSF não tem a lista; a GFA e o Guam Sports Network só têm a corrida no meio da temporada).
 - ogol: 60 jogos; 58 placares iguais, 1 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 0 datas diferentes.
 - Wikipédia: 6 linhas da tabela iguais às da RSSSF.
 - Diferenças: 2013-03-23 Strykers FC 2-4 Quality Distributors (ogol 0-0).
-- Artilheiro: Scott Spindel (Quality Distributors), 42.
 
 ### 2013/14
 
 - Formato: pontos corridos, 6 clubes, quatro turnos.
 - Jogos: RSSSF.
+- sem artilheiro (D-75: só com duas fontes que se conferem): a Wikipédia dá Ashton Surber (Southern Cobras) e Jason Cunliffe (Rovers) com 32 gols; sem 2ª fonte.
 - ogol: 60 jogos; 59 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 19 datas diferentes.
 - Wikipédia: 6 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Ashton Surber (Southern Cobras), 32; Jason Cunliffe (Rovers FC (Guam)), 32.
 
 ### 2014/15
 
 - Formato: pontos corridos, 7 clubes, três turnos.
 - Jogos: RSSSF.
 - o ogol dá Quality Distributors 4-6 Rovers em 18/10/2014 (a RSSSF 4-5, que fecha a tabela da RSSSF e a da Wikipédia): fica a RSSSF.
+- sem artilheiro (D-75: só com duas fontes que se conferem): a Wikipédia dá Ian Mariano (Rovers) com 32 gols; a GFA confirma que ele ganhou a chuteira de ouro ("last season's winner, Ian Mariano", na nota de 2016) mas não dá o número.
 - ogol: 62 jogos; 50 placares iguais, 1 diferentes, 0 com o mando trocado, 2 jogos da RSSSF sem par no ogol; 2 datas diferentes.
 - Wikipédia: 7 linhas da tabela iguais às da RSSSF.
 - Diferenças: 2014-10-18 Quality Distributors 4-5 Rovers FC (Guam) (ogol 4-6).
-- Artilheiro: Ian Mariano (Rovers FC (Guam)), 32.
 
 ### 2015/16
 
@@ -399,10 +399,10 @@ explicados); a matriz de resultados da Wikipédia de 2016/17.
 - Formato: pontos corridos, 5 clubes, quatro turnos.
 - Jogos: RSSSF.
 - a tabela da Wikipédia vem do Soccerway e difere da RSSSF num jogo: a matriz de resultados da Wikipédia dá Guam Shipyard 1-2 Quality Distributors no 1º jogo do par (a RSSSF 2-1), por isso o Shipyard 12-0-4 e 86-27 e o Quality 7-1-8 e 42-45 na Wikipédia (a RSSSF 13-0-3 e 87-26, 6-1-9 e 41-46, que fecham com os jogos dela); a matriz também põe o 0-10 entre os Strykers e o Rovers com o mando trocado (a RSSSF: NAPA Rovers 10-0 BOG Strykers); fica a RSSSF.
+- sem artilheiro (D-75: só com duas fontes que se conferem): a Wikipédia dá Min Sung Choi (Guam Shipyard) com 32 gols, pela planilha da GFA da semana 20, que não se lê (guamfa.com e o Web Archive recusam); sem 2ª fonte.
 - Wikipédia: 3 linhas da tabela iguais às da RSSSF.
 - Matriz de resultados da Wikipédia: 38 jogos iguais, 2 diferentes.
 - Diferenças: tabela RSSSF x Wikipédia, Guam Shipyard: (16, 13, 0, 3, 87, 26) x (16, 12, 0, 4, 86, 27); tabela RSSSF x Wikipédia, Quality Distributors: (16, 6, 1, 9, 41, 46) x (16, 7, 1, 8, 42, 45); matriz da Wikipédia Strykers FC 0-10 Rovers FC (Guam), sem jogo com esse placar na RSSSF (jogos: ); matriz da Wikipédia Guam Shipyard 1-2 Quality Distributors, sem jogo com esse placar na RSSSF (jogos: Guam Shipyard 2-1 Quality Distributors, Guam Shipyard 3-1 Quality Distributors).
-- Artilheiro: Min Sung Choi (Guam Shipyard), 32.
 
 ### 2017/18
 
@@ -414,7 +414,7 @@ explicados); a matriz de resultados da Wikipédia de 2016/17.
 - classificação: o mata-mata (final, 3º lugar, semifinais, quartas) e depois a tabela da fase regular; os números são os da fase regular.
 - ogol: 124 jogos; 113 placares iguais, 0 diferentes, 0 com o mando trocado, 19 jogos da RSSSF sem par no ogol; 1 datas diferentes.
 - Wikipédia: 17 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Ashton Surber (Islanders FC (Guam)), 38.
+- Artilheiro: Ashton Surber (Isla de Ladrones), 38.
 
 ### 2018/19
 
@@ -431,16 +431,16 @@ explicados); a matriz de resultados da Wikipédia de 2016/17.
 - Jogos: RSSSF.
 - abandonada, sem campeão: a liga parou em 16/03/2020 pela pandemia de covid-19 ("league suspended as of Mar 16 due to Covid-19 pandemic and eventually abandoned") e não voltou; a tabela é a do abandono (RSSSF); 2020/21 e 2021/22 não foram disputadas.
 - 12 jogo(s) da lista da RSSSF sem resultado ("-"): Strykers FC x Guam Shipyard; Sidekick SC x Rovers FC (Guam); Strykers FC x Rovers FC (Guam); Islanders FC (Guam) x Quality Distributors; Manhoben Lalåhi x Sidekick SC; Guam Shipyard x University of Guam; Strykers FC x Islanders FC (Guam); LOA Heat x Quality Distributors; LOA Heat x Rovers FC (Guam); Manhoben Lalåhi x Quality Distributors; Strykers FC x University of Guam; Guam Shipyard x Sidekick SC.
+- sem artilheiro (D-75: só com duas fontes que se conferem): a Wikipédia dá Marcus Lopez (Strykers) com 27 gols até o abandono; a GFA só tem os 25 até a semana 11.
 - Wikipédia: 9 linhas da tabela iguais às da RSSSF.
-- Artilheiro: Marcus Lopez (Strykers FC), 27.
 
 ### 2022/23
 
 - Formato: pontos corridos, 5 clubes, três turnos.
 - Jogos: RSSSF.
 - 5 clubes em três turnos, de janeiro a novembro de 2023, com a parada pelo tufão Mawar (maio de 2023; "rounds 9-12 played after rounds 13-15"); o NAPA Rovers desistiu antes de jogar ("withdrew"); o torneio de pré-temporada (6 clubes, 15 jogos) fica fora (decisão do Guilherme (5)); a Wings representou Guam no Marianas Club Championship de 2023.
+- sem artilheiro (D-75: só com duas fontes que se conferem): a Wikipédia dá Marcus Lopez (Strykers) com 16 gols; sem 2ª fonte (a GFA só tem a corrida no meio da temporada).
 - ogol: 30 jogos; 30 placares iguais, 0 diferentes, 0 com o mando trocado, 0 jogos da RSSSF sem par no ogol; 0 datas diferentes.
-- Artilheiro: Marcus Lopez (Strykers FC), 16.
 
 ### 2024
 

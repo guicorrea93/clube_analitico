@@ -19,7 +19,9 @@
 - Jogos: da RSSSF (com a data); o ogol confere de 2008/09 em diante (as edições com jogos, pelas datas); a tabela da
   Wikipédia confere a da RSSSF (2006 e de 2007 a 2019/20) e a matriz de resultados da Wikipédia os placares de 2016/17.
 - Classificação: a tabela final da RSSSF, com o campeão em cima; nas edições em fases, o mata-mata e depois as tabelas
-  (parte2.py).
+  (parte2.py). Rebaixado só com prova: o "Relegated" da tabela da RSSSF ou explicacoes.REBAIXADOS (com a nota),
+  conferido contra a temporada seguinte; o "presumably relegated" de 2004 não basta. Artilheiro só com duas fontes que
+  se conferem (D-75, explicacoes.ARTILHEIRO; os outros na observação, ARTILHEIRO_FORA).
 
 Uso: python coleta/gum-1/importar.py [temporada ...]   (ex.: 2007 2024)
 """
@@ -40,7 +42,7 @@ import ler_rsssf as L  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista, wiki_lista  # noqa: E402
 from clubes_gum import CLUBES, clube  # noqa: E402
-from explicacoes import ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, JOGO_FORA, TABELA_RSSSF  # noqa: E402
+from explicacoes import ARTILHEIRO, ARTILHEIRO_FORA, CONSERTA_TEXTO, JOGO_CORRIGE, JOGO_FORA, REBAIXADOS, TABELA_RSSSF  # noqa: E402
 
 RAIZ = AQUI.parent.parent
 DADOS = RAIZ / "data" / "coleta" / "gum-1"
@@ -339,11 +341,12 @@ def classificacao(tp: str, of: dict, tab: list, r: dict, fora: list) -> tuple[li
         if x["pontos"] != r["pv"] * x["v"] + x["e"]:
             ajuste = x["pontos"] - (r["pv"] * x["v"] + x["e"])
             r["obs"].append(f"{x['clube']}: {ajuste:+d} ponto(s) na tabela da RSSSF")
-        caiu = re.search(r"(?i)relegat", x.get("obs") or "")
+        caiu = bool(re.search(r"(?i)relegat", x.get("obs") or "")) or x["clube"] in REBAIXADOS.get(tp, {})
         clf.append({"posicao": i, "clube": x["clube"], "jogos": x["jogos"], "vitorias": x["v"], "empates": x["e"],
                     "derrotas": x["d"], "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"],
                     "ajuste_pontos": ajuste, "situacao": "campeao" if x["clube"] == camp else "rebaixado" if caiu else "",
-                    "fonte": "RSSSF" + (" (a tabela do abandono)" if of["sem_campeao"] else ""), "observacao": ""})
+                    "fonte": "RSSSF" + (" (a tabela do abandono)" if of["sem_campeao"] else ""),
+                    "observacao": REBAIXADOS.get(tp, {}).get(x["clube"], "")})
     # o clube que desistiu e tem jogos (a RSSSF o põe fora da tabela, "-.NAPA Rovers FC withdrew"): no fim, sem números
     jogaram = {c for j in r["jogos"] for c in (j["mandante"], j["visitante"])}
     for x in fora:
@@ -391,6 +394,8 @@ def main() -> None:
     for r in res:
         r["obs"] += [f"correção na página da RSSSF: {motivo}" for (t, _), (_, _, motivo) in CONSERTA_TEXTO.items()
                      if t == r["tp"]]
+        if r["tp"] in ARTILHEIRO_FORA:
+            r["obs"].append(f"sem artilheiro (D-75: só com duas fontes que se conferem): {ARTILHEIRO_FORA[r['tp']]}")
         w = WIKI.get(r["tp"])
         if w and clube(w, r["tp"]) != r["of"]["campeao"]:
             r["difs"].append(f"campeão RSSSF x Wikipédia: {r['of']['campeao']} x {w}")

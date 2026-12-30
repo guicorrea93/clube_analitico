@@ -110,7 +110,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012/13,3,Espada FC,20,9,7,4,83,43,34,,,RSSSF,
 2012/13,4,Southern Cobras,20,10,4,6,81,57,34,,,RSSSF,
 2012/13,5,Strykers FC,20,6,2,12,56,67,20,,,RSSSF,
-2012/13,6,Doosan FC,20,0,0,20,17,154,0,,rebaixado,RSSSF,
+2012/13,6,Doosan FC,20,0,0,20,17,154,0,,rebaixado,RSSSF,"rebaixado: ""Relegated"" abaixo da linha de corte da tabela da RSSSF (guam2013); não está na Division One de 2013/14"
 2013/14,1,Rovers FC (Guam),20,16,0,4,110,23,48,,campeao,RSSSF,
 2013/14,2,Guam Shipyard,20,11,5,4,75,44,38,,,RSSSF,
 2013/14,3,Quality Distributors,20,10,3,7,57,63,33,,,RSSSF,
@@ -128,8 +128,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2015/16,2,Guam Shipyard,20,15,1,4,108,31,46,,,RSSSF,
 2015/16,3,Quality Distributors,20,12,1,7,81,57,37,,,RSSSF,
 2015/16,4,Strykers FC,20,10,0,10,89,72,30,,,RSSSF,
-2015/16,5,Southern Cobras,20,4,1,15,67,129,13,,,RSSSF,
-2015/16,6,Sidekick SC,20,0,1,19,13,182,1,,,RSSSF,
+2015/16,5,Southern Cobras,20,4,1,15,67,129,13,,rebaixado,RSSSF,"rebaixado: ""Relegated to 2016-17 Guam Second Division: Sidekicks, Southern Cobras"" (Wikipédia, 2016–17 Guam Soccer League, ""Team changes""); a Division One de 2016/17 da RSSSF (guam2017) tem 5 clubes, sem ele (e com o Haya United, clube novo)"
+2015/16,6,Sidekick SC,20,0,1,19,13,182,1,,rebaixado,RSSSF,"rebaixado: ""Relegated to 2016-17 Guam Second Division: Sidekicks, Southern Cobras"" (Wikipédia, 2016–17 Guam Soccer League, ""Team changes""); a Division One de 2016/17 da RSSSF (guam2017) tem 5 clubes, sem ele (e com o Haya United, clube novo)"
 2016/17,1,Rovers FC (Guam),16,13,0,3,87,25,39,,campeao,RSSSF,
 2016/17,2,Guam Shipyard,16,13,0,3,87,26,39,,,RSSSF,
 2016/17,3,Quality Distributors,16,6,1,9,41,46,19,,,RSSSF,
@@ -182,13 +182,13 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2024,6,Southern Cobras,12,7,0,5,50,44,21,,,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)",6º lugar
 2024,7,Sidekick SC,12,8,0,4,67,26,24,,,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)",7º lugar
 2024,8,Southern Heat Omega,12,8,1,3,47,34,25,,,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)",8º lugar
-2024,9,University of Guam,12,6,0,6,42,37,18,,,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)",2ª rodada do playoff do 5º ao 8º lugar
-2024,10,Islanders FC (Guam),12,3,1,8,44,86,10,,,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)",2ª rodada do playoff do 5º ao 8º lugar
-2024,11,Beercelona,12,3,0,9,20,71,9,,,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)",2ª rodada do playoff do 5º ao 8º lugar
-2024,12,Crushers FC,12,3,0,9,26,104,9,,,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)",2ª rodada do playoff do 5º ao 8º lugar
-2024,13,Tigers FC (Guam),12,1,1,10,15,96,4,,,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)",1ª rodada do playoff do 5º ao 8º lugar
-2024,14,Tumon Typhoons,12,1,0,11,8,113,3,,,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)",1ª rodada do playoff do 5º ao 8º lugar
-2024,15,Dededo SC,12,0,0,12,10,108,0,,,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)",1ª rodada do playoff do 5º ao 8º lugar
+2024,9,University of Guam,12,6,0,6,42,37,18,,rebaixado,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)","2ª rodada do playoff do 5º ao 8º lugar; rebaixado: a liga de 2025 foi dividida em duas, e ""the top-8 were placed in the 'Håya Division' section of the league for the 2025 season"" (RSSSF, guam2024); os outros 7 foram para a Lagu Division, o 2º nível (a RSSSF, guam2025, tem 5 deles na tabela da Lagu: Strykers FC Beercelona, Islanders FC, Crushers FC, Dededo SC e um ""Tumon FC""); não está na Håya Division de 2025"
+2024,10,Islanders FC (Guam),12,3,1,8,44,86,10,,rebaixado,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)","2ª rodada do playoff do 5º ao 8º lugar; rebaixado: a liga de 2025 foi dividida em duas, e ""the top-8 were placed in the 'Håya Division' section of the league for the 2025 season"" (RSSSF, guam2024); os outros 7 foram para a Lagu Division, o 2º nível (a RSSSF, guam2025, tem 5 deles na tabela da Lagu: Strykers FC Beercelona, Islanders FC, Crushers FC, Dededo SC e um ""Tumon FC""); não está na Håya Division de 2025"
+2024,11,Beercelona,12,3,0,9,20,71,9,,rebaixado,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)","2ª rodada do playoff do 5º ao 8º lugar; rebaixado: a liga de 2025 foi dividida em duas, e ""the top-8 were placed in the 'Håya Division' section of the league for the 2025 season"" (RSSSF, guam2024); os outros 7 foram para a Lagu Division, o 2º nível (a RSSSF, guam2025, tem 5 deles na tabela da Lagu: Strykers FC Beercelona, Islanders FC, Crushers FC, Dededo SC e um ""Tumon FC""); não está na Håya Division de 2025"
+2024,12,Crushers FC,12,3,0,9,26,104,9,,rebaixado,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)","2ª rodada do playoff do 5º ao 8º lugar; rebaixado: a liga de 2025 foi dividida em duas, e ""the top-8 were placed in the 'Håya Division' section of the league for the 2025 season"" (RSSSF, guam2024); os outros 7 foram para a Lagu Division, o 2º nível (a RSSSF, guam2025, tem 5 deles na tabela da Lagu: Strykers FC Beercelona, Islanders FC, Crushers FC, Dededo SC e um ""Tumon FC""); não está na Håya Division de 2025"
+2024,13,Tigers FC (Guam),12,1,1,10,15,96,4,,rebaixado,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)","1ª rodada do playoff do 5º ao 8º lugar; rebaixado: a liga de 2025 foi dividida em duas, e ""the top-8 were placed in the 'Håya Division' section of the league for the 2025 season"" (RSSSF, guam2024); os outros 7 foram para a Lagu Division, o 2º nível (a RSSSF, guam2025, tem 5 deles na tabela da Lagu: Strykers FC Beercelona, Islanders FC, Crushers FC, Dededo SC e um ""Tumon FC""); não está na Håya Division de 2025"
+2024,14,Tumon Typhoons,12,1,0,11,8,113,3,,rebaixado,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)","1ª rodada do playoff do 5º ao 8º lugar; rebaixado: a liga de 2025 foi dividida em duas, e ""the top-8 were placed in the 'Håya Division' section of the league for the 2025 season"" (RSSSF, guam2024); os outros 7 foram para a Lagu Division, o 2º nível (a RSSSF, guam2025, tem 5 deles na tabela da Lagu: Strykers FC Beercelona, Islanders FC, Crushers FC, Dededo SC e um ""Tumon FC""); não está na Håya Division de 2025"
+2024,15,Dededo SC,12,0,0,12,10,108,0,,rebaixado,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)","1ª rodada do playoff do 5º ao 8º lugar; rebaixado: a liga de 2025 foi dividida em duas, e ""the top-8 were placed in the 'Håya Division' section of the league for the 2025 season"" (RSSSF, guam2024); os outros 7 foram para a Lagu Division, o 2º nível (a RSSSF, guam2025, tem 5 deles na tabela da Lagu: Strykers FC Beercelona, Islanders FC, Crushers FC, Dededo SC e um ""Tumon FC""); não está na Håya Division de 2025"
 2025,1,Rovers FC (Guam),14,13,1,0,126,19,40,,campeao,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)",campeão
 2025,2,Wings FC,14,11,1,2,104,17,34,,,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)",vice
 2025,3,Strykers FC,14,7,2,5,56,37,23,,,"RSSSF (o mata-mata e depois a tabela da fase regular, com os números dela)",3º lugar

@@ -8,7 +8,9 @@
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos ou as outras fontes que ficam (explicadas), por temporada.
 - ARTILHEIRO: o artilheiro publicado (a lista "Topscorers" da RSSSF; a tabela "Top goalscorers" do artigo da liga na
   Wikipédia, que cita as estatísticas da GFA). De 2000 a 2006 a RSSSF dá os artilheiros de um torneio só (a Fall de 2005,
-  a Spring de 2006) e a Wikipédia o da Fall de 2006: não entram como artilheiro da edição (vão na observação).
+  a Spring de 2006) e a Wikipédia o da Fall de 2006: não entram como artilheiro da edição (vão na observação). Só
+  entram os que duas fontes conferem (D-75); os outros ficam em ARTILHEIRO_FORA (na observação da edição).
+- REBAIXADOS: os rebaixados com a prova (temporada -> {clube: nota}), conferidos contra a temporada seguinte.
 """
 from __future__ import annotations
 
@@ -54,9 +56,13 @@ TABELA_RSSSF: dict = {
             "Strykers de 24/05 com 2-5: fica a RSSSF, que fecha a tabela",
 }
 # os nomes dos clubes como o pacote (clubes_gum.py)
+# D-75 (30/12/2026): o artilheiro só entra onde duas fontes se conferem (o mesmo jogador com os mesmos gols): a lista
+# "Topscorers" da RSSSF com a tabela "Top goalscorers" do artigo da liga na Wikipédia, ou a Wikipédia com a GFA (as notas e
+# as planilhas de estatísticas do guamfa.com, lidas pela busca: o site e o Web Archive recusam a leitura direta). Os da
+# Wikipédia sem 2ª fonte saem para ARTILHEIRO_FORA (na observação da edição).
 _W = "Wikipédia (\"Top goalscorers\" do artigo da liga"
+_GFA = "GFA (guamfa.com"
 ARTILHEIRO: dict = {
-    "2007": [{"jogador": "Eric Sotto", "clube": "Guam U-19", "gols": 16, "fonte": f"{_W}: \"Spring 2007\", \"Under-19 National\")"}],
     "2007/08": [{"jogador": "Ashton Surber", "clube": "Southern Cobras", "gols": 20,
                  "fonte": "RSSSF (guam08: \"20 Ashton Surber (Team No Ka Oi)\"; a Wikipédia também)"}],
     "2008/09": [{"jogador": "Min Sung Choi", "clube": "Strykers FC", "gols": 35,
@@ -69,21 +75,54 @@ ARTILHEIRO: dict = {
     "2011/12": [{"jogador": "Jason Cunliffe", "clube": "Guam Shipyard", "gols": 32,
                  "fonte": "RSSSF (guam2012: \"32 Jason Cunliffe (Guam Shipyard)\", empatado; a Wikipédia também)"},
                 {"jogador": "Scott Spindel", "clube": "Quality Distributors", "gols": 32, "fonte": "RSSSF (guam2012, idem)"}],
-    "2012/13": [{"jogador": "Scott Spindel", "clube": "Quality Distributors", "gols": 42, "fonte": f"{_W})"}],
-    "2013/14": [{"jogador": "Ashton Surber", "clube": "Southern Cobras", "gols": 32, "fonte": f"{_W}, empatados)"},
-                {"jogador": "Jason Cunliffe", "clube": "Rovers FC (Guam)", "gols": 32, "fonte": f"{_W}, empatados)"}],
-    "2014/15": [{"jogador": "Ian Mariano", "clube": "Rovers FC (Guam)", "gols": 32, "fonte": f"{_W}, que cita a GFA)"}],
     "2015/16": [{"jogador": "Min Sung Choi", "clube": "Guam Shipyard", "gols": 41,
-                 "fonte": "RSSSF (guam2016: \"41 Min Sung Choi (Guam Shipyard)\"; a Wikipédia também)"}],
-    "2016/17": [{"jogador": "Min Sung Choi", "clube": "Guam Shipyard", "gols": 32,
-                 "fonte": f"{_W}, que cita as estatísticas da GFA da 20ª semana)"}],
-    "2017/18": [{"jogador": "Ashton Surber", "clube": "Islanders FC (Guam)", "gols": 38,
-                 "fonte": f"{_W}, que cita as estatísticas da GFA)"}],
+                 "fonte": "RSSSF (guam2016: \"41 Min Sung Choi (Guam Shipyard)\"; a Wikipédia e a GFA também: \"41 "
+                          "goals in 20 matches\", guamfa.com/rovers-win-di-title-look-ahead-to-gfa-cup-tourney/)"}],
+    # a Wikipédia dá "Islanders"; a planilha da GFA que ela cita ("2017 - 2018 One League Stats Week 24", 14/05/2018)
+    # dá 38 com o clube "IDL" (a Isla de Ladrones), e a nota da GFA da semana 11 ("UOG, Rovers, IDL stay perfect through
+    # week 11 in Bud soccer") põe o Surber na IDL: fica a Isla de Ladrones
+    "2017/18": [{"jogador": "Ashton Surber", "clube": "Isla de Ladrones", "gols": 38,
+                 "fonte": f"{_W}, 38) e {_GFA}/forms, \"2017 - 2018 One League Stats Week 24\": 38, IDL); a Wikipédia "
+                          "dá o clube \"Islanders\", a GFA \"IDL\" (Isla de Ladrones)"}],
     "2018/19": [{"jogador": "Min Sung Choi", "clube": "Rovers FC (Guam)", "gols": 36,
-                 "fonte": f"{_W}, que cita as estatísticas finais da GFA)"}],
-    "2019/20": [{"jogador": "Marcus Lopez", "clube": "Strykers FC", "gols": 27, "fonte": f"{_W}; até o abandono)"}],
-    "2022/23": [{"jogador": "Marcus Lopez", "clube": "Strykers FC", "gols": 16, "fonte": f"{_W}: \"2023\")"}],
+                 "fonte": f"{_W}) e {_GFA}/rovers-recognized-as-sixth-straight-bud-league-champs/: \"a league-high 36 "
+                          "goals\"; a planilha final da Premier Division, 06/05/2019)"}],
     "2024": [{"jogador": "Ivan Tcheugoue", "clube": "Wings FC", "gols": 37,
-              "fonte": f"{_W}; o \"Yvan Tcheugoue\" da final na RSSSF)"}],
-    "2025": [{"jogador": "Justin Cruz", "clube": "Rovers FC (Guam)", "gols": 49, "fonte": f"{_W}: \"Napa Rovers\")"}],
+              "fonte": f"{_W}) e {_GFA}/wings-fc-rovers-fc-to-play-for-2024-budweiser-g-league-crown/: Golden Boot com "
+                       "37; planilha da semana 15, 12/08/2024: \"Yvan Tcheugoue Wings 37\"); o \"Yvan Tcheugoue\" da "
+                       "final na RSSSF"}],
+    "2025": [{"jogador": "Justin Cruz", "clube": "Rovers FC (Guam)", "gols": 49,
+              "fonte": f"{_W}: \"Napa Rovers\") e {_GFA}/napa-rovers-fc-wings-fc-to-play-for-2025-budweiser-g-league-"
+                       "crown/: \"a league-high 49 goals in 14 matches\", a fase de grupo; Golden Boot de 2025)"}],
+}
+# D-75: os artilheiros da Wikipédia sem 2ª fonte que se confere (procurados em 30/12/2026 na GFA, no Guam Sports Network
+# e no Guam Daily Post): ficam na observação da edição
+ARTILHEIRO_FORA: dict = {
+    "2007": "a Wikipédia dá Eric Sotto (sub-19) com 16 gols na Spring de 2007; sem 2ª fonte (a RSSSF não tem a lista)",
+    "2012/13": "a Wikipédia dá Scott Spindel (Quality Distributors) com 42 gols; sem 2ª fonte (a RSSSF não tem a lista; a "
+               "GFA e o Guam Sports Network só têm a corrida no meio da temporada)",
+    "2013/14": "a Wikipédia dá Ashton Surber (Southern Cobras) e Jason Cunliffe (Rovers) com 32 gols; sem 2ª fonte",
+    "2014/15": "a Wikipédia dá Ian Mariano (Rovers) com 32 gols; a GFA confirma que ele ganhou a chuteira de ouro (\"last "
+               "season's winner, Ian Mariano\", na nota de 2016) mas não dá o número",
+    "2016/17": "a Wikipédia dá Min Sung Choi (Guam Shipyard) com 32 gols, pela planilha da GFA da semana 20, que não se lê "
+               "(guamfa.com e o Web Archive recusam); sem 2ª fonte",
+    "2019/20": "a Wikipédia dá Marcus Lopez (Strykers) com 27 gols até o abandono; a GFA só tem os 25 até a semana 11",
+    "2022/23": "a Wikipédia dá Marcus Lopez (Strykers) com 16 gols; sem 2ª fonte (a GFA só tem a corrida no meio da "
+               "temporada)",
+}
+# rebaixados com a prova (a tabela da RSSSF só marca o 2012/13): temporada -> {clube: nota}; conferido contra a temporada
+# seguinte do pacote (o rebaixado não está nela)
+_LAGU = ("rebaixado: a liga de 2025 foi dividida em duas, e \"the top-8 were placed in the 'Håya Division' section of "
+         "the league for the 2025 season\" (RSSSF, guam2024); os outros 7 foram para a Lagu Division, o 2º nível (a "
+         "RSSSF, guam2025, tem 5 deles na tabela da Lagu: Strykers FC Beercelona, Islanders FC, Crushers FC, Dededo SC e "
+         "um \"Tumon FC\"); não está na Håya Division de 2025")
+REBAIXADOS: dict = {
+    "2012/13": {"Doosan FC": "rebaixado: \"Relegated\" abaixo da linha de corte da tabela da RSSSF (guam2013); não está "
+                             "na Division One de 2013/14"},
+    "2015/16": {c: "rebaixado: \"Relegated to 2016-17 Guam Second Division: Sidekicks, Southern Cobras\" (Wikipédia, "
+                   "2016–17 Guam Soccer League, \"Team changes\"); a Division One de 2016/17 da RSSSF (guam2017) tem 5 "
+                   "clubes, sem ele (e com o Haya United, clube novo)"
+                for c in ("Southern Cobras", "Sidekick SC")},
+    "2024": {c: _LAGU for c in ("University of Guam", "Islanders FC (Guam)", "Beercelona", "Crushers FC", "Tigers FC (Guam)",
+                                "Tumon Typhoons", "Dededo SC")},
 }
