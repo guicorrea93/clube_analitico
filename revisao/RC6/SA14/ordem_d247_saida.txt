@@ -1,0 +1,213 @@
+
+[bol-2 2008] fases: Primeira fase(1,grupos); Quartas de final(2,mata_mata); Semifinal(3,mata_mata); Final(4,mata_mata); Desempate da promoção (contra a 1ª divisão)(5,mata_mata)
+   grupos (tamanho): Primeira fase: {'A': 6, 'B': 5, 'C': 6}  desiguais: {'Primeira fase': True}
+   4->3 Fancesa: J8 P13 ppj=1.625 saldo 6 | fase alta 'Semifinal' | grupos ['Primeira fase:B'] | sit ''
+   3->4 Universidad Cruceña: J10 P15 ppj=1.500 saldo 10 | fase alta 'Semifinal' | grupos ['Primeira fase:C'] | sit ''
+   10->7 Stormers San Lorenzo: J4 P8 ppj=2.000 saldo 4 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   7->8 Real Santa Cruz: J6 P10 ppj=1.667 saldo 20 | fase alta 'Primeira fase' | grupos ['Primeira fase:C'] | sit ''
+   8->9 ABB: J6 P10 ppj=1.667 saldo 2 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+   9->10 Vaca Díez: J6 P10 ppj=1.667 saldo -5 | fase alta 'Primeira fase' | grupos ['Primeira fase:C'] | sit ''
+   14->13 Stormers: J4 P3 ppj=0.750 saldo -4 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   13->14 Miraflores de Cobija: J6 P4 ppj=0.667 saldo -12 | fase alta 'Primeira fase' | grupos ['Primeira fase:C'] | sit ''
+   17->16 Perequije: J6 P0 ppj=0.000 saldo -19 | fase alta 'Primeira fase' | grupos ['Primeira fase:C'] | sit ''
+   16->17 Universitario de Tarija: J4 P0 ppj=0.000 saldo -13 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+
+[bol-2 2011/12] fases: Primeira fase(1,grupos); Quadrangulares finais(2,liga); Desempate do título(3,mata_mata); Desempate da promoção (contra a 1ª divisão)(4,mata_mata)
+   grupos (tamanho): Primeira fase: {'A': 7, 'B': 6}  desiguais: {'Primeira fase': True}
+   6->5 Enrique Happ: J10 P18 ppj=1.800 saldo 4 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   5->6 Flamengo de Sucre: J12 P19 ppj=1.583 saldo 6 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+   10->9 JV Mariscal: J10 P10 ppj=1.000 saldo -7 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   9->10 ABB: J12 P11 ppj=0.917 saldo -11 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+   12->11 Universitario de Beni: J10 P9 ppj=0.900 saldo -7 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   11->12 Stormers San Lorenzo: J12 P10 ppj=0.833 saldo -16 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+
+[bol-2 2015/16] fases: Primeira fase(1,grupos); Quadrangulares finais(2,grupos); Semifinal(3,mata_mata); Final(4,mata_mata); Desempate da promoção (contra a 1ª divisão)(5,mata_mata)
+   grupos (tamanho): Primeira fase: {'A': 5, 'B': 4, 'C': 5}; Quadrangulares finais: {'A': 4, 'B': 4}  desiguais: {'Primeira fase': True, 'Quadrangulares finais': False}
+   11->10 Arauco Prado: J6 P6 ppj=1.000 saldo 0 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   10->11 Mariscal Sucre de Cobija: J8 P8 ppj=1.000 saldo -1 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+   13->12 Unión Maestranza: J6 P5 ppj=0.833 saldo -3 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   12->13 Wilstermann Cooperativas: J8 P6 ppj=0.750 saldo -5 | fase alta 'Primeira fase' | grupos ['Primeira fase:C'] | sit ''
+
+[bol-2 2017] fases: Primeira fase(1,grupos); Semifinal(2,mata_mata); Final(3,mata_mata)
+   grupos (tamanho): Primeira fase: {'A': 7, 'B': 6, 'C': 7}  desiguais: {'Primeira fase': True}
+   7->5 Gatty Ribeiro: J10 P22 ppj=2.200 saldo 9 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   8->6 Destroyers: J10 P21 ppj=2.100 saldo 14 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   5->7 Ciclón: J12 P25 ppj=2.083 saldo 24 | fase alta 'Primeira fase' | grupos ['Primeira fase:C'] | sit ''
+   6->8 Ramiro Castillo: J12 P22 ppj=1.833 saldo 14 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+   12->10 San Lorenzo del Beni: J10 P15 ppj=1.500 saldo -1 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   10->11 Always Ready: J12 P17 ppj=1.417 saldo 1 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+   11->12 Real Trópico: J12 P15 ppj=1.250 saldo 1 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+
+[bol-2 2018] fases: Primeira fase(1,grupos); Segunda fase(2,liga); Semifinal(3,mata_mata); Final(4,mata_mata); Desempate da promoção (contra a 1ª divisão)(5,mata_mata)
+   grupos (tamanho): Primeira fase: {'A': 7, 'B': 6, 'C': 8}  desiguais: {'Primeira fase': True}
+   9->8 Torre Fuerte: J10 P19 ppj=1.900 saldo 13 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   8->9 Petrolero de Yacuiba: J14 P24 ppj=1.714 saldo 13 | fase alta 'Primeira fase' | grupos ['Primeira fase:C'] | sit ''
+   11->10 Empresa Minera Huanuni: J12 P19 ppj=1.583 saldo -4 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+   10->11 Ferrocarril Palmeiras: J14 P19 ppj=1.357 saldo -3 | fase alta 'Primeira fase' | grupos ['Primeira fase:C'] | sit ''
+   16->14 Universidad Cruceña: J10 P10 ppj=1.000 saldo -6 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   17->15 Deportivo Kivón: J10 P10 ppj=1.000 saldo -11 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   14->16 Bata: J12 P11 ppj=0.917 saldo -14 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+   18->17 Real Trópico: J12 P10 ppj=0.833 saldo -13 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+   15->18 Rosario Central de Llallagua: J14 P11 ppj=0.786 saldo -23 | fase alta 'Primeira fase' | grupos ['Primeira fase:C'] | sit ''
+
+[bol-2 2019] fases: Primeira fase(1,grupos); Segunda fase(2,liga); Semifinal(3,mata_mata); Final(4,mata_mata)
+   grupos (tamanho): Primeira fase: {'A': 6, 'B': 7, 'C': 8}  desiguais: {'Primeira fase': True}
+   9->8 Mariscal Sucre de Cobija: J12 P23 ppj=1.917 saldo 13 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   8->9 Independiente Petrolero: J14 P25 ppj=1.786 saldo 26 | fase alta 'Primeira fase' | grupos ['Primeira fase:C'] | sit ''
+   11->10 Torre Fuerte: J12 P19 ppj=1.583 saldo 13 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   13->11 Empresa Minera Huanuni: J10 P15 ppj=1.500 saldo 3 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+   10->12 Chapaquito Nacional SENAC: J14 P20 ppj=1.429 saldo 7 | fase alta 'Primeira fase' | grupos ['Primeira fase:C'] | sit ''
+   12->13 Deportivo Kivón: J12 P16 ppj=1.333 saldo -14 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+
+[bol-2 2020] fases: Segunda fase(1,liga); Oitavas de final(2,mata_mata); Quartas de final(3,mata_mata); Semifinal(4,mata_mata); Final(5,mata_mata)
+   grupos (tamanho):   desiguais: {}
+   4->3 Fancesa: J11 P22 ppj=2.000 saldo 11 | fase alta 'Semifinal' | grupos [] | sit ''
+   3->4 Vaca Díez: J12 P23 ppj=1.917 saldo 8 | fase alta 'Semifinal' | grupos [] | sit ''
+   10->9 Deportivo FATIC: J6 P10 ppj=1.667 saldo 1 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   9->10 Stormers San Lorenzo: J7 P11 ppj=1.571 saldo 6 | fase alta 'Oitavas de final' | grupos [] | sit ''
+
+[bol-2 2022] fases: Oitavas de final(1,mata_mata); Quartas de final(2,mata_mata); Semifinal(3,mata_mata); Final(4,mata_mata); Desempate da promoção (contra a 1ª divisão)(5,mata_mata)
+   grupos (tamanho):   desiguais: {}
+   7->6 Real Trópico: J14 P19 ppj=1.357 saldo 5 | fase alta 'Quartas de final' | grupos [] | sit ''
+   6->7 Deportivo JUVA: J17 P22 ppj=1.294 saldo -2 | fase alta 'Quartas de final' | grupos [] | sit ''
+   10->8 Deportivo FATIC: J11 P24 ppj=2.182 saldo 19 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   8->9 Real Oruro: J12 P25 ppj=2.083 saldo 20 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   9->10 Stormers: J12 P24 ppj=2.000 saldo 19 | fase alta 'Oitavas de final' | grupos [] | sit ''
+
+[bol-2 2023] fases: Primeira fase(1,grupos); Segunda fase(2,grupos); Oitavas de final(3,mata_mata); Quartas de final(4,mata_mata); Semifinal(5,mata_mata); Final(6,mata_mata); Desempate da promoção (contra a 1ª divisão)(7,mata_mata)
+   grupos (tamanho): Primeira fase: {'1': 4, '2': 5, '3': 5, '4': 5, '5': 5, '6': 2, '7': 4, '8': 5, '9': 5}; Segunda fase: {'A': 3, 'B': 3, 'C': 3, 'D': 3, 'E': 3, 'F': 3, 'G': 3, 'H': 3}  desiguais: {'Primeira fase': True, 'Segunda fase': False}
+   6->5 Real Potosí: J14 P30 ppj=2.143 saldo 16 | fase alta 'Quartas de final' | grupos ['Primeira fase:7', 'Segunda fase:A'] | sit ''
+   5->6 Municipal de Tarija: J16 P33 ppj=2.062 saldo 17 | fase alta 'Quartas de final' | grupos ['Primeira fase:9', 'Segunda fase:F'] | sit ''
+   13->10 Universitario de Beni: J11 P21 ppj=1.909 saldo 6 | fase alta 'Oitavas de final' | grupos ['Primeira fase:1', 'Segunda fase:G'] | sit ''
+   10->11 Atlético Bermejo: J14 P25 ppj=1.786 saldo 8 | fase alta 'Oitavas de final' | grupos ['Primeira fase:9', 'Segunda fase:E'] | sit ''
+   16->12 Universitario de Pando: J8 P13 ppj=1.625 saldo -1 | fase alta 'Oitavas de final' | grupos ['Primeira fase:6', 'Segunda fase:B'] | sit ''
+   11->13 Real Oruro: J14 P22 ppj=1.571 saldo 8 | fase alta 'Oitavas de final' | grupos ['Primeira fase:5', 'Segunda fase:C'] | sit ''
+   12->14 Pasión Celeste: J14 P22 ppj=1.571 saldo 1 | fase alta 'Oitavas de final' | grupos ['Primeira fase:3', 'Segunda fase:D'] | sit ''
+   14->15 Nacional Sucre: J14 P19 ppj=1.357 saldo -4 | fase alta 'Oitavas de final' | grupos ['Primeira fase:2', 'Segunda fase:A'] | sit ''
+   15->16 Deportivo Alemán de Chuquisaca: J14 P18 ppj=1.286 saldo -5 | fase alta 'Oitavas de final' | grupos ['Primeira fase:2', 'Segunda fase:H'] | sit ''
+
+[bol-2 2024] fases: Mata-mata departamental(1,mata_mata); Oitavas de final(2,mata_mata); Quartas de final(3,mata_mata); Semifinal(4,mata_mata); Final(5,mata_mata); Desempate da promoção (contra a 1ª divisão)(6,mata_mata)
+   grupos (tamanho):   desiguais: {}
+   4->3 Alianza Beni: J22 P47 ppj=2.136 saldo 20 | fase alta 'Semifinal' | grupos [] | sit ''
+   3->4 Universitario de Sucre: J24 P50 ppj=2.083 saldo 36 | fase alta 'Semifinal' | grupos [] | sit ''
+   16->14 Deportivo FATIC: J16 P22 ppj=1.375 saldo 3 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   14->15 Stormers: J20 P26 ppj=1.300 saldo -14 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   15->16 Deportivo Alemán de Chuquisaca: J20 P25 ppj=1.250 saldo -5 | fase alta 'Oitavas de final' | grupos [] | sit ''
+
+[bol-2 2026] fases: Primeira fase(1,grupos); Quadrangular departamental(2,grupos); Segunda fase(3,grupos); Oitavas de final(4,mata_mata); Quartas de final(5,mata_mata); Semifinal(6,mata_mata); Final(7,mata_mata)
+   grupos (tamanho): Primeira fase: {'Beni A': 4, 'Beni B': 3, 'Chuquisaca A': 4, 'Chuquisaca B': 4, 'Cochabamba A': 4, 'Cochabamba B': 4, 'La Paz A': 4, 'La Paz B': 4, 'Oruro A': 4, 'Oruro B': 4, 'Pando A': 4, 'Pando B': 3, 'Potosí A': 4, 'Potosí B': 3, 'Santa Cruz A': 4, 'Santa Cruz B': 4, 'Tarija A': 4, 'Tarija B': 4}; Quadrangular departamental: {'Beni': 4, 'Chuquisaca': 4, 'Cochabamba': 4, 'La Paz': 4, 'Oruro': 4, 'Pando': 4, 'Potosí': 4, 'Santa Cruz': 4, 'Tarija': 4}; Segunda fase: {'A': 4, 'E': 4, 'F': 4, 'C': 4, 'D': 4, 'B': 4}  desiguais: {'Primeira fase': True, 'Quadrangular departamental': False, 'Segunda fase': False}
+   15->12 Wilstermann Cooperativas: J18 P31 ppj=1.722 saldo 13 | fase alta 'Oitavas de final' | grupos ['Primeira fase:Potosí B', 'Quadrangular departamental:Potosí', 'Segunda fase:C'] | sit ''
+   12->13 Ciudad Nueva Santa Cruz: J20 P33 ppj=1.650 saldo 10 | fase alta 'Oitavas de final' | grupos ['Primeira fase:Santa Cruz B', 'Quadrangular departamental:Santa Cruz', 'Segunda fase:F'] | sit ''
+   13->14 Municipal Tiquipaya: J20 P32 ppj=1.600 saldo 18 | fase alta 'Oitavas de final' | grupos ['Primeira fase:Cochabamba A', 'Quadrangular departamental:Cochabamba', 'Segunda fase:D'] | sit ''
+   14->15 Deportivo FATIC: J20 P32 ppj=1.600 saldo 11 | fase alta 'Oitavas de final' | grupos ['Primeira fase:La Paz B', 'Quadrangular departamental:La Paz', 'Segunda fase:A'] | sit ''
+   26->25 Noroeste Santa Nelly: J10 P18 ppj=1.800 saldo 35 | fase alta 'Quadrangular departamental' | grupos ['Primeira fase:Pando B', 'Quadrangular departamental:Pando'] | sit ''
+   36->26 Ingenio Fútbol: J6 P10 ppj=1.667 saldo 2 | fase alta 'Primeira fase' | grupos ['Primeira fase:La Paz B'] | sit ''
+   37->27 Israel University: J6 P10 ppj=1.667 saldo 2 | fase alta 'Primeira fase' | grupos ['Primeira fase:Cochabamba B'] | sit ''
+   25->28 Chaco Petrolero: J12 P19 ppj=1.583 saldo 3 | fase alta 'Quadrangular departamental' | grupos ['Primeira fase:La Paz A', 'Quadrangular departamental:La Paz'] | sit ''
+   38->29 Municipal Pucarani: J6 P9 ppj=1.500 saldo 4 | fase alta 'Primeira fase' | grupos ['Primeira fase:La Paz A'] | sit ''
+   39->30 Amanecer: J6 P9 ppj=1.500 saldo 2 | fase alta 'Primeira fase' | grupos ['Primeira fase:Cochabamba A'] | sit ''
+   40->31 Impacto Deportivo: J6 P9 ppj=1.500 saldo 2 | fase alta 'Primeira fase' | grupos ['Primeira fase:Chuquisaca B'] | sit ''
+   30->32 Highland Players: J10 P15 ppj=1.500 saldo -1 | fase alta 'Quadrangular departamental' | grupos ['Primeira fase:Potosí B', 'Quadrangular departamental:Potosí'] | sit ''
+   27->33 Universitario de Pando: J12 P17 ppj=1.417 saldo 6 | fase alta 'Quadrangular departamental' | grupos ['Primeira fase:Pando A', 'Quadrangular departamental:Pando'] | sit ''
+   42->34 AFIZ: J6 P8 ppj=1.333 saldo 3 | fase alta 'Primeira fase' | grupos ['Primeira fase:Oruro B'] | sit ''
+   43->35 Los Ángeles de Cotoca: J6 P8 ppj=1.333 saldo 2 | fase alta 'Primeira fase' | grupos ['Primeira fase:Santa Cruz B'] | sit ''
+   28->36 Deportivo Nueva Santa Cruz: J12 P16 ppj=1.333 saldo -7 | fase alta 'Quadrangular departamental' | grupos ['Primeira fase:Santa Cruz A', 'Quadrangular departamental:Santa Cruz'] | sit ''
+   44->37 Bilbao Rioja: J6 P8 ppj=1.333 saldo -4 | fase alta 'Primeira fase' | grupos ['Primeira fase:Tarija A'] | sit ''
+   45->38 Germán Busch: J6 P8 ppj=1.333 saldo -4 | fase alta 'Primeira fase' | grupos ['Primeira fase:Beni A'] | sit ''
+   29->39 Fancesa: J12 P15 ppj=1.250 saldo 1 | fase alta 'Quadrangular departamental' | grupos ['Primeira fase:Chuquisaca B', 'Quadrangular departamental:Chuquisaca'] | sit ''
+   31->40 Deportivo A y B: J12 P15 ppj=1.250 saldo -12 | fase alta 'Quadrangular departamental' | grupos ['Primeira fase:Beni A', 'Quadrangular departamental:Beni'] | sit ''
+   46->41 Independiente Unificada: J6 P7 ppj=1.167 saldo -3 | fase alta 'Primeira fase' | grupos ['Primeira fase:Potosí A'] | sit ''
+   47->42 Astros de Pando: J6 P7 ppj=1.167 saldo -14 | fase alta 'Primeira fase' | grupos ['Primeira fase:Pando A'] | sit ''
+   48->43 Nacional Sucre: J6 P6 ppj=1.000 saldo -3 | fase alta 'Primeira fase' | grupos ['Primeira fase:Chuquisaca A'] | sit ''
+   32->44 Oruro Royal: J12 P12 ppj=1.000 saldo -12 | fase alta 'Quadrangular departamental' | grupos ['Primeira fase:Oruro A', 'Quadrangular departamental:Oruro'] | sit ''
+   49->45 Real Santa Cruz: J6 P6 ppj=1.000 saldo -6 | fase alta 'Primeira fase' | grupos ['Primeira fase:Santa Cruz A'] | sit ''
+   33->46 Chapaquito Nacional SENAC: J12 P12 ppj=1.000 saldo -14 | fase alta 'Quadrangular departamental' | grupos ['Primeira fase:Tarija B', 'Quadrangular departamental:Tarija'] | sit ''
+   34->47 Río San Juan Humi: J12 P11 ppj=0.917 saldo -6 | fase alta 'Quadrangular departamental' | grupos ['Primeira fase:Potosí A', 'Quadrangular departamental:Potosí'] | sit ''
+   35->48 Libertad de Quillacollo: J12 P11 ppj=0.917 saldo -9 | fase alta 'Quadrangular departamental' | grupos ['Primeira fase:Cochabamba A', 'Quadrangular departamental:Cochabamba'] | sit ''
+   41->49 Deportivo Kivón: J10 P9 ppj=0.900 saldo -16 | fase alta 'Quadrangular departamental' | grupos ['Primeira fase:Beni B', 'Quadrangular departamental:Beni'] | sit ''
+   65->61 Atlético Minero Amayapampa: J4 P1 ppj=0.250 saldo -10 | fase alta 'Primeira fase' | grupos ['Primeira fase:Potosí B'] | sit ''
+   61->62 Virgen de Chijipata: J6 P1 ppj=0.167 saldo -7 | fase alta 'Primeira fase' | grupos ['Primeira fase:La Paz B'] | sit ''
+   62->63 Nacional La Pampa: J6 P1 ppj=0.167 saldo -8 | fase alta 'Primeira fase' | grupos ['Primeira fase:Tarija A'] | sit ''
+   63->64 Esperanza de Santa Cruz: J6 P1 ppj=0.167 saldo -9 | fase alta 'Primeira fase' | grupos ['Primeira fase:Santa Cruz B'] | sit ''
+   64->65 Tomina Lions: J6 P1 ppj=0.167 saldo -9 | fase alta 'Primeira fase' | grupos ['Primeira fase:Chuquisaca B'] | sit ''
+   68->67 Deportivo El Sena: J6 P0 ppj=0.000 saldo -27 | fase alta 'Primeira fase' | grupos ['Primeira fase:Pando A'] | sit ''
+   67->68 Atlético del Beni: J4 P0 ppj=0.000 saldo -22 | fase alta 'Primeira fase' | grupos ['Primeira fase:Beni B'] | sit ''
+
+[bol-3 2015] fases: Fase única(1,grupos)
+   grupos (tamanho): Fase única: {'A': 7, 'B': 6}  desiguais: {'Fase única': True}
+   5->3 Arauco Prado: J5 P12 ppj=2.400 saldo 12 | fase alta 'Fase única' | grupos ['Fase única:B'] | sit ''
+   3->4 Quebracho: J6 P14 ppj=2.333 saldo 12 | fase alta 'Fase única' | grupos ['Fase única:A'] | sit ''
+   4->5 Guaraní de Sucre: J6 P13 ppj=2.167 saldo 6 | fase alta 'Fase única' | grupos ['Fase única:A'] | sit ''
+
+[per-3 2010] fases: Oitavas de final(1,mata_mata); Quartas de final(2,mata_mata); Semifinal(3,mata_mata); Final(4,mata_mata)
+   grupos (tamanho):   desiguais: {}
+   8->6 Sport Victoria: J3 P3 ppj=1.000 saldo -4 | fase alta 'Quartas de final' | grupos [] | sit ''
+   6->7 Atlético Pucallpa: J4 P3 ppj=0.750 saldo -1 | fase alta 'Quartas de final' | grupos [] | sit ''
+   7->8 Sportivo Huracán: J4 P3 ppj=0.750 saldo -3 | fase alta 'Quartas de final' | grupos [] | sit ''
+
+[per-3 2015] fases: Repescagem(1,mata_mata); Oitavas de final(2,mata_mata); Quartas de final(3,mata_mata); Semifinal(4,mata_mata); Final(5,mata_mata)
+   grupos (tamanho):   desiguais: {}
+   13->11 Los Chankas: J2 P3 ppj=1.500 saldo -1 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   14->12 Coronel Bolognesi: J2 P3 ppj=1.500 saldo -3 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   11->13 Deportivo Hualgayoc: J4 P5 ppj=1.250 saldo -2 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   12->14 José Chiroque Cielo: J4 P4 ppj=1.000 saldo -3 | fase alta 'Oitavas de final' | grupos [] | sit ''
+
+[per-3 2016] fases: Repescagem(1,mata_mata); Oitavas de final(2,mata_mata); Quartas de final(3,mata_mata); Fase final(4,liga)
+   grupos (tamanho):   desiguais: {}
+   6->5 Carlos Orellana: J4 P7 ppj=1.750 saldo -1 | fase alta 'Quartas de final' | grupos [] | sit ''
+   5->6 EGB Tacna Heroica: J6 P8 ppj=1.333 saldo -1 | fase alta 'Quartas de final' | grupos [] | sit ''
+   14->12 Comercial Aguas Verdes: J2 P3 ppj=1.500 saldo -1 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   15->13 Sport Águila: J2 P3 ppj=1.500 saldo -2 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   12->14 San José (Tumbes): J4 P4 ppj=1.000 saldo -1 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   13->15 Deportivo Venus: J4 P4 ppj=1.000 saldo -4 | fase alta 'Oitavas de final' | grupos [] | sit ''
+
+[per-3 2017] fases: Repescagem(1,mata_mata); Oitavas de final(2,mata_mata); Quartas de final(3,mata_mata); Fase final(4,liga)
+   grupos (tamanho):   desiguais: {}
+   7->6 José María Arguedas: J4 P6 ppj=1.500 saldo 0 | fase alta 'Quartas de final' | grupos [] | sit ''
+   6->7 Unión San Martín (Pisco): J6 P9 ppj=1.500 saldo 0 | fase alta 'Quartas de final' | grupos [] | sit ''
+   13->11 Independiente Aguas Verdes: J2 P3 ppj=1.500 saldo 0 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   14->12 Defensor Laure Sur: J2 P3 ppj=1.500 saldo -3 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   11->13 Sport La Vid: J4 P5 ppj=1.250 saldo 0 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   12->14 Juan Aurich Pastor: J4 P4 ppj=1.000 saldo -6 | fase alta 'Oitavas de final' | grupos [] | sit ''
+
+[per-3 2018] fases: Repescagem(1,mata_mata); Oitavas de final(2,mata_mata); Quartas de final(3,mata_mata); Fase final(4,liga)
+   grupos (tamanho):   desiguais: {}
+   8->6 Credicoop San Cristóbal: J4 P6 ppj=1.500 saldo -1 | fase alta 'Quartas de final' | grupos [] | sit ''
+   6->7 Deportivo Venus: J6 P8 ppj=1.333 saldo 1 | fase alta 'Quartas de final' | grupos [] | sit ''
+   7->8 Atlético Torino: J6 P8 ppj=1.333 saldo 1 | fase alta 'Quartas de final' | grupos [] | sit ''
+   12->10 Alfonso Ugarte: J2 P3 ppj=1.500 saldo 0 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   13->11 Sport Marino: J2 P3 ppj=1.500 saldo -1 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   14->12 Sportivo Huracán: J2 P3 ppj=1.500 saldo -2 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   10->13 Defensor Laure Sur: J4 P5 ppj=1.250 saldo 1 | fase alta 'Oitavas de final' | grupos [] | sit ''
+   11->14 Credicoop San Román: J4 P4 ppj=1.000 saldo -5 | fase alta 'Oitavas de final' | grupos [] | sit ''
+
+[per-3 2025] fases: Primeira fase(1,grupos); Quartas de final(2,mata_mata); Liguillas(3,liga); Semifinal(4,mata_mata); Final(5,mata_mata); Desempate do acesso(6,mata_mata)
+   grupos (tamanho): Primeira fase: {'B': 10, 'A': 9, 'C': 9, 'D': 9}; Liguillas: {'4': 16}  desiguais: {'Primeira fase': True}
+   20->18 UD Ascensión: J16 P25 ppj=1.562 saldo 2 | fase alta 'Primeira fase' | grupos ['Primeira fase:C'] | sit ''
+   18->19 Sport Boys (reservas): J18 P28 ppj=1.556 saldo 5 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   19->20 Pacífico FC: J18 P26 ppj=1.444 saldo 1 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   26->24 César Vallejo (reservas): J16 P17 ppj=1.062 saldo -2 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+   27->25 Cultural Volante: J16 P17 ppj=1.062 saldo -5 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+   28->26 Ecosem Pasco: J16 P17 ppj=1.062 saldo -9 | fase alta 'Primeira fase' | grupos ['Primeira fase:C'] | sit ''
+   24->27 Deportivo Municipal: J18 P19 ppj=1.056 saldo -6 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit 'rebaixado'
+   29->28 Carlos Stein: J16 P16 ppj=1.000 saldo -7 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+   30->29 Corazón de León: J16 P16 ppj=1.000 saldo -8 | fase alta 'Primeira fase' | grupos ['Primeira fase:D'] | sit ''
+   31->30 Cienciano (reservas): J16 P16 ppj=1.000 saldo -10 | fase alta 'Primeira fase' | grupos ['Primeira fase:D'] | sit ''
+   25->31 Amazon Callao: J18 P18 ppj=1.000 saldo -12 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+
+[per-3 2026] fases: Primeira fase(1,grupos); Quartas de final(2,mata_mata); Liguillas(3,liga); Semifinal(4,mata_mata); Final(5,mata_mata)
+   grupos (tamanho): Primeira fase: {'B': 10, 'C': 9, 'D': 7, 'A': 8}  desiguais: {'Primeira fase': True}
+   4->3 Valle Sagrado FC: J26 P44 ppj=1.692 saldo 17 | fase alta 'Semifinal' | grupos ['Primeira fase:D'] | sit ''
+   3->4 Sporting Cristal (reservas): J28 P45 ppj=1.607 saldo 24 | fase alta 'Semifinal' | grupos ['Primeira fase:B'] | sit ''
+   20->18 Nuevo San Cristóbal: J16 P23 ppj=1.438 saldo -10 | fase alta 'Primeira fase' | grupos ['Primeira fase:C'] | sit ''
+   18->19 Unión Huaral: J18 P25 ppj=1.389 saldo -1 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   21->20 Deportivo Municipal Pangoa: J16 P22 ppj=1.375 saldo 2 | fase alta 'Primeira fase' | grupos ['Primeira fase:C'] | sit ''
+   19->21 Juventud Huracán (Supe): J18 P23 ppj=1.278 saldo 3 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   23->22 César Vallejo (reservas): J16 P20 ppj=1.250 saldo 7 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+   24->23 Juventud Santo Domingo: J16 P20 ppj=1.250 saldo -18 | fase alta 'Primeira fase' | grupos [] | sit ''
+   25->24 Deportivo Lute: J16 P19 ppj=1.188 saldo -5 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit ''
+   22->25 Centro Social Pariacoto: J18 P21 ppj=1.167 saldo -17 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit ''
+   31->30 Carlos Stein: J16 P16 ppj=1.000 saldo -16 | fase alta 'Primeira fase' | grupos ['Primeira fase:A'] | sit 'rebaixado'
+   30->31 Deportivo Coopsol: J18 P17 ppj=0.944 saldo -9 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit 'rebaixado'
+   33->32 Patriotas FC: J16 P14 ppj=0.875 saldo -42 | fase alta 'Primeira fase' | grupos ['Primeira fase:D'] | sit ''
+   32->33 Amazon Callao: J18 P15 ppj=0.833 saldo -14 | fase alta 'Primeira fase' | grupos ['Primeira fase:B'] | sit 'rebaixado'

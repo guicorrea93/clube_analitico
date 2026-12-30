@@ -452,3 +452,20 @@ RC5-450,BR20-N06,bra-se-1,alta,coleta-brasil
 RC5-451,OC13-N01,nzl-2,baixa,coleta-oceania
 RC5-452,OC13-N02,tah-1,baixa,coleta-oceania
 RC5-453,T14-N01,nzl-copa; ncl-copa; tah-copa; cok-copa; tuv-copa; fij-copa; kir-1 e outras (sem pontuação); col-copa e outras copas (com pontuação),baixa,banco-painel
+RC5-454,SA13-N01,ven-1,alta,coleta-sulamerica
+RC5-455,SA13-N02,col-2,alta,coleta-sulamerica
+RC5-456,SA13-N03,ven-3,alta,coleta-sulamerica
+RC5-457,SA13-N04,col-2,media,coleta-sulamerica
+RC5-458,SA13-N05,ecu-3,baixa,coleta-sulamerica
+RC5-459,SA13-N06,ven-copa,baixa,coleta-sulamerica
+RC5-460,SA13-N07,ven-copa,baixa,coleta-sulamerica
+RC5-461,SA14-N01,bol-2,alta,coleta-sulamerica
+RC5-462,SA14-N02,per-3,alta,coleta-sulamerica
+RC5-463,SA14-N03,per-3; chi-2; bol-2,media,coleta-sulamerica
+RC5-464,SA14-N04,bol-2,media,coleta-sulamerica
+RC5-465,SA14-N05,chi-1; chi-2; chi-3; chi-copa; bol-1; per-1,baixa,coleta-sulamerica
+RC5-466,SA14-N06,per-1,baixa,coleta-sulamerica
+RC5-467,SA14-N07,chi-copa,baixa,coleta-sulamerica
+RC5-468,SA14-N08,chi-copa,baixa,coleta-sulamerica
+RC5-469,SA15-N01,arg-1,baixa,coleta-sulamerica
+RC5-470,SA15-N02,arg-1,media,coleta-sulamerica

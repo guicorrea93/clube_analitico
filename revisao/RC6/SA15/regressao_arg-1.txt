@@ -1,0 +1,56 @@
+===== arg-1: c91955e24 x 95cd0159e; edições 197 -> 197; clubes 173 -> 173
+  total jogos: 43698 -> 43698
+  total gols: 121807 -> 121807
+  total sem_data: 55 -> 55
+  total ncls: 3782 -> 3782
+  gols com autor: 37013 -> 37013; artilheiros: 230 -> 230
+-- por edição (só o que mudou; campeão/vice/p1-p3/rebaixados/acesso em destaque):
+  1976 Nacional: p3: 'Talleres' -> 'Huracán'
+-- jogos: saíram 0, entraram 0, mando trocado 0
+-- placares mudados: 28
+  PLACAR: 1914 Federación | Fase única | 1914-10-04 Floresta - wo Kimberley de Buenos Aires [rsssf:arg14:188]  era - awd pen - -> pen -
+  PLACAR: 1921 Asociación | Fase única | 1921-08-07 El Porvenir - wo Nueva Chicago [rsssf:arg21:210]  era - awd pen - -> pen -
+  PLACAR: 1922 Amateurs | Fase única | 1922-08-20 Atlanta - wo Palermo [rsssf:arg22:726]  era - awd pen - -> pen -
+  PLACAR: 1922 Amateurs | Fase única | 1922-06-11 Barracas Central - wo Atlanta [rsssf:arg22:586]  era - awd pen - -> pen -
+  PLACAR: 1922 Amateurs | Fase única | 1923-05-20 Gimnasia La Plata - wo San Isidro [rsssf:arg22:1213]  era - awd pen - -> pen -
+  PLACAR: 1922 Asociación | Fase única | 1922-12-08 Huracán - wo Alvear [rsssf:arg22:319]  era - awd pen - -> pen -
+  PLACAR: 1924 Amateurs | Fase única | 1924-06-22 Argentino del Sud - wo Estudiantil Porteño [rsssf:arg24:869]  era - awd pen - -> pen -
+  PLACAR: 1924 Amateurs | Fase única | 1924-05-04 Independiente - wo Argentino del Sud [rsssf:arg24:730]  era - awd pen - -> pen -
+  PLACAR: 1924 Asociación | Fase única | 1924-12-21 Nueva Chicago - wo Huracán [rsssf:arg24:494]  era - awd pen - -> pen -
+  PLACAR: 1925 Amateurs | Fase única | 1925-10-25 Independiente - wo Vélez Sarsfield [rsssf:arg25:751]  era - awd pen - -> pen -
+  PLACAR: 1925 Amateurs | Fase única | 1925-06-21 Lanús - wo Gimnasia La Plata [rsssf:arg25:926]  era - awd pen - -> pen -
+  PLACAR: 1925 Asociación | Fase única | 1925-10-11 El Porvenir - wo Sportivo Barracas [rsssf:arg25:376]  era - awd pen - -> pen -
+  PLACAR: 1926 Amateurs | Fase única | 1926-07-25 Atlanta - wo Banfield [rsssf:arg26:864]  era - awd pen - -> pen -
+  PLACAR: 1926 Amateurs | Fase única | 1926-07-25 Talleres de Remedios de Escalada - wo Tigre [rsssf:arg26:862]  era - awd pen - -> pen -
+  PLACAR: 1926 Asociación | Fase única | 1926-05-16 General San Martín - wo Sportsman [rsssf:arg26:137]  era - awd pen - -> pen -
+  PLACAR: 1927 | Fase única | 1927-03-20 Banfield - wo Talleres de Remedios de Escalada [rsssf:arg27:90]  era - awd pen - -> pen -
+  PLACAR: 1927 | Fase única | 1927-05-29 Lanús - wo Ferro Carril Oeste [rsssf:arg27:331]  era - awd pen - -> pen -
+  PLACAR: 1928 | Fase única | 1929-06-23 Tigre - wo San Lorenzo [rsssf:arg28:997]  era - awd pen - -> pen -
+  PLACAR: 1930 | Fase única | 1930-11-09 Excursionistas - wo Ferro Carril Oeste [rsssf:arg30:912]  era - awd pen - -> pen -
+  PLACAR: 1930 | Fase única | 1931-01-03 Huracán - wo San Fernando [rsssf:arg30:1183]  era - awd pen - -> pen -
+  PLACAR: 1930 | Fase única | 1930-06-08 Sportivo Palermo - wo Chacarita Juniors [rsssf:arg30:446]  era - awd pen - -> pen -
+  PLACAR: 1932 Asociación | Fase única | 1932-10-23 Liberal Argentino - wo Banfield [rsssf:arg32a:560]  era - awd pen - -> pen -
+  PLACAR: 1932 Asociación | Fase única | 1932-11-12 Sportivo Palermo - wo Almagro [rsssf:arg32a:644]  era - awd pen - -> pen -
+  PLACAR: 1932 Asociación | Fase única | 1932-11-19 Temperley - wo Defensores de Belgrano [rsssf:arg32a:664]  era - awd pen - -> pen -
+  PLACAR: 1934 Asociación | Fase única | 1934-05-06 Ramsar - wo Estudiantes de Buenos Aires [rsssf:arg34a:154]  era - awd pen - -> pen -
+  PLACAR: 1936 Copa de Honor | Fase única | 1936-07-05 Independiente - wo Racing Club [rsssf:arg-hon36:187]  era - awd pen - -> pen -
+  PLACAR: 1959 | Fase única | 1959-11-14 Newell's Old Boys - wo Huracán [rsssf:arg59:374 ogol:7872182]  era - awd pen - -> pen -
+  PLACAR: 1988/89 | Fase única | 1988-12-22 Racing Club - wo Boca Juniors [rsssf:arg89:348]  era - awd pen - -> pen -
+-- fase/grupo mudados: 0
+-- datas tiradas pela D-228 (com 'data entre'): 0; por edição: 
+-- datas tiradas SEM a nota 'data entre': 0
+-- outras datas mudadas: 3 em 3 edições
+  2023 (1): 2023-06-17->2023-06-03 River Plate x Defensa y Justicia
+  2024 (1): 2024-10-12->2024-05-25 Godoy Cruz x San Lorenzo
+  2025 Clausura (1): 2025-10-24->2025-08-30 Sarmiento x Rosario Central
+-- classificação: mudanças de posição/situação/jogos/pontos por edição
+  1976 Nacional (18): Huracán ('4', '', '20', '30')->('3', '', '20', '30'); Talleres ('3', '', '21', '30')->('4', '', '21', '30'); Unión ('6', '', '19', '25')->('5', '', '19', '25'); Newell's Old Boys ('5', '', '20', '26')->('6', '', '20', '26'); Banfield ('8', '', '17', '22')->('7', '', '17', '22'); Quilmes ('7', '', '18', '23')->('8', '', '18', '23'); Estudiantes ('11', '', '16', '21')->('10', '', '16', '21'); Independiente ('12', '', '16', '21')->('11', '', '16', '21'); Rosario Central ('10', '', '18', '22')->('12', '', '18', '22'); Atlanta ('20', '', '16', '15')->('18', '', '16', '15'); Atlético Ledesma ('21', '', '16', '15')->('19', '', '16', '15'); Gimnasia de Jujuy ('22', '', '16', '15')->('20', '', '16', '15'); Aldosivi ('18', '', '18', '16')->('21', '', '18', '16'); Central Norte ('19', '', '18', '16')->('22', '', '18', '16'); Gimnasia La Plata ('26', '', '16', '14')->('23', '', '16', '14'); Vélez Sarsfield ('23', '', '18', '15')->('24', '', '18', '15'); Colón ('24', '', '18', '15')->('25', '', '18', '15'); San Lorenzo ('25', '', '18', '14')->('26', '', '18', '14')
+-- observações de jogos mudadas: 89: 1909 (1), 1910 (2), 1913 Asociación (1), 1913 Federación (2), 1917 (1), 1918 (2), 1921 Amateurs (3), 1921 Asociación (1), 1922 Amateurs (2), 1923 Amateurs (1), 1923 Asociación (1), 1924 Amateurs (2), 1925 Amateurs (2), 1925 Asociación (3), 1926 Amateurs (3), 1927 (4), 1928 (5), 1930 (4), 1932 Asociación (1), 1946 (2), 1949 (2), 1953 (3), 1959 (2), 1961 (1), 1964 (1), 1966 (1), 1978 Metropolitano (1), 1978 Nacional (1), 1982 Metropolitano (2), 1984 Metropolitano (1), 1984 Nacional (1), 1986/87 (1), 1987/88 (1), 1989/90 (2), 1990/91 (1), 1991/92 Clausura (1), 1992/93 Apertura (2), 1993/94 Apertura (1), 1995/96 Clausura (1), 1996/97 Apertura (1), 1998/99 Apertura (1), 1999/00 Apertura (2), 1999/00 Clausura (3), 2000/01 Apertura (1), 2014 (2), 2015 (2), 2016/17 (2), 2017/18 (1), 2018/19 (1), 2023 (1), 2024 (1), 2025 Clausura (2)
+-- partida_id: só no base 0, só no atual 0, mesmo id com outro jogo 0
+  ids só no base: 
+  ids só no atual: 
+-- clube com 2+ jogos no mesmo dia: base 92, atual 92, NOVOS 0
+-- varreduras NOVAS no atual (não estavam no base): 3 (base tinha 785)
+  data fora da temporada: 1922 Amateurs | Fase única | 1923-05-20 Gimnasia La Plata - wo San Isidro [rsssf:arg22:1213]
+  data fora da temporada: 1928 | Fase única | 1929-06-23 Tigre - wo San Lorenzo [rsssf:arg28:997]
+  data fora da temporada: 1930 | Fase única | 1931-01-03 Huracán - wo San Fernando [rsssf:arg30:1183]

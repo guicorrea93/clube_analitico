@@ -1,0 +1,55 @@
+===== arg-2: c91955e24 x 95cd0159e; edições 143 -> 143; clubes 207 -> 207
+  total jogos: 39168 -> 39168
+  total gols: 108990 -> 108990
+  total sem_data: 980 -> 976
+  total ncls: 2346 -> 2346
+  gols com autor: 25666 -> 25666; artilheiros: 0 -> 0
+-- por edição (só o que mudou; campeão/vice/p1-p3/rebaixados/acesso em destaque):
+  1963: p3: 'San Telmo' -> 'Unión'
+  !! 1994/95: rebaixados: 'Deportivo Laferrere, Talleres de Remedios de Escalada' -> 'Deportivo Italiano, Deportivo Laferrere, Talleres de Remedios de Escalada'
+  1998/99: sem_data: 558 -> 554
+-- jogos: saíram 0, entraram 0, mando trocado 0
+-- placares mudados: 21
+  PLACAR: 1927 | Fase única | 1927-07-03 General San Martín - wo All Boys [rsssf:arg2-27:268]  era - awd pen - -> pen -
+  PLACAR: 1928 | Fase única | 1928-11-11 All Boys - wo Sportivo Balcarce [rsssf:arg2-28:152]  era - awd pen - -> pen -
+  PLACAR: 1928 | Fase única | 1929-06-09 Nacional de Adrogué - wo Sportivo Dock Sud [rsssf:arg2-28:435]  era - awd pen - -> pen -
+  PLACAR: 1930 | Primeira fase | 1930-11-09 Sportivo Dock Sud - wo Nueva Chicago [rsssf:arg2-30:400]  era - awd pen - -> pen -
+  PLACAR: 1930 | Primeira fase | 1930-11-09 Temperley - wo Liberal Argentino [rsssf:arg2-30:395]  era - awd pen - -> pen -
+  PLACAR: 1944 | Fase única | 1944-08-05 Talleres de Remedios de Escalada - wo Central Córdoba de Rosario [rsssf:arg2-44:492]  era - awd pen - -> pen -
+  PLACAR: 1947 | Fase única | 1947-11-15 Sportivo Dock Sud - wo Talleres de Remedios de Escalada [rsssf:arg2-47:543]  era - awd pen - -> pen -
+  PLACAR: 1947 | Fase única | 1947-11-08 Talleres de Remedios de Escalada - wo Almagro [rsssf:arg2-47:531]  era - awd pen - -> pen -
+  PLACAR: 1948 | Primeira fase | 1948-10-02 Quilmes - wo El Porvenir [rsssf:arg2-48:250]  era - awd pen - -> pen -
+  PLACAR: 1952 | Fase única | 1952-06-07 Temperley - wo Talleres de Remedios de Escalada [rsssf:arg2-52:178]  era - awd pen - -> pen -
+  PLACAR: 1955 | Fase única | 1955-11-26 Nueva Chicago - wo Argentinos Juniors [rsssf:arg2-55:459]  era - awd pen - -> pen -
+  PLACAR: 1955 | Fase única | 1955-11-19 Temperley - wo Banfield [rsssf:arg2-55:445]  era - awd pen - -> pen -
+  PLACAR: 1975 | Fase única | 1975-04-19 Nueva Chicago - wo Flandria [rsssf:arg2-75:192]  era - awd pen - -> pen -
+  PLACAR: 1976 1º | Fase única | 1976-04-03 Los Andes - wo Talleres de Remedios de Escalada [rsssf:arg2-76:165]  era - awd pen - -> pen -
+  PLACAR: 1976 2º | Torneio de promoção | 1976-12-15 Central Córdoba de Rosario - wo Tigre [rsssf:arg2-76:907]  era - awd pen - -> pen -
+  PLACAR: 1978 | Fase única | 1978-04-15 Nueva Chicago - wo Almirante Brown [rsssf:arg2-78:197]  era - awd pen - -> pen -
+  PLACAR: 1978 | Fase única | 1978-05-13 Nueva Chicago - wo Deportivo Italiano [rsssf:arg2-78:257]  era - awd pen - -> pen -
+  PLACAR: 1978 | Fase única | 1978-10-21 San Telmo - wo Almagro [rsssf:arg2-78:513]  era - awd pen - -> pen -
+  PLACAR: 1982 | Fase única | 1982-05-22 Deportivo Morón - wo San Lorenzo [rsssf:arg2-82:309]  era - awd pen - -> pen -
+  PLACAR: 1985 | Fase única | 1985-07-13 Talleres de Remedios de Escalada - wo Deportivo Italiano [rsssf:arg2-85:367]  era - awd pen - -> pen -
+  PLACAR: 2011/12 | Fase única | 2012-03-11 Chacarita Juniors - wo Atlanta [rsssf:arg2012:1540 espn:328332]  era - awd pen - -> pen -
+-- fase/grupo mudados: 0
+-- datas tiradas pela D-228 (com 'data entre'): 0; por edição: 
+-- datas tiradas SEM a nota 'data entre': 0
+-- outras datas mudadas: 9 em 5 edições
+  1998/99 (4): -->1998-12-08 Chacarita Juniors x Deportivo Morón; -->1999-05-24 Deportivo Español x Nueva Chicago; -->1999-04-13 Deportivo Morón x San Miguel (Argentina); -->1998-10-21 El Porvenir x Tigre
+  1999/00 (1): 1999-12-04->1999-12-07 All Boys x Banfield
+  2021 (1): 2021-09-23->2021-09-10 Deportivo Morón x Atlético Rafaela
+  2022 (2): 2022-05-17->2022-03-23 Deportivo Maipú x Tristán Suárez; 2022-06-01->2022-04-30 Instituto x Tristán Suárez
+  2024 (1): 2024-05-08->2024-04-14 Patronato x San Miguel (Argentina)
+-- classificação: mudanças de posição/situação/jogos/pontos por edição
+  1963 (2): Unión ('4', '', '32', '42')->('3', '', '32', '42'); San Telmo ('3', '', '32', '42')->('4', '', '32', '42')
+  1986/87 (2): Gimnasia de Jujuy ('20', '', '42', '34')->('18', '', '42', '34'); Central Norte ('18', 'rebaixado', '42', '34')->('20', 'rebaixado', '42', '34')
+  1994/95 (1): Deportivo Italiano ('19', '', '42', '32')->('19', 'rebaixado', '42', '32')
+  2021 (24): San Martín de Tucumán ('6', '', '34', '60')->('5', '', '34', '60'); Ferro Carril Oeste ('5', '', '38', '61')->('6', '', '38', '61'); Agropecuario ('9', '', '32', '53')->('7', '', '32', '53'); Independiente Rivadavia ('7', '', '36', '57')->('8', '', '36', '57'); Belgrano ('11', '', '32', '52')->('9', '', '32', '52'); Gimnasia de Jujuy ('8', '', '34', '55')->('10', '', '34', '55'); Deportivo Morón ('10', '', '36', '55')->('11', '', '36', '55'); Gimnasia de Mendoza ('15', '', '32', '44')->('14', '', '32', '44'); Tristán Suárez ('14', '', '34', '45')->('15', '', '34', '45'); Alvarado ('17', '', '32', '42')->('16', '', '32', '42'); Temperley ('18', '', '32', '41')->('17', '', '32', '41'); Almagro ('16', '', '34', '43')->('18', '', '34', '43'); Atlanta ('21', '', '32', '39')->('19', '', '32', '39'); Estudiantes de Buenos Aires ('23', '', '32', '38')->('20', '', '32', '38'); Instituto ('19', '', '34', '40')->('21', '', '34', '40'); Mitre de Santiago del Estero ('27', '', '32', '37')->('22', '', '32', '37'); All Boys ('20', '', '34', '39')->('23', '', '34', '39'); Defensores de Belgrano ('22', '', '34', '39')->('24', '', '34', '39'); Deportivo Maipú ('30', '', '32', '36')->('25', '', '32', '36'); San Martín de San Juan ('24', '', '34', '38')->('26', '', '34', '38'); Villa Dálmine ('25', '', '34', '38')->('27', '', '34', '38'); Atlético Rafaela ('26', '', '34', '37')->('28', '', '34', '37'); Guillermo Brown ('28', '', '34', '37')->('29', '', '34', '37'); San Telmo ('29', '', '34', '37')->('30', '', '34', '37')
+  2023 (25): Quilmes ('8', '', '37', '57')->('6', '', '37', '57'); Atlético Rafaela ('10', '', '37', '58')->('7', '', '37', '58'); San Martín de Tucumán ('6', '', '37', '56')->('8', '', '37', '56'); Mitre de Santiago del Estero ('17', '', '35', '52')->('9', '', '35', '52'); Estudiantes de Río Cuarto ('7', '', '41', '62')->('10', '', '41', '62'); Defensores de Belgrano ('9', '', '37', '53')->('11', '', '37', '53'); Gimnasia de Mendoza ('11', '', '37', '53')->('12', '', '37', '53'); San Martín de San Juan ('12', '', '37', '53')->('13', '', '37', '53'); Temperley ('13', '', '39', '59')->('14', '', '39', '59'); Güemes ('14', '', '36', '53')->('15', '', '36', '53'); Deportivo Morón ('15', '', '36', '53')->('16', '', '36', '53'); Deportivo Riestra ('18', '', '40', '66')->('17', '', '40', '66'); Nueva Chicago ('16', '', '36', '52')->('18', '', '36', '52'); Deportivo Madryn ('24', '', '34', '43')->('23', '', '34', '43'); Alvarado ('23', '', '36', '44')->('24', '', '36', '44'); Racing de Córdoba ('27', '', '34', '41')->('25', '', '34', '41'); Chaco For Ever ('29', '', '34', '40')->('26', '', '34', '40'); Patronato ('25', '', '36', '42')->('27', '', '36', '42'); All Boys ('26', '', '36', '42')->('28', '', '36', '42'); Guillermo Brown ('28', '', '36', '41')->('29', '', '36', '41'); Estudiantes de Buenos Aires ('32', '', '34', '36')->('30', '', '34', '36'); Atlanta ('33', '', '34', '35')->('31', '', '34', '35'); Aldosivi ('34', '', '34', '35')->('32', '', '34', '35'); Almagro ('30', '', '36', '37')->('33', '', '36', '37'); San Telmo ('31', '', '36', '37')->('34', '', '36', '37')
+-- observações de jogos mudadas: 100: 1927 (1), 1928 (1), 1929 (1), 1931 (1), 1936 (5), 1939 (15), 1940 (2), 1942 (1), 1946 (5), 1947 (4), 1950 (1), 1951 (1), 1955 (1), 1956 (1), 1962 (1), 1969 (1), 1973 (1), 1975 (1), 1976 2º (1), 1979 (1), 1982 (1), 1983 (1), 1984 (10), 1985 (3), 1986/87 (1), 1987/88 (1), 1989/90 (5), 1990/91 (1), 1992/93 (3), 1993/94 (1), 1994/95 (3), 1995/96 (1), 1996/97 (1), 1997/98 (2), 1998/99 (4), 1999/00 (1), 2014 Zona B (1), 2015 (4), 2016/17 (1), 2018/19 (2), 2020 (1), 2021 (2), 2022 (2), 2024 (1), 2025 (1)
+-- partida_id: só no base 0, só no atual 0, mesmo id com outro jogo 0
+  ids só no base: 
+  ids só no atual: 
+-- clube com 2+ jogos no mesmo dia: base 66, atual 66, NOVOS 0
+-- varreduras NOVAS no atual (não estavam no base): 1 (base tinha 270)
+  data fora da temporada: 1928 | Fase única | 1929-06-09 Nacional de Adrogué - wo Sportivo Dock Sud [rsssf:arg2-28:435]

@@ -635,3 +635,14 @@ Abertos por dono: Europa 141, Brasil 77, banco e painel 72, América do Sul 58, 
   agente 1. Scripts: `revisao/RC6/T14/`.
 
 `achados.csv` em 30/12 (2): 3384 achados, 402 abertos (30 altos, 142 médios, 230 baixos), 2495 corrigidos, 487 `nao-e-erro`.
+
+## 35. América do Sul: reconferência de 95cd0159 (30/12/2026)
+
+- **SA13 a SA15:** 58 ids contra c91955e24: 36 corrigidos, 22 abertos; os 4 altos corrigidos (RC5-417, VEN2-002, VEN2-004,
+  URU3-005); D-257 a D-260 aplicadas. Novos RC5-454 a 470 (5 altos): o ordem_final.chave() aplica pontos por jogo a todo clube
+  que passou da 1ª fase, mais largo que a D-263 (ven-1 2020, col-2 2009/2017, ven-3 2011/12, bol-2 2024, per-3 2026).
+- Sobem ven-2 e uru-3; recarregam 22 pelo 95cd0159e; esperam ven-1, ven-3, col-2, bol-2, per-3, chi-2.
+- Recados: 30/12 à América do Sul e 30/12 (3) ao agente 1. Roteiro: `revisao/RC6/brutos/brief-sa-30-12.md`.
+
+`achados.csv` em 30/12 (3): 3401 achados, 383 abertos (31 altos, 130 médios, 222 baixos), 2531 corrigidos, 487 `nao-e-erro`.
+Abertos por dono: Europa 141, Brasil 77, banco e painel 72, América do Sul 39, Ásia 22, África 20, Oceania 6, CONCACAF 6.

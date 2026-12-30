@@ -1,0 +1,26 @@
+===== arg-3: c91955e24 x 95cd0159e; edições 140 -> 140; clubes 120 -> 120
+  total jogos: 14341 -> 14341
+  total gols: 31884 -> 31884
+  total sem_data: 194 -> 191
+  total ncls: 821 -> 821
+  gols com autor: 146 -> 146; artilheiros: 3 -> 3
+-- por edição (só o que mudou; campeão/vice/p1-p3/rebaixados/acesso em destaque):
+  1998/99: sem_data: 100 -> 99
+  1999/00: sem_data: 57 -> 55
+-- jogos: saíram 0, entraram 0, mando trocado 0
+-- placares mudados: 2
+  PLACAR: 1995/96 | Apertura | 1995-08-19 El Porvenir - wo Sarmiento [rsssf:arg3-96:67]  era - awd pen - -> pen -
+  PLACAR: 2011/12 | Fase única | 2012-03-10 General Lamadrid - wo Sarmiento [rsssf:arg2012:2401]  era - awd pen - -> pen -
+-- fase/grupo mudados: 0
+-- datas tiradas pela D-228 (com 'data entre'): 0; por edição: 
+-- datas tiradas SEM a nota 'data entre': 0
+-- outras datas mudadas: 18 em 2 edições
+  1998/99 (8): 1999-03-27->1999-04-21 Almirante Brown x Talleres de Remedios de Escalada; 1999-03-13->1999-03-23 Defensores de Belgrano x Argentino de Rosario; 1999-03-13->1999-03-24 Deportivo Armenio x Sarmiento; 1999-04-03->1999-05-20 Deportivo Laferrere x Berazategui; 1999-05-08->1999-06-08 Deportivo Laferrere x Tristán Suárez; 1999-04-17->1999-06-03 General Lamadrid x Deportivo Laferrere; -->1998-11-03 General Lamadrid x Talleres de Remedios de Escalada; 1999-04-10->1999-04-28 Leandro N. Alem x Defensores de Belgrano
+  1999/00 (10): -->2000-04-18 Atlanta x Leandro N. Alem; 1999-12-11->1999-12-21 Atlanta x Talleres de Remedios de Escalada; 2000-06-10->2000-06-13 Flandria x Defensores de Belgrano; 1999-12-04->2000-02-22 General Lamadrid x Argentino de Quilmes; 1999-11-20->2000-02-15 General Lamadrid x Deportivo Italiano; 2000-03-25->2000-04-04 Leandro N. Alem x Sarmiento; 2000-03-11->2000-03-22 Leandro N. Alem x Talleres de Remedios de Escalada; -->2000-02-15 San Telmo x Atlanta; 2000-05-20->2000-05-23 San Telmo x Sarmiento; 1999-11-20->1999-12-15 Talleres de Remedios de Escalada x Sarmiento
+-- classificação: mudanças de posição/situação/jogos/pontos por edição
+-- observações de jogos mudadas: 47: 1986/87 (1), 1987/88 (1), 1989/90 (7), 1992/93 (3), 1993/94 (5), 1994/95 (1), 1998/99 (9), 1999/00 (10), 2013/14 (1), 2014 Grupo B (1), 2016 (2), 2016/17 (1), 2017/18 (1), 2018/19 (2), 2019/20 (1), 2022 (1)
+-- partida_id: só no base 0, só no atual 0, mesmo id com outro jogo 0
+  ids só no base: 
+  ids só no atual: 
+-- clube com 2+ jogos no mesmo dia: base 1, atual 1, NOVOS 0
+-- varreduras NOVAS no atual (não estavam no base): 0 (base tinha 0)

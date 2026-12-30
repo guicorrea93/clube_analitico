@@ -1,0 +1,277 @@
+==================== ven-1
+-- 1996/97
+    data trocada 4 (ex.: Mineros de Guayana x Deportivo Táchira 1996-09-11->1996-09-29; El Vigía FC x Deportivo Táchira 1997-01-18->1997-01-22; Mineros de Guayana x Caracas FC 1997-02-23->1997-02-12)
+-- 1997/98
+    data trocada 10 (ex.: Caracas FC x Carabobo FC 1997-08-17->1997-08-27; Mineros de Guayana x Caracas FC 1997-09-07->1997-09-17; Estudiantes de Mérida x Atlético Zulia 1997-09-07->1997-09-17)
+-- 1998/99
+    data trocada 4 (ex.: Deportivo Italia x Nacional Táchira 1998-08-19->1998-10-15; Caracas FC x Estudiantes de Mérida 1998-11-04->1998-12-02; Estudiantes de Mérida x Mineros de Guayana 1998-11-15->1998-11-19)
+-- 2020
+    pódio ['Deportivo La Guaira', 'Deportivo Táchira', 'Deportivo Lara'] -> ['Deportivo La Guaira', 'Deportivo Táchira', 'Caracas FC']
+    ordem mudou em 2 clubes (ex.: Deportivo Lara 3->4; Caracas FC 4->3)
+## mesmo id, data mudou: 19
+      1996-97-0036 Mineros de Guayana x Deportivo Táchira: '1996-09-11' -> '1996-09-29'
+      1996-97-0139 El Vigía FC x Deportivo Táchira: '1997-01-18' -> '1997-01-22'
+      1996-97-0165 Mineros de Guayana x Caracas FC: '1997-02-23' -> '1997-02-12'
+      1996-97-0175 Mineros de Guayana x Minervén: '1997-03-09' -> '1997-01-30'
+      1997-98-0018 Caracas FC x Carabobo FC: '1997-08-17' -> '1997-08-27'
+      1997-98-0034 Mineros de Guayana x Caracas FC: '1997-09-07' -> '1997-09-17'
+## mesmo id, observacao mudou: 19
+      1996-97-0036 Mineros de Guayana x Deportivo Táchira: 'Sep 29' -> ''
+      1996-97-0139 El Vigía FC x Deportivo Táchira: 'Jan 22' -> ''
+      1996-97-0165 Mineros de Guayana x Caracas FC: 'Feb 12' -> ''
+      1996-97-0175 Mineros de Guayana x Minervén: 'Jan 30' -> ''
+      1997-98-0018 Caracas FC x Carabobo FC: 'Aug 27' -> ''
+      1997-98-0034 Mineros de Guayana x Caracas FC: 'Sep 17' -> ''
+## ids: base 13581 novo 13581; sumiram 0; novos 0; mudaram de jogo 0
+## clubes com 2 jogos no mesmo dia NOVOS: 0 []
+## clubes.csv +[]
+## clubes.csv -[]
+==================== ven-2
+-- 2005/06
+    situação +[('Hermandad Gallega', 'rebaixado'), ('Unión Atlético El Vigía', 'rebaixado')] -[]
+-- 2021
+    ordem mudou em 9 clubes (ex.: Barquisimeto SC 5->6; Universidad de Los Andes 6->8; Bolívar SC 7->5; Fundación AIFI 8->7)
+-- 2026
+    ordem mudou em 6 clubes (ex.: Yaracuyanos 5->7; Monagas SC (reservas) 6->5; Zamora FC (reservas) 7->8; Deportivo Italia 8->6)
+## ids: base 4295 novo 4295; sumiram 0; novos 0; mudaram de jogo 0
+## clubes com 2 jogos no mesmo dia NOVOS: 0 []
+## clubes.csv +[]
+## clubes.csv -[]
+==================== ven-3
+-- 2007/08
+    ordem mudou em 2 clubes (ex.: Cenfemeca FC 7->8; Orinoco FC 8->7)
+-- 2009/10
+    ordem mudou em 6 clubes (ex.: Atlético Cojedes 5->6; Deportivo Lara (reservas) 6->7; Monagas SC (reservas) 7->5; Unión Atlético Lagunillas 12->14)
+-- 2010/11
+    pódio ['SC Guaraní (Venezuela)', 'Deportivo Anzoátegui (reservas)', 'Arroceros de Calabozo'] -> ['SC Guaraní (Venezuela)', 'Deportivo Anzoátegui (reservas)', 'Deportivo Lara (reservas)']
+    ordem mudou em 3 clubes (ex.: Arroceros de Calabozo 3->5; Deportivo Lara (reservas) 4->3; Deportivo Táchira (reservas) 5->4)
+-- 2011/12
+    pódio ['Universidad de Los Andes', 'Real Anzoátegui', 'Policía de Lara'] -> ['Universidad de Los Andes', 'Real Anzoátegui', 'Caracas FC (reservas)']
+    ordem mudou em 29 clubes (ex.: Policía de Lara 3->4; Pellícanos FC 4->6; Deportivo Peñarol 6->13; Valencia SC (Venezuela) 7->17)
+-- 2017
+    situação +[('EF Profesor Mejía', 'rebaixado')] -[]
+## ids: base 2927 novo 2927; sumiram 0; novos 0; mudaram de jogo 0
+## clubes com 2 jogos no mesmo dia NOVOS: 0 []
+## clubes.csv +[]
+## clubes.csv -[]
+==================== ven-copa
+-- 2007
+    sem data 26 -> 0
+    data trocada 26 (ex.: Deportivo Italia x Monagas SC ->2007-09-19; Monagas SC x Deportivo Italia ->2007-09-26; Deportivo Anzoátegui x Mineros de Guayana ->2007-09-19)
+-- 2008
+    jogos 62 -> 63
+    gols 146 -> 150
+    sem data 1 -> 0
+    jogos que SUMIRAM (chave temp+mand+vis+placar) 1: Carabobo FC 0-3 Atlético El Vigía
+    jogos que ENTRARAM 2: Carabobo FC 3-1 Atlético El Vigía; Atlético El Vigía 3-0 Carabobo FC
+-- 2009
+    sem data 2 -> 0
+    data trocada 2 (ex.: Trujillanos x Caracas FC ->2009-11-25; Caracas FC x Trujillanos ->2009-12-02)
+-- 2012
+    sem data 32 -> 4
+    data trocada 28 (ex.: Arroceros de Calabozo x Atlético Venezuela ->2012-08-29; Atlético Venezuela x Arroceros de Calabozo ->2012-09-12; Estrella Roja x Deportivo Anzoátegui ->2012-08-29)
+-- 2013
+    sem data 38 -> 2
+    data trocada 36 (ex.: Universidad Central x Arroceros de Calabozo ->2013-08-14; Arroceros de Calabozo x Universidad Central ->2013-08-21; Angostura FC x Estudiantes de Caroní ->2013-08-14)
+-- 2016
+    sem data 46 -> 0
+    data trocada 46 (ex.: Arroceros de Calabozo x Atlético Venezuela ->2016-06-28; Atlético Venezuela x Arroceros de Calabozo ->2016-07-06; GV Maracay x Monagas SC ->2016-06-28)
+-- 2017
+    sem data 61 -> 32
+    data trocada 29 (ex.: Deportivo Nueva Esparta x Margarita FC ->2017-05-24; Minasoro x Angostura FC ->2017-05-24; Hermandad Gallega x Petroleros de Anzoátegui ->2017-05-24)
+-- 2019
+    sem data 74 -> 30
+    data trocada 44 (ex.: Fundación AIFI x Chicó de Guayana ->2019-07-27; Chicó de Guayana x Fundación AIFI ->2019-08-03; Petroleros de Anzoátegui x Ciudad Vinotinto ->2019-07-27)
+## mesmo id, data mudou: 212
+      2007-0026 Deportivo Italia x Monagas SC: '' -> '2007-09-19'
+      2007-0027 Monagas SC x Deportivo Italia: '' -> '2007-09-26'
+      2007-0028 Deportivo Anzoátegui x Mineros de Guayana: '' -> '2007-09-19'
+      2007-0029 Mineros de Guayana x Deportivo Anzoátegui: '' -> '2007-09-26'
+      2007-0030 Baralt FC x Guaros de Lara: '' -> '2007-09-19'
+      2007-0031 Guaros de Lara x Baralt FC: '' -> '2007-09-26'
+## mesmo id, observacao mudou: 212
+      2007-0026 Deportivo Italia x Monagas SC: 'data entre 19/09/2007 e 26/09/2007 (a página dá só o intervalo)' -> ''
+      2007-0027 Monagas SC x Deportivo Italia: 'data entre 19/09/2007 e 26/09/2007 (a página dá só o intervalo)' -> ''
+      2007-0028 Deportivo Anzoátegui x Mineros de Guayana: 'data entre 19/09/2007 e 26/09/2007 (a página dá só o intervalo)' -> ''
+      2007-0029 Mineros de Guayana x Deportivo Anzoátegui: 'data entre 19/09/2007 e 26/09/2007 (a página dá só o intervalo)' -> ''
+      2007-0030 Baralt FC x Guaros de Lara: 'data entre 19/09/2007 e 26/09/2007 (a página dá só o intervalo)' -> ''
+      2007-0031 Guaros de Lara x Baralt FC: 'data entre 19/09/2007 e 26/09/2007 (a página dá só o intervalo)' -> ''
+## mesmo id, gols_mandante mudou: 1
+      2008-0051 Carabobo FC x Atlético El Vigía: '0' -> '3'
+## mesmo id, gols_visitante mudou: 1
+      2008-0051 Carabobo FC x Atlético El Vigía: '3' -> '1'
+## mesmo id, resultado_especial mudou: 1
+      2008-0051 Carabobo FC x Atlético El Vigía: 'wo' -> ''
+## mesmo id, gols_texto mudou: 1
+      2008-0051 Carabobo FC x Atlético El Vigía: 'Rodrigo Prieto 24, 32, 48; Andrés Buelvas 58]                        o' -> ''
+## ids: base 1461 novo 1462; sumiram 0; novos 1; mudaram de jogo 8
+   id 2008-0055: 2008 Deportivo Anzoátegui x Atlético Varyná (2008-10-15) -> 2008 Atlético El Vigía x Carabobo FC (2008-10-15)
+   id 2008-0056: 2008 Unión Atlético San Antonio x Real Esppor (2008-10-15) -> 2008 Deportivo Anzoátegui x Atlético Varyná (2008-10-15)
+   id 2008-0057: 2008 Estudiantes de Mérida x Unión Atlético San Antonio (2008-10-22) -> 2008 Unión Atlético San Antonio x Real Esppor (2008-10-15)
+   id 2008-0058: 2008 Unión Atlético San Antonio x Estudiantes de Mérida (2008-10-29) -> 2008 Estudiantes de Mérida x Unión Atlético San Antonio (2008-10-22)
+   id 2008-0059: 2008 Atlético El Vigía x Deportivo Anzoátegui (2008-11-12) -> 2008 Unión Atlético San Antonio x Estudiantes de Mérida (2008-10-29)
+   id 2008-0060: 2008 Deportivo Anzoátegui x Atlético El Vigía (2008-11-26) -> 2008 Atlético El Vigía x Deportivo Anzoátegui (2008-11-12)
+   id 2008-0061: 2008 Deportivo Anzoátegui x Estudiantes de Mérida (2008-12-03) -> 2008 Deportivo Anzoátegui x Atlético El Vigía (2008-11-26)
+   id 2008-0062: 2008 Estudiantes de Mérida x Deportivo Anzoátegui (2008-12-11) -> 2008 Deportivo Anzoátegui x Estudiantes de Mérida (2008-12-03)
+## clubes com 2 jogos no mesmo dia NOVOS: 0 []
+## clubes.csv +[]
+## clubes.csv -[]
+==================== col-1
+-- 1995/96
+    jogos 455 -> 456
+    jogos que ENTRARAM 1: Atlético Bucaramanga 0-0 Envigado
+    data trocada 6 (ex.: Atlético Huila x Deportivo Cali 1996-02-19->1996-03-07; Deportivo Pereira x Cortuluá 1996-02-19->1996-02-21; Independiente Medellín x Junior de Barranquilla 1996-02-19->1996-02-21)
+-- 1996/97
+    data trocada 2 (ex.: Once Caldas x Deportes Quindío 1996-11-03->1996-11-07; Deportivo Cali x Independiente Santa Fe 1996-11-14->1996-11-27)
+-- 1998
+    sem data 80 -> 79
+    data trocada 2 (ex.: Junior de Barranquilla x Deportivo Cali 1998-02-22->1998-03-06; Millonarios x Independiente Santa Fe ->1998-05-06)
+## mesmo id, data mudou: 13
+      1995-96-0217 Atlético Huila x Deportivo Cali: '1996-02-19' -> '1996-03-07'
+      1995-96-0218 Millonarios x Atlético Bucaramanga: '1996-02-19' -> '1996-03-07'
+      1995-96-0219 Deportivo Pereira x Cortuluá: '1996-02-19' -> '1996-02-21'
+      1995-96-0220 Independiente Medellín x Junior de Barranquilla: '1996-02-19' -> '1996-02-21'
+      1995-96-0221 Envigado x Atlético Nacional: '1996-02-19' -> '1996-02-21'
+      1995-96-0222 Deportes Quindío x Independiente Santa Fe: '1996-02-19' -> '1996-02-21'
+## mesmo id, observacao mudou: 8
+      1995-96-0217 Atlético Huila x Deportivo Cali: '' -> 'jogado em 07/03/1996, fora da data da rodada de 21/02/1996 (RSSSF: "21/02/96 (first 2 matc'
+      1995-96-0218 Millonarios x Atlético Bucaramanga: '' -> 'jogado em 07/03/1996, fora da data da rodada de 21/02/1996 (RSSSF: "21/02/96 (first 2 matc'
+      1995-96-0249 Deportivo Pereira x América de Cali: '' -> 'jogo da rodada de 17/03/1996 jogado antes, em 07/03/1996 (RSSSF: "Played ahead (7/03/96)" '
+      1996-97-0088 Once Caldas x Deportes Quindío: 'Nov 7' -> ''
+      1996-97-0096 Deportivo Cali x Independiente Santa Fe: 'Nov 27' -> ''
+      1998-0048 Junior de Barranquilla x Deportivo Cali: 'Mar 6' -> ''
+## ids: base 23800 novo 23801; sumiram 0; novos 1; mudaram de jogo 173
+   id 1995-96-0283: 1995/96 Deportivo Pereira x Deportes Quindío (1996-03-24) -> 1995/96 Atlético Bucaramanga x Envigado (1996-03-24)
+   id 1995-96-0284: 1995/96 Atlético Huila x Millonarios (1996-03-24) -> 1995/96 Deportivo Pereira x Deportes Quindío (1996-03-24)
+   id 1995-96-0285: 1995/96 Cortuluá x Deportes Tolima (1996-03-24) -> 1995/96 Atlético Huila x Millonarios (1996-03-24)
+   id 1995-96-0286: 1995/96 Independiente Santa Fe x Once Caldas (1996-03-24) -> 1995/96 Cortuluá x Deportes Tolima (1996-03-24)
+   id 1995-96-0287: 1995/96 Independiente Medellín x América de Cali (1996-03-24) -> 1995/96 Independiente Santa Fe x Once Caldas (1996-03-24)
+   id 1995-96-0288: 1995/96 Unión Magdalena x Deportivo Cali (1996-03-27) -> 1995/96 Independiente Medellín x América de Cali (1996-03-24)
+   id 1995-96-0289: 1995/96 Atlético Nacional x Cortuluá (1996-03-27) -> 1995/96 Unión Magdalena x Deportivo Cali (1996-03-27)
+   id 1995-96-0290: 1995/96 Millonarios x Independiente Medellín (1996-03-27) -> 1995/96 Atlético Nacional x Cortuluá (1996-03-27)
+   id 1995-96-0291: 1995/96 Deportes Quindío x Atlético Huila (1996-03-27) -> 1995/96 Millonarios x Independiente Medellín (1996-03-27)
+   id 1995-96-0292: 1995/96 Envigado x Deportivo Pereira (1996-03-27) -> 1995/96 Deportes Quindío x Atlético Huila (1996-03-27)
+   id 1995-96-0293: 1995/96 Deportes Tolima x Independiente Santa Fe (1996-03-27) -> 1995/96 Envigado x Deportivo Pereira (1996-03-27)
+   id 1995-96-0294: 1995/96 Once Caldas x Atlético Bucaramanga (1996-03-27) -> 1995/96 Deportes Tolima x Independiente Santa Fe (1996-03-27)
+   id 1995-96-0295: 1995/96 América de Cali x Junior de Barranquilla (1996-03-27) -> 1995/96 Once Caldas x Atlético Bucaramanga (1996-03-27)
+   id 1995-96-0296: 1995/96 Deportivo Cali x América de Cali (1996-03-31) -> 1995/96 América de Cali x Junior de Barranquilla (1996-03-27)
+   id 1995-96-0297: 1995/96 Junior de Barranquilla x Millonarios (1996-03-31) -> 1995/96 Deportivo Cali x América de Cali (1996-03-31)
+   id 1995-96-0298: 1995/96 Once Caldas x Envigado (1996-03-31) -> 1995/96 Junior de Barranquilla x Millonarios (1996-03-31)
+   id 1995-96-0299: 1995/96 Independiente Santa Fe x Atlético Nacional (1996-03-31) -> 1995/96 Once Caldas x Envigado (1996-03-31)
+   id 1995-96-0300: 1995/96 Independiente Medellín x Deportes Quindío (1996-03-31) -> 1995/96 Independiente Santa Fe x Atlético Nacional (1996-03-31)
+   id 1995-96-0301: 1995/96 Atlético Bucaramanga x Deportes Tolima (1996-03-31) -> 1995/96 Independiente Medellín x Deportes Quindío (1996-03-31)
+   id 1995-96-0302: 1995/96 Cortuluá x Unión Magdalena (1996-03-31) -> 1995/96 Atlético Bucaramanga x Deportes Tolima (1996-03-31)
+   id 1995-96-0303: 1995/96 Atlético Huila x Deportivo Pereira (1996-03-31) -> 1995/96 Cortuluá x Unión Magdalena (1996-03-31)
+   id 1995-96-0304: 1995/96 Millonarios x Deportivo Cali (1996-04-07) -> 1995/96 Atlético Huila x Deportivo Pereira (1996-03-31)
+   id 1995-96-0305: 1995/96 Atlético Nacional x Atlético Bucaramanga (1996-04-07) -> 1995/96 Millonarios x Deportivo Cali (1996-04-07)
+   id 1995-96-0306: 1995/96 Envigado x Atlético Huila (1996-04-07) -> 1995/96 Atlético Nacional x Atlético Bucaramanga (1996-04-07)
+   id 1995-96-0307: 1995/96 Deportes Quindío x Junior de Barranquilla (1996-04-07) -> 1995/96 Envigado x Atlético Huila (1996-04-07)
+   id 1995-96-0308: 1995/96 Deportivo Pereira x Independiente Medellín (1996-04-07) -> 1995/96 Deportes Quindío x Junior de Barranquilla (1996-04-07)
+   id 1995-96-0309: 1995/96 Deportes Tolima x Once Caldas (1996-04-07) -> 1995/96 Deportivo Pereira x Independiente Medellín (1996-04-07)
+   id 1995-96-0310: 1995/96 Unión Magdalena x Independiente Santa Fe (1996-04-07) -> 1995/96 Deportes Tolima x Once Caldas (1996-04-07)
+   id 1995-96-0311: 1995/96 América de Cali x Cortuluá (1996-04-07) -> 1995/96 Unión Magdalena x Independiente Santa Fe (1996-04-07)
+   id 1995-96-0312: 1995/96 Deportivo Cali x Deportes Quindío (1996-04-10) -> 1995/96 América de Cali x Cortuluá (1996-04-07)
+   id 1995-96-0313: 1995/96 Atlético Bucaramanga x Unión Magdalena (1996-04-10) -> 1995/96 Deportivo Cali x Deportes Quindío (1996-04-10)
+   id 1995-96-0314: 1995/96 Independiente Medellín x Atlético Huila (1996-04-10) -> 1995/96 Atlético Bucaramanga x Unión Magdalena (1996-04-10)
+   id 1995-96-0315: 1995/96 Deportes Tolima x Envigado (1996-04-10) -> 1995/96 Independiente Medellín x Atlético Huila (1996-04-10)
+   id 1995-96-0316: 1995/96 Cortuluá x Millonarios (1996-04-10) -> 1995/96 Deportes Tolima x Envigado (1996-04-10)
+   id 1995-96-0317: 1995/96 Once Caldas x Atlético Nacional (1996-04-10) -> 1995/96 Cortuluá x Millonarios (1996-04-10)
+   id 1995-96-0318: 1995/96 Junior de Barranquilla x Deportivo Pereira (1996-04-10) -> 1995/96 Once Caldas x Atlético Nacional (1996-04-10)
+   id 1995-96-0319: 1995/96 Independiente Santa Fe x América de Cali (1996-04-10) -> 1995/96 Junior de Barranquilla x Deportivo Pereira (1996-04-10)
+   id 1995-96-0320: 1995/96 Deportivo Pereira x Deportivo Cali (1996-04-14) -> 1995/96 Independiente Santa Fe x América de Cali (1996-04-10)
+   id 1995-96-0321: 1995/96 Deportes Quindío x Cortuluá (1996-04-14) -> 1995/96 Deportivo Pereira x Deportivo Cali (1996-04-14)
+   id 1995-96-0322: 1995/96 Atlético Huila x Junior de Barranquilla (1996-04-14) -> 1995/96 Deportes Quindío x Cortuluá (1996-04-14)
+   ... +133
+## clubes com 2 jogos no mesmo dia NOVOS: 0 []
+## clubes.csv +[]
+## clubes.csv -[]
+==================== col-2
+-- 2002
+    situação +[('Deportivo El Cerrito', 'rebaixado')] -[('Real Cartagena (reservas)', 'rebaixado')]
+-- 2007
+    ordem mudou em 3 clubes (ex.: Patriotas Boyacá 6->7; Valledupar FC 7->8; Atlético FC de Cali 8->6)
+-- 2008
+    ordem mudou em 3 clubes (ex.: Atlético FC de Cali 6->8; Academia FC 7->6; Juventud Soacha 8->7)
+-- 2009
+    pódio ['Cortuluá', 'Atlético Bucaramanga', 'Águilas Doradas'] -> ['Cortuluá', 'Atlético Bucaramanga', 'Leones FC']
+    ordem mudou em 5 clubes (ex.: Águilas Doradas 3->4; Leones FC 4->3; Unión Magdalena 5->8; Bogotá FC 7->5)
+-- 2011
+    data trocada 1 (ex.: Patriotas Boyacá x Fortaleza CEIF 2011-09-21->2011-09-22)
+-- 2012
+    ordem mudou em 3 clubes (ex.: Cortuluá 5->6; Universitario de Popayán 6->7; Deportivo Pereira 7->5)
+-- 2017
+    pódio ['Boyacá Chicó', 'Leones FC', 'Cúcuta Deportivo'] -> ['Boyacá Chicó', 'Leones FC', 'Deportes Quindío']
+    ordem mudou em 2 clubes (ex.: Cúcuta Deportivo 3->4; Deportes Quindío 4->3)
+-- 2022
+    ordem mudou em 4 clubes (ex.: Llaneros FC 5->6; Leones FC 6->5; Tigres FC 7->8; Bogotá FC 8->7)
+-- 2023
+    ordem mudou em 3 clubes (ex.: Boca Juniors de Cali (refundado) 10->11; Atlético FC de Cali 11->12; Valledupar FC 12->10)
+-- 2024
+    ordem mudou em 2 clubes (ex.: Deportes Quindío 7->8; Real Cundinamarca 8->7)
+## mesmo id, data mudou: 1
+      2011-0251 Patriotas Boyacá x Fortaleza CEIF: '2011-09-21' -> '2011-09-22'
+## mesmo id, observacao mudou: 1
+      2011-0251 Patriotas Boyacá x Fortaleza CEIF: '' -> 'data pelo dia da semana da coluna "Día" da página (qui), o mais perto da data da rodada (2'
+## ids: base 8556 novo 8556; sumiram 0; novos 0; mudaram de jogo 0
+## clubes com 2 jogos no mesmo dia NOVOS: 0 []
+## clubes.csv +[]
+## clubes.csv -[]
+==================== ecu-1
+-- 1963
+    ordem mudou em 2 clubes (ex.: 9 de Octubre 8->9; LDU de Quito 9->8)
+-- 1997
+    data trocada 2 (ex.: LDU de Quito x Emelec 1997-03-08->1997-04-16; Emelec x Espoli 1997-04-05->1997-05-15)
+-- 1998
+    sem data 30 -> 28
+    data trocada 6 (ex.: El Nacional x Barcelona de Guayaquil 1998-03-15->1998-06-09; Deportivo Quito x El Nacional ->1998-05-13; Técnico Universitario x Deportivo Quito ->1998-05-26)
+-- 2006
+    data trocada 1 (ex.: Macará x Deportivo Quito 2006-08-20->2006-10-03)
+## mesmo id, resultado_especial mudou: 4
+      1965-0005 9 de Octubre x Aucas: 'awd' -> 'wo'
+      1965-0010 Barcelona de Guayaquil x Aucas: 'awd' -> 'wo'
+      1965-0015 Aucas x Patria: 'awd' -> 'wo'
+      1965-0028 Aucas x Barcelona de Guayaquil: 'awd' -> 'wo'
+## mesmo id, data mudou: 10
+      1997-0004 LDU de Quito x Emelec: '1997-03-08' -> '1997-04-16'
+      1997-0013 El Nacional x Calvi: '1997-03-22' -> '1997-04-16'
+      1997-0024 Emelec x Espoli: '1997-04-05' -> '1997-05-15'
+      1998-0012 El Nacional x Barcelona de Guayaquil: '1998-03-15' -> '1998-06-09'
+      1998-0018 Deportivo Quito x El Nacional: '' -> '1998-05-13'
+      1998-0022 Técnico Universitario x Deportivo Quito: '' -> '1998-05-26'
+## mesmo id, observacao mudou: 10
+      1997-0004 LDU de Quito x Emelec: 'Apr 16' -> ''
+      1997-0013 El Nacional x Calvi: 'Apr 16' -> ''
+      1997-0024 Emelec x Espoli: 'May 15' -> ''
+      1998-0012 El Nacional x Barcelona de Guayaquil: 'Jun 9' -> ''
+      1998-0018 Deportivo Quito x El Nacional: '2-4 pen, May 13; data entre 21/03/1998 e 23/03/1998 (a página dá só o ' -> '2-4 pen'
+      1998-0022 Técnico Universitario x Deportivo Quito: 'May 26; data entre 28/03/1998 e 30/03/1998 (a página dá só o intervalo' -> ''
+## ids: base 14175 novo 14175; sumiram 0; novos 0; mudaram de jogo 0
+## clubes com 2 jogos no mesmo dia NOVOS: 0 []
+## clubes.csv +[]
+## clubes.csv -[]
+==================== ecu-3
+-- 2003
+    ordem mudou em 3 clubes (ex.: 9 de Octubre 5->7; Cumandá 6->5; Huaquillas 7->6)
+-- 2005
+    ordem mudou em 15 clubes (ex.: Colegio LDU de Quito 8->11; Deportivo Cotopaxi 9->14; Ibarra FC 10->16; UT Loja 11->8)
+-- 2006
+    ordem mudou em 17 clubes (ex.: Sociedad Deportivo Santo Domingo 8->16; Flamengo de Latacunga 9->19; Unibolívar 10->8; Deportivo Otavalo 11->18)
+-- 2007
+    ordem mudou em 20 clubes (ex.: UT Loja 6->7; Consejo Provincial 7->6; LD Juvenil de Macas 9->12; Unibolívar 10->9)
+-- 2013
+    ordem mudou em 12 clubes (ex.: León Carr 13->15; Juventud Minera 14->16; Deportivo Sucúa 15->13; Newell's Old Boys (Equador) 16->18)
+-- 2018
+    ordem mudou em 10 clubes (ex.: América de Ambato 19->20; Gloria (Equador) 20->19; Dunamis 04 21->22; Águilas (Equador) 22->21)
+-- 2022
+    ordem mudou em 14 clubes (ex.: Insutec 24->25; Toreros (Equador) 25->26; Leones de Atuntaqui 26->27; Independiente San Pedro 27->24)
+-- 2023
+    ordem mudou em 6 clubes (ex.: Guaranda FC 13->14; Dunamis 04 14->13; UT Cotopaxi 17->18; Naranja Mekánica 18->19)
+## ids: base 3607 novo 3607; sumiram 0; novos 0; mudaram de jogo 0
+## clubes com 2 jogos no mesmo dia NOVOS: 0 []
+## clubes.csv +[]
+## clubes.csv -[]
+==================== ecu-2
+## ids: base 5415 novo 5415; sumiram 0; novos 0; mudaram de jogo 0
+## clubes com 2 jogos no mesmo dia NOVOS: 0 []
+## clubes.csv +[]
+## clubes.csv -[]

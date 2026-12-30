@@ -1,0 +1,62 @@
+===== uru-3: c91955e24 x 95cd0159e; edições 111 -> 111; clubes 73 -> 73
+  total jogos: 2846 -> 2854
+  total gols: 8119 -> 8150
+  total sem_data: 41 -> 41
+  total ncls: 420 -> 420
+  gols com autor: 7278 -> 7300; artilheiros: 12 -> 11
+-- por edição (só o que mudou; campeão/vice/p1-p3/rebaixados/acesso em destaque):
+  1998: gols: 153 -> 154
+  2006: gols: 144 -> 145
+  !! 2026: vice: '' -> 'Bella Italia'; p2: 'Deportivo Colonia' -> 'Bella Italia'; p3: 'Bella Italia' -> 'Deportivo Colonia'; jogos: 276 -> 284; gols: 707 -> 736
+-- jogos: saíram 0, entraram 8, mando trocado 0
+  ENTROU: 2026 | Fase final | 2026-11-25 Bella Italia 3-0 awd Deportivo Italiano de Montevideo [rsssf:uru2026:2939]
+  ENTROU: 2026 | Desempate do acesso | 2026-12-13 Bella Italia 2-0 Deutscher FK [rsssf:uru2026:2971]
+  ENTROU: 2026 | Fase final | 2026-11-24 Bella Vista 2-0 Artigas de Montevideo [rsssf:uru2026:2933]
+  ENTROU: 2026 | Fase final | 2026-11-24 Durazno FC 3-0 awd Terremoto [rsssf:uru2026:2932]
+  ENTROU: 2026 | Fase final | 2026-11-19 Lito 2-1 Huracán Buceo [rsssf:uru2026:2926]
+  ENTROU: 2026 | Fase final | 2026-11-19 Mar de Fondo 9-1 Los Halcones [rsssf:uru2026:2928]
+  ENTROU: 2026 | Fase final | 2026-11-24 Platense de Montevideo 2-3 Deportivo LSM [rsssf:uru2026:2935]
+  ENTROU: 2026 | Fase final | 2026-11-25 Salto FC 3-0 awd Rampla Juniors [rsssf:uru2026:2940]
+-- placares mudados: 25
+  PLACAR: 1998 | Primeira fase | 1998-08-09 Alto Perú 1-3 awd Parque del Plata [rsssf:uru98:1107]  era - awd pen - -> pen -
+  PLACAR: 1998 | Primeira fase | 1998-08-09 Villa Teresa 1-0 Huracán de Paso de la Arena [rsssf:uru98:1114]  era 1-3 awd pen - -> pen -
+  PLACAR: 2006 | Apertura | 2006-10-25 Mar de Fondo 1-0 Huracán de Paso de la Arena [rsssf:uru3-06:92]  era - abd pen - -> pen -
+  PLACAR: 2015/16 | Apertura | 2015-11-07 Alto Perú - wo Potencia [rsssf:uru2016:1473]  era - awd pen - -> pen -
+  PLACAR: 2020 | Primeira fase | 2020-10-21 Alto Perú - wo Mar de Fondo [rsssf:uru2020:1858]  era - awd pen - -> pen -
+  PLACAR: 2020 | Primeira fase | 2020-10-24 Basáñez - wo Platense de Montevideo [rsssf:uru2020:1871]  era - awd pen - -> pen -
+  PLACAR: 2020 | Primeira fase | 2020-09-06 Los Halcones - wo Salus [rsssf:uru2020:1697]  era - awd pen - -> pen -
+  PLACAR: 2020 | Primeira fase | 2020-09-05 Oriental de La Paz - wo Platense de Montevideo [rsssf:uru2020:1690]  era - awd pen - -> pen -
+  PLACAR: 2022 | Primeira fase | 2022-07-28 Artigas de Montevideo - wo Canadian [rsssf:uru2022:2094]  era - awd pen - -> pen -
+  PLACAR: 2022 | Segunda fase | 2022-10-02 Canadian - wo Mar de Fondo [rsssf:uru2022:2277]  era - awd pen - -> pen -
+  PLACAR: 2022 | Primeira fase | 2022-07-31 Huracán Buceo - wo Artigas de Montevideo [rsssf:uru2022:2112]  era - awd pen - -> pen -
+  PLACAR: 2024 | Primeira fase | 2024-06-23 Alto Perú - wo Deportivo Italiano de Montevideo [rsssf:uru2024:1916]  era - awd pen - -> pen -
+  PLACAR: 2024 | Clausura | 2024-11-10 Central Español - wo Artigas de Montevideo [rsssf:uru2024:2370]  era - awd pen - -> pen -
+  PLACAR: 2025 | Primeira fase | 2025-06-08 Sud América - wo Alto Perú [rsssf:uru2025:1943]  era - awd pen - -> pen -
+  PLACAR: 2026 | Primeira fase | 2026-05-02 Alto Perú - wo Cooper [rsssf:uru2026:2012]  era - awd pen - -> pen -
+  PLACAR: 2026 | Primeira fase | 2026-05-24 Bella Vista - wo Cooper [rsssf:uru2026:2157]  era - awd pen - -> pen -
+  PLACAR: 2026 | Primeira fase | 2026-05-02 Bella Vista - wo Los Halcones [rsssf:uru2026:2015]  era - awd pen - -> pen -
+  PLACAR: 2026 | Primeira fase | 2026-05-10 Cooper - wo Deportivo Italiano de Montevideo [rsssf:uru2026:2069]  era - awd pen - -> pen -
+  PLACAR: 2026 | Primeira fase | 2026-06-21 Cooper - wo Frontera Rivera [rsssf:uru2026:2335]  era - awd pen - -> pen -
+  PLACAR: 2026 | Primeira fase | 2026-06-14 Cooper - wo Mar de Fondo [rsssf:uru2026:2289]  era - awd pen - -> pen -
+  PLACAR: 2026 | Primeira fase | 2026-06-01 Cooper - wo Rocha FC [rsssf:uru2026:2200]  era - awd pen - -> pen -
+  PLACAR: 2026 | Fase final | 2026-10-19 Deportivo Italiano de Montevideo - wo Huracán Buceo [rsssf:uru2026:2833]  era 1-1  pen - -> pen -
+  PLACAR: 2026 | Primeira fase | 2026-05-17 Deutscher FK - wo Cooper [rsssf:uru2026:2114]  era - awd pen - -> pen -
+  PLACAR: 2026 | Primeira fase | 2026-06-28 Los Halcones - wo Cooper [rsssf:uru2026:2378]  era - awd pen - -> pen -
+  PLACAR: 2026 | Primeira fase | 2026-06-08 Rampla Juniors - wo Cooper [rsssf:uru2026:2247]  era - awd pen - -> pen -
+-- fase/grupo mudados: 0
+-- datas tiradas pela D-228 (com 'data entre'): 0; por edição: 
+-- datas tiradas SEM a nota 'data entre': 0
+-- outras datas mudadas: 1 em 1 edições
+  1997 (1): 1997-09-07->1997-09-10 El Tanque Sisley x Parque del Plata
+-- classificação: mudanças de posição/situação/jogos/pontos por edição
+  1998 (4): Villa Teresa ('2', 'vice', '15', '28')->('2', 'vice', '15', '31'); Parque del Plata ('4', '', '12', '9')->('4', '', '13', '12'); Alto Perú ('8', '', '6', '2')->('7', '', '7', '2'); Huracán de Paso de la Arena ('7', '', '7', '4')->('8', '', '7', '1')
+  2006 (2): Mar de Fondo ('4', '', '10', '14')->('4', '', '11', '17'); Huracán de Paso de la Arena ('6', '', '10', '11')->('6', '', '11', '11')
+  2021 (4): Paysandú FC ('13', '', '9', '11')->('11', '', '9', '11'); Huracán Buceo ('14', '', '9', '11')->('12', '', '9', '11'); Oriental de La Paz ('11', '', '10', '12')->('13', '', '10', '12'); Platense de Montevideo ('12', '', '10', '12')->('14', '', '10', '12')
+  2022 (5): Basáñez ('13', '', '10', '14')->('11', '', '10', '14'); Rocha FC ('11', '', '11', '15')->('12', '', '11', '15'); Deportivo Italiano de Montevideo ('12', '', '11', '15')->('13', '', '11', '15'); Platense de Montevideo ('15', '', '10', '11')->('14', '', '10', '11'); Salto FC ('14', '', '11', '12')->('15', '', '11', '12')
+  2026 (17): Bella Vista ('1', 'campeao', '25', '56')->('1', 'campeao', '26', '59'); Bella Italia ('3', '', '24', '48')->('2', 'vice', '25', '51'); Deportivo Colonia ('2', '', '27', '54')->('3', '', '27', '54'); Salto FC ('4', '', '24', '38')->('4', '', '25', '41'); Deportivo LSM ('5', '', '25', '47')->('5', '', '26', '50'); Artigas de Montevideo ('6', '', '25', '43')->('6', '', '26', '43'); Durazno FC ('8', '', '25', '35')->('7', '', '26', '38'); Lito ('10', '', '26', '41')->('8', '', '27', '44'); Deportivo Italiano de Montevideo ('7', '', '25', '42')->('10', '', '26', '41'); Mar de Fondo ('15', '', '25', '30')->('11', '', '26', '33'); Terremoto ('11', '', '24', '32')->('12', '', '25', '32'); Huracán Buceo ('14', '', '24', '26')->('13', '', '25', '28'); Sud América ('12', '', '25', '34')->('14', '', '25', '34'); Deutscher FK ('13', '', '28', '45')->('15', '', '28', '45'); Platense de Montevideo ('16', '', '25', '31')->('16', '', '26', '31'); Rampla Juniors ('17', '', '26', '35')->('17', '', '27', '35'); Los Halcones ('18', '', '25', '7')->('18', '', '26', '7')
+-- observações de jogos mudadas: 128: 1997 (1), 1998 (4), 1999 (6), 2000 (1), 2001 (2), 2002 (3), 2003 (2), 2004 (2), 2005 (1), 2006 (7), 2007 (1), 2008/09 (25), 2009/10 (12), 2010/11 (3), 2014/15 (5), 2015/16 (3), 2017 (2), 2018 (6), 2019 (1), 2020 (7), 2022 (3), 2023 (2), 2024 (7), 2025 (4), 2026 (18)
+-- partida_id: só no base 0, só no atual 8, mesmo id com outro jogo 0
+  ids só no base: 
+  ids só no atual: 2026-0277, 2026-0278, 2026-0279, 2026-0280, 2026-0281, 2026-0282, 2026-0283, 2026-0284
+-- clube com 2+ jogos no mesmo dia: base 0, atual 0, NOVOS 0
+-- varreduras NOVAS no atual (não estavam no base): 0 (base tinha 5)

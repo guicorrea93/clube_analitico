@@ -1,0 +1,37 @@
+===== par-1: c91955e24 x 95cd0159e; edições 134 -> 134; clubes 49 -> 49
+  total jogos: 7824 -> 7824
+  total gols: 20900 -> 20900
+  total sem_data: 318 -> 317
+  total ncls: 1159 -> 1159
+  gols com autor: 15853 -> 15853; artilheiros: 140 -> 140
+-- por edição (só o que mudou; campeão/vice/p1-p3/rebaixados/acesso em destaque):
+  1997: sem_data: 24 -> 23
+-- jogos: saíram 0, entraram 0, mando trocado 0
+-- placares mudados: 2
+  PLACAR: 1960 | Fase única | 1960-04-17 Atlético Tembetary - wo Libertad [rsssf:para60:69]  era - awd pen - -> pen -
+  PLACAR: 2005 | Clausura | 2005-11-26 General Caballero - wo Libertad [rsssf:para05:572 espn:190738]  era - awd pen - -> pen -
+-- fase/grupo mudados: 0
+-- datas tiradas pela D-228 (com 'data entre'): 0; por edição: 
+-- datas tiradas SEM a nota 'data entre': 0
+-- outras datas mudadas: 2 em 2 edições
+  1997 (1): -->1997-05-02 Cerro Porteño x Guaraní de Asunción
+  1998 (1): 1998-08-23->1998-08-26 Cerro Corá x Guaraní de Asunción
+-- classificação: mudanças de posição/situação/jogos/pontos por edição
+  1961 (6): Cerro Porteño ('1', 'campeao', '24', '35')->('1', 'campeao', '20', '28'); Olimpia ('2', 'vice', '24', '33')->('2', 'vice', '20', '28'); Sportivo Luqueño ('3', '', '24', '28')->('3', '', '20', '28'); Sol de América ('10', '', '20', '13')->('9', '', '20', '13'); Presidente Hayes ('9', '', '22', '14')->('10', '', '20', '11'); Atlético Tembetary ('11', '', '22', '12')->('11', '', '20', '11')
+  1963 (5): Presidente Hayes ('8', '', '20', '18')->('7', '', '20', '18'); Sol de América ('9', '', '20', '17')->('8', '', '20', '17'); Sportivo San Lorenzo ('10', '', '20', '16')->('9', '', '20', '16'); Sportivo Luqueño ('7', '', '23', '18')->('10', '', '20', '14'); Atlético Tembetary ('11', '', '23', '16')->('11', '', '20', '14')
+  1965 (2): Olimpia ('1', 'campeao', '19', '27')->('1', 'campeao', '16', '23'); Guaraní de Asunción ('2', 'vice', '19', '25')->('2', 'vice', '16', '23')
+  1967 (4): Libertad ('2', 'vice', '26', '37')->('2', 'vice', '24', '33'); Olimpia ('3', '', '26', '33')->('3', '', '24', '33'); Nacional de Asunción ('8', '', '24', '17')->('7', '', '24', '17'); River Plate de Asunción ('7', '', '24', '17')->('8', '', '24', '17')
+  1981 (2): Olimpia ('1', 'campeao', '33', '41')->('1', 'campeao', '32', '40'); Sol de América ('2', 'vice', '31', '39')->('2', 'vice', '30', '38')
+  1997 (2): Olimpia ('1', 'campeao', '36', '67')->('1', 'campeao', '34', '63'); Cerro Porteño ('2', 'vice', '34', '51')->('2', 'vice', '32', '50')
+  1998 (2): Olimpia ('1', 'campeao', '38', '64')->('1', 'campeao', '36', '60'); Cerro Porteño ('2', 'vice', '36', '79')->('2', 'vice', '34', '78')
+  1999 (2): Atlético Colegiales ('3', '', '30', '40')->('3', '', '29', '37'); Cerro Corá ('4', '', '27', '28')->('4', '', '26', '28')
+  2002 (2): Libertad ('1', 'campeao', '35', '66')->('1', 'campeao', '33', '60'); 12 de Octubre ('2', 'vice', '31', '52')->('2', 'vice', '29', '52')
+  2003 (2): Guaraní de Asunción ('2', 'vice', '33', '50')->('2', 'vice', '31', '46'); Olimpia ('3', '', '35', '58')->('3', '', '33', '57')
+  2006 (2): Libertad ('1', 'campeao', '42', '87')->('1', 'campeao', '40', '83'); Cerro Porteño ('2', 'vice', '42', '93')->('2', 'vice', '40', '92')
+  2015 Clausura (2): Olimpia ('1', 'campeao', '23', '47')->('1', 'campeao', '22', '44'); Cerro Porteño ('2', 'vice', '23', '44')->('2', 'vice', '22', '44')
+-- observações de jogos mudadas: 2: 1997 (1), 1998 (1)
+-- partida_id: só no base 0, só no atual 0, mesmo id com outro jogo 0
+  ids só no base: 
+  ids só no atual: 
+-- clube com 2+ jogos no mesmo dia: base 0, atual 0, NOVOS 0
+-- varreduras NOVAS no atual (não estavam no base): 0 (base tinha 4)
