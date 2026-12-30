@@ -67,3 +67,7 @@ EXTRAS: dict = {
               "motivo": "a final, da página da RSSSF (\"Khudulmur (Ulan-Bator) - Suhbaator - 1-0\"; fonte: Deutsches "
                         "Sportecho, 13/9/1989), sem a data; o mando não é conhecido"}],
 }
+# o artilheiro da Wikipédia en ("Mongolian Premier League", Top goalscorers, lida em 30/12/2026), a segunda fonte da
+# soma dos gols com autor (D-75): temporada -> (jogador como a soma o escreve, gols). 2003: a Wikipédia escreve "Davaagiin
+# Bayarzorig" e a lista da RSSSF (mong03, Topscorers) "Bayarzorig (Khangarid) 24"; os jogos da RSSSF, "Bajarzorig"
+ARTILHEIRO_WIKI: dict = {"2003": ("Bajarzorig", 24)}

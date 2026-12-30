@@ -26,6 +26,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -36,6 +37,7 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_mng import CLUBES, clube  # noqa: E402
+from explicacoes import ARTILHEIRO_WIKI  # noqa: E402
 from explicacoes import AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, EXTRAS, JOGO_CORRIGE, TABELA_RSSSF, VICE  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
@@ -342,19 +344,28 @@ def edicao(of: dict) -> dict:
             if w_ab is None or w_ba is None:
                 continue
             atual = [(j["mandante"], j["visitante"]) for j in jj]
-            if all(wr.get(m_v) == (j["gm"], j["gv"]) for m_v, j in zip(atual, jj)):
+            # (o par com o mesmo placar e o mesmo clube na frente nos dois jogos também bate com a matriz num dos
+            # mandos: não é pulado; parecer da revisão de 30/12/2026)
+            if atual[0] != atual[1] and all(wr.get(m_v) == (j["gm"], j["gv"]) for m_v, j in zip(atual, jj)):
                 continue
-            for casa_a in (jj[0], jj[1]):   # o jogo que fica com o `a` em casa
+            # o jogo que fica com o `a` em casa
+            cands = [c for c in (jj[0], jj[1]) if placar(c, a) == w_ab and placar(jj[1] if c is jj[0] else jj[0], b) == w_ba]
+            com_ogol = ""
+            if len(cands) == 2:   # os dois jogos com o mesmo placar: a matriz não diz qual é de cada mando; o ogol, pela data
+                cands = [c for c in jj if c["data"] and any(o["data"] == c["data"] and (o["mandante"], o["visitante"]) == (a, b)
+                                                            for o in og_conf)]
+                cands = cands if len(cands) == 1 else []
+                com_ogol = " e pelo ogol na data"
+            for casa_a in cands[:1]:
                 fora_a = jj[1] if casa_a is jj[0] else jj[0]
-                if placar(casa_a, a) == w_ab and placar(fora_a, b) == w_ba:
-                    for jg, mand, vis in ((casa_a, a, b), (fora_a, b, a)):
-                        if jg["mandante"] != mand:
-                            pm = placar(jg, mand)
-                            jg.update(mandante=mand, visitante=vis, gm=pm[0], gv=pm[1],
-                                      lados_trocados=not jg.get("lados_trocados"))
-                            jg["obs"].append("mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)")
-                            viradas += 1
-                    break
+                for jg, mand, vis in ((casa_a, a, b), (fora_a, b, a)):
+                    if jg["mandante"] != mand:
+                        pm = placar(jg, mand)
+                        jg.update(mandante=mand, visitante=vis, gm=pm[0], gv=pm[1],
+                                  lados_trocados=not jg.get("lados_trocados"))
+                        jg["obs"].append(f"mando pela matriz de resultados da Wikipédia{com_ogol} (a lista da RSSSF não diz o "
+                                         "mando)")
+                        viradas += 1
         if viradas:
             r["obs"].append(f"{viradas} jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)")
     if r["fonte_jogos"] == "RSSSF":
@@ -693,6 +704,33 @@ def formato(tp: str, r: dict) -> str:
     return s
 
 
+def _tipografia(nome: str) -> str:
+    """A grafia sem as diferenças de tipografia: maiúsculas, acentos, hífen ou espaço, apóstrofo, hífen dobrado."""
+    n = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[\s'\-]+", " ", n).strip()
+
+
+def juntar_grafias(res: list[dict]) -> None:
+    """O mesmo jogador escrito de jeitos que só diferem na tipografia (maiúsculas, acentos, hífen, apóstrofo), no mesmo
+    clube: fica a grafia mais usada na liga (parecer da revisão de 30/12/2026). Grafias com outra letra ou sem o artigo
+    não se juntam: sem prova de que é o mesmo jogador."""
+    cont = defaultdict(Counter)
+    for r in res:
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                cont[(g["clube"], _tipografia(g["jogador"]))][g["jogador"]] += 1
+    canon = {}
+    for k, c in cont.items():
+        if len(c) > 1:
+            melhor = sorted(c.items(), key=lambda x: (-x[1], x[0]))[0][0]
+            for nome in c:
+                canon[(k[0], nome)] = melhor
+    for r in res:
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                g["jogador"] = canon.get((g["clube"], g["jogador"]), g["jogador"])
+
+
 def escrever(nome: str, campos: list[str], linhas: list[dict]) -> None:
     with (PACOTE / f"{nome}.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=campos, extrasaction="ignore", lineterminator="\n")
@@ -730,6 +768,7 @@ def main() -> None:
             r["obs"].append("vice: " + r["of"]["vice_motivo"])
         r["obs"] += [f"correção na página da RSSSF: {motivo}" for (t, _), (_, _, motivo) in CONSERTA_TEXTO.items()
                      if t == r["tp"]]
+    juntar_grafias(res)
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -796,12 +835,18 @@ def main() -> None:
                 for g in j["gols"]:
                     if g["tipo"] != "contra":
                         por[g["jogador"]][g["clube"]] += 1
-            if por:
+            if por:   # D-75: só quando a segunda fonte (ARTILHEIRO_WIKI) dá o mesmo jogador e os mesmos gols
                 topo = max(sum(c.values()) for c in por.values())
-                for p_, c in por.items():
-                    if sum(c.values()) == topo:
-                        ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                lideres = sorted(p_ for p_, c in por.items() if sum(c.values()) == topo)
+                w = ARTILHEIRO_WIKI.get(tp)
+                if w and [_tipografia(w[0])] == [_tipografia(x) for x in lideres] and w[1] == topo:
+                    ar_l.append({"temporada": tp, "jogador": lideres[0], "clube": por[lideres[0]].most_common(1)[0][0],
+                                 "gols": topo, "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed}) e Wikipédia en (Mongolian Premier League, Top goalscorers) (D-75)"})
+                else:
+                    ed_l[-1]["observacao"] = "; ".join(x for x in (ed_l[-1]["observacao"], (
+                        f"artilheiro: a soma dos gols com autor ({autores_ed} de {gols_ed}) dá {', '.join(lideres)} ({topo})"
+                        + (f" e a Wikipédia en (Mongolian Premier League, Top goalscorers), {w[0]} ({w[1]})" if w else " e não há segunda fonte")
+                        + "; sem duas fontes iguais, fica de fora (D-75)")) if x)
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",
