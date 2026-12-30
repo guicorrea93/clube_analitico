@@ -5,7 +5,9 @@ para a segunda fase com metade dos pontos da primeira (edicao_metade).
 - 1991/92 (FASES, edicao): dois grupos de 10 em turno e returno; os 1º de cada grupo na final ("Championship Playoff",
   ida e volta), os 2º na disputa do 3º lugar (ida e volta), os 8º na repescagem do rebaixamento (ida e volta: o
   Shabiba Mazraa caiu); os 9º e 10º caíram direto. Classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º
-  lugar, depois os grupos, pela posição no grupo e pelos pontos; os números somam as tabelas dos grupos.
+  lugar, depois os eliminados nos grupos, pelos pontos, pelo saldo e pelos gols pró (D-263; a posição no grupo antes dos
+  pontos, a opção C da D-247, foi recusada; a repescagem do rebaixamento não conta como fase); os números somam as
+  tabelas dos grupos.
 - 2002/03, 2020/21 e 2021/22 (ACUMULADAS, edicao_acumulada): fase regular (22 rodadas em 2002/03; 11 em 2020/21 e
   2021/22) e a segunda fase em dois grupos, o do título ("Championship Playoff") e o do rebaixamento ("Relegation
   Playoff"), com os pontos inteiros da primeira; a tabela final de cada grupo da RSSSF soma as duas fases. 2021/22: o
@@ -237,6 +239,20 @@ def _vencedor_serie(js: list[dict], I) -> tuple[str, str] | None:
     return None
 
 
+def _ordem_eliminados(bloco: list[tuple[dict, str, int]]) -> list[dict]:
+    """Os eliminados na mesma fase (D-02, D-263): num grupo só, a ordem da tabela; entre grupos em paralelo, pelos pontos
+    da fase (por jogo, com o saldo e os gols pró por jogo, só quando os grupos têm tamanhos diferentes, D-247), depois o
+    saldo e os gols pró; no mesmo grupo e com os mesmos números, a ordem da tabela. A posição no grupo antes dos pontos
+    (opção C da D-247) foi recusada. A repescagem do rebaixamento não conta como fase (só dá a nota)."""
+    if len({g for _, g, _ in bloco}) <= 1:
+        return [x for x, _, _ in sorted(bloco, key=lambda b: b[0]["pos"] or 99)]
+    por_jogo = len({n for _, _, n in bloco}) > 1
+    val = lambda x, v: v / (x["jogos"] or 1) if por_jogo else v
+    chave = lambda x: (-val(x, x["pontos"] or 0), -val(x, (x["gp"] or 0) - (x["gc"] or 0)), -val(x, x["gp"] or 0),
+                       x["pos"] or 99)
+    return [x for x, _, _ in sorted(bloco, key=lambda b: chave(b[0]))]
+
+
 def classificacao(tp: str, of: dict, grupos_fase: list, r: dict, I) -> tuple[list, list]:
     camp = of["campeao"]
     jogos = r["jogos"]
@@ -275,9 +291,8 @@ def classificacao(tp: str, of: dict, grupos_fase: list, r: dict, I) -> tuple[lis
                 linha_de[x["clube"]].append((f, t, x))
     ordem = list(topo)
     for f, tabs in reversed(grupos_fase):
-        resto = [x for t in tabs.values() for x in t if x["clube"] not in ordem]
-        resto.sort(key=lambda x: (x["pos"] or 99, -(x["pontos"] or 0), -((x["gp"] or 0) - (x["gc"] or 0)), -(x["gp"] or 0)))
-        for x in resto:
+        resto = [(x, g, len(t)) for g, t in tabs.items() for x in t if x["clube"] not in ordem]
+        for x in _ordem_eliminados(resto):
             ordem.append(x["clube"])
             notas.setdefault(x["clube"], f"{f['fase'].lower()}" + (f", {x['pos']}º no grupo" if x["pos"] and f["tipo"] == "grupos" else ""))
     clf = []
@@ -296,10 +311,11 @@ def classificacao(tp: str, of: dict, grupos_fase: list, r: dict, I) -> tuple[lis
         clf.append({"posicao": i, "clube": c, "jogos": soma("jogos"), "vitorias": soma("v"), "empates": soma("e"),
                     "derrotas": soma("d"), "gols_pro": soma("gp"), "gols_contra": soma("gc"), "pontos": soma("pontos"),
                     "ajuste_pontos": ajuste or "", "situacao": "campeao" if camp and c == camp else "rebaixado" if caiu else "",
-                    "fonte": "RSSSF (os grupos somados; a ordem pelo mata-mata e pela posição no grupo)",
+                    "fonte": "RSSSF (os grupos somados; a ordem pelo mata-mata e pelos pontos nos grupos)",
                     "observacao": notas.get(c, "")})
-    r["obs"].append("classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois os grupos, pela "
-                    "posição no grupo e pelos pontos; os números são os dos grupos (sem o mata-mata)")
+    r["obs"].append("classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois os eliminados nos "
+                    "grupos, pelos pontos (por jogo só entre grupos de tamanhos diferentes), pelo saldo e pelos gols pró "
+                    "(D-263); os números são os dos grupos (sem o mata-mata)")
     return clf, pub
 
 

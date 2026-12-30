@@ -30,6 +30,18 @@ sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 from ogol import hora_local  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "lib-1"
+_MES = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
+
+
+def entre(dias: str) -> str:
+    """Nota D-228 dos dias da rodada da RSSSF ("Feb 20,21", "Apr 23-25"): "data entre 20 e 21/02 (a página dá só o
+    intervalo)"; "31/03 e 01/04" quando o mês muda."""
+    ps = re.findall(r"(?i)(?:([a-z]{3})[a-z]*\.?\s+)?(\d{1,2})", dias)
+    m1 = _MES[ps[0][0].lower()]
+    m2 = next((_MES[a.lower()] for a, _ in reversed(ps) if a), m1)
+    d1, d2 = int(ps[0][1]), int(ps[-1][1])
+    txt = f"{d1} e {d2}/{m2:02d}" if m1 == m2 else f"{d1:02d}/{m1:02d} e {d2:02d}/{m2:02d}"
+    return f"data entre {txt} (a página dá só o intervalo)"
 
 
 def _hora(data: str | None, hora: str | None) -> str | None:
@@ -110,7 +122,7 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
         if re.search(r"(?i)abandoned", j["obs"]) and re.search(r"(?i)result (apparently )?stood", j["obs"]):
             saida[-1]["obs"].append(f"abandonado, com o resultado mantido (RSSSF: \"{j['obs'].strip('[] ')}\")")
         if j.get("intervalo") and not j["data"]:   # 1998/99: só o intervalo dos dias da rodada ("Round 13 [Feb 20,21]")
-            saida[-1]["obs"].append(f"sem a data do jogo: a RSSSF dá só os dias da rodada ([{j['intervalo']}])")
+            saida[-1]["obs"].append(entre(j["intervalo"]))   # D-228 (nenhuma outra fonte tem 1998/99)
     if tp in RETOMADA:   # a retomada no ano seguinte (nenhuma no Líbano): de julho a dezembro, o ano final
         rod0 = RETOMADA[tp][0]
         for j in saida:

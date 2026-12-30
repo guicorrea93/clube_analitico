@@ -37,7 +37,8 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_lib import CLUBES, clube  # noqa: E402
-from explicacoes import ARTILHEIRO_RSSSF, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, TABELA_RSSSF, VICE  # noqa: E402
+from explicacoes import (ARTILHEIRO_RSSSF, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, SUSPENSO,  # noqa: E402
+                         TABELA_RSSSF, VICE)
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -738,7 +739,14 @@ def main() -> None:
                          "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j["data"] or "", j.get("rodada") or 0))
+        for j in r["jogos"]:   # D-259: o jogo suspenso e completado depois, com a data do início (a ordem dos ids não muda)
+            ini_ = SUSPENSO.get((tp, j["mandante"], j["visitante"], j["data"]))
+            if ini_:
+                j["data_ordem"], j["data"] = j["data"], ini_[0]
+                d1, d2 = ini_[0], j["data_ordem"]
+                j["obs"].append(f"suspenso em {d1[8:]}/{d1[5:7]}/{d1[:4]} e completado em {d2[8:]}/{d2[5:7]}/{d2[:4]} ({ini_[1]})")
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("data_ordem", j["data"]) or "",
+                                                  j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])

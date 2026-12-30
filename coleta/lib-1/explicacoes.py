@@ -110,6 +110,13 @@ RETOMADA: dict = {}
 AWD_SEM_GOLS: set = set()
 # rodadas da RSSSF com a data repetida de outra (fica sem a data): temporada -> {rodada: motivo}
 SEM_DATA_RODADA: dict = {}
+# D-259 (29/12/2026): o jogo suspenso e completado depois (do minuto em que parou) é um jogo só, com o placar final e a
+# data do início: (temporada, mandante, visitante, data do complemento na RSSSF) -> (data do início, detalhe da nota)
+SUSPENSO: dict[tuple[str, str, str, str], tuple[str, str]] = {
+    ("2022/23", "Al-Ansar de Beirute", "Nejmeh", "2022-12-12"): (
+        "2022-12-10", "parado no intervalo com 1-1; o 2º tempo jogado depois, RSSSF: \"abandoned at 1-1 at half-time\" "
+                      "e \"second half\""),
+}
 # o vice da lista de campeões trocado por outra fonte: temporada -> (vice, motivo)
 VICE: dict = {}
 # o artilheiro que a página da RSSSF publica ("Topscorer(s):"), no lugar da soma dos gols com autor: temporada ->

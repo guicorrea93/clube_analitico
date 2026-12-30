@@ -309,7 +309,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Formato: primeira fase (2 grupos), disputa do 3º lugar em ida e volta, repescagem do rebaixamento em ida e volta, final em ida e volta.
 - Jogos: RSSSF.
 - Al-Istiklal: -4 ponto(s) nas tabelas da RSSSF (punição).
-- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois os grupos, pela posição no grupo e pelos pontos; os números são os dos grupos (sem o mata-mata).
+- classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois os eliminados nos grupos, pelos pontos (por jogo só entre grupos de tamanhos diferentes), pelo saldo e pelos gols pró (D-263); os números são os dos grupos (sem o mata-mata).
 - Artilheiro: Walid Dahrouj (Safa), 20.
 
 ### 1992/93
