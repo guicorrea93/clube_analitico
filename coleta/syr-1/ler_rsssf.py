@@ -359,6 +359,11 @@ def pagina(tp: str, trecho: list[str] | None = None, virou_antes: bool = False) 
             secao = s
             if re.match(r"(?i)^(round|week|matchday|semi|quarter|final\b|first leg|second leg|playoff)", s):
                 data, intervalo = None, ""
+                # 1998/99: "Round 17 [Feb 31-Mar 2]", o intervalo com um dia que não existe (o _data não o lê): o jogo
+                # fica sem a data e com o intervalo (D-228; fontes.entre_intervalo diz que a página escreve 31/02)
+                faixa = re.search(r"\[([A-Za-z]{3,9}\.?\s+\d{1,2}\s*-\s*[A-Za-z]{3,9}\.?\s+\d{1,2})\]", s)
+                if faixa and not _data(faixa.group(1), tp, virou):
+                    intervalo = faixa.group(1)
             if not re.match(r"(?i)^(round|week|first legs?|second legs?|final table|tables?|halfway|table at)", s):
                 bloco = s
             if VOLTA_A_LIGA.match(s):

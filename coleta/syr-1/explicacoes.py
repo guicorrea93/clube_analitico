@@ -36,6 +36,16 @@ AWD: dict = {}
 JOGO_CORRIGE: dict = {}
 # temporadas retomadas no ano seguinte: temporada -> (primeira rodada da retomada, motivo)
 RETOMADA: dict = {}
+# o ano da data da RSSSF errado pela janela da temporada (a página dá só o dia e o mês): (temporada, data lida,
+# mandante, visitante) -> (data certa, a prova)
+DATA_CORRIGE: dict = {
+    ("2010/11", "2010-09-24", "Al-Jaish de Damasco", "Al-Shorta de Damasco"): (
+        "2011-09-24", "a final pela vaga na Copa da AFC é de setembro de 2011, depois do cancelamento da liga (a RSSSF dá "
+                      "\"First Leg [Sep 24]\" sem o ano; a Wikipédia en: \"24 September 2011\")"),
+    ("2010/11", "2010-09-26", "Al-Shorta de Damasco", "Al-Jaish de Damasco"): (
+        "2011-09-26", "a final pela vaga na Copa da AFC é de setembro de 2011, depois do cancelamento da liga (a RSSSF dá "
+                      "\"Second Leg [Sep 26]\" sem o ano; a Wikipédia en: \"26 September 2011\")"),
+}
 AWD_SEM_GOLS: set = set()
 # rodadas da RSSSF com a data repetida de outra (fica sem a data): temporada -> {rodada: motivo}
 SEM_DATA_RODADA: dict = {}
@@ -71,4 +81,30 @@ TABELA_RSSSF: dict = {
     "1979/80": "quadrangular final: a RSSSF dá 8 pontos ao Al-Horriya com 2 vitórias, 2 empates e 2 derrotas (seriam 6; os "
                "jogos da tabela de confrontos fecham as vitórias, os empates e os gols); fica o número da RSSSF, sem "
                "explicação (a ordem não muda)",
+}
+# REBAIXAMENTO (parecer da revisão de 30/12/2026): o rebaixado que a tabela não marca (a nota depois da tabela) e o que
+# ela marca mas a página desfaz; temporada -> {clube: (rebaixado ou não, a prova)}. O clube que não está na
+# classificação (1994/95: só os 3 primeiros) entra no fim, sem os números e sem a posição conhecida.
+REBAIXAMENTO: dict = {
+    "1974/75": {"Al-Nidal": (True, "rebaixado na repescagem (RSSSF: \"Promotion/Relegation Playoff\"; \"NB: Al-Qadisiya "
+                                   "promoted, Al-Nidal relegated\"); não está na liga de 1975/76")},
+    "1994/95": {"Homs Al-Fidaa": (True, "rebaixado; posição não conhecida (a RSSSF só tem o campeão: \"Relegated: Al "
+                                        "Wathba and Al Jazira\"); não está na liga de 1995/96"),
+                "Al-Jazira de Hasaka": (True, "rebaixado; posição não conhecida (a RSSSF só tem o campeão: \"Relegated: "
+                                              "Al Wathba and Al Jazira\"); não está na liga de 1995/96")},
+    "1997/98": {c: (True, "rebaixado (a Wikipédia ar, artigo da temporada: \"الهابط: نادي الشعلة، نادي اليقظة\"; a RSSSF não "
+                          "marca, mas dá \"Promoted: Al-Shorta (Aleppo) and Al-Wahda (Damascus)\" e os dois não estão na liga "
+                          "de 1998/99)") for c in ("Al-Yaqaza", "Al-Shoulah")},
+    "1998/99": {"Al-Shorta de Alepo": (True, "rebaixado (RSSSF, depois da tabela: \"Relegated: Al-Shourta (Aleppo) and "
+                                             "Al-Mayadin\"; \"NB: relegation is decided taking into account the points "
+                                             "in the youth league as well\"); não está na liga de 1999/00"),
+                "Al-Mayadin": (True, "rebaixado (RSSSF, depois da tabela: \"Relegated: Al-Shourta (Aleppo) and "
+                                     "Al-Mayadin\"); não está na liga de 1999/00")},
+    "2002/03": {"Al-Shorta de Damasco": (True, "rebaixado (a Wikipédia ar, artigo da temporada: \"الهابط: نادي الشرطة\"; a "
+                                               "RSSSF não marca, mas o clube é o último da tabela e não está na liga de "
+                                               "2003/04)")},
+    "2011/12": {c: (False, "a tabela da fase do rebaixamento dá \"Relegated\", mas o clube ficou na 1ª divisão (RSSSF: "
+                           "\"NB: Hottin, Nwa'ir and Teshrin remained at top level while Foutoua and Horriya do not\"); "
+                           "está na liga de 2013")
+                for c in ("Hottin", "Al-Nawair", "Teshrin")},
 }

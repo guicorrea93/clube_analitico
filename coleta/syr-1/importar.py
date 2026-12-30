@@ -10,11 +10,11 @@
   - só a tabela: 1967/68, 1969/70, 1975/76, 1978/79 (incompleta, MANUAL), 1984/85 (sem os gols, MANUAL), 1988/89,
     1990/91 e 2025/26;
   - com jogos: 1966/67, 1981/82 a 1983/84 e 1991/92 (a tabela de confrontos, sem data), 1985/86 a 1987/88, 1989/90,
-    1992/93, 1993/94, 1996/97 (49 de 182) e de 1997/98 a 2010/11 (2010/11 pela matriz da Wikipédia, sem data) e de
+    1992/93, 1993/94, 1996/97 (49 de 182) e de 1997/98 a 2010/11 (2010/11 pela matriz da Wikipédia, com a data do Soccerway) e de
     2016/17 a 2023/24;
   - em fases (parte2.py): 1979/80, 1995/96, 2011/12, 2013, 2014, 2014/15, 2015/16 e 2024/25.
 - Jogos: da RSSSF (as rodadas, com a data quando há; a tabela de confrontos nos anos 60 a 80); o ogol confere (2008/09,
-  2009/10, 2016/17 em diante); sem jogos na RSSSF, os da matriz da Wikipédia (2010/11, sem a data).
+  2009/10, 2016/17 em diante); sem jogos na RSSSF, os da matriz da Wikipédia (2010/11, com a data e a rodada do Soccerway).
 - Classificação: a tabela final da RSSSF, com o campeão em cima.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
@@ -27,6 +27,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -37,8 +38,13 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_syr import CLUBES, clube  # noqa: E402
-from explicacoes import (ARTILHEIRO_RSSSF, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, TABELA_RSSSF, VICE,  # noqa: E402
-                         WIKI_CORRIGE)
+from explicacoes import (ARTILHEIRO_RSSSF, AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, REBAIXAMENTO,  # noqa: E402
+                         TABELA_RSSSF, VICE, WIKI_CORRIGE)
+# o artilheiro da lista da Wikipédia en ("List of Syrian Premier League top scorers", lida em 30/12/2026), a segunda
+# fonte da soma dos gols com autor (D-75)
+ARTILHEIRO_WIKI = {"1997/98": ("Aref Al Agha", 27), "2001/02": ("Radwan al-Abrash", 14), "2002/03": ("Zyad Chaabo", 22),
+                   "2004/05": ("Raja Rafe", 14), "2005/06": ("Jumah Abbas", 19), "2006/07": ("Aref Al Agha", 15),
+                   "2007/08": ("Raja Rafe", 21), "2008/09": ("Mohamed Al-Zeno", 17), "2009/10": ("Firas Kashosh", 15)}
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -159,7 +165,8 @@ TEXTO_TEMPORADA = {
     "2010/11": "a liga parou na 15ª rodada pela guerra civil (último jogo em 20/03/2011) e a federação cancelou o título em "
                "11/08/2011 (decisão do Guilherme de 23/12/2026: sem campeão; a RSSSF dá o título ao Al-Shorta); a final "
                "Al-Jaish x Al-Shorta de setembro (0-0 e 1-0) só deu a vaga na Copa da AFC e fica numa fase à parte; os jogos "
-               "da liga são os da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm), sem a data",
+               "da liga são os da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm), com a data e a rodada do "
+               "Soccerway",
     "1995/96": "a lista do quadrangular final põe quase sempre o mesmo clube na frente (o Al-Karama x Teshrin 4 vezes): o mando é o da "
                "lista, sem outra fonte",
     "2011/12": "o Umayya desistiu depois de um jogo (anulado), e o Al-Karama e o Al-Wathba desistiram da fase do título; o "
@@ -365,6 +372,32 @@ def edicao(of: dict) -> dict:
         r["obs"].append("jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data")
     else:
         liga = []
+    # a data e a rodada do Soccerway nos jogos da matriz da Wikipédia (2010/11; pendência de fonte de 30/12/2026): o
+    # jogo do mesmo par com o mesmo placar
+    sw = F.soccerway(tp) if r["fonte_jogos"] == "Wikipédia" else []
+    n_sw, usados_sw = 0, set()
+    for direto in (True, False):   # primeiro o jogo do mesmo mando; depois o do mando trocado no Soccerway
+        for j in liga if sw else []:
+            if j["data"]:
+                continue
+            x = next((x for x in sw if id(x) not in usados_sw and (
+                (x["mandante"], x["visitante"], x["gm"], x["gv"]) == (j["mandante"], j["visitante"], j["gm"], j["gv"]) if direto
+                else (x["visitante"], x["mandante"], x["gv"], x["gm"]) == (j["mandante"], j["visitante"], j["gm"], j["gv"]))), None)
+            if not x:
+                continue
+            usados_sw.add(id(x))
+            j.update(data=x["data"], rodada=j.get("rodada") or x["rodada"], ordem_sem_data=True)
+            j["obs"] = [o.replace(" (sem a data)", "") for o in j["obs"]]
+            j["obs"].append(f"data e rodada do Soccerway ({x['rodada']}ª rodada; a RSSSF e a matriz da Wikipédia não dão a data)"
+                            + ("" if direto else f"; o Soccerway dá o mando trocado ({x['mandante']} {x['gm']}-{x['gv']} "
+                                                 f"{x['visitante']}): fica o mando da matriz da Wikipédia"))
+            n_sw += 1
+    for j in liga if sw else []:
+        if not j["data"] and j["fase"] == "Liga":
+            j["obs"].append("o Soccerway não tem o jogo com este placar: sem a data")
+    if n_sw:
+        r["obs"].append(f"{n_sw} jogo(s) com a data e a rodada do Soccerway (página de resultados da Premier League "
+                        f"{tp.replace('/', '-20')}, guardada em 30/12/2026)")
     for o in F.ogol_sem_placar(tp):   # "DA" (decisão administrativa) com o placar dado conhecido: entra como awd
         d = AWD.get((tp, o["mandante"], o["visitante"]))
         if d and o["resultado"] == "DA" and not any((j["mandante"], j["visitante"]) == (o["mandante"], o["visitante"])
@@ -417,18 +450,27 @@ def edicao(of: dict) -> dict:
             if w_ab is None or w_ba is None:
                 continue
             atual = [(j["mandante"], j["visitante"]) for j in jj]
-            if all(wr.get(m_v) == (j["gm"], j["gv"]) for m_v, j in zip(atual, jj)):
+            # (o par com o mesmo placar e o mesmo clube na frente nos dois jogos também bate com a matriz num dos
+            # mandos: não é pulado)
+            if atual[0] != atual[1] and all(wr.get(m_v) == (j["gm"], j["gv"]) for m_v, j in zip(atual, jj)):
                 continue
-            for casa_a in (jj[0], jj[1]):   # o jogo que fica com o `a` em casa
+            # o jogo que fica com o `a` em casa
+            cands = [c for c in (jj[0], jj[1]) if placar(c, a) == w_ab and placar(jj[1] if c is jj[0] else jj[0], b) == w_ba]
+            com_ogol = ""
+            if len(cands) == 2:   # os dois jogos com o mesmo placar: a matriz não diz qual é de cada mando; o ogol, pela data
+                cands = [c for c in jj if c["data"] and any(o["data"] == c["data"] and (o["mandante"], o["visitante"]) == (a, b)
+                                                            for o in og_conf)]
+                cands = cands if len(cands) == 1 else []
+                com_ogol = " e pelo ogol na data"
+            for casa_a in cands[:1]:
                 fora_a = jj[1] if casa_a is jj[0] else jj[0]
-                if placar(casa_a, a) == w_ab and placar(fora_a, b) == w_ba:
-                    for jg, mand, vis in ((casa_a, a, b), (fora_a, b, a)):
-                        if jg["mandante"] != mand:
-                            pm = placar(jg, mand)
-                            jg.update(mandante=mand, visitante=vis, gm=pm[0], gv=pm[1])
-                            jg["obs"].append("mando pela matriz de resultados da Wikipédia (a lista da RSSSF não diz o mando)")
-                            viradas += 1
-                    break
+                for jg, mand, vis in ((casa_a, a, b), (fora_a, b, a)):
+                    if jg["mandante"] != mand:
+                        pm = placar(jg, mand)
+                        jg.update(mandante=mand, visitante=vis, gm=pm[0], gv=pm[1])
+                        jg["obs"].append(f"mando pela matriz de resultados da Wikipédia{com_ogol} (a lista da RSSSF não diz o "
+                                         "mando)")
+                        viradas += 1
         if viradas:
             r["obs"].append(f"{viradas} jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando)")
     idx = casar(liga, rj)
@@ -741,6 +783,34 @@ def formato(tp: str, r: dict) -> str:
     return s
 
 
+def _tipografia(nome: str) -> str:
+    """A grafia sem as diferenças de tipografia: maiúsculas, acentos, hífen ou espaço, apóstrofo, hífen dobrado."""
+    n = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[\s'\-]+", " ", n).strip()
+
+
+def juntar_grafias(res: list[dict]) -> None:
+    """O mesmo jogador escrito de jeitos que só diferem na tipografia ("Tamer al-Lawz" e "Tamer Al-Lawz", "Mohamed
+    Shaherli" e "Mohamed Shahérli", "Mohannad Al--Boushi"), no mesmo clube: fica a grafia mais usada na liga (parecer da
+    revisão de 30/12/2026). Grafias com outra letra ou sem o artigo ("Ussama" e "Oussama", "Akram Ali" e "Akram Al-Ali")
+    não se juntam: sem prova de que é o mesmo jogador."""
+    cont = defaultdict(Counter)
+    for r in res:
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                cont[(g["clube"], _tipografia(g["jogador"]))][g["jogador"]] += 1
+    canon = {}
+    for k, c in cont.items():
+        if len(c) > 1:
+            melhor = sorted(c.items(), key=lambda x: (-x[1], x[0]))[0][0]
+            for nome in c:
+                canon[(k[0], nome)] = melhor
+    for r in res:
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                g["jogador"] = canon.get((g["clube"], g["jogador"]), g["jogador"])
+
+
 def escrever(nome: str, campos: list[str], linhas: list[dict]) -> None:
     with (PACOTE / f"{nome}.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=campos, extrasaction="ignore", lineterminator="\n")
@@ -768,6 +838,19 @@ def main() -> None:
             o["vice"], o["vice_motivo"] = VICE[o["temporada"]]
     res = [edicao(o) if o["temporada"] not in PARTE_2 else parte2.edicao(o, sys.modules[__name__])
            for o in oficiais if (not so or o["temporada"] in so) and o["temporada"] not in PARTE_2_PENDENTE]
+    for r in res:   # o rebaixamento que a tabela não marca ou que a página desfaz (explicacoes.REBAIXAMENTO)
+        for c, (caiu, nota) in REBAIXAMENTO.get(r["tp"], {}).items():
+            linha = next((x for x in r["clf"] if x["clube"] == c), None)
+            if linha is None:
+                if not caiu:
+                    continue
+                linha = {"posicao": len(r["clf"]) + 1, "clube": c, "jogos": None, "vitorias": None, "empates": None,
+                         "derrotas": None, "gols_pro": None, "gols_contra": None, "pontos": None, "ajuste_pontos": "",
+                         "situacao": "", "fonte": "RSSSF (a nota da página)", "observacao": ""}
+                r["clf"].append(linha)
+            if linha["situacao"] != "campeao":
+                linha["situacao"] = "rebaixado" if caiu else ""
+            linha["observacao"] = "; ".join(x for x in (linha["observacao"], nota) if x)
     for r in res:
         if r["of"].get("vice_motivo"):
             r["obs"].append("vice: " + r["of"]["vice_motivo"])
@@ -780,6 +863,7 @@ def main() -> None:
             for j in r["jogos"]:
                 if (j["mandante"], j["visitante"]) == (m2, v2) and j["fonte"] == "Wikipédia":
                     j["obs"].append(f"a matriz da Wikipédia põe o jogo como {m} x {v} (explicacoes.WIKI_CORRIGE)")
+    juntar_grafias(res)
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -803,8 +887,9 @@ def main() -> None:
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
         F.datas_finais(r["jogos"])   # D-259 e D-246 (a data de antes fica em data_ordem: os ids não mudam)
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "",
-                                                  j.get("rodada") or 0))
+        # (o jogo que ganhou a data e a rodada depois, ordem_sem_data: 2010/11 pelo Soccerway, fica na ordem de antes)
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"]) + (("", 0) if j.get("ordem_sem_data") else (
+            j.get("data_ordem") or j["data"] or "", j.get("rodada") or 0)))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
@@ -852,12 +937,19 @@ def main() -> None:
                 for g in j["gols"]:
                     if g["tipo"] != "contra":
                         por[g["jogador"]][g["clube"]] += 1
-            if por:
+            if por:   # D-75: só quando a lista de artilheiros da Wikipédia en dá o mesmo jogador e os mesmos gols
                 topo = max(sum(c.values()) for c in por.values())
-                for p_, c in por.items():
-                    if sum(c.values()) == topo:
-                        ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                lideres = sorted(p_ for p_, c in por.items() if sum(c.values()) == topo)
+                w = ARTILHEIRO_WIKI.get(tp)
+                if w and [w[0]] == lideres and w[1] == topo:
+                    ar_l.append({"temporada": tp, "jogador": lideres[0], "clube": por[lideres[0]].most_common(1)[0][0],
+                                 "gols": topo, "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed}) e Wikipédia "
+                                                        "en (List of Syrian Premier League top scorers) (D-75)"})
+                else:
+                    ed_l[-1]["observacao"] = "; ".join(x for x in (ed_l[-1]["observacao"], (
+                        f"artilheiro: a soma dos gols com autor ({autores_ed} de {gols_ed}) dá {', '.join(lideres)} ({topo})"
+                        + (f" e a Wikipédia en, {w[0]} ({w[1]})" if w else " e não há segunda fonte")
+                        + "; sem duas fontes iguais, fica de fora (D-75)")) if x)
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",

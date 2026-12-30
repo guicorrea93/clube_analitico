@@ -26,7 +26,7 @@ sys.path.insert(0, str(AQUI))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_syr import clube  # noqa: E402
-from explicacoes import OGOL_CORRIGE, RETOMADA, SEM_DATA_RODADA, WIKI_CORRIGE  # noqa: E402
+from explicacoes import DATA_CORRIGE, OGOL_CORRIGE, RETOMADA, SEM_DATA_RODADA, WIKI_CORRIGE  # noqa: E402
 
 DADOS = AQUI.parent.parent / "data" / "coleta" / "syr-1"
 # clubes com todos os jogos anulados (2022/23: o Al-Jazira desistiu, "all their results were annulled"; o ogol tem os
@@ -66,7 +66,7 @@ def _publico(autores: str) -> tuple[int | None, str]:
 _MESES = {m: i + 1 for i, m in enumerate("jan feb mar apr may jun jul aug sep oct nov dec".split())}
 
 
-def entre_intervalo(intervalo: str) -> str | None:
+def entre_intervalo(intervalo: str, ano: int | None = None) -> str | None:
     """D-228 (recado da revisão de 30/12/2026): a nota do jogo da rodada de vários dias, pelo intervalo da página
     ("Feb 13,14", "Aug 4-7", "Sep 30, Oct 1", "Dec 31-Jan 4"): "data entre 13 e 14/02 (a página dá só o intervalo)";
     "30/09 e 01/10" quando o mês muda (o formato do coleta/kuw-1). None quando o intervalo não se lê."""
@@ -81,8 +81,14 @@ def entre_intervalo(intervalo: str) -> str | None:
                 return None
             mes2 = _MESES[o.group(1).lower()]
         dia2 = int(o.group(2))
+    # o 1º dia que não existe no mês ("Feb 31-Mar 2", 1998/99): o intervalo começa no último dia do mês e a nota diz o
+    # que a página escreve
+    ult = (31, 29 if ano and ano % 4 == 0 else 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)[mes1 - 1]
+    escreve = ""
+    if dia1 > ult:
+        escreve, dia1 = f"; a página escreve {dia1:02d}/{mes1:02d}", ult
     dias = f"{dia1} e {dia2}/{mes2:02d}" if mes1 == mes2 else f"{dia1:02d}/{mes1:02d} e {dia2:02d}/{mes2:02d}"
-    return f"data entre {dias} (a página dá só o intervalo)"
+    return f"data entre {dias} (a página dá só o intervalo{escreve})"
 
 
 def _novo(m, v, gm, gv, data, fonte, fonte_id, **extra) -> dict:
@@ -216,8 +222,15 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
             saida[-1]["obs"].append(f"abandonado, com o resultado mantido (RSSSF: \"{j['obs'].strip('[] ')}\")")
         marca_datas(saida[-1], j, tp)
         if j.get("intervalo") and not j["data"]:   # só o intervalo dos dias da rodada: sem a data (D-228)
-            saida[-1]["obs"].append(entre_intervalo(j["intervalo"]) or
+            mes_ = _MESES.get(j["intervalo"].strip()[:3].lower())
+            ano_ = ler_rsssf.anos(tp)[1 if mes_ and mes_ <= 6 else 0]
+            saida[-1]["obs"].append(entre_intervalo(j["intervalo"], ano_) or
                                     f"sem a data do jogo: a RSSSF dá só os dias da rodada ([{j['intervalo']}])")
+    for j in saida:   # o ano errado pela janela da temporada (explicacoes.DATA_CORRIGE)
+        c = DATA_CORRIGE.get((tp, j["data"], j["mandante"], j["visitante"]))
+        if c:
+            j["obs"].append(f"data {c[0][8:]}/{c[0][5:7]}/{c[0][:4]}: {c[1]}")
+            j["data"] = c[0]
     if tp in RETOMADA:   # a retomada no ano seguinte (2019/20, covid-19): de julho a dezembro, o ano final
         rod0 = RETOMADA[tp][0]
         for j in saida:
@@ -360,6 +373,20 @@ def ogol_sem_placar(tp: str) -> list[dict]:
 
 def wiki_tabela(tp: str) -> list[dict]:
     return wiki.tabela(tp)
+
+
+def soccerway(tp: str) -> list[dict]:
+    """Os jogos da página de resultados do Soccerway (o feed que a própria página traz), guardados em
+    data/coleta/syr-1/soccerway/<AAAA-AAAA>.json (como o kuw-1): [{"data" (o dia em Damasco, UTC+2), "rodada", "mandante",
+    "visitante", "gm", "gv"}]. Só 2010/11 está guardada (pendência de fonte de 30/12/2026: as datas dos jogos que vêm da
+    matriz da Wikipédia)."""
+    ini, fim = ler_rsssf.anos(tp)
+    arq = DADOS / "soccerway" / f"{ini}-{fim}.json"
+    if not arq.exists():
+        return []
+    return [{"data": x["data"], "rodada": int(x["rodada"]) if x["rodada"] else None, "mandante": clube(x["mandante"], tp),
+             "visitante": clube(x["visitante"], tp), "gm": x["gm"], "gv": x["gv"]}
+            for x in json.loads(arq.read_text(encoding="utf-8"))]
 
 
 def wiki_resultados(tp: str) -> dict[tuple[str, str], tuple[int, int]]:
