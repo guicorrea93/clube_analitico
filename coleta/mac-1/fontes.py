@@ -13,6 +13,7 @@ da edição ("2000/01", "2007/08", "2009", "2024").
 """
 from __future__ import annotations
 
+import datetime
 import json
 import re
 import sys
@@ -20,9 +21,11 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 sys.path.insert(0, str(AQUI))
+sys.path.insert(0, str(AQUI.parent / "comum-asia"))
 import ler_rsssf  # noqa: E402
 import wiki  # noqa: E402
 from clubes_mac import clube  # noqa: E402
+from datas_rsssf import MES_RX, MESES, mes_dia  # noqa: E402
 from edicoes import FASES  # noqa: E402
 from explicacoes import OGOL_CORRIGE  # noqa: E402
 
@@ -99,6 +102,63 @@ def rsssf_fase(tp: str, f: dict, trecho: list[str]) -> dict:
                            sem_placar=j["sem_placar"], vencedor=venc, data_nota=j.get("data_nota") or "",
                            prorrogacao=bool(re.search(r"(?i)\baet\b", j["obs"]))))
     return {"jogos": jogos, "tabelas": _blocos(tp, trecho, p)}
+
+
+# Regras comuns da Ásia (recado da revisão de 30/12/2026). Os jogos de data vaga já ficavam sem data (e, na ordem dos
+# ids, no fim da rodada): a D-228 só padroniza a nota; a D-246 devolve o dia, que fica fora da ordem (data_ordem).
+_INTERVALO = re.compile(rf"^\[\s*{MES_RX}(?![a-z])\.?\s+(\d{{1,2}})(?!\d)\s*(?:,|-)\s*(?:{MES_RX}(?![a-z])\.?\s+)?"
+                        r"(\d{1,2})(?!\d)\s*\??\s*\]$", re.I)
+INCERTO = re.compile(rf"^\[\s*{MES_RX}(?![a-z])\.?\s+\d{{1,2}}\s*\?\s*\]$", re.I)
+_ABD = re.compile(rf"^\s*({ler_rsssf.NOME})\s+abd\s+({ler_rsssf.NOME})(?:\s{{2,}}|\s*\[|\s*$)")
+
+
+def dia(texto: str, tp: str) -> str:
+    """O dia de "[Feb 8?]" ou "[Dec 2]" (o ano pela temporada, ler_rsssf.ano_da_data)."""
+    mes, d, ano = mes_dia(texto.replace("?", ""))
+    return datetime.date(ano or ler_rsssf.ano_da_data(mes, tp), mes, d).isoformat()
+
+
+def intervalo(texto: str, tp: str) -> tuple[str, str] | None:
+    """D-228: o 1º e o último dia de "[Dec 2,3]", "[Mar 3,4?]", "[Jan 27-29]" ou "[Feb 15-18]"; None quando não é um
+    intervalo ("[Dec]", "[dates?]": ficam como estão)."""
+    m = _INTERVALO.match((texto or "").strip())
+    if not m:
+        return None
+    d1 = dia(f"[{m.group(1)} {m.group(2)}]", tp)
+    mes2 = MESES[(m.group(3) or m.group(1)).lower()[:3]]
+    try:
+        d2 = datetime.date(int(d1[:4]) + (1 if mes2 < int(d1[5:7]) else 0), mes2, int(m.group(4))).isoformat()
+    except ValueError:
+        return None
+    return (d1, d2) if d2 > d1 else None
+
+
+def entre(d1: str, d2: str) -> str:
+    """A nota da D-228: "data entre 2 e 3/12 (a página dá só o intervalo)"; "30/09 e 01/10" se o mês muda."""
+    dias = f"{int(d1[8:])} e {int(d2[8:])}/{d2[5:7]}" if d1[5:7] == d2[5:7] else f"{d1[8:]}/{d1[5:7]} e {d2[8:]}/{d2[5:7]}"
+    return f"data entre {dias} (a página dá só o intervalo)"
+
+
+def inicio_suspenso(tp: str, j: dict) -> str | None:
+    """D-259: o dia do "abd" do mesmo par, antes do jogo completado ("[remaining 53']"), no trecho da fase do jogo; o
+    leitor (ler_rsssf.pagina) deixa o "abd" fora dos jogos."""
+    achado = None
+    for f, linhas in trechos(tp):
+        if (f["fase"], f.get("grupo", "")) != (j["fase"], j["grupo"]):
+            continue
+        data = None
+        for l in linhas:
+            s = l.strip()
+            if s.startswith("[") or re.match(r"(?i)^round", s):
+                d = ler_rsssf._data(s, tp)
+                if d or ler_rsssf._vaga(s):
+                    data = d
+                continue
+            m = _ABD.match(l)
+            if m and data and j["data"] and data < j["data"] and \
+                    (clube(m.group(1).strip(), tp), clube(m.group(2).strip(), tp)) == (j["mandante"], j["visitante"]):
+                achado = data
+    return achado
 
 
 def edicoes_ogol() -> list[dict]:

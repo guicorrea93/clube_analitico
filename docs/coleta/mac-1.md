@@ -37,8 +37,11 @@ sub-23 de 2009 a 2011) e o MFA Development (2012 a 2019) num clube só, o MFA De
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2007, o Keong Sai excluído; 2010, 2013 e 2025); os W.O. de
 2006 sem placar, com o vencedor ("lt", "bt"; a tabela da RSSSF conta o resultado sem os gols); os resultados sem placar
-de 2001/02 a 2003/04 ficam sem placar, com o vencedor ou o empate na observação; jogo sem a data exata na RSSSF ("[Dec
-2,3]", "[Feb 8?]", "[dates?]") fica sem data, com o texto na observação. Correções com prova em `coleta/mac-1/explicacoes.py`.
+de 2001/02 a 2003/04 ficam sem placar, com o vencedor ou o empate na observação; o jogo com só o intervalo ("[Dec 2,3]",
+"[Feb 15-18]") fica sem data, com "data entre ... (a página dá só o intervalo)" (D-228); o dia com "?" ("[Feb 8?]")
+fica, com "data incerta (a página: 08/02?)" (D-246); o jogo sem a data exata ("[Dec]", "[dates?]") fica sem data, com o
+texto na observação; o jogo completado depois do minuto em que parou (2014 e 2023) fica com a data do início e
+"suspenso em ... e completado em ..." (D-259). Correções com prova em `coleta/mac-1/explicacoes.py`.
 Classificação: a tabela final da RSSSF; em 2024 e 2025, o grupo do título e depois o do rebaixamento. 3 pontos por
 vitória. Artilheiro: o da página da RSSSF (2001/02, 2005 e 2021) ou a soma dos gols com autor quando ao menos 95% dos
 gols têm autor.
@@ -188,6 +191,7 @@ campeões contra as da Wikipédia em inglês e em português.
 - os grupos A e B do começo da página da RSSSF, de setembro de 2000, são de uma copa ("apparently concerning some cup competition?") e ficam de fora; dois jogos não foram jogados ou não têm o resultado (Heng Tai x Autoridade Monetária e Heng Tai x Tim Iec, "-"): o Heng Tai fica com 12 jogos e o Autoridade Monetária e o Tim Iec com 13 na tabela; a RSSSF diz que os saldos dados são outros ("actual goal differences given: PMF 25-9, PSP 32-22 (cause confusion not clear)"); quatro jogos das rodadas 8 e 9 são "[inferred]" (tirados da tabela).
 - a RSSSF dá o mesmo mandante nos dois jogos do par (Heng Tai x Polícia de Segurança Pública; Monte Carlo x Leng Ngan; Autoridade Monetária x Serviços de Alfândega); o mandante fica o da lista (sem outra fonte para o mando).
 - Polícia de Segurança Pública: -3 ponto(s) na tabela da RSSSF (a RSSSF dá 20 pontos para 6-5-3 (23), sem nota; a mesma página diz que os saldos dados da Polícia são outros ("actual goal differences given: PSP 32-22 (cause confusion not clear)"); fica o número da RSSSF (a ordem não muda)).
+- 22 jogo(s) com só o intervalo de datas na RSSSF ("[Dec 2,3]"): sem data, com a nota "data entre ..." (D-228).
 - tabela da RSSSF (calculada dos jogos): 8 iguais, 0 diferentes.
 
 ### 2001/02
@@ -196,6 +200,7 @@ campeões contra as da Wikipédia em inglês e em português.
 - Jogos: RSSSF.
 - dados incompletos: a RSSSF tem a tabela final e 34 dos 56 jogos, 16 deles só com o vencedor ou o empate ("bt", "lt", "drw"; quase todos "[inferred]", tirados da tabela), sem o placar; a tabela dá saldo +8 no total ("possible Heng Tai have 16-38").
 - a RSSSF dá o mesmo mandante nos dois jogos do par (Heng Tai x Ip U); o mandante fica o da lista (sem outra fonte para o mando).
+- 4 jogo(s) com só o intervalo de datas na RSSSF ("[Dec 2,3]"): sem data, com a nota "data entre ..." (D-228).
 - Diferenças: 34 jogos conhecidos de 56 (turno e returno de 8 clubes).
 - Artilheiro: Beto (Monte Carlo), 19.
 
@@ -204,6 +209,8 @@ campeões contra as da Wikipédia em inglês e em português.
 - Formato: pontos corridos, 8 clubes, turno e returno (só 13 jogos conhecidos).
 - Jogos: RSSSF.
 - dados incompletos: a RSSSF tem a tabela depois da 11ª rodada (só os pontos, e os números do 2º e do 3º), o topo da tabela final (os 2 primeiros) e 13 jogos; os rebaixados: Hoi Fan e Kuan Tai.
+- 4 jogo(s) com só o intervalo de datas na RSSSF ("[Dec 2,3]"): sem data, com a nota "data entre ..." (D-228).
+- 1 jogo(s) com o dia marcado como incerto na RSSSF ("[Apr 20?]"): fica o dia, com a nota (D-246).
 - Diferenças: 13 jogos conhecidos de 56 (turno e returno de 8 clubes).
 
 ### 2003/04
@@ -212,6 +219,7 @@ campeões contra as da Wikipédia em inglês e em português.
 - Jogos: RSSSF.
 - dados incompletos: a RSSSF tem a tabela de 14/03/2004 (depois da 10ª de 14 rodadas, sem os gols) e 21 jogos; "Monte Carlo won championship"; a liga parou quase todo o mês de janeiro; sem a tabela final, a classificação fica só com o campeão e o vice.
 - a RSSSF dá o mesmo mandante nos dois jogos do par (Heng Tai x Lam Pak; Heng Tai x Vá Luen); o mandante fica o da lista (sem outra fonte para o mando).
+- 12 jogo(s) com só o intervalo de datas na RSSSF ("[Dec 2,3]"): sem data, com a nota "data entre ..." (D-228).
 - vice: a Wikipédia em português ("2004 Monte Carlo || Polícia"); a RSSSF só tem a tabela de 14/03/2004, com a Polícia em 2º, 7 pontos atrás do Monte Carlo, a 4 rodadas do fim (a confirmar).
 - Diferenças: 21 jogos conhecidos de 56 (turno e returno de 8 clubes).
 
@@ -230,6 +238,8 @@ campeões contra as da Wikipédia em inglês e em português.
 - Jogos: RSSSF.
 - a seleção sub-18 de Macau (MFA Development) entrou na 1ª divisão, sem poder cair, até os Jogos da Ásia Oriental de 2009.
 - a tabela da RSSSF dá à Polícia de Segurança Pública 37 gols contra e à seleção sub-18 (MFA Development) 23 gols pró, um a mais que os jogos dela (os dois jogos do par: Polícia 2-0 sub-18 na 2ª rodada e sub-18 2-4 Polícia na 11ª): um dos dois placares tem um gol a menos na lista, sem como saber qual (não há outra fonte de 2006: o ogol começa em 2007/08 e a Wikipédia em 2009); ficam os jogos da RSSSF, e a tabela dela fica em tabelas_publicadas.
+- 9 jogo(s) com só o intervalo de datas na RSSSF ("[Dec 2,3]"): sem data, com a nota "data entre ..." (D-228).
+- 4 jogo(s) com o dia marcado como incerto na RSSSF ("[Apr 20?]"): fica o dia, com a nota (D-246).
 - tabela da RSSSF (calculada dos jogos): 8 iguais, 2 diferentes.
 - Diferenças: tabela, Liga, Polícia de Segurança Pública: RSSSF {'jogos': 18, 'vitorias': 6, 'empates': 3, 'derrotas': 9, 'gols_pro': 25, 'gols_contra': 37}, jogos {'jogos': 18, 'vitorias': 6, 'empates': 3, 'derrotas': 9, 'gols_pro': 25, 'gols_contra': 36}; tabela, Liga, MFA Development: RSSSF {'jogos': 18, 'vitorias': 2, 'empates': 2, 'derrotas': 14, 'gols_pro': 23, 'gols_contra': 51}, jogos {'jogos': 18, 'vitorias': 2, 'empates': 2, 'derrotas': 14, 'gols_pro': 22, 'gols_contra': 51}.
 

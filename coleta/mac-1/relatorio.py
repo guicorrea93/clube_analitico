@@ -54,8 +54,11 @@ sub-23 de 2009 a 2011) e o MFA Development (2012 a 2019) num clube só, o MFA De
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2007, o Keong Sai excluído; 2010, 2013 e 2025); os W.O. de
 2006 sem placar, com o vencedor ("lt", "bt"; a tabela da RSSSF conta o resultado sem os gols); os resultados sem placar
-de 2001/02 a 2003/04 ficam sem placar, com o vencedor ou o empate na observação; jogo sem a data exata na RSSSF ("[Dec
-2,3]", "[Feb 8?]", "[dates?]") fica sem data, com o texto na observação. Correções com prova em `coleta/mac-1/explicacoes.py`.
+de 2001/02 a 2003/04 ficam sem placar, com o vencedor ou o empate na observação; o jogo com só o intervalo ("[Dec 2,3]",
+"[Feb 15-18]") fica sem data, com "data entre ... (a página dá só o intervalo)" (D-228); o dia com "?" ("[Feb 8?]")
+fica, com "data incerta (a página: 08/02?)" (D-246); o jogo sem a data exata ("[Dec]", "[dates?]") fica sem data, com o
+texto na observação; o jogo completado depois do minuto em que parou (2014 e 2023) fica com a data do início e
+"suspenso em ... e completado em ..." (D-259). Correções com prova em `coleta/mac-1/explicacoes.py`.
 Classificação: a tabela final da RSSSF; em 2024 e 2025, o grupo do título e depois o do rebaixamento. 3 pontos por
 vitória. Artilheiro: o da página da RSSSF (2001/02, 2005 e 2021) ou a soma dos gols com autor quando ao menos 95% dos
 gols têm autor.

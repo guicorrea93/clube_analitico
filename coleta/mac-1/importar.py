@@ -17,6 +17,12 @@
   caixas de jogo da Wikipédia (2014 a 2016 e 2018), com os cartões das caixas.
 - Classificação: a tabela final da RSSSF; em 2024 e 2025, o grupo do título e depois o do rebaixamento (a tabela da
   RSSSF de cada grupo soma as duas fases).
+- Regras comuns (30/12/2026): D-228 (o jogo com só o intervalo de datas na RSSSF, "[Dec 2,3]", "[Feb 15-18]", fica sem
+  data, com "data entre ... (a página dá só o intervalo)"; 2000/01 a 2003/04 e 2006; nenhuma outra fonte tem esses anos);
+  D-246 (o dia com "?", "[Apr 20?]", fica, com "data incerta (a página: 20/04?)"; 2002/03 e 2006); D-259 (o jogo
+  completado depois do minuto em que parou fica com a data do início e "suspenso em ... e completado em ..."; 2014 e
+  2023). A ordem dos ids não muda (data_ordem). A ordem da classificação de 2024 e 2025 (o grupo do título acima do
+  rebaixamento, cada grupo pela tabela que soma as duas fases) já é a da D-263.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF (de cada fase e grupo); a tabela da RSSSF contra a da
   Wikipédia; RSSSF x ogol nos placares (de 2007/08 em diante); os placares contra a matriz de resultados (por mando) e
   as caixas de jogo da Wikipédia.
@@ -172,7 +178,13 @@ def _rotulo(f: dict) -> str:
 
 def _obs_jogo(j: dict, tp: str) -> None:
     """As notas de cada jogo da RSSSF: a data vaga, o resultado tirado da tabela, o placar posto em dúvida, o W.O."""
-    if j["data_nota"]:
+    e = F.intervalo(j["data_nota"], tp) if j["data_nota"] else None
+    if e:   # D-228: só o intervalo ("[Dec 2,3]", "[Feb 15-18]"): sem data, com a nota
+        j["entre"] = e
+        j["obs"].append(F.entre(*e))
+    elif j["data_nota"] and F.INCERTO.match(j["data_nota"].strip()):   # D-246: a nota e o dia saem de datas_bloco
+        j["incerto"] = F.dia(j["data_nota"], tp)
+    elif j["data_nota"]:
         j["obs"].append(f"sem a data exata na RSSSF (\"{j['data_nota']}\")")
     if re.search(r"(?i)partially inferred", j.get("secao", "")):
         j["obs"].append("a rodada tem resultados tirados da tabela pela RSSSF (\"partially inferred\")")
@@ -188,7 +200,13 @@ def _obs_jogo(j: dict, tp: str) -> None:
     elif j["sem_placar"]:
         res = "empate" if j["sem_placar"] == "drw" else f"vitória do {j['vencedor']}"
         j["obs"].append(f"placar não conhecido: {res} (RSSSF: \"{j['linha']}\"); a tabela conta o resultado sem os gols")
-    if re.search(r"(?i)remaining", j["obs_fonte"]):
+    ini = F.inicio_suspenso(tp, j) if re.search(r"(?i)remaining", j["obs_fonte"]) else None
+    if ini:   # D-259: um jogo só, com a data do início (posta em datas_bloco, depois das conferências pela data)
+        fim = j["data"]
+        j["suspenso_ini"] = ini
+        j["obs"].append(f"suspenso em {ini[8:]}/{ini[5:7]}/{ini[:4]} e completado em {fim[8:]}/{fim[5:7]}/{fim[:4]} "
+                        f"(RSSSF: \"{j['obs_fonte'].strip()}\"); o placar é o final")
+    elif re.search(r"(?i)remaining", j["obs_fonte"]):
         j["obs"].append(f"jogo interrompido e completado depois (RSSSF: \"{j['obs_fonte'].strip()}\"); o placar final")
     if j["gm"] is not None and re.match(r"^\d+-\d+", j["obs_fonte"]) and not j["awd"]:
         j["obs"].append(f"o placar vem depois do resultado na RSSSF (\"{j['linha']}\")")
@@ -196,6 +214,37 @@ def _obs_jogo(j: dict, tp: str) -> None:
     if c:
         j["obs"].append("corrigido: " + c["motivo"])
         j.update({k: v for k, v in c.items() if k in ("mandante", "visitante", "gm", "gv", "data", "awd")})
+
+
+def datas_bloco(r: dict) -> None:
+    """D-259 e D-246 (regras comuns, 30/12/2026), depois das conferências com o ogol e as caixas da Wikipédia (que casam
+    os jogos pela data lida da página). D-246: o dia marcado com "?" na página ("[Apr 20?]", "[Feb 8?]") fica, com a nota "data
+    incerta (a página: 20/04?)"; sem data se um dos clubes ficaria com 2 jogos no mesmo dia. Nenhuma outra fonte tem esses
+    anos (o ogol começa em 2007). O dia fica fora da ordem dos ids (data_ordem "9999", a posição de antes). Põe na edição
+    a contagem da D-228 e da D-246."""
+    for j in r["jogos"]:   # D-259: a data do início; o dia em que foi completado fica só por dentro (data_ordem)
+        if j.get("suspenso_ini"):
+            j["data_ordem"], j["data"] = j["data"], j["suspenso_ini"]
+    dia = Counter((c, j["data"]) for j in r["jogos"] if j["data"] for c in (j["mandante"], j["visitante"]))
+    n228 = sum(1 for j in r["jogos"] if j.get("entre"))
+    n246 = 0
+    for j in r["jogos"]:
+        d = j.get("incerto")
+        if not d:
+            continue
+        n246 += 1
+        if any(dia[(c, d)] for c in (j["mandante"], j["visitante"])):
+            j["obs"].append(f"sem data: o dia incerto da página ({d[8:]}/{d[5:7]}?) daria dois jogos no mesmo dia")
+            continue
+        j["obs"].append(f"data incerta (a página: {d[8:]}/{d[5:7]}?)")
+        j["data"], j["data_ordem"] = d, "9999"
+        for c in (j["mandante"], j["visitante"]):
+            dia[(c, d)] += 1
+    if n228:
+        r["obs"].append(f"{n228} jogo(s) com só o intervalo de datas na RSSSF (\"[Dec 2,3]\"): sem data, com a nota "
+                        "\"data entre ...\" (D-228)")
+    if n246:
+        r["obs"].append(f"{n246} jogo(s) com o dia marcado como incerto na RSSSF (\"[Apr 20?]\"): fica o dia, com a nota (D-246)")
 
 
 def edicao(of: dict) -> dict:
@@ -579,6 +628,7 @@ def main() -> None:
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
         of, tp = r["of"], r["tp"]
+        datas_bloco(r)   # D-246 e a contagem da D-228 (antes da edição: a contagem vai na observação)
         ini, fim = anos(tp)
         vice = VICE.get(tp, (None,))[0] or (r["clf"][1]["clube"] if len(r["clf"]) > 1 else "")
         if tp in VICE:
@@ -603,8 +653,10 @@ def main() -> None:
                          "criterio": "pontos, saldo de gols, gols pró" + (" (com os pontos da fase regular)" if o > 1 else "")})
         ordem_fase = {f: k for k, (f, *_) in enumerate(r["fases"])}
         gols_ed = autores_ed = 0
+        # a ordem dos ids pela data lida da página (o dia da D-246 e o dia em que o jogo suspenso foi completado, D-259,
+        # ficam só por dentro, em data_ordem)
         jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("rodada") or 0,
-                                                   j["data"] or "9999"))
+                                                   j.get("data_ordem") or j["data"] or "9999"))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])

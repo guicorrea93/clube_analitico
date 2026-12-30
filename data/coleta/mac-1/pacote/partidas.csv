@@ -4,10 +4,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200001-0002,2000/01,Liga,,1,,,Lam Pak,Tim Iec,5,0,,,,,,,RSSSF,macao01,,
 200001-0003,2000/01,Liga,,1,,,Monte Carlo,Leng Ngan,3,1,,,,,,,RSSSF,macao01,,
 200001-0004,2000/01,Liga,,1,,,Autoridade Monetária,Serviços de Alfândega,3,1,,,,,,,RSSSF,macao01,,
-200001-0005,2000/01,Liga,,2,,,Heng Tai,Monte Carlo,1,2,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Dec 2,3]"")"
-200001-0006,2000/01,Liga,,2,,,Polícia de Segurança Pública,Autoridade Monetária,0,0,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Dec 2,3]"")"
-200001-0007,2000/01,Liga,,2,,,Serviços de Alfândega,Tim Iec,2,0,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Dec 2,3]"")"
-200001-0008,2000/01,Liga,,2,,,Leng Ngan,Lam Pak,0,8,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Dec 2,3]"")"
+200001-0005,2000/01,Liga,,2,,,Heng Tai,Monte Carlo,1,2,,,,,,,RSSSF,macao01,,data entre 2 e 3/12 (a página dá só o intervalo)
+200001-0006,2000/01,Liga,,2,,,Polícia de Segurança Pública,Autoridade Monetária,0,0,,,,,,,RSSSF,macao01,,data entre 2 e 3/12 (a página dá só o intervalo)
+200001-0007,2000/01,Liga,,2,,,Serviços de Alfândega,Tim Iec,2,0,,,,,,,RSSSF,macao01,,data entre 2 e 3/12 (a página dá só o intervalo)
+200001-0008,2000/01,Liga,,2,,,Leng Ngan,Lam Pak,0,8,,,,,,,RSSSF,macao01,,data entre 2 e 3/12 (a página dá só o intervalo)
 200001-0009,2000/01,Liga,,3,2000-12-09,,Tim Iec,Autoridade Monetária,1,3,,,,,,,RSSSF,macao01,,
 200001-0010,2000/01,Liga,,3,2000-12-09,,Heng Tai,Lam Pak,0,3,,,,,,,RSSSF,macao01,,
 200001-0011,2000/01,Liga,,3,2000-12-10,,Polícia de Segurança Pública,Monte Carlo,1,1,,,,,,,RSSSF,macao01,,
@@ -24,14 +24,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200001-0022,2000/01,Liga,,6,2001-01-06,,Polícia de Segurança Pública,Leng Ngan,4,0,,,,,,,RSSSF,macao01,,
 200001-0023,2000/01,Liga,,6,2001-01-07,,Tim Iec,Heng Tai,2,1,,,,,,,RSSSF,macao01,,
 200001-0024,2000/01,Liga,,6,2001-01-07,,Monte Carlo,Autoridade Monetária,1,2,,,,,,,RSSSF,macao01,,
-200001-0025,2000/01,Liga,,7,,,Autoridade Monetária,Lam Pak,1,3,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Jan 13,14]"")"
-200001-0026,2000/01,Liga,,7,,,Serviços de Alfândega,Polícia de Segurança Pública,1,0,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Jan 13,14]""); a RSSSF põe em dúvida o placar (""[0-1?]""); fica o da lista"
-200001-0027,2000/01,Liga,,7,,,Tim Iec,Monte Carlo,1,4,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Jan 13,14]"")"
-200001-0028,2000/01,Liga,,7,,,Leng Ngan,Heng Tai,0,4,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Jan 13,14]"")"
-200001-0029,2000/01,Liga,,8,,,Heng Tai,Polícia de Segurança Pública,0,0,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Feb 3,4]"")"
-200001-0030,2000/01,Liga,,8,,,Autoridade Monetária,Serviços de Alfândega,3,0,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Feb 3,4]"")"
-200001-0031,2000/01,Liga,,8,,,Monte Carlo,Leng Ngan,6,1,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Feb 3,4]""); resultado tirado da tabela pela RSSSF (""[inferred]"")"
-200001-0032,2000/01,Liga,,8,,,Tim Iec,Lam Pak,0,7,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Feb 3,4]""); resultado tirado da tabela pela RSSSF (""[inferred]"")"
+200001-0025,2000/01,Liga,,7,,,Autoridade Monetária,Lam Pak,1,3,,,,,,,RSSSF,macao01,,data entre 13 e 14/01 (a página dá só o intervalo)
+200001-0026,2000/01,Liga,,7,,,Serviços de Alfândega,Polícia de Segurança Pública,1,0,,,,,,,RSSSF,macao01,,"data entre 13 e 14/01 (a página dá só o intervalo); a RSSSF põe em dúvida o placar (""[0-1?]""); fica o da lista"
+200001-0027,2000/01,Liga,,7,,,Tim Iec,Monte Carlo,1,4,,,,,,,RSSSF,macao01,,data entre 13 e 14/01 (a página dá só o intervalo)
+200001-0028,2000/01,Liga,,7,,,Leng Ngan,Heng Tai,0,4,,,,,,,RSSSF,macao01,,data entre 13 e 14/01 (a página dá só o intervalo)
+200001-0029,2000/01,Liga,,8,,,Heng Tai,Polícia de Segurança Pública,0,0,,,,,,,RSSSF,macao01,,data entre 3 e 4/02 (a página dá só o intervalo)
+200001-0030,2000/01,Liga,,8,,,Autoridade Monetária,Serviços de Alfândega,3,0,,,,,,,RSSSF,macao01,,data entre 3 e 4/02 (a página dá só o intervalo)
+200001-0031,2000/01,Liga,,8,,,Monte Carlo,Leng Ngan,6,1,,,,,,,RSSSF,macao01,,"data entre 3 e 4/02 (a página dá só o intervalo); resultado tirado da tabela pela RSSSF (""[inferred]"")"
+200001-0032,2000/01,Liga,,8,,,Tim Iec,Lam Pak,0,7,,,,,,,RSSSF,macao01,,"data entre 3 e 4/02 (a página dá só o intervalo); resultado tirado da tabela pela RSSSF (""[inferred]"")"
 200001-0033,2000/01,Liga,,9,,,Monte Carlo,Heng Tai,2,3,,,,,,,RSSSF,macao01,,
 200001-0034,2000/01,Liga,,9,,,Autoridade Monetária,Polícia de Segurança Pública,1,2,,,,,,,RSSSF,macao01,,"resultado tirado da tabela pela RSSSF (""[inferred]"")"
 200001-0035,2000/01,Liga,,9,,,Tim Iec,Serviços de Alfândega,2,3,,,,,,,RSSSF,macao01,,"resultado tirado da tabela pela RSSSF (""[inferred]"")"
@@ -40,16 +40,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200001-0038,2000/01,Liga,,10,,,Lam Pak,Heng Tai,1,1,,,,,,,RSSSF,macao01,,
 200001-0039,2000/01,Liga,,10,,,Monte Carlo,Polícia de Segurança Pública,0,0,,,,,,,RSSSF,macao01,,
 200001-0040,2000/01,Liga,,10,,,Leng Ngan,Serviços de Alfândega,1,1,,,,,,,RSSSF,macao01,,
-200001-0041,2000/01,Liga,,11,,,Leng Ngan,Autoridade Monetária,1,3,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Feb 24,25]"")"
-200001-0042,2000/01,Liga,,11,,,Monte Carlo,Lam Pak,1,3,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Feb 24,25]"")"
-200001-0043,2000/01,Liga,,11,,,Serviços de Alfândega,Heng Tai,4,1,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Feb 24,25]"")"
-200001-0044,2000/01,Liga,,11,,,Tim Iec,Polícia de Segurança Pública,0,2,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Feb 24,25]"")"
-200001-0045,2000/01,Liga,,12,,,Lam Pak,Polícia de Segurança Pública,2,1,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Mar 3,4?]"")"
-200001-0046,2000/01,Liga,,12,,,Serviços de Alfândega,Monte Carlo,2,2,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Mar 3,4?]"")"
-200001-0047,2000/01,Liga,,12,,,Tim Iec,Leng Ngan,3,1,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Mar 3,4?]"")"
-200001-0048,2000/01,Liga,,13,,,Serviços de Alfândega,Lam Pak,0,5,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Mar 10,11]"")"
-200001-0049,2000/01,Liga,,13,,,Leng Ngan,Polícia de Segurança Pública,0,5,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Mar 10,11]"")"
-200001-0050,2000/01,Liga,,13,,,Autoridade Monetária,Monte Carlo,1,1,,,,,,,RSSSF,macao01,,"sem a data exata na RSSSF (""[Mar 10,11]"")"
+200001-0041,2000/01,Liga,,11,,,Leng Ngan,Autoridade Monetária,1,3,,,,,,,RSSSF,macao01,,data entre 24 e 25/02 (a página dá só o intervalo)
+200001-0042,2000/01,Liga,,11,,,Monte Carlo,Lam Pak,1,3,,,,,,,RSSSF,macao01,,data entre 24 e 25/02 (a página dá só o intervalo)
+200001-0043,2000/01,Liga,,11,,,Serviços de Alfândega,Heng Tai,4,1,,,,,,,RSSSF,macao01,,data entre 24 e 25/02 (a página dá só o intervalo)
+200001-0044,2000/01,Liga,,11,,,Tim Iec,Polícia de Segurança Pública,0,2,,,,,,,RSSSF,macao01,,data entre 24 e 25/02 (a página dá só o intervalo)
+200001-0045,2000/01,Liga,,12,,,Lam Pak,Polícia de Segurança Pública,2,1,,,,,,,RSSSF,macao01,,data entre 3 e 4/03 (a página dá só o intervalo)
+200001-0046,2000/01,Liga,,12,,,Serviços de Alfândega,Monte Carlo,2,2,,,,,,,RSSSF,macao01,,data entre 3 e 4/03 (a página dá só o intervalo)
+200001-0047,2000/01,Liga,,12,,,Tim Iec,Leng Ngan,3,1,,,,,,,RSSSF,macao01,,data entre 3 e 4/03 (a página dá só o intervalo)
+200001-0048,2000/01,Liga,,13,,,Serviços de Alfândega,Lam Pak,0,5,,,,,,,RSSSF,macao01,,data entre 10 e 11/03 (a página dá só o intervalo)
+200001-0049,2000/01,Liga,,13,,,Leng Ngan,Polícia de Segurança Pública,0,5,,,,,,,RSSSF,macao01,,data entre 10 e 11/03 (a página dá só o intervalo)
+200001-0050,2000/01,Liga,,13,,,Autoridade Monetária,Monte Carlo,1,1,,,,,,,RSSSF,macao01,,data entre 10 e 11/03 (a página dá só o intervalo)
 200001-0051,2000/01,Liga,,14,,,Lam Pak,Autoridade Monetária,5,0,,,,,,,RSSSF,macao01,,
 200001-0052,2000/01,Liga,,14,,,Polícia de Segurança Pública,Serviços de Alfândega,2,3,,,,,,,RSSSF,macao01,,
 200001-0053,2000/01,Liga,,14,,,Monte Carlo,Tim Iec,0,1,,,,,,,RSSSF,macao01,,
@@ -60,10 +60,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200102-0004,2001/02,Liga,,2,,,Heng Tai,Ip U,1,0,,,,,,,RSSSF,macao02,,
 200102-0005,2001/02,Liga,,2,,,Autoridade Monetária,Lam Pak,5,2,,,,,,,RSSSF,macao02,,
 200102-0006,2001/02,Liga,,7,,,Serviços de Alfândega,Lam Pak,2,1,,,,,,,RSSSF,macao02,,
-200102-0007,2001/02,Liga,,8,,,Polícia de Segurança Pública,Autoridade Monetária,3,0,,,,,,,RSSSF,macao02,,"sem a data exata na RSSSF (""[Jan 27-29]"")"
-200102-0008,2001/02,Liga,,8,,,Lam Pak,Heng Tai,7,1,,,,,,,RSSSF,macao02,,"sem a data exata na RSSSF (""[Jan 27-29]"")"
-200102-0009,2001/02,Liga,,8,,,Ip U,Serviços de Alfândega,,,,,,,,,RSSSF,macao02,,"sem a data exata na RSSSF (""[Jan 27-29]""); resultado tirado da tabela pela RSSSF (""[inferred]""); placar não conhecido: vitória do Serviços de Alfândega (RSSSF: ""Ip U       lt  Serviços     [inferred]""); a tabela conta o resultado sem os gols"
-200102-0010,2001/02,Liga,,8,,,Barra,Monte Carlo,,,,,,,,,RSSSF,macao02,,"sem a data exata na RSSSF (""[Jan 27-29]""); resultado tirado da tabela pela RSSSF (""[inferred]""); placar não conhecido: vitória do Monte Carlo (RSSSF: ""Barra      lt  M Carlo      [inferred]""); a tabela conta o resultado sem os gols"
+200102-0007,2001/02,Liga,,8,,,Polícia de Segurança Pública,Autoridade Monetária,3,0,,,,,,,RSSSF,macao02,,data entre 27 e 29/01 (a página dá só o intervalo)
+200102-0008,2001/02,Liga,,8,,,Lam Pak,Heng Tai,7,1,,,,,,,RSSSF,macao02,,data entre 27 e 29/01 (a página dá só o intervalo)
+200102-0009,2001/02,Liga,,8,,,Ip U,Serviços de Alfândega,,,,,,,,,RSSSF,macao02,,"data entre 27 e 29/01 (a página dá só o intervalo); resultado tirado da tabela pela RSSSF (""[inferred]""); placar não conhecido: vitória do Serviços de Alfândega (RSSSF: ""Ip U       lt  Serviços     [inferred]""); a tabela conta o resultado sem os gols"
+200102-0010,2001/02,Liga,,8,,,Barra,Monte Carlo,,,,,,,,,RSSSF,macao02,,"data entre 27 e 29/01 (a página dá só o intervalo); resultado tirado da tabela pela RSSSF (""[inferred]""); placar não conhecido: vitória do Monte Carlo (RSSSF: ""Barra      lt  M Carlo      [inferred]""); a tabela conta o resultado sem os gols"
 200102-0011,2001/02,Liga,,9,,,Lam Pak,Autoridade Monetária,4,0,,,,,,,RSSSF,macao02,,"sem a data exata na RSSSF (""[Feb]"")"
 200102-0012,2001/02,Liga,,9,,,Heng Tai,Ip U,3,1,,,,,,,RSSSF,macao02,,"sem a data exata na RSSSF (""[Feb]"")"
 200102-0013,2001/02,Liga,,9,,,Monte Carlo,Polícia de Segurança Pública,,,,,,,,,RSSSF,macao02,,"sem a data exata na RSSSF (""[Feb]""); resultado tirado da tabela pela RSSSF (""[inferred]""); placar não conhecido: vitória do Monte Carlo (RSSSF: ""M Carlo    bt  Polícia SP   [inferred]""); a tabela conta o resultado sem os gols"
@@ -94,11 +94,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200203-0004,2002/03,Liga,,,,,Monte Carlo,Polícia de Segurança Pública,0,0,,,,,,,RSSSF,macao03,,
 200203-0005,2002/03,Liga,,,,,Monte Carlo,Autoridade Monetária,3,0,,,,,,,RSSSF,macao03,,
 200203-0006,2002/03,Liga,,,,,Polícia de Segurança Pública,Kuan Tai,,,,,,,,,RSSSF,macao03,,"placar não conhecido: vitória do Polícia de Segurança Pública (RSSSF: ""Polícia SP bt  Kuan Tai""); a tabela conta o resultado sem os gols"
-200203-0007,2002/03,Liga,,,,,Polícia de Segurança Pública,Monte Carlo,1,2,,,,,,,RSSSF,macao03,,"sem a data exata na RSSSF (""[Apr 20?]"")"
-200203-0008,2002/03,Liga,,11,,,Monte Carlo,Serviços de Alfândega,1,0,,,,,,,RSSSF,macao03,,"sem a data exata na RSSSF (""[Mar 29,30]"")"
-200203-0009,2002/03,Liga,,11,,,Polícia de Segurança Pública,Heng Tai,3,1,,,,,,,RSSSF,macao03,,"sem a data exata na RSSSF (""[Mar 29,30]"")"
-200203-0010,2002/03,Liga,,11,,,Lam Pak,Hoi Fan,1,0,,,,,,,RSSSF,macao03,,"sem a data exata na RSSSF (""[Mar 29,30]"")"
-200203-0011,2002/03,Liga,,11,,,Autoridade Monetária,Kuan Tai,6,1,,,,,,,RSSSF,macao03,,"sem a data exata na RSSSF (""[Mar 29,30]"")"
+200203-0007,2002/03,Liga,,,2003-04-20,,Polícia de Segurança Pública,Monte Carlo,1,2,,,,,,,RSSSF,macao03,,data incerta (a página: 20/04?)
+200203-0008,2002/03,Liga,,11,,,Monte Carlo,Serviços de Alfândega,1,0,,,,,,,RSSSF,macao03,,data entre 29 e 30/03 (a página dá só o intervalo)
+200203-0009,2002/03,Liga,,11,,,Polícia de Segurança Pública,Heng Tai,3,1,,,,,,,RSSSF,macao03,,data entre 29 e 30/03 (a página dá só o intervalo)
+200203-0010,2002/03,Liga,,11,,,Lam Pak,Hoi Fan,1,0,,,,,,,RSSSF,macao03,,data entre 29 e 30/03 (a página dá só o intervalo)
+200203-0011,2002/03,Liga,,11,,,Autoridade Monetária,Kuan Tai,6,1,,,,,,,RSSSF,macao03,,data entre 29 e 30/03 (a página dá só o intervalo)
 200203-0012,2002/03,Liga,,12,2003-04-05,,Kuan Tai,Monte Carlo,0,1,,,,,,,RSSSF,macao03,,
 200203-0013,2002/03,Liga,,12,2003-04-06,,Serviços de Alfândega,Polícia de Segurança Pública,,,,,,,,,RSSSF,macao03,,"placar não conhecido: vitória do Polícia de Segurança Pública (RSSSF: ""Serviços   lt  Polícia SP""); a tabela conta o resultado sem os gols"
 200304-0001,2003/04,Liga,,,2003-12-30,,Monte Carlo,Vá Luen,,,,,,,,,RSSSF,macao04,,"placar não conhecido: vitória do Monte Carlo (RSSSF: ""Monte Carlo           bt  Vá Luen""); a tabela conta o resultado sem os gols"
@@ -110,18 +110,18 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200304-0007,2003/04,Liga,,,,,Monte Carlo,Bombeiros,1,0,,,,,,,RSSSF,macao04,,
 200304-0008,2003/04,Liga,,6,,,Polícia de Segurança Pública,Autoridade Monetária,6,1,,,,,,,RSSSF,macao04,,
 200304-0009,2003/04,Liga,,6,,,Monte Carlo,Heng Tai,9,3,,,,,,,RSSSF,macao04,,
-200304-0010,2003/04,Liga,,8,,,Polícia de Segurança Pública,Monte Carlo,1,2,,,,,,,RSSSF,macao04,,"sem a data exata na RSSSF (""[Feb 24,25]"")"
-200304-0011,2003/04,Liga,,8,,,Heng Tai,Bombeiros,3,0,,,,,,,RSSSF,macao04,,"sem a data exata na RSSSF (""[Feb 24,25]"")"
-200304-0012,2003/04,Liga,,8,,,Lam Pak,Vá Luen,1,1,,,,,,,RSSSF,macao04,,"sem a data exata na RSSSF (""[Feb 24,25]"")"
-200304-0013,2003/04,Liga,,8,,,Serviços de Alfândega,Autoridade Monetária,3,1,,,,,,,RSSSF,macao04,,"sem a data exata na RSSSF (""[Feb 24,25]"")"
-200304-0014,2003/04,Liga,,9,,,Serviços de Alfândega,Monte Carlo,,,,,,,,,RSSSF,macao04,,"sem a data exata na RSSSF (""[Mar 2,3]""); placar não conhecido: vitória do Monte Carlo (RSSSF: ""Serviços de Alfândega lt  Monte Carlo""); a tabela conta o resultado sem os gols"
-200304-0015,2003/04,Liga,,9,,,Lam Pak,Polícia de Segurança Pública,,,,,,,,,RSSSF,macao04,,"sem a data exata na RSSSF (""[Mar 2,3]""); placar não conhecido: empate (RSSSF: ""Lam Pak               drw Polícia SP""); a tabela conta o resultado sem os gols"
-200304-0016,2003/04,Liga,,9,,,Heng Tai,Vá Luen,,,,,,,,,RSSSF,macao04,,"sem a data exata na RSSSF (""[Mar 2,3]""); placar não conhecido: vitória do Vá Luen (RSSSF: ""Heng Tai              lt  Vá Luen""); a tabela conta o resultado sem os gols"
-200304-0017,2003/04,Liga,,9,,,Bombeiros,Autoridade Monetária,,,,,,,,,RSSSF,macao04,,"sem a data exata na RSSSF (""[Mar 2,3]""); placar não conhecido: vitória do Autoridade Monetária (RSSSF: ""Bombeiros             lt  Autoridade Monetária""); a tabela conta o resultado sem os gols"
-200304-0018,2003/04,Liga,,10,,,Bombeiros,Monte Carlo,1,0,,,,,,,RSSSF,macao04,,"sem a data exata na RSSSF (""[Mar 8,9]"")"
-200304-0019,2003/04,Liga,,10,,,Polícia de Segurança Pública,Serviços de Alfândega,3,0,,,,,,,RSSSF,macao04,,"sem a data exata na RSSSF (""[Mar 8,9]"")"
-200304-0020,2003/04,Liga,,10,,,Vá Luen,Autoridade Monetária,,,,,,,,,RSSSF,macao04,,"sem a data exata na RSSSF (""[Mar 8,9]""); placar não conhecido: vitória do Vá Luen (RSSSF: ""Vá Luen               bt  Autoridade Monetária""); a tabela conta o resultado sem os gols"
-200304-0021,2003/04,Liga,,10,,,Heng Tai,Lam Pak,,,,,,,,,RSSSF,macao04,,"sem a data exata na RSSSF (""[Mar 8,9]""); placar não conhecido: empate (RSSSF: ""Heng Tai              drw Lam Pak""); a tabela conta o resultado sem os gols"
+200304-0010,2003/04,Liga,,8,,,Polícia de Segurança Pública,Monte Carlo,1,2,,,,,,,RSSSF,macao04,,data entre 24 e 25/02 (a página dá só o intervalo)
+200304-0011,2003/04,Liga,,8,,,Heng Tai,Bombeiros,3,0,,,,,,,RSSSF,macao04,,data entre 24 e 25/02 (a página dá só o intervalo)
+200304-0012,2003/04,Liga,,8,,,Lam Pak,Vá Luen,1,1,,,,,,,RSSSF,macao04,,data entre 24 e 25/02 (a página dá só o intervalo)
+200304-0013,2003/04,Liga,,8,,,Serviços de Alfândega,Autoridade Monetária,3,1,,,,,,,RSSSF,macao04,,data entre 24 e 25/02 (a página dá só o intervalo)
+200304-0014,2003/04,Liga,,9,,,Serviços de Alfândega,Monte Carlo,,,,,,,,,RSSSF,macao04,,"data entre 2 e 3/03 (a página dá só o intervalo); placar não conhecido: vitória do Monte Carlo (RSSSF: ""Serviços de Alfândega lt  Monte Carlo""); a tabela conta o resultado sem os gols"
+200304-0015,2003/04,Liga,,9,,,Lam Pak,Polícia de Segurança Pública,,,,,,,,,RSSSF,macao04,,"data entre 2 e 3/03 (a página dá só o intervalo); placar não conhecido: empate (RSSSF: ""Lam Pak               drw Polícia SP""); a tabela conta o resultado sem os gols"
+200304-0016,2003/04,Liga,,9,,,Heng Tai,Vá Luen,,,,,,,,,RSSSF,macao04,,"data entre 2 e 3/03 (a página dá só o intervalo); placar não conhecido: vitória do Vá Luen (RSSSF: ""Heng Tai              lt  Vá Luen""); a tabela conta o resultado sem os gols"
+200304-0017,2003/04,Liga,,9,,,Bombeiros,Autoridade Monetária,,,,,,,,,RSSSF,macao04,,"data entre 2 e 3/03 (a página dá só o intervalo); placar não conhecido: vitória do Autoridade Monetária (RSSSF: ""Bombeiros             lt  Autoridade Monetária""); a tabela conta o resultado sem os gols"
+200304-0018,2003/04,Liga,,10,,,Bombeiros,Monte Carlo,1,0,,,,,,,RSSSF,macao04,,data entre 8 e 9/03 (a página dá só o intervalo)
+200304-0019,2003/04,Liga,,10,,,Polícia de Segurança Pública,Serviços de Alfândega,3,0,,,,,,,RSSSF,macao04,,data entre 8 e 9/03 (a página dá só o intervalo)
+200304-0020,2003/04,Liga,,10,,,Vá Luen,Autoridade Monetária,,,,,,,,,RSSSF,macao04,,"data entre 8 e 9/03 (a página dá só o intervalo); placar não conhecido: vitória do Vá Luen (RSSSF: ""Vá Luen               bt  Autoridade Monetária""); a tabela conta o resultado sem os gols"
+200304-0021,2003/04,Liga,,10,,,Heng Tai,Lam Pak,,,,,,,,,RSSSF,macao04,,"data entre 8 e 9/03 (a página dá só o intervalo); placar não conhecido: empate (RSSSF: ""Heng Tai              drw Lam Pak""); a tabela conta o resultado sem os gols"
 2005-0001,2005,Liga,,1,2005-01-04,,Serviços de Alfândega,Vá Luen,2,2,,,,,,,RSSSF,macao05,,
 2005-0002,2005,Liga,,1,2005-01-04,,Monte Carlo,Heng Tai,4,2,,,,,,,RSSSF,macao05,,
 2005-0003,2005,Liga,,1,2005-01-07,,Kuan Tai,Polícia de Segurança Pública,0,3,,,,,,,RSSSF,macao05,,
@@ -184,15 +184,15 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0004,2006,Liga,,1,,,MFA Development,Kin Chong,0,4,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[dates?]"")"
 2006-0005,2006,Liga,,1,,,Hoi Fan,Serviços de Alfândega,0,1,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[dates?]"")"
 2006-0006,2006,Liga,,2,2006-02-09,,Serviços de Alfândega,Kuan Tai,0,2,,,,,,,RSSSF,macao06,,
-2006-0007,2006,Liga,,2,,,Kin Chong,Lam Pak,0,1,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[Feb 8?]"")"
-2006-0008,2006,Liga,,2,,,Monte Carlo,Heng Tai,7,3,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[Feb 8?]"")"
-2006-0009,2006,Liga,,2,,,Polícia de Segurança Pública,MFA Development,2,0,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[Feb 8?]"")"
-2006-0010,2006,Liga,,2,,,Vá Luen,Hoi Fan,0,0,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[Feb 8?]"")"
-2006-0011,2006,Liga,,3,,,Lam Pak,MFA Development,2,2,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[Feb 15-18]"")"
-2006-0012,2006,Liga,,3,,,Kuan Tai,Vá Luen,2,2,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[Feb 15-18]"")"
-2006-0013,2006,Liga,,3,,,Heng Tai,Kin Chong,3,2,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[Feb 15-18]"")"
-2006-0014,2006,Liga,,3,,,Hoi Fan,Monte Carlo,1,4,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[Feb 15-18]"")"
-2006-0015,2006,Liga,,3,,,Serviços de Alfândega,Polícia de Segurança Pública,0,3,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[Feb 15-18]"")"
+2006-0007,2006,Liga,,2,2006-02-08,,Kin Chong,Lam Pak,0,1,,,,,,,RSSSF,macao06,,data incerta (a página: 08/02?)
+2006-0008,2006,Liga,,2,2006-02-08,,Monte Carlo,Heng Tai,7,3,,,,,,,RSSSF,macao06,,data incerta (a página: 08/02?)
+2006-0009,2006,Liga,,2,2006-02-08,,Polícia de Segurança Pública,MFA Development,2,0,,,,,,,RSSSF,macao06,,data incerta (a página: 08/02?)
+2006-0010,2006,Liga,,2,2006-02-08,,Vá Luen,Hoi Fan,0,0,,,,,,,RSSSF,macao06,,data incerta (a página: 08/02?)
+2006-0011,2006,Liga,,3,,,Lam Pak,MFA Development,2,2,,,,,,,RSSSF,macao06,,data entre 15 e 18/02 (a página dá só o intervalo)
+2006-0012,2006,Liga,,3,,,Kuan Tai,Vá Luen,2,2,,,,,,,RSSSF,macao06,,data entre 15 e 18/02 (a página dá só o intervalo)
+2006-0013,2006,Liga,,3,,,Heng Tai,Kin Chong,3,2,,,,,,,RSSSF,macao06,,data entre 15 e 18/02 (a página dá só o intervalo)
+2006-0014,2006,Liga,,3,,,Hoi Fan,Monte Carlo,1,4,,,,,,,RSSSF,macao06,,data entre 15 e 18/02 (a página dá só o intervalo)
+2006-0015,2006,Liga,,3,,,Serviços de Alfândega,Polícia de Segurança Pública,0,3,,,,,,,RSSSF,macao06,,data entre 15 e 18/02 (a página dá só o intervalo)
 2006-0016,2006,Liga,,4,2006-04-29,,Polícia de Segurança Pública,Lam Pak,0,2,,,,,,,RSSSF,macao06,,
 2006-0017,2006,Liga,,4,,,Kin Chong,Hoi Fan,2,2,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[dates?]"")"
 2006-0018,2006,Liga,,4,,,Monte Carlo,Kuan Tai,5,0,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[dates?]"")"
@@ -214,10 +214,10 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0034,2006,Liga,,7,,,Vá Luen,Kin Chong,1,0,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[dates?]"")"
 2006-0035,2006,Liga,,7,,,Hoi Fan,Heng Tai,4,2,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[dates?]"")"
 2006-0036,2006,Liga,,8,2006-03-25,,Serviços de Alfândega,Lam Pak,1,4,,,,,,,RSSSF,macao06,,
-2006-0037,2006,Liga,,8,,,Monte Carlo,Kin Chong,3,1,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[Mar 25,26]"")"
-2006-0038,2006,Liga,,8,,,Vá Luen,MFA Development,3,1,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[Mar 25,26]"")"
-2006-0039,2006,Liga,,8,,,Polícia de Segurança Pública,Hoi Fan,1,0,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[Mar 25,26]"")"
-2006-0040,2006,Liga,,8,,,Kuan Tai,Heng Tai,1,1,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[Mar 25,26]"")"
+2006-0037,2006,Liga,,8,,,Monte Carlo,Kin Chong,3,1,,,,,,,RSSSF,macao06,,data entre 25 e 26/03 (a página dá só o intervalo)
+2006-0038,2006,Liga,,8,,,Vá Luen,MFA Development,3,1,,,,,,,RSSSF,macao06,,data entre 25 e 26/03 (a página dá só o intervalo)
+2006-0039,2006,Liga,,8,,,Polícia de Segurança Pública,Hoi Fan,1,0,,,,,,,RSSSF,macao06,,data entre 25 e 26/03 (a página dá só o intervalo)
+2006-0040,2006,Liga,,8,,,Kuan Tai,Heng Tai,1,1,,,,,,,RSSSF,macao06,,data entre 25 e 26/03 (a página dá só o intervalo)
 2006-0041,2006,Liga,,9,,,Monte Carlo,MFA Development,5,0,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[dates?]"")"
 2006-0042,2006,Liga,,9,,,Vá Luen,Lam Pak,1,1,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[dates?]"")"
 2006-0043,2006,Liga,,9,,,Kuan Tai,Hoi Fan,1,3,,,,,,,RSSSF,macao06,,"sem a data exata na RSSSF (""[dates?]"")"
@@ -831,7 +831,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2014-0044,2014,Liga,,11,2014-05-04,,MFA Development,Sporting de Macau,0,1,,,,,,,RSSSF,macao2014,,
 2014-0045,2014,Liga,,12,2014-05-10,,Lai Chi,Ka I,3,4,,,,,,,RSSSF,macao2014,,
 2014-0046,2014,Liga,,12,2014-05-10,,Monte Carlo,Benfica de Macau,1,1,,,,,,,RSSSF,macao2014,,
-2014-0047,2014,Liga,,12,2014-06-04,,MFA Development,Polícia de Segurança Pública,0,5,,,,,,,RSSSF,macao2014,,"jogo interrompido e completado depois (RSSSF: ""[remaining time]""); o placar final"
+2014-0047,2014,Liga,,12,2014-05-11,,MFA Development,Polícia de Segurança Pública,0,5,,,,,,,RSSSF,macao2014,,"suspenso em 11/05/2014 e completado em 04/06/2014 (RSSSF: ""[remaining time]""); o placar é o final"
 2014-0048,2014,Liga,,12,2014-06-04,,Sporting de Macau,Kei Lun,6,0,,,,,,,RSSSF,macao2014,,
 2014-0049,2014,Liga,,13,2014-05-17,,Monte Carlo,Ka I,2,2,,,,,,,RSSSF,macao2014,,
 2014-0050,2014,Liga,,13,2014-05-17,,Must IPO,Lai Chi,1,1,,,,,,,RSSSF,macao2014,,
@@ -1565,7 +1565,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2023-0049,2023,Liga,,13,2023-06-10,,Ka I,Toi Seng,4,0,,,,,,,RSSSF,macao2023,,
 2023-0050,2023,Liga,,13,2023-06-11,,Ching Fung,Sporting de Macau,6,1,,,,,,,RSSSF,macao2023,,
 2023-0051,2023,Liga,,13,2023-06-11,,Lun Lok,Must IPO,0,2,,,,,,,RSSSF,macao2023,,
-2023-0052,2023,Liga,,13,2023-07-01,,Hang Sai,Monte Carlo,0,4,,,,,,,RSSSF,macao2023,,"jogo interrompido e completado depois (RSSSF: ""[remaining 53']""); o placar final"
+2023-0052,2023,Liga,,13,2023-06-10,,Hang Sai,Monte Carlo,0,4,,,,,,,RSSSF,macao2023,,"suspenso em 10/06/2023 e completado em 01/07/2023 (RSSSF: ""[remaining 53']""); o placar é o final"
 2023-0053,2023,Liga,,14,2023-06-24,,Benfica de Macau,Ka I,11,0,,,,,,,RSSSF,macao2023,,
 2023-0054,2023,Liga,,14,2023-06-24,,Must IPO,Hang Sai,4,0,,,,,,,RSSSF,macao2023,,
 2023-0055,2023,Liga,,14,2023-06-25,,Toi Seng,Lun Lok,1,2,,,,,,,RSSSF,macao2023,,
