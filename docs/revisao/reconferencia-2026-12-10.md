@@ -770,3 +770,15 @@ Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-br
 
 `achados.csv` em 30/12 (13): 3805 achados, 494 abertos (55 altos, 166 médios, 273 baixos), 2783 corrigidos, 526 `nao-e-erro`, 2 `sem-prova`.
 Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-brasil 68, inventario 39, coleta-sulamerica 34, coleta-africa 20, coleta-concacaf 6.
+
+## 45. Inventário: 2ª reconferência, cdedbc9c2 (30/12/2026)
+
+- **IT1 (as linhas) e IT2 (a ordem, o código e o guia):** dos 39 ids, 37 corrigidos (os 6 altos); abertos INVU1-014 e INVR-012
+  (do Guilherme: a D-279 no plano). Nenhuma regressão de linha; a ordem refeita com o código do commit sai igual à publicada.
+  Achados novos RC5-554 a 563 (1 alto: La Paz 1954-1957 já no bol-1 como Torneo Integrado; 2 médios: a Série B caiu de camada,
+  a COPA_EPOCA incompleta).
+- **Parecer:** UEFA, CAF, AFC, CONCACAF, OFC e MUNDO prontos para ser a base da coleta; a CONMEBOL depois do RC5-554. Roteiro:
+  `revisao/RC6/brutos/brief-inv-reconf2-30-12.md`. Recado: 30/12 ao inventário (3º).
+
+`achados.csv` em 30/12 (14): 3815 achados: 467 abertos (50 altos, 159 médios, 258 baixos), 2820 corrigidos, 526 `nao-e-erro`, 2 `sem-prova`.
+Abertos por dono: coleta-europa 141, coleta-asia 114, banco-painel 72, coleta-brasil 68, coleta-sulamerica 34, coleta-africa 20, inventario 12, coleta-concacaf 6.
