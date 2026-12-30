@@ -38,7 +38,7 @@ import transfermarkt as TM  # noqa: E402
 from campeoes_wiki import lista  # noqa: E402
 from clubes_irn import CIDADE_POR_ANO, CLUBES, clube  # noqa: E402
 from explicacoes import (AWD, DATA_EXTRA, DATA_RSSSF, GOLS_EXTRA, JOGO_CORRIGE, JOGOS_EXTRA, MANDO_RSSSF, PENALTIS,  # noqa: E402
-                         TABELA_RSSSF, ARTILHEIRO_EN)
+                         TABELA_RSSSF, ARTILHEIRO_EN, GRAFIA_RSSSF)
 
 RAIZ = AQUI.parent.parent
 DADOS = RAIZ / "data" / "coleta" / "irn-1"
@@ -283,7 +283,7 @@ def edicao(of: dict) -> dict:
     # autores (RSSSF)
     for j in liga:
         if j["fonte"] == "RSSSF" and j["autores"] and j["gm"] is not None:
-            j["gols"], txt = autores(j)
+            j["gols"], txt = autores(j, fim)
             if txt and not j["gols"]:
                 j["gols_texto"] = txt
     # autores e data do mata-mata pelas Wikipédias (pendência de fonte 1): só a lista que soma o placar
@@ -333,7 +333,7 @@ def edicao(of: dict) -> dict:
     return r
 
 
-def autores(j: dict) -> tuple[list[dict], str]:
+def autores(j: dict, fim: int) -> tuple[list[dict], str]:
     a = F.ler_rsssf.autores(j["autores"], j["gm"], j["gv"])
     if not a:
         return [], j["autores"].strip("[] ")
@@ -343,6 +343,7 @@ def autores(j: dict) -> tuple[list[dict], str]:
     if len(gols) != j["gm"] + j["gv"] or sum(1 for g in gols if g["clube"] == j["mandante"]) != j["gm"]:
         return [], j["autores"].strip("[] ")
     for g in gols:
+        g["jogador"] = GRAFIA_RSSSF.get((fim, g["clube"], g["jogador"]), g["jogador"])   # RC5-351 (explicacoes.py)
         if g["minuto"] is not None and g["minuto"] > 90:
             g["minuto"], g["acrescimo"] = 90, g["minuto"] - 90
     return gols, ""

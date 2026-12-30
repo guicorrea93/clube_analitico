@@ -64,6 +64,9 @@ def texto(fim: int) -> str:
             t = b.decode("utf-16") if b[:2] in (b"\xff\xfe", b"\xfe\xff") else b.decode("latin-1")
             t = html.unescape(re.sub(r"<[^>]+>", "", t)).replace("\r", "").replace("\t", "    ")
             t = t.replace("\x96", "-")   # travessão do Windows ("Pas Tehran  4–2 Taj Abadan", iran70)
+            # os outros bytes 0x80-0x9f são do cp1252, não do latin-1 (RC5-350: "Anis Me\x9aanovic" de iran06 = Mešanović);
+            # nas páginas do Irã só há o 0x96 (acima) e o 0x9a (iran06, 2 vezes)
+            t = re.sub("[\x80-\x9f]", lambda m: bytes([ord(m.group())]).decode("cp1252", "ignore") or m.group(), t)
             t = re.sub(r"(?m)^(\s*\[[^\]\n]*)\}\s*$", r"\1]", t)   # "[... att: 50}" (2000/01): fecha com "]"
             for (ano, _), (antes, depois, _motivo) in CONSERTA_TEXTO.items():
                 if ano == fim:

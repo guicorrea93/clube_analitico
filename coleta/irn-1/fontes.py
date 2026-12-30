@@ -55,8 +55,9 @@ def _penaltis(obs: str) -> tuple[int | None, int | None]:
 
 
 def _publico(autores: str) -> tuple[int | None, str]:
-    """"[Sattar Hamedani 29, 41; att:20,000]" -> (20000, "[Sattar Hamedani 29, 41]")."""
-    m = re.search(r"[;,]?\s*att\s*:\s*([\d,.]+)", autores or "")
+    """"[Sattar Hamedani 29, 41; att:20,000]" -> (20000, "[Sattar Hamedani 29, 41]"). Também sem os dois-pontos ("... Riahi
+    88 - att 2,000]", iran00, 2000-0149 Foolad x Tractor; RC5-349): sem isso o público era lido como gol e os autores caíam."""
+    m = re.search(r"[;,]?\s*(?<![A-Za-z])att\s*:?\s*(\d[\d,.]*)", autores or "")
     if not m:
         return None, autores
     n = int(re.sub(r"\D", "", m.group(1)) or 0) or None

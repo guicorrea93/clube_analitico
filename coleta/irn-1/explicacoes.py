@@ -207,3 +207,19 @@ ARTILHEIRO_EN = {
     2023: (13, ("Moghanlou",)), 2024: (16, ("Moghanlou",)), 2025: (14, ("Hosseinzadeh",)),
     2026: (11, ("Hosseinzadeh",)),
 }
+
+# RC5-351 (revisão de 29/12/2026): o mesmo jogador escrito de jeitos diferentes nos autores da RSSSF, no mesmo clube e
+# temporada: (ano em que a temporada termina, clube, grafia da página) -> grafia que fica. Só com prova:
+# - 2000/01 Saipa: "Behnam Abolghasempour" (3 gols), "Abolghasempoor" (1), "ABolghasempoor" (1) e "Abolghasempur" (1)
+#   somam 6, os gols que a lista "Topscorers" da mesma página (iran01) dá a "Behnam Abolghasempour (Saipa)"; fica a
+#   grafia da lista;
+# - 2003/04 Bargh Shiraz "mansouri" e Pas Tehran "bayatinia" (iran04): só a maiúscula muda (regra de junção).
+# "Amin Musavi" (1) e "Seyyed-Amin Musavi" (2), Sepahan 2000/01, ficam separados: nenhuma fonte prova que são o mesmo
+# jogador (a lista de artilheiros da página não chega a 3 gols; a Wikipédia en da temporada não tem os autores).
+GRAFIA_RSSSF = {
+    (2001, "Saipa", "Behnam Abolghasempoor"): "Behnam Abolghasempour",
+    (2001, "Saipa", "Behnam ABolghasempoor"): "Behnam Abolghasempour",
+    (2001, "Saipa", "Behnam Abolghasempur"): "Behnam Abolghasempour",
+    (2004, "Bargh Shiraz", "mansouri"): "Mansouri",
+    (2004, "Pas Tehran", "bayatinia"): "Bayatinia",
+}

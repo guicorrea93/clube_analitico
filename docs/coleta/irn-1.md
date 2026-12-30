@@ -58,7 +58,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 
 **Edições sem jogos:** 11 (1973/74, 1974/75, 1975/76, 1976/77, 1977/78, 1978/79, 1991/92, 1993/94, 1995/96, 1996/97, 1997/98).
 
-**Resumo:** 6756 jogos, 13465 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 6756 jogos, 13468 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -79,7 +79,7 @@ placares do ogol contra os da RSSSF; o campeão e o vice em duas fontes.
 | 1996/97 | 16 | 0 | 0 | 0 | nenhuma | Persepolis | Bahman |
 | 1997/98 | 15 | 0 | 0 | 0 | nenhuma | Esteghlal | Pas Tehran |
 | 1998/99 | 16 | 240 | 521 | 0 | RSSSF | Persepolis | Esteghlal |
-| 1999/00 | 14 | 182 | 425 | 133 | RSSSF | Persepolis | Esteghlal |
+| 1999/00 | 14 | 182 | 425 | 136 | RSSSF | Persepolis | Esteghlal |
 | 2000/01 | 12 | 132 | 317 | 248 | RSSSF | Esteghlal | Persepolis |
 | 2001/02 | 14 | 182 | 382 | 380 | RSSSF | Persepolis | Esteghlal |
 | 2002/03 | 14 | 182 | 402 | 45 | RSSSF | Sepahan | Pas Tehran |
