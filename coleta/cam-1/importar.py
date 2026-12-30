@@ -14,6 +14,11 @@
   placares; os placares que ficam contra a matriz de resultados da Wikipédia (2016 em diante). O Soccerway e o
   globalsportsarchive (conferir_sw_gsa.py, 26/12/2026) não decidem o mando de 2009, 2011 e 2014 (copiam a RSSSF ou o
   ogol); dão a data de um jogo de 2011 (explicacoes.JOGO_CORRIGE; o jogo fica na ordem e no id da data antiga).
+- Regras comuns (30/12/2026): D-259 (explicacoes.SUSPENSO: o jogo suspenso e completado depois é um jogo só, com o placar
+  final, a data do início e "suspenso em ... e completado em ..."; 2015 e 2020; a ordem e o id pela data de antes); a
+  ordem da classificação (D-263) já seguia a regra (uma tabela só na primeira fase; os semifinalistas sem a disputa do 3º
+  lugar pela ordem dela); D-246 e D-258: nenhum caso (o "?" das páginas fica em intervalos, já sem data pela D-228, e num
+  jogo sem placar de 2008 que não entra).
 - D-228 (25/12/2026): jogo sob cabeçalho de vários dias da RSSSF ("Round 6 [Jul 16,17]", "[Jul 25-Aug 1]") fica sem data,
   com "data entre 16 e 17/07 (a página dá só o intervalo)" na observação; com o dia pelo ogol (o mesmo par e placar,
   dentro do intervalo) quando houver. O 1º dia fica só por dentro (a ordem e os ids dos jogos não mudam). 33 jogos: 2005
@@ -37,7 +42,7 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_cam import CLUBES, clube  # noqa: E402
-from explicacoes import AWD, AWD_SEM_GOLS, JOGO_CORRIGE, OGOL_CORRIGE, TABELA_RSSSF, TEXTO_TEMPORADA  # noqa: E402
+from explicacoes import AWD, AWD_SEM_GOLS, JOGO_CORRIGE, OGOL_CORRIGE, SUSPENSO, TABELA_RSSSF, TEXTO_TEMPORADA  # noqa: E402
 from ler_rsssf import anos, entre  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -638,6 +643,7 @@ def main() -> None:
         if r["of"].get("vice_motivo"):
             r["obs"].append("vice: " + r["of"]["vice_motivo"])
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
+    n_susp = 0   # D-259: os jogos de explicacoes.SUSPENSO achados
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
         of, tp = r["of"], r["tp"]
@@ -674,6 +680,12 @@ def main() -> None:
                 obs.append(entre(*j["entre"]) if not dia else
                            entre(*j["entre"]).replace(" (a página dá só o intervalo)", "") + " na página; o dia é o do ogol (o mesmo "
                            "jogo, com o mesmo placar)")
+            susp = SUSPENSO.get((tp, j["mandante"], j["visitante"], j["data"]))
+            if susp:   # D-259: a data do início (a ordem e o id ficam pela data de antes)
+                data = susp[0]
+                br = lambda d: f"{d[8:]}/{d[5:7]}/{d[:4]}"
+                obs.append(f"suspenso em {br(susp[0])} e completado em {br(susp[1])}")
+                n_susp += 1
             if j["prorrogacao"]:
                 obs.append("com prorrogação")
             if j["pm"] is not None:
@@ -763,6 +775,8 @@ def main() -> None:
     escrever("edicoes", ["temporada", "ano_inicio", "ano_fim", "nome_oficial", "num_clubes", "pontos_vitoria", "formato", "campeao",
                          "vice", "co_campeao", "fontes", "observacao"], ed_l)
     escrever("fases", ["temporada", "ordem", "fase", "tipo", "num_grupos", "formato_serie", "criterio"], fa_l)
+    if not so and n_susp != len(SUSPENSO):
+        print(f"AVISO: D-259, {n_susp} dos {len(SUSPENSO)} jogos de explicacoes.SUSPENSO achados")
     escrever("partidas", ["id", "temporada", "fase", "grupo", "rodada", "data", "hora", "mandante", "visitante", "gols_mandante",
                           "gols_visitante", "penaltis_mandante", "penaltis_visitante", "resultado_especial", "estadio", "cidade",
                           "publico", "fonte", "fonte_id", "gols_texto", "observacao"], pa_l)

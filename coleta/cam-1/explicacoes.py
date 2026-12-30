@@ -96,3 +96,14 @@ TEXTO_TEMPORADA: dict = {
     "2022": "fase regular em três turnos (8 clubes, 21 rodadas) e o Top-4 em turno único, com os pontos acumulados; Phnom Penh Crown e Visakha empatados em 52 pontos, decidido pelo confronto direto (RSSSF, entre colchetes)",
     "2025/26": "o Ministry of Interior FA passou a se chamar MOI Kompong Dewa (nova direção; a sede em Sihanoukville)",
 }
+# D-259 (29/12/2026; aplicada em 30/12/2026): o jogo suspenso e completado depois, do minuto em que parou ("X abd Y
+# [abandoned at 0-0 in 25']" e, no outro dia, "X 1-1 Y [remaining 65']"), é um jogo só, com o placar final, a data do
+# início e a nota "suspenso em ... e completado em ..."; a ordem e o id seguem a data de antes (a do complemento). Chave
+# (temporada, mandante, visitante, data de antes) -> (início, fim). Não entram o "[replay]" (2020, segunda fase, Asia Euro
+# United x Soltilo Angkor) e o abandonado sem complemento na página (2008, Phnom Penh Empire x Kirivong Sok Sen Chey)
+SUSPENSO: dict = {
+    # "National Police Commissary abd Phnom Penh Crown [abandoned at 0-0 in 25' due to heavy rain]" (Aug 1)
+    ("2015", "MOI Kompong Dewa", "Phnom Penh Crown", "2015-08-02"): ("2015-08-01", "2015-08-02"),
+    # "Asia Euro United abd Boeung Ket [abandoned at 0-0 after 20' due to heavy rain]" (Aug 16)
+    ("2020", "Asia Euro United", "Boeung Ket", "2020-08-17"): ("2020-08-16", "2020-08-17"),
+}
