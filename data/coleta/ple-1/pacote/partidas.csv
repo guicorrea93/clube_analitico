@@ -346,7 +346,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0045,2009/10,Liga,,8,2009-10-25,,Markaz Tulkarm,Taraji Wadi Al-Nes,1,2,,,,,,,RSSSF,pales2010,,
 200910-0046,2009/10,Liga,,8,2009-10-25,,Thaqafi Tulkarm,Shabab Al-Khadr,3,2,,,,,,,RSSSF,pales2010,,
 200910-0047,2009/10,Liga,,5,2009-10-27,,Beit Ummar,Shabab Al-Khalil,0,6,,,,,,,RSSSF,pales2010,,"jogo de novo (RSSSF: ""[replay]""); o primeiro jogo, abandonado ou anulado, fica fora"
-200910-0048,2009/10,Liga,,7,2009-10-30,,Thaqafi Tulkarm,Shabab Al-Dhahiriya,1,1,,,,,,,RSSSF,pales2010,,
+200910-0048,2009/10,Liga,,7,2009-10-30,,Thaqafi Tulkarm,Shabab Al-Dhahiriya,1,1,,,,,,,RSSSF,pales2010,,data incerta (a página: 30/10?)
 200910-0049,2009/10,Liga,,9,2009-10-31,,Beit Ummar,Shabab Al-Khadr,1,0,,,,,,,RSSSF,pales2010,,
 200910-0050,2009/10,Liga,,9,2009-10-31,,Markaz Tulkarm,Shabab Al-Ubeidieh,3,1,,,,,,,RSSSF,pales2010,,
 200910-0051,2009/10,Liga,,9,2009-10-31,,Taraji Wadi Al-Nes,Shabab Al-Khalil,0,1,,,,,,,RSSSF,pales2010,,
@@ -417,8 +417,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 200910-0116,2009/10,Liga,,20,2010-03-26,,Shabab Al-Dhahiriya,Mosaset Al-Bireh,1,1,,,,,,,RSSSF,pales2010,,
 200910-0117,2009/10,Liga,,20,2010-03-27,,Shabab Al-Ubeidieh,Markaz Tulkarm,3,3,,,,,,,RSSSF,pales2010,,
 200910-0118,2009/10,Liga,,20,2010-03-27,,Markaz Shabab Al-Am'ari,Jabal Al-Mukaber,0,1,,,,,,,RSSSF,pales2010,,
-200910-0119,2009/10,Liga,,20,2010-03-30,,Thaqafi Tulkarm,Hilal Al-Quds,0,2,,,,,,,RSSSF,pales2010,,
-200910-0120,2009/10,Liga,,20,2010-03-30,,Shabab Al-Khadr,Beit Ummar,3,5,,,,,,,RSSSF,pales2010,,
+200910-0119,2009/10,Liga,,20,2010-03-30,,Thaqafi Tulkarm,Hilal Al-Quds,0,2,,,,,,,RSSSF,pales2010,,data incerta (a página: 30/03?)
+200910-0120,2009/10,Liga,,20,2010-03-30,,Shabab Al-Khadr,Beit Ummar,3,5,,,,,,,RSSSF,pales2010,,data incerta (a página: 30/03?)
 200910-0121,2009/10,Liga,,21,2010-04-02,,Shabab Al-Khalil,Shabab Al-Ubeidieh,5,1,,,,,,,RSSSF,pales2010,,
 200910-0122,2009/10,Liga,,21,2010-04-02,,Shabab Al-Khadr,Shabab Al-Dhahiriya,1,4,,,,,,,RSSSF,pales2010,,
 200910-0123,2009/10,Liga,,21,2010-04-02,,Jabal Al-Mukaber,Mosaset Al-Bireh,2,3,,,,,,,RSSSF,pales2010,,
@@ -1348,7 +1348,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201819-0123,2018/19,Liga,,21,2019-04-25,,Thaqafi Tulkarm,Jabal Al-Mukaber,3,2,,,,,,,RSSSF,pales2019,,
 201819-0124,2018/19,Liga,,21,2019-04-25,,Mosaset Al-Bireh,Ahli Al-Khalil,0,1,,,,,,,RSSSF,pales2019,,
 201819-0125,2018/19,Liga,,21,2019-04-25,,Shabab Al-Dhahiriya,Shabab Al-Khalil,0,2,,,,,,,RSSSF,pales2019,,
-201819-0126,2018/19,Liga,,20,2019-04-30,,Ahli Al-Khalil,Markaz Balata,1,0,,,,,,,RSSSF,pales2019,,"o resto do jogo abandonado, jogado em outro dia (RSSSF: ""[remaining time]""); o placar é o final"
+201819-0126,2018/19,Liga,,20,2019-04-22,,Ahli Al-Khalil,Markaz Balata,1,0,,,,,,,RSSSF,pales2019,,"suspenso em 22/04/2019 e completado em 30/04/2019 (RSSSF: ""[remaining time]""); o placar é o final"
 201819-0127,2018/19,Liga,,22,2019-05-02,,Shabab Al-Samu,Mosaset Al-Bireh,5,5,,,,,,,RSSSF,pales2019,,
 201819-0128,2018/19,Liga,,22,2019-05-03,,Shabab Al-Dhahiriya,Markaz Shabab Al-Am'ari,1,1,,,,,,,RSSSF,pales2019,,
 201819-0129,2018/19,Liga,,22,2019-05-04,,Ahli Al-Khalil,Thaqafi Tulkarm,1,2,,,,,,,RSSSF,pales2019,,
@@ -1420,7 +1420,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 201920-0063,2019/20,Liga,,11,2019-12-28,,Mosaset Al-Bireh,Ahli Al-Khalil,0,0,,,,,,,RSSSF,pales2020,,
 201920-0064,2019/20,Liga,,11,2019-12-28,,Al-Quwaat Al-Falistinia,Shabab Al-Samu,1,5,,,,,,,RSSSF,pales2020,,
 201920-0065,2019/20,Liga,,11,2019-12-29,,Ahli Qalqilya,Hilal Al-Quds,0,1,,,,,,,RSSSF,pales2020,,
-201920-0066,2019/20,Liga,,11,2019-12-31,,Thaqafi Tulkarm,Markaz Shabab Al-Am'ari,1,1,,,,,,,RSSSF,pales2020,,"o resto do jogo abandonado, jogado em outro dia (RSSSF: ""[second half]""); o placar é o final"
+201920-0066,2019/20,Liga,,11,2019-12-29,,Thaqafi Tulkarm,Markaz Shabab Al-Am'ari,1,1,,,,,,,RSSSF,pales2020,,"suspenso em 29/12/2019 e completado em 31/12/2019 (RSSSF: ""[second half]""); o placar é o final"
 201920-0067,2019/20,Liga,,12,2020-01-29,,Mosaset Al-Bireh,Shabab Al-Khalil,0,0,,,,,,,RSSSF,pales2020,,
 201920-0068,2019/20,Liga,,12,2020-01-29,,Ahli Al-Khalil,Markaz Balata,1,1,,,,,,,RSSSF,pales2020,,
 201920-0069,2019/20,Liga,,12,2020-01-29,,Ahli Qalqilya,Taraji Wadi Al-Nes,0,1,,,,,,,RSSSF,pales2020,,

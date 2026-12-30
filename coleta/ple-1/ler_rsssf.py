@@ -45,6 +45,11 @@ L = r"[^\W\d_]"   # letra
 NOME = rf"(?:{L}|')[\w'.,&()/\" -]*?[\w.)'\"]"
 JOGO = re.compile(rf"^\s*({NOME})\s+(\d+)\s*-\s*(\d+)\s+({NOME})(?:\s{{2,}}|\s*\[|\s*\(|\s*:|\s*$)(.*)$")
 AWD = re.compile(rf"^\s*({NOME})\s+(?:awd|w/o)\s+({NOME})\s*(\[.*)$")
+# o jogo abandonado ("Ahli Al-Khalil   abd Markaz Balata   [abandoned at 1-0 in second half]"): o dia fica guardado para
+# o resto do jogo, jogado depois ("[remaining time]", "[second half]"; D-259, 30/12/2026)
+ABD = re.compile(rf"^\s*({NOME})\s+abd\s+({NOME})\s*(\[.*)?$")
+# o dia marcado como incerto no cabeçalho ("[Oct 30?]"; D-246, 30/12/2026)
+INCERTA = re.compile(r"\[\s*[A-Za-z]{3}[a-z]*\.?\s+\d{1,2}\s*\?")
 NOME_T = rf"(?:{L}|')(?:{L}|['.,&()/\" -]|(?<=[\w -])\d)*?(?:{L}|[.)'\"]|(?<=[\w -])\d)"
 TABELA = re.compile(rf"^\s*(\d+|-)\.\s*({NOME_T})#?\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*-\s*(\d+)\s+(-?\d+)\s*(.*)$")
 TABELA_SEM_POS = re.compile(rf"^\s{{2,}}({NOME_T})\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*-\s*(\d+)\s+(-?\d+)\s*(.*)$")
@@ -124,6 +129,8 @@ def pagina(tp: str) -> dict:
     tabelas, jogos = [], []
     secao, data, bloco = "", None, ""
     virou = False   # a página já passou por uma data de janeiro a junho
+    incerta = ""   # "30/10?": o dia do cabeçalho com "?" (D-246)
+    abd: dict = {}   # (mandante, visitante) do jogo abandonado -> o dia dele (D-259)
     i = 0
 
     def ler_data(s: str) -> str | None:
@@ -167,6 +174,9 @@ def pagina(tp: str) -> dict:
                               "linha": s, "autores": "", "gm": int(dado.group(1)), "gv": int(dado.group(2)), "awd": True,
                               "campo": (int(campo.group(1)), int(campo.group(2))) if campo else None})
             continue
+        b = ABD.match(linha)
+        if b:
+            abd[(b.group(1).strip(), b.group(2).strip())] = data
         j = JOGO.match(linha)
         if j and re.match(r"(?i)^\s*(rounds?|till)\b", linha):
             j = None
@@ -179,11 +189,15 @@ def pagina(tp: str) -> dict:
             obs = j.group(5).strip()
             jogos.append({"secao": secao, "bloco": bloco, "fora": False, "data": proprio or data,
                           "mandante": j.group(1).strip(), "visitante": j.group(4).strip(), "obs": obs, "linha": s,
-                          "autores": "", "gm": int(j.group(2)), "gv": int(j.group(3)), "awd": False, "campo": None})
+                          "autores": "", "gm": int(j.group(2)), "gv": int(j.group(3)), "awd": False, "campo": None,
+                          "incerta": "" if proprio else incerta,
+                          "inicio": abd.get((j.group(1).strip(), j.group(4).strip())) if
+                          re.search(r"(?i)^\[?(remaining time|second half)\]?$", obs) else None})
             continue
         d = ler_data(s)
         if d:
             data = d
+            incerta = f"{d[8:]}/{d[5:7]}?" if INCERTA.search(s) else ""
             cab = re.sub(r"\[[^\]]*\]", "", s).strip()
             if cab and not cab.startswith("["):
                 secao = cab
@@ -191,7 +205,7 @@ def pagina(tp: str) -> dict:
                     bloco = cab
             continue
         if SEM_DATA.match(s):
-            data = None
+            data, incerta = None, ""
             continue
         if s.startswith("["):
             continue
@@ -201,7 +215,7 @@ def pagina(tp: str) -> dict:
                 and (s[:1].isupper() or s[:1].isdigit())):
             secao = s
             if re.match(r"(?i)^(round|week|matchday|playoff|championship)", s):
-                data = None
+                data, incerta = None, ""
             if not re.match(r"(?i)^(round|week|final table|tables?|halfway|table at|table:)", s):
                 bloco = s
     return {"tabelas": tabelas, "jogos": jogos, "cruzadas": []}

@@ -83,7 +83,15 @@ def rsssf_jogos(tp: str) -> list[dict]:
         if re.search(r"(?i)result (apparently )?stood", o):
             saida[-1]["obs"].append(f"abandonado, com o resultado mantido (RSSSF: \"{o}\")")
         if re.search(r"(?i)^remaining time$|^second half$", o):
-            saida[-1]["obs"].append(f"o resto do jogo abandonado, jogado em outro dia (RSSSF: \"[{o}]\"); o placar é o final")
+            ini, fim = j.get("inicio"), saida[-1]["data"]
+            if ini and fim and ini != fim:   # D-259 (30/12/2026): um jogo só, com a data do início
+                saida[-1].update(data=ini, data_ordem=fim)   # o id continua na ordem do dia do fim, como antes
+                saida[-1]["obs"].append(f"suspenso em {ini[8:]}/{ini[5:7]}/{ini[:4]} e completado em "
+                                        f"{fim[8:]}/{fim[5:7]}/{fim[:4]} (RSSSF: \"[{o}]\"); o placar é o final")
+            else:
+                saida[-1]["obs"].append(f"o resto do jogo abandonado, jogado em outro dia (RSSSF: \"[{o}]\"); o placar é o final")
+        if j.get("incerta"):   # D-246 (30/12/2026): o dia com "?" no cabeçalho fica, com a nota
+            saida[-1]["obs"].append(f"data incerta (a página: {j['incerta']})")
         if re.search(r"(?i)^replay", o):
             saida[-1]["obs"].append(f"jogo de novo (RSSSF: \"[{o}]\"); o primeiro jogo, abandonado ou anulado, fica fora")
         if re.search(r"(?i)also reported", o):

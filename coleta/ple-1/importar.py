@@ -19,6 +19,8 @@ AFC), em data/coleta/ple-1/pacote/.
   números (a não ser os pontos de 1976/77).
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares.
+- Bloco de regras comuns (30/12/2026): D-259 (o resto do jogo abandonado jogado depois, 2018/19 e 2019/20: a data do
+  início, o id na ordem de antes por data_ordem); D-246 (o dia com "?", 2009/10).
 
 Uso: python coleta/ple-1/importar.py [temporada ...]   (ex.: 2008/09 2018/19)
 """
@@ -471,7 +473,10 @@ def main() -> None:
                          "criterio": "pontos, saldo de gols, gols pró" if tipo != "mata_mata" else "jogo único"})
         gols_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j["data"] or "9999", j.get("rodada") or 0))
+        # data_ordem: o dia que ordena os ids quando a data do pacote é outra (D-259: o jogo completado fica com o dia do
+        # início e o id na ordem do dia do fim, como antes)
+        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j.get("data_ordem") or j["data"] or "9999",
+                                                  j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])

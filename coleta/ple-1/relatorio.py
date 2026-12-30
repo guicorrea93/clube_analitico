@@ -78,7 +78,9 @@ nome da cidade na grafia da RSSSF ("Al-Khalil", "Tulkarm"); sem artigo, o nome d
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado, também sobre o placar de campo do ogol (o ogol erra o
 campeão de 2018/19 por isso); jogos anulados e abandonados sem o resultado mantido ficam fora, e o jogo de novo entra;
-o resto de um jogo abandonado, jogado em outro dia, entra com o placar final. Jogos: a RSSSF; o ogol confere. Correções
+o resto de um jogo abandonado, jogado em outro dia, entra com o placar final, num jogo só, com a data do início e
+"suspenso em ... e completado em ..." (D-259; 2018/19 e 2019/20); o dia com "?" fica, com "data incerta (a página:
+30/10?)" (D-246; 2009/10). Jogos: a RSSSF; o ogol confere. Correções
 com prova em `coleta/ple-1/explicacoes.py` (`CONSERTA_TEXTO`: as notas dos jogos dados que continuam na linha de baixo;
 `OGOL_DIVERGE`: os placares em que o ogol diverge e fica a RSSSF; `TABELA_RSSSF`: as diferenças das tabelas da
 Wikipédia). Classificação: a tabela final da RSSSF, com o campeão em cima; nas edições antigas, os clubes que a página
