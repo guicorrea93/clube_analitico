@@ -223,6 +223,9 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-288 (Ásia, jor-1, 30/12):** Shabab Al-Ordon (desde 2002) e Al-Qadisiya (1980-2001) são um clube só, com o nome de hoje (D-29 a). Id: JOR1-D1.
 - **D-289 (Ásia, kuw-1, 30/12):** 1983/84 a 1993/94 fica a RSSSF (3 pontos por vitória; vice de 1992/93 Al-Salmiya) com a nota da divergência com a Wikipédia ar, até uma 3ª fonte. Id: KUW1-D1.
 - **D-290 (Ásia, idn-1, 30/12):** 2007: os 18 clubes que ficaram fora da ISL nova contam como rebaixados, com nota; 2004: sem a marca de rebaixado, com a nota da anulação pela PSSI (30/01/2005). Ids: IDN1-D1, IDN1-D2.
+- **D-291 (América do Sul, ven-3, 30/12):** 2011/12: os 15 clubes que vieram da Segunda A e só jogaram o torneio Permanencia não são isentos da Segunda B pela D-268; fica como está (3º Policía de Lara). Ids: SA16-D1.
+- **D-292 (regra comum, D-268 no mata-mata, 30/12):** a D-268 vale também quando as fases que todos jogaram são só mata-mata: entre os eliminados na mesma fase, contam só os jogos das fases que todos jogaram (a Repescagem fica fora). Caso: per-3 2015 a 2018 (mudam as faixas 5-8 e 9-16; pódio e rebaixados não). Ids: SA17-D1.
+- **D-293 (América do Sul, arg-1 e arg-2, 30/12):** recarregar arg-1 e arg-2 pelo d7c683376 mesmo com o RC5-474 e o RC5-475 abertos: o erro já está no ar igual; os 3 pódios vêm no próximo conserto. Ids: RC5-474, RC5-475.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -4102,6 +4105,16 @@ Todas respondidas em 30/12 pela recomendação. Provas: revisao/RC6/brutos/decis
 | D-288 | Ásia, jor-1 | Shabab Al-Ordon (desde 2002) e Al-Qadisiya (1980-2001) são um clube só, com o nome de hoje (D-29 a)... |
 | D-289 | Ásia, kuw-1 | 1983/84 a 1993/94 fica a RSSSF (3 pontos por vitória; vice de 1992/93 Al-Salmiya) com a nota da divergência com a Wikipédia ar, até uma 3ª fonte... |
 | D-290 | Ásia, idn-1 | 2007: os 18 clubes que ficaram fora da ISL nova contam como rebaixados, com nota; 2004: sem a marca de rebaixado, com a nota da anulação pela PSSI (30/01/2005)... |
+
+## Decisões novas (30/12/2026, América do Sul: reconferência do d7c68337)
+
+Respondidas em 30/12 pela recomendação. Provas: revisao/RC6/brutos/decisoes_SA16.md e decisoes_SA17.md.
+
+| D | Assunto | Resposta |
+|---|---|---|
+| D-291 | América do Sul, ven-3 | 2011/12: os 15 clubes vindos da Segunda A (só o Permanencia) não são isentos pela D-268; fica como está, 3º Policía de Lara |
+| D-292 | regra comum, D-268 | Vale também quando as fases em comum são só mata-mata: contam só os jogos das fases que todos jogaram (sem a Repescagem); per-3 2015-2018 |
+| D-293 | América do Sul, arg-1 e arg-2 | Recarregar pelo d7c683376 mesmo com RC5-474 e 475 abertos (erro já no ar igual) |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 

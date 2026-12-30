@@ -1,0 +1,444 @@
+==================== ven-1
+  jogos base 13581 novo 13581
+   SUMIU ('1996/97', 'Apertura', '1996-09-11', 'Mineros de Guayana', 'Deportivo Táchira') 1
+   SUMIU ('1996/97', 'Clausura', '1997-01-18', 'El Vigía FC', 'Deportivo Táchira') 1
+   SUMIU ('1996/97', 'Clausura', '1997-02-23', 'Mineros de Guayana', 'Caracas FC') 1
+   SUMIU ('1996/97', 'Clausura', '1997-03-09', 'Mineros de Guayana', 'Minervén') 1
+   SUMIU ('1997/98', 'Apertura', '1997-08-17', 'Caracas FC', 'Carabobo FC') 1
+   SUMIU ('1997/98', 'Apertura', '1997-09-07', 'Mineros de Guayana', 'Caracas FC') 1
+   SUMIU ('1997/98', 'Apertura', '1997-09-07', 'Estudiantes de Mérida', 'Atlético Zulia') 1
+   SUMIU ('1997/98', 'Apertura', '1997-09-07', 'Trujillanos', 'Minervén') 1
+   SUMIU ('1997/98', 'Apertura', '1997-10-19', 'El Vigía FC', 'Llaneros de Guanare') 1
+   SUMIU ('1997/98', 'Apertura', '1997-11-15', 'Carabobo FC', 'Nacional Táchira') 1
+   SUMIU ('1997/98', 'Clausura', '1998-01-24', 'Deportivo Táchira', 'Atlético Zulia') 1
+   SUMIU ('1997/98', 'Clausura', '1998-02-08', 'Atlético Zulia', 'Caracas FC') 1
+   SUMIU ('1997/98', 'Clausura', '1998-02-19', 'Atlético Zulia', 'Trujillanos') 1
+   SUMIU ('1997/98', 'Clausura', '1998-03-01', 'Deportivo Táchira', 'Nacional Táchira') 1
+   SUMIU ('1998/99', 'Apertura', '1998-08-19', 'Deportivo Italia', 'Nacional Táchira') 1
+   SUMIU ('1998/99', 'Apertura', '1998-11-04', 'Caracas FC', 'Estudiantes de Mérida') 1
+   SUMIU ('1998/99', 'Apertura', '1998-11-15', 'Estudiantes de Mérida', 'Mineros de Guayana') 1
+   SUMIU ('1998/99', 'Apertura', '1998-11-22', 'Universidad de Los Andes', 'Minervén') 1
+   SUMIU ('1998/99', 'Apertura', '1998-11-29', 'Deportivo Italia', 'Caracas FC') 1
+   SUMIU ('2017', 'Apertura', '2017-05-19', 'Zamora FC', 'Monagas SC') 1
+   NOVO  ('1996/97', 'Apertura', '1996-09-29', 'Mineros de Guayana', 'Deportivo Táchira') 1
+   NOVO  ('1996/97', 'Clausura', '1997-01-22', 'El Vigía FC', 'Deportivo Táchira') 1
+   NOVO  ('1996/97', 'Clausura', '1997-02-12', 'Mineros de Guayana', 'Caracas FC') 1
+   NOVO  ('1996/97', 'Clausura', '1997-01-30', 'Mineros de Guayana', 'Minervén') 1
+   NOVO  ('1997/98', 'Apertura', '1997-08-27', 'Caracas FC', 'Carabobo FC') 1
+   NOVO  ('1997/98', 'Apertura', '1997-09-17', 'Mineros de Guayana', 'Caracas FC') 1
+   NOVO  ('1997/98', 'Apertura', '1997-09-17', 'Estudiantes de Mérida', 'Atlético Zulia') 1
+   NOVO  ('1997/98', 'Apertura', '1997-09-17', 'Trujillanos', 'Minervén') 1
+   NOVO  ('1997/98', 'Apertura', '1997-12-17', 'El Vigía FC', 'Llaneros de Guanare') 1
+   NOVO  ('1997/98', 'Apertura', '1997-11-28', 'Carabobo FC', 'Nacional Táchira') 1
+   NOVO  ('1997/98', 'Clausura', '1998-02-25', 'Deportivo Táchira', 'Atlético Zulia') 1
+   NOVO  ('1997/98', 'Clausura', '1998-03-18', 'Atlético Zulia', 'Caracas FC') 1
+   NOVO  ('1997/98', 'Clausura', '1998-03-04', 'Atlético Zulia', 'Trujillanos') 1
+   NOVO  ('1997/98', 'Clausura', '1998-03-04', 'Deportivo Táchira', 'Nacional Táchira') 1
+   NOVO  ('1998/99', 'Apertura', '1998-10-15', 'Deportivo Italia', 'Nacional Táchira') 1
+   NOVO  ('1998/99', 'Apertura', '1998-12-02', 'Caracas FC', 'Estudiantes de Mérida') 1
+   NOVO  ('1998/99', 'Apertura', '1998-11-19', 'Estudiantes de Mérida', 'Mineros de Guayana') 1
+   NOVO  ('1998/99', 'Apertura', '1998-11-25', 'Universidad de Los Andes', 'Minervén') 1
+   NOVO  ('1998/99', 'Apertura', '1998-12-17', 'Deportivo Italia', 'Caracas FC') 1
+   NOVO  ('2017', 'Apertura', '2017-05-20', 'Zamora FC', 'Monagas SC') 1
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo observacao: 64
+        1973-0145: '4-2 on penalties' -> 'pênaltis 4-2'
+        1992-93-0241: '7-6 pen' -> 'pênaltis 7-6'
+        1993-94-0187: 'W.O.: vitória do Atlético Zamora (a tabela conta a vitória sem gols); awarded to Zamora, suspended due to' -> 'W.O.: vitória do Atlético Zamora (a tabela conta a vitória sem gols); awarded to Zamora, suspended due to absence police'
+        1993-94-0188: 'absence police]' -> ''
+        1993-94-0228: 'W.O.: vitória do Mineros de Guayana (a tabela conta a vitória sem gols); awarded to Mineros, suspended due to' -> 'W.O.: vitória do Mineros de Guayana (a tabela conta a vitória sem gols); awarded to Mineros, suspended due to coach accident'
+        1994-95-0017: '1-3 pen' -> 'pênaltis 1-3'
+        1994-95-0019: '3-4 pen' -> 'pênaltis 3-4'
+        1994-95-0021: '5-6 pen' -> 'pênaltis 5-6'
+        1994-95-0022: '3-4 pen' -> 'pênaltis 3-4'
+        1994-95-0023: '3-4 pen' -> 'pênaltis 3-4'
+        1994-95-0027: '3-4 pen' -> 'pênaltis 3-4'
+        1994-95-0029: '4-2 pen' -> 'pênaltis 4-2'
+        1994-95-0031: '4-3 pen' -> 'pênaltis 4-3'
+        1994-95-0041: '3-4 pen' -> 'pênaltis 3-4'
+        1994-95-0044: 'Marinos on pen' -> 'vitória do Marinos nos pênaltis'
+        1994-95-0049: 'Estudiantes on pen' -> 'vitória do Estudiantes nos pênaltis'
+        1994-95-0061: 'Llaneros on pen' -> 'vitória do Llaneros nos pênaltis'
+        1996-97-0036: 'Sep 29' -> ''
+        1996-97-0134: 'Zulia win 4-2 on pen' -> 'pênaltis 4-2, vitória do Zulia'
+        1996-97-0139: 'Jan 22' -> ''
+        1996-97-0165: 'Feb 12' -> ''
+        1996-97-0175: 'Jan 30' -> ''
+        1997-98-0018: 'Aug 27' -> ''
+        1997-98-0034: 'Sep 17' -> ''
+        1997-98-0035: 'Sep 17' -> ''
+        1997-98-0036: 'Sep 17' -> ''
+        1997-98-0071: 'Dec 17' -> ''
+        1997-98-0096: 'Nov 28' -> ''
+        1997-98-0144: 'Feb 25' -> ''
+        1997-98-0162: 'Mar 18' -> ''
+        1997-98-0174: 'Mar 4' -> ''
+        1997-98-0184: 'Mar 4' -> ''
+        1998-99-0018: 'Oct 15' -> ''
+        1998-99-0101: 'Dec 2' -> ''
+        1998-99-0104: 'Nov 19' -> ''
+        1998-99-0114: 'Nov 25' -> ''
+        1998-99-0117: 'Dec 17' -> ''
+        2001-02-0182: '3-5 pen' -> 'pênaltis 3-5'
+        2005-06-0087: "abandonado ou suspenso; não vale na tabela; abandoned at 2-0 in 64'" -> "abandonado ou suspenso; não vale na tabela; abandoned at 2-0 in 64' due to insufficient light"
+        2007-08-0115: 'decidido fora de campo; awarded 0-3; originally 1-0,' -> 'decidido fora de campo; awarded 0-3; originally 1-0, Monagas used ineligible player'
+   campo data: 20
+        1996-97-0036: '1996-09-11' -> '1996-09-29'
+        1996-97-0139: '1997-01-18' -> '1997-01-22'
+        1996-97-0165: '1997-02-23' -> '1997-02-12'
+        1996-97-0175: '1997-03-09' -> '1997-01-30'
+        1997-98-0018: '1997-08-17' -> '1997-08-27'
+        1997-98-0034: '1997-09-07' -> '1997-09-17'
+        1997-98-0035: '1997-09-07' -> '1997-09-17'
+        1997-98-0036: '1997-09-07' -> '1997-09-17'
+        1997-98-0071: '1997-10-19' -> '1997-12-17'
+        1997-98-0096: '1997-11-15' -> '1997-11-28'
+        1997-98-0144: '1998-01-24' -> '1998-02-25'
+        1997-98-0162: '1998-02-08' -> '1998-03-18'
+        1997-98-0174: '1998-02-19' -> '1998-03-04'
+        1997-98-0184: '1998-03-01' -> '1998-03-04'
+        1998-99-0018: '1998-08-19' -> '1998-10-15'
+        1998-99-0101: '1998-11-04' -> '1998-12-02'
+        1998-99-0104: '1998-11-15' -> '1998-11-19'
+        1998-99-0114: '1998-11-22' -> '1998-11-25'
+        1998-99-0117: '1998-11-29' -> '1998-12-17'
+        2017-0146: '2017-05-19' -> '2017-05-20'
+   campo gols_texto: 3
+        2005-06-0087: 'Alex Salazar 41, Jean González 51]                  due to insufficient light' -> 'Alex Salazar 41, Jean González 51'
+        2007-08-0115: 'Armando Maita 56]                                 Monagas used ineligible player' -> 'Armando Maita 56'
+        2017-0145: 'May 20]                                               Zulia fielded 4 foreign players' -> ''
+==================== ven-3
+  CLASS 2009/10: 6 difs; top3 base ['Lotería del Táchira', 'Minasoro', 'UA Aragua'] novo ['Lotería del Táchira', 'Minasoro', 'UA Aragua']
+      Atlético Cojedes: 5->6
+      Deportivo Lara (reservas): 6->7
+      Marineros de Margarita: 13->12
+      Monagas SC (reservas): 7->5
+      Orinoco FC: 14->13
+      Unión Atlético Lagunillas: 12->14
+  CLASS 2010/11: 3 difs; top3 base ['SC Guaraní (Venezuela)', 'Deportivo Anzoátegui (reservas)', 'Arroceros de Calabozo'] novo ['SC Guaraní (Venezuela)', 'Deportivo Anzoátegui (reservas)', 'Deportivo Lara (reservas)']
+      Arroceros de Calabozo: 3->5
+      Deportivo Lara (reservas): 4->3
+      Deportivo Táchira (reservas): 5->4
+  CLASS 2017: 1 difs; top3 base ['Madeira Club Lara', 'Atlético Furrial', 'Próceres FC'] novo ['Madeira Club Lara', 'Atlético Furrial', 'Próceres FC']
+      EF Profesor Mejía: 19->19 [sit ''->'rebaixado']
+  jogos base 2927 novo 2927
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo observacao: 1
+        2004-05-0123: "abandoned at 2-2 in 45' due" -> "suspenso em 15/05/2005 (aos 45') e completado em 26/05/2005"
+==================== col-2
+  CLASS 2002: 2 difs; top3 base ['Centauros Villavicencio', 'Alianza FC', 'Deportes Tolima (reservas)'] novo ['Centauros Villavicencio', 'Alianza FC', 'Deportes Tolima (reservas)']
+      Deportivo El Cerrito: 26->26 [sit ''->'rebaixado']
+      Real Cartagena (reservas): 23->23 [sit 'rebaixado'->'']
+  CLASS 2006: 2 difs; top3 base ['Internacional de Bogotá', 'Valledupar FC', 'Cortuluá'] novo ['Internacional de Bogotá', 'Valledupar FC', 'Cortuluá']
+      Bogotá FC: 16->15
+      Girardot FC: 15->16
+  CLASS 2007: 3 difs; top3 base ['Envigado', 'Academia FC', 'Leones FC'] novo ['Envigado', 'Academia FC', 'Leones FC']
+      Córdoba FC: 14->15
+      Expreso Rojo: 16->14
+      Girardot FC: 15->16
+  jogos base 8556 novo 8556
+   SUMIU ('2011', 'Finalización', '2011-09-21', 'Patriotas Boyacá', 'Fortaleza CEIF') 1
+   NOVO  ('2011', 'Finalización', '2011-09-22', 'Patriotas Boyacá', 'Fortaleza CEIF') 1
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo gols_texto: 1
+        2001-0029: 'R.Romaña]                         to follow rules on fielding youth players' -> 'R.Romaña'
+   campo observacao: 11
+        2001-0029: 'decidido fora de campo; awarded 2-0; originally 0-1, Itagüí failed' -> 'decidido fora de campo; awarded 2-0; originally 0-1, Itagüí failed to follow rules on fielding youth players'
+        2001-0087: 'abandoned after the expulsion of 5 players of' -> "decidido fora de campo; abandoned after the expulsion of 5 players of Magdalena in 40' at 2-0; apparently awarded 2-0"
+        2001-0166: 'jogo repetido (o primeiro foi suspenso)' -> ''
+        2005-0013: 'decidido fora de campo; awarded 0-3, originally 0-0;' -> 'decidido fora de campo; awarded 0-3, originally 0-0; Florida used ineligible player'
+        2005-0015: 'decidido fora de campo; awarded 3-0, originally 0-2;' -> 'decidido fora de campo; awarded 3-0, originally 0-2; Rionegro used ineligible player'
+        2005-0031: 'decidido fora de campo; awarded 0-3, originally 1-0; La' -> 'decidido fora de campo; awarded 0-3, originally 1-0; La Equidad used ineligible player'
+        2005-0032: 'Equidad used ineligible player]' -> ''
+        2005-0045: 'decidido fora de campo; awarded 0-3, originally 2-1;' -> 'decidido fora de campo; awarded 0-3, originally 2-1; Centauros used ineligible player'
+        2007-0002: 'decidido fora de campo; awarded 0-3,' -> 'decidido fora de campo; awarded 0-3, originally 1-0'
+        2007-0003: 'originally 1-0]' -> ''
+        2011-0251: '' -> 'data pelo dia da semana da coluna "Día" da página (qui), o mais perto da data da rodada (21/09/2011, qua)'
+   campo data: 1
+        2011-0251: '2011-09-21' -> '2011-09-22'
+==================== bol-2
+  CLASS 2008: 10 difs; top3 base ['Nacional Potosí', 'Primero de Mayo de Trinidad', 'Universidad Cruceña'] novo ['Nacional Potosí', 'Primero de Mayo de Trinidad', 'Fancesa']
+      ABB: 8->9
+      Fancesa: 4->3
+      Miraflores de Cobija: 13->14
+      Perequije: 17->16
+      Real Santa Cruz: 7->8
+      Stormers: 14->13
+      Stormers San Lorenzo: 10->7
+      Universidad Cruceña: 3->4
+      Universitario de Tarija: 16->17
+      Vaca Díez: 9->10
+  CLASS 2011/12: 6 difs; top3 base ['Petrolero de Yacuiba', 'Destroyers', 'Jorge Wilstermann'] novo ['Petrolero de Yacuiba', 'Destroyers', 'Jorge Wilstermann']
+      ABB: 9->10
+      Enrique Happ: 6->5
+      Flamengo de Sucre: 5->6
+      JV Mariscal: 10->9
+      Stormers San Lorenzo: 11->12
+      Universitario de Beni: 12->11
+  CLASS 2015/16: 4 difs; top3 base ['Guabirá', 'Universitario de Beni', 'Universitario de Tarija'] novo ['Guabirá', 'Universitario de Beni', 'Universitario de Tarija']
+      Arauco Prado: 11->10
+      Mariscal Sucre de Cobija: 10->11
+      Unión Maestranza: 13->12
+      Wilstermann Cooperativas: 12->13
+  CLASS 2017: 7 difs; top3 base ['Royal Pari', 'Deportivo Kala', 'Atlético Bermejo'] novo ['Royal Pari', 'Deportivo Kala', 'Atlético Bermejo']
+      Always Ready: 10->11
+      Ciclón: 5->7
+      Destroyers: 8->6
+      Gatty Ribeiro: 7->5
+      Ramiro Castillo: 6->8
+      Real Trópico: 11->12
+      San Lorenzo del Beni: 12->10
+  CLASS 2018: 9 difs; top3 base ['Always Ready', 'Avilés Industrial', 'Independiente Petrolero'] novo ['Always Ready', 'Avilés Industrial', 'Independiente Petrolero']
+      Bata: 14->16
+      Deportivo Kivón: 17->15
+      Empresa Minera Huanuni: 11->10
+      Ferrocarril Palmeiras: 10->11
+      Petrolero de Yacuiba: 8->9
+      Real Trópico: 18->17
+      Rosario Central de Llallagua: 15->18
+      Torre Fuerte: 9->8
+      Universidad Cruceña: 16->14
+  CLASS 2019: 6 difs; top3 base ['Palmaflor', 'Real Santa Cruz', 'Real Tomayapo'] novo ['Palmaflor', 'Real Santa Cruz', 'Real Tomayapo']
+      Chapaquito Nacional SENAC: 10->12
+      Deportivo Kivón: 12->13
+      Empresa Minera Huanuni: 13->11
+      Independiente Petrolero: 8->9
+      Mariscal Sucre de Cobija: 9->8
+      Torre Fuerte: 11->10
+  CLASS 2020: 11 difs; top3 base ['Real Tomayapo', 'Independiente Petrolero', 'Vaca Díez'] novo ['Real Tomayapo', 'Independiente Petrolero', 'Fancesa']
+      Fancesa: 4->3
+      Fancesa jogos 11->12
+      Fancesa vitorias 7->8
+      Fancesa gols_pro 28->31
+      Fancesa gols_contra 17->18
+      Fancesa pontos 22->25
+      Real Tomayapo jogos 15->16
+      Real Tomayapo derrotas 4->5
+      Real Tomayapo gols_pro 25->26
+      Real Tomayapo gols_contra 14->17
+      Vaca Díez: 3->4
+  CLASS 2023: 17 difs; top3 base ['Gualberto Villarroel', 'San Antonio Bulo Bulo', 'Ciudad Nueva Santa Cruz'] novo ['Gualberto Villarroel', 'San Antonio Bulo Bulo', 'Ciudad Nueva Santa Cruz']
+      24 de Septiembre jogos 14->16
+      24 de Septiembre derrotas 3->5
+      24 de Septiembre gols_pro 26->28
+      24 de Septiembre gols_contra 19->24
+      Pasión Celeste: 12->13
+      Real Oruro: 11->12
+      Torre Fuerte jogos 17->18
+      Torre Fuerte vitorias 9->10
+      Torre Fuerte gols_pro 32->35
+      Torre Fuerte gols_contra 21->22
+      Torre Fuerte pontos 29->32
+      Universitario de Beni: 13->11
+      Universitario de Beni jogos 11->12
+      Universitario de Beni vitorias 6->7
+      Universitario de Beni gols_pro 18->20
+      Universitario de Beni gols_contra 12->13
+      Universitario de Beni pontos 21->24
+  CLASS 2026: 4 difs; top3 base ['Integración del Norte San Juan', 'Mineros Potosí', 'Virginia USC'] novo ['Integración del Norte San Juan', 'Mineros Potosí', 'Virginia USC']
+      Ciudad Nueva Santa Cruz: 12->13
+      Deportivo FATIC: 14->15
+      Municipal Tiquipaya: 13->14
+      Wilstermann Cooperativas: 15->12
+  jogos base 2487 novo 2490
+   NOVO  ('2020', 'Segunda fase', '2020-11-25', 'Fancesa', 'Real Tomayapo') 1
+   NOVO  ('2023', 'Oitavas de final', '2023-11-04', 'Universitario de Beni', '24 de Septiembre') 1
+   NOVO  ('2023', 'Quartas de final', '2023-11-24', '24 de Septiembre', 'Torre Fuerte') 1
+  partida_id trocados 64; ids sumidos 0; ids novos 3 ['2020-0044', '2023-0224', '2023-0225'] []
+    ex.: ['2020-0009', '2020-0010', '2020-0011', '2020-0012', '2020-0013'] ['2023-0221', '2023-0222', '2023-0223']
+   campo observacao: 52
+        1999-0042: '4-3 pen' -> 'pênaltis 4-3'
+        2000-0010: '10-9 pen' -> 'pênaltis 10-9'
+        2000-0011: '4-5 pen' -> 'pênaltis 4-5'
+        2000-0016: '5-6 pen' -> 'pênaltis 5-6'
+        2000-0024: '6-7 pen' -> 'pênaltis 6-7'
+        2000-0025: '4-5 pen' -> 'pênaltis 4-5'
+        2000-0028: '4-5 pen' -> 'pênaltis 4-5'
+        2000-0038: '3-4 pen' -> 'pênaltis 3-4'
+        2000-0040: '4-2 pen; pênaltis 4-2 pela RSSSF (bol00 e bolcuphist); a Wikipédia em espanhol dá 6-5 (sem 3ª fonte, fica a RSSSF)' -> 'pênaltis 4-2 pela RSSSF (bol00 e bolcuphist); a Wikipédia em espanhol dá 6-5 (sem 3ª fonte, fica a RSSSF)'
+        2001-0016: '13-12 pen' -> 'pênaltis 13-12'
+        2001-0025: '5-6 pen' -> 'pênaltis 5-6'
+        2002-0006: '4-2 pen' -> 'pênaltis 4-2'
+        2002-0012: '3-5 pen' -> 'pênaltis 3-5'
+        2003-0059: '3-2 pen' -> 'pênaltis 3-2'
+        2003-0061: '5-3 pen' -> 'pênaltis 5-3'
+        2003-0066: '2-4 pen' -> 'pênaltis 2-4'
+        2003-0068: '4-5 pen' -> 'pênaltis 4-5'
+        2003-0070: '6-7 pen' -> 'pênaltis 6-7'
+        2004-0052: '7-6 pen' -> 'pênaltis 7-6'
+        2004-0053: '3-4 pen' -> 'pênaltis 3-4'
+        2004-0057: '4-3 pen' -> 'pênaltis 4-3'
+        2005-0050: '3-2 pen' -> 'pênaltis 3-2'
+        2005-0057: '4-2 pen' -> 'pênaltis 4-2'
+        2007-0058: '3-4 pen' -> 'pênaltis 3-4'
+        2007-0059: '4-3 pen' -> 'pênaltis 4-3'
+        2007-0060: '2-4 pen' -> 'pênaltis 2-4'
+        2007-0063: '3-4 pen' -> 'pênaltis 3-4'
+        2007-0067: '4-3 pen' -> 'pênaltis 4-3'
+        2008-0050: '7-6 pen' -> 'pênaltis 7-6'
+        2008-0052: '2-3 pen' -> 'pênaltis 2-3'
+        2008-0055: '4-2 pen' -> 'pênaltis 4-2'
+        2009-0012: 'decidido fora de campo; awarded 0-3, originally 3-3;' -> 'decidido fora de campo; awarded 0-3, originally 3-3; 31 de Octubre used ineligible player'
+        2009-0058: '5-3 pen' -> 'pênaltis 5-3'
+        2009-0059: '5-3 pen' -> 'pênaltis 5-3'
+        2009-0060: '4-1 pen' -> 'pênaltis 4-1'
+        2009-0064: '4-1 pen' -> 'pênaltis 4-1'
+        2010-0058: '3-0 pen' -> 'pênaltis 3-0'
+        2010-0059: '3-4 pen' -> 'pênaltis 3-4'
+        2021-0012: '4-5 pen' -> 'pênaltis 4-5'
+        2021-0013: '5-4 pen' -> 'pênaltis 5-4'
+   campo gols_texto: 1
+        2009-0012: 'Enzo Viscarra 2, David Gadea 24,                31 de Octubre used ineligible Ernesto Linares 32; Alexander Balanta 7,        player' -> 'Enzo Viscarra 2, David Gadea 24, Ernesto Linares 32; Alexander Balanta 7, Ariel Ramiro Berrios 40, Alex Rios 41'
+==================== ecu-3
+  CLASS 2005: 15 difs; top3 base ['Deportivo Azogues', 'Imbabura', 'Venecia de Babahoyo'] novo ['Deportivo Azogues', 'Imbabura', 'Venecia de Babahoyo']
+      América de Quito: 12->20
+      Atlético Universitario (Riobamba): 16->13
+      Audaz Octubrino: 20->19
+      Colegio LDU de Quito: 8->11
+      Cumandá: 13->9
+      Deportivo Cotopaxi: 9->14
+      Deportivo Patate: 19->18
+      Grecia de Chone: 15->12
+      Ibarra FC: 10->16
+      LDU de Cuenca: 18->17
+      LDU de Quevedo: 25->24
+      Municipal Cañar: 17->15
+      Río Chimbo: 24->25
+      Tácito Ortiz: 14->10
+      UT Loja: 11->8
+  CLASS 2006: 17 difs; top3 base ['Brasilia (Equador)', 'Municipal Cañar', 'Pastaza Moto Club'] novo ['Brasilia (Equador)', 'Municipal Cañar', 'Pastaza Moto Club']
+      Alecus: 13->24
+      Atlético Universitario (Riobamba): 24->21
+      Cumandá: 23->22
+      Deportivo Otavalo: 11->18
+      Fedeguayas: 20->17
+      Flamengo de Latacunga: 9->19
+      Grecia de Chone: 22->20
+      Huaquillas: 21->13
+      Liga Politécnica: 15->11
+      Patria: 19->15
+      Politécnico de Manabí: 16->12
+      Santa Rosa FC (Equador): 12->9
+      Sociedad Deportivo Santo Domingo: 8->16
+      Tecni Club: 14->10
+      UT Equinoccial: 17->23
+      UT Loja: 18->14
+      Unibolívar: 10->8
+  CLASS 2007: 18 difs; top3 base ['Independiente del Valle', 'Grecia de Chone', 'LDU de Cuenca'] novo ['Independiente del Valle', 'Grecia de Chone', 'LDU de Cuenca']
+      25 de Agosto (Equador): 11->10
+      Academia Alfaro Moreno: 16->14
+      Alianza del Pailón: 24->23
+      Atlético Universitario (Riobamba): 23->27
+      Atlético Valencia de Atacames: 21->20
+      Club Chimborazo: 15->21
+      Cumandá: 14->18
+      Deportivo Morona: 22->26
+      Deportivo Otavalo: 27->22
+      Deportivo Quevedo: 17->16
+      Halley Jipijapa: 18->17
+      Huaquillas: 12->11
+      LD Juvenil de Macas: 9->12
+      Manuel J. Calle: 26->25
+      Tecni Club: 25->24
+      Unibolívar: 10->9
+      Valle del Chota: 19->15
+      Águilas (Equador): 20->19
+  CLASS 2013: 12 difs; top3 base ['Delfín', 'LDU de Portoviejo', 'Clan Juvenil'] novo ['Delfín', 'LDU de Portoviejo', 'Clan Juvenil']
+      Abuelos FC: 33->31
+      Academia Alfaro Moreno: 19->17
+      Bolívar (Tungurahua): 31->32
+      Deportivo Sucúa: 15->13
+      Italia FC (Equador): 28->27
+      Juventud Minera: 14->16
+      LDE La Maná: 32->33
+      León Carr: 13->15
+      Newell's Old Boys (Equador): 16->18
+      Star Club: 27->28
+      Teodoro Gómez de la Torre: 17->19
+      Águilas (Equador): 18->14
+  CLASS 2018: 10 difs; top3 base ['Alianza Cotopaxi', 'Duros del Balón', 'Atlético Portoviejo'] novo ['Alianza Cotopaxi', 'Duros del Balón', 'Atlético Portoviejo']
+      América de Ambato: 19->20
+      Atenas (Equador): 25->23
+      Colorados Jaipadida: 30->31
+      Dunamis 04: 21->22
+      Gloria (Equador): 20->19
+      Insutec: 23->24
+      Leones de Atuntaqui: 26->25
+      Primero de Mayo (Bolívar): 24->26
+      Valle Catamayo: 31->30
+      Águilas (Equador): 22->21
+  jogos base 3607 novo 3607
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+==================== ven-2
+  CLASS 2005/06: 2 difs; top3 base ['Portuguesa FC', 'Atlético Zamora', 'Unión Lara'] novo ['Portuguesa FC', 'Atlético Zamora', 'Unión Lara']
+      Hermandad Gallega: 13->13 [sit ''->'rebaixado']
+      Unión Atlético El Vigía: 15->15 [sit ''->'rebaixado']
+  CLASS 2007/08: 7 difs; top3 base ['Zulia FC', 'Minervén', 'Atlético PDVSA Gas'] novo ['Zulia FC', 'Minervén', 'Atlético PDVSA Gas']
+      Caracas FC (reservas) jogos 29->30
+      Caracas FC (reservas) derrotas 8->9
+      Caracas FC (reservas) gols_contra 41->44
+      SD Centro Ítalo jogos 29->30
+      SD Centro Ítalo vitorias 11->12
+      SD Centro Ítalo gols_pro 61->64
+      SD Centro Ítalo pontos 42->45
+  CLASS 2016: 1 difs; top3 base ['Metropolitanos', 'Atlético Socopó', 'Academia Puerto Cabello'] novo ['Metropolitanos', 'Atlético Socopó', 'Academia Puerto Cabello']
+      Mineros de Guayana (reservas) derrotas 19->18
+  CLASS 2021: 9 difs; top3 base ['Titanes FC', 'Atlético La Cruz', 'Ureña SC'] novo ['Titanes FC', 'Atlético La Cruz', 'Ureña SC']
+      Angostura FC: 14->13
+      Atlético El Vigía: 11->12
+      Barquisimeto SC: 5->6
+      Bolívar SC: 7->5
+      Deportivo Italia: 12->10
+      Deportivo Rayo Zuliano: 13->14
+      Fundación AIFI: 8->7
+      Universidad de Los Andes: 6->8
+      Yaracuy FC: 10->11
+  CLASS 2026: 29 difs; top3 base ['Barquisimeto SC', 'Deportivo Lara', 'Aragua FC'] novo ['Barquisimeto SC', 'Deportivo Lara', 'Aragua FC']
+      Aragua FC jogos 31->32
+      Aragua FC vitorias 13->14
+      Aragua FC gols_pro 38->41
+      Aragua FC pontos 51->54
+      Atlético Barinas: 13->14
+      Atlético El Vigía: 10->11
+      Atlético Ávila: 16->15
+      Atlético Ávila jogos 27->28
+      Atlético Ávila vitorias 2->3
+      Atlético Ávila gols_pro 16->19
+      Atlético Ávila pontos 17->20
+      CS Marítimo: 15->16
+      CS Marítimo jogos 24->28
+      CS Marítimo derrotas 14->18
+      CS Marítimo gols_contra 43->55
+      Deportivo Italia: 8->6
+      Deportivo Italia jogos 29->30
+      Deportivo Italia vitorias 14->15
+      Deportivo Italia gols_pro 37->40
+      Deportivo Italia pontos 48->51
+      Dynamo Puerto: 11->10
+      Mineros de Guayana: 14->13
+      Monagas SC (reservas): 6->5
+      Monagas SC (reservas) jogos 29->30
+      Monagas SC (reservas) vitorias 15->16
+      Monagas SC (reservas) gols_pro 47->50
+      Monagas SC (reservas) pontos 53->56
+      Yaracuyanos: 5->7
+      Zamora FC (reservas): 7->8
+  jogos base 4295 novo 4295
+  partida_id trocados 0; ids sumidos 0; ids novos 0 [] []
+   campo observacao: 8
+        2003-04-0077: 'decidido fora de campo; awarded 2-0, forfeit' -> 'decidido fora de campo; awarded 2-0, forfeit Aragua Maturín'
+        2003-04-0080: 'decidido fora de campo; awarded 2-0, forfeit' -> 'decidido fora de campo; awarded 2-0, forfeit Aragua Maturín'
+        2007-08-0056: 'decidido fora de campo; in San Tomé; awarded 0-3,' -> 'decidido fora de campo; in San Tomé; awarded 0-3, América dns'
+        2007-08-0057: 'América dns]' -> ''
+        2007-08-0102: 'decidido fora de campo; awarded 3-0, America dns;' -> 'decidido fora de campo; awarded 3-0, America dns; annulled, América withdrew'
+        2007-08-0103: 'jogo anulado (0-3); annulled, América withdrew]' -> ''
+        2009-10-0092: 'decidido fora de campo; awarded 3-0, Piar showed' -> 'decidido fora de campo; awarded 3-0, Piar showed 45 minuted late'
+        2009-10-0093: '45 minuted late]' -> ''
+   campo gols_mandante: 1
+        2007-08-0103: '' -> '0'
+   campo gols_visitante: 1
+        2007-08-0103: '' -> '3'
+   campo resultado_especial: 1
+        2007-08-0103: 'n/p' -> ''
+   campo gols_texto: 1
+        2007-08-0103: 'Bento Pires 2, 58, Jeancarlos Brito 38' -> ''

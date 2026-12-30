@@ -705,3 +705,21 @@ Abertos por dono: europa 141, banco-painel 72, brasil 68, sulamerica 43, asia 22
 
 `achados.csv` em 30/12 (8): 3745 achados, 658 abertos (117 altos, 233 médios, 308 baixos), 2561 corrigidos, 524 `nao-e-erro`, 2 `sem-prova`.
 Abertos por dono: inventario 193, coleta-europa 141, coleta-asia 114, banco-painel 73, coleta-brasil 68, coleta-sulamerica 43, coleta-africa 20, coleta-concacaf 6.
+
+## 41. América do Sul: reconferência do d7c68337 (parecer de 30/12), 30/12/2026
+
+- **SA16 (Venezuela, Colômbia, Equador, Bolívia) e SA17 (Peru, Chile, Argentina, Uruguai, Paraguai):** nenhuma regressão; nenhum
+  campeão, vice ou rebaixado mudou sem id; os terceiros novos batem com a página (ven-1 2020 Deportivo Lara; col-2 2009 Águilas
+  Doradas, 2017 Cúcuta; ven-3 2011/12 Policía de Lara; bol-2 2024 Universitario de Sucre; per-3 2026 Sporting Cristal B). Os 3
+  jogos gravados duas vezes na arg-1 (1968 e 1976) eram mesmo duplicados.
+- O recado de 30/12 (2º) não tinha chegado à coleta: RC5-474 a 477 seguem abertos (2 altos, já no ar antes).
+- Achados novos: RC5-494 a 503 (1 médio: RC5-497, per-3 2025 e 2026 contra a Tabla Acumulada) e RC5-504 (D-292, per-3 2015 a 2018).
+- **Decisões:** D-291 (ven-3 2011/12: os clubes da Segunda A não são isentos), D-292 (a D-268 também nas fases em comum só de
+  mata-mata), D-293 (arg-1 e arg-2 sobem com RC5-474 e 475 abertos).
+- **Liberado pelo d7c683376:** recarregam 27 (arg-1 a 3, bol-1 e 2, chi-1 a 3, chi-copa, col-1 e 2, ecu-1 a 3, par-1 a 3, per-1 a 3,
+  uru-1 a 3, uru-copa, ven-1, ven-2, ven-copa); sobe a ven-3. Roteiro: `revisao/RC6/brutos/brief-sa-30-12-b.md`.
+- Recados: 30/12 à América do Sul (3º, com o recado 2º junto) e ao agente 1 (10º; o Brasil não recarrega até a reconferência do
+  8e11eb4a8).
+
+`achados.csv` em 30/12 (9): 3756 achados, 649 abertos (112 altos, 228 médios, 309 baixos), 2581 corrigidos, 524 `nao-e-erro`, 2 `sem-prova`.
+Abertos por dono: inventario 193, coleta-europa 141, coleta-asia 114, banco-painel 73, coleta-brasil 68, coleta-sulamerica 34, coleta-africa 20, coleta-concacaf 6.

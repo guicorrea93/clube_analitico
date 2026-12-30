@@ -492,3 +492,14 @@ RC5-490,BR25-N04,bra-ba-1; bra-ce-1; bra-go-1; bra-ma-1; bra-mg-1; bra-pa-1; bra
 RC5-491,BR25-N05,bra-es-1,baixa,coleta-brasil
 RC5-492,BR25-N06,bra-mg-1,baixa,coleta-brasil
 RC5-493,T16-N01,bra-to-1; bra-serie-c,baixa,banco-painel
+RC5-494,SA16-N01,bol-2,baixa,coleta-sulamerica
+RC5-495,SA16-N02,ven-2,baixa,coleta-sulamerica
+RC5-496,SA16-N03,ven-copa,baixa,coleta-sulamerica
+RC5-497,SA17-N01,per-3,media,coleta-sulamerica
+RC5-498,SA17-N02,arg-1; arg-2,baixa,coleta-sulamerica
+RC5-499,SA17-N03,arg-1; arg-2; arg-3; chi-2; chi-3; per-3; chi-copa,baixa,coleta-sulamerica
+RC5-500,SA17-N04,uru-3; uru-1; chi-2,baixa,coleta-sulamerica
+RC5-501,SA17-N05,per-1,baixa,coleta-sulamerica
+RC5-502,SA17-N06,chi-1,baixa,coleta-sulamerica
+RC5-503,SA17-N07,chi-3,baixa,coleta-sulamerica
+RC5-504,SA17-D1,per-3,baixa,coleta-sulamerica
