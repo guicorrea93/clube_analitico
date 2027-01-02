@@ -55,14 +55,16 @@ artigos dos clubes e pelas tabelas dos artigos das temporadas, casadas com a da 
 liga); o Al-Tadamon da falência de 2015/16 continua o mesmo (jogou as copas daquela temporada); os times de colégio, de faculdade e da
 polícia de 1961/62 a 1963/64 (Thanwit Al-Shoike, Thanwit Kifan, Al-Kalia Al-Saneia, Al-Shorta) são clubes à parte.
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2015/16: um 0-3 dado aos dois clubes); jogo abandonado
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado (2015/16: um 0-3 dado aos dois clubes); jogo dado sem
+placar com vencedor é W.O. (`wo_m`/`wo_v`, sem gols; 2003/04, Al-Shabab de Ahmadi x Al-Tadamon; D-59, D-229, RC5-651); jogo abandonado
 sem o resultado mantido fica de fora (o resto do jogo, quando jogado depois, entra com o placar final). Jogos: a RSSSF; o
 ogol em 2010/11, 2011/12 e 2025/26 (a RSSSF só tem as tabelas) e para conferir. Correções com prova em
 `coleta/kuw-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, o
 mata-mata e depois cada fase, pela posição no grupo (os números somam as fases de grupos), ou as tabelas finais dos grupos
 do título e do rebaixamento (2022/23 a 2025/26). Pontos por vitória tirados da tabela (2 até 1982/83, 3 depois).
-Rebaixado: o marcado na tabela ou na página; quem caiu em campo fica com a marca, também o que voltou pelo acesso
-(D-319: 2020/21 Al-Tadamon e Al-Yarmouk, pela First League); o salvo pela ampliação da liga fica sem a marca, com a nota
+Rebaixado: o marcado na tabela ou na página; quem caiu na fase de classificação e subiu na mesma temporada fica sem a
+marca, com a nota (D-323: 2020/21 Al-Tadamon e Al-Yarmouk, pela First League; como 1999/00 Al-Arabi e Al-Nasr); o salvo
+pela ampliação da liga fica sem a marca, com a nota
 (2012/13, 2017/18, 2019/20, 2025/26). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 Hora (só em 2025/26): a do Kuwait (o ogol dá a de Brasília; conferida com o Soccerway, 102 de 102 iguais em UTC).
 Datas (D-228, 25/12/2026): o jogo da rodada de vários dias da RSSSF ("Round 1 [Jan 30,31]") fica sem data, com "data

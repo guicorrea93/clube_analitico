@@ -119,16 +119,15 @@ REBAIXADOS_NOTA: dict = {
 }
 for _tp, _cs in REBAIXADOS_NOTA.items():
     REBAIXADOS.setdefault(_tp, set()).update(_cs)
-# nota de quem caiu e voltou na mesma temporada (KUW1-003): temporada -> {clube: nota}. D-319 (02/01/2027): quem caiu
-# em campo fica com a marca de rebaixado (só fica sem ela o salvo por ampliação da liga ou por rebaixamento revogado);
-# o Al-Tadamon e o Al-Yarmouk caíram para a First League e voltaram por ela, pelo acesso: ficam rebaixados, com a nota
+# nota de quem caiu e voltou na mesma temporada (KUW1-003): temporada -> {clube: nota}. D-323 (Guilherme, 02/01/2027;
+# RC5-649): o Al-Tadamon e o Al-Yarmouk caíram para a First League na fase de classificação e subiram por ela na mesma
+# temporada: SEM a marca de rebaixado, com a nota (a D-319 não cobre: ninguém desistiu), como o Al-Arabi e o Al-Nasr de
+# 1999/00
 NOTA_LINHA: dict = {
-    "2020/21": {c: "rebaixado (D-319): caiu para a First League (2ª divisão) na fase de classificação e voltou à 1ª "
-                   f"divisão pelo acesso na First League (RSSSF kuw2021: \"{n}.{x} ... Promoted\"); joga 2021/22"
+    "2020/21": {c: "caiu para a First League na fase de classificação e subiu por ela (RSSSF kuw2021: "
+                   f"\"{n}.{x} ... Promoted\"); joga 2021/22"
                 for c, n, x in (("Al-Tadamon de Farwaniya", 1, "Al-Tadamon"), ("Al-Yarmouk de Mishref", 2, "Al-Yarmouk"))},
 }
-for _tp, _cs in NOTA_LINHA.items():
-    REBAIXADOS.setdefault(_tp, set()).update(_cs)
 # o salvo por ampliação da liga, abaixo da linha do rebaixamento (D-319: sem a marca, com a nota): temporada -> {clube: nota}
 NAO_REBAIXADO_NOTA: dict = {
     "2025/26": {c: f"{n}º, abaixo da linha do rebaixamento na tabela do grupo (RSSSF kuw2026), sem a marca de rebaixado: "

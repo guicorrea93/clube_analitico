@@ -26,6 +26,9 @@
   1980/81 sem posição; notas de 1980/81, 2002/03, 2017/18 e dos artilheiros (ARTILHEIRO_NOTA).
 - Reconferência de 02/01/2027: o artilheiro de uma fonte só sai da lista (D-75; ARTILHEIRO_FORA: 2000/01, KUW1-011); a
   ordem dos eliminados pela campanha toda (D-295; parte2.py, RC5-597).
+- 3º recado de 02/01/2027: 2020/21 Al-Tadamon e Al-Yarmouk sem a marca, com a nota (D-323, RC5-649; parte2.NOTA_LINHA);
+  o jogo dado sem gols com vencedor de 2003/04 é W.O. (wo_m; RC5-651); artilheiro pela soma só com a 2ª fonte
+  (ARTILHEIRO_NOTA), o de uma fonte só sai com a nota na edição (D-324).
 
 Uso: python coleta/kuw-1/importar.py [temporada ...]   (ex.: 1983/84 2010/11)
 """
@@ -930,6 +933,12 @@ def main() -> None:
                 elif not j.get("vencedor"):
                     obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                                + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
+                # código comum (a), D-229 (RC5-651): o jogo dado sem gols COM vencedor é W.O. (wo_m/wo_v), não "awd"
+                # ("awd" sem gols é só a derrota dada aos dois); 2003/04, 200304-0095
+                if j.get("vencedor") and j["gm"] is None:
+                    if j["vencedor"] not in (j["mandante"], j["visitante"]):
+                        raise SystemExit(f"{tp}: vencedor {j['vencedor']!r} fora do jogo {j['mandante']} x {j['visitante']}")
+                    esp = "wo_m" if j["vencedor"] == j["mandante"] else "wo_v"
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
                          "data": j.get("data_pacote") or (None if j.get("entre") else j["data"]),
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
@@ -958,10 +967,19 @@ def main() -> None:
             if por:
                 topo = max(sum(c.values()) for c in por.values())
                 for p_, c in por.items():
-                    if sum(c.values()) == topo and (tp, p_) not in ARTILHEIRO_FORA:
-                        ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"
-                                              + (f"; {ARTILHEIRO_NOTA[(tp, p_)]}" if (tp, p_) in ARTILHEIRO_NOTA else "")})
+                    if sum(c.values()) != topo:
+                        continue
+                    # D-324 (02/01/2027): a soma só vale com uma lista de outra página que dá o mesmo número
+                    # (ARTILHEIRO_NOTA); de uma fonte só, sai da lista, com a explicação na nota da edição
+                    if (tp, p_) in ARTILHEIRO_FORA or (tp, p_) not in ARTILHEIRO_NOTA:
+                        ed_l[-1]["observacao"] = "; ".join(x for x in (
+                            ed_l[-1]["observacao"],
+                            f"artilheiro fora: {p_} ({c.most_common(1)[0][0]}), {topo} gols, só pela RSSSF (a soma dos "
+                            "gols com autor e a lista \"Topscorers\" são da mesma página; nenhuma outra lista o dá; "
+                            "D-75, D-324)") if x)
+                        continue
+                    ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
+                                 "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed}); {ARTILHEIRO_NOTA[(tp, p_)]}"})
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",
