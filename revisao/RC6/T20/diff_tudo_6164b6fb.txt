@@ -1,0 +1,15 @@
+cam-1	só em B
+chn-1	só em B
+irn-1	ESC +0 -0 ~0 (antes 48, depois 48; clubes 108)	resto:{'ARTC/*/*/*': 7, 'ED/*/terceiro': 2, 'EDS/*/mv/*/*': 34, 'EDS/*/nota': 4, 'EDS/*/tab/*/*': 180, 'EDS/*/jogos/*/*': 7, 'EDS/*/tab/*': 4, 'EDS/*/cob': 1, 'EDS/*/art/*/*': 23, 'PART/*/*/*': 41, 'TX/cartoes': 1}
+irq-1	só em B
+ksa-1	ESC +0 -0 ~0 (antes 35, depois 35; clubes 43)	resto:{'ARTC/*/*/*': 103, 'ED/*/terceiro': 5, 'EDS/*/jogos/*/*': 152, 'EDS/*/tab/*/*': 52, 'EDS/*/art/*/*': 28, 'EDS/*/artof/*/*': 1, 'EDS/*/mv/*/*': 2, 'PART/*/*/*': 11}
+kuw-1	só em B
+mas-1	ESC +0 -0 ~0 (antes 30, depois 30; clubes 42)	resto:{'ARTC/*/*/*': 77, 'EDS/*/art/*/*': 39, 'EDS/*/nota': 3, 'EDS/*/jogos/*/*': 325}
+qat-1	ESC +0 -0 ~0 (antes 18, depois 18; clubes 20)	resto:{'ARTC/*/*/*': 11, 'EDS/*/art/*/*': 18, 'EDS/*/jogos/*/*': 94, 'EDS/*/nota': 1}
+tha-1	ESC +0 -0 ~0 (antes 45, depois 45; clubes 54)	resto:{'EDS/*/jogos/*/*': 60, 'EDS/*/nota': 1}
+uae-1	ESC +0 -0 ~0 (antes 24, depois 24; clubes 23)	resto:{'ARTC/*/*/*': 52, 'EDS/*/disputa': 1, 'EDS/*/grupos': 1, 'EDS/*/nota': 1, 'EDS/*/pun': 1, 'EDS/*/tab/*/*': 36, 'EDS/*/art/*/*': 13, 'PART/*/*/*': 2}
+uzb-1	ESC +0 -0 ~0 (antes 22, depois 22; clubes 42)	resto:{'ARTC/*/*/*': 35, 'EDS/*/art/*/*': 11}
+vie-1	só em B
+
+caminhos (nº de competições): {'ARTC/*/*/*': 6, 'ED/*/terceiro': 2, 'EDS/*/mv/*/*': 2, 'EDS/*/nota': 5, 'EDS/*/tab/*/*': 3, 'EDS/*/jogos/*/*': 5, 'EDS/*/tab/*': 1, 'EDS/*/cob': 1, 'EDS/*/art/*/*': 6, 'PART/*/*/*': 3, 'TX/cartoes': 1, 'EDS/*/artof/*/*': 1, 'EDS/*/disputa': 1, 'EDS/*/grupos': 1, 'EDS/*/pun': 1}
+ESC: +0 -0 ~0 em 0 competições

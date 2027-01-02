@@ -863,3 +863,14 @@ Abertos por dono: coleta-europa 141, coleta-asia 84, banco-painel 72, coleta-bra
 
 `achados.csv` em 02/01 (4): 3867 achados: 367 abertos (27 altos, 125 médios, 215 baixos), 2966 corrigidos, 528 `nao-e-erro`, 6 `sem-prova`.
 Abertos por dono: coleta-europa 141, banco-painel 72, coleta-brasil 70, coleta-asia 33, coleta-sulamerica 24, coleta-africa 20, coleta-concacaf 6, inventario 1.
+
+## 52. Agente 1: 04a6f8bf9 e 6164b6fbf (T20), 02/01/2027
+
+- América do Sul pelo 29166d9b6 (14 recargas, RC5-564), 10 ligas novas da Ásia (sgp, oma, jor, bhr, tkm, irq, vie, kuw, cam, chn-1)
+  e 9 recargas da Ásia (aus-1 pelo 2e90693bb): site = GitHub (221), banco = pacote, painel = banco; nenhum campeão, vice ou
+  rebaixado mudou; 12 terceiros certos; 525 cadastros novos sem duplicado; 274 telas, 0 erro. Novos RC5-616 e 617 (baixos).
+  Roteiro: `revisao/RC6/brutos/brief-t20-02-01.md`. Recado: agente 1 (16º).
+- Em curso: América do Sul bcba5894 (SA20; `brief-sa-02-01-b.md`); 1ª revisão das 26 da Ásia (AS23 a AS27).
+
+`achados.csv` em 02/01 (5): 3869 achados: 369 abertos (27 altos, 125 médios, 217 baixos), 2966 corrigidos, 528 `nao-e-erro`, 6 `sem-prova`.
+Abertos por dono: coleta-europa 141, banco-painel 74, coleta-brasil 70, coleta-asia 33, coleta-sulamerica 24, coleta-africa 20, coleta-concacaf 6, inventario 1.

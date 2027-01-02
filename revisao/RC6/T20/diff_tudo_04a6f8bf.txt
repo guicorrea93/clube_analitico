@@ -1,0 +1,21 @@
+arg-1	ESC +0 -0 ~0 (antes 85, depois 85; clubes 172)	resto:{'ED/*/terceiro': 1, 'EDS/*/sp/*/*': 15, 'EDS/*/jogos/*/*': 22, 'EDS/*/tab/*/*': 12, 'PART/*/*/*': 2}
+arg-2	ESC +0 -0 ~0 (antes 99, depois 99; clubes 206)	resto:{'ED/*/terceiro': 2, 'EDS/*/jogos/*/*': 534, 'EDS/*/tab/*/*': 113, 'EDS/*/mv/*/*': 8, 'EDS/*/sp/*/*': 3, 'PART/*/*/*': 19}
+arg-3	ESC +0 -0 ~0 (antes 47, depois 47; clubes 116)	resto:{'EDS/*/jogos/*/*': 121, 'EDS/*/sp/*/*': 2}
+bhr-1	só em B
+bol-2	ESC +0 -0 ~0 (antes 27, depois 27; clubes 223)	resto:{'EDS/*/jogos/*/*': 187, 'EDS/*/mv/*/*': 16, 'EDS/*/tab/*/*': 145, 'PART/*/*/*': 28}
+chi-2	ESC +0 -0 ~0 (antes 46, depois 46; clubes 83)	resto:{'CJV/*/*/*': 5, 'CUR/edicoes/por_ed/*/g': 1, 'CUR/edicoes/por_ed/*/j': 1, 'CUR/jogos/mando/*': 3, 'CUR/jogos/n': 1, 'CUR/jogos/placar/*/*': 1, 'EDS/*/disputa/*/*': 1, 'EDS/*/g': 1, 'EDS/*/j': 1, 'EDS/*/jogos': 1, 'EDS/*/sp': 1, 'EDS/*/tab/*/*': 4, 'TX/cartoes': 1, 'TX/gl-info': 1, 'TX/jv-info': 1, 'VIT/*/*': 6}
+chi-3	ESC +0 -0 ~0 (antes 24, depois 24; clubes 175)	resto:{'EDS/*/disputa/*/*': 1, 'EDS/*/jogos/*/*': 483}
+chi-copa	ESC +1 -0 ~0 (antes 45, depois 46; clubes 195)	resto:{'COR/*': 1}
+jor-1	só em B
+oma-1	só em B
+per-1	ESC +1 -0 ~0 (antes 42, depois 43; clubes 159)	resto:{'COR/*': 1, 'ED/*/terceiro': 2, 'EDS/*/jogos/*/*': 101, 'EDS/*/mv/*/*': 8, 'EDS/*/obl': 2, 'EDS/*/pun': 2, 'EDS/*/tab/*/*': 50, 'PART/*/*/*': 10, 'TX/cartoes': 1}
+per-3	ESC +0 -0 ~0 (antes 24, depois 24; clubes 258)	resto:{'EDS/*/sp/*/*': 3, 'EDS/*/jogos/*/*': 1821, 'EDS/*/mv/*/*': 22, 'EDS/*/tab/*/*': 249, 'EDS/*/disputa/*/*': 4, 'PART/*/*/*': 48}
+sgp-1	só em B
+tkm-1	só em B
+uru-3	ESC +0 -0 ~0 (antes 23, depois 23; clubes 73)	resto:{'EDS/*/sp/*/*': 1, 'EDS/*/tab/*/*': 2}
+ven-2	ESC +0 -0 ~0 (antes 36, depois 36; clubes 146)	resto:{'ARTCOB/*': 1, 'CJV/*/*/*': 5, 'CUR/edicoes/por_ed/*/g': 1, 'CUR/edicoes/por_ed/*/j': 1, 'CUR/jogos/mando/*': 3, 'CUR/jogos/n': 1, 'CUR/jogos/placar/*/*': 1, 'EDS/*/cob': 1, 'EDS/*/disputa/*/*': 2, 'EDS/*/g': 1, 'EDS/*/j': 1, 'EDS/*/jogos': 1, 'EDS/*/sp': 1, 'EDS/*/tab/*/*': 6, 'TX/cartoes': 1, 'TX/gl-info': 1, 'TX/jv-info': 1, 'VIT/*/*': 39}
+ven-3	ESC +0 -0 ~0 (antes 13, depois 13; clubes 184)	resto:{'ARTCOB/*': 2, 'CJV/*/*': 10, 'EDS/*/tab/*/*': 2, 'EDS/*/gol/v': 1, 'PART/*': 2, 'VIT/*/*': 1}
+ven-copa	ESC +0 -0 ~0 (antes 39, depois 39; clubes 162)	resto:{'ARTC/*': 2, 'ARTCOB/*': 6, 'CJV/*/*': 30, 'EDS/*/mv/*/*': 5, 'EDS/*/tab/*/*': 4, 'EDS/*/sp/*/*': 2, 'PART/*': 6, 'VIT/*/*': 3}
+
+caminhos (nº de competições): {'ED/*/terceiro': 3, 'EDS/*/sp/*/*': 6, 'EDS/*/jogos/*/*': 7, 'EDS/*/tab/*/*': 10, 'PART/*/*/*': 5, 'EDS/*/mv/*/*': 5, 'CJV/*/*/*': 2, 'CUR/edicoes/por_ed/*/g': 2, 'CUR/edicoes/por_ed/*/j': 2, 'CUR/jogos/mando/*': 2, 'CUR/jogos/n': 2, 'CUR/jogos/placar/*/*': 2, 'EDS/*/disputa/*/*': 4, 'EDS/*/g': 2, 'EDS/*/j': 2, 'EDS/*/jogos': 2, 'EDS/*/sp': 2, 'TX/cartoes': 3, 'TX/gl-info': 2, 'TX/jv-info': 2, 'VIT/*/*': 4, 'COR/*': 2, 'EDS/*/obl': 1, 'EDS/*/pun': 1, 'ARTCOB/*': 3, 'EDS/*/cob': 1, 'CJV/*/*': 2, 'EDS/*/gol/v': 1, 'PART/*': 2, 'ARTC/*': 1}
+ESC: +2 -0 ~0 em 2 competições
