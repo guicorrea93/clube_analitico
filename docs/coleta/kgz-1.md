@@ -35,12 +35,16 @@ Zhashtyk-Ak-Altyn, Lokomotiv Jalal-Abad ≠ FC Jalal-Abad.
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; os W.O. da tabela de confrontos ("+:-") como 3-0, como
 as tabelas contam (menos na primeira fase de 1995, em que a tabela não conta os gols: o jogo fica sem placar, com o
 vencedor); a vitória dada sem gols ("awarded 0-0 win", 2026; "awarded a 0-0 loss", 2007) e o resultado sem placar
-("bt", 1998) ficam sem placar, com o vencedor na observação; a derrota dada aos dois (1994, 2004) fica sem placar.
+("bt", 1998, `vit_m`) ficam sem placar, com o vencedor na observação; a derrota dada aos dois (1994, 2004) fica sem
+placar.
 Jogos: a RSSSF, com o ogol completando o que falta (2018 e 2026, um jogo cada) e o mando do ogol onde a lista da RSSSF
 repete o mando do par (5 jogos, em 2012, 2024 e 2026). Correções com prova em `coleta/kgz-1/explicacoes.py`. Classificação: a tabela final da
 RSSSF, com o campeão em cima; nas temporadas em fases, a fase alcançada. Pontos por vitória tirados da tabela (2 até
-1994, 3 desde 1995). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols
-têm autor.
+1994, 3 desde 1995). Rebaixado: o marcado na tabela, conferido contra a temporada seguinte (quem caiu e ficou na 1ª
+divisão fica com a marca e a nota, D-319). Artilheiro só com duas fontes que batem no nome e nos gols (D-75): a soma dos
+gols com autor (ao menos 95% dos gols com autor) conferida com a Wikipédia ru ou o transfermarkt, ou as listas da RSSSF
+e da Wikipédia ru, ou as Wikipédias en e ru (D-312). Grafias do mesmo autor no mesmo clube e temporada juntas (acento,
+caixa, apóstrofo, hífen; o sobrenome sozinho com o nome do único com aquele sobrenome no clube).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
@@ -95,6 +99,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - os jogos são os da tabela de confrontos da RSSSF (sem a data); os W.O. ("+:-") entram como 3-0, como a tabela final conta; o Semetei x Alai Osh (1-1) foi anulado (RSSSF: "Annuled results") e o W.O. ficou no lugar.
 - 132 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
+- Artilheiro: Igor Sergeev (Orto-Nur Sokuluk), 26.
 
 ### 1993
 
@@ -111,6 +116,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - a tabela da Wikipédia traz os "real goals" da RSSSF (sem os gols dos W.O.); fica a tabela principal da RSSSF, que conta 3-0 nos W.O. e fecha com os jogos.
 - 182 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
 - Diferenças: tabela RSSSF x Wikipédia, Kant-Oil Kant: 26 22-3-1 91-16 x 26 22-3-1 85-16; tabela RSSSF x Wikipédia, Shakhtyor Kyzyl-Kiya: 26 19-6-1 83-16 x 26 19-6-1 80-16; tabela RSSSF x Wikipédia, Ak-Maral Tokmak: 26 20-3-3 60-12 x 26 20-3-3 51-12; tabela RSSSF x Wikipédia, Alga Bishkek: 26 19-2-5 72-21 x 26 19-2-5 66-21; tabela RSSSF x Wikipédia, Dinamo-Manas-SKIF Bishkek: 26 16-3-7 50-19 x 26 16-3-7 44-19; tabela RSSSF x Wikipédia, Alay Osh: 26 12-7-7 49-28 x 26 12-7-7 46-28; tabela RSSSF x Wikipédia, SKA-Alay Osh: 26 10-4-12 36-43 x 26 10-4-12 30-43; tabela RSSSF x Wikipédia, Kyrgyzaltyn: 26 9-4-13 37-40 x 26 9-4-13 34-31; tabela RSSSF x Wikipédia, Rotor Bishkek: 26 7-6-13 29-41 x 26 7-6-13 23-41; tabela RSSSF x Wikipédia, Zhashtyk-Ak-Altyn Kara-Suu: 26 9-1-16 38-69 x 26 9-1-16 32-63; tabela RSSSF x Wikipédia, Neftchi Kochkor-Ata: 26 3-5-18 23-84 x 26 3-5-18 17-84; tabela RSSSF x Wikipédia, Uchkun Kara-Suu: 26 3-4-19 10-59 x 26 3-4-19 10-38; tabela RSSSF x Wikipédia, Shakhtyor Tash-Kumyr: 26 3-3-20 19-94 x 26 3-3-20 10-88; tabela RSSSF x Wikipédia, FC Jalal-Abad: 26 2-3-21 15-76 x 26 2-3-21 15-43.
+- Artilheiro: Aleksandr Merzlikin (Kant-Oil Kant), 25.
 
 ### 1995
 
@@ -120,6 +126,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - na Zona B, a tabela de confrontos dá uma vitória a mais ao Alai Gulcha (o SKA-Alay) e uma a menos ao Dinamo Osh (1 gol de diferença para cada um): um dos dois jogos do par (Alai Gulcha 3-2 Dinamo Osh, Dinamo Osh 0-1 Alai Gulcha) deve ter o placar invertido, sem dizer qual; ficam os confrontos.
 - classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as fases.
 - Diferenças: tabela, Primeira fase (Zona B), SKA-Alay Osh: RSSSF {'jogos': 14, 'vitorias': 9, 'empates': 1, 'derrotas': 4, 'gols_pro': 17, 'gols_contra': 12}, jogos {'jogos': 14, 'vitorias': 10, 'empates': 1, 'derrotas': 3, 'gols_pro': 18, 'gols_contra': 11}; tabela, Primeira fase (Zona B), Dinamo-UVD Osh: RSSSF {'jogos': 14, 'vitorias': 8, 'empates': 3, 'derrotas': 3, 'gols_pro': 31, 'gols_contra': 14}, jogos {'jogos': 14, 'vitorias': 7, 'empates': 3, 'derrotas': 4, 'gols_pro': 30, 'gols_contra': 15}.
+- Artilheiro: Aleksandr Merzlikin (Kant-Oil Kant), 27.
 
 ### 1996
 
@@ -129,12 +136,14 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - a tabela de confrontos não fecha com a tabela final em 5 clubes (SKA-Alay, Rotor e Alga com uma vitória a mais, Neftchi com duas a menos e Dinamo-Manas-SKIF com uma a menos, e os gols de 2 a 5): casas trocadas, sem dizer quais; sem outra fonte (a Wikipédia só tem a tabela), ficam os confrontos.
 - 132 jogo(s) só na tabela de confrontos da RSSSF (sem a data).
 - Diferenças: tabela, SKA-Alay Osh: RSSSF {'jogos': 22, 'vitorias': 10, 'empates': 3, 'derrotas': 9, 'gols_pro': 35, 'gols_contra': 27}, jogos {'jogos': 22, 'vitorias': 11, 'empates': 3, 'derrotas': 8, 'gols_pro': 37, 'gols_contra': 25}; tabela, Rotor Bishkek: RSSSF {'jogos': 22, 'vitorias': 9, 'empates': 3, 'derrotas': 10, 'gols_pro': 31, 'gols_contra': 34}, jogos {'jogos': 22, 'vitorias': 10, 'empates': 3, 'derrotas': 9, 'gols_pro': 34, 'gols_contra': 31}; tabela, Alga Bishkek: RSSSF {'jogos': 22, 'vitorias': 7, 'empates': 3, 'derrotas': 12, 'gols_pro': 34, 'gols_contra': 42}, jogos {'jogos': 22, 'vitorias': 8, 'empates': 3, 'derrotas': 11, 'gols_pro': 36, 'gols_contra': 40}; tabela, Neftchi Kochkor-Ata: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 3, 'derrotas': 13, 'gols_pro': 22, 'gols_contra': 40}, jogos {'jogos': 22, 'vitorias': 4, 'empates': 3, 'derrotas': 15, 'gols_pro': 17, 'gols_contra': 45}; tabela, Dinamo-Manas-SKIF Bishkek: RSSSF {'jogos': 22, 'vitorias': 5, 'empates': 3, 'derrotas': 14, 'gols_pro': 17, 'gols_contra': 40}, jogos {'jogos': 22, 'vitorias': 4, 'empates': 3, 'derrotas': 15, 'gols_pro': 15, 'gols_contra': 42}.
+- Artilheiro: Aleksandr Merzlikin (RUOR-Guardia Bishkek), 17.
 
 ### 1997
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - os jogos sem a data; os autores só da 10ª rodada em diante.
+- Artilheiro: Farkhat Khaitbayev (Kyrgyzaltyn), 17.
 
 ### 1998
 
@@ -143,6 +152,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - o Dordoy-Zhashtyk-SKIF desistiu na Zona Norte depois de 5 jogos, e os jogos dele foram anulados (RSSSF: "withdrew; all results annulled").
 - na Zona Sul, os jogos dão ao Energetik uma vitória a menos, ao Aldiyer uma a mais e ao Svetotekhnika um empate no lugar de uma vitória, com os mesmos gols: resultados de jogos dados que a página não diz; ficam os jogos.
 - classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números somam as fases.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada); 8 com só o sobrenome, que fica com o nome do único com aquele sobrenome no clube.
 - Diferenças: tabela, Primeira fase (Zona Sul), Energetik Kara-Kul: RSSSF {'jogos': 22, 'vitorias': 9, 'empates': 6, 'derrotas': 7, 'gols_pro': 32, 'gols_contra': 35}, jogos {'jogos': 22, 'vitorias': 8, 'empates': 6, 'derrotas': 8, 'gols_pro': 32, 'gols_contra': 35}; tabela, Primeira fase (Zona Sul), Aldiyer Kurshab: RSSSF {'jogos': 22, 'vitorias': 6, 'empates': 3, 'derrotas': 13, 'gols_pro': 33, 'gols_contra': 45}, jogos {'jogos': 22, 'vitorias': 7, 'empates': 3, 'derrotas': 12, 'gols_pro': 33, 'gols_contra': 45}; tabela, Primeira fase (Zona Sul), Svetotekhnika Mailuu-Suu: RSSSF {'jogos': 22, 'vitorias': 4, 'empates': 3, 'derrotas': 15, 'gols_pro': 30, 'gols_contra': 69}, jogos {'jogos': 22, 'vitorias': 3, 'empates': 4, 'derrotas': 15, 'gols_pro': 30, 'gols_contra': 69}.
 
 ### 1999
@@ -150,24 +160,32 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 12 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - a RSSSF só tem parte dos jogos (92 dos 132); o Energetik desistiu depois do 1º turno e perdeu por 0-3 os jogos restantes, e o Dinamo Jalal-Abad foi expulso ("awarded a 0-3 loss in their remaining matches"); o 3º lugar foi dividido entre o Zhashtyk e o Polyot ("sharing the 3rd place officially").
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 com só o sobrenome, que fica com o nome do único com aquele sobrenome no clube.
+- Artilheiro: Ismail Malikov (Zhashtyk-Ak-Altyn Kara-Suu), 16.
 
 ### 2000
 
 - Formato: pontos corridos, 12 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - a RSSSF só tem parte dos jogos (70 dos 132), sem a data na maioria; o Polyot acabou depois da temporada.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 com só o sobrenome, que fica com o nome do único com aquele sobrenome no clube.
+- Artilheiro: Valery Berezovskiy (Alga Bishkek), 32.
 
 ### 2001
 
 - Formato: pontos corridos, 8 clubes (jogos incompletos).
 - Jogos: RSSSF.
 - liga de 4 turnos; a RSSSF só tem parte dos jogos (65 dos 112); o Semetey desistiu depois do 1º jogo, e o registro dele foi anulado (fica fora da tabela).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 com só o sobrenome, que fica com o nome do único com aquele sobrenome no clube.
+- Artilheiro: Nurlan Razhabaliyev (Zhashtyk-Ak-Altyn Kara-Suu), 28.
 
 ### 2002
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - o Dinamo KPK Jalal-Abad desistiu antes do campeonato e voltou depois de 2 rodadas como FK Jalal-Abad; o Druzhba passou a se chamar Ak Bula Aravan durante a temporada.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 4 com só o sobrenome, que fica com o nome do único com aquele sobrenome no clube.
+- Artilheiro: Yevgeny Boldygin (Zhashtyk-Ak-Altyn Kara-Suu), 19.
 
 ### 2003
 
@@ -183,12 +201,16 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - o Shoro desistiu depois de 2 turnos e o Neftchi depois de 3; os jogos restantes deles foram dados 0-3, e o Neftchi x Shoro do 3º turno, como derrota dos dois ("Awarded 0-3 both").
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 com só o sobrenome, que fica com o nome do único com aquele sobrenome no clube.
+- Artilheiro: Zamirbek Jumagulov (Dordoi Bishkek), 28.
 
 ### 2005
 
 - Formato: pontos corridos, 8 clubes, com desempate do título.
 - Jogos: RSSSF.
 - o Al Fagir desistiu depois de 4 jogos e o Guardia RUOR depois de 13; o título foi decidido no play-off (Dordoy-Dinamo 1-1 Shoro-SKA, 4-2 nos pênaltis), depois do empate em 60 pontos.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 3 com só o sobrenome, que fica com o nome do único com aquele sobrenome no clube.
+- Artilheiro: Yevgeny Boldygin (Zhashtyk-Ak-Altyn Kara-Suu), 23.
 
 ### 2006
 
@@ -203,6 +225,8 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Formato: pontos corridos, 9 clubes.
 - Jogos: RSSSF.
 - o Aviator-AAL desistiu em agosto, e os jogos dele foram anulados ("having played fewer than half"); o Neftchi desistiu ou foi excluído em outubro, e os 5 jogos restantes dele foram dados como derrota sem gols ("awarded a 0-0 loss"): ficam sem placar, com o vencedor.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada); 14 com só o sobrenome, que fica com o nome do único com aquele sobrenome no clube.
+- Artilheiro: Almazbek Mirzaliev (Abdysh-Ata Kant), 21.
 
 ### 2008
 
@@ -230,6 +254,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - 4 jogo(s) da rodada de vários dias da RSSSF, com o intervalo na observação (D-228): 4 com o dia do ogol, dentro do intervalo (D-245).
 - ogol: 46 placares iguais, 2 diferentes.
 - Diferenças: 2010-09-12 Abdysh-Ata Kant 3-0 Alga (2010) (ogol 5-0); 2010-09-05 Alga (2010) 0-5 Abdysh-Ata Kant (ogol 0-3); tabela RSSSF x Wikipédia, Dordoi Bishkek: 20 13-3-4 49-18 x 20 13-3-4 43-18.
+- Artilheiro: Talaybek Djumatayev (Neftchi Kochkor-Ata), 15.
 
 ### 2011
 
@@ -240,6 +265,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 47 placares iguais, 3 diferentes.
 - Diferenças: 2011-06-11 Alga (2010) 0-4 Dordoi Bishkek (ogol 2-4); 2011-09-08 Abdysh-Ata Kant 1-0 Neftchi Kochkor-Ata (ogol 1-2); 2011-10-11 Neftchi Kochkor-Ata 2-1 Abdysh-Ata Kant (ogol 0-1); tabela RSSSF x Wikipédia, Dordoi Bishkek: 18 13-3-2 48-12 x 20 15-3-2 54-12; tabela RSSSF x Wikipédia, Neftchi Kochkor-Ata: 18 10-5-3 26-14 x 20 12-5-3 32-14; tabela RSSSF x Wikipédia, Abdysh-Ata Kant: 18 8-4-6 31-24 x 20 10-4-6 37-24; tabela RSSSF x Wikipédia, Alga (2010): 18 5-5-8 23-36 x 20 7-5-8 29-36; tabela RSSSF x Wikipédia, Alay Osh: 18 3-3-12 19-36 x 20 5-3-12 25-36; tabela RSSSF x Wikipédia, Issyk-Kul Karakol: 10 1-0-9 8-33 x 20 1-0-19 8-63.
+- Artilheiro: Vladimir Verevkin (Alga (2010)), 12.
 
 ### 2012
 
@@ -253,6 +279,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - 7 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
 - ogol: 91 placares iguais, 2 diferentes.
 - Diferenças: 2012-09-17 Dinamo Bishkek 2-1 Alga (2010) (ogol 6-0); 2012-09-19 Abdysh-Ata Kant 6-0 FC-95 (ogol 1-2).
+- Artilheiro: Kayumzhan Sharipov (Dordoi Bishkek), 17.
 
 ### 2013
 
@@ -264,6 +291,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - FC-95 x Ala-Too (2012) (2013-06-07): mando do ogol (a RSSSF repete o mando do outro jogo do par).
 - KG United x Abdysh-Ata Kant (2013-06-11): mando do ogol (a RSSSF repete o mando do outro jogo do par).
 - classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números são os da tabela final do grupo (com a primeira fase).
+- Artilheiro: Almazbek Mirzaliev (Abdysh-Ata Kant), 20.
 
 ### 2014
 
@@ -271,11 +299,13 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - classificação: a última fase primeiro, depois os eliminados nas fases de antes; entre os eliminados na mesma fase, pelos pontos dela (por jogo só entre grupos de tamanhos diferentes), depois o saldo e os gols pró (num grupo só, a ordem da tabela); os números são os da tabela final do grupo (com a primeira fase).
 - 1 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
+- Artilheiro: Kaleemullah (Dordoi Bishkek), 18.
 
 ### 2015
 
 - Formato: pontos corridos, 6 clubes.
 - Jogos: RSSSF.
+- Artilheiro: Alia Sylla (Alay Osh), 17.
 
 ### 2016
 
@@ -301,6 +331,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - 1 jogo(s) que a RSSSF não tem, pelo ogol: Kyrgyzaltyn 0-1 Alay Osh (2018-10-31).
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 111 placares iguais, 0 diferentes.
+- Artilheiro: Joel Kojo (Alay Osh), 26.
 
 ### 2019
 
@@ -319,6 +350,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - ogol: 56 placares iguais, 0 diferentes.
 - Wikipédia: 55 placares iguais, 1 diferentes.
 - Diferenças: 2020-10-01 Abdysh-Ata Kant 0-0 Neftchi Kochkor-Ata (Wikipédia 1-5); tabela RSSSF x Wikipédia, Neftchi Kochkor-Ata: 14 8-2-4 22-14 x 14 9-1-4 27-15; tabela RSSSF x Wikipédia, Abdysh-Ata Kant: 14 6-6-2 20-12 x 14 6-5-3 21-17.
+- Artilheiro: Mirlan Murzaev (Dordoi Bishkek), 10.
 
 ### 2021
 
@@ -328,6 +360,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 110 placares iguais, 1 diferentes.
 - Diferenças: 2021-10-17 Alga (2010) 4-1 Kyrgyzaltyn (ogol 3-0); tabela RSSSF x Wikipédia, Abdysh-Ata Kant: 28 16-9-3 65-33 x 28 17-8-3 66-31; tabela RSSSF x Wikipédia, Alay Osh: 28 13-8-7 47-37 x 28 13-7-8 45-38.
+- Artilheiro: Mirbek Akhmataliev (Abdysh-Ata Kant), 17.
 
 ### 2022
 
@@ -345,6 +378,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - ogol: 133 placares iguais, 1 diferentes.
 - Diferenças: 2023-10-21 Alga (2010) 2-1 Dordoi Bishkek (ogol 1-2); tabela RSSSF x Wikipédia, Ilbirs: 27 7-5-15 32-53 x 27 7-5-15 31-53; tabela RSSSF x Wikipédia, OshMU: 27 6-5-16 29-53 x 27 6-5-16 29-52.
+- Artilheiro: Danin Talovic (Dordoi Bishkek), 14.
 
 ### 2024
 
@@ -377,6 +411,7 @@ da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
 - o Abdış-Ata x Bars de 9/5 (2-1 em campo) foi dado ao Bars sem gols (RSSSF: "Awarded 0-0 win to Bars, Abdış-Ata fielded a suspended player"), e a tabela da RSSSF conta a vitória sem os gols; a da Wikipédia conta 3-0; o ogol dá os dois Talant x Asia Talas com o mando trocado (o mesmo resultado).
 - Muras United x Dordoi Bishkek (2026-04-15): mando do ogol (a RSSSF repete o mando do outro jogo do par).
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - ogol: 236 placares iguais, 2 diferentes.
 - Diferenças: 2026-03-07 Talant 4-1 Asia Talas (ogol 2-4); 2026-11-02 Asia Talas 4-2 Talant (ogol 1-4); tabela RSSSF x Wikipédia, Bars Issyk-Kul: 30 22-4-4 78-35 x 30 22-4-4 81-35; tabela RSSSF x Wikipédia, Abdysh-Ata Kant: 30 4-6-20 21-51 x 30 4-6-20 21-54.
 - Artilheiro: Mykola Ahapov (Asia Talas), 20.

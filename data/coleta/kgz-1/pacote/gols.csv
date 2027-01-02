@@ -186,7 +186,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0017,Dinamo Kant,Mustafayev,49,,normal,RSSSF
 1998-0018,RUOR-Guardia Bishkek,Ajiyev,68,,normal,RSSSF
 1998-0018,RUOR-Guardia Bishkek,Lisichkin,71,,normal,RSSSF
-1998-0019,Alga Bishkek,Jumakeyev,20,,penalti,RSSSF
+1998-0019,Alga Bishkek,Murat Jumakeyev,20,,penalti,RSSSF
 1998-0019,RUOR-Guardia Bishkek,Makhmutov,67,,penalti,RSSSF
 1998-0020,Kyrgyzaltyn,Gevlenko,7,,normal,RSSSF
 1998-0020,Kyrgyzaltyn,Khaitbayev,46,,normal,RSSSF
@@ -200,8 +200,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0024,Orto-Nur Sokuluk,Aspaurov,10,,normal,RSSSF
 1998-0024,Orto-Nur Sokuluk,Lavrin,19,,normal,RSSSF
 1998-0024,Orto-Nur Sokuluk,Kunitsyn,25,,normal,RSSSF
-1998-0025,RUOR-Guardia Bishkek,Kadyrov,10,,normal,RSSSF
-1998-0025,RUOR-Guardia Bishkek,Kadyrov,27,,normal,RSSSF
+1998-0025,RUOR-Guardia Bishkek,A.Kadyrov,10,,normal,RSSSF
+1998-0025,RUOR-Guardia Bishkek,A.Kadyrov,27,,normal,RSSSF
 1998-0025,RUOR-Guardia Bishkek,Lisichkin,65,,normal,RSSSF
 1998-0025,RUOR-Guardia Bishkek,Merzlyakov,86,,normal,RSSSF
 1998-0025,Kyrgyzaltyn,Irgeshev,16,,normal,RSSSF
@@ -285,7 +285,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0053,Alga Bishkek,S.Kutsov,6,,normal,RSSSF
 1998-0053,Alga Bishkek,S.Kutsov,15,,normal,RSSSF
 1998-0053,Alga Bishkek,Zhumagulov,60,,normal,RSSSF
-1998-0053,Dinamo Bishkek,Ivanov,34,,normal,RSSSF
+1998-0053,Dinamo Bishkek,S.Ivanov,34,,normal,RSSSF
 1998-0053,Dinamo Bishkek,Kalyubin,90,,penalti,RSSSF
 1998-0054,Polyot Bishkek,Kamyshov,14,,normal,RSSSF
 1998-0054,Polyot Bishkek,Kamyshov,76,,normal,RSSSF
@@ -326,7 +326,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0068,Svetotekhnika Mailuu-Suu,Murzayev,89,,normal,RSSSF
 1998-0069,Zhashtyk-Ak-Altyn Kara-Suu,Safarov,30,,normal,RSSSF
 1998-0070,Svetotekhnika Mailuu-Suu,Levchev,16,,normal,RSSSF
-1998-0070,Zhashtyk-Ak-Altyn Kara-Suu,Baldygin,40,,normal,RSSSF
+1998-0070,Zhashtyk-Ak-Altyn Kara-Suu,Bal'dygin,40,,normal,RSSSF
 1998-0070,Zhashtyk-Ak-Altyn Kara-Suu,Israilov,49,,normal,RSSSF
 1998-0070,Zhashtyk-Ak-Altyn Kara-Suu,Israilov,55,,normal,RSSSF
 1998-0070,Zhashtyk-Ak-Altyn Kara-Suu,Israilov,78,,normal,RSSSF
@@ -357,7 +357,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0078,Shakhtyor Kyzyl-Kiya,Rajabaliyev,75,,normal,RSSSF
 1998-0079,FC Jalal-Abad,Yeliseyev,47,,normal,RSSSF
 1998-0079,FC Jalal-Abad,Makhamajanov,50,,normal,RSSSF
-1998-0079,FC Jalal-Abad,Yuldashev,89,,normal,RSSSF
+1998-0079,FC Jalal-Abad,S.Yuldashev,89,,normal,RSSSF
 1998-0080,SKA-Alay Osh,Salikhov,40,,normal,RSSSF
 1998-0080,Dinamo Ala-Buka,Bakhramov,7,,normal,RSSSF
 1998-0080,Dinamo Ala-Buka,Bakhramov,55,,normal,RSSSF
@@ -405,7 +405,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0089,Dinamo Ala-Buka,Tursunov,15,,normal,RSSSF
 1998-0089,Dinamo Ala-Buka,Tursunov,88,,normal,RSSSF
 1998-0089,Dinamo Ala-Buka,Bakhramov,21,,normal,RSSSF
-1998-0089,Dinamo Ala-Buka,Gafurov,66,,normal,RSSSF
+1998-0089,Dinamo Ala-Buka,N.Gafurov,66,,normal,RSSSF
 1998-0091,Bazar-Korgon-Babur,Batirov,45,,normal,RSSSF
 1998-0091,Bazar-Korgon-Babur,Batirov,83,,normal,RSSSF
 1998-0091,Aldiyer Kurshab,Proskurin,48,,normal,RSSSF
@@ -421,14 +421,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0093,Shakhtyor Kyzyl-Kiya,Tagayev,78,,normal,RSSSF
 1998-0093,Shakhtyor Kyzyl-Kiya,Kovalenko,87,,normal,RSSSF
 1998-0093,Svetotekhnika Mailuu-Suu,Mannabov,69,,penalti,RSSSF
-1998-0094,Aldiyer Kurshab,Uraimov,55,,normal,RSSSF
+1998-0094,Aldiyer Kurshab,Zh.Uraimov,55,,normal,RSSSF
 1998-0094,Aldiyer Kurshab,Mamatov,71,,normal,RSSSF
 1998-0094,Aldiyer Kurshab,Mamatov,83,,normal,RSSSF
 1998-0095,FC Nookat,Begishov,24,,normal,RSSSF
 1998-0096,Dinamo-UVD Osh,Bazarbayev,32,,normal,RSSSF
 1998-0096,Dinamo-UVD Osh,Bazarbayev,65,,normal,RSSSF
 1998-0096,Dinamo-UVD Osh,Kookov,82,,penalti,RSSSF
-1998-0096,Zhashtyk-Ak-Altyn Kara-Suu,Baldygin,9,,normal,RSSSF
+1998-0096,Zhashtyk-Ak-Altyn Kara-Suu,Bal'dygin,9,,normal,RSSSF
 1998-0096,Zhashtyk-Ak-Altyn Kara-Suu,Rozubayev,77,,normal,RSSSF
 1998-0097,Energetik Kara-Kul,Boyko,6,,normal,RSSSF
 1998-0097,Energetik Kara-Kul,Shermatov,61,,normal,RSSSF
@@ -440,7 +440,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0098,FC Jalal-Abad,Pazylov,73,,normal,RSSSF
 1998-0099,Dinamo Ala-Buka,Tursunov,87,,normal,RSSSF
 1998-0099,FC Nookat,Abdrazakov,80,,normal,RSSSF
-1998-0100,FC Jalal-Abad,Yuldashev,87,,normal,RSSSF
+1998-0100,FC Jalal-Abad,S.Yuldashev,87,,normal,RSSSF
 1998-0100,Shakhtyor Kyzyl-Kiya,Urmeyev,3,,normal,RSSSF
 1998-0100,Shakhtyor Kyzyl-Kiya,Gayzitdinov,79,,normal,RSSSF
 1998-0101,Svetotekhnika Mailuu-Suu,Alybayev,41,,normal,RSSSF
@@ -473,7 +473,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0109,Neftchi Kochkor-Ata,Ishanov,87,,normal,RSSSF
 1998-0109,SKA-Alay Osh,Ismanov,31,,normal,RSSSF
 1998-0110,Aldiyer Kurshab,K.Mamatov,78,,normal,RSSSF
-1998-0110,Aldiyer Kurshab,Uraimov,88,,normal,RSSSF
+1998-0110,Aldiyer Kurshab,Zh.Uraimov,88,,normal,RSSSF
 1998-0110,Svetotekhnika Mailuu-Suu,Mannabov,52,,penalti,RSSSF
 1998-0110,Svetotekhnika Mailuu-Suu,Levchev,82,,normal,RSSSF
 1998-0111,Shakhtyor Kyzyl-Kiya,Rajabaliyev,65,,normal,RSSSF
@@ -523,8 +523,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0128,FC Jalal-Abad,Batirov,36,,normal,RSSSF
 1998-0128,FC Jalal-Abad,Batirov,38,,normal,RSSSF
 1998-0128,FC Jalal-Abad,Pazylov,28,,normal,RSSSF
-1998-0128,Energetik Kara-Kul,Kyshtoobayev,25,,normal,RSSSF
-1998-0128,Energetik Kara-Kul,Kyshtoobayev,70,,normal,RSSSF
+1998-0128,Energetik Kara-Kul,B.Kyshtoobayev,25,,normal,RSSSF
+1998-0128,Energetik Kara-Kul,B.Kyshtoobayev,70,,normal,RSSSF
 1998-0129,Dinamo-UVD Osh,Mamanov,53,,normal,RSSSF
 1998-0129,Dinamo-UVD Osh,Mamanov,78,,normal,RSSSF
 1998-0129,Dinamo Ala-Buka,Mannabov,38,,normal,RSSSF
@@ -580,7 +580,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0144,Zhashtyk-Ak-Altyn Kara-Suu,Timofeyev,7,,normal,RSSSF
 1998-0144,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,22,,normal,RSSSF
 1998-0144,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,82,,normal,RSSSF
-1998-0144,Zhashtyk-Ak-Altyn Kara-Suu,Mamatov,25,,normal,RSSSF
+1998-0144,Zhashtyk-Ak-Altyn Kara-Suu,Ye.Mamatov,25,,normal,RSSSF
 1998-0144,Zhashtyk-Ak-Altyn Kara-Suu,Safarov,54,,normal,RSSSF
 1998-0144,Zhashtyk-Ak-Altyn Kara-Suu,Maksudov,80,,normal,RSSSF
 1998-0145,Energetik Kara-Kul,B.Kyshtoobayev,5,,normal,RSSSF
@@ -601,7 +601,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0147,Shakhtyor Kyzyl-Kiya,Abdurakhmanov,52,,normal,RSSSF
 1998-0148,Dinamo Ala-Buka,Mannabov,60,,normal,RSSSF
 1998-0148,Dinamo Ala-Buka,Mannabov,90,,normal,RSSSF
-1998-0150,Zhashtyk-Ak-Altyn Kara-Suu,Mamatov,50,,normal,RSSSF
+1998-0150,Zhashtyk-Ak-Altyn Kara-Suu,Ye.Mamatov,50,,normal,RSSSF
 1998-0150,Dinamo-UVD Osh,Mamanov,13,,normal,RSSSF
 1998-0150,Dinamo-UVD Osh,Mamanov,48,,normal,RSSSF
 1998-0150,Dinamo-UVD Osh,Nasirov,28,,normal,RSSSF
@@ -639,7 +639,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1998-0161,Dinamo Ala-Buka,Salikhojayev,23,,normal,RSSSF
 1998-0161,Dinamo Ala-Buka,Tursunov,66,,normal,RSSSF
 1998-0161,Dinamo Ala-Buka,Tursunov,85,,normal,RSSSF
-1998-0161,Dinamo Ala-Buka,Gafurov,80,,normal,RSSSF
+1998-0161,Dinamo Ala-Buka,N.Gafurov,80,,normal,RSSSF
 1998-0162,FC Jalal-Abad,Batirov,81,,normal,RSSSF
 1998-0162,FC Jalal-Abad,Karimov,85,,normal,RSSSF
 1998-0171,Energetik Kara-Kul,K.Otorbayev,52,,normal,RSSSF
@@ -987,8 +987,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0042,Polyot Bishkek,Musayev,89,,normal,RSSSF
 1999-0042,Dinamo Bishkek,Kudrenko,77,,normal,RSSSF
 1999-0043,Kyrgyzaltyn,Irgeshev,10,,normal,RSSSF
-1999-0043,RUOR-Guardia Bishkek,Kadyrov,48,,normal,RSSSF
-1999-0044,Shakhtyor Kyzyl-Kiya,Ishmakov,17,,normal,RSSSF
+1999-0043,RUOR-Guardia Bishkek,A.Kadyrov,48,,normal,RSSSF
+1999-0044,Shakhtyor Kyzyl-Kiya,R.Ishmakov,17,,normal,RSSSF
 1999-0044,Shakhtyor Kyzyl-Kiya,Ivanov,63,,normal,RSSSF
 1999-0044,Shakhtyor Kyzyl-Kiya,Batirov,69,,normal,RSSSF
 1999-0046,Zhashtyk-Ak-Altyn Kara-Suu,Malikov,85,,penalti,RSSSF
@@ -1010,7 +1010,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0050,Energetik Kara-Kul,Batyrkanov,35,,normal,RSSSF
 1999-0053,Dinamo-UVD Osh,Rajabaliyev,55,,normal,RSSSF
 1999-0053,Polyot Bishkek,Suleymanov,20,,normal,RSSSF
-1999-0054,Shakhtyor Kyzyl-Kiya,Ishmakov,37,,normal,RSSSF
+1999-0054,Shakhtyor Kyzyl-Kiya,R.Ishmakov,37,,normal,RSSSF
 1999-0054,Shakhtyor Kyzyl-Kiya,Tagayev,39,,normal,RSSSF
 1999-0054,Shakhtyor Kyzyl-Kiya,Batirov,64,,normal,RSSSF
 1999-0055,Zhashtyk-Ak-Altyn Kara-Suu,Malikov,27,,normal,RSSSF
@@ -1125,7 +1125,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0003,Dinamo Bishkek,Obolbek uulu,53,,normal,RSSSF
 2000-0003,Dinamo Bishkek,Mirzaliyev,59,,normal,RSSSF
 2000-0003,Dinamo Bishkek,Krasnov,84,,normal,RSSSF
-2000-0004,Polyot Bishkek,Khaitbayev,82,,penalti,RSSSF
+2000-0004,Polyot Bishkek,F.Khaitbayev,82,,penalti,RSSSF
 2000-0004,Alga Bishkek,Pryanishnikov,3,,normal,RSSSF
 2000-0004,Alga Bishkek,Jamshidov,52,,normal,RSSSF
 2000-0005,Dordoi Bishkek,Z.Zhumagulov,62,,penalti,RSSSF
@@ -1211,7 +1211,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0027,Issyk-Kul Karakol,Asanaliyev,24,,normal,RSSSF
 2000-0027,Polyot Bishkek,Lisichkin,61,,normal,RSSSF
 2000-0027,Polyot Bishkek,Lisichkin,84,,normal,RSSSF
-2000-0027,Polyot Bishkek,Khaitbayev,90,,normal,RSSSF
+2000-0027,Polyot Bishkek,F.Khaitbayev,90,,normal,RSSSF
 2000-0028,Dordoi Bishkek,Isayev,26,,normal,RSSSF
 2000-0028,Dordoi Bishkek,Sadovsky,55,,normal,RSSSF
 2000-0029,Dinamo-UVD Osh,Zakirov,8,,normal,RSSSF
@@ -1223,7 +1223,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0030,Dinamo Bishkek,Mirzaliyev,55,,normal,RSSSF
 2000-0031,Zhashtyk-Ak-Altyn Kara-Suu,Razhabaliyev,54,,normal,RSSSF
 2000-0031,Zhashtyk-Ak-Altyn Kara-Suu,Razhabaliyev,89,,normal,RSSSF
-2000-0032,Issyk-Kul Karakol,Khaitbayev,53,,normal,RSSSF
+2000-0032,Issyk-Kul Karakol,A.Khaitbayev,53,,normal,RSSSF
 2000-0032,Issyk-Kul Karakol,Korshunov,58,,normal,RSSSF
 2000-0032,FC Talas,Bulekbayev,29,,normal,RSSSF
 2000-0032,FC Talas,Bulekbayev,35,,normal,RSSSF
@@ -1323,7 +1323,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2000-0062,Dinamo Bishkek,Kononov,52,,normal,RSSSF
 2000-0063,Polyot Bishkek,Shcherbina,40,,normal,RSSSF
 2000-0063,Polyot Bishkek,Suleymanov,47,,normal,RSSSF
-2000-0063,Polyot Bishkek,Khaitbayev,50,,normal,RSSSF
+2000-0063,Polyot Bishkek,F.Khaitbayev,50,,normal,RSSSF
 2000-0064,Dinamo-UVD Osh,Babayev,60,,normal,RSSSF
 2000-0065,Kyrgyzaltyn,Ishmakov,37,,normal,RSSSF
 2000-0065,Kyrgyzaltyn,Kutsov,45,,normal,RSSSF
@@ -1405,7 +1405,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0018,Alga Bishkek,Jamshidov,53,,normal,RSSSF
 2001-0018,FC Jalal-Abad,Kadyrov,45,,normal,RSSSF
 2001-0019,Dordoi Bishkek,Ishenbayev,17,,normal,RSSSF
-2001-0019,Dordoi Bishkek,Zhumagulov,25,,normal,RSSSF
+2001-0019,Dordoi Bishkek,Z.Zhumagulov,25,,normal,RSSSF
 2001-0019,Dordoi Bishkek,Mirzaliyev,41,,normal,RSSSF
 2001-0019,Dinamo-UVD Osh,Matkaziyev,90,,normal,RSSSF
 2001-0020,Kyrgyzaltyn,Khaitbayev,7,,normal,RSSSF
@@ -1447,13 +1447,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0035,Zhashtyk-Ak-Altyn Kara-Suu,Urmeyev,15,,normal,RSSSF
 2001-0035,Zhashtyk-Ak-Altyn Kara-Suu,Razhabaliyev,89,,normal,RSSSF
 2001-0035,Dinamo-UVD Osh,Bargybai,90,,penalti,RSSSF
-2001-0035,Dinamo-UVD Osh,Khamdamov,90,,normal,RSSSF
+2001-0035,Dinamo-UVD Osh,Khas.Khamdamov,90,,normal,RSSSF
 2001-0036,Dordoi Bishkek,Ishenbayev,45,,normal,RSSSF
 2001-0036,Dordoi Bishkek,Z.Zhumagulov,65,,normal,RSSSF
 2001-0036,Alga Bishkek,Jamshidov,10,,normal,RSSSF
 2001-0037,Kyrgyzaltyn,Irgeshev,52,,normal,RSSSF
 2001-0037,Kyrgyzaltyn,Ivanov,69,,normal,RSSSF
-2001-0042,Dordoi Bishkek,Zhumagulov,5,,normal,RSSSF
+2001-0042,Dordoi Bishkek,Z.Zhumagulov,5,,normal,RSSSF
 2001-0042,Dordoi Bishkek,Samsaliyev,57,,normal,RSSSF
 2001-0042,Dordoi Bishkek,Obolbek,62,,normal,RSSSF
 2001-0042,Zhashtyk-Ak-Altyn Kara-Suu,Botirov,37,,normal,RSSSF
@@ -1498,7 +1498,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0050,Dordoi Bishkek,Mirzaliyev,40,,normal,RSSSF
 2001-0050,Dordoi Bishkek,Kasymov,46,,normal,RSSSF
 2001-0050,Dordoi Bishkek,Berdaly,51,,normal,RSSSF
-2001-0050,Dordoi Bishkek,Zhumagulov,56,,normal,RSSSF
+2001-0050,Dordoi Bishkek,Z.Zhumagulov,56,,normal,RSSSF
 2001-0050,Dinamo-UVD Osh,Khamrakulov,75,,normal,RSSSF
 2001-0051,Dinamo Bishkek,Zholdoshev,21,,penalti,RSSSF
 2001-0051,Zhashtyk-Ak-Altyn Kara-Suu,Razhabaliyev,87,,normal,RSSSF
@@ -1517,7 +1517,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0053,Alga Bishkek,Pryanishnikov,89,,normal,RSSSF
 2001-0053,Alga Bishkek,Kholkovskiy,28,,normal,RSSSF
 2001-0053,Alga Bishkek,Fyodorov,63,,normal,RSSSF
-2001-0054,Dordoi Bishkek,Zhumagulov,13,,normal,RSSSF
+2001-0054,Dordoi Bishkek,Z.Zhumagulov,13,,normal,RSSSF
 2001-0054,Dordoi Bishkek,Kasymov,36,,normal,RSSSF
 2001-0054,Dordoi Bishkek,Ishenbayev,42,,normal,RSSSF
 2001-0054,Dordoi Bishkek,Ishenbayev,85,,normal,RSSSF
@@ -1532,8 +1532,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0056,Kyrgyzaltyn,Zlenko,67,,normal,RSSSF
 2001-0056,Ekolog Bishkek,Azhygulov,28,,normal,RSSSF
 2001-0056,Ekolog Bishkek,Jantayev,81,,normal,RSSSF
-2001-0057,Dordoi Bishkek,Zhumagulov,26,,normal,RSSSF
-2001-0057,Dordoi Bishkek,Zhumagulov,87,,normal,RSSSF
+2001-0057,Dordoi Bishkek,Z.Zhumagulov,26,,normal,RSSSF
+2001-0057,Dordoi Bishkek,Z.Zhumagulov,87,,normal,RSSSF
 2001-0057,Dordoi Bishkek,Mirzaliyev,61,,normal,RSSSF
 2001-0057,Dordoi Bishkek,Kasymov,62,,normal,RSSSF
 2001-0057,Dordoi Bishkek,Ishenbayev,64,,normal,RSSSF
@@ -1575,7 +1575,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0064,Dinamo Bishkek,Zholdoshev,12,,normal,RSSSF
 2001-0064,Dordoi Bishkek,Berdaly,38,,normal,RSSSF
 2001-0064,Dordoi Bishkek,Kadyrkulov,54,,normal,RSSSF
-2001-0064,Dordoi Bishkek,Zhumagulov,77,,normal,RSSSF
+2001-0064,Dordoi Bishkek,Z.Zhumagulov,77,,normal,RSSSF
 2002-0001,Zhashtyk-Ak-Altyn Kara-Suu,Makhmudov,26,,normal,RSSSF
 2002-0001,Zhashtyk-Ak-Altyn Kara-Suu,Botirov,90,,normal,RSSSF
 2002-0001,Dinamo-UVD Osh,Muslimov,81,,normal,RSSSF
@@ -1598,9 +1598,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0006,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,78,,normal,RSSSF
 2002-0006,FC Jalal-Abad,Salayev,20,,normal,RSSSF
 2002-0007,Dordoi Bishkek,Andabekov,63,,normal,RSSSF
-2002-0007,Dordoi Bishkek,Zhumagulov,68,,normal,RSSSF
-2002-0007,Dordoi Bishkek,Zhumagulov,74,,normal,RSSSF
-2002-0007,Dordoi Bishkek,Zhumagulov,85,,normal,RSSSF
+2002-0007,Dordoi Bishkek,Z.Zhumagulov,68,,normal,RSSSF
+2002-0007,Dordoi Bishkek,Z.Zhumagulov,74,,normal,RSSSF
+2002-0007,Dordoi Bishkek,Z.Zhumagulov,85,,normal,RSSSF
 2002-0007,Dordoi Bishkek,Ishenbayev,76,,normal,RSSSF
 2002-0008,Ak-Bula Aravan,Kodirov,17,,normal,RSSSF
 2002-0008,Dinamo Bishkek,Aralbayev,3,,normal,RSSSF
@@ -1624,7 +1624,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0014,FC Jalal-Abad,Sharafutdinov,55,,normal,RSSSF
 2002-0014,Zhashtyk-Ak-Altyn Kara-Suu,Razhabaliyev,61,,normal,RSSSF
 2002-0014,Zhashtyk-Ak-Altyn Kara-Suu,Razhabaliyev,88,,normal,RSSSF
-2002-0015,Dinamo-UVD Osh,Mirzaliyev,26,,normal,RSSSF
+2002-0015,Dinamo-UVD Osh,M.Mirzaliyev,26,,normal,RSSSF
 2002-0015,Dinamo-UVD Osh,Mamazhanov,81,,normal,RSSSF
 2002-0015,Dinamo-UVD Osh,Baimatov,85,,normal,RSSSF
 2002-0016,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,2,,normal,RSSSF
@@ -1632,12 +1632,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0016,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,40,,normal,RSSSF
 2002-0016,Zhashtyk-Ak-Altyn Kara-Suu,Mamanov,52,,normal,RSSSF
 2002-0016,Zhashtyk-Ak-Altyn Kara-Suu,Riskulov,80,,normal,RSSSF
-2002-0017,Dordoi Bishkek,Zhumagulov,62,,normal,RSSSF
+2002-0017,Dordoi Bishkek,Z.Zhumagulov,62,,normal,RSSSF
 2002-0017,Alga Bishkek,Pryanishnikov,48,,penalti,RSSSF
 2002-0018,Dinamo-UVD Osh,Matkaziyev,5,,normal,RSSSF
-2002-0018,Dinamo-UVD Osh,Mirzaliyev,30,,normal,RSSSF
-2002-0018,Dinamo-UVD Osh,Mirzaliyev,40,,normal,RSSSF
-2002-0018,Dinamo-UVD Osh,Mirzaliyev,55,,normal,RSSSF
+2002-0018,Dinamo-UVD Osh,M.Mirzaliyev,30,,normal,RSSSF
+2002-0018,Dinamo-UVD Osh,M.Mirzaliyev,40,,normal,RSSSF
+2002-0018,Dinamo-UVD Osh,M.Mirzaliyev,55,,normal,RSSSF
 2002-0018,Dinamo-UVD Osh,Baimatov,35,,normal,RSSSF
 2002-0018,Dinamo-UVD Osh,Mirzayev,70,,normal,RSSSF
 2002-0019,Shakhtyor Kyzyl-Kiya,Shadmanov,67,,normal,RSSSF
@@ -1666,12 +1666,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0036,Dinamo Bishkek,Ivanov,34,,normal,RSSSF
 2002-0036,Dinamo Bishkek,Kuznetsov,87,,normal,RSSSF
 2002-0037,RUOR-Guardia Bishkek,Chikishev,33,,penalti,RSSSF
-2002-0037,Dinamo-UVD Osh,Mirzaliyev,36,,normal,RSSSF
-2002-0037,Dinamo-UVD Osh,Mirzaliyev,48,,normal,RSSSF
+2002-0037,Dinamo-UVD Osh,M.Mirzaliyev,36,,normal,RSSSF
+2002-0037,Dinamo-UVD Osh,M.Mirzaliyev,48,,normal,RSSSF
 2002-0038,Dordoi Bishkek,Samsaliyev,4,,normal,RSSSF
 2002-0038,Dordoi Bishkek,Tapkanov,39,,normal,RSSSF
-2002-0038,Dordoi Bishkek,Zhumagulov,48,,normal,RSSSF
-2002-0038,Dordoi Bishkek,Zhumagulov,63,,normal,RSSSF
+2002-0038,Dordoi Bishkek,Z.Zhumagulov,48,,normal,RSSSF
+2002-0038,Dordoi Bishkek,Z.Zhumagulov,63,,normal,RSSSF
 2002-0038,Dordoi Bishkek,Kasymov,80,,normal,RSSSF
 2002-0039,Alga Bishkek,Fyodorov,17,,normal,RSSSF
 2002-0039,Alga Bishkek,Kornilov,27,,normal,RSSSF
@@ -1702,10 +1702,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0045,Alga Bishkek,Ajiyev,45,,normal,RSSSF
 2002-0045,Alga Bishkek,Kornilov,71,,normal,RSSSF
 2002-0045,Alga Bishkek,Drobotov,88,,normal,RSSSF
-2002-0045,Zhashtyk-Ak-Altyn Kara-Suu,Mamatov,45,,normal,RSSSF
+2002-0045,Zhashtyk-Ak-Altyn Kara-Suu,Ye.Mamatov,45,,normal,RSSSF
 2002-0046,Dordoi Bishkek,Bekberdinov,6,,normal,RSSSF
-2002-0046,Dordoi Bishkek,Zhumagulov,19,,normal,RSSSF
-2002-0046,Dordoi Bishkek,Zhumagulov,87,,normal,RSSSF
+2002-0046,Dordoi Bishkek,Z.Zhumagulov,19,,normal,RSSSF
+2002-0046,Dordoi Bishkek,Z.Zhumagulov,87,,normal,RSSSF
 2002-0046,Dordoi Bishkek,Brykin,38,,normal,RSSSF
 2002-0046,Ak-Bula Aravan,Tursunaliyev,38,,penalti,RSSSF
 2002-0046,Ak-Bula Aravan,Tursunaliyev,55,,normal,RSSSF
@@ -1731,7 +1731,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0053,Dordoi Bishkek,Z.Zhumagulov,43,,normal,RSSSF
 2002-0053,RUOR-Guardia Bishkek,Chikishev,21,,normal,RSSSF
 2002-0053,RUOR-Guardia Bishkek,Sarybayev,67,,normal,RSSSF
-2002-0054,Dinamo-UVD Osh,Mirzaliyev,7,,normal,RSSSF
+2002-0054,Dinamo-UVD Osh,M.Mirzaliyev,7,,normal,RSSSF
 2002-0054,Dinamo-UVD Osh,Zakirov,17,,normal,RSSSF
 2002-0054,Dinamo-UVD Osh,Muslimov,37,,normal,RSSSF
 2002-0054,Dinamo-UVD Osh,Muslimov,55,,normal,RSSSF
@@ -1754,7 +1754,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0059,Ak-Bula Aravan,Kurbonov,26,,normal,RSSSF
 2002-0059,Dordoi Bishkek,Krasnov,43,,normal,RSSSF
 2002-0059,Dordoi Bishkek,Knyazev,84,,normal,RSSSF
-2002-0059,Dordoi Bishkek,Zhumagulov,86,,normal,RSSSF
+2002-0059,Dordoi Bishkek,Z.Zhumagulov,86,,normal,RSSSF
 2002-0061,FC Uzgen,Tilevaldiyev,28,,normal,RSSSF
 2002-0061,RUOR-Guardia Bishkek,Chikishev,15,,normal,RSSSF
 2002-0061,RUOR-Guardia Bishkek,Chikishev,52,,normal,RSSSF
@@ -1770,14 +1770,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0064,Dordoi Bishkek,Ishenbayev,79,,normal,RSSSF
 2002-0064,Dordoi Bishkek,Krasnov,36,,normal,RSSSF
 2002-0064,Dordoi Bishkek,Obolbek,41,,normal,RSSSF
-2002-0064,Dordoi Bishkek,Zhumagulov,58,,normal,RSSSF
+2002-0064,Dordoi Bishkek,Z.Zhumagulov,58,,normal,RSSSF
 2002-0065,Shakhtyor Kyzyl-Kiya,Lutfullayev,46,,penalti,RSSSF
 2002-0065,Alga Bishkek,Rustamov,31,,normal,RSSSF
 2002-0065,Alga Bishkek,Chavelashvili,36,,normal,RSSSF
 2002-0065,Alga Bishkek,Kurmanbayev,39,,normal,RSSSF
 2002-0066,Ak-Bula Aravan,N.Khozhimatov,81,,normal,RSSSF
 2002-0067,Dordoi Bishkek,Ishenbayev,27,,normal,RSSSF
-2002-0067,Dordoi Bishkek,Zhumagulov,70,,normal,RSSSF
+2002-0067,Dordoi Bishkek,Z.Zhumagulov,70,,normal,RSSSF
 2002-0068,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,37,,normal,RSSSF
 2002-0068,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,89,,normal,RSSSF
 2002-0068,Zhashtyk-Ak-Altyn Kara-Suu,Koshbekov,61,,normal,RSSSF
@@ -1795,7 +1795,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0071,RUOR-Guardia Bishkek,Chikishev,69,,normal,RSSSF
 2002-0072,Ak-Bula Aravan,Kodirov,28,,normal,RSSSF
 2002-0072,Ak-Bula Aravan,Tursunaliyev,44,,penalti,RSSSF
-2002-0072,Ak-Bula Aravan,Khozhimatov,81,,normal,RSSSF
+2002-0072,Ak-Bula Aravan,N.Khozhimatov,81,,normal,RSSSF
 2002-0072,Shakhtyor Kyzyl-Kiya,Mamatov,29,,normal,RSSSF
 2002-0074,Zhashtyk-Ak-Altyn Kara-Suu,Melnikov,83,,contra,RSSSF
 2002-0075,FC Uzgen,Kayimov,79,,normal,RSSSF
@@ -1817,8 +1817,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0081,Alga Bishkek,Kornilov,31,,normal,RSSSF
 2002-0081,Alga Bishkek,Chernyshov,90,,normal,RSSSF
 2002-0082,Dordoi Bishkek,Krasnov,9,,normal,RSSSF
-2002-0082,Dordoi Bishkek,Zhumagulov,58,,penalti,RSSSF
-2002-0082,Dordoi Bishkek,Zhumagulov,86,,normal,RSSSF
+2002-0082,Dordoi Bishkek,Z.Zhumagulov,58,,penalti,RSSSF
+2002-0082,Dordoi Bishkek,Z.Zhumagulov,86,,normal,RSSSF
 2002-0083,FC Jalal-Abad,Sharafutdinov,12,,normal,RSSSF
 2002-0083,FC Jalal-Abad,Sharafutdinov,27,,normal,RSSSF
 2002-0083,FC Jalal-Abad,Sharafutdinov,32,,normal,RSSSF
@@ -2147,7 +2147,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0087,Alay Osh,Altybayev,78,,normal,RSSSF
 2004-0087,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,45,,normal,RSSSF
 2004-0087,Zhashtyk-Ak-Altyn Kara-Suu,Timofeyev,56,,normal,RSSSF
-2004-0087,Zhashtyk-Ak-Altyn Kara-Suu,Mamatov,68,,normal,RSSSF
+2004-0087,Zhashtyk-Ak-Altyn Kara-Suu,B.Mamatov,68,,normal,RSSSF
 2004-0088,Kyrgyzaltyn,Ivanov,57,,normal,RSSSF
 2004-0088,Kyrgyzaltyn,Horshunov,90,,normal,RSSSF
 2004-0088,Abdysh-Ata Kant,Sardarov,5,,normal,RSSSF
@@ -2229,7 +2229,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0121,Alga Bishkek,Pryanishnikov,,,normal,RSSSF
 2004-0122,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,22,,normal,RSSSF
 2004-0122,Zhashtyk-Ak-Altyn Kara-Suu,Koshbekov,41,,normal,RSSSF
-2004-0122,Zhashtyk-Ak-Altyn Kara-Suu,Mamatov,56,,normal,RSSSF
+2004-0122,Zhashtyk-Ak-Altyn Kara-Suu,B.Mamatov,56,,normal,RSSSF
 2004-0122,Alay Osh,M.Mirzaliyev,30,,normal,RSSSF
 2004-0123,Abdysh-Ata Kant,Veryovkin,55,,normal,RSSSF
 2004-0123,Abdysh-Ata Kant,Veryovkin,69,,normal,RSSSF
@@ -2478,7 +2478,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0045,RUOR-Guardia Bishkek,Borubayev,20,,normal,RSSSF
 2005-0045,RUOR-Guardia Bishkek,Bokoyev,42,,normal,RSSSF
 2005-0045,RUOR-Guardia Bishkek,Saydumarov,79,,penalti,RSSSF
-2005-0045,Alay Osh,Mamatov,25,,normal,RSSSF
+2005-0045,Alay Osh,N.Mamatov,25,,normal,RSSSF
 2005-0045,Alay Osh,M.Mirzaliyev,47,,normal,RSSSF
 2005-0047,Dordoi Bishkek,Jumagulov,38,,normal,RSSSF
 2005-0047,Dordoi Bishkek,Jumagulov,55,,normal,RSSSF
@@ -2514,7 +2514,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0053,RUOR-Guardia Bishkek,Saydumarov,36,,normal,RSSSF
 2005-0053,RUOR-Guardia Bishkek,Chouachi,42,,normal,RSSSF
 2005-0054,Alga Bishkek,Pryanishnikov,41,,normal,RSSSF
-2005-0054,Alga Bishkek,Jumakeyev,50,,normal,RSSSF
+2005-0054,Alga Bishkek,Mar.Jumakeyev,50,,normal,RSSSF
 2005-0054,Alga Bishkek,Kornilov,57,,normal,RSSSF
 2005-0054,Alga Bishkek,Kornilov,71,,normal,RSSSF
 2005-0054,Alga Bishkek,Verdoyan,65,,normal,RSSSF
@@ -2541,7 +2541,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0061,Zhashtyk-Ak-Altyn Kara-Suu,Koshbekov,41,,normal,RSSSF
 2005-0061,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,46,,normal,RSSSF
 2005-0061,Zhashtyk-Ak-Altyn Kara-Suu,Bargibay,58,,normal,RSSSF
-2005-0061,Zhashtyk-Ak-Altyn Kara-Suu,Mamatov,67,,normal,RSSSF
+2005-0061,Zhashtyk-Ak-Altyn Kara-Suu,B.Mamatov,67,,normal,RSSSF
 2005-0062,Alay Osh,Rajabaliyev,37,,normal,RSSSF
 2005-0062,Alay Osh,Rajabaliyev,39,,normal,RSSSF
 2005-0062,Alay Osh,Tatanov,63,,normal,RSSSF
@@ -2580,8 +2580,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0070,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,9,,normal,RSSSF
 2005-0070,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,12,,normal,RSSSF
 2005-0070,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,24,,normal,RSSSF
-2005-0070,Zhashtyk-Ak-Altyn Kara-Suu,Mamatov,85,,normal,RSSSF
-2005-0070,Zhashtyk-Ak-Altyn Kara-Suu,Mamatov,90,1,normal,RSSSF
+2005-0070,Zhashtyk-Ak-Altyn Kara-Suu,B.Mamatov,85,,normal,RSSSF
+2005-0070,Zhashtyk-Ak-Altyn Kara-Suu,B.Mamatov,90,1,normal,RSSSF
 2005-0070,Alay Osh,M.Mirzaliyev,16,,normal,RSSSF
 2005-0071,Dordoi Bishkek,Kasimov,75,,normal,RSSSF
 2005-0071,Dordoi Bishkek,Chertkov,77,,normal,RSSSF
@@ -3031,7 +3031,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0003,Zhashtyk-Ak-Altyn Kara-Suu,Bargybaj uulu,6,,normal,RSSSF
 2007-0003,Zhashtyk-Ak-Altyn Kara-Suu,Ergashev,81,,normal,RSSSF
 2007-0003,Lokomotiv Jalal-Abad,Turkulov,3,,normal,RSSSF
-2007-0004,Abdysh-Ata Kant,Lutfullaev,90,,normal,RSSSF
+2007-0004,Abdysh-Ata Kant,Kh.Lutfullaev,90,,normal,RSSSF
 2007-0004,Dordoi Bishkek,Kasymov,80,,normal,RSSSF
 2007-0005,Neftchi Kochkor-Ata,Jakubov,57,,normal,RSSSF
 2007-0005,Neftchi Kochkor-Ata,Juldashev,82,,normal,RSSSF
@@ -3061,9 +3061,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0013,Alay Osh,Elebaev,81,,normal,RSSSF
 2007-0015,Lokomotiv Jalal-Abad,Sharipov,40,,normal,RSSSF
 2007-0015,Lokomotiv Jalal-Abad,Sharipov,60,,normal,RSSSF
-2007-0016,Sher Bishkek,Zhumataev,21,,normal,RSSSF
+2007-0016,Sher Bishkek,T.Zhumataev,21,,normal,RSSSF
 2007-0016,Sher Bishkek,Kasetov,38,,normal,RSSSF
-2007-0016,Neftchi Kochkor-Ata,Abdullaev,17,,normal,RSSSF
+2007-0016,Neftchi Kochkor-Ata,R.Abdullaev,17,,normal,RSSSF
 2007-0016,Neftchi Kochkor-Ata,Nematov,56,,normal,RSSSF
 2007-0017,Kant-77,Bajzakov,16,,normal,RSSSF
 2007-0017,Kant-77,Sagynbek uulu,46,,normal,RSSSF
@@ -3071,7 +3071,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0017,Lokomotiv Jalal-Abad,Tursunov,86,,normal,RSSSF
 2007-0018,Abdysh-Ata-99,Sharipov,51,,normal,RSSSF
 2007-0018,Alay Osh,Bajmatov,18,,normal,RSSSF
-2007-0018,Alay Osh,Vlasichev,41,,normal,RSSSF
+2007-0018,Alay Osh,Anatoliy Vlasichev,41,,normal,RSSSF
 2007-0018,Alay Osh,Elebaev,65,,normal,RSSSF
 2007-0018,Alay Osh,Sharapov,73,,normal,RSSSF
 2007-0018,Alay Osh,Sharapov,75,,normal,RSSSF
@@ -3088,14 +3088,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0021,Abdysh-Ata-99,Sharipov,44,,normal,RSSSF
 2007-0021,Neftchi Kochkor-Ata,R.Abdullaev,75,,normal,RSSSF
 2007-0021,Neftchi Kochkor-Ata,Akhmedov,80,,penalti,RSSSF
-2007-0022,Dordoi Bishkek,Kharchenko,14,,normal,RSSSF
-2007-0022,Dordoi Bishkek,Kornilov,27,,normal,RSSSF
+2007-0022,Dordoi Bishkek,Vadim Kharchenko,14,,normal,RSSSF
+2007-0022,Dordoi Bishkek,Roman Kornilov,27,,normal,RSSSF
 2007-0022,Dordoi Bishkek,Kudrenko,44,,normal,RSSSF
 2007-0022,Zhashtyk-Ak-Altyn Kara-Suu,Ergashev,28,,normal,RSSSF
 2007-0022,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,61,,penalti,RSSSF
-2007-0023,Abdysh-Ata Kant,Lutfullaev,74,,normal,RSSSF
-2007-0023,Abdysh-Ata Kant,Lutfullaev,81,,normal,RSSSF
-2007-0023,Abdysh-Ata Kant,Sakebaev,85,,normal,RSSSF
+2007-0023,Abdysh-Ata Kant,Kh.Lutfullaev,74,,normal,RSSSF
+2007-0023,Abdysh-Ata Kant,Kh.Lutfullaev,81,,normal,RSSSF
+2007-0023,Abdysh-Ata Kant,A.Sakebaev,85,,normal,RSSSF
 2007-0024,Dordoi Bishkek,Krasnov,10,,normal,RSSSF
 2007-0024,Dordoi Bishkek,Kasymov,14,,normal,RSSSF
 2007-0024,Dordoi Bishkek,Kudrenko,27,,penalti,RSSSF
@@ -3103,13 +3103,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0024,Dordoi Bishkek,Ishenbaev,80,,normal,RSSSF
 2007-0025,Dordoi Bishkek,Orozaliev,61,,normal,RSSSF
 2007-0025,Sher Bishkek,Zhumagulov,85,,normal,RSSSF
-2007-0026,Abdysh-Ata Kant,Lutfullaev,21,,normal,RSSSF
+2007-0026,Abdysh-Ata Kant,Kh.Lutfullaev,21,,normal,RSSSF
 2007-0026,Abdysh-Ata Kant,Akhmetov,40,,normal,RSSSF
 2007-0026,Abdysh-Ata Kant,A.Mirzaliev,46,,normal,RSSSF
 2007-0026,Abdysh-Ata Kant,A.Mirzaliev,62,,normal,RSSSF
 2007-0026,Kant-77,Salykbek uulu,81,,normal,RSSSF
 2007-0027,Alay Osh,Sharapov,20,,normal,RSSSF
-2007-0027,Alay Osh,Vlasichev,34,,normal,RSSSF
+2007-0027,Alay Osh,Anatoliy Vlasichev,34,,normal,RSSSF
 2007-0027,Neftchi Kochkor-Ata,Kurbanov,76,,normal,RSSSF
 2007-0029,Dordoi Bishkek,Vadim Kharchenko,,,normal,RSSSF
 2007-0029,Dordoi Bishkek,Mirlan Murzaev,,,normal,RSSSF
@@ -3117,9 +3117,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0030,Zhashtyk-Ak-Altyn Kara-Suu,Timofeev,44,,normal,RSSSF
 2007-0030,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,64,,penalti,RSSSF
 2007-0030,Abdysh-Ata Kant,Zemljanukhin,41,,normal,RSSSF
-2007-0030,Abdysh-Ata Kant,Lutfullaev,52,,penalti,RSSSF
+2007-0030,Abdysh-Ata Kant,Kh.Lutfullaev,52,,penalti,RSSSF
 2007-0031,Dordoi Bishkek,Izhenbaev,23,,normal,RSSSF
-2007-0032,Alay Osh,vlasichev,45,,normal,RSSSF
+2007-0032,Alay Osh,Anatoliy Vlasichev,45,,normal,RSSSF
 2007-0032,Alay Osh,M.Mirzaliev,51,,penalti,RSSSF
 2007-0032,Dordoi Bishkek,Krashov,26,,normal,RSSSF
 2007-0032,Dordoi Bishkek,Ishenbaev,28,,normal,RSSSF
@@ -3139,10 +3139,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0035,Dordoi Bishkek,Ishenbaev,18,,normal,RSSSF
 2007-0035,Dordoi Bishkek,Devid,87,,normal,RSSSF
 2007-0036,Lokomotiv Jalal-Abad,Turakulov,90,,normal,RSSSF
-2007-0036,Abdysh-Ata Kant,Lutfullaev,7,,normal,RSSSF
+2007-0036,Abdysh-Ata Kant,Kh.Lutfullaev,7,,normal,RSSSF
 2007-0036,Abdysh-Ata Kant,Esenkil uulu,69,,normal,RSSSF
 2007-0037,Kant-77,Kuvatov,90,,normal,RSSSF
-2007-0038,Dordoi Bishkek,Askarov,,,normal,RSSSF
+2007-0038,Dordoi Bishkek,D.Askarov,,,normal,RSSSF
 2007-0039,Abdysh-Ata Kant,Mamatov,48,,normal,RSSSF
 2007-0039,Lokomotiv Jalal-Abad,Jusupov,43,,normal,RSSSF
 2007-0039,Lokomotiv Jalal-Abad,Turakulov,90,,normal,RSSSF
@@ -3168,7 +3168,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0044,Zhashtyk-Ak-Altyn Kara-Suu,Kopylov,45,,normal,RSSSF
 2007-0044,Zhashtyk-Ak-Altyn Kara-Suu,Erbutaev,74,,normal,RSSSF
 2007-0045,Dordoi Bishkek,Krasnov,31,,normal,RSSSF
-2007-0045,Dordoi Bishkek,Kharchenko,40,,normal,RSSSF
+2007-0045,Dordoi Bishkek,Vadim Kharchenko,40,,normal,RSSSF
 2007-0045,Dordoi Bishkek,Devid,66,,normal,RSSSF
 2007-0045,Dordoi Bishkek,Devid,82,,normal,RSSSF
 2007-0046,Abdysh-Ata Kant,Guliev,27,,normal,RSSSF
@@ -3176,12 +3176,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0047,Abdysh-Ata-99,Boldygin,41,,normal,RSSSF
 2007-0047,Zhashtyk-Ak-Altyn Kara-Suu,Sherbina,56,,penalti,RSSSF
 2007-0047,Zhashtyk-Ak-Altyn Kara-Suu,Sherbina,87,,normal,RSSSF
-2007-0048,Dordoi Bishkek,Kornilov,70,,normal,RSSSF
+2007-0048,Dordoi Bishkek,Roman Kornilov,70,,normal,RSSSF
 2007-0049,Abdysh-Ata Kant,Krjakovskiy,13,,normal,RSSSF
 2007-0049,Abdysh-Ata Kant,Krjakovskiy,57,,normal,RSSSF
 2007-0049,Abdysh-Ata Kant,Murzakozhoev,17,,normal,RSSSF
 2007-0049,Abdysh-Ata Kant,Atabaev,65,,normal,RSSSF
-2007-0049,Abdysh-Ata Kant,Lutfullaev,70,,penalti,RSSSF
+2007-0049,Abdysh-Ata Kant,Kh.Lutfullaev,70,,penalti,RSSSF
 2007-0049,Abdysh-Ata Kant,Eshenov,89,,normal,RSSSF
 2007-0049,Abdysh-Ata-99,Aligulov,8,,normal,RSSSF
 2007-0050,Sher Bishkek,Kasetov,53,,normal,RSSSF
@@ -3191,7 +3191,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0052,Neftchi Kochkor-Ata,Nematov,31,,normal,RSSSF
 2007-0052,Neftchi Kochkor-Ata,Jorldashev,61,,normal,RSSSF
 2007-0052,Neftchi Kochkor-Ata,Jorldashev,80,,normal,RSSSF
-2007-0052,Abdysh-Ata-99,Pazylov,41,,normal,RSSSF
+2007-0052,Abdysh-Ata-99,Oybek Pazylov,41,,normal,RSSSF
 2007-0053,Sher Bishkek,T.Zhumataev,10,,normal,RSSSF
 2007-0054,Lokomotiv Jalal-Abad,Kurbanov,31,,normal,RSSSF
 2007-0054,Lokomotiv Jalal-Abad,Turakulov,52,,normal,RSSSF
@@ -3216,39 +3216,39 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0061,Neftchi Kochkor-Ata,Kurbanov,88,,normal,RSSSF
 2007-0062,Alay Osh,Baymatov,34,,normal,RSSSF
 2007-0063,Dordoi Bishkek,Zhumagulov,,,normal,RSSSF
-2007-0063,Dordoi Bishkek,Kharchenko,,,normal,RSSSF
+2007-0063,Dordoi Bishkek,Vadim Kharchenko,,,normal,RSSSF
 2007-0063,Dordoi Bishkek,Devid,,,normal,RSSSF
-2007-0063,Dordoi Bishkek,Kornilov,,,normal,RSSSF
+2007-0063,Dordoi Bishkek,Roman Kornilov,,,normal,RSSSF
 2007-0064,Neftchi Kochkor-Ata,Ryskulov,89,,normal,RSSSF
 2007-0064,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,3,,normal,RSSSF
 2007-0064,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,81,,normal,RSSSF
-2007-0065,Abdysh-Ata Kant,Kaljubin,33,,normal,RSSSF
+2007-0065,Abdysh-Ata Kant,V.Kaljubin,33,,normal,RSSSF
 2007-0065,Abdysh-Ata Kant,Dzhamshidov,58,,normal,RSSSF
 2007-0065,Abdysh-Ata Kant,A.Mirzaliev,85,,normal,RSSSF
 2007-0066,Dordoi Bishkek,D.Askarov,36,,normal,RSSSF
 2007-0066,Dordoi Bishkek,Krasnov,48,,normal,RSSSF
-2007-0066,Dordoi Bishkek,Kornilov,83,,normal,RSSSF
+2007-0066,Dordoi Bishkek,Roman Kornilov,83,,normal,RSSSF
 2007-0066,Dordoi Bishkek,Zhumagulov,60,,normal,RSSSF
 2007-0066,Dordoi Bishkek,Zhumagulov,85,,normal,RSSSF
 2007-0067,Lokomotiv Jalal-Abad,Nurmatov,60,,normal,RSSSF
 2007-0067,Lokomotiv Jalal-Abad,Akbarov,85,,normal,RSSSF
 2007-0067,Zhashtyk-Ak-Altyn Kara-Suu,Krokhmal,3,,normal,RSSSF
 2007-0068,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,10,,normal,RSSSF
-2007-0068,Zhashtyk-Ak-Altyn Kara-Suu,Kadyrov,40,,normal,RSSSF
-2007-0068,Zhashtyk-Ak-Altyn Kara-Suu,Kadyrov,87,,normal,RSSSF
+2007-0068,Zhashtyk-Ak-Altyn Kara-Suu,Zhakhongir Kadyrov,40,,normal,RSSSF
+2007-0068,Zhashtyk-Ak-Altyn Kara-Suu,Zhakhongir Kadyrov,87,,normal,RSSSF
 2007-0068,Alay Osh,Turdiev,90,,normal,RSSSF
 2007-0070,Neftchi Kochkor-Ata,Yuldashev,62,,normal,RSSSF
 2007-0070,Neftchi Kochkor-Ata,Kurbanov,82,,normal,RSSSF
 2007-0070,Neftchi Kochkor-Ata,Akhmedov,84,,normal,RSSSF
 2007-0071,Dordoi Bishkek,Krasnov,31,,normal,RSSSF
-2007-0071,Dordoi Bishkek,Kornilov,90,,normal,RSSSF
+2007-0071,Dordoi Bishkek,Roman Kornilov,90,,normal,RSSSF
 2007-0071,Alay Osh,Baymatov,39,,normal,RSSSF
-2007-0073,Abdysh-Ata-99,Pazylov,31,,normal,RSSSF
-2007-0073,Alay Osh,Vlasichev,15,,normal,RSSSF
+2007-0073,Abdysh-Ata-99,Oybek Pazylov,31,,normal,RSSSF
+2007-0073,Alay Osh,Anatoliy Vlasichev,15,,normal,RSSSF
 2007-0073,Alay Osh,Akbarov,88,,normal,RSSSF
 2007-0074,Dordoi Bishkek,Krasnov,21,,normal,RSSSF
 2007-0074,Dordoi Bishkek,Ishenbaev,65,,normal,RSSSF
-2007-0074,Dordoi Bishkek,Kornilov,90,,normal,RSSSF
+2007-0074,Dordoi Bishkek,Roman Kornilov,90,,normal,RSSSF
 2007-0075,Sher Bishkek,Kasetov,60,,normal,RSSSF
 2007-0075,Sher Bishkek,Esengulov,90,2,penalti,RSSSF
 2007-0075,Neftchi Kochkor-Ata,Akhmedov,26,,normal,RSSSF
@@ -3259,14 +3259,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0076,Lokomotiv Jalal-Abad,Sh.Yusupov,15,,normal,RSSSF
 2007-0077,Neftchi Kochkor-Ata,Yuldashev,61,,normal,RSSSF
 2007-0078,Sher Bishkek,Smailov,48,,normal,RSSSF
-2007-0078,Alay Osh,Vlasichev,32,,normal,RSSSF
+2007-0078,Alay Osh,Anatoliy Vlasichev,32,,normal,RSSSF
 2007-0078,Alay Osh,Balmatov,90,3,normal,RSSSF
 2007-0079,Abdysh-Ata Kant,Vodop'janov,42,,contra,RSSSF
 2007-0079,Zhashtyk-Ak-Altyn Kara-Suu,Prjanishnikov,76,,normal,RSSSF
-2007-0080,Dordoi Bishkek,Murzaev,4,,normal,RSSSF
-2007-0080,Dordoi Bishkek,Murzaev,14,,normal,RSSSF
+2007-0080,Dordoi Bishkek,Mirlan Murzaev,4,,normal,RSSSF
+2007-0080,Dordoi Bishkek,Mirlan Murzaev,14,,normal,RSSSF
 2007-0080,Dordoi Bishkek,Muladzhanov,34,,normal,RSSSF
-2007-0080,Dordoi Bishkek,Kornilov,50,,normal,RSSSF
+2007-0080,Dordoi Bishkek,Roman Kornilov,50,,normal,RSSSF
 2007-0080,Dordoi Bishkek,Amirov,64,,normal,RSSSF
 2007-0080,Dordoi Bishkek,Ishenbaev,78,,normal,RSSSF
 2007-0080,Dordoi Bishkek,Ishenbaev,89,,normal,RSSSF
@@ -3280,15 +3280,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0084,Abdysh-Ata Kant,A.Mirzaliev,89,,normal,RSSSF
 2007-0085,Dordoi Bishkek,Kikazev,22,,normal,RSSSF
 2007-0085,Dordoi Bishkek,Ishenbaev,31,,normal,RSSSF
-2007-0085,Dordoi Bishkek,Murzaev,66,,normal,RSSSF
-2007-0085,Dordoi Bishkek,Kornilov,86,,normal,RSSSF
-2007-0085,Sher Bishkek,Zhumataev,88,,normal,RSSSF
-2007-0086,Zhashtyk-Ak-Altyn Kara-Suu,Kadyrov,,,normal,RSSSF
+2007-0085,Dordoi Bishkek,Mirlan Murzaev,66,,normal,RSSSF
+2007-0085,Dordoi Bishkek,Roman Kornilov,86,,normal,RSSSF
+2007-0085,Sher Bishkek,T.Zhumataev,88,,normal,RSSSF
+2007-0086,Zhashtyk-Ak-Altyn Kara-Suu,Zhakhongir Kadyrov,,,normal,RSSSF
 2007-0087,Abdysh-Ata Kant,A.Mirzaliev,35,,normal,RSSSF
 2007-0087,Abdysh-Ata Kant,Kalyubin,90,2,normal,RSSSF
 2007-0088,Sher Bishkek,Akhatov,8,,normal,RSSSF
 2007-0088,Sher Bishkek,Esenkulov,23,,normal,RSSSF
-2007-0088,Sher Bishkek,Zhumataev,38,,normal,RSSSF
+2007-0088,Sher Bishkek,T.Zhumataev,38,,normal,RSSSF
 2007-0088,Sher Bishkek,Orozaliev,68,,normal,RSSSF
 2007-0088,Sher Bishkek,Orolbaev,88,,normal,RSSSF
 2007-0089,Neftchi Kochkor-Ata,Maksimov,39,,normal,RSSSF
@@ -3302,15 +3302,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0091,Alay Osh,Sharapov,65,,normal,RSSSF
 2007-0091,Abdysh-Ata-99,Saipov,65,,penalti,RSSSF
 2007-0092,Abdysh-Ata Kant,Dzhamshidov,30,,normal,RSSSF
-2007-0092,Abdysh-Ata Kant,Lutfullaev,66,,normal,RSSSF
+2007-0092,Abdysh-Ata Kant,Kh.Lutfullaev,66,,normal,RSSSF
 2007-0093,Lokomotiv Jalal-Abad,Sharipov,16,,normal,RSSSF
 2007-0093,Kant-77,Sultanmakhmudov,49,,normal,RSSSF
 2007-0094,Neftchi Kochkor-Ata,Kurbanov,41,,normal,RSSSF
 2007-0095,Abdysh-Ata Kant,A.Mirzaliev,12,,normal,RSSSF
 2007-0096,Zhashtyk-Ak-Altyn Kara-Suu,Ergashev,35,,normal,RSSSF
 2007-0096,Zhashtyk-Ak-Altyn Kara-Suu,Ergashev,36,,normal,RSSSF
-2007-0096,Zhashtyk-Ak-Altyn Kara-Suu,Kadyrov,50,,normal,RSSSF
-2007-0096,Zhashtyk-Ak-Altyn Kara-Suu,Kadyrov,70,,normal,RSSSF
+2007-0096,Zhashtyk-Ak-Altyn Kara-Suu,Zhakhongir Kadyrov,50,,normal,RSSSF
+2007-0096,Zhashtyk-Ak-Altyn Kara-Suu,Zhakhongir Kadyrov,70,,normal,RSSSF
 2007-0096,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,65,,normal,RSSSF
 2007-0097,Lokomotiv Jalal-Abad,Nurmatov,26,,penalti,RSSSF
 2007-0097,Lokomotiv Jalal-Abad,Akbarov,31,,normal,RSSSF
@@ -3326,15 +3326,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0098,Kant-77,Sultanmakhmudov,3,,normal,RSSSF
 2007-0099,Lokomotiv Jalal-Abad,Turakulov,34,,normal,RSSSF
 2007-0099,Lokomotiv Jalal-Abad,Manas uuly,71,,normal,RSSSF
-2007-0100,Abdysh-Ata-99,Sydykov,71,,normal,RSSSF
+2007-0100,Abdysh-Ata-99,A.Sydykov,71,,normal,RSSSF
 2007-0101,Zhashtyk-Ak-Altyn Kara-Suu,Bargybaj uulu,14,,normal,RSSSF
 2007-0102,Lokomotiv Jalal-Abad,Manas uulu,40,,normal,RSSSF
 2007-0102,Lokomotiv Jalal-Abad,Manas uulu,70,,normal,RSSSF
-2007-0102,Lokomotiv Jalal-Abad,Yusupov,90,,normal,RSSSF
+2007-0102,Lokomotiv Jalal-Abad,Sh.Yusupov,90,,normal,RSSSF
 2007-0102,Abdysh-Ata-99,Mamirzhanov,72,,normal,RSSSF
 2007-0102,Abdysh-Ata-99,Mamirzhanov,90,,normal,RSSSF
 2007-0103,Neftchi Kochkor-Ata,Kurbanov,72,,normal,RSSSF
-2007-0103,Abdysh-Ata Kant,Lutfullaev,88,,normal,RSSSF
+2007-0103,Abdysh-Ata Kant,Kh.Lutfullaev,88,,normal,RSSSF
 2007-0104,Lokomotiv Jalal-Abad,Ergeshev,32,,normal,RSSSF
 2007-0104,Lokomotiv Jalal-Abad,Manas uulu,64,,normal,RSSSF
 2007-0105,Alay Osh,Bajmatov,50,,normal,RSSSF
@@ -3349,19 +3349,19 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0108,Kant-77,Kulatov,80,,normal,RSSSF
 2007-0109,Sher Bishkek,Orozaliev,6,,normal,RSSSF
 2007-0109,Sher Bishkek,Jaglinskiy,85,,normal,RSSSF
-2007-0110,Zhashtyk-Ak-Altyn Kara-Suu,Kadyrov,,,normal,RSSSF
+2007-0110,Zhashtyk-Ak-Altyn Kara-Suu,Zhakhongir Kadyrov,,,normal,RSSSF
 2007-0111,Abdysh-Ata-99,Sharipov,,,normal,RSSSF
 2007-0111,Sher Bishkek,Skidanov,,,normal,RSSSF
 2007-0112,Abdysh-Ata Kant,A.Mirzaliev,23,,normal,RSSSF
 2007-0112,Abdysh-Ata Kant,A.Mirzaliev,59,,normal,RSSSF
 2007-0112,Abdysh-Ata Kant,A.Mirzaliev,64,,normal,RSSSF
-2007-0112,Abdysh-Ata Kant,Lutfullaev,37,,normal,RSSSF
-2007-0112,Abdysh-Ata Kant,Lutfullaev,58,,normal,RSSSF
+2007-0112,Abdysh-Ata Kant,Kh.Lutfullaev,37,,normal,RSSSF
+2007-0112,Abdysh-Ata Kant,Kh.Lutfullaev,58,,normal,RSSSF
 2007-0112,Abdysh-Ata Kant,Sidorenko,76,,normal,RSSSF
 2007-0113,Alay Osh,Raimzhanov,41,,normal,RSSSF
 2007-0114,Abdysh-Ata Kant,Esenkul uulu,38,,normal,RSSSF
 2007-0114,Abdysh-Ata Kant,Sidorenko,73,,normal,RSSSF
-2007-0114,Sher Bishkek,Zhumataev,21,,penalti,RSSSF
+2007-0114,Sher Bishkek,T.Zhumataev,21,,penalti,RSSSF
 2007-0115,Neftchi Kochkor-Ata,Kurbanov,6,,normal,RSSSF
 2007-0115,Lokomotiv Jalal-Abad,Akbarov,31,,normal,RSSSF
 2007-0115,Lokomotiv Jalal-Abad,Akbarov,90,,penalti,RSSSF
@@ -3369,21 +3369,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0116,Abdysh-Ata-99,Kuzjakin,69,,normal,RSSSF
 2007-0116,Abdysh-Ata-99,Sharipov,90,,normal,RSSSF
 2007-0117,Zhashtyk-Ak-Altyn Kara-Suu,Boldygin,10,,normal,RSSSF
-2007-0117,Zhashtyk-Ak-Altyn Kara-Suu,Kadyrov,12,,normal,RSSSF
+2007-0117,Zhashtyk-Ak-Altyn Kara-Suu,Zhakhongir Kadyrov,12,,normal,RSSSF
 2007-0117,Dordoi Bishkek,Kasymov,81,,normal,RSSSF
 2007-0118,Abdysh-Ata Kant,A.Mirzaliev,46,,normal,RSSSF
 2007-0118,Abdysh-Ata Kant,A.Mirzaliev,70,,normal,RSSSF
 2007-0118,Abdysh-Ata Kant,A.Mirzaliev,85,,normal,RSSSF
 2007-0118,Abdysh-Ata Kant,A.Mirzaliev,88,,normal,RSSSF
 2007-0118,Abdysh-Ata Kant,Lutfallaev,65,,normal,RSSSF
-2007-0118,Abdysh-Ata-99,Pazylov,85,,penalti,RSSSF
+2007-0118,Abdysh-Ata-99,Oybek Pazylov,85,,penalti,RSSSF
 2007-0122,Alay Osh,Yulchiev,10,,normal,RSSSF
-2007-0122,Alay Osh,Vlasichev,77,,normal,RSSSF
+2007-0122,Alay Osh,Anatoliy Vlasichev,77,,normal,RSSSF
 2007-0129,Abdysh-Ata Kant,Mamatov,15,,normal,RSSSF
 2007-0129,Abdysh-Ata Kant,Kalyubin,89,,normal,RSSSF
 2007-0130,Dordoi Bishkek,Bertovskiy,11,,normal,RSSSF
 2007-0130,Dordoi Bishkek,Devid,29,,normal,RSSSF
-2007-0130,Dordoi Bishkek,Kornilov,76,,normal,RSSSF
+2007-0130,Dordoi Bishkek,Roman Kornilov,76,,normal,RSSSF
 2007-0132,Sher Bishkek,Orozaliev,13,,normal,RSSSF
 2007-0132,Sher Bishkek,Skidanov,30,,normal,RSSSF
 2007-0132,Dordoi Bishkek,Zhumagulov,83,,normal,RSSSF
@@ -4899,7 +4899,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0143,Ilbirs,Iĺja Karpuk,19,,normal,RSSSF
 2026-0143,Ilbirs,Iĺja Karpuk,62,,penalti,RSSSF
 2026-0144,OshMU,Saidumarxon Sodiqov,13,,normal,RSSSF
-2026-0144,Alay Osh,Keldibek Talantbek uulu,25,,normal,RSSSF
+2026-0144,Alay Osh,Keldibek Talantbek-uulu,25,,normal,RSSSF
 2026-0144,Alay Osh,Nicolae Solodovnicov,52,,normal,RSSSF
 2026-0144,Alay Osh,Nicolae Solodovnicov,69,,normal,RSSSF
 2026-0145,Abdysh-Ata Kant,Erbol Abdujaparov,58,,normal,RSSSF
@@ -4921,7 +4921,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0149,Neftchi Kochkor-Ata,Dadaxon Yusupov,82,,normal,RSSSF
 2026-0149,Abdysh-Ata Kant,Enock Sakala,90,2,normal,RSSSF
 2026-0150,Kyrgyzaltyn,Abay Bokoleyev,8,,penalti,RSSSF
-2026-0150,Bars Issyk-Kul,Kayrat Jırgalbek uulu,1,,normal,RSSSF
+2026-0150,Bars Issyk-Kul,Kayrat Jırgalbek-uulu,1,,normal,RSSSF
 2026-0150,Bars Issyk-Kul,Ángel Sánchez,51,,normal,RSSSF
 2026-0150,Bars Issyk-Kul,Mirlan Murzayev,73,,normal,RSSSF
 2026-0151,Ilbirs,Denys Prytykovśkyj,33,,normal,RSSSF
@@ -5005,9 +5005,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0174,Bars Issyk-Kul,Ángel Sánchez,2,,normal,RSSSF
 2026-0174,Bars Issyk-Kul,Ángel Sánchez,55,,normal,RSSSF
 2026-0174,Bars Issyk-Kul,Ángel Sánchez,60,,normal,RSSSF
-2026-0174,Bars Issyk-Kul,Kayrat Jırgalbek uulu,47,,normal,RSSSF
-2026-0174,Bars Issyk-Kul,Kayrat Jırgalbek uulu,78,,normal,RSSSF
-2026-0174,Bars Issyk-Kul,Kayrat Jırgalbek uulu,90,,normal,RSSSF
+2026-0174,Bars Issyk-Kul,Kayrat Jırgalbek-uulu,47,,normal,RSSSF
+2026-0174,Bars Issyk-Kul,Kayrat Jırgalbek-uulu,78,,normal,RSSSF
+2026-0174,Bars Issyk-Kul,Kayrat Jırgalbek-uulu,90,,normal,RSSSF
 2026-0175,Bishkek City,Bayastan Bökönov,44,,normal,RSSSF
 2026-0176,Asia Talas,Bakıtbek Mirzalim uulu,48,,normal,RSSSF
 2026-0176,Alga (2010),Volodymyr Zajimenko,4,,normal,RSSSF
@@ -5037,7 +5037,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0186,Bishkek City,Riquelme Sousa Silva,30,,normal,RSSSF
 2026-0186,Bishkek City,Iskak Zamirbekov,72,,normal,RSSSF
 2026-0186,Bishkek City,Elmirbek Kubanıçbekov,90,6,normal,RSSSF
-2026-0186,Alay Osh,Keldibek Talantbek uulu,64,,normal,RSSSF
+2026-0186,Alay Osh,Keldibek Talantbek-uulu,64,,normal,RSSSF
 2026-0186,Alay Osh,Erlan Maşrapov,66,,normal,RSSSF
 2026-0187,Asia Talas,Mykola Ahapov,39,,normal,RSSSF
 2026-0187,Asia Talas,Almazbek Malikov,46,,contra,RSSSF
@@ -5070,7 +5070,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0196,Bishkek City,Roman Jalovenko,70,,normal,RSSSF
 2026-0197,FC Uzgen,Orxan Ä. Äliyev,48,,normal,RSSSF
 2026-0197,Bars Issyk-Kul,Albert Torras,11,,normal,RSSSF
-2026-0197,Bars Issyk-Kul,Kayrat Jırgalbek uulu,55,,normal,RSSSF
+2026-0197,Bars Issyk-Kul,Kayrat Jırgalbek-uulu,55,,normal,RSSSF
 2026-0197,Bars Issyk-Kul,Haymenn Bah-Traoré,85,,normal,RSSSF
 2026-0198,Alga (2010),Kai Merk,13,,normal,RSSSF
 2026-0198,Alga (2010),Igor Alves,88,,penalti,RSSSF
@@ -5127,7 +5127,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0215,Alga (2010),Dzmitryj Biassmiertny,68,,normal,RSSSF
 2026-0216,Bars Issyk-Kul,Albert Torras,7,,normal,RSSSF
 2026-0216,Bars Issyk-Kul,Albert Torras,57,,normal,RSSSF
-2026-0216,Bars Issyk-Kul,Kayrat Jırgalbek uulu,75,,normal,RSSSF
+2026-0216,Bars Issyk-Kul,Kayrat Jırgalbek-uulu,75,,normal,RSSSF
 2026-0217,Muras United,Irıskeldi Madanov,41,,normal,RSSSF
 2026-0218,Asia Talas,Mykola Ahapov,4,,normal,RSSSF
 2026-0220,Alay Osh,Adilet Nurlan uulu,7,,normal,RSSSF

@@ -7,10 +7,10 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1992,6,SKA-Alay Osh,22,10,4,8,28,35,24,,,RSSSF (com o campeão da lista em cima),
 1992,7,Ak-Maral Tokmak,22,9,6,7,39,23,24,,,RSSSF (com o campeão da lista em cima),
 1992,8,Instrumentalshchik Bishkek,22,8,6,8,31,33,22,,,RSSSF (com o campeão da lista em cima),
-1992,9,Namys-APK Talas,22,6,4,12,38,46,16,,,RSSSF (com o campeão da lista em cima),
+1992,9,Namys-APK Talas,22,6,4,12,38,46,16,,,RSSSF (com o campeão da lista em cima),"tirado da liga depois da temporada (RSSSF kyrg92: ""After the season, Ala-Too and Namys-APK were removed from the league""); sem a marca de rebaixado"
 1992,10,Kyrgyzaltyn,22,5,3,14,21,48,13,,,RSSSF (com o campeão da lista em cima),
 1992,11,FC Jalal-Abad,22,4,2,16,26,70,10,,,RSSSF (com o campeão da lista em cima),
-1992,12,Ala-Too Naryn,22,2,4,16,12,78,8,,,RSSSF (com o campeão da lista em cima),"o Ala-Too (2012) se dizia o mesmo clube do Ala-Too Naryn de 1992, mas o clube foi dissolvido depois de 1992 e ""revived in 2012 as a farm club to Dordoi Bishkek"" (Wikipédias en e ru): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026)"
+1992,12,Ala-Too Naryn,22,2,4,16,12,78,8,,,RSSSF (com o campeão da lista em cima),"o Ala-Too (2012) se dizia o mesmo clube do Ala-Too Naryn de 1992, mas o clube foi dissolvido depois de 1992 e ""revived in 2012 as a farm club to Dordoi Bishkek"" (Wikipédias en e ru): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026); tirado da liga depois da temporada (RSSSF kyrg92: ""After the season, Ala-Too and Namys-APK were removed from the league""); sem a marca de rebaixado"
 1993,1,Alga Bishkek,32,29,3,0,129,14,61,,campeao,RSSSF (com o campeão da lista em cima),"com o nome Alga-RIIF, o time principal do Alga (""История футбольных клубов"": ""1993 Высшая лига (17) 1 «Алга-РИИФ»"" na linha do clube; Wikipédia ru: ""первая команда в том году называлась «Алга»-РИИФ""); a RSSSF conta o título à parte (decisão do Guilherme de 24/12/2026); o Alga de hoje, o Alga (2010), se diz o mesmo clube do Alga Bishkek (fundado em 1947; Wikipédias en e ru), mas o clube foi dissolvido em 2006 e recriado em 2010 (""История футбольных клубов"": ""расформирован"", ""воссоздан""; Wikipédia ru: ""прекратил существование"", ""был возрождён""): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026)"
 1993,2,Ak-Maral Tokmak,32,26,3,3,93,17,55,,,RSSSF (com o campeão da lista em cima),
 1993,3,Alay Osh,32,25,3,4,110,49,53,,,RSSSF (com o campeão da lista em cima),
@@ -104,20 +104,20 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999,2,Alga Bishkek,22,14,6,2,60,14,48,,,RSSSF (com o campeão da lista em cima),"o Alga de hoje, o Alga (2010), se diz o mesmo clube do Alga Bishkek (fundado em 1947; Wikipédias en e ru), mas o clube foi dissolvido em 2006 e recriado em 2010 (""История футбольных клубов"": ""расформирован"", ""воссоздан""; Wikipédia ru: ""прекратил существование"", ""был возрождён""): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026)"
 1999,3,Zhashtyk-Ak-Altyn Kara-Suu,22,15,2,5,48,18,47,,,RSSSF (com o campeão da lista em cima),
 1999,4,Polyot Bishkek,22,14,5,3,50,18,47,,,RSSSF (com o campeão da lista em cima),
-1999,5,Dordoi Bishkek,22,11,0,11,37,40,33,,,RSSSF (com o campeão da lista em cima),
+1999,5,Dordoi Bishkek,22,11,0,11,37,40,33,,,RSSSF (com o campeão da lista em cima),"cidade do clube nesta temporada: Naryn (Dordoy Naryn; o artigo ""FC Dordoi Bishkek"": ""1997: Founded as FC Dordoi Naryn"")"
 1999,6,RUOR-Guardia Bishkek,22,9,4,9,34,28,31,,,RSSSF (com o campeão da lista em cima),
 1999,7,Kyrgyzaltyn,22,9,3,10,31,42,30,,,RSSSF (com o campeão da lista em cima),
 1999,8,Dinamo-UVD Osh,22,8,6,8,40,48,30,,,RSSSF (com o campeão da lista em cima),
 1999,9,Shakhtyor Kyzyl-Kiya,22,9,2,11,34,29,29,,,RSSSF (com o campeão da lista em cima),
 1999,10,Energetik Kara-Kul,22,3,1,18,12,61,10,,,RSSSF (com o campeão da lista em cima),
 1999,11,Dinamo Ala-Buka,22,2,3,17,15,58,9,,rebaixado,RSSSF (com o campeão da lista em cima),
-1999,12,FC Jalal-Abad,22,2,3,17,9,62,9,,,RSSSF (com o campeão da lista em cima),"a RSSSF (kyrg99) dá o Dinamo Jalal-Abad ""Expelled and Relegated"", mas o clube está na liga de 2000 (o Dinamo KPK Jalal-Abad, 9º; a Wikipédia usa o mesmo código, DJA, e não dá rebaixado em 1999): readmitido"
+1999,12,FC Jalal-Abad,22,2,3,17,9,62,9,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: a RSSSF (kyrg99) dá o Dinamo Jalal-Abad ""Expelled and Relegated""; jogou a 1ª divisão de 2000 como Dinamo KPK Jalal-Abad (9º; a Wikipédia usa o mesmo código, DJA): caiu e ficou, a marca fica (D-319)"
 2000,1,Alga Bishkek,22,21,1,0,98,8,64,,campeao,RSSSF (com o campeão da lista em cima),"o Alga de hoje, o Alga (2010), se diz o mesmo clube do Alga Bishkek (fundado em 1947; Wikipédias en e ru), mas o clube foi dissolvido em 2006 e recriado em 2010 (""История футбольных клубов"": ""расформирован"", ""воссоздан""; Wikipédia ru: ""прекратил существование"", ""был возрождён""): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026)"
 2000,2,Dinamo Bishkek,22,16,4,2,65,16,52,,,RSSSF (com o campeão da lista em cima),
 2000,3,Polyot Bishkek,22,16,0,6,53,23,48,,,RSSSF (com o campeão da lista em cima),
 2000,4,Zhashtyk-Ak-Altyn Kara-Suu,22,13,6,3,47,19,45,,,RSSSF (com o campeão da lista em cima),
 2000,5,Dinamo-UVD Osh,22,11,6,5,44,24,39,,,RSSSF (com o campeão da lista em cima),
-2000,6,Dordoi Bishkek,22,11,4,7,44,29,37,,,RSSSF (com o campeão da lista em cima),
+2000,6,Dordoi Bishkek,22,11,4,7,44,29,37,,,RSSSF (com o campeão da lista em cima),"cidade do clube nesta temporada: Naryn (Dordoy Naryn; o artigo ""FC Dordoi Bishkek"": ""1997: Founded as FC Dordoi Naryn"")"
 2000,7,Dinamo-Manas-SKIF Bishkek,22,7,2,13,34,54,23,,,RSSSF (com o campeão da lista em cima),
 2000,8,Kyrgyzaltyn,22,7,1,14,34,58,22,,,RSSSF (com o campeão da lista em cima),
 2000,9,FC Jalal-Abad,22,6,2,14,21,45,20,,,RSSSF (com o campeão da lista em cima),
@@ -126,7 +126,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2000,12,Issyk-Kul Karakol,22,1,1,20,25,89,4,,rebaixado,RSSSF (com o campeão da lista em cima),
 2001,1,Alga Bishkek,28,20,6,2,73,15,66,,campeao,RSSSF (com o campeão da lista em cima),"o Alga de hoje, o Alga (2010), se diz o mesmo clube do Alga Bishkek (fundado em 1947; Wikipédias en e ru), mas o clube foi dissolvido em 2006 e recriado em 2010 (""История футбольных клубов"": ""расформирован"", ""воссоздан""; Wikipédia ru: ""прекратил существование"", ""был возрождён""): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026)"
 2001,2,Zhashtyk-Ak-Altyn Kara-Suu,28,17,6,5,82,41,57,,,RSSSF (com o campeão da lista em cima),
-2001,3,Dordoi Bishkek,28,16,5,7,63,35,53,,,RSSSF (com o campeão da lista em cima),
+2001,3,Dordoi Bishkek,28,16,5,7,63,35,53,,,RSSSF (com o campeão da lista em cima),"cidade do clube nesta temporada: Naryn (Dordoy Naryn; o artigo ""FC Dordoi Bishkek"": ""1997: Founded as FC Dordoi Naryn"")"
 2001,4,Kyrgyzaltyn,28,12,8,8,39,32,44,,,RSSSF (com o campeão da lista em cima),
 2001,5,Dinamo-UVD Osh,28,10,5,13,48,59,35,,,RSSSF (com o campeão da lista em cima),
 2001,6,Dinamo Bishkek,28,9,6,13,39,51,33,,,RSSSF (com o campeão da lista em cima),
@@ -134,7 +134,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001,8,FC Jalal-Abad,28,1,3,24,16,103,6,,,RSSSF (com o campeão da lista em cima),
 2002,1,Alga Bishkek,18,15,3,0,47,11,48,,campeao,RSSSF (com o campeão da lista em cima),"o Alga de hoje, o Alga (2010), se diz o mesmo clube do Alga Bishkek (fundado em 1947; Wikipédias en e ru), mas o clube foi dissolvido em 2006 e recriado em 2010 (""История футбольных клубов"": ""расформирован"", ""воссоздан""; Wikipédia ru: ""прекратил существование"", ""был возрождён""): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026)"
 2002,2,Zhashtyk-Ak-Altyn Kara-Suu,18,14,1,3,46,17,43,,,RSSSF (com o campeão da lista em cima),
-2002,3,Dordoi Bishkek,18,12,3,3,43,13,39,,,RSSSF (com o campeão da lista em cima),
+2002,3,Dordoi Bishkek,18,12,3,3,43,13,39,,,RSSSF (com o campeão da lista em cima),"cidade do clube nesta temporada: Naryn (Dordoy Naryn; o artigo ""FC Dordoi Bishkek"": ""1997: Founded as FC Dordoi Naryn"")"
 2002,4,Dinamo-UVD Osh,18,10,2,6,33,18,32,,,RSSSF (com o campeão da lista em cima),
 2002,5,Dinamo Bishkek,18,8,4,6,24,18,28,,,RSSSF (com o campeão da lista em cima),
 2002,6,FC Jalal-Abad,18,5,4,9,27,35,19,,,RSSSF (com o campeão da lista em cima),
@@ -144,23 +144,23 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002,10,FC Uzgen,18,1,3,14,10,61,6,,,RSSSF (com o campeão da lista em cima),
 2003,1,Zhashtyk-Ak-Altyn Kara-Suu,26,22,3,1,110,14,69,,campeao,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
 2003,2,Alga Bishkek,34,28,2,4,126,19,86,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"fase final; o Alga de hoje, o Alga (2010), se diz o mesmo clube do Alga Bishkek (fundado em 1947; Wikipédias en e ru), mas o clube foi dissolvido em 2006 e recriado em 2010 (""История футбольных клубов"": ""расформирован"", ""воссоздан""; Wikipédia ru: ""прекратил существование"", ""был возрождён""): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026)"
-2003,3,Dordoi Bishkek,34,27,3,4,120,18,84,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2003,3,Dordoi Bishkek,34,27,3,4,120,18,84,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"fase final; cidade do clube nesta temporada: Naryn (Dordoy Naryn; o artigo ""FC Dordoi Bishkek"": ""1997: Founded as FC Dordoi Naryn"")"
 2003,4,Shoro Bishkek,34,17,4,13,67,47,55,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
 2003,5,RUOR-Guardia Bishkek,34,16,4,14,58,59,52,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
-2003,6,Dinamo-UVD Osh,26,12,5,9,65,42,41,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2003,6,Dinamo-UVD Osh,26,12,5,9,65,42,41,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final; não está na 1ª divisão de 2004; a RSSSF não diz por quê (sem a marca de rebaixado)
 2003,7,Alay Osh,26,11,0,15,37,67,33,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
-2003,8,Ak-Bula Aravan,26,5,3,18,28,85,18,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
-2003,9,Issyk-Kul Karakol,20,10,2,8,39,40,32,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2003,8,Ak-Bula Aravan,26,5,3,18,28,85,18,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final; não está na 1ª divisão de 2004; a RSSSF não diz por quê (sem a marca de rebaixado)
+2003,9,Issyk-Kul Karakol,20,10,2,8,39,40,32,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte; não está na 1ª divisão de 2004; a RSSSF não diz por quê (sem a marca de rebaixado)"
 2003,10,Kyrgyzaltyn,20,8,4,8,33,51,28,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
 2003,11,Abdysh-Ata Kant,20,8,3,9,41,46,27,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
-2003,12,Orto-Nur Sokuluk,20,5,3,12,27,53,18,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
+2003,12,Orto-Nur Sokuluk,20,5,3,12,27,53,18,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte; rebaixado: jogou o torneio de acesso e descenso da Zona A (""Zone A Promotion/Relegation Tournament"") e não ficou na 1ª divisão de 2004 (RSSSF kyrg03: ""Abdysh Ata Kant and Jayil Baatyr Kara-Balta apparently remained at top level, no other teams qualified for the 2004 top level""); 8º do torneio, com 0 pontos"
 2003,13,Neftchi Kochkor-Ata,12,3,1,8,13,41,10,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
-2003,14,Olimpia-85 Bishkek,20,5,1,14,24,61,16,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
-2003,15,Dinamo Bishkek,20,4,3,13,21,50,15,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
-2003,16,Kelechek Osh,12,2,2,8,18,37,8,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
-2003,17,FC Talas,20,2,1,17,17,79,7,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte"
-2003,18,FC Uzgen,12,1,0,11,15,50,3,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul"
-2004,1,Dordoi Bishkek,36,32,2,2,126,17,98,,campeao,RSSSF (com o campeão da lista em cima),
+2003,14,Olimpia-85 Bishkek,20,5,1,14,24,61,16,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte; rebaixado: jogou o torneio de acesso e descenso da Zona A (""Zone A Promotion/Relegation Tournament"") e não ficou na 1ª divisão de 2004 (RSSSF kyrg03: ""Abdysh Ata Kant and Jayil Baatyr Kara-Balta apparently remained at top level, no other teams qualified for the 2004 top level""); 5º do torneio"
+2003,15,Dinamo Bishkek,20,4,3,13,21,50,15,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte; rebaixado: jogou o torneio de acesso e descenso da Zona A (""Zone A Promotion/Relegation Tournament"") e não ficou na 1ª divisão de 2004 (RSSSF kyrg03: ""Abdysh Ata Kant and Jayil Baatyr Kara-Balta apparently remained at top level, no other teams qualified for the 2004 top level""); 4º do torneio, como Dinamo-Polyot Bishkek"
+2003,16,Kelechek Osh,12,2,2,8,18,37,8,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul; não está na 1ª divisão de 2004; a RSSSF não diz por quê (sem a marca de rebaixado)"
+2003,17,FC Talas,20,2,1,17,17,79,7,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona norte; não está na 1ª divisão de 2004; a RSSSF não diz por quê (sem a marca de rebaixado)"
+2003,18,FC Uzgen,12,1,0,11,15,50,3,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, zona sul; não está na 1ª divisão de 2004; a RSSSF não diz por quê (sem a marca de rebaixado)"
+2004,1,Dordoi Bishkek,36,32,2,2,126,17,98,,campeao,RSSSF (com o campeão da lista em cima),"cidade do clube nesta temporada: Naryn (Dordoy-Dinamo Naryn; RSSSF kyrg04: ""Dordoy-Dinamo relocated to Bishkek and play their home games there, though officially they are from Naryn because they are financed by Naryn Region governor"")"
 2004,2,Alga Bishkek,36,30,3,3,107,20,93,,,RSSSF (com o campeão da lista em cima),"o Alga de hoje, o Alga (2010), se diz o mesmo clube do Alga Bishkek (fundado em 1947; Wikipédias en e ru), mas o clube foi dissolvido em 2006 e recriado em 2010 (""История футбольных клубов"": ""расформирован"", ""воссоздан""; Wikipédia ru: ""прекратил существование"", ""был возрождён""): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026)"
 2004,3,Zhashtyk-Ak-Altyn Kara-Suu,36,25,2,9,84,38,77,,,RSSSF (com o campeão da lista em cima),
 2004,4,RUOR-Guardia Bishkek,36,20,3,13,66,55,63,,,RSSSF (com o campeão da lista em cima),
@@ -170,7 +170,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004,8,Neftchi Kochkor-Ata,36,9,2,25,30,87,29,,,RSSSF (com o campeão da lista em cima),
 2004,9,Shoro Bishkek,36,7,2,27,26,88,23,,,RSSSF (com o campeão da lista em cima),
 2004,10,Kyrgyzstan U-21,36,6,2,28,25,100,20,,,RSSSF (com o campeão da lista em cima),
-2005,1,Dordoi Bishkek,24,19,3,2,67,12,60,,campeao,RSSSF (com o campeão da lista em cima),
+2005,1,Dordoi Bishkek,24,19,3,2,67,12,60,,campeao,RSSSF (com o campeão da lista em cima),"cidade do clube nesta temporada: Naryn (Dordoy-Dinamo Naryn; RSSSF kyrg04: ""Dordoy-Dinamo relocated to Bishkek and play their home games there, though officially they are from Naryn because they are financed by Naryn Region governor"")"
 2005,2,Alga Bishkek,24,19,3,2,55,12,60,,,RSSSF (com o campeão da lista em cima),"o Alga de hoje, o Alga (2010), se diz o mesmo clube do Alga Bishkek (fundado em 1947; Wikipédias en e ru), mas o clube foi dissolvido em 2006 e recriado em 2010 (""История футбольных клубов"": ""расформирован"", ""воссоздан""; Wikipédia ru: ""прекратил существование"", ""был возрождён""): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026)"
 2005,3,Zhashtyk-Ak-Altyn Kara-Suu,24,12,2,10,47,39,38,,,RSSSF (com o campeão da lista em cima),
 2005,4,Abdysh-Ata Kant,24,9,4,11,40,49,31,,,RSSSF (com o campeão da lista em cima),
@@ -178,7 +178,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005,6,RUOR-Guardia Bishkek,14,5,1,8,18,37,16,,,RSSSF (com o campeão da lista em cima),
 2005,7,Kyrgyzstan U-21,24,4,3,17,28,53,15,,,RSSSF (com o campeão da lista em cima),
 2005,8,Al Fagir Aravan,14,1,0,13,4,38,3,,,RSSSF (com o campeão da lista em cima),
-2006,1,Dordoi Bishkek,26,20,5,1,71,12,65,,campeao,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
+2006,1,Dordoi Bishkek,26,20,5,1,71,12,65,,campeao,RSSSF (as fases somadas; a ordem pela fase alcançada),"fase final; cidade do clube nesta temporada: Naryn (Dordoy-Dinamo Naryn; RSSSF kyrg04: ""Dordoy-Dinamo relocated to Bishkek and play their home games there, though officially they are from Naryn because they are financed by Naryn Region governor"")"
 2006,2,Abdysh-Ata Kant,26,14,9,3,61,25,51,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
 2006,3,Zhashtyk-Ak-Altyn Kara-Suu,20,13,4,3,61,21,43,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
 2006,4,Muras-Sport,26,9,2,15,36,60,29,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase final
@@ -189,7 +189,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006,9,Dinamo Aravan,10,3,1,6,11,36,10,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, grupo b"
 2006,10,FC Uzgen,10,2,0,8,14,48,6,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, grupo b"
 2006,11,Kyrgyzstan U-17,16,1,0,15,13,63,3,,,RSSSF (as fases somadas; a ordem pela fase alcançada),"primeira fase, grupo a"
-2007,1,Dordoi Bishkek,32,24,4,4,73,19,76,,campeao,RSSSF (com o campeão da lista em cima),
+2007,1,Dordoi Bishkek,32,24,4,4,73,19,76,,campeao,RSSSF (com o campeão da lista em cima),"cidade do clube nesta temporada: Naryn (Dordoy-Dinamo Naryn; RSSSF kyrg04: ""Dordoy-Dinamo relocated to Bishkek and play their home games there, though officially they are from Naryn because they are financed by Naryn Region governor"")"
 2007,2,Abdysh-Ata Kant,32,20,7,5,65,23,67,,,RSSSF (com o campeão da lista em cima),
 2007,3,Zhashtyk-Ak-Altyn Kara-Suu,32,16,7,9,58,39,55,,,RSSSF (com o campeão da lista em cima),
 2007,4,Lokomotiv Jalal-Abad,32,16,5,11,36,38,53,,,RSSSF (com o campeão da lista em cima),
@@ -198,7 +198,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007,7,Sher Bishkek,32,11,6,15,53,48,39,,,RSSSF (com o campeão da lista em cima),
 2007,8,Abdysh-Ata-99,32,5,3,24,33,95,18,,,RSSSF (com o campeão da lista em cima),
 2007,9,Kant-77,32,2,3,27,11,89,9,,,RSSSF (com o campeão da lista em cima),
-2008,1,Dordoi Bishkek,16,12,3,1,34,5,39,,campeao,RSSSF (com o campeão da lista em cima),
+2008,1,Dordoi Bishkek,16,12,3,1,34,5,39,,campeao,RSSSF (com o campeão da lista em cima),"cidade do clube nesta temporada: Naryn (Dordoy-Dinamo Naryn; RSSSF kyrg04: ""Dordoy-Dinamo relocated to Bishkek and play their home games there, though officially they are from Naryn because they are financed by Naryn Region governor"")"
 2008,2,Abdysh-Ata Kant,16,12,3,1,48,5,39,,,RSSSF (com o campeão da lista em cima),
 2008,3,Alay Osh,16,9,2,5,22,16,29,,,RSSSF (com o campeão da lista em cima),
 2008,4,Neftchi Kochkor-Ata,16,9,1,6,32,22,28,,,RSSSF (com o campeão da lista em cima),
@@ -207,7 +207,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008,7,Kant-77,16,4,5,7,20,28,17,,,RSSSF (com o campeão da lista em cima),
 2008,8,Dordoi-Plaza,16,2,1,13,12,46,7,,,RSSSF (com o campeão da lista em cima),
 2008,9,Abdysh-Ata-99,16,1,0,15,10,59,3,,,RSSSF (com o campeão da lista em cima),
-2009,1,Dordoi Bishkek,22,16,5,1,62,12,53,,campeao,RSSSF (as fases somadas; a ordem pela fase alcançada),grupo do título
+2009,1,Dordoi Bishkek,22,16,5,1,62,12,53,,campeao,RSSSF (as fases somadas; a ordem pela fase alcançada),"grupo do título; cidade do clube nesta temporada: Naryn (Dordoy-Dinamo Naryn; RSSSF kyrg04: ""Dordoy-Dinamo relocated to Bishkek and play their home games there, though officially they are from Naryn because they are financed by Naryn Region governor"")"
 2009,2,Abdysh-Ata Kant,22,13,6,3,52,11,45,,,RSSSF (as fases somadas; a ordem pela fase alcançada),grupo do título
 2009,3,Alay Osh,22,11,5,6,40,27,38,,,RSSSF (as fases somadas; a ordem pela fase alcançada),grupo do título
 2009,4,Zhashtyk-Ak-Altyn Kara-Suu,22,9,6,7,32,24,33,,,RSSSF (as fases somadas; a ordem pela fase alcançada),grupo do título
@@ -217,7 +217,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2009,8,Dordoi-Plaza,16,2,2,12,13,59,8,,,RSSSF (as fases somadas; a ordem pela fase alcançada),fase regular
 2009,9,Ata-Spor,16,1,2,13,12,61,5,,rebaixado,RSSSF (as fases somadas; a ordem pela fase alcançada),"fase regular; rebaixado: o último (Wikipédia, artigo da temporada: ""relegated = Ata Spor"", ""R"" no 9º; a RSSSF kyrg09 não marca; não está na liga de 2010)"
 2010,1,Neftchi Kochkor-Ata,20,12,7,1,36,14,43,,campeao,RSSSF (com o campeão da lista em cima),
-2010,2,Dordoi Bishkek,20,13,3,4,49,18,42,,,RSSSF (com o campeão da lista em cima),
+2010,2,Dordoi Bishkek,20,13,3,4,49,18,42,,,RSSSF (com o campeão da lista em cima),"cidade do clube nesta temporada: Naryn (Dordoy-Dinamo Naryn; RSSSF kyrg04: ""Dordoy-Dinamo relocated to Bishkek and play their home games there, though officially they are from Naryn because they are financed by Naryn Region governor"")"
 2010,3,Abdysh-Ata Kant,20,11,6,3,63,21,39,,,RSSSF (com o campeão da lista em cima),
 2010,4,Alga (2010),20,6,4,10,26,33,22,,,RSSSF (com o campeão da lista em cima),"o Alga de hoje, o Alga (2010), se diz o mesmo clube do Alga Bishkek (fundado em 1947; Wikipédias en e ru), mas o clube foi dissolvido em 2006 e recriado em 2010 (""История футбольных клубов"": ""расформирован"", ""воссоздан""; Wikipédia ru: ""прекратил существование"", ""был возрождён""): dois cadastros pela regra da refundação (D-29 a; decisão do Guilherme de 24/12/2026)"
 2010,5,Sher Bishkek,20,4,3,13,19,58,15,,,RSSSF (com o campeão da lista em cima),

@@ -77,8 +77,74 @@ DERROTA_DUPLA: dict = {
 }
 # rodadas da RSSSF com a data repetida de outra (fica sem a data): temporada -> {rodada: motivo}
 SEM_DATA_RODADA: dict = {}
-# o artilheiro pela lista da página (a soma dos gols com autor fica abaixo): temporada -> (jogador, clube, gols, fonte)
-ARTILHEIRO: dict = {}
+# D-75 (KGZ1-004, recado da revisão de 02/01/2027): o artilheiro só com duas fontes que batem no nome e nos gols.
+# A soma dos gols com autor (os autores são os da RSSSF) só entra com a 2ª fonte que confere: temporada -> texto
+_RU = "a lista \"Лучшие бомбардиры всех сезонов\" da Wikipédia ru (artigo Чемпионат Кыргызстана по футболу)"
+ARTILHEIRO_CONFERE = {
+    "2006": f"confere com {_RU}: Вячеслав Прянишников (Абдыш-Ата), 24 (a lista \"Top scorers\" da RSSSF dá 17)",
+    "2008": f"confere com {_RU} (Хуршид Лутфуллаев e Дэвид Тетте, 13) e com a lista \"Top scorers\" da RSSSF",
+    "2022": f"confere com {_RU}: Эммануель Ягр, Эльдар Молдожунусов e Атай Джумашев, 14",
+    "2025": f"confere com {_RU}: Ричард Ромарио (ОшГУ-Алдиер), 19",
+    "2026": "confere com a lista de artilheiros do transfermarkt (torschuetzenliste, KG1L, saison_id 2025: Mykola Agapov, "
+            "Asia Talas, 20)",
+}
+# o artilheiro pelas listas, onde a soma não cobre a temporada: temporada -> (jogador, clube, gols, fonte); só com duas
+# fontes que batem no nome e no número: a lista da RSSSF e a da Wikipédia ru, ou as Wikipédias en e ru (D-312: batem
+# nestas temporadas e divergem em outras, como 2009, Kretov 15 na en e 21 na ru). Ficam sem artilheiro: 1993 (só a ru;
+# 38 na lista e 39 no artigo da temporada), 1998 (a RSSSF dá 9, Kamyshov; a ru, 23, Gaizitdinov), 2003 (a RSSSF dá
+# Kornilov 32; a ru, 39), 2009, 2016 (a ru dá 21 na lista e 20 no artigo), 2017, 2019 e 2024 (só a ru dá o número)
+_R = lambda rs, ru: f"lista \"Top scorers\" da RSSSF ({rs}) e {_RU} ({ru})"
+_W = lambda en, ru: f"Wikipédia en, artigo da temporada (\"top_goalscorer = {en}\") e {_RU} ({ru}); D-312"
+ARTILHEIRO: dict = {
+    "1992": ("Igor Sergeev", "Orto-Nur Sokuluk", 26, _R("Igor Sergeev(SKA Dostuk) 26", "Игорь Сергеев, 26") +
+             "; a Wikipédia en também dá \"Igor Sergeyev\""),
+    "1994": ("Aleksandr Merzlikin", "Kant-Oil Kant", 25, _R("Aleksandr Merzlikin(Kant-Oil) 25", "Александр Мерзликин, 25")),
+    "1995": ("Aleksandr Merzlikin", "Kant-Oil Kant", 27, _R("Aleksandr Merzlikin (Kant-Oil) 27", "Александр Мерзликин, 27")),
+    "1996": ("Aleksandr Merzlikin", "RUOR-Guardia Bishkek", 17, _R("Aleksandr Merzlikin(AIK) 17",
+                                                                   "Александр Мерзликин, АиК, 17")),
+    "1997": ("Farkhat Khaitbayev", "Kyrgyzaltyn", 17, _R("17 - Farkhat Khaitbayev (KVT Dinamo)",
+                                                         "Фархат Хаитбаев, КВТ-Динамо, 17")),
+    "1999": ("Ismail Malikov", "Zhashtyk-Ak-Altyn Kara-Suu", 16, _R("1. Malikov (Zhashtyk Ak Altyn) 16",
+                                                                     "Исмаил Маликов, 16")),
+    "2000": ("Valery Berezovskiy", "Alga Bishkek", 32, _R("1.Valery Berezovskiy (SKA-PVO) 32",
+                                                          "Валерий Березовский, СКА-ПВО, 32")),
+    "2001": ("Nurlan Razhabaliyev", "Zhashtyk-Ak-Altyn Kara-Suu", 28, _R("1.Razhabaliyev (Zhashtyk) 28",
+                                                                          "Нурлан Ражабалиев, 28")),
+    "2002": ("Yevgeny Boldygin", "Zhashtyk-Ak-Altyn Kara-Suu", 19, _R("1.Boldygin (Zhashtyk) 19", "Евгений Болдыгин, 19") +
+             "; a Wikipédia en também dá \"Yevgeny Boldygin\""),
+    "2004": ("Zamirbek Jumagulov", "Dordoi Bishkek", 28, _R("1.Zamirbek Jumagulov (Dordoy-Dinamo) 28",
+                                                            "Замирбек Жумагулов, 28")),
+    "2005": ("Yevgeny Boldygin", "Zhashtyk-Ak-Altyn Kara-Suu", 23, _R("1.Yevgeniy Boldygin (Jashtyk AA) 23",
+                                                                      "Евгений Болдыгин, 23")),
+    "2007": ("Almazbek Mirzaliev", "Abdysh-Ata Kant", 21, _R("21 A.Mirzaliev (Abdish-Ata)", "Алмазбек Мирзалиев, 21")),
+    "2010": ("Talaybek Djumatayev", "Neftchi Kochkor-Ata", 15, _W("Talaybek Djumatayev (15)", "Таалай Джуматаев, Нефтчи, 15")),
+    "2011": ("Vladimir Verevkin", "Alga (2010)", 12, _W("Vladimir Verevkin (12)", "Владимир Верёвкин, Алга, 12")),
+    "2012": ("Kayumzhan Sharipov", "Dordoi Bishkek", 17, _R("17 Kayumzhan Sharipov (Dordoy)", "Каюмжан Шарипов, 17") +
+             "; a Wikipédia en também dá \"Kayumjan Sharipov (17)\""),
+    "2013": ("Almazbek Mirzaliev", "Abdysh-Ata Kant", 20, _W("Almazbek Mirzaliev (20)", "Алмазбек Мирзалиев, 20")),
+    "2014": ("Kaleemullah", "Dordoi Bishkek", 18, _W("Kaleemullah (18)", "Калимулла Хан, Дордой, 18")),
+    "2015": ("Alia Sylla", "Alay Osh", 17, _W("Alia Sylla (17)", "Алиа Силла, Алай, 17")),
+    "2018": ("Joel Kojo", "Alay Osh", 26, _W("Joel Kojo (26)", "Джоэл Коджо, Алай, 26")),
+    "2020": ("Mirlan Murzaev", "Dordoi Bishkek", 10, _W("Mirlan Murzaev (10)", "Мирлан Мурзаев, Дордой, 10")),
+    "2021": ("Mirbek Akhmataliev", "Abdysh-Ata Kant", 17, _W("Mirbek Akhmataliev (17 goals)",
+                                                             "Мирбек Ахматалиев, Абдыш-Ата, 17")),
+    "2023": ("Danin Talovic", "Dordoi Bishkek", 14, _W("Danin Talovic (14 goal)", "Данин Талович, Дордой, 14")),
+}
+# a data do jogo corrigida ou só com a nota (KGZ1-005, recado da revisão de 02/01/2027): (temporada, data, mandante,
+# visitante) -> (data nova ou None, nota); a ordem dos jogos e os ids não mudam (a data de antes fica em "data_ordem")
+_TM_2020 = ("data da RSSSF (\"Round 14 [Oct 8]\"), do ogol e da Wikipédia ru (a temporada vai de 6 de março a 8 de "
+            "outubro); o transfermarkt dá 06/10")
+DATA_JOGO: dict = {
+    ("2013", "2013-09-21", "Abdysh-Ata Kant", "Alga (2010)"): (
+        None, "sem data: a RSSSF põe os dois jogos do Abdysh-Ata (com o Alay e com o Alga) sob \"[Sep 21]\", e um clube não "
+              "joga duas vezes no dia; este fica sem data (pelo turno, seria o da rodada de 17/09, com o Dordoy x Alay), "
+              "entre 11/09 (o começo da segunda fase, Wikipédia ru) e 27/10 (o jogo da volta do par); o ogol e o "
+              "transfermarkt não têm o jogo"),
+    ("2020", "2020-10-08", "Kaganat", "Abdysh-Ata Kant"): ("2020-10-08", _TM_2020),
+    ("2020", "2020-10-08", "Neftchi Kochkor-Ata", "Alga (2010)"): ("2020-10-08", _TM_2020),
+    ("2020", "2020-10-08", "Dordoi Bishkek", "Kyrgyzaltyn"): ("2020-10-08", _TM_2020),
+    ("2020", "2020-10-08", "Alay Osh", "Ilbirs"): ("2020-10-08", _TM_2020),
+}
 # o vice trocado por outra fonte: temporada -> (vice, motivo)
 VICE: dict = {}
 TABELA_RSSSF: dict = {
@@ -138,9 +204,24 @@ OBS_LINHA = {
 }
 
 
+# D-29 a 1 (KGZ1-007, recado da revisão de 02/01/2027): a cidade de cada época (o clubes.csv tem a de hoje): clube ->
+# [(de, até, texto)]
+CIDADE_EPOCA = {
+    "Dordoi Bishkek": [
+        (1999, 2003, "Naryn (Dordoy Naryn; o artigo \"FC Dordoi Bishkek\": \"1997: Founded as FC Dordoi Naryn\")"),
+        (2004, 2010, "Naryn (Dordoy-Dinamo Naryn; RSSSF kyrg04: \"Dordoy-Dinamo relocated to Bishkek and play their home "
+                     "games there, though officially they are from Naryn because they are financed by Naryn Region "
+                     "governor\")"),
+    ],
+}
+
+
 def notas_clube(tp: str, c: str) -> list[str]:
-    """As notas de uma linha da classificação: a da linha (OBS_LINHA) e a do clube (NOTA_CLUBE)."""
-    return [n for n in (OBS_LINHA.get((tp, c)), NOTA_CLUBE.get(c)) if n]
+    """As notas de uma linha da classificação: a da linha (OBS_LINHA), a do clube (NOTA_CLUBE) e a cidade da época
+    (CIDADE_EPOCA)."""
+    a = int(tp[:4])
+    return [n for n in (OBS_LINHA.get((tp, c)), NOTA_CLUBE.get(c)) if n] + \
+        [f"cidade do clube nesta temporada: {t}" for de, ate, t in CIDADE_EPOCA.get(c, []) if de <= a <= ate]
 
 # Revisão do rebaixamento (30/12/2026): o importar.py só marcava quem tinha "Relegated" na linha da tabela; ficavam de
 # fora quem perdeu a repescagem e o rebaixado que só a Wikipédia dá. Fica rebaixado só quem a página prova, conferido
@@ -157,10 +238,27 @@ REBAIXADO: dict = {
     "2009": {"Ata-Spor": "rebaixado: o último (Wikipédia, artigo da temporada: \"relegated = Ata Spor\", \"R\" no 9º; a "
                          "RSSSF kyrg09 não marca; não está na liga de 2010)"},
 }
+# recado da revisão de 02/01/2027: KGZ1-001 (2003, o torneio de acesso e descenso da Zona A) e KGZ1-003 (1999, D-319:
+# quem caiu e ficou na 1ª divisão fica com a marca e a nota; só o salvo por ampliação ou por queda revogada fica sem)
+_ZONA_A_2003 = ("rebaixado: jogou o torneio de acesso e descenso da Zona A (\"Zone A Promotion/Relegation Tournament\") "
+                "e não ficou na 1ª divisão de 2004 (RSSSF kyrg03: \"Abdysh Ata Kant and Jayil Baatyr Kara-Balta apparently "
+                "remained at top level, no other teams qualified for the 2004 top level\")")
+REBAIXADO["2003"] = {"Orto-Nur Sokuluk": _ZONA_A_2003 + "; 8º do torneio, com 0 pontos",
+                     "Olimpia-85 Bishkek": _ZONA_A_2003 + "; 5º do torneio",
+                     "Dinamo Bishkek": _ZONA_A_2003 + "; 4º do torneio, como Dinamo-Polyot Bishkek"}
+REBAIXADO["1999"] = {"FC Jalal-Abad": "rebaixado: a RSSSF (kyrg99) dá o Dinamo Jalal-Abad \"Expelled and Relegated\"; "
+                                      "jogou a 1ª divisão de 2000 como Dinamo KPK Jalal-Abad (9º; a Wikipédia usa o mesmo "
+                                      "código, DJA): caiu e ficou, a marca fica (D-319)"}
+_SAIU_2003 = "não está na 1ª divisão de 2004; a RSSSF não diz por quê (sem a marca de rebaixado)"
 NAO_REBAIXADO: dict = {
-    "1999": {"FC Jalal-Abad": "a RSSSF (kyrg99) dá o Dinamo Jalal-Abad \"Expelled and Relegated\", mas o clube está na "
-                              "liga de 2000 (o Dinamo KPK Jalal-Abad, 9º; a Wikipédia usa o mesmo código, DJA, e não dá "
-                              "rebaixado em 1999): readmitido"},
+    # KGZ1-002: tirados da liga depois da temporada (não é queda no campo)
+    "1992": {"Namys-APK Talas": "tirado da liga depois da temporada (RSSSF kyrg92: \"After the season, Ala-Too and "
+                                "Namys-APK were removed from the league\"); sem a marca de rebaixado",
+             "Ala-Too Naryn": "tirado da liga depois da temporada (RSSSF kyrg92: \"After the season, Ala-Too and "
+                              "Namys-APK were removed from the league\"); sem a marca de rebaixado"},
+    # KGZ1-001: os outros que saem em 2003 sem explicação (a liga de 2004 tem 10 clubes)
+    "2003": {c: _SAIU_2003 for c in ("Issyk-Kul Karakol", "FC Talas", "Kelechek Osh", "FC Uzgen", "Dinamo-UVD Osh",
+                                     "Ak-Bula Aravan")},
 }
 
 # Pendências de fonte (30/12/2026): o mando dos pares de 2013 (primeira fase, parte2.py) em que a lista da RSSSF põe o

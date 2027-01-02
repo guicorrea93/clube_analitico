@@ -33,6 +33,7 @@ from campeoes import lista  # noqa: E402
 from clubes_kgz import CLUBES, clube  # noqa: E402
 from explicacoes import ARTILHEIRO, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, TABELA_RSSSF, VICE, notas_clube  # noqa: E402
 from explicacoes import MANDO_OGOL, NAO_REBAIXADO, REBAIXADO  # noqa: E402
+from explicacoes import ARTILHEIRO_CONFERE, DATA_JOGO  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -717,6 +718,75 @@ def rebaixamento(cf_l: list[dict]) -> None:
         raise SystemExit(f"rebaixamento: clube fora da classificação: {falta}")
 
 
+def _chave_nome(nome: str) -> str:
+    """O nome sem acento, caixa, apóstrofo e hífen (a junção de grafias do mesmo jogador)."""
+    import unicodedata
+    n = re.sub(r"['’‘`´ʻʼ]", "", nome.replace("ı", "i"))
+    n = unicodedata.normalize("NFKD", n).encode("ascii", "ignore").decode().lower()
+    return " ".join(re.sub(r"[^a-z]+", " ", n).split())
+
+
+def _maiusculas(nome: str) -> bool:
+    """O primeiro e o último nome com a maiúscula ("Mohammad Kassas", não "Mohammad kassas" nem "wAlid Al-Miri")."""
+    p = [w for w in re.split(r"[\s.]+", nome.strip(" *}")) if w and w[0].isalpha()]
+    return bool(p) and p[0][0].isupper() and p[-1][0].isupper() and not (len(p[0]) > 1 and p[0][1].isupper() and
+                                                                           p[0][0].islower())
+
+
+def grafias(jogos: list[dict], curtos: bool = False) -> tuple[int, int]:
+    """Recado da revisão de 02/01/2027 (regra comum d): as grafias do mesmo autor no mesmo clube e temporada ficam com
+    uma só, a mais usada: (1) as que só mudam por acento, caixa, espaço, apóstrofo ou hífen; (2) o nome curto, só o
+    sobrenome, com o nome com inicial ou prenome, quando ele é o único com aquele sobrenome no clube e na temporada (a prova do
+    nome curto; com dois ou mais, como "S.Kutsov" e "V.Kutsov", ficam separados), só com curtos (a kgz-1, KGZ1-006; nas
+    outras ligas o nome curto só junta com prova). Fica a grafia sem sobra da página ("*", "}"), com a maiúscula no
+    primeiro e no último nome e, entre essas, a mais usada. Devolve (pares, curtos)."""
+    por = defaultdict(Counter)
+    for j in jogos:
+        for g in j.get("gols") or []:
+            if g.get("jogador"):
+                por[g["clube"]][g["jogador"]] += 1
+    troca, n1, n2 = {}, 0, 0
+    for c, cont in por.items():
+        grupos = defaultdict(list)
+        for nm in cont:
+            grupos[_chave_nome(nm).replace(" ", "")].append(nm)   # (o espaço também: "P J Jose" = "PJ Jose")
+        final = {}
+        for k, nms in grupos.items():
+            alvo = max(nms, key=lambda x: (not re.search(r"[*{}\[\]´`]", x), _maiusculas(x), cont[x], len(x), x))
+            for nm in nms:
+                if nm != alvo:
+                    troca[(c, nm)] = alvo
+                    n1 += 1
+            final[k] = sum(cont[x] for x in nms), alvo
+        longos = defaultdict(list)   # sobrenome -> os nomes com mais de uma parte
+        for k, (_, alvo) in final.items():
+            partes = _chave_nome(alvo).split()
+            if len(partes) > 1:
+                longos[partes[-1]].append(alvo)
+        for k, (_, alvo) in final.items():
+            t = _chave_nome(alvo).split()
+            if curtos and len(t) == 1 and len(longos.get(t[0], [])) == 1:
+                for nm in grupos[k]:
+                    troca[(c, nm)] = longos[t[0]][0]
+                n2 += 1
+    for j in jogos:
+        for g in j.get("gols") or []:
+            novo = troca.get((g["clube"], g.get("jogador")))
+            if novo:
+                g["jogador"] = novo
+    return n1, n2
+
+
+def data_jogo(tp: str, r: dict) -> None:
+    """A data corrigida ou só com a nota (explicacoes.DATA_JOGO); a data de antes fica em "data_ordem" (ids iguais)."""
+    for j in r["jogos"]:
+        d = DATA_JOGO.get((tp, j["data"], j["mandante"], j["visitante"]))
+        if d:
+            j.setdefault("data_ordem", j["data"])
+            j["data"] = d[0]
+            j["obs"].append(d[1])
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     PACOTE.mkdir(parents=True, exist_ok=True)
@@ -736,6 +806,13 @@ def main() -> None:
     for r in res:
         of, tp = r["of"], r["tp"]
         regras_datas(tp, r)
+        data_jogo(tp, r)
+        n1, n2 = grafias(r["jogos"], curtos=True)   # KGZ1-006: o sobrenome sozinho, com o nome do único no clube
+        if n1 or n2:
+            r["obs"].append("autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): " + "; ".join(
+                t for t in (f"{n1} que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)" if n1 else "",
+                            f"{n2} com só o sobrenome, que fica com o nome do único com aquele sobrenome no clube" if n2
+                            else "") if t))
         ini, fim = anos(tp)
         ed_l.append({"temporada": tp, "ano_inicio": ini, "ano_fim": fim, "nome_oficial": nome_oficial(tp, titulos),
                      "num_clubes": r["n"] or "", "pontos_vitoria": r["pv"] or "", "formato": r["formato"],
@@ -766,6 +843,8 @@ def main() -> None:
                 esp = "emp"
                 obs.append(f"empate sem o placar (RSSSF: \"{j['mandante']} drw {j['visitante']}\")")
             elif j["gm"] is None and j.get("vencedor") and not j.get("awd"):
+                # vitória sem placar, não W.O. (RC5-084; recado da revisão de 02/01/2027, regra comum a)
+                esp = "vit_m" if j["vencedor"] == j["mandante"] else "vit_v"
                 obs.append(f"vitória do {j['vencedor']} sem o placar (RSSSF: \"{j.get('marca') or 'bt'}\"); a tabela da RSSSF "
                            "conta o resultado e não os gols")
             if j.get("awd"):
@@ -806,7 +885,8 @@ def main() -> None:
             nomes_fonte[p["clube"]]["rsssf" if r["fonte_tabela"] == "RSSSF" else "wikipedia"].add((p["nome_fonte"], ini))
         # (só com os jogos todos: em 1999 a 2001 a RSSSF tem parte dos jogos, e a soma não é o artilheiro)
         completa = not r["esperados"] or r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga")) >= r["esperados"]
-        if gols_ed and autores_ed >= 0.95 * gols_ed and completa:
+        # (e só com a 2ª fonte que confere, D-75: explicacoes.ARTILHEIRO_CONFERE)
+        if gols_ed and autores_ed >= 0.95 * gols_ed and completa and tp in ARTILHEIRO_CONFERE:
             por = defaultdict(Counter)
             for j in jogos:
                 for g in j["gols"]:
@@ -817,7 +897,8 @@ def main() -> None:
                 for p_, c in por.items():
                     if sum(c.values()) == topo:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed}); "
+                                              + ARTILHEIRO_CONFERE[tp]})
         n_liga = r.get("n_conf", sum(1 for j in jogos if j["fase"] == "Liga"))
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",

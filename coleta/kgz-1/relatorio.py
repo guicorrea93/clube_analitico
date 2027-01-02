@@ -52,12 +52,16 @@ Zhashtyk-Ak-Altyn, Lokomotiv Jalal-Abad ≠ FC Jalal-Abad.
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; os W.O. da tabela de confrontos ("+:-") como 3-0, como
 as tabelas contam (menos na primeira fase de 1995, em que a tabela não conta os gols: o jogo fica sem placar, com o
 vencedor); a vitória dada sem gols ("awarded 0-0 win", 2026; "awarded a 0-0 loss", 2007) e o resultado sem placar
-("bt", 1998) ficam sem placar, com o vencedor na observação; a derrota dada aos dois (1994, 2004) fica sem placar.
+("bt", 1998, `vit_m`) ficam sem placar, com o vencedor na observação; a derrota dada aos dois (1994, 2004) fica sem
+placar.
 Jogos: a RSSSF, com o ogol completando o que falta (2018 e 2026, um jogo cada) e o mando do ogol onde a lista da RSSSF
 repete o mando do par (5 jogos, em 2012, 2024 e 2026). Correções com prova em `coleta/kgz-1/explicacoes.py`. Classificação: a tabela final da
 RSSSF, com o campeão em cima; nas temporadas em fases, a fase alcançada. Pontos por vitória tirados da tabela (2 até
-1994, 3 desde 1995). Rebaixado: o marcado na tabela. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols
-têm autor.
+1994, 3 desde 1995). Rebaixado: o marcado na tabela, conferido contra a temporada seguinte (quem caiu e ficou na 1ª
+divisão fica com a marca e a nota, D-319). Artilheiro só com duas fontes que batem no nome e nos gols (D-75): a soma dos
+gols com autor (ao menos 95% dos gols com autor) conferida com a Wikipédia ru ou o transfermarkt, ou as listas da RSSSF
+e da Wikipédia ru, ou as Wikipédias en e ru (D-312). Grafias do mesmo autor no mesmo clube e temporada juntas (acento,
+caixa, apóstrofo, hífen; o sobrenome sozinho com o nome do único com aquele sobrenome no clube).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e os que ficam contra a matriz da Wikipédia.
