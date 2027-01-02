@@ -202,12 +202,15 @@ _DIVIDA = ("excluído da liga de 2004 por não pagar as dívidas com a federaç�
            "unable to pay their debts to the UFF\" (RSSSF oez04; Wikipédia ru 2004)")
 _DESISTIU07 = ("desistiu da liga de 2008 por problemas financeiros: \"withdrew because of financial problems\" (RSSSF "
                "oez07 e oez08)")
-_LICENCA17 = ("ficou na liga (12 clubes em 2018) porque o Mash'al e o Sementchi Quvasoy, campeão da 2ª divisão, tiveram "
-              "a licença negada (RSSSF oez2017)")
+_LICENCA17 = ("abaixo da linha (a liga de 2018 ficou com 12 clubes), ficou na liga porque o Mash'al e o Sementchi "
+              "Quvasoy, campeão da 2ª divisão, tiveram a licença negada (RSSSF oez2017: \"... were denied a license, "
+              "So'g'diyona Jizzax and Neftchi Farg'on[a] remained at the top level\"); rebaixado em campo (D-319)")
 _PROVINCIA = ("escapou do rebaixamento pela regra de pelo menos um clube de cada província na 1ª divisão (RSSSF oez96: "
               "\"A.S.K. Termiz and presumably DINAMO Urganch escaped relegation\")")
-# UZB1-001, UZB1-011, UZB1-012 e UZB1-018 (D-18: rebaixado é o que a fonte chama de queda; readmitido fica sem marca,
-# com a nota). A regra da tabela (importar.classificacao): "Relegated" = rebaixado; "Relegation Playoff" (ou
+# UZB1-001, UZB1-011, UZB1-012 e UZB1-018 (D-18: rebaixado é o que a fonte chama de queda). D-319 (02/01/2027): quem
+# caiu em campo e ficou na 1ª divisão pela desistência ou exclusão de outro (licença negada, vaga de outro) fica COM a
+# marca e a nota (2001, 2004, 2007, 2008, 2011 e 2017); sem a marca só o salvo por ampliação ou por rebaixamento
+# revogado (nenhum caso aqui; 1996 é a regra de um clube por província, do regulamento, e fica sem a marca). A regra da tabela (importar.classificacao): "Relegated" = rebaixado; "Relegation Playoff" (ou
 # "play-off") = rebaixado só se o clube não está na edição seguinte
 SITUACAO = {
     ("1996", "Mash'al Mubarek"): (None, "saiu da liga (14º); a RSSSF não marca a queda: o 15º (Dinamo Urganch) e o 16º "
@@ -217,35 +220,40 @@ SITUACAO = {
     ("1999", "Yangiyer"): (None, "16º; nenhum rebaixado (RSSSF oez99: \"No teams were relegated\"); a RSSSF diz que o "
                                  "clube \"moved to Gulistan and renamed FK Gulistan\", mas o Guliston de 2000 fica no "
                                  "cadastro do Guliston (D-135 c)"),
-    ("2001", "Surkhon Termez"): ("", "rebaixado em campo (15º) e readmitido para 2002 no lugar do Academia: \"the open "
-                                     "place is taken by Surkhon Termiz, presumably as the best relegated club 2001\" "
-                                     "(RSSSF oez02; D-18 d)"),
+    ("2001", "Surkhon Termez"): ("rebaixado", "rebaixado em campo (15º); ficou na 1ª divisão de 2002 no lugar do Academia, "
+                                              "que saiu da liga: \"the open place is taken by Surkhon Termiz, presumably as "
+                                              "the best relegated club 2001\" (RSSSF oez02; D-319)"),
     ("2001", "Akademiya Tashkent"): (None, "saiu da liga (5º): \"Academia Toshkent were replaced by an Olympic club ... "
                                            "however, this club were dissolved\" (RSSSF oez02)"),
     ("2003", "Kokand"): (None, _DIVIDA),
     ("2003", "Dustlik"): (None, _DIVIDA),
     ("2004", "Surkhon Termez"): ("rebaixado", "caiu para a Birinchi Liga de 2005: a RSSSF não marca na tabela de 2004, mas "
                                               "na 2ª divisão de 2005 o põe com \"[-]\", a marca dos rebaixados (oez05)"),
-    ("2004", "Dinamo Samarqand"): ("", "a RSSSF marca \"Relegated\", mas o clube jogou a Oliy Liga de 2005 (está na tabela "
-                                       "de 2005) e quem caiu foi o Surkhon, 12º com os mesmos 20 pontos (oez05): rebaixado "
-                                       "na tabela, ficou na 1ª divisão (D-18 d)"),
+    ("2004", "Dinamo Samarqand"): ("rebaixado", "rebaixado em campo (13º; RSSSF oez04: \"Relegated\"; Wikipédia ru 2004: "
+                                                "\"выбывшие команды\" Самарканд e Андижан); ficou na Oliy Liga de 2005 (está "
+                                                "na tabela de 2005) e quem caiu no lugar dele foi o Surkhon, 12º com os mesmos "
+                                                "20 pontos (oez05); o motivo não está nas fontes (D-319)"),
     ("2005", "Shurtan Guzar"): (None, "ficou na Oliy Liga pelo torneio de promoção e rebaixamento (13 a 17/11, em "
                                       "Tashkent): \"Remained in Oliy Liga\" (RSSSF oez05)"),
     ("2005", "Sogdiana Jizzakh"): (None, "ficou na Oliy Liga pelo torneio de promoção e rebaixamento (13 a 17/11, em "
                                          "Tashkent): \"Remained in Oliy Liga\" (RSSSF oez05)"),
     ("2007", "Traktor Tashkent"): (None, _DESISTIU07),
     ("2007", "To'palang Sariosiyo"): (None, _DESISTIU07),
-    ("2007", "Metallurg Bekabad"): (None, "15º, ficou na liga pela desistência do Traktor e do To'palang: \"Metallurg "
-                                          "remained at the top level\" (RSSSF oez07)"),
-    ("2008", "Bukhara"): (None, "15º, escapou do rebaixamento pela desistência do Dostlik, promovido (RSSSF oez08)"),
-    ("2011", "Qizilqum"): (None, "13º, ficou na liga porque o Guliston, promovido, teve a licença negada em janeiro de "
-                                 "2012 (RSSSF oez2011)"),
+    ("2007", "Metallurg Bekabad"): ("rebaixado", "rebaixado em campo (15º, abaixo da linha); ficou na liga pela desistência "
+                                                 "do Traktor e do To'palang: \"Metallurg remained at the top level\" (RSSSF "
+                                                 "oez07; D-319)"),
+    ("2008", "Bukhara"): ("rebaixado", "rebaixado em campo (15º, abaixo da linha); ficou na liga pela desistência do "
+                                       "Dostlik, promovido: \"Buxoro escaped relegation due to the withdrawal of promoted "
+                                       "club Dostlik\" (RSSSF oez08; D-319)"),
+    ("2011", "Qizilqum"): ("rebaixado", "rebaixado em campo (13º, abaixo da linha); ficou na liga porque o Guliston, "
+                                        "promovido, teve a licença negada em janeiro de 2012: \"Qizilqum remained at the top "
+                                        "level\" (RSSSF oez2011; D-319)"),
     ("2017", "Mash'al Mubarek"): ("rebaixado", "licença negada: foi para a Pro Liga de 2018 (RSSSF oez2017: \"Denied "
                                                "License\"; Wikipédia ru 2017: \"Выбывание в Про-лигу 2018\")"),
     ("2017", "Obod"): (None, "desistiu depois da 23ª rodada; os jogos que faltavam ficaram como derrotas dadas (RSSSF "
                              "oez2017)"),
-    ("2017", "Sogdiana Jizzakh"): (None, _LICENCA17),
-    ("2017", "Neftchi Fergana"): (None, _LICENCA17),
+    ("2017", "Sogdiana Jizzakh"): ("rebaixado", _LICENCA17),
+    ("2017", "Neftchi Fergana"): ("rebaixado", _LICENCA17),
     ("2021", "Mash'al Mubarek"): (None, "perdeu a repescagem para o Olimpik Toshkent (1-3, 02/12/2021; RSSSF oez2021: "
                                         "\"Mash'al Muborak relegated\")"),
     ("2022", "Lokomotiv Tashkent"): (None, "perdeu a repescagem para o Turon Yaypan (1-2, 25/11/2022; RSSSF oez2022: "

@@ -164,7 +164,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001,12,Dinamo Samarqand,34,14,3,17,62,68,45,,,RSSSF (com o campeão da lista em cima),
 2001,13,Zarafshon Navoiy,34,11,7,16,50,59,40,,,RSSSF (com o campeão da lista em cima),
 2001,14,Metallurg Bekabad,34,9,12,13,42,60,39,,,RSSSF (com o campeão da lista em cima),
-2001,15,Surkhon Termez,34,12,2,20,42,71,38,,,RSSSF (com o campeão da lista em cima),"rebaixado em campo (15º) e readmitido para 2002 no lugar do Academia: ""the open place is taken by Surkhon Termiz, presumably as the best relegated club 2001"" (RSSSF oez02; D-18 d)"
+2001,15,Surkhon Termez,34,12,2,20,42,71,38,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado em campo (15º); ficou na 1ª divisão de 2002 no lugar do Academia, que saiu da liga: ""the open place is taken by Surkhon Termiz, presumably as the best relegated club 2001"" (RSSSF oez02; D-319)"
 2001,16,Kimyogar Chirchiq,34,9,7,18,36,60,34,,rebaixado,RSSSF (com o campeão da lista em cima),
 2001,17,Orol Nukus,34,8,6,20,36,77,30,,rebaixado,RSSSF (com o campeão da lista em cima),
 2001,18,Angren,34,2,4,28,36,125,10,,rebaixado,RSSSF (com o campeão da lista em cima),
@@ -212,7 +212,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004,10,Mash'al Mubarek,26,8,3,15,34,43,27,,,RSSSF (com o campeão da lista em cima),
 2004,11,Qizilqum,26,6,7,13,28,48,25,,,RSSSF (com o campeão da lista em cima),
 2004,12,Surkhon Termez,26,7,2,17,24,55,20,-3,rebaixado,RSSSF (com o campeão da lista em cima),"3 pontos tirados por não pagar a taxa de participação (RSSSF oez04: ""3 points deducted for non-payment of participation fees""; Wikipédia ru 2004); caiu para a Birinchi Liga de 2005: a RSSSF não marca na tabela de 2004, mas na 2ª divisão de 2005 o põe com ""[-]"", a marca dos rebaixados (oez05)"
-2004,13,Dinamo Samarqand,26,6,2,18,25,48,20,,,RSSSF (com o campeão da lista em cima),"a RSSSF marca ""Relegated"", mas o clube jogou a Oliy Liga de 2005 (está na tabela de 2005) e quem caiu foi o Surkhon, 12º com os mesmos 20 pontos (oez05): rebaixado na tabela, ficou na 1ª divisão (D-18 d)"
+2004,13,Dinamo Samarqand,26,6,2,18,25,48,20,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado em campo (13º; RSSSF oez04: ""Relegated""; Wikipédia ru 2004: ""выбывшие команды"" Самарканд e Андижан); ficou na Oliy Liga de 2005 (está na tabela de 2005) e quem caiu no lugar dele foi o Surkhon, 12º com os mesmos 20 pontos (oez05); o motivo não está nas fontes (D-319)"
 2004,14,Andijon,26,6,1,19,30,68,19,,rebaixado,RSSSF (com o campeão da lista em cima),
 2005,1,Pakhtakor,26,21,2,3,78,15,65,,campeao,RSSSF (com o campeão da lista em cima),
 2005,2,Mash'al Mubarek,26,19,2,5,54,24,59,,,RSSSF (com o campeão da lista em cima),
@@ -258,7 +258,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2007,12,To'palang Sariosiyo,30,8,6,16,29,43,30,,,RSSSF (com o campeão da lista em cima),"desistiu da liga de 2008 por problemas financeiros: ""withdrew because of financial problems"" (RSSSF oez07 e oez08)"
 2007,13,Shurtan Guzar,30,8,5,17,32,51,29,,,RSSSF (com o campeão da lista em cima),
 2007,14,Lokomotiv Tashkent,30,6,8,16,25,44,26,,,RSSSF (com o campeão da lista em cima),
-2007,15,Metallurg Bekabad,30,6,5,19,32,62,23,,,RSSSF (com o campeão da lista em cima),"15º, ficou na liga pela desistência do Traktor e do To'palang: ""Metallurg remained at the top level"" (RSSSF oez07)"
+2007,15,Metallurg Bekabad,30,6,5,19,32,62,23,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado em campo (15º, abaixo da linha); ficou na liga pela desistência do Traktor e do To'palang: ""Metallurg remained at the top level"" (RSSSF oez07; D-319)"
 2007,16,Vobkent,30,3,6,21,23,70,15,,rebaixado,RSSSF (com o campeão da lista em cima),
 2008,1,Bunyodkor,30,25,4,1,75,13,79,,campeao,RSSSF (com o campeão da lista em cima),
 2008,2,Pakhtakor,30,23,5,2,64,14,74,,,RSSSF (com o campeão da lista em cima),
@@ -274,7 +274,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008,12,Shurtan Guzar,30,9,6,15,22,44,33,,,RSSSF (com o campeão da lista em cima),
 2008,13,Navbahor Namangan,30,7,11,12,28,39,32,,,RSSSF (com o campeão da lista em cima),
 2008,14,Qizilqum,30,9,5,16,27,44,32,,,RSSSF (com o campeão da lista em cima),
-2008,15,Bukhara,30,7,5,18,25,44,26,,,RSSSF (com o campeão da lista em cima),"15º, escapou do rebaixamento pela desistência do Dostlik, promovido (RSSSF oez08)"
+2008,15,Bukhara,30,7,5,18,25,44,26,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado em campo (15º, abaixo da linha); ficou na liga pela desistência do Dostlik, promovido: ""Buxoro escaped relegation due to the withdrawal of promoted club Dostlik"" (RSSSF oez08; D-319)"
 2008,16,Uz-Dong-Joo,30,2,7,21,17,65,13,,rebaixado,RSSSF (com o campeão da lista em cima),
 2009,1,Bunyodkor,30,28,2,0,85,13,86,,campeao,RSSSF (com o campeão da lista em cima),
 2009,2,Pakhtakor,30,18,10,2,69,16,64,,,RSSSF (com o campeão da lista em cima),
@@ -318,7 +318,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2011,10,Dinamo Samarqand,26,8,5,13,23,25,29,,,RSSSF (com o campeão da lista em cima),
 2011,11,OKMK,26,8,5,13,37,45,29,,,RSSSF (com o campeão da lista em cima),
 2011,12,Andijon,26,7,7,12,29,43,28,,,RSSSF (com o campeão da lista em cima),
-2011,13,Qizilqum,26,6,6,14,23,40,24,,,RSSSF (com o campeão da lista em cima),"13º, ficou na liga porque o Guliston, promovido, teve a licença negada em janeiro de 2012 (RSSSF oez2011)"
+2011,13,Qizilqum,26,6,6,14,23,40,24,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado em campo (13º, abaixo da linha); ficou na liga porque o Guliston, promovido, teve a licença negada em janeiro de 2012: ""Qizilqum remained at the top level"" (RSSSF oez2011; D-319)"
 2011,14,Sogdiana Jizzakh,26,4,5,17,32,51,17,,rebaixado,RSSSF (com o campeão da lista em cima),
 2012,1,Pakhtakor,26,18,5,3,51,16,59,,campeao,RSSSF (com o campeão da lista em cima),
 2012,2,Bunyodkor,26,17,6,3,42,16,57,,,RSSSF (com o campeão da lista em cima),
@@ -406,9 +406,9 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2017,10,Metallurg Bekabad,30,12,4,14,40,39,40,,,RSSSF (com o campeão da lista em cima),
 2017,11,Qizilqum,30,9,10,11,31,40,37,,,RSSSF (com o campeão da lista em cima),
 2017,12,Dinamo Samarqand,30,8,8,14,21,35,32,,rebaixado,RSSSF (com o campeão da lista em cima),
-2017,13,Sogdiana Jizzakh,30,8,7,15,33,51,31,,,RSSSF (com o campeão da lista em cima),"ficou na liga (12 clubes em 2018) porque o Mash'al e o Sementchi Quvasoy, campeão da 2ª divisão, tiveram a licença negada (RSSSF oez2017)"
+2017,13,Sogdiana Jizzakh,30,8,7,15,33,51,31,,rebaixado,RSSSF (com o campeão da lista em cima),"abaixo da linha (a liga de 2018 ficou com 12 clubes), ficou na liga porque o Mash'al e o Sementchi Quvasoy, campeão da 2ª divisão, tiveram a licença negada (RSSSF oez2017: ""... were denied a license, So'g'diyona Jizzax and Neftchi Farg'on[a] remained at the top level""); rebaixado em campo (D-319)"
 2017,14,Shurtan Guzar,30,8,3,19,28,52,27,,rebaixado,RSSSF (com o campeão da lista em cima),
-2017,15,Neftchi Fergana,30,6,9,15,23,48,27,,,RSSSF (com o campeão da lista em cima),"ficou na liga (12 clubes em 2018) porque o Mash'al e o Sementchi Quvasoy, campeão da 2ª divisão, tiveram a licença negada (RSSSF oez2017)"
+2017,15,Neftchi Fergana,30,6,9,15,23,48,27,,rebaixado,RSSSF (com o campeão da lista em cima),"abaixo da linha (a liga de 2018 ficou com 12 clubes), ficou na liga porque o Mash'al e o Sementchi Quvasoy, campeão da 2ª divisão, tiveram a licença negada (RSSSF oez2017: ""... were denied a license, So'g'diyona Jizzax and Neftchi Farg'on[a] remained at the top level""); rebaixado em campo (D-319)"
 2017,16,Obod,30,2,3,25,15,52,9,,,RSSSF (com o campeão da lista em cima),desistiu depois da 23ª rodada; os jogos que faltavam ficaram como derrotas dadas (RSSSF oez2017)
 2018,1,Lokomotiv Tashkent,20,14,4,2,37,17,46,,campeao,RSSSF (com o campeão da lista em cima),
 2018,2,Pakhtakor,20,11,4,5,38,17,37,,,RSSSF (com o campeão da lista em cima),

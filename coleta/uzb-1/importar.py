@@ -739,7 +739,7 @@ def situacao(tp: str, x: dict) -> tuple[bool, str]:
         if s[0] is not None:
             caiu = s[0] == "rebaixado"
         nota = s[1]
-    if caiu and x["clube"] in prox:
+    if caiu and x["clube"] in prox and not (s and s[0] == "rebaixado"):   # D-319: caiu em campo e ficou, com a nota
         raise SystemExit(f"{tp} {x['clube']}: rebaixado na tabela e na edição seguinte (explique em explicacoes.SITUACAO)")
     if prox and not caiu and x["clube"] not in prox and not nota:
         raise SystemExit(f"{tp} {x['clube']}: saiu da liga sem rebaixamento e sem nota (explique em explicacoes.SITUACAO)")

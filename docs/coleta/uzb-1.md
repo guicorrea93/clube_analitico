@@ -52,8 +52,8 @@ os gols somam o placar lado a lado (no transfermarkt, passo a passo). Estádio, 
 de mesmo placar (o público da RSSSF fica onde já havia). Correções com
 prova em `coleta/uzb-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; em 2018, a dos
 dois grupos da segunda fase. Pontos por vitória tirados da tabela (2 até 1994, 3 de 1995 em diante). Rebaixado:
-"Relegated" na tabela da RSSSF; "Relegation Playoff" só quando o clube não está na edição seguinte; readmitidos sem a
-marca, com a nota (D-18 d); licença negada, desistências e exclusões com a nota da RSSSF. Artilheiro: a lista da RSSSF
+"Relegated" na tabela da RSSSF; "Relegation Playoff" só quando o clube não está na edição seguinte; quem caiu em campo e
+ficou pela desistência, exclusão ou licença negada de outro fica com a marca e a nota (D-319); licença negada, desistências e exclusões com a nota da RSSSF. Artilheiro: a lista da RSSSF
 conferida com a Wikipédia ru (D-75) em 1995, 2000, 2004, 2005 e 2024, e em 2003 a lista de artilheiros da RSSSF
 (`oeztops`), a ru e a en (Idiatullin e Mirxoldirshoyev, 26; a página da temporada dá 25 e 21); em 2017 as Wikipédias ru e
 en (Bikmaev, 27; a soma do transfermarkt dá 26; RC5-316); nas outras, a soma dos gols com autor quando ao menos 95% dos
