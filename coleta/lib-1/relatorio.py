@@ -52,10 +52,11 @@ artigos dos clubes, em `data/coleta/lib-1/wikipedia/clubes/`).
 nome já é de um clube de outro país ou é um nome árabe comum (Al-Ansar de Beirute, Al-Nahda de Beirute, Al-Tadamon de
 Tiro, de Beirute e de Trípoli (Líbano), Al-Ahli de Saida, de Sarba e de Nabatieh, Al-Rayyan de Sarafand, Al-Salam de
 Tiro, Al-Shaala de Tiro, Al-Shabab Al-Arabi de Beirute, Homenetmen de Beirute, Homenmen de Beirute). Identidade pela
-regra D-29 a (motivos no `coleta/lib-1/clubes_lib.py`): Olympic Beirut = Al-Majd (troca de nome em 2001); Sagesse =
+regra D-29 a (motivos no `coleta/lib-1/clubes_lib.py`): Tripoli SC = Olympic Beirut = Al-Majd (troca de nome em 2001;
+levado de Beirute para Trípoli em 2005, um clube só com o nome e a cidade de época na observação, D-318); Sagesse =
 Al-Hikma = Cercle de la Sagesse; Shabab Al-Bourj = Al-Irshad (troca de nome em 2017; a confirmar); Shabab Baalbek =
 Al-Nabi Sheet = Bekaa SC; Jwaya = Bint Jbeil; Shabiba Mazraa = a "Jeunesse sportive" de 1962/63 (a confirmar);
-separados: Tripoli SC ≠ Olympic Beirut (a vaga vendida e levada para Trípoli em 2005), Salam Zgharta ≠ Salam Achrafieh
+separados: Salam Zgharta ≠ Salam Achrafieh
 (a vaga comprada em 1971), Homenetmen ≠ Homenmen, os três Al-Tadamon, os quatro Al-Ahli, Al-Bourj ≠ Shabab Al-Bourj.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora;
@@ -67,8 +68,10 @@ põe o mesmo clube na frente nos dois jogos do par; onde a matriz da Wikipédia 
 Correções com prova em `coleta/lib-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas
 temporadas em fases, o grupo do título, os do meio e o grupo do rebaixamento. Pontos por vitória tirados da tabela (2
 até 1993/94, 3 de 1994/95 em diante). Rebaixado: o marcado na tabela (e o perdedor da repescagem em 1991/92 e
-1992/93). Artilheiro: o que a página da RSSSF publica (15 temporadas, `explicacoes.ARTILHEIRO_RSSSF`); sem ele, a soma
-dos gols com autor quando ao menos 95% dos gols têm autor (2004/05).
+1992/93), conferido contra a temporada seguinte (quem caiu e voltou depois fica com a marca e a nota, D-319). Artilheiro
+só com duas fontes (D-75): o que a página da RSSSF publica (15 temporadas, `explicacoes.ARTILHEIRO_RSSSF`); sem ele, a
+soma dos gols com autor quando ao menos 95% dos gols têm autor (2004/05); as duas conferidas com a Wikipédia en. Grafias
+do mesmo autor no mesmo clube e temporada juntas (acento, caixa, apóstrofo, hífen; "Eerol" = Erol McPharlane).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e contra a matriz da Wikipédia.

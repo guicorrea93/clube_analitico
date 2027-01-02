@@ -19,8 +19,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1974/75,8,Shabiba Mazraa,22,7,3,12,20,19,17,,,RSSSF (com o campeão da lista em cima),
 1974/75,9,Homenetmen de Beirute,22,6,5,11,7,22,17,,,RSSSF (com o campeão da lista em cima),
 1974/75,10,Al-Istiklal,22,4,8,10,10,29,16,,,RSSSF (com o campeão da lista em cima),
-1974/75,11,Riyada Wal Adab,22,4,3,15,22,12,11,,rebaixado,RSSSF (com o campeão da lista em cima),
-1974/75,12,Salam Zgharta,22,1,2,19,6,17,4,,rebaixado,RSSSF (com o campeão da lista em cima),
+1974/75,11,Riyada Wal Adab,22,4,3,15,22,12,11,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado (RSSSF leb75: ""Relegated""); a liga parou pela guerra civil e o clube jogou a 1ª divisão na volta, em 1987/88 (RSSSF leb88: ""NB: first league season after 13 years of war"")"
+1974/75,12,Salam Zgharta,22,1,2,19,6,17,4,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado (RSSSF leb75: ""Relegated""); a liga parou pela guerra civil e o clube jogou a 1ª divisão na volta, em 1987/88 (RSSSF leb88: ""NB: first league season after 13 years of war"")"
 1987/88,1,Al-Ansar de Beirute,8,6,2,0,20,4,14,,campeao,RSSSF (com o campeão da lista em cima),
 1987/88,2,Riyada Wal Adab,8,3,3,2,7,5,9,,,RSSSF (com o campeão da lista em cima),
 1987/88,3,Safa,5,3,2,0,10,2,4,-4,,RSSSF (com o campeão da lista em cima),
@@ -83,7 +83,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1992/93,13,Harakat Al-Shabab,32,7,16,9,23,32,30,,rebaixado,RSSSF (com o campeão da lista em cima),rebaixado pela repescagem do rebaixamento
 1992/93,14,Al-Tadamon de Beirute,32,6,11,15,23,52,23,,rebaixado,RSSSF (com o campeão da lista em cima),
 1992/93,15,Al-Ijtimai,32,3,13,16,22,49,19,,rebaixado,RSSSF (com o campeão da lista em cima),
-1992/93,16,Olympic Beirut,32,3,12,17,34,54,18,,rebaixado,RSSSF (com o campeão da lista em cima),
+1992/93,16,Tripoli SC,32,3,12,17,34,54,18,,rebaixado,RSSSF (com o campeão da lista em cima),"nesta temporada: Al-Majd, de Beirute (o Tripoli SC de hoje: renomeado Olympic Beirut em 2001 e levado para Trípoli em 2005; D-318)"
 1992/93,17,Al-Ahli de Saida,32,3,9,20,22,62,15,,rebaixado,RSSSF (com o campeão da lista em cima),
 1993/94,1,Al-Ansar de Beirute,26,13,11,2,32,13,37,,campeao,RSSSF (com o campeão da lista em cima),
 1993/94,2,Safa,26,10,10,6,34,25,30,,,RSSSF (com o campeão da lista em cima),
@@ -178,7 +178,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1999/00,9,Shabab Al-Sahel,22,6,8,8,18,23,26,,,RSSSF (com o campeão da lista em cima),
 1999/00,10,Homenetmen de Beirute,22,7,5,10,25,34,26,,,RSSSF (com o campeão da lista em cima),
 1999/00,11,Al-Ahed,22,7,3,12,29,42,24,,rebaixado,RSSSF (com o campeão da lista em cima),
-1999/00,12,Olympic Beirut,22,2,7,13,20,44,13,,rebaixado,RSSSF (com o campeão da lista em cima),
+1999/00,12,Tripoli SC,22,2,7,13,20,44,13,,rebaixado,RSSSF (com o campeão da lista em cima),"nesta temporada: Al-Majd, de Beirute (o Tripoli SC de hoje: renomeado Olympic Beirut em 2001 e levado para Trípoli em 2005; D-318)"
 2000/01,1,Nejmeh,22,14,4,4,47,22,46,,,RSSSF,
 2000/01,2,Sagesse,22,14,4,4,49,27,46,,,RSSSF,
 2000/01,3,Al-Tadamon de Tiro,22,14,3,5,49,21,45,,,RSSSF,
@@ -205,7 +205,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001/02,12,Homenetmen de Beirute,26,1,6,19,18,48,9,,rebaixado,RSSSF (com o campeão da lista em cima),
 2001/02,13,Al-Ahli de Saida,26,2,3,21,20,64,9,,rebaixado,RSSSF (com o campeão da lista em cima),
 2001/02,14,Racing Beirut,26,0,6,20,15,68,6,,rebaixado,RSSSF (com o campeão da lista em cima),
-2002/03,1,Olympic Beirut,25,17,3,5,40,14,54,,campeao,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
+2002/03,1,Tripoli SC,25,17,3,5,40,14,54,,campeao,"RSSSF (a tabela final do grupo, com os pontos das duas fases)","grupo do título; nesta temporada: Olympic Beirut, de Beirute (o Tripoli SC de hoje: a vaga vendida a Walid Kamareddine e o clube levado para Trípoli antes de 2005/06; D-318)"
 2002/03,2,Nejmeh,25,16,5,4,49,26,53,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
 2002/03,3,Al-Ahed,25,15,5,5,44,22,50,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
 2002/03,4,Al-Ansar de Beirute,25,9,10,6,32,25,37,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
@@ -219,7 +219,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2002/03,12,Al-Bourj,25,6,2,17,25,61,14,-6,rebaixado,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
 2003/04,1,Nejmeh,22,17,3,2,67,18,54,,campeao,RSSSF (com o campeão da lista em cima),
 2003/04,2,Al-Ahed,22,14,5,3,39,20,47,,,RSSSF (com o campeão da lista em cima),
-2003/04,3,Olympic Beirut,22,10,5,7,32,27,35,,,RSSSF (com o campeão da lista em cima),
+2003/04,3,Tripoli SC,22,10,5,7,32,27,35,,,RSSSF (com o campeão da lista em cima),"nesta temporada: Olympic Beirut, de Beirute (o Tripoli SC de hoje: a vaga vendida a Walid Kamareddine e o clube levado para Trípoli antes de 2005/06; D-318)"
 2003/04,4,Safa,22,7,10,5,32,34,31,,,RSSSF (com o campeão da lista em cima),
 2003/04,5,Al-Mabarra,22,7,7,8,27,26,28,,,RSSSF (com o campeão da lista em cima),
 2003/04,6,Al-Ansar de Beirute,22,7,7,8,26,27,28,,,RSSSF (com o campeão da lista em cima),
@@ -232,7 +232,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2004/05,1,Nejmeh,20,13,5,2,56,18,44,,campeao,RSSSF (com o campeão da lista em cima),
 2004/05,2,Al-Ansar de Beirute,20,13,5,2,35,17,44,,,RSSSF (com o campeão da lista em cima),
 2004/05,3,Al-Ahed,20,11,3,6,37,22,36,,,RSSSF (com o campeão da lista em cima),
-2004/05,4,Olympic Beirut,20,9,6,5,33,22,33,,,RSSSF (com o campeão da lista em cima),
+2004/05,4,Tripoli SC,20,9,6,5,33,22,33,,,RSSSF (com o campeão da lista em cima),"nesta temporada: Olympic Beirut, de Beirute (o Tripoli SC de hoje: a vaga vendida a Walid Kamareddine e o clube levado para Trípoli antes de 2005/06; D-318)"
 2004/05,5,Safa,20,7,7,6,26,23,28,,,RSSSF (com o campeão da lista em cima),
 2004/05,6,Al-Tadamon de Tiro,20,6,6,8,17,26,24,,,RSSSF (com o campeão da lista em cima),
 2004/05,7,Al-Mabarra,20,6,6,8,18,28,24,,,RSSSF (com o campeão da lista em cima),

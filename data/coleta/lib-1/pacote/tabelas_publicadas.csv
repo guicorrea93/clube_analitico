@@ -81,7 +81,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1992/93,Liga,,12,Harakat Al-Shabab,Harakat Al-Shabab,32,7,16,9,23,32,30,RSSSF (leb93: Final Table:)
 1992/93,Liga,,14,Tadamon Beirut,Al-Tadamon de Beirute,32,6,11,15,23,52,23,RSSSF (leb93: Final Table:)
 1992/93,Liga,,15,Al-Ijtimayi,Al-Ijtimai,32,3,13,16,22,49,19,RSSSF (leb93: Final Table:)
-1992/93,Liga,,16,Al-Majd,Olympic Beirut,32,3,12,17,34,54,18,RSSSF (leb93: Final Table:)
+1992/93,Liga,,16,Al-Majd,Tripoli SC,32,3,12,17,34,54,18,RSSSF (leb93: Final Table:)
 1992/93,Liga,,17,Al-Ahli Saida,Al-Ahli de Saida,32,3,9,20,22,62,15,RSSSF (leb93: Final Table:)
 1993/94,Liga,,1,Al-Ansar,Al-Ansar de Beirute,26,13,11,2,32,13,37,RSSSF (leb94: Final Table:)
 1993/94,Liga,,2,Safa,Safa,26,10,10,6,34,25,30,RSSSF (leb94: Final Table:)
@@ -176,7 +176,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 1999/00,Liga,,9,Shabab Al-Sahel,Shabab Al-Sahel,22,6,8,8,18,23,26,RSSSF (leb00: Final Table:)
 1999/00,Liga,,10,Homenetmen,Homenetmen de Beirute,22,7,5,10,25,34,26,RSSSF (leb00: Final Table:)
 1999/00,Liga,,11,Al-Ahed,Al-Ahed,22,7,3,12,29,42,24,RSSSF (leb00: Final Table:)
-1999/00,Liga,,12,Al-Majd,Olympic Beirut,22,2,7,13,20,44,13,RSSSF (leb00: Final Table:)
+1999/00,Liga,,12,Al-Majd,Tripoli SC,22,2,7,13,20,44,13,RSSSF (leb00: Final Table:)
 2000/01,Liga,,1,Al-Nijmeh,Nejmeh,22,14,4,4,47,22,46,RSSSF (leb01: Revoked Final Table:)
 2000/01,Liga,,2,La Sagesse,Sagesse,22,14,4,4,49,27,46,RSSSF (leb01: Revoked Final Table:)
 2000/01,Liga,,3,Al-Tadamon Tyre,Al-Tadamon de Tiro,22,14,3,5,49,21,45,RSSSF (leb01: Revoked Final Table:)
@@ -203,7 +203,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2001/02,Liga,,12,Homenetmen,Homenetmen de Beirute,26,1,6,19,18,48,9,RSSSF (leb02: Final Table:)
 2001/02,Liga,,13,Al-Ahly Sidon,Al-Ahli de Saida,26,2,3,21,20,64,9,RSSSF (leb02: Final Table:)
 2001/02,Liga,,14,Racing Club,Racing Beirut,26,0,6,20,15,68,6,RSSSF (leb02: Final Table:)
-2002/03,Primeira fase,,1,Olympic Beirut,Olympic Beirut,22,16,2,4,39,12,50,RSSSF (leb03: Primeira fase)
+2002/03,Primeira fase,,1,Olympic Beirut,Tripoli SC,22,16,2,4,39,12,50,RSSSF (leb03: Primeira fase)
 2002/03,Primeira fase,,2,Al-Nijmeh,Nejmeh,22,14,5,3,43,22,47,RSSSF (leb03: Primeira fase)
 2002/03,Primeira fase,,3,Al-Ahed,Al-Ahed,22,13,4,5,36,19,43,RSSSF (leb03: Primeira fase)
 2002/03,Primeira fase,,4,Al-Ansar,Al-Ansar de Beirute,22,9,10,3,32,19,37,RSSSF (leb03: Primeira fase)
@@ -215,7 +215,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2002/03,Primeira fase,,10,Al-Mabarra,Al-Mabarra,22,5,8,9,25,34,23,RSSSF (leb03: Primeira fase)
 2002/03,Primeira fase,,11,Al-Akha'a-Ahly,Al-Akha'a Al-Ahli,22,4,4,14,17,38,16,RSSSF (leb03: Primeira fase)
 2002/03,Primeira fase,,12,Al-Bourj,Al-Bourj,22,5,2,15,21,46,11,RSSSF (leb03: Primeira fase)
-2002/03,Segunda fase,Grupo do título,1,Olympic Beirut,Olympic Beirut,25,17,3,5,40,14,54,"RSSSF (leb03: Segunda fase, Grupo do título)"
+2002/03,Segunda fase,Grupo do título,1,Olympic Beirut,Tripoli SC,25,17,3,5,40,14,54,"RSSSF (leb03: Segunda fase, Grupo do título)"
 2002/03,Segunda fase,Grupo do título,2,Al-Nijmeh,Nejmeh,25,16,5,4,49,26,53,"RSSSF (leb03: Segunda fase, Grupo do título)"
 2002/03,Segunda fase,Grupo do título,3,Al-Ahed,Al-Ahed,25,15,5,5,44,22,50,"RSSSF (leb03: Segunda fase, Grupo do título)"
 2002/03,Segunda fase,Grupo do título,4,Al-Ansar,Al-Ansar de Beirute,25,9,10,6,32,25,37,"RSSSF (leb03: Segunda fase, Grupo do título)"
@@ -225,7 +225,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2002/03,Segunda fase,Grupo do rebaixamento,12,Al-Bourj,Al-Bourj,25,6,2,17,25,61,14,"RSSSF (leb03: Segunda fase, Grupo do rebaixamento)"
 2003/04,Liga,,1,Al-Nijmeh,Nejmeh,22,17,3,2,67,18,54,RSSSF (leb04: Final Table:)
 2003/04,Liga,,2,Al-Ahed,Al-Ahed,22,14,5,3,39,20,47,RSSSF (leb04: Final Table:)
-2003/04,Liga,,3,Olympic Beirut,Olympic Beirut,22,10,5,7,32,27,35,RSSSF (leb04: Final Table:)
+2003/04,Liga,,3,Olympic Beirut,Tripoli SC,22,10,5,7,32,27,35,RSSSF (leb04: Final Table:)
 2003/04,Liga,,4,Safa,Safa,22,7,10,5,32,34,31,RSSSF (leb04: Final Table:)
 2003/04,Liga,,5,Al-Mabarra,Al-Mabarra,22,7,7,8,27,26,28,RSSSF (leb04: Final Table:)
 2003/04,Liga,,6,Al-Ansar,Al-Ansar de Beirute,22,7,7,8,26,27,28,RSSSF (leb04: Final Table:)
@@ -238,7 +238,7 @@ temporada,fase,grupo,posicao,nome_fonte,clube,jogos,vitorias,empates,derrotas,go
 2004/05,Liga,,1,Al-Nijmeh,Nejmeh,20,13,5,2,56,18,44,RSSSF (leb05: Final Table:)
 2004/05,Liga,,2,Al-Ansar,Al-Ansar de Beirute,20,13,5,2,35,17,44,RSSSF (leb05: Final Table:)
 2004/05,Liga,,3,Al-Ahed,Al-Ahed,20,11,3,6,37,22,36,RSSSF (leb05: Final Table:)
-2004/05,Liga,,4,Olympic Beirut,Olympic Beirut,20,9,6,5,33,22,33,RSSSF (leb05: Final Table:)
+2004/05,Liga,,4,Olympic Beirut,Tripoli SC,20,9,6,5,33,22,33,RSSSF (leb05: Final Table:)
 2004/05,Liga,,5,Safa,Safa,20,7,7,6,26,23,28,RSSSF (leb05: Final Table:)
 2004/05,Liga,,6,Al-Tadamon Tyre,Al-Tadamon de Tiro,20,6,6,8,17,26,24,RSSSF (leb05: Final Table:)
 2004/05,Liga,,7,Al-Mabarra,Al-Mabarra,20,6,6,8,18,28,24,RSSSF (leb05: Final Table:)

@@ -42,7 +42,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0004,Safa,Othman Saleh,48,,normal,RSSSF
 199899-0004,Safa,Walid al-Miri,66,,normal,RSSSF
 199899-0004,Safa,Walid Dahrouj,72,,normal,RSSSF
-199899-0004,Safa,Nabih al-Jurdi,76,,normal,RSSSF
+199899-0004,Safa,Nabih Al-Jurdi,76,,normal,RSSSF
 199899-0004,Al-Ahed,Ma'amoun Diop,16,,normal,RSSSF
 199899-0005,Shabab Al-Sahel,Mahmoud Majid,65,,penalti,RSSSF
 199899-0005,Shabab Al-Sahel,Mahmoud Majid,80,,normal,RSSSF
@@ -114,7 +114,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0041,Homenetmen de Beirute,Didier Tanboura,61,,normal,RSSSF
 199899-0042,Al-Ahed,Ma'amoun Diop,29,,normal,RSSSF
 199899-0042,Al-Ahed,Ma'amoun Diop,79,,normal,RSSSF
-199899-0042,Shabab Al-Sahel,Hassan Nashabe,45,,normal,RSSSF
+199899-0042,Shabab Al-Sahel,Hassan Nashabé,45,,normal,RSSSF
 199899-0043,Al-Ansar de Beirute,Peter Prospar,10,,normal,RSSSF
 199899-0043,Al-Ansar de Beirute,Jamal Taha,64,,normal,RSSSF
 199899-0043,Al-Ansar de Beirute,Ahmed Saqsouq,70,,normal,RSSSF
@@ -140,7 +140,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0048,Al-Ahed,Mahmoud Tahhan,9,,normal,RSSSF
 199899-0049,Homenmen de Beirute,Vatché Bagdsarian,12,,normal,RSSSF
 199899-0049,Homenmen de Beirute,Samir Bakri,35,,normal,RSSSF
-199899-0049,Homenmen de Beirute,Abdullatif al-Hélou,49,,normal,RSSSF
+199899-0049,Homenmen de Beirute,Abdullatif al-Helou,49,,normal,RSSSF
 199899-0049,Homenetmen de Beirute,Ara Nikoyan,61,,penalti,RSSSF
 199899-0050,Al-Ansar de Beirute,Peter Prospar,12,,normal,RSSSF
 199899-0050,Al-Ansar de Beirute,Malek Hassoun,74,,normal,RSSSF
@@ -226,7 +226,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0082,Al-Bourj,Abdulrahman Shoumari,74,,normal,RSSSF
 199899-0082,Al-Ahed,Mamoun Dioub,4,,normal,RSSSF
 199899-0082,Al-Ahed,Moussa Bedian,33,,normal,RSSSF
-199899-0082,Al-Ahed,Wissam al-Hakim,38,,normal,RSSSF
+199899-0082,Al-Ahed,Wissam Al-Hakim,38,,normal,RSSSF
 199899-0083,Homenmen de Beirute,Abdullatif al-Helou,16,,normal,RSSSF
 199899-0083,Homenmen de Beirute,Samir Bakri,33,,normal,RSSSF
 199899-0084,Homenetmen de Beirute,Wartan Ghazarian,50,,normal,RSSSF
@@ -287,7 +287,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199899-0105,Al-Ahed,Ma'amoun Diop,87,,normal,RSSSF
 199899-0106,Al-Ahli de Saida,Moussa Diop,29,,normal,RSSSF
 199899-0106,Homenmen de Beirute,Vatché Bagdasarian,44,,normal,RSSSF
-199899-0107,Safa,Nabih al-Jurdi,49,,normal,RSSSF
+199899-0107,Safa,Nabih Al-Jurdi,49,,normal,RSSSF
 199899-0108,Al-Ansar de Beirute,Peter Prospar,8,,normal,RSSSF
 199899-0108,Al-Ansar de Beirute,Mohamed Jawad,24,,normal,RSSSF
 199899-0108,Al-Ansar de Beirute,Fadi Ayyad,45,,normal,RSSSF
@@ -381,10 +381,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0011,Homenmen de Beirute,Abdullatif Al-Helou,62,,normal,RSSSF
 199900-0011,Homenmen de Beirute,Garabet Krekorian,57,,normal,RSSSF
 199900-0011,Homenmen de Beirute,Gaghik Simonian,71,,normal,RSSSF
-199900-0011,Olympic Beirut,Abdulhamid Karaki,19,,normal,RSSSF
-199900-0011,Olympic Beirut,Ghassan Showaikh,40,,normal,RSSSF
-199900-0011,Olympic Beirut,Ghassan Showaikh,77,,normal,RSSSF
-199900-0011,Olympic Beirut,Ghassan Showaikh,79,,normal,RSSSF
+199900-0011,Tripoli SC,Abdulhamid Karaki,19,,normal,RSSSF
+199900-0011,Tripoli SC,Ghassan Showaikh,40,,normal,RSSSF
+199900-0011,Tripoli SC,Ghassan Showaikh,77,,normal,RSSSF
+199900-0011,Tripoli SC,Ghassan Showaikh,79,,normal,RSSSF
 199900-0012,Al-Akha'a Al-Ahli,Mazhar Khalaf,30,,normal,RSSSF
 199900-0012,Al-Akha'a Al-Ahli,Mazhar Khalaf,85,,normal,RSSSF
 199900-0013,Salam Zgharta,Rabih Othman,1,,normal,RSSSF
@@ -407,7 +407,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0019,Salam Zgharta,Saheb Abbas,46,,normal,RSSSF
 199900-0019,Salam Zgharta,Saheb Abbas,66,,normal,RSSSF
 199900-0020,Al-Ahed,Abou Al-Aynain Al-Ashmawi,41,,normal,RSSSF
-199900-0020,Olympic Beirut,Ghassan Showaikh,25,,normal,RSSSF
+199900-0020,Tripoli SC,Ghassan Showaikh,25,,normal,RSSSF
 199900-0021,Al-Ansar de Beirute,Ahmed Saqsouq,41,,normal,RSSSF
 199900-0021,Safa,Walid Dahrouj,54,,normal,RSSSF
 199900-0022,Al-Tadamon de Tiro,Rida Antar,2,,normal,RSSSF
@@ -437,7 +437,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0032,Nejmeh,Edimola Ekodaissi,88,,normal,RSSSF
 199900-0032,Homenmen de Beirute,Viken Abrahimian,4,,normal,RSSSF
 199900-0033,Safa,Walid Dahrouj,90,,normal,RSSSF
-199900-0034,Olympic Beirut,Sila Lansana,70,,normal,RSSSF
+199900-0034,Tripoli SC,Sila Lansana,70,,normal,RSSSF
 199900-0034,Al-Akha'a Al-Ahli,Zaher Al-Indari,30,,normal,RSSSF
 199900-0034,Al-Akha'a Al-Ahli,Abdulwahhab Abou Al-Heil,43,,normal,RSSSF
 199900-0034,Al-Akha'a Al-Ahli,Salman Abdulkhaleq,45,,normal,RSSSF
@@ -455,7 +455,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0036,Shabab Al-Sahel,Mohamed Sbeih,46,,normal,RSSSF
 199900-0037,Homenetmen de Beirute,Didier Tanboura,56,,normal,RSSSF
 199900-0037,Homenetmen de Beirute,Didier Tanboura,68,,normal,RSSSF
-199900-0037,Olympic Beirut,Levon Khatshadorian,70,,contra,RSSSF
+199900-0037,Tripoli SC,Levon Khatshadorian,70,,contra,RSSSF
 199900-0038,Al-Akha'a Al-Ahli,Zaher Al-Indari,86,,normal,RSSSF
 199900-0038,Sagesse,Vartan Ghazarian,62,,normal,RSSSF
 199900-0039,Shabab Al-Sahel,Jihad Qassab,36,,normal,RSSSF
@@ -489,7 +489,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0046,Homenmen de Beirute,Ibrahim Hammoud,30,,normal,RSSSF
 199900-0046,Homenmen de Beirute,Abdullatif Al-Helou,32,,normal,RSSSF
 199900-0046,Homenmen de Beirute,Samir Bakri,79,,normal,RSSSF
-199900-0047,Olympic Beirut,Ghassan Showaikh,81,,normal,RSSSF
+199900-0047,Tripoli SC,Ghassan Showaikh,81,,normal,RSSSF
 199900-0047,Nejmeh,Moussa Hojeij,56,,normal,RSSSF
 199900-0047,Nejmeh,Mohamed Halawi,84,,normal,RSSSF
 199900-0048,Al-Ansar de Beirute,Fadi Ghosn,47,,normal,RSSSF
@@ -508,8 +508,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0052,Al-Akha'a Al-Ahli,Abdulwahhab Abou Al-Heil,68,,normal,RSSSF
 199900-0052,Homenetmen de Beirute,Didier Tanboura,82,,normal,RSSSF
 199900-0054,Al-Ansar de Beirute,Peter Prospar,16,,normal,RSSSF
-199900-0054,Olympic Beirut,Ghassan Showaikh,48,,normal,RSSSF
-199900-0054,Olympic Beirut,Ghassan Showaikh,56,,normal,RSSSF
+199900-0054,Tripoli SC,Ghassan Showaikh,48,,normal,RSSSF
+199900-0054,Tripoli SC,Ghassan Showaikh,56,,normal,RSSSF
 199900-0057,Homenetmen de Beirute,Hisham Ali,20,,normal,RSSSF
 199900-0057,Homenetmen de Beirute,Didier Tanboura,85,,normal,RSSSF
 199900-0058,Shabab Al-Sahel,Mahmoud Majid,3,,normal,RSSSF
@@ -517,7 +517,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0058,Homenmen de Beirute,Abdullatif Al-Helou,34,,normal,RSSSF
 199900-0059,Al-Tadamon de Tiro,Ibrahim Manassri,51,,normal,RSSSF
 199900-0059,Al-Tadamon de Tiro,Ibrahim Manassri,53,,normal,RSSSF
-199900-0060,Olympic Beirut,Ghassan Showaikh,22,,normal,RSSSF
+199900-0060,Tripoli SC,Ghassan Showaikh,22,,normal,RSSSF
 199900-0060,Safa,Marius Pietnick,18,,normal,RSSSF
 199900-0060,Safa,Walid Al-Miri,70,,normal,RSSSF
 199900-0060,Safa,Nabil Shaikho,78,,normal,RSSSF
@@ -528,7 +528,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0062,Nejmeh,Moussa Hojeij,38,,normal,RSSSF
 199900-0062,Nejmeh,Jamal Al-Hajj,68,,normal,RSSSF
 199900-0062,Homenetmen de Beirute,Didier Tandoura,60,,normal,RSSSF
-199900-0063,Olympic Beirut,Ali Moussa,41,,normal,RSSSF
+199900-0063,Tripoli SC,Ali Moussa,41,,normal,RSSSF
 199900-0064,Safa,Marius Pietnick,70,,penalti,RSSSF
 199900-0064,Sagesse,Vartan Ghazarian,45,,normal,RSSSF
 199900-0065,Al-Ahed,Youssouf Farhat,51,,normal,RSSSF
@@ -556,8 +556,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0072,Salam Zgharta,Saheb Abbas,19,,normal,RSSSF
 199900-0073,Sagesse,Florian Nistoroschi,41,,normal,RSSSF
 199900-0073,Sagesse,Vartan Ghazarian,90,,normal,RSSSF
-199900-0074,Olympic Beirut,Ibrahima Camara,29,,normal,RSSSF
-199900-0074,Olympic Beirut,Hashem Kandoura,56,,normal,RSSSF
+199900-0074,Tripoli SC,Ibrahima Camara,29,,normal,RSSSF
+199900-0074,Tripoli SC,Hashem Kandoura,56,,normal,RSSSF
 199900-0074,Homenmen de Beirute,Gaghik Simonian,9,,normal,RSSSF
 199900-0074,Homenmen de Beirute,"Garabet ""Garo"" Krekorian",57,,normal,RSSSF
 199900-0075,Safa,Nabih Al-Jurdi,72,,normal,RSSSF
@@ -595,10 +595,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0090,Al-Ahed,Ali Kazem,61,,normal,RSSSF
 199900-0090,Safa,Lawrence Ozoma,51,,normal,RSSSF
 199900-0091,Nejmeh,Moussa Hojeij,16,,normal,RSSSF
-199900-0093,Olympic Beirut,Hashem Kandoura,6,,normal,RSSSF
+199900-0093,Tripoli SC,Hashem Kandoura,6,,normal,RSSSF
 199900-0093,Sagesse,Papken Malikijan,74,,normal,RSSSF
 199900-0094,Al-Akha'a Al-Ahli,Shakreddine Giwa,58,,normal,RSSSF
-199900-0095,Al-Ansar de Beirute,Salim Hamze,54,,normal,RSSSF
+199900-0095,Al-Ansar de Beirute,Salim Hamzé,54,,normal,RSSSF
 199900-0095,Al-Ansar de Beirute,Toninho Santos,64,,normal,RSSSF
 199900-0095,Al-Ansar de Beirute,Toninho Santos,71,,normal,RSSSF
 199900-0095,Al-Ansar de Beirute,Toninho Santos,79,,normal,RSSSF
@@ -614,12 +614,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0101,Al-Akha'a Al-Ahli,Mahmoud Nasser,19,,normal,RSSSF
 199900-0101,Al-Akha'a Al-Ahli,Abdulwahhab Abou Al-Heil,27,,normal,RSSSF
 199900-0101,Al-Akha'a Al-Ahli,Zaher Al-Indari,85,,normal,RSSSF
-199900-0101,Olympic Beirut,Ghassan Showaikh,21,,penalti,RSSSF
-199900-0101,Olympic Beirut,Ali Diab,81,,normal,RSSSF
+199900-0101,Tripoli SC,Ghassan Showaikh,21,,penalti,RSSSF
+199900-0101,Tripoli SC,Ali Diab,81,,normal,RSSSF
 199900-0103,Salam Zgharta,Saheb Abbas,8,,normal,RSSSF
 199900-0103,Salam Zgharta,Saheb Abbas,25,,normal,RSSSF
 199900-0103,Salam Zgharta,Fadi Al-Omari,48,,normal,RSSSF
-199900-0105,Olympic Beirut,Hashem Kandoura,51,,normal,RSSSF
+199900-0105,Tripoli SC,Hashem Kandoura,51,,normal,RSSSF
 199900-0105,Homenetmen de Beirute,Stepan,90,,normal,RSSSF
 199900-0106,Al-Tadamon de Tiro,Ali Hawila,14,,normal,RSSSF
 199900-0106,Al-Tadamon de Tiro,Ridha Antar,33,,normal,RSSSF
@@ -655,7 +655,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0123,Safa,Marius Pietnick,61,,normal,RSSSF
 199900-0123,Safa,Walid Dahrouj,71,,normal,RSSSF
 199900-0123,Safa,Shadi Al-Shami,75,,normal,RSSSF
-199900-0123,Olympic Beirut,Hashem Kandoura,70,,penalti,RSSSF
+199900-0123,Tripoli SC,Hashem Kandoura,70,,penalti,RSSSF
 199900-0124,Al-Ansar de Beirute,Peter Prospar,4,,normal,RSSSF
 199900-0124,Al-Ansar de Beirute,Peter Prospar,21,,normal,RSSSF
 199900-0124,Sagesse,Vartan Ghazarian,12,,normal,RSSSF
@@ -668,7 +668,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 199900-0127,Al-Akha'a Al-Ahli,Zaher Al-Indari,6,,normal,RSSSF
 199900-0127,Al-Ansar de Beirute,Toninho Santos,16,,normal,RSSSF
 199900-0127,Al-Ansar de Beirute,Toninho Santos,83,,normal,RSSSF
-199900-0130,Olympic Beirut,Abdulhamid Karaki,45,,normal,RSSSF
+199900-0130,Tripoli SC,Abdulhamid Karaki,45,,normal,RSSSF
 199900-0130,Salam Zgharta,Saheb Abbas,13,,normal,RSSSF
 199900-0130,Salam Zgharta,Saheb Abbas,64,,normal,RSSSF
 199900-0130,Salam Zgharta,Rabih Othman,26,,normal,RSSSF
@@ -1549,8 +1549,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200102-0167,Al-Tadamon de Tiro,Kennedy Popoyeh,23,,penalti,RSSSF
 200102-0167,Al-Tadamon de Tiro,Ibrahim Manassri,83,,normal,RSSSF
 200102-0167,Al-Tadamon de Tiro,Nabil Ba'albaki,87,,normal,RSSSF
-200102-0168,Nejmeh,Eerol McPharlane,57,,normal,RSSSF
-200102-0168,Nejmeh,Eerol McPharlane,70,,normal,RSSSF
+200102-0168,Nejmeh,Erol McPharlane,57,,normal,RSSSF
+200102-0168,Nejmeh,Erol McPharlane,70,,normal,RSSSF
 200102-0168,Shabab Al-Sahel,Mahmoud Majid,6,,normal,RSSSF
 200102-0169,Homenetmen de Beirute,Vatche Bagdsarian,75,,normal,RSSSF
 200102-0169,Safa,Salomao Salha,58,,penalti,RSSSF
@@ -1599,7 +1599,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0001,Nejmeh,Mohamed Halawi,30,,normal,RSSSF
 200203-0001,Nejmeh,Mahmoud Majid,62,,normal,RSSSF
 200203-0001,Nejmeh,Yahya Hashem,75,,normal,RSSSF
-200203-0002,Olympic Beirut,Silvio Costa,51,,normal,RSSSF
+200203-0002,Tripoli SC,Silvio Costa,51,,normal,RSSSF
 200203-0002,Sagesse,Marcelo Sander,61,,normal,RSSSF
 200203-0003,Al-Tadamon de Tiro,Darlington Chigodze,16,,normal,RSSSF
 200203-0003,Al-Tadamon de Tiro,Hamlet Makhtarian,33,,normal,RSSSF
@@ -1633,9 +1633,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0015,Al-Tadamon de Tiro,Korken Yinkibarian,8,,normal,RSSSF
 200203-0016,Al-Ahed,Ahmed Itani,14,,normal,RSSSF
 200203-0017,Al-Bourj,Rami Qaddoura,13,,normal,RSSSF
-200203-0018,Olympic Beirut,Silvio Costa,2,,normal,RSSSF
-200203-0018,Olympic Beirut,Silvio Costa,36,,normal,RSSSF
-200203-0018,Olympic Beirut,Silvio Costa,48,,normal,RSSSF
+200203-0018,Tripoli SC,Silvio Costa,2,,normal,RSSSF
+200203-0018,Tripoli SC,Silvio Costa,36,,normal,RSSSF
+200203-0018,Tripoli SC,Silvio Costa,48,,normal,RSSSF
 200203-0019,Al-Tadamon de Tiro,Oussama Haydar,10,,normal,RSSSF
 200203-0019,Al-Tadamon de Tiro,Riyadh Qobaissi,45,,normal,RSSSF
 200203-0019,Al-Tadamon de Tiro,Korken Yinkibarian,81,,penalti,RSSSF
@@ -1658,7 +1658,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0027,Salam Zgharta,Ghassan Germanos,39,,normal,RSSSF
 200203-0027,Al-Ahed,Bassam Assa'ad,55,,contra,RSSSF
 200203-0027,Al-Ahed,Ahmed Itani,61,,normal,RSSSF
-200203-0032,Olympic Beirut,Faysal Antar,28,,normal,RSSSF
+200203-0032,Tripoli SC,Faysal Antar,28,,normal,RSSSF
 200203-0032,Al-Tadamon de Tiro,Korken Yinkibarian,7,,penalti,RSSSF
 200203-0032,Al-Tadamon de Tiro,Darlington Chigodze,49,,normal,RSSSF
 200203-0033,Sagesse,Youssoud Al-Jawhari,8,,normal,RSSSF
@@ -1692,8 +1692,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0041,Al-Tadamon de Tiro,Ibrahim Manasri,68,,normal,RSSSF
 200203-0041,Shabab Al-Sahel,Jardel,23,,normal,RSSSF
 200203-0041,Shabab Al-Sahel,Salah Haddad,86,,normal,RSSSF
-200203-0042,Olympic Beirut,Abbas Atwi,28,,normal,RSSSF
-200203-0042,Olympic Beirut,Mohamed Qassas,68,,normal,RSSSF
+200203-0042,Tripoli SC,Abbas Atwi,28,,normal,RSSSF
+200203-0042,Tripoli SC,Mohamed Qassas,68,,normal,RSSSF
 200203-0134,Al-Mabarra,Ali Ahmed,7,,normal,RSSSF
 200203-0134,Al-Mabarra,Madio Konati,33,,normal,RSSSF
 200203-0134,Al-Mabarra,Madio Konati,67,,normal,RSSSF
@@ -1720,7 +1720,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0138,Al-Bourj,Bassel Hadid,38,,normal,RSSSF
 200203-0138,Al-Bourj,Mohamed Ghalayyini,55,,normal,RSSSF
 200203-0138,Al-Bourj,Hassan Meqdad,78,,normal,RSSSF
-200203-0139,Olympic Beirut,Edilson Silva,88,,normal,RSSSF
+200203-0139,Tripoli SC,Edilson Silva,88,,normal,RSSSF
 200203-0140,Nejmeh,Gilberto Da Silva,23,,penalti,RSSSF
 200203-0140,Nejmeh,Mohamed Ghaddar,73,,normal,RSSSF
 200203-0140,Nejmeh,Moussa Hojeij,90,,penalti,RSSSF
@@ -1740,14 +1740,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0001,Nejmeh,Mohamed Qassas,80,,normal,RSSSF
 200304-0001,Homenetmen de Beirute,Vartan Ghazarian,7,,normal,RSSSF
 200304-0002,Sagesse,Paul Rustom,4,,normal,RSSSF
-200304-0003,Olympic Beirut,Silvio Costa,25,,penalti,RSSSF
+200304-0003,Tripoli SC,Silvio Costa,25,,penalti,RSSSF
 200304-0004,Safa,Koder Ibrahim,14,,normal,RSSSF
 200304-0004,Safa,Koder Ibrahim,38,,normal,RSSSF
 200304-0004,Shabab Al-Sahel,Hussein Ballout,70,,normal,RSSSF
 200304-0004,Shabab Al-Sahel,Toufik Haydar,75,,normal,RSSSF
 200304-0005,Salam Zgharta,Mohammad Obeid,12,,normal,RSSSF
 200304-0005,Salam Zgharta,Mohsen Nassif,77,,normal,RSSSF
-200304-0005,Al-Ahed,Ali al Attar,23,,normal,RSSSF
+200304-0005,Al-Ahed,Ali Al-Attar,23,,normal,RSSSF
 200304-0005,Al-Ahed,Bassem Marmar,62,,normal,RSSSF
 200304-0005,Al-Ahed,Mahmoud Chahoud,90,,normal,RSSSF
 200304-0006,Al-Mabarra,Madio Konati,10,,normal,RSSSF
@@ -1761,8 +1761,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0008,Shabab Al-Sahel,Hussein Ballout,81,,normal,RSSSF
 200304-0009,Al-Ahed,Ahmed Itani,26,,normal,RSSSF
 200304-0009,Al-Ahed,Riyadh Qobeissi,55,,normal,RSSSF
-200304-0010,Olympic Beirut,Mohamed Youssouf,79,,normal,RSSSF
-200304-0010,Olympic Beirut,Silvio Costa,85,,normal,RSSSF
+200304-0010,Tripoli SC,Mohamed Youssouf,79,,normal,RSSSF
+200304-0010,Tripoli SC,Silvio Costa,85,,normal,RSSSF
 200304-0010,Homenetmen de Beirute,Vartan Ghazarian,17,,normal,RSSSF
 200304-0011,Sagesse,Mazen Jradi,21,,normal,RSSSF
 200304-0011,Sagesse,Mazen Jradi,55,,normal,RSSSF
@@ -1785,8 +1785,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0017,Al-Ansar de Beirute,Abdullah Moussa,45,,normal,RSSSF
 200304-0017,Al-Ansar de Beirute,Mohamed Jawad,90,,normal,RSSSF
 200304-0017,Shabab Al-Sahel,Carlos Jose Sousa Silva,84,,normal,RSSSF
-200304-0018,Olympic Beirut,Abbas Atwi,17,,normal,RSSSF
-200304-0018,Olympic Beirut,Youssouf Mohamed,77,,normal,RSSSF
+200304-0018,Tripoli SC,Abbas Atwi,17,,normal,RSSSF
+200304-0018,Tripoli SC,Youssouf Mohamed,77,,normal,RSSSF
 200304-0019,Al-Ahed,Ahmed Itani,3,,normal,RSSSF
 200304-0020,Al-Tadamon de Tiro,Khodor Najde,47,,normal,RSSSF
 200304-0020,Al-Tadamon de Tiro,Haytham Zein,56,,normal,RSSSF
@@ -1811,10 +1811,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0026,Al-Ahed,Gholam Ghader,90,,normal,RSSSF
 200304-0026,Homenmen de Beirute,Marwan Nakhle,47,,normal,RSSSF
 200304-0027,Nejmeh,Errol McPharlane,90,,normal,RSSSF
-200304-0028,Olympic Beirut,Abbas Atwi,30,,normal,RSSSF
-200304-0028,Olympic Beirut,Hussein Ollaiq,75,,normal,RSSSF
-200304-0028,Olympic Beirut,Edilson Da Silva,54,,normal,RSSSF
-200304-0028,Olympic Beirut,Youssouf Ba'albaki,79,,normal,RSSSF
+200304-0028,Tripoli SC,Abbas Atwi,30,,normal,RSSSF
+200304-0028,Tripoli SC,Hussein Ollaiq,75,,normal,RSSSF
+200304-0028,Tripoli SC,Edilson Da Silva,54,,normal,RSSSF
+200304-0028,Tripoli SC,Youssouf Ba'albaki,79,,normal,RSSSF
 200304-0028,Sagesse,Tommy Giacomeli,90,,normal,RSSSF
 200304-0029,Salam Zgharta,Youssouf Hijazi,60,,contra,RSSSF
 200304-0029,Salam Zgharta,Rami Al-Hassan,90,,normal,RSSSF
@@ -1842,8 +1842,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0037,Salam Zgharta,Francois Kharma,59,,normal,RSSSF
 200304-0037,Salam Zgharta,Muhsin Nassif,67,,normal,RSSSF
 200304-0037,Salam Zgharta,Bourtos Karam,90,,normal,RSSSF
-200304-0038,Olympic Beirut,Edilson Da Silva,78,,normal,RSSSF
-200304-0038,Olympic Beirut,Hussein Ollaiq,80,,normal,RSSSF
+200304-0038,Tripoli SC,Edilson Da Silva,78,,normal,RSSSF
+200304-0038,Tripoli SC,Hussein Ollaiq,80,,normal,RSSSF
 200304-0039,Homenmen de Beirute,Kenneth,90,,contra,RSSSF
 200304-0039,Al-Mabarra,Ali Ahmed,43,,normal,RSSSF
 200304-0040,Homenetmen de Beirute,Artur Kkosherian,19,,normal,RSSSF
@@ -1866,7 +1866,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0045,Sagesse,Youssouf Al-Jawhari,30,,normal,RSSSF
 200304-0046,Salam Zgharta,Abdulfattah Al-Samad,23,,normal,RSSSF
 200304-0046,Al-Mabarra,Madio Konati,34,,normal,RSSSF
-200304-0047,Olympic Beirut,Krekor Alozian,2,,normal,RSSSF
+200304-0047,Tripoli SC,Krekor Alozian,2,,normal,RSSSF
 200304-0047,Al-Tadamon de Tiro,Haytham Zein,3,,normal,RSSSF
 200304-0047,Al-Tadamon de Tiro,Haytham Zein,43,,normal,RSSSF
 200304-0048,Al-Ansar de Beirute,Abdullah Moussa,79,,normal,RSSSF
@@ -1875,7 +1875,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0049,Al-Mabarra,Madio Konati,76,,normal,RSSSF
 200304-0050,Homenmen de Beirute,Kaghik Simonian,55,,normal,RSSSF
 200304-0051,Safa,Zaher Al-Indari,51,,normal,RSSSF
-200304-0051,Safa,Walid Al-Miri,90,,normal,RSSSF
+200304-0051,Safa,Walid al Miri,90,,normal,RSSSF
 200304-0051,Al-Tadamon de Tiro,Ibrahim Manasri,86,,normal,RSSSF
 200304-0052,Nejmeh,Mohamed Halawi,76,,normal,RSSSF
 200304-0052,Al-Ahed,Bilal Najjarine,13,,contra,RSSSF
@@ -1883,10 +1883,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0053,Salam Zgharta,Levon Khashadorian,48,,contra,RSSSF
 200304-0053,Salam Zgharta,Rami Al-Hassan,69,,normal,RSSSF
 200304-0053,Homenetmen de Beirute,Samuel Boghossian,80,,normal,RSSSF
-200304-0054,Olympic Beirut,Pierre Issa,26,,normal,RSSSF
+200304-0054,Tripoli SC,Pierre Issa,26,,normal,RSSSF
 200304-0055,Al-Mabarra,Madio Konati,83,,normal,RSSSF
 200304-0056,Al-Ahed,Boubacar Bah,51,,normal,RSSSF
-200304-0056,Olympic Beirut,Krekor Alozian,49,,normal,RSSSF
+200304-0056,Tripoli SC,Krekor Alozian,49,,normal,RSSSF
 200304-0057,Salam Zgharta,Francois Kharma,24,,normal,RSSSF
 200304-0057,Salam Zgharta,Wael Mouawwadh,60,,normal,RSSSF
 200304-0058,Al-Tadamon de Tiro,Haytham Zein,82,,penalti,RSSSF
@@ -1911,9 +1911,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0065,Nejmeh,Ali Naserreddine,56,,normal,RSSSF
 200304-0067,Al-Tadamon de Tiro,Qassem Daher,22,,normal,RSSSF
 200304-0067,Al-Tadamon de Tiro,Haytham Zein,57,,normal,RSSSF
-200304-0067,Olympic Beirut,Silvio Costa,17,,normal,RSSSF
-200304-0067,Olympic Beirut,Abbas Atwi,55,,normal,RSSSF
-200304-0067,Olympic Beirut,Marcilio Silva,79,,normal,RSSSF
+200304-0067,Tripoli SC,Silvio Costa,17,,normal,RSSSF
+200304-0067,Tripoli SC,Abbas Atwi,55,,normal,RSSSF
+200304-0067,Tripoli SC,Marcilio Silva,79,,normal,RSSSF
 200304-0068,Nejmeh,Errol McPharlane,6,,normal,RSSSF
 200304-0068,Nejmeh,Errol McPharlane,42,,normal,RSSSF
 200304-0068,Nejmeh,Mohamed Halawi,34,,normal,RSSSF
@@ -1958,15 +1958,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0080,Al-Ahed,Mahmoud Shahoud,31,,normal,RSSSF
 200304-0080,Al-Ahed,Mahmoud Shahoud,42,,normal,RSSSF
 200304-0081,Homenmen de Beirute,Ja'afar Mersel,38,,normal,RSSSF
-200304-0082,Olympic Beirut,Youssouf Mohamed,18,,normal,RSSSF
-200304-0082,Olympic Beirut,Edilson Da Silva,33,,normal,RSSSF
-200304-0082,Olympic Beirut,Edilson Da Silva,61,,normal,RSSSF
+200304-0082,Tripoli SC,Youssouf Mohamed,18,,normal,RSSSF
+200304-0082,Tripoli SC,Edilson Da Silva,33,,normal,RSSSF
+200304-0082,Tripoli SC,Edilson Da Silva,61,,normal,RSSSF
 200304-0082,Al-Ansar de Beirute,Abbas Saleh,79,,normal,RSSSF
 200304-0083,Nejmeh,Mohamed Qassas,14,,penalti,RSSSF
 200304-0083,Nejmeh,Moussa Hojeij,53,,normal,RSSSF
 200304-0083,Nejmeh,Abbas Atwi,85,,normal,RSSSF
 200304-0083,Al-Tadamon de Tiro,Hassan Nasrallah,78,,normal,RSSSF
-200304-0085,Olympic Beirut,Edilson Da Silva,90,,normal,RSSSF
+200304-0085,Tripoli SC,Edilson Da Silva,90,,normal,RSSSF
 200304-0085,Shabab Al-Sahel,Fadhl Al-Sayyed,33,,normal,RSSSF
 200304-0086,Sagesse,Paul Rustom,68,,normal,RSSSF
 200304-0086,Sagesse,Tommy Giacolemi,86,,normal,RSSSF
@@ -1994,9 +1994,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0092,Homenetmen de Beirute,Artur Kosherian,8,,normal,RSSSF
 200304-0092,Homenetmen de Beirute,Artur Kosherian,42,,normal,RSSSF
 200304-0092,Homenetmen de Beirute,Artur Kosherian,52,,penalti,RSSSF
-200304-0092,Olympic Beirut,Abbas Atwi,43,,normal,RSSSF
-200304-0092,Olympic Beirut,Amir Al-Haf,55,,normal,RSSSF
-200304-0092,Olympic Beirut,Pierre Eissa,66,,normal,RSSSF
+200304-0092,Tripoli SC,Abbas Atwi,43,,normal,RSSSF
+200304-0092,Tripoli SC,Amir Al-Haf,55,,normal,RSSSF
+200304-0092,Tripoli SC,Pierre Eissa,66,,normal,RSSSF
 200304-0093,Nejmeh,Mohamed Qassas,69,,normal,RSSSF
 200304-0093,Nejmeh,Errol McPharlane,80,,normal,RSSSF
 200304-0093,Nejmeh,Ali Nassereddine,90,,normal,RSSSF
@@ -2012,11 +2012,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0095,Nejmeh,Khaled Hamiyyeh,40,,normal,RSSSF
 200304-0095,Nejmeh,Sarkis Abajian,70,,normal,RSSSF
 200304-0095,Nejmeh,Wahid Fattal,80,,penalti,RSSSF
-200304-0096,Olympic Beirut,Edilson Da Silva,8,,normal,RSSSF
-200304-0096,Olympic Beirut,Abbas Atwi,15,,normal,RSSSF
-200304-0096,Olympic Beirut,Abbas Atwi,30,,normal,RSSSF
-200304-0096,Olympic Beirut,Youssouf Ba'albaki,67,,normal,RSSSF
-200304-0096,Olympic Beirut,Youssouf Mohamed,82,,normal,RSSSF
+200304-0096,Tripoli SC,Edilson Da Silva,8,,normal,RSSSF
+200304-0096,Tripoli SC,Abbas Atwi,15,,normal,RSSSF
+200304-0096,Tripoli SC,Abbas Atwi,30,,normal,RSSSF
+200304-0096,Tripoli SC,Youssouf Ba'albaki,67,,normal,RSSSF
+200304-0096,Tripoli SC,Youssouf Mohamed,82,,normal,RSSSF
 200304-0096,Homenmen de Beirute,Gaghik Simonian,40,,normal,RSSSF
 200304-0097,Al-Mabarra,Ali Ahmed,14,,normal,RSSSF
 200304-0097,Al-Tadamon de Tiro,Haytham Zein,69,,normal,RSSSF
@@ -2053,8 +2053,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0112,Al-Ansar de Beirute,Milos Manolovic,87,,normal,RSSSF
 200304-0113,Al-Mabarra,Ali Ahmed,10,,normal,RSSSF
 200304-0114,Salam Zgharta,Mohamed Obaid,14,,normal,RSSSF
-200304-0115,Olympic Beirut,Marcilio Silva,76,,normal,RSSSF
-200304-0115,Olympic Beirut,Ali Mtayrek,87,,penalti,RSSSF
+200304-0115,Tripoli SC,Marcilio Silva,76,,normal,RSSSF
+200304-0115,Tripoli SC,Ali Mtayrek,87,,penalti,RSSSF
 200304-0115,Al-Ahed,Mahmoud Shahoud,55,,normal,RSSSF
 200304-0116,Nejmeh,Mohamed Qassas,9,,normal,RSSSF
 200304-0116,Nejmeh,Mohamed Qassas,24,,normal,RSSSF
@@ -2103,7 +2103,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0128,Sagesse,Tomy Giacomelly,77,,normal,RSSSF
 200304-0129,Al-Ansar de Beirute,Fadi Ghossen,18,,normal,RSSSF
 200304-0129,Al-Tadamon de Tiro,Kassem Daher,19,,normal,RSSSF
-200304-0130,Olympic Beirut,Walid al Miri,80,,penalti,RSSSF
+200304-0130,Tripoli SC,Walid al Miri,80,,penalti,RSSSF
 200304-0130,Safa,Ahmad Nohmani,76,,normal,RSSSF
 200304-0131,Homenmen de Beirute,Daniel al Ahwar,62,,normal,RSSSF
 200304-0131,Homenmen de Beirute,Gagik Simoyan,81,,normal,RSSSF
@@ -2115,7 +2115,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0132,Al-Ahed,Ahmad Trad,4,,normal,RSSSF
 200304-0132,Al-Ahed,Mohammad Halawi,20,,contra,RSSSF
 200405-0001,Al-Akha'a Al-Ahli,Newton De Oliveira,19,,normal,RSSSF
-200405-0001,Olympic Beirut,Abbas Atwi,53,,normal,RSSSF
+200405-0001,Tripoli SC,Abbas Atwi,53,,normal,RSSSF
 200405-0002,Al-Tadamon de Tiro,Hussein Hassoun,83,,normal,RSSSF
 200405-0002,Safa,Mustapha Zoayter,30,,normal,RSSSF
 200405-0003,Al-Mabarra,Jerome Randolph,61,,normal,RSSSF
@@ -2125,9 +2125,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0004,Al-Ansar de Beirute,Mahmoud Shahoud,71,,normal,RSSSF
 200405-0004,Al-Ansar de Beirute,Hassan Hassan,56,,normal,RSSSF
 200405-0005,Al-Ahed,Jamal Khalifa,86,,normal,RSSSF
-200405-0006,Olympic Beirut,Wagner Dos Santos,10,,normal,RSSSF
-200405-0006,Olympic Beirut,Abbas Atwi,48,,normal,RSSSF
-200405-0006,Olympic Beirut,Faysal Antar,59,,normal,RSSSF
+200405-0006,Tripoli SC,Wagner Dos Santos,10,,normal,RSSSF
+200405-0006,Tripoli SC,Abbas Atwi,48,,normal,RSSSF
+200405-0006,Tripoli SC,Faysal Antar,59,,normal,RSSSF
 200405-0007,Safa,Walid Al-Miri,41,,normal,RSSSF
 200405-0007,Safa,Ramez Dioub,45,,normal,RSSSF
 200405-0007,Safa,Ghassan Showaikh,78,,normal,RSSSF
@@ -2160,9 +2160,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0013,Al-Ahed,Issam Ayyoub,64,,normal,RSSSF
 200405-0014,Shabab Al-Sahel,Bassem Azar,35,,normal,RSSSF
 200405-0014,Shabab Al-Sahel,Ahmed Al-Safah,70,,normal,RSSSF
-200405-0014,Olympic Beirut,Jose Carlos,65,,normal,RSSSF
-200405-0014,Olympic Beirut,Jose Carlos,73,,normal,RSSSF
-200405-0014,Olympic Beirut,Rabih Othman,63,,normal,RSSSF
+200405-0014,Tripoli SC,Jose Carlos,65,,normal,RSSSF
+200405-0014,Tripoli SC,Jose Carlos,73,,normal,RSSSF
+200405-0014,Tripoli SC,Rabih Othman,63,,normal,RSSSF
 200405-0015,Safa,Salomao Salha,10,,normal,RSSSF
 200405-0016,Al-Ansar de Beirute,Ahmed Al-Shoum,5,,normal,RSSSF
 200405-0017,Nejmeh,Mohamed Qassas,25,,normal,RSSSF
@@ -2191,17 +2191,17 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0027,Al-Akha'a Al-Ahli,Ali Hwila,50,,normal,RSSSF
 200405-0027,Al-Akha'a Al-Ahli,Zein Al-Abedin Saad,64,,normal,RSSSF
 200405-0028,Al-Tadamon de Tiro,Hamid Basma,44,,normal,RSSSF
-200405-0029,Olympic Beirut,Krekor Alozian,26,,normal,RSSSF
-200405-0029,Olympic Beirut,Faysal Antar,58,,normal,RSSSF
-200405-0029,Olympic Beirut,Faysal Antar,59,,normal,RSSSF
+200405-0029,Tripoli SC,Krekor Alozian,26,,normal,RSSSF
+200405-0029,Tripoli SC,Faysal Antar,58,,normal,RSSSF
+200405-0029,Tripoli SC,Faysal Antar,59,,normal,RSSSF
 200405-0029,Al-Rayyan de Sarafand,Ahmed Krayyem,33,,normal,RSSSF
 200405-0030,Nejmeh,Mohamed Qassas,60,,normal,RSSSF
 200405-0030,Nejmeh,Emmanuel Duah,73,,normal,RSSSF
 200405-0031,Al-Ahed,Armen Shahgeldian,13,,normal,RSSSF
 200405-0031,Al-Ahed,Jamal Khalifa,86,,normal,RSSSF
-200405-0032,Olympic Beirut,Jose Carlos,31,,normal,RSSSF
-200405-0032,Olympic Beirut,Faysal Antar,40,,normal,RSSSF
-200405-0032,Safa,wAlid Al-Miri,57,,normal,RSSSF
+200405-0032,Tripoli SC,Jose Carlos,31,,normal,RSSSF
+200405-0032,Tripoli SC,Faysal Antar,40,,normal,RSSSF
+200405-0032,Safa,Walid Al-Miri,57,,normal,RSSSF
 200405-0033,Shabab Al-Sahel,Adnan Mohamed,6,,penalti,RSSSF
 200405-0034,Sagesse,Paul Rustom,90,,normal,RSSSF
 200405-0034,Al-Akha'a Al-Ahli,Ricardo Rocha,23,,normal,RSSSF
@@ -2222,7 +2222,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0038,Nejmeh,Ali Nassereddine,86,,normal,RSSSF
 200405-0040,Al-Ahed,Ali Al-Attar,45,,normal,RSSSF
 200405-0040,Safa,Gassan Showaikh,62,,normal,RSSSF
-200405-0041,Olympic Beirut,Jose Carlos,16,,normal,RSSSF
+200405-0041,Tripoli SC,Jose Carlos,16,,normal,RSSSF
 200405-0041,Al-Ahed,Armen Shahgeldian,78,,normal,RSSSF
 200405-0042,Al-Ansar de Beirute,Mohamed Shahrour,38,,normal,RSSSF
 200405-0042,Al-Ansar de Beirute,Wassim Abdulhadi,67,,normal,RSSSF
@@ -2245,7 +2245,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0049,Nejmeh,Mohamed Qassas,59,,penalti,RSSSF
 200405-0049,Nejmeh,Mohamed Qassas,86,,normal,RSSSF
 200405-0049,Nejmeh,Moussa Hojeij,72,,normal,RSSSF
-200405-0049,Olympic Beirut,Faysal Antar,90,,normal,RSSSF
+200405-0049,Tripoli SC,Faysal Antar,90,,normal,RSSSF
 200405-0050,Safa,Mahmoud Al-Zoghbi,82,,normal,RSSSF
 200405-0050,Safa,Walid Al-Miri,89,,normal,RSSSF
 200405-0050,Al-Mabarra,Youssouf Al-Jawhari,4,,normal,RSSSF
@@ -2266,10 +2266,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0056,Al-Ahed,Youssouf Salman,65,,normal,RSSSF
 200405-0057,Al-Ansar de Beirute,Hussein Amin,62,,normal,RSSSF
 200405-0057,Al-Ansar de Beirute,Fabio Santos Da Silva,76,,normal,RSSSF
-200405-0058,Al-Rayyan de Sarafand,Ali Assaad,12,,normal,RSSSF
+200405-0058,Al-Rayyan de Sarafand,Ali Assa'ad,12,,normal,RSSSF
 200405-0058,Al-Rayyan de Sarafand,Issam Qosaybani,82,,normal,RSSSF
-200405-0058,Olympic Beirut,Faysal Antar,29,,normal,RSSSF
-200405-0058,Olympic Beirut,Jose Carlos,52,,penalti,RSSSF
+200405-0058,Tripoli SC,Faysal Antar,29,,normal,RSSSF
+200405-0058,Tripoli SC,Jose Carlos,52,,penalti,RSSSF
 200405-0060,Al-Akha'a Al-Ahli,Ricardo Rocha,52,,penalti,RSSSF
 200405-0060,Safa,Mustapha Zoayter,17,,normal,RSSSF
 200405-0062,Nejmeh,Bilal Sheikh Al-Najjarine,45,,normal,RSSSF
@@ -2277,8 +2277,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0062,Nejmeh,Mohamed Qassas,89,,normal,RSSSF
 200405-0062,Nejmeh,Ali Nassereddine,85,,normal,RSSSF
 200405-0063,Al-Mabarra,Randolph Jerome,70,,normal,RSSSF
-200405-0063,Olympic Beirut,Abbas Atwi,87,,penalti,RSSSF
-200405-0063,Olympic Beirut,Faysal Antar,89,,normal,RSSSF
+200405-0063,Tripoli SC,Abbas Atwi,87,,penalti,RSSSF
+200405-0063,Tripoli SC,Faysal Antar,89,,normal,RSSSF
 200405-0064,Al-Ansar de Beirute,Claudio Junior,7,,normal,RSSSF
 200405-0064,Al-Ansar de Beirute,Hamza Al-Jamal,64,,normal,RSSSF
 200405-0064,Shabab Al-Sahel,Abdulrahman Bella,37,,normal,RSSSF
@@ -2287,7 +2287,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0067,Nejmeh,Moussa Hojeij,5,,normal,RSSSF
 200405-0067,Shabab Al-Sahel,Abdulrahman Bella,54,,normal,RSSSF
 200405-0069,Al-Ahed,Ahmed Trad,38,,normal,RSSSF
-200405-0069,Al-Ahed,Hassan Ma'atouq,75,,normal,RSSSF
+200405-0069,Al-Ahed,Hassan Maatouq,75,,normal,RSSSF
 200405-0069,Al-Rayyan de Sarafand,Mohamed Qabbout,66,,normal,RSSSF
 200405-0071,Al-Mabarra,Hassan Baydoun,41,,normal,RSSSF
 200405-0071,Al-Mabarra,Jerome Randolph,90,,normal,RSSSF
@@ -2309,7 +2309,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0075,Al-Ahed,Silva Rocha,28,,contra,RSSSF
 200405-0075,Al-Ahed,Boubacar Bah,34,,normal,RSSSF
 200405-0077,Al-Tadamon de Tiro,Bassem Daher,82,,normal,RSSSF
-200405-0078,Olympic Beirut,Faysal Antar,72,,normal,RSSSF
+200405-0078,Tripoli SC,Faysal Antar,72,,normal,RSSSF
 200405-0078,Shabab Al-Sahel,Hassan Daher,90,,normal,RSSSF
 200405-0079,Al-Ansar de Beirute,Claudio Junior,59,,penalti,RSSSF
 200405-0079,Al-Mabarra,Ali Ahmed,15,,normal,RSSSF
@@ -2318,9 +2318,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0081,Nejmeh,Moussa Hojeij,36,,normal,RSSSF
 200405-0081,Al-Mabarra,Youssouf Al-Jawhari,9,,normal,RSSSF
 200405-0081,Al-Mabarra,Nabih Al-Jurdi,60,,normal,RSSSF
-200405-0082,Olympic Beirut,Jose Carlos,6,,normal,RSSSF
-200405-0082,Olympic Beirut,Jose Carlos,16,,normal,RSSSF
-200405-0082,Olympic Beirut,Hussein Ollaiq,73,,normal,RSSSF
+200405-0082,Tripoli SC,Jose Carlos,6,,normal,RSSSF
+200405-0082,Tripoli SC,Jose Carlos,16,,normal,RSSSF
+200405-0082,Tripoli SC,Hussein Ollaiq,73,,normal,RSSSF
 200405-0082,Al-Akha'a Al-Ahli,Peter Prospar,25,,normal,RSSSF
 200405-0083,Safa,Ghassan Showaikh,32,,normal,RSSSF
 200405-0084,Al-Ahed,Abbas Kana'ane,26,,normal,RSSSF
@@ -2329,9 +2329,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0085,Al-Rayyan de Sarafand,Mohamed Qabbout,49,,normal,RSSSF
 200405-0085,Al-Tadamon de Tiro,Ibrahim Manasri,2,,normal,RSSSF
 200405-0085,Al-Tadamon de Tiro,Qassem Daher,37,,penalti,RSSSF
-200405-0086,Olympic Beirut,Jose Carlos,15,,normal,RSSSF
-200405-0086,Olympic Beirut,Abbas Atwi,45,,normal,RSSSF
-200405-0086,Olympic Beirut,Hussein Ollaiq,80,,normal,RSSSF
+200405-0086,Tripoli SC,Jose Carlos,15,,normal,RSSSF
+200405-0086,Tripoli SC,Abbas Atwi,45,,normal,RSSSF
+200405-0086,Tripoli SC,Hussein Ollaiq,80,,normal,RSSSF
 200405-0087,Sagesse,Paul Rustom,5,,normal,RSSSF
 200405-0088,Al-Tadamon de Tiro,Hamid Basma,21,,normal,RSSSF
 200405-0088,Al-Tadamon de Tiro,Qassem Daher,85,,penalti,RSSSF
@@ -2355,7 +2355,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0093,Al-Mabarra,Ali Ahmed,52,,normal,RSSSF
 200405-0093,Sagesse,Artur Kotcherian,12,,normal,RSSSF
 200405-0093,Sagesse,Paul Rustom,56,,normal,RSSSF
-200405-0094,Olympic Beirut,Mohamed Atwi,77,,normal,RSSSF
+200405-0094,Tripoli SC,Mohamed Atwi,77,,normal,RSSSF
 200405-0095,Al-Ahed,Hassan Maatouq,72,,normal,RSSSF
 200405-0095,Al-Ahed,Hassan Maatouq,79,,normal,RSSSF
 200405-0096,Nejmeh,Ali Wassef Mohamed,76,,normal,RSSSF
@@ -2368,11 +2368,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0098,Sagesse,Paul Rustom,41,,normal,RSSSF
 200405-0098,Sagesse,Artur Kotcherian,89,,normal,RSSSF
 200405-0099,Al-Tadamon de Tiro,Haytham Zein,53,,normal,RSSSF
-200405-0099,Olympic Beirut,Faysal Antar,64,,normal,RSSSF
+200405-0099,Tripoli SC,Faysal Antar,64,,normal,RSSSF
 200405-0100,Al-Rayyan de Sarafand,Samer Hawi,60,,normal,RSSSF
 200405-0101,Safa,Zaher Al-Indari,6,,normal,RSSSF
 200405-0101,Safa,Zaher Al-Indari,35,,normal,RSSSF
-200405-0101,Olympic Beirut,Ali Mtayrek,59,,normal,RSSSF
+200405-0101,Tripoli SC,Ali Mtayrek,59,,normal,RSSSF
 200405-0103,Al-Rayyan de Sarafand,Ali Al-Zahri,90,,normal,RSSSF
 200405-0103,Al-Mabarra,Bilal Hajo,73,,normal,RSSSF
 200405-0104,Al-Ahed,Issam Ayyoub,7,,normal,RSSSF
@@ -2388,13 +2388,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0105,Al-Tadamon de Tiro,Haytham Zein,35,,normal,RSSSF
 200405-0105,Al-Tadamon de Tiro,Hamid Basma,87,,normal,RSSSF
 200405-0107,Al-Ahed,Ahmed Itani,30,,normal,RSSSF
-200405-0107,Olympic Beirut,Abbas Atwi,47,,normal,RSSSF
-200405-0107,Olympic Beirut,Samer Yahya,72,,normal,RSSSF
-200405-0107,Olympic Beirut,Ali Safwan,75,,normal,RSSSF
-200405-0107,Olympic Beirut,Ali Safwan,81,,normal,RSSSF
-200405-0107,Olympic Beirut,Mustapha Al-Touski,83,,normal,RSSSF
+200405-0107,Tripoli SC,Abbas Atwi,47,,normal,RSSSF
+200405-0107,Tripoli SC,Samer Yahya,72,,normal,RSSSF
+200405-0107,Tripoli SC,Ali Safwan,75,,normal,RSSSF
+200405-0107,Tripoli SC,Ali Safwan,81,,normal,RSSSF
+200405-0107,Tripoli SC,Mustapha Al-Touski,83,,normal,RSSSF
 200405-0108,Safa,Mustapha Zoayter,28,,normal,RSSSF
-200405-0108,Safa,Ahmed Al-Naamani,85,,penalti,RSSSF
+200405-0108,Safa,Ahmed Al-Na'amani,85,,penalti,RSSSF
 200405-0109,Al-Mabarra,Bilal Hajo,30,,penalti,RSSSF
 200405-0109,Al-Mabarra,Ali Ahmed,72,,normal,RSSSF
 200405-0110,Al-Ansar de Beirute,Felix Kennedy,80,,normal,RSSSF
@@ -2874,7 +2874,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200708-0019,Al-Ansar de Beirute,Fadi Ghossen,76,,normal,RSSSF
 200708-0020,Al-Mabarra,Peter Prospar,13,,normal,RSSSF
 200708-0020,Al-Mabarra,Errol McFarlane,29,,normal,RSSSF
-200708-0021,Al-Ahed,Mohammad kassas,23,,normal,RSSSF
+200708-0021,Al-Ahed,Mohammad Kassas,23,,normal,RSSSF
 200708-0021,Al-Ahed,Carnero Sandro,37,,normal,RSSSF
 200708-0021,Al-Ahed,"Abbas Atwi ""Unica""",40,,normal,RSSSF
 200708-0021,Al-Ahed,Hassan Serhal,75,,contra,RSSSF

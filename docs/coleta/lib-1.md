@@ -5,7 +5,7 @@ Gerado por `python coleta/lib-1/relatorio.py` depois do `importar.py`. Pacote em
 **Edições:** 66. Escopo aprovado pelo Guilherme em 23/12/2026 (opção A: de 1933/34 a 2025/26, as 64 edições com
 campeão da lista da RSSSF, "Number of Wins (64)", a mesma contagem da Wikipédia, e 2000/01 e 2019/20 sem campeão). A
 temporada é a da Wikipédia e do ogol, com dois anos (a RSSSF usa o ano final: 1934 é a 1933/34). Campeão: a lista da
-RSSSF (`lebchamp.html`). Títulos: Al-Ansar de Beirute 16, Nejmeh 9, Al-Ahed 9, Homenetmen de Beirute 7, Al-Nahda de Beirute 5, Homenmen de Beirute 4, AUB 3, DPHB 3, Racing Beirut 3, Safa 3, Shabiba Mazraa 1, Olympic Beirut 1. Os 3 títulos da AUB (1934/35, 1936/37, 1937/38) e 2 do Nejmeh (1972/73,
+RSSSF (`lebchamp.html`). Títulos: Al-Ansar de Beirute 16, Nejmeh 9, Al-Ahed 9, Homenetmen de Beirute 7, Al-Nahda de Beirute 5, Homenmen de Beirute 4, AUB 3, DPHB 3, Racing Beirut 3, Safa 3, Shabiba Mazraa 1, Tripoli SC 1. Os 3 títulos da AUB (1934/35, 1936/37, 1937/38) e 2 do Nejmeh (1972/73,
 1974/75) que a RSSSF marca como "apparently unofficial" ficam oficiais (decisão do Guilherme), com a observação.
 
 O que há em cada período:
@@ -31,14 +31,15 @@ e `data/cache/ogol-lib-1/`); Wikipédia em inglês (o artigo da liga, com a list
 de 1974/75 e de 1987/88 em diante, com a tabela e, em 2009/10, 2010/11, 2011/12 e 2020/21, a matriz de resultados; os
 artigos dos clubes, em `data/coleta/lib-1/wikipedia/clubes/`).
 
-**Clubes:** 43, todos do Líbano. Nome na grafia da Wikipédia em inglês, sem "SC"/"FC"/"Club", com a cidade quando o
+**Clubes:** 42, todos do Líbano. Nome na grafia da Wikipédia em inglês, sem "SC"/"FC"/"Club", com a cidade quando o
 nome já é de um clube de outro país ou é um nome árabe comum (Al-Ansar de Beirute, Al-Nahda de Beirute, Al-Tadamon de
 Tiro, de Beirute e de Trípoli (Líbano), Al-Ahli de Saida, de Sarba e de Nabatieh, Al-Rayyan de Sarafand, Al-Salam de
 Tiro, Al-Shaala de Tiro, Al-Shabab Al-Arabi de Beirute, Homenetmen de Beirute, Homenmen de Beirute). Identidade pela
-regra D-29 a (motivos no `coleta/lib-1/clubes_lib.py`): Olympic Beirut = Al-Majd (troca de nome em 2001); Sagesse =
+regra D-29 a (motivos no `coleta/lib-1/clubes_lib.py`): Tripoli SC = Olympic Beirut = Al-Majd (troca de nome em 2001;
+levado de Beirute para Trípoli em 2005, um clube só com o nome e a cidade de época na observação, D-318); Sagesse =
 Al-Hikma = Cercle de la Sagesse; Shabab Al-Bourj = Al-Irshad (troca de nome em 2017; a confirmar); Shabab Baalbek =
 Al-Nabi Sheet = Bekaa SC; Jwaya = Bint Jbeil; Shabiba Mazraa = a "Jeunesse sportive" de 1962/63 (a confirmar);
-separados: Tripoli SC ≠ Olympic Beirut (a vaga vendida e levada para Trípoli em 2005), Salam Zgharta ≠ Salam Achrafieh
+separados: Salam Zgharta ≠ Salam Achrafieh
 (a vaga comprada em 1971), Homenetmen ≠ Homenmen, os três Al-Tadamon, os quatro Al-Ahli, Al-Bourj ≠ Shabab Al-Bourj.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogo abandonado sem o resultado mantido fica de fora;
@@ -50,8 +51,10 @@ põe o mesmo clube na frente nos dois jogos do par; onde a matriz da Wikipédia 
 Correções com prova em `coleta/lib-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas
 temporadas em fases, o grupo do título, os do meio e o grupo do rebaixamento. Pontos por vitória tirados da tabela (2
 até 1993/94, 3 de 1994/95 em diante). Rebaixado: o marcado na tabela (e o perdedor da repescagem em 1991/92 e
-1992/93). Artilheiro: o que a página da RSSSF publica (15 temporadas, `explicacoes.ARTILHEIRO_RSSSF`); sem ele, a soma
-dos gols com autor quando ao menos 95% dos gols têm autor (2004/05).
+1992/93), conferido contra a temporada seguinte (quem caiu e voltou depois fica com a marca e a nota, D-319). Artilheiro
+só com duas fontes (D-75): o que a página da RSSSF publica (15 temporadas, `explicacoes.ARTILHEIRO_RSSSF`); sem ele, a
+soma dos gols com autor quando ao menos 95% dos gols têm autor (2004/05); as duas conferidas com a Wikipédia en. Grafias
+do mesmo autor no mesmo clube e temporada juntas (acento, caixa, apóstrofo, hífen; "Eerol" = Erol McPharlane).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol e contra a matriz da Wikipédia.
@@ -104,7 +107,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 | 1999/00 | 12 | 132 | 331 | 326 | RSSSF | Nejmeh | Al-Ansar de Beirute |
 | 2000/01 | 12 | 132 | 405 | 392 | RSSSF | — | — |
 | 2001/02 | 14 | 182 | 525 | 525 | RSSSF | Nejmeh | Sagesse |
-| 2002/03 | 12 | 144 | 400 | 140 | RSSSF | Olympic Beirut | Nejmeh |
+| 2002/03 | 12 | 144 | 400 | 140 | RSSSF | Tripoli SC | Nejmeh |
 | 2003/04 | 12 | 132 | 379 | 379 | RSSSF | Nejmeh | Al-Ahed |
 | 2004/05 | 11 | 110 | 292 | 287 | RSSSF | Nejmeh | Al-Ansar de Beirute |
 | 2005/06 | 10 | 90 | 249 | 240 | RSSSF | Al-Ansar de Beirute | Nejmeh |
@@ -358,6 +361,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Jogos: RSSSF.
 - Al-Bourj: -6 ponto(s) na tabela (RSSSF; punição ou bônus).
 - correção na página da RSSSF: a tabela final da RSSSF dá ao Al-Ahli de Saida 5 vitórias, 6 empates e 10 derrotas (21, para 22 jogos); os 22 jogos da página dão 5-7-10, que fecham os 22 pontos (5x3+7), e a tabela da Wikipédia também dá 5-7-10.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 4 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada).
 - Artilheiro: Haytham Zein (Al-Tadamon de Tiro), 15.
 
 ### 1999/00
@@ -367,6 +371,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - correção na página da RSSSF: autores com aspas duplas no lugar do apóstrofo do minuto ("(47\")"): o 47º minuto.
 - correção na página da RSSSF: autores com o parêntese dos minutos sem fechar ("(56'; 68' -"): os dois gols do Didier Tanboura.
 - correção na página da RSSSF: 5ª rodada: a linha dos autores de Salam 1-2 Ansar não fecha o colchete, e a leitura engolia o jogo seguinte (Akha'a Al-Ahli 0-1 Tadamon); com o colchete a temporada tem os 132 jogos e a tabela fecha.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada).
 - Artilheiro: Saheb Abbas (Salam Zgharta), 14; Toninho Santos (Al-Ansar de Beirute), 14.
 
 ### 2000/01
@@ -381,6 +386,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 
 - Formato: pontos corridos, 14 clubes.
 - Jogos: RSSSF.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada).
 - Artilheiro: Mahmoud Majid (Shabab Al-Sahel), 24.
 
 ### 2002/03
@@ -397,6 +403,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
 - correção na página da RSSSF: 1ª rodada: a linha dos autores de Homenetmen 1-1 Safa não fecha o colchete, e a leitura engolia a data seguinte ([Oct 26]): os jogos de 26/10 ficavam com a data de 25/10.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada).
 - Diferenças: tabela RSSSF x Wikipédia, Homenmen de Beirute: 22 6-3-13 16-37 x 22 4-4-14 31-54; tabela RSSSF x Wikipédia, Homenetmen de Beirute: 22 4-4-14 31-54 x 22 6-3-13 16-37.
 - Artilheiro: Mohamed Qassas (Nejmeh), 21.
 
@@ -405,6 +412,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Formato: pontos corridos, 11 clubes.
 - Jogos: RSSSF.
 - Al-Akha'a Al-Ahli: -6 ponto(s) na tabela (RSSSF; punição ou bônus).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 4 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada).
 - Artilheiro: Mohamed Qassas (Nejmeh), 19.
 
 ### 2005/06
@@ -426,6 +434,7 @@ da RSSSF contra os do ogol e contra a matriz da Wikipédia.
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
 - correção na página da RSSSF: 1ª rodada: a linha dos autores de Sahel 0-5 Nijmeh fecha com parêntese no lugar do colchete, e a leitura engolia a data seguinte ([Oct 21]): os jogos de 21/10 ficavam com a data de 20/10.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen, ou com prova (fica a mais usada).
 - Diferenças: tabela RSSSF x Wikipédia, Safa: 22 10-5-7 31-30 x 22 10-5-7 31-29; tabela RSSSF x Wikipédia, Shabab Al-Bourj: 22 4-4-14 25-36 x 22 4-4-14 24-36.
 - Artilheiro: Mohammad Ghaddar (Nejmeh), 22.
 

@@ -162,10 +162,9 @@ TABELA_RSSSF: dict = {
 # Revisão do rebaixamento (30/12/2026): o importar.py só marcava quem tinha "Relegated" na linha da tabela (e não
 # quando a nota fala de "playoff"); ficavam de fora o "Relegated: X, Y" depois da tabela e quem caiu na repescagem.
 # Fica rebaixado só quem a página prova, conferido contra a 1ª divisão do ano seguinte (nenhum destes está nela).
-# Ficam como estão: 1974/75 (Riyada Wal Adab e Salam Zgharta, "Relegated" na RSSSF; a liga seguinte, a de 1987/88, veio
-# 13 anos depois, pela guerra: "first league season after 13 years of war"), 2000/01 (temporada anulada, "no
-# relegation"), o Tripoli SC de 2008/09 (desistiu antes da temporada) e o Olympic Beirut de 2004/05 (mudou para Trípoli
-# e passou a Tripoli SC).
+# Ficam como estão: 2000/01 (temporada anulada, "no relegation"), o Tripoli SC de 2008/09 (desistiu antes da temporada)
+# e o de 2004/05 (o Olympic Beirut, que mudou para Trípoli e passou a Tripoli SC, D-318). 1974/75: os dois rebaixados
+# ficam com a marca, com a nota da volta (LIB1-002, recado da revisão de 02/01/2027).
 REBAIXADO: dict = {
     "1990/91": {"Fityan Saida": "rebaixado pela repescagem do rebaixamento (RSSSF leb91: \"NB: Fityan Saida relegated "
                                 "after playoff\"; não está na 1ª divisão de 1991/92)"},
@@ -173,7 +172,42 @@ REBAIXADO: dict = {
                              "rebaixado (RSSSF leb98: \"Relegated: Al Hikma, Racing and Al Reyada wa Al Adab.\", depois "
                              "da tabela; não está na 1ª divisão de 1998/99)"),
 }
+REBAIXADO["1974/75"] = dict.fromkeys(
+    ["Riyada Wal Adab", "Salam Zgharta"],
+    "rebaixado (RSSSF leb75: \"Relegated\"); a liga parou pela guerra civil e o clube jogou a 1ª divisão na volta, em "
+    "1987/88 (RSSSF leb88: \"NB: first league season after 13 years of war\")")
 NAO_REBAIXADO: dict = {}
+# D-318 (recado da revisão de 02/01/2027, LIB1-001): o nome e a cidade de época do clube (D-29 a, item 1), na observação
+# das linhas da classificação: clube -> [(primeira temporada, última, texto)]
+NOME_EPOCA: dict = {
+    "Tripoli SC": [("1992/93", "1999/00", "nesta temporada: Al-Majd, de Beirute (o Tripoli SC de hoje: renomeado Olympic "
+                                          "Beirut em 2001 e levado para Trípoli em 2005; D-318)"),
+                   ("2002/03", "2004/05", "nesta temporada: Olympic Beirut, de Beirute (o Tripoli SC de hoje: a vaga "
+                                          "vendida a Walid Kamareddine e o clube levado para Trípoli antes de 2005/06; "
+                                          "D-318)")],
+}
+# a data do jogo trocada por outras fontes (LIB1-003, recado da revisão de 02/01/2027): (temporada, data na RSSSF,
+# mandante, visitante) -> (data nova, nota); a ordem dos jogos e os ids não mudam (a data de antes fica em "data_ordem").
+# A RSSSF dá a data da linha da rodada ("Round 22 [Jun 16]"); o transfermarkt e o Soccerway (int.soccerway.com,
+# premier-league-2012-2013/results) dão 02/06/2013 nos três jogos de baixo (os outros três da rodada, em 16/06, como a
+# RSSSF). No 0045 e no 0046 o Soccerway dá a data da RSSSF e só o transfermarkt discorda: ficam, com a nota.
+_R22 = ("data do transfermarkt e do Soccerway (02/06/2013); a RSSSF põe os seis jogos da 22ª rodada sob \"Round 22 [Jun "
+        "16]\", e os outros três foram mesmo em 16/06")
+DATA_JOGO: dict = {
+    ("2012/13", "2013-06-16", "Racing Beirut", "Al-Tadamon de Tiro"): ("2013-06-02", _R22),
+    ("2012/13", "2013-06-16", "Shabab Al-Ghazieh", "Al-Salam de Tiro"): ("2013-06-02", _R22),
+    ("2012/13", "2013-06-16", "Tripoli SC", "Al-Ijtimai"): ("2013-06-02", _R22),
+    ("2012/13", "2012-12-16", "Tripoli SC", "Al-Akha'a Al-Ahli"): (
+        "2012-12-16", "data da RSSSF e do Soccerway; o transfermarkt dá 06/12/2012"),
+    ("2012/13", "2012-12-05", "Al-Ansar de Beirute", "Al-Ijtimai"): (
+        "2012-12-05", "data da RSSSF e do Soccerway; o transfermarkt dá 07/12/2012"),
+}
+# grafias do mesmo jogador com prova (LIB1-004; a junção automática, acento, caixa, apóstrofo e hífen, está no
+# importar.grafias): (temporada, clube, grafia) -> a grafia que fica
+MESMO_JOGADOR: dict = {
+    ("2001/02", "Nejmeh", "Eerol McPharlane"): "Erol McPharlane",   # "Eerol": erro de digitação da página (leb02); a
+    # lista de artilheiros da RSSSF de 2000/01 e a da Wikipédia en ("Errol McFarlane") dão um Erol, do Nejmeh
+}
 
 # Pendências de fonte (30/12/2026): os jogos da fase regular de 2025/26 que o ogol não tem (adiados das rodadas 5 e 6),
 # de outras fontes; cada um fecha a linha da tabela da RSSSF (leb2026) dos dois clubes. Entram no fim da temporada (os

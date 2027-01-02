@@ -9,7 +9,8 @@ de Trípoli (Líbano) (Al-Tadamon de Farwaniya; "(Líbano)" porque os clubes de 
 Al-Ahli de Saida, de Sarba e de Nabatieh (os Al-Ahli de Amman, Manama, Trípoli...), Al-Rayyan de Sarafand (o Al-Rayyan
 do Catar), Al-Salam de Tiro, Al-Shaala de Tiro, Al-Shabab Al-Arabi de Beirute; Homenetmen de Beirute e Homenmen de
 Beirute (o Homenetmen de Amman e o Erebuni-Homenmen da Armênia). Racing Beirut (os Racing da Argentina, da Bélgica...),
-Olympic Beirut, Tripoli SC e Sporting Club Beirut já têm a cidade no nome. AUB é o time da American University of
+Tripoli SC e Sporting Club Beirut já têm a cidade no nome (o Tripoli SC, de Beirute até 2004/05, com o nome de época
+na observação). AUB é o time da American University of
 Beirut; DPHB, o da ferrovia Damas-Hama et Prolongements ("Sika (Railways)" na lista da RSSSF). A chave tira o "Al-",
 os apóstrofos, os hífens e o "SC"/"FC"/"Club": "Al-Akha'a Ahli", "Akha-Ahly", "Al Akha Ahli" e "Akhaa Ahli Aley" são
 o mesmo clube.
@@ -19,9 +20,13 @@ refundação geram outro clube; a fusão só continua um clube quando o novo fic
 artigos dos clubes na Wikipédia em inglês (data/coleta/lib-1/wikipedia/clubes/, consulta de 23/12/2026), pelas notas da
 RSSSF e pelas tabelas dos artigos das temporadas:
 - troca de nome, o mesmo clube:
-  - Olympic Beirut = Al-Majd (1992/93, 1999/2000): "Founded as Al Majd Sports Association, the club was renamed Olympic
-    Beirut Sporting Club on 4 April 2001" (a RSSSF de 2002/03: "promoted club Al-Majd were renamed Olympic Beirut on
-    Jun 15, 2002");
+  - Tripoli SC = Olympic Beirut (2002/03 a 2004/05) = Al-Majd (1992/93, 1999/2000): "Founded as Al Majd Sports
+    Association, the club was renamed Olympic Beirut Sporting Club on 4 April 2001" (a RSSSF de 2002/03: "promoted club
+    Al-Majd were renamed Olympic Beirut on Jun 15, 2002"); "Prior to the 2005–06 season, Koleilat sold the club's
+    license to former national team player Walid Kamareddine for $400,000, with the club being relocated to Tripoli" (a
+    Wikipédia en tem um artigo só, e a ar dá o título de 2002/03 ao نادي طرابلس): a mudança de cidade do mesmo clube,
+    um clube só, com o nome e a cidade de cada época na observação (D-29 a, item 1; D-318, decisão do Guilherme de
+    02/01/2027; antes eram dois cadastros);
   - Sagesse = Al-Hikma = La Sagesse = Cercle de la Sagesse (1962/63): "Sagesse Sports Club, known as Hekmeh in Arabic
     ... founded in 1943 as Cercle de la Sagesse";
   - Shabab Al-Bourj = Al-Irshad (2007/08): "founded in 1967 as Al Irshad SC, and changed their name to Shabab El Bourj
@@ -41,9 +46,6 @@ RSSSF e pelas tabelas dos artigos das temporadas:
     24/12/2026: o mesmo artigo dá o nome francês do clube, "Jeunesse Sportive de Mazraa";
   - Racing Beirut = Racing Club.
 - vaga comprada ou transferida, clubes diferentes:
-  - Tripoli SC ≠ Olympic Beirut: "Prior to the 2005–06 season, Koleilat sold the club's license to former national team
-    player Walid Kamareddine for $400,000, with the club being relocated to Tripoli" (a Wikipédia tem um artigo só; pela
-    D-29 a, a venda da vaga e a mudança de cidade fazem outro clube: o Olympic Beirut fica com o título de 2002/03);
   - Salam Zgharta ≠ Salam Achrafieh (o "Salam" da tabela de 1962/63): "Salam Zgharta was founded in 1971, after a group
     of football enthusiasts bought the licence of former club Salam Achrafieh, based in the Achrafieh district of
     Beirut";
@@ -56,8 +58,7 @@ RSSSF e pelas tabelas dos artigos das temporadas:
   2008/09, 2009/10 e 2017/18, "Al Islah Bourg Shamaly" nos artigos das temporadas) e o Al-Irshad.
 - nomes sem cidade na RSSSF, pela temporada (`_pela_temporada`): "Tadamon" de 1997/98 em diante é o de Tiro; "Shabab"
   (1998/99 a 2003/04) e "Sahel" são o Shabab Al-Sahel; "Salam" é o Salam Zgharta, menos em 1962/63 (Salam Achrafieh);
-  "Al Ahli" de 1997/98 é o de Saida ("[Sidon]" na tabela); o "Tripoli SC" do artigo da Wikipédia de 2002/03 é o
-  Olympic Beirut (o artigo do clube é um só).
+  "Al Ahli" de 1997/98 é o de Saida ("[Sidon]" na tabela).
 - erro da Wikipédia: a tabela de 1990/91 tem o "Akhaa Ahli Aley" no lugar do Al-Ahli de Saida (com os mesmos números
   do Al-Ahli de Saida da RSSSF; o Akhaa Ahli Aley só subiu em 1993: "Promoted: Akhaa Ahli Aley, Al-Hikma", RSSSF
   1992/93).
@@ -97,7 +98,6 @@ CLUBES: dict[str, tuple[str, str, str]] = {
     "Islah Burj Al-Shamali": ("Tiro", "Sul", "LBN"),
     "Jwaya": ("Jwaya", "Sul", "LBN"),
     "Nejmeh": ("Beirute", "Beirute", "LBN"),
-    "Olympic Beirut": ("Beirute", "Beirute", "LBN"),
     "Racing Beirut": ("Beirute", "Beirute", "LBN"),
     "Riyada Wal Adab": ("Trípoli", "Norte", "LBN"),
     "Riyadi Al-Abbassieh": ("Abbassieh", "Sul", "LBN"),
@@ -127,7 +127,7 @@ REGRAS: list[tuple[str, str]] = [
     (r"^(dphb|sika( railways)?)$", "DPHB"),
     (r"^racing( beirut)?$", "Racing Beirut"),
     (r"^(shabib(a|et|eh)?|jeunesse sportive) ?(mazraa)?$", "Shabiba Mazraa"),
-    (r"^(olympic|olympic beirut|majd)$", "Olympic Beirut"),
+    (r"^(olympic|olympic beirut|majd)$", "Tripoli SC"),   # D-318: o mesmo clube, de Beirute até 2004/05
     (r"^(la sagesse|sagesse|cercle de la sagesse|hikma|hikmeh|hekmeh)$", "Sagesse"),
     (r"^tadamon (beirut)$", "Al-Tadamon de Beirute"),
     (r"^tadamon tripoli$", "Al-Tadamon de Trípoli (Líbano)"),
@@ -178,8 +178,6 @@ def _pela_temporada(k: str, tp: str | None) -> str | None:
         return "Salam Achrafieh"
     if tp == "1997/98" and k == "ahli":
         return "Al-Ahli de Saida"
-    if tp and tp < "2005/06" and k == "tripoli":   # a Wikipédia liga o Olympic Beirut ao artigo do Tripoli SC (2002/03)
-        return "Olympic Beirut"
     return None
 
 
