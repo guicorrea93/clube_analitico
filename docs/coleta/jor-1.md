@@ -411,6 +411,7 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF.
 - 28 jogos sem data: a rodada da RSSSF dá só o intervalo de dias ("Round 1 [Apr 20-22]"; regra D-228, 25/12/2026: "data entre ..." na observação do jogo).
+- 3 gol(s) com a grafia do jogador unificada no clube (D-313: Ayman Abou Habla -> Ayman Abou-Habla; Jamal Abou Abed -> Jamal Abou-Abed; Jamal Al-wahidi -> Jamal Al-Wahidi).
 - Diferenças: tabela RSSSF x Wikipédia, Al-Ahli de Amman: 22 11-4-7 54-48 x 22 11-4-7 47-29.
 - Artilheiro: Bassam Al-Khatib (Al-Ahli de Amman), 22 (lista de artilheiros da RSSSF e Wikipédia en (top_goalscorer) (D-75)).
 
@@ -425,6 +426,7 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - a página da RSSSF começa pelo "League Shield" de pré-temporada (fica fora); a liga é a "League Championship 2001".
+- 1 gol(s) com a grafia do jogador unificada no clube (D-313: Abdullah Abou Zama'a -> Abdullah Abou-Zama'a).
 - Artilheiro: Fadi Lafi (Al-Wehdat), 16 (soma dos gols com autor (261 de 263) e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 2002/03
@@ -432,24 +434,28 @@ matriz da Wikipédia (2011/12), no placar e na data.
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - rodadas 1 a 4 (20 jogos) em julho de 2002: a página abre com a "Round 1 [Jul 12]", antes das rodadas de agosto de 2002 (antes, julho de 2003).
+- 8 gol(s) com a grafia do jogador unificada no clube (D-313: Muayad Abu Koshk -> Muayad Abu-Koshk; Raafat Ali -> Ra'afat Ali; Raafat Hammad -> Ra'afat Hammad).
 
 ### 2003/04
 
 - Formato: primeira fase, grupo do título.
 - Jogos: RSSSF.
 - fase preliminar em turno único (10 clubes), depois o grupo do título (os 4 primeiros) e o do rebaixamento (os 4 últimos; a RSSSF não tem os resultados: "relegated: Al-Jazeera and Al-Yarmouk").
-- classificação: cada fase, da última para a primeira, entre os eliminados na mesma fase, pelos pontos dela (por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (no mesmo grupo, a ordem da tabela; quem saiu no meio da fase fica abaixo dos que a jogaram toda); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- classificação: cada fase, da última para a primeira, entre os eliminados na mesma fase, pela campanha toda (as fases de grupos e os mata-matas que todos jogaram; por jogo quando vêm de grupos de tamanhos diferentes), o saldo e os gols pró (a posição no grupo só desempata; quem saiu no meio da fase fica abaixo dos que a jogaram toda; a tabela da última fase, num grupo só, vale como está); os números somam as tabelas das fases de grupos (sem o mata-mata).
+- 1 gol(s) com a grafia do jogador unificada no clube (D-313: Bashar Bani-Yassine -> Bashar Bani Yassine).
 
 ### 2004/05
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
+- 6 gol(s) com a grafia do jogador unificada no clube (D-313: Alaa Al-Moumny -> Ala'a Al-Moumny; Alaa Ibrahim -> Ala'a Ibrahim; Raafat Ali -> Ra'afat Ali).
 - Artilheiro: Ala'a Ibrahim (Al-Wehdat), 14 (soma dos gols com autor (281 de 288) e Wikipédia en (top_goalscorer) (D-75)).
 
 ### 2005/06
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
+- 1 gol(s) com a grafia do jogador unificada no clube (D-313: Basam al Khateeb -> Basam Al Khateeb).
 
 ### 2006/07
 

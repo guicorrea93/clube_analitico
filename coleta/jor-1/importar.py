@@ -27,6 +27,9 @@
   não mudam).
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
+- Grafias (D-313, RC5-593; reconferência de 02/01/2027): o mesmo jogador escrito com outro apóstrofo, hífen, espaço, ponto,
+  acento ou maiúscula no mesmo clube fica com uma grafia só no gols.csv (juntar_grafias), na mesma temporada e nas
+  temporadas seguidas do clube; na dúvida (temporadas não seguidas, outra transliteração), ficam separados.
 
 Uso: python coleta/jor-1/importar.py [temporada ...]   (ex.: 1980 2011/12)
 """
@@ -36,6 +39,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -797,6 +801,59 @@ def nome_oficial(tp: str, titulos: dict[str, str]) -> str:
     return f"{nome} {tp}"
 
 
+def _chave_grafia(nome: str) -> str:
+    """A chave da grafia: sem acento, apóstrofo, hífen, espaço e ponto, em minúsculas ("Ala'a Ibrahim" = "Alaa Ibrahim")."""
+    s = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[\s'`´\-.]", "", s)
+
+
+def juntar_grafias(res: list[dict]) -> None:
+    """D-313 (02/01/2027; RC5-593): as grafias do mesmo jogador (a mesma _chave_grafia) no mesmo clube viram uma só no
+    gols.csv, na mesma temporada e nas temporadas seguidas da lista em que ele marcou pelo clube (uma cadeia); a que fica
+    é a mais usada no clube (no empate, a mais usada na cadeia, depois a ordem alfabética). Temporadas não seguidas ficam
+    separadas (na dúvida, D-313). A soma do artilheiro já juntava essas grafias por dentro; agora o gols.csv bate com ela
+    (2004/05: "Ala'a Ibrahim" 10 e "Alaa Ibrahim" 4 = 14)."""
+    pos = {r["tp"]: i for i, r in enumerate(res)}
+    uso = defaultdict(lambda: defaultdict(Counter))   # (clube, chave) -> temporada -> grafia -> gols
+    for r in res:
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                if g["jogador"]:
+                    uso[(g["clube"], _chave_grafia(g["jogador"]))][r["tp"]][g["jogador"]] += 1
+    troca_: dict[tuple, str] = {}   # (temporada, clube, grafia) -> a grafia que fica
+    for (cl, _), por in uso.items():
+        if len({n for c in por.values() for n in c}) < 2:
+            continue
+        no_clube = sum(por.values(), Counter())
+        tps = sorted(por, key=pos.get)
+        cadeias = [[tps[0]]]
+        for t in tps[1:]:
+            if pos[t] == pos[cadeias[-1][-1]] + 1:
+                cadeias[-1].append(t)
+            else:
+                cadeias.append([t])
+        for cad in cadeias:
+            cnt = sum((por[t] for t in cad), Counter())
+            if len(cnt) < 2:
+                continue
+            fica = min(cnt, key=lambda n: (-no_clube[n], -cnt[n], n))
+            for t in cad:
+                for n in por[t]:
+                    if n != fica:
+                        troca_[(t, cl, n)] = fica
+    for r in res:
+        n = 0
+        for j in r["jogos"]:
+            for g in j["gols"]:
+                novo = troca_.get((r["tp"], g["clube"], g["jogador"]))
+                if novo:
+                    g["jogador"] = novo
+                    n += 1
+        if n:
+            ex = sorted({f"{a} -> {b}" for (t, _, a), b in troca_.items() if t == r["tp"]})
+            r["obs"].append(f"{n} gol(s) com a grafia do jogador unificada no clube (D-313: {'; '.join(ex)})")
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     PACOTE.mkdir(parents=True, exist_ok=True)
@@ -804,6 +861,7 @@ def main() -> None:
     titulos: dict[str, str] = {}
     res = [edicao(o) if o["temporada"] not in PARTE_2 else parte2.edicao(o, sys.modules[__name__])
            for o in lista() if not so or o["temporada"] in so]
+    juntar_grafias(res)
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     art_sem = []   # as temporadas com artilheiro de uma fonte só ou de fontes que não batem (fica sem, D-75)
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))

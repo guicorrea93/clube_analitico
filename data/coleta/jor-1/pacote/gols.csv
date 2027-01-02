@@ -61,7 +61,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0019,Shabab Al-Hussein,Ghanem Hamarsha,31,,normal,RSSSF
 1999-0019,Shabab Al-Hussein,Maher Sarsour,48,,normal,RSSSF
 1999-0019,Al-Hussein de Irbid,Abdullah Al-Shayyab,50,,normal,RSSSF
-1999-0019,Al-Hussein de Irbid,Ayman Abou Habla,81,,normal,RSSSF
+1999-0019,Al-Hussein de Irbid,Ayman Abou-Habla,81,,normal,RSSSF
 1999-0020,Al-Baqa'a,Riyadh Al-Daqs,28,,normal,RSSSF
 1999-0020,Al-Baqa'a,Mustapha Shahdeh,58,,normal,RSSSF
 1999-0020,Al-Baqa'a,Jamal Mohamed,69,,normal,RSSSF
@@ -96,7 +96,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0027,Al-Wehdat,Farah Al-Shboul,90,,contra,RSSSF
 1999-0028,Al-Faisaly de Amman,Mouayyed Salim,12,,normal,RSSSF
 1999-0028,Al-Faisaly de Amman,Hatem Aql,26,,normal,RSSSF
-1999-0028,Al-Faisaly de Amman,Jamal Abou Abed,37,,normal,RSSSF
+1999-0028,Al-Faisaly de Amman,Jamal Abou-Abed,37,,normal,RSSSF
 1999-0028,Al-Faisaly de Amman,Sobhi Suleyman,69,,normal,RSSSF
 1999-0029,Al-Arabi de Irbid,Saher Hajjawi,27,,normal,RSSSF
 1999-0029,Al-Arabi de Irbid,Saher Hajjawi,43,,normal,RSSSF
@@ -262,7 +262,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 1999-0081,Al-Ramtha,Khaled Al-Aqqouri,81,,normal,RSSSF
 1999-0081,Al-Arabi de Irbid,Ahmed Soboh,7,,normal,RSSSF
 1999-0081,Al-Arabi de Irbid,Ahmed Soboh,72,,normal,RSSSF
-1999-0083,Al-Baqa'a,Jamal Al-wahidi,41,,normal,RSSSF
+1999-0083,Al-Baqa'a,Jamal Al-Wahidi,41,,normal,RSSSF
 1999-0083,Al-Baqa'a,Wael Ahmed,86,,normal,RSSSF
 1999-0084,Al-Wehdat,Morad Awayna,37,,normal,RSSSF
 1999-0084,Al-Wehdat,Mahmoud Shilbaya,55,,normal,RSSSF
@@ -914,7 +914,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2001-0062,Al-Hussein de Irbid,Shadi Al-Sharman,65,,normal,RSSSF
 2001-0062,Al-Baqa'a,Mouayyed Abou-Kishk,60,,normal,RSSSF
 2001-0063,Shabab Al-Ordon,Issam Abou-Touq,23,,penalti,RSSSF
-2001-0063,Al-Wehdat,Abdullah Abou Zama'a,27,,penalti,RSSSF
+2001-0063,Al-Wehdat,Abdullah Abou-Zama'a,27,,penalti,RSSSF
 2001-0063,Al-Wehdat,Mahmoud Shilbaya,57,,normal,RSSSF
 2001-0064,Kfarsoum,Shaman Obaidat,42,,normal,RSSSF
 2001-0064,Shabab Al-Hussein,Maher Sarsour,40,,normal,RSSSF
@@ -1034,7 +1034,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0013,Al-Hussein de Irbid,Hatem Bani Hani,55,,normal,RSSSF
 200203-0013,Al-Hussein de Irbid,Anas Al-Zaboon,78,,normal,RSSSF
 200203-0014,Al-Baqa'a,Redhwan Al-Abrash,18,,penalti,RSSSF
-200203-0014,Al-Baqa'a,Muayad Abu Koshk,30,,normal,RSSSF
+200203-0014,Al-Baqa'a,Muayad Abu-Koshk,30,,normal,RSSSF
 200203-0014,Al-Baqa'a,Mohammed Jamal,57,,normal,RSSSF
 200203-0014,Al-Ahli de Amman,Bassam Al-Khatib,56,,normal,RSSSF
 200203-0015,Al-Ramtha,Hussein Al-Shanayna,23,,normal,RSSSF
@@ -1071,7 +1071,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0025,Al-Wehdat,Mohammed Shalbaya,53,,normal,RSSSF
 200203-0025,Al-Wehdat,Mohammed Shalbaya,70,,normal,RSSSF
 200203-0026,Shabab Al-Hussein,Alaa Motalqa,18,,normal,RSSSF
-200203-0026,Shabab Al-Hussein,Raafat Hammad,90,,normal,RSSSF
+200203-0026,Shabab Al-Hussein,Ra'afat Hammad,90,,normal,RSSSF
 200203-0027,Ittihad Al-Ramtha,Muwafaq Abu-Hadhib,29,,normal,RSSSF
 200203-0027,Ittihad Al-Ramtha,Muwafaq Abu-Hadhib,35,,normal,RSSSF
 200203-0027,Al-Ahli de Amman,Tareq Faysal,11,,normal,RSSSF
@@ -1090,21 +1090,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200203-0030,Al-Wehdat,Mahmood Shalbaya,35,,normal,RSSSF
 200203-0030,Al-Wehdat,Mahmood Shalbaya,55,,normal,RSSSF
 200203-0030,Al-Wehdat,Zeyad Al-Kurd,11,,normal,RSSSF
-200203-0030,Al-Wehdat,Raafat Ali,64,,normal,RSSSF
-200203-0030,Al-Wehdat,Raafat Ali,87,,normal,RSSSF
-200203-0030,Al-Wehdat,Raafat Ali,90,,normal,RSSSF
+200203-0030,Al-Wehdat,Ra'afat Ali,64,,normal,RSSSF
+200203-0030,Al-Wehdat,Ra'afat Ali,87,,normal,RSSSF
+200203-0030,Al-Wehdat,Ra'afat Ali,90,,normal,RSSSF
 200203-0030,Al-Wehdat,Ehab Maali,85,,normal,RSSSF
 200203-0032,Al-Faisaly de Amman,Hasoona Al-Shaikh,65,,normal,RSSSF
 200203-0032,Al-Faisaly de Amman,Mohammed Al-Tawayha,75,,normal,RSSSF
 200203-0033,Al-Hussein de Irbid,Shadi Al-Sharman,65,,normal,RSSSF
 200203-0034,Ittihad Al-Ramtha,Mohammed Al-Ashal,67,,normal,RSSSF
-200203-0034,Shabab Al-Hussein,Raafat Hammad,10,,normal,RSSSF
-200203-0034,Shabab Al-Hussein,Raafat Hammad,22,,normal,RSSSF
+200203-0034,Shabab Al-Hussein,Ra'afat Hammad,10,,normal,RSSSF
+200203-0034,Shabab Al-Hussein,Ra'afat Hammad,22,,normal,RSSSF
 200203-0034,Shabab Al-Hussein,Maher Sarsoor,33,,normal,RSSSF
 200203-0034,Shabab Al-Hussein,Amjad Al-Shuaibi,75,,normal,RSSSF
 200203-0035,Al-Wehdat,Abdullah Abu-Zama,14,,penalti,RSSSF
 200203-0035,Al-Wehdat,Sufyan Abdullah,28,,normal,RSSSF
-200203-0035,Al-Wehdat,Raafat Ali,62,,normal,RSSSF
+200203-0035,Al-Wehdat,Ra'afat Ali,62,,normal,RSSSF
 200203-0035,Al-Wehdat,Mahmood Shalbaya,90,,normal,RSSSF
 200203-0036,Al-Jazeera de Amman,Mohammed Al-Jaish,15,,normal,RSSSF
 200203-0036,Al-Jazeera de Amman,Anas Kamal,87,,normal,RSSSF
@@ -1355,7 +1355,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200304-0025,Al-Hussein de Irbid,Abdullah Al-Shayyab,52,,penalti,RSSSF
 200304-0025,Al-Hussein de Irbid,Ibrahim Rayahneh,74,,normal,RSSSF
 200304-0025,Al-Hussein de Irbid,Ibrahim Rayahneh,80,,normal,RSSSF
-200304-0025,Al-Hussein de Irbid,Bashar Bani-Yassine,90,,normal,RSSSF
+200304-0025,Al-Hussein de Irbid,Bashar Bani Yassine,90,,normal,RSSSF
 200304-0025,Kfarsoum,Hamad Obaydat,64,,penalti,RSSSF
 200304-0025,Kfarsoum,Thaer Ibrahim,84,,normal,RSSSF
 200304-0027,Al-Ahli de Amman,Ala'a Al-Moumny,29,,normal,RSSSF
@@ -1629,7 +1629,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0067,Al-Faisaly de Amman,Khaled Saad,77,,normal,RSSSF
 200405-0067,Al-Faisaly de Amman,Nader Jokhdar,83,,normal,RSSSF
 200405-0068,Al-Faisaly de Amman,Mouayyed Salim,90,,normal,RSSSF
-200405-0069,Al-Ahli de Amman,Alaa Al-Moumny,55,,normal,RSSSF
+200405-0069,Al-Ahli de Amman,Ala'a Al-Moumny,55,,normal,RSSSF
 200405-0070,Al-Hussein de Irbid,Ibrahim Rayahneh,8,,normal,RSSSF
 200405-0070,Al-Hussein de Irbid,Ahmed Ghazi,29,,normal,RSSSF
 200405-0070,Al-Hussein de Irbid,Omar Athamneh,90,,normal,RSSSF
@@ -1639,15 +1639,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200405-0071,Shabab Al-Hussein,Abdullah Al-Qatati,26,,normal,RSSSF
 200405-0071,Shabab Al-Hussein,Ghanem Hamarsheh,67,,normal,RSSSF
 200405-0072,Al-Ramtha,Mahmoud Awaqbeh,11,,normal,RSSSF
-200405-0072,Al-Wehdat,Alaa Ibrahim,16,,normal,RSSSF
-200405-0072,Al-Wehdat,Alaa Ibrahim,23,,normal,RSSSF
-200405-0072,Al-Wehdat,Alaa Ibrahim,72,,normal,RSSSF
-200405-0072,Al-Wehdat,Raafat Ali,62,,normal,RSSSF
+200405-0072,Al-Wehdat,Ala'a Ibrahim,16,,normal,RSSSF
+200405-0072,Al-Wehdat,Ala'a Ibrahim,23,,normal,RSSSF
+200405-0072,Al-Wehdat,Ala'a Ibrahim,72,,normal,RSSSF
+200405-0072,Al-Wehdat,Ra'afat Ali,62,,normal,RSSSF
 200405-0073,Shabab Al-Ordon,Fadi Lafi,43,,normal,RSSSF
 200405-0073,Shabab Al-Ordon,Fadi Lafi,84,,normal,RSSSF
 200405-0073,Shabab Al-Ordon,Bassam Al-Khatib,62,,normal,RSSSF
 200405-0073,That Ras,Nizar Sameh,28,,normal,RSSSF
-200405-0074,Al-Wehdat,Alaa Ibrahim,33,,normal,RSSSF
+200405-0074,Al-Wehdat,Ala'a Ibrahim,33,,normal,RSSSF
 200405-0075,Shabab Al-Ordon,Saher Hajjawi,30,,normal,RSSSF
 200405-0075,Shabab Al-Ordon,Issam Abou -Touq,38,,normal,RSSSF
 200405-0075,Shabab Al-Ordon,Ammar Al-Sharidah,61,,normal,RSSSF
@@ -1772,7 +1772,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200506-0019,Al-Hussein de Irbid,Abdallah Al Sheyab,78,,normal,RSSSF
 200506-0020,Shabab Al-Hussein,Maher Sarsoor,34,,normal,RSSSF
 200506-0020,Shabab Al-Hussein,Alaa Matalqa,83,,normal,RSSSF
-200506-0020,Shabab Al-Ordon,Basam al Khateeb,23,,normal,RSSSF
+200506-0020,Shabab Al-Ordon,Basam Al Khateeb,23,,normal,RSSSF
 200506-0020,Shabab Al-Ordon,Shadi abo Hishhish,45,,normal,RSSSF
 200506-0020,Shabab Al-Ordon,Othman Al Hasanat,79,,normal,RSSSF
 200506-0021,Al-Ramtha,Fared Al Shanynah,25,,normal,RSSSF
