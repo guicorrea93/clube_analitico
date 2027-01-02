@@ -23,6 +23,25 @@ CONSERTA_TEXTO: dict[tuple[str, str, int], tuple[str, str, str]] = {
         " 1.Mohun Bagan        18  9  6  2 20-10 34", " 1.Mohun Bagan        18  9  7  2 20-10 34",
         "a tabela da RSSSF dá 9-6-2 (17 jogos) com 18 jogos e 34 pontos: são 7 empates (9 x 3 + 7 = 34; os 18 jogos da "
         "página dão 9-7-2, como a tabela da Wikipédia)"),
+    # IND1-001 (recado da revisão de 02/01/2027): não há punição de +9
+    ("india09.html", "nfl1", 1): (
+        "12.Vasco Sports Club             22  2  4 16 14-49 19  Relegated",
+        "12.Vasco Sports Club             22  2  4 16 14-49 10  Relegated",
+        "a tabela da RSSSF dá ao Vasco 19 pontos com 2 vitórias e 4 empates: erro de digitação (2-4-16 são 10 pontos, como "
+        "a tabela da Wikipédia, 2008–09 I-League; não houve punição nem bônus)"),
+}
+# a nota de uma linha da classificação: (temporada, clube) -> nota
+OBS_LINHA: dict[tuple[str, str], str] = {
+    ("2008/09", "Vasco Sports Club"): "a tabela da RSSSF dá 19 pontos (erro de digitação; 2-4-16 são 10, como a tabela "
+                                      "da Wikipédia; IND1-001)",
+}
+# D-29 a 1 (IND1-004, recado da revisão de 02/01/2027): o nome e a cidade de cada época, na observação das linhas da
+# classificação: clube -> [(primeiro ano, último ano (o ano em que a temporada começa), texto)]
+CIDADE_EPOCA: dict[str, list[tuple[int, int, str]]] = {
+    "Odisha FC": [(2014, 2018, "nesta temporada: Delhi Dynamos, de Nova Délhi (em 2019 o clube mudou para Bhubaneswar como "
+                               "Odisha FC)")],
+    "Sporting Club Delhi": [(2019, 2024, "nesta temporada: Hyderabad FC, de Hyderabad (em 2025 o clube mudou para Nova "
+                                         "Délhi como Sporting Club Delhi)")],
 }
 OGOL_CORRIGE: dict[tuple[str, str], dict] = {}
 JOGO_CORRIGE: dict[tuple, dict] = {
@@ -81,6 +100,27 @@ ARTILHEIRO_RSSSF: dict[str, tuple[str, list[tuple[str, str, int]]]] = {
     "2002/03": ("Topscorers", [("Yakubu Yusif", "Churchill Brothers", 21)]),
     "2004/05": ("Topscorers", [("MacPherlin Dudu Omagbemi", "Sporting Clube de Goa", 21)]),
     "2005/06": ("Topscorers", [("Ranty Martins Soleye", "Dempo", 13)]),
+    # IND1-003: a lista de artilheiros da RSSSF (indiatops.html, 1996/97 a 2002/03) e a Wikipédia en
+    "1997/98": ("lista de artilheiros, indiatops: \"1997/98 Raman Vijayan (FC Kochin) 10\"", [("Raman Vijayan", "FC Kochin", 10)]),
+}
+# D-75 (IND1-003, recado da revisão de 02/01/2027): a 2ª fonte do artilheiro, a caixa da temporada na Wikipédia en
+# ("top_goalscorer", com a referência "From the History Book" do the-aiff.com) e a lista de artilheiros da RSSSF
+# (indiatops.html, até 2002/03): temporada -> texto. Só entra o artilheiro com a 2ª fonte. 2006/07 fica sem (só a
+# Wikipédia dá Okolie, 18; a RSSSF india07 não tem a lista e os autores não chegam a 95% dos gols)
+_EN = "Wikipédia en (artigo da temporada: \"top_goalscorer = {}\")"
+_TOPS = "a lista de artilheiros da RSSSF (indiatops: \"{}\")"
+ARTILHEIRO_CONFERE: dict[str, str] = {
+    "1996/97": _EN.format("Bhaichung Bhutia (14 goals)") + " e " + _TOPS.format("Baichung Bhutia (JCT Mills) 14"),
+    "1997/98": _EN.format("Raman Vijayan (10 goals)"),
+    "1998/99": _EN.format("Philip Mensah (11 goals)") + " e " + _TOPS.format("Philip Mensah (Churchill Brothers) 11"),
+    "1999/00": _EN.format("Igor Shkvyrin (11 goals)") + " e " + _TOPS.format("Igor Shkvyrin (Mohun Bagan) 11"),
+    "2000/01": _EN.format("José Ramirez Barreto (14 goals)") + " e " + _TOPS.format("Jose Barreto (Mohun Bagan) 14"),
+    "2001/02": _EN.format("Yusif Yakubu (18 goals)") + " e " + _TOPS.format("Yakubu Yusif (Churchill Brothers) 18"),
+    "2002/03": _EN.format("Yusif Yakubu (21 goals)") + " e " + _TOPS.format("Yakubu Yusif (Churchill Brothers) 21"),
+    "2003/04": _EN.format("Cristiano Júnior (15 goals)"),
+    "2004/05": _EN.format("Dudu Omagbemi (21 goals)"),
+    "2005/06": _EN.format("Ranti Martins (13 goals)"),
+    "2007/08": _EN.format("Odafa Onyeka Okolie") + ", só o nome; o número é o da soma, que cobre todos os gols (D-253)",
 }
 TABELA_RSSSF: dict[str, str] = {
     "2014": "a matriz de resultados da Wikipédia dá ATK 0-1 Chennaiyin (14/11/2014); fica o 0-0 da RSSSF, que fecha a "
@@ -117,4 +157,20 @@ REBAIXADO: dict = {
                              "Shillong Lajong\", \"R\" no 13º e no 14º; a tabela da RSSSF india2010 não marca; não está na "
                              "I-League de 2010/11)"),
 }
-NAO_REBAIXADO: dict = {}
+# D-319 (recado da revisão de 02/01/2027): sem a marca só o salvo pela ampliação da liga ou por rebaixamento revogado,
+# com a nota (IND1-002; o Churchill Brothers de 2017/18 e o NEROCA de 2020/21 também, pela mesma regra)
+NAO_REBAIXADO: dict = {
+    "2015/16": {"Aizawl FC": "sem a marca de rebaixado: rebaixado (o último, o DSK Shivajians, era isento) e reintegrado "
+                             "pela AIFF em 27/09/2016 (RSSSF india2016: \"Aizawl are relegated; however, the AIFF reinstated "
+                             "Aizawl on Sep 27\"); rebaixamento revogado",
+                "DSK Shivajians": "clube de entrada direta, isento do rebaixamento por três temporadas (RSSSF india2016: "
+                                  "\"as direct entry club DSK Shivajians are given immunity from relegation for three "
+                                  "seasons\")"},
+    "2017/18 I-League": {"Churchill Brothers": "sem a marca de rebaixado: rebaixado e reintegrado pela AIFF depois do "
+                                               "recurso (RSSSF india2018: \"Churchill Brothers were readmitted after the "
+                                               "season\"; Wikipédia: \"were relegated, but reinstated after the "
+                                               "appeal\"); rebaixamento revogado"},
+    "2020/21 I-League": {"NEROCA": "sem a marca de rebaixado: o último do grupo do rebaixamento, reintegrado pela AIFF pela "
+                                   "pandemia (Wikipédia: \"were relegated, but were reinstated by AIFF after the viewing "
+                                   "the situation of the COVID-19 pandemic\"); rebaixamento revogado"},
+}

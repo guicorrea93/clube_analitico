@@ -43,7 +43,8 @@ I-League de 2026/27 (em andamento).
 - troca de nome ou de dono (o mesmo clube): East Bengal (Quess, SC e Emami East Bengal); Punjab FC = Minerva Punjab;
   United SC = Chirag United = Prayag United; Viva Kerala = Chirag Kerala; JCT = JCT Mills; Mahindra United = Mahindra &
   Mahindra;
-- mudança de cidade (D-29 a 1, o mesmo clube): Odisha FC = Delhi Dynamos; Sporting Club Delhi = Hyderabad FC; Indian
+- mudança de cidade (D-29 a 1, o mesmo clube, com o nome e a cidade de época na observação das linhas): Odisha FC =
+  Delhi Dynamos (Nova Délhi, 2014 a 2018/19); Sporting Club Delhi = Hyderabad FC (Hyderabad, 2019/20 a 2024/25); Indian
   Arrows = AIFF XI = Pailan Arrows;
 - outro clube: FC Pune City ≠ Hyderabad FC; Pune FC ≠ FC Pune City; Mumbai FC ≠ Mumbai City; Chennai City FC ≠
   Chennaiyin FC;
@@ -58,8 +59,12 @@ I-League de 2026/27 (em andamento).
   - NFL 1996/97 e 1998/99: a última fase em cima e os eliminados abaixo; os números somam as fases.
   - I-League 2020/21 e 2021/22: o grupo do título e o do rebaixamento, com os pontos acumulados, como a RSSSF.
 - Pontos: 3 por vitória.
-- Artilheiro: o que a RSSSF publica (`explicacoes.ARTILHEIRO_RSSSF`); nas outras edições, a soma dos gols com autor
-  quando ao menos 95% dos gols têm autor.
+- Rebaixado: o marcado na tabela, conferido contra a temporada seguinte; o rebaixamento revogado pela AIFF (Aizawl
+  2015/16, Churchill Brothers 2017/18, NEROCA 2020/21) fica sem a marca, com a nota (D-319).
+- Artilheiro só com duas fontes (D-75): o que a RSSSF publica (`explicacoes.ARTILHEIRO_RSSSF`, e a lista de artilheiros
+  da RSSSF, indiatops); nas outras edições, a soma dos gols com autor quando ao menos 95% dos gols têm autor; as duas
+  conferidas com a caixa da temporada na Wikipédia en (`explicacoes.ARTILHEIRO_CONFERE`).
+- Grafias do mesmo autor no mesmo clube e temporada juntas (acento, caixa, espaço, apóstrofo, hífen).
 - Correções com prova: `coleta/ind-1/explicacoes.py`.
 
 **Conferência:**
@@ -122,7 +127,7 @@ I-League de 2026/27 (em andamento).
 - Tabelas da RSSSF x jogos: 3 conferida(s), 0 com diferença.
 - RSSSF x ogol: 55 placares iguais, 0 diferentes (o ogol tem 56 jogos).
 - Tabelas da RSSSF x Wikipédia: 3 tabela(s) conferida(s), 0 linha(s) diferente(s).
-- Artilheiro: Baichung Bhutia (JCT), 14 (RSSSF (india97: Topscorer)).
+- Artilheiro: Baichung Bhutia (JCT), 14 (RSSSF (india97: Topscorer); Wikipédia en (artigo da temporada: "top_goalscorer = Bhaichung Bhutia (14 goals)") e a lista de artilheiros da RSSSF (indiatops: "Baichung Bhutia (JCT Mills) 14")).
 
 ### 1997/98
 
@@ -130,9 +135,11 @@ I-League de 2026/27 (em andamento).
 - Jogos: RSSSF (90 de 90 esperados).
 - Churchill Brothers x Mahindra United (1998-01-08): divergência: a RSSSF e o ogol dão 08/01/1998, o mesmo dia do FC Kochin x Mahindra United (4ª rodada); pela rodada (a 9ª, de 25 a 30/01) deve ser 28/01, mas fica a data das duas fontes.
 - Liga: em 17 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (JCT x Churchill Brothers, Salgaocar x Mahindra United, Air India x Mohun Bagan, JCT x East Bengal...); o ogol também (17 deles); sem outra fonte do mando, fica a ordem da RSSSF.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 4 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 89 placares iguais, 0 diferentes (o ogol tem 90 jogos).
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
+- Artilheiro: Raman Vijayan (FC Kochin), 10 (RSSSF (lista de artilheiros, indiatops: "1997/98 Raman Vijayan (FC Kochin) 10"); Wikipédia en (artigo da temporada: "top_goalscorer = Raman Vijayan (10 goals)")).
 
 ### 1998/99
 
@@ -140,20 +147,22 @@ I-League de 2026/27 (em andamento).
 - Jogos: RSSSF (90 de 90 esperados).
 - dois grupos de 6 em turno e returno e a "Super League" com os 3 primeiros de cada, em turno e returno (o primeiro turno em Margao e o segundo em Calcutá), sem os pontos da primeira fase.
 - Segunda fase: em 2 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (Salgaocar x FC Kochin, JCT x FC Kochin); o ogol também (2 deles); sem outra fonte do mando, fica a ordem da RSSSF.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - Tabelas da RSSSF x jogos: 3 conferida(s), 0 com diferença.
 - RSSSF x ogol: 30 placares iguais, 0 diferentes (o ogol tem 30 jogos).
 - Tabelas da RSSSF x Wikipédia: 2 tabela(s) conferida(s), 0 linha(s) diferente(s).
-- Artilheiro: Philip Mensah (Churchill Brothers), 11 (soma dos gols com autor (201 de 205)).
+- Artilheiro: Philip Mensah (Churchill Brothers), 11 (soma dos gols com autor (201 de 205); Wikipédia en (artigo da temporada: "top_goalscorer = Philip Mensah (11 goals)") e a lista de artilheiros da RSSSF (indiatops: "Philip Mensah (Churchill Brothers) 11")).
 
 ### 1999/00
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF (132 de 132 esperados).
 - Liga: em 2 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (East Bengal x Tollygunge Agragami, FC Kochin x State Bank of Travancore); sem outra fonte do mando, fica a ordem da RSSSF.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 50 placares iguais, 0 diferentes (o ogol tem 50 jogos).
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
-- Artilheiro: Igor Shkvyrin (Mohun Bagan), 11 (RSSSF (india00: Topscorers)).
+- Artilheiro: Igor Shkvyrin (Mohun Bagan), 11 (RSSSF (india00: Topscorers); Wikipédia en (artigo da temporada: "top_goalscorer = Igor Shkvyrin (11 goals)") e a lista de artilheiros da RSSSF (indiatops: "Igor Shkvyrin (Mohun Bagan) 11")).
 
 ### 2000/01
 
@@ -161,35 +170,38 @@ I-League de 2026/27 (em andamento).
 - Jogos: RSSSF (132 de 132 esperados).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 132 placares iguais, 0 diferentes (o ogol tem 132 jogos).
-- Artilheiro: Jose Barreto (Mohun Bagan), 14 (RSSSF (india01: Topscorers)).
+- Artilheiro: Jose Barreto (Mohun Bagan), 14 (RSSSF (india01: Topscorers); Wikipédia en (artigo da temporada: "top_goalscorer = José Ramirez Barreto (14 goals)") e a lista de artilheiros da RSSSF (indiatops: "Jose Barreto (Mohun Bagan) 14")).
 
 ### 2001/02
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF (132 de 132 esperados).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 132 placares iguais, 0 diferentes (o ogol tem 132 jogos).
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
-- Artilheiro: Yakubu Yusif (Churchill Brothers), 18 (RSSSF (india02: Topscorers)).
+- Artilheiro: Yakubu Yusif (Churchill Brothers), 18 (RSSSF (india02: Topscorers); Wikipédia en (artigo da temporada: "top_goalscorer = Yusif Yakubu (18 goals)") e a lista de artilheiros da RSSSF (indiatops: "Yakubu Yusif (Churchill Brothers) 18")).
 
 ### 2002/03
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF (132 de 132 esperados).
 - Liga: em 1 par(es) a RSSSF põe o mesmo clube na frente nos dois jogos (East Bengal x Tollygunge Agragami); o ogol também (1 deles); sem outra fonte do mando, fica a ordem da RSSSF.
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 132 placares iguais, 0 diferentes (o ogol tem 132 jogos).
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
-- Artilheiro: Yakubu Yusif (Churchill Brothers), 21 (RSSSF (india03: Topscorers)).
+- Artilheiro: Yakubu Yusif (Churchill Brothers), 21 (RSSSF (india03: Topscorers); Wikipédia en (artigo da temporada: "top_goalscorer = Yusif Yakubu (21 goals)") e a lista de artilheiros da RSSSF (indiatops: "Yakubu Yusif (Churchill Brothers) 21")).
 
 ### 2003/04
 
 - Formato: pontos corridos, 12 clubes.
 - Jogos: RSSSF (132 de 132 esperados).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 132 placares iguais, 0 diferentes (o ogol tem 132 jogos).
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
-- Artilheiro: Cristiano Junior (East Bengal), 15 (soma dos gols com autor (300 de 304)).
+- Artilheiro: Cristiano Junior (East Bengal), 15 (soma dos gols com autor (300 de 304); Wikipédia en (artigo da temporada: "top_goalscorer = Cristiano Júnior (15 goals)")).
 
 ### 2004/05
 
@@ -197,7 +209,7 @@ I-League de 2026/27 (em andamento).
 - Jogos: RSSSF (132 de 132 esperados).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 132 placares iguais, 0 diferentes (o ogol tem 132 jogos).
-- Artilheiro: MacPherlin Dudu Omagbemi (Sporting Clube de Goa), 21 (RSSSF (india05: Topscorers)).
+- Artilheiro: MacPherlin Dudu Omagbemi (Sporting Clube de Goa), 21 (RSSSF (india05: Topscorers); Wikipédia en (artigo da temporada: "top_goalscorer = Dudu Omagbemi (21 goals)")).
 
 ### 2005/06
 
@@ -208,13 +220,14 @@ I-League de 2026/27 (em andamento).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 80 placares iguais, 0 diferentes (o ogol tem 81 jogos).
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
-- Artilheiro: Ranty Martins Soleye (Dempo), 13 (RSSSF (india06: Topscorers)).
+- Artilheiro: Ranty Martins Soleye (Dempo), 13 (RSSSF (india06: Topscorers); Wikipédia en (artigo da temporada: "top_goalscorer = Ranti Martins (13 goals)")).
 
 ### 2006/07
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF (90 de 90 esperados).
 - a última NFL (a RSSSF já conta como I-League, a Wikipédia ainda como NFL).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 90 placares iguais, 0 diferentes (o ogol tem 90 jogos).
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
@@ -228,7 +241,7 @@ I-League de 2026/27 (em andamento).
 - RSSSF x ogol: 90 placares iguais, 0 diferentes (o ogol tem 90 jogos).
 - Matriz de resultados da Wikipédia: 90 placares iguais, 0 diferentes.
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).
-- Artilheiro: Odafe Onyeka Okolie (Churchill Brothers), 22 (soma dos gols com autor (226 de 226)).
+- Artilheiro: Odafe Onyeka Okolie (Churchill Brothers), 22 (soma dos gols com autor (226 de 226); Wikipédia en (artigo da temporada: "top_goalscorer = Odafa Onyeka Okolie"), só o nome; o número é o da soma, que cobre todos os gols (D-253)).
 
 ### 2008/09
 
@@ -236,7 +249,6 @@ I-League de 2026/27 (em andamento).
 - Jogos: RSSSF (132 de 132 esperados).
 - Mahindra United x Dempo (2009-01-19): corrigido: a RSSSF dá "19-Jan-08", mas a temporada começou em 26/09/2008; o worldfootball.net (calendário do Mahindra United na I-League 2008/2009) dá 19/01/2009, Mahindra United 3-1 Dempo.
 - Mumbai FC x Mohammedan de Calcutá (2009-01-20): corrigido: a RSSSF dá "20-Jan-08", mas a temporada começou em 26/09/2008 (e os dois clubes subiram para a I-League de 2008/09); o worldfootball.net dá 20/01/2009, Mumbai FC 3-0 Mohammedan.
-- Vasco Sports Club: +9 ponto(s) na tabela (RSSSF; punição).
 - Tabelas da RSSSF x jogos: 1 conferida(s), 0 com diferença.
 - RSSSF x ogol: 132 placares iguais, 0 diferentes (o ogol tem 132 jogos).
 - Tabelas da RSSSF x Wikipédia: 1 tabela(s) conferida(s), 0 linha(s) diferente(s).

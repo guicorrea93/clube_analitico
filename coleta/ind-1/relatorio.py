@@ -61,7 +61,8 @@ I-League de 2026/27 (em andamento).
 - troca de nome ou de dono (o mesmo clube): East Bengal (Quess, SC e Emami East Bengal); Punjab FC = Minerva Punjab;
   United SC = Chirag United = Prayag United; Viva Kerala = Chirag Kerala; JCT = JCT Mills; Mahindra United = Mahindra &
   Mahindra;
-- mudança de cidade (D-29 a 1, o mesmo clube): Odisha FC = Delhi Dynamos; Sporting Club Delhi = Hyderabad FC; Indian
+- mudança de cidade (D-29 a 1, o mesmo clube, com o nome e a cidade de época na observação das linhas): Odisha FC =
+  Delhi Dynamos (Nova Délhi, 2014 a 2018/19); Sporting Club Delhi = Hyderabad FC (Hyderabad, 2019/20 a 2024/25); Indian
   Arrows = AIFF XI = Pailan Arrows;
 - outro clube: FC Pune City ≠ Hyderabad FC; Pune FC ≠ FC Pune City; Mumbai FC ≠ Mumbai City; Chennai City FC ≠
   Chennaiyin FC;
@@ -76,8 +77,12 @@ I-League de 2026/27 (em andamento).
   - NFL 1996/97 e 1998/99: a última fase em cima e os eliminados abaixo; os números somam as fases.
   - I-League 2020/21 e 2021/22: o grupo do título e o do rebaixamento, com os pontos acumulados, como a RSSSF.
 - Pontos: 3 por vitória.
-- Artilheiro: o que a RSSSF publica (`explicacoes.ARTILHEIRO_RSSSF`); nas outras edições, a soma dos gols com autor
-  quando ao menos 95% dos gols têm autor.
+- Rebaixado: o marcado na tabela, conferido contra a temporada seguinte; o rebaixamento revogado pela AIFF (Aizawl
+  2015/16, Churchill Brothers 2017/18, NEROCA 2020/21) fica sem a marca, com a nota (D-319).
+- Artilheiro só com duas fontes (D-75): o que a RSSSF publica (`explicacoes.ARTILHEIRO_RSSSF`, e a lista de artilheiros
+  da RSSSF, indiatops); nas outras edições, a soma dos gols com autor quando ao menos 95% dos gols têm autor; as duas
+  conferidas com a caixa da temporada na Wikipédia en (`explicacoes.ARTILHEIRO_CONFERE`).
+- Grafias do mesmo autor no mesmo clube e temporada juntas (acento, caixa, espaço, apóstrofo, hífen).
 - Correções com prova: `coleta/ind-1/explicacoes.py`.
 
 **Conferência:**

@@ -146,7 +146,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2008/09,9,JCT,22,6,7,9,19,22,25,,,RSSSF,
 2008/09,10,Air India,22,5,9,8,21,26,24,,,RSSSF,
 2008/09,11,Mohammedan de Calcutá,22,5,7,10,17,31,22,,rebaixado,RSSSF,
-2008/09,12,Vasco Sports Club,22,2,4,16,14,49,19,9,rebaixado,RSSSF,
+2008/09,12,Vasco Sports Club,22,2,4,16,14,49,10,,rebaixado,RSSSF,"a tabela da RSSSF dá 19 pontos (erro de digitação; 2-4-16 são 10, como a tabela da Wikipédia; IND1-001)"
 2009/10,1,Dempo,26,16,6,4,54,31,54,,campeao,RSSSF,
 2009/10,2,Churchill Brothers,26,11,10,5,51,35,43,,,RSSSF,
 2009/10,3,Pune FC,26,10,12,4,38,23,42,,,RSSSF,
@@ -220,7 +220,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2014,2,Kerala Blasters,14,5,4,5,9,11,19,,,RSSSF (com o campeão e o vice em cima),vice (perdeu a final do playoff)
 2014,3,Chennaiyin FC,14,6,5,3,24,20,23,,,RSSSF (com o campeão e o vice em cima),
 2014,4,FC Goa,14,6,4,4,21,12,22,,,RSSSF (com o campeão e o vice em cima),
-2014,5,Odisha FC,14,4,6,4,16,14,18,,,RSSSF (com o campeão e o vice em cima),
+2014,5,Odisha FC,14,4,6,4,16,14,18,,,RSSSF (com o campeão e o vice em cima),"nesta temporada: Delhi Dynamos, de Nova Délhi (em 2019 o clube mudou para Bhubaneswar como Odisha FC)"
 2014,6,FC Pune City,14,4,4,6,12,17,16,,,RSSSF (com o campeão e o vice em cima),
 2014,7,Mumbai City,14,4,4,6,12,21,16,,,RSSSF (com o campeão e o vice em cima),
 2014,8,NorthEast United,14,3,6,5,11,13,15,,,RSSSF (com o campeão e o vice em cima),
@@ -238,7 +238,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2015,1,Chennaiyin FC,14,7,1,6,25,15,22,,campeao,RSSSF (com o campeão e o vice em cima),campeão (venceu a final do playoff)
 2015,2,FC Goa,14,7,4,3,29,20,25,,,RSSSF (com o campeão e o vice em cima),vice (perdeu a final do playoff)
 2015,3,ATK,14,7,2,5,26,17,23,,,RSSSF (com o campeão e o vice em cima),
-2015,4,Odisha FC,14,6,4,4,18,20,22,,,RSSSF (com o campeão e o vice em cima),
+2015,4,Odisha FC,14,6,4,4,18,20,22,,,RSSSF (com o campeão e o vice em cima),"nesta temporada: Delhi Dynamos, de Nova Délhi (em 2019 o clube mudou para Bhubaneswar como Odisha FC)"
 2015,5,NorthEast United,14,6,2,6,18,23,20,,,RSSSF (com o campeão e o vice em cima),
 2015,6,Mumbai City,14,4,4,6,16,26,16,,,RSSSF (com o campeão e o vice em cima),
 2015,7,FC Pune City,14,4,3,7,17,23,15,,,RSSSF (com o campeão e o vice em cima),
@@ -250,12 +250,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2015/16,5,Mumbai FC,16,4,7,5,20,19,19,,,RSSSF,
 2015/16,6,Shillong Lajong,16,4,6,6,14,23,18,,,RSSSF,
 2015/16,7,Salgaocar,16,4,4,8,19,27,16,,,RSSSF,
-2015/16,8,Aizawl FC,16,4,4,8,15,21,16,,,RSSSF,
-2015/16,9,DSK Shivajians,16,3,6,7,16,25,15,,,RSSSF,
+2015/16,8,Aizawl FC,16,4,4,8,15,21,16,,,RSSSF,"sem a marca de rebaixado: rebaixado (o último, o DSK Shivajians, era isento) e reintegrado pela AIFF em 27/09/2016 (RSSSF india2016: ""Aizawl are relegated; however, the AIFF reinstated Aizawl on Sep 27""); rebaixamento revogado"
+2015/16,9,DSK Shivajians,16,3,6,7,16,25,15,,,RSSSF,"clube de entrada direta, isento do rebaixamento por três temporadas (RSSSF india2016: ""as direct entry club DSK Shivajians are given immunity from relegation for three seasons"")"
 2016,1,ATK,14,4,8,2,16,14,20,,campeao,RSSSF (com o campeão e o vice em cima),campeão (venceu a final do playoff)
 2016,2,Kerala Blasters,14,6,4,4,13,15,22,,,RSSSF (com o campeão e o vice em cima),vice (perdeu a final do playoff)
 2016,3,Mumbai City,14,6,5,3,16,8,23,,,RSSSF (com o campeão e o vice em cima),
-2016,4,Odisha FC,14,5,6,3,27,17,21,,,RSSSF (com o campeão e o vice em cima),
+2016,4,Odisha FC,14,5,6,3,27,17,21,,,RSSSF (com o campeão e o vice em cima),"nesta temporada: Delhi Dynamos, de Nova Délhi (em 2019 o clube mudou para Bhubaneswar como Odisha FC)"
 2016,5,NorthEast United,14,5,3,6,14,14,18,,,RSSSF (com o campeão e o vice em cima),
 2016,6,FC Pune City,14,4,4,6,13,16,16,,,RSSSF (com o campeão e o vice em cima),
 2016,7,Chennaiyin FC,14,3,6,5,20,25,15,,,RSSSF (com o campeão e o vice em cima),
@@ -278,7 +278,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2017/18 I-League,6,Shillong Lajong,18,6,4,8,17,25,22,,,RSSSF,
 2017/18 I-League,7,Gokulam Kerala FC,18,6,3,9,17,23,21,,,RSSSF,
 2017/18 I-League,8,Chennai City FC,18,4,7,7,15,24,19,,,RSSSF,
-2017/18 I-League,9,Churchill Brothers,18,5,2,11,17,28,17,,,RSSSF,
+2017/18 I-League,9,Churchill Brothers,18,5,2,11,17,28,17,,,RSSSF,"sem a marca de rebaixado: rebaixado e reintegrado pela AIFF depois do recurso (RSSSF india2018: ""Churchill Brothers were readmitted after the season""; Wikipédia: ""were relegated, but reinstated after the appeal""); rebaixamento revogado"
 2017/18 I-League,10,Indian Arrows,18,4,3,11,13,24,15,,,RSSSF,
 2017/18 ISL,1,Chennaiyin FC,18,9,5,4,24,19,32,,campeao,RSSSF (com o campeão e o vice em cima),campeão (venceu a final do playoff)
 2017/18 ISL,2,Bengaluru FC,18,13,1,4,35,16,40,,,RSSSF (com o campeão e o vice em cima),vice (perdeu a final do playoff)
@@ -287,7 +287,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2017/18 ISL,5,Jamshedpur FC,18,7,5,6,16,18,26,,,RSSSF (com o campeão e o vice em cima),
 2017/18 ISL,6,Kerala Blasters,18,6,7,5,20,22,25,,,RSSSF (com o campeão e o vice em cima),
 2017/18 ISL,7,Mumbai City,18,7,2,9,25,29,23,,,RSSSF (com o campeão e o vice em cima),
-2017/18 ISL,8,Odisha FC,18,5,4,9,27,37,19,,,RSSSF (com o campeão e o vice em cima),
+2017/18 ISL,8,Odisha FC,18,5,4,9,27,37,19,,,RSSSF (com o campeão e o vice em cima),"nesta temporada: Delhi Dynamos, de Nova Délhi (em 2019 o clube mudou para Bhubaneswar como Odisha FC)"
 2017/18 ISL,9,ATK,18,4,4,10,16,30,16,,,RSSSF (com o campeão e o vice em cima),
 2017/18 ISL,10,NorthEast United,18,3,2,13,12,27,11,,,RSSSF (com o campeão e o vice em cima),
 2018/19 I-League,1,Chennai City FC,20,13,4,3,48,28,43,,campeao,RSSSF,
@@ -308,7 +308,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2018/19 ISL,5,Jamshedpur FC,18,6,9,3,29,21,27,,,RSSSF (com o campeão e o vice em cima),
 2018/19 ISL,6,ATK,18,6,6,6,18,22,24,,,RSSSF (com o campeão e o vice em cima),
 2018/19 ISL,7,FC Pune City,18,6,4,8,24,30,22,,,RSSSF (com o campeão e o vice em cima),
-2018/19 ISL,8,Odisha FC,18,4,6,8,23,27,18,,,RSSSF (com o campeão e o vice em cima),
+2018/19 ISL,8,Odisha FC,18,4,6,8,23,27,18,,,RSSSF (com o campeão e o vice em cima),"nesta temporada: Delhi Dynamos, de Nova Délhi (em 2019 o clube mudou para Bhubaneswar como Odisha FC)"
 2018/19 ISL,9,Kerala Blasters,18,2,9,7,18,28,15,,,RSSSF (com o campeão e o vice em cima),
 2018/19 ISL,10,Chennaiyin FC,18,2,3,13,16,32,9,,,RSSSF (com o campeão e o vice em cima),
 2019/20 I-League,1,Mohun Bagan,16,12,3,1,35,13,39,,campeao,RSSSF,
@@ -331,7 +331,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2019/20 ISL,7,Kerala Blasters,18,4,7,7,29,32,19,,,RSSSF (com o campeão e o vice em cima),
 2019/20 ISL,8,Jamshedpur FC,18,4,6,8,22,35,18,,,RSSSF (com o campeão e o vice em cima),
 2019/20 ISL,9,NorthEast United,18,2,8,8,16,30,14,,,RSSSF (com o campeão e o vice em cima),
-2019/20 ISL,10,Sporting Club Delhi,18,2,4,12,21,39,10,,,RSSSF (com o campeão e o vice em cima),
+2019/20 ISL,10,Sporting Club Delhi,18,2,4,12,21,39,10,,,RSSSF (com o campeão e o vice em cima),"nesta temporada: Hyderabad FC, de Hyderabad (em 2025 o clube mudou para Nova Délhi como Sporting Club Delhi)"
 2020/21 I-League,1,Gokulam Kerala FC,15,9,2,4,31,17,29,,campeao,RSSSF,
 2020/21 I-League,2,Churchill Brothers,15,8,5,2,22,17,29,,,RSSSF,
 2020/21 I-League,3,TRAU,15,7,5,3,27,19,26,,,RSSSF,
@@ -342,12 +342,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2020/21 I-League,8,Sudeva Delhi,14,5,3,6,16,14,18,,,RSSSF,
 2020/21 I-League,9,Chennai City FC,14,5,0,9,16,25,15,,,RSSSF,"excluído depois da temporada (RSSSF: ""Excluded""; sem licença para a seguinte)"
 2020/21 I-League,10,Indian Arrows,14,3,1,10,11,38,10,,,RSSSF,
-2020/21 I-League,11,NEROCA,14,2,2,10,14,22,8,,,RSSSF,
+2020/21 I-League,11,NEROCA,14,2,2,10,14,22,8,,,RSSSF,"sem a marca de rebaixado: o último do grupo do rebaixamento, reintegrado pela AIFF pela pandemia (Wikipédia: ""were relegated, but were reinstated by AIFF after the viewing the situation of the COVID-19 pandemic""); rebaixamento revogado"
 2020/21 ISL,1,Mumbai City,20,12,4,4,35,18,40,,campeao,RSSSF (com o campeão e o vice em cima),campeão (venceu a final do playoff)
 2020/21 ISL,2,Mohun Bagan,20,12,4,4,28,15,40,,,RSSSF (com o campeão e o vice em cima),vice (perdeu a final do playoff)
 2020/21 ISL,3,NorthEast United,20,8,9,3,31,25,33,,,RSSSF (com o campeão e o vice em cima),
 2020/21 ISL,4,FC Goa,20,7,10,3,31,23,31,,,RSSSF (com o campeão e o vice em cima),
-2020/21 ISL,5,Sporting Club Delhi,20,6,11,3,27,19,29,,,RSSSF (com o campeão e o vice em cima),
+2020/21 ISL,5,Sporting Club Delhi,20,6,11,3,27,19,29,,,RSSSF (com o campeão e o vice em cima),"nesta temporada: Hyderabad FC, de Hyderabad (em 2025 o clube mudou para Nova Délhi como Sporting Club Delhi)"
 2020/21 ISL,6,Jamshedpur FC,20,7,6,7,21,22,27,,,RSSSF (com o campeão e o vice em cima),
 2020/21 ISL,7,Bengaluru FC,20,5,7,8,26,28,22,,,RSSSF (com o campeão e o vice em cima),
 2020/21 ISL,8,Chennaiyin FC,20,3,11,6,17,23,20,,,RSSSF (com o campeão e o vice em cima),
@@ -367,7 +367,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2021/22 I-League,11,Sudeva Delhi,17,4,5,8,13,23,17,,,RSSSF,
 2021/22 I-League,12,Real Kashmir,17,2,8,7,23,31,14,,,RSSSF,
 2021/22 I-League,13,Kenkre FC,17,3,3,11,11,25,12,,rebaixado,RSSSF,
-2021/22 ISL,1,Sporting Club Delhi,20,11,5,4,43,23,38,,campeao,RSSSF (com o campeão e o vice em cima),campeão (venceu a final do playoff)
+2021/22 ISL,1,Sporting Club Delhi,20,11,5,4,43,23,38,,campeao,RSSSF (com o campeão e o vice em cima),"campeão (venceu a final do playoff); nesta temporada: Hyderabad FC, de Hyderabad (em 2025 o clube mudou para Nova Délhi como Sporting Club Delhi)"
 2021/22 ISL,2,Kerala Blasters,20,9,7,4,34,24,34,,,RSSSF (com o campeão e o vice em cima),vice (perdeu a final do playoff)
 2021/22 ISL,3,Jamshedpur FC,20,13,4,3,42,21,43,,,RSSSF (com o campeão e o vice em cima),
 2021/22 ISL,4,Mohun Bagan,20,10,7,3,37,26,37,,,RSSSF (com o campeão e o vice em cima),
@@ -381,7 +381,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2022/23,1,Mohun Bagan,20,10,4,6,24,17,34,,campeao,RSSSF (com o campeão e o vice em cima),campeão (venceu a final do playoff)
 2022/23,2,Bengaluru FC,20,11,1,8,27,23,34,,,RSSSF (com o campeão e o vice em cima),vice (perdeu a final do playoff)
 2022/23,3,Mumbai City,20,14,4,2,54,21,46,,,RSSSF (com o campeão e o vice em cima),
-2022/23,4,Sporting Club Delhi,20,13,3,4,36,16,42,,,RSSSF (com o campeão e o vice em cima),
+2022/23,4,Sporting Club Delhi,20,13,3,4,36,16,42,,,RSSSF (com o campeão e o vice em cima),"nesta temporada: Hyderabad FC, de Hyderabad (em 2025 o clube mudou para Nova Délhi como Sporting Club Delhi)"
 2022/23,5,Kerala Blasters,20,10,1,9,28,28,31,,,RSSSF (com o campeão e o vice em cima),
 2022/23,6,Odisha FC,20,9,3,8,30,32,30,,,RSSSF (com o campeão e o vice em cima),
 2022/23,7,FC Goa,20,8,3,9,36,35,27,,,RSSSF (com o campeão e o vice em cima),
@@ -400,7 +400,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2023/24,9,East Bengal,22,6,6,10,27,29,24,,,RSSSF,
 2023/24,10,Bengaluru FC,22,5,7,10,20,34,22,,,RSSSF,
 2023/24,11,Jamshedpur FC,22,5,6,11,27,32,21,,,RSSSF,
-2023/24,12,Sporting Club Delhi,22,1,5,16,10,43,8,,,RSSSF,
+2023/24,12,Sporting Club Delhi,22,1,5,16,10,43,8,,,RSSSF,"nesta temporada: Hyderabad FC, de Hyderabad (em 2025 o clube mudou para Nova Délhi como Sporting Club Delhi)"
 2024/25,1,Mohun Bagan,24,17,5,2,47,16,56,,campeao,RSSSF,campeão (venceu a final do playoff)
 2024/25,2,FC Goa,24,14,6,4,43,27,48,,,RSSSF,
 2024/25,3,Bengaluru FC,24,11,5,8,40,31,38,,,RSSSF,
@@ -412,7 +412,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2024/25,9,East Bengal,24,8,4,12,27,33,28,,,RSSSF,
 2024/25,10,Punjab FC,24,8,4,12,34,38,28,,,RSSSF,
 2024/25,11,Chennaiyin FC,24,7,6,11,34,39,27,,,RSSSF,
-2024/25,12,Sporting Club Delhi,24,4,6,14,22,47,18,,,RSSSF,
+2024/25,12,Sporting Club Delhi,24,4,6,14,22,47,18,,,RSSSF,"nesta temporada: Hyderabad FC, de Hyderabad (em 2025 o clube mudou para Nova Délhi como Sporting Club Delhi)"
 2024/25,13,Mohammedan de Calcutá,24,2,7,15,12,43,13,,,RSSSF,
 2025/26,1,East Bengal,13,7,5,1,30,11,26,,campeao,RSSSF,
 2025/26,2,Mohun Bagan,13,7,5,1,23,9,26,,,RSSSF,
