@@ -156,7 +156,9 @@ def _ordem_eliminados(tp: str, clubes: list[str], grupos_fase: list) -> list[str
     sequência (GRUPOS: o do título, depois o do rebaixamento, 1993) contam como fases; num grupo só,
     a ordem da tabela; entre grupos em paralelo, os pontos (por jogo, com o saldo e os gols pró por jogo, só quando os
     grupos têm tamanhos diferentes, D-247), depois o saldo e os gols pró (no mesmo grupo e com os mesmos pontos, a ordem
-    da tabela). A posição no grupo antes dos pontos (opção C da D-247) foi recusada."""
+    da tabela). A posição no grupo antes dos pontos (opção C da D-247) foi recusada. D-295 (RC5-597, 02/01/2027): aqui
+    nunca há eliminados de grupos em paralelo (1993: o grupo do título, 1º a 5º, e o do rebaixamento, 6º a 10º, como a
+    RSSSF numera, D-74; 1997/98: uma tabela por fase), e num grupo só fica a ordem da tabela: a ordem não muda."""
     seq = {g: k for k, g in enumerate(GRUPOS.values())}
     for _, tabs in reversed(grupos_fase):
         linha = {x["clube"]: (g, x, len(t)) for g, t in tabs.items() for x in t}

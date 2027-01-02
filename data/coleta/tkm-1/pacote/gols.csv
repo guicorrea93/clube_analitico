@@ -480,7 +480,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0023,Asudalyk,Choliyev,,,normal,RSSSF
 2003-0023,Asudalyk,Nikitenko,,,normal,RSSSF
 2003-0023,Gazçy Gazojak,M.Recepov,,,normal,RSSSF
-2003-0025,Merw,V.Bayliyev,2,,normal,RSSSF
+2003-0025,Merw,V.Bailiyev,2,,normal,RSSSF
 2003-0026,Köpetdag,Sh.Durdyyev,,,normal,RSSSF
 2003-0026,Köpetdag,Sh.Durdyyev,,,normal,RSSSF
 2003-0026,Köpetdag,Ch.Muhadov,,,normal,RSSSF
@@ -703,13 +703,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0011,Merw,Merdan Nursahatow,42,,normal,RSSSF
 2004-0011,Merw,Dowlet Bayramow,49,,normal,RSSSF
 2004-0011,Merw,Timur Husainow,74,,normal,RSSSF
-2004-0016,Gazçy Gazojak,Anatoliy Yahin,75,,normal,RSSSF
+2004-0016,Gazçy Gazojak,Anatoliý Ýahin,75,,normal,RSSSF
 2004-0016,Asudalyk,Azat Muhadow,54,,normal,RSSSF
 2004-0017,Nisa,Yewgeniy Zemskow,27,,normal,RSSSF
 2004-0017,Nisa,Yewgeniy Zemskow,31,,normal,RSSSF
 2004-0017,Nisa,Arsen Bagdasaryan,70,,normal,RSSSF
 2004-0018,Ahal,Wladislaw Celnokow,54,,normal,RSSSF
-2004-0019,Köpetdag,Azat Purliyew,7,,normal,RSSSF
+2004-0019,Köpetdag,Azat Purliýew,7,,normal,RSSSF
 2004-0019,Merw,Arslan Toyciyew,2,,contra,RSSSF
 2004-0019,Merw,Kakageldy Gurbanmuhamedow,81,,normal,RSSSF
 2004-0026,Şagadam,Rustam Sadykow,16,,normal,RSSSF
@@ -740,7 +740,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0067,Şagadam,Rustam Sadykow,14,,normal,RSSSF
 2004-0067,Şagadam,Rustam Sadykow,88,,normal,RSSSF
 2004-0067,Şagadam,Caryyar Muhadow,19,,normal,RSSSF
-2004-0067,Şagadam,Batyr Sihiyew,75,,penalti,RSSSF
+2004-0067,Şagadam,Batyr Şyhiyew,75,,penalti,RSSSF
 2004-0067,HTTU,Berdy Samuradow,,,normal,RSSSF
 2004-0067,HTTU,Berdy Samuradow,,,normal,RSSSF
 2004-0067,HTTU,Berdy Samuradow,,,normal,RSSSF
@@ -748,11 +748,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0069,Asudalyk,Batyr Atayew,81,,normal,RSSSF
 2004-0069,Nebitçi,Oraznepes Orazow,80,,normal,RSSSF
 2004-0070,Köpetdag,Rahim Waliyew,75,,penalti,RSSSF
-2004-0070,Ahal,Nizam Gurbanow,43,,normal,RSSSF
+2004-0070,Ahal,Nyzam Gurbanow,43,,normal,RSSSF
 2004-0071,Nisa,Yewgeniy Zemskow,57,,normal,RSSSF
 2004-0071,Nisa,Yewgeniy Zemskow,75,,normal,RSSSF
 2004-0072,Şagadam,Rustam Sadykow,79,,normal,RSSSF
-2004-0073,HTTU,Azimberdy Gutdanow,15,,normal,RSSSF
+2004-0073,HTTU,Azimberdi Gutdanow,15,,normal,RSSSF
 2004-0073,HTTU,Berdy Samuradow,73,,normal,RSSSF
 2004-0073,HTTU,Berdy Samuradow,79,,normal,RSSSF
 2004-0074,Ahal,Gahryman Conkayew,28,,normal,RSSSF
@@ -762,15 +762,15 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0075,Nebitçi,Yazguli Hojageldyyew,68,,normal,RSSSF
 2004-0075,Nebitçi,Jumadurdy Meredow,86,,normal,RSSSF
 2004-0075,Merw,Kakageldy Gurbanmuhamedow,18,,normal,RSSSF
-2004-0075,Merw,Oleg Yuzbasyan,63,,normal,RSSSF
+2004-0075,Merw,Oleg Ýuzbasýan,63,,normal,RSSSF
 2004-0077,Asudalyk,Yagmur Annamuradow,40,,normal,RSSSF
 2004-0077,Asudalyk,Murad Hamrayew,70,,normal,RSSSF
-2004-0079,Köpetdag,Azat Purliyew,30,,normal,RSSSF
+2004-0079,Köpetdag,Azat Purliýew,30,,normal,RSSSF
 2004-0079,Nebitçi,Gurbanmamed Meredow,27,,normal,RSSSF
 2004-0079,Nebitçi,Gurbanmamed Meredow,65,,normal,RSSSF
 2004-0079,Nebitçi,Azat Guljagazow,4,,normal,RSSSF
 2004-0080,Turan Daşoguz,Aziz Atahanow,78,,normal,RSSSF
-2004-0080,Köpetdag,Azat Purliyew,16,,normal,RSSSF
+2004-0080,Köpetdag,Azat Purliýew,16,,normal,RSSSF
 2004-0080,Köpetdag,Rahim Waliyew,63,,penalti,RSSSF
 2004-0081,Merw,Kakageldy Gurbanmuhamedow,6,,penalti,RSSSF
 2004-0081,Merw,Kakageldy Gurbanmuhamedow,56,,normal,RSSSF
@@ -788,7 +788,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0088,Köpetdag,Guwanc Hangeldyyew,87,,normal,RSSSF
 2004-0089,Merw,Mekan Nasyrow,1,,normal,RSSSF
 2004-0089,Merw,Mekan Nasyrow,18,,normal,RSSSF
-2004-0089,Merw,Oleg Yuzbasyan,63,,normal,RSSSF
+2004-0089,Merw,Oleg Ýuzbasýan,63,,normal,RSSSF
 2004-0089,Merw,Kakageldy Gurbanmuhamedow,66,,normal,RSSSF
 2004-0089,Merw,Dowlet Bayramow,88,,normal,RSSSF
 2004-0089,Gazçy Gazojak,Saparmet Nuryyew,16,,normal,RSSSF
@@ -807,7 +807,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0095,HTTU,Berdy Samuradow,47,,normal,RSSSF
 2004-0095,HTTU,Berdy Samuradow,49,,normal,RSSSF
 2004-0095,HTTU,Berdy Samuradow,61,,normal,RSSSF
-2004-0095,HTTU,Azimberdy Gutdanow,75,,normal,RSSSF
+2004-0095,HTTU,Azimberdi Gutdanow,75,,normal,RSSSF
 2004-0096,Merw,Kakageldy Gurbanmuhamedow,52,,normal,RSSSF
 2004-0097,Köpetdag,Guwanc Hangeldyyew,65,,normal,RSSSF
 2004-0098,HTTU,Berdy Samuradow,55,,normal,RSSSF
@@ -816,11 +816,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0098,HTTU,Abdy Gurbannepesow,57,,normal,RSSSF
 2004-0098,Şagadam,Hamlet Arustamyan,35,,normal,RSSSF
 2004-0098,Şagadam,Mahtumguli Begenjew,90,,normal,RSSSF
-2004-0099,Ahal,Anatoliy Frolkow,21,,normal,RSSSF
+2004-0099,Ahal,Anatoliý Frolkow,21,,normal,RSSSF
 2004-0099,Ahal,Gahryman Conkayew,37,,normal,RSSSF
 2004-0099,Ahal,Maksat Guliyew,76,,normal,RSSSF
 2004-0099,Köpetdag,Didar Hajiyew,25,,normal,RSSSF
-2004-0099,Köpetdag,Azat Purliyew,75,,normal,RSSSF
+2004-0099,Köpetdag,Azat Purliýew,75,,normal,RSSSF
 2004-0100,Nebitçi,Mamedali Karadanow,48,,normal,RSSSF
 2004-0101,Turan Daşoguz,Muzafar Saburow,54,,normal,RSSSF
 2004-0107,Nebitçi,Yakup Berdyyew,16,,normal,RSSSF
@@ -828,7 +828,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0107,Nebitçi,Hojaahmed Arazow,20,,normal,RSSSF
 2004-0107,Nebitçi,Hojaahmed Arazow,54,,normal,RSSSF
 2004-0107,Nebitçi,Yazguli Hojageldyyew,68,,normal,RSSSF
-2004-0107,Köpetdag,Basim Saparow,77,,normal,RSSSF
+2004-0107,Köpetdag,Bäsim Saparow,77,,normal,RSSSF
 2004-0107,Köpetdag,Didar Hajiyew,86,,penalti,RSSSF
 2004-0108,Nisa,Dowlet Atayew,5,,normal,RSSSF
 2004-0108,Nisa,Dowlet Atayew,24,,normal,RSSSF
@@ -841,12 +841,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0109,HTTU,Bayram Esenmamedow,86,,normal,RSSSF
 2004-0109,Asudalyk,Batyr Atayew,7,,normal,RSSSF
 2004-0109,Asudalyk,Hasmagomed Amayew,29,,normal,RSSSF
-2004-0111,Ahal,Anatoliy Frolkow,15,,normal,RSSSF
+2004-0111,Ahal,Anatoliý Frolkow,15,,normal,RSSSF
 2004-0112,Ahal,David Ayrumyan,9,,normal,RSSSF
-2004-0112,Ahal,Anatoliy Frolkow,61,,normal,RSSSF
+2004-0112,Ahal,Anatoliý Frolkow,61,,normal,RSSSF
 2004-0112,HTTU,Abdulla Gurbannepesow,87,,normal,RSSSF
 2004-0113,Gazçy Gazojak,Oleg Yuzbasyan,65,,penalti,RSSSF
-2004-0113,Gazçy Gazojak,Anatoliy Yahin,79,,normal,RSSSF
+2004-0113,Gazçy Gazojak,Anatoliý Ýahin,79,,normal,RSSSF
 2004-0113,Nebitçi,Hojaahmed Arazow,13,,normal,RSSSF
 2004-0113,Nebitçi,Mamedali Karadanow,21,,normal,RSSSF
 2004-0113,Nebitçi,Mamedali Karadanow,78,,normal,RSSSF
@@ -855,7 +855,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0113,Nebitçi,Saparmet Nuryyew,55,,contra,RSSSF
 2004-0113,Nebitçi,Yakup Ekezow,88,,normal,RSSSF
 2004-0114,Şagadam,Rustam Sadykow,40,,normal,RSSSF
-2005-0002,HTTU,Dowlet Bayramow,43,,normal,RSSSF
+2005-0002,HTTU,Döwlet Baýramow,43,,normal,RSSSF
 2005-0002,HTTU,Berdy Samuradow,70,,penalti,RSSSF
 2005-0003,Merw,Kakageldy Gurbanmuhamedow,22,,normal,RSSSF
 2005-0003,Merw,Ruslan Almazow,70,,normal,RSSSF
@@ -866,7 +866,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0005,Şagadam,Joskun Mamedow,86,,penalti,RSSSF
 2005-0006,Nebitçi,Rovsan Meredow,60,,normal,RSSSF
 2005-0006,Nisa,Marat Tuzbayew,68,,normal,RSSSF
-2005-0009,Merw,Hamlet Arustamyan,73,,normal,RSSSF
+2005-0009,Merw,Hamlet Arustamýan,73,,normal,RSSSF
 2005-0010,Ahal,David Ayrumyan,29,,normal,RSSSF
 2005-0010,Ahal,David Ayrumyan,56,,normal,RSSSF
 2005-0010,Ahal,David Ayrumyan,66,,normal,RSSSF
@@ -876,26 +876,26 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0013,Turan Daşoguz,Hamza Allamow,38,,normal,RSSSF
 2005-0013,Turan Daşoguz,Tahir Orazow,53,,normal,RSSSF
 2005-0013,Ahal,Perhat Podarow,4,,normal,RSSSF
-2005-0014,Gazçy Gazojak,Gahrymanberdy Conkayew,55,,normal,RSSSF
+2005-0014,Gazçy Gazojak,Gahrymanberdi Çoñkaýew,55,,normal,RSSSF
 2005-0014,Gazçy Gazojak,Taji Abdullayew,58,,normal,RSSSF
 2005-0014,HTTU,Yagub Ekezow,74,,normal,RSSSF
 2005-0016,Merw,Ilham Mamedow,55,,normal,RSSSF
-2005-0017,Ahal,Anton Kucerenkow,86,,normal,RSSSF
-2005-0017,Ahal,Anton Kucerenkow,90,,normal,RSSSF
+2005-0017,Ahal,Anton Kuçerenkow,86,,normal,RSSSF
+2005-0017,Ahal,Anton Kuçerenkow,90,,normal,RSSSF
 2005-0017,Ahal,David Ayrumyan,89,,normal,RSSSF
-2005-0017,Gazçy Gazojak,Gahrymanberdy Conkayew,7,,normal,RSSSF
+2005-0017,Gazçy Gazojak,Gahrymanberdi Çoñkaýew,7,,normal,RSSSF
 2005-0017,Gazçy Gazojak,Taji Abdullayew,41,,normal,RSSSF
-2005-0018,Köpetdag,Amandurdy Annadurdyyew,49,,normal,RSSSF
+2005-0018,Köpetdag,Amandurdy Annadurdyýew,49,,normal,RSSSF
 2005-0018,Köpetdag,Artyom Arustamyan,89,,normal,RSSSF
-2005-0019,Nisa,Aleksey Proncenko,62,,normal,RSSSF
-2005-0020,HTTU,Azimberdy Gutdanow,65,,normal,RSSSF
+2005-0019,Nisa,Alekseý Pronçenko,62,,normal,RSSSF
+2005-0020,HTTU,Azimberdi Gutdanow,65,,normal,RSSSF
 2005-0021,HTTU,Berdy Samuradow,73,,normal,RSSSF
 2005-0022,Nebitçi,Hojaahmed Arazow,18,,normal,RSSSF
 2005-0022,Nebitçi,Hojaahmed Arazow,67,,normal,RSSSF
 2005-0022,Nebitçi,Rovsan Meredow,45,,normal,RSSSF
 2005-0022,Ahal,David Ayrumyan,16,,normal,RSSSF
-2005-0022,Ahal,Anton Kucerenkow,90,,penalti,RSSSF
-2005-0023,Gazçy Gazojak,Gahrymanberdy Conkayew,24,,normal,RSSSF
+2005-0022,Ahal,Anton Kuçerenkow,90,,penalti,RSSSF
+2005-0023,Gazçy Gazojak,Gahrymanberdi Çoñkaýew,24,,normal,RSSSF
 2005-0023,Gazçy Gazojak,Allasukur Hallyyew,52,,normal,RSSSF
 2005-0023,Gazçy Gazojak,Rustam Sadykow,63,,normal,RSSSF
 2005-0024,Merw,Arslan Waliyew,5,,normal,RSSSF
@@ -904,21 +904,21 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0026,Ahal,David Ayrumyan,16,,normal,RSSSF
 2005-0026,Nisa,Marat Tuzbayew,81,,normal,RSSSF
 2005-0028,Turan Daşoguz,Gulmat Saburow,23,,normal,RSSSF
-2005-0028,Gazçy Gazojak,Arsen Bagdasaryan,39,,normal,RSSSF
-2005-0029,Nisa,Dayancglyc Urazow,3,,normal,RSSSF
+2005-0028,Gazçy Gazojak,Arsen Bagdasarýan,39,,normal,RSSSF
+2005-0029,Nisa,Daýançglyç Urazow,3,,normal,RSSSF
 2005-0029,Nisa,Murad Hamrayew,34,,normal,RSSSF
 2005-0029,Nisa,Guwanc Rejepow,73,,normal,RSSSF
 2005-0029,Köpetdag,Agmurad Gurbanow,81,,penalti,RSSSF
 2005-0030,Nebitçi,Rovsan Meredow,3,,normal,RSSSF
 2005-0030,Nebitçi,Zarif Eresow,48,,normal,RSSSF
-2005-0030,Nebitçi,Witaliy Alikperow,58,,penalti,RSSSF
+2005-0030,Nebitçi,Witaliý Alikperow,58,,penalti,RSSSF
 2005-0030,Turan Daşoguz,Hamza Allamow,71,,penalti,RSSSF
-2005-0032,HTTU,Yazguli Hojageldyyew,90,,normal,RSSSF
+2005-0032,HTTU,Ýazguly Hojageldyýew,90,,normal,RSSSF
 2005-0033,Ahal,David Ayrumyan,45,,normal,RSSSF
 2005-0033,Ahal,David Ayrumyan,75,,normal,RSSSF
-2005-0033,Ahal,Serdar Garajayew,87,,normal,RSSSF
-2005-0033,Şagadam,Ingilab Yusifow,41,,normal,RSSSF
-2005-0034,Köpetdag,Sohrat Durdyyew,90,3,normal,RSSSF
+2005-0033,Ahal,Serdar Garajaýew,87,,normal,RSSSF
+2005-0033,Şagadam,Ingilab Ýusifow,41,,normal,RSSSF
+2005-0034,Köpetdag,Söhrat Durdyýew,90,3,normal,RSSSF
 2005-0036,Gazçy Gazojak,Gahrymanberdi Çoñkaýew,87,,penalti,RSSSF
 2005-0036,Nisa,Daýançglyç Urazow,4,,normal,RSSSF
 2005-0037,Turan Daşoguz,Hamza Allomow,26,,normal,RSSSF
@@ -928,11 +928,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0038,Şagadam,Ingilab Ýusifow,55,,normal,RSSSF
 2005-0038,Şagadam,Witaliý Anisiçkin,90,,normal,RSSSF
 2005-0039,HTTU,Jumadurdy Meredow,35,,normal,RSSSF
-2005-0039,HTTU,Berdimyrat Samyradow,87,,normal,RSSSF
-2005-0040,HTTU,Berdimyrat Samyradow,29,,normal,RSSSF
-2005-0040,HTTU,Berdimyrat Samyradow,32,,normal,RSSSF
-2005-0040,HTTU,Berdimyrat Samyradow,56,,penalti,RSSSF
-2005-0040,HTTU,Berdimyrat Samyradow,58,,normal,RSSSF
+2005-0039,HTTU,Berdimyrat Şamyradow,87,,normal,RSSSF
+2005-0040,HTTU,Berdimyrat Şamyradow,29,,normal,RSSSF
+2005-0040,HTTU,Berdimyrat Şamyradow,32,,normal,RSSSF
+2005-0040,HTTU,Berdimyrat Şamyradow,56,,penalti,RSSSF
+2005-0040,HTTU,Berdimyrat Şamyradow,58,,normal,RSSSF
 2005-0040,HTTU,Ýazguly Hojageldyýew,38,,normal,RSSSF
 2005-0041,Şagadam,Mekan Ýoljanow,4,,normal,RSSSF
 2005-0041,Şagadam,Arazdurdy Kulyýew,57,,normal,RSSSF
@@ -949,7 +949,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0045,Gazçy Gazojak,Gahrymanberdi Çoñkaýew,46,,normal,RSSSF
 2005-0045,Gazçy Gazojak,Gahrymanberdi Çoñkaýew,78,,penalti,RSSSF
 2005-0045,Gazçy Gazojak,Arsen Bagdasarýan,40,,normal,RSSSF
-2005-0046,HTTU,Berdimyrat Samyradow,68,,normal,RSSSF
+2005-0046,HTTU,Berdimyrat Şamyradow,68,,normal,RSSSF
 2005-0046,HTTU,Azimberdi Gutdanow,81,,normal,RSSSF
 2005-0046,HTTU,Mämmedaly Garadanow,83,,normal,RSSSF
 2005-0047,Köpetdag,Bäsim Saparow,59,,normal,RSSSF
@@ -982,8 +982,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0056,Gazçy Gazojak,Ahmet Orazow,60,,normal,RSSSF
 2005-0057,Nebitçi,Hojaahmet Arazow,15,,normal,RSSSF
 2005-0057,Nebitçi,Hojaahmet Arazow,39,,normal,RSSSF
-2005-0058,HTTU,Berdimyrat Samyradow,48,,penalti,RSSSF
-2005-0059,Şagadam,Batyr Sihiýew,16,,normal,RSSSF
+2005-0058,HTTU,Berdimyrat Şamyradow,48,,penalti,RSSSF
+2005-0059,Şagadam,Batyr Şyhiyew,16,,normal,RSSSF
 2005-0059,Şagadam,Andreý Ýegorenkow,60,,normal,RSSSF
 2005-0061,Nisa,Hasmagomet Amaýew,17,,normal,RSSSF
 2005-0061,Nisa,Hasmagomet Amaýew,61,,normal,RSSSF
@@ -1006,8 +1006,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0066,Ahal,Serdar Amanow,14,,contra,RSSSF
 2005-0066,Ahal,Tofik Sukurow,29,,normal,RSSSF
 2005-0066,Ahal,Serdar Garajaýew,55,,normal,RSSSF
-2005-0067,HTTU,Berdimyrat Samyradow,13,,normal,RSSSF
-2005-0067,HTTU,Berdimyrat Samyradow,87,,normal,RSSSF
+2005-0067,HTTU,Berdimyrat Şamyradow,13,,normal,RSSSF
+2005-0067,HTTU,Berdimyrat Şamyradow,87,,normal,RSSSF
 2005-0067,HTTU,Ýazguly Hojageldyýew,17,,normal,RSSSF
 2005-0067,HTTU,Maksim Belyh,25,,normal,RSSSF
 2005-0067,HTTU,Mämmedaly Garadanow,70,,normal,RSSSF
@@ -1029,13 +1029,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0076,HTTU,Abdy Gurbannepesow,2,,normal,RSSSF
 2005-0076,HTTU,Mämmedaly Garadanow,27,,normal,RSSSF
 2005-0076,HTTU,Mämmedaly Garadanow,71,,normal,RSSSF
-2005-0076,HTTU,Berdimyrat Samyradow,40,,normal,RSSSF
-2005-0076,HTTU,Berdimyrat Samyradow,52,,normal,RSSSF
-2005-0076,HTTU,Berdimyrat Samyradow,70,,normal,RSSSF
-2005-0076,HTTU,Berdimyrat Samyradow,80,,penalti,RSSSF
+2005-0076,HTTU,Berdimyrat Şamyradow,40,,normal,RSSSF
+2005-0076,HTTU,Berdimyrat Şamyradow,52,,normal,RSSSF
+2005-0076,HTTU,Berdimyrat Şamyradow,70,,normal,RSSSF
+2005-0076,HTTU,Berdimyrat Şamyradow,80,,penalti,RSSSF
 2005-0077,Köpetdag,Ahmet Allaberdiýew,24,,normal,RSSSF
 2005-0077,Köpetdag,Atamyrat Goçmyradow,34,,normal,RSSSF
-2005-0077,HTTU,Berdimyrat Samyradow,1,,normal,RSSSF
+2005-0077,HTTU,Berdimyrat Şamyradow,1,,normal,RSSSF
 2005-0077,HTTU,Döwlet Baýramow,69,,normal,RSSSF
 2005-0078,Şagadam,Andreý Ýegorenkow,22,,normal,RSSSF
 2005-0078,Şagadam,Andreý Ýegorenkow,57,,normal,RSSSF
@@ -1053,7 +1053,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0083,HTTU,Jumadurdy Meredow,6,,normal,RSSSF
 2005-0083,HTTU,Begly Nurmyradow,22,,normal,RSSSF
 2005-0083,HTTU,Begly Nurmyradow,49,,normal,RSSSF
-2005-0083,HTTU,Berdimyrat Samyradow,78,,normal,RSSSF
+2005-0083,HTTU,Berdimyrat Şamyradow,78,,normal,RSSSF
 2005-0084,Ahal,Anatoliý Frolkow,55,,penalti,RSSSF
 2005-0084,Köpetdag,Batyr Abdyrahmanow,74,,normal,RSSSF
 2005-0085,Turan Daşoguz,Hamza Allomow,17,,normal,RSSSF
@@ -1065,8 +1065,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0089,Şagadam,Dawid Aýrumýan,40,,normal,RSSSF
 2005-0089,Şagadam,Dawid Sarkisow,70,,normal,RSSSF
 2005-0089,Nisa,Guwanç Rejebow,24,,penalti,RSSSF
-2005-0090,HTTU,Berdimyrat Samyradow,36,,normal,RSSSF
-2005-0090,HTTU,Berdimyrat Samyradow,76,,penalti,RSSSF
+2005-0090,HTTU,Berdimyrat Şamyradow,36,,normal,RSSSF
+2005-0090,HTTU,Berdimyrat Şamyradow,76,,penalti,RSSSF
 2005-0090,HTTU,Mämmedaly Garadanow,54,,normal,RSSSF
 2005-0090,HTTU,Mämmedaly Garadanow,68,,normal,RSSSF
 2005-0090,HTTU,Mämmedaly Garadanow,89,,normal,RSSSF
@@ -1078,7 +1078,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0094,Ahal,Ilýas Minhairow,24,,normal,RSSSF
 2005-0095,Nisa,Myrat Baýramow,81,,normal,RSSSF
 2005-0095,HTTU,Azimberdi Gutdanow,34,,normal,RSSSF
-2005-0095,HTTU,Berdimyrat Samyradow,56,,normal,RSSSF
+2005-0095,HTTU,Berdimyrat Şamyradow,56,,normal,RSSSF
 2005-0095,HTTU,Mämmedaly Garadanow,86,,normal,RSSSF
 2005-0095,HTTU,Ýazguly Hojageldyýew,90,1,normal,RSSSF
 2005-0096,Merw,Merdan Nursahatow,53,,penalti,RSSSF
@@ -1125,13 +1125,13 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0111,Şagadam,Rustam Sadykow,47,,normal,RSSSF
 2005-0112,Ahal,Eldar Aliýew,9,,normal,RSSSF
 2005-0112,HTTU,Mämmedaly Garadanow,19,,normal,RSSSF
-2005-0112,HTTU,Berdimyrat Samyradow,49,,normal,RSSSF
-2005-0112,HTTU,Berdimyrat Samyradow,60,,normal,RSSSF
+2005-0112,HTTU,Berdimyrat Şamyradow,49,,normal,RSSSF
+2005-0112,HTTU,Berdimyrat Şamyradow,60,,normal,RSSSF
 2005-0112,HTTU,Azimberdi Gutdanow,70,,normal,RSSSF
 2005-0113,HTTU,Azimberdi Gutdanow,10,,normal,RSSSF
-2005-0113,HTTU,Berdimyrat Samyradow,37,,normal,RSSSF
-2005-0113,HTTU,Berdimyrat Samyradow,77,,penalti,RSSSF
-2005-0113,HTTU,Berdimyrat Samyradow,81,,normal,RSSSF
+2005-0113,HTTU,Berdimyrat Şamyradow,37,,normal,RSSSF
+2005-0113,HTTU,Berdimyrat Şamyradow,77,,penalti,RSSSF
+2005-0113,HTTU,Berdimyrat Şamyradow,81,,normal,RSSSF
 2005-0113,HTTU,Seýitly Çaryýew,40,,contra,RSSSF
 2005-0113,HTTU,Serdar Geldyýew,61,,normal,RSSSF
 2005-0113,Köpetdag,Azat Purliýew,29,,normal,RSSSF
@@ -1147,7 +1147,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0117,Gazçy Gazojak,Nyzam Gurbanow,78,,normal,RSSSF
 2005-0117,Şagadam,Dawid Aýrumýan,41,,normal,RSSSF
 2005-0118,Turan Daşoguz,Hamza Allomow,70,,normal,RSSSF
-2005-0118,HTTU,Berdimyrat Samyradow,24,,normal,RSSSF
+2005-0118,HTTU,Berdimyrat Şamyradow,24,,normal,RSSSF
 2005-0119,Turan Daşoguz,Tahir Orazow,5,,normal,RSSSF
 2005-0119,Turan Daşoguz,Gulmat Saburow,83,,normal,RSSSF
 2005-0119,Turan Daşoguz,Gulmat Saburow,87,,normal,RSSSF
@@ -1166,14 +1166,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0128,Nebitçi,Zarif Eresow,61,,normal,RSSSF
 2005-0128,Nebitçi,Witaliý Alikperow,63,,penalti,RSSSF
 2005-0129,HTTU,Ýazguly Hojageldyýew,15,,normal,RSSSF
-2005-0129,HTTU,Berdimyrat Samyradow,70,,normal,RSSSF
-2005-0129,HTTU,Berdimyrat Samyradow,83,,normal,RSSSF
+2005-0129,HTTU,Berdimyrat Şamyradow,70,,normal,RSSSF
+2005-0129,HTTU,Berdimyrat Şamyradow,83,,normal,RSSSF
 2005-0129,Nisa,Mihail Arusanýan,90,,normal,RSSSF
 2005-0130,Şagadam,Dawid Sargisow,5,,normal,RSSSF
 2005-0130,Şagadam,Rustam Sadykow,14,,normal,RSSSF
 2005-0131,Merw,Oleg Ýuzbasýan,29,,normal,RSSSF
 2005-0131,Merw,Arslan Weliýew,85,,normal,RSSSF
-2005-0131,HTTU,Berdimyrat Samyradow,65,,normal,RSSSF
+2005-0131,HTTU,Berdimyrat Şamyradow,65,,normal,RSSSF
 2005-0132,Nisa,Damar Batyrow,66,,normal,RSSSF
 2005-0133,Nebitçi,Perman Begjanow,13,,normal,RSSSF
 2005-0133,Köpetdag,Ýusup Orazmämmedow,24,,normal,RSSSF
@@ -1211,12 +1211,12 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2005-0144,Nebitçi,Zarif Eresow,88,,normal,RSSSF
 2005-0144,Gazçy Gazojak,Bahtiýar Hojaahmedow,64,,normal,RSSSF
 2006-0003,Turan Daşoguz,Yakup Berdiyew,89,,normal,RSSSF
-2006-0024,Şagadam,Andrey Yegorenkow,2,,normal,RSSSF
+2006-0024,Şagadam,Andreý Ýegorenkow,2,,normal,RSSSF
 2006-0024,Şagadam,Dawid Sarkisow,20,,penalti,RSSSF
 2006-0024,Turan Daşoguz,Amon Razakow,44,,normal,RSSSF
-2006-0025,HTTU,Yazguly Hojageldyyew,44,,normal,RSSSF
+2006-0025,HTTU,Ýazguly Hojageldyýew,44,,normal,RSSSF
 2006-0025,HTTU,Berdimyrat Şamyradow,65,,penalti,RSSSF
-2006-0025,Köpetdag,Azat Purliyew,26,,normal,RSSSF
+2006-0025,Köpetdag,Azat Purliýew,26,,normal,RSSSF
 2006-0026,Merw,Gurbanmuhammet Gurbanmuhammedow,45,,normal,RSSSF
 2006-0027,FK Aşgabat,Şohrat Durdyyew,45,,normal,RSSSF
 2006-0027,FK Aşgabat,Guwanç Rejebow,54,,normal,RSSSF
@@ -1225,9 +1225,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0027,Nisa,Yusup Orazmämmedow,87,,normal,RSSSF
 2006-0028,Nebitçi,Yakup Berdiyew,89,,normal,RSSSF
 2006-0029,Köpetdag,Rustam Sadykow,78,,normal,RSSSF
-2006-0029,Köpetdag,Ahmet Allaberdiyew,85,,normal,RSSSF
+2006-0029,Köpetdag,Ahmet Allaberdiýew,85,,normal,RSSSF
 2006-0031,Merw,Merdan Nursahatow,23,,penalti,RSSSF
-2006-0031,Merw,Hamlet Arustamyan,35,,normal,RSSSF
+2006-0031,Merw,Hamlet Arustamýan,35,,normal,RSSSF
 2006-0031,Merw,Azat Seyidow,89,,normal,RSSSF
 2006-0031,FK Aşgabat,Artur Geworgyan,19,,normal,RSSSF
 2006-0031,FK Aşgabat,Enwer Amannazarow,80,,normal,RSSSF
@@ -1235,7 +1235,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0032,Köpetdag,Gahrymanberdi Çoñkayew,87,,normal,RSSSF
 2006-0033,Nisa,Döwran Seydiyew,25,,normal,RSSSF
 2006-0033,Turan Daşoguz,Hamza Allamow,39,,normal,RSSSF
-2006-0034,Köpetdag,Ahmet Allaberdiyew,70,,normal,RSSSF
+2006-0034,Köpetdag,Ahmet Allaberdiýew,70,,normal,RSSSF
 2006-0034,FK Aşgabat,Enwer Amannazarow,5,,normal,RSSSF
 2006-0034,FK Aşgabat,Enwer Amannazarow,21,,normal,RSSSF
 2006-0035,Turan Daşoguz,Hamza Allamow,5,,normal,RSSSF
@@ -1247,25 +1247,25 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0037,Nebitçi,Oraznepes Orazow,80,,normal,RSSSF
 2006-0038,Turan Daşoguz,Maksut Jabbarow,44,,normal,RSSSF
 2006-0039,Köpetdag,Gahrymanberdi Çoñkayew,43,,normal,RSSSF
-2006-0040,Şagadam,Batyr Şihiyew,70,,normal,RSSSF
+2006-0040,Şagadam,Batyr Şyhiyew,70,,normal,RSSSF
 2006-0042,Köpetdag,Gahrymanberdi Çoñkayew,89,,normal,RSSSF
 2006-0042,Turan Daşoguz,Hamza Allamow,11,,normal,RSSSF
 2006-0043,Nebitçi,Hemra Amanmämmedow,8,,normal,RSSSF
 2006-0043,Nebitçi,Hemra Amanmämmedow,27,,normal,RSSSF
-2006-0043,Nebitçi,Yewgeniy Tkaçenko,10,,normal,RSSSF
+2006-0043,Nebitçi,Ýewgeniý Tkaçenko,10,,normal,RSSSF
 2006-0043,Nebitçi,Perman Begjanow,55,,normal,RSSSF
 2006-0043,Nebitçi,Azat Guljagazow,88,,normal,RSSSF
-2006-0044,HTTU,Yazguly Hojageldiyew,45,,normal,RSSSF
+2006-0044,HTTU,Ýazguly Hojageldyýew,45,,normal,RSSSF
 2006-0044,HTTU,Berdimyrat Şamyradow,65,,normal,RSSSF
 2006-0044,Şagadam,Batyr Şyhiyew,53,,normal,RSSSF
 2006-0045,Köpetdag,Gahrymanberdi Çoñkayew,45,,normal,RSSSF
 2006-0046,Merw,Begenç Alamow,54,,normal,RSSSF
-2006-0046,Merw,Oleg Yuzbaşyan,75,,normal,RSSSF
+2006-0046,Merw,Oleg Ýuzbasýan,75,,normal,RSSSF
 2006-0046,Nebitçi,Perman Begjanow,52,,normal,RSSSF
 2006-0047,FK Aşgabat,Mergengylyç Galandarow,58,,normal,RSSSF
 2006-0048,Turan Daşoguz,Tahir Orazow,55,,normal,RSSSF
 2006-0048,HTTU,Berdimyrat Şamyradow,1,,normal,RSSSF
-2006-0048,HTTU,Yazguly Hojageldiyew,60,,normal,RSSSF
+2006-0048,HTTU,Ýazguly Hojageldyýew,60,,normal,RSSSF
 2006-0049,Şagadam,Gurbangeldi Annagulyyew,47,,normal,RSSSF
 2006-0050,Köpetdag,Gahrymanberdi Çoñkayew,44,,penalti,RSSSF
 2006-0050,Köpetdag,Gahrymanberdi Çoñkayew,64,,normal,RSSSF
@@ -1274,18 +1274,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0050,HTTU,Mämmedaly Garadanow,23,,normal,RSSSF
 2006-0051,FK Aşgabat,Perhat Podarow,75,,normal,RSSSF
 2006-0052,Nisa,Begenç Hangeldiyew,68,,normal,RSSSF
-2006-0052,Merw,Oleg Yuzbaşyan,42,,normal,RSSSF
-2006-0053,Köpetdag,Ahmet Allaberdiyew,22,,normal,RSSSF
+2006-0052,Merw,Oleg Ýuzbasýan,42,,normal,RSSSF
+2006-0053,Köpetdag,Ahmet Allaberdiýew,22,,normal,RSSSF
 2006-0054,HTTU,Maksim Belyh,,,normal,RSSSF
 2006-0055,FK Aşgabat,Azat Muhadow,44,,normal,RSSSF
 2006-0056,Nebitçi,Rahmanguly Bayliyew,31,,penalti,RSSSF
 2006-0056,Nebitçi,Yakup Berdiyew,55,,normal,RSSSF
 2006-0056,Turan Daşoguz,Maksut Jabbarow,83,,normal,RSSSF
 2006-0058,Köpetdag,Parahat Annabediyew,61,,normal,RSSSF
-2006-0058,Köpetdag,Ahmet Allaberdiyew,66,,normal,RSSSF
+2006-0058,Köpetdag,Ahmet Allaberdiýew,66,,normal,RSSSF
 2006-0058,Köpetdag,Gahrymanberdi Çoñkayew,90,,normal,RSSSF
-2006-0058,Şagadam,Andrey Yegorenkow,51,,normal,RSSSF
-2006-0059,HTTU,Döwlet Bayramow,76,,normal,RSSSF
+2006-0058,Şagadam,Andreý Ýegorenkow,51,,normal,RSSSF
+2006-0059,HTTU,Döwlet Baýramow,76,,normal,RSSSF
 2006-0059,Nebitçi,Hojaahmet Arazow,3,,normal,RSSSF
 2006-0059,Nebitçi,Hojaahmet Arazow,70,,normal,RSSSF
 2006-0060,Turan Daşoguz,Hamza Allamow,3,,normal,RSSSF
@@ -1297,10 +1297,10 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0061,FK Aşgabat,Parahat Meredow,90,,normal,RSSSF
 2006-0061,FK Aşgabat,Perhat Podarow,38,,normal,RSSSF
 2006-0066,HTTU,Guwanç Hangeldiyew,30,,normal,RSSSF
-2006-0066,HTTU,Yazguly Hojageldiyew,54,,penalti,RSSSF
-2006-0066,HTTU,Yazguly Hojageldiyew,90,,penalti,RSSSF
+2006-0066,HTTU,Ýazguly Hojageldyýew,54,,penalti,RSSSF
+2006-0066,HTTU,Ýazguly Hojageldyýew,90,,penalti,RSSSF
 2006-0066,HTTU,Mämmedaly Garadanow,82,,normal,RSSSF
-2006-0066,Merw,Oleg Yuzbaşyan,85,,normal,RSSSF
+2006-0066,Merw,Oleg Ýuzbasýan,85,,normal,RSSSF
 2006-0067,Turan Daşoguz,Hamza Allamow,76,,penalti,RSSSF
 2006-0067,Turan Daşoguz,Hamza Allamow,85,,normal,RSSSF
 2006-0067,Turan Daşoguz,Nuraddin Hapizow,83,,normal,RSSSF
@@ -1319,14 +1319,14 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2006-0071,Köpetdag,Maksat Hojagulyyew,90,,normal,RSSSF
 2006-0072,Nebitçi,Rahmanguly Bayliyew,70,,normal,RSSSF
 2006-0073,Merw,Gurbanmuhammet Gurbanmuhammedow,6,,normal,RSSSF
-2006-0073,Merw,Oleg Yuzbaşyan,34,,normal,RSSSF
+2006-0073,Merw,Oleg Ýuzbasýan,34,,normal,RSSSF
 2006-0074,HTTU,Mämmedaly Garadanow,12,,normal,RSSSF
 2006-0074,HTTU,Mämmedaly Garadanow,48,,normal,RSSSF
-2006-0074,HTTU,Yazguly Hojageldiyew,58,,penalti,RSSSF
-2006-0074,Turan Daşoguz,Aleksandr Yermilow,60,,normal,RSSSF
+2006-0074,HTTU,Ýazguly Hojageldyýew,58,,penalti,RSSSF
+2006-0074,Turan Daşoguz,Aleksandr Ýermilow,60,,normal,RSSSF
 2006-0075,Nebitçi,Azat Guljagazow,12,,penalti,RSSSF
-2006-0076,Köpetdag,Ahmet Allaberdiyew,43,,normal,RSSSF
-2006-0076,Köpetdag,Ahmet Allaberdiyew,60,,normal,RSSSF
+2006-0076,Köpetdag,Ahmet Allaberdiýew,43,,normal,RSSSF
+2006-0076,Köpetdag,Ahmet Allaberdiýew,60,,normal,RSSSF
 2006-0076,Nisa,Yusup Orazmämmedow,51,,normal,RSSSF
 2006-0077,Şagadam,Aleksandr Boliyan,90,2,normal,RSSSF
 2007-0001,HTTU,Mämmedaly Garadanow,21,,normal,RSSSF
@@ -1365,7 +1365,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0014,Nebitçi,Hemra Amanmämmedow,54,,normal,RSSSF
 2007-0015,HTTU,Mämmedaly Garadanow,39,,normal,RSSSF
 2007-0015,HTTU,Mämmedaly Garadanow,70,,normal,RSSSF
-2007-0015,HTTU,Ýazguly Hojageldiýew,58,,normal,RSSSF
+2007-0015,HTTU,Ýazguly Hojageldyýew,58,,normal,RSSSF
 2007-0016,Nebitçi,Perman Begjanow,75,,normal,RSSSF
 2007-0018,Turan Daşoguz,Hamza Allamow,53,,normal,RSSSF
 2007-0019,Nebitçi,Zarif Ereşow,8,,normal,RSSSF
@@ -1922,7 +1922,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2026-0057,Arkadag,Meýlis Diniýew,62,,normal,RSSSF
 2026-0057,Arkadag,Meýlis Diniýew,66,,normal,RSSSF
 2026-0057,Arkadag,Baýram Ataýew,77,,normal,RSSSF
-2026-0057,Arkadag,Arzuwguly Sapargulyýew,82,,normal,RSSSF
+2026-0057,Arkadag,Arzuwguly Sapargulýyew,82,,normal,RSSSF
 2026-0057,Arkadag,Yhlas Toýjanow,87,,normal,RSSSF
 2026-0058,Ahal,Suleýman Mirzoýew,11,,normal,RSSSF
 2026-0058,Ahal,Suleýman Mirzoýew,16,,normal,RSSSF

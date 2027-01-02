@@ -183,7 +183,7 @@ entrou em 30/12/2026 pela decisão do Guilherme (D-285).
 - Formato: pontos corridos, 9 clubes.
 - Jogos: RSSSF.
 - o Asudalyk desistiu antes do campeonato (RSSSF: "apparently withdrew").
-- Artilheiro: Berdimyrat Samyradow (HTTU), 30.
+- Artilheiro: Berdimyrat Şamyradow (HTTU), 30.
 
 ### 2006
 

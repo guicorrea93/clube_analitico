@@ -20,6 +20,10 @@ coleta/vie-1/importar.py.
 - Rebaixados (revisão de 30/12/2026): "Relegation play-off" (com ou sem hífen) não é rebaixamento; o "Relegated: X" de
   depois da tabela e os provados por outra fonte (explicacoes.REBAIXADO) contam.
 - Classificação: a tabela final da RSSSF, com o campeão em cima.
+- D-313 (02/01/2027, RC5-595): as grafias do mesmo jogador nos gols (com e sem as letras turcomenas, a transliteração
+  i/y, o ponto) viram uma só no mesmo clube e temporada e, entre temporadas, no mesmo clube em temporadas seguidas
+  (grafias_jogadores; fica a com as letras turcomenas, depois a mais usada); o artilheiro da lista (ARTILHEIRO) vai na
+  mesma grafia (2005: Berdimyrat Şamyradow, como no HTTU de 2006 e na Wikipédia en).
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
 
@@ -31,6 +35,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -685,6 +690,50 @@ def nome_oficial(tp: str, titulos: dict[str, str]) -> str:
     return f"Ýokary Liga {tp}"
 
 
+# D-313 (02/01/2027; RC5-595): as grafias do mesmo jogador (acento e letras turcomenas, hífen, apóstrofo, ponto, espaço,
+# maiúscula, transliteração i/y) viram uma só no mesmo clube e na mesma temporada e, entre temporadas, só no mesmo clube
+# em temporadas seguidas; a que fica: a com mais letras turcomenas (com diacrítico), depois a mais usada, depois a mais
+# longa
+_TR_GRAFIA = str.maketrans({"ý": "y", "Ý": "Y", "ı": "i", "ñ": "n", "ň": "n", "Ň": "N"})
+
+
+def _chave_grafia(nome: str) -> str:
+    s = unicodedata.normalize("NFKD", nome.translate(_TR_GRAFIA)).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[\s.\-'’`]+", "", s).replace("i", "y").replace("j", "y")
+
+
+def grafias_jogadores(res: list[dict]) -> dict[tuple, str]:
+    """Troca, nos gols de todas as edições, cada grafia pela que fica (D-313) e devolve {(temporada, clube, grafia):
+    a que fica} das trocadas (para o artilheiro da lista da página)."""
+    ordem = [r["tp"] for r in res]
+    cont: dict = defaultdict(Counter)   # (temporada, clube, chave) -> {grafia: gols}
+    for r in res:
+        for j in r["jogos"]:
+            for g in j.get("gols") or []:
+                cont[(r["tp"], g["clube"], _chave_grafia(g["jogador"]))][g["jogador"]] += 1
+    pai = {k: k for k in cont}
+
+    def raiz(k):
+        while pai[k] != k:
+            pai[k] = pai[pai[k]]
+            k = pai[k]
+        return k
+    for (tp, cl, ch) in cont:   # o mesmo clube na temporada seguinte
+        i = ordem.index(tp)
+        if i + 1 < len(ordem) and (ordem[i + 1], cl, ch) in cont:
+            pai[raiz((tp, cl, ch))] = raiz((ordem[i + 1], cl, ch))
+    grupos: dict = defaultdict(Counter)
+    for k, c in cont.items():
+        grupos[raiz(k)].update(c)
+    fica = {k: max(c, key=lambda n: (sum(1 for ch in n if ord(ch) > 127), c[n], len(n), n)) for k, c in grupos.items()}
+    troca = {(k[0], k[1], n): fica[raiz(k)] for k, c in cont.items() for n in c if n != fica[raiz(k)]}
+    for r in res:
+        for j in r["jogos"]:
+            for g in j.get("gols") or []:
+                g["jogador"] = troca.get((r["tp"], g["clube"], g["jogador"]), g["jogador"])
+    return troca
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     PACOTE.mkdir(parents=True, exist_ok=True)
@@ -699,6 +748,7 @@ def main() -> None:
     for r in res:
         if r["of"].get("vice_motivo"):
             r["obs"].append("vice: " + r["of"]["vice_motivo"])
+    grafia = grafias_jogadores(res)   # D-313: uma grafia por jogador (RC5-595)
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -824,8 +874,8 @@ def main() -> None:
                                     "derrotas", "gols_pro", "gols_contra", "pontos", "fonte"], pu_l)
     # o artilheiro pela lista da página, onde a soma dos gols com autor fica abaixo (explicacoes.ARTILHEIRO)
     for tp_a, (jog, clu, n_a, fonte_a) in ARTILHEIRO.items():
-        ar_l = [a for a in ar_l if a["temporada"] != tp_a] + [{"temporada": tp_a, "jogador": jog, "clube": clu, "gols": n_a,
-                                                                "fonte": fonte_a}]
+        ar_l = [a for a in ar_l if a["temporada"] != tp_a] + [{"temporada": tp_a, "jogador": grafia.get((tp_a, clu, jog), jog),
+                                                                "clube": clu, "gols": n_a, "fonte": fonte_a}]
     # a 2ª fonte que confere o artilheiro (D-75: duas fontes que se conferem; explicacoes.ARTILHEIRO_CONFERE)
     for a in ar_l:
         if a["temporada"] in ARTILHEIRO_CONFERE:
