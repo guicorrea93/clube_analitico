@@ -39,7 +39,7 @@ from campeoes import NOTA_ANTES_DA_GUERRA, lista  # noqa: E402
 from clubes_hkg import CLUBES, clube  # noqa: E402
 from explicacoes import AWD, AWD_SEM_GOLS, CONSERTA_TEXTO, JOGO_CORRIGE, LINHAS_EXTRA, LISTA_WIKI, TABELA_RSSSF, VICE  # noqa: E402
 from explicacoes import NAO_REBAIXADO, REBAIXADO  # noqa: E402
-from explicacoes import ARTILHEIRO, ARTILHEIRO_CONFERE, TM_DATAS, WIKI_CORRIGE  # noqa: E402
+from explicacoes import ARTILHEIRO, ARTILHEIRO_CONFERE, GRAFIA_UMA_LETRA, TM_DATAS, WIKI_CORRIGE  # noqa: E402
 from ler_rsssf import anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -882,12 +882,25 @@ def main() -> None:
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
         tm_datas(tp, r)
+        n_ast = 0
+        for j in r["jogos"]:   # RC5-667: o "*" do começo do nome (o marcador de lista das caixas de jogo da Wikipédia)
+            for g in j.get("gols") or []:
+                if (g.get("jogador") or "").startswith("*"):
+                    g["jogador"] = g["jogador"].lstrip("*").strip()
+                    n_ast += 1
         n1, n2 = grafias(r["jogos"])
-        if n1 or n2:
+        for j in r["jogos"]:   # RC5-667: as grafias a uma letra do mesmo jogador (explicacoes.GRAFIA_UMA_LETRA)
+            for g in j.get("gols") or []:
+                g["jogador"] = GRAFIA_UMA_LETRA.get((tp, g["clube"], g.get("jogador")), g.get("jogador"))
+        n_d1 = sum(1 for (t, _, _) in GRAFIA_UMA_LETRA if t == tp)
+        if n1 or n2 or n_d1:
             r["obs"].append("autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): " + "; ".join(
                 t for t in (f"{n1} que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada)" if n1 else "",
                             f"{n2} com só o sobrenome, que fica com o nome do único com aquele sobrenome no clube" if n2
-                            else "") if t))
+                            else "", f"{n_d1} a uma letra, a letra trocada (fica a mais usada)" if n_d1 else "") if t))
+        if n_ast:
+            r["obs"].append(f"autores: {n_ast} gols com o \"*\" do começo do nome tirado (o marcador de lista das caixas de "
+                            "jogo da Wikipédia)")
         ed_l[-1]["observacao"] = "; ".join(r["obs"])   # (com as notas do transfermarkt e das grafias)
         # (a data e a rodada de antes, quando vieram de outra fonte depois: "data_ordem", "rodada_ordem"; os ids não mudam)
         jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], (j["data_ordem"] if "data_ordem" in j

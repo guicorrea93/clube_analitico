@@ -781,6 +781,7 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - autores dos gols de 74 jogo(s) pelas caixas de jogo do artigo da Wikipédia (246 gols).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 3 a uma letra, a letra trocada (fica a mais usada).
 - Wikipédia: 90 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 85 placares iguais, 0 diferentes.
 - Artilheiro: Tales Schutz (South China), 17.
@@ -847,7 +848,7 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 84 jogo(s) pelas caixas de jogo do artigo da Wikipédia (317 gols).
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada); 1 a uma letra, a letra trocada (fica a mais usada).
 - ogol: 90 placares iguais, 0 diferentes.
 - Wikipédia: 90 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 90 placares iguais, 0 diferentes.
@@ -860,6 +861,7 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - o Tuen Mun e o Happy Valley foram excluídos em janeiro de 2014 e os jogos deles foram anulados (RSSSF: "excluded; all results annulled"): ficam fora da tabela e dos jogos; o "Season Playoff" das vagas da Ásia fica fora.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 73 jogo(s) pelas caixas de jogo do artigo da Wikipédia (264 gols).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 3 a uma letra, a letra trocada (fica a mais usada).
 - ogol: 90 placares iguais, 0 diferentes.
 - Wikipédia: 89 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 90 placares iguais, 0 diferentes.
@@ -915,7 +917,7 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 85 jogo(s) pelas caixas de jogo do artigo da Wikipédia (325 gols).
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada); 1 a uma letra, a letra trocada (fica a mais usada).
 - ogol: 90 placares iguais, 0 diferentes.
 - Wikipédia: 90 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 90 placares iguais, 0 diferentes.
@@ -961,7 +963,8 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 85 jogo(s) pelas caixas de jogo do artigo da Wikipédia (286 gols).
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 5 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 a uma letra, a letra trocada (fica a mais usada).
+- autores: 10 gols com o "*" do começo do nome tirado (o marcador de lista das caixas de jogo da Wikipédia).
 - ogol: 90 placares iguais, 0 diferentes.
 - Wikipédia: 90 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 90 placares iguais, 0 diferentes.
@@ -973,7 +976,7 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 31 jogo(s) pelas caixas de jogo do artigo da Wikipédia (110 gols).
-- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 11 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
+- autores: 51 gols com o "*" do começo do nome tirado (o marcador de lista das caixas de jogo da Wikipédia).
 - ogol: 109 placares iguais, 0 diferentes.
 - Wikipédia: 109 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 32 placares iguais, 0 diferentes.

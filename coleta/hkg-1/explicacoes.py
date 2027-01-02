@@ -140,8 +140,9 @@ ARTILHEIRO: dict = {
                  " (丹恩奴域, 17) e com a Wikipédia en"),
                 ("Everton", "Lee Man", 17, "soma dos gols com autor (286 de 286, com a grafia \"*Everton\" junta); "
                                            "confere com " + _ZH_PREM + " (艾華頓, 17) e com a Wikipédia en (Everton Camargo)"),
-                ("Mingazov", "Kitchee", 17, _EN_ZH.format(zh=_ZH_PREM) + ": Ruslan Mingazov / 明加索夫, 17; a soma dos gols "
-                                                                          "com autor dá 14 (286 de 286)")],
+                ("Mingazov", "Kitchee", 17, "soma dos gols com autor (286 de 286, com a grafia \"Mingazow\" junta; RC5-667); "
+                                            "confere com " + _ZH_PREM + " (明加索夫, 17) e com a tabela \"Top scorers\" da "
+                                            "Wikipédia en (Ruslan Mingazov, 17)")],
 }
 
 # linhas da tabela da RSSSF sem as vitórias, os empates e as derrotas: temporada -> [(posição, nome, jogos, v, e, d, gols
@@ -193,4 +194,21 @@ NAO_REBAIXADO: dict = {
     "2012/13": {"Metro Gallery": "seria rebaixado (abaixo da linha de corte); ficou pela ampliação da liga (RSSSF hk2013: "
                                  "\"NB: Yokohama FC not relegated as top level extended to 12 clubs\"; o Yokohama FC é o "
                                  "Metro Gallery)"},
+}
+
+# RC5-667 (recado 3 da revisão de 02/01/2027; D-313, regra comum d): as grafias a uma letra do mesmo jogador no mesmo
+# clube e temporada (erros de digitação das caixas de jogo da Wikipédia), aplicadas depois da junção automática
+# (importar.grafias, que vem depois de tirar o "*" do começo do nome). Fica a grafia mais usada; no empate, a sem erro de
+# digitação. Exceção: no Hong Kong 08 de 2006/07 fica "Au Yeung Yiu Chung" (1 gol), e não "Au Yeung Yiu Chungg" (2), a
+# letra dobrada (o romanizado cantonês não termina em "ngg"). (temporada, clube, grafia) -> grafia que fica
+GRAFIA_UMA_LETRA: dict = {
+    ("2006/07", "Citizen (Hong Kong)", "Ju Yingxhi"): "Ju Yingzhi",
+    ("2006/07", "Hong Kong 08", "Au Yeung Yiu Chungg"): "Au Yeung Yiu Chung",
+    ("2006/07", "Kitchee", "Wilfed Ndzedzeni Bamnjo"): "Wilfred Ndzedzeni Bamnjo",
+    ("2012/13", "Citizen (Hong Kong)", "Featus"): "Festus",
+    ("2013/14", "Citizen (Hong Kong)", "Makamura"): "Nakamura",
+    ("2013/14", "Kitchee", "Beloncoso"): "Belencoso",
+    ("2013/14", "South China", "Weijl"): "Weiji",
+    ("2018/19", "Tai Po", "Satori"): "Sartori",
+    ("2022/23", "Kitchee", "Mingazow"): "Mingazov",   # (com ele a soma dá 17, o artilheiro das Wikipédias en e zh)
 }

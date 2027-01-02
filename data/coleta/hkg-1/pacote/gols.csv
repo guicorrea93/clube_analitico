@@ -183,7 +183,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200607-0018,Kitchee,Gao Wen,13,,normal,Wikipédia
 200607-0018,Kitchee,Gao Wen,76,,normal,Wikipédia
 200607-0018,Kitchee,Kwok Yue Hung,88,,normal,Wikipédia
-200607-0019,Hong Kong 08,Au Yeung Yiu Chungg,37,,normal,Wikipédia
+200607-0019,Hong Kong 08,Au Yeung Yiu Chung,37,,normal,Wikipédia
 200607-0019,Citizen (Hong Kong),Yuan Yang,36,,normal,Wikipédia
 200607-0019,Citizen (Hong Kong),Chao Pengfei,43,,normal,Wikipédia
 200607-0020,Sun Hei,Lo Chi Kwan,51,,normal,Wikipédia
@@ -199,11 +199,11 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200607-0023,South China,Detinho,76,,normal,Wikipédia
 200607-0023,Sun Hei,Marico Gabriel Anacleto,40,,normal,Wikipédia
 200607-0023,Sun Hei,Kyle Jordan,48,,normal,Wikipédia
-200607-0024,Hong Kong 08,Au Yeung Yiu Chungg,36,,normal,Wikipédia
+200607-0024,Hong Kong 08,Au Yeung Yiu Chung,36,,normal,Wikipédia
 200607-0024,Hong Kong FC,Lawrence Chimezie,4,,normal,Wikipédia
 200607-0024,Hong Kong FC,Jaimes Mckee,80,,normal,Wikipédia
 200607-0025,Kitchee,Kwok Yue Hung,36,,normal,Wikipédia
-200607-0025,Kitchee,Wilfed Ndzedzeni Bamnjo,45,,normal,Wikipédia
+200607-0025,Kitchee,Wilfred Ndzedzeni Bamnjo,45,,normal,Wikipédia
 200607-0025,Kitchee,Darko Rakocevic,80,,normal,Wikipédia
 200607-0025,Rangers (Hong Kong),Godfred Karikari,42,,normal,Wikipédia
 200607-0025,Rangers (Hong Kong),Godfred Karikari,63,,normal,Wikipédia
@@ -272,7 +272,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 200607-0046,South China,Tales Schutz,88,,penalti,Wikipédia
 200607-0048,Happy Valley,Sham Kwok Keung,39,,normal,Wikipédia
 200607-0048,Happy Valley,Sham Kwok Keung,54,,normal,Wikipédia
-200607-0050,Citizen (Hong Kong),Ju Yingxhi,14,,normal,Wikipédia
+200607-0050,Citizen (Hong Kong),Ju Yingzhi,14,,normal,Wikipédia
 200607-0050,Citizen (Hong Kong),Delphin Tshibanda Tshibangu,40,,normal,Wikipédia
 200607-0050,Lanwa,Zhang Yu,9,,normal,Wikipédia
 200607-0050,Lanwa,Aldo Arsenio Villalba Torres,86,,normal,Wikipédia
@@ -1808,7 +1808,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201213-0049,Rangers (Hong Kong),Giovane,57,,normal,Wikipédia
 201213-0049,Rangers (Hong Kong),Giovane,90,5,normal,Wikipédia
 201213-0049,Rangers (Hong Kong),Cheng King Ho,86,,normal,Wikipédia
-201213-0049,Citizen (Hong Kong),Featus,35,,normal,Wikipédia
+201213-0049,Citizen (Hong Kong),Festus,35,,normal,Wikipédia
 201213-0049,Citizen (Hong Kong),Sham Kwok Keung,79,,normal,Wikipédia
 201213-0049,Citizen (Hong Kong),Sham Kwok Keung,81,,normal,Wikipédia
 201213-0050,Kitchee,Jordi,2,,normal,Wikipédia
@@ -1961,7 +1961,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201314-0004,Sun Hei,Lugo,44,,normal,Wikipédia
 201314-0004,Sun Hei,Bouet,46,,normal,Wikipédia
 201314-0005,Kitchee,Beto,43,,contra,Wikipédia
-201314-0005,Kitchee,Beloncoso,43,,normal,Wikipédia
+201314-0005,Kitchee,Belencoso,43,,normal,Wikipédia
 201314-0005,Kitchee,Jordi,57,,penalti,Wikipédia
 201314-0006,Hong Kong Pegasus,Miović,18,,normal,Wikipédia
 201314-0006,Hong Kong Pegasus,Miović,61,,normal,Wikipédia
@@ -2186,7 +2186,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201314-0071,Yuen Long,Souza,30,,normal,Wikipédia
 201314-0071,Citizen (Hong Kong),Fernando,90,,normal,Wikipédia
 201314-0072,Southern District,Chow Ka Wa,71,,normal,Wikipédia
-201314-0072,South China,Weijl,20,,normal,Wikipédia
+201314-0072,South China,Weiji,20,,normal,Wikipédia
 201314-0073,Kitchee,Dani,7,,normal,Wikipédia
 201314-0073,Kitchee,Lam Ka Wai,90,1,normal,Wikipédia
 201314-0074,Yuen Long,Souza,57,,normal,Wikipédia
@@ -2194,7 +2194,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201314-0075,Metro Gallery,Leung Nok Hang,46,,normal,Wikipédia
 201314-0075,Metro Gallery,Tse Tak Him,78,,contra,Wikipédia
 201314-0075,Citizen (Hong Kong),Stefan,57,,normal,Wikipédia
-201314-0075,Citizen (Hong Kong),Makamura,85,,normal,Wikipédia
+201314-0075,Citizen (Hong Kong),Nakamura,85,,normal,Wikipédia
 201314-0076,Kitchee,Cascón,74,,penalti,Wikipédia
 201314-0076,South China,Dhiego,62,,penalti,Wikipédia
 201314-0077,Citizen (Hong Kong),Festus,66,,penalti,Wikipédia
@@ -3139,7 +3139,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 201819-0052,R&F (Hong Kong),Déblé,81,,normal,Wikipédia
 201819-0053,Tai Po,Sandro,2,,normal,Wikipédia
 201819-0053,Tai Po,Sandro,62,,normal,Wikipédia
-201819-0053,Tai Po,Satori,90,,penalti,Wikipédia
+201819-0053,Tai Po,Sartori,90,,penalti,Wikipédia
 201819-0054,Dreams (Hong Kong),Gondra,26,,normal,Wikipédia
 201819-0054,Dreams (Hong Kong),Gondra,49,,penalti,Wikipédia
 201819-0054,Dreams (Hong Kong),Gondra,65,,normal,Wikipédia
@@ -3695,18 +3695,18 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202223-0009,Lee Man,Gavilán,75,,normal,Wikipédia
 202223-0010,Kitchee,Cleiton,10,,normal,Wikipédia
 202223-0010,Kitchee,Poon Pui Hin,12,,normal,Wikipédia
-202223-0010,Kitchee,Mingazow,35,,normal,Wikipédia
-202223-0010,Kitchee,Mingazow,51,,normal,Wikipédia
-202223-0010,Kitchee,Mingazow,82,,normal,Wikipédia
+202223-0010,Kitchee,Mingazov,35,,normal,Wikipédia
+202223-0010,Kitchee,Mingazov,51,,normal,Wikipédia
+202223-0010,Kitchee,Mingazov,82,,normal,Wikipédia
 202223-0010,Kitchee,Fernando,45,4,normal,Wikipédia
 202223-0010,Kitchee,Manias,84,,normal,Wikipédia
-202223-0011,Hong Kong FC,*Maciel,70,,normal,Wikipédia
-202223-0012,Tai Po,*Dujardin,9,,contra,Wikipédia
+202223-0011,Hong Kong FC,Maciel,70,,normal,Wikipédia
+202223-0012,Tai Po,Dujardin,9,,contra,Wikipédia
 202223-0012,Tai Po,Khan,66,,normal,Wikipédia
 202223-0012,Tai Po,Chan Hiu Fung,75,,normal,Wikipédia
 202223-0012,Tai Po,Paulinho,78,,normal,Wikipédia
-202223-0013,Eastern (Hong Kong),*Gondra,21,,normal,Wikipédia
-202223-0013,Eastern (Hong Kong),*Gondra,45,4,normal,Wikipédia
+202223-0013,Eastern (Hong Kong),Gondra,21,,normal,Wikipédia
+202223-0013,Eastern (Hong Kong),Gondra,45,4,normal,Wikipédia
 202223-0013,Eastern (Hong Kong),Wu Chun Ming,33,,normal,Wikipédia
 202223-0013,Eastern (Hong Kong),Kozubayev,45,,normal,Wikipédia
 202223-0014,Eastern (Hong Kong),Sun Ming Him,27,,normal,Wikipédia
@@ -3944,25 +3944,25 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202223-0090,Eastern (Hong Kong),Kozubayev,29,,normal,Wikipédia
 202223-0090,Eastern (Hong Kong),Sun Ming Him,76,,normal,Wikipédia
 202223-0090,Eastern (Hong Kong),Sun Ming Him,90,5,penalti,Wikipédia
-202324-0001,Kitchee,*Juninho,32,,normal,Wikipédia
-202324-0001,Kitchee,*Juninho,74,,normal,Wikipédia
+202324-0001,Kitchee,Juninho,32,,normal,Wikipédia
+202324-0001,Kitchee,Juninho,74,,normal,Wikipédia
 202324-0001,Kitchee,Mikael,71,,penalti,Wikipédia
-202324-0002,Resources Capital,*Ribeiro,67,,normal,Wikipédia
-202324-0002,North District,*Matheus,90,,normal,Wikipédia
-202324-0003,Eastern (Hong Kong),*Gondra,17,,normal,Wikipédia
+202324-0002,Resources Capital,Ribeiro,67,,normal,Wikipédia
+202324-0002,North District,Matheus,90,,normal,Wikipédia
+202324-0003,Eastern (Hong Kong),Gondra,17,,normal,Wikipédia
 202324-0003,Eastern (Hong Kong),Wong Ho Chun,36,,normal,Wikipédia
 202324-0003,Eastern (Hong Kong),Kozubayev,58,,normal,Wikipédia
-202324-0004,Sham Shui Po,*Tang Tsz Kwan,70,,normal,Wikipédia
-202324-0004,Southern District,*Goiano,20,,normal,Wikipédia
+202324-0004,Sham Shui Po,Tang Tsz Kwan,70,,normal,Wikipédia
+202324-0004,Southern District,Goiano,20,,normal,Wikipédia
 202324-0004,Southern District,Pereira,30,,normal,Wikipédia
 202324-0004,Southern District,Chan Ching Him,57,,contra,Wikipédia
 202324-0004,Southern District,Awal,83,,normal,Wikipédia
-202324-0005,Tai Po,*Chan Siu Kwan,41,,normal,Wikipédia
+202324-0005,Tai Po,Chan Siu Kwan,41,,normal,Wikipédia
 202324-0006,Southern District,Awal,17,,normal,Wikipédia
 202324-0006,Southern District,Kessi,25,,normal,Wikipédia
 202324-0006,Southern District,Sasaki,53,,normal,Wikipédia
 202324-0006,Southern District,Pereira,61,,normal,Wikipédia
-202324-0007,Resources Capital,*Ribeiro,49,,penalti,Wikipédia
+202324-0007,Resources Capital,Ribeiro,49,,penalti,Wikipédia
 202324-0007,Lee Man,Everton,32,,normal,Wikipédia
 202324-0007,Lee Man,Anier,36,,normal,Wikipédia
 202324-0007,Lee Man,Paulinho,45,2,normal,Wikipédia
@@ -3975,74 +3975,74 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202324-0008,Rangers (Hong Kong),Okamoto,53,,normal,Wikipédia
 202324-0008,Rangers (Hong Kong),Kanda,74,,normal,Wikipédia
 202324-0008,Rangers (Hong Kong),Kanda,90,2,penalti,Wikipédia
-202324-0009,Kitchee,*Kim Shin-wook,14,,normal,Wikipédia
-202324-0009,Kitchee,*Kim Shin-wook,21,,normal,Wikipédia
-202324-0009,Kitchee,*Kim Shin-wook,24,,penalti,Wikipédia
+202324-0009,Kitchee,Kim Shin-wook,14,,normal,Wikipédia
+202324-0009,Kitchee,Kim Shin-wook,21,,normal,Wikipédia
+202324-0009,Kitchee,Kim Shin-wook,24,,penalti,Wikipédia
 202324-0009,Kitchee,Tan Chun Lok,16,,normal,Wikipédia
 202324-0009,Kitchee,Mingazov,27,,normal,Wikipédia
 202324-0009,Kitchee,Mikael,30,,normal,Wikipédia
 202324-0009,Kitchee,Sartori,55,,normal,Wikipédia
 202324-0009,Kitchee,Brown,72,,contra,Wikipédia
-202324-0011,Sham Shui Po,*N. Benavides,10,,normal,Wikipédia
-202324-0011,North District,*Matheus,4,,normal,Wikipédia
+202324-0011,Sham Shui Po,N. Benavides,10,,normal,Wikipédia
+202324-0011,North District,Matheus,4,,normal,Wikipédia
 202324-0011,North District,Wong Wai Kwok,77,,normal,Wikipédia
 202324-0011,North District,Wong Wai Kwok,90,4,normal,Wikipédia
 202324-0011,North District,Lo Kong Wai,88,,normal,Wikipédia
-202324-0012,Tai Po,*Chan Siu Kwan,90,4,normal,Wikipédia
+202324-0012,Tai Po,Chan Siu Kwan,90,4,normal,Wikipédia
 202324-0013,Lee Man,Anier,27,,normal,Wikipédia
 202324-0013,Lee Man,Anier,71,,penalti,Wikipédia
 202324-0013,Lee Man,Everton,44,,normal,Wikipédia
 202324-0013,Lee Man,Paulinho,90,9,normal,Wikipédia
-202324-0013,Kitchee,*Juninho,42,,normal,Wikipédia
-202324-0014,Hong Kong FC,*Johns,16,,normal,Wikipédia
-202324-0015,Lee Man,*Wong Wai,36,,normal,Wikipédia
+202324-0013,Kitchee,Juninho,42,,normal,Wikipédia
+202324-0014,Hong Kong FC,Johns,16,,normal,Wikipédia
+202324-0015,Lee Man,Wong Wai,36,,normal,Wikipédia
 202324-0015,Lee Man,Ángel,44,,normal,Wikipédia
 202324-0015,Lee Man,Gil,55,,normal,Wikipédia
 202324-0015,Lee Man,Paulinho,67,,normal,Wikipédia
 202324-0015,Lee Man,Everton,82,,normal,Wikipédia
-202324-0016,Kitchee,*Scott,7,,normal,Wikipédia
+202324-0016,Kitchee,Scott,7,,normal,Wikipédia
 202324-0016,Kitchee,Jantscher,62,,normal,Wikipédia
 202324-0018,Southern District,Pereira,14,,normal,Wikipédia
 202324-0018,Southern District,Pereira,45,1,normal,Wikipédia
 202324-0018,Southern District,Kessi,31,,normal,Wikipédia
 202324-0018,Southern District,Kessi,90,7,normal,Wikipédia
-202324-0018,Resources Capital,*Okamura,8,,normal,Wikipédia
+202324-0018,Resources Capital,Okamura,8,,normal,Wikipédia
 202324-0019,Eastern (Hong Kong),Baffoe,35,,normal,Wikipédia
 202324-0019,Eastern (Hong Kong),Ma Hei Wai,68,,normal,Wikipédia
-202324-0019,Sham Shui Po,*N. Benavides,14,,normal,Wikipédia
+202324-0019,Sham Shui Po,N. Benavides,14,,normal,Wikipédia
 202324-0021,Tai Po,Luizinho,2,,normal,Wikipédia
 202324-0021,Tai Po,Chung Wai Keung,25,,normal,Wikipédia
 202324-0021,Tai Po,Wong Hin Sum,90,1,normal,Wikipédia
-202324-0022,Tai Po,*Chan Siu Kwan,71,,normal,Wikipédia
-202324-0024,Resources Capital,*Yuen Sai Kit,71,,normal,Wikipédia
-202324-0025,Eastern (Hong Kong),*Sun Ming Him,45,2,penalti,Wikipédia
+202324-0022,Tai Po,Chan Siu Kwan,71,,normal,Wikipédia
+202324-0024,Resources Capital,Yuen Sai Kit,71,,normal,Wikipédia
+202324-0025,Eastern (Hong Kong),Sun Ming Him,45,2,penalti,Wikipédia
 202324-0025,Eastern (Hong Kong),Baffoe,84,,normal,Wikipédia
-202324-0031,Hong Kong FC,*Thiago,17,,normal,Wikipédia
+202324-0031,Hong Kong FC,Thiago,17,,normal,Wikipédia
 202324-0031,Hong Kong FC,Khan,38,,penalti,Wikipédia
 202324-0031,Hong Kong FC,Henrique,81,,normal,Wikipédia
 202324-0031,Hong Kong FC,Brown,90,1,penalti,Wikipédia
-202324-0031,Resources Capital,*Moon Chi-sung,4,,penalti,Wikipédia
+202324-0031,Resources Capital,Moon Chi-sung,4,,penalti,Wikipédia
 202324-0042,Tai Po,Biteco,13,,normal,Wikipédia
 202324-0042,Tai Po,Biteco,49,,normal,Wikipédia
 202324-0042,Tai Po,Lucas,20,,normal,Wikipédia
 202324-0042,Tai Po,Lucas,43,,normal,Wikipédia
 202324-0042,Tai Po,Renner,72,,normal,Wikipédia
 202324-0042,Tai Po,Cheng Chun Wang,89,,contra,Wikipédia
-202324-0048,Rangers (Hong Kong),*Kamigata,35,,normal,Wikipédia
+202324-0048,Rangers (Hong Kong),Kamigata,35,,normal,Wikipédia
 202324-0048,Rangers (Hong Kong),Ibrahim,77,,normal,Wikipédia
-202324-0048,North District,*Neném,45,2,penalti,Wikipédia
+202324-0048,North District,Neném,45,2,penalti,Wikipédia
 202324-0048,North District,Pedrão,73,,normal,Wikipédia
 202324-0048,North District,Porto,90,1,penalti,Wikipédia
 202324-0058,Eastern (Hong Kong),Ma Hei Wai,13,,normal,Wikipédia
-202324-0059,Eastern (Hong Kong),*Gondra,28,,normal,Wikipédia
+202324-0059,Eastern (Hong Kong),Gondra,28,,normal,Wikipédia
 202324-0059,Eastern (Hong Kong),Baffoe,39,,penalti,Wikipédia
 202324-0059,Southern District,Pereira,35,,penalti,Wikipédia
 202324-0060,Lee Man,Paulinho,34,,normal,Wikipédia
 202324-0060,Lee Man,Paulissen,38,,normal,Wikipédia
 202324-0060,Lee Man,Everton,73,,normal,Wikipédia
 202324-0060,Lee Man,Anier,87,,normal,Wikipédia
-202324-0069,North District,*Chu Wai Kwan,40,,normal,Wikipédia
-202324-0069,Tai Po,*Cividini,42,,normal,Wikipédia
+202324-0069,North District,Chu Wai Kwan,40,,normal,Wikipédia
+202324-0069,Tai Po,Cividini,42,,normal,Wikipédia
 202324-0069,Tai Po,Biteco,46,,normal,Wikipédia
 202324-0069,Tai Po,Luizinho,85,,normal,Wikipédia
 202324-0081,Lee Man,Anier,36,,normal,Wikipédia
@@ -4050,7 +4050,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 202324-0081,Lee Man,Paulinho,60,,normal,Wikipédia
 202324-0092,Eastern (Hong Kong),Kozubayev,24,,normal,Wikipédia
 202324-0092,Eastern (Hong Kong),Baffoe,86,,normal,Wikipédia
-202324-0092,Kitchee,*Temirov,45,3,normal,Wikipédia
+202324-0092,Kitchee,Temirov,45,3,normal,Wikipédia
 202324-0098,Tai Po,Luizinho,3,,normal,Wikipédia
 202324-0098,Tai Po,Lee Ka Ho,6,,normal,Wikipédia
 202324-0098,Tai Po,Renner,90,2,normal,Wikipédia
