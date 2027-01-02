@@ -3890,7 +3890,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0075,2003,2º Turno,,6,2003-06-07,,São Mateus,Cachoeiro,1,1,,,,,,,RSSSF Brasil,,,
 2003-0076,2003,2º Turno,,9,2003-06-08,,Serra,Vitória-ES,3,2,,,,,,,RSSSF Brasil,,,
 2003-0077,2003,2º Turno,,9,2003-06-08,,CTE Colatina,Cachoeiro,6,1,,,,,,,RSSSF Brasil,,,
-2003-0078,2003,2º Turno,,9,2003-06-08,,Estrela do Norte,Alegrense,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Estrela do Norte
+2003-0078,2003,2º Turno,,9,2003-06-08,,Estrela do Norte,Alegrense,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Estrela do Norte; originally 1-2, Alegrense fielded an ineligible player (Luís Cláudio)"
 2003-0079,2003,2º Turno,,9,2003-06-08,,Tupy-ES,Veneciano,2,2,,,,,,,RSSSF Brasil,,,
 2003-0080,2003,2º Turno,,9,2003-06-08,,Rio Branco-ES,São Mateus,1,1,,,,,,,RSSSF Brasil,,,
 2003-0081,2003,2º Turno,,7,2003-06-13,,Cachoeiro,Tupy-ES,1,2,,,,,,,RSSSF Brasil,,,
@@ -3899,7 +3899,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0084,2003,2º Turno,,7,2003-06-14,,Rio Branco-ES,Alegrense,3,1,,,,,,,RSSSF Brasil,,,
 2003-0085,2003,2º Turno,,7,2003-06-14,,CTE Colatina,São Mateus,1,1,,,,,,,RSSSF Brasil,,,
 2003-0086,2003,2º Turno,,8,2003-06-19,,São Mateus,Veneciano,1,2,,,,,,,RSSSF Brasil,,,
-2003-0087,2003,2º Turno,,8,2003-06-19,,Alegrense,Vitória-ES,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Vitória-ES
+2003-0087,2003,2º Turno,,8,2003-06-19,,Alegrense,Vitória-ES,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Vitória-ES; originally 2-2, Alegrense fielded an ineligible player (Luís Cláudio)"
 2003-0088,2003,2º Turno,,8,2003-06-19,,Serra,Rio Branco-ES,4,1,,,,,,,RSSSF Brasil,,,
 2003-0089,2003,2º Turno,,8,2003-06-19,,Cachoeiro,Estrela do Norte,0,1,,,,,,,RSSSF Brasil,,,
 2003-0090,2003,2º Turno,,8,2003-06-19,,Tupy-ES,CTE Colatina,1,1,,,,,,,RSSSF Brasil,,,

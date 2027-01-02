@@ -191,6 +191,10 @@ def _anos(destino: str, motivo: str, anos, *nomes: str) -> dict:
 # nome ambíguo numa temporada: (temporada, nome da página) -> clube (código do ogol ou "rs:<nome>"), com o motivo. O nome
 # vale sem acento nem caixa (_nome_ano).
 NOME_ANO: dict[tuple[str, str], tuple[str, str]] = {
+    # 1947: o "Santa Cruz" dos primeiros jogos é o Atlântico de Aracaju com o nome de antes ("[1] ... Na última semana de maio,
+    # trocou de nome para ATLÂNTICO Esporte Clube porque um clube homônimo (Sport Club Santa Cruz, de Estância) se afiliou à
+    # Federação"): um clube só, 11 jogos, como a tabela da página (RC5-739)
+    ("1947", "Santa Cruz"): ("rs:Atlântico", "o Atlântico de Aracaju, com o nome de antes de junho de 1947"),
     # três Olímpicos (cabeçalhos das páginas): o "OLÍMPICO Futebol Clube (Aracaju)" de 1943-1986 e 2000, depois Olímpico
     # Pirambu (15728, fundado em 1931); o "OLÍMPICO Esporte Clube (Itabaianinha)" (3372, fundado em 1958) de 1993 e de 2002
     # em diante; em 1996 os dois ("Olímpico EC" e "Olímpico FC (Itabi)"). 1994-1995: o de 1993 (o cabeçalho de 1995 não dá
@@ -378,7 +382,7 @@ def ler_rsssf(ano: int, mapa: dict[str, str], rs: list) -> list[Partida]:
                 if max(sm, sv) >= 0.5 and sm != sv:
                     p.especial = "wo-m" if sm > sv else "wo-v"
                     venc = nome(m if sm > sv else v)
-                    resto = [x.strip() for x in re.split(r";", re.sub(r"(?:W\.O\.:\s*)?(?:score unknown;\s*)?victory awarded to [^;\]]+",
+                    resto = [x.strip(" ,") for x in re.split(r";", re.sub(r"(?:W\.O\.:\s*)?(?:score unknown;\s*)?victory awarded to [^;,\]]+",
                                                                       "", j.nota)) if x.strip(" ;")]
                     p.obs = "; ".join([f"placar desconhecido: vitória do {venc} (a página diz só quem venceu; conta como "
                                        f"vitória sem gols, como o W.O.)" if "score unknown" in j.nota else f"W.O.: vitória do {venc}",
@@ -1283,6 +1287,22 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         vb = (pv * cd[b3][1] + cd[b3][2], cd[b3][4] - cd[b3][5], pen[1])
         if va != vb:
             terceiro, quarto = (a3, b3) if va > vb else (b3, a3)
+    # D-331: os pontos da última fase só desempatam quando ela é uma fase de verdade; o estágio (liga só, sem grupos, com os
+    # mesmos clubes da fase anterior: um turno) não (PE 2002 Central 4º; RC5-642)
+    clubes_da_fase: dict = defaultdict(set)
+    for p in partidas:
+        clubes_da_fase[p.fase].update((p.mandante, p.visitante))
+    def estagio(c):
+        fs = {p.fase for p in na_ultima[c]}
+        ant = max((o for o in set(ordem_fase.values()) if 1 <= o < alcance[c]), default=None)
+        if not fs or ant is None:
+            return False
+        cant = set().union(*(clubes_da_fase[f] for f, o in ordem_fase.items() if o == ant))
+        cult = set().union(*(clubes_da_fase[f] for f in fs))
+        return bool(cant) and cult == cant and all(not p.grupo for p in partidas if p.fase in fs)
+    def desempate_d332(c):   # D-332: quem perdeu por W.O. na última fase fica atrás de quem perdeu em campo (RC5-735)
+        return (any((p.especial == "wo-m" and p.visitante == c) or (p.especial == "wo-v" and p.mandante == c)
+                    for p in na_ultima[c]),)
     def desempate_d321(c):   # D-321: com isento, o empate nos pontos das fases comuns sai pelas vitórias e o saldo nelas
         a = alcance[c]
         if por_jogo(a) or rebaix_comum[a] or not isento[a] or not fases_comuns[a]:
@@ -1301,8 +1321,10 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         x = camp[c]
         # (no empate de campanha, os pontos da última fase do clube desempatam antes das vitórias: MA 1974, o Sampaio, 3
         # pontos no Third Stage, à frente do Ferroviário, 2; RC5-480)
-        return (c != campeao, c not in co, c != vice, c != terceiro, c != quarto, -alcance[c], -ult(c), *desempate_d321(c), *desempate_d247(c),
-                -pts_nivel(c), -pts(c), -pts_ultima(c), -x[1], -(x[4] - x[5]), -x[4], nome(c))
+        return (c != campeao, c not in co, c != vice, c != terceiro, c != quarto, -alcance[c], -ult(c),
+                *(desempate_d332(c) if isento[alcance[c]] else ()), *desempate_d321(c), *desempate_d247(c),
+                -pts_nivel(c), -pts(c),
+                -(0 if estagio(c) else pts_ultima(c)), -x[1], -(x[4] - x[5]), -x[4], nome(c))
     ordem = sorted(camp, key=chave)
     # o vice calculado (o 2º da tabela) fica pela ordem sem os pontos por jogo (D-262: o vice vem das fontes)
     def chave_vice(c):
@@ -1381,6 +1403,16 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
             for k, c in zip(vagas, sorted((fora[k] for k in vagas), key=lambda c: pos_outra[c])):
                 fora[k] = c
             ordem = topo_c + [c for c in fora if alcance[c] > teto] + meio + [c for c in fora if alcance[c] <= teto]
+            fonte = "RSSSF (classificação final publicada, do 3º para baixo)"
+    # a classificação final que a página dá numa tabela que o leitor não lê (a do Interior de 1953, "M W D L Pts", sem os
+    # gols): do 3º para baixo, pelos nomes do pacote (CLASSIFICACAO_PAGINA)
+    if str(ano) in CLASSIFICACAO_PAGINA:
+        pag = [next((c for c in ordem if nome(c) == n), None) for n in CLASSIFICACAO_PAGINA[str(ano)][0]]
+        if None in pag:
+            PARAR.append(f"{ano}: CLASSIFICACAO_PAGINA com nome que não é clube da edição")
+        else:
+            topo_c = [c for c in ordem if c == campeao or c in co or c == vice]
+            ordem = topo_c + [c for c in pag if c not in topo_c] + [c for c in ordem if c not in topo_c and c not in pag]
             fonte = "RSSSF (classificação final publicada, do 3º para baixo)"
     # clube com os jogos anulados pela federação depois do campeonato: vai para o fim da classificação (NO_FIM)
     fim = [c for c in ordem if nome(c) in NO_FIM.get(str(ano), {})]
@@ -1510,6 +1542,13 @@ VICES_MANUAIS: dict[str, tuple[str, str]] = {
 # clube que vai para o fim da classificação (jogos anulados pela federação depois do campeonato): temporada -> {nome:
 # motivo}
 NO_FIM: dict[str, dict[str, str]] = {}
+# a classificação final da página numa tabela que o leitor não lê, do 3º para baixo: temporada -> (nomes do pacote, motivo)
+CLASSIFICACAO_PAGINA: dict[str, tuple[list[str], str]] = {
+    "1953": (["Sergipe", "Confiança", "Pirambu", "Cotinguiba", "Paulistano-SE", "Atlético-SE", "Palestra-SE", "Passagem", "ADM",
+              "Propriá", "América-SE", "Itabaiana"],
+             "as duas \"Final division standings\" da página: a da Divisão Principal (Vasco, Sergipe, Confiança, Olímpico ...) e "
+             "a do Interior (Riachuelo, Passagem, ADM, Propriá, América, Itabaiana; sem os gols, o leitor não a lê; RC5-639)"),
+}
 # edição sem vice (vazio em edicoes.csv): temporada -> motivo
 SEM_VICE: dict[str, str] = {
     "2000": "sem vice: o título está sub judice (a Wikipédia não dá vice; o Futebol Nacional não dá campeão nem vice)",

@@ -677,6 +677,9 @@ NAO_E_JOGO: dict[str, list[tuple[str, str]]] = {
 
 
 def ler(temporada: str):
+    # (a nota em coluna só nas páginas antigas: de 2016 em diante o texto à direita é a súmula do jogo da linha, e a
+    # "(5.1 - RETIFICAÇÃO DE" sem fechar do PR 2024 engolia os autores dos jogos de baixo; RC5-729)
+    rsssf.NOTA_EM_COLUNA = ano_de(temporada) < 2016
     jogos, tabelas = rsssf.ler(ano_de(temporada), pagina_rsssf(temporada))
     import edicoes
     if temporada not in getattr(edicoes, "FUTEBOL_NACIONAL", {}):   # nos anos do Futebol Nacional (D-60) os jogos não vêm da página

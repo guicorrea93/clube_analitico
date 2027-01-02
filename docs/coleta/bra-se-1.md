@@ -42,7 +42,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1944 | RSSSF | 9 | 33 (0) | 152 | 0 | 1 / 0 | Vasco-SE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1945 | RSSSF | 10 | 50 (0) | 199 | 0 | 0 / 3 | Ipiranga (Maruim) | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1946 | RSSSF | 13 | 44 (0) | 171 | 0 | 1 / 0 | Pirambu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1947 | RSSSF | 9 | 42 (0) | 177 | 0 | 0 / 1 | Pirambu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1947 | RSSSF | 8 | 42 (0) | 177 | 0 | 0 / 1 | Pirambu | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1948 | RSSSF | 13 | 50 (0) | 238 | 0 | 0 / 1 | Vasco-SE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1949 | RSSSF | 15 | 52 (0) | 167 | 0 | 0 / 1 | Palestra-SE | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1950 | RSSSF | 14 | 28 (0) | 121 | 0 | 1 / 0 | Passagem | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -92,7 +92,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1994 | RSSSF | 10 | 216 (0) | 534 | 0 | 5 / 1 | Sergipe | RSSSF (classificação geral publicada) |
 | 1995 | RSSSF | 10 | 206 (0) | 505 | 0 | 3 / 1 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1996 | RSSSF | 10 | 114 (0) | 250 | 0 | 3 / 3 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1997 | RSSSF | 10 | 175 (0) | 430 | 0 | 3 / 6 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1997 | RSSSF | 10 | 175 (0) | 430 | 0 | 5 / 4 | Itabaiana | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1998 | RSSSF | 8 | 66 (0) | 163 | 0 | 1 / 1 | Lagartense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1999 | RSSSF | 8 | 80 (0) | 221 | 0 | 0 / 0 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2000 | RSSSF | 12 | 169 (0) | 437 | 0 | 8 / 2 | Sergipe | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -281,7 +281,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Fase regional / -: Pirambu tabela [12, 7, 4, 1, 26, 24] jogos [11, 6, 4, 1, 23, 18] — a tabela conta 12 jogos e as fontes trazem 11
 - tabela publicada x jogos — Fase regional / -: Sergipe tabela [11, 5, 1, 5, 31, 25] jogos [11, 5, 1, 5, 25, 22] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase regional / -: Paulistano-SE tabela [11, 3, 3, 5, 20, 23] jogos [10, 3, 3, 4, 20, 23] — a tabela conta 11 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase regional / -: Atlântico-SE tabela [11, 1, 3, 7, 17, 41] jogos [8, 1, 2, 5, 14, 29] — a tabela conta 11 jogos e as fontes trazem 8
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Atlântico
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Cotinguiba
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Palestra
@@ -1086,12 +1085,8 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Guarany-SE tabela [7, 1, 5, 1, 10, 10] jogos [16, 4, 7, 5, 25, 26] — a tabela conta 7 jogos e as fontes trazem 16
 - tabela publicada x jogos — Segunda fase / -: Vasco-SE tabela [7, 1, 3, 3, 9, 11] jogos [15, 5, 5, 5, 20, 19] — a tabela conta 7 jogos e as fontes trazem 15
 - tabela publicada x jogos — Segunda fase / -: Sergipe tabela [7, 1, 3, 3, 7, 9] jogos [15, 4, 5, 6, 17, 19] — a tabela conta 7 jogos e as fontes trazem 15
-- tabela publicada x jogos — Fase final / -: Confiança tabela [5, 2, 3, 0, 6, 4] jogos [10, 4, 4, 2, 13, 10] — a tabela conta 5 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / -: Itabaiana tabela [5, 3, 0, 2, 7, 5] jogos [10, 7, 0, 3, 17, 11] — a tabela conta 5 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / -: Sergipe tabela [6, 0, 4, 2, 5, 8] jogos [10, 0, 5, 5, 9, 17] — a tabela conta 6 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / -: Confiança tabela [6, 3, 3, 0, 9, 5] jogos [10, 4, 4, 2, 13, 10] — a tabela conta 6 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / -: Itabaiana tabela [6, 3, 0, 3, 8, 8] jogos [10, 7, 0, 3, 17, 11] — a tabela conta 6 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / -: Sergipe tabela [6, 0, 4, 2, 5, 8] jogos [10, 0, 5, 5, 9, 17] — a tabela conta 6 jogos e as fontes trazem 10
+- tabela publicada x jogos — Primeira fase - Final / -: Confiança tabela [5, 2, 3, 0, 6, 4] jogos [6, 3, 3, 0, 9, 5] — a tabela conta 5 jogos e as fontes trazem 6
+- tabela publicada x jogos — Primeira fase - Final / -: Itabaiana tabela [5, 3, 0, 2, 7, 5] jogos [6, 3, 0, 3, 8, 8] — a tabela conta 5 jogos e as fontes trazem 6
 - tabela publicada x jogos — Primeira fase / -: Confiança tabela [9, 8, 0, 1, 17, 5] jogos [16, 12, 3, 1, 29, 7] — a tabela conta 9 jogos e as fontes trazem 16
 - tabela publicada x jogos — Primeira fase / -: Itabaiana tabela [9, 6, 2, 1, 16, 8] jogos [16, 7, 6, 3, 23, 18] — a tabela conta 9 jogos e as fontes trazem 16
 - tabela publicada x jogos — Primeira fase / -: Sergipe tabela [9, 6, 1, 2, 14, 7] jogos [16, 10, 3, 3, 27, 14] — a tabela conta 9 jogos e as fontes trazem 16
@@ -1104,9 +1099,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — Segunda fase / -: Sergipe tabela [9, 4, 2, 3, 10, 10] jogos [15, 4, 5, 6, 17, 19] — a tabela conta 9 jogos e as fontes trazem 15
 - tabela publicada x jogos — Segunda fase / -: Guarany-SE tabela [9, 3, 2, 4, 15, 16] jogos [16, 4, 7, 5, 25, 26] — a tabela conta 9 jogos e as fontes trazem 16
 - tabela publicada x jogos — Segunda fase / -: Maruinense tabela [9, 2, 3, 4, 7, 7] jogos [16, 5, 4, 7, 19, 19] — a tabela conta 9 jogos e as fontes trazem 16
-- tabela publicada x jogos — Fase final / -: Itabaiana tabela [4, 4, 0, 0, 9, 3] jogos [10, 7, 0, 3, 17, 11] — a tabela conta 4 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / -: Confiança tabela [4, 1, 1, 2, 4, 5] jogos [10, 4, 4, 2, 13, 10] — a tabela conta 4 jogos e as fontes trazem 10
-- tabela publicada x jogos — Fase final / -: Sergipe tabela [4, 0, 1, 3, 4, 9] jogos [10, 0, 5, 5, 9, 17] — a tabela conta 4 jogos e as fontes trazem 10
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Gararu
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Vasco
 - Gararu — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Gararu)

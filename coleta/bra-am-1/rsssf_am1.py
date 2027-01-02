@@ -897,7 +897,11 @@ def ler(temporada: str):
         # os autores no colchete da linha do jogo ("Princesa 3-0 Operário [Eric 05, Jerferson Monte Alegre (2) 39, 65]",
         # "[Felipe 90+3 | Marcelinho 83p]": " | " separa mandante e visitante), que o leitor guardava como nota (RC5-630)
         for j in jogos:
-            if j.nota and not j.gols and j.gm is not None and re.search(r"\d", j.nota) and not rsssf._FRASE_NOTA.search(j.nota):
+            # (também o autor só pelo nome, sem minuto, no jogo de um gol: "[Toró]", "[Kelvin]", "[Yuri]")
+            um_nome = (j.gm is not None and j.gm + j.gv == 1 and j.nota
+                       and re.fullmatch(r"[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ .'-]{1,30}", j.nota.strip()))
+            if (j.nota and not j.gols and j.gm is not None and (re.search(r"\d", j.nota) or um_nome)
+                    and not rsssf._FRASE_NOTA.search(j.nota)):
                 j.gols, j.nota = "[" + re.sub(r"\s*\|\s*", "; ", j.nota) + "]", ""
     ANULADOS[temporada] = [j for j in jogos if ANULADO.search(j.nota)]
     jogos = [j for j in jogos if j not in ANULADOS[temporada] and not A_PARTE.match(j.fase) and not JOGO_FORA.match(j.fase)]

@@ -19,7 +19,7 @@ Bancário,RS,Pelotas,BRA,rsssf:Bancário:1940-1947
 Bataclan,RS,,BRA,rsssf:Bataclan:1925
 Botafogo-RS,RS,São Gabriel,BRA,rsssf:Botafogo:1936
 Brasil (Júlio de Castilhos),RS,Júlio de Castilhos,BRA,rsssf:Brasil - Júlio de Castilhos:1928
-Brasil das Minas S. Jerônimo,RS,,BRA,rsssf:Brasil das Minas S. Jerônimo:1935
+Brasil das Minas S. Jerônimo,RS,,BRA,rsssf:Brasil:1935|rsssf:Brasil das Minas S. Jerônimo:1935
 Brasil de Farroupilha,RS,Farroupilha,BRA,ogol:Brasil de Farroupilha:1993-1999|rsssf:BRASIL/FAR:1994|rsssf:BRASfL/FAR:1994|rsssf:Brasil F:1997|rsssf:Brasil/F:1996-1999|rsssf:Brasil/FA:1993-1995
 Brasil de Pelotas,RS,Pelotas,BRA,fn:Brasil:1970-1979|ogol:GE Brasil:1919-2025|rsssf:BRASIL:1950-1992|rsssf:BRASIL PELOTAS:1983|rsssf:BRASIL/PEL:1994-1996|rsssf:BRASÍL/PEL:1994|rsssf:Brasil:1919-2024|rsssf:Brasil P:1997|rsssf:Brasil-P:2022|rsssf:Brasil/P:1996-1999|rsssf:Brasil/PE:1962-1995
 Cachoeira,RS,Cachoeira do Sul,BRA,fn:Cachoeira:1979|ogol:Cachoeira:1977-1979|rsssf:Cachoeira:1944-1977
@@ -40,7 +40,7 @@ Escola de Comércio de Carazinho,RS,,BRA,rsssf:Escola de Comércio de Carazinho:
 Esperança-RS,RS,Novo Hamburgo,BRA,rsssf:Esperança:1945
 Esportivo-RS,RS,Bento Gonçalves,BRA,fn:Esportivo:1970-1979|ogol:Esportivo:1977-2023|rsssf:ESPORTIVO:1974-2013|rsssf:Esportivo:1938-2023
 Estrela-RS,RS,Estrela,BRA,fn:Estrela:1978-1979|ogol:Estrela-RS:1977-1979|rsssf:Estrela:1976-1977
-FC Riograndense,RS,Rio Grande,BRA,ogol:FC Riograndense:1985|rsssf:RIOGRANDENSE:1935-1985|rsssf:Rio-Grandense:1975|rsssf:Riograndense:1927-1957|rsssf:Riograndense (RG):1937|rsssf:Riograndense RG:1938-1948|rsssf:Riograndense(RG):1968
+FC Riograndense,RS,Rio Grande,BRA,ogol:FC Riograndense:1985|rsssf:RIOGRANDENSE:1985|rsssf:Rio-Grandense:1975|rsssf:Riograndense:1927-1957|rsssf:Riograndense (RG):1937|rsssf:Riograndense RG:1938-1948|rsssf:Riograndense(RG):1968
 Farroupilha,RS,Pelotas,BRA,fn:Farroupilha:1970-1979|ogol:Farroupilha:1965-2006|rsssf:9º RI:1934-1938|rsssf:FARROUPILHA:1963-1969|rsssf:Farroupilha:1943-2006|rsssf:GA 9º RI:1935|rsssf:Grêmio 9º RI:1934-1936
 Ferro Carril,RS,Uruguaiana,BRA,rsssf:Ferro Carril:1929-1957|rsssf:Ferrocarril:1976
 Ferroviário-RS,RS,Bagé,BRA,rsssf:Ferroviário:1937
@@ -90,7 +90,7 @@ Pratense,RS,Nova Prata,BRA,rsssf:PRATENSE:1974-1996
 Renner,RS,Porto Alegre,BRA,rsssf:Renner:1938-1954
 Rio Branco (Santa Vitória do Palmar),RS,Santa Vitória do Palmar,BRA,rsssf:Rio Branco - STV:1939
 Rio Grande,RS,Rio Grande,BRA,ogol:Rio Grande:1965-2000|rsssf:RIO GRANDE:1963-1996|rsssf:Rio Grande:1926-2000
-Riograndense,RS,Santa Maria,BRA,fn:Riograndense(SM):1979|ogol:Riograndense:1921-1979|rsssf:RIOGRANDENSE:1966-1974|rsssf:Riograndense:1921-1977|rsssf:Riograndense (SM):1937-1938|rsssf:Riograndense SM:1926-1971
+Riograndense,RS,Santa Maria,BRA,fn:Riograndense(SM):1979|ogol:Riograndense:1921-1979|rsssf:RIOGRANDENSE:1935-1974|rsssf:Riograndense:1921-1977|rsssf:Riograndense (SM):1937-1938|rsssf:Riograndense SM:1926-1971
 Riograndense (Cruz Alta),RS,Cruz Alta,BRA,rsssf:Grêmio Riograndense CA:1933-1938|rsssf:Riograndense CA:1934-1939
 Riograndense (Passo Fundo),RS,Passo Fundo,BRA,rsssf:Riograndense PF:1935-1941
 SC Rio Branco-RS,RS,,BRA,rsssf:Rio Branco:1936-1939|rsssf:SC Rio Branco:1935

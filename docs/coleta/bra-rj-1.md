@@ -949,7 +949,6 @@ outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes_ogol.j
 ### 1948
 
 - tabela publicada x jogos — Fase única / -: América-RJ tabela [20, 8, 2, 10, 31, 39] jogos [20, 7, 2, 11, 31, 39] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
-- jogo só no ogol, incluído em Fase única: Bonsucesso 1-3 Flamengo (1948-09-18)
 
 ### 1949
 

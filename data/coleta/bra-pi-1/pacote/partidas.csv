@@ -749,7 +749,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1977-0066,1977,3º Turno,,,1977-07-17,,Comercial-PI,Flamengo-PI,0,1,,,,,,,RSSSF Brasil,,,
 1977-0067,1977,3º Turno,,,1977-07-17,,Parnaíba,Piauí,4,1,,,,,,,RSSSF Brasil,,,
 1977-0068,1977,3º Turno,,,1977-07-17,,Picos,River-PI,1,0,,,,,,,RSSSF Brasil,,,
-1977-0069,1977,3º Turno,,,1977-07-17,,Botafogo-PI,Fluminense-PI,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Botafogo-PI
+1977-0069,1977,3º Turno,,,1977-07-17,,Botafogo-PI,Fluminense-PI,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Botafogo-PI; Fluminense used an ineligible
 1977-0070,1977,3º Turno,,,1977-07-20,,River-PI,Parnaíba,3,0,,,,,,,RSSSF Brasil,,,
 1977-0071,1977,3º Turno,,,1977-07-31,,Picos,Fluminense-PI,4,0,,,,,,,RSSSF Brasil,,,
 1977-0072,1977,3º Turno,,,1977-08-03,,River-PI,Botafogo-PI,4,1,,,,,,,RSSSF Brasil,,,
@@ -2320,8 +2320,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2004-0030,2004,1º Turno - Semifinal,,,2004-04-17,,4 de Julho,Parnaíba,3,2,,,,,,,RSSSF Brasil,ogol:9637416,,
 2004-0031,2004,1º Turno - Semifinal,,,2004-04-21,,River-PI,Piauí,2,1,,,,,,,RSSSF Brasil,ogol:9637417,,
 2004-0032,2004,1º Turno - Semifinal,,,2004-04-21,,Parnaíba,4 de Julho,4,1,,,,,,,RSSSF Brasil,ogol:9637418,"[Batata, Polozi, Lira; Eridon, Marcelinho]",aet
-2004-0033,2004,1º Turno - Final,,,2004-04-25,,Parnaíba,River-PI,1,1,,,,,,,RSSSF Brasil,ogol:9637419,,
-2004-0034,2004,1º Turno - Final,,,2004-05-02,,River-PI,Parnaíba,0,1,,,,,,,RSSSF Brasil,ogol:9637420,"[Jean; Wagner] att:1,834 [Cipó 67']",1st match in Barras
+2004-0033,2004,1º Turno - Final,,,2004-04-25,,Parnaíba,River-PI,1,1,,,,,,,RSSSF Brasil,ogol:9637419,,1st match in Barras
+2004-0034,2004,1º Turno - Final,,,2004-05-02,,River-PI,Parnaíba,0,1,,,,,,,RSSSF Brasil,ogol:9637420,,
 2004-0035,2004,2º Turno,,1,2004-05-05,,River-PI,Caiçara,1,0,,,,,,,RSSSF Brasil,ogol:9637421,,
 2004-0036,2004,2º Turno,,1,2004-05-05,,Parnaíba,Comercial-PI,1,0,,,,,,,RSSSF Brasil,ogol:9637422,,
 2004-0037,2004,2º Turno,,1,2004-05-05,,Oeiras AC,Piauí,4,3,,,,,,,RSSSF Brasil,ogol:9637423,,

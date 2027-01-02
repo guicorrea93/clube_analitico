@@ -4519,3 +4519,27 @@ Nenhum campeão ou vice muda.
 Também: GO 1998, o "FIRST/SECOND STAGE" do quadrangular semifinal era a 1ª e a 2ª fase (o CRAC, eliminado nas quartas, virava isento e 3º pela D-321): agora "Semifinal"; Anápolis 3º, Atlético-GO 4º.
 
 **partida_id que mudam de jogo (contra 518a58421):** CE 2002 (3), GO 1998 (21), MA 2021 (2), MG 2004 (3), PI 1963 (14; 3 a menos), PR 1981 (34), 2000 (1), 2005 (2), 2024 (2; 1 a menos no total do PR), RJ 1909 (28), 1926 (21), 1929 (40), 1931 (22), 1932 (117), 1935 FMD (55), 1953 (1), 1963 (138; 11 a menos no RJ). Teste de carga: OK nas 27.
+
+## Parecer da revisão de 02/01/2027 (3º, Brasil): reconferência do dfaa0825b — 02/01/2027
+
+Nenhum campeão ou vice muda.
+
+| id | situação | como está no pacote |
+|---|---|---|
+| RC5-733 (SE 1997) | feito | o "Quadrangular" de maio é "Primeira fase - Final" (FASE_ANO); a "Fase final" fica só com o Triangular: 3º Sergipe, 4º Gararu, o Olímpico abaixo dos da 3ª fase |
+| RC5-734 (RR 1983) | feito | `NAO_ISENTO` (o Atlético Roraima jogou a 1ª fase; o jogo, sem placar, está fora do pacote): River 3º, como o site |
+| RC5-735, D-332 | feito | `desempate_d332` no nível com isento, logo depois dos pontos das fases comuns: quem perdeu por W.O. fica atrás de quem perdeu em campo. RS 1939 Gaúcho 3º; RO 1984 União Cacoalense 6º. Só no nível com isento: nas ligas, um W.O. entre muitos jogos não passa à frente das vitórias (RJ 1938 ficaria Vasco 3º) |
+| RC5-736 (RS 1935) | feito | a "FINAL" de 06/10 é a final da Zona Fronteira (fase regional); o "RIOGRANDENSE" das quartas é o de Santa Maria e o "Brasil" da Zona Nordeste é o Brasil das Minas (NOME_ANO; as datas corrigidas desses dois jogos com o nome novo): 3º Novo Hamburgo, 4º Grêmio Santanense |
+| RC5-729 (PR 2024) | feito | a nota em coluna no PR só antes de 2016 (depois, o texto à direita é a súmula): cada jogo de 2024 com o seu texto, como no 518a58421 |
+| RC5-642, D-331 | feito | `estagio(c)`: quando a última fase é uma liga só, sem grupos, com os mesmos clubes da anterior, os pontos dela não desempatam: PE 2002 Central 4º, AGA 5º, Intercontinental 6º, e os pares da lista BR36 (do 4º para baixo). Também MS 2007 (Coxim) e PB 1974 (Nacional-PB), que a lista não traz e são o mesmo caso. SC 2001 Fraiburgo x Joaçaba não muda: o nível tem isento (a fase preliminar), e vale a D-321 |
+| RC5-639 (SE 1953) | feito | `CLASSIFICACAO_PAGINA` (a tabela do Interior não é lida: não tem os gols): 10º Passagem, 11º ADM, 12º Propriá, 13º América, 14º Itabaiana |
+| RC5-630 (AM 2022) | feito | o autor só pelo nome no jogo de um gol: Toró, Kelvin e Yuri no gols.csv |
+| RC5-631 | feito | MT 1977-0043 com a nota inteira (a nota de três linhas, a do meio só com o recuo; e a regra do W.O. não corta mais a nota na vírgula); MA 2021: a nota no IAPE 0-2 Moto Club de 02/03 |
+| RC5-730, RC5-737 | feito | os 15 anulados do RC5-635 na observação da edição (JOGOS_ANULADOS, com o motivo) |
+| RC5-731 | feito em parte | "Lelé] -" e "Jones] -" limpos; "João Marcelo/PEN(2)" e "Sinval/PEN(2)" como pênalti; RN 2004 e PI 2004 com os autores da ida na ida (o público sai do texto) e a nota "1st match in Barras" na ida. **Não feito:** MG 2004 Mamoré 3-4 Uberaba: os importadores só guardam os autores que fecham com o placar, e a página não traz os do Uberaba |
+| RC5-738 (SE) | feito | a classificação por rodada sai em 1943, 1947 (a liga da capital com as chaves do interior) e 2022 (os grupos sem rótulo nos jogos), como no 518a58421 |
+| RC5-739 (SE 1947) | feito | o "Santa Cruz" dos primeiros jogos é o Atlântico (NOME_ANO): um clube só, 11 jogos |
+| RC5-732 | não feito | o mando do ogol nas 110 edições em que a página escreve o vencedor primeiro troca o mandante de milhares de jogos (e esses partida_id): proposta de uma rodada própria, com o ok do Guilherme |
+| RC5-583, RC5-482, RC5-483, RC5-490 | não feito | como antes |
+
+**partida_id que mudam de jogo (contra dfaa0825b):** MT 1977 (2), PR 2024 (2), RS 1935 (18), SE 1947 (3), SE 1997 (24). Teste de carga: OK nas 27.

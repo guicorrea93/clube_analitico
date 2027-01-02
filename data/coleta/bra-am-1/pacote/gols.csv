@@ -2648,6 +2648,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0002,Amazonas,Diogo Dolem,13,,normal,RSSSF
 2022-0002,Manauara EC,Patrick,10,,normal,RSSSF
 2022-0003,Operário-AM,Jerinha,25,,normal,RSSSF
+2022-0004,Princesa,Toró,,,normal,RSSSF
 2022-0005,Nacional-AM,Pedro Augusto,19,,normal,RSSSF
 2022-0005,Nacional-AM,Caíque,41,,normal,RSSSF
 2022-0006,Cliper,Acassio,63,,normal,RSSSF
@@ -2762,6 +2763,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0048,Manaus FC,Silvano,48,,normal,RSSSF
 2022-0048,Manaus FC,Rafael Rosa,61,,normal,RSSSF
 2022-0048,Manaus FC,Toninho,85,,normal,RSSSF
+2022-0049,Penarol-AM,Kelvin,,,normal,RSSSF
 2022-0050,Nacional-AM,Pingo,4,,normal,RSSSF
 2022-0050,Fast-AM,Felipe,53,,normal,RSSSF
 2022-0050,Fast-AM,Pedro,87,,normal,RSSSF
@@ -2814,6 +2816,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2022-0061,Fast-AM,Maranhão,73,,normal,RSSSF
 2022-0061,Fast-AM,Digão,51,,normal,RSSSF
 2022-0061,Fast-AM,Alex,82,,normal,RSSSF
+2022-0062,Nacional-AM,Yuri,,,normal,RSSSF
 2022-0063,Itacoatiara FC,Marcelo,26,,penalti,RSSSF
 2022-0063,Princesa,Max,16,,normal,RSSSF
 2022-0063,Princesa,Max,59,,normal,RSSSF

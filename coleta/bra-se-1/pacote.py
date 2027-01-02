@@ -311,6 +311,10 @@ def classificacao_rodada(temporada: str, fase: str, ps: list, e: dict, ultima: b
     foram os rebaixados, só na fase que reúne todos os clubes da edição; "meio" para o resto."""
     if not ps or any(not p.rodada for p in ps):
         return []
+    # as edições em que a fase junta o que a página separa (1943 e 1947, a liga da capital e as chaves do interior; 2022, os
+    # grupos A e B, sem o rótulo nos jogos) não têm uma classificação só (RC5-738)
+    if (str(temporada), fase) in {("1943", "Fase regional"), ("1947", "Fase regional"), ("2022", "Primeira fase")}:
+        return []
     # o jogo sem placar: o W.O. e a vitória dada fora de campo contam como vitória sem gols, o empate de placar
     # desconhecido como empate; o resto (não jogado) sai. Antes, um jogo sem placar zerava a fase (SE 2006, RC5-638)
     def resultado(p):

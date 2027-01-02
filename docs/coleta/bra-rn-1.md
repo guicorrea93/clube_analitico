@@ -103,7 +103,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 2001 | RSSSF + ogol | 10 | 95 (95) | 279 | 0 | 0 / 2 | Coríntians-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2002 | RSSSF + ogol | 10 | 94 (94) | 271 | 0 | 2 / 0 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2003 | RSSSF + ogol | 10 | 48 (48) | 150 | 0 | 2 / 2 | América-RN | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 2004 | RSSSF + ogol | 14 | 98 (98) | 304 | 291 | 2 / 1 | Potiguar | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 2004 | RSSSF + ogol | 14 | 98 (98) | 304 | 296 | 2 / 1 | Potiguar | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2005 | RSSSF + ogol | 12 | 74 (74) | 235 | 219 | 3 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2006 | RSSSF + ogol | 12 | 80 (77) | 215 | 202 | 1 / 0 | Baraúnas | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 2007 | RSSSF + ogol | 12 | 80 (80) | 219 | 214 | 1 / 0 | ABC | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -536,7 +536,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - tabela publicada x jogos — First and second stage standings / -: Baraúnas tabela [12, 5, 2, 5, 14, 20] jogos [12, 4, 2, 6, 13, 21] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Potiguar tabela [24, 10, 4, 10, 25, 28] jogos [24, 11, 4, 9, 26, 27] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Fase final / -: Baraúnas tabela [20, 8, 3, 9, 22, 31] jogos [20, 7, 3, 10, 21, 32] — há jogo do clube sem conferência no ogol
-- jogo anulado ou cancelado fica de fora: Potyguar/CN 0-1 ABC (1976-03-28) [interrupted and annulled after a fight in the stands, where a fan shot three others, leaving at least one dead. Home team was inverted for the replay as a  penalty]
+- jogo anulado ou cancelado fica de fora: Potyguar/CN 0-1 ABC (1976-03-28) [interrupted and annulled after a fight in the stands, where a fan shot three others, leaving at least one dead. Home team was inverted for the replay as a penalty]
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Ferroviário
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Riachuelo
 - Ferroviário — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Ferroviário-RN)

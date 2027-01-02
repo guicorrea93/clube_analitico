@@ -7,7 +7,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Edições:** 113, de 1915 a 2026.
 - **Jogos:** 14570; **gols:** 41661; **gols com autor:** 2496 (6%); **cartões:** 0.
 - **Clubes:** 144; **artilheiros:** 112 temporadas com artilheiro (133 linhas, com empates).
-- **Classificação final:** 113 temporadas; **rodada a rodada:** 25 temporadas.
+- **Classificação final:** 113 temporadas; **rodada a rodada:** 24 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 3105 linhas.
 - **No banco (`db/futebol.db`):** sim (113 edições, 14571 jogos).
 - **Observação da competição:** 1ª divisão do Paraná, de 1915 a 2026. 1980 teve título dividido (Colorado e Cascavel). Em 2002 houve dois torneios: o campeonato oficial da FPF ("2002", sem os clubes da Copa Sul-Minas) e o Supercampeonato ("2002 Supercampeonato", edição não oficial, coluna oficial = não).
@@ -44,9 +44,9 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1990s | 2326 | 99% | 0% | 32% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 1125 | 100% | 16% | 93% | 0% | 0% | 0% | 0% | 0.0 |
 | 2010s | 1019 | 100% | 98% | 92% | 0% | 0% | 0% | 84% | 0.0 |
-| 2020s | 534 | 100% | 100% | 85% | 30% | 15% | 0% | 12% | 0.0 |
+| 2020s | 534 | 100% | 100% | 84% | 30% | 15% | 0% | 12% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 13801; Futebol Nacional: 746; ogol: 23.
+**Fonte de cada jogo:** RSSSF Brasil: 13799; Futebol Nacional: 746; ogol: 25.
 
 ## 5. Formato ao longo do tempo
 
@@ -204,6 +204,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1924: fora o jogo de 24/08 "Atlético 2-1 Atlético": a página da RSSSF não diz o adversário (Britânia ou Campo Alegre, pela tabela); vice incerto: Coritiba pela tabela da RSSSF; a Wikipédia dá o Operário Ferroviário e o Futebol Nacional, o Savóia (BRAPR1-002; espera uma 3ª fonte)
 - 1926: vice: Athletico-PR, pela tabela da página (Atlético 2º com 13, Coritiba 3º com 11) e pelo Futebol Nacional; a Wikipédia dá o Operário Ferroviário (D-264); o Coritiba 13-1 Paraná de 07/11 foi anulado (o Paraná desistiu) e fica fora; Paraná, Campo Alegre e Savóia desistiram no meio do campeonato e perderam os jogos que faltavam por W.O.
 - 1980: título dividido entre Colorado e Cascavel (D-07)
+- 1981: jogo anulado, fora da conta: Colorado 1-0 Toledo F. C: 19/09: anulado ("[anulado]", a página); jogado de novo em 01/11 (0-0)
 - 2002: campeonato oficial da FPF, sem os clubes da Copa Sul-Minas (Atlético, Coritiba, Paraná e Malutrom), que jogaram o Supercampeonato ("2002 Supercampeonato")
 - 2002 Supercampeonato: edição não oficial: o Supercampeonato Paranaense, com os clubes da Copa Sul-Minas; o Athletico conta o título, mas a lista oficial da FPF não foi achada
 
@@ -287,6 +288,7 @@ Registradas nos módulos de `coleta/bra-pr-1/`; cada uma também aparece no rela
 - **1980:** título dividido entre Colorado e Cascavel (D-07)
 - **2002:** campeonato oficial da FPF, sem os clubes da Copa Sul-Minas (Atlético, Coritiba, Paraná e Malutrom), que jogaram o Supercampeonato ("2002 Supercampeonato")
 - **2002 Supercampeonato:** edição não oficial: o Supercampeonato Paranaense, com os clubes da Copa Sul-Minas; o Athletico conta o título, mas a lista oficial da FPF não foi achada
+- **1981:** jogo anulado, fora da conta: Colorado 1-0 Toledo F. C: 19/09: anulado ("[anulado]", a página); jogado de novo em 01/11 (0-0)
 
 ### Clube trocado pelo ogol numa temporada (código -> código) (`importar.CORRIGE_OGOL`)
 

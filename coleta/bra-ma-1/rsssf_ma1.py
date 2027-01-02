@@ -311,10 +311,10 @@ def _finais_1949(t: str) -> str:
 
 _NOTA_ASTERISCO = (r"(?m)^[ \t]*(\*[^\n]*?)[ \t]*$", r"(\1)", "linha com \"*\" (\"* classificados para final\") é nota, não fase")
 _POR_PAGINA: list[tuple[str, list]] = [
-    # 2021: "[Mar 2] - originally Mar 1, delayed 1 day due to electrical issues at the stadium", debaixo do Pinheiro 0-0
-    # Imperatriz: a nota é do jogo (o corte da data de outro jogo a tirava; RC5-631); a data fica para o bloco de baixo
-    ("ma2021.htm", [(r"(?m)^(Pinheiro[ \t]+0-0[ \t]+Imperatriz)[ \t]*\n\[Mar 2\][ \t]*-[ \t]*(originally Mar 1, delayed 1 day due "
-                     r"to electrical issues at the stadium)[ \t]*$", r"\1\n[\2]\n[Mar 2]", "a nota do jogo adiado na linha da data")]),
+    # 2021: "[Mar 2] - originally Mar 1, delayed 1 day due to electrical issues at the stadium": a data e a nota são do
+    # IAPE 0-2 Moto Club de baixo, adiado de 01/03 para 02/03 (o ogol dá 02/03; RC5-631)
+    ("ma2021.htm", [(r"(?m)^\[Mar 2\][ \t]*-[ \t]*(originally Mar 1, delayed 1 day due to electrical issues at the stadium)"
+                     r"[ \t]*\n(IAPE[ \t]+0-2[ \t]+Moto Club)[ \t]*$", r"[Mar 2]\n\2\n[\1]", "a nota do jogo adiado na linha da data")]),
     # 2005: o Santa Inês 3-2 de 08/05 foi contra o Moto Club, não o Sampaio Corrêa: os dois gols do outro lado são de Samu
     # e Róbson, do Moto (Samu marcou pelo Moto em 15/04), e o ogol, o Futebol Nacional e a Bola n@ Área dão Moto Club
     # (BRMA1-005)

@@ -478,10 +478,13 @@ def nota_em_coluna(t: str) -> str:
         if aberta is not None:
             # (ou a data do bloco de baixo à esquerda: "[Mar 5]      all players from Olaria were sent off, victory awarded",
             # RJ 2003, MT 1977, PR 2000; RC5-631)
-            m = _JOGO_E_COLUNA.match(l) or re.match(r"^(?P<esq>[ \t]*\[[^\]\n]{3,20}\])[ \t]{3,}(?P<dir>[^\s\[].*?)[ \t]*$", l)
+            # (ou nada à esquerda, só o recuo: "                  originally 2-0, União used an", MT 1977)
+            m = (_JOGO_E_COLUNA.match(l) or re.match(r"^(?P<esq>[ \t]*\[[^\]\n]{3,20}\])[ \t]{3,}(?P<dir>[^\s\[].*?)[ \t]*$", l)
+                 or re.match(r"^(?P<esq>)[ \t]{12,}(?P<dir>[^\s\[].*?)[ \t]*$", l))
             if m and not re.match(r"\S.*?\s\d{1,2}\s*[-x]\s*\d{1,2}\s", m["dir"]):
                 saida[aberta] += " " + m["dir"]
-                saida.append(m["esq"])
+                if m["esq"]:
+                    saida.append(m["esq"])
                 if saida[aberta].count("[") <= saida[aberta].count("]") and saida[aberta].count("(") <= saida[aberta].count(")"):
                     aberta = None
                 continue
@@ -953,10 +956,15 @@ def ler(ano: int, arquivo: str | None = None) -> tuple[list[Jogo], list[Tabela]]
             tabelas.append(tab)
     # ida e volta numa linha ("Botafogo 2-1 3-3 Ponte Preta") com um colchete de autores para cada jogo embaixo: os dois
     # iam para a volta e nenhum gol era lido (Paulista 2001-2004, RC5-146): o 1º vai para a ida
+    # (também com o público no meio, "[Chiquinho (2), ...] att: 10,534 [Helinho 81'] att: 14,045", que sai do texto; e a
+    # nota da ida, "1st match in Barras", vai para a ida: RN 2004, PI 2004, RC5-731)
     for k in range(1, len(jogos)):
         ida, volta = jogos[k - 1], jogos[k]
+        sem_publico = re.sub(r"(?i)\s*att[:;]?\s*[\d.,]+", " ", volta.gols or "")
         if ida.linha == volta.linha and not ida.gols and \
-                (mg := re.fullmatch(r"\s*(\[[^\[\]]*\])\s*(\[[^\[\]]*\])\s*", volta.gols or "")):
+                (mg := re.fullmatch(r"\s*(\[[^\[\]]*\])\s*(\[[^\[\]]*\])\s*", sem_publico)):
+            if (mn := re.match(r"(?i)\s*(1st (?:match|leg)[^;]*)(?:;\s*)?", volta.nota or "")) and not ida.nota:
+                ida.nota, volta.nota = mn[1].strip(), volta.nota[mn.end():].strip()
             # (o 2º colchete vem na ordem da linha, o mandante da ida primeiro: na volta os lados trocam)
             lados = mg[2][1:-1].split(";")
             ida.gols, volta.gols = mg[1], (f"[{lados[1].strip()}; {lados[0].strip()}]" if len(lados) == 2 else mg[2])

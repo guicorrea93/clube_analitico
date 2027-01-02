@@ -477,6 +477,9 @@ rsssf.FASE = re.compile(rsssf.FASE.pattern[:-1] + r"|tournament|^league$|tie-?br
 # fim) -> fase. O importador usa o nome como está.
 # "fase|grupo": a fase e o grupo
 FASE_ANO: dict[str, dict[str, str]] = {
+    # 1997: o "Quadrangular" de maio decide o 1º estágio; com o "Triangular Final" de novembro, virava uma "Fase final" só,
+    # e o Olímpico, que não jogou o 3º estágio, passava o Sergipe (RC5-733)
+    "1997": {"Quadrangular": "Primeira fase - Final"},
     # 2017: o hexagonal e o quadrangular do rebaixamento ficavam juntos numa "Segunda fase" sem grupo (o Frei Paulistano, do
     # hexagonal, ficava atrás do Dorense e do Estanciano, do quadrangular; RC5-485)
     "2017": {"Second Phase - Hexagonal": "Segunda fase", "Second Phase - Quadrangular do Rebaixamento": "Torneio de rebaixamento"},

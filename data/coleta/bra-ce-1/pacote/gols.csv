@@ -256,8 +256,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0066,Ceará,Alysson,,,normal,RSSSF
 2002-0066,Ceará,David,,,normal,RSSSF
 2002-0067,Ferroviário-CE,Danilo,,,normal,RSSSF
-2002-0067,Ferroviário-CE,João Marcelo/PEN,,,normal,RSSSF
-2002-0067,Ferroviário-CE,João Marcelo/PEN,,,normal,RSSSF
+2002-0067,Ferroviário-CE,João Marcelo,,,penalti,RSSSF
+2002-0067,Ferroviário-CE,João Marcelo,,,penalti,RSSSF
 2002-0067,Ferroviário-CE,Wellington,,,normal,RSSSF
 2002-0067,Guarany,Paulinho,,,normal,RSSSF
 2002-0067,Guarany,Paulinho,,,normal,RSSSF
@@ -533,8 +533,8 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0147,Ferroviário-CE,Guedinho,,,normal,RSSSF
 2002-0147,Fortaleza,Edmilson,,,normal,RSSSF
 2002-0147,Fortaleza,Sinval,,,penalti,RSSSF
-2002-0148,Fortaleza,Sinval/PEN,,,normal,RSSSF
-2002-0148,Fortaleza,Sinval/PEN,,,normal,RSSSF
+2002-0148,Fortaleza,Sinval,,,penalti,RSSSF
+2002-0148,Fortaleza,Sinval,,,penalti,RSSSF
 2002-0148,Fortaleza,Clodoaldo,,,normal,RSSSF
 2002-0149,Limoeiro,Robertinho,,,normal,RSSSF
 2002-0149,Ceará,Zinho,,,normal,RSSSF

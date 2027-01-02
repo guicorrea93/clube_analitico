@@ -5,11 +5,11 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 ## 1. O que temos
 
 - **Edições:** 128, de 1916 LSP a 2026; sem nenhum jogo: 1916 LSP, 1917 LSP, 1918 LSP, 1918 DPET, 1919 LSP, 1919 LST, 1920 LST, 1921 LSP, 1921 LPSA, 1922 LSP, 1922 LPSA, 1923 LPSA, 1924 LPET, 1924 LPST, 1925 LPET, 1925 LPST, 1926 LPET, 1926 LPST, 1927 LPET, 1927 LPST, 1928 LPET, 1928 LPST, 1929 LPET, 1929 LPST, 1930 LPET, 1930 LPST, 1931 LPET, 1931 LPST, 1932 LPST, 1933 LPST, 1934 LPST, 1935 LPET, 1935 LPST, 1936 LPST, 1937 LPET, 1937 LPST, 1938 LPET, 1938 LPST, 1939 LPET, 1939 LPST, 1940 LPET, 1940 LTET, 1941, 1942, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1951, 1952, 1953, 1954, 1956, 1957, 1958, 1959, 1966, 1967, 1968, 1969, 1972, 1979, 1982, 1985, 1992, 1993, 1994.
-- **Jogos:** 3655; **gols:** 9952; **gols com autor:** 2333 (23%); **cartões:** 0.
+- **Jogos:** 3655; **gols:** 9952; **gols com autor:** 2336 (23%); **cartões:** 0.
 - **Clubes:** 39; **artilheiros:** 77 temporadas com artilheiro (87 linhas, com empates).
 - **Classificação final:** 58 temporadas; **rodada a rodada:** 24 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1172 linhas.
-- **No banco (`db/futebol.db`):** sim (128 edições, 3658 jogos).
+- **No banco (`db/futebol.db`):** sim (128 edições, 3655 jogos).
 - **Observação da competição:** 1ª divisão do Piauí. De 1916 a 1940, os campeonatos das ligas de Parnaíba e de Teresina, uma edição por liga ("1918 LSP", "1918 DPET"), só com o campeão; a Federação começa em 1941. 1916-1962: era amadora (o profissionalismo começa em 1963, pela Wikipédia). Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
 ## 2. Fontes e regras
@@ -251,6 +251,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1960: era amadora (o profissionalismo começa em 1963)
 - 1961: era amadora (o profissionalismo começa em 1963); tabela final da página da RSSSF corrigida na leitura: o Ríver tem 11 V, 3 E e 1 D em 14 jogos (são 15); pelos jogos e pelos 22 pontos, 10 V, 2 E e 2 D (RC5-588, RC5-640)
 - 1962: era amadora (o profissionalismo começa em 1963)
+- 1963: jogo anulado, fora da conta: Auto Esporte 2-2 Comercial: 17/12: anulado ("anulled", a página); jogo anulado, fora da conta: Ríver 3-4 Auto Esporte: 25/01/1964: anulado ("anulled", a página); jogo anulado, fora da conta: Flamengo 3-1 Auto Esporte: 02/02/1964: anulado ("anulled", a página)
 - 1966: edição sem jogos em nenhuma fonte; campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; vice pelas que o dão
 - 1967: edição sem jogos em nenhuma fonte; campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; vice pelas que o dão
 - 1968: edição sem jogos em nenhuma fonte; campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; vice pelas que o dão
@@ -338,6 +339,7 @@ Registradas nos módulos de `coleta/bra-pi-1/`; cada uma também aparece no rela
 - **1955:** era amadora (o profissionalismo começa em 1963) / a página da RSSSF só traz os 10 jogos do Ríver ("Only Ríver's matches available"); o Futebol Nacional também
 - **1959:** era amadora (o profissionalismo começa em 1963) / a página da RSSSF só traz os participantes e o campeão
 - **2025:** jogos do ogol: a página da RSSSF não veio (o site ficou fora do ar em 22/12/2026, e o Internet Archive não tem cópia); o Futebol Nacional tem os mesmos 38 jogos / vice: Fluminense (Wikipédia e a página do Futebol Nacional: final Fluminense 2-2 e 0-2 Piauí, "Fluminense vice-campeão"); o resumo do Futebol Nacional dá o Altos, por erro
+- **1963:** jogo anulado, fora da conta: Auto Esporte 2-2 Comercial: 17/12: anulado ("anulled", a página) / jogo anulado, fora da conta: Ríver 3-4 Auto Esporte: 25/01/1964: anulado ("anulled", a página) / jogo anulado, fora da conta: Flamengo 3-1 Auto Esporte: 02/02/1964: anulado ("anulled", a página)
 - **1961:** era amadora (o profissionalismo começa em 1963) / tabela final da página da RSSSF corrigida na leitura: o Ríver tem 11 V, 3 E e 1 D em 14 jogos (são 15); pelos jogos e pelos 22 pontos, 10 V, 2 E e 2 D (RC5-588, RC5-640)
 - **1919 LSP:** era amadora (o profissionalismo começa em 1963) / campeonato da liga de Parnaíba (LSP, Liga Sportiva Parnahybana), antes da Federação (1941): uma edição por liga (escopo de 22/12/2026); campeão pelas três listas / campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; o Campeões do Futebol não tem o campeonato da LSP de 1919 (D-176)
 - **1922 LSP:** era amadora (o profissionalismo começa em 1963) / campeonato da liga de Parnaíba (LSP, Liga Sportiva Parnahybana), antes da Federação (1941): uma edição por liga (escopo de 22/12/2026); campeão pelas três listas / campeão pelas listas da RSSSF, da Wikipédia e do Futebol Nacional; o Bola n@ Área e o Campeões do Futebol (outra linhagem de listas) não têm o campeonato da LSP de 1922 (D-176)

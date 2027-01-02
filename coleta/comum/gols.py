@@ -48,6 +48,8 @@ def _lado(texto: str) -> list[dict] | None:
     faltam = 0   # gols do "(n)" ainda sem minuto ("Andremedes (2) ?p, ?p")
     for parte in re.split(r",|\s+e\s+|\s+and\s+|\s+&\s+", texto):
         parte = parte.strip().strip(".")
+        # o "] - 2nd leg" da linha de ida e volta colado no último nome ("Lelé] -", Série C 2003; RC5-731)
+        parte = re.sub(r"\]\s*-?\s*(?:\d\w*\s+leg\b.*)?$", "", parte, flags=re.I).strip()
         # o resultado dos pênaltis colado no nome ("PK: 6-5 Alef Manga", Copa do Brasil 2023; já nas colunas do jogo; RC5-634)
         parte = re.sub(r"^PK:\s*\d+\s*-\s*\d+\s*", "", parte, flags=re.I)
         if not parte:
@@ -70,7 +72,8 @@ def _lado(texto: str) -> list[dict] | None:
             parte = parte[:-1].strip()
         # ... e o pênalti ("Nando/PEN", "Esquerdinha [pen]", Piauiense 2002-2004): também era gol normal (BRPI1-013)
         penal = False
-        if mpn := re.search(r"\s*(?:/\s*pen|\[\s*pen\s*\])(?=[\s\d']|$)|\s+pen\.?$", parte, re.I):   # e "Willian pen"
+        # (e "João Marcelo/PEN(2)", com o número colado: CE 2002, RC5-731)
+        if mpn := re.search(r"\s*(?:/\s*pen|\[\s*pen\s*\])(?=[\s\d'(]|$)|\s+pen\.?$", parte, re.I):   # e "Willian pen"
             parte, penal = (parte[:mpn.start()] + " " + parte[mpn.end():]).strip(), True
         elif mpn := re.search(r"\s+p$", parte):   # "Alcimar p", sem minuto (Piauiense 2004; só o "p" minúsculo; RC5-443)
             parte, penal = parte[:mpn.start()].strip(), True

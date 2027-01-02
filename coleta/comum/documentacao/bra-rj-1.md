@@ -9,7 +9,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Clubes:** 84; **artilheiros:** 119 temporadas com artilheiro (128 linhas, com empates).
 - **Classificação final:** 129 temporadas; **rodada a rodada:** 30 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 2563 linhas.
-- **No banco (`db/futebol.db`):** sim (129 edições, 14088 jogos).
+- **No banco (`db/futebol.db`):** sim (129 edições, 14077 jogos).
 - **Observação da competição:** 1ª divisão do Rio de Janeiro, de 1906 a 2026: até 1959 o campeonato do Distrito Federal (a cidade do Rio), de 1960 a 1974 o do estado da Guanabara e, depois da fusão de 1975, o do estado do Rio de Janeiro. Nos anos de ligas rivais (1912, 1924, 1933-1936) cada torneio reconhecido é uma edição ("1933 AMEA", "1933 LCF"); 1979 teve o campeonato normal e o Especial.
 
 ## 2. Fontes e regras
@@ -47,7 +47,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2010s | 1208 | 100% | 100% | 89% | 0% | 0% | 0% | 74% | 0.0 |
 | 2020s | 589 | 100% | 100% | 61% | 0% | 0% | 0% | 27% | 0.0 |
 
-**Fonte de cada jogo:** RSSSF Brasil: 13469; ogol: 449; Futebol Nacional: 159.
+**Fonte de cada jogo:** RSSSF Brasil: 13470; ogol: 448; Futebol Nacional: 159.
 
 ## 5. Formato ao longo do tempo
 
@@ -199,10 +199,16 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 - 1907: título dividido entre Fluminense e Botafogo: terminaram empatados, a LMSA acabou sem decidir e a FERJ declarou os dois campeões em 1996 (D-07); sem vice
 - 1908: artilheiro pela lista da RSSSF: Edwin Cox (Fluminense), 12 gols; o Futebol Nacional dá 11 (BRARJ1-017)
+- 1909: jogo anulado, fora da conta: Bangu 0-1 América: anulado ("match anulled", a página); jogo anulado, fora da conta: Bangu 0-9 Fluminense: anulado ("match anulled", a página); jogo anulado, fora da conta: Bangu 4-2 Riachuelo: anulado ("match anulled", a página)
+- 1926: jogo anulado, fora da conta: Flamengo 3-1 São Cristóvão: 01/08: "match interrupted and cancelled"
+- 1929: jogo anulado, fora da conta: América 1-0 Botafogo: 11/08: "match canceled"; jogo anulado, fora da conta: SC AMÉRICA 3-2 MAVILIS FC: final da série de subúrbio (SC América, não o America FC); outra divisão
+- 1931: jogo anulado, fora da conta: SC Brasil 2-3 Flamengo: 22/11: "match annulled"; vale o W.O. do Flamengo de 27/12
+- 1932: jogo anulado, fora da conta: SC Brasil 1-2 Vasco: 08/05: "match cancelled"
 - 1934 AMEA: artilheiro pela lista da RSSSF: Bianco (Andarahy), 18 gols; o Futebol Nacional dá 17 (BRARJ1-017)
-- 1935 FMD: artilheiro pela lista da RSSSF: Ladislau (Bangu), 19 gols; o Futebol Nacional dá 18 (BRARJ1-017)
+- 1935 FMD: artilheiro pela lista da RSSSF: Ladislau (Bangu), 19 gols; o Futebol Nacional dá 18 (BRARJ1-017); jogo anulado, fora da conta: Botafogo 2-1 Bangu: 11/08: "match anulled and replayed in 24/Nov"; jogo anulado, fora da conta: Vasco 1-1 Botafogo: 15/09: "match anulled and replayed in 06/Oct"
 - 1937: torneio da LFRJ, a liga da pacificação (FMD e LCF juntas); o da FMD, que parou no meio, é a edição "1937 FMD"
 - 1937 FMD: torneio inacabado: parou na 8ª rodada (26 jogos) com a pacificação das ligas; a FMD proclamou o São Cristóvão campeão (invicto, 7 vitórias em 7 jogos) em 03/09/1937, e a FERJ homologou o título em dezembro de 2023
+- 1963: jogo anulado, fora da conta: Bonsucesso 0-3 Fluminense: 20/07: anulado pelo TJD ("match cancelled"); jogo anulado, fora da conta: Madureira 1-1 Vasco: 18/08: anulado pelo TJD; jogado de novo em 25/09 (Madureira 1-2 Vasco)
 - 2015: artilheiro pela lista da RSSSF: Fred (Fluminense), 12 gols; o Futebol Nacional dá 11 (BRARJ1-017)
 - 2018: rebaixados: America e Bonsucesso, os 2 últimos do Grupo X (a página: "Os 2 últimos são rebaixados"; Wikipédia pt, Campeonato Carioca de 2018); o America joga o Carioca de 2019 (RC5-516)
 
@@ -257,12 +263,18 @@ Registradas nos módulos de `coleta/bra-rj-1/`; cada uma também aparece no rela
 ### Observações das edições (`importar.OBS_EDICAO`)
 
 - **2015:** artilheiro pela lista da RSSSF: Fred (Fluminense), 12 gols; o Futebol Nacional dá 11 (BRARJ1-017)
-- **1935 FMD:** artilheiro pela lista da RSSSF: Ladislau (Bangu), 19 gols; o Futebol Nacional dá 18 (BRARJ1-017)
+- **1935 FMD:** artilheiro pela lista da RSSSF: Ladislau (Bangu), 19 gols; o Futebol Nacional dá 18 (BRARJ1-017) / jogo anulado, fora da conta: Botafogo 2-1 Bangu: 11/08: "match anulled and replayed in 24/Nov" / jogo anulado, fora da conta: Vasco 1-1 Botafogo: 15/09: "match anulled and replayed in 06/Oct"
 - **1934 AMEA:** artilheiro pela lista da RSSSF: Bianco (Andarahy), 18 gols; o Futebol Nacional dá 17 (BRARJ1-017)
 - **1908:** artilheiro pela lista da RSSSF: Edwin Cox (Fluminense), 12 gols; o Futebol Nacional dá 11 (BRARJ1-017)
 - **1907:** título dividido entre Fluminense e Botafogo: terminaram empatados, a LMSA acabou sem decidir e a FERJ declarou os dois campeões em 1996 (D-07); sem vice
 - **1937:** torneio da LFRJ, a liga da pacificação (FMD e LCF juntas); o da FMD, que parou no meio, é a edição "1937 FMD"
 - **1937 FMD:** torneio inacabado: parou na 8ª rodada (26 jogos) com a pacificação das ligas; a FMD proclamou o São Cristóvão campeão (invicto, 7 vitórias em 7 jogos) em 03/09/1937, e a FERJ homologou o título em dezembro de 2023
+- **1909:** jogo anulado, fora da conta: Bangu 0-1 América: anulado ("match anulled", a página) / jogo anulado, fora da conta: Bangu 0-9 Fluminense: anulado ("match anulled", a página) / jogo anulado, fora da conta: Bangu 4-2 Riachuelo: anulado ("match anulled", a página)
+- **1926:** jogo anulado, fora da conta: Flamengo 3-1 São Cristóvão: 01/08: "match interrupted and cancelled"
+- **1929:** jogo anulado, fora da conta: América 1-0 Botafogo: 11/08: "match canceled" / jogo anulado, fora da conta: SC AMÉRICA 3-2 MAVILIS FC: final da série de subúrbio (SC América, não o America FC); outra divisão
+- **1931:** jogo anulado, fora da conta: SC Brasil 2-3 Flamengo: 22/11: "match annulled"; vale o W.O. do Flamengo de 27/12
+- **1932:** jogo anulado, fora da conta: SC Brasil 1-2 Vasco: 08/05: "match cancelled"
+- **1963:** jogo anulado, fora da conta: Bonsucesso 0-3 Fluminense: 20/07: anulado pelo TJD ("match cancelled") / jogo anulado, fora da conta: Madureira 1-1 Vasco: 18/08: anulado pelo TJD; jogado de novo em 25/09 (Madureira 1-2 Vasco)
 
 ### Clube trocado pelo ogol numa temporada (código -> código) (`importar.CORRIGE_OGOL`)
 

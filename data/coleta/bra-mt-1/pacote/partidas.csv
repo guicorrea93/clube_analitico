@@ -399,9 +399,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1977-0040,1977,Primeira fase,,,1977-04-27,,Mato Grosso EC,Operário-MS,2,3,,,,,,,RSSSF Brasil,,,
 1977-0041,1977,Primeira fase,,,1977-04-27,,Comercial-MS,CEOV Operário,0,0,,,,,,,RSSSF Brasil,,,
 1977-0042,1977,Primeira fase,,,1977-05-01,,Cáceres,Mixto,1,0,,,,,,,RSSSF Brasil,,,
-1977-0043,1977,Primeira fase,,,1977-05-01,,União-MT,Operário-MS,,,,,awd,,,,RSSSF Brasil,,,W.O.: vitória do Operário-MS
-1977-0044,1977,Primeira fase,,,1977-05-01,,Industriária,União-MT,3,1,,,,,,,RSSSF Brasil,,,
-1977-0045,1977,Primeira fase,,,1977-05-01,,Mato Grosso EC,Dom Bosco-MT,1,4,,,,,,,RSSSF Brasil,,,
+1977-0043,1977,Primeira fase,,,1977-05-01,,União-MT,Operário-MS,,,,,awd,,,,RSSSF Brasil,,,"W.O.: vitória do Operário-MS; originally 2-0, União used an ineligible player"
+1977-0044,1977,Primeira fase,,,1977-05-04,,Industriária,União-MT,3,1,,,,,,,RSSSF Brasil,,,
+1977-0045,1977,Primeira fase,,,1977-05-04,,Mato Grosso EC,Dom Bosco-MT,1,4,,,,,,,RSSSF Brasil,,,
 1977-0046,1977,Primeira fase,,,1977-05-08,,Mixto,Comercial-MS,3,3,,,,,,,RSSSF Brasil,,,
 1977-0047,1977,Primeira fase,,,1977-05-08,,Operário-MS,Cáceres,4,0,,,,,,,RSSSF Brasil,,,
 1977-0048,1977,Primeira fase,,,1977-05-12,,Industriária,Cáceres,0,1,,,,,,,RSSSF Brasil,,,

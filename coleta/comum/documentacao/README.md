@@ -11,7 +11,7 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Copa do Brasil | 38 (1989–2026) | 4165 | 6008 | 0 | 415 | 77 / 0 | sim (38 edições, 4165 jogos) | 6 | [bra-copa-do-brasil](bra-copa-do-brasil.md) |
 | Campeonato Paulista | 135 (1902–2026) | 21849 | 6896 | 0 | 112 | 188 / 111 | sim (135 edições, 21849 jogos) | 4 | [bra-sp-1](bra-sp-1.md) |
 | Campeonato Paulista Série A2 | 80 (1947–2026) | 9214 | 4567 | 0 | 184 | 114 / 28 | sim (80 edições, 9214 jogos) | 5 | [bra-sp-2](bra-sp-2.md) |
-| Campeonato Carioca | 129 (1906–2026) | 14077 | 3414 | 0 | 84 | 206 / 98 | sim (129 edições, 14088 jogos) | 3 | [bra-rj-1](bra-rj-1.md) |
+| Campeonato Carioca | 129 (1906–2026) | 14077 | 3414 | 0 | 84 | 206 / 98 | sim (129 edições, 14077 jogos) | 3 | [bra-rj-1](bra-rj-1.md) |
 | Campeonato Mineiro | 113 (1915–2026) | 11513 | 24394 | 0 | 96 | 170 / 116 | sim (113 edições, 11513 jogos) | 4 | [bra-mg-1](bra-mg-1.md) |
 | Campeonato Gaúcho | 107 (1918–2026) | 12887 | 4187 | 0 | 119 | 185 / 121 | sim (107 edições, 12887 jogos) | 5 | [bra-rs-1](bra-rs-1.md) |
 | Campeonato Paranaense | 113 (1915–2026) | 14570 | 2496 | 0 | 144 | 193 / 185 | sim (113 edições, 14571 jogos) | 7 | [bra-pr-1](bra-pr-1.md) |
@@ -23,17 +23,17 @@ Regras de trabalho, ordem das pendências e como fazer uma competição nova: `c
 | Campeonato Alagoano | 105 (1918–2026) | 3928 | 2922 | 0 | 52 | 100 / 60 | sim (105 edições, 3928 jogos) | 5 | [bra-al-1](bra-al-1.md) |
 | Campeonato Paraense | 114 (1908–2026) | 4664 | 3596 | 0 | 67 | 213 / 87 | sim (114 edições, 4664 jogos) | 5 | [bra-pa-1](bra-pa-1.md) |
 | Campeonato Mato-Grossense | 88 (1936–2026) | 4034 | 2283 | 0 | 72 | 151 / 58 | sim (88 edições, 4034 jogos) | 5 | [bra-mt-1](bra-mt-1.md) |
-| Campeonato Amazonense | 110 (1914–2026) | 3755 | 3017 | 0 | 47 | 156 / 63 | sim (110 edições, 3755 jogos) | 5 | [bra-am-1](bra-am-1.md) |
-| Campeonato Potiguar | 107 (1919–2026) | 5737 | 2491 | 0 | 51 | 228 / 107 | sim (107 edições, 5737 jogos) | 5 | [bra-rn-1](bra-rn-1.md) |
+| Campeonato Amazonense | 110 (1914–2026) | 3755 | 3020 | 0 | 47 | 156 / 63 | sim (110 edições, 3755 jogos) | 5 | [bra-am-1](bra-am-1.md) |
+| Campeonato Potiguar | 107 (1919–2026) | 5737 | 2496 | 0 | 51 | 228 / 107 | sim (107 edições, 5737 jogos) | 5 | [bra-rn-1](bra-rn-1.md) |
 | Campeonato Paraibano | 104 (1919–2026) | 7846 | 2630 | 0 | 76 | 223 / 113 | sim (104 edições, 7846 jogos) | 5 | [bra-pb-1](bra-pb-1.md) |
 | Campeonato Maranhense | 105 (1918–2026) | 4601 | 3264 | 0 | 69 | 190 / 112 | sim (105 edições, 4601 jogos) | 5 | [bra-ma-1](bra-ma-1.md) |
-| Campeonato Sergipano | 103 (1918–2026) | 7227 | 3164 | 0 | 55 | 150 / 117 | sim (103 edições, 7188 jogos) | 4 | [bra-se-1](bra-se-1.md) |
+| Campeonato Sergipano | 103 (1918–2026) | 7227 | 3164 | 0 | 55 | 152 / 115 | sim (103 edições, 7227 jogos) | 4 | [bra-se-1](bra-se-1.md) |
 | Campeonato Sul-Mato-Grossense | 48 (1979–2026) | 3520 | 2434 | 0 | 66 | 151 / 25 | sim (48 edições, 3520 jogos) | 4 | [bra-ms-1](bra-ms-1.md) |
 | Campeonato Brasiliense | 71 (1959–2026) | 4103 | 3886 | 0 | 74 | 125 / 35 | sim (71 edições, 4103 jogos) | 4 | [bra-df-1](bra-df-1.md) |
 | Campeonato Roraimense | 73 (1946–2026) | 1011 | 1803 | 0 | 15 | 78 / 10 | sim (73 edições, 1011 jogos) | 5 | [bra-rr-1](bra-rr-1.md) |
 | Campeonato Rondoniense | 82 (1945–2026) | 2107 | 2012 | 0 | 67 | 106 / 26 | sim (82 edições, 2107 jogos) | 5 | [bra-ro-1](bra-ro-1.md) |
 | Campeonato Acreano | 98 (1919–2026) | 1764 | 2452 | 0 | 38 | 85 / 11 | sim (98 edições, 1764 jogos) | 5 | [bra-ac-1](bra-ac-1.md) |
-| Campeonato Piauiense | 128 (1916 LSP–2026) | 3655 | 2333 | 0 | 39 | 179 / 39 | sim (128 edições, 3658 jogos) | 5 | [bra-pi-1](bra-pi-1.md) |
+| Campeonato Piauiense | 128 (1916 LSP–2026) | 3655 | 2336 | 0 | 39 | 179 / 39 | sim (128 edições, 3655 jogos) | 5 | [bra-pi-1](bra-pi-1.md) |
 | Campeonato Tocantinense | 34 (1993–2026) | 1874 | 1818 | 0 | 31 | 80 / 10 | sim (34 edições, 1874 jogos) | 5 | [bra-to-1](bra-to-1.md) |
 | Campeonato Amapaense | 81 (1944–2026) | 1377 | 1434 | 0 | 26 | 98 / 11 | sim (81 edições, 1377 jogos) | 5 | [bra-ap-1](bra-ap-1.md) |
 | Campeonato Capixaba | 110 (1917–2026) | 5527 | 3348 | 0 | 90 | 117 / 59 | sim (110 edições, 5527 jogos) | 5 | [bra-es-1](bra-es-1.md) |

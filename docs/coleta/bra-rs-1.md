@@ -36,7 +36,7 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 | 1932 | RSSSF | 6 | 5 (0) | 31 | 0 | 0 / 0 | Grêmio | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1933 | RSSSF | 11 | 9 (0) | 54 | 0 | 0 / 0 | São Paulo-RS | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1934 | RSSSF | 14 | 12 (0) | 38 | 0 | 0 / 0 | Internacional | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
-| 1935 | RSSSF | 20 | 23 (0) | 126 | 0 | 0 / 0 | Farroupilha | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
+| 1935 | RSSSF | 18 | 23 (0) | 126 | 0 | 0 / 0 | Farroupilha | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1936 | RSSSF | 11 | 12 (0) | 64 | 0 | 0 / 0 | Rio Grande | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1937 | RSSSF | 11 | 14 (0) | 63 | 0 | 0 / 0 | Grêmio Santanense | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
 | 1938 | RSSSF | 11 | 13 (0) | 52 | 0 | 0 / 0 | Guarany de Bagé | calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró) |
@@ -330,7 +330,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 
 ### 1935
 
-- nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brasil
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Brasil das Minas S. Jerônimo
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Grêmio
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Juventude
@@ -339,7 +338,6 @@ ou nos outros pacotes usa o mesmo nome (cadastro comum `data/coleta/comum/clubes
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Operário de Uruguaiana
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): Osório de Dom Pedrito
 - nome da RSSSF sem clube no ogol (jogos dele ficam de fora): SC Rio Branco
-- Brasil — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Brasil de Pelotas)
 - Brasil das Minas S. Jerônimo — clube que o ogol não tem; entra só pela RSSSF
 - Grêmio — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Grêmio)
 - Juventude — sem calendário no ogol nesta temporada; é o clube do mesmo nome em outras temporadas (Juventude)

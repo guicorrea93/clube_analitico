@@ -50,8 +50,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1947,5,Sergipe,11,5,1,5,25,22,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1947,6,Palestra-SE,11,5,1,5,22,24,11,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1947,7,Paulistano-SE,10,3,3,4,20,23,9,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1947,8,Atlântico-SE,8,1,2,5,14,29,4,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1947,9,Santa Cruz-SE,3,0,1,2,3,12,1,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1947,8,Atlântico-SE,11,1,3,7,17,41,5,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1948,1,Vasco-SE,14,9,3,2,45,27,21,0,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1948,2,Ipiranga (Maruim),8,5,2,1,20,17,12,0,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1948,3,Pirambu,12,8,2,2,37,20,18,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
@@ -126,8 +125,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1953,7,Paulistano-SE,14,4,3,7,15,20,11,0,,"RSSSF (classificação final publicada, do 3º para baixo)",
 1953,8,Atlético-SE,14,3,0,11,14,61,6,0,,"RSSSF (classificação final publicada, do 3º para baixo)",
 1953,9,Palestra-SE,14,2,1,11,12,39,5,0,,"RSSSF (classificação final publicada, do 3º para baixo)",
-1953,10,ADM,4,2,1,1,3,0,5,0,,"RSSSF (classificação final publicada, do 3º para baixo)",
-1953,11,Passagem,5,2,0,3,8,5,4,0,,"RSSSF (classificação final publicada, do 3º para baixo)",
+1953,10,Passagem,5,2,0,3,8,5,4,0,,"RSSSF (classificação final publicada, do 3º para baixo)",
+1953,11,ADM,4,2,1,1,3,0,5,0,,"RSSSF (classificação final publicada, do 3º para baixo)",
 1953,12,Propriá,4,2,0,2,4,4,4,0,,"RSSSF (classificação final publicada, do 3º para baixo)",
 1953,13,América-SE,3,1,0,2,1,5,2,0,,"RSSSF (classificação final publicada, do 3º para baixo)",
 1953,14,Itabaiana,4,0,1,3,1,5,1,0,,"RSSSF (classificação final publicada, do 3º para baixo)",
@@ -507,14 +506,14 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1996,10,Propriá,17,1,3,13,9,48,6,0,rebaixado,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1997,1,Itabaiana,48,28,10,10,80,55,95,1,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",bônus de 1 ponto (tabela ou nota da página)
 1997,2,Confiança,48,32,10,6,84,25,111,5,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",bônus de 5 pontos (tabela ou nota da página)
-1997,3,Olímpico-SE,37,10,8,19,30,65,38,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1997,4,Sergipe,47,17,15,15,64,59,67,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",bônus de 1 ponto (tabela ou nota da página)
-1997,5,Gararu,24,8,7,9,28,29,31,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1997,6,Guarany-SE,32,8,16,8,40,40,40,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1997,7,Vasco-SE,31,7,13,11,37,39,34,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1997,8,Maruinense,32,8,10,14,34,38,34,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1997,9,Pirambu,31,4,7,20,20,51,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
-1997,10,Estanciano,18,2,4,12,13,29,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1997,3,Sergipe,47,17,15,15,64,59,67,1,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",bônus de 1 ponto (tabela ou nota da página)
+1997,4,Gararu,24,8,7,9,28,29,31,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1997,5,Vasco-SE,31,7,13,11,37,39,34,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1997,6,Maruinense,32,8,10,14,34,38,34,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1997,7,Guarany-SE,32,8,16,8,40,40,40,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1997,8,Olímpico-SE,37,10,8,19,30,65,38,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1997,9,Estanciano,18,2,4,12,13,29,10,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
+1997,10,Pirambu,31,4,7,20,20,51,19,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",
 1998,1,Lagartense,19,13,3,3,33,15,44,2,campeao,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",bônus de 2 pontos (tabela ou nota da página)
 1998,2,Vasco-SE,19,11,2,6,23,25,36,1,vice,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",bônus de 1 ponto (tabela ou nota da página)
 1998,3,Sergipe,19,9,5,5,31,16,32,0,,"calculada (fase alcançada, pontos da última fase, pontos, vitórias, saldo, gols pró)",

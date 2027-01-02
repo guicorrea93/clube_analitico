@@ -3223,13 +3223,15 @@ colocado será rebaixad" na página, mas União Beltrão joga a edição seguint
 
 ### 2024
 
-- tabela publicada x jogos — Primeira fase / -: Azuriz Futebol tabela [11, 5, 2, 4, 13, 12] jogos [11, 5, 2, 4, 12, 12] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
+- tabela publicada x jogos — Primeira fase / -: Azuriz Futebol tabela [11, 5, 2, 4, 13, 12] jogos [11, 5, 2, 4, 12, 12] — há jogo do clube sem conferência no ogol
 - tabela publicada x jogos — Primeira fase / -: Galo Maringá 2020 tabela [11, 1, 4, 6, 13, 23] jogos [11, 1, 4, 6, 13, 22] — RSSSF e ogol trazem os mesmos placares para todos os jogos do clube: o erro é da tabela publicada
 - tabela publicada x jogos — Final / -: Coritiba tabela [13, 8, 3, 2, 26, 9] jogos [15, 8, 4, 3, 28, 13] — a tabela conta 13 jogos e as fontes trazem 15
 - tabela publicada x jogos — Final / -: Maringá tabela [12, 6, 4, 2, 18, 10] jogos [17, 7, 6, 4, 23, 17] — a tabela conta 12 jogos e as fontes trazem 17
 - tabela publicada x jogos — Final / -: Operário-PR tabela [12, 5, 3, 4, 11, 9] jogos [15, 6, 4, 5, 13, 11] — a tabela conta 12 jogos e as fontes trazem 15
 - tabela publicada x jogos — Final / -: Azuriz Futebol tabela [12, 5, 3, 4, 12, 12] jogos [13, 5, 3, 5, 12, 13] — a tabela conta 12 jogos e as fontes trazem 13
 - tabela publicada x jogos — Final / -: FC Cascavel tabela [12, 5, 3, 4, 11, 11] jogos [13, 5, 4, 4, 12, 12] — a tabela conta 12 jogos e as fontes trazem 13
+- jogo só no ogol, incluído em 1ª FASE: FC Cascavel 1-0 Cianorte (2024-02-15)
+- jogo só no ogol, incluído em 1ª FASE: Azuriz Futebol 1-0 PSTC (2024-02-25)
 
 ### 2025
 

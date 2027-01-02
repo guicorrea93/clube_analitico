@@ -1479,6 +1479,16 @@ paralelo, um lê o arquivo no meio da gravação do outro (JSONDecodeError).
   `classificacao_rodada` do SE conta o W.O. **Gols:** "[og] Nome", "'og", "-og", "og 7'" = contra; "PK: x-y" sai (Copa).
 - **Pergunta aberta:** RC5-642 (PE 2002: D-263 x RC5-480).
 
+**3º parecer de 02/01/2027 (reconferência do dfaa0825b)**
+- **D-331:** `estagio(c)` (a última fase é liga só, sem grupos, com os mesmos clubes da anterior): aí os pontos da última
+  fase não desempatam. **D-332:** `desempate_d332` só no nível com isento (depois dos pontos das fases comuns, antes da
+  D-321); nas ligas um W.O. entre muitos jogos não passa à frente das vitórias (RJ 1938).
+- **NAO_ISENTO** (RR 1983) e **CLASSIFICACAO_PAGINA** também no SE (1953). `nota_em_coluna` aceita a linha só com recuo
+  (MT 1977); no PR só antes de 2016 (as súmulas de 2024). O W.O. não corta a nota na vírgula. Ida e volta com o público no
+  meio (RN, PI 2004). Gols: "/PEN(2)", "Lelé] -" (o lado vazio, "[Cafu, Pael, Ronis;]", não: os autores só entram quando
+  fecham com o placar).
+- **Não feito:** RC5-732 (o mando do ogol nas 110 edições em que a página escreve o vencedor primeiro): rodada própria.
+
 ## 7. Decisões do Guilherme já tomadas
 
 - **Novorizontino:** separado. "GE Novorizontino" (1973-1999) e "Novorizontino" (Grêmio Novorizontino, 2010) (20/11).

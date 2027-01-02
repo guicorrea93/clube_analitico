@@ -677,6 +677,9 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0031,River-PI,Sílvio,60,,penalti,RSSSF
 2004-0031,River-PI,Sílvio,82,,normal,RSSSF
 2004-0031,Piauí,Roberto,32,,normal,RSSSF
+2004-0033,Parnaíba,Jean,,,normal,RSSSF
+2004-0033,River-PI,Wagner,,,normal,RSSSF
+2004-0034,Parnaíba,Cipó,67,,normal,RSSSF
 2004-0035,River-PI,Ivair,,,normal,RSSSF
 2004-0036,Parnaíba,Gleyson,90,1,normal,RSSSF
 2004-0037,Oeiras AC,Robson,,,normal,RSSSF
@@ -713,7 +716,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2004-0053,Comercial-PI,Macedo,,,normal,RSSSF
 2004-0053,Oeiras AC,Nevada,,,normal,RSSSF
 2004-0054,River-PI,Evair,15,,normal,RSSSF
-2004-0055,4 de Julho,Esquerdinha,,,penalti,RSSSF
+2004-0055,4 de Julho,Esquerdinha [pen,,,normal,RSSSF
 2004-0056,Caiçara,Silvan,,,normal,RSSSF
 2004-0056,Caiçara,Silvan,,,normal,RSSSF
 2004-0057,Piauí,Zé Rodrigues,,,normal,RSSSF

@@ -353,7 +353,7 @@ def ler_rsssf(ano: int, mapa: dict[str, str], rs: list) -> list[Partida]:
                 if max(sm, sv) >= 0.5 and sm != sv:
                     p.especial = "wo-m" if sm > sv else "wo-v"
                     venc = nome(m if sm > sv else v)
-                    resto = [x.strip() for x in re.split(r";", re.sub(r"(?:W\.O\.:\s*)?(?:score unknown;\s*)?victory awarded to [^;\]]+",
+                    resto = [x.strip(" ,") for x in re.split(r";", re.sub(r"(?:W\.O\.:\s*)?(?:score unknown;\s*)?victory awarded to [^;,\]]+",
                                                                       "", j.nota)) if x.strip(" ;")]
                     p.obs = "; ".join([f"placar desconhecido: vitória do {venc} (a página diz só quem venceu; conta como "
                                        f"vitória sem gols, como o W.O.)" if "score unknown" in j.nota else f"W.O.: vitória do {venc}",
@@ -1256,6 +1256,22 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         vb = (pv * cd[b3][1] + cd[b3][2], cd[b3][4] - cd[b3][5], pen[1])
         if va != vb:
             terceiro, quarto = (a3, b3) if va > vb else (b3, a3)
+    # D-331: os pontos da última fase só desempatam quando ela é uma fase de verdade; o estágio (liga só, sem grupos, com os
+    # mesmos clubes da fase anterior: um turno) não (PE 2002 Central 4º; RC5-642)
+    clubes_da_fase: dict = defaultdict(set)
+    for p in partidas:
+        clubes_da_fase[p.fase].update((p.mandante, p.visitante))
+    def estagio(c):
+        fs = {p.fase for p in na_ultima[c]}
+        ant = max((o for o in set(ordem_fase.values()) if 1 <= o < alcance[c]), default=None)
+        if not fs or ant is None:
+            return False
+        cant = set().union(*(clubes_da_fase[f] for f, o in ordem_fase.items() if o == ant))
+        cult = set().union(*(clubes_da_fase[f] for f in fs))
+        return bool(cant) and cult == cant and all(not p.grupo for p in partidas if p.fase in fs)
+    def desempate_d332(c):   # D-332: quem perdeu por W.O. na última fase fica atrás de quem perdeu em campo (RC5-735)
+        return (any((p.especial == "wo-m" and p.visitante == c) or (p.especial == "wo-v" and p.mandante == c)
+                    for p in na_ultima[c]),)
     def desempate_d321(c):   # D-321: com isento, o empate nos pontos das fases comuns sai pelas vitórias e o saldo nelas
         a = alcance[c]
         if por_jogo(a) or rebaix_comum[a] or not isento[a] or not fases_comuns[a]:
@@ -1274,8 +1290,10 @@ def classificacao(ano: int, partidas: list[Partida], tabs: list[tuple], ajustes:
         x = camp[c]
         # (no empate de campanha, os pontos da última fase do clube desempatam antes das vitórias: MA 1974, o Sampaio, 3
         # pontos no Third Stage, à frente do Ferroviário, 2; RC5-480)
-        return (c != campeao, c not in co, c != vice, c != terceiro, c != quarto, -alcance[c], -ult(c), *desempate_d321(c), *desempate_d247(c),
-                -pts_nivel(c), -pts(c), -pts_ultima(c), -x[1], -(x[4] - x[5]), -x[4], nome(c))
+        return (c != campeao, c not in co, c != vice, c != terceiro, c != quarto, -alcance[c], -ult(c),
+                *(desempate_d332(c) if isento[alcance[c]] else ()), *desempate_d321(c), *desempate_d247(c),
+                -pts_nivel(c), -pts(c),
+                -(0 if estagio(c) else pts_ultima(c)), -x[1], -(x[4] - x[5]), -x[4], nome(c))
     ordem = sorted(camp, key=chave)
     # o vice calculado (o 2º da tabela) fica pela ordem sem os pontos por jogo (D-262: o vice vem das fontes)
     def chave_vice(c):
@@ -1532,6 +1550,10 @@ OBS_EDICAO: dict[str, list[str]] = {
              "vice: Fluminense (Wikipédia e a página do Futebol Nacional: final Fluminense 2-2 e 0-2 Piauí, \"Fluminense "
              "vice-campeão\"); o resumo do Futebol Nacional dá o Altos, por erro"],
 }
+# os jogos anulados de fato do RC5-635 ficam de fora da conta, com a nota na edição (RC5-730, RC5-737)
+for (_a, _m, _v, _gm, _gv), _motivo in JOGOS_ANULADOS.items():
+    if _a in ('1963',):
+        OBS_EDICAO.setdefault(_a, []).append(f"jogo anulado, fora da conta: {_m} {_gm}-{_gv} {_v}: {_motivo}")
 # notas da página que ficam na edição (RC5-631, RC5-640)
 OBS_EDICAO.setdefault('1961', []).append('tabela final da página da RSSSF corrigida na leitura: o Ríver tem 11 V, 3 E e 1 D em 14 jogos (são 15); pelos jogos e pelos 22 pontos, 10 V, 2 E e 2 D (RC5-588, RC5-640)')
 # campeões das ligas de 1916-1940 em que outra linhagem de listas, que a coleta não usa (Bola n@ Área, do almanaque, e

@@ -1724,7 +1724,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1929-0061,1929,Fase única,,,1929-07-28,,Fluminense,Bangu,1,0,,,,,,,RSSSF Brasil,ogol:4316707,,
 1929-0062,1929,Fase única,,,1929-07-28,,Andarahy,América-RJ,1,2,,,,,,,RSSSF Brasil,ogol:4316708,,
 1929-0063,1929,Fase única,,,1929-07-28,,Vasco,Syrio e Libanez,5,1,,,,,,,RSSSF Brasil,ogol:4316709,,
-1929-0064,1929,Fase única,,,1929-07-28,,Bonsucesso,SC Brasil-RJ,5,1,,,,,,,RSSSF Brasil,ogol:4316710,,
+1929-0064,1929,Fase única,,,1929-07-28,,Bonsucesso,SC Brasil-RJ,5,1,,,,,,,RSSSF Brasil,ogol:4316710,,match annuled; new matched scheduled to 03/Nov; Bonsucesso won the new match by WO
 1929-0065,1929,Fase única,,,1929-08-04,,SC Brasil-RJ,Fluminense,0,0,,,,,,,RSSSF Brasil,ogol:4316701,,
 1929-0066,1929,Fase única,,,1929-08-04,,Syrio e Libanez,Flamengo,3,0,,,,,,,RSSSF Brasil,ogol:4316702,,
 1929-0067,1929,Fase única,,,1929-08-04,,Botafogo,Bangu,3,5,,,,,,,RSSSF Brasil,ogol:4316703,,
@@ -3792,8 +3792,8 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1948-0042,1948,Fase única,,,1948-09-05,,Madureira,Vasco,1,6,,,,,,,RSSSF Brasil,ogol:4309929,,
 1948-0043,1948,Fase única,,,1948-09-05,,América-RJ,Fluminense,0,4,,,,,,,RSSSF Brasil,ogol:4309930,,
 1948-0044,1948,Fase única,,,1948-09-05,,São Cristóvão,Canto do Rio,1,2,,,,,,,RSSSF Brasil,ogol:4309931,,
-1948-0045,1948,Fase única,,,1948-09-05,,Olaria,Bonsucesso,4,2,,,,,,,RSSSF Brasil,ogol:4309932,,Obs: Jogo suspenso no dia 5 (Rua Bariri) pelo árbitro Mr. Ford sob alegação de falta de
-1948-0046,1948,Fase única,,,1948-09-18,,Bonsucesso,Flamengo,1,3,,,,,,,ogol,ogol:4309926,,
+1948-0045,1948,Fase única,,,1948-09-05,,Olaria,Bonsucesso,4,2,,,,,,,RSSSF Brasil,ogol:4309932,,"Obs: Jogo suspenso no dia 5 (Rua Bariri) pelo árbitro Mr. Ford sob alegação de falta de garantia. Terminou dia 8, em Gal. Severiano."
+1948-0046,1948,Fase única,,,1948-09-18,,Bonsucesso,Flamengo,1,3,,,,,,,RSSSF Brasil,ogol:4309926,,
 1948-0047,1948,Fase única,,,1948-09-18,,Madureira,São Cristóvão,2,3,,,,,,,RSSSF Brasil,ogol:4309927,,
 1948-0048,1948,Fase única,,,1948-09-19,,Vasco,Fluminense,0,2,,,,,,,RSSSF Brasil,ogol:4309925,,
 1948-0049,1948,Fase única,,,1948-09-19,,Botafogo,América-RJ,1,0,,,,,,,RSSSF Brasil,ogol:4309923,,
@@ -11711,7 +11711,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2003-0057,2003,1º Turno,,10,2003-02-26,20:30,Olaria,Flamengo,2,0,,,,,,,RSSSF Brasil,ogol:3376852,,
 2003-0058,2003,1º Turno,,10,2003-02-26,20:30,Cabofriense,Botafogo,1,2,,,,,,,RSSSF Brasil,ogol:3376854,,
 2003-0059,2003,1º Turno,,10,2003-02-26,20:30,América-RJ,Bangu,0,1,,,,,,,RSSSF Brasil,ogol:3376850,,
-2003-0060,2003,1º Turno,,11,2003-03-01,,Bangu,Olaria,,,,,awd,,,,RSSSF Brasil,ogol:3376857,,"W.O.: vitória do Bangu; abandoned at 81', Olaria protested against a penalty, all players from Olaria were sent off,"
+2003-0060,2003,1º Turno,,11,2003-03-01,,Bangu,Olaria,,,,,awd,,,,RSSSF Brasil,ogol:3376857,,"W.O.: vitória do Bangu; abandoned at 81', Olaria protested against a penalty, all players from Olaria were sent off"
 2003-0061,2003,1º Turno,,11,2003-03-01,16:00,Vasco,Flamengo,1,1,,,,,,,RSSSF Brasil,ogol:3376855,,
 2003-0062,2003,1º Turno,,11,2003-03-01,16:00,Madureira,Volta Redonda,2,0,,,,,,,RSSSF Brasil,ogol:3376858,,
 2003-0063,2003,1º Turno,,11,2003-03-01,16:00,Cabofriense,Fluminense,0,2,,,,,,,RSSSF Brasil,ogol:3376856,,

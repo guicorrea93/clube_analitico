@@ -7,9 +7,9 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 - **Edições:** 103, de 1918 a 2026; sem nenhum jogo: 1920, 1921, 1922, 1923, 1924, 1927, 1928, 1929, 1932, 1933, 1934, 1935, 1936, 1937, 1939, 1940, 1941, 1942, 1962, 1963, 1964, 1965, 1966, 1967.
 - **Jogos:** 7227; **gols:** 18839; **gols com autor:** 3164 (17%); **cartões:** 0.
 - **Clubes:** 55; **artilheiros:** 48 temporadas com artilheiro (55 linhas, com empates).
-- **Classificação final:** 79 temporadas; **rodada a rodada:** 33 temporadas.
+- **Classificação final:** 79 temporadas; **rodada a rodada:** 30 temporadas.
 - **Tabelas publicadas guardadas para conferência:** 1750 linhas.
-- **No banco (`db/futebol.db`):** sim (103 edições, 7188 jogos).
+- **No banco (`db/futebol.db`):** sim (103 edições, 7227 jogos).
 - **Observação da competição:** 1ª divisão de Sergipe, de 1918 a 2026 (sem 1919, 1925, 1926, 1930, 1931 e 1938, não disputados). Título dividido em 1982 (Itabaiana e Sergipe). Edições sem página da RSSSF e sem jogos no ogol nem no Futebol Nacional entram só com campeão e vice.
 
 ## 2. Fontes e regras
@@ -22,7 +22,7 @@ Gerado por `python coleta/comum/documentar.py` a partir do pacote `data/coleta/b
 
 ## 3. Conferência
 
-- Cada temporada é comparada com as tabelas publicadas (RSSSF): 150 tabelas fecham com os jogos e 117 divergem (cada divergência é explicada no relatório, na temporada).
+- Cada temporada é comparada com as tabelas publicadas (RSSSF): 152 tabelas fecham com os jogos e 115 divergem (cada divergência é explicada no relatório, na temporada).
 - Temporadas com alguma tabela divergente: 1945, 1947, 1948, 1949, 1953, 1954, 1956, 1958, 1959, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1994, 1995, 1996, 1997, 1998, 2000, 2002, 2003, 2004, 2005, 2006, 2008, 2009, 2011, 2012, 2014, 2018, 2022, 2024, 2026.
 - Temporadas sem tabela para conferir: 1918, 1920, 1921, 1922, 1923, 1924, 1927, 1928, 1929, 1932, 1933, 1934, 1935, 1936, 1937, 1939, 1940, 1941, 1942, 1955, 1962, 1963, 1964, 1965, 1966, 1967, 1968, 1969, 1970, 1971, 1999.
 - Temporadas com menos jogos do que o ogol: 2018 (61 de 62).
@@ -56,7 +56,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1944: 9 clubes
 - 1945: 10 clubes
 - 1946: 13 clubes
-- 1947: 9 clubes
+- 1947: 8 clubes
 - 1948: 13 clubes
 - 1949: 15 clubes
 - 1950: 14 clubes
@@ -155,7 +155,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 2020: pontos corridos
 - 2021 a 2026: pontos corridos + mata-mata
 
-**Fases que aparecem** (número de temporadas): Final (33); Primeira fase (33); 1º Turno (26); 2º Turno (26); Segunda fase (19); Fase final (17); Fase regional (16); 2º Turno - Segunda fase (12); Semifinal (12); 2º Turno - Final (11); 1º Turno - Segunda fase (10); 1º Turno - Final (8); 3º Turno (7); 2º Turno - Fase final (7); Fase única (5); 4º Turno (4); Terceira fase (4); 2º Turno - Desempate (4); 1º Turno - Fase final (4); Quartas de final (4); 1º Turno - Desempate (3); Torneio de rebaixamento (3); 1º Turno - Semifinal (2); 3º Turno - Segunda fase (2); 4º Turno - Semifinal (2); 4º Turno - Final (2); 3º Turno - Desempate (2); Disputa do 3º lugar (2); 4º Turno - Segunda fase (1); 4º Turno - Desempate (1); 2º Turno - Semifinal (1); 3º Turno - Final (1); Desempate do vice (1).
+**Fases que aparecem** (número de temporadas): Final (33); Primeira fase (33); 1º Turno (26); 2º Turno (26); Segunda fase (19); Fase final (17); Fase regional (16); 2º Turno - Segunda fase (12); Semifinal (12); 2º Turno - Final (11); 1º Turno - Segunda fase (10); 1º Turno - Final (8); 3º Turno (7); 2º Turno - Fase final (7); Fase única (5); 4º Turno (4); Terceira fase (4); 2º Turno - Desempate (4); 1º Turno - Fase final (4); Quartas de final (4); 1º Turno - Desempate (3); Torneio de rebaixamento (3); 1º Turno - Semifinal (2); 3º Turno - Segunda fase (2); 4º Turno - Semifinal (2); 4º Turno - Final (2); 3º Turno - Desempate (2); Disputa do 3º lugar (2); 4º Turno - Segunda fase (1); 4º Turno - Desempate (1); 2º Turno - Semifinal (1); 3º Turno - Final (1); Desempate do vice (1); Primeira fase - Final (1).
 
 **Observações das edições:**
 
@@ -296,6 +296,7 @@ Registradas nos módulos de `coleta/bra-se-1/`; cada uma também aparece no rela
 
 ### Fases da página renomeadas (por temporada) (`rsssf_se1.FASE_ANO`)
 
+- **1997:** Quadrangular → Primeira fase - Final
 - **2017:** Second Phase - Hexagonal → Segunda fase; Second Phase - Quadrangular do Rebaixamento → Torneio de rebaixamento
 - **1980:** - Itabaiana: +1bp (won second stage) → Fase final
 - **1984:** First Round → 1º Turno; First Round Playoff → 1º Turno - Final; Second Round → 2º Turno; Second Round Playoff → 2º Turno - Final; Third Round → 3º Turno; Fourth Round → 4º Turno; Second Place Playoff → Desempate do vice; Final Phase → Fase final
@@ -366,6 +367,7 @@ Registradas nos módulos de `coleta/bra-se-1/`; cada uma também aparece no rela
 
 ### Nomes ambíguos casados à mão, por temporada (`importar.NOME_ANO`)
 
+- **1947 · Santa Cruz:** [rs:Atlântico] o Atlântico de Aracaju, com o nome de antes de junho de 1947
 - **1918-1992 · Olímpico:** [15728] Olímpico FC, de Aracaju (cabeçalhos de 1943-1986), hoje Olímpico Pirambu
 - **1993-1995 · Olímpico:** [3372] Olímpico EC, de Itabaianinha (cabeçalho de 1993; 1994-1995 sem cidade na página)
 - **1996 · Olímpico EC:** [3372] Olímpico EC, de Itabaianinha (cabeçalho de 1996)

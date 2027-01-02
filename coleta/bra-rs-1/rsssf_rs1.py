@@ -382,7 +382,11 @@ _POR_PAGINA: list[tuple[str, list]] = [
     # "9º RI" (1935, 1936), a prorrogação do 2º desempate de 1938 (Guarany 1-0 Riograndense, a 3 minutos; o título),
     # o lixo do escaneamento ("??? 0-1", 1962; "AlM1ORÉ", 1963), dois jogos na mesma linha (1964, 1985), o placar "2X1"
     # (1974) e os pênaltis da final do 2º turno de 2011 (Internacional 4-2), que ficavam longe do jogo
-    ("rs1935.htm", [(r"\b9º[ \t]*(?:REGIMENTO|RI)\b", "Nono RI", "\"9º REGIMENTO\": o leitor recusa nome com número")]),
+    ("rs1935.htm", [(r"\b9º[ \t]*(?:REGIMENTO|RI)\b", "Nono RI", "\"9º REGIMENTO\": o leitor recusa nome com número"),
+                    # a "FINAL" de 06/10 (Grêmio Santanense 4-0 Operário de Uruguaiana) é a decisão da Zona Fronteira, antes
+                    # das finais em Porto Alegre: fica na fase regional (RC5-736)
+                    (r"(?m)^[ \t]*FINAL[ \t]*\n(\s*\[Oct 06\][^\n]*\n\s*Grêmio Santanense 4-0 Operário de Uruguaiana)",
+                     r"Final Zona Fronteira\n\1", "a final da Zona Fronteira com cara de final estadual")]),
     ("rs1936.htm", [(r"\b9º[ \t]*(?:REGIMENTO|RI)\b", "Nono RI", "\"9º RI\": o leitor recusa nome com número")]),
     ("rs1938.htm", [(r"(Guarany 1-1 Riograndense)(\s*\n[ \t]*Medina; Chines[ \t]*)\s*\n[ \t]*Prorrogação: Guarany 1-0\s*\n[ \t]*"
                      r"Gol: Rubilar aos 3 minutos", r"\1  [prorrogação: Guarany 1-0; gol: Rubilar aos 3 minutos]\2",
