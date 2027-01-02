@@ -49,10 +49,17 @@ DIVERGENCIA: dict = {
         "somam o mesmo, então a tabela não decide; fica a RSSSF",
     ("2022/23", "2023-02-26", "Mendiola 1991", "Kaya-Iloilo"):
         "divergência: a matriz da Wikipédia dá o mando ao Kaya-Iloilo (Kaya-Iloilo 4-0 Mendiola 1991) e o 6-1 do returno ao "
-        "Mendiola 1991 (Mendiola 1991 1-6 Kaya-Iloilo); o ogol não tem a temporada; fica a RSSSF (a confirmar)",
+        "Mendiola 1991 (Mendiola 1991 1-6 Kaya-Iloilo); o ogol não tem a temporada, e o transfermarkt (PFL1, 2022) põe "
+        "o Kaya-Iloilo em casa nos dois jogos e os dois em 30/04/2023, o que não desempata (num campeonato de quatro "
+        "turnos cada clube recebe duas vezes); fica a RSSSF (fechado por falta de prova, D-266; PHI1-002)",
     ("2022/23", "2023-04-30", "Kaya-Iloilo", "Mendiola 1991"):
         "divergência: a matriz da Wikipédia dá Mendiola 1991 1-6 Kaya-Iloilo (o mando ao contrário); o ogol não tem a "
-        "temporada; fica a RSSSF (a confirmar)",
+        "temporada, e o transfermarkt põe o Kaya-Iloilo em casa nos dois jogos, o que não desempata; fica a RSSSF "
+        "(fechado por falta de prova, D-266; PHI1-002)",
+    ("2024/25", "2024-11-23", "Maharlika", "Cebu FC"):
+        "divergência: o ogol e o transfermarkt (PFL1, 2024) dão o Cebu FC em casa (Cebu FC 1-0 Maharlika) e põem o Cebu "
+        "em casa também no returno (16/03/2025, 3-0), o que não fecha num turno e returno; a RSSSF e a matriz da Wikipédia "
+        "(\"match_MAH_DHC=0–1\", \"match_DHC_MAH=3–0\") dão o mando ao Maharlika: fica a RSSSF (PHI1-001)",
     ("2025/26", "2026-02-25", "Philippine Army", "Tuloy"):
         "divergência: o ogol dá o mando ao Tuloy (Tuloy 2-2 Philippine Army) e põe o Tuloy em casa nos dois jogos da fase "
         "regular; a RSSSF e a matriz da Wikipédia dão o mando ao Philippine Army",

@@ -335,7 +335,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202223-0042,2022/23,Liga,,15,2023-02-19,,Kaya-Iloilo,Cebu FC,2,3,,,,,,,RSSSF,phil2022,,
 202223-0043,2022/23,Liga,,16,2023-02-25,,Azkals Development Team,Maharlika,4,1,,,,,,,RSSSF,phil2022,,
 202223-0044,2022/23,Liga,,16,2023-02-26,,Stallion Laguna,Cebu FC,1,1,,,,,,,RSSSF,phil2022,,
-202223-0045,2022/23,Liga,,16,2023-02-26,,Mendiola 1991,Kaya-Iloilo,0,4,,,,,,,RSSSF,phil2022,,divergência: a matriz da Wikipédia dá o mando ao Kaya-Iloilo (Kaya-Iloilo 4-0 Mendiola 1991) e o 6-1 do returno ao Mendiola 1991 (Mendiola 1991 1-6 Kaya-Iloilo); o ogol não tem a temporada; fica a RSSSF (a confirmar)
+202223-0045,2022/23,Liga,,16,2023-02-26,,Mendiola 1991,Kaya-Iloilo,0,4,,,,,,,RSSSF,phil2022,,"divergência: a matriz da Wikipédia dá o mando ao Kaya-Iloilo (Kaya-Iloilo 4-0 Mendiola 1991) e o 6-1 do returno ao Mendiola 1991 (Mendiola 1991 1-6 Kaya-Iloilo); o ogol não tem a temporada, e o transfermarkt (PFL1, 2022) põe o Kaya-Iloilo em casa nos dois jogos e os dois em 30/04/2023, o que não desempata (num campeonato de quatro turnos cada clube recebe duas vezes); fica a RSSSF (fechado por falta de prova, D-266; PHI1-002)"
 202223-0046,2022/23,Liga,,17,2023-03-04,,Kaya-Iloilo,Maharlika,5,0,,,,,,,RSSSF,phil2022,,
 202223-0047,2022/23,Liga,,18,2023-03-11,,Azkals Development Team,Cebu FC,1,2,,,,,,,RSSSF,phil2022,,
 202223-0048,2022/23,Liga,,18,2023-03-12,,Mendiola 1991,Maharlika,0,1,,,,,,,RSSSF,phil2022,,
@@ -349,7 +349,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202223-0056,2022/23,Liga,,19,2023-04-16,,Mendiola 1991,Stallion Laguna,0,3,,,,,,,RSSSF,phil2022,,
 202223-0057,2022/23,Liga,,22,2023-04-23,,Cebu FC,Kaya-Iloilo,1,1,,,,,,,RSSSF,phil2022,,
 202223-0058,2022/23,Liga,,22,2023-04-26,,Stallion Laguna,Maharlika,4,1,,,,,,,RSSSF,phil2022,,
-202223-0059,2022/23,Liga,,23,2023-04-30,,Kaya-Iloilo,Mendiola 1991,6,1,,,,,,,RSSSF,phil2022,,divergência: a matriz da Wikipédia dá Mendiola 1991 1-6 Kaya-Iloilo (o mando ao contrário); o ogol não tem a temporada; fica a RSSSF (a confirmar)
+202223-0059,2022/23,Liga,,23,2023-04-30,,Kaya-Iloilo,Mendiola 1991,6,1,,,,,,,RSSSF,phil2022,,"divergência: a matriz da Wikipédia dá Mendiola 1991 1-6 Kaya-Iloilo (o mando ao contrário); o ogol não tem a temporada, e o transfermarkt põe o Kaya-Iloilo em casa nos dois jogos, o que não desempata; fica a RSSSF (fechado por falta de prova, D-266; PHI1-002)"
 202223-0060,2022/23,Liga,,20,2023-05-14,,Stallion Laguna,Mendiola 1991,2,0,,,,,,,RSSSF,phil2022,,
 202223-0061,2022/23,Liga,,21,2023-05-20,,Maharlika,Kaya-Iloilo,1,5,,,,,,,RSSSF,phil2022,,
 202223-0062,2022/23,Liga,,22,2023-05-20,,Azkals Development Team,Mendiola 1991,0,3,,,awd,,,,RSSSF,phil2022,,"dado em 2023-05-23 (RSSSF: ""May 23 (had been scheduled for May 20 but was not played)""); a data é a que estava marcada para o jogo; decidido fora de campo: placar dado (RSSSF: awarded 0-3)"
@@ -494,7 +494,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 202425-0024,2024/25,Liga,,4,2024-11-13,,Stallion Laguna,Aguilas-UMak,0,1,,,,Rizal Memorial Stadium,Manila,,RSSSF,phil2025,,
 202425-0025,2024/25,Liga,,6,2024-11-23,,One Taguig,Philippine Youth National Team,4,0,,,,Rizal Memorial Stadium,Manila,,RSSSF,phil2025,,
 202425-0026,2024/25,Liga,,6,2024-11-23,,Kaya-Iloilo,Mendiola 1991,9,1,,,,Rizal Memorial Stadium,Manila,,RSSSF,phil2025,,
-202425-0027,2024/25,Liga,,6,2024-11-23,,Maharlika,Cebu FC,0,1,,,,Rizal Memorial Stadium,Manila,,RSSSF,phil2025,,
+202425-0027,2024/25,Liga,,6,2024-11-23,,Maharlika,Cebu FC,0,1,,,,Rizal Memorial Stadium,Manila,,RSSSF,phil2025,,"divergência: o ogol e o transfermarkt (PFL1, 2024) dão o Cebu FC em casa (Cebu FC 1-0 Maharlika) e põem o Cebu em casa também no returno (16/03/2025, 3-0), o que não fecha num turno e returno; a RSSSF e a matriz da Wikipédia (""match_MAH_DHC=0–1"", ""match_DHC_MAH=3–0"") dão o mando ao Maharlika: fica a RSSSF (PHI1-001)"
 202425-0028,2024/25,Liga,,6,2024-11-24,,Stallion Laguna,Loyola (Filipinas),0,3,,,,Rizal Memorial Stadium,Manila,,RSSSF,phil2025,,
 202425-0029,2024/25,Liga,,6,2024-11-24,,Aguilas-UMak,Manila Digger,0,1,,,,Rizal Memorial Stadium,Manila,,RSSSF,phil2025,,
 202425-0030,2024/25,Liga,,7,2024-11-30,,Maharlika,Mendiola 1991,3,3,,,,Rizal Memorial Stadium,Manila,,RSSSF,phil2025,,
