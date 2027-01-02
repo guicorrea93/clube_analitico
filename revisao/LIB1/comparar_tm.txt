@@ -1,0 +1,51 @@
+== lib-1 2012/13: tm 132 jogos, pacote 132; casados 132, placar 131, mando 131, data 122; sem nome 0, sem jogo 0
+  DATA 201213-0006 pacote 2012-09-30 | tm 2012-09-29 (Shabab Al-Ghazieh x Nejmeh)
+  DATA 201213-0003 pacote 2012-09-29 | tm 2012-09-30 (Al-Tadamon de Tiro x Al-Salam de Tiro)
+  DATA 201213-0046 pacote 2012-12-16 | tm 2012-12-06 (Tripoli SC x Al-Akha'a Al-Ahli)
+  DATA 201213-0045 pacote 2012-12-05 | tm 2012-12-07 (Al-Ansar de Beirute x Al-Ijtimai)
+  PLACAR 201213-0083 2013-02-24 pacote Al-Ijtimai 2-1 Al-Akha'a Al-Ahli | tm 2013-02-24 Al-Ijtimaii SC 2-0 Akhaa Al-Ahly SC
+  DATA 201213-0090 pacote 2013-03-03 | tm 2013-03-02 (Shabab Al-Sahel x Al-Ijtimai)
+  DATA 201213-0088 pacote 2013-03-02 | tm 2013-03-03 (Al-Tadamon de Tiro x Nejmeh)
+  DATA 201213-0105 pacote 2013-04-20 | tm 2013-04-21 (Nejmeh x Shabab Al-Sahel)
+  DATA 201213-0128 pacote 2013-06-16 | tm 2013-06-02 (Racing Beirut x Al-Tadamon de Tiro)
+  MANDO 201213-0132 2013-06-16 pacote Tripoli SC x Al-Ijtimai | tm Al-Ijtimaii SC x AC Tripoli
+  DATA 201213-0132 pacote 2013-06-16 | tm 2013-06-02 (Al-Ijtimai x Tripoli SC)
+  DATA 201213-0130 pacote 2013-06-16 | tm 2013-06-02 (Shabab Al-Ghazieh x Al-Salam de Tiro)
+== lib-1 2015/16: tm 18 jogos, pacote 132; casados 18, placar 18, mando 18, data 18; sem nome 0, sem jogo 0
+== lib-1 2016/17: tm 132 jogos, pacote 132; casados 132, placar 132, mando 132, data 129; sem nome 0, sem jogo 0
+  DATA 201617-0030 pacote 2016-10-29 | tm 2016-10-28 (Al-Akha'a Al-Ahli x Racing Beirut)
+  DATA 201617-0031 pacote 2016-10-29 | tm 2016-10-28 (Shabab Baalbek x Al-Ahed)
+  DATA 201617-0123 pacote 2017-04-15 | tm 2017-04-14 (Salam Zgharta x Shabab Baalbek)
+== lib-1 2017/18: tm 106 jogos, pacote 132; casados 106, placar 106, mando 105, data 104; sem nome 0, sem jogo 0
+  MANDO 201718-0017 2017-10-01 pacote Tripoli SC x Safa | tm Safa Beirut SC x AC Tripoli
+  DATA 201718-0131 pacote 2018-04-15 | tm 2018-04-16 (Al-Ansar de Beirute x Salam Zgharta)
+  DATA 201718-0132 pacote 2018-04-15 | tm 2018-04-16 (Nejmeh x Al-Ahed)
+== lib-1 2021/22: tm 97 jogos, pacote 116; casados 97, placar 87, mando 92, data 85; sem nome 0, sem jogo 0
+  DATA 202122-0043 pacote 2022-01-02 | tm 2022-01-03 (Sagesse x Tripoli SC)
+  PLACAR 202122-0047 2022-01-03 pacote Al-Bourj 2-0 Shabab Al-Bourj | tm 2022-03-09 Bourj FC 1-0 Shabab El-Bourj SC
+  DATA 202122-0047 pacote 2022-01-03 | tm 2022-03-09 (Al-Bourj x Shabab Al-Bourj)
+  PLACAR 202122-0018 2021-09-30 pacote Al-Ahed 2-1 Shabab Al-Bourj | tm 2022-03-14 Shabab El-Bourj SC 0-3 Al-Ahed
+  MANDO 202122-0018 2021-09-30 pacote Al-Ahed x Shabab Al-Bourj | tm Shabab El-Bourj SC x Al-Ahed
+  DATA 202122-0018 pacote 2021-09-30 | tm 2022-03-14 (Shabab Al-Bourj x Al-Ahed)
+  PLACAR 202122-0021 2021-10-17 pacote Shabab Al-Bourj 0-1 Shabab Al-Sahel | tm 2022-03-19 Shabab El-Bourj SC 1-4 Shabab Al-Sahel
+  DATA 202122-0021 pacote 2021-10-17 | tm 2022-03-19 (Shabab Al-Bourj x Shabab Al-Sahel)
+  PLACAR 202122-0002 2021-09-11 pacote Shabab Al-Bourj 0-0 Al-Tadamon de Tiro | tm 2022-04-02 Tadamon Sour 2-0 Shabab El-Bourj SC
+  MANDO 202122-0002 2021-09-11 pacote Shabab Al-Bourj x Al-Tadamon de Tiro | tm Tadamon Sour x Shabab El-Bourj SC
+  DATA 202122-0002 pacote 2021-09-11 | tm 2022-04-02 (Al-Tadamon de Tiro x Shabab Al-Bourj)
+  PLACAR 202122-0065 2022-02-19 pacote Al-Ansar de Beirute 4-0 Shabab Al-Bourj | tm 2022-04-08 Al-Ansar FC 2-2 Shabab El-Bourj SC
+  DATA 202122-0065 pacote 2022-02-19 | tm 2022-04-08 (Al-Ansar de Beirute x Shabab Al-Bourj)
+  DATA 202122-0106 pacote 2022-04-08 | tm 2022-04-09 (Al-Ahed x Al-Bourj)
+  PLACAR 202122-0018 2021-09-30 pacote Al-Ahed 2-1 Shabab Al-Bourj | tm 2022-04-14 Al-Ahed 6-0 Shabab El-Bourj SC
+  DATA 202122-0018 pacote 2021-09-30 | tm 2022-04-14 (Al-Ahed x Shabab Al-Bourj)
+  PLACAR 202122-0021 2021-10-17 pacote Shabab Al-Bourj 0-1 Shabab Al-Sahel | tm 2022-04-18 Shabab Al-Sahel 1-2 Shabab El-Bourj SC
+  MANDO 202122-0021 2021-10-17 pacote Shabab Al-Bourj x Shabab Al-Sahel | tm Shabab Al-Sahel x Shabab El-Bourj SC
+  DATA 202122-0021 pacote 2021-10-17 | tm 2022-04-18 (Shabab Al-Sahel x Shabab Al-Bourj)
+  PLACAR 202122-0047 2022-01-03 pacote Al-Bourj 2-0 Shabab Al-Bourj | tm 2022-04-23 Shabab El-Bourj SC 1-0 Bourj FC
+  MANDO 202122-0047 2022-01-03 pacote Al-Bourj x Shabab Al-Bourj | tm Shabab El-Bourj SC x Bourj FC
+  DATA 202122-0047 pacote 2022-01-03 | tm 2022-04-23 (Shabab Al-Bourj x Al-Bourj)
+  PLACAR 202122-0002 2021-09-11 pacote Shabab Al-Bourj 0-0 Al-Tadamon de Tiro | tm 2022-04-29 Shabab El-Bourj SC 2-2 Tadamon Sour
+  DATA 202122-0002 pacote 2021-09-11 | tm 2022-04-29 (Shabab Al-Bourj x Al-Tadamon de Tiro)
+  PLACAR 202122-0065 2022-02-19 pacote Al-Ansar de Beirute 4-0 Shabab Al-Bourj | tm 2022-06-04 Shabab El-Bourj SC 0-3 Al-Ansar FC
+  MANDO 202122-0065 2022-02-19 pacote Al-Ansar de Beirute x Shabab Al-Bourj | tm Shabab El-Bourj SC x Al-Ansar FC
+  DATA 202122-0065 pacote 2022-02-19 | tm 2022-06-04 (Shabab Al-Bourj x Al-Ansar de Beirute)
+TOTAL: casados 485, placar 474, mando 478, data 458

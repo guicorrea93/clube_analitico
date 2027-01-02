@@ -1,0 +1,83 @@
+syr-1	1967/68	fase sem jogos	Liga
+syr-1	1967/68	na classificação sem jogar	Al-Ahli de Damasco, Al-Foutoua, Al-Ittihad de Alepo, Al-Jazira de Hasaka, Al-Wahda de Damasco, Barada, Homenetmen Aleppo, Homs Al-Fidaa, Teshrin
+syr-1	1968/69	fase sem jogos	Liga
+syr-1	1968/69	na classificação sem jogar	Al-Ahli de Damasco, Al-Foutoua, Al-Ittihad de Alepo, Al-Jazira de Hasaka, Al-Karama, Al-Wahda de Damasco, Barada, Homenetmen Aleppo, Homs Al-Fidaa
+syr-1	1969/70	fase sem jogos	Liga
+syr-1	1969/70	na classificação sem jogar	Al-Ahli de Damasco, Al-Foutoua, Al-Horriya, Al-Ittihad de Alepo, Al-Jazira de Hasaka, Al-Karama, Al-Wahda de Damasco, Barada, Homenetmen Aleppo, Homs Al-Fidaa
+syr-1	1972/73	fase sem jogos	Liga
+syr-1	1972/73	na classificação sem jogar	Al-Ahli de Damasco, Al-Foutoua, Al-Horriya, Al-Ittihad de Alepo, Al-Jaish de Damasco, Al-Karama, Al-Nidal, Al-Shorta de Damasco, Al-Wahda de Damasco, Homenetmen Aleppo
+syr-1	1974/75	fase sem jogos	Liga
+syr-1	1974/75	na classificação sem jogar	Al-Ahli de Damasco, Al-Foutoua, Al-Horriya, Al-Ittihad de Alepo, Al-Karama, Al-Nidal, Al-Ommal, Al-Wahda de Damasco, Homenetmen Aleppo
+syr-1	1975/76	fase sem jogos	Liga
+syr-1	1975/76	na classificação sem jogar	Al-Ahli de Damasco, Al-Foutoua, Al-Horriya, Al-Ittihad de Alepo, Al-Jaish de Damasco, Al-Jazira de Hasaka, Al-Karama, Al-Ommal, Al-Shorta de Damasco, Al-Wahda de Damasco, Homenetmen Aleppo, Teshrin
+syr-1	1976/77	fase sem jogos	Liga
+syr-1	1976/77	na classificação sem jogar	Al-Ahli de Damasco, Al-Foutoua, Al-Horriya, Al-Ittihad de Alepo, Al-Jazira de Hasaka, Al-Karama, Al-Nasr (Síria), Al-Wahda de Damasco, Homenetmen Aleppo, Teshrin
+syr-1	1978/79	fase sem jogos	Liga
+syr-1	1978/79	na classificação sem jogar	Al-Ahli de Damasco, Al-Foutoua, Al-Horriya, Al-Ittihad de Alepo, Al-Jaish de Damasco, Al-Jazira de Hasaka, Al-Karama, Al-Nasr (Síria), Al-Shorta de Damasco, Al-Taliya, Al-Wahda de Damasco, Homenetmen Aleppo, Homs Al-Fidaa, Hottin, Teshrin
+syr-1	1978/79	pontos != V*pv+E+ajuste	Al-Jaish de Damasco: 24*4+3+ = 99, pontos 102
+syr-1	1979/80	fase sem jogos	Primeira fase
+syr-1	1979/80	na classificação sem jogar	Al-Ahli de Damasco, Al-Ittihad de Alepo, Al-Jazira de Hasaka, Al-Jihad, Al-Karama, Al-Nasr (Síria), Al-Taliya, Al-Wahda de Damasco, Homenetmen Aleppo, Hottin, Teshrin
+syr-1	1979/80	pontos fora de ordem	3º Homs Al-Fidaa 18 < 4º Al-Foutoua 19
+syr-1	1979/80	pontos fora de ordem	5º Al-Ahli de Damasco 13 < 6º Homenetmen Aleppo 15
+syr-1	1983/84	pontos != V*pv+E+ajuste	Al-Karama: 10*4+3+ = 43, pontos 46
+syr-1	1983/84	pontos != V*pv+E+ajuste	Jabala: 8*4+6+ = 38, pontos 44
+syr-1	1983/84	pontos != V*pv+E+ajuste	Al-Ittihad de Alepo: 6*4+10+ = 34, pontos 44
+syr-1	1983/84	pontos != V*pv+E+ajuste	Al-Jihad: 7*4+7+ = 35, pontos 42
+syr-1	1983/84	pontos != V*pv+E+ajuste	Al-Horriya: 5*4+8+ = 28, pontos 36
+syr-1	1983/84	pontos != V*pv+E+ajuste	Al-Wahda de Damasco: 7*4+4+ = 32, pontos 36
+syr-1	1983/84	pontos != V*pv+E+ajuste	Homs Al-Fidaa: 6*4+5+ = 29, pontos 34
+syr-1	1983/84	pontos != V*pv+E+ajuste	Teshrin: 5*4+7+ = 27, pontos 34
+syr-1	1983/84	pontos != V*pv+E+ajuste	Al-Foutoua: 6*4+2+ = 26, pontos 28
+syr-1	1983/84	pontos != V*pv+E+ajuste	Al-Ahli de Damasco: 2*4+4+ = 12, pontos 16
+syr-1	1984/85	fase sem jogos	Liga
+syr-1	1984/85	na classificação sem jogar	Al-Ahli de Damasco, Al-Horriya, Al-Ittihad de Alepo, Al-Jaish de Damasco, Al-Jihad, Al-Karama, Al-Shorta de Damasco, Al-Wahda de Damasco, Al-Yaqaza, Homs Al-Fidaa, Jabala, Teshrin
+syr-1	1985/86	mesmo mando repetido na fase (resumo)	5 pares; ex.: Al-Jaish de Damasco x Al-Horriya (2x); Al-Jaish de Damasco x Al-Ittihad de Alepo (2x); Homs Al-Fidaa x Al-Karama (2x)
+syr-1	1986/87	mesmo mando repetido na fase (resumo)	7 pares; ex.: Al-Karama x Homs Al-Fidaa (2x); Al-Ahli de Damasco x Al-Arabi de Sweida (2x); Al-Horriya x Al-Arabi de Sweida (2x)
+syr-1	1987/88	mesmo mando repetido na fase (resumo)	4 pares; ex.: Al-Ittihad de Alepo x Al-Horriya (2x); Al-Shorta de Damasco x Jabala (2x); Al-Wahda de Damasco x Al-Shorta de Damasco (2x)
+syr-1	1988/89	fase sem jogos	Liga
+syr-1	1988/89	na classificação sem jogar	Al-Ahli de Damasco, Al-Foutoua, Al-Horriya, Al-Ittihad de Alepo, Al-Jazira de Hasaka, Al-Karama, Al-Shorta de Damasco, Al-Taliya, Homs Al-Fidaa, Hottin, Jabala, Teshrin
+syr-1	1990/91	fase sem jogos	Liga
+syr-1	1990/91	na classificação sem jogar	Al-Foutoua, Al-Horriya, Al-Ittihad de Alepo, Al-Jihad, Al-Karama, Al-Shorta de Damasco, Al-Wahda de Damasco, Al-Yaqaza, Homs Al-Fidaa, Hottin, Jabala, Teshrin
+syr-1	1992/93	mesmo mando repetido na fase (resumo)	2 pares; ex.: Al-Wahda de Damasco x Al-Shorta de Damasco (2x); Al-Horriya x Al-Ittihad de Alepo (2x)
+syr-1	1993/94	pontos != V*pv+E+ajuste	Al-Horriya: 12*4+6+ = 54, pontos 60
+syr-1	1993/94	pontos != V*pv+E+ajuste	Jabala: 12*4+5+ = 53, pontos 58
+syr-1	1993/94	pontos != V*pv+E+ajuste	Al-Ittihad de Alepo: 12*4+4+ = 52, pontos 56
+syr-1	1993/94	pontos != V*pv+E+ajuste	Al-Wahda de Damasco: 8*4+9+ = 41, pontos 50
+syr-1	1993/94	pontos != V*pv+E+ajuste	Teshrin: 7*4+10+ = 38, pontos 48
+syr-1	1993/94	pontos != V*pv+E+ajuste	Hottin: 8*4+5+ = 37, pontos 42
+syr-1	1993/94	pontos != V*pv+E+ajuste	Al-Shorta de Damasco: 6*4+8+ = 32, pontos 40
+syr-1	1993/94	pontos != V*pv+E+ajuste	Homs Al-Fidaa: 7*4+6+ = 34, pontos 40
+syr-1	1993/94	pontos != V*pv+E+ajuste	Al-Karama: 6*4+8+-6 = 26, pontos 34
+syr-1	1993/94	pontos != V*pv+E+ajuste	Al-Shorta de Alepo: 3*4+10+ = 22, pontos 32
+syr-1	1993/94	pontos != V*pv+E+ajuste	Al-Jihad: 4*4+9+-6 = 19, pontos 28
+syr-1	1993/94	pontos != V*pv+E+ajuste	Al-Shoulah: 3*4+8+-6 = 14, pontos 22
+syr-1	1994/95	fase sem jogos	Liga
+syr-1	1994/95	na classificação sem jogar	Al-Ittihad de Alepo, Al-Jazira de Hasaka, Al-Karama, Homs Al-Fidaa, Jabala
+syr-1	1995/96	mesmo mando repetido na fase (resumo)	11 pares; ex.: Al-Shorta de Damasco x Al-Jaish de Damasco (2x); Al-Ahli de Damasco x Barada (1992) (2x); Al-Ittihad de Alepo x Al-Horriya (2x)
+syr-1	1998/99	mesmo mando repetido na fase (resumo)	2 pares; ex.: Al-Karama x Homs Al-Fidaa (2x); Al-Wahda de Damasco x Al-Ahli de Damasco (2x)
+syr-1	1999/00	mesmo mando repetido na fase (resumo)	3 pares; ex.: Al-Mouhafaza x Al-Jaish de Damasco (2x); Al-Jaish de Damasco x Al-Shorta de Damasco (2x); Al-Wahda de Damasco x Al-Ahli de Damasco (2x)
+syr-1	2000/01	mesmo mando repetido na fase (resumo)	2 pares; ex.: Al-Ittihad de Alepo x Al-Jaish de Damasco (2x); Al-Wahda de Damasco x Al-Shorta de Damasco (2x)
+syr-1	2001/02	mesmo mando repetido na fase (resumo)	1 pares; ex.: Al-Wahda de Damasco x Al-Ahli de Damasco (2x)
+syr-1	2002/03	mesmo mando repetido na fase (resumo)	2 pares; ex.: Al-Wahda de Damasco x Al-Ahli de Damasco (2x); Al-Jaish de Damasco x Al-Shorta de Damasco (2x)
+syr-1	2003/04	mesmo mando repetido na fase (resumo)	6 pares; ex.: Al-Jaish de Damasco x Al-Ahli de Damasco (2x); Teshrin x Hottin (2x); Al-Foutoua x Al-Yaqaza (2x)
+syr-1	2010/11	pódio x final	'Final pela vaga na Copa da AFC' = ['Al-Jaish de Damasco', 'Al-Shorta de Damasco']; campeão , vice 
+syr-1	2011/12	fase sem jogos	Primeira fase
+syr-1	2011/12	fase sem jogos	Fase do título
+syr-1	2011/12	fase sem jogos	Fase do rebaixamento
+syr-1	2011/12	na classificação sem jogar	Al-Ahli de Damasco, Al-Horriya, Al-Jaish de Damasco, Al-Jazira de Hasaka, Al-Karama, Al-Nawair, Al-Shorta de Damasco, Al-Wahda de Damasco, Homs Al-Fidaa, Hottin, Teshrin
+syr-1	2011/12	pontos fora de ordem	3º Al-Taliya 22 < 4º Al-Wahda de Damasco 24
+syr-1	2011/12	pontos fora de ordem	8º Homs Al-Fidaa 13 < 9º Al-Horriya 24
+syr-1	2011/12	pontos fora de ordem	9º Al-Horriya 24 < 10º Al-Foutoua 27
+syr-1	2011/12	pontos fora de ordem	14º Al-Nawair 12 < 15º Teshrin 14
+syr-1	2013	mesmo mando repetido na fase (resumo)	23 pares; ex.: Al-Jazira de Hasaka x Al-Nawair (2x); Al-Wahda de Damasco x Hottin (2x); Al-Wahda de Damasco x Al-Jazira de Hasaka (2x)
+syr-1	2013	pontos fora de ordem	4º Musfat Baniyas 24 < 5º Al-Mouhafaza 27
+syr-1	2014	mesmo mando repetido na fase (resumo)	8 pares; ex.: Al-Ittihad de Alepo x Al-Jazira de Hasaka (2x); Al-Jaish de Damasco x Al-Mouhafaza (2x); Al-Taliya x Al-Foutoua (2x)
+syr-1	2014/15	pontos fora de ordem	2º Al-Shorta de Damasco 44 < 3º Al-Wahda de Damasco 48Counter({'pontos != V*pv+E+ajuste': 23, 'fase sem jogos': 17, 'na classifica��o sem jogar': 15, 'mesmo mando repetido na fase (resumo)': 14, 'pontos fora de ordem': 12, 'p�dio x final': 1})
+
+syr-1	2014/15	pontos fora de ordem	5º Musfat Baniyas 28 < 6º Al-Mouhafaza 30
+syr-1	2015/16	pontos fora de ordem	4º Al-Karama 40 < 5º Al-Shorta de Damasco 41
+syr-1	2015/16	pontos fora de ordem	6º Al-Mouhafaza 25 < 7º Teshrin 32
+syr-1	2015/16	pontos fora de ordem	12º Al-Taliya 16 < 13º Al-Foutoua 18
+syr-1	2017/18	mesmo mando repetido na fase (resumo)	1 pares; ex.: Al-Wahda de Damasco x Al-Ahli de Damasco (2x)
+syr-1	2025/26	fase sem jogos	Liga
+syr-1	2025/26	na classificação sem jogar	Al-Ahli de Damasco, Al-Foutoua, Al-Horriya, Al-Ittihad de Alepo, Al-Jaish de Damasco, Al-Karama, Al-Shorta de Damasco, Al-Shoulah, Al-Taliya, Al-Wahda de Damasco, Homs Al-Fidaa, Hottin, Jabala, Khan Shaykhun, Teshrin, Umayya

@@ -884,3 +884,17 @@ Abertos por dono: coleta-europa 141, banco-painel 74, coleta-brasil 70, coleta-a
 
 `achados.csv` em 02/01 (6): 3874 achados: 369 abertos (27 altos, 128 médios, 214 baixos), 2970 corrigidos, 528 `nao-e-erro`, 7 `sem-prova`.
 Abertos por dono: coleta-europa 141, banco-painel 74, coleta-brasil 70, coleta-asia 33, coleta-sulamerica 24, coleta-africa 20, coleta-concacaf 6, inventario 1.
+
+## 54. Ásia: 1ª revisão das 26 dos lotes 4 a 7 (AS23 a AS27), 02/01/2027
+
+- hkg, lib, ind, kgz, tjk (AS23); ban, phi, tpe, syr, mya (AS24); mng, bhu, prk, mdv, ple (AS25); bru, lao, mac, afg, nep (AS26);
+  tls, sri, yem, pak, gum, nmi (AS27). Relatórios em `docs/revisao/<slug>.md`. 154 achados (91 abertos: 6 altos, 29 médios, 56
+  baixos; 63 `nao-e-erro`). O rebaixamento, foco da revisão, bate quase todo edição a edição.
+- **Altos:** KGZ1-001, BAN1-001, MNG1-001, BHU1-001, MDV1-001 (D-315), SRI1-001 (D-319). As outras 20 sobem pelo commit dado.
+- **Decisões:** D-315 (mdv-1 2018 4-4, vice Maziya), D-316 (sri-1 1997 vice Renown), D-317 (pak-1 Karachi um clube), D-318 (lib-1
+  Olympic Beirut = Tripoli SC), D-319 (readmitido: a D-269 como regra única, com a marca e a nota), D-320 (yem-1 2025/26 fora).
+- Defeitos comuns: resultado sem placar como "awd"; readmitidos; D-75 desigual; grafias; rebaixados fora da tabela; RC5-597.
+  Roteiro: `revisao/RC6/brutos/brief-as-1b-02-01.md`. Recados: 02/01 à Ásia (2º) e ao agente 1 (18º).
+
+`achados.csv` em 02/01 (7): 4023 achados: 458 abertos (33 altos, 153 médios, 272 baixos), 2970 corrigidos, 588 `nao-e-erro`, 7 `sem-prova`.
+Abertos por dono: coleta-europa 141, coleta-asia 122, banco-painel 74, coleta-brasil 70, coleta-sulamerica 24, coleta-africa 20, coleta-concacaf 6, inventario 1.

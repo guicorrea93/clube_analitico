@@ -1,0 +1,12 @@
+2016 (TM 2015): TM 0 jogos, pacote 132: {}
+2017 (TM 2016): TM 132 jogos, pacote 132: {'casados': 132, 'placar igual': 130, 'data igual': 123, 'data diferente': 1, 'data +-1': 8, 'placar diferente': 2}
+  data: 2017-0053 2017-03-14 Yadanarbon x Hantharwady United | TM 2017-03-18
+  placar: 2017-0107 2017-09-17 Nay Pyi Taw 0-3 awd Ayeyawady United | TM 2017-09-17 Nay Pyi Taw FC 3:0 Ayeyawady United
+  placar: 2017-0128 2017-10-29 Chinland 1-1  Magwe | TM 2017-10-29 Gospel For Asia 0:0 Magwe FC
+2018 (TM 2017): TM 132 jogos, pacote 132: {'casados': 132, 'placar igual': 131, 'data igual': 126, 'mando invertido': 2, 'data +-1': 4, 'data diferente': 2, 'placar diferente': 1}
+  mando: 2018-0014 2018-01-27 Ayeyawady United x Rakhine United | TM Rakhine United x Ayeyawady United
+  data: 2018-0117 2018-07-18 Magwe x Myawady | TM 2018-07-22
+  data: 2018-0120 2018-07-22 Yangon United x Hantharwady United | TM 2018-09-11
+  mando: 2018-0111 2018-07-13 Rakhine United x Ayeyawady United | TM Ayeyawady United x Rakhine United
+  placar: 2018-0127 2018-09-22 Chinland 1-3  Zwekapin United | TM 2018-09-22 Gospel For Asia 1:2 Zwekapin United FC
+TOTAL {'casados': 264, 'placar igual': 261, 'data igual': 249, 'data diferente': 3, 'data +-1': 12, 'placar diferente': 3, 'mando invertido': 2}

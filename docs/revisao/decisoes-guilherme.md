@@ -247,6 +247,12 @@ Aceitas as recomendações das duas decisões do agente 1 que faltavam (todas as
 - **D-312 (regra comum, duas Wikipédias, 02/01/2027):** A Wikipédia de duas línguas conta como duas fontes para o artilheiro (D-75) quando elas batem naquela temporada e divergem em outras (prova de que uma não copia a outra); caso: bhr-1 2006/07, 2019/20, 2020/21 e 2021/22, com nota. Ids: AS21-D1, BHR1-005.
 - **D-313 (regra comum, grafias do mesmo jogador, 02/01/2027):** Juntar grafias do mesmo jogador também entre temporadas, só quando ele está no mesmo clube em temporadas seguidas ou uma fonte com id do jogador confirma; na dúvida, ficam separados. Ids: AS22-D3.
 - **D-314 (Ásia, recarga das ligas do site, 02/01/2027):** Recarregar já as ligas da Ásia do site pelo commit de hoje, mesmo com os altos novos de rebaixamento (RC5 do AS22) abertos: o erro já está no ar igual (como a D-293); a aus-1 pelo 2e90693bb, sem a regressão da ordem. Ids: AS22-D4.
+- **D-315 (Ásia, mdv-1 2018, 02/01/2027):** TC Sports x Club Eagles de 30/11/2018 foi 4-4 (raajje.mv com os gols e a classificação final, Soccerway, caixa do jogo e lista de vices da Wikipédia; só a RSSSF dá 3-4): vice Maziya, Eagles 3º, com nota; muda o vice. Ids: MDV1-D1, MDV1-001.
+- **D-316 (Ásia, sri-1 1997, 02/01/2027):** Vice Renown SC, pela final da RSSSF ("Saunders SC bt Renown SC"). Ids: SRI1-D1, SRI1-002.
+- **D-317 (Ásia, pak-1, 02/01/2027):** Karachi (até 1960) e Karachi Division (desde 1961) são um clube só (D-29 a: a separação vem de uma fonte só). Ids: PAK1-D1, PAK1-004.
+- **D-318 (Ásia, lib-1 2002/03, 02/01/2027):** Olympic Beirut e Tripoli SC são um clube só (D-29 a, item 1), com o nome de época. Ids: LIB1-D1.
+- **D-319 (regra comum, readmitido, 02/01/2027):** O clube que caiu em campo e ficou na 1ª divisão pela desistência ou exclusão de outro fica COM a marca de rebaixado e a nota (D-269 como regra única; a D-18 d deixa de valer nesse caso); só fica sem a marca o salvo por ampliação da liga ou por rebaixamento revogado, com nota; as correções antigas pela D-18 d (ex.: MAS1-004, UZB1-011) voltam a ser conferidas. Ids: LAO1-D1, SRI1-001, HKG1-006, KGZ1-003, TJK1-001.
+- **D-320 (Ásia, yem-1 2025/26, 02/01/2027):** A temporada suspensa desde 04/10/2026 continua fora; se a federação encerrar sem campeão, entra como a 2014/15 (D-31). Ids: YEM1-D1.
 - **Regra nova (processo):** liga nova só entra no site (lista LIBERADAS do agente 1) depois da 1ª revisão e dos altos
   dela consertados. Em 16/12 o agente 1 publicou 9 ligas novas antes da revisão (asa-1, civ-1, cro-1, dom-1, hun-1, lby-1,
   nca-1, qat-1, tga-1).
@@ -4192,6 +4198,19 @@ Respondidas em 02/01 pela recomendação da revisão. Provas: revisao/RC6/brutos
 | D-312 | regra comum, duas Wikipédias | a Wikipédia de duas línguas conta como duas fontes para o artilheiro (D-75) quando elas batem naquela temporada e divergem em outras (prova de que uma... |
 | D-313 | regra comum, grafias do mesmo jogador | juntar grafias do mesmo jogador também entre temporadas, só quando ele está no mesmo clube em temporadas seguidas ou uma fonte com id do jogador confi... |
 | D-314 | Ásia, recarga das ligas do site | recarregar já as ligas da Ásia do site pelo commit de hoje, mesmo com os altos novos de rebaixamento (RC5 do AS22) abertos: o erro já está no ar igual... |
+
+## Decisões novas (02/01/2027, Ásia: 1ª revisão das 26 dos lotes 4 a 7)
+
+Respondidas em 02/01 pela recomendação da revisão. Provas: revisao/RC6/brutos/decisoes_<PREFIXO>.md (MDV1, SRI1, PAK1, LIB1, LAO1, YEM1).
+
+| D | Assunto | Resposta |
+|---|---|---|
+| D-315 | Ásia, mdv-1 2018 | TC Sports x Club Eagles de 30/11/2018 foi 4-4 (raajje.mv com os gols e a classificação final, Soccerway, caixa do jogo e lista de vices da Wikipédia; ... |
+| D-316 | Ásia, sri-1 1997 | vice Renown SC, pela final da RSSSF ("Saunders SC bt Renown SC") |
+| D-317 | Ásia, pak-1 | Karachi (até 1960) e Karachi Division (desde 1961) são um clube só (D-29 a: a separação vem de uma fonte só) |
+| D-318 | Ásia, lib-1 2002/03 | Olympic Beirut e Tripoli SC são um clube só (D-29 a, item 1), com o nome de época |
+| D-319 | regra comum, readmitido | o clube que caiu em campo e ficou na 1ª divisão pela desistência ou exclusão de outro fica COM a marca de rebaixado e a nota (D-269 como regra única; ... |
+| D-320 | Ásia, yem-1 2025/26 | a temporada suspensa desde 04/10/2026 continua fora; se a federação encerrar sem campeão, entra como a 2014/15 (D-31) |
 
 ## Tabela das decisões D-01 a D-25 (respondidas em 22/11/2026)
 
