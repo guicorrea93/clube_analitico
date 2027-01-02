@@ -1,0 +1,2 @@
+id,situacao_nova,nota
+RC5-623,corrigido,"5916145f (coleta América do Sul): 1970-0197 Unión La Calera 1-2 Audax Italiano e 1970-0223 Audax Italiano 0-2 Deportes Concepción, pelo mando da RSSSF, com nota; só essas 2 linhas do partidas.csv da chi-1 mudaram contra o ec0e20ca (mesmo id; classificação, edições, gols iguais); a regra nova (não trocar o mando quando o estádio da linha do solofutbol fica só na cidade do 2º clube; clássico da mesma cidade e campo neutro não barram) deixa 242 trocados. Conferido pela revisão."
