@@ -2542,7 +2542,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2001-0143,2001,Liga,,16,2001-06-13,,Kimyogar Chirchiq,Dinamo Samarqand,3,1,,,,,,,RSSSF,oez01,,
 2001-0144,2001,Liga,,16,2001-06-13,,Zarafshon Navoiy,Akademiya Tashkent,1,1,,,,,,,RSSSF,oez01,,
 2001-0145,2001,Liga,,16,2001-06-13,,Orol Nukus,Traktor Tashkent,1,1,,,,,,,RSSSF,oez01,,
-2001-0146,2001,Liga,,17,2001-06-20,,Surkhon Termez,Angren,3,0,,,awd,,,,RSSSF,oez01,,"a RSSSF dá só o vencedor (""+:-""), sem placar: fica 3-0, o placar dos jogos dados da época; decidido fora de campo: placar dado (RSSSF: +:-)"
+2001-0146,2001,Liga,,17,2001-06-20,,Surkhon Termez,Angren,,,,,wo_m,,,,RSSSF,oez01,,"W.O. para o Surkhon Termez (RSSSF: ""+:-"", só o vencedor); fica sem placar: a tabela da RSSSF conta a vitória e não conta gols"
 2001-0147,2001,Liga,,17,2001-06-20,,Nasaf,Navbahor Namangan,2,1,,,,,,,RSSSF,oez01,,
 2001-0148,2001,Liga,,17,2001-06-20,,Qizilqum,Metallurg Bekabad,3,1,,,,,,,RSSSF,oez01,,
 2001-0149,2001,Liga,,17,2001-06-20,,Andijon,Kimyogar Chirchiq,2,1,,,,,,,RSSSF,oez01,,
@@ -6085,7 +6085,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0186,2017,Liga,,24,2017-10-13,,Lokomotiv Tashkent,Navbahor Namangan,2,0,,,,,,,ogol,ogol:5278138,,
 2017-0187,2017,Liga,,24,2017-10-13,,Neftchi Fergana,Nasaf,0,3,,,,,,,ogol,ogol:5278140,,
 2017-0188,2017,Liga,,24,2017-10-13,,Mash'al Mubarek,Sogdiana Jizzakh,0,0,,,,,,,ogol,ogol:5278134,,
-2017-0189,2017,Liga,,24,2017-10-13,,Qizilqum,Obod,,,,,awd,,,,RSSSF,oez2017,,"o ogol não tem o placar deste jogo: entra pela RSSSF; vitória dada ao Qizilqum sem gols (RSSSF: ""awarded 0-0 loss to Obod""); fica sem placar"
+2017-0189,2017,Liga,,24,2017-10-13,,Qizilqum,Obod,,,,,wo_m,,,,RSSSF,oez2017,,"o ogol não tem o placar deste jogo: entra pela RSSSF; vitória dada ao Qizilqum sem gols (RSSSF: ""awarded 0-0 loss to Obod""); fica sem placar"
 2017-0190,2017,Liga,,24,2017-10-14,,Metallurg Bekabad,Bunyodkor,1,1,,,,,,,ogol,ogol:5278135,,
 2017-0191,2017,Liga,,24,2017-10-14,,Shurtan Guzar,Bukhara,2,3,,,,,,,ogol,ogol:5278136,,
 2017-0192,2017,Liga,,24,2017-10-14,,Pakhtakor,Kokand 1912,2,0,,,,,,,ogol,ogol:5278137,,
@@ -6093,7 +6093,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0194,2017,Liga,,25,2017-10-20,,Qizilqum,Lokomotiv Tashkent,0,2,,,,,,,ogol,ogol:5278147,,
 2017-0195,2017,Liga,,25,2017-10-20,,OKMK,Mash'al Mubarek,2,1,,,,,,,ogol,ogol:5278142,,
 2017-0196,2017,Liga,,25,2017-10-20,,Nasaf,Dinamo Samarqand,3,0,,,,,,,ogol,ogol:5278148,,
-2017-0197,2017,Liga,,25,2017-10-20,,Obod,Neftchi Fergana,,,,,awd,,,,RSSSF,oez2017,,"o ogol não tem o placar deste jogo: entra pela RSSSF; vitória dada ao Neftchi Fergana sem gols (RSSSF: ""awarded 0-0 loss to Obod""); fica sem placar"
+2017-0197,2017,Liga,,25,2017-10-20,,Obod,Neftchi Fergana,,,,,wo_v,,,,RSSSF,oez2017,,"o ogol não tem o placar deste jogo: entra pela RSSSF; vitória dada ao Neftchi Fergana sem gols (RSSSF: ""awarded 0-0 loss to Obod""); fica sem placar"
 2017-0198,2017,Liga,,25,2017-10-21,,Kokand 1912,Navbahor Namangan,2,0,,,,,,,ogol,ogol:5278146,,
 2017-0199,2017,Liga,,25,2017-10-21,,Bunyodkor,Shurtan Guzar,3,1,,,,,,,ogol,ogol:5278144,,
 2017-0200,2017,Liga,,25,2017-10-21,,Bukhara,Pakhtakor,0,2,,,,,,,ogol,ogol:5278145,,
@@ -6103,7 +6103,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0204,2017,Liga,,26,2017-10-26,,Neftchi Fergana,Qizilqum,2,0,,,,,,,ogol,ogol:5278157,,
 2017-0205,2017,Liga,,26,2017-10-26,,Navbahor Namangan,Bukhara,1,0,,,,,,,ogol,ogol:5278154,,
 2017-0206,2017,Liga,,26,2017-10-26,,Pakhtakor,Bunyodkor,1,0,,,,,,,ogol,ogol:5278153,,
-2017-0207,2017,Liga,,26,2017-10-26,,Dinamo Samarqand,Obod,,,,,awd,,,,RSSSF,oez2017,,"o ogol não tem o placar deste jogo: entra pela RSSSF; vitória dada ao Dinamo Samarqand sem gols (RSSSF: ""awarded 0-0 loss to Obod""); fica sem placar"
+2017-0207,2017,Liga,,26,2017-10-26,,Dinamo Samarqand,Obod,,,,,wo_m,,,,RSSSF,oez2017,,"o ogol não tem o placar deste jogo: entra pela RSSSF; vitória dada ao Dinamo Samarqand sem gols (RSSSF: ""awarded 0-0 loss to Obod""); fica sem placar"
 2017-0208,2017,Liga,,26,2017-10-27,,Shurtan Guzar,Sogdiana Jizzakh,3,1,,,,,,,ogol,ogol:5278152,,
 2017-0209,2017,Liga,,27,2017-11-03,,Neftchi Fergana,Lokomotiv Tashkent,0,0,,,,,,,ogol,ogol:5278164,,
 2017-0210,2017,Liga,,27,2017-11-03,,Sogdiana Jizzakh,Pakhtakor,0,1,,,,,,,ogol,ogol:5278161,,
@@ -6112,12 +6112,12 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0213,2017,Liga,,27,2017-11-04,,Nasaf,Metallurg Bekabad,2,0,,,,,,,ogol,ogol:5278159,,
 2017-0214,2017,Liga,,27,2017-11-04,,Bukhara,Kokand 1912,2,2,,,,,,,ogol,ogol:5278163,,
 2017-0215,2017,Liga,,27,2017-11-04,,Qizilqum,Dinamo Samarqand,1,0,,,,,,,ogol,ogol:5278165,,
-2017-0216,2017,Liga,,27,2017-11-04,,Obod,Mash'al Mubarek,,,,,awd,,,,RSSSF,oez2017,,"o ogol não tem o placar deste jogo: entra pela RSSSF; vitória dada ao Mash'al Mubarek sem gols (RSSSF: ""awarded 0-0 loss to Obod""); fica sem placar"
+2017-0216,2017,Liga,,27,2017-11-04,,Obod,Mash'al Mubarek,,,,,wo_v,,,,RSSSF,oez2017,,"o ogol não tem o placar deste jogo: entra pela RSSSF; vitória dada ao Mash'al Mubarek sem gols (RSSSF: ""awarded 0-0 loss to Obod""); fica sem placar"
 2017-0217,2017,Liga,,28,2017-11-08,,Dinamo Samarqand,Neftchi Fergana,1,0,,,,,,,ogol,ogol:5278173,,
 2017-0218,2017,Liga,,28,2017-11-08,,Mash'al Mubarek,Qizilqum,4,0,,,,,,,ogol,ogol:5278166,,
 2017-0219,2017,Liga,,28,2017-11-08,,Navbahor Namangan,Sogdiana Jizzakh,4,1,,,,,,,ogol,ogol:5278170,,
 2017-0220,2017,Liga,,28,2017-11-08,,Lokomotiv Tashkent,Bukhara,2,0,,,,,,,ogol,ogol:5278172,,
-2017-0221,2017,Liga,,28,2017-11-08,,Metallurg Bekabad,Obod,,,,,awd,,,,RSSSF,oez2017,,"o ogol não tem o placar deste jogo: entra pela RSSSF; vitória dada ao Metallurg Bekabad sem gols (RSSSF: ""awarded 0-0 loss to Obod""); fica sem placar"
+2017-0221,2017,Liga,,28,2017-11-08,,Metallurg Bekabad,Obod,,,,,wo_m,,,,RSSSF,oez2017,,"o ogol não tem o placar deste jogo: entra pela RSSSF; vitória dada ao Metallurg Bekabad sem gols (RSSSF: ""awarded 0-0 loss to Obod""); fica sem placar"
 2017-0222,2017,Liga,,28,2017-11-09,,Pakhtakor,OKMK,2,0,,,,,,,ogol,ogol:5278169,,
 2017-0223,2017,Liga,,28,2017-11-09,,Kokand 1912,Bunyodkor,2,5,,,,,,,ogol,ogol:5278171,,
 2017-0224,2017,Liga,,28,2017-11-09,,Nasaf,Shurtan Guzar,3,0,,,,,,,ogol,ogol:5278168,,"corrigido: o ogol inverte o mando (Sho'rtan 0-3 Nasaf); a RSSSF (rodada 28) dá Nasaf 3-0 Sho'rtan, e com o mando do ogol o par Sho'rtan x Nasaf jogaria duas vezes em casa e o outro nenhuma"
@@ -6128,14 +6128,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2017-0229,2017,Liga,,29,2017-11-19,,Sogdiana Jizzakh,Kokand 1912,2,1,,,,,,,ogol,ogol:5278179,,
 2017-0230,2017,Liga,,29,2017-11-19,,Bunyodkor,Bukhara,3,0,,,,,,,ogol,ogol:5278180,,
 2017-0231,2017,Liga,,29,2017-11-19,,Dinamo Samarqand,Lokomotiv Tashkent,1,5,,,,,,,ogol,ogol:5278181,,
-2017-0232,2017,Liga,,29,2017-11-19,,Obod,Shurtan Guzar,,,,,awd,,,,RSSSF,oez2017,,"o ogol não tem o placar deste jogo: entra pela RSSSF; vitória dada ao Shurtan Guzar sem gols (RSSSF: ""awarded 0-0 loss to Obod""); fica sem placar"
+2017-0232,2017,Liga,,29,2017-11-19,,Obod,Shurtan Guzar,,,,,wo_v,,,,RSSSF,oez2017,,"o ogol não tem o placar deste jogo: entra pela RSSSF; vitória dada ao Shurtan Guzar sem gols (RSSSF: ""awarded 0-0 loss to Obod""); fica sem placar"
 2017-0233,2017,Liga,,30,2017-11-25,,Mash'al Mubarek,Dinamo Samarqand,1,0,,,,,,,ogol,ogol:5278182,,
 2017-0234,2017,Liga,,30,2017-11-25,,Metallurg Bekabad,Neftchi Fergana,1,0,,,,,,,ogol,ogol:5278183,,
 2017-0235,2017,Liga,,30,2017-11-25,,Shurtan Guzar,Qizilqum,1,1,,,,,,,ogol,ogol:5278184,,
 2017-0236,2017,Liga,,30,2017-11-25,,Navbahor Namangan,Nasaf,1,0,,,,,,,ogol,ogol:5278186,,
 2017-0237,2017,Liga,,30,2017-11-25,,Kokand 1912,OKMK,1,2,,,,,,,ogol,ogol:5278187,,
 2017-0238,2017,Liga,,30,2017-11-25,,Bukhara,Sogdiana Jizzakh,1,0,,,,,,,ogol,ogol:5278188,,
-2017-0239,2017,Liga,,30,2017-11-25,,Pakhtakor,Obod,,,,,awd,,,,RSSSF,oez2017,,"o ogol não tem o placar deste jogo: entra pela RSSSF; vitória dada ao Pakhtakor sem gols (RSSSF: ""awarded 0-0 loss to Obod""); fica sem placar"
+2017-0239,2017,Liga,,30,2017-11-25,,Pakhtakor,Obod,,,,,wo_m,,,,RSSSF,oez2017,,"o ogol não tem o placar deste jogo: entra pela RSSSF; vitória dada ao Pakhtakor sem gols (RSSSF: ""awarded 0-0 loss to Obod""); fica sem placar"
 2017-0240,2017,Liga,,30,2017-11-25,,Lokomotiv Tashkent,Bunyodkor,3,2,,,,,,,ogol,ogol:5278189,,"corrigido: o ogol põe na rodada 30 o Lokomotiv 1-0 Bunyodkor de 04/12/2017, que é a final da copa (Wikipédia en, ""2017 FC Bunyodkor season"": final em 04/12, 1-0); o jogo da liga é o Lokomotiv 3-2 Bunyodkor de 25/11/2017 (RSSSF, rodada 30 [Nov 25], e a mesma página da Wikipédia en: 25/11, 14:00, Lokomotiv Stadium, 2.063 pagantes); o transfermarkt dá 26/11"
 2018-0001,2018,Liga,,1,2018-03-01,18:00,Qizilqum,Lokomotiv Tashkent,0,3,,,,Yoshlar SC,,11814,ogol,ogol:5957457,,
 2018-0002,2018,Liga,,1,2018-03-01,20:00,Neftchi Fergana,Nasaf,0,0,,,,Istiqlol (Ferghana),,19632,ogol,ogol:5957455,,

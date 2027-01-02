@@ -195,12 +195,13 @@ def pagina(tp: str) -> dict:
                 viu_liga = viu_liga or not fora
             continue
         ds = DADO_SEM_PLACAR.match(linha)
-        if ds:   # "+:-": vitória dada sem placar; fica 3-0 para quem ganhou (como a RSSSF faz nas outras temporadas)
-            gm, gv = (3, 0) if ds.group(2) == "+" else (0, 3)
+        if ds:   # "+:-": vitória dada sem placar (código comum a, D-229; RC5-658): W.O., sem gols, com o perdedor
+            perde = ds.group(4).strip() if ds.group(2) == "+" else ds.group(1).strip()
             jogos.append({"secao": secao, "bloco": bloco, "fora": fora, "data": data, "varios": varios,
                           "mandante": ds.group(1).strip(),
                           "visitante": ds.group(4).strip(), "obs": f"{ds.group(2)}:{ds.group(3)} {ds.group(5)}".strip(),
-                          "linha": s, "autores": "", "gm": gm, "gv": gv, "awd": True, "sem_placar": True, "campo": None})
+                          "linha": s, "autores": "", "gm": None, "gv": None, "awd": True, "sem_placar": True,
+                          "perdedor": perde, "campo": None})
             viu_liga = viu_liga or not fora
             continue
         j = JOGO.match(linha)

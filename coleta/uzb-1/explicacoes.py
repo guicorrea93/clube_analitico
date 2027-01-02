@@ -174,8 +174,8 @@ MATRIZ_RU = {
 }
 # temporadas em que a tabela da RSSSF conta os jogos dados (W.O., "awarded" 3-0) sem os gols: a conferência da tabela
 # conta esses jogos com 0-0 de gols (o pacote fica com o placar dado, 3-0). 2001: o "Surkhon +:- Semurg" (vitória dada
-# sem placar), que fica 3-0 e a tabela da RSSSF conta sem gols (D-15)
-AWD_SEM_GOLS = {"1992", "1994", "1995", "2001"}
+# sem placar) era 3-0; agora é W.O. sem gols (wo_m; código comum a, D-15 e D-229, RC5-658), e a tabela fecha sem ele aqui
+AWD_SEM_GOLS = {"1992", "1994", "1995"}
 _SEM_GOLS = ("a tabela da RSSSF conta os jogos dados (W.O., \"awarded\") sem os gols: o pacote fica com o placar dado "
              "(3-0) e a conferência da tabela conta esses jogos sem gols")
 TABELA_RSSSF = {
@@ -313,6 +313,29 @@ ARTILHEIRO = {
 # RC5-316 (D-75): a 2ª fonte dos artilheiros pela soma dos gols com autor (Wikipédia ru e en, artigo da temporada); RC5-318:
 # uma grafia só por jogador nos artilheiros (a da Wikipédia en: Dragan Ćeran, Igor Sergeyev)
 SEGUNDA_FONTE = {
+    # D-324 (02/01/2027): os artilheiros que eram só pela soma ganham a lista que confere (a soma cobre 95% ou mais e a
+    # temporada tem todos os jogos; a lista não é a página dos jogos: a oeztops da RSSSF é outra página, de Sardorbek
+    # Yusupov, e as Wikipédias ru e en, os artigos da temporada)
+    "1992": [("Valeriy Kechinov", "Valeriy Kechinov", 24, "RSSSF oeztops (\"1992 Valeriy Kechinov Paxtakor 24\") e "
+                                                          "Wikipédia ru 1992 (\"Бомбардиры\": Валерий Кечинов, 24; D-324); "
+                                                          "a Wikipédia en dá 22")],
+    # 1993 (D-324 regra 3, D-253): a soma cobre 711 de 714 gols e dá 24, como a Wikipédia ru e a tabela "Top scorer" da en;
+    # a oeztops da RSSSF e a caixa da Wikipédia en dão 26: fica o da soma
+    "1993": [("Rustam Do'rmonov", "Rustam Do'rmonov", 24, "Wikipédia ru 1993 (\"Бомбардиры\": Рустам Дурманов, 24) e "
+                                                          "Wikipédia en 1993 (tabela \"Top scorer\": Rustam Durmonov, 24; "
+                                                          "D-324); a RSSSF oeztops e a caixa da Wikipédia en dão 26 (D-253: "
+                                                          "fica o da soma, que cobre 711 de 714 gols)")],
+    "2006": [("Pavel Solomin", "Pavel Solomin", 21, "RSSSF oeztops (\"2006 Pavel Solomin Traktor 21\"), Wikipédia ru e en "
+                                                    "2006 (21 gols; D-324)")],
+    "2007": [("Ilhom Mo'minjonov", "Ilhom Mo'minjonov", 21, "RSSSF oeztops (\"2007 Ilhom Mo'minjonov Lokomotiv-5, "
+                                                            "Quruvchi-16 21\"), Wikipédia ru e en 2007 (21 gols; D-324)")],
+    "2008": [("Server Jeparov", "Server Jeparov", 19, "RSSSF oeztops (\"2008 Server Jeparov Bunyodkor 19\"), Wikipédia ru "
+                                                      "e en 2008 (19 gols; D-324)")],
+    "2022": [("Dragan Ćeran", "Dragan Ćeran", 20, "Wikipédia ru e en 2022 (20 gols; D-324)")],
+    "2023": [("Dragan Ćeran", "Dragan Ćeran", 13, "Wikipédia ru e en 2023 (13 gols; D-324)")],
+    "2025": [("Igor Sergeyev", "Igor Sergeyev", 20, "Wikipédia ru e en 2025 (20 gols; D-324)")],
+    "2026": [("Ljupčo Doriev", "Ljupčo Doriev", 16, "Wikipédia ru e en 2026 (16 gols, os dois; D-324)"),
+             ("Temurxo'ja Abduxoliqov", "Temurxo'ja Abduxoliqov", 16, "Wikipédia ru e en 2026 (16 gols, os dois; D-324)")],
     "2009": [("Rivaldo", "Rivaldo", 20, "Wikipédia ru e en 2009 (20 gols; D-75)")],
     "2010": [("Nosir Otakuziev", "Nosir Otakuziev", 13, "Wikipédia ru e en 2010 (13 gols; D-75)"),
              ("Alisher Kholikov", "Alisher Kholikov", 13, "Wikipédia ru e en 2010 (13 gols; D-75)")],

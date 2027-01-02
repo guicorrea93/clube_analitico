@@ -25,6 +25,9 @@
   edição seguinte; os casos fora da regra (readmitidos, licença negada, desistências) em explicacoes.SITUACAO.
 - Conferência: a tabela calculada dos jogos contra a da RSSSF (em 2018, a da primeira fase); a tabela da RSSSF contra
   a da Wikipédia; RSSSF x ogol nos placares; os placares que ficam contra a matriz de resultados da Wikipédia.
+- 3º recado de 02/01/2027: o jogo dado sem gols com vencedor é W.O. (wo_m/wo_v): os 7 do Obod de 2017 ("awarded 0-0
+  loss") e o "+:-" de 2001 (antes 3-0; RC5-658). Artilheiros (D-324): todos com duas fontes; os que eram só pela soma
+  ganham a 2ª (explicacoes.SEGUNDA_FONTE: oeztops da RSSSF, Wikipédias ru e en).
 
 Uso: python coleta/uzb-1/importar.py [temporada ...]   (ex.: 1992 2018)
 """
@@ -922,13 +925,20 @@ def main() -> None:
             esp = ""
             if j.get("awd"):
                 esp = "awd"
-                if j.get("vencedor"):
+                if j.get("vencedor") and j.get("sem_placar"):   # "+:-" (2001): W.O. sem gols (D-15, D-229)
+                    obs.append(f"W.O. para o {j['vencedor']} (RSSSF: \"{j['obs_fonte']}\", só o vencedor); fica sem placar: a "
+                               "tabela da RSSSF conta a vitória e não conta gols")
+                elif j.get("vencedor"):
                     obs.append(f"vitória dada ao {j['vencedor']} sem gols (RSSSF: \"{j['obs_fonte']}\"); fica sem placar")
-                if j.get("sem_placar"):
-                    obs.append("a RSSSF dá só o vencedor (\"+:-\"), sem placar: fica 3-0, o placar dos jogos dados da época")
                 if not j.get("vencedor"):
                     obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                                + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
+                # código comum (a), D-229 (RC5-658): o jogo dado sem gols COM vencedor ("awarded 0-0 loss to Obod", 2017) é
+                # W.O. (wo_m/wo_v), não "awd" ("awd" sem gols é só a derrota dada aos dois)
+                if j.get("vencedor") and j["gm"] is None:
+                    if j["vencedor"] not in (j["mandante"], j["visitante"]):
+                        raise SystemExit(f"{tp}: vencedor {j['vencedor']!r} fora do jogo {j['mandante']} x {j['visitante']}")
+                    esp = "wo_m" if j["vencedor"] == j["mandante"] else "wo_v"
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"], "data": data,
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],
                          "gols_visitante": j["gv"], "penaltis_mandante": j["pm"], "penaltis_visitante": j["pv"],

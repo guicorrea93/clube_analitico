@@ -54,8 +54,9 @@ e o Kokand 1912 (revivido em 2012) são dois clubes (refundação; a nota vai na
 Guilherme (D-135, 16/12): Kokand e Kokand 1912 separados; o Chirchiq FK (1992-1995) separado do Kimyogar Chirchiq
 (2000-2001); o Guliston de 2000 no Guliston (com a nota da RSSSF); Kimyogar Olmaliq separado do OKMK.
 
-**Regras:** placar oficial; jogo dado (`awd`) com o placar dado (3-0; "+:-" sem placar também fica 3-0); em 2017 os
-jogos do Obod depois da desistência ("awarded 0-0 loss") ficam sem placar, com o vencedor na observação; jogo abandonado
+**Regras:** placar oficial; jogo dado (`awd`) com o placar dado (3-0); o jogo dado sem placar com vencedor é W.O.
+(`wo_m`/`wo_v`, sem gols; código comum a, D-229; RC5-658): o "+:-" de 2001 e os 7 jogos do Obod depois da desistência
+em 2017 ("awarded 0-0 loss"); jogo abandonado
 sem placar dado fica de fora. A liga nunca teve mata-mata (o da página é da copa). Jogos: da RSSSF até 2008, do ogol de
 2009 em diante (2011 e 2012 só pelo ogol); o ogol e a RSSSF são casados pelo par e pela data mais perto; onde o ogol
 discorda da RSSSF ou da matriz da Wikipédia, fica o placar que fecha a tabela da RSSSF; data do ogol x data da RSSSF:
@@ -74,8 +75,10 @@ ficou pela desistência, exclusão ou licença negada de outro fica com a marca 
 conferida com a Wikipédia ru (D-75) em 1995, 2000, 2004, 2005 e 2024, e em 2003 a lista de artilheiros da RSSSF
 (`oeztops`), a ru e a en (Idiatullin e Mirxoldirshoyev, 26; a página da temporada dá 25 e 21); em 2017 as Wikipédias ru e
 en (Bikmaev, 27; a soma do transfermarkt dá 26; RC5-316); nas outras, a soma dos gols com autor quando ao menos 95% dos
-gols têm autor, com a Wikipédia ru/en como 2ª fonte em 2009, 2010, 2013, 2014, 2015, 2019, 2020 e 2021
-(explicacoes.SEGUNDA_FONTE; uma grafia só por jogador: Dragan Ćeran, Igor Sergeyev; RC5-318).
+gols têm autor, com a 2ª fonte (a `oeztops` da RSSSF e as Wikipédias ru/en) em todas: 1992, 1993, 2006 a 2010, 2013,
+2014, 2015, 2019 a 2023, 2025 e 2026 (explicacoes.SEGUNDA_FONTE; D-324: nenhum artilheiro de uma fonte só; em 1993 a
+soma, que cobre 711 de 714 gols, dá 24 como a ru, e a oeztops 26: fica 24, D-253; uma grafia só por jogador: Dragan
+Ćeran, Igor Sergeyev; RC5-318).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (em 1992, 1994 e 1995 com os jogos dados sem gols, como
 a RSSSF conta; em 2018, a da primeira fase); a tabela da RSSSF contra a da Wikipédia; os placares do ogol contra os da
