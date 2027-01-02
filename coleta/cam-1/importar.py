@@ -26,6 +26,10 @@
   com "data entre 16 e 17/07 (a página dá só o intervalo)" na observação; com o dia pelo ogol (o mesmo par e placar,
   dentro do intervalo) quando houver. O 1º dia fica só por dentro (a ordem e os ids dos jogos não mudam). 33 jogos: 2005
   (7), 2006 (14) e 2008 (12); de 2009 em diante as páginas não têm intervalo.
+- 3º recado de 02/01/2027: os 4 jogos dados ao adversário do Moha Garuda, que desistiu em 2008 (a página só tem a nota:
+  ler_rsssf.desistentes, fontes.rsssf_dados_desistente), entram "awd" 0-3, sem data, no mando contrário ao do outro jogo
+  do par, com os ids no fim da temporada (2008-0087 a 0090; RC5-652): a tabela final de 2008 fecha. Grafias do mesmo
+  jogador no mesmo clube e temporada (explicacoes.GRAFIA; D-313, RC5-654).
 
 Uso: python coleta/cam-1/importar.py [temporada ...]   (ex.: 2009 2011)
 """
@@ -45,7 +49,7 @@ import fontes as F  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista  # noqa: E402
 from clubes_cam import CLUBES, clube  # noqa: E402
-from explicacoes import (ARTILHEIRO_FONTE, AWD, AWD_SEM_GOLS, JOGO_CORRIGE, OGOL_CORRIGE, REBAIXADO_NOTA, SUSPENSO, TABELA_RSSSF,  # noqa: E402
+from explicacoes import (ARTILHEIRO_FONTE, AWD, AWD_SEM_GOLS, GRAFIA, JOGO_CORRIGE, OGOL_CORRIGE, REBAIXADO_NOTA, SUSPENSO, TABELA_RSSSF,  # noqa: E402
                          TEXTO_TEMPORADA)
 from ler_rsssf import anos, entre  # noqa: E402
 
@@ -508,6 +512,11 @@ def edicao(of: dict) -> dict:
         liga += sp
         r["obs"].append(f"{len(sp)} jogo(s) da RSSSF sem placar (\"bt\", \"lt\", \"drw\": a página diz só o resultado), "
                         "com o resultado e sem gols")
+    # os jogos que faltam do clube que desistiu, dados pela nota da página (2008, RC5-652: o Moha Garuda, 4 jogos 0-3)
+    dd = F.rsssf_dados_desistente(tp, liga) if r["fonte_jogos"] == "RSSSF" else []
+    if dd:
+        liga += dd
+        r["obs"].append(f"{len(dd)} jogo(s) que a página não lista, dados pela desistência (nota da RSSSF), sem data")
     # conferência da tabela (com os jogos todos)
     n_liga = sum(1 for j in liga if j["fase"] == "Liga")
     if tab0 and pv and esperados and n_liga >= esperados:
@@ -690,8 +699,11 @@ def main() -> None:
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
         # o jogo novo (o sem placar do código comum a) vai para o fim da temporada: os ids de antes não mudam
-        jogos = sorted(r["jogos"], key=lambda j: (j.get("novo", False), ordem_fase[j["fase"]], j["grupo"],
+        jogos = sorted(r["jogos"], key=lambda j: (j.get("novo", False), j.get("lote_novo", 0), ordem_fase[j["fase"]], j["grupo"],
                                                   j.get("data_ordem") or j["data"] or "", j.get("rodada") or 0))
+        for j in jogos:   # D-313: a grafia única do mesmo jogador (explicacoes.GRAFIA; RC5-654)
+            for g in j["gols"]:
+                g["jogador"] = GRAFIA.get((tp, g["clube"], g["jogador"]), g["jogador"])
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])

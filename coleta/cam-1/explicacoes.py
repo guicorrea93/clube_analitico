@@ -12,6 +12,7 @@
 - TABELA_RSSSF: diferenças entre a tabela da RSSSF e os jogos que ficam (explicadas), por temporada (a chave
   "temporada/assunto" para uma segunda nota).
 - TEXTO_TEMPORADA: o que a temporada tem de diferente (vai para a observação da edição).
+- GRAFIA: a grafia única do mesmo jogador nos gols (D-313): chave (temporada, clube, grafia da página) -> a que fica.
 """
 from __future__ import annotations
 
@@ -39,6 +40,15 @@ JOGO_CORRIGE: dict = {
                   "(3-3); em 04/08 o Phnom Penh Crown jogaria 2 dias antes do jogo de 06/08 (pendências de fonte, 26/12/2026)"},
 }
 AWD_SEM_GOLS: set = set()
+# D-313 (RC5-654): as grafias do mesmo jogador no mesmo clube e na mesma temporada (só espaço e ponto) viram uma só, a
+# mais usada (no empate, a sem o espaço a mais): (temporada, clube, grafia da página) -> a que fica. As iniciais ou o nome
+# por extenso ficam separados ("N'Namdi Syvestrahiem" 2008, "O.N. Olatunde" 2009)
+GRAFIA: dict = {
+    ("2008", "Build Bright United", "N.S.Ahiem"): "N.S. Ahiem",
+    ("2008", "Build Bright United", "N.S Ahiem"): "N.S. Ahiem",
+    ("2008", "Phuchung Neak", "Chhun Kiri Vatharo"): "Chhun Kirivatharo",
+    ("2009", "Khemara Keila", "Oladiji N.Olatunde"): "Oladiji N. Olatunde",
+}
 TABELA_RSSSF: dict = {
     "2005/mando": "a lista da RSSSF dá o mesmo clube como mandante nos dois jogos em 5 pares (a página tem parte dos jogos e não "
                   "diz o mando): fica como na RSSSF",
@@ -87,7 +97,7 @@ TEXTO_TEMPORADA: dict = {
             "resultado e sem gols (código comum a, 02/01/2027: vit_m, vit_v, emp; alguns placares sem o hífen, "
             "\"12\" é 1-2) e a tabela final com os gols dos jogos conhecidos (\"[*i] missing goals i matches\"; o saldo "
             "real entre parênteses); o Moha Garuda desistiu e os 4 jogos que faltavam viraram derrotas por 0-3 (não estão "
-            "na lista); Build Bright University = Build Bright United, Royal Cambodian Armed Forces = National Defense "
+            "na lista: entram como jogos dados, 0-3, sem data, no mando contrário ao do outro jogo do par; RC5-652); Build Bright University = Build Bright United, Royal Cambodian Armed Forces = National Defense "
             "Ministry, Intry Kraham Post = Post-Tel",
     "2017": "playoff em escada: na 1ª rodada o 3º (Nagaworld) e o 4º (National Defense Ministry); o vencedor contra o 2º "
             "na semifinal e depois contra o 1º na final",
@@ -142,8 +152,11 @@ REBAIXADO_NOTA: dict = {
 ARTILHEIRO_FONTE: dict = {
     "2005": ([("Hok Sochivorn", "Phnom Penh Crown", 22)],
              "RSSSF cambod05 (\"Topscorer: 22 Hok Sochivorn (Hello United)\") e Wikipédia en (\"Hok Sochivorn (22 goals)\")"),
-    "2009": ([("Justine Uche Prince", "Wat Phnom", 21)],
-             "RSSSF cambod09 (\"21 Justine Uch Prince (Spark FC)\") e Wikipédia en (\"Justine Uche Prince\", Spark FC, 21)"),
+    # D-313 (RC5-654): o artilheiro com a grafia dos gols (a RSSSF dá "Justine Uch Prince" nos 20 gols com autor e na
+    # lista; a Wikipédia en, "Justine Uche Prince")
+    "2009": ([("Justine Uch Prince", "Wat Phnom", 21)],
+             "RSSSF cambod09 (\"21 Justine Uch Prince (Spark FC)\") e Wikipédia en (\"Justine Uche Prince\", Spark FC, 21); "
+             "a soma dos gols com autor dá 20 (296 de 321 gols com autor)"),
     "2014": ([("Dzarma Bata", "Preah Khan Reach Svay Rieng", 23)],
              "RSSSF cambod2014 (\"Topscorer: 23 Dzarma Bata (Svay Rieng)\") e Wikipédia en (\"Dzarma Bata (23 goals)\")"),
     "2024/25": ([("Andrés Nieto", "Phnom Penh Crown", 21), ("Ramon Tanque", "Visakha", 21)],

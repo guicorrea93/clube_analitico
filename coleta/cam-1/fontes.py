@@ -119,6 +119,30 @@ def rsssf_sem_placar(tp: str) -> list[dict]:
     return saida
 
 
+def rsssf_dados_desistente(tp: str, liga: list[dict]) -> list[dict]:
+    """Os jogos que faltam do clube que desistiu, dados pela nota da página (ler_rsssf.desistentes; 2008, RC5-652): "awd"
+    com o placar dado, sem data; o mando é o contrário do jogo do par que a página tem (ela não diz o mando). Marcados
+    "novo" e "lote_novo" 2: os ids vão para o fim da temporada, depois dos jogos sem placar (os ids de antes não mudam)."""
+    fid = ler_rsssf.ARQUIVO[tp][:-5] if tp in ler_rsssf.ARQUIVO else ""
+    saida = []
+    for d in ler_rsssf.desistentes(tp):
+        c = _c(d["clube"], tp)
+        rivais = [_c(x, tp) for x in d["contra"]]
+        if len(rivais) != d["n"]:
+            raise SystemExit(f"{tp}: a nota do desistente dá {d['n']} jogos e {len(rivais)} adversários: {d['nota']!r}")
+        for r_ in rivais:
+            tem = [j for j in liga if j["fase"] == "Liga" and {j["mandante"], j["visitante"]} == {c, r_}]
+            if len(tem) != 1:
+                raise SystemExit(f"{tp}: {c} x {r_}: {len(tem)} jogo(s) na página (esperado 1 antes do jogo dado)")
+            m, v = (r_, c) if tem[0]["mandante"] == c else (c, r_)
+            gm, gv = (d["contra_gols"], d["pro"]) if m == r_ else (d["pro"], d["contra_gols"])
+            saida.append(_novo(m, v, gm, gv, None, "RSSSF", fid, awd=True, novo=True, lote_novo=2,
+                               obs_fonte=d["nota"],
+                               obs=[f"jogo que a página não lista, dado ao {r_} pela desistência do {c}; sem data; o "
+                                    "mando é o contrário do outro jogo do par (a página não diz)"]))
+    return saida
+
+
 def _blocos(tp: str) -> list[list[dict]]:
     brutas = []
     for x in ler_rsssf.pagina(tp)["tabelas"]:

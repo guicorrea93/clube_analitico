@@ -72,8 +72,10 @@ e o resto da fase regular. Pontos por vitória tirados da tabela. Rebaixado: o m
 o que a tabela não marca (2011 pela Wikipédia en e a temporada seguinte; 2019 pela nota da RSSSF); quem caiu e ficou pela
 desistência de outro fica rebaixado, com a nota (D-269; explicacoes.REBAIXADO_NOTA, 30/12/2026); o salvo pela ampliação
 da liga fica sem a marca, com a nota (D-319: 2013 e 2016). Resultado sem placar ("bt", "lt", "drw", 2008: 11 jogos):
-vit_m, vit_v ou emp, sem gols (código comum a; a tabela final de 2008 fecha com eles, menos os 4 jogos dados ao
-adversário do Moha Garuda, que a página não lista). Artilheiro: o
+vit_m, vit_v ou emp, sem gols (código comum a). Os 4 jogos dados ao adversário do Moha Garuda, que desistiu em 2008
+(a página não os lista, só a nota): "awd" 0-3, sem data, no mando contrário ao do outro jogo do par (RC5-652); com eles
+a tabela final de 2008 fecha. Grafias do mesmo jogador no mesmo clube e temporada (só espaço e ponto): uma só (D-313;
+explicacoes.GRAFIA). Artilheiro: o
 publicado, só onde duas fontes dão o mesmo nome e os mesmos gols (D-75: RSSSF ou transfermarkt com a Wikipédia en; 2005,
 2009, 2014, 2024/25 e 2025/26; explicacoes.ARTILHEIRO_FONTE); a soma dos gols com autor não chega a 95% em nenhuma.
 

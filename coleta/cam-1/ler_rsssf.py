@@ -98,6 +98,25 @@ def texto(tp: str) -> str:
     return t
 
 
+# a nota do desistente com os jogos que faltam dados (2008, RC5-652: "Moha Garuda withdrew; their remaining 4 matches
+# (against Preah Khan Reach, Naga Corp, Defense Ministry and Khemara Keila) were awarded 0-3 losses against them"): a
+# página não lista esses jogos
+DESISTENTE = re.compile(r"(?i)([^\W\d_][\w'. -]*?) withdrew; their remaining (\d+) matches \(against ([^)]*)\) were awarded "
+                        r"(\d+)-(\d+) losses against them")
+
+
+def desistentes(tp: str) -> list[dict]:
+    """As notas "X withdrew; their remaining N matches (against A, B and C) were awarded 0-3 losses against them":
+    {"clube", "n", "contra" (os nomes da página), "pro", "contra_gols" (o placar dado, do lado do desistente), "nota"}."""
+    t = re.sub(r"\s+", " ", texto(tp))
+    saida = []
+    for m in DESISTENTE.finditer(t):
+        contra = [x.strip() for x in re.split(r",|\band\b", m.group(3)) if x.strip()]
+        saida.append({"clube": m.group(1).strip(), "n": int(m.group(2)), "contra": contra, "pro": int(m.group(4)),
+                      "contra_gols": int(m.group(5)), "nota": m.group(0)})
+    return saida
+
+
 def ano_da_data(mes: int, tp: str) -> int:
     ini, fim = anos(tp)
     return ini if ini == fim or mes >= JANELA.get(tp, 7) else fim

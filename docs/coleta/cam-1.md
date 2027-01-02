@@ -55,8 +55,10 @@ e o resto da fase regular. Pontos por vitória tirados da tabela. Rebaixado: o m
 o que a tabela não marca (2011 pela Wikipédia en e a temporada seguinte; 2019 pela nota da RSSSF); quem caiu e ficou pela
 desistência de outro fica rebaixado, com a nota (D-269; explicacoes.REBAIXADO_NOTA, 30/12/2026); o salvo pela ampliação
 da liga fica sem a marca, com a nota (D-319: 2013 e 2016). Resultado sem placar ("bt", "lt", "drw", 2008: 11 jogos):
-vit_m, vit_v ou emp, sem gols (código comum a; a tabela final de 2008 fecha com eles, menos os 4 jogos dados ao
-adversário do Moha Garuda, que a página não lista). Artilheiro: o
+vit_m, vit_v ou emp, sem gols (código comum a). Os 4 jogos dados ao adversário do Moha Garuda, que desistiu em 2008
+(a página não os lista, só a nota): "awd" 0-3, sem data, no mando contrário ao do outro jogo do par (RC5-652); com eles
+a tabela final de 2008 fecha. Grafias do mesmo jogador no mesmo clube e temporada (só espaço e ponto): uma só (D-313;
+explicacoes.GRAFIA). Artilheiro: o
 publicado, só onde duas fontes dão o mesmo nome e os mesmos gols (D-75: RSSSF ou transfermarkt com a Wikipédia en; 2005,
 2009, 2014, 2024/25 e 2025/26; explicacoes.ARTILHEIRO_FONTE); a soma dos gols com autor não chega a 95% em nenhuma.
 
@@ -65,7 +67,7 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 
 **Edições sem jogos:** 19 (1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2002).
 
-**Resumo:** 2230 jogos, 682 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 2234 jogos, 682 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -92,7 +94,7 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 | 2005 | 10 | 30 | 163 | 6 | RSSSF | Khemara Keila | Phnom Penh Crown |
 | 2006 | 10 | 22 | 113 | 0 | RSSSF | Khemara Keila | Phnom Penh Crown |
 | 2007 | 8 | 24 | 146 | 81 | RSSSF | Nagaworld | Khemara Keila |
-| 2008 | 10 | 86 | 269 | 221 | RSSSF | Phnom Penh Crown | Royal Cambodian Armed Forces |
+| 2008 | 10 | 90 | 281 | 221 | RSSSF | Phnom Penh Crown | Royal Cambodian Armed Forces |
 | 2009 | 10 | 94 | 321 | 296 | RSSSF | Nagaworld | Khemara Keila |
 | 2010 | 10 | 94 | 419 | 78 | RSSSF | Phnom Penh Crown | Preah Khan Reach Svay Rieng |
 | 2011 | 10 | 90 | 360 | 0 | ogol | Phnom Penh Crown | Nagaworld |
@@ -244,11 +246,12 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 
 ### 2008
 
-- Formato: pontos corridos, 10 clubes (jogos incompletos).
+- Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
-- a RSSSF tem 75 dos 90 jogos com placar e 11 só com o resultado ("bt", "lt", "drw"), que entram com o resultado e sem gols (código comum a, 02/01/2027: vit_m, vit_v, emp; alguns placares sem o hífen, "12" é 1-2) e a tabela final com os gols dos jogos conhecidos ("[*i] missing goals i matches"; o saldo real entre parênteses); o Moha Garuda desistiu e os 4 jogos que faltavam viraram derrotas por 0-3 (não estão na lista); Build Bright University = Build Bright United, Royal Cambodian Armed Forces = National Defense Ministry, Intry Kraham Post = Post-Tel.
+- a RSSSF tem 75 dos 90 jogos com placar e 11 só com o resultado ("bt", "lt", "drw"), que entram com o resultado e sem gols (código comum a, 02/01/2027: vit_m, vit_v, emp; alguns placares sem o hífen, "12" é 1-2) e a tabela final com os gols dos jogos conhecidos ("[*i] missing goals i matches"; o saldo real entre parênteses); o Moha Garuda desistiu e os 4 jogos que faltavam viraram derrotas por 0-3 (não estão na lista: entram como jogos dados, 0-3, sem data, no mando contrário ao do outro jogo do par; RC5-652); Build Bright University = Build Bright United, Royal Cambodian Armed Forces = National Defense Ministry, Intry Kraham Post = Post-Tel.
 - a lista da RSSSF dá o mesmo clube como mandante nos dois jogos em 20 pares; sem outra fonte com os jogos (o ogol e a Wikipédia de 2008 não têm): fica como na RSSSF, e o mando desses jogos não é confiável.
 - 11 jogo(s) da RSSSF sem placar ("bt", "lt", "drw": a página diz só o resultado), com o resultado e sem gols.
+- 4 jogo(s) que a página não lista, dados pela desistência (nota da RSSSF), sem data.
 - 21 jogo(s) com só o intervalo de datas na página ("[Jul 16,17]"): sem data, com a nota "data entre ..." na observação do jogo (D-228).
 
 ### 2009
@@ -257,7 +260,7 @@ da RSSSF contra os do ogol (o mesmo jogo com o mando trocado no ogol conta à pa
 - Jogos: RSSSF.
 - a lista da RSSSF dá o mesmo clube como mandante nos dois turnos em 33 dos 45 pares; sem outra fonte com os jogos (o ogol e a Wikipédia de 2009 não têm): fica como na RSSSF, e o mando não é confiável; o globalsportsarchive (conferido em 26/12/2026) dá os mesmos 90 jogos, com o mesmo mando e a mesma data (cópia da RSSSF: não decide).
 - classificação: campeão e vice pela final, 3º e 4º pela disputa do 3º lugar, depois a primeira fase, pela posição; os números são os da primeira fase (sem o playoff).
-- Artilheiro: Justine Uche Prince (Wat Phnom), 21.
+- Artilheiro: Justine Uch Prince (Wat Phnom), 21.
 
 ### 2010
 
