@@ -25,7 +25,8 @@
   com "?" no cabeçalho de data): nenhum caso nos trechos da liga; D-258: nenhum caso.
 - 2º parecer da revisão (30/12/2026, docs/revisao/idn-1.md): os rebaixados que a tabela não marca (a repescagem, a nota
   fora da tabela; explicacoes.REBAIXADOS) e os anulados (2004; NAO_REBAIXADO), com a nota da prova (D-290: 2007, os 18 fora
-  da ISL nova); placares, pênaltis e datas da RSSSF corrigidos com prova e o jogo que faltava em 2002 (RSSSF_CORRIGE; a
+  da ISL nova; D-319, 02/01/2027: o PSIS e o PKT, fora da ISL pela tabela e nela pelas vagas do Persiter e do Persmin,
+  ficam com a marca); placares, pênaltis e datas da RSSSF corrigidos com prova e o jogo que faltava em 2002 (RSSSF_CORRIGE; a
   data corrigida não muda a ordem nem o id, e o jogo novo vai para o fim da temporada); as grafias do mesmo jogador
   (NOME_JOGADOR) e os artilheiros que a Wikipédia en e o transfermarkt dão iguais (ARTILHEIRO_FONTE_NOVA, D-75; na
   Galatama, 02/01/2027, a Wikipédia en e o Arsip, com a Wikipédia id onde bate, D-312).

@@ -181,13 +181,20 @@ SUSPENSO: dict = {
 }
 # 2º parecer da revisão (30/12/2026, docs/revisao/idn-1.md). Rebaixados que a tabela da RSSSF não marca (a repescagem,
 # a nota depois da tabela, a desistência antes da repescagem, D-290): temporada -> {clube: a nota com a prova}; conferido
-# com a temporada seguinte do pacote (nenhum deles está nela)
+# com a temporada seguinte do pacote (nenhum deles está nela, menos o PSIS e o PKT de 2007, pela D-319)
 _ISL = ("ficou fora da Indonesia Super League nova (2008/09), na Divisi Utama, que passou a ser a 2ª divisão: conta como "
         "rebaixado (D-290; Wikipédia en 2007-08: \"relegated = 18 teams\"; RSSSF indo07: \"clubs 10-18 remain in Divisi "
         "Utama (2nd level 2008)\")")
 _ISL_SAIU = ("classificado para a Indonesia Super League nova (2008/09), desistiu ou foi excluído antes dela (RSSSF indo07: "
              "\"Persiter and Persmin withdrew or were disqualified\"; os lugares foram do PSIS e do PKT) e ficou fora: conta "
              "como rebaixado (D-290; a Wikipédia en 2007-08 marca \"R\")")
+# D-319 (02/01/2027): quem caiu em campo e ficou na 1ª divisão pela desistência ou exclusão de outro fica COM a marca e
+# a nota; o PSIS e o PKT ficaram fora da Indonesia Super League nova pela tabela (D-290) e entraram nela nas vagas do
+# Persiter e do Persmin (os dois jogam 2008/09)
+_ISL_FICOU = ("ficou fora da Indonesia Super League nova (2008/09) pela tabela ({pos}º do grupo {grupo}; D-290: conta "
+              "como rebaixado) e entrou nela na vaga de um dos que desistiram ou foram excluídos (RSSSF indo07: \"{nome} "
+              "entered Liga Super after Persiter and Persmin withdrew or were disqualified\"; indo08: \"their places were "
+              "taken by PSIS (Semarang) and PKT (Bontang)\"): fica com a marca de rebaixado (D-319)")
 REBAIXADOS: dict = {
     "1995/96": {
         "Persegres Gresik": "rebaixado na repescagem com a Divisi I (Wikipédia en 1995-96: \"relegated = Persegres, BPD "
@@ -215,7 +222,9 @@ REBAIXADOS: dict = {
                                   "Semen Padang", "Persiraja Banda Aceh", "PSSB Bireuen", "Persibom Bolaang Mongondow",
                                   "Persis Solo", "Persma Manado", "Persebaya Surabaya", "PSIM Yogyakarta",
                                   "Persekabpas Pasuruan", "Perseman Manokwari", "Persegi")},
-             "Persiter Ternate": _ISL_SAIU, "Persmin Minahasa": _ISL_SAIU},
+             "Persiter Ternate": _ISL_SAIU, "Persmin Minahasa": _ISL_SAIU,
+             "PSIS Semarang": _ISL_FICOU.format(pos=10, grupo="oeste", nome="PSIS"),
+             "Bontang": _ISL_FICOU.format(pos=13, grupo="leste", nome="PKT")},
     "2008/09": {
         "PSMS Medan": "rebaixado na repescagem (RSSSF indo08: \"Persebaya 1-1 PSMS [6-5 pen] ... NB: Persebaya promoted, PSMS "
                       "relegated\"; Wikipédia id 2008-09: R)"},

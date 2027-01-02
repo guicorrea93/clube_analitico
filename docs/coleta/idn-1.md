@@ -58,7 +58,9 @@ de tamanhos diferentes), o saldo e os gols pró, a ordem da tabela do grupo só 
 última fase que todos jogaram (D-268); a fase de liga de tabela única (1993/94, 2023/24) na ordem da tabela (D-02 A); os
 números somam as tabelas das fases de grupos.
 Pontos por vitória tirados da tabela (2 até 1993/94, menos 1986/87 e 1987/88, e a fase final de 1993/94; 3 depois).
-Rebaixado: o marcado na tabela. Artilheiro: o que a RSSSF publica (o de todas as fases, `explicacoes.ARTILHEIRO_RSSSF`;
+Rebaixado: o marcado na tabela (e os de `explicacoes.REBAIXADOS`, com a prova; D-319: o PSIS e o PKT de 2007, fora da
+ISL nova pela tabela e nela pelas vagas do Persiter e do Persmin, ficam com a marca); sem a marca os de 2004 (rebaixamento
+anulado). Artilheiro: o que a RSSSF publica (o de todas as fases, `explicacoes.ARTILHEIRO_RSSSF`;
 1982/83, 1993/94 a 1997/98, 1999/00 a 2005, 2007 e 2008/09); nas outras, a soma dos gols com autor quando ao menos 95% dos
 gols têm autor; em 1979/80 a 1992/93 (fora 1982/83) e em 2013, 2017 a 2019, 2021/22, 2022/23, 2024/25 e 2025/26, os de fonte nova que
 duas fontes dão iguais (D-75, `explicacoes.ARTILHEIRO_FONTE_NOVA`: a Wikipédia en com o Arsip na Galatama, com o
