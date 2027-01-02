@@ -560,6 +560,11 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 199899-0050,1998/99,Liga,,32,,,Merw,Nebitçi,0,1,,,,,,,RSSSF,turkm99,,
 199899-0051,1998/99,Liga,,32,,,Şagadam,Nisa,1,2,,,,,,,RSSSF,turkm99,,
 199899-0052,1998/99,Liga,,32,,,Turan Daşoguz,Dagdan,3,2,,,,,,,RSSSF,turkm99,,
+199899-0053,1998/99,Liga,,19,,,Şagadam,Köpetdag,,,,,emp,,,,RSSSF,turkm99,,"empate sem placar conhecido (RSSSF: ""Shagadam drw Kopet-Dag""; a página diz só que foi empate)"
+199899-0054,1998/99,Liga,,23,,,Turan Daşoguz,Dagdan,,,,,vit_v,,,,RSSSF,turkm99,,"vitória do Dagdan sem placar conhecido (RSSSF: ""Turan lst Dagdan""; a página diz só quem venceu)"
+199899-0055,1998/99,Liga,,24,,,Merw,Ahal,,,,,vit_m,,,,RSSSF,turkm99,,"vitória do Merw sem placar conhecido (RSSSF: ""Merv won Akhal""; a página diz só quem venceu)"
+199899-0056,1998/99,Liga,,24,,,Lebap,Şagadam,,,,,vit_m,,,,RSSSF,turkm99,,"vitória do Lebap sem placar conhecido (RSSSF: ""Jeykhun won Shagadam""; a página diz só quem venceu)"
+199899-0057,1998/99,Liga,,24,,,Turan Daşoguz,Nebitçi,,,,,vit_m,,,,RSSSF,turkm99,,"vitória do Turan Daşoguz sem placar conhecido (RSSSF: ""Turan won Nebitchi""; a página diz só quem venceu)"
 2002-0001,2002,Liga,,1,2002-04-06,,Lebap,Nebitçi,3,0,,,,,,,RSSSF,turkm02,,
 2002-0002,2002,Liga,,1,2002-04-06,,Köpetdag,Nisa,2,2,,,,,,,RSSSF,turkm02,,
 2002-0003,2002,Liga,,1,2002-04-06,,Merw,Turan Daşoguz,2,0,,,,,,,RSSSF,turkm02,,
@@ -1228,6 +1233,23 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 2006-0078,2006,Liga,,,2006-12-02,,Turan Daşoguz,HTTU,1,4,,,,,,,RSSSF,turkm06,,data incerta (a página: 02/12?)
 2006-0079,2006,Liga,,21,2006-12-02,,Nisa,Köpetdag,2,2,,,,,,,RSSSF,turkm06,,data incerta (a página: 02/12?)
 2006-0080,2006,Liga,,21,2006-12-02,,Merw,Nebitçi,0,3,,,awd,,,,RSSSF,turkm06,,data incerta (a página: 02/12?); decidido fora de campo: placar dado (RSSSF: awarded 0-3; Merw dns)
+2006-0081,2006,Liga,,15,,,Şagadam,Turan Daşoguz,,,,,vit_m,,,,RSSSF,turkm06,,"vitória do Şagadam sem placar conhecido (RSSSF: ""Şagadam bt Turan""; a página diz só quem venceu)"
+2006-0082,2006,Liga,,15,,,HTTU,Köpetdag,,,,,vit_m,,,,RSSSF,turkm06,,"vitória do HTTU sem placar conhecido (RSSSF: ""HTTU bt Köpetdag""; a página diz só quem venceu)"
+2006-0083,2006,Liga,,15,,,Merw,Nisa,,,,,vit_v,,,,RSSSF,turkm06,,"vitória do Nisa sem placar conhecido (RSSSF: ""Merw lt Nisa""; a página diz só quem venceu)"
+2006-0084,2006,Liga,,15,,,Nebitçi,FK Aşgabat,,,,,vit_m,,,,RSSSF,turkm06,,"vitória do Nebitçi sem placar conhecido (RSSSF: ""Nebitçi bt Aşgabat""; a página diz só quem venceu)"
+2006-0085,2006,Liga,,17,,,Merw,FK Aşgabat,,,,,vit_v,,,,RSSSF,turkm06,,"vitória do FK Aşgabat sem placar conhecido (RSSSF: ""Merw lt Aşgabat""; a página diz só quem venceu)"
+2006-0086,2006,Liga,,17,,,Şagadam,Köpetdag,,,,,emp,,,,RSSSF,turkm06,,"empate sem placar conhecido (RSSSF: ""Şagadam drw Köpetdag""; a página diz só que foi empate)"
+2006-0087,2006,Liga,,17,,,Nisa,Turan Daşoguz,,,,,vit_m,,,,RSSSF,turkm06,,"vitória do Nisa sem placar conhecido (RSSSF: ""Nisa bt Turan""; a página diz só quem venceu)"
+2006-0088,2006,Liga,,17,,,Nebitçi,HTTU,,,,,emp,,,,RSSSF,turkm06,,"empate sem placar conhecido (RSSSF: ""Nebitçi drw HTTU""; a página diz só que foi empate)"
+2006-0089,2006,Liga,,18,,,Köpetdag,FK Aşgabat,,,,,vit_m,,,,RSSSF,turkm06,,"vitória do Köpetdag sem placar conhecido (RSSSF: ""Köpetdag bt Aşgabat""; a página diz só quem venceu)"
+2006-0090,2006,Liga,,18,,,Turan Daşoguz,Merw,,,,,vit_m,,,,RSSSF,turkm06,,"vitória do Turan Daşoguz sem placar conhecido (RSSSF: ""Turan bt Merw""; a página diz só quem venceu)"
+2006-0091,2006,Liga,,18,,,HTTU,Nisa,,,,,vit_m,,,,RSSSF,turkm06,,"vitória do HTTU sem placar conhecido (RSSSF: ""HTTU bt Nisa""; a página diz só quem venceu)"
+2006-0092,2006,Liga,,18,,,Şagadam,Nebitçi,,,,,vit_v,,,,RSSSF,turkm06,,"vitória do Nebitçi sem placar conhecido (RSSSF: ""Şagadam lt Nebitçi""; a página diz só quem venceu)"
+2006-0093,2006,Liga,,22,,,Turan Daşoguz,Şagadam,,,,,vit_v,,,,RSSSF,turkm06,,"vitória do Şagadam sem placar conhecido (RSSSF: ""Turan lt Şagadam""; a página diz só quem venceu)"
+2006-0094,2006,Liga,,23,,,Merw,Köpetdag,,,,,emp,,,,RSSSF,turkm06,,"empate sem placar conhecido (RSSSF: ""Merw drw Köpetdag""; a página diz só que foi empate)"
+2006-0095,2006,Liga,,23,,,Şagadam,HTTU,,,,,emp,,,,RSSSF,turkm06,,"empate sem placar conhecido (RSSSF: ""Şagadam drw HTTU""; a página diz só que foi empate)"
+2006-0096,2006,Liga,,6,2006-07-11,,HTTU,FK Aşgabat,,,,,emp,,,,RSSSF,turkm06,,"empate sem placar conhecido (RSSSF: ""HTTU drw Aşgabat""; a página diz só que foi empate)"
+2006-0097,2006,Liga,,6,2006-07-11,,Şagadam,Merw,,,,,vit_m,,,,RSSSF,turkm06,,"vitória do Şagadam sem placar conhecido (RSSSF: ""Şagadam bt Merw""; a página diz só quem venceu)"
 2007-0001,2007,Liga,,1,2007-04-07,,HTTU,Talyp Sporty,2,3,,,,,,,RSSSF,turkm07,,
 2007-0002,2007,Liga,,1,2007-04-07,,Nebitçi,Merw,0,0,,,,,,,RSSSF,turkm07,,
 2007-0003,2007,Liga,,1,2007-04-08,,FK Aşgabat,Turan Daşoguz,2,0,,,,,,,RSSSF,turkm07,,

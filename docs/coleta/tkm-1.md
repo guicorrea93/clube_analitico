@@ -32,7 +32,9 @@ nota nos dois), Dagdan e Köpetdag-2 (times B do Köpetdag), Balkan Nebit-Dag �
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; de 2012 em diante a RSSSF dá os jogos dados sem gols
 ("awarded 0-0 win to X"), e a tabela conta a vitória sem os gols: o jogo fica sem placar, com o vencedor na observação;
-os W.O. da tabela de confrontos de 1992 e 1993 ("+:-") também; a derrota dada aos dois (2011) fica sem placar. Jogos: a
+os W.O. da tabela de confrontos de 1992 e 1993 ("+:-") também; a derrota dada aos dois (2011) fica sem placar; o resultado sem placar ("bt"/"won", "lt"/"lst", "drw": 17 jogos de 2006 e
+5 de 1998/99) fica vit_m, vit_v ou emp, sem gols (código comum a; a tabela da RSSSF depois da 20ª rodada de 2006 fecha
+com eles). Jogos: a
 RSSSF quando tem todos; o ogol em 2012 e 2015 (a RSSSF tem 143 e 179 dos jogos), com o placar e o mando da RSSSF onde
 ela fecha a tabela; a matriz da Wikipédia em 2011. Correções com prova em `coleta/tkm-1/explicacoes.py`. Classificação:
 a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, a fase alcançada; 1997/98, a tabela final de
@@ -58,7 +60,7 @@ entrou em 30/12/2026 pela decisão do Guilherme (D-285).
 
 **Edições sem jogos:** 3 (1995, 2000, 2001).
 
-**Resumo:** 3740 jogos, 2091 gols com autor; sem cartões (nenhuma fonte acessível os tem).
+**Resumo:** 3762 jogos, 2091 gols com autor; sem cartões (nenhuma fonte acessível os tem).
 
 | Temporada | Clubes | Jogos | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
 |---|---|---|---|---|---|---|---|
@@ -68,14 +70,14 @@ entrou em 30/12/2026 pela decisão do Guilherme (D-285).
 | 1995 | 6 | 0 | 0 | 0 | nenhuma | Köpetdag | Nisa |
 | 1996 | 8 | 4 | 18 | 0 | RSSSF | Nisa | Köpetdag |
 | 1997/98 | 11 | 75 | 259 | 1 | RSSSF | Köpetdag | Dagdan |
-| 1998/99 | 9 | 52 | 155 | 103 | RSSSF | Nisa | Köpetdag |
+| 1998/99 | 9 | 57 | 155 | 103 | RSSSF | Nisa | Köpetdag |
 | 2000 | 11 | 0 | 0 | 0 | nenhuma | Köpetdag | Nebitçi |
 | 2001 | 9 | 0 | 0 | 0 | nenhuma | Nisa | Köpetdag |
 | 2002 | 9 | 143 | 397 | 364 | RSSSF | Şagadam | Nisa |
 | 2003 | 10 | 180 | 567 | 218 | RSSSF | Nisa | Nebitçi |
 | 2004 | 10 | 121 | 347 | 170 | RSSSF | Nebitçi | Nisa |
 | 2005 | 9 | 144 | 370 | 355 | RSSSF | HTTU | Gazçy Gazojak |
-| 2006 | 8 | 80 | 219 | 119 | RSSSF | HTTU | Nebitçi |
+| 2006 | 8 | 97 | 219 | 119 | RSSSF | HTTU | Nebitçi |
 | 2007 | 8 | 112 | 309 | 85 | RSSSF | FK Aşgabat | HTTU |
 | 2008 | 11 | 85 | 235 | 0 | RSSSF | FK Aşgabat | HTTU |
 | 2009 | 9 | 72 | 209 | 0 | RSSSF | HTTU | Nebitçi |
@@ -148,7 +150,8 @@ entrou em 30/12/2026 pela decisão do Guilherme (D-285).
 
 - Formato: pontos corridos, 9 clubes (jogos incompletos).
 - Jogos: RSSSF.
-- a RSSSF só tem parte dos jogos ("Known scores", rodadas 7 a 9, 15 a 19 e 23 a 32 em parte) e vários resultados sem placar ("drw", "won", "lst" e as rodadas 20 a 22, 27 e 29 a 31 só com o resumo), que ficam de fora.
+- a RSSSF só tem parte dos jogos ("Known scores", rodadas 7 a 9, 15 a 19 e 23 a 32 em parte); 5 resultados sem placar ("drw", "won", "lst") entram com o resultado e sem gols (código comum a); as rodadas 20 a 22, 27 e 29 a 31, só com o resumo, ficam de fora.
+- 5 jogo(s) da RSSSF sem placar (a página diz só o resultado: "bt", "lt", "drw", "won", "lst"), com o resultado e sem gols.
 
 ### 2000
 
@@ -189,6 +192,7 @@ entrou em 30/12/2026 pela decisão do Guilherme (D-285).
 
 - Formato: pontos corridos, 8 clubes (jogos incompletos).
 - Jogos: RSSSF.
+- 17 jogo(s) da RSSSF sem placar (a página diz só o resultado: "bt", "lt", "drw", "won", "lst"), com o resultado e sem gols.
 - 3 jogo(s) com o dia marcado como incerto na RSSSF ("?"; D-246): fica o dia, com a nota.
 
 ### 2007

@@ -26,6 +26,9 @@ coleta/vie-1/importar.py.
   mesma grafia (2005: Berdimyrat Şamyradow, como no HTTU de 2006 e na Wikipédia en).
 - Conferência: a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; RSSSF x ogol nos
   placares; os placares que ficam contra a matriz de resultados da Wikipédia.
+- 2º recado de 02/01/2027, código comum a: o resultado sem placar da RSSSF ("bt"/"won" -> vit_m, "lt"/"lst" -> vit_v,
+  "drw" -> emp; gols vazios) entra na liga (ler_rsssf.SEM_PLACAR, fontes.rsssf_sem_placar): 17 jogos de 2006 e 5 de
+  1998/99, com os ids novos no fim da temporada; a tabela da RSSSF depois da 20ª rodada de 2006 fecha com eles.
 
 Uso: python coleta/tkm-1/importar.py [temporada ...]   (ex.: 2003 2011)
 """
@@ -81,9 +84,9 @@ TEXTO_TEMPORADA = {
     "1996": "campeonato não terminado: o Nisa foi aclamado campeão (RSSSF: \"Championship not completely finished. Nisa were "
             "acclaimed champions\"); a tabela é a da fase final dos 8 melhores, com os pontos da primeira fase somados "
             "(RSSSF: \"8 best teams, 1st stage points count\"); só os 4 jogos da 1ª rodada da fase final",
-    "1998/99": "a RSSSF só tem parte dos jogos (\"Known scores\", rodadas 7 a 9, 15 a 19 e 23 a 32 em parte) e vários "
-               "resultados sem placar (\"drw\", \"won\", \"lst\" e as rodadas 20 a 22, 27 e 29 a 31 só com o resumo), que "
-               "ficam de fora",
+    "1998/99": "a RSSSF só tem parte dos jogos (\"Known scores\", rodadas 7 a 9, 15 a 19 e 23 a 32 em parte); 5 "
+               "resultados sem placar (\"drw\", \"won\", \"lst\") entram com o resultado e sem gols (código comum a); as "
+               "rodadas 20 a 22, 27 e 29 a 31, só com o resumo, ficam de fora",
     "2003": "o Garagum foi suspenso depois do 2º turno, e todos os jogos dele no 3º e no 4º turnos foram dados 0-3 (RSSSF: "
             "\"Garagum were suspended due to repeated failures to show up\")",
     "2004": "o Garagum Türkmenabat (o Lebap) desistiu antes do campeonato, por problemas financeiros (RSSSF)",
@@ -121,6 +124,12 @@ def tabela(jogos: list[dict], pv: int, sem_gols_awd: bool = False) -> dict[str, 
                 x["jogos"] += 1
                 x["vitorias" if c == j["vencedor"] else "derrotas"] += 1
                 x["pontos"] += pv if c == j["vencedor"] else 0
+            continue
+        if j["gm"] is None and j.get("esp") == "emp":   # empate sem placar ("drw", código comum a): só o resultado
+            for c in (j["mandante"], j["visitante"]):
+                t[c]["jogos"] += 1
+                t[c]["empates"] += 1
+                t[c]["pontos"] += 1
             continue
         if j["gm"] is None:
             continue
@@ -476,6 +485,13 @@ def edicao(of: dict) -> dict:
             j["gols"], txt = autores(j)
             if txt and not j["gols"]:
                 j["gols_texto"] = txt
+    # os jogos da liga com o resultado sem placar ("bt"/"won", "lt"/"lst", "drw"; código comum a, 02/01/2027): vit_m,
+    # vit_v, emp, sem gols; o id vai para o fim da temporada ("novo"); só com a lista da RSSSF (de onde eles vêm)
+    sp = F.rsssf_sem_placar(tp) if tp not in SEM_JOGOS_RSSSF else []
+    if sp and r["fonte_jogos"] == "RSSSF":
+        liga += sp
+        r["obs"].append(f"{len(sp)} jogo(s) da RSSSF sem placar (a página diz só o resultado: \"bt\", \"lt\", \"drw\", "
+                        "\"won\", \"lst\"), com o resultado e sem gols")
     d228(tp, liga, r)
     d246(tp, liga, r)
     # conferência da tabela (com os jogos todos)
@@ -768,7 +784,9 @@ def main() -> None:
                          "gols no agregado, pênaltis" if serie == "ida_volta" else "prorrogação e pênaltis"})
         gols_ed = autores_ed = 0
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j["grupo"], j["data"] or "", j.get("rodada") or 0))
+        # o jogo novo (o sem placar do código comum a) vai para o fim da temporada: os ids de antes não mudam
+        jogos = sorted(r["jogos"], key=lambda j: (j.get("novo", False), ordem_fase[j["fase"]], j["grupo"], j["data"] or "",
+                                                  j.get("rodada") or 0))
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
@@ -791,6 +809,8 @@ def main() -> None:
                 if not j.get("vencedor") and not j.get("derrota_dupla"):
                     obs.append("decidido fora de campo: placar dado" + (f"; {j['campo'][0]}-{j['campo'][1]} em campo" if j.get("campo") else "")
                                + (f" (RSSSF: {j['obs_fonte']})" if j.get("obs_fonte") else ""))
+            if j.get("esp"):   # resultado sem placar: vit_m, vit_v ou emp (código comum a)
+                esp = j["esp"]
             pa_l.append({"id": pid, "temporada": tp, "fase": j["fase"], "grupo": j["grupo"], "rodada": j["rodada"],
                          "data": j["data_pacote"] if "data_pacote" in j else j["data"],   # D-228: a data do pacote
                          "hora": j.get("hora"), "mandante": j["mandante"], "visitante": j["visitante"], "gols_mandante": j["gm"],

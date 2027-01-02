@@ -77,7 +77,8 @@
 "temporada": "1998/99",
 "difs": [],
 "obs": [
-"a RSSSF só tem parte dos jogos (\"Known scores\", rodadas 7 a 9, 15 a 19 e 23 a 32 em parte) e vários resultados sem placar (\"drw\", \"won\", \"lst\" e as rodadas 20 a 22, 27 e 29 a 31 só com o resumo), que ficam de fora"
+"a RSSSF só tem parte dos jogos (\"Known scores\", rodadas 7 a 9, 15 a 19 e 23 a 32 em parte); 5 resultados sem placar (\"drw\", \"won\", \"lst\") entram com o resultado e sem gols (código comum a); as rodadas 20 a 22, 27 e 29 a 31, só com o resumo, ficam de fora",
+"5 jogo(s) da RSSSF sem placar (a página diz só o resultado: \"bt\", \"lt\", \"drw\", \"won\", \"lst\"), com o resultado e sem gols"
 ],
 "conf": {},
 "fonte_jogos": "RSSSF",
@@ -142,6 +143,7 @@
 "temporada": "2006",
 "difs": [],
 "obs": [
+"17 jogo(s) da RSSSF sem placar (a página diz só o resultado: \"bt\", \"lt\", \"drw\", \"won\", \"lst\"), com o resultado e sem gols",
 "3 jogo(s) com o dia marcado como incerto na RSSSF (\"?\"; D-246): fica o dia, com a nota"
 ],
 "conf": {},

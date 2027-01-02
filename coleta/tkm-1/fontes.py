@@ -166,6 +166,32 @@ def rsssf_jogos(tp: str, p: dict | None = None, todos: bool = False) -> list[dic
     return saida
 
 
+def rsssf_sem_placar(tp: str) -> list[dict]:
+    """Os jogos da liga com o resultado sem placar (código comum a, 02/01/2027): "X bt Y"/"X won Y" -> vit_m, "X lt Y"/
+    "X lst Y" -> vit_v, "X drw Y" -> emp, gols vazios. Marcados "novo": o id vai para o fim da temporada (os ids de antes
+    não mudam)."""
+    if tp not in ler_rsssf.ARQUIVO:
+        return []
+    fid = ler_rsssf.ARQUIVO[tp][:-5]
+    saida = []
+    for x in ler_rsssf.pagina(tp)["sem_placar"]:
+        if x["fora"] or MATA_MATA.match(x["secao"]) or MATA_MATA.match(x["bloco"]):
+            continue
+        m, v = _c(x["mandante"], tp), _c(x["visitante"], tp)
+        if {m, v} & ANULADOS.get(tp, set()):
+            continue
+        esp = {"bt": "vit_m", "won": "vit_m", "lt": "vit_v", "lst": "vit_v", "drw": "emp"}[x["res"]]
+        venc = m if esp == "vit_m" else v if esp == "vit_v" else None
+        linha = re.sub(r"\s+", " ", x["linha"])
+        obs = [f"vitória do {venc} sem placar conhecido (RSSSF: \"{linha}\"; a página diz só quem venceu)" if venc else
+               f"empate sem placar conhecido (RSSSF: \"{linha}\"; a página diz só que foi empate)"]
+        rod = re.match(r"(?i)round\s+(\d+)", x["secao"])
+        saida.append(_novo(m, v, None, None, x["data"], "RSSSF", fid, esp=esp, vencedor=venc, novo=True,
+                           rodada=int(rod.group(1)) if rod else None, secao=x["secao"], bloco=x["bloco"],
+                           entre=x.get("entre"), incerto=x.get("incerto"), obs=obs))
+    return saida
+
+
 def _blocos(tp: str) -> list[list[dict]]:
     brutas = []
     for x in ler_rsssf.pagina(tp)["tabelas"]:

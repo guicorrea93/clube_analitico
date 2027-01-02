@@ -46,6 +46,9 @@ JOGO = re.compile(rf"^\s*({NOME})\s+(\d+)\s*-\s*(\d+)\s+({NOME})(?=\s{{2,}}|\s*\
 # 1996 a 1998/99: "Bezmeyin  - Nissa     0:2", "Nebitchi - Dagdan 3-2 [D.Meredov 49 pen, ...]"
 JOGO_TRACO = re.compile(rf"^\s*({NOME})\s+-\s+({NOME})\s+(\d+)\s*[:-]\s*(\d+)(?=\s|$)(.*)$")
 AWD = re.compile(rf"^\s*({NOME})\s+(?:awd|w/o)\s+({NOME})\s*(\[.*)$")
+# resultado sem placar (código comum a, 02/01/2027): "X bt Y"/"X won Y" (vitória do mandante), "X lt Y"/"X lst Y" (do
+# visitante), "X drw Y" (empate); 1998/99 (5 jogos) e 2006 (17)
+SEM_PLACAR = re.compile(rf"^\s*({NOME})\s+(bt|lt|won|lst|drw)\s+({NOME})\s*(\[.*)?$")
 NOME_T = rf"(?:{L}|')(?:{L}|['.,&()/+ -]|(?<=[\w -])\d)*?(?:{L}|[.)'+]|(?<=[\w -])\d)"
 TABELA = re.compile(rf"^\s*(\d+|-)\.\s*({NOME_T})#?\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*-\s*(\d+)\s+(-?\d+)\s*(.*)$")
 TABELA_SEM_POS = re.compile(rf"^\s{{2,}}({NOME_T})\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s+(\d+)\s*-\s*(\d+)\s+(-?\d+)\s*(.*)$")
@@ -254,7 +257,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
     """Tabelas, jogos e tabelas de confrontos da página. Com trecho (as linhas de uma fase; parte2.py), lê só elas, sem
     o corte das outras competições."""
     linhas = texto(tp).split("\n") if trecho is None else trecho
-    tabelas, jogos, cruzadas = [], [], []
+    tabelas, jogos, cruzadas, sem_placar = [], [], [], []
     secao, data, fora, viu_liga, bloco = "", None, False, False, ""
     faixa = None   # o intervalo da data em vigor (D-228), ou None
     incerto = None   # o dia do cabeçalho marcado com "?" (D-246), ou None
@@ -291,6 +294,15 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                             "gp": int(t.group(7)), "gc": int(t.group(8)), "pontos": int(t.group(9)),
                             "obs": t.group(10).strip(), "fora": fora, "_linha": i})
             viu_liga = viu_liga or not fora
+            continue
+        sp = SEM_PLACAR.match(linha)
+        # frase das notas não é jogo ("Cup apparently won by Kopet-Dag", "Melik FC Ashgabat has won"): palavra minúscula
+        if sp and any(re.search(r"(?:^|\s)[a-z]", n) for n in (sp.group(1), sp.group(3))):
+            sp = None
+        if sp:   # resultado sem placar (código comum a): fica à parte, em "sem_placar"
+            sem_placar.append({"secao": secao, "bloco": bloco, "fora": fora, "data": data, "entre": faixa,
+                               "incerto": incerto, "mandante": sp.group(1).strip(), "visitante": sp.group(3).strip(),
+                               "res": sp.group(2), "obs": (sp.group(4) or "").strip(" []"), "linha": s})
             continue
         a = AWD.match(linha)
         if a:
@@ -388,7 +400,7 @@ def pagina(tp: str, trecho: list[str] | None = None) -> dict:
                 bloco = s
             if FORA_DA_LIGA.search(s) and viu_liga and trecho is None:
                 fora = True
-    return {"tabelas": tabelas, "jogos": jogos, "cruzadas": cruzadas}
+    return {"tabelas": tabelas, "jogos": jogos, "cruzadas": cruzadas, "sem_placar": sem_placar}
 
 
 if __name__ == "__main__":
