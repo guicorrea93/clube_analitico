@@ -450,6 +450,7 @@ vermelhos).
 - Formato: pontos corridos, 15 clubes.
 - Jogos: RSSSF.
 - jogos pela RSSSF (o ogol não tem os jogos da temporada).
+- autores: 2 jogador(es) com 2 grafias no mesmo clube (apóstrofo, acento ou espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols não mudam).
 - Artilheiro: Li Jinyu (Liaoning Whowin), 16.
 
 ### 2003
@@ -458,6 +459,7 @@ vermelhos).
 - Jogos: RSSSF.
 - jogos pela RSSSF (o ogol não tem os jogos da temporada).
 - sem campeão: título do Shanghai Shenhua cassado em fevereiro de 2013 por manipulação de resultados (RSSSF: "the 2003 title won by Shanghai Shenhua was revoked in February 2013 for match fixing"; a federação não deu o título a outro clube).
+- autores: 1 jogador(es) com 2 grafias no mesmo clube (apóstrofo, acento ou espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols não mudam).
 - Artilheiro: Ayew (Guangzhou City), 14; Martinez (Shanghai Shenhua), 14; Li Yi (Shenzhen FC), 14.
 
 ### 2004
@@ -503,6 +505,7 @@ vermelhos).
 - Zhejiang FC x Dalian Shide (2007-06-16): corrigido: mando invertido no ogol (Zhejiang FC x Dalian Shide): a RSSSF (china07, rodada 13: Dalian Shide 1-3 Zhejiang) e o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/2006) dão o Dalian em casa (CHN1-008).
 - 2 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
 - autores dos gols de 1 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
+- autores: 1 jogador(es) com 2 grafias no mesmo clube (apóstrofo, acento ou espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols não mudam).
 - RSSSF: 210 placares iguais, 0 diferentes.
 - transfermarkt: 210 placares iguais, 0 diferentes.
 - Artilheiro: Li Jinyu (Shandong Taishan), 15.
@@ -544,6 +547,7 @@ vermelhos).
 - Formato: pontos corridos, 16 clubes.
 - Jogos: ogol.
 - 1 data(s) da RSSSF no lugar das do ogol (o dia seguinte nos jogos da noite).
+- autores: 1 jogador(es) com 2 grafias no mesmo clube (apóstrofo, acento ou espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols não mudam).
 - RSSSF: 240 placares iguais, 0 diferentes.
 - Wikipédia: 240 placares iguais, 0 diferentes.
 - transfermarkt: 240 placares iguais, 0 diferentes.
@@ -555,6 +559,7 @@ vermelhos).
 - Jogos: ogol.
 - Changchun Yatai x Henan FC (2011-04-02): corrigido: mando invertido no ogol (Changchun Yatai x Henan FC): o transfermarkt (https://www.transfermarkt.com/chinese-super-league/gesamtspielplan/wettbewerb/CSL/saison_id/2010: 02/04/2011 Henan Jianye 0:1 Changchun) dá o Henan em casa, e a matriz de resultados da Wikipédia en (2011 Chinese Super League) dá Changchun 0-0 Henan, que é o jogo de 10/07; o ogol põe o Changchun em casa nos dois (CHN1-008).
 - autores dos gols de 211 jogo(s) pelo transfermarkt (rodadas; só onde o placar parcial sobe um gol por vez e termina no placar do pacote).
+- autores: 1 jogador(es) com 2 grafias no mesmo clube (apóstrofo, acento ou espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube (D-313, os gols não mudam).
 - Wikipédia: 240 placares iguais, 0 diferentes.
 - transfermarkt: 240 placares iguais, 0 diferentes.
 - Artilheiro: Muriqui (Guangzhou FC), 16.

@@ -30,6 +30,7 @@ import csv
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -648,6 +649,58 @@ def formato(tp: str, r: dict) -> str:
     return s
 
 
+def _chave_grafia(nome: str) -> str:
+    """Sem acento, maiúscula, apóstrofo, hífen, ponto e espaço: "Zhang Xiao'ou" = "Zhang Xiaoou", "Lei Bi" = "Leibi",
+    "Martínez" = "Martinez", "Abu Bakr" = "Abubakr"."""
+    s = unicodedata.normalize("NFKD", nome)
+    return re.sub(r"[^a-z0-9]", "", "".join(ch for ch in s if not unicodedata.combining(ch)).lower())
+
+
+def _mesmos_nomes(nossos: list[str], da_lista: list[str]) -> bool:
+    """Os mesmos jogadores, pelo nome sem acento e espaço; o nosso pode ser só o fim do da lista ("Ayew" = "Kwame
+    Ayew", "Martinez" = "Saúl Martínez")."""
+    a, b = [_chave_grafia(n) for n in nossos], [_chave_grafia(n) for n in da_lista]
+    return len(a) == len(b) and all(any(y == x or y.endswith(x) or x.endswith(y) for y in b) for x in a) and \
+        all(any(y == x or y.endswith(x) or x.endswith(y) for x in a) for y in b)
+
+
+def juntar_grafias(itens: list[tuple[str, dict]], ordem: list[str]) -> tuple[dict, Counter]:
+    """Parecer da revisão de 02/01/2027 (RC5-660, D-313): o mesmo jogador com 2 ou mais grafias no mesmo clube (gols e
+    cartões juntos), na mesma temporada ou em temporadas seguidas, fica com um nome só, o mais usado no trecho (no
+    empate, o com acento, depois o mais longo). itens: [(temporada, gol ou cartão)], mudados no lugar. Devolve
+    {(temporada, clube, chave): nome que fica} e {temporada: jogadores juntados}. Os gols e cartões não mudam."""
+    idx = {t: i for i, t in enumerate(ordem)}
+    grupos: dict = defaultdict(lambda: defaultdict(Counter))
+    for tp, d in itens:
+        k = _chave_grafia(d.get("jogador") or "")
+        if k:
+            grupos[(d["clube"], k)][tp][d["jogador"]] += 1
+    troca, juntados = {}, Counter()
+    for (cl, _), por in grupos.items():
+        tps = sorted(por, key=lambda t: idx[t])
+        trechos = [[tps[0]]]
+        for t in tps[1:]:
+            (trechos[-1].append(t) if idx[t] == idx[trechos[-1][-1]] + 1 else trechos.append([t]))
+        for tr in trechos:
+            tot = Counter()
+            for t in tr:
+                tot.update(por[t])
+            if len(tot) < 2:
+                continue
+            fica = max(tot, key=lambda n: (tot[n], sum(1 for ch in n if ord(ch) > 127), len(n), n))
+            for t in tr:
+                if set(por[t]) != {fica}:
+                    juntados[t] += 1
+                for n in por[t]:
+                    if n != fica:
+                        troca[(t, cl, n)] = fica
+    for tp, d in itens:
+        if d.get("jogador"):
+            d["jogador"] = troca.get((tp, d["clube"], d["jogador"]), d["jogador"])
+    final = {(tp, d["clube"], _chave_grafia(d["jogador"])): d["jogador"] for tp, d in itens if d.get("jogador")}
+    return final, juntados
+
+
 def escrever(nome: str, campos: list[str], linhas: list[dict]) -> None:
     with (PACOTE / f"{nome}.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=campos, extrasaction="ignore", lineterminator="\n")
@@ -669,6 +722,14 @@ def main() -> None:
     # 1951 a 1993 (parte 2): historico.py; 1994 em diante: edicao()
     res = [historico.edicao_hist(o) if int(o["temporada"]) <= 1993 else edicao(o) for o in lista()
            if not so or o["temporada"] in so]
+    # RC5-660 (D-313): um nome por jogador no clube, antes da soma dos artilheiros
+    nome_final, juntados = juntar_grafias([(r["tp"], g) for r in res for j in r["jogos"] for g in j.get("gols") or []],
+                                          [r["tp"] for r in res])
+    for r in res:
+        if juntados[r["tp"]]:
+            r["obs"].append(f"autores: {juntados[r['tp']]} jogador(es) com 2 grafias no mesmo clube (apóstrofo, acento ou "
+                            "espaço) ficam com uma só, a mais usada na temporada ou nas temporadas seguidas no clube "
+                            "(D-313, os gols não mudam)")
     ed_l, fa_l, pa_l, go_l, cf_l, pu_l, ar_l, co_l = [], [], [], [], [], [], [], []
     usados, nomes_fonte = set(), defaultdict(lambda: defaultdict(set))
     for r in res:
@@ -737,6 +798,7 @@ def main() -> None:
         if tp in ARTILHEIROS:   # a lista publicada, com duas fontes que se conferem (D-75 A; revisão de 16/12/2026, CHN1-012)
             lista_, fonte_ = ARTILHEIROS[tp]
             for p_, c_, n_ in lista_:
+                p_ = nome_final.get((tp, c_, _chave_grafia(p_)), p_)   # o nome dos gols (D-313)
                 ar_l.append({"temporada": tp, "jogador": p_, "clube": c_, "gols": n_, "fonte": fonte_})
         elif gols_ed and autores_ed >= 0.95 * gols_ed:
             # o jogador pelo nome; dois jogadores do transfermarkt com o mesmo nome na temporada ficam à parte pelo id
@@ -752,10 +814,22 @@ def main() -> None:
                         por[(g["jogador"], g.get("id_tm") if len(ids[g["jogador"]]) > 1 else None)][g["clube"]] += 1
             if por:
                 topo = max(sum(c.values()) for c in por.values())
-                for (p_, _), c in por.items():
-                    if sum(c.values()) == topo:
+                lideres = [(p_, c) for (p_, _), c in por.items() if sum(c.values()) == topo]
+                # D-324 (02/01/2027): a soma (conferida: 95% ou mais dos gols com autor) só fica com uma lista que dá o
+                # mesmo jogador e o mesmo número: o infobox do artigo da temporada na Wikipédia en (outra fonte que a
+                # RSSSF e o transfermarkt, de onde vêm os autores)
+                nomes_w, gols_w = F.wiki.artilheiros(tp)
+                artigo = f"{tp} Chinese {'Jia-A League' if int(tp) <= 2003 else 'Super League'}"
+                if gols_w == topo and _mesmos_nomes([p_ for p_, _ in lideres], nomes_w):
+                    for p_, c in lideres:
                         ar_l.append({"temporada": tp, "jogador": p_, "clube": c.most_common(1)[0][0], "gols": topo,
-                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed})"})
+                                     "fonte": f"soma dos gols com autor ({autores_ed} de {gols_ed}) e Wikipédia en "
+                                              f"{artigo} (top_goalscorer: {', '.join(nomes_w)}, {gols_w}) (D-324)"})
+                else:
+                    ed_l[-1]["observacao"] = "; ".join(filter(None, [ed_l[-1]["observacao"], (
+                        f"artilheiro fora: a soma dos gols com autor ({autores_ed} de {gols_ed}) dá "
+                        f"{', '.join(p_ for p_, _ in lideres)} ({topo}) e a Wikipédia en ({artigo}), "
+                        f"{', '.join(nomes_w) or 'nada'} ({gols_w or '-'}): sem duas fontes iguais, uma fonte só (D-324)")]))
         n_liga = sum(1 for j in jogos if j["fase"] == r["fl"])
         conferida = bool(r["pub"]) and bool(r["esperados"]) and n_liga >= r["esperados"]
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": (r["esperados_total"] or "") if n_liga else "",

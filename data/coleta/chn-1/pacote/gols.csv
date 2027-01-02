@@ -1011,7 +1011,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0045,Qingdao Hainiu,Zhao Xianbo,24,,normal,RSSSF
 2002-0046,Shanghai Shenhua,Yu Tao,40,,normal,RSSSF
 2002-0046,Shanghai Shenhua,Orlando,50,,normal,RSSSF
-2002-0046,Shanghai Shenhua,Martínez,59,,normal,RSSSF
+2002-0046,Shanghai Shenhua,Martinez,59,,normal,RSSSF
 2002-0047,Shandong Taishan,Molino,48,,normal,RSSSF
 2002-0047,Shandong Taishan,Song Lihui,80,,normal,RSSSF
 2002-0047,Guangzhou City,Du Ping,40,,normal,RSSSF
@@ -1111,7 +1111,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0099,Shenzhen FC,Zheng Zhi,45,,normal,RSSSF
 2002-0099,Shenzhen FC,Zheng Zhi,87,,normal,RSSSF
 2002-0099,Beijing Guoan,Wang Tao,52,,normal,RSSSF
-2002-0100,Shanghai Shenhua,Martínez,42,,normal,RSSSF
+2002-0100,Shanghai Shenhua,Martinez,42,,normal,RSSSF
 2002-0101,Liaoning Whowin,Wang Xinxin,17,,normal,RSSSF
 2002-0101,Liaoning Whowin,Li Jinyu,24,,normal,RSSSF
 2002-0102,Qingdao Hainiu,Zhang Weihua,45,,normal,RSSSF
@@ -1206,7 +1206,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2002-0132,Sichuan First City,Yao Xia,17,,normal,RSSSF
 2002-0134,Guangzhou City,Akwuegbu,21,,normal,RSSSF
 2002-0134,Guangzhou City,Min Jing,30,,penalti,RSSSF
-2002-0134,Guangzhou City,Zhang Xiaoou,45,,normal,RSSSF
+2002-0134,Guangzhou City,Zhang Xiao'ou,45,,normal,RSSSF
 2002-0134,Shanghai Shenhua,Yu Tao,17,,normal,RSSSF
 2002-0134,Shanghai Shenhua,Qu Shengqing,27,,normal,RSSSF
 2002-0135,Beijing Guoan,Casiano,6,,normal,RSSSF
@@ -1945,7 +1945,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2003-0203,Shenzhen FC,Tiago,58,,normal,RSSSF
 2003-0204,Shandong Taishan,Han Peng,29,,normal,RSSSF
 2003-0204,Liaoning Whowin,Chen Yang,55,,normal,RSSSF
-2003-0204,Liaoning Whowin,Lei Bi,70,,normal,RSSSF
+2003-0204,Liaoning Whowin,Leibi,70,,normal,RSSSF
 2003-0205,Shenzhen FC,Li Yi,5,,normal,RSSSF
 2003-0205,Shenzhen FC,Li Yi,53,,penalti,RSSSF
 2003-0205,Shenzhen FC,Li Yi,70,,normal,RSSSF
@@ -3638,7 +3638,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2007-0158,Beijing Guoan,Tao Wei,10,,normal,RSSSF
 2007-0158,Beijing Guoan,Pantelic,17,,normal,RSSSF
 2007-0158,Beijing Guoan,Yan Xiangchuang,90,,normal,RSSSF
-2007-0159,Guangzhou City,Abubakr,66,,normal,RSSSF
+2007-0159,Guangzhou City,Abu Bakr,66,,normal,RSSSF
 2007-0159,Tianjin Jinmen Tiger,Bai Yi,35,,normal,RSSSF
 2007-0160,Xiamen Blue Lions,Zou Yougen,50,,penalti,RSSSF
 2007-0160,Xiamen Blue Lions,Zhang Peng,90,,normal,RSSSF
@@ -5344,7 +5344,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2010-0226,Liaoning Whowin,Yang Xu,6,,normal,RSSSF
 2010-0226,Beijing Guoan,Yang Hao,8,,normal,RSSSF
 2010-0226,Beijing Guoan,Wang Changqing,25,,normal,RSSSF
-2010-0228,Chongqing Liangjiang Athletic,Li Yinan,33,,normal,RSSSF
+2010-0228,Chongqing Liangjiang Athletic,Li Yi'nan,33,,normal,RSSSF
 2010-0228,Changchun Yatai,Zhang Wenzhao,72,,normal,RSSSF
 2010-0229,Tianjin Jinmen Tiger,Chen Tao,14,,normal,RSSSF
 2010-0229,Tianjin Jinmen Tiger,Li Benjian,74,,normal,RSSSF
@@ -5442,7 +5442,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0027,Liaoning Whowin,Yang Xu,60,,normal,transfermarkt
 2011-0028,Changchun Yatai,Wang Wanpeng,6,,normal,transfermarkt
 2011-0028,Changchun Yatai,Du Zhenyu,28,,normal,transfermarkt
-2011-0028,Tianjin Jinmen Tiger,Wu Wei'an,35,,normal,transfermarkt
+2011-0028,Tianjin Jinmen Tiger,Wu Weian,35,,normal,transfermarkt
 2011-0028,Tianjin Jinmen Tiger,Luciano Olguín,57,,normal,transfermarkt
 2011-0028,Tianjin Jinmen Tiger,Luciano Olguín,77,,normal,transfermarkt
 2011-0028,Changchun Yatai,Nei,90,,penalti,transfermarkt
@@ -5485,7 +5485,7 @@ partida_id,clube,jogador,minuto,acrescimo,tipo,fonte
 2011-0043,Liaoning Whowin,Yang Xu,85,,normal,transfermarkt
 2011-0044,Guangzhou FC,Jiang Ning,68,,normal,transfermarkt
 2011-0047,Beijing Chengfeng,Qu Bo,35,,penalti,transfermarkt
-2011-0047,Tianjin Jinmen Tiger,Wu Wei'an,45,,normal,transfermarkt
+2011-0047,Tianjin Jinmen Tiger,Wu Weian,45,,normal,transfermarkt
 2011-0047,Tianjin Jinmen Tiger,Luciano Olguín,75,,normal,transfermarkt
 2011-0047,Beijing Chengfeng,Dino Djulbic,79,,normal,transfermarkt
 2011-0049,Liaoning Whowin,Yu Hanchao,12,,normal,transfermarkt
