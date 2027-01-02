@@ -479,7 +479,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012/13,5,Al-Jahra,21,5,6,10,15,26,21,,,RSSSF (com o campeão da lista em cima),
 2012/13,6,Al-Salmiya,21,4,7,10,15,30,19,,,RSSSF (com o campeão da lista em cima),
 2012/13,7,Al-Sulaibikhat,21,5,4,12,18,47,19,,,RSSSF (com o campeão da lista em cima),
-2012/13,8,Kazma,21,3,6,12,17,32,15,,,RSSSF (com o campeão da lista em cima),
+2012/13,8,Kazma,21,3,6,12,17,32,15,,,RSSSF (com o campeão da lista em cima),"8º, abaixo da linha do rebaixamento (RSSSF kuw2013), sem a marca de rebaixado: salvo pela ampliação da liga (""Kazma not relegated as top level eventually extended to (all) 14 clubs""; D-319)"
 2013/14,1,Al-Qadsia de Kuwait City,26,21,5,0,66,14,68,,campeao,RSSSF (com o campeão da lista em cima),
 2013/14,2,Al-Kuwait,26,20,4,2,67,19,64,,,RSSSF (com o campeão da lista em cima),
 2013/14,3,Al-Jahra,26,17,4,5,46,35,55,,,RSSSF (com o campeão da lista em cima),
@@ -543,7 +543,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2017/18,5,Al-Arabi de Kuwait City,21,7,6,8,30,29,27,,,RSSSF (com o campeão da lista em cima),
 2017/18,6,Al-Nasr de Jleeb Al-Shuyoukh,21,8,2,11,30,39,26,,,RSSSF (com o campeão da lista em cima),
 2017/18,7,Al-Jahra,21,8,2,11,38,40,26,,,RSSSF (com o campeão da lista em cima),
-2017/18,8,Al-Tadamon de Farwaniya,21,2,4,15,33,68,10,,,RSSSF (com o campeão da lista em cima),
+2017/18,8,Al-Tadamon de Farwaniya,21,2,4,15,33,68,10,,,RSSSF (com o campeão da lista em cima),"8º, abaixo da linha do rebaixamento (RSSSF kuw2018), sem a marca de rebaixado: salvo pela ampliação da liga a 10 clubes (""Tadamon reprieved from relegation as top level was extended to 10 clubs for 2018/19""; D-319)"
 2018/19,1,Al-Kuwait,18,13,3,2,52,14,42,,campeao,RSSSF (com o campeão da lista em cima),
 2018/19,2,Al-Qadsia de Kuwait City,18,11,3,4,34,15,36,,,RSSSF (com o campeão da lista em cima),
 2018/19,3,Al-Salmiya,18,9,6,3,31,23,33,,,RSSSF (com o campeão da lista em cima),
@@ -562,8 +562,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2019/20,6,Al-Nasr de Jleeb Al-Shuyoukh,18,6,3,9,18,22,21,,,RSSSF (com o campeão da lista em cima),
 2019/20,7,Al-Sahel de Abu Halifa,18,4,6,8,16,36,18,,,RSSSF (com o campeão da lista em cima),
 2019/20,8,Al-Shabab de Ahmadi,18,4,5,9,17,32,17,,,RSSSF (com o campeão da lista em cima),
-2019/20,9,Al-Tadamon de Farwaniya,18,3,4,11,21,39,13,,,RSSSF (com o campeão da lista em cima),
-2019/20,10,Al-Yarmouk de Mishref,18,1,5,12,16,39,8,,,RSSSF (com o campeão da lista em cima),
+2019/20,9,Al-Tadamon de Farwaniya,18,3,4,11,21,39,13,,,RSSSF (com o campeão da lista em cima),"9º, abaixo da linha do rebaixamento (RSSSF kuw2020), sem a marca de rebaixado: salvo pela ampliação da liga (""no clubs were relegated and all five second level clubs promoted""; D-319)"
+2019/20,10,Al-Yarmouk de Mishref,18,1,5,12,16,39,8,,,RSSSF (com o campeão da lista em cima),"10º, abaixo da linha do rebaixamento (RSSSF kuw2020), sem a marca de rebaixado: salvo pela ampliação da liga (""no clubs were relegated and all five second level clubs promoted""; D-319)"
 2020/21,1,Al-Arabi de Kuwait City,32,19,9,4,58,33,66,,campeao,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 1º"
 2020/21,2,Al-Qadsia de Kuwait City,32,20,8,4,60,30,68,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 2º"
 2020/21,3,Al-Kuwait,32,16,10,6,62,36,58,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 3º"
@@ -576,8 +576,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2020/21,10,Al-Sahel de Abu Halifa,32,8,6,18,35,51,30,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"segunda fase, 10º"
 2020/21,11,Burgan,14,4,5,5,13,16,17,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 11º; rebaixado: caiu para a First League (2ª divisão) na fase de classificação (RSSSF kuw2021, 11º a 15º ""First League""; Wikipédia ar 2020-21: ""والهابطة إلى دوري الدرجة الأولى""); não subiu na First League e não joga 2021/22"
 2020/21,12,Al-Jahra,14,2,5,7,13,20,11,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 12º; rebaixado: caiu para a First League (2ª divisão) na fase de classificação (RSSSF kuw2021, 11º a 15º ""First League""; Wikipédia ar 2020-21: ""والهابطة إلى دوري الدرجة الأولى""); não subiu na First League e não joga 2021/22"
-2020/21,13,Al-Yarmouk de Mishref,14,2,2,10,22,36,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 13º; sem a marca de rebaixado: caiu na fase de classificação e voltou pela First League (RSSSF kuw2021: ""2.Al-Yarmouk ... Promoted""); joga 2021/22"
-2020/21,14,Al-Tadamon de Farwaniya,14,2,2,10,14,31,8,,,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 14º; sem a marca de rebaixado: caiu na fase de classificação e voltou pela First League (RSSSF kuw2021: ""1.Al-Tadamon ... Promoted""); joga 2021/22"
+2020/21,13,Al-Yarmouk de Mishref,14,2,2,10,22,36,8,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 13º; rebaixado (D-319): caiu para a First League (2ª divisão) na fase de classificação e voltou à 1ª divisão pelo acesso na First League (RSSSF kuw2021: ""2.Al-Yarmouk ... Promoted""); joga 2021/22"
+2020/21,14,Al-Tadamon de Farwaniya,14,2,2,10,14,31,8,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 14º; rebaixado (D-319): caiu para a First League (2ª divisão) na fase de classificação e voltou à 1ª divisão pelo acesso na First League (RSSSF kuw2021: ""1.Al-Tadamon ... Promoted""); joga 2021/22"
 2020/21,15,Al-Sulaibikhat,14,1,2,11,9,33,5,,rebaixado,RSSSF (fases de grupos somadas; a ordem pelo mata-mata e pela fase alcançada),"primeira fase, 15º; rebaixado: caiu para a First League (2ª divisão) na fase de classificação (RSSSF kuw2021, 11º a 15º ""First League""; Wikipédia ar 2020-21: ""والهابطة إلى دوري الدرجة الأولى""); não subiu na First League e não joga 2021/22"
 2021/22,1,Al-Kuwait,18,13,3,2,37,11,42,,campeao,RSSSF (com o campeão da lista em cima),
 2021/22,2,Kazma,18,10,5,3,24,17,35,,,RSSSF (com o campeão da lista em cima),
@@ -627,5 +627,5 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2025/26,6,Al-Fahaheel,23,6,4,13,23,48,22,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do título
 2025/26,7,Al-Tadamon de Farwaniya,21,6,4,11,19,32,22,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
 2025/26,8,Al-Nasr de Jleeb Al-Shuyoukh,21,5,6,10,22,26,21,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
-2025/26,9,Al-Shabab de Ahmadi,21,5,6,10,16,39,21,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
-2025/26,10,Al-Jahra,21,3,3,15,14,42,12,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)",grupo do rebaixamento
+2025/26,9,Al-Shabab de Ahmadi,21,5,6,10,16,39,21,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)","grupo do rebaixamento; 9º, abaixo da linha do rebaixamento na tabela do grupo (RSSSF kuw2026), sem a marca de rebaixado: salvo pela ampliação da liga a 12 clubes (""eventually no clubs were relegated as the top level is extended to 12 clubs""; D-319)"
+2025/26,10,Al-Jahra,21,3,3,15,14,42,12,,,"RSSSF (a tabela final do grupo, com os pontos das duas fases)","grupo do rebaixamento; 10º, abaixo da linha do rebaixamento na tabela do grupo (RSSSF kuw2026), sem a marca de rebaixado: salvo pela ampliação da liga a 12 clubes (""eventually no clubs were relegated as the top level is extended to 12 clubs""; D-319)"

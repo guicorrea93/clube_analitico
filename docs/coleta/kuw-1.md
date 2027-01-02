@@ -44,7 +44,9 @@ ogol em 2010/11, 2011/12 e 2025/26 (a RSSSF só tem as tabelas) e para conferir.
 `coleta/kuw-1/explicacoes.py`. Classificação: a tabela final da RSSSF, com o campeão em cima; nas temporadas em fases, o
 mata-mata e depois cada fase, pela posição no grupo (os números somam as fases de grupos), ou as tabelas finais dos grupos
 do título e do rebaixamento (2022/23 a 2025/26). Pontos por vitória tirados da tabela (2 até 1982/83, 3 depois).
-Rebaixado: o marcado na tabela ou na página. Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+Rebaixado: o marcado na tabela ou na página; quem caiu em campo fica com a marca, também o que voltou pelo acesso
+(D-319: 2020/21 Al-Tadamon e Al-Yarmouk, pela First League); o salvo pela ampliação da liga fica sem a marca, com a nota
+(2012/13, 2017/18, 2019/20, 2025/26). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
 Hora (só em 2025/26): a do Kuwait (o ogol dá a de Brasília; conferida com o Soccerway, 102 de 102 iguais em UTC).
 Datas (D-228, 25/12/2026): o jogo da rodada de vários dias da RSSSF ("Round 1 [Jan 30,31]") fica sem data, com "data
 entre ... (a página dá só o intervalo)" na observação: 147 jogos de 1998/99 e 1999/00 (nenhuma outra fonte tem

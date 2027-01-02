@@ -119,11 +119,21 @@ REBAIXADOS_NOTA: dict = {
 }
 for _tp, _cs in REBAIXADOS_NOTA.items():
     REBAIXADOS.setdefault(_tp, set()).update(_cs)
-# nota de quem caiu e voltou na mesma temporada (KUW1-003): temporada -> {clube: nota}
+# nota de quem caiu e voltou na mesma temporada (KUW1-003): temporada -> {clube: nota}. D-319 (02/01/2027): quem caiu
+# em campo fica com a marca de rebaixado (só fica sem ela o salvo por ampliação da liga ou por rebaixamento revogado);
+# o Al-Tadamon e o Al-Yarmouk caíram para a First League e voltaram por ela, pelo acesso: ficam rebaixados, com a nota
 NOTA_LINHA: dict = {
-    "2020/21": {c: "sem a marca de rebaixado: caiu na fase de classificação e voltou pela First League (RSSSF kuw2021: "
-                   f"\"{n}.{x} ... Promoted\"); joga 2021/22"
+    "2020/21": {c: "rebaixado (D-319): caiu para a First League (2ª divisão) na fase de classificação e voltou à 1ª "
+                   f"divisão pelo acesso na First League (RSSSF kuw2021: \"{n}.{x} ... Promoted\"); joga 2021/22"
                 for c, n, x in (("Al-Tadamon de Farwaniya", 1, "Al-Tadamon"), ("Al-Yarmouk de Mishref", 2, "Al-Yarmouk"))},
+}
+for _tp, _cs in NOTA_LINHA.items():
+    REBAIXADOS.setdefault(_tp, set()).update(_cs)
+# o salvo por ampliação da liga, abaixo da linha do rebaixamento (D-319: sem a marca, com a nota): temporada -> {clube: nota}
+NAO_REBAIXADO_NOTA: dict = {
+    "2025/26": {c: f"{n}º, abaixo da linha do rebaixamento na tabela do grupo (RSSSF kuw2026), sem a marca de rebaixado: "
+                   "salvo pela ampliação da liga a 12 clubes (\"eventually no clubs were relegated as the top level is "
+                   "extended to 12 clubs\"; D-319)" for c, n in (("Al-Shabab de Ahmadi", 9), ("Al-Jahra", 10))},
 }
 # a fase regular e a segunda fase em dois grupos com os pontos acumulados (2022/23 a 2025/26: a fase regular de 10 clubes
 # em turno e returno, 18 rodadas; depois os 6 primeiros no grupo do título e os 4 últimos no do rebaixamento, em turno e
@@ -752,7 +762,8 @@ def edicao_acumulada(of: dict, I) -> dict:
                          "derrotas": x["d"], "gols_pro": x["gp"], "gols_contra": x["gc"], "pontos": x["pontos"],
                          "ajuste_pontos": ajuste or "", "situacao": "campeao" if x["clube"] == camp else "rebaixado" if caiu else "",
                          "fonte": "RSSSF (a tabela final do grupo, com os pontos das duas fases)",
-                         "observacao": f["grupo"].lower()})
+                         "observacao": "; ".join(o for o in (f["grupo"].lower(),
+                                                             NAO_REBAIXADO_NOTA.get(tp, {}).get(x["clube"], "")) if o)})
     if camp and r["clf"] and r["clf"][0]["clube"] != camp:
         r["difs"].append(f"o campeão da lista ({camp}) não é o 1º do grupo do título ({r['clf'][0]['clube']})")
     n1, n2 = len(finais[1][1]), len(finais[2][1])

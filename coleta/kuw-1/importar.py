@@ -85,6 +85,19 @@ REBAIXADOS = {"1977/78": {"Al-Sulaibikhat": "perdeu a repescagem interna do reba
               "2009/10": {"Al-Tadamon de Farwaniya": "perdeu a repescagem contra o Al-Jahra (2ª divisão), 1-1 e 6-7 nos "
                                                      "pênaltis (12/05/2010; RSSSF kuw2010: \"Tadamon relegated, Jahra "
                                                      "promoted\"), que fica fora do pacote"}}
+# o salvo por ampliação da liga, abaixo da linha do rebaixamento da tabela da RSSSF (D-319, 02/01/2027: sem a marca de
+# rebaixado, com a nota): temporada -> {clube: nota}
+NAO_REBAIXADO = {
+    "2012/13": {"Kazma": "8º, abaixo da linha do rebaixamento (RSSSF kuw2013), sem a marca de rebaixado: salvo pela "
+                         "ampliação da liga (\"Kazma not relegated as top level eventually extended to (all) 14 clubs\"; "
+                         "D-319)"},
+    "2017/18": {"Al-Tadamon de Farwaniya": "8º, abaixo da linha do rebaixamento (RSSSF kuw2018), sem a marca de "
+                                           "rebaixado: salvo pela ampliação da liga a 10 clubes (\"Tadamon reprieved "
+                                           "from relegation as top level was extended to 10 clubs for 2018/19\"; D-319)"},
+    "2019/20": {c: f"{n}º, abaixo da linha do rebaixamento (RSSSF kuw2020), sem a marca de rebaixado: salvo pela "
+                   "ampliação da liga (\"no clubs were relegated and all five second level clubs promoted\"; D-319)"
+                for c, n in (("Al-Tadamon de Farwaniya", 9), ("Al-Yarmouk de Mishref", 10))},
+}
 TEXTO_TEMPORADA = {
     "1961/62": "a liga tinha times de colégio, de faculdade e da polícia (Thanwit Al-Shoike, Thanwit Kifan, Al-Kalia "
                "Al-Saneia, Al-Shorta); \"since 1963/64 only 'proper' sports or football clubs were represented\" (RSSSF)",
@@ -781,6 +794,8 @@ def classificacao(tp: str, of: dict, tab: list, liga: list, pv: int | None, r: d
         if x["clube"] in REBAIXADOS.get(tp, {}):
             caiu = True
             obs_linha[x["clube"]] = REBAIXADOS[tp][x["clube"]]
+        if x["clube"] in NAO_REBAIXADO.get(tp, {}):   # salvo pela ampliação da liga (D-319)
+            obs_linha[x["clube"]] = "; ".join(o for o in (obs_linha.get(x["clube"]), NAO_REBAIXADO[tp][x["clube"]]) if o)
         pontos = x["pontos"]
         if x["clube"] in PUNICAO.get(tp, {}):   # punição depois da tabela da fonte (KUW1-002)
             pu, motivo = PUNICAO[tp][x["clube"]]
