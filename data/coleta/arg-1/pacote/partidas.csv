@@ -7782,7 +7782,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1930-0254,1930,Fase única,,15,1930-08-24,,San Fernando,Argentino de Quilmes,3,2,,,,,,,RSSSF,rsssf:arg30:619,,
 1930-0255,1930,Fase única,,15,1930-08-24,,San Lorenzo,Excursionistas,5,1,,,,,,,RSSSF,rsssf:arg30:620,,
 1930-0256,1930,Fase única,,15,1930-08-24,,Lanús,Independiente,0,6,,,,,,,RSSSF,rsssf:arg30:621,,
-1930-0257,1930,Fase única,,15,1930-08-24,,Argentino del Sud,Sportivo Buenos Aires,0,0,,,,,,,RSSSF,rsssf:arg30:622,,"Suspended at 10; not continued, Argentino del Sud lost points"
+1930-0257,1930,Fase única,,15,1930-08-24,,Argentino del Sud,Sportivo Buenos Aires,,,,,wo,,,,RSSSF,rsssf:arg30:622,,"pontos para o Sportivo Buenos Aires (decisão fora de campo); placar em campo 0-0; Suspended at 10; not continued, Argentino del Sud lost points"
 1930-0258,1930,Fase única,,15,1930-08-24,,Chacarita Juniors,Boca Juniors,2,3,,,,Estádio do Huracán,,,RSSSF,rsssf:arg30:623,,at Huracán
 1930-0259,1930,Fase única,,15,1930-08-24,,Defensores de Belgrano,Ferro Carril Oeste,0,1,,,,,,,RSSSF,rsssf:arg30:626,,
 1930-0260,1930,Fase única,,15,1930-08-24,,Almagro,Banfield,0,1,,,,,,,RSSSF,rsssf:arg30:627,,

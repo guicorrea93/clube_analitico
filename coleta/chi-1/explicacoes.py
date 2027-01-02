@@ -17,6 +17,11 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("chile72", 214): ("Universidad Católica    2-0 Unión San Felipe", "Unión Española          2-0 Unión San Felipe", _TROCA),
     ("chiletops", 16): ("Costa Rica Audax", "Costa Rica  Audax", "um espaço só entre o país e o clube: a linha não era lida (CH-018)"),
     ("chiletops", 17): ("Costa Rica Audax", "Costa Rica  Audax", "um espaço só entre o país e o clube (CH-018)"),
+    # RC5-618 (02/01/2027): a final de 1970 ("Final", chile70: "  - 1-71 Colo Colo 2-1 Unión Española (in Santiago de
+    # Chile)") tem a data sem o dia e o leitor não pegava o jogo; a data, 27/01/1971, vem do solofutbol.cl
+    # (1970_liguilla_final:84, "Definición Campeonato Nacional 1970", Colo Colo 2-1 Unión Española no Nacional)
+    ("chile70", 667): ("  - 1-71 Colo Colo", "Colo Colo", "a data \"- 1-71\" (janeiro de 1971, sem o dia) não deixava o "
+                                                          "leitor pegar a final do título (RC5-618); o dia vem do solofutbol.cl"),
 }
 _TM = "o ogol erra; Transfermarkt e a tabela da RSSSF concordam (CH-013)"
 _OBS_TM = "placar do Transfermarkt e da tabela da RSSSF (CH-013); o ogol traz "
@@ -100,6 +105,23 @@ CORRIGE: dict[tuple[str, str], dict] = {
     ("1988", "ogol:5293713"): {"m": "Naval de Talcahuano", "v": "O'Higgins", "gm": 1, "gv": 1, "data": None, "rodada": None,
                                "motivo": "o ogol repete O'Higgins 0-2 Naval (com a mesma data, 28/08/1988, e a rodada 8); o jogo "
                                          "que falta é Naval 1-1 O'Higgins, de data desconhecida (CH-014)"},
+    # RC5-622 (02/01/2027): 1970, Nacional, Serie B, 11ª rodada: a RSSSF dá Deportes Temuco 0-3 Everton; o solofutbol.cl
+    # (1970_2a_fase:324, 18/10/1970, em Temuco) dá 2-3, e só com ele a tabela do Nacional da página (chile70:304 e :581) e a
+    # da chilehist (:912) fecham no Temuco (24:21; com o 0-3, 22:21)
+    ("1970", "chile70:463"): {"gm": 2, "gv": 3,
+                              "motivo": "Deportes Temuco 2-3 Everton (18/10/1970): placar do solofutbol.cl, que fecha a "
+                                        "tabela do Nacional da página e a da chilehist no Temuco (24:21); a RSSSF dá 0-3 "
+                                        "(RC5-622)",
+                              "obs": "placar do solofutbol.cl (2-3), que fecha a tabela do Nacional da RSSSF e a da "
+                                     "chilehist; a RSSSF dá 0-3 (RC5-622)"},
+    # RC5-622 (02/01/2027): 1969, Metropolitano, 8ª rodada: a linha do solofutbol.cl que dava a data (04/06/1969) não é deste
+    # jogo (solofutbol.NAO_E_O_MESMO): fica sem data, com a nota
+    ("1969", "chile69:80"): {"motivo": "Magallanes 0-1 Universidad Católica (8ª rodada do Metropolitano): sem data; o "
+                                       "solofutbol.cl dá Universidad Católica 1-3 Magallanes em 04/06/1969, com outro placar e "
+                                       "6 semanas depois da rodada: não é o mesmo jogo (RC5-622)",
+                             "obs": "sem data: o solofutbol.cl dá Universidad Católica 1-3 Magallanes em 04/06/1969 (Santa "
+                                    "Laura), com outro placar e 6 semanas depois da 8ª rodada (26-27/04); pode ser outro "
+                                    "jogo (RC5-622)"},
     ("2011 Apertura", "chile2011:67"): {"esp": "", "gm": 2, "gv": 0,
                                        "motivo": "Ñublense 2-0 Wanderers: a decisão do tribunal foi revogada (\"award revoked\") (CH-015)"},
 }
@@ -167,6 +189,35 @@ EXPLICACOES: dict[str, list[str]] = {
     "1999": ["o octogonal final (\"Championship Playoff\") somou aos clubes um quarto dos pontos e todos os gols da 1ª fase: "
              "a tabela publicada mostra esses gols acumulados. Vitórias, empates e derrotas fecham com os jogos"],
 }
+# RC5-619 (02/01/2027; decisão da revisão, prova de duas fontes): o mando do solofutbol.cl
+for _a in ("1967", "1969", "1970"):
+    EXPLICACOES[_a].append(
+        "RC5-619 (02/01/2027): o mando é o do solofutbol.cl nos jogos ligados a ele. No site o 1º clube joga sempre no "
+        "próprio estádio (1967: Everton 17 de 17 em Sausalito, O'Higgins 17 de 17 no Braden; 1969: Green Cross 9 de 9 em "
+        "Temuco; 1970: Huachipato 10 de 10 em Las Higueras) e o ogol da liguilla de 1969 dá o mesmo mando em 6 dos 8 jogos "
+        "em que o site e a RSSSF diferem; a RSSSF não põe o mandante primeiro. Nesses jogos mandante e visitante (e os "
+        "gols) foram trocados, com o mesmo id e a nota; a classificação não muda" +
+        ("; nos 2 da liguilla em que o ogol dá o mando da RSSSF (Unión Española 0-2 Green Cross e Unión Española 2-2 "
+         "Rangers), duas fontes contra uma, fica o da RSSSF" if _a == "1969" else ""))
+EXPLICACOES["1969"].append(
+    "RC5-622 (02/01/2027): Magallanes 0-1 Universidad Católica (8ª rodada do Metropolitano) fica sem data: a linha do "
+    "solofutbol.cl que dava 04/06/1969 traz Universidad Católica 1-3 Magallanes, com outro placar, 6 semanas depois da "
+    "rodada (26-27/04) e depois da última (31/05-01/06); o site traz o par 3 vezes (1ª, 8ª e 10ª rodadas) e o 0-1 da "
+    "RSSSF fecha a tabela do Metropolitano: não é o mesmo jogo (talvez um jogo repetido)")
+EXPLICACOES["1970"] += [
+    "RC5-618 (02/01/2027): a final do título (\"Final\", chile70: Unión Española e Colo Colo empataram em 12 pontos na "
+    "liguilla) entrou: Colo Colo 2-1 Unión Española, 27/01/1971, em Santiago (a RSSSF dá só \"- 1-71\"; o dia vem do "
+    "ogol, jogo 7416012, e do solofutbol.cl, 1970_liguilla_final:84, iguais). Campeão e vice não mudam.",
+    "RC5-622 (02/01/2027): Deportes Temuco 2-3 Everton (Nacional, 11ª rodada) pelo solofutbol.cl; a RSSSF dá 0-3, e só o "
+    "2-3 fecha a tabela do Temuco (24:21) na página e na chilehist. Santiago Wanderers 2-1 Temuco (16ª rodada) fica o da "
+    "RSSSF (o 1-1 do solofutbol não fecha o 6-6-6 do Temuco).",
+    "RC5-622 (02/01/2027): Nacional, Serie A: as duas tabelas da página (chile70:293 e :570) dão Audax Italiano 7-2-9 "
+    "(18:21, 16 pontos) e a 1ª dá Universidad Católica 32 gols pró (a 2ª, 35); a chilehist (Sector A) dá Audax 6-4-8 e "
+    "Universidad Católica 35-27, como os jogos da RSSSF e do solofutbol.cl (iguais em todos os 18 jogos do Audax): o erro é "
+    "das tabelas da página, nenhum jogo muda. Serie B: Everton (33:21 nos jogos, 34:22 na página e na chilehist) e "
+    "Magallanes (28:29 e 29:30) ainda não fecham; caberia um 2-2 no Magallanes 1-1 Everton de 26/08/1970 (4ª rodada), mas "
+    "a RSSSF e o solofutbol dão 1-1: fica, sem prova.",
+]
 
 
 # revisão de 23/12/2026, item 7: linhas com placar (ou de tabela) que o leitor comum não lê e ficam fora, com o

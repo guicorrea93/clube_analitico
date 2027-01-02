@@ -45,8 +45,20 @@ CONSERTA_TEXTO: dict[tuple[str, int], tuple[str, str, str]] = {
     ("chile09", 2192): ("Pablo López   [38]", "Pablo López 38]", "colchete a mais antes do minuto"),
     ("chile2010", 1658): ("Marcelo Corrales 1 (40\")]", "Marcelo Corrales]",
                           "\"1 (40\\\")\": minuto ilegível (1 ou 40), fica sem minuto"),
+    # RC5-620 (02/01/2027): 1967, rodada 25: a RSSSF põe o Antofagasta duas vezes ("Iberia 1-0 Antofagasta" e "Colchagua
+    # 1-1 Antofagasta", linhas 674 e 676) e o Deportes Concepción nenhuma; o par Colchagua x Antofagasta já jogou nas rodadas
+    # 10 e 23. Com o Concepción, a Final Table (chile67:691) fecha: Concepción 26 J 18-6-2 50:21 e Antofagasta 26 J 8-12-6
+    # 30:30 (o Colchagua não muda: 26 J 8-6-12 39:45)
+    ("chile67", 676): ("Colchagua               1-1 Antofagasta", "Colchagua               1-1 Concepción",
+                       "clube trocado na rodada 25 (o Antofagasta aparece duas vezes, o Concepción nenhuma); com a troca a "
+                       "Final Table da página fecha (RC5-620)"),
 }
 CORRIGE: dict[tuple[str, str], dict] = {
+    # RC5-620 (02/01/2027): a nota do jogo trocado no CONSERTA_TEXTO (chile67:676)
+    ("1967", "chile67:676"): {"obs": "a RSSSF escreve Colchagua 1-1 Antofagasta; a tabela da página fecha com o Deportes "
+                                     "Concepción, que não joga na rodada 25 (o Antofagasta jogaria duas vezes) (RC5-620)",
+                              "motivo": "Colchagua 1-1 Deportes Concepción (rodada 25): a RSSSF escreve Antofagasta; com o "
+                                        "Concepción a Final Table fecha (RC5-620)"},
     # CHI2-016: o 0-3 do San Marcos contra o Barnechea (25/07/2021) é do tribunal; em campo, 2-1 (transfermarkt): D-59
     ("2021", "wiki-es_2021:1769"): {"gm": 2, "gv": 1, "esp": "wo_v",
                                     "motivo": "0-3 do Tribunal de Disciplina da ANFP (\"San Marcos de Arica fue sancionado con "
@@ -181,7 +193,8 @@ EXPLICACOES: dict[str, list[str]] = {
              "A promoção Deportes Copiapó x Huachipato (22 e 26/01/2022, seção \"Promoción\") é contra o 15º da 1ª divisão: "
              "fase \"Desempate da promoção (contra a 1ª divisão)\", fora da campanha (CHI2-006)."],
 }
-for _t in ("1952", "1957", "1958", "1960", "1961", "1967", "1968", "1970", "1972", "1973", "1975", "1977", "1978", "1979",
+# (1967 saiu em 02/01/2027: a tabela fecha desde o RC5-620)
+for _t in ("1952", "1957", "1958", "1960", "1961", "1968", "1970", "1972", "1973", "1975", "1977", "1978", "1979",
            "1980", "1981", "1982", "1983", "1996", "1997 Apertura", "1997 Clausura", "2002", "2003", "2004", "2005", "2008",
            "2010", "2024"):
     EXPLICACOES.setdefault(_t, []).append(_TAB[0].upper() + _TAB[1:] + ".")

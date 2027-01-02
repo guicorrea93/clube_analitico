@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 109, de 1933 a 2025; 0 sem jogos.
-- **Jogos:** 22586 (22565 com placar); **gols:** 69175; **gols com autor:** 21343 (31%); **cartões:** 26756.
+- **Jogos:** 22587 (22566 com placar); **gols:** 69180; **gols com autor:** 21343 (31%); **cartões:** 26756.
 - **Clubes:** 53; **artilheiros:** 91 edições com artilheiro (111 linhas, com empates).
 - **Classificação final:** 109 edições; **tabelas publicadas guardadas para conferência:** 2047 linhas.
 - **No banco:** sim; **último commit do pacote:** d7c683376.
@@ -60,7 +60,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 1940s | 10 | 1260 | 91% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1950s | 10 | 1858 | 16% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1960s | 10 | 2851 | 94% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
-| 1970s | 10 | 3098 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
+| 1970s | 10 | 3099 | 99% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 1980s | 10 | 2974 | 100% | 0% | 89% | 0% | 0% | 0% | 0% | 0.0 |
 | 1990s | 11 | 2514 | 100% | 0% | 100% | 0% | 0% | 0% | 0% | 0.0 |
 | 2000s | 18 | 3366 | 100% | 48% | 92% | 51% | 49% | 0% | 98% | 1.2 |
@@ -155,7 +155,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1961: pontos corridos + desempate
 - 1962 a 1967: pontos corridos
 - 1968: pontos corridos + desempate + pontos corridos + desempate + pontos corridos
-- 1969 a 1970: pontos corridos + desempate + 2 grupos + pontos corridos
+- 1969: pontos corridos + desempate + 2 grupos + pontos corridos
+- 1970: pontos corridos + desempate + 2 grupos + pontos corridos + mata-mata
 - 1971: pontos corridos + desempate
 - 1972 a 1974: pontos corridos
 - 1975 a 1977: pontos corridos + desempate
@@ -191,7 +192,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 - 1961: Primeira fase (liga); Desempate do título (mata_mata, ida_volta)
 - 1968: Metropolitano (liga); Desempate do 5º lugar (mata_mata, jogo_unico); Provincial (liga); Desempate do 5º lugar do Provincial (mata_mata, jogo_unico); Promocional (liga); Promocional – Série A (liga); Promocional – Série B (liga); Nacional (liga)
 - 1969: Metropolitano (liga); Provincial (liga); Desempate do rebaixamento (mata_mata, ida_volta); Nacional (grupos, 2 grupos); Fase final (liga)
-- 1970: Metropolitano (liga); Provincial (liga); Desempate do rebaixamento (mata_mata, ida_volta); Nacional (grupos, 2 grupos); Fase final (liga)
+- 1970: Metropolitano (liga); Provincial (liga); Desempate do rebaixamento (mata_mata, ida_volta); Nacional (grupos, 2 grupos); Fase final (liga); Final (mata_mata, jogo_unico)
 - 1971: Primeira fase (liga); Desempate do rebaixamento (mata_mata, jogo_unico)
 - 1975: Primeira fase (liga); Desempate do rebaixamento (mata_mata, jogo_unico)
 - 1976: Primeira fase (liga); Desempate do título (mata_mata, ida_volta)
@@ -461,7 +462,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/chi-1/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 37)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 38)
 
 - **chile44 · 167:** «Everton                 0-2 Santiago Morning» → «Everton                 0-2 Universidad Católica»: clube trocado na rodada (um clube aparece duas vezes, o outro nenhuma); com a troca a tabela publicada fecha (CH-002)
 - **chile43 · 186:** «Audax Italiano          3-4 Santiago Morning» → «Audax Italiano          3-4 Badminton»: clube trocado na rodada (um clube aparece duas vezes, o outro nenhuma); com a troca a tabela publicada fecha (CH-002)
@@ -469,6 +470,7 @@ Registradas em `coleta/chi-1/explicacoes.py`; cada uma também aparece no relat�
 - **chile72 · 214:** «Universidad Católica    2-0 Unión San Felipe» → «Unión Española          2-0 Unión San Felipe»: clube trocado na rodada (um clube aparece duas vezes, o outro nenhuma); com a troca a tabela publicada fecha (CH-002)
 - **chiletops · 16:** «Costa Rica Audax» → «Costa Rica  Audax»: um espaço só entre o país e o clube: a linha não era lida (CH-018)
 - **chiletops · 17:** «Costa Rica Audax» → «Costa Rica  Audax»: um espaço só entre o país e o clube (CH-018)
+- **chile70 · 667:** «- 1-71 Colo Colo» → «Colo Colo»: a data "- 1-71" (janeiro de 1971, sem o dia) não deixava o leitor pegar a final do título (RC5-618); o dia vem do solofutbol.cl
 - **chile2020 · 47:** «[Jan 24]» → «[Jan 24, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
 - **chile2020 · 50:** «[Jan 25]» → «[Jan 25, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
 - **chile2020 · 53:** «[Jan 26]» → «[Jan 26, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
@@ -501,7 +503,7 @@ Registradas em `coleta/chi-1/explicacoes.py`; cada uma também aparece no relat�
 - **chile2020 · 156:** «[Mar 14]» → «[Mar 14, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
 - **chile2020 · 159:** «[Mar 15]» → «[Mar 15, 2020]»: rodadas 1-8 de 2020 jogadas em jan-mar/2020, antes da pausa da pandemia
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 29)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 31)
 
 - **1968 · chile68:656:** [descartado] Second Place Playoff, U. Católica bt U. de Chile: vitória sem placar ("bt") num desempate, que o leitor comum passou a ler como W.O. (revisão de 23/12/2026): fica fora, como antes, porque sem placar ela tira do ogol as datas dos outros jogos do mesmo par na edição (outras_fontes); pendência: entrar com o vencedor quando o casamento com o ogol aceitar o 3º jogo
 - **1969 · chile69:133:** [descartado] Fifth Place Playoff, Audax Italiano bt U. Católica: vitória sem placar ("bt") num desempate, que o leitor comum passou a ler como W.O. (revisão de 23/12/2026): fica fora, como antes, porque sem placar ela tira do ogol as datas dos outros jogos do mesmo par na edição (outras_fontes); pendência: entrar com o vencedor quando o casamento com o ogol aceitar o 3º jogo
@@ -531,9 +533,11 @@ Registradas em `coleta/chi-1/explicacoes.py`; cada uma também aparece no relat�
 - **1989 · ogol:5272402:** [gm = 2, gv = 2, obs = o ogol traz 1-1; Wikipédia em inglês: 2-2, que fecha a tabela da RSSSF (CH-013)] Unión Española 2-2 Fernández Vial (11/11/1989): matriz de resultados da Wikipédia em inglês (1989 Campeonato Nacional Primera División), com o placar que fecha a tabela da chilehist dos dois clubes; a base do ano é o próprio ogol, então o "mesmo placar no ogol" não provava erro da tabela (CH-013)
 - **1990 · ogol:5258048:** [gm = 0, gv = 0, obs = o ogol traz 1-0; Wikipédia em inglês: 0-0, que fecha a tabela da RSSSF (CH-013)] O'Higgins 0-0 Cobresal (29/12/1990): matriz de resultados da Wikipédia em inglês (1990 Campeonato Nacional Primera División), com o placar que fecha a tabela da chilehist dos dois clubes; a base do ano é o próprio ogol, então o "mesmo placar no ogol" não provava erro da tabela (CH-013); o Transfermarkt não serve aqui (na 28ª rodada põe O'Higgins 1-0 Huachipato, o 3º jogo do par, e Universidad Católica 1-0 Cobresal)
 - **1988 · ogol:5293713:** [m = Naval de Talcahuano, v = O'Higgins, gm = 1, gv = 1, data = None, rodada = None] o ogol repete O'Higgins 0-2 Naval (com a mesma data, 28/08/1988, e a rodada 8); o jogo que falta é Naval 1-1 O'Higgins, de data desconhecida (CH-014)
+- **1970 · chile70:463:** [gm = 2, gv = 3, obs = placar do solofutbol.cl (2-3), que fecha a tabela do Nacional da RSSSF e a da chilehist; a RSSSF dá 0-3 (RC5-622)] Deportes Temuco 2-3 Everton (18/10/1970): placar do solofutbol.cl, que fecha a tabela do Nacional da página e a da chilehist no Temuco (24:21); a RSSSF dá 0-3 (RC5-622)
+- **1969 · chile69:80:** [obs = sem data: o solofutbol.cl dá Universidad Católica 1-3 Magallanes em 04/06/1969 (Santa Laura), com outro placar e 6 semanas depois da 8ª rodada (26-27/04); pode ser outro jogo (RC5-622)] Magallanes 0-1 Universidad Católica (8ª rodada do Metropolitano): sem data; o solofutbol.cl dá Universidad Católica 1-3 Magallanes em 04/06/1969, com outro placar e 6 semanas depois da rodada: não é o mesmo jogo (RC5-622)
 - **2011 Apertura · chile2011:67:** [vale o placar de campo, gm = 2, gv = 0] Ñublense 2-0 Wanderers: a decisão do tribunal foi revogada ("award revoked") (CH-015)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 17)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 24)
 
 - **1998:** Artilheiro Pedro González 23 (RSSSF chiletops; o próprio jogador, em entrevista à Cooperativa de 2005, diz 23); a Wikipédia em espanhol e o national-football-teams dão 25 (CH-018, D-17 d).
 - **1968:** Artilheiro Eladio Zárate 32 (Wikipédia em espanhol, campeonatochileno.cl e national-football-teams); a RSSSF chiletops dá Carlos Reinoso 21 (CH-018, D-17 d).
@@ -549,8 +553,15 @@ Registradas em `coleta/chi-1/explicacoes.py`; cada uma também aparece no relat�
 - **1957:** CH-028 (23/12/2026 e 02/01/2027): os jogos ficam sem data, por falta de prova (D-266). O calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; baixada de novo em 23/12/2026 e em 02/01/2027, igual); a RSSSF não traz as datas; a Wikipédia em espanhol só dá a data da final ou do desempate; o solofutbol.cl (cópia do Wayback Machine) só tem a tabela cruzada dos resultados, sem data; o La Nación (arpa.udp.cl) e a revista Estadio são páginas escaneadas, dia a dia. A pendência reabre com fonte nova
 - **1959:** CH-028 (23/12/2026 e 02/01/2027): os jogos ficam sem data, por falta de prova (D-266). O calendário do ogol desta edição não tem os jogos da temporada (a página 1 vem certa, com o título da edição, e sem jogos ou só com o desempate do fim; baixada de novo em 23/12/2026 e em 02/01/2027, igual); a RSSSF não traz as datas; a Wikipédia em espanhol só dá a data da final ou do desempate; o solofutbol.cl (cópia do Wayback Machine) só tem a tabela cruzada dos resultados, sem data; o La Nación (arpa.udp.cl) e a revista Estadio são páginas escaneadas, dia a dia. A pendência reabre com fonte nova
 - **1967:** CH-028 (02/01/2027): o calendário do ogol desta edição não tem os jogos da temporada (baixado de novo em 02/01/2027, igual) e a RSSSF não traz as datas; as datas vêm do solofutbol.cl (cópia do Wayback Machine, solofutbol.py), rodada por rodada, só nos jogos sem data
+- **1967:** RC5-619 (02/01/2027): o mando é o do solofutbol.cl nos jogos ligados a ele. No site o 1º clube joga sempre no próprio estádio (1967: Everton 17 de 17 em Sausalito, O'Higgins 17 de 17 no Braden; 1969: Green Cross 9 de 9 em Temuco; 1970: Huachipato 10 de 10 em Las Higueras) e o ogol da liguilla de 1969 dá o mesmo mando em 6 dos 8 jogos em que o site e a RSSSF diferem; a RSSSF não põe o mandante primeiro. Nesses jogos mandante e visitante (e os gols) foram trocados, com o mesmo id e a nota; a classificação não muda
 - **1969:** CH-028 (02/01/2027): o calendário do ogol desta edição não tem os jogos da temporada (baixado de novo em 02/01/2027, igual) e a RSSSF não traz as datas; as datas vêm do solofutbol.cl (cópia do Wayback Machine, solofutbol.py), rodada por rodada, só nos jogos sem data. Ficam sem data, por falta de prova (D-266), os 162 jogos da 2ª fase (Nacional; a página do solofutbol dela não está no Wayback Machine), os 2 do desempate do rebaixamento (fora do solofutbol) e 2 da 10ª rodada do Metropolitano, que o solofutbol traz com outros pares de clubes (Universidad Católica 4-3 Magallanes e Unión Española 3-3 Santiago Morning; na RSSSF, Santiago Morning 3-4 Universidad Católica e Magallanes 3-3 Unión Española)
+- **1969:** RC5-619 (02/01/2027): o mando é o do solofutbol.cl nos jogos ligados a ele. No site o 1º clube joga sempre no próprio estádio (1967: Everton 17 de 17 em Sausalito, O'Higgins 17 de 17 no Braden; 1969: Green Cross 9 de 9 em Temuco; 1970: Huachipato 10 de 10 em Las Higueras) e o ogol da liguilla de 1969 dá o mesmo mando em 6 dos 8 jogos em que o site e a RSSSF diferem; a RSSSF não põe o mandante primeiro. Nesses jogos mandante e visitante (e os gols) foram trocados, com o mesmo id e a nota; a classificação não muda; nos 2 da liguilla em que o ogol dá o mando da RSSSF (Unión Española 0-2 Green Cross e Unión Española 2-2 Rangers), duas fontes contra uma, fica o da RSSSF
+- **1969:** RC5-622 (02/01/2027): Magallanes 0-1 Universidad Católica (8ª rodada do Metropolitano) fica sem data: a linha do solofutbol.cl que dava 04/06/1969 traz Universidad Católica 1-3 Magallanes, com outro placar, 6 semanas depois da rodada (26-27/04) e depois da última (31/05-01/06); o site traz o par 3 vezes (1ª, 8ª e 10ª rodadas) e o 0-1 da RSSSF fecha a tabela do Metropolitano: não é o mesmo jogo (talvez um jogo repetido)
 - **1970:** CH-028 (02/01/2027): o calendário do ogol desta edição não tem os jogos da temporada (baixado de novo em 02/01/2027, igual) e a RSSSF não traz as datas; as datas vêm do solofutbol.cl (cópia do Wayback Machine, solofutbol.py), rodada por rodada, só nos jogos sem data. Ficam sem data 4 jogos com a data errada no solofutbol ("1900-07-28" na 14ª rodada do Metropolitano e "1970-09-12" na 1ª da liguilla final, jogada de 9 a 16 de dezembro)
+- **1970:** RC5-619 (02/01/2027): o mando é o do solofutbol.cl nos jogos ligados a ele. No site o 1º clube joga sempre no próprio estádio (1967: Everton 17 de 17 em Sausalito, O'Higgins 17 de 17 no Braden; 1969: Green Cross 9 de 9 em Temuco; 1970: Huachipato 10 de 10 em Las Higueras) e o ogol da liguilla de 1969 dá o mesmo mando em 6 dos 8 jogos em que o site e a RSSSF diferem; a RSSSF não põe o mandante primeiro. Nesses jogos mandante e visitante (e os gols) foram trocados, com o mesmo id e a nota; a classificação não muda
+- **1970:** RC5-618 (02/01/2027): a final do título ("Final", chile70: Unión Española e Colo Colo empataram em 12 pontos na liguilla) entrou: Colo Colo 2-1 Unión Española, 27/01/1971, em Santiago (a RSSSF dá só "- 1-71"; o dia vem do ogol, jogo 7416012, e do solofutbol.cl, 1970_liguilla_final:84, iguais). Campeão e vice não mudam.
+- **1970:** RC5-622 (02/01/2027): Deportes Temuco 2-3 Everton (Nacional, 11ª rodada) pelo solofutbol.cl; a RSSSF dá 0-3, e só o 2-3 fecha a tabela do Temuco (24:21) na página e na chilehist. Santiago Wanderers 2-1 Temuco (16ª rodada) fica o da RSSSF (o 1-1 do solofutbol não fecha o 6-6-6 do Temuco).
+- **1970:** RC5-622 (02/01/2027): Nacional, Serie A: as duas tabelas da página (chile70:293 e :570) dão Audax Italiano 7-2-9 (18:21, 16 pontos) e a 1ª dá Universidad Católica 32 gols pró (a 2ª, 35); a chilehist (Sector A) dá Audax 6-4-8 e Universidad Católica 35-27, como os jogos da RSSSF e do solofutbol.cl (iguais em todos os 18 jogos do Audax): o erro é das tabelas da página, nenhum jogo muda. Serie B: Everton (33:21 nos jogos, 34:22 na página e na chilehist) e Magallanes (28:29 e 29:30) ainda não fecham; caberia um 2-2 no Magallanes 1-1 Everton de 26/08/1970 (4ª rodada), mas a RSSSF e o solofutbol dão 1-1: fica, sem prova.
 - **1999:** o octogonal final ("Championship Playoff") somou aos clubes um quarto dos pontos e todos os gols da 1ª fase: a tabela publicada mostra esses gols acumulados. Vitórias, empates e derrotas fecham com os jogos
 
 ### Identidade dos clubes
@@ -594,7 +605,9 @@ regra. REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, �
 
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/chi-1.md`):
 
-- CH-028 (baixa) C datas e jogos do ogol incompletos — 1951-1957, 1959, 1964, 1967, 1969-1971, 1977, 1982: data/cache/ogol-chi-1/calendario_1977_37074_p1..p3.html: 50 jogos por página, sem p4 (o baixador para quando o ogol não devolve a página) | SUGESTÃO: baixar de novo as páginas que faltam (devagar) e casar as datas; fonte
+- RC5-618 (media) C jogo que falta (final do título) — 1970: RSSSF chile70 l.598-601 (Final Table: 1. Unión Española 12, 2. Colo Colo 12, 'Championship Playoff') e l.662-666 'Final / - 1-71 Colo Colo 2-1 Unión Española (in Santiago de Chile) / Colo Colo were the champions' (a linh
+- RC5-619 (media) C mando de campo invertido — 1967; 1969; 1970: No solofutbol o 1º clube joga sempre no próprio estádio: 1967 Everton 17 de 17 em Sausalito, O'Higgins 17/17 Braden, Rangers 17/17 Talca, La Serena 17/17 La Portada, Colo Colo 17/17 Nacional; 1969 Provincial Antofagasta 
+- RC5-622 (baixa) C placares e datas (RSSSF x solofutbol) e tabela que não fecha — 1969; 1970: Nacional 1970 (tabelas_publicadas da chile70): Temuco 18 J 6-6-6 24:21, pelos jogos 22:21: o 2-3 do solofutbol (1970_2a_fase:324) fecha o Temuco, o 0-3 não; o Wanderers 2-1 Temuco da RSSSF fecha o 6-6-6 (o 1-1 do solofut
 
 ## 10. Arquivos e comandos
 

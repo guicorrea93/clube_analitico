@@ -10,12 +10,15 @@ Campeonatos%20nacionales%20WEB/Temporada%20<ano>/<arquivo> (ARQUIVOS: o nome no 
 data/coleta/chi-1/solofutbol/<ano>_<parte>.htm. Dos anos 1951-1957 e 1959 o site só tem a tabela cruzada dos resultados
 ("Resultados <ano>.htm"), sem data: esses anos ficam sem data (D-266).
 
-Só a data vem daqui, e só no jogo da RSSSF sem data (jogo com data de outra fonte não muda; a diferença vai para o
+A data vem daqui só no jogo da RSSSF sem data (jogo com data de outra fonte não muda; a diferença vai para o
 relatório). A ligação é pelo par de clubes, nas fases da RSSSF que correspondem à parte do site (ARQUIVOS), com um
 candidato só dos dois lados, em três passos: 1) o par e a mesma rodada (placar diferente: aviso, fica o da RSSSF);
 2) sem a rodada (a liguilla final e os interzonais não têm "Fecha" no site; a RSSSF numera as rodadas da liguilla de 1969
-de outro jeito), o par com o mesmo mandante e o mesmo placar; 3) o par com o mando trocado e o placar espelhado. O mando
-e o placar ficam os da RSSSF (em 1967, 52 jogos vêm com o mando trocado no site, que dá o estádio do outro clube).
+de outro jeito), o par com o mesmo mandante e o mesmo placar; 3) o par com o mando trocado e o placar espelhado. O placar
+fica o da RSSSF. RC5-619 (02/01/2027): o mando é o do solofutbol (o 1º clube joga sempre no próprio estádio: 1967,
+Everton 17 de 17 em Sausalito; 1969, Green Cross 9 de 9 em Temuco; a RSSSF chile69 não põe o mandante primeiro); o
+importar.py troca mandante e visitante no jogo em que o site dá o mando contrário, salvo quando o ogol dá o da RSSSF
+(duas fontes contra uma). NAO_E_O_MESMO: linha do site ligada pelo par e pela rodada que não é o mesmo jogo (fica fora).
 A data fora da temporada (1970, Metropolitano, 14ª rodada: "1900-07-28"), mais de 14 dias antes da mediana (a de baixo)
 das datas da rodada ou mais de 28 dias antes da mediana da rodada seguinte, na mesma parte e seção, é erro de digitação do
 site e não entra (1970, liguilla final, 1ª rodada: "1970-09-12" em dois jogos, entre 9 e 16 de dezembro); o jogo fica
@@ -45,7 +48,16 @@ ARQUIVOS: dict[int, list[tuple[str, str, set[str]]]] = {
     1970: [("metropolitano", "Partidos%201970%20-%20Metropolitano.htm", {"Metropolitano"}),
            ("provincial", "Partidos%201970%20-%20Provincial.htm", {"Provincial"}),
            ("2a_fase", "Partidos%201970%20-%202%C2%BA%20Fase.htm", {"Nacional", "Desempate do rebaixamento"}),
-           ("liguilla_final", "Partidos%201970%20-%20Liguilla%20Final.htm", {"Fase final"})],
+           # RC5-618: a final de 27/01/1971 ("Definición Campeonato Nacional 1970") está na página da liguilla
+           ("liguilla_final", "Partidos%201970%20-%20Liguilla%20Final.htm", {"Fase final", "Final"})],
+}
+# RC5-622 (02/01/2027): 1969, Metropolitano, 8ª rodada: o site dá Universidad Católica 1-3 Magallanes em 04/06/1969 (Santa
+# Laura), 6 semanas depois da rodada (26-27/04) e 3 dias depois da última (31/05-01/06); a RSSSF dá Magallanes 0-1
+# Universidad Católica, que fecha a tabela do Metropolitano (chile69), e o site traz o par 3 vezes no turno e returno (1ª,
+# 8ª e 10ª rodadas): não é o mesmo jogo (talvez um jogo repetido ou amistoso); o jogo da RSSSF fica sem data
+NAO_E_O_MESMO: dict[str, str] = {
+    "solofutbol:1969_metropolitano:92": "outro placar (1-3 com o mando trocado; a RSSSF dá 0-1, que fecha a tabela) e data "
+                                        "6 semanas depois da 8ª rodada e depois da última: não é o mesmo jogo",
 }
 MESES = {"ene": 1, "feb": 2, "mar": 3, "abr": 4, "may": 5, "jun": 6, "jul": 7, "ago": 8, "sep": 9, "set": 9, "oct": 10,
          "nov": 11, "dic": 12}
@@ -113,7 +125,7 @@ GRAFIAS = {"Antofagsta": "Antofagasta", "Audax Italaiano": "Audax Italiano", "Co
 
 def ligar(e, jogos_rsssf: list[dict]) -> tuple[dict[int, dict], list[str]]:
     """Liga jogos do solofutbol a jogos da RSSSF (índice em jogos_rsssf), nos três passos do cabeçalho. Devolve
-    (ligações, avisos)."""
+    (ligações, avisos); a ligação com "data_errada" não dá a data (RC5-619: dá o mando)."""
     from clubes_chi import clube
     fonte = jogos(e.ano_inicio)
     if not fonte:
@@ -126,6 +138,10 @@ def ligar(e, jogos_rsssf: list[dict]) -> tuple[dict[int, dict], list[str]]:
     if nao:
         avisos.append(f"solofutbol: clubes não reconhecidos {nao}; esses jogos ficam de fora")
     fonte = [g for g in fonte if g["m"] and g["v"]]
+    for g in [g for g in fonte if g["ref"] in NAO_E_O_MESMO]:   # RC5-622: linha que não é o mesmo jogo da RSSSF
+        avisos.append(f"solofutbol fora da ligação — {g['mandante']} {g['gm']}-{g['gv']} {g['visitante']} ({g['data']}, rodada "
+                      f"{g['rodada']}, {g['ref']}): {NAO_E_O_MESMO[g['ref']]}")
+        fonte.remove(g)
     por_rodada: dict[tuple, list[int]] = {}
     for g in fonte:
         if g["rodada"] is not None:
@@ -170,21 +186,19 @@ def ligar(e, jogos_rsssf: list[dict]) -> tuple[dict[int, dict], list[str]]:
             if len(cands) != 1 or sum(1 for n2, g2 in enumerate(fonte) if n2 not in usado and bate(g2, rs[cands[0]])) != 1:
                 continue
             k = cands[0]
-            if not g.get("data_errada"):
-                ligado[k] = g
-            else:
-                ligado[k] = None   # ligado, mas sem data
+            ligado[k] = g   # (com "data_errada": ligado, mas sem data; o mando vale, RC5-619)
             usado.add(n)
             x = rs[k]["j"]
-            if x.gm is not None and placar(g, rs[k]) != (x.gm, x.gv):
+            gm, gv = rs[k].get("gm", x.gm), rs[k].get("gv", x.gv)   # (o placar depois do CORRIGE, RC5-622)
+            if gm is not None and placar(g, rs[k]) != (gm, gv):
                 avisos.append(f"placar diferente no solofutbol — {rs[k]['m']} x {rs[k]['v']} (rodada {x.rodada}): RSSSF "
-                              f"{x.gm}-{x.gv}, solofutbol {g['mandante']} {g['gm']}-{g['gv']} {g['visitante']} "
+                              f"{gm}-{gv}, solofutbol {g['mandante']} {g['gm']}-{g['gv']} {g['visitante']} "
                               f"({g['ref']}); fica o da RSSSF")
     for n, g in enumerate(fonte):
         if n not in usado and any(j["fase"] in g["fases"] for j in rs.values()):
             avisos.append(f"solofutbol sem jogo da RSSSF — {g['mandante']} {g['gm']}-{g['gv']} {g['visitante']} "
                           f"({g['data']}, rodada {g['rodada']}, {g['ref']}); fica de fora")
-    return {k: g for k, g in ligado.items() if g}, avisos
+    return ligado, avisos
 
 
 if __name__ == "__main__":

@@ -3568,3 +3568,47 @@ recomendação):
    ARG2-012, ECU2-006, PAR2-020, VEN2-012, VEN2-018, VEN2-020, BOL2-010, BOL2-021, PAR3-006, CHI2-013, CHI2-022, PER3-011,
    BOL3-006. CH-028 fecha: feito em 1967, 1969 e 1970 e "sem-prova" em 1951-1957 e 1959.
 8. **Próximo:** esperar a reconferência. Campeonato novo só com a ordem do Guilherme.
+
+## Recado — recado da revisão de 02/01/2027 (2º): RC5-498 (arg-2 1965), 618 a 622 — 02/01/2027
+
+1. **O que foi feito:**
+   - **RC5-498 (arg-2 1965), opção A:** a ordem da página só nos blocos empatados que batem (`EMPATES_DA_PAGINA`, igual ao
+     da chi-2): Defensores de Belgrano 14º, Sarmiento 15º (43 pts, arg2-65:28-29); El Porvenir 18º, Sportivo Dock Sud 19º
+     (33 pts, arg2-65:33-34). Deportivo Italiano e Central Córdoba ficam como estavam.
+   - **RC5-621 (arg-1 1930-0257):** Argentino del Sud x Sportivo Buenos Aires vira W.O. do Sportivo BA (CORRIGE arg30:622,
+     placar de campo 0-0 na observação; Table arg30:33 e 59). A tabela de 1930 fecha com os jogos e passa a ser a
+     classificação (as 36 linhas batem com arg30:22-59): Defensores de Belgrano 25º, El Porvenir 26º; Sportivo BA 18-5-12
+     41 (segue 11º); Argentino del Sud 1-2-32 4 (segue 36º). **Efeito nos rebaixados:** Honor y Patria (35º) e Argentino
+     del Sud (36º) passam a "rebaixado", pelo "[Relegated]" da própria Table (arg30:58-59), a mesma regra de 1916 a 1918.
+   - **RC5-618 (chi-1 1970):** entra a final de 27/01/1971, Colo Colo 2-1 Unión Española, como **1970-0340** (o último id
+     da edição; nenhum outro renumerado), pela troca do `"  - 1-71 Colo Colo"` no CONSERTA_TEXTO (chile70:667); a data
+     confere com o ogol (jogo 7416012) e o solofutbol (1970_liguilla_final:84). O Colo Colo segue campeão, a Unión
+     Española vice.
+   - **RC5-619 (chi-1 1967, 1969 e 1970):** **244 jogos** com o mando e os gols trocados, pelo solofutbol, mesmo id e a
+     nota "mando pelo solofutbol.cl; a RSSSF dá ao contrário": 52 em 1967, 108 em 1969, 84 em 1970 (o 84º é o 1970-0053,
+     ligado ao solofutbol mas sem data). A classificação não muda. **Leitura para confirmar:** 2 jogos da liguilla de 1969
+     ficam com o mando da RSSSF, porque o ogol concorda com ela (1969-0316 Unión Española 2-2 Rangers e 1969-0317 Unión
+     Española 0-2 Temuco); nos outros 6 da liguilla em que o mando difere, o ogol confirma o solofutbol.
+   - **RC5-620 (chi-2 1967):** o 1967-0173 passa a Colchagua 1-1 Deportes Concepción (chile67:676). A Final Table fecha e
+     vira a classificação (Concepción 26 J 42; Antofagasta 26 J 28); nenhuma posição muda. O `empates_da_pagina` de 1967
+     deixou de ser preciso.
+   - **RC5-622 (chi-1):** (a) 1970-0246 Temuco 2-3 Everton, com nota (fecha a tabela da página e a chilehist 24:21); (b)
+     1970 Wanderers 2-1 Temuco fica a RSSSF; (c) 1969-0029 Magallanes x U. Católica fica sem data, com nota: a linha 92 do
+     solofutbol (U. Católica 1-3 Magallanes, 04/06) não é o mesmo jogo (outro placar, 6 semanas depois da rodada, o par
+     aparece 3 vezes no site; lista `NAO_E_O_MESMO`); (d) 1970 Nacional A: nenhum jogo errado; a chilehist (Sector A) dá
+     Audax 6-4-8 e U. Católica 35:27, como os jogos, e a RSSSF e o solofutbol dão os mesmos placares nos 18 jogos do
+     Audax: o erro é das duas tabelas da página (chile70:293 e 570). Sobra na Serie B de 1970 (fora do pedido): Everton
+     33:21 nos jogos e 34:22 na tabela, Magallanes 28:29 e 29:30; caberia um 2-2 no Magallanes 1-1 Everton de 26/08, mas
+     as duas fontes dão 1-1: sem prova, anotado.
+2. **Títulos e terceiros:** nenhum campeão, vice ou terceiro mudou (contra o bcba5894e). **Rebaixados:** arg-1 1930 Honor y
+   Patria e Argentino del Sud passam a "rebaixado" (RC5-621, acima). **Posições que mudaram:** arg-2 1965 (4) e arg-1 1930
+   (2).
+3. **partida_id:** nenhum trocou de jogo nem sumiu. Novo: chi-1 1970-0340. Mesmo jogo com o mando invertido: 244 na chi-1
+   (RC5-619). Outras mudanças no mesmo jogo: chi-2 1967-0173 (o visitante, RC5-620), chi-1 1970-0246 (placar) e 1969-0029
+   (sem data).
+4. **Commit:** o deste recado (`Recado de 02/01 (2º), América do Sul: RC5-498, 618 a 622`).
+   **Teste de carga:** arg-1, arg-2, chi-1 e chi-2 passam nos dois testes; a arg-1 segue com as 2 travas aceitas.
+5. **Competições que mudaram (4):** arg-1, arg-2, chi-1, chi-2.
+6. **Abertos:** BOL2-003 (só a 2024 grupo 9A, sem 3ª fonte), CO-016 (agente 1), CO-020, CO-022, EC-017, ARG2-012, ECU2-006,
+   PAR2-020, VEN2-012, VEN2-018, VEN2-020, BOL2-010, BOL2-021, PAR3-006, CHI2-013, CHI2-022, PER3-011, BOL3-006.
+7. **Próximo:** esperar a reconferência. Campeonato novo só com a ordem do Guilherme.

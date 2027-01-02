@@ -5,7 +5,7 @@ Gerado por `python coleta/comum-sulamerica/documentar.py` a partir do pacote `da
 ## 1. O que temos
 
 - **Edições:** 197, de 1891 a 2026 Apertura; 1 sem jogos.
-- **Jogos:** 43695 (43004 com placar); **gols:** 121807; **gols com autor:** 37013 (30%); **cartões:** 41343.
+- **Jogos:** 43695 (43003 com placar); **gols:** 121807; **gols com autor:** 37013 (30%); **cartões:** 41343.
 - **Clubes:** 173; **artilheiros:** 191 edições com artilheiro (230 linhas, com empates).
 - **Classificação final:** 197 edições; **tabelas publicadas guardadas para conferência:** 4437 linhas.
 - **No banco:** sim; **último commit do pacote:** d7c683376.
@@ -482,8 +482,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- RSSSF: 134 edições
-- calculada: 62 edições
+- RSSSF: 135 edições
+- calculada: 61 edições
 - calculada: tabelas publicadas da 1ª fase: 1 edições
 
 **Observações das edições:**
@@ -735,7 +735,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 | 2025 Liga | Rosario Central | Boca Juniors |
 | 2026 Apertura | Belgrano | River Plate |
 
-**Rebaixados marcados na classificação:** 168 em 82 edições (só onde a tabela publicada marca a queda); quem mais caiu: Quilmes (12), Banfield (8), Ferro Carril Oeste (7), Lanús (7), Tigre (7).
+**Rebaixados marcados na classificação:** 170 em 83 edições (só onde a tabela publicada marca a queda); quem mais caiu: Quilmes (12), Banfield (8), Ferro Carril Oeste (7), Lanús (7), Tigre (7).
 
 **Ajustes de pontos** (pontos publicados menos os da conta V/E/D: punições, bônus de fase anterior, pontos de pênaltis):
 
@@ -786,7 +786,7 @@ Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relat�
 - **arg91 · 32:** «19   7   4   9    4  2  4   3  2  4» → «19   7   4   8    4  2  4   3  2  4»: Talleres com 7+4+9 = 20 jogos em 19; as colunas de casa (4-2-4) e fora (3-2-4) dão 8 derrotas
 - **arg91 · 511:** «19   7   4   9    4  2  4   3  2  4» → «19   7   4   8    4  2  4   3  2  4»: a mesma tabela repetida na página (Talleres: 8 derrotas)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 25)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 26)
 
 - **1923 Asociación · arg23:820:** [fase = Desempate do título] desempate Boca x Huracán de 1924, sem título na página (AR-025)
 - **1923 Asociación · arg23:824:** [fase = Desempate do título] desempate Boca x Huracán de 1924, sem título na página (AR-025)
@@ -807,6 +807,7 @@ Registradas em `coleta/arg-1/explicacoes.py`; cada uma também aparece no relat�
 - **1929 · arg29:156:** [wo_v, gm = 0, gv = 0] abandonado com 0-0 aos 75', o Estudiantes perdeu os pontos: a tabela da página dá a vitória ao El Porvenir (17 J, 7 V, 19-26; sem o jogo, 16 J, 6 V) (RC5-407)
 - **1929 · arg29:265:** [wo_v, gm = 1, gv = 0] abandonado com 1-0 aos 54', o Tigre perdeu os pontos: a tabela da página dá a vitória ao Lanús (17 J, 8 V, 31-17) e a derrota ao Tigre (5-5-7, 28-23), com os gols do campo (RC5-407)
 - **1929 · arg29:360:** [wo_v, gm = 1, gv = 1] abandonado com 1-1 aos 70', o Defensores de Belgrano perdeu os pontos: a tabela da página dá a vitória ao Barracas Central (16 J, 7 V, 16-30) e a derrota ao Defensores (4-4-8, 12-18), com os gols do campo (RC5-407)
+- **1930 · arg30:622:** [wo_v, gm = 0, gv = 0] suspenso aos 10' com 0-0 e não continuado, o Argentino del Sud perdeu os pontos: a tabela da página dá a vitória ao Sportivo Buenos Aires (35 J, 18-5-12, 58-44, 41 pts) e a derrota ao Argentino del Sud (1-2-32, 14-100, 4 pts) (RC5-621)
 - **1968 Metropolitano · arg68:204:** [wo_v, gm = 2, gv = 0, obs = o Newell's escalou um jogador irregular; os pontos foram dados ao Lanús em 19/07/1968 (a página repete o jogo nessa data, "lp-wp [awarded]")] Newell's 2-0 Lanús em campo, jogador irregular: pontos para o Lanús; a tabela conta a vitória do Lanús com os gols do campo (Newell's 26-22, Lanús 20-23) (RC5-407)
 - **1968 Metropolitano · arg68:208:** [descartado] a decisão ("lp-wp [awarded]", 19/07) do Newell's x Lanús de 16/06, que fica na linha do jogo (RC5-407)
 - **1976 Metropolitano · arg76:55:** [decidido fora de campo, gm = 1, gv = 0, gols_texto = , obs = resultado dado em 26/02/1976 (a página repete o jogo nessa data, "1-0 [awarded]"); em campo, 0-1, gol de Galletti] Atlanta 0-1 Estudiantes em campo; o resultado que valeu é 1-0 para o Atlanta (a linha "[awarded]" de 26/02, que a tabela conta) (RC5-407)
@@ -875,6 +876,10 @@ coluna, como "Estudiantes de La Plata Atlanta, Buenos Aires") não atrapalha: a 
 - Abertos fechados em 24/11: AR-020 (1929 pelas tabelas dos grupos, com os W.O.; Nacional de 1908 no fim; 1965 explicado), AR-021 (rebaixados pela Wikipédia em espanhol, rebaixados_es.py: 128 marcas novas) e QU-003 (25 jogos adiados casados com a ESPN pela data dela).
 - QU-005 (23/12/2026, 3ª fonte): 1977 (Boca x Vélez, 19/08) e 1989/90 (Mandiyú x Boca, 25/03) trocadas pela lista de jogos do Boca da RSSSF (Walter Duer); 1945 e 1954 ficam com a data da RSSSF (jogos suspensos e completados depois, pelo Crónicas y Estadísticas; o historiadeboca dá a data em que terminaram). Travas do teste comum, de antes: 1937 River x Boca em 11/02/1939 e 1939 River x Huracán em 09/11/1941 (desempates; ano a conferir). Para a revisão: em 1912 Asociación os jogos de Alumni, Estudiantes, Gimnasia de Buenos Aires e Porteño (que saíram da liga) contam no pacote, mas não na tabela.
 - Decisão do Guilherme pedida pela revisão e já respondida: 1891 só Saint Andrew's (D-07 b; o pacote já era assim).
+
+**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-1.md`):
+
+- RC5-621 (baixa) C jogo suspenso com perda de pontos contado como empate — 1930: RSSSF arg30 (Table, l.33 e l.59): Sportivo Buenos Aires 35 18-5-12 58-44 41; Argentino del Sud 35 1-2-32 14-100 4: a página dá a vitória ao Sportivo BA | SUGESTÃO: 1930-0257 como jogo decidido fora de campo (pontos ao Sp
 
 ## 10. Arquivos e comandos
 

@@ -52,8 +52,8 @@ Fontes dos jogos por edição:
 
 Cada edição é comparada com as tabelas publicadas da RSSSF (e da Wikipédia, quando há); campeão e vice, com a lista de campeões da Wikipédia.
 
-- **Edições em que todas as tabelas fecham com os jogos:** 41.
-- **Edições com alguma tabela divergente** (32; motivo no relatório, na edição): 1952, 1957, 1958, 1960, 1961, 1967, 1968, 1970, 1973, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1989, 1996, 1997 Apertura, 1997 Clausura, 2003, 2004, 2005, 2008, 2009, 2010, 2016/17, 2021, 2023, 2024.
+- **Edições em que todas as tabelas fecham com os jogos:** 42.
+- **Edições com alguma tabela divergente** (31; motivo no relatório, na edição): 1952, 1957, 1958, 1960, 1961, 1968, 1970, 1973, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1989, 1996, 1997 Apertura, 1997 Clausura, 2003, 2004, 2005, 2008, 2009, 2010, 2016/17, 2021, 2023, 2024.
 - **Edições sem tabela para conferir** (19): 1935, 1936, 1937, 1938, 1940, 1941, 1943, 1944, 1945, 1946, 1947, 1948, 1949, 1950, 1951, 1992, 1993, 1994, 1995.
 - **Edições com menos jogos que o esperado:** nenhuma.
 - **Edições com mais jogos que o esperado** (desempates e jogos fora da tabela publicada): nenhuma.
@@ -244,8 +244,8 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 **Critério de desempate:** a classificação final é a tabela publicada (ordem oficial) quando ela traz todos os clubes e fecha com os jogos; senão é calculada por fase alcançada, pontos, saldo e gols pró (coluna `fonte` do classificacao_final.csv). O campeão e o vice da lista oficial ficam em 1º e 2º.
 
-- calculada: 58 edições
-- RSSSF: 18 edições
+- calculada: 57 edições
+- RSSSF: 19 edições
 
 **Observações das edições:**
 
@@ -506,7 +506,7 @@ Porcentagem dos jogos com o campo preenchido (gols com autor: porcentagem dos go
 
 Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relatório, na edição.
 
-### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 16)
+### Erros de digitação da página da RSSSF corrigidos antes da leitura (`CONSERTA_TEXTO`, 17)
 
 - **chile09 · 2170:** «Dep.  Concepción» → «Dep. Concepción»: espaço duplo no nome partia o visitante em "Dep"
 - **chile72 · 673:** «Bádminton» → «San Luis»: o Bádminton caiu em 1971 e não joga 1972; o San Luis é o clube que falta na rodada 25 e a linha dele na tabela fecha com o jogo
@@ -524,9 +524,11 @@ Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relat�
 - **chile09 · 1743:** «Carlos Escudero 34] ´» → «Carlos Escudero 34]»: acento solto depois do colchete
 - **chile09 · 2192:** «Pablo López   [38]» → «Pablo López 38]»: colchete a mais antes do minuto
 - **chile2010 · 1658:** «Marcelo Corrales 1 (40")]» → «Marcelo Corrales]»: "1 (40\")": minuto ilegível (1 ou 40), fica sem minuto
+- **chile67 · 676:** «Colchagua               1-1 Antofagasta» → «Colchagua               1-1 Concepción»: clube trocado na rodada 25 (o Antofagasta aparece duas vezes, o Concepción nenhuma); com a troca a Final Table da página fecha (RC5-620)
 
-### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 9)
+### Jogos lidos e corrigidos (placar dado, descartados, anulados, não jogados) (`CORRIGE`, 10)
 
+- **1967 · chile67:676:** [obs = a RSSSF escreve Colchagua 1-1 Antofagasta; a tabela da página fecha com o Deportes Concepción, que não joga na rodada 25 (o Antofagasta jogaria duas vezes) (RC5-620)] Colchagua 1-1 Deportes Concepción (rodada 25): a RSSSF escreve Antofagasta; com o Concepción a Final Table fecha (RC5-620)
 - **2021 · wiki-es_2021:1769:** [wo_v, gm = 2, gv = 1] 0-3 do Tribunal de Disciplina da ANFP ("San Marcos de Arica fue sancionado con un marcador de 0-3 frente a Barnechea", Wikipédia em espanhol (Primera B de Chile 2021, seção "Sanciones")); em campo 2-1 (transfermarkt)
 - **2023 · wiki-es_2023:2678:** [wo_v, gm = 0, gv = 0] 0-3 do Tribunal de Disciplina da ANFP (05/10/2023: o La Serena escalou Henry Sanhueza, suspenso); em campo 0-0 (nota da Wikipédia em espanhol, Primera B de Chile 2023)
 - **2024 · wiki-es_2024:2170:** [wo_v, gm = None, gv = None, obs = não disputado (cancelado): o Tribunal Autónomo de Disciplina deu a vitória ao Deportes Recoleta ("Barnechea es perdedor de este partido por el marcador de 3 - 0")] cancelado; 0-3 do Tribunal Autónomo de Disciplina contra o Barnechea (nota da Wikipédia em espanhol, Primera B de Chile 2024): W.O. sem gols (D-59)
@@ -545,7 +547,7 @@ Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relat�
 
 - **2020 · wiki-es_2020:2798:** tabela da Wikipédia com vitórias, empates e derrotas zerados (a da RSSSF, chile2020, fecha com os jogos)
 
-### Divergências entre fontes já explicadas (`EXPLICACOES`, 93)
+### Divergências entre fontes já explicadas (`EXPLICACOES`, 92)
 
 - **1935:** Serie B: Campeão pela lista da RSSSF (chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final. Vice pelos historiais das Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020).
 - **1936:** Serie B: Campeão pela lista da RSSSF (chile2champ.html); sem jogos nem tabela completa nas fontes. A página da temporada da RSSSF traz só uma tabela incompleta ou a ordem final. Vice pelos historiais das Wikipédias em espanhol e em inglês (a RSSSF só dá o campeão; CHI2-020).
@@ -611,7 +613,6 @@ Registradas em `coleta/chi-2/explicacoes.py`; cada uma também aparece no relat�
 - **1958:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1960:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1961:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
-- **1967:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1968:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1973:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
 - **1975:** As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
@@ -673,6 +674,7 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Chile)"; con
 
 - CHI2-013 (media) B classificação (D-02) — 1989; 1990; 1991: RSSSF chile89-91: tabelas da fase regular (2 zonas de 12) e das liguillas, com os pontos da 1ª fase levados ('points regular phase carried over') | SUGESTÃO: números = tabela da fase regular + liguilla (D-02: a campanha 
 - CHI2-022 (baixa) E clubes (cadastro) — -: RSSSF chile83 (Tercera): 'Iván Mayo (Villa Alemana) - Promoted'; PN4-016 ('Metropolitana de Santiago' em todos); es 1970-1972: 'Bádminton de Curicó' (mesmo artigo do Badminton), RSSSF chile68 'Iberia-Puente Alto (Puente 
+- RC5-620 (media) C jogo com o clube errado (RSSSF repete o par) — 1967: RSSSF chile67 l.669-676: na rodada 25 o Antofagasta joga duas vezes ('Iberia 1-0 Antofagasta' e 'Colchagua 1-1 Antofagasta') e o Concepción não joga; a Final Table (tabelas_publicadas) dá Concepción 26 J 18-6-2 50:21 42 
 
 ## 10. Arquivos e comandos
 

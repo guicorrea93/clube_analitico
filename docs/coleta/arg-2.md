@@ -1067,6 +1067,7 @@ Gerado por `python coleta/arg-2/importar.py`. Pacote em `data/coleta/arg-2/pacot
 - corrigido — Almagro x Los Andes (1965-04-24): data 24/04/1965 pela Wikipédia em espanhol e pelo sitio do Almagro (https://www.elsitiodealmagro.com.ar/torneo/23341/: rodada 5 em 03/04/1965, 7 em 17/04, 8 em 24/04, 39 em 09/11 e 45 em 15/12; na 6 o Almagro folgou); a RSSSF dá 28/04/1965 (ARG2-012)
 - corrigido — Deportivo Español x Almagro (1965-11-09): data 09/11/1965 pela Wikipédia em espanhol e pelo sitio do Almagro (https://www.elsitiodealmagro.com.ar/torneo/23341/: rodada 5 em 03/04/1965, 7 em 17/04, 8 em 24/04, 39 em 09/11 e 45 em 15/12; na 6 o Almagro folgou); a RSSSF dá 10/11/1965 (ARG2-012)
 - corrigido — Villa Dálmine x Almagro (1965-12-15): data 15/12/1965 pela Wikipédia em espanhol e pelo sitio do Almagro (https://www.elsitiodealmagro.com.ar/torneo/23341/: rodada 5 em 03/04/1965, 7 em 17/04, 8 em 24/04, 39 em 09/11 e 45 em 15/12; na 6 o Almagro folgou); a RSSSF dá 14/12/1965 (ARG2-012)
+- RC5-498/D-74: empatados nos jogos e pontos na ordem da tabela da página (arg2-65:871): 14º-15º: Defensores de Belgrano, Sarmiento; 18º-19º: El Porvenir, Sportivo Dock Sud
 
 ### 1966
 

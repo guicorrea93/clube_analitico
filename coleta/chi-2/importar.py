@@ -420,10 +420,11 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
 # os mesmos jogos e pontos. 1960: 5º Trasandino, 6º Unión La Calera (22 J e 23 pontos; a tabela não fecha com os jogos em
 # Ñublense e na UTE, nos gols, e a classificação é calculada); 1967: 13º Iberia, 14º Deportes Ovalle (26 J e 20 pontos; a
 # página os separa pela média de gols, 30:52 e 24:42, não pelo saldo). Pelo ordem_final.ordem_publicada (todos os clubes,
-# os mesmos jogos; a ordem da página vale dentro da fase alcançada, fases.ordem_pagina); quando ela não serve (1967: a
-# página dá 26 J ao Deportes Concepción e ao Deportes Antofagasta, 25 e 27 nos jogos, porque a RSSSF põe o Colchagua x
-# Deportes Antofagasta duas vezes, nas rodadas 23 e 25), só entre os empatados: empates_da_pagina
-ORDEM_DA_PAGINA: dict[str, str] = {"1960": "chile60", "1967": "chile67"}
+# os mesmos jogos; a ordem da página vale dentro da fase alcançada, fases.ordem_pagina); quando ela não serve, só entre os
+# empatados: empates_da_pagina. (RC5-620, 02/01/2027: 1967 saiu daqui: com o Colchagua 1-1 Deportes Concepción da rodada
+# 25, explicacoes.CONSERTA_TEXTO, a Final Table da página fecha com os jogos e é a classificação, na ordem dela; antes a
+# página dava 26 J ao Concepción e ao Antofagasta, 25 e 27 nos jogos, e valia o empates_da_pagina, hoje sem uso)
+ORDEM_DA_PAGINA: dict[str, str] = {"1960": "chile60"}
 
 
 def _tabela_da_pagina(e: Edicao, p: dict) -> list:

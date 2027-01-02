@@ -68,6 +68,7 @@ temporada,ordem,fase,tipo,num_grupos,formato_serie,criterio
 1970,3,Desempate do rebaixamento,mata_mata,,ida_volta,
 1970,4,Nacional,grupos,2,pontos_corridos,
 1970,5,Fase final,liga,,pontos_corridos,
+1970,6,Final,mata_mata,,jogo_unico,
 1971,1,Primeira fase,liga,,pontos_corridos,
 1971,2,Desempate do rebaixamento,mata_mata,,jogo_unico,
 1972,1,Fase única,liga,,pontos_corridos,

@@ -147,6 +147,13 @@ CORRIGE: dict[tuple[str, str], dict] = {
                             "motivo": "abandonado com 1-1 aos 70', o Defensores de Belgrano perdeu os pontos: a tabela da página "
                                       "dá a vitória ao Barracas Central (16 J, 7 V, 16-30) e a derrota ao Defensores (4-4-8, "
                                       "12-18), com os gols do campo (RC5-407)"},
+    # RC5-621 (02/01/2027; D-229, como os de 1929 acima): "Suspended at 10; not continued, Argentino del Sud lost points" era
+    # um empate comum no pacote (Sportivo BA 17-6-12 40, Argentino del Sud 1-3-31 5); a Table da página (arg30:33 e 59) dá a
+    # vitória ao Sportivo Buenos Aires
+    ("1930", "arg30:622"): {"esp": "wo_v", "gm": 0, "gv": 0,
+                            "motivo": "suspenso aos 10' com 0-0 e não continuado, o Argentino del Sud perdeu os pontos: a "
+                                      "tabela da página dá a vitória ao Sportivo Buenos Aires (35 J, 18-5-12, 58-44, 41 "
+                                      "pts) e a derrota ao Argentino del Sud (1-2-32, 14-100, 4 pts) (RC5-621)"},
     # RC5-407 (30/12/2026): a página escreve o jogo em duas linhas (o placar de campo com "awd" e, noutra data, a decisão
     # "[awarded]"); eram dois jogos no pacote. Fica um, na data em que foi jogado, com o resultado que valeu
     ("1968 Metropolitano", "arg68:204"): {

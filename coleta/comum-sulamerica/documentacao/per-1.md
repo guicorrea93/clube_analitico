@@ -748,10 +748,6 @@ REGRAS: (regex sobre a chave do nome, nome de exibição, primeiro ano, último 
 - Abertos fechados em 23/11: PE-010 (final nacional de 1990 como 'Final', em 3/2/1991; a do Regional II à parte), PE-012 (1988: liguilla final como 'Fase final' e o jogo do título como 'Final'), PE-014 (rebaixados pela Wikipédia em espanhol, rebaixados_es.py: 100 clubes em 48 edições), PE-015 (1996: Sáenz e Czornomaz com 20), PE-017 (placares: fica a RSSSF, explicado ano a ano; Cienciano 1-1 Universitario de 2004 contado; em 23/12/2026 entrou o Juan Aurich 2-0 Alianza Atlético do Apertura de 1999, que faltava), PE-022 (Deportivo Bancos em Pucallpa).
 - Rebaixados de 1984 a 1991 (Regionais): só os que estão na classificação e saem do campeonato; a maior parte dos clubes regionais desses anos não está na classificação (jogos incompletos).
 
-**Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/per-1.md`):
-
-- RC5-592 (baixa) C gols e jogos da classificação contra a Final Table — 1931; 1933; 1934: RSSSF peru31, peru33 e peru34, 'Final Table' (P, W, D, L, GF, GA) | SUGESTÃO: 1933 e 1934 são o caso da pergunta 2 da coleta (gols de campo que a página conta nos W.O.; decidir junto com o SA18, D-229); 1931: achar os jo
-
 ## 10. Arquivos e comandos
 
 Código em `coleta/per-1/`:

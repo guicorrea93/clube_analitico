@@ -46,7 +46,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 | 1964 | 13 | 234 (234) | 674 | 0 | 1 / 0 | O'Higgins | RSSSF (chile64) |
 | 1965 | 13 | 234 (234) | 648 | 0 | 1 / 0 | Ferrobádminton | RSSSF (chile65) |
 | 1966 | 16 | 240 (240) | 719 | 0 | 1 / 0 | Huachipato | RSSSF (chile66) |
-| 1967 | 14 | 182 (182) | 530 | 0 | 0 / 1 | Deportes Concepción | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
+| 1967 | 14 | 182 (182) | 530 | 0 | 1 / 0 | Deportes Concepción | RSSSF (chile67) |
 | 1968 | 14 | 268 (268) | 852 | 0 | 2 / 1 | Deportes Antofagasta | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
 | 1969 | 14 | 182 (182) | 525 | 0 | 1 / 0 | Lota Schwager | RSSSF (chile69) |
 | 1970 | 14 | 185 (185) | 568 | 0 | 1 / 1 | Unión San Felipe | calculada (todos os jogos; fase alcançada, ordem da fase final, pontos) |
@@ -264,11 +264,7 @@ Gerado por `python coleta/chi-2/importar.py`. Pacote em `data/coleta/chi-2/pacot
 
 ### 1967
 
-- As linhas que não fecham são de 1 gol ou de um resultado entre a tabela da RSSSF e os jogos da própria página (ou de um jogo que falta nela); sem outra fonte com os jogos.
-- tabela publicada x jogos — chile67:438: Deportes Concepción tabela [26, 18, 6, 2, 50, 21] jogos [25, 18, 5, 2, 49, 20] — faltam 1 jogo(s) do clube na página
-- tabela publicada x jogos — chile67:438: Deportes Antofagasta tabela [26, 8, 12, 6, 30, 30] jogos [27, 8, 13, 6, 31, 31] — sobram 1 jogo(s) do clube na página
-- RC5-590/D-74: tabela da página não usada inteira (chile67:438: jogos diferentes (Deportes Antofagasta 26 x 27; Deportes Concepción 26 x 25))
-- RC5-590/D-74: empatados nos jogos e pontos na ordem da tabela da página (chile67:691): 11º-14º: Trasandino, Ferrobádminton, Iberia, Deportes Ovalle
+- corrigido — Colchagua x Deportes Concepción (None): Colchagua 1-1 Deportes Concepción (rodada 25): a RSSSF escreve Antofagasta; com o Concepción a Final Table fecha (RC5-620)
 - rebaixados: Deportes Ovalle (fontes: Wikipédia e RSSSF)
 
 ### 1968

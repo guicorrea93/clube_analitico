@@ -5361,24 +5361,24 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1966-0304,1966,Fase única,,34,1967-01-11,,Everton de Viña del Mar,Deportes Temuco,0,2,,,,,,,RSSSF,rsssf:chile66:405 ogol:7793315,,
 1966-0305,1966,Fase única,,34,1967-01-11,,Magallanes,San Luis de Quillota,1,0,,,,,,,RSSSF,rsssf:chile66:406 ogol:7793316,,
 1966-0306,1966,Fase única,,34,1966-09-28,,Universidad Católica,Universidad de Chile,3,5,,,,,,,RSSSF,rsssf:chile66:407 ogol:7793158,,
-1967-0001,1967,Fase única,,1,1967-04-09,,Palestino,Everton de Viña del Mar,2,2,,,,,,,RSSSF,rsssf:chile67:36 solofutbol:1967_partidos:6,,
-1967-0002,1967,Fase única,,1,1967-04-09,,Santiago Morning,Deportes La Serena,1,4,,,,,,,RSSSF,rsssf:chile67:37 solofutbol:1967_partidos:8,,
-1967-0003,1967,Fase única,,1,1967-05-04,,Universidad de Chile,Magallanes,3,2,,,,,,,RSSSF,rsssf:chile67:38 solofutbol:1967_partidos:20,,
-1967-0004,1967,Fase única,,1,1967-05-04,,Colo Colo,Universidad Católica,5,2,,,,,,,RSSSF,rsssf:chile67:39 solofutbol:1967_partidos:22,,
-1967-0005,1967,Fase única,,1,1967-04-09,,Santiago Wanderers,Unión San Felipe,2,2,,,,,,,RSSSF,rsssf:chile67:40 solofutbol:1967_partidos:10,,
-1967-0006,1967,Fase única,,1,1967-04-09,,Unión La Calera,O'Higgins,2,5,,,,,,,RSSSF,rsssf:chile67:41 solofutbol:1967_partidos:12,,
-1967-0007,1967,Fase única,,1,1967-04-09,,Rangers de Talca,San Luis de Quillota,2,0,,,,,,,RSSSF,rsssf:chile67:42 solofutbol:1967_partidos:14,,
-1967-0008,1967,Fase única,,1,1967-04-09,,Huachipato,Audax Italiano,1,1,,,,,,,RSSSF,rsssf:chile67:43 solofutbol:1967_partidos:16,,
-1967-0009,1967,Fase única,,1,1967-04-09,,Deportes Temuco,Unión Española,2,1,,,,,,,RSSSF,rsssf:chile67:44 solofutbol:1967_partidos:18,,
-1967-0010,1967,Fase única,,2,1967-08-13,,Universidad Católica,Santiago Morning,1,1,,,,,,,RSSSF,rsssf:chile67:47 solofutbol:1967_partidos:41,,
+1967-0001,1967,Fase única,,1,1967-04-09,,Everton de Viña del Mar,Palestino,2,2,,,,,,,RSSSF,rsssf:chile67:36 solofutbol:1967_partidos:6,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 2-2 Everton de Viña del Mar)
+1967-0002,1967,Fase única,,1,1967-04-09,,Deportes La Serena,Santiago Morning,4,1,,,,,,,RSSSF,rsssf:chile67:37 solofutbol:1967_partidos:8,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Morning 1-4 Deportes La Serena)
+1967-0003,1967,Fase única,,1,1967-05-04,,Magallanes,Universidad de Chile,2,3,,,,,,,RSSSF,rsssf:chile67:38 solofutbol:1967_partidos:20,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad de Chile 3-2 Magallanes)
+1967-0004,1967,Fase única,,1,1967-05-04,,Universidad Católica,Colo Colo,2,5,,,,,,,RSSSF,rsssf:chile67:39 solofutbol:1967_partidos:22,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Colo Colo 5-2 Universidad Católica)
+1967-0005,1967,Fase única,,1,1967-04-09,,Unión San Felipe,Santiago Wanderers,2,2,,,,,,,RSSSF,rsssf:chile67:40 solofutbol:1967_partidos:10,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 2-2 Unión San Felipe)
+1967-0006,1967,Fase única,,1,1967-04-09,,O'Higgins,Unión La Calera,5,2,,,,,,,RSSSF,rsssf:chile67:41 solofutbol:1967_partidos:12,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 2-5 O'Higgins)
+1967-0007,1967,Fase única,,1,1967-04-09,,San Luis de Quillota,Rangers de Talca,0,2,,,,,,,RSSSF,rsssf:chile67:42 solofutbol:1967_partidos:14,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 2-0 San Luis de Quillota)
+1967-0008,1967,Fase única,,1,1967-04-09,,Audax Italiano,Huachipato,1,1,,,,,,,RSSSF,rsssf:chile67:43 solofutbol:1967_partidos:16,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Huachipato 1-1 Audax Italiano)
+1967-0009,1967,Fase única,,1,1967-04-09,,Unión Española,Deportes Temuco,1,2,,,,,,,RSSSF,rsssf:chile67:44 solofutbol:1967_partidos:18,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Temuco 2-1 Unión Española)
+1967-0010,1967,Fase única,,2,1967-08-13,,Santiago Morning,Universidad Católica,1,1,,,,,,,RSSSF,rsssf:chile67:47 solofutbol:1967_partidos:41,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad Católica 1-1 Santiago Morning)
 1967-0011,1967,Fase única,,2,1967-08-13,,Colo Colo,San Luis de Quillota,1,0,,,,,,,RSSSF,rsssf:chile67:48 solofutbol:1967_partidos:43,,
 1967-0012,1967,Fase única,,2,1967-04-14,,Huachipato,Unión San Felipe,5,0,,,,,,,RSSSF,rsssf:chile67:49 solofutbol:1967_partidos:27,,
-1967-0013,1967,Fase única,,2,1967-04-14,,Magallanes,Unión La Calera,1,1,,,,,,,RSSSF,rsssf:chile67:50 solofutbol:1967_partidos:29,,
-1967-0014,1967,Fase única,,2,1967-04-14,,Unión Española,Deportes La Serena,1,1,,,,,,,RSSSF,rsssf:chile67:51 solofutbol:1967_partidos:31,,
-1967-0015,1967,Fase única,,2,1967-04-14,,Audax Italiano,Palestino,3,2,,,,,,,RSSSF,rsssf:chile67:52 solofutbol:1967_partidos:33,,
-1967-0016,1967,Fase única,,2,1967-04-14,,Everton de Viña del Mar,Rangers de Talca,1,3,,,,,,,RSSSF,rsssf:chile67:53 solofutbol:1967_partidos:35,,
-1967-0017,1967,Fase única,,2,1967-04-14,,O'Higgins,Santiago Wanderers,1,2,,,,,,,RSSSF,rsssf:chile67:54 solofutbol:1967_partidos:37,,
-1967-0018,1967,Fase única,,2,1967-04-16,,Deportes Temuco,Universidad de Chile,1,4,,,,,,,RSSSF,rsssf:chile67:55 solofutbol:1967_partidos:39,,
+1967-0013,1967,Fase única,,2,1967-04-14,,Unión La Calera,Magallanes,1,1,,,,,,,RSSSF,rsssf:chile67:50 solofutbol:1967_partidos:29,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Magallanes 1-1 Unión La Calera)
+1967-0014,1967,Fase única,,2,1967-04-14,,Deportes La Serena,Unión Española,1,1,,,,,,,RSSSF,rsssf:chile67:51 solofutbol:1967_partidos:31,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión Española 1-1 Deportes La Serena)
+1967-0015,1967,Fase única,,2,1967-04-14,,Palestino,Audax Italiano,2,3,,,,,,,RSSSF,rsssf:chile67:52 solofutbol:1967_partidos:33,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Audax Italiano 3-2 Palestino)
+1967-0016,1967,Fase única,,2,1967-04-14,,Rangers de Talca,Everton de Viña del Mar,3,1,,,,,,,RSSSF,rsssf:chile67:53 solofutbol:1967_partidos:35,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Everton de Viña del Mar 1-3 Rangers de Talca)
+1967-0017,1967,Fase única,,2,1967-04-14,,Santiago Wanderers,O'Higgins,2,1,,,,,,,RSSSF,rsssf:chile67:54 solofutbol:1967_partidos:37,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (O'Higgins 1-2 Santiago Wanderers)
+1967-0018,1967,Fase única,,2,1967-04-16,,Universidad de Chile,Deportes Temuco,4,1,,,,,,,RSSSF,rsssf:chile67:55 solofutbol:1967_partidos:39,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Temuco 1-4 Universidad de Chile)
 1967-0019,1967,Fase única,,3,1967-04-30,,Unión San Felipe,Palestino,0,0,,,,,,,RSSSF,rsssf:chile67:58 solofutbol:1967_partidos:52,,
 1967-0020,1967,Fase única,,3,1967-04-30,,Everton de Viña del Mar,Colo Colo,1,4,,,,,,,RSSSF,rsssf:chile67:59 solofutbol:1967_partidos:54,,
 1967-0021,1967,Fase única,,3,1967-04-30,,Universidad Católica,Deportes La Serena,1,0,,,,,,,RSSSF,rsssf:chile67:60 solofutbol:1967_partidos:56,,
@@ -5397,7 +5397,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0034,1967,Fase única,,4,1967-05-07,,Santiago Wanderers,Deportes Temuco,1,1,,,,,,,RSSSF,rsssf:chile67:75 solofutbol:1967_partidos:81,,
 1967-0035,1967,Fase única,,4,1967-05-07,,Rangers de Talca,Unión San Felipe,1,1,,,,,,,RSSSF,rsssf:chile67:76 solofutbol:1967_partidos:83,,
 1967-0036,1967,Fase única,,4,1967-05-07,,Huachipato,Magallanes,2,0,,,,,,,RSSSF,rsssf:chile67:77 solofutbol:1967_partidos:85,,
-1967-0037,1967,Fase única,,5,1967-05-13,,Palestino,Magallanes,2,2,,,,,,,RSSSF,rsssf:chile67:80 solofutbol:1967_partidos:90,,
+1967-0037,1967,Fase única,,5,1967-05-13,,Magallanes,Palestino,2,2,,,,,,,RSSSF,rsssf:chile67:80 solofutbol:1967_partidos:90,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 2-2 Magallanes)
 1967-0038,1967,Fase única,,5,1967-05-13,,Unión Española,Unión La Calera,4,1,,,,,,,RSSSF,rsssf:chile67:81 solofutbol:1967_partidos:92,,
 1967-0039,1967,Fase única,,5,1967-05-14,,Audax Italiano,Santiago Morning,4,3,,,,,,,RSSSF,rsssf:chile67:82 solofutbol:1967_partidos:94,,
 1967-0040,1967,Fase única,,5,1967-05-14,,Universidad de Chile,Santiago Wanderers,1,1,,,,,,,RSSSF,rsssf:chile67:83 solofutbol:1967_partidos:96,,
@@ -5418,13 +5418,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0055,1967,Fase única,,7,1967-05-25,,Magallanes,Colo Colo,3,2,,,,,,,RSSSF,rsssf:chile67:102 solofutbol:1967_partidos:132,,
 1967-0056,1967,Fase única,,7,1967-05-27,,Universidad de Chile,Palestino,1,0,,,,,,,RSSSF,rsssf:chile67:103 solofutbol:1967_partidos:134,,
 1967-0057,1967,Fase única,,7,1967-05-28,,Unión Española,Santiago Wanderers,4,0,,,,,,,RSSSF,rsssf:chile67:104 solofutbol:1967_partidos:136,,
-1967-0058,1967,Fase única,,7,1967-05-28,,Universidad Católica,Audax Italiano,3,1,,,,,,,RSSSF,rsssf:chile67:105 solofutbol:1967_partidos:138,,
+1967-0058,1967,Fase única,,7,1967-05-28,,Audax Italiano,Universidad Católica,1,3,,,,,,,RSSSF,rsssf:chile67:105 solofutbol:1967_partidos:138,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad Católica 3-1 Audax Italiano)
 1967-0059,1967,Fase única,,7,1967-05-28,,Everton de Viña del Mar,San Luis de Quillota,3,0,,,,,,,RSSSF,rsssf:chile67:106 solofutbol:1967_partidos:140,,
 1967-0060,1967,Fase única,,7,1967-05-28,,Unión San Felipe,Deportes La Serena,0,0,,,,,,,RSSSF,rsssf:chile67:107 solofutbol:1967_partidos:142,,
 1967-0061,1967,Fase única,,7,1967-05-28,,Unión La Calera,Huachipato,3,1,,,,,,,RSSSF,rsssf:chile67:108 solofutbol:1967_partidos:144,,
 1967-0062,1967,Fase única,,7,1967-05-28,,O'Higgins,Santiago Morning,1,2,,,,,,,RSSSF,rsssf:chile67:109 solofutbol:1967_partidos:146,,
 1967-0063,1967,Fase única,,7,1967-05-28,,Deportes Temuco,Rangers de Talca,2,1,,,,,,,RSSSF,rsssf:chile67:110 solofutbol:1967_partidos:148,,
-1967-0064,1967,Fase única,,8,1967-06-03,,Magallanes,Santiago Morning,1,1,,,,,,,RSSSF,rsssf:chile67:113 solofutbol:1967_partidos:153,,
+1967-0064,1967,Fase única,,8,1967-06-03,,Santiago Morning,Magallanes,1,1,,,,,,,RSSSF,rsssf:chile67:113 solofutbol:1967_partidos:153,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Magallanes 1-1 Santiago Morning)
 1967-0065,1967,Fase única,,8,1967-06-03,,Palestino,Unión La Calera,2,2,,,,,,,RSSSF,rsssf:chile67:114 solofutbol:1967_partidos:155,,
 1967-0066,1967,Fase única,,8,1967-06-04,,Universidad Católica,Unión San Felipe,0,1,,,,,,,RSSSF,rsssf:chile67:115 solofutbol:1967_partidos:157,,
 1967-0067,1967,Fase única,,8,1967-06-04,,Colo Colo,Deportes Temuco,3,1,,,,,,,RSSSF,rsssf:chile67:116 solofutbol:1967_partidos:159,,
@@ -5437,7 +5437,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0074,1967,Fase única,,9,1967-06-20,,Magallanes,Deportes La Serena,1,1,,,,,,,RSSSF,rsssf:chile67:125 solofutbol:1967_partidos:176,,
 1967-0075,1967,Fase única,,9,1967-06-20,,O'Higgins,Universidad Católica,1,1,,,,,,,RSSSF,rsssf:chile67:126 solofutbol:1967_partidos:178,,
 1967-0076,1967,Fase única,,9,1967-06-21,,Unión Española,Huachipato,3,4,,,,,,,RSSSF,rsssf:chile67:127 solofutbol:1967_partidos:180,,
-1967-0077,1967,Fase única,,9,1967-06-21,,Colo Colo,Universidad de Chile,2,0,,,,,,,RSSSF,rsssf:chile67:128 solofutbol:1967_partidos:182,,
+1967-0077,1967,Fase única,,9,1967-06-21,,Universidad de Chile,Colo Colo,0,2,,,,,,,RSSSF,rsssf:chile67:128 solofutbol:1967_partidos:182,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Colo Colo 2-0 Universidad de Chile)
 1967-0078,1967,Fase única,,9,1967-06-21,,Santiago Wanderers,Palestino,1,0,,,,,,,RSSSF,rsssf:chile67:129 solofutbol:1967_partidos:184,,
 1967-0079,1967,Fase única,,9,1967-06-21,,Unión La Calera,Rangers de Talca,1,1,,,,,,,RSSSF,rsssf:chile67:130 solofutbol:1967_partidos:186,,
 1967-0080,1967,Fase única,,9,1967-06-21,,Unión San Felipe,San Luis de Quillota,0,0,,,,,,,RSSSF,rsssf:chile67:131 solofutbol:1967_partidos:188,,
@@ -5445,14 +5445,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0082,1967,Fase única,,10,1967-06-17,,Palestino,Huachipato,1,0,,,,,,,RSSSF,rsssf:chile67:135 solofutbol:1967_partidos:195,,
 1967-0083,1967,Fase única,,10,1967-06-17,,Audax Italiano,Unión Española,0,0,,,,,,,RSSSF,rsssf:chile67:136 solofutbol:1967_partidos:197,,
 1967-0084,1967,Fase única,,10,1967-06-18,,Universidad Católica,Magallanes,2,2,,,,,,,RSSSF,rsssf:chile67:137 solofutbol:1967_partidos:199,,
-1967-0085,1967,Fase única,,10,1967-06-18,,Universidad de Chile,Santiago Morning,2,1,,,,,,,RSSSF,rsssf:chile67:138 solofutbol:1967_partidos:201,,
+1967-0085,1967,Fase única,,10,1967-06-18,,Santiago Morning,Universidad de Chile,1,2,,,,,,,RSSSF,rsssf:chile67:138 solofutbol:1967_partidos:201,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad de Chile 2-1 Santiago Morning)
 1967-0086,1967,Fase única,,10,1967-06-18,,Colo Colo,Unión La Calera,3,4,,,,,,,RSSSF,rsssf:chile67:139 solofutbol:1967_partidos:203,,
 1967-0087,1967,Fase única,,10,1967-06-18,,Deportes La Serena,Deportes Temuco,2,0,,,,,,,RSSSF,rsssf:chile67:140 solofutbol:1967_partidos:205,,
 1967-0088,1967,Fase única,,10,1967-06-18,,Everton de Viña del Mar,Unión San Felipe,1,1,,,,,,,RSSSF,rsssf:chile67:141 solofutbol:1967_partidos:207,,
 1967-0089,1967,Fase única,,10,1967-06-18,,San Luis de Quillota,O'Higgins,0,0,,,,,,,RSSSF,rsssf:chile67:142 solofutbol:1967_partidos:209,,
 1967-0090,1967,Fase única,,10,1967-06-18,,Rangers de Talca,Santiago Wanderers,1,1,,,,,,,RSSSF,rsssf:chile67:143 solofutbol:1967_partidos:211,,
 1967-0091,1967,Fase única,,11,1967-06-24,,Magallanes,San Luis de Quillota,3,1,,,,,,,RSSSF,rsssf:chile67:146 solofutbol:1967_partidos:216,,
-1967-0092,1967,Fase única,,11,1967-06-25,,Palestino,Unión Española,2,0,,,,,,,RSSSF,rsssf:chile67:147 solofutbol:1967_partidos:218,,
+1967-0092,1967,Fase única,,11,1967-06-25,,Unión Española,Palestino,0,2,,,,,,,RSSSF,rsssf:chile67:147 solofutbol:1967_partidos:218,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 2-0 Unión Española)
 1967-0093,1967,Fase única,,11,1967-06-25,,Universidad de Chile,Deportes La Serena,3,0,,,,,,,RSSSF,rsssf:chile67:148 solofutbol:1967_partidos:220,,
 1967-0094,1967,Fase única,,11,1967-06-25,,Santiago Wanderers,Colo Colo,2,1,,,,,,,RSSSF,rsssf:chile67:149 solofutbol:1967_partidos:222,,
 1967-0095,1967,Fase única,,11,1967-06-25,,Unión La Calera,Santiago Morning,1,2,,,,,,,RSSSF,rsssf:chile67:150 solofutbol:1967_partidos:224,,
@@ -5472,7 +5472,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0109,1967,Fase única,,13,1967-07-08,,Magallanes,Audax Italiano,1,0,,,,,,,RSSSF,rsssf:chile67:168 solofutbol:1967_partidos:258,,
 1967-0110,1967,Fase única,,13,1967-07-08,,Unión Española,Rangers de Talca,2,1,,,,,,,RSSSF,rsssf:chile67:169 solofutbol:1967_partidos:260,,
 1967-0111,1967,Fase única,,13,1967-07-09,,Universidad de Chile,San Luis de Quillota,1,1,,,,,,,RSSSF,rsssf:chile67:170 solofutbol:1967_partidos:262,,
-1967-0112,1967,Fase única,,13,1967-07-09,,Colo Colo,Palestino,2,1,,,,,,,RSSSF,rsssf:chile67:171 solofutbol:1967_partidos:264,,
+1967-0112,1967,Fase única,,13,1967-07-09,,Palestino,Colo Colo,1,2,,,,,,,RSSSF,rsssf:chile67:171 solofutbol:1967_partidos:264,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Colo Colo 2-1 Palestino)
 1967-0113,1967,Fase única,,13,1967-07-09,,Santiago Wanderers,Deportes La Serena,2,2,,,,,,,RSSSF,rsssf:chile67:172 solofutbol:1967_partidos:266,,
 1967-0114,1967,Fase única,,13,1967-07-09,,Unión La Calera,Universidad Católica,1,3,,,,,,,RSSSF,rsssf:chile67:173 solofutbol:1967_partidos:268,,
 1967-0115,1967,Fase única,,13,1967-07-09,,O'Higgins,Unión San Felipe,1,1,,,,,,,RSSSF,rsssf:chile67:174 solofutbol:1967_partidos:270,,
@@ -5489,7 +5489,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0126,1967,Fase única,,14,1967-11-01,,Everton de Viña del Mar,Universidad de Chile,0,3,,,,,,,RSSSF,rsssf:chile67:187 solofutbol:1967_partidos:295,,
 1967-0127,1967,Fase única,,15,1967-07-22,,Magallanes,O'Higgins,4,2,,,,,,,RSSSF,rsssf:chile67:190 solofutbol:1967_partidos:300,,
 1967-0128,1967,Fase única,,15,1967-07-22,,Palestino,Deportes La Serena,1,1,,,,,,,RSSSF,rsssf:chile67:191 solofutbol:1967_partidos:302,,
-1967-0129,1967,Fase única,,15,1967-07-23,,Audax Italiano,Universidad de Chile,3,3,,,,,,,RSSSF,rsssf:chile67:192 solofutbol:1967_partidos:304,,
+1967-0129,1967,Fase única,,15,1967-07-23,,Universidad de Chile,Audax Italiano,3,3,,,,,,,RSSSF,rsssf:chile67:192 solofutbol:1967_partidos:304,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Audax Italiano 3-3 Universidad de Chile)
 1967-0130,1967,Fase única,,15,1967-07-23,,Unión Española,Colo Colo,4,2,,,,,,,RSSSF,rsssf:chile67:193 solofutbol:1967_partidos:306,,
 1967-0131,1967,Fase única,,15,1967-07-23,,Santiago Wanderers,San Luis de Quillota,3,0,,,,,,,RSSSF,rsssf:chile67:194 solofutbol:1967_partidos:308,,
 1967-0132,1967,Fase única,,15,1967-07-23,,Unión La Calera,Everton de Viña del Mar,5,0,,,,,,,RSSSF,rsssf:chile67:195 solofutbol:1967_partidos:310,,
@@ -5497,9 +5497,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0134,1967,Fase única,,15,1967-07-23,,Huachipato,Universidad Católica,3,1,,,,,,,RSSSF,rsssf:chile67:197 solofutbol:1967_partidos:314,,
 1967-0135,1967,Fase única,,15,1967-07-25,,Deportes Temuco,Unión San Felipe,2,2,,,,,,,RSSSF,rsssf:chile67:198 solofutbol:1967_partidos:316,,
 1967-0136,1967,Fase única,,16,1967-07-29,,Audax Italiano,Unión La Calera,1,1,,,,,,,RSSSF,rsssf:chile67:201 solofutbol:1967_partidos:321,,
-1967-0137,1967,Fase única,,16,1967-07-29,,Unión Española,Magallanes,2,1,,,,,,,RSSSF,rsssf:chile67:202 solofutbol:1967_partidos:323,,
+1967-0137,1967,Fase única,,16,1967-07-29,,Magallanes,Unión Española,1,2,,,,,,,RSSSF,rsssf:chile67:202 solofutbol:1967_partidos:323,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión Española 2-1 Magallanes)
 1967-0138,1967,Fase única,,16,1967-07-30,,Universidad Católica,Palestino,2,2,,,,,,,RSSSF,rsssf:chile67:203 solofutbol:1967_partidos:325,,
-1967-0139,1967,Fase única,,16,1967-07-30,,Colo Colo,Santiago Morning,0,0,,,,,,,RSSSF,rsssf:chile67:204 solofutbol:1967_partidos:327,,
+1967-0139,1967,Fase única,,16,1967-07-30,,Santiago Morning,Colo Colo,0,0,,,,,,,RSSSF,rsssf:chile67:204 solofutbol:1967_partidos:327,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Colo Colo 0-0 Santiago Morning)
 1967-0140,1967,Fase única,,16,1967-07-30,,Deportes La Serena,Rangers de Talca,3,0,,,,,,,RSSSF,rsssf:chile67:205 solofutbol:1967_partidos:329,,
 1967-0141,1967,Fase única,,16,1967-07-30,,Everton de Viña del Mar,Santiago Wanderers,1,1,,,,,,,RSSSF,rsssf:chile67:206 solofutbol:1967_partidos:331,,
 1967-0142,1967,Fase única,,16,1967-07-30,,San Luis de Quillota,Huachipato,0,3,,,,,,,RSSSF,rsssf:chile67:207 solofutbol:1967_partidos:333,,
@@ -5514,30 +5514,30 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0151,1967,Fase única,,17,1967-08-06,,Rangers de Talca,Universidad Católica,0,0,,,,,,,RSSSF,rsssf:chile67:218 solofutbol:1967_partidos:354,,
 1967-0152,1967,Fase única,,17,1967-08-06,,Huachipato,Everton de Viña del Mar,1,1,,,,,,,RSSSF,rsssf:chile67:219 solofutbol:1967_partidos:356,,
 1967-0153,1967,Fase única,,17,1967-08-06,,Deportes Temuco,Magallanes,1,5,,,,,,,RSSSF,rsssf:chile67:220 solofutbol:1967_partidos:358,,
-1967-0154,1967,Fase única,,18,1967-08-26,,Everton de Viña del Mar,Palestino,1,4,,,,,,,RSSSF,rsssf:chile67:223 solofutbol:1967_partidos:363,,
-1967-0155,1967,Fase única,,18,1967-08-26,,Deportes La Serena,Santiago Morning,0,2,,,,,,,RSSSF,rsssf:chile67:224 solofutbol:1967_partidos:365,,
-1967-0156,1967,Fase única,,18,1967-08-26,,Magallanes,Universidad de Chile,3,3,,,,,,,RSSSF,rsssf:chile67:225 solofutbol:1967_partidos:367,,
-1967-0157,1967,Fase única,,18,1967-08-26,,Universidad Católica,Colo Colo,2,3,,,,,,,RSSSF,rsssf:chile67:226 solofutbol:1967_partidos:369,,
-1967-0158,1967,Fase única,,18,1967-08-27,,Unión San Felipe,Santiago Wanderers,2,2,,,,,,,RSSSF,rsssf:chile67:227 solofutbol:1967_partidos:371,,
-1967-0159,1967,Fase única,,18,1967-08-27,,O'Higgins,Unión La Calera,1,2,,,,,,,RSSSF,rsssf:chile67:228 solofutbol:1967_partidos:373,,
-1967-0160,1967,Fase única,,18,1967-08-27,,San Luis de Quillota,Rangers de Talca,0,0,,,,,,,RSSSF,rsssf:chile67:229 solofutbol:1967_partidos:375,,
+1967-0154,1967,Fase única,,18,1967-08-26,,Palestino,Everton de Viña del Mar,4,1,,,,,,,RSSSF,rsssf:chile67:223 solofutbol:1967_partidos:363,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Everton de Viña del Mar 1-4 Palestino)
+1967-0155,1967,Fase única,,18,1967-08-26,,Santiago Morning,Deportes La Serena,2,0,,,,,,,RSSSF,rsssf:chile67:224 solofutbol:1967_partidos:365,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes La Serena 0-2 Santiago Morning)
+1967-0156,1967,Fase única,,18,1967-08-26,,Universidad de Chile,Magallanes,3,3,,,,,,,RSSSF,rsssf:chile67:225 solofutbol:1967_partidos:367,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Magallanes 3-3 Universidad de Chile)
+1967-0157,1967,Fase única,,18,1967-08-26,,Colo Colo,Universidad Católica,3,2,,,,,,,RSSSF,rsssf:chile67:226 solofutbol:1967_partidos:369,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad Católica 2-3 Colo Colo)
+1967-0158,1967,Fase única,,18,1967-08-27,,Santiago Wanderers,Unión San Felipe,2,2,,,,,,,RSSSF,rsssf:chile67:227 solofutbol:1967_partidos:371,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión San Felipe 2-2 Santiago Wanderers)
+1967-0159,1967,Fase única,,18,1967-08-27,,Unión La Calera,O'Higgins,2,1,,,,,,,RSSSF,rsssf:chile67:228 solofutbol:1967_partidos:373,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (O'Higgins 1-2 Unión La Calera)
+1967-0160,1967,Fase única,,18,1967-08-27,,Rangers de Talca,San Luis de Quillota,0,0,,,,,,,RSSSF,rsssf:chile67:229 solofutbol:1967_partidos:375,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (San Luis de Quillota 0-0 Rangers de Talca)
 1967-0161,1967,Fase única,,18,1967-08-27,,Audax Italiano,Huachipato,2,2,,,,,,,RSSSF,rsssf:chile67:230 solofutbol:1967_partidos:377,,
 1967-0162,1967,Fase única,,18,1967-08-27,,Unión Española,Deportes Temuco,4,2,,,,,,,RSSSF,rsssf:chile67:231 solofutbol:1967_partidos:379,,
-1967-0163,1967,Fase única,,19,1967-09-03,,Santiago Morning,Universidad Católica,2,2,,,,,,,RSSSF,rsssf:chile67:234 solofutbol:1967_partidos:389,,
+1967-0163,1967,Fase única,,19,1967-09-03,,Universidad Católica,Santiago Morning,2,2,,,,,,,RSSSF,rsssf:chile67:234 solofutbol:1967_partidos:389,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Morning 2-2 Universidad Católica)
 1967-0164,1967,Fase única,,19,1967-09-03,,San Luis de Quillota,Colo Colo,0,3,,,,,,,RSSSF,rsssf:chile67:235 solofutbol:1967_partidos:385,,
 1967-0165,1967,Fase única,,19,1967-09-03,,Unión San Felipe,Huachipato,3,1,,,,,,,RSSSF,rsssf:chile67:236 solofutbol:1967_partidos:387,,
-1967-0166,1967,Fase única,,19,1967-09-02,,Unión La Calera,Magallanes,2,2,,,,,,,RSSSF,rsssf:chile67:237 solofutbol:1967_partidos:383,,
-1967-0167,1967,Fase única,,19,1967-09-03,,Deportes La Serena,Unión Española,1,4,,,,,,,RSSSF,rsssf:chile67:238 solofutbol:1967_partidos:391,,
-1967-0168,1967,Fase única,,19,1967-09-03,,Palestino,Audax Italiano,2,0,,,,,,,RSSSF,rsssf:chile67:239 solofutbol:1967_partidos:393,,
-1967-0169,1967,Fase única,,19,1967-09-03,,Rangers de Talca,Everton de Viña del Mar,2,3,,,,,,,RSSSF,rsssf:chile67:240 solofutbol:1967_partidos:395,,
-1967-0170,1967,Fase única,,19,1967-09-03,,Santiago Wanderers,O'Higgins,0,1,,,,,,,RSSSF,rsssf:chile67:241 solofutbol:1967_partidos:397,,
-1967-0171,1967,Fase única,,19,1967-09-03,,Universidad de Chile,Deportes Temuco,3,1,,,,,,,RSSSF,rsssf:chile67:242 solofutbol:1967_partidos:399,,
+1967-0166,1967,Fase única,,19,1967-09-02,,Magallanes,Unión La Calera,2,2,,,,,,,RSSSF,rsssf:chile67:237 solofutbol:1967_partidos:383,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 2-2 Magallanes)
+1967-0167,1967,Fase única,,19,1967-09-03,,Unión Española,Deportes La Serena,4,1,,,,,,,RSSSF,rsssf:chile67:238 solofutbol:1967_partidos:391,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes La Serena 1-4 Unión Española)
+1967-0168,1967,Fase única,,19,1967-09-03,,Audax Italiano,Palestino,0,2,,,,,,,RSSSF,rsssf:chile67:239 solofutbol:1967_partidos:393,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 2-0 Audax Italiano)
+1967-0169,1967,Fase única,,19,1967-09-03,,Everton de Viña del Mar,Rangers de Talca,3,2,,,,,,,RSSSF,rsssf:chile67:240 solofutbol:1967_partidos:395,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 2-3 Everton de Viña del Mar)
+1967-0170,1967,Fase única,,19,1967-09-03,,O'Higgins,Santiago Wanderers,1,0,,,,,,,RSSSF,rsssf:chile67:241 solofutbol:1967_partidos:397,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 0-1 O'Higgins)
+1967-0171,1967,Fase única,,19,1967-09-03,,Deportes Temuco,Universidad de Chile,1,3,,,,,,,RSSSF,rsssf:chile67:242 solofutbol:1967_partidos:399,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad de Chile 3-1 Deportes Temuco)
 1967-0172,1967,Fase única,,20,1967-09-10,,Palestino,Unión San Felipe,2,3,,,,,,,RSSSF,rsssf:chile67:245 solofutbol:1967_partidos:408,,
 1967-0173,1967,Fase única,,20,1967-09-08,,Colo Colo,Everton de Viña del Mar,1,0,,,,,,,RSSSF,rsssf:chile67:246 solofutbol:1967_partidos:404,,
 1967-0174,1967,Fase única,,20,1967-09-10,,Deportes La Serena,Universidad Católica,2,2,,,,,,,RSSSF,rsssf:chile67:247 solofutbol:1967_partidos:410,,
 1967-0175,1967,Fase única,,20,1967-09-10,,Huachipato,O'Higgins,3,4,,,,,,,RSSSF,rsssf:chile67:248 solofutbol:1967_partidos:412,,
 1967-0176,1967,Fase única,,20,1967-09-10,,Santiago Wanderers,Magallanes,1,1,,,,,,,RSSSF,rsssf:chile67:249 solofutbol:1967_partidos:414,,
-1967-0177,1967,Fase única,,20,1967-09-08,,Unión Española,Universidad de Chile,2,2,,,,,,,RSSSF,rsssf:chile67:250 solofutbol:1967_partidos:406,,
+1967-0177,1967,Fase única,,20,1967-09-08,,Universidad de Chile,Unión Española,2,2,,,,,,,RSSSF,rsssf:chile67:250 solofutbol:1967_partidos:406,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión Española 2-2 Universidad de Chile)
 1967-0178,1967,Fase única,,20,1967-09-10,,Rangers de Talca,Audax Italiano,2,2,,,,,,,RSSSF,rsssf:chile67:251 solofutbol:1967_partidos:416,,
 1967-0179,1967,Fase única,,20,1967-09-10,,Santiago Morning,San Luis de Quillota,1,0,,,,,,,RSSSF,rsssf:chile67:252 solofutbol:1967_partidos:418,,
 1967-0180,1967,Fase única,,20,1967-09-10,,Unión La Calera,Deportes Temuco,1,1,,,,,,,RSSSF,rsssf:chile67:253 solofutbol:1967_partidos:420,,
@@ -5550,7 +5550,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0187,1967,Fase única,,21,1967-09-17,,Deportes Temuco,Santiago Wanderers,0,0,,,,,,,RSSSF,rsssf:chile67:262 solofutbol:1967_partidos:437,,
 1967-0188,1967,Fase única,,21,1967-09-17,,Unión San Felipe,Rangers de Talca,1,1,,,,,,,RSSSF,rsssf:chile67:263 solofutbol:1967_partidos:439,,
 1967-0189,1967,Fase única,,21,1967-09-19,,Magallanes,Huachipato,2,0,,,,,,,RSSSF,rsssf:chile67:264 solofutbol:1967_partidos:441,,
-1967-0190,1967,Fase única,,22,1967-09-27,,Magallanes,Palestino,2,2,,,,,,,RSSSF,rsssf:chile67:267 solofutbol:1967_partidos:462,,
+1967-0190,1967,Fase única,,22,1967-09-27,,Palestino,Magallanes,2,2,,,,,,,RSSSF,rsssf:chile67:267 solofutbol:1967_partidos:462,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Magallanes 2-2 Palestino)
 1967-0191,1967,Fase única,,22,1967-09-24,,Unión La Calera,Unión Española,0,4,,,,,,,RSSSF,rsssf:chile67:268 solofutbol:1967_partidos:450,,
 1967-0192,1967,Fase única,,22,1967-09-23,,Santiago Morning,Audax Italiano,1,1,,,,,,,RSSSF,rsssf:chile67:269 solofutbol:1967_partidos:448,,
 1967-0193,1967,Fase única,,22,1967-09-24,,Santiago Wanderers,Universidad de Chile,0,3,,,,,,,RSSSF,rsssf:chile67:270 solofutbol:1967_partidos:452,,
@@ -5571,13 +5571,13 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0208,1967,Fase única,,24,1967-10-08,,Colo Colo,Magallanes,2,1,,,,,,,RSSSF,rsssf:chile67:289 solofutbol:1967_partidos:490,,
 1967-0209,1967,Fase única,,24,1967-10-08,,Palestino,Universidad de Chile,1,2,,,,,,,RSSSF,rsssf:chile67:290 solofutbol:1967_partidos:492,,
 1967-0210,1967,Fase única,,24,1967-10-08,,Santiago Wanderers,Unión Española,1,0,,,,,,,RSSSF,rsssf:chile67:291 solofutbol:1967_partidos:494,,
-1967-0211,1967,Fase única,,24,1967-10-08,,Audax Italiano,Universidad Católica,3,5,,,,,,,RSSSF,rsssf:chile67:292 solofutbol:1967_partidos:496,,
+1967-0211,1967,Fase única,,24,1967-10-08,,Universidad Católica,Audax Italiano,5,3,,,,,,,RSSSF,rsssf:chile67:292 solofutbol:1967_partidos:496,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Audax Italiano 3-5 Universidad Católica)
 1967-0212,1967,Fase única,,24,1967-10-08,,San Luis de Quillota,Everton de Viña del Mar,2,2,,,,,,,RSSSF,rsssf:chile67:293 solofutbol:1967_partidos:498,,
 1967-0213,1967,Fase única,,24,1967-10-08,,Deportes La Serena,Unión San Felipe,1,0,,,,,,,RSSSF,rsssf:chile67:294 solofutbol:1967_partidos:500,,
 1967-0214,1967,Fase única,,24,1967-10-08,,Huachipato,Unión La Calera,4,0,,,,,,,RSSSF,rsssf:chile67:295 solofutbol:1967_partidos:502,,
 1967-0215,1967,Fase única,,24,1967-10-07,,Santiago Morning,O'Higgins,1,0,,,,,,,RSSSF,rsssf:chile67:296 solofutbol:1967_partidos:488,,
 1967-0216,1967,Fase única,,24,1967-10-08,,Rangers de Talca,Deportes Temuco,0,0,,,,,,,RSSSF,rsssf:chile67:297 solofutbol:1967_partidos:504,,
-1967-0217,1967,Fase única,,25,1967-10-15,,Santiago Morning,Magallanes,0,0,,,,,,,RSSSF,rsssf:chile67:300 solofutbol:1967_partidos:513,,
+1967-0217,1967,Fase única,,25,1967-10-15,,Magallanes,Santiago Morning,0,0,,,,,,,RSSSF,rsssf:chile67:300 solofutbol:1967_partidos:513,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Morning 0-0 Magallanes)
 1967-0218,1967,Fase única,,25,1967-10-15,,Unión La Calera,Palestino,1,1,,,,,,,RSSSF,rsssf:chile67:301 solofutbol:1967_partidos:515,,
 1967-0219,1967,Fase única,,25,1967-10-15,,Unión San Felipe,Universidad Católica,2,1,,,,,,,RSSSF,rsssf:chile67:302 solofutbol:1967_partidos:517,,
 1967-0220,1967,Fase única,,25,1967-10-15,,Deportes Temuco,Colo Colo,3,1,,,,,,,RSSSF,rsssf:chile67:303 solofutbol:1967_partidos:519,,
@@ -5590,7 +5590,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0227,1967,Fase única,,26,1967-10-22,,Deportes La Serena,Magallanes,1,1,,,,,,,RSSSF,rsssf:chile67:312 solofutbol:1967_partidos:536,,
 1967-0228,1967,Fase única,,26,1967-10-25,,Universidad Católica,O'Higgins,3,1,,,,,,,RSSSF,rsssf:chile67:313 solofutbol:1967_partidos:546,,
 1967-0229,1967,Fase única,,26,1967-10-22,,Huachipato,Unión Española,1,2,,,,,,,RSSSF,rsssf:chile67:314 solofutbol:1967_partidos:538,,
-1967-0230,1967,Fase única,,26,1967-10-25,,Universidad de Chile,Colo Colo,2,1,,,,,,,RSSSF,rsssf:chile67:315 solofutbol:1967_partidos:544,,
+1967-0230,1967,Fase única,,26,1967-10-25,,Colo Colo,Universidad de Chile,1,2,,,,,,,RSSSF,rsssf:chile67:315 solofutbol:1967_partidos:544,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad de Chile 2-1 Colo Colo)
 1967-0231,1967,Fase única,,26,1967-10-21,,Palestino,Santiago Wanderers,2,1,,,,,,,RSSSF,rsssf:chile67:316 solofutbol:1967_partidos:530,,
 1967-0232,1967,Fase única,,26,1967-10-22,,Rangers de Talca,Unión La Calera,2,0,,,,,,,RSSSF,rsssf:chile67:317 solofutbol:1967_partidos:540,,
 1967-0233,1967,Fase única,,26,1967-10-22,,San Luis de Quillota,Unión San Felipe,4,1,,,,,,,RSSSF,rsssf:chile67:318 solofutbol:1967_partidos:542,,
@@ -5598,14 +5598,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0235,1967,Fase única,,27,1967-10-29,,Huachipato,Palestino,2,0,,,,,,,RSSSF,rsssf:chile67:322 solofutbol:1967_partidos:557,,
 1967-0236,1967,Fase única,,27,1967-10-29,,Unión Española,Audax Italiano,5,2,,,,,,,RSSSF,rsssf:chile67:323 solofutbol:1967_partidos:559,,
 1967-0237,1967,Fase única,,27,1967-10-28,,Magallanes,Universidad Católica,3,4,,,,,,,RSSSF,rsssf:chile67:324 solofutbol:1967_partidos:551,,
-1967-0238,1967,Fase única,,27,1967-10-28,,Santiago Morning,Universidad de Chile,1,2,,,,,,,RSSSF,rsssf:chile67:325 solofutbol:1967_partidos:553,,
+1967-0238,1967,Fase única,,27,1967-10-28,,Universidad de Chile,Santiago Morning,2,1,,,,,,,RSSSF,rsssf:chile67:325 solofutbol:1967_partidos:553,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Morning 1-2 Universidad de Chile)
 1967-0239,1967,Fase única,,27,1967-10-29,,Unión La Calera,Colo Colo,0,5,,,,,,,RSSSF,rsssf:chile67:326 solofutbol:1967_partidos:561,,
 1967-0240,1967,Fase única,,27,1967-10-29,,Deportes Temuco,Deportes La Serena,3,1,,,,,,,RSSSF,rsssf:chile67:327 solofutbol:1967_partidos:563,,
 1967-0241,1967,Fase única,,27,1967-10-29,,Unión San Felipe,Everton de Viña del Mar,2,2,,,,,,,RSSSF,rsssf:chile67:328 solofutbol:1967_partidos:565,,
 1967-0242,1967,Fase única,,27,1967-10-28,,O'Higgins,San Luis de Quillota,2,0,,,,,,,RSSSF,rsssf:chile67:329 solofutbol:1967_partidos:555,,
 1967-0243,1967,Fase única,,27,1967-10-29,,Santiago Wanderers,Rangers de Talca,1,2,,,,,,,RSSSF,rsssf:chile67:330 solofutbol:1967_partidos:567,,
 1967-0244,1967,Fase única,,28,1967-11-05,,San Luis de Quillota,Magallanes,1,2,,,,,,,RSSSF,rsssf:chile67:333 solofutbol:1967_partidos:580,,
-1967-0245,1967,Fase única,,28,1967-11-05,,Unión Española,Palestino,1,0,,,,,,,RSSSF,rsssf:chile67:334 solofutbol:1967_partidos:582,,
+1967-0245,1967,Fase única,,28,1967-11-05,,Palestino,Unión Española,0,1,,,,,,,RSSSF,rsssf:chile67:334 solofutbol:1967_partidos:582,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión Española 1-0 Palestino)
 1967-0246,1967,Fase única,,28,1967-11-05,,Deportes La Serena,Universidad de Chile,0,1,,,,,,,RSSSF,rsssf:chile67:335 solofutbol:1967_partidos:584,,
 1967-0247,1967,Fase única,,28,1967-11-04,,Colo Colo,Santiago Wanderers,1,0,,,,,,,RSSSF,rsssf:chile67:336 solofutbol:1967_partidos:574,,
 1967-0248,1967,Fase única,,28,1967-11-03,,Santiago Morning,Unión La Calera,5,1,,,,,,,RSSSF,rsssf:chile67:337 solofutbol:1967_partidos:572,,
@@ -5625,7 +5625,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0262,1967,Fase única,,30,1967-11-18,,Audax Italiano,Magallanes,1,0,,,,,,,RSSSF,rsssf:chile67:355 solofutbol:1967_partidos:614,,
 1967-0263,1967,Fase única,,30,1967-11-18,,Rangers de Talca,Unión Española,0,1,,,,,,,RSSSF,rsssf:chile67:356 solofutbol:1967_partidos:616,,
 1967-0264,1967,Fase única,,30,1967-11-19,,San Luis de Quillota,Universidad de Chile,2,0,,,,,,,RSSSF,rsssf:chile67:357 solofutbol:1967_partidos:622,,
-1967-0265,1967,Fase única,,30,1967-11-19,,Palestino,Colo Colo,3,2,,,,,,,RSSSF,rsssf:chile67:358 solofutbol:1967_partidos:624,,
+1967-0265,1967,Fase única,,30,1967-11-19,,Colo Colo,Palestino,2,3,,,,,,,RSSSF,rsssf:chile67:358 solofutbol:1967_partidos:624,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 3-2 Colo Colo)
 1967-0266,1967,Fase única,,30,1967-11-19,,Deportes La Serena,Santiago Wanderers,1,0,,,,,,,RSSSF,rsssf:chile67:359 solofutbol:1967_partidos:626,,
 1967-0267,1967,Fase única,,30,1967-11-19,,Universidad Católica,Unión La Calera,2,1,,,,,,,RSSSF,rsssf:chile67:360 solofutbol:1967_partidos:628,,
 1967-0268,1967,Fase única,,30,1967-11-18,,Unión San Felipe,O'Higgins,3,1,,,,,,,RSSSF,rsssf:chile67:361 solofutbol:1967_partidos:618,,
@@ -5642,7 +5642,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0279,1967,Fase única,,31,1967-11-25,,Universidad de Chile,Everton de Viña del Mar,3,1,,,,,,,RSSSF,rsssf:chile67:374 solofutbol:1967_partidos:641,,
 1967-0280,1967,Fase única,,32,1967-12-02,,O'Higgins,Magallanes,0,1,,,,,,,RSSSF,rsssf:chile67:377 solofutbol:1967_partidos:656,,
 1967-0281,1967,Fase única,,32,1967-12-03,,Deportes La Serena,Palestino,0,0,,,,,,,RSSSF,rsssf:chile67:378 solofutbol:1967_partidos:664,,
-1967-0282,1967,Fase única,,32,1967-12-02,,Universidad de Chile,Audax Italiano,1,0,,,,,,,RSSSF,rsssf:chile67:379 solofutbol:1967_partidos:658,,
+1967-0282,1967,Fase única,,32,1967-12-02,,Audax Italiano,Universidad de Chile,0,1,,,,,,,RSSSF,rsssf:chile67:379 solofutbol:1967_partidos:658,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad de Chile 1-0 Audax Italiano)
 1967-0283,1967,Fase única,,32,1967-12-02,,Colo Colo,Unión Española,2,3,,,,,,,RSSSF,rsssf:chile67:380 solofutbol:1967_partidos:660,,
 1967-0284,1967,Fase única,,32,1967-12-03,,San Luis de Quillota,Santiago Wanderers,2,0,,,,,,,RSSSF,rsssf:chile67:381 solofutbol:1967_partidos:666,,
 1967-0285,1967,Fase única,,32,1967-12-03,,Everton de Viña del Mar,Unión La Calera,0,1,,,,,,,RSSSF,rsssf:chile67:382 solofutbol:1967_partidos:668,,
@@ -5650,16 +5650,16 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1967-0287,1967,Fase única,,32,1967-12-03,,Universidad Católica,Huachipato,0,0,,,,,,,RSSSF,rsssf:chile67:384 solofutbol:1967_partidos:672,,
 1967-0288,1967,Fase única,,32,1967-12-02,,Unión San Felipe,Deportes Temuco,1,0,,,,,,,RSSSF,rsssf:chile67:385 solofutbol:1967_partidos:662,,
 1967-0289,1967,Fase única,,33,1967-12-10,,Unión La Calera,Audax Italiano,1,1,,,,,,,RSSSF,rsssf:chile67:388 solofutbol:1967_partidos:685,,
-1967-0290,1967,Fase única,,33,1967-12-10,,Magallanes,Unión Española,1,1,,,,,,,RSSSF,rsssf:chile67:389 solofutbol:1967_partidos:687,,
+1967-0290,1967,Fase única,,33,1967-12-10,,Unión Española,Magallanes,1,1,,,,,,,RSSSF,rsssf:chile67:389 solofutbol:1967_partidos:687,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Magallanes 1-1 Unión Española)
 1967-0291,1967,Fase única,,33,1967-12-10,,Palestino,Universidad Católica,0,1,,,,,,,RSSSF,rsssf:chile67:390 solofutbol:1967_partidos:689,,
-1967-0292,1967,Fase única,,33,1967-12-09,,Santiago Morning,Colo Colo,4,3,,,,,,,RSSSF,rsssf:chile67:391 solofutbol:1967_partidos:677,,
+1967-0292,1967,Fase única,,33,1967-12-09,,Colo Colo,Santiago Morning,3,4,,,,,,,RSSSF,rsssf:chile67:391 solofutbol:1967_partidos:677,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Morning 4-3 Colo Colo)
 1967-0293,1967,Fase única,,33,1967-12-09,,Rangers de Talca,Deportes La Serena,2,3,,,,,,,RSSSF,rsssf:chile67:392 solofutbol:1967_partidos:679,,
 1967-0294,1967,Fase única,,33,1967-12-09,,Santiago Wanderers,Everton de Viña del Mar,0,0,,,,,,,RSSSF,rsssf:chile67:393 solofutbol:1967_partidos:681,,
 1967-0295,1967,Fase única,,33,1967-12-10,,Huachipato,San Luis de Quillota,3,3,,,,,,,RSSSF,rsssf:chile67:394 solofutbol:1967_partidos:691,,
 1967-0296,1967,Fase única,,33,1967-12-09,,Universidad de Chile,Unión San Felipe,4,0,,,,,,,RSSSF,rsssf:chile67:395 solofutbol:1967_partidos:683,,
 1967-0297,1967,Fase única,,33,1967-12-10,,Deportes Temuco,O'Higgins,1,1,,,,,,,RSSSF,rsssf:chile67:396 solofutbol:1967_partidos:693,,
 1967-0298,1967,Fase única,,34,1967-12-17,,San Luis de Quillota,Palestino,2,1,,,,,,,RSSSF,rsssf:chile67:399 solofutbol:1967_partidos:702,,
-1967-0299,1967,Fase única,,34,1967-12-17,,Unión Española,Santiago Morning,1,3,,,,,,,RSSSF,rsssf:chile67:400 solofutbol:1967_partidos:704,,
+1967-0299,1967,Fase única,,34,1967-12-17,,Santiago Morning,Unión Española,3,1,,,,,,,RSSSF,rsssf:chile67:400 solofutbol:1967_partidos:704,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión Española 1-3 Santiago Morning)
 1967-0300,1967,Fase única,,34,1967-12-19,,O'Higgins,Universidad de Chile,0,0,,,,,,,RSSSF,rsssf:chile67:401 solofutbol:1967_partidos:708,,
 1967-0301,1967,Fase única,,34,1967-12-23,,Deportes La Serena,Colo Colo,2,2,,,,,,,RSSSF,rsssf:chile67:402 solofutbol:1967_partidos:714,,
 1967-0302,1967,Fase única,,34,1967-12-21,,Audax Italiano,Santiago Wanderers,1,1,,,,,,,RSSSF,rsssf:chile67:403 solofutbol:1967_partidos:712,,
@@ -5991,9 +5991,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1968-0322,1968,Nacional,,18,1968-12-28,,Palestino,Universidad de Chile,3,3,,,,,,,RSSSF,rsssf:chile68:638 ogol:8361332,,
 1968-0323,1968,Nacional,,18,1968-12-28,,Deportes Temuco,Everton de Viña del Mar,1,0,,,,,,,RSSSF,rsssf:chile68:639 ogol:8361333,,
 1968-0324,1968,Nacional,,18,1968-12-28,,Universidad Católica,Huachipato,4,1,,,,,,,RSSSF,rsssf:chile68:640 ogol:8361334,,
-1969-0001,1969,Metropolitano,,1,1969-03-27,,Universidad Católica,Magallanes,5,2,,,,,,,RSSSF,rsssf:chile69:38 solofutbol:1969_metropolitano:12,,
+1969-0001,1969,Metropolitano,,1,1969-03-27,,Magallanes,Universidad Católica,2,5,,,,,,,RSSSF,rsssf:chile69:38 solofutbol:1969_metropolitano:12,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad Católica 5-2 Magallanes)
 1969-0002,1969,Metropolitano,,1,1969-03-08,,Universidad de Chile,Audax Italiano,4,1,,,,,,,RSSSF,rsssf:chile69:39 solofutbol:1969_metropolitano:8,,
-1969-0003,1969,Metropolitano,,1,1969-03-08,,Colo Colo,Unión Española,2,4,,,,,,,RSSSF,rsssf:chile69:40 solofutbol:1969_metropolitano:10,,
+1969-0003,1969,Metropolitano,,1,1969-03-08,,Unión Española,Colo Colo,4,2,,,,,,,RSSSF,rsssf:chile69:40 solofutbol:1969_metropolitano:10,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Colo Colo 2-4 Unión Española)
 1969-0004,1969,Metropolitano,,1,1969-04-03,,Palestino,Santiago Morning,2,0,,,,,,,RSSSF,rsssf:chile69:41 solofutbol:1969_metropolitano:14,,
 1969-0005,1969,Metropolitano,,2,1969-03-16,,Audax Italiano,Magallanes,5,1,,,,,,,RSSSF,rsssf:chile69:44 solofutbol:1969_metropolitano:23,,
 1969-0006,1969,Metropolitano,,2,1969-03-16,,Palestino,Universidad Católica,3,1,,,,,,,RSSSF,rsssf:chile69:45 solofutbol:1969_metropolitano:25,,
@@ -6002,7 +6002,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-0009,1969,Metropolitano,,3,1969-03-23,,Universidad Católica,Santiago Morning,2,1,,,,,,,RSSSF,rsssf:chile69:50 solofutbol:1969_metropolitano:34,,
 1969-0010,1969,Metropolitano,,3,1969-03-23,,Unión Española,Magallanes,1,0,,,,,,,RSSSF,rsssf:chile69:51 solofutbol:1969_metropolitano:36,,
 1969-0011,1969,Metropolitano,,3,1969-03-22,,Palestino,Audax Italiano,2,0,,,,,,,RSSSF,rsssf:chile69:52 solofutbol:1969_metropolitano:30,,
-1969-0012,1969,Metropolitano,,3,1969-03-22,,Universidad de Chile,Colo Colo,2,2,,,,,,,RSSSF,rsssf:chile69:53 solofutbol:1969_metropolitano:32,,
+1969-0012,1969,Metropolitano,,3,1969-03-22,,Colo Colo,Universidad de Chile,2,2,,,,,,,RSSSF,rsssf:chile69:53 solofutbol:1969_metropolitano:32,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad de Chile 2-2 Colo Colo)
 1969-0013,1969,Metropolitano,,4,1969-03-30,,Audax Italiano,Santiago Morning,4,3,,,,,,,RSSSF,rsssf:chile69:56 solofutbol:1969_metropolitano:45,,
 1969-0014,1969,Metropolitano,,4,1969-03-29,,Palestino,Unión Española,0,0,,,,,,,RSSSF,rsssf:chile69:57 solofutbol:1969_metropolitano:41,,
 1969-0015,1969,Metropolitano,,4,1969-03-30,,Universidad de Chile,Magallanes,3,1,,,,,,,RSSSF,rsssf:chile69:58 solofutbol:1969_metropolitano:47,,
@@ -6013,130 +6013,130 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-0020,1969,Metropolitano,,5,1969-04-06,,Magallanes,Colo Colo,3,2,,,,,,,RSSSF,rsssf:chile69:65 solofutbol:1969_metropolitano:58,,
 1969-0021,1969,Metropolitano,,6,1969-04-12,,Unión Española,Universidad Católica,7,3,,,,,,,RSSSF,rsssf:chile69:68 solofutbol:1969_metropolitano:63,,
 1969-0022,1969,Metropolitano,,6,1969-04-12,,Magallanes,Palestino,1,0,,,,,,,RSSSF,rsssf:chile69:69 solofutbol:1969_metropolitano:66,,
-1969-0023,1969,Metropolitano,,6,1969-04-13,,Universidad de Chile,Santiago Morning,1,1,,,,,,,RSSSF,rsssf:chile69:70 solofutbol:1969_metropolitano:68,,
+1969-0023,1969,Metropolitano,,6,1969-04-13,,Santiago Morning,Universidad de Chile,1,1,,,,,,,RSSSF,rsssf:chile69:70 solofutbol:1969_metropolitano:68,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad de Chile 1-1 Santiago Morning)
 1969-0024,1969,Metropolitano,,6,1969-04-13,,Colo Colo,Audax Italiano,2,2,,,,,,,RSSSF,rsssf:chile69:71 solofutbol:1969_metropolitano:70,,
-1969-0025,1969,Metropolitano,,7,1969-04-19,,Santiago Morning,Magallanes,1,1,,,,,,,RSSSF,rsssf:chile69:74 solofutbol:1969_metropolitano:75,,
-1969-0026,1969,Metropolitano,,7,1969-04-19,,Audax Italiano,Unión Española,1,3,,,,,,,RSSSF,rsssf:chile69:75 solofutbol:1969_metropolitano:77,,
+1969-0025,1969,Metropolitano,,7,1969-04-19,,Magallanes,Santiago Morning,1,1,,,,,,,RSSSF,rsssf:chile69:74 solofutbol:1969_metropolitano:75,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Morning 1-1 Magallanes)
+1969-0026,1969,Metropolitano,,7,1969-04-19,,Unión Española,Audax Italiano,3,1,,,,,,,RSSSF,rsssf:chile69:75 solofutbol:1969_metropolitano:77,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Audax Italiano 1-3 Unión Española)
 1969-0027,1969,Metropolitano,,7,1969-04-20,,Universidad de Chile,Universidad Católica,4,3,,,,,,,RSSSF,rsssf:chile69:76 solofutbol:1969_metropolitano:79,,
 1969-0028,1969,Metropolitano,,7,1969-04-20,,Colo Colo,Palestino,3,2,,,,,,,RSSSF,rsssf:chile69:77 solofutbol:1969_metropolitano:81,,
-1969-0029,1969,Metropolitano,,8,1969-06-04,,Magallanes,Universidad Católica,0,1,,,,,,,RSSSF,rsssf:chile69:80 solofutbol:1969_metropolitano:92,,
-1969-0030,1969,Metropolitano,,8,1969-04-27,,Audax Italiano,Universidad de Chile,1,6,,,,,,,RSSSF,rsssf:chile69:81 solofutbol:1969_metropolitano:88,,
+1969-0029,1969,Metropolitano,,8,,,Magallanes,Universidad Católica,0,1,,,,,,,RSSSF,rsssf:chile69:80,,"sem data: o solofutbol.cl dá Universidad Católica 1-3 Magallanes em 04/06/1969 (Santa Laura), com outro placar e 6 semanas depois da 8ª rodada (26-27/04); pode ser outro jogo (RC5-622)"
+1969-0030,1969,Metropolitano,,8,1969-04-27,,Universidad de Chile,Audax Italiano,6,1,,,,,,,RSSSF,rsssf:chile69:81 solofutbol:1969_metropolitano:88,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Audax Italiano 1-6 Universidad de Chile)
 1969-0031,1969,Metropolitano,,8,1969-04-27,,Unión Española,Colo Colo,4,3,,,,,,,RSSSF,rsssf:chile69:82 solofutbol:1969_metropolitano:90,,
-1969-0032,1969,Metropolitano,,8,1969-04-26,,Santiago Morning,Palestino,1,3,,,,,,,RSSSF,rsssf:chile69:83 solofutbol:1969_metropolitano:86,,
+1969-0032,1969,Metropolitano,,8,1969-04-26,,Palestino,Santiago Morning,3,1,,,,,,,RSSSF,rsssf:chile69:83 solofutbol:1969_metropolitano:86,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Morning 1-3 Palestino)
 1969-0033,1969,Metropolitano,,9,1969-05-03,,Magallanes,Audax Italiano,1,1,,,,,,,RSSSF,rsssf:chile69:86 solofutbol:1969_metropolitano:97,,
-1969-0034,1969,Metropolitano,,9,1969-05-03,,Universidad Católica,Palestino,0,2,,,,,,,RSSSF,rsssf:chile69:87 solofutbol:1969_metropolitano:99,,
-1969-0035,1969,Metropolitano,,9,1969-05-04,,Unión Española,Universidad de Chile,0,2,,,,,,,RSSSF,rsssf:chile69:88 solofutbol:1969_metropolitano:101,,
-1969-0036,1969,Metropolitano,,9,1969-05-04,,Santiago Morning,Colo Colo,0,2,,,,,,,RSSSF,rsssf:chile69:89 solofutbol:1969_metropolitano:103,,
+1969-0034,1969,Metropolitano,,9,1969-05-03,,Palestino,Universidad Católica,2,0,,,,,,,RSSSF,rsssf:chile69:87 solofutbol:1969_metropolitano:99,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad Católica 0-2 Palestino)
+1969-0035,1969,Metropolitano,,9,1969-05-04,,Universidad de Chile,Unión Española,2,0,,,,,,,RSSSF,rsssf:chile69:88 solofutbol:1969_metropolitano:101,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión Española 0-2 Universidad de Chile)
+1969-0036,1969,Metropolitano,,9,1969-05-04,,Colo Colo,Santiago Morning,2,0,,,,,,,RSSSF,rsssf:chile69:89 solofutbol:1969_metropolitano:103,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Morning 0-2 Colo Colo)
 1969-0037,1969,Metropolitano,,10,,,Santiago Morning,Universidad Católica,3,4,,,,,,,RSSSF,rsssf:chile69:92,,
 1969-0038,1969,Metropolitano,,10,,,Magallanes,Unión Española,3,3,,,,,,,RSSSF,rsssf:chile69:93,,
-1969-0039,1969,Metropolitano,,10,1969-05-11,,Audax Italiano,Palestino,1,1,,,,,,,RSSSF,rsssf:chile69:94 solofutbol:1969_metropolitano:108,,
-1969-0040,1969,Metropolitano,,10,1969-05-11,,Colo Colo,Universidad de Chile,2,3,,,,,,,RSSSF,rsssf:chile69:95 solofutbol:1969_metropolitano:110,,
+1969-0039,1969,Metropolitano,,10,1969-05-11,,Palestino,Audax Italiano,1,1,,,,,,,RSSSF,rsssf:chile69:94 solofutbol:1969_metropolitano:108,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Audax Italiano 1-1 Palestino)
+1969-0040,1969,Metropolitano,,10,1969-05-11,,Universidad de Chile,Colo Colo,3,2,,,,,,,RSSSF,rsssf:chile69:95 solofutbol:1969_metropolitano:110,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Colo Colo 2-3 Universidad de Chile)
 1969-0041,1969,Metropolitano,,11,1969-05-17,,Santiago Morning,Audax Italiano,7,4,,,,,,,RSSSF,rsssf:chile69:98 solofutbol:1969_metropolitano:119,,
 1969-0042,1969,Metropolitano,,11,1969-05-18,,Unión Española,Palestino,2,1,,,,,,,RSSSF,rsssf:chile69:99 solofutbol:1969_metropolitano:123,,
-1969-0043,1969,Metropolitano,,11,1969-05-17,,Magallanes,Universidad de Chile,0,1,,,,,,,RSSSF,rsssf:chile69:100 solofutbol:1969_metropolitano:121,,
+1969-0043,1969,Metropolitano,,11,1969-05-17,,Universidad de Chile,Magallanes,1,0,,,,,,,RSSSF,rsssf:chile69:100 solofutbol:1969_metropolitano:121,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Magallanes 0-1 Universidad de Chile)
 1969-0044,1969,Metropolitano,,11,1969-05-18,,Universidad Católica,Colo Colo,4,3,,,,,,,RSSSF,rsssf:chile69:101 solofutbol:1969_metropolitano:125,,
 1969-0045,1969,Metropolitano,,12,1969-05-20,,Universidad Católica,Audax Italiano,3,2,,,,,,,RSSSF,rsssf:chile69:104 solofutbol:1969_metropolitano:130,,
-1969-0046,1969,Metropolitano,,12,1969-05-20,,Unión Española,Santiago Morning,1,2,,,,,,,RSSSF,rsssf:chile69:105 solofutbol:1969_metropolitano:132,,
+1969-0046,1969,Metropolitano,,12,1969-05-20,,Santiago Morning,Unión Española,2,1,,,,,,,RSSSF,rsssf:chile69:105 solofutbol:1969_metropolitano:132,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión Española 1-2 Santiago Morning)
 1969-0047,1969,Metropolitano,,12,1969-05-21,,Palestino,Universidad de Chile,1,1,,,,,,,RSSSF,rsssf:chile69:106 solofutbol:1969_metropolitano:134,,
 1969-0048,1969,Metropolitano,,12,1969-05-21,,Colo Colo,Magallanes,4,0,,,,,,,RSSSF,rsssf:chile69:107 solofutbol:1969_metropolitano:136,,
-1969-0049,1969,Metropolitano,,13,1969-05-24,,Universidad Católica,Unión Española,2,2,,,,,,,RSSSF,rsssf:chile69:110 solofutbol:1969_metropolitano:143,,
-1969-0050,1969,Metropolitano,,13,1969-05-24,,Palestino,Magallanes,1,3,,,,,,,RSSSF,rsssf:chile69:111 solofutbol:1969_metropolitano:141,,
-1969-0051,1969,Metropolitano,,13,1969-05-25,,Santiago Morning,Universidad de Chile,2,2,,,,,,,RSSSF,rsssf:chile69:112 solofutbol:1969_metropolitano:145,,
+1969-0049,1969,Metropolitano,,13,1969-05-24,,Unión Española,Universidad Católica,2,2,,,,,,,RSSSF,rsssf:chile69:110 solofutbol:1969_metropolitano:143,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad Católica 2-2 Unión Española)
+1969-0050,1969,Metropolitano,,13,1969-05-24,,Magallanes,Palestino,3,1,,,,,,,RSSSF,rsssf:chile69:111 solofutbol:1969_metropolitano:141,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 1-3 Magallanes)
+1969-0051,1969,Metropolitano,,13,1969-05-25,,Universidad de Chile,Santiago Morning,2,2,,,,,,,RSSSF,rsssf:chile69:112 solofutbol:1969_metropolitano:145,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Morning 2-2 Universidad de Chile)
 1969-0052,1969,Metropolitano,,13,1969-05-25,,Audax Italiano,Colo Colo,5,2,,,,,,,RSSSF,rsssf:chile69:113 solofutbol:1969_metropolitano:147,,
-1969-0053,1969,Metropolitano,,14,1969-05-31,,Magallanes,Santiago Morning,0,2,,,,,,,RSSSF,rsssf:chile69:116 solofutbol:1969_metropolitano:152,,
-1969-0054,1969,Metropolitano,,14,1969-05-31,,Unión Española,Audax Italiano,0,3,,,,,,,RSSSF,rsssf:chile69:117 solofutbol:1969_metropolitano:154,,
-1969-0055,1969,Metropolitano,,14,1969-06-01,,Universidad Católica,Universidad de Chile,0,1,,,,,,,RSSSF,rsssf:chile69:118 solofutbol:1969_metropolitano:156,,
-1969-0056,1969,Metropolitano,,14,1969-06-01,,Palestino,Colo Colo,0,1,,,,,,,RSSSF,rsssf:chile69:119 solofutbol:1969_metropolitano:158,,
-1969-0057,1969,Provincial,,1,1969-03-09,,Deportes La Serena,Deportes Concepción,0,0,,,,,,,RSSSF,rsssf:chile69:151 solofutbol:1969_provincial:12,,
-1969-0058,1969,Provincial,,1,1969-03-09,,Santiago Wanderers,Unión La Calera,0,1,,,,,,,RSSSF,rsssf:chile69:152 solofutbol:1969_provincial:14,,
-1969-0059,1969,Provincial,,1,1969-03-09,,Rangers de Talca,Everton de Viña del Mar,1,0,,,,,,,RSSSF,rsssf:chile69:153 solofutbol:1969_provincial:16,,
-1969-0060,1969,Provincial,,1,1969-03-09,,Huachipato,Deportes Antofagasta,1,2,,,,,,,RSSSF,rsssf:chile69:154 solofutbol:1969_provincial:10,,
-1969-0061,1969,Provincial,,1,1969-03-08,,Deportes Temuco,O'Higgins,1,1,,,,,,,RSSSF,rsssf:chile69:155 solofutbol:1969_provincial:8,,
-1969-0062,1969,Provincial,,2,1969-03-16,,Deportes Antofagasta,Deportes Temuco,1,3,,,,,,,RSSSF,rsssf:chile69:158 solofutbol:1969_provincial:21,,
-1969-0063,1969,Provincial,,2,1969-03-16,,Everton de Viña del Mar,Unión La Calera,2,0,,,,,,,RSSSF,rsssf:chile69:159 solofutbol:1969_provincial:25,,
-1969-0064,1969,Provincial,,2,1969-03-16,,O'Higgins,Deportes La Serena,1,2,,,,,,,RSSSF,rsssf:chile69:160 solofutbol:1969_provincial:23,,
-1969-0065,1969,Provincial,,2,1969-03-16,,Rangers de Talca,Huachipato,0,0,,,,,,,RSSSF,rsssf:chile69:161 solofutbol:1969_provincial:27,,
-1969-0066,1969,Provincial,,2,1969-04-23,,Deportes Concepción,Santiago Wanderers,2,2,,,,,,,RSSSF,rsssf:chile69:162 solofutbol:1969_provincial:29,,
-1969-0067,1969,Provincial,,3,1969-03-23,,Deportes La Serena,Deportes Antofagasta,0,0,,,,,,,RSSSF,rsssf:chile69:165 solofutbol:1969_provincial:34,,
-1969-0068,1969,Provincial,,3,1969-03-23,,Santiago Wanderers,O'Higgins,0,2,,,,,,,RSSSF,rsssf:chile69:166 solofutbol:1969_provincial:42,,
-1969-0069,1969,Provincial,,3,1969-03-23,,Unión La Calera,Deportes Concepción,1,0,,,,,,,RSSSF,rsssf:chile69:167 solofutbol:1969_provincial:38,,
-1969-0070,1969,Provincial,,3,1969-03-23,,Huachipato,Everton de Viña del Mar,2,2,,,,,,,RSSSF,rsssf:chile69:168 solofutbol:1969_provincial:40,,
-1969-0071,1969,Provincial,,3,1969-03-23,,Deportes Temuco,Rangers de Talca,2,2,,,,,,,RSSSF,rsssf:chile69:169 solofutbol:1969_provincial:36,,
+1969-0053,1969,Metropolitano,,14,1969-05-31,,Santiago Morning,Magallanes,2,0,,,,,,,RSSSF,rsssf:chile69:116 solofutbol:1969_metropolitano:152,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Magallanes 0-2 Santiago Morning)
+1969-0054,1969,Metropolitano,,14,1969-05-31,,Audax Italiano,Unión Española,3,0,,,,,,,RSSSF,rsssf:chile69:117 solofutbol:1969_metropolitano:154,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión Española 0-3 Audax Italiano)
+1969-0055,1969,Metropolitano,,14,1969-06-01,,Universidad de Chile,Universidad Católica,1,0,,,,,,,RSSSF,rsssf:chile69:118 solofutbol:1969_metropolitano:156,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad Católica 0-1 Universidad de Chile)
+1969-0056,1969,Metropolitano,,14,1969-06-01,,Colo Colo,Palestino,1,0,,,,,,,RSSSF,rsssf:chile69:119 solofutbol:1969_metropolitano:158,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 0-1 Colo Colo)
+1969-0057,1969,Provincial,,1,1969-03-09,,Deportes Concepción,Deportes La Serena,0,0,,,,,,,RSSSF,rsssf:chile69:151 solofutbol:1969_provincial:12,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes La Serena 0-0 Deportes Concepción)
+1969-0058,1969,Provincial,,1,1969-03-09,,Unión La Calera,Santiago Wanderers,1,0,,,,,,,RSSSF,rsssf:chile69:152 solofutbol:1969_provincial:14,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 0-1 Unión La Calera)
+1969-0059,1969,Provincial,,1,1969-03-09,,Everton de Viña del Mar,Rangers de Talca,0,1,,,,,,,RSSSF,rsssf:chile69:153 solofutbol:1969_provincial:16,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 1-0 Everton de Viña del Mar)
+1969-0060,1969,Provincial,,1,1969-03-09,,Deportes Antofagasta,Huachipato,2,1,,,,,,,RSSSF,rsssf:chile69:154 solofutbol:1969_provincial:10,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Huachipato 1-2 Deportes Antofagasta)
+1969-0061,1969,Provincial,,1,1969-03-08,,O'Higgins,Deportes Temuco,1,1,,,,,,,RSSSF,rsssf:chile69:155 solofutbol:1969_provincial:8,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Temuco 1-1 O'Higgins)
+1969-0062,1969,Provincial,,2,1969-03-16,,Deportes Temuco,Deportes Antofagasta,3,1,,,,,,,RSSSF,rsssf:chile69:158 solofutbol:1969_provincial:21,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Antofagasta 1-3 Deportes Temuco)
+1969-0063,1969,Provincial,,2,1969-03-16,,Unión La Calera,Everton de Viña del Mar,0,2,,,,,,,RSSSF,rsssf:chile69:159 solofutbol:1969_provincial:25,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Everton de Viña del Mar 2-0 Unión La Calera)
+1969-0064,1969,Provincial,,2,1969-03-16,,Deportes La Serena,O'Higgins,2,1,,,,,,,RSSSF,rsssf:chile69:160 solofutbol:1969_provincial:23,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (O'Higgins 1-2 Deportes La Serena)
+1969-0065,1969,Provincial,,2,1969-03-16,,Huachipato,Rangers de Talca,0,0,,,,,,,RSSSF,rsssf:chile69:161 solofutbol:1969_provincial:27,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 0-0 Huachipato)
+1969-0066,1969,Provincial,,2,1969-04-23,,Santiago Wanderers,Deportes Concepción,2,2,,,,,,,RSSSF,rsssf:chile69:162 solofutbol:1969_provincial:29,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Concepción 2-2 Santiago Wanderers)
+1969-0067,1969,Provincial,,3,1969-03-23,,Deportes Antofagasta,Deportes La Serena,0,0,,,,,,,RSSSF,rsssf:chile69:165 solofutbol:1969_provincial:34,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes La Serena 0-0 Deportes Antofagasta)
+1969-0068,1969,Provincial,,3,1969-03-23,,O'Higgins,Santiago Wanderers,2,0,,,,,,,RSSSF,rsssf:chile69:166 solofutbol:1969_provincial:42,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 0-2 O'Higgins)
+1969-0069,1969,Provincial,,3,1969-03-23,,Deportes Concepción,Unión La Calera,0,1,,,,,,,RSSSF,rsssf:chile69:167 solofutbol:1969_provincial:38,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 1-0 Deportes Concepción)
+1969-0070,1969,Provincial,,3,1969-03-23,,Everton de Viña del Mar,Huachipato,2,2,,,,,,,RSSSF,rsssf:chile69:168 solofutbol:1969_provincial:40,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Huachipato 2-2 Everton de Viña del Mar)
+1969-0071,1969,Provincial,,3,1969-03-23,,Rangers de Talca,Deportes Temuco,2,2,,,,,,,RSSSF,rsssf:chile69:169 solofutbol:1969_provincial:36,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Temuco 2-2 Rangers de Talca)
 1969-0072,1969,Provincial,,4,1969-03-30,,Deportes La Serena,Rangers de Talca,2,3,,,,,,,RSSSF,rsssf:chile69:172 solofutbol:1969_provincial:51,,
 1969-0073,1969,Provincial,,4,1969-03-30,,Santiago Wanderers,Deportes Antofagasta,3,2,,,,,,,RSSSF,rsssf:chile69:173 solofutbol:1969_provincial:47,,
 1969-0074,1969,Provincial,,4,1969-03-30,,Unión La Calera,O'Higgins,0,0,,,,,,,RSSSF,rsssf:chile69:174 solofutbol:1969_provincial:53,,
 1969-0075,1969,Provincial,,4,1969-03-30,,Deportes Concepción,Everton de Viña del Mar,1,0,,,,,,,RSSSF,rsssf:chile69:175 solofutbol:1969_provincial:49,,
 1969-0076,1969,Provincial,,4,1969-03-30,,Deportes Temuco,Huachipato,1,3,,,,,,,RSSSF,rsssf:chile69:176 solofutbol:1969_provincial:55,,
-1969-0077,1969,Provincial,,5,1969-04-06,,Deportes La Serena,Huachipato,1,0,,,,,,,RSSSF,rsssf:chile69:179 solofutbol:1969_provincial:66,,
-1969-0078,1969,Provincial,,5,1969-04-03,,Santiago Wanderers,Rangers de Talca,0,0,,,,,,,RSSSF,rsssf:chile69:180 solofutbol:1969_provincial:60,,
-1969-0079,1969,Provincial,,5,1969-04-06,,Unión La Calera,Deportes Antofagasta,2,0,,,,,,,RSSSF,rsssf:chile69:181 solofutbol:1969_provincial:64,,
-1969-0080,1969,Provincial,,5,1969-04-06,,Deportes Concepción,O'Higgins,1,1,,,,,,,RSSSF,rsssf:chile69:182 solofutbol:1969_provincial:62,,
-1969-0081,1969,Provincial,,5,1969-04-06,,Deportes Temuco,Everton de Viña del Mar,0,2,,,,,,,RSSSF,rsssf:chile69:183 solofutbol:1969_provincial:68,,
-1969-0082,1969,Provincial,,6,1969-04-13,,Deportes Antofagasta,Deportes Concepción,0,1,,,,,,,RSSSF,rsssf:chile69:186 solofutbol:1969_provincial:77,,
-1969-0083,1969,Provincial,,6,1969-04-13,,Everton de Viña del Mar,O'Higgins,3,3,,,,,,,RSSSF,rsssf:chile69:187 solofutbol:1969_provincial:81,,
-1969-0084,1969,Provincial,,6,1969-04-13,,Rangers de Talca,Unión La Calera,1,1,,,,,,,RSSSF,rsssf:chile69:188 solofutbol:1969_provincial:73,,
-1969-0085,1969,Provincial,,6,1969-04-13,,Huachipato,Santiago Wanderers,2,2,,,,,,,RSSSF,rsssf:chile69:189 solofutbol:1969_provincial:79,,
-1969-0086,1969,Provincial,,6,1969-04-13,,Deportes Temuco,Deportes La Serena,0,1,,,,,,,RSSSF,rsssf:chile69:190 solofutbol:1969_provincial:75,,
-1969-0087,1969,Provincial,,7,1969-04-30,,Deportes La Serena,Everton de Viña del Mar,1,1,,,,,,,RSSSF,rsssf:chile69:193 solofutbol:1969_provincial:94,,
-1969-0088,1969,Provincial,,7,1969-04-30,,Santiago Wanderers,Deportes Temuco,2,1,,,,,,,RSSSF,rsssf:chile69:194 solofutbol:1969_provincial:88,,
-1969-0089,1969,Provincial,,7,1969-04-30,,Unión La Calera,Huachipato,0,2,,,,,,,RSSSF,rsssf:chile69:195 solofutbol:1969_provincial:92,,
-1969-0090,1969,Provincial,,7,1969-04-30,,O'Higgins,Deportes Antofagasta,2,1,,,,,,,RSSSF,rsssf:chile69:196 solofutbol:1969_provincial:90,,
-1969-0091,1969,Provincial,,7,1969-04-20,,Deportes Concepción,Rangers de Talca,0,1,,,,,,,RSSSF,rsssf:chile69:197 solofutbol:1969_provincial:86,,
-1969-0092,1969,Provincial,,8,1969-04-27,,Deportes La Serena,Santiago Wanderers,0,0,,,,,,,RSSSF,rsssf:chile69:200 solofutbol:1969_provincial:101,,
-1969-0093,1969,Provincial,,8,1969-04-27,,Everton de Viña del Mar,Deportes Antofagasta,2,1,,,,,,,RSSSF,rsssf:chile69:201 solofutbol:1969_provincial:103,,
-1969-0094,1969,Provincial,,8,1969-04-27,,Rangers de Talca,O'Higgins,3,3,,,,,,,RSSSF,rsssf:chile69:202 solofutbol:1969_provincial:99,,
-1969-0095,1969,Provincial,,8,1969-04-27,,Huachipato,Deportes Concepción,0,1,,,,,,,RSSSF,rsssf:chile69:203 solofutbol:1969_provincial:107,,
-1969-0096,1969,Provincial,,8,1969-04-27,,Deportes Temuco,Unión La Calera,1,1,,,,,,,RSSSF,rsssf:chile69:204 solofutbol:1969_provincial:105,,
-1969-0097,1969,Provincial,,9,1969-05-01,,Deportes Antofagasta,Rangers de Talca,1,2,,,,,,,RSSSF,rsssf:chile69:207 solofutbol:1969_provincial:112,,
+1969-0077,1969,Provincial,,5,1969-04-06,,Huachipato,Deportes La Serena,0,1,,,,,,,RSSSF,rsssf:chile69:179 solofutbol:1969_provincial:66,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes La Serena 1-0 Huachipato)
+1969-0078,1969,Provincial,,5,1969-04-03,,Rangers de Talca,Santiago Wanderers,0,0,,,,,,,RSSSF,rsssf:chile69:180 solofutbol:1969_provincial:60,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 0-0 Rangers de Talca)
+1969-0079,1969,Provincial,,5,1969-04-06,,Deportes Antofagasta,Unión La Calera,0,2,,,,,,,RSSSF,rsssf:chile69:181 solofutbol:1969_provincial:64,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 2-0 Deportes Antofagasta)
+1969-0080,1969,Provincial,,5,1969-04-06,,O'Higgins,Deportes Concepción,1,1,,,,,,,RSSSF,rsssf:chile69:182 solofutbol:1969_provincial:62,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Concepción 1-1 O'Higgins)
+1969-0081,1969,Provincial,,5,1969-04-06,,Everton de Viña del Mar,Deportes Temuco,2,0,,,,,,,RSSSF,rsssf:chile69:183 solofutbol:1969_provincial:68,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Temuco 0-2 Everton de Viña del Mar)
+1969-0082,1969,Provincial,,6,1969-04-13,,Deportes Concepción,Deportes Antofagasta,1,0,,,,,,,RSSSF,rsssf:chile69:186 solofutbol:1969_provincial:77,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Antofagasta 0-1 Deportes Concepción)
+1969-0083,1969,Provincial,,6,1969-04-13,,O'Higgins,Everton de Viña del Mar,3,3,,,,,,,RSSSF,rsssf:chile69:187 solofutbol:1969_provincial:81,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Everton de Viña del Mar 3-3 O'Higgins)
+1969-0084,1969,Provincial,,6,1969-04-13,,Unión La Calera,Rangers de Talca,1,1,,,,,,,RSSSF,rsssf:chile69:188 solofutbol:1969_provincial:73,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 1-1 Unión La Calera)
+1969-0085,1969,Provincial,,6,1969-04-13,,Santiago Wanderers,Huachipato,2,2,,,,,,,RSSSF,rsssf:chile69:189 solofutbol:1969_provincial:79,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Huachipato 2-2 Santiago Wanderers)
+1969-0086,1969,Provincial,,6,1969-04-13,,Deportes La Serena,Deportes Temuco,1,0,,,,,,,RSSSF,rsssf:chile69:190 solofutbol:1969_provincial:75,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Temuco 0-1 Deportes La Serena)
+1969-0087,1969,Provincial,,7,1969-04-30,,Everton de Viña del Mar,Deportes La Serena,1,1,,,,,,,RSSSF,rsssf:chile69:193 solofutbol:1969_provincial:94,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes La Serena 1-1 Everton de Viña del Mar)
+1969-0088,1969,Provincial,,7,1969-04-30,,Deportes Temuco,Santiago Wanderers,1,2,,,,,,,RSSSF,rsssf:chile69:194 solofutbol:1969_provincial:88,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 2-1 Deportes Temuco)
+1969-0089,1969,Provincial,,7,1969-04-30,,Huachipato,Unión La Calera,2,0,,,,,,,RSSSF,rsssf:chile69:195 solofutbol:1969_provincial:92,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 0-2 Huachipato)
+1969-0090,1969,Provincial,,7,1969-04-30,,Deportes Antofagasta,O'Higgins,1,2,,,,,,,RSSSF,rsssf:chile69:196 solofutbol:1969_provincial:90,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (O'Higgins 2-1 Deportes Antofagasta)
+1969-0091,1969,Provincial,,7,1969-04-20,,Rangers de Talca,Deportes Concepción,1,0,,,,,,,RSSSF,rsssf:chile69:197 solofutbol:1969_provincial:86,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Concepción 0-1 Rangers de Talca)
+1969-0092,1969,Provincial,,8,1969-04-27,,Santiago Wanderers,Deportes La Serena,0,0,,,,,,,RSSSF,rsssf:chile69:200 solofutbol:1969_provincial:101,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes La Serena 0-0 Santiago Wanderers)
+1969-0093,1969,Provincial,,8,1969-04-27,,Deportes Antofagasta,Everton de Viña del Mar,1,2,,,,,,,RSSSF,rsssf:chile69:201 solofutbol:1969_provincial:103,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Everton de Viña del Mar 2-1 Deportes Antofagasta)
+1969-0094,1969,Provincial,,8,1969-04-27,,O'Higgins,Rangers de Talca,3,3,,,,,,,RSSSF,rsssf:chile69:202 solofutbol:1969_provincial:99,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 3-3 O'Higgins)
+1969-0095,1969,Provincial,,8,1969-04-27,,Deportes Concepción,Huachipato,1,0,,,,,,,RSSSF,rsssf:chile69:203 solofutbol:1969_provincial:107,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Huachipato 0-1 Deportes Concepción)
+1969-0096,1969,Provincial,,8,1969-04-27,,Unión La Calera,Deportes Temuco,1,1,,,,,,,RSSSF,rsssf:chile69:204 solofutbol:1969_provincial:105,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Temuco 1-1 Unión La Calera)
+1969-0097,1969,Provincial,,9,1969-05-01,,Rangers de Talca,Deportes Antofagasta,2,1,,,,,,,RSSSF,rsssf:chile69:207 solofutbol:1969_provincial:112,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Antofagasta 1-2 Rangers de Talca)
 1969-0098,1969,Provincial,,9,1969-05-01,,Everton de Viña del Mar,Santiago Wanderers,4,3,,,,,,,RSSSF,rsssf:chile69:208 solofutbol:1969_provincial:114,,
-1969-0099,1969,Provincial,,9,1969-05-01,,Unión La Calera,Deportes La Serena,1,1,,,,,,,RSSSF,rsssf:chile69:209 solofutbol:1969_provincial:116,,
-1969-0100,1969,Provincial,,9,1969-05-01,,O'Higgins,Huachipato,1,3,,,,,,,RSSSF,rsssf:chile69:210 solofutbol:1969_provincial:118,,
-1969-0101,1969,Provincial,,9,1969-05-01,,Deportes Concepción,Deportes Temuco,1,3,,,,,,,RSSSF,rsssf:chile69:211 solofutbol:1969_provincial:120,,
-1969-0102,1969,Provincial,,10,1969-05-04,,Deportes Concepción,Deportes La Serena,0,0,,,,,,,RSSSF,rsssf:chile69:214 solofutbol:1969_provincial:127,,
-1969-0103,1969,Provincial,,10,1969-05-04,,Unión La Calera,Santiago Wanderers,2,2,,,,,,,RSSSF,rsssf:chile69:215 solofutbol:1969_provincial:131,,
-1969-0104,1969,Provincial,,10,1969-05-04,,Everton de Viña del Mar,Rangers de Talca,3,1,,,,,,,RSSSF,rsssf:chile69:216 solofutbol:1969_provincial:125,,
-1969-0105,1969,Provincial,,10,1969-05-04,,Deportes Antofagasta,Huachipato,1,1,,,,,,,RSSSF,rsssf:chile69:217 solofutbol:1969_provincial:133,,
-1969-0106,1969,Provincial,,10,1969-05-04,,O'Higgins,Deportes Temuco,1,2,,,,,,,RSSSF,rsssf:chile69:218 solofutbol:1969_provincial:129,,
-1969-0107,1969,Provincial,,11,1969-05-11,,Deportes Temuco,Deportes Antofagasta,1,1,,,,,,,RSSSF,rsssf:chile69:221 solofutbol:1969_provincial:144,,
-1969-0108,1969,Provincial,,11,1969-05-11,,Unión La Calera,Everton de Viña del Mar,3,1,,,,,,,RSSSF,rsssf:chile69:222 solofutbol:1969_provincial:140,,
-1969-0109,1969,Provincial,,11,1969-05-11,,Deportes La Serena,O'Higgins,3,2,,,,,,,RSSSF,rsssf:chile69:223 solofutbol:1969_provincial:138,,
-1969-0110,1969,Provincial,,11,1969-05-11,,Huachipato,Rangers de Talca,1,1,,,,,,,RSSSF,rsssf:chile69:224 solofutbol:1969_provincial:142,,
-1969-0111,1969,Provincial,,11,1969-05-11,,Santiago Wanderers,Deportes Concepción,1,2,,,,,,,RSSSF,rsssf:chile69:225 solofutbol:1969_provincial:146,,
-1969-0112,1969,Provincial,,12,1969-05-18,,Deportes Antofagasta,Deportes La Serena,2,0,,,,,,,RSSSF,rsssf:chile69:228 solofutbol:1969_provincial:153,,
-1969-0113,1969,Provincial,,12,1969-05-18,,O'Higgins,Santiago Wanderers,1,1,,,,,,,RSSSF,rsssf:chile69:229 solofutbol:1969_provincial:157,,
-1969-0114,1969,Provincial,,12,1969-05-18,,Deportes Concepción,Unión La Calera,0,2,,,,,,,RSSSF,rsssf:chile69:230 solofutbol:1969_provincial:151,,
-1969-0115,1969,Provincial,,12,1969-05-18,,Everton de Viña del Mar,Huachipato,1,1,,,,,,,RSSSF,rsssf:chile69:231 solofutbol:1969_provincial:159,,
-1969-0116,1969,Provincial,,12,1969-05-18,,Rangers de Talca,Deportes Temuco,0,2,,,,,,,RSSSF,rsssf:chile69:232 solofutbol:1969_provincial:155,,
-1969-0117,1969,Provincial,,13,1969-05-21,,Rangers de Talca,Deportes La Serena,3,5,,,,,,,RSSSF,rsssf:chile69:235 solofutbol:1969_provincial:164,,
+1969-0099,1969,Provincial,,9,1969-05-01,,Deportes La Serena,Unión La Calera,1,1,,,,,,,RSSSF,rsssf:chile69:209 solofutbol:1969_provincial:116,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 1-1 Deportes La Serena)
+1969-0100,1969,Provincial,,9,1969-05-01,,Huachipato,O'Higgins,3,1,,,,,,,RSSSF,rsssf:chile69:210 solofutbol:1969_provincial:118,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (O'Higgins 1-3 Huachipato)
+1969-0101,1969,Provincial,,9,1969-05-01,,Deportes Temuco,Deportes Concepción,3,1,,,,,,,RSSSF,rsssf:chile69:211 solofutbol:1969_provincial:120,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Concepción 1-3 Deportes Temuco)
+1969-0102,1969,Provincial,,10,1969-05-04,,Deportes La Serena,Deportes Concepción,0,0,,,,,,,RSSSF,rsssf:chile69:214 solofutbol:1969_provincial:127,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Concepción 0-0 Deportes La Serena)
+1969-0103,1969,Provincial,,10,1969-05-04,,Santiago Wanderers,Unión La Calera,2,2,,,,,,,RSSSF,rsssf:chile69:215 solofutbol:1969_provincial:131,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 2-2 Santiago Wanderers)
+1969-0104,1969,Provincial,,10,1969-05-04,,Rangers de Talca,Everton de Viña del Mar,1,3,,,,,,,RSSSF,rsssf:chile69:216 solofutbol:1969_provincial:125,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Everton de Viña del Mar 3-1 Rangers de Talca)
+1969-0105,1969,Provincial,,10,1969-05-04,,Huachipato,Deportes Antofagasta,1,1,,,,,,,RSSSF,rsssf:chile69:217 solofutbol:1969_provincial:133,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Antofagasta 1-1 Huachipato)
+1969-0106,1969,Provincial,,10,1969-05-04,,Deportes Temuco,O'Higgins,2,1,,,,,,,RSSSF,rsssf:chile69:218 solofutbol:1969_provincial:129,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (O'Higgins 1-2 Deportes Temuco)
+1969-0107,1969,Provincial,,11,1969-05-11,,Deportes Antofagasta,Deportes Temuco,1,1,,,,,,,RSSSF,rsssf:chile69:221 solofutbol:1969_provincial:144,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Temuco 1-1 Deportes Antofagasta)
+1969-0108,1969,Provincial,,11,1969-05-11,,Everton de Viña del Mar,Unión La Calera,1,3,,,,,,,RSSSF,rsssf:chile69:222 solofutbol:1969_provincial:140,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 3-1 Everton de Viña del Mar)
+1969-0109,1969,Provincial,,11,1969-05-11,,O'Higgins,Deportes La Serena,2,3,,,,,,,RSSSF,rsssf:chile69:223 solofutbol:1969_provincial:138,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes La Serena 3-2 O'Higgins)
+1969-0110,1969,Provincial,,11,1969-05-11,,Rangers de Talca,Huachipato,1,1,,,,,,,RSSSF,rsssf:chile69:224 solofutbol:1969_provincial:142,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Huachipato 1-1 Rangers de Talca)
+1969-0111,1969,Provincial,,11,1969-05-11,,Deportes Concepción,Santiago Wanderers,2,1,,,,,,,RSSSF,rsssf:chile69:225 solofutbol:1969_provincial:146,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 1-2 Deportes Concepción)
+1969-0112,1969,Provincial,,12,1969-05-18,,Deportes La Serena,Deportes Antofagasta,0,2,,,,,,,RSSSF,rsssf:chile69:228 solofutbol:1969_provincial:153,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Antofagasta 2-0 Deportes La Serena)
+1969-0113,1969,Provincial,,12,1969-05-18,,Santiago Wanderers,O'Higgins,1,1,,,,,,,RSSSF,rsssf:chile69:229 solofutbol:1969_provincial:157,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (O'Higgins 1-1 Santiago Wanderers)
+1969-0114,1969,Provincial,,12,1969-05-18,,Unión La Calera,Deportes Concepción,2,0,,,,,,,RSSSF,rsssf:chile69:230 solofutbol:1969_provincial:151,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Concepción 0-2 Unión La Calera)
+1969-0115,1969,Provincial,,12,1969-05-18,,Huachipato,Everton de Viña del Mar,1,1,,,,,,,RSSSF,rsssf:chile69:231 solofutbol:1969_provincial:159,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Everton de Viña del Mar 1-1 Huachipato)
+1969-0116,1969,Provincial,,12,1969-05-18,,Deportes Temuco,Rangers de Talca,2,0,,,,,,,RSSSF,rsssf:chile69:232 solofutbol:1969_provincial:155,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 0-2 Deportes Temuco)
+1969-0117,1969,Provincial,,13,1969-05-21,,Deportes La Serena,Rangers de Talca,5,3,,,,,,,RSSSF,rsssf:chile69:235 solofutbol:1969_provincial:164,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 3-5 Deportes La Serena)
 1969-0118,1969,Provincial,,13,1969-05-21,,Deportes Antofagasta,Santiago Wanderers,2,2,,,,,,,RSSSF,rsssf:chile69:236 solofutbol:1969_provincial:170,,
 1969-0119,1969,Provincial,,13,1969-05-21,,O'Higgins,Unión La Calera,1,1,,,,,,,RSSSF,rsssf:chile69:237 solofutbol:1969_provincial:168,,
 1969-0120,1969,Provincial,,13,1969-05-21,,Everton de Viña del Mar,Deportes Concepción,4,1,,,,,,,RSSSF,rsssf:chile69:238 solofutbol:1969_provincial:166,,
 1969-0121,1969,Provincial,,13,1969-05-21,,Huachipato,Deportes Temuco,1,1,,,,,,,RSSSF,rsssf:chile69:239 solofutbol:1969_provincial:172,,
-1969-0122,1969,Provincial,,14,1969-05-25,,Huachipato,Deportes La Serena,2,1,,,,,,,RSSSF,rsssf:chile69:242 solofutbol:1969_provincial:181,,
-1969-0123,1969,Provincial,,14,1969-05-25,,Rangers de Talca,Santiago Wanderers,1,1,,,,,,,RSSSF,rsssf:chile69:243 solofutbol:1969_provincial:183,,
-1969-0124,1969,Provincial,,14,1969-05-25,,Deportes Antofagasta,Unión La Calera,1,3,,,,,,,RSSSF,rsssf:chile69:244 solofutbol:1969_provincial:177,,
-1969-0125,1969,Provincial,,14,1969-05-25,,O'Higgins,Deportes Concepción,2,1,,,,,,,RSSSF,rsssf:chile69:245 solofutbol:1969_provincial:179,,
-1969-0126,1969,Provincial,,14,1969-05-25,,Everton de Viña del Mar,Deportes Temuco,2,3,,,,,,,RSSSF,rsssf:chile69:246 solofutbol:1969_provincial:185,,
-1969-0127,1969,Provincial,,15,1969-06-01,,Deportes Concepción,Deportes Antofagasta,2,3,,,,,,,RSSSF,rsssf:chile69:249 solofutbol:1969_provincial:198,,
-1969-0128,1969,Provincial,,15,1969-06-01,,O'Higgins,Everton de Viña del Mar,1,1,,,,,,,RSSSF,rsssf:chile69:250 solofutbol:1969_provincial:194,,
-1969-0129,1969,Provincial,,15,1969-06-01,,Unión La Calera,Rangers de Talca,0,1,,,,,,,RSSSF,rsssf:chile69:251 solofutbol:1969_provincial:190,,
-1969-0130,1969,Provincial,,15,1969-06-01,,Santiago Wanderers,Huachipato,1,2,,,,,,,RSSSF,rsssf:chile69:252 solofutbol:1969_provincial:196,,
-1969-0131,1969,Provincial,,15,1969-06-01,,Deportes La Serena,Deportes Temuco,1,4,,,,,,,RSSSF,rsssf:chile69:253 solofutbol:1969_provincial:192,,
-1969-0132,1969,Provincial,,16,1969-06-08,,Everton de Viña del Mar,Deportes La Serena,1,1,,,,,,,RSSSF,rsssf:chile69:256 solofutbol:1969_provincial:207,,
-1969-0133,1969,Provincial,,16,1969-06-29,,Deportes Temuco,Santiago Wanderers,3,2,,,,,,,RSSSF,rsssf:chile69:257 solofutbol:1969_provincial:211,,
-1969-0134,1969,Provincial,,16,1969-06-08,,Huachipato,Unión La Calera,0,1,,,,,,,RSSSF,rsssf:chile69:258 solofutbol:1969_provincial:203,,
-1969-0135,1969,Provincial,,16,1969-06-08,,Deportes Antofagasta,O'Higgins,0,0,,,,,,,RSSSF,rsssf:chile69:259 solofutbol:1969_provincial:209,,
-1969-0136,1969,Provincial,,16,1969-06-08,,Rangers de Talca,Deportes Concepción,0,0,,,,,,,RSSSF,rsssf:chile69:260 solofutbol:1969_provincial:205,,
-1969-0137,1969,Provincial,,17,1969-06-15,,Santiago Wanderers,Deportes La Serena,1,0,,,,,,,RSSSF,rsssf:chile69:263 solofutbol:1969_provincial:225,,
-1969-0138,1969,Provincial,,17,1969-06-15,,Deportes Antofagasta,Everton de Viña del Mar,1,5,,,,,,,RSSSF,rsssf:chile69:264 solofutbol:1969_provincial:219,,
-1969-0139,1969,Provincial,,17,1969-06-15,,O'Higgins,Rangers de Talca,0,1,,,,,,,RSSSF,rsssf:chile69:265 solofutbol:1969_provincial:221,,
-1969-0140,1969,Provincial,,17,1969-06-15,,Deportes Concepción,Huachipato,1,3,,,,,,,RSSSF,rsssf:chile69:266 solofutbol:1969_provincial:223,,
-1969-0141,1969,Provincial,,17,1969-06-15,,Unión La Calera,Deportes Temuco,0,4,,,,,,,RSSSF,rsssf:chile69:267 solofutbol:1969_provincial:216,,
-1969-0142,1969,Provincial,,18,1969-06-22,,Rangers de Talca,Deportes Antofagasta,4,1,,,,,,,RSSSF,rsssf:chile69:270 solofutbol:1969_provincial:230,,
-1969-0143,1969,Provincial,,18,1969-06-22,,Santiago Wanderers,Everton de Viña del Mar,1,0,,,,,,,RSSSF,rsssf:chile69:271 solofutbol:1969_provincial:232,,
-1969-0144,1969,Provincial,,18,1969-06-22,,Deportes La Serena,Unión La Calera,3,2,,,,,,,RSSSF,rsssf:chile69:272 solofutbol:1969_provincial:236,,
-1969-0145,1969,Provincial,,18,1969-06-22,,Huachipato,O'Higgins,1,1,,,,,,,RSSSF,rsssf:chile69:273 solofutbol:1969_provincial:238,,
-1969-0146,1969,Provincial,,18,1969-06-22,,Deportes Temuco,Deportes Concepción,0,2,,,,,,,RSSSF,rsssf:chile69:274 solofutbol:1969_provincial:234,,
+1969-0122,1969,Provincial,,14,1969-05-25,,Deportes La Serena,Huachipato,1,2,,,,,,,RSSSF,rsssf:chile69:242 solofutbol:1969_provincial:181,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Huachipato 2-1 Deportes La Serena)
+1969-0123,1969,Provincial,,14,1969-05-25,,Santiago Wanderers,Rangers de Talca,1,1,,,,,,,RSSSF,rsssf:chile69:243 solofutbol:1969_provincial:183,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 1-1 Santiago Wanderers)
+1969-0124,1969,Provincial,,14,1969-05-25,,Unión La Calera,Deportes Antofagasta,3,1,,,,,,,RSSSF,rsssf:chile69:244 solofutbol:1969_provincial:177,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Antofagasta 1-3 Unión La Calera)
+1969-0125,1969,Provincial,,14,1969-05-25,,Deportes Concepción,O'Higgins,1,2,,,,,,,RSSSF,rsssf:chile69:245 solofutbol:1969_provincial:179,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (O'Higgins 2-1 Deportes Concepción)
+1969-0126,1969,Provincial,,14,1969-05-25,,Deportes Temuco,Everton de Viña del Mar,3,2,,,,,,,RSSSF,rsssf:chile69:246 solofutbol:1969_provincial:185,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Everton de Viña del Mar 2-3 Deportes Temuco)
+1969-0127,1969,Provincial,,15,1969-06-01,,Deportes Antofagasta,Deportes Concepción,3,2,,,,,,,RSSSF,rsssf:chile69:249 solofutbol:1969_provincial:198,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Concepción 2-3 Deportes Antofagasta)
+1969-0128,1969,Provincial,,15,1969-06-01,,Everton de Viña del Mar,O'Higgins,1,1,,,,,,,RSSSF,rsssf:chile69:250 solofutbol:1969_provincial:194,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (O'Higgins 1-1 Everton de Viña del Mar)
+1969-0129,1969,Provincial,,15,1969-06-01,,Rangers de Talca,Unión La Calera,1,0,,,,,,,RSSSF,rsssf:chile69:251 solofutbol:1969_provincial:190,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 0-1 Rangers de Talca)
+1969-0130,1969,Provincial,,15,1969-06-01,,Huachipato,Santiago Wanderers,2,1,,,,,,,RSSSF,rsssf:chile69:252 solofutbol:1969_provincial:196,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 1-2 Huachipato)
+1969-0131,1969,Provincial,,15,1969-06-01,,Deportes Temuco,Deportes La Serena,4,1,,,,,,,RSSSF,rsssf:chile69:253 solofutbol:1969_provincial:192,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes La Serena 1-4 Deportes Temuco)
+1969-0132,1969,Provincial,,16,1969-06-08,,Deportes La Serena,Everton de Viña del Mar,1,1,,,,,,,RSSSF,rsssf:chile69:256 solofutbol:1969_provincial:207,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Everton de Viña del Mar 1-1 Deportes La Serena)
+1969-0133,1969,Provincial,,16,1969-06-29,,Santiago Wanderers,Deportes Temuco,2,3,,,,,,,RSSSF,rsssf:chile69:257 solofutbol:1969_provincial:211,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Temuco 3-2 Santiago Wanderers)
+1969-0134,1969,Provincial,,16,1969-06-08,,Unión La Calera,Huachipato,1,0,,,,,,,RSSSF,rsssf:chile69:258 solofutbol:1969_provincial:203,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Huachipato 0-1 Unión La Calera)
+1969-0135,1969,Provincial,,16,1969-06-08,,O'Higgins,Deportes Antofagasta,0,0,,,,,,,RSSSF,rsssf:chile69:259 solofutbol:1969_provincial:209,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Antofagasta 0-0 O'Higgins)
+1969-0136,1969,Provincial,,16,1969-06-08,,Deportes Concepción,Rangers de Talca,0,0,,,,,,,RSSSF,rsssf:chile69:260 solofutbol:1969_provincial:205,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 0-0 Deportes Concepción)
+1969-0137,1969,Provincial,,17,1969-06-15,,Deportes La Serena,Santiago Wanderers,0,1,,,,,,,RSSSF,rsssf:chile69:263 solofutbol:1969_provincial:225,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 1-0 Deportes La Serena)
+1969-0138,1969,Provincial,,17,1969-06-15,,Everton de Viña del Mar,Deportes Antofagasta,5,1,,,,,,,RSSSF,rsssf:chile69:264 solofutbol:1969_provincial:219,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Antofagasta 1-5 Everton de Viña del Mar)
+1969-0139,1969,Provincial,,17,1969-06-15,,Rangers de Talca,O'Higgins,1,0,,,,,,,RSSSF,rsssf:chile69:265 solofutbol:1969_provincial:221,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (O'Higgins 0-1 Rangers de Talca)
+1969-0140,1969,Provincial,,17,1969-06-15,,Huachipato,Deportes Concepción,3,1,,,,,,,RSSSF,rsssf:chile69:266 solofutbol:1969_provincial:223,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Concepción 1-3 Huachipato)
+1969-0141,1969,Provincial,,17,1969-06-15,,Deportes Temuco,Unión La Calera,4,0,,,,,,,RSSSF,rsssf:chile69:267 solofutbol:1969_provincial:216,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 0-4 Deportes Temuco)
+1969-0142,1969,Provincial,,18,1969-06-22,,Deportes Antofagasta,Rangers de Talca,1,4,,,,,,,RSSSF,rsssf:chile69:270 solofutbol:1969_provincial:230,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 4-1 Deportes Antofagasta)
+1969-0143,1969,Provincial,,18,1969-06-22,,Everton de Viña del Mar,Santiago Wanderers,0,1,,,,,,,RSSSF,rsssf:chile69:271 solofutbol:1969_provincial:232,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 1-0 Everton de Viña del Mar)
+1969-0144,1969,Provincial,,18,1969-06-22,,Unión La Calera,Deportes La Serena,2,3,,,,,,,RSSSF,rsssf:chile69:272 solofutbol:1969_provincial:236,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes La Serena 3-2 Unión La Calera)
+1969-0145,1969,Provincial,,18,1969-06-22,,O'Higgins,Huachipato,1,1,,,,,,,RSSSF,rsssf:chile69:273 solofutbol:1969_provincial:238,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Huachipato 1-1 O'Higgins)
+1969-0146,1969,Provincial,,18,1969-06-22,,Deportes Concepción,Deportes Temuco,2,0,,,,,,,RSSSF,rsssf:chile69:274 solofutbol:1969_provincial:234,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Temuco 0-2 Deportes Concepción)
 1969-0147,1969,Desempate do rebaixamento,,,,,Magallanes,Santiago Morning,4,1,,,,,,,RSSSF,rsssf:chile69:603,,
 1969-0148,1969,Desempate do rebaixamento,,,,,Santiago Morning,Magallanes,1,2,,,,,,,RSSSF,rsssf:chile69:604,,
 1969-0149,1969,Nacional,A,1,,,Colo Colo,Magallanes,2,1,,,,,,,RSSSF,rsssf:chile69:323,,
@@ -6302,76 +6302,76 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1969-0309,1969,Nacional,B,18,,,Universidad de Chile,Universidad Católica,4,2,,,,,,,RSSSF,rsssf:chile69:569,,
 1969-0310,1969,Nacional,,18,,,Deportes Concepción,Magallanes,2,0,,,,,,,RSSSF,rsssf:chile69:571,,
 1969-0311,1969,Fase final,,1,1970-01-03,,Colo Colo,Deportes Temuco,0,0,,,,,,,RSSSF,rsssf:chile69:621 ogol:8308596,,
-1969-0312,1969,Fase final,,1,1969-12-20,,Unión Española,Universidad de Chile,0,2,,,,,,,RSSSF,rsssf:chile69:622 solofutbol:1969_liguilla_final:8,,
-1969-0313,1969,Fase final,,1,1970-01-03,,Santiago Wanderers,Rangers de Talca,1,2,,,,,,,RSSSF,rsssf:chile69:623 solofutbol:1969_liguilla_final:22,,
-1969-0314,1969,Fase final,,2,1969-12-23,,Santiago Wanderers,Deportes Temuco,0,3,,,,,,,RSSSF,rsssf:chile69:626 ogol:8308589,,"data do ogol, que traz o jogo com o mando trocado (Green Cross 3-0 Santiago Wanderers)"
+1969-0312,1969,Fase final,,1,1969-12-20,,Universidad de Chile,Unión Española,2,0,,,,,,,RSSSF,rsssf:chile69:622 solofutbol:1969_liguilla_final:8,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión Española 0-2 Universidad de Chile)
+1969-0313,1969,Fase final,,1,1970-01-03,,Rangers de Talca,Santiago Wanderers,2,1,,,,,,,RSSSF,rsssf:chile69:623 solofutbol:1969_liguilla_final:22,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 1-2 Rangers de Talca)
+1969-0314,1969,Fase final,,2,1969-12-23,,Deportes Temuco,Santiago Wanderers,3,0,,,,,,,RSSSF,rsssf:chile69:626 ogol:8308589 solofutbol:1969_liguilla_final:10,,"data do ogol, que traz o mesmo mando do solofutbol.cl (Green Cross 3-0 Santiago Wanderers); mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 0-3 Deportes Temuco)"
 1969-0315,1969,Fase final,,2,1969-12-27,,Colo Colo,Universidad de Chile,2,2,,,,,,,RSSSF,rsssf:chile69:627 ogol:8308592,,
 1969-0316,1969,Fase final,,2,1970-01-10,,Unión Española,Rangers de Talca,2,2,,,,,,,RSSSF,rsssf:chile69:628 ogol:8308599,,
 1969-0317,1969,Fase final,,3,1969-12-30,,Unión Española,Deportes Temuco,0,2,,,,,,,RSSSF,rsssf:chile69:631 ogol:8308593,,
-1969-0318,1969,Fase final,,3,1969-12-17,,Santiago Wanderers,Colo Colo,1,2,,,,,,,RSSSF,rsssf:chile69:632 solofutbol:1969_liguilla_final:4,,
+1969-0318,1969,Fase final,,3,1969-12-17,,Colo Colo,Santiago Wanderers,2,1,,,,,,,RSSSF,rsssf:chile69:632 solofutbol:1969_liguilla_final:4,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 1-2 Colo Colo)
 1969-0319,1969,Fase final,,3,1969-12-30,,Universidad de Chile,Rangers de Talca,3,1,,,,,,,RSSSF,rsssf:chile69:633 ogol:8308594,,
 1969-0320,1969,Fase final,,4,1969-12-20,,Rangers de Talca,Deportes Temuco,3,1,,,,,,,RSSSF,rsssf:chile69:636 ogol:8308587,,
 1969-0321,1969,Fase final,,4,1970-01-07,,Universidad de Chile,Santiago Wanderers,2,1,,,,,,,RSSSF,rsssf:chile69:637 ogol:8308597,,
-1969-0322,1969,Fase final,,4,1970-01-07,,Colo Colo,Unión Española,3,5,,,,,,,RSSSF,rsssf:chile69:638 solofutbol:1969_liguilla_final:28,,
+1969-0322,1969,Fase final,,4,1970-01-07,,Unión Española,Colo Colo,5,3,,,,,,,RSSSF,rsssf:chile69:638 solofutbol:1969_liguilla_final:28,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Colo Colo 3-5 Unión Española)
 1969-0323,1969,Fase final,,5,1970-01-10,,Universidad de Chile,Deportes Temuco,1,0,,,,,,,RSSSF,rsssf:chile69:641 ogol:8308600,,
-1969-0324,1969,Fase final,,5,1969-12-27,,Santiago Wanderers,Unión Española,2,3,,,,,,,RSSSF,rsssf:chile69:642 solofutbol:1969_liguilla_final:14,,
+1969-0324,1969,Fase final,,5,1969-12-27,,Unión Española,Santiago Wanderers,3,2,,,,,,,RSSSF,rsssf:chile69:642 solofutbol:1969_liguilla_final:14,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 2-3 Unión Española)
 1969-0325,1969,Fase final,,5,1969-12-23,,Rangers de Talca,Colo Colo,2,1,,,,,,,RSSSF,rsssf:chile69:643 solofutbol:1969_liguilla_final:12,,
-1970-0001,1970,Metropolitano,,1,1970-04-11,,Universidad de Chile,Palestino,4,4,,,,,,,RSSSF,rsssf:chile70:38 solofutbol:1970_metropolitano:10,,
+1970-0001,1970,Metropolitano,,1,1970-04-11,,Palestino,Universidad de Chile,4,4,,,,,,,RSSSF,rsssf:chile70:38 solofutbol:1970_metropolitano:10,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad de Chile 4-4 Palestino)
 1970-0002,1970,Metropolitano,,1,1970-04-11,,Unión Española,Audax Italiano,2,0,,,,,,,RSSSF,rsssf:chile70:39 solofutbol:1970_metropolitano:8,,
 1970-0003,1970,Metropolitano,,1,1970-04-12,,Magallanes,O'Higgins,0,3,,,,,,,RSSSF,rsssf:chile70:40 solofutbol:1970_metropolitano:12,,
 1970-0004,1970,Metropolitano,,1,1970-04-12,,Universidad Católica,Colo Colo,1,0,,,,,,,RSSSF,rsssf:chile70:41 solofutbol:1970_metropolitano:14,,
 1970-0005,1970,Metropolitano,,2,1970-04-18,,Audax Italiano,Palestino,4,1,,,,,,,RSSSF,rsssf:chile70:44 solofutbol:1970_metropolitano:19,,
-1970-0006,1970,Metropolitano,,2,1970-04-19,,Universidad Católica,Unión Española,2,4,,,,,,,RSSSF,rsssf:chile70:45 solofutbol:1970_metropolitano:23,,
+1970-0006,1970,Metropolitano,,2,1970-04-19,,Unión Española,Universidad Católica,4,2,,,,,,,RSSSF,rsssf:chile70:45 solofutbol:1970_metropolitano:23,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad Católica 2-4 Unión Española)
 1970-0007,1970,Metropolitano,,2,1970-04-18,,Universidad de Chile,O'Higgins,3,3,,,,,,,RSSSF,rsssf:chile70:46 solofutbol:1970_metropolitano:21,,
 1970-0008,1970,Metropolitano,,2,1970-04-18,,Colo Colo,Magallanes,2,2,,,,,,,RSSSF,rsssf:chile70:47 solofutbol:1970_metropolitano:25,,
 1970-0009,1970,Metropolitano,,3,1970-04-25,,Universidad Católica,Palestino,3,2,,,,,,,RSSSF,rsssf:chile70:50 solofutbol:1970_metropolitano:30,,
-1970-0010,1970,Metropolitano,,3,1970-04-26,,Universidad de Chile,Magallanes,1,2,,,,,,,RSSSF,rsssf:chile70:51 solofutbol:1970_metropolitano:32,,
+1970-0010,1970,Metropolitano,,3,1970-04-26,,Magallanes,Universidad de Chile,2,1,,,,,,,RSSSF,rsssf:chile70:51 solofutbol:1970_metropolitano:32,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad de Chile 1-2 Magallanes)
 1970-0011,1970,Metropolitano,,3,1970-04-26,,Unión Española,Colo Colo,2,1,,,,,,,RSSSF,rsssf:chile70:52 solofutbol:1970_metropolitano:34,,
 1970-0012,1970,Metropolitano,,3,1970-04-26,,O'Higgins,Audax Italiano,0,1,,,,,,,RSSSF,rsssf:chile70:53 solofutbol:1970_metropolitano:36,,
 1970-0013,1970,Metropolitano,,4,1970-05-02,,Universidad de Chile,Audax Italiano,3,1,,,,,,,RSSSF,rsssf:chile70:56 solofutbol:1970_metropolitano:41,,
-1970-0014,1970,Metropolitano,,4,1970-05-03,,Unión Española,Magallanes,0,0,,,,,,,RSSSF,rsssf:chile70:57 solofutbol:1970_metropolitano:45,,
-1970-0015,1970,Metropolitano,,4,1970-05-03,,Palestino,Colo Colo,0,2,,,,,,,RSSSF,rsssf:chile70:58 solofutbol:1970_metropolitano:47,,
-1970-0016,1970,Metropolitano,,4,1970-05-02,,O'Higgins,Universidad Católica,1,1,,,,,,,RSSSF,rsssf:chile70:59 solofutbol:1970_metropolitano:43,,
-1970-0017,1970,Metropolitano,,5,1970-05-08,,Magallanes,Audax Italiano,3,4,,,,,,,RSSSF,rsssf:chile70:62 solofutbol:1970_metropolitano:52,,
+1970-0014,1970,Metropolitano,,4,1970-05-03,,Magallanes,Unión Española,0,0,,,,,,,RSSSF,rsssf:chile70:57 solofutbol:1970_metropolitano:45,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión Española 0-0 Magallanes)
+1970-0015,1970,Metropolitano,,4,1970-05-03,,Colo Colo,Palestino,2,0,,,,,,,RSSSF,rsssf:chile70:58 solofutbol:1970_metropolitano:47,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 0-2 Colo Colo)
+1970-0016,1970,Metropolitano,,4,1970-05-02,,Universidad Católica,O'Higgins,1,1,,,,,,,RSSSF,rsssf:chile70:59 solofutbol:1970_metropolitano:43,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (O'Higgins 1-1 Universidad Católica)
+1970-0017,1970,Metropolitano,,5,1970-05-08,,Audax Italiano,Magallanes,4,3,,,,,,,RSSSF,rsssf:chile70:62 solofutbol:1970_metropolitano:52,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Magallanes 3-4 Audax Italiano)
 1970-0018,1970,Metropolitano,,5,1970-05-10,,Unión Española,Palestino,2,0,,,,,,,RSSSF,rsssf:chile70:63 solofutbol:1970_metropolitano:58,,
-1970-0019,1970,Metropolitano,,5,1970-05-10,,Colo Colo,O'Higgins,3,0,,,,,,,RSSSF,rsssf:chile70:64 solofutbol:1970_metropolitano:54,,
-1970-0020,1970,Metropolitano,,5,1970-05-10,,Universidad de Chile,Universidad Católica,1,4,,,,,,,RSSSF,rsssf:chile70:65 solofutbol:1970_metropolitano:56,,
+1970-0019,1970,Metropolitano,,5,1970-05-10,,O'Higgins,Colo Colo,0,3,,,,,,,RSSSF,rsssf:chile70:64 solofutbol:1970_metropolitano:54,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Colo Colo 3-0 O'Higgins)
+1970-0020,1970,Metropolitano,,5,1970-05-10,,Universidad Católica,Universidad de Chile,4,1,,,,,,,RSSSF,rsssf:chile70:65 solofutbol:1970_metropolitano:56,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad de Chile 1-4 Universidad Católica)
 1970-0021,1970,Metropolitano,,6,1970-05-16,,Palestino,Magallanes,3,1,,,,,,,RSSSF,rsssf:chile70:68 solofutbol:1970_metropolitano:63,,
-1970-0022,1970,Metropolitano,,6,1970-05-17,,Universidad de Chile,Colo Colo,1,1,,,,,,,RSSSF,rsssf:chile70:69 solofutbol:1970_metropolitano:69,,
+1970-0022,1970,Metropolitano,,6,1970-05-17,,Colo Colo,Universidad de Chile,1,1,,,,,,,RSSSF,rsssf:chile70:69 solofutbol:1970_metropolitano:69,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad de Chile 1-1 Colo Colo)
 1970-0023,1970,Metropolitano,,6,1970-05-16,,Universidad Católica,Audax Italiano,3,1,,,,,,,RSSSF,rsssf:chile70:70 solofutbol:1970_metropolitano:65,,
-1970-0024,1970,Metropolitano,,6,1970-05-17,,O'Higgins,Unión Española,0,2,,,,,,,RSSSF,rsssf:chile70:71 solofutbol:1970_metropolitano:67,,
-1970-0025,1970,Metropolitano,,7,1970-05-24,,Palestino,O'Higgins,1,1,,,,,,,RSSSF,rsssf:chile70:74 solofutbol:1970_metropolitano:80,,
+1970-0024,1970,Metropolitano,,6,1970-05-17,,Unión Española,O'Higgins,2,0,,,,,,,RSSSF,rsssf:chile70:71 solofutbol:1970_metropolitano:67,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (O'Higgins 0-2 Unión Española)
+1970-0025,1970,Metropolitano,,7,1970-05-24,,O'Higgins,Palestino,1,1,,,,,,,RSSSF,rsssf:chile70:74 solofutbol:1970_metropolitano:80,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 1-1 O'Higgins)
 1970-0026,1970,Metropolitano,,7,1970-05-23,,Universidad Católica,Magallanes,1,0,,,,,,,RSSSF,rsssf:chile70:75 solofutbol:1970_metropolitano:74,,
-1970-0027,1970,Metropolitano,,7,1970-05-24,,Unión Española,Universidad de Chile,1,1,,,,,,,RSSSF,rsssf:chile70:76 solofutbol:1970_metropolitano:76,,
+1970-0027,1970,Metropolitano,,7,1970-05-24,,Universidad de Chile,Unión Española,1,1,,,,,,,RSSSF,rsssf:chile70:76 solofutbol:1970_metropolitano:76,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión Española 1-1 Universidad de Chile)
 1970-0028,1970,Metropolitano,,7,1970-05-24,,Colo Colo,Audax Italiano,3,1,,,,,,,RSSSF,rsssf:chile70:77 solofutbol:1970_metropolitano:78,,
-1970-0029,1970,Metropolitano,,8,1970-05-30,,Palestino,Universidad de Chile,0,2,,,,,,,RSSSF,rsssf:chile70:80 solofutbol:1970_metropolitano:87,,
-1970-0030,1970,Metropolitano,,8,1970-05-31,,Audax Italiano,Unión Española,1,3,,,,,,,RSSSF,rsssf:chile70:81 solofutbol:1970_metropolitano:89,,
+1970-0029,1970,Metropolitano,,8,1970-05-30,,Universidad de Chile,Palestino,2,0,,,,,,,RSSSF,rsssf:chile70:80 solofutbol:1970_metropolitano:87,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 0-2 Universidad de Chile)
+1970-0030,1970,Metropolitano,,8,1970-05-31,,Unión Española,Audax Italiano,3,1,,,,,,,RSSSF,rsssf:chile70:81 solofutbol:1970_metropolitano:89,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Audax Italiano 1-3 Unión Española)
 1970-0031,1970,Metropolitano,,8,1970-05-30,,O'Higgins,Magallanes,4,1,,,,,,,RSSSF,rsssf:chile70:82 solofutbol:1970_metropolitano:85,,
-1970-0032,1970,Metropolitano,,8,1970-05-31,,Colo Colo,Universidad Católica,1,3,,,,,,,RSSSF,rsssf:chile70:83 solofutbol:1970_metropolitano:91,,
-1970-0033,1970,Metropolitano,,9,1970-06-07,,Palestino,Audax Italiano,2,2,,,,,,,RSSSF,rsssf:chile70:86 solofutbol:1970_metropolitano:100,,
+1970-0032,1970,Metropolitano,,8,1970-05-31,,Universidad Católica,Colo Colo,3,1,,,,,,,RSSSF,rsssf:chile70:83 solofutbol:1970_metropolitano:91,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Colo Colo 1-3 Universidad Católica)
+1970-0033,1970,Metropolitano,,9,1970-06-07,,Audax Italiano,Palestino,2,2,,,,,,,RSSSF,rsssf:chile70:86 solofutbol:1970_metropolitano:100,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 2-2 Audax Italiano)
 1970-0034,1970,Metropolitano,,9,1970-06-06,,Unión Española,Universidad Católica,2,1,,,,,,,RSSSF,rsssf:chile70:87 solofutbol:1970_metropolitano:96,,
 1970-0035,1970,Metropolitano,,9,1970-06-07,,O'Higgins,Universidad de Chile,1,1,,,,,,,RSSSF,rsssf:chile70:88 solofutbol:1970_metropolitano:102,,
-1970-0036,1970,Metropolitano,,9,1970-06-06,,Magallanes,Colo Colo,0,3,,,,,,,RSSSF,rsssf:chile70:89 solofutbol:1970_metropolitano:98,,
-1970-0037,1970,Metropolitano,,10,1970-06-28,,Palestino,Universidad Católica,2,3,,,,,,,RSSSF,rsssf:chile70:92 solofutbol:1970_metropolitano:111,,
-1970-0038,1970,Metropolitano,,10,1970-06-27,,Magallanes,Universidad de Chile,1,2,,,,,,,RSSSF,rsssf:chile70:93 solofutbol:1970_metropolitano:107,,
+1970-0036,1970,Metropolitano,,9,1970-06-06,,Colo Colo,Magallanes,3,0,,,,,,,RSSSF,rsssf:chile70:89 solofutbol:1970_metropolitano:98,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Magallanes 0-3 Colo Colo)
+1970-0037,1970,Metropolitano,,10,1970-06-28,,Universidad Católica,Palestino,3,2,,,,,,,RSSSF,rsssf:chile70:92 solofutbol:1970_metropolitano:111,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 2-3 Universidad Católica)
+1970-0038,1970,Metropolitano,,10,1970-06-27,,Universidad de Chile,Magallanes,2,1,,,,,,,RSSSF,rsssf:chile70:93 solofutbol:1970_metropolitano:107,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Magallanes 1-2 Universidad de Chile)
 1970-0039,1970,Metropolitano,,10,1970-06-28,,Colo Colo,Unión Española,1,0,,,,,,,RSSSF,rsssf:chile70:94 solofutbol:1970_metropolitano:113,,
 1970-0040,1970,Metropolitano,,10,1970-06-27,,Audax Italiano,O'Higgins,0,0,,,,,,,RSSSF,rsssf:chile70:95 solofutbol:1970_metropolitano:109,,
 1970-0041,1970,Metropolitano,,11,1970-07-04,,Audax Italiano,Universidad de Chile,3,3,,,,,,,RSSSF,rsssf:chile70:98 solofutbol:1970_metropolitano:118,,
-1970-0042,1970,Metropolitano,,11,1970-07-05,,Magallanes,Unión Española,0,1,,,,,,,RSSSF,rsssf:chile70:99 solofutbol:1970_metropolitano:120,,
-1970-0043,1970,Metropolitano,,11,1970-07-05,,Colo Colo,Palestino,0,1,,,,,,,RSSSF,rsssf:chile70:100 solofutbol:1970_metropolitano:122,,
-1970-0044,1970,Metropolitano,,11,1970-07-05,,Universidad Católica,O'Higgins,3,1,,,,,,,RSSSF,rsssf:chile70:101 solofutbol:1970_metropolitano:124,,
+1970-0042,1970,Metropolitano,,11,1970-07-05,,Unión Española,Magallanes,1,0,,,,,,,RSSSF,rsssf:chile70:99 solofutbol:1970_metropolitano:120,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Magallanes 0-1 Unión Española)
+1970-0043,1970,Metropolitano,,11,1970-07-05,,Palestino,Colo Colo,1,0,,,,,,,RSSSF,rsssf:chile70:100 solofutbol:1970_metropolitano:122,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Colo Colo 0-1 Palestino)
+1970-0044,1970,Metropolitano,,11,1970-07-05,,O'Higgins,Universidad Católica,1,3,,,,,,,RSSSF,rsssf:chile70:101 solofutbol:1970_metropolitano:124,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad Católica 3-1 O'Higgins)
 1970-0045,1970,Metropolitano,,12,1970-07-11,,Audax Italiano,Magallanes,0,0,,,,,,,RSSSF,rsssf:chile70:104 solofutbol:1970_metropolitano:129,,
-1970-0046,1970,Metropolitano,,12,1970-07-11,,Palestino,Unión Española,0,1,,,,,,,RSSSF,rsssf:chile70:105 solofutbol:1970_metropolitano:131,,
-1970-0047,1970,Metropolitano,,12,1970-07-12,,O'Higgins,Colo Colo,1,1,,,,,,,RSSSF,rsssf:chile70:106 solofutbol:1970_metropolitano:135,,
+1970-0046,1970,Metropolitano,,12,1970-07-11,,Unión Española,Palestino,1,0,,,,,,,RSSSF,rsssf:chile70:105 solofutbol:1970_metropolitano:131,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 0-1 Unión Española)
+1970-0047,1970,Metropolitano,,12,1970-07-12,,Colo Colo,O'Higgins,1,1,,,,,,,RSSSF,rsssf:chile70:106 solofutbol:1970_metropolitano:135,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (O'Higgins 1-1 Colo Colo)
 1970-0048,1970,Metropolitano,,12,1970-07-12,,Universidad Católica,Universidad de Chile,1,1,,,,,,,RSSSF,rsssf:chile70:107 solofutbol:1970_metropolitano:133,,
 1970-0049,1970,Metropolitano,,13,1970-07-19,,Magallanes,Palestino,0,2,,,,,,,RSSSF,rsssf:chile70:110 solofutbol:1970_metropolitano:144,,
-1970-0050,1970,Metropolitano,,13,1970-07-19,,Colo Colo,Universidad de Chile,1,4,,,,,,,RSSSF,rsssf:chile70:111 solofutbol:1970_metropolitano:142,,
-1970-0051,1970,Metropolitano,,13,1970-07-19,,Audax Italiano,Universidad Católica,0,3,,,,,,,RSSSF,rsssf:chile70:112 solofutbol:1970_metropolitano:140,,
-1970-0052,1970,Metropolitano,,13,1970-07-19,,Unión Española,O'Higgins,1,2,,,,,,,RSSSF,rsssf:chile70:113 solofutbol:1970_metropolitano:146,,
-1970-0053,1970,Metropolitano,,14,,,O'Higgins,Palestino,2,3,,,,,,,RSSSF,rsssf:chile70:116,,
+1970-0050,1970,Metropolitano,,13,1970-07-19,,Universidad de Chile,Colo Colo,4,1,,,,,,,RSSSF,rsssf:chile70:111 solofutbol:1970_metropolitano:142,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Colo Colo 1-4 Universidad de Chile)
+1970-0051,1970,Metropolitano,,13,1970-07-19,,Universidad Católica,Audax Italiano,3,0,,,,,,,RSSSF,rsssf:chile70:112 solofutbol:1970_metropolitano:140,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Audax Italiano 0-3 Universidad Católica)
+1970-0052,1970,Metropolitano,,13,1970-07-19,,O'Higgins,Unión Española,2,1,,,,,,,RSSSF,rsssf:chile70:113 solofutbol:1970_metropolitano:146,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión Española 1-2 O'Higgins)
+1970-0053,1970,Metropolitano,,14,,,Palestino,O'Higgins,3,2,,,,,,,RSSSF,rsssf:chile70:116 solofutbol:1970_metropolitano:155,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (O'Higgins 2-3 Palestino)
 1970-0054,1970,Metropolitano,,14,,,Magallanes,Universidad Católica,2,1,,,,,,,RSSSF,rsssf:chile70:117,,
-1970-0055,1970,Metropolitano,,14,1970-07-26,,Universidad de Chile,Unión Española,1,2,,,,,,,RSSSF,rsssf:chile70:118 solofutbol:1970_metropolitano:151,,
-1970-0056,1970,Metropolitano,,14,1970-07-26,,Audax Italiano,Colo Colo,0,1,,,,,,,RSSSF,rsssf:chile70:119 solofutbol:1970_metropolitano:153,,
+1970-0055,1970,Metropolitano,,14,1970-07-26,,Unión Española,Universidad de Chile,2,1,,,,,,,RSSSF,rsssf:chile70:118 solofutbol:1970_metropolitano:151,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad de Chile 1-2 Unión Española)
+1970-0056,1970,Metropolitano,,14,1970-07-26,,Colo Colo,Audax Italiano,1,0,,,,,,,RSSSF,rsssf:chile70:119 solofutbol:1970_metropolitano:153,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Audax Italiano 0-1 Colo Colo)
 1970-0057,1970,Provincial,,1,1970-04-05,,Deportes Antofagasta,Santiago Wanderers,1,1,,,,,,,RSSSF,rsssf:chile70:148 solofutbol:1970_provincial:8,,
 1970-0058,1970,Provincial,,1,1970-04-05,,Everton de Viña del Mar,Unión La Calera,1,1,,,,,,,RSSSF,rsssf:chile70:149 solofutbol:1970_provincial:10,,
 1970-0059,1970,Provincial,,1,1970-04-05,,Lota Schwager,Rangers de Talca,0,0,,,,,,,RSSSF,rsssf:chile70:150 solofutbol:1970_provincial:12,,
@@ -6397,26 +6397,26 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0079,1970,Provincial,,5,1970-05-03,,Santiago Wanderers,Unión La Calera,2,1,,,,,,,RSSSF,rsssf:chile70:178 solofutbol:1970_provincial:62,,
 1970-0080,1970,Provincial,,5,1970-05-28,,Huachipato,Everton de Viña del Mar,1,2,,,,,,,RSSSF,rsssf:chile70:179 solofutbol:1970_provincial:68,,
 1970-0081,1970,Provincial,,5,1970-05-13,,Lota Schwager,Deportes Temuco,1,2,,,,,,,RSSSF,rsssf:chile70:180 solofutbol:1970_provincial:66,,
-1970-0082,1970,Provincial,,6,1970-05-10,,Deportes Antofagasta,Lota Schwager,3,3,,,,,,,RSSSF,rsssf:chile70:183 solofutbol:1970_provincial:77,,
-1970-0083,1970,Provincial,,6,1970-05-10,,Deportes La Serena,Unión La Calera,1,1,,,,,,,RSSSF,rsssf:chile70:184 solofutbol:1970_provincial:73,,
-1970-0084,1970,Provincial,,6,1970-05-10,,Santiago Wanderers,Everton de Viña del Mar,2,2,,,,,,,RSSSF,rsssf:chile70:185 solofutbol:1970_provincial:75,,
-1970-0085,1970,Provincial,,6,1970-05-10,,Rangers de Talca,Deportes Concepción,0,4,,,,,,,RSSSF,rsssf:chile70:186 solofutbol:1970_provincial:81,,
-1970-0086,1970,Provincial,,6,1970-05-10,,Huachipato,Deportes Temuco,2,0,,,,,,,RSSSF,rsssf:chile70:187 solofutbol:1970_provincial:79,,
-1970-0087,1970,Provincial,,7,1970-05-17,,Everton de Viña del Mar,Deportes La Serena,1,0,,,,,,,RSSSF,rsssf:chile70:190 solofutbol:1970_provincial:86,,
-1970-0088,1970,Provincial,,7,1970-05-17,,Unión La Calera,Rangers de Talca,1,4,,,,,,,RSSSF,rsssf:chile70:191 solofutbol:1970_provincial:92,,
-1970-0089,1970,Provincial,,7,1970-05-17,,Deportes Concepción,Deportes Antofagasta,0,1,,,,,,,RSSSF,rsssf:chile70:192 solofutbol:1970_provincial:88,,
-1970-0090,1970,Provincial,,7,1970-05-17,,Lota Schwager,Huachipato,1,2,,,,,,,RSSSF,rsssf:chile70:193 solofutbol:1970_provincial:94,,
-1970-0091,1970,Provincial,,7,1970-05-17,,Deportes Temuco,Santiago Wanderers,2,2,,,,,,,RSSSF,rsssf:chile70:194 solofutbol:1970_provincial:90,,
-1970-0092,1970,Provincial,,8,1970-05-21,,Deportes Antofagasta,Huachipato,0,3,,,,,,,RSSSF,rsssf:chile70:197 solofutbol:1970_provincial:99,,
-1970-0093,1970,Provincial,,8,1970-05-21,,Deportes La Serena,Deportes Temuco,0,2,,,,,,,RSSSF,rsssf:chile70:198 solofutbol:1970_provincial:103,,
-1970-0094,1970,Provincial,,8,1970-05-21,,Santiago Wanderers,Lota Schwager,2,2,,,,,,,RSSSF,rsssf:chile70:199 solofutbol:1970_provincial:105,,
-1970-0095,1970,Provincial,,8,1970-05-21,,Rangers de Talca,Everton de Viña del Mar,0,3,,,,,,,RSSSF,rsssf:chile70:200 solofutbol:1970_provincial:101,,
-1970-0096,1970,Provincial,,8,1970-05-21,,Deportes Concepción,Unión La Calera,2,1,,,,,,,RSSSF,rsssf:chile70:201 solofutbol:1970_provincial:107,,
-1970-0097,1970,Provincial,,9,1970-05-24,,Everton de Viña del Mar,Deportes Concepción,1,2,,,,,,,RSSSF,rsssf:chile70:204 solofutbol:1970_provincial:120,,
-1970-0098,1970,Provincial,,9,1970-05-24,,Unión La Calera,Deportes Antofagasta,2,3,,,,,,,RSSSF,rsssf:chile70:205 solofutbol:1970_provincial:112,,
-1970-0099,1970,Provincial,,9,1970-05-24,,Huachipato,Santiago Wanderers,1,3,,,,,,,RSSSF,rsssf:chile70:206 solofutbol:1970_provincial:116,,
-1970-0100,1970,Provincial,,9,1970-05-24,,Lota Schwager,Deportes La Serena,3,1,,,,,,,RSSSF,rsssf:chile70:207 solofutbol:1970_provincial:114,,
-1970-0101,1970,Provincial,,9,1970-05-24,,Deportes Temuco,Rangers de Talca,2,1,,,,,,,RSSSF,rsssf:chile70:208 solofutbol:1970_provincial:118,,
+1970-0082,1970,Provincial,,6,1970-05-10,,Lota Schwager,Deportes Antofagasta,3,3,,,,,,,RSSSF,rsssf:chile70:183 solofutbol:1970_provincial:77,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Antofagasta 3-3 Lota Schwager)
+1970-0083,1970,Provincial,,6,1970-05-10,,Unión La Calera,Deportes La Serena,1,1,,,,,,,RSSSF,rsssf:chile70:184 solofutbol:1970_provincial:73,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes La Serena 1-1 Unión La Calera)
+1970-0084,1970,Provincial,,6,1970-05-10,,Everton de Viña del Mar,Santiago Wanderers,2,2,,,,,,,RSSSF,rsssf:chile70:185 solofutbol:1970_provincial:75,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 2-2 Everton de Viña del Mar)
+1970-0085,1970,Provincial,,6,1970-05-10,,Deportes Concepción,Rangers de Talca,4,0,,,,,,,RSSSF,rsssf:chile70:186 solofutbol:1970_provincial:81,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 0-4 Deportes Concepción)
+1970-0086,1970,Provincial,,6,1970-05-10,,Deportes Temuco,Huachipato,0,2,,,,,,,RSSSF,rsssf:chile70:187 solofutbol:1970_provincial:79,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Huachipato 2-0 Deportes Temuco)
+1970-0087,1970,Provincial,,7,1970-05-17,,Deportes La Serena,Everton de Viña del Mar,0,1,,,,,,,RSSSF,rsssf:chile70:190 solofutbol:1970_provincial:86,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Everton de Viña del Mar 1-0 Deportes La Serena)
+1970-0088,1970,Provincial,,7,1970-05-17,,Rangers de Talca,Unión La Calera,4,1,,,,,,,RSSSF,rsssf:chile70:191 solofutbol:1970_provincial:92,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 1-4 Rangers de Talca)
+1970-0089,1970,Provincial,,7,1970-05-17,,Deportes Antofagasta,Deportes Concepción,1,0,,,,,,,RSSSF,rsssf:chile70:192 solofutbol:1970_provincial:88,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Concepción 0-1 Deportes Antofagasta)
+1970-0090,1970,Provincial,,7,1970-05-17,,Huachipato,Lota Schwager,2,1,,,,,,,RSSSF,rsssf:chile70:193 solofutbol:1970_provincial:94,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Lota Schwager 1-2 Huachipato)
+1970-0091,1970,Provincial,,7,1970-05-17,,Santiago Wanderers,Deportes Temuco,2,2,,,,,,,RSSSF,rsssf:chile70:194 solofutbol:1970_provincial:90,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Temuco 2-2 Santiago Wanderers)
+1970-0092,1970,Provincial,,8,1970-05-21,,Huachipato,Deportes Antofagasta,3,0,,,,,,,RSSSF,rsssf:chile70:197 solofutbol:1970_provincial:99,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Antofagasta 0-3 Huachipato)
+1970-0093,1970,Provincial,,8,1970-05-21,,Deportes Temuco,Deportes La Serena,2,0,,,,,,,RSSSF,rsssf:chile70:198 solofutbol:1970_provincial:103,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes La Serena 0-2 Deportes Temuco)
+1970-0094,1970,Provincial,,8,1970-05-21,,Lota Schwager,Santiago Wanderers,2,2,,,,,,,RSSSF,rsssf:chile70:199 solofutbol:1970_provincial:105,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 2-2 Lota Schwager)
+1970-0095,1970,Provincial,,8,1970-05-21,,Everton de Viña del Mar,Rangers de Talca,3,0,,,,,,,RSSSF,rsssf:chile70:200 solofutbol:1970_provincial:101,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 0-3 Everton de Viña del Mar)
+1970-0096,1970,Provincial,,8,1970-05-21,,Unión La Calera,Deportes Concepción,1,2,,,,,,,RSSSF,rsssf:chile70:201 solofutbol:1970_provincial:107,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Concepción 2-1 Unión La Calera)
+1970-0097,1970,Provincial,,9,1970-05-24,,Deportes Concepción,Everton de Viña del Mar,2,1,,,,,,,RSSSF,rsssf:chile70:204 solofutbol:1970_provincial:120,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Everton de Viña del Mar 1-2 Deportes Concepción)
+1970-0098,1970,Provincial,,9,1970-05-24,,Deportes Antofagasta,Unión La Calera,3,2,,,,,,,RSSSF,rsssf:chile70:205 solofutbol:1970_provincial:112,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 2-3 Deportes Antofagasta)
+1970-0099,1970,Provincial,,9,1970-05-24,,Santiago Wanderers,Huachipato,3,1,,,,,,,RSSSF,rsssf:chile70:206 solofutbol:1970_provincial:116,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Huachipato 1-3 Santiago Wanderers)
+1970-0100,1970,Provincial,,9,1970-05-24,,Deportes La Serena,Lota Schwager,1,3,,,,,,,RSSSF,rsssf:chile70:207 solofutbol:1970_provincial:114,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Lota Schwager 3-1 Deportes La Serena)
+1970-0101,1970,Provincial,,9,1970-05-24,,Rangers de Talca,Deportes Temuco,1,2,,,,,,,RSSSF,rsssf:chile70:208 solofutbol:1970_provincial:118,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Temuco 2-1 Rangers de Talca)
 1970-0102,1970,Provincial,,10,1970-05-30,,Santiago Wanderers,Deportes Antofagasta,2,1,,,,,,,RSSSF,rsssf:chile70:211 solofutbol:1970_provincial:131,,
 1970-0103,1970,Provincial,,10,1970-05-30,,Unión La Calera,Everton de Viña del Mar,2,2,,,,,,,RSSSF,rsssf:chile70:212 solofutbol:1970_provincial:127,,
 1970-0104,1970,Provincial,,10,1970-05-30,,Rangers de Talca,Lota Schwager,0,1,,,,,,,RSSSF,rsssf:chile70:213 solofutbol:1970_provincial:129,,
@@ -6442,28 +6442,28 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0124,1970,Provincial,,14,1970-06-28,,Unión La Calera,Santiago Wanderers,0,1,,,,,,,RSSSF,rsssf:chile70:241 solofutbol:1970_provincial:177,,
 1970-0125,1970,Provincial,,14,1970-06-28,,Everton de Viña del Mar,Huachipato,1,3,,,,,,,RSSSF,rsssf:chile70:242 solofutbol:1970_provincial:179,,
 1970-0126,1970,Provincial,,14,1970-06-28,,Deportes Temuco,Lota Schwager,1,0,,,,,,,RSSSF,rsssf:chile70:243 solofutbol:1970_provincial:185,,
-1970-0127,1970,Provincial,,15,1970-07-05,,Lota Schwager,Deportes Antofagasta,1,2,,,,,,,RSSSF,rsssf:chile70:246 solofutbol:1970_provincial:190,,
-1970-0128,1970,Provincial,,15,1970-07-05,,Unión La Calera,Deportes La Serena,1,5,,,,,,,RSSSF,rsssf:chile70:247 solofutbol:1970_provincial:192,,
-1970-0129,1970,Provincial,,15,1970-07-05,,Everton de Viña del Mar,Santiago Wanderers,2,0,,,,,,,RSSSF,rsssf:chile70:248 solofutbol:1970_provincial:194,,
-1970-0130,1970,Provincial,,15,1970-07-05,,Deportes Concepción,Rangers de Talca,3,2,,,,,,,RSSSF,rsssf:chile70:249 solofutbol:1970_provincial:196,,
-1970-0131,1970,Provincial,,15,1970-07-05,,Deportes Temuco,Huachipato,0,0,,,,,,,RSSSF,rsssf:chile70:250 solofutbol:1970_provincial:198,,
-1970-0132,1970,Provincial,,16,1970-07-12,,Deportes La Serena,Everton de Viña del Mar,0,0,,,,,,,RSSSF,rsssf:chile70:253 solofutbol:1970_provincial:209,,
-1970-0133,1970,Provincial,,16,1970-07-12,,Rangers de Talca,Unión La Calera,1,1,,,,,,,RSSSF,rsssf:chile70:254 solofutbol:1970_provincial:211,,
-1970-0134,1970,Provincial,,16,1970-07-12,,Deportes Antofagasta,Deportes Concepción,0,0,,,,,,,RSSSF,rsssf:chile70:255 solofutbol:1970_provincial:203,,
+1970-0127,1970,Provincial,,15,1970-07-05,,Deportes Antofagasta,Lota Schwager,2,1,,,,,,,RSSSF,rsssf:chile70:246 solofutbol:1970_provincial:190,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Lota Schwager 1-2 Deportes Antofagasta)
+1970-0128,1970,Provincial,,15,1970-07-05,,Deportes La Serena,Unión La Calera,5,1,,,,,,,RSSSF,rsssf:chile70:247 solofutbol:1970_provincial:192,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 1-5 Deportes La Serena)
+1970-0129,1970,Provincial,,15,1970-07-05,,Santiago Wanderers,Everton de Viña del Mar,0,2,,,,,,,RSSSF,rsssf:chile70:248 solofutbol:1970_provincial:194,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Everton de Viña del Mar 2-0 Santiago Wanderers)
+1970-0130,1970,Provincial,,15,1970-07-05,,Rangers de Talca,Deportes Concepción,2,3,,,,,,,RSSSF,rsssf:chile70:249 solofutbol:1970_provincial:196,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Concepción 3-2 Rangers de Talca)
+1970-0131,1970,Provincial,,15,1970-07-05,,Huachipato,Deportes Temuco,0,0,,,,,,,RSSSF,rsssf:chile70:250 solofutbol:1970_provincial:198,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Temuco 0-0 Huachipato)
+1970-0132,1970,Provincial,,16,1970-07-12,,Everton de Viña del Mar,Deportes La Serena,0,0,,,,,,,RSSSF,rsssf:chile70:253 solofutbol:1970_provincial:209,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes La Serena 0-0 Everton de Viña del Mar)
+1970-0133,1970,Provincial,,16,1970-07-12,,Unión La Calera,Rangers de Talca,1,1,,,,,,,RSSSF,rsssf:chile70:254 solofutbol:1970_provincial:211,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 1-1 Unión La Calera)
+1970-0134,1970,Provincial,,16,1970-07-12,,Deportes Concepción,Deportes Antofagasta,0,0,,,,,,,RSSSF,rsssf:chile70:255 solofutbol:1970_provincial:203,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Antofagasta 0-0 Deportes Concepción)
 1970-0135,1970,Provincial,,16,1970-07-12,,Huachipato,Lota Schwager,1,1,,,,,,,RSSSF,rsssf:chile70:256 solofutbol:1970_provincial:205,,
-1970-0136,1970,Provincial,,16,1970-07-12,,Santiago Wanderers,Deportes Temuco,0,3,,,,,,,RSSSF,rsssf:chile70:257 solofutbol:1970_provincial:207,,
-1970-0137,1970,Provincial,,17,1970-07-19,,Huachipato,Deportes Antofagasta,2,4,,,,,,,RSSSF,rsssf:chile70:260 solofutbol:1970_provincial:216,,
-1970-0138,1970,Provincial,,17,1970-07-19,,Deportes Temuco,Deportes La Serena,1,1,,,,,,,RSSSF,rsssf:chile70:261 solofutbol:1970_provincial:222,,
-1970-0139,1970,Provincial,,17,1970-07-19,,Lota Schwager,Santiago Wanderers,3,1,,,,,,,RSSSF,rsssf:chile70:262 solofutbol:1970_provincial:218,,
-1970-0140,1970,Provincial,,17,1970-07-19,,Everton de Viña del Mar,Rangers de Talca,1,2,,,,,,,RSSSF,rsssf:chile70:263 solofutbol:1970_provincial:220,,
-1970-0141,1970,Provincial,,17,1970-07-19,,Unión La Calera,Deportes Concepción,3,3,,,,,,,RSSSF,rsssf:chile70:264 solofutbol:1970_provincial:224,,
-1970-0142,1970,Provincial,,18,1970-07-26,,Deportes Concepción,Everton de Viña del Mar,1,0,,,,,,,RSSSF,rsssf:chile70:267 solofutbol:1970_provincial:229,,
-1970-0143,1970,Provincial,,18,1970-07-26,,Deportes Antofagasta,Unión La Calera,0,0,,,,,,,RSSSF,rsssf:chile70:268 solofutbol:1970_provincial:231,,
-1970-0144,1970,Provincial,,18,1970-07-26,,Santiago Wanderers,Huachipato,0,3,,,,,,,RSSSF,rsssf:chile70:269 solofutbol:1970_provincial:233,,
-1970-0145,1970,Provincial,,18,1970-07-28,,Deportes La Serena,Lota Schwager,0,3,,,,,,,RSSSF,rsssf:chile70:270 solofutbol:1970_provincial:237,,
-1970-0146,1970,Provincial,,18,1970-07-26,,Rangers de Talca,Deportes Temuco,1,3,,,,,,,RSSSF,rsssf:chile70:271 solofutbol:1970_provincial:235,,
-1970-0147,1970,Desempate do rebaixamento,,,1970-12-10,,Unión La Calera,Palestino,2,3,,,,,,,RSSSF,rsssf:chile70:592 solofutbol:1970_2a_fase:448,,
-1970-0148,1970,Desempate do rebaixamento,,,1970-12-13,,Palestino,Unión La Calera,0,4,,,,,,,RSSSF,rsssf:chile70:593 solofutbol:1970_2a_fase:450,,
+1970-0136,1970,Provincial,,16,1970-07-12,,Deportes Temuco,Santiago Wanderers,3,0,,,,,,,RSSSF,rsssf:chile70:257 solofutbol:1970_provincial:207,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 0-3 Deportes Temuco)
+1970-0137,1970,Provincial,,17,1970-07-19,,Deportes Antofagasta,Huachipato,4,2,,,,,,,RSSSF,rsssf:chile70:260 solofutbol:1970_provincial:216,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Huachipato 2-4 Deportes Antofagasta)
+1970-0138,1970,Provincial,,17,1970-07-19,,Deportes La Serena,Deportes Temuco,1,1,,,,,,,RSSSF,rsssf:chile70:261 solofutbol:1970_provincial:222,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Temuco 1-1 Deportes La Serena)
+1970-0139,1970,Provincial,,17,1970-07-19,,Santiago Wanderers,Lota Schwager,1,3,,,,,,,RSSSF,rsssf:chile70:262 solofutbol:1970_provincial:218,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Lota Schwager 3-1 Santiago Wanderers)
+1970-0140,1970,Provincial,,17,1970-07-19,,Rangers de Talca,Everton de Viña del Mar,2,1,,,,,,,RSSSF,rsssf:chile70:263 solofutbol:1970_provincial:220,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Everton de Viña del Mar 1-2 Rangers de Talca)
+1970-0141,1970,Provincial,,17,1970-07-19,,Deportes Concepción,Unión La Calera,3,3,,,,,,,RSSSF,rsssf:chile70:264 solofutbol:1970_provincial:224,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 3-3 Deportes Concepción)
+1970-0142,1970,Provincial,,18,1970-07-26,,Everton de Viña del Mar,Deportes Concepción,0,1,,,,,,,RSSSF,rsssf:chile70:267 solofutbol:1970_provincial:229,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Concepción 1-0 Everton de Viña del Mar)
+1970-0143,1970,Provincial,,18,1970-07-26,,Unión La Calera,Deportes Antofagasta,0,0,,,,,,,RSSSF,rsssf:chile70:268 solofutbol:1970_provincial:231,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes Antofagasta 0-0 Unión La Calera)
+1970-0144,1970,Provincial,,18,1970-07-26,,Huachipato,Santiago Wanderers,3,0,,,,,,,RSSSF,rsssf:chile70:269 solofutbol:1970_provincial:233,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Santiago Wanderers 0-3 Huachipato)
+1970-0145,1970,Provincial,,18,1970-07-28,,Lota Schwager,Deportes La Serena,3,0,,,,,,,RSSSF,rsssf:chile70:270 solofutbol:1970_provincial:237,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Deportes La Serena 0-3 Lota Schwager)
+1970-0146,1970,Provincial,,18,1970-07-26,,Deportes Temuco,Rangers de Talca,3,1,,,,,,,RSSSF,rsssf:chile70:271 solofutbol:1970_provincial:235,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Rangers de Talca 1-3 Deportes Temuco)
+1970-0147,1970,Desempate do rebaixamento,,,1970-12-10,,Palestino,Unión La Calera,3,2,,,,,,,RSSSF,rsssf:chile70:592 solofutbol:1970_2a_fase:448,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 2-3 Palestino)
+1970-0148,1970,Desempate do rebaixamento,,,1970-12-13,,Unión La Calera,Palestino,4,0,,,,,,,RSSSF,rsssf:chile70:593 solofutbol:1970_2a_fase:450,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 0-4 Unión La Calera)
 1970-0149,1970,Desempate do rebaixamento,,,1970-12-15,,Unión La Calera,Palestino,1,1,,,,,,,RSSSF,rsssf:chile70:594 solofutbol:1970_2a_fase:452,,
 1970-0150,1970,Nacional,A,1,1970-08-01,,Universidad de Chile,Lota Schwager,1,0,,,,,,,RSSSF,rsssf:chile70:316 solofutbol:1970_2a_fase:8,,
 1970-0151,1970,Nacional,A,1,1970-08-01,,Universidad Católica,Unión La Calera,5,1,,,,,,,RSSSF,rsssf:chile70:317 solofutbol:1970_2a_fase:10,,
@@ -6474,7 +6474,7 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0156,1970,Nacional,B,1,1970-08-02,,Deportes La Serena,Rangers de Talca,1,0,,,,,,,RSSSF,rsssf:chile70:323 solofutbol:1970_2a_fase:214,,
 1970-0157,1970,Nacional,B,1,1970-08-02,,Santiago Wanderers,Palestino,3,1,,,,,,,RSSSF,rsssf:chile70:324 solofutbol:1970_2a_fase:216,,
 1970-0158,1970,Nacional,,1,1970-08-02,,O'Higgins,Deportes Temuco,0,0,,,,,,,RSSSF,rsssf:chile70:326 solofutbol:1970_2a_fase:409,,
-1970-0159,1970,Nacional,A,2,1970-08-09,,Audax Italiano,O'Higgins,0,2,,,,,,,RSSSF,rsssf:chile70:330 solofutbol:1970_2a_fase:23,,
+1970-0159,1970,Nacional,A,2,1970-08-09,,O'Higgins,Audax Italiano,2,0,,,,,,,RSSSF,rsssf:chile70:330 solofutbol:1970_2a_fase:23,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Audax Italiano 0-2 O'Higgins)
 1970-0160,1970,Nacional,A,2,1970-08-09,,Unión La Calera,Universidad de Chile,0,1,,,,,,,RSSSF,rsssf:chile70:331 solofutbol:1970_2a_fase:25,,
 1970-0161,1970,Nacional,A,2,1970-08-09,,Huachipato,Deportes Antofagasta,1,1,,,,,,,RSSSF,rsssf:chile70:332 solofutbol:1970_2a_fase:21,,
 1970-0162,1970,Nacional,A,2,1970-08-09,,Lota Schwager,Deportes Concepción,1,0,,,,,,,RSSSF,rsssf:chile70:333 solofutbol:1970_2a_fase:19,,
@@ -6512,9 +6512,9 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0194,1970,Nacional,,5,1970-10-06,,Magallanes,Huachipato,1,4,,,,,,,RSSSF,rsssf:chile70:382 solofutbol:1970_2a_fase:417,,
 1970-0195,1970,Nacional,A,6,1970-09-06,,Universidad de Chile,Deportes Antofagasta,2,0,,,,,,,RSSSF,rsssf:chile70:386 solofutbol:1970_2a_fase:63,,
 1970-0196,1970,Nacional,A,6,1970-09-06,,Universidad Católica,O'Higgins,4,2,,,,,,,RSSSF,rsssf:chile70:387 solofutbol:1970_2a_fase:65,,
-1970-0197,1970,Nacional,A,6,1970-09-06,,Unión La Calera,Audax Italiano,1,2,,,,,,,RSSSF,rsssf:chile70:388 solofutbol:1970_2a_fase:69,,
+1970-0197,1970,Nacional,A,6,1970-09-06,,Audax Italiano,Unión La Calera,2,1,,,,,,,RSSSF,rsssf:chile70:388 solofutbol:1970_2a_fase:69,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 1-2 Audax Italiano)
 1970-0198,1970,Nacional,A,6,1970-09-06,,Lota Schwager,Huachipato,1,0,,,,,,,RSSSF,rsssf:chile70:389 solofutbol:1970_2a_fase:67,,
-1970-0199,1970,Nacional,B,6,1970-09-06,,Palestino,Magallanes,0,0,,,,,,,RSSSF,rsssf:chile70:391 solofutbol:1970_2a_fase:265,,
+1970-0199,1970,Nacional,B,6,1970-09-06,,Magallanes,Palestino,0,0,,,,,,,RSSSF,rsssf:chile70:391 solofutbol:1970_2a_fase:265,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 0-0 Magallanes)
 1970-0200,1970,Nacional,B,6,1970-09-06,,Deportes La Serena,Deportes Temuco,4,3,,,,,,,RSSSF,rsssf:chile70:392 solofutbol:1970_2a_fase:267,,
 1970-0201,1970,Nacional,B,6,1970-09-06,,Santiago Wanderers,Unión Española,0,2,,,,,,,RSSSF,rsssf:chile70:393 solofutbol:1970_2a_fase:269,,
 1970-0202,1970,Nacional,B,6,1970-09-06,,Rangers de Talca,Everton de Viña del Mar,0,1,,,,,,,RSSSF,rsssf:chile70:394 solofutbol:1970_2a_fase:271,,
@@ -6531,14 +6531,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0213,1970,Nacional,A,8,1970-09-17,,Audax Italiano,Universidad de Chile,1,0,,,,,,,RSSSF,rsssf:chile70:414 solofutbol:1970_2a_fase:85,,
 1970-0214,1970,Nacional,A,8,1970-09-18,,Universidad Católica,Huachipato,3,1,,,,,,,RSSSF,rsssf:chile70:415 solofutbol:1970_2a_fase:87,,
 1970-0215,1970,Nacional,A,8,1970-09-18,,Deportes Concepción,O'Higgins,1,0,,,,,,,RSSSF,rsssf:chile70:416 solofutbol:1970_2a_fase:89,,
-1970-0216,1970,Nacional,A,8,1970-09-20,,Unión La Calera,Lota Schwager,1,1,,,,,,,RSSSF,rsssf:chile70:417 solofutbol:1970_2a_fase:91,,
+1970-0216,1970,Nacional,A,8,1970-09-20,,Lota Schwager,Unión La Calera,1,1,,,,,,,RSSSF,rsssf:chile70:417 solofutbol:1970_2a_fase:91,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión La Calera 1-1 Lota Schwager)
 1970-0217,1970,Nacional,B,8,1970-09-18,,Colo Colo,Deportes Temuco,3,1,,,,,,,RSSSF,rsssf:chile70:419 solofutbol:1970_2a_fase:287,,
 1970-0218,1970,Nacional,B,8,1970-09-18,,Deportes La Serena,Magallanes,0,1,,,,,,,RSSSF,rsssf:chile70:420 solofutbol:1970_2a_fase:289,,
 1970-0219,1970,Nacional,B,8,1970-09-18,,Rangers de Talca,Palestino,4,2,,,,,,,RSSSF,rsssf:chile70:421 solofutbol:1970_2a_fase:291,,
 1970-0220,1970,Nacional,B,8,1970-09-20,,Santiago Wanderers,Everton de Viña del Mar,1,4,,,,,,,RSSSF,rsssf:chile70:422 solofutbol:1970_2a_fase:293,,
 1970-0221,1970,Nacional,,8,1970-09-17,,Unión Española,Deportes Antofagasta,4,0,,,,,,,RSSSF,rsssf:chile70:424 solofutbol:1970_2a_fase:423,,
 1970-0222,1970,Nacional,A,9,1970-09-27,,O'Higgins,Deportes Antofagasta,2,1,,,,,,,RSSSF,rsssf:chile70:428 solofutbol:1970_2a_fase:102,,
-1970-0223,1970,Nacional,A,9,1970-09-27,,Audax Italiano,Deportes Concepción,0,2,,,,,,,RSSSF,rsssf:chile70:429 solofutbol:1970_2a_fase:96,,
+1970-0223,1970,Nacional,A,9,1970-09-27,,Deportes Concepción,Audax Italiano,2,0,,,,,,,RSSSF,rsssf:chile70:429 solofutbol:1970_2a_fase:96,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Audax Italiano 0-2 Deportes Concepción)
 1970-0224,1970,Nacional,A,9,1970-09-27,,Huachipato,Universidad de Chile,1,1,,,,,,,RSSSF,rsssf:chile70:430 solofutbol:1970_2a_fase:100,,
 1970-0225,1970,Nacional,A,9,1970-09-27,,Lota Schwager,Universidad Católica,2,0,,,,,,,RSSSF,rsssf:chile70:431 solofutbol:1970_2a_fase:98,,
 1970-0226,1970,Nacional,B,9,1970-09-26,,Palestino,Deportes La Serena,1,1,,,,,,,RSSSF,rsssf:chile70:433 solofutbol:1970_2a_fase:298,,
@@ -6555,20 +6555,20 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0237,1970,Nacional,B,10,1970-10-11,,Rangers de Talca,Deportes La Serena,3,1,,,,,,,RSSSF,rsssf:chile70:449 solofutbol:1970_2a_fase:313,,
 1970-0238,1970,Nacional,B,10,1970-10-10,,Palestino,Santiago Wanderers,0,1,,,,,,,RSSSF,rsssf:chile70:450 solofutbol:1970_2a_fase:309,,
 1970-0239,1970,Nacional,,10,1970-10-11,,Deportes Temuco,O'Higgins,2,0,,,,,,,RSSSF,rsssf:chile70:452 solofutbol:1970_2a_fase:427,,
-1970-0240,1970,Nacional,A,11,1970-10-17,,O'Higgins,Audax Italiano,2,0,,,,,,,RSSSF,rsssf:chile70:456 solofutbol:1970_2a_fase:118,,
+1970-0240,1970,Nacional,A,11,1970-10-17,,Audax Italiano,O'Higgins,0,2,,,,,,,RSSSF,rsssf:chile70:456 solofutbol:1970_2a_fase:118,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (O'Higgins 2-0 Audax Italiano)
 1970-0241,1970,Nacional,A,11,1970-10-17,,Universidad de Chile,Unión La Calera,3,0,,,,,,,RSSSF,rsssf:chile70:457 solofutbol:1970_2a_fase:120,,
 1970-0242,1970,Nacional,A,11,1970-10-18,,Deportes Antofagasta,Huachipato,0,0,,,,,,,RSSSF,rsssf:chile70:458 solofutbol:1970_2a_fase:124,,
 1970-0243,1970,Nacional,A,11,1970-10-18,,Deportes Concepción,Lota Schwager,1,1,,,,,,,RSSSF,rsssf:chile70:459 solofutbol:1970_2a_fase:122,,
-1970-0244,1970,Nacional,B,11,1970-10-18,,Magallanes,Unión Española,2,2,,,,,,,RSSSF,rsssf:chile70:461 solofutbol:1970_2a_fase:322,,
-1970-0245,1970,Nacional,B,11,1970-10-18,,Palestino,Colo Colo,0,0,,,,,,,RSSSF,rsssf:chile70:462 solofutbol:1970_2a_fase:320,,
-1970-0246,1970,Nacional,B,11,1970-10-18,,Deportes Temuco,Everton de Viña del Mar,0,3,,,,,,,RSSSF,rsssf:chile70:463 solofutbol:1970_2a_fase:324,,
+1970-0244,1970,Nacional,B,11,1970-10-18,,Unión Española,Magallanes,2,2,,,,,,,RSSSF,rsssf:chile70:461 solofutbol:1970_2a_fase:322,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Magallanes 2-2 Unión Española)
+1970-0245,1970,Nacional,B,11,1970-10-18,,Colo Colo,Palestino,0,0,,,,,,,RSSSF,rsssf:chile70:462 solofutbol:1970_2a_fase:320,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 0-0 Colo Colo)
+1970-0246,1970,Nacional,B,11,1970-10-18,,Deportes Temuco,Everton de Viña del Mar,2,3,,,,,,,RSSSF,rsssf:chile70:463 solofutbol:1970_2a_fase:324,,"placar do solofutbol.cl (2-3), que fecha a tabela do Nacional da RSSSF e a da chilehist; a RSSSF dá 0-3 (RC5-622)"
 1970-0247,1970,Nacional,B,11,1970-10-18,,Santiago Wanderers,Rangers de Talca,2,0,,,,,,,RSSSF,rsssf:chile70:464 solofutbol:1970_2a_fase:326,,
 1970-0248,1970,Nacional,,11,1970-10-18,,Deportes La Serena,Universidad Católica,0,1,,,,,,,RSSSF,rsssf:chile70:466 solofutbol:1970_2a_fase:429,,
-1970-0249,1970,Nacional,A,12,1970-11-26,,Universidad de Chile,Universidad Católica,1,0,,,,,,,RSSSF,rsssf:chile70:470 solofutbol:1970_2a_fase:135,,
+1970-0249,1970,Nacional,A,12,1970-11-26,,Universidad Católica,Universidad de Chile,0,1,,,,,,,RSSSF,rsssf:chile70:470 solofutbol:1970_2a_fase:135,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad de Chile 1-0 Universidad Católica)
 1970-0250,1970,Nacional,A,12,1970-10-25,,Lota Schwager,Deportes Antofagasta,0,1,,,,,,,RSSSF,rsssf:chile70:471 solofutbol:1970_2a_fase:131,,
 1970-0251,1970,Nacional,A,12,1970-10-25,,Huachipato,O'Higgins,2,1,,,,,,,RSSSF,rsssf:chile70:472 solofutbol:1970_2a_fase:129,,
 1970-0252,1970,Nacional,A,12,1970-10-25,,Unión La Calera,Deportes Concepción,1,2,,,,,,,RSSSF,rsssf:chile70:473 solofutbol:1970_2a_fase:133,,
-1970-0253,1970,Nacional,B,12,1970-10-25,,Palestino,Unión Española,2,3,,,,,,,RSSSF,rsssf:chile70:475 solofutbol:1970_2a_fase:335,,
+1970-0253,1970,Nacional,B,12,1970-10-25,,Unión Española,Palestino,3,2,,,,,,,RSSSF,rsssf:chile70:475 solofutbol:1970_2a_fase:335,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Palestino 2-3 Unión Española)
 1970-0254,1970,Nacional,B,12,1970-10-25,,Rangers de Talca,Colo Colo,2,4,,,,,,,RSSSF,rsssf:chile70:476 solofutbol:1970_2a_fase:331,,
 1970-0255,1970,Nacional,B,12,1970-10-25,,Magallanes,Deportes Temuco,2,0,,,,,,,RSSSF,rsssf:chile70:477 solofutbol:1970_2a_fase:333,,
 1970-0256,1970,Nacional,B,12,1970-10-25,,Deportes La Serena,Santiago Wanderers,1,1,,,,,,,RSSSF,rsssf:chile70:478 solofutbol:1970_2a_fase:337,,
@@ -6648,13 +6648,14 @@ id,temporada,fase,grupo,rodada,data,hora,mandante,visitante,gols_mandante,gols_v
 1970-0330,1970,Fase final,,5,1971-01-09,,Unión Española,Deportes Temuco,5,2,,,,,,,RSSSF,rsssf:chile70:639 solofutbol:1970_liguilla_final:55,,
 1970-0331,1970,Fase final,,5,1971-01-09,,Colo Colo,Everton de Viña del Mar,3,1,,,,,,,RSSSF,rsssf:chile70:640 solofutbol:1970_liguilla_final:57,,
 1970-0332,1970,Fase final,,6,1971-01-13,,Universidad de Chile,Lota Schwager,3,1,,,,,,,RSSSF,rsssf:chile70:643 solofutbol:1970_liguilla_final:62,,
-1970-0333,1970,Fase final,,6,1971-01-13,,Universidad Católica,Deportes Concepción,4,6,,,,,,,RSSSF,rsssf:chile70:644 solofutbol:1970_liguilla_final:64,,
+1970-0333,1970,Fase final,,6,1971-01-13,,Deportes Concepción,Universidad Católica,6,4,,,,,,,RSSSF,rsssf:chile70:644 solofutbol:1970_liguilla_final:64,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Universidad Católica 4-6 Deportes Concepción)
 1970-0334,1970,Fase final,,6,1971-01-16,,Everton de Viña del Mar,Deportes Temuco,3,0,,,,,,,RSSSF,rsssf:chile70:645 solofutbol:1970_liguilla_final:66,,
 1970-0335,1970,Fase final,,6,1971-01-16,,Unión Española,Colo Colo,1,0,,,,,,,RSSSF,rsssf:chile70:646 solofutbol:1970_liguilla_final:68,,
 1970-0336,1970,Fase final,,7,1971-01-20,,Deportes Concepción,Lota Schwager,1,1,,,,,,,RSSSF,rsssf:chile70:649 solofutbol:1970_liguilla_final:75,,
 1970-0337,1970,Fase final,,7,1971-01-20,,Universidad Católica,Universidad de Chile,2,1,,,,,,,RSSSF,rsssf:chile70:650 solofutbol:1970_liguilla_final:73,,
-1970-0338,1970,Fase final,,7,1971-01-23,,Unión Española,Everton de Viña del Mar,1,2,,,,,,,RSSSF,rsssf:chile70:651 solofutbol:1970_liguilla_final:77,,
+1970-0338,1970,Fase final,,7,1971-01-23,,Everton de Viña del Mar,Unión Española,2,1,,,,,,,RSSSF,rsssf:chile70:651 solofutbol:1970_liguilla_final:77,,mando pelo solofutbol.cl; a RSSSF dá ao contrário (Unión Española 1-2 Everton de Viña del Mar)
 1970-0339,1970,Fase final,,7,1971-01-23,,Colo Colo,Deportes Temuco,2,1,,,,,,,RSSSF,rsssf:chile70:652 solofutbol:1970_liguilla_final:79,,
+1970-0340,1970,Final,,,1971-01-27,,Colo Colo,Unión Española,2,1,,,,,Santiago,,RSSSF,rsssf:chile70:667 ogol:7416012,,
 1971-0001,1971,Primeira fase,,1,1971-04-10,,Magallanes,Deportes Temuco,1,1,,,,,,,RSSSF,rsssf:chile71:36 ogol:6317357,,
 1971-0002,1971,Primeira fase,,1,1971-06-02,,Unión Española,Colo Colo,0,0,,,,,,,RSSSF,rsssf:chile71:37 ogol:6317365,,
 1971-0003,1971,Primeira fase,,1,1971-04-11,,Universidad de Chile,Unión La Calera,2,2,,,,,,,RSSSF,rsssf:chile71:38 ogol:6317360,,

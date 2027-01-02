@@ -297,7 +297,6 @@ Nome único no mundo (plano de coleta): cidade antes; sem cidade, "(Peru)"; conf
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/per-3.md`):
 
 - PER3-011 (baixa) C placares — 2006; 2007; 2014: Wikipédia es 'Copa Perú 2006/2007/2014' (não usada pela coleta nesses anos): 3-1, 2-1, 0-1, 2-0 e 0-0; o classificado de cada série é o mesmo nas duas fontes | SUGESTÃO: procurar 3ª fonte (dechalaca.com, imprensa regiona
-- RC5-591 (baixa) B ordem das fases — 2025; 2026: Wikipédia es Liga 3 2025 e 2026: 'Fase Regional' -> 'Fase Final' (Grupos A a D) -> 'Play-offs' (Cuartos de final, Semifinales, Final) (data/coleta/per-3/wikipedia/es_2025.txt l.3929 e 4719-4813) | SUGESTÃO: ordenar as fa
 
 ## 10. Arquivos e comandos
 

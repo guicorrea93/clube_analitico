@@ -818,7 +818,6 @@ Identidades decididas (com o motivo):
 **Achados da revisão em aberto** (`docs/revisao/achados.csv`, provas em `docs/revisao/arg-2.md`):
 
 - ARG2-012 (media) C placares e datas (amostra) — 1938, 1945, 1955, 1965, 1970, 1975, 1985, 1990/91, 2005/06, 2015, 2023: Wikipédia es (temporadas) x RSSSF (base do pacote); a es cita a RSSSF em parte, então não decide sozinha. | SUGESTÃO: conferir as 30 linhas numa 3ª fonte (jornais El Gráfico/Clarín, BDFA) antes de mexer; lista em revisao
-- RC5-589 (baixa) C data e hora (jogo completado) — 2009/10: RSSSF arg2-2010 l.594-597: '[May 11]' sobre 'Atl. Rafaela 2-1 C.A.I. [remaining 45']'; ESPN (juegoId 283891): 12/05/2010, 18:30 UTC = 15:30 local, 2-1 (gols 27', 40' e 83'); Wikipédia es (Primera B Nacional 2009/10) só d
 
 ## 10. Arquivos e comandos
 

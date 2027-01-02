@@ -220,7 +220,7 @@ MEDIA_DE_GOLS: dict[str, str] = {
 # 9. Nueva Chicago, 10. Temperley, 11. Sarmiento 56:49, 33 pts), 1960 (arg2-60:19-20, 4. Deportivo Morón 61:57, 5. Quilmes
 # 62:51, 40 pts: a média de gols dava o contrário; e arg2-60:29-31, 14. Central Córdoba, 15. El Porvenir, 16. Sarmiento 67:80,
 # 28 pts), 1962 (arg2-62:31-32, 12. All Boys 58:79, 13. Lanús 49:56, 32 pts). Fora: 1965 (arg2-65:32 e 35, o Deportivo
-# Italiano 12-9-23 33 pts e o Central Córdoba 13-8-23 24 na página, 11-10-23 32 e 13-9-22 25 no pacote)
+# Italiano 12-9-23 33 pts e o Central Córdoba 13-8-23 24 na página, 11-10-23 32 e 13-9-22 25 no pacote; a ordem da página só entre os empatados: EMPATES_DA_PAGINA)
 ORDEM_DA_PAGINA: dict[str, str] = {"1941": "arg2-41", "1955": "arg2-55", "1959": "arg2-59", "1960": "arg2-60", "1962": "arg2-62",
                                    "1971": "arg2-71"}
 
@@ -233,6 +233,46 @@ def ordem_da_pagina(e: Edicao, p: dict, clubes: list[str], calc: dict) -> dict |
     p.setdefault("log_ordem", []).append(f"RC5-475/D-74: ordem dentro da fase alcançada pela tabela da página ({pg}{prova})"
                                          if ordem else f"RC5-475/D-74: tabela da página não usada ({pg}{prova})")
     return ordem
+
+
+# RC5-498 (02/01/2027, opção A da revisão; D-74 e D-263, item 4; como o empates_da_pagina da chi-2 1967, RC5-590): onde a
+# Table da página não serve inteira (1965: o Deportivo Italiano e o Central Córdoba não fecham com os jogos da própria
+# página, arg2-65:32 e 35), a ordem dela só entre os clubes seguidos da classificação com os mesmos J e pontos, e com esses
+# mesmos J e pontos na página. 1965: Defensores de Belgrano acima do Sarmiento (43 pts, arg2-65:28-29) e El Porvenir acima
+# do Sportivo Dock Sud (33 pts, arg2-65:33-34)
+EMPATES_DA_PAGINA: dict[str, str] = {"1965": "arg2-65"}
+
+
+def empates_da_pagina(e: Edicao, p: dict, linhas: list[dict]) -> None:
+    """RC5-498 (opção A): entre os clubes seguidos da classificação com os mesmos jogos e pontos, e com esses mesmos jogos
+    e pontos na tabela da página EMPATES_DA_PAGINA (a última que traz todos eles), a ordem da página, nas mesmas
+    posições. Os outros clubes não mudam."""
+    pg = EMPATES_DA_PAGINA[e.temporada]
+    ts = [tb["t"] for tb in p["tabelas"] if tb.get("fonte") == pg and "t" in tb and not tb["t"].fase]
+    for t in reversed(ts):
+        pos = {}
+        for r in t.linhas:
+            c = clube(r["nome"], e.ano_inicio)
+            if c:
+                pos[c] = r
+        k = 0
+        feito = []
+        while k < len(linhas):
+            fim = k + 1
+            while fim < len(linhas) and (linhas[fim]["j"], linhas[fim]["pts"]) == (linhas[k]["j"], linhas[k]["pts"]):
+                fim += 1
+            grupo = linhas[k:fim]
+            if len(grupo) > 1 and all(r["clube"] in pos and (pos[r["clube"]]["j"], pos[r["clube"]]["pts"]) == (r["j"], r["pts"])
+                                      for r in grupo):
+                novo = sorted(grupo, key=lambda r: int(pos[r["clube"]]["pos"]))
+                if novo != grupo:
+                    linhas[k:fim] = novo
+                    feito.append(f"{k + 1}º-{fim}º: {', '.join(r['clube'] for r in novo)}")
+            k = fim
+        p.setdefault("log_ordem", []).append(f"RC5-498/D-74: empatados nos jogos e pontos na ordem da tabela da página "
+                                             f"({pg}:{t.linha}): {'; '.join(feito) if feito else 'nenhum mudou'}")
+        return
+    p.setdefault("log_ordem", []).append(f"RC5-498/D-74: tabela da página não achada ({pg})")
 _NOME_LISTA: dict[str, str] = {}
 VICES: dict[str, str] = {}
 VICES_WIKI: dict[str, str] = {}
@@ -398,6 +438,8 @@ def classificacao(e: Edicao, p: dict, calc: dict, nivel: dict, campeao: str | No
             fases.ordem_pagina = ordem_da_pagina(e, p, clubes, calc)
         linhas.sort(key=lambda r: ordem_final.chave(r["clube"], nivel, fases, pts_reg.get(r["clube"], 0) + (r["ajuste"] or 0), r["gp"] - r["gc"], r["gp"],
                                                     j=reg.get(r["clube"], [0])[0]))   # D-247: os jogos dos mesmos pontos   # + a punicao (parecer de 23/12/2026, item 2)
+        if e.temporada in EMPATES_DA_PAGINA:   # RC5-498, opção A: a ordem da página só entre os empatados que batem
+            empates_da_pagina(e, p, linhas)
         ordena_desempates(linhas, p["jogos"], nivel, lambda r: pts_reg.get(r["clube"], 0) + (r["ajuste"] or 0), pv, fases,
                           tabelas=p["tabelas"])   # RC5-137; RC5-418
         # parte 3b do parecer de 23/12/2026 (ordem_final.ordem_rebaixamento, comum desde a parte 3a): quem jogou o grupo do

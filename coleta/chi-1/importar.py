@@ -54,7 +54,10 @@ _ESPN_FORA_DO_CHILE = {("Arena AufSchalke", "Gelsenkirchen"), ("Juan Canuto Pett
 # o estádio fica só com o nome; o que o parêntese diz vai para a observação, em português.
 # (temporada, "página:linha") -> (nota da página, estádio, observação)
 _LOCAL_NOTA = {("2005 Apertura", "chile05:510"): ("at San Carlos de Apoquindo (stadium Univ. Católica)", "San Carlos de Apoquindo",
-                                                  "no San Carlos de Apoquindo, estádio da Universidad Católica")}
+                                                  "no San Carlos de Apoquindo, estádio da Universidad Católica"),
+               # RC5-618 (02/01/2027): a final de 1970, "(in Santiago de Chile)" (chile70:667): a cidade, sem estádio
+               ("1970", "chile70:667"): ("(in Santiago de Chile)", None, "")}
+_CIDADE_NOTA = {("1970", "chile70:667"): "Santiago"}
 # CH-018 (D-17 d): sem a lista da RSSSF, a ficha da Wikipédia em espanhol da temporada (data/coleta/chi-1/wikipedia/);
 # 1968: a chiletops dá Carlos Reinoso 21, mas a es, o campeonatochileno.cl (Zárate 32, um a mais que Osvaldo Castro) e o
 # national-football-teams (32 em 35 jogos) dão Eladio Zárate: a 3ª fonte decide
@@ -198,6 +201,16 @@ def acerta_grupos(jogos: list[dict]) -> None:
         for j in js:
             if j["grupo"] and casa.get(j["m"]) and casa.get(j["v"]) and casa[j["m"]] != casa[j["v"]]:
                 j["grupo"] = ""
+
+
+def troca_mando(j: dict) -> None:
+    """RC5-619: mandante e visitante trocados, com os gols (e pênaltis, W.O.) de lado; o mesmo jogo, a mesma linha."""
+    x = j["j"]
+    j["m"], j["v"], j["gm"], j["gv"] = j["v"], j["m"], j["gv"], j["gm"]
+    j["esp"] = {"wo_m": "wo_v", "wo_v": "wo_m"}.get(j["esp"], j["esp"])
+    x.mandante, x.visitante, x.gm, x.gv = x.visitante, x.mandante, x.gv, x.gm
+    x.gm_of, x.gv_of, x.pen_m, x.pen_v = x.gv_of, x.gm_of, x.pen_v, x.pen_m
+    x.especial = {"wo_m": "wo_v", "wo_v": "wo_m"}.get(x.especial, x.especial)
 
 
 def montar(e: Edicao, cps: dict[str, str]) -> dict:
@@ -462,6 +475,28 @@ def gravar(eds: list[dict]) -> None:
             j = p["jogos"][k]
             for lado, nm in (("m", "mandante"), ("v", "visitante")):
                 nomes_fonte[j[lado]][f"espn:{g[nm]}"].append(e.ano_inicio)
+        # RC5-619 (02/01/2027; decisão da revisão, prova de duas fontes): no solofutbol.cl o 1º clube joga sempre no
+        # próprio estádio (1967: Everton 17 de 17 em Sausalito) e o ogol da liguilla de 1969 dá o mesmo mando; a RSSSF
+        # (chile67, chile69, chile70) não põe o mandante primeiro. No jogo ligado em que o site dá o mando contrário, vale
+        # o dele (mesmo jogo e mesmo id); quando o ogol dá o da RSSSF, duas fontes contra uma: fica o da RSSSF
+        sf_mando: dict[int, str] = {}
+        for k, g in sf.items():
+            j = p["jogos"][k]
+            if not (g["m"] == j["v"] and g["v"] == j["m"]) or j["m"] == j["v"]:
+                continue
+            x = j["j"]
+            rsssf_txt = f"{j['m']} {j['gm']}-{j['gv']} {j['v']}" if j["gm"] is not None else f"{j['m']} x {j['v']}"
+            if (go := og["ligado"].get(k)):
+                d["log"].append(f"RC5-619: mando da RSSSF mantido — {rsssf_txt}: o ogol ({go['id']}) dá o mesmo mando da "
+                                f"RSSSF e o solofutbol o contrário ({g['ref']}); duas fontes contra uma")
+                continue
+            if x.gols_texto:   # (nenhum nas edições do solofutbol; os autores vêm na ordem da RSSSF)
+                d["log"].append(f"RC5-619: mando da RSSSF mantido — {rsssf_txt}: o jogo tem autores dos gols na ordem da página")
+                continue
+            troca_mando(j)
+            sf_mando[k] = rsssf_txt
+        if sf_mando:
+            d["log"].append(f"RC5-619: {len(sf_mando)} jogos com o mando do solofutbol.cl (a RSSSF dá ao contrário)")
         for j in sorted(p["jogos"], key=lambda j: (ordem_f.index(j["fase"]), j["j"].linha if j["j"] else 10 ** 6)):
             n += 1
             pid = f"{eid}-{n:04d}"
@@ -528,7 +563,7 @@ def gravar(eds: list[dict]) -> None:
                 local = _LOCAL_NOTA[(e.temporada, x.texto)][1]
             loc_clube = clube(local, e.ano_inicio) if local else None
             estadio = (ex or {}).get("estadio") or (f"Estádio do {loc_clube}" if loc_clube else local)
-            cidade = (ex or {}).get("cidade")
+            cidade = (ex or {}).get("cidade") or (_CIDADE_NOTA.get((e.temporada, x.texto)) if x else None)
             rodada, data, hora = (x.rodada if x else None), (x.data if x else ex.get("data")), None
             base = (x.texto.split(":")[0] if x.texto.startswith(("ogol:", "espn:")) else "rsssf") if x else "rsssf"
             fonte_id = (x.texto if base != "rsssf" else f"rsssf:{x.texto}") if x else ex["fonte_id"]
@@ -549,9 +584,11 @@ def gravar(eds: list[dict]) -> None:
                 data = gi["data"]
                 rodada = rodada or gi.get("rodada")
                 obs.append(f"data do ogol, que traz o jogo com o mando trocado ({gi['mandante']} {gi['gols_mandante']}-"
+                           f"{gi['gols_visitante']} {gi['visitante']})" if k not in sf_mando else
+                           f"data do ogol, que traz o mesmo mando do solofutbol.cl ({gi['mandante']} {gi['gols_mandante']}-"
                            f"{gi['gols_visitante']} {gi['visitante']})")
-            gs = sf.get(k)   # CH-028 (02/01/2027): só a data, e só no jogo ainda sem data
-            if gs:
+            gs = sf.get(k)   # CH-028 (02/01/2027): a data, e só no jogo ainda sem data (RC5-619: e o mando)
+            if gs and not gs.get("data_errada"):
                 if not data and e.ano_inicio - 1 <= int(gs["data"][:4]) <= e.ano_fim + 1:
                     fonte_id += f" {gs['ref']}"
                     data = gs["data"]
@@ -559,6 +596,10 @@ def gravar(eds: list[dict]) -> None:
                 elif data and abs(outras_fontes._dia(data) - outras_fontes._dia(gs["data"])) > 3:
                     d["log"].append(f"data diferente no solofutbol — {j['m']} x {j['v']}: {data}, solofutbol {gs['data']} "
                                     f"({gs['ref']}); fica a de antes")
+            if k in sf_mando:   # RC5-619
+                if gs["ref"] not in fonte_id.split():
+                    fonte_id += f" {gs['ref']}"
+                obs.append(f"mando pelo solofutbol.cl; a RSSSF dá ao contrário ({sf_mando[k]})")
             ge = es["ligado"].get(k)
             if ge:
                 fonte_id += f" espn:{ge['id']}"

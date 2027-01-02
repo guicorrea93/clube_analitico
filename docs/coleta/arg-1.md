@@ -63,7 +63,7 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 | 1927 | 34 | 564 (563) | 1646 | 264 | 0 / 2 | San Lorenzo | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1928 | 36 | 631 (630) | 1899 | 249 | 0 / 1 | Huracán | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1929 | 35 | 291 (291) | 760 | 3 | 3 / 2 | Gimnasia La Plata | calculada: tabelas publicadas da 1ª fase (com os W.O.) mais os jogos das outras fases |
-| 1930 | 36 | 633 (630) | 1990 | 636 | 0 / 2 | Boca Juniors | calculada (fase alcançada, pontos, saldo, gols pró) |
+| 1930 | 36 | 633 (630) | 1990 | 636 | 1 / 1 | Boca Juniors | RSSSF (arg30) |
 | 1931 Liga | 18 | 311 (306) | 1093 | 0 | 0 / 1 | Boca Juniors | RSSSF (arg31) |
 | 1931 Asociación | 17 | 128 (128) | 402 | 5 | 2 / 0 | Estudiantil Porteño | calculada (fase alcançada, pontos, saldo, gols pró) |
 | 1932 Liga | 18 | 311 (307) | 1078 | 3 | 1 / 0 | River Plate | RSSSF (arg32) |
@@ -998,18 +998,17 @@ Gerado por `python coleta/arg-1/importar.py`. Pacote em `data/coleta/arg-1/pacot
 
 ### 1930
 
-- tabela publicada x jogos — arg30:28: Sportivo Buenos Aires tabela [35, 18, 5, 12, 58, 44] jogos [35, 17, 6, 12, 58, 44] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arg30:28: Argentino del Sud tabela [35, 1, 2, 32, 14, 100] jogos [35, 1, 3, 31, 14, 100] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arghist-ama1920s:867: Chacarita Juniors tabela [35, 18, 6, 11, 57, 43] jogos [35, 18, 6, 11, 58, 44] — a diferença vem de Sportivo Palermo x Chacarita Juniors (1930-06-08), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arghist-ama1920s:867: Sportivo Buenos Aires tabela [35, 18, 5, 12, 57, 44] jogos [35, 17, 6, 12, 58, 44] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arghist-ama1920s:867: Huracán tabela [35, 16, 7, 12, 75, 49] jogos [35, 16, 7, 12, 78, 52] — a diferença vem de Huracán x San Fernando (1931-01-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arghist-ama1920s:867: Ferro Carril Oeste tabela [35, 13, 8, 14, 45, 55] jogos [35, 13, 8, 14, 46, 56] — a diferença vem de Excursionistas x Ferro Carril Oeste (1930-11-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arghist-ama1920s:867: San Fernando tabela [35, 13, 7, 15, 47, 63] jogos [35, 13, 7, 15, 50, 67] — a diferença vem de Huracán x San Fernando (1931-01-03), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arghist-ama1920s:867: Excursionistas tabela [35, 11, 6, 18, 32, 56] jogos [35, 11, 6, 18, 33, 58] — a diferença vem de Excursionistas x Ferro Carril Oeste (1930-11-09), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arghist-ama1920s:867: Sportivo Palermo tabela [35, 7, 11, 17, 46, 65] jogos [35, 7, 11, 17, 47, 66] — a diferença vem de Sportivo Palermo x Chacarita Juniors (1930-06-08), decidido fora de campo ou abandonado: a tabela conta esse jogo de outro jeito (gols do campo, sem gols ou sem o jogo)
-- tabela publicada x jogos — arghist-ama1920s:867: San Isidro tabela [35, 6, 11, 18, 29, 66] jogos [35, 6, 11, 18, 30, 66] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
-- tabela publicada x jogos — arghist-ama1920s:867: Argentino del Sud tabela [35, 1, 2, 32, 14, 100] jogos [35, 1, 3, 31, 14, 100] — mesmo número de jogos; placar diferente em algum jogo do clube (a página não diz qual)
+- tabela publicada x jogos — arghist-ama1920s:867: Chacarita Juniors tabela [35, 18, 6, 11, 57, 43] jogos [35, 18, 6, 11, 58, 44] — a outra tabela publicada (arg30) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — arghist-ama1920s:867: Sportivo Buenos Aires tabela [35, 18, 5, 12, 57, 44] jogos [35, 18, 5, 12, 58, 44] — a outra tabela publicada (arg30) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — arghist-ama1920s:867: Huracán tabela [35, 16, 7, 12, 75, 49] jogos [35, 16, 7, 12, 78, 52] — a outra tabela publicada (arg30) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — arghist-ama1920s:867: Ferro Carril Oeste tabela [35, 13, 8, 14, 45, 55] jogos [35, 13, 8, 14, 46, 56] — a outra tabela publicada (arg30) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — arghist-ama1920s:867: San Fernando tabela [35, 13, 7, 15, 47, 63] jogos [35, 13, 7, 15, 50, 67] — a outra tabela publicada (arg30) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — arghist-ama1920s:867: Excursionistas tabela [35, 11, 6, 18, 32, 56] jogos [35, 11, 6, 18, 33, 58] — a outra tabela publicada (arg30) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — arghist-ama1920s:867: Sportivo Palermo tabela [35, 7, 11, 17, 46, 65] jogos [35, 7, 11, 17, 47, 66] — a outra tabela publicada (arg30) fecha com os jogos: o erro é desta tabela
+- tabela publicada x jogos — arghist-ama1920s:867: San Isidro tabela [35, 6, 11, 18, 29, 66] jogos [35, 6, 11, 18, 30, 66] — a outra tabela publicada (arg30) fecha com os jogos: o erro é desta tabela
+- corrigido — Argentino del Sud x Sportivo Buenos Aires (1930-08-24): suspenso aos 10' com 0-0 e não continuado, o Argentino del Sud perdeu os pontos: a tabela da página dá a vitória ao Sportivo Buenos Aires (35 J, 18-5-12, 58-44, 41 pts) e a derrota ao Argentino del Sud (1-2-32, 14-100, 4 pts) (RC5-621)
 - W.O./pontos para o visitante — Sportivo Palermo 1-1 Chacarita Juniors (1930-06-08): Suspended at 44; not continued, Chacarita Juniors won points
+- W.O./pontos para o visitante — Argentino del Sud 0-0 Sportivo Buenos Aires (1930-08-24): Suspended at 10; not continued, Argentino del Sud lost points
 - W.O./pontos para o mandante — Excursionistas 1-1 Ferro Carril Oeste (1930-11-09): Suspended at 50; not continued, Excursionistas won points
 - W.O./pontos para o visitante — Racing Club Talleres de Remedios de Escalada (1930-11-30): Racing Club withdrew
 - abandonado/suspenso, sem valer — Quilmes 0-0 Defensores de Belgrano (1930-12-14): Suspended at 42; played again on Dec 28
