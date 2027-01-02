@@ -62,12 +62,17 @@ clubes à parte. Os times de clubes da China continental levam o país CHN.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogos anulados ficam de fora (2009/10, 2013/14 e 2019/20,
 os de quem foi excluído ou desistiu); jogo abandonado e jogado de novo: fica o novo. Jogos: a RSSSF; o ogol em 2011/12
-(conferido com as caixas de jogo da Wikipédia); a matriz da Wikipédia em 2010/11 (sem a data). Correções com prova em
+(conferido com as caixas de jogo da Wikipédia); a matriz da Wikipédia em 2010/11, com a data e a rodada do
+transfermarkt (e o Tuen Mun 0-3 Tai Po dele, que fecha a tabela da RSSSF). Correções com prova em
 `coleta/hkg-1/explicacoes.py` (placares virados nas tabelas de confrontos de 1997/98 e 1999/2000 e na rodada 7 de
 2000/01, que fecham as tabelas da RSSSF). Classificação: a tabela final da RSSSF, com o campeão e o vice da lista em
 cima; nas temporadas em fases, a final e os grupos (parte2.py). Pontos por vitória tirados da tabela (2 até 1986/87, 3
 de 1987/88 em diante; em 1987/88 e 1988/89 o empate decidido nos pênaltis valia 2 pontos ao vencedor, que ficam em
-`ajuste_pontos`). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+`ajuste_pontos`). Rebaixado: o marcado na página, conferido contra a temporada seguinte (quem caiu e ficou pela vaga de
+outro clube fica com a marca e a nota, D-319; o salvo pela ampliação da liga fica sem a marca, com a nota). Artilheiro só
+com duas fontes que batem no nome e nos gols (D-75): a soma dos gols com autor (ao menos 95% dos gols com autor)
+conferida com a Wikipédia zh, ou as listas das Wikipédias en e zh (D-312). Grafias do mesmo autor no mesmo clube e
+temporada juntas (acento, caixa, apóstrofo, hífen, a sobra "*" da página).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.

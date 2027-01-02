@@ -45,12 +45,17 @@ clubes à parte. Os times de clubes da China continental levam o país CHN.
 
 **Regras:** placar oficial; jogo dado (`awd`) com o placar dado; jogos anulados ficam de fora (2009/10, 2013/14 e 2019/20,
 os de quem foi excluído ou desistiu); jogo abandonado e jogado de novo: fica o novo. Jogos: a RSSSF; o ogol em 2011/12
-(conferido com as caixas de jogo da Wikipédia); a matriz da Wikipédia em 2010/11 (sem a data). Correções com prova em
+(conferido com as caixas de jogo da Wikipédia); a matriz da Wikipédia em 2010/11, com a data e a rodada do
+transfermarkt (e o Tuen Mun 0-3 Tai Po dele, que fecha a tabela da RSSSF). Correções com prova em
 `coleta/hkg-1/explicacoes.py` (placares virados nas tabelas de confrontos de 1997/98 e 1999/2000 e na rodada 7 de
 2000/01, que fecham as tabelas da RSSSF). Classificação: a tabela final da RSSSF, com o campeão e o vice da lista em
 cima; nas temporadas em fases, a final e os grupos (parte2.py). Pontos por vitória tirados da tabela (2 até 1986/87, 3
 de 1987/88 em diante; em 1987/88 e 1988/89 o empate decidido nos pênaltis valia 2 pontos ao vencedor, que ficam em
-`ajuste_pontos`). Artilheiro: a soma dos gols com autor quando ao menos 95% dos gols têm autor.
+`ajuste_pontos`). Rebaixado: o marcado na página, conferido contra a temporada seguinte (quem caiu e ficou pela vaga de
+outro clube fica com a marca e a nota, D-319; o salvo pela ampliação da liga fica sem a marca, com a nota). Artilheiro só
+com duas fontes que batem no nome e nos gols (D-75): a soma dos gols com autor (ao menos 95% dos gols com autor)
+conferida com a Wikipédia zh, ou as listas das Wikipédias en e zh (D-312). Grafias do mesmo autor no mesmo clube e
+temporada juntas (acento, caixa, apóstrofo, hífen, a sobra "*" da página).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF; a tabela da RSSSF contra a da Wikipédia; os placares
 da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
@@ -778,12 +783,14 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - autores dos gols de 74 jogo(s) pelas caixas de jogo do artigo da Wikipédia (246 gols).
 - Wikipédia: 90 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 85 placares iguais, 0 diferentes.
+- Artilheiro: Tales Schutz (South China), 17.
 
 ### 2007/08
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - autores dos gols de 77 jogo(s) pelas caixas de jogo do artigo da Wikipédia (282 gols).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - caixas da Wikipédia: 90 placares iguais, 0 diferentes.
 - Artilheiro: Detinho (South China), 19.
 
@@ -794,17 +801,18 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - 2 jogo(s) com o mando pela matriz da Wikipédia (a lista da RSSSF não diz o mando).
 - autores dos gols de 137 jogo(s) pelas caixas de jogo do artigo da Wikipédia (502 gols).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - ogol: 149 placares iguais, 0 diferentes.
 - Wikipédia: 155 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 154 placares iguais, 0 diferentes.
-- Artilheiro: Giovane (Sun Hei), 18.
+- Artilheiro: Giovane (Sun Hei), 18; Detinho (South China), 18.
 
 ### 2009/10
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: RSSSF.
 - o Tuen Mun Progoal foi desclassificado em novembro de 2009 e os jogos dele foram anulados (RSSSF: "disqualified; all results annulled"): fica fora da tabela e dos jogos.
-- a tabela e a caixa de jogo da Wikipédia dão Tai Chung (Resources Capital) 0-3 South China em 16/05/2010 (South China 13-3-2, 51-21; Tai Chung 4-6-8, 14-27); a RSSSF, o ogol e a matriz de resultados da Wikipédia dão 1-1, que fica (talvez um jogo dado depois; nenhuma fonte diz).
+- a tabela e a caixa de jogo da Wikipédia dão Tai Chung (Resources Capital) 0-3 South China em 16/05/2010 (South China 13-3-2, 51-21; Tai Chung 4-6-8, 14-27); o transfermarkt também dá 0-3 (20ª rodada); a RSSSF, o ogol, a matriz de resultados da Wikipédia e o Soccerway (int.soccerway.com, premier-league-2009-2010) dão 1-1, que fica (a tabela da RSSSF fecha com ele; talvez um jogo dado depois; nenhuma fonte diz).
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 84 jogo(s) pelas caixas de jogo do artigo da Wikipédia (275 gols).
 - ogol: 90 placares iguais, 0 diferentes.
@@ -817,9 +825,10 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 
 - Formato: pontos corridos, 10 clubes.
 - Jogos: Wikipédia.
-- jogos da matriz de resultados da Wikipédia: a tabela da RSSSF dá ao Tai Po 37-21 e ao Tuen Mun 16-30; a matriz dá 36-22 e 17-29 (um gol a mais para o Tuen Mun num dos dois Tai Po x Tuen Mun, sem mudar o resultado); fica a matriz.
+- jogos da matriz de resultados da Wikipédia, com a data e a rodada do transfermarkt (HKG1-004); o Tuen Mun x Tai Po de 25/09/2010 é 0-3 pelo transfermarkt (a matriz dá 1-2), e com ele os jogos fecham a tabela da RSSSF (Tai Po 37-21, Tuen Mun 16-30; HKG1-003); o Tai Po x Hong Kong FC é 0-0 no transfermarkt, mas o 1-1 da matriz fecha a tabela da RSSSF e fica.
 - jogos da matriz de resultados da Wikipédia (a RSSSF e o ogol não têm os jogos), sem a data.
-- Diferenças: tabela, Tai Po: RSSSF {'jogos': 18, 'vitorias': 8, 'empates': 3, 'derrotas': 7, 'gols_pro': 37, 'gols_contra': 21}, jogos {'jogos': 18, 'vitorias': 8, 'empates': 3, 'derrotas': 7, 'gols_pro': 36, 'gols_contra': 22}; tabela, Tuen Mun: RSSSF {'jogos': 18, 'vitorias': 5, 'empates': 3, 'derrotas': 10, 'gols_pro': 16, 'gols_contra': 30}, jogos {'jogos': 18, 'vitorias': 5, 'empates': 3, 'derrotas': 10, 'gols_pro': 17, 'gols_contra': 29}.
+- 90 jogo(s) com a data e a rodada do transfermarkt (a matriz da Wikipédia não tem a data).
+- Artilheiro: Jordi Tarrés (Kitchee), 12; Makhosonke Bhengu (Fourway Rangers), 12.
 
 ### 2011/12
 
@@ -828,6 +837,7 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - Hong Kong Sapling x Hong Kong Pegasus: placar da Wikipédia (o ogol dá 2-0).
 - Tai Po x South China: placar da Wikipédia (o ogol dá 0-0).
 - autores dos gols de 54 jogo(s) pelas caixas de jogo do artigo da Wikipédia (191 gols).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - Wikipédia: 90 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 90 placares iguais, 0 diferentes.
 
@@ -837,10 +847,11 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 84 jogo(s) pelas caixas de jogo do artigo da Wikipédia (317 gols).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - ogol: 90 placares iguais, 0 diferentes.
 - Wikipédia: 90 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 90 placares iguais, 0 diferentes.
-- Artilheiro: McKee (Hong Kong Pegasus), 14.
+- Artilheiro: McKee (Hong Kong Pegasus), 16.
 
 ### 2013/14
 
@@ -860,10 +871,11 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - o "Season Playoff" das vagas da Ásia fica fora.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 65 jogo(s) pelas caixas de jogo do artigo da Wikipédia (228 gols).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 2 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - ogol: 72 placares iguais, 0 diferentes.
 - Wikipédia: 72 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 68 placares iguais, 0 diferentes.
-- Artilheiro: Giovane (Eastern (Hong Kong)), 15.
+- Artilheiro: Giovane (Eastern (Hong Kong)), 17.
 
 ### 2015/16
 
@@ -871,6 +883,7 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 68 jogo(s) pelas caixas de jogo do artigo da Wikipédia (213 gols).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - ogol: 50 placares iguais, 0 diferentes.
 - Wikipédia: 70 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 72 placares iguais, 0 diferentes.
@@ -890,6 +903,7 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 90 jogo(s) pelas caixas de jogo do artigo da Wikipédia (302 gols).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - ogol: 90 placares iguais, 0 diferentes.
 - Wikipédia: 90 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 90 placares iguais, 0 diferentes.
@@ -901,10 +915,11 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 85 jogo(s) pelas caixas de jogo do artigo da Wikipédia (325 gols).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 1 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - ogol: 90 placares iguais, 0 diferentes.
 - Wikipédia: 90 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 90 placares iguais, 0 diferentes.
-- Artilheiro: Bleda (Eastern (Hong Kong)), 12.
+- Artilheiro: Bleda (Eastern (Hong Kong)), 12; Lucas Silva (Kitchee), 12.
 
 ### 2019/20
 
@@ -946,10 +961,11 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 85 jogo(s) pelas caixas de jogo do artigo da Wikipédia (286 gols).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 5 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - ogol: 90 placares iguais, 0 diferentes.
 - Wikipédia: 90 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 90 placares iguais, 0 diferentes.
-- Artilheiro: Damjanović (Kitchee), 17.
+- Artilheiro: Damjanović (Kitchee), 17; Everton (Lee Man), 17; Mingazov (Kitchee), 17.
 
 ### 2023/24
 
@@ -957,6 +973,7 @@ da RSSSF contra os do ogol, os da matriz da Wikipédia e os das caixas de jogo.
 - Jogos: RSSSF.
 - jogos pela RSSSF (fecha a tabela final); o ogol confere os placares.
 - autores dos gols de 31 jogo(s) pelas caixas de jogo do artigo da Wikipédia (110 gols).
+- autores, grafias do mesmo jogador no mesmo clube juntas (os gols não mudam): 11 que só mudam por acento, caixa, espaço, apóstrofo ou hífen (fica a mais usada).
 - ogol: 109 placares iguais, 0 diferentes.
 - Wikipédia: 109 placares iguais, 0 diferentes.
 - caixas da Wikipédia: 32 placares iguais, 0 diferentes.

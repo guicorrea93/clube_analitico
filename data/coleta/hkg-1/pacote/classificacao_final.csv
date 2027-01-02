@@ -623,7 +623,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1982/83,7,Tung Sing,18,7,3,8,24,29,17,,,RSSSF (com o campeão da lista em cima),
 1982/83,8,Ryoden,18,5,6,7,27,32,16,,,RSSSF (com o campeão da lista em cima),
 1982/83,9,Tsuen Wan,18,4,4,10,17,23,12,,,RSSSF (com o campeão da lista em cima),
-1982/83,10,South China,18,3,3,12,16,29,9,,,RSSSF (com o campeão da lista em cima),
+1982/83,10,South China,18,3,3,12,16,29,9,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: caiu no campo (o último); ficou na 1ª divisão de 1983/84 porque o Police recusou o acesso (RSSSF hk83: ""NB: South China not relegated after Police refused promotion""); a marca fica (D-319)"
 1983/84,1,Seiko,16,10,5,1,40,19,25,,campeao,RSSSF (com o campeão da lista em cima),
 1983/84,2,Bulova,16,11,3,2,25,10,25,,,RSSSF (com o campeão da lista em cima),
 1983/84,3,Happy Valley,16,8,4,4,23,12,20,,,RSSSF (com o campeão da lista em cima),
@@ -696,7 +696,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1990/91,6,Kui Tan,18,5,7,6,20,24,22,,,RSSSF (com o campeão da lista em cima),
 1990/91,7,Eastern (Hong Kong),18,4,8,6,21,22,20,,,RSSSF (com o campeão da lista em cima),
 1990/91,8,Hong Kong FC,18,6,2,10,14,34,20,,,RSSSF (com o campeão da lista em cima),
-1990/91,9,Sing Tao,18,3,5,10,13,35,14,,,RSSSF (com o campeão da lista em cima),"a RSSSF (hk91) marca ""Relegated"", mas o Sing Tao ficou na 1ª divisão de 1991/92 (4º; o Lai Sun desistiu: ""NB: Lai Sun withdrew for 1991/92""); a Wikipédia dá status ""N"" (não rebaixado)"
+1990/91,9,Sing Tao,18,3,5,10,13,35,14,,rebaixado,RSSSF (com o campeão da lista em cima),"rebaixado: caiu no campo (RSSSF hk91: ""Relegated""); ficou na 1ª divisão de 1991/92 (4º) pela desistência do Lai Sun (""NB: Lai Sun withdrew for 1991/92""; a Wikipédia dá status ""N""); a marca fica (D-319)"
 1990/91,10,Martini,18,1,5,12,7,29,8,,rebaixado,RSSSF (com o campeão da lista em cima),
 1991/92,1,South China,18,15,1,2,65,13,46,,campeao,RSSSF (com o campeão da lista em cima),
 1991/92,2,Eastern (Hong Kong),18,14,3,1,55,12,45,,,RSSSF (com o campeão da lista em cima),
@@ -827,7 +827,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2005/06,4,Kitchee,14,5,6,3,24,13,21,,,RSSSF (com o campeão da lista em cima),
 2005/06,5,Lanwa,14,4,5,5,14,20,17,,,RSSSF (com o campeão da lista em cima),
 2005/06,6,Citizen (Hong Kong),14,3,6,5,20,25,15,,,RSSSF (com o campeão da lista em cima),
-2005/06,7,South China,14,3,4,7,18,22,13,,,RSSSF (com o campeão da lista em cima),
+2005/06,7,South China,14,3,4,7,18,22,13,,,RSSSF (com o campeão da lista em cima),"seria rebaixado (o último dos que contam; o Hong Kong 08 era isento); ficou pela ampliação da liga (RSSSF hk06: ""South China were originally relegated (Hong Kong 08 being exempt from relegation) but reprieved due to the extension"")"
 2005/06,8,Hong Kong 08,14,0,2,12,3,43,2,,,RSSSF (com o campeão da lista em cima),
 2006/07,1,South China,18,13,3,2,47,18,42,,campeao,RSSSF (com o campeão da lista em cima),
 2006/07,2,Kitchee,18,13,3,2,51,19,42,,,RSSSF (com o campeão da lista em cima),
@@ -900,7 +900,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2012/13,6,Rangers (Hong Kong),18,5,5,8,32,52,20,,,RSSSF (com o campeão da lista em cima),
 2012/13,7,Sun Hei,18,4,8,6,26,33,20,,,RSSSF (com o campeão da lista em cima),
 2012/13,8,Citizen (Hong Kong),18,5,5,8,31,27,20,,,RSSSF (com o campeão da lista em cima),
-2012/13,9,Metro Gallery,18,4,8,6,25,34,20,,,RSSSF (com o campeão da lista em cima),
+2012/13,9,Metro Gallery,18,4,8,6,25,34,20,,,RSSSF (com o campeão da lista em cima),"seria rebaixado (abaixo da linha de corte); ficou pela ampliação da liga (RSSSF hk2013: ""NB: Yokohama FC not relegated as top level extended to 12 clubs""; o Yokohama FC é o Metro Gallery)"
 2012/13,10,Tai Po,18,4,7,7,34,44,19,,rebaixado,RSSSF (com o campeão da lista em cima),
 2013/14,1,Kitchee,18,15,3,0,47,12,48,,campeao,RSSSF (com o campeão da lista em cima),
 2013/14,2,Hong Kong Pegasus,18,10,2,6,40,28,32,,,RSSSF (com o campeão da lista em cima),

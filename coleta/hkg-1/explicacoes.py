@@ -83,12 +83,67 @@ TABELA_RSSSF: dict = {
     "2003/04": "a lista da RSSSF põe o Nancheng Real Estate como mandante nos dois jogos com o Sunray Cave (0-0 e 3-0); "
                "fica a lista",
     "2009/10": "a tabela e a caixa de jogo da Wikipédia dão Tai Chung (Resources Capital) 0-3 South China em 16/05/2010 "
-               "(South China 13-3-2, 51-21; Tai Chung 4-6-8, 14-27); a RSSSF, o ogol e a matriz de resultados da "
-               "Wikipédia dão 1-1, que fica (talvez um jogo dado depois; nenhuma fonte diz)",
-    "2010/11": "jogos da matriz de resultados da Wikipédia: a tabela da RSSSF dá ao Tai Po 37-21 e ao Tuen Mun 16-30; a "
-               "matriz dá 36-22 e 17-29 (um gol a mais para o Tuen Mun num dos dois Tai Po x Tuen Mun, sem mudar o "
-               "resultado); fica a matriz",
+               "(South China 13-3-2, 51-21; Tai Chung 4-6-8, 14-27); o transfermarkt também dá 0-3 (20ª rodada); a RSSSF, "
+               "o ogol, a matriz de resultados da Wikipédia e o Soccerway (int.soccerway.com, premier-league-2009-2010) "
+               "dão 1-1, que fica (a tabela da RSSSF fecha com ele; talvez um jogo dado depois; nenhuma fonte diz)",
+    "2010/11": "jogos da matriz de resultados da Wikipédia, com a data e a rodada do transfermarkt (HKG1-004); o Tuen Mun x "
+               "Tai Po de 25/09/2010 é 0-3 pelo transfermarkt (a matriz dá 1-2), e com ele os jogos fecham a tabela da "
+               "RSSSF (Tai Po 37-21, Tuen Mun 16-30; HKG1-003); o Tai Po x Hong Kong FC é 0-0 no transfermarkt, mas o "
+               "1-1 da matriz fecha a tabela da RSSSF e fica",
 }
+# o placar de um jogo da matriz de resultados da Wikipédia (sem data) corrigido por outra fonte: (temporada, mandante,
+# visitante) -> (gm, gv, nota)
+WIKI_CORRIGE: dict = {
+    ("2010/11", "Tuen Mun", "Tai Po"): (0, 3, "placar do transfermarkt (0-3, 25/09/2010, 4ª rodada); a matriz da Wikipédia "
+                                              "dá 1-2; com o 0-3 os jogos fecham a tabela da RSSSF (Tai Po 37-21, Tuen "
+                                              "Mun 16-30)"),
+}
+# a data (e a rodada) do transfermarkt nos jogos sem data (HKG1-004, recado da revisão de 02/01/2027): temporada ->
+# (saison_id do transfermarkt, {nome no transfermarkt: clube}); casa pelo par (um jogo por par e mando na temporada)
+TM_DATAS: dict = {
+    "2010/11": (2010, {"Biu Chun Rangers": "Fourway Rangers"}),
+}
+# D-75 (HKG1-002, recado da revisão de 02/01/2027): o artilheiro só com duas fontes que batem no nome e nos gols. A soma
+# dos gols com autor (as caixas de jogo da Wikipédia en) só entra com a 2ª fonte: temporada -> texto
+_ZH_JIA = "a lista 歷屆神射手 da Wikipédia zh (artigo 香港甲組足球聯賽)"
+_ZH_PREM = "o 射手榜 da Wikipédia zh (artigo da temporada, com a referência do hkfa.com)"
+ARTILHEIRO_CONFERE: dict = {
+    "2007/08": f"confere com {_ZH_JIA}: 迪天奴 (Detinho), 南華, 19",
+    "2009/10": f"confere com {_ZH_JIA}: 卡爾 (Cahê), 晨曦, 14",
+    "2012/13": f"confere com {_ZH_JIA}: 麥基 (McKee), 太陽飛馬, 16",
+    "2015/16": f"confere com {_ZH_PREM}: 基奧雲尼 (Giovane) e Adrović, 10",
+    "2017/18": f"confere com {_ZH_PREM}: 盧卡斯 (Lucas), 傑志, 15",
+    "2019/20": f"confere com {_ZH_PREM}: Déblé e Sartori, 6",
+    "2020/21": f"confere com {_ZH_PREM}: Damjanović, 傑志, 17",
+    "2021/22": f"confere com {_ZH_PREM}: Pereira e Bazán, 7",
+}
+# o artilheiro pelas listas, quando a soma não tem o artilheiro todo (as Wikipédias en e zh batem nestas temporadas e
+# divergem em outras, como 2011/12, Sandro 11 na en e 12 na zh: duas fontes, D-312): temporada -> [(jogador, clube, gols,
+# fonte)]; a lista troca a da soma. 2011/12 fica sem artilheiro (en 11, zh 12)
+_EN_ZH = "a tabela \"Top scorers\" da Wikipédia en (artigo da temporada, com a referência do hkfa.com) e {zh} (D-312)"
+ARTILHEIRO: dict = {
+    "2006/07": [("Tales Schutz", "South China", 17, _EN_ZH.format(zh=_ZH_JIA) + ": Tales Schütz / T·史高斯, 17")],
+    "2008/09": [("Giovane", "Sun Hei", 18, "soma dos gols com autor (502 de 516); confere com " + _ZH_JIA +
+                 " (基奧雲尼, 18) e com a tabela \"Top scorers\" da Wikipédia en"),
+                ("Detinho", "South China", 18, _EN_ZH.format(zh=_ZH_JIA) + ": Detinho / 迪天奴, 18; a soma dos gols com "
+                                                                             "autor dá 17 (502 de 516)")],
+    "2010/11": [("Jordi Tarrés", "Kitchee", 12, _EN_ZH.format(zh=_ZH_JIA) + ": Jordi Tarrés / 佐迪, 12"),
+                ("Makhosonke Bhengu", "Fourway Rangers", 12, _EN_ZH.format(zh=_ZH_JIA) + ": Makhosonke Bhengu / 馬高遜, "
+                                                                                          "12")],
+    "2014/15": [("Giovane", "Eastern (Hong Kong)", 17, "a Wikipédia en (\"top_goalscorer = Giovane (17 goals)\") e " + _ZH_PREM
+                 + " (基奧雲尼, 17), D-312; a soma dos gols com autor dá 15 (228 de 240)")],
+    "2018/19": [("Bleda", "Eastern (Hong Kong)", 12, "soma dos gols com autor (325 de 330); confere com " + _ZH_PREM +
+                 " (洛迪古斯, 12) e com a Wikipédia en"),
+                ("Lucas Silva", "Kitchee", 12, _EN_ZH.format(zh=_ZH_PREM) + ": Lucas Silva / 盧卡斯, 12; a soma dos gols com "
+                                                                            "autor dá 11 (325 de 330)")],
+    "2022/23": [("Damjanović", "Kitchee", 17, "soma dos gols com autor (286 de 286); confere com " + _ZH_PREM +
+                 " (丹恩奴域, 17) e com a Wikipédia en"),
+                ("Everton", "Lee Man", 17, "soma dos gols com autor (286 de 286, com a grafia \"*Everton\" junta); "
+                                           "confere com " + _ZH_PREM + " (艾華頓, 17) e com a Wikipédia en (Everton Camargo)"),
+                ("Mingazov", "Kitchee", 17, _EN_ZH.format(zh=_ZH_PREM) + ": Ruslan Mingazov / 明加索夫, 17; a soma dos gols "
+                                                                          "com autor dá 14 (286 de 286)")],
+}
+
 # linhas da tabela da RSSSF sem as vitórias, os empates e as derrotas: temporada -> [(posição, nome, jogos, v, e, d, gols
 # pró, gols contra, pontos, observação)]
 LINHAS_EXTRA: dict = {
@@ -123,7 +178,19 @@ REBAIXADO: dict = {
                              "rebaixado: não entrou na Premier League nova (RSSSF hk2014: \"NB: Southern, Sun Hei and "
                              "Citizen all relegated to the second level 2014/15\"; Wikipédia: status \"R\")"),
 }
+# recado da revisão de 02/01/2027 (HKG1-006, D-319): quem caiu no campo e ficou na 1ª divisão pela vaga de outro clube fica
+# com a marca e a nota; só o salvo pela ampliação da liga fica sem a marca, com a nota (HKG1-007)
+REBAIXADO["1982/83"] = {"South China": "rebaixado: caiu no campo (o último); ficou na 1ª divisão de 1983/84 porque o Police "
+                                       "recusou o acesso (RSSSF hk83: \"NB: South China not relegated after Police refused "
+                                       "promotion\"); a marca fica (D-319)"}
+REBAIXADO["1990/91"] = {"Sing Tao": "rebaixado: caiu no campo (RSSSF hk91: \"Relegated\"); ficou na 1ª divisão de 1991/92 (4º) "
+                                    "pela desistência do Lai Sun (\"NB: Lai Sun withdrew for 1991/92\"; a Wikipédia dá status "
+                                    "\"N\"); a marca fica (D-319)"}
 NAO_REBAIXADO: dict = {
-    "1990/91": {"Sing Tao": "a RSSSF (hk91) marca \"Relegated\", mas o Sing Tao ficou na 1ª divisão de 1991/92 (4º; o Lai Sun "
-                            "desistiu: \"NB: Lai Sun withdrew for 1991/92\"); a Wikipédia dá status \"N\" (não rebaixado)"},
+    "2005/06": {"South China": "seria rebaixado (o último dos que contam; o Hong Kong 08 era isento); ficou pela ampliação "
+                               "da liga (RSSSF hk06: \"South China were originally relegated (Hong Kong 08 being exempt from "
+                               "relegation) but reprieved due to the extension\")"},
+    "2012/13": {"Metro Gallery": "seria rebaixado (abaixo da linha de corte); ficou pela ampliação da liga (RSSSF hk2013: "
+                                 "\"NB: Yokohama FC not relegated as top level extended to 12 clubs\"; o Yokohama FC é o "
+                                 "Metro Gallery)"},
 }

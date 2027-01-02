@@ -1,0 +1,722 @@
+[
+{
+"data": "2010-09-04",
+"m": "Tai Po",
+"v": "Hong Kong Football Club",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2010-09-04",
+"m": "South China",
+"v": "Citizen",
+"rodada": 1,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2010-09-05",
+"m": "Biu Chun Rangers",
+"v": "Tuen Mun",
+"rodada": 1,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2010-09-05",
+"m": "TSW Pegasus",
+"v": "Kitchee",
+"rodada": 1,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2010-09-07",
+"m": "Sun Hei",
+"v": "Tai Chung",
+"rodada": 1,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2010-09-10",
+"m": "TSW Pegasus",
+"v": "Hong Kong Football Club",
+"rodada": 2,
+"gm": 5,
+"gv": 1
+},
+{
+"data": "2010-09-11",
+"m": "Citizen",
+"v": "Tai Chung",
+"rodada": 2,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2010-09-30",
+"m": "South China",
+"v": "Biu Chun Rangers",
+"rodada": 2,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2010-10-01",
+"m": "Tai Po",
+"v": "Sun Hei",
+"rodada": 2,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2010-10-10",
+"m": "Tuen Mun",
+"v": "Kitchee",
+"rodada": 2,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2010-09-16",
+"m": "Kitchee",
+"v": "Citizen",
+"rodada": 3,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2010-09-18",
+"m": "Tai Po",
+"v": "TSW Pegasus",
+"rodada": 3,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2010-09-18",
+"m": "South China",
+"v": "Sun Hei",
+"rodada": 3,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2010-09-19",
+"m": "Biu Chun Rangers",
+"v": "Hong Kong Football Club",
+"rodada": 3,
+"gm": 7,
+"gv": 1
+},
+{
+"data": "2010-09-19",
+"m": "Tai Chung",
+"v": "Tuen Mun",
+"rodada": 3,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2010-09-23",
+"m": "Kitchee",
+"v": "Hong Kong Football Club",
+"rodada": 4,
+"gm": 6,
+"gv": 0
+},
+{
+"data": "2010-09-23",
+"m": "Citizen",
+"v": "TSW Pegasus",
+"rodada": 4,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2010-09-24",
+"m": "Tai Chung",
+"v": "South China",
+"rodada": 4,
+"gm": 1,
+"gv": 6
+},
+{
+"data": "2010-09-25",
+"m": "Tuen Mun",
+"v": "Tai Po",
+"rodada": 4,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2010-09-26",
+"m": "Biu Chun Rangers",
+"v": "Sun Hei",
+"rodada": 4,
+"gm": 5,
+"gv": 2
+},
+{
+"data": "2010-10-15",
+"m": "Hong Kong Football Club",
+"v": "Tai Chung",
+"rodada": 5,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2010-10-16",
+"m": "Tai Po",
+"v": "Kitchee",
+"rodada": 5,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2010-10-16",
+"m": "South China",
+"v": "Tuen Mun",
+"rodada": 5,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2010-10-17",
+"m": "Biu Chun Rangers",
+"v": "TSW Pegasus",
+"rodada": 5,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2010-10-17",
+"m": "Sun Hei",
+"v": "Citizen",
+"rodada": 5,
+"gm": 4,
+"gv": 5
+},
+{
+"data": "2010-10-22",
+"m": "Tai Chung",
+"v": "Biu Chun Rangers",
+"rodada": 6,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2010-10-23",
+"m": "Citizen",
+"v": "Hong Kong Football Club",
+"rodada": 6,
+"gm": 4,
+"gv": 1
+},
+{
+"data": "2010-10-23",
+"m": "Sun Hei",
+"v": "Kitchee",
+"rodada": 6,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2010-10-24",
+"m": "Tai Po",
+"v": "South China",
+"rodada": 6,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2010-10-24",
+"m": "TSW Pegasus",
+"v": "Tuen Mun",
+"rodada": 6,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2010-11-25",
+"m": "South China",
+"v": "Hong Kong Football Club",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2010-11-27",
+"m": "Tuen Mun",
+"v": "Sun Hei",
+"rodada": 7,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2010-11-27",
+"m": "Citizen",
+"v": "Tai Po",
+"rodada": 7,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2010-11-28",
+"m": "TSW Pegasus",
+"v": "Tai Chung",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2010-11-28",
+"m": "Kitchee",
+"v": "Biu Chun Rangers",
+"rodada": 7,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2010-11-30",
+"m": "South China",
+"v": "TSW Pegasus",
+"rodada": 8,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2010-12-03",
+"m": "Hong Kong Football Club",
+"v": "Sun Hei",
+"rodada": 8,
+"gm": 0,
+"gv": 3
+},
+{
+"data": "2010-12-04",
+"m": "Tai Po",
+"v": "Biu Chun Rangers",
+"rodada": 8,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2010-12-04",
+"m": "Tai Chung",
+"v": "Kitchee",
+"rodada": 8,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2010-12-05",
+"m": "Citizen",
+"v": "Tuen Mun",
+"rodada": 8,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2010-12-09",
+"m": "Tai Chung",
+"v": "Tai Po",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2010-12-11",
+"m": "Citizen",
+"v": "Biu Chun Rangers",
+"rodada": 9,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2010-12-11",
+"m": "South China",
+"v": "Kitchee",
+"rodada": 9,
+"gm": 3,
+"gv": 4
+},
+{
+"data": "2010-12-12",
+"m": "Tuen Mun",
+"v": "Hong Kong Football Club",
+"rodada": 9,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2010-12-12",
+"m": "TSW Pegasus",
+"v": "Sun Hei",
+"rodada": 9,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2010-12-17",
+"m": "Hong Kong Football Club",
+"v": "Biu Chun Rangers",
+"rodada": 10,
+"gm": 2,
+"gv": 4
+},
+{
+"data": "2010-12-18",
+"m": "Sun Hei",
+"v": "South China",
+"rodada": 10,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2010-12-18",
+"m": "Tuen Mun",
+"v": "Tai Chung",
+"rodada": 10,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2010-12-19",
+"m": "Citizen",
+"v": "Kitchee",
+"rodada": 10,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2010-12-19",
+"m": "TSW Pegasus",
+"v": "Tai Po",
+"rodada": 10,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2011-01-20",
+"m": "Tai Chung",
+"v": "TSW Pegasus",
+"rodada": 11,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2011-01-21",
+"m": "Hong Kong Football Club",
+"v": "South China",
+"rodada": 11,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2011-01-22",
+"m": "Tai Po",
+"v": "Citizen",
+"rodada": 11,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2011-01-23",
+"m": "Biu Chun Rangers",
+"v": "Kitchee",
+"rodada": 11,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2011-04-24",
+"m": "Sun Hei",
+"v": "Tuen Mun",
+"rodada": 11,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2011-01-28",
+"m": "Hong Kong Football Club",
+"v": "Citizen",
+"rodada": 12,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2011-01-29",
+"m": "Biu Chun Rangers",
+"v": "Tai Chung",
+"rodada": 12,
+"gm": 5,
+"gv": 4
+},
+{
+"data": "2011-01-29",
+"m": "South China",
+"v": "Tai Po",
+"rodada": 12,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2011-01-30",
+"m": "Tuen Mun",
+"v": "TSW Pegasus",
+"rodada": 12,
+"gm": 0,
+"gv": 2
+},
+{
+"data": "2011-01-30",
+"m": "Kitchee",
+"v": "Sun Hei",
+"rodada": 12,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2011-02-17",
+"m": "Citizen",
+"v": "Sun Hei",
+"rodada": 13,
+"gm": 2,
+"gv": 2
+},
+{
+"data": "2011-02-19",
+"m": "Tuen Mun",
+"v": "South China",
+"rodada": 13,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2011-02-19",
+"m": "TSW Pegasus",
+"v": "Biu Chun Rangers",
+"rodada": 13,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2011-02-20",
+"m": "Kitchee",
+"v": "Tai Po",
+"rodada": 13,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2011-03-13",
+"m": "Tai Chung",
+"v": "Hong Kong Football Club",
+"rodada": 13,
+"gm": 4,
+"gv": 2
+},
+{
+"data": "2011-03-04",
+"m": "Hong Kong Football Club",
+"v": "Tai Po",
+"rodada": 14,
+"gm": 0,
+"gv": 6
+},
+{
+"data": "2011-03-05",
+"m": "Citizen",
+"v": "South China",
+"rodada": 14,
+"gm": 1,
+"gv": 2
+},
+{
+"data": "2011-03-05",
+"m": "Tai Chung",
+"v": "Sun Hei",
+"rodada": 14,
+"gm": 0,
+"gv": 4
+},
+{
+"data": "2011-03-06",
+"m": "Kitchee",
+"v": "TSW Pegasus",
+"rodada": 14,
+"gm": 1,
+"gv": 4
+},
+{
+"data": "2011-03-13",
+"m": "Tuen Mun",
+"v": "Biu Chun Rangers",
+"rodada": 14,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2011-04-02",
+"m": "Biu Chun Rangers",
+"v": "Citizen",
+"rodada": 15,
+"gm": 5,
+"gv": 2
+},
+{
+"data": "2011-04-02",
+"m": "Hong Kong Football Club",
+"v": "Tuen Mun",
+"rodada": 15,
+"gm": 2,
+"gv": 1
+},
+{
+"data": "2011-04-03",
+"m": "Kitchee",
+"v": "South China",
+"rodada": 15,
+"gm": 2,
+"gv": 0
+},
+{
+"data": "2011-04-03",
+"m": "Sun Hei",
+"v": "TSW Pegasus",
+"rodada": 15,
+"gm": 4,
+"gv": 3
+},
+{
+"data": "2011-04-10",
+"m": "Tai Po",
+"v": "Tai Chung",
+"rodada": 15,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2011-04-08",
+"m": "Hong Kong Football Club",
+"v": "TSW Pegasus",
+"rodada": 16,
+"gm": 2,
+"gv": 6
+},
+{
+"data": "2011-04-16",
+"m": "Biu Chun Rangers",
+"v": "South China",
+"rodada": 16,
+"gm": 1,
+"gv": 3
+},
+{
+"data": "2011-04-16",
+"m": "Tai Chung",
+"v": "Citizen",
+"rodada": 16,
+"gm": 0,
+"gv": 1
+},
+{
+"data": "2011-04-17",
+"m": "Sun Hei",
+"v": "Tai Po",
+"rodada": 16,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2011-04-17",
+"m": "Kitchee",
+"v": "Tuen Mun",
+"rodada": 16,
+"gm": 3,
+"gv": 0
+},
+{
+"data": "2011-04-22",
+"m": "TSW Pegasus",
+"v": "South China",
+"rodada": 17,
+"gm": 2,
+"gv": 3
+},
+{
+"data": "2011-04-23",
+"m": "Biu Chun Rangers",
+"v": "Tai Po",
+"rodada": 17,
+"gm": 0,
+"gv": 5
+},
+{
+"data": "2011-04-30",
+"m": "Tuen Mun",
+"v": "Citizen",
+"rodada": 17,
+"gm": 1,
+"gv": 1
+},
+{
+"data": "2011-05-01",
+"m": "Kitchee",
+"v": "Tai Chung",
+"rodada": 17,
+"gm": 7,
+"gv": 0
+},
+{
+"data": "2011-05-01",
+"m": "Sun Hei",
+"v": "Hong Kong Football Club",
+"rodada": 17,
+"gm": 3,
+"gv": 1
+},
+{
+"data": "2011-05-06",
+"m": "Hong Kong Football Club",
+"v": "Kitchee",
+"rodada": 18,
+"gm": 2,
+"gv": 7
+},
+{
+"data": "2011-05-07",
+"m": "Sun Hei",
+"v": "Biu Chun Rangers",
+"rodada": 18,
+"gm": 0,
+"gv": 0
+},
+{
+"data": "2011-05-21",
+"m": "TSW Pegasus",
+"v": "Citizen",
+"rodada": 18,
+"gm": 1,
+"gv": 0
+},
+{
+"data": "2011-05-21",
+"m": "South China",
+"v": "Tai Chung",
+"rodada": 18,
+"gm": 4,
+"gv": 0
+},
+{
+"data": "2011-05-23",
+"m": "Tai Po",
+"v": "Tuen Mun",
+"rodada": 18,
+"gm": 7,
+"gv": 1
+}
+]
