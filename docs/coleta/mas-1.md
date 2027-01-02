@@ -52,7 +52,8 @@ Wikipédia (1989, 1990 e 1993) ou do arquivo dimos (1987), com os pontos, a orde
 em cima. Pontos por vitória tirados da tabela, ou da época quando a tabela não tem vitórias (2 em 1983 e de 1990 a 1992;
 1999: o empate decidido nos pênaltis vale 2 ou 1). Rebaixado: o marcado na tabela da RSSSF e, fora do padrão
 (repescagem, play-off, divisão da liga em 1989, queda que a RSSSF não marca), o que a fonte chama de queda, com o motivo
-na observação (D-18); as saídas sem queda (desistência, licença negada, expulsão) com a nota da fonte. Artilheiro: a soma
+na observação (D-18); quem caiu em campo e ficou pela desistência de outro (2009, Sri Pahang) fica com a marca e a
+nota (D-319); as saídas sem queda (desistência, licença negada, expulsão) com a nota da fonte. Artilheiro: a soma
 dos gols com autor quando ao menos 95% dos gols têm autor (menos onde há autores das caixas da Wikipédia ms, que dão o
 mesmo jogador com dois nomes); onde duas fontes dão o mesmo jogador e os mesmos gols (D-75), fica o delas.
 

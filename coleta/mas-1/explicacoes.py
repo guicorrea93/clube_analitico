@@ -133,7 +133,8 @@ WIKI_CORRIGE = {
 }
 
 # revisão de 16/12/2026 (MAS1-003, MAS1-004, MAS1-013 e MAS1-009/MAS1-010). D-18: marcar o que a fonte chama de queda,
-# com o motivo; o rebaixado em campo e readmitido fica sem marca, com a nota. As saídas sem queda (desistência,
+# com o motivo; o rebaixado em campo e readmitido pela desistência de outro fica COM a marca e a nota (D-319, 02/01/2027,
+# no lugar da D-18 d; MAS1-004). As saídas sem queda (desistência,
 # licença negada, expulsão) ficam com a nota da fonte.
 _R88 = ("a liga se dividiu em duas em 1989: os 9 primeiros de 1988 formaram a Divisyen 1 e os outros foram para a "
         "Divisyen 2 (Wikipédia en, 1989 Liga Semi-Pro Divisyen 1: \"based from nine best performing teams from 1988\"); "
@@ -181,8 +182,9 @@ LINHA: dict = {
                                     "Telekom do not enter\")"},
     ("2007/08", "DPMM"): {"observacao": "excluído da liga de 2009 pela suspensão da federação do Brunei; foi jogar a S.League "
                           "de Singapura (RSSSF malay09)"},
-    ("2009", "Sri Pahang"): {"situacao": "", "observacao": "rebaixado em campo (13º) e readmitido pelas desistências do Kuala "
-                             "Muda Naza e do UPB-MyTeam (RSSSF malay09: \"Pahang later reprieved from relegation\")"},
+    ("2009", "Sri Pahang"): {"observacao": "rebaixado em campo (13º; RSSSF malay09: \"Relegated\"); ficou na liga de 2010 "
+                             "pelas desistências do Kuala Muda Naza e do UPB-MyTeam (\"Pahang later reprieved from "
+                             "relegation due to withdrawals of Kuala Muda and UPB-MyTeam for 2010\"; D-319)"},
     ("2009", "Kuala Muda Naza"): {"observacao": "desistiu antes de 2010, por decisão da diretoria (RSSSF malay2010)"},
     ("2009", "UPB-MyTeam"): {"observacao": "desistiu antes de 2010, por problemas financeiros (RSSSF malay2010)"},
     ("2010", "Plus FC"): {"observacao": "substituído pelo Harimau Muda A na liga de 2011 (RSSSF malay2011)"},
