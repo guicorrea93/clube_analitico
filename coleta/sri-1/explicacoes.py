@@ -150,20 +150,28 @@ ARTILHEIRO: dict = {
               "fonte": "Wikipédia (\"Top scorers\" do artigo da liga) e Sunday Times de 06/12/2015 (\"Colombo FC wins Dialog "
                        "Champions League\": \"The award for the highest goal scorer went to M.C.M. Rifnaz of Renown. He scored "
                        "nine goals in the competition\")"}],
-    # 2016/17: os dois artilheiros empatados; o número só pelo Sunday Times (a lista do artigo da liga da Wikipédia dá 11
-    # ao Job Michael, sem o Izzadeen); M.N.M. Izzadeen = Mohamed Izzadeen (Mohamed Naufer Mohamed Izzadeen, do Army de 2008
-    # a 2017, pelo artigo dele na Wikipédia), o artilheiro de 2014/15
-    "2016/17": [{"jogador": "Job Michael", "clube": "Renown SC (Colombo)", "gols": 18,
-                 "fonte": "Sunday Times de 05/03/2017 (\"Colombo FC for the second successive time\": \"Renown SC's Job Michael "
-                          "and Sri Lanka Army's M.N.M. Izzadeen were adjudged the Highest Goal scorers having scored 18 goals "
-                          "each\") e o artigo da temporada da Wikipédia (\"Job Michael and M.N.M. Izzadeen\", sem o número; a "
-                          "lista do artigo da liga dá 11 ao Job Michael)"},
-                {"jogador": "Mohamed Izzadeen", "clube": "Defenders FC", "gols": 18,
-                 "fonte": "Sunday Times de 05/03/2017 (\"Sri Lanka Army's M.N.M. Izzadeen\", 18 gols, empatado com o Job "
-                          "Michael) e o artigo da temporada da Wikipédia (\"Job Michael and M.N.M. Izzadeen\", sem o número); "
-                          "M.N.M. Izzadeen é o Mohamed Izzadeen do Army (o artigo dele na Wikipédia)"}],
+    # 2016/17 fora (D-75, 02/01/2027): o número (18) só pelo Sunday Times; o artigo da temporada da Wikipédia dá os dois
+    # nomes sem o número, e a lista do artigo da liga dá 11 ao Job Michael (ARTILHEIRO_FORA)
     "2021": [{"jogador": "Shenal Sandesh", "clube": "Blue Star SC", "gols": 10,
               "fonte": "RSSSF (srilanka2022: \"10 Shenal Sandesh (Blue Star SC)\"; a Wikipédia: Senal Sandesh Pingho, 10)"}],
+}
+# os artilheiros que saíram pela D-75 (uma fonte só para o nome e os gols): temporada -> a nota da edição, com as fontes
+ARTILHEIRO_FORA: dict = {
+    "2016/17": "artilheiro fora (D-75: uma fonte só para os gols): o Sunday Times de 05/03/2017 (\"Colombo FC for the second "
+               "successive time\") dá Job Michael (Renown) e M.N.M. Izzadeen (Army) com 18 gols cada; o artigo da temporada "
+               "da Wikipédia dá os dois nomes sem o número (\"Job Michael and M.N.M. Izzadeen\"), e a lista do artigo da liga "
+               "dá 11 ao Job Michael; procurado em 02/01/2027 no Sunday Times de 12/03/2017, no Daily FT e na RSSSF "
+               "(srilanka2017, sem artilheiro)",
+}
+# os rebaixados conhecidos fora da classificação (edição sem tabela ou clube excluído): temporada -> [(clube, nota)];
+# entram sem posição e sem números, com a marca (código comum (e), 02/01/2027)
+REBAIXADO_FORA: dict = {
+    "1997": [(c, "posição desconhecida; rebaixado: RSSSF (srilanka97: \"Relegated: Super Beach SC, Sunny Mount SC, "
+                 "Colpetty United SC, Pelicans SC\")") for c in ("Super Beach SC", "Sunny Mount SC", "Colpetty United SC",
+                                                                  "Pelicans SC")],
+    "2001/02": [("Wanathamulla Youth SC", "posição desconhecida; excluído no fim de janeiro de 2002 (\"league reduced to 14 "
+                                          "teams after Wanathamulla Youth SC were thrown out\") e rebaixado pelo playoff "
+                                          "(\"SC Cooray and Wanathamulla YSC were relegated\", srilanka02)")],
 }
 # (temporada, clube) -> (rebaixado?, nota). A linha da tabela da RSSSF diz "Relegated" (ou "Segment B") nas outras.
 _RED_2000 = ("não ficou na 1ª divisão de 2001/02, reduzida de 22 para 16 clubes (os 14 primeiros, o Victory e o Premil): "
@@ -179,9 +187,11 @@ REBAIXADO: dict = {
         ("Red Diamonds SC", ", grupo A: \"Red Diamond SC Kandy\""), ("Pelicans SC", ", grupo B: \"Pelicans SC Kurunegela\""),
         ("Hyline SC", ", grupo A: \"Hyline SC Kandy\""), ("Youngsters SC", ", grupo B"),
         ("York SC (Kandy)", ": \"Kandy York SC\" no grupo A e \"York SC\" no grupo B; os dois York na 2ª divisão"))},
-    ("2003", "Matara City SC"): (False, "a RSSSF dá \"Relegated\" (14º, 21 pontos), mas o Matara jogou a 1ª divisão de "
-                                        "2004/05 (srilanka05: \"13.Matara SC\" no \"Kit Premier League\" de 16 clubes), e a "
-                                        "página não diz por que ficou: fica sem a marca de rebaixado"),
+    # D-319 (02/01/2027, SRI1-001): caiu no campo e ficou pela desistência de outro: fica a marca, com a nota (D-269)
+    ("2003", "Matara City SC"): (True, "rebaixado (\"14.Matara SC ... Relegated\", srilanka04; a página não diz que o "
+                                       "rebaixamento foi anulado); ficou na 1ª divisão de 2004/05 (srilanka05: \"13.Matara "
+                                       "SC\" no \"Kit Premier League\" de 16 clubes): a liga foi a 16 e o Pettah United "
+                                       "desistiu (\"withdrew for financial reasons\"); D-319"),
     ("2011/12", "Civil Security SC"): (True, "rebaixado (\"Relegated\", como Nandimithra SC); jogou a 2ª divisão de 2012/13 e "
                                               "voltou para a 1ª divisão ampliada de 2013 (RSSSF srilanka2013: \"2 clubs promoted "
                                               "in 2012/13 (both had been relegated in 2011/12)\", \"second level 2012/13 "

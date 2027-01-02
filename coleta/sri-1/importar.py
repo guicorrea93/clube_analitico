@@ -16,6 +16,12 @@
 - Jogos: da RSSSF (com a data quando ela é certa); 2011/12 do ogol. O ogol confere 2010/11, 2017/18, 2018/19 e 2021; a
   Wikipédia (tabelas, matrizes e caixas de jogo) confere 2010/11, 2011/12, 2013, 2016/17 e 2021.
 - Classificação: a tabela final da RSSSF, com o campeão em cima; nas edições em fases, parte2.py.
+- Recado da revisão de 02/01/2027 (código comum): os resultados sem placar da RSSSF ("bt"/"lt" = vitória sem placar,
+  "drw" = empate sem placar) entram como jogo sem gols, com resultado_especial vit_m/vit_v/emp, no fim da temporada (os
+  ids não mudam; 2002, 2003 e 2005/06); o jogo dado sem o placar dado fica com o vencedor (wo_m/wo_v, SRI1-004); 2003
+  Matara City rebaixado com a nota (D-319, SRI1-001); 1997 com o vice Renown (D-316, SRI1-002); os rebaixados fora da
+  classificação entram sem posição (explicacoes.REBAIXADO_FORA: 1997 e 2001/02); os eliminados na mesma fase pela
+  campanha toda (D-295, SRI1-003: parte2._ordem_eliminados); o artilheiro de 2016/17 sai (D-75: uma fonte só).
 
 Uso: python coleta/sri-1/importar.py [temporada ...]   (ex.: 2003 2021)
 """
@@ -36,8 +42,8 @@ import ler_rsssf  # noqa: E402
 import parte2  # noqa: E402
 from campeoes import lista, wiki_lista  # noqa: E402
 from clubes_sri import CLUBES, clube  # noqa: E402
-from explicacoes import (ARTILHEIRO, CONSERTA_TEXTO, JOGO_CORRIGE, JOGO_FORA, MANUAL, REBAIXADO, REPETIDOS,  # noqa: E402
-                         TABELA_RSSSF)
+from explicacoes import (ARTILHEIRO, ARTILHEIRO_FORA, CONSERTA_TEXTO, JOGO_CORRIGE, JOGO_FORA, MANUAL,  # noqa: E402
+                         REBAIXADO, REBAIXADO_FORA, REPETIDOS, TABELA_RSSSF)
 from ler_rsssf import ARQUIVO, anos  # noqa: E402
 
 RAIZ = AQUI.parent.parent
@@ -71,11 +77,12 @@ TEXTO_TEMPORADA = {
             "end of season)\": o Police com 16 jogos, 12-2-2 e 38 pontos, \"qualified for semifinals\"; Saunders e Jupiter "
             "sem os números), 18 jogos de agosto (\"Known results [Aug 1996]\") e a nota \"[Saunders won the title]\"; as "
             "semifinais e a final não são conhecidas; na classificação, só o campeão",
-    "1997": "só o campeão (lista de campeões da RSSSF; a Wikipédia também); a lista tem também a 1997/98 (Ratnams); a "
+    "1997": "o campeão pela lista de campeões da RSSSF (a Wikipédia também); a lista tem também a 1997/98 (Ratnams); a "
             "página da RSSSF de 1997 (srilanka97, que a lista não liga) dá o topo da tabela (Saunders 46, Ratnams 45, Renown "
-            "42 e Police 42, com um jogo a fazer), as semifinais, a final de 01/03 (\"Saunders SC bt Renown SC\") e os "
-            "rebaixados (\"Relegated: Super Beach SC, Sunny Mount SC, Colpetty United SC, Pelicans SC\"): ainda não "
-            "entram na edição (dariam o vice, e a página só foi achada em 30/12/2026)",
+            "42 e Police 42, com um jogo a fazer), as semifinais (Saunders 2-1 Police, Renown 1-0 Ratnams), a final de "
+            "01/03 (\"Saunders SC bt Renown SC\") e os rebaixados (\"Relegated: Super Beach SC, Sunny Mount SC, Colpetty "
+            "United SC, Pelicans SC\"); vice o Renown, o perdedor da final (decisão do Guilherme de 02/01/2027, D-316); "
+            "os rebaixados entram sem posição; os jogos e o 3º e 4º (Police e Ratnams, sem a tabela final) não entram",
     "1999/00": "a RSSSF (página \"1999/2000\", \"Premier League\") só dá o campeão e o 3º (\"Champions: Ratnams; Second: "
                "unknown; Third: Jupiter\")",
     "2000/01": "22 clubes em turno único; a RSSSF dá a tabela final (\"Source for final table: AFC Media Guide\") e uns 50 "
@@ -91,16 +98,17 @@ TEXTO_TEMPORADA = {
             "clube de fora de Colombo; na classificação, só os dois primeiros",
     "2003": "o \"Dialog Premier League\" 2003 (a página da RSSSF se chama \"2003/04\"; a lista, \"2003\"), 15 clubes em turno "
             "e returno (o Pettah United desistiu antes do início, por falta de dinheiro), de junho a dezembro de 2003; a "
-            "RSSSF lista as 28 rodadas, mas 69 jogos sem o placar (\"-\") e 2 só com o empate (\"drw\"); alguns placares são "
+            "RSSSF lista as 28 rodadas, mas 69 jogos sem o placar (\"-\") e 2 só com o empate (\"drw\", que entram sem gols); alguns placares são "
             "deduzidos por ela (\"[inferred]\"), e entram com a nota; a tabela "
             "final só com a linha do campeão completa; do 10º ao 13º lugar a RSSSF não dá a ordem (Java Lane, Old Bens, "
-            "Renown e Victory, nessa ordem na classificação); a RSSSF dá Matara e Hyline \"Relegated\", mas o Matara jogou "
-            "a 1ª divisão de 2004/05 e fica sem a marca; o Hyline rebaixado",
+            "Renown e Victory, nessa ordem na classificação); a RSSSF dá Matara e Hyline \"Relegated\": os dois ficam "
+            "rebaixados; o Matara jogou a 1ª divisão de 2004/05 (a liga foi a 16 e o Pettah United desistiu), com a nota "
+            "(D-319)",
     "2004/05": "o \"Kit Premier League\" 2004/05, 16 clubes em turno e returno (240 jogos); os 6 últimos foram para o "
                "Segment B de 2005/06",
     "2005/06": "só o Segment A (os 10 primeiros de 2004/05, turno e returno); o Segment B era a 2ª divisão; os 3 primeiros "
-               "foram ao Champions of Champions (fora do escopo); alguns jogos só com o vencedor ou o empate, sem o "
-               "placar (\"bt\", \"drw\"), ficam de fora, na observação",
+               "foram ao Champions of Champions (fora do escopo); os jogos só com o vencedor ou o empate, sem o "
+               "placar (\"bt\", \"drw\", quase todos \"[inferred]\"), entram sem gols, no fim da temporada",
     "2006/07": "só o Segment A (9 clubes em turno e returno; o Navy desistiu e foi para o Segment B de 2007); os rebaixamentos "
                "não valeram (\"Relegations not effective due to extension first and second level\")",
     "2010/11": "12 clubes em turno e returno; a RSSSF dá a tabela final duas vezes, com os gols do New Young's e do Blue "
@@ -125,7 +133,17 @@ TEXTO_TEMPORADA = {
 def tabela(jogos: list[dict], pv: int) -> dict[str, dict]:
     t = defaultdict(lambda: {"jogos": 0, "vitorias": 0, "empates": 0, "derrotas": 0, "gols_pro": 0, "gols_contra": 0, "pontos": 0})
     for j in jogos:
-        if j["fase"] != "Liga" or j["gm"] is None:
+        if j["fase"] != "Liga":
+            continue
+        if j["gm"] is None and j.get("esp") in ("vit_m", "vit_v", "emp"):   # resultado sem placar: conta sem gols
+            lado = {"vit_m": 1, "vit_v": -1, "emp": 0}[j["esp"]]
+            for c, res in ((j["mandante"], lado), (j["visitante"], -lado)):
+                x = t[c]
+                x["jogos"] += 1
+                x["vitorias" if res > 0 else "derrotas" if res < 0 else "empates"] += 1
+                x["pontos"] += pv if res > 0 else 1 if res == 0 else 0
+            continue
+        if j["gm"] is None:
             continue
         for c, gp, gc in ((j["mandante"], j["gm"], j["gv"]), (j["visitante"], j["gv"], j["gm"])):
             x = t[c]
@@ -368,6 +386,8 @@ def notas(r: dict, p: dict | None = None) -> None:
     for x in F.rsssf_sem_placar(tp, p):
         if F.anulado(tp, x["mandante"], x["visitante"]):
             continue
+        if x["tipo"] in SEM_PLACAR_JOGO and tp not in parte2.FASES:   # entram como jogo (sem_placar_jogos)
+            continue
         if x["tipo"] in ("-", "ppd") and not x["obs"]:   # os sem placar e os adiados: só a conta
             contagem[x["tipo"]] += 1
             continue
@@ -392,6 +412,31 @@ def notas(r: dict, p: dict | None = None) -> None:
     rep = REPETIDOS.get(tp)
     if rep and rep[1] not in r["obs"]:
         r["obs"].append(rep[1])
+
+
+SEM_PLACAR_JOGO = {"bt": "vit_m", "lt": "vit_v", "drw": "emp"}
+
+
+def sem_placar_jogos(tp: str, p: dict) -> list[dict]:
+    """Código comum (a), 02/01/2027 (RC5-084): "A bt B"/"A lt B" (a página diz só quem venceu) e "A drw B" (só que foi
+    empate) entram como jogo sem gols, com resultado_especial vit_m/vit_v/emp; contam na tabela. Ficam no fim da
+    temporada ("novo"), para os ids dos outros não mudarem."""
+    saida = []
+    for x in F.rsssf_sem_placar(tp, p):
+        if x["tipo"] not in SEM_PLACAR_JOGO or F.anulado(tp, x["mandante"], x["visitante"]):
+            continue
+        j = F._novo(x["mandante"], x["visitante"], None, None, x["data"], "RSSSF", ARQUIVO[tp][:-5],
+                    rodada=x.get("rodada"), grupo=x.get("grupo") or "", data_txt=x.get("data_txt") or "",
+                    esp=SEM_PLACAR_JOGO[x["tipo"]], novo=True)
+        venc = x["mandante"] if x["tipo"] == "bt" else x["visitante"]
+        j["obs"].append(f"vitória do {venc} sem placar conhecido (RSSSF: \"{x['linha'].strip()}\")" if x["tipo"] != "drw"
+                        else f"empate sem placar conhecido (RSSSF: \"{x['linha'].strip()}\")")
+        if x.get("obs"):
+            j["obs"].append(f"RSSSF: \"{x['obs'].strip('[] ')}\"")
+        if j["data_txt"] and not j["data"]:
+            j["obs"].append(f"sem a data: a RSSSF dá \"{j['data_txt']}\"")
+        saida.append(j)
+    return saida
 
 
 def corrigir(r: dict, liga: list[dict]) -> None:
@@ -461,6 +506,13 @@ def edicao(of: dict) -> dict:
         r["fonte_tabela"] = ""
         r["pv"] = None
         r["fases"] = []
+        if tp == "1997":   # D-316: o vice pela final; a classificação só com os dois finalistas (e os rebaixados, no main)
+            r["formato"] = "pontos corridos e playoff (sem a tabela: só o campeão, o vice e os rebaixados)"
+            fonte = "RSSSF (srilanka97: \"Final [Mar 1] Saunders SC bt Renown SC\")"
+            r["clf"] = [{"posicao": 1, "clube": of["campeao"], "situacao": "campeao", "fonte": fonte,
+                         "observacao": "ganhou a final do playoff"},
+                        {"posicao": 2, "clube": of["vice"], "situacao": "", "fonte": fonte,
+                         "observacao": "perdeu a final do playoff (vice pela decisão do Guilherme de 02/01/2027, D-316)"}]
         return r
     fid = ARQUIVO[tp][:-5]
     p = ler_rsssf.pagina(tp)
@@ -490,20 +542,27 @@ def edicao(of: dict) -> dict:
         og = F.ogol(tp, {j["mandante"] for j in liga} | {j["visitante"] for j in liga}, (datas[0], datas[-1]) if datas else None)
         if og and liga:
             conferir_ogol(r, liga, og)
+    novos = sem_placar_jogos(tp, p) if tp != "2011/12" else []
+    liga += novos
     # tabela calculada x RSSSF (só com todos os jogos)
-    com_placar = [j for j in liga if j["gm"] is not None]
+    com_placar = [j for j in liga if j["gm"] is not None or j.get("esp")]
     if completa and liga and len(com_placar) == r["esperados"]:
         calc = tabela(liga, r["pv"])
+        sem_gols = {c for j in novos for c in (j["mandante"], j["visitante"])}   # os gols desses não fecham
+        if novos:
+            r["obs"].append(f"com os {len(novos)} jogos sem placar (\"bt\"/\"drw\") a tabela da RSSSF fecha em jogos, "
+                            "vitórias, empates e derrotas; os gols dos clubes desses jogos não (o placar não é conhecido)")
         for x in tab:
             pub = pub_numeros(x)
             cc = calc.get(x["clube"], {})
-            if any(cc.get(k) != v for k, v in pub.items() if v is not None):
+            if any(cc.get(k) != v for k, v in pub.items() if v is not None and
+                   not (x["clube"] in sem_gols and k in ("gols_pro", "gols_contra"))):
                 r["difs"].append(f"tabela, {x['clube']}: RSSSF {pub}, jogos { {k: cc.get(k) for k in pub} }")
     elif r["esperados"] and len(liga) < r["esperados"]:
         r["difs"].append(f"{len(liga)} jogos para {r['esperados']} esperados")
     if tp not in MANUAL:
         conferir_wiki_tabela(r, tab)
-    conferir_wiki_jogos(r, liga)
+    conferir_wiki_jogos(r, [j for j in liga if not j.get("novo")])
     for j in liga:
         if j["autores"]:
             j["gols"], j["gols_texto"] = autores(j)
@@ -599,6 +658,8 @@ def main() -> None:
     for r in res:
         r["obs"] += [f"correção na página da RSSSF: {motivo}" for (t, _), (_, _, motivo) in CONSERTA_TEXTO.items()
                      if t == r["tp"]]
+        if r["tp"] in ARTILHEIRO_FORA:   # D-75: uma fonte só (as fontes na observação da edição)
+            r["obs"].append(ARTILHEIRO_FORA[r["tp"]])
         w = WIKI.get(r["tp"])
         if w and clube(w[0], r["tp"]) != r["of"]["campeao"]:
             r["difs"].append(f"campeão RSSSF x Wikipédia: {r['of']['campeao']} x {w[0]}")
@@ -616,7 +677,8 @@ def main() -> None:
             usados.add(vice)
         ordem_fase = r.get("ordem_fase") or ORDEM_FASE
         # pela fase, pela rodada e pela data (as páginas listam rodadas fora de ordem: 2006/07 começa pela 7ª)
-        jogos = sorted(r["jogos"], key=lambda j: (ordem_fase[j["fase"]], j.get("rodada") or 0, j["data"] or "9999"))
+        jogos = sorted(r["jogos"], key=lambda j: (bool(j.get("novo")), ordem_fase[j["fase"]], j.get("rodada") or 0,
+                                                  j["data"] or "9999"))   # os novos (sem placar) no fim: ids iguais
         regras_comuns(tp, jogos, r)   # depois da ordem: os ids não mudam
         fontes_ed = "lista de campeões (RSSSF)"
         if r["pub"]:
@@ -635,8 +697,10 @@ def main() -> None:
         for k, j in enumerate(jogos, 1):
             pid = f"{tp.replace('/', '')}-{k:04d}"
             obs = list(j["obs"])
-            esp = ""
-            if j.get("awd"):
+            esp = j.get("esp") or ""
+            if j.get("awd") and j["gm"] is None and j.get("vencedor_clube"):   # dado sem o placar dado (SRI1-004)
+                esp = "wo_m" if j["vencedor_clube"] == j["mandante"] else "wo_v"
+            elif j.get("awd"):
                 esp = "awd"
                 if j.get("campo") and j["gm"] is not None:
                     obs.append(f"decidido fora de campo: placar dado; {j['campo'][0]}-{j['campo'][1]} em campo")
@@ -651,6 +715,10 @@ def main() -> None:
             for g in j["gols"]:
                 go_l.append(dict(g, partida_id=pid))
                 autores_ed += 1
+        for c, nota in REBAIXADO_FORA.get(tp, []):   # código comum (e): sem posição e sem números, com a marca
+            assert c not in {x["clube"] for x in r["clf"]}, (tp, c)
+            r["clf"].append({"posicao": None, "clube": c, "situacao": "rebaixado",
+                             "fonte": "RSSSF (rebaixado fora da classificação parcial)", "observacao": nota})
         for c in r["clf"]:
             cf_l.append(dict(c, temporada=tp))
             usados.add(c["clube"])
@@ -661,7 +729,8 @@ def main() -> None:
             ar_l.append(dict(a, temporada=tp))
             if a.get("clube"):
                 usados.add(a["clube"])
-        conferida = bool(r["pub"]) and bool(r["esperados"]) and len([j for j in jogos if j["gm"] is not None]) >= (r["esperados"] or 0)
+        conferida = bool(r["pub"]) and bool(r["esperados"]) and \
+            len([j for j in jogos if j["gm"] is not None or j.get("esp")]) >= (r["esperados"] or 0)
         co_l.append({"temporada": tp, "jogos": len(jogos), "jogos_esperados": r["esperados"] or "",
                      "tabelas_conferidas": 1 if conferida else 0,
                      "tabelas_divergentes": 1 if any(d.startswith("tabela,") for d in r["difs"]) else 0, "gols": gols_ed,

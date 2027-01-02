@@ -39,6 +39,12 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 1989,8,Sunny Mount SC,4,0,0,4,10,20,0,,,RSSSF (srilanka89: os números somam as fases de liga e de grupos),"não passou da primeira fase (Grupo A, 5º)"
 1989,9,Nomads SC,3,0,0,3,2,12,0,,,RSSSF (srilanka89: os números somam as fases de liga e de grupos),"não passou da primeira fase (Grupo B, 4º)"
 1996,1,Saunders SC,,,,,,,,,campeao,"RSSSF (srilanka96: ""[Saunders won the title]"")",a RSSSF não dá a classificação final
+1997,1,Saunders SC,,,,,,,,,campeao,"RSSSF (srilanka97: ""Final [Mar 1] Saunders SC bt Renown SC"")",ganhou a final do playoff
+1997,2,Renown SC (Colombo),,,,,,,,,,"RSSSF (srilanka97: ""Final [Mar 1] Saunders SC bt Renown SC"")","perdeu a final do playoff (vice pela decisão do Guilherme de 02/01/2027, D-316)"
+1997,,Super Beach SC,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; rebaixado: RSSSF (srilanka97: ""Relegated: Super Beach SC, Sunny Mount SC, Colpetty United SC, Pelicans SC"")"
+1997,,Sunny Mount SC,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; rebaixado: RSSSF (srilanka97: ""Relegated: Super Beach SC, Sunny Mount SC, Colpetty United SC, Pelicans SC"")"
+1997,,Colpetty United SC,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; rebaixado: RSSSF (srilanka97: ""Relegated: Super Beach SC, Sunny Mount SC, Colpetty United SC, Pelicans SC"")"
+1997,,Pelicans SC,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; rebaixado: RSSSF (srilanka97: ""Relegated: Super Beach SC, Sunny Mount SC, Colpetty United SC, Pelicans SC"")"
 1997/98,1,Ratnam SC,8,4,3,1,,,15,,campeao,RSSSF (srilanka98: os números somam as fases de liga e de grupos),
 1997/98,2,Saunders SC,8,6,2,0,,,20,,,RSSSF (srilanka98: os números somam as fases de liga e de grupos),
 1997/98,3,Renown SC (Colombo),,,,,,,,,,RSSSF (srilanka98: os números somam as fases de liga e de grupos),"eliminado na semifinal (Grupo B, 1º)"
@@ -106,6 +112,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2001/02,12,Defenders FC,13,,,,,,10,,,RSSSF (só parte dos números),
 2001/02,13,Cooray SC,13,,,,,,10,,rebaixado,RSSSF (só parte dos números),foi ao playoff do rebaixamento e caiu
 2001/02,14,Ratnam SC,13,,,,,,9,,,RSSSF (só parte dos números),foi ao playoff do rebaixamento e ficou
+2001/02,,Wanathamulla Youth SC,,,,,,,,,rebaixado,RSSSF (rebaixado fora da classificação parcial),"posição desconhecida; excluído no fim de janeiro de 2002 (""league reduced to 14 teams after Wanathamulla Youth SC were thrown out"") e rebaixado pelo playoff (""SC Cooray and Wanathamulla YSC were relegated"", srilanka02)"
 2002,1,Negombo Youth SC,26,18,3,5,,,57,,campeao,RSSSF (só parte dos números),
 2002,2,Sri Lanka Police SC,26,,,,,,51,,,RSSSF (só parte dos números),"a RSSSF dá ""51 (41?)"""
 2003,1,Blue Star SC,28,16,9,3,44,25,57,,campeao,RSSSF (só parte dos números),
@@ -121,7 +128,7 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2003,11,Old Bens SC,,,,,,,,,,RSSSF (só parte dos números),do 10º ao 13º lugar a RSSSF não dá a ordem
 2003,12,Renown SC (Colombo),,,,,,,,,,RSSSF (só parte dos números),do 10º ao 13º lugar a RSSSF não dá a ordem
 2003,13,Victory SC (Colombo),,,,,,,,,,RSSSF (só parte dos números),do 10º ao 13º lugar a RSSSF não dá a ordem
-2003,14,Matara City SC,28,,,,,,21,,,RSSSF (só parte dos números),"a RSSSF dá ""Relegated"" (14º, 21 pontos), mas o Matara jogou a 1ª divisão de 2004/05 (srilanka05: ""13.Matara SC"" no ""Kit Premier League"" de 16 clubes), e a página não diz por que ficou: fica sem a marca de rebaixado"
+2003,14,Matara City SC,28,,,,,,21,,rebaixado,RSSSF (só parte dos números),"rebaixado (""14.Matara SC ... Relegated"", srilanka04; a página não diz que o rebaixamento foi anulado); ficou na 1ª divisão de 2004/05 (srilanka05: ""13.Matara SC"" no ""Kit Premier League"" de 16 clubes): a liga foi a 16 e o Pettah United desistiu (""withdrew for financial reasons""); D-319"
 2003,15,Hyline SC,28,,,,,,21,,rebaixado,RSSSF (só parte dos números),
 2004/05,1,Saunders SC,30,21,6,3,63,28,69,,campeao,RSSSF,
 2004/05,2,Ratnam SC,30,20,4,6,61,31,64,,,RSSSF,
@@ -160,8 +167,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2006/07,9,York SC (Kandy),16,3,2,11,14,37,11,,,RSSSF,
 2007,1,Ratnam SC,10,5,2,3,22,15,17,,campeao,RSSSF (srilanka08: os números somam as fases de liga e de grupos),
 2007,2,Saunders SC,10,7,2,1,14,4,23,,,RSSSF (srilanka08: os números somam as fases de liga e de grupos),
-2007,3,New Young's FC,10,7,2,1,23,11,23,,,RSSSF (srilanka08: os números somam as fases de liga e de grupos),"eliminado na semifinal (Grupo 2, 1º)"
-2007,4,Negombo Youth SC,10,7,1,2,22,9,22,,,RSSSF (srilanka08: os números somam as fases de liga e de grupos),"eliminado na semifinal (Grupo 1, 1º)"
+2007,3,Negombo Youth SC,10,7,1,2,22,9,22,,,RSSSF (srilanka08: os números somam as fases de liga e de grupos),"eliminado na semifinal (Grupo 1, 1º)"
+2007,4,New Young's FC,10,7,2,1,23,11,23,,,RSSSF (srilanka08: os números somam as fases de liga e de grupos),"eliminado na semifinal (Grupo 2, 1º)"
 2007,5,Defenders FC,10,4,2,4,13,14,14,,,RSSSF (srilanka08: os números somam as fases de liga e de grupos),"não passou da primeira fase (Grupo 1, 3º)"
 2007,6,Jupiters SC,10,3,4,3,13,14,13,,,RSSSF (srilanka08: os números somam as fases de liga e de grupos),"não passou da primeira fase (Grupo 1, 4º)"
 2007,7,Sri Lanka Police SC,10,3,3,4,14,16,12,,,RSSSF (srilanka08: os números somam as fases de liga e de grupos),"não passou da primeira fase (Grupo 2, 3º)"
@@ -228,8 +235,8 @@ temporada,posicao,clube,jogos,vitorias,empates,derrotas,gols_pro,gols_contra,pon
 2013,8,Blue Star SC,18,10,5,3,25,11,35,,,RSSSF (srilanka2013: os números somam as fases de liga e de grupos),"eliminado nas quartas de final (Grupo A, 3º)"
 2013,9,Navy Sea Hawks FC,18,7,5,6,24,20,26,,,RSSSF (srilanka2013: os números somam as fases de liga e de grupos),"não passou da primeira fase (Grupo A, 5º)"
 2013,10,Civil Security SC,18,7,5,6,24,32,26,,,RSSSF (srilanka2013: os números somam as fases de liga e de grupos),"não passou da primeira fase (Grupo B, 5º)"
-2013,11,Upcountry Lions SC,18,6,4,8,26,35,22,,,RSSSF (srilanka2013: os números somam as fases de liga e de grupos),"não passou da primeira fase (Grupo B, 6º)"
-2013,12,Saunders SC,16,5,6,5,14,11,21,,,RSSSF (srilanka2013: os números somam as fases de liga e de grupos),"não passou da primeira fase (Grupo A, 6º)"
+2013,11,Saunders SC,16,5,6,5,14,11,21,,,RSSSF (srilanka2013: os números somam as fases de liga e de grupos),"não passou da primeira fase (Grupo A, 6º)"
+2013,12,Upcountry Lions SC,18,6,4,8,26,35,22,,,RSSSF (srilanka2013: os números somam as fases de liga e de grupos),"não passou da primeira fase (Grupo B, 6º)"
 2013,13,New Young's FC,18,5,3,10,24,31,18,,,RSSSF (srilanka2013: os números somam as fases de liga e de grupos),"não passou da primeira fase (Grupo B, 7º)"
 2013,14,Kalutara Park SC,18,4,5,9,20,30,17,,,RSSSF (srilanka2013: os números somam as fases de liga e de grupos),"não passou da primeira fase (Grupo B, 8º)"
 2013,15,Pelicans SC,18,4,5,9,22,34,17,,,RSSSF (srilanka2013: os números somam as fases de liga e de grupos),"não passou da primeira fase (Grupo B, 9º)"

@@ -35,8 +35,9 @@ ROTULO_WIKI = {"2007-08": "2007", "2008-09": "2008", "2009-10": "2009", "2013-14
                "2016-17": "2016/17", "2017-18": "2017/18", "2018-19": "2018/19", "2004-05": "2004/05",
                "2005-06": "2005/06", "2006-07": "2006/07", "1998-99": "1998/99", "1999-00": "1999/00",
                "2000-01": "2000/01", "2001-02": "2001/02", "2002-03": "2002"}
-# o vice que só a página da temporada dá (sem tabela): 1991, "Runners-Up: Ratnams SC" (srilanka91.html)
-VICE = {"1991": "Ratnams SC"}
+# o vice que só a página da temporada dá (sem tabela): 1991, "Runners-Up: Ratnams SC" (srilanka91.html); 1997, o perdedor
+# da final ("Final [Mar 1] Saunders SC bt Renown SC", srilanka97.html; D-316, SRI1-002)
+VICE = {"1991": "Ratnams SC", "1997": "Renown SC"}
 
 
 def _c(txt: str, tp: str) -> str:

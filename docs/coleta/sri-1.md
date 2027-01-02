@@ -14,12 +14,13 @@ observação; nas outras, o rótulo da lista ("2003", "2013", "2015"); (3) 1988:
 com a nota do York SC ("other sources report York SC as champions"); (4) o Champions of Champions fica fora (copa).
 
 O que há em cada período:
-- só o campeão: 1986, 1987, 1990, 1992 a 1995, 1997 e 1999/00; o campeão e o vice: 1991;
+- só o campeão: 1986, 1987, 1990, 1992 a 1995 e 1999/00; o campeão e o vice: 1991 e 1997 (o vice pela final,
+  D-316, com os 4 rebaixados sem posição);
 - só a tabela: 1985 (sem os gols, 2 pontos por vitória) e 2011/12 (os 132 jogos vêm do ogol);
 - tabela parcial e jogos parciais: 1996 (o topo da tabela e 18 jogos), 2000/01 (a tabela e 44 jogos), 2001/02 (parte da
-  tabela e 22 jogos), 2002 (o topo da tabela e 85 jogos) e 2003 (a tabela só com parte dos números e 137 de 210 jogos);
+  tabela e 22 jogos), 2002 (o topo da tabela e 93 jogos, 8 deles sem placar) e 2003 (a tabela só com parte dos números e 139 de 210 jogos);
   as tabelas parciais estão digitadas em `explicacoes.MANUAL`;
-- tabela e todos os jogos: 2004/05, 2005/06 e 2006/07 (o Segment A; em 2005/06 faltam 8 jogos sem o placar), 2010/11,
+- tabela e todos os jogos: 2004/05, 2005/06 e 2006/07 (o Segment A; em 2005/06, 8 jogos sem o placar), 2010/11,
   2014/15, 2017/18, 2018/19 e 2021;
 - em fases (`parte2.py`): 1988 (dois grupos e a final), 1989 (dois grupos em tabela de confrontos, semifinais e final),
   1997/98 (dois grupos e o quadrangular final), 1998/99 (a liga, semifinais e final), 2007, 2008 e 2009 (dois grupos,
@@ -49,7 +50,9 @@ Victory, Red Star, Crystal Palace, Blue Eagles e Municipal.
 
 **Regras:** placar oficial (o jogo dado com o placar dado e o de campo na observação; o 1989 Saunders 3-3 Ratnam e o
 2003 Jupiter x Saunders dados sem o placar, com o vencedor); os jogos abandonados e jogados de novo ("abd") ficam fora, com
-a nota; os jogos sem placar ("-", "bt", "lt", "drw", "ppd") ficam fora, na observação; os anulados de quem foi excluído
+a nota; os jogos só com o vencedor ou o empate ("bt", "lt", "drw") entram sem gols, com resultado_especial vit_m,
+vit_v ou emp, no fim da temporada (código comum de 02/01/2027), e contam na tabela; os jogos dados sem o placar dado
+ficam com o vencedor (wo_m/wo_v); os sem placar ("-", "ppd") ficam fora, na observação; os anulados de quem foi excluído
 (Don Bosco 2015, Super Sun 2018/19) ficam fora. Regras comuns (30/12/2026, importar.regras_comuns): o dia com "?" da
 RSSSF ("[Jul 14?]") fica, com "data incerta (a página: 14/07?)" (D-246); o jogo da rodada de vários dias ("[Aug 16,17]",
 "[Aug 8-11]") fica sem data, com "data entre 16 e 17/08 (a página dá só o intervalo)" (D-228; nenhuma fonte independente
@@ -58,9 +61,11 @@ início e "suspenso em ... e completado em ..." (D-259). Os jogos só com o mês
 "[dates unknown]", "[Aug 15 (Aug 20?)]") ficam sem a data, com o texto da RSSSF na observação. O mando: o da lista da RSSSF (às vezes o mesmo clube na frente nos dois
 jogos do par). Classificação: a tabela final da RSSSF, com o campeão em cima; nas edições em fases, os finalistas, os
 eliminados no mata-mata e os outros pela primeira fase (o Super 8 em 2015 e 2016/17), pela fase alcançada (D-02, D-263)
-e, entre os eliminados na mesma fase, pelos pontos da primeira fase (por jogo só com grupos de tamanhos diferentes: 1988,
-1989 e 2015; D-247), o saldo e os gols pró. Pontos por vitória: 2 em 1985; 3
-nas outras. Artilheiro: o publicado pela RSSSF ou pela Wikipédia (`explicacoes.ARTILHEIRO`).
+e, entre os eliminados na mesma fase, pela campanha toda (D-295: a primeira fase e o mata-mata, por jogo quando o
+número de jogos difere), o saldo e os gols pró; os rebaixados conhecidos fora da tabela (1997, 2001/02 Wanathamulla)
+entram sem posição; o rebaixado no campo que ficou pela desistência de outro fica com a marca e a nota (D-319: 2003
+Matara City). Pontos por vitória: 2 em 1985; 3 nas outras. Artilheiro: o publicado, só com duas fontes que batem no nome
+e nos gols (D-75; `explicacoes.ARTILHEIRO`; 2016/17 fora, uma fonte só para os gols).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições com todos os jogos, menos 2011/12,
 com os jogos do ogol); a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (2010/11, 2017/18,
@@ -68,7 +73,7 @@ com os jogos do ogol); a tabela da RSSSF contra a da Wikipédia; os placares da 
 
 **Edições sem jogos:** 11 (1985, 1986, 1987, 1990, 1991, 1992, 1993, 1994, 1995, 1997, 1999/00).
 
-**Resumo:** 2152 jogos, 140 gols com autor (de 1998/99 a 2017/18 só nos jogos com os autores na RSSSF; em 2021 pelas
+**Resumo:** 2170 jogos, 140 gols com autor (de 1998/99 a 2017/18 só nos jogos com os autores na RSSSF; em 2021 pelas
 caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 
 | Temporada | Clubes | Jogos | Esperados | Gols | c/ autor | Fonte dos jogos | Campeão | Vice |
@@ -85,16 +90,16 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 | 1994 |  | 0 |  | 0 | 0 | nenhuma | Renown SC (Colombo) | — |
 | 1995 |  | 0 |  | 0 | 0 | nenhuma | Pettah United SC | — |
 | 1996 |  | 18 |  | 40 | 0 | RSSSF | Saunders SC | — |
-| 1997 |  | 0 |  | 0 | 0 | nenhuma | Saunders SC | — |
+| 1997 |  | 0 |  | 0 | 0 | nenhuma | Saunders SC | Renown SC (Colombo) |
 | 1997/98 | 11 | 4 |  | 10 | 0 | RSSSF | Ratnam SC | Saunders SC |
 | 1998/99 | 20 | 26 |  | 84 | 2 | RSSSF | Saunders SC | Ratnam SC |
 | 1999/00 |  | 0 |  | 0 | 0 | nenhuma | Ratnam SC | — |
 | 2000/01 | 22 | 44 | 231 | 169 | 0 | RSSSF | Saunders SC | Negombo Youth SC |
 | 2001/02 | 14 | 22 | 91 | 76 | 0 | RSSSF | Saunders SC | Negombo Youth SC |
-| 2002 |  | 85 | 182 | 213 | 0 | RSSSF | Negombo Youth SC | Sri Lanka Police SC |
-| 2003 | 15 | 137 | 210 | 356 | 0 | RSSSF | Blue Star SC | Ratnam SC |
+| 2002 |  | 93 | 182 | 213 | 0 | RSSSF | Negombo Youth SC | Sri Lanka Police SC |
+| 2003 | 15 | 139 | 210 | 356 | 0 | RSSSF | Blue Star SC | Ratnam SC |
 | 2004/05 | 16 | 240 | 240 | 697 | 0 | RSSSF | Saunders SC | Ratnam SC |
-| 2005/06 | 10 | 82 | 90 | 236 | 0 | RSSSF | Negombo Youth SC | Ratnam SC |
+| 2005/06 | 10 | 90 | 90 | 236 | 0 | RSSSF | Negombo Youth SC | Ratnam SC |
 | 2006/07 | 9 | 72 | 72 | 215 | 0 | RSSSF | Ratnam SC | Blue Star SC |
 | 2007 | 12 | 63 | 63 | 184 | 7 | RSSSF | Ratnam SC | Saunders SC |
 | 2008 | 12 | 63 | 63 | 181 | 10 | RSSSF | Defenders FC | Ratnam SC |
@@ -189,9 +194,9 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 
 ### 1997
 
-- Formato: pontos corridos (sem a tabela: só o campeão).
+- Formato: pontos corridos e playoff (sem a tabela: só o campeão, o vice e os rebaixados).
 - Jogos: nenhuma.
-- só o campeão (lista de campeões da RSSSF; a Wikipédia também); a lista tem também a 1997/98 (Ratnams); a página da RSSSF de 1997 (srilanka97, que a lista não liga) dá o topo da tabela (Saunders 46, Ratnams 45, Renown 42 e Police 42, com um jogo a fazer), as semifinais, a final de 01/03 ("Saunders SC bt Renown SC") e os rebaixados ("Relegated: Super Beach SC, Sunny Mount SC, Colpetty United SC, Pelicans SC"): ainda não entram na edição (dariam o vice, e a página só foi achada em 30/12/2026).
+- o campeão pela lista de campeões da RSSSF (a Wikipédia também); a lista tem também a 1997/98 (Ratnams); a página da RSSSF de 1997 (srilanka97, que a lista não liga) dá o topo da tabela (Saunders 46, Ratnams 45, Renown 42 e Police 42, com um jogo a fazer), as semifinais (Saunders 2-1 Police, Renown 1-0 Ratnams), a final de 01/03 ("Saunders SC bt Renown SC") e os rebaixados ("Relegated: Super Beach SC, Sunny Mount SC, Colpetty United SC, Pelicans SC"); vice o Renown, o perdedor da final (decisão do Guilherme de 02/01/2027, D-316); os rebaixados entram sem posição; os jogos e o 3º e 4º (Police e Ratnams, sem a tabela final) não entram.
 
 ### 1997/98
 
@@ -241,38 +246,28 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - Jogos: RSSSF.
 - rótulo da lista de campeões da RSSSF: "2002/03".
 - a "Premier League" de 2002 (a página e a lista de campeões da RSSSF dizem "2002/03"; rótulo "2002", o ano civil, decisão do Guilherme de 23/12/2026), 14 clubes em turno e returno, de julho de 2002 a março de 2003; a RSSSF só dá o topo da tabela final (Negombo Youth 26 18 3 5 57; Police 51 pontos, "(41?)") e os números do Pettah United (26 2 12 12, 18 pontos), além de tabelas do meio do campeonato; o primeiro título de um clube de fora de Colombo; na classificação, só os dois primeiros.
-- jogo fora dos jogos (vitória do mandante sem o placar): Renown SC (Colombo) "bt" Navy Sea Hawks FC (2002-07-06).
-- jogo fora dos jogos (vitória do visitante sem o placar): Saunders SC "lt" Negombo Youth SC (Jul 14?).
-- jogo fora dos jogos (vitória do mandante sem o placar): Sri Lanka Police SC "bt" Victory SC (Colombo).
-- jogo fora dos jogos (vitória do mandante sem o placar): Saunders SC "bt" Navy Sea Hawks FC.
-- jogo fora dos jogos (vitória do mandante sem o placar): Saunders SC "bt" Old Bens SC (Aug 17,18).
 - jogo fora dos jogos (abandonado): Saunders SC "abd" Pettah United SC (Oct 7?) [abd in 84' due to heavy rain].
 - jogo fora dos jogos (abandonado): Negombo Youth SC "abd" Victory SC (Colombo) (2002-12-04) [abd at 1-1 in 45' due to rain].
 - jogo fora dos jogos (abandonado): Victory SC (Colombo) "abd" Navy Sea Hawks FC (Dec ?).
-- jogo fora dos jogos (vitória do visitante sem o placar): Blue Eagles SC (Colombo) "lt" Negombo Youth SC (2003-01-04).
-- jogo fora dos jogos (vitória do visitante sem o placar): Negombo Youth SC "lt" Sri Lanka Police SC (2003-02-09).
-- jogo fora dos jogos (vitória do mandante sem o placar): Java Lane SC "bt" Negombo Youth SC (2003-03-08).
 - 5 jogo(s) da lista da RSSSF sem o placar ("-": não jogados ou com o resultado não conhecido) ficam fora dos jogos.
 - 8 jogo(s) adiados ("ppd") na lista da RSSSF; os que foram jogados depois aparecem mais adiante.
 - Blue Eagles SC (Colombo) 1-0 Sri Lanka Police SC, fora dos jogos: a lista "[Dec ?]" do fim da página dá "Police 1-0 Air Force" e, oito linhas depois, "Air Force 1-0 Police"; o primeiro encontro foi o Air Force 2-1 Police da 6ª rodada, e o segundo (adiado em setembro, "Police ppd Air Force") é o Police 1-0 Air Force; o "Air Force 1-0 Police" é a mesma partida com os lados trocados e fica de fora.
 - Negombo Youth SC 2-0 Navy Sea Hawks FC, fora dos jogos: na lista "[Oct 7?]" a RSSSF dá "Negombo Y. 2-0 Navy" e, quatro linhas depois, "Navy 2-0 Negombo Youth" (o mesmo 2-0, com o vencedor trocado), e em 28/10 ainda "Negombo Y. 1-0 Navy": seriam três jogos do par num turno e returno; os dois 2-0 ficam de fora (um deles está errado, e a página não diz qual) e fica o 1-0.
 - a lista "[Dec ?]" do fim da página (depois do "Top of table: 1.Negombo Youth 16 12 2 2 38") repete jogos já listados com a data ("Negombo Y. 2-1 Renown", "Java Lane 3-3 Saunders", "Army 3-1 Old Bens", "Navy 1-1 Saunders", "Ratnams 5-1 Old Bens", "Java Lane 1-0 Air Force", "Air Force 1-0 Victory", "Blue Star 0-0 Java Lane"): o jogo do mesmo par com o mesmo placar fica uma vez só, o de antes; os outros jogos da lista entram, sem a data.
-- 38 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
-- 10 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
-- Diferenças: 85 jogos para 182 esperados.
+- 39 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
+- 11 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
+- Diferenças: 93 jogos para 182 esperados.
 
 ### 2003
 
 - Formato: pontos corridos, 15 clubes, turno e returno (jogos incompletos) (tabela final parcial).
 - Jogos: RSSSF.
-- o "Dialog Premier League" 2003 (a página da RSSSF se chama "2003/04"; a lista, "2003"), 15 clubes em turno e returno (o Pettah United desistiu antes do início, por falta de dinheiro), de junho a dezembro de 2003; a RSSSF lista as 28 rodadas, mas 69 jogos sem o placar ("-") e 2 só com o empate ("drw"); alguns placares são deduzidos por ela ("[inferred]"), e entram com a nota; a tabela final só com a linha do campeão completa; do 10º ao 13º lugar a RSSSF não dá a ordem (Java Lane, Old Bens, Renown e Victory, nessa ordem na classificação); a RSSSF dá Matara e Hyline "Relegated", mas o Matara jogou a 1ª divisão de 2004/05 e fica sem a marca; o Hyline rebaixado.
-- jogo fora dos jogos (empate sem o placar): Blue Eagles SC (Colombo) "drw" Blue Star SC (Nov 1,2).
-- jogo fora dos jogos (empate sem o placar): Ratnam SC "drw" Saunders SC (later; last match).
+- o "Dialog Premier League" 2003 (a página da RSSSF se chama "2003/04"; a lista, "2003"), 15 clubes em turno e returno (o Pettah United desistiu antes do início, por falta de dinheiro), de junho a dezembro de 2003; a RSSSF lista as 28 rodadas, mas 69 jogos sem o placar ("-") e 2 só com o empate ("drw", que entram sem gols); alguns placares são deduzidos por ela ("[inferred]"), e entram com a nota; a tabela final só com a linha do campeão completa; do 10º ao 13º lugar a RSSSF não dá a ordem (Java Lane, Old Bens, Renown e Victory, nessa ordem na classificação); a RSSSF dá Matara e Hyline "Relegated": os dois ficam rebaixados; o Matara jogou a 1ª divisão de 2004/05 (a liga foi a 16 e o Pettah United desistiu), com a nota (D-319).
 - 69 jogo(s) da lista da RSSSF sem o placar ("-": não jogados ou com o resultado não conhecido) ficam fora dos jogos.
 - 8 jogo(s) adiados ("ppd") na lista da RSSSF; os que foram jogados depois aparecem mais adiante.
 - 6 jogo(s) com o dia marcado como incerto na RSSSF ("?"): fica o dia, com a nota (D-246).
-- 56 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
-- Diferenças: 137 jogos para 210 esperados.
+- 57 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
+- Diferenças: 139 jogos para 210 esperados.
 - Artilheiro: M.A.M. Farzeen (Blue Star SC), 19.
 
 ### 2004/05
@@ -285,20 +280,12 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 
 ### 2005/06
 
-- Formato: pontos corridos, 10 clubes, turno e returno (jogos incompletos).
+- Formato: pontos corridos, 10 clubes, turno e returno.
 - Jogos: RSSSF.
-- só o Segment A (os 10 primeiros de 2004/05, turno e returno); o Segment B era a 2ª divisão; os 3 primeiros foram ao Champions of Champions (fora do escopo); alguns jogos só com o vencedor ou o empate, sem o placar ("bt", "drw"), ficam de fora, na observação.
+- só o Segment A (os 10 primeiros de 2004/05, turno e returno); o Segment B era a 2ª divisão; os 3 primeiros foram ao Champions of Champions (fora do escopo); os jogos só com o vencedor ou o empate, sem o placar ("bt", "drw", quase todos "[inferred]"), entram sem gols, no fim da temporada.
 - jogo fora dos jogos (abandonado): Sri Lanka Police SC "abd" Ratnam SC (2005-09-25) [abandoned at 1-0?].
-- jogo fora dos jogos (vitória do mandante sem o placar): Jupiters SC "bt" Blue Star SC (dates?; inferred) [by 2 goals?].
-- jogo fora dos jogos (empate sem o placar): Java Lane SC "drw" Defenders FC (dates?; inferred).
-- jogo fora dos jogos (vitória do mandante sem o placar): Defenders FC "bt" Renown SC (Colombo) (Aug 12-14?; inferred; Round 4 [Aug 12-14?; inferred]) [by 2 goals?].
-- jogo fora dos jogos (empate sem o placar): Java Lane SC "drw" Jupiters SC (Aug 12-14?; inferred; Round 4 [Aug 12-14?; inferred]).
-- jogo fora dos jogos (vitória do mandante sem o placar): Blue Star SC "bt" Negombo Youth SC (Aug 12-14?; inferred; Round 4 [Aug 12-14?; inferred]) [by 1 goal?].
-- jogo fora dos jogos (empate sem o placar): Saunders SC "drw" Renown SC (Colombo) (Aug 19-21?; inferred; Round 5 [Aug 19-21?; inferred]).
-- jogo fora dos jogos (empate sem o placar): Jupiters SC "drw" Defenders FC (Aug 19-21?; inferred; Round 5 [Aug 19-21?; inferred]).
-- jogo fora dos jogos (vitória do mandante sem o placar): Negombo Youth SC "bt" Java Lane SC (Aug 19-21?; inferred; Round 5 [Aug 19-21?; inferred]) [by 2 goals?].
-- 23 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
-- Diferenças: 82 jogos para 90 esperados.
+- com os 8 jogos sem placar ("bt"/"drw") a tabela da RSSSF fecha em jogos, vitórias, empates e derrotas; os gols dos clubes desses jogos não (o placar não é conhecido).
+- 29 jogo(s) da rodada de vários dias da RSSSF ficam sem data, com o intervalo na observação (a página não dá o dia do jogo; D-228).
 
 ### 2006/07
 
@@ -418,10 +405,10 @@ caixas de jogo da Wikipédia); sem cartões (nenhuma fonte os tem).
 - a Dialog Champions League 2016/17: dois grupos de 9 (turno único) e o Super 8 dos 4 primeiros de cada grupo (turno único, sem bônus; "competition interrupted for four months" depois da 1ª rodada); depois da temporada a federação rebaixou só dois clubes, e não quatro.
 - a tabela do Super 8 da Wikipédia dá ao Army 25-9 de gols (a RSSSF 25-12, que fecha com os jogos); na matriz da Wikipédia, Saunders 3-2 Super Sun é o placar de campo do jogo dado ao Super Sun ("awarded 0-3; originally 3-2"), Super Sun 0-0 Police (RSSSF 0-1) e Renown 0-2 Blue Star com o mando trocado; fica a RSSSF.
 - jogo fora dos jogos (abandonado): Blue Star SC "abd" Colombo FC (2017-02-19) [abandoned at 1-0 at half-time due to torrential rain].
+- artilheiro fora (D-75: uma fonte só para os gols): o Sunday Times de 05/03/2017 ("Colombo FC for the second successive time") dá Job Michael (Renown) e M.N.M. Izzadeen (Army) com 18 gols cada; o artigo da temporada da Wikipédia dá os dois nomes sem o número ("Job Michael and M.N.M. Izzadeen"), e a lista do artigo da liga dá 11 ao Job Michael; procurado em 02/01/2027 no Sunday Times de 12/03/2017, no Daily FT e na RSSSF (srilanka2017, sem artilheiro).
 - Wikipédia: 25 linhas da tabela iguais às da RSSSF.
 - Matriz da Wikipédia: 88 jogos iguais, 2 com outro placar, 2 com o mando trocado, 0 sem o jogo na RSSSF.
 - Diferenças: tabela RSSSF x Wikipédia, Super 8, Defenders FC: (7, 4, 1, 2, 25, 12) x (7, 4, 1, 2, 25, 9); matriz da Wikipédia: Saunders SC 3-2 Super Sun SC; RSSSF 0-3; matriz da Wikipédia: Super Sun SC 0-0 Sri Lanka Police SC; RSSSF 0-1; matriz da Wikipédia: Renown SC (Colombo) 0-2 Blue Star SC com o mando trocado (RSSSF Blue Star SC 2-0 Renown SC (Colombo)); matriz da Wikipédia: New Young's FC 0-0 Colombo FC com o mando trocado (RSSSF Colombo FC 0-0 New Young's FC).
-- Artilheiro: Job Michael (Renown SC (Colombo)), 18; Mohamed Izzadeen (Defenders FC), 18.
 
 ### 2017/18
 

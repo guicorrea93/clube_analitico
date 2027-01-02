@@ -31,12 +31,13 @@ observação; nas outras, o rótulo da lista ("2003", "2013", "2015"); (3) 1988:
 com a nota do York SC ("other sources report York SC as champions"); (4) o Champions of Champions fica fora (copa).
 
 O que há em cada período:
-- só o campeão: 1986, 1987, 1990, 1992 a 1995, 1997 e 1999/00; o campeão e o vice: 1991;
+- só o campeão: 1986, 1987, 1990, 1992 a 1995 e 1999/00; o campeão e o vice: 1991 e 1997 (o vice pela final,
+  D-316, com os 4 rebaixados sem posição);
 - só a tabela: 1985 (sem os gols, 2 pontos por vitória) e 2011/12 (os 132 jogos vêm do ogol);
 - tabela parcial e jogos parciais: 1996 (o topo da tabela e 18 jogos), 2000/01 (a tabela e 44 jogos), 2001/02 (parte da
-  tabela e 22 jogos), 2002 (o topo da tabela e 85 jogos) e 2003 (a tabela só com parte dos números e 137 de 210 jogos);
+  tabela e 22 jogos), 2002 (o topo da tabela e 93 jogos, 8 deles sem placar) e 2003 (a tabela só com parte dos números e 139 de 210 jogos);
   as tabelas parciais estão digitadas em `explicacoes.MANUAL`;
-- tabela e todos os jogos: 2004/05, 2005/06 e 2006/07 (o Segment A; em 2005/06 faltam 8 jogos sem o placar), 2010/11,
+- tabela e todos os jogos: 2004/05, 2005/06 e 2006/07 (o Segment A; em 2005/06, 8 jogos sem o placar), 2010/11,
   2014/15, 2017/18, 2018/19 e 2021;
 - em fases (`parte2.py`): 1988 (dois grupos e a final), 1989 (dois grupos em tabela de confrontos, semifinais e final),
   1997/98 (dois grupos e o quadrangular final), 1998/99 (a liga, semifinais e final), 2007, 2008 e 2009 (dois grupos,
@@ -66,7 +67,9 @@ Victory, Red Star, Crystal Palace, Blue Eagles e Municipal.
 
 **Regras:** placar oficial (o jogo dado com o placar dado e o de campo na observação; o 1989 Saunders 3-3 Ratnam e o
 2003 Jupiter x Saunders dados sem o placar, com o vencedor); os jogos abandonados e jogados de novo ("abd") ficam fora, com
-a nota; os jogos sem placar ("-", "bt", "lt", "drw", "ppd") ficam fora, na observação; os anulados de quem foi excluído
+a nota; os jogos só com o vencedor ou o empate ("bt", "lt", "drw") entram sem gols, com resultado_especial vit_m,
+vit_v ou emp, no fim da temporada (código comum de 02/01/2027), e contam na tabela; os jogos dados sem o placar dado
+ficam com o vencedor (wo_m/wo_v); os sem placar ("-", "ppd") ficam fora, na observação; os anulados de quem foi excluído
 (Don Bosco 2015, Super Sun 2018/19) ficam fora. Regras comuns (30/12/2026, importar.regras_comuns): o dia com "?" da
 RSSSF ("[Jul 14?]") fica, com "data incerta (a página: 14/07?)" (D-246); o jogo da rodada de vários dias ("[Aug 16,17]",
 "[Aug 8-11]") fica sem data, com "data entre 16 e 17/08 (a página dá só o intervalo)" (D-228; nenhuma fonte independente
@@ -75,9 +78,11 @@ início e "suspenso em ... e completado em ..." (D-259). Os jogos só com o mês
 "[dates unknown]", "[Aug 15 (Aug 20?)]") ficam sem a data, com o texto da RSSSF na observação. O mando: o da lista da RSSSF (às vezes o mesmo clube na frente nos dois
 jogos do par). Classificação: a tabela final da RSSSF, com o campeão em cima; nas edições em fases, os finalistas, os
 eliminados no mata-mata e os outros pela primeira fase (o Super 8 em 2015 e 2016/17), pela fase alcançada (D-02, D-263)
-e, entre os eliminados na mesma fase, pelos pontos da primeira fase (por jogo só com grupos de tamanhos diferentes: 1988,
-1989 e 2015; D-247), o saldo e os gols pró. Pontos por vitória: 2 em 1985; 3
-nas outras. Artilheiro: o publicado pela RSSSF ou pela Wikipédia (`explicacoes.ARTILHEIRO`).
+e, entre os eliminados na mesma fase, pela campanha toda (D-295: a primeira fase e o mata-mata, por jogo quando o
+número de jogos difere), o saldo e os gols pró; os rebaixados conhecidos fora da tabela (1997, 2001/02 Wanathamulla)
+entram sem posição; o rebaixado no campo que ficou pela desistência de outro fica com a marca e a nota (D-319: 2003
+Matara City). Pontos por vitória: 2 em 1985; 3 nas outras. Artilheiro: o publicado, só com duas fontes que batem no nome
+e nos gols (D-75; `explicacoes.ARTILHEIRO`; 2016/17 fora, uma fonte só para os gols).
 
 **Conferência:** a tabela calculada dos jogos contra a da RSSSF (fecha em todas as edições com todos os jogos, menos 2011/12,
 com os jogos do ogol); a tabela da RSSSF contra a da Wikipédia; os placares da RSSSF contra os do ogol (2010/11, 2017/18,
